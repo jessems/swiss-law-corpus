@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "705.210"
 title: "Regolamento sulla protezione antincendio"
 lang: "it"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/233617/it"
+version: "2025-04-18"
+source: "https://www.lexfind.ch/tolv/251818/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34482"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Regolamento
 sulla protezione antincendio
 (RPA)
-del 6 dicembre 2023 (1° gennaio 2024)
+del 6 dicembre 2023 (stato 18 aprile 2025)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
 vista la legge sulla protezione antincendio del 14 dicembre 2022 (LPA),
@@ -37,27 +37,46 @@ Capitolo secondo
 Protezione in caso di nuove costruzioni, riattamenti o trasformazioni
 Eccezioni all’obbligo di allestire il concetto di protezione antincendio e l’attestato di conformità
 antincendio (art. 3 cpv. 1 LPA)
-1Il concetto di protezione antincendio e l’attestato di conformità non sono necessari nei
-Art. 3
-casi di esenzione dall’obbligo di autorizzazione edilizia.
-2Il proprietario è nondimeno tenuto a far allestire e trasmettere tali documenti al municipio, che ne
-prende atto, in caso di interventi con influenza sulla sicurezza antincendio, segnatamente quelli che
-riguardano:
-case unifamiliari;
-le costruzioni provvisorie come capannoni per feste, tende da circo e tribune;
-la sostituzione di tetti in cui sono presenti condotti dei fumi o impianti di sfogo fumo e calore;
-risanamenti energetici dell’involucro della costruzione con materiali combustibili;
-trasformazioni interne che modificano lunghezze delle vie di fuga, materiali, ecc.;
-impianti solari termici e fotovoltaici.
+1Il concetto di protezione antincendio e l’attestato di conformità non sono necessari per
+Art. 31
+gli interventi senza influenza sulla sicurezza antincendio.
+2Possono influire sulla sicurezza antincendio, in particolare interventi che riguardano:
+a) la compartimentazione tagliafuoco;
+b) la presenza di vie di fuga e uscite di soccorso;
+c) le distanze di sicurezza antincendio;
+d) la presenza di materiali combustibili;
+e) la presenza di liquidi refrigeranti infiammabili;
+f) la presenza di evacuatori di fumo e calore;
+g) la presenza di batterie ad accumulo;
+h) locali con carico d’incendio elevato;
+i)
+il cambio di destinazione.
+3Di regola non influiscono sulla protezione antincendio:
+a) lavori di ordinaria manutenzione, come la sostituzione dei servizi, installazioni o impianti tecnici
+che non comportano un cambiamento del vettore o un aumento del consumo energetico;
+b) sistemazioni esterne, opere di cinta, muri, piscine familiari, strade private, serre fisse, accessi
+stradali;
+c) deposito di materiali inerti, apertura di cave, scavi e colmate con materiale terroso;
+d) sostituzione di serramenti, apertura di porte, finestre o vetrine, nonché la formazione di balconi;
+e) tinteggio di edifici e impianti;
+f) canalizzazioni e impianti per le acque di scarico.
 Concetto di protezione antincendio in caso di riattazione, ampliamento, parziale demolizione o
 trasformazione di costruzioni esistenti (art. 3 cpv. 1 LPA)
+
+1
+
+Art. modificato dal R 16.4.2025; in vigore dal 18.4.2025 - BU 2025, 84.
+1
+
+705.210
 1In caso di riattamento, ampliamento, parziale demolizione o trasformazione di una
 Art. 4
 costruzione esistente, il concetto di protezione antincendio deve prevedere i provvedimenti
 necessari per mantenere la conformità alle prescrizioni antincendio dell’intera costruzione.
-2Per interventi che interessano solo una parte delimitata della costruzione, il municipio può
-concedere esenzioni riguardanti la parte rimanente sulla base di una perizia presentata dal
-proprietario dalla quale risulti che il rischio residuo d’incendio dell’intera costruzione è accettabile.
+2Per interventi che interessano solo una parte delimitata della costruzione, il proprietario può
+presentare una perizia dalla quale risulti che il rischio residuo d’incendio dell’intera costruzione è
+accettabile; il municipio ne prende atto.2
+
 Collaudo dell’installazione di un impianto di rivelazione incendio o di spegnimento
 (art. 5 cpv. 1 LPA)
 Art. 5
@@ -65,10 +84,6 @@ Il tecnico riconosciuto, prima di rilasciare il certificato di collaudo antincen
 essere in possesso del rapporto di collaudo per l’installazione di un impianto di rivelazione incendio
 o di spegnimento di prima ispezione rilasciato da una ditta abilitata secondo la norma ISO/IEC 17020
 “Accreditamento degli organismi d’ispezione”.
-
-1
-
-705.210
 Capitolo terzo
 Protezione delle costruzioni esistenti
 Controlli periodici (art. 7 cpv. 2 e 3 LPA)
@@ -115,25 +130,30 @@ g) le vie di fuga verticali e orizzontali, le uscite di sicurezza siano accessib
 adibite ad altri usi;
 h) i muri tagliafuoco, compartimenti tagliafuoco o serramenti antincendio siano esenti da difetti
 funzionali visibili;
+2
+
+2
+
+Cpv. modificato dal R 16.4.2025; in vigore dal 18.4.2025 - BU 2025, 84.
+
+705.210
 i)
-i dispositivi di spegnimento fissi e mobili siano accessibili, pronti all'uso e funzionanti;
 j)
+k)
+
+i dispositivi di spegnimento fissi e mobili siano accessibili, pronti all'uso e funzionanti;
 carburanti o altre sostanze pericolose vengano conservati secondo le prescrizioni;
-k) veicoli, attrezzi o macchine con motori a combustione siano stazionati e installati in modo
+veicoli, attrezzi o macchine con motori a combustione siano stazionati e installati in modo
 conforme alle prescrizioni.
 4La documentazione antincendio (piani di intervento, schemi di principio, lista contatti) va tenuta
 aggiornata.
 5In caso di difetti dal profilo della sicurezza antincendio, il tecnico riconosciuto li segnala al
 proprietario, il quale è tenuto a porvi rimedio.
-6Per le costruzioni di proprietà di enti pubblici il certificato di controllo è trasmesso al municipio, il
-quale, in caso di difetti, adotta o ordina l’adozione dei necessari provvedimenti.
+6…3
 7I controlli periodici degli impianti di rivelazione incendio o di spegnimento devono essere eseguiti
 da ditte abilitate secondo la norma ISO/IEC 17020 secondo scadenziari definiti dalle direttive
 specifiche.
 Controllo visivo e pulizia degli impianti calorici a combustione (art. 9 LPA)
-2
-
-705.210
 1Il controllo visivo e la pulizia degli impianti calorici a combustione (ovvero impianti
 Art. 7
 costituiti da un aggregato di combustione e da un impianto di evacuazione dei gas combusti) devono
@@ -163,12 +183,11 @@ Sezione protezione aria, acqua e suolo (SPAAS);
 d) richiedere alla SPAAS l’assegnazione di un numero di esercizio aziendale quale fornitore di
 rifiuti speciali (numero di esercizio VeVa) per lo smaltimento dei rifiuti speciali o altri rifiuti
 soggetti a controllo conformemente ai disposti dell’OTRif.
-7…1
+7…4
 8Per le prestazioni dello spazzacamino la tariffa massima applicabile è stabilita nell’allegato 2.
-
 Sistema informatico cantonale degli impianti fissi (art. 10 cpv. 2 LPA)
 Art. 8
-…2
+…5
 Capitolo quarto
 Organizzazione della protezione antincendio
 Responsabile della garanzia della qualità (art. 12 cpv. 1 e 2 LPA)
@@ -178,6 +197,15 @@ assicura che tutte le misure di garanzia della qualità imposte dalle prescrizio
 attuate correttamente.
 2Per il ruolo di responsabile della garanzia della qualità fanno stato i requisiti professionali stabiliti
 dalle prescrizioni antincendio, ritenuto che al minimo è richiesto quello di specialista antincendio
+Cpv. abrogato dal R 16.4.2025; in vigore dal 18.4.2025 - BU 2025, 84.
+Cpv. non ancora in vigore - BU 2023, 352.
+5 Art. non ancora in vigore - BU 2023, 352.
+3
+4
+
+3
+
+705.210
 rilasciato da un ente accreditato secondo le norme SN EN ISO/IEC 17024 “Accreditamento di
 organismi di certificazione di persone”.
 3Per gli edifici alti complessivamente più di 30 m è richiesta la qualifica di esperto antincendio
@@ -192,15 +220,6 @@ professione in base alla legge cantonale sull’esercizio delle professioni di i
 del 24 marzo 2004, che esercitano da almeno tre anni nel campo dell’edilizia o della protezione
 antincendio e che sono in possesso del diploma CFPA (Confederation of Fire Protection Association
 Europe) e del certificato di specialista antincendio rilasciato da un ente accreditato secondo le norme
-
-1
-2
-
-Cpv. non ancora in vigore - BU 2023, 352.
-Art. non ancora in vigore - BU 2023, 352.
-3
-
-705.210
 SN EN ISO/IEC 17024 o di esperto antincendio rilasciato dall’Associazione degli istituti cantonali di
 assicurazione antincendio (AICAA).
 2Sono richiesti requisiti superiori per il rilascio dell’attestato di conformità o certificato di collaudo dei
@@ -252,11 +271,17 @@ c) può emanare direttive e raccomandazioni;
 d) verifica l’adempimento dei requisiti e decide l’iscrizione dei tecnici riconosciuti nell’elenco di cui
 all’articolo 13 capoverso 3 della legge, cura la tenuta a giorno del medesimo e provvede alle
 necessarie pubblicazioni;
-e) coadiuva l’autorità cantonale nelle tematiche attinenti alla protezione antincendio e nei compiti
+4
+
+705.210
+e)
+
+coadiuva l’autorità cantonale nelle tematiche attinenti alla protezione antincendio e nei compiti
 di vigilanza di cui all’articolo 16 della legge per quanto attiene alla protezione antincendio.
+
 Abrogazione
 Art. 12
-Gli articoli 44a-44g del regolamento di applicazione della legge edilizia del 9 dicembre
+Gli articoli 44a–44g del regolamento di applicazione della legge edilizia del 9 dicembre
 1992 sono abrogati.
 Il regolamento sugli impianti calorici a combustione del 26 ottobre 2016 è abrogato.
 Norme transitorie
@@ -266,11 +291,7 @@ comprende la formazione per impianti alimentati automaticamente con combustibili
 esempio pellets, trucioli e cippato, possono eseguire il controllo visivo e la pulizia di detti impianti a
 condizione che abbiano conseguito il relativo certificato rilasciato dalla Società Cantonale
 Spazzacamini Ticino (SCST).
-4
-
-705.210
 2Sino all’entrata in vigore degli articoli 9 capoverso 3 e 10 della legge e degli articoli 7 capoversi 7
-
 e 8 di questo regolamento, al termine di ogni intervento e al più tardi entro 30 giorni, lo spazzacamino
 trasmette al municipio l’attestazione dell’avvenuto controllo visivo e della pulizia dell’impianto ai
 sensi dell’articolo 9 della legge mediante l’apposito registro di controllo accessibile su internet e
@@ -332,6 +353,9 @@ II Impianti a combustione professionali ed industriali
 Si fa riferimento a impianti che non ricadono sotto la precedente classificazione, come gli
 affumicatoi, le caldaie per la produzione di formaggi, i forni di pasticceria o di pizzeria, le caldaie a
 vapore, i forni per la smaltatura, gli essiccatoi, ecc.
+5
+
+705.210
 Gli intervalli d’intervento devono essere concordati con la direzione dell’impresa e attuati almeno
 secondo la periodicità prevista alla cifra I.
 Allegato 2
@@ -346,17 +370,6 @@ Stufe
 2.1 Stufa a legna utilizzata per il riscaldamento di locali
 2.2 Stufa economica
 2.3 Stufa a pellet esclusi parti amovibili e motori
-
-fr. 25.00
-fr. 3.00
-a regia oraria
-fr. 65.00
-fr. 45.00
-fr. 85.00
-
-5
-
-705.210
 2.4 Stufa a olio combustibile
 2.5 Stufa a olio combustibile automatica
 2.6 Caminetto compreso condotto d’evacuazione dei gas combusti
@@ -411,6 +424,12 @@ Spostamento
 Notifica dell’avvenuto controllo e pulizia impianto tramite il
 sistema informatico cantonale (SICIF)
 
+fr. 25.00
+fr. 3.00
+a regia oraria
+fr. 65.00
+fr. 45.00
+fr. 85.00
 fr. 85.00
 fr. 105.00
 fr. 80.00
