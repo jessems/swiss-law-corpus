@@ -4,8 +4,8 @@ sr: "0.814.07"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/235"
 title: "Convenzione del 25 giugno 1998 sull'accesso alle informazioni, la partecipazione del pubblico ai processi decisionali e l'accesso alla giustizia in materia ambientale (Convenzione di Aarhus) (con allegati)"
 lang: "it"
-version: "2025-03-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/235/20250325/it/xml/fedlex-data-admin-ch-eli-cc-2014-235-20250325-it-xml.xml"
+version: "2025-04-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/235/20250420/it/xml/fedlex-data-admin-ch-eli-cc-2014-235-20250420-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -21,7 +21,7 @@ Convenzione sull’accesso alle informazioni,<br>la partecipazione del pubblico 
 
 Conclusa ad Aarhus il 25 giugno 1998<br>Approvata dall’Assemblea federale il 27 settembre 2013[^1]<br>Strumento di ratifica depositato dalla Svizzera il 3 marzo 2014<br>Entrata in vigore per la Svizzera il 1° giugno 2014
 
-(Stato 25 marzo 2025)
+(Stato 20 aprile 2025)
 
 Preambolo
 
@@ -234,7 +234,7 @@ Ciascuna Parte:
 
 <sup>10.</sup> Il presente articolo lascia impregiudicato il diritto delle Parti di rifiutare la divulgazione di determinate informazioni ambientali ai sensi dell’articolo 4 paragrafi 3 e 4.
 
-###### Art. 6 Partecipazione del pubblico alle decisioni relative<br>ad attività specifiche
+###### Art. 6 Partecipazione del pubblico alle decisioni relative ad attività specifiche
 
 <sup>1.</sup>
 
@@ -286,9 +286,15 @@ Ciascuna Parte impone alle pubbliche autorità competenti di consentire al pubbl
 
 <sup>10.</sup> Ciascuna Parte provvede affinché, nei casi in cui un’autorità pubblica proceda al riesame o all’adeguamento delle condizioni di esercizio di una delle attività di cui al paragrafo 1, si applichino *mutatis mutandis* e ove opportuno le disposizioni dei paragrafi da 2 a 9 del presente articolo.
 
-<sup>11.</sup> Nel quadro del proprio diritto nazionale, e nella misura in cui ciò sia possibile e opportuno, ciascuna Parte applica le disposizioni del presente articolo alle decisioni riguardanti l’autorizzazione all’emissione deliberata nell’ambiente di organismi genericamente modificati.
+<sup>11.</sup> Fatto salvo l’articolo 3, paragrafo 5, le disposizioni del presente articolo non si applicano alle decisioni riguardanti l’autorizzazione all’emissione deliberata nell’ambiente e all’immissione in commercio di organismi geneticamente modificati.[^5]
 
-###### Art. 7 Partecipazione del pubblico a piani, programmi e politiche<br>in materia ambientale
+###### Art. 6<sup>bis</sup>[^6] Partecipazione del pubblico alle decisioni concernenti la disseminazione volontaria nell’ambiente e l’immissione in commercio di organismi geneticamente modificati
+
+<sup>1.</sup> Conformemente alle modalità indicate nell’allegato I<sup>bis</sup>, ciascuna Parte provvede a garantire, con efficacia e tempestività, l’informazione e la partecipazione del pubblico prima di decidere se autorizzare l’emissione deliberata nell’ambiente e l’immissione in commercio di organismi geneticamente modificati.
+
+<sup>2.</sup> Le disposizioni adottate dalle Parti a norma del paragrafo 1 devono essere complementari e rafforzare le disposizioni della disciplina nazionale sulla biosicurezza, conformemente agli obiettivi stabiliti nel protocollo di Cartagena sulla biosicurezza[^7].
+
+###### Art. 7 Partecipazione del pubblico a piani, programmi e politiche in materia ambientale
 
 Ciascuna Parte stabilisce le disposizioni pratiche e/o le altre disposizioni atte a consentire al pubblico di partecipare all’elaborazione di piani e programmi in materia ambientale in un quadro trasparente ed equo, dopo avergli fornito le informazioni necessarie. A tal fine si applicano i paragrafi 3, 4 e 8 dell’articolo 6. L’autorità pubblica competente individua il pubblico ammesso a partecipare, tenendo conto degli obiettivi della presente convenzione. Nella misura opportuna, ciascuna Parte si adopera per consentire al pubblico di partecipare all’elaborazione delle politiche in materia ambientale.
 
@@ -458,7 +464,7 @@ Allegato I
 - – impianti di gassificazione e liquefazione;
 - – centrali termiche e altri impianti di combustione con potenza termica di almeno 50 megawatt;
 - – cokerie;
-- – centrali nucleari e altri reattori nucleari, compresi lo smantellamento e la dismissione di tali centrali o reattori[^5] (esclusi gli impianti di ricerca per la produzione e conversione delle materie fissili e fertili la cui potenza massima non superi 1 kW di carico termico continuo);
+- – centrali nucleari e altri reattori nucleari, compresi lo smantellamento e la dismissione di tali centrali o reattori[^8] (esclusi gli impianti di ricerca per la produzione e conversione delle materie fissili e fertili la cui potenza massima non superi 1 kW di carico termico continuo);
 - – impianti di ritrattamento di combustibili nucleari irradiati;
 - –
   impianti:
@@ -533,8 +539,8 @@ Allegato I
 
 - a) la fabbricazione di pasta per carta a partire da legno o altre materie fibrose;
 - b) la fabbricazione di carta e cartone con capacità di produzione superiore a 20 tonnellate al giorno.
-- 8. a) Costruzione di tronchi ferroviari per il traffico a lunga percorrenza e di aeroporti[^6] con piste di decollo e di atterraggio lunghe almeno 2100 m;
-- b) costruzione di autostrade e vie di rapida comunicazione[^7];
+- 8. a) Costruzione di tronchi ferroviari per il traffico a lunga percorrenza e di aeroporti[^9] con piste di decollo e di atterraggio lunghe almeno 2100 m;
+- b) costruzione di autostrade e vie di rapida comunicazione[^10];
 - c) costruzione di nuove strade a quattro o più corsie oppure rettifica del tracciato e/o ampliamento di strade a una o due corsie per portarle a quattro o più corsie; le nuove strade o tratti di strada rettificati e/o ampliati devono avere una lunghezza ininterrotta di almeno 10 km.
 - 9. a) Vie navigabili interne e porti fluviali che permettono il passaggio di battelli di stazza superiore a 1350 tonnellate;
 - b) porti commerciali, moli di carico e scarico collegati con la terraferma e avamporti (escluse le banchine per le navi traghetto) in grado di accogliere navi di stazza superiore a 1350 tonnellate.
@@ -583,6 +589,47 @@ In entrambi i casi sono esclusi i trasferimenti di acqua potabile convogliata in
 21. Il disposto dell’articolo 6 paragrafo 1 lettera a della presente convenzione non si applica a nessuno dei progetti di cui sopra se realizzati per meno di due anni esclusivamente o principalmente a scopi di ricerca, sviluppo e sperimentazione di nuovi metodi o prodotti, tranne se esiste la possibilità che essi provochino effetti nocivi significativi per l’ambiente o la salute.
 
 22. Qualsiasi modifica o estensione di attività, ove tale modifica o estensione soddisfi di per sé i criteri o le soglie stabiliti nel presente allegato, è effettuata a norma dell’articolo 6 paragrafo 1 lettera a della presente convenzione. Qualsiasi altra modifica o estensione di attività è disciplinata dall’articolo 6 paragrafo 1 lettera b della presente convenzione.
+
+Allegato I
+
+bis
+
+# Modalità di cui all’articolo 6<sup>bis</sup>
+
+1. Ciascuna Parte istituisce, nell’ambito del rispettivo quadro normativo, le modalità per garantire un’informazione e una partecipazione efficaci del pubblico alle decisioni cui si applicano le disposizioni dell’articolo 6<sup>bis</sup>; tali modalità devono comprendere delle scadenze ragionevoli, per dare al pubblico la possibilità di esprimere adeguatamente un parere sulle decisioni proposte.
+
+2. Nel contesto dei rispettivi quadri normativi, le Parti possono, se opportuno, prevedere deroghe alla procedura di partecipazione del pubblico di cui al presente allegato:
+
+- a)
+  in caso di emissione deliberata nell’ambiente di un organismo geneticamente modificato (OGM) finalizzata a scopi diversi dalla sua immissione in commercio, se:
+  - i) tale emissione, in condizioni biogeografiche comparabili, è già stata approvata nell’ambito del quadro normativo della Parte interessata, e
+  - ii) è stata acquisita un’esperienza sufficiente sull’emissione dell’OGM in questione in ecosistemi comparabili;
+- b)
+  in caso di immissione in commercio di un OGM, se:
+  - i) tale immissione era già stata approvata nell’ambito del quadro normativo applicabile della Parte interessata, o
+  - ii) tale immissione è finalizzata alla ricerca o a collezioni di colture.
+
+3. Fatta salva la legislazione applicabile in materia di riservatezza a norma dell’articolo 4, le Parti mettono a disposizione del pubblico, in maniera opportuna, tempestiva ed efficace, una sintesi della notifica presentata per ottenere l’autorizzazione all’emissione deliberata nell’ambiente o all’immissione in commercio di un OGM sul proprio territorio, nonché l’eventuale rapporto di valutazione, nel rispetto della disciplina nazionale sulla biosicurezza.
+
+4. Le Parti non possono in nessun caso considerare riservate le informazioni seguenti:
+
+- a) descrizione generale dell’organismo o degli organismi geneticamente modificati interessati, nome e indirizzo del richiedente l’autorizzazione all’emissione deliberata, usi previsti ed eventualmente luogo dell’emissione;
+- b) i metodi e i piani relativi al monitoraggio dell’organismo o degli organismi geneticamente modificati interessati e agli interventi di emergenza;
+- c) la valutazione del rischio ambientale.
+
+5. Le Parti garantiscono la trasparenza delle procedure decisionali e assicurano l’accesso del pubblico alle informazioni del caso su tali procedure. Tali informazioni potrebbero comprendere, a titolo di esempio:
+
+- i) la natura delle eventuali decisioni;
+- ii) l’autorità pubblica responsabile dell’adozione della decisione;
+- iii) le modalità di partecipazione del pubblico definite a norma del paragrafo 1;
+- iv) l’indicazione dell’autorità pubblica cui è possibile rivolgersi per ottenere le pertinenti informazioni;
+- v) l’indicazione dell’autorità pubblica presso la quale è possibile presentare osservazioni e dei tempi per l’invio di tali osservazioni.
+
+6. Le disposizioni di cui al paragrafo 1 devono consentire al pubblico di presentare eventuali osservazioni, informazioni, analisi o pareri da esso ritenuti rilevanti ai fini dell’emissione deliberata di OGM proposta, compresa l’immissione in commercio, secondo le forme più opportune.
+
+7. Le Parti devono provvedere affinché, al momento dell’adozione della decisione di autorizzare l’emissione deliberata nell’ambiente di OGM, compresa l’immissione in commercio, si tenga adeguatamente conto dei risultati della procedura di partecipazione del pubblico, organizzata a norma del paragrafo 1.
+
+8. Le Parti devono provvedere affinché, nel momento in cui un’autorità pubblica prende una decisione soggetta alle disposizioni del presente allegato, sia reso accessibile al pubblico il testo della decisione, nonché i motivi e le considerazioni su cui essa si fonda.
 
 Allegato II
 
@@ -687,18 +734,21 @@ Riserve della Svizzera
 
 Riserva all’articolo 4
 
-Nell’ambito dell’energia nucleare e della protezione contro le radiazioni, per le domande di consultazione di documenti contenenti informazioni relative a impianti nucleari, l’articolo 4 della Convenzione di Aarhus si applica con riserva dell’articolo 23 della legge del 17 dicembre 2004[^8] sulla trasparenza, che garantisce l’accesso soltanto ai documenti ufficiali stilati o ricevuti da un’autorità dopo l’entrata in vigore di tale legge, il 1° luglio 2006.
+Nell’ambito dell’energia nucleare e della protezione contro le radiazioni, per le domande di consultazione di documenti contenenti informazioni relative a impianti nucleari, l’articolo 4 della Convenzione di Aarhus si applica con riserva dell’articolo 23 della legge del 17 dicembre 2004[^11] sulla trasparenza, che garantisce l’accesso soltanto ai documenti ufficiali stilati o ricevuti da un’autorità dopo l’entrata in vigore di tale legge, il 1° luglio 2006.
 
 Riserve agli articoli 6 paragrafo 6 e 9 paragrafo 2
 
-Nell’ambito dell’energia nucleare e della protezione contro le radiazioni, gli articoli 6 paragrafo 6 e 9 paragrafo 2 della Convenzione di Aarhus si applicano con riserva dell’articolo 3 capoverso 2 della legge del 7 ottobre 1983[^9] sulla protezione dell’ambiente (LPAmb), che esclude il diritto di ricorrere delle organizzazioni di protezione dell’ambiente, secondo l’articolo 55 LPAmb, contro le decisioni riguardanti sostanze radioattive e radiazioni ionizzanti.
+Nell’ambito dell’energia nucleare e della protezione contro le radiazioni, gli articoli 6 paragrafo 6 e 9 paragrafo 2 della Convenzione di Aarhus si applicano con riserva dell’articolo 3 capoverso 2 della legge del 7 ottobre 1983[^12] sulla protezione dell’ambiente (LPAmb), che esclude il diritto di ricorrere delle organizzazioni di protezione dell’ambiente, secondo l’articolo 55 LPAmb, contro le decisioni riguardanti sostanze radioattive e radiazioni ionizzanti.
 
 [^1]: Art. 1 cpv. 1 del DF del 27 set. 2013 (RU 2014 1021).
 [^2]: RS 0.814.06
 [^3]: RS 0.814.04
 [^4]: RS 0.814.20
-[^5]: Le centrali nucleari e gli altri reattori nucleari cessano di essere tali quando tutto il combustibile nucleare e gli altri elementi oggetto di contaminazione radioattiva sono stati rimossi in modo definitivo dal sito dell’impianto.
-[^6]: Ai fini della presente Conv., per «aeroporto» si intende un aeroporto conforme alla definizione della Conv. di Chicago del 1944 che istituisce l’Organizzazione per l’aviazione civile internazionale (all. 14), RS 0.748.0.
-[^7]: Ai fini della presente Conv., per «via di rapida comunicazione» si intende una strada conforme alla definizione contenuta nell’Accordo europeo sulle grandi strade di traffico internazionale del 15 nov. 1975 (RS 0.725.11).
-[^8]: RS 152.3
-[^9]: RS 814.01
+[^5]: Nuovo testo giusta all’all. della Dec. II/1 del 27 mag. 2005, approvata dall’AF il 27 set. 2013, in vigore per la Svizzera il 20 apr. 2025 (RU 2025 84; 2014 1021).
+[^6]: Introdotto dall’all. della Dec. II/1 del 27 mag. 2005, approvata dall’AF il 27 set. 2013, in vigore per la Svizzera il 20 apr. 2025 (RU 2025 84; 2014 1021).
+[^7]: RS 0.451.431
+[^8]: Le centrali nucleari e gli altri reattori nucleari cessano di essere tali quando tutto il combustibile nucleare e gli altri elementi oggetto di contaminazione radioattiva sono stati rimossi in modo definitivo dal sito dell’impianto.
+[^9]: Ai fini della presente Conv., per «aeroporto» si intende un aeroporto conforme alla definizione della Conv. di Chicago del 1944 che istituisce l’Organizzazione per l’aviazione civile internazionale (all. 14), RS 0.748.0.
+[^10]: Ai fini della presente Conv., per «via di rapida comunicazione» si intende una strada conforme alla definizione contenuta nell’Accordo europeo sulle grandi strade di traffico internazionale del 15 nov. 1975 (RS 0.725.11).
+[^11]: RS 152.3
+[^12]: RS 814.01

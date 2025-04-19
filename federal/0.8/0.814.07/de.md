@@ -4,8 +4,8 @@ sr: "0.814.07"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/235"
 title: "Übereinkommen vom 25. Juni 1998 über den Zugang zu Informationen, die Öffentlichkeitsbeteiligung an Entscheidungsverfahren und den Zugang zu Gerichten in Umweltangelegenheiten (Aarhus-Konvention) (mit Anhängen)"
 lang: "de"
-version: "2025-03-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/235/20250325/de/xml/fedlex-data-admin-ch-eli-cc-2014-235-20250325-de-xml.xml"
+version: "2025-04-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/235/20250420/de/xml/fedlex-data-admin-ch-eli-cc-2014-235-20250420-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -23,7 +23,7 @@ Abgeschlossen in Aarhus am 25. Juni 1998<br>Von der Bundesversammlung genehmigt 
 
 In Kraft getreten für die Schweiz am 1. Juni 2014
 
-(Stand am 25. März 2025)
+(Stand am 20. April 2025)
 
 Präambel
 
@@ -100,7 +100,9 @@ bedeutet «Behörde»:
 
 diese Begriffsbestimmung umfasst keine Gremien oder Einrichtungen, die in gerichtlicher oder gesetzgebender Eigenschaft handeln:
 
-<sup>3.</sup> bedeutet «Informationen über die Umwelt» sämtliche Informationen in schriftlicher, visueller, akustischer, elektronischer oder sonstiger materieller Form über
+<sup>3.</sup>
+
+bedeutet «Informationen über die Umwelt» sämtliche Informationen in schriftlicher, visueller, akustischer, elektronischer oder sonstiger materieller Form über:
 
 - a) den Zustand von Umweltbestandteilen wie Luft und Atmosphäre, Wasser, Boden, Land, Landschaft und natürliche Lebensräume, die Artenvielfalt und ihre Bestandteile, einschliesslich gentechnisch veränderter Organismen, sowie die Wechselwirkungen zwischen diesen Bestandteilen,
 - b) Faktoren wie Stoffe, Energie, Lärm und Strahlung sowie Tätigkeiten oder Massnahmen, einschliesslich Verwaltungsmassnahmen, Umweltvereinbarungen, Politiken, Gesetze, Pläne und Programme, die sich auf die unter Buchstabe a genannten Umweltbestandteile auswirken oder wahrscheinlich auswirken, sowie Kosten-Nutzen-Analysen und sonstige wirtschaftliche Analysen und Annahmen, die bei umweltbezogenen Entscheidungsverfahren verwendet werden,
@@ -286,7 +288,13 @@ Jede Vertragspartei verpflichtet die zuständigen Behörden, der betroffenen Öf
 
 <sup>10.</sup> Jede Vertragspartei stellt sicher, dass bei einer durch eine Behörde vorgenommenen Überprüfung oder Aktualisierung der Betriebsbedingungen für eine in Absatz 1 genannte Tätigkeit die Absätze 2−9 sinngemäss und soweit dies angemessen ist Anwendung finden.
 
-<sup>11.</sup> Jede Vertragspartei wendet nach ihrem innerstaatlichen Recht im machbaren und angemessenen Umfang Bestimmungen dieses Artikels bei Entscheidungen darüber an, ob eine absichtliche Freisetzung gentechnisch veränderter Organismen in die Umwelt genehmigt wird.
+<sup>11.</sup> Unbeschadet des Artikels 3 Absatz 5 werden die Bestimmungen dieses Artikels nicht bei Entscheidungen darüber angewendet, ob eine absichtliche Freisetzung gentechnisch veränderter Organismen in die Umwelt und ein Inverkehrbringen solcher Organismen genehmigt werden.[^7]
+
+###### Art. 6<sup>bis</sup>[^8] Öffentlichkeitsbeteiligung an Entscheidungen über eine absichtliche Freisetzung gentechnisch veränderter Organismen in die Umwelt und ein Inverkehrbringen solcher Organismen
+
+<sup>1.</sup> Jede Vertragspartei sorgt nach den in Anhang I<sup>bis</sup> festgelegten Modalitäten für eine frühzeitige und effektive Information und Öffentlichkeitsbeteiligung, bevor sie eine Entscheidung darüber trifft, ob eine absichtliche Freisetzung gentechnisch veränderter Organismen in die Umwelt und ein Inverkehrbringen solcher Organismen genehmigt werden.
+
+<sup>2.</sup> Die von den Vertragsparteien nach Absatz 1 festgelegten Vorschriften sollen im Einklang mit den Zielen des Protokolls von Cartagena über die biologische Sicherheit die Bestimmungen[^9] ihres innerstaatlichen Rechts auf dem Gebiet der biologischen Sicherheit ergänzen und sich wechselseitig stützen.
 
 ###### Art. 7 Öffentlichkeitsbeteiligung bei umweltbezogenen Plänen,<br>Programmen und Politiken
 
@@ -315,11 +323,11 @@ Nach diesem Absatz getroffene endgültige Entscheidungen sind für die Behörde,
 Jede Vertragspartei stellt im Rahmen ihrer innerstaatlichen Rechtsvorschriften sicher, dass Mitglieder der betroffenen Öffentlichkeit:
 
 - a) die ein ausreichendes Interesse haben; oder alternativ
-- b) eine Rechtsverletzung geltend machen, sofern das Verwaltungsprozessrecht[^7]* einer Vertragspartei dies als Voraussetzung erfordert;
+- b) eine Rechtsverletzung geltend machen, sofern das Verwaltungsprozessrecht[^10]* einer Vertragspartei dies als Voraussetzung erfordert;
 
 Zugang zu einem Überprüfungsverfahren vor einem Gericht und/oder einer anderen auf gesetzlicher Grundlage geschaffenen unabhängigen und unparteiischen Stelle haben, um die materiell-rechtliche und verfahrensrechtliche Rechtmässigkeit von Entscheidungen, Handlungen oder Unterlassungen anzufechten, für die Artikel 6 und – sofern dies nach dem jeweiligen innerstaatlichen Recht vorgesehen ist und unbeschadet des Absatzes 3 – sonstige einschlägige Bestimmungen dieses Übereinkommens gelten.
 
-Was als ausreichendes Interesse und als Rechtsverletzung gilt, bestimmt sich nach den Erfordernissen innerstaatlichen Rechts und im Einklang mit dem Ziel, der betroffenen Öffentlichkeit im Rahmen dieses Übereinkommens einen weiten Zugang zu Gerichten zu gewähren. Zu diesem Zweck gilt das Interesse jeder nichtstaatlichen Organisation[^8]*, welche die in Artikel 2 Absatz[^9]** 5 genannten Voraussetzungen erfüllt, als ausreichend im Sinne des Buchstaben a. Derartige Organisationen gelten auch als Träger von Rechten, die im Sinne des Buchstaben b verletzt werden können.
+Was als ausreichendes Interesse und als Rechtsverletzung gilt, bestimmt sich nach den Erfordernissen innerstaatlichen Rechts und im Einklang mit dem Ziel, der betroffenen Öffentlichkeit im Rahmen dieses Übereinkommens einen weiten Zugang zu Gerichten zu gewähren. Zu diesem Zweck gilt das Interesse jeder nichtstaatlichen Organisation[^11]*, welche die in Artikel 2 Absatz[^12]** 5 genannten Voraussetzungen erfüllt, als ausreichend im Sinne des Buchstaben a. Derartige Organisationen gelten auch als Träger von Rechten, die im Sinne des Buchstaben b verletzt werden können.
 
 Absatz 2 schliesst die Möglichkeit eines vorangehenden Überprüfungsverfahrens vor einer Verwaltungsbehörde nicht aus und lässt das Erfordernis der Ausschöpfung verwaltungsbehördlicher Überprüfungsverfahren vor der Einleitung gerichtlicher Überprüfungsverfahren unberührt, sofern ein derartiges Erfordernis nach innerstaatlichem Recht besteht.
 
@@ -351,7 +359,7 @@ Auf ihren Tagungen überprüfen die Vertragsparteien auf der Grundlage regelmäs
 
 <sup>4.</sup> Die Vereinten Nationen, deren Sonderorganisationen, die Internationale Atomenergie-Organisation und alle nach Artikel 17 zur Unterzeichnung dieses Übereinkommens berechtigten Staaten oder Organisationen der regionalen Wirtschaftsintegration, die nicht Vertragsparteien dieses Übereinkommens sind, sowie alle zwischenstaatlichen Organisationen, die in den Bereichen, auf die sich dieses Übereinkommen bezieht, qualifiziert sind, haben die Berechtigung, als Beobachter an den Tagungen der Vertragsparteien teilzunehmen.
 
-<sup>5.</sup> Jede nichtstaatliche Organisation[^10]*, die in den Bereichen, auf die sich dieses Übereinkommen bezieht, qualifiziert ist und die den Exekutivsekretär der Wirtschaftskommission der Vereinten Nationen für Europa über ihren Wunsch informiert hat, bei einer Tagung der Vertragsparteien vertreten zu sein, hat die Berechtigung, als Beobachter teilzunehmen, wenn nicht mindestens ein Drittel der auf der Tagung anwesenden Vertragsparteien dagegen Einwände erhebt.
+<sup>5.</sup> Jede nichtstaatliche Organisation[^13]*, die in den Bereichen, auf die sich dieses Übereinkommen bezieht, qualifiziert ist und die den Exekutivsekretär der Wirtschaftskommission der Vereinten Nationen für Europa über ihren Wunsch informiert hat, bei einer Tagung der Vertragsparteien vertreten zu sein, hat die Berechtigung, als Beobachter teilzunehmen, wenn nicht mindestens ein Drittel der auf der Tagung anwesenden Vertragsparteien dagegen Einwände erhebt.
 
 <sup>6.</sup> Für die Zwecke der Absätze 4 und 5 sieht die in Absatz 2 Buchstabe h genannte Geschäftsordnung praktische Vorkehrungen für das Zulassungsverfahren sowie andere einschlägige Bestimmungen vor.
 
@@ -410,7 +418,7 @@ Bei der Unterzeichnung, der Ratifikation, der Annahme oder der Genehmigung diese
 
 Dieses Übereinkommen liegt am 25. Juni 1998 in Aarhus (Dänemark) und danach bis zum 21. Dezember 1998 am Sitz der Vereinten Nationen in New York für die Mitgliedstaaten der Wirtschaftskommission für Europa, für Staaten, die nach den Nummern 8 und 11 der Entschliessung 36 (IV) des Wirtschafts- und Sozialrats vom 28. März 1947 bei der Wirtschaftskommission für Europa beratenden Status haben, und für Organisationen der regionalen Wirtschaftsintegration, die aus souveränen Staaten, welche Mitglieder der Wirtschaftskommission für Europa sind, gebildet werden und denen ihre Mitgliedstaaten die Zuständigkeit für die von dem Übereinkommen erfassten Angelegenheiten, einschliesslich der Zuständigkeit, über diese Angelegenheiten Verträge zu schliessen, übertragen haben, zur Unterzeichnung auf.
 
-###### Art. 18 Depositar[^11]*
+###### Art. 18 Depositar[^14]*
 
 Der Generalsekretär der Vereinten Nationen nimmt die Aufgaben des Depositars dieses Übereinkommens wahr.
 
@@ -424,7 +432,7 @@ Der Generalsekretär der Vereinten Nationen nimmt die Aufgaben des Depositars di
 
 <sup>4.</sup> Jede in Artikel 17 genannte Organisation, die Vertragspartei dieses Übereinkommens wird, ohne dass einer ihrer Mitgliedstaaten Vertragspartei ist, ist durch alle Verpflichtungen aus dem Übereinkommen gebunden. Ist ein Mitgliedstaat oder sind mehrere Mitgliedstaaten einer solchen Organisation Vertragspartei des Übereinkommens, so entscheiden die Organisation und ihre Mitgliedstaaten über ihre jeweiligen Verantwortlichkeiten hinsichtlich der Erfüllung ihrer Verpflichtungen aus dem Übereinkommen. In diesen Fällen sind die Organisation und die Mitgliedstaaten nicht berechtigt, die Rechte aus dem Übereinkommen gleichzeitig auszuüben.
 
-<sup>5.</sup> In ihren Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunden erklären die in Artikel 17 genannten Organisationen der regionalen Wirtschaftsintegration den Umfang ihrer Zuständigkeiten in Bezug auf die durch dieses Übereinkommen erfassten Angelegenheiten. Diese Organisationen teilen dem Depositar[^12]* auch jede wesentliche Änderung des Umfangs ihrer Zuständigkeiten mit.
+<sup>5.</sup> In ihren Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunden erklären die in Artikel 17 genannten Organisationen der regionalen Wirtschaftsintegration den Umfang ihrer Zuständigkeiten in Bezug auf die durch dieses Übereinkommen erfassten Angelegenheiten. Diese Organisationen teilen dem Depositar[^15]* auch jede wesentliche Änderung des Umfangs ihrer Zuständigkeiten mit.
 
 ###### Art. 20 Inkrafttreten
 
@@ -436,7 +444,7 @@ Der Generalsekretär der Vereinten Nationen nimmt die Aufgaben des Depositars di
 
 ###### Art. 21 Rücktritt
 
-Eine Vertragspartei kann jederzeit nach Ablauf von drei Jahren nach dem Tag, an dem dieses Übereinkommen für sie in Kraft getreten ist, durch eine an den Depositar[^13]** gerichtete schriftliche Notifikation von dem Übereinkommen zurück-treten. Der Rücktritt wird am 90. Tag nach dem Tag des Eingangs der Notifikation beim Depositar[^14]*** wirksam.
+Eine Vertragspartei kann jederzeit nach Ablauf von drei Jahren nach dem Tag, an dem dieses Übereinkommen für sie in Kraft getreten ist, durch eine an den Depositar[^16]** gerichtete schriftliche Notifikation von dem Übereinkommen zurück-treten. Der Rücktritt wird am 90. Tag nach dem Tag des Eingangs der Notifikation beim Depositar[^17]*** wirksam.
 
 ###### Art. 22 Verbindliche Wortlaute
 
@@ -458,7 +466,7 @@ Anhang I
 - – Vergasungs- und Verflüssigungsanlagen;
 - – Wärmekraftwerke und andere Verbrennungsanlagen mit einer Feuerungswärmeleistung von mindestens 50 Megawatt (MW);
 - – Kokereien;
-- – Kernkraftwerke und andere Kernreaktoren einschliesslich der Demontage oder Stilllegung solcher Kraftwerke oder Reaktoren[^15] (mit Ausnahme von Forschungseinrichtungen zur Erzeugung und Bearbeitung von spaltbaren und brutstoffhaltigen Stoffen, deren Höchstleistung 1 kW thermische Dauerleistung nicht übersteigt);
+- – Kernkraftwerke und andere Kernreaktoren einschliesslich der Demontage oder Stilllegung solcher Kraftwerke oder Reaktoren[^18] (mit Ausnahme von Forschungseinrichtungen zur Erzeugung und Bearbeitung von spaltbaren und brutstoffhaltigen Stoffen, deren Höchstleistung 1 kW thermische Dauerleistung nicht übersteigt);
 - – Anlagen zur Wiederaufarbeitung bestrahlter Kernbrennstoffe;
 - –
   Anlagen:
@@ -533,8 +541,8 @@ Anhang I
 
 - a) Zellstoff aus Holz oder anderen Faserstoffen;
 - b) Papier und Pappe, deren Produktionskapazität 20 t pro Tag übersteigt.
-- 8. a) Bau von Eisenbahn-Fernverkehrsstrecken und Flughäfen[^16] mit einer Start- und Landebahngrundlänge von 2100 m und mehr;
-- b) Bau von Autobahnen und Schnellstrassen[^17];
+- 8. a) Bau von Eisenbahn-Fernverkehrsstrecken und Flughäfen[^19] mit einer Start- und Landebahngrundlänge von 2100 m und mehr;
+- b) Bau von Autobahnen und Schnellstrassen[^20];
 - c) Bau von neuen vier- oder mehrspurigen Strassen oder Verlegung und/oder Ausbau von bestehenden ein- oder zweispurigen Strassen zu vier- oder mehrspurigen Strassen, wenn diese neue Strasse oder dieser verlegte und/oder ausgebaute Strassenabschnitt eine durchgehende Länge von 10 km oder mehr aufweisen würde.
 - 9. a) Wasserstrassen und Häfen für die Binnenschifffahrt, die für Schiffe mit mehr als 1350 t zugänglich sind;
 - b) Seehandelshäfen, mit Binnen- und Aussenhäfen verbundene Landungsstege (mit Ausnahme von Landungsstegen für Fährschiffe) zum Laden und Löschen, die Schiffe mit mehr als 1350 t aufnehmen können.
@@ -583,6 +591,47 @@ In beiden Fällen wird der Transport von Trinkwasser in Rohren nicht berücksich
 21. Artikel 6 Absatz 1 Buchstabe a dieses Übereinkommens findet keine Anwendung auf die genannten Vorhaben, wenn sie ausschliesslich oder hauptsächlich zur Forschung, Entwicklung und Erprobung neuer Methoden oder Produkte über einen Zeitraum von weniger als zwei Jahren durchgeführt werden, es sei denn, sie würden wahrscheinlich erhebliche nachteilige Auswirkungen auf die Umwelt oder die Gesundheit haben.
 
 22. Jede Änderung oder Erweiterung von Tätigkeiten unterliegt Artikel 6 Absatz 1 Buchstabe a dieses Übereinkommens, wenn sie für sich betrachtet die Kriterien/Schwellenwerte in diesem Anhang erreicht. Jede sonstige Änderung oder Erweiterung von Tätigkeiten unterliegt Artikel 6 Absatz 1 Buchstabe b dieses Übereinkommens.
+
+Anhang I
+
+bis
+
+# In Artikel 6<sup>bis</sup> genannte Modalitäten
+
+1. Jede Vertragspartei trifft im Rahmen der für sie geltenden Rechtsvorschriften Vorkehrungen für eine effektive Information über Entscheidungen nach Artikel 6<sup>bis</sup> und eine effektive Öffentlichkeitsbeteiligung an diesen Entscheidungen; diese umfassen einen angemessenen zeitlichen Rahmen, um der Öffentlichkeit ausreichend die Möglichkeit zu geben, ihre Meinung zu solchen geplanten Entscheidungen zum Ausdruck zu bringen.
+
+2. Eine Vertragspartei kann gegebenenfalls in den für sie geltenden Rechtsvorschriften Ausnahmen von dem in diesem Anhang festgelegten Verfahren zur Öffentlichkeitsbeteiligung vorsehen, und zwar:
+
+- a)
+  im Falle einer absichtlichen Freisetzung eines gentechnisch veränderten Organismus (GVO) in die Umwelt zu einem anderen Zweck als dem seines Inverkehrbringens, sofern:
+  - i) eine solche Freisetzung unter vergleichbaren biogeografischen Bedingungen bereits im Rahmen der für die betreffende Vertragspartei geltenden Rechtsvorschriften genehmigt worden ist, und
+  - ii) vorher genügend Erfahrungen mit der Freisetzung des betreffenden GVO in vergleichbaren Ökosystemen gesammelt worden sind;
+- b)
+  im Falle eines Inverkehrbringens eines GVO, sofern:
+  - i) es bereits im Rahmen der für die betreffende Vertragspartei geltenden Rechtsvorschriften genehmigt worden ist, oder
+  - ii) es für Forschungszwecke oder das Anlegen von Stammsammlungen bestimmt ist.
+
+3. Unbeschadet der geltenden Rechtsvorschriften in Bezug auf die Vertraulichkeit nach Artikel 4 stellt jede Vertragspartei der Öffentlichkeit in Übereinstimmung mit ihrem innerstaatlichen Recht auf dem Gebiet der biologischen Sicherheit in sachgerechter, rechtzeitiger und effektiver Weise eine Zusammenfassung der Anmeldung, die eingereicht wurde, um eine Genehmigung für eine absichtliche Freisetzung eines GVO in die Umwelt oder für ein Inverkehrbringen eines GVO in ihrem Hoheitsgebiet zu erhalten, sowie, soweit vorhanden, den Bewertungsbericht zur Verfügung.
+
+4. Die Vertragsparteien dürfen folgende Informationen nicht als vertraulich betrachten:
+
+- a) eine allgemeine Beschreibung des betreffenden gentechnisch veränderten Organismus oder der betreffenden genetisch veränderten Organismen, den Namen und die Anschrift des Antragstellers, der um die Genehmigung für die absichtliche Freisetzung ersucht, die vorgesehenen Verwendungszwecke und gegebenenfalls den Ort der Freisetzung;
+- b) die Verfahren und Pläne für die Überwachung des betreffenden genetisch veränderten Organismus oder der betreffenden gentechnisch veränderten Organismen und für Notmassnahmen;
+- c) die Ermittlung und Bewertung der Umweltrisiken.
+
+5. Jede Vertragspartei stellt die Transparenz von Entscheidungsverfahren sicher und gewährt der Öffentlichkeit Zugang zu den einschlägigen verfahrenstechnischen Informationen. Zu diesen Informationen könnte beispielsweise Folgendes gehören:
+
+- i) die Art möglicher Entscheidungen;
+- ii) die für die Entscheidung zuständige Behörde;
+- iii) nach Absatz 1 getroffene Vorkehrungen für die Öffentlichkeitsbeteiligung;
+- iv) Angabe der Behörde, von der relevante Informationen zu erhalten sind;
+- v) Angabe der Behörde, bei der Stellungnahmen eingereicht werden können, sowie der für die Übermittlung von Stellungnahmen vorgesehenen Fristen.
+
+6. Die nach Artikel 1 festgelegten Bestimmungen geben der Öffentlichkeit die Möglichkeit, alle von ihr für eine geplante absichtliche Freisetzung einschliesslich eines Inverkehrbringens als relevant erachteten Stellungnahmen, Informationen, Analysen oder Meinungen in geeigneter Form vorzulegen.
+
+7. Jede Vertragspartei bemüht sich sicherzustellen, dass bei Entscheidungen darüber, ob eine absichtliche Freisetzung von GVO in die Umwelt einschliesslich des Inverkehrbringens genehmigt wird, das Ergebnis des Verfahrens zur Öffentlichkeitsbeteiligung nach Absatz 1 angemessen berücksichtigt wird.
+
+8. Die Vertragsparteien sorgen dafür, dass, sobald eine Behörde eine diesem Anhang unterliegende Entscheidung gefällt hat, der Wortlaut der Entscheidung sowie die Gründe und Erwägungen, auf die sie sich stützt, der Öffentlichkeit zugänglich gemacht werden.
 
 Anhang II
 
@@ -684,11 +733,11 @@ Vorbehalte der Schweiz
 
 Vorbehalt zu Art. 4
 
-Im Bereich der Kernenergie und des Strahlenschutzes steht die Anwendung von Artikel 4 der Aarhus-Konvention für Gesuche um Einsicht in Dokumente, die Informationen in Zusammenhang mit Kernanlagen enthalten, unter dem Vorbehalt von Artikel 23 des Öffentlichkeitsgesetzes vom 17. Dezember 2004[^18], der den Zugang nur zu amtlichen Dokumenten gewährt, die nach dem Inkrafttreten des Öffentlichkeitsgesetzes, dem 1. Juli 2006, erstellt wurden oder der Behörde zugegangen sind.
+Im Bereich der Kernenergie und des Strahlenschutzes steht die Anwendung von Artikel 4 der Aarhus-Konvention für Gesuche um Einsicht in Dokumente, die Informationen in Zusammenhang mit Kernanlagen enthalten, unter dem Vorbehalt von Artikel 23 des Öffentlichkeitsgesetzes vom 17. Dezember 2004[^21], der den Zugang nur zu amtlichen Dokumenten gewährt, die nach dem Inkrafttreten des Öffentlichkeitsgesetzes, dem 1. Juli 2006, erstellt wurden oder der Behörde zugegangen sind.
 
 Vorbehalte zu Art. 6 Abs. 6 und 9 Abs. 2
 
-Im Bereich der Kernenergie und des Strahlenschutzes steht die Anwendung von Artikel 6 Absatz 6 und Artikel 9 Absatz 2 der Aarhus-Konvention unter dem Vorbehalt von Artikel 3 Absatz 2 des Umweltschutzgesetzes vom 7. Oktober 1983[^19] (USG), der das Beschwerderecht der Umweltschutzorganisationen nach Artikel 55 des USG in Bezug auf radioaktive Stoffe und ionisierende Strahlung ausschliesst.
+Im Bereich der Kernenergie und des Strahlenschutzes steht die Anwendung von Artikel 6 Absatz 6 und Artikel 9 Absatz 2 der Aarhus-Konvention unter dem Vorbehalt von Artikel 3 Absatz 2 des Umweltschutzgesetzes vom 7. Oktober 1983[^22] (USG), der das Beschwerderecht der Umweltschutzorganisationen nach Artikel 55 des USG in Bezug auf radioaktive Stoffe und ionisierende Strahlung ausschliesst.
 
 [^1]: Art. 1 Abs. 1 des BB vom 27. Sept. 2013 (AS 2014 1021).
 [^2]: * Österreich: Nichtregierungsorganisationen
@@ -696,16 +745,19 @@ Im Bereich der Kernenergie und des Strahlenschutzes steht die Anwendung von Arti
 [^4]: SR 0.814.04
 [^5]: SR 0.814.20
 [^6]: * Österreich: Nichtregierungsorganisationen
-[^7]: * Österreich: Verwaltungsverfahrensrecht
-[^8]: * Österreich: Nichtregierungsorganisation
-[^9]: ** Österreich: Ziffer
-[^10]: * Österreich: Nichtregierungsorganisation
-[^11]: * Deutschland/Österreich: Verwahrer
-[^12]: *
-[^13]: ** Deutschland/Österreich: Verwahrer
-[^14]: *** Deutschland/Österreich: Verwahrer
-[^15]: Kernkraftwerke und andere Kernreaktoren gelten nicht mehr als solche, wenn der gesamte Kernbrennstoff und andere radioaktiv kontaminierte Komponenten auf Dauer vom Standort der Anlage entfernt wurden.
-[^16]: «Flughäfen» im Sinne dieses Übereink. sind Flughäfen nach der Begriffsbestimmung des Abk. von Chicago von 1944 zur Errichtung der Internationalen Zivilluftfahrt-Organisation – Abk. über die Internationale Zivilluftfahrt – (Anhang 14) (SR 0.748.0).
-[^17]: «Schnellstrassen» im Sinne dieses Übereink. sind Schnellstrassen nach der Begriffsbestimmung des Europäischen Übereink. vom 15. Nov. 1975 über die Hauptstrassen des internationalen Verkehrs (AGR) (SR 0.725.11).
-[^18]: SR 152.3
-[^19]: SR 814.01
+[^7]: Fassung gemäss Anhang des Beschlusses II/1 vom 27. Mai 2005, von der BVers genehmigt am 27. Sept. 2013 und in Kraft getreten für die Schweiz am 20. April 2025 (AS 2025 84; 2014 1021).
+[^8]: Eingefügt durch Anhang des Beschlusses II/1 vom 27. Mai 2005, von der BVers genehmigt am 27. Sept. 2013 und in Kraft getreten für die Schweiz am 20. April 2025 (AS 2025 84; 2014 1021).
+[^9]: SR 0.451.431
+[^10]: * Österreich: Verwaltungsverfahrensrecht
+[^11]: * Österreich: Nichtregierungsorganisation
+[^12]: ** Österreich: Ziffer
+[^13]: * Österreich: Nichtregierungsorganisation
+[^14]: * Deutschland/Österreich: Verwahrer
+[^15]: *
+[^16]: ** Deutschland/Österreich: Verwahrer
+[^17]: *** Deutschland/Österreich: Verwahrer
+[^18]: Kernkraftwerke und andere Kernreaktoren gelten nicht mehr als solche, wenn der gesamte Kernbrennstoff und andere radioaktiv kontaminierte Komponenten auf Dauer vom Standort der Anlage entfernt wurden.
+[^19]: «Flughäfen» im Sinne dieses Übereink. sind Flughäfen nach der Begriffsbestimmung des Abk. von Chicago von 1944 zur Errichtung der Internationalen Zivilluftfahrt-Organisation – Abk. über die Internationale Zivilluftfahrt – (Anhang 14) (SR 0.748.0).
+[^20]: «Schnellstrassen» im Sinne dieses Übereink. sind Schnellstrassen nach der Begriffsbestimmung des Europäischen Übereink. vom 15. Nov. 1975 über die Hauptstrassen des internationalen Verkehrs (AGR) (SR 0.725.11).
+[^21]: SR 152.3
+[^22]: SR 814.01
