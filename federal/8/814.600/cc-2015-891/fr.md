@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/891"
 title: "Ordonnance du 4 décembre 2015 sur la limitation et l'élimination des déchets (Ordonnance sur les déchets, OLED)"
 short: "OLED"
 lang: "fr"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/891/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-2015-891-20250101-fr-xml-2.xml"
+version: "2025-04-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/891/20250422/fr/xml/fedlex-data-admin-ch-eli-cc-2015-891-20250422-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance <br>sur la limitation et l’élimination des déchets
 
 (Ordonnance sur les déchets, OLED)
 
-du 4 décembre 2015 (État le 1<sup>er</sup> janvier 2025)
+du 4 décembre 2015 (État le 22 avril 2025)
 
 Le Conseil fédéral suisse,
 
@@ -197,7 +197,7 @@ Les biodéchets doivent faire l’objet d’une valorisation matière ou d’une
 
 <sup>2</sup> Le phosphore contenu dans les farines animales et les poudres d’os doit faire l’objet d’une valorisation matière, à moins que ces farines et poudres ne soient utilisées comme fourrage.
 
-<sup>3</sup> Lors du recyclage du phosphore contenu dans les déchets visés aux al. 1 ou 2, les polluants présents doivent être éliminés selon l’état de la technique. Si le phosphore récupéré est utilisé pour la fabrication d’un engrais, il faut en plus satisfaire aux exigences figurant dans l’annexe 2.6, ch. 2.2.2.1, ORRChim.[^16]
+<sup>3</sup> Lors de la récupération du phosphore contenu dans les déchets visés aux al. 1 ou 2, les polluants présents doivent être éliminés selon l’état de la technique. Si le phosphore récupéré est utilisé pour la fabrication d’un engrais, il faut en plus satisfaire aux exigences figurant dans l’annexe 2.6, ch. 2.2.2.1, ORRChim.[^16]
 
 ###### Art. 16 Informations requises concernant l’élimination de déchets de chantier
 
@@ -346,7 +346,7 @@ Les détenteurs d’installations d’élimination des déchets doivent:
 
 <sup>2</sup> Si l’autorité constate des défauts, elle ordonne au détenteur de l’installation d’y remédier dans le délai raisonnable imparti.
 
-## Section 2 Dépôts procisoires
+## Section 2 Dépôts provisoires
 
 ###### Art. 29[^29] Aménagement
 
@@ -1400,7 +1400,7 @@ Les déchets de bois peuvent faire l’objet d’une valorisation thermique dans
 [^13]: Nouvelle teneur selon le ch. I de l’O du 23 fév. 2022, en vigueur depuis le 1er avr. 2022 (RO 2022 161).
 [^14]: Nouvelle teneur selon le ch. I de l’O du 12 fév. 2020, en vigueur depuis le 1er avr. 2020 (RO 2020 801).
 [^15]: Introduit par le ch. I de l’O du 16 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 778).
-[^16]: Nouvelle teneur selon l’annexe 5 ch. II 2 de l’O du 1er nov. 2023 sur les engrais, en vigueur depuis le 1er janv. 2024 (RO 2023 711).
+[^16]: Nouvelle teneur selon l’annexe 5 ch. II 2 de l’O du 1er nov. 2023 sur les engrais, en vigueur depuis le 1er janv. 2024 (RO 2023 711). Erratum du 22 avr. 2025 (RO 2025 256).
 [^17]: RS 814.12
 [^18]: Nouvelle teneur selon le ch. I de l’O du 12 fév. 2020, en vigueur depuis le 1er avr. 2020 (RO 2020 801).
 [^19]: Nouvelle teneur selon le ch. I de l’O du 12 fév. 2020, en vigueur depuis le 1er avr. 2020 (RO 2020 801).
