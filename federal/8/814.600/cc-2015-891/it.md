@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/891"
 title: "Ordinanza del 4 dicembre 2015 sulla prevenzione e lo smaltimento dei rifiuti (Ordinanza sui rifiuti, OPSR)"
 short: "OPSR"
 lang: "it"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/891/20250101/it/xml/fedlex-data-admin-ch-eli-cc-2015-891-20250101-it-xml-2.xml"
+version: "2025-04-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/891/20250422/it/xml/fedlex-data-admin-ch-eli-cc-2015-891-20250422-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulla prevenzione e lo smaltimento dei rifiuti
 
 (Ordinanza sui rifiuti, OPSR)
 
-del 4 dicembre 2015 (Stato 1° gennaio 2025)
+del 4 dicembre 2015 (Stato 22 aprile 2025)
 
 Il Consiglio federale svizzero,
 
@@ -1402,7 +1402,7 @@ I rifiuti di legno possono essere valorizzati termicamente negli impianti a comb
 [^14]: Nuovo testo giusta la cifra I dell’O del 23 feb. 2022, in vigore dal 1° apr. 2022 (RU 2022 161).
 [^15]: Nuovo testo giusta la cifra I dell’O del 12 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 801).
 [^16]: Introdotto dalla cifra I dell’O del 16 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 778).
-[^17]: Nuovo testo giusta l’all. 5 cifra II n. 2 dell’O del 1° nov. 2023 sui concimi, in vigore dal 1° gen. 2024 (RU 2023 711).
+[^17]: Nuovo testo giusta l’all. 5 cifra II n. 2 dell’O del 1° nov. 2023 sui concimi, in vigore dal 1° gen. 2024 (RU 2023 711). La correzione del 22 apr. 2025 concerne soltanto il testo francese (RU 2025 256).
 [^18]: Correzione del 19 lug. 2016 (RU 2016 2629).
 [^19]: RS 814.12
 [^20]: Nuovo testo giusta la cifra I dell’O del 12 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 801).
@@ -1427,10 +1427,10 @@ I rifiuti di legno possono essere valorizzati termicamente negli impianti a comb
 [^39]: Nuovo testo giusta la cifra I dell’O del 23 feb. 2022, in vigore dal 1° apr. 2022 (RU 2022 161).
 [^40]: Nuovo testo giusta la cifra I dell’O del 12 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 801).
 [^41]: Nuovo testo giusta la cifra I dell’O del 12 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 801).
-[^42]: [RU 2001 522; 2003 940 all. n. 3, 4793 I 7, 4923; 2005 2695 II 18; 2007 6295; 2008 4377 all. 5 n. 12; 2010 2631 all. n. 3; 2011 2403, 2699 all. 8 n. II 3; 2013 3971; 2015 1903 all. 6 n. 7; 2016 277 all. n. 8; 2018 4205; 2020 5125 all.n. 4; 2021 686; 2022 265 all.n. 2. RU 2023 711]. Vedi ora l’O 1° nov. 2023 (RS 916.171).
+[^42]: [RU 2001 522; 2003 940 all. n. 3, 4793 I 7, 4923; 2005 2695 II 18; 2007 6295; 2008 4377 all. 5 n. 12; 2010 2631 all. n. 3; 2011 2403, 2699 all. 8 cifra II n. 3; 2013 3971; 2015 1903 all. 6 n. 7; 2016 277 all. n. 8; 2018 4205; 2020 5125 all.n. 4; 2021 686; 2022 265 all.n. 2. RU 2023 711]. Vedi ora l’O 1° nov. 2023 (RS 916.171).
 [^43]: RS 814.81
 [^44]: RS 510.620
-[^45]: [RU 1991 169, 628, 1370; 1993 3022 n. IV 4; 1996 905; 1998 2261 art. 26; 2000 703 cifra II n. 15; 2004 3079 art. 43 cpv. 2 n. 2; 2005 2695 cifra II n. 11, 4199 all. 3 cifra II n. 6; 2007 2929, 4477 cifra IV n. 32; 2008 2809 all. 2 n. 10, 4771 all. cifra II n. 1; 2009 6259 cifra II, III; 2011 2699 all. 8 cifra II n. 1]
+[^45]: [RU 1991 169, 628, 1370; 1993 3022 cifra IV n. 4; 1996 905; 1998 2261 art. 26; 2000 703 cifra II n. 15; 2004 3079 art. 43 cpv. 2 n. 2; 2005 2695 cifra II n. 11, 4199 all. 3 cifra II n. 6; 2007 2929, 4477 cifra IV n. 32; 2008 2809 all. 2 n. 10, 4771 all. cifra II n. 1; 2009 6259 cifra II, III; 2011 2699 all. 8 cifra II n. 1]
 [^46]: Nuovo testo giusta la cifra I dell’O del 21 set. 2018, in vigore dal 1° nov. 2018 (RU 2018 3515).
 [^47]: Nuovo testo giusta la cifra I dell’O del 23 feb. 2022, in vigore dal 1° apr. 2022 (RU 2022 161).
 [^48]: Introdotto dalla cifra I dell’O del 23 feb. 2022, in vigore dal 1° apr. 2022 (RU 2022 161).

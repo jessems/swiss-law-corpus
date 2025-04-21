@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/891"
 title: "Ordinance of 4 December 2015 on the Avoidance and the Disposal of Waste (Waste Ordinance, ADWO)"
 short: "ADWO"
 lang: "en"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/891/20250101/en/xml/fedlex-data-admin-ch-eli-cc-2015-891-20250101-en-xml-1.xml"
+version: "2025-04-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/891/20250422/en/xml/fedlex-data-admin-ch-eli-cc-2015-891-20250422-en-xml-2.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinance <br>on the Avoidance and the Disposal of Waste
 
 (Waste Ordinance, ADWO)
 
-of 4 December 2015 (Status as of 1 January 2025)
+of 4 December 2015 (Status as of 22 April 2025)
 
 The Swiss Federal Council,
 
@@ -1404,7 +1404,7 @@ Wood waste may be thermally recycled in waste wood furnaces provided the followi
 [^14]: Amended by No I of the O of 23 Feb. 2022, in force since 1 April 2022 (AS 2022 161).
 [^15]: Amended by No I of the O of 12 Feb. 2020, in force since 1 April 2020 (AS 2020 801).
 [^16]: Inserted by No I of the O of 16 Nov. 2022, in force since 1 Jan. 2023 (AS 2022 778).
-[^17]: Amended by Annex 5 No II 2 of the O of 1 Nov. 2023, in force since 1 Jan. 2024 (AS 2023 711).
+[^17]: Amended by Annex 5 No II 2 of the O of 1 Nov. 2023, in force since 1 Jan. 2024 (AS 2023 711). The correction of 22 April 2025 concerns the French text only (AS 2025 256).
 [^18]: The correction of 19 July 2016 relates to the Italian text only (AS 2016 2629).
 [^19]: SR 814.12
 [^20]: Amended by No I of the O of 12 Feb. 2020, in force since 1 April 2020 (AS 2020 801).

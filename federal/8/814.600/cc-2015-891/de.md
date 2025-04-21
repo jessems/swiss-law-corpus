@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/891"
 title: "Verordnung vom 4. Dezember 2015 über die Vermeidung und die Entsorgung von Abfällen (Abfallverordnung, VVEA)"
 short: "VVEA"
 lang: "de"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/891/20250101/de/xml/fedlex-data-admin-ch-eli-cc-2015-891-20250101-de-xml-2.xml"
+version: "2025-04-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/891/20250422/de/xml/fedlex-data-admin-ch-eli-cc-2015-891-20250422-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung über die Vermeidung und die Entsorgung von Abfällen
 
 (Abfallverordnung, VVEA)
 
-vom 4. Dezember 2015 (Stand am 1. Januar 2025)
+vom 4. Dezember 2015 (Stand am 22. April 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -1401,7 +1401,7 @@ Holzabfälle dürfen in Altholzfeuerungen thermisch verwertet werden, wenn sie d
 [^14]: Fassung gemäss Ziff. I der V vom 23. Febr. 2022, in Kraft seit 1. April 2022 (AS 2022 161).
 [^15]: Fassung gemäss Ziff. I der V vom 12. Febr. 2020, in Kraft seit 1. April 2020 (AS 2020 801).
 [^16]: Eingefügt durch Ziff. I der V vom 16. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 778).
-[^17]: Fassung gemäss Anhang 5 Ziff. II 2 der V vom 1. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 711).
+[^17]: Fassung gemäss Anhang 5 Ziff. II 2 der V vom 1. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 711). Die Berichtigung vom 22. April 2025 betrifft nur den französischen Text (AS 2025 256).
 [^18]: Die Berichtigung vom 19. Juli 2016 betrifft nur den italienischen Text (AS 2016 2629).
 [^19]: SR 814.12
 [^20]: Fassung gemäss Ziff. I der V vom 12. Febr. 2020, in Kraft seit 1. April 2020 (AS 2020 801).
