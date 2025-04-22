@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 3 05.01"
 title: "Règlement d'application de la loi sur la culture"
 lang: "fr"
-version: "2018-09-04"
-source: "https://www.lexfind.ch/tolv/247078/fr"
+version: "2025-04-23"
+source: "https://www.lexfind.ch/tolv/251847/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31989"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE C 3 05.01: Règlement d'application de la loi sur la culture (RCulture)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 4 septembre 2018
+Dernières modifications au 23 avril 2025
 
 Règlement d'application de la loi
 sur la culture
@@ -83,9 +83,9 @@ rsGE C 3 05.01: Règlement d'application de la loi sur la culture (RCulture)
 Art. 7
 Fonctionnement
 1 Le conseil se réunit, en principe, 2 fois par année.
-2 L’ordre du jour des séances est arrêté d’entente entre l'office cantonal de la culture et du sport (ci-après :
-l'office) et le président du conseil après consultation des membres. (1)
-3 L'office convoque le conseil et en assure le secrétariat. (1)
+2 L’ordre du jour des séances est arrêté d’entente entre le service cantonal de la culture (ci-après : service) et
+le président du conseil après consultation des membres.(3)
+3 Le service convoque le conseil et en assure le secrétariat. (3)
 4 Le conseil peut constituer en son sein des groupes de travail permanents ou ad hoc en relation avec ses
 missions.
 5 Il peut faire appel à des experts externes.
@@ -190,7 +190,7 @@ c) d'activités destinées à sensibiliser le jeune public aux formations profes
 domaines de la création artistique et de la culture;
 d) de mesures tarifaires visant à faciliter l'accès aux lieux culturels et aux productions artistiques;
 e) d'achat de prestations culturelles en faveur des élèves de l'école publique.
-5 L'office est chargé de la gestion et de l'évaluation des mesures d'accès à la culture.
+5 Le service est chargé de la gestion et de l'évaluation des mesures d'accès à la culture. (3)
 Art. 17A(1) Commission cantonale d'accès à la culture
 1 Le canton institue une commission cantonale d'accès à la culture (ci-après : la commission).
 2 La commission est consultative et a pour missions :
@@ -223,10 +223,10 @@ Patrimoine culturel matériel
 des monuments, de la nature et des sites, du 4 juin 1976, de la loi relative au Fonds cantonal d’art contemporain,
 du 7 mai 2010, et de la loi instituant le dépôt légal, du 19 mai 1967.
 Patrimoine culturel immatériel
-3 L'office établit une liste du patrimoine culturel immatériel (ci-après : patrimoine immatériel) en concertation
-avec les porteurs de traditions vivantes du canton et veille à sa mise à jour.(1)
+3 Le service établit une liste du patrimoine culturel immatériel (ci-après : patrimoine immatériel), en concertation
+avec les porteurs de traditions vivantes du canton, et veille à sa mise à jour. (3)
 4 La liste du patrimoine immatériel comprend notamment une description de l’élément mentionné et, dans la
-mesure du possible, une documentation scientifique à son sujet. (1)
+mesure du possible, une documentation scientifique à son sujet.(1)
 5 La liste du patrimoine immatériel est publique. (1)
 6 Le département collabore avec les instances intercantonales et nationales traitant de la conservation et de la
 valorisation du patrimoine immatériel.
@@ -237,9 +237,9 @@ Subventions
 
 Art. 19
 Procédure d’octroi d’une subvention
-1 L’octroi d’une subvention unique en vertu de l'article 13 du présent règlement fait l’objet d’une demande auprès
-de l'office en tenant compte des délais fixés par l'office. L'office établit et publie les conditions d'octroi ainsi que
-les calendriers de dépôts de dossiers.(1)
+1 L’octroi d’une subvention unique, en vertu de l'article 13 du présent règlement, fait l’objet d’une demande
+auprès du service en tenant compte des délais fixés par le service. Le service établit et publie les conditions
+d'octroi ainsi que les calendriers de dépôts de dossiers.(3)
 2 L’octroi d’une subvention à caractère pluriannuel fait l’objet d’une procédure fixée par le département. La
 subvention est octroyée pour une durée de 4 ans au maximum et fait en principe l’objet d’une convention avec
 le bénéficiaire, laquelle prévoit un dispositif d’évaluation. A l’échéance de celle-ci, le département peut en
@@ -258,42 +258,42 @@ l’offre culturelle sur le territoire cantonal.
 Art. 21
 Commissions de préavis et jurys(1)
 1 Le département institue des commissions de préavis ou des jurys qui procèdent à l'examen des dossiers. (1)
-2 L'office fixe le nombre de membres et les désigne pour une durée pouvant aller jusqu'à 3 ans renouvelable
-une seule fois.(1)
+2 Le service fixe le nombre de membres et les désigne pour une durée pouvant aller jusqu'à 3 ans, renouvelable
+une seule fois.(3)
 3 Les membres sont désignés en raison de leur connaissance avérée du domaine ou du sujet traité. (1)
-4 Chaque séance de commission ou de jury est présidée par un collaborateur de l'office. (1)
+4 Chaque séance de commission ou de jury est présidée par une collaboratrice ou un collaborateur du service. (3)
 5 Les préavis se prennent à la majorité des voix. En cas d'égalité, la voix du président est prépondérante. (1)
 6 Un membre ne peut assister à la délibération relative à un objet qui présente un intérêt spécial pour lui-même
 ou pour une personne avec laquelle il se trouve dans un rapport étroit de parenté ou d’alliance, d’obligation ou
 de dépendance. Les récusations sont mentionnées au procès-verbal.
 7 Les membres sont tenus au secret des délibérations et au devoir de discrétion.
-8 L'office convoque les commissions ou les jurys et en assure le secrétariat. (1)
+8 Le service convoque les commissions ou les jurys et en assure le secrétariat. (3)
 Source SILGENEVE PUBLIC, 4
 
 rsGE C 3 05.01: Règlement d'application de la loi sur la culture (RCulture)
 9 La rémunération des membres et le remboursement de leurs frais s’effectue par analogie avec le règlement
 
 sur les commissions officielles, du 10 mars 2010.
-Art. 22(1) Critères d’octroi d’une subvention
+Art. 22(3) Critères d’octroi d’une subvention
 Pour formuler leurs préavis, les commissions et les jurys tiennent compte des critères définis dans les conditions
-d'octroi publiées et régulièrement actualisées par l'office.
+d'octroi publiées et régulièrement actualisées par le service.
 Art. 23
 Détermination du montant de la subvention
 Le montant de la subvention accordée est déterminé en tenant compte des moyens financiers à disposition,
 des contributions des autres collectivités publiques, de tiers et des recettes escomptées.
-Art. 24(1) Versement, révocation et restitution
-1 La subvention est versée lorsque la réalisation du projet est garantie. L'office peut décider d’un versement en
-plusieurs tranches. Dans ce cas, il en informe le bénéficiaire.
-2 L'office peut solliciter de l’autorité compétente la révocation de la décision d’octroi et demander la restitution
-de la subvention lorsque le projet pour lequel celle-ci a été octroyée n’est pas réalisé.
+Art. 24(3) Versement, révocation et restitution
+1 La subvention est versée lorsque la réalisation du projet est garantie. Le service peut décider d’un versement
+en plusieurs tranches. Dans ce cas, il en informe le bénéficiaire.
+2 Le service peut solliciter de l’autorité compétente la révocation de la décision d’octroi et demander la restitution
+de la subvention, lorsque le projet pour lequel celle-ci a été octroyée n’est pas réalisé.
 3 Lorsque le projet n’est que partiellement réalisé ou lorsque la loi, le présent règlement, une condition ou une
-charge ne sont pas respectés, l'office peut demander la restitution de la subvention en tout ou en partie.
-Art. 25(1) Devoir d’information et vérification
-1 A la demande de l'office, le bénéficiaire d’une subvention donne toutes les informations utiles sur l’état
+charge ne sont pas respectés, le service peut demander la restitution de la subvention en tout ou en partie.
+Art. 25(3) Devoir d’information et vérification
+1 A la demande du service, la ou le bénéficiaire d’une subvention donne toutes les informations utiles sur l’état
 d’avancement du projet, le cas échéant sur le respect des dispositions légales en matière de prévoyance sociale
 conformément aux articles 26 et 27, et sur l’utilisation du montant de la subvention.
-2 Le bénéficiaire doit également permettre à l’office et aux membres de la commission de préavis ou du jury de
-vérifier la mise en œuvre et la réalisation de l’activité concernée.
+2 La ou le bénéficiaire doit également permettre au service et aux membres de la commission de préavis ou du
+jury de vérifier la mise en œuvre et la réalisation de l’activité concernée.
 
 Chapitre VII
 
@@ -328,11 +328,11 @@ subventionnées. Les montants inférieurs à 50 francs ne sont pas versés.
 3 Le canton détermine le montant de l'aide individuelle en tenant compte de la somme versée à l'institution de
 prévoyance de l'artiste.(1)
 4 L'article 12, alinéa 2, de la loi, ne s'applique pas aux bourses, prix ou achats d'une œuvre.
-Art. 28(1) Remise des informations et contrôle
-Le requérant, qu’il soit employeur ou indépendant, remet à l'office les informations nécessaires à l'exécution du
-versement de la subvention. En particulier, il remet l'attestation d'affiliation de la caisse de compensation AVS
-et celle de son institution de prévoyance de deuxième ou troisième pilier lié. Aucun versement de subvention
-n'est effectué avant la remise de ces informations.
+Art. 28(3) Remise des informations et contrôle
+La requérante ou le requérant, qu’elle ou il soit employeur ou indépendant, remet au service les informations
+nécessaires à l'exécution du versement de la subvention. En particulier, elle ou il remet l'attestation d'affiliation
+de la caisse de compensation AVS et celle de son institution de prévoyance de deuxième ou troisième pilier lié.
+Aucun versement de subvention n'est effectué avant la remise de ces informations.
 Source SILGENEVE PUBLIC, 5
 
 rsGE C 3 05.01: Règlement d'application de la loi sur la culture (RCulture)
@@ -344,7 +344,7 @@ Dispositions finales et transitoires
 Art. 29
 Entrée en vigueur
 1 Le présent règlement entre en vigueur le lendemain de sa publication dans la Feuille d'avis officielle.
-2 Le chapitre VII relatif à la prévoyance sociale, comprenant les articles 26 à 28, entre en vigueur le 1er janvier
+2 Le chapitre VII relatif à la prévoyance sociale, comprenant les articles 26 à 28, entre en vigueur le 1 er janvier
 2016.
 
 RSG
@@ -363,6 +363,8 @@ n.t. : 2/2, 7/2, 7/3, 11/2, 13, 17, 18/3,
 27/1, 27/3, 28;
 a. : 14
 2. n.t. : rectification selon 7C/1, B 2 05 (2/2)
+3. n.t. : 7/2, 7/3, 17/5, 18/3, 19/1, 21/2,
+21/4, 21/8, 22, 24, 25, 28
 
 Date
 d'adoption
@@ -383,7 +385,9 @@ vigueur
 21.03.2018
 
 04.09.2018
+16.04.2025
 
 04.09.2018
+23.04.2025
 
 Source SILGENEVE PUBLIC, 6
