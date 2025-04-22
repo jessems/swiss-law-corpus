@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 4 05.10"
 title: "Règlement sur l’organisation de l’administration cantonale"
 lang: "fr"
-version: "2025-01-31"
-source: "https://www.lexfind.ch/tolv/250426/fr"
+version: "2025-04-23"
+source: "https://www.lexfind.ch/tolv/251852/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30883"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE B 4 05.10: Règlement sur l'organisation de l'administration cantonale (ROA
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 31 janvier 2025
+Dernières modifications au 23 avril 2025
 
 Règlement sur l'organisation de
 l'administration cantonale
@@ -99,7 +99,7 @@ d) la direction générale de l’office du personnel de l’Etat, qui comprend 
 3° la direction paies et assurances,
 4° la direction des affaires juridiques,
 5° le service de prévention et de santé au travail,
-6° le service de la stratégie RH; (4)
+6° le service de la stratégie RH;(4)
 e) l’office cantonal de la statistique;
 f) le bureau de promotion de l’égalité et de prévention des violences;
 g) la direction générale des poursuites et des faillites, qui comprend :
@@ -107,7 +107,7 @@ g) la direction générale des poursuites et des faillites, qui comprend :
 – la direction de la préexécution,
 – la direction des saisies et séquestres,
 – la direction administrative et financière,
-– la direction juridique et de la formation, (1)
+– la direction juridique et de la formation,(1)
 2° l'office cantonal des faillites;
 h) la direction des affaires internationales, qui comprend :
 1° le service de la Genève internationale,
@@ -351,11 +351,11 @@ a) le secrétariat général, qui comprend :
 3° la direction de la gestion des risques et de la qualité,
 4° la direction de la logistique,
 5° la direction de l’organisation et de la sécurité de l’information; (1)
-b) l’office cantonal de la santé, qui comprend : (1)
+b) l’office cantonal de la santé, qui comprend :(1)
 1° le service de la consommation et des affaires vétérinaires,
 2° le service du pharmacien cantonal,
 3° le service du médecin cantonal,
-4° le service de la santé numérique et du réseau de soins; (1)
+4° le service de la santé numérique et du réseau de soins;(1)
 c) l’office cantonal des transports, qui comprend :
 1° la direction des transports collectifs, professionnels et du développement multimodal, (4)
 2° la direction régionale Lac-Rhône,
@@ -388,7 +388,10 @@ a) le secrétariat général, qui comprend :
 et de la qualité,
 4° la direction juridique,
 5° la cellule de la communication;
-b) l'office cantonal de l'économie et de l'innovation;
+b) l'office cantonal de l'économie et de l'innovation, qui comprend :
+1° la direction du développement économique et de l’innovation,
+2° la direction de la promotion économique,
+3° la direction des services transversaux;(8)
 c) l’office cantonal de l’emploi, qui comprend :
 1° l’office régional de placement,
 2° la direction de l'employabilité,
@@ -396,12 +399,12 @@ c) l’office cantonal de l’emploi, qui comprend :
 4° la direction d'aide au retour à l'emploi,
 5° la direction juridique,
 6° la direction des services transversaux;
-d) l’office cantonal de l’inspection et des relations du travail, qui comprend :
-1° la direction de la main-d’œuvre étrangère,
-2° la direction de l’inspection du travail,
 Source SILGENEVE PUBLIC, 6
 
 rsGE B 4 05.10: Règlement sur l'organisation de l'administration cantonale (ROAC)
+d) l’office cantonal de l’inspection et des relations du travail, qui comprend :
+1° la direction de la main-d’œuvre étrangère,
+2° la direction de l’inspection du travail,
 3° la direction de la police du commerce et de lutte contre le travail au noir,
 4° le registre du commerce,
 5° la direction des services transversaux.(2)
@@ -423,26 +426,24 @@ a) le secrétariat général, qui comprend :
 – les finances,
 – la logistique et les archives,
 – l’organisation et la sécurité de l'information,
-3° le service de la gestion des risques et de la qualité;
+3° le service de la gestion des risques et de la qualité,
+4° le Fonds cantonal d'art contemporain;(8)
 b) le service cantonal des seniors et de la proche aidance, qui comprend :
 1° le secteur des structures pour seniors,(4)
 2° le bureau de la proche aidance;
-c) l'office de l'action, de l'insertion et de l'intégration sociales, qui comprend :
+c) le service cantonal de la culture;(8)
+d) le service cantonal du sport;(8)
+e) l'office de l'action, de l'insertion et de l'intégration sociales, qui comprend :
 1° le service des prestations complémentaires,
 2° le service de l’assurance-maladie,
 3° le service cantonal d’avance et de recouvrement des pensions alimentaires,
 4° le service des bourses et prêts d’études,
-5° le bureau de l'intégration et de la citoyenneté;(4)
-d) l’office cantonal de la culture et du sport, qui comprend :
-1° le service finances et logistique,
-2° le service de la culture,
-3° le service des sports,(1)
-4° le fonds cantonal d'art contemporain;
-e) l'office de protection de l'adulte, qui comprend :
+5° le bureau de l'intégration et de la citoyenneté;(8)
+f) l'office de protection de l'adulte, qui comprend :
 1° le service des prestations sociales,
 2° le service administration et finances,
 3° le service des pratiques professionnelles,
-4° le service juridique.(4)
+4° le service juridique.(8)
 2 Les organismes suivants sont placés sous la surveillance du département :
 a) l’office cantonal des assurances sociales, comprenant :
 1° la caisse cantonale genevoise de compensation (assurance-vieillesse et survivants, assuranceinvalidité, allocations pour perte de gain; service cantonal d’allocations familiales, caisses d’allocations
@@ -461,12 +462,11 @@ Art. 10
 Rectifications et dénominations
 La chancellerie d’Etat modifie la dénomination des départements et services de l’administration cantonale dans
 les lois et règlements qui les citent.
-Art. 11
-
-Clause abrogatoire
 Source SILGENEVE PUBLIC, 7
 
 rsGE B 4 05.10: Règlement sur l'organisation de l'administration cantonale (ROAC)
+Art. 11
+Clause abrogatoire
 Le règlement sur l’organisation de l’administration cantonale, du 1 er juin 2018, est abrogé.
 Art. 12
 Entrée en vigueur
@@ -490,6 +490,8 @@ a. : 3/1b 5°
 5. n.t. : 4/1d
 6. n.t. : 9/2i
 7. n.t. : 5/1c
+8. n. : 9/1a 4°, 9/1f;
+n.t. : 8/1b, 9/1c, 9/1d, 9/1e
 
 Date
 d'adoption
@@ -516,9 +518,11 @@ vigueur
 18.12.2024
 18.12.2024
 29.01.2025
+16.04.2025
 
 01.01.2025
 01.01.2025
 31.01.2025
+23.04.2025
 
 Source SILGENEVE PUBLIC, 8
