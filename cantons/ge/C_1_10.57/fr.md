@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.57"
 title: "Règlement du centre de formation professionnelle arts"
 lang: "fr"
-version: "2024-08-27"
-source: "https://www.lexfind.ch/tolv/245440/fr"
+version: "2025-04-23"
+source: "https://www.lexfind.ch/tolv/251851/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32032"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE C 1 10.57: Règlement du centre de formation professionnelle arts (RCFPA)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 27 août 2024
+Dernières modifications au 23 avril 2025
 
 Règlement du centre de
 formation professionnelle arts
@@ -165,7 +165,7 @@ a) la conférence des directeurs des centres de formation professionnelle;
 b) la direction générale de l'enseignement secondaire II;
 c) l'office pour l'orientation, la formation professionnelle et continue;
 d) la Conférence suisse des directeurs cantonaux de l’instruction publique;
-e) l'office cantonal de la culture et du sport;
+e) le service cantonal de la culture;(5)
 f) la Conférence intercantonale de l’instruction publique de la Suisse romande et du Tessin;
 g) la Conférence suisse des directrices et directeurs d'écoles professionnelles;
 h) la Conférence suisse des écoles supérieures;
@@ -587,6 +587,7 @@ n.t. : 3°cons., 33, 34/2, 36, 37/1 phr. 1,
 titre III, 52, 54/1, 54/2
 4. n.t. : rectification selon 7C/1, B 2 05
 (12/l)
+5. n.t. : 12/e
 
 Date
 d'adoption
@@ -611,5 +612,9 @@ vigueur
 27.08.2024
 
 27.08.2024
+
+16.04.2025
+
+23.04.2025
 
 Source SILGENEVE PUBLIC, 9
