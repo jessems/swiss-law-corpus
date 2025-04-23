@@ -4,8 +4,8 @@ sr: "946.231.143.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/15"
 title: "Ordonnance du 11 novembre 2015 instituant des mesures à l'encontre de la République islamique d'Iran"
 lang: "fr"
-version: "2025-04-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/15/20250407/fr/xml/fedlex-data-admin-ch-eli-cc-2016-15-20250407-fr-xml.xml"
+version: "2025-04-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/15/20250424/fr/xml/fedlex-data-admin-ch-eli-cc-2016-15-20250424-fr-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance<br>instituant des mesures à l’encontre de la République islamique d’Iran
 
-du 11 novembre 2015 (État le 7 avril 2025)
+du 11 novembre 2015 (État le 24 avril 2025)
 
 Le Conseil fédéral suisse,
 
@@ -419,7 +419,7 @@ On entend par:
 |---|---|
 | ex 8506 | Piles primaires ou batteries ayant une densité d’énergie de 150 Wh/kg ou plus à 293 K (20 °C) |
 | 8525 83 | Caméras à vision nocturne |
-| ex 8525 89<br>ex 9006 30 | Appareils de prise de vue qui remplissent les critères de l’annexe°2, partie°2, ch.°6A003, let.°b, ch.°4, OCB |
+| ex 8525 89<br>ex 9006 30 | Appareils de prise de vue qui remplissent les critères de l’annexe 2, partie 2, ch. 6A003, let. b, ch. 4, OCB |
 | ex 8529 90<br>ex 8542 39<br>ex 9006 91<br>ex 9013 80<br>ex 9025 80<br>ex 9025 90<br>ex 9026 80<br>ex 9026 90<br>ex 9027 50<br>ex 9032 10 | Capteurs optiques, comme suit:a. tubes intensificateurs d’image et leurs composants spécialement conçus, comme suit:1. tubes intensificateurs d’image présentant les caractéristiques suivantes:– une réponse de crête dans la gamme de longueurs d’onde supérieure à 400 nm mais non supérieure à 1050 nm– une plaque à microcanaux pour l’amplification électronique de l’image, présentant un espacement des trous (espacement centre à centre) inférieur à 25 μm– disposant:1. d’une photocathode S-20, S-25 ou multialcaline, ou2. d’une photocathode GaAs ou GaInAs,2. plaques à microcanaux spécialement conçues présentant l’ensemble des caractéristiques suivantes:– 15 000 tubes creux ou plus par plaque– espacement des trous (espacement entre les centres) de moins de 25 μm;b. matériels d’imagerie à vision directe opérant dans le spectre visible ou l’infrarouge et comportant des tubes intensificateurs d’image présentant les caractéristiques du tube intensificateur d’image visé dans ce contrôle. |
 | ex 9006 30 | Appareils de prise de vue aérienne |
 | ex 9013 20<br>ex 9013 80<br>ex 9013 90<br>ex 9015 10<br>ex 9015 80<br>ex 9015 90<br>ex 9031 80<br>ex 9031 90<br>ex 9033 | Télémètres laser aéroportés |
@@ -772,6 +772,6 @@ Annexe 8
 [^50]: RS 946.202.1
 [^51]: RS 514.511
 [^52]: RS 946.202.1. L’annexe 3 peut être consultée sur le site du SECO: www.seco.admin.ch > Economie extérieure et Coopération économique > Contrôles à l’exportation et sanctions > Produits industriels et biens militaires spécifiques > Bases légales et listes des biens.
-[^53]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2024/422 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
-[^54]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2025/41 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
-[^55]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2024/177 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
+[^53]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2025/222 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
+[^54]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2025/222 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
+[^55]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2025/261 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
