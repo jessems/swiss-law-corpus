@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "413.630"
 title: "Verordnung über die Abschlüsse an der Fachmaturitätsschule Basel-Stadt"
 lang: "de"
-version: "2024-08-12"
-source: "https://www.lexfind.ch/tolv/245219/de"
+version: "2025-04-24"
+source: "https://www.lexfind.ch/tolv/251840/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4126"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Abschlussverordnung FMS
 
 Verordnung über die Abschlüsse an der Fachmaturitätsschule Basel-Stadt
 (Abschlussverordnung FMS)
-Vom 5. April 2005 (Stand 12. August 2024)
+Vom 5. April 2005 (Stand 24. April 2025)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf § 74 des Schulgesetzes vom 4. April 1929 1), auf Antrag des Erziehungsrates,
 beschliesst:
@@ -218,7 +218,7 @@ aus dem arithmetischen Mittel der Erfahrungsnote und der Prüfungsnote des betre
 2
 Für die geprüften Fächerkombinationen wird im Fachmittelschulausweis eine Note pro Fächerkombination eingetragen.
 3
-Die geprüften Fächer und Fächerkombinationen werden im Fachmittelschulausweis gekennzeichnet.
+…*
 1
 
 3
@@ -244,7 +244,8 @@ bzw. ,75, wird auf die nächste halbe bzw. ganze Note aufgerundet.
 
 Noten der nicht geprüften Fächer im Fachmittelschulausweis
 
-Die Leistungsbewertungen der nur in der 1. und/oder 2. Klasse besuchten, nicht geprüften Promotionsfächer werden im Fachmittelschulausweis nicht eingetragen.
+Die Leistungsbewertungen der nur in der 1. und/oder 2. Klasse besuchten, nicht geprüften Promotionsfächer werden mit Ausnahme des Fachs Informatik in der 2. Klasse im Fachmittelschulausweis
+nicht eingetragen. *
 2
 Alle Promotionsfächer der 3. Klasse, die nicht geprüft werden, werden im Fachmittelschulausweis
 eingetragen.
@@ -479,12 +480,20 @@ e)
 die Abschlussnoten der berufsfeldbezogenen Fächer,
 f)
 den Titel und die Note der selbstständigen Arbeit,
-g)
+g) *
+den Ausweis von weiteren Leistungen:
+1. *
+Informatik (2. Klasse),
+2. *
 die Besonderen Schulanlässe (Projektwoche, Kulturprojekt, Studienreise) mit Prädikat,
-h) *
+3. *
 die Bestätigung der absolvierten allgemeinen Praxiswochen,
-i)
+4. *
 die Bestätigung des berufsfeldbezogenen Praktikums,
+h) *
+…
+i) *
+…
 j)
 das Ausstellungsdatum des Fachmittelschulausweises,
 k)
@@ -510,17 +519,32 @@ f)
 den Titel und die Note der selbstständigen Arbeit,
 g)
 den Titel und die Note der Fachmaturitätsarbeit,
-h)
+h) *
+den Ausweis von weiteren Leistungen:
+1. *
+Informatik (2. Klasse),
+2. *
 die Besonderen Schulanlässe (Projektwoche, Kulturprojekt, Studienreise) mit Prädikat,
-i) *
+3. *
 die Bestätigung der absolvierten allgemeinen Praxiswochen,
+4. *
+die Bestätigung des berufsfeldbezogenen Praktikums,
+i) *
+…
 j) *
 die Bestätigung und Beurteilung der absolvierten zusätzlichen Leistungen,
 k) *
 …
+7
+
+Abschlussverordnung FMS
+
 l)
-das Ausstellungsdatum der Fachmaturität,
 m)
+
+413.630
+
+das Ausstellungsdatum der Fachmaturität,
 die Unterschriften der Vorsteherin bzw. des Vorstehers des Erziehungsdepartementes und
 der Rektorin oder des Rektors der Fachmaturitätsschule.
 
@@ -529,12 +553,6 @@ V. Rechtsmittel
 Gegen Verfügungen der Prüfungsleitung und der Abschlusskonferenz bzw. der Fachmaturitätskonferenz kann nach den allgemeinen Bestimmungen an die zuständige Departementsvorsteherin bzw. den
 zuständigen Departementsvorsteher rekurriert werden. *
 1
-
-7
-
-Abschlussverordnung FMS
-
-413.630
 
 VI. Schluss- und Übergangsbestimmungen
 § 31
@@ -1035,7 +1053,7 @@ KB 29.05.2021
 
 Anhang 413.630
 
-eingefügt
+aufgehoben
 
 KB 29.05.2021
 
@@ -1060,29 +1078,179 @@ Fundstelle
 
 Anhang 413.630
 
+eingefügt
+
+KB 29.05.2021
+
+25.05.2021
+
+14.08.2023
+
+Anhang 413.630
+
+eingefügt
+
+KB 29.05.2021
+
+25.05.2021
+
+14.08.2023
+
+Anhang 413.630
+
+eingefügt
+
+KB 29.05.2021
+
+15.04.2025
+
+24.04.2025
+
+§ 13 Abs. 3
+
 aufgehoben
 
-KB 29.05.2021
+KB 19.04.2025
 
-25.05.2021
+15.04.2025
 
-14.08.2023
+24.04.2025
 
-Anhang 413.630
+§ 15 Abs. 1
+
+geändert
+
+KB 19.04.2025
+
+15.04.2025
+
+24.04.2025
+
+§ 28 Abs. 1, lit. g)
+
+geändert
+
+KB 19.04.2025
+
+15.04.2025
+
+24.04.2025
+
+§ 28 Abs. 1, lit. g), 1.
 
 eingefügt
 
-KB 29.05.2021
+KB 19.04.2025
 
-25.05.2021
+15.04.2025
 
-14.08.2023
+24.04.2025
 
-Anhang 413.630
+§ 28 Abs. 1, lit. g), 2.
 
 eingefügt
 
-KB 29.05.2021
+KB 19.04.2025
+
+15.04.2025
+
+24.04.2025
+
+§ 28 Abs. 1, lit. g), 3.
+
+eingefügt
+
+KB 19.04.2025
+
+15.04.2025
+
+24.04.2025
+
+§ 28 Abs. 1, lit. g), 4.
+
+eingefügt
+
+KB 19.04.2025
+
+15.04.2025
+
+24.04.2025
+
+§ 28 Abs. 1, lit. h)
+
+aufgehoben
+
+KB 19.04.2025
+
+15.04.2025
+
+24.04.2025
+
+§ 28 Abs. 1, lit. i)
+
+aufgehoben
+
+KB 19.04.2025
+
+15.04.2025
+
+24.04.2025
+
+§ 29 Abs. 1, lit. h)
+
+geändert
+
+KB 19.04.2025
+
+15.04.2025
+
+24.04.2025
+
+§ 29 Abs. 1, lit. h), 1.
+
+eingefügt
+
+KB 19.04.2025
+
+15.04.2025
+
+24.04.2025
+
+§ 29 Abs. 1, lit. h), 2.
+
+eingefügt
+
+KB 19.04.2025
+
+15.04.2025
+
+24.04.2025
+
+§ 29 Abs. 1, lit. h), 3.
+
+eingefügt
+
+KB 19.04.2025
+
+15.04.2025
+
+24.04.2025
+
+§ 29 Abs. 1, lit. h), 4.
+
+eingefügt
+
+KB 19.04.2025
+
+15.04.2025
+
+24.04.2025
+
+§ 29 Abs. 1, lit. i)
+
+aufgehoben
+
+KB 19.04.2025
 
 10
 
@@ -1261,6 +1429,16 @@ geändert
 
 KB 29.05.2021
 
+§ 13 Abs. 3
+
+15.04.2025
+
+24.04.2025
+
+aufgehoben
+
+KB 19.04.2025
+
 § 14
 
 25.05.2021
@@ -1270,6 +1448,16 @@ KB 29.05.2021
 Titel geändert
 
 KB 29.05.2021
+
+§ 15 Abs. 1
+
+15.04.2025
+
+24.04.2025
+
+geändert
+
+KB 19.04.2025
 
 § 16
 
@@ -1481,6 +1669,56 @@ geändert
 
 KB 29.05.2021
 
+§ 28 Abs. 1, lit. g)
+
+15.04.2025
+
+24.04.2025
+
+geändert
+
+KB 19.04.2025
+
+§ 28 Abs. 1, lit. g), 1.
+
+15.04.2025
+
+24.04.2025
+
+eingefügt
+
+KB 19.04.2025
+
+§ 28 Abs. 1, lit. g), 2.
+
+15.04.2025
+
+24.04.2025
+
+eingefügt
+
+KB 19.04.2025
+
+§ 28 Abs. 1, lit. g), 3.
+
+15.04.2025
+
+24.04.2025
+
+eingefügt
+
+KB 19.04.2025
+
+§ 28 Abs. 1, lit. g), 4.
+
+15.04.2025
+
+24.04.2025
+
+eingefügt
+
+KB 19.04.2025
+
 § 28 Abs. 1, lit. h)
 
 25.05.2021
@@ -1490,6 +1728,41 @@ KB 29.05.2021
 geändert
 
 KB 29.05.2021
+
+§ 28 Abs. 1, lit. h)
+
+15.04.2025
+
+24.04.2025
+
+aufgehoben
+
+KB 19.04.2025
+
+11
+
+413.630
+
+Abschlussverordnung FMS
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+§ 28 Abs. 1, lit. i)
+
+15.04.2025
+
+24.04.2025
+
+aufgehoben
+
+KB 19.04.2025
 
 § 29 Abs. 1
 
@@ -1501,6 +1774,56 @@ geändert
 
 KB 29.05.2021
 
+§ 29 Abs. 1, lit. h)
+
+15.04.2025
+
+24.04.2025
+
+geändert
+
+KB 19.04.2025
+
+§ 29 Abs. 1, lit. h), 1.
+
+15.04.2025
+
+24.04.2025
+
+eingefügt
+
+KB 19.04.2025
+
+§ 29 Abs. 1, lit. h), 2.
+
+15.04.2025
+
+24.04.2025
+
+eingefügt
+
+KB 19.04.2025
+
+§ 29 Abs. 1, lit. h), 3.
+
+15.04.2025
+
+24.04.2025
+
+eingefügt
+
+KB 19.04.2025
+
+§ 29 Abs. 1, lit. h), 4.
+
+15.04.2025
+
+24.04.2025
+
+eingefügt
+
+KB 19.04.2025
+
 § 29 Abs. 1, lit. i)
 
 25.05.2021
@@ -1510,6 +1833,16 @@ KB 29.05.2021
 geändert
 
 KB 29.05.2021
+
+§ 29 Abs. 1, lit. i)
+
+15.04.2025
+
+24.04.2025
+
+aufgehoben
+
+KB 19.04.2025
 
 § 29 Abs. 1, lit. j)
 
@@ -1570,21 +1903,6 @@ Anhang 413.630
 eingefügt
 
 KB 29.05.2021
-
-11
-
-413.630
-
-Abschlussverordnung FMS
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
 
 Anhang 413.630
 
