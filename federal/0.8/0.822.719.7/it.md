@@ -4,8 +4,8 @@ sr: "0.822.719.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/1976/689_689_689"
 title: "Convenzione n. 87 del 9 luglio 1948 concernente la libertà sindacale e la protezione del diritto sindacale"
 lang: "it"
-version: "2024-10-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/689_689_689/20241008/it/xml/fedlex-data-admin-ch-eli-cc-1976-689_689_689-20241008-it-xml-3.xml"
+version: "2025-04-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/689_689_689/20250429/it/xml/fedlex-data-admin-ch-eli-cc-1976-689_689_689-20250429-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -17,15 +17,9 @@ Traduzione
 
 Convenzione n. 87<br>concernente la libertà sindacale e la protezione <br>del diritto sindacale
 
-Conchiusa in San Francisco il 9 luglio 1948
+Conchiusa in San Francisco il 9 luglio 1948<br>Approvata dall’Assemblea federale il 26 novembre 1974[^1]<br>Ratificata dalla Svizzera con strumento depositato il 25 marzo 1975<br>Entrata in vigore per la Svizzera il 25 marzo 1976
 
-Approvata dall’Assemblea federale il 26 novembre 1974[^1]
-
-Ratificata dalla Svizzera con strumento depositato il 25 marzo 1975
-
-Entrata in vigore per la Svizzera il 25 marzo 1976
-
-(Stato 8 ottobre 2024)
+(Stato 29 aprile 2025)
 
 La Conferenza internazionale dell’Organizzazione internazionale del Lavoro,
 
@@ -184,9 +178,9 @@ Le versioni francese e inglese del testo della presente convenzione fanno parime
 
 *(Seguono le firme)*
 
-Campo d’applicazione l’8 ottobre 2024, complemento
+Campo d’applicazione il 29 aprile 2025
 
-| Stati partecipanti | Ratifica Adesione (A) Dichiarazione<br>di successione (S) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione<br>di successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Albania | 3 giugno | 1957 | 3 giugno | 1958 |
 | Algeria | 19 ottobre | 1962 S | 19 ottobre | 1962 |
@@ -253,7 +247,7 @@ Campo d’applicazione l’8 ottobre 2024, complemento
 | Polinesia francese | 19 marzo | 1954 | 19 marzo | 1954 |
 | Riunione | 27 aprile | 1955 | 27 aprile | 1955 |
 | St. Pierre e Miquelon | 19 marzo | 1954 | 19 marzo | 1954 |
-| Territori Australi e Antartici Francesi | 13 marzo | 1990 | 13 marzo | 1990 |
+| Territori Australi e Antartici <br> Francesi | 13 marzo | 1990 | 13 marzo | 1990 |
 | Gabon | 14 ottobre | 1960 S | 14 ottobre | 1960 |
 | Gambia | 4 settembre | 2000 | 4 settembre | 2001 |
 | Georgia | 3 agosto | 1999 | 3 agosto | 2000 |
@@ -275,6 +269,7 @@ Campo d’applicazione l’8 ottobre 2024, complemento
 | Iraq | 1° giugno | 2018 | 1° giugno | 2019 |
 | Irlanda | 4 giugno | 1955 | 4 giugno | 1956 |
 | Islanda | 19 agosto | 1950 | 19 agosto | 1951 |
+| Isole Salomone | 13 aprile | 2012 | 13 aprile | 2013 |
 | Israele | 28 gennaio | 1957 | 28 gennaio | 1958 |
 | Italia | 13 maggio | 1958 | 13 maggio | 1959 |
 | Kazakstan | 13 dicembre | 2000 | 13 dicembre | 2001 |
@@ -309,7 +304,7 @@ Campo d’applicazione l’8 ottobre 2024, complemento
 | Paesi Bassi | 7 marzo | 1950 | 7 marzo | 1951 |
 | Aruba | 1° gennaio | 1986 | 1° gennaio | 1986 |
 | Curaçao | 25 giugno | 1951 | 25 giugno | 1951 |
-| Parte caraibica (Bonaire, Sant’Eustachio e Saba) | 25 giugno | 1951 | 25 giugno | 1951 |
+| Parte caraibica (Bonaire, <br> Sant’Eustachio e Saba) | 25 giugno | 1951 | 25 giugno | 1951 |
 | Sint Maarten | 25 giugno | 1951 | 25 giugno | 1951 |
 | Pakistan | 14 febbraio | 1951 | 14 febbraio | 1952 |
 | Panama | 3 giugno | 1958 | 3 giugno | 1959 |
@@ -345,6 +340,7 @@ Campo d’applicazione l’8 ottobre 2024, complemento
 | Siria | 26 luglio | 1960 S | 26 luglio | 1961 |
 | Slovacchia | 1° gennaio | 1993 S | 1° gennaio | 1993 |
 | Slovenia | 29 maggio | 1992 S | 29 maggio | 1992 |
+| Somalia | 20 marzo | 2014 | 20 marzo | 2015 |
 | Spagna | 20 aprile | 1977 | 20 aprile | 1978 |
 | Sri Lanka | 15 settembre | 1995 | 15 settembre | 1996 |
 | Sudafrica | 19 febbraio | 1996 | 19 febbraio | 1997 |
@@ -364,12 +360,13 @@ Campo d’applicazione l’8 ottobre 2024, complemento
 | Uganda | 2 giugno | 2006 | 2 giugno | 2007 |
 | Ungheria | 6 giugno | 1957 | 6 giugno | 1958 |
 | Uruguay | 18 marzo | 1954 | 18 marzo | 1955 |
+| Uzbekistan | 12 dicembre | 2016 | 12 dicembre | 2016 |
 | Vanuatu | 28 agosto | 2006 | 28 agosto | 2007 |
 | Venezuela | 20 settembre | 1982 | 20 settembre | 1983 |
 | Yemen | 29 luglio | 1976 | 29 luglio | 1977 |
 | Zambia | 2 settembre | 1996 | 2 settembre | 1997 |
 | Zimbabwe | 9 aprile | 2003 | 9 aprile | 2004 |
-| * Riserve e dichiarazioniLe riserve e dichiarazioni non sono pubblicate nella RU. I testi francese e inglese possono essere consultati sul sito internet dell’Organizzazione internazionale del lavoro: www.ilo.org/ilolex/french/convdisp1.htm oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> Dal 15 ott. 1963 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 6 giu. 1997, la Convenzione è applicabile anche alla RAS Hong Kong dal 1° lug. 1997.<sup>b</sup> La ratificazione non si applica nell’Irlanda del nord. |  |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francese e inglese possono essere consultati sul sito internet dell’Organizzazione internazionale del lavoro: www.ilo.org/ilolex/french/convdisp1.htm oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> Dal 15 ott. 1963 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 6 giu. 1997, la Convenzione è applicabile anche alla RAS Hong Kong dal 1° lug. 1997.<sup>b</sup> La ratificazione non si applica nell’Irlanda del nord. |  |  |  |  |
 
 [^1]: Art. 1 cpv. 1 lett. a del DF del 26 nov. 1974 (RU 1976 687).
 [^2]: RS 0.820.1

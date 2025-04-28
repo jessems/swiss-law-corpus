@@ -4,8 +4,8 @@ sr: "0.822.719.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/1976/689_689_689"
 title: "Übereinkommen Nr. 87 vom 9. Juli 1948 über die Vereinigungsfreiheit und den Schutz des Vereinigungsrechtes"
 lang: "de"
-version: "2024-10-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/689_689_689/20241008/de/xml/fedlex-data-admin-ch-eli-cc-1976-689_689_689-20241008-de-xml-3.xml"
+version: "2025-04-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/689_689_689/20250429/de/xml/fedlex-data-admin-ch-eli-cc-1976-689_689_689-20250429-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 25. März 1975
 
 In Kraft getreten für die Schweiz am 25. März 1976
 
-(Stand am 8. Oktober 2024)
+(Stand am 29. April 2025)
 
 Die Allgemeine Konferenz der Internationalen Arbeitsorganisation,
 
@@ -184,7 +184,7 @@ Der französische und der englische Wortlaut dieses Übereinkommens sind in glei
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 8. Oktober 2024
+Geltungsbereich am 29. April 2025
 
 | Vertragsstaaten | Ratifikation <br>Beitritt (B) <br>Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -319,6 +319,7 @@ Geltungsbereich am 8. Oktober 2024
 | Ruanda | 8. November | 1988 | 8. November | 1989 |
 | Rumänien | 28. Mai | 1957 | 28. Mai | 1958 |
 | Russland | 10. August | 1956 | 10. August | 1957 |
+| Salomoninseln | 13. April | 2012 | 13. April | 2013 |
 | Sambia | 2. September | 1996 | 2. September | 1997 |
 | Samoa | 30. Juni | 2008 | 30. Juni | 2009 |
 | San Marino | 19. Dezember | 1986 | 19. Dezember | 1987 |
@@ -332,6 +333,7 @@ Geltungsbereich am 8. Oktober 2024
 | Simbabwe | 9. April | 2003 | 9. April | 2004 |
 | Slowakei | 1. Januar | 1993 N | 1. Januar | 1993 |
 | Slowenien | 29. Mai | 1992 N | 29. Mai | 1992 |
+| Somalia | 20. März | 2014 | 20. März | 2015 |
 | Spanien | 20. April | 1977 | 20. April | 1978 |
 | Sri Lanka | 15. September | 1995 | 15. September | 1996 |
 | St. Kitts und Nevis | 25. August | 2000 | 25. August | 2001 |
@@ -355,6 +357,7 @@ Geltungsbereich am 8. Oktober 2024
 | Ukraine | 14. September | 1956 | 14. September | 1957 |
 | Ungarn | 6. Juni | 1957 | 6. Juni | 1958 |
 | Uruguay | 18. März | 1954 | 18. März | 1955 |
+| Usbekistan | 12. Dezember | 2016 | 12. Dezember | 2016 |
 | Vanuatu | 28. August | 2006 | 28. August | 2007 |
 | Venezuela | 20. September | 1982 | 20. September | 1983 |
 | Vereinigtes Königreich <sup>b</sup> | 27. Juni | 1949 | 4. Juli | 1950 |
