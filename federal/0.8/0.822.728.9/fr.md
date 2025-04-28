@@ -4,8 +4,8 @@ sr: "0.822.728.9"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/686"
 title: "Convention n<sup>o</sup> 189 du 16 juin 2011 concernant le travail décent des travailleuses et travailleurs domestiques (avec recommandation)"
 lang: "fr"
-version: "2024-10-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/686/20241010/fr/xml/fedlex-data-admin-ch-eli-cc-2015-686-20241010-fr-xml-1.xml"
+version: "2025-04-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/686/20250429/fr/xml/fedlex-data-admin-ch-eli-cc-2015-686-20250429-fr-xml.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 12 novembre 2014
 
 Entrée en vigueur pour la Suisse le 12 novembre 2015
 
-(État le 10 octobre 2024)
+(État le 29 avril 2025)
 
 La Conférence générale de l’Organisation internationale du Travail,
 
@@ -254,11 +254,11 @@ Les versions française et anglaise du texte de la présente Convention font ég
 
 La Conférence générale de l’Organisation internationale du Travail,
 
-convoquée à Genève par le Conseil d’administration du Bureau international du Travail, et s’y étant réunie le 1<sup>er</sup> juin 2011, en sa centième;
+convoquée à Genève par le Conseil d’administration du Bureau international du Travail, et s’y étant réunie le 1<sup>er</sup> juin 2011, en sa centième,
 
-après avoir adopté la convention sur les travailleuses et travailleurs domestiques, 2011;
+après avoir adopté la convention sur les travailleuses et travailleurs domestiques, 2011,
 
-après avoir décidé d’adopter diverses propositions relatives au travail décent pour les travailleurs domestiques, question qui constitue le quatrième point à l’ordre du jour de la session;
+après avoir décidé d’adopter diverses propositions relatives au travail décent pour les travailleurs domestiques, question qui constitue le quatrième point à l’ordre du jour de la session,
 
 après avoir décidé que ces propositions prendraient la forme d’une recommandation complétant la convention sur les travailleuses et travailleurs domestiques, 2011,
 
@@ -390,7 +390,7 @@ c) le taux auquel les heures de disponibilité devraient être rémunérées.
   - a) d’adopter pour le personnel diplomatique des politiques et des codes de conduite destinés à prévenir la violation des droits des travailleurs domestiques;
   - b) de coopérer entre eux aux niveaux bilatéral, régional et multilatéral pour aborder la question des pratiques abusives à l’encontre des travailleurs domestiques et prévenir ces pratiques.
 
-Champ d’application le 10 octobre 2024
+Champ d’application le 29 avril 2025
 
 | États parties | Ratification<br>Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -420,6 +420,7 @@ Champ d’application le 10 octobre 2024
 | Mexique | 3 juillet | 2020 | 3 juillet | 2021 |
 | Namibie | 9 septembre | 2020 A | 9 septembre | 2020 |
 | Nicaragua | 10 janvier | 2013 | 10 janvier | 2014 |
+| Norvège | 8 juillet | 2021 | 8 juillet | 2022 |
 | Panama | 11 juin | 2015 | 11 juin | 2016 |
 | Paraguay | 7 mai | 2013 | 7 mai | 2014 |
 | Pérou | 26 novembre | 2018 | 26 novembre | 2019 |
@@ -427,6 +428,7 @@ Champ d’application le 10 octobre 2024
 | Portugal | 17 juillet | 2015 | 17 juillet | 2016 |
 | République dominicaine | 15 mai | 2015 | 15 mai | 2016 |
 | Seychelles | 22 janvier | 2024 | 22 février | 2025 |
+| Sierra Leone | 25 août | 2021 | 25 août | 2022 |
 | Suède | 4 avril | 2019 | 4 avril | 2020 |
 | Suisse | 12 novembre | 2014 | 12 novembre | 2015 |
 | Uruguay | 14 juin | 2012 | 5 septembre | 2013 |
