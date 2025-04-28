@@ -4,8 +4,8 @@ sr: "0.193.211"
 eli: "https://fedlex.data.admin.ch/eli/cc/18/517_433_502"
 title: "Konvention vom 29. Juli 1899 für die friedliche Regelung internationaler Streitigkeiten (mit Schlussprotokoll)"
 lang: "de"
-version: "2015-10-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/18/517_433_502/20151029/de/xml/fedlex-data-admin-ch-eli-cc-18-517_433_502-20151029-de-xml-2.xml"
+version: "2025-04-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/18/517_433_502/20250429/de/xml/fedlex-data-admin-ch-eli-cc-18-517_433_502-20250429-de-xml.xml"
 format: "akn"
 ---
 
@@ -13,13 +13,13 @@ format: "akn"
 
 BS **11** 189; BBl **1900** III 1
 
-Übersetzung*[^1]*
+Übersetzung
 
-Konvention<br>für die friedliche Regelung internationaler Streitigkeiten**<sup>[^2]</sup>**
+Konvention<br>für die friedliche Regelung internationaler Streitigkeiten<sup>[^1]</sup>
 
-Abgeschlossen im Haag am 29. Juli 1899 <br>Von der Bundesversammlung genehmigt am 10. Dezember 1900[^3] <br>Schweizerische Ratifikationsurkunde hinterlegt am 29. Dezember 1900 <br>In Kraft getreten für die Schweiz am 29. Dezember 1900
+Abgeschlossen im Haag am 29. Juli 1899 <br>Von der Bundesversammlung genehmigt am 10. Dezember 1900[^2] <br>Schweizerische Ratifikationsurkunde hinterlegt am 29. Dezember 1900 <br>In Kraft getreten für die Schweiz am 29. Dezember 1900
 
-(Stand am 29. Oktober 2015)
+(Stand am 29. April 2025)
 
 Seine Majestät der Kaiser von Deutschland, König von Preussen; Seine Majestät der Kaiser von Österreich, König von Böhmen usw. und Apostolischer König von<br>Ungarn; Seine Majestät der König der Belgier; Seine Majestät der Kaiser von<br>China; Seine Majestät der König von Dänemark; Seine Majestät der König von Spanien und in Seinem Namen Ihre Majestät die Königin-Regentin des König-<br>reiches; der Präsident der Vereinigten Staaten von Amerika; der Präsident der<br>Vereinigten Staaten von Mexiko; der Präsident der Französischen Republik; Ihre Majestät die Königin des Vereinigten Königreichs von Grossbritannien und Irland, Kaiserin von Indien; Seine Majestät der König der Hellenen; Seine Majestät der König von Italien; Seine Majestät der Kaiser von Japan; Seine Königliche Hoheit der Grossherzog von Luxemburg, Herzog zu Nassau; Seine Hoheit der Fürst von Montenegro; Ihre Majestät die Königin der Niederlande; Seine Kaiserliche<br>Majestät der Schah von Persien; Seine Majestät der König von Portugal und<br>Algarbien usw.; Seine Majestät der König von Rumänien; Seine Majestät der Kaiser aller Reussen; Seine Majestät der König von Serbien; Seine Majestät der König von Siam; Seine Majestät der König von Schweden und Norwegen; der Schweizerische Bundesrat; Seine Majestät der Kaiser der Osmanen und Seine Königliche Hoheit der Fürst von Bulgarien,
 
@@ -53,7 +53,7 @@ Um in den internationalen Beziehungen die Anwendung von Gewalt so weit als mögl
 
 ###### Art. 2
 
-Die Vertragsmächte verpflichten sich, in Fällen schwerer Meinungsverschiedenheit oder von Konflikten[^4], bevor sie zu den Waffen greifen, die guten Dienste oder die Vermittlung einer oder mehrerer befreundeten Mächte anzurufen, insoweit die Umstände es gestatten.
+Die Vertragsmächte verpflichten sich, in Fällen schwerer Meinungsverschiedenheit oder von Konflikten[^3], bevor sie zu den Waffen greifen, die guten Dienste oder die Vermittlung einer oder mehrerer befreundeten Mächte anzurufen, insoweit die Umstände es gestatten.
 
 ###### Art. 3
 
@@ -423,11 +423,12 @@ Ausgefertigt am neunundzwanzigsten Juli eintausendachthundertneunundneunzig in D
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 29. Oktober 2015
+Geltungsbereich am 29. April 2025
 
 | Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Argentinien | 15. Juni | 1907 B | 15. Juni | 1907 |
+| Armenien | 23. April | 2025 B | 23. April | 2025 |
 | Äthiopien | 30. Juli | 2003 B | 30. Juli | 2003 |
 | Australien | 1. April | 1960 B | 1. April | 1960 |
 | Belarus | 4. Juni | 1962 B | 4. Juni | 1962 |
@@ -467,7 +468,6 @@ Geltungsbereich am 29. Oktober 2015
 | Libanon | 14. Februar | 1968 B | 14. Februar | 1968 |
 | Luxemburg | 12. Juli | 1901 | 12. Juli | 1901 |
 | Mauritius | 3. August | 1970 N | 12. März | 1968 |
-| Mazedonien | 19. Dezember | 2000 | 17. November | 1991 |
 | Mexiko | 17. April | 1901 | 17. April | 1901 |
 | Montenegro | 1. März | 2007 N | 3. Juni | 2006 |
 | Neuseeland | 10. Februar | 1959 B | 10. Februar | 1959 |
@@ -475,8 +475,9 @@ Geltungsbereich am 29. Oktober 2015
 | Niederlande | 4. September | 1900 | 4. September | 1900 |
 | Aruba | 4. September | 1900 | 4. September | 1900 |
 | Curaçao | 4. September | 1900 | 4. September | 1900 |
-| Karibische Gebiete (Bonaire, Sint Eustatius und Saba) | 4. September | 1900 | 4. September | 1900 |
+| Karibische Gebiete Bonaire, <br> (Sint Eustatius und Saba) | 4. September | 1900 | 4. September | 1900 |
 | Sint Maarten | 4. September | 1900 | 4. September | 1900 |
+| Nordmazedonien | 19. Dezember | 2000 | 17. November | 1991 |
 | Norwegen | 4. September | 1900 | 4. September | 1900 |
 | Österreich | 4. September | 1900 | 4. September | 1900 |
 | Pakistan | 5. August | 1950 B | 5. August | 1950 |
@@ -503,38 +504,7 @@ Geltungsbereich am 29. Oktober 2015
 | Vereinigte Staaten* | 4. September | 1900 | 4. September | 1900 |
 | Vereinigtes Königreich | 4. September | 1900 | 4. September | 1900 |
 | Vietnam | 29. Dezember | 2011 B | 29. Dezember | 2011 |
-| * Vorbehalte und Erklärungen siehe hiernach. |  |  |  |  |
-
-Vorbehalte und Erklärungen
-
-Rumänien
-
-«Die königliche Regierung von Rumänien, vollkommen einverstanden mit dem Prinzip des *fakultativen S*chiedswesens, dessen ganze Bedeutung in den internationalen Beziehungen sie wohl schätzt, erklärt indessen, durch Artikel 15[^5] nicht die Verpflichtung einzugehen, in allen dort vorgesehenen Fällen eine Schiedsgerichtsbarkeit anzuerkennen, und sie glaubt, diesbezüglich ausdrückliche Vorbehalte anbringen zu müssen.
-
-Sie kann daher diesem Artikel nur unter diesem Vorbehalt zustimmen.»
-
-«Die königliche Regierung von Rumänien erklärt, dem Artikel 16[^6] nur beipflichten zu können unter dem ausdrücklichen, im Protokoll festgehaltenen Vorbehalt, dass sie entschlossen ist, in keinem Fall eine internationale Schiedsgerichtsbarkeit anzunehmen in Anständen und Streitigkeiten, die vor dem Abschluss dieser Konvention entstanden sind.»
-
-«Die königliche Regierung von Rumänien erklärt, dass sie durch die Annahme von Artikel 18[^7] der Konvention keinerlei Verpflichtung übernehmen will in Bezug auf die obligatorische Schiedsgerichtsbarkeit.»
-
-Serbien
-
-«Im Namen der königlichen Regierung von Serbien haben wir die Ehre zu erklären, dass unsere Zustimmung zum Grundsatz der guten Dienste und der Vermittlung nicht bedeutet, dass wir den nicht am Streite beteiligten Staaten das Recht zuerkennen, diese Mittel anders anzuwenden als mit der äussersten Zurückhaltung, die die heikle Natur dieser Schritte erheischt.
-
-Wir werden die guten Dienste und die Vermittlung nur unter der Bedingung gelten lassen, dass ihnen voll und uneingeschränkt der Charakter eines rein freundschaftlichen Ratschlages gewahrt bleibt, und wir könnten sie nie unter Formen oder Umständen annehmen, die ihnen den Charakter einer Intervention verleihen könnten.»
-
-Türkei
-
-«Die ottomanische Delegation, in der Erwägung, dass die Arbeiten der Konferenz ein Werk hoher Loyalität und Humanität gewesen sind, das einzig bestimmt ist, unter Wahrung der Interessen und Rechte des Einzelnen den allgemeinen Frieden zu stärken, erklärt im Namen ihrer Regierung dem Entwurf in seiner Gesamtheit, so wie er eben angenommen wurde, beizupflichten unter folgenden Bedingungen:
-
-- 1. Es wird in aller Form festgestellt, dass die Anrufung der guten Dienste, der Vermittlung, der Untersuchungskommissionen und des Schiedswesens rein fakultativ ist und nie und in keinem Falle den Charakter von etwas Verbindlichem annehmen oder in eine Intervention umgestaltet werden kann.
-- 2. Die kaiserliche Regierung wird selbst zu beurteilen haben, in welchen Fällen ihre Interessen ihr gestatten, diese Mittel gelten zu lassen, ohne dass ihr Verzicht darauf oder ihre Weigerung, diese Mittel anzurufen, von den Vertragsstaaten als unfreundlicher Akt ausgelegt werden kann.
-
-Es ist selbstverständlich, dass die erwähnten Mittel in gar keinem Fall in Fragen der inneren Ordnung zur Anwendung kommen können.»
-
-Vereinigte Staaten von Amerika
-
-«Nichts von dem, was in dieser Konvention enthalten ist, kann dahin ausgelegt werden, dass die Vereinigten Staaten verpflichtet wären, ihre überlieferte Politik zu verlassen, die darin besteht, dass sie sich jeder Intervention, jeder Anmassung und jeder Einmischung in politische Fragen oder in die innere Politik oder Verwaltung jedes andern Staates enthalten. Es ist ebenso wohlverstanden, dass nichts in der Konvention dahin ausgelegt werden kann, dass sich für die Vereinigten Staaten daraus die Aufgabe ihrer überlieferten Haltung gegenüber den rein amerikanischen Fragen ergeben müsste.»
+| * Vorbehalte und Erklärungen.<br>Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die englischen Texte können auf der Internetseite des Depositars, des Ministeriums für Auswärtige Angelegenheiten des Königreichs der Niederlande: <br>https://treatydatabase.overheid.nl/en/Treaty/Details/002330 eingesehen oder bei der Direktion für Völkerrecht (DV), Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
 
 Schlussprotokoll
 
@@ -550,18 +520,18 @@ Die nachgenannten Mächte haben an der Konferenz teilgenommen, für welche sie f
 
 In einer Reihe von Sitzungen, abgehalten vom 18. Mai bis zum 29. Juli 1899, in denen die vorhin genannten Delegierten unablässig von dem Wunsche beseelt waren, in möglichst vollkommenem Masse das edelmütige Ziel des hohen Urhebers der Konferenz und die Absichten ihrer Regierungen zu verwirklichen, hat die Konferenz den Text der nachstehend aufgezählten, diesem Akt angefügten Konventionen und Erklärungen festgestellt, um sie den Bevollmächtigten zur Unterzeichnung vorzulegen:
 
-- I. *Konvention*für die friedliche Regelung internationaler Streitigkeiten[^8];
-- II. *Konvention*betreffend die Gesetze und Gebräuche des Landkrieges[^9];
-- III. *Konvention*betreffend die Anwendung der Grundsätze der Genfer Konvention vom 22. August 1864[^10] auf den Seekrieg;
+- I. *Konvention*für die friedliche Regelung internationaler Streitigkeiten[^4];
+- II. *Konvention*betreffend die Gesetze und Gebräuche des Landkrieges[^5];
+- III. *Konvention*betreffend die Anwendung der Grundsätze der Genfer Konvention vom 22. August 1864[^6] auf den Seekrieg;
 - IV.
   drei *Erklärungen* betreffend:
-  - 1. das Verbot, Geschosse oder Explosivstoffe aus Luftballons oder auf ähnliche andere neue Art zu werfen[^11];
-  - 2. das Verbot, Geschosse zu verwenden, deren einziger Zweck ist, erstickende oder giftige Gase zu verbreiten[^12];
-  - 3. das Verbot, Geschosse zu verwenden, die sich leicht im menschlichen Körper ausbreiten oder platt drücken[^13], wie Kugeln mit hartem Mantel, welcher den Kern nicht ganz umhüllt oder mit Einschnitten versehen ist.
+  - 1. das Verbot, Geschosse oder Explosivstoffe aus Luftballons oder auf ähnliche andere neue Art zu werfen[^7];
+  - 2. das Verbot, Geschosse zu verwenden, deren einziger Zweck ist, erstickende oder giftige Gase zu verbreiten[^8];
+  - 3. das Verbot, Geschosse zu verwenden, die sich leicht im menschlichen Körper ausbreiten oder platt drücken[^9], wie Kugeln mit hartem Mantel, welcher den Kern nicht ganz umhüllt oder mit Einschnitten versehen ist.
 
 Diese Konventionen und Erklärungen bilden ebenso viele getrennte Akte. Diese Akte tragen das Datum des heutigen Tages und können bis zum 31. Dezember 1899 von den Bevollmächtigten der auf der internationalen Friedenskonferenz im Haag vertretenen Staaten unterzeichnet werden.
 
-Demselben Verlangen gehorchend, hat die Konferenz einstimmig folgende *Resolu**t**i**on* angenommen:
+Demselben Verlangen gehorchend, hat die Konferenz einstimmig folgende *Resolu**tion* angenommen:
 
 Die Konferenz ist der Ansicht, dass die Beschränkung der gegenwärtig die Welt bedrückenden Militärlasten im hohen Masse wünschenswert ist für die Förderung des materiellen und sittlichen Wohles der Menschheit.
 
@@ -585,16 +555,12 @@ Ausgefertigt Im Haag, am neunundzwanzigsten Juli eintausendachthundertneunundneu
 
 (Es folgen die Unterschriften)
 
-[^1]: Der Originaltext findet sich unter der gleichen Nummer in der französischen Ausgabe dieser Sammlung.
-[^2]: Dieses Abkommen gilt für die Schweiz nur noch für die Beziehungen zu jenen Vertragsmächten, die dem Abk. vom 18. Okt. 1907 zur friedlichen Erledigung internationaler Streitfälle (SR 0.193.212 Art. 91) nicht angehören. Siehe die Liste der Vertragsstaaten am Schluss der vorliegenden Konvention.
-[^3]: Ziff. I 1 des BB vom 10. Dez. 1900 (AS 18 448)
-[^4]: Berichtigung der in der AS veröffentlichten Übersetzung gemäss Originaltext.
-[^5]: Es handelt sich um Art. 15 des Entwurfes. In der endgültigen Fassung (hiervor) ist es Art. 16.
-[^6]: Es handelt sich um Art. 16 des Entwurfes. In der endgültigen Fassung (hiervor) ist es Art. 17.
-[^7]: Es handelt sich um Art. 18 des Entwurfes. In der endgültigen Fassung (hiervor) ist es Art. 19.
-[^8]: Siehe hiervor.
-[^9]: SR 0.515.111
-[^10]: [BS 11 516]
-[^11]: [BS 18 540]
-[^12]: SR 0.515.102
-[^13]: SR 0.515.103
+[^1]: Dieses Abkommen gilt für die Schweiz nur noch für die Beziehungen zu jenen Vertragsmächten, die dem Abk. vom 18. Okt. 1907 zur friedlichen Erledigung internationaler Streitfälle (SR 0.193.212 Art. 91) nicht angehören. Siehe die Liste der Vertragsstaaten am Schluss der vorliegenden Konvention.
+[^2]: Ziff. I 1 des BB vom 10. Dez. 1900 (AS 18 448)
+[^3]: Berichtigung der in der AS veröffentlichten Übersetzung gemäss Originaltext.
+[^4]: Siehe hiervor.
+[^5]: SR 0.515.111
+[^6]: [BS 11 516]
+[^7]: [BS 18 540]
+[^8]: SR 0.515.102
+[^9]: SR 0.515.103
