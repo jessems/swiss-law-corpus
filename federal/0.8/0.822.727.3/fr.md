@@ -4,8 +4,8 @@ sr: "0.822.727.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/2224_2224_2224"
 title: "Convention n<sup>o</sup> 173 du 25 juin 1992 concernant la protection des créances des travailleurs en cas d'insolvabilité de leur employeur"
 lang: "fr"
-version: "2012-10-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2224_2224_2224/20121024/fr/xml/fedlex-data-admin-ch-eli-cc-1996-2224_2224_2224-20121024-fr-xml-2.xml"
+version: "2025-04-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2224_2224_2224/20250429/fr/xml/fedlex-data-admin-ch-eli-cc-1996-2224_2224_2224-20250429-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -17,29 +17,23 @@ Texte original
 
 Convention n<sup>o</sup> 173<br>concernant la protection des créances des travailleurs en <br>cas d’insolvabilité de leur employeur
 
-Conclue à Genève le 25 juin 1992
+Conclue à Genève le 25 juin 1992<br>Approuvée par l’Assemblée fédérale le 1<sup>er</sup> décembre 1994[^1]<br>Instrument de ratification déposé par la Suisse le 16 juin 1995<br>Entrée en vigueur pour la Suisse le 16 juin 1996
 
-Approuvée par l’Assemblée fédérale le 1<sup>er</sup> décembre 1994[^1]
-
-Instrument de ratification déposé par la Suisse le 16 juin 1995
-
-Entrée en vigueur pour la Suisse le 16 juin 1996
-
-(Etat le 24 octobre 2012)
+(État le 29 avril 2025)
 
 La Conférence générale de l’Organisation internationale du Travail,
 
-Convoquée à Genève par le Conseil d’administration du Bureau international du Travail, et s’y étant réunie le 3 juin 1992 en sa soixante-dix-neuvième session;
+convoquée à Genève par le Conseil d’administration du Bureau international du Travail, et s’y étant réunie le 3 juin 1992 en sa soixante-dix-neuvième session,
 
-Soulignant l’importance de la protection des créances des travailleurs en cas d’insolvabilité de leur employeur et rappelant les dispositions y relatives de l’art. 11 de la convention sur la protection du salaire, 1949, et de l’art. 11 de la convention sur la réparation des accidents du travail, 1925[^2];
+soulignant l’importance de la protection des créances des travailleurs en cas d’insolvabilité de leur employeur et rappelant les dispositions y relatives de l’art. 11 de la convention sur la protection du salaire, 1949, et de l’art. 11 de la convention sur la réparation des accidents du travail, 1925[^2],
 
-Notant que, depuis l’adoption de la convention sur la protection du salaire, 1949, une plus grande importance a été accordée au redressement des entreprises insolvables et que, compte tenu des conséquences sociales et économiques de l’insolvabilité, des efforts devraient être faits autant que possible pour redresser les entreprises et sauvegarder l’emploi;
+notant que, depuis l’adoption de la convention sur la protection du salaire, 1949, une plus grande importance a été accordée au redressement des entreprises insolvables et que, compte tenu des conséquences sociales et économiques de l’insolvabilité, des efforts devraient être faits autant que possible pour redresser les entreprises et sauvegarder l’emploi,
 
-Notant que, depuis l’adoption desdites normes, d’importants développements ont eu lieu dans la législation et la pratique de nombreux Membres dans le sens d’une amélioration de la protection des créances des travailleurs en cas d’insolvabilité de leur employeur, et considérant qu’il serait opportun que la Conférence adopte de nouvelles normes relatives aux créances des travailleurs;
+aotant que, depuis l’adoption desdites normes, d’importants développements ont eu lieu dans la législation et la pratique de nombreux Membres dans le sens d’une amélioration de la protection des créances des travailleurs en cas d’insolvabilité de leur employeur, et considérant qu’il serait opportun que la Conférence adopte de nouvelles normes relatives aux créances des travailleurs,
 
-Après avoir décidé d’adopter diverses propositions relatives à la protection des créances des travailleurs en cas d’insolvabilité de leur employeur, question qui constitue le quatrième point à l’ordre du jour de la session;
+après avoir décidé d’adopter diverses propositions relatives à la protection des créances des travailleurs en cas d’insolvabilité de leur employeur, question qui constitue le quatrième point à l’ordre du jour de la session,
 
-Après avoir décidé que ces propositions prendraient la forme d’une convention internationale,
+après avoir décidé que ces propositions prendraient la forme d’une convention internationale,
 
 adopte, ce vingt-troisième jour de juin mil neuf cent quatre-vingt-douze, la convention ci-après, qui sera dénommée Convention sur la protection des créances des travailleurs en cas d’insolvabilité de leur employeur, 1992.
 
@@ -110,9 +104,9 @@ Le privilège doit porter au moins sur les créances des travailleurs:
 
 ###### Art. 8
 
-<sup>1.</sup> La législation nationale doit placer les créances des travailleurs à un rang de privilège plus élevé que la plupart des autres créances privilégiées, et en particulier celles de l’Etat et de la sécurité sociale.
+<sup>1.</sup> La législation nationale doit placer les créances des travailleurs à un rang de privilège plus élevé que la plupart des autres créances privilégiées, et en particulier celles de l’État et de la sécurité sociale.
 
-<sup>2.</sup> Toutefois, lorsque les créances des travailleurs sont protégées par une institution de garantie conformément à la partie III de la présente convention, les créances ainsi protégées peuvent être placées à un rang de privilège moins élevé que celles de l’Etat et de la sécurité sociale.
+<sup>2.</sup> Toutefois, lorsque les créances des travailleurs sont protégées par une institution de garantie conformément à la partie III de la présente convention, les créances ainsi protégées peuvent être placées à un rang de privilège moins élevé que celles de l’État et de la sécurité sociale.
 
 # Partie III Protection des créances des travailleurs par une institution de garantie
 
@@ -204,9 +198,9 @@ Les versions française et anglaise du texte de la présente convention font ég
 
 (Suivent les signatures)
 
-Champ d’application le 24 octobre 2012
+Champ d’application le 29 avril 2025
 
-| Etats parties | Ratification |  | Entrée en vigueur |  |
+| États parties | Ratification |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Albanie* | 3 février | 2005 | 3 février | 2006 |
 | Arménie* | 18 mai | 2005 | 18 mai | 2006 |
@@ -221,6 +215,7 @@ Champ d’application le 24 octobre 2012
 | Lituanie* | 26 septembre | 1994 | 26 septembre | 1995 |
 | Madagascar* | 3 juin | 1998 | 3 juin | 1999 |
 | Mexique* | 24 septembre | 1993 | 8 juin | 1995 |
+| Portugal | 8 novembre | 2012 | 8 novembre | 2013 |
 | Russie* | 20 août | 2012 | 20 août | 2013 |
 | Slovaquie* | 24 septembre | 1998 | 24 septembre | 1999 |
 | Slovénie* | 8 mai | 2001 | 8 mai | 2002 |
@@ -228,11 +223,11 @@ Champ d’application le 24 octobre 2012
 | Tchad* | 15 décembre | 2000 | 15 décembre | 2001 |
 | Ukraine* | 1<sup>er</sup> mars | 2006 | 1<sup>er</sup> mars | 2007 |
 | Zambie* | 25 mai | 1998 | 25 mai | 1999 |
-| * | Réserves et déclarations.<br>Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation internationale du travail: www.ilo.org/dyn/normlex/fr ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |
+| * Réserves et déclarations.Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation internationale du travail: www.ilo.org/dyn/normlex/fr ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
 
-# Réserves et déclarations
+# Déclarations
 
-Suisse**[^6]**
+Suisse[^6]
 
 La ratification est assortie d’une déclaration, aux termes de laquelle la Suisse accepte les parties II et III de la convention et entend faire usage de la possibilité d’exclusion prévue au titre de l’art. 4, par. 2 et 3, de la convention.
 

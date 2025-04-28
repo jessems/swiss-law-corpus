@@ -4,34 +4,28 @@ sr: "0.822.727.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/2224_2224_2224"
 title: "Convenzione n. 173 del 25 giugno 1992 concernente la protezione dei crediti dei lavoratori in caso d'insolvenza del loro datore di lavoro"
 lang: "it"
-version: "2012-10-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2224_2224_2224/20121024/it/xml/fedlex-data-admin-ch-eli-cc-1996-2224_2224_2224-20121024-it-xml-2.xml"
+version: "2025-04-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2224_2224_2224/20250429/it/xml/fedlex-data-admin-ch-eli-cc-1996-2224_2224_2224-20250429-it-xml-1.xml"
 format: "akn"
 ---
-
-Traduzione*[^1]*
 
 0.822.727.3
 
 RU **1996** 2224; FF **1994** III 433
 
+Traduzione
+
 Convenzione n. 173<br>concernente la protezione dei crediti<br>dei lavoratori in caso d’insolvenza<br>del loro datore di lavoro
 
-Conclusa a Ginevra il 25 giugno 1992
+Conclusa a Ginevra il 25 giugno 1992<br>Approvata dall’Assemblea federale il 1° dicembre 1994[^1]<br>Istrumento di ratificazione depositato dalla Svizzera il 16 giugno 1995<br>Entrata in vigore per la Svizzera il 16 giugno 1996
 
-Approvata dall’Assemblea federale il 1° dicembre 1994[^2]
-
-Istrumento di ratificazione depositato dalla Svizzera il 16 giugno 1995
-
-Entrata in vigore per la Svizzera il 16 giugno 1996
-
-(Stato 24 ottobre 2012)
+(Stato 29 aprile 2025)
 
 La Conferenza dell’Organizzazione internazionale del Lavoro,
 
 convocata a Ginevra dal Consiglio d’amministrazione dell’Ufficio internazionale del Lavoro ed essendosivi riunita il 3 giugno 1992 nella sua settantanovesima sessione:
 
-sottolineando l’importanza della protezione dei crediti dei lavoratori in caso d’insolvenza del loro datore di lavoro e ricordando le disposizioni relative dell’articolo 11 della convenzione sulla protezione del salario, 1949, e l’articolo 11 della convenzione sulla riparazione degli infortuni sul lavoro, 1925[^3];
+sottolineando l’importanza della protezione dei crediti dei lavoratori in caso d’insolvenza del loro datore di lavoro e ricordando le disposizioni relative dell’articolo 11 della convenzione sulla protezione del salario, 1949, e l’articolo 11 della convenzione sulla riparazione degli infortuni sul lavoro, 1925[^2];
 
 notando che, dall’adozione della convenzione sulla protezione del salario, 1949, è stata data una maggiore importanza al risanamento finanziario delle imprese insolvibili e che, tenuto conto delle conseguenze sociali ed economiche dell’insolvenza, dovrebbero essere fatti sforzi, nella misura del possibile, per risanare finanziariamente le imprese e salvaguardare l’impiego;
 
@@ -65,7 +59,7 @@ Le disposizioni della presente convenzione devono essere applicate per via legis
 
 <sup>3.</sup> Qualsiasi Membro che accetta gli obblighi delle due parti della presente convenzione può, previa consultazione delle organizzazioni più rappresentative dei datori di lavoro e dei lavoratori, limitare l’applicazione della parte III a determinate categorie di lavoratori e a determinati settori economici; questa limitazione deve essere specificata nella dichiarazione d’accettazione.
 
-<sup>4.</sup> Qualsiasi Membro che ha limitato la sua accettazione degli obblighi della parte III, giusta il paragrafo precedente, deve, nel primo rapporto che sottopone conformemente all’articolo 22 della Costituzione dell’Organizzazione internazionale del Lavoro[^4], dare le ragioni per le quali ha limitato la sua accettazione. Nei rapporti ulteriori, deve fornire informazioni relative all’eventuale estensione della protezione che risulta dalla parte III della convenzione ad altre categorie di lavoratori o ad altri settori economici.
+<sup>4.</sup> Qualsiasi Membro che ha limitato la sua accettazione degli obblighi della parte III, giusta il paragrafo precedente, deve, nel primo rapporto che sottopone conformemente all’articolo 22 della Costituzione dell’Organizzazione internazionale del Lavoro[^3], dare le ragioni per le quali ha limitato la sua accettazione. Nei rapporti ulteriori, deve fornire informazioni relative all’eventuale estensione della protezione che risulta dalla parte III della convenzione ad altre categorie di lavoratori o ad altri settori economici.
 
 <sup>5.</sup> Qualsiasi Membro che ha accettato gli obblighi delle parti II e III della presente convenzione può, previa consultazione delle organizzazioni più rappresentative di datori di lavoro e di lavoratori, escludere dall’applicazione della parte II i crediti protetti in virtù della parte III.
 
@@ -79,7 +73,7 @@ Le disposizioni della presente convenzione devono essere applicate per via legis
 
 <sup>2.</sup> L’autorità competente può, previa consultazione delle organizzazioni più rappresentative di datori di lavoro e di lavoratori, escludere dalla parte II o dalla parte III, o dalle due parti della presente convenzione, determinate categorie di lavoratori, in particolare gli agenti pubblici, a causa della natura particolare del loro rapporto d’impiego, o se vi sono altre garanzie che offrono loro una protezione equivalente a quella risultante dalla convenzione.
 
-<sup>3.</sup> Qualsiasi Membro che si prevale delle eccezioni previste nel paragrafo precedente deve, nei suoi rapporti ai sensi dell’articolo 22 della Costituzione dell’Organizzazione internazionale del Lavoro[^5], fornire informazioni sulle eccezioni e darne le ragioni.
+<sup>3.</sup> Qualsiasi Membro che si prevale delle eccezioni previste nel paragrafo precedente deve, nei suoi rapporti ai sensi dell’articolo 22 della Costituzione dell’Organizzazione internazionale del Lavoro[^4], fornire informazioni sulle eccezioni e darne le ragioni.
 
 # Parte II Protezione dei crediti dei lavoratori per mezzo di un privilegio
 
@@ -181,7 +175,7 @@ Le ratifiche formali della presente convenzione sono comunicate al Direttore gen
 
 ###### Art. 19
 
-Il Direttore generale dell’Ufficio internazionale del Lavoro comunica al Segretario generale delle Nazioni Unite, ai fini della registrazione, conformemente all’articolo 102 della Carta delle Nazioni Unite[^6], informazioni complete in merito a tutte le ratifiche e a tutti gli atti di denuncia che ha registrato conformemente agli articoli precedenti.
+Il Direttore generale dell’Ufficio internazionale del Lavoro comunica al Segretario generale delle Nazioni Unite, ai fini della registrazione, conformemente all’articolo 102 della Carta delle Nazioni Unite[^5], informazioni complete in merito a tutte le ratifiche e a tutti gli atti di denuncia che ha registrato conformemente agli articoli precedenti.
 
 ###### Art. 20
 
@@ -204,7 +198,7 @@ Le versioni francese e inglese della presente convenzione fanno egualmente fede.
 
 (Seguono le firme)
 
-Campo d’applicazione il 24 ottobre 2012
+Campo d’applicazione il 29 aprile 2025
 
 | Stati partecipanti | Ratifica |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -221,6 +215,7 @@ Campo d’applicazione il 24 ottobre 2012
 | Lituania* | 26 settembre | 1994 | 26 settembre | 1995 |
 | Madagascar* | 3 giugno | 1998 | 3 giugno | 1999 |
 | Messico* | 24 settembre | 1993 | 8 giugno | 1995 |
+| Portogallo | 8 novembre | 2012 | 8 novembre | 2013 |
 | Russia* | 20 agosto | 2012 | 20 agosto | 2013 |
 | Slovacchia* | 24 settembre | 1998 | 24 settembre | 1999 |
 | Slovenia* | 8 maggio | 2001 | 8 maggio | 2002 |
@@ -228,18 +223,17 @@ Campo d’applicazione il 24 ottobre 2012
 | Svizzera* | 16 giugno | 1995 | 16 giugno | 1996 |
 | Ucraina* | 1° marzo | 2006 | 1° marzo | 2007 |
 | Zambia* | 25 maggio | 1998 | 25 maggio | 1999 |
-| * | Riserve e dichiarazioni.<br>Le riserve e dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. <br>Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione internazionale del lavoro: www.ilo.org/dyn/normlex/fr oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |
+| * Riserve e dichiarazioni.<br>Le riserve e dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. <br>Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione internazionale del lavoro: www.ilo.org/dyn/normlex/fr oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
 
 # Dichiarazioni
 
-Svizzera**[^7]**
+Svizzera[^6]
 
 La ratifica è corredata da una dichiarazione, secondo la quale la Svizzera accetta le parti II e III della convenzione e intende fare uso della possibilità d’esclusione prevista dall’articolo 4 paragrafi 2 e 3 della Convenzione.
 
-[^1]: 1 Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della presente Raccolta
-[^2]: Art. 1 cpv. 1 del DF del 1° dic. 1994 (RU 1996 2223).
-[^3]: RS 0.832.27
+[^1]: Art. 1 cpv. 1 del DF del 1° dic. 1994 (RU 1996 2223).
+[^2]: RS 0.832.27
+[^3]: RS 0.820.1
 [^4]: RS 0.820.1
-[^5]: RS 0.820.1
-[^6]: RS 0.120
-[^7]: Art. 1 cpv. 2 del DF del 1° dic. 1994 (RU 1996 2223).
+[^5]: RS 0.120
+[^6]: Art. 1 cpv. 2 del DF del 1° dic. 1994 (RU 1996 2223).

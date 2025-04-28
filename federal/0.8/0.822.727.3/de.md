@@ -4,8 +4,8 @@ sr: "0.822.727.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/2224_2224_2224"
 title: "Übereinkommen Nr. 173 vom 25. Juni 1992 über den Schutz der Forderungen der Arbeitnehmer bei Zahlungsunfähigkeit ihres Arbeitgebers"
 lang: "de"
-version: "2012-10-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2224_2224_2224/20121024/de/xml/fedlex-data-admin-ch-eli-cc-1996-2224_2224_2224-20121024-de-xml-2.xml"
+version: "2025-04-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2224_2224_2224/20250429/de/xml/fedlex-data-admin-ch-eli-cc-1996-2224_2224_2224-20250429-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,19 +13,19 @@ format: "akn"
 
 AS**1996**2224; BBl**1994** III 488
 
-Übersetzung*[^1]*
+Übersetzung
 
 Übereinkommen Nr. 173 <br>über den Schutz der Forderungen<br>der Arbeitnehmer bei Zahlungsunfähigkeit<br>ihres Arbeitgebers
 
-Abgeschlossen in Genf am 25. Juni 1992 <br>Von der Bundesversammlung genehmigt am 1. Dezember 1994[^2] <br>Schweizerische Ratifikationsurkunde hinterlegt am 16. Juni 1995 <br>In Kraft getreten für die Schweiz am 16. Juni 1996
+Abgeschlossen in Genf am 25. Juni 1992 <br>Von der Bundesversammlung genehmigt am 1. Dezember 1994[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 16. Juni 1995 <br>In Kraft getreten für die Schweiz am 16. Juni 1996
 
-(Stand am 24. Oktober 2012)
+(Stand am 29. April 2025)
 
 Die Allgemeine Konferenz der Internationalen Arbeitsorganisation,
 
 die vom Verwaltungsrat des Internationalen Arbeitsamtes nach Genf einberufen wurde und am 3. Juni 1992 zu ihrer neunundsiebzigsten Tagung zusammengetreten ist,
 
-unterstreicht die Bedeutung des Schutzes der Forderungen der Arbeitnehmer bei Zahlungsunfähigkeit ihres Arbeitgebers und verweist auf die einschlägigen Bestimmungen des Artikels 11 des Übereinkommens über den Lohnschutz, 1949, und des Artikels 11 des Übereinkommens über die Entschädigung bei Betriebsunfällen, 1925[^3],
+unterstreicht die Bedeutung des Schutzes der Forderungen der Arbeitnehmer bei Zahlungsunfähigkeit ihres Arbeitgebers und verweist auf die einschlägigen Bestimmungen des Artikels 11 des Übereinkommens über den Lohnschutz, 1949, und des Artikels 11 des Übereinkommens über die Entschädigung bei Betriebsunfällen, 1925[^2],
 
 stellt fest, dass seit der Annahme des Übereinkommens über den Lohnschutz, 1949, grösseres Gewicht auf die Sanierung zahlungsunfähiger Unternehmen gelegt worden ist und dass wegen der sozialen und wirtschaftlichen Folgen der Zahlungsunfähigkeit nach Möglichkeit Anstrengungen unternommen werden sollten, um die Unternehmen zu sanieren und die Beschäftigung zu sichern,
 
@@ -59,7 +59,7 @@ Die Bestimmungen dieses Übereinkommens sind durch die Gesetzgebung oder durch a
 
 <sup>3.</sup> Ein Mitglied, das die Verpflichtungen aus beiden Teilen dieses Übereinkommens übernimmt, kann nach Anhörung der massgebenden Verbände der Arbeitgeber und der Arbeitnehmer die Anwendung des Teils III auf bestimmte Arbeitnehmergruppen und auf bestimmte Wirtschaftszweige beschränken. Diese Beschränkungen sind in der Annahmeerklärung anzugeben.
 
-<sup>4.</sup> Ein Mitglied, das die Verpflichtungen aus Teil III gemäss Absatz 3 beschränkt übernommen hat, hat in seinem ersten Bericht, den es gemäss Artikel 22 der Verfassung der Internationalen Arbeitsorganisation[^4] vorlegt, die Gründe für diese Beschränkung anzugeben. In seinen nachfolgenden Berichten hat es Auskunft über eine Ausdehnung des sich aus Teil III dieses Übereinkommens ergebenden Schutzes auf weitere Arbeitnehmergruppen oder weitere Wirtschaftszweige zu erteilen.
+<sup>4.</sup> Ein Mitglied, das die Verpflichtungen aus Teil III gemäss Absatz 3 beschränkt übernommen hat, hat in seinem ersten Bericht, den es gemäss Artikel 22 der Verfassung der Internationalen Arbeitsorganisation[^3] vorlegt, die Gründe für diese Beschränkung anzugeben. In seinen nachfolgenden Berichten hat es Auskunft über eine Ausdehnung des sich aus Teil III dieses Übereinkommens ergebenden Schutzes auf weitere Arbeitnehmergruppen oder weitere Wirtschaftszweige zu erteilen.
 
 <sup>5.</sup> Ein Mitglied, das die Verpflichtungen aus Teil II und Teil III dieses Übereinkommens übernommen hat, kann nach Anhörung der massgebenden Verbände der Arbeitgeber und der Arbeitnehmer die gemäss Teil III geschützten Forderungen von der Anwendung des Teils II ausnehmen.
 
@@ -73,7 +73,7 @@ Die Bestimmungen dieses Übereinkommens sind durch die Gesetzgebung oder durch a
 
 <sup>2.</sup> Die zuständige Stelle kann nach Anhörung der massgebenden Verbände der Arbeitgeber und der Arbeitnehmer bestimmte Gruppen von Arbeitnehmern, insbesondere die öffentlich Bediensteten, von Teil II, Teil III oder beiden Teilen dieses Übereinkommens ausnehmen, wegen der besonderen Art ihres Arbeitsverhältnisses oder wenn andere Garantien bestehen, die ihnen einen Schutz bieten, der dem des Übereinkommens gleichkommt.
 
-<sup>3.</sup> Ein Mitglied, das die in Absatz 2 vorgesehenen Ausnahmen für sich in Anspruch nimmt, hat in seinen Berichten gemäss Artikel 22 der Verfassung der Internationalen Arbeitsorganisation[^5] Auskunft über diese Ausnahmen zu erteilen und sie zu begründen.
+<sup>3.</sup> Ein Mitglied, das die in Absatz 2 vorgesehenen Ausnahmen für sich in Anspruch nimmt, hat in seinen Berichten gemäss Artikel 22 der Verfassung der Internationalen Arbeitsorganisation[^4] Auskunft über diese Ausnahmen zu erteilen und sie zu begründen.
 
 # Teil II Schutz der Forderungen der Arbeitnehmer durch ein Vorrecht
 
@@ -175,7 +175,7 @@ Die förmlichen Ratifikationen dieses Übereinkommens sind dem Generaldirektor d
 
 ###### Art. 19
 
-Der Generaldirektor des Internationalen Arbeitsamtes übermittelt dem Generalsekretär der Vereinten Nationen zur Eintragung nach Artikel 102 der Charta der Vereinten Nationen[^6] vollständige Auskünfte über alle von ihm nach Massgabe der vorausgehenden Artikel eingetragenen Ratifikationen und Kündigungen.
+Der Generaldirektor des Internationalen Arbeitsamtes übermittelt dem Generalsekretär der Vereinten Nationen zur Eintragung nach Artikel 102 der Charta der Vereinten Nationen[^5] vollständige Auskünfte über alle von ihm nach Massgabe der vorausgehenden Artikel eingetragenen Ratifikationen und Kündigungen.
 
 ###### Art. 20
 
@@ -198,7 +198,7 @@ Der französische und der englische Wortlaut dieses Übereinkommens sind in glei
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 24. Oktober 2012
+Geltungsbereich am 29. April 2025
 
 | Vertragsstaaten | Ratifikation |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -214,6 +214,7 @@ Geltungsbereich am 24. Oktober 2012
 | Madagaskar* | 3. Juni | 1998 | 3. Juni | 1999 |
 | Mexiko* | 24. September | 1993 | 8. Juni | 1995 |
 | Österreich* | 20. Dezember | 1996 | 20. Dezember | 1997 |
+| Portugal | 8. November | 2012 | 8. November | 2013 |
 | Russland* | 20. August | 2012 | 20. August | 2013 |
 | Sambia* | 25. Mai | 1998 | 25. Mai | 1999 |
 | Schweiz* | 16. Juni | 1995 | 16. Juni | 1996 |
@@ -222,19 +223,17 @@ Geltungsbereich am 24. Oktober 2012
 | Spanien* | 16. Mai | 1995 | 16. Mai | 1996 |
 | Tschad* | 15. Dezember | 2000 | 15. Dezember | 2001 |
 | Ukraine* | 1. März | 2006 | 1. März | 2007 |
-| * | Vorbehalte und Erklärungen. |  |  |  |
-|  | Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Internationalen Arbeitsorganisation: www.ilo.org/dyn/normlex/fr eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |
+| * Vorbehalte und Erklärungen.<br>Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Internationalen Arbeitsorganisation: www.ilo.org > Français > Normes du travail > NORMLEX > Instruments > Conventions et recommandations à jour eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
 
 # Erklärungen
 
-Schweiz**[^7]**
+Schweiz[^6]
 
 Die Ratifikation wird begleitet von einer Erklärung, wonach die Schweiz die Teile II und III des Übereinkommens annimmt und beabsichtigt, von der Möglichkeit des in Artikel 4 Absätze 2 und 3 des Übereinkommens vorgesehenen Ausschlusses Gebrauch zu machen.
 
-[^1]: Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
-[^2]: Art. 1 Abs. 1 des BB vom 1. Dez. 1994 (AS 1996 2223).
-[^3]: SR 0.832.27
+[^1]: Art. 1 Abs. 1 des BB vom 1. Dez. 1994 (AS 1996 2223).
+[^2]: SR 0.832.27
+[^3]: SR 0.820.1
 [^4]: SR 0.820.1
-[^5]: SR 0.820.1
-[^6]: SR 0.120
-[^7]: Art. 1 Abs. 2 des BB vom 1. Dez. 1994 (AS 1996 2223)
+[^5]: SR 0.120
+[^6]: Art. 1 Abs. 2 des BB vom 1. Dez. 1994 (AS 1996 2223)
