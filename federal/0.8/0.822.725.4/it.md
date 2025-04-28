@@ -4,8 +4,8 @@ sr: "0.822.725.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/1984/1279_1279_1279"
 title: "Convenzione n. 154 del 19 giugno 1981 concernente la promozione della negoziazione collettiva"
 lang: "it"
-version: "2020-07-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1279_1279_1279/20200715/it/xml/fedlex-data-admin-ch-eli-cc-1984-1279_1279_1279-20200715-it-xml-5.xml"
+version: "2025-04-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1279_1279_1279/20250429/it/xml/fedlex-data-admin-ch-eli-cc-1984-1279_1279_1279-20250429-it-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convenzione n. 154<br>concernente la promozione della negoziazione collettiva
 
 Conchiusa a Ginevra il 19 giugno 1981<br>Approvata dall’Assemblea federale il 19 settembre 1983[^1]<br>Ratificata con strumento depositato dalla Svizzera il 16 novembre 1983<br>Entrata in vigore per la Svizzera il 16 novembre 1984
 
-(Stato 15 luglio 2020)
+(Stato 29 aprile 2025)
 
 La Conferenza generale dell’Organizzazione Internazionale del Lavoro,
 
@@ -148,7 +148,7 @@ Ove la Conferenza adottasse una nuova Convenzione che comporti una revisione tot
 
 Le versioni francese e inglese della presente Convenzione fanno egualmente fede.
 
-Campo d’applicazione il 15 luglio 2020
+Campo d’applicazione il 29 aprile 2025
 
 | Stati partecipanti | Ratifica |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -166,6 +166,7 @@ Campo d’applicazione il 15 luglio 2020
 | Ceca, Repubblica | 6 dicembre | 2017 | 6 dicembre | 2018 |
 | Cipro | 16 gennaio | 1989 | 16 gennaio | 1990 |
 | Colombia | 8 dicembre | 2000 | 8 dicembre | 2001 |
+| El Salvador | 7 giugno | 2022 | 7 giugno | 2023 |
 | Finlandia | 9 febbraio | 1983 | 9 febbraio | 1984 |
 | Gabon | 6 dicembre | 1988 | 6 dicembre | 1989 |
 | Grecia | 17 settembre | 1996 | 17 settembre | 1997 |
