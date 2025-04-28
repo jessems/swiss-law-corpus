@@ -4,8 +4,8 @@ sr: "0.822.722.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/528"
 title: "Convention n<sup>o</sup> 122 du 9 juillet 1964 sur la politique de l'emploi, 1964"
 lang: "fr"
-version: "2025-02-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/528/20250205/fr/xml/fedlex-data-admin-ch-eli-cc-2013-528-20250205-fr-xml.xml"
+version: "2025-04-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/528/20250429/fr/xml/fedlex-data-admin-ch-eli-cc-2013-528-20250429-fr-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convention n<sup>o</sup> 122 <br>sur la politique de l’emploi, 1964
 
 Conclue à Genève le 9 juillet 1964<br>Approuvée par l’Assemblée fédérale le 28 septembre 2012[^1]<br>Instrument de ratification déposé par la Suisse le 11 février 2013<br>Entrée en vigueur pour la Suisse le 11 février 2014
 
-(État le 5 février 2025)
+(État le 29 avril 2025)
 
 La Conférence générale de l’Organisation internationale du Travail,
 
@@ -115,9 +115,9 @@ Les versions française et anglaise du texte de la présente convention font ég
 
 (Suivent les signatures)
 
-Champ d’application le 5 février 2025
+Champ d’application le 29 avril 2025
 
-| États parties | Ratification |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Albanie | 7 janvier | 2009 | 7 janvier | 2010 |
 | Algérie | 12 juin | 1969 | 12 juin | 1970 |
@@ -178,6 +178,7 @@ Champ d’application le 5 février 2025
 | Liban | 1<sup>er</sup> juin | 1977 | 1<sup>er</sup> juin | 1978 |
 | Libye | 27 mai | 1971 | 27 mai | 1972 |
 | Lituanie | 3 mars | 2004 | 3 mars | 2005 |
+| Luxembourg | 18 mars | 2021 | 18 mars | 2022 |
 | Macédoine du Nord | 17 novembre | 1991 | 17 novembre | 1992 |
 | Madagascar | 21 novembre | 1966 | 21 novembre | 1967 |
 | Mali | 12 avril | 2016 | 12 avril | 2017 |

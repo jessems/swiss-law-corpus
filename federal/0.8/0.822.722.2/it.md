@@ -4,8 +4,8 @@ sr: "0.822.722.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/528"
 title: "Convenzione n. 122 del 9 luglio 1964 sulla politica dell'impiego, 1964"
 lang: "it"
-version: "2025-02-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/528/20250205/it/xml/fedlex-data-admin-ch-eli-cc-2013-528-20250205-it-xml.xml"
+version: "2025-04-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/528/20250429/it/xml/fedlex-data-admin-ch-eli-cc-2013-528-20250429-it-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convenzione n. 122 <br>sulla politica dell’impiego, 1964
 
 Conclusa a Ginevra il 9 luglio 1964<br>Approvata dall’Assemblea federale il 28 settembre 2012[^1]<br>Strumento di ratifica depositato dalla Svizzera l’11 febbraio 2013<br>Entrata in vigore per la Svizzera l’11 febbraio 2014
 
-(Stato 5 febbraio 2025)
+(Stato 29 aprile 2025)
 
 La Conferenza generale dell’Organizzazione internazionale del lavoro,
 
@@ -115,7 +115,7 @@ Il testo francese e il testo inglese della presente Convenzione fanno ugualmente
 
 (Seguono le firme)
 
-Campo d’applicazione il 5 febbraio 2025
+Campo d’applicazione il 29 aprile 2025
 
 | Stati partecipanti | Ratifica<br>Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -180,6 +180,7 @@ Campo d’applicazione il 5 febbraio 2025
 | Libano | 1° giugno | 1977 | 1° giugno | 1978 |
 | Libia | 27 maggio | 1971 | 27 maggio | 1972 |
 | Lituania | 3 marzo | 2004 | 3 marzo | 2005 |
+| Lussemburgo | 18 marzo | 2021 | 18 marzo | 2022 |
 | Macedonia del Nord | 17 novembre | 1991 | 17 novembre | 1992 |
 | Madagascar | 21 novembre | 1966 | 21 novembre | 1967 |
 | Mali | 12 aprile | 2016 | 12 aprile | 2017 |
