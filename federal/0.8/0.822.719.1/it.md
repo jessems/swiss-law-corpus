@@ -4,8 +4,8 @@ sr: "0.822.719.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1950/737_761_730"
 title: "Convenzione n. 81 dell'11 luglio 1947 concernente l'ispezione del lavoro nell'industria e nel commercio"
 lang: "it"
-version: "2023-08-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1950/737_761_730/20230830/it/xml/fedlex-data-admin-ch-eli-cc-1950-737_761_730-20230830-it-xml-4.xml"
+version: "2025-04-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1950/737_761_730/20250429/it/xml/fedlex-data-admin-ch-eli-cc-1950-737_761_730-20250429-it-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convenzione n. 81<br>concernente l’ispezione del lavoro nell’industria<br>e 
 
 Adottata a Ginevra l’11 luglio 1947<br>Approvata dall’Assemblea federale il 16 giugno 1949[^1]<br>Strumenti di ratifica depositati dalla Svizzera il 13 luglio 1949<br>Entrata in vigore per la Svizzera il 13 luglio 1950[^2]
 
-(Stato 30 agosto 2023)
+(Stato 29 aprile 2025)
 
 # Parte I Ispezione del Lavoro nell’Industria
 
@@ -314,9 +314,9 @@ I testi francese e inglese della presente convenzione fanno parimente fede.
 
 (Seguono le firme)
 
-Campo d’applicazione il 30 agosto 2023
+Campo d’applicazione il 29 aprile 2025
 
-| Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica <br>Adesione (A)<br>Dichiarazione di <br>successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Albania | 18 agosto | 2004 | 18 agosto | 2005 |
 | Algeria | 19 ottobre | 1962 S | 19 ottobre | 1962 |
@@ -370,6 +370,7 @@ Campo d’applicazione il 30 agosto 2023
 | Estonia | 1° febbraio | 2005 | 1° febbraio | 2006 |
 | Eswatini | 5 giugno | 1981 | 5 giugno | 1982 |
 | Figi | 28 maggio | 2008 | 28 maggio | 2009 |
+| Filippine | 5 novembre | 2024 | 5 novembre | 2025 |
 | Finlandia | 20 gennaio | 1950 | 20 gennaio | 1951 |
 | Francia | 16 dicembre | 1950 | 16 dicembre | 1951 |
 | Guadalupa | 27 aprile | 1954 A | 27 aprile | 1955 |
@@ -434,6 +435,7 @@ Campo d’applicazione il 30 agosto 2023
 | Curaçao | 15 settembre | 1951 | 15 settembre | 1952 |
 | Parte caraibica (Bonaire, <br> Sant’Eustachio e Saba) | 15 settembre | 1951 | 15 settembre | 1952 |
 | Sint Maarten | 15 settembre | 1951 | 15 settembre | 1952 |
+| Papua Nuova Guinea | 27 settembre | 2023 | 27 settembre | 2024 |
 | Pakistan | 10 ottobre | 1953 | 10 ottobre | 1954 |
 | Panama | 3 giugno | 1958 | 3 giugno | 1959 |
 | Paraguay | 28 agosto | 1967 | 28 agosto | 1968 |
@@ -479,6 +481,7 @@ Campo d’applicazione il 30 agosto 2023
 | Venezuela | 21 luglio | 1967 | 21 luglio | 1968 |
 | Vietnam | 3 ottobre | 1994 | 3 ottobre | 1995 |
 | Yemen | 29 luglio | 1976 | 29 luglio | 1977 |
+| Zambia | 23 dicembre | 2013 | 23 dicembre | 2014 |
 | Zimbabwe | 16 settembre | 1993 | 16 settembre | 1994 |
 | * Riserve e dichiarazioni.<br>Le riserve e le dichiarazioni non sono pubblicate nel RU. I testi in francese e in inglese possono essere consultati sul sito dell'Organizzazione Internazionale del Lavoro: www.ilo.org > Français > Normes du travail > NORMLEX > Instruments > Conventions et recommandations à jour, oppure richiesti alla Direzione del Diritto Internazionale Pubblico (DDIP), Sezione Trattati Internazionali, 3003 Berna. |  |  |  |  |
 | <sup>a</sup> Questo Stato è parte alla Conv. esclusa la parte II. |  |  |  |  |
