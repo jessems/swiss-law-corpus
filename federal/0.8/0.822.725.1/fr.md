@@ -4,8 +4,8 @@ sr: "0.822.725.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1982/334_334_334"
 title: "Convention n<sup>o</sup> 151 du 27 juin 1978 concernant la protection du droit d'organisation et les procédures de détermination des conditions d'emploi dans la fonction publique"
 lang: "fr"
-version: "2023-08-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/334_334_334/20230830/fr/xml/fedlex-data-admin-ch-eli-cc-1982-334_334_334-20230830-fr-xml-2.xml"
+version: "2025-04-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/334_334_334/20250429/fr/xml/fedlex-data-admin-ch-eli-cc-1982-334_334_334-20250429-fr-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convention n<sup>o</sup> 151<br>concernant la protection du droit<br>d’organis
 
 Conclue à Genève le 27 juin 1978*<br>*Approuvée par l’Assemblée fédérale le 16 décembre 1980[^1]*<br>*Instrument de ratification déposé par la Suisse le 3 mars 1981*<br>*Entrée en vigueur pour la Suisse le 3 mars 1982
 
-(État le 30 août 2023)
+(État le 29 avril 2025)
 
 La Conférence générale de l’Organisation internationale du Travail,
 
@@ -157,9 +157,9 @@ Au cas où la Conférence adopterait une nouvelle convention portant révision t
 
 Les versions française et anglaise du texte de la présente convention font également foi.
 
-Champ d’application le 30 août 2023
+Champ d’application le 29 avril 2025
 
-| États parties | Ratification Déclaration de <br>succession (S) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Déclaration de <br>succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Albanie | 30 juin | 1999 | 30 juin | 2000 |
 | Antigua-et-Barbuda | 16 septembre | 2002 | 16 septembre | 2003 |
@@ -199,16 +199,18 @@ Champ d’application le 30 août 2023
 | Maroc | 4 juin | 2013 | 4 juin | 2014 |
 | Moldova | 4 avril | 2003 | 4 avril | 2004 |
 | Monténégro | 9 avril | 2019 | 9 avril | 2019 |
+| Namibie | 20 septembre | 2018 | 20 septembre | 2019 |
 | Norvège | 19 mars | 1980 | 19 mars | 1981 |
 | Pays-Bas | 29 novembre | 1988 | 29 novembre | 1989 |
 | Pérou | 27 octobre | 1980 | 27 octobre | 1981 |
+| Philippines | 10 octobre | 2017 | 10 octobre | 2018 |
 | Pologne | 26 juillet | 1982 | 26 juillet | 1983 |
 | Portugal | 9 janvier | 1981 | 9 janvier | 1982 |
-| [tab]Royaume-Uni |  |  |  |  |
-| [tab] Gibraltar | 11 août | 1980 | 11 août | 1980 |
-| [tab] Guernesey | 12 mai | 1981 | 12 mai | 1981 |
-| [tab] Île de Man | 18 février | 1997 | 18 février | 1997 |
-| [tab] Sainte-Hélène | 11 août | 1980 | 11 août | 1980 |
+| Royaume-Uni |  |  |  |  |
+| Gibraltar | 11 août | 1980 | 11 août | 1980 |
+| Guernesey | 12 mai | 1981 | 12 mai | 1981 |
+| Île de Man | 18 février | 1997 | 18 février | 1997 |
+| Sainte-Hélène | 11 août | 1980 | 11 août | 1980 |
 | Russie | 19 septembre | 2014 | 19 septembre | 2015 |
 | Saint-Marin | 19 avril | 1988 | 19 avril | 1989 |
 | Sao Tomé-et-Principe | 4 mai | 2005 | 4 mai | 2006 |

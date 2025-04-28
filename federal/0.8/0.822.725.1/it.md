@@ -4,8 +4,8 @@ sr: "0.822.725.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1982/334_334_334"
 title: "Convenzione n. 151 del 27 giugno 1978 concernente la protezione del diritto d'associazione e le procedure di determinazione delle condizioni d'impiego nella funzione pubblica"
 lang: "it"
-version: "2023-08-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/334_334_334/20230830/it/xml/fedlex-data-admin-ch-eli-cc-1982-334_334_334-20230830-it-xml-2.xml"
+version: "2025-04-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/334_334_334/20250429/it/xml/fedlex-data-admin-ch-eli-cc-1982-334_334_334-20250429-it-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convenzione n. 151<br>concernente la protezione del diritto d’associazione e l
 
 Conchiusa a Ginevra il 27 giugno 1978<br>Approvata dall’Assemblea federale il 16 dicembre 1980[^1]<br>Ratificata con strumenti depositati dalla Svizzera il 3 marzo 1981<br>Entrata in vigore per la Svizzera il 3 marzo 1982
 
-(Stato 30 agosto 2023)
+(Stato 29 aprile 2025)
 
 *La Conferenza generale dell’Organizzazione internazionale del Lavoro,*
 
@@ -155,9 +155,9 @@ Ove la Conferenza adottasse una nuova convenzione con revisione totale o parzial
 
 Le versioni francese e inglese del presente testo fanno parimente fede.
 
-Campo d’applicazione il 30 agosto 2023
+Campo d’applicazione il 29 aprile 2025
 
-| Stati partecipanti | Ratifica Dichiarazione di <br>successione (S) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Dichiarazione di <br>successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Albania | 30 giugno | 1999 | 30 giugno | 2000 |
 | Antigua e Barbuda | 16 settembre | 2002 | 16 settembre | 2003 |
@@ -179,6 +179,7 @@ Campo d’applicazione il 30 agosto 2023
 | Cuba | 29 dicembre | 1980 | 29 dicembre | 1981 |
 | Danimarca | 5 giugno | 1981 | 5 giugno | 1982 |
 | El Salvador | 6 settembre | 2006 | 6 settembre | 2007 |
+| Filippine | 10 ottobre | 2017 | 10 ottobre | 2018 |
 | Finlandia | 25 febbraio | 1980 | 25 febbraio | 1981 |
 | Gabon | 1° ottobre | 2009 | 1° ottobre | 2010 |
 | Georgia | 10 ottobre | 2003 | 10 ottobre | 2004 |
@@ -197,6 +198,7 @@ Campo d’applicazione il 30 agosto 2023
 | Moldova | 4 aprile | 2003 | 4 aprile | 2004 |
 | Montenegro | 9 aprile | 2019 | 9 aprile | 2019 |
 | Norvegia | 19 marzo | 1980 | 19 marzo | 1981 |
+| Namibia | 20 settembre | 2018 | 20 settembre | 2019 |
 | Paesi Bassi | 29 novembre | 1988 | 29 novembre | 1989 |
 | Perù | 27 ottobre | 1980 | 27 ottobre | 1981 |
 | Polonia | 26 luglio | 1982 | 26 luglio | 1983 |

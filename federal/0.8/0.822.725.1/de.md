@@ -4,8 +4,8 @@ sr: "0.822.725.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1982/334_334_334"
 title: "Übereinkommen Nr. 151 vom 27. Juni 1978 über den Schutz des Vereinigungsrechtes und über Verfahren zur Festsetzung der Beschäftigungsbedingungen im öffentlichen Dienst"
 lang: "de"
-version: "2023-08-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/334_334_334/20230830/de/xml/fedlex-data-admin-ch-eli-cc-1982-334_334_334-20230830-de-xml-2.xml"
+version: "2025-04-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/334_334_334/20250429/de/xml/fedlex-data-admin-ch-eli-cc-1982-334_334_334-20250429-de-xml.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 3. März 1981
 
 In Kraft getreten für die Schweiz am 3. März 1982
 
-(Stand am 30. August 2023)
+(Stand am 29. April 2025)
 
 Die Allgemeine Konferenz der Internationalen Arbeitsorganisation,
 
@@ -71,7 +71,9 @@ Der Ausdruck «Verband der öffentlich Bediensteten» im Sinne dieses Übereinko
 
 <sup>1.</sup> Öffentlich Bedienstete sind vor jeder gegen die Vereinigungsfreiheit gerichteten unterschiedlichen Behandlung, die mit ihrer Beschäftigung im Zusammenhang steht, angemessen zu schützen.
 
-<sup>2.</sup> Dieser Schutz ist insbesondere gegenüber Handlungen zu gewähren, die darauf gerichtet sind,
+<sup>2.</sup>
+
+Dieser Schutz ist insbesondere gegenüber Handlungen zu gewähren, die darauf gerichtet sind:
 
 - a) die Beschäftigung eines öffentlich Bediensteten davon abhängig zu machen, dass er keinem Verband der öffentlich Bediensteten beitritt oder dass er aus einem solchen Verband austritt;
 - b) einen öffentlich Bediensteten wegen seiner Zugehörigkeit zu einem Verband der öffentlich Bediensteten oder wegen seiner Beteiligung an der normalen Tätigkeit eines solchen Verbandes zu entlassen oder auf sonstige Weise zu benachteiligen.
@@ -161,7 +163,7 @@ Nimmt die Konferenz ein neues Übereinkommen an, welches das vorliegende Überei
 
 Der französische und der englische Wortlaut dieses Übereinkommens sind in gleicher Weise massgebend.
 
-Geltungsbereich am 30. August 2023
+Geltungsbereich am 29. April 2025
 
 | Vertragsstaaten | Ratifikation |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -178,7 +180,7 @@ Geltungsbereich am 30. August 2023
 | Brasilien | 15. Juni | 2010 | 15. Juni | 2011 |
 | Chile | 17. Juli | 2000 | 17. Juli | 2001 |
 | China* |  |  |  |  |
-| [tab]Hongkong<sup>a</sup> | 6. Juni | 1997 | 1. Juli | 1997 |
+| [tab]Hongkong <sup>a</sup> | 6. Juni | 1997 | 1. Juli | 1997 |
 | Dänemark | 5. Juni | 1981 | 5. Juni | 1982 |
 | El Salvador | 6. September | 2006 | 6. September | 2007 |
 | Finnland | 25. Februar | 1980 | 25. Februar | 1981 |
@@ -199,10 +201,12 @@ Geltungsbereich am 30. August 2023
 | Marokko | 4. Juni | 2013 | 4. Juni | 2014 |
 | Moldau | 4. April | 2003 | 4. April | 2004 |
 | Montenegro | 9. April | 2019 | 9. April | 2019 |
+| Namibia | 20. September | 2018 | 20. September | 2019 |
 | Niederlande | 29. November | 1988 | 29. November | 1989 |
 | Nordmazedonien | 22. Juli | 2013 | 22. Juli | 2014 |
 | Norwegen | 19. März | 1980 | 19. März | 1981 |
 | Peru | 27. Oktober | 1980 | 27. Oktober | 1981 |
+| Philippinen | 10. Oktober | 2017 | 10. Oktober | 2018 |
 | Polen | 26. Juli | 1982 | 26. Juli | 1983 |
 | Portugal | 9. Januar | 1981 | 9. Januar | 1982 |
 | Russland | 19. September | 2014 | 19. September | 2015 |
