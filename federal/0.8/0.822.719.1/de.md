@@ -4,8 +4,8 @@ sr: "0.822.719.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1950/737_761_730"
 title: "Internationales Übereinkommen Nr. 81 vom 11. Juli 1947 über die Arbeitsaufsicht in Gewerbe und Handel"
 lang: "de"
-version: "2023-08-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1950/737_761_730/20230830/de/xml/fedlex-data-admin-ch-eli-cc-1950-737_761_730-20230830-de-xml-4.xml"
+version: "2025-04-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1950/737_761_730/20250429/de/xml/fedlex-data-admin-ch-eli-cc-1950-737_761_730-20250429-de-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Internationales Übereinkommen Nr. 81 <br>über die Arbeitsaufsicht in Gewerbe u
 
 Angenommen in Genf am 11. Juli 1947 <br>Genehmigt von der Bundesversammlung am 16. Juni 1949[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 13. Juli 1949 <br>In Kraft getreten für die Schweiz am 13. Juli 1950[^2]
 
-(Stand am 30. August 2023)
+(Stand am 29. April 2025)
 
 # Teil I Die Arbeitsaufsicht im Gewerbe
 
@@ -35,7 +35,9 @@ Jedes Mitglied der Internationalen Arbeitsorganisation, für das dieses Überein
 
 ###### Art. 3
 
-<sup>1.</sup> Der Arbeitsaufsicht obliegt
+<sup>1.</sup>
+
+Der Arbeitsaufsicht obliegt:
 
 - a. die Sicherstellung der Durchführung der gesetzlichen Vorschriften über die Arbeitsbedingungen und den Schutz der Arbeitnehmer bei der Ausführung ihrer Arbeit, wie der Vorschriften über Arbeitszeit, Löhne, Unfallverhütung, Gesundheitsschutz und Wohlfahrt, die Beschäftigung von Kindern und Jugendlichen und anderer damit in Zusammenhang stehender Angelegenheiten, soweit die Aufsichtsbeamten mit der Sicherstellung der Durchführung dieser Vorschriften betraut sind,
 - b. die Belehrung der Arbeitgeber und der Arbeitnehmer durch technische Aufklärung und Ratschläge über die wirksamsten Mittel zur Einhaltung der gesetzlichen Vorschriften,
@@ -51,7 +53,7 @@ Jedes Mitglied der Internationalen Arbeitsorganisation, für das dieses Überein
 
 ###### Art. 5
 
-Die zuständige Behörde hat geeignete Massnahmen zu treffen zur Förderung
+Die zuständige Behörde hat geeignete Massnahmen zu treffen zur Förderung:
 
 - a. einer wirksamen Zusammenarbeit zwischen den Dienststellen der Arbeitsaufsicht einerseits und den auf ähnlichen Gebieten tätigen anderen Behörden und öffentlichen oder privaten Einrichtungen anderseits,
 - b. der Zusammenarbeit zwischen den Aufsichtsbeamten sowie den Arbeitgebern und den Arbeitnehmern oder deren Verbänden.
@@ -78,7 +80,7 @@ Jedes Mitglied hat die Mitarbeit gründlich befähigter technischer Sachverstän
 
 ###### Art. 10
 
-Die Zahl der Aufsichtsbeamten muss ausreichen, um die wirksame Ausführung der Aufgaben der Arbeitsaufsicht zu gewährleisten, und ist zu bestimmen unter angemessener Berücksichtigung
+Die Zahl der Aufsichtsbeamten muss ausreichen, um die wirksame Ausführung der Aufgaben der Arbeitsaufsicht zu gewährleisten, und ist zu bestimmen unter angemessener Berücksichtigung:
 
 - a. der Bedeutung der von den Aufsichtsbeamten auszuführenden Aufgaben, insbesondere
   - I. der Zahl, der Natur, der Grösse und des Standortes der unterstellten Betriebe,
@@ -89,7 +91,9 @@ Die Zahl der Aufsichtsbeamten muss ausreichen, um die wirksame Ausführung der A
 
 ###### Art. 11
 
-<sup>1.</sup> Die zuständige Behörde trifft die notwendigen Massnahmen, um die Aufsichtsbeamten zu versorgen mit
+<sup>1.</sup>
+
+Die zuständige Behörde trifft die notwendigen Massnahmen, um die Aufsichtsbeamten zu versorgen mit:
 
 - a. örtlichen, entsprechend den dienstlichen Erfordernissen ausgestatteten und allen Beteiligten zugänglichen Amtsräumlichkeiten,
 - b. den für die Ausführung ihrer Aufgaben erforderlichen Verkehrsmitteln, wenn zweckdienliche öffentliche Verkehrsmittel fehlen.
@@ -98,7 +102,9 @@ Die Zahl der Aufsichtsbeamten muss ausreichen, um die wirksame Ausführung der A
 
 ###### Art. 12
 
-<sup>1.</sup> Die mit den erforderlichen Ausweisen versehenen Aufsichtsbeamten sind befugt
+<sup>1.</sup>
+
+Die mit den erforderlichen Ausweisen versehenen Aufsichtsbeamten sind befugt:
 
 - a. jederzeit bei Tag und bei Nacht jeden unterstellten Betrieb frei und unangemeldet zu betreten,
 - b. bei Tag alle Räumlichkeiten zu betreten, von denen sie mit gutem Grund annehmen können, dass sie der Aufsicht unterstehen,
@@ -114,7 +120,9 @@ Die Zahl der Aufsichtsbeamten muss ausreichen, um die wirksame Ausführung der A
 
 <sup>1.</sup> Die Aufsichtsbeamten sind befugt, Massnahmen zur Behebung der festgestellten Mängel einer Betriebsanlage, einer Einrichtung oder der Arbeitsverfahren zu veranlassen, die sie mit gutem Grund als gefährlich für die Gesundheit oder die Sicherheit der Arbeitnehmer erachten.
 
-<sup>2.</sup> Um solche Massnahmen veranlassen zu können, sind die Aufsichtsbeamten befugt, vorbehaltlich jedes etwaigen gesetzlichen Berufungsrechtes an eine Gerichts- oder Verwaltungsbehörde, anzuordnen oder anordnen zu lassen, dass
+<sup>2.</sup>
+
+Um solche Massnahmen veranlassen zu können, sind die Aufsichtsbeamten befugt, vorbehaltlich jedes etwaigen gesetzlichen Berufungsrechtes an eine Gerichts- oder Verwaltungsbehörde, anzuordnen oder anordnen zu lassen, dass:
 
 - a. jene Änderungen der Einrichtungen oder Anlagen innerhalb einer bestimmten Frist ausgeführt werden, die zur genauen Einhaltung der gesetzlichen Vorschriften über die Gesundheit und die Sicherheit der Arbeitnehmer notwendig sind,
 - b. bei drohender Gefahr für die Gesundheit oder die Sicherheit der Arbeitnehmer sofort vollziehbare Massnahmen getroffen werden.
@@ -219,7 +227,9 @@ Die Jahresberichte nach Artikel 22 der Verfassung der Internationalen Arbeitsorg
 
 ###### Art. 30
 
-<sup>1.</sup> Für die in Artikel 35 der Verfassung der Internationalen Arbeitsorganisation[^6] in der Fassung der Abänderungsurkunde von 1946 bezeichneten Gebiete, mit Ausnahme der Gebiete nach den Absätzen 4 und 5 des genannten Artikels in seiner neuen Fassung, hat jedes Mitglied der Organisation, das dieses Übereinkommen ratifiziert, dem Generaldirektor des Internationalen Arbeitsamtes so bald wie möglich nach der Ratifikation eine Erklärung zu übermitteln, welche die Gebiete bekannt gibt
+<sup>1.</sup>
+
+Für die in Artikel 35 der Verfassung der Internationalen Arbeitsorganisation[^6] in der Fassung der Abänderungsurkunde von 1946 bezeichneten Gebiete, mit Ausnahme der Gebiete nach den Absätzen 4 und 5 des genannten Artikels in seiner neuen Fassung, hat jedes Mitglied der Organisation, das dieses Übereinkommen ratifiziert, dem Generaldirektor des Internationalen Arbeitsamtes so bald wie möglich nach der Ratifikation eine Erklärung zu übermitteln, welche die Gebiete bekannt gibt:
 
 - a. für die es die Verpflichtung zur unveränderten Durchführung dieses Übereinkommens übernimmt,
 - b. für die es die Verpflichtung zur Durchführung der Bestimmungen des Übereinkommens mit Abweichungen übernimmt, unter Angabe der Einzelheiten dieser Abweichungen,
@@ -236,7 +246,9 @@ Die Jahresberichte nach Artikel 22 der Verfassung der Internationalen Arbeitsorg
 
 <sup>1.</sup> Fällt der Gegenstand dieses Übereinkommens unter die Selbstregierungsbefugnisse eines ausserhalb des Mutterlandes gelegenen Gebietes, so kann das für die internationalen Beziehungen dieses Gebietes verantwortliche Mitglied im Benehmen mit dessen Regierung dem Generaldirektor des Internationalen Arbeitsamtes eine Erklärung übermitteln, durch die es die Verpflichtungen aus diesem Übereinkommen im Namen des betreffenden Gebietes übernimmt.
 
-<sup>2.</sup> Eine Erklärung betreffend die Übernahme der Verpflichtungen aus diesem Übereinkommen kann dem Generaldirektor des Internationalen Arbeitsamtes übermittelt werden
+<sup>2.</sup>
+
+Eine Erklärung betreffend die Übernahme der Verpflichtungen aus diesem Übereinkommen kann dem Generaldirektor des Internationalen Arbeitsamtes übermittelt werden:
 
 - a. von zwei oder mehr Mitgliedern der Organisation für ein ihnen gemeinsam unterstelltes Gebiet,
 - b. von jeder nach der Charta der Vereinten Nationen[^7] oder auf Grund einer anderen Bestimmung für die Verwaltung eines Gebietes verantwortlichen internationalen Behörde, und zwar für das betreffende Gebiet.
@@ -283,7 +295,9 @@ Der Verwaltungsrat des Internationalen Arbeitsamtes hat, sooft er es für nötig
 
 ###### Art. 38
 
-<sup>1.</sup> Nimmt die Konferenz ein neues Übereinkommen an, welches das vorliegende Übereinkommen ganz oder teilweise abändert, und sieht das neue Übereinkommen nichts anderes vor, so gelten folgende Bestimmungen
+<sup>1.</sup>
+
+Nimmt die Konferenz ein neues Übereinkommen an, welches das vorliegende Übereinkommen ganz oder teilweise abändert, und sieht das neue Übereinkommen nichts anderes vor, so gelten folgende Bestimmungen:
 
 - a. Die Ratifikation des neugefassten Übereinkommens durch ein Mitglied schliesst ohne weiteres die sofortige Kündigung des vorliegenden Übereinkommens in sich, ohne Rücksicht auf Artikel 34; Voraussetzung ist dabei, dass das neugefasste Übereinkommen in Kraft getreten ist.
 - b. Vom Zeitpunkt des Inkrafttretens des neugefassten Übereinkommens an kann das vorliegende Übereinkommen von den Mitgliedern nicht mehr ratifiziert werden.
@@ -294,7 +308,7 @@ Der Verwaltungsrat des Internationalen Arbeitsamtes hat, sooft er es für nötig
 
 Der englische und der französische Wortlaut dieses Übereinkommens sind in gleicher Weise massgebend.
 
-Geltungsbereich am 30. August 2023
+Geltungsbereich am 29. April 2025
 
 | Vertragsstaaten | Ratifikation <br>Beitritt (B) <br>Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -413,14 +427,17 @@ Geltungsbereich am 30. August 2023
 | Österreich | 30. April | 1949 | 30. April | 1950 |
 | Pakistan | 10. Oktober | 1953 | 10. Oktober | 1954 |
 | Panama | 3. Juni | 1958 | 3. Juni | 1959 |
+| Papua-Neuguinea | 27. September | 2023 | 27. September | 2024 |
 | Paraguay | 28. August | 1967 | 28. August | 1968 |
 | Peru | 1. Februar | 1960 | 1. Februar | 1961 |
+| Philippinen | 5. November | 2024 | 5. November | 2025 |
 | Polen | 2. Juni | 1995 | 2. Juni | 1996 |
 | Portugal | 12. Februar | 1962 | 12. Februar | 1963 |
 | Ruanda | 2. Dezember | 1980 | 2. Dezember | 1981 |
 | Rumänien | 6. Juni | 1973 | 6. Juni | 1974 |
 | Russland | 2. Juli | 1998 | 2. Juli | 1999 |
 | Salomoninseln | 6. August | 1985 N | 6. August | 1985 |
+| Sambia | 23. Dezember | 2013 | 23. Dezember | 2014 |
 | São Tomé und Príncipe | 1. Juni | 1982 N | 1. Juni | 1982 |
 | Saudi-Arabien | 15. Juni | 1978 | 15. Juni | 1979 |
 | Schweden | 25. November | 1949 | 25. November | 1950 |
