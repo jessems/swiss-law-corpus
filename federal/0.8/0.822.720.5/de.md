@@ -4,8 +4,8 @@ sr: "0.822.720.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/1958/485_507_507"
 title: "Übereinkommen Nr. 105 vom 25. Juni 1957 über die Abschaffung der Zwangsarbeit"
 lang: "de"
-version: "2023-09-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/485_507_507/20230907/de/xml/fedlex-data-admin-ch-eli-cc-1958-485_507_507-20230907-de-xml-2.xml"
+version: "2025-04-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/485_507_507/20250429/de/xml/fedlex-data-admin-ch-eli-cc-1958-485_507_507-20250429-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ AS **1958** 485; BBl **1958** I 530
 
 Angenommen in Genf am 25. Juni 1957 <br>Von der Bundesversammlung genehmigt am 18. Juni 1958[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 18. Juli 1958 <br>In Kraft getreten für die Schweiz am 18. Juli 1959
 
-(Stand am 7. September 2023)
+(Stand am 29. April 2025)
 
 Die Allgemeine Konferenz der Internationalen Arbeitsorganisation,
 
@@ -41,7 +41,7 @@ Die Konferenz nimmt heute, am 25. Juni 1957, das folgende Übereinkommen an, das
 
 ###### Art. 1
 
-Jedes Mitglied der Internationalen Arbeitsorganisation, das dieses Übereinkommen ratifiziert, verpflichtet sich, die Zwangs- oder Pflichtarbeit zu beseitigen und in keiner Form zu verwenden
+Jedes Mitglied der Internationalen Arbeitsorganisation, das dieses Übereinkommen ratifiziert, verpflichtet sich, die Zwangs- oder Pflichtarbeit zu beseitigen und in keiner Form zu verwenden:
 
 - a. als Mittel politischen Zwanges oder politischer Erziehung oder als Strafe gegenüber Personen, die gewisse politische Ansichten haben oder äussern oder die ihre ideologische Gegnerschaft gegen die bestehende politische, soziale oder wirtschaftliche Ordnung bekunden;
 - b. als Methode der Rekrutierung und Verwendung von Arbeitskräften für Zwecke der wirtschaftlichen Entwicklung;
@@ -100,9 +100,9 @@ Nimmt die Konferenz ein neues Übereinkommen an, welches das vorliegende Überei
 
 Der französische und der englische Wortlaut dieses Übereinkommens sind in gleicher Weise massgebend.
 
-Geltungsbereich am 7. September 2023
+Geltungsbereich am 29. April 2025
 
-| Vertragsstaaten | Ratifikation Nachfolgeerklärung (N) |  | Inkrafttreten |  |
+| Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Afghanistan | 16. Mai | 1963 | 16. Mai | 1964 |
 | Ägypten | 23. Oktober | 1958 | 23. Oktober | 1959 |
@@ -136,6 +136,7 @@ Geltungsbereich am 7. September 2023
 | China | 12. August | 2022 | 12. August | 2023 |
 | Hongkong<sup>a</sup> | 6. Juni | 1997 | 1. Juli | 1997 |
 | Macau<sup>b c</sup> | 20. Dezember | 1999 | 20. Dezember | 1999 |
+| Cook-Inseln | 12. Juni | 2015 | 12. Juni | 2016 |
 | Costa Rica | 4. Mai | 1959 | 4. Mai | 1960 |
 | Côte d’Ivoire | 5. Mai | 1961 | 5. Mai | 1962 |
 | Dänemark | 17. Januar | 1958 | 17. Januar | 1959 |
@@ -181,6 +182,7 @@ Geltungsbereich am 7. September 2023
 | Israel | 10. April | 1958 | 10. April | 1959 |
 | Italien | 15. März | 1968 | 15. März | 1969 |
 | Jamaika | 26. Dezember | 1962 N | 26. Dezember | 1962 |
+| Japan | 19. Juli | 2022 | 10. Juli | 2023 |
 | Jemen <sup>d</sup> | 14. April | 1969 N | 14. April | 1969 |
 | Jordanien | 31. März | 1958 | 31. März | 1959 |
 | Kambodscha | 23. August | 1999 | 23. August | 2000 |
@@ -223,7 +225,6 @@ Geltungsbereich am 7. September 2023
 | Nauru | 5. September | 1968 N | 5. September | 1968 |
 | Nepal | 30. August | 2007 | 30. August | 2008 |
 | Neuseeland | 14. Juni | 1968 | 14. Juni | 1969 |
-| Cook-Inseln | 12. Juni | 2015 | 12. Juni | 2016 |
 | Niue | 14. Juni | 1968 | 14. Juni | 1969 |
 | Tokelau | 14. Juni | 1968 | 14. Juni | 1969 |
 | Nicaragua | 31. Oktober | 1967 | 31. Oktober | 1968 |
