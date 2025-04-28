@@ -4,8 +4,8 @@ sr: "0.822.728.9"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/686"
 title: "Convenzione n. 189 del 16 giugno 2011 sul lavoro dignitoso per le lavoratrici e i lavoratori domestici (con raccomandazione)"
 lang: "it"
-version: "2024-10-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/686/20241010/it/xml/fedlex-data-admin-ch-eli-cc-2015-686-20241010-it-xml-1.xml"
+version: "2025-04-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/686/20250429/it/xml/fedlex-data-admin-ch-eli-cc-2015-686-20250429-it-xml.xml"
 format: "akn"
 ---
 
@@ -17,11 +17,9 @@ format: "akn"
 
 Convenzione n. 189<br>sul lavoro dignitoso per le lavoratrici<br>e i lavoratori domestici
 
-Conclusa a Ginevra il 16 giugno 2011
+Conclusa a Ginevra il 16 giugno 2011<br>Approvata dall’Assemblea federale il 20 giugno 2014[^1]<br>Strumento di ratifica depositato dalla Svizzera il 12 novembre 2014<br>Entrata in vigore per la Svizzera il 12 novembre 2015
 
-Approvata dall’Assemblea federale il 20 giugno 2014[^1]<br>Strumento di ratifica depositato dalla Svizzera il 12 novembre 2014<br>Entrata in vigore per la Svizzera il 12 novembre 2015
-
-(Stato 10 ottobre 2024)
+(Stato 29 aprile 2025)
 
 La Conferenza generale dell’Organizzazione internazionale del lavoro,
 
@@ -244,13 +242,9 @@ Qualora la Conferenza adotti una nuova convenzione recante revisione totale o pa
 
 Il testo francese e il testo inglese della presente Convenzione fanno ugualmente fede.
 
-(Seguono le firme)
+*(Seguono le firme)*
 
-Raccomandazione n. 201
-
-sul lavoro dignitoso per le lavoratrici
-
-e i lavoratori domestici, 2011
+# Raccomandazione n. 201<br>sul lavoro dignitoso per le lavoratrici<br>e i lavoratori domestici, 2011
 
 La Conferenza generale dell’Organizzazione internazionale del lavoro,
 
@@ -387,7 +381,7 @@ adotta, oggi sedici giugno duemilaundici, la seguente raccomandazione che sarà 
   - a) adottare per il personale diplomatico politiche e codici di condotta destinati a prevenire la violazione dei diritti dei lavoratori domestici;
   - b) cooperare tra loro a livello bilaterale, regionale e multilaterale per affrontare la questione delle pratiche abusive nei confronti dei lavoratori domestici e per prevenire tali pratiche.
 
-Campo d’applicazione il 10 ottobre 2024
+Campo d’applicazione il 29 aprile 2025
 
 | Stati partecipanti | Ratifica<br>Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -417,11 +411,13 @@ Campo d’applicazione il 10 ottobre 2024
 | Messico | 3 luglio | 2020 | 3 luglio | 2021 |
 | Namibia | 9 settembre | 2020 A | 9 settembre | 2020 |
 | Nicaragua | 10 gennaio | 2013 | 10 gennaio | 2014 |
+| Norvegia | 8 luglio | 2021 | 8 luglio | 2022 |
 | Panama | 11 giugno | 2015 | 11 giugno | 2016 |
 | Paraguay | 7 maggio | 2013 | 7 maggio | 2014 |
 | Perù | 26 novembre | 2018 | 26 novembre | 2019 |
 | Portogallo | 17 luglio | 2015 | 17 luglio | 2016 |
 | Seycelles | 22 gennaio | 2024 | 22 febbraio | 2025 |
+| Sierra Leone | 25 agosto | 2021 | 25 agosto | 2022 |
 | Spagna | 28 febbraio | 2023 | 28 febbraio | 2024 |
 | Sudafrica | 20 giugno | 2013 | 20 giugno | 2014 |
 | Svezia | 4 aprile | 2019 | 4 aprile | 2020 |
