@@ -4,8 +4,8 @@ sr: "0.822.722.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/528"
 title: "Übereinkommen Nr. 122 vom 9. Juli 1964 über die Beschäftigungspolitik, 1964"
 lang: "de"
-version: "2025-02-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/528/20250205/de/xml/fedlex-data-admin-ch-eli-cc-2013-528-20250205-de-xml.xml"
+version: "2025-04-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/528/20250429/de/xml/fedlex-data-admin-ch-eli-cc-2013-528-20250429-de-xml.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 11. Februar 2013
 
 In Kraft getreten für die Schweiz am 11. Februar 2014
 
-(Stand am 5. Februar 2025)
+(Stand am 29. April 2025)
 
 Die Allgemeine Konferenz der Internationalen Arbeitsorganisation,
 
@@ -121,7 +121,7 @@ Der französische und der englische Wortlaut dieses Übereinkommens sind in glei
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 5. Februar 2025
+Geltungsbereich am 29. April 2025
 
 | Vertragsstaaten | Ratifikation <br>Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -182,6 +182,7 @@ Geltungsbereich am 5. Februar 2025
 | Libanon | 1. Juni | 1977 | 1. Juni | 1978 |
 | Libyen | 27. Mai | 1971 | 27. Mai | 1972 |
 | Litauen | 3. März | 2004 | 3. März | 2005 |
+| Luxemburg | 18. März | 2021 | 18. März | 2022 |
 | Madagaskar | 21. November | 1966 | 21. November | 1967 |
 | Mali | 12. April | 2016 | 12. April | 2017 |
 | Marokko | 11. Mai | 1979 | 11. Mai | 1980 |
