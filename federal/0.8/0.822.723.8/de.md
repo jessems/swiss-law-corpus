@@ -4,8 +4,8 @@ sr: "0.822.723.8"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/204"
 title: "Übereinkommen Nr. 138 vom 26. Juni 1973 über das Mindestalter für die Zulassung zur Beschäftigung"
 lang: "de"
-version: "2023-09-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/204/20230907/de/xml/fedlex-data-admin-ch-eli-cc-2001-204-20230907-de-xml-2.xml"
+version: "2025-04-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/204/20250429/de/xml/fedlex-data-admin-ch-eli-cc-2001-204-20250429-de-xml.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 17. August 1999[^2]
 
 In Kraft getreten für die Schweiz am 17. August 2000[^3]
 
-(Stand am 7. September 2023)
+(Stand am 29. April 2025)
 
 *Die Allgemeine Konferenz der Internationalen Arbeitsorganisation,*
 
@@ -202,7 +202,7 @@ Der französische und der englische Wortlaut dieses Übereinkommens sind in glei
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 7. September 2023
+Geltungsbereich am 29. April 2025
 
 | Vertragsstaaten | Ratifikation Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -217,6 +217,8 @@ Geltungsbereich am 7. September 2023
 | Armenien <sup>c</sup> | 27. Januar | 2006 | 27. Januar | 2007 |
 | Aserbaidschan <sup>c</sup> | 19. Mai | 1992 | 19. Mai | 1993 |
 | Äthiopien <sup>a</sup> | 27. Mai | 1999 | 27. Mai | 2000 |
+| Australien |  |  |  |  |
+| Bundesstaaten Australiens <br> und Territorien Australiens <br> auf dem Kontinent | 13. Juni | 2023 | 13. Juni | 2024 |
 | Bahamas <sup>a</sup> | 31. Oktober | 2001 | 31. Oktober | 2002 |
 | Bahrain <sup>c</sup> | 7. März | 2012 | 7. März | 2013 |
 | Bangladesch | 22. März | 2022 | 22. März | 2023 |
@@ -277,6 +279,7 @@ Geltungsbereich am 7. September 2023
 | Jordanien <sup>c</sup> | 23. März | 1998 | 23. März | 1999 |
 | Kambodscha <sup>a</sup> | 23. August | 1999 | 23. August | 2000 |
 | Kamerun <sup>a</sup> | 13. August | 2001 | 13. August | 2002 |
+| Kanada | 8. Juni | 2016 | 8. Juni | 2017 |
 | Kap Verde <sup>b</sup> | 7. Februar | 2011 | 7. Februar | 2012 |
 | Kasachstan <sup>c</sup> | 18. Mai | 2001 | 18. Mai | 2002 |
 | Katar <sup>c</sup> | 3. Januar | 2006 | 3. Januar | 2007 |
@@ -295,6 +298,7 @@ Geltungsbereich am 7. September 2023
 | Lesotho <sup>b</sup> | 14. Juni | 2001 | 14. Juni | 2002 |
 | Lettland <sup>b</sup> | 2. Juni | 2006 | 2. Juni | 2007 |
 | Libanon <sup>a</sup> | 10. Juni | 2003 | 10. Juni | 2004 |
+| Liberia | 13. Juni | 2022 | 13. Juni | 2023 |
 | Libyen <sup>b</sup> | 19. Juni | 1975 | 19. Juni | 1976 |
 | Litauen <sup>c</sup> | 22. Juni | 1998 | 22. Juni | 1999 |
 | Luxemburg <sup>b</sup> | 24. März | 1977 | 24. März | 1978 |
@@ -375,6 +379,7 @@ Geltungsbereich am 7. September 2023
 | Ungarn <sup>c</sup> | 28. Mai | 1998 | 28. Mai | 1999 |
 | Uruguay <sup>b</sup> | 2. Juni | 1977 | 2. Juni | 1978 |
 | Usbekistan <sup>b</sup> | 6. März | 2009 | 6. März | 2009 |
+| Vanuatu | 24. Juni | 2019 | 24. Juni | 2020 |
 | Venezuela <sup>a</sup> | 15. Juli | 1987 | 15. Juli | 1988 |
 | Vereinigte Arabische Emirate <sup>b</sup> | 2. Oktober | 1998 | 2. Oktober | 1999 |
 | Vereinigtes Königreich*<sup>c</sup> | 7. Juni | 2000 | 7. Juni | 2001 |
@@ -382,7 +387,7 @@ Geltungsbereich am 7. September 2023
 | Zentralafrikanische Republik <sup>a</sup> | 28. Juni | 2000 | 28. Juni | 2001 |
 | Zypern <sup>b</sup> | 2. Oktober | 1997 | 2. Oktober | 1998 |
 | * Vorbehalte und Erklärungen. |  |  |  |  |
-| [tab] Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Internationalen Arbeitsorganisation: www.ilo.org > Français > Normes du travail > NORMLEX > Instruments > Conventions et recommandations à jour eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
+| [tab] Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Internationalen Arbeitsorganisation: www.ilo.org > Français > Normes du travail > NORMLEX > Instruments > Conventions et recommandations à jour eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
 | <sup>a</sup> Das Mindestalter nach Art. 2 Abs. 1 ist auf 14 Jahre festgesetzt. |  |  |  |  |
 | <sup>b</sup> Das Mindestalter nach Art. 2 Abs. 1 ist auf 15 Jahre festgesetzt. |  |  |  |  |
 | <sup>c</sup> Das Mindestalter nach Art. 2 Abs. 1 ist auf 16 Jahre festgesetzt. |  |  |  |  |
