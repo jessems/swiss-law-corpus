@@ -4,8 +4,8 @@ sr: "0.822.713.9"
 eli: "https://fedlex.data.admin.ch/eli/cc/56/956_1002_1260"
 title: "Übereinkommen Nr. 29 vom 28. Juni 1930 über Zwangs- oder Pflichtarbeit"
 lang: "de"
-version: "2017-07-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/56/956_1002_1260/20170711/de/xml/fedlex-data-admin-ch-eli-cc-56-956_1002_1260-20170711-de-xml-8.xml"
+version: "2025-04-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/56/956_1002_1260/20250429/de/xml/fedlex-data-admin-ch-eli-cc-56-956_1002_1260-20250429-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -27,7 +27,7 @@ In Kraft getreten für die Schweiz am 23. Mai 1941
 
 Geändert durch die Übereinkommen Nr. 80[^3] und 116[^4]
 
-(État le 11 juillet 2017)
+(Stand am 29. April 2025)
 
 Die Allgemeine Konferenz der Internationalen Arbeitsorganisation,
 
@@ -283,9 +283,9 @@ Der französische und der englische Wortlaut dieses Übereinkommens sind in glei
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 11. Juli 2017
+Geltungsbereich am 29. April 2025
 
-| Vertragsstaaten | Ratifikation<br>Nachfolgeerklärung (N) |  | Inkrafttreten |  |
+| Vertragsstaaten | Ratifikation <br>Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Ägypten | 29. November | 1955 | 29. November | 1956 |
 | Albanien | 25. Juni | 1957 | 25. Juni | 1958 |
@@ -311,11 +311,12 @@ Geltungsbereich am 11. Juli 2017
 | Bosnien und Herzegowina | 2. Juni | 1993 N | 2. Juni | 1993 |
 | Botsuana | 5. Juni | 1997 | 5. Juni | 1998 |
 | Brasilien | 25. April | 1957 | 25. April | 1958 |
+| Brunei | 12. Juni | 2023 | 12. Juni | 2024 |
 | Bulgarien | 22. September | 1932 | 22. September | 1933 |
 | Burkina Faso | 21. November | 1960 N | 21. November | 1960 |
 | Burundi* | 11. März | 1963 N | 11. März | 1963 |
 | Chile | 31. Mai | 1933 | 31. Mai | 1934 |
-| China |  |  |  |  |
+| China | 12. August | 2022 | 12. August | 2023 |
 | Hongkong <sup>a</sup> | 6. Juni | 1997 | 1. Juli | 1997 |
 | Macau <sup>b</sup> | 13. Juli | 1999 | 20. Dezember | 1999 |
 | Cook-Inseln | 12. Juni | 2015 | 12. Juni | 2016 |
@@ -380,6 +381,7 @@ Geltungsbereich am 11. Juli 2017
 | Komoren | 23. Oktober | 1978 N | 23. Oktober | 1978 |
 | Kongo (Brazzaville) | 10. November | 1960 N | 10. November | 1960 |
 | Kongo (Kinshasa) | 20. September | 1960 N | 20. September | 1960 |
+| Korea (Süd-) | 20. April | 2021 | 20. April | 2022 |
 | Kroatien | 8. Oktober | 1991 N | 8. Oktober | 1991 |
 | Kuba | 20. Juli | 1953 | 20. Juli | 1954 |
 | Kuwait | 23. September | 1968 | 23. September | 1969 |
@@ -410,7 +412,6 @@ Geltungsbereich am 11. Juli 2017
 | Nauru | 5. September | 1968 N | 5. September | 1968 |
 | Nepal | 3. Januar | 2002 | 3. Januar | 2003 |
 | Neuseeland | 29. März | 1938 | 29. März | 1939 |
-| Cook-Inseln | 4. Dezember | 1946 | 4. Dezember | 1946 |
 | Niue | 4. Dezember | 1946 | 4. Dezember | 1946 |
 | Tokelau | 7. Juni | 1956 | 7. Juni | 1956 |
 | Nicaragua | 12. April | 1934 | 12. April | 1935 |
@@ -496,7 +497,7 @@ Geltungsbereich am 11. Juli 2017
 | Vietnam | 5. März | 2007 | 5. März | 2008 |
 | Zentralafrikanische Republik | 27. Oktober | 1960 N | 27. Oktober | 1960 |
 | Zypern | 23. September | 1960 N | 23. September | 1960 |
-| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Internationalen Arbeitsorganisation: www.ilo.org > Français > Normes > Consulter les normes internationales du travail > NORMLEX eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Vom 3. Juni 1931 bis zum 30. Juni 1997 war das Übereink. auf Grund einer Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem 1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 6. Juni 1997 ist das Übereink. seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar.<sup>b</sup> Auf Grund einer Erklärung der Volksrepublik China vom 13. Juli 1999 ist das Übereink. seit dem 20. Dez. 1999 auf die Besondere Verwaltungsregion (SAR) Macau anwendbar. |  |  |  |  |
+| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Internationalen Arbeitsorganisation www.ilo.org > Normes du travail > NORMLEX > Intruments > Conventions et Recommandations à jour eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Vom 3. Juni 1931 bis zum 30. Juni 1997 war das Übereink. auf Grund einer Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem 1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 6. Juni 1997 ist das Übereink. seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar.<sup>b</sup> Auf Grund einer Erklärung der Volksrepublik China vom 13. Juli 1999 ist das Übereink. seit dem 20. Dez. 1999 auf die Besondere Verwaltungsregion (SAR) Macau anwendbar. |  |  |  |  |
 
 [^1]: Das Übereinkommen wurde von der 14. Allgemeinen Arbeitskonferenz angenommen und ist vom Vorsitzenden der Konferenz und vom Generaldirektor des Internationalen Arbeitsamtes unterzeichnet. Die einzelnen Staaten wurden erst verpflichtet mit der Hinterlegung ihrer Ratifikationsurkunde (Art. 28). Infolge Auflösung des Völkerbundes und Abänderung der Verfassung der Internationalen Arbeitsorganisation wurden gewisse Abänderungen an diesem Übereinkommen nötig, um die Durchführung der Kanzleiaufgaben, die ursprünglich dem Generalsekretär des Völkerbundes übertragen waren, sicherzustellen. Diese durch das Übereink. vom 9. Okt. 1946 (SR 0.822.719.0) vorgenommenen Abänderungen sind im vorliegenden Text berücksichtigt.
 [^2]: AS 56 953

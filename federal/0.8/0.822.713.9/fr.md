@@ -4,8 +4,8 @@ sr: "0.822.713.9"
 eli: "https://fedlex.data.admin.ch/eli/cc/56/956_1002_1260"
 title: "Convention n<sup>o</sup> 29 du 28 juin 1930 concernant le travail forcé ou obligatoire"
 lang: "fr"
-version: "2017-07-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/56/956_1002_1260/20170711/fr/xml/fedlex-data-admin-ch-eli-cc-56-956_1002_1260-20170711-fr-xml-8.xml"
+version: "2025-04-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/56/956_1002_1260/20250429/fr/xml/fedlex-data-admin-ch-eli-cc-56-956_1002_1260-20250429-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -27,7 +27,7 @@ Entrée en vigueur pour la Suisse le 23 mai 1941
 
 Amendée par les conventions nos 80[^3] et 116[^4]
 
-(État le 11 juillet 2017)
+(État le 29 avril 2025)
 
 La Conférence générale de l’Organisation internationale du Travail,
 
@@ -45,7 +45,7 @@ adopte, ce vingt‑huitième jour de juin mil neuf cent trente, la convention ci
 
 <sup>2.</sup> En vue de cette suppression totale, le travail forcé ou obligatoire pourra être employé, pendant la période transitoire, uniquement pour des fins publiques et à titre exceptionnel, dans les conditions et avec les garanties stipulées par les articles qui suivent.
 
-<sup>3.</sup> A l’expiration d’un délai de cinq ans à partir de l’entrée en vigueur de la présente convention et à l’occasion du rapport prévu à l’article 31 ci‑dessous, le Conseil d’administration du Bureau international du Travail examinera la possibilité de supprimer sans nouveau délai le travail forcé ou obligatoire sous toutes ses formes et décidera s’il y a lieu d’inscrire cette question à l’ordre du jour de la Conférence.
+<sup>3.</sup> À l’expiration d’un délai de cinq ans à partir de l’entrée en vigueur de la présente convention et à l’occasion du rapport prévu à l’article 31 ci‑dessous, le Conseil d’administration du Bureau international du Travail examinera la possibilité de supprimer sans nouveau délai le travail forcé ou obligatoire sous toutes ses formes et décidera s’il y a lieu d’inscrire cette question à l’ordre du jour de la Conférence.
 
 ###### Art. 2
 
@@ -145,7 +145,7 @@ Seuls les adultes valides du sexe masculin dont l’âge ne sera pas présumé i
 
 ###### Art. 14
 
-<sup>1.</sup> A l’exception du travail prévu a l’article 10 de la présente convention, le travail forcé ou obligatoire sous toutes ses formes devra être rémunéré en espèces et à des taux qui, pour le même genre de travail, ne devront être inférieurs ni à ceux en vigueur dans la région où les travailleurs sont employés, ni à ceux en vigueur dans la région où les travailleurs ont été recrutés.
+<sup>1.</sup> À l’exception du travail prévu a l’article 10 de la présente convention, le travail forcé ou obligatoire sous toutes ses formes devra être rémunéré en espèces et à des taux qui, pour le même genre de travail, ne devront être inférieurs ni à ceux en vigueur dans la région où les travailleurs sont employés, ni à ceux en vigueur dans la région où les travailleurs ont été recrutés.
 
 <sup>2.</sup> Dans le cas de travail imposé par des chefs dans l’exercice de leurs fonctions administratives, le paiement de salaires dans les conditions prévues au paragraphe précédent devra être introduit aussitôt que possible.
 
@@ -278,7 +278,7 @@ Chaque fois qu’il le jugera nécessaire, le Conseil d’administration du Bure
 
 <sup>1.</sup> Au cas où la Conférence générale adopterait une nouvelle convention portant revision totale ou partielle de la présente convention, la ratification par un membre de la nouvelle convention portant revision entraînerait de plein droit dénonciation de la présente convention sans condition de délai, nonobstant l’article 30 ci‑dessus, sous réserve que la nouvelle convention portant revision soit entrée en vigueur.
 
-<sup>2.</sup> A partir de la date de l’entrée en vigueur de la nouvelle convention portant revision, la présente convention cesserait d’être ouverte à la ratification des membres.
+<sup>2.</sup> À partir de la date de l’entrée en vigueur de la nouvelle convention portant revision, la présente convention cesserait d’être ouverte à la ratification des membres.
 
 <sup>3.</sup> La présente convention demeurerait toutefois en vigueur dans sa forme et teneur pour les membres qui l’auraient ratifiée et qui ne ratifieraient pas la nouvelle convention portant revision.
 
@@ -288,7 +288,7 @@ Les textes français et anglais de la présente convention feront foi l’un et 
 
 (Suivent les signatures)
 
-Champ d’application le 11 juillet 2017
+Champ d’application le 29 avril 2025
 
 | États parties | Ratification<br>Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -302,7 +302,7 @@ Champ d’application le 11 juillet 2017
 | Argentine | 14 mars | 1950 | 14 mars | 1951 |
 | Arménie | 17 décembre | 2004 | 17 décembre | 2005 |
 | Australie | 2 janvier | 1932 | 2 janvier | 1933 |
-| [tab] Île Norfolk | 2 janvier | 1932 | 2 janvier | 1933 |
+| Île Norfolk | 2 janvier | 1932 | 2 janvier | 1933 |
 | Autriche | 7 juin | 1960 | 7 juin | 1961 |
 | Azerbaïdjan | 19 mai | 1992 S | 19 mai | 1992 |
 | Bahamas | 25 mai | 1976 S | 25 mai | 1976 |
@@ -317,29 +317,31 @@ Champ d’application le 11 juillet 2017
 | Bosnie et Herzégovine | 2 juin | 1993 S | 2 juin | 1993 |
 | Botswana | 5 juin | 1997 | 5 juin | 1998 |
 | Brésil | 25 avril | 1957 | 25 avril | 1958 |
+| Brunéi | 12 juin | 2023 | 12 juin | 2024 |
 | Bulgarie | 22 septembre | 1932 | 22 septembre | 1933 |
 | Burkina Faso | 21 novembre | 1960 S | 21 novembre | 1960 |
-| Burundi<sup>*</sup> | 11 mars | 1963 S | 11 mars | 1963 |
+| Burundi* | 11 mars | 1963 S | 11 mars | 1963 |
 | Cambodge | 24 février | 1969 S | 24 février | 1969 |
 | Cameroun | 7 juin | 1960 S | 7 juin | 1960 |
 | Canada | 13 juin | 2011 | 13 juin | 2012 |
 | Cap-Vert | 3 avril | 1979 S | 3 avril | 1979 |
 | Chili | 31 mai | 1933 | 31 mai | 1934 |
-| Chine |  |  |  |  |
-| [tab] Hong Kong<sup>a</sup> | 6 juin | 1997 | 1<sup>er</sup> juillet | 1997 |
-| [tab] Macao<sup>b</sup> | 13 juillet | 1999 | 20 décembre | 1999 |
+| Chine | 12 août | 2022 | 12 août | 2023 |
+| Hong Kong <sup>a</sup> | 6 juin | 1997 | 1<sup>er</sup> juillet | 1997 |
+| Macao <sup>b</sup> | 13 juillet | 1999 | 20 décembre | 1999 |
 | Chypre | 23 septembre | 1960 S | 23 septembre | 1960 |
 | Colombie | 4 mars | 1969 | 4 mars | 1970 |
 | Comores | 23 octobre | 1978 S | 23 octobre | 1978 |
 | Congo (Brazzaville) | 10 novembre | 1960 S | 10 novembre | 1960 |
 | Congo (Kinshasa) | 20 septembre | 1960 S | 20 septembre | 1960 |
+| Corée (Sud) | 20 avril | 2021 | 20 avril | 2022 |
 | Costa Rica | 2 juin | 1960 | 2 juin | 1961 |
 | Côte d’Ivoire | 21 novembre | 1960 S | 21 novembre | 1960 |
 | Croatie | 8 octobre | 1991 S | 8 octobre | 1991 |
 | Cuba | 20 juillet | 1953 | 20 juillet | 1954 |
 | Danemark | 11 février | 1932 | 11 février | 1933 |
-| [tab] Groenland | 11 février | 1932 | 11 février | 1933 |
-| [tab] Îles Féroé | 11 février | 1932 | 11 février | 1933 |
+| Groenland | 11 février | 1932 | 11 février | 1933 |
+| Îles Féroé | 11 février | 1932 | 11 février | 1933 |
 | Djibouti | 3 août | 1978 S | 3 août | 1978 |
 | Dominique | 28 février | 1983 S | 28 février | 1983 |
 | Égypte | 29 novembre | 1955 | 29 novembre | 1956 |
@@ -349,17 +351,18 @@ Champ d’application le 11 juillet 2017
 | Érythrée | 22 février | 2000 | 22 février | 2001 |
 | Espagne | 29 août | 1932 | 29 août | 1933 |
 | Estonie | 7 février | 1996 | 7 février | 1997 |
+| Eswatini | 26 avril | 1978 S | 26 avril | 1978 |
 | Éthiopie | 2 septembre | 2003 | 2 septembre | 2004 |
 | Fidji | 19 avril | 1974 S | 19 avril | 1974 |
 | Finlande | 13 janvier | 1936 | 13 janvier | 1937 |
 | France | 24 juin | 1937 | 24 juin | 1938 |
-| [tab] Guadeloupe | 24 juin | 1937 | 24 juin | 1938 |
-| [tab] Guyana (française) | 24 juin | 1937 | 24 juin | 1938 |
-| [tab] Martinique | 24 juin | 1937 | 24 juin | 1938 |
-| [tab] Nouvelle-Calédonie | 26 juillet | 1954 | 26 juillet | 1954 |
-| [tab] Polynésie française | 26 juillet | 1954 | 26 juillet | 1954 |
-| [tab] Réunion | 24 juin | 1937 | 24 juin | 1938 |
-| [tab] Saint-Pierre-et-Miquelon | 26 juillet | 1954 | 26 juillet | 1954 |
+| Guadeloupe | 24 juin | 1937 | 24 juin | 1938 |
+| Guyana (française) | 24 juin | 1937 | 24 juin | 1938 |
+| Martinique | 24 juin | 1937 | 24 juin | 1938 |
+| Nouvelle-Calédonie | 26 juillet | 1954 | 26 juillet | 1954 |
+| Polynésie française | 26 juillet | 1954 | 26 juillet | 1954 |
+| Réunion | 24 juin | 1937 | 24 juin | 1938 |
+| Saint-Pierre-et-Miquelon | 26 juillet | 1954 | 26 juillet | 1954 |
 | Gabon | 14 octobre | 1960 S | 14 octobre | 1960 |
 | Gambie | 4 septembre | 2000 | 4 septembre | 2001 |
 | Géorgie | 22 juin | 1993 S | 22 juin | 1993 |
@@ -424,9 +427,8 @@ Champ d’application le 11 juillet 2017
 | Nigéria | 17 octobre | 1960 S | 17 octobre | 1960 |
 | Norvège | 1<sup>er</sup> juillet | 1932 | 1<sup>er</sup> juillet | 1933 |
 | Nouvelle-Zélande | 29 mars | 1938 | 29 mars | 1939 |
-| [tab] Îles Cook | 4 décembre | 1946 | 4 décembre | 1946 |
-| [tab] Nioué | 4 décembre | 1946 | 4 décembre | 1946 |
-| [tab] Tokelau | 7 juin | 1956 | 7 juin | 1956 |
+| Nioué | 4 décembre | 1946 | 4 décembre | 1946 |
+| Tokelau | 7 juin | 1956 | 7 juin | 1956 |
 | Oman | 30 octobre | 1998 | 30 octobre | 1999 |
 | Ouganda | 4 juin | 1963 S | 9 octobre | 1962 |
 | Ouzbékistan | 13 juillet | 1992 S | 13 juillet | 1992 |
@@ -449,16 +451,16 @@ Champ d’application le 11 juillet 2017
 | République tchèque | 1<sup>er</sup> janvier | 1993 S | 1<sup>er</sup> janvier | 1993 |
 | Roumanie | 28 mai | 1957 | 28 mai | 1958 |
 | Royaume-Uni | 3 juin | 1931 | 3 juin | 1932 |
-| [tab] Anguilla | 3 juin | 1931 | 3 juin | 1932 |
-| [tab] Bermudes | 3 juin | 1931 | 3 juin | 1932 |
-| [tab] Gibraltar | 3 juin | 1931 | 3 juin | 1932 |
-| [tab] Guernesey | 3 juin | 1931 | 3 juin | 1932 |
-| [tab] Île de Man | 3 juin | 1931 | 3 juin | 1932 |
-| [tab] Îles Falkland | 3 juin | 1931 | 3 juin | 1932 |
-| [tab] Îles Vierges britanniques | 3 juin | 1931 | 3 juin | 1932 |
-| [tab] Jersey | 3 juin | 1931 | 3 juin | 1932 |
-| [tab] Montserrat | 3 juin | 1931 | 3 juin | 1932 |
-| [tab] Sainte-Hélène | 3 juin | 1931 | 3 juin | 1932 |
+| Anguilla | 3 juin | 1931 | 3 juin | 1932 |
+| Bermudes | 3 juin | 1931 | 3 juin | 1932 |
+| Gibraltar | 3 juin | 1931 | 3 juin | 1932 |
+| Guernesey | 3 juin | 1931 | 3 juin | 1932 |
+| Île de Man | 3 juin | 1931 | 3 juin | 1932 |
+| Îles Falkland | 3 juin | 1931 | 3 juin | 1932 |
+| Îles Vierges britanniques | 3 juin | 1931 | 3 juin | 1932 |
+| Jersey | 3 juin | 1931 | 3 juin | 1932 |
+| Montserrat | 3 juin | 1931 | 3 juin | 1932 |
+| Sainte-Hélène | 3 juin | 1931 | 3 juin | 1932 |
 | Russie | 23 juin | 1956 | 23 juin | 1957 |
 | Rwanda<sup>*</sup> | 23 mai | 2001 S | 23 mai | 2002 |
 | Saint-Kitts-et-Nevis | 12 octobre | 2000 | 12 octobre | 2001 |
@@ -481,7 +483,6 @@ Champ d’application le 11 juillet 2017
 | Suède | 22 décembre | 1931 | 22 décembre | 1932 |
 | Suisse | 23 mai | 1940 | 23 mai | 1941 |
 | Suriname | 15 juin | 1976 S | 25 novembre | 1975 |
-| Swaziland | 26 avril | 1978 S | 26 avril | 1978 |
 | Syrie | 30 octobre | 1961 S | 30 octobre | 1961 |
 | Tadjikistan | 26 novembre | 1993 S | 26 novembre | 1993 |
 | Tanzanie | 30 janvier | 1962 S | 30 janvier | 1962 |
@@ -501,7 +502,7 @@ Champ d’application le 11 juillet 2017
 | Yémen | 29 juillet | 1976 | 29 juillet | 1977 |
 | Zambie | 2 décembre | 1964 S | 2 décembre | 1964 |
 | Zimbabwe | 27 août | 1998 | 27 août | 1999 |
-| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO, à l’exception de celles de la Suisse. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation internationale du Travail: www.ilo.org > Français > Normes > Consulter les normes internationales du travail > NORMLEX, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Du 3 juin 1931 au 30 juin 1997, la convention était applicable à Hong Kong sur la base d’une déclaration d’extension territoriale du Royaume-Uni. A partir du 1<sup>er</sup> juillet 1997, Hong Kong est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 6 juin 1997, la convention est applicable à la RAS Hong Kong à partir du 1<sup>er</sup> juillet 1997.<sup>b</sup> En vertu d’une déclaration de la République populaire de Chine du 13 juillet 1999, la convention est applicable à la Région administrative spéciale de Macao, à partir du <br>20 déc. 1999. |  |  |  |  |
+| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO, à l’exception de celles de la Suisse. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation internationale du Travail: www.ilo.org > Français > Normes > Consulter les normes internationales du travail > NORMLEX, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Du 3 juin 1931 au 30 juin 1997, la convention était applicable à Hong Kong sur la base d’une déclaration d’extension territoriale du Royaume-Uni. À partir du 1<sup>er</sup> juillet 1997, Hong Kong est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 6 juin 1997, la convention est applicable à la RAS Hong Kong à partir du 1<sup>er</sup> juillet 1997.<sup>b</sup> En vertu d’une déclaration de la République populaire de Chine du 13 juillet 1999, la convention est applicable à la Région administrative spéciale de Macao, à partir du <br>20 déc. 1999. |  |  |  |  |
 
 [^1]: La Conv. fut adoptée dans la quatorzième session de la Conférence internationale du Travail et signée par le président de cette session et le Directeur général du Bureau international du Travail. Chaque Etat ne devenait partie à cette Conv. qu’après avoir déposé son instrument de ratification (art. 28). Par suite de la dissolution de la Société des Nations et de l’amendement de la Constitution de l’Organisation internationale du Travail, certaines mod. de la Conv. sont devenues nécessaires en vue d’assurer l’exercice des fonctions de chancellerie qui étaient confiées précédemment au secrétaire général de la Société des Nations. On a tenu compte dans le présent texte de ces mod. apportées par la Conv. du 9 oct. 1946 (RS 0.822.719.0).
 [^2]: RO 56 998

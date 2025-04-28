@@ -4,8 +4,8 @@ sr: "0.822.713.9"
 eli: "https://fedlex.data.admin.ch/eli/cc/56/956_1002_1260"
 title: "Convenzione n. 29 del 28 giugno 1930 concernente il lavoro forzato od obbligatorio"
 lang: "it"
-version: "2017-07-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/56/956_1002_1260/20170711/it/xml/fedlex-data-admin-ch-eli-cc-56-956_1002_1260-20170711-it-xml-8.xml"
+version: "2025-04-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/56/956_1002_1260/20250429/it/xml/fedlex-data-admin-ch-eli-cc-56-956_1002_1260-20250429-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,13 +13,13 @@ format: "akn"
 
 RU **56**1256; FF **1939** I 761 ediz. franc. **1939** I 749 ediz. ted.
 
-Traduzione[^1]
+Traduzione
 
 Convenzione n. 29<br>concernente il lavoro forzato od obbligatorio
 
-Adottata a Ginevra il 28 giugno 1930[^2]<br>Approvata dall’Assemblea federale il 20 giugno 1939[^3]<br>Strumenti di ratifica depositati dalla Svizzera il 23 maggio 1940<br>Entrata in vigore per la Svizzera il 23 maggio 1941<br>Emendata dalle convenzioni n. 80[^4] e 116[^5]
+Adottata a Ginevra il 28 giugno 1930[^1]<br>Approvata dall’Assemblea federale il 20 giugno 1939[^2]<br>Strumenti di ratifica depositati dalla Svizzera il 23 maggio 1940<br>Entrata in vigore per la Svizzera il 23 maggio 1941<br>Emendata dalle convenzioni n. 80[^3] e 116[^4]
 
-(Stato 11 luglio 2017)
+(Stato 29 aprile 2025)
 
 *La Conferenza generale dell**’**Organizzazione internazionale del Lavoro,*
 
@@ -29,7 +29,7 @@ dopo aver deciso di adottare diverse proposte concernenti il lavoro forzato od o
 
 dopo aver deciso che queste proposte assumerebbero la forma di Convenzione internazionale,
 
-*adotta*, in questo ventottesimo giorno di giugno del millenovecentotrenta, la Convenzione seguente che sarà denominata Convenzione sul lavoro forzato, 1930, e che dovrà essere ratificata dagli Stati membri della Organizzazione internazionale del Lavoro, conformemente alle disposizioni della Costituzione dell’Organizzazione internazionale del Lavoro[^6]:
+*adotta*, in questo ventottesimo giorno di giugno del millenovecentotrenta, la Convenzione seguente che sarà denominata Convenzione sul lavoro forzato, 1930, e che dovrà essere ratificata dagli Stati membri della Organizzazione internazionale del Lavoro, conformemente alle disposizioni della Costituzione dell’Organizzazione internazionale del Lavoro[^5]:
 
 ###### Art. 1
 
@@ -210,7 +210,7 @@ Per i lavori sotterranei da eseguirsi nelle miniere non si ricorrerà al lavoro 
 
 ###### Art. 22
 
-I rapporti annuali che i membri ratificanti la presente Convenzione si impegnano a presentare all’Ufficio internazionale del Lavoro, conformemente alle disposizioni dell’art. 22 della Costituzione dell’Organizzazione internazionale del Lavoro[^7], sulle misure da essi prese per mettere in esecuzione le disposizioni della presente Convenzione, dovranno contenere dati il più possibile completi, per ciascun territorio che entra in linea di conto, sulla misura in cui si sarà ricorso al lavoro forzato od obbligatorio in questo territorio, come pure sui punti seguenti: scopi per cui si è fatto procedere a tale lavoro; aliquota di morbosità e di mortalità; ore di lavoro; metodi di pagamento dei salari e loro aliquote; come pure tutte le altre informazioni relative.
+I rapporti annuali che i membri ratificanti la presente Convenzione si impegnano a presentare all’Ufficio internazionale del Lavoro, conformemente alle disposizioni dell’art. 22 della Costituzione dell’Organizzazione internazionale del Lavoro[^6], sulle misure da essi prese per mettere in esecuzione le disposizioni della presente Convenzione, dovranno contenere dati il più possibile completi, per ciascun territorio che entra in linea di conto, sulla misura in cui si sarà ricorso al lavoro forzato od obbligatorio in questo territorio, come pure sui punti seguenti: scopi per cui si è fatto procedere a tale lavoro; aliquota di morbosità e di mortalità; ore di lavoro; metodi di pagamento dei salari e loro aliquote; come pure tutte le altre informazioni relative.
 
 ###### Art. 23
 
@@ -230,7 +230,7 @@ Il fatto di esigere illegalmente lavoro forzato od obbligatorio sarà punibile p
 
 <sup>1.</sup>
 
-Ogni membro dell’Organizzazione internazionale del Lavoro che ratifica la presente Convenzione si impegna ad applicarla ai territori soggetti alla sua sovranità, giurisdizione, protezione, tutela od autorità, nella misura in cui ha diritto di sottoscrivere impegni concernenti questioni di giurisdizione interna. Tuttavia, se questo membro intende prevalersi delle disposizioni dell’art. 35 della Costituzione dell’Organizzazione internazionale del Lavoro[^8], dovrà accompagnare la sua ratificazione d’una dichiarazione la quale faccia conoscere:
+Ogni membro dell’Organizzazione internazionale del Lavoro che ratifica la presente Convenzione si impegna ad applicarla ai territori soggetti alla sua sovranità, giurisdizione, protezione, tutela od autorità, nella misura in cui ha diritto di sottoscrivere impegni concernenti questioni di giurisdizione interna. Tuttavia, se questo membro intende prevalersi delle disposizioni dell’art. 35 della Costituzione dell’Organizzazione internazionale del Lavoro[^7], dovrà accompagnare la sua ratificazione d’una dichiarazione la quale faccia conoscere:
 
 - i. i territori in cui intende applicare integralmente le disposizioni della presente Convenzione;
 - ii. i territori in cui intende applicare le disposizioni della presente Convenzione con modificazioni e in che cosa consistono le dette modificazioni;
@@ -260,7 +260,7 @@ Non appena le ratificazioni di almeno due membri dell’Organizzazione internazi
 
 <sup>2.</sup> Ogni membro che abbia ratificato la presente Convenzione e che, nel termine di un anno dopo lo spirare del periodo di dieci anni menzionato nel capoverso precedente, non farà uso della facoltà di disdetta prevista dal presente articolo, sarà vincolato per un nuovo periodo di cinque anni e, in seguito, potrà disdire la presente Convenzione allo spirare di ogni periodo di cinque anni, alle condizioni previste dal presente articolo.
 
-###### Art. 31[^9]
+###### Art. 31[^8]
 
 Il Consiglio d’amministrazione dell’Ufficio internazionale del lavoro presenta alla Conferenza generale, ogni qualvolta lo reputi necessario, un rapporto sull’applicazione della presente convenzione ed esamina se occorre porre all’ordine del giorno della conferenza la questione della sua revisione totale o parziale.
 
@@ -278,7 +278,7 @@ I testi francese ed inglese della presente Convenzione faranno parimente stato.
 
 (Seguono le firme)
 
-Campo d’applicazione l’11 luglio 2017
+Campo d’applicazione il 29 aprile 2025
 
 | Stati partecipanti | Ratifica<br>Dichiarazione di successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -305,6 +305,7 @@ Campo d’applicazione l’11 luglio 2017
 | Bosnia e Erzegovina | 2 giugno | 1993 S | 2 giugno | 1993 |
 | Botswana | 5 giugno | 1997 | 5 giugno | 1998 |
 | Brasile | 25 aprile | 1957 | 25 aprile | 1958 |
+| Brunei | 12 giugno | 2023 | 12 giugno | 2024 |
 | Bulgaria | 22 settembre | 1932 | 22 settembre | 1933 |
 | Burkina Faso | 21 novembre | 1960 S | 21 novembre | 1960 |
 | Burundi<sup>*</sup> | 11 marzo | 1963 S | 11 marzo | 1963 |
@@ -315,7 +316,7 @@ Campo d’applicazione l’11 luglio 2017
 | Ceca, Repubblica | 1° gennaio | 1993 S | 1° gennaio | 1993 |
 | Ciad | 10 novembre | 1960 S | 10 novembre | 1960 |
 | Cile | 31 maggio | 1933 | 31 maggio | 1934 |
-| Cina |  |  |  |  |
+| Cina | 12 agosto | 2022 | 12 agosto | 2023 |
 | Hong Kong <sup>a</sup> | 6 giugno | 1997 | 1° luglio | 1997 |
 | Macao <sup>b</sup> | 13 luglio | 1999 | 20 dicembre | 1999 |
 | Cipro | 23 settembre | 1960 S | 23 settembre | 1960 |
@@ -324,6 +325,7 @@ Campo d’applicazione l’11 luglio 2017
 | Congo (Brazzaville) | 10 novembre | 1960 S | 10 novembre | 1960 |
 | Congo (Kinshasa) | 20 settembre | 1960 S | 20 settembre | 1960 |
 | Cook, Isole | 12 giugno | 2015 | 12 giugno | 2016 |
+| Corea del Sud | 20 aprile | 2021 | 20 aprile | 2022 |
 | Costa Rica | 2 giugno | 1960 | 2 giugno | 1961 |
 | Côte d’Ivoire | 21 novembre | 1960 S | 21 novembre | 1960 |
 | Croazia | 8 ottobre | 1991 S | 8 ottobre | 1991 |
@@ -415,7 +417,6 @@ Campo d’applicazione l’11 luglio 2017
 | Nigeria | 17 ottobre | 1960 S | 17 ottobre | 1960 |
 | Norvegia | 1° luglio | 1932 | 1° luglio | 1933 |
 | Nuova Zelanda | 29 marzo | 1938 | 29 marzo | 1939 |
-| Isole Cook | 4 dicembre | 1946 | 4 dicembre | 1946 |
 | Niue | 4 dicembre | 1946 | 4 dicembre | 1946 |
 | Tokelau | 7 giugno | 1956 | 7 giugno | 1956 |
 | Oman | 30 ottobre | 1998 | 30 ottobre | 1999 |
@@ -493,12 +494,11 @@ Campo d’applicazione l’11 luglio 2017
 | Zimbabwe | 27 agosto | 1998 | 27 agosto | 1999 |
 | * Riserve e dichiarazioni.<br>Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francesi e inglesi possono essere consultati sul sito internet dell’Organizzazione internazionale del lavoro: www.ilo.org/global/topics/labour-law/lang--fr/index.htm, oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> Dal 3 giu. 1931 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una <br>dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è <br>diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. <br>In virtù della dichiarazione cinese del 6 giu. 1997, la Conv. è applicabile alla RAS Hong Kong dal 1° lug. 1997.<sup>b</sup> In base a una dichiarazione della Repubblica Popolare Cinese del 13 lug. 1999, la Conv. è applicabile dal 20 dic. 1999 alla Regione amministrativa speciale (RAS) di Macao. |  |  |  |  |
 
-[^1]: Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della presente Raccolta.
-[^2]: La Conv. è stata adottata nella quattordicesima sessione della Conferenza internazionale del Lavoro e firmata dal Presidente di questa sessione e dal Direttore generale dell’Ufficio internazionale del Lavoro. I singoli Stati sono divenuti parte di questa Conv. solo con il deposito del rispettivo strumento di ratificazione (art. 28). In seguito allo scioglimento della Società delle Nazioni e all’emendamento della Costituzione dell’Organizzazione internazionale del Lavoro, sono divenute necessarie alcune modificazioni alla presente Conv. allo scopo di garantire l’esercizio delle funzioni di cancelleria affidate in precedenza al Segretario generale della Società delle Nazioni. Nel presente testo si è tenuto conto di queste modificazioni, introdotte dalla Conv. del 9 ott. 1946 (RS 0.822.719.0).
-[^3]: RU 56 1260
-[^4]: RS 0.822.719.0
-[^5]: RS 0.822.721.6
+[^1]: La Conv. è stata adottata nella quattordicesima sessione della Conferenza internazionale del Lavoro e firmata dal Presidente di questa sessione e dal Direttore generale dell’Ufficio internazionale del Lavoro. I singoli Stati sono divenuti parte di questa Conv. solo con il deposito del rispettivo strumento di ratificazione (art. 28). In seguito allo scioglimento della Società delle Nazioni e all’emendamento della Costituzione dell’Organizzazione internazionale del Lavoro, sono divenute necessarie alcune modificazioni alla presente Conv. allo scopo di garantire l’esercizio delle funzioni di cancelleria affidate in precedenza al Segretario generale della Società delle Nazioni. Nel presente testo si è tenuto conto di queste modificazioni, introdotte dalla Conv. del 9 ott. 1946 (RS 0.822.719.0).
+[^2]: RU 56 1260
+[^3]: RS 0.822.719.0
+[^4]: RS 0.822.721.6
+[^5]: RS 0.820.1
 [^6]: RS 0.820.1
 [^7]: RS 0.820.1
-[^8]: RS 0.820.1
-[^9]: Nuovo testo giusta l’art. 1° della Conv. n. 116 del 26 giu. 1961, approvato dall’AF il 2 ott. 1962 ed entrato in vigore per la Svizzera dal 5 nov. 1962 (RU 1962 1413 1411; FF 1962 947 ).
+[^8]: Nuovo testo giusta l’art. 1° della Conv. n. 116 del 26 giu. 1961, approvato dall’AF il 2 ott. 1962 ed entrato in vigore per la Svizzera dal 5 nov. 1962 (RU 1962 1413 1411; FF 1962 947 ).
