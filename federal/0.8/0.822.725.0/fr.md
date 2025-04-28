@@ -4,8 +4,8 @@ sr: "0.822.725.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/1982/327_327_327"
 title: "Convention n<sup>o</sup> 150 du 26 juin 1978 concernant l'administration du travail: rôle, fonctions et organisation"
 lang: "fr"
-version: "2023-09-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/327_327_327/20230906/fr/xml/fedlex-data-admin-ch-eli-cc-1982-327_327_327-20230906-fr-xml-2.xml"
+version: "2025-04-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/327_327_327/20250429/fr/xml/fedlex-data-admin-ch-eli-cc-1982-327_327_327-20250429-fr-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convention n<sup>o</sup> 150<br>concernant l’administration du travail:<br>rô
 
 Conclue à Genève le 26 juin 1978<br>Approuvée par l’Assemblée fédérale le 16 décembre 1980[^1]<br>Instrument de ratification déposé par la Suisse le 3 mars 1981<br>Entrée en vigueur pour la Suisse le 3 mars 1982
 
-(État le 6 septembre 2023)
+(État le 29 avril 2025)
 
 La Conférence générale de l’Organisation internationale du Travail,
 
@@ -147,9 +147,9 @@ Au cas où la Conférence adopterait une nouvelle convention portant révision t
 
 Les versions française et anglaise du texte de la présente convention font également foi.
 
-Champ d’application le 6 septembre 2023
+Champ d’application le 29 avril 2025
 
-| États parties | Ratification Déclaration de <br>succession (S) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Déclaration de <br>succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Albanie | 24 juillet | 2002 | 24 juillet | 2003 |
 | Algérie | 26 janvier | 1984 | 26 janvier | 1985 |
@@ -172,6 +172,7 @@ Champ d’application le 6 septembre 2023
 | Congo (Kinshasa) | 3 avril | 1987 | 3 avril | 1988 |
 | Corée (Sud) | 8 décembre | 1997 | 8 décembre | 1998 |
 | Costa Rica | 25 septembre | 1984 | 25 septembre | 1985 |
+| Côte d’Ivoire | 1<sup>er</sup> avril | 2016 | 1<sup>er</sup> avril | 2017 |
 | Cuba | 29 décembre | 1980 | 29 décembre | 1981 |
 | Danemark | 5 juin | 1981 | 5 juin | 1982 |
 | Dominique | 26 juillet | 2004 | 26 juillet | 2005 |
@@ -222,6 +223,7 @@ Champ d’application le 6 septembre 2023
 | Saint-Marin | 19 avril | 1988 | 19 avril | 1989 |
 | Serbie | 15 mars | 2013 | 15 mars | 2014 |
 | Seychelles | 23 novembre | 1999 | 23 novembre | 2000 |
+| Sierra Leone | 25 août | 2021 | 25 août | 2022 |
 | Suède | 11 juin | 1979 | 11 octobre | 1980 |
 | Suisse | 3 mars | 1981 | 3 mars | 1982 |
 | Suriname | 29 septembre | 1981 | 29 septembre | 1982 |
