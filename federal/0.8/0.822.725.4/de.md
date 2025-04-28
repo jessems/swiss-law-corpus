@@ -4,8 +4,8 @@ sr: "0.822.725.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/1984/1279_1279_1279"
 title: "Übereinkommen Nr. 154 vom 19. Juni 1981 über die Förderung der Kollektivverhandlungen"
 lang: "de"
-version: "2020-07-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1279_1279_1279/20200715/de/xml/fedlex-data-admin-ch-eli-cc-1984-1279_1279_1279-20200715-de-xml-5.xml"
+version: "2025-04-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1279_1279_1279/20250429/de/xml/fedlex-data-admin-ch-eli-cc-1984-1279_1279_1279-20250429-de-xml.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 16. November 1983
 
 In Kraft getreten für die Schweiz am 16. November 1984
 
-(Stand am 15. Juli 2020)
+(Stand am 29. April 2025)
 
 Die Allgemeine Konferenz der Internationalen Arbeitsorganisation,
 
@@ -156,7 +156,7 @@ Nimmt die Konferenz ein neues Übereinkommen an, welches das vorliegende Überei
 
 Der französische und der englische Wortlaut dieses Übereinkommens sind in gleicher Weise massgebend.
 
-Geltungsbereich am 15. Juli 2020
+Geltungsbereich am 29. April 2025
 
 | Vertragsstaaten | Ratifikation |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -171,6 +171,7 @@ Geltungsbereich am 15. Juli 2020
 | Benin | 10. Januar | 2012 | 10. Januar | 2013 |
 | Bosnien und Herzegowina | 26. September | 2014 | 26. September | 2015 |
 | Brasilien | 10. Juli | 1992 | 10. Juli | 1993 |
+| El Salvador | 7. Juni | 2022 | 7. Juni | 2023 |
 | Finnland | 9. Februar | 1983 | 9. Februar | 1984 |
 | Gabun | 6. Dezember | 1988 | 6. Dezember | 1989 |
 | Griechenland | 17. September | 1996 | 17. September | 1997 |
