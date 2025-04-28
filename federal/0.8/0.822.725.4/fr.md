@@ -4,8 +4,8 @@ sr: "0.822.725.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/1984/1279_1279_1279"
 title: "Convention n<sup>o</sup> 154 du 19 juin 1981 concernant la promotion de la négociation collective"
 lang: "fr"
-version: "2020-07-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1279_1279_1279/20200715/fr/xml/fedlex-data-admin-ch-eli-cc-1984-1279_1279_1279-20200715-fr-xml-5.xml"
+version: "2025-04-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1279_1279_1279/20250429/fr/xml/fedlex-data-admin-ch-eli-cc-1984-1279_1279_1279-20250429-fr-xml.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 16 novembre 1983
 
 Entrée en vigueur pour la Suisse le 16 novembre 1984
 
-(Etat le 15 juillet 2020)
+(État le 29 avril 2025)
 
 La Conférence générale de l’Organisation internationale du Travail,
 
@@ -156,7 +156,7 @@ Au cas où la Conférence adopterait une nouvelle convention portant révision t
 
 Les versions française et anglaise du texte de la présente convention font également foi.
 
-Champ d’application le 15 juillet 2020
+Champ d’application le 29 avril 2025
 
 | États parties | Ratification |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -173,6 +173,7 @@ Champ d’application le 15 juillet 2020
 | Brésil | 10 juillet | 1992 | 10 juillet | 1993 |
 | Chypre | 16 janvier | 1989 | 16 janvier | 1990 |
 | Colombie | 8 décembre | 2000 | 8 décembre | 2001 |
+| El Salvador | 7 juin | 2022 | 7 juin | 2023 |
 | Espagne | 11 septembre | 1985 | 11 septembre | 1986 |
 | Finlande | 9 février | 1983 | 9 février | 1984 |
 | Gabon | 6 décembre | 1988 | 6 décembre | 1989 |
