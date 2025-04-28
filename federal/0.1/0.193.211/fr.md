@@ -4,8 +4,8 @@ sr: "0.193.211"
 eli: "https://fedlex.data.admin.ch/eli/cc/18/517_433_502"
 title: "Convention du 29 juillet 1899 pour le règlement pacifique des conflits internationaux (avec acte final)"
 lang: "fr"
-version: "2015-10-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/18/517_433_502/20151029/fr/xml/fedlex-data-admin-ch-eli-cc-18-517_433_502-20151029-fr-xml-2.xml"
+version: "2025-04-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/18/517_433_502/20250429/fr/xml/fedlex-data-admin-ch-eli-cc-18-517_433_502-20250429-fr-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ RS **11** 177; FF **1900** III 73
 
 Texte original
 
-Convention<br>pour le règlement pacifique des conflits internationaux**<sup>[^1]</sup>**
+Convention<br>pour le règlement pacifique des conflits internationaux<sup>[^1]</sup>
 
 Conclue à La Haye le 29 juillet 1899
 
@@ -25,23 +25,23 @@ Instrument de ratification déposé par la Suisse le 29 décembre 1900
 
 Entré en vigueur pour la Suisse le 29 décembre 1900
 
-(Etat le 29 octobre 2015)
+(État le 29 avril 2025)
 
-Sa Majesté l’Empereur d’Allemagne, Roi de Prusse; Sa Majesté l’Empereur<br>d’Autriche, Roi de Bohême, etc., et Roi Apostolique de Hongrie; Sa Majesté le Roi des Belges; Sa Majesté l’Empereur de Chine; Sa Majesté le Roi de Danemark;<br>Sa Majesté le Roi d’Espagne et en Son nom Sa Majesté la Reine‑Régente du Royaume; le Président des Etats‑Unis d’Amérique; le Président des Etats‑Unis Mexicains; le Président de la République Française; Sa Majesté la Reine du Royaume‑Uni de la Grande‑Bretagne et d’Irlande, Impératrice des Indes;<br>Sa Majesté le Roi des Hellènes; Sa Majesté le Roi d’Italie; Sa Majesté l’Empereur du Japon; Son Altesse Royale le Grand‑Duc de Luxembourg, Duc de Nassau;<br>Son Altesse le Prince de Monténégro; Sa Majesté la Reine des Pays‑Bas;<br>Sa Majesté Impériale le Schah de Perse; Sa Majesté le Roi de Portugal et des<br>Algarves, etc.; Sa Majesté le Roi de Roumanie; Sa Majesté l’Empereur de Toutes les Russies; Sa Majesté le Roi de Serbie; Sa Majesté le Roi de Siam; Sa Majesté le Roi de Suède et de Norvège; le Conseil Fédéral Suisse; Sa Majesté l’Empereur des<br>Ottomans et Son Altesse Royale le Prince de Bulgarie,
+Sa Majesté l’Empereur d’Allemagne, Roi de Prusse; Sa Majesté l’Empereur<br>d’Autriche, Roi de Bohême, etc., et Roi Apostolique de Hongrie; Sa Majesté le Roi des Belges; Sa Majesté l’Empereur de Chine; Sa Majesté le Roi de Danemark;<br>Sa Majesté le Roi d’Espagne et en Son nom Sa Majesté la Reine‑Régente du Royaume; le Président des États‑Unis d’Amérique; le Président des États‑Unis Mexicains; le Président de la République Française; Sa Majesté la Reine du Royaume‑Uni de la Grande‑Bretagne et d’Irlande, Impératrice des Indes;<br>Sa Majesté le Roi des Hellènes; Sa Majesté le Roi d’Italie; Sa Majesté l’Empereur du Japon; Son Altesse Royale le Grand‑Duc de Luxembourg, Duc de Nassau;<br>Son Altesse le Prince de Monténégro; Sa Majesté la Reine des Pays‑Bas;<br>Sa Majesté Impériale le Schah de Perse; Sa Majesté le Roi de Portugal et des<br>Algarves, etc.; Sa Majesté le Roi de Roumanie; Sa Majesté l’Empereur de Toutes les Russies; Sa Majesté le Roi de Serbie; Sa Majesté le Roi de Siam; Sa Majesté le Roi de Suède et de Norvège; le Conseil Fédéral Suisse; Sa Majesté l’Empereur des<br>Ottomans et Son Altesse Royale le Prince de Bulgarie,
 
-animés de la ferme volonté de concourir au maintien de la paix générale;
+animés de la ferme volonté de concourir au maintien de la paix générale,
 
-résolus à favoriser de tous leurs efforts le règlement amiable des conflits internationaux;
+résolus à favoriser de tous leurs efforts le règlement amiable des conflits internationaux,
 
 reconnaissant la solidarité qui unit les membres de la société des nations civilisées,
 
-voulant étendre l’empire du droit et fortifier le sentiment de la justice internationale;
+voulant étendre l’empire du droit et fortifier le sentiment de la justice internationale,
 
-convaincus que l’institution permanente d’une juridiction arbitrale, accessible à tous, au sein des Puissances indépendantes peut contribuer efficacement à ce résultat;
+convaincus que l’institution permanente d’une juridiction arbitrale, accessible à tous, au sein des Puissances indépendantes peut contribuer efficacement à ce résultat,
 
 considérant les avantages d’une organisation générale et régulière de la procédure arbitrale,
 
-estimant avec l’Auguste Initiateur de la Conférence Internationale de la Paix qu’il importe de consacrer dans un accord international les principes d’équité et de droit sur lesquels reposent la sécurité des Etats et le bien‑être des Peuples;
+estimant avec l’Auguste Initiateur de la Conférence Internationale de la Paix qu’il importe de consacrer dans un accord international les principes d’équité et de droit sur lesquels reposent la sécurité des États et le bien‑être des Peuples,
 
 désirant conclure une Convention à cet effet, ont nommé pour Leurs plénipotentiaires, savoir:
 
@@ -55,7 +55,7 @@ sont convenus des dispositions suivantes.
 
 ###### Art. 1
 
-En vue de prévenir autant que possible le recours à la force dans les rapports entre les Etats, les Puissances signataires conviennent d’employer tous leurs efforts pour assurer le règlement pacifique des différends internationaux.
+En vue de prévenir autant que possible le recours à la force dans les rapports entre les États, les Puissances signataires conviennent d’employer tous leurs efforts pour assurer le règlement pacifique des différends internationaux.
 
 # Titre II Des bons offices et de la médiation
 
@@ -65,7 +65,7 @@ En cas de dissentiment grave ou de conflit, avant d’en appeler aux armes, les 
 
 ###### Art. 3
 
-Indépendamment de ce recours, les Puissances signataires jugent utile qu’une ou plusieurs Puissances étrangères au conflit offrent de leur propre initiative, en tant que les circonstances s’y prêtent, leurs bons offices ou leur médiation aux Etats en conflit.
+Indépendamment de ce recours, les Puissances signataires jugent utile qu’une ou plusieurs Puissances étrangères au conflit offrent de leur propre initiative, en tant que les circonstances s’y prêtent, leurs bons offices ou leur médiation aux États en conflit.
 
 Le droit d’offrir les bons offices ou la médiation appartient aux Puissances étrangères au conflit, même pendant le cours des hostilités.
 
@@ -73,7 +73,7 @@ L’exercice de ce droit ne peut jamais être considéré par I’une ou l’aut
 
 ###### Art. 4
 
-Le rôle du médiateur consiste à concilier les prétentions opposées et à apaiser les ressentiments qui peuvent s’être produits entre les Etats en conflit.
+Le rôle du médiateur consiste à concilier les prétentions opposées et à apaiser les ressentiments qui peuvent s’être produits entre les États en conflit.
 
 ###### Art. 5
 
@@ -93,9 +93,9 @@ Si elle intervient après l’ouverture des hostilités, elle n’interrompt pas
 
 Les Puissances signataires sont d’accord pour recommander l’application, dans les circonstances qui le permettent, d’une médiation spéciale sous la forme suivante.
 
-En cas de différend grave compromettant la paix, les Etats en conflit choisissent respectivement une Puissance à laquelle ils confient la mission d’entrer en rapport direct avec la Puissance choisie d’autre part, à l’effet de prévenir la rupture des relations pacifiques.
+En cas de différend grave compromettant la paix, les États en conflit choisissent respectivement une Puissance à laquelle ils confient la mission d’entrer en rapport direct avec la Puissance choisie d’autre part, à l’effet de prévenir la rupture des relations pacifiques.
 
-Pendant la durée de ce mandat, dont le terme, sauf stipulation contraire, ne peut excéder trente jours, les Etats en litige cessent tout rapport direct au sujet du conflit, lequel est considéré comme déféré exclusivement aux Puissances médiatrices. Celles‑ci doivent appliquer tous leurs efforts à régler le différend.
+Pendant la durée de ce mandat, dont le terme, sauf stipulation contraire, ne peut excéder trente jours, les États en litige cessent tout rapport direct au sujet du conflit, lequel est considéré comme déféré exclusivement aux Puissances médiatrices. Celles‑ci doivent appliquer tous leurs efforts à régler le différend.
 
 En cas de rupture effective des relations pacifiques, ces Puissances demeurent chargées de la mission commune de profiter de toute occasion pour rétablir la paix.
 
@@ -139,7 +139,7 @@ Le rapport de la Commission internationale d’enquête, limité à la constatat
 
 ###### Art. 15
 
-L’arbitrage international a pour objet le règlement de litiges entre les Etats par des juges de leur choix et sur la base du respect du droit.
+L’arbitrage international a pour objet le règlement de litiges entre les États par des juges de leur choix et sur la base du respect du droit.
 
 ###### Art. 16
 
@@ -201,7 +201,7 @@ En cas de décès ou de retraite d’un membre de la Cour, il est pourvu à son 
 
 Lorsque les Puissances signataires veulent s’adresser à la Cour permanente pour le règlement d’un différend survenu entre elles, le choix des arbitres appelés à former le Tribunal compétent pour statuer sur ce différend doit être fait dans la liste générale des membres de la Cour.
 
-A défaut de constitution du Tribunal arbitral par l’accord immédiat des Parties, il est procédé de la manière suivante.
+À défaut de constitution du Tribunal arbitral par l’accord immédiat des Parties, il est procédé de la manière suivante.
 
 Chaque Partie nomme deux arbitres et ceux‑ci choisissent ensemble un sur‑arbitre.
 
@@ -235,7 +235,7 @@ En conséquence, elles déclarent que le fait de rappeler aux Parties en conflit
 
 ###### Art. 28
 
-Un Conseil administratif permanent composé des représentants diplomatiques des Puissances signataires accrédités à La Haye et du ministre des Affaires Etrangères des Pays‑Bas, qui remplira les fonctions de Président, sera constitué dans cette ville le plus tôt possible après la ratification du présent Acte par neuf Puissances au moins.
+Un Conseil administratif permanent composé des représentants diplomatiques des Puissances signataires accrédités à La Haye et du ministre des Affaires Étrangères des Pays‑Bas, qui remplira les fonctions de Président, sera constitué dans cette ville le plus tôt possible après la ratification du présent Acte par neuf Puissances au moins.
 
 Ce Conseil sera chargé d’établir et d’organiser le Bureau international, lequel demeurera sous sa direction et sous son contrôle.
 
@@ -271,7 +271,7 @@ Les Puissances qui recourent à l’arbitrage signent un acte spécial (compromi
 
 Les fonctions arbitrales peuvent être conférées à un arbitre unique ou à plusieurs arbitres désignés par les Parties à leur gré, ou choisis par elles parmi les membres de la Cour permanente d’arbitrage établie par le présent Acte.
 
-A défaut de constitution du Tribunal par I’accord immédiat des Parties, il est procédé de la manière suivante.
+À défaut de constitution du Tribunal par I’accord immédiat des Parties, il est procédé de la manière suivante.
 
 Chaque Partie nomme deux arbitres et ceux‑ci choisissent ensemble un sur‑arbitre.
 
@@ -281,7 +281,7 @@ Si l’accord ne s’établit pas à ce sujet, chaque Partie désigne une Puissa
 
 ###### Art. 33
 
-Lorsqu’un Souverain ou un Chef d’Etat est choisi pour arbitre, la procédure arbitrale est réglée par lui.
+Lorsqu’un Souverain ou un Chef d’État est choisi pour arbitre, la procédure arbitrale est réglée par lui.
 
 ###### Art. 34
 
@@ -295,7 +295,7 @@ En cas de décès, de démission ou d’empêchement, pour quelque cause que ce 
 
 ###### Art. 36
 
-Le siège du Tribunal est désigné par les Parties. A défaut de cette désignation, le Tribunal siège à La Haye.
+Le siège du Tribunal est désigné par les Parties. À défaut de cette désignation, le Tribunal siège à La Haye.
 
 Le siège ainsi fixé ne peut, sauf le cas de force majeure, être changé par le Tribunal que de l’assentiment des Parties.
 
@@ -441,12 +441,13 @@ Fait à La Haye, le vingt‑neuf juillet mil huit cent quatre‑vingt‑dix‑ne
 
 (Suivent les signatures)
 
-Champ d’application 29 octobre 2015
+Champ d’application le 29 avril 2025
 
-| Etats parties | Ratification Adhésion (A) Déclaration de succession (S) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A)<br>Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Allemagne | 4 septembre | 1900 | 4 septembre | 1900 |
 | Argentine | 15 juin | 1907 A | 15 juin | 1907 |
+| Arménie | 23 avril | 2025 A | 23 avril | 2025 |
 | Australie | 1<sup>er</sup> avril | 1960 A | 1<sup>er</sup> avril | 1960 |
 | Autriche | 4 septembre | 1900 | 4 septembre | 1900 |
 | Bélarus | 4 juin | 1962 A | 4 juin | 1962 |
@@ -466,10 +467,10 @@ Champ d’application 29 octobre 2015
 | Cuba | 15 juin | 1907 A | 15 juin | 1907 |
 | Danemark | 4 septembre | 1900 | 4 septembre | 1900 |
 | El Salvador | 20 juin | 1907 A | 20 juin | 1907 |
-| Equateur | 3 juillet | 1907 A | 3 juillet | 1907 |
+| Équateur | 3 juillet | 1907 A | 3 juillet | 1907 |
 | Espagne | 4 septembre | 1900 | 4 septembre | 1900 |
-| Etats-Unis* | 4 septembre | 1900 | 4 septembre | 1900 |
-| Ethiopie | 30 juillet | 2003 A | 30 juillet | 2003 |
+| États-Unis* | 4 septembre | 1900 | 4 septembre | 1900 |
+| Éthiopie | 30 juillet | 2003 A | 30 juillet | 2003 |
 | Fidji | 26 janvier | 1973 S | 10 octobre | 1970 |
 | France | 4 septembre | 1900 | 4 septembre | 1900 |
 | Grèce | 4 avril | 1901 | 4 avril | 1901 |
@@ -487,7 +488,7 @@ Champ d’application 29 octobre 2015
 | Laos | 18 juillet | 1955 A | 18 juillet | 1955 |
 | Liban | 14 février | 1968 A | 14 février | 1968 |
 | Luxembourg | 12 juillet | 1901 | 12 juillet | 1901 |
-| Macédoine | 19 décembre | 2000 | 17 novembre | 1991 |
+| Macédoine du Nord | 19 décembre | 2000 | 17 novembre | 1991 |
 | Maurice | 3 août | 1970 S | 12 mars | 1968 |
 | Mexique | 17 avril | 1901 | 17 avril | 1901 |
 | Monténégro | 1<sup>er</sup> mars | 2007 S | 3 juin | 2006 |
@@ -498,10 +499,10 @@ Champ d’application 29 octobre 2015
 | Panama | 15 juin | 1907 A | 15 juin | 1907 |
 | Paraguay | 15 juin | 1907 A | 15 juin | 1907 |
 | Pays-Bas | 4 septembre | 1900 | 4 septembre | 1900 |
-| Aruba<sup>a</sup> | 4 septembre | 1900 | 4 septembre | 1900 |
-| Curaçao<sup>a</sup> | 4 septembre | 1900 | 10 octobre | 1900 |
-| Partie caraïbe (Bonaire, <br> Sint Eustatius et Saba)<sup>a</sup> | 4 septembre | 1900 | 4 septembre | 1900 |
-| Sint Maarten<sup>a</sup> | 4 septembre | 1900 | 4 septembre | 1900 |
+| Aruba | 4 septembre | 1900 | 4 septembre | 1900 |
+| Curaçao | 4 septembre | 1900 | 10 octobre | 1900 |
+| Partie caraïbe (Bonaire, <br> Sint Eustatius et Saba) | 4 septembre | 1900 | 4 septembre | 1900 |
+| Sint Maarten | 4 septembre | 1900 | 4 septembre | 1900 |
 | Pérou | 15 juin | 1907 A | 15 juin | 1907 |
 | Portugal | 4 septembre | 1900 | 4 septembre | 1900 |
 | République dominicaine | 15 juin | 1907 A | 15 juin | 1907 |
@@ -509,7 +510,7 @@ Champ d’application 29 octobre 2015
 | Royaume-Uni | 4 septembre | 1900 | 4 septembre | 1900 |
 | Russie | 4 septembre | 1900 | 4 septembre | 1900 |
 | Sénégal | 1<sup>er</sup> août | 1977 A | 1<sup>er</sup> août | 1977 |
-| Serbie * | 7 septembre | 2001 S | 11 avril | 1992 |
+| Serbie* | 7 septembre | 2001 S | 11 avril | 1992 |
 | Slovénie | 1<sup>er</sup> octobre | 1996 S | 25 juin | 1991 |
 | Sri Lanka | 9 février | 1955 A | 9 février | 1955 |
 | Suède | 4 septembre | 1900 | 4 septembre | 1900 |
@@ -521,39 +522,7 @@ Champ d’application 29 octobre 2015
 | Venezuela | 15 juin | 1907 A | 15 juin | 1907 |
 | Vietnam | 29 décembre | 2011 A | 29 décembre | 2011 |
 | Zimbabwe | 19 septembre | 1984 S | 18 avril | 1980 |
-| * Réserves et déclarations, voir ci-après. |  |  |  |  |
-| <sup>a</sup> Publication faisant suite à un changement du fonctionnement des relations constitutionnelles internes au sein du Royaume des Pays-Bas. |  |  |  |  |
-
-Réserves et déclarations
-
-# Etats‑Unis
-
-«Rien de ce qui est contenu dans cette convention ne peut être interprété de façon à obliger les Etats‑Unis d’Amérique à se départir de leur politique traditionnelle, en vertu de laquelle ils s’abstiennent d’intervenir, de s’ingérer ou de s’immiscer dans les questions politiques ou dans la politique ou dans l’administration intérieure d’aucun Etat étranger. Il est bien entendu également que rien dans la convention ne pourra être interprété comme impliquant un abandon par les Etats‑Unis d’Amérique de leur attitude traditionnelle à l’égard des questions purement américaines.»
-
-# Roumanie
-
-«Le gouvernement royal de Roumanie, complètement acquis au principe de l’arbitrage facultatif’ dont il apprécie toute l’importance dans les relations internationales, n’entend cependant pas prendre, par l’art. 15[^3], un engagement d’accepter un arbitrage dans tous les cas qui y sont prévus, et il croit devoir formuler des réserves expresses à cet égard.»
-
-«Il ne peut donc voter cet article que sous cette réserve.»
-
-«Le gouvernement royal de Roumanie déclare qu’il ne peut adhérer à l’art. 16[^4] qu’avec la réserve expresse, consignée au procès‑verbal, qu’il est décidé à ne pas accepter, en aucun cas, un arbitrage international, pour des contestations ou litiges antérieurs à la conclusion de la présente convention.»
-
-«Le gouvernement royal de Roumanie déclare qu’en adhérant à l’art. 18[^5] de la convention, il n’entend prendre aucun engagement en matière d’arbitrage obligatoire.»
-
-# Serbie
-
-«Au nom du gouvernement royal de Serbie, nous avons l’honneur de déclarer que l’adoption par nous du principe de bons offices et de la médiation n’implique pas une reconnaissance du droit pour les Etats tiers d’user de ces moyens autrement qu’avec la réserve extrême qu’exige la nature délicate de ces démarches.»
-
-«Nous n’admettrons les bons offices et la médiation qu’à condition de leur conserver pleinement et intégralement leur caractère de conseil purement amical et nous ne saurions jamais les accepter dans des formes et des circonstances telles qu’elles pourraient leur imprimer le caractère d’une intervention.»
-
-# Turquie
-
-«La délégation ottomane, considérant que ce travail de la conférence a été une œuvre de haute loyauté et d’humanité destinée uniquement à raffermir la paix générale en sauvegardant les intérêts et les droits de chacun, déclare, au nom de son gouvernement, adhérer à l’ensemble du projet qui vient d’être adopté, aux conditions suivantes:
-
-- 1 Il est formellement entendu que le recours aux bons offices, à la médiation, aux commissions d’enquête et à l’arbitrage est purement facultatif et ne saurait en aucun cas revêtir un caractère obligatoire ou dégénérer en intervention;
-- 2 Le gouvernement impérial aura à juger lui‑même des cas où ses intérêts lui permettraient d’admettre ces moyens, sans que son abstention ou son refus d’y avoir recours puissent être considérés par les Etats signataires comme un procédé peu amical.»
-
-«Il va de soi qu’en aucun cas les moyens dont il s’agit ne sauraient s’appliquer à des questions d’ordre intérieur.»
+| * Réserves et déclarationsLes réserves et déclarations ne sont pas publiées au RO. Les textes en anglais peuvent être consultés à l’adresse du site internet du dépositaire, du Ministère des Affaires Étrangères du Royaume des Pays-Bas: https://treatydatabase.overheid.nl/en/Treaty/Details/002330 ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
 
 Acte final de la Conférence internationale de la Paix
 
@@ -567,14 +536,14 @@ Les Puissances, dont l’énumération suit, ont pris part à la Conférence, po
 
 Dans une série de réunions, tenues du 18 mai au 29 juillet 1899, où les délégués précités ont été constamment animés du désir de réaliser, dans la plus large mesure possible, les vues généreuses de l’Auguste Initiateur de la Conférence et les intentions de leurs Gouvernements, la Conférence a arrêté, pour être soumis à la signature des plénipotentiaires, le texte des Conventions et Déclarations énumérées ci‑après et annexées au présent Acte:
 
-- I. Convention pour le règlement pacifique des conflits internationaux[^6].
-- II. Convention concernant les lois et coutumes de la guerre sur terre[^7].
-- III. Convention pour l’adaptation, à la guerre maritime, des principes de la Convention de Genève du 22 août 1864[^8].
+- I. Convention pour le règlement pacifique des conflits internationaux[^3].
+- II. Convention concernant les lois et coutumes de la guerre sur terre[^4].
+- III. Convention pour l’adaptation, à la guerre maritime, des principes de la Convention de Genève du 22 août 1864[^5].
 - IV.
   Trois Déclarations concernant:
-  - 1. L’interdiction de lancer des projectiles et des explosifs du haut de ballons ou par d’autres modes analogues nouveaux[^9];
-  - 2. L’interdiction de l’emploi des projectiles qui ont pour but unique de répandre des gaz asphyxiants ou délétères[^10];
-  - 3. L’interdiction de l’emploi de balles qui s’épanouissent ou s’aplatissent facilement dans le corps humain[^11] telles que les balles à enveloppe dure dont l’enveloppe ne couvrirait pas entièrement le noyau ou serait pourvue d’incisions.
+  - 1. L’interdiction de lancer des projectiles et des explosifs du haut de ballons ou par d’autres modes analogues nouveaux[^6];
+  - 2. L’interdiction de l’emploi des projectiles qui ont pour but unique de répandre des gaz asphyxiants ou délétères[^7];
+  - 3. L’interdiction de l’emploi de balles qui s’épanouissent ou s’aplatissent facilement dans le corps humain[^8] telles que les balles à enveloppe dure dont l’enveloppe ne couvrirait pas entièrement le noyau ou serait pourvue d’incisions.
 
 Ces Conventions et Déclarations formeront autant d’actes séparés. Ces actes porteront la date de ce jour et pourront être signés jusqu’au 31 décembre 1899 par les plénipotentiaires des Puissances représentées à la Conférence Internationale de la Paix à La Haye.
 
@@ -598,18 +567,15 @@ Les cinq derniers vœux ont été votés à l’unanimité, sauf quelques absten
 
 *En foi de quoi,* les plénipotentiaires ont signé le présent acte et y ont apposé leurs cachets.
 
-Fait à La Haye, le vingt‑neuf juillet mil huit cent quatre‑vingt‑dix‑neuf en un seul exemplaire qui sera déposé au Ministère des Affaires Etrangères et dont des copies, certifiées conformes, seront délivrées à toutes les Puissances représentées à la Conférence.
+Fait à La Haye, le vingt‑neuf juillet mil huit cent quatre‑vingt‑dix‑neuf en un seul exemplaire qui sera déposé au Ministère des Affaires Étrangères et dont des copies, certifiées conformes, seront délivrées à toutes les Puissances représentées à la Conférence.
 
 (Suivent les signatures)
 
 [^1]: Cette Conv. n’est encore applicable pour la Suisse que dans les rapports avec les puissances contractantes qui ne sont pas parties à la Conv. du 18 oct. 1907 (RS 0.193.212 art. 91). Voir la liste des Etats parties publiée ci‑après.
 [^2]: Ch. I 1 de l’AF du 10 déc. 1900 (RO 18 415)
-[^3]: Il s’agit de l’art. 15 du projet, devenu l’art. 16 du texte définitif de la convention.
-[^4]: Il s’agit de l’art. 16 du projet, devenu l’art. 17 du texte définitif de la convention.
-[^5]: Il s’agit de l’art. 18 du projet, devenu l’art. 19 du texte définitif de la convention.
-[^6]: Voir ci-devant.
-[^7]: RS 0.515.111
-[^8]: [RS 11 485]
-[^9]: [RO 18 468]
-[^10]: RS 0.515.102
-[^11]: RS 0.515.103
+[^3]: Voir ci-devant.
+[^4]: RS 0.515.111
+[^5]: [RS 11 485]
+[^6]: [RO 18 468]
+[^7]: RS 0.515.102
+[^8]: RS 0.515.103

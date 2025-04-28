@@ -4,22 +4,22 @@ sr: "0.193.211"
 eli: "https://fedlex.data.admin.ch/eli/cc/18/517_433_502"
 title: "Convenzione del 29 luglio 1899 per il regolamento pacifico dei conflitti internazionali (con Atto finale)"
 lang: "it"
-version: "2015-10-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/18/517_433_502/20151029/it/xml/fedlex-data-admin-ch-eli-cc-18-517_433_502-20151029-it-xml-2.xml"
+version: "2025-04-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/18/517_433_502/20250429/it/xml/fedlex-data-admin-ch-eli-cc-18-517_433_502-20250429-it-xml.xml"
 format: "akn"
 ---
 
 0.193.211
 
-CS **11** 179; FF **1900** III 1 ediz. ted. 73 ediz. franc.
+<sup></sup> CS **11** 179; FF **1900** III 1 ediz. ted. 73 ediz. franc.
 
-Traduzione*[^1]*
+Traduzione
 
-Convenzione<br>per il regolamento pacifico dei conflitti internazionali**<sup>[^2]</sup>**
+Convenzione<br>per il regolamento pacifico dei conflitti internazionali<sup>[^1]</sup>
 
-Conchiusa il 29 luglio 1899<br>Approvata dall’Assemblea federale il 10 dicembre 1900[^3]<br>Istrumento di ratificazione depositato dalla Svizzera il 29 dicembre 1900<br>Entrata in vigore per la Svizzera il 29 dicembre 1900
+Conchiusa il 29 luglio 1899<br>Approvata dall’Assemblea federale il 10 dicembre 1900[^2]<br>Istrumento di ratificazione depositato dalla Svizzera il 29 dicembre 1900<br>Entrata in vigore per la Svizzera il 29 dicembre 1900
 
-(Stato 29 ottobre 2015)
+(Stato 29 aprile 2025)
 
 Sua Maestà l’Imperatore di Germania, Re di Prussia; Sua Maestà l’Imperatore d’Austria, Re di Boemia, ecc. e Re Apostolico di Ungheria; Sua Maestà il Re dei Belgi; Sua Maestà l’Imperatore della Cina; Sua Maestà il Re di Danimarca;<br>in nome di Sua Maestà il Re di Spagna Sua Maestà la Regina Reggente del Regno;<br>il Presidente degli Stati Uniti d’America; il Presidente degli Stati Uniti Messicani;<br>il Presidente della Repubblica Francese; Sua Maestà la Regina del Regno Unito di Gran Bretagna e d’Irlanda, Imperatrice delle Indie; Sua Maestà il Re degli Elleni; Sua Maestà il Re d’Italia; Sua Maestà l’Imperatore del Giappone; Sua Altezza Reale il Granduca di Lussemburgo, Duca di Nassau; Sua Altezza il Principe di Montenegro; Sua Maestà la Regina dei Paesi Bassi. Sua Maestà Imperiale lo Scià di Persia; Sua Maestà il Re del Portogallo e degli Algarvi, ecc.; Sua Maestà il Re di Romania; Sua Maestà l’Imperatore di Tutte le Russie; Sua Maestà il Re di Serbia; Sua Maestà il Re del Siam; Sua Maestà il Re di Svezia e di Norvegia; il Consiglio Federale Svizzero; Sua Maestà l’Imperatore degli Ottomani e Sua Altezza Reale il Principe di Bulgaria,
 
@@ -431,11 +431,12 @@ Fatto all’Aja, il ventinove luglio milleottocentonovantanove, in un solo esemp
 
 (Seguono le firme)
 
-Campo d’applicazione il 29 ottobre 2015
+Campo d’applicazione il 29 aprile 2025
 
-| Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di <br>successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Argentina | 15 giugno | 1907 A | 15 giugno | 1907 |
+| Armenia | 23 aprile | 2025 A | 23 aprile | 2025 |
 | Australia | 1° aprile | 1960 A | 1° aprile | 1960 |
 | Austria | 4 settembre | 1900 | 4 settembre | 1900 |
 | Belarus | 4 giugno | 1962 A | 4 giugno | 1962 |
@@ -475,7 +476,7 @@ Campo d’applicazione il 29 ottobre 2015
 | Laos | 18 luglio | 1955 A | 18 luglio | 1955 |
 | Libano | 14 febbraio | 1968 A | 14 febbraio | 1968 |
 | Lussemburgo | 12 luglio | 1901 | 12 luglio | 1901 |
-| Macedonia | 19 dicembre | 2000 | 17 novembre | 1991 |
+| Macedonia del Nord | 19 dicembre | 2000 | 17 novembre | 1991 |
 | Maurizio | 3 agosto | 1970 S | 12 marzo | 1968 |
 | Messico | 17 aprile | 1901 | 17 aprile | 1901 |
 | Montenegro | 1° marzo | 2007 S | 3 giugno | 2006 |
@@ -485,7 +486,7 @@ Campo d’applicazione il 29 ottobre 2015
 | Paesi Bassi | 4 settembre | 1900 | 4 settembre | 1900 |
 | Aruba | 4 settembre | 1900 | 4 settembre | 1900 |
 | Curaçao | 4 settembre | 1900 | 4 settembre | 1900 |
-| Parte caraibica (Bonaire, Sant’Eustachio e Saba) | 4 settembre | 1900 | 4 settembre | 1900 |
+| Parte caraibica (Bonaire, <br> Sant’Eustachio e Saba) | 4 settembre | 1900 | 4 settembre | 1900 |
 | Sint Maarten | 4 settembre | 1900 | 4 settembre | 1900 |
 | Pakistan | 5 agosto | 1950 A | 5 agosto | 1950 |
 | Panama | 15 giugno | 1907 A | 15 giugno | 1907 |
@@ -511,38 +512,7 @@ Campo d’applicazione il 29 ottobre 2015
 | Venezuela | 15 giugno | 1907 A | 15 giugno | 1907 |
 | Vietnam | 29 dicembre | 2011 A | 29 dicembre | 2011 |
 | Zimbabwe | 19 settembre | 1984 S | 18 aprile | 1980 |
-| * Riserve e dichiarazioni, vedi qui appresso. |  |  |  |  |
-
-Riserve e dichiarazioni
-
-# Romania
-
-«Il governo reale di Romania, che ha fatto suo il principio dell’arbitrato facoltativo, di cui apprezza tutta l’importanza nelle relazioni internazionali, non intende tuttavia impegnarsi, approvando l’articolo 15[^4], ad accettare l’arbitrato in tutti i casi previsti ed esprime dunque le sue formali riserve a questo proposito.
-
-Esso può per conseguenza approvare l’articolo 15[^5] soltanto con questa riserva».
-
-«Il Governo Reale di Romania dichiara che può aderire all’articolo 16[^6] Soltanto con la riserva espressa, iscritta a protocollo, che è deciso a non accettare in nessun caso un arbitrato internazionale per le contestazioni o i litigi anteriori alla conclusione della presente Convenzione».
-
-«Il Governo Reale di Romania a dichiara che, approvando l’articolo 18[^7] della Convenzione, non intende assumere nessun impegno in materia di arbitrato obbligatorio».
-
-# Serbia
-
-«In nome del governo reale di Serbia, abbiamo l’onore di dichiarare che, accogliendo il principio dei buoni uffici e della mediazione, intendiamo riconoscere il diritto degli Stati terzi di ricorrere a queste procedure solo con tutte le riserve richieste dalla natura delicata di tali passi.
-
-Ammetteremo i buoni uffici e la mediazione alla sola condizione che il carattere di consiglio puramente amichevole sia pienamente e integralmente conservato e non potremo mai accettarli in forme e in circostanze capaci di farli apparire come un intervento».
-
-# Stati Uniti
-
-«Nessuna disposizione contenuta in questa Convenzione può essere interpretata in modo che gli Stati Uniti siano obbligati a modificare la loro politica tradizionale, in virtù della quale si astengono da qualsiasi intervento, ingerenza o interferenza nelle questioni politiche, nella politica o nell’amministrazione interna degli Stati esteri. Rimane parimente inteso che nessuna disposizione contenuta nella Convenzione può essere interpretata nel senso che gli Stati Uniti d’America debbano abbandonare il loro tradizionale atteggiamento rispetto alle questioni puramente americane».
-
-# Turchia
-
-«La Delegazione turca, considerato come il lavoro della Conferenza sia stato un’opera di alta lealtà e di umanità, destinata unicamente a rafforzare la pace generale salvaguardando gli interessi e i diritti di ciascuno, dichiara in nome del suo Governo, di approvare il progetto adottato nel suo insieme, alle seguenti condizioni:
-
-- 1. è formalmente inteso che i buoni uffici, la mediazione, le commissioni d’inchiesta e l’arbitrato avranno carattere puramente facoltativo e in nessun caso potranno assumere carattere obbligatorio o d’intervento;
-- 2. il Governo Imperiale giudicherà esso stesso in quali casi i suoi interessi gli permettano di ammettere tali procedure, senza che la sua astensione o il suo rifiuto di ricorrervi possano essere considerati da parte degli Stati firmatari come un gesto poco amichevole.
-
-È evidente che in nessun caso le procedure di cui si tratta potranno essere applicate a questioni di natura interna».
+| * Riserve e dichiarazioni.Le riserve e dichiarazioni non sono pubblicate nella RU. I testi, in inglese, possono essere consultati sul sito Internet del Depositario, del Ministero degli Affari Esteri del Regno dei Paesi Bassi: https://treatydatabase.overheid.nl/en/Treaty/Details/002330 oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.[tab] |  |  |  |  |
 
 Atto finale
 
@@ -558,14 +528,14 @@ Le Potenze, di cui segue l’enumerazione, hanno preso parte alla Conferenza, pe
 
 In una serie di riunioni tenute dal 18 maggio al 29 luglio 1899, nelle quali i delegati delle Potenze sono stati costantemente animati dal desiderio di realizzare, nella più larga misura possibile, le vedute generose dell’Augusto Iniziatore della Conferenza e le intenzioni dei loro Governi, la Conferenza ha stabilito, per essere sottoposto alla firma dei plenipotenziari il testo delle Convenzioni e delle Dichiarazioni enumerate qui appresso e allegate al presente Atto:
 
-- I. Convenzione per il regolamento pacifico dei conflitti internazionali[^8].
-- II. Convenzione concernente le leggi e costumi della guerra per terra[^9].
-- III. Convenzione per l’applicazione alla guerra marittima dei principi della Convenzione di Ginevra del 22 agosto 1864[^10]
+- I. Convenzione per il regolamento pacifico dei conflitti internazionali[^3].
+- II. Convenzione concernente le leggi e costumi della guerra per terra[^4].
+- III. Convenzione per l’applicazione alla guerra marittima dei principi della Convenzione di Ginevra del 22 agosto 1864[^5]
 - IV.
   Tre Dichiarazioni concernenti:
-  - 1. la proibizione di lanciare proiettili ed esplodenti dall’alto dei palloni o con altri nuovi mezzi analoghi[^11];
-  - 2. la proibizione dell’uso di proiettili che abbiano per fine unico di spandere dei gas asfissianti o deleteri[^12];
-  - 3. la proibizione dell’uso di palle, che si dilatano o si schiacciano facilmente nel corpo umano[^13], come le palle a involucro duro, il quale non copra del tutto il nocciolo, o sia inciso.
+  - 1. la proibizione di lanciare proiettili ed esplodenti dall’alto dei palloni o con altri nuovi mezzi analoghi[^6];
+  - 2. la proibizione dell’uso di proiettili che abbiano per fine unico di spandere dei gas asfissianti o deleteri[^7];
+  - 3. la proibizione dell’uso di palle, che si dilatano o si schiacciano facilmente nel corpo umano[^8], come le palle a involucro duro, il quale non copra del tutto il nocciolo, o sia inciso.
 
 Queste Convenzioni e Dichiarazioni formeranno altrettanti atti separati. Questi atti avranno la data d’oggi e potranno essere firmati fino al 31 dicembre 1899 dai plenipotenziari delle Potenze rappresentate alla Conferenza Internazionale per la Pace all’Aja.
 
@@ -593,16 +563,11 @@ Fatto all’Aja il ventinove luglio milleottocentonovantanove in un solo esempla
 
 (Seguono le firme)
 
-[^1]: Dal testo originale francese.
-[^2]: Per la Svizzera la presente Conv. è ancora applicabile solo nei rapporti con gli Stati contraenti che non hanno aderito alla conv. del 18 ott. 1907 (RS 0.193.212 art. 91). Vedi l’elenco degli Stati partecipanti qui appresso.
-[^3]: N. I 1 del DF dei 10 dic. 1900 (RU 18 433).
-[^4]: Trattasi dell’art. 15 del progetto, divenuto l’art. 16 del testo definitivo.
-[^5]: Trattasi dell’art. 15 del progetto, divenuto l’art. 16 del testo definitivo.
-[^6]: Trattasi dell’art. 16 del progetto, divenuto l’art. 17 dei testo definitivo.
-[^7]: Trattasi dell’art. 18 del progetto, divenuto l’art. 19 del testo definitivo.
-[^8]: Vedi qui avanti.
-[^9]: RS 0.515.111
-[^10]: [CS 11 489]
-[^11]: [RU 18 523]
-[^12]: RS 0.515.102
-[^13]: RS 0.515.103
+[^1]: Per la Svizzera la presente Conv. è ancora applicabile solo nei rapporti con gli Stati contraenti che non hanno aderito alla conv. del 18 ott. 1907 (RS 0.193.212 art. 91). Vedi l’elenco degli Stati partecipanti qui appresso.
+[^2]: N. I 1 del DF dei 10 dic. 1900 (RU 18 433).
+[^3]: Vedi qui avanti.
+[^4]: RS 0.515.111
+[^5]: [CS 11 489]
+[^6]: [RU 18 523]
+[^7]: RS 0.515.102
+[^8]: RS 0.515.103
