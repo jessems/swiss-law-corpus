@@ -4,8 +4,8 @@ sr: "0.822.725.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/1982/327_327_327"
 title: "Convenzione n. 150 del 26 giugno 1978 concernente l'amministrazione del lavoro: ruolo, funzioni e organizzazione"
 lang: "it"
-version: "2023-09-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/327_327_327/20230906/it/xml/fedlex-data-admin-ch-eli-cc-1982-327_327_327-20230906-it-xml-2.xml"
+version: "2025-04-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/327_327_327/20250429/it/xml/fedlex-data-admin-ch-eli-cc-1982-327_327_327-20250429-it-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convenzione n. 150<br>concernente l’amministrazione del lavoro:<br>ruolo, funz
 
 Conclusa a Ginevra il 26 giugno 1978<br>Approvata dall’Assemblea federale il 16 dicembre 1980[^1]<br>Ratificata con strumenti depositati dalla Svizzera il 3 marzo 1981<br>Entrata in vigore per la Svizzera il 3 marzo 1982
 
-(Stato 6 settembre 2023)
+(Stato 29 aprile 2025)
 
 La Conferenza generale dell’Organizzazione internazionale del Lavoro,
 
@@ -134,7 +134,9 @@ Ogniqualvolta lo riterrà necessario, il Consiglio d’amministrazione dell’Uf
 
 ###### Art. 17
 
-l. Ove la Conferenza adottasse una nuova convenzione con revisione totale o parziale della presente, e a meno che la nuova convenzione non disponga altrimenti:
+<sup>1.</sup>
+
+Ove la Conferenza adottasse una nuova convenzione con revisione totale o parziale della presente, e a meno che la nuova convenzione non disponga altrimenti:
 
 - a) la ratificazione, da parte di un Membro, della nuova convenzione sulla revisione comporterà, di pieno diritto, nonostante l’articolo 13 qui innanzi, la disdetta immediata della presente convenzione, purché la nuova convenzione già sia entrata in vigore;
 - b) a decorrere dalla data dell’entrata in vigore della nuova convenzione, la presente cesserebbe d’essere aperta alla ratificazione dei Membri.
@@ -145,9 +147,9 @@ l. Ove la Conferenza adottasse una nuova convenzione con revisione totale o pa
 
 Le versioni francese e inglese del presente testo fanno parimente fede.
 
-Campo d’applicazione il 6 settembre 2023
+Campo d’applicazione il 29 aprile 2025
 
-| Stati partecipanti | Ratifica Dichiarazione di successione (S) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Dichiarazione di <br>successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Albania | 24 luglio | 2002 | 24 luglio | 2003 |
 | Algeria | 26 gennaio | 1984 | 26 gennaio | 1985 |
@@ -170,6 +172,7 @@ Campo d’applicazione il 6 settembre 2023
 | Congo (Kinshasa) | 3 aprile | 1987 | 3 aprile | 1988 |
 | Corea (Sud) | 8 dicembre | 1997 | 8 dicembre | 1998 |
 | Costa Rica | 25 settembre | 1984 | 25 settembre | 1985 |
+| Côte d’Ivoire | 1° aprile | 2016 | 1° aprile | 2017 |
 | Cuba | 29 dicembre | 1980 | 29 dicembre | 1981 |
 | Danimarca | 5 giugno | 1981 | 5 giugno | 1982 |
 | Dominica | 26 luglio | 2004 | 26 luglio | 2005 |
@@ -218,6 +221,7 @@ Campo d’applicazione il 6 settembre 2023
 | San Marino | 19 aprile | 1988 | 19 aprile | 1989 |
 | Seicelle | 23 novembre | 1999 | 23 novembre | 2000 |
 | Serbia | 15 marzo | 2013 | 15 marzo | 2014 |
+| Sierra Leone | 25 agosto | 2021 | 25 agosto | 2022 |
 | Spagna | 3 marzo | 1982 | 3 marzo | 1983 |
 | Stati Uniti | 3 marzo | 1995 | 3 marzo | 1996 |
 | Suriname | 29 settembre | 1981 | 29 settembre | 1982 |
