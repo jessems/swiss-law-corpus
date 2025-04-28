@@ -4,8 +4,8 @@ sr: "0.822.724.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/253"
 title: "Convention n<sup>o</sup> 144 du 21 juin 1976 concernant les consultations tripartites destinées à promouvoir la mise en uvre des normes internationales du travail"
 lang: "fr"
-version: "2024-10-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/253/20241010/fr/xml/fedlex-data-admin-ch-eli-cc-2003-253-20241010-fr-xml-1.xml"
+version: "2025-04-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/253/20250429/fr/xml/fedlex-data-admin-ch-eli-cc-2003-253-20250429-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 28 juin 2000
 
 Entrée en vigueur pour la Suisse le 28 juin 2001
 
-(État le 10 octobre 2024)
+(État le 29 avril 2025)
 
 La Conférence générale de l’Organisation internationale du Travail,
 
@@ -128,7 +128,7 @@ Les versions française et anglaise du texte de la présente Convention font ég
 
 (Suivent les signatures)
 
-Champ d’application le 10 octobre 2024
+Champ d’application le 29 avril 2025
 
 | États parties | Ratification<br>Adhésion (A)<br>Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -210,6 +210,7 @@ Champ d’application le 10 octobre 2024
 | Guyana | 10 janvier | 1983 S | 10 janvier | 1983 |
 | Honduras | 12 juin | 2012 | 12 juin | 2013 |
 | Hongrie | 4 janvier | 1994 | 4 janvier | 1995 |
+| [tab]Îles Cook | 15 août | 2018 | 15 août | 2019 |
 | Inde | 27 février | 1978 | 27 février | 1979 |
 | Indonésie | 17 octobre | 1990 | 17 octobre | 1991 |
 | Iraq | 11 septembre | 1978 | 11 septembre | 1979 |
@@ -223,12 +224,14 @@ Champ d’application le 10 octobre 2024
 | Kazakhstan | 13 décembre | 2000 | 13 décembre | 2001 |
 | Kenya | 6 juin | 1990 | 6 juin | 1991 |
 | Kirghizistan | 12 janvier | 2007 | 12 janvier | 2008 |
+| Kiribati | 25 juin | 2019 | 25 juin | 2020 |
 | Koweït | 15 août | 2000 | 15 août | 2001 |
 | Laos | 29 octobre | 2010 | 29 octobre | 2011 |
 | Lesotho | 27 janvier | 1998 | 27 janvier | 1999 |
 | Lettonie | 25 juillet | 1994 | 25 juillet | 1995 |
 | Libéria | 25 mars | 2003 | 25 mars | 2004 |
 | Lituanie | 26 septembre | 1994 | 26 septembre | 1995 |
+| Luxembourg | 18 mars | 2021 | 18 mars | 2022 |
 | Macédoine du Nord | 8 décembre | 2005 | 8 décembre | 2006 |
 | Madagascar | 22 avril | 1997 | 22 avril | 1998 |
 | Malaisie | 14 juin | 2002 | 14 juin | 2003 |
@@ -250,11 +253,11 @@ Champ d’application le 10 octobre 2024
 | Nigéria | 3 mai | 1994 | 3 mai | 1995 |
 | Norvège | 9 août | 1977 | 9 août | 1978 |
 | Nouvelle-Zélande<sup>*</sup> | 5 juin | 1987 | 5 juin | 1988 |
-| Îles Cook | 15 août | 2018 | 15 août | 2019 |
 | Ouganda | 13 janvier | 1994 | 13 janvier | 1995 |
 | Ouzbékistan | 13 août | 2019 | 13 août | 2020 |
 | Pakistan | 25 octobre | 1994 | 25 octobre | 1995 |
 | Panama | 11 juin | 2015 | 11 juin | 2016 |
+| Papouasie-Nouvelle-Guinée | 27 septembre | 2023 | 27 septembre | 2024 |
 | Pays-Bas | 27 juillet | 1978 | 27 juillet | 1979 |
 | Aruba | 6 août | 1986 | 6 août | 1986 |
 | Pérou | 8 novembre | 2004 | 8 novembre | 2005 |
@@ -280,6 +283,7 @@ Champ d’application le 10 octobre 2024
 | Singapour | 4 octobre | 2010 | 4 octobre | 2011 |
 | Slovaquie | 10 février | 1997 | 10 février | 1998 |
 | Slovénie | 29 juin | 2011 | 29 juin | 2012 |
+| Somalie | 8 mars | 2021 | 8 mars | 2022 |
 | Soudan | 17 mars | 2021 A | 17 mars | 2022 |
 | Sri Lanka | 17 mars | 1994 | 17 mars | 1995 |
 | Suède | 16 mai | 1977 | 16 mai | 1978 |
