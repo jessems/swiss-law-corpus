@@ -4,8 +4,8 @@ sr: "0.822.725.9"
 eli: "https://fedlex.data.admin.ch/eli/cc/1986/967_967_967"
 title: "Convenzione n. 159 del 20 giugno 1983 concernente la riabilitazione professionale e l'impiego delle persone andicappate"
 lang: "it"
-version: "2023-09-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/967_967_967/20230906/it/xml/fedlex-data-admin-ch-eli-cc-1986-967_967_967-20230906-it-xml-2.xml"
+version: "2025-04-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/967_967_967/20250429/it/xml/fedlex-data-admin-ch-eli-cc-1986-967_967_967-20250429-it-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convenzione n. 159<br>concernente la riabilitazione professionale<br>e l’impie
 
 Conchiusa a Ginevra il 20 giugno 1983<br>Approvata dall’Assemblea federale il 21 marzo 1985[^1]<br>Ratificata con strumenti depositati dalla Svizzera il 20 giugno 1985<br>Entrata in vigore per la Svizzera il 20 giugno 1986
 
-(Stato 6 settembre 2023)
+(Stato 29 aprile 2025)
 
 La Conferenza generale dell’Organizzazione internazionale del Lavoro,
 
@@ -93,7 +93,7 @@ Le ratifiche formali della presente Convenzione verranno comunicate al Direttore
 
 ###### Art. 11
 
-l. La presente Convenzione sarà vincolante solo per i Membri dell’Organizzazione internazionale del Lavoro la cui ratifica sia stata registrata dal Direttore Generale.
+<sup>1.</sup> La presente Convenzione sarà vincolante solo per i Membri dell’Organizzazione internazionale del Lavoro la cui ratifica sia stata registrata dal Direttore Generale.
 
 <sup>2.</sup> Essa entrerà in vigore dodici mesi dopo che le ratifiche di due Membri saranno state registrate dal Direttore Generale.
 
@@ -136,14 +136,15 @@ I due testi francese ed inglese della presente Convenzione fanno ugualmente fede
 
 (Seguono le firme)
 
-Campo d’applicazione il 6 settembre 2023
+Campo d’applicazione il 29 aprile 2025
 
-| Stati partecipanti | Ratifica Dichiarazione di successione (S) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Dichiarazione <br>di successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Afghanistan | 7 aprile | 2010 | 7 aprile | 2011 |
 | Argentina | 13 aprile | 1987 | 13 aprile | 1988 |
 | Australia | 7 agosto | 1990 | 7 agosto | 1991 |
 | Azerbaigian | 19 maggio | 1992 S | 19 maggio | 1992 |
+| Bahamas | 30 novembre | 2022 | 30 novembre | 2023 |
 | Bahrein | 2 giugno | 1999 | 2 giugno | 2000 |
 | Belgio | 10 giugno | 2015 | 10 giugno | 2016 |
 | Bolivia | 19 dicembre | 1996 | 19 dicembre | 1997 |
@@ -224,7 +225,6 @@ Campo d’applicazione il 6 settembre 2023
 | Yemen | 18 novembre | 1991 | 18 novembre | 1992 |
 | Zambia | 5 gennaio | 1989 | 5 gennaio | 1990 |
 | Zimbabwe | 27 agosto | 1998 | 27 agosto | 1999 |
-| <sup>*</sup> Riserve e dichiarazioni.Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francesi e inglesi si possono consultare sul sito Internet dell’Organizzazione internazionale del lavoro: www.ilo.org > Français > Normes du travail > NORMLEX > Instruments > Conventions et recommandations à jour od ottenere presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna. |  |  |  |  |
 
 [^1]: RU 1986 966
 [^2]: RS 0.120
