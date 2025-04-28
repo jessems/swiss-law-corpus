@@ -4,26 +4,22 @@ sr: "0.822.720.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/1973/1602_1602_1602"
 title: "Convention n<sup>o</sup> 100 du 29 juin 1951 concernant l'égalité de rémunération entre la main-d'oeuvre masculine et la main-d'oeuvre féminine pour un travail de valeur égale"
 lang: "fr"
-version: "2019-03-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1602_1602_1602/20190327/fr/xml/fedlex-data-admin-ch-eli-cc-1973-1602_1602_1602-20190327-fr-xml-2.xml"
+version: "2025-04-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1602_1602_1602/20250429/fr/xml/fedlex-data-admin-ch-eli-cc-1973-1602_1602_1602-20250429-fr-xml.xml"
 format: "akn"
 ---
 
 0.822.720.0
 
-[^1]ro Texte original
+<sup></sup>RO **1973** 1602; FF **1971** II 1541
+
+Texte original
 
 Convention n<sup>o</sup> 100<br>concernant l’égalité de rémunération<br>entre la main-d’œuvre masculine et la main‑d’œuvre <br>féminine pour un travail de valeur égale
 
-Adoptée à Genève le 29 juin 1951
+Adoptée à Genève le 29 juin 1951<br>Approuvée par l’Assemblée fédérale le 15 juin 1972[^1]<br>Instrument de ratification déposé par la Suisse le 25 octobre 1972<br>Entrée en vigueur pour la Suisse le 25 octobre 1973
 
-Approuvée par l’Assemblée fédérale le 15 juin 1972[^2]
-
-Instrument de ratification déposé par la Suisse le 25 octobre 1972
-
-Entrée en vigueur pour la Suisse le 25 octobre 1973
-
-(Etat le 27 mars 2019)
+(État le 29 avril 2025)
 
 La Conférence générale de l’Organisation internationale du Travail,
 
@@ -83,7 +79,7 @@ Les ratifications formelles de la présente convention seront communiquées au D
 
 <sup>1.</sup>
 
-Les déclarations qui seront communiquées au Directeur général du Bureau international du Travail, conformément au par. 2 de l’art. 35 de la Constitution de l’Organisation internationale du Travail[^3], devront faire connaître:
+Les déclarations qui seront communiquées au Directeur général du Bureau international du Travail, conformément au par. 2 de l’art. 35 de la Constitution de l’Organisation internationale du Travail[^2], devront faire connaître:
 
 - a) lés territoires pour lesquels le Membre intéressé s’engage à ce que les dispositions de la convention soient appliquées sans modification;
 - b) les territoires pour lesquels il s’engage à ce que les dispositions de la convention soient appliquées avec des modifications, et en quoi consistent lesdites modifications;
@@ -98,7 +94,7 @@ Les déclarations qui seront communiquées au Directeur général du Bureau inte
 
 ###### Art. 8
 
-<sup>1.</sup> Les déclarations communiquées au Directeur général du Bureau international du Travail conformément aux par. 4 et 5 de l’art. 35 de la Constitution de l’Organisation internationale du Travail[^4] doivent indiquer si les dispositions de la convention seront appliquées dans le territoire avec ou sans modifications; lorsque la déclaration indique que les dispositions de la convention s’appliquent sous réserve de modifications, elle doit spécifier en quoi consistent lesdites modifications.
+<sup>1.</sup> Les déclarations communiquées au Directeur général du Bureau international du Travail conformément aux par. 4 et 5 de l’art. 35 de la Constitution de l’Organisation internationale du Travail[^3] doivent indiquer si les dispositions de la convention seront appliquées dans le territoire avec ou sans modifications; lorsque la déclaration indique que les dispositions de la convention s’appliquent sous réserve de modifications, elle doit spécifier en quoi consistent lesdites modifications.
 
 <sup>2.</sup> Le Membre ou les Membres ou l’autorité internationale intéressés pourront renoncer entièrement ou partiellement, par une déclaration ultérieure, au droit d’invoquer une modification indiquée dans une déclaration antérieure.
 
@@ -118,7 +114,7 @@ Les déclarations qui seront communiquées au Directeur général du Bureau inte
 
 ###### Art. 11
 
-Le Directeur général du Bureau international du Travail communiquera au Secrétaire général des Nations Unies aux fins d’enregistrement, conformément à l’art. 102 de la Charte des Nations Unies[^5], des renseignements complets au sujet de toutes ratifications, de toutes déclarations et de tous actes de dénonciation qu’il aura enregistrés conformément aux articles précédents.
+Le Directeur général du Bureau international du Travail communiquera au Secrétaire général des Nations Unies aux fins d’enregistrement, conformément à l’art. 102 de la Charte des Nations Unies[^4], des renseignements complets au sujet de toutes ratifications, de toutes déclarations et de tous actes de dénonciation qu’il aura enregistrés conformément aux articles précédents.
 
 ###### Art. 12
 
@@ -139,9 +135,9 @@ Au cas où la Conférence adopterait une nouvelle convention portant revision to
 
 Les versions française et anglaise du texte de la présente convention font également foi.
 
-Champ d’application le 27 mars 2019
+Champ d’application le 29 avril 2025
 
-| Etats parties | Ratification Déclaration de <br>succession (S) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Déclaration de <br>succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Afghanistan | 22 août | 1969 | 22 août | 1970 |
 | Afrique du Sud | 30 mars | 2000 | 30 mars | 2001 |
@@ -154,7 +150,7 @@ Champ d’application le 27 mars 2019
 | Argentine | 24 septembre | 1956 | 24 septembre | 1957 |
 | Arménie | 29 juillet | 1994 | 29 juillet | 1995 |
 | Australie* | 10 décembre | 1974 | 10 décembre | 1975 |
-| [tab] Ile Norfolk <sup>a</sup> | 8 février | 1996 | 8 février | 1996 |
+| Île Norfolk <sup>a</sup> | 8 février | 1996 | 8 février | 1996 |
 | Autriche | 29 octobre | 1953 | 29 octobre | 1954 |
 | Azerbaïdjan | 19 mai | 1992 S | 19 mai | 1992 |
 | Bahamas | 14 juin | 2001 | 14 juin | 2002 |
@@ -177,7 +173,7 @@ Champ d’application le 27 mars 2019
 | Cap-Vert | 16 octobre | 1979 S | 16 octobre | 1979 |
 | Chili | 20 septembre | 1971 | 20 septembre | 1972 |
 | Chine* | 2 novembre | 1990 | 2 novembre | 1991 |
-| [tab] Macao <sup>a</sup> <sup>b</sup> | 20 décembre | 1999 | 20 décembre | 1999 |
+| Macao <sup>a</sup> <sup>b</sup> | 20 décembre | 1999 | 20 décembre | 1999 |
 | Chypre | 19 novembre | 1987 | 19 novembre | 1988 |
 | Colombie | 7 juin | 1963 | 7 juin | 1964 |
 | Comores | 23 octobre | 1978 S | 23 octobre | 1978 |
@@ -185,27 +181,27 @@ Champ d’application le 27 mars 2019
 | Congo (Kinshasa) | 16 juin | 1969 | 16 juin | 1970 |
 | Corée (Sud) | 8 décembre | 1997 | 8 décembre | 1998 |
 | Costa Rica | 2 juin | 1960 | 2 juin | 1961 |
-| Côte d'Ivoire | 5 mai | 1961 | 5 mai | 1962 |
+| Côte d’Ivoire | 5 mai | 1961 | 5 mai | 1962 |
 | Croatie | 8 octobre | 1991 S | 8 octobre | 1991 |
 | Cuba | 13 janvier | 1954 | 13 janvier | 1955 |
 | Danemark* | 22 juin | 1960 | 22 juin | 1961 |
 | Djibouti | 3 août | 1978 S | 3 août | 1978 |
 | Dominique | 28 février | 1983 | 28 février | 1984 |
-| Egypte | 26 juillet | 1960 | 26 juillet | 1961 |
+| Égypte | 26 juillet | 1960 | 26 juillet | 1961 |
 | El Salvador | 12 octobre | 2000 | 12 octobre | 2001 |
-| Emirats arabes unis | 24 février | 1997 | 24 février | 1998 |
-| Equateur | 11 mars | 1957 | 11 mars | 1958 |
-| Erythrée | 22 février | 2000 | 22 février | 2001 |
+| Émirats arabes unis | 24 février | 1997 | 24 février | 1998 |
+| Équateur | 11 mars | 1957 | 11 mars | 1958 |
+| Érythrée | 22 février | 2000 | 22 février | 2001 |
 | Espagne | 6 novembre | 1967 | 6 novembre | 1968 |
 | Estonie | 10 mai | 1996 | 10 mai | 1997 |
 | Eswatini | 5 juin | 1981 | 5 juin | 1982 |
-| Ethiopie | 24 mars | 1999 | 24 mars | 2000 |
+| Éthiopie | 24 mars | 1999 | 24 mars | 2000 |
 | Fidji | 17 avril | 2002 | 17 avril | 2003 |
 | Finlande | 14 janvier | 1963 | 14 janvier | 1964 |
 | France* | 10 mars | 1953 | 10 mars | 1954 |
-| [tab] Nouvelle-Calédonie | 27 novembre | 1974 | 27 novembre | 1974 |
-| [tab] Polynésie française | 27 novembre | 1974 | 27 novembre | 1974 |
-| [tab] Saint-Pierre-et-Miquelon | 27 novembre | 1974 | 27 novembre | 1974 |
+| Nouvelle-Calédonie | 27 novembre | 1974 | 27 novembre | 1974 |
+| Polynésie française | 27 novembre | 1974 | 27 novembre | 1974 |
+| Saint-Pierre-et-Miquelon | 27 novembre | 1974 | 27 novembre | 1974 |
 | Gabon | 13 juin | 1961 | 13 juin | 1962 |
 | Gambie | 4 septembre | 2000 | 4 septembre | 2001 |
 | Géorgie | 22 juin | 1993 S | 22 juin | 1993 |
@@ -220,6 +216,7 @@ Champ d’application le 27 mars 2019
 | Haïti | 4 mars | 1958 | 4 mars | 1959 |
 | Honduras | 9 août | 1956 | 9 août | 1957 |
 | Hongrie | 8 juin | 1956 | 8 juin | 1957 |
+| Îles Salomon | 13 avril | 2012 | 13 avril | 2013 |
 | Inde | 25 septembre | 1958 | 25 septembre | 1959 |
 | Indonésie | 11 août | 1958 | 11 août | 1959 |
 | Iran | 10 juin | 1972 | 10 juin | 1973 |
@@ -239,6 +236,7 @@ Champ d’application le 27 mars 2019
 | Lesotho | 27 janvier | 1998 | 27 janvier | 1999 |
 | Lettonie | 27 janvier | 1992 | 27 janvier | 1993 |
 | Liban | 1<sup>er</sup> juin | 1977 | 1<sup>er</sup> juin | 1978 |
+| Libéria | 13 juin | 2022 | 13 juin | 2023 |
 | Libye | 20 juin | 1962 | 20 juin | 1963 |
 | Lituanie | 26 septembre | 1994 | 26 septembre | 1995 |
 | Luxembourg | 23 août | 1967 | 23 août | 1968 |
@@ -264,7 +262,7 @@ Champ d’application le 27 mars 2019
 | Nigéria | 8 mai | 1974 | 8 mai | 1975 |
 | Norvège | 24 septembre | 1959 | 24 septembre | 1960 |
 | Nouvelle-Zélande* | 3 juin | 1983 | 3 juin | 1984 |
-| [tab] Tokelau | 3 juin | 1983 | 3 juin | 1984 |
+| Tokelau | 3 juin | 1983 | 3 juin | 1984 |
 | Ouganda | 2 juin | 2005 | 2 juin | 2006 |
 | Ouzbékistan | 13 juillet | 1992 S | 13 juillet | 1992 |
 | Pakistan | 11 octobre | 2001 | 11 octobre | 2002 |
@@ -281,9 +279,9 @@ Champ d’application le 27 mars 2019
 | République tchèque | 1<sup>er</sup> janvier | 1993 S | 1<sup>er</sup> janvier | 1993 |
 | Roumanie | 28 mai | 1957 | 28 mai | 1958 |
 | Royaume-Uni* | 15 juin | 1971 | 15 juin | 1972 |
-| [tab] Gibraltar | 3 mai | 1978 | 3 mai | 1978 |
-| [tab] Jersey | 12 novembre | 1974 | 12 novembre | 1974 |
-| [tab] Ile de Man | 12 novembre | 1974 | 12 novembre | 1974 |
+| Gibraltar | 3 mai | 1978 | 3 mai | 1978 |
+| Jersey | 12 novembre | 1974 | 12 novembre | 1974 |
+| Île de Man | 12 novembre | 1974 | 12 novembre | 1974 |
 | Russie | 30 avril | 1956 | 30 avril | 1957 |
 | Rwanda | 2 décembre | 1980 | 2 décembre | 1981 |
 | Sainte-Lucie | 18 août | 1983 | 18 août | 1984 |
@@ -323,10 +321,9 @@ Champ d’application le 27 mars 2019
 | Yémen | 29 juillet | 1976 | 29 juillet | 1977 |
 | Zambie | 20 juin | 1972 | 20 juin | 1973 |
 | Zimbabwe | 14 décembre | 1989 | 14 décembre | 1990 |
-| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation internationale du travail: www.ilo.org > Normes du travail > NORMLEX > Intruments > Conventions et Recommandations à jour ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup>Applicable sans modification.<sup>b</sup>Du 4 oct. 1999 au 19 déc. 1999, la conv. était applicable à Macao sur la base d’une déclaration d’extension territoriale du Portugal. A partir du 20 déc. 1999, Macao est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 13 juillet 1999, la conv. est également applicable<br>à la RAS Macao à partir du 20 déc. 1999. |  |  |  |  |
+| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation internationale du travail: www.ilo.org > Normes du travail > NORMLEX > Intruments > Conventions et Recommandations à jour ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Applicable sans modification.<sup>b</sup> Du 4 oct. 1999 au 19 déc. 1999, la conv. était applicable à Macao sur la base d’une déclaration d’extension territoriale du Portugal. À partir du 20 déc. 1999, Macao est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 13 juillet 1999, la conv. est également applicable<br>à la RAS Macao à partir du 20 déc. 1999. |  |  |  |  |
 
-[^1]: RO 1973 1602; FF 1971 II 1541
-[^2]: RO 1973 1601
+[^1]: RO 1973 1601
+[^2]: RS 0.820.1
 [^3]: RS 0.820.1
-[^4]: RS 0.820.1
-[^5]: RS 0.120
+[^4]: RS 0.120

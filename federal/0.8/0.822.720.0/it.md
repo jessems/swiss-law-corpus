@@ -4,22 +4,22 @@ sr: "0.822.720.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/1973/1602_1602_1602"
 title: "Convenzione n. 100 del 29 giugno 1951 sulla parità di rimunerazione, per lavoro uguale, tra manodopera maschile e femminile"
 lang: "it"
-version: "2019-03-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1602_1602_1602/20190327/it/xml/fedlex-data-admin-ch-eli-cc-1973-1602_1602_1602-20190327-it-xml-2.xml"
+version: "2025-04-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1602_1602_1602/20250429/it/xml/fedlex-data-admin-ch-eli-cc-1973-1602_1602_1602-20250429-it-xml.xml"
 format: "akn"
 ---
 
 0.822.720.0
 
-RU **1973** 1602; FF **1971** II 1181
+<sup></sup> RU **1973** 1602; FF **1971** II 1181
 
 Traduzione
 
-Convenzione n.100<br>sulla parità di rimunerazione, per lavoro uguale, <br>tra manodopera maschile e femminile
+Convenzione n.100<br>sulla parità di rimunerazione, per lavoro uguale,<br>tra manodopera maschile e femminile
 
 Adottata a Ginevra il 29 giugno 1951<br>Approvata dall’Assemblea federale il 15 giugno 1972[^1]<br>Ratificata con strumento depositato dalla Svizzera il 25 ottobre 1972<br>Entrata in vigore per la Svizzera il 25 ottobre 1973
 
-(Stato 27 marzo 2019)
+(Stato 29 aprile 2025)
 
 La Conferenza generale dell’Organizzazione internazionale del Lavoro,
 
@@ -122,7 +122,9 @@ Il Consiglio d’amministrazione dell’Ufficio internazionale del Lavoro, ogni 
 
 ###### Art. 13
 
-l. Nel caso in cui la Conferenza adottasse una convenzione modificante totalmente o parzialmente la presente, e salve le disposizioni contrarie della nuova convenzione:
+<sup>1.</sup>
+
+Nel caso in cui la Conferenza adottasse una convenzione modificante totalmente o parzialmente la presente, e salve le disposizioni contrarie della nuova convenzione:
 
 - a) la ratificazione, da parte di un Membro, della convenzione modificante implicherebbe di diritto, nonostante l’articolo 9, la disdetta della presente convenzione, sempreché la convenzione modificante sia entrata in vigore;
 - b) a contare dall’entrata in vigore della convenzione modificante, la presente convenzione non potrebbe più essere ratificata dai Membri.
@@ -133,9 +135,9 @@ l. Nel caso in cui la Conferenza adottasse una convenzione modificante totalment
 
 Le versioni in lingua francese e inglese del testo della presente convenzione fanno parimente fede.
 
-Campo d’applicazione il 27 marzo 2019
+Campo d’applicazione il 29 aprile 2025
 
-| Stati partecipanti | Ratifica Dichiarazione di successione (S) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Dichiarazione di <br>successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Afghanistan | 22 agosto | 1969 | 22 agosto | 1970 |
 | Albania | 3 giugno | 1957 | 3 giugno | 1958 |
@@ -192,6 +194,7 @@ Campo d’applicazione il 27 marzo 2019
 | Eritrea | 22 febbraio | 2000 | 22 febbraio | 2001 |
 | Estonia | 10 maggio | 1996 | 10 maggio | 1997 |
 | Etiopia | 24 marzo | 1999 | 24 marzo | 2000 |
+| Eswatini | 5 giugno | 1981 | 5 giugno | 1982 |
 | Figi | 17 aprile | 2002 | 17 aprile | 2003 |
 | Filippine | 29 dicembre | 1953 | 29 dicembre | 1954 |
 | Finlandia | 14 gennaio | 1963 | 14 gennaio | 1964 |
@@ -223,6 +226,7 @@ Campo d’applicazione il 27 marzo 2019
 | Iraq | 28 agosto | 1963 | 28 agosto | 1964 |
 | Irlanda | 18 dicembre | 1974 | 18 dicembre | 1975 |
 | Islanda | 17 febbraio | 1958 | 17 febbraio | 1959 |
+| Isole Salomone | 13 aprile | 2012 | 13 aprile | 2013 |
 | Israele | 9 giugno | 1965 | 9 giugno | 1966 |
 | Italia | 8 giugno | 1956 | 8 giugno | 1957 |
 | Kazakstan | 18 maggio | 2001 | 18 maggio | 2002 |
@@ -233,6 +237,7 @@ Campo d’applicazione il 27 marzo 2019
 | Lesotho | 27 gennaio | 1998 | 27 gennaio | 1999 |
 | Lettonia | 27 gennaio | 1992 | 27 gennaio | 1993 |
 | Libano | 1° giugno | 1977 | 1° giugno | 1978 |
+| Liberia | 13 giugno | 2022 | 13 giugno | 2023 |
 | Libia | 20 giugno | 1962 | 20 giugno | 1963 |
 | Lituania | 26 settembre | 1994 | 26 settembre | 1995 |
 | Lussemburgo | 23 agosto | 1967 | 23 agosto | 1968 |
@@ -296,7 +301,6 @@ Campo d’applicazione il 27 marzo 2019
 | Sudan del Sud | 29 aprile | 2012 | 29 aprile | 2013 |
 | Svezia | 20 giugno | 1962 | 20 giugno | 1963 |
 | Svizzera | 25 ottobre | 1972 | 25 ottobre | 1973 |
-| Swaziland | 5 giugno | 1981 | 5 giugno | 1982 |
 | Tagikistan | 26 novembre | 1993 S | 26 novembre | 1993 |
 | Tanzania | 26 febbraio | 2002 | 26 febbraio | 2003 |
 | Thailandia | 8 febbraio | 1999 | 8 febbraio | 2000 |
@@ -319,7 +323,7 @@ Campo d’applicazione il 27 marzo 2019
 | Zimbabwe | 14 dicembre | 1989 | 14 dicembre | 1990 |
 | <sup>*</sup> Riserve e dichiarazioni.Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francese e inglese possono essere consultati sul sito internet dell’Organizzazione internazionale del lavoro www.ilo.org > Normes du travail > NORMLEX > Intruments > Conventions et Recommandations à jour oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna |  |  |  |  |
 | <sup>a</sup> Applicabile senza modifica. |  |  |  |  |
-| <sup>b</sup>Dal 4 ott. 1999 al 19 dic. 1999 la Conv. era applicabile a Macao in base a una dichiarazione d’estensione territoriale del Portogallo. Il 20 dic. 1999 Macao è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 13 lug. 1999 la Conv. è applicabile dal 20 dic. 1999 anche alla RAS Macao. |  |  |  |  |
+| <sup>b</sup> Dal 4 ott. 1999 al 19 dic. 1999 la Conv. era applicabile a Macao in base a una dichiarazione d’estensione territoriale del Portogallo. Il 20 dic. 1999 Macao è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 13 lug. 1999 la Conv. è applicabile dal 20 dic. 1999 anche alla RAS Macao. |  |  |  |  |
 
 [^1]: RU 1973 1601
 [^2]: RS 0.820.1
