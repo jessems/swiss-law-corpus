@@ -4,8 +4,8 @@ sr: "0.822.725.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/1982/327_327_327"
 title: "Übereinkommen Nr. 150 vom 26. Juni 1978 über die Arbeitsverwaltung: Rolle, Aufgaben, Aufbau"
 lang: "de"
-version: "2023-09-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/327_327_327/20230906/de/xml/fedlex-data-admin-ch-eli-cc-1982-327_327_327-20230906-de-xml-2.xml"
+version: "2025-04-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/327_327_327/20250429/de/xml/fedlex-data-admin-ch-eli-cc-1982-327_327_327-20250429-de-xml.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 3. März 1981
 
 In Kraft getreten für die Schweiz am 3. März 1982
 
-(Stand am 6. September 2023)
+(Stand am 29. April 2025)
 
 Die Allgemeine Konferenz der Internationalen Arbeitsorganisation,
 
@@ -47,7 +47,7 @@ Die Konferenz nimmt heute, am 26. Juni 1978, das folgende Übereinkommen an, das
 
 ###### Art. 1
 
-Im Sinne dieses Übereinkommens
+Im Sinne dieses Übereinkommens:
 
 - a) bezeichnet der Ausdruck «Arbeitsverwaltung» die Tätigkeiten der öffentlichen Verwaltung auf dem Gebiet der innerstaatlichen Arbeitspolitik;
 - b) umfasst der Ausdruck «System der Arbeitsverwaltung» alle Organe der <br> öffentlichen Verwaltung, die für die Arbeitsverwaltung verantwortlich oder damit befasst sind – gleich ob es sich um ministerielle Dienststellen oder öffentliche Institutionen einschliesslich halbstaatlicher und regionaler oder lokaler Stellen oder irgendeine andere Form der dezentralisierten Verwaltung handelt – sowie jeden institutionellen Rahmen für die Koordinierung der Tätigkeiten solcher Organe und für die Anhörung und Beteiligung der Arbeitgeber und der Arbeitnehmer und ihrer Verbände.
@@ -74,7 +74,9 @@ Jedes Mitglied, das dieses Übereinkommen ratifiziert, hat in einer den innersta
 
 <sup>1.</sup> Die zuständigen Stellen innerhalb des Systems der Arbeitsverwaltung sind je nach Sachlage für die Vorbereitung, Durchführung, Koordinierung, Überwachung und Überprüfung der innerstaatlichen Arbeitspolitik verantwortlich oder wirken dabei mit und sind im Rahmen der öffentlichen Verwaltung das Instrument für die Vorbereitung und Durchführung der zur Verwirklichung dieser Politik erlassenen Gesetzgebung.
 
-<sup>2.</sup> Diese Stellen haben unter Berücksichtigung der einschlägigen internationalen Arbeitsnormen insbesondere
+<sup>2.</sup>
+
+Diese Stellen haben unter Berücksichtigung der einschlägigen internationalen Arbeitsnormen insbesondere:
 
 - a) an der Vorbereitung, Durchführung, Koordinierung, Überwachung und Überprüfung der innerstaatlichen Beschäftigungspolitik gemäss der innerstaatlichen Gesetzgebung und Praxis mitzuwirken;
 - b) die Lage der Beschäftigten, Arbeitslosen und Unterbeschäftigten unter Berücksichtigung der innerstaatlichen Gesetzgebung und Praxis auf dem Gebiet der Arbeits- und Beschäftigungsbedingungen und des Arbeitslebens zu untersuchen und laufend zu beobachten, auf Mängel und Missstände in diesen Bereichen hinzuweisen und Abhilfemassnahmen vorzuschlagen;
@@ -83,7 +85,7 @@ Jedes Mitglied, das dieses Übereinkommen ratifiziert, hat in einer den innersta
 
 ###### Art. 7
 
-Falls die innerstaatlichen Verhältnisse es zur Befriedigung der Bedürfnisse der grösstmöglichen Zahl von Arbeitnehmern erfordern und soweit solche Tätigkeiten noch nicht erfasst sind, hat jedes Mitglied, das dieses Übereinkommen ratifiziert, die Ausdehnung der Aufgaben des Systems der Arbeitsverwaltung – nötigenfalls stufenweise – auf Tätigkeiten zu fördern, die in Zusammenarbeit mit anderen zuständigen Stellen durchzuführen sind und die Arbeitsbedingungen und das Arbeitsleben von Erwerbstätigengruppen betreffen, die rechtlich nicht als abhängig Beschäftigte gelten, wie z. B.
+Falls die innerstaatlichen Verhältnisse es zur Befriedigung der Bedürfnisse der grösstmöglichen Zahl von Arbeitnehmern erfordern und soweit solche Tätigkeiten noch nicht erfasst sind, hat jedes Mitglied, das dieses Übereinkommen ratifiziert, die Ausdehnung der Aufgaben des Systems der Arbeitsverwaltung – nötigenfalls stufenweise – auf Tätigkeiten zu fördern, die in Zusammenarbeit mit anderen zuständigen Stellen durchzuführen sind und die Arbeitsbedingungen und das Arbeitsleben von Erwerbstätigengruppen betreffen, die rechtlich nicht als abhängig Beschäftigte gelten, wie z. B.:
 
 - a) Pächter, die keine aussenstehenden Arbeitskräfte beschäftigen, Teilpächter und ähnliche Gruppen landwirtschaftlicher Arbeitskräfte;
 - b) selbständig erwerbstätige Personen, die keine aussenstehenden Arbeitskräfte beschäftigen und die im informellen Sektor tätig sind, wie er in der innerstaatlichen Praxis verstanden wird;
@@ -151,7 +153,7 @@ Nimmt die Konferenz ein neues Übereinkommen an, welches das vorliegende Überei
 
 Der französische und der englische Wortlaut dieses Übereinkommens sind in gleicher Weise massgebend.
 
-Geltungsbereich am 6. September 2023
+Geltungsbereich am 29. April 2025
 
 | Vertragsstaaten | Ratifikation Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -171,6 +173,7 @@ Geltungsbereich am 6. September 2023
 | Hongkong <sup>b</sup> <sup>c</sup> | 6. Juni | 1997 | 1. Juli | 1997 |
 | Macau <sup>d</sup> | 7. März | 2003 | 7. März | 2003 |
 | Costa Rica | 25. September | 1984 | 25. September | 1985 |
+| Côte d’Ivoire | 1. April | 2016 | 1. April | 2017 |
 | Dänemark | 5. Juni | 1981 | 5. Juni | 1982 |
 | Deutschland | 26. Februar | 1981 | 26. Februar | 1982 |
 | Dominica | 26. Juli | 2004 | 26. Juli | 2005 |
@@ -219,6 +222,7 @@ Geltungsbereich am 6. September 2023
 | Schweiz | 3. März | 1981 | 3. März | 1982 |
 | Serbien | 15. März | 2013 | 15. März | 2014 |
 | Seychellen | 23. November | 1999 | 23. November | 2000 |
+| Sierra Leone | 25. August | 2021 | 25. August | 2022 |
 | Simbabwe | 27. August | 1998 | 27. August | 1999 |
 | Spanien | 3. März | 1982 | 3. März | 1983 |
 | Suriname | 29. September | 1981 | 29. September | 1982 |
