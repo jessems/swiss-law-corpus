@@ -4,8 +4,8 @@ sr: "0.822.719.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/1976/689_689_689"
 title: "Convention n<sup>o</sup> 87 du 9 juillet 1948 concernant la liberté syndicale et la protection du droit syndical"
 lang: "fr"
-version: "2024-10-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/689_689_689/20241008/fr/xml/fedlex-data-admin-ch-eli-cc-1976-689_689_689-20241008-fr-xml-3.xml"
+version: "2025-04-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/689_689_689/20250429/fr/xml/fedlex-data-admin-ch-eli-cc-1976-689_689_689-20250429-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convention n<sup>o</sup> 87<br>concernant la liberté syndicale<br>et la protect
 
 Conclue à San Francisco le 9 juillet 1948<br>Approuvée par l’Assemblée fédérale le 26 novembre 1974[^1]<br>Instrument de ratification déposé par la Suisse le 25 mars 1975<br>Entrée en vigueur pour la Suisse le 25 mars 1976
 
-(État le 8 octobre 2024)
+(État le 29 avril 2025)
 
 La Conférence générale de l’Organisation internationale du Travail,
 
@@ -178,7 +178,7 @@ Les versions française et anglaise du texte de la présente convention font ég
 
 *(Suivent les signatures)*
 
-Champ d’application le 8 octobre 2024
+Champ d’application le 29 avril 2025
 
 | États parties | Ratification<br>Adhésion (A)<br>Déclaration de <br>succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -262,6 +262,7 @@ Champ d’application le 8 octobre 2024
 | Haïti | 5 juin | 1979 | 5 juin | 1980 |
 | Honduras | 27 juin | 1956 | 27 juin | 1957 |
 | Hongrie | 6 juin | 1957 | 6 juin | 1958 |
+| Îles Salomon | 13 avril | 2012 | 13 avril | 2013 |
 | Indonésie | 9 juin | 1998 | 9 juin | 1999 |
 | Iraq | 1<sup>er</sup> juin | 2018 | 1<sup>er</sup> juin | 2019 |
 | Irlande | 4 juin | 1955 | 4 juin | 1956 |
@@ -300,6 +301,7 @@ Champ d’application le 8 octobre 2024
 | Nigéria | 17 octobre | 1960 S | 17 octobre | 1960 |
 | Norvège | 4 juillet | 1949 | 4 juillet | 1950 |
 | Ouganda | 2 juin | 2006 | 2 juin | 2007 |
+| Ouzbékistan | 12 décembre | 2016 | 12 décembre | 2016 |
 | Pakistan | 14 février | 1951 | 14 février | 1952 |
 | Panama | 3 juin | 1958 | 3 juin | 1959 |
 | Papouasie-Nouvelle-Guinée | 2 juin | 2000 | 2 juin | 2001 |
@@ -341,6 +343,7 @@ Champ d’application le 8 octobre 2024
 | Sierra Leone | 15 juin | 1961 | 15 juin | 1962 |
 | Slovaquie | 1<sup>er</sup> janvier | 1993 S | 1<sup>er</sup> janvier | 1993 |
 | Slovénie | 29 mai | 1992 S | 29 mai | 1992 |
+| Somalie | 20 mars | 2014 | 20 mars | 2015 |
 | Soudan | 17 mars | 2021 A | 17 mars | 2022 |
 | Sri Lanka | 15 septembre | 1995 | 15 septembre | 1996 |
 | Suède | 25 novembre | 1949 | 25 novembre | 1950 |
@@ -363,9 +366,7 @@ Champ d’application le 8 octobre 2024
 | Yémen | 29 juillet | 1976 | 29 juillet | 1977 |
 | Zambie | 2 septembre | 1996 | 2 septembre | 1997 |
 | Zimbabwe | 9 avril | 2003 | 9 avril | 2004 |
-| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation internationale du Travail: www.ilo.org > Français > Normes > Consulter les normes > NORMLEX > Instruments > Conventions, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
-| <sup>a</sup> Du 15 oct. 1963 au 30 juin 1997, la conv. était applicable à Hong Kong sur la base d’une déclaration d’extension territoriale du Royaume-Uni.<br>Le 1<sup>er</sup> juillet 1997, Hong Kong est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 6 juin 1997, la conv. est également applicable à la RAS Hong Kong à partir dudit 1<sup>er</sup> juillet 1997. |  |  |  |  |
-| <sup>b</sup> La ratification n'est pas applicable à l’Irlande du Nord. |  |  |  |  |
+| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation internationale du Travail: www.ilo.org > Français > Normes > Consulter les normes > NORMLEX > Instruments > Conventions, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Du 15 oct. 1963 au 30 juin 1997, la conv. était applicable à Hong Kong sur la base d’une déclaration d’extension territoriale du Royaume-Uni.<br>Le 1<sup>er</sup> juillet 1997, Hong Kong est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 6 juin 1997, la conv. est également applicable à la RAS Hong Kong à partir dudit 1<sup>er</sup> juillet 1997.<sup>b</sup> La ratification n’est pas applicable à l’Irlande du Nord. |  |  |  |  |
 
 [^1]: Art. 1 al. 1 let. a de l’AF du 26 nov. 1974 (RO 1976 687)
 [^2]: RS 0.820.1
