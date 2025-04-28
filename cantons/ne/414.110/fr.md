@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.110"
 title: "Règlement d'application de la loi sur la formation professionnelle"
 lang: "fr"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/250201/fr"
+version: "2025-04-29"
+source: "https://www.lexfind.ch/tolv/252054/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10091"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Règlement
 d’application de la loi sur la formation professionnelle
 
 Etat au
-1er janvier 2025
+29 avril 2025
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la formation professionnelle (LFPr), du 13 décembre 20021);
@@ -156,7 +156,7 @@ des mesures préparatoires est gratuite.
 
 2
 
-Teneur selon A du 19 février 2018 (FO 2018 N° 11) avec effet au 1 er mai 2018 et A du 22 juin
+Teneur selon A du 19 février 2018 (FO 2018 N° 11) avec effet au 1er mai 2018 et A du 22 juin
 2022 (FO 2022 N° 25) avec effet au 1er août 2022
 Teneur selon A du 22 juin 2022 (FO 2022 N° 25) avec effet au 1 er août 2022
 
@@ -336,11 +336,11 @@ Art. 13a15) 1Les pôles organisent les examens pour la maturité professionnelle
 et publient les résultats.
 12)
 
-Teneur selon A du 19 février 2018 (FO 2018 N° 11) avec effet au 1 er mai 2018 et A du 22 juin
+Teneur selon A du 19 février 2018 (FO 2018 N° 11) avec effet au 1er mai 2018 et A du 22 juin
 2022 (FO 2022 N° 25) avec effet au 1er août 2022
 13) Teneur selon A du 22 juin 2022 (FO 2022 N° 25) avec effet au 1 er août 2022 et A du 23 janvier
 2023 (FO 2023 N° 4) avec effet rétroactif au 1er janvier 2023
-14) Teneur selon A du 19 février 2018 (FO 2018 N° 11) avec effet au 1er mai 2018 et A du 22 juin
+14) Teneur selon A du 19 février 2018 (FO 2018 N° 11) avec effet au 1 er mai 2018 et A du 22 juin
 2022 (FO 2022 N° 25) avec effet au 1er août 2022
 15) Introduit par A du 19 février 2018 (FO 2018 N° 11) avec effet au 1 er mai 2018 et modifié par A
 du 22 juin 2022 (FO 2022 N° 25) avec effet au 1er août 2022
@@ -613,7 +613,7 @@ Procédure
 
 23)
 
-Teneur selon A du 19 février 2018 (FO 2018 N° 11) avec effet au 1 er mai 2018 et A du 22 juin
+Teneur selon A du 19 février 2018 (FO 2018 N° 11) avec effet au 1er mai 2018 et A du 22 juin
 2022 (FO 2022 N° 25) avec effet au 1er août 2022
 24) Teneur selon A du 20 octobre 2021 (FO 2021 N° 42) avec effet au 1 er janvier 2021
 25) Teneur selon A du 20 février 2012 (FO 2012 N° 8) avec effet immédiat et A du 20 octobre 2021
@@ -693,7 +693,7 @@ rapport des expert-e-s et statue sur l’obtention ou non du titre visé.
 
 Teneur selon A du 20 février 2012 (FO 2012 N° 8) avec effet immédiat et A du 20 octobre 2021
 (FO 2021 N° 42) avec effet au 1er janvier 2022
-27) Introduit par A du 20 octobre 2021 (FO 2021 N° 42) avec effet au 1 er janvier 2022
+27) Introduit par A du 20 octobre 2021 (FO 2021 N° 42) avec effet au 1er janvier 2022
 28) Teneur selon A du 20 février 2012 (FO 2012 N° 8) avec effet immédiat et A du 20 octobre 2021
 (FO 2021 N° 42) avec effet au 1er janvier 2022
 29) Teneur selon A du 20 février 2012 (FO 2012 N° 8) avec effet immédiat et A du 20 octobre 2021
@@ -858,7 +858,7 @@ dispense octroyée par le service.
 
 Teneur selon A du 19 février 2018 (FO 2018 N° 11) avec effet au 1 er mai 2018 et A du 22 juin
 2022 (FO 2022 N° 25) avec effet au 1er août 2022
-35) Introduit par A du 20 octobre 2021 (FO 2021 N° 42) avec effet au 1er janvier 2022
+35) Introduit par A du 20 octobre 2021 (FO 2021 N° 42) avec effet au 1 er janvier 2022
 36) Teneur selon A du 19 février 2018 (FO 2018 N° 11) avec effet au 1 er mai 2018
 37) Teneur selon A du 19 février 2018 (FO 2018 N° 11) avec effet au 1 er mai 2018 et A du 22 juin
 2022 (FO 2022 N° 25) avec effet au 1er août 2022
@@ -932,8 +932,8 @@ questions financières sont réglées de cas en cas.
 38)
 
 Introduit par A du 2 juillet 2014 (FO 2014 N° 27) avec effet à la rentrée scolaire 2014-2015 et
-modifié par A du 22 juin 2022 (FO 2022 N° 25) avec effet au 1 er août 2022
-39) Teneur selon A du 19 février 2018 (FO 2018 N° 11) avec effet au 1er mai 2018
+modifié par A du 22 juin 2022 (FO 2022 N° 25) avec effet au 1er août 2022
+39) Teneur selon A du 19 février 2018 (FO 2018 N° 11) avec effet au 1 er mai 2018
 
 11
 
@@ -1021,7 +1021,7 @@ d'efficacité ainsi que le budget à disposition.
 
 Teneur selon A du 19 février 2018 (FO 2018 N° 11) avec effet au 1er mai 2018
 Teneur selon A du 19 février 2018 (FO 2018 N° 11) avec effet au 1er mai 2018
-42) Teneur selon A du 19 février 2018 (FO 2018 N° 11) avec effet au 1er mai 2018
+42) Teneur selon A du 19 février 2018 (FO 2018 N° 11) avec effet au 1 er mai 2018
 41)
 
 12
@@ -1188,7 +1188,7 @@ du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 er janvier 2017 et A du 19 
 46) Introduit par A du 20 mai 2015 (FO 2015 N° 20) avec effet à la rentrée scolaire 2015-2016 et
 modifié par A du 22 juin 2022 (FO 2022 N° 25) avec effet au 1 er août 2022
 47) Introduit par A du 20 mai 2015 (FO 2015 N° 20) avec effet à la rentrée scolaire 2015-2016
-48) Teneur selon A du 19 février 2018 (FO 2018 N° 11) avec effet au 1er mai 2018
+48) Teneur selon A du 19 février 2018 (FO 2018 N° 11) avec effet au 1 er mai 2018
 
 14
 
@@ -1272,7 +1272,7 @@ dans un délai raisonnable.
 
 Teneur selon A du 31 août 2020 (FO 2020 N° 36) avec effet rétroactif à la rentrée scolaire
 2020-2021 et A du 22 juin 2022 (FO 2022 N° 25) avec effet au 1er août 2022
-50) Teneur selon A du 19 février 2018 (FO 2018 N° 11) avec effet au 1er mai 2018
+50) Teneur selon A du 19 février 2018 (FO 2018 N° 11) avec effet au 1 er mai 2018
 51) Teneur selon A du 19 février 2018 (FO 2018 N° 11) avec effet au 1 er mai 2018
 
 15
@@ -1351,10 +1351,10 @@ de constituer des classes d'un effectif ad hoc en regroupant des apprenti-e-s de
 
 52)
 
-Abrogé par A du 19 février 2018 (FO 2018 N° 11) avec effet au 1 er mai 2018
-Teneur selon A du 19 février 2018 (FO 2018 N° 11) avec effet au 1er mai 2018 et A du 22 juin
+Abrogé par A du 19 février 2018 (FO 2018 N° 11) avec effet au 1er mai 2018
+Teneur selon A du 19 février 2018 (FO 2018 N° 11) avec effet au 1 er mai 2018 et A du 22 juin
 2022 (FO 2022 N° 25) avec effet au 1er août 2022
-54) Teneur selon A du 19 février 2018 (FO 2018 N° 11) avec effet au 1 er mai 2018 et A du 22 juin
+54) Teneur selon A du 19 février 2018 (FO 2018 N° 11) avec effet au 1er mai 2018 et A du 22 juin
 2022 (FO 2022 N° 25) avec effet au 1er août 2022
 53)
 
@@ -1518,8 +1518,8 @@ aux normes qualité définies dans le manuel du-de la formateur-trice. La
 
 Teneur selon A du 22 juin 2020 (FO 2020 N° 26) avec effet à la rentrée scolaire 2020-2021 et
 A du 22 juin 2022 (FO 2022 N° 25) avec effet au 1er août 2022
-58) Teneur selon A du 22 juin 2022 (FO 2022 N° 25) avec effet au 1 er août 2022
-59) Teneur selon A du 19 février 2018 (FO 2018 N° 11) avec effet au 1er mai 2018 et A du 22 juin
+58) Teneur selon A du 22 juin 2022 (FO 2022 N° 25) avec effet au 1er août 2022
+59) Teneur selon A du 19 février 2018 (FO 2018 N° 11) avec effet au 1 er mai 2018 et A du 22 juin
 2022 (FO 2022 N° 25) avec effet au 1er août 2022
 60) Teneur selon A du 22 juin 2022 (FO 2022 N° 25) avec effet au 1 er août 2022
 
@@ -1772,10 +1772,10 @@ cantonal de la formation professionnelle et de commissions par domaine.
 
 65)
 
-Teneur selon A du 22 juin 2022 (FO 2022 N° 25) avec effet au 1er août 2022
 Teneur selon A du 22 juin 2022 (FO 2022 N° 25) avec effet au 1 er août 2022
-67) Teneur selon A du 22 juin 2022 (FO 2022 N° 25) avec effet au 1 er août 2022
-68) Teneur selon A du 22 juin 2022 (FO 2022 N° 25) avec effet au 1er août 2022
+Teneur selon A du 22 juin 2022 (FO 2022 N° 25) avec effet au 1 er août 2022
+67) Teneur selon A du 22 juin 2022 (FO 2022 N° 25) avec effet au 1er août 2022
+68) Teneur selon A du 22 juin 2022 (FO 2022 N° 25) avec effet au 1 er août 2022
 66)
 
 21
@@ -1964,7 +1964,7 @@ stratégique de la formation professionnelle;
 Teneur selon A du 26 octobre 2011 (FO 2011 N° 43) avec effet rétroactif au 1 er août 2011, A
 du 19 février 2018 (FO 2018 N° 11) avec effet au 1 er mai 2018 et A du 22 juin 2022 (FO 2022
 N° 25) avec effet au 1er août 2022
-75) Teneur selon A du 22 juin 2022 (FO 2022 N° 25) avec effet au 1er août 2022
+75) Teneur selon A du 22 juin 2022 (FO 2022 N° 25) avec effet au 1 er août 2022
 
 24
 
@@ -2035,7 +2035,7 @@ les membres des commissions.
 76)
 77)
 
-Teneur selon A du 22 juin 2022 (FO 2022 N° 25) avec effet au 1 er août 2022
+Teneur selon A du 22 juin 2022 (FO 2022 N° 25) avec effet au 1er août 2022
 Teneur selon A du 27 octobre 2021 (FO 2021 N° 43) avec effet au 1 er janvier 2022
 
 25
@@ -2094,7 +2094,7 @@ Chaque commission peut instituer un bureau.
 
 78)
 
-Teneur selon A du 27 octobre 2021 (FO 2021 N° 43) avec effet au 1er janvier 2022 et A du 22
+Teneur selon A du 27 octobre 2021 (FO 2021 N° 43) avec effet au 1 er janvier 2022 et A du 22
 juin 2022 (FO 2022 N° 25) avec effet au 1er août 2022
 79) Teneur selon A du 27 octobre 2021 (FO 2021 N° 43) avec effet au 1 er janvier 2022
 80) Teneur selon A du 22 juin 2022 (FO 2022 N° 25) avec effet au 1 er août 2022
@@ -2208,17 +2208,18 @@ inscrites aux articles 63a et 64a LFP. Le département peut arrêter les formati
 susceptibles d’être financées en tant que formations modulaires.
 3
 
-Pour la formation continue, lorsqu’elle est déjà au bénéfice d’un premier titre de
-formation professionnelle, la personne s’acquitte de la moitié du coût, mais au
-maximum 4’000 francs pour l’entier de la formation concernée.
+Lorsqu’elle est déjà au bénéfice d’un premier titre de formation professionnelle,
+la personne prend en charge le coût résiduel de la formation, selon les modalités
+fixées par les articles 63a et 64a LFP.
 4
 
 b. procédure
 
 Art. 96b85) 1Les requêtes accompagnées des pièces justificatives complètes
 propres à chaque formation sont adressées au service.
-Les requêtes doivent parvenir au plus tard le 31 janvier de l’année du début de
-la formation.
+Les requêtes doivent parvenir au plus tard le 31 janvier de l’année civile du
+début de la formation. A défaut, il n’est pas entré en matière sur la demande.
+L’alinéa 4 est réservé.
 2
 
 Le service admet en priorité les aides concernant l’obtention d’un premier titre
@@ -2239,9 +2240,13 @@ titulaire d’une AFP dans le même domaine, est traité comme première formati
 professionnelle initiale.
 5
 
-c. échec, abandon Art. 96c86) 1En cas d’échec de la procédure de qualification, la formation en
-ou exclusion
+En cas d’échec de la procédure de qualification, la formation en
 vue de sa répétition n’est pas prise en charge.
+
+c. échec, abandon Art. 96c86)
+ou exclusion
+
+1
 
 En cas d’abandon sans motif légitime ou d’exclusion fautive de la formation, le
 service peut réclamer au bénéficiaire le remboursement total ou partiel des
@@ -2252,22 +2257,23 @@ d. versement
 
 Art. 96d87) 1En matière de formation continue, les aides sont, en principe,
 versées directement à l’établissement scolaire ou au prestataire désigné.
-2
-
-Les frais des formations modulaires sont avancés par la personne en formation.
-Leur montant est remboursé sans intérêt, moyennant justificatifs, à l’inscription
 84)
 
-Introduit par A du 20 octobre 2021 (FO 2021 N° 42) avec effet au 1er janvier 2022
-Introduit par A du 20 octobre 2021 (FO 2021 N° 42) avec effet au 1er janvier 2022
-86) Introduit par A du 20 octobre 2021 (FO 2021 N° 42) avec effet au 1 er janvier 2022
+Introduit par A du 20 octobre 2021 (FO 2021 N° 42) avec effet au 1 er janvier 2022 et modifié
+par A du 29 avril 2025 (FO 2025 N° 18) avec effet immédiat
+85) Introduit par A du 20 octobre 2021 (FO 2021 N° 42) avec effet au 1 er janvier 2022 et modifié
+par A du 29 avril 2025 (FO 2025 N° 18) avec effet immédiat
+86) Introduit par A du 20 octobre 2021 (FO 2021 N° 42) avec effet au 1er janvier 2022
 87) Introduit par A du 20 octobre 2021 (FO 2021 N° 42) avec effet au 1 er janvier 2022 et modifié
 par A du 22 juin 2022 (FO 2022 N° 25) avec effet au 1 er août 2022
-85)
 
 28
 
 414.110
+2
+
+Les frais des formations modulaires sont avancés par la personne en formation.
+Leur montant est remboursé sans intérêt, moyennant justificatifs, à l’inscription
 à la procédure qualification, étant entendu que la personne a résidé en
 permanence pendant deux ans au moins dans le canton.
 Formation
@@ -2339,22 +2345,21 @@ l'institution au bénéfice d'un mandat de prestations (art. 70 LFP).
 
 Dérogations
 
-Art. 10392) 1Le service est compétent pour accorder des dérogations aux
-personnes désirant effectuer leur formation hors canton. Ces dérogations
 88)
 
-Teneur selon A du 20 octobre 2021 (FO 2021 N° 42) avec effet au 1 er janvier 2022 et A du 22
+Teneur selon A du 20 octobre 2021 (FO 2021 N° 42) avec effet au 1er janvier 2022 et A du 22
 juin 2022 (FO 2022 N° 25) avec effet au 1er août 2022
 89) Teneur selon A du 19 février 2018 (FO 2018 N° 11) avec effet au 1 er mai 2018 et A du 20
 octobre 2021 (FO 2021 N° 42) avec effet au 1er janvier 2022
-90) Teneur selon A du 19 février 2018 (FO 2018 N° 11) avec effet au 1er mai 2018 et A du 22 juin
+90) Teneur selon A du 19 février 2018 (FO 2018 N° 11) avec effet au 1 er mai 2018 et A du 22 juin
 2022 (FO 2022 N° 25) avec effet au 1er août 2022
 91) Teneur selon A du 22 juin 2022 (FO 2022 N° 25) avec effet au 1 er août 2022
-92) Teneur selon A du 22 juin 2022 (FO 2022 N° 25) avec effet au 1 er août 2022
 
 29
 
 414.110
+Art. 10392) 1Le service est compétent pour accorder des dérogations aux
+personnes désirant effectuer leur formation hors canton. Ces dérogations
 tiendront notamment compte de la proximité géographique, de la maîtrise de la
 langue, de la filière envisagée (art. 71 LFP).
 L’établissement scolaire est chargé de la facturation et de la perception des
@@ -2406,10 +2411,10 @@ Art. 107 1L'arrêté instituant l'obligation de fournir une attestation médical
 avant l'entrée en apprentissage dans les professions de boulanger et de
 boulanger–pâtissier, du 11 avril 198498), est modifié comme suit:
 Art. 3, al. 299)
-Art. 4100)
 
-93)
+92)
 
+Teneur selon A du 22 juin 2022 (FO 2022 N° 25) avec effet au 1er août 2022
 Teneur selon A du 18 février 2008 (FO 2008 N° 14) et A du 22 décembre 2010 (FO 2010 N°45)
 avec effet au 1er janvier 2011
 94) RSN 152.130
@@ -2418,11 +2423,12 @@ avec effet au 1er janvier 2011
 97) FO 2005 N° 74
 98) RSN 414.301.1
 99) Texte inséré dans ledit A
-100) Texte inséré dans ledit A
+93)
 
 30
 
 414.110
+Art. 4100)
 2
 
 L'arrêté instituant l'obligation de fournir une attestation médicale avant l'entrée
@@ -2457,6 +2463,7 @@ Le présent règlement entre en vigueur le 21 août 2006.
 Il sera publié dans la Feuille officielle et inséré au Recueil systématique de la
 législation neuchâteloise.
 
+100) Texte inséré dans ledit A
 101) RSN 414.301.2
 102) Texte inséré dans ledit A
 103) Texte inséré dans ledit A
