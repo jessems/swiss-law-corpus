@@ -4,8 +4,8 @@ sr: "0.822.724.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/253"
 title: "Übereinkommen Nr. 144 vom 21. Juni 1976 über dreigliedrige Beratungen zur Förderung der Durchführung internationaler Arbeitsnormen"
 lang: "de"
-version: "2024-10-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/253/20241010/de/xml/fedlex-data-admin-ch-eli-cc-2003-253-20241010-de-xml-1.xml"
+version: "2025-04-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/253/20250429/de/xml/fedlex-data-admin-ch-eli-cc-2003-253-20250429-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Ratifikationsurkunde von der Schweiz hinterlegt am 28. Juni 2000
 
 In Kraft getreten für die Schweiz am 28. Juni 2001
 
-(Stand am 10. Oktober 2024)
+(Stand am 29. April 2025)
 
 Die Allgemeine Konferenz der Internationalen Arbeitsorganisation,
 
@@ -63,7 +63,9 @@ In diesem Übereinkommen bezeichnet der Ausdruck «massgebende Verbände» die m
 
 ###### Art. 5
 
-<sup>1.</sup> Ziel der in diesem Übereinkommen vorgesehenen Verfahren sind Beratungen über
+<sup>1.</sup>
+
+Ziel der in diesem Übereinkommen vorgesehenen Verfahren sind Beratungen über:
 
 - a) Antworten der Regierungen auf Fragebogen zu Tagesordnungspunkten der Internationalen Arbeitskonferenz und Stellungnahmen der Regierungen zu Textentwürfen, die von der Konferenz zu erörtern sind;
 - b) die Vorschläge, die der oder den zuständigen Stellen im Zusammenhang mit der Vorlage von Übereinkommen und Empfehlungen gemäss Artikel 19 der Verfassung der Internationalen Arbeitsorganisation[^4] zu unterbreiten sind;
@@ -126,7 +128,7 @@ Der französische und der englische Wortlaut dieses Übereinkommens sind in <br>
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 10. Oktober 2024
+Geltungsbereich am 29. April 2025
 
 | Vertragsstaaten | Ratifikation <br>Beitritt (B) <br>Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -158,6 +160,7 @@ Geltungsbereich am 10. Oktober 2024
 | China | 2. November | 1990 | 2. November | 1991 |
 | Hongkong* <sup>a</sup> | 6. Juni | 1997 | 1. Juli | 1997 |
 | Macau <sup>b</sup> | 20. Dezember | 1999 | 20. Dezember | 1999 |
+| Cook-Inseln | 15. August | 2018 | 15. August | 2019 |
 | Costa Rica | 29. Juli | 1981 | 29. Juli | 1982 |
 | Côte d’Ivoire | 5. Juni | 1987 | 5. Juni | 1988 |
 | Dänemark* | 6. Juni | 1978 | 6. Juni | 1979 |
@@ -205,6 +208,7 @@ Geltungsbereich am 10. Oktober 2024
 | Kasachstan | 13. Dezember | 2000 | 13. Dezember | 2001 |
 | Kenia | 6. Juni | 1990 | 6. Juni | 1991 |
 | Kirgisistan | 12. Januar | 2007 | 12. Januar | 2008 |
+| Kiribati | 25. Juni | 2019 | 25. Juni | 2020 |
 | Kolumbien | 9. November | 1999 | 9. November | 2000 |
 | Komoren | 6. Juni | 2014 | 6. Juni | 2015 |
 | Kongo (Brazzaville) | 26. November | 1999 | 26. November | 2000 |
@@ -217,6 +221,7 @@ Geltungsbereich am 10. Oktober 2024
 | Lettland | 25. Juli | 1994 | 25. Juli | 1995 |
 | Liberia | 25. März | 2003 | 25. März | 2004 |
 | Litauen | 26. September | 1994 | 26. September | 1995 |
+| Luxemburg | 18. März | 2021 | 18. März | 2022 |
 | Madagaskar | 22. April | 1997 | 22. April | 1998 |
 | Malawi | 1. Oktober | 1986 | 1. Oktober | 1987 |
 | Malaysia | 14. Juni | 2002 | 14. Juni | 2003 |
@@ -233,7 +238,6 @@ Geltungsbereich am 10. Oktober 2024
 | Namibia | 3. Januar | 1995 | 3. Januar | 1996 |
 | Nepal | 21. März | 1995 | 21. März | 1996 |
 | Neuseeland* | 5. Juni | 1987 | 5. Juni | 1988 |
-| Cook-Inseln | 15. August | 2018 | 15. August | 2019 |
 | Nicaragua | 1. Oktober | 1981 | 1. Oktober | 1982 |
 | Niederlande | 27. Juli | 1978 | 27. Juli | 1979 |
 | Aruba | 6. August | 1986 | 6. August | 1986 |
@@ -244,6 +248,7 @@ Geltungsbereich am 10. Oktober 2024
 | Österreich | 2. März | 1979 | 2. März | 1980 |
 | Pakistan | 25. Oktober | 1994 | 25. Oktober | 1995 |
 | Panama | 11. Juni | 2015 | 11. Juni | 2016 |
+| Papua-Neuguinea | 27. September | 2023 | 27. September | 2024 |
 | Peru | 8. November | 2004 | 8. November | 2005 |
 | Philippinen | 10. Juni | 1991 | 10. Juni | 1992 |
 | Polen | 15. März | 1993 | 15. März | 1994 |
@@ -265,6 +270,7 @@ Geltungsbereich am 10. Oktober 2024
 | Singapur | 4. Oktober | 2010 | 4. Oktober | 2011 |
 | Slowakei | 10. Februar | 1997 | 10. Februar | 1998 |
 | Slowenien | 29. Juni | 2011 | 29. Juni | 2012 |
+| Somalia | 8. März | 2021 | 8. März | 2022 |
 | Spanien | 13. Februar | 1984 | 13. Februar | 1985 |
 | Sri Lanka | 17. März | 1994 | 17. März | 1995 |
 | St. Kitts und Nevis | 12. Oktober | 2000 | 12. Oktober | 2001 |

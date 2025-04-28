@@ -4,8 +4,8 @@ sr: "0.822.724.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/253"
 title: "Convenzione n. 144 del 21 giugno 1976 concernente le consultazioni tripartite destinate a promuovere l'attuazione di norme internazionali del lavoro"
 lang: "it"
-version: "2024-10-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/253/20241010/it/xml/fedlex-data-admin-ch-eli-cc-2003-253-20241010-it-xml-1.xml"
+version: "2025-04-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/253/20250429/it/xml/fedlex-data-admin-ch-eli-cc-2003-253-20250429-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convenzione n. 144<br>concernente le consultazioni tripartite destinate<br>a pro
 
 Conclusa a Ginevra il 21 giugno 1976<br>Approvata dall’Assemblea federale il 9 marzo 2000[^1]<br>Ratificata dalla Svizzera con strumenti scambiati il 28 giugno 2000<br>Entrata in vigore per la Svizzera il 28 giugno 2001
 
-(Stato 10 ottobre 2024)
+(Stato 29 aprile 2025)
 
 La Conferenza generale dell’Organizzazione internazionale del lavoro,
 
@@ -122,9 +122,9 @@ I testi francese e inglese della presente Convenzione fanno parimenti fede.
 
 (Seguono le firme)
 
-Campo d’applicazione il 10 ottobre 2024
+Campo d’applicazione il 29 aprile 2025
 
-| Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di successione (S) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione <br>di successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Afghanistan | 7 aprile | 2010 | 7 aprile | 2011 |
 | Albania | 30 giugno | 1999 | 30 giugno | 2000 |
@@ -163,6 +163,7 @@ Campo d’applicazione il 10 ottobre 2024
 | Comore | 6 giugno | 2014 | 6 giugno | 2015 |
 | Congo (Brazzaville) | 26 novembre | 1999 | 26 novembre | 2000 |
 | Congo (Kinshasa) | 20 giugno | 2001 | 20 giugno | 2002 |
+| Cook, Isole | 15 agosto | 2018 | 15 agosto | 2019 |
 | Corea (Sud) | 15 novembre | 1999 | 15 novembre | 2000 |
 | Costa Rica | 29 luglio | 1981 | 29 luglio | 1982 |
 | Côte d’Ivoire | 5 giugno | 1987 | 5 giugno | 1988 |
@@ -211,12 +212,14 @@ Campo d’applicazione il 10 ottobre 2024
 | Kazakstan | 13 dicembre | 2000 | 13 dicembre | 2001 |
 | Kenya | 6 giugno | 1990 | 6 giugno | 1991 |
 | Kirghizistan | 12 gennaio | 2007 | 12 gennaio | 2008 |
+| Kiribati | 25 giugno | 2019 | 25 giugno | 2020 |
 | Kuwait | 15 agosto | 2000 | 15 agosto | 2001 |
 | Laos | 29 ottobre | 2010 | 29 ottobre | 2011 |
 | Lesotho | 27 gennaio | 1998 | 27 gennaio | 1999 |
 | Lettonia | 25 luglio | 1994 | 25 luglio | 1995 |
 | Liberia | 25 marzo | 2003 | 25 marzo | 2004 |
 | Lituania | 26 settembre | 1994 | 26 settembre | 1995 |
+| Lussemburgo | 18 marzo | 2021 | 18 marzo | 2022 |
 | Macedonia del Nord | 8 dicembre | 2005 | 8 dicembre | 2006 |
 | Madagascar | 22 aprile | 1997 | 22 aprile | 1998 |
 | Malawi | 1° ottobre | 1986 | 1° ottobre | 1987 |
@@ -238,11 +241,11 @@ Campo d’applicazione il 10 ottobre 2024
 | Nigeria | 3 maggio | 1994 | 3 maggio | 1995 |
 | Norvegia | 9 agosto | 1977 | 9 agosto | 1978 |
 | Nuova Zelanda<sup>*</sup> | 5 giugno | 1987 | 5 giugno | 1988 |
-| Cook, Isole | 15 agosto | 2018 | 15 agosto | 2019 |
 | Paesi Bassi | 27 luglio | 1978 | 27 luglio | 1979 |
 | Aruba | 6 agosto | 1986 | 6 agosto | 1986 |
 | Pakistan | 25 ottobre | 1994 | 25 ottobre | 1995 |
 | Panama | 11 giugno | 2015 | 11 giugno | 2016 |
+| Papua Nuova Guinea | 27 settembre | 2023 | 27 settembre | 2024 |
 | Perù | 8 novembre | 2004 | 8 novembre | 2005 |
 | Polonia | 15 marzo | 1993 | 15 marzo | 1994 |
 | Portogallo | 9 gennaio | 1981 | 9 gennaio | 1982 |
@@ -264,6 +267,7 @@ Campo d’applicazione il 10 ottobre 2024
 | Siria | 28 maggio | 1985 | 28 maggio | 1986 |
 | Slovacchia | 10 febbraio | 1997 | 10 febbraio | 1998 |
 | Slovenia | 29 giugno | 2011 | 29 giugno | 2012 |
+| Somalia | 8 marzo | 2021 | 8 marzo | 2022 |
 | Spagna | 13 febbraio | 1984 | 13 febbraio | 1985 |
 | Sri Lanka | 17 marzo | 1994 | 17 marzo | 1995 |
 | Stati Uniti | 15 giugno | 1988 | 15 giugno | 1989 |
