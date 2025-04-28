@@ -4,8 +4,8 @@ sr: "0.822.720.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/1973/1602_1602_1602"
 title: "Übereinkommen Nr. 100 vom 29. Juni 1951 über die Gleichheit des Entgelts männlicher und weiblicher Arbeitskräfte für gleichwertige Arbeit"
 lang: "de"
-version: "2019-03-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1602_1602_1602/20190327/de/xml/fedlex-data-admin-ch-eli-cc-1973-1602_1602_1602-20190327-de-xml-2.xml"
+version: "2025-04-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1602_1602_1602/20250429/de/xml/fedlex-data-admin-ch-eli-cc-1973-1602_1602_1602-20250429-de-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ AS **1973** 1602; BBl **1971** II 1530
 
 Angenommen in Genf am 29. Juni 1951 <br>Von der Bundesversammlung genehmigt am 15. Juni 1972[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 25. Oktober 1972 <br>In Kraft getreten für die Schweiz am 25. Oktober 1973
 
-(Stand am 27. März 2019)
+(Stand am 29. April 2025)
 
 Die Allgemeine Konferenz der Internationalen Arbeitsorganisation,
 
@@ -40,7 +40,9 @@ Für dieses Übereinkommen gelten folgende Begriffsbestimmungen:
 
 <sup>1.</sup> Jedes Mitglied hat mit den Mitteln, die den bestehenden Verfahren zur Festsetzung der Entgeltsätze entsprechen, die Anwendung des Grundsatzes der Gleichheit des Entgelts männlicher und weiblicher Arbeitskräfte für gleichwertige Arbeit auf alle Arbeitnehmer zu fördern und, soweit es mit diesen Verfahren vereinbar ist, sicherzustellen.
 
-<sup>2.</sup> Dieser Grundsatz kann verwirklicht werden durch
+<sup>2.</sup>
+
+Dieser Grundsatz kann verwirklicht werden durch:
 
 - a) die innerstaatliche Gesetzgebung,
 - b) gesetzlich geschaffene oder anerkannte Einrichtungen zur Lohnfestsetzung,
@@ -73,7 +75,9 @@ Die förmlichen Ratifikationen dieses Übereinkommens sind dem Generaldirektor d
 
 ###### Art. 7
 
-<sup>1.</sup> In den dem Generaldirektor des Internationalen Arbeitsamtes nach Artikel 35 Absatz 2 der Verfassung der Internationalen Arbeitsorganisation[^2] übermittelten Erklärungen hat das beteiligte Mitglied die Gebiete bekanntzugeben,
+<sup>1.</sup>
+
+In den dem Generaldirektor des Internationalen Arbeitsamtes nach Artikel 35 Absatz 2 der Verfassung der Internationalen Arbeitsorganisation[^2] übermittelten Erklärungen hat das beteiligte Mitglied die Gebiete bekanntzugeben:
 
 - a) für die es die Verpflichtung zur unveränderten Durchführung der Bestimmungen des Übereinkommens übernimmt,
 - b) für die es die Verpflichtung zur Durchführung der Bestimmungen des Übereinkommens mit Abweichungen übernimmt, unter Angabe der Einzelheiten dieser Abweichungen,
@@ -129,7 +133,7 @@ Nimmt die Konferenz ein neues Übereinkommen an, welches das vorliegende Überei
 
 Der französische und der englische Wortlaut dieses Übereinkommens sind in gleicher Weise massgebend.
 
-Geltungsbereich am 27. März 2019
+Geltungsbereich am 29. April 2025
 
 | Vertragsstaaten | Ratifikation <br>Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -224,6 +228,7 @@ Geltungsbereich am 27. März 2019
 | Lesotho | 27. Januar | 1998 | 27. Januar | 1999 |
 | Lettland | 27. Januar | 1992 | 27. Januar | 1993 |
 | Libanon | 1. Juni | 1977 | 1. Juni | 1978 |
+| Liberia | 13. Juni | 2022 | 13. Juni | 2023 |
 | Libyen | 20. Juni | 1962 | 20. Juni | 1963 |
 | Litauen | 26. September | 1994 | 26. September | 1995 |
 | Luxemburg | 23. August | 1967 | 23. August | 1968 |
@@ -263,6 +268,7 @@ Geltungsbereich am 27. März 2019
 | Ruanda | 2. Dezember | 1980 | 2. Dezember | 1981 |
 | Rumänien | 28. Mai | 1957 | 28. Mai | 1958 |
 | Russland | 30. April | 1956 | 30. April | 1957 |
+| Salomoninseln | 13. April | 2012 | 13. April | 2013 |
 | Sambia | 20. Juni | 1972 | 20. Juni | 1973 |
 | Samoa | 30. Juni | 2008 | 30. Juni | 2009 |
 | San Marino | 23. Mai | 1985 | 23. Mai | 1986 |
