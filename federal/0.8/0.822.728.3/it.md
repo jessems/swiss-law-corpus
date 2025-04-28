@@ -4,28 +4,22 @@ sr: "0.822.728.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/251"
 title: "Convenzione n. 183 del 15 giugno 2000 sulla protezione della maternità, 2000"
 lang: "it"
-version: "2020-05-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/251/20200513/it/xml/fedlex-data-admin-ch-eli-cc-2015-251-20200513-it-xml-2.xml"
+version: "2025-04-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/251/20250429/it/xml/fedlex-data-admin-ch-eli-cc-2015-251-20250429-it-xml.xml"
 format: "akn"
 ---
 
 0.822.728.3
 
-RU **2015**1233; FF **2012** 1503 1529
+<sup></sup>RU **2015**1233; FF **2012** 1503 1529
 
 Traduzione
 
 Convenzione n. 183<br>sulla protezione della maternità, 2000
 
-Conclusa a Ginevra il 15 giugno 2000
+Conclusa a Ginevra il 15 giugno 2000<br>Approvata dall’Assemblea federale il 14 dicembre 2012[^1]<br>Strumento di ratifica depositato dalla Svizzera il 4 giugno 2014<br>Entrata in vigore per la Svizzera il 4 giugno 2015
 
-Approvata dall’Assemblea federale il 14 dicembre 2012[^1]
-
-Strumento di ratifica depositato dalla Svizzera il 4 giugno 2014
-
-Entrata in vigore per la Svizzera il 4 giugno 2015
-
-(Stato 13 maggio 2020)
+(Stato 29 aprile 2025)
 
 *Preambolo*
 
@@ -167,23 +161,23 @@ Le ratifiche formali della presente Convenzione saranno comunicate al Direttore 
 
 ###### Art. 15
 
-<sup>1.</sup> La presente Convenzione è vincolante solo per i Paesi membri dell’Organizzazione Internazionale del Lavoro che ne avranno fatto registrare la ratifica presso il Direttore generale dell’Ufficio Internazionale del Lavoro.
+1. La presente Convenzione è vincolante solo per i Paesi membri dell’Organizzazione Internazionale del Lavoro che ne avranno fatto registrare la ratifica presso il Direttore generale dell’Ufficio Internazionale del Lavoro.
 
-<sup>2.</sup> La Convenzione entrerà in vigore dodici mesi dopo che due Stati membri dell’Organizzazione Internazionale del Lavoro ne avranno registrato la ratifica presso la Direzione generale dell’Ufficio Internazionale del Lavoro.
+2. La Convenzione entrerà in vigore dodici mesi dopo che due Stati membri dell’Organizzazione Internazionale del Lavoro ne avranno registrato la ratifica presso la Direzione generale dell’Ufficio Internazionale del Lavoro.
 
-<sup>3.</sup> Successivamente, la Convenzione entrerà in vigore in ciascuno Stato membro dodici mesi dopo la registrazione della sua ratifica.
+3. Successivamente, la Convenzione entrerà in vigore in ciascuno Stato membro dodici mesi dopo la registrazione della sua ratifica.
 
 ###### Art. 16
 
-<sup>1.</sup> Ogni Stato membro che abbia ratificato la presente Convenzione può denunciarne la risoluzione dopo un periodo di dieci anni dalla data iniziale delle sua entrata in vigore con un atto comunicato al Direttore generale dell’Ufficio Internazionale del Lavoro e da lui registrato. Detta denuncia avrà effetto l’anno successivo alla sua registrazione.
+1. Ogni Stato membro che abbia ratificato la presente Convenzione può denunciarne la risoluzione dopo un periodo di dieci anni dalla data iniziale delle sua entrata in vigore con un atto comunicato al Direttore generale dell’Ufficio Internazionale del Lavoro e da lui registrato. Detta denuncia avrà effetto l’anno successivo alla sua registrazione.
 
-<sup>2.</sup> Ogni Stato membro che abbia ratificato la presente Convenzione e che, nell’intervallo di un anno dopo il termine dei dieci anni di cui al paragrafo precedente, non si avvarrà della facoltà prevista dal presente articolo sarà obbligato (ad applicarla) per un nuovo periodo di dieci anni e, successivamente, potrà denunciare la risoluzione della presente Convenzione alla fine di ogni periodo di dieci anni alle condizioni previste dal presente articolo.
+2. Ogni Stato membro che abbia ratificato la presente Convenzione e che, nell’intervallo di un anno dopo il termine dei dieci anni di cui al paragrafo precedente, non si avvarrà della facoltà prevista dal presente articolo sarà obbligato (ad applicarla) per un nuovo periodo di dieci anni e, successivamente, potrà denunciare la risoluzione della presente Convenzione alla fine di ogni periodo di dieci anni alle condizioni previste dal presente articolo.
 
 ###### Art. 17
 
-<sup>1.</sup> Il Direttore generale dell’Ufficio Internazionale del Lavoro notificherà a tutti gli Stati membri dell’Organizzazione Internazionale del Lavoro la registrazione di tutte le ratifiche e di tutti gli atti di denuncia che gli verranno comunicati dai Membri dell’Organizzazione.
+1. Il Direttore generale dell’Ufficio Internazionale del Lavoro notificherà a tutti gli Stati membri dell’Organizzazione Internazionale del Lavoro la registrazione di tutte le ratifiche e di tutti gli atti di denuncia che gli verranno comunicati dai Membri dell’Organizzazione.
 
-<sup>2.</sup> Nel notificare agli Stati membri dell’Organizzazione Internazionale del Lavoro la registrazione della seconda ratifica, il Direttore generale richiamerà l’attenzione degli Stati membri sulla data di entrata in vigore della presente Convenzione.
+2. Nel notificare agli Stati membri dell’Organizzazione Internazionale del Lavoro la registrazione della seconda ratifica, il Direttore generale richiamerà l’attenzione degli Stati membri sulla data di entrata in vigore della presente Convenzione.
 
 ###### Art. 18
 
@@ -195,14 +189,12 @@ Ogni volta che lo giudicherà necessario, il Consiglio di Amministrazione dell�
 
 ###### Art. 20
 
-<sup>1.</sup>
-
-Nel caso in cui la Conferenza adottasse una nuova Convenzione a correzione parziale o totale della presente Convenzione, e a meno che la nuova Convenzione non disponga diversamente:
+1. Nel caso in cui la Conferenza adottasse una nuova Convenzione a correzione parziale o totale della presente Convenzione, e a meno che la nuova Convenzione non disponga diversamente:
 
 - a) la ratifica da parte di uno Stato membro della nuova Convenzione causerebbe a pieno diritto – fatto salvo l’articolo 16 – la denuncia immediata della presente Convenzione sempre che la nuova convenzione riveduta sia entrata in vigore;
 - b) a partire dalla data di entrata in vigore della nuova Convenzione riveduta, la presente Convenzione non potrà più essere ratificata dagli Stati membri.
 
-<sup>2.</sup> La presente Convenzione rimarrà comunque in vigore nella sua forma e nei suoi contenuti per tutti gli Stati membri che l’avranno ratificata e che non ratificheranno la convenzione riveduta.
+2. La presente Convenzione rimarrà comunque in vigore nella sua forma e nei suoi contenuti per tutti gli Stati membri che l’avranno ratificata e che non ratificheranno la convenzione riveduta.
 
 ###### Art. 21
 
@@ -210,16 +202,17 @@ Le versioni francese ed inglese del testo fanno egualmente fede.
 
 (Seguono le firme)
 
-Campo d’applicazione il 13 maggio 2020
+Campo d’applicazione il 29 aprile 2025
 
 | Stati partecipanti | Ratifica |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Albania | 18 agosto | 2004 | 18 agosto | 2005 |
+| Antigua e Barbuda | 6 maggio | 2022 | 6 maggio | 2023 |
 | Austria | 30 aprile | 2004 | 30 aprile | 2005 |
 | Azerbaigian | 29 ottobre | 2010 | 29 ottobre | 2011 |
+| Belarus | 10 febbraio | 2004 | 10 febbraio | 2005 |
 | Belize | 9 novembre | 2005 | 9 novembre | 2006 |
 | Benin | 10 gennaio | 2012 | 10 gennaio | 2013 |
-| Belarus | 10 febbraio | 2004 | 10 febbraio | 2005 |
 | Bosnia ed Erzegovina | 18 gennaio | 2010 | 18 gennaio | 2011 |
 | Bulgaria | 6 dicembre | 2001 | 6 dicembre | 2002 |
 | Burkina Faso | 4 marzo | 2013 | 4 marzo | 2014 |
@@ -227,6 +220,9 @@ Campo d’applicazione il 13 maggio 2020
 | Cipro | 12 gennaio | 2005 | 12 gennaio | 2006 |
 | Cuba | 1° giugno | 2004 | 1° giugno | 2005 |
 | Dominicana, Repubblica | 9 febbraio | 2016 | 9 febbraio | 2017 |
+| El Salvador | 7 giugno | 2022 | 7 giugno | 2023 |
+| Germania | 30 settembre | 2021 | 30 settembre | 2022 |
+| Gibuti | 25 settembre | 2020 | 25 settembre | 2021 |
 | Italia | 7 febbraio | 2001 | 7 febbraio | 2002 |
 | Kazakhistan | 13 giugno | 2012 | 13 giugno | 2013 |
 | Lettonia | 9 febbraio | 2009 | 9 febbraio | 2010 |
@@ -241,6 +237,7 @@ Campo d’applicazione il 13 maggio 2020
 | Niger | 10 giugno | 2019 | 10 giugno | 2020 |
 | Norvegia | 9 novembre | 2015 | 9 novembre | 2016 |
 | Paesi Bassi | 15 gennaio | 2009 | 15 gennaio | 2010 |
+| Panama | 22 marzo | 2022 | 22 marzo | 2023 |
 | Perù | 9 maggio | 2016 | 9 maggio | 2017 |
 | Portogallo | 8 novembre | 2012 | 8 novembre | 2013 |
 | Romania | 23 ottobre | 2002 | 23 ottobre | 2003 |
@@ -250,6 +247,7 @@ Campo d’applicazione il 13 maggio 2020
 | Serbia | 31 agosto | 2010 | 31 agosto | 2011 |
 | Slovacchia | 12 dicembre | 2000 | 7 febbraio | 2002 |
 | Slovenia | 1° marzo | 2010 | 1° marzo | 2011 |
+| Suriname | 28 novembre | 2024 | 28 novembre | 2025 |
 | Svizzera | 4 giugno | 2014 | 4 giugno | 2015 |
 | Ungheria | 4 novembre | 2003 | 4 novembre | 2004 |
 
