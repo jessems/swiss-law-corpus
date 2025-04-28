@@ -4,8 +4,8 @@ sr: "0.822.720.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/1958/485_507_507"
 title: "Convention n<sup>o</sup> 105 du 25 juin 1957 concernant l'abolition du travail forcé"
 lang: "fr"
-version: "2023-09-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/485_507_507/20230907/fr/xml/fedlex-data-admin-ch-eli-cc-1958-485_507_507-20230907-fr-xml-2.xml"
+version: "2025-04-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/485_507_507/20250429/fr/xml/fedlex-data-admin-ch-eli-cc-1958-485_507_507-20250429-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 18 juillet 1958
 
 Entrée en vigueur pour la Suisse le 18 juillet 1959
 
-(État le 7 septembre 2023)
+(État le 29 avril 2025)
 
 La Conférence générale de l’Organisation internationale du Travail,
 
@@ -106,9 +106,9 @@ Au cas où la Conférence adopterait une nouvelle convention portant revision to
 
 Les versions française et anglaise du texte de la présente convention font également foi.
 
-Champ d’application le 7 septembre 2023
+Champ d’application le 29 avril 2025
 
-| États parties | Ratification Déclaration de <br>succession (S) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A)<br>Déclaration de <br>succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Afghanistan | 16 mai | 1963 | 16 mai | 1964 |
 | Afrique du Sud | 5 mars | 1997 | 5 mars | 1998 |
@@ -195,6 +195,7 @@ Champ d’application le 7 septembre 2023
 | Haïti | 4 mars | 1958 | 4 mars | 1959 |
 | Honduras | 4 août | 1958 | 4 août | 1959 |
 | Hongrie | 4 janvier | 1994 | 4 janvier | 1995 |
+| Îles Cook | 12 juin | 2015 | 12 juin | 2016 |
 | Îles Salomon | 13 avril | 2012 | 13 avril | 2013 |
 | Inde | 18 mai | 2000 | 18 mai | 2001 |
 | Indonésie | 7 juin | 1999 | 7 juin | 2000 |
@@ -205,6 +206,7 @@ Champ d’application le 7 septembre 2023
 | Israël | 10 avril | 1958 | 10 avril | 1959 |
 | Italie | 15 mars | 1968 | 15 mars | 1969 |
 | Jamaïque | 26 décembre | 1962 S | 26 décembre | 1962 |
+| Japon | 19 juillet | 2022 | 10 juillet | 2023 |
 | Jordanie | 31 mars | 1958 | 31 mars | 1959 |
 | Kazakhstan | 18 mai | 2001 | 18 mai | 2002 |
 | Kenya | 13 janvier | 1964 S | 13 janvier | 1964 |
@@ -240,7 +242,6 @@ Champ d’application le 7 septembre 2023
 | Nigéria | 17 octobre | 1960 S | 17 octobre | 1960 |
 | Norvège | 14 avril | 1958 | 14 avril | 1959 |
 | Nouvelle-Zélande | 14 juin | 1968 | 14 juin | 1969 |
-| Îles Cook | 12 juin | 2015 | 12 juin | 2016 |
 | Nioué | 14 juin | 1968 | 14 juin | 1969 |
 | Tokelau | 14 juin | 1968 | 14 juin | 1969 |
 | Oman | 21 juillet | 2005 | 21 juillet | 2006 |

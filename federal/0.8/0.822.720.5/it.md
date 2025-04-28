@@ -4,8 +4,8 @@ sr: "0.822.720.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/1958/485_507_507"
 title: "Convenzione n. 105 del 25 giugno 1957 concernente la soppressione del lavoro forzato"
 lang: "it"
-version: "2023-09-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/485_507_507/20230907/it/xml/fedlex-data-admin-ch-eli-cc-1958-485_507_507-20230907-it-xml-2.xml"
+version: "2025-04-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/485_507_507/20250429/it/xml/fedlex-data-admin-ch-eli-cc-1958-485_507_507-20250429-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convenzione n. 105 <br>concernente la soppressione del lavoro forzato
 
 Adottata a Ginevra il 25 giugno 1957<br>Approvata dall’Assemblea federale il 18 giugno 1958[^1]<br>Ratificata dalla Svizzera con strumento depositato il 18 luglio 1958<br>Entrata in vigore per la Svizzera il 18 luglio 1959
 
-(Stato 7 settembre 2023)
+(Stato 29 aprile 2025)
 
 La Conferenza generale dell’Organizzazione internazionale del lavoro,
 
@@ -100,7 +100,7 @@ Nel caso in cui la Conferenza adottasse una nuova convenzione a totale o parzial
 
 I testi francese e inglese della presente convenzione fanno ugualmente fede.
 
-Campo d’applicazione il 7 settembre 2023
+Campo d’applicazione il 29 aprile 2025
 
 | Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di <br>successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -146,6 +146,7 @@ Campo d’applicazione il 7 settembre 2023
 | Comore | 23 ottobre | 1978 S | 23 ottobre | 1978 |
 | Congo (Brazzaville) | 26 novembre | 1999 | 26 novembre | 2000 |
 | Congo (Kinshasa) | 20 giugno | 2001 | 20 giugno | 2002 |
+| Cook, Isole | 12 giugno | 2015 | 12 giugno | 2016 |
 | Costa Rica | 4 maggio | 1959 | 4 maggio | 1960 |
 | Côte d’Ivoire | 5 maggio | 1961 | 5 maggio | 1962 |
 | Croazia | 5 marzo | 1997 | 5 marzo | 1998 |
@@ -180,6 +181,7 @@ Campo d’applicazione il 7 settembre 2023
 | Germania | 22 giugno | 1959 | 22 giugno | 1960 |
 | Ghana | 15 dicembre | 1958 | 15 dicembre | 1959 |
 | Giamaica | 26 dicembre | 1962 S | 26 dicembre | 1962 |
+| Giappone | 19 luglio | 2022 | 10 luglio | 2023 |
 | Gibuti | 3 agosto | 1978 S | 3 agosto | 1978 |
 | Giordania | 31 marzo | 1958 | 31 marzo | 1959 |
 | Grecia | 30 marzo | 1962 | 30 marzo | 1963 |
@@ -233,7 +235,6 @@ Campo d’applicazione il 7 settembre 2023
 | Nigeria | 17 ottobre | 1960 S | 17 ottobre | 1960 |
 | Norvegia | 14 aprile | 1958 | 14 aprile | 1959 |
 | Nuova Zelanda | 14 giugno | 1968 | 14 giugno | 1969 |
-| Cook, Isole | 12 giugno | 2015 | 12 giugno | 2016 |
 | Niue | 14 giugno | 1968 | 14 giugno | 1969 |
 | Tokelau | 14 giugno | 1968 | 14 giugno | 1969 |
 | Oman | 21 luglio | 2005 | 21 luglio | 2006 |
