@@ -4,8 +4,8 @@ sr: "0.822.719.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1950/737_761_730"
 title: "Convention internationale n<sup>o</sup> 81 du 11 juillet 1947 sur l'inspection du travail dans l'industrie et le commerce"
 lang: "fr"
-version: "2023-08-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1950/737_761_730/20230830/fr/xml/fedlex-data-admin-ch-eli-cc-1950-737_761_730-20230830-fr-xml-4.xml"
+version: "2025-04-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1950/737_761_730/20250429/fr/xml/fedlex-data-admin-ch-eli-cc-1950-737_761_730-20250429-fr-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convention internationale n<sup>o</sup> 81<br>du 11 juillet 1947 sur l’inspect
 
 Adoptée à Genève le 11 juillet 1947<br>Approuvée par l’Assemblée fédérale le 16 juin 1949[^1]<br>Instrument de ratification déposé par la Suisse le 13 juillet 1949<br>Entrée en vigueur pour la Suisse le 13 juillet 1950[^2]
 
-(État le 30 août 2023)
+(État le 29 avril 2025)
 
 # Partie I Inspection du travail dans l’industrie
 
@@ -314,7 +314,7 @@ Les versions française et anglaise du texte de la présente convention font ég
 
 (Suivent les signatures)
 
-Champ d’application le 30 août 2023
+Champ d’application le 29 avril 2025
 
 | États parties | Ratification<br>Adhésion (A)<br>Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -348,8 +348,8 @@ Champ d’application le 30 août 2023
 | Canada | 17 juin | 2019 | 17 juin | 2020 |
 | Cap-Vert | 16 octobre | 1979 S | 16 octobre | 1979 |
 | Chine |  |  |  |  |
-| [tab] Hong Kong <sup>c</sup> | 6 juin | 1997 | 1<sup>er</sup> juillet | 1997 |
-| [tab] Macao <sup>d</sup> | 13 juillet | 1999 | 20 décembre | 1999 |
+| Hong Kong <sup>c</sup> | 6 juin | 1997 | 1<sup>er</sup> juillet | 1997 |
+| Macao <sup>d</sup> | 13 juillet | 1999 | 20 décembre | 1999 |
 | Chypre | 23 septembre | 1960 | 16 août | 1960 |
 | Colombie <sup>a</sup> | 13 novembre | 1967 | 13 novembre | 1968 |
 | Comores | 23 octobre | 1978 S | 23 octobre | 1978 |
@@ -372,13 +372,13 @@ Champ d’application le 30 août 2023
 | Fidji | 28 mai | 2008 | 28 mai | 2009 |
 | Finlande | 20 janvier | 1950 | 20 janvier | 1951 |
 | France | 16 décembre | 1950 | 16 décembre | 1951 |
-| [tab] Guadeloupe | 27 avril | 1954 A | 27 avril | 1955 |
-| [tab] Guyana (française) | 27 avril | 1954 A | 27 avril | 1955 |
-| [tab] Martinique | 27 avril | 1954 A | 27 avril | 1955 |
-| [tab] Nouvelle-Calédonie<sup>e</sup> | 27 novembre | 1974 | 27 novembre | 1974 |
-| [tab] Polynésie française | 27 novembre | 1974 | 27 novembre | 1974 |
-| [tab] Réunion | 27 avril | 1954 A | 27 avril | 1955 |
-| [tab] Saint-Pierre-et-Miquelon | 27 novembre | 1974 | 27 novembre | 1974 |
+| Guadeloupe | 27 avril | 1954 A | 27 avril | 1955 |
+| Guyana (française) | 27 avril | 1954 A | 27 avril | 1955 |
+| Martinique | 27 avril | 1954 A | 27 avril | 1955 |
+| Nouvelle-Calédonie <sup>e</sup> | 27 novembre | 1974 | 27 novembre | 1974 |
+| Polynésie française | 27 novembre | 1974 | 27 novembre | 1974 |
+| Réunion | 27 avril | 1954 A | 27 avril | 1955 |
+| Saint-Pierre-et-Miquelon | 27 novembre | 1974 | 27 novembre | 1974 |
 | Gabon | 17 juillet | 1972 | 17 juillet | 1973 |
 | Ghana | 2 juillet | 1959 | 2 juillet | 1960 |
 | Grèce | 16 juin | 1955 | 16 juin | 1956 |
@@ -433,6 +433,7 @@ Champ d’application le 30 août 2023
 | Ouzbékistan | 19 novembre | 2019 | 19 novembre | 2020 |
 | Pakistan | 10 octobre | 1953 | 10 octobre | 1954 |
 | Panama | 3 juin | 1958 | 3 juin | 1959 |
+| Papouasie-Nouvelle-Guinée | 27 septembre | 2023 | 27 septembre | 2024 |
 | Paraguay | 28 août | 1967 | 28 août | 1968 |
 | Pays-Bas | 15 septembre | 1951 | 15 septembre | 1952 |
 | Aruba | 15 septembre | 1951 | 15 septembre | 1952 |
@@ -440,6 +441,7 @@ Champ d’application le 30 août 2023
 | Partie caraïbe (Bonaire, <br> Sint Eustatius et Saba) | 15 septembre | 1951 | 15 septembre | 1952 |
 | Sint Maarten | 15 septembre | 1951 | 15 septembre | 1952 |
 | Pérou | 1<sup>er</sup> février | 1960 | 1<sup>er</sup> février | 1961 |
+| Philippines | 5 novembre | 2024 | 5 novembre | 2025 |
 | Pologne | 2 juin | 1995 | 2 juin | 1996 |
 | Portugal | 12 février | 1962 | 12 février | 1963 |
 | Qatar | 18 août | 1976 | 18 août | 1977 |
@@ -447,8 +449,8 @@ Champ d’application le 30 août 2023
 | République dominicaine | 22 septembre | 1953 | 22 septembre | 1954 |
 | République tchèque | 16 mars | 2011 | 16 mars | 2012 |
 | Roumanie | 6 juin | 1973 | 6 juin | 1974 |
-| Royaume-Uni<sup>*</sup> <sup>a</sup> | 28 juin | 1949 | 28 juin | 1950 |
-| [tab] Gibraltar | 22 mars | 1958 A | 22 mars | 1959 |
+| Royaume-Uni* <sup>a</sup> | 28 juin | 1949 | 28 juin | 1950 |
+| Gibraltar | 22 mars | 1958 A | 22 mars | 1959 |
 | Russie | 2 juillet | 1998 | 2 juillet | 1999 |
 | Rwanda | 2 décembre | 1980 | 2 décembre | 1981 |
 | Saint-Vincent-et-les Grenadines | 21 octobre | 1998 S | 21 octobre | 1998 |
@@ -479,6 +481,7 @@ Champ d’application le 30 août 2023
 | Venezuela | 21 juillet | 1967 | 21 juillet | 1968 |
 | Vietnam | 3 octobre | 1994 | 3 octobre | 1995 |
 | Yémen | 29 juillet | 1976 | 29 juillet | 1977 |
+| Zambie | 23 décembre | 2013 | 23 décembre | 2014 |
 | Zimbabwe | 16 septembre | 1993 | 16 septembre | 1994 |
 | <sup>*</sup> Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation internationale du Travail: www.ilo.org > Français > Normes du travail > NORMLEX > Instruments > Conventions et recommandations à jour, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Cet État est lié à la convention à l’exclusion de la partie II.<sup>b</sup> La conv. n’est pas applicable à Norfolk.<sup>c</sup> Du 22 mars 1959 au 30 juin 1997, la conv. était applicable à Hong Kong sur la base d’une déclaration d’extension territoriale du Royaume-Uni. À partir du 1<sup>er</sup> juillet 1997, <br>Hong Kong est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 6 juin 1997, la conv. est également applicable à la RAS Hong Kong à partir du 1<sup>er</sup> juillet 1997.<sup>d</sup> En vertu d’une déclaration de la République populaire de Chine du 13 juillet 1999, la conv. est applicable à la Région administrative spéciale (RAS) de Macao à partir du <br>20 déc. 1999.<sup>e</sup> La conv. est applicable sans modification à la Nouvelle-Calédonie avec effet le <br>5 avril 2000. |  |  |  |  |
 
