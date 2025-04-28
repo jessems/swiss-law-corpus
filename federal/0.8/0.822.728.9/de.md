@@ -4,8 +4,8 @@ sr: "0.822.728.9"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/686"
 title: "Übereinkommen Nr. 189 vom 16. Juni 2011 über menschenwürdige Arbeit für Hausangestellte (mit Empfehlung)"
 lang: "de"
-version: "2024-10-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/686/20241010/de/xml/fedlex-data-admin-ch-eli-cc-2015-686-20241010-de-xml-1.xml"
+version: "2025-04-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/686/20250429/de/xml/fedlex-data-admin-ch-eli-cc-2015-686-20250429-de-xml.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Ratifikationsurkunde von der Schweiz hinterlegt am 12. November 2014
 
 In Kraft getreten für die Schweiz am 12. November 2015
 
-(Stand am 10. Oktober 2024)
+(Stand am 29. April 2025)
 
 Die Allgemeine Konferenz der Internationalen Arbeitsorganisation,
 
@@ -387,7 +387,7 @@ Die Konferenz nimmt heute, am 16. Juni 2011, die folgende Empfehlung an, die als
   - a) Politiken und Verhaltensregeln für diplomatisches Personal anzunehmen mit dem Ziel, Verletzungen der Rechte von Hausangestellten zu verhindern;
   - b) auf bilateraler, regionaler und multilateraler Ebene zusammenzuarbeiten, um sich mit missbräuchlichen Praktiken gegenüber Hausangestellten zu befassen und solche Praktiken zu verhindern.
 
-Geltungsbereich am 10. Oktober 2024
+Geltungsbereich am 29. April 2025
 
 | Vertragsstaaten | Ratifikation<br>Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -416,6 +416,7 @@ Geltungsbereich am 10. Oktober 2024
 | Mexiko | 3. Juli | 2020 | 3. Juli | 2021 |
 | Namibia | 9. September | 2020 B | 9. September | 2020 |
 | Nicaragua | 10. Januar | 2013 | 10. Januar | 2014 |
+| Norwegen | 8. Juli | 2021 | 8. Juli | 2022 |
 | Panama | 11. Juni | 2015 | 11. Juni | 2016 |
 | Paraguay | 7. Mai | 2013 | 7. Mai | 2014 |
 | Peru | 26. November | 2018 | 26. November | 2019 |
@@ -424,6 +425,7 @@ Geltungsbereich am 10. Oktober 2024
 | Schweden | 4. April | 2019 | 4. April | 2020 |
 | Schweiz | 12. November | 2014 | 12. November | 2015 |
 | Seychellen | 22. Januar | 2024 | 22. Februar | 2025 |
+| Sierra Leone | 25. August | 2021 | 25. August | 2022 |
 | Spanien | 28. Februar | 2023 | 28. Februar | 2024 |
 | Südafrika | 20. Juni | 2013 | 20. Juni | 2014 |
 | Uruguay | 14. Juni | 2012 | 5. September | 2013 |
