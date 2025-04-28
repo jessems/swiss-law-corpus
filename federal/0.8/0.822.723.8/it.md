@@ -4,8 +4,8 @@ sr: "0.822.723.8"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/204"
 title: "Convenzione n. 138 del 26 giugno 1973 concernente l'età minima di ammissione all'impiego"
 lang: "it"
-version: "2023-09-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/204/20230907/it/xml/fedlex-data-admin-ch-eli-cc-2001-204-20230907-it-xml-2.xml"
+version: "2025-04-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/204/20250429/it/xml/fedlex-data-admin-ch-eli-cc-2001-204-20250429-it-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convenzione n. 138<br>concernente l’età minima di ammissione all’impiego
 
 Conclusa a Ginevra il 26 giugno 1973<br>Approvata dall’Assemblea federale il 18 marzo 1999 [^1]<br>Ratificata con strumenti depositati dalla Svizzera il 17 agosto 1999 [^2]<br>Entrata in vigore per la Svizzera il 17 agosto 2000 [^3]
 
-(Stato 7 settembre 2023)
+(Stato 29 aprile 2025)
 
 La Conferenza generale dell’Organizzazione internazionale del lavoro,
 
@@ -200,9 +200,9 @@ Le versioni francese e inglese del testo della presente Convenzione fanno parime
 
 (Seguono le firme)
 
-Campo d’applicazione il 7 settembre 2023
+Campo d’applicazione il 29 aprile 2025
 
-| Stati partecipanti | Ratifica Dichiarazione di successione (S) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Dichiarazione di <br>successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Afghanistan <sup>a</sup> | 7 aprile | 2010 | 7 aprile | 2011 |
 | Albania <sup>b</sup> | 16 febbraio | 1998 | 16 febbraio | 1999 |
@@ -212,6 +212,8 @@ Campo d’applicazione il 7 settembre 2023
 | Arabia Saudita <sup>c</sup> | 2 aprile | 2014 | 2 aprile | 2015 |
 | Argentina <sup>b</sup> | 11 novembre | 1996 | 11 novembre | 1997 |
 | Armenia <sup>b</sup> | 27 gennaio | 2006 | 27 gennaio | 2007 |
+| Australia |  |  |  |  |
+| Stati australiani e territori <br> continentali australiani | 13 giugno | 2023 | 13 giugno | 2024 |
 | Austria <sup>c</sup> | 18 settembre | 2000 | 18 settembre | 2001 |
 | Azerbaigian <sup>b</sup> | 19 maggio | 1992 | 19 maggio | 1993 |
 | Bahamas <sup>a</sup> | 31 ottobre | 2001 | 31 ottobre | 2002 |
@@ -232,6 +234,7 @@ Campo d’applicazione il 7 settembre 2023
 | Burundi <sup>b</sup> | 19 luglio | 2000 | 19 luglio | 2001 |
 | Cambogia <sup>a</sup> | 23 agosto | 1999 | 23 agosto | 2000 |
 | Camerun <sup>a</sup> | 13 agosto | 2001 | 13 agosto | 2002 |
+| Canada | 8 giugno | 2016 | 8 giugno | 2017 |
 | Capo Verde <sup>c</sup> | 7 febbraio | 2011 | 7 febbraio | 2012 |
 | Ceca, Repubblica <sup>c</sup> | 26 aprile | 2007 | 26 aprile | 2008 |
 | Ciad <sup>a</sup> | 21 marzo | 2005 | 21 marzo | 2006 |
@@ -298,6 +301,7 @@ Campo d’applicazione il 7 settembre 2023
 | Lesotho <sup>c</sup> | 14 giugno | 2001 | 14 giugno | 2002 |
 | Lettonia <sup>c</sup> | 2 giugno | 2006 | 2 giugno | 2007 |
 | Libano <sup>a</sup> | 10 giugno | 2003 | 10 giugno | 2004 |
+| Liberia | 13 giugno | 2022 | 13 giugno | 2023 |
 | Libia <sup>c</sup> | 19 giugno | 1975 | 19 giugno | 1976 |
 | Lituania <sup>b</sup> | 22 giugno | 1998 | 22 giugno | 1999 |
 | Lussemburgo <sup>c</sup> | 24 marzo | 1977 | 24 marzo | 1978 |
@@ -374,6 +378,7 @@ Campo d’applicazione il 7 settembre 2023
 | Ungheria <sup>b</sup> | 28 maggio | 1998 | 28 maggio | 1999 |
 | Uruguay <sup>c</sup> | 2 giugno | 1977 | 2 giugno | 1978 |
 | Uzbekistan <sup>c</sup> | 6 marzo | 2009 | 6 marzo | 2009 |
+| Vanuatu | 24 giugno | 2019 | 24 giugno | 2020 |
 | Venezuela <sup>a</sup> | 15 luglio | 1987 | 15 luglio | 1988 |
 | Vietnam <sup>c</sup> | 24 giugno | 2003 | 24 giugno | 2004 |
 | Yemen <sup>a</sup> | 15 giugno | 2000 | 15 giugno | 2001 |
