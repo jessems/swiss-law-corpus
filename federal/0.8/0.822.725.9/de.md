@@ -4,8 +4,8 @@ sr: "0.822.725.9"
 eli: "https://fedlex.data.admin.ch/eli/cc/1986/967_967_967"
 title: "Übereinkommen Nr. 159 vom 20. Juni 1983 über die berufliche Rehabilitation und die Beschäftigung der Behinderten"
 lang: "de"
-version: "2023-09-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/967_967_967/20230906/de/xml/fedlex-data-admin-ch-eli-cc-1986-967_967_967-20230906-de-xml-2.xml"
+version: "2025-04-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/967_967_967/20250429/de/xml/fedlex-data-admin-ch-eli-cc-1986-967_967_967-20250429-de-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ AS **1986** 967; BBl **1984** II 419
 
 Abgeschlossen in Genf am 20. Juni 1983 <br>Von der Bundesversammlung genehmigt am 21. März 1985[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 20. Juni 1985 <br>In Kraft getreten für die Schweiz am 20. Juni 1986
 
-(Stand am 6. September 2023)
+(Stand am 29. April 2025)
 
 Die Allgemeine Konferenz der Internationalen Arbeitsorganisation,
 
@@ -138,7 +138,7 @@ Der französische und der englische Wortlaut dieses Übereinkommens sind in glei
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 6. September 2023
+Geltungsbereich am 29. April 2025
 
 | Vertragsstaaten | Ratifikation Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -148,6 +148,7 @@ Geltungsbereich am 6. September 2023
 | Aserbaidschan | 19. Mai | 1992 N | 19. Mai | 1992 |
 | Äthiopien | 28. Januar | 1991 | 28. Januar | 1992 |
 | Australien | 7. August | 1990 | 7. August | 1991 |
+| Bahamas | 30. November | 2022 | 30. November | 2023 |
 | Bahrain | 2. Juni | 1999 | 2. Juni | 2000 |
 | Belgien | 10. Juni | 2015 | 10. Juni | 2016 |
 | Bolivien | 19. Dezember | 1996 | 19. Dezember | 1997 |
@@ -189,12 +190,12 @@ Geltungsbereich am 6. September 2023
 | Mali | 12. Juni | 1995 | 12. Juni | 1996 |
 | Malta | 9. Juni | 1988 | 9. Juni | 1989 |
 | Mauritius | 9. Juni | 2004 | 9. Juni | 2005 |
-| Mazedonien | 17. November | 1991 N | 17. November | 1991 |
 | Mexiko | 5. April | 2001 | 5. April | 2002 |
 | Mongolei | 3. Februar | 1998 | 3. Februar | 1999 |
 | Montenegro | 3. Juni | 2006 N | 3. Juni | 2006 |
 | Niederlande | 15. Februar | 1988 | 15. Februar | 1989 |
 | Nigeria | 26. August | 2010 | 26. August | 2011 |
+| Nordmazedonien | 17. November | 1991 N | 17. November | 1991 |
 | Norwegen | 13. August | 1984 | 13. August | 1985 |
 | Pakistan | 25. Oktober | 1994 | 25. Oktober | 1995 |
 | Panama | 28. Januar | 1994 | 28. Januar | 1995 |

@@ -4,8 +4,8 @@ sr: "0.822.725.9"
 eli: "https://fedlex.data.admin.ch/eli/cc/1986/967_967_967"
 title: "Convention n<sup>o</sup> 159 du 20 juin 1983 concernant la réadaptation professionnelle et l'emploi des personnes handicapées"
 lang: "fr"
-version: "2023-09-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/967_967_967/20230906/fr/xml/fedlex-data-admin-ch-eli-cc-1986-967_967_967-20230906-fr-xml-2.xml"
+version: "2025-04-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/967_967_967/20250429/fr/xml/fedlex-data-admin-ch-eli-cc-1986-967_967_967-20250429-fr-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convention n<sup>o</sup> 159 *<br>*concernant la réadaptation professionnelle <
 
 Conclue à Genève le 20 juin 1983*<br>*Approuvée par l’Assemblée fédérale le 21 mars 1985[^1]*<br>*Instrument de ratification déposé par la Suisse le 20 juin 1985*<br>*Entrée en vigueur pour la Suisse le 20 juin 1986
 
-(État le 6 septembre 2023)
+(État le 29 avril 2025)
 
 *La Conférence générale de l’Organisation internationale du Travail,*
 
@@ -138,15 +138,16 @@ Les versions française et anglaise du texte de la présente convention font ég
 
 (Suivent les signatures)
 
-Champ d’application le 6 septembre 2023
+Champ d’application le 29 avril 2025
 
-| États parties | Ratification Déclaration de succession (S) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Déclaration de <br>succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Afghanistan | 7 avril | 2010 | 7 avril | 2011 |
 | Allemagne | 14 novembre | 1989 | 14 novembre | 1990 |
 | Argentine | 13 avril | 1987 | 13 avril | 1988 |
 | Australie | 7 août | 1990 | 7 août | 1991 |
 | Azerbaïdjan | 19 mai | 1992 S | 19 mai | 1992 |
+| Bahamas | 30 novembre | 2022 | 30 novembre | 2023 |
 | Bahreïn | 2 juin | 1999 | 2 juin | 2000 |
 | Belgique | 10 juin | 2015 | 10 juin | 2016 |
 | Bolivie | 19 décembre | 1996 | 19 décembre | 1997 |
