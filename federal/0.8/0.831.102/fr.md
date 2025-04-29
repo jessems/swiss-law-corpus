@@ -4,8 +4,8 @@ sr: "0.831.102"
 eli: "https://fedlex.data.admin.ch/eli/cc/1978/1626_1626_1626"
 title: "Convention n<sup>o</sup> 102 du 28 juin 1952 concernant la norme minimum de la sécurité sociale (avec annexe)"
 lang: "fr"
-version: "2023-08-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/1626_1626_1626/20230829/fr/xml/fedlex-data-admin-ch-eli-cc-1978-1626_1626_1626-20230829-fr-xml-2.xml"
+version: "2025-04-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/1626_1626_1626/20250430/fr/xml/fedlex-data-admin-ch-eli-cc-1978-1626_1626_1626-20250430-fr-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convention n<sup>o</sup> 102<br>concernant la norme minimum de la sécurité soc
 
 Adoptée à Genève le 28 juin 1952<br>Approuvée par l’Assemblée fédérale le 23 juin 1977[^1]<br>Instrument de ratification déposé par la Suisse le 18 octobre 1977<br>Entrée en vigueur pour la Suisse le 18 octobre 1978
 
-(État le 29 août 2023)
+(État le 30 avril 2025)
 
 La Conférence générale de l’Organisation internationale du Travail,
 
@@ -697,7 +697,9 @@ Lorsqu’il en sera ainsi disposé dans une convention adoptée ultérieurement 
 
 ###### Art. 76
 
-<sup>1.</sup> Tout Membre qui ratifie la présente convention s’engage à fournir dans le rapport annuel qu’il doit présenter sur l’application de la convention, conformément à l’art. 22 de la Constitution de l’Organisation internationale du Travail[^7];
+<sup>1.</sup>
+
+Tout Membre qui ratifie la présente convention s’engage à fournir dans le rapport annuel qu’il doit présenter sur l’application de la convention, conformément à l’art. 22 de la Constitution de l’Organisation internationale du Travail[^7]:
 
 - a) des renseignements complets sur la législation donnant effet aux dispositions de la convention;
 - b)
@@ -734,7 +736,9 @@ Les ratifications formelles de la présente convention seront communiquées au D
 
 ###### Art. 80
 
-<sup>1.</sup> Les déclarations qui seront communiquées au Directeur général du Bureau international du Travail, conformément au par. 2 de l’art. 35 de la Constitution de l’Organisation internationale du Travail[^10], devront faire connaître.
+<sup>1.</sup>
+
+Les déclarations qui seront communiquées au Directeur général du Bureau international du Travail, conformément au par. 2 de l’art. 35 de la Constitution de l’Organisation internationale du Travail[^10], devront faire connaître:
 
 - a) les territoires pour lesquels le Membre intéressé s’engage à ce que les dispositions de la convention ou de certaines de ses Parties soient appliquées sans modification;
 - b) les territoires pour lesquels il s’engage à ce que les dispositions de la convention ou de certaines de ses Parties soient appliquées avec des modifications, et en quoi consistent lesdites modifications;
@@ -902,12 +906,13 @@ Branche 9. Activités mal désignées:
 
 90. Activités mal désignées
 
-Champ d’application le 29 août 2023
+Champ d’application le 30 avril 2025
 
-| États parties | Ratification Déclaration de <br>succession (S) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Déclaration de <br>succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Albanie | 18 janvier | 2006 | 18 janvier | 2007 |
 | Allemagne | 21 février | 1958 | 21 février | 1959 |
+| Argentine | 27 juillet | 2016 | 27 juillet | 2017 |
 | Autriche | 4 novembre | 1969 | 4 novembre | 1970 |
 | Barbade | 11 juillet | 1972 | 11 juillet | 1973 |
 | Belgique | 26 novembre | 1959 | 26 novembre | 1960 |
@@ -916,6 +921,7 @@ Champ d’application le 29 août 2023
 | Bosnie et Herzégovine | 2 juin | 1993 S | 2 juin | 1993 |
 | Brésil | 15 juin | 2009 | 15 juin | 2010 |
 | Bulgarie | 14 juillet | 2008 | 14 juillet | 2009 |
+| Cabo Verde | 10 janvier | 2020 | 10 janvier | 2021 |
 | Chypre | 3 septembre | 1991 | 3 septembre | 1992 |
 | Comores | 28 juillet | 2022 | 28 juillet | 2023 |
 | Congo (Kinshasa) | 3 avril | 1987 | 3 avril | 1988 |
@@ -923,6 +929,7 @@ Champ d’application le 29 août 2023
 | Côte d’Ivoire | 26 avril | 2023 | 26 avril | 2024 |
 | Croatie | 8 octobre | 1991 S | 8 octobre | 1991 |
 | Danemark | 15 août | 1955 | 15 août | 1956 |
+| El Salvador | 7 juin | 2022 | 7 juin | 2023 |
 | Équateur | 25 octobre | 1974 | 25 octobre | 1975 |
 | Espagne | 29 juin | 1988 | 29 juin | 1989 |
 | France | 14 juin | 1974 | 14 juin | 1975 |
@@ -956,6 +963,7 @@ Champ d’application le 29 août 2023
 | [tab] Île de Man | 22 septembre | 1960 | 22 septembre | 1960 |
 | Russie | 26 février | 2019 | 26 février | 2020 |
 | Saint-Vincent-et-les Grenadines | 25 novembre | 2015 | 25 novembre | 2016 |
+| Sao Tomé-et-Principe | 7 juin | 2024 | 7 juin | 2025 |
 | Sénégal | 22 octobre | 1962 | 22 octobre | 1963 |
 | Serbie | 24 novembre | 2000 S | 20 décembre | 1955 |
 | Sierra Leone | 29 mars | 2022 | 29 mars | 2023 |
@@ -963,6 +971,7 @@ Champ d’application le 29 août 2023
 | Slovénie | 29 mai | 1992 S | 29 mai | 1992 |
 | Suède | 12 août | 1953 | 27 avril | 1955 |
 | Suisse* | 18 octobre | 1977 | 18 octobre | 1978 |
+| Suriname | 28 novembre | 2024 | 28 novembre | 2025 |
 | Tchad | 4 juin | 2015 | 4 juin | 2016 |
 | Togo | 7 juin | 2013 | 7 juin | 2014 |
 | Turquie | 29 janvier | 1975 | 29 janvier | 1976 |
