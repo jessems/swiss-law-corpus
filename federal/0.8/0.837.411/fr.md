@@ -4,8 +4,8 @@ sr: "0.837.411"
 eli: "https://fedlex.data.admin.ch/eli/cc/55/598_610_534"
 title: "Convention n<sup>o</sup> 44 du 23 juin 1934 assurant aux chômeurs involontaires des indemnités ou des allocations"
 lang: "fr"
-version: "1982-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/55/598_610_534/19821001/fr/xml/fedlex-data-admin-ch-eli-cc-55-598_610_534-19821001-fr-xml-2.xml"
+version: "2025-04-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/55/598_610_534/20250430/fr/xml/fedlex-data-admin-ch-eli-cc-55-598_610_534-20250430-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,40 +13,42 @@ format: "akn"
 
 <sup></sup>RS **14** 95; FF **1935** I 989
 
-Texte original*[^1]*
+Texte original
 
-Convention n<sup>o</sup> 44<br>assurant aux chômeurs involontaires<br>des indemnités ou des allocations**<sup>[^2]</sup>**
+Convention n<sup>o</sup> 44<br>assurant aux chômeurs involontaires<br>des indemnités ou des allocations[^1]
 
-Adoptée à Genève le 23 juin 1934[^3]<br>Approuvée par l’Assemblée fédérale le 24 septembre 1935[^4]<br>Instrument de ratification déposé par la Suisse le 14 juin 1939<br>Entrée en vigueur pour la Suisse le 14 juin 1940<br>Amendée par les conventions n<sup>os</sup> 80 et 116[^5]
+Adoptée à Genève le 23 juin 1934[^2]<br>Approuvée par l’Assemblée fédérale le 24 septembre 1935[^3]<br>Instrument de ratification déposé par la Suisse le 14 juin 1939<br>Entrée en vigueur pour la Suisse le 14 juin 1940<br>Amendée par les conventions n<sup>os</sup> 80 et 116[^4]
+
+(État le 30 avril 2025)
 
 La Conférence générale de l’Organisation internationale du Travail,
 
-Convoquée à Genève par le Conseil d’administration du Bureau international du Travail et s’y étant réunie le 4 juin 1934 en sa dix-huitième session,
+convoquée à Genève par le Conseil d’administration du Bureau international du Travail et s’y étant réunie le 4 juin 1934 en sa dix-huitième session,
 
-Après avoir décidé d’adopter diverses propositions relatives à l’assurance-chômage et aux diverses formes d’assistance aux chômeurs, question qui constitue le deuxième point à l’ordre du jour de la session,
+cprès avoir décidé d’adopter diverses propositions relatives à l’assurance-chômage et aux diverses formes d’assistance aux chômeurs, question qui constitue le deuxième point à l’ordre du jour de la session,
 
-Après avoir décidé que ces propositions prendraient la forme d’une convention internationale,
+cprès avoir décidé que ces propositions prendraient la forme d’une convention internationale,
 
-Adopte, ce vingt-troisième jour de juin mil neuf cent trente-quatre, la convention ci-après, qui sera dénommée Convention du chômage, 1934:
+adopte, ce vingt-troisième jour de juin mil neuf cent trente-quatre, la convention ci-après, qui sera dénommée Convention du chômage, 1934:
 
 ###### Art. 1
 
 <sup>1.</sup>
 
-Tout membre de l’Organisation internationale du Travail qui ratifie la présente convention s’engage[^6] à entretenir un système qui assure aux chômeurs involontaires visés par cette convention soit:
+Tout membre de l’Organisation internationale du Travail qui ratifie la présente convention s’engage[^5] à entretenir un système qui assure aux chômeurs involontaires visés par cette convention soit:
 
-- a) Une «indemnité», c’est‑à‑dire une somme versée en raison de contributions payées du fait de l’emploi du bénéficiaire par affiliation à un système soit obligatoire, soit facultatif;
-- b) Une «allocation», c’est‑à‑dire une prestation qui ne constitue ni une indemnité, ni un secours alloué en vertu des mesures générales d’assistance aux indigents, mais qui peut constituer la rémunération d’un emploi dans des travaux de secours organisés dans les conditions prévues à l’art. 9;
-- c) Une combinaison d’indemnités et d’allocations.
+- a) une «indemnité», c’est‑à‑dire une somme versée en raison de contributions payées du fait de l’emploi du bénéficiaire par affiliation à un système soit obligatoire, soit facultatif;
+- b) une «allocation», c’est‑à‑dire une prestation qui ne constitue ni une indemnité, ni un secours alloué en vertu des mesures générales d’assistance aux indigents, mais qui peut constituer la rémunération d’un emploi dans des travaux de secours organisés dans les conditions prévues à l’art. 9;
+- c) une combinaison d’indemnités et d’allocations.
 
 <sup>2.</sup>
 
-A condition qu’il assure, à toutes les personnes auxquelles s’applique la présente convention, les indemnités ou allocations prévues au par. 1, ce système peut être:
+À condition qu’il assure, à toutes les personnes auxquelles s’applique la présente convention, les indemnités ou allocations prévues au par. 1, ce système peut être:
 
-- a) Une assurance obligatoire;
-- b) Une assurance facultative;
-- c) Une combinaison de systèmes d’assurance obligatoire et d’assurance facultative;
-- d) Un des systèmes précités complété par un système d’assistance.
+- a) une assurance obligatoire;
+- b) une assurance facultative;
+- c) une combinaison de systèmes d’assurance obligatoire et d’assurance facultative;
+- d) un des systèmes précités complété par un système d’assistance.
 
 <sup>3.</sup> Il appartient à la législation nationale de fixer, le cas échéant, les conditions dans lesquelles les chômeurs seraient appelés à passer du régime des indemnités au régime des allocations.
 
@@ -58,16 +60,16 @@ A condition qu’il assure, à toutes les personnes auxquelles s’applique la p
 
 Toutefois, chaque membre peut prévoir, dans sa législation nationale, telles exceptions qu’il juge nécessaires en ce qui concerne:
 
-- a) Les gens de maison;
-- b) Les travailleurs à domicile;
-- c) Les travailleurs qui occupent des emplois stables dépendant du gouvernement, des autorités locales ou d’un service d’utilité publique;
-- d) Les travailleurs non manuels dont les gains sont considérés par l’autorité compétente comme étant assez élevés pour leur permettre de se prémunir eux‑mêmes contre le risque du chômage;
-- e) Les travailleurs dont l’emploi a un caractère saisonnier, lorsque la durée de la saison est normalement inférieure à six mois et que les intéressés ne sont pas ordinairement occupés, pendant le reste de l’année, à un autre emploi couvert par la présente convention;
-- f) Les jeunes travailleurs n’ayant pas encore atteint un âge déterminé;
-- g) Les travailleurs ayant dépassé un âge déterminé et qui sont au bénéfice d’une pension de retraite ou de vieillesse;
-- h) Les personnes qui ne sont occupées qu’à titre occasionnel ou subsidiaire à des emplois couverts par la présente convention;
-- i) Les membres de la famille de l’employeur;
-- j) Des catégories exceptionnelles de travailleurs pour lesquelles des circonstances particulières font qu’il ne serait pas nécessaire ou qu’il ne serait pas praticable de leur appliquer les dispositions de la présente convention.
+- a) les gens de maison;
+- b) les travailleurs à domicile;
+- c) les travailleurs qui occupent des emplois stables dépendant du gouvernement, des autorités locales ou d’un service d’utilité publique;
+- d) les travailleurs non manuels dont les gains sont considérés par l’autorité compétente comme étant assez élevés pour leur permettre de se prémunir eux‑mêmes contre le risque du chômage;
+- e) les travailleurs dont l’emploi a un caractère saisonnier, lorsque la durée de la saison est normalement inférieure à six mois et que les intéressés ne sont pas ordinairement occupés, pendant le reste de l’année, à un autre emploi couvert par la présente convention;
+- f) les jeunes travailleurs n’ayant pas encore atteint un âge déterminé;
+- g) les travailleurs ayant dépassé un âge déterminé et qui sont au bénéfice d’une pension de retraite ou de vieillesse;
+- h) les personnes qui ne sont occupées qu’à titre occasionnel ou subsidiaire à des emplois couverts par la présente convention;
+- i) les membres de la famille de l’employeur;
+- j) des catégories exceptionnelles de travailleurs pour lesquelles des circonstances particulières font qu’il ne serait pas nécessaire ou qu’il ne serait pas praticable de leur appliquer les dispositions de la présente convention.
 
 <sup>3.</sup> Les membres doivent faire connaître dans les rapports annuels soumis par eux sur l’application de la présente convention les exceptions qu’ils auront faites en vertu du paragraphe précédent.
 
@@ -81,9 +83,9 @@ En cas de chômage partiel, des indemnités ou des allocations doivent être att
 
 Le droit de recevoir une indemnité ou une allocation peut être subordonné aux conditions suivantes à remplir par le requérant:
 
-- a) Etre apte au travail et disponible pour le travail;
-- b) S’être inscrit à un bureau de placement public ou à quelque autre bureau approuvé par l’autorité compétente et, sous réserve des exceptions et conditions qui pourraient être prescrites par la législation nationale, fréquenter régulièrement ledit bureau;
-- c) Se conformer à toutes les autres prescriptions qui pourraient être édictées par la législation nationale en vue de déterminer s’il remplit les conditions relatives à l’octroi d’une indemnité ou d’une allocation.
+- a) être apte au travail et disponible pour le travail;
+- b) s’être inscrit à un bureau de placement public ou à quelque autre bureau approuvé par l’autorité compétente et, sous réserve des exceptions et conditions qui pourraient être prescrites par la législation nationale, fréquenter régulièrement ledit bureau;
+- c) se conformer à toutes les autres prescriptions qui pourraient être édictées par la législation nationale en vue de déterminer s’il remplit les conditions relatives à l’octroi d’une indemnité ou d’une allocation.
 
 ###### Art. 5
 
@@ -93,9 +95,9 @@ Le droit de recevoir une indemnité ou une allocation peut être soumis à d’a
 
 Le droit de recevoir une indemnité ou une allocation peut être subordonné à l’accomplissement d’un stage comportant:
 
-- a) Soit le versement d’un nombre déterminé de cotisations au cours d’une période déterminée précédant la demande d’indemnités ou le commencement du chômage;
-- b) Soit un emploi couvert par la présente convention pendant une période déterminée précédant la demande d’indemnités ou d’allocations ou précédant le commencement du chômage;
-- c) Soit une combinaison des méthodes ci‑dessus.
+- a) soit le versement d’un nombre déterminé de cotisations au cours d’une période déterminée précédant la demande d’indemnités ou le commencement du chômage;
+- b) soit un emploi couvert par la présente convention pendant une période déterminée précédant la demande d’indemnités ou d’allocations ou précédant le commencement du chômage;
+- c) soit une combinaison des méthodes ci‑dessus.
 
 ###### Art. 7
 
@@ -115,22 +117,22 @@ Le droit de recevoir une indemnité ou une allocation peut être subordonné à 
 
 Le requérant peut être disqualifié du droit aux indemnités ou aux allocations pendant une période appropriée s’il refuse d’accepter un emploi convenable. Ne doit pas être considéré comme convenable:
 
-- a. Un emploi dont l’acceptation comporterait la résidence dans une région où il n’existe pas de possibilités de logement appropriées;
+- a. un emploi dont l’acceptation comporterait la résidence dans une région où il n’existe pas de possibilités de logement appropriées;
 - b.
-  Un emploi dont le taux de salaire offert est inférieur ou dont les autres conditions d’emploi sont moins favorables:
-  - i. Que n’aurait pu raisonnablement espérer le requérant en tenant compte de ceux qu’il obtenait habituellement dans sa profession ordinaire, dans la région où il était généralement employé, ou qu’il aurait obtenus s’il avait continué à être ainsi employé (lorsqu’il s’agit d’un emploi offert dans la profession et dans la région où le requérant était habituellement employé en dernier lieu);
-  - ii. Que le niveau généralement observé à ce moment dans la profession et dans la région dans lesquelles l’emploi est offert (dans tous les autres cas);
-- c. Un emploi se trouvant vacant en raison d’un arrêt du travail dû à un conflit professionnel;
-- d. Un emploi tel que, pour une raison autre que celles visées ci‑dessus et compte tenu de toutes les circonstances y compris la situation personnelle du requérant, le refus de cet emploi ne peut lui être raisonnablement reproché.
+  un emploi dont le taux de salaire offert est inférieur ou dont les autres conditions d’emploi sont moins favorables:
+  - i. que n’aurait pu raisonnablement espérer le requérant en tenant compte de ceux qu’il obtenait habituellement dans sa profession ordinaire, dans la région où il était généralement employé, ou qu’il aurait obtenus s’il avait continué à être ainsi employé (lorsqu’il s’agit d’un emploi offert dans la profession et dans la région où le requérant était habituellement employé en dernier lieu),
+  - ii. que le niveau généralement observé à ce moment dans la profession et dans la région dans lesquelles l’emploi est offert (dans tous les autres cas);
+- c. un emploi se trouvant vacant en raison d’un arrêt du travail dû à un conflit professionnel;
+- d. un emploi tel que, pour une raison autre que celles visées ci‑dessus et compte tenu de toutes les circonstances y compris la situation personnelle du requérant, le refus de cet emploi ne peut lui être raisonnablement reproché.
 
 <sup>2.</sup>
 
 Le requérant peut être disqualifié du droit aux indemnités ou aux allocations, pendant une période appropriée:
 
-- a. S’il a perdu son emploi en raison directe d’un arrêt du travail dû à un conflit professionnel;
-- b. S’il a perdu son emploi par sa propre faute ou s’il l’a quitté volontairement sans motifs légitimes;
-- c. S’il a essayé d’obtenir frauduleusement une indemnité ou une allocation;
-- d. S’il ne se conforme pas, pour retrouver du travail, aux instructions d’un bureau de placement public ou de toute autre autorité compétente, ou si l’autorité compétente prouve que, délibérément ou par négligence, il n’a pas profité d’une occasion raisonnable d’emploi convenable.
+- a. s’il a perdu son emploi en raison directe d’un arrêt du travail dû à un conflit professionnel;
+- b. s’il a perdu son emploi par sa propre faute ou s’il l’a quitté volontairement sans motifs légitimes;
+- c. s’il a essayé d’obtenir frauduleusement une indemnité ou une allocation;
+- d. s’il ne se conforme pas, pour retrouver du travail, aux instructions d’un bureau de placement public ou de toute autre autorité compétente, ou si l’autorité compétente prouve que, délibérément ou par négligence, il n’a pas profité d’une occasion raisonnable d’emploi convenable.
 
 <sup>3.</sup> Tout requérant qui, en quittant son emploi, a reçu de son employeur, en vertu de son contrat de travail, une compensation substantiellement égale à sa perte de gain durant une période donnée, peut être privé du droit aux indemnités et allocations pour la durée de cette période. Cependant, une indemnité de licenciement prévue par la législation nationale ne pourra pas être considérée comme une telle compensation.
 
@@ -162,7 +164,7 @@ Des tribunaux ou autres autorités compétentes doivent être institués, confor
 
 ###### Art. 16
 
-Les étrangers doivent avoir droit aux indemnités et allocations dans les mêmes conditions que les nationaux. Toutefois, tout membre peut refuser aux ressortissants de tout membre ou Etat qui n’est pas lié par la présente convention, l’égalité de traitement avec ses propres ressortissants au sujet des prestations provenant de fonds auxquels le requérant n’a pas contribué.
+Les étrangers doivent avoir droit aux indemnités et allocations dans les mêmes conditions que les nationaux. Toutefois, tout membre peut refuser aux ressortissants de tout membre ou État qui n’est pas lié par la présente convention, l’égalité de traitement avec ses propres ressortissants au sujet des prestations provenant de fonds auxquels le requérant n’a pas contribué.
 
 ###### Art. 17
 
@@ -186,7 +188,7 @@ Aussitôt que les ratifications de deux membres de l’Organisation internationa
 
 <sup>2.</sup> Tout membre ayant ratifié la présente convention qui, dans le délai d’une année après l’expiration de la période de cinq années mentionnée au paragraphe précédent, ne fera pas usage de la faculté de dénonciation prévue par le présent article sera lié pour une nouvelle période de cinq années, et, par la suite, pourra dénoncer la présente convention à l’expiration de chaque période de cinq années dans les conditions prévues au présent article.
 
-###### Art. 21[^7]
+###### Art. 21[^6]
 
 Chaque fois qu’il le jugera nécessaire, le Conseil d’administration du Bureau international du Travail présentera à la Conférence générale un rapport sur l’application de la présente convention et examinera s’il y a lieu d’inscrire à l’ordre du jour de la Conférence la question de sa révision totale ou partielle.
 
@@ -196,8 +198,8 @@ Chaque fois qu’il le jugera nécessaire, le Conseil d’administration du Bure
 
 Au cas où la Conférence adopterait une nouvelle convention portant révision totale ou partielle de la présente convention, et à moins que la nouvelle convention ne dispose autrement:
 
-- a. La ratification par un membre de la nouvelle convention portant révision entraînerait de plein droit, nonobstant l’art. 20 ci-dessus, dénonciation immédiate de la présente convention, sous réserve que la nouvelle convention portant révision soit entrée en vigueur;
-- b. A partir de la date de l’entrée en vigueur de la nouvelle convention portant révision, la présente convention cesserait d’être ouverte à la ratification des membres.
+- a. la ratification par un membre de la nouvelle convention portant révision entraînerait de plein droit, nonobstant l’art. 20 ci-dessus, dénonciation immédiate de la présente convention, sous réserve que la nouvelle convention portant révision soit entrée en vigueur;
+- b. à partir de la date de l’entrée en vigueur de la nouvelle convention portant révision, la présente convention cesserait d’être ouverte à la ratification des membres.
 
 <sup>2.</sup> La présente convention demeurerait en tout cas en vigueur dans sa forme et teneur pour les membres qui l’auraient ratifiée et qui ne ratifieraient pas la convention portant révision.
 
@@ -205,66 +207,37 @@ Au cas où la Conférence adopterait une nouvelle convention portant révision t
 
 Les textes français et anglais de la présente convention feront foi l’un et l’autre.
 
-(suivent les signatures)
+(Suivent les signatures)
 
-Champ d’application de la convention le 1
+Champ d’application le 30 avril 2025
 
-er
-
-octobre 1982
-
-| Etats parties | Ratification<br>Succession (S) | Entrée en vigueur |  |  |
+| États parties | Ratification<br>Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Algérie | 19 octobre | 1962 S | 19 octobre | 1962 |
 | Bulgarie | 29 décembre | 1949 | 29 décembre | 1950 |
-| Chypre | 8 octobre | 1965 | 8 octobre | 1966 |
 | Djibouti | 3 août | 1978 S | 3 août | 1978 |
 | Espagne | 5 mai | 1971 | 5 mai | 1972 |
 | France* | 21 février | 1949 | 21 février | 1950 |
-| [tab]Territoires d’outre-mer:[tab]Comores, Nouvelle-[tab]Calédonie, Polynésie[tab]française, St-Pierre-et[tab]Miquelon | 27 novembre | 1974 | 27 novembre | 1974 |
-| Grande-Bretagne | 29 avril | 1936 | 10 juin | 1938 |
-| [tab]Guernesey, Jersey,[tab]Ile de Man | <br>29 avril | <br>1936 | <br>10 juin | <br>1938 |
-| [tab]Nyassaland*,[tab]Rhodésie du Nord* | <br>20 août | <br>1963 | <br>20 août | <br>1963 |
-| [tab]Malte* | 10 juin | 1964 | 10 juin | 1964 |
-| [tab]Gibraltar* | 11 novembre | 1964 | 11 novembre | 1964 |
+| Nouvelle-Calédonie | 27 novembre | 1974 | 27 novembre | 1974 |
+| Polynésie française | 27 novembre | 1974 | 27 novembre | 1974 |
+| St-Pierre-et Miquelon | 27 novembre | 1974 | 27 novembre | 1974 |
 | Irlande | 10 juin | 1937 | 10 juin | 1938 |
 | Italie | 22 octobre | 1952 | 22 octobre | 1953 |
+| Norvège | 20 mai | 1957 | 20 mai | 1958 |
 | Nouvelle-Zélande | 29 mars | 1938 | 29 mars | 1939 |
 | Pays-Bas | 17 janvier | 1966 | 17 janvier | 1967 |
 | Pérou | 4 avril | 1962 | 4 avril | 1963 |
+| Royaume-Uni | 29 avril | 1936 | 10 juin | 1938 |
+| [tab]Gibraltar* | 11 novembre | 1964 | 11 novembre | 1964 |
+| [tab]Guernesey | 29 avril | 1936 | 10 juin | 1938 |
+| [tab]Île de Man | 29 avril | 1936 | 10 juin | 1938 |
+| [tab]Jersey | 29 avril | 1936 | 10 juin | 1938 |
 | Suisse | 14 juin | 1939 | 14 juin | 1940 |
-| * | Réserves et déclarations, voir ci-après. |  |  |  |
+| * Réserves et déclarationsLes textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation internationale du Travail: www.ilo.org > Français > Normes > Consulter les normes internationales du travail > NORMLEX, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
 
-# Réserves et déclarations
-
-France
-
-La convention n’est pas applicable aux départements d’outre-mer de la Guadeloupe, de la Martinique, de la Guyane et de la Réunion.
-
-Gibraltar
-
-Art. 1, al. 2: L’ordonnance relative aux indemnités d’assurance sociale des non-cotisants ne garantit pas d’allocations aux chômeurs involontaires qui ne sont pas soumis au régime de l’assurance obligatoire prévue par l’ordonnance relative aux assurances sociales.
-
-Art. 2, let. g): Les travailleurs qui ont dépassé l’âge déterminé pour la retraite perdent le droit aux allocations, qu’ils soient ou non au bénéfice d’une pension de retraite ou de vieillesse.
-
-Art. 16: N’est pas appliqué.
-
-Malte
-
-Art. 3: Il n’est attribué d’indemnités qu’aux personnes réputées être en chômage.
-
-Nyassaland
-
-Il n’existe pas de comités mixtes de représentants des ouvriers et des patrons, susceptibles d’être consultés pour tout ce qui concerne le fonctionnement des bureaux de placement.
-
-Rhodésie du Nord
-
-Même réserve que celle du Nyassaland.
-
-[^1]: Le texte anglais fait également foi.
-[^2]: Cette conv. est seulement encore applicable en rapport avec les Etats, qui n’ont pas adhéré à la conv. no 168 du 21 juin 1988 concernant la promotion de l’emploi et la protection contre le chômage (RS 0.822.726.8).
-[^3]: La convention fut adoptée dans la dix-huitième session de la Conférence internationale du Travail et signée par le président de cette session et le Directeur général du Bureau international du Travail. Chaque Etat ne devenait partie à cette convention qu’après avoir déposé son instrument de ratification (art. 18). Par suite de la dissolution de la Société des Nations et de l’amendement de la Consti-tution de l’Organisation internationale du Travail, certaines modifications de la présente convention sont devenues nécessaires en vue d’assurer l’exercice des fonctions de chancellerie qui étaient confiées précédemment au secrétaire général de la Sociéte des Nations. On a tenu compte dans le présent texte de ces modifications apportées par la convention du 9 octobre 1946.
-[^4]: RU 55 609
-[^5]: Le texte anglais fait également foi.
-[^6]: Voir la LF sur l’assurance-chômage (RS 837.0) et la O sur l’assurance-chômage (RS 837.02).
-[^7]: Teneur selon l’art. 1 de la conv. no 116 du 26 juin 1961, approuvée par l’Ass. féd. le 2 oct. 1962 (RS 0.822.721.6).
+[^1]: Cette conv. est seulement encore applicable en rapport avec les États, qui n’ont pas adhéré à la conv. no 168 du 21 juin 1988 concernant la promotion de l’emploi et la protection contre le chômage (RS 0.822.726.8).
+[^2]: La convention fut adoptée dans la dix-huitième session de la Conférence internationale du Travail et signée par le président de cette session et le Directeur général du Bureau international du Travail. Chaque Etat ne devenait partie à cette convention qu’après avoir déposé son instrument de ratification (art. 18). Par suite de la dissolution de la Société des Nations et de l’amendement de la Consti-tution de l’Organisation internationale du Travail, certaines modifications de la présente convention sont devenues nécessaires en vue d’assurer l’exercice des fonctions de chancellerie qui étaient confiées précédemment au secrétaire général de la Sociéte des Nations. On a tenu compte dans le présent texte de ces modifications apportées par la convention du 9 octobre 1946.
+[^3]: RU 55 609
+[^4]: Le texte anglais fait également foi.
+[^5]: Voir la LF sur l’assurance-chômage (RS 837.0) et la O sur l’assurance-chômage (RS 837.02).
+[^6]: Teneur selon l’art. 1 de la conv. no 116 du 26 juin 1961, approuvée par l’Ass. féd. le 2 oct. 1962 (RO 1962 1403, 1404, FF 1962 I 1412).
