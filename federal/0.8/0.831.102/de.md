@@ -4,8 +4,8 @@ sr: "0.831.102"
 eli: "https://fedlex.data.admin.ch/eli/cc/1978/1626_1626_1626"
 title: "Übereinkommen Nr. 102 vom 28. Juni 1952 über die Mindestnormen der Sozialen Sicherheit (mit Anhang)"
 lang: "de"
-version: "2023-08-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/1626_1626_1626/20230829/de/xml/fedlex-data-admin-ch-eli-cc-1978-1626_1626_1626-20230829-de-xml-2.xml"
+version: "2025-04-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/1626_1626_1626/20250430/de/xml/fedlex-data-admin-ch-eli-cc-1978-1626_1626_1626-20250430-de-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ AS **1978** 1626; BBl **1976** III 1317
 
 Angenommen in Genf am 28. Juni 1952 <br>Von der Bundesversammlung genehmigt am 23. Juni 1977[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 18. Oktober 1977 <br>In Kraft getreten für die Schweiz am 18. Oktober 1978
 
-(Stand am 29. August 2023)
+(Stand am 30. April 2025)
 
 Die Allgemeine Konferenz der Internationalen Arbeitsorganisation,
 
@@ -903,11 +903,12 @@ Abteilung 9. Ungenügend umschriebene Tätigkeiten:
 
 90. Ungenügend umschriebene Tätigkeiten
 
-Geltungsbereich am 29. August 2023
+Geltungsbereich am 30. April 2025
 
 | [tab]Vertragsstaaten | Ratifikation Nachfolgeerklärung (N) | [tab] | [tab]Inkrafttreten | [tab] |
 |---|---|---|---|---|
 | Albanien | 18. Januar | 2006 | 18. Januar | 2007 |
+| Argentinien | 27. Juli | 2016 | 27. Juli | 2017 |
 | Barbados | 11. Juli | 1972 | 11. Juli | 1973 |
 | Belgien | 26. November | 1959 | 26. November | 1960 |
 | Benin | 14. Juni | 2019 | 14. Juni | 2020 |
@@ -921,6 +922,7 @@ Geltungsbereich am 29. August 2023
 | Deutschland | 21. Februar | 1958 | 21. Februar | 1959 |
 | Dominikanische Republik | 11. Juli | 2016 | 11. Juli | 2017 |
 | Ecuador | 25. Oktober | 1974 | 25. Oktober | 1975 |
+| El Salvador | 7. Juni | 2022 | 7. Juni | 2023 |
 | Frankreich | 14. Juni | 1974 | 14. Juni | 1975 |
 | Griechenland | 16. Juni | 1955 | 16. Juni | 1956 |
 | Honduras | 1. November | 2012 | 1. November | 2013 |
@@ -931,6 +933,7 @@ Geltungsbereich am 29. August 2023
 | Italien | 8. Juni | 1956 | 8. Juni | 1957 |
 | Japan | 2. Februar | 1976 | 2. Februar | 1977 |
 | Jordanien | 12. Februar | 2014 | 12. Februar | 2015 |
+| Kap Verde | 10. Januar | 2020 | 10. Januar | 2021 |
 | Komoren | 28. Juli | 2022 | 28. Juli | 2023 |
 | Kongo (Kinshasa) | 3. April | 1987 | 3. April | 1988 |
 | Kroatien | 8. Oktober | 1991 N | 8. Oktober | 1991 |
@@ -951,6 +954,7 @@ Geltungsbereich am 29. August 2023
 | Portugal | 17. März | 1994 | 17. März | 1995 |
 | Rumänien | 15. Oktober | 2009 | 15. Oktober | 2010 |
 | Russland | 26. Februar | 2019 | 26. Februar | 2020 |
+| São Tomé und Príncipe | 7. Juni | 2024 | 7. Juni | 2025 |
 | Schweden | 12. August | 1953 | 27. April | 1955 |
 | Schweiz* | 18. Oktober | 1977 | 18. Oktober | 1978 |
 | Senegal | 22. Oktober | 1962 | 22. Oktober | 1963 |
@@ -960,6 +964,7 @@ Geltungsbereich am 29. August 2023
 | Slowenien | 29. Mai | 1992 N | 29. Mai | 1992 |
 | Spanien | 29. Juni | 1988 | 29. Juni | 1989 |
 | St. Vincent und die Grenadinen | 25. November | 2015 | 25. November | 2016 |
+| Suriname | 28. November | 2024 | 28. November | 2025 |
 | Togo | 7. Juni | 2013 | 7. Juni | 2014 |
 | Tschad | 4. Juni | 2015 | 4. Juni | 2016 |
 | Tschechische Republik | 1. Januar | 1993 N | 1. Januar | 1993 |

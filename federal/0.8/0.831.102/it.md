@@ -4,8 +4,8 @@ sr: "0.831.102"
 eli: "https://fedlex.data.admin.ch/eli/cc/1978/1626_1626_1626"
 title: "Convenzione n. 102 del 28 giugno 1952 concernente le norme minime della sicurezza sociale (con All.)"
 lang: "it"
-version: "2023-08-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/1626_1626_1626/20230829/it/xml/fedlex-data-admin-ch-eli-cc-1978-1626_1626_1626-20230829-it-xml-2.xml"
+version: "2025-04-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/1626_1626_1626/20250430/it/xml/fedlex-data-admin-ch-eli-cc-1978-1626_1626_1626-20250430-it-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convenzione n. 102<br>concernente le norme minime della sicurezza sociale
 
 Conchiusa a Ginevra il 28 giugno 1952<br>Approvata dall’Assemblea federale il 23 giugno 1977[^1]<br>Ratificata dalla Svizzera con strumento depositato il 18 ottobre 1977<br>Entrata in vigore per la Svizzera il 18 ottobre 1978
 
-(Stato 29 agosto 2023)
+(Stato 30 aprile 2025)
 
 La Conferenza generale dell’Organizzazione internazionale del Lavoro,
 
@@ -904,11 +904,12 @@ Ramo 9. Attività non descritta adeguatamente:
 
 90. Attività non descritta adeguatamente
 
-Campo d’applicazione il 29 agosto 2023
+Campo d’applicazione il 30 aprile 2025
 
-| Stati partecipanti | Ratifica Dichiarazione di successione (S) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Dichiarazione <br>di successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Albania | 18 gennaio | 2006 | 18 gennaio | 2007 |
+| Argentina | 27 luglio | 2016 | 27 luglio | 2017 |
 | Austria | 4 novembre | 1969 | 4 novembre | 1970 |
 | Barbados | 11 luglio | 1972 | 11 luglio | 1973 |
 | Belgio | 26 novembre | 1959 | 26 novembre | 1960 |
@@ -917,6 +918,7 @@ Campo d’applicazione il 29 agosto 2023
 | Bosnia e Erzegovina | 2 giugno | 1993 S | 2 giugno | 1993 |
 | Brasile | 15 giugno | 2009 | 15 giugno | 2010 |
 | Bulgaria | 14 luglio | 2008 | 14 luglio | 2009 |
+| Capo Verde | 10 gennaio | 2020 | 10 gennaio | 2021 |
 | Ceca, Repubblica | 1° gennaio | 1993 S | 1° gennaio | 1993 |
 | Ciad | 4 giugno | 2015 | 4 giugno | 2016 |
 | Cipro | 3 settembre | 1991 | 3 settembre | 1992 |
@@ -928,6 +930,7 @@ Campo d’applicazione il 29 agosto 2023
 | Danimarca | 15 agosto | 1955 | 15 agosto | 1956 |
 | Dominicana, Repubblica | 11 luglio | 2016 | 11 luglio | 2017 |
 | Ecuador | 25 ottobre | 1974 | 25 ottobre | 1975 |
+| El Salvador | 7 giugno | 2022 | 7 giugno | 2023 |
 | Francia | 14 giugno | 1974 | 14 giugno | 1975 |
 | Germania | 21 febbraio | 1958 | 21 febbraio | 1959 |
 | Giappone | 2 febbraio | 1976 | 2 febbraio | 1977 |
@@ -937,6 +940,7 @@ Campo d’applicazione il 29 agosto 2023
 | Iraq | 22 marzo | 2023 | 22 marzo | 2024 |
 | Irlanda | 17 giugno | 1968 | 17 giugno | 1969 |
 | Islanda | 20 febbraio | 1961 | 20 febbraio | 1962 |
+| Isola di Man | 22 settembre | 1960 | 22 settembre | 1960 |
 | Israele | 16 dicembre | 1955 | 16 dicembre | 1956 |
 | Italia | 8 giugno | 1956 | 8 giugno | 1957 |
 | Libia | 19 giugno | 1975 | 19 giugno | 1976 |
@@ -954,16 +958,17 @@ Campo d’applicazione il 29 agosto 2023
 | Polonia | 3 dicembre | 2003 | 3 dicembre | 2004 |
 | Portogallo | 17 marzo | 1994 | 17 marzo | 1995 |
 | Regno Unito | 27 aprile | 1954 | 27 aprile | 1955 |
-| Isola di Man | 22 settembre | 1960 | 22 settembre | 1960 |
 | Romania | 15 ottobre | 2009 | 15 ottobre | 2010 |
 | Russia | 26 febbraio | 2019 | 26 febbraio | 2020 |
 | Saint Vincent e Grenadine | 25 novembre | 2015 | 25 novembre | 2016 |
+| São Tomé e Príncipe | 7 giugno | 2024 | 7 giugno | 2025 |
 | Senegal | 22 ottobre | 1962 | 22 ottobre | 1963 |
 | Serbia | 24 novembre | 2000 S | 20 dicembre | 1955 |
 | Sierra Leone | 29 marzo | 2022 | 29 marzo | 2023 |
 | Slovacchia | 1° gennaio | 1993 S | 1° gennaio | 1993 |
 | Slovenia | 29 maggio | 1992 S | 29 maggio | 1992 |
 | Spagna | 29 giugno | 1988 | 29 giugno | 1989 |
+| Suriname | 28 novembre | 2024 | 28 novembre | 2025 |
 | Svezia | 12 agosto | 1953 | 27 aprile | 1955 |
 | Svizzera<sup>*</sup> | 18 ottobre | 1977 | 18 ottobre | 1978 |
 | Togo | 7 giugno | 2013 | 7 giugno | 2014 |
@@ -975,7 +980,7 @@ Campo d’applicazione il 29 agosto 2023
 
 Riserve e dichiarazioni
 
-# Svizzera[^8]
+**Svizzera**[^8]
 
 Richiamandosi all’articolo 2 b) della convenzione, la Svizzera ha accettato gli obblighi sanciti delle parti V, VI, VII, IX e X.
 
