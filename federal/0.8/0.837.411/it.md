@@ -4,8 +4,8 @@ sr: "0.837.411"
 eli: "https://fedlex.data.admin.ch/eli/cc/55/598_610_534"
 title: "Convenzione n. 44 del 23 giugno 1934 relativa alla concessione di prestazioni d'assicurazione o d'indennità ai disoccupati involontari"
 lang: "it"
-version: "1982-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/55/598_610_534/19821001/it/xml/fedlex-data-admin-ch-eli-cc-55-598_610_534-19821001-it-xml-2.xml"
+version: "2025-04-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/55/598_610_534/20250430/it/xml/fedlex-data-admin-ch-eli-cc-55-598_610_534-20250430-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,17 +13,13 @@ format: "akn"
 
 <sup></sup>CS **14** 99; FF **1935**I 989 ediz. franc. **1935**I 973 ediz. ted.
 
-Traduzione*[^1]*
+Traduzione
 
-Convenzione<br>relativa alla concessione di prestazioni o d’indennità <br>ai disoccupati involontari**<sup>[^2]</sup>**
+Convenzione<br>relativa alla concessione di prestazioni o d’indennità <br>ai disoccupati involontari<sup>[^1]</sup>
 
-Adottata a Ginevra il 23 giugno 1934[^3]
+Adottata a Ginevra il 23 giugno 1934[^2]<br>Approvata dall’Assemblea federale il 24 settembre 1935[^3]<br>Ratificazione depositata dalla Svizzera il 14 giugno 1939<br>Entrata in vigore per la Svizzera il 14 giugno 1940
 
-Approvata dall’Assemblea federale il 24 settembre 1935[^4]
-
-Ratificazione depositata dalla Svizzera il 14 giugno 1939
-
-Entrata in vigore per la Svizzera il 14 giugno 1940
+(Stato 30 aprile 2025)
 
 La Conferenza generale dell’Organizzazione internazionale del Lavoro, convocata a Ginevra dal Consiglio d’amministrazione dell’Ufficio internazionale del Lavoro e riunitasi il 4 giugno 1934 nella sua diciottesima sessione,
 
@@ -37,7 +33,7 @@ adotta oggi, ventitrè giugno millenovecentotrentaquattro, la Convenzione che se
 
 <sup>1.</sup>
 
-Ogni Membro dell’Organizzazione internazionale del Lavoro che ratifica la presente Convenzione si impegna[^5] a mantenere un sistema che assicuri ai disoccupati involontari pei quali vale la presente Convenzione, sia:
+Ogni Membro dell’Organizzazione internazionale del Lavoro che ratifica la presente Convenzione si impegna[^4] a mantenere un sistema che assicuri ai disoccupati involontari pei quali vale la presente Convenzione, sia:
 
 - a) una «prestazione d’assicurazione» cioè una somma corrisposta in ragione di contributi pagati ad un’assicurazione obbligatoria o facoltativa in base all’impiego del beneficiario;
 - b) un’«indennità» la quale non sia nè una prestazione d’assicurazione, nè un soccorso concesso come provvedimento dell’assistenza pubblica, ma che può costituire la rimunerazione per un impiego in lavori di soccorso organizzati nelle condizioni previste nell’art. 9;
@@ -189,13 +185,15 @@ Non appena saranno state registrate dall’Ufficio internazionale del Lavoro le 
 
 <sup>2.</sup> Qualsiasi Membro che ha ratificato la presente Convenzione il quale, entro il termine di un anno dopo la scadenza del periodo di cinque anni menzionato nel capoverso precedente, non faccia uso della facoltà di denuncia prevista nel presente articolo, rimarrà vincolato per un nuovo periodo di cinque anni e, in seguito, potrà denunciare la presente Convenzione allo spirare di ciascun periodo di cinque anni nelle condizioni previsto dal presente articolo.
 
-###### Art. 21[^6]
+###### Art. 21[^5]
 
 Il Consiglio d’amministrazione dell’Ufficio internazionale del lavoro presenta alla Conferenza generale, ogni qualvolta lo reputi necessario, un rapporto sull’applicazione della presente convenzione ed esamina se occorre porre all’ordine del giorno della conferenza la questione della sua revisione totale o parziale.
 
 ###### Art. 22
 
-l. Nel caso in cui la Conferenza adottasse una nuova Convenzione portante revisione totale o parziale della presente Convenzione, e a meno che la nuova Convenzione non disponga altrimenti:
+<sup>1.</sup>
+
+Nel caso in cui la Conferenza adottasse una nuova Convenzione portante revisione totale o parziale della presente Convenzione, e a meno che la nuova Convenzione non disponga altrimenti:
 
 - a) la ratificazione, da parte di un Membro, della nuova Convenzione portante revisione, implicherebbe di pieno diritto, nonostante l’art. 20 precedente, la denuncia immediata della presente Convenzione, sotto riserva che la nuova Convenzione portante revisione sia entrata in vigore;
 - b) a contare dalla data dell’entrata in vigore della nuova Convenzione portante revisione, la presente Convenzione cesserebbe d’essere aperta alla ratificazione dei Membri.
@@ -208,55 +206,34 @@ Il testo francese e quello inglese della presente Convenzione faranno parimente 
 
 (Seguono le firme)
 
-Campo d’applicazione della Convenzione il 1° ottobre 1982
+Campo d’applicazione il 30 aprile 2025
 
-| Stati partecipanti | Ratificazione<br>Successione (S) |  | Entrata in vigore |  |
+| Stato | Ratificazione<br>Successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Algeria | 19 ottobre | 1962 S | 19 ottobre | 1962 |
 | Bulgaria | 29 dicembre | 1949 | 29 dicembre | 1950 |
-| Cipro | 8 ottobre | 1965 | 8 ottobre | 1966 |
-| Francia* [tab]Territori d’oltremare:[tab]Comores, Nuovo Caledonia,[tab]Polinesia francese,[tab]St. Pierre e Miquelon | 21 febbraio<br><br><br><br>27 novembre | 1949<br><br><br><br>1974 | 21 febbraio<br><br><br><br>27 novembre | 1950<br><br><br><br>1974 |
+| Francia* | 21 febbraio | 1949 | 21 febbraio | 1950 |
+| Nuova Caledonia | 27 novembre | 1974 | 27 novembre | 1974 |
+| Polinesia francese | 27 novembre | 1974 | 27 novembre | 1974 |
+| St. Pierre e Miquelon | 27 novembre | 1974 | 27 novembre | 1974 |
 | Gibuti | 3 agosto | 1978 S | 3 agosto | 1978 |
-| Gran Bretagna [tab]Guernesey, Jersey,[tab]Isola di Man[tab]Nyassaland*,[tab]Rodesia del Nord*[tab]Gibilterra*[tab]Malta* | 29 aprile<br><br>29 aprile<br><br>20 agosto<br>11 novembre<br>10 giugno | 1936<br><br>1936<br><br>1963<br>1964<br>1964 | 10 giugno<br><br>10 giugno<br><br>20 agosto<br>11 novembre<br>10 giugno | 1938<br><br>1938<br><br>1963<br>1964<br>1964 |
 | Irlanda | 10 giugno | 1937 | 10 giugno | 1938 |
 | Italia | 22 ottobre | 1952 | 22 ottobre | 1953 |
 | Norvegia | 20 maggio | 1957 | 20 maggio | 1958 |
 | Nouva Zelanda | 29 marzo | 1938 | 29 marzo | 1939 |
 | Paesi Bassi | 17 gennaio | 1966 | 17 gennaio | 1967 |
 | Perù | 4 aprile | 1962 | 4 aprile | 1963 |
+| Regno Unito | 29 aprile | 1936 | 10 giugno | 1938 |
+| Guernesey | 29 aprile | 1963 | 10 giugno | 1938 |
+| Jersey | 29 aprile | 1963 | 10 giugno | 1938 |
+| Isola di Man | 29 aprile | 1963 | 10 giugno | 1938 |
+| Gibilterra* | 11 novembre | 1964 | 11 novembre | 1964 |
 | Spagna | 5 maggio | 1971 | 5 maggio | 1972 |
 | Svizzera | 14 giugno | 1939 | 14 giugno | 1940 |
-| * | Riserve e dichiarazioni, vedere qui appresso. |  |  |  |
+| * Riserve e dichiarazioni.<br>Le riserve e le dichiarazioni non sono pubblicate nella RU. I testi, francese ed inglese, possono essere consultati sul sito Internet dell’ Organizzazione Internazionale del Lavoro: www.ilo.org > Français > Normes > Consulter les normes internationales du travail > NORMLEX, oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna. |  |  |  |  |
 
-# Riserve e dichiarazioni
-
-Francia
-
-La convenzione non è applicabile ai dipartimenti d’Oltre Mare della Guadalupa, della Martinica, della Guaiana e della Reunion.
-
-Gibilterra
-
-Articolo 1 capoverso 2: L’ordinanza relativa alle indennità d’assicurazione sociale ai non contribuenti non garantisce alcun sussidio ai disoccupati involontari non sottoposti al regime dell’assicurazione obbligatoria previsto nell’ordinanza relativa alle assicurazioni sociali.
-
-Articolo 2 lettera g: I lavoratori che hanno sorpassato una determinata età per la pensione perdono il diritto al sussidio, siano essi o no a beneficio di una pensione o di un assegno di vecchiaia.
-
-Articolo 16: Non è applicabile.
-
-Malta
-
-Articolo 3: Le indennità sono assegnate unicamente ai disoccupati.
-
-Nyassaland
-
-Non esiste un comitato misto rappresentante gli operai ed i datori di lavoro, suscettivo d’essere consultato per quanto concerne il funzionamento degli uffici di collocamenta,
-
-Rodesia del Nord
-
-La stessa riserva del Nyassaland.
-
-[^1]: Il testo originale francese è pubblicato sotto lo stesso numero nell’edizione francese della presente Raccolta.
-[^2]: Questa conv. è solo ancora applicabile in relazione con gli Stati che non hanno aderito alla Conv. n. 168 del 21 giugno 1988 concernente la promozione dell’impiego e la protezione contro la disoccupazione.
-[^3]: La Convenzione è stata adottata nella diciottesima sessione della Conferenza inter- nazionale del Lavoro e firmata dal Presidente di questa sessione e dal Direttore generale dell’Ufficio internazionale del Lavoro. I singoli Stati sono divenuti parte di questa Conven-zione solo con il deposito del rispettivo strumento di ratificazione (art. 18). In seguito allo scioglimento della Società delle Nazioni e all’emendamento della Costituzione dell’Organizzazione internazionale del Lavoro, sono divenute necessarie alcune modificazioni alla presente Convenzione allo scopo di garantire l’esercizio delle funzioni di cancelleria affidate in precedenza al Segretario generale della Società delle Nazioni. Nel presento testo si è tenuto conto di queste modificazioni, introdotte dalla Convenzione 9 ottobre 1946.
-[^4]: RU 55 533
-[^5]: Vedere la LF sull’assicurazione obbligatoria contro la disoccupazione (RS 837.0) e la O della stessa (RS 837.02).
-[^6]: Tenore giusto l’art. 1 della conv. n. 116 del 26 giugno 1961, approvato dall’Ass. fed. il 2 ott. 1962 (RS 0.822.721.6).
+[^1]: Questa conv. è solo ancora applicabile in relazione con gli Stati che non hanno aderito alla Conv. n. 168 del 21 giugno 1988 concernente la promozione dell’impiego e la protezione contro la disoccupazione.
+[^2]: La Convenzione è stata adottata nella diciottesima sessione della Conferenza inter- nazionale del Lavoro e firmata dal Presidente di questa sessione e dal Direttore generale dell’Ufficio internazionale del Lavoro. I singoli Stati sono divenuti parte di questa Conven-zione solo con il deposito del rispettivo strumento di ratificazione (art. 18). In seguito allo scioglimento della Società delle Nazioni e all’emendamento della Costituzione dell’Organizzazione internazionale del Lavoro, sono divenute necessarie alcune modificazioni alla presente Convenzione allo scopo di garantire l’esercizio delle funzioni di cancelleria affidate in precedenza al Segretario generale della Società delle Nazioni. Nel presento testo si è tenuto conto di queste modificazioni, introdotte dalla Convenzione 9 ottobre 1946.
+[^3]: RU 55 533
+[^4]: Vedere la LF sull’assicurazione obbligatoria contro la disoccupazione (RS 837.0) e la O della stessa (RS 837.02).
+[^5]: Tenore giusto l’art. 1 della Conv. n. 116 del 26 giu. 1961, approvato dall’Ass. fed. il 2 ott. 1962 (RU 1962 1413; FF 1962 947).

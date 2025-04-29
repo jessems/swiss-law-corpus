@@ -4,8 +4,8 @@ sr: "0.837.411"
 eli: "https://fedlex.data.admin.ch/eli/cc/55/598_610_534"
 title: "Übereinkommen Nr. 44 vom 23. Juni 1934 über die Gewährung von Versicherungsleistungen oder von Unterstützungen an unfreiwillig Arbeitslose"
 lang: "de"
-version: "1982-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/55/598_610_534/19821001/de/xml/fedlex-data-admin-ch-eli-cc-55-598_610_534-19821001-de-xml-2.xml"
+version: "2025-04-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/55/598_610_534/20250430/de/xml/fedlex-data-admin-ch-eli-cc-55-598_610_534-20250430-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,11 +13,13 @@ format: "akn"
 
 <sup></sup>BS **14** 99; BBl **1935** I 973
 
-Übersetzung*[^1]*
+Übersetzung
 
-Übereinkommen Nr. 44<br>über die Gewährung von Versicherungsleistungen<br>oder von Unterstützungen an unfreiwillig Arbeitslose**<sup>[^2]</sup>**
+Übereinkommen Nr. 44<br>über die Gewährung von Versicherungsleistungen<br>oder von Unterstützungen an unfreiwillig Arbeitslose<sup>[^1]</sup>
 
-Angenommen in Genf am 23. Juni 1934[^3]<br>Von der Bundesversammlung genehmigt am 24. September 1935[^4]<br>Ratifikationsurkunde von der Schweiz hinterlegt am 14. Juni 1939<br>In Kraft getreten für die Schweiz am 14. Juni 1940
+Angenommen in Genf am 23. Juni 1934[^2] <br>Von der Bundesversammlung genehmigt am 24. September 1935[^3] <br>Ratifikationsurkunde von der Schweiz hinterlegt am 14. Juni 1939 <br>In Kraft getreten für die Schweiz am 14. Juni 1940
+
+(Stand am 30. April 2025)
 
 Die Allgemeine Konferenz der Internationalen Arbeitsorganisation,
 
@@ -31,7 +33,7 @@ Die Konferenz nimmt heute, am 23. Juni 1934, das folgende Übereinkommen an, das
 
 <sup>1.</sup>
 
-Jedes Mitglied der Internationalen Arbeitsorganisation, das dieses Übereinkommen ratifiziert, verpflichtet sich[^5], eine Einrichtung zu unterhalten, um unfreiwillig Arbeitslosen, für die dieses Übereinkommen gilt, eine der folgenden Leistungen zu sichern:
+Jedes Mitglied der Internationalen Arbeitsorganisation, das dieses Übereinkommen ratifiziert, verpflichtet sich[^4], eine Einrichtung zu unterhalten, um unfreiwillig Arbeitslosen, für die dieses Übereinkommen gilt, eine der folgenden Leistungen zu sichern:
 
 - a) eine «Versicherungsleistung», d. h. eine Leistung gemäss den Beiträgen, die an die Pflichtversicherung oder an die freiwillige Versicherung auf Grund der Beschäftigung des Leistungsempfängers entrichtet wurden; oder
 - b) eine «Unterstützung», d.h. eine Leistung, die weder eine Versicherungsleistung noch eine Hilfe im Rahmen der allgemeinen Massnahmen der Bedürftigenfürsorge darstellt, die aber in einer Vergütung für Beschäftigung bei Notstandsarbeiten nach Massgabe der Bestimmungen des Art. 9 bestehen kann; oder
@@ -183,7 +185,7 @@ Sobald die Ratifikationen zweier Mitglieder der Internationalen Arbeitsorganisat
 
 <sup>2.</sup> Jedes Mitglied, das dieses Übereinkommen ratifiziert hat, und innerhalb eines Jahres nach Ablauf des im vorigen Absatze genannten Zeitraumes von fünf Jahren von dem in diesem Artikel vorgesehenen Kündigungsrechte keinen Gebrauch macht, bleibt für einen weiteren Zeitraum von fünf Jahren gebunden. In der Folge kann es dieses Übereinkommen jeweils nach Ablauf eines Zeitraumes von fünf Jahren nach Massgabe dieses Artikels kündigen.
 
-###### Art. 21[^6]
+###### Art. 21[^5]
 
 Der Verwaltungsrat des Internationalen Arbeitsamtes hat, sooft er es für nötig erachtet, der Allgemeinen Konferenz einen Bericht über die Durchführung dieses Übereinkommens zu erstatten und zu prüfen, ob die Frage seiner gänzlichen oder teilweisen Abänderung auf die Tagesordnung der Konferenz gesetzt werden soll.
 
@@ -204,59 +206,35 @@ Der französische und der englische Wortlaut dieses Übereinkommens sind in glei
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich des Abkommens am 1. Oktober 1982
+Geltungsbereich am 30. April 2025
 
-| Vertragsstaaten | Ratifikation<br>Nachfolgeerkl. (N) |  | Inkrafttreten |  |
+| Vertragsstaaten | Ratifikation <br>Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Algerien | 19. Oktober | 1962 N | 19. Oktober | 1962 |
 | Bulgarien | 29. Dezember | 1949 | 29. Dezember | 1950 |
 | Dschibuti | 3. August | 1978 N | 3. August | 1978 |
 | Frankreich* | 21. Februar | 1949 | 21. Februar | 1950 |
-| [tab]Überseeische Gebiete[tab]Komoren, Neu-Kaledonien,[tab]Französisch Polynesien,[tab]St-Pierre-et-Miquelon | <br><br><br>27. November | <br><br><br>1974 | <br><br><br>27. November | <br><br><br>1974 |
-| Grossbritannien | 29. April | 1936 | 10. Juni | 1938 |
-| [tab]Guernsey, Jersey, Insel Man | 29. April | 1936 | 10. Juni | 1938 |
-| [tab]Nyassaland*,[tab]Nord-Rhodesien* | <br>20. August | <br>1963 | <br>20. August | <br>1963 |
-| [tab]Malta* | 10. Juni | 1964 | 10. Juni | 1964 |
-| [tab]Gibraltar* | 11. November | 1964 | 11. November | 1964 |
+| Neu-Kaledonien | 27. November | 1974 | 27. November | 1974 |
+| Französisch Polynesien | 27. November | 1974 | 27. November | 1974 |
+| St-Pierre-et-Miquelon | 27. November | 1974 | 27. November | 1974 |
 | Irland | 10. Juni | 1937 | 10. Juni | 1938 |
 | Italien | 22. Oktober | 1952 | 22. Oktober | 1953 |
 | Neuseeland | 29. März | 1938 | 29. März | 1939 |
 | Niederlande | 17. Januar | 1966 | 17. Januar | 1967 |
+| Norwegen | 20. Mai | 1957 | 20. Mai | 1958 |
 | Peru | 4. April | 1962 | 4. April | 1963 |
 | Schweiz | 14. Juni | 1939 | 14. Juni | 1940 |
 | Spanien | 5. Mai | 1971 | 5. Mai | 1972 |
-| Zypern | 8. Oktober | 1965 | 8. Oktober | 1966 |
-| * | Vorbehalte und Erklärungen, siehe hiernach. |  |  |  |
+| Vereinigtes Königreich | 29. April | 1936 | 10. Juni | 1938 |
+| Gibraltar* | 11. November | 1964 | 11. November | 1964 |
+| Guernsey | 29. April | 1936 | 10. Juni | 1938 |
+| Insel Man | 29. April | 1936 | 10. Juni | 1938 |
+| Jersey | 29. April | 1936 | 10. Juni | 1938 |
+| * Vorbehalte und Erklärungen. |  |  |  |  |
+| Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Internationalen Arbeitsorganisation: www.ilo.org > Français > Normes du travail > NORMLEX > Instruments > Conventions et recommandations à jour eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
 
-# Vorbehalte und Erklärungen
-
-Frankreich
-
-Das Übereinkommen gilt nicht für die überseeischen Departemente Guadeloupe, Martinique, Guyana und Réunion.
-
-Gibraltar
-
-Artikel 1 Absatz 2: Die Verordnung über die Leistungen der Sozialversicherung an Nicht-Beitragszahlende gewährleistet unfreiwillig Arbeitslosen, welche dem durch die Verordnung über die Sozialversicherung vorgesehenen System der obligatorischen Versicherung nicht unterstehen, keine Leistungen.
-
-Artikel 2 Buchstabe g): Arbeitnehmer, die das für eine Altersrente bestimmte Alter überschritten haben, ob sie im Genuss einer Pension bzw. einer Altersrente sind oder nicht, verlieren das Anrecht auf Versicherungsleistungen.
-
-Artikel 16: Wird nicht angewendet.
-
-Malta
-
-Artikel 3: Versicherungsleistungen werden nur Personen, die als arbeitslos gelten, gewährt.
-
-Nyassaland
-
-Es bestehen keine gemischten Ausschüsse von Arbeitnehmern und Arbeitgebern zur Begutachtung aller die Tätigkeit der Arbeitsnachweisestellen betreffenden Angelegenheiten.
-
-Nord-Rhodesien
-
-Gleicher Vorbehalt wie für Nyassaland.
-
-[^1]: Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechen-den Ausgabe dieser Sammlung.
-[^2]: Dieses Übereink. ist nur noch anwendbar im Verhältnis zu den Staaten, die dem Übereink. Nr. 168 vom 21. Juni 1988 über Beschäftigungsförderung und den Schutz gegen Arbeitslosigkeit (SR 0.822.726.8) nicht beigetreten sind.
-[^3]: Das Übereinkommen wurde von der 18. Internationalen Arbeitskonferenz angenommen und ist vom Vorsitzenden der Konferenz und vom Generaldirektor des Internationalen Arbeitsamtes unterzeichnet. Die einzelnen Staaten wurden erst verpflichtet mit der Hinterlegung ihrer Ratifikationsurkunde (Art. 18). Infolge Auflösung des Völkerbundes und Abänderung der Verfassung der Internationalen Arbeitsorganisation wurden gewisse Abänderungen an diesem Übereinkommen nötig, um die Durchführung der Kanzleiaufgaben, die ursprünglich dem Generalsekretär des Völkerbundes übertragen waren, sichezustellen. Diese durch das Übereinkommen vom 9. Oktober 1946 (SR 0.822.719.0) vorgenommenen Abänderungen sind im vorliegenden Text berücksichtigt.
-[^4]: AS 55 597
-[^5]: Siehe das Arbeitslosenversicherungsgesetz (SR 837.0) und die Arbeitslosen- versicherungsverordnung vom 31. Aug. 1983 (SR 837.02).
-[^6]: Fassung gemäss Art. 1 des Übereink. Nr. 116 vom 26. Juni 1961, genehmigt von der Bundesversammlung am 2. Okt. 1962 (AS 1962 1359 1357; BBl 1962 I 1365).
+[^1]: Dieses Übereink. ist nur noch anwendbar im Verhältnis zu den Staaten, die dem Übereink. Nr. 168 vom 21. Juni 1988 über Beschäftigungsförderung und den Schutz gegen Arbeitslosigkeit (SR 0.822.726.8) nicht beigetreten sind.
+[^2]: Das Übereinkommen wurde von der 18. Internationalen Arbeitskonferenz angenommen und ist vom Vorsitzenden der Konferenz und vom Generaldirektor des Internationalen Arbeitsamtes unterzeichnet. Die einzelnen Staaten wurden erst verpflichtet mit der Hinterlegung ihrer Ratifikationsurkunde (Art. 18). Infolge Auflösung des Völkerbundes und Abänderung der Verfassung der Internationalen Arbeitsorganisation wurden gewisse Abänderungen an diesem Übereinkommen nötig, um die Durchführung der Kanzleiaufgaben, die ursprünglich dem Generalsekretär des Völkerbundes übertragen waren, sichezustellen. Diese durch das Übereinkommen vom 9. Oktober 1946 (SR 0.822.719.0) vorgenommenen Abänderungen sind im vorliegenden Text berücksichtigt.
+[^3]: AS 55 597
+[^4]: Siehe das Arbeitslosenversicherungsgesetz (SR 837.0) und die Arbeitslosenversicherungsverordnung vom 31. Aug. 1983 (SR 837.02).
+[^5]: Fassung gemäss Art. 1 des Übereink. Nr. 116 vom 26. Juni 1961, genehmigt von der Bundesversammlung am 2. Okt. 1962 (AS 1962 1359 1357; BBl 1962 I 1365).
