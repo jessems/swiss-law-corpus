@@ -4,8 +4,8 @@ sr: "0.831.105"
 eli: "https://fedlex.data.admin.ch/eli/cc/1978/1493_1493_1493"
 title: "Übereinkommen Nr. 128 vom 29. Juni 1967 über Leistungen bei Invalidität und Alter und an Hinterbliebene (mit Anhang)"
 lang: "de"
-version: "2006-05-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/1493_1493_1493/20060518/de/xml/fedlex-data-admin-ch-eli-cc-1978-1493_1493_1493-20060518-de-xml-2.xml"
+version: "2025-04-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/1493_1493_1493/20250430/de/xml/fedlex-data-admin-ch-eli-cc-1978-1493_1493_1493-20250430-de-xml.xml"
 format: "akn"
 ---
 
@@ -13,15 +13,15 @@ format: "akn"
 
 AS **1978** 1493; BBl **1976** III 1317
 
-Übersetzung*[^1]*
+Übersetzung
 
 Übereinkommen Nr. 128<br>über Leistungen bei Invalidität und Alter<br>und an Hinterbliebene
 
-Abgeschlossen in Genf am 29. Juni 1967<br>Von der Bundesversammlung genehmigt am 23. Juni 1977[^2]<br>Schweizerische Ratifikationsurkunde hinterlegt am 13. September 1977<br>In Kraft getreten für die Schweiz am 13. September 1978
+Abgeschlossen in Genf am 29. Juni 1967 <br>Von der Bundesversammlung genehmigt am 23. Juni 1977[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 13. September 1977 <br>In Kraft getreten für die Schweiz am 13. September 1978
 
-(Stand am 25. Juli 2006)
+(Stand am 30. April 2025)
 
-Die Allgemeine Konferenz<br>der Internationalen Arbeitsorganisation,
+Die Allgemeine Konferenz <br>der Internationalen Arbeitsorganisation,
 
 die vom Verwaltungsrat des Internationalen Arbeitsamtes nach Genf einberufen wurde und am 7. Juni 1967 zu ihrer einundfünfzigsten Tagung zusammengetreten ist,
 
@@ -35,7 +35,7 @@ Die Konferenz nimmt heute, am 29. Juni 1967, das folgende Übereinkommen an, das
 
 ###### Art. 1
 
-In diesem Übereinkommen
+In diesem Übereinkommen:
 
 - a) umfasst der Ausdruck «Gesetzgebung» alle Gesetze und Verordnungen sowie die satzungsmässigen Bestimmungen auf dem Gebiet der Sozialen Sicherheit;
 - b) bedeutet der Ausdruck «vorgeschrieben» von oder auf Grund der innerstaatlichen Gesetzgebung bestimmt;
@@ -44,7 +44,8 @@ In diesem Übereinkommen
 - e) bezieht sich der Ausdruck «Unterhaltsberechtigt» auf die in vorgeschriebenen Fällen als gegeben angenommene Unterhaltsberechtigung;
 - f) bedeutet der Ausdruck «Ehefrau» eine Ehefrau, für deren Unterhalt der Ehemann sorgt;
 - g) bedeutet der Ausdruck «Witwe» eine Frau, für deren Unterhalt der Ehemann zur Zeit seines Todes gesorgt hat;
-- h) bezeichnet der Ausdruck «Kind»
+- h)
+  bezeichnet der Ausdruck «Kind»:
   - i) ein Kind unter dem Alter, in dem die Schulpflicht endet, oder ein Kind unter 15 Jahren, wobei die höhere Altersgrenze in Betracht zu ziehen ist, und
   - ii) unter vorgeschriebenen Bedingungen ein Kind unter einer vorgeschriebenen Altersgrenze, die höher als die in Unterabsatz i) angegebene ist, sofern dieses Kind Lehrling oder Student ist oder infolge einer chronischen Krankheit oder Behinderung erwerbsunfähig ist; diese Bedingung gilt als erfüllt, wenn die innerstaatliche Gesetzgebung diesen Ausdruck so bestimmt, dass er alle Kinder unter einer Altersgrenze einbezieht, die erheblich höher ist als die in Unterabsatz i) angegebene;
 - i) bedeutet der Ausdruck «Wartezeit» entweder eine Beitragszeit oder eine Beschäftigungszeit oder eine Wohnsitzzeit oder irgendeine Verbindung dieser Zeiten, je nachdem was vorgeschrieben ist;
@@ -52,11 +53,13 @@ In diesem Übereinkommen
 
 ###### Art. 2
 
-<sup>1.</sup> Jedes Mitglied, für das dieses Übereinkommen in Kraft ist, hat anzuwenden
+<sup>1.</sup>
 
-- a) den Teil 1,
+Jedes Mitglied, für das dieses Übereinkommen in Kraft ist, hat anzuwenden:
+
+- a) den Teil 1;
 - b) mindestens einen der Teile II, III und IV;
-- c) die entsprechenden Bestimmungen der Teile V und VI und
+- c) die entsprechenden Bestimmungen der Teile V und VI; und
 - d) den Teil VII.
 
 <sup>2.</sup> Jedes Mitglied hat in seiner Ratifikation anzugeben, für welche der Teile II bis IV dieses Übereinkommens es die Verpflichtungen aus dem Übereinkommen übernimmt.
@@ -71,9 +74,11 @@ In diesem Übereinkommen
 
 <sup>1.</sup> Ein Mitglied, dessen Entwicklung auf wirtschaftlichem Gebiet noch ungenügend ist, kann durch eine seiner Ratifikation beigefügte begründete Erklärung die in den folgenden Artikeln vorgesehenen zeitweiligen Ausnahmen für sich in Anspruch nehmen: Artikel 9 Absatz 2; Artikel 13 Absatz 2; Artikel 16 Absatz 2 und Artikel 22 Absatz 2.
 
-<sup>2.</sup> Jedes Mitglied, das eine Erklärung nach Absatz 1 dieses Artikels abgegeben hat, hat in seinen nach Artikel 22 der Verfassung der Internationalen Arbeitsorganisation vom 28. Juni 1919[^3] vorzulegenden Berichten über die Durchführung dieses Übereinkommens in Bezug auf jede von ihm in Anspruch genommene Ausnahme anzugeben,
+<sup>2.</sup>
 
-- a) dass die Gründe hierfür weiter bestehen oder
+Jedes Mitglied, das eine Erklärung nach Absatz 1 dieses Artikels abgegeben hat, hat in seinen nach Artikel 22 der Verfassung der Internationalen Arbeitsorganisation vom 28. Juni 1919[^2] vorzulegenden Berichten über die Durchführung dieses Übereinkommens in Bezug auf jede von ihm in Anspruch genommene Ausnahme anzugeben:
+
+- a) dass die Gründe hierfür weiter bestehen; oder
 - b) dass es von einem bestimmten Zeitpunkt an darauf verzichtet, die Ausnahme weiter in Anspruch zu nehmen.
 
 <sup>3.</sup> Jedes Mitglied, das eine Erklärung nach Absatz 1 dieses Artikels abgegeben hat, hat die Zahl der geschützten Arbeitnehmer in dem Masse zu erhöhen, wie die Umstände es gestatten.
@@ -84,7 +89,7 @@ Ist ein Mitglied für die Anwendung eines der durch seine Ratifikation erfassten
 
 ###### Art. 6
 
-Für die Anwendung der Teile II, III oder IV dieses Übereinkommens kann ein Mitglied den durch eine Versicherung gewährten Schutz auch dann in Rechnung stellen, wenn diese Versicherung nach der innerstaatlichen Gesetzgebung für die geschützten Personen zwar keine Pflichtversicherung ist, aber
+Für die Anwendung der Teile II, III oder IV dieses Übereinkommens kann ein Mitglied den durch eine Versicherung gewährten Schutz auch dann in Rechnung stellen, wenn diese Versicherung nach der innerstaatlichen Gesetzgebung für die geschützten Personen zwar keine Pflichtversicherung ist, aber:
 
 - a) behördlich überwacht oder nach vorgeschriebenen Normen gemeinsam von Arbeitgebern und Arbeitnehmern verwaltet wird;
 - b) einen namhaften Teil der Personen umfasst, deren Verdienst denjenigen eines gelernten männlichen Arbeiters nicht übersteigt;
@@ -119,19 +124,23 @@ Ist eine nach Artikel 4 abgegebene Erklärung in Kraft, so hat der Kreis der ges
 
 ###### Art. 10
 
-Die Leistung bei Invalidität hat in einer regelmässig wiederkehrenden Zahlung zu bestehen, die berechnet wird
+Die Leistung bei Invalidität hat in einer regelmässig wiederkehrenden Zahlung zu bestehen, die berechnet wird:
 
 - a) nach den Bestimmungen von Artikel 26 oder Artikel 27, wenn Arbeitnehmer oder Gruppen der erwerbstätigen Bevölkerung geschützt sind;
 - b) nach den Bestimmungen von Artikel 28, wenn alle Einwohner oder die Einwohner geschützt sind, deren Mittel während der Dauer des Falls vorgeschriebene Grenzen nicht übersteigen.
 
 ###### Art. 11
 
-<sup>1.</sup> Die in Artikel 10 bezeichnete Leistung ist im gedeckten Fall mindestens zu gewährleisten
+<sup>1.</sup>
+
+Die in Artikel 10 bezeichnete Leistung ist im gedeckten Fall mindestens zu gewährleisten:
 
 - a) einer geschützten Person, die vor Eintritt des Falls nach vorgeschriebener Regelung eine Wartezeit zurückgelegt hat, die in einer Beitrags‑ oder Beschäftigungszeit von 15 Jahren oder einer Wohnsitzzeit von zehn Jahren bestehen kann;
 - b) wenn grundsätzlich alle erwerbstätigen Personen geschützt sind, einer geschützten Person, die vor Eintritt des Falls nach vorgeschriebener Regelung eine Wartezeit von drei Beitragsjahren zurückgelegt hat und für die während ihres Arbeitslebens die vorgeschriebene jährliche Durchschnittszahl oder jährliche Zahl von Beiträgen entrichtet worden ist.
 
-<sup>2.</sup> Hängt die Leistung bei Invalidität von einer Mindestbeitragszeit, einer Mindestbeschäftigungszeit oder einer Mindestwohnsitzzeit ab, so ist eine gekürzte Leistung mindestens zu gewährleisten
+<sup>2.</sup>
+
+Hängt die Leistung bei Invalidität von einer Mindestbeitragszeit, einer Mindestbeschäftigungszeit oder einer Mindestwohnsitzzeit ab, so ist eine gekürzte Leistung mindestens zu gewährleisten:
 
 - a) einer geschützten Person, die vor Eintritt des Falls nach vorgeschriebener Regelung eine Wartezeit von fünf Beitrags‑, Beschäftigungs‑ oder Wohnsitzjahren zurückgelegt hat;
 - b) wenn grundsätzlich alle erwerbstätigen Personen geschützt sind, einer geschützten Person, die vor Eintritt des Falls nach vorgeschriebener Regelung eine Wartezeit von drei Beitragsjahren zurückgelegt hat und für die während ihres Arbeitslebens die Hälfte der nach Absatz 1 Buchstabe b) dieses Artikels vorgeschriebenen jährlichen Durchschnittszahl oder jährlichen Zahl von Beiträgen entrichtet worden ist.
@@ -148,7 +157,9 @@ Die in den Artikeln 10 und 11 bezeichneten Leistungen sind während der ganzen D
 
 ###### Art. 13
 
-<sup>1.</sup> Jedes Mitglied, für das dieser Teil des Übereinkommens in Kraft ist, hat unter vorgeschriebenen Bedingungen
+<sup>1.</sup>
+
+Jedes Mitglied, für das dieser Teil des Übereinkommens in Kraft ist, hat unter vorgeschriebenen Bedingungen:
 
 - a) Einrichtungen zur beruflichen Wiedereingliederung bereitzustellen, die dazu bestimmt sind, einen Invaliden, wo immer es möglich ist, für die Wiederaufnahme seiner früheren Tätigkeit oder, wenn dies nicht möglich ist, für eine andere Erwerbstätigkeit vorzubereiten, die seiner Eignung und seinen Fähigkeiten am besten entspricht;
 - b) Massnahmen zu treffen, um die Vermittlung einer geeigneten Beschäftigung für Invalide zu erleichtern.
@@ -188,19 +199,23 @@ Ist eine nach Artikel 4 abgegebene Erklärung in Kraft, so hat der Kreis der ges
 
 ###### Art. 17
 
-Die Leistung bei Alter hat in einer regelmässig wiederkehrenden Zahlung zu bestehen, die berechnet wird
+Die Leistung bei Alter hat in einer regelmässig wiederkehrenden Zahlung zu bestehen, die berechnet wird:
 
-- a) nach den Bestimmungen von Artikel 26 oder Artikel 27, wenn Arbeitnehmer oder Gruppen der erwerbstätigen Bevölkerung geschützt sind,
+- a) nach den Bestimmungen von Artikel 26 oder Artikel 27, wenn Arbeitnehmer oder Gruppen der erwerbstätigen Bevölkerung geschützt sind;
 - b) nach den Bestimmungen von Artikel 28, wenn alle Einwohner oder die Einwohner geschützt sind, deren Mittel während der Dauer des Falls vorgeschriebene Grenzen nicht übersteigen.
 
 ###### Art. 18
 
-<sup>1.</sup> Die in Artikel 17 bezeichnete Leistung ist im gedeckten Fall mindestens zu gewährleisten
+<sup>1.</sup>
+
+Die in Artikel 17 bezeichnete Leistung ist im gedeckten Fall mindestens zu gewährleisten:
 
 - a) einer geschützten Person, die vor Eintritt des Falls nach vorgeschriebener Regelung eine Wartezeit zurückgelegt hat, die in einer Beitrags‑ oder Beschäftigungszeit von 30 Jahren oder einer Wohnsitzzeit von 20 Jahren bestehen kann;
 - b) wenn grundsätzlich alle erwerbstätigen Personen geschützt sind, einer geschützten Person, die vor Eintritt des Falls eine vorgeschriebene Beitragszeit zurückgelegt hat und für die während ihres Arbeitslebens die vorgeschriebene jährliche Durchschnittszahl von Beiträgen entrichtet worden ist.
 
-<sup>2.</sup> Hängt die Leistung bei Alter von einer Mindestbeitrags‑ oder Mindestbeschäftigungszeit ab, so ist eine gekürzte Leistung mindestens zu gewährleisten
+<sup>2.</sup>
+
+Hängt die Leistung bei Alter von einer Mindestbeitrags‑ oder Mindestbeschäftigungszeit ab, so ist eine gekürzte Leistung mindestens zu gewährleisten:
 
 - a) einer geschützten Person, die vor Eintritt des Falls nach vorgeschriebener Regelung eine Wartezeit von 15 Beitrags‑ oder Beschäftigungsjahren zurückgelegt hat;
 - b) wenn grundsätzlich alle erwerbstätigen Personen geschützt sind, einer geschützten Person, die vor Eintritt des Falls eine vorgeschriebene Beitragszeit zurückgelegt hat und für die während ihres Arbeitslebens die Hälfte der nach Absatz 1 Buchstabe b) dieses Artikels vorgeschriebenen jährlichen Durchschnittszahl von Beiträgen entrichtet worden ist.
@@ -225,9 +240,11 @@ Jedes Mitglied, für das dieser Teil des Übereinkommens in Kraft ist, hat den g
 
 <sup>2.</sup> Der Anspruch einer Witwe auf eine Leistung an Hinterbliebene kann vom Erreichen eines vorgeschriebenen Alters abhängig gemacht werden. Das Alter darf nicht höher sein als das für den Anspruch auf Leistungen bei Alter vorgeschriebene Alter.
 
-<sup>3.</sup> Eine Altersbedingung ist nicht zulässig, wenn die Witwe
+<sup>3.</sup>
 
-- a) im vorgeschriebenen Sinn invalide ist oder
+Eine Altersbedingung ist nicht zulässig, wenn die Witwe:
+
+- a) im vorgeschriebenen Sinn invalide ist; oder
 - b) für ein unterhaltsberechtigtes Kind des Verstorbenen sorgt.
 
 <sup>4.</sup> Für den Anspruch einer kinderlosen Witwe auf eine Leistung an Hinterbliebene kann eine Mindestdauer der Ehe vorgeschrieben werden.
@@ -251,19 +268,23 @@ Ist eine nach Artikel 4 abgegebene Erklärung in Kraft, so hat der Kreis der ges
 
 ###### Art. 23
 
-Die Leistung an Hinterbliebene hat in einer regelmässig wiederkehrenden Zahlung zu bestehen, die berechnet wird
+Die Leistung an Hinterbliebene hat in einer regelmässig wiederkehrenden Zahlung zu bestehen, die berechnet wird:
 
 - a) nach den Bestimmungen von Artikel 26 oder Artikel 27, wenn Arbeitnehmer oder Gruppen der erwerbstätigen Bevölkerung geschützt sind;
 - b) nach den Bestimmungen von Artikel 28, wenn alle Einwohner oder die Einwohner, deren Mittel während der Dauer des Falls vorgeschriebene Grenzen nicht übersteigen, geschützt sind.
 
 ###### Art. 24
 
-<sup>1.</sup> Die in Art. 23 bezeichnete Leistung ist im gedeckten Fall mindestens zu gewährleisten
+<sup>1.</sup>
 
-- a) einer geschützten Person, deren Ernährer nach vorgeschriebener Regelung eine Wartezeit zurückgelegt hat, die in einer Beitrags‑ oder Beschäftigungszeit von 15 Jahren oder einer Wohnsitzzeit von zehn Jahren bestehen kann, für eine Leistung an eine Witwe kann statt dessen jedoch verlangt werden, dass diese Witwe eine vorgeschriebene Wohnsitzzeit zurückgelegt hat,
+Die in Art. 23 bezeichnete Leistung ist im gedeckten Fall mindestens zu gewährleisten:
+
+- a) einer geschützten Person, deren Ernährer nach vorgeschriebener Regelung eine Wartezeit zurückgelegt hat, die in einer Beitrags‑ oder Beschäftigungszeit von 15 Jahren oder einer Wohnsitzzeit von zehn Jahren bestehen kann, für eine Leistung an eine Witwe kann statt dessen jedoch verlangt werden, dass diese Witwe eine vorgeschriebene Wohnsitzzeit zurückgelegt hat;
 - b) wenn grundsätzlich die Ehefrauen und Kinder aller erwerbstätigen Personen geschützt sind, einer geschützten Person, deren Ernährer nach vorgeschriebener Regelung eine Wartezeit von drei Beitragsjahren zurückgelegt hat, sofern für ihn während seines Arbeitslebens die vorgeschriebene jährliche Durchschnittszahl oder jährliche Zahl von Beiträgen entrichtet worden ist.
 
-<sup>2.</sup> Hängt die Leistung an Hinterbliebene von einer Mindestbeitrags‑ oder Mindestbeschäftigungszeit ab, so ist eine gekürzte Leistung mindestens zu gewährleisten
+<sup>2.</sup>
+
+Hängt die Leistung an Hinterbliebene von einer Mindestbeitrags‑ oder Mindestbeschäftigungszeit ab, so ist eine gekürzte Leistung mindestens zu gewährleisten:
 
 - a) einer geschützten Person, deren Ernährer nach vorgeschriebener Regelung eine Wartezeit von fünf Beitrags‑ oder Beschäftigungsjahren zurückgelegt hat;
 - b) wenn grundsätzlich die Ehefrauen und Kinder aller erwerbstätigen Personen geschützt sind, einer geschützten Person, deren Ernährer nach vorgeschriebener Regelung eine Wartezeit von drei Beitragsjahren zurückgelegt hat, sofern für ihn während seines Arbeitslebens die Hälfte der nach Absatz 1 Buchstabe b) dieses Artikels vorgeschriebenen jährlichen Durchschnittszahl oder jährlichen Zahl von Beiträgen entrichtet worden ist.
@@ -292,11 +313,13 @@ Die in den Artikeln 23 und 24 bezeichneten Leistungen sind während der ganzen D
 
 <sup>5.</sup> Für die übrigen Leistungsempfänger hat die Leistung in einem angemessenen Verhältnis zu der des Typus des Leistungsempfängers zu stehen.
 
-<sup>6.</sup> Im Sinne dieses Artikels hat als gelernter männlicher Arbeiter zu gelten
+<sup>6.</sup>
 
-- a) ein Einrichter oder Dreher in der Maschinenbauindustrie mit Ausnahme der Elektromaschinenindustrie oder
-- b) der Typus des gelernten Arbeiters nach den Bestimmungen des nachstehenden Absatzes oder
-- c) eine Person, deren Verdienst nicht niedriger ist als der Verdienst von 75 vom Hundert aller geschützten Personen, wobei dieser Verdienst auf der Grundlage jährlicher oder kürzerer Zeitspannen ermittelt wird, je nachdem was vorgeschrieben ist, oder
+Im Sinne dieses Artikels hat als gelernter männlicher Arbeiter zu gelten:
+
+- a) ein Einrichter oder Dreher in der Maschinenbauindustrie mit Ausnahme der Elektromaschinenindustrie; oder
+- b) der Typus des gelernten Arbeiters nach den Bestimmungen des nachstehenden Absatzes; oder
+- c) eine Person, deren Verdienst nicht niedriger ist als der Verdienst von 75 vom Hundert aller geschützten Personen, wobei dieser Verdienst auf der Grundlage jährlicher oder kürzerer Zeitspannen ermittelt wird, je nachdem was vorgeschrieben ist; oder
 - d) eine Person, deren Verdienst ebenso hoch ist wie 125 vom Hundert des Durchschnittsverdienstes aller geschützten Personen.
 
 <sup>7.</sup> Als Typus des gelernten Arbeiters im Sinne von Buchstabe b*)*des vorstehenden Absatzes hat eine Person zu gelten, die in der Hauptgruppe mit der grössten Zahl für den betreffenden Fall geschützter erwerbstätiger männlicher Personen oder von Ernährern der geschützten Personen innerhalb der Abteilung beschäftigt ist, die ihrerseits die grösste Zahl solcher Personen oder Ernährer umfasst; hierfür wird die Internationale Systematik der wirtschaftlichen Tätigkeiten zugrunde gelegt, die vom Wirtschafts- und Sozialrat der Organisation der Vereinten Nationen auf seiner siebenten Tagung am 27. August 1948 angenommen wurde und im Anhang zu diesem Übereinkommen in ihrer 1958 abgeänderten Fassung wiedergegeben ist, unter Berücksichtigung aller späteren Änderungen.
@@ -313,9 +336,11 @@ Die in den Artikeln 23 und 24 bezeichneten Leistungen sind während der ganzen D
 
 <sup>3.</sup> Für die übrigen Leistungsempfänger hat die Leistung in einem angemessenen Verhältnis zu der des Typus des Leistungsempfängers zu stehen.
 
-<sup>4.</sup> Im Sinne dieses Artikels hat als gewöhnlicher erwachsener männlicher ungelernter Arbeiter zu gelten
+<sup>4.</sup>
 
-- a) der Typus des ungelernten Arbeiters in der Maschinenbauindustrie mit Ausnahme der Elektromaschinenindustrie oder
+Im Sinne dieses Artikels hat als gewöhnlicher erwachsener männlicher ungelernter Arbeiter zu gelten:
+
+- a) der Typus des ungelernten Arbeiters in der Maschinenbauindustrie mit Ausnahme der Elektromaschinenindustrie; oder
 - b) der Typus des ungelernten Arbeiters nach den Bestimmungen des nachstehenden Absatzes.
 
 <sup>5.</sup> Als Typus des ungelernten Arbeiters im Sinne von Buchstabe b*)*des vorstehenden Absatzes hat eine Person zu gelten, die in der Hauptgruppe mit der grössten Zahl für den betreffenden Fall geschützter erwerbstätiger männlicher Personen oder von Ernährern der geschützten Personen innerhalb der Abteilung beschäftigt ist, die ihrerseits die grösste Zahl solcher Personen oder Ernährer umfasst; hierfür wird die Internationale Systematik der wirtschaftlichen Tätigkeiten zugrunde gelegt, die vom Wirtschafts- und Sozialrat der Organisation der Vereinten Nationen auf seiner siebenten Tagung am 27. August 1948 angenommen wurde und im Anhang zu diesem Übereinkommen in ihrer 1958 abgeänderten Fassung wiedergegeben ist, unter Berücksichtigung aller späteren Änderungen.
@@ -333,15 +358,15 @@ Bei einer regelmässig wiederkehrenden Zahlung, auf welche dieser Artikel Anwend
 - c) die Gesamtsumme aus der Leistung und den sonstigen Mitteln, nach Abzug der in Buchstabe b) bezeichneten namhaften Beträge, hat auszureichen, um der Familie des Leistungsempfängers gesunde und angemessene Lebensbedingungen zu gewährleisten, sie darf nicht unter den nach den Bestimmungen des Artikels 27 berechneten Leistungen liegen;
 - d)
   die Bedingungen in Buchstabe c) gelten als erfüllt, wenn der Gesamtbetrag der nach dem betreffenden Teil gewährten Leistungen um mindestens 30 vom Hundert höher ist als der Gesamtbetrag der Leistungen, der bei Anwendung der Bestimmungen des Artikels 27 und der nachstehenden Bestimmungen erreicht würde:
-  - i) Artikel 9 Absatz 1 Buchstabe b) für Teil 11;
-  - ii) Artikel 16 Absatz 1 Buchstabe b) für Teil III;
+  - i) Artikel 9 Absatz 1 Buchstabe b) für Teil 11,
+  - ii) Artikel 16 Absatz 1 Buchstabe b) für Teil III,
   - iii) Artikel 22 Absatz 1 Buchstabe b) für Teil IV.
 
 ###### Art. 29
 
 <sup>1.</sup> Die Beträge der nach den Bestimmungen von Artikel 10, Artikel 17 und Artikel 23 zu gewährenden laufenden Barleistungen sind nach erheblichen Änderungen in der allgemeinen Verdiensthöhe oder nach erheblichen Änderungen in den Lebenshaltungskosten zu überprüfen.
 
-<sup>2.</sup> Jedes Mitglied hat die Ergebnisse dieser Überprüfungen in seinen nach Artikel 22 der Verfassung der Internationalen Arbeitsorganisation vom 28. Juni 1919[^4] vorzulegenden Berichten über die Durchführung dieses Übereinkommens mitzuteilen und anzugeben, welche Massnahmen getroffen worden sind.
+<sup>2.</sup> Jedes Mitglied hat die Ergebnisse dieser Überprüfungen in seinen nach Artikel 22 der Verfassung der Internationalen Arbeitsorganisation vom 28. Juni 1919[^3] vorzulegenden Berichten über die Durchführung dieses Übereinkommens mitzuteilen und anzugeben, welche Massnahmen getroffen worden sind.
 
 Tabelle zu Teil V
 
@@ -369,7 +394,9 @@ Die innerstaatliche Gesetzgebung hat die Aufrechterhaltung der Anwartschaften au
 
 ###### Art. 32
 
-<sup>1.</sup> Eine Leistung, auf die eine geschützte Person in Anwendung eines der Teile II bis IV dieses Übereinkommens Anspruch hätte, kann in einem vorgeschriebenen Ausmass ruhen,
+<sup>1.</sup>
+
+Eine Leistung, auf die eine geschützte Person in Anwendung eines der Teile II bis IV dieses Übereinkommens Anspruch hätte, kann in einem vorgeschriebenen Ausmass ruhen:
 
 - a) solange die betreffende Person sich ausserhalb des Gebiets des Mitglieds aufhält, ausser unter vorgeschriebenen Bedingungen im Fall einer beitragsgebundenen Leistung;
 - b) solange der Unterhalt der betreffenden Person aus öffentlichen Mitteln oder von einer Einrichtung oder einem Dienst der Sozialen Sicherheit bestritten wird;
@@ -417,16 +444,18 @@ Jedes Mitglied, dessen Gesetzgebung Arbeitnehmer schützt, kann erforderlichenfa
 
 <sup>1.</sup> Jedes Mitglied, dessen Gesetzgebung Arbeitnehmer schützt, kann durch eine seiner Ratifikationsurkunde beigefügte Erklärung die Arbeitnehmer im Bereich der landwirtschaftlichen Berufe, die im Zeitpunkt der Ratifikation von der Gesetzgebung noch nicht geschützt sind, vorübergehend vom Geltungsbereich dieses Übereinkommens ausschliessen.
 
-<sup>2.</sup> Jedes Mitglied, das eine Erklärung nach Absatz 1 dieses Artikels abgegeben hat, hat in seinen nach Artikel 22 der Verfassung der Internationalen Arbeitsorganisation vom 28. Juni 1919[^5] vorzulegenden Berichten über die Durchführung dieses Übereinkommens anzugeben, in welchem Umfange den Bestimmungen des Übereinkommens betreffend die Arbeitnehmer im Bereich der landwirtschaftlichen Berufe entsprochen wurde oder entsprochen werden soll und inwieweit Fortschritte im Hinblick auf die Anwendung des Übereinkommens auf diese Arbeitnehmer erzielt worden sind; ist die Lage unverändert, so hat das Mitglied alle zweckdienlichen Erläuterungen zu geben.
+<sup>2.</sup> Jedes Mitglied, das eine Erklärung nach Absatz 1 dieses Artikels abgegeben hat, hat in seinen nach Artikel 22 der Verfassung der Internationalen Arbeitsorganisation vom 28. Juni 1919[^4] vorzulegenden Berichten über die Durchführung dieses Übereinkommens anzugeben, in welchem Umfange den Bestimmungen des Übereinkommens betreffend die Arbeitnehmer im Bereich der landwirtschaftlichen Berufe entsprochen wurde oder entsprochen werden soll und inwieweit Fortschritte im Hinblick auf die Anwendung des Übereinkommens auf diese Arbeitnehmer erzielt worden sind; ist die Lage unverändert, so hat das Mitglied alle zweckdienlichen Erläuterungen zu geben.
 
 <sup>3.</sup> Jedes Mitglied, das eine Erklärung nach Absatz 1 dieses Artikels abgegeben hat, hat die Zahl der geschützten Arbeitnehmer im landwirtschaftlichen Bereich in dem Masse und so rasch, wie die Umstände es gestatten, zu erhöhen.
 
 ###### Art. 39
 
-<sup>1.</sup> Jedes Mitglied, das dieses Übereinkommen ratifiziert, kann durch eine seiner Ratifikationsurkunde beigefügte Erklärung vom Geltungsbereich des Übereinkommens ausschliessen
+<sup>1.</sup>
 
-- a) die Seeleute einschliesslich der Seefischer,
-- b) die öffentlichen Bediensteten, sofern diese Gruppen durch Sondersysteme geschützt sind, die im ganzen Leistungen gewähren, die den in diesem Übereinkommen vorgesehenen mindestens gleichwertig sind.
+Jedes Mitglied, das dieses Übereinkommen ratifiziert, kann durch eine seiner Ratifikationsurkunde beigefügte Erklärung vom Geltungsbereich des Übereinkommens ausschliessen:
+
+- a) die Seeleute einschliesslich der Seefischer;
+- b) die öffentlichen Bediensteten, <br> sofern diese Gruppen durch Sondersysteme geschützt sind, die im ganzen Leistungen gewähren, die den in diesem Übereinkommen vorgesehenen mindestens gleichwertig sind.
 
 <sup>2.</sup> Ist eine nach Absatz 1 dieses Artikels abgegebene Erklärung in Kraft, so kann das Mitglied Personen, die der oder den vom Geltungsbereich des Übereinkommens ausgeschlossenen Gruppe oder Gruppen angehören, von der Zahl der Personen ausschliessen, die bei der Berechnung des in Artikel 9 Absatz 1 Buchstabe b) und Absatz 2 Buchstabe b), Artikel 16 Absatz 1 Buchstabe b) und Absatz 2 Buchstabe b), Artikel 22 Absatz 1 Buchstabe b) und Absatz 2 Buchstabe b) und Artikel 37 Buchstabe c) erwähnten Hundertsatzes zu berücksichtigen sind.
 
@@ -438,35 +467,41 @@ Hat eine geschützte Person auf Grund der innerstaatlichen Gesetzgebung im Falle
 
 ###### Art. 41
 
-<sup>1.</sup> Ein Mitglied, das
+<sup>1.</sup>
 
-- a) die Verpflichtungen aus diesem Übereinkommen für die Teile II, III und IV übernommen hat und
-- b) einen Hundertsatz der erwerbstätigen Bevölkerung schützt, der mindestens um zehn Einheiten höher ist als der in Artikel 9 Absatz 1 Buchstabe b), Artikel 16 Absatz 1 Buchstabe b) und Artikel 22 Absatz 1 Buchstabe b) geforderte, oder das die Bestimmungen von Artikel 9 Absatz 1 Buchstabe c), Artikel 16 Absatz 1 Buchstabe c) und Artikel 22 Absatz 1 Buchstabe c) erfüllt, und
-- c) in Bezug auf mindestens zwei der in den Teilen Il, III und IV vorgesehenen gedeckten Fälle Leistungen in einem Betrag gewährleistet, der einem Hundertsatz entspricht, der um mindestens fünf Einheiten höher ist als die in der Tabelle zu Teil V bezeichneten Hundertsätze,
+Ein Mitglied, das:
+
+- a) die Verpflichtungen aus diesem Übereinkommen für die Teile II, III und IV übernommen hat; und
+- b) einen Hundertsatz der erwerbstätigen Bevölkerung schützt, der mindestens um zehn Einheiten höher ist als der in Artikel 9 Absatz 1 Buchstabe b), Artikel 16 Absatz 1 Buchstabe b) und Artikel 22 Absatz 1 Buchstabe b) geforderte, oder das die Bestimmungen von Artikel 9 Absatz 1 Buchstabe c), Artikel 16 Absatz 1 Buchstabe c) und Artikel 22 Absatz 1 Buchstabe c) erfüllt; und
+- c) in Bezug auf mindestens zwei der in den Teilen Il, III und IV vorgesehenen gedeckten Fälle Leistungen in einem Betrag gewährleistet, der einem Hundertsatz entspricht, der um mindestens fünf Einheiten höher ist als die in der Tabelle zu Teil V bezeichneten Hundertsätze;
 
 kann die Bestimmungen des nachstehenden Absatzes für sich in Anspruch nehmen.
 
-<sup>2.</sup> Ein solches Mitglied kann
+<sup>2.</sup>
+
+Ein solches Mitglied kann:
 
 - a) für die Zwecke von Artikel 11 Absatz 2 Buchstabe b) und Artikel 24 Absatz 2 Buchstabe b) die dort bezeichnete Zeitspanne von drei Jahren durch eine solche von fünf Jahren ersetzen;
 - b) die Empfänger von Leistungen an Hinterbliebene in einer Art und Weise bestimmen, die von der in Artikel 21 geforderten abweicht, jedoch gewährleistet, dass die Gesamtzahl der Leistungsempfänger nicht unter der Zahl der Leistungsempfänger liegt, die sich bei der Anwendung von Artikel 21 ergeben würde.
 
-<sup>3.</sup> Jedes Mitglied, das die Bestimmungen von Absatz 2 dieses Artikels für sich in Anspruch genommen hat, hat in seinen nach Artikel 22 der Verfassung der Internationalen Arbeitsorganisation vom 28. Juni 1919[^6] vorzulegenden Berichten über die Durchführung dieses Übereinkommens über den Stand seiner Gesetzgebung und Praxis hinsichtlich der in diesem Absatz behandelten Fragen Auskunft zu geben und mitzuteilen, inwieweit Fortschritte im Hinblick auf eine vollständige Durchführung der Bestimmungen dieses Übereinkommens erzielt worden sind.
+<sup>3.</sup> Jedes Mitglied, das die Bestimmungen von Absatz 2 dieses Artikels für sich in Anspruch genommen hat, hat in seinen nach Artikel 22 der Verfassung der Internationalen Arbeitsorganisation vom 28. Juni 1919[^5] vorzulegenden Berichten über die Durchführung dieses Übereinkommens über den Stand seiner Gesetzgebung und Praxis hinsichtlich der in diesem Absatz behandelten Fragen Auskunft zu geben und mitzuteilen, inwieweit Fortschritte im Hinblick auf eine vollständige Durchführung der Bestimmungen dieses Übereinkommens erzielt worden sind.
 
 ###### Art. 42
 
-<sup>1.</sup> Ein Mitglied, das
+<sup>1.</sup>
 
-- a) die Verpflichtungen aus diesem Übereinkommen für die Teile II, III und IV übernommen hat und
-- b) einen Hundertsatz der erwerbstätigen Bevölkerung schützt, der mindestens um zehn Einheiten höher ist als der in Artikel 9 Absatz 1 Buchstabe b, Artikel 16 Absatz 1 Buchstabe b) und Artikel 22 Absatz 1 Buchstabe b) geforderte, oder das die Bestimmungen von Artikel 9 Absatz 1 Buchstabe c), Artikel 16 Absatz 1 Buchstabe c) und Artikel 22 Absatz 1 Buchstabe c) erfüllt,
+Ein Mitglied, das:
+
+- a) die Verpflichtungen aus diesem Übereinkommen für die Teile II, III und IV übernommen hat; und
+- b) einen Hundertsatz der erwerbstätigen Bevölkerung schützt, der mindestens um zehn Einheiten höher ist als der in Artikel 9 Absatz 1 Buchstabe b, Artikel 16 Absatz 1 Buchstabe b) und Artikel 22 Absatz 1 Buchstabe b) geforderte, oder das die Bestimmungen von Artikel 9 Absatz 1 Buchstabe c), Artikel 16 Absatz 1 Buchstabe c) und Artikel 22 Absatz 1 Buchstabe c) erfüllt;
 
 kann von einzelnen Bestimmungen der Teile II, III und IV abweichen, vorausgesetzt, dass der Gesamtbetrag der nach den Bestimmungen des betreffenden Teils gewährten Leistungen mindestens 110 vom Hundert des Gesamtbetrages ausmacht, der bei Anwendung aller Bestimmungen dieses Teils erreicht würde.
 
-<sup>2.</sup> Jedes Mitglied, das eine solche Abweichung für sich in Anspruch genommen hat, hat in seinen nach Artikel 22 der Verfassung der Internationalen Arbeitsorganisation vom 28. Juni 1919[^7] vorzulegenden Berichten über die Durchführung dieses Übereinkommens Auskunft zu geben über den Stand seiner Gesetzgebung und Praxis hinsichtlich dieser Abweichungen und mitzuteilen, inwieweit Fortschritte im Hinblick auf eine vollständige Durchführung der Bestimmungen dieses Übereinkommens erzielt worden sind.
+<sup>2.</sup> Jedes Mitglied, das eine solche Abweichung für sich in Anspruch genommen hat, hat in seinen nach Artikel 22 der Verfassung der Internationalen Arbeitsorganisation vom 28. Juni 1919[^6] vorzulegenden Berichten über die Durchführung dieses Übereinkommens Auskunft zu geben über den Stand seiner Gesetzgebung und Praxis hinsichtlich dieser Abweichungen und mitzuteilen, inwieweit Fortschritte im Hinblick auf eine vollständige Durchführung der Bestimmungen dieses Übereinkommens erzielt worden sind.
 
 ###### Art. 43
 
-Dieses Übereinkommen findet keine Anwendung auf
+Dieses Übereinkommen findet keine Anwendung auf:
 
 - a) Fälle, die sich vor dem Inkrafttreten des entsprechenden Teils des Übereinkommens für das betreffende Mitglied ereignet haben;
 - b) Leistungen für Fälle, die sich nach dem Inkrafttreten des entsprechenden Teils des Übereinkommens für das betreffende Mitglied ereignet haben, soweit sich die Ansprüche auf diese Leistungen aus Zeiten vor diesem Inkrafttreten herleiten.
@@ -487,7 +522,7 @@ Die Übernahme der Verpflichtungen aus diesem Übereinkommen durch ein Mitglied,
 
 <sup>1.</sup>
 
-Nach Artikel 75 des Übereinkommens vom 28. Juni 1952[^8] über Soziale Sicherheit (Mindestnormen), verlieren die folgenden Teile jenes Übereinkommens sowie die entsprechenden Bestimmungen anderer Teile gegenüber jedem Mitglied, das dieses Übereinkommen ratifiziert, ihre Wirksamkeit von dem Zeitpunkt an, in dem dieses Übereinkommen für das Mitglied verbindlich ist und keine nach Artikel 38 abgegebene Erklärung in Kraft ist:
+Nach Artikel 75 des Übereinkommens vom 28. Juni 1952[^7] über Soziale Sicherheit (Mindestnormen), verlieren die folgenden Teile jenes Übereinkommens sowie die entsprechenden Bestimmungen anderer Teile gegenüber jedem Mitglied, das dieses Übereinkommen ratifiziert, ihre Wirksamkeit von dem Zeitpunkt an, in dem dieses Übereinkommen für das Mitglied verbindlich ist und keine nach Artikel 38 abgegebene Erklärung in Kraft ist:
 
 - a) Teil IX, wenn das Mitglied die Verpflichtungen aus diesem Übereinkommen für Teil II übernommen hat;
 - b) Teil V, wenn das Mitglied die Verpflichtungen aus diesem Übereinkommen für Teil III übernommen hat,
@@ -533,7 +568,7 @@ Die förmlichen Ratifikationen dieses Übereinkommens sind dem Generaldirektor d
 
 ###### Art. 51
 
-Der Generaldirektor des Internationalen Arbeitsamtes übermittelt dem Generalsekretär der Vereinten Nationen zwecks Eintragung nach Artikel 102 der Charta der Vereinten Nationen[^9] vollständige Auskünfte über alle von ihm nach Massgabe der vorausgehenden Artikel eingetragenen Ratifikationen und Kündigungen.
+Der Generaldirektor des Internationalen Arbeitsamtes übermittelt dem Generalsekretär der Vereinten Nationen zwecks Eintragung nach Artikel 102 der Charta der Vereinten Nationen[^8] vollständige Auskünfte über alle von ihm nach Massgabe der vorausgehenden Artikel eingetragenen Ratifikationen und Kündigungen.
 
 ###### Art. 52
 
@@ -672,61 +707,38 @@ Abteilung 9. Ungenügend umschriebene Tätigkeiten:
 
 90. Ungenügend umschriebene Tätigkeiten
 
-## Geltungsbereich am 18. Mai 2006[^10]
+Geltungsbereich am 30. April 2025
 
-| Vertragsstaaten | Ratifikation | Inkrafttreten |  |  |
+| Vertragsstaaten | Ratifikation <br>Nachfolgeerklärungen (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Barbados*<sup>a</sup> | 15. September | 1972 | 15. September | 1973 |
+| Belgien | 14. Juni | 2017 | 14. Juni | 2018 |
 | Bolivien*<sup>b</sup> | 31. Januar | 1977 | 31. Januar | 1978 |
-| Deutschland<sup>b</sup> | 15. Januar | 1971 | 15. Januar | 1972 |
+| Deutschland <sup>b</sup> | 15. Januar | 1971 | 15. Januar | 1972 |
 | Ecuador*<sup>b</sup> | 5 April | 1978 | 5 April | 1979 |
-| Finnland<sup>b</sup> | 13. Januar | 1976 | 13. Januar | 1977 |
-| Libyen<sup>b</sup> | 19. Juni | 1975 | 19. Juni | 1976 |
-| Niederlande<sup>b</sup> | 27. Oktober | 1969 | 27. Oktober | 1970 |
-| Norwegen<sup>b</sup> | 1. November | 1968 | 1. November | 1969 |
+| Finnland <sup>b</sup> | 13. Januar | 1976 | 13. Januar | 1977 |
+| Libyen <sup>b</sup> | 19. Juni | 1975 | 19. Juni | 1976 |
+| Niederlande <sup>b</sup> | 27. Oktober | 1969 | 27. Oktober | 1970 |
+| Norwegen <sup>b</sup> | 1. November | 1968 | 1. November | 1969 |
 | Österreich*<sup>c</sup> | 4. November | 1969 | 4. November | 1970 |
-| Schweden<sup>b</sup> | 26. Juli | 1968 | 1. November | 1969 |
-| Schweiz<sup>b</sup> | 13. September | 1977 | 13. September | 1978 |
-| Slowakei<sup>c</sup> | 1. Januar | 1993 N | 1. Januar | 1993 |
-| Tschechische Republik<sup>c</sup> | 1. Januar | 1993 N | 1. Januar | 1993 |
-| Uruguay<sup>b</sup> | 28. Juni | 1973 | 28. Juni | 1974 |
+| Schweden <sup>b</sup> | 26. Juli | 1968 | 1. November | 1969 |
+| Schweiz <sup>b</sup> | 13. September | 1977 | 13. September | 1978 |
+| Slowakei <sup>c</sup> | 1. Januar | 1993 N | 1. Januar | 1993 |
+| Tschechische Republik <sup>c</sup> | 1. Januar | 1993 N | 1. Januar | 1993 |
+| Uruguay <sup>b</sup> | 28. Juni | 1973 | 28. Juni | 1974 |
 | Venezuela*<sup>b</sup> | 1. Dezember | 1983 | 1. Dezember | 1984 |
-| Zypern<sup>d</sup> | 7. Januar | 1969 | 7. Januar | 1970 |
-| * | Vorbehalte, siehe hiernach. |  |  |  |
-| <sup>a</sup> | Dieser Staat übernimmt die Verpflichtungen der Teile II und III des Übereinkommens. |  |  |  |
-| <sup>b</sup> | Dieser Staat übernimmt die Verpflichtungen der Teile II bis IV des Übereinkommens. |  |  |  |
-| <sup>c</sup> | Dieser Staat übernimmt die Verpflichtungen des Teils III des Übereinkommens. |  |  |  |
-| <sup>d</sup> | Dieser Staat übernimmt die Verpflichtungen des Teils IV des Übereinkommens. |  |  |  |
+| Zypern <sup>d</sup> | 7. Januar | 1969 | 7. Januar | 1970 |
+| * Vorbehalte und Erklärungen. <br>Die Vorbehalte und Erklärungen werden in der AS nicht publiziert. Die französischen und englischen Texte können auf der Internetseite der Internationalen Arbeitsorganisation: www.ilo.org > Français > Normes du travail > NORMLEX > Instruments > Conventions et recommandations à jour eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
+| <sup>a</sup> Dieser Staat übernimmt die Verpflichtungen der Teile II und III des Übereinkommens. |  |  |  |  |
+| <sup>b</sup> Dieser Staat übernimmt die Verpflichtungen der Teile II bis IV des Übereinkommens. |  |  |  |  |
+| <sup>c</sup> Dieser Staat übernimmt die Verpflichtungen des Teils III des Übereinkommens. |  |  |  |  |
+| <sup>d</sup> Dieser Staat übernimmt die Verpflichtungen des Teils IV des Übereinkommens. |  |  |  |  |
 
-# Vorbehalte
-
-Barbados
-
-Gemäss Artikel 4 des Übereinkommens erklärt die Regierung, dass sie sich nicht in Artikel 13 Absatz 2 vorgesehenen zeitweiligen Ausnahmen vorbehält, bis geeignete Massnahmen bezüglich der beruflichen Wiedereingliederung getroffen worden sind.
-
-Bolivien
-
-Gemäss Artikel 4 Absatz 1 des Übereinkommens behält sich die Regierung die in den Artikeln 9 Absatz 2, 13 Absatz 2, 16 Absatz 2 und 22 Absatz 2 vorgesehenen zeitweiligen Ausnahmen vor. Die Regierung erklärt, dass sie für sich den in Artikel 38 Absatz 1 des Übereinkommens vorgesehenen vorübergehenden Ausschluss vom Geltungsbereich beansprucht.
-
-Ecuador
-
-Gleiche Vorbehalte wie Bolivien.
-
-Österreich
-
-Gemäss Artikel 39 Absatz 1 b) wird das Übereinkommen auf die öffentlichen Bediensteten nicht angewendet.
-
-Venezuela
-
-Gleiche Vorbehalte wie Bolivien.
-
-[^1]: Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
-[^2]: Art. 1 Abs. 1 des BB vom 23. Juni 1977 (AS 1978 1491).
+[^1]: Art. 1 Abs. 1 des BB vom 23. Juni 1977 (AS 1978 1491).
+[^2]: SR 0.820.1
 [^3]: SR 0.820.1
 [^4]: SR 0.820.1
 [^5]: SR 0.820.1
 [^6]: SR 0.820.1
-[^7]: SR 0.820.1
-[^8]: SR 0.831.102
-[^9]: SR 0.120
-[^10]: Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (http://www.eda.admin.ch/eda/g/home/foreign/intagr/dabase.html).
+[^7]: SR 0.831.102
+[^8]: SR 0.120

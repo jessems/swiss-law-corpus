@@ -4,32 +4,30 @@ sr: "0.831.105"
 eli: "https://fedlex.data.admin.ch/eli/cc/1978/1493_1493_1493"
 title: "Convention n<sup>o</sup> 128 du 29 juin 1967 concernant les prestations d'invalidité, de vieillesse et de survivants (avec annexe)"
 lang: "fr"
-version: "2006-05-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/1493_1493_1493/20060518/fr/xml/fedlex-data-admin-ch-eli-cc-1978-1493_1493_1493-20060518-fr-xml-2.xml"
+version: "2025-04-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/1493_1493_1493/20250430/fr/xml/fedlex-data-admin-ch-eli-cc-1978-1493_1493_1493-20250430-fr-xml.xml"
 format: "akn"
 ---
 
-(Etat le 25 juillet 2006)
-
-0.831.105[^1]?
-
 0.831.105
+
+RO **1978** 1493; FF **1976** III 1345
 
 Texte original
 
 Convention n<sup>o</sup> 128<br>concernant les prestations d’invalidité,<br>de vieillesse et de survivants
 
-Conclue à Genève le 29 juin 1967<br>Approuvée par l’Assemblée fédérale le 23 juin 1977[^2]<br>Instrument de ratification déposé par la Suisse le 13 septembre 1977<br>Entrée en vigueur pour la Suisse le 13 septembre 1978
+Conclue à Genève le 29 juin 1967<br>Approuvée par l’Assemblée fédérale le 23 juin 1977[^1]<br>Instrument de ratification déposé par la Suisse le 13 septembre 1977<br>Entrée en vigueur pour la Suisse le 13 septembre 1978
 
-(Etat le 25 juillet 2006)
+(État le 30 avril 2025)
 
 La Conférence générale de l’Organisation internationale du Travail,
 
-Convoquée à Genève par le Conseil d’administration du Bureau international du Travail, et s’y étant réunie le 7 juin 1967, en sa cinquante et unième session;
+convoquée à Genève par le Conseil d’administration du Bureau international du Travail, et s’y étant réunie le 7 juin 1967, en sa cinquante et unième session,
 
-Après avoir décidé d’adopter diverses propositions relatives à la revision de la convention sur l’assurance‑vieillesse (industrie, etc.), 1933, de la convention sur l’assurance‑vieillesse (agriculture), 1933, de la convention sur l’assurance-invalidité (industrie, etc.), 1933, de la convention sur l’assurance‑invalidité (agriculture), 1933, de la convention sur l’assurance‑décès (industrie, etc.), 1933, et de la convention sur l’assurance‑décès (agriculture), 1933, question qui constitue le quatrième point à l’ordre du jour de la session;
+après avoir décidé d’adopter diverses propositions relatives à la revision de la convention sur l’assurance‑vieillesse (industrie, etc.), 1933, de la convention sur l’assurance‑vieillesse (agriculture), 1933, de la convention sur l’assurance-invalidité (industrie, etc.), 1933, de la convention sur l’assurance‑invalidité (agriculture), 1933, de la convention sur l’assurance‑décès (industrie, etc.), 1933, et de la convention sur l’assurance‑décès (agriculture), 1933, question qui constitue le quatrième point à l’ordre du jour de la session,
 
-Après avoir décidé que ces propositions prendraient la forme d’une convention internationale,
+après avoir décidé que ces propositions prendraient la forme d’une convention internationale,
 
 adopte, ce vingt‑neuvième jour de juin mil neuf cent soixante‑sept, la convention ci‑après, qui sera dénommée Convention concernant les prestations d’invalidité, de vieillesse et de survivants, 1967.
 
@@ -48,7 +46,7 @@ Aux fins de la présente convention:
 - g) le terme «veuve» désigne une femme qui était à la charge de son époux au moment du décès de celui‑ci;
 - h)
   le terme «enfant» désigne:
-  - i) un enfant qui est au‑dessous de l’âge auquel la scolarité obligatoire prend fin ou un enfant de moins de quinze ans, l’âge le plus élevé devant être pris en considération;
+  - i) un enfant qui est au‑dessous de l’âge auquel la scolarité obligatoire prend fin ou un enfant de moins de quinze ans, l’âge le plus élevé devant être pris en considération,
   - ii) dans des conditions prescrites, un enfant au‑dessous d’un âge plus élevé que l’âge indiqué au sous‑alinéa précédent, lorsqu’il est placé en apprentissage, poursuit ses études ou est atteint d’une maladie chronique ou d’une infirmité le rendant inapte à l’exercice d’une activité professionnelle quelconque, à moins que la législation nationale ne définisse le terme «enfant» comme comprenant tout enfant au‑dessous d’un âge sensiblement plus élevé que l’âge indiqué au sous‑alinéa précédent;
 - i) le terme «stage» désigne soit une période de cotisation, soit une période d’emploi, soit une période de résidence, soit une combinaison quelconque de ces périodes, selon ce qui est prescrit;
 - j) les termes «prestations contributives» et «prestations non contributives» désignent respectivement les prestations dont l’octroi dépend et les prestations dont l’octroi ne dépend pas d’une participation financière directe des personnes protégées ou de leur employeur, ou d’une condition de stage professionnel.
@@ -78,7 +76,7 @@ Tout Membre pour lequel la présente convention est en vigueur doit appliquer:
 
 <sup>2.</sup>
 
-Tout Membre qui a fait une déclaration en application du paragraphe précédent doit, dans les rapports sur l’application de la présente convention qu’il est tenu de présenter en vertu de l’art. 22 de la Constitution de l’Organisation internationale du Travail[^3], faire connaître à propos de chacune des dérogations dont il s’est réservé le bénéfice:
+Tout Membre qui a fait une déclaration en application du paragraphe précédent doit, dans les rapports sur l’application de la présente convention qu’il est tenu de présenter en vertu de l’art. 22 de la Constitution de l’Organisation internationale du Travail[^2], faire connaître à propos de chacune des dérogations dont il s’est réservé le bénéfice:
 
 - a) soit que les raisons qu’il a eues pour ce faire existent toujours;
 - b) soit qu’il renonce, à partir d’une date déterminée, à se prévaloir de la dérogation en question.
@@ -366,13 +364,13 @@ Pour tout paiement périodique auquel le présent article s’applique:
 
 <sup>1.</sup> Le montant des paiements périodiques en cours visés à l’art. 10, à l’art. 17 et à l’art. 23 sera revisé à la suite de variations sensibles du niveau général des gains ou de variations sensibles du coût de la vie.
 
-<sup>2.</sup> Tout Membre doit signaler les conclusions tirées de ces revisions dans les rapports sur l’application de la présente convention qu’il est tenu de présenter en vertu de l’art, 22 de la Constitution de l’Organisation internationale du Travail[^4] et indiquer quelle action a été entreprise à cet égard.
+<sup>2.</sup> Tout Membre doit signaler les conclusions tirées de ces revisions dans les rapports sur l’application de la présente convention qu’il est tenu de présenter en vertu de l’art, 22 de la Constitution de l’Organisation internationale du Travail[^3] et indiquer quelle action a été entreprise à cet égard.
 
 ### Tableau (annexe à la partie V)
 
 Paiements périodiques aux bénéficiaires‑types
 
-| Partie | Eventualité | Bénéficiaire‑type | Pourcentage |
+| Partie | Éventualité | Bénéficiaire‑type | Pourcentage |
 |---|---|---|---|
 | II | Invalidité | Homme ayant une épouse et 2 enfants | 50 |
 | III | Vieillesse | Homme ayant une épouse d’âge à pension | 45 |
@@ -444,7 +442,7 @@ Tout Membre dont la législation protège des salariés peut, dans la mesure né
 
 <sup>1.</sup> Tout Membre dont la législation protège des salariés peut, par une déclaration accompagnant sa ratification, exclure temporairement de l’application de la présente convention les salariés du secteur agricole qui ne sont pas encore protégés par sa législation à la date de ladite ratification.
 
-<sup>2.</sup> Tout Membre qui a fait une déclaration en application du paragraphe précédent doit, dans les rapports sur l’application de la présente convention qu’il est tenu de présenter en vertu de l’art. 22 de la Constitution de l’Organisation internationale du Travail[^5], indiquer dans quelle mesure il a donné suite et quelle suite il se propose de donner aux dispositions de la convention en ce qui concerne les salariés du secteur agricole, ainsi que tous progrès réalisés en vue de l’application de la convention auxdits salariés, ou, s’il n’a pas de changement à signaler, fournir toutes explications appropriées.
+<sup>2.</sup> Tout Membre qui a fait une déclaration en application du paragraphe précédent doit, dans les rapports sur l’application de la présente convention qu’il est tenu de présenter en vertu de l’art. 22 de la Constitution de l’Organisation internationale du Travail[^4], indiquer dans quelle mesure il a donné suite et quelle suite il se propose de donner aux dispositions de la convention en ce qui concerne les salariés du secteur agricole, ainsi que tous progrès réalisés en vue de l’application de la convention auxdits salariés, ou, s’il n’a pas de changement à signaler, fournir toutes explications appropriées.
 
 <sup>3.</sup> Tout Membre qui a fait une déclaration en application du par. 1 du présent article devra augmenter le nombre des salariés protégés du secteur agricole dans la mesure et selon le rythme permis par les circonstances.
 
@@ -454,7 +452,7 @@ Tout Membre dont la législation protège des salariés peut, dans la mesure né
 
 Tout Membre qui ratifie la présente convention peut, par une déclaration accompagnant sa ratification, exclure de l’application de la convention:
 
-- a) les gens de mer, y compris les marins pêcheurs,
+- a) les gens de mer, y compris les marins pêcheurs;
 - b) les agents de la fonction publique,
 
 lorsque ces catégories sont protégées par des régimes spéciaux qui octroient, au total, des prestations au moins équivalentes à celles qui sont prévues par la présente convention.
@@ -475,7 +473,7 @@ Lorsqu’un Membre:
 
 - a) a accepté les obligations de la présente convention en ce qui concerne les parties II, III et IV;
 - b) protège un pourcentage de la population économiquement active qui est d’au moins dix unités plus élevé que le pourcentage requis à l’art. 9, par. 1, al. b), à l’art. 16, par. 1, al. b), et à l’art. 22, par. 1, al. b), ou satisfait aux dispositions de l’art. 9, par. 1, al. c), de l’art. 16, par. 1, al. c), et de l’art. 22, par. 1, al. c);
-- c) garantit en ce qui concerne au moins deux des éventualités couvertes par les parties II, III et IV des prestations d’un montant correspondant à un pourcentage d’au moins cinq unités plus élevé que les pourcentages indiqués dans le tableau annexé à la partie V;
+- c) garantit en ce qui concerne au moins deux des éventualités couvertes par les parties II, III et IV des prestations d’un montant correspondant à un pourcentage d’au moins cinq unités plus élevé que les pourcentages indiqués dans le tableau annexé à la partie V,
 
 un tel Membre peut se prévaloir des dispositions du paragraphe suivant.
 
@@ -486,7 +484,7 @@ Ledit Membre peut:
 - a) substituer, aux fins de l’art. 11, par. 2, al. b), et de l’art. 24, par. 2, al. b), un stage de cinq années au stage spécifié de trois années;
 - b) déterminer les bénéficiaires des prestations de survivants d’une manière différente de celle requise à l’art. 21, mais qui assure que le nombre total de bénéficiaires n’est pas inférieur au nombre qui résulterait de l’application de l’art. 21.
 
-<sup>3.</sup> Tout Membre se prévalant des dispositions du paragraphe précédent indiquera, dans les rapports sur l’application de la présente convention qu’il est tenu de présenter en vertu de l’art. 22 de la Constitution de l’Organisation internationale du Travail[^6], l’état de sa législation et de sa pratique quant aux questions visées dans ledit paragraphe et les progrès réalisés en vue de l’application complète des dispositions de la convention.
+<sup>3.</sup> Tout Membre se prévalant des dispositions du paragraphe précédent indiquera, dans les rapports sur l’application de la présente convention qu’il est tenu de présenter en vertu de l’art. 22 de la Constitution de l’Organisation internationale du Travail[^5], l’état de sa législation et de sa pratique quant aux questions visées dans ledit paragraphe et les progrès réalisés en vue de l’application complète des dispositions de la convention.
 
 ###### Art. 42
 
@@ -495,11 +493,11 @@ Ledit Membre peut:
 Lorsqu’un Membre:
 
 - a) a accepté les obligations de la présente convention en ce qui concerne les parties II, III et IV;
-- b) protège un pourcentage de la population économiquement active qui est d’au moins dix unités plus élevé que le pourcentage requis à l’art. 9, par. 1, al. b), à l’art. 16, par. 1, al. b), et à l’art. 22, par. 1, al. b), ou satisfait aux dispositions de l’art. 9, par. 1, al. c), de l’art. 16, par. 1, al. c), et de l’art. 22, par. 1, al. c);
+- b) protège un pourcentage de la population économiquement active qui est d’au moins dix unités plus élevé que le pourcentage requis à l’art. 9, par. 1, al. b), à l’art. 16, par. 1, al. b), et à l’art. 22, par. 1, al. b), ou satisfait aux dispositions de l’art. 9, par. 1, al. c), de l’art. 16, par. 1, al. c), et de l’art. 22, par. 1, al. c),
 
 un tel Membre peut déroger à certaines des dispositions des parties II, III ou IV, à condition que le montant total des prestations servies au titre de la partie dont il s’agit soit au moins équivalent à 110 % du montant total des prestations que l’on obtiendrait en appliquant l’ensemble des dispositions de la ladite partie.
 
-<sup>2.</sup> Tout Membre ayant eu recours à de telles dérogations indiquera, dans les rapports sur l’application de la présente convention qu’il est tenu de présenter en vertu de l’art. 22 de la Constitution de l’Organisation internationale du Travail[^7], l’état de sa législation et de sa pratique quant aux questions faisant l’objet de ces dérogations et les progrès réalisés en vue de l’application complète des dispositions de la convention.
+<sup>2.</sup> Tout Membre ayant eu recours à de telles dérogations indiquera, dans les rapports sur l’application de la présente convention qu’il est tenu de présenter en vertu de l’art. 22 de la Constitution de l’Organisation internationale du Travail[^6], l’état de sa législation et de sa pratique quant aux questions faisant l’objet de ces dérogations et les progrès réalisés en vue de l’application complète des dispositions de la convention.
 
 ###### Art. 43
 
@@ -517,7 +515,7 @@ La présente convention ne s’applique pas:
 L’acceptation des obligations de la présente convention par un Membre qui est partie à l’une ou à plusieurs des conventions ainsi revisées aura, à la date à laquelle la convention entrera en vigueur pour ce Membre, les effets juridiques suivants:
 
 - a) l’acceptation des obligations de la partie II de la convention impliquera, de plein droit, la dénonciation immédiate de la convention sur l’assurance-invalidité (industrie, etc.), 1933, et de la convention sur l’assurance-invalidité (agriculture), 1933;
-- b) l’acceptation des obligations de la partie III de la convention impliquera, de plein droit, la dénonciation immédiate de la convention sur l’assurance-vieillesse (industrie, etc.), 1933, et de la convention sur l’assurance-vieillesse (agriculture), 1933,
+- b) l’acceptation des obligations de la partie III de la convention impliquera, de plein droit, la dénonciation immédiate de la convention sur l’assurance-vieillesse (industrie, etc.), 1933, et de la convention sur l’assurance-vieillesse (agriculture), 1933;
 - c) l’acceptation des obligations de la partie IV de la convention impliquera, de plein droit, la dénonciation immédiate de la convention sur l’assurance-décès (industrie, etc.), 1933, et de la convention sur l’assurance‑décès (agriculture), 1933.
 
 ###### Art. 45
@@ -532,7 +530,7 @@ Conformément aux dispositions de l’art. 75 de la convention concernant la sé
 
 <sup>2.</sup>
 
-A condition qu’une déclaration en application de l’art. 38 ne soit pas en vigueur, l’acceptation des obligations de la présente convention sera considérée, aux fins de l’art. 2 de la convention concernant la sécurité sociale (norme minimum), 1952, comme constituant l’acceptation des obligations des parties suivantes et des dispositions correspondantes dans les autres parties de ladite convention:
+À condition qu’une déclaration en application de l’art. 38 ne soit pas en vigueur, l’acceptation des obligations de la présente convention sera considérée, aux fins de l’art. 2 de la convention concernant la sécurité sociale (norme minimum), 1952, comme constituant l’acceptation des obligations des parties suivantes et des dispositions correspondantes dans les autres parties de ladite convention:
 
 - a) partie IX, si le Membre a accepté les obligations de la partie II de la présente convention;
 - b) partie V, si le Membre a accepté les obligations de la partie III de la présente convention;
@@ -570,7 +568,7 @@ Les ratifications formelles de la présente convention seront communiquées au D
 
 ###### Art. 51
 
-Le Directeur général du Bureau international du Travail communiquera au Secrétaire général des Nations Unies, aux fins d’enregistrement, conformément à l’art. 102 de la Charte des Nations Unies[^8], des renseignements complets au sujet de toutes ratifications et de tous actes de dénonciation qu’il aura enregistrés conformément aux articles précédents.
+Le Directeur général du Bureau international du Travail communiquera au Secrétaire général des Nations Unies, aux fins d’enregistrement, conformément à l’art. 102 de la Charte des Nations Unies[^7], des renseignements complets au sujet de toutes ratifications et de tous actes de dénonciation qu’il aura enregistrés conformément aux articles précédents.
 
 ###### Art. 52
 
@@ -637,8 +635,8 @@ Nomenclature des branches et des classes
 | 39. | Industries manufacturières diverses |
 |  | Branche 4. Bâtiment et travaux publics: |
 | 40. | Bâtiment et travaux publics |
-|  | Branche 5. Electricité, gaz, eau et services sanitaires: |
-| 51. | Electricité, gaz et vapeur |
+|  | Branche 5. Électricité, gaz, eau et services sanitaires: |
+| 51. | Électricité, gaz et vapeur |
 | 52. | Services des eaux et services sanitaires |
 |  | Branche 6. Commerce, banque, assurance, affaires immobilières: |
 | 61. | Commerce de gros et de détail |
@@ -658,16 +656,17 @@ Nomenclature des branches et des classes
 |  | Branche 9. Activités mal désignées: |
 | 90. | Activités mal désignées |
 
-## Champ d'application le 18 mai 2006[^9]
+Champ d’application le 30 avril 2025
 
-| Etats parties | Ratification<br>Déclaration de <br>succession (S) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Déclaration de <br>succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Allemagne<sup>a</sup> | 15 janvier | 1971 | 15 janvier | 1972 |
-| Autriche<sup>*</sup><sup>b</sup> | 4 novembre | 1969 | 4 novembre | 1970 |
-| Barbade<sup>*</sup><sup>c</sup> | 15 septembre | 1972 | 15 septembre | 1973 |
-| Bolivie<sup>*</sup><sup>a</sup> | 31 janvier | 1977 | 31 janvier | 1978 |
+| Autriche*<sup>b</sup> | 4 novembre | 1969 | 4 novembre | 1970 |
+| Barbade*<sup>c</sup> | 15 septembre | 1972 | 15 septembre | 1973 |
+| Belgique | 14 juin | 2017 | 14 juin | 2018 |
+| Bolivie*<sup>a</sup> | 31 janvier | 1977 | 31 janvier | 1978 |
 | Chypre<sup>d</sup> | 7 janvier | 1969 | 7 janvier | 1970 |
-| Equateur<sup>*</sup><sup>a</sup> | 5 avril | 1978 | 5 avril | 1979 |
+| Équateur*<sup>a</sup> | 5 avril | 1978 | 5 avril | 1979 |
 | Finlande<sup>a</sup> | 13 janvier | 1976 | 13 janvier | 1977 |
 | Libye<sup>a</sup> | 19 juin | 1975 | 19 juin | 1976 |
 | Norvège<sup>a</sup> | 1<sup>er</sup> novembre | 1968 | 1<sup>er</sup> novembre | 1969 |
@@ -677,41 +676,13 @@ Nomenclature des branches et des classes
 | Suède<sup>a</sup> | 26 juillet | 1968 | 1<sup>er</sup> novembre | 1969 |
 | Suisse<sup>a</sup> | 13 septembre | 1977 | 13 septembre | 1978 |
 | Uruguay<sup>a</sup> | 28 juin | 1973 | 28 juin | 1974 |
-| Venezuela<sup>*</sup><sup>a</sup> | 1<sup>er</sup> décembre | 1983 | 1<sup>er</sup> décembre | 1984 |
-| <sup>*</sup> | Réserves et déclarations, voir ci‑après. |  |  |  |
-| <sup>a</sup> | Cet Etat a accepté les obligations des parties II à IV de la convention. |  |  |  |
-| <sup>b</sup> | Cet Etat a accepté les obligations de la partie III de la convention. |  |  |  |
-| <sup>c</sup> | Cet Etat a accepté les obligations des parties II et III de la convention. |  |  |  |
-| <sup>d</sup> | Cet Etat a accepté les obligations de la partie IV de la convention. |  |  |  |
+| Venezuela*<sup>a</sup> | 1<sup>er</sup> décembre | 1983 | 1<sup>er</sup> décembre | 1984 |
+| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation internationale du Travail: www.ilo.org > Français > Normes > Consulter les normes internationales du travail > NORMLEX, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Cet État a accepté les obligations des parties II à IV de la convention.<sup>b</sup> Cet État a accepté les obligations de la partie III de la convention.<sup>c</sup> Cet État a accepté les obligations des parties II et III de la convention.<sup>d</sup> Cet État a accepté les obligations de la partie IV de la convention. |  |  |  |  |
 
-# Réserves et déclarations
-
-Autriche
-
-En vertu de l’art. 39, par. 1 b), les agents de la fonction publique sont exclus de l’application de la convention.
-
-Barbade
-
-En application de l’art. 4 de la convention, le gouvernement déclare qu’il se réserve le bénéfice de la dérogation temporaire, prévue au par. 2 de l’art. 13, jusqu’à ce que des mesures adéquates aient été prises en matière de rééducation.
-
-Bolivie
-
-En vertu de l’art. 4, par. 1, de la convention, le gouvernement se réserve le bénéfice des dérogations temporaires figurant à l’art. 9, par. 2, à l’art. 13, par. 2, à l’art. 16, par. 2, et à l’art. 22, par. 2. Le gouvernement déclare se prévaloir également de l’exclusion temporaire prévue à l’art. 38, par. 1, de la convention.
-
-Equateur
-
-En vertu de l’art. 4, par. 1, de la convention, le gouvernement se réserve le bénéfice des dérogations temporaires figurant à l’art. 9, par. 2, à l’art. 13, par. 2, à l’art. 16, par. 2, et à l’art. 22, par. 2. En vertu de l’art. 38, par. 1, de la convention, le gouvernement déclare exclure temporairement de l’application de la convention les salariés du secteur agricole.
-
-Venezuela
-
-En vertu de l’art. 4, par. 1, de la convention, le gouvernement se réserve le bénéfice des dérogations temporaires figurant à l’art. 9, par. 2, à l’art. 13, par. 2, à l’art. 16, par. 2, et à l’art. 22, par. 2. En vertu de l’art. 38, par. 1, de la convention, le gouvernement déclare exclure temporairement de l’application de la convention les salariés du secteur agricole.
-
-[^1]: RO 1978 1493; FF 1976 III 1345
-[^2]: Art. 1 al. 1 de l’AF du 23 juin 1977 (RO 1978 1491)
+[^1]: Art. 1 al. 1 de l’AF du 23 juin 1977 (RO 1978 1491)
+[^2]: RS 0.820.1
 [^3]: RS 0.820.1
 [^4]: RS 0.820.1
 [^5]: RS 0.820.1
 [^6]: RS 0.820.1
-[^7]: RS 0.820.1
-[^8]: RS 0.120
-[^9]: Une version du champ d’application mise à jour est publiée sur le site web du DFAE (http://www.eda.admin.ch/eda/f/home/foreign/intagr/dabase.html).
+[^7]: RS 0.120
