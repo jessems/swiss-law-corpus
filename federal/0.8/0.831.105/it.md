@@ -4,28 +4,22 @@ sr: "0.831.105"
 eli: "https://fedlex.data.admin.ch/eli/cc/1978/1493_1493_1493"
 title: "Convenzione n. 128 del 29 giugno 1967 concernente le prestazioni per l'invalidità, la vecchiaia e i superstiti (con All.)"
 lang: "it"
-version: "2006-05-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/1493_1493_1493/20060518/it/xml/fedlex-data-admin-ch-eli-cc-1978-1493_1493_1493-20060518-it-xml-2.xml"
+version: "2025-04-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/1493_1493_1493/20250430/it/xml/fedlex-data-admin-ch-eli-cc-1978-1493_1493_1493-20250430-it-xml.xml"
 format: "akn"
 ---
 
 0.831.105
 
-RU **1978** 1493; FF **1976** III 1313
+<sup></sup>RU **1978** 1493; FF **1976** III 1313
 
-Traduzione*[^1]*
+Traduzione
 
 Convenzione n. 128<br>concernente le prestazioni per l’invalidità,<br>la vecchiaia e i superstiti
 
-Conchiusa a Ginevra il 29 giugno 1967
+Conchiusa a Ginevra il 29 giugno 1967<br>Approvata dall’Assemblea federale il 23 giugno 1977[^1]<br>Ratificata dalla Svizzera con strumento depositato il 13 settembre 1977<br>Entrata in vigore per la Svizzera il 13 settembre 1978
 
-Approvata dall’Assemblea federale il 23 giugno 1977[^2]
-
-Ratificata dalla Svizzera con strumento depositato il 13 settembre 1977
-
-Entrata in vigore per la Svizzera il 13 settembre 1978
-
-(Stato 25 luglio 2006)
+(Stato 30 aprile 2025)
 
 La Conferenza generale dell’Organizzazione internazionale del Lavoro,
 
@@ -52,7 +46,7 @@ Secondo la presente convenzione:
 - g) il termine «vedova» indica una donna che era a carico del coniuge al momento del decesso di costui;
 - h)
   il termine «figlio» indica:
-  - i) un fanciullo al di sotto dell’età in cui è prosciolto dall’obbligo scolastico oppure un fanciullo d’età inferiore a quindici anni, restando inteso che deve essere tenuto conto dell’età più elevata;
+  - i) un fanciullo al di sotto dell’età in cui è prosciolto dall’obbligo scolastico oppure un fanciullo d’età inferiore a quindici anni, restando inteso che deve essere tenuto conto dell’età più elevata,
   - ii) nelle condizioni prescritte, un fanciullo al di sotto di un’età più elevata di quella indicata nel sottoalinea precedente, qualora svolga un tirocinio, segua gli studi o sia colpito da una malattia cronica o da un’infermità che lo rendono inabile all’esercizio di un’attività professionale qualsiasi, a meno che la legislazione nazionale intenda per «figlio» ogni ragazzo al di sotto di un’età sensibilmente più elevata di quella indicata nel sottoalinea precedente;
 - i) il termine «stage» designa sia un periodo di contribuzione, sia un periodo di impiego, sia un periodo di residenza, sia una combinazione qualsiasi di questi periodi, secondo quanto è prescritto:
 - j) i termini «prestazioni contributive» e «prestazioni non contributive» indicano rispettivamente le prestazioni la cui concessione dipende o non dipende da una partecipazione finanziaria diretta delle persone protette o del loro datore di lavoro, oppure da una condizione di «stage» professionale.
@@ -82,7 +76,7 @@ Qualsiasi Membro per il quale è vigente la presente convenzione deve applicare:
 
 <sup>2.</sup>
 
-Qualsiasi Membro che ha fatto una dichiarazione in applicazione del paragrafo precedente indica, nei rapporti sull’applicazione della presente convenzione, da presentare giusta l’articolo 22 della Costituzione dell’Organizzazione internazionale del Lavoro[^3], riguardo a ciascuna deroga di cui si è riservato il diritto:
+Qualsiasi Membro che ha fatto una dichiarazione in applicazione del paragrafo precedente indica, nei rapporti sull’applicazione della presente convenzione, da presentare giusta l’articolo 22 della Costituzione dell’Organizzazione internazionale del Lavoro[^2], riguardo a ciascuna deroga di cui si è riservato il diritto:
 
 - a) sia che i motivi giustificanti la deroga continuano a sussistere;
 - b) sia che rinuncia ad avvalersi della deroga a contare da una data determinata.
@@ -364,15 +358,15 @@ Per ogni pagamento periodico cui si applica il presente articolo:
 - c) il totale della prestazione e delle altre risorse, previa deduzione degli importi sostanziali di cui all’alinea precedente, deve essere sufficiente per assicurare, alla famiglia del beneficiario, condizioni di vita sane e confortevoli e non deve essere inferiore all’ammontare della prestazione calcolata conformemente alle disposizioni dell’articolo 27;
 - d)
   le disposizioni dell’alinea precedente sono considerate soddisfatte se l’ammontare totale delle prestazioni pagate in virtù della parte in questione supera di almeno il 30 per cento l’importo complessivo delle prestazioni che si otterrebbero applicando le disposizioni dell’articolo 27 e le disposizioni:
-  - i) dell’alinea b) del paragrafo 1 dell’articolo 9 per la parte II;
-  - ii) dell’alinea b) del paragrafo 1 dell’articolo 16 per la parte III;
+  - i) dell’alinea b) del paragrafo 1 dell’articolo 9 per la parte II,
+  - ii) dell’alinea b) del paragrafo 1 dell’articolo 16 per la parte III,
   - iii) dell’alinea b) del paragrafo 1 dell’articolo 22 per la parte IV.
 
 ###### Art. 29
 
 <sup>1.</sup> L’importo dei pagamenti periodici in corso di cui all’articolo 10, all’articolo 17 e all’articolo 23 è riveduto non appena insorgano mutamenti sensibili del livello generale dei guadagni o mutamenti sensibili del costo della vita.
 
-<sup>2.</sup> Qualsiasi Membro deve indicare le conclusioni di queste revisioni nei rapporti sull’applicazione della presente convenzione, da presentare in virtù dell’articolo 22 della Costituzione dell’Organizzazione internazionale del Lavoro[^4] e menzionare quali provvedimenti sono stati presi.
+<sup>2.</sup> Qualsiasi Membro deve indicare le conclusioni di queste revisioni nei rapporti sull’applicazione della presente convenzione, da presentare in virtù dell’articolo 22 della Costituzione dell’Organizzazione internazionale del Lavoro[^3] e menzionare quali provvedimenti sono stati presi.
 
 Tavola (allegata alla parte V)
 
@@ -450,7 +444,7 @@ Qualsiasi Membro, la cui legislazione protegge salariati può, nella misura nece
 
 <sup>1.</sup> Qualsiasi Membro la cui legislazione protegge salariati può, mediante una dichiarazione annessa alla ratificazione, escludere temporaneamente dall’applicazione della presente convenzione i salariati del settore agrario che non sono ancora protetti dalla sua legislazione, alla data di detta ratificazione.
 
-<sup>2.</sup> Qualsiasi Membro che fa una dichiarazione in applicazione del paragrafo precedente deve, nei rapporti sull’applicazione della presente convenzione da presentare in virtù dell’articolo 22 della Costituzione dell’Organizzazione internazionale del Lavoro[^5], indicare in quale misura ha soddisfatto e in quale misura intende soddisfare le disposizioni della convenzione, per quanto concerne i salariati del settore agrario, come anche qualsiasi progresso attuato nell’applicazione della convenzione a detti salariati oppure, se non vi sono mutamenti da segnalare, fornire ogni adeguata spiegazione.
+<sup>2.</sup> Qualsiasi Membro che fa una dichiarazione in applicazione del paragrafo precedente deve, nei rapporti sull’applicazione della presente convenzione da presentare in virtù dell’articolo 22 della Costituzione dell’Organizzazione internazionale del Lavoro[^4], indicare in quale misura ha soddisfatto e in quale misura intende soddisfare le disposizioni della convenzione, per quanto concerne i salariati del settore agrario, come anche qualsiasi progresso attuato nell’applicazione della convenzione a detti salariati oppure, se non vi sono mutamenti da segnalare, fornire ogni adeguata spiegazione.
 
 <sup>3.</sup> Qualsiasi Membro che ha fatto una dichiarazione in applicazione del paragrafo 1 del presente articolo deve aumentare il numero dei salariati protetti del settore agricolo nella misura e secondo il ritmo permessi dalle circostanze.
 
@@ -460,8 +454,8 @@ Qualsiasi Membro, la cui legislazione protegge salariati può, nella misura nece
 
 Qualsiasi Membro che ratifica la presente convenzione può, mediante una dichiarazione annessa alla ratificazione, escludere dall’applicazione della convenzione:
 
-- a) la gente di mare, compresi i marinai pescatori,
-- b) gli agenti pubblici,
+- a) la gente di mare, compresi i marinai pescatori;
+- b) gli agenti pubblici;
 
 qualora queste categorie siano protette mediante sistemi speciali che concedono, complessivamente, prestazioni almeno equivalenti a quelle previste nella presente convenzione.
 
@@ -479,9 +473,9 @@ Se una persona protetta può beneficiare, in virtù della legislazione nazionale
 
 Un Membro, se:
 
-- a) ha accettato gli obblighi della presente convenzione per quanto concerne le parti II, III e IV,
-- b) protegge un’aliquota della popolazione attiva che è di almeno di 10 unità più elevata dell’aliquota richiesta nell’articolo 9 paragrafo 1 alinea b), nell’articolo 16, paragrafo 1 alinea b), nell’articolo 22 paragrafo 1 alinea b), oppure soddisfa le disposizioni dell’articolo 9, paragrafo 1 alinea c), dell’articolo 16, paragrafo 1 alinea c) e dell’articolo 22, paragrafo 1 alinea c),
-- c) garantisce, per quanto concerne almeno due eventi coperti dalle parti II, III e IV, prestazioni di un ammontare corrispondente ad un’aliquota di almeno 5 unità più elevata delle aliquote indicate nella tavola allegata alla parte V,
+- a) ha accettato gli obblighi della presente convenzione per quanto concerne le parti II, III e IV;
+- b) protegge un’aliquota della popolazione attiva che è di almeno di 10 unità più elevata dell’aliquota richiesta nell’articolo 9 paragrafo 1 alinea b), nell’articolo 16, paragrafo 1 alinea b), nell’articolo 22 paragrafo 1 alinea b), oppure soddisfa le disposizioni dell’articolo 9, paragrafo 1 alinea c), dell’articolo 16, paragrafo 1 alinea c) e dell’articolo 22, paragrafo 1 alinea c);
+- c) garantisce, per quanto concerne almeno due eventi coperti dalle parti II, III e IV, prestazioni di un ammontare corrispondente ad un’aliquota di almeno 5 unità più elevata delle aliquote indicate nella tavola allegata alla parte V;
 
 può avvalersi delle disposizioni del paragrafo seguente.
 
@@ -492,18 +486,20 @@ Detto Membro può:
 - a) sostituire, per i fini dell’articolo 11, paragrafo 2, alinea b) e dell’articolo 24, paragrafo 2, alinea b), uno «stage» di 5 anni allo «stage» specificato di 3 anni;
 - b) determinare i beneficiari di prestazioni di superstite in un modo diverso da quello stabilito all’articolo 21, ma assicurante che il numero totale dei beneficiari non sia inferiore al numero che risulterebbe dall’applicazione dell’articolo 21.
 
-<sup>3.</sup> Qualsiasi Membro che si avvale delle disposizioni del paragrafo precedente deve indicare, nei rapporti sull’applicazione della presente convenzione da presentare in virtù dell’articolo 22 della Costituzione dell’organizzazione internazionale del Lavoro[^6], lo stato della sua legislazione e della sua prassi riguardanti i temi di cui a detto paragrafo e i progressi attuati per l’applicazione completa delle disposizioni convenzionali.
+<sup>3.</sup> Qualsiasi Membro che si avvale delle disposizioni del paragrafo precedente deve indicare, nei rapporti sull’applicazione della presente convenzione da presentare in virtù dell’articolo 22 della Costituzione dell’organizzazione internazionale del Lavoro[^5], lo stato della sua legislazione e della sua prassi riguardanti i temi di cui a detto paragrafo e i progressi attuati per l’applicazione completa delle disposizioni convenzionali.
 
 ###### Art. 42
 
-<sup>1.</sup> Un Membro, se
+<sup>1.</sup>
 
-- a) ha accettato gli obblighi della presente convenzione per quanto concerne le parti II, III e IV,
-- b) protegge un’aliquota della popolazione attiva di almeno 10 unità più elevata che l’aliquota richiesta nell’articolo 9, paragrafo 1, alinea b) nell’articolo 16, paragrafo 1, alinea b) e nell’articolo 22, paragrafo 1, alinea b), oppure soddisfa le disposizioni dell’articolo 9, paragrafo 1, alinea c), dell’articolo 16, paragrafo 1, alinea c), e dell’articolo 22, paragrafo 1, alinea c),
+Un Membro, se:
+
+- a) ha accettato gli obblighi della presente convenzione per quanto concerne le parti II, III e IV;
+- b) protegge un’aliquota della popolazione attiva di almeno 10 unità più elevata che l’aliquota richiesta nell’articolo 9, paragrafo 1, alinea b) nell’articolo 16, paragrafo 1, alinea b) e nell’articolo 22, paragrafo 1, alinea b), oppure soddisfa le disposizioni dell’articolo 9, paragrafo 1, alinea c), dell’articolo 16, paragrafo 1, alinea c), e dell’articolo 22, paragrafo 1, alinea c);
 
 può derogare a talune disposizioni delle parti II, III o IV, purché l’ammontare complessivo delle prestazioni fornite, secondo la parte di cui si tratta, sia almeno equivalente al 110 per cento dell’importo totale delle prestazioni che si otterrebbero applicando l’insieme delle disposizioni di detta parte.
 
-<sup>2.</sup> Qualsiasi Membro che ha ricorso a siffatte deroghe deve indicare, nei rapporti sull’applicazione della presente convenzione da presentare in virtù dell’articolo 22 della Costituzione dell’organizzazione internazionale del Lavoro[^7], lo stato della sua legislazione e della sua prassi, per quanto concerne i temi costituenti l’oggetto di siffatte deroghe e i progressi attuati per l’applicazione completa delle disposizioni convenzionali.
+<sup>2.</sup> Qualsiasi Membro che ha ricorso a siffatte deroghe deve indicare, nei rapporti sull’applicazione della presente convenzione da presentare in virtù dell’articolo 22 della Costituzione dell’organizzazione internazionale del Lavoro[^6], lo stato della sua legislazione e della sua prassi, per quanto concerne i temi costituenti l’oggetto di siffatte deroghe e i progressi attuati per l’applicazione completa delle disposizioni convenzionali.
 
 ###### Art. 43
 
@@ -528,7 +524,7 @@ L’accettazione degli obblighi della presente convenzione da parte di un Membro
 
 <sup>1.</sup>
 
-Conformemente alle disposizioni dell’articolo 75 della convenzione concernente la sicurezza sociale (norma minima)[^8], le parti seguenti di detta convenzione e le disposizioni corrispondenti nelle altre parti di detta convenzione cesseranno di essere applicabili a qualsiasi Membro che ratifica la presente convenzione, a contare dalla data in cui le disposizioni di questa convenzione, vincolano detto Membro, anche se non è in vigore una dichiarazione in applicazione dell’articolo 38:
+Conformemente alle disposizioni dell’articolo 75 della convenzione concernente la sicurezza sociale (norma minima)[^7], le parti seguenti di detta convenzione e le disposizioni corrispondenti nelle altre parti di detta convenzione cesseranno di essere applicabili a qualsiasi Membro che ratifica la presente convenzione, a contare dalla data in cui le disposizioni di questa convenzione, vincolano detto Membro, anche se non è in vigore una dichiarazione in applicazione dell’articolo 38:
 
 - a) parte IX, se il Membro ha accettato gli obblighi della parte II della presente convenzione;
 - b) parte V, se il Membro ha accettato gli obblighi della parte III della presente convenzione;
@@ -536,7 +532,7 @@ Conformemente alle disposizioni dell’articolo 75 della convenzione concernente
 
 <sup>2.</sup>
 
-A condizione che una dichiarazione in applicazione dell’articolo 38 non sia in vigore, l’accettazione degli obblighi della presente convenzione è considerata, ai fini dell’articolo 2 della convenzione concernente la sicurezza sociale (norme minime)[^9], come costituente l’accettazione degli obblighi delle parti seguenti e delle disposizioni corrispondenti nelle altre parti di detta convenzione:
+A condizione che una dichiarazione in applicazione dell’articolo 38 non sia in vigore, l’accettazione degli obblighi della presente convenzione è considerata, ai fini dell’articolo 2 della convenzione concernente la sicurezza sociale (norme minime)[^8], come costituente l’accettazione degli obblighi delle parti seguenti e delle disposizioni corrispondenti nelle altre parti di detta convenzione:
 
 - a) parte IX, se il Membro ha accettato gli obblighi della parte II della presente convenzione;
 - b) parte V, se il Membro ha accettato gli obblighi della parte III della presente convenzione;
@@ -574,7 +570,7 @@ Le ratificazioni formali della presente convenzione sono comunicate al Direttore
 
 ###### Art. 51
 
-Il Direttore generale dell’Ufficio internazionale del Lavoro comunicherà al Segretario generale delle Nazioni Unite, a scopo di registrazione, conformemente all’articolo 102 della Carta delle Nazioni Unite[^10], informazioni complete riguardo a ogni ratificazione e a ogni atto di disdetta, registrato conformemente agli articoli precedenti.
+Il Direttore generale dell’Ufficio internazionale del Lavoro comunicherà al Segretario generale delle Nazioni Unite, a scopo di registrazione, conformemente all’articolo 102 della Carta delle Nazioni Unite[^9], informazioni complete riguardo a ogni ratificazione e a ogni atto di disdetta, registrato conformemente agli articoli precedenti.
 
 ###### Art. 52
 
@@ -597,7 +593,7 @@ Il tenore francese e inglese del testo della presente convenzione fanno pariment
 
 Allegato
 
-# Classificazione internazionale tipo, per industrie,<br>di tutti i rami dell’attività economica
+# Classificazione internazionale tipo, per industrie, di tutti i rami dell’attività economica
 
 (Riveduta nel 1958)
 
@@ -660,62 +656,36 @@ Nomenclatura dei rami e delle categorie
 |  | Ramo 9. Attività non descritta adeguatamente: |
 | 90. | Attività non descritta adeguatamente |
 
-## Campo d’applicazione il 18 maggio 2006[^11]
+## Campo d’applicazione il 30 aprile 2025[^10]
 
-| Stati partecipanti | Ratifica<br>Dichiarazione di successione (S) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Dichiarazione di <br>successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Austria* <sup>a</sup> | 4 novembre | 1969 | 4 novembre | 1970 |
 | Barbados* <sup>b</sup> | 15 settembre | 1972 | 15 settembre | 1973 |
+| Belgio | 14 giugno | 2017 | 14 giugno | 2018 |
 | Bolivia* <sup>c</sup> | 31 gennaio | 1977 | 31 gennaio | 1978 |
 | Cipro<sup>d</sup> | 7 gennaio | 1969 | 7 gennaio | 1970 |
 | Ecuador* <sup>c</sup> | 5 aprile | 1978 | 5 aprile | 1979 |
-| Finlandia<sup>c</sup> | 13 gennaio | 1976 | 13 gennaio | 1977 |
-| Germania<sup>c</sup> | 15 gennaio | 1971 | 15 gennaio | 1972 |
-| Libia<sup>c</sup> | 19 giugno | 1975 | 19 giugno | 1976 |
-| Norvegia<sup>c</sup> | 1° novembre | 1968 | 1° novembre | 1969 |
-| Paesi Bassi<sup>c</sup> | 27 ottobre | 1969 | 27 ottobre | 1970 |
-| Repubblica Ceca<sup>a</sup> | 1° gennaio | 1993 S | 1° gennaio | 1993 |
-| Slovacchia<sup>a</sup> | 1° gennaio | 1993 S | 1° gennaio | 1993 |
-| Svezia<sup>c</sup> | 26 luglio | 1968 | 1° novembre | 1969 |
-| Svizzera<sup>c</sup> | 13 settembre | 1977 | 13 settembre | 1978 |
-| Uruguay<sup>c</sup> | 28 giugno | 1973 | 28 giugno | 1974 |
+| Finlandia <sup>c</sup> | 13 gennaio | 1976 | 13 gennaio | 1977 |
+| Germania <sup>c</sup> | 15 gennaio | 1971 | 15 gennaio | 1972 |
+| Libia <sup>c</sup> | 19 giugno | 1975 | 19 giugno | 1976 |
+| Norvegia <sup>c</sup> | 1° novembre | 1968 | 1° novembre | 1969 |
+| Paesi Bassi <sup>c</sup> | 27 ottobre | 1969 | 27 ottobre | 1970 |
+| Repubblica Ceca <sup>a</sup> | 1° gennaio | 1993 S | 1° gennaio | 1993 |
+| Slovacchia <sup>a</sup> | 1° gennaio | 1993 S | 1° gennaio | 1993 |
+| Svezia <sup>c</sup> | 26 luglio | 1968 | 1° novembre | 1969 |
+| Svizzera <sup>c</sup> | 13 settembre | 1977 | 13 settembre | 1978 |
+| Uruguay <sup>c</sup> | 28 giugno | 1973 | 28 giugno | 1974 |
 | Venezuela* <sup>c</sup> | 1° dicembre | 1983 | 1° dicembre | 1984 |
-| * | Riserve e dichiarazioni, vedi qui appresso. |  |  |  |
-| <sup>a</sup> | Questo Stato ha accettato gli obblighi di cui alla parte III della Conv. |  |  |  |
-| <sup>b</sup> | Questo Stato ha accettato gli obblighi di cui alle parti II e III della Conv. |  |  |  |
-| <sup>c</sup> | Questo Stato ha accettato gli obblighi di cui alle parti II a IV della Conv. |  |  |  |
-| <sup>d</sup> | Questo Stato ha accettato gli obblighi di cui alla parte IV della Conv. |  |  |  |
+| <sup>*</sup> Riserve e dichiarazioni.Le riserve e dichiarazioni non sono pubblicate nella RU. I testi, francese ed inglese, possono essere consultati sul sito Internet dell’ Organizzazione Internazionale del Lavoro: www.ilo.org > Français > Normes > Consulter les normes internationales du travail > NORMLEX, oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna<sup>a</sup> Questo Stato ha accettato gli obblighi di cui alla parte III della Conv.<sup>b</sup> Questo Stato ha accettato gli obblighi di cui alle parti II e III della Conv.<sup>c</sup> Questo Stato ha accettato gli obblighi di cui alle parti II a IV della Conv.<sup>d</sup> Questo Stato ha accettato gli obblighi di cui alla parte IV della Conv. |  |  |  |  |
 
-## Riserve e dichiarazioni
-
-Austria
-
-In virtù dell’articolo 39 paragrafo 1b), gli agenti della funzione pubblica sono esclusi dall’applicazione della convenzione.
-
-Barbados
-
-In applicazione dell’articolo 4 della convenzione, il governo dichiara che si riserva il beneficio della deroga temporanea, prevista nel paragrafo 2 dell’articolo 13, fintantoché non saranno state adottate misure adeguate in materia di rieducazione.
-
-Bolivia
-
-In virtù dell’articolo 4 paragrafo 1 della convenzione, il governo si riserva il beneficio delle deroghe temporanee di cui agli articoli 9 paragrafo 2, 13 paragrafo 2, 16 paragrafo 2 e 22 paragrafo 2. Il governo dichiara di prevalersi parimenti dell’esclusione temporanea prevista nell’articolo 38 paragrafo 1 della convenzione.
-
-Ecuador
-
-In virtù dell’articolo 4 paragrafo 1 della Convenzione, il governo si riserva il diritto alle deroghe temporanee, previsto all’articolo 9 paragrafo 2, all’articolo 13 paragrafo 2, all’articolo 16 paragrafo 2 e all’articolo 22 paragrafo 2. In virtù dell’articolo 38 paragrafo 1 della Convenzione, il governo dichiara di escludere temporaneamente dall’applicazione della Convenzione i salariati del settore agricolo.
-
-Venezuela
-
-Giusta l’articolo 4 paragrafo 1 della convenzione, il governo si riserva il beneficio di deroghe temporanee contemplate all’articolo 9 paragrafo 2, all’articolo 13 paragrafo 2, all’articolo 6 paragrafo 2 e all’articolo 22 paragrafo 2. In virtù dell’articolo 38 paragrafo 1 della convenzione, il governo dichiara di escludere temporaneamente dall’applicazione della convenzione i salariati agricoli.
-
-[^1]: Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della presente Raccolta.
-[^2]: Art. 1 cpv. 1 del DF del 23 giu. 1977 (RU 1978 1491).
+[^1]: Art. 1 cpv. 1 del DF del 23 giu. 1977 (RU 1978 1491).
+[^2]: RS 0.820.1
 [^3]: RS 0.820.1
 [^4]: RS 0.820.1
 [^5]: RS 0.820.1
 [^6]: RS 0.820.1
-[^7]: RS 0.820.1
+[^7]: RS 0.831.102
 [^8]: RS 0.831.102
-[^9]: RS 0.831.102
-[^10]: RS 0.120
-[^11]: Una versione del campo d'applicazione aggiornata è pubblicata sul sito iternet del DFAE (http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
+[^9]: RS 0.120
+[^10]: RU 1982 1820; 1985 308; 1987 1461; 1992 676; 2006 2985; 2025 274. Una versione aggiornata del campo d’applicazione è pubblicata sulla piattaforma di pubblicazione del diritto federale «Fedlex» all’indirizzo seguente: www.fedlex.admin.ch/it/treaty .
