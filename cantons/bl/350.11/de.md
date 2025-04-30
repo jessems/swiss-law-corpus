@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "350.11"
 title: "Verordnung zum Gebäudeversicherungsgesetz Basel-Landschaft"
 lang: "de"
-version: "2023-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/350.11/versions/3507/show_as_json"
+version: "2025-05-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/350.11/versions/4259/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2721"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Gebäudeversicherungsgesetz Basel-Landschaft
 
 (GVV BL)
 
-Vom 10.01.2023 (Stand 01.01.2023)
+Vom 10.01.2023 (Stand 01.05.2025)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -242,9 +242,13 @@ beschliesst:
 
 <sup>3</sup> Als Investitionsmehrwert gilt der Mehrwert, den ein Gebäude nach Abzug seiner Wertminderung durch eine Investition gegebenenfalls erhält. Investitionen für Renovation und Unterhalt haben keine Investitionsmehrwerte zur Folge.
 
+###### § 32a \* Meldungen an das Amt für Militär und Bevölkerungsschutz (AMB)
+
+<sup>1</sup> Die Meldung von Daten an das Amt für Militär und Bevölkerungsschutz richtet sich nach § 23a der Verordnung zum Zivilschutzgesetz im Kanton Basel-Landschaft vom 31. Mai 2022[^6].
+
 ###### § 33 Meldungen des kantonalen Gebäude- und Wohnungsregisters (§9 Abs. 2 GVG BL)
 
-<sup>1</sup> Die BGV lässt sich vom kantonalen Gebäude- und Wohnungsregister (kGWR) die Daten gemäss Anhang IV der Verordnung über das kantonale Gebäude- und Wohnungsregister (VkGWR) vom 26. Oktober 2021[^6] systematisch melden.
+<sup>1</sup> Die BGV lässt sich vom kantonalen Gebäude- und Wohnungsregister (kGWR) die Daten gemäss Anhang IV der Verordnung über das kantonale Gebäude- und Wohnungsregister (VkGWR) vom 26. Oktober 2021[^7] systematisch melden.
 
 ###### § 34 Meldungen der Kinder- und Erwachsenenschutzbehörden (§ 9 Abs. 3 GVG BL)
 
@@ -308,16 +312,19 @@ GS 2023.003
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | 10.01.2023 | 01.01.2023 | Erlass | Erstfassung | GS 2023.003 |
+| 01.04.2025 | 01.05.2025 | § 32a | eingefügt | GS 2025.014 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 10.01.2023 | 01.01.2023 | Erstfassung | GS 2023.003 |
+| § 32a | 01.04.2025 | 01.05.2025 | eingefügt | GS 2025.014 |
 
 [^1]: SGS 100
 [^2]: SGS 350
 [^3]: SR 814.680
 [^4]: SGS 111.12
 [^5]: SGS 331
-[^6]: SGS 111.12
+[^6]: SGS 732.11
+[^7]: SGS 111.12
