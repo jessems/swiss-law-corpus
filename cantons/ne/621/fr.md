@@ -3,543 +3,328 @@ jurisdiction: "NE"
 number: "621"
 title: "Loi sur la Banque cantonale neuchâteloise"
 lang: "fr"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/235018/fr"
+version: "2025-05-01"
+source: "https://rsn.ne.ch/DATA/program/books/rsne/htm/621.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10500"
-format: "pdf"
+format: "portal-html"
 ---
 
-621
-28
-septembre
-1998
+28 septembre 1998
 
-Loi
-sur la Banque cantonale neuchâteloise (LBCN)1)
+Loi<br>sur la Banque cantonale neuchâteloise (LBCN)[^1]
 
-Etat au
-1er janvier 2023
+[^2]
+
+Etat au<br>1<sup>er</sup> mai 2025
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
+
 sur la proposition du Conseil d'Etat, du 12 août 1998,
+
 décrète:
 
-CHAPITRE PREMIER
-Dispositions générales
-But
+# Chapitre premier Dispositions générales
 
-Article premier La Banque cantonale neuchâteloise (ci-après: la banque) a
-pour but de contribuer au développement économique et social du canton en
-offrant, dans l'intérêt général, les services d'une banque universelle.
+###### Article premier But
 
-Statut
+La Banque cantonale neuchâteloise (ci-après: la banque) a pour but de contribuer au développement économique et social du canton en offrant, dans l'intérêt général, les services d'une banque universelle.
 
-Art. 2 1La banque est un établissement de droit public, indépendant de l'Etat
-et doté de la personnalité juridique.
-2
+###### Art. 2 Statut
 
-Sa durée est indéterminée.
+<sup>1</sup> La banque est un établissement de droit public, indépendant de l'Etat et doté de la personnalité juridique.
 
-Siège
+<sup>2</sup> Sa durée est indéterminée.
 
-Art. 3
+###### Art. 3 Siège
 
-1
+<sup>1</sup> La banque a son siège à Neuchâtel.
 
-La banque a son siège à Neuchâtel.
+<sup>2</sup> Elle peut avoir des succursales et des agences.
 
-2
+###### Art. 4[^3] Garantie de l'Etat
 
-Elle peut avoir des succursales et des agences.
+L'Etat garantit les engagements de la banque.
 
-Garantie de l'Etat
+<sup>2</sup> La banque rémunère cette garantie en versant annuellement à l'Etat un montant de 0,5 pour-cent de ses fonds propres exigibles au sens de la législation fédérale sur les banques, sans tenir compte du privilège des banques cantonales.
 
-Art. 42) L'Etat garantit les engagements de la banque.
-2
+<sup>3</sup> Lorsque l'excédent de fonds propres disponibles dépasse de plus de 20 pour cent les fonds propres nécessaires, la rémunération est réduite en proportion, mais au maximum de 40 pour-cent.
 
-La banque rémunère cette garantie en versant annuellement à l'Etat un montant
-de 0,5 pour-cent de ses fonds propres exigibles au sens de la législation fédérale
-sur les banques, sans tenir compte du privilège des banques cantonales.
-3
+<sup>4</sup> Les modalités de calcul de cette réduction sont fixées par le Conseil d'Etat, après consultation du conseil d'administration.
 
-Lorsque l'excédent de fonds propres disponibles dépasse de plus de 20 pour
-cent les fonds propres nécessaires, la rémunération est réduite en proportion,
-mais au maximum de 40 pour-cent.
-4
+###### Art. 5[^4] Surveillance
 
-Les modalités de calcul de cette réduction sont fixées par le Conseil d'Etat,
-après consultation du conseil d'administration.
-Surveillance
+<sup>1</sup> La banque est soumise à la surveillance intégrale de l’autorité fédérale de surveillance des marchés financiers (ci-après: la FINMA).
 
-Art. 53) 1La banque est soumise à la surveillance intégrale de l’autorité fédérale
-de surveillance des marchés financiers (ci-après: la FINMA).
-2
+<sup>2</sup> Le Conseil d'Etat assiste la FINMA dans l'exécution de ses décisions.
 
-Le Conseil d'Etat assiste la FINMA dans l'exécution de ses décisions.
+###### Art. 6 Féminisation des titres et des fonctions
 
-1)
+Les titres et fonctions cités dans la présente loi s'entendent aussi bien au féminin qu'au masculin.
 
-Teneur selon L du 30 mai 2006 (FO 2006 N° 42)
-FO 1998 No 80
-2) Teneur selon L du 30 mai 2006 (FO 2006 N° 42) et L du 7 décembre 2010 (FO 2010 N° 50)
-3) Teneur selon L du 30 mai 2006 (FO 2006 N° 42) et L du 7 décembre 2022 (FO 2022 N° 51)
-avec effet au 1er janvier 2023
+# CHAPITRE 2 Dispositions financières
 
-1
+###### Art. 7[^5] Capital de dotation
 
-621
-Féminisation des
-titres et des
-fonctions
+<sup>1</sup> La banque est dotée d'un capital de 100 millions de francs mis à sa disposition par l'Etat.
 
-Art. 6 Les titres et fonctions cités dans la présente loi s'entendent aussi bien
-au féminin qu'au masculin.
+<sup>2</sup> L'augmentation du capital de dotation est du ressort du Grand Conseil.
 
-CHAPITRE 2
-Dispositions financières
-Capital de dotation Art. 74)
+<sup>3</sup> Les modalités de calcul de la rémunération du capital de dotation en faveur de l'Etat sont fixées par le Conseil d'Etat, après consultation du Conseil d'administration.
 
-1
+###### Art. 8 Bons de participation
 
-La banque est dotée d'un capital de 100 millions de francs mis à sa
-disposition par l'Etat.
-2
+<sup>1</sup> La banque peut émettre des bons de participation, dont les détenteurs ne bénéficient que de droits patrimoniaux et n'interviennent pas dans la gestion.
 
-L'augmentation du capital de dotation est du ressort du Grand Conseil.
+<sup>2</sup> Une telle émission doit obtenir l'accord du Conseil d'Etat qui en ratifiera les modalités.
 
-3
+<sup>3</sup> Les bons de participation émis par la banque, avec les droits patrimoniaux qui s'y rattachent, ne sont pas couverts par la garantie de l'Etat.
 
-Les modalités de calcul de la rémunération du capital de dotation en faveur de
-l'Etat sont fixées par le Conseil d'Etat, après consultation du Conseil
-d'administration.
-Bons de
-participation
+###### Art. 9 Exonération d'impôts
 
-Art. 8 1La banque peut émettre des bons de participation, dont les détenteurs
-ne bénéficient que de droits patrimoniaux et n'interviennent pas dans la gestion.
-2
+La banque est exonérée de l'impôt cantonal direct, y compris l'impôt complémentaire sur les immeubles, et de l'impôt communal direct.
 
-Une telle émission doit obtenir l'accord du Conseil d'Etat qui en ratifiera les
-modalités.
-3
+###### Art. 10[^6] Comptes annuels
 
-Les bons de participation émis par la banque, avec les droits patrimoniaux qui
-s'y rattachent, ne sont pas couverts par la garantie de l'Etat.
-Exonération
-d'impôts
+<sup>1</sup> Les comptes de la banque sont tenus conformément aux prescriptions de la loi fédérale sur les banques et les caisses d'épargne, du 8 novembre 1934[^7] (RS 952.0; ci-après: la loi sur les banques).
 
-Art. 9 La banque est exonérée de l'impôt cantonal direct, y compris l'impôt
-complémentaire sur les immeubles, et de l'impôt communal direct.
+<sup>2</sup> Ils sont clos annuellement et soumis pour approbation au Conseil d'Etat accompagnés du rapport de gestion du conseil d'administration.
 
-Comptes annuels
+<sup>3</sup> Le Conseil d'Etat en donne décharge au conseil d'administration.
 
-Art. 105) 1Les comptes de la banque sont tenus conformément aux
-prescriptions de la loi fédérale sur les banques et les caisses d'épargne, du 8
-novembre 19346) (RS 952.0; ci-après: la loi sur les banques).
-2
+###### Art. 11 Répartition du bénéfice
 
-Ils sont clos annuellement et soumis pour approbation au Conseil d'Etat
-accompagnés du rapport de gestion du conseil d'administration.
-3
+<sup>1</sup> Le bénéfice net de la banque sert en premier lieu à payer l'intérêt du capital de dotation dû à l'Etat, ainsi que, le cas échéant, le dividende attribué aux détenteurs des bons de participation.
 
-Le Conseil d'Etat en donne décharge au conseil d'administration.
+<sup>2</sup> La banque prélève ensuite 40% du solde pour son fonds de réserve ordinaire.
 
-Répartition du
-bénéfice
+<sup>3</sup> Le reste du bénéfice est attribué à l'Etat.
 
-Art. 11 1Le bénéfice net de la banque sert en premier lieu à payer l'intérêt du
-capital de dotation dû à l'Etat, ainsi que, le cas échéant, le dividende attribué
-aux détenteurs des bons de participation.
-2
+# CHAPITRE 3 Gestion de la banque
 
-La banque prélève ensuite 40% du solde pour son fonds de réserve ordinaire.
+###### Art. 12 En général
 
-3
+<sup>1</sup> La banque est gérée selon les principes de l'économie bancaire.
 
-Le reste du bénéfice est attribué à l'Etat.
+<sup>2</sup> Elle exerce son activité en toute indépendance.
 
-CHAPITRE 3
-Gestion de la banque
-En général
+###### Art. 13 Principes
 
-Art. 12
+<sup>1</sup> La banque exerce et développe son activité en veillant à maintenir une répartition appropriée des risques.
 
-1
+<sup>2</sup> Il lui est interdit de traiter pour son propre compte des affaires à caractère purement spéculatif.
 
-La banque est gérée selon les principes de l'économie bancaire.
+<sup>3</sup> Elle voue la même attention à toutes les demandes de crédit qui lui sont soumises, quel qu'en soit le montant. Elle prend aussi en compte les dimensions culturelles, sociales et écologiques des projets.
 
-2
+<sup>4</sup> Elle facilite l'accès à ses prestations, notamment en maintenant des guichets dans ses principaux points bancaires.
 
-Elle exerce son activité en toute indépendance.
+###### Art. 14 Domaines d'activité
 
-Principes
+<sup>1</sup> La banque exerce normalement son activité dans le canton.
 
-4)
-5)
-6)
+<sup>2</sup> Elle ne consent en principe des crédits qu'à des personnes ayant un domicile, un siège ou un établissement dans le canton. Des exceptions à ce principe peuvent être faites en faveur de personnes domiciliées hors du canton, en Suisse ou à l'étranger, dans l'intérêt de l'économie neuchâteloise. Ces exceptions ne doivent pas porter préjudice aux demandes de crédits provenant du canton.
 
-2
+<sup>3</sup> La banque concourt au service de la trésorerie de l'Etat et des communes.
 
-Teneur selon L du 26 mai 2010 (FO 2010 N° 22) et L du 7 décembre 2010 (FO 2010 N° 50)
-Teneur selon L du 30 mai 2006 (FO 2006 N° 42)
-RS 952.0
+<sup>4</sup> Elle collabore avec les autres banques cantonales et les institutions communes des banques pour atteindre ses buts.
 
-621
-Art. 13 1La banque exerce et développe son activité en veillant à maintenir une
-répartition appropriée des risques.
-2
+<sup>5</sup> Elle peut participer au capital de sociétés financières, commerciales ou industrielles qui déploient leurs activités en Suisse ou à l'étranger.
 
-Il lui est interdit de traiter pour son propre compte des affaires à caractère
-purement spéculatif.
-3
+# CHAPITRE 4 Organisation
 
-Elle voue la même attention à toutes les demandes de crédit qui lui sont
-soumises, quel qu'en soit le montant. Elle prend aussi en compte les dimensions
-culturelles, sociales et écologiques des projets.
-4
+## Section 1: Organes de la banque
 
-Elle facilite l'accès à ses prestations, notamment en maintenant des guichets
-dans ses principaux points bancaires.
-Domaines
-d'activité
+###### Art. 15[^8] Enumération
 
-Art. 14
+Les organes de la banque sont:
 
-1
+- a) le conseil d'administration;
+- b) le comité de banque;
+- c) la direction;
+- d) *abrogée*;
+- e) *abrogée*.
 
-La banque exerce normalement son activité dans le canton.
+###### Art. 16[^9] Conseil d'administration – a) composition
 
-2
+<sup>1</sup> Le conseil d'administration se compose d'un président et de six administrateurs nommés par le Conseil d'Etat au début de chaque période administrative.
 
-Elle ne consent en principe des crédits qu'à des personnes ayant un domicile,
-un siège ou un établissement dans le canton. Des exceptions à ce principe
-peuvent être faites en faveur de personnes domiciliées hors du canton, en
-Suisse ou à l'étranger, dans l'intérêt de l'économie neuchâteloise. Ces
-exceptions ne doivent pas porter préjudice aux demandes de crédits provenant
-du canton.
-3
+<sup>2</sup> Son président et ses membres sont immédiatement rééligibles. La durée totale des mandats est limitée à douze années consécutives.
 
-La banque concourt au service de la trésorerie de l'Etat et des communes.
+<sup>3</sup> Les membres du Conseil d’administration doivent disposer des compétences requises pour exercer leur mandat.
 
-4
+<sup>4</sup> La composition du Conseil d’administration est représentative de la population, notamment quant à l’âge et au genre.
 
-Elle collabore avec les autres banques cantonales et les institutions communes
-des banques pour atteindre ses buts.
-5
+###### Art. 17[^10] b) compétences
 
-Elle peut participer au capital de sociétés financières, commerciales ou
-industrielles qui déploient leurs activités en Suisse ou à l'étranger.
+<sup>1</sup> Le conseil d'administration est l'organe supérieur de la banque. Il en assure la surveillance et le contrôle.
 
-CHAPITRE 4
-Organisation
-Section 1: Organes de la banque
-Enumération
+<sup>2</sup> Il définit la politique de la banque, ainsi que son champ d'activité, et dispose de tous les pouvoirs que le droit fédéral ou le droit cantonal ne réservent pas à un autre organe ou à une autre autorité, ou qu'il n'a pas lui-même délégués à un autre organe.
 
-Art. 157) Les organes de la banque sont:
-a) le conseil d'administration;
-b) le comité de banque;
-c) la direction;
-d) abrogée;
-e) abrogée.
+<sup>3</sup> Il nomme:
 
-Conseil
-d'administration
-a) composition
+  *–* son vice-président;
 
-Art. 168) 1Le conseil d'administration se compose d'un président et de six
-administrateurs nommés par le Conseil d'Etat au début de chaque période
-administrative.
-2
+  *–* les membres du comité de banque;
 
-Son président et ses membres sont immédiatement rééligibles. L'âge limite est
-fixé à 70 ans.
-Les membres du Conseil d’administration doivent disposer des compétences
-requises pour exercer leur mandat.
-3
+- le directeur général et les membres de la direction;
+- le chef de la révision interne;
+- les fondés de pouvoir.
 
-b) compétences
+<sup>4</sup> Il choisit l'organe de révision externe au sens de la loi sur les banques. Lorsqu’il en change, il soumet son choix à l’approbation de la FINMA.
 
-7)
+<sup>5</sup> Il détermine l'organisation de la banque et décide l'ouverture et la fermeture des succursales et des agences.
 
-8)
+<sup>6</sup> Il règle les devoirs et les attributions du comité de banque, de la direction, de la révision interne, des succursales et des agences. Il fixe les conditions de travail et de salaire des employés.
 
-Teneur selon L du 30 mai 2006 (FO 2006 N° 42) et L du 7 décembre 2022 (FO 2022 N° 51)
-avec effet au 1er janvier 2023
-Teneur selon L du 30 mai 2006 (FO 2006 N° 42)
+<sup>7</sup> Il édicte les règlements nécessaires.
 
-3
+<sup>8</sup> Il soumet au Conseil d’Etat le règlement général d’organisation de la banque avant de le transmettre pour ratification à la FINMA.
 
-621
-Art. 179) 1Le conseil d'administration est l'organe supérieur de la banque. Il en
-assure la surveillance et le contrôle.
-2
+<sup>9</sup> Il peut confier des tâches particulières à certains de ses membres.
 
-Il définit la politique de la banque, ainsi que son champ d'activité, et dispose de
-tous les pouvoirs que le droit fédéral ou le droit cantonal ne réservent pas à un
-autre organe ou à une autre autorité, ou qu'il n'a pas lui-même délégués à un
-autre organe.
-3
+###### Art. 18 c) délibérations
 
-Il nomme:
+<sup>1</sup> Le conseil d'administration se réunit aussi souvent que les affaires l'exigent.
 
-–
-–
-–
-–
-–
+<sup>2</sup> Il délibère valablement en présence de quatre de ses membres au moins.
 
-son vice-président;
-les membres du comité de banque;
-le directeur général et les membres de la direction;
-le chef de la révision interne;
-les fondés de pouvoir.
+<sup>3</sup> Il prend ses décisions à la majorité des membres présents. En cas d'égalité des voix, celle du président est prépondérante.
 
-Il choisit l'organe de révision externe au sens de la loi sur les banques. Lorsqu’il
-en change, il soumet son choix à l’approbation de la FINMA.
-4
+<sup>4</sup> Le conseil d'administration tient un procès-verbal de ses décisions.
 
-5
+###### Art. 19 d) rémunération
 
-Il détermine l'organisation de la banque et décide l'ouverture et la fermeture des
-succursales et des agences.
-6
+<sup>1</sup> La rémunération des membres du conseil d'administration est fixée par le conseil lui-même.
 
-Il règle les devoirs et les attributions du comité de banque, de la direction, de la
-révision interne, des succursales et des agences. Il fixe les conditions de travail
-et de salaire des employés.
-7
+<sup>2</sup> Une rémunération spéciale peut être accordée pour l'accomplissement de tâches particulières.
 
-Il édicte les règlements nécessaires.
+###### Art. 20[^11] e) actes soumis à la ratification du Conseil d'Etat
 
-Il soumet au Conseil d’Etat le règlement général d’organisation de la banque
-avant de le transmettre pour ratification à la FINMA.
-8
+Sont soumis à la ratification du Conseil d'Etat:
 
-9
+- a) la nomination du directeur général;
+- b) abrogée*;
+- c) la rémunération des membres du conseil d'administration.
 
-Il peut confier des tâches particulières à certains de ses membres.
+###### Art. 21[^12] Comité de banque
 
-c) délibérations
+<sup>1</sup> Le comité de banque se compose du président, du vice-président et d'un autre membre du conseil d'administration.
 
-Art. 18 1Le conseil d'administration se réunit aussi souvent que les affaires
-l'exigent.
-2
+<sup>2</sup> Il dispose des compétences de crédits et d’investissements définies dans le règlement d’attribution des compétences et de celles que le conseil d’administration lui a déléguées.
 
-Il délibère valablement en présence de quatre de ses membres au moins.
+<sup>3</sup> Il préavise les affaires de crédit qui sont du ressort du conseil d'administration.
 
-3
+###### Art. 22 Direction
 
-Il prend ses décisions à la majorité des membres présents. En cas d'égalité des
-voix, celle du président est prépondérante.
-4
+<sup>1</sup> La direction est composée du directeur général et des autres membres de la direction.
 
-Le conseil d'administration tient un procès-verbal de ses décisions.
+<sup>2</sup> Elle gère les affaires de la banque conformément à la présente loi et à ses dispositions d'exécution, aux règlements de la banque et aux décisions du conseil d'administration et du comité de banque.
 
-d) rémunération
+<sup>3</sup> Le directeur général ou son remplaçant prend part aux séances du conseil d'administration et du comité de banque avec voix consultative.
 
-Art. 19 1La rémunération des membres du conseil d'administration est fixée
-par le conseil lui-même.
-2
+###### Art. 23[^13] Révision interne
 
-Une rémunération spéciale peut être accordée pour l'accomplissement de
-tâches particulières.
-e) actes soumis à Art. 2010) Sont soumis à la ratification du Conseil d'Etat:
-la ratification du
-Conseil d'Etat
-a) la nomination du directeur général;
+<sup>1</sup> La révision interne se compose d’un ou plusieurs réviseurs et du personnel nécessaire. Elle est dirigée par un-e spécialiste de la révision.
 
-b) abrogée;
-c) la rémunération des membres du conseil d'administration.
-Comité de banque
+<sup>2</sup> Elle contrôle la gestion de la banque et en fait rapport au conseil d'administration et à l’organe de révision externe.
 
-9)
+<sup>3</sup> Elle est indépendante de la direction.
 
-Teneur selon L du 30 mai 2006 (FO 2006 N° 42) et L du 7 décembre 2022 (FO 2022 N° 51)
-avec effet au 1er janvier 2023
-10) Teneur selon L du 30 mai 2006 (FO 2006 N° 42)
+<sup>4</sup> Ses attributions et son organisation sont déterminées par le conseil d’administration.
 
-4
+###### Art. 24 à 26[^14]
 
-621
-Art. 2111) 1Le comité de banque se compose du président, du vice-président et
-d'un autre membre du conseil d'administration.
-Il dispose des compétences de crédits et d’investissements définies dans le
-règlement d’attribution des compétences et de celles que le conseil
-d’administration lui a déléguées.
-2
+###### Art. 27[^15] Organe de révision
 
-3
+<sup>1</sup> L'organe de révision externe accomplit les tâches que lui réservent les dispositions de la loi sur les banques.
 
-Il préavise les affaires de crédit qui sont du ressort du conseil d'administration.
+<sup>2</sup> Le Conseil d'Etat et le conseil d'administration peuvent le charger de vérifications complémentaires.
 
-Direction
+## Section 2: Personnel
 
-Art. 22 1La direction est composée du directeur général et des autres membres
-de la direction.
-2
+###### Art. 28 Principe
 
-Elle gère les affaires de la banque conformément à la présente loi et à ses
-dispositions d'exécution, aux règlements de la banque et aux décisions du
-conseil d'administration et du comité de banque.
-3
+Les relations entre la banque et son personnel sont régies par le droit privé.
 
-Le directeur général ou son remplaçant prend part aux séances du conseil
-d'administration et du comité de banque avec voix consultative.
-Révision interne
+###### Art. 29 Statut général
 
-Art. 2312) 1La révision interne se compose d’un ou plusieurs réviseurs et du
-personnel nécessaire. Elle est dirigée par un-e spécialiste de la révision.
-2
+Les conditions de travail et de salaire font l'objet d'un règlement édicté par le conseil d'administration après consultation des représentants du personnel.
 
-Elle contrôle la gestion de la banque et en fait rapport au conseil
-d'administration et à l’organe de révision externe.
-3
+## Section 3: Autres dispositions
 
-Elle est indépendante de la direction.
+###### Art. 30 Pouvoirs de représentation
 
-4
+La banque est engagée à l'égard des tiers par les personnes auxquelles le conseil d'administration confère le droit de signer en son nom.
 
-Ses attributions et son organisation sont déterminées par le conseil
-d’administration.
-Art. 24 à 2613)
-Organe de révision Art. 2714)
+###### Art. 31 Devoir de discrétion
 
-1
+<sup>1</sup> Toutes les personnes qui, en raison de leurs fonctions ou de leur emploi, ont connaissance des affaires de la banque sont liées par le secret de fonction et le secret bancaire.
 
-L'organe de révision externe accomplit les tâches que lui réservent
-les dispositions de la loi sur les banques.
-2
+<sup>2</sup> Cette obligation n'expire pas avec la durée des fonctions ou de l'emploi à la banque.
 
-Le Conseil d'Etat et le conseil d'administration peuvent le charger de
-vérifications complémentaires.
+###### Art. 32[^16] Incompatibilités
 
-Section 2: Personnel
-Principe
+<sup>1</sup> Les membres du conseil d'administration, du comité de banque, de la direction et de la révision interne ne peuvent faire partie des organes ou du personnel d'autres établissements actifs dans le domaine financier ou soumis à la surveillance de la FINMA, sans l'autorisation du conseil d'administration.
 
-Art. 28 Les relations entre la banque et son personnel sont régies par le droit
-privé.
+<sup>2</sup> L'acceptation de mandats d'administrateur de sociétés doit faire l'objet d'une information au conseil d'administration.
 
-Statut général
+<sup>3</sup> Ce dernier saisit le Conseil d'Etat s'il estime qu'il y a un conflit d'intérêt potentiel ou avéré.
 
-Art. 29 Les conditions de travail et de salaire font l'objet d'un règlement édicté
-par le conseil d'administration après consultation des représentants du
-personnel.
+###### Art. 33[^17] Inhabilité
 
-Section 3: Autres dispositions
-Pouvoirs de
-représentation
-11)
+Les membres des organes de la banque ne peuvent assister à une discussion ni prendre part à une décision:
 
-Teneur selon L du 30 mai 2006 (FO 2006 N° 42)
-Teneur selon L du 30 mai 2006 (FO 2006 N° 42) et L du 7 décembre 2022 (FO 2022 N° 51)
-avec effet au 1er janvier 2023
-13) Abrogés par L du 7 décembre 2022 (FO 2022 N° 51) avec effet au 1 er janvier 2023
-14) Teneur selon L du 30 mai 2006 (FO 2006 N° 42)
-12)
+- a) qui les concerne directement ou indirectement, à titre personnel, comme organe d'une personne morale ou comme membre de l'organe exécutif d'une collectivité publique;
+- b) qui concerne leur conjoint, même divorcé, leur partenaire enregistré au sens de la loi fédérale ou cantonale sur le partenariat, même après dissolution ou radiation du partenariat, l’un de leurs parents ou alliés jusqu’au troisième degré inclusivement;
+- c) qui concerne une personne dont ils sont les représentants légaux, les associés ou les mandataires.
 
-5
+###### Art. 34[^18] Responsabilité
 
-621
-Art. 30 La banque est engagée à l'égard des tiers par les personnes
-auxquelles le conseil d'administration confère le droit de signer en son nom.
-Devoir de
-discrétion
+<sup>1</sup> La banque est responsable des actes illicites commis par ses organes, par ses employés et par ses mandataires dans l'exercice de leurs fonctions.
 
-Art. 31 1Toutes les personnes qui, en raison de leurs fonctions ou de leur
-emploi, ont connaissance des affaires de la banque sont liées par le secret de
-fonction et le secret bancaire.
-2
+<sup>2</sup> Elle a une action récursoire contre les personnes qui ont causé le dommage intentionnellement ou par négligence grave.
 
-Cette obligation n'expire pas avec la durée des fonctions ou de l'emploi à la
-banque.
-Incompatibilités
+<sup>3</sup> La responsabilité de l'organe de révision externe est régie par la loi sur les banques.
 
-Art. 3215) 1Les membres du conseil d'administration, du comité de banque, de
-la direction et de la révision interne ne peuvent faire partie des organes ou du
-personnel d'autres établissements actifs dans le domaine financier ou soumis à
-la surveillance de la FINMA, sans l'autorisation du conseil d'administration.
-2
+# CHAPITRE 5 Dispositions finales
 
-L'acceptation de mandats d'administrateur de sociétés doit faire l'objet d'une
-information au conseil d'administration.
-3
-
-Ce dernier saisit le Conseil d'Etat s'il estime qu'il y a un conflit d'intérêt potentiel
-ou avéré.
-Inhabilité
-
-Art. 3316) Les membres des organes de la banque ne peuvent assister à une
-discussion ni prendre part à une décision:
-a) qui les concerne directement ou indirectement, à titre personnel, comme
-organe d'une personne morale ou comme membre de l'organe exécutif d'une
-collectivité publique;
-b) qui concerne leur conjoint, même divorcé, leur partenaire enregistré au sens
-de la loi fédérale ou cantonale sur le partenariat, même après dissolution ou
-radiation du partenariat, l’un de leurs parents ou alliés jusqu’au troisième
-degré inclusivement;
-c) qui concerne une personne dont ils sont les représentants légaux, les
-associés ou les mandataires.
-
-Responsabilité
-
-Art. 3417) 1La banque est responsable des actes illicites commis par ses
-organes, par ses employés et par ses mandataires dans l'exercice de leurs
-fonctions.
-2
-
-Elle a une action récursoire contre les personnes qui ont causé le dommage
-intentionnellement ou par négligence grave.
-3
-
-La responsabilité de l'organe de révision externe est régie par la loi sur les
-banques.
-
-CHAPITRE 5
-Dispositions finales
-Abrogation du droit Art. 35
-antérieur
-
-15)
+###### Art. 35 Abrogation du droit antérieur
 
 Sont abrogées:
 
-Teneur selon L du 30 mai 2006 (FO 2006 N° 42) et L du 7 décembre 2022 (FO 2022 N° 51)
-avec effet au 1er janvier 2023
-16) Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
-17) Teneur selon L du 30 mai 2006 (FO 2006 N° 42)
+- a) la loi sur la Banque cantonale neuchâteloise, du 15 mars 1938[^19];
+- b) la loi portant révision de la loi sur la Banque cantonale neuchâteloise, du 20 octobre 1980[^20];
+- c) la loi portant révision de la loi sur la Banque cantonale neuchâteloise, du 21 décembre 1959[^21];
+- d) la loi déléguant au Conseil d'Etat la compétence d'augmenter le capital de dotation de la Banque cantonale neuchâteloise, du 31 janvier 1994[^22].
 
-6
+###### Art. 36 Promulgation
 
-621
-a) la loi sur la Banque cantonale neuchâteloise, du 15 mars 193818);
-b) la loi portant révision de la loi sur la Banque cantonale neuchâteloise, du 20
-octobre 198019);
-c) la loi portant révision de la loi sur la Banque cantonale neuchâteloise, du 21
-décembre 195920);
-d) la loi déléguant au Conseil d'Etat la compétence d'augmenter le capital de
-dotation de la Banque cantonale neuchâteloise, du 31 janvier 199421).
-Promulgation
+<sup>1</sup> La présente loi est soumise au référendum facultatif.
 
-Art. 36
-
-1
-
-La présente loi est soumise au référendum facultatif.
-
-2
-
-Le Conseil d'Etat pourvoit, s'il y a lieu, à sa promulgation et à son exécution. Il
-fixe la date de son entrée en vigueur.
+<sup>2</sup> Le Conseil d'Etat pourvoit, s'il y a lieu, à sa promulgation et à son exécution. Il fixe la date de son entrée en vigueur.
 
 Loi promulguée le 7 décembre 1998.
-L'entrée en vigueur est fixée avec effet au 1er janvier 1999.
 
-18)
+L'entrée en vigueur est fixée avec effet au 1<sup>er</sup> janvier 1999.
 
-RLN I 685
-RLN VII 839
-20) RLN II 817
-21) FO 1994 No 12
-19)
-
-7
+[^1]: Teneur selon L du 30 mai 2006 (FO 2006 N° 42)
+[^2]: FO 1998 No 80
+[^3]: Teneur selon L du 30 mai 2006 (FO 2006 N° 42) et L du 7 décembre 2010 (FO 2010 N° 50)
+[^4]: Teneur selon L du 30 mai 2006 (FO 2006 N° 42) et L du 7 décembre 2022 (FO 2022 N° 51) avec effet au 1<sup>er</sup> janvier 2023
+[^5]: Teneur selon L du 26 mai 2010 (FO 2010 N° 22) et L du 7 décembre 2010 (FO 2010 N° 50)
+[^6]: Teneur selon L du 30 mai 2006 (FO 2006 N° 42)
+[^7]: RS 952.0
+[^8]: Teneur selon L du 30 mai 2006 (FO 2006 N° 42) et L du 7 décembre 2022 (FO 2022 N° 51) avec effet au 1<sup>er</sup> janvier 2023
+[^9]: Teneur selon L du 30 mai 2006 (FO 2006 N° 42) et L du 18 février 2025 (FO 2025 N° 10) avec effet au 1<sup>er</sup> mai 2025
+[^10]: Teneur selon L du 30 mai 2006 (FO 2006 N° 42) et L du 7 décembre 2022 (FO 2022 N° 51) avec effet au 1<sup>er</sup> janvier 2023
+[^11]: Teneur selon L du 30 mai 2006 (FO 2006 N° 42)
+[^12]: Teneur selon L du 30 mai 2006 (FO 2006 N° 42)
+[^13]: Teneur selon L du 30 mai 2006 (FO 2006 N° 42) et L du 7 décembre 2022 (FO 2022 N° 51) avec effet au 1<sup>er</sup> janvier 2023
+[^14]: Abrogés par L du 7 décembre 2022 (FO 2022 N° 51) avec effet au 1<sup>er</sup> janvier 2023
+[^15]: Teneur selon L du 30 mai 2006 (FO 2006 N° 42)
+[^16]: Teneur selon L du 30 mai 2006 (FO 2006 N° 42) et L du 7 décembre 2022 (FO 2022 N° 51) avec effet au 1<sup>er</sup> janvier 2023
+[^17]: Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
+[^18]: Teneur selon L du 30 mai 2006 (FO 2006 N° 42)
+[^19]: RLN I 685
+[^20]: RLN VII 839
+[^21]: RLN II 817
+[^22]: FO 1994 N<sup>o</sup> 12
