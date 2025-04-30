@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "732.11"
 title: "Verordnung zum Zivilschutzgesetz im Kanton Basel-Landschaft"
 lang: "de"
-version: "2023-11-01"
-source: "https://www.lexfind.ch/tolv/248895/de"
+version: "2025-05-01"
+source: "https://www.lexfind.ch/tolv/252971/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33959"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 zum Zivilschutzgesetz im Kanton Basel-Landschaft
 (Vo ZSG BL)
-Vom 31. Mai 2022 (Stand 1. November 2023)
+Vom 31. Mai 2022 (Stand 1. Mai 2025)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
 17. Mai 19841) und das Gesetz über den Zivilschutz im Kanton Basel-Landschaft vom 20. Mai 20212),
@@ -302,23 +302,50 @@ Der Kanton betreibt einen Schutzraumkataster.
 Der Schutzraumkataster enthält folgende Daten:
 a.
 Lage der einzelnen Schutzräume;
-b.
-Vornamen und Namen sowie Kontaktdaten der Eigentümerinnen und
-Eigentümer der einzelnen Schutzräume;
+b. * Vornamen, Namen und Kontaktdaten der Eigentümerinnen und Eigentümer der einzelnen Schutzräume;
 c.
 Anzahl Schutzplätze des Schutzraums;
 d.
 Datum der letzten Schutzraumkontrolle;
+*
 e.
-Zustand des Schutzraums.
+Zustand des Schutzraums;
+f. * Vornamen, Namen und Kontaktdaten von Stellvertreterinnen und Stellvertreter der Eigentümerschaft der einzelnen Schutzräume;
+g. * Vornamen, Namen und Kontaktdaten von Verwaltungen von Liegenschaften mit Schutzräumen;
+h. * den eidgenössischen Gebäudeidentifikator (EGID) der Liegenschaften mit
+Schutzräumen;
+i. * Parzellennummern der Liegenschaften mit Schutzräumen.
 3
 Das AMB, das Bauinspektorat, die für die Planung des Schutzraumbaus zuständigen kommunalen Stellen sowie die Zivilschutzorganisationen erhalten
 Zugriff auf die Informatikplattform, soweit sie diesen zur Erfüllung ihrer Aufgaben benötigen.
 4
 Das AMB übernimmt die Verantwortung für den Schutzraumkataster.
 5
-Die Einwohnergemeinden aktualisieren eigenständig ihre Katasterdaten der
-Schutzraumbauten.
+Die Einwohnergemeinden und der Kanton aktualisieren regelmässig die Katasterdaten der Schutzraumbauten. *
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2022.059
+
+7
+
+732.11
+
+§ 23a * Meldungen an das AMB
+1
+Die Basellandschaftliche Gebäudeversicherung stellt dem AMB zur Erfüllung
+seiner Aufgaben im Zusammenhang mit Schutzbauten folgende Daten elektronisch zur Verfügung:
+a.
+Vornamen, Namen und Kontaktdaten von Eigentümerinnen und Eigentümern von Liegenschaften;
+b.
+Namen und Kontaktdaten von Verwaltungen von Liegenschaften;
+c.
+Vornamen, Namen und Kontaktdaten von Vertreterinnen und Vertretern
+der Eigentümerschaft von Liegenschaften;
+d.
+den eidgenössischen Gebäudeidentifikator (EGID);
+e.
+Parzellennummern der Liegenschaften.
 § 24
 Zuweisungsplanung
 1
@@ -329,32 +356,43 @@ Sie weisen im Ereignisfall die Einwohnerinnen und Einwohner den Schutzplätzen z
 3
 Der Kanton führt in Zusammenarbeit mit den Einwohnergemeinden eine elektronische Plattform für die Zuweisung von Schutzplätzen.
 4
-Die elektronische Plattform enthält folgende Daten:
+Die elektronische Plattform enthält folgende Daten zu den Bewohnerinnen
+und Bewohnern von Liegenschaften: *
+a. * Namen und Vornamen;
+b. * Geburtsdaten;
+c. * deren Geschlechter;
+d. * AHV-Versichertennummern;
+e. * Wohnadressen.
+4bis
+Sie enthält folgende Daten zu den Eigentümerinnen und Eigentümern von
+Liegenschaften: *
 a.
-die Namen und Vornamen sowie Geburtsdaten der Bewohnerinnen und
-Bewohner einer Liegenschaft;
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2022.059
-
-7
-
-732.11
-
+Namen und Vornamen.
+4ter
+Sie enthält folgende Daten zu den Liegenschaften: *
+a.
+den eidgenössischen Wohnungsidentifikator (EWID);
 b.
-
-die Namen und Vornamen der Eigentümerin oder des Eigentümers einer
-Liegenschaft;
+den eidgenössischen Gebäudeidentifikator (EGID);
 c.
-den Wohnungsidentifikator.
+Dienstbarkeiten auf Grundstücken im Zusammenhang mit Schutzbauten.
 5
 Das AMB und die Zivilschutzorganisationen erhalten zur Erfüllung ihrer Aufgaben Zugang zur elektronischen Plattform.
 § 25
 Projektgenehmigung und Schlusskontrolle der Schutzräume
 1
 Die Bau- und Umweltschutzdirektion ist im Rahmen des Baubewilligungsverfahrens für die Genehmigung von Schutzraumprojekten zuständig.
-2
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2022.059
+
+8
+
+732.11
+
 Sie ist zuständig für die Schlusskontrolle von neuen und erneuerten Schutzräumen.
+2
+
 § 26
 Aufhebung von Schutzräumen
 1
@@ -390,14 +428,6 @@ Projektgenehmigungen für Schutzanlagen
 Die Einwohnergemeinden reichen Projekte für die Erstellung und die Erneuerung von Schutzanlagen dem AMB ein.
 2
 Das AMB prüft die Projekte und leitet sie dem Bundesamt für Bevölkerungsschutz zur Genehmigung weiter.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2022.059
-
-8
-
-732.11
-
 § 30
 Aufhebung von Schutzanlagen
 1
@@ -410,6 +440,14 @@ Für einen nicht erstellten Schutzplatz ist eine Ersatzabgabe von CHF 700.–
 zu entrichten.
 2
 Die Ersatzbeiträge sind dem Kanton zu entrichten.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2022.059
+
+9
+
+732.11
+
 § 32
 Verwendung der Ersatzbeiträge / kantonale Spezialfinanzierung
 1
@@ -445,15 +483,6 @@ Haftpflichtversicherung
 Die Finanz- und Kirchendirektion sorgt für eine Haftpflichtversicherung, die
 die Schutzdienstpflichtigen während Übungen, Ausbildungen und Einsätzen
 ausreichend deckt.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2022.059
-
-9
-
-732.11
-
 § 36
 Zuständigkeiten im Strafwesen
 1
@@ -472,8 +501,8 @@ GS 2022.059
 
 10
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -553,6 +582,166 @@ eingefügt
 
 GS 2023.067
 
+01.04.2025
+
+01.05.2025
+
+§ 23 Abs. 2, Bst. b.
+
+geändert
+
+GS 2025.014
+
+01.04.2025
+
+01.05.2025
+
+§ 23 Abs. 2, Bst. e.
+
+geändert
+
+GS 2025.014
+
+01.04.2025
+
+01.05.2025
+
+§ 23 Abs. 2, Bst. f.
+
+eingefügt
+
+GS 2025.014
+
+01.04.2025
+
+01.05.2025
+
+§ 23 Abs. 2, Bst. g.
+
+eingefügt
+
+GS 2025.014
+
+01.04.2025
+
+01.05.2025
+
+§ 23 Abs. 2, Bst. h.
+
+eingefügt
+
+GS 2025.014
+
+01.04.2025
+
+01.05.2025
+
+§ 23 Abs. 2, Bst. i.
+
+eingefügt
+
+GS 2025.014
+
+01.04.2025
+
+01.05.2025
+
+§ 23 Abs. 5
+
+geändert
+
+GS 2025.014
+
+01.04.2025
+
+01.05.2025
+
+§ 23a
+
+eingefügt
+
+GS 2025.014
+
+01.04.2025
+
+01.05.2025
+
+§ 24 Abs. 4
+
+geändert
+
+GS 2025.014
+
+01.04.2025
+
+01.05.2025
+
+§ 24 Abs. 4, Bst. a.
+
+geändert
+
+GS 2025.014
+
+01.04.2025
+
+01.05.2025
+
+§ 24 Abs. 4, Bst. b.
+
+geändert
+
+GS 2025.014
+
+01.04.2025
+
+01.05.2025
+
+§ 24 Abs. 4, Bst. c.
+
+geändert
+
+GS 2025.014
+
+01.04.2025
+
+01.05.2025
+
+§ 24 Abs. 4, Bst. d.
+
+eingefügt
+
+GS 2025.014
+
+01.04.2025
+
+01.05.2025
+
+§ 24 Abs. 4, Bst. e.
+
+eingefügt
+
+GS 2025.014
+
+01.04.2025
+
+01.05.2025
+
+§ 24 Abs. 4bis
+
+eingefügt
+
+GS 2025.014
+
+01.04.2025
+
+01.05.2025
+
+§ 24 Abs. 4ter
+
+eingefügt
+
+GS 2025.014
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2022.059
@@ -561,10 +750,10 @@ GS 2022.059
 
 11
 
-Änderungstabelle - Nach Artikel
+Änderungstabelle - Nach Paragraf
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -631,6 +820,166 @@ GS 2023.067
 geändert
 
 GS 2023.067
+
+§ 23 Abs. 2, Bst. b.
+
+01.04.2025
+
+01.05.2025
+
+geändert
+
+GS 2025.014
+
+§ 23 Abs. 2, Bst. e.
+
+01.04.2025
+
+01.05.2025
+
+geändert
+
+GS 2025.014
+
+§ 23 Abs. 2, Bst. f.
+
+01.04.2025
+
+01.05.2025
+
+eingefügt
+
+GS 2025.014
+
+§ 23 Abs. 2, Bst. g.
+
+01.04.2025
+
+01.05.2025
+
+eingefügt
+
+GS 2025.014
+
+§ 23 Abs. 2, Bst. h.
+
+01.04.2025
+
+01.05.2025
+
+eingefügt
+
+GS 2025.014
+
+§ 23 Abs. 2, Bst. i.
+
+01.04.2025
+
+01.05.2025
+
+eingefügt
+
+GS 2025.014
+
+§ 23 Abs. 5
+
+01.04.2025
+
+01.05.2025
+
+geändert
+
+GS 2025.014
+
+§ 23a
+
+01.04.2025
+
+01.05.2025
+
+eingefügt
+
+GS 2025.014
+
+§ 24 Abs. 4
+
+01.04.2025
+
+01.05.2025
+
+geändert
+
+GS 2025.014
+
+§ 24 Abs. 4, Bst. a.
+
+01.04.2025
+
+01.05.2025
+
+geändert
+
+GS 2025.014
+
+§ 24 Abs. 4, Bst. b.
+
+01.04.2025
+
+01.05.2025
+
+geändert
+
+GS 2025.014
+
+§ 24 Abs. 4, Bst. c.
+
+01.04.2025
+
+01.05.2025
+
+geändert
+
+GS 2025.014
+
+§ 24 Abs. 4, Bst. d.
+
+01.04.2025
+
+01.05.2025
+
+eingefügt
+
+GS 2025.014
+
+§ 24 Abs. 4, Bst. e.
+
+01.04.2025
+
+01.05.2025
+
+eingefügt
+
+GS 2025.014
+
+§ 24 Abs. 4bis
+
+01.04.2025
+
+01.05.2025
+
+eingefügt
+
+GS 2025.014
+
+§ 24 Abs. 4ter
+
+01.04.2025
+
+01.05.2025
+
+eingefügt
+
+GS 2025.014
 
 Anhang 1
 
