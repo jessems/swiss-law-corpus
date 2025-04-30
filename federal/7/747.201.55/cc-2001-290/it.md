@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/290"
 title: "Ordinanza del DATEC del 2 luglio 2001 concernente gli emolumenti del Servizio d'omologazione di natanti (OEmSON)"
 short: "OEmSON"
 lang: "it"
-version: "2008-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/290/20080301/it/xml/fedlex-data-admin-ch-eli-cc-2001-290-20080301-it-xml-2.xml"
+version: "2025-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/290/20250501/it/xml/fedlex-data-admin-ch-eli-cc-2001-290-20250501-it-xml.xml"
 format: "akn"
 ---
 
@@ -14,9 +14,9 @@ format: "akn"
 
 Ordinanza del DATEC<br>concernente gli emolumenti del Servizio <br>d’omologazione di natanti
 
-(OEmSON)**[^1]**
+(OEmSON)[^1]
 
-del 2 luglio 2001 (Stato 1° marzo 2008)
+del 2 luglio 2001 (Stato 1° maggio 2025)
 
 Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia<br>e delle comunicazioni,
 
@@ -26,7 +26,7 @@ ordina:
 
 ###### Art. 1 Oggetto
 
-La presente ordinanza disciplina gli emolumenti riscossi dal Servizio d’omologazione di natanti per le perizie e altri atti ufficiali.
+La presente ordinanza disciplina gli emolumenti riscossi dal Servizio d’omologazione di natanti per gli esami del tipo e altri atti ufficiali.[^3]
 
 ###### Art. 2 Obbligo di pagare gli emolumenti
 
@@ -40,63 +40,52 @@ La presente ordinanza disciplina gli emolumenti riscossi dal Servizio d’omolog
 
 <sup>1</sup> Le spese possono essere calcolate separatamente e secondo i costi effettivi. Sono fatturate assieme agli emolumenti.
 
-<sup>2</sup> Sono considerati spese i costi non coperti dalle tariffe degli emolumenti, in particolare le tasse postali e di telecomunicazione, i supplementi per gli invii espresso, l’esecuzione di duplicati e di traduzioni.
+<sup>2</sup> Se l’emolumento chiesto per una prestazione è dovuto da più persone, queste ne rispondono solidalmente.[^4]
 
-###### Art. 4[^3] Emolumenti per prestazioni amministrative
+###### Art. 4[^5] Emolumenti per prestazioni amministrative
 
 Gli emolumenti per le seguenti prestazioni amministrative ammontano a:
 
-|  |  | franchi |
-|---|---|---|
-| [tab]a. | verbale dell’esame tecnico | 30.– |
-| [tab]b. | certificato tipo | 50.– |
-| [tab]c. | registrazione nel certificato tipo | 30.– |
+|  | franchi |
+|---|---|
+| a. verbale dell’esame tecnicob. certificato tipoc. registrazione nel certificato tipo | 50.– 70.– 40.– |
 
-###### Art. 5[^4] Emolumenti per l’esame tecnico
+###### Art. 5[^6] Emolumenti per l’esame tecnico
 
 <sup>1</sup> L’emolumento di base per l’esame tecnico delle imbarcazioni sportive e delle imbarcazioni da diporto ammonta a:
 
-|  |  | franchi |
-|---|---|---|
-| [tab]a. | fino a 10 m di lunghezza | 120.– |
-| [tab]b. | oltre 10 m di lunghezza | 150.– |
+|  | franchi |
+|---|---|
+| a. fino a 10 m di lunghezzab. oltre 10 m di lunghezza | 150.– 180.– |
 
 <sup>2</sup> Per le imbarcazioni sportive e le imbarcazioni da diporto sono riscossi i seguenti supplementi:
 
-|  |  | franchi |  |
-|---|---|---|---|
-| [tab]a. | per le imbarcazioni con motore entrobordo | 30.– |  |
-| [tab]b. | per il controllo: |  |  |
-|  | 1. | dell’illuminazione | 30.– |
-|  | 2. | della protezione delle acque | 30.– |
-|  | 3. | degli impianti sanitari | 30.– |
-|  | 4. | degli impianti fissi per il carburante | 30.– |
-|  | 5. | delle cisterne fisse delle acque nere | 30.– |
-| [tab]c. | per la misurazione del rumore in esercizio | 200.– |  |
-| [tab]d. | per la misurazione delle vele: |  |  |
-|  | 1. | fino a 15 m<sup>2</sup> di superficie velica | 100.– |
-|  | 2. | oltre 15 m<sup>2</sup> di superficie velica | 150.– |
+|  | franchi |
+|---|---|
+| a. per le imbarcazioni con motore entrobordob. per il controllo | 40.– |
+| 1. dell’illuminazione2. della protezione delle acque3. degli impianti sanitari4. degli impianti fissi per il carburante5. delle cisterne fisse delle acque nere | 40.– 40.– 40.– 40.– 40.– |
+| c. per la misurazione del rumore in eserciziod. per la misurazione delle vele | 250.– |
+| 1. fino a 15 m<sup>2</sup> di superficie velica2. oltre 15 m<sup>2</sup> di superficie velica | 100.– 150.– |
 
 <sup>3</sup> Per le imbarcazioni da diporto sono inoltre riscossi i seguenti supplementi per il calcolo:
 
-|  |  | franchi |
-|---|---|---|
-| [tab]a. | del numero delle persone | 30.– |
-| [tab]b. | della potenza propulsiva | 30.– |
-| [tab]c. | del bordo libero | 30.– |
-| [tab]d. | della stabilità | 30.– |
+|  | franchi |
+|---|---|
+| a. del numero delle personeb. della potenza propulsivac. del bordo liberod. della stabilità | 40.– 40.– 40.– 40.– |
 
 <sup>4</sup> Per i controlli successivi sono riscossi solamente gli emolumenti di cui ai capoversi 2 e 3.
 
 <sup>5</sup> Per gli altri natanti l’emolumento è calcolato conformemente all’articolo 7.
 
-###### Art. 6[^5]
+###### Art. 6[^7]
 
-###### Art. 7 Emolumenti per gli altri atti ufficiali
+###### Art. 7[^8] Emolumenti per gli altri atti ufficiali
 
-<sup>1</sup> Gli emolumenti per gli altri atti sono calcolati in ragione del dispendio di tempo.
+<sup>1</sup> Gli emolumenti per gli altri atti ufficiali sono calcolati in ragione del dispendio di tempo.
 
-<sup>2</sup> Essi variano tra 100 e 150 franchi per ora di lavoro. Gli emolumenti dipendono dal volume e dalla difficoltà del lavoro e si applicano alle prestazioni che non corrispondono al volume ordinario dell’esame.
+<sup>2</sup> Per altri atti ufficiali s’intendono le prestazioni che vanno oltre il volume ordinario dell’esame, in particolare esami di documenti, accertamenti tecnici e tempi di viaggio sotto forma di forfait per il percorso.
+
+<sup>3</sup> Gli emolumenti variano tra 100 e 200 franchi per ora di lavoro. Il loro ammontare dipende dal volume e dalla difficoltà del lavoro.
 
 ###### Art. 8 Riduzione o esenzione
 
@@ -105,11 +94,11 @@ Il Servizio d’omologazione può ridurre l’importo degli emolumenti o esentar
 - a. l’atto ufficiale è nel suo interesse;
 - b. il controllo successivo è effettuato senza colpa del titolare del certificato tipo.
 
-###### Art. 9 Decisione sugli emolumenti[^6]
+###### Art. 9 Decisione sugli emolumenti[^9]
 
 <sup>1</sup> Gli emolumenti sono oggetto di una decisione formale, se la persona tenuta a versarli lo chiede.
 
-<sup>2</sup> ...[^7]
+<sup>2</sup> ...[^10]
 
 ###### Art. 10 Scadenza e termine di pagamento
 
@@ -136,7 +125,7 @@ L’emolumento è esigibile:
 
 ###### Art. 13 Diritto previgente: abrogazione
 
-L’ordinanza del 5 agosto 1997[^8] concernente gli emolumenti della Commissione per l’esame federale del tipo dei natanti è abrogata.
+L’ordinanza del 5 agosto 1997[^11] concernente gli emolumenti della Commissione per l’esame federale del tipo dei natanti è abrogata.
 
 ###### Art. 14 Disposizioni transitorie
 
@@ -148,11 +137,14 @@ L’ordinanza del 5 agosto 1997[^8] concernente gli emolumenti della Commissione
 
 La presente ordinanza entra in vigore il 16 luglio 2001.
 
-[^1]: Nuovo testo giusta il n. I dell’O del DATEC dell’8 feb. 2008 (RU 2008 553).
+[^1]: Nuovo testo giusta la cifra I dell’O del DATEC dell’8 feb. 2008, in vigore dal 1° mar. 2008 (RU 2008 553).
 [^2]: RS 747.201.5
-[^3]: Nuovo testo giusta il n. I dell’O del DATEC dell’8 feb. 2008 (RU 2008 553).
-[^4]: Nuovo testo giusta il n. I dell’O del DATEC dell’8 feb. 2008 (RU 2008 553).
-[^5]: Abrogato dal n. I dell’O del DATEC dell’8 feb. 2008 (RU 2008 553).
-[^6]: Nuovo testo giusta il n. V 6 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, in vigore dal 1° gen. 2008 (RU 2007 4477).
-[^7]: Abrogato dal n. V 6 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
-[^8]: [RU 1997 2017]
+[^3]: Nuovo testo giusta la cifra I dell’O del DATEC del 4 apr. 2025, in vigore dal 1° mag. 2025 (RU 2025 233).
+[^4]: Nuovo testo giusta la cifra I dell’O del DATEC del 4 apr. 2025, in vigore dal 1° mag. 2025 (RU 2025 233).
+[^5]: Nuovo testo giusta la cifra I dell’O del DATEC del 4 apr. 2025, in vigore dal 1° mag. 2025 (RU 2025 233).
+[^6]: Nuovo testo giusta la cifra I dell’O del DATEC del 4 apr. 2025, in vigore dal 1° mag. 2025 (RU 2025 233).
+[^7]: Abrogato dalla cifra I dell’O del DATEC dell’8 feb. 2008, con effetto dal 1° mar. 2008 (RU 2008 553).
+[^8]: Nuovo testo giusta la cifra I dell’O del DATEC del 4 apr. 2025, in vigore dal 1° mag. 2025 (RU 2025 233).
+[^9]: Nuovo testo giusta la cifra V n. 6 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, in vigore dal 1° gen. 2008 (RU 2007 4477).
+[^10]: Abrogato dalla cifra V n. 6 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
+[^11]: [RU 1997 2017]
