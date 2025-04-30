@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/427"
 title: "Verordnung des EDA vom 20. September 2002 zur Bundespersonalverordnung (VBPV-EDA)"
 short: "VBPV-EDA"
 lang: "de"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/427/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2002-427-20240101-de-xml-6.xml"
+version: "2025-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/427/20250501/de/xml/fedlex-data-admin-ch-eli-cc-2002-427-20250501-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des EDA <br>zur Bundespersonalverordnung
 
 (VBPV–EDA)
 
-vom 20. September 2002 (Stand am 1. Januar 2024)
+vom 20. September 2002 (Stand am 1. Mai 2025)
 
 Das Eidgenössische Departement für auswärtige Angelegenheiten (EDA), <br>im Einvernehmen mit dem Eidgenössischen Finanzdepartement (EFD),
 
@@ -40,86 +40,86 @@ Die Angestellten des EDA gehören den allgemeinen Diensten, dem Fachpersonal ode
 
 - a. Karriere Diplomatie;
 - b. Karriere Internationale Zusammenarbeit (IZA);
-- c. Karriere Konsularisches, Betriebsführung und Finanzen.
+- c.[^4] konsularische Karriere, bestehend aus dem konsularischen Managementpersonal und dem konsularischen Fachpersonal.
 
 ###### Art. 3 Begriffe
 
 In dieser Verordnung bedeuten:
 
-- a.[^4] *versetzungspflichtige Angestellte*: Angestellte des EDA in einer Karriere nach Artikel 2, das Fachpersonal und die nach Arbeitsvertrag der Versetzungspflicht unterstehenden Angestellten, die jederzeit an einen Einsatzort im Ausland oder an einen Arbeitsort an der Zentrale versetzt werden können;
+- a.[^5] *versetzungspflichtige Angestellte*: Angestellte des EDA in einer Karriere nach Artikel 2, das Fachpersonal und die nach Arbeitsvertrag der Versetzungspflicht unterstehenden Angestellten, die jederzeit an einen Einsatzort im Ausland oder an einen Arbeitsort an der Zentrale versetzt werden können;
 - b. *im Ausland eingesetzte Angestellte**:* Angestellte des EDA oder anderer Departemente, die unter den Voraussetzungen nach Artikel 1 Absätze 1 und 2 im Ausland eingesetzt sind;
-- b<sup>bis</sup>.[^5] *Auslandvertretung:* eine zum Aussennetz der Schweiz zählende Vertretung, namentlich eine Botschaft, ein Generalkonsulat, eine Mission, eine Aussenstelle, eine Delegation, eine ständige Vertretung oder ein Büro der Direktion für Entwicklung und Zusammenarbeit (DEZA);
-- c.[^6] *Einsatzort:* Ort, an dem sich eine Auslandvertretung oder ein vergleichbarer Dienstort befindet;
-- d.[^7]
+- b<sup>bis</sup>.[^6] *Auslandvertretung:* eine zum Aussennetz der Schweiz zählende Vertretung, namentlich eine Botschaft, ein Generalkonsulat, eine Mission, eine Aussenstelle, eine Delegation, eine ständige Vertretung oder ein Büro der Direktion für Entwicklung und Zusammenarbeit (DEZA);
+- c.[^7] *Einsatzort:* Ort, an dem sich eine Auslandvertretung oder ein vergleichbarer Dienstort befindet;
+- d.[^8]
   *Begleitperson:*
   - 1. Ehegatte oder Ehegattin, eingetragener Partner oder eingetragene Partnerin einer Person nach Artikel 1, sofern er oder sie mit dieser Person in gemeinsamem Haushalt lebt,
   - 2. Lebenspartner oder Lebenspartnerin einer Person nach Artikel 1, sofern eine Erklärung nach Artikel 116 abgegeben wurde, der oder die eine der Erklärung folgende Versetzung, einen Einsatz oder Temporäreinsatz mitmacht und im gemeinsamen Haushalt lebt;
-- e. *Kind**:* jedes Kind, für welches der oder die Angestellte Anspruch auf die Familienzulage[^8] nach Artikel 51 BPV hat;
-- f.[^9] …
+- e. *Kind**:* jedes Kind, für welches der oder die Angestellte Anspruch auf die Familienzulage[^9] nach Artikel 51 BPV hat;
+- f.[^10] …
 
 ## 2. Abschnitt: Zuständigkeit für Arbeitgeberentscheide
 
-###### Art. 4[^10] Begründung, Änderung und Beendigung des Arbeitsverhältnisses (Art. 2 BPV)
+###### Art. 4[^11] Begründung, Änderung und Beendigung des Arbeitsverhältnisses (Art. 2 BPV)
 
 Für die Begründung, Änderung und Beendigung des Arbeitsverhältnisses sind zuständig:
 
-- a.[^11] das EDA, unter Vorbehalt von Artikel 2 Absatz 1 BPV, für die Angestellten in den Lohnklassen 32–38 und für die Angestellten nach Artikel 2 Absatz 1<sup>bis</sup> BPV;
+- a.[^12] das EDA, unter Vorbehalt von Artikel 2 Absatz 1 BPV, für die Angestellten in den Lohnklassen 32–38 und für die Angestellten nach Artikel 2 Absatz 1<sup>bis</sup> BPV;
 - b. die Direktion für Ressourcen (DR), unter Vorbehalt von Artikel 6, für die Angestellten in den Lohnklassen 1–31.
 
-###### Art. 5[^12]
+###### Art. 5[^13]
 
-###### Art. 6[^13] Versetzung (Art. 2 BPV)
+###### Art. 6[^14] Versetzung (Art. 2 BPV)
 
 Über die Versetzung von versetzungspflichtigen Angestellten entscheiden:
 
 - a. der Bundesrat für Missionschefs und Missionschefinnen;
 - b.
-  der Departementsvorsteher oder die Departementsvorsteherin für:[^14]
+  der Departementsvorsteher oder die Departementsvorsteherin für:[^15]
   - 1. die übrigen Angestellten in den Lohnklassen 32–38,
   - 2. die stellvertretenden Missionschefs und Missionschefinnen,
   - 3. die Angestellten nach Artikel 2 Absatz 1<sup>bis</sup> BPV,
-  - 4.[^15] Chefs und Chefinnen von Kooperationsbüros der DEZA (Auslandvertretung der Kategorie I2 nach Anhang 4 Teil 1);
+  - 4.[^16] Chefs und Chefinnen von Kooperationsbüros der DEZA (Auslandvertretung der Kategorie I2 nach Anhang 4 Teil 1);
 - c.
   der Staatssekretär oder die Staatssekretärin, unter Vorbehalt von Buchstabe b, für:
   - 1. Geschäftsträger und Geschäftsträgerinnen,
   - 2. Chefs und Chefinnen von konsularischen Vertretungen;
-- d.[^16] …
+- d.[^17] …
 - e. die DR für die übrigen Angestellten.
 
-###### Art. 7[^17] Personalrechtliche Ermächtigungen (Art. 2 BPV)
+###### Art. 7[^18] Personalrechtliche Ermächtigungen (Art. 2 BPV)
 
 <sup>1</sup>
 
 Die DR erteilt die Ermächtigungen für:
 
-- a. den Verzicht auf Vorrechte und Immunitäten gemäss dem Wiener Übereinkommen vom 18. April 1961[^18] über diplomatische Beziehungen oder dem Wiener Übereinkommen vom 24. April 1963[^19] über konsularische Beziehungen;
+- a. den Verzicht auf Vorrechte und Immunitäten gemäss dem Wiener Übereinkommen vom 18. April 1961[^19] über diplomatische Beziehungen oder dem Wiener Übereinkommen vom 24. April 1963[^20] über konsularische Beziehungen;
 - b. die Zugehörigkeit zu einem Verein mit Sitz im Ausland;
-- c.[^20] …
+- c.[^21] …
 - d. die Verleihung von Titeln und Orden ausländischer Behörden;
 - e. die Beteiligungen an der Geschäftsleitung von Erwerbsgesellschaften;
 - f. die Aussage vor einem Organ der Rechtspflege im Aufenthaltsstaat.
 
 <sup>2</sup> Die Zuständigkeiten für die anderen Ermächtigungen richten sich nach Artikel 9.
 
-###### Art. 8[^21] Diplomatische und konsularische Titel (Art. 3 Abs. 2 BPV)
+###### Art. 8[^22] Diplomatische und konsularische Titel (Art. 3 Abs. 2 BPV)
 
 Die DR ist zuständig für die Verleihung der diplomatischen und konsularischen Titel, sofern diese nicht dem Rang eines Missionschefs oder einer Missionschefin entsprechen.
 
-###### Art. 9 Übrige Arbeitgeberentscheide (Art. 2 und 98 BPV)[^22]
+###### Art. 9 Übrige Arbeitgeberentscheide (Art. 2 und 98 BPV)[^23]
 
 Für die nicht in den Artikeln 4–8 genannten Arbeitgeberentscheide sind zuständig:
 
-- a.[^23] das EDA für die Personen nach Artikel 2 Absätze 1 und 1<sup>bis</sup> BPV;
-- b.[^24] …
+- a.[^24] das EDA für die Personen nach Artikel 2 Absätze 1 und 1<sup>bis</sup> BPV;
+- b.[^25] …
 - c. die DR für die übrigen Angestellten.
 
-# 2. Kapitel: Personalbeurteilung in den Karrieren[^25]
+# 2. Kapitel: Personalbeurteilung in den Karrieren[^26]
 
-###### Art. 10[^26] Allgemeines (Art. 15 BPV)
+###### Art. 10[^27] Allgemeines (Art. 15 BPV)
 
 Die Personalbeurteilung in den Karrieren nach Artikel 2 umfasst die Leistungs-beurteilung im Rahmen des jährlichen Management-by-Objectives-Prozesses (MbO-Prozess) sowie Beurteilungen im Hinblick auf die berufliche Entwicklung innerhalb des EDA, namentlich die periodische Beurteilung des Potenzials und Eignungstests.
 
-###### Art. 11[^27] Zielvereinbarung und Leistungsbeurteilung (Art. 15 BPV)
+###### Art. 11[^28] Zielvereinbarung und Leistungsbeurteilung (Art. 15 BPV)
 
 <sup>1</sup> Die Missionschefs und Missionschefinnen vereinbaren ihre Ziele mit dem Chef oder der Chefin der zuständigen Abteilung der Politischen Direktion.
 
@@ -131,9 +131,9 @@ Die Personalbeurteilung in den Karrieren nach Artikel 2 umfasst die Leistungs-be
 
 <sup>5</sup> Bei integrierten Vertretungen erfolgt die Leistungsbeurteilung des Missionschefs oder der Missionschefin gemeinsam durch die Politische Direktion und die DEZA und wird von beiden Direktionen unterzeichnet.
 
-###### Art. 12[^28]
+###### Art. 12[^29]
 
-# 3. Kapitel:[^29] Entstehung, Änderung und Auflösung des Arbeitsverhältnisses
+# 3. Kapitel:[^30] Entstehung, Änderung und Auflösung des Arbeitsverhältnisses
 
 ## 1. Abschnitt: Allgemeine Voraussetzungen für die Anstellung in den Karrieren (Art. 23 und 24 BPV)
 
@@ -152,29 +152,55 @@ Wer in den Karrieren nach Artikel 2 angestellt wird, muss:
 
 ## 2. Abschnitt: Eintrittsverfahren I
 
-###### Art. 14[^30] Inhalt des Selektionsverfahrens und Höchstalter (Art. 24 BPV)
+###### Art. 14[^31] Inhalt des Selektionsverfahrens und Höchstalter (Art. 24 BPV)
 
 <sup>1</sup> Das Eintrittsverfahren I ist ein mehrstufiges Selektionsverfahren für die Anstellung in einer der Karrieren nach Artikel 2. Geprüft werden die allgemeine Eignung sowie die fachlichen und persönlichen Voraussetzungen der Kandidaten und Kandidatinnen.
 
 <sup>2</sup> Kandidaten und Kandidatinnen für die Karrieren Diplomatie und IZA dürfen im Jahr der Selektion höchsten 30 Jahre alt sein.
 
-<sup>3</sup> Für eine Anstellung in der Karriere Konsularisches, Betriebsführung und Finanzen gilt keine Altersgrenze.
+<sup>3</sup> Für eine Anstellung in der konsularischen Karriere gilt keine Altersgrenze.[^32]
 
-###### Art. 15 Zulassung zur Ausbildung (Art. 24 BPV)
+###### Art. 15[^33] Voraussetzungen für die Zulassung zur Ausbildung (Art. 24 BPV)
 
 <sup>1</sup> Kandidaten und Kandidatinnen dürfen sich im gleichen Jahr nur für die Zulassung zu einer der Karrieren nach Artikel 2 bewerben.
 
-<sup>2</sup> Wer sich für die Zulassung zur Karriere Diplomatie oder zur Karriere IZA bewirbt, muss zusätzlich zu den Voraussetzungen nach Artikel 13 einen Hochschulabschluss auf Stufe Master oder eine gleichwertige Ausbildung vorweisen.
+<sup>2</sup>
 
-<sup>3</sup> Wer sich für die Zulassung zur Karriere Konsularisches, Betriebsführung und Finanzen bewirbt, muss zusätzlich zu den Voraussetzungen nach Artikel 13 einen Hochschulabschluss auf Stufe Bachelor in den Bereichen Wirtschaft oder Finanzen, eine höhere Fachprüfung oder ein Diplom einer höheren Fachschule in den Bereichen Wirtschaft, Personal, Verwaltung oder Finanz- und Rechnungswesen oder eine gleichwertige Qualifikation vorweisen.
+Wer sich für die Zulassung zur Karriere Diplomatie oder zur Karriere IZA bewirbt:
 
-<sup>4</sup> Bewerbungen, die bis zum Ende der Bewerbungsfrist nicht sämtliche Voraussetzungen für die Anstellung in den Karrieren (Art. 13 Abs. 1 Bst. b–d und 2, 14 sowie Art. 15 Abs. 1–3 und 7) erfüllen, werden im Rahmen einer administrativen Vorauswahl ausgeschieden.[^31]
+- a. muss die Anstellungsvoraussetzungen nach Artikel 13 Absatz 1 Buchstaben b–d und 2 erfüllen;
+- b. darf das Höchstalter nach Artikel 14 Absatz 2 nicht überschritten haben; und
+- c. muss einen Hochschulabschluss auf Stufe Master oder eine gleichwertige Ausbildung vorweisen.
 
-<sup>5</sup> Im Anschluss an die administrative Vorauswahl findet eine qualitative Vorselektion statt, in der entschieden wird, welche Kandidaten und Kandidatinnen zu den Prüfungen des Eintrittsverfahrens zugelassen werden.
+<sup>3</sup>
 
-<sup>6</sup> Aufgrund der Ergebnisse in den Prüfungen und unter Berücksichtigung der Empfehlung der zuständigen Zulassungskommission entscheidet der Departementsvorsteher oder die Departementsvorsteherin, welche Kandidaten und Kandidatinnen zur Ausbildung zugelassen werden.
+Wer sich für die Zulassung zur konsularischen Karriere bewirbt, muss:
 
-<sup>7</sup> Kandidaten und Kandidatinnen, die nicht zur Ausbildung zugelassen werden, können das Eintrittsverfahren I einmal wiederholen, sofern die Anstellungsvoraussetzungen weiterhin erfüllt sind und die Person im Rahmen der qualitativen Vorselektion (Abs. 5) nochmals zu den Prüfungen zugelassen wird.
+- a. die Anstellungsvoraussetzungen nach Artikel 13 Absatz 1 Buchstaben b−d erfüllen; und
+- b.
+  eine der folgenden Qualifikationen vorweisen:
+  - 1. bei einer Bewerbung als Angehöriger oder Angehörige des konsularischen Managementpersonals: einen Hochschulabschluss auf Stufe Bachelor oder eine gleichwertige Ausbildung,
+  - 2. bei einer Bewerbung als Angehöriger oder Angehörige des konsularischen Fachpersonals: eine kaufmännische Grundausbildung oder eine gleichwertige Ausbildung.
+
+###### Art. 15a[^34] Zulassung zur Ausbildung (Art. 24 BPV)
+
+<sup>1</sup> Die DR scheidet im Rahmen einer administrativen Vorauswahl Bewerbungen von Kandidaten und Kandidatinnen aus, die bis zum Ende der Bewerbungsfrist nicht sämtliche Voraussetzungen nach Artikel 15 und Artikel 15*a* Absatz 4 erfüllen.
+
+<sup>2</sup>
+
+Über die Zulassung zu den Prüfungen des Eintrittsverfahrens I entscheidet im Rahmen einer qualitativen Vorselektion:
+
+- a. die zuständige Zulassungskommission für die Karriere Diplomatie, die Karriere IZA und das konsularische Managementpersonal der konsularischen Karriere;
+- b. die DR für das konsularische Fachpersonal der konsularischen Karriere.
+
+<sup>3</sup>
+
+Über die Zulassung zur Ausbildung entscheidet aufgrund der Ergebnisse der Prüfungen:
+
+- a. der Departementsvorsteher oder die Departementsvorsteherin für die Karriere Diplomatie, die Karriere IZA und das konsularische Managementpersonal der konsularischen Karriere; er oder sie berücksichtigt dabei die Empfehlung der zuständigen Zulassungskommission;
+- b. der Direktor oder die Direktorin der DR für das konsularische Fachpersonal der konsularischen Karriere.
+
+<sup>4</sup> Wer nicht zur Ausbildung zugelassen wird, kann das Eintrittsverfahren I einmal wiederholen, sofern die Voraussetzungen nach Artikel 15 weiterhin erfüllt sind und der Kandidat oder die Kandidatin im Rahmen der qualitativen Vorselektion nochmals zu den Prüfungen zugelassen wird.
 
 ###### Art. 16 Ausbildung (Art. 25, 39, 44 und 44a BPV)
 
@@ -182,13 +208,18 @@ Wer in den Karrieren nach Artikel 2 angestellt wird, muss:
 
 <sup>2</sup> Während der Ausbildung werden den Kandidaten und Kandidatinnen nach Absatz 1 ein allfälliger Teuerungsausgleich und eine allfällige Reallohnerhöhung, hingegen keine Lohnentwicklung gewährt.
 
-<sup>3</sup> Die Ausbildung umfasst theoretische und praktische Ausbildungsmodule. Die praktischen Module können je nach Profil und Ausbildungsbedürfnis der Kandidaten oder der Kandidatinnen sowohl an der Zentrale als auch im Aussennetz stattfinden.[^32]
+<sup>3</sup> Die Ausbildung umfasst theoretische und praktische Ausbildungsmodule. Die praktischen Module können je nach Profil und Ausbildungsbedürfnis der Kandidaten oder der Kandidatinnen sowohl an der Zentrale als auch im Aussennetz stattfinden.[^35]
 
 <sup>4</sup> Nach Abschluss der Ausbildung erfolgt eine Schlussevaluation der Kandidaten und Kandidatinnen.
 
-###### Art. 17 Unbefristete Anstellung (Art. 24 BPV)
+###### Art. 17[^36] Unbefristete Anstellung (Art. 24 BPV)
 
-<sup>1</sup> Die DR entscheidet aufgrund der Ergebnisse der Ausbildung und der Schlussevaluation und unter Berücksichtigung der Empfehlung der zuständigen Zulassungskommission über die unbefristete Anstellung des Kandidaten oder der Kandidatin.[^33]
+<sup>1</sup>
+
+Über eine unbefristete Anstellung entscheidet:
+
+- a. bei den Kandidaten und Kandidatinnen für die Karriere Diplomatie, die Karriere IZA und das konsularische Managementpersonal der konsularischen Karriere: der Direktor oder die Direktorin der DR, nach Absprache mit dem Departementsvorsteher oder der Departementsvorsteherin, aufgrund der Ergebnisse der Ausbildung und der Schlussevaluation sowie unter Berücksichtigung der Empfehlung der zuständigen Zulassungskommission;
+- b. bei den Kandidaten und Kandidatinnen für das konsularische Fachpersonal der konsularischen Karriere: der Personalchef oder die Personalchefin des EDA aufgrund der Ergebnisse der während der Ausbildung durchgeführten Evaluation.
 
 <sup>2</sup> Bei der Festsetzung des Lohnes wird die Dauer der Ausbildung (Art. 16 Abs. 2) als Berufserfahrung angerechnet.
 
@@ -201,7 +232,7 @@ Der Arbeitsvertrag regelt insbesondere:
 
 ## 3. Abschnitt: Eintrittsverfahren II (Art. 24 BPV)
 
-###### Art. 19[^34]
+###### Art. 19[^37]
 
 <sup>1</sup> Das Eintrittsverfahren II ist ein Selektionsverfahren für Personen, die im Jahr der Selektion älter als 30 Jahre sind. Es dient der gezielten, vom fachlichen und personellen Bedarf des EDA abhängigen Rekrutierung weiterer Kandidaten und Kandidatinnen für die Karrieren Diplomatie und IZA.
 
@@ -211,34 +242,46 @@ Der Arbeitsvertrag regelt insbesondere:
 
 <sup>4</sup> Der Departementsvorsteher oder die Departementsvorsteherin entscheidet aufgrund der Ergebnisse des Selektionsverfahrens über die Anstellung des Kandidaten oder der Kandidatin.
 
+## 3a. Abschnitt:[^38] Übertrittsverfahren innerhalb der konsularischen Karriere
+
+###### Art. 19a
+
+<sup>1</sup>
+
+Angestellte, die zum konsularischen Fachpersonal der konsularischen Karriere gehören, können sich für den Übertritt zum konsularischen Managementpersonal bewerben, wenn sie zusätzlich zu den Anstellungsvoraussetzungen nach Artikel 13 Absatz 1 Buchstaben b−d eine der folgenden Voraussetzungen erfüllen:
+
+- a. Sie weisen einen Hochschulabschluss auf Stufe Bachelor oder eine gleichwertige Ausbildung vor.
+- b.
+  Sie verfügen über die folgenden Leistungsnachweise:
+  - 1. Sie sind seit mindestens fünf Jahren als Angehörige des konsularischen Fachpersonals der konsularischen Karriere tätig.
+  - 2. Sie haben bereits einen Einsatz auf einer Stelle des konsularischen Managementpersonals geleistet und können für diesen Einsatz mindestens eine Leistungsbeurteilung vorweisen.
+
+<sup>2</sup> Geprüft werden die allgemeine Eignung sowie die fachlichen und persönlichen Voraussetzungen für einen Übertritt vom konsularischen Fachpersonal zum konsularischen Managementpersonal.
+
+<sup>3</sup> Der Departementsvorsteher oder die Departementsvorsteherin entscheidet aufgrund der Ergebnisse der Prüfung und unter Berücksichtigung der Empfehlung der zuständigen Zulassungskommission über den Übertritt vom konsularischen Fachpersonal zum konsularischen Managementpersonal.
+
 ## 4. Abschnitt: Zulassungskommissionen
 
 ###### Art. 20 Ernennung und Organisation
 
 Das Departement ernennt je eine Kommission für die Zulassung zu den Karrieren nach Artikel 2.
 
-###### Art. 21[^35] Zuständigkeit
+###### Art. 21[^39] Empfehlungen der zuständigen Zulassungskommission
 
-<sup>1</sup> Die zuständige Zulassungskommission nimmt die qualitative Vorselektion des Eintrittsverfahrens I (Art. 15 Abs. 5) vor.
+<sup>1</sup>
 
-<sup>2</sup>
+Die zuständige Zulassungskommission gibt im Rahmen des Eintrittsverfahrens I für die Karriere Diplomatie, die Karriere IZA und das konsularische Managementpersonal der konsularischen Karriere eine Empfehlung ab:
 
-Sie gibt im Rahmen des Eintrittsverfahrens I eine Empfehlung ab:
+- a. zuhanden des Departementsvorstehers oder der Departementsvorsteherin im Hinblick auf die Zulassung zur Ausbildung (Art. 15*a* Abs. 3 Bst. a);
+- b. zuhanden des Direktors oder der Direktorin der DR im Hinblick auf eine unbefristete Anstellung (Art. 17 Abs. 1 Bst. a).
 
-- a. zuhanden des Departementsvorstehers oder der Departementsvorsteherin im Hinblick auf die Zulassung zur Ausbildung (Art. 15 Abs. 6);
-- b. zuhanden der DR im Hinblick auf eine unbefristete Anstellung (Art. 17 Abs. 1).
+<sup>2</sup> Sie gibt im Rahmen des Übertrittsverfahrens im Hinblick auf den Übertritt vom konsularischen Fachpersonal zum konsularischen Managementpersonal eine Empfehlung zuhanden des Departementsvorstehers oder der Departementsvorsteherin ab (Art. 19*a* Abs. 3).
 
-## 5. Abschnitt:[^36] Allgemeine Voraussetzungen für die Anstellung als Fachpersonal
+## 5. Abschnitt: …
 
-###### Art. 21a
+###### Art. 21a[^40]
 
-Wer als Fachpersonal angestellt wird, muss:
-
-- a. einen unbescholtenen Leumund haben;
-- b. das schweizerische Bürgerrecht besitzen;
-- c. sich bereit erklären, die Versetzungspflicht zu erfüllen.
-
-# 3a. Kapitel:[^37] Indexierung der Einsatzorte (Art. 114 Abs. 4 BPV)[^38]
+# 3a. Kapitel:[^41] Indexierung der Einsatzorte (Art. 114 Abs. 4 BPV)[^42]
 
 ###### Art. 22
 
@@ -260,13 +303,13 @@ Aufgehoben
 
 ## 1. Abschnitt: …
 
-###### Art. 26–28[^39]
+###### Art. 26–28[^43]
 
-###### Art. 29[^40]
+###### Art. 29[^44]
 
-###### Art. 30–33[^41]
+###### Art. 30–33[^45]
 
-## 2. Abschnitt:[^42] Lohn bei Versetzungen
+## 2. Abschnitt:[^46] Lohn bei Versetzungen
 
 ###### Art. 34 Versetzung in Funktionen der Lohnklasse 35 und höher
 
@@ -282,15 +325,15 @@ Werden Angestellte auf eine Stelle versetzt, deren Funktionswert über jenem der
 
 <sup>4</sup> Der Lohn wird während der Fristen nach den Absätzen 2 und 3 vom Teuerungsausgleich und von einer Lohnerhöhung nach Artikel 39 BPV ausgenommen, bis er den Betrag nicht mehr übersteigt, der aufgrund der Funktionsbewertung gerechtfertigt ist.
 
-## 3. Abschnitt: Sonderzulage für die im Ausland eingesetzten Angestellten[^43]
+## 3. Abschnitt: Sonderzulage für die im Ausland eingesetzten Angestellten[^47]
 
 ###### Art. 36
 
 <sup>1</sup> Für den aus dienstlichen Gründen notwendigen Aufenthalt von versetzungspflichtigen Angestellten, im Ausland eingesetzten Angestellten, Begleitpersonen und Kindern an Einsatzorten, an denen infolge ausserordentlicher Ereignisse markante Einbussen an Lebensqualität oder eine deutlich erhöhte Gefährdung von Leib und Leben in Kauf genommen werden müssen, kann die DR auf Antrag der Auslandvertretung und im Einvernehmen mit der zuständigen Politischen Abteilung eine Sonderzulage für die Abgeltung der anderweitig nicht berücksichtigten Inkonvenienzen ausrichten.
 
-<sup>2</sup> Die Zulage entspricht höchstens dem Wert von 10 Inkonvenienzpunkten nach Artikel 81. Sie wird für die Angestellten und ihre Begleitpersonen je zu 100 Prozent sowie für jedes Kind der Angestellten zu 60 Prozent ausgerichtet.[^44]
+<sup>2</sup> Die Zulage entspricht höchstens dem Wert von 10 Inkonvenienzpunkten nach Artikel 81. Sie wird für die Angestellten und ihre Begleitpersonen je zu 100 Prozent sowie für jedes Kind der Angestellten zu 60 Prozent ausgerichtet.[^48]
 
-<sup>3</sup> Die Zulage wird für eine zeitlich befristete Dauer ausgerichtet. Die Dauer der Ausrichtung der Zulage wird periodisch überprüft. Die Einzelheiten werden in einer Weisung geregelt.[^45]
+<sup>3</sup> Die Zulage wird für eine zeitlich befristete Dauer ausgerichtet. Die Dauer der Ausrichtung der Zulage wird periodisch überprüft. Die Einzelheiten werden in einer Weisung geregelt.[^49]
 
 ## 4. Abschnitt: Sozialleistungen an im Ausland eingesetzte Angestellte
 
@@ -301,13 +344,13 @@ Werden Angestellte auf eine Stelle versetzt, deren Funktionswert über jenem der
 Bei Körperverletzung oder Invalidität als Folge eines Berufsunfalls oder bei Schädigungen infolge einer einem Berufsunfall gleichzustellenden Berufskrankheit entsteht für die betroffene Person Anspruch auf:
 
 - a. 100 % des massgebenden Verdienstes nach Artikel 63 Absatz 2 Buchstabe a BPV bei gänzlicher Erwerbsunfähigkeit bis zum Ableben;
-- b. den dem Invaliditätsgrad nach dem Bundesgesetz vom 20. März 1981[^46] über die Unfallversicherung (UVG) entsprechenden Anteil am massgebenden Verdienst bei teilweiser Erwerbsunfähigkeit.
+- b. den dem Invaliditätsgrad nach dem Bundesgesetz vom 20. März 1981[^50] über die Unfallversicherung (UVG) entsprechenden Anteil am massgebenden Verdienst bei teilweiser Erwerbsunfähigkeit.
 
 <sup>2</sup> Für die Verletzung in den persönlichen Verhältnissen in den Fällen nach Absatz 1 Buchstabe a kann der Arbeitgeber eine Genugtuungsleistung zusprechen.
 
 ###### Art. 38 Weitere Leistungen (Art. 63 BPV)
 
-<sup>1</sup> Der Arbeitgeber erstattet den im Ausland eingesetzten Angestellten die Heilungskosten nach den Grundsätzen des UVG[^47] und die Bestattungskosten nach Artikel 26 Absatz 4 der Verordnung des EFD vom 6. Dezember 2001[^48] zur Bundespersonalverordnung (VBPV), wenn die im gleichen Haushalt lebenden Begleitpersonen und Kinder, soweit für sie ein Anspruch auf Familienzulage besteht, Unfälle und Krankheiten im Sinne der Artikel 39 und 40 erleiden.
+<sup>1</sup> Der Arbeitgeber erstattet den im Ausland eingesetzten Angestellten die Heilungskosten nach den Grundsätzen des UVG[^51] und die Bestattungskosten nach Artikel 26 Absatz 4 der Verordnung des EFD vom 6. Dezember 2001[^52] zur Bundespersonalverordnung (VBPV), wenn die im gleichen Haushalt lebenden Begleitpersonen und Kinder, soweit für sie ein Anspruch auf Familienzulage besteht, Unfälle und Krankheiten im Sinne der Artikel 39 und 40 erleiden.
 
 <sup>2</sup> Für die Kürzung oder Verweigerung der Leistungen nach Absatz 1 gilt Artikel 27 VBPV sinngemäss.
 
@@ -332,45 +375,45 @@ Als einem Berufsunfall gleichzustellende Berufskrankheiten gelten für die im Au
 
 <sup>2</sup> Das EDA holt in den Fällen nach Absatz 1 Buchstaben a und b das Gutachten des ärztlichen Dienstes der allgemeinen Bundesverwaltung ein und befindet über den ursächlichen Zusammenhang.
 
-# 5. Kapitel: Arbeitszeit der im Ausland eingesetzten Angestellten[^49]
+# 5. Kapitel: Arbeitszeit der im Ausland eingesetzten Angestellten[^53]
 
-###### Art. 41–46[^50]
+###### Art. 41–46[^54]
 
-###### Art. 47[^51] Wochenarbeitszeit (Art. 64 BPV)
+###### Art. 47[^55] Wochenarbeitszeit (Art. 64 BPV)
 
 Die durchschnittliche Wochenarbeitszeit im Ausland beträgt 40 Stunden. Für teilzeitbeschäftigte Angestellte reduziert sie sich entsprechend dem Beschäftigungsgrad.
 
-###### Art. 48[^52] Ansprechzeit, feste Arbeitszeit (Art. 64 BPV)
+###### Art. 48[^56] Ansprechzeit, feste Arbeitszeit (Art. 64 BPV)
 
 Die Chefs und Chefinnen der Auslandvertretungen legen Ansprechzeiten und feste Arbeitszeiten in ihren Bereichen fest. Sie können in begründeten Fällen für einzelne Angestellte Abweichungen bewilligen.
 
-###### Art. 49[^53] Pikettdienst (Art. 13 VBPV)
+###### Art. 49[^57] Pikettdienst (Art. 13 VBPV)
 
 Die Auslandvertretungen leisten keinen Pikettdienst.
 
-###### Art. 50[^54] Vertrauensarbeitszeit (Art. 64 und 64a BPV; Art. 35a VBPV)
+###### Art. 50[^58] Vertrauensarbeitszeit (Art. 64 und 64a BPV; Art. 35a VBPV)
 
 <sup>1</sup> Für Angestellte im Ausland gilt die Vertrauensarbeitszeit.
 
-<sup>2</sup> Die Barvergütung bei Vertrauensarbeitszeit berechnet sich nach Artikel 35*a* VBPV[^55].
+<sup>2</sup> Die Barvergütung bei Vertrauensarbeitszeit berechnet sich nach Artikel 35*a* VBPV[^59].
 
-###### Art. 51 Sabbatical (Art. 64 und 64a Abs. 5 BPV; Art. 34 VBPV)[^56]
+###### Art. 51 Sabbatical (Art. 64 und 64a Abs. 5 BPV; Art. 34 VBPV)[^60]
 
-<sup>1 und <sup>2</sup></sup> …[^57]
+<sup>1 und <sup>2</sup></sup> …[^61]
 
-<sup>3</sup> Im Ausland eingesetzte Angestellte beziehen Auszeiten anlässlich von Versetzungen oder nach Beendigung eines Einsatzes. In besonderen Fällen kann die DR dem Bezug zu einem anderen Zeitpunkt zustimmen.[^58]
+<sup>3</sup> Im Ausland eingesetzte Angestellte beziehen Auszeiten anlässlich von Versetzungen oder nach Beendigung eines Einsatzes. In besonderen Fällen kann die DR dem Bezug zu einem anderen Zeitpunkt zustimmen.[^62]
 
-<sup>4</sup> Das Zeitguthaben wird auf der Basis einer Wochenarbeitszeit von 41,5 Stunden in Auszeittage umgerechnet.[^59]
+<sup>4</sup> Das Zeitguthaben wird auf der Basis einer Wochenarbeitszeit von 41,5 Stunden in Auszeittage umgerechnet.[^63]
 
-<sup>5</sup> Wird die Frist nach Artikel 34 Absatz 4 VBPV verlängert, so bleibt das Zeitguthaben auf maximal 500 Stunden beschränkt.[^60]
+<sup>5</sup> Wird die Frist nach Artikel 34 Absatz 4 VBPV verlängert, so bleibt das Zeitguthaben auf maximal 500 Stunden beschränkt.[^64]
 
-<sup>6</sup> Die Leistungen des EDA während einer Auszeit richten sich nach dem Einsatzort Bern. Wer die Auszeit nicht anlässlich einer Versetzung oder nach Beendigung eines Einsatzes bezieht, kann in begründeten Fällen bei der DR beantragen, dass die allfälligen festen Kosten am Einsatzort für die Dauer der Auszeit übernommen werden.[^61]
+<sup>6</sup> Die Leistungen des EDA während einer Auszeit richten sich nach dem Einsatzort Bern. Wer die Auszeit nicht anlässlich einer Versetzung oder nach Beendigung eines Einsatzes bezieht, kann in begründeten Fällen bei der DR beantragen, dass die allfälligen festen Kosten am Einsatzort für die Dauer der Auszeit übernommen werden.[^65]
 
-###### Art. 52[^62]
+###### Art. 52[^66]
 
-###### Art. 53[^63] Sonn- und Feiertage (Art. 64 und 66 BPV)
+###### Art. 53[^67] Sonn- und Feiertage (Art. 64 und 66 BPV)
 
-<sup>1</sup> Die DR kann auf Antrag des Chefs oder der Chefin der Auslandvertretung sowie unter Berücksichtigung des am Einsatzort herrschenden Gebrauchs und der betrieblichen Bedürfnisse den Wochentag, der am Einsatzort dem Sonntag entspricht, als freien Tag festlegen.[^64]
+<sup>1</sup> Die DR kann auf Antrag des Chefs oder der Chefin der Auslandvertretung sowie unter Berücksichtigung des am Einsatzort herrschenden Gebrauchs und der betrieblichen Bedürfnisse den Wochentag, der am Einsatzort dem Sonntag entspricht, als freien Tag festlegen.[^68]
 
 <sup>2</sup> Zusätzlich zu den offiziellen Feiertagen nach Artikel 66 Absatz 2 BPV erhalten die Angestellten im Ausland maximal 5 Tage bezahlten Urlaub für die offiziellen Feiertage im Einsatzland, die auf einen Arbeitstag fallen.
 
@@ -382,9 +425,9 @@ Die Auslandvertretungen leisten keinen Pikettdienst.
 
 ## 1. Abschnitt: Genehmigung
 
-###### Art. 54[^65]
+###### Art. 54[^69]
 
-###### Art. 55[^66] Zuständigkeiten (Art. 67 und 68 BPV)
+###### Art. 55[^70] Zuständigkeiten (Art. 67 und 68 BPV)
 
 <sup>1</sup>
 
@@ -395,23 +438,23 @@ Für die Genehmigung der Ansetzung der Ferien sind zuständig:
 
 <sup>2</sup> Die Zuständigkeit für die Gewährung von Urlaub der anderen Angestellten richtet sich nach Artikel 9. Sie kann an die Chefs und Chefinnen der Auslandvertretungen delegiert werden.
 
-## 2. Abschnitt: Ferien der Angestellten im Ausland[^67]
+## 2. Abschnitt: Ferien der Angestellten im Ausland[^71]
 
 ###### Art. 56 Anspruch (Art. 67 BPV)
 
 <sup>1</sup>
 
-Die Angestellten im Ausland haben Anspruch auf Ferien von:[^68]
+Die Angestellten im Ausland haben Anspruch auf Ferien von:[^72]
 
 - a. sechs Wochen bis und mit dem Kalenderjahr, in dem sie das 49. Altersjahr vollenden;
 - b. sieben Wochen vom Beginn des Kalenderjahres an, in dem sie das 50. Altersjahr vollenden;
 - c. acht Wochen vom Beginn des Kalenderjahres an, in dem sie das 60. Altersjahr vollenden.
 
-<sup>2 und <sup>3</sup></sup> …[^69]
+<sup>2 und <sup>3</sup></sup> …[^73]
 
-<sup>4</sup> Beginnt oder endet ein Auslandeinsatz während eines Kalenderjahres, so richtet sich der Ferienanspruch anteilmässig nach der Aufenthaltsdauer im Ausland und in der Schweiz.[^70]
+<sup>4</sup> Beginnt oder endet ein Auslandeinsatz während eines Kalenderjahres, so richtet sich der Ferienanspruch anteilmässig nach der Aufenthaltsdauer im Ausland und in der Schweiz.[^74]
 
-###### Art. 57[^71] Bei Dienstreisen und Temporäreinsätzen im Ausland (Art. 67 BPV)
+###### Art. 57[^75] Bei Dienstreisen und Temporäreinsätzen im Ausland (Art. 67 BPV)
 
 Dauert eine Dienstreise oder ein Temporäreinsatz ausserhalb des eigentlichen Einsatzortes mehr als 30 Tage, so wird der Ferienanspruch pro 30 Reise- oder Einsatztage an Einsatzorten mit anderen Lebensbedingungen um einen Tag angepasst.
 
@@ -423,13 +466,13 @@ Müssen Angestellte ihre Ferien aus betrieblichen Gründen abbrechen, so gilt di
 
 Den Angestellten, die den bei Wohnsitz in der Schweiz obligatorischen Militär- oder Zivildienst freiwillig leisten, wird der im Ausland zusätzlich gegenüber dem Inland gewährte Ferienanspruch um die geleisteten Diensttage gekürzt.
 
-## 3. Abschnitt: Urlaub der Angestellten im Ausland[^72]
+## 3. Abschnitt: Urlaub der Angestellten im Ausland[^76]
 
-###### Art. 60[^73]
+###### Art. 60[^77]
 
 <sup>1</sup> Den Angestellten im Ausland kann insbesondere für die im Anhang 3 aufgeführten Aktivitäten und Ereignisse bezahlter Urlaub gewährt werden.
 
-<sup>2</sup> Bei Hochzeiten, Erkrankungen, Unfällen und Todesfällen nach Artikel 40 Absatz 3 Buchstaben a–e VBPV[^74] und bei Geburten nach Artikel 60*b* BPV kann der Urlaub für die Dauer der Reise um höchstens vier Tage verlängert werden.
+<sup>2</sup> Bei Hochzeiten, Erkrankungen, Unfällen und Todesfällen nach Artikel 40 Absatz 3 Buchstaben a–e VBPV[^78] und bei Geburten nach Artikel 60*b* BPV kann der Urlaub für die Dauer der Reise um höchstens vier Tage verlängert werden.
 
 <sup>3</sup>
 
@@ -447,7 +490,7 @@ Den Angestellten im Ausland wird auf Gesuch hin pro Kalenderjahr bezahlter Urlau
 
 <sup>6</sup> Der bezahlte Urlaub nach Absatz 3 ist in dem Kalenderjahr zu beziehen, in dem er gewährt wird. Ist dies aus zwingenden betrieblichen Gründen oder wegen Krankheit oder Unfall nicht möglich, so ist er im Folgejahr zu beziehen. Der bezahlte Urlaub verfällt entschädigungslos, wenn er aus anderen Gründen nicht bezogen wird, spätestens aber am Ende des Auslandeinsatzes.
 
-# 7. Kapitel: Weitere Leistungen des Arbeitgebers an Angestellte im Ausland[^75]
+# 7. Kapitel: Weitere Leistungen des Arbeitgebers an Angestellte im Ausland[^79]
 
 ## 1. Abschnitt: Vergütung von Dienstreisen
 
@@ -464,23 +507,23 @@ Als Dienstreisen gelten:
 
 Nicht als Dienstreisen gelten:
 
-- a.[^76] die Reisen bei Temporäreinsätzen;
+- a.[^80] die Reisen bei Temporäreinsätzen;
 - b. die Versetzungsreisen;
-- c.[^77] die Konsultationsreisen in die Schweiz;
-- d.[^78] die Besuchsreisen der Begleitperson und der Kinder;
-- e.[^79] die Reisen innerhalb der Umgebung des Einsatzortes, sofern den Angestellten eine Pauschale für die Interessenwahrung ausgerichtet wird;
+- c.[^81] die Konsultationsreisen in die Schweiz;
+- d.[^82] die Besuchsreisen der Begleitperson und der Kinder;
+- e.[^83] die Reisen innerhalb der Umgebung des Einsatzortes, sofern den Angestellten eine Pauschale für die Interessenwahrung ausgerichtet wird;
 - f. die Reisen bei Todesfällen;
 - g. die Reisen zwecks medizinischer Behandlung;
 - h. die Reisen zwecks Teilnahme an den Zulassungswettbewerben;
 - i. die Reisen zwecks Teilnahme an Ausbildungsveranstaltungen;
-- j.[^80] die Reisen zwecks departementsinterner Bewerbungsgespräche.
+- j.[^84] die Reisen zwecks departementsinterner Bewerbungsgespräche.
 
 ###### Art. 62 Anordnung und Bewilligung (Art. 72 BPV)
 
 Für die Anordnung oder Bewilligung von Dienstreisen der ihnen unterstehenden Angestellten sowie für Reisebewilligungen für die Begleitpersonen und Kinder dieser Angestellten sind zuständig:
 
 - a. der Generalsekretär oder die Generalsekretärin, die Direktoren und Direktorinnen oder infolge Delegation die Abteilungschefs und Abteilungschefinnen;
-- b.[^81] die Chefs und Chefinnen der Auslandvertretungen.
+- b.[^85] die Chefs und Chefinnen der Auslandvertretungen.
 
 ###### Art. 63 Vergütung von Bahnreisen im Ausland (Art. 72 Abs. 2 Bst. b BPV)
 
@@ -488,15 +531,15 @@ Die Angestellten können für Dienstreisen im Ausland in öffentlichen Verkehrsm
 
 ###### Art. 64 Vergütung von Flugreisen im Ausland (Art. 72 Abs. 2 Bst. b BPV)
 
-<sup>1</sup> Für Dienstreisen per Flugzeug im Ausland gilt Artikel 47 VBPV[^82] sinngemäss.
+<sup>1</sup> Für Dienstreisen per Flugzeug im Ausland gilt Artikel 47 VBPV[^86] sinngemäss.
 
-<sup>2</sup> Für bezahlte Reisen nach Artikel 61 Absatz 2 Buchstaben f–j wird der Preis für ein Arrangement der Economy-Klasse vergütet. Bei Vorliegen achtenswerter Gründe kann die DR ausnahmsweise ein Arrangement der Business-Klasse genehmigen.[^83]
+<sup>2</sup> Für bezahlte Reisen nach Artikel 61 Absatz 2 Buchstaben f–j wird der Preis für ein Arrangement der Economy-Klasse vergütet. Bei Vorliegen achtenswerter Gründe kann die DR ausnahmsweise ein Arrangement der Business-Klasse genehmigen.[^87]
 
-###### Art. 65[^84] Vergütung bei Benützung privater Motorfahrzeuge im Ausland (Art. 72 Abs. 2 Bst. b BPV)
+###### Art. 65[^88] Vergütung bei Benützung privater Motorfahrzeuge im Ausland (Art. 72 Abs. 2 Bst. b BPV)
 
-Bei bewilligter Benützung eines privaten Motorfahrzeuges auf Dienstreisen im Ausland richtet sich die Kilometerentschädigung nach Artikel 46 VBPV[^85]. Der Chef oder die Chefin der Auslandvertretung ist für die Bewilligung für die ihm oder ihr unterstellten Angestellten zuständig.
+Bei bewilligter Benützung eines privaten Motorfahrzeuges auf Dienstreisen im Ausland richtet sich die Kilometerentschädigung nach Artikel 46 VBPV[^89]. Der Chef oder die Chefin der Auslandvertretung ist für die Bewilligung für die ihm oder ihr unterstellten Angestellten zuständig.
 
-###### Art. 66[^86] Vergütung von privaten Übernachtungen im Inland
+###### Art. 66[^90] Vergütung von privaten Übernachtungen im Inland
 
 Privates Übernachten im Inland mit Frühstück wird mit einer Pauschale von 30 Franken vergütet.
 
@@ -504,35 +547,35 @@ Privates Übernachten im Inland mit Frühstück wird mit einer Pauschale von 30 
 
 <sup>1</sup> Die DR setzt die Vergütung für Übernachtungen und Mahlzeiten im Ausland periodisch und nach Massgabe der vor Ort üblichen, vertretbaren Kosten fest.
 
-<sup>2</sup> Wo sie keine Vergütung festgesetzt hat, werden die tatsächlichen Auslagen vergütet, sofern die zuständige Auslandvertretung die Übernachtung reserviert hat.[^87]
+<sup>2</sup> Wo sie keine Vergütung festgesetzt hat, werden die tatsächlichen Auslagen vergütet, sofern die zuständige Auslandvertretung die Übernachtung reserviert hat.[^91]
 
 <sup>3</sup> Privates Übernachten mit Frühstück wird mit einer Pauschale von 30 Franken vergütet.
 
 ## 2. Abschnitt: Vergütung von Auslagen im Zusammenhang mit der Bewerbung <br>um eine Anstellung
 
-###### Art. 68[^88] Vergütung von Auslagen externer Stellenbewerber und -bewerberinnen sowie von Teilnehmern und Teilnehmerinnen an Zulassungswettbewerben[^89] (Art. 72 BPV; Art. 51 Bst. a VBPV)
+###### Art. 68[^92] Vergütung von Auslagen externer Stellenbewerber und -bewerberinnen sowie von Teilnehmern und Teilnehmerinnen an Zulassungswettbewerben[^93] (Art. 72 BPV; Art. 51 Bst. a VBPV)
 
 <sup>1</sup> Den Kandidaten und Kandidatinnen, die an einem Zulassungswettbewerb teilnehmen, können auf Gesuch hin die mit dem Zulassungswettbewerb verbundenen Kosten vergütet werden.
 
-<sup>2</sup> Den Kandidaten und Kandidatinnen mit Aufenthaltsort im Ausland, die sich für die Ausübung einer Tätigkeit bei der DEZA bewerben, können die mit dem Bewerbungsgespräch verbundenen Kosten zurückerstattet werden.[^90]
+<sup>2</sup> Den Kandidaten und Kandidatinnen mit Aufenthaltsort im Ausland, die sich für die Ausübung einer Tätigkeit bei der DEZA bewerben, können die mit dem Bewerbungsgespräch verbundenen Kosten zurückerstattet werden.[^94]
 
-<sup>3</sup> Vergütet werden die Flugkosten für einen direkten Flug der Economy-Klasse und die Bahnkosten für eine Fahrt in der zweiten Klasse. Die Vergütung der Übernachtungskosten richtet sich nach Artikel 44 VBPV und nach Artikel 66 dieser Verordnung.[^91]
+<sup>3</sup> Vergütet werden die Flugkosten für einen direkten Flug der Economy-Klasse und die Bahnkosten für eine Fahrt in der zweiten Klasse. Die Vergütung der Übernachtungskosten richtet sich nach Artikel 44 VBPV und nach Artikel 66 dieser Verordnung.[^95]
 
-###### Art. 69[^92]
+###### Art. 69[^96]
 
-## 3. Abschnitt: Vergütung besonderer Auslagen im Zusammenhang <br>mit Temporäreinsätzen im Ausland[^93]
+## 3. Abschnitt: Vergütung besonderer Auslagen im Zusammenhang <br>mit Temporäreinsätzen im Ausland[^97]
 
-###### Art. 70[^94] Temporäreinsätze
+###### Art. 70[^98] Temporäreinsätze
 
 Als Temporäreinsätze gelten vorübergehende Arbeitseinsätze ausserhalb des eigentlichen Einsatzortes zwecks Ferienablösung, temporärer Personalverstärkung, Einrichtung und Wartung technischer Anlagen sowie zu vergleichbaren Zwecken, ebenso befristete Ausbildungseinsätze.
 
-###### Art. 71 Vergütung besonderer Auslagen bei Temporäreinsätzen im Ausland[^95] (Art. 81 und 82 Abs. 3 Bst. a BPV)
+###### Art. 71 Vergütung besonderer Auslagen bei Temporäreinsätzen im Ausland[^99] (Art. 81 und 82 Abs. 3 Bst. a BPV)
 
-<sup>1</sup> Bei Temporäreinsätzen stehen den Angestellten die Ansprüche nach den Artikeln 43–48 VBPV[^96] sowie nach den Artikeln 63–67 dieser Verordnung zu.[^97]
+<sup>1</sup> Bei Temporäreinsätzen stehen den Angestellten die Ansprüche nach den Artikeln 43–48 VBPV[^100] sowie nach den Artikeln 63–67 dieser Verordnung zu.[^101]
 
 <sup>2</sup> Die Luftfracht, Interessenwahrung, Ausrüstung und Besuchsreisen werden im Rahmen dieser Verordnung in angemessener Weise vergütet.
 
-###### Art. 71a[^98] Springereinsätze
+###### Art. 71a[^102] Springereinsätze
 
 <sup>1</sup> Als Springereinsätze gelten Einsätze der Angestellten des EDA, die gemäss Arbeitsvertrag die Funktion «Springer» oder «Springerin» ausüben und zwecks temporärer Überbrückung von personellen Engpässen in Auslandvertretungen im Ausland Einsätze leisten.
 
@@ -540,17 +583,17 @@ Als Temporäreinsätze gelten vorübergehende Arbeitseinsätze ausserhalb des ei
 
 <sup>3</sup> Bei der Festlegung der Höhe der Entschädigung nach Absatz 2 werden die Minderkosten wegen Steuerfreiheit der Angestellten im Ausland berücksichtigt (Art. 112 und 113). Davon wird abgesehen, wenn die Angestellten nachweisen, dass sie in der Schweiz steuerpflichtig sind und auf dem im Rahmen eines Springereinsatzes erzielten Einkommen Kantons- und Gemeindesteuern entrichten.
 
-## 4. Abschnitt: Vergütung von Auslagen im Zusammenhang mit Revisionsreisen[^99]
+## 4. Abschnitt: Vergütung von Auslagen im Zusammenhang mit Revisionsreisen[^103]
 
-###### Art. 72[^100]
+###### Art. 72[^104]
 
 <sup>1</sup> Als Revisionsreisen gelten die Reisen der Angestellten der Internen Revision EDA zwecks Revisionen in Auslandvertretungen.
 
-<sup>2</sup> Bei Revisionsreisen stehen den Angestellten die Ansprüche nach den Artikeln 43–48 VBPV[^101] und nach den Artikeln 63–67 dieser Verordnung zu.
+<sup>2</sup> Bei Revisionsreisen stehen den Angestellten die Ansprüche nach den Artikeln 43–48 VBPV[^105] und nach den Artikeln 63–67 dieser Verordnung zu.
 
 <sup>3</sup> Die Revisoren und Revisorinnen haben pro Reisetag Anspruch auf eine Entschädigung, die sich sinngemäss nach den Artikeln 80 und 87 richtet.
 
-###### Art. 73[^102]
+###### Art. 73[^106]
 
 # 8. Kapitel: Leistungen des Arbeitgebers bei Versetzungen und Einsätzen <br>im Ausland
 
@@ -572,21 +615,21 @@ Der Teuerungsausgleich wird auf den wiederkehrenden, in Schweizer Franken festge
 
 ###### Art. 77 Vergütung von Sonntagsarbeit (Art. 45 BPV)
 
-<sup>1</sup> Als Sonntagsarbeit gilt Arbeit, die am Sonntag oder an einem Wochentag, der am Einsatzort dem Sonntag entspricht und nach Artikel 53 Absatz 1 als freier Tag festgelegt wurde, geleistet wird.[^103]
+<sup>1</sup> Als Sonntagsarbeit gilt Arbeit, die am Sonntag oder an einem Wochentag, der am Einsatzort dem Sonntag entspricht und nach Artikel 53 Absatz 1 als freier Tag festgelegt wurde, geleistet wird.[^107]
 
-<sup>2</sup> Die Vergütung von Sonntagsarbeit richtet sich nach Artikel 12 Absatz 1 VBPV[^104].
+<sup>2</sup> Die Vergütung von Sonntagsarbeit richtet sich nach Artikel 12 Absatz 1 VBPV[^108].
 
 ###### Art. 78 Leistungen bei Krankheit und Unfall (Art. 81 ff. BPV)
 
 <sup>1</sup> Bei Arbeitsaussetzung wegen Krankheit oder Unfall haben die Angestellten Anspruch auf die Leistungen, die der Funktion am Einsatzort entsprechen.
 
-<sup>2</sup> Die zuständige Stelle nach Artikel 9 kann bei einer Arbeitsaussetzung von mehr als sechs Monaten die Leistungen nach den Artikeln 81–88 BPV ganz oder teilweise entziehen.[^105]
+<sup>2</sup> Die zuständige Stelle nach Artikel 9 kann bei einer Arbeitsaussetzung von mehr als sechs Monaten die Leistungen nach den Artikeln 81–88 BPV ganz oder teilweise entziehen.[^109]
 
 <sup>3</sup> Verbleibt der oder die Angestellte bei Krankheit oder Unfall am Einsatzort, so werden die festen Kosten angemessen entgolten.
 
 ###### Art. 79 Leistungen bei Teilzeitbeschäftigung (Art. 38, 81 ff. BPV)
 
-<sup>1</sup> Teilzeitbeschäftigte erhalten den Anteil der Inkonvenienzvergütung, der Mobilitätsvergütung und der Pauschale für die Interessenwahrung, der ihrem Beschäftigungsgrad entspricht.[^106]
+<sup>1</sup> Teilzeitbeschäftigte erhalten den Anteil der Inkonvenienzvergütung, der Mobilitätsvergütung und der Pauschale für die Interessenwahrung, der ihrem Beschäftigungsgrad entspricht.[^110]
 
 <sup>2</sup>
 
@@ -595,12 +638,12 @@ Liegt der Beschäftigungsgrad unter 80 Prozent, so werden die Vergütungen in fo
 - a. die Nebenkosten während der Versetzung (Art. 90);
 - b. die Einrichtungs- und Ausrüstungskosten (Art. 90);
 - c. die Ausbildungskosten (Art. 128 ff.);
-- d.[^107] die Konsultationsreise (Art. 96 f.);
-- e.[^108] …
+- d.[^111] die Konsultationsreise (Art. 96 f.);
+- e.[^112] …
 - f. die Miet- und Mietnebenkosten (Art. 100);
 - g. den pauschalen Kostenersatz (Art. 87 ff.).
 
-###### Art. 79a[^109] Leistungen an Angestellte mit gemeinsamem Haushalt
+###### Art. 79a[^113] Leistungen an Angestellte mit gemeinsamem Haushalt
 
 <sup>1</sup> Führen zwei Angestellte einen gemeinsamen Haushalt, so werden für die Berechnung der Vergütungen nach Artikel 79 Absatz 2 die beiden Beschäftigungsgrade zusammengezählt. Pro Haushalt kann nur eine Vergütung beansprucht werden. Der Ansatz der einzelnen Vergütung darf 100 Prozent nicht übersteigen. Für vollzeitbeschäftigte Angestellte gilt diese Bestimmung sinngemäss.
 
@@ -610,11 +653,11 @@ Liegt der Beschäftigungsgrad unter 80 Prozent, so werden die Vergütungen in fo
 
 ## 2. Abschnitt: Inkonvenienzvergütung
 
-###### Art. 80[^110] Anspruch (Art. 81 BPV)
+###### Art. 80[^114] Anspruch (Art. 81 BPV)
 
 Zur Abgeltung schwieriger Lebensbedingungen wird den Angestellten eine Inkonvenienzvergütung ausgerichtet, sofern ihr Einsatzort im Index nach Artikel 23 mit weniger als 95 Indexpunkten bewertet ist.
 
-###### Art. 81[^111] Höhe (Art. 81 BPV)
+###### Art. 81[^115] Höhe (Art. 81 BPV)
 
 Pro Indexpunkt, um den der Einsatzort tiefer als mit 95 Punkten bewertet ist, entsteht ein Anspruch auf den Betrag von 721 Franken pro Jahr.
 
@@ -631,9 +674,9 @@ Die Inkonvenienzvergütung wird erhöht:
 
 Die Inkonvenienzvergütung wird nach fünf Aufenthaltsjahren am selben Einsatzort pro Folgejahr um 20 Prozent des ursprünglichen Betrages gekürzt. Die Kürzung wird am 1. Januar des Folgejahrs wirksam.
 
-## 3. Abschnitt: Mobilitätsvergütung bei Versetzungen[^112]
+## 3. Abschnitt: Mobilitätsvergütung bei Versetzungen[^116]
 
-###### Art. 84[^113] Höhe (Art. 81 BPV)
+###### Art. 84[^117] Höhe (Art. 81 BPV)
 
 Die Mobilitätsvergütung beträgt 6457 Franken pro Jahr.
 
@@ -650,17 +693,17 @@ Die Mobilitätsvergütung wird erhöht:
 
 Die Mobilitätsvergütung wird nach fünf Aufenthaltsjahren am selben Einsatzort pro Folgejahr um 20 Prozent des ursprünglichen Betrages gekürzt. Die Kürzung wird am 1. Januar des Folgejahrs wirksam.
 
-## 4. Abschnitt: Pauschaler Kostenersatz[^114]
+## 4. Abschnitt: Pauschaler Kostenersatz[^118]
 
-###### Art. 87[^115] Anspruch (Art. 82 Abs. 3 Bst. a BPV)
+###### Art. 87[^119] Anspruch (Art. 82 Abs. 3 Bst. a BPV)
 
-<sup>1</sup> Die zusätzlichen Auslagen für die Haushaltführung werden pauschal abgegolten.[^116]
+<sup>1</sup> Die zusätzlichen Auslagen für die Haushaltführung werden pauschal abgegolten.[^120]
 
 <sup>2</sup> Die Pauschale wird nur einmal pro Haushalt entrichtet.
 
-<sup>3</sup> Macht die Begleitperson infolge ihres Anstellungsverhältnisses zum Bund einen eigenständigen Anspruch auf die Pauschale geltend, so wird diese auf der Grundlage des höheren der beiden Löhne berechnet.[^117]
+<sup>3</sup> Macht die Begleitperson infolge ihres Anstellungsverhältnisses zum Bund einen eigenständigen Anspruch auf die Pauschale geltend, so wird diese auf der Grundlage des höheren der beiden Löhne berechnet.[^121]
 
-###### Art. 88[^118] Höhe (Art. 82 Abs. 3 Bst. a BPV)
+###### Art. 88[^122] Höhe (Art. 82 Abs. 3 Bst. a BPV)
 
 Die Pauschale setzt sich aus einem Grundbetrag von 8279 Franken pro Jahr und einem Zuschlag von 9 Prozent des Jahreslohnes zusammen.
 
@@ -678,12 +721,12 @@ Die Angestellten, denen ein anderer Einsatzort zugewiesen wird, haben für sich,
 
 - a. der Reisekosten;
 - b. der Kosten der Beförderung und Versicherung des Gepäcks;
-- c.[^119] der Kosten der Beförderung und Versicherung des Umzugsgutes;
+- c.[^123] der Kosten der Beförderung und Versicherung des Umzugsgutes;
 - d. der Kosten für Übernachtungen und Mahlzeiten während der Reise;
 - e. der Nebenkosten während der Versetzung;
 - f. der Einrichtungs- und Ausrüstungskosten.
 
-<sup>1bis</sup> Die Kosten der Einlagerung von Umzugsgut können insbesondere bei der Zuweisung einer durch den Bund möblierten oder teilmöblierten Dienstwohnung vergütet werden.[^120]
+<sup>1bis</sup> Die Kosten der Einlagerung von Umzugsgut können insbesondere bei der Zuweisung einer durch den Bund möblierten oder teilmöblierten Dienstwohnung vergütet werden.[^124]
 
 <sup>2</sup> Die Kosten nach Absatz 1 Buchstaben e und f werden pauschal vergütet. Die Pauschale für Ausrüstungs- und Einrichtungskosten richtet sich nach der Lohnklasse der Angestellten, deren Haushaltsgrösse und dem Möblierungsgrad der neuen Unterkunft.
 
@@ -691,15 +734,15 @@ Die Angestellten, denen ein anderer Einsatzort zugewiesen wird, haben für sich,
 
 Entstehen den Angestellten unmittelbar vor der Abreise am alten Einsatzort oder nach der Ankunft am neuen Einsatzort Übernachtungskosten und Mehrauslagen für Mahlzeiten, so wird ihnen für höchstens 30 Tage vor Abreise und längstens 90 Tage nach Ankunft ein angemessener Beitrag an diese Kosten ausgerichtet. Dieser Anspruch besteht auch für die Begleitperson und Kinder.
 
-###### Art. 92[^121] Leermiete (Art. 82 Abs. 3 Bst. a BPV)
+###### Art. 92[^125] Leermiete (Art. 82 Abs. 3 Bst. a BPV)
 
 Müssen die Angestellten wegen einer Versetzung oder eines neuen Einsatzes ihre Wohnung vor dem nächstmöglichen Kündigungstermin verlassen oder am neuen Einsatzort im Interesse des Bundes eine Wohnung vorzeitig mieten, so wird ihnen in der Regel für höchstens drei dem Versetzungs- oder Einsatzentscheid folgende Monate und längstens bis zum nächstmöglichen Kündigungstermin oder bis zum Bezugstermin ein angemessener Beitrag an die tatsächlichen Miet- und Mietnebenkosten ausgerichtet.
 
-###### Art. 93[^122] Vorübergehende Trennung der Haushalte (Art. 82 Abs. 3 Bst. a BPV)
+###### Art. 93[^126] Vorübergehende Trennung der Haushalte (Art. 82 Abs. 3 Bst. a BPV)
 
-<sup>1</sup> Sind die Angestellten anlässlich einer Versetzung oder eines Einsatzes aus achtenswerten Gründen gezwungen, für ihre Begleitpersonen oder Kinder vorübergehend einen getrennten Haushalt zu führen, so kann ihnen für höchstens ein Jahr ein Beitrag an die mit der Trennung der Haushalte verbundenen Mehrauslagen gewährt werden.[^123]
+<sup>1</sup> Sind die Angestellten anlässlich einer Versetzung oder eines Einsatzes aus achtenswerten Gründen gezwungen, für ihre Begleitpersonen oder Kinder vorübergehend einen getrennten Haushalt zu führen, so kann ihnen für höchstens ein Jahr ein Beitrag an die mit der Trennung der Haushalte verbundenen Mehrauslagen gewährt werden.[^127]
 
-<sup>2</sup> Bei Fortbestand der Gründe kann der Beitrag aufgrund einer erneuten Überprüfung der Gesamtumstände für jeweils ein weiteres Jahr gewährt werden. Die Leistungen können während zwei aufeinanderfolgenden Auslandeinsätzen, höchstens jedoch während insgesamt vier Jahren ausgerichtet werden.[^124]
+<sup>2</sup> Bei Fortbestand der Gründe kann der Beitrag aufgrund einer erneuten Überprüfung der Gesamtumstände für jeweils ein weiteres Jahr gewährt werden. Die Leistungen können während zwei aufeinanderfolgenden Auslandeinsätzen, höchstens jedoch während insgesamt vier Jahren ausgerichtet werden.[^128]
 
 <sup>3</sup> Die Angestellten melden den Wegfall der Gründe unverzüglich der zuständigen Stelle.
 
@@ -716,108 +759,108 @@ Den Angestellten werden die eigenen Reisekosten und gegebenenfalls die Reisekost
 - c. eines Elternteils oder eines Schwiegerelternteils;
 - d. eines Geschwisters;
 - e. einer Schwägerin oder eines Schwagers;
-- f. einer Schwiegertochter oder eines Schwiegersohns.[^125]
+- f. einer Schwiegertochter oder eines Schwiegersohns.[^129]
 
-<sup>2</sup> Für die Teilnahme an der Bestattung in der Schweiz werden die Reisekosten vom Einsatzort bis zum Dienstort Bern und zurück vergütet. Bei Flugreisen wird der kostengünstigste Preis für ein Arrangement der Economy-Klasse vergütet.[^126]
+<sup>2</sup> Für die Teilnahme an der Bestattung in der Schweiz werden die Reisekosten vom Einsatzort bis zum Dienstort Bern und zurück vergütet. Bei Flugreisen wird der kostengünstigste Preis für ein Arrangement der Economy-Klasse vergütet.[^130]
 
 <sup>3</sup> Für die Teilnahme an der Bestattung in einem Drittland werden die tatsächlichen Reisekosten bis zum Höchstbetrag für eine Reise nach Absatz 2 vergütet.
 
 ###### Art. 95 Bei Reisen zwecks medizinischer Behandlung (Art. 82 Abs. 3 Bst. a BPV)
 
-<sup>1</sup> Bei einer durch den ärztlichen Dienst der Bundesverwaltung befürworteten Reise der Angestellten, ihrer Begleitperson oder der Kinder zwecks medizinischer Behandlung werden die Reisekosten vergütet.[^127]
+<sup>1</sup> Bei einer durch den ärztlichen Dienst der Bundesverwaltung befürworteten Reise der Angestellten, ihrer Begleitperson oder der Kinder zwecks medizinischer Behandlung werden die Reisekosten vergütet.[^131]
 
-<sup>2</sup> Bei Reisen in die Schweiz werden die Reisekosten vom Einsatzort bis zum Dienstort Bern und zurück vergütet. Bei Flugreisen wird der kostengünstigste Preis für ein Arrangement der Economy-Klasse vergütet.[^128]
+<sup>2</sup> Bei Reisen in die Schweiz werden die Reisekosten vom Einsatzort bis zum Dienstort Bern und zurück vergütet. Bei Flugreisen wird der kostengünstigste Preis für ein Arrangement der Economy-Klasse vergütet.[^132]
 
 <sup>3</sup> Bei Reisen in ein Drittland werden die tatsächlichen Reisekosten bis zum Höchstbetrag für eine Reise nach Absatz 2 vergütet.
 
 <sup>4</sup> Ist die Reise in der Economy-Klasse nicht zumutbar, so entscheidet der ärztliche Dienst der allgemeinen Bundesverwaltung über die zu benützende Flugklasse.
 
-<sup>5</sup> Müssen Angestellte, eine Begleitperson oder Kinder anlässlich einer Reise nach Absatz 1 begleitet werden, so werden die Kosten nach Zustimmung durch den ärztlichen Dienst der Bundesverwaltung übernommen.[^129]
+<sup>5</sup> Müssen Angestellte, eine Begleitperson oder Kinder anlässlich einer Reise nach Absatz 1 begleitet werden, so werden die Kosten nach Zustimmung durch den ärztlichen Dienst der Bundesverwaltung übernommen.[^133]
 
-## 7. Abschnitt: Vergütung von Konsultationsreisen[^130]
+## 7. Abschnitt: Vergütung von Konsultationsreisen[^134]
 
 ###### Art. 96 Anspruch (Art. 82 Abs. 3 Bst. a BPV)
 
-<sup>1</sup> Die Angestellten haben pro volles Kalenderjahr Anspruch auf Vergütung einer Konsultationsreise in die Schweiz. Dieser Anspruch besteht auch für die Begleitpersonen und Kinder.[^131]
+<sup>1</sup> Die Angestellten haben pro volles Kalenderjahr Anspruch auf Vergütung einer Konsultationsreise in die Schweiz. Dieser Anspruch besteht auch für die Begleitpersonen und Kinder.[^135]
 
-<sup>1bis</sup> Bei versetzungspflichtigen Angestellten können die Kosten für eine Konsultationsreise auch vergütet werden, wenn ein mindestens zweijähriger Einsatz im Ausland im Verlauf des Kalenderjahrs, jedoch vor dem 1. Juli beginnt.[^132]
+<sup>1bis</sup> Bei versetzungspflichtigen Angestellten können die Kosten für eine Konsultationsreise auch vergütet werden, wenn ein mindestens zweijähriger Einsatz im Ausland im Verlauf des Kalenderjahrs, jedoch vor dem 1. Juli beginnt.[^136]
 
-<sup>2</sup> Der Anspruch verfällt entschädigungslos, wenn die Reise nicht innerhalb des Kalenderjahres angetreten wird.[^133]
+<sup>2</sup> Der Anspruch verfällt entschädigungslos, wenn die Reise nicht innerhalb des Kalenderjahres angetreten wird.[^137]
 
-<sup>3</sup> Bei Bezug einer Konsultationsreise muss die Aufenthaltsdauer in der Schweiz mindestens zwei Wochen betragen.[^134]
+<sup>3</sup> Bei Bezug einer Konsultationsreise muss die Aufenthaltsdauer in der Schweiz mindestens zwei Wochen betragen.[^138]
 
-<sup>4</sup> Die Konsultationsreise kann mit anderen Reisen, die durch den Bund finanziert werden, kompensiert werden.[^135]
+<sup>4</sup> Die Konsultationsreise kann mit anderen Reisen, die durch den Bund finanziert werden, kompensiert werden.[^139]
 
-<sup>5</sup> Der Anspruch auf eine Konsultationsreise erlischt bei Beendigung des Arbeitsverhältnisses, wenn die Angestellten auf Kosten des Bundes in die Schweiz zurückkehren oder sich auf Kosten des Bundes in einem Drittland niederlassen.[^136]
+<sup>5</sup> Der Anspruch auf eine Konsultationsreise erlischt bei Beendigung des Arbeitsverhältnisses, wenn die Angestellten auf Kosten des Bundes in die Schweiz zurückkehren oder sich auf Kosten des Bundes in einem Drittland niederlassen.[^140]
 
 ###### Art. 97 Pauschale (Art. 82 Abs. 3 Bst. a BPV)
 
-<sup>1</sup> Der Anspruch auf Vergütung der Konsultationsreise wird mit einer für jeden Einsatzort von der DR in Absprache mit dem EFD festgelegten Pauschale abgegolten.[^137]
+<sup>1</sup> Der Anspruch auf Vergütung der Konsultationsreise wird mit einer für jeden Einsatzort von der DR in Absprache mit dem EFD festgelegten Pauschale abgegolten.[^141]
 
 <sup>2</sup>
 
 Die Pauschale ist zurückzuerstatten, wenn:
 
 - a. die Reise im massgebenden Kalenderjahr nicht angetreten wurde;
-- b. Angestellte bei Beendigung des Arbeitsverhältnisses auf Kosten des Bundes in die Schweiz zurückkehren oder sich auf Kosten des Bundes in einem Drittland niederlassen und zwischen dem Entstehen des Anspruchs und der Beendigung des Arbeitsverhältnisses weniger als sechs Monate liegen.[^138]
+- b. Angestellte bei Beendigung des Arbeitsverhältnisses auf Kosten des Bundes in die Schweiz zurückkehren oder sich auf Kosten des Bundes in einem Drittland niederlassen und zwischen dem Entstehen des Anspruchs und der Beendigung des Arbeitsverhältnisses weniger als sechs Monate liegen.[^142]
 
-## 8. Abschnitt: Vergütung von Besuchsreisen[^139]
+## 8. Abschnitt: Vergütung von Besuchsreisen[^143]
 
 ###### Art. 98 Anspruch (Art. 82 Abs. 3 Bst. a BPV)
 
 <sup>1</sup>
 
-Halten sich die Kinder nicht am Einsatzort auf, so können die Reisekosten vergütet werden für:[^140]
+Halten sich die Kinder nicht am Einsatzort auf, so können die Reisekosten vergütet werden für:[^144]
 
 - a. jährlich bis zu zwei Besuchsreisen an den Einsatzort bis zum Ende des Jahres, in dem die Kinder das 18. Altersjahr erreichen;
 - b. jährlich eine Besuchsreise an den Einsatzort ab Ende des Jahres, in dem die Kinder das 18. Altersjahr erreichen, und bis Ende des Jahres, in dem sie das 25. Altersjahr erreichen.
 
-<sup>2</sup> Anstelle der Reise nach Absatz 1 kann auch ein am Einsatzort lebender Elternteil der Kinder an deren Aufenthaltsort reisen. In diesem Fall werden lediglich die Kosten vergütet, die für die Reise eines Kindes entstanden wären.[^141]
+<sup>2</sup> Anstelle der Reise nach Absatz 1 kann auch ein am Einsatzort lebender Elternteil der Kinder an deren Aufenthaltsort reisen. In diesem Fall werden lediglich die Kosten vergütet, die für die Reise eines Kindes entstanden wären.[^145]
 
-<sup>3</sup> Die Reisekosten nach Absatz 1 können auch vergütet werden, wenn die Kinder sich mit dem oder der Angestellten am Einsatzort aufhalten und zum anderen Elternteil reisen, der sich nicht am Einsatzort aufhält.[^142]
+<sup>3</sup> Die Reisekosten nach Absatz 1 können auch vergütet werden, wenn die Kinder sich mit dem oder der Angestellten am Einsatzort aufhalten und zum anderen Elternteil reisen, der sich nicht am Einsatzort aufhält.[^146]
 
-<sup>4</sup> Hält sich die Begleitperson nicht am Einsatzort der angestellten Person auf, so können die Reisekosten vergütet werden für jährlich bis zu zwei Besuchsreisen der Begleitperson zur angestellten Person oder der angestellten Person zur Begleitperson. Wenn gleichzeitig die Kinder besucht werden, können jährlich insgesamt höchstens die Kosten von zwei Besuchsreisen vergütet werden.[^143]
+<sup>4</sup> Hält sich die Begleitperson nicht am Einsatzort der angestellten Person auf, so können die Reisekosten vergütet werden für jährlich bis zu zwei Besuchsreisen der Begleitperson zur angestellten Person oder der angestellten Person zur Begleitperson. Wenn gleichzeitig die Kinder besucht werden, können jährlich insgesamt höchstens die Kosten von zwei Besuchsreisen vergütet werden.[^147]
 
-<sup>4bis</sup> Die Reisekosten nach den Absätzen 1, 2 und 4 können bei vorübergehender Trennung der Haushalte im Sinn von Artikel 93 auch vergütet werden, wenn der oder die Angestellte in der Schweiz im Einsatz steht.[^144]
+<sup>4bis</sup> Die Reisekosten nach den Absätzen 1, 2 und 4 können bei vorübergehender Trennung der Haushalte im Sinn von Artikel 93 auch vergütet werden, wenn der oder die Angestellte in der Schweiz im Einsatz steht.[^148]
 
-<sup>5</sup> Der Anspruch verfällt entschädigungslos, wenn die Reise nicht innert eines Jahres nach seiner Entstehung angetreten wird.[^145]
+<sup>5</sup> Der Anspruch verfällt entschädigungslos, wenn die Reise nicht innert eines Jahres nach seiner Entstehung angetreten wird.[^149]
 
-<sup>6</sup> Besondere schulische oder familiäre Umstände können angemessen berücksichtigt werden.[^146]
+<sup>6</sup> Besondere schulische oder familiäre Umstände können angemessen berücksichtigt werden.[^150]
 
 ###### Art. 99 Pauschale (Art. 82 Abs. 3 Bst. a BPV)
 
-<sup>1</sup> Der Anspruch auf Vergütung der Besuchsreise wird mit einer für jeden Einsatzort von der DR in Absprache mit dem EFD festgelegten Pauschale abgegolten.[^147]
+<sup>1</sup> Der Anspruch auf Vergütung der Besuchsreise wird mit einer für jeden Einsatzort von der DR in Absprache mit dem EFD festgelegten Pauschale abgegolten.[^151]
 
-<sup>2</sup> Für Begleitpersonen und Kinder, die sich nicht in der Schweiz aufhalten, werden die Reisekosten höchstens bis zum Betrag der Pauschale nach Absatz 1 vergütet.[^148]
+<sup>2</sup> Für Begleitpersonen und Kinder, die sich nicht in der Schweiz aufhalten, werden die Reisekosten höchstens bis zum Betrag der Pauschale nach Absatz 1 vergütet.[^152]
 
 <sup>3</sup>
 
 Die Pauschale ist zurückzuerstatten, wenn:
 
 - a. die Reise innerhalb eines Monats nach dem gemeldeten Abreisedatum nicht angetreten wurde;
-- b. Angestellte bei Beendigung des Arbeitsverhältnisses auf Kosten des Bundes in die Schweiz zurückkehren oder sich auf Kosten des Bundes in einem Drittland niederlassen und zwischen dem Entstehen des Anspruchs und der Beendigung des Arbeitsverhältnisses weniger als sechs Monate liegen.[^149]
+- b. Angestellte bei Beendigung des Arbeitsverhältnisses auf Kosten des Bundes in die Schweiz zurückkehren oder sich auf Kosten des Bundes in einem Drittland niederlassen und zwischen dem Entstehen des Anspruchs und der Beendigung des Arbeitsverhältnisses weniger als sechs Monate liegen.[^153]
 
 ## 9. Abschnitt: Beitrag an Wohnungsmiete
 
 ###### Art. 100
 
-<sup>1</sup> Die mit dem Auslandaufenthalt verbundenen Miet- und Mietnebenkosten, die der Funktion und der familiären Situation der Angestellten entsprechen, werden unter Kostenbeteiligung der Angestellten übernommen. Die DR bestimmt im Einvernehmen mit dem EFD den Kostenanteil, den die Angestellten zu leisten haben. Dieser richtet sich nach der Haushaltgrösse, der Höhe des Lohnes und den durchschnittlichen Mietkosten eines vergleichbaren Haushaltes in der Stadt Bern.[^150]
+<sup>1</sup> Die mit dem Auslandaufenthalt verbundenen Miet- und Mietnebenkosten, die der Funktion und der familiären Situation der Angestellten entsprechen, werden unter Kostenbeteiligung der Angestellten übernommen. Die DR bestimmt im Einvernehmen mit dem EFD den Kostenanteil, den die Angestellten zu leisten haben. Dieser richtet sich nach der Haushaltgrösse, der Höhe des Lohnes und den durchschnittlichen Mietkosten eines vergleichbaren Haushaltes in der Stadt Bern.[^154]
 
-<sup>2</sup> Der Chef oder die Chefin der Auslandvertretung legt im Einzelfall für die ihm oder ihr unterstellten Angestellten fest, bis zu welchem Maximalbetrag sich der Bund an den Miet- und Mietnebenkosten beteiligt; er oder sie orientiert sich dabei an den ortsüblichen Bedingungen.[^151]
+<sup>2</sup> Der Chef oder die Chefin der Auslandvertretung legt im Einzelfall für die ihm oder ihr unterstellten Angestellten fest, bis zu welchem Maximalbetrag sich der Bund an den Miet- und Mietnebenkosten beteiligt; er oder sie orientiert sich dabei an den ortsüblichen Bedingungen.[^155]
 
-<sup>3</sup> …[^152]
+<sup>3</sup> …[^156]
 
-<sup>4</sup> …[^153]
+<sup>4</sup> …[^157]
 
-## 10. Abschnitt: Vergütung für die Interessenwahrung[^154]
+## 10. Abschnitt: Vergütung für die Interessenwahrung[^158]
 
-###### Art. 101[^155] Vergütung für die Interessenwahrung an Angestellte im Ausland (Art. 82 Abs. 3 Bst. a BPV)
+###### Art. 101[^159] Vergütung für die Interessenwahrung an Angestellte im Ausland (Art. 82 Abs. 3 Bst. a BPV)
 
 <sup>1</sup> Den Angestellten werden die mit Zustimmung des Chefs oder der Chefin der Auslandvertretung getätigten Auslagen für die Interessenwahrung vergütet.
 
-<sup>2</sup> Ziel, Qualität, Umfang und Art der Interessenwahrungsaufgaben der angestellten Person und ihrer Begleitperson werden im Rahmen des jährlichen MbO-Prozesses zwischen dem Chef oder der Chefin der Auslandvertretung und der angestellten Person vereinbart.[^156]
+<sup>2</sup> Ziel, Qualität, Umfang und Art der Interessenwahrungsaufgaben der angestellten Person und ihrer Begleitperson werden im Rahmen des jährlichen MbO-Prozesses zwischen dem Chef oder der Chefin der Auslandvertretung und der angestellten Person vereinbart.[^160]
 
-###### Art. 102[^157] Vergütung für die Interessenwahrung an Angestellte <br>bei den multilateralen Missionen in Genf (Art. 82 Abs. 3 Bst. a und c BPV)
+###### Art. 102[^161] Vergütung für die Interessenwahrung an Angestellte <br>bei den multilateralen Missionen in Genf (Art. 82 Abs. 3 Bst. a und c BPV)
 
 <sup>1</sup> Den Angestellten bei den multilateralen Missionen in Genf, die Interessenwahrungsaufgaben wahrzunehmen haben, werden die entsprechenden Auslagen vergütet.
 
@@ -825,21 +868,21 @@ Die Pauschale ist zurückzuerstatten, wenn:
 
 <sup>3</sup> Sie legen die Höhe der Vergütung für die Interessenwahrung nach Massgabe der Funktion und der Interessenwahrungsaufgaben der Angestellten sowie der repräsentativen Pflichten ihrer Begleitpersonen fest.
 
-## 11. Abschnitt: Pauschale für die Interessenwahrung[^158]
+## 11. Abschnitt: Pauschale für die Interessenwahrung[^162]
 
-###### Art. 103[^159] Anspruch (Art. 82 Abs. 3 Bst. c BPV)
+###### Art. 103[^163] Anspruch (Art. 82 Abs. 3 Bst. c BPV)
 
 Angestellte, die Interessenwahrungsaufgaben wahrzunehmen haben, erhalten eine Pauschale für ihre Auslagen.
 
-###### Art. 104[^160] Pauschale (Art. 82 Abs. 3 Bst. c BPV)
+###### Art. 104[^164] Pauschale (Art. 82 Abs. 3 Bst. c BPV)
 
 <sup>1</sup> Anspruch auf eine Pauschale haben Angestellte, die im Rahmen der Interessenwahrung und nach Absprache mit dem Chef oder der Chefin der Auslandvertretung Einladungen mit dienstlichem Charakter ausser Haus oder zu Hause durchführen.
 
 <sup>2</sup> Mit der Pauschale werden die Fahrauslagen innerhalb des Ortes und der näheren Agglomeration, die Kosten für erhöhten Garderobenbedarf und temporäre Kinderbetreuung sowie die Nebenkosten der Interessenwahrung vergütet.
 
-###### Art. 105[^161]
+###### Art. 105[^165]
 
-###### Art. 106[^162] Höhe der Pauschalen (Art. 82 Abs. 3 Bst. c BPV)
+###### Art. 106[^166] Höhe der Pauschalen (Art. 82 Abs. 3 Bst. c BPV)
 
 <sup>1</sup> Die Höhe der Pauschalen für die Angestellten und die Höhe des Begleitpersonenzuschlags (Art. 121) sind in Anhang 4 Teil 2 festgelegt und richten sich nach der Einstufung des Einsatzortes (Kat. I–IV) sowie der Funktionsstufe der Angestellten.
 
@@ -858,13 +901,13 @@ Die DR ist in diesem Zusammenhang für die folgenden Aufgaben zuständig:
 
 - a. Sie nimmt die Einteilung der Auslandsvertretungen gemäss Grösse und Bedeutung in die Kategorien D, G, K und I nach Anhang 4 Teil 1 vor.
 - b. Sie stuft die Einsatzorte gemäss den aussenpolitischen Interessen der Schweiz bei der Pflege der Aussenbeziehungen in die Kategorien I–IV ein.
-- c.[^163] Sie legt fest, welche der Funktionsstufen 3–6 den Angestellten höchstens zugewiesen werden darf.
+- c.[^167] Sie legt fest, welche der Funktionsstufen 3–6 den Angestellten höchstens zugewiesen werden darf.
 
 ###### Art. 107 Kürzung und Rückerstattung (Art. 82 Abs. 3 Bst. c BPV)
 
-<sup>1</sup> Die Pauschale für die Interessenwahrung wird teilweise oder ganz gekürzt und ist teilweise oder ganz zurückzuerstatten, wenn die Interessenwahrung nicht den jährlich im MbO-Prozess festgelegten Kriterien nach Artikel 101 Absatz 2 entspricht.[^164]
+<sup>1</sup> Die Pauschale für die Interessenwahrung wird teilweise oder ganz gekürzt und ist teilweise oder ganz zurückzuerstatten, wenn die Interessenwahrung nicht den jährlich im MbO-Prozess festgelegten Kriterien nach Artikel 101 Absatz 2 entspricht.[^168]
 
-<sup>2</sup> Der Anspruch auf die Pauschale erlischt bei einer Abwesenheit vom Einsatzort von mehr als 90 Tagen.[^165]
+<sup>2</sup> Der Anspruch auf die Pauschale erlischt bei einer Abwesenheit vom Einsatzort von mehr als 90 Tagen.[^169]
 
 ## 12. Abschnitt: Kaufkraftausgleich
 
@@ -874,8 +917,8 @@ Die DR ist in diesem Zusammenhang für die folgenden Aufgaben zuständig:
 
 Dem Kaufkraftausgleich unterliegen:
 
-- a.[^166] je nach Warenkorb 25 Prozent, 30 Prozent oder 35 Prozent des Lohnes nach den Artikeln 36, 39 und 40 BPV sowie der wiederkehrenden Leistungen nach den Artikeln 44, 46, 48, 50 und 51 BPV;
-- b.[^167] 80 Prozent der Leistungen nach Artikel 82 Absatz 3 Buchstaben a und c BPV.
+- a.[^170] je nach Warenkorb 25 Prozent, 30 Prozent oder 35 Prozent des Lohnes nach den Artikeln 36, 39 und 40 BPV sowie der wiederkehrenden Leistungen nach den Artikeln 44, 46, 48, 50 und 51 BPV;
+- b.[^171] 80 Prozent der Leistungen nach Artikel 82 Absatz 3 Buchstaben a und c BPV.
 
 <sup>2</sup> Ein negativer Kaufkraftausgleich wird mit dem Lohn und den Leistungen nach Absatz 1 verrechnet.
 
@@ -898,11 +941,11 @@ Ergibt die Preiserhebung eine Veränderung des Indexwerts für den Einsatzort de
 - a. bei einer Erhöhung des Indexwerts rückwirkend auf den Beginn des Quartals, in dem die Preiserhebung stattfand;
 - b. bei einer Herabsetzung des Indexwerts auf Beginn des Quartals, das der Preiserhebung folgt.
 
-<sup>2</sup> Die Anpassung des Kaufkraftausgleichs kann nach einer Preiserhebung ausgesetzt werden, wenn instabile wirtschaftliche und politische Rahmenbedingungen sowie unsichere Finanzmärkte vorliegen.[^168]
+<sup>2</sup> Die Anpassung des Kaufkraftausgleichs kann nach einer Preiserhebung ausgesetzt werden, wenn instabile wirtschaftliche und politische Rahmenbedingungen sowie unsichere Finanzmärkte vorliegen.[^172]
 
 ## 13. Abschnitt: Steuerfreiheit
 
-###### Art. 112[^169] Pauschale Berechnung (Art. 84 BPV)
+###### Art. 112[^173] Pauschale Berechnung (Art. 84 BPV)
 
 <sup>1</sup> Die Minderkosten wegen Steuerfreiheit der Angestellten im Ausland werden auf Grund der Berechnungsgrundlagen und pauschalen Abzugsmöglichkeiten, wie sie die Steuerverwaltung des Kantons Bern zur Berechnung der Einkommenssteuern von Steuerpflichtigen mit Wohnsitz in der Stadt Bern anwendet, berechnet.
 
@@ -910,8 +953,8 @@ Ergibt die Preiserhebung eine Veränderung des Indexwerts für den Einsatzort de
 
 Der Minderkostenabzug wird nach folgenden Kategorien berechnet:
 
-- a.[^170] alleinstehende Angestellte ohne Kinder;
-- b.[^171] alleinstehende Angestellte mit Kindern;
+- a.[^174] alleinstehende Angestellte ohne Kinder;
+- b.[^175] alleinstehende Angestellte mit Kindern;
 - c. verheiratete Angestellte ohne Kinder;
 - d. verheiratete Angestellte mit Kindern.
 
@@ -919,7 +962,7 @@ Der Minderkostenabzug wird nach folgenden Kategorien berechnet:
 
 ###### Art. 113 Individuelle Berechnung (Art. 84 BPV)
 
-<sup>1</sup> Fällt der Betrag des Minderkostenabzuges wegen Steuerfreiheit nach Artikel 112 Absatz 3 höher aus als jener Betrag, den die Angestellten als in der Stadt Bern Steuerpflichtige an Kantons- und Gemeindesteuern auf ihrem gesamten Einkommen entrichten müssten, so kann auf Nachweis hin eine Berichtigung beantragt werden.[^172]
+<sup>1</sup> Fällt der Betrag des Minderkostenabzuges wegen Steuerfreiheit nach Artikel 112 Absatz 3 höher aus als jener Betrag, den die Angestellten als in der Stadt Bern Steuerpflichtige an Kantons- und Gemeindesteuern auf ihrem gesamten Einkommen entrichten müssten, so kann auf Nachweis hin eine Berichtigung beantragt werden.[^176]
 
 <sup>2</sup> Eine Berichtigung des Minderkostenabzuges wegen Steuerfreiheit erfolgt nach Vorliegen einer definitiven Veranlagungsverfügung der direkten Bundessteuer des betreffenden Kalenderjahres (Gegenwartsbeurteilung).
 
@@ -929,9 +972,9 @@ Der Minderkostenabzug wird nach folgenden Kategorien berechnet:
 
 <sup>1</sup>
 
-Anlässlich einer Versetzung im oder ins Ausland oder eines Einsatzes im Ausland können den Angestellten bis längstens sechs Monate nach Ankunft am Einsatzort auf begründetes Gesuch hin Darlehen gewährt werden für:[^173]
+Anlässlich einer Versetzung im oder ins Ausland oder eines Einsatzes im Ausland können den Angestellten bis längstens sechs Monate nach Ankunft am Einsatzort auf begründetes Gesuch hin Darlehen gewährt werden für:[^177]
 
-- a.[^174] …
+- a.[^178] …
 - b. Mietzinsdepots;
 - c. Instandstellungsarbeiten;
 - d. den Kauf eines Personenwagens.
@@ -940,19 +983,19 @@ Anlässlich einer Versetzung im oder ins Ausland oder eines Einsatzes im Ausland
 
 ###### Art. 115 Rückzahlung (Art. 85 BPV)
 
-<sup>1</sup> Die Darlehen, ausgenommen solche auf Mietzinsdepots, sind in monatlichen Raten und innerhalb von höchstens vier Jahren zu tilgen.[^175]
+<sup>1</sup> Die Darlehen, ausgenommen solche auf Mietzinsdepots, sind in monatlichen Raten und innerhalb von höchstens vier Jahren zu tilgen.[^179]
 
 <sup>2</sup> Bei Veräusserung des Gegenstandes, für den das Darlehen gewährt wurde, wird die Restschuld sofort fällig.
 
-<sup>3</sup> Bei Auflösung des Mietvertrags, für den ein Darlehen auf das Mietzinsdepot gewährt wurde, wird das Darlehen einschliesslich allfälliger Zinsen sofort nach Rückzahlung des Depots fällig.[^176]
+<sup>3</sup> Bei Auflösung des Mietvertrags, für den ein Darlehen auf das Mietzinsdepot gewährt wurde, wird das Darlehen einschliesslich allfälliger Zinsen sofort nach Rückzahlung des Depots fällig.[^180]
 
-<sup>4</sup> Im Todesfall kann die DR ausnahmsweise auf die Rückforderung der Restschuld und der aufgelaufenen Zinsen verzichten.[^177]
+<sup>4</sup> Im Todesfall kann die DR ausnahmsweise auf die Rückforderung der Restschuld und der aufgelaufenen Zinsen verzichten.[^181]
 
 # 9. Kapitel: Begleitpersonen
 
 ## 1. Abschnitt: Erklärung der Lebenspartnerschaft
 
-###### Art. 116[^178]
+###### Art. 116[^182]
 
 Leben Angestellte in einer Lebenspartnerschaft, so geben sie und ihre Lebenspartner oder Lebenspartnerinnen der DR eine schriftliche Erklärung ab, in der sie das Bestehen der Lebenspartnerschaft bestätigen.
 
@@ -960,37 +1003,37 @@ Leben Angestellte in einer Lebenspartnerschaft, so geben sie und ihre Lebenspart
 
 ###### Art. 117 Anspruch (Art. 114 Abs. 3 BPV)
 
-<sup>1</sup> Die Angestellten haben für ihre Begleitpersonen Anspruch auf einen Begleitpersonenzuschlag zu einzelnen Vergütungen. Der Begleitpersonenzuschlag wird pro Haushalt nur einmal entrichtet.[^179]
+<sup>1</sup> Die Angestellten haben für ihre Begleitpersonen Anspruch auf einen Begleitpersonenzuschlag zu einzelnen Vergütungen. Der Begleitpersonenzuschlag wird pro Haushalt nur einmal entrichtet.[^183]
 
-<sup>2</sup> Der Anspruch auf einen Begleitpersonenzuschlag für einen neuen Lebenspartner oder eine neue Lebenspartnerin entsteht frühestens 24 Monate nach dem Erlöschen eines früheren Anspruchs und ab der nächsten Versetzung oder dem nächsten Einsatz. Massgebend ist der Zeitpunkt des Auszugs des früheren Lebenspartners oder der früheren Lebenspartnerin aus dem gemeinsamen Haushalt.[^180]
+<sup>2</sup> Der Anspruch auf einen Begleitpersonenzuschlag für einen neuen Lebenspartner oder eine neue Lebenspartnerin entsteht frühestens 24 Monate nach dem Erlöschen eines früheren Anspruchs und ab der nächsten Versetzung oder dem nächsten Einsatz. Massgebend ist der Zeitpunkt des Auszugs des früheren Lebenspartners oder der früheren Lebenspartnerin aus dem gemeinsamen Haushalt.[^184]
 
-<sup>3</sup> …[^181]
+<sup>3</sup> …[^185]
 
-<sup>4</sup> Der Begleitpersonenzuschlag zum pauschalen Kostenersatz nach Artikel 120 wird auch allein erziehenden Angestellten ausgerichtet, die für ihre im gleichen Haushalt lebenden Kinder Anspruch auf Familienzulage haben.[^182]
+<sup>4</sup> Der Begleitpersonenzuschlag zum pauschalen Kostenersatz nach Artikel 120 wird auch allein erziehenden Angestellten ausgerichtet, die für ihre im gleichen Haushalt lebenden Kinder Anspruch auf Familienzulage haben.[^186]
 
-<sup>5</sup> Abwesenheiten der Begleitpersonen vom gemeinsamen Haushalt von mehr als 90 Tagen pro Kalenderjahr sind der DR zu melden.[^183]
+<sup>5</sup> Abwesenheiten der Begleitpersonen vom gemeinsamen Haushalt von mehr als 90 Tagen pro Kalenderjahr sind der DR zu melden.[^187]
 
-###### Art. 118[^184] Beendigung des Anspruchs (Art. 114 Abs. 3 BPV)
+###### Art. 118[^188] Beendigung des Anspruchs (Art. 114 Abs. 3 BPV)
 
 Der Anspruch auf Begleitpersonenzuschläge erlischt am Ende des Monats, in welchem die Voraussetzungen dazu nicht mehr erfüllt sind.
 
-###### Art. 119[^185] Begleitpersonenzuschläge zu Inkonvenienz- und <br>Mobilitätsvergütung (Art. 81, 114 Abs. 3 BPV)
+###### Art. 119[^189] Begleitpersonenzuschläge zu Inkonvenienz- und <br>Mobilitätsvergütung (Art. 81, 114 Abs. 3 BPV)
 
 Die Begleitpersonenzuschläge zur Inkonvenienz- und zur Mobilitätsvergütung betragen zehn Prozent der den Angestellten entrichteten Inkonvenienz- bzw. Mobilitätsvergütung nach den Artikeln 80–86.
 
-###### Art. 120 Begleitpersonenzuschlag zum pauschalen Kostenersatz[^186] (Art. 82 Abs. 3 Bst. a, 114 Abs. 3 BPV)
+###### Art. 120 Begleitpersonenzuschlag zum pauschalen Kostenersatz[^190] (Art. 82 Abs. 3 Bst. a, 114 Abs. 3 BPV)
 
-<sup>1</sup> Der Begleitpersonenzuschlag zum pauschalen Kostenersatz beträgt 11 767 Franken pro Jahr.[^187]
+<sup>1</sup> Der Begleitpersonenzuschlag zum pauschalen Kostenersatz beträgt 11 767 Franken pro Jahr.[^191]
 
 <sup>2</sup> Die Kürzung des Zuschlags richtet sich nach Artikel 89.
 
-###### Art. 121 Begleitpersonenzuschlag zur Pauschale für die Interessenwahrung[^188] (Art. 82 Abs. 3 Bst. c, 114 Abs. 3 BPV)
+###### Art. 121 Begleitpersonenzuschlag zur Pauschale für die Interessenwahrung[^192] (Art. 82 Abs. 3 Bst. c, 114 Abs. 3 BPV)
 
-<sup>1</sup> Die Angestellten haben Anspruch auf einen Begleitpersonenzuschlag zur Pauschale für die Interessenwahrung, wenn sich ihre Begleitpersonen gemäss einer Vereinbarung an den Aufgaben zur Interessenwahrung beteiligen.[^189]
+<sup>1</sup> Die Angestellten haben Anspruch auf einen Begleitpersonenzuschlag zur Pauschale für die Interessenwahrung, wenn sich ihre Begleitpersonen gemäss einer Vereinbarung an den Aufgaben zur Interessenwahrung beteiligen.[^193]
 
 <sup>2</sup> Der Betrag des Zuschlags ist in Anhang 4 festgelegt.
 
-<sup>3</sup> Für die Kürzung und die Rückerstattung des Zuschlags gilt Artikel 107 sinngemäss.[^190]
+<sup>3</sup> Für die Kürzung und die Rückerstattung des Zuschlags gilt Artikel 107 sinngemäss.[^194]
 
 ###### Art. 122 Leistungen bei Krankheit (Art. 86, 114 Abs. 3 BPV)
 
@@ -998,7 +1041,7 @@ Die Begleitpersonenzuschläge zur Inkonvenienz- und zur Mobilitätsvergütung be
 
 <sup>2</sup> Die Leistungen der Versicherung und der Bundesbeitrag für die Begleitpersonen können im Rahmen des in Artikel 86 Absatz 2 BPV vorgesehenen Kollektivversicherungsvertrags geregelt werden.
 
-## 2a. Abschnitt:[^191] Allgemeine Unterstützungsmassnahmen (Art. 114 Abs. 3 BPV)
+## 2a. Abschnitt:[^195] Allgemeine Unterstützungsmassnahmen (Art. 114 Abs. 3 BPV)
 
 ###### Art 122a
 
@@ -1013,20 +1056,20 @@ Das EDA kann mit Beiträgen an die Angestellten Massnahmen zur Verbesserung der 
 Das EDA beteiligt sich an den Kosten der Begleitperson für ihre berufliche Vorsorge, wenn:
 
 - a. der Vorsorgevertrag mit einer Vorsorgeträgerin, die der Versicherungs- oder Bankenaufsicht unterstellt ist und Sitz in der Schweiz hat, abgeschlossen wurde;
-- b.[^192] …
+- b.[^196] …
 - c. der Vorsorgevertrag eine Klausel über die Prämienbefreiung bei Invalidität enthält;
-- d.[^193] …
+- d.[^197] …
 
 <sup>1bis</sup>
 
 In Abweichung zu Absatz 1 kann eine Kostenbeteiligung für andere Vorsorgeformen bewilligt werden, wenn die Begleitperson:
 
 - a. aus Gesundheits- oder aus Altersgründen keinen Vorsorgevertrag nach Absatz 1 abschliessen kann; oder
-- b. für den Fall der Invalidität infolge Krankheit oder Unfall auf andere Weise bereits ausreichend abgesichert ist.[^194]
+- b. für den Fall der Invalidität infolge Krankheit oder Unfall auf andere Weise bereits ausreichend abgesichert ist.[^198]
 
-<sup>2</sup> Absatz 1 gilt für Begleitpersonen von Angestellten nach Artikel 1 Absatz 1 auch bei einem Arbeitsort in der Schweiz, frühestens aber nach der ersten Versetzung, oder wenn ein Anspruch auf Leistungen nach Artikel 93 besteht.[^195]
+<sup>2</sup> Absatz 1 gilt für Begleitpersonen von Angestellten nach Artikel 1 Absatz 1 auch bei einem Arbeitsort in der Schweiz, frühestens aber nach der ersten Versetzung, oder wenn ein Anspruch auf Leistungen nach Artikel 93 besteht.[^199]
 
-###### Art. 124[^196] Betrag der Beteiligung (Art. 114 Abs. 3 BPV)
+###### Art. 124[^200] Betrag der Beteiligung (Art. 114 Abs. 3 BPV)
 
 <sup>1</sup> Erzielt die Begleitperson ein Erwerbs- oder Renteneinkommen bis 18 000 Franken im Jahr, so beteiligt sich das EDA mit 7400 Franken an ihren Kosten für die berufliche Vorsorge.
 
@@ -1038,7 +1081,7 @@ In Abweichung zu Absatz 1 kann eine Kostenbeteiligung für andere Vorsorgeformen
 
 Der Anspruch auf Beteiligung an den Kosten für die berufliche Vorsorge der Begleitperson erlischt, wenn:
 
-- a.[^197] ein Angestellter oder eine Angestellte nach Artikel 1 Absatz 1 acht Jahre in Folge in der Schweiz im Einsatz gestanden ist und keine Versetzung ins Ausland erfolgt;
+- a.[^201] ein Angestellter oder eine Angestellte nach Artikel 1 Absatz 1 acht Jahre in Folge in der Schweiz im Einsatz gestanden ist und keine Versetzung ins Ausland erfolgt;
 - b. der oder die Angestellte aus dem EDA ausscheidet;
 - c. die Begleitperson das ordentliche Pensionsalter erreicht.
 
@@ -1050,15 +1093,15 @@ Erleiden Begleitpersonen Vermögenseinbussen unter den Voraussetzungen nach Arti
 
 # 10. Kapitel: Kinder
 
-## 1. Abschnitt: Pauschaler Kostenersatz[^198]
+## 1. Abschnitt: Pauschaler Kostenersatz[^202]
 
 ###### Art. 127
 
-<sup>1</sup> Den Angestellten wird für die Kinder ein pauschaler Kostenersatz von 1723 Franken pro Jahr und Kind entrichtet, solange sie im gemeinsamen Haushalt leben.[^199]
+<sup>1</sup> Den Angestellten wird für die Kinder ein pauschaler Kostenersatz von 1723 Franken pro Jahr und Kind entrichtet, solange sie im gemeinsamen Haushalt leben.[^203]
 
-<sup>2</sup> Der Kostenersatz wird nur einmal pro Haushalt entrichtet.[^200]
+<sup>2</sup> Der Kostenersatz wird nur einmal pro Haushalt entrichtet.[^204]
 
-## 1a. Abschnitt:[^201] Beiträge für familienergänzende Kinderbetreuung im Ausland
+## 1a. Abschnitt:[^205] Beiträge für familienergänzende Kinderbetreuung im Ausland
 
 ###### Art. 127a
 
@@ -1074,7 +1117,7 @@ Für die familienergänzende Kinderbetreuung gelten Artikel 75*a* und 75*b* BPV 
 
 <sup>1</sup>
 
-Das EDA gewährt den Angestellten Beiträge an:[^202]
+Das EDA gewährt den Angestellten Beiträge an:[^206]
 
 - a. die Kosten der Grundausbildung, Umschulung und Berufsberatung;
 - b. die Mehrkosten eines Hochschulstudiums oder einer auf einer Lehre aufbauenden Berufsausbildung;
@@ -1082,15 +1125,15 @@ Das EDA gewährt den Angestellten Beiträge an:[^202]
 
 <sup>2</sup> Die DR setzt im Einvernehmen mit dem EFD die Anforderungen an die Ausbildung und an die Bildungsstätten sowie die Höhe der Beiträge an die Ausbildungskosten fest.
 
-<sup>3</sup> Die Gewährung von Beiträgen an die Ausbildungskosten ist ausgeschlossen, wenn die Angestellten seit ihrer Anstellung nie mit den Kindern in gemeinsamem Haushalt gelebt haben.[^203]
+<sup>3</sup> Die Gewährung von Beiträgen an die Ausbildungskosten ist ausgeschlossen, wenn die Angestellten seit ihrer Anstellung nie mit den Kindern in gemeinsamem Haushalt gelebt haben.[^207]
 
 ###### Art. 129 Beginn und Beendigung der Beiträge an die Ausbildungskosten (Art. 82 Abs. 3 Bst. a, 114 Abs. 3 BPV)
 
-<sup>1</sup> Die Ausbildungskostenbeiträge werden frühestens für das Jahr gewährt, in dem das Kind das 4. Altersjahr vollendet. Vorbehalten bleibt die Gewährung von Ausbildungskostenbeiträgen für Kinder, die jünger sind, wenn am Einsatzort im Ausland der obligatorische Schulunterricht früher beginnt.[^204]
+<sup>1</sup> Die Ausbildungskostenbeiträge werden frühestens für das Jahr gewährt, in dem das Kind das 4. Altersjahr vollendet. Vorbehalten bleibt die Gewährung von Ausbildungskostenbeiträgen für Kinder, die jünger sind, wenn am Einsatzort im Ausland der obligatorische Schulunterricht früher beginnt.[^208]
 
 <sup>2</sup> Die Ausbildungskostenbeiträge werden bis zur Maturität oder zu einem vergleichbaren Schulabschluss, bis zur Beendigung der ersten Berufsausbildung, bis zum ersten Hochschulabschluss oder Abschluss einer auf der Lehre aufbauenden Berufsausbildung, längstens aber bis zum vollendeten 25. Altersjahr des Kindes gewährt.
 
-###### Art. 130[^205] Ausbildungskostenbeiträge in der Schweiz
+###### Art. 130[^209] Ausbildungskostenbeiträge in der Schweiz
 
 <sup>1</sup> Versetzungspflichtigen Angestellten können nach erfolgtem Einsatz im Ausland oder im Hinblick auf einen solchen auch in der Schweiz Beiträge an Ausbildungskosten entrichtet werden.
 
@@ -1108,7 +1151,7 @@ Erleiden Kinder Vermögenseinbussen unter den Voraussetzungen nach Artikel 87 BP
 
 ## 1. Abschnitt: Allgemeines
 
-###### Art. 132[^206] Versetzungspflicht (Art. 21 Abs. 1 Bst. a und c<sup>bis</sup> BPG<sup>[^207]</sup>, Art. 25 Abs. 4 BPV)
+###### Art. 132[^210] Versetzungspflicht (Art. 21 Abs. 1 Bst. a und c<sup>bis</sup> BPG<sup>[^211]</sup>, Art. 25 Abs. 4 BPV)
 
 <sup>1</sup> Die versetzungspflichtigen Angestellten des EDA können jederzeit an der Zentrale oder im Ausland eingesetzt werden.
 
@@ -1135,9 +1178,9 @@ Nach Ablauf der nachfolgenden minimalen Aufenthaltsdauer an Einsatzorten mit seh
 
 <sup>2</sup> Sie sind verantwortlich für den Gebrauch von ihren Vorrechten und Immunitäten, den die ihrem Haushalt angehörenden Personen machen.
 
-###### Art. 135[^208] Bezug von Ferien
+###### Art. 135[^212] Bezug von Ferien
 
-Die Angestellten können durch die Vorgesetzten verpflichtet werden, Ferien zu beziehen:[^209]
+Die Angestellten können durch die Vorgesetzten verpflichtet werden, Ferien zu beziehen:[^213]
 
 - a. bei Dienstreisen;
 - b. bei Versetzungs- und Einsatzreisen;
@@ -1151,9 +1194,9 @@ Die Angestellten haben die ihnen am Einsatzort zugewiesenen Residenzen und Diens
 
 <sup>1</sup> Wird den Angestellten keine Wohnung nach Artikel 136 zugewiesen, so besteht freie Wohnungswahl.
 
-<sup>2</sup> Die Chefs und Chefinnen der Auslandvertretungen können die Wohnungswahl in begründeten Einzelfällen einschränken oder eine Wohnung ablehnen, wenn diese den Sicherheitsanforderungen oder der Funktion der ihnen unterstellten Angestellten nicht entspricht.[^210]
+<sup>2</sup> Die Chefs und Chefinnen der Auslandvertretungen können die Wohnungswahl in begründeten Einzelfällen einschränken oder eine Wohnung ablehnen, wenn diese den Sicherheitsanforderungen oder der Funktion der ihnen unterstellten Angestellten nicht entspricht.[^214]
 
-###### Art. 138[^211] Lohneinwechslungen
+###### Art. 138[^215] Lohneinwechslungen
 
 Die DR kann für Auslandvertretungen besondere Vorschriften über die Lohneinwechslungen der in Schweizer Franken entlöhnten Angestellten in die am Einsatzort geltende Währung erlassen.
 
@@ -1181,13 +1224,13 @@ Inhaber und Inhaberinnen eines Diplomaten- oder Dienstpasses müssen für Reisen
 
 ###### Art. 142 Meldepflicht (Art. 95 BPV)
 
-Die Angestellten melden der zuständigen Stelle:[^212]
+Die Angestellten melden der zuständigen Stelle:[^216]
 
 - a. die Zugehörigkeit zu einem Verein mit Sitz im Ausland;
 - b. nicht dienstlich veranlasste Veröffentlichungen, Vorträge und öffentliche Erklärungen im Aussendienst, wenn sie die Aussenpolitik der Schweiz bzw. die Tätigkeit des EDA betreffen;
 - c. das Verlassen des Aufenthaltsstaates.
 
-###### Art. 143[^213]
+###### Art. 143[^217]
 
 ###### Art. 144 Titel und Orden ausländischer Behörden
 
@@ -1223,55 +1266,55 @@ Werden die Angestellten oder ihre Begleitpersonen zu einer Aussage vor einem Org
 
 ###### Art. 149
 
-<sup>1</sup> Die Versetzungsentscheide nach Artikel 34 Absatz 1<sup>bis</sup> des Bundespersonalgesetzes vom 24. März 2000[^214] (BPG) und Artikel 6 dieser Verordnung können im Rahmen eines Einwendungsverfahrens überprüft werden.[^215]
+<sup>1</sup> Die Versetzungsentscheide nach Artikel 34 Absatz 1<sup>bis</sup> des Bundespersonalgesetzes vom 24. März 2000[^218] (BPG) und Artikel 6 dieser Verordnung können im Rahmen eines Einwendungsverfahrens überprüft werden.[^219]
 
-<sup>2</sup> Die versetzungspflichtigen Angestellten können Gründe nach Artikel 132 Absatz 4, die aus ihrer Sicht gegen einen Versetzungsentscheid sprechen, auf dem Dienstweg vorbringen. Über die vorgebrachten Gründe befindet das EDA nach Anhörung der Transferkommission.[^216]
+<sup>2</sup> Die versetzungspflichtigen Angestellten können Gründe nach Artikel 132 Absatz 4, die aus ihrer Sicht gegen einen Versetzungsentscheid sprechen, auf dem Dienstweg vorbringen. Über die vorgebrachten Gründe befindet das EDA nach Anhörung der Transferkommission.[^220]
 
 <sup>3</sup> Die Zusammensetzung und die Aufgaben der Transferkommission werden in einem vom EDA erlassenen Reglement geregelt.
 
-## 2. Abschnitt: Überprüfung der Differenzbereinigung[^217]
+## 2. Abschnitt: Überprüfung der Differenzbereinigung[^221]
 
-###### Art. 150[^218]
+###### Art. 150[^222]
 
-###### Art. 151[^219] …[^220]
+###### Art. 151[^223] …[^224]
 
-Die Überprüfung der Differenzbereinigung nach Artikel 6 Absatz 2 VPBV[^221] erfolgt:
+Die Überprüfung der Differenzbereinigung nach Artikel 6 Absatz 2 VPBV[^225] erfolgt:
 
 - a. für die Missionschefs und Missionschefinnen: durch den Chef oder die Chefin der DR;
 - b. für das übrige Personal: durch den Personalchef oder die Personalchefin des EDA.
 
 ## 3. Abschnitt: …
 
-###### Art. 152 und 153[^222]
+###### Art. 152 und 153[^226]
 
-###### Art. 154 und 155[^223]
+###### Art. 154 und 155[^227]
 
 # 13. Kapitel: Schlussbestimmungen
 
 ## 1. Abschnitt: Weisungen
 
-###### Art. 156 …[^224]
+###### Art. 156 …[^228]
 
 Die DR erlässt Weisungen in den Bereichen:
 
 - a. Personalbeurteilung (Art. 10 ff.);
-- b.[^225] Eintrittsverfahren (Art. 14–19);
+- b.[^229] Eintrittsverfahren (Art. 14–19);
 - c. Indexierung der Einsatzorte (Art. 23);
 - d. Sonderzulagen für Einsätze in Krisengebieten (Art. 36);
-- e.[^226] …
+- e.[^230] …
 - f. Wochenarbeitszeit (Art. 47);
 - g. Pikettdienst (Art. 44 und 49);
-- h.[^227] Ferien und Urlaub (Art. 53–60);
+- h.[^231] Ferien und Urlaub (Art. 53–60);
 - i. Vergütung von Reisen, die nicht Dienstreisen sind (Art. 61 und 64 Abs. 2);
 - j. Vergütung von Übernachtungen und Mahlzeiten im Ausland (Art. 67);
 - k. Auslagen für die Teilnahme an Zulassungswettbewerben (Art. 68 und 69);
-- l.[^228] Vergütung bei Temporäreinsätzen im Ausland und bei Revisionsreisen (Art. 70–72);
+- l.[^232] Vergütung bei Temporäreinsätzen im Ausland und bei Revisionsreisen (Art. 70–72);
 - m. Lohn und weitere Leistungen bei Krankheit und Unfall sowie bei Militär- und Zivildienst im Ausland (Art. 74 und 78);
 - n. Vergütungen bei Versetzungen (Art. 90 ff.);
-- o.[^229] Vergütungen von Reisekosten bei Todesfällen, bei Reisen zwecks medizinischer Behandlung, bei Konsultationsreisen und bei Besuchsreisen (Art. 94–99);
+- o.[^233] Vergütungen von Reisekosten bei Todesfällen, bei Reisen zwecks medizinischer Behandlung, bei Konsultationsreisen und bei Besuchsreisen (Art. 94–99);
 - p. Beitrag an Wohnungsmiete (Art. 100);
-- q.[^230] Vergütung für die Interessenwahrung (Art. 101 ff.);
-- r.[^231] Pauschale für die Interessenwahrung (Art. 103 ff.);
+- q.[^234] Vergütung für die Interessenwahrung (Art. 101 ff.);
+- r.[^235] Pauschale für die Interessenwahrung (Art. 103 ff.);
 - s. Festlegung und Fortrechnung des Kaufkraftausgleichs (Art. 108 ff.);
 - t. Individuelle Berechnung des Minderkostenabzugs wegen Steuerfreiheit (Art. 113);
 - u. Darlehen (Art. 114 ff.);
@@ -1287,18 +1330,18 @@ Die DR erlässt Weisungen in den Bereichen:
 
 Die nachstehenden Reglemente werden aufgehoben:
 
-- a. das Vollzugsreglement I vom 21. Dezember 2001[^232];
-- b. das Vollzugsreglement II vom 6. April 1976[^233];
-- c. das Vollzugsreglement V vom 1. Januar 2002[^234];
-- d. das Vollzugsreglement VII vom 1. Januar 2002[^235].
+- a. das Vollzugsreglement I vom 21. Dezember 2001[^236];
+- b. das Vollzugsreglement II vom 6. April 1976[^237];
+- c. das Vollzugsreglement V vom 1. Januar 2002[^238];
+- d. das Vollzugsreglement VII vom 1. Januar 2002[^239].
 
 <sup>2</sup> Die nachstehenden Reglemente werden wie folgt geändert:
 
-…[^236]
+…[^240]
 
 ## 3. Abschnitt: Übergangsbestimmungen
 
-###### Art. 158[^237]
+###### Art. 158[^241]
 
 ###### Art. 159 Beibehaltung der bisherigen Lohnklasse (Art. 33)
 
@@ -1306,17 +1349,17 @@ Die nachstehenden Reglemente werden aufgehoben:
 
 <sup>2</sup> Angestellte des konsularischen Dienstes, die beim Inkrafttreten dieser Verordnung in den Lohnklassen 10, 17, 21 und 25 eingereiht sind, behalten diese Lohnklassen bis zur nächsten Beförderung bei.
 
-###### Art. 160[^238] Übergangsbestimmungen zur Änderung vom 14. Juni 2013
+###### Art. 160[^242] Übergangsbestimmungen zur Änderung vom 14. Juni 2013
 
-Für versetzungspflichtige Angestellte des EDA und Angehörige des Rotationspersonals der DEZA, die gestützt auf Artikel 8 Absatz 2 der Verordnung vom 20. Februar 2013[^239] über die Pensionierung von Angehörigen der besonderen Personalkategorien die vorzeitige Pensionierung nach dem bisherigen Recht verlangt haben, gelten weiterhin die Artikel 22–25 und 158 sowie Anhang 1[^240] bisherigen Rechts.
+Für versetzungspflichtige Angestellte des EDA und Angehörige des Rotationspersonals der DEZA, die gestützt auf Artikel 8 Absatz 2 der Verordnung vom 20. Februar 2013[^243] über die Pensionierung von Angehörigen der besonderen Personalkategorien die vorzeitige Pensionierung nach dem bisherigen Recht verlangt haben, gelten weiterhin die Artikel 22–25 und 158 sowie Anhang 1[^244] bisherigen Rechts.
 
-###### Art. 161[^241] Übergangsbestimmungen zur Änderung vom 29. November 2013
+###### Art. 161[^245] Übergangsbestimmungen zur Änderung vom 29. November 2013
 
 <sup>1</sup> Beförderungen, die auf den 1. Januar 2014 wirksam werden, erfolgen nach dem bisherigen Recht oder, wenn es für die betroffene Person günstiger ist, nach den Bestimmungen der Änderung vom 29. November 2013 dieser Verordnung.
 
 <sup>2</sup> Beförderungen in ein höheres Funktionsband werden in Abweichung von Artikel 26 Absatz 3 auf den 1. Januar 2014 wirksam.
 
-###### Art. 161a[^242] Übergangsbestimmungen zur Änderung vom 16. November 2014
+###### Art. 161a[^246] Übergangsbestimmungen zur Änderung vom 16. November 2014
 
 <sup>1</sup> Arbeitsverhältnisse mit dem Rotationspersonal nach Artikel 3 Buchstabe f des bisherigen Rechts richten sich mit Ablauf der Fristen nach Artikel 30*a* Absätze 1–3 BPV nach dem neuen Recht. Vorbehalten sind Ausnahmen für Angestellte, denen die Erfüllung der Versetzungspflicht nicht zumutbar ist. Diese Angestellten werden in der bisherigen oder einer zumutbaren neuen Funktion weiterbeschäftigt, gehören aber nicht mehr zum Rotationspersonal.
 
@@ -1324,13 +1367,13 @@ Für versetzungspflichtige Angestellte des EDA und Angehörige des Rotationspers
 
 <sup>3</sup> Für die Kostenbeteiligung des EDA nach Artikel 123 Absatz 2 werden beim Rotationspersonal nach Artikel 3 Buchstabe f des bisherigen Rechts, soweit es nach neuem Recht versetzungspflichtig ist, die Auslandeinsätze in den letzten vier Jahren vor dem Inkrafttreten der Änderung vom 16. November 2014 wie Versetzungen angerechnet.
 
-###### Art. 161b[^243] Übergangsbestimmungen zur Änderung vom 3. Mai 2018: anwendbares Recht
+###### Art. 161b[^247] Übergangsbestimmungen zur Änderung vom 3. Mai 2018: anwendbares Recht
 
 <sup>1</sup> Alle Arbeitsverhältnisse, die vor dem 1. Januar 2019 abgeschlossen wurden und über dieses Datum hinaus fortdauern, unterstehen ab dem 1. Januar 2019 dem neuen Recht.
 
-<sup>2</sup> Die Angestellten der Karrieredienste nach Artikel 2 Absatz 2 VBPV-EDA, in der Fassung vom 1. Januar 2017, erhalten vor dem 1. Januar 2019 einen neuen schriftlichen Arbeitsvertrag nach Artikel 8 BPG[^244].
+<sup>2</sup> Die Angestellten der Karrieredienste nach Artikel 2 Absatz 2 VBPV-EDA, in der Fassung vom 1. Januar 2017, erhalten vor dem 1. Januar 2019 einen neuen schriftlichen Arbeitsvertrag nach Artikel 8 BPG[^248].
 
-###### Art. 161c[^245] Übergangsbestimmungen zur Änderung vom 3. Mai 2018: Dienstzugehörigkeit
+###### Art. 161c[^249] Übergangsbestimmungen zur Änderung vom 3. Mai 2018: Dienstzugehörigkeit
 
 Ab dem 1. Januar 2019 gilt folgende Dienstzugehörigkeit:
 
@@ -1340,7 +1383,7 @@ Ab dem 1. Januar 2019 gilt folgende Dienstzugehörigkeit:
 - d. Die Angestellten des konsularischen Dienstes nach Artikel 2 Absatz 2 Buchstabe b des bisherigen Rechts, die bereits in das Funktionsband 2 des konsularischen Dienstes befördert wurden oder die im EDA eine Funktion ausüben, die bisher im Funktionsband 2 oder 3 des konsularischen Dienstes eingereiht war, gehören der Karriere Konsularisches, Betriebsführung und Finanzen nach Artikel 2 Buchstabe c des neuen Rechts an.
 - e. Die übrigen Angestellten des konsularischen Dienstes nach bisherigem Recht gehören dem Fachpersonal nach Artikel 2 des neuen Rechts mit Versetzungspflicht an.
 
-###### Art. 161d[^246] Übergangsbestimmungen zur Änderung vom 3. Mai 2018: Lohnbesitzstand
+###### Art. 161d[^250] Übergangsbestimmungen zur Änderung vom 3. Mai 2018: Lohnbesitzstand
 
 <sup>1</sup> Übersteigt der Lohn der Angestellten der Karrieredienste nach Artikel 2 Absatz 2 des bisherigen Rechts den Höchstbetrag der Lohnklasse der Funktion, die sie am 1. Januar 2019 ausüben, so bleibt er mindestens bis zu ihrer nächsten Versetzung unverändert.
 
@@ -1359,9 +1402,16 @@ Der Lohn von Angestellten nach Artikel 2 Absatz 2 Buchstabe b des bisherigen Rec
 
 <sup>5</sup> In den Fällen nach den Absätzen 1–4 wird der Lohn vom Teuerungsausgleich und von einer Lohnerhöhung ausgenommen, bis er den Betrag nicht mehr übersteigt, der aufgrund der Funktionsbewertung gerechtfertigt ist.
 
-###### Art. 161e[^247] Übergangsbestimmung zur Änderung vom 30. Oktober 2020
+###### Art. 161e[^251] Übergangsbestimmung zur Änderung vom 30. Oktober 2020
 
 Ausbildungskostenbeiträge in der Schweiz, die Angestellten zum Zeitpunkt des Inkrafttretens der Änderung vom 30. Oktober 2020 nach Artikel 130 des bisherigen Rechts zugesprochen wurden, können bis zur nächsten Versetzung ins Ausland, längstens aber bis am 31. Juli 2023 nach bisherigem Recht gewährt werden.
+
+###### Art. 161f[^252] Übergangsbestimmungen zur Änderung vom 31. März 2025: Dienstzugehörigkeit
+
+Ab dem 1. April 2025 gilt folgende Dienstzugehörigkeit:
+
+- a. Die Angestellten der Karriere Konsularisches, Betriebsführung und Finanzen nach Artikel 2 Buchstabe c des bisherigen Rechts gehören als konsularisches Managementpersonal der konsularischen Karriere nach Artikel 2 Buchstabe c des neuen Rechts an.
+- b. Die Angestellten des Fachpersonals nach Artikel 2 des bisherigen Rechts, die konsularische Aufgaben erfüllen, gehören als konsularisches Fachpersonal der konsularischen Karriere nach Artikel 2 Buchstabe c des neuen Rechts an.
 
 ## 4. Abschnitt: Inkrafttreten
 
@@ -1477,247 +1527,252 @@ Der zur Anwendung gelangende Kaufkraftausgleich (KKA) richtet sich nach dem aufg
 [^1]: SR 172.220.111.3
 [^2]: Fassung gemäss Ziff. I der V des EDA vom 16. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4453).
 [^3]: Fassung gemäss Ziff. I der V des EDA vom 3. Mai 2018, in Kraft am 1. Jan. 2019 (AS 2018 1867).
-[^4]: Fassung gemäss Ziff. I der V des EDA vom 30. Okt. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4745).
-[^5]: Eingefügt durch Ziff. I der V des EDA vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4569).
-[^6]: Fassung gemäss Ziff. I der V des EDA vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4569).
-[^7]: Fassung gemäss Ziff. I der V des EDA vom 15. Sept. 2009, in Kraft seit 1. Okt. 2009 (AS 2009 4705).
-[^8]: Ausdruck gemäss Ziff. I der V des EDA vom 14. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013 1771). Diese Änd. ist im ganzen Erlass berücksichtigt.
-[^9]: Aufgehoben durch Ziff. I der V des EDA vom 3. Mai 2018, mit Wirkung seit 1. Jan. 2019 (AS 2018 1867).
-[^10]: Fassung gemäss Ziff. I der V des EDA vom 9. März 2014, in Kraft seit 1. April 2014 (AS 2014 691).
-[^11]: Fassung gemäss Ziff. I der V des EDA vom 3. Mai 2018, in Kraft seit 1. Jan. 2019 (AS 2018 1867).
-[^12]: Aufgehoben durch Ziff. I der V des EDA vom 3. Mai 2018, mit Wirkung seit 1. Jan. 2019 (AS 2018 1867).
-[^13]: Fassung gemäss Ziff. I der V des EDA vom 3. Mai 2018, in Kraft seit 1. Jan. 2019 (AS 2018 1867).
-[^14]: Fassung gemäss Ziff. I der V des EDA vom 30. Okt. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4745).
-[^15]: Eingefügt durch Ziff. I der V des EDA vom 30. Okt. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4745).
-[^16]: Aufgehoben durch Ziff. I der V des EDA vom 30. Okt. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 4745).
-[^17]: Fassung gemäss Ziff. I der V des EDA vom 1. Febr. 2008, in Kraft seit 15. Febr. 2008 (AS 2008 347).
-[^18]: SR 0.191.01
-[^19]: SR 0.191.02
-[^20]: Aufgehoben durch Ziff. I der V des EDA vom 14. Juni 2013, mit Wirkung seit 1. Juli 2013 (AS 2013 1771).
-[^21]: Fassung gemäss Ziff. I der V des EDA vom 14. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013 1771).
+[^4]: Fassung gemäss Ziff. I der V des EDA vom 31. März 2025, in Kraft seit 1. Mai 2025 (AS 2025 232).
+[^5]: Fassung gemäss Ziff. I der V des EDA vom 30. Okt. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4745).
+[^6]: Eingefügt durch Ziff. I der V des EDA vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4569).
+[^7]: Fassung gemäss Ziff. I der V des EDA vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4569).
+[^8]: Fassung gemäss Ziff. I der V des EDA vom 15. Sept. 2009, in Kraft seit 1. Okt. 2009 (AS 2009 4705).
+[^9]: Ausdruck gemäss Ziff. I der V des EDA vom 14. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013 1771). Diese Änd. ist im ganzen Erlass berücksichtigt.
+[^10]: Aufgehoben durch Ziff. I der V des EDA vom 3. Mai 2018, mit Wirkung seit 1. Jan. 2019 (AS 2018 1867).
+[^11]: Fassung gemäss Ziff. I der V des EDA vom 9. März 2014, in Kraft seit 1. April 2014 (AS 2014 691).
+[^12]: Fassung gemäss Ziff. I der V des EDA vom 3. Mai 2018, in Kraft seit 1. Jan. 2019 (AS 2018 1867).
+[^13]: Aufgehoben durch Ziff. I der V des EDA vom 3. Mai 2018, mit Wirkung seit 1. Jan. 2019 (AS 2018 1867).
+[^14]: Fassung gemäss Ziff. I der V des EDA vom 3. Mai 2018, in Kraft seit 1. Jan. 2019 (AS 2018 1867).
+[^15]: Fassung gemäss Ziff. I der V des EDA vom 30. Okt. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4745).
+[^16]: Eingefügt durch Ziff. I der V des EDA vom 30. Okt. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4745).
+[^17]: Aufgehoben durch Ziff. I der V des EDA vom 30. Okt. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 4745).
+[^18]: Fassung gemäss Ziff. I der V des EDA vom 1. Febr. 2008, in Kraft seit 15. Febr. 2008 (AS 2008 347).
+[^19]: SR 0.191.01
+[^20]: SR 0.191.02
+[^21]: Aufgehoben durch Ziff. I der V des EDA vom 14. Juni 2013, mit Wirkung seit 1. Juli 2013 (AS 2013 1771).
 [^22]: Fassung gemäss Ziff. I der V des EDA vom 14. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013 1771).
-[^23]: Fassung gemäss Ziff. I der V des EDA vom 3. Mai 2018, in Kraft seit 1. Jan. 2019 (AS 2018 1867).
-[^24]: Aufgehoben durch Ziff. I der V des EDA vom 9. März 2014, mit Wirkung seit 1. April 2014 (AS 2014 691).
-[^25]: Fassung gemäss Ziff. I der V des EDA vom 3. Mai 2018, in Kraft seit 1. Jan. 2019 (AS 2018 1867).
+[^23]: Fassung gemäss Ziff. I der V des EDA vom 14. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013 1771).
+[^24]: Fassung gemäss Ziff. I der V des EDA vom 3. Mai 2018, in Kraft seit 1. Jan. 2019 (AS 2018 1867).
+[^25]: Aufgehoben durch Ziff. I der V des EDA vom 9. März 2014, mit Wirkung seit 1. April 2014 (AS 2014 691).
 [^26]: Fassung gemäss Ziff. I der V des EDA vom 3. Mai 2018, in Kraft seit 1. Jan. 2019 (AS 2018 1867).
-[^27]: Fassung gemäss Ziff. I der V des EDA vom 16. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4453).
-[^28]: Aufgehoben durch Ziff. I der V des EDA vom 3. Mai 2018, mit Wirkung seit 1. Jan. 2019 (AS 2018 1867).
-[^29]: Fassung gemäss Ziff. I der V des EDA vom 3. Mai 2018, in Kraft seit 1. Jan. 2019 (AS 2018 1867).
-[^30]: Fassung gemäss Ziff. I der V des EDA vom 13. Dez. 2021, in Kraft seit 1. März 2022 (AS 2021 874).
-[^31]: Fassung gemäss Ziff. I der V des EDA vom 30. Okt. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4745).
-[^32]: Fassung gemäss Ziff. I der V des EDA vom 30. Okt. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4745).
-[^33]: Fassung gemäss Ziff. I der V des EDA vom 13. Dez. 2021, in Kraft seit 1. März 2022 (AS 2021 874).
-[^34]: Fassung gemäss Ziff. I der V des EDA vom 13. Dez. 2021, in Kraft seit 1. März 2022 (AS 2021 874).
-[^35]: Fassung gemäss Ziff. I der V des EDA vom 13. Dez. 2021, in Kraft seit 1. März 2022 (AS 2021 874).
-[^36]: Eingefügt durch Ziff. I der V des EDA vom 30. Okt. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4745).
-[^37]: Fassung gemäss Ziff. I der V des EDA vom 14. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013 1771).
-[^38]: Fassung gemäss Ziff. I der V des EDA vom 3. Mai 2018, in Kraft seit 1. Jan. 2019 (AS 2018 1867).
-[^39]: Aufgehoben durch Ziff. I der V des EDA vom 3. Mai 2018, mit Wirkung seit 1. Jan. 2019 (AS 2018 1867).
-[^40]: Aufgehoben durch Ziff. I der V des EDA vom 17. Febr. 2009, mit Wirkung seit 1. März 2009 (AS 2009 737).
-[^41]: Aufgehoben durch Ziff. I der V des EDA vom 3. Mai 2018, mit Wirkung seit 1. Jan. 2019 (AS 2018 1867).
+[^27]: Fassung gemäss Ziff. I der V des EDA vom 3. Mai 2018, in Kraft seit 1. Jan. 2019 (AS 2018 1867).
+[^28]: Fassung gemäss Ziff. I der V des EDA vom 16. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4453).
+[^29]: Aufgehoben durch Ziff. I der V des EDA vom 3. Mai 2018, mit Wirkung seit 1. Jan. 2019 (AS 2018 1867).
+[^30]: Fassung gemäss Ziff. I der V des EDA vom 3. Mai 2018, in Kraft seit 1. Jan. 2019 (AS 2018 1867).
+[^31]: Fassung gemäss Ziff. I der V des EDA vom 13. Dez. 2021, in Kraft seit 1. März 2022 (AS 2021 874).
+[^32]: Fassung gemäss Ziff. I der V des EDA vom 31. März 2025, in Kraft seit 1. Mai 2025 (AS 2025 232).
+[^33]: Fassung gemäss Ziff. I der V des EDA vom 31. März 2025, in Kraft seit 1. Mai 2025 (AS 2025 232).
+[^34]: Eingefügt durch Ziff. I der V des EDA vom 31. März 2025, in Kraft seit 1. Mai 2025 (AS 2025 232).
+[^35]: Fassung gemäss Ziff. I der V des EDA vom 30. Okt. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4745).
+[^36]: Fassung gemäss Ziff. I der V des EDA vom 31. März 2025, in Kraft seit 1. Mai 2025 (AS 2025 232).
+[^37]: Fassung gemäss Ziff. I der V des EDA vom 13. Dez. 2021, in Kraft seit 1. März 2022 (AS 2021 874).
+[^38]: Eingefügt durch Ziff. I der V des EDA vom 31. März 2025, in Kraft seit 1. Mai 2025 (AS 2025 232).
+[^39]: Fassung gemäss Ziff. I der V des EDA vom 31. März 2025, in Kraft seit 1. Mai 2025 (AS 2025 232).
+[^40]: Eingefügt durch Ziff. I der V des EDA vom 30. Okt. 2020 (AS 2020 4745). Aufgehoben durch Ziff. I der V des EDA vom 31. März 2025, mit Wirkung seit 1. Mai 2025 (AS 2025 232).
+[^41]: Fassung gemäss Ziff. I der V des EDA vom 14. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013 1771).
 [^42]: Fassung gemäss Ziff. I der V des EDA vom 3. Mai 2018, in Kraft seit 1. Jan. 2019 (AS 2018 1867).
-[^43]: Fassung gemäss Ziff. I der V des EDA vom 28. Sept. 2005, in Kraft seit 1. Nov. 2005 (AS 2005 4703).
-[^44]: Fassung gemäss Ziff. I der V des EDA vom 14. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013 1771).
-[^45]: Fassung gemäss Ziff. I der V des EDA vom 16. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4453).
-[^46]: SR 832.20
-[^47]: SR 832.20
-[^48]: SR 172.220.111.31
-[^49]: Fassung gemäss Ziff. I der V des EDA vom 24. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 4959).
-[^50]: Aufgehoben durch Ziff. I der V des EDA vom 24. Okt. 2008, mit Wirkung seit 1. Jan. 2009 (AS 2008 4959).
-[^51]: Fassung gemäss Ziff. I der V des EDA vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4569).
-[^52]: Fassung gemäss Ziff. I der V des EDA vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4569).
-[^53]: Fassung gemäss Ziff. I der V des EDA vom 13. Dez. 2021, in Kraft seit 1. März 2022 (AS 2021 874).
-[^54]: Fassung gemäss Ziff. I der V des EDA vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4569).
-[^55]: SR 172.220.111.31
+[^43]: Aufgehoben durch Ziff. I der V des EDA vom 3. Mai 2018, mit Wirkung seit 1. Jan. 2019 (AS 2018 1867).
+[^44]: Aufgehoben durch Ziff. I der V des EDA vom 17. Febr. 2009, mit Wirkung seit 1. März 2009 (AS 2009 737).
+[^45]: Aufgehoben durch Ziff. I der V des EDA vom 3. Mai 2018, mit Wirkung seit 1. Jan. 2019 (AS 2018 1867).
+[^46]: Fassung gemäss Ziff. I der V des EDA vom 3. Mai 2018, in Kraft seit 1. Jan. 2019 (AS 2018 1867).
+[^47]: Fassung gemäss Ziff. I der V des EDA vom 28. Sept. 2005, in Kraft seit 1. Nov. 2005 (AS 2005 4703).
+[^48]: Fassung gemäss Ziff. I der V des EDA vom 14. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013 1771).
+[^49]: Fassung gemäss Ziff. I der V des EDA vom 16. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4453).
+[^50]: SR 832.20
+[^51]: SR 832.20
+[^52]: SR 172.220.111.31
+[^53]: Fassung gemäss Ziff. I der V des EDA vom 24. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 4959).
+[^54]: Aufgehoben durch Ziff. I der V des EDA vom 24. Okt. 2008, mit Wirkung seit 1. Jan. 2009 (AS 2008 4959).
+[^55]: Fassung gemäss Ziff. I der V des EDA vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4569).
 [^56]: Fassung gemäss Ziff. I der V des EDA vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4569).
-[^57]: Aufgehoben durch Ziff. I der V des EDA vom 17. Febr. 2009, mit Wirkung seit 1. März 2009 (AS 2009 737).
-[^58]: Fassung gemäss Ziff. I der V des EDA vom 9. März 2014, in Kraft seit 1. April 2014 (AS 2014 691).
-[^59]: Fassung gemäss Ziff. I der V des EDA vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4569).
-[^60]: Fassung gemäss Ziff. I der V des EDA vom 17. Febr. 2009, in Kraft seit 1. März 2009 (AS 2009 737).
-[^61]: Fassung gemäss Ziff. I der V des EDA vom 9. März 2014, in Kraft seit 1. April 2014 (AS 2014 691).
-[^62]: Aufgehoben durch Ziff. I der V des EDA vom 29. Nov. 2013, mit Wirkung seit 1. Jan. 2014 (AS 2013 4569).
+[^57]: Fassung gemäss Ziff. I der V des EDA vom 13. Dez. 2021, in Kraft seit 1. März 2022 (AS 2021 874).
+[^58]: Fassung gemäss Ziff. I der V des EDA vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4569).
+[^59]: SR 172.220.111.31
+[^60]: Fassung gemäss Ziff. I der V des EDA vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4569).
+[^61]: Aufgehoben durch Ziff. I der V des EDA vom 17. Febr. 2009, mit Wirkung seit 1. März 2009 (AS 2009 737).
+[^62]: Fassung gemäss Ziff. I der V des EDA vom 9. März 2014, in Kraft seit 1. April 2014 (AS 2014 691).
 [^63]: Fassung gemäss Ziff. I der V des EDA vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4569).
-[^64]: Fassung gemäss Ziff. I der V des EDA vom 9. März 2014, in Kraft seit 1. April 2014 (AS 2014 691).
-[^65]: Aufgehoben durch Ziff. I der V des EDA vom 24. Okt. 2008, mit Wirkung seit 1. Jan. 2009 (AS 2008 4959).
-[^66]: Fassung gemäss Ziff. I der V des EDA vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4569).
-[^67]: Fassung gemäss Ziff. I der V des EDA vom 28. Sept. 2005, in Kraft seit 1. Nov. 2005 (AS 2005 4703).
-[^68]: Fassung gemäss Ziff. I der V des EDA vom 28. Sept. 2005, in Kraft seit 1. Nov. 2005 (AS 2005 4703).
-[^69]: Aufgehoben durch Ziff. I der V des EDA vom 2. Juli 2023, mit Wirkung seit 1. Jan. 2024 (AS 2023 420).
-[^70]: Fassung gemäss Ziff. I der V des EDA vom 2. Juli 2023, in Kraft seit 1. Jan. 2024 (AS 2023 420).
-[^71]: Fassung gemäss Ziff. I der V des EDA vom 24. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 4959).
+[^64]: Fassung gemäss Ziff. I der V des EDA vom 17. Febr. 2009, in Kraft seit 1. März 2009 (AS 2009 737).
+[^65]: Fassung gemäss Ziff. I der V des EDA vom 9. März 2014, in Kraft seit 1. April 2014 (AS 2014 691).
+[^66]: Aufgehoben durch Ziff. I der V des EDA vom 29. Nov. 2013, mit Wirkung seit 1. Jan. 2014 (AS 2013 4569).
+[^67]: Fassung gemäss Ziff. I der V des EDA vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4569).
+[^68]: Fassung gemäss Ziff. I der V des EDA vom 9. März 2014, in Kraft seit 1. April 2014 (AS 2014 691).
+[^69]: Aufgehoben durch Ziff. I der V des EDA vom 24. Okt. 2008, mit Wirkung seit 1. Jan. 2009 (AS 2008 4959).
+[^70]: Fassung gemäss Ziff. I der V des EDA vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4569).
+[^71]: Fassung gemäss Ziff. I der V des EDA vom 28. Sept. 2005, in Kraft seit 1. Nov. 2005 (AS 2005 4703).
 [^72]: Fassung gemäss Ziff. I der V des EDA vom 28. Sept. 2005, in Kraft seit 1. Nov. 2005 (AS 2005 4703).
-[^73]: Fassung gemäss Ziff. I der V des EDA vom 2. Juli 2023, in Kraft seit 1. Jan. 2024 (AS 2023 420).
-[^74]: SR 172.220.111.31
-[^75]: Fassung gemäss Ziff. I der V des EDA vom 28. Sept. 2005, in Kraft seit 1. Nov. 2005 (AS 2005 4703).
-[^76]: Fassung gemäss Ziff. I der V des EDA vom 24. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 4959).
-[^77]: Fassung gemäss Ziff. I der V des EDA vom 1. Febr. 2008, in Kraft seit 15. Febr. 2008 (AS 2008 347).
-[^78]: Fassung gemäss Ziff. I der V des EDA vom 19. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4897).
-[^79]: Fassung gemäss Ziff. I der V des EDA vom 15. Sept. 2009, in Kraft seit 1. Okt. 2009 (AS 2009 4705).
-[^80]: Eingefügt durch Ziff. I der V des EDA vom 24. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 4959).
-[^81]: Fassung gemäss Ziff. I der V des EDA vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4569).
-[^82]: SR 172.220.111.31
-[^83]: Fassung gemäss Ziff. I der V des EDA vom 9. März 2014, in Kraft seit 1. April 2014 (AS 2014 691).
-[^84]: Fassung gemäss Ziff. I der V des EDA vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4569).
-[^85]: SR 172.220.111.31
-[^86]: Fassung gemäss Ziff. I der V des EDA vom 3. Mai 2018, in Kraft seit 1. Jan. 2019 (AS 2018 1867).
-[^87]: Fassung gemäss Ziff. I der V des EDA vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4569).
-[^88]: Fassung gemäss Ziff. I der V des EDA vom 24. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 4959).
-[^89]: Fassung gemäss Ziff. I der V des EDA vom 30. Okt. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4745).
-[^90]: Fassung gemäss Ziff. I der V des EDA vom 9. März 2014, in Kraft seit 1. April 2014 (AS 2014 691).
-[^91]: Fassung gemäss Ziff. I der V des EDA vom 30. Okt. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4745).
-[^92]: Aufgehoben durch Ziff. I der V des EDA vom 24. Okt. 2008, mit Wirkung seit 1. Jan. 2009 (AS 2008 4959).
-[^93]: Fassung gemäss Ziff. I der V des EDA vom 24. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 4959).
-[^94]: Fassung gemäss Ziff. I der V des EDA vom 24. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 4959).
-[^95]: Fassung gemäss Ziff. I der V des EDA vom 24. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 4959).
-[^96]: SR 172.220.111.31
+[^73]: Aufgehoben durch Ziff. I der V des EDA vom 2. Juli 2023, mit Wirkung seit 1. Jan. 2024 (AS 2023 420).
+[^74]: Fassung gemäss Ziff. I der V des EDA vom 2. Juli 2023, in Kraft seit 1. Jan. 2024 (AS 2023 420).
+[^75]: Fassung gemäss Ziff. I der V des EDA vom 24. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 4959).
+[^76]: Fassung gemäss Ziff. I der V des EDA vom 28. Sept. 2005, in Kraft seit 1. Nov. 2005 (AS 2005 4703).
+[^77]: Fassung gemäss Ziff. I der V des EDA vom 2. Juli 2023, in Kraft seit 1. Jan. 2024 (AS 2023 420).
+[^78]: SR 172.220.111.31
+[^79]: Fassung gemäss Ziff. I der V des EDA vom 28. Sept. 2005, in Kraft seit 1. Nov. 2005 (AS 2005 4703).
+[^80]: Fassung gemäss Ziff. I der V des EDA vom 24. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 4959).
+[^81]: Fassung gemäss Ziff. I der V des EDA vom 1. Febr. 2008, in Kraft seit 15. Febr. 2008 (AS 2008 347).
+[^82]: Fassung gemäss Ziff. I der V des EDA vom 19. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4897).
+[^83]: Fassung gemäss Ziff. I der V des EDA vom 15. Sept. 2009, in Kraft seit 1. Okt. 2009 (AS 2009 4705).
+[^84]: Eingefügt durch Ziff. I der V des EDA vom 24. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 4959).
+[^85]: Fassung gemäss Ziff. I der V des EDA vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4569).
+[^86]: SR 172.220.111.31
+[^87]: Fassung gemäss Ziff. I der V des EDA vom 9. März 2014, in Kraft seit 1. April 2014 (AS 2014 691).
+[^88]: Fassung gemäss Ziff. I der V des EDA vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4569).
+[^89]: SR 172.220.111.31
+[^90]: Fassung gemäss Ziff. I der V des EDA vom 3. Mai 2018, in Kraft seit 1. Jan. 2019 (AS 2018 1867).
+[^91]: Fassung gemäss Ziff. I der V des EDA vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4569).
+[^92]: Fassung gemäss Ziff. I der V des EDA vom 24. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 4959).
+[^93]: Fassung gemäss Ziff. I der V des EDA vom 30. Okt. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4745).
+[^94]: Fassung gemäss Ziff. I der V des EDA vom 9. März 2014, in Kraft seit 1. April 2014 (AS 2014 691).
+[^95]: Fassung gemäss Ziff. I der V des EDA vom 30. Okt. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4745).
+[^96]: Aufgehoben durch Ziff. I der V des EDA vom 24. Okt. 2008, mit Wirkung seit 1. Jan. 2009 (AS 2008 4959).
 [^97]: Fassung gemäss Ziff. I der V des EDA vom 24. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 4959).
-[^98]: Eingefügt durch Ziff. I der V des EDA vom 30. Okt. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4745).
-[^99]: Fassung gemäss Ziff. I der V des EDA vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4569).
-[^100]: Fassung gemäss Ziff. I der V des EDA vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4569).
-[^101]: SR 172.220.111.31
-[^102]: Aufgehoben durch Ziff. I der V des EDA vom 24. Okt. 2008, mit Wirkung seit 1. Jan. 2009 (AS 2008 4959).
+[^98]: Fassung gemäss Ziff. I der V des EDA vom 24. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 4959).
+[^99]: Fassung gemäss Ziff. I der V des EDA vom 24. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 4959).
+[^100]: SR 172.220.111.31
+[^101]: Fassung gemäss Ziff. I der V des EDA vom 24. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 4959).
+[^102]: Eingefügt durch Ziff. I der V des EDA vom 30. Okt. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4745).
 [^103]: Fassung gemäss Ziff. I der V des EDA vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4569).
-[^104]: SR 172.220.111.31
-[^105]: Fassung gemäss Ziff. I der V des EDA vom 9. März 2014, in Kraft seit 1. April 2014 (AS 2014 691).
-[^106]: Fassung gemäss Ziff. I der V des EDA vom 15. Sept. 2009, in Kraft seit 1. Okt. 2009 (AS 2009 4705).
-[^107]: Fassung gemäss Ziff. I der V des EDA vom 1. Febr. 2008, in Kraft seit 15. Febr. 2008 (AS 2008 347).
-[^108]: Aufgehoben durch Ziff. I der V des EDA vom 24. Okt. 2008, mit Wirkung seit 1. Jan. 2009 (AS 2008 4959).
-[^109]: Eingefügt durch Ziff. I der V des EDA vom 24. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 4959).
-[^110]: Fassung gemäss Ziff. I der V des EDA vom 28. Sept. 2005, in Kraft seit 1. Nov. 2005 (AS 2005 4703).
-[^111]: Fassung gemäss Ziff. I der V des EDA vom 13. Dez. 2021, in Kraft seit 1. März 2022 (AS 2021 874).
-[^112]: Fassung gemäss Ziff. I der V des EDA vom 24. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 4959).
-[^113]: Fassung gemäss Ziff. I der V des EDA vom 13. Dez. 2021, in Kraft seit 1. März 2022 (AS 2021 874).
-[^114]: Fassung gemäss Ziff. I der V des EDA vom 24. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 4959).
-[^115]: Fassung gemäss Ziff. I der V des EDA vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4569).
-[^116]: Fassung gemäss Ziff. I der V des EDA vom 30. Okt. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4745).
-[^117]: Fassung gemäss Ziff. I der V des EDA vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4569).
-[^118]: Fassung gemäss Ziff. I der V des EDA vom 13. Dez. 2021, in Kraft seit 1. März 2022 (AS 2021 874).
+[^104]: Fassung gemäss Ziff. I der V des EDA vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4569).
+[^105]: SR 172.220.111.31
+[^106]: Aufgehoben durch Ziff. I der V des EDA vom 24. Okt. 2008, mit Wirkung seit 1. Jan. 2009 (AS 2008 4959).
+[^107]: Fassung gemäss Ziff. I der V des EDA vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4569).
+[^108]: SR 172.220.111.31
+[^109]: Fassung gemäss Ziff. I der V des EDA vom 9. März 2014, in Kraft seit 1. April 2014 (AS 2014 691).
+[^110]: Fassung gemäss Ziff. I der V des EDA vom 15. Sept. 2009, in Kraft seit 1. Okt. 2009 (AS 2009 4705).
+[^111]: Fassung gemäss Ziff. I der V des EDA vom 1. Febr. 2008, in Kraft seit 15. Febr. 2008 (AS 2008 347).
+[^112]: Aufgehoben durch Ziff. I der V des EDA vom 24. Okt. 2008, mit Wirkung seit 1. Jan. 2009 (AS 2008 4959).
+[^113]: Eingefügt durch Ziff. I der V des EDA vom 24. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 4959).
+[^114]: Fassung gemäss Ziff. I der V des EDA vom 28. Sept. 2005, in Kraft seit 1. Nov. 2005 (AS 2005 4703).
+[^115]: Fassung gemäss Ziff. I der V des EDA vom 13. Dez. 2021, in Kraft seit 1. März 2022 (AS 2021 874).
+[^116]: Fassung gemäss Ziff. I der V des EDA vom 24. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 4959).
+[^117]: Fassung gemäss Ziff. I der V des EDA vom 13. Dez. 2021, in Kraft seit 1. März 2022 (AS 2021 874).
+[^118]: Fassung gemäss Ziff. I der V des EDA vom 24. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 4959).
 [^119]: Fassung gemäss Ziff. I der V des EDA vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4569).
-[^120]: Eingefügt durch Ziff. I der V des EDA vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4569).
-[^121]: Fassung gemäss Ziff. I der V des EDA vom 24. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 4959).
-[^122]: Fassung gemäss Ziff. I der V des EDA vom 24. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 4959).
-[^123]: Fassung gemäss Ziff. I der V des EDA vom 15. Sept. 2009, in Kraft seit 1. Okt. 2009 (AS 2009 4705).
-[^124]: Fassung gemäss Ziff. I der V des EDA vom 15. Sept. 2009, in Kraft seit 1. Okt. 2009 (AS 2009 4705).
+[^120]: Fassung gemäss Ziff. I der V des EDA vom 30. Okt. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4745).
+[^121]: Fassung gemäss Ziff. I der V des EDA vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4569).
+[^122]: Fassung gemäss Ziff. I der V des EDA vom 13. Dez. 2021, in Kraft seit 1. März 2022 (AS 2021 874).
+[^123]: Fassung gemäss Ziff. I der V des EDA vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4569).
+[^124]: Eingefügt durch Ziff. I der V des EDA vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4569).
 [^125]: Fassung gemäss Ziff. I der V des EDA vom 24. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 4959).
 [^126]: Fassung gemäss Ziff. I der V des EDA vom 24. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 4959).
-[^127]: Fassung gemäss Ziff. I der V des EDA vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4569).
-[^128]: Fassung gemäss Ziff. I der V des EDA vom 24. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 4959).
-[^129]: Eingefügt durch Ziff. I der V des EDA vom 24. Okt. 2008 (AS 2008 4959). Fassung gemäss Ziff. I der V des EDA vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4569).
-[^130]: Fassung gemäss Ziff. I der V des EDA vom 1. Febr. 2008, in Kraft seit 15. Febr. 2008 (AS 2008 347).
-[^131]: Fassung gemäss Ziff. I der V des EDA vom 1. Febr. 2008, in Kraft seit 15. Febr. 2008 (AS 2008 347).
-[^132]: Eingefügt durch Ziff. I der V des EDA vom 29. Nov. 2013 (AS 2013 4569). Fassung gemäss Ziff. I der V des EDA vom 16. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4453).
-[^133]: Fassung gemäss Ziff. I der V des EDA vom 28. Sept. 2005, in Kraft seit 1. Nov. 2005 (AS 2005 4703).
+[^127]: Fassung gemäss Ziff. I der V des EDA vom 15. Sept. 2009, in Kraft seit 1. Okt. 2009 (AS 2009 4705).
+[^128]: Fassung gemäss Ziff. I der V des EDA vom 15. Sept. 2009, in Kraft seit 1. Okt. 2009 (AS 2009 4705).
+[^129]: Fassung gemäss Ziff. I der V des EDA vom 24. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 4959).
+[^130]: Fassung gemäss Ziff. I der V des EDA vom 24. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 4959).
+[^131]: Fassung gemäss Ziff. I der V des EDA vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4569).
+[^132]: Fassung gemäss Ziff. I der V des EDA vom 24. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 4959).
+[^133]: Eingefügt durch Ziff. I der V des EDA vom 24. Okt. 2008 (AS 2008 4959). Fassung gemäss Ziff. I der V des EDA vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4569).
 [^134]: Fassung gemäss Ziff. I der V des EDA vom 1. Febr. 2008, in Kraft seit 15. Febr. 2008 (AS 2008 347).
-[^135]: Fassung gemäss Ziff. I der V des EDA vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4569).
-[^136]: Eingefügt durch Ziff. I der V des EDA vom 24. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 4959).
-[^137]: Fassung gemäss Ziff. I der V des EDA vom 13. Dez. 2021, in Kraft seit 1. März 2022 (AS 2021 874).
-[^138]: Fassung gemäss Ziff. I der V des EDA vom 24. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 4959).
-[^139]: Fassung gemäss Ziff. I der V des EDA vom 19. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4897).
-[^140]: Fassung gemäss Ziff. I der V des EDA vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4569).
-[^141]: Fassung gemäss Ziff. I der V des EDA vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4569).
-[^142]: Fassung gemäss Ziff. I der V des EDA vom 19. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4897).
+[^135]: Fassung gemäss Ziff. I der V des EDA vom 1. Febr. 2008, in Kraft seit 15. Febr. 2008 (AS 2008 347).
+[^136]: Eingefügt durch Ziff. I der V des EDA vom 29. Nov. 2013 (AS 2013 4569). Fassung gemäss Ziff. I der V des EDA vom 16. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4453).
+[^137]: Fassung gemäss Ziff. I der V des EDA vom 28. Sept. 2005, in Kraft seit 1. Nov. 2005 (AS 2005 4703).
+[^138]: Fassung gemäss Ziff. I der V des EDA vom 1. Febr. 2008, in Kraft seit 15. Febr. 2008 (AS 2008 347).
+[^139]: Fassung gemäss Ziff. I der V des EDA vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4569).
+[^140]: Eingefügt durch Ziff. I der V des EDA vom 24. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 4959).
+[^141]: Fassung gemäss Ziff. I der V des EDA vom 13. Dez. 2021, in Kraft seit 1. März 2022 (AS 2021 874).
+[^142]: Fassung gemäss Ziff. I der V des EDA vom 24. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 4959).
 [^143]: Fassung gemäss Ziff. I der V des EDA vom 19. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4897).
-[^144]: Eingefügt durch Ziff. I der V des EDA vom 3. Mai 2018, in Kraft seit 1. Jan. 2019 (AS 2018 1867).
-[^145]: Eingefügt durch Ziff. I der V des EDA vom 19. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4897).
-[^146]: Eingefügt durch Ziff. I der V des EDA vom 19. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4897).
-[^147]: Fassung gemäss Ziff. I der V des EDA vom 13. Dez. 2021, in Kraft seit 1. März 2022 (AS 2021 874).
-[^148]: Fassung gemäss Ziff. I der V des EDA vom 19. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4897).
-[^149]: Fassung gemäss Ziff. I der V des EDA vom 24. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 4959).
-[^150]: Fassung gemäss Ziff. I der V des EDA vom 28. Sept. 2005, in Kraft seit 1. Nov. 2005 (AS 2005 4703).
-[^151]: Fassung gemäss Ziff. I der V des EDA vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4569).
-[^152]: Aufgehoben durch Ziff. I der V des EDA vom 3. Mai 2018, mit Wirkung seit 1. Jan. 2019 (AS 2018 1867).
-[^153]: Aufgehoben durch Ziff. I der V des EDA vom 28. Sept. 2005, mit Wirkung seit 1. Nov. 2005 (AS 2005 4703).
-[^154]: Fassung gemäss Ziff. I der V des EDA vom 15. Sept. 2009, in Kraft seit 1. Okt. 2009 (AS 2009 4705).
-[^155]: Fassung gemäss Ziff. I der V des EDA vom 19. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4897).
-[^156]: Fassung gemäss Ziff. I der V des EDA vom 3. Mai 2018, in Kraft seit 1. Jan. 2019 (AS 2018 1867).
-[^157]: Fassung gemäss Ziff. I der V des EDA vom 15. Sept. 2009, in Kraft seit 1. Okt. 2009 (AS 2009 4705).
+[^144]: Fassung gemäss Ziff. I der V des EDA vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4569).
+[^145]: Fassung gemäss Ziff. I der V des EDA vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4569).
+[^146]: Fassung gemäss Ziff. I der V des EDA vom 19. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4897).
+[^147]: Fassung gemäss Ziff. I der V des EDA vom 19. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4897).
+[^148]: Eingefügt durch Ziff. I der V des EDA vom 3. Mai 2018, in Kraft seit 1. Jan. 2019 (AS 2018 1867).
+[^149]: Eingefügt durch Ziff. I der V des EDA vom 19. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4897).
+[^150]: Eingefügt durch Ziff. I der V des EDA vom 19. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4897).
+[^151]: Fassung gemäss Ziff. I der V des EDA vom 13. Dez. 2021, in Kraft seit 1. März 2022 (AS 2021 874).
+[^152]: Fassung gemäss Ziff. I der V des EDA vom 19. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4897).
+[^153]: Fassung gemäss Ziff. I der V des EDA vom 24. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 4959).
+[^154]: Fassung gemäss Ziff. I der V des EDA vom 28. Sept. 2005, in Kraft seit 1. Nov. 2005 (AS 2005 4703).
+[^155]: Fassung gemäss Ziff. I der V des EDA vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4569).
+[^156]: Aufgehoben durch Ziff. I der V des EDA vom 3. Mai 2018, mit Wirkung seit 1. Jan. 2019 (AS 2018 1867).
+[^157]: Aufgehoben durch Ziff. I der V des EDA vom 28. Sept. 2005, mit Wirkung seit 1. Nov. 2005 (AS 2005 4703).
 [^158]: Fassung gemäss Ziff. I der V des EDA vom 15. Sept. 2009, in Kraft seit 1. Okt. 2009 (AS 2009 4705).
-[^159]: Fassung gemäss Ziff. I der V des EDA vom 15. Sept. 2009, in Kraft seit 1. Okt. 2009 (AS 2009 4705).
-[^160]: Fassung gemäss Ziff. I der V des EDA vom 19. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4897).
-[^161]: Aufgehoben durch Ziff. I der V des EDA vom 19. Nov. 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 4897).
-[^162]: Fassung gemäss Ziff. I der V des EDA vom 3. Mai 2018, in Kraft seit 1. Jan. 2019 (AS 2018 1867).
-[^163]: Fassung gemäss Ziff. I der V des EDA vom 30. Okt. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4745).
-[^164]: Fassung gemäss Ziff. I der V des EDA vom 3. Mai 2018, in Kraft seit 1. Jan. 2019 (AS 2018 1867).
-[^165]: Fassung gemäss Ziff. I der V des EDA vom 30. Okt. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4745).
-[^166]: Fassung gemäss Ziff. I der V des EDA vom 28. Sept. 2005, in Kraft seit 1. Nov. 2005 (AS 2005 4703).
-[^167]: Fassung gemäss Ziff. I der V des EDA vom 14. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013 1771).
-[^168]: Fassung gemäss Ziff. I der V des EDA vom 13. Dez. 2021, in Kraft seit 1. März 2022 (AS 2021 874).
-[^169]: Fassung gemäss Ziff. I der V des EDA vom 28. Sept. 2005, in Kraft seit 1. Nov. 2005 (AS 2005 4703).
-[^170]: Fassung gemäss Ziff. I der V des EDA vom 13. Dez. 2021, in Kraft seit 1. März 2022 (AS 2021 874).
-[^171]: Fassung gemäss Ziff. I der V des EDA vom 13. Dez. 2021, in Kraft seit 1. März 2022 (AS 2021 874).
-[^172]: Fassung gemäss Ziff. I der V des EDA vom 14. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013 1771).
-[^173]: Fassung gemäss Ziff. I der V des EDA vom 24. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 4959).
-[^174]: Aufgehoben durch Ziff. I der V des EDA vom 13. Dez. 2021, mit Wirkung seit 1. März 2022 (AS 2021 874).
-[^175]: Fassung gemäss Ziff. I der V des EDA vom 28. Sept. 2005, in Kraft seit 1. Nov. 2005 (AS 2005 4703).
-[^176]: Fassung gemäss Ziff. I der V des EDA vom 28. Sept. 2005, in Kraft seit 1. Nov. 2005 (AS 2005 4703).
-[^177]: Fassung gemäss Ziff. I der V des EDA vom 9. März 2014, in Kraft seit 1. April 2014 (AS 2014 691).
-[^178]: Fassung gemäss Ziff. I der V des EDA vom 9. März 2014, in Kraft seit 1. April 2014 (AS 2014 691).
-[^179]: Fassung gemäss Ziff. I der V des EDA vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4569).
-[^180]: Fassung gemäss Ziff. I der V des EDA vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4569).
-[^181]: Aufgehoben durch Ziff. I der V des EDA vom 29. Nov. 2013, mit Wirkung seit 1. Jan. 2014 (AS 2013 4569).
-[^182]: Fassung gemäss Ziff. I der V des EDA vom 24. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 4959).
-[^183]: Eingefügt durch Ziff. I der V des EDA vom 15. Sept. 2009 (AS 2009 4705). Fassung gemäss Ziff. I der V des EDA vom 9. März 2014, in Kraft seit 1. April 2014 (AS 2014 691).
-[^184]: Fassung gemäss Ziff. I der V des EDA vom 15. Sept. 2009, in Kraft seit 1. Okt. 2009 (AS 2009 4705).
-[^185]: Fassung gemäss Ziff. I der V des EDA vom 28. Sept. 2005, in Kraft seit 1. Nov. 2005 (AS 2005 4703).
+[^159]: Fassung gemäss Ziff. I der V des EDA vom 19. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4897).
+[^160]: Fassung gemäss Ziff. I der V des EDA vom 3. Mai 2018, in Kraft seit 1. Jan. 2019 (AS 2018 1867).
+[^161]: Fassung gemäss Ziff. I der V des EDA vom 15. Sept. 2009, in Kraft seit 1. Okt. 2009 (AS 2009 4705).
+[^162]: Fassung gemäss Ziff. I der V des EDA vom 15. Sept. 2009, in Kraft seit 1. Okt. 2009 (AS 2009 4705).
+[^163]: Fassung gemäss Ziff. I der V des EDA vom 15. Sept. 2009, in Kraft seit 1. Okt. 2009 (AS 2009 4705).
+[^164]: Fassung gemäss Ziff. I der V des EDA vom 19. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4897).
+[^165]: Aufgehoben durch Ziff. I der V des EDA vom 19. Nov. 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 4897).
+[^166]: Fassung gemäss Ziff. I der V des EDA vom 3. Mai 2018, in Kraft seit 1. Jan. 2019 (AS 2018 1867).
+[^167]: Fassung gemäss Ziff. I der V des EDA vom 30. Okt. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4745).
+[^168]: Fassung gemäss Ziff. I der V des EDA vom 3. Mai 2018, in Kraft seit 1. Jan. 2019 (AS 2018 1867).
+[^169]: Fassung gemäss Ziff. I der V des EDA vom 30. Okt. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4745).
+[^170]: Fassung gemäss Ziff. I der V des EDA vom 28. Sept. 2005, in Kraft seit 1. Nov. 2005 (AS 2005 4703).
+[^171]: Fassung gemäss Ziff. I der V des EDA vom 14. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013 1771).
+[^172]: Fassung gemäss Ziff. I der V des EDA vom 13. Dez. 2021, in Kraft seit 1. März 2022 (AS 2021 874).
+[^173]: Fassung gemäss Ziff. I der V des EDA vom 28. Sept. 2005, in Kraft seit 1. Nov. 2005 (AS 2005 4703).
+[^174]: Fassung gemäss Ziff. I der V des EDA vom 13. Dez. 2021, in Kraft seit 1. März 2022 (AS 2021 874).
+[^175]: Fassung gemäss Ziff. I der V des EDA vom 13. Dez. 2021, in Kraft seit 1. März 2022 (AS 2021 874).
+[^176]: Fassung gemäss Ziff. I der V des EDA vom 14. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013 1771).
+[^177]: Fassung gemäss Ziff. I der V des EDA vom 24. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 4959).
+[^178]: Aufgehoben durch Ziff. I der V des EDA vom 13. Dez. 2021, mit Wirkung seit 1. März 2022 (AS 2021 874).
+[^179]: Fassung gemäss Ziff. I der V des EDA vom 28. Sept. 2005, in Kraft seit 1. Nov. 2005 (AS 2005 4703).
+[^180]: Fassung gemäss Ziff. I der V des EDA vom 28. Sept. 2005, in Kraft seit 1. Nov. 2005 (AS 2005 4703).
+[^181]: Fassung gemäss Ziff. I der V des EDA vom 9. März 2014, in Kraft seit 1. April 2014 (AS 2014 691).
+[^182]: Fassung gemäss Ziff. I der V des EDA vom 9. März 2014, in Kraft seit 1. April 2014 (AS 2014 691).
+[^183]: Fassung gemäss Ziff. I der V des EDA vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4569).
+[^184]: Fassung gemäss Ziff. I der V des EDA vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4569).
+[^185]: Aufgehoben durch Ziff. I der V des EDA vom 29. Nov. 2013, mit Wirkung seit 1. Jan. 2014 (AS 2013 4569).
 [^186]: Fassung gemäss Ziff. I der V des EDA vom 24. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 4959).
-[^187]: Fassung gemäss Ziff. I der V des EDA vom 13. Dez. 2021, in Kraft seit 1. März 2022 (AS 2021 874).
+[^187]: Eingefügt durch Ziff. I der V des EDA vom 15. Sept. 2009 (AS 2009 4705). Fassung gemäss Ziff. I der V des EDA vom 9. März 2014, in Kraft seit 1. April 2014 (AS 2014 691).
 [^188]: Fassung gemäss Ziff. I der V des EDA vom 15. Sept. 2009, in Kraft seit 1. Okt. 2009 (AS 2009 4705).
-[^189]: Fassung gemäss Ziff. I der V des EDA vom 15. Sept. 2009, in Kraft seit 1. Okt. 2009 (AS 2009 4705).
-[^190]: Fassung gemäss Ziff. I der V des EDA vom 30. Okt. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4745).
-[^191]: Eingefügt durch Ziff. I der V des EDA vom 30. Okt. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4745).
-[^192]: Aufgehoben durch Ziff. I der V des EDA vom 30. Okt. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 4745).
-[^193]: Aufgehoben durch Ziff. I der V des EDA vom 29. Nov. 2013, mit Wirkung seit 1. Jan. 2014 (AS 2013 4569).
-[^194]: Eingefügt durch Ziff. I der V des EDA vom 3. Mai 2018, in Kraft seit 1. Jan. 2019 (AS 2018 1867).
-[^195]: Eingefügt durch Ziff. I der V des EDA vom 28. Sept. 2005 (AS 2005 4703). Fassung gemäss Ziff. I der V des EDA vom 16. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4453).
-[^196]: Fassung gemäss Ziff. I der V des EDA vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4569).
-[^197]: Fassung gemäss Ziff. I der V des EDA vom 16. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4453).
-[^198]: Fassung gemäss Ziff. I der V des EDA vom 24. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 4959).
-[^199]: Fassung gemäss Ziff. I der V des EDA vom 13. Dez. 2021, in Kraft seit 1. März 2022 (AS 2021 874).
-[^200]: Fassung gemäss Ziff. I der V des EDA vom 24. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 4959).
-[^201]: Eingefügt durch Ziff. I der V des EDA vom 13. Aug. 2012, in Kraft seit 1. Sept. 2012 (AS 2012 4245).
-[^202]: Fassung gemäss Ziff. I der V des EDA vom 28. Sept. 2005, in Kraft seit 1. Nov. 2005 (AS 2005 4703).
-[^203]: Eingefügt durch Ziff. I der V des EDA vom 19. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4897).
-[^204]: Fassung gemäss Ziff. I der V des EDA vom 13. Dez. 2021, in Kraft seit 1. März 2022 (AS 2021 874).
-[^205]: Fassung gemäss Ziff. I der V des EDA vom 30. Okt. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4745).
-[^206]: Fassung gemäss Ziff. I der V des EDA vom 3. Mai 2018, in Kraft seit 1. Jan. 2019 (AS 2018 1867).
-[^207]: Bundespersonalgesetz vom 24. März 2000 (SR 172.220.1)
-[^208]: Fassung gemäss Ziff. I der V des EDA vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4569).
-[^209]: Fassung gemäss Ziff. I der V des EDA vom 9. März 2014, in Kraft seit 1. April 2014 (AS 2014 691).
-[^210]: Fassung gemäss Ziff. I der V des EDA vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4569).
-[^211]: Fassung gemäss Ziff. I der V des EDA vom 9. März 2014, in Kraft seit 1. April 2014 (AS 2014 691).
-[^212]: Fassung gemäss Ziff. I der V des EDA vom 24. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 4959).
-[^213]: Aufgehoben durch Ziff. I der V des EDA vom 14. Juni 2013, mit Wirkung seit 1. Juli 2013 (AS 2013 1771).
-[^214]: SR 172.220.1
-[^215]: Fassung gemäss Ziff. I der V des EDA vom 3. Mai 2018, in Kraft seit 1. Jan. 2019 (AS 2018 1867).
-[^216]: Fassung gemäss Ziff. I der V des EDA vom 3. Mai 2018, in Kraft seit 1. Jan. 2019 (AS 2018 1867).
-[^217]: Fassung gemäss Ziff. I der V des EDA vom 3. Mai 2018, in Kraft seit 1. Jan. 2019 (AS 2018 1867).
-[^218]: Aufgehoben durch Ziff. I der V des EDA vom 3. Mai 2018, mit Wirkung seit 1. Jan. 2019 (AS 2018 1867).
-[^219]: Fassung gemäss Ziff. I der V des EDA vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4569).
-[^220]: Aufgehoben durch Ziff. I der V des EDA vom 3. Mai 2018, mit Wirkung seit 1. Jan. 2019 (AS 2018 1867).
-[^221]: SR 172.220.111.31
+[^189]: Fassung gemäss Ziff. I der V des EDA vom 28. Sept. 2005, in Kraft seit 1. Nov. 2005 (AS 2005 4703).
+[^190]: Fassung gemäss Ziff. I der V des EDA vom 24. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 4959).
+[^191]: Fassung gemäss Ziff. I der V des EDA vom 13. Dez. 2021, in Kraft seit 1. März 2022 (AS 2021 874).
+[^192]: Fassung gemäss Ziff. I der V des EDA vom 15. Sept. 2009, in Kraft seit 1. Okt. 2009 (AS 2009 4705).
+[^193]: Fassung gemäss Ziff. I der V des EDA vom 15. Sept. 2009, in Kraft seit 1. Okt. 2009 (AS 2009 4705).
+[^194]: Fassung gemäss Ziff. I der V des EDA vom 30. Okt. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4745).
+[^195]: Eingefügt durch Ziff. I der V des EDA vom 30. Okt. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4745).
+[^196]: Aufgehoben durch Ziff. I der V des EDA vom 30. Okt. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 4745).
+[^197]: Aufgehoben durch Ziff. I der V des EDA vom 29. Nov. 2013, mit Wirkung seit 1. Jan. 2014 (AS 2013 4569).
+[^198]: Eingefügt durch Ziff. I der V des EDA vom 3. Mai 2018, in Kraft seit 1. Jan. 2019 (AS 2018 1867).
+[^199]: Eingefügt durch Ziff. I der V des EDA vom 28. Sept. 2005 (AS 2005 4703). Fassung gemäss Ziff. I der V des EDA vom 16. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4453).
+[^200]: Fassung gemäss Ziff. I der V des EDA vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4569).
+[^201]: Fassung gemäss Ziff. I der V des EDA vom 16. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4453).
+[^202]: Fassung gemäss Ziff. I der V des EDA vom 24. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 4959).
+[^203]: Fassung gemäss Ziff. I der V des EDA vom 13. Dez. 2021, in Kraft seit 1. März 2022 (AS 2021 874).
+[^204]: Fassung gemäss Ziff. I der V des EDA vom 24. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 4959).
+[^205]: Eingefügt durch Ziff. I der V des EDA vom 13. Aug. 2012, in Kraft seit 1. Sept. 2012 (AS 2012 4245).
+[^206]: Fassung gemäss Ziff. I der V des EDA vom 28. Sept. 2005, in Kraft seit 1. Nov. 2005 (AS 2005 4703).
+[^207]: Eingefügt durch Ziff. I der V des EDA vom 19. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4897).
+[^208]: Fassung gemäss Ziff. I der V des EDA vom 13. Dez. 2021, in Kraft seit 1. März 2022 (AS 2021 874).
+[^209]: Fassung gemäss Ziff. I der V des EDA vom 30. Okt. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4745).
+[^210]: Fassung gemäss Ziff. I der V des EDA vom 3. Mai 2018, in Kraft seit 1. Jan. 2019 (AS 2018 1867).
+[^211]: Bundespersonalgesetz vom 24. März 2000 (SR 172.220.1)
+[^212]: Fassung gemäss Ziff. I der V des EDA vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4569).
+[^213]: Fassung gemäss Ziff. I der V des EDA vom 9. März 2014, in Kraft seit 1. April 2014 (AS 2014 691).
+[^214]: Fassung gemäss Ziff. I der V des EDA vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4569).
+[^215]: Fassung gemäss Ziff. I der V des EDA vom 9. März 2014, in Kraft seit 1. April 2014 (AS 2014 691).
+[^216]: Fassung gemäss Ziff. I der V des EDA vom 24. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 4959).
+[^217]: Aufgehoben durch Ziff. I der V des EDA vom 14. Juni 2013, mit Wirkung seit 1. Juli 2013 (AS 2013 1771).
+[^218]: SR 172.220.1
+[^219]: Fassung gemäss Ziff. I der V des EDA vom 3. Mai 2018, in Kraft seit 1. Jan. 2019 (AS 2018 1867).
+[^220]: Fassung gemäss Ziff. I der V des EDA vom 3. Mai 2018, in Kraft seit 1. Jan. 2019 (AS 2018 1867).
+[^221]: Fassung gemäss Ziff. I der V des EDA vom 3. Mai 2018, in Kraft seit 1. Jan. 2019 (AS 2018 1867).
 [^222]: Aufgehoben durch Ziff. I der V des EDA vom 3. Mai 2018, mit Wirkung seit 1. Jan. 2019 (AS 2018 1867).
-[^223]: Aufgehoben durch Ziff. I der V des EDA vom 14. Juni 2013, mit Wirkung seit 1. Juli 2013 (AS 2013 1771).
-[^224]: Aufgehoben durch Ziff. I der V des EDA vom 29. Nov. 2013, mit Wirkung seit 1. Jan. 2014 (AS 2013 4569).
-[^225]: Fassung gemäss Ziff. I der V des EDA vom 3. Mai 2018, in Kraft seit 1. Jan. 2019 (AS 2018 1867).
-[^226]: Aufgehoben durch Ziff. I der V des EDA vom 29. Nov. 2013, mit Wirkung seit 1. Jan. 2014 (AS 2013 4569).
-[^227]: Fassung gemäss Ziff. I der V des EDA vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4569).
-[^228]: Fassung gemäss Ziff. I der V des EDA vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4569).
-[^229]: Fassung gemäss Ziff. I der V des EDA vom 19. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4897).
-[^230]: Fassung gemäss Ziff. I der V des EDA vom 15. Sept. 2009, in Kraft seit 1. Okt. 2009 (AS 2009 4705).
-[^231]: Fassung gemäss Ziff. I der V des EDA vom 15. Sept. 2009, in Kraft seit 1. Okt. 2009 (AS 2009 4705).
-[^232]: In der AS nicht veröffentlicht.
-[^233]: In der AS nicht veröffentlicht.
-[^234]: In der AS nicht veröffentlicht.
-[^235]: In der AS nicht veröffentlicht.
-[^236]: Die Änderung kann unter AS 2002 2917 konsultiert werden.
-[^237]: Aufgehoben durch Ziff. I der V des EDA vom 14. Juni 2013, mit Wirkung seit 1. Juli 2013 (AS 2013 1771).
-[^238]: Fassung gemäss Ziff. I der V des EDA vom 14. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013 1771).
-[^239]: SR 172.220.111.35
-[^240]: AS 2002 2917, 2005 4703, 2009 4705
-[^241]: Fassung gemäss Ziff. I der V des EDA vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4569).
-[^242]: Eingefügt durch Ziff. I der V des EDA vom 6. Aug. 2008 (AS 2008 3935). Fassung gemäss Ziff. I der V des EDA vom 16. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4453).
-[^243]: Eingefügt durch Ziff. I der V des EDA vom 3. Mai 2018, Abs. 2 in Kraft seit 1. Juni 2018, Abs. 1 in Kraft am 1. Jan. 2019 (AS 2018 1867).
-[^244]: SR 172.220.1
-[^245]: Eingefügt durch Ziff. I der V des EDA vom 3. Mai 2018, in Kraft seit 1. Jan. 2019 (AS 2018 1867).
-[^246]: Eingefügt durch Ziff. I der V des EDA vom 3. Mai 2018, in Kraft seit 1. Jan. 2019 (AS 2018 1867).
-[^247]: Eingefügt durch Ziff. I der V des EDA vom 30. Okt. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4745).
+[^223]: Fassung gemäss Ziff. I der V des EDA vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4569).
+[^224]: Aufgehoben durch Ziff. I der V des EDA vom 3. Mai 2018, mit Wirkung seit 1. Jan. 2019 (AS 2018 1867).
+[^225]: SR 172.220.111.31
+[^226]: Aufgehoben durch Ziff. I der V des EDA vom 3. Mai 2018, mit Wirkung seit 1. Jan. 2019 (AS 2018 1867).
+[^227]: Aufgehoben durch Ziff. I der V des EDA vom 14. Juni 2013, mit Wirkung seit 1. Juli 2013 (AS 2013 1771).
+[^228]: Aufgehoben durch Ziff. I der V des EDA vom 29. Nov. 2013, mit Wirkung seit 1. Jan. 2014 (AS 2013 4569).
+[^229]: Fassung gemäss Ziff. I der V des EDA vom 3. Mai 2018, in Kraft seit 1. Jan. 2019 (AS 2018 1867).
+[^230]: Aufgehoben durch Ziff. I der V des EDA vom 29. Nov. 2013, mit Wirkung seit 1. Jan. 2014 (AS 2013 4569).
+[^231]: Fassung gemäss Ziff. I der V des EDA vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4569).
+[^232]: Fassung gemäss Ziff. I der V des EDA vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4569).
+[^233]: Fassung gemäss Ziff. I der V des EDA vom 19. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4897).
+[^234]: Fassung gemäss Ziff. I der V des EDA vom 15. Sept. 2009, in Kraft seit 1. Okt. 2009 (AS 2009 4705).
+[^235]: Fassung gemäss Ziff. I der V des EDA vom 15. Sept. 2009, in Kraft seit 1. Okt. 2009 (AS 2009 4705).
+[^236]: In der AS nicht veröffentlicht.
+[^237]: In der AS nicht veröffentlicht.
+[^238]: In der AS nicht veröffentlicht.
+[^239]: In der AS nicht veröffentlicht.
+[^240]: Die Änderung kann unter AS 2002 2917 konsultiert werden.
+[^241]: Aufgehoben durch Ziff. I der V des EDA vom 14. Juni 2013, mit Wirkung seit 1. Juli 2013 (AS 2013 1771).
+[^242]: Fassung gemäss Ziff. I der V des EDA vom 14. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013 1771).
+[^243]: SR 172.220.111.35
+[^244]: AS 2002 2917, 2005 4703, 2009 4705
+[^245]: Fassung gemäss Ziff. I der V des EDA vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4569).
+[^246]: Eingefügt durch Ziff. I der V des EDA vom 6. Aug. 2008 (AS 2008 3935). Fassung gemäss Ziff. I der V des EDA vom 16. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4453).
+[^247]: Eingefügt durch Ziff. I der V des EDA vom 3. Mai 2018, Abs. 2 in Kraft seit 1. Juni 2018, Abs. 1 in Kraft am 1. Jan. 2019 (AS 2018 1867).
+[^248]: SR 172.220.1
+[^249]: Eingefügt durch Ziff. I der V des EDA vom 3. Mai 2018, in Kraft seit 1. Jan. 2019 (AS 2018 1867).
+[^250]: Eingefügt durch Ziff. I der V des EDA vom 3. Mai 2018, in Kraft seit 1. Jan. 2019 (AS 2018 1867).
+[^251]: Eingefügt durch Ziff. I der V des EDA vom 30. Okt. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4745).
+[^252]: Eingefügt durch Ziff. I der V des EDA vom 31. März 2025, in Kraft seit 1. Mai 2025 (AS 2025 232).
