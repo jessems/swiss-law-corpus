@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/857"
 title: "Ordinanza del 5 dicembre 2008 sulla gestione immobiliare e la logistica della Confederazione (OILC)"
 short: "OILC"
 lang: "it"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/857/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2008-857-20240101-it-xml-2.xml"
+version: "2025-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/857/20250501/it/xml/fedlex-data-admin-ch-eli-cc-2008-857-20250501-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulla gestione immobiliare e<br>la logistica della Confederazione
 
 (OILC)
 
-del 5 dicembre 2008 (Stato 1° gennaio 2024)
+del 5 dicembre 2008 (Stato 1° maggio 2025)
 
 Il Consiglio federale svizzero,
 
@@ -612,12 +612,12 @@ Rimangono salve le procedure derogatorie di conciliazione e d’arbitrato in cas
 
 L’UFCL emana istruzioni per il settore della logistica. Sono fatte salve:
 
-- a. l’ordinanza del 25 novembre 2020[^46] sulla trasformazione digitale e l’informatica;
-- b.[^47] l’ordinanza dell’8 novembre 2023[^48]<sup></sup>sulla sicurezza delle informazioni.[^49]
+- a.[^46] l’ordinanza del 2 aprile 2025[^47] sulla digitalizzazione;
+- b.[^48] l’ordinanza dell’8 novembre 2023[^49]<sup></sup>sulla sicurezza delle informazioni.[^50]
 
 ###### Art. 42 Diritto previgente: abrogazione
 
-L’ordinanza del 14 dicembre 1998[^50] sulla gestione immobiliare e la logistica della Confederazione è abrogata.
+L’ordinanza del 14 dicembre 1998[^51] sulla gestione immobiliare e la logistica della Confederazione è abrogata.
 
 ###### Art. 43 Entrata in vigore
 
@@ -660,9 +660,7 @@ Legenda:
 | 4. Cessione del diritto di superficie su fondi: |  |  |  |  |  |  |  |
 | 4.1 Diritti di superficie concessi a terzi per utilizzi che esulano dal mandato di prestazioni PF | secondo i bisogni |  |  |  | A |  | E/D/P |
 | 4.2 Modelli di investitori per utilizzi a complemento del mandato di prestazioni, p. es. alloggi studenteschi, alberghi ecc. (nessun fabbisogno proprio dei PF, esercizio e manutenzione da parte di terzi) | secondo i bisogni |  |  |  | A |  | E/D/P |
-| 4.3 Operazioni *leasing* e PPP (copertura fabbisogno proprio in adempimento del mandato di prestazioni dei PF, mediante rilocazione e/o ammortamento); anche senza cessione di diritti di superficie |  |  |  |  |  |  |  |
-| 4.3.1 Rilocazione/*leasing* operativo (ai sensi della LF del 7 ott. 2005[^51] sulle finanze della Confederazione) | secondo i bisogni |  |  | D2 | D2 | i | E/D1/P |
-| 4.3.2 *Leasing* di finanziamento (parte integrante del programma edilizio) | secondo i bisogni | A | D4 | C | D2 | D3 | E/D1/P |
+| 4.3 Contratti di locazione che tangono direttamente diritti reali, anche senza cessione di diritti di superficie | secondo i bisogni |  | i |  | A |  | E/D/P |
 | 4.4 Indennizzo dei relativi costi e incasso dei ricavi | continua |  |  |  |  |  | E |
 | 5. Comproprietà/proprietà globale | secondo i bisogni |  |  | i | D2 | D2 | E/D1/P |
 | 6. Servitù |  |  |  |  |  |  |  |
@@ -698,15 +696,11 @@ Allegato 2
 
 Abbreviazioni:
 
-Dir. = membro di direzione
-
-CP = capoprogetto
-
-AL-OU = addetto alla logistica di immobili a livello dell’organizzazione di utenti
-
-AL-U = addetto alla logistica dell’immobile utilizzato dalle OU
-
-RE = responsabile dell’edificio
+- Dir. = membro di direzione
+- CP = capoprogetto
+- AL-OU = addetto alla logistica di immobili a livello dell’organizzazione di utenti
+- AL-U = addetto alla logistica dell’immobile utilizzato dalle OU
+- RE = responsabile dell’edificio
 
 | Oggetto | UFCL | OU |
 |---|---|---|
@@ -777,52 +771,52 @@ Compiti del rappresentante dell’OU nei progetti di costruzione (in caso di pro
 
 [^1]: RS 172.010
 [^2]: RS 414.110
-[^3]: Introdotto dal n. I dell’O del 25 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5023).
+[^3]: Introdotto dalla cifra I dell’O del 25 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5023).
 [^4]: Nuovo testo giusta l’all. 3 n. 1 dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010 (RU 2010 3175).
 [^5]: RS 172.010.1
 [^6]: RS 725.111
 [^7]: RS 725.11
-[^8]: Nuovo testo giusta il n. I dell’O del 25 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5023).
-[^9]: Nuovo testo giusta il n. I dell’O del 27 ott. 2010, in vigore dal 1° gen. 2011 (RU 2010 5049).
+[^8]: Nuovo testo giusta la cifra I dell’O del 25 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5023).
+[^9]: Nuovo testo giusta la cifra I dell’O del 27 ott. 2010, in vigore dal 1° gen. 2011 (RU 2010 5049).
 [^10]: RS 173.110
 [^11]: RS 173.71
 [^12]: RS 173.32
 [^13]: Nuovo testo giusta l’all. 3 n. 1 dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010 (RU 2010 3175).
 [^14]: RS 172.010.1
-[^15]: Nuovo testo giusta il n. I dell’O del 27 ott. 2010, in vigore dal 1° gen. 2011 (RU 2010 5049).
+[^15]: Nuovo testo giusta la cifra I dell’O del 27 ott. 2010, in vigore dal 1° gen. 2011 (RU 2010 5049).
 [^16]: RS 611.01
-[^17]: Introdotto dal n. I dell’O del 17 dic. 2014, in vigore dal 1° gen. 2015 (RU 2015 1).
+[^17]: Introdotto dalla cifra I dell’O del 17 dic. 2014, in vigore dal 1° gen. 2015 (RU 2015 1).
 [^18]: www.kbob.ch > Pubblicazioni / Raccomandazioni / Modelli di contratti > Costruire in modo sostenibile
-[^19]: Introdotto dal n. I dell’O del 25 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5023).
-[^20]: Abrogata dal n. I dell’O del 25 nov. 2015, con effetto dal 1° gen. 2016 (RU 2015 5023).
+[^19]: Introdotto dalla cifra I dell’O del 25 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5023).
+[^20]: Abrogata dalla cifra I dell’O del 25 nov. 2015, con effetto dal 1° gen. 2016 (RU 2015 5023).
 [^21]: Nuovo testo giusta l’art. 39 cpv. 2 dell’O del 24 ott. 2012 concernente l’organizzazione degli acquisti pubblici dell’Amministrazione federale, in vigore dal 1° gen. 2013 (RU 2012 5935).
 [^22]: RS 172.056.15
-[^23]: Nuovo testo giusta il n. I dell’O del 25 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5023).
+[^23]: Nuovo testo giusta la cifra I dell’O del 25 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5023).
 [^24]: RS 611.01
-[^25]: Introdotto dal n. I dell’O del 25 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5023).
+[^25]: Introdotto dalla cifra I dell’O del 25 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5023).
 [^26]: RS 172.010.1
 [^27]: Nuovo testo giusta l’all. 3 n. 1 dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010 (RU 2010 3175).
 [^28]: Nuovo testo giusta l’all. 3 n. 1 dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010 (RU 2010 3175).
 [^29]: www.accounting.admin.ch
 [^30]: RS 172.058.41
 [^31]: RS 172.220.111.3
-[^32]: Introdotta dal n. I dell’O del 25 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5023).
-[^33]: Nuovo testo giusta il n. I dell’O del 25 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5023).
+[^32]: Introdotta dalla cifra I dell’O del 25 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5023).
+[^33]: Nuovo testo giusta la cifra I dell’O del 25 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5023).
 [^34]: Nuovo testo giusta l’all. n. 2 dell’O del 10 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 807).
 [^35]: Nuovo testo giusta l’all. n. 2 dell’O del 10 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 807).
 [^36]: Nuovo testo giusta l’all. n. 2 dell’O del 10 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 807).
 [^37]: Nuovo testo giusta l’all. 3 n. 1 dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010 (RU 2010 3175).
 [^38]: RS 172.010.1
-[^39]: Nuovo testo giusta il n. I dell’O del 27 ott. 2010, in vigore dal 1° gen. 2011 (RU 2010 5049).
+[^39]: Nuovo testo giusta la cifra I dell’O del 27 ott. 2010, in vigore dal 1° gen. 2011 (RU 2010 5049).
 [^40]: RS 172.010.1
 [^41]: Nuovo testo giusta l’all. 3 n. 1 dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010 (RU 2010 3175).
-[^42]: [RU 2006 5613, 2007 2547, 2009 6149 n. III 2, 2010 3175 all. 3 n. 3, 2011 6093 all. n. 2. RU 2012 5935 art. 39 cpv. 1]. Vedi ora l’O del 24 ott. 2012 concernente l’organizzazione degli acquisti pubblici dell’Amministrazione federale (RS 172.056.15).
-[^43]: Nuovo testo giusta il n. III 1 dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4873).
+[^42]: [RU 2006 5613, 2007 2547, 2009 6149 cifra III n. 2, 2010 3175 all. 3 n. 3, 2011 6093 all. n. 2. RU 2012 5935 art. 39 cpv. 1]. Vedi ora l’O del 24 ott. 2012 concernente l’organizzazione degli acquisti pubblici dell’Amministrazione federale (RS 172.056.15).
+[^43]: Nuovo testo giusta la cifra III n. 1 dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4873).
 [^44]: http://intranet.accounting.admin.ch (Intranet dell’Amministrazione federale)
-[^45]: Nuovo testo giusta il n. I dell’O del 25 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5023).
-[^46]: RS 172.010.58
-[^47]: Nuovo testo giusta l’all. 2 n. II 7 dell’O dell’8 nov. 2023 sulla sicurezza delle informazioni, in vigore dal 1° gen. 2024 (RU 2023 735).
-[^48]: RS 128.1
-[^49]: Nuovo testo giusta l’all. n. 6 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
-[^50]: [RU 1999 1167, 2000 1227 all. n. II 3, 2002 2047, 2003 4501 all. 2 n. 1 5047 all. II 1, 2004 305 all. II 2, 2005 481, 2006 5613 art. 30 cpv. 2 n. 2, 2007 2819 5957 all. 4 n. II 1]
-[^51]: RS 611.0
+[^45]: Nuovo testo giusta la cifra I dell’O del 25 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5023).
+[^46]: Nuovo testo giusta l’all. 2 cifra II n. 2 dell’O del 2 apr. 2025 sulla digitalizzazione, in vigore dal 1° mag. 2025 (RU 2025 235).
+[^47]: RS 172.019.1
+[^48]: Nuovo testo giusta l’all. 2 cifra II n. 7 dell’O dell’8 nov. 2023 sulla sicurezza delle informazioni, in vigore dal 1° gen. 2024 (RU 2023 735).
+[^49]: RS 128.1
+[^50]: Nuovo testo giusta l’all. n. 6 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
+[^51]: [RU 1999 1167; 2000 1227 all. cifra II n. 3; 2002 2047; 2003 4501 all. 2 n. 1, 5047 all. II 1; 2004 305 all. II 2; 2005 481, 2006 5613 art. 30 cpv. 2 n. 2; 2007 2819, 5957 all. 4 cifra II n. 1]
