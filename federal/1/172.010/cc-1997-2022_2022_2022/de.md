@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/2022_2022_2022"
 title: "Regierungs- und Verwaltungsorganisationsgesetz vom 21. März 1997 (RVOG)"
 short: "RVOG"
 lang: "de"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2022_2022_2022/20230901/de/xml/fedlex-data-admin-ch-eli-cc-1997-2022_2022_2022-20230901-de-xml-6.xml"
+version: "2025-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2022_2022_2022/20250501/de/xml/fedlex-data-admin-ch-eli-cc-1997-2022_2022_2022-20250501-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Regierungs- und<br>Verwaltungsorganisationsgesetz
 
 (RVOG)
 
-vom 21. März 1997 (Stand am 1. September 2023)
+vom 21. März 1997 (Stand am 1. Mai 2025)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -467,9 +467,7 @@ Die Departemente führen mit jährlichen Leistungsvereinbarungen:
 
 <sup>3</sup> Führen Gruppen und Ämter Verwaltungseinheiten mit eigenem Globalbudget, so kann ihnen das Departement die Kompetenz zum Abschluss der Leistungsvereinbarungen mit diesen Verwaltungseinheiten delegieren.
 
-<sup>4</sup> In der Leistungsvereinbarung sind die Aufgaben der Verwaltungseinheiten nach Vorhaben und Leistungsgruppen gegliedert. Sie sind mit messbaren Zielen zu versehen.
-
-<sup>5</sup> Die Verwaltungseinheiten berichten jährlich über die Zielerreichung. Zu Beginn jeder Legislaturplanung überprüfen sie die Struktur und die Ziele ihrer Leistungsgruppen.
+<sup>4 und <sup>5</sup></sup> …[^43]
 
 ###### Art. 39 Persönliche Mitarbeiter und Mitarbeiterinnen
 
@@ -511,25 +509,25 @@ Der Departementsvorsteher oder die Departementsvorsteherin trifft in Absprache m
 
 <sup>5</sup> Die Amtsdirektoren und Amtsdirektorinnen legen die Detailorganisation ihrer Ämter fest.
 
-###### Art. 44[^43]
+###### Art. 44[^44]
 
 ###### Art. 45 Führung und Verantwortlichkeit
 
 Die Direktoren und Direktorinnen der Gruppen und Ämter sind gegenüber ihren Vorgesetzten für die Führung der ihnen unterstellten Verwaltungseinheiten sowie für die Erfüllung der ihnen übertragenen Aufgaben verantwortlich.
 
-### 4. Abschnitt: Staatssekretäre und Staatssekretärinnen[^44]
+### 4. Abschnitt: Staatssekretäre und Staatssekretärinnen[^45]
 
-###### Art. 45a[^45] Einsetzung und Funktion
+###### Art. 45a[^46] Einsetzung und Funktion
 
 <sup>1</sup> Der Bundesrat kann Direktoren und Direktorinnen von Ämtern oder Gruppen, die für wichtige Aufgabenbereiche eines Departementes verantwortlich sind, als Staatssekretäre oder Staatssekretärinnen einsetzen. Ämter oder Gruppen, die von einem Staatssekretär oder einer Staatssekretärin geleitet werden, können als Staatssekretariate bezeichnet werden.
 
 <sup>2</sup> Die Staatssekretäre und Staatssekretärinnen unterstützen und entlasten die Departementsvorsteher und Departementsvorsteherinnen namentlich im Verkehr mit dem Ausland.
 
-###### Art. 46[^46] Vorübergehende Verleihung des Titels «Staatssekretär» <br>oder «Staatssekretärin»
+###### Art. 46[^47] Vorübergehende Verleihung des Titels «Staatssekretär» <br>oder «Staatssekretärin»
 
 Der Bundesrat kann den Titel «Staatssekretär» oder «Staatssekretärin» Personen der Bundesverwaltung vorübergehend verleihen, wenn sie in seinem Auftrag die Schweiz an internationalen Verhandlungen auf höchster Ebene vertreten.
 
-## Drittes Kapitel:[^47] Gebühren
+## Drittes Kapitel:[^48] Gebühren
 
 ###### Art. 46a
 
@@ -564,7 +562,7 @@ Er regelt die Erhebung von Gebühren im Einzelnen, insbesondere:
 
 <sup>5</sup> Vorbehalten bleiben die nach der Gesetzgebung über die Bundesrechtspflege zwingend zu berücksichtigenden Zuständigkeiten. Ist die Beschwerde an den Bundesrat unzulässig, so kann der Bundesrat der zuständigen Bundesverwaltungsbehörde Weisung erteilen, wie nach Gesetz zu entscheiden ist.
 
-<sup>6</sup> Geschäfte des Bundesrates gehen von Rechts wegen auf das in der Sache zuständige Departement über, soweit Verfügungen zu treffen sind, die der Beschwerde an das Bundesverwaltungsgericht unterliegen. Die Beschwerde gegen Verfügungen des Bundesrates nach Artikel 33 Buchstaben a und b des Verwaltungsgerichtsgesetzes vom 17. Juni 2005[^48] bleibt vorbehalten.[^49]
+<sup>6</sup> Geschäfte des Bundesrates gehen von Rechts wegen auf das in der Sache zuständige Departement über, soweit Verfügungen zu treffen sind, die der Beschwerde an das Bundesverwaltungsgericht unterliegen. Die Beschwerde gegen Verfügungen des Bundesrates nach Artikel 33 Buchstaben a und b des Verwaltungsgerichtsgesetzes vom 17. Juni 2005[^49] bleibt vorbehalten.[^50]
 
 ###### Art. 48 Rechtsetzung
 
@@ -572,7 +570,7 @@ Er regelt die Erhebung von Gebühren im Einzelnen, insbesondere:
 
 <sup>2</sup> Eine Übertragung der Rechtsetzung auf Gruppen und Ämter ist nur zulässig, wenn ein Bundesgesetz oder ein allgemeinverbindlicher Bundesbeschluss dazu ermächtigt.
 
-###### Art. 48a[^50] Abschluss, Änderung und Kündigung völkerrechtlicher Verträge
+###### Art. 48a[^51] Abschluss, Änderung und Kündigung völkerrechtlicher Verträge
 
 <sup>1</sup> Der Bundesrat kann die Zuständigkeit zum Abschluss, zur Änderung und zur Kündigung völkerrechtlicher Verträge an ein Departement delegieren. Bei Verträgen von beschränkter Tragweite oder bei Änderungen oder Kündigungen von beschränkter Tragweite von Verträgen kann er diese Zuständigkeit auch an eine Gruppe oder an ein Bundesamt delegieren.
 
@@ -588,13 +586,13 @@ Der Departementsvorsteher oder die Departementsvorsteherin kann folgende Persone
 - b. Direktionsmitglieder von Gruppen und Ämtern;
 - c. weitere Personen des Generalsekretariates im Rahmen der Zuständigkeiten des Departementes als Rechtsmittelinstanz.
 
-<sup>2</sup> Die Ermächtigung kann auch die Unterzeichnung von Verfügungen einschliessen.[^51]
+<sup>2</sup> Die Ermächtigung kann auch die Unterzeichnung von Verfügungen einschliessen.[^52]
 
-<sup>3</sup> Die Direktoren und Direktorinnen der Gruppen und Ämter sowie die Generalsekretäre und Generalsekretärinnen regeln für ihren Bereich die Unterschriftsberechtigung. Verträge, Verfügungen oder andere formelle Verpflichtungen des Bundes über einen Betrag von mehr als 100 000 Franken erfordern eine Doppelunterschrift.[^52]
+<sup>3</sup> Die Direktoren und Direktorinnen der Gruppen und Ämter sowie die Generalsekretäre und Generalsekretärinnen regeln für ihren Bereich die Unterschriftsberechtigung. Verträge, Verfügungen oder andere formelle Verpflichtungen des Bundes über einen Betrag von mehr als 100 000 Franken erfordern eine Doppelunterschrift.[^53]
 
-<sup>4</sup> Die Eröffnung von Bank- und Postkonten im Inland erfordert eine zusätzliche Unterschrift der Eidgenössischen Finanzverwaltung.[^53]
+<sup>4</sup> Die Eröffnung von Bank- und Postkonten im Inland erfordert eine zusätzliche Unterschrift der Eidgenössischen Finanzverwaltung.[^54]
 
-<sup>5</sup> Der Bundesrat kann für besondere Fälle Ausnahmen vom Erfordernis der Doppelunterschrift zulassen.[^54]
+<sup>5</sup> Der Bundesrat kann für besondere Fälle Ausnahmen vom Erfordernis der Doppelunterschrift zulassen.[^55]
 
 ###### Art. 50 Amtsverkehr
 
@@ -604,7 +602,7 @@ Der Departementsvorsteher oder die Departementsvorsteherin kann folgende Persone
 
 <sup>3</sup> Die Direktoren und Direktorinnen der Gruppen und Ämter verkehren im Rahmen ihrer Zuständigkeit unmittelbar mit anderen eidgenössischen, kantonalen und kommunalen Behörden und Amtsstellen sowie mit Privaten.
 
-## Zweites Kapitel: Planung und Koordination[^55]
+## Zweites Kapitel: Planung und Koordination[^56]
 
 ###### Art. 51 Planung
 
@@ -622,15 +620,15 @@ Der Bundesrat und seine Ausschüsse sowie die Bundeskanzlei erledigen die ihnen 
 
 <sup>3</sup> Sie kann auf Beschluss des Bundesrates departementsübergreifende Angelegenheiten aufnehmen und zuhanden des Bundesrates vorbereiten.
 
-<sup>4</sup> Der Generalsekretär oder die Generalsekretärin der Bundesversammlung kann mit beratender Stimme an der Generalsekretärenkonferenz teilnehmen.[^56]
+<sup>4</sup> Der Generalsekretär oder die Generalsekretärin der Bundesversammlung kann mit beratender Stimme an der Generalsekretärenkonferenz teilnehmen.[^57]
 
 ###### Art. 54 Informationskonferenz
 
-<sup>1</sup> Die Informationskonferenz besteht aus dem Bundesratssprecher oder der Bundesratssprecherin und den Verantwortlichen für die Information in den Departementen. Ein Vertreter oder eine Vertreterin der Parlamentsdienste kann mit beratender Stimme teilnehmen.[^57]
+<sup>1</sup> Die Informationskonferenz besteht aus dem Bundesratssprecher oder der Bundesratssprecherin und den Verantwortlichen für die Information in den Departementen. Ein Vertreter oder eine Vertreterin der Parlamentsdienste kann mit beratender Stimme teilnehmen.[^58]
 
-<sup>2</sup> Die Informationskonferenz befasst sich mit anstehenden Informationsproblemen der Departemente und des Bundesrates; sie koordiniert und plant die Information.[^58]
+<sup>2</sup> Die Informationskonferenz befasst sich mit anstehenden Informationsproblemen der Departemente und des Bundesrates; sie koordiniert und plant die Information.[^59]
 
-<sup>3</sup> Der Bundesratssprecher oder die Bundesratssprecherin führt den Vorsitz.[^59]
+<sup>3</sup> Der Bundesratssprecher oder die Bundesratssprecherin führt den Vorsitz.[^60]
 
 ###### Art. 55 Weitere ständige Stabs‑, Planungs- und Koordinationsorgane
 
@@ -640,17 +638,17 @@ Bundesrat und Departemente können weitere Stabs‑, Planungs- und Koordinations
 
 Der Bundesrat kann Projektorganisationen bilden zur Bearbeitung wichtiger, departementsübergreifender Aufgaben, die zeitlich befristet sind.
 
-## Drittes Kapitel: Externe Beratung und ausserparlamentarische Kommissionen[^60]
+## Drittes Kapitel: Externe Beratung und ausserparlamentarische Kommissionen[^61]
 
-### 1. Abschnitt: Externe Beratung[^61]
+### 1. Abschnitt: Externe Beratung[^62]
 
-###### Art. 57 …[^62]
+###### Art. 57 …[^63]
 
 <sup>1</sup> Bundesrat und Departemente können Organisationen und Personen, die nicht der Bundesverwaltung angehören, zur Beratung beiziehen.
 
-<sup>2</sup> …[^63]
+<sup>2</sup> …[^64]
 
-### 2. Abschnitt:[^64] Ausserparlamentarische Kommissionen
+### 2. Abschnitt:[^65] Ausserparlamentarische Kommissionen
 
 ###### Art. 57a Zweck
 
@@ -694,15 +692,15 @@ Die ausserparlamentarischen Kommissionen werden gesamthaft alle vier Jahre anlä
 
 <sup>2</sup> Wer sich weigert, seine Interessenbindungen offenzulegen, ist als Mitglied einer Kommission nicht wählbar.
 
-###### Art. 57g[^65] Entschädigung
+###### Art. 57g[^66] Entschädigung
 
 <sup>1</sup> Der Bundesrat legt einheitliche Kriterien für die Entschädigung der Kommissionsmitglieder fest.
 
 <sup>2</sup> Die Höhe der Entschädigungen ist öffentlich.
 
-## Viertes Kapitel:[^66] Bearbeitung von Personendaten und von Daten juristischer Personen[^67]
+## Viertes Kapitel:[^67] Bearbeitung von Personendaten und von Daten juristischer Personen[^68]
 
-### 1. Abschnitt:[^68] Geschäftsverwaltungssysteme
+### 1. Abschnitt:[^69] Geschäftsverwaltungssysteme
 
 ###### Art. 57h Führen von Geschäftsverwaltungssystemen
 
@@ -714,7 +712,7 @@ Die ausserparlamentarischen Kommissionen werden gesamthaft alle vier Jahre anlä
 
 <sup>1</sup>
 
-Personendaten, einschliesslich besonders schützenswerter Personendaten im Sinne des Datenschutzgesetzes vom 25. September 2020[^69] (DSG), sowie Daten juristischer Personen, einschliesslich besonders schützenswerter Daten im Sinne von Artikel 57*r* Absatz 2 des vorliegenden Gesetzes, dürfen in Geschäftsverwaltungssystemen bearbeitet werden, wenn sie dazu dienen:
+Personendaten, einschliesslich besonders schützenswerter Personendaten im Sinne des Datenschutzgesetzes vom 25. September 2020[^70] (DSG), sowie Daten juristischer Personen, einschliesslich besonders schützenswerter Daten im Sinne von Artikel 57*r* Absatz 2 des vorliegenden Gesetzes, dürfen in Geschäftsverwaltungssystemen bearbeitet werden, wenn sie dazu dienen:
 
 - a. Geschäfte zu bearbeiten;
 - b. Arbeitsabläufe zu organisieren;
@@ -731,21 +729,21 @@ Personendaten, einschliesslich besonders schützenswerter Personendaten im Sinne
 
 Der Bundesrat erlässt die Ausführungsbestimmungen, insbesondere zur Organisation und zum Betrieb der Geschäftsverwaltungssysteme sowie zum Schutz der darin erfassten Personendaten und Daten juristischer Personen.
 
-### 2. Abschnitt:[^70] Bearbeitung von Personendaten und von Daten juristischer Personen bei der Nutzung der elektronischen Infrastruktur[^71]
+### 2. Abschnitt:[^71] Bearbeitung von Personendaten und von Daten juristischer Personen bei der Nutzung der elektronischen Infrastruktur[^72]
 
-###### Art. 57i[^72] Verhältnis zu anderem Bundesrecht
+###### Art. 57i[^73] Verhältnis zu anderem Bundesrecht
 
 Die Vorschriften dieses Abschnitts gelten nicht, wenn ein anderes Bundesgesetz die Bearbeitung der bei der Nutzung der elektronischen Infrastruktur anfallenden Personendaten und Daten juristischer Personen regelt.
 
-###### Art. 57j[^73] Grundsätze
+###### Art. 57j[^74] Grundsätze
 
-<sup>1</sup> Bundesorgane nach dem DSG[^74] dürfen Personendaten und Daten juristischer Personen, die bei der Nutzung ihrer oder der in ihrem Auftrag betriebenen elektronischen Infrastruktur anfallen, nicht aufzeichnen und auswerten, ausser wenn dies zu den in den Artikeln 57*l*–57*o* des vorliegenden Gesetzes aufgeführten Zwecken nötig ist.
+<sup>1</sup> Bundesorgane nach dem DSG[^75] dürfen Personendaten und Daten juristischer Personen, die bei der Nutzung ihrer oder der in ihrem Auftrag betriebenen elektronischen Infrastruktur anfallen, nicht aufzeichnen und auswerten, ausser wenn dies zu den in den Artikeln 57*l*–57*o* des vorliegenden Gesetzes aufgeführten Zwecken nötig ist.
 
 <sup>2</sup> Die Datenbearbeitung nach diesem Abschnitt kann auch besonders schützenswerte Personendaten im Sinne des DSG sowie besonders schützenswerte Daten juristischer Personen im Sinne von Artikel 57*r* Absatz 2 des vorliegenden Gesetzes umfassen.
 
 ###### Art. 57k Elektronische Infrastruktur
 
-Die elektronische Infrastruktur umfasst sämtliche stationären oder mobilen Anlagen und Geräte, die Personendaten und Daten juristischer Personen aufzeichnen können; zu ihr gehören insbesondere:[^75]
+Die elektronische Infrastruktur umfasst sämtliche stationären oder mobilen Anlagen und Geräte, die Personendaten und Daten juristischer Personen aufzeichnen können; zu ihr gehören insbesondere:[^76]
 
 - a. Datenverarbeitungsanlagen, Netzwerkkomponenten sowie Software;
 - b. Datenspeicher;
@@ -755,9 +753,9 @@ Die elektronische Infrastruktur umfasst sämtliche stationären oder mobilen Anl
 - f. Systeme für die Zugangs- und Raumkontrolle;
 - g. Systeme der Geolokalisierung.
 
-###### Art. 57l Aufzeichnung von Personendaten und von Daten juristischer Personen[^76]
+###### Art. 57l Aufzeichnung von Personendaten und von Daten juristischer Personen[^77]
 
-Die Bundesorgane dürfen Personendaten und Daten juristischer Personen, die bei der Nutzung der elektronischen Infrastruktur anfallen, zu folgenden Zwecken aufzeichnen:[^77]
+Die Bundesorgane dürfen Personendaten und Daten juristischer Personen, die bei der Nutzung der elektronischen Infrastruktur anfallen, zu folgenden Zwecken aufzeichnen:[^78]
 
 - a. alle Daten, einschliesslich des Inhalts elektronischer Post: zu deren Sicherung (Backups);
 - b.
@@ -765,7 +763,7 @@ Die Bundesorgane dürfen Personendaten und Daten juristischer Personen, die bei 
   - 1. zur Aufrechterhaltung der Informations- und Dienstleistungssicherheit,
   - 2. zur technischen Wartung der elektronischen Infrastruktur,
   - 3. zur Kontrolle der Einhaltung von Nutzungsreglementen,
-  - 4.[^78] zum Nachvollzug des Zugriffs auf die elektronische Infrastruktur,
+  - 4.[^79] zum Nachvollzug des Zugriffs auf die elektronische Infrastruktur,
   - 5. zur Erfassung der Kosten, die durch die Benutzung der elektronischen Infrastruktur entstehen;
 - c. die Daten über die Arbeitszeiten des Personals: zur Bewirtschaftung der Arbeitszeit;
 - d. die Daten über das Betreten oder Verlassen von Gebäuden und Räumen der Bundesorgane und über den Aufenthalt darin: zur Gewährleistung der Sicherheit.
@@ -819,7 +817,7 @@ Der Bundesrat regelt insbesondere:
 
 <sup>3</sup> Soweit Daten von Mitgliedern der Bundesversammlung oder des Personals der Parlamentsdienste betroffen sind, werden diese Ausführungsbestimmungen angewendet, sofern nicht eine Verordnung der Bundesversammlung etwas anderes bestimmt.
 
-### 3. Abschnitt:[^79] Bearbeitung von Daten juristischer Personen
+### 3. Abschnitt:[^80] Bearbeitung von Daten juristischer Personen
 
 ###### Art. 57r Bearbeitung von Daten juristischer Personen
 
@@ -848,7 +846,7 @@ Sie dürfen Daten juristischer Personen in Abweichung von den Absätzen 1 und 2 
 
 <sup>4</sup>
 
-Sie dürfen Daten juristischer Personen darüber hinaus im Rahmen der behördlichen Information der Öffentlichkeit von Amtes wegen oder gestützt auf das Öffentlichkeitsgesetz vom 17. Dezember 2004[^80] bekannt geben, wenn:
+Sie dürfen Daten juristischer Personen darüber hinaus im Rahmen der behördlichen Information der Öffentlichkeit von Amtes wegen oder gestützt auf das Öffentlichkeitsgesetz vom 17. Dezember 2004[^81] bekannt geben, wenn:
 
 - a. die Daten im Zusammenhang mit der Erfüllung öffentlicher Aufgaben stehen; und
 - b. an der Bekanntgabe ein überwiegendes öffentliches Interesse besteht.
@@ -884,9 +882,9 @@ Den Mitgliedern des Bundesrates und dem Bundeskanzler oder der Bundeskanzlerin i
 
 <sup>2</sup> Sie dürfen auch nicht bei Organisationen, die einer wirtschaftlichen Tätigkeit nachgehen, die Stellung von Direktoren und Direktorinnen oder Geschäftsführern und Geschäftsführerinnen oder von Mitgliedern der Verwaltung, der Aufsichtsstelle oder der Kontrollstelle einnehmen.
 
-<sup>3</sup> Den Mitgliedern des Bundesrates sowie dem Bundeskanzler oder der Bundeskanzlerin ist die Ausübung einer amtlichen Funktion für einen ausländischen Staat sowie die Annahme von Titeln und Orden ausländischer Behörden verboten.[^81]
+<sup>3</sup> Den Mitgliedern des Bundesrates sowie dem Bundeskanzler oder der Bundeskanzlerin ist die Ausübung einer amtlichen Funktion für einen ausländischen Staat sowie die Annahme von Titeln und Orden ausländischer Behörden verboten.[^82]
 
-###### Art. 61[^82] Unvereinbarkeit in der Person
+###### Art. 61[^83] Unvereinbarkeit in der Person
 
 <sup>1</sup>
 
@@ -898,11 +896,11 @@ Nicht gleichzeitig Mitglieder des Bundesrates sein können:
 
 <sup>2</sup> Diese Bestimmung gilt zwischen dem Bundeskanzler oder der Bundeskanzlerin und den Mitgliedern des Bundesrates sinngemäss.
 
-###### Art. 61a[^83]
+###### Art. 61a[^84]
 
-## Zweites Kapitel: Genehmigung kantonaler Erlasse[^84]
+## Zweites Kapitel: Genehmigung kantonaler Erlasse[^85]
 
-###### Art. 61b[^85]
+###### Art. 61b[^86]
 
 <sup>1</sup> Soweit ein Bundesgesetz es vorsieht, unterbreiten die Kantone dem Bund ihre Gesetze und Verordnungen zur Genehmigung; die Genehmigung ist Voraussetzung der Gültigkeit.
 
@@ -910,9 +908,9 @@ Nicht gleichzeitig Mitglieder des Bundesrates sein können:
 
 <sup>3</sup> In streitigen Fällen entscheidet der Bundesrat. Er kann die Genehmigung auch mit Vorbehalt erteilen.
 
-## Drittes Kapitel: Information über Verträge der Kantone unter sich <br>oder mit dem Ausland[^86]
+## Drittes Kapitel: Information über Verträge der Kantone unter sich <br>oder mit dem Ausland[^87]
 
-###### Art. 61c[^87] Informationspflicht
+###### Art. 61c[^88] Informationspflicht
 
 <sup>1</sup> Die Kantone, die unter sich oder mit dem Ausland Verträge schliessen (Vertragskantone), informieren den Bund. Über Verträge mit dem Ausland informieren sie den Bund vor deren Abschluss. Bund und Kantone suchen einvernehmliche Lösungen.
 
@@ -923,7 +921,7 @@ Von der Informationspflicht ausgenommen sind Verträge, die:
 - a. dem Vollzug von Verträgen dienen, über die der Bund informiert wurde;
 - b. sich in erster Linie an die Behörden richten oder administrativ-technische Fragen regeln.
 
-###### Art. 62<sup>[^88]</sup> Verfahren
+###### Art. 62<sup>[^89]</sup> Verfahren
 
 <sup>1</sup> Der Bund orientiert über die Verträge, die ihm zur Kenntnis gebracht wurden, im Bundesblatt.
 
@@ -933,7 +931,7 @@ Von der Informationspflicht ausgenommen sind Verträge, die:
 
 <sup>4</sup> Wird keine Einigung erzielt, so können der Bundesrat und die Drittkantone innert sechs Monaten seit der Orientierung nach Absatz 1 bei der Bundesversammlung Einsprache erheben.
 
-## Viertes Kapitel:[^89] Konzentriertes Entscheidverfahren
+## Viertes Kapitel:[^90] Konzentriertes Entscheidverfahren
 
 ###### Art. 62a Anhörung
 
@@ -961,7 +959,7 @@ Von der Informationspflicht ausgenommen sind Verträge, die:
 
 <sup>2</sup> Sofern eine dieser Fristen nicht eingehalten werden kann, teilt die Leitbehörde dem Gesuchsteller unter Angabe der Gründe mit, wann der Entscheid getroffen werden kann.
 
-## Fünftes Kapitel:[^90] Steuerbefreiung und Schutz des Eigentums des Bundes
+## Fünftes Kapitel:[^91] Steuerbefreiung und Schutz des Eigentums des Bundes
 
 ###### Art. 62d Steuerbefreiung
 
@@ -973,21 +971,21 @@ Die Eidgenossenschaft sowie ihre Anstalten, Betriebe und unselbstständigen Stif
 
 <sup>2</sup> Vorschriften der Kantone und Gemeinden über Versicherungspflichten gelten nicht für den Bund.
 
-## Sechstes Kapitel:[^91] Hausrecht
+## Sechstes Kapitel:[^92] Hausrecht
 
 ###### Art. 62f
 
 Der Bund übt das Hausrecht in seinen Gebäuden aus.
 
-## Siebtes Kapitel:[^92] Schlussbestimmungen
+## Siebtes Kapitel:[^93] Schlussbestimmungen
 
 ###### Art. 63 Aufhebung des Verwaltungsorganisationsgesetzes
 
-Das Bundesgesetz vom 19. September 1978[^93] über die Organisation und die Geschäftsführung des Bundesrates und der Bundesverwaltung wird aufgehoben.
+Das Bundesgesetz vom 19. September 1978[^94] über die Organisation und die Geschäftsführung des Bundesrates und der Bundesverwaltung wird aufgehoben.
 
-###### Art. 64[^94]
+###### Art. 64[^95]
 
-###### Art. 65[^95]
+###### Art. 65[^96]
 
 ###### Art. 66 Referendum und Inkrafttreten
 
@@ -995,13 +993,13 @@ Das Bundesgesetz vom 19. September 1978[^93] über die Organisation und die Gesc
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Oktober 1997[^96]
+Datum des Inkrafttretens: 1. Oktober 1997[^97]
 
 Anhang
 
 # Änderung von anderen Bundesgesetzen
 
-…[^97]
+…[^98]
 
 [^1]: SR 101
 [^2]: Fassung gemäss Ziff. I des BG vom 1. Okt. 2010 (Datenschutz bei der Benutzung der elektronischen Infrastruktur), in Kraft seit 1. April 2012 (AS 2012 941; BBl 2009 8513).
@@ -1045,58 +1043,59 @@ Anhang
 [^40]: Eingefügt durch Ziff. I des BG vom 28. Sept. 2012, in Kraft seit 1. Jan. 2014 (AS 2013 4549; BBl 2002 2095, 2010 7811).
 [^41]: Fassung gemäss Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Sept. 2000 (AS 2000 2095; BBl 1997 III 1568, 1999 2538).
 [^42]: Eingefügt durch Anhang Ziff. 2 des BG vom 26. Sept. 2014 (Neues Führungsmodell für die Bundesverwaltung), in Kraft seit 1. Jan. 2016 (AS 2015 1583; BBl 2014 767).
-[^43]: Aufgehoben durch Anhang Ziff. 2 des BG vom 26. Sept. 2014 (Neues Führungsmodell für die Bundesverwaltung), mit Wirkung seit 1. Jan. 2016 (AS 2015 1583; BBl 2014 767).
-[^44]: Eingefügt durch Ziff. I des BG vom 28. Sept. 2012, in Kraft seit 1. Jan. 2014 (AS 2013 4549; BBl 2002 2095, 2010 7811).
+[^43]: Aufgehoben durch Ziff. I 1 des BG vom 27. Sept. 2024 über die Massnahmen zur finanziellen und administrativen Entlastung ab 2025, mit Wirkung seit 1. Mai 2025 (AS 2025 196; BBl 2024 558).
+[^44]: Aufgehoben durch Anhang Ziff. 2 des BG vom 26. Sept. 2014 (Neues Führungsmodell für die Bundesverwaltung), mit Wirkung seit 1. Jan. 2016 (AS 2015 1583; BBl 2014 767).
 [^45]: Eingefügt durch Ziff. I des BG vom 28. Sept. 2012, in Kraft seit 1. Jan. 2014 (AS 2013 4549; BBl 2002 2095, 2010 7811).
-[^46]: Fassung gemäss Ziff. I des BG vom 28. Sept. 2012, in Kraft seit 1. Jan. 2014 (AS 2013 4549; BBl 2002 2095, 2010 7811).
-[^47]: Eingefügt durch Ziff. I 3 des BG vom 19. Dez. 2003 über das Entlastungsprogramm 2003, in Kraft seit 1. Jan. 2005 (AS 2004 1633; BBl 2003 5615).
-[^48]: SR 173.32
-[^49]: Fassung gemäss Anhang Ziff. 9 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-[^50]: Eingefügt durch Anhang Ziff. II 3 des Parlamentsgesetzes vom 13. Dez. 2002 (AS 2003 3543; BBl 2001 3467 5428). Fassung gemäss Ziff. I 2 des BG vom 21. Juni 2019 über die Zuständigkeiten für den Abschluss, die Änderung und die Kündigung völkerrechtlicher Verträge, in Kraft seit 2. Dez. 2019 (AS 2019 3119; BBl 2018 3471 5315).
-[^51]: Fassung gemäss Ziff. II 5 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, in Kraft seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
-[^52]: Fassung gemäss Ziff. I 1 des BG vom 17. März 2017 über das Stabilisierungsprogramm 2017–2019, in Kraft seit 1. Jan. 2018 (AS 2017 5205; BBl 2016 4691).
-[^53]: Eingefügt durch Ziff. I 1 des BG vom 17. März 2017 über das Stabilisierungsprogramm 2017–2019, in Kraft seit 1. Jan. 2018 (AS 2017 5205; BBl 2016 4691).
+[^46]: Eingefügt durch Ziff. I des BG vom 28. Sept. 2012, in Kraft seit 1. Jan. 2014 (AS 2013 4549; BBl 2002 2095, 2010 7811).
+[^47]: Fassung gemäss Ziff. I des BG vom 28. Sept. 2012, in Kraft seit 1. Jan. 2014 (AS 2013 4549; BBl 2002 2095, 2010 7811).
+[^48]: Eingefügt durch Ziff. I 3 des BG vom 19. Dez. 2003 über das Entlastungsprogramm 2003, in Kraft seit 1. Jan. 2005 (AS 2004 1633; BBl 2003 5615).
+[^49]: SR 173.32
+[^50]: Fassung gemäss Anhang Ziff. 9 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^51]: Eingefügt durch Anhang Ziff. II 3 des Parlamentsgesetzes vom 13. Dez. 2002 (AS 2003 3543; BBl 2001 3467 5428). Fassung gemäss Ziff. I 2 des BG vom 21. Juni 2019 über die Zuständigkeiten für den Abschluss, die Änderung und die Kündigung völkerrechtlicher Verträge, in Kraft seit 2. Dez. 2019 (AS 2019 3119; BBl 2018 3471 5315).
+[^52]: Fassung gemäss Ziff. II 5 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, in Kraft seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
+[^53]: Fassung gemäss Ziff. I 1 des BG vom 17. März 2017 über das Stabilisierungsprogramm 2017–2019, in Kraft seit 1. Jan. 2018 (AS 2017 5205; BBl 2016 4691).
 [^54]: Eingefügt durch Ziff. I 1 des BG vom 17. März 2017 über das Stabilisierungsprogramm 2017–2019, in Kraft seit 1. Jan. 2018 (AS 2017 5205; BBl 2016 4691).
-[^55]: Fassung gemäss Ziff. I des BG vom 20. März 2008 (Neuordnung der ausserparlamentarischen Kommissionen), in Kraft seit 1. Jan. 2009 (AS 2008 5941; BBl 2007 6641).
-[^56]: Eingefügt durch Anhang Ziff. 3 des BG vom 8. Okt. 1999, in Kraft seit 1. Jan. 2000 (AS 2000 273; BBl 1999 4809 5979).
-[^57]: Fassung gemäss Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Sept. 2000 (AS 2000 2095; BBl 1997 III 1568, 1999 2538).
-[^58]: Fassung gemäss Ziff. I des BG vom 8. Okt. 1999, in Kraft seit 1. Jan. 2000 (AS 2000 273; BBl 1999 4809 5979).
-[^59]: Fassung gemäss Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Sept. 2000 (AS 2000 2095; BBl 1997 III 1568, 1999 2538).
-[^60]: Fassung gemäss Ziff. I des BG vom 20. März 2008 (Neuordnung der ausserparlamentarischen Kommissionen), in Kraft seit 1. Jan. 2009 (AS 2008 5941; BBl 2007 6641).
-[^61]: Eingefügt durch Ziff. I des BG vom 20. März 2008 (Neuordnung der ausserparlamentarischen Kommissionen), in Kraft seit 1. Jan. 2009 (AS 2008 5941; BBl 2007 6641).
-[^62]: Aufgehoben durch Ziff. I des BG vom 20. März 2008 (Neuordnung der ausserparlamentarischen Kommissionen), mit Wirkung seit 1. Jan. 2009 (AS 2008 5941; BBl 2007 6641).
+[^55]: Eingefügt durch Ziff. I 1 des BG vom 17. März 2017 über das Stabilisierungsprogramm 2017–2019, in Kraft seit 1. Jan. 2018 (AS 2017 5205; BBl 2016 4691).
+[^56]: Fassung gemäss Ziff. I des BG vom 20. März 2008 (Neuordnung der ausserparlamentarischen Kommissionen), in Kraft seit 1. Jan. 2009 (AS 2008 5941; BBl 2007 6641).
+[^57]: Eingefügt durch Anhang Ziff. 3 des BG vom 8. Okt. 1999, in Kraft seit 1. Jan. 2000 (AS 2000 273; BBl 1999 4809 5979).
+[^58]: Fassung gemäss Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Sept. 2000 (AS 2000 2095; BBl 1997 III 1568, 1999 2538).
+[^59]: Fassung gemäss Ziff. I des BG vom 8. Okt. 1999, in Kraft seit 1. Jan. 2000 (AS 2000 273; BBl 1999 4809 5979).
+[^60]: Fassung gemäss Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Sept. 2000 (AS 2000 2095; BBl 1997 III 1568, 1999 2538).
+[^61]: Fassung gemäss Ziff. I des BG vom 20. März 2008 (Neuordnung der ausserparlamentarischen Kommissionen), in Kraft seit 1. Jan. 2009 (AS 2008 5941; BBl 2007 6641).
+[^62]: Eingefügt durch Ziff. I des BG vom 20. März 2008 (Neuordnung der ausserparlamentarischen Kommissionen), in Kraft seit 1. Jan. 2009 (AS 2008 5941; BBl 2007 6641).
 [^63]: Aufgehoben durch Ziff. I des BG vom 20. März 2008 (Neuordnung der ausserparlamentarischen Kommissionen), mit Wirkung seit 1. Jan. 2009 (AS 2008 5941; BBl 2007 6641).
-[^64]: Eingefügt durch Ziff. I des BG vom 20. März 2008 (Neuordnung der ausserparlamentarischen Kommissionen), in Kraft seit 1. Jan. 2009 (AS 2008 5941; BBl 2007 6641).
-[^65]: In Kraft seit 1. Jan. 2010 (AS 2009 6135).
-[^66]: Ursprünglich 3. Kap. Eingefügt durch Ziff. I des BG vom 24. März 2000 über die Schaffung und die Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit 1. Sept. 2000 (AS 2000 1891; BBl 1999 9005).
-[^67]: Fassung gemäss Anhang 1 Ziff. II 13 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
-[^68]: Eingefügt durch Ziff. I des BG vom 1. Okt. 2010 (Datenschutz bei der Benutzung der elektronischen Infrastruktur) (AS 2012 941; BBl 2009 8513). Fassung gemäss Anhang 1 Ziff. II 13 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
-[^69]: SR 235.1
-[^70]: Eingefügt durch Ziff. I des BG vom 1. Okt. 2010 (Datenschutz bei der Benutzung der elektronischen Infrastruktur), in Kraft seit 1. April 2012 (AS 2012 941; BBl 2009 8513).
-[^71]: Fassung gemäss Anhang 1 Ziff. II 13 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^64]: Aufgehoben durch Ziff. I des BG vom 20. März 2008 (Neuordnung der ausserparlamentarischen Kommissionen), mit Wirkung seit 1. Jan. 2009 (AS 2008 5941; BBl 2007 6641).
+[^65]: Eingefügt durch Ziff. I des BG vom 20. März 2008 (Neuordnung der ausserparlamentarischen Kommissionen), in Kraft seit 1. Jan. 2009 (AS 2008 5941; BBl 2007 6641).
+[^66]: In Kraft seit 1. Jan. 2010 (AS 2009 6135).
+[^67]: Ursprünglich 3. Kap. Eingefügt durch Ziff. I des BG vom 24. März 2000 über die Schaffung und die Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit 1. Sept. 2000 (AS 2000 1891; BBl 1999 9005).
+[^68]: Fassung gemäss Anhang 1 Ziff. II 13 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^69]: Eingefügt durch Ziff. I des BG vom 1. Okt. 2010 (Datenschutz bei der Benutzung der elektronischen Infrastruktur) (AS 2012 941; BBl 2009 8513). Fassung gemäss Anhang 1 Ziff. II 13 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^70]: SR 235.1
+[^71]: Eingefügt durch Ziff. I des BG vom 1. Okt. 2010 (Datenschutz bei der Benutzung der elektronischen Infrastruktur), in Kraft seit 1. April 2012 (AS 2012 941; BBl 2009 8513).
 [^72]: Fassung gemäss Anhang 1 Ziff. II 13 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
 [^73]: Fassung gemäss Anhang 1 Ziff. II 13 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
-[^74]: SR 235.1
-[^75]: Fassung gemäss Anhang 1 Ziff. II 13 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^74]: Fassung gemäss Anhang 1 Ziff. II 13 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^75]: SR 235.1
 [^76]: Fassung gemäss Anhang 1 Ziff. II 13 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
 [^77]: Fassung gemäss Anhang 1 Ziff. II 13 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
 [^78]: Fassung gemäss Anhang 1 Ziff. II 13 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
-[^79]: Eingefügt durch Anhang 1 Ziff. II 13 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
-[^80]: SR 152.3
-[^81]: Eingefügt durch Ziff. I 2 des BG vom 23. Juni 2000 über Titel und Orden ausländischer Behörden, in Kraft seit 1. Febr. 2001 (AS 2001 114; BBl 1999 7922).
-[^82]: Fassung gemäss Anhang Ziff. 4 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft seit 1. Jan. 2007 (AS 2005 5685; BBl 2003 1288).
-[^83]: Eingefügt durch Anhang Ziff. II 3 des Parlamentsgesetzes vom 13. Dez. 2002 (AS 2003 3543; BBl 2001 3467 5428). Aufgehoben durch Anhang Ziff. 2 des BG vom 17. Juni 2011 (Gesuche um Aufhebung der Immunität), mit Wirkung seit 5. Dez. 2011 (AS 2011 4627; BBl 2010 7345 7385).
-[^84]: Ursprünglich vor Art. 62. Fassung gemäss Ziff. I des BG vom 7. Okt. 2005, in Kraft seit 1. Juni 2006 (AS 2006 1265; BBl 2004 7103).
-[^85]: Ursprünglich Art. 62, anschliessend Art. 61a. Fassung gemäss Ziff. I des BG vom 7. Okt. 2005, in Kraft seit 1. Juni 2006 (AS 2006 1265; BBl 2004 7103).
-[^86]: Eingefügt durch Ziff. I des BG vom 7. Okt. 2005, in Kraft seit 1. Juni 2006 (AS 2006 1265; BBl 2004 7103).
+[^79]: Fassung gemäss Anhang 1 Ziff. II 13 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^80]: Eingefügt durch Anhang 1 Ziff. II 13 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^81]: SR 152.3
+[^82]: Eingefügt durch Ziff. I 2 des BG vom 23. Juni 2000 über Titel und Orden ausländischer Behörden, in Kraft seit 1. Febr. 2001 (AS 2001 114; BBl 1999 7922).
+[^83]: Fassung gemäss Anhang Ziff. 4 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft seit 1. Jan. 2007 (AS 2005 5685; BBl 2003 1288).
+[^84]: Eingefügt durch Anhang Ziff. II 3 des Parlamentsgesetzes vom 13. Dez. 2002 (AS 2003 3543; BBl 2001 3467 5428). Aufgehoben durch Anhang Ziff. 2 des BG vom 17. Juni 2011 (Gesuche um Aufhebung der Immunität), mit Wirkung seit 5. Dez. 2011 (AS 2011 4627; BBl 2010 7345 7385).
+[^85]: Ursprünglich vor Art. 62. Fassung gemäss Ziff. I des BG vom 7. Okt. 2005, in Kraft seit 1. Juni 2006 (AS 2006 1265; BBl 2004 7103).
+[^86]: Ursprünglich Art. 62, anschliessend Art. 61a. Fassung gemäss Ziff. I des BG vom 7. Okt. 2005, in Kraft seit 1. Juni 2006 (AS 2006 1265; BBl 2004 7103).
 [^87]: Eingefügt durch Ziff. I des BG vom 7. Okt. 2005, in Kraft seit 1. Juni 2006 (AS 2006 1265; BBl 2004 7103).
-[^88]: Eingefügt durch Ziff. I des BG vom 8. Okt. 1999 (AS 2000 289; BBl 1999 7922). Fassung gemäss Ziff. I des BG vom 7. Okt. 2005, in Kraft seit 1. Juni 2006 (AS 2006 1265; BBl 2004 7103).
-[^89]: Ursprünglich Zweites Kapitelbis. Eingefügt durch Ziff. I 1 des BG vom 18. Juni 1999 über die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071; BBl 1998 2591).
-[^90]: Ursprünglich Zweites Kapitelter. Eingefügt durch Anhang Ziff. II 3 des Parlamentsgesetzes vom 13. Dez. 2002, in Kraft seit 1. Dez. 2003 (AS 2003 3543; BBl 2001 3467 5428).
-[^91]: Ursprünglich Zweites Kapitelquater. Eingefügt durch Anhang Ziff. II 3 des Parlamentsgesetzes vom 13. Dez. 2002, in Kraft seit 1. Dez. 2003 (AS 2003 3543; BBl 2001 3467 5428).
-[^92]: Ursprünglich Drittes Kapitel.
-[^93]: [AS 1979 114; 1983 170,931 Art. 59 Ziff. 2; 1985 699; 1987 226 Ziff. II 2, 808; 1989 2116; 1990 3 Art. 1, 1530 Ziff. II 1, 1587 Art. 1; 1991 362 Ziff. I; 1992 2 Art. 1, 288 Anhang Ziff. 2, 510, 581 Anhang Ziff. 2; 1993 1770; 1995 978, 4093 Anhang Ziff. 2, 4362 Art. 1, 5050 Anhang Ziff. 1; 1996 546 Anhang Ziff. 1, 1486, 1498 Anhang Ziff. 1]
-[^94]: Aufgehoben durch Ziff. I des BG vom 22. März 2002 über die Anpassung von Organisationsbestimmungen des Bundesrechts, mit Wirkung seit 1. Febr. 2003 (AS 2003 187; BBl 2001 3845).
-[^95]: Aufgehoben durch Art. 65 Ziff. 2 des Finanzhaushaltgesetzes vom 7. Okt. 2005, mit Wirkung seit 1. Mai 2006 (AS 2006 1275; BBl 2005 5).
-[^96]: BRB vom 3. Sept. 1997
-[^97]: Die Änderungen können unter AS 1997 2022 konsultiert werden.
+[^88]: Eingefügt durch Ziff. I des BG vom 7. Okt. 2005, in Kraft seit 1. Juni 2006 (AS 2006 1265; BBl 2004 7103).
+[^89]: Eingefügt durch Ziff. I des BG vom 8. Okt. 1999 (AS 2000 289; BBl 1999 7922). Fassung gemäss Ziff. I des BG vom 7. Okt. 2005, in Kraft seit 1. Juni 2006 (AS 2006 1265; BBl 2004 7103).
+[^90]: Ursprünglich Zweites Kapitelbis. Eingefügt durch Ziff. I 1 des BG vom 18. Juni 1999 über die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071; BBl 1998 2591).
+[^91]: Ursprünglich Zweites Kapitelter. Eingefügt durch Anhang Ziff. II 3 des Parlamentsgesetzes vom 13. Dez. 2002, in Kraft seit 1. Dez. 2003 (AS 2003 3543; BBl 2001 3467 5428).
+[^92]: Ursprünglich Zweites Kapitelquater. Eingefügt durch Anhang Ziff. II 3 des Parlamentsgesetzes vom 13. Dez. 2002, in Kraft seit 1. Dez. 2003 (AS 2003 3543; BBl 2001 3467 5428).
+[^93]: Ursprünglich Drittes Kapitel.
+[^94]: [AS 1979 114; 1983 170,931 Art. 59 Ziff. 2; 1985 699; 1987 226 Ziff. II 2, 808; 1989 2116; 1990 3 Art. 1, 1530 Ziff. II 1, 1587 Art. 1; 1991 362 Ziff. I; 1992 2 Art. 1, 288 Anhang Ziff. 2, 510, 581 Anhang Ziff. 2; 1993 1770; 1995 978, 4093 Anhang Ziff. 2, 4362 Art. 1, 5050 Anhang Ziff. 1; 1996 546 Anhang Ziff. 1, 1486, 1498 Anhang Ziff. 1]
+[^95]: Aufgehoben durch Ziff. I des BG vom 22. März 2002 über die Anpassung von Organisationsbestimmungen des Bundesrechts, mit Wirkung seit 1. Febr. 2003 (AS 2003 187; BBl 2001 3845).
+[^96]: Aufgehoben durch Art. 65 Ziff. 2 des Finanzhaushaltgesetzes vom 7. Okt. 2005, mit Wirkung seit 1. Mai 2006 (AS 2006 1275; BBl 2005 5).
+[^97]: BRB vom 3. Sept. 1997
+[^98]: Die Änderungen können unter AS 1997 2022 konsultiert werden.

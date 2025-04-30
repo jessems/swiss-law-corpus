@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/2022_2022_2022"
 title: "Government and Administration Organisation Act of 21 March 1997 (GAOA)"
 short: "GAOA"
 lang: "en"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2022_2022_2022/20230901/en/xml/fedlex-data-admin-ch-eli-cc-1997-2022_2022_2022-20230901-en-xml-4.xml"
+version: "2025-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2022_2022_2022/20250501/en/xml/fedlex-data-admin-ch-eli-cc-1997-2022_2022_2022-20250501-en-xml-2.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Government and Administration Organisation Act
 
 (GAOA)
 
-of 21 March 1997 (Status as of 1 September 2023)
+of 21 March 1997 (Status as of 1 May 2025)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -469,9 +469,7 @@ The departments shall manage the following with annual service agreements:
 
 <sup>3</sup> Where groups and offices manage administrative units with their own global budgets, the department may delegate the power to them to conclude the service agreements with these administrative units.
 
-<sup>4</sup> In the service agreement, the tasks of the administrative units are set out according to projects and service groups. They must be given measurable goals.
-
-<sup>5</sup> The administrative units report annually on the achievement of their goals. At the start of each legislature plan, they shall review the structure and goals of their service groups.
+<sup>4</sup> and <sup>5</sup> …[^43]
 
 ###### Art. 39 Personal staff
 
@@ -513,25 +511,25 @@ In consultation with the Federal Chancellery, the heads of department take the m
 
 <sup>5</sup> The office directors determine the detailed organisation of their offices.
 
-###### Art. 44[^43]
+###### Art. 44[^44]
 
 ###### Art. 45 Direction and Responsibility
 
 The directors of the groups and offices are responsible to their superiors for directing the administrative units under them and for carrying out the duties assigned to them.
 
-### Section 4 State Secretaries[^44]
+### Section 4 State Secretaries[^45]
 
-###### Art. 45a[^45] Appointment and function
+###### Art. 45a[^46] Appointment and function
 
 <sup>1</sup> The Federal Council may appoint as state secretaries the directors of offices or groups that are responsible for important fields of responsibility of a department. An office or group that is headed by a state secretary may be known as a state secretariat.
 
 <sup>2</sup> State secretaries support and relieve the burden on heads of department particularly in their dealings with foreign authorities.
 
-###### Art. 46[^46] Temporary award of the title of «State Secretary»
+###### Art. 46[^47] Temporary award of the title of «State Secretary»
 
 The Federal Council may temporarily award the title of «State Secretary» to persons in the Federal Administration who represent Switzerland on its behalf in high-level international negotiations.
 
-## Chapter 3[^47] Fees
+## Chapter 3[^48] Fees
 
 ###### Art. 46a
 
@@ -566,7 +564,7 @@ It regulates the charging of fees in detail, in particular:
 
 <sup>5</sup> Mandatory responsibilities in accordance with the legislation on the administration of federal justice are reserved. If the appeal to the Federal Council is not permitted, the latter may issue a directive to the competent federal administrative authority on how to decide in accordance with the law.
 
-<sup>6</sup> Federal Council business is delegated by law to the department competent for the matter concerned where rulings must be issued that are subject to an appeal to the Federal Administrative Court. The appeal against Federal Council rulings under Article 33 letters a and b of the Administrative Court Act of 17 June 2005[^48] is reserved.[^49]
+<sup>6</sup> Federal Council business is delegated by law to the department competent for the matter concerned where rulings must be issued that are subject to an appeal to the Federal Administrative Court. The appeal against Federal Council rulings under Article 33 letters a and b of the Administrative Court Act of 17 June 2005[^49] is reserved.[^50]
 
 ###### Art. 48 Lawmaking
 
@@ -574,7 +572,7 @@ It regulates the charging of fees in detail, in particular:
 
 <sup>2</sup> Delegating lawmaking to groups and offices is only permitted if authorised by a federal act or a general binding federal decree.
 
-###### Art. 48a[^50] Conclusion and amendment of and withdrawal from international treaties
+###### Art. 48a[^51] Conclusion and amendment of and withdrawal from international treaties
 
 <sup>1</sup> The Federal Council may delegate responsibility for concluding, amending or withdrawing from international treaties to a department. In the case of treaties of limited scope, or of amendments or withdrawals of limited scope, it may also delegate this responsibility to a group or federal office.
 
@@ -590,13 +588,13 @@ The heads of department may authorise the following persons to sign particular i
 - b. members of senior management in the groups and offices;
 - c. further persons in the general secretariat in relation to the department’s responsibilities as an appeal authority.
 
-<sup>2</sup> They may also authorise these persons to sign rulings.[^51]
+<sup>2</sup> They may also authorise these persons to sign rulings.[^52]
 
-<sup>3</sup> The directors of the groups and offices and the secretaries general determine who is to have signature authorisation in their domain. Contracts, rulings or other formal commitments by the Confederation for sums of more than 100,000 francs require two signatures.[^52]
+<sup>3</sup> The directors of the groups and offices and the secretaries general determine who is to have signature authorisation in their domain. Contracts, rulings or other formal commitments by the Confederation for sums of more than 100,000 francs require two signatures.[^53]
 
-<sup>4</sup> The opening of bank or postal accounts in Switzerland requires an additional signature from the Federal Finance Administration.[^53]
+<sup>4</sup> The opening of bank or postal accounts in Switzerland requires an additional signature from the Federal Finance Administration.[^54]
 
-<sup>5</sup> The Federal Council may permit exceptions to the requirement for two signatures in special cases.[^54]
+<sup>5</sup> The Federal Council may permit exceptions to the requirement for two signatures in special cases.[^55]
 
 ###### Art. 50 Official business
 
@@ -606,7 +604,7 @@ The heads of department may authorise the following persons to sign particular i
 
 <sup>3</sup> The directors of the groups and offices deal directly with other federal, cantonal and communal authorities and public offices as well as with private individuals, according to their responsibilities.
 
-## Chapter 2 Planning and Coordination[^55]
+## Chapter 2 Planning and Coordination[^56]
 
 ###### Art. 51 Planning
 
@@ -624,15 +622,15 @@ The Federal Council, its committees and the Federal Chancellery carry out the co
 
 <sup>3</sup> It may in terms of a Federal Council decree deal with interdepartmental issues and prepare these for the Federal Council.
 
-<sup>4</sup> The Secretary General of the Federal Assembly may take part in the Conference of Secretaries General in an advisory capacity.[^56]
+<sup>4</sup> The Secretary General of the Federal Assembly may take part in the Conference of Secretaries General in an advisory capacity.[^57]
 
 ###### Art. 54 Information Conference
 
-<sup>1</sup> The Information Conference comprises the Federal Council Spokesperson and the persons responsible for information in the departments. A representative from the Parliamentary Services may with take part in an advisory role.[^57]
+<sup>1</sup> The Information Conference comprises the Federal Council Spokesperson and the persons responsible for information in the departments. A representative from the Parliamentary Services may with take part in an advisory role.[^58]
 
-<sup>2</sup> The Information Conference deals with current information problems in the departments and Federal Council; it coordinates and plans information.[^58]
+<sup>2</sup> The Information Conference deals with current information problems in the departments and Federal Council; it coordinates and plans information.[^59]
 
-<sup>3</sup> The Federal Council Spokesperson holds the chair.[^59]
+<sup>3</sup> The Federal Council Spokesperson holds the chair.[^60]
 
 ###### Art. 55 Other standing staff office, planning and coordination bodies
 
@@ -642,17 +640,17 @@ The Federal Council and departments may employ other staff office, planning and 
 
 The Federal Council may form project organisations to process important interdepartmental tasks of limited duration.
 
-## Chapter 3 External Advice and Extra-Parliamentary Commissions[^60]
+## Chapter 3 External Advice and Extra-Parliamentary Commissions[^61]
 
-### Section 1 External Advice[^61]
+### Section 1 External Advice[^62]
 
-###### Art. 57 …[^62]
+###### Art. 57 …[^63]
 
 <sup>1</sup> The Federal Council and departments may consult organisations and persons which are not part of the Federal Administration.
 
-<sup>2</sup> …[^63]
+<sup>2</sup> …[^64]
 
-### Section 2[^64] Extra-Parliamentary Commissions
+### Section 2[^65] Extra-Parliamentary Commissions
 
 ###### Art. 57a Purpose
 
@@ -696,15 +694,15 @@ Every four years, when an extra-parliamentary commission is elected, the necessi
 
 <sup>2</sup> Any person who refuses to disclose their interests is not eligible for election to a committee.
 
-###### Art. 57g[^65] Remuneration
+###### Art. 57g[^66] Remuneration
 
 <sup>1</sup> The Federal Council sets out uniform criteria for the remuneration of committee members.
 
 <sup>2</sup> The amount of remuneration is made public.
 
-## Chapter 4[^66] Processing Personal Data and Legal Entities’ data[^67]
+## Chapter 4[^67] Processing Personal Data and Legal Entities’ data[^68]
 
-### Section 1[^68] Records and Process Management Systems
+### Section 1[^69] Records and Process Management Systems
 
 ###### Art. 57h Operating records and process management systems
 
@@ -716,7 +714,7 @@ Every four years, when an extra-parliamentary commission is elected, the necessi
 
 <sup>1</sup>
 
-Personal data, including sensitive personal data in terms of the Data Protection Act of 25 September 2020[^69] (FADP), and legal entities’ data, including sensitive data in terms of Article 57*r* paragraph 2 of this Act, may be processed in records and process management systems, provided they serve:
+Personal data, including sensitive personal data in terms of the Data Protection Act of 25 September 2020[^70] (FADP), and legal entities’ data, including sensitive data in terms of Article 57*r* paragraph 2 of this Act, may be processed in records and process management systems, provided they serve:
 
 - a. to process items of business;
 - b. to organise operational processes;
@@ -733,21 +731,21 @@ Personal data, including sensitive personal data in terms of the Data Protection
 
 The Federal Council shall issue implementing provisions, in particular on the organisation and operation of the records and process management systems and on the protection of personal data and legal entities’ data.
 
-### Section 2[^70] Processing Personal Data and Legal Entities’ Data when Using Electronic Infrastructure[^71]
+### Section 2[^71] Processing Personal Data and Legal Entities’ Data when Using Electronic Infrastructure[^72]
 
-###### Art. 57i[^72] Relationship to other federal law
+###### Art. 57i[^73] Relationship to other federal law
 
 The regulations in this section do not apply if another federal act regulates the processing of personal data and legal entities’ data linked to the use of electronic infrastructure.
 
-###### Art. 57j[^73] Principles
+###### Art. 57j[^74] Principles
 
-<sup>1</sup> Under the FADP[^74], federal bodies may not record and evaluate personal data and legal entities’ data linked to the use of their electronic infrastructure or to any electronic infrastructure operated by them unless this is necessary for one or more of the purposes set out in Articles 57*l–*57*o* of this Act.
+<sup>1</sup> Under the FADP[^75], federal bodies may not record and evaluate personal data and legal entities’ data linked to the use of their electronic infrastructure or to any electronic infrastructure operated by them unless this is necessary for one or more of the purposes set out in Articles 57*l–*57*o* of this Act.
 
 <sup>2</sup> Data processing as described in this Section may also involve personal data in terms of the FADP and sensitive legal entities’ data in terms of Article 57*r* paragraph 2 of this Act.
 
 ###### Art. 57k Electronic infrastructure
 
-Electronic infrastructure includes all stationary or mobile installations and devices capable of recording personal data and legal entities’ data; it includes in particular:[^75]
+Electronic infrastructure includes all stationary or mobile installations and devices capable of recording personal data and legal entities’ data; it includes in particular:[^76]
 
 - a. data processing systems, network components and software;
 - b. data storage units;
@@ -757,9 +755,9 @@ Electronic infrastructure includes all stationary or mobile installations and de
 - f. access and video surveillance systems;
 - g. geopositioning systems.
 
-###### Art. 57l Recording personal data and legal entities’ data[^76]
+###### Art. 57l Recording personal data and legal entities’ data[^77]
 
-The federal bodies may record personal data and legal entities’ data associated with the use of electronic infrastructure for the following purposes:[^77]
+The federal bodies may record personal data and legal entities’ data associated with the use of electronic infrastructure for the following purposes:[^78]
 
 - a. all data, including of the content of electronic correspondence: for back-up purposes;
 - b.
@@ -768,7 +766,7 @@ The federal bodies may record personal data and legal entities’ data associate
   - 2. to ensure that electronic infrastructure is maintained on a technical level,
   - 3. to verify compliance with licensing regulations,
   - 4. to trace access to data collections,
-  - 4.[^78] to trace access to the electronic infrastructure,
+  - 4.[^79] to trace access to the electronic infrastructure,
   - 5. to record any costs arising from the use of electronic infrastructure;
 - c. data on staff working hours: to manage working hours;
 - d. data on persons entering, leaving and remaining on federal premises: for security purposes.
@@ -822,7 +820,7 @@ The Federal Council regulates in particular:
 
 <sup>3</sup> Unless otherwise determined by an Ordinance issued by the Federal Assembly, these implementing provisions where appropriate apply to data relating to members of the Federal Assembly and the staff of the Parliamentary Services.
 
-### Section 3[^79] Processing Legal Entities’ Data
+### Section 3[^80] Processing Legal Entities’ Data
 
 ###### Art. 57r Processing legal entities’ data
 
@@ -851,7 +849,7 @@ They may disclose legal entities’ data in an individual case in derogation fro
 
 <sup>4</sup>
 
-They may also disclose legal entities’ data when providing the public with official information or in accordance with the Freedom of Information Act of 17 December 2004[^80], provided:
+They may also disclose legal entities’ data when providing the public with official information or in accordance with the Freedom of Information Act of 17 December 2004[^81], provided:
 
 - a. the data are connected with the fulfilment of public tasks; and
 - b. there is an overriding public interest in disclosure.
@@ -887,9 +885,9 @@ Members of the Federal Council and the Federal Chancellor are free to choose the
 
 <sup>2</sup> They may not hold a position as director, manager or member of an administration, supervisory body or auditing body of organisations that pursue an economic activity.
 
-<sup>3</sup> The members of the Federal Council and the Federal Chancellor may not exercise an official function for a foreign state or accept a title or decoration from a foreign authority.[^81]
+<sup>3</sup> The members of the Federal Council and the Federal Chancellor may not exercise an official function for a foreign state or accept a title or decoration from a foreign authority.[^82]
 
-###### Art. 61[^82] Personal incompatibility
+###### Art. 61[^83] Personal incompatibility
 
 <sup>1</sup>
 
@@ -901,11 +899,11 @@ The following may not be members of the Federal Council at the same time:
 
 <sup>2</sup> This provision applies by analogy to the degree of relationship between the Federal Chancellor and members of the Federal Council.
 
-###### Art. 61a[^83]
+###### Art. 61a[^84]
 
-## Chapter 2 Approval of Cantonal Enactments[^84]
+## Chapter 2 Approval of Cantonal Enactments[^85]
 
-###### Art. 61b[^85]
+###### Art. 61b[^86]
 
 <sup>1</sup> Where required by a federal act, the cantons submit their acts and ordinances to the Confederation for approval; approval is a condition of validity.
 
@@ -913,9 +911,9 @@ The following may not be members of the Federal Council at the same time:
 
 <sup>3</sup> The Federal Council shall decide in disputed cases. It may also give approval with reservation.
 
-## Chapter 3 Information on Agreements between the Cantons or between a Canton and an Institution Abroad[^86]
+## Chapter 3 Information on Agreements between the Cantons or between a Canton and an Institution Abroad[^87]
 
-###### Art. 61c[^87] Duty to provide information
+###### Art. 61c[^88] Duty to provide information
 
 <sup>1</sup> The cantons shall inform the Confederation of any agreements concluded among themselves or with institutions abroad. They shall inform the Confederation of any agreements with an institution abroad before they are concluded. The Confederation and the cantons shall seek amicable solutions.
 
@@ -926,7 +924,7 @@ Agreements are exempted from the duty to provide information if they:
 - a. serve to implement agreements about which the Confederation is informed;
 - b. principally concern the authorities or regulate administrative issues.
 
-###### Art. 62<sup>[^88]</sup> Procedure
+###### Art. 62<sup>[^89]</sup> Procedure
 
 <sup>1</sup> The Confederation shall inform the public in the Official Federal Gazette about agreements that are brought to its knowledge.
 
@@ -936,7 +934,7 @@ Agreements are exempted from the duty to provide information if they:
 
 <sup>4</sup> If no solution is reached, the Federal Council and third-party cantons may raise a formal objection with the Federal Assembly within six months following publication of the information in terms of paragraph 1.
 
-## Chapter 4[^89] Concentrated Decision-Making Process
+## Chapter 4[^90] Concentrated Decision-Making Process
 
 ###### Art. 62a Hearing
 
@@ -964,7 +962,7 @@ Agreements are exempted from the duty to provide information if they:
 
 <sup>2</sup> If any of these deadlines cannot be met, the principal authority informs the applicant when the decision is likely to be made, with reasons given.
 
-## Chapter 5[^90] Tax Exemption and Protection of Federal Property
+## Chapter 5[^91] Tax Exemption and Protection of Federal Property
 
 ###### Art. 62d Tax exemption
 
@@ -976,21 +974,21 @@ The Confederation as well as its institutions, businesses and non-autonomous fou
 
 <sup>2</sup> Cantonal and communal regulations on insurance obligations do not apply to the Confederation.
 
-## Chapter 6[^91] Domiciliary Rights
+## Chapter 6[^92] Domiciliary Rights
 
 ###### Art. 62f
 
 The Confederation exercises domiciliary rights in its buildings.
 
-## Chapter 7[^92] Final Provisions
+## Chapter 7[^93] Final Provisions
 
 ###### Art. 63 Repeal of the Administration Organisation Act
 
-The Federal Act of 19 September 1978[^93] on the Organisation and Management of the Federal Council and the Federal Administration is repealed.
+The Federal Act of 19 September 1978[^94] on the Organisation and Management of the Federal Council and the Federal Administration is repealed.
 
-###### Art. 64[^94]
+###### Art. 64[^95]
 
-###### Art. 65[^95]
+###### Art. 65[^96]
 
 ###### Art. 66 Referendum and commencement
 
@@ -998,13 +996,13 @@ The Federal Act of 19 September 1978[^93] on the Organisation and Management of 
 
 <sup>2</sup> The Federal Council shall determine the commencement date.
 
-Commencement date: 1 October 1997[^96]
+Commencement date: 1 October 1997[^97]
 
 Annex
 
 # Amendments to other Federal Acts
 
-...[^97]
+...[^98]
 
 [^1]: SR 101
 [^2]: Amended by No I of the FA of 1 Oct. 2010 (Data Protection in the Use of Electronic Infrastructure), in force since 1 April 2012 (AS 2012 941; BBl 2009 8513).
@@ -1048,58 +1046,59 @@ Annex
 [^40]: Inserted by No I of the FA of 28 Sept. 2012, in force since 1 Jan. 2014 (AS 2013 4549; BBl 2002 2095, 2010 7811).
 [^41]: Amended by No I of the FA of 24 March 2000, in force since 1 Sept. 2000 (AS 2000 2095; BBl 1997 III 1568, 1999 2538).
 [^42]: Inserted by Annex No 2 of the FA of 26 Sept. 2014 (New Management Model for the Federal Administration), in force since 1 Jan. 2016 (AS 2015 1583; BBl 2014 767).
-[^43]: Repealed by Annex No 2 of the FA of 26 Sept. 2014 (New Management Model for the Federal Administration), with effect from 1 Jan. 2016 (AS 2015 1583; BBl 2014 767).
-[^44]: Inserted by No I of the FA of 28 Sept. 2012, in force since 1 Jan. 2014 (AS 2013 4549; BBl 2002 2095, 2010 7811).
+[^43]: Repealed by No I 1 of the FA of 27 Sept. 2024 on Measures for Financial and Administrative Relief from 2025, with effect from 1 May 2025 (AS 2025 196; BBl 2024 558).
+[^44]: Repealed by Annex No 2 of the FA of 26 Sept. 2014 (New Management Model for the Federal Administration), with effect from 1 Jan. 2016 (AS 2015 1583; BBl 2014 767).
 [^45]: Inserted by No I of the FA of 28 Sept. 2012, in force since 1 Jan. 2014 (AS 2013 4549; BBl 2002 2095, 2010 7811).
-[^46]: Amended by No I of the FA of 28 Sept. 2012, in force since 1 Jan. 2014 (AS 2013 4549; BBl 2002 2095, 2010 7811).
-[^47]: Inserted by No I 3 of the FA of 19 Dec. 2003 on the 2003 Budgetary Relief Programme, in force since 1 Jan. 2005 (AS 2004 1633; BBl 2003 5615).
-[^48]: SR 173.32
-[^49]: Amended by Annex No 9 of the Administrative Court Act of 17 June 2005, in force since 1 Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-[^50]: Inserted by Annex No II 3 of the Parliament Act of 13 Dec. 2002 (AS 2003 3543; BBl 2001 3467 5428). Amended by No I 2 of the FA of 21 June 2019 on the Authority to Conclude, Amend or Withdraw from International Treaties, in force since 2 Dec. 2019 (AS 2019 3119; BBl 2018 3471 5315).
-[^51]: Amended by No II 5 of the FA of 20 March 2008 on the Formal Revision of Federal Legislation, in force since 1 Aug. 2008 (AS 2008 3437; BBl 2007 6121).
-[^52]: Amended by No I 1 of the FA of 17 March 2017 on the Stabilisation Programme 2017–2019, in force since 1 Jan. 2018 (AS 2017 5205; BBl 2016 4691).
-[^53]: Inserted by No I 1 of the FA of 17 March 2017 on the Stabilisation Programme 2017–2019, in force since 1 Jan. 2018 (AS 2017 5205; BBl 2016 4691).
+[^46]: Inserted by No I of the FA of 28 Sept. 2012, in force since 1 Jan. 2014 (AS 2013 4549; BBl 2002 2095, 2010 7811).
+[^47]: Amended by No I of the FA of 28 Sept. 2012, in force since 1 Jan. 2014 (AS 2013 4549; BBl 2002 2095, 2010 7811).
+[^48]: Inserted by No I 3 of the FA of 19 Dec. 2003 on the 2003 Budgetary Relief Programme, in force since 1 Jan. 2005 (AS 2004 1633; BBl 2003 5615).
+[^49]: SR 173.32
+[^50]: Amended by Annex No 9 of the Administrative Court Act of 17 June 2005, in force since 1 Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^51]: Inserted by Annex No II 3 of the Parliament Act of 13 Dec. 2002 (AS 2003 3543; BBl 2001 3467 5428). Amended by No I 2 of the FA of 21 June 2019 on the Authority to Conclude, Amend or Withdraw from International Treaties, in force since 2 Dec. 2019 (AS 2019 3119; BBl 2018 3471 5315).
+[^52]: Amended by No II 5 of the FA of 20 March 2008 on the Formal Revision of Federal Legislation, in force since 1 Aug. 2008 (AS 2008 3437; BBl 2007 6121).
+[^53]: Amended by No I 1 of the FA of 17 March 2017 on the Stabilisation Programme 2017–2019, in force since 1 Jan. 2018 (AS 2017 5205; BBl 2016 4691).
 [^54]: Inserted by No I 1 of the FA of 17 March 2017 on the Stabilisation Programme 2017–2019, in force since 1 Jan. 2018 (AS 2017 5205; BBl 2016 4691).
-[^55]: Amended by No I of the FA of 20 March 2008 (Revision of Extra-Parliamentary Commissions), in force since 1 Jan. 2009 (AS 2008 5941; BBl 2007 6641).
-[^56]: Inserted by Annex No 3 of the FA of 8 Oct. 1999, in force since 1 Jan. 2000 (AS 2000 273; BBl 1999 4809 5979).
-[^57]: Amended by No I of the FA of 24 March 2000, in force since 1 Sept. 2000 (AS 2000 2095; BBl 1997 III 1568, 1999 2538).
-[^58]: Amended by No I of the FA of 8 Oct. 1999, in force since 1 Jan. 2000 (AS 2000 273; BBl 1999 4809 5979).
-[^59]: Amended by No I of the FA of 24 March 2000, in force since 1 Sept. 2000 (AS 2000 2095; BBl 1997 III 1568, 1999 2538).
-[^60]: Amended by No I of the FA of 20 March 2008 (Revision of Extra-Parliamentary Commissions), in force since 1 Jan. 2009 (AS 2008 5941; BBl 2007 6641).
-[^61]: Inserted by No I of the FA of 20 March 2008 (Revision of Extra-Parliamentary Commissions), in force since 1 Jan. 2009 (AS 2008 5941; BBl 2007 6641).
-[^62]: Repealed by No I of the FA of 20 March 2008 (Revision of Extra-Parliamentary Commissions), with effect from 1 Jan. 2009 (AS 2008 5941; BBl 2007 6641).
+[^55]: Inserted by No I 1 of the FA of 17 March 2017 on the Stabilisation Programme 2017–2019, in force since 1 Jan. 2018 (AS 2017 5205; BBl 2016 4691).
+[^56]: Amended by No I of the FA of 20 March 2008 (Revision of Extra-Parliamentary Commissions), in force since 1 Jan. 2009 (AS 2008 5941; BBl 2007 6641).
+[^57]: Inserted by Annex No 3 of the FA of 8 Oct. 1999, in force since 1 Jan. 2000 (AS 2000 273; BBl 1999 4809 5979).
+[^58]: Amended by No I of the FA of 24 March 2000, in force since 1 Sept. 2000 (AS 2000 2095; BBl 1997 III 1568, 1999 2538).
+[^59]: Amended by No I of the FA of 8 Oct. 1999, in force since 1 Jan. 2000 (AS 2000 273; BBl 1999 4809 5979).
+[^60]: Amended by No I of the FA of 24 March 2000, in force since 1 Sept. 2000 (AS 2000 2095; BBl 1997 III 1568, 1999 2538).
+[^61]: Amended by No I of the FA of 20 March 2008 (Revision of Extra-Parliamentary Commissions), in force since 1 Jan. 2009 (AS 2008 5941; BBl 2007 6641).
+[^62]: Inserted by No I of the FA of 20 March 2008 (Revision of Extra-Parliamentary Commissions), in force since 1 Jan. 2009 (AS 2008 5941; BBl 2007 6641).
 [^63]: Repealed by No I of the FA of 20 March 2008 (Revision of Extra-Parliamentary Commissions), with effect from 1 Jan. 2009 (AS 2008 5941; BBl 2007 6641).
-[^64]: Inserted by No I of the FA of 20 March 2008 (Revision of Extra-Parliamentary Commissions), in force since 1 Jan. 2009 (AS 2008 5941; BBl 2007 6641).
-[^65]: In force since 1 Jan. 2010 (AS 2009 6135).
-[^66]: Originally Chapter 3. Inserted by No I of the FA of 24 March 2000 on the Creation and Amendment of Statutory Principles for the Processing of Personal Data, in force since 1 Sept. 2000 (AS 2000 1891; BBl 1999 9005).
-[^67]: Amended by Annex 1 No II 13 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
-[^68]: Inserted by No I of the FA of 1 Oct. 2010 (Data Protection in the Use of Electronic Infrastructure) (AS 2012 941; BBl 2009 8513). Amended by Annex 1 No II 13 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
-[^69]: SR 235.1
-[^70]: Inserted by No I of the FA of 1 Oct. 2010 (Data Protection in the Use of Electronic Infrastructure), in force since 1 April 2012 (AS 2012 941; BBl 2009 8513).
-[^71]: Amended by Annex 1 No II 13 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^64]: Repealed by No I of the FA of 20 March 2008 (Revision of Extra-Parliamentary Commissions), with effect from 1 Jan. 2009 (AS 2008 5941; BBl 2007 6641).
+[^65]: Inserted by No I of the FA of 20 March 2008 (Revision of Extra-Parliamentary Commissions), in force since 1 Jan. 2009 (AS 2008 5941; BBl 2007 6641).
+[^66]: In force since 1 Jan. 2010 (AS 2009 6135).
+[^67]: Originally Chapter 3. Inserted by No I of the FA of 24 March 2000 on the Creation and Amendment of Statutory Principles for the Processing of Personal Data, in force since 1 Sept. 2000 (AS 2000 1891; BBl 1999 9005).
+[^68]: Amended by Annex 1 No II 13 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^69]: Inserted by No I of the FA of 1 Oct. 2010 (Data Protection in the Use of Electronic Infrastructure) (AS 2012 941; BBl 2009 8513). Amended by Annex 1 No II 13 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^70]: SR 235.1
+[^71]: Inserted by No I of the FA of 1 Oct. 2010 (Data Protection in the Use of Electronic Infrastructure), in force since 1 April 2012 (AS 2012 941; BBl 2009 8513).
 [^72]: Amended by Annex 1 No II 13 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
 [^73]: Amended by Annex 1 No II 13 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
-[^74]: SR 235.1
-[^75]: Amended by Annex 1 No II 13 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^74]: Amended by Annex 1 No II 13 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^75]: SR 235.1
 [^76]: Amended by Annex 1 No II 13 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
 [^77]: Amended by Annex 1 No II 13 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
 [^78]: Amended by Annex 1 No II 13 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
-[^79]: Inserted by Annex 1 No II 13 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
-[^80]: SR 152.3
-[^81]: Inserted by No I 2 of the FA of 23 June 2000 on Titles and Decorations of Foreign Authorities, in force since 1 Feb. 2001 (AS 2001 114; BBl 1999 7922).
-[^82]: Amended by Annex No 4 of the Same-Sex Partnership Act of 18 June 2004, in force since 1 Jan. 2007 (AS 2005 5685; BBl 2003 1288).
-[^83]: Inserted by Annex No II 3 of the Parliament Act of 13 Dec. 2002 (AS 2003 3543; BBl 2001 3467 5428). Repealed by Annex No 2 of the FA of 17 June 2011 (Applications to repeal immunity), with effect from 5 Dec. 2011 (AS 2011 4627; BBl 2010 7345 7385).
-[^84]: Originally before Art. 62. Amended by No I of the FA of 7 Oct. 2005, in force since 1 June 2006 (AS 2006 1265; BBl 2004 7103).
-[^85]: Originally Art. 62, thereafter Art. 61a. Amended by No I of the FA of 7 Oct. 2005, in force since 1 June 2006 (AS 2006 1265; BBl 2004 7103).
-[^86]: Inserted by No I of the FA of 7 Oct. 2005, in force since 1 June 2006 (AS 2006 1265; BBl 2004 7103).
+[^79]: Amended by Annex 1 No II 13 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^80]: Inserted by Annex 1 No II 13 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^81]: SR 152.3
+[^82]: Inserted by No I 2 of the FA of 23 June 2000 on Titles and Decorations of Foreign Authorities, in force since 1 Feb. 2001 (AS 2001 114; BBl 1999 7922).
+[^83]: Amended by Annex No 4 of the Same-Sex Partnership Act of 18 June 2004, in force since 1 Jan. 2007 (AS 2005 5685; BBl 2003 1288).
+[^84]: Inserted by Annex No II 3 of the Parliament Act of 13 Dec. 2002 (AS 2003 3543; BBl 2001 3467 5428). Repealed by Annex No 2 of the FA of 17 June 2011 (Applications to repeal immunity), with effect from 5 Dec. 2011 (AS 2011 4627; BBl 2010 7345 7385).
+[^85]: Originally before Art. 62. Amended by No I of the FA of 7 Oct. 2005, in force since 1 June 2006 (AS 2006 1265; BBl 2004 7103).
+[^86]: Originally Art. 62, thereafter Art. 61a. Amended by No I of the FA of 7 Oct. 2005, in force since 1 June 2006 (AS 2006 1265; BBl 2004 7103).
 [^87]: Inserted by No I of the FA of 7 Oct. 2005, in force since 1 June 2006 (AS 2006 1265; BBl 2004 7103).
-[^88]: Inserted by No I of the FA of 8 Oct. 1999 (AS 2000 289; BBl 1999 7922). Amended by No I of the FA of 7 Oct. 2005, in force since 1 June 2006 (AS 2006 1265; BBl 2004 7103).
-[^89]: Originally Chapter 2bis. Inserted by No I 1 of the FA of 18 June 1999 on the Coordination and Simplification of the Decision-Making Process, in force since 1 Jan. 2000 (AS 1999 3071; BBl 1998 2591).
-[^90]: Originally Chapter 2ter. Inserted by Annex No II 3 of the Parliament Act of 13 Dec. 2002, in force since 1 Dec. 2003 (AS 2003 3543; BBl 2001 3467 5428).
-[^91]: Originally Chapter 2quater. Inserted by Annex No II 3 of the Parliament Act of 13 Dec. 2002, in force since 1 Dec. 2003 (AS 2003 3543; BBl 2001 3467 5428).
-[^92]: Originally Chapter 3.
-[^93]: [AS 1979 114; 1983 170,931 Art. 59 No 2;, 1985 699; 1987 226 No II 2, 808; 1989 2116; 1990 3 Art. 1, 1530 No II 1, 1587 Art. 1; 1991 362 No I; 1992 2 Art. 1, 288 Annex No 2, 510, 581 Annex No 2; 1993 1770; 1995 978, 4093 Annex No 2, 4362 Art. 1, 5050 Annex No 1; 1996 546 Annex No 1, 1486, 1498 Annex No 1]
-[^94]: Repealed by No I of the FA of 22 March 2002 on the Revision of Organisational Provisions of Federal Legislation, with effect from 1 Feb. 2003 (AS 2003 187; BBl 2001 3845).
-[^95]: Repealed by Art. 65 No 2 of the Financial Budget Act of 7 Oct. 2005, with effect from 1 May 2006 (AS 2006 1275; BBl 2005 5).
-[^96]: FCD 3 Sept. 1997.
-[^97]: The amendments may be consulted under AS 1997 2022.
+[^88]: Inserted by No I of the FA of 7 Oct. 2005, in force since 1 June 2006 (AS 2006 1265; BBl 2004 7103).
+[^89]: Inserted by No I of the FA of 8 Oct. 1999 (AS 2000 289; BBl 1999 7922). Amended by No I of the FA of 7 Oct. 2005, in force since 1 June 2006 (AS 2006 1265; BBl 2004 7103).
+[^90]: Originally Chapter 2bis. Inserted by No I 1 of the FA of 18 June 1999 on the Coordination and Simplification of the Decision-Making Process, in force since 1 Jan. 2000 (AS 1999 3071; BBl 1998 2591).
+[^91]: Originally Chapter 2ter. Inserted by Annex No II 3 of the Parliament Act of 13 Dec. 2002, in force since 1 Dec. 2003 (AS 2003 3543; BBl 2001 3467 5428).
+[^92]: Originally Chapter 2quater. Inserted by Annex No II 3 of the Parliament Act of 13 Dec. 2002, in force since 1 Dec. 2003 (AS 2003 3543; BBl 2001 3467 5428).
+[^93]: Originally Chapter 3.
+[^94]: [AS 1979 114; 1983 170,931 Art. 59 No 2; 1985 699; 1987 226 No II 2, 808; 1989 2116; 1990 3 Art. 1, 1530 No II 1, 1587 Art. 1; 1991 362 No I; 1992 2 Art. 1, 288 Annex No 2, 510, 581 Annex No 2; 1993 1770; 1995 978, 4093 Annex No 2, 4362 Art. 1, 5050 Annex No 1; 1996 546 Annex No 1, 1486, 1498 Annex No 1]
+[^95]: Repealed by No I of the FA of 22 March 2002 on the Revision of Organisational Provisions of Federal Legislation, with effect from 1 Feb. 2003 (AS 2003 187; BBl 2001 3845).
+[^96]: Repealed by Art. 65 No 2 of the Financial Budget Act of 7 Oct. 2005, with effect from 1 May 2006 (AS 2006 1275; BBl 2005 5).
+[^97]: FCD 3 Sept. 1997.
+[^98]: The amendments may be consulted under AS 1997 2022.
