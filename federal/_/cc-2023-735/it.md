@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2023/735"
 title: "Ordinanza dell’8 novembre 2023 sulla sicurezza delle informazioni in seno all’Amministrazione federale e all’esercito (Ordinanza sulla sicurezza delle informazioni, OSIn)"
 short: "OSIn"
 lang: "it"
-version: "2024-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/735/20240701/it/xml/fedlex-data-admin-ch-eli-cc-2023-735-20240701-it-xml-3.xml"
+version: "2025-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/735/20250501/it/xml/fedlex-data-admin-ch-eli-cc-2023-735-20250501-it-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza <br>sulla sicurezza delle informazioni in seno all’Amministrazione f
 
 (Ordinanza sulla sicurezza delle informazioni, OSIn)
 
-dell’8 novembre 2023 (Stato 1° luglio 2024)
+dell’8 novembre 2023 (Stato 1° maggio 2025)
 
 Il Consiglio federale svizzero,
 
@@ -42,10 +42,10 @@ La presente ordinanza si applica:
 
 <sup>2</sup>
 
-Per le unità amministrative dell’Amministrazione federale decentralizzata di cui all’articolo 2 capoverso 3 della legge del 21 marzo 1997[^2] sull’organizzazione del Governo e dell’Amministrazione (LOGA) e le organizzazioni di cui all’articolo 2 capoverso 4 LOGA si applicano le disposizioni seguenti della LSIn e della presente ordinanza:
+Per le unità amministrative dell’Amministrazione federale decentralizzata di cui all’articolo 2 capoverso 3 della legge del 21 marzo 1997[^2] sull’organizzazione del Governo e dell’Amministrazione (LOGA) nonché le organizzazioni e le persone di cui all’articolo 2 capoverso 4 LOGA si applicano le disposizioni seguenti della LSIn e della presente ordinanza:[^3]
 
 - a. se trattano informazioni classificate della Confederazione: gli articoli 5–6, 9–10, 12–15, 20–23 e 27–73 LSIn nonché gli articoli 16, 21, 24, 26 e 32, 34–35 della presente ordinanza;
-- b. se accedono a mezzi informatici dei fornitori interni di prestazioni TIC secondo l’articolo 9 dell’ordinanza del 25 novembre 2020[^3] sulla trasformazione digitale e l’informatica (OTDI) oppure fanno gestire i loro mezzi informatici da questi fornitori di prestazioni: gli articoli 5–6, 9–10, 16–73 LSIn nonché gli articoli 10–12, 27 e 29–35 della presente ordinanza.
+- b.[^4] se accedono a mezzi informatici dei fornitori interni di prestazioni TIC secondo l’articolo 10 dell’ordinanza del 2 aprile 2025[^5] sulla digitalizzazione (ODigi) oppure fanno gestire i loro mezzi informatici da questi fornitori di prestazioni: gli articoli 5, 6, 9, 10 e 16–73 LSIn nonché gli articoli 10–12, 27 e 29–35 della presente ordinanza.
 
 <sup>3</sup> Nel loro ambito di competenza la CaF e i dipartimenti possono assoggettare a tutta la LSIn le unità amministrative dell’Amministrazione federale decentralizzata che svolgono continuamente attività sensibili sotto il profilo della sicurezza.
 
@@ -136,7 +136,7 @@ Le unità amministrative di cui all’articolo 2 capoverso 1 lettera c valutano 
 
 <sup>1</sup> Se un’unità amministrativa per un oggetto da proteggere non è in grado di adempiere a una direttiva per essa vincolante prevista da un’istruzione generale e astratta secondo l’articolo 85 LSIn essa necessita di un’autorizzazione eccezionale dell’organo che ha emanato le istruzioni.
 
-<sup>2</sup> Se una deroga che rientra nell’ambito di competenza del Servizio specializzato della Confederazione per la sicurezza delle informazioni riguarda anche direttive della CaF sulla trasformazione digitale e la governance delle TIC, il Servizio specializzato della Confederazione per la sicurezza delle informazioni sente in via preliminare il delegato TDT di cui all’articolo 4 capoverso 1 OTDI[^4].
+<sup>2</sup> Se una deroga che rientra nell’ambito di competenza del servizio specializzato della Confederazione per la sicurezza delle informazioni riguarda anche direttive della CaF sulla trasformazione digitale e la governance delle TIC, il servizio specializzato sente in via preliminare il delegato TDT.[^6]
 
 <sup>3</sup> Le unità amministrative di cui all’articolo 2 capoverso 1 lettera c, i dipartimenti e il Servizio specializzato della Confederazione per la sicurezza delle informazioni tengono ciascuno un registro delle autorizzazioni eccezionali valide.
 
@@ -144,9 +144,9 @@ Le unità amministrative di cui all’articolo 2 capoverso 1 lettera c valutano 
 
 <sup>1</sup> Le unità amministrative di cui all’articolo 2 capoverso 1 lettera c valutano i rischi per i loro oggetti da proteggere che derivano dalla collaborazione con terzi e la loro dipendenza da terzi.
 
-<sup>2</sup> I servizi centrali d’acquisto di cui all’articolo 5 dell’ordinanza del 1° maggio 2024[^5] concernente l’organizzazione degli appalti pubblici dell’Amministrazione federale (OOAPub) partecipano alla valutazione e mettono a disposizione le informazioni necessarie.[^6]
+<sup>2</sup> I servizi centrali d’acquisto di cui all’articolo 5 dell’ordinanza del 1° maggio 2024[^7]<sup></sup>concernente l’organizzazione degli appalti pubblici dell’Amministrazione federale (OOAPub) partecipano alla valutazione e mettono a disposizione le informazioni necessarie.[^8]
 
-<sup>3</sup> Previa consultazione dell’UFCS e della Conferenza degli acquisti della Confederazione di cui all’articolo 30 OOAPub, il Servizio specializzato della Confederazione per la sicurezza delle informazioni raccomanda quali disposizioni in materia di sicurezza delle informazioni devono essere contemplate in tutti i contratti di acquisto e per prestazioni di servizio della Confederazione.[^7]
+<sup>3</sup> Previa consultazione dell’UFCS e della Conferenza degli acquisti della Confederazione di cui all’articolo 30 OOAPub, il Servizio specializzato della Confederazione per la sicurezza delle informazioni raccomanda quali disposizioni in materia di sicurezza delle informazioni devono essere contemplate in tutti i contratti di acquisto e per prestazioni di servizio della Confederazione.[^9]
 
 ###### Art. 11 Formazione e sensibilizzazione (art. 7 cpv. 1 e 20 cpv. 1 lett. c LSIn)
 
@@ -213,7 +213,7 @@ Nei casi di cui al capoverso 5, d’intesa con l’unità amministrativa interes
 
 ###### Art. 14 Rapporti (art. 7 cpv. 1, 81 cpv. 2 lett. c e 83 cpv. 1 lett. h LSIn)
 
-<sup>1</sup> Ogni anno la CaF, i dipartimenti, l’UFCS e i fornitori interni di prestazioni TIC secondo l’articolo 9 OTDI[^8] redigono un rapporto destinato al Servizio specializzato della Confederazione per la sicurezza delle informazioni in merito allo stato della sicurezza delle informazioni nel loro settore di competenza. Rilevano le informazioni necessarie a tale scopo presso le unità amministrative e i loro fornitori di prestazioni.
+<sup>1</sup> Ogni anno la CaF, i dipartimenti, l’UFCS e i fornitori interni di prestazioni TIC secondo l’articolo 10 ODigi[^10] redigono un rapporto destinato al servizio specializzato della Confederazione per la sicurezza delle informazioni in merito allo stato della sicurezza delle informazioni nel loro settore di competenza. Rilevano le informazioni necessarie a tale scopo presso le unità amministrative e i loro fornitori di prestazioni.[^11]
 
 <sup>2</sup> Ogni anno il Servizio specializzato della Confederazione per la sicurezza delle informazioni redige un rapporto destinato al Consiglio federale in merito allo stato della sicurezza delle informazioni in seno alla Confederazione.
 
@@ -299,7 +299,7 @@ Consulta in via preliminare i seguenti servizi:
 
 - a. l’UFCS;
 - b. il servizio crittografico dell’esercito;
-- c.[^9] l’Ufficio federale dell’armamento (armasuisse);
+- c.[^12] l’Ufficio federale dell’armamento (armasuisse);
 - d. i servizi competenti per la sicurezza degli oggetti dell’Amministrazione federale e dell’esercito.
 
 <sup>3</sup> La CaF disciplina il trattamento di affari del Consiglio federale classificati.
@@ -326,7 +326,7 @@ Se informazioni classificate vengono trattate nel quadro di un impiego o di un�
 
 <sup>1</sup> I mezzi informatici sono certificati per quanto riguarda la sicurezza prima di essere messi in servizio, se ciò è necessario per la collaborazione a livello nazionale o internazionale.
 
-<sup>2</sup> La certificazione della sicurezza è effettuata dal Servizio specializzato della Confederazione per la sicurezza delle informazioni dopo aver consultato il servizio crittografico dell’esercito e armasuisse.[^10]
+<sup>2</sup> La certificazione della sicurezza è effettuata dal Servizio specializzato della Confederazione per la sicurezza delle informazioni dopo aver consultato il servizio crittografico dell’esercito e armasuisse.[^13]
 
 <sup>3</sup> Dimostra che i mezzi informatici soddisfano i requisiti minimi per il relativo livello di classificazione e che i rischi residui sono sostenibili secondo lo stato della tecnica.
 
@@ -350,7 +350,7 @@ I servizi incaricati della classificazione verificano la necessità di protezion
 
 <sup>2</sup> L’Archivio federale provvede affinché sia garantita la sicurezza delle informazioni secondo la presente ordinanza.
 
-<sup>3</sup> Allo scadere del termine di protezione la classificazione degli archivi viene meno. Proroghe dei termini di protezione si fondano sull’articolo 14 dell’ordinanza dell’8 settembre 1999[^11] sull’archiviazione.
+<sup>3</sup> Allo scadere del termine di protezione la classificazione degli archivi viene meno. Proroghe dei termini di protezione si fondano sull’articolo 14 dell’ordinanza dell’8 settembre 1999[^14] sull’archiviazione.
 
 # Sezione 5: Sicurezza nell’impiego di mezzi informatici
 
@@ -401,7 +401,7 @@ Per i mezzi informatici seguenti, l’efficacia delle misure di sicurezza deve e
 
 <sup>4</sup> Vigilano sull’utilizzo della loro infrastruttura informatica e la monitorano regolarmente alla ricerca di minacce e vulnerabilità tecniche. Possono incaricare terzi del monitoraggio.
 
-<sup>5</sup> Il trattamento di dati personali nel quadro della vigilanza e del monitoraggio secondo il capoverso 4 si fonda sull’ordinanza del 22 febbraio 2012[^12] sul trattamento di dati personali e di dati di persone giuridiche derivanti dall’utilizzazione dell’infrastruttura elettronica della Confederazione.
+<sup>5</sup> Il trattamento di dati personali nel quadro della vigilanza e del monitoraggio secondo il capoverso 4 si fonda sull’ordinanza del 22 febbraio 2012[^15] sul trattamento di dati personali e di dati di persone giuridiche derivanti dall’utilizzazione dell’infrastruttura elettronica della Confederazione.
 
 # Sezione 6: Misure relative alle persone e protezione fisica
 
@@ -409,11 +409,11 @@ Per i mezzi informatici seguenti, l’efficacia delle misure di sicurezza deve e
 
 <sup>1</sup> Dopo aver consultato il delegato TDT, il Servizio specializzato della Confederazione per la sicurezza delle informazioni può emanare istruzioni generali e astratte applicabili a tutte le organizzazioni di cui all’articolo 2 capoversi 1–3 concernenti i requisiti tecnici minimi per la verifica basata sui rischi dell’identità di persone e macchine che necessitano di avere accesso a informazioni, mezzi informatici, locali e altre infrastrutture della Confederazione.
 
-<sup>2</sup> Il trattamento di dati personali in sede di verifica dell’identità in sistemi di gestione delle identità secondo l’articolo 24 LSIn si fonda sulle disposizioni dell’ordinanza del 19 ottobre 2016[^13] sui sistemi di gestione delle identità e sui servizi di elenchi della Confederazione.
+<sup>2</sup> Il trattamento di dati personali in sede di verifica dell’identità in sistemi di gestione delle identità secondo l’articolo 24 LSIn si fonda sulle disposizioni dell’ordinanza del 19 ottobre 2016[^16] sui sistemi di gestione delle identità e sui servizi di elenchi della Confederazione.
 
 ###### Art. 32 Sicurezza delle persone (art. 6 cpv. 2 e 3, 8 nonché 20 cpv. 1 lett. a e c LSIn)
 
-<sup>1</sup> Le unità amministrative di cui all’articolo 2 capoverso 1 lettera c assicurano che i collaboratori soggetti a un controllo di sicurezza relativo alle persone secondo l’ordinanza dell’8 novembre 2023[^14] sui controlli di sicurezza relativi alle persone (OCSP) vengano sensibilizzati ogni anno in merito all’attività determinante sensibile sotto il profilo della sicurezza e ai relativi rischi.
+<sup>1</sup> Le unità amministrative di cui all’articolo 2 capoverso 1 lettera c assicurano che i collaboratori soggetti a un controllo di sicurezza relativo alle persone secondo l’ordinanza dell’8 novembre 2023[^17] sui controlli di sicurezza relativi alle persone (OCSP) vengano sensibilizzati ogni anno in merito all’attività determinante sensibile sotto il profilo della sicurezza e ai relativi rischi.
 
 <sup>2</sup> Questi collaboratori sono tenuti a comunicare al loro datore di lavoro le circostanze nel loro contesto privato e professionale che possono compromettere l’esercizio conforme alle prescrizioni dell’attività sensibile sotto il profilo della sicurezza.
 
@@ -488,20 +488,20 @@ Gli incaricati della sicurezza delle informazioni hanno in particolare i compiti
 - d. provvedono all’attuazione delle direttive in materia di sicurezza delle informazioni e all’applicazione della procedura di sicurezza di cui all’articolo 27;
 - e. vigilano sul registro delle basi legali, sull’inventario degli oggetti da proteggere e sul registro delle autorizzazioni eccezionali;
 - f. vigilano sulla pianificazione della formazione e della sensibilizzazione secondo l’articolo 11 e incaricano il responsabile della sicurezza delle informazioni di svolgere misure supplementari di formazione e di sensibilizzazione;
-- g. fanno domanda per avviare la procedura di sicurezza relativa alle aziende di cui all’articolo 4 dell’ordinanza dell’8 novembre 2023[^15] sulla procedura di sicurezza relativa alle aziende (OPSAz);
+- g. fanno domanda per avviare la procedura di sicurezza relativa alle aziende di cui all’articolo 4 dell’ordinanza dell’8 novembre 2023[^18] sulla procedura di sicurezza relativa alle aziende (OPSAz);
 - h. coordinano la gestione di incidenti legati alla sicurezza e di lacune in materia di sicurezza nell’unità amministrativa nonché presso terzi incaricati;
 - i. redigono il piano annuale di controllo e di audit e lo presentano al responsabile della sicurezza delle informazioni per l’approvazione;
 - j. verificano periodicamente nel loro ambito di competenza la presenza di supporti di informazioni classificati «segreto» e la loro messa in sicurezza;
 - k. su incarico del responsabile della sicurezza delle informazioni possono controllare o far controllare la gestione delle informazioni in postazioni di lavoro aperte, condivise o non chiudibili a chiave e nei mezzi informatici dell’unità amministrativa;
 - l. informano a scadenza semestrale il responsabile della sicurezza delle informazioni in merito allo stato della sicurezza delle informazioni.
 
-###### Art. 38 Sicurezza delle informazioni nei servizi standard (art. 7 cpv. 1 LSIn)
+###### Art. 38[^19] Sicurezza delle informazioni nei mezzi informatici messi a disposizione a livello centralizzato
 
-<sup>1</sup> Il delegato TDT è competente per la garanzia della sicurezza delle informazioni nei servizi standard secondo l’articolo 17 capoverso 1 lettera e OTDI[^16].
+<sup>1</sup> Il delegato TDT è competente per la garanzia della sicurezza delle informazioni dei mezzi informatici messi a disposizione a livello centralizzato dal settore TDT.
 
-<sup>2</sup> Designa un incaricato della sicurezza delle informazioni o diversi incaricati della sicurezza delle informazioni per i servizi standard e il o i sostituti.
+<sup>2</sup> Designa un incaricato della sicurezza delle informazioni o diversi incaricati della sicurezza delle informazioni e il sostituto o i sostituti.
 
-<sup>3</sup> Gli incaricati della sicurezza delle informazioni si occupano dei compiti di cui all’articolo 37 capoverso 2 per i servizi standard e informano l’Amministrazione federale e l’esercito in merito ai rischi in materia di sicurezza delle informazioni.
+<sup>3</sup> Gli incaricati della sicurezza delle informazioni si occupano dei compiti di cui all’articolo 37 capoverso 2 per i mezzi informatici messi a disposizione a livello centralizzato dal settore TDT e informano l’Amministrazione federale e l’esercito in merito ai rischi in materia di sicurezza delle informazioni.
 
 ###### Art. 39 Responsabilità in materia di sicurezza delle informazioni dei dipartimenti (art. 7 cpv. 1 e 81 LSIn)
 
@@ -566,7 +566,7 @@ Nel contesto internazionale rappresenta la Svizzera in veste di autorità di sic
 - c. esegue i controlli previsti dai trattati internazionali o li commissiona;
 - d. rappresenta la Svizzera in organi specializzati internazionali;
 - e. autorizza l’accoglienza di persone dall’estero che si recano in Svizzera per progetti classificati nonché l’invio di persone che si recano all’estero per progetti classificati;
-- f. rilascia le attestazioni di sicurezza secondo l’articolo 30 OCSP[^17].
+- f. rilascia le attestazioni di sicurezza secondo l’articolo 30 OCSP[^20].
 
 <sup>4</sup> Fa parte della Segreteria di Stato della politica di sicurezza in seno al DDPS.
 
@@ -590,7 +590,7 @@ L’UFCS ha i compiti e le competenze seguenti:
 
 <sup>2</sup> Le unità amministrative di cui all’articolo 2 capoverso 1 lettera c assicurano che questi costi vengano considerati e riportati in sede di pianificazione in maniera adeguata.
 
-<sup>3</sup> Per il rilascio e il recapito delle attestazioni di sicurezza secondo l’articolo 30 OCSP[^18] a persone che non svolgono un’attività sensibile sotto il profilo della sicurezza, il Servizio specializzato della Confederazione per la sicurezza delle informazioni riscuote un emolumento pari a 100 franchi.
+<sup>3</sup> Per il rilascio e il recapito delle attestazioni di sicurezza secondo l’articolo 30 OCSP[^21] a persone che non svolgono un’attività sensibile sotto il profilo della sicurezza, il Servizio specializzato della Confederazione per la sicurezza delle informazioni riscuote un emolumento pari a 100 franchi.
 
 ###### Art. 45 Valutazione (art. 88 LSIn)
 
@@ -611,7 +611,7 @@ Possono scambiare tra loro informazioni di cui al capoverso 1, compresi dati per
 - c. vengono rispettate le direttive della legislazione federale sulla protezione dei dati; e
 - d. queste organizzazioni svolgono compiti legali nell’ambito della sicurezza delle informazioni che corrispondono a quelli dell’autorità o dell’organizzazione che comunica i dati.
 
-<sup>3</sup> Se è necessario per la gestione di un incidente legato alla sicurezza o di una lacuna in materia di sicurezza possono trattare o scambiare tra loro anche dati personali degni di particolare protezione secondo l’articolo 5 lettera c della legge del 25 settembre 2020[^19] sulla protezione dei dati di persone che vi hanno partecipato o che vi erano o vi potrebbero essere coinvolte.
+<sup>3</sup> Se è necessario per la gestione di un incidente legato alla sicurezza o di una lacuna in materia di sicurezza possono trattare o scambiare tra loro anche dati personali degni di particolare protezione secondo l’articolo 5 lettera c della legge del 25 settembre 2020[^22] sulla protezione dei dati di persone che vi hanno partecipato o che vi erano o vi potrebbero essere coinvolte.
 
 <sup>4</sup> Se nel caso di un incidente legato alla sicurezza in seno alla Confederazione o presso terzi che collaborano con la Confederazione vengono sottratte e pubblicate in Internet informazioni, possono scaricare e analizzare le informazioni per valutare il grado di coinvolgimento della Confederazione e adottare le misure di protezione necessarie. Non possono trattare dati che non sono rilevanti ai fini della valutazione.
 
@@ -632,7 +632,7 @@ Possono scambiare tra loro informazioni di cui al capoverso 1, compresi dati per
 Il Servizio specializzato della Confederazione per la sicurezza delle informazioni può gestire servizi di modulistica elettronica e collegarli con la sua applicazione SGSI per i seguenti scopi:
 
 - a. per la gestione dei viaggi secondo l’articolo 42 capoverso 3 lettera e;
-- b. per il rilascio e il recapito delle attestazioni di sicurezza nel contesto internazionale secondo l’articolo 30 OCSP[^20];
+- b. per il rilascio e il recapito delle attestazioni di sicurezza nel contesto internazionale secondo l’articolo 30 OCSP[^23];
 - c. per il rilascio e il recapito delle attestazioni internazionali di sicurezza aziendale secondo l’articolo 66 LSIn.
 
 <sup>2</sup> Con i servizi di modulistica di cui al capoverso 1 possono essere trattati dati personali secondo l’allegato 1. Questi dati possono essere conservati al massimo per dieci anni.
@@ -778,33 +778,36 @@ Allegato 2
 
 I
 
-L’ordinanza del 27 maggio 2020[^21] sui ciber-rischi è abrogata.
+L’ordinanza del 27 maggio 2020[^24] sui ciber-rischi è abrogata.
 
 II
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-...[^22]
+...[^25]
 
 [^1]: RS 128
 [^2]: RS 172.010
-[^3]: RS 172.010.58
-[^4]: RS 172.010.58
-[^5]: RS 172.056.15
-[^6]: Nuovo testo giusta l’art. 44 cpv. 2 n. 1 dell’O del 1° mag. 2024 concernente l’organizzazione degli appalti pubblici dell’Amministrazione federale, in vigore dal 1° lug. 2024 (RU 2024 224).
-[^7]: Nuovo testo giusta l’art. 44 cpv. 2 n. 1 dell’O del 1° mag. 2024 concernente l’organizzazione degli appalti pubblici dell’Amministrazione federale, in vigore dal 1° lug. 2024 (RU 2024 224).
-[^8]: RS 172.010.58
+[^3]: Nuovo testo giusta l’all. 2 cifra II n. 1 dell’O del 2 apr. 2025 sulla digitalizzazione, in vigore dal 1° mag. 2025 (RU 2025 235).
+[^4]: Nuovo testo giusta l’all. 2 cifra II n. 1 dell’O del 2 apr. 2025 sulla digitalizzazione, in vigore dal 1° mag. 2025 (RU 2025 235).
+[^5]: RS 172.019.1
+[^6]: Nuovo testo giusta l’all. 2 cifra II n. 1 dell’O del 2 apr. 2025 sulla digitalizzazione, in vigore dal 1° mag. 2025 (RU 2025 235).
+[^7]: RS 172.056.15
+[^8]: Nuovo testo giusta l’art. 44 cpv. 2 n. 1 dell’O del 1° mag. 2024 concernente l’organizzazione degli appalti pubblici dell’Amministrazione federale, in vigore dal 1° lug. 2024 (RU 2024 224).
 [^9]: Nuovo testo giusta l’art. 44 cpv. 2 n. 1 dell’O del 1° mag. 2024 concernente l’organizzazione degli appalti pubblici dell’Amministrazione federale, in vigore dal 1° lug. 2024 (RU 2024 224).
-[^10]: Nuovo testo giusta l’art. 44 cpv. 2 n. 1 dell’O del 1° mag. 2024 concernente l’organizzazione degli appalti pubblici dell’Amministrazione federale, in vigore dal 1° lug. 2024 (RU 2024 224).
-[^11]: RS 152.11
-[^12]: RS 172.010.442
-[^13]: RS 172.010.59
-[^14]: RS 128.31
-[^15]: RS 128.41
-[^16]: RS 172.010.58
+[^10]: RS 172.019.1
+[^11]: Nuovo testo giusta l’all. 2 cifra II n. 1 dell’O del 2 apr. 2025 sulla digitalizzazione, in vigore dal 1° mag. 2025 (RU 2025 235).
+[^12]: Nuovo testo giusta l’art. 44 cpv. 2 n. 1 dell’O del 1° mag. 2024 concernente l’organizzazione degli appalti pubblici dell’Amministrazione federale, in vigore dal 1° lug. 2024 (RU 2024 224).
+[^13]: Nuovo testo giusta l’art. 44 cpv. 2 n. 1 dell’O del 1° mag. 2024 concernente l’organizzazione degli appalti pubblici dell’Amministrazione federale, in vigore dal 1° lug. 2024 (RU 2024 224).
+[^14]: RS 152.11
+[^15]: RS 172.010.442
+[^16]: RS 172.010.59
 [^17]: RS 128.31
-[^18]: RS 128.31
-[^19]: RS 235.1
+[^18]: RS 128.41
+[^19]: Nuovo testo giusta l’all. 2 cifra II n. 1 dell’O del 2 apr. 2025 sulla digitalizzazione, in vigore dal 1° mag. 2025 (RU 2025 235).
 [^20]: RS 128.31
-[^21]: [RU 2020 2107, 5871 all. n. 1; 2021 132]
-[^22]: Le mod. possono essere consultate alla RU 2023 735.
+[^21]: RS 128.31
+[^22]: RS 235.1
+[^23]: RS 128.31
+[^24]: [RU 2020 2107, 5871 all. n. 1; 2021 132]
+[^25]: Le mod. possono essere consultate alla RU 2023 735.
