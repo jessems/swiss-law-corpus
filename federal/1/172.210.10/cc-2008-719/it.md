@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/719"
 title: "Ordinanza del 29 ottobre 2008 sull'organizzazione della Cancelleria federale (OrgCaF)"
 short: "OrgCaF"
 lang: "it"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/719/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2008-719-20230901-it-xml-4.xml"
+version: "2025-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/719/20250501/it/xml/fedlex-data-admin-ch-eli-cc-2008-719-20250501-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza <br>sull’organizzazione della Cancelleria federale
 
 (OrgCaF)
 
-del 29 ottobre 2008 (Stato 1° settembre 2023)
+del 29 ottobre 2008 (Stato 1° maggio 2025)
 
 Il Consiglio federale svizzero,
 
@@ -88,9 +88,9 @@ La Cancelleria federale prepara ed esegue le leggi e le ordinanze nei seguenti s
 
 <sup>3</sup> All’interno dell’Amministrazione federale, la Cancelleria federale è competente per le questioni relative al diritto parlamentare. In questo ambito prepara in particolare i pareri del Consiglio federale.
 
-###### Art. 4a[^11] Trasformazione digitale e governance delle tecnologie dell’informazione e della comunicazione
+###### Art. 4a[^11] Trasformazione digitale e governance delle TIC
 
-La Cancelleria federale svolge i compiti che le sono assegnati dall’ordinanza del 25 novembre 2020[^12] sulla trasformazione digitale e l’informatica.
+La Cancelleria federale svolge i compiti che le sono assegnati dall’ordinanza del 2 aprile 2025[^12] sulla digitalizzazione.
 
 ###### Art. 5 Pubblicazione di elenchi e dati personali
 
@@ -208,7 +208,7 @@ Allegato
 
 [^1]: RS 172.010
 [^2]: RS 172.010.1
-[^3]: Introdotto dal n. I dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5893).
+[^3]: Introdotto dalla cifra I dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5893).
 [^4]: RS 101
 [^5]: Nuovo testo giusta l’art.17 dell’O del 14 nov. 2012 sui servizi linguistici, in vigore dal 1° gen. 2013 (RU 2012 6457).
 [^6]: RS 172.081
@@ -216,20 +216,20 @@ Allegato
 [^8]: Nuovo testo giusta l’all. n. 2 dell’O del 10 nov. 2021, in vigore dal 1° lug. 2022 (RU 2021 692).
 [^9]: RS 441.11
 [^10]: Introdotto dall’all. n. 2 dell’O del 10 nov. 2021, in vigore dal 1° lug. 2022 (RU 2021 692).
-[^11]: Introdotto dal n. I dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5893).
-[^12]: RS 172.010.58
+[^11]: Introdotto dalla cifra I dell’O del 25 nov. 2020 (RU 2020 5893). Nuovo testo giusta l’all. 2 cifra II n. 6 dell’O del 2 apr. 2025 sulla digitalizzazione, in vigore dal 1° mag. 2025 (RU 2025 235).
+[^12]: RS 172.019.1
 [^13]: Abrogato dall’art.13 dell’O del 6 dic. 2013 sui servizi di elenchi della Confederazione gestiti dall’UFIT, con effetto dal 1° gen. 2014 (RU 2013 4553).
-[^14]: Introdotto dal n. I dell’O del 17 giu. 2016, in vigore dal 1° ago. 2016 (RU 2016 2311).
-[^15]: Nuovo testo giusta l’all. 2 n. II 22 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^16]: Nuovo testo giusta il n. I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5765).
-[^17]: Nuovo testo giusta il n. I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5765).
-[^18]: Nuovo testo giusta il n. I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5765).
+[^14]: Introdotto dalla cifra I dell’O del 17 giu. 2016, in vigore dal 1° ago. 2016 (RU 2016 2311).
+[^15]: Nuovo testo giusta l’all. 2 cifra II n. 22 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^16]: Nuovo testo giusta la cifra I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5765).
+[^17]: Nuovo testo giusta la cifra I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5765).
+[^18]: Nuovo testo giusta la cifra I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5765).
 [^19]: Consultabile all’indirizzo: www.admin.ch > Documentazione > Studi, rapporti e valutazioni dell’Amministrazione federale.
-[^20]: Introdotto dal n. I dell’O del 27 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6177).
-[^21]: Abrogato dal n. I dell’O dell’11 ott. 2017, con effetto dal 1° gen. 2018 (RU 2017 5765).
+[^20]: Introdotto dalla cifra I dell’O del 27 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6177).
+[^21]: Abrogato dalla cifra I dell’O dell’11 ott. 2017, con effetto dal 1° gen. 2018 (RU 2017 5765).
 [^22]: RS 0.172.030.4
 [^23]: RU 1973 348
 [^24]: Introdotto dall’all. n. 2 dell’O del 29 nov. 2013 sull’organizzazione del Consiglio federale, in vigore dal 1° gen. 2014 (RU 2013 4561).
-[^25]: Nuovo testo giusta l’all. 2 n. II 22 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^26]: [RU 1999 1757; 2002 2827 n. III; 2004 4521; 2007 349, 4477]
+[^25]: Nuovo testo giusta l’all. 2 cifra II n. 22 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^26]: [RU 1999 1757; 2002 2827 cifra III; 2004 4521; 2007 349, 4477]
 [^27]: Le mod. possono essere consultate alla RU 2008 5153.
