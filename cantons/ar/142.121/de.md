@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "142.121"
 title: "Verordnung zum Regierungs- und Verwaltungsorganisationsgesetz"
 lang: "de"
-version: "2025-04-01"
-source: "https://www.lexfind.ch/tolv/251593/de"
+version: "2025-05-01"
+source: "https://www.lexfind.ch/tolv/251958/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2437"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Verordnung
 zum Regierungs- und
 Verwaltungsorganisationsgesetz
 (Organisationsverordnung, OrV)
-vom 31. Mai 2005 (Stand 1. April 2025)
+vom 31. Mai 2005 (Stand 1. Mai 2025)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 gestützt auf das Regierungs- und Verwaltungsorganisationsgesetz vom
@@ -1996,6 +1996,7 @@ Beschluss
 04.06.2024
 13.08.2024
 18.03.2025
+01.04.2025
 
 Inkrafttreten
 01.01.2016
@@ -2027,6 +2028,7 @@ Inkrafttreten
 01.11.2024
 01.10.2024
 01.04.2025
+01.05.2025
 
 Element
 Art. 45 Abs. 1, f)
@@ -2058,6 +2060,7 @@ Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
+Anhang 1
 
 Änderung
 eingefügt
@@ -2075,6 +2078,7 @@ geändert
 eingefügt
 geändert
 eingefügt
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -2121,6 +2125,7 @@ Lf. Nr. / Abl.
 1507 / 07.06.2024
 1510 / 23.08.2024
 1521 / 21.03.2025
+1524 / 04.04.2025
 
 23
 
@@ -2985,6 +2990,7 @@ Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
+Anhang 1
 
 Beschluss
 15.12.2015
@@ -3016,6 +3022,7 @@ Beschluss
 04.06.2024
 13.08.2024
 18.03.2025
+01.04.2025
 
 Inkrafttreten
 01.01.2016
@@ -3047,6 +3054,7 @@ Inkrafttreten
 01.11.2024
 01.10.2024
 01.04.2025
+01.05.2025
 
 Änderung
 eingefügt
@@ -3064,6 +3072,7 @@ eingefügt
 geändert
 eingefügt
 eingefügt
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -3110,6 +3119,7 @@ Lf. Nr. / Abl.
 1507 / 07.06.2024
 1510 / 23.08.2024
 1521 / 21.03.2025
+1524 / 04.04.2025
 
 27
 
@@ -3117,7 +3127,7 @@ Anhang zur Organisationsverordnung
 
 142.121
 
-+6Gliederung der kantonalen Verwaltung und Aufgaben der Organisationseinheiten
+Gliederung der kantonalen Verwaltung und Aufgaben der Organisationseinheiten
 Organisationseinheit
 
 Aufgaben
@@ -3504,9 +3514,10 @@ Militärverwaltung; Wehrpflichtersatzabgabe
 
 Zivilschutz; Zivilschutzräume und -anlagen; Tierseuchengruppe;
 Kulturgüterschutz; Koordination der Verbundsaufgaben
-Bevölkerungsschutz; wirtschaftliche Landesversorgung; Care Team
+Bevölkerungsschutz; wirtschaftliche Landesversorgung; Care Team;
+Personelles, Finanzen und Support
 
-6303 Abteilung Bevölkerungsschutz (AB)
+6303 Abteilung Bevölkerungsschutz und Dienste (ABD)
 6400 Kantonspolizei (KAPO)
 
 Vollzug der Polizeigesetzgebung
