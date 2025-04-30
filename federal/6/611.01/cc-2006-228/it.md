@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/228"
 title: "Ordinanza del 5 aprile 2006 sulle finanze della Confederazione (OFC)"
 short: "OFC"
 lang: "it"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/228/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2006-228-20240101-it-xml-16.xml"
+version: "2025-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/228/20250501/it/xml/fedlex-data-admin-ch-eli-cc-2006-228-20250501-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulle finanze della Confederazione
 
 (OFC)
 
-del 5 aprile 2006 (Stato 1° gennaio 2024)
+del 5 aprile 2006 (Stato 1° maggio 2025)
 
 Il Consiglio federale svizzero,
 
@@ -203,7 +203,7 @@ Gli obiettivi annui devono almeno:
 - a. garantire l’osservanza del freno all’indebitamento (art. 13–18 LFC);
 - b. tenere conto delle opzioni di politica finanziaria dell’Assemblea federale.
 
-<sup>3</sup> L’Amministrazione delle finanze emana, congiuntamente con l’Ufficio federale del personale (Ufficio del personale) e il settore Trasformazione digitale e governance delle TIC della Cancelleria federale (settore TDT della CaF), istruzioni tecniche sulla procedura da seguire per le domande per il preventivo.[^25]
+<sup>3</sup> L’Amministrazione delle finanze emana, congiuntamente con l’Ufficio federale del personale (Ufficio del personale) e il settore Trasformazione digitale e governance delle TIC della Cancelleria federale (settore TDT[^25]), istruzioni tecniche sulla procedura da seguire per le domande per il preventivo.[^26]
 
 ###### Art. 19 Principi (art. 31 e 57 cpv. 4 LFC)
 
@@ -214,29 +214,29 @@ I seguenti principi si applicano al preventivo e alle sue aggiunte:
 - a. *e**spressione al lordo:* le spese e i ricavi, nonché le uscite e le entrate per investimenti sono indicate separatamente nel loro importo integrale, senza reciproca compensazione. L’Amministrazione delle finanze può ordinare deroghe in singoli casi d’intesa con il Controllo delle finanze;
 - b. *i**ntegralità:* nel preventivo sono iscritte tutte le spese e i ricavi presunti, nonché le uscite e le entrate per investimenti. Questi importi non possono essere contabilizzati direttamente negli accantonamenti e nei finanziamenti speciali;
 - c. *annualità:* l’anno del preventivo corrisponde all’anno civile. I crediti inutilizzati decadono alla fine dell’anno del preventivo;
-- d.[^26] *specificazione:* un credito può essere utilizzato soltanto per lo scopo per il quale è stato stanziato (art. 57 cpv. 2 LFC).
+- d.[^27] *specificazione:* un credito può essere utilizzato soltanto per lo scopo per il quale è stato stanziato (art. 57 cpv. 2 LFC).
 
 <sup>2</sup> Se più unità amministrative sono interessate al finanziamento di un progetto, si deve designare un’unità amministrativa che ne abbia la responsabilità. Questa deve esporre il preventivo totale.
 
-<sup>3</sup> Spetta all’Amministrazione delle finanze, consultato il dipartimento competente, decidere come articolare i crediti nel progetto di messaggio.[^27]
+<sup>3</sup> Spetta all’Amministrazione delle finanze, consultato il dipartimento competente, decidere come articolare i crediti nel progetto di messaggio.[^28]
 
-<sup>4</sup> I principi per la presentazione dei conti (art. 54) si applicano per analogia.[^28]
+<sup>4</sup> I principi per la presentazione dei conti (art. 54) si applicano per analogia.[^29]
 
 ###### Art. 20 Definizioni (art. 30, 33, 35 e 36 LFC)
 
-<sup>1</sup> Il *credito a preventivo* autorizza l’unità amministrativa, per l’obiettivo indicato e sino a concorrenza dell’importo stanziato, durante l’anno del preventivo a effettuare uscite e a sostenere spese che non incidono sul finanziamento.[^29]
+<sup>1</sup> Il *credito a preventivo* autorizza l’unità amministrativa, per l’obiettivo indicato e sino a concorrenza dell’importo stanziato, durante l’anno del preventivo a effettuare uscite e a sostenere spese che non incidono sul finanziamento.[^30]
 
 <sup>2</sup> Il *credito aggiuntivo a un credito a preventivo* è un credito a preventivo stanziato posteriormente a complemento del preventivo.
 
-<sup>3</sup> Il *credito**collettivo* è un credito a preventivo il cui scopo è definito in termini generali; è segnatamente proposto per l’esecuzione di una molteplicità di impegni, per l’acquisizione centrale di materiale da parte dei servizi di acquisto o per l’agevolazione della gestione creditizia.[^30]
+<sup>3</sup> Il *credito**collettivo* è un credito a preventivo il cui scopo è definito in termini generali; è segnatamente proposto per l’esecuzione di una molteplicità di impegni, per l’acquisizione centrale di materiale da parte dei servizi di acquisto o per l’agevolazione della gestione creditizia.[^31]
 
-<sup>4</sup> Con la *cessione**di credito* il Consiglio federale o un servizio designato dallo stesso assegna quote di credito provenienti da un credito collettivo a singole unità amministrative.[^31]
+<sup>4</sup> Con la *cessione**di credito* il Consiglio federale o un servizio designato dallo stesso assegna quote di credito provenienti da un credito collettivo a singole unità amministrative.[^32]
 
 <sup>5</sup> Il *trasferimento di credito* è la facoltà conferita esplicitamente al Consiglio federale, mediante i decreti sul preventivo e le sue aggiunte, di aumentare un credito a preventivo a carico di un altro.
 
 <sup>6</sup> Il *sorpasso di credito* è l’utilizzazione di un credito di preventivo o di un credito aggiuntivo a un credito di preventivo al di là dell’importo stanziato dall’Assemblea federale.
 
-<sup>7</sup> Con il *riporto di credito* il Consiglio federale riporta all’anno successivo i crediti a preventivo già stanziati dall’Assemblea federale e non completamente utilizzati.[^32]
+<sup>7</sup> Con il *riporto di credito* il Consiglio federale riporta all’anno successivo i crediti a preventivo già stanziati dall’Assemblea federale e non completamente utilizzati.[^33]
 
 ###### Art. 21 Calcolo e motivazione delle domande di credito per il preventivo (art. 32 LFC)
 
@@ -249,11 +249,11 @@ Le domande delle unità amministrative devono soddisfare le seguenti esigenze:
 - c. descrivere le basi di calcolo e i fattori d’incertezza;
 - d. determinare la spesa totale presunta e le uscite complessive per investimenti presunte, se i progetti si estendono oltre l’anno del preventivo.
 
-<sup>2</sup> Le domande per i preventivi globali e i singoli crediti contengono inoltre le informazioni secondo gli articoli 27*b* e 27*d*.[^33]
+<sup>2</sup> Le domande per i preventivi globali e i singoli crediti contengono inoltre le informazioni secondo gli articoli 27*b* e 27*d*.[^34]
 
 ###### Art. 22 Verifica delle domande di credito (art. 32 e 58 LFC)
 
-<sup>1</sup> L’Amministrazione delle finanze, il settore TDT della CaF e l’Ufficio del personale esaminano se le domande delle unità amministrative sono conformi ai principi di cui all’articolo 12 capoverso 4 LFC come anche alle istruzioni e alle esigenze di cui agli articoli 18 e 21.[^34]
+<sup>1</sup> L’Amministrazione delle finanze, il settore TDT e l’Ufficio del personale esaminano se le domande delle unità amministrative sono conformi ai principi di cui all’articolo 12 capoverso 4 LFC come anche alle istruzioni e alle esigenze di cui agli articoli 18 e 21.[^35]
 
 <sup>2</sup> Essi appianano le divergenze per quanto possibile direttamente con le unità amministrative coinvolgendo i dipartimenti. Il Consiglio federale decide sulle divergenze rimanenti.
 
@@ -267,27 +267,27 @@ Le domande delle unità amministrative devono soddisfare le seguenti esigenze:
 
 <sup>1</sup> Il Consiglio federale sottopone all’Assemblea federale le domande di crediti aggiuntivi a un credito a preventivo nella sessione estiva (prima aggiunta) o nella sessione invernale (seconda aggiunta).
 
-<sup>2</sup> Fatto salvo l’articolo 36 capoverso 1 LFC, il Consiglio federale autorizza le spese urgenti e le uscite urgenti per investimenti a titolo di anticipazione, previo consenso della Delegazione delle finanze.[^35]
+<sup>2</sup> Fatto salvo l’articolo 36 capoverso 1 LFC, il Consiglio federale autorizza le spese urgenti e le uscite urgenti per investimenti a titolo di anticipazione, previo consenso della Delegazione delle finanze.[^36]
 
-###### Art. 25[^36] Urgenza (art. 34 LFC)
+###### Art. 25[^37] Urgenza (art. 34 LFC)
 
 Le anticipazioni sono autorizzate soltanto se la spesa o l’uscita per investimenti non può essere differita sino all’approvazione del credito aggiuntivo.
 
-###### Art. 26 Riporti di credito (art. 37 LFC)[^37]
+###### Art. 26 Riporti di credito (art. 37 LFC)[^38]
 
 <sup>1</sup> I riporti di credito sono decisi dal Consiglio federale di regola congiuntamente con i messaggi concernenti la prima e la seconda aggiunta.
 
-<sup>2</sup> Il Consiglio federale riprende immutate le proposte dell’Assemblea federale, dei tribunali della Confederazione, del Controllo delle finanze, del Ministero pubblico della Confederazione, dell’autorità di vigilanza sul Ministero pubblico della Confederazione e dell’IFPDT concernenti il riporto dei crediti stanziati con i loro preventivi.[^38]
+<sup>2</sup> Il Consiglio federale riprende immutate le proposte dell’Assemblea federale, dei tribunali della Confederazione, del Controllo delle finanze, del Ministero pubblico della Confederazione, dell’autorità di vigilanza sul Ministero pubblico della Confederazione e dell’IFPDT concernenti il riporto dei crediti stanziati con i loro preventivi.[^39]
 
 <sup>3</sup> Se un eventuale fabbisogno supplementare supera il residuo di credito inutilizzato dell’anno precedente, il credito aggiuntivo deve essere domandato per l’intero importo.
 
 <sup>4</sup> Un residuo di credito riportato può essere utilizzato anche nell’anno successivo solo per il progetto corrispondente.
 
-###### Art. 27 Procedura per i crediti aggiuntivi, i riporti di credito e i sorpassi di credito (art. 33–37 LFC)[^39]
+###### Art. 27 Procedura per i crediti aggiuntivi, i riporti di credito e i sorpassi di credito (art. 33–37 LFC)[^40]
 
 <sup>1</sup> Se una spesa o un’uscita per investimenti è inevitabile e non è disponibile un credito a preventivo sufficiente, l’unità amministrativa chiede senza indugio un credito aggiuntivo, un riporto di credito o un sorpasso di credito.
 
-<sup>1bis</sup> Se un fabbisogno supplementare supera il sorpasso di credito ammesso secondo l’articolo 36 capoverso 2 LFC, il credito aggiuntivo deve essere domandato per l’intero importo.[^40]
+<sup>1bis</sup> Se un fabbisogno supplementare supera il sorpasso di credito ammesso secondo l’articolo 36 capoverso 2 LFC, il credito aggiuntivo deve essere domandato per l’intero importo.[^41]
 
 <sup>2</sup>
 
@@ -297,13 +297,13 @@ Nella domanda deve essere esaustivamente motivato il fabbisogno di credito e dev
 - b. il differimento provocherebbe notevoli svantaggi;
 - c. non si può attendere sino al prossimo preventivo.
 
-<sup>3</sup> Se nella domanda è chiesta un’anticipazione, l’urgenza deve essere provata esaustivamente.[^41]
+<sup>3</sup> Se nella domanda è chiesta un’anticipazione, l’urgenza deve essere provata esaustivamente.[^42]
 
-<sup>4</sup> Nell’ambito della chiusura dei conti le unità amministrative devono motivare i sorpassi di credito di cui all’articolo 36 LFC.[^42]
+<sup>4</sup> Nell’ambito della chiusura dei conti le unità amministrative devono motivare i sorpassi di credito di cui all’articolo 36 LFC.[^43]
 
 <sup>5</sup> Le domande devono essere presentate all’Amministrazione delle finanze.
 
-## Sezione 4:[^43] Spese e investimenti dell’Amministrazione
+## Sezione 4:[^44] Spese e investimenti dell’Amministrazione
 
 ###### Art. 27a Preventivi globali (art. 30a cpv. 2 e 3 LFC)
 
@@ -388,9 +388,9 @@ Per ogni gruppo di prestazioni sono documentati segnatamente:
 
 <sup>2</sup> Le riserve generali possono essere impiegate per il finanziamento di progetti e misure che, secondo il preventivo o il piano finanziario come pure la convenzione sulle prestazioni, richiedono un promovimento particolare oppure che rientrano altrimenti nel mandato fondamentale dell’ufficio.
 
-###### Art. 27i[^44] Istruzioni complementari (art. 30a e 32a LFC)
+###### Art. 27i[^45] Istruzioni complementari (art. 30a e 32a LFC)
 
-L’Amministrazione delle finanze emana istruzioni complementari sugli articoli 27*a*–27*h*. Essa emana, congiuntamente con l’Ufficio del personale e il settore TDT della CaF, le istruzioni sugli articoli 27*d* e 27*e*.
+L’Amministrazione delle finanze emana istruzioni complementari sugli articoli 27*a*–27*h*. Essa emana, congiuntamente con l’Ufficio del personale e il settore TDT, le istruzioni sugli articoli 27*d* e 27*e*.
 
 # Capitolo 3: Gestione finanziaria a livello amministrativo
 
@@ -414,15 +414,15 @@ Per la contabilità si applicano i seguenti principi:
 La contabilizzazione deve essere eseguita:
 
 - a. in caso di fornitura di merci e prestazioni di servizi, nel periodo contabile in cui esse sono state fornite;
-- b.[^45] ...
-- c.[^46] in caso di imposte, nel periodo contabile in cui sorge il credito;
+- b.[^46] ...
+- c.[^47] in caso di imposte, nel periodo contabile in cui sorge il credito;
 - d. in caso di sussidi, nel periodo contabile in cui sorge l’impegno alla prestazione del sussidio.
 
 ###### Art. 30 Rimborsi di spese (art. 38 LFC)
 
 I rimborsi per le spese o le uscite per investimenti di anni precedenti sono contabilizzati presso le unità amministrative come ricavi o entrate per investimenti. In casi motivati, l’Amministrazione delle finanze può ammettere la compensazione all’interno della rubrica di credito corrispondente.
 
-###### Art. 31[^47] Conservazione dei libri di commercio e dei documenti contabili (art. 38 LFC)
+###### Art. 31[^48] Conservazione dei libri di commercio e dei documenti contabili (art. 38 LFC)
 
 <sup>1</sup> Le unità amministrative conservano i libri di commercio e i documenti contabili per dieci anni. Il termine di conservazione decorre dalla fine dell’esercizio. Sono fatti salvi gli obblighi di conservazione previsti da leggi speciali.
 
@@ -464,9 +464,9 @@ Nell’inventario dei valori reali e contabili degli immobili figurano tutti i f
 
 <sup>2</sup> L’Amministrazione delle finanze emana le istruzioni necessarie d’intesa con il Controllo delle finanze e consultati i dipartimenti.
 
-<sup>3</sup> I direttori delle unità amministrative sono responsabili per l’introduzione, l’impiego e la gestione di un adeguato sistema di controllo interno nel loro settore di competenza.[^48]
+<sup>3</sup> I direttori delle unità amministrative sono responsabili per l’introduzione, l’impiego e la gestione di un adeguato sistema di controllo interno nel loro settore di competenza.[^49]
 
-###### Art. 37[^49] Disciplinamento della firma (art. 39 LFC)
+###### Art. 37[^50] Disciplinamento della firma (art. 39 LFC)
 
 <sup>1</sup> L’approvazione dei documenti contabili e l’autorizzazione dei pagamenti richiedono una doppia firma. L’Amministrazione federale delle finanze (AFF) può concedere deroghe d’intesa con il Controllo federale delle finanze.
 
@@ -484,9 +484,9 @@ L’approvazione e l’autorizzazione per via elettronica sono equiparate alla f
 
 <sup>5</sup> I direttori delle unità amministrative sono responsabili dell’attuazione del disciplinamento della firma ai sensi del presente articolo e delle istruzioni dell’AFF. L’attuazione deve essere conforme alla ripartizione dei compiti e delle competenze dell’unità amministrativa.
 
-###### Art. 37a e 37b[^50]
+###### Art. 37a e 37b[^51]
 
-###### Art. 38[^51]
+###### Art. 38[^52]
 
 ###### Art. 39 Firma e conferma dei conti annui (art. 39 LFC)
 
@@ -520,11 +520,11 @@ L’Amministrazione delle finanze può ammettere un computo delle prestazioni co
 
 <sup>2</sup> L’Amministrazione delle finanze iscrive le prestazioni computabili in un catalogo centralizzato delle prestazioni.
 
-<sup>3</sup> Le prestazioni sono computate secondo il principio del costo pieno. Se una prestazione a favore di terzi viene fornita a titolo oneroso, il prezzo stabilito si applica anche per il computo delle prestazioni interno all’amministrazione. Per i costi di alloggiamento viene di regola computata una pigione orientata alle condizioni di mercato.[^52]
+<sup>3</sup> Le prestazioni sono computate secondo il principio del costo pieno. Se una prestazione a favore di terzi viene fornita a titolo oneroso, il prezzo stabilito si applica anche per il computo delle prestazioni interno all’amministrazione. Per i costi di alloggiamento viene di regola computata una pigione orientata alle condizioni di mercato.[^53]
 
-<sup>4</sup> Per la fase iniziale della fornitura delle prestazioni, l’AFF può autorizzare deroghe temporanee al computo del costo pieno se l’unità amministrativa che fornisce le prestazioni dimostra che in futuro si potranno sfruttare economie di diversificazione o di scala. L’AFF disciplina i dettagli mediante istruzioni.[^53]
+<sup>4</sup> Per la fase iniziale della fornitura delle prestazioni, l’AFF può autorizzare deroghe temporanee al computo del costo pieno se l’unità amministrativa che fornisce le prestazioni dimostra che in futuro si potranno sfruttare economie di diversificazione o di scala. L’AFF disciplina i dettagli mediante istruzioni.[^54]
 
-## Sezione 5:[^54] Trattamento di dati personali
+## Sezione 5:[^55] Trattamento di dati personali
 
 ###### Art. 42 Autorizzazione e scopo
 
@@ -534,11 +534,11 @@ I seguenti uffici federali trattano dati personali in forma cartacea e in uno o 
 
 - a. l’Amministrazione federale delle finanze: per l’esecuzione del processo di supporto al settore finanze;
 - b. l’Ufficio federale delle costruzioni e della logistica: per l’esecuzione dei processi di supporto al settore acquisti, immobili e logistica;
-- c. l’Ufficio federale dell’informatica e della telecomunicazione: per l’esecuzione dei processi concernenti le relazioni con i clienti nell’ambito della fornitura di prestazioni relative alle tecnologie dell’informazione e della comunicazione.[^55]
+- c. l’Ufficio federale dell’informatica e della telecomunicazione: per l’esecuzione dei processi concernenti le relazioni con i clienti nell’ambito della fornitura di prestazioni relative alle tecnologie dell’informazione e della comunicazione.[^56]
 
 <sup>2</sup>
 
-Il trattamento di dati personali serve ad adempiere i compiti previsti dalla presente ordinanza, dall’ordinanza del 24 ottobre 2012[^56] concernente l’organizzazione degli acquisti pubblici dell’Amministrazione federale, dall’ordinanza del 5 dicembre 2008[^57] sulla gestione immobiliare e la logistica della Confederazione e dall’ordinanza del 17 febbraio 2010[^58] sull’organizzazione del Dipartimento federale delle finanze, in particolare:[^59]
+Il trattamento di dati personali serve ad adempiere i compiti previsti dalla presente ordinanza, dall’ordinanza del 24 ottobre 2012[^57] concernente l’organizzazione degli acquisti pubblici dell’Amministrazione federale, dall’ordinanza del 5 dicembre 2008[^58] sulla gestione immobiliare e la logistica della Confederazione e dall’ordinanza del 17 febbraio 2010[^59] sull’organizzazione del Dipartimento federale delle finanze, in particolare:[^60]
 
 - a. l’allestimento del consuntivo e la gestione globale delle finanze della Confederazione;
 - b. la tenuta della contabilità e l’esecuzione del traffico dei pagamenti e dell’incasso;
@@ -546,7 +546,7 @@ Il trattamento di dati personali serve ad adempiere i compiti previsti dalla pre
 - d. l’approvvigionamento di base di prodotti standard e articoli d’assortimento;
 - e. la diffusione delle pubblicazioni federali e degli stampati;
 - f. l’allestimento e la pubblicazione di dati federali;
-- g.[^60] l’esecuzione di processi concernenti le relazioni con i clienti.
+- g.[^61] l’esecuzione di processi concernenti le relazioni con i clienti.
 
 ###### Art. 43 Categorie di dati
 
@@ -562,9 +562,9 @@ Ai fini dell’adempimento dei compiti possono essere trattati i seguenti dati p
 - f. le indicazioni sull’approvvigionamento di base di prodotti standard e articoli d’assortimento;
 - g. le indicazioni sulla diffusione delle pubblicazioni federali e degli stampati;
 - h. le indicazioni sull’allestimento e sulla pubblicazione di dati federali;
-- i.[^61] le indicazioni sull’esecuzione di processi concernenti le relazioni con i clienti.
+- i.[^62] le indicazioni sull’esecuzione di processi concernenti le relazioni con i clienti.
 
-<sup>2</sup> I dati personali degli impiegati dell’Amministrazione federale possono essere ottenuti dal sistema d’informazione per la gestione dei dati del personale (art. 27 della legge del 24 marzo 2000[^62] sul personale federale) o dall’archivio centralizzato delle identità (art. 13 dell’ordinanza del 19 ottobre 2016[^63] sui sistemi di gestione delle identità e sui servizi di elenchi della Confederazione).[^64]
+<sup>2</sup> I dati personali degli impiegati dell’Amministrazione federale possono essere ottenuti dal sistema d’informazione per la gestione dei dati del personale (art. 27 della legge del 24 marzo 2000[^63] sul personale federale) o dall’archivio centralizzato delle identità (art. 13 dell’ordinanza del 19 ottobre 2016[^64] sui sistemi di gestione delle identità e sui servizi di elenchi della Confederazione).[^65]
 
 ###### Art. 44 Unità amministrative che trattano i dati
 
@@ -575,7 +575,7 @@ Tutte le unità amministrative della Confederazione:
 
 ###### Art. 45 Sicurezza dei dati
 
-<sup>1</sup> L’Amministrazione delle finanze, l’Ufficio federale delle costruzioni e della logistica e l’Ufficio federale dell’informatica e della telecomunicazione sono responsabili, ognuno nel proprio ambito, della sicurezza dei sistemi d’informazione.[^65]
+<sup>1</sup> L’Amministrazione delle finanze, l’Ufficio federale delle costruzioni e della logistica e l’Ufficio federale dell’informatica e della telecomunicazione sono responsabili, ognuno nel proprio ambito, della sicurezza dei sistemi d’informazione.[^66]
 
 <sup>2</sup> Tutte le unità amministrative della Confederazione sono responsabili della protezione dei dati.
 
@@ -593,7 +593,7 @@ Tutte le unità amministrative della Confederazione:
 
 <sup>1</sup> La comunicazione dei dati personali di cui all’articolo 43 avviene nella misura in cui è necessaria all’esecuzione del traffico dei pagamenti e dell’incasso secondo la presente ordinanza.
 
-<sup>2</sup> Per il resto, per la comunicazione dei dati degli impiegati dell’Amministrazione federale ad altri sistemi d’informazione si applicano le condizioni di cui all’articolo 34 dell’ordinanza del 22 novembre 2017<sup>[^66]</sup> sulla protezione dei dati personali del personale federale.[^67]
+<sup>2</sup> Per il resto, per la comunicazione dei dati degli impiegati dell’Amministrazione federale ad altri sistemi d’informazione si applicano le condizioni di cui all’articolo 34 dell’ordinanza del 22 novembre 2017<sup>[^67]</sup> sulla protezione dei dati personali del personale federale.[^68]
 
 ###### Art. 48
 
@@ -633,7 +633,7 @@ L’Amministrazione delle finanze emana istruzioni in merito:
 - a. alla conclusione di contratti assicurativi in casi speciali;
 - b. all’assunzione contrattuale della responsabilità per danni causati da terzi;
 - c. all’indennizzo volontario per danni materiali subiti dagli agenti federali nell’ambito dell’esercizio delle loro funzioni;
-- d.[^68] alla liquidazione finanziaria dei danni alle persone, dei danni materiali e dei danni patrimoniali.
+- d.[^69] alla liquidazione finanziaria dei danni alle persone, dei danni materiali e dei danni patrimoniali.
 
 <sup>4</sup> L’Amministrazione delle finanze coordina il rapporto da presentare al Consiglio federale.
 
@@ -649,17 +649,19 @@ L’Amministrazione delle finanze emana istruzioni in merito:
 
 <sup>2</sup> L’Amministrazione delle finanze disciplina i dettagli mediante istruzioni.
 
-###### Art. 52a[^69]
+###### Art. 52a[^70]
 
 # Capitolo 4: Presentazione dei conti
 
 ## Sezione 1: Norme di riferimento e principi
 
-###### Art. 53[^70] Norme di riferimento (art. 10 e 48 LFC)
+###### Art. 53[^71] Norme di riferimento (art. 48 LFC)
 
-<sup>1</sup> La presentazione dei conti è retta dagli *International Public Sector Accounting Standards*[^71] (IPSAS).
+<sup>1</sup> I nuovi principi contabili internazionali applicabili al settore pubblico (*International Public Sector Accounting Standards*; IPSAS) o le modifiche degli IPSAS esistenti vanno attuati entro il termine previsto dal comitato IPSAS (*International Public Sector Accounting Standards Board*).
 
-<sup>2</sup> Le deroghe sostanziali agli IPSAS sono disciplinate nell’allegato 2 e motivate nell’allegato del conto annuale.
+<sup>2</sup> In via eccezionale, l’AFF può posticipare l’attuazione di due anni al massimo se i lavori preparatori per l’attuazione interni all’Amministrazione federale richiedono più tempo o se risulta appropriato attuare congiuntamente diverse modifiche degli IPSAS.
+
+<sup>3</sup> Le deroghe agli IPSAS sono motivate nell’allegato del conto annuale. Le deroghe sostanziali agli IPSAS sono inserite nell’allegato 2 nel quadro della prossima modifica della presente ordinanza, ma al più tardi due anni dopo il termine previsto dal comitato IPSAS.
 
 ###### Art. 54[^72]
 
@@ -944,109 +946,110 @@ Allegato 2
 | 18 | Presentazione delle informazioni per segmento | 18 | Si rinuncia a fornire una presentazione delle informazioni per segmento. Nel commento al conto annuale le uscite sono esposte per settori di compiti. L’esposizione è tuttavia effettuata nell’ottica del finanziamento e non nell’ottica dei risultati e non fornisce indicazioni sui valori di bilancio. |
 | 23 | Reddito derivante da operazioni non commerciali | 23.1 | I ricavi dell’imposta federale diretta sono contabilizzati secondo il principio che considera il momento in cui sorge il credito e non secondo il principio della conformità temporale. Per ragioni amministrative, i ricavi sono registrati un mese dopo che i Cantoni hanno emesso la fattura al contribuente. |
 |  |  | 23.2 | I ricavi dell’imposta sul valore aggiunto e della tassa sul traffico pesante commisurata alle prestazioni (TTPCP) sono contabilizzati con un differimento di un trimestre. |
+| 43 | Leasing | 43 | Lo standard non viene applicato. Di conseguenza, nel quadro di operazioni di leasing i diritti d’uso e le obbligazioni derivanti dal contratto di leasing non sono iscritti a bilancio. Per contro, al momento della scadenza le uscite sono addebitate al conto economico. |
 
 Allegato 3
 
 [^1]: RS 611.0
-[^2]: Nuovo testo giusta il n. I dell’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello contabile e del Nuovo modello di gestione dell’Amministrazione federale), in vigore dal 1° gen. 2016 (RU 2015 4019).
-[^3]: Introdotta dall’all. 2 n. II 68 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^4]: Nuovo testo giusta il n. I dell’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello contabile e del Nuovo modello di gestione dell’Amministrazione federale), in vigore dal 1° gen. 2016 (RU 2015 4019).
+[^2]: Nuovo testo giusta la cifra I dell’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello contabile e del Nuovo modello di gestione dell’Amministrazione federale), in vigore dal 1° gen. 2016 (RU 2015 4019).
+[^3]: Introdotta dall’all. 2 cifra II n. 68 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^4]: Nuovo testo giusta la cifra I dell’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello contabile e del Nuovo modello di gestione dell’Amministrazione federale), in vigore dal 1° gen. 2016 (RU 2015 4019).
 [^5]: RS 171.10
-[^6]: Nuovo testo giusta l’all. 2 n. II 68 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^6]: Nuovo testo giusta l’all. 2 cifra II n. 68 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
 [^7]: Abrogata dall’art. 39 n. 2 dell’O del 5 dic. 2014 sulle finanze e sulla contabilità nel settore dei PF, con effetto dal 1° gen. 2015 (RU 2014 4579).
-[^8]: Abrogata dall’all. 2 n. II 6 dell’O del 15 set. 2017 sull’alcol, con effetto dal 1° gen. 2018 (RU 2017 5161).
-[^9]: Nuovo testo giusta il n. I dell’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello contabile e del Nuovo modello di gestione dell’Amministrazione federale), in vigore dal 1° gen. 2016 (RU 2015 4019).
-[^10]: Introdotta dal n. I dell’O del 5 dic. 2008 (RU 2008 6455). Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6747).
-[^11]: Abrogato dal n. I dell’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello contabile e del Nuovo modello di gestione dell’Amministrazione federale), con effetto dal 1° gen. 2016 (RU 2015 4019).
-[^12]: Nuovo testo giusta il n. I dell’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello contabile e del Nuovo modello di gestione dell’Amministrazione federale), in vigore dal 1° gen. 2016 (RU 2015 4019).
-[^13]: Nuovo testo giusta il n. I dell’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello contabile e del Nuovo modello di gestione dell’Amministrazione federale), in vigore dal 1° gen. 2016 (RU 2015 4019).
+[^8]: Abrogata dall’all. 2 cifra II n. 6 dell’O del 15 set. 2017 sull’alcol, con effetto dal 1° gen. 2018 (RU 2017 5161).
+[^9]: Nuovo testo giusta la cifra I dell’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello contabile e del Nuovo modello di gestione dell’Amministrazione federale), in vigore dal 1° gen. 2016 (RU 2015 4019).
+[^10]: Introdotta dalla cifra I dell’O del 5 dic. 2008 (RU 2008 6455). Nuovo testo giusta la cifra I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6747).
+[^11]: Abrogato dalla cifra I dell’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello contabile e del Nuovo modello di gestione dell’Amministrazione federale), con effetto dal 1° gen. 2016 (RU 2015 4019).
+[^12]: Nuovo testo giusta la cifra I dell’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello contabile e del Nuovo modello di gestione dell’Amministrazione federale), in vigore dal 1° gen. 2016 (RU 2015 4019).
+[^13]: Nuovo testo giusta la cifra I dell’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello contabile e del Nuovo modello di gestione dell’Amministrazione federale), in vigore dal 1° gen. 2016 (RU 2015 4019).
 [^14]: RS 171.10
-[^15]: Nuovo testo giusta il n. I dell’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello contabile e del Nuovo modello di gestione dell’Amministrazione federale), in vigore dal 1° gen. 2016 (RU 2015 4019).
-[^16]: Abrogati dal n. I dell’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello contabile e del Nuovo modello di gestione dell’Amministrazione federale), con effetto dal 1° gen. 2016 (RU 2015 4019).
-[^17]: Nuovo testo giusta il n. I dell’O del 10 nov. 2021, in vigore dal 1° gen 2022 (RU 2021 807).
-[^18]: Nuovo testo giusta il n. I dell’O del 10 nov. 2021, in vigore dal 1° gen 2022 (RU 2021 807).
-[^19]: Introdotto dal n. I dell’O del 10 nov. 2021, in vigore dal 1° gen 2022 (RU 2021 807).
+[^15]: Nuovo testo giusta la cifra I dell’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello contabile e del Nuovo modello di gestione dell’Amministrazione federale), in vigore dal 1° gen. 2016 (RU 2015 4019).
+[^16]: Abrogati dalla cifra I dell’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello contabile e del Nuovo modello di gestione dell’Amministrazione federale), con effetto dal 1° gen. 2016 (RU 2015 4019).
+[^17]: Nuovo testo giusta la cifra I dell’O del 10 nov. 2021, in vigore dal 1° gen 2022 (RU 2021 807).
+[^18]: Nuovo testo giusta la cifra I dell’O del 10 nov. 2021, in vigore dal 1° gen 2022 (RU 2021 807).
+[^19]: Introdotto dalla cifra I dell’O del 10 nov. 2021, in vigore dal 1° gen 2022 (RU 2021 807).
 [^20]: RS 611.051
-[^21]: Nuovo testo giusta il n. I dell’O del 10 nov. 2021, in vigore dal 1° gen 2022 (RU 2021 807).
-[^22]: Nuovo testo giusta il n. I dell’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello contabile e del Nuovo modello di gestione dell’Amministrazione federale), in vigore dal 1° gen. 2016 (RU 2015 4019).
-[^23]: Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6747).
-[^24]: Abrogato dal n. I dell’O dell’11 mar. 2011, con effetto dal 1° mag. 2011 (RU 2011 1387)
-[^25]: Nuovo testo giusta l’all. n. 16 dell’O del 25 nov. 2020 sulla trasformazione digitale e l’informatica, in vigore dal 1° gen. 2021 (RU 2020 5871).
-[^26]: Nuovo testo giusta il n. I dell’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello contabile e del Nuovo modello di gestione dell’Amministrazione federale), in vigore dal 1° gen. 2016 (RU 2015 4019).
-[^27]: Nuovo testo giusta il n. I dell’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello contabile e del Nuovo modello di gestione dell’Amministrazione federale), in vigore dal 1° gen. 2016 (RU 2015 4019).
-[^28]: Introdotto dal n. I dell’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello contabile e del Nuovo modello di gestione dell’Amministrazione federale), in vigore dal 1° gen. 2016 (RU 2015 4019).
-[^29]: Nuovo testo giusta il n. I dell’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello contabile e del Nuovo modello di gestione dell’Amministrazione federale), in vigore dal 1° gen. 2016 (RU 2015 4019).
-[^30]: Nuovo testo giusta il n. I dell’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello contabile e del Nuovo modello di gestione dell’Amministrazione federale), in vigore dal 1° gen. 2016 (RU 2015 4019).
-[^31]: Nuovo testo giusta il n. I dell’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello contabile e del Nuovo modello di gestione dell’Amministrazione federale), in vigore dal 1° gen. 2016 (RU 2015 4019).
-[^32]: Introdotto dal n. I dell’O del 5 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6455).
-[^33]: Introdotto dal n. I dell’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello contabile e del Nuovo modello di gestione dell’Amministrazione federale), in vigore dal 1° gen. 2016 (RU 2015 4019).
-[^34]: Nuovo testo giusta l’all. n. 16 dell’O del 25 nov. 2020 sulla trasformazione digitale e l’informatica, in vigore dal 1° gen. 2021 (RU 2020 5871).
-[^35]: Nuovo testo giusta il n. I dell’O del 10 nov. 2021, in vigore dal 1° gen 2022 (RU 2021 807).
-[^36]: Nuovo testo giusta il n. I dell’O dell’11 mar. 2011, in vigore dal 1° mag. 2011 (RU 2011 1387).
-[^37]: Nuovo testo giusta il n. I dell’O del 10 nov. 2021, in vigore dal 1° gen 2022 (RU 2021 807).
-[^38]: Nuovo testo giusta l’all. 2 n. II 68 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^39]: Nuovo testo giusta il n. I dell’O del 10 nov. 2021, in vigore dal 1° gen 2022 (RU 2021 807).
-[^40]: Introdotto dal n. I dell’O del 10 nov. 2021, in vigore dal 1° gen 2022 (RU 2021 807).
-[^41]: Nuovo testo giusta il n. I dell’O dell’11 mar. 2011, in vigore dal 1° mag. 2011 (RU 2011 1387).
-[^42]: Nuovo testo giusta il n. I dell’O del 10 nov. 2021, in vigore dal 1° gen 2022 (RU 2021 807).
-[^43]: Introdotta dal n. I dell’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello contabile e del Nuovo modello di gestione dell’Amministrazione federale), in vigore dal 1° gen. 2016 (RU 2015 4019).
-[^44]: Nuovo testo giusta l’all. n. 16 dell’O del 25 nov. 2020 sulla trasformazione digitale e l’informatica, in vigore dal 1° gen. 2021 (RU 2020 5871).
-[^45]: Abrogata dal n. I dell’O del 10 nov. 2021, con effetto dal 1° gen 2022 (RU 2021 807).
-[^46]: Nuovo testo giusta il n. I dell’O del 10 nov. 2021, in vigore dal 1° gen 2022 (RU 2021 807).
-[^47]: Nuovo testo giusta il n. I dell’O del 10 nov. 2021, in vigore dal 1° gen 2022 (RU 2021 807).
-[^48]: Nuovo testo giusta il n. I dell’O del 10 nov. 2021, in vigore dal 1° gen 2022 (RU 2021 807).
-[^49]: Nuovo testo giusta il n. I dell’O del 10 nov. 2021, in vigore dal 1° gen 2022 (RU 2021 807).
-[^50]: Introdotti dal n. I dell’O del 5 dic. 2008 (RU 2008 6455). Abrogati dal n. I dell’O del 10 nov. 2021, con effetto dal 1° gen 2022 (RU 2021 807).
-[^51]: Abrogato dal n. I dell’O del 10 nov. 2021, con effetto dal 1° gen 2022 (RU 2021 807).
-[^52]: Nuovo testo giusta il n. I dell’O del 10 nov. 2021, in vigore dal 1° gen 2022 (RU 2021 807).
-[^53]: Introdotto dal n. I dell’O del 10 nov. 2021, in vigore dal 1° gen 2022 (RU 2021 807).
-[^54]: Nuovo testo giusta il n. I dell’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello contabile e del Nuovo modello di gestione dell’Amministrazione federale), in vigore dal 1° gen. 2016 (RU 2015 4019).
-[^55]: Nuovo testo giusta l’all. dell’O del 22 nov. 2023 concernente l’impiego di mezzi elettronici per l’adempimento dei compiti delle autorità, in vigore dal 1° gen. 2024 (RU 2023 754).
-[^56]: RS 172.056.15
-[^57]: RS 172.010.21
-[^58]: RS 172.215.1
-[^59]: Nuovo testo giusta l’all. dell’O del 22 nov. 2023 concernente l’impiego di mezzi elettronici per l’adempimento dei compiti delle autorità, in vigore dal 1° gen. 2024 (RU 2023 754).
-[^60]: Introdotta dall’all. dell’O del 22 nov. 2023 concernente l’impiego di mezzi elettronici per l’adempimento dei compiti delle autorità, in vigore dal 1° gen. 2024 (RU 2023 754).
+[^21]: Nuovo testo giusta la cifra I dell’O del 10 nov. 2021, in vigore dal 1° gen 2022 (RU 2021 807).
+[^22]: Nuovo testo giusta la cifra I dell’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello contabile e del Nuovo modello di gestione dell’Amministrazione federale), in vigore dal 1° gen. 2016 (RU 2015 4019).
+[^23]: Nuovo testo giusta la cifra I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6747).
+[^24]: Abrogato dalla cifra I dell’O dell’11 mar. 2011, con effetto dal 1° mag. 2011 (RU 2011 1387).
+[^25]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° mag. 2025. Di detta mod. è tenuto conto in tutto il presente testo.
+[^26]: Nuovo testo giusta l’all. n. 16 dell’O del 25 nov. 2020 sulla trasformazione digitale e l’informatica, in vigore dal 1° gen. 2021 (RU 2020 5871).
+[^27]: Nuovo testo giusta la cifra I dell’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello contabile e del Nuovo modello di gestione dell’Amministrazione federale), in vigore dal 1° gen. 2016 (RU 2015 4019).
+[^28]: Nuovo testo giusta la cifra I dell’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello contabile e del Nuovo modello di gestione dell’Amministrazione federale), in vigore dal 1° gen. 2016 (RU 2015 4019).
+[^29]: Introdotto dalla cifra I dell’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello contabile e del Nuovo modello di gestione dell’Amministrazione federale), in vigore dal 1° gen. 2016 (RU 2015 4019).
+[^30]: Nuovo testo giusta la cifra I dell’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello contabile e del Nuovo modello di gestione dell’Amministrazione federale), in vigore dal 1° gen. 2016 (RU 2015 4019).
+[^31]: Nuovo testo giusta la cifra I dell’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello contabile e del Nuovo modello di gestione dell’Amministrazione federale), in vigore dal 1° gen. 2016 (RU 2015 4019).
+[^32]: Nuovo testo giusta la cifra I dell’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello contabile e del Nuovo modello di gestione dell’Amministrazione federale), in vigore dal 1° gen. 2016 (RU 2015 4019).
+[^33]: Introdotto dalla cifra I dell’O del 5 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6455).
+[^34]: Introdotto dalla cifra I dell’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello contabile e del Nuovo modello di gestione dell’Amministrazione federale), in vigore dal 1° gen. 2016 (RU 2015 4019).
+[^35]: Nuovo testo giusta l’all. n. 16 dell’O del 25 nov. 2020 sulla trasformazione digitale e l’informatica, in vigore dal 1° gen. 2021 (RU 2020 5871).
+[^36]: Nuovo testo giusta la cifra I dell’O del 10 nov. 2021, in vigore dal 1° gen 2022 (RU 2021 807).
+[^37]: Nuovo testo giusta la cifra I dell’O dell’11 mar. 2011, in vigore dal 1° mag. 2011 (RU 2011 1387).
+[^38]: Nuovo testo giusta la cifra I dell’O del 10 nov. 2021, in vigore dal 1° gen 2022 (RU 2021 807).
+[^39]: Nuovo testo giusta l’all. 2 cifra II n. 68 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^40]: Nuovo testo giusta la cifra I dell’O del 10 nov. 2021, in vigore dal 1° gen 2022 (RU 2021 807).
+[^41]: Introdotto dalla cifra I dell’O del 10 nov. 2021, in vigore dal 1° gen 2022 (RU 2021 807).
+[^42]: Nuovo testo giusta la cifra I dell’O dell’11 mar. 2011, in vigore dal 1° mag. 2011 (RU 2011 1387).
+[^43]: Nuovo testo giusta la cifra I dell’O del 10 nov. 2021, in vigore dal 1° gen 2022 (RU 2021 807).
+[^44]: Introdotta dalla cifra I dell’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello contabile e del Nuovo modello di gestione dell’Amministrazione federale), in vigore dal 1° gen. 2016 (RU 2015 4019).
+[^45]: Nuovo testo giusta l’all. n. 16 dell’O del 25 nov. 2020 sulla trasformazione digitale e l’informatica, in vigore dal 1° gen. 2021 (RU 2020 5871).
+[^46]: Abrogata dalla cifra I dell’O del 10 nov. 2021, con effetto dal 1° gen 2022 (RU 2021 807).
+[^47]: Nuovo testo giusta la cifra I dell’O del 10 nov. 2021, in vigore dal 1° gen 2022 (RU 2021 807).
+[^48]: Nuovo testo giusta la cifra I dell’O del 10 nov. 2021, in vigore dal 1° gen 2022 (RU 2021 807).
+[^49]: Nuovo testo giusta la cifra I dell’O del 10 nov. 2021, in vigore dal 1° gen 2022 (RU 2021 807).
+[^50]: Nuovo testo giusta la cifra I dell’O del 10 nov. 2021, in vigore dal 1° gen 2022 (RU 2021 807).
+[^51]: Introdotti dalla cifra I dell’O del 5 dic. 2008 (RU 2008 6455). Abrogati dalla cifra I dell’O del 10 nov. 2021, con effetto dal 1° gen 2022 (RU 2021 807).
+[^52]: Abrogato dalla cifra I dell’O del 10 nov. 2021, con effetto dal 1° gen 2022 (RU 2021 807).
+[^53]: Nuovo testo giusta la cifra I dell’O del 10 nov. 2021, in vigore dal 1° gen 2022 (RU 2021 807).
+[^54]: Introdotto dalla cifra I dell’O del 10 nov. 2021, in vigore dal 1° gen 2022 (RU 2021 807).
+[^55]: Nuovo testo giusta la cifra I dell’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello contabile e del Nuovo modello di gestione dell’Amministrazione federale), in vigore dal 1° gen. 2016 (RU 2015 4019).
+[^56]: Nuovo testo giusta l’all. dell’O del 22 nov. 2023 concernente l’impiego di mezzi elettronici per l’adempimento dei compiti delle autorità, in vigore dal 1° gen. 2024 (RU 2023 754).
+[^57]: RS 172.056.15
+[^58]: RS 172.010.21
+[^59]: RS 172.215.1
+[^60]: Nuovo testo giusta l’all. dell’O del 22 nov. 2023 concernente l’impiego di mezzi elettronici per l’adempimento dei compiti delle autorità, in vigore dal 1° gen. 2024 (RU 2023 754).
 [^61]: Introdotta dall’all. dell’O del 22 nov. 2023 concernente l’impiego di mezzi elettronici per l’adempimento dei compiti delle autorità, in vigore dal 1° gen. 2024 (RU 2023 754).
-[^62]: RS 172.220.1
-[^63]: RS 172.010.59
-[^64]: Nuovo testo giusta l’all. dell’O del 22 nov. 2023 concernente l’impiego di mezzi elettronici per l’adempimento dei compiti delle autorità, in vigore dal 1° gen. 2024 (RU 2023 754).
+[^62]: Introdotta dall’all. dell’O del 22 nov. 2023 concernente l’impiego di mezzi elettronici per l’adempimento dei compiti delle autorità, in vigore dal 1° gen. 2024 (RU 2023 754).
+[^63]: RS 172.220.1
+[^64]: RS 172.010.59
 [^65]: Nuovo testo giusta l’all. dell’O del 22 nov. 2023 concernente l’impiego di mezzi elettronici per l’adempimento dei compiti delle autorità, in vigore dal 1° gen. 2024 (RU 2023 754).
-[^66]: RS 172.220.111.4
-[^67]: Nuovo testo giusta l’all. 8 n. II 5 dell’O del 22 nov. 2017 sulla protezione dei dati personali del personale federale, in vigore dal 1° gen. 2018 (RU 2017 7271).
-[^68]: Nuovo testo giusta il n. I dell’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello contabile e del Nuovo modello di gestione dell’Amministrazione federale), in vigore dal 1° gen. 2016 (RU 2015 4019).
-[^69]: Introdotto dal n. I dell’O del 5 dic. 2008 (RU 2008 6455). Abrogato dal n. I dell’O del 10 nov. 2021, con effetto dal 1° gen 2022 (RU 2021 807).
-[^70]: Nuovo testo giusta il n. I dell’O del 10 nov. 2021, in vigore dal 1° gen 2022 (RU 2021 807).
-[^71]: www.ifac.org/public-sector
-[^72]: Abrogato dal n. I dell’O del 10 nov. 2021, con effetto dal 1° gen 2022 (RU 2021 807).
-[^73]: Abrogati dal n. I dell’O del 10 nov. 2021, con effetto dal 1° gen 2022 (RU 2021 807).
-[^74]: Nuovo testo giusta il n. I dell’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello contabile e del Nuovo modello di gestione dell’Amministrazione federale), in vigore dal 1° gen. 2016 (RU 2015 4019).
-[^75]: Nuovo testo giusta il n. I dell’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello contabile e del Nuovo modello di gestione dell’Amministrazione federale), in vigore dal 1° gen. 2016 (RU 2015 4019).
-[^76]: Abrogato dal n. I dell’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello contabile e del Nuovo modello di gestione dell’Amministrazione federale), con effetto dal 1° gen. 2016 (RU 2015 4019).
-[^77]: Introdotto dal n. I dell’O del 5 dic. 2008 (RU 2008 6455). Abrogato dal n. I dell’O del 10 nov. 2021, con effetto dal 1° gen 2022 (RU 2021 807).
-[^78]: Introdotto dal n. I dell’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello contabile e del Nuovo modello di gestione dell’Amministrazione federale) (RU 2015 4019). Abrogato dal n. I dell’O del 10 nov. 2021, con effetto dal 1° gen 2022 (RU 2021 807).
-[^79]: Introdotti dal n. I dell’O del 5 dic. 2008 (RU 2008 6455). Abrogati dal n. I dell’O del 10 nov. 2021, con effetto dal 1° gen 2022 (RU 2021 807).
-[^80]: Abrogato dal n. I dell’O del 10 nov. 2021, con effetto dal 1° gen 2022 (RU 2021 807).
-[^81]: Introdotto dal n. I dell’O del 21 mar. 2012 (RU 2012 1599). Abrogato dal n. I dell’O del 10 nov. 2021, con effetto dal 1° gen 2022 (RU 2021 807).
+[^66]: Nuovo testo giusta l’all. dell’O del 22 nov. 2023 concernente l’impiego di mezzi elettronici per l’adempimento dei compiti delle autorità, in vigore dal 1° gen. 2024 (RU 2023 754).
+[^67]: RS 172.220.111.4
+[^68]: Nuovo testo giusta l’all. 8 cifra II n. 5 dell’O del 22 nov. 2017 sulla protezione dei dati personali del personale federale, in vigore dal 1° gen. 2018 (RU 2017 7271).
+[^69]: Nuovo testo giusta la cifra I dell’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello contabile e del Nuovo modello di gestione dell’Amministrazione federale), in vigore dal 1° gen. 2016 (RU 2015 4019).
+[^70]: Introdotto dalla cifra I dell’O del 5 dic. 2008 (RU 2008 6455). Abrogato dalla cifra I dell’O del 10 nov. 2021, con effetto dal 1° gen 2022 (RU 2021 807).
+[^71]: Nuovo testo giusta la cifra I dell’O del 21 mar. 2025, in vigore dal 1° mag. 2025 (RU 2025 207).
+[^72]: Abrogato dalla cifra I dell’O del 10 nov. 2021, con effetto dal 1° gen 2022 (RU 2021 807).
+[^73]: Abrogati dalla cifra I dell’O del 10 nov. 2021, con effetto dal 1° gen 2022 (RU 2021 807).
+[^74]: Nuovo testo giusta la cifra I dell’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello contabile e del Nuovo modello di gestione dell’Amministrazione federale), in vigore dal 1° gen. 2016 (RU 2015 4019).
+[^75]: Nuovo testo giusta la cifra I dell’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello contabile e del Nuovo modello di gestione dell’Amministrazione federale), in vigore dal 1° gen. 2016 (RU 2015 4019).
+[^76]: Abrogato dalla cifra I dell’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello contabile e del Nuovo modello di gestione dell’Amministrazione federale), con effetto dal 1° gen. 2016 (RU 2015 4019).
+[^77]: Introdotto dalla cifra I dell’O del 5 dic. 2008 (RU 2008 6455). Abrogato dalla cifra I dell’O del 10 nov. 2021, con effetto dal 1° gen 2022 (RU 2021 807).
+[^78]: Introdotto dalla cifra I dell’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello contabile e del Nuovo modello di gestione dell’Amministrazione federale) (RU 2015 4019). Abrogato dalla cifra I dell’O del 10 nov. 2021, con effetto dal 1° gen 2022 (RU 2021 807).
+[^79]: Introdotti dalla cifra I dell’O del 5 dic. 2008 (RU 2008 6455). Abrogati dalla cifra I dell’O del 10 nov. 2021, con effetto dal 1° gen 2022 (RU 2021 807).
+[^80]: Abrogato dalla cifra I dell’O del 10 nov. 2021, con effetto dal 1° gen 2022 (RU 2021 807).
+[^81]: Introdotto dalla cifra I dell’O del 21 mar. 2012 (RU 2012 1599). Abrogato dalla cifra I dell’O del 10 nov. 2021, con effetto dal 1° gen 2022 (RU 2021 807).
 [^82]: RS 172.041.1
-[^83]: Introdotto dal n. I dell’O del 5 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6455).
-[^84]: Nuovo testo giusta il n. I dell’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello contabile e del Nuovo modello di gestione dell’Amministrazione federale), in vigore dal 1° gen. 2016 (RU 2015 4019).
-[^85]: Introdotto dal n. I dell’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello contabile e del Nuovo modello di gestione dell’Amministrazione federale), in vigore dal 1° gen. 2016 (RU 2015 4019).
+[^83]: Introdotto dalla cifra I dell’O del 5 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6455).
+[^84]: Nuovo testo giusta la cifra I dell’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello contabile e del Nuovo modello di gestione dell’Amministrazione federale), in vigore dal 1° gen. 2016 (RU 2015 4019).
+[^85]: Introdotto dalla cifra I dell’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello contabile e del Nuovo modello di gestione dell’Amministrazione federale), in vigore dal 1° gen. 2016 (RU 2015 4019).
 [^86]: RS 172.121
-[^87]: Introdotta dal n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6747).
-[^88]: Introdotto dal n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6747).
-[^89]: Introdotto dal n. I dell’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello contabile e del Nuovo modello di gestione dell’Amministrazione federale), in vigore dal 1° gen. 2016 (RU 2015 4019).
-[^90]: Introdotto dal n. I dell’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello contabile e del Nuovo modello di gestione dell’Amministrazione federale), in vigore dal 1° gen. 2016 (RU 2015 4019).
-[^91]: Introdotto dal n. I dell’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello contabile e del Nuovo modello di gestione dell’Amministrazione federale), in vigore dal 1° gen. 2016 (RU 2015 4019).
-[^92]: Introdotta dal n. I dell’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello contabile e del Nuovo modello di gestione dell’Amministrazione federale), in vigore dal 1° gen. 2016 (RU 2015 4019).
-[^93]: Introdotta dal n. I dell’O del 10 nov. 2021, in vigore dal 1° gen 2022 (RU 2021 807).
-[^94]: Nuovo testo giusta il n. I dell’O del 10 nov. 2021, in vigore dal 1° gen 2022 (RU 2021 807).
-[^95]: Abrogata dal n. I dell’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello contabile e del Nuovo modello di gestione dell’Amministrazione federale), con effetto dal 1° gen. 2016 (RU 2015 4019).
-[^96]: Nuovo testo giusta il n. I dell’O del 10 nov. 2021, in vigore dal 1° gen 2022 (RU 2021 807).
-[^97]: Nuovo testo giusta il n. I dell’O del 10 nov. 2021, in vigore dal 1° gen 2022 (RU 2021 807).
-[^98]: Abrogate dal n. I dell’O del 10 nov. 2021, con effetto dal 1° gen 2022 (RU 2021 807).
-[^99]: Introdotta dal n. I dell’O del 5 dic. 2008 (RU 2008 6455). Abrogata dal n. I dell’O del 10 nov. 2021, con effetto dal 1° gen 2022 (RU 2021 807).
-[^100]: Introdotta dal n. I dell’O del 5 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6455).
+[^87]: Introdotta dalla cifra I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6747).
+[^88]: Introdotto dalla cifra I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6747).
+[^89]: Introdotto dalla cifra I dell’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello contabile e del Nuovo modello di gestione dell’Amministrazione federale), in vigore dal 1° gen. 2016 (RU 2015 4019).
+[^90]: Introdotto dalla cifra I dell’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello contabile e del Nuovo modello di gestione dell’Amministrazione federale), in vigore dal 1° gen. 2016 (RU 2015 4019).
+[^91]: Introdotto dalla cifra I dell’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello contabile e del Nuovo modello di gestione dell’Amministrazione federale), in vigore dal 1° gen. 2016 (RU 2015 4019).
+[^92]: Introdotta dalla cifra I dell’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello contabile e del Nuovo modello di gestione dell’Amministrazione federale), in vigore dal 1° gen. 2016 (RU 2015 4019).
+[^93]: Introdotta dalla cifra I dell’O del 10 nov. 2021, in vigore dal 1° gen 2022 (RU 2021 807).
+[^94]: Nuovo testo giusta la cifra I dell’O del 10 nov. 2021, in vigore dal 1° gen 2022 (RU 2021 807).
+[^95]: Abrogata dalla cifra I dell’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello contabile e del Nuovo modello di gestione dell’Amministrazione federale), con effetto dal 1° gen. 2016 (RU 2015 4019).
+[^96]: Nuovo testo giusta la cifra I dell’O del 10 nov. 2021, in vigore dal 1° gen 2022 (RU 2021 807).
+[^97]: Nuovo testo giusta la cifra I dell’O del 10 nov. 2021, in vigore dal 1° gen 2022 (RU 2021 807).
+[^98]: Abrogate dalla cifra I dell’O del 10 nov. 2021, con effetto dal 1° gen 2022 (RU 2021 807).
+[^99]: Introdotta dalla cifra I dell’O del 5 dic. 2008 (RU 2008 6455). Abrogata dalla cifra I dell’O del 10 nov. 2021, con effetto dal 1° gen 2022 (RU 2021 807).
+[^100]: Introdotta dalla cifra I dell’O del 5 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6455).
 [^101]: [RU 1990 996; 1993 820 all. n. 4; 1995 3204; 1996 2243 I 42, 3043; 1999 1167 all. n. 5; 2000 198 art. 32 n. 1; 2001 267 art. 33 n. 2; 2003 537; 2004 4471 art. 15]
 [^102]: La mod. può essere consultata alla RU 2006 1295.
-[^103]: Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6747).
+[^103]: Nuovo testo giusta la cifra I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6747).
