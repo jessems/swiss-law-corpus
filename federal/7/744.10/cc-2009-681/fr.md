@@ -5,18 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/681"
 title: "Loi fédérale du 20 mars 2009 sur les entreprises de transport par route (LEnTR)"
 short: "LEnTR"
 lang: "fr"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/681/20160101/fr/xml/fedlex-data-admin-ch-eli-cc-2009-681-20160101-fr-xml-2.xml"
+version: "2025-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/681/20250501/fr/xml/fedlex-data-admin-ch-eli-cc-2009-681-20250501-fr-xml-1.xml"
 format: "akn"
 ---
 
 744.10
 
-Loi fédérale<br>sur les entreprises de transport par route**<sup>[^1]∗</sup>**
+Loi fédérale<br>sur les entreprises de transport par route[^1]*
 
 (LEnTR)
 
-du 20 mars 2009[^2] (Etat le 1<sup>er</sup> janvier 2016)
+du 20 mars 2009[^2] (État le 1<sup>er</sup> mai 2025)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -24,56 +24,81 @@ vu les art. 63, al. 1, 92 et 95, al. 1, de la Constitution[^3], <br>vu le messag
 
 arrête:
 
-# Section 1 Champ d’application
+# Section 1 Dispositions générales[^6]
 
-###### Art. 1
+###### Art. 1 Objet et droit applicable[^7]
 
 <sup>1</sup> La présente loi régit la licence d’entreprise de transport de voyageurs et de marchandises par route.
 
-<sup>2</sup> Le droit de transporter des voyageurs régulièrement et à titre professionnel, octroyé en vertu des art. 6 à 8 de la loi du 20 mars 2009 sur le transport de voyageurs[^6], est réservé.
+<sup>1bis</sup> Elle régit en outre les mandats des entreprises de transport de marchandises par route.[^8]
 
-# Section 2 Licence d’entreprise de transport par route
+<sup>2</sup> Le droit de transporter des voyageurs régulièrement et à titre professionnel, octroyé en vertu des art. 6 à 8 de la loi du 20 mars 2009 sur le transport de voyageurs[^9], est réservé.
 
-###### Art. 2 Définitions
+###### Art. 2[^10] Définitions
 
-Au sens de la présente loi, on entend par:
+On entend par:
 
-- a. *entreprise de transport de voyageurs par route:* toute entreprise qui transporte, à titre professionnel, des voyageurs au moyen de véhicules automobiles et offre ses services au public en général ou à certaines catégories d’usagers, les véhicules automobiles utilisés étant appropriés et destinés par leur conception et leur équipement au transport du conducteur et de plus de huit personnes; le transport exclusif de voyageurs au moyen de véhicules automobiles à des fins non professionnelles et le transport de ses propres employés par une entreprise ne relevant pas du secteur des transports ne constituent pas une activité au sens de la présente loi;
-- b.[^7] *entreprise de transport de marchandises par route:* toute entreprise dont l’activité consiste à transporter des marchandises à titre professionnel au moyen de camions, de véhicules articulés ou de combinaisons de véhicules dont le poids total inscrit dans le permis de circulation dépasse 3,5 tonnes;
-- c. *véhicule automobile:* tout véhicule visé à l’art. 7, al. 1, de la loi du 19 décembre 1958 sur la circulation routière[^8];
-- d.[^9] *gestionnaire de transport:* toute personne physique qui dirige effectivement et durablement les activités de transport d’une entreprise de transport par route.
+- a. *véhicule automobile:* tout véhicule visé à l’art. 7, al. 1, de la loi du 19 décembre 1958 sur la circulation routière[^11];
+- b. *transport à titre professionnel:* tout transport de voyageurs ou de marchandises pour lequel une entreprise de transport par route perçoit une contrepartie économique;
+- c. *gestionnaire de transport:* toute personne physique qui dirige effectivement et durablement les activités de transport d’une entreprise de transport par route.
+
+# Section 2[^12] Licence d’entreprise de transport par route
 
 ###### Art. 3 Licence
 
-<sup>1</sup> L’activité d’une entreprise de transport de voyageurs et de marchandises par route est subordonnée à l’octroi d’une licence.
+<sup>1</sup> L’activité d’une entreprise de transport par route est subordonnée à l’octroi d’une licence.[^13]
 
-<sup>2</sup> La licence est octroyée par l’Office fédéral des transports (OFT).
+<sup>1bis</sup>
+
+Sont soumises au régime de la licence les entreprises de transport par route qui effectuent à titre professionnel:
+
+- a. des transports de voyageurs proposés au public ou à certains groupes d’usagers, en utilisant des véhicules automobiles appropriés et destinés par leur conception et leur équipement au transport du conducteur et de plus de huit personnes;
+- b. des transports de marchandises, en utilisant des véhicules de livraison, des camions, des véhicules articulés ou des combinaisons de véhicules dont le poids total inscrit dans le permis de circulation dépasse 2,5 tonnes.[^14]
+
+<sup>1ter</sup>
+
+Ne sont pas soumises au régime de la licence les entreprises qui:
+
+- a. transportent exclusivement leurs propres employés dans des véhicules automobiles;
+- b. transportent des marchandises exclusivement pour fournir les prestations qu’elles proposent, lesquelles ne relèvent pas du transport en tant que tel;
+- c. effectuent à titre professionnel des transports de marchandises uniquement sur le territoire suisse, en utilisant exclusivement des véhicules de livraison ou des combinaisons de véhicules dont le poids total inscrit dans le permis de circulation dépasse 2,5 tonnes mais n’excède pas 3,5 tonnes;
+- d. utilisent exclusivement des véhicules dont la vitesse maximale admise ne dépasse pas 40 km/h.[^15]
+
+<sup>2</sup> La licence est octroyée par l’Office fédéral des transports (OFT). Elle est valable cinq ans; elle est personnelle et non transmissible.[^16]
 
 <sup>3</sup> Chaque véhicule de l’entreprise doit être muni en permanence d’une copie certifiée de la licence.
 
-<sup>4</sup> Le Conseil fédéral peut prévoir des exceptions à l’obligation d’admission. Pour ce faire, il tient notamment compte des dispositions de l’accord du 21 juin 1999 entre la Confédération suisse et la Communauté européenne sur le transport de marchandises et de voyageurs par rail et par route[^10] (accord sur les transports terrestres).[^11]
+<sup>4</sup> Le Conseil fédéral peut prévoir des exceptions à l’obligation d’admission. Pour ce faire, il tient notamment compte des dispositions de l’accord du 21 juin 1999 entre la Confédération suisse et la Communauté européenne sur le transport de marchandises et de voyageurs par rail et par route[^17] (accord sur les transports terrestres).[^18]
 
-###### Art. 3a[^12] Transport international de voyageurs et de marchandises
+###### Art. 3a[^19] Transport international de voyageurs et de marchandises
 
-<sup>1</sup> En dehors du champ d’application de l’accord sur les transports terrestres[^13], le Conseil fédéral peut conclure avec des Etats tiers des conventions sur le transport international à titre professionnel de voyageurs et de marchandises, à l’exception du cabotage en Suisse.
+<sup>1</sup>
 
-<sup>2</sup> Dans ces conventions, il peut définir à quelles dispositions de la présente loi les entreprises étrangères de transport par route peuvent déroger.
+En dehors du champ d’application de l’accord sur les transports terrestres[^20] et à l’exception du cabotage en Suisse, le Conseil fédéral peut:
 
-###### Art. 4[^14] Conditions
+- a. conclure avec des États tiers des accords sur le transport international à titre professionnel de voyageurs et de marchandises;
+- b. décider que la Suisse participe au système multilatéral de transport international de marchandises par la route sur la base du Protocole du 17 octobre 1953 relatif à la Conférence européenne des Ministres des transports[^21].
+
+<sup>2</sup> Dans ces accords et dans cette décision, il peut définir à quelles dispositions de la présente loi les entreprises étrangères de transport par route peuvent déroger.
+
+<sup>3</sup> Il peut approuver des modifications des annexes 1, 3 et 4 de l’accord sur les transports terrestres, afin de tenir compte de l’évolution du cadre juridique applicable dans l’Union européenne (UE) à la licence des entreprises de transport de voyageurs et de marchandises par route et afin de mettre en œuvre les réglementations afférentes de manière équivalente en Suisse.
+
+###### Art. 4[^22] Conditions
 
 <sup>1</sup>
 
 Quiconque souhaite obtenir une licence d’entreprise de transport par route doit:
 
 - a. satisfaire aux critères d’honorabilité (art. 5);
-- b. avoir la capacité financière requise (art. 6); et
-- c. avoir la capacité professionnelle requise (art. 7).
+- b. avoir la capacité financière requise (art. 6), et
+- c. avoir la capacité professionnelle requise (art. 7);
+- d.[^23] avoir un siège réel et durable en Suisse*.*
 
 <sup>2</sup>
 
 Pour qu’une entreprise puisse être admise, les conditions visées à l’al. 1, let. a et c doivent être remplies par un gestionnaire de transport:
 
-- a. qui est employé de l’entreprise, ou mandaté par celle-ci; et
+- a. qui est employé de l’entreprise, ou mandaté par celle-ci, et
 - b. qui est domicilié en Suisse ou dont le lieu de travail se trouve en Suisse.
 
 <sup>3</sup> Pour qu’une personne physique puisse être admise, elle doit satisfaire aux conditions visées à l’al. 1 et exercer la fonction de gestionnaire de transport.
@@ -97,17 +122,17 @@ Une personne est réputée honorable lorsqu’au cours des dix dernières année
 
 <sup>2</sup> En outre, aucun motif sérieux ne doit mettre en doute son honorabilité.
 
-<sup>3</sup> Le Conseil fédéral peut préciser les exigences en matière d’honorabilité. Pour ce faire, il tient compte du droit européen applicable au transport de voyageurs et de marchandises.[^15]
+<sup>3</sup> Le Conseil fédéral peut préciser les exigences en matière d’honorabilité. Pour ce faire, il tient compte du droit européen applicable au transport de voyageurs et de marchandises.[^24]
 
 ###### Art. 6 Capacité financière
 
-<sup>1</sup> La capacité financière d’une entreprise est garantie lorsque le capital propre et les réserves totalisent un montant déterminé. Le nombre des véhicules est déterminant pour le calcul de ce montant.
+<sup>1</sup> La capacité financière d’une entreprise est garantie lorsque le capital propre et les réserves totalisent un montant déterminé. Le nombre de véhicules utilisés et leur poids total respectif inscrit dans le permis de circulation sont déterminants pour le calcul de ce montant*.*[^25]
 
 <sup>2</sup> Le Conseil fédéral fixe les montants de base.
 
 ###### Art. 7 Capacité professionnelle
 
-<sup>1</sup> Pour remplir la condition de la capacité professionnelle, le gestionnaire de transport doit réussir un examen portant sur les connaissances requises pour l’exercice de l’activité; un certificat de capacité lui est alors délivré.[^16]
+<sup>1</sup> Pour remplir la condition de la capacité professionnelle, le gestionnaire de transport doit réussir un examen portant sur les connaissances requises pour l’exercice de l’activité; un certificat de capacité lui est alors délivré.[^26]
 
 <sup>2</sup> Le Conseil fédéral désigne l’autorité chargée d’organiser les examens et détermine les matières sur lesquelles ils doivent porter. Il peut confier l’organisation des examens à des associations professionnelles ou à des organismes analogues, placés sous la surveillance de l’office fédéral chargé de la formation professionnelle.
 
@@ -115,7 +140,7 @@ Une personne est réputée honorable lorsqu’au cours des dix dernières année
 
 <sup>4</sup> L’office chargé de la formation professionnelle détermine les certificats de capacité et les diplômes dont les titulaires sont dispensés d’examen dans certaines matières. La dispense s’étend aux matières dont le programme est couvert par le certificat de capacité ou le diplôme.
 
-<sup>5</sup> …[^17]
+<sup>5</sup> …[^27]
 
 <sup>6</sup> Les personnes qui ont réussi un examen professionnel ou un examen professionnel supérieur dans le domaine du trafic routier sont dispensées de l’examen.
 
@@ -123,41 +148,39 @@ Une personne est réputée honorable lorsqu’au cours des dix dernières année
 
 <sup>1</sup> L’OFT vérifie régulièrement, au moins tous les cinq ans, si les entreprises de transports routiers remplissent les conditions d’octroi.
 
-<sup>1bis</sup> Si des indices concrets laissent soupçonner que les conditions d’octroi de la licence ne sont plus remplies, l’OFT en informe l’entreprise de transport par route en lui donnant un délai pour apporter la preuve que les conditions sont remplies. Si ces preuves font défaut, l’entreprise dispose d’un délai de six mois pour se remettre en conformité avec les prescriptions. L’OFT peut proroger ce délai de trois mois au plus si le gestionnaire de transport doit être remplacé pour cause de décès ou de maladie.[^18]
+<sup>1bis</sup> Si des indices concrets laissent soupçonner que les conditions d’octroi de la licence ne sont plus remplies, l’OFT en informe l’entreprise de transport par route en lui donnant un délai pour apporter la preuve que les conditions sont remplies. Si ces preuves font défaut, l’entreprise dispose d’un délai de six mois pour se remettre en conformité avec les prescriptions. L’OFT peut proroger ce délai de trois mois au plus si le gestionnaire de transport doit être remplacé pour cause de décès ou de maladie.[^28]
 
 <sup>2</sup> Il retire ou révoque la licence sans indemnité lorsque l’une des conditions n’est plus remplie ou que l’entreprise a enfreint gravement ou à plusieurs reprises les dispositions régissant le trafic routier.
 
-###### Art. 9[^19] Registre des entreprises de transport par route
+###### Art. 8a[^29] Mandats des entreprises de transport de marchandises par route
 
-<sup>1</sup> L’OFT tient un registre des entreprises de transport de voyageurs et de marchandises par route.
+Les entreprises ne sont pas autorisées à mandater une entreprise de transport de marchandises par route pour un transport à titre professionnel dans les cas suivants:
+
+- a. l’exécution du mandat contrevient aux dispositions de la présente loi, de l’accord sur les transports terrestres[^30], des prescriptions édictées en vertu de celui-ci, ou du chap. II du règlement (CE) n<sup>o</sup> 1072/2009[^31] relatives à l’obligation de détenir une licence ou une attestation de conducteur;
+- b. l’exécution du mandat contrevient aux dispositions de l’accord sur les transports terrestres ou du chap. III du règlement (CE) n<sup>o</sup> 1072/2009 relatives au cabotage.
+
+###### Art. 9[^32] Registre des entreprises de transport par route
+
+<sup>1</sup> L’OFT tient un registre des entreprises de transport par route afin d’évaluer leur honorabilité et de vérifier le respect des dispositions déterminantes pour l’octroi d’une licence. Ce registre se compose d’une partie accessible au public et d’une partie non accessible au public.
 
 <sup>2</sup>
 
-Ce registre comporte:
+La partie accessible au public contient les informations suivantes:
 
 - a. le nom et le siège de l’entreprise;
 - b. le type de licence;
 - c. le nom du gestionnaire de transport;
 - d. le nombre de véhicules.
 
-<sup>3</sup> Le registre est accessible au public.
+<sup>3</sup>
 
-###### Art. 9a[^20] Registre destiné à l’évaluation de l’honorabilité des gestionnaires de transport
+La partie non accessible au public contient les informations suivantes:
 
-<sup>1</sup> L’OFT tient un registre destiné à l’évaluation de l’honorabilité des gestionnaires de transport.
-
-<sup>2</sup>
-
-Il y traite les données suivantes:
-
-- a. les données nécessaires à l’identification de la personne concernée;
-- b. les condamnations pour les actes visés à l’art. 5, al. 1;
-- c. les mesures administratives sanctionnant les actes visés à l’art. 5, al. 1;
-- d. les motifs mettant en doute l’honorabilité visés à l’art. 5, al. 2;
-- e. les constatations effectuées lors d’un examen conformément à l’art. 8, al. 1, selon lesquelles la personne concernée ne satisfait plus aux exigences en matière d’honorabilité;
-- f. le retrait ou la révocation de la licence de l’entreprise de transport par route concernée.
-
-<sup>3</sup> L’OFT fournit sur demande les données visées à l’al. 2, let. a, e et f aux autorités compétentes pour admettre les entreprises de transport par route dans les Etats membres de l’Union européenne et dans les Etats tiers conformément aux accords applicables. Il peut aussi rendre ces données accessibles en ligne.
+- a. les données nécessaires à l’identification des personnes qui doivent satisfaire aux critères d’honorabilité;
+- b. les données sur des poursuites ou sanctions pénales et administratives pour les infractions visées à l’art. 5, al. 1, let. a et b;
+- c. les motifs sérieux de mettre en doute l’honorabilité d’une personne;
+- d. les constatations faites lors de la vérification visée à l’art. 8, al. 1, attestant qu’une personne ne satisfait plus aux critères d’honorabilité;
+- e. le retrait ou la révocation de la licence.
 
 <sup>4</sup> L’OFT détruit les données au bout de dix ans.
 
@@ -165,12 +188,21 @@ Il y traite les données suivantes:
 
 Le Conseil fédéral règle notamment:
 
-- a. les modalités de l’accès en ligne aux données;
-- b. l’exercice, par la personne concernée, du droit d’accès aux données et de rectification de celles-ci;
-- c. les exigences auxquelles doit satisfaire la sécurité des données;
-- d. les délais de suppression et de destruction des données.
+- a. l’exercice du droit d’accès aux données et de rectification de celles-ci par la personne concernée;
+- b. les exigences auxquelles doit satisfaire la sécurité des données;
+- c. les modalités de suppression et de destruction des données.
 
-<sup>6</sup> Le Conseil fédéral peut conclure des traités internationaux sur la communication des données visées à l’al. 3.
+###### Art. 9a[^33] Assistance administrative mutuelle et échange d’informations
+
+<sup>1</sup> Dans le cadre de l’assistance administrative mutuelle, l’OFT indique, sur demande des autorités compétentes des États membres de l’UE ou d’États tiers, si une entreprise de transport par route remplit la condition d’un siège réel et durable en Suisse.
+
+<sup>2</sup> L’échange d’informations avec les États membres de l’UE sur les données visées à l’art. 9, al. 2 et 3, let. a, d et e, s’effectue au moyen du système d’information prévu par le règlement d’exécution (UE) 2016/480[^34].
+
+<sup>3</sup> Le Conseil fédéral peut conclure des traités internationaux d’adhésion à des systèmes d’information servant à la coopération administrative internationale. Il règle les modalités telles que les compétences en matière de coordination nationale et de droits d’accès.
+
+<sup>4</sup> Sur demande d’États tiers, l’OFT fournit les données visées à l’art. 9, al. 2 et 3, let. a, d et e, conformément aux accords applicables dans chaque cas d’espèce. Il peut rendre ces données accessibles au moyen d’une procédure d’accès en ligne.
+
+<sup>5</sup> Le Conseil fédéral peut conclure des traités internationaux sur la fourniture des données visées à l’al. 4. Il règle les modalités de la procédure d’accès en ligne.
 
 ###### Art. 10 Procédure de recours
 
@@ -178,7 +210,7 @@ La procédure de recours est régie par les dispositions générales de la proc�
 
 # Section 3 Dispositions pénales
 
-###### Art. 11[^21] Contraventions
+###### Art. 11[^35] Contraventions
 
 <sup>1</sup> Est puni d’une amende de 100 000 francs au plus quiconque, intentionnellement, effectue une activité relevant d’une entreprise de transport de voyageurs ou de marchandises par route sans disposer d’une licence.
 
@@ -186,62 +218,70 @@ La procédure de recours est régie par les dispositions générales de la proc�
 
 <sup>3</sup> Est puni d’une amende quiconque, intentionnellement ou par négligence, contrevient à la licence.
 
+<sup>3bis</sup> Est puni d’une amende quiconque, intentionnellement ou par négligence, contrevient à l’obligation visée à l’art. 8*a*.[^36]
+
 <sup>4</sup> Le Conseil fédéral peut déclarer punissables les infractions aux dispositions d’exécution.
 
 ###### Art. 12 Compétence et procédure
 
 <sup>1</sup> L’OFT est compétent pour poursuivre et juger les auteurs des infractions aux dispositions de l’art. 11.
 
-<sup>2</sup> La procédure est régie par la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^22].
+<sup>2</sup> La procédure est régie par la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^37].
 
-# Section 4 Dispositions finales[^23]
+# Section 4 Dispositions finales[^38]
 
-###### Art. 12a[^24] Dispositions transitoires de la modification du 26 septembre 2014
+###### Art. 12a[^39] Dispositions transitoires de la modification du 14 juin 2024
 
-<sup>1</sup> Les autorisations d’admission valables lors de l’entrée en vigueur de la modification du 26 septembre 2014 le restent selon l’ancien droit dans la mesure où elles ne font pas l’objet d’un retrait ou d’une révocation selon le nouveau droit.
+<sup>1</sup> Les licences valables au moment de l’entrée en vigueur de la modification du 14 juin 2024 demeurent valables en vertu de l’ancien droit, à moins qu’elles ne soient retirées ou révoquées en vertu du nouveau droit.
 
-<sup>2</sup>
+<sup>2</sup> Pour les véhicules dont le poids total inscrit dans le permis de circulation dépasse 2,5 tonnes mais n’excède pas 3,5 tonnes, les entreprises de transport par route visées à l’art. 3, al. 1<sup>bis</sup>, let. b, qui sont titulaires d’une licence selon l’ancien droit obtiennent une nouvelle licence valable pour la durée résiduelle de la licence existante.
 
-Une fois la présente modification entrée en vigueur, sont considérées comme gestionnaires de transport les personnes physiques qui:
+<sup>3</sup> Jusqu’à l’entrée en vigueur des accords requis pour l’échange d’informations au sens de l’art. 9*a*, al. 2, l’OFT fournit les données aux autorités des États membres de l’UE sur demande. Il peut rendre les données accessibles au moyen d’une procédure d’accès en ligne.
 
-- a. satisfont aux conditions d’octroi de la licence d’entreprise de transport par route fixées à l’art. 4, al. 1, de l’ancien droit[^25];
-- b. en tant que personnes exerçant une fonction dirigeante au sein de l’entreprise, satisfont aux exigences de l’art. 4, al. 2, de l’ancien droit[^26].
-
-<sup>3</sup> Les entreprises de transport par route dont le gestionnaire de transport ne satisfait pas aux exigences visées à l’art. 4, al. 2, doivent annoncer à l’OFT dans l’année qui suit l’entrée en vigueur de la présente modification une personne qui satisfasse à ces exigences.
-
-<sup>4</sup> Une licence n’est pas nécessaire durant les deux ans qui suivent l’entrée en vigueur de la présente modification pour effectuer des transports de marchandises à l’aide de véhicules dont le poids total est situé entre 3,5 et 6 tonnes.
-
-###### Art. 13 Exécution[^27]
+###### Art. 13 Exécution[^40]
 
 Le Conseil fédéral édicte les dispositions d’exécution.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2010[^28]
+Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2010[^41]
 
-[^1]: ∗ Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
+[^1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
 [^2]: Annexe 2 de la loi du 20 mars 2009 sur la réforme des chemins de fer 2 (RO 2009 5597).
 [^3]: RS 101
 [^4]: FF 2005 2269
 [^5]: FF 2007 2517
-[^6]: RS 745.1
-[^7]: Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 3191; FF 2013 6441).
-[^8]: RS 741.01
-[^9]: Introduite par le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 3191; FF 2013 6441).
-[^10]: RS 0.740.72
-[^11]: Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 3191; FF 2013 6441).
-[^12]: Introduit par le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 3191; FF 2013 6441).
-[^13]: RS 0.740.72
-[^14]: Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 3191; FF 2013 6441).
-[^15]: Introduit par le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 3191; FF 2013 6441).
-[^16]: Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 3191; FF 2013 6441).
-[^17]: Abrogé par le ch. I de la LF du 26 sept. 2014, avec effet au 1er janv. 2016 (RO 2015 3191; FF 2013 6441).
-[^18]: Introduit par le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 3191; FF 2013 6441).
-[^19]: Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 3191; FF 2013 6441).
-[^20]: Introduit par le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 3191; FF 2013 6441).
-[^21]: Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 3191; FF 2013 6441).
-[^22]: RS 313.0
-[^23]: Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 3191; FF 2013 6441).
+[^6]: Nouvelle teneur selon le ch. I de la LF du 14 juin 2024, en vigueur depuis le 1er mai 2025 (RO 2025 174; FF 2023 1290).
+[^7]: Introduit par le ch. I de la LF du 14 juin 2024, en vigueur depuis le 1er mai 2025 (RO 2025 174; FF 2023 1290).
+[^8]: Introduit par le ch. I de la LF du 14 juin 2024, en vigueur depuis le 1er mai 2025 (RO 2025 174; FF 2023 1290).
+[^9]: RS 745.1
+[^10]: Nouvelle teneur selon le ch. I de la LF du 14 juin 2024, en vigueur depuis le 1er mai 2025 (RO 2025 174; FF 2023 1290).
+[^11]: RS 741.01
+[^12]: Anciennement avant art. 2.
+[^13]: Nouvelle teneur selon le ch. I de la LF du 14 juin 2024, en vigueur depuis le 1er mai 2025 (RO 2025 174; FF 2023 1290).
+[^14]: Introduit par le ch. I de la LF du 14 juin 2024, en vigueur depuis le 1er mai 2025 (RO 2025 174; FF 2023 1290).
+[^15]: Introduit par le ch. I de la LF du 14 juin 2024, en vigueur depuis le 1er mai 2025 (RO 2025 174; FF 2023 1290).
+[^16]: Phrase introduite par le ch. I de la LF du 14 juin 2024, en vigueur depuis le 1er mai 2025 (RO 2025 174; FF 2023 1290).
+[^17]: RS 0.740.72
+[^18]: Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 3191; FF 2013 6441).
+[^19]: Introduit par le ch. I de la LF du 26 sept. 2014 (RO 2015 3191; FF 2013 6441). Nouvelle teneur selon le ch. I de la LF du 14 juin 2024, en vigueur depuis le 1er mai 2025 (RO 2025 174; FF 2023 1290).
+[^20]: RS 0.740.72
+[^21]: RS 0.740.1
+[^22]: Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 3191; FF 2013 6441).
+[^23]: Introduite par le ch. I de la LF du 14 juin 2024, en vigueur depuis le 1er mai 2025 (RO 2025 174; FF 2023 1290).
 [^24]: Introduit par le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 3191; FF 2013 6441).
-[^25]: RO 2009 5651
-[^26]: RO 2009 5651
-[^27]: Introduit par le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 3191; FF 2013 6441).
-[^28]: ACF du 4 nov. 2009 (RO 2009 5628)
+[^25]: Nouvelle teneur de la phrase selon le ch. I de la LF du 14 juin 2024, en vigueur depuis le 1er mai 2025 (RO 2025 174; FF 2023 1290).
+[^26]: Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 3191; FF 2013 6441).
+[^27]: Abrogé par le ch. I de la LF du 26 sept. 2014, avec effet au 1er janv. 2016 (RO 2015 3191; FF 2013 6441).
+[^28]: Introduit par le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 3191; FF 2013 6441).
+[^29]: Introduit par le ch. I de la LF du 14 juin 2024, en vigueur depuis le 1er mai 2025 (RO 2025 174; FF 2023 1290).
+[^30]: RS 0.740.72
+[^31]: Règlement (CE) no 1072/2009 du Parlement européen et du Conseil du 21 octobre 2009 établissant des règles communes pour l’accès au marché du transport international de marchandises par route, JO L 300 du 14.11.2009, p. 72; modifié en dernier lieu par le règlement (UE) no 2020/1055, JO L 249 du 31.7.2020, p. 17.
+[^32]: Nouvelle teneur selon le ch. I de la LF du 14 juin 2024, en vigueur depuis le 1er mai 2025 (RO 2025 174; FF 2023 1290).
+[^33]: Introduit par le ch. I de la LF du 26 sept. 2014 (RO 2015 3191; FF 2013 6441). Nouvelle teneur selon le ch. I de la LF du 14 juin 2024, en vigueur depuis le 1er mai 2025 (RO 2025 174; FF 2023 1290).
+[^34]: Règlement d’exécution (UE) 2016/480 de la Commission du 1er avril 2016 établissant des règles communes concernant l’interconnexion des registres électroniques nationaux relatifs aux entreprises de transport routier et abrogeant le règlement (UE) no 1213/2010, JO L 87 du 2.4.2016, p. 4; modifié en dernier lieu par le règlement d’exécution (UE) 2017/1440, JO L 206 du 9.8.2017, p. 3.
+[^35]: Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 3191; FF 2013 6441).
+[^36]: Introduit par le ch. I de la LF du 14 juin 2024, en vigueur depuis le 1er mai 2025 (RO 2025 174; FF 2023 1290).
+[^37]: RS 313.0
+[^38]: Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 3191; FF 2013 6441).
+[^39]: Introduit par le ch. I de la LF du 26 sept. 2014 (RO 2015 3191; FF 2013 6441). Nouvelle teneur selon le ch. I de la LF du 14 juin 2024, en vigueur depuis le 1er mai 2025 (RO 2025 174; FF 2023 1290).
+[^40]: Introduit par le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 3191; FF 2013 6441).
+[^41]: ACF du 4 nov. 2009 (RO 2009 5628)
