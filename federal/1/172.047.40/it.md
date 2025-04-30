@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/786"
 title: "Ordinanza del 7 novembre 2007 concernente gli emolumenti dell'Ufficio federale delle strade (Ordinanza sugli emolumenti USTRA, OEmo-USTRA)"
 short: "OEmo-USTRA"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/786/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2007-786-20220101-it-xml-5.xml"
+version: "2025-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/786/20250501/it/xml/fedlex-data-admin-ch-eli-cc-2007-786-20250501-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente gli emolumenti dell’Ufficio federale <br>delle strade
 
 (Ordinanza sugli emolumenti USTRA, OEmo-USTRA)
 
-del 7 novembre 2007 (Stato 1° gennaio 2022)
+del 7 novembre 2007 (Stato 1° maggio 2025)
 
 Il Consiglio federale svizzero,
 
@@ -30,7 +30,7 @@ La presente ordinanza si applica agli emolumenti riscossi per le decisioni e le 
 
 ###### Art. 2 Emolumenti per le approvazioni del tipo
 
-Gli emolumenti per la procedura d’approvazione del tipo di veicoli si basano sull’articolo 32 e sull’appendice 3 dell’ordinanza del 19 giugno 1995[^2] concernente l’approvazione del tipo di veicoli stradali.
+Gli emolumenti per la procedura d’approvazione del tipo di veicoli si basano sull’articolo 32 e sull’allegato 3 dell’ordinanza del 19 giugno 1995[^2] concernente l’approvazione del tipo di veicoli stradali.
 
 ###### Art. 3 Applicabilità dell’ordinanza generale sugli emolumenti
 
@@ -159,24 +159,30 @@ Allegato
 | 5.4 | Esame preliminare di domande di costruzione e di domande per l’autorizzazione di cartelloni pubblicitari nelle aree appartenenti alle strade nazionali, nonché rilascio o diniego dell’approvazione di tale autorizzazione: in base al tempo impiegato |  |
 |  | – fino a 2 ore | gratuito |
 |  | – da 3 ore in poi, per ciascun esame | 150 |
-| 6 | Altre decisioni nell’ambito della legislazione sulla circolazione stradale | fino a 5000 |
+| 6 | Riconoscimento (art. 17*a* cpv. 1 dell’ordinanza del 19 giugno 1995[^20] concernente l’approvazione del tipo di veicoli stradali [OATV]), notifica (art. 17*c*cpv. 2 OATV), revoca del riconoscimento (art. 17*d* cpv. 1 OATV) e verifica della plausibilità dei piani di controllo dei singoli organi (art. 19*a* cpv. 4 OATV) |  |
+| 6.1 | per procedura di riconoscimento | 300 |
+| 6.2 | per procedura di notifica | 200 |
+| 6.3 | per procedura di revoca | 300 |
+| 6.4 | verifica della plausibilità piano di controllo | 500 |
+| 7 | Altre decisioni nell’ambito della legislazione sulla circolazione stradale | fino a 5000 |
 
 [^1]: RS 172.010
 [^2]: RS 741.511
 [^3]: RS 172.041.1
-[^4]: Nuovo testo giusta il n. I dell’O del 30 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6963).
-[^5]: Nuovo testo giusta il n. I dell’O del 30 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4743).
+[^4]: Nuovo testo giusta la cifra I dell’O del 30 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6963).
+[^5]: Nuovo testo giusta la cifra I dell’O del 30 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4743).
 [^6]: RS 451.13
 [^7]: RS 741.57
-[^8]: Nuovo testo giusta il n. I dell’O del 30 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4743).
+[^8]: Nuovo testo giusta la cifra I dell’O del 30 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4743).
 [^9]: RS 172.010.1
-[^10]: Nuovo testo giusta il n. I dell’O del 30 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4743).
+[^10]: Nuovo testo giusta la cifra I dell’O del 30 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4743).
 [^11]: RS 741.58
-[^12]: Introdotto dal n. I dell’O del 30 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4743).
-[^13]: Introdotto dal n. I dell’O del 30 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4743).
-[^14]: Introdotto dal n. I dell’O del 30 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4743).
-[^15]: Introdotto dal n. I dell’O del 30 nov. 2012 (RU 2012 6963). Nuovo testo giusta il n. I dell’O del 30 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4743).
-[^16]: [RU 1995 3991, 1998 1796 art. 1 n. 3, 2002 4212 art. 29 cpv. 2 n. 3, 2003 3369, 2006 1673 4705 n. II 61]
+[^12]: Introdotto dalla cifra I dell’O del 30 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4743).
+[^13]: Introdotto dalla cifra I dell’O del 30 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4743).
+[^14]: Introdotto dalla cifra I dell’O del 30 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4743).
+[^15]: Introdotto dalla cifra I dell’O del 30 nov. 2012 (RU 2012 6963). Nuovo testo giusta la cifra I dell’O del 30 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4743).
+[^16]: [RU 1995 3991; 1998 1796 art. 1 n. 3; 2002 4212 art. 29 cpv. 2 n. 3; 2003 3369; 2006 1673, 4705 cifra II n. 61]
 [^17]: RS 741.11
 [^18]: RS 725.111
 [^19]: RS 725.11
+[^20]: RS 741.511

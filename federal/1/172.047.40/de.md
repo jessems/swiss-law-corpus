@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/786"
 title: "Verordnung vom 7. November 2007 über die Gebühren des Bundesamtes für Strassen (Gebührenverordnung ASTRA, GebV-ASTRA)"
 short: "GebV-ASTRA"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/786/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2007-786-20220101-de-xml-5.xml"
+version: "2025-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/786/20250501/de/xml/fedlex-data-admin-ch-eli-cc-2007-786-20250501-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Gebühren des Bundesamtes für Strassen
 
 (Gebührenverordnung ASTRA, GebV-ASTRA)
 
-vom 7. November 2007 (Stand am 1. Januar 2022)
+vom 7. November 2007 (Stand am 1. Mai 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -159,7 +159,12 @@ Anhang
 | 5.4 | Vorprüfung von Baugesuchen und von Gesuchen für die Bewilligung von Reklamen im Bereich der Nationalstrassen sowie Erteilung oder Verweigerung der Genehmigung für diese Bewilligung: nach Zeitaufwand |  |
 |  | – Aufwand bis 2 Stunden | kostenlos |
 |  | – Aufwand ab 3. Stunde, je | 150 |
-| 6 | Weitere Verfügungen im Bereich des Strassenverkehrsrechts | bis 5000 |
+| 6 | Anerkennung (Art. 17*a* Abs. 1 der Verordnung vom 19. Juni 1995[^20] über die Typengenehmigung von Strassenfahrzeugen [TGV]), Notifizierung (Art. 17*c* Abs. 2 TGV), Aufhebung der Anerkennung (Art. 17*d* Abs. 1 TGV) und Plausibilisierung Prüfkonzept von Prüfstellen (Art. 19*a* Abs. 4 TGV) |  |
+| 6.1 | Pro Anerkennungsverfahren | 300 |
+| 6.2 | Pro Notifizierungsverfahren | 200 |
+| 6.3 | Pro Aufhebungsverfahren | 300 |
+| 6.4 | Plausibilisierung Prüfkonzept | 500 |
+| 7 | Weitere Verfügungen im Bereich des Strassenverkehrsrechts | bis 5000 |
 
 [^1]: SR 172.010
 [^2]: SR 741.511
@@ -176,7 +181,8 @@ Anhang
 [^13]: Eingefügt durch Ziff. I der V vom 30. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4743).
 [^14]: Eingefügt durch Ziff. I der V vom 30. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4743).
 [^15]: Eingefügt durch Ziff. I der V vom 30. Nov. 2012 (AS 2012 6963). Fassung gemäss Ziff. I der V vom 30. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4743).
-[^16]: [AS 1995 3991, 1998 1796 Art. 1 Ziff. 3, 2002 4212 Art. 29 Abs. 2 Ziff. 3, 2003 3369, 2006 1673 4705 Ziff. II 61]
+[^16]: [AS 1995 3991; 1998 1796 Art. 1 Ziff. 3; 2002 4212 Art. 29 Abs. 2 Ziff. 3; 2003 3369; 2006 1673, 4705 Ziff. II 61]
 [^17]: SR 741.11
 [^18]: SR 725.111
 [^19]: SR 725.11
+[^20]: SR 741.511
