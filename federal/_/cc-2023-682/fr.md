@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2023/682"
 title: "Loi fédérale du 17 mars 2023 sur l’utilisation des moyens électroniques pour l’exécution des tâches des autorités (LMETA)"
 short: "LMETA"
 lang: "fr"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/682/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2023-682-20240101-fr-xml-3.xml"
+version: "2025-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/682/20250501/fr/xml/fedlex-data-admin-ch-eli-cc-2023-682-20250501-fr-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Loi fédérale<br>sur l’utilisation de moyens électroniques pour l’exécuti
 
 (LMETA)
 
-du 17 mars 2023 (État le 1<sup>er</sup> janvier 2024)
+du 17 mars 2023 (État le 1<sup>er</sup> mai 2025)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -34,7 +34,7 @@ La présente loi vise à créer les conditions propres:
 
 <sup>1</sup> La présente loi s’applique à l’administration fédérale centrale.
 
-<sup>2</sup> ... [^3]
+<sup>2</sup> Elle s’applique également aux unités de l’administration fédérale décentralisée. Le Conseil fédéral peut prévoir des exceptions.
 
 <sup>3</sup> Les Services du Parlement, les tribunaux fédéraux et le Ministère public de la Confédération peuvent conclure avec le Conseil fédéral une convention en vue de se soumettre à tout ou partie de la présente loi.
 
@@ -124,7 +124,7 @@ Il est possible de déléguer à des organisations de droit public ou de droit p
 
 <sup>3</sup> Le Conseil fédéral peut attribuer des compétences décisionnelles à ces organisations.
 
-<sup>4</sup> Dans le domaine de l’activité administrative auxiliaire, il ne peut déléguer des tâches qu’aux organisations qui ont été créées par une convention au sens de l’art. 4 ou dans lesquelles la Confédération a pris des participations en vertu de l’art. 5. La loi fédérale du 21 juin 2019 sur les marchés publics[^4] ne s’applique pas au choix de l’organisation ou de la personne délégataire.
+<sup>4</sup> Dans le domaine de l’activité administrative auxiliaire, il ne peut déléguer des tâches qu’aux organisations qui ont été créées par une convention au sens de l’art. 4 ou dans lesquelles la Confédération a pris des participations en vertu de l’art. 5. La loi fédérale du 21 juin 2019 sur les marchés publics[^3] ne s’applique pas au choix de l’organisation ou de la personne délégataire.
 
 ###### Art. 9 Logiciels à code source ouvert
 
@@ -156,7 +156,7 @@ Ne sont pas publiées:
 
 <sup>4</sup> Les données sont mises en ligne gratuitement, en temps utile, sous une forme lisible par machine et dans un format ouvert. Elles peuvent être librement réutilisées, sous réserve d’obligations légales spéciales de mentionner la source des données.
 
-<sup>5</sup> L’obligation de publication ne s’applique pas aux données visées à l’al. 1 qui sont archivées conformément à la loi fédérale du 26 juin 1998 sur l’archivage[^5]. Les données archivées qui ont été collectées ou produites dans le cadre de l’exécution de tâches légales, sauvegardées sous une forme électronique et regroupées en registres peuvent, si la situation le justifie, être publiées.
+<sup>5</sup> L’obligation de publication ne s’applique pas aux données visées à l’al. 1 qui sont archivées conformément à la loi fédérale du 26 juin 1998 sur l’archivage[^4]. Les données archivées qui ont été collectées ou produites dans le cadre de l’exécution de tâches légales, sauvegardées sous une forme électronique et regroupées en registres peuvent, si la situation le justifie, être publiées.
 
 <sup>6</sup> Les unités administratives ne sont pas tenues de vérifier l’exactitude, l’exhaustivité, la plausibilité ou toute autre caractéristique des données visées à l’al. 1 au seul motif qu’elles seront publiées.
 
@@ -222,7 +222,7 @@ Il est possible de réaliser un projet pilote si les conditions suivantes sont r
 - f. le cercle des personnes concernées est limité à ce qui est nécessaire pour atteindre les objectifs du projet pilote;
 - g. toutes les personnes concernées par le projet pilote, notamment sous l’angle du traitement des données personnelles, ont donné leur consentement et peuvent le retirer à tout moment.
 
-<sup>2</sup> L’art. 35 de la loi fédérale du 25 septembre 2020 sur la protection des données[^6] est réservé.
+<sup>2</sup> L’art. 35 de la loi fédérale du 25 septembre 2020 sur la protection des données[^5] est réservé.
 
 <sup>3</sup>
 
@@ -275,9 +275,9 @@ La modification d’autres actes est réglée en annexe.
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur[^7]: 1<sup>er</sup> janv. 2024
+Date de l’entrée en vigueur[^6]: 1<sup>er</sup> janv. 2024
 
-Art. 2, al. 2 entre en vigueur ultérieurement.
+Art. 2, al. 2[^7]: 1<sup>er</sup> mai 2025
 
 Annexe
 
@@ -291,9 +291,9 @@ Les actes mentionnés ci-après sont modifiés comme suit:
 
 [^1]: RS 101
 [^2]: FF 2022 804
-[^3]: Pas encore en vigueur.
-[^4]: RS 172.056.1
-[^5]: RS 152.1
-[^6]: RS 235.1
-[^7]: ACF du 22 novembre 2023
+[^3]: RS 172.056.1
+[^4]: RS 152.1
+[^5]: RS 235.1
+[^6]: ACF du 22 novembre 2023
+[^7]: O du 2 avr. 2025 (RO 2025 234)
 [^8]: Les mod. peuvent être consultées au RO 2023 682.

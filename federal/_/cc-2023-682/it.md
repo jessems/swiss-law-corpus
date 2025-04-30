@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2023/682"
 title: "Legge federale del 17 marzo 2023 concernente l’impiego di mezzi elettronici per l’adempimento dei compiti delle autorità (LMeCA)"
 short: "LMeCA"
 lang: "it"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/682/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2023-682-20240101-it-xml-3.xml"
+version: "2025-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/682/20250501/it/xml/fedlex-data-admin-ch-eli-cc-2023-682-20250501-it-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Legge federale<br>concernente l’impiego di mezzi elettronici per l’adempimen
 
 (LMeCA)
 
-del 17 marzo 2023 (Stato 1° gennaio 2024)
+del 17 marzo 2023 (Stato 1° maggio 2025)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -34,7 +34,7 @@ La presente legge si prefigge di creare i presupposti per:
 
 <sup>1</sup> La presente legge si applica all’Amministrazione federale centrale.
 
-<sup>2</sup> ...[^3]
+<sup>2</sup> Si applica anche a unità amministrative dell’Amministrazione federale decentralizzata. Il Consiglio federale può prevedere eccezioni.[^3]
 
 <sup>3</sup> I Servizi del Parlamento, i tribunali della Confederazione e il Ministero pubblico della Confederazione possono assoggettarsi alla presente legge o a parti di essa concludendo una convenzione con il Consiglio federale.
 
@@ -275,7 +275,7 @@ La modifica di altri atti normativi è disciplinata nell’allegato.
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore:[^7] 1° gennaio 2024<br>art. 2 cpv. 2: in un secondo tempo.
+Data dell’entrata in vigore:[^7] 1° gennaio 2024<br>art. 2 cpv. 2:[^8] 1° maggio 2025.
 
 Allegato
 
@@ -283,13 +283,14 @@ Allegato
 
 # Modifica di altri atti normativi
 
-...[^8]
+...[^9]
 
 [^1]: RS 101
 [^2]: FF 2022 804
-[^3]: Non ancora in vigore.
+[^3]: RU 2025 234
 [^4]: RS 172.056.1
 [^5]: RS 152.1
 [^6]: RS 235.1
 [^7]: DFC del 22 nov. 2023.
-[^8]: Le mod. possono essere consultate alla RU 2023 682.
+[^8]: O del 2 apr. 2025 (RU 2025 234).
+[^9]: Le mod. possono essere consultate alla RU 2023 682.
