@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4031_4031_4031"
 title: "Ordonnance du 19 juin 1995 sur la durée du travail et du repos des conducteurs professionnels de véhicules automobiles (Ordonnance sur les chauffeurs, OTR 1)"
 short: "OTR 1"
 lang: "fr"
-version: "2025-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4031_4031_4031/20250301/fr/xml/fedlex-data-admin-ch-eli-cc-1995-4031_4031_4031-20250301-fr-xml.xml"
+version: "2025-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4031_4031_4031/20250501/fr/xml/fedlex-data-admin-ch-eli-cc-1995-4031_4031_4031-20250501-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur la durée du travail et du repos des conducteurs professionnel
 
 (Ordonnance sur les chauffeurs, OTR 1)
 
-du 19 juin 1995 (État le 1<sup>er</sup> mars 2025)
+du 19 juin 1995 (État le 1<sup>er</sup> mai 2025)
 
 Le Conseil fédéral suisse,
 
@@ -192,24 +192,32 @@ En dérogation à l’al. 2, les deux temps de repos peuvent être réduits à 2
 
 <sup>8</sup> Si deux temps de repos hebdomadaires réduits consécutifs ont été pris conformément à l’al. 7, le temps de repos hebdomadaire normal suivant est précédé d’un temps de repos en guise de compensation de ces deux temps de repos hebdomadaires réduits. Ce temps de repos compensatoire et le temps de repos hebdomadaire normal suivant doivent être pris consécutivement.[^50]
 
-###### Art. 11a[^51] Ajournement du repos hebdomadaire lors de circuits internationaux
+###### Art. 11a[^51] Dispositions particulières pour les circuits
 
 <sup>1</sup>
 
-En dérogation à l’art. 11, al. 3, le conducteur peut repousser le début de son repos hebdomadaire de douze périodes de 24 heures consécutives au maximum à compter de la fin du précédent temps de repos hebdomadaire normal, si:
+En dérogation à l’art. 11, al. 3, le conducteur peut repousser le début de son repos hebdomadaire de douze périodes de 24 heures consécutives au maximum à compter de la fin du précédent temps de repos hebdomadaire normal, si les conditions suivantes sont réunies:
 
-- a. le conducteur effectue un seul circuit de transport international de personnes (art. 8, al. 1, let. f, de l’O du 4 nov. 2009 sur le transport de voyageurs[^52]);
-- b. le transport se déroule dans un autre État que celui où il a commencé durant au moins 24 heures consécutives, et
-- c. le véhicule est équipé d’un tachygraphe numérique.
+- a. le conducteur effectue un seul circuit de transport de personnes (art. 8, al. 1, let. f, de l’ordonnance du 4 novembre 2009 sur le transport de voyageurs, OTV[^52]);
+- b. le véhicule est équipé d’un tachygraphe numérique.
 
 <sup>2</sup> Lors de transports effectués entre 22 h 00 et 6 h 00, la durée de conduite selon l’art. 8, al. 1, est réduite à trois heures, sauf en cas de conduite en équipage.
 
-<sup>3</sup>
+<sup>3</sup> En dérogation à l’art. 8, al. 2, il est possible d’effectuer deux pauses d’au moins 15 minutes chacune lors des circuits; ces pauses doivent être prises de manière à respecter l’art. 8, al. 1.
+
+<sup>4</sup>
 
 Si le conducteur ajourne son repos hebdomadaire, il doit prévoir, après son ajournement:
 
 - a. deux temps de repos hebdomadaire normaux, ou
 - b. un temps de repos hebdomadaire normal et un temps de repos hebdomadaire réduit d’au moins 24 heures; la réduction doit être compensée par une période de repos équivalente prise en bloc dans les trois semaines qui suivent.
+
+<sup>5</sup>
+
+En dérogation à l’art. 9, al. 1, le conducteur peut prendre un temps de repos journalier dans un délai maximal de 25 heures après la fin du temps de repos journalier ou hebdomadaire précédent, pour autant que la durée de conduite pour le jour en question n’excède pas 7 heures et que la sécurité routière ne soit pas compromise, et ce:
+
+- a. une fois lors d’un seul circuit d’une durée d’au moins six périodes consécutives de 24 heures;
+- b. deux fois lors d’un seul circuit d’une durée d’au moins huit périodes consécutives de 24 heures.
 
 ###### Art. 11b[^53] Temps de parcours considéré comme temps de travail
 
@@ -507,6 +515,8 @@ Si le salarié a pris deux temps de repos hebdomadaires réduits consécutifs co
 
 <sup>4</sup> Les salariés ne seront pas rémunérés en fonction des distances parcourues, du volume des marchandises transportées ou d’autres prestations qui sont de nature à compromettre la sécurité routière.
 
+<sup>5</sup> Si le véhicule n’est pas équipé d’un tachygraphe faisant la distinction entre les transports de personnes et les circuits, le conducteur est tenu de prouver, lors d’un contrôle routier effectué durant un trajet à l’étranger, qu’il a fait usage des dérogations prévues à l’art. 11*a* au cours des 56 derniers jours en présentant la feuille de route (art. 41 OTV[^116]) ou une copie de celle-ci sous forme papier ou électronique.[^117]
+
 ###### Art. 18 Obligation de renseigner
 
 <sup>1</sup> L’employeur et les conducteurs fourniront aux autorités d’exécution tous les renseignements nécessaires à l’application de la présente ordonnance et aux contrôles.
@@ -515,25 +525,25 @@ Si le salarié a pris deux temps de repos hebdomadaires réduits consécutifs co
 
 <sup>3</sup>
 
-L’employeur et tout conducteur indépendant conservent pendant trois ans, au siège de l’entreprise:[^116]
+L’employeur et tout conducteur indépendant conservent pendant trois ans, au siège de l’entreprise:[^118]
 
 - a. les disques d’enregistrement du tachygraphe (art. 14);
-- b.[^117] toutes les données déchargées de la mémoire du tachygraphe et de la carte de conducteur et les différentes données de sécurité (art. 16*a*); le délai de conservation court à compter du moment où le jeu de données est déchargé;
-- c.[^118] les feuilles hebdomadaires du livret de travail, les moyens de preuve assimilés et les livrets de travail remplis (art. 15);
-- d.[^119] le registre de la durée du travail, de la conduite et du repos (art. 16);
-- e.[^120] s’il y a lieu, les décisions de dispense (art. 16, al. 6).
+- b.[^119] toutes les données déchargées de la mémoire du tachygraphe et de la carte de conducteur et les différentes données de sécurité (art. 16*a*); le délai de conservation court à compter du moment où le jeu de données est déchargé;
+- c.[^120] les feuilles hebdomadaires du livret de travail, les moyens de preuve assimilés et les livrets de travail remplis (art. 15);
+- d.[^121] le registre de la durée du travail, de la conduite et du repos (art. 16);
+- e.[^122] s’il y a lieu, les décisions de dispense (art. 16, al. 6).
 
-<sup>4</sup> Les succursales qui disposent des véhicules d’une manière autonome doivent conserver ces documents et ces données à leur siège.[^121]
+<sup>4</sup> Les succursales qui disposent des véhicules d’une manière autonome doivent conserver ces documents et ces données à leur siège.[^123]
 
-<sup>5</sup> Sur demande, les documents et les données sont présentés aux autorités d’exécu-tion ou envoyés sous la forme exigée par elles.[^122]
+<sup>5</sup> Sur demande, les documents et les données sont présentés aux autorités d’exécu-tion ou envoyés sous la forme exigée par elles.[^124]
 
-<sup>6</sup> Les renseignements à des fins de statistique ou de recherche se fondent sur les dispositions de la loi fédérale du 25 septembre 2020 sur la protection des données[^123], sur l’ordonnance du 31 août 2022 sur la protection des données[^124] et sur la loi fédérale du 9 octobre 1992 sur la statistique fédérale[^125].[^126]
+<sup>6</sup> Les renseignements à des fins de statistique ou de recherche se fondent sur les dispositions de la loi fédérale du 25 septembre 2020 sur la protection des données[^125], sur l’ordonnance du 31 août 2022 sur la protection des données[^126] et sur la loi fédérale du 9 octobre 1992 sur la statistique fédérale[^127].[^128]
 
 # Section 5 Dispositions spéciales
 
-###### Art. 19[^127] Personnes suivant une formation professionnelle initiale de conducteur de véhicules lourds CFC
+###### Art. 19[^129] Personnes suivant une formation professionnelle initiale de conducteur de véhicules lourds CFC
 
-<sup>1</sup> Les dispositions énoncées au présent alinéa s’appliquent uniquement aux personnes suivant une formation professionnelle initiale de conducteur de véhicules lourds CFC (art. 6, al. 2, OAC[^128]) jusqu’à l’âge de 18 ans révolus. La durée de travail de ces personnes ne peut dépasser neuf heures par jour; le temps consacré aux cours professionnels obligatoires est réputé temps de travail. Le temps de travail doit être compris entre 5 h 00 heures et 22 h 00 heures; les cantons peuvent autoriser des dérogations au profit de la formation professionnelle. Le temps de repos journalier visé à l’art. 9, al. 2, ne peut être raccourci.
+<sup>1</sup> Les dispositions énoncées au présent alinéa s’appliquent uniquement aux personnes suivant une formation professionnelle initiale de conducteur de véhicules lourds CFC (art. 6, al. 2, OAC[^130]) jusqu’à l’âge de 18 ans révolus. La durée de travail de ces personnes ne peut dépasser neuf heures par jour; le temps consacré aux cours professionnels obligatoires est réputé temps de travail. Le temps de travail doit être compris entre 5 h 00 heures et 22 h 00 heures; les cantons peuvent autoriser des dérogations au profit de la formation professionnelle. Le temps de repos journalier visé à l’art. 9, al. 2, ne peut être raccourci.
 
 <sup>2</sup> La personne en formation et l’instructeur sont soumis aux prescriptions en matière de contrôle énoncées à l’art. 15.
 
@@ -545,7 +555,7 @@ Lors des courses d’apprentissage, l’instructeur doit:
 - b. utiliser son propre disque d’enregistrement, ou
 - c. insérer sa carte de conducteur à l’endroit prévu pour le passager dans le tachygraphe numérique.
 
-<sup>4</sup> Les courses d’apprentissage sont comptées comme temps de conduite, aussi bien pour l’instructeur que pour la personne en formation.
+<sup>4</sup> Les courses d’apprentissage sont comptées comme durée de conduite, aussi bien pour l’instructeur que pour la personne en formation.[^131]
 
 ###### Art. 20 Conducteurs à titre accessoire
 
@@ -555,7 +565,7 @@ Lors des courses d’apprentissage, l’instructeur doit:
 
 <sup>3</sup> Pour les conducteurs engagés à titre accessoire et qui, en dehors de cette occupation, n’exercent pas une autre activité lucrative en qualité de salariés, tels les agriculteurs, les étudiants, les ménagères, l’autorité d’exécution fixe un nombre d’heures comme base de la durée du travail dans la mesure où l’exige l’activité qu’ils exercent à titre principal.
 
-###### Art. 20a[^129] Conducteurs engagés pour le service hivernal
+###### Art. 20a[^132] Conducteurs engagés pour le service hivernal
 
 <sup>1</sup>
 
@@ -581,22 +591,22 @@ Dans les cas visés à l’al. 1, les dispositions suivantes s’appliquent:
 
 ###### Art. 21 Dispositions pénales
 
-<sup>1</sup> Quiconque enfreint les dispositions sur la durée du travail, de la conduite, de la disponibilité, des pauses et du repos (art. 5 à 11) sera puni de l’amende.[^130]
+<sup>1</sup> Quiconque enfreint les dispositions sur le temps de travail, la durée de conduite, le temps de disponibilité, les pauses et le temps de repos (art. 5 à 11, 11*a*, al. 2, et 12, al. 1<sup>ter</sup>) sera puni de l’amende.[^133]
 
 <sup>2</sup>
 
-Sera puni de l’amende quiconque enfreint les dispositions sur le contrôle (art. 13 à 18), notamment quiconque:[^131]
+Sera puni de l’amende quiconque enfreint les dispositions sur le contrôle (art. 13 à 18), notamment quiconque:[^134]
 
 - a. ne fait pas usage ou fait un usage incorrect des moyens de contrôle, les manipule incorrectement, ne les utilise pas ou les endommage (art 13);
 - b. fournit à l’autorité compétente en matière de cartes de contrôle des informations fausses ou incomplètes sur sa personne (art. 13*a*à 13*d*);
-- c.[^132] ne maintient pas le tachygraphe en fonction, l’emploie incorrectement, falsifie les enregistrements ou ne fait pas réparer le tachygraphe en temps voulu;
+- c.[^135] ne maintient pas le tachygraphe en fonction, l’emploie incorrectement, falsifie les enregistrements ou ne fait pas réparer le tachygraphe en temps voulu;
 - d. fournit, dans des documents de contrôle et des données électroniques, des informations fausses ou incomplètes, rend plus difficile la lecture des documents et des données, modifie leur contenu ou provoque l’effacement intégral ou partiel des données;
 - e. utilise pour le tachygraphe numérique une carte de tachygraphe défectueuse, falsifiée, non valable, ou n’utilise pas la carte;
 - f. met sa propre carte de tachygraphe à la disposition d’un tiers ou utilise une carte de tachygraphe dont il n’est pas le titulaire;
-- g.[^133] …
-- h. manipule le système global du tachygraphe numérique de telle sorte que ce dernier fournit des données fausses.[^134]
+- g.[^136] …
+- h. manipule le système global du tachygraphe numérique de telle sorte que ce dernier fournit des données fausses.[^137]
 
-<sup>3</sup> Quiconque enfreint les devoirs ou les prescriptions à observer selon les dispositions spéciales (art. 19 à 20*a*) sera puni de l’amende.[^135]
+<sup>3</sup> Quiconque enfreint les devoirs ou les prescriptions à observer selon les dispositions spéciales (art. 19 à 20*a*) sera puni de l’amende.[^138]
 
 <sup>4</sup> L’employeur qui incite un conducteur à commettre un acte punissable en vertu de la présente ordonnance ou qui n’empêche pas, selon ses possibilités, une telle infraction, est passible de la même peine que le conducteur. Le juge pourra atténuer la peine à l’égard du conducteur ou l’exempter de toute peine si les circonstances le justifient.
 
@@ -608,35 +618,35 @@ Sera puni de l’amende quiconque enfreint les dispositions sur le contrôle (ar
 
 # Section 7 Exécution
 
-###### Art. 23[^136] Tâches des cantons
+###### Art. 23[^139] Tâches des cantons
 
-<sup>1</sup> Les cantons exécutent la présente ordonnance et désignent les autorités chargées de l’exécution ainsi que les organes compétents pour délivrer, retirer et déclarer non valables les cartes de contrôle.[^137]
+<sup>1</sup> Les cantons exécutent la présente ordonnance et désignent les autorités chargées de l’exécution ainsi que les organes compétents pour délivrer, retirer et déclarer non valables les cartes de contrôle.[^140]
 
-<sup>2</sup> Le contrôle, sur la route et dans les entreprises, de la durée du travail et du repos est régi par l’ordonnance du 28 mars 2007 sur le contrôle de la circulation routière[^138].[^139]
+<sup>2</sup> Le contrôle, sur la route et dans les entreprises, de la durée du travail et du repos est régi par l’ordonnance du 28 mars 2007 sur le contrôle de la circulation routière[^141].[^142]
 
-<sup>3</sup> …[^140]
+<sup>3</sup> …[^143]
 
 <sup>4</sup> Les autorités d’exécution dressent une liste des entreprises ayant leur siège social ou une succursale dans le canton. Elles tiennent une liste des livrets de travail délivrés à chaque entreprise.
 
 ###### Art. 24 Tâches de la Confédération
 
-<sup>1</sup> Le Département fédéral de l’environnement, des transports, de l’énergie et de la communication[^141] peut édicter des instructions générales pour l’application de la présente ordonnance.
+<sup>1</sup> Le Département fédéral de l’environnement, des transports, de l’énergie et de la communication[^144] peut édicter des instructions générales pour l’application de la présente ordonnance.
 
-<sup>2</sup> L’Office fédéral des routes[^142] peut autoriser dans des cas individuels, pour des raisons impérieuses, des dérogations à certaines dispositions.
+<sup>2</sup> L’Office fédéral des routes[^145] peut autoriser dans des cas individuels, pour des raisons impérieuses, des dérogations à certaines dispositions.
 
-<sup>3</sup> L’Office fédéral des routes détermine la forme et l’aspect des cartes de tachygraphe en accord avec les prescriptions internationales et les diffuse.[^143]
+<sup>3</sup> L’Office fédéral des routes détermine la forme et l’aspect des cartes de tachygraphe en accord avec les prescriptions internationales et les diffuse.[^146]
 
-<sup>4</sup> L’OFDF est compétent pour délivrer, retirer et déclarer non valables les cartes d’atelier.[^144]
+<sup>4</sup> L’OFDF est compétent pour délivrer, retirer et déclarer non valables les cartes d’atelier.[^147]
 
-<sup>5</sup> L’Office fédéral des routes est compétent pour délivrer, retirer et déclarer non valables les cartes de conducteur et les cartes d’entreprises.[^145]
+<sup>5</sup> L’Office fédéral des routes est compétent pour délivrer, retirer et déclarer non valables les cartes de conducteur et les cartes d’entreprises.[^148]
 
-# Section 8 Dispositions transitoires[^146]
+# Section 8 Dispositions transitoires[^149]
 
-###### Art. 25[^147]
+###### Art. 25[^150]
 
 Les cartes de contrôle délivrées avant le 15 mars 2019 conservent leur durée de validité de cinq ans.
 
-###### Art. 26 à 28[^148]
+###### Art. 26 à 28[^151]
 
 # Section 9 Entrée en vigueur
 
@@ -694,7 +704,7 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> octobre 1995.
 [^48]: Nouvelle teneur selon le ch. I de l’O du 17 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 792).
 [^49]: Introduit par le ch. I de l’O du 17 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 792).
 [^50]: Introduit par le ch. I de l’O du 17 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 792).
-[^51]: Introduit par le ch. I de l’O du 30 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 3239).
+[^51]: Introduit par le ch. I de l’O du 30 juin 2010 (RO 2010 3239). Nouvelle teneur selon le ch. I de l’O du 7 mars 2025, en vigueur depuis le 1er mai 2025 (RO 2025 182).
 [^52]: RS 745.11
 [^53]: Introduit par le ch. I de l’O du 30 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 3239).
 [^54]: Introduit par le ch. I de l’O du 30 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 3239).
@@ -759,36 +769,39 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> octobre 1995.
 [^113]: Introduit par le ch. I de l’O du 17 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 792).
 [^114]: Introduit par le ch. I de l’O du 17 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 792).
 [^115]: Introduit par le ch. I de l’O du 21 nov. 2018, en vigueur depuis le 1er fév. 2019 (RO 2019 335).
-[^116]: Nouvelle teneur selon le ch. I de l’O du 29 mars 2006, en vigueur depuis le 1er nov. 2006 (RO 2006 1689).
-[^117]: Nouvelle teneur selon le ch. I de l’O du 29 mars 2006, en vigueur depuis le 1er nov. 2006 (RO 2006 1689).
+[^116]: RS 745.11
+[^117]: Introduit par le ch. I de l’O du 7 mars 2025, en vigueur depuis le 1er mai 2025 (RO 2025 182).
 [^118]: Nouvelle teneur selon le ch. I de l’O du 29 mars 2006, en vigueur depuis le 1er nov. 2006 (RO 2006 1689).
 [^119]: Nouvelle teneur selon le ch. I de l’O du 29 mars 2006, en vigueur depuis le 1er nov. 2006 (RO 2006 1689).
-[^120]: Introduite par le ch. I de l’O du 29 mars 2006, en vigueur depuis le 1er nov. 2006 (RO 2006 1689).
+[^120]: Nouvelle teneur selon le ch. I de l’O du 29 mars 2006, en vigueur depuis le 1er nov. 2006 (RO 2006 1689).
 [^121]: Nouvelle teneur selon le ch. I de l’O du 29 mars 2006, en vigueur depuis le 1er nov. 2006 (RO 2006 1689).
-[^122]: Nouvelle teneur selon le ch. I de l’O du 29 mars 2006, en vigueur depuis le 1er nov. 2006 (RO 2006 1689).
-[^123]: RS 235.1
-[^124]: RS 235.11
-[^125]: RS 431.01
-[^126]: Introduit par le ch. I de l’O du 29 mars 2006 (RO 2006 1689). Nouvelle teneur selon l’annexe 2 ch. II 111 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
-[^127]: Nouvelle teneur selon le ch. I de l’O du 11 fév. 2015, en vigueur depuis le 1er mai 2015 (RO 2015 1089).
-[^128]: RS 741.51
-[^129]: Introduit par le ch. I de l’O du 17 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 792).
-[^130]: Nouvelle teneur selon le ch. I de l’O du 29 juin 2011, en vigueur depuis le 1er oct. 2011 (RO 2011 3905).
-[^131]: Nouvelle teneur selon le ch. I de l’O du 28 mars 2007, en vigueur depuis le 1er juil. 2007 (RO 2007 2191).
-[^132]: Nouvelle teneur selon le ch. I de l’O du 21 nov. 2018, en vigueur depuis le 1er fév. 2019 (RO 2019 335).
-[^133]: Abrogée par le ch. I de l’O du 28 mars 2007, avec effet au 1er janv. 2008 (RO 2007 2191).
-[^134]: Nouvelle teneur selon le ch. I de l’O du 29 mars 2006, en vigueur depuis le 1er nov. 2006 (RO 2006 1689).
-[^135]: Nouvelle teneur selon le ch. I de l’O du 17 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 792).
-[^136]: Nouvelle teneur selon le ch. I de l’O du 29 mars 2006, en vigueur depuis le 1er nov. 2006 (RO 2006 1689).
-[^137]: Nouvelle teneur selon le ch. I de l’O du 29 juin 2011, en vigueur depuis le 1er oct. 2011 (RO 2011 3905).
-[^138]: RS 741.013
-[^139]: Nouvelle teneur selon le ch. I de l’O du 28 mars 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 2191).
-[^140]: Abrogé par le ch. I de l’O du 28 mars 2007, avec effet au 1er janv. 2008 (RO 2007 2191).
-[^141]: Nouvelle expression selon l’art. 1 ch. 21 de l’O du 22 juin 1998, en vigueur depuis le 1er janv. 1998 (RO 1998 1796).
-[^142]: Nouvelle expression selon l’art. 1 ch. 21 de l’O du 22 juin 1998, en vigueur depuis le 1er janv. 1998 (RO 1998 1796).
-[^143]: Introduit par le ch. I de l’O du 29 mars 2006, en vigueur depuis le 1er nov. 2006 (RO 2006 1689).
-[^144]: Introduit par le ch. I de l’O du 29 mars 2006, en vigueur depuis le 1er nov. 2006 (RO 2006 1689). Erratum du 3 aôut 2022 (RO 2022 434).
-[^145]: Introduit par le ch. I de l’O du 29 juin 2011, en vigueur depuis le 1er oct. 2011 (RO 2011 3905).
-[^146]: Nouvelle teneur selon le ch. I de l’O du 30 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 3239).
-[^147]: Nouvelle teneur selon le ch. I de l’O du 21 nov. 2018, en vigueur depuis le 1er fév. 2019 (RO 2019 335).
-[^148]: Abrogés par le ch. I de l’O du 29 mars 2006, avec effet au 1er nov. 2006 (RO 2006 1689).
+[^122]: Introduite par le ch. I de l’O du 29 mars 2006, en vigueur depuis le 1er nov. 2006 (RO 2006 1689).
+[^123]: Nouvelle teneur selon le ch. I de l’O du 29 mars 2006, en vigueur depuis le 1er nov. 2006 (RO 2006 1689).
+[^124]: Nouvelle teneur selon le ch. I de l’O du 29 mars 2006, en vigueur depuis le 1er nov. 2006 (RO 2006 1689).
+[^125]: RS 235.1
+[^126]: RS 235.11
+[^127]: RS 431.01
+[^128]: Introduit par le ch. I de l’O du 29 mars 2006 (RO 2006 1689). Nouvelle teneur selon l’annexe 2 ch. II 111 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^129]: Nouvelle teneur selon le ch. I de l’O du 11 fév. 2015, en vigueur depuis le 1er mai 2015 (RO 2015 1089).
+[^130]: RS 741.51
+[^131]: Nouvelle teneur selon le ch. I de l’O du 7 mars 2025, en vigueur depuis le 1er mai 2025 (RO 2025 182).
+[^132]: Introduit par le ch. I de l’O du 17 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 792).
+[^133]: Nouvelle teneur selon le ch. I de l’O du 7 mars 2025, en vigueur depuis le 1er mai 2025 (RO 2025 182).
+[^134]: Nouvelle teneur selon le ch. I de l’O du 28 mars 2007, en vigueur depuis le 1er juil. 2007 (RO 2007 2191).
+[^135]: Nouvelle teneur selon le ch. I de l’O du 21 nov. 2018, en vigueur depuis le 1er fév. 2019 (RO 2019 335).
+[^136]: Abrogée par le ch. I de l’O du 28 mars 2007, avec effet au 1er janv. 2008 (RO 2007 2191).
+[^137]: Nouvelle teneur selon le ch. I de l’O du 29 mars 2006, en vigueur depuis le 1er nov. 2006 (RO 2006 1689).
+[^138]: Nouvelle teneur selon le ch. I de l’O du 17 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 792).
+[^139]: Nouvelle teneur selon le ch. I de l’O du 29 mars 2006, en vigueur depuis le 1er nov. 2006 (RO 2006 1689).
+[^140]: Nouvelle teneur selon le ch. I de l’O du 29 juin 2011, en vigueur depuis le 1er oct. 2011 (RO 2011 3905).
+[^141]: RS 741.013
+[^142]: Nouvelle teneur selon le ch. I de l’O du 28 mars 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 2191).
+[^143]: Abrogé par le ch. I de l’O du 28 mars 2007, avec effet au 1er janv. 2008 (RO 2007 2191).
+[^144]: Nouvelle expression selon l’art. 1 ch. 21 de l’O du 22 juin 1998, en vigueur depuis le 1er janv. 1998 (RO 1998 1796).
+[^145]: Nouvelle expression selon l’art. 1 ch. 21 de l’O du 22 juin 1998, en vigueur depuis le 1er janv. 1998 (RO 1998 1796).
+[^146]: Introduit par le ch. I de l’O du 29 mars 2006, en vigueur depuis le 1er nov. 2006 (RO 2006 1689).
+[^147]: Introduit par le ch. I de l’O du 29 mars 2006, en vigueur depuis le 1er nov. 2006 (RO 2006 1689). Erratum du 3 aôut 2022 (RO 2022 434).
+[^148]: Introduit par le ch. I de l’O du 29 juin 2011, en vigueur depuis le 1er oct. 2011 (RO 2011 3905).
+[^149]: Nouvelle teneur selon le ch. I de l’O du 30 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 3239).
+[^150]: Nouvelle teneur selon le ch. I de l’O du 21 nov. 2018, en vigueur depuis le 1er fév. 2019 (RO 2019 335).
+[^151]: Abrogés par le ch. I de l’O du 29 mars 2006, avec effet au 1er nov. 2006 (RO 2006 1689).
