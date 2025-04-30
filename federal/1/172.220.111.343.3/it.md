@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/427"
 title: "Ordinanza del DFAE del 20 settembre 2002 concernente l'ordinanza sul personale federale (O-OPers-DFAE)"
 short: "O-OPers-DFAE"
 lang: "it"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/427/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2002-427-20240101-it-xml-6.xml"
+version: "2025-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/427/20250501/it/xml/fedlex-data-admin-ch-eli-cc-2002-427-20250501-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza del DFAE<br>concernente l’ordinanza sul personale federale
 
 (O-OPers–DFAE)
 
-del 20 settembre 2002 (Stato 1° gennaio 2024)
+del 20 settembre 2002 (Stato 1° maggio 2025)
 
 Il Dipartimento federale degli affari esteri (DFAE),<br>d’intesa con il Dipartimento federale delle finanze (DFF),
 
@@ -40,86 +40,86 @@ Gli impiegati del DFAE appartengono ai servizi generali, al personale specializz
 
 - a. carriera diplomatica;
 - b. carriera cooperazione internazionale (CI);
-- c. carriera affari consolari, gestione e finanze.
+- c.[^4] carriera consolare, composta dal personale consolare con funzioni dirigenziali e dal personale consolare specializzato.
 
 ###### Art. 3 Definizioni
 
 Nella presente ordinanza si intende per:
 
-- a*.*[^4] *impiegati soggetti all’obbligo di trasferimento*: impiegati del DFAE assegnati a una delle carriere di cui all’articolo 2, personale specializzato e impiegati soggetti all’obbligo di trasferimento secondo il contratto di lavoro che possono essere trasferiti in ogni momento in un luogo d’impiego all’estero o in un posto di lavoro alla Centrale;
+- a*.*[^5] *impiegati soggetti all’obbligo di trasferimento*: impiegati del DFAE assegnati a una delle carriere di cui all’articolo 2, personale specializzato e impiegati soggetti all’obbligo di trasferimento secondo il contratto di lavoro che possono essere trasferiti in ogni momento in un luogo d’impiego all’estero o in un posto di lavoro alla Centrale;
 - b. *impiegati in servizio all’estero*: impiegati del DFAE o di altri Dipartimenti che sono in servizio all’estero secondo le disposizioni dell’articolo 1 capoversi 1 e 2;
-- b<sup>bis</sup>.[^5] *rappresentanza all’estero:*rappresentanza facente parte della rete esterna della Svizzera, segnatamente un’ambasciata, un consolato generale, una missione, un ufficio esterno, una delegazione, una rappresentanza permanente o un ufficio della Direzione dello sviluppo e della cooperazione (DSC);
-- c.[^6] *luogo d’impiego:*luogo in cui si trova una rappresentanza all’estero o un luogo di servizio equivalente;
-- d.[^7]
+- b<sup>bis</sup>.[^6] *rappresentanza all’estero:*rappresentanza facente parte della rete esterna della Svizzera, segnatamente un’ambasciata, un consolato generale, una missione, un ufficio esterno, una delegazione, una rappresentanza permanente o un ufficio della Direzione dello sviluppo e della cooperazione (DSC);
+- c.[^7] *luogo d’impiego:*luogo in cui si trova una rappresentanza all’estero o un luogo di servizio equivalente;
+- d.[^8]
   *persona di accompagnamento:*
   - 1. coniuge o partner registrato dell’impiegato secondo l’articolo 1 se vive in comunione domestica con l’impiegato,
   - 2. convivente dell’impiegato secondo l’articolo 1 se vive in comunione domestica con l’impiegato e lo segue nel trasferimento, in un impiego o in un impiego temporaneo, sempre che abbia consegnato la dichiarazione di cui all’articolo 116;
-- e. *figlio*: ogni figlio per il quale l’impiegato ha diritto all’assegno familiare[^8] conformemente all’articolo 51 OPers;
-- f.[^9] ...
+- e. *figlio*: ogni figlio per il quale l’impiegato ha diritto all’assegno familiare[^9] conformemente all’articolo 51 OPers;
+- f.[^10] ...
 
 ## Sezione 2: Competenza in materia di decisioni del datore di lavoro
 
-###### Art. 4[^10] Costituzione, modifica e risoluzione del rapporto di lavoro (art. 2 OPers)
+###### Art. 4[^11] Costituzione, modifica e risoluzione del rapporto di lavoro (art. 2 OPers)
 
 Per costituire, modificare e risolvere il rapporto di lavoro sono competenti:
 
-- a.[^11] il DFAE, fatto salvo l’articolo 2 capoverso 1 OPers, per gli impiegati nelle classi di stipendio 32–38 e per gli impiegati di cui all’articolo 2 capoverso 1<sup>bis</sup> OPers;
+- a.[^12] il DFAE, fatto salvo l’articolo 2 capoverso 1 OPers, per gli impiegati nelle classi di stipendio 32–38 e per gli impiegati di cui all’articolo 2 capoverso 1<sup>bis</sup> OPers;
 - b. la Direzione delle risorse (DR), fatto salvo l’articolo 6, per gli impiegati nelle classi di stipendio 1–31.
 
-###### Art. 5[^12]
+###### Art. 5[^13]
 
-###### Art. 6[^13] Trasferimento (art. 2 OPers)
+###### Art. 6[^14] Trasferimento (art. 2 OPers)
 
 In merito al trasferimento di impiegati soggetti all’obbligo di trasferimento decide:
 
 - a. il Consiglio federale per i capimissione;
 - b.
-  il capo del Dipartimento per:[^14]
+  il capo del Dipartimento per:[^15]
   - 1. gli altri impiegati nelle classi di stipendio 32–38,
   - 2. i supplenti dei capimissione,
   - 3. gli impiegati di cui all’articolo 2 capoverso 1<sup>bis</sup> OPers,
-  - 4.[^15] i capi degli uffici di cooperazione della DSC (rappresentanza all’estero della categoria I2 secondo l’allegato 4 parte 1);
+  - 4.[^16] i capi degli uffici di cooperazione della DSC (rappresentanza all’estero della categoria I2 secondo l’allegato 4 parte 1);
 - c.
   il segretario di Stato o la segretaria di Stato, fatta salva la lettera b, per:
   - 1. gli incaricati d’affari,
   - 2. i capi delle rappresentanze consolari;
-- d.[^16] ...
+- d.[^17] ...
 - e. la DR per gli altri impiegati.
 
-###### Art. 7[^17] Autorizzazioni in materia di diritto del personale (art. 2 OPers)
+###### Art. 7[^18] Autorizzazioni in materia di diritto del personale (art. 2 OPers)
 
 <sup>1</sup>
 
 La DR rilascia le autorizzazioni per:
 
-- a. la rinuncia a privilegi e immunità secondo la Convenzione di Vienna del 18 aprile 1961[^18] sulle relazioni diplomatiche o la Convenzione di Vienna del 24 aprile 1963[^19] sulle relazioni consolari;
+- a. la rinuncia a privilegi e immunità secondo la Convenzione di Vienna del 18 aprile 1961[^19] sulle relazioni diplomatiche o la Convenzione di Vienna del 24 aprile 1963[^20] sulle relazioni consolari;
 - b. l’appartenenza a un’associazione con sede all’estero;
-- c.[^20] ...
+- c.[^21] ...
 - d. il conferimento di titoli e insegne cavalleresche di autorità estere;
 - e. le partecipazioni alla direzione di società che perseguono uno scopo lucrativo;
 - f. la deposizione davanti a un organo dell’amministrazione della giustizia nello Stato di residenza.
 
 <sup>2</sup> Le competenze per le altre autorizzazioni si basano sull’articolo 9.
 
-###### Art. 8[^21] Titoli diplomatici e consolari (art. 3 cpv. 2 OPers)
+###### Art. 8[^22] Titoli diplomatici e consolari (art. 3 cpv. 2 OPers)
 
 La DR è competente per il conferimento di titoli diplomatici e consolari in quanto non corrispondano al rango di capomissione.
 
-###### Art. 9 Altre decisioni del datore di lavoro (art. 2 e 98 OPers)[^22]
+###### Art. 9 Altre decisioni del datore di lavoro (art. 2 e 98 OPers)[^23]
 
-Per le decisioni del datore di lavoro non menzionate negli articoli 4–8 sono competenti:[^23]
+Per le decisioni del datore di lavoro non menzionate negli articoli 4–8 sono competenti:[^24]
 
-- a.[^24] il DFAE per le persone di cui all’articolo 2 capoversi 1 e 1<sup>bis</sup> OPers;
-- b.[^25] ...
+- a.[^25] il DFAE per le persone di cui all’articolo 2 capoversi 1 e 1<sup>bis</sup> OPers;
+- b.[^26] ...
 - c. la DR per gli altri impiegati.
 
-# Capitolo 2: Valutazione del personale nelle carriere[^26]
+# Capitolo 2: Valutazione del personale nelle carriere[^27]
 
-###### Art. 10[^27] In generale (art. 15 OPers)
+###### Art. 10[^28] In generale (art. 15 OPers)
 
 La valutazione del personale nelle carriere di cui all’articolo 2 comprende la valutazione delle prestazioni nell’ambito del ciclo di gestione annuale (*Management by Objectives*, MbO) nonché le valutazioni effettuate in vista dello sviluppo professionale all’interno del DFAE, in particolare la valutazione periodica del potenziale e test attitudinali.
 
-###### Art. 11[^28] Concertazione degli obiettivi e valutazione delle prestazioni (art. 15 OPers)
+###### Art. 11[^29] Concertazione degli obiettivi e valutazione delle prestazioni (art. 15 OPers)
 
 <sup>1</sup> I capimissione convengono i loro obiettivi con il capo della divisione competente in seno alla Direzione politica.
 
@@ -131,9 +131,9 @@ La valutazione del personale nelle carriere di cui all’articolo 2 comprende la
 
 <sup>5</sup> Nelle rappresentanze integrate la valutazione delle prestazioni del capomissione è eseguita congiuntamente dalla Direzione politica e dalla DSC ed è sottoscritta da entrambe le direzioni.
 
-###### Art. 12[^29]
+###### Art. 12[^30]
 
-# Capitolo 3:[^30] Costituzione, modifica e risoluzione del rapporto di lavoro
+# Capitolo 3:[^31] Costituzione, modifica e risoluzione del rapporto di lavoro
 
 ## Sezione 1: Condizioni generali di assunzione nelle carriere (art. 23 e 24 OPers)
 
@@ -152,29 +152,55 @@ La persona assunta in una delle carriere di cui all’articolo 2 deve:
 
 ## Sezione 2: Procedura di ammissione I
 
-###### Art. 14[^31] Contenuto della procedura di selezione ed età massima (art. 24 OPers)
+###### Art. 14[^32] Contenuto della procedura di selezione ed età massima (art. 24 OPers)
 
 <sup>1</sup> La procedura di ammissione I è una procedura di selezione in più fasi per l’assunzione in una delle carriere di cui all’articolo 2. Vengono verificati l’idoneità generale nonché il possesso dei requisiti professionali e personali dei candidati.
 
 <sup>2</sup> I candidati alla carriera diplomatica o alla carriera CI devono avere al massimo 30 anni nell’anno della selezione.
 
-<sup>3</sup> Per l’assunzione nella carriera affari consolari, gestione e finanze non vi è alcun limite d’età.
+<sup>3</sup> Per l’assunzione nella carriera consolare non vi è alcun limite d’età.[^33]
 
-###### Art. 15 Ammissione alla formazione (art. 24 OPers)
+###### Art. 15[^34] Condizioni per l’ammissione alla formazione (art. 24 OPers)
 
 <sup>1</sup> Nello stesso anno i candidati possono candidarsi solo per l’ammissione a una delle carriere di cui all’articolo 2.
 
-<sup>2</sup> Oltre alle condizioni di cui all’articolo 13, chi si candida per l’ammissione alla carriera diplomatica o alla carriera CI deve dimostrare di avere ottenuto un diploma di scuola universitaria a livello master o di disporre di una formazione equivalente.
+<sup>2</sup>
 
-<sup>3</sup> Oltre alle condizioni di cui all’articolo 13, chi si candida per l’ammissione alla carriera affari consolari, gestione e finanze deve dimostrare di aver ottenuto un diploma di scuola universitaria a livello bachelor in economia o finanze, di aver superato un esame professionale superiore o di avere un diploma di scuola specializzata superiore in economia, gestione del personale, amministrazione o finanze e contabilità, oppure di disporre di una qualifica equivalente.
+Chi si candida per l’ammissione alla carriera diplomatica o alla carriera CI:
 
-<sup>4</sup> Le candidature che, entro il termine previsto per la loro presentazione, non rispettano tutte le condizioni per un’assunzione nelle carriere (art. 13 cpv. 1 lett. b–d e 2, art. 14 e art. 15 cpv. 1–3 e 7) sono respinte nell’ambito di una preselezione amministrativa.[^32]
+- a. deve soddisfare le condizioni di assunzione di cui all’articolo 13 capoversi 1 lettere b–d e 2;
+- b. non deve aver superato l’età massima di cui all’articolo 14 capoverso 2; e
+- c. deve dimostrare di avere ottenuto un diploma di scuola universitaria a livello master o di disporre di una formazione equivalente.
 
-<sup>5</sup> Dopo la preselezione amministrativa ha luogo una preselezione qualitativa in cui si decide quali candidati sono ammessi agli esami della procedura di ammissione.
+<sup>3</sup>
 
-<sup>6</sup> Sulla base dei risultati degli esami e tenendo conto delle raccomandazioni della commissione di ammissione competente, il capo del Dipartimento decide quali candidati sono ammessi alla formazione.
+Chi si candida per l’ammissione alla carriera consolare:
 
-<sup>7</sup> I candidati non ammessi alla formazione possono ripetere una volta la procedura di ammissione I, se adempiono ancora le condizioni di assunzione e se nell’ambito della procedura di preselezione qualitativa (cpv. 5) vengono nuovamente ammessi agli esami.
+- a. deve soddisfare le condizioni di assunzione di cui all’articolo 13 capoverso 1 lettere b−d; e
+- b.
+  deve dimostrare di disporre di una delle qualifiche seguenti:
+  - 1. in caso di candidatura come membro del personale consolare con funzioni dirigenziali: diploma di scuola universitaria a livello bachelor o formazione equivalente,
+  - 2. in caso di candidatura come membro del personale consolare specializzato: formazione di base commerciale o formazione equivalente.
+
+###### Art. 15a[^35] Ammissione alla formazione (art. 24 OPers)
+
+<sup>1</sup> Nell’ambito di una preselezione amministrativa, la DR respinge le candidature che, entro il termine previsto per la loro presentazione, non rispettano tutte le condizioni di cui agli articoli 15 e 15*a* capoverso 4.
+
+<sup>2</sup>
+
+Nell’ambito di una preselezione qualitativa, in merito all’ammissione agli esami della procedura di ammissione I decide:
+
+- a. la commissione di ammissione competente per quanto concerne la carriera diplomatica, la carriera CI e il personale consolare con funzioni dirigenziali della carriera consolare;
+- b. la DR per quanto concerne il personale consolare specializzato della carriera consolare.
+
+<sup>3</sup>
+
+Sulla base dei risultati degli esami, in merito all’ammissione alla formazione decide:
+
+- a. il capo del Dipartimento per quanto concerne la carriera diplomatica, la carriera CI e il personale consolare con funzioni dirigenziali della carriera consolare; a tal fine tiene conto della raccomandazione della commissione di ammissione competente;
+- b. il direttore della DR per quanto concerne il personale consolare specializzato della carriera consolare.
+
+<sup>4</sup> Chi non è ammesso alla formazione può ripetere una volta la procedura di ammissione I se adempie ancora le condizioni di assunzione di cui all’articolo 15 e se nell’ambito della procedura di preselezione qualitativa viene nuovamente ammesso agli esami.
 
 ###### Art. 16 Formazione (art. 25, 39, 44 e 44a OPers)
 
@@ -182,13 +208,18 @@ La persona assunta in una delle carriere di cui all’articolo 2 deve:
 
 <sup>2</sup> Durante la formazione i candidati di cui al capoverso 1 hanno diritto a un’eventuale compensazione del rincaro e a un eventuale aumento dello stipendio reale, ma non all’evoluzione dello stipendio.
 
-<sup>3</sup> La formazione comprende moduli teorici e moduli pratici. I moduli pratici possono svolgersi, in base al profilo e alle esigenze formative dei candidati, sia alla Centrale sia nella rete esterna.[^33]
+<sup>3</sup> La formazione comprende moduli teorici e moduli pratici. I moduli pratici possono svolgersi, in base al profilo e alle esigenze formative dei candidati, sia alla Centrale sia nella rete esterna.[^36]
 
 <sup>4</sup> Al termine della formazione ha luogo una valutazione finale dei candidati.
 
-###### Art. 17 Assunzione a tempo indeterminato
+###### Art. 17[^37] Assunzione a tempo indeterminato (art. 24 OPers)
 
-<sup>1</sup> La DR decide in merito all’assunzione a tempo indeterminato dei candidati sulla base dei risultati della formazione e della valutazione finale e tenendo conto delle raccomandazioni della commissione di ammissione competente.[^34]
+<sup>1</sup>
+
+In merito a un’assunzione a tempo indeterminato decide:
+
+- a. per quanto concerne i candidati alla carriera diplomatica, alla carriera CI e per il personale consolare con funzioni dirigenziali della carriera consolare: il direttore della DR, con l’accordo del capo del Dipartimento, sulla base dei risultati della formazione e della valutazione finale e tenendo conto della raccomandazione della commissione di ammissione competente;
+- b. per quanto concerne i candidati per il personale consolare specializzato della carriera consolare: il capo del personale del DFAE sulla base dei risultati della valutazione effettuata durante la formazione.
 
 <sup>2</sup> Per la fissazione dello stipendio la durata della formazione (art. 16 cpv. 2) è calcolata come esperienza professionale.
 
@@ -201,7 +232,7 @@ Il contratto di lavoro disciplina in particolare:
 
 ## Sezione 3: Procedura di ammissione II (art. 24 OPers)
 
-###### Art. 19[^35]
+###### Art. 19[^38]
 
 <sup>1</sup> La procedura di ammissione II è una procedura di selezione a cui possono accedere persone che nell’anno della selezione hanno più di 30 anni. Il suo scopo è il reclutamento mirato di ulteriori candidati per la carriera diplomatica e la carriera CI in base alle esigenze di personale e di specializzazioni del DFAE.
 
@@ -211,34 +242,46 @@ Il contratto di lavoro disciplina in particolare:
 
 <sup>4</sup> Il capo del Dipartimento decide in merito all’assunzione dei candidati sulla base dei risultati della procedura di selezione.
 
+## Sezione 3a:[^39] Procedura di mutazione all’interno della carriera consolare
+
+###### Art. 19a
+
+<sup>1</sup>
+
+Gli impiegati che appartengono al personale consolare specializzato della carriera consolare possono candidarsi per una mutazione al fine di passare al personale consolare con funzioni dirigenziali se, oltre alle condizioni di assunzione di cui all’articolo 13 capoverso 1 lettere b−d, soddisfano una delle condizioni seguenti:
+
+- a. dimostrano di avere ottenuto un diploma di scuola universitaria a livello bachelor o di disporre di una formazione equivalente;
+- b.
+  dispongono delle seguenti esperienze comprovate:
+  - 1. sono da almeno cinque anni membri del personale consolare specializzato della carriera consolare,
+  - 2. sono già stati impiegati in un posto relativo al personale consolare con funzioni dirigenziali e possono dimostrare di disporre di almeno una valutazione delle prestazioni per tale impiego.
+
+<sup>2</sup> Vengono verificati l’idoneità generale nonché il possesso dei requisiti professionali e personali per una mutazione dal personale consolare specializzato al personale consolare con funzioni dirigenziali.
+
+<sup>3</sup> Il capo del Dipartimento decide in merito alla mutazione dal personale consolare specializzato al personale consolare con funzioni dirigenziali sulla base dei risultati della verifica e tenendo conto della raccomandazione della commissione di ammissione competente.
+
 ## Sezione 4: Commissioni di ammissione
 
 ###### Art. 20 Nomina e organizzazione
 
 Il Dipartimento nomina una commissione per l’ammissione a ciascuna delle carriere di cui all’articolo 2.
 
-###### Art. 21[^36] Competenza
+###### Art. 21[^40] Raccomandazioni della commissione di ammissione competente
 
-<sup>1</sup> La commissione di ammissione competente effettua la preselezione qualitativa per la procedura di ammissione I (art. 15 cpv. 5).
+<sup>1</sup>
 
-<sup>2</sup>
+Nell’ambito della procedura di ammissione I per la carriera diplomatica, la carriera CI e il personale consolare con funzioni dirigenziali della carriera consolare, la commissione di ammissione competente formula una raccomandazione:
 
-Nell’ambito della procedura di ammissione I formula una raccomandazione:
+- a. all’attenzione del capo del Dipartimento in vista dell’ammissione alla formazione (art. 15*a* cpv. 3 lett. a);
+- b. all’attenzione del direttore della DR in vista di un’assunzione a tempo indeterminato (art. 17 cpv. 1 lett. a).
 
-- a. all’attenzione del capo del Dipartimento in vista dell’ammissione alla formazione (art. 15 cpv. 6);
-- b. all’attenzione della DR in vista di un’assunzione a tempo indeterminato (art. 17 cpv. 1).
+<sup>2</sup> Nell’ambito della procedura di mutazione dal personale consolare specializzato al personale consolare con funzioni dirigenziali, formula una raccomandazione all’attenzione del capo del Dipartimento (art. 19*a* cpv. 3).
 
-## Sezione 5:[^37] Condizioni generali di assunzione come personale specializzato
+## Sezione 5: ...
 
-###### Art. 21a
+###### Art. 21a[^41]
 
-La persona assunta come personale specializzato deve:
-
-- a. essere incensurata;
-- b. avere la cittadinanza svizzera;
-- c. dichiararsi disposta ad adempiere l’obbligo di trasferimento.
-
-# Capitolo 3a:[^38] Indicizzazione dei luoghi d’impiego (art. 114 cpv. 4 OPers)[^39]
+# Capitolo 3a:[^42] Indicizzazione dei luoghi d’impiego (art. 114 cpv. 4 OPers)[^43]
 
 ###### Art. 22
 
@@ -260,13 +303,13 @@ Abrogati
 
 ## Sezione 1: ...
 
-###### Art. 26 a 38[^40]
+###### Art. 26 a 28[^44]
 
-###### Art. 39[^41]
+###### Art. 29[^45]
 
-###### Art. 30 a 33[^42]
+###### Art. 30 a 33[^46]
 
-## Sezione 2:[^43] Stipendio in caso di trasferimento
+## Sezione 2:[^47] Stipendio in caso di trasferimento
 
 ###### Art. 34 Trasferimento in funzioni inquadrate nella classe di stipendio 35 e superiori
 
@@ -282,15 +325,15 @@ Se all’impiegato trasferito è assegnato un posto inquadrato in una classe di 
 
 <sup>4</sup> Durante i periodi previsti dai capoversi 2 e 3 e fintantoché lo stipendio supera l’ammontare giustificato in base alla valutazione della funzione, non è versata la compensazione del rincaro e non è accordato alcun aumento secondo l’articolo 39 OPers.
 
-## Sezione 3: Supplementi speciali per gli impiegati in servizio all’estero[^44]
+## Sezione 3: Supplementi speciali per gli impiegati in servizio all’estero[^48]
 
 ###### Art. 36
 
 <sup>1</sup> La DR, su proposta della rappresentanza estera e d’intesa con la divisione politica competente, può versare un supplemento speciale per compensare gli inconvenienti non compensati in altro modo dovuti al soggiorno necessario per motivi di servizio di impiegati soggetti all’obbligo di trasferimento o in servizio all’estero, persone di accompagnamento e figli in luoghi d’impiego nei quali a seguito di eventi straordinari si devono prendere in considerazione notevoli perdite della qualità della vita o un sostanziale aumento del pericolo per la vita o l’integrità personale.
 
-<sup>2</sup> Il supplemento corrisponde al massimo al valore di 10 punti secondo l’articolo 81. È versato per gli impiegati e per le persone di accompagnamento nella misura del 100 per cento ciascuno e per ogni figlio degli impiegati nella misura del 60 per cento.[^45]
+<sup>2</sup> Il supplemento corrisponde al massimo al valore di 10 punti secondo l’articolo 81. È versato per gli impiegati e per le persone di accompagnamento nella misura del 100 per cento ciascuno e per ogni figlio degli impiegati nella misura del 60 per cento.[^49]
 
-<sup>3</sup> Il supplemento è versato per una durata limitata. La durata del versamento del supplemento viene verificata periodicamente. I dettagli sono disciplinati in un’istruzione.[^46]
+<sup>3</sup> Il supplemento è versato per una durata limitata. La durata del versamento del supplemento viene verificata periodicamente. I dettagli sono disciplinati in un’istruzione.[^50]
 
 ## Sezione 4: Prestazioni sociali agli impiegati in servizio all’estero
 
@@ -301,13 +344,13 @@ Se all’impiegato trasferito è assegnato un posto inquadrato in una classe di 
 In caso di lesioni corporali o invalidità dovuti a un infortunio professionale o di menomazioni dovute a una malattia professionale equiparabile a un infortunio professionale l’interessato ha diritto:
 
 - a. al 100 per cento del guadagno determinante conformemente all’articolo 63 capoverso 2 lettera a OPers per incapacità totale al lavoro fino alla morte;
-- b. alla parte del guadagno determinante corrispondente al grado d’invalidità secondo la legge federale del 20 marzo 1981<sup>[^47]</sup> sull’assicurazione contro gli infortuni (LAINF) in caso di incapacità parziale al lavoro.
+- b. alla parte del guadagno determinante corrispondente al grado d’invalidità secondo la legge federale del 20 marzo 1981<sup>[^51]</sup> sull’assicurazione contro gli infortuni (LAINF) in caso di incapacità parziale al lavoro.
 
 <sup>2</sup> Per pregiudizio delle relazioni personali nei casi di cui al capoverso 1 lettera a, il datore di lavoro può concedere una prestazione a titolo di riparazione morale.
 
 ###### Art. 38 Altre prestazioni (art. 63 OPers)
 
-<sup>1</sup> Il datore di lavoro paga le spese di cura dell’impiegato in servizio all’estero secondo i principi della LAINF[^48] e le spese del rito funebre secondo l’articolo 26 capoverso 4 dell’ordinanza del DFF del 6 dicembre 2001<sup>[^49]</sup> concernente l’ordinanza sul personale federale (O-OPers) se le persone di accompagnamento e i figli che vivono nella stessa economia domestica, nella misura in cui abbiano diritto ad assegni di custodia, subiscono infortuni e malattie ai sensi degli articoli 39 e 40.
+<sup>1</sup> Il datore di lavoro paga le spese di cura dell’impiegato in servizio all’estero secondo i principi della LAINF[^52] e le spese del rito funebre secondo l’articolo 26 capoverso 4 dell’ordinanza del DFF del 6 dicembre 2001<sup>[^53]</sup> concernente l’ordinanza sul personale federale (O-OPers) se le persone di accompagnamento e i figli che vivono nella stessa economia domestica, nella misura in cui abbiano diritto ad assegni di custodia, subiscono infortuni e malattie ai sensi degli articoli 39 e 40.
 
 <sup>2</sup> Per la riduzione o il rifiuto delle prestazioni di cui al capoverso 1, l’articolo 27 O‑OPers si applica per analogia.
 
@@ -332,45 +375,45 @@ Per gli impiegati in servizio all’estero sono considerate malattie professiona
 
 <sup>2</sup> Nei casi di cui al capoverso 1 lettere a e b, il DFAE chiede una perizia del servizio medico dell’Amministrazione generale della Confederazione e decide in merito al nesso causale.
 
-# Capitolo 5: Tempo di lavoro degli impiegati in servizio all’estero[^50]
+# Capitolo 5: Tempo di lavoro degli impiegati in servizio all’estero[^54]
 
-###### Art. 41 a 46[^51]
+###### Art. 41 a 46[^55]
 
-###### Art. 47[^52] Orario settimanale del lavoro (art. 64 OPers)
+###### Art. 47[^56] Orario settimanale del lavoro (art. 64 OPers)
 
 La durata settimanale del lavoro all’estero è, in media, di 40 ore. Per gli impiegati occupati a tempo parziale essa si riduce in funzione del tasso di occupazione.
 
-###### Art. 48[^53] Presenza obbligatoria, orario di lavoro fisso (art. 64 OPers)
+###### Art. 48[^57] Presenza obbligatoria, orario di lavoro fisso (art. 64 OPers)
 
 I capi delle rappresentanze all’estero stabiliscono gli orari di lavoro a scelta e gli orari di lavoro fissi nei loro settori. In casi motivati possono autorizzare deroghe per alcuni impiegati.
 
-###### Art. 49[^54] Servizio di picchetto (art. 13 O-OPers)
+###### Art. 49[^58] Servizio di picchetto (art. 13 O-OPers)
 
 Le rappresentanze all’estero non forniscono alcun servizio di picchetto.
 
-###### Art. 50[^55] Orario di lavoro basato sulla fiducia (art. 64 e 64a OPers; art. 35a O-OPers)
+###### Art. 50[^59] Orario di lavoro basato sulla fiducia (art. 64 e 64a OPers; art. 35a O-OPers)
 
 <sup>1</sup> Per gli impiegati in servizio all’estero si applica l’orario di lavoro basato sulla fiducia.
 
-<sup>2</sup> L’indennità in contanti versata in caso di orario di lavoro basato sulla fiducia si calcola secondo l’articolo 35*a* O-OPers[^56].
+<sup>2</sup> L’indennità in contanti versata in caso di orario di lavoro basato sulla fiducia si calcola secondo l’articolo 35*a* O-OPers[^60].
 
-###### Art. 51 Congedo sabbatico (art. 64 e 64a cpv. 5 OPers; art. 34 O-OPers)[^57]
+###### Art. 51 Congedo sabbatico (art. 64 e 64a cpv. 5 OPers; art. 34 O-OPers)[^61]
 
-<sup>1 e <sup>2</sup></sup> ...[^58]
+<sup>1 e <sup>2</sup></sup> ...[^62]
 
-<sup>3</sup> Gli impiegati in servizio all’estero prendono congedi sabbatici in occasione dei trasferimenti o dopo la fine di un impiego. In casi particolari, la DR può autorizzarli a prendere questi congedi in un altro momento.[^59]
+<sup>3</sup> Gli impiegati in servizio all’estero prendono congedi sabbatici in occasione dei trasferimenti o dopo la fine di un impiego. In casi particolari, la DR può autorizzarli a prendere questi congedi in un altro momento.[^63]
 
-<sup>4</sup> L’accredito di tempo è convertito in giorni di congedo sulla base di un orario settimanale del lavoro di 41,5 ore.[^60]
+<sup>4</sup> L’accredito di tempo è convertito in giorni di congedo sulla base di un orario settimanale del lavoro di 41,5 ore.[^64]
 
-<sup>5</sup> Se il termine di cui all’articolo 34 capoverso 4 O-OPers è prolungato, l’accredito di tempo rimane limitato a 500 ore al massimo.[^61]
+<sup>5</sup> Se il termine di cui all’articolo 34 capoverso 4 O-OPers è prolungato, l’accredito di tempo rimane limitato a 500 ore al massimo.[^65]
 
-<sup>6</sup> Le prestazioni del DFAE durante un congedo sabbatico si basano sul luogo d’impiego di Berna. Chi non prende il congedo in occasione di un trasferimento o dopo la fine di un impiego può, in casi motivati, chiedere alla DR che siano assunti gli eventuali costi fissi nel luogo d’impiego per la durata del congedo.[^62]
+<sup>6</sup> Le prestazioni del DFAE durante un congedo sabbatico si basano sul luogo d’impiego di Berna. Chi non prende il congedo in occasione di un trasferimento o dopo la fine di un impiego può, in casi motivati, chiedere alla DR che siano assunti gli eventuali costi fissi nel luogo d’impiego per la durata del congedo.[^66]
 
-###### Art. 52[^63]
+###### Art. 52[^67]
 
-###### Art. 53[^64] Domeniche e giorni festivi (art. 64 e 66 OPers)
+###### Art. 53[^68] Domeniche e giorni festivi (art. 64 e 66 OPers)
 
-<sup>1</sup> Su proposta del capo della rappresentanza all’estero e in considerazione degli usi nel luogo d’impiego e delle esigenze di servizio, la DR può stabilire come giorno di libero il giorno della settimana che nel luogo d’impiego corrisponde alla domenica.[^65]
+<sup>1</sup> Su proposta del capo della rappresentanza all’estero e in considerazione degli usi nel luogo d’impiego e delle esigenze di servizio, la DR può stabilire come giorno di libero il giorno della settimana che nel luogo d’impiego corrisponde alla domenica.[^69]
 
 <sup>2</sup> In aggiunta ai giorni festivi ufficiali secondo l’articolo 66 capoverso 2 OPers, gli impiegati all’estero ricevono al massimo 5 giorni di congedo pagato per i giorni festivi ufficiali nel Paese d’impiego che cadono in un giorno lavorativo.
 
@@ -382,9 +425,9 @@ Le rappresentanze all’estero non forniscono alcun servizio di picchetto.
 
 ## Sezione 1: Autorizzazione
 
-###### Art. 54[^66]
+###### Art. 54[^70]
 
-###### Art. 55[^67] Competenze (art. 67 e 68 OPers)
+###### Art. 55[^71] Competenze (art. 67 e 68 OPers)
 
 <sup>1</sup>
 
@@ -395,23 +438,23 @@ Sono competenti per l’approvazione del piano delle vacanze:
 
 <sup>2</sup> La competenza per la concessione di congedi agli altri impiegati è retta dall’articolo 9. Può essere delegata ai capi delle rappresentanze all’estero.
 
-## Sezione 2: Vacanze degli impiegati in servizio all’estero[^68]
+## Sezione 2: Vacanze degli impiegati in servizio all’estero[^72]
 
 ###### Art. 56 Diritto (art. 67 OPers)
 
 <sup>1</sup>
 
-Gli impiegati in servizio all’estero hanno diritto a vacanze di:[^69]
+Gli impiegati in servizio all’estero hanno diritto a vacanze di:[^73]
 
 - a. sei settimane fino all’anno civile incluso in cui compiono il 49° anno d’età;
 - b. sette settimane a partire dall’anno civile in cui compiono il 50° anno d’età;
 - c. otto settimane a partire dall’anno civile in cui compiono il 60° anno d’età.
 
-<sup>2 e <sup>3</sup></sup> ...[^70]
+<sup>2 e <sup>3</sup></sup> ...[^74]
 
-<sup>4</sup> Se un impiego all’estero inizia o termina durante un anno civile, il diritto alle vacanze è calcolato in modo proporzionale alla durata del soggiorno all’estero e in Svizzera.[^71]
+<sup>4</sup> Se un impiego all’estero inizia o termina durante un anno civile, il diritto alle vacanze è calcolato in modo proporzionale alla durata del soggiorno all’estero e in Svizzera.[^75]
 
-###### Art. 57[^72] Per viaggi di servizio e impieghi temporanei all’estero (art. 67 OPers)
+###### Art. 57[^76] Per viaggi di servizio e impieghi temporanei all’estero (art. 67 OPers)
 
 Se un viaggio di servizio o un impiego temporaneo fuori dal luogo d’impiego vero e proprio dura più di 30 giorni, il diritto alle vacanze è adeguato di un giorno ogni 30 giorni di viaggio o di impiego in luoghi con altre condizioni di vita.
 
@@ -423,13 +466,13 @@ Se gli impiegati devono interrompere le vacanze per motivi di servizio, il perio
 
 Agli impiegati che prestano volontariamente il servizio militare o civile, obbligatorio in caso di domicilio in Svizzera, è ridotto nella misura dei giorni di servizio prestati il diritto supplementare alle vacanze concesso all’estero rispetto al diritto alle vacanze in Svizzera.
 
-## Sezione 3: Congedo degli impiegati in servizio all’estero[^73]
+## Sezione 3: Congedo degli impiegati in servizio all’estero[^77]
 
-###### Art. 60[^74]
+###### Art. 60[^78]
 
 <sup>1</sup> Gli impiegati in servizio all’estero possono ricevere un congedo pagato in particolare per le attività e gli eventi indicati nell’allegato 3.
 
-<sup>2</sup> Per matrimoni, malattie, infortuni e decessi conformemente all’articolo 40 capoverso 3 lettere a–e O-OPers[^75] e per nascite conformemente all’articolo 60*b* OPers il congedo può essere prolungato per la durata del viaggio di quattro giorni al massimo.
+<sup>2</sup> Per matrimoni, malattie, infortuni e decessi conformemente all’articolo 40 capoverso 3 lettere a–e O-OPers[^79] e per nascite conformemente all’articolo 60*b* OPers il congedo può essere prolungato per la durata del viaggio di quattro giorni al massimo.
 
 <sup>3</sup>
 
@@ -447,7 +490,7 @@ Agli impiegati in servizio all’estero viene concesso, su richiesta, un congedo
 
 <sup>6</sup> Il congedo pagato di cui al capoverso 3 deve essere preso nell’anno civile in cui è stato concesso. Se ciò non è possibile a causa di impellenti motivi di servizio o a causa di malattia o infortunio, il congedo pagato deve essere preso l’anno successivo. Il congedo pagato viene a cadere senza risarcimento se non viene preso per altri motivi, ma al più tardi al termine dell’impiego all’estero.
 
-# Capitolo 7: Altre prestazioni del datore di lavoro per gli impiegati in servizio all’estero[^76]
+# Capitolo 7: Altre prestazioni del datore di lavoro per gli impiegati in servizio all’estero[^80]
 
 ## Sezione 1: Rimborso dei viaggi di servizio
 
@@ -464,23 +507,23 @@ Sono considerati viaggi di servizio:
 
 Non sono considerati viaggi di servizio:
 
-- a.[^77] i viaggi per impieghi temporanei;
+- a.[^81] i viaggi per impieghi temporanei;
 - b. i viaggi di trasferimento;
-- c.[^78] i viaggi per consultazioni in Svizzera;
-- d.[^79] le visite della persona di accompagnamento e dei figli;
-- e.[^80] i viaggi nelle vicinanze del luogo d’impiego se l’impiegato riceve importo forfettario per la tutela degli interessi;
+- c.[^82] i viaggi per consultazioni in Svizzera;
+- d.[^83] le visite della persona di accompagnamento e dei figli;
+- e.[^84] i viaggi nelle vicinanze del luogo d’impiego se l’impiegato riceve importo forfettario per la tutela degli interessi;
 - f. i viaggi in caso di lutto;
 - g. i viaggi a scopo di trattamento medico;
 - h. i viaggi per partecipare a concorsi di ammissione;
 - i. i viaggi per partecipare a manifestazioni di formazione;
-- j.[^81] i viaggi per recarsi a un colloquio di assunzione in seno al dipartimento.
+- j.[^85] i viaggi per recarsi a un colloquio di assunzione in seno al dipartimento.
 
 ###### Art. 62 Ordine e autorizzazione (art. 72 OPers)
 
 Sono competenti di ordinare o autorizzare viaggi di servizio degli impiegati loro subordinati e delle autorizzazioni di viaggio per le persone di accompagnamento e i figli di questi impiegati:
 
 - a. il segretario generale, i direttori o per delega i capidivisione;
-- b.[^82] i capi delle rappresentanze all’estero.
+- b.[^86] i capi delle rappresentanze all’estero.
 
 ###### Art. 63 Rimborso di viaggi in treno all’estero (art. 72 cpv. 2 lett. b OPers)
 
@@ -488,15 +531,15 @@ Per viaggi di servizio all’estero con i mezzi di trasporto pubblici gli impieg
 
 ###### Art. 64 Rimborso di viaggi in aereo all’estero (art. 72 cpv. 2 lett. b OPers)
 
-<sup>1</sup> Per i viaggi di servizio in aereo all’estero l’articolo 47 O-OPers[^83] si applica per analogia.
+<sup>1</sup> Per i viaggi di servizio in aereo all’estero l’articolo 47 O-OPers[^87] si applica per analogia.
 
-<sup>2</sup> Per i viaggi pagati conformemente all’articolo 61 capoverso 2 lettere f–j è rimborsato il prezzo di un biglietto in classe economica. In presenza di motivi validi, la DR può eccezionalmente autorizzare un biglietto aereo in classe business.[^84]
+<sup>2</sup> Per i viaggi pagati conformemente all’articolo 61 capoverso 2 lettere f–j è rimborsato il prezzo di un biglietto in classe economica. In presenza di motivi validi, la DR può eccezionalmente autorizzare un biglietto aereo in classe business.[^88]
 
-###### Art. 65[^85] Rimborso in caso di utilizzo di veicoli a motore privati all’estero (art. 72 cpv. 2 lett. b OPers)
+###### Art. 65[^89] Rimborso in caso di utilizzo di veicoli a motore privati all’estero (art. 72 cpv. 2 lett. b OPers)
 
-In caso di utilizzo autorizzato di un veicolo a motore privato per viaggi di servizio all’estero, l’indennità chilometrica si calcola secondo l’articolo 46 O-OPers[^86]. ll capo della rappresentanza all’estero è competente per il rilascio dell’autorizzazione agli impiegati a lui subordinati.
+In caso di utilizzo autorizzato di un veicolo a motore privato per viaggi di servizio all’estero, l’indennità chilometrica si calcola secondo l’articolo 46 O-OPers[^90]. ll capo della rappresentanza all’estero è competente per il rilascio dell’autorizzazione agli impiegati a lui subordinati.
 
-###### Art. 66[^87] Rimborso di pernottamenti privati in Svizzera
+###### Art. 66[^91] Rimborso di pernottamenti privati in Svizzera
 
 Il pernottamento privato con colazione in Svizzera è rimborsato con un importo forfettario di 30 franchi.
 
@@ -504,35 +547,35 @@ Il pernottamento privato con colazione in Svizzera è rimborsato con un importo 
 
 <sup>1</sup> La DR fissa periodicamente il rimborso per pernottamenti e pasti all’estero in base alle spese usuali e ammissibili sul posto.
 
-<sup>2</sup> Ove non abbia fissato alcun rimborso, sono rimborsate le spese effettive se la competente rappresentanza all’estero ha prenotato il pernottamento.[^88]
+<sup>2</sup> Ove non abbia fissato alcun rimborso, sono rimborsate le spese effettive se la competente rappresentanza all’estero ha prenotato il pernottamento.[^92]
 
 <sup>3</sup> Il pernottamento privato con colazione è rimborsato con un importo forfettario di 30 franchi.
 
 ## Sezione 2: Rimborso di spese in relazione alla candidatura a un posto di lavoro
 
-###### Art. 68[^89] Rimborso di spese di candidati esterni e di partecipanti a concorsi di ammissione (art. 72 OPers; art. 51 lett. a O-OPers)[^90]
+###### Art. 68[^93] Rimborso di spese di candidati esterni e di partecipanti a concorsi di ammissione (art. 72 OPers; art. 51 lett. a O-OPers)[^94]
 
 <sup>1</sup> Ai candidati che partecipano a un concorso di ammissione possono essere rimborsate, su richiesta, le spese legate a tale concorso.
 
-<sup>2</sup> Ai candidati residenti all’estero che si propongono per un’attività presso la DSC possono essere rimborsate le spese legate al colloquio di assunzione.[^91]
+<sup>2</sup> Ai candidati residenti all’estero che si propongono per un’attività presso la DSC possono essere rimborsate le spese legate al colloquio di assunzione.[^95]
 
-<sup>3</sup> Sono rimborsate le spese per un volo diretto in classe economica e le spese per un viaggio in treno in seconda classe. Il rimborso delle spese di pernottamento è retto dall’articolo 44 O-OPers e dall’articolo 66 della presente ordinanza.[^92]
+<sup>3</sup> Sono rimborsate le spese per un volo diretto in classe economica e le spese per un viaggio in treno in seconda classe. Il rimborso delle spese di pernottamento è retto dall’articolo 44 O-OPers e dall’articolo 66 della presente ordinanza.[^96]
 
-###### Art. 69[^93]
+###### Art. 69[^97]
 
-## Sezione 3: Rimborso di spese particolari dovute a impieghi temporanei all’estero[^94]
+## Sezione 3: Rimborso di spese particolari dovute a impieghi temporanei all’estero[^98]
 
-###### Art. 70[^95] Impieghi temporanei
+###### Art. 70[^99] Impieghi temporanei
 
 Sono considerati impieghi temporanei gli impieghi di lavoro provvisori fuori dal luogo d’impiego vero e proprio per sostituire persone in vacanza, rafforzare temporaneamente il personale, seguire una formazione di durata limitata, installare o effettuare la manutenzione di impianti tecnici o per scopi analoghi.
 
-###### Art. 71 Rimborso di spese particolari in casi di impieghi temporanei all’estero[^96] (art. 81 e 82 cpv. 3 lett. a OPers)
+###### Art. 71 Rimborso di spese particolari in casi di impieghi temporanei all’estero[^100] (art. 81 e 82 cpv. 3 lett. a OPers)
 
-<sup>1</sup> In caso di impieghi temporanei, agli impiegati spettano i diritti di cui agli articoli 43–48 O-OPers[^97] e agli articoli 63–67 della presente ordinanza.[^98]
+<sup>1</sup> In caso di impieghi temporanei, agli impiegati spettano i diritti di cui agli articoli 43–48 O-OPers[^101] e agli articoli 63–67 della presente ordinanza.[^102]
 
 <sup>2</sup> Il carico trasportato per via aerea, la tutela degli interessi, l’equipaggiamento e le visite sono indennizzati in modo adeguato nell’ambito della presente ordinanza.
 
-###### Art. 71a[^99] Impieghi come jolly
+###### Art. 71a[^103] Impieghi come jolly
 
 <sup>1</sup> Sono considerati impieghi come jolly gli impieghi degli impiegati del DFAE che, secondo il contratto di lavoro, svolgono la funzione di «jolly» e vengono impiegati all’estero come una soluzione temporanea alle carenze di personale nelle rappresentanze all’estero.
 
@@ -540,17 +583,17 @@ Sono considerati impieghi temporanei gli impieghi di lavoro provvisori fuori dal
 
 <sup>3</sup> Per determinare l’entità dell’indennità di cui al capoverso 2 vengono considerati i minori costi dovuti all’esenzione fiscale degli impiegati all’estero (art. 112 e 113). Ciò non si applica se gli impiegati dimostrano di essere contribuenti in Svizzera e di versare le imposte cantonali e comunali sul reddito percepito nel quadro di un impiego come jolly.
 
-## Sezione 4: Rimborso di spese in relazione a viaggi di revisione[^100]
+## Sezione 4: Rimborso di spese in relazione a viaggi di revisione[^104]
 
-###### Art. 72[^101]
+###### Art. 72[^105]
 
 <sup>1</sup> Sono considerati viaggi di revisione i viaggi degli impiegati della Revisione interna del DFAE allo scopo di effettuare revisioni di rappresentanze all’estero.
 
-<sup>2</sup> Per i viaggi di revisione agli impiegati spettano i diritti di cui agli articoli 43–48 O‑OPers[^102] e agli articoli 63–67 della presente ordinanza.
+<sup>2</sup> Per i viaggi di revisione agli impiegati spettano i diritti di cui agli articoli 43–48 O‑OPers[^106] e agli articoli 63–67 della presente ordinanza.
 
 <sup>3</sup> Ai revisori spetta per ogni giorno di viaggio un’indennità conformemente agli articoli 80 e 87.
 
-###### Art. 73[^103]
+###### Art. 73[^107]
 
 # Capitolo 8: Prestazioni del datore di lavoro per trasferimenti e impieghi all’estero e in organizzazioni internazionali
 
@@ -572,21 +615,21 @@ La compensazione del rincaro è versata sulle indennità per soggiorno all’est
 
 ###### Art. 77 Indennità per il lavoro domenicale (art. 45 OPers)
 
-<sup>1</sup> È considerato lavoro domenicale il lavoro svolto la domenica o in un giorno settimanale che nel luogo d’impiego corrisponde alla domenica ed è stato definito come giorno libero ai sensi dell’articolo 53 capoverso 1.[^104]
+<sup>1</sup> È considerato lavoro domenicale il lavoro svolto la domenica o in un giorno settimanale che nel luogo d’impiego corrisponde alla domenica ed è stato definito come giorno libero ai sensi dell’articolo 53 capoverso 1.[^108]
 
-<sup>2</sup> L’indennità per il lavoro domenicale si basa sull’articolo 12 capoverso 1 O-OPers[^105].
+<sup>2</sup> L’indennità per il lavoro domenicale si basa sull’articolo 12 capoverso 1 O-OPers[^109].
 
 ###### Art. 78 Prestazioni in caso di malattia e infortunio (art. 81 segg. OPers)
 
 <sup>1</sup> In caso di assenza dal lavoro per malattia o infortunio, gli impiegati hanno diritto alle prestazioni corrispondenti alla funzione nel luogo d’impiego.
 
-<sup>2</sup> L’ente competente ai sensi dell’articolo 9 può ridurre totalmente o in parte le prestazioni di cui agli articoli 81–88 OPers in caso di assenza dal lavoro superiore a sei mesi.[^106]
+<sup>2</sup> L’ente competente ai sensi dell’articolo 9 può ridurre totalmente o in parte le prestazioni di cui agli articoli 81–88 OPers in caso di assenza dal lavoro superiore a sei mesi.[^110]
 
 <sup>3</sup> Se in caso di malattia o infortunio l’impiegato rimane nel luogo d’impiego, i costi fissi sono compensati adeguatamente.
 
 ###### Art. 79 Prestazioni in caso di occupazione a tempo parziale (art. 38, 81 segg. OPers)
 
-<sup>1</sup> Gli impiegati a tempo parziale ricevono la quota dell’indennità per inconvenienti connessi al lavoro e per mobilità così come gli importi forfettari per la tutela degli interessi che corrispondono al loro tasso di occupazione.[^107]
+<sup>1</sup> Gli impiegati a tempo parziale ricevono la quota dell’indennità per inconvenienti connessi al lavoro e per mobilità così come gli importi forfettari per la tutela degli interessi che corrispondono al loro tasso di occupazione.[^111]
 
 <sup>2</sup>
 
@@ -595,12 +638,12 @@ Se il tasso di occupazione è inferiore all’80 per cento, nei seguenti casi le
 - a. spese accessorie durante il trasferimento (art. 90);
 - b. spese per equipaggiamenti e attrezzature (art. 90);
 - c. spese di formazione (art. 128 segg.);
-- d.[^108] viaggi per consultazioni (art. 96 seg.);
-- e.[^109] ...
+- d.[^112] viaggi per consultazioni (art. 96 seg.);
+- e.[^113] ...
 - f. spese di locazione e spese accessorie di locazione (art. 100);
 - g. risarcimento forfettario delle spese (art. 87 segg.).
 
-###### Art. 79a[^110] Prestazioni in caso di impiegati che vivono nella stessa economia domestica
+###### Art. 79a[^114] Prestazioni in caso di impiegati che vivono nella stessa economia domestica
 
 <sup>1</sup> Se due impiegati vivono nella stessa economia domestica, i due gradi d’occupazione sono addizionati per calcolare le indennità di cui all’articolo 79 capoverso 2. Per ogni economia domestica può essere chiesta una sola indennità. L’importo dell’indennità non può superare il 100 per cento. La presente disposizione si applica per analogia agli impiegati a tempo pieno.
 
@@ -610,11 +653,11 @@ Se il tasso di occupazione è inferiore all’80 per cento, nei seguenti casi le
 
 ## Sezione 2: Indennità per inconvenienti connessi al lavoro
 
-###### Art. 80[^111] Diritto (art. 81 OPers)
+###### Art. 80[^115] Diritto (art. 81 OPers)
 
 Per compensare le condizioni di vita difficili agli impiegati è versata un’indennità per inconvenienti connessi al lavoro, a condizione che il loro luogo d’impiego sia valutato con meno di 95 punti nell’indice di cui all’articolo 23.
 
-###### Art. 81[^112] Importo (art. 81 OPers)
+###### Art. 81[^116] Importo (art. 81 OPers)
 
 Per ogni punto dell’indice inferiore a 95 con il quale è valutato il luogo d’impiego sorge un diritto a un importo di 721 franchi l’anno.
 
@@ -631,9 +674,9 @@ L’indennità per inconvenienti connessi al lavoro è aumentata:
 
 Dopo cinque anni di soggiorno nello stesso luogo d’impiego, l’indennità per inconvenienti connessi al lavoro è ridotta del 20 per cento rispetto all’importo iniziale per ogni anno successivo. La riduzione è applicabile il 1° gennaio dell’anno successivo.
 
-## Sezione 3: Indennità per mobilità in caso di trasferimento[^113]
+## Sezione 3: Indennità per mobilità in caso di trasferimento[^117]
 
-###### Art. 84[^114] Importo (art. 81 OPers)
+###### Art. 84[^118] Importo (art. 81 OPers)
 
 L’indennità per mobilità ammonta a 6457 franchi l’anno.
 
@@ -650,17 +693,17 @@ L’indennità per mobilità è aumentata:
 
 Dopo cinque anni di soggiorno nello stesso luogo d’impiego, l’indennità per mobilità è ridotta del 20 per cento rispetto all’importo iniziale per ogni anno successivo. La riduzione è applicabile il 1° gennaio dell’anno successivo.
 
-## Sezione 4: Risarcimento forfettario delle spese[^115]
+## Sezione 4: Risarcimento forfettario delle spese[^119]
 
 ###### Art. 87 Diritto (art. 82 cpv. 3 lett. a OPers)
 
-<sup>1</sup> Le spese supplementari per la gestione dell’economia domestica sono indennizzate a titolo forfettario.[^116]
+<sup>1</sup> Le spese supplementari per la gestione dell’economia domestica sono indennizzate a titolo forfettario.[^120]
 
 <sup>2</sup> L’importo forfettario è versato una sola volta per economia domestica.
 
-<sup>3</sup> Se la persona di accompagnamento fa valere l’importo forfettario a causa del suo rapporto d’impiego con la Confederazione, esso è calcolato in base allo stipendio superiore tra i due.[^117]
+<sup>3</sup> Se la persona di accompagnamento fa valere l’importo forfettario a causa del suo rapporto d’impiego con la Confederazione, esso è calcolato in base allo stipendio superiore tra i due.[^121]
 
-###### Art. 88[^118] Importo (art. 82 cpv. 3 lett. a OPers)
+###### Art. 88[^122] Importo (art. 82 cpv. 3 lett. a OPers)
 
 L’importo forfettario si compone di un importo di base di 8279 franchi l’anno e di un supplemento pari al 9 per cento dello stipendio annuo.
 
@@ -678,12 +721,12 @@ Gli impiegati assegnati a un altro luogo d’impiego hanno diritto per sé, le p
 
 - a. delle spese di viaggio;
 - b. delle spese di trasporto e di assicurazione del bagaglio;
-- c.[^119] delle spese di trasporto e assicurazione degli effetti e mobili;
+- c.[^123] delle spese di trasporto e assicurazione degli effetti e mobili;
 - d. delle spese per pernottamenti e pasti durante il viaggio;
 - e. delle spese accessorie durante il trasferimento;
 - f. delle spese per equipaggiamenti e attrezzature.
 
-<sup>1bis</sup> Le spese di deposito di effetti e mobili sono rimborsabili in particolare qualora venga assegnato un alloggio di servizio della Confederazione interamente o parzialmente ammobiliato.[^120]
+<sup>1bis</sup> Le spese di deposito di effetti e mobili sono rimborsabili in particolare qualora venga assegnato un alloggio di servizio della Confederazione interamente o parzialmente ammobiliato.[^124]
 
 <sup>2</sup> Le spese di cui al capoverso 1 lettere e e f sono rimborsate a titolo forfettario. L’importo forfettario per le spese per equipaggiamenti e attrezzature si basa sulla classe di stipendio dell’impiegato, sulla grandezza dell’economia domestica e sul grado di mobilio del nuovo alloggio.
 
@@ -691,15 +734,15 @@ Gli impiegati assegnati a un altro luogo d’impiego hanno diritto per sé, le p
 
 Se gli impiegati poco prima della partenza dal precedente luogo d’impiego o poco dopo l’arrivo al nuovo luogo d’impiego devono sostenere spese per pernottamenti e spese supplementari per pasti, per un massimo di 30 giorni prima della partenza e di 90 giorni dopo l’arrivo viene loro versato un contributo adeguato a queste spese. Questo diritto sussiste anche per la persona di accompagnamento e per i figli.
 
-###### Art. 92[^121] Locazione a vuoto (art. 82 cpv. 3 lett. a OPers)
+###### Art. 92[^125] Locazione a vuoto (art. 82 cpv. 3 lett. a OPers)
 
 Se, a causa di un trasferimento o di un nuovo impiego, l’impiegato deve lasciare il suo alloggio prima del successivo termine di disdetta possibile o locare un alloggio nel nuovo luogo d’impiego nell’interesse della Confederazione, di regola per al massimo tre mesi dopo la decisione di trasferimento o di impiego e al più tardi fino al successivo termine di disdetta possibile o fino alla data di entrata nell’alloggio gli viene versato un contributo adeguato alle spese effettive di locazione e alle spese accessorie di locazione.
 
-###### Art. 93[^122] Separazione temporanea delle economie domestiche (art. 82 cpv. 3 lett. a OPers)
+###### Art. 93[^126] Separazione temporanea delle economie domestiche (art. 82 cpv. 3 lett. a OPers)
 
-<sup>1</sup> Se, in occasione di un trasferimento o di un impiego, l’impiegato è costretto per motivi seri a condurre temporaneamente un’economia domestica separata dalle persone di accompagnamento o dai figli, per al massimo un anno può essergli concesso un contributo per le spese supplementari legate alla separazione delle economie domestiche.[^123]
+<sup>1</sup> Se, in occasione di un trasferimento o di un impiego, l’impiegato è costretto per motivi seri a condurre temporaneamente un’economia domestica separata dalle persone di accompagnamento o dai figli, per al massimo un anno può essergli concesso un contributo per le spese supplementari legate alla separazione delle economie domestiche.[^127]
 
-<sup>2</sup> Se i motivi persistono, il contributo può essere concesso ogni volta per un ulteriore anno sulla base di una nuova valutazione delle circostanze complessive. Le prestazioni possono essere versate per due impieghi all’estero consecutivi, ma al massimo per quattro anni.[^124]
+<sup>2</sup> Se i motivi persistono, il contributo può essere concesso ogni volta per un ulteriore anno sulla base di una nuova valutazione delle circostanze complessive. Le prestazioni possono essere versate per due impieghi all’estero consecutivi, ma al massimo per quattro anni.[^128]
 
 <sup>3</sup> L’impiegato comunica senza indugio la cessazione dei motivi al servizio competente.
 
@@ -716,108 +759,108 @@ Agli impiegati sono rimborsate le spese di viaggio proprie e, se del caso, le sp
 - c. di un genitore o di uno dei suoceri;
 - d. di una sorella o di un fratello;
 - e. di una cognata o di un cognato;
-- f. di una nuora o di un genero.[^125]
+- f. di una nuora o di un genero.[^129]
 
-<sup>2</sup> Per la partecipazione al funerale in Svizzera sono rimborsate le spese di viaggio dal luogo d’impiego fino al luogo di servizio a Berna e ritorno. In caso di viaggi in aereo sono rimborsate le spese secondo la tariffa più bassa in classe economica.[^126]
+<sup>2</sup> Per la partecipazione al funerale in Svizzera sono rimborsate le spese di viaggio dal luogo d’impiego fino al luogo di servizio a Berna e ritorno. In caso di viaggi in aereo sono rimborsate le spese secondo la tariffa più bassa in classe economica.[^130]
 
 <sup>3</sup> Per la partecipazione al funerale in un Paese terzo sono rimborsate le spese di viaggio effettive fino all’importo massimo di un viaggio conformemente al capoverso 2.
 
 ###### Art. 95 Per viaggi a scopo di trattamento medico (art. 82 cpv. 3 lett. a OPers)
 
-<sup>1</sup> Le spese di viaggio sono rimborsate se il viaggio dell’impiegato, della persona di accompagnamento o dei figli è effettuato allo scopo di seguire un trattamento medico raccomandato dal servizio medico dell’Amministrazione federale.[^127]
+<sup>1</sup> Le spese di viaggio sono rimborsate se il viaggio dell’impiegato, della persona di accompagnamento o dei figli è effettuato allo scopo di seguire un trattamento medico raccomandato dal servizio medico dell’Amministrazione federale.[^131]
 
-<sup>2</sup> Per i viaggi in Svizzera sono rimborsate le spese di viaggio dal luogo d’impiego fino al luogo di servizio a Berna e ritorno. In caso di viaggi in aereo sono rimborsate le spese secondo la tariffa più bassa in classe economica.[^128]
+<sup>2</sup> Per i viaggi in Svizzera sono rimborsate le spese di viaggio dal luogo d’impiego fino al luogo di servizio a Berna e ritorno. In caso di viaggi in aereo sono rimborsate le spese secondo la tariffa più bassa in classe economica.[^132]
 
 <sup>3</sup> Per viaggi in un Paese terzo sono rimborsate le spese effettive fino all’importo massimo per un viaggio conformemente al capoverso 2.
 
 <sup>4</sup> Se il viaggio in classe economica non è ragionevole, il servizio medico dell’Amministrazione generale della Confederazione decide in merito alla classe aerea da utilizzare.
 
-<sup>5</sup> Se l’impiegato, una persona di accompagnamento o i figli devono essere accompagnati in occasione di un viaggio di cui al capoverso 1, le spese sono assunte con il consenso del servizio medico dell’Amministrazione federale.[^129]
+<sup>5</sup> Se l’impiegato, una persona di accompagnamento o i figli devono essere accompagnati in occasione di un viaggio di cui al capoverso 1, le spese sono assunte con il consenso del servizio medico dell’Amministrazione federale.[^133]
 
-## Sezione 7: Rimborso dei viaggi per consultazioni[^130]
+## Sezione 7: Rimborso dei viaggi per consultazioni[^134]
 
 ###### Art. 96 Diritto (art. 82 cpv. 3 lett. a OPers)
 
-<sup>1</sup> Gli impiegati hanno diritto, per ogni anno civile completo, al rimborso di un viaggio per consultazioni in Svizzera. Questo diritto sussiste anche per le persone di accompagnamento e i figli.[^131]
+<sup>1</sup> Gli impiegati hanno diritto, per ogni anno civile completo, al rimborso di un viaggio per consultazioni in Svizzera. Questo diritto sussiste anche per le persone di accompagnamento e i figli.[^135]
 
-<sup>1bis</sup> Per gli impiegati soggetti all’obbligo di trasferimento possono essere rimborsate anche le spese per un viaggio per consultazioni se nell’anno civile in corso, e in ogni caso non più tardi del 1° luglio, ha inizio un incarico all’estero di almeno due anni.[^132]
+<sup>1bis</sup> Per gli impiegati soggetti all’obbligo di trasferimento possono essere rimborsate anche le spese per un viaggio per consultazioni se nell’anno civile in corso, e in ogni caso non più tardi del 1° luglio, ha inizio un incarico all’estero di almeno due anni.[^136]
 
-<sup>2</sup> Il diritto viene a cadere senza risarcimento se il viaggio non viene effettuato entro l’anno civile.[^133]
+<sup>2</sup> Il diritto viene a cadere senza risarcimento se il viaggio non viene effettuato entro l’anno civile.[^137]
 
-<sup>3</sup> Se si beneficia di un viaggio per consultazioni, la durata del soggiorno in Svizzera deve essere di almeno due settimane.[^134]
+<sup>3</sup> Se si beneficia di un viaggio per consultazioni, la durata del soggiorno in Svizzera deve essere di almeno due settimane.[^138]
 
-<sup>4</sup> Il viaggio per consultazioni può essere compensato con altri viaggi finanziati dalla Confederazione.[^135]
+<sup>4</sup> Il viaggio per consultazioni può essere compensato con altri viaggi finanziati dalla Confederazione.[^139]
 
-<sup>5</sup> Il diritto a un viaggio per consultazioni si estingue in caso di fine del rapporto di lavoro, se l’impiegato rientra in Svizzera a spese della Confederazione o si stabilisce in un Paese terzo a spese della Confederazione.[^136]
+<sup>5</sup> Il diritto a un viaggio per consultazioni si estingue in caso di fine del rapporto di lavoro, se l’impiegato rientra in Svizzera a spese della Confederazione o si stabilisce in un Paese terzo a spese della Confederazione.[^140]
 
 ###### Art. 97 Importi forfettari (art. 82 cpv. 3 lett. a OPers)
 
-<sup>1</sup> Il diritto al rimborso del viaggio per consultazioni è compensato con un importo forfettario fissato per ogni luogo d’impiego dalla DR d’intesa con il DFF.[^137]
+<sup>1</sup> Il diritto al rimborso del viaggio per consultazioni è compensato con un importo forfettario fissato per ogni luogo d’impiego dalla DR d’intesa con il DFF.[^141]
 
 <sup>2</sup>
 
 L’importo forfettario dev’essere restituito, se:
 
 - a. il viaggio non ha avuto luogo nell’anno civile determinante;
-- b. l’impiegato, in caso di fine del rapporto di lavoro, rientra in Svizzera a spese della Confederazione o si stabilisce in un Paese terzo a spese della Confederazione e se tra il momento in cui sorge il diritto e la fine del rapporto di lavoro trascorrono meno di sei mesi.[^138]
+- b. l’impiegato, in caso di fine del rapporto di lavoro, rientra in Svizzera a spese della Confederazione o si stabilisce in un Paese terzo a spese della Confederazione e se tra il momento in cui sorge il diritto e la fine del rapporto di lavoro trascorrono meno di sei mesi.[^142]
 
-## Sezione 8: Rimborso di visite[^139]
+## Sezione 8: Rimborso di visite[^143]
 
 ###### Art. 98 Diritto (art. 82 cpv. 3 lett. a OPers)
 
 <sup>1</sup>
 
-Se i figli non risiedono nel luogo d’impiego del genitore, possono essere rimborsate loro le spese per:[^140]
+Se i figli non risiedono nel luogo d’impiego del genitore, possono essere rimborsate loro le spese per:[^144]
 
 - a. fino a due visite l’anno nel luogo d’impiego fino alla fine dell’anno in cui i figli hanno compiuto il 18° anno d’età;
 - b. una visita l’anno nel luogo d’impiego a partire dalla fine dell’anno in cui i figli hanno compiuto il 18° anno d’età e fino alla fine dell’anno in cui hanno compiuto il 25° anno d’età.
 
-<sup>2</sup> Invece del viaggio di cui al capoverso 1, un genitore che vive nel luogo d’impiego può recarsi al luogo di residenza dei figli. In questo caso sono rimborsate solo le spese che sarebbero sorte per il viaggio di un figlio.[^141]
+<sup>2</sup> Invece del viaggio di cui al capoverso 1, un genitore che vive nel luogo d’impiego può recarsi al luogo di residenza dei figli. In questo caso sono rimborsate solo le spese che sarebbero sorte per il viaggio di un figlio.[^145]
 
-<sup>3</sup> Le spese di viaggio di cui al capoverso 1 possono essere rimborsate anche se i figli risiedono con l’impiegato nel luogo d’impiego e si recano in visita dall’altro genitore che non risiede nel luogo d’impiego.[^142]
+<sup>3</sup> Le spese di viaggio di cui al capoverso 1 possono essere rimborsate anche se i figli risiedono con l’impiegato nel luogo d’impiego e si recano in visita dall’altro genitore che non risiede nel luogo d’impiego.[^146]
 
-<sup>4</sup> Se la persona di accompagnamento non risiede nel luogo d’impiego dell’impiegato, possono essere rimborsate le spese di viaggio per un massimo di due visite l’anno effettuate dalla persona di accompagnamento nel luogo d’impiego dell’impiegato o da quest’ultimo nel luogo di residenza della persona di accompagnamento. Se contemporaneamente si fa visita anche ai figli, possono essere rimborsate complessivamente, al massimo, le spese relative a due visite l’anno.[^143]
+<sup>4</sup> Se la persona di accompagnamento non risiede nel luogo d’impiego dell’impiegato, possono essere rimborsate le spese di viaggio per un massimo di due visite l’anno effettuate dalla persona di accompagnamento nel luogo d’impiego dell’impiegato o da quest’ultimo nel luogo di residenza della persona di accompagnamento. Se contemporaneamente si fa visita anche ai figli, possono essere rimborsate complessivamente, al massimo, le spese relative a due visite l’anno.[^147]
 
-<sup>4bis</sup> Le spese di viaggio di cui ai capoversi 1, 2 e 4 possono essere rimborsate, nel caso di una separazione temporanea delle economie domestiche ai sensi dell’articolo 93, anche se l’impiegato è in servizio in Svizzera.[^144]
+<sup>4bis</sup> Le spese di viaggio di cui ai capoversi 1, 2 e 4 possono essere rimborsate, nel caso di una separazione temporanea delle economie domestiche ai sensi dell’articolo 93, anche se l’impiegato è in servizio in Svizzera.[^148]
 
-<sup>5</sup> Il diritto viene a cadere senza risarcimento se il viaggio non ha luogo entro un anno dall’insorgere dello stesso.[^145]
+<sup>5</sup> Il diritto viene a cadere senza risarcimento se il viaggio non ha luogo entro un anno dall’insorgere dello stesso.[^149]
 
-<sup>6</sup> Possono essere prese adeguatamente in considerazione situazioni scolastiche o famigliari particolari.[^146]
+<sup>6</sup> Possono essere prese adeguatamente in considerazione situazioni scolastiche o famigliari particolari.[^150]
 
 ###### Art. 99 Importo forfettario (art. 82 cpv. 3 lett. a OPers)
 
-<sup>1</sup> Il diritto al rimborso delle visite è compensato con un importo forfettario fissato per ogni luogo d’impiego dalla DR d’intesa con il DFF.[^147]
+<sup>1</sup> Il diritto al rimborso delle visite è compensato con un importo forfettario fissato per ogni luogo d’impiego dalla DR d’intesa con il DFF.[^151]
 
-<sup>2</sup> Per le persone di accompagnamento e i figli che non risiedono in Svizzera sono rimborsate le spese di viaggio al massimo fino all’importo forfettario di cui al capoverso 1.[^148]
+<sup>2</sup> Per le persone di accompagnamento e i figli che non risiedono in Svizzera sono rimborsate le spese di viaggio al massimo fino all’importo forfettario di cui al capoverso 1.[^152]
 
 <sup>3</sup>
 
 L’importo forfettario deve essere restituito se:
 
 - a. il viaggio non ha luogo entro un mese dopo la data di partenza notificata;
-- b. l’impiegato, in caso di fine del rapporto di lavoro, rientra in Svizzera a spese della Confederazione o si stabilisce in un Paese terzo a spese della Confederazione e se tra il momento in cui sorge il diritto e la fine del rapporto di lavoro trascorrono meno di sei mesi.[^149]
+- b. l’impiegato, in caso di fine del rapporto di lavoro, rientra in Svizzera a spese della Confederazione o si stabilisce in un Paese terzo a spese della Confederazione e se tra il momento in cui sorge il diritto e la fine del rapporto di lavoro trascorrono meno di sei mesi.[^153]
 
 ## Sezione 9: Contributo alla locazione di alloggi
 
 ###### Art. 100
 
-<sup>1</sup> Le spese di locazione e le spese accessorie di locazione legate al soggiorno all’estero che corrispondono alla funzione e alla situazione famigliare degli impiegati sono assunte con la partecipazione degli impiegati stessi. La DR stabilisce d’intesa con il DFF la quota della partecipazione alle spese che gli impiegati devono prestare. Tale quota dipende dalla grandezza dell’economia domestica, dall’importo dello stipendio e dalle spese di locazione medie di un’economia domestica equiparabile nella città di Berna.[^150]
+<sup>1</sup> Le spese di locazione e le spese accessorie di locazione legate al soggiorno all’estero che corrispondono alla funzione e alla situazione famigliare degli impiegati sono assunte con la partecipazione degli impiegati stessi. La DR stabilisce d’intesa con il DFF la quota della partecipazione alle spese che gli impiegati devono prestare. Tale quota dipende dalla grandezza dell’economia domestica, dall’importo dello stipendio e dalle spese di locazione medie di un’economia domestica equiparabile nella città di Berna.[^154]
 
-<sup>2</sup> Il capo della rappresentanza all’estero stabilisce nel singolo caso per gli impiegati a lui subordinati fino a quale importo massimo la Confederazione partecipa alle spese di locazione e alle spese accessorie di locazione. A tal fine si orienta al riguardo alle condizioni usuali del luogo.[^151]
+<sup>2</sup> Il capo della rappresentanza all’estero stabilisce nel singolo caso per gli impiegati a lui subordinati fino a quale importo massimo la Confederazione partecipa alle spese di locazione e alle spese accessorie di locazione. A tal fine si orienta al riguardo alle condizioni usuali del luogo.[^155]
 
-<sup>3</sup> ...[^152]
+<sup>3</sup> ...[^156]
 
-<sup>4</sup> ...[^153]
+<sup>4</sup> ...[^157]
 
-## Sezione 10: Rimborso per la tutela degli interessi[^154]
+## Sezione 10: Rimborso per la tutela degli interessi[^158]
 
-###### Art. 101[^155] Rimborso per la tutela degli interessi agli impiegati all’estero (art. 82 cpv. 3 lett. a OPers)
+###### Art. 101[^159] Rimborso per la tutela degli interessi agli impiegati all’estero (art. 82 cpv. 3 lett. a OPers)
 
 <sup>1</sup> Agli impiegati sono rimborsate le spese per la tutela degli interessi effettuate con l’autorizzazione del capo della rappresentanza all’estero.
 
-<sup>2</sup> Lo scopo, la qualità, l’entità e il tipo di compiti per la tutela degli interessi svolti dall’impiegato e dalla persona di accompagnamento sono concordati nel quadro del ciclo MbO annuale tra il capo della rappresentanza all’estero e l’impiegato.[^156]
+<sup>2</sup> Lo scopo, la qualità, l’entità e il tipo di compiti per la tutela degli interessi svolti dall’impiegato e dalla persona di accompagnamento sono concordati nel quadro del ciclo MbO annuale tra il capo della rappresentanza all’estero e l’impiegato.[^160]
 
-###### Art. 102[^157] Rimborso per la tutela degli interessi agli impiegati presso missioni multilaterali a Ginevra (art. 82 cpv. 3 lett. a e c OPers)
+###### Art. 102[^161] Rimborso per la tutela degli interessi agli impiegati presso missioni multilaterali a Ginevra (art. 82 cpv. 3 lett. a e c OPers)
 
 <sup>1</sup> Agli impiegati presso missioni multilaterali a Ginevra che devono assumere compiti di tutela degli interessi sono rimborsate le relative spese.
 
@@ -825,21 +868,21 @@ L’importo forfettario deve essere restituito se:
 
 <sup>3</sup> Stabiliscono l’entità del rimborso delle spese per la tutela degli interessi in base alla funzione e ai compiti di tutela degli interessi assunti dagli impiegati e agli obblighi di rappresentanza delle persone di accompagnamento.
 
-## Sezione 11: Importo forfettario per la tutela degli interessi[^158]
+## Sezione 11: Importo forfettario per la tutela degli interessi[^162]
 
-###### Art. 103[^159] Diritto (art. 82 cpv. 3 lett. c OPers)
+###### Art. 103[^163] Diritto (art. 82 cpv. 3 lett. c OPers)
 
 Gli impiegati che devono assumere compiti di tutela degli interessi ricevono un importo forfettario per le relative spese.
 
-###### Art. 104[^160] Importo forfettario (art. 82 cpv. 3 lett. c OPers)
+###### Art. 104[^164] Importo forfettario (art. 82 cpv. 3 lett. c OPers)
 
 <sup>1</sup> Hanno diritto a un importo forfettario gli impiegati che, nell’ambito della tutela degli interessi e d’intesa con il capo della rappresentanza all’estero, fanno inviti fuori casa o a casa con carattere di servizio.
 
 <sup>2</sup> Con l’importo forfettario sono rimborsate le spese di viaggio all’interno della località e del vicino agglomerato, le spese per il maggior fabbisogno di guardaroba e per la custodia temporanea dei bambini, nonché le spese accessorie legate alla tutela degli interessi.
 
-###### Art. 105[^161]
+###### Art. 105[^165]
 
-###### Art. 106[^162] Entità degli importi forfettari (art. 82 cpv. 3 lett. c OPers)
+###### Art. 106[^166] Entità degli importi forfettari (art. 82 cpv. 3 lett. c OPers)
 
 <sup>1</sup> L’entità degli importi forfettari per gli impiegati e del supplemento per le persone di accompagnamento (art. 121) è definita nell’allegato 4 parte 2 e si basa sulla categoria in cui è classificato il luogo d’impiego (cat. I–IV) e sulla classe di funzione dell’impiegato.
 
@@ -858,13 +901,13 @@ Alla DR spettano in questo ambito i compiti seguenti:
 
 - a. classificazione delle rappresentanze all’estero in base alle dimensioni e all’importanza nelle categorie D, G, K e I secondo l’allegato 4 parte 1;
 - b. classificazione dei luoghi d’impiego, secondo gli interessi di politica estera della Svizzera nella cura delle relazioni esterne, nelle categorie I–IV;
-- c.[^163] determinazione a quale delle classi di funzione 3–6 possono essere assegnati, al massimo, gli impiegati.
+- c.[^167] determinazione a quale delle classi di funzione 3–6 possono essere assegnati, al massimo, gli impiegati.
 
 ###### Art. 107 Riduzione e restituzione
 
-<sup>1</sup> L’importo forfettario per la tutela degli interessi è ridotto totalmente o in parte e deve essere restituito totalmente o in parte se la tutela degli interessi non è prestata conformemente ai criteri fissati annualmente nel quadro del ciclo MbO secondo l’articolo 101 capoverso 2.[^164]
+<sup>1</sup> L’importo forfettario per la tutela degli interessi è ridotto totalmente o in parte e deve essere restituito totalmente o in parte se la tutela degli interessi non è prestata conformemente ai criteri fissati annualmente nel quadro del ciclo MbO secondo l’articolo 101 capoverso 2.[^168]
 
-<sup>2</sup> Il diritto all’importo forfettario viene a cadere in caso di assenza di più di 90 giorni dal luogo d’impiego.[^165]
+<sup>2</sup> Il diritto all’importo forfettario viene a cadere in caso di assenza di più di 90 giorni dal luogo d’impiego.[^169]
 
 ## Sezione 12: Adeguamento al potere d’acquisto
 
@@ -874,8 +917,8 @@ Alla DR spettano in questo ambito i compiti seguenti:
 
 Sottostanno all’adeguamento al potere d’acquisto:
 
-- a.[^166] secondo il paniere, il 25, 30 o 35 per cento dello stipendio conformemente agli articoli 36, 39 e 40 OPers e delle prestazioni ricorrenti conformemente agli articoli 44, 46, 48, 50 e 51 OPers;
-- b.[^167] l’80 per cento delle prestazioni di cui all’articolo 82 capoverso 3 lettere a e c OPers.
+- a.[^170] secondo il paniere, il 25, 30 o 35 per cento dello stipendio conformemente agli articoli 36, 39 e 40 OPers e delle prestazioni ricorrenti conformemente agli articoli 44, 46, 48, 50 e 51 OPers;
+- b.[^171] l’80 per cento delle prestazioni di cui all’articolo 82 capoverso 3 lettere a e c OPers.
 
 <sup>2</sup> Un potere d’acquisto negativo è compensato con lo stipendio e le prestazioni di cui al capoverso 1.
 
@@ -898,11 +941,11 @@ Se dalla verifica dei prezzi risulta una modifica del valore dell’indice per i
 - a. in caso di aumento del valore dell’indice retroattivamente all’inizio del trimestre nel quale ha avuto luogo la verifica dei prezzi;
 - b. in caso di diminuzione del valore dell’indice all’inizio del trimestre successivo alla verifica dei prezzi.
 
-<sup>2</sup> La modifica dell’adeguamento al potere d’acquisto può essere sospesa dopo una verifica dei prezzi in presenza di un contesto economico e politico instabile nonché di incertezza sui mercati finanziari.[^168]
+<sup>2</sup> La modifica dell’adeguamento al potere d’acquisto può essere sospesa dopo una verifica dei prezzi in presenza di un contesto economico e politico instabile nonché di incertezza sui mercati finanziari.[^172]
 
 ## Sezione 13: Esenzione fiscale
 
-###### Art. 112[^169] Calcolo forfettario (art. 84 OPers)
+###### Art. 112[^173] Calcolo forfettario (art. 84 OPers)
 
 <sup>1</sup> I minori costi dovuti all’esenzione fiscale degli impiegati all’estero sono calcolati secondo le basi di calcolo e le possibilità di deduzione forfettaria applicate dall’amministrazione delle contribuzioni del Cantone di Berna per calcolare le imposte sul reddito dei contribuenti domiciliati nella città di Berna.
 
@@ -919,7 +962,7 @@ La deduzione per i minori costi è calcolata in base alle seguenti categorie:
 
 ###### Art. 113 Calcolo individuale (art. 84 OPers)
 
-<sup>1</sup> Se l’importo della deduzione per i minori costi dovuti all’esenzione fiscale conformemente all’articolo 112 capoverso 3 risulta più elevato dell’importo che gli impiegati dovrebbero versare in quanto contribuenti nella città di Berna per le imposte cantonali e comunali sul loro reddito complessivo, può essere chiesta una correzione fornendo le relative prove.[^170]
+<sup>1</sup> Se l’importo della deduzione per i minori costi dovuti all’esenzione fiscale conformemente all’articolo 112 capoverso 3 risulta più elevato dell’importo che gli impiegati dovrebbero versare in quanto contribuenti nella città di Berna per le imposte cantonali e comunali sul loro reddito complessivo, può essere chiesta una correzione fornendo le relative prove.[^174]
 
 <sup>2</sup> Una correzione della deduzione per i minori costi dovuti all’esenzione fiscale ha luogo dopo la presentazione di una decisione di tassazione definitiva dell’imposta federale diretta per l’anno civile in questione (postnumerando).
 
@@ -929,9 +972,9 @@ La deduzione per i minori costi è calcolata in base alle seguenti categorie:
 
 <sup>1</sup>
 
-In occasione di un trasferimento, sia esso dalla Svizzera o dall’estero o di un impiego all’estero, all’impiegato, su richiesta motivata, possono essere concessi prestiti fino a sei mesi dopo l’arrivo nel luogo d’impiego per:[^171]
+In occasione di un trasferimento, sia esso dalla Svizzera o dall’estero o di un impiego all’estero, all’impiegato, su richiesta motivata, possono essere concessi prestiti fino a sei mesi dopo l’arrivo nel luogo d’impiego per:[^175]
 
-- a.[^172] ...
+- a.[^176] ...
 - b. deposito della pigione;
 - c. lavori di ripristino;
 - d. acquisto di un’autovettura.
@@ -940,19 +983,19 @@ In occasione di un trasferimento, sia esso dalla Svizzera o dall’estero o di u
 
 ###### Art. 115 Restituzione (art. 85 OPers)
 
-<sup>1</sup> I prestiti, eccettuato il deposito della pigione, devono essere restituiti a rate mensili ed entro quattro anni al massimo.[^173]
+<sup>1</sup> I prestiti, eccettuato il deposito della pigione, devono essere restituiti a rate mensili ed entro quattro anni al massimo.[^177]
 
 <sup>2</sup> In caso di vendita dell’oggetto per il quale il prestito era stato concesso il debito residuo diventa immediatamente esigibile.
 
-<sup>3</sup> In caso di risoluzione del contratto di locazione per il quale era stato concesso un prestito per il deposito della pigione, il debito diventa immediatamente esigibile dopo la restituzione del deposito compresi gli eventuali interessi.[^174]
+<sup>3</sup> In caso di risoluzione del contratto di locazione per il quale era stato concesso un prestito per il deposito della pigione, il debito diventa immediatamente esigibile dopo la restituzione del deposito compresi gli eventuali interessi.[^178]
 
-<sup>4</sup> In caso di decesso la DR può, eccezionalmente, rinunciare alla restituzione del debito residuo e degli interessi maturati.[^175]
+<sup>4</sup> In caso di decesso la DR può, eccezionalmente, rinunciare alla restituzione del debito residuo e degli interessi maturati.[^179]
 
 # Capitolo 9: Persone di accompagnamento
 
 ## Sezione 1: Dichiarazione di convivenza
 
-###### Art. 116[^176]
+###### Art. 116[^180]
 
 Gli impiegati che convivono e i loro partner consegnano alla DR una dichiarazione scritta nella quale confermano la loro convivenza.
 
@@ -960,37 +1003,37 @@ Gli impiegati che convivono e i loro partner consegnano alla DR una dichiarazion
 
 ###### Art. 117 Diritto (art. 114 cpv. 3 OPers)
 
-<sup>1</sup> Gli impiegati hanno diritto, per le persone che li accompagnano, a un supplemento per le persone di accompagnamento su talune indennità. Il supplemento per le persone di accompagnamento è versato una sola volta per economia domestica.[^177]
+<sup>1</sup> Gli impiegati hanno diritto, per le persone che li accompagnano, a un supplemento per le persone di accompagnamento su talune indennità. Il supplemento per le persone di accompagnamento è versato una sola volta per economia domestica.[^181]
 
-<sup>2</sup> Il diritto a un supplemento per le persone di accompagnamento per un nuovo partner sorge al più presto 24 mesi dopo l’estinzione di un precedente diritto e a partire dal trasferimento successivo o dall’impiego successivo. È determinante il momento in cui il partner precedente abbandona la comunione domestica.[^178]
+<sup>2</sup> Il diritto a un supplemento per le persone di accompagnamento per un nuovo partner sorge al più presto 24 mesi dopo l’estinzione di un precedente diritto e a partire dal trasferimento successivo o dall’impiego successivo. È determinante il momento in cui il partner precedente abbandona la comunione domestica.[^182]
 
-<sup>3</sup> ...[^179]
+<sup>3</sup> ...[^183]
 
-<sup>4</sup> Il Il supplemento per le persone di accompagnamento sul risarcimento forfettario delle spese di cui all’articolo 120 è versato anche agli impiegati che crescono da soli uno o più figli e che hanno diritto all’assegno familiare per i figli che vivono nella loro economia domestica.[^180]
+<sup>4</sup> Il Il supplemento per le persone di accompagnamento sul risarcimento forfettario delle spese di cui all’articolo 120 è versato anche agli impiegati che crescono da soli uno o più figli e che hanno diritto all’assegno familiare per i figli che vivono nella loro economia domestica.[^184]
 
-<sup>5</sup> Le assenze delle persone di accompagnamento in comunione domestica superiori a 90 giorni per calendario civile devono essere comunicate alla DR.[^181]
+<sup>5</sup> Le assenze delle persone di accompagnamento in comunione domestica superiori a 90 giorni per calendario civile devono essere comunicate alla DR.[^185]
 
-###### Art. 118[^182] Fine del diritto (art. 114 cpv. 3 OPers)
+###### Art. 118[^186] Fine del diritto (art. 114 cpv. 3 OPers)
 
 Il diritto a supplementi per le persone di accompagnamento si estingue alla fine del mese nel quale le condizioni per questo statuto non sono più soddisfatte.
 
-###### Art. 119[^183] Supplementi per le persone di accompagnamento sulle indennità per inconvenienti connessi al lavoro e per mobilità (art. 81, 114 cpv. 3 OPers)
+###### Art. 119[^187] Supplementi per le persone di accompagnamento sulle indennità per inconvenienti connessi al lavoro e per mobilità (art. 81, 114 cpv. 3 OPers)
 
 I supplementi per le persone di accompagnamento sulle indennità per inconvenienti connessi al lavoro e per mobilità ammontano al 10 per cento delle relative indennità versate agli impiegati conformemente agli articoli 80–86.
 
-###### Art. 120 Supplemento per le persone di accompagnamento sul risarcimento forfettario delle spese[^184] (art. 82 cpv. 3 lett. a, 114 cpv. 3 OPers)
+###### Art. 120 Supplemento per le persone di accompagnamento sul risarcimento forfettario delle spese[^188] (art. 82 cpv. 3 lett. a, 114 cpv. 3 OPers)
 
-<sup>1</sup> Il supplemento per le persone di accompagnamento sul risarcimento forfettario delle spese ammonta a 11 767 franchi l’anno.[^185]
+<sup>1</sup> Il supplemento per le persone di accompagnamento sul risarcimento forfettario delle spese ammonta a 11 767 franchi l’anno.[^189]
 
 <sup>2</sup> La riduzione del supplemento si basa sull’articolo 89.
 
-###### Art. 121 Supplemento per le persone di accompagnamento sugli importi forfettari per la tutela degli interessi[^186] (art. 82 cpv. 3 lett. c, 114 cpv. 3 OPers)
+###### Art. 121 Supplemento per le persone di accompagnamento sugli importi forfettari per la tutela degli interessi[^190] (art. 82 cpv. 3 lett. c, 114 cpv. 3 OPers)
 
-<sup>1</sup> Gli impiegati hanno diritto a un supplemento per le persone di accompagnamento sugli importi forfettari per la tutela degli interessi se le persone di accompagnamento partecipano ai compiti di tutela degli interessi in base a un accordo.[^187]
+<sup>1</sup> Gli impiegati hanno diritto a un supplemento per le persone di accompagnamento sugli importi forfettari per la tutela degli interessi se le persone di accompagnamento partecipano ai compiti di tutela degli interessi in base a un accordo.[^191]
 
 <sup>2</sup> L’importo del supplemento è fissato nell’allegato 4.
 
-<sup>3</sup> Per la riduzione e la restituzione del supplemento si applica per analogia l’articolo 107.[^188]
+<sup>3</sup> Per la riduzione e la restituzione del supplemento si applica per analogia l’articolo 107.[^192]
 
 ###### Art. 122 Prestazioni in caso di malattia (art. 86, 114 cpv. 3 OPers)
 
@@ -998,7 +1041,7 @@ I supplementi per le persone di accompagnamento sulle indennità per inconvenien
 
 <sup>2</sup> Le prestazioni dell’assicurazione e il contributo federale per le persone di accompagnamento possono essere disciplinati nel quadro dei contratti di assicurazione collettiva di cui all’articolo 86 capoverso 2 OPers.
 
-## Sezione 2a:[^189] Misure di sostegno generali (art. 114 cpv. 3 OPers)
+## Sezione 2a:[^193] Misure di sostegno generali (art. 114 cpv. 3 OPers)
 
 ###### Art. 122a
 
@@ -1013,20 +1056,20 @@ Il DFAE può, con contributi agli impiegati, cofinanziare misure volte a miglior
 Il DFAE contribuisce a sostenere le spese per la previdenza professionale della persona di accompagnamento se:
 
 - a. il contratto di previdenza è stato concluso con un organo di previdenza assoggettato alla sorveglianza assicurativa o bancaria e avente sede in Svizzera;
-- b.[^190] ...
+- b.[^194] ...
 - c. il contratto di previdenza include una clausola di esenzione dal premio in caso di invalidità.
-- d.[^191] ...
+- d.[^195] ...
 
 <sup>1bis</sup>
 
 In deroga al capoverso 1 può essere approvata una partecipazione alle spese per altre forme di previdenza se la persona di accompagnamento:
 
 - a. per motivi di salute o di età non può stipulare alcun contratto di previdenza di cui al capoverso 1; o
-- b. in caso di invalidità a seguito di malattia o infortunio è già sufficientemente assicurata in altro modo.[^192]
+- b. in caso di invalidità a seguito di malattia o infortunio è già sufficientemente assicurata in altro modo.[^196]
 
-<sup>2</sup> Il capoverso 1 si applica alle persone di accompagnamento ai sensi dell’articolo 1 capoverso 1 anche quando il luogo di lavoro è in Svizzera, ma al più presto dopo il primo trasferimento, o se esiste il diritto alle prestazioni secondo l’articolo 93.[^193]
+<sup>2</sup> Il capoverso 1 si applica alle persone di accompagnamento ai sensi dell’articolo 1 capoverso 1 anche quando il luogo di lavoro è in Svizzera, ma al più presto dopo il primo trasferimento, o se esiste il diritto alle prestazioni secondo l’articolo 93.[^197]
 
-###### Art. 124[^194] Entità del contributo (art. 114 cpv. 3 OPers)
+###### Art. 124[^198] Entità del contributo (art. 114 cpv. 3 OPers)
 
 <sup>1</sup> Se la persona di accompagnamento percepisce un reddito da attività lucrativa o sotto forma di rendita fino a 18 000 franchi l’anno, il DFAE contribuisce a far fronte alle spese per la sua previdenza professionale con un importo di 7400 franchi.
 
@@ -1038,7 +1081,7 @@ In deroga al capoverso 1 può essere approvata una partecipazione alle spese per
 
 La persona di accompagnamento non ha più diritto a ricevere una partecipazione alle spese per la previdenza professionale se:
 
-- a.[^195] l’impiegato ai sensi dell’articolo 1 capoverso 1 è rimasto in servizio in Svizzera per otto anni di seguito e non ha luogo alcun trasferimento all’estero;
+- a.[^199] l’impiegato ai sensi dell’articolo 1 capoverso 1 è rimasto in servizio in Svizzera per otto anni di seguito e non ha luogo alcun trasferimento all’estero;
 - b. l’impiegato si dimette dal DFAE;
 - c. la persona di accompagnamento raggiunge l’età ordinaria di pensionamento.
 
@@ -1050,15 +1093,15 @@ Se persone di accompagnamento subiscono perdite di patrimonio alle condizioni di
 
 # Capitolo 10: Figli
 
-## Sezione 1: Risarcimento forfettario delle spese[^196]
+## Sezione 1: Risarcimento forfettario delle spese[^200]
 
 ###### Art. 127
 
-<sup>1</sup> Gli impiegati ricevono per i figli un risarcimento forfettario delle spese di 1723 franchi per anno e per figlio, finché i figli vivono in comunione domestica con loro.[^197]
+<sup>1</sup> Gli impiegati ricevono per i figli un risarcimento forfettario delle spese di 1723 franchi per anno e per figlio, finché i figli vivono in comunione domestica con loro.[^201]
 
-<sup>2</sup> Il risarcimento delle spese è versato soltanto una volta per ciascuna economia domestica.[^198]
+<sup>2</sup> Il risarcimento delle spese è versato soltanto una volta per ciascuna economia domestica.[^202]
 
-## Sezione 1a:[^199] Contributi per la custodia di bambini complementare alla famiglia
+## Sezione 1a:[^203] Contributi per la custodia di bambini complementare alla famiglia
 
 ###### Art. 127a
 
@@ -1074,7 +1117,7 @@ Per la custodia di bambini complementare alla famiglia si applicano per analogia
 
 <sup>1</sup>
 
-Il DFAE accorda agli impiegati i contributi:[^200]
+Il DFAE accorda agli impiegati i contributi:[^204]
 
 - a. alle spese dell’istruzione di base, della riqualificazione professionale e dell’orientamento professionale;
 - b. ai maggiori costi causati da uno studio universitario o da una formazione professionale basata su un apprendistato;
@@ -1082,15 +1125,15 @@ Il DFAE accorda agli impiegati i contributi:[^200]
 
 <sup>2</sup> La DR, d’intesa con il DFF, stabilisce i requisiti che devono soddisfare la formazione e gli istituti di formazione come pure l’entità dei contributi alle spese di formazione.
 
-<sup>3</sup> La concessione di contributi alle spese di formazione è esclusa se, dal momento della loro assunzione, gli impiegati non hanno mai vissuto in comunione domestica con i figli.[^201]
+<sup>3</sup> La concessione di contributi alle spese di formazione è esclusa se, dal momento della loro assunzione, gli impiegati non hanno mai vissuto in comunione domestica con i figli.[^205]
 
 ###### Art. 129 Inizio e fine dei contributi alle spese di formazione (art. 82 cpv. 3 lett. a, 114 cpv. 3 OPers)
 
-<sup>1</sup> I contributi alle spese di formazione sono accordati al più presto per l’anno in cui il figlio compie il 4° anno d’età. È fatta salva la concessione di contributi alle spese di formazione per figli più piccoli se nel luogo d’impiego all’estero l’istruzione scolastica obbligatoria inizia prima.[^202]
+<sup>1</sup> I contributi alle spese di formazione sono accordati al più presto per l’anno in cui il figlio compie il 4° anno d’età. È fatta salva la concessione di contributi alle spese di formazione per figli più piccoli se nel luogo d’impiego all’estero l’istruzione scolastica obbligatoria inizia prima.[^206]
 
 <sup>2</sup> I contributi alle spese di formazione sono accordati fino al conseguimento della maturità o di un diploma equivalente, fino al termine della prima formazione professionale, del primo ciclo di studi universitari o alla conclusione della formazione professionale basata sull’apprendistato, al massimo tuttavia fino al compimento del 25° anno d’età.
 
-###### Art. 130[^203] Contributi alle spese di formazione in Svizzera
+###### Art. 130[^207] Contributi alle spese di formazione in Svizzera
 
 <sup>1</sup> Gli impiegati soggetti all’obbligo di trasferimento possono ricevere contributi alle spese di formazione anche in Svizzera al termine o in vista dell’impiego all’estero.
 
@@ -1108,7 +1151,7 @@ Se i figli subiscono perdite di patrimonio alle condizioni di cui all’articolo
 
 ## Sezione 1: In generale
 
-###### Art. 132[^204] Obbligo di trasferimento (art. 21 cpv. 1 lett. a e c<sup>bis</sup> LPers<sup>[^205]</sup>, art. 25 cpv. 4 OPers)
+###### Art. 132[^208] Obbligo di trasferimento (art. 21 cpv. 1 lett. a e c<sup>bis</sup> LPers<sup>[^209]</sup>, art. 25 cpv. 4 OPers)
 
 <sup>1</sup> Gli impiegati del DFAE soggetti all’obbligo di trasferimento possono essere chiamati in servizio in ogni momento alla Centrale o all’estero.
 
@@ -1135,9 +1178,9 @@ Allo scadere delle seguenti durate minime di soggiorno in luoghi d’impiego dal
 
 <sup>2</sup> Essi sono responsabili dell’uso dei loro privilegi e delle loro immunità fatto dai membri della loro economia domestica.
 
-###### Art. 135[^206] Vacanze
+###### Art. 135[^210] Vacanze
 
-I superiori possono obbligare gli impiegati a prendere le vacanze in occasione:[^207]
+I superiori possono obbligare gli impiegati a prendere le vacanze in occasione:[^211]
 
 - a. di viaggi di servizio;
 - b. di viaggi di trasferimento o di impiego;
@@ -1151,9 +1194,9 @@ Gli impiegati sono tenuti a occupare le residenze e gli alloggi di servizio dest
 
 <sup>1</sup> L’impiegato a cui non è stato assegnato alcun alloggio secondo l’articolo 136 può sceglierlo liberamente.
 
-<sup>2</sup> I capi delle rappresentanze all’estero possono, in casi motivati, limitare la scelta dell’alloggio oppure rifiutare un alloggio se esso non soddisfa i requisiti di sicurezza o la funzione degli impiegati loro subordinati.[^208]
+<sup>2</sup> I capi delle rappresentanze all’estero possono, in casi motivati, limitare la scelta dell’alloggio oppure rifiutare un alloggio se esso non soddisfa i requisiti di sicurezza o la funzione degli impiegati loro subordinati.[^212]
 
-###### Art. 138[^209] Versamento dello stipendio in valuta locale
+###### Art. 138[^213] Versamento dello stipendio in valuta locale
 
 La DR può emanare prescrizioni particolari per le rappresentanze all’estero concernenti il versamento dello stipendio nella valuta corrente nel luogo d’impiego agli impiegati retribuiti in franchi svizzeri.
 
@@ -1181,13 +1224,13 @@ I titolari di un passaporto diplomatico o di servizio devono chiedere un permess
 
 ###### Art. 142 Obbligo di notifica (art. 95 OPers)
 
-Gli impiegati notificano al servizio competente:[^210]
+Gli impiegati notificano al servizio competente:[^214]
 
 - a. la loro appartenenza a un’associazione con sede all’estero;
 - b. le pubblicazioni, le conferenze e le dichiarazioni pubbliche durante il servizio all’estero, non effettuate per lavoro, qualora riguardino la politica estera della Svizzera o l’attività del DFAE;
 - c. l’abbandono dello Stato di residenza.
 
-###### Art. 143[^211]
+###### Art. 143[^215]
 
 ###### Art. 144 Titoli e insegne cavalleresche di autorità estere
 
@@ -1223,55 +1266,55 @@ Gli impiegati o le persone di accompagnamento, che devono fare una deposizione d
 
 ###### Art. 149
 
-<sup>1</sup> Le decisioni di trasferimento secondo l’articolo 34 capoverso 1<sup>bis</sup> della legge del 24 marzo 2000<sup>[^212]</sup> sul personale federale (LPers) e l’articolo 6 della presente ordinanza possono essere riesaminate nell’ambito di una procedura di obiezione.[^213]
+<sup>1</sup> Le decisioni di trasferimento secondo l’articolo 34 capoverso 1<sup>bis</sup> della legge del 24 marzo 2000<sup>[^216]</sup> sul personale federale (LPers) e l’articolo 6 della presente ordinanza possono essere riesaminate nell’ambito di una procedura di obiezione.[^217]
 
-<sup>2</sup> Gli impiegati soggetti all’obbligo di trasferimento possono invocare per la via di servizio motivi secondo l’articolo 132 capoverso 4 che dal loro punto di vista si oppongono a una decisione di trasferimento. Il DFAE decide in merito dopo aver consultato la commissione di trasferimento.[^214]
+<sup>2</sup> Gli impiegati soggetti all’obbligo di trasferimento possono invocare per la via di servizio motivi secondo l’articolo 132 capoverso 4 che dal loro punto di vista si oppongono a una decisione di trasferimento. Il DFAE decide in merito dopo aver consultato la commissione di trasferimento.[^218]
 
 <sup>3</sup> La composizione e i compiti della commissione di trasferimento sono disciplinati in un regolamento emanato dal DFAE.
 
-## Sezione 2: Riesame dell’eliminazione delle divergenze[^215]
+## Sezione 2: Riesame dell’eliminazione delle divergenze[^219]
 
-###### Art. 150[^216]
+###### Art. 150[^220]
 
-###### Art. 151[^217] ...[^218]
+###### Art. 151[^221] ...[^222]
 
-Il riesame dell’eliminazione delle divergenze secondo l’articolo 6 capoverso 2 O‑OPers[^219] è effettuato:
+Il riesame dell’eliminazione delle divergenze secondo l’articolo 6 capoverso 2 O‑OPers[^223] è effettuato:
 
 - a. dal capo della DR per i capimissione;
 - b. dal capo del personale del DFAE per il rimanente personale.
 
 ## Sezione 3: ...
 
-###### Art. 152 e 153[^220]
+###### Art. 152 e 153[^224]
 
-###### Art. 154 e 155[^221]
+###### Art. 154 e 155[^225]
 
 # Capitolo 13: Disposizioni finali
 
 ## Sezione 1: Istruzioni
 
-###### Art. 156 ...[^222]
+###### Art. 156 ...[^226]
 
 La DR emana istruzioni nei seguenti settori:
 
 - a. valutazione del personale (art. 10 segg.);
-- b.[^223] procedura di ammissione (art. 14–19);
+- b.[^227] procedura di ammissione (art. 14–19);
 - c. indicizzazione dei luoghi d’impiego (art. 23);
 - d. indennità speciali per impieghi in regioni di crisi (art. 36);
-- e.[^224] ...
+- e.[^228] ...
 - f. orario settimanale del lavoro (art. 47);
 - g. servizio di picchetto (art. 44 e 49);
-- h.[^225] vacanze e congedi (art. 53–60);
+- h.[^229] vacanze e congedi (art. 53–60);
 - i. rimborso di viaggi che non sono viaggi di servizio (art. 61 e 64 cpv. 2);
 - j. rimborso di pernottamenti e pasti all’estero (art. 67);
 - k. spese per la partecipazione a concorsi di ammissione (art. 68 e 69);
-- l.[^226] rimborso in caso di impieghi temporanei all’estero e di viaggi di revisione (art. 70–72);
+- l.[^230] rimborso in caso di impieghi temporanei all’estero e di viaggi di revisione (art. 70–72);
 - m. stipendio e altre prestazioni in caso di malattia e infortunio come pure di servizio militare e servizio civile all’estero (art. 74 e 78);
 - n. rimborsi in caso di trasferimenti (art. 90 segg.);
-- o.[^227] rimborsi di spese di viaggio per lutti, viaggi a scopo di trattamento medico, viaggi per consultazioni e visite (art. 94–99);
+- o.[^231] rimborsi di spese di viaggio per lutti, viaggi a scopo di trattamento medico, viaggi per consultazioni e visite (art. 94–99);
 - p. contributo alla locazione di alloggi (art. 100);
-- q.[^228] rimborso per la tutela degli interessi (art. 101 segg.);
-- r.[^229] importi forfettari per la tutela degli interessi (art. 103 segg.);
+- q.[^232] rimborso per la tutela degli interessi (art. 101 segg.);
+- r.[^233] importi forfettari per la tutela degli interessi (art. 103 segg.);
 - s. determinazione e aggiornamento dell’adeguamento al potere d’acquisto (art. 108 segg.);
 - t. calcolo individuale della deduzione per i minori costi dovuti all’esenzione fiscale (art. 113);
 - u. prestiti (art. 114 segg.);
@@ -1287,18 +1330,18 @@ La DR emana istruzioni nei seguenti settori:
 
 Sono abrogati i seguenti regolamenti:
 
-- a. il regolamento d’esecuzione I del 21 dicembre 2001[^230];
-- b. il regolamento d’esecuzione II del 6 aprile 1976[^231];
-- c. il regolamento d’esecuzione V del 1° gennaio 2002[^232];
-- d. il regolamento d’esecuzione VII del 1° gennaio 2002[^233].
+- a. il regolamento d’esecuzione I del 21 dicembre 2001[^234];
+- b. il regolamento d’esecuzione II del 6 aprile 1976[^235];
+- c. il regolamento d’esecuzione V del 1° gennaio 2002[^236];
+- d. il regolamento d’esecuzione VII del 1° gennaio 2002[^237].
 
 <sup>2</sup> I seguenti regolamenti sono modificati come segue:
 
-...[^234]
+...[^238]
 
 ## Sezione 3: Disposizioni transitorie
 
-###### Art. 158[^235]
+###### Art. 158[^239]
 
 ###### Art. 159 Mantenimento della classe di stipendio in corso (art. 33)
 
@@ -1306,17 +1349,17 @@ Sono abrogati i seguenti regolamenti:
 
 <sup>2</sup> Impiegati del servizio consolare, che all’entrata in vigore della presente ordinanza rientrano nelle classi di stipendio 10, 17, 21 e 25, mantengono tali classi di stipendio fino alla promozione successiva.
 
-###### Art. 160[^236] Disposizioni transitorie relative alla modifica del 14 giugno 2013
+###### Art. 160[^240] Disposizioni transitorie relative alla modifica del 14 giugno 2013
 
-Per gli impiegati del DFAE soggetti all’obbligo di trasferimento e il personale della DSC soggetto a rotazione, che in virtù dell’articolo 8 capoverso 2 dell’ordinanza del 20 febbraio 2013[^237] concernente il pensionamento in particolari categorie di personale hanno richiesto il pensionamento anticipato secondo il diritto anteriore, continuano ad essere applicabili gli articoli 22–25, 158 e l’allegato 1[^238] del diritto anteriore.
+Per gli impiegati del DFAE soggetti all’obbligo di trasferimento e il personale della DSC soggetto a rotazione, che in virtù dell’articolo 8 capoverso 2 dell’ordinanza del 20 febbraio 2013[^241] concernente il pensionamento in particolari categorie di personale hanno richiesto il pensionamento anticipato secondo il diritto anteriore, continuano ad essere applicabili gli articoli 22–25, 158 e l’allegato 1[^242] del diritto anteriore.
 
-###### Art. 161[^239] Disposizioni transitorie della modifica del 29 novembre 2013
+###### Art. 161[^243] Disposizioni transitorie della modifica del 29 novembre 2013
 
 <sup>1</sup> Le promozioni che diventano effettive il 1° gennaio 2014 sono rette dal diritto anteriore o, se più favorevoli per la persona interessata, dalle disp osizioni della modifica del 29 novembre 2013.
 
 <sup>2</sup> In deroga all’articolo 26 capoverso 3 le promozioni in una funzione superiore sono effettive a partire dal 1° gennaio 2014.
 
-###### Art. 161a[^240] Disposizioni transitorie della modifica del 16 novembre 2014
+###### Art. 161a[^244] Disposizioni transitorie della modifica del 16 novembre 2014
 
 <sup>1</sup> I rapporti di lavoro con il personale soggetto a rotazione ai sensi dell’articolo 3 lettera f del diritto anteriore sono retti dal nuovo diritto alla scadenza dei termini di cui all’articolo 30*a* capoversi 1–3 OPers. Sono fatte salve le eccezioni per gli impiegati dai quali non può essere ragionevolmente preteso l’adempimento dell’obbligo di trasferimento. Questi impiegati continuano a essere occupati nella funzione attuale o in una nuova funzione ragionevolmente esigibile, ma non appartengono più al personale soggetto a rotazione.
 
@@ -1324,13 +1367,13 @@ Per gli impiegati del DFAE soggetti all’obbligo di trasferimento e il personal
 
 <sup>3</sup> Per la partecipazione alle spese ai sensi dell’articolo 123 capoverso 2, al personale soggetto a rotazione secondo l’articolo 3 lettera f del diritto anteriore, per quanto sia soggetto all’obbligo di trasferimento secondo il nuovo diritto, sono computati come trasferimenti gli impieghi svolti all’estero nei quattro anni precedenti l’entrata in vigore della modifica del 16 novembre 2014.
 
-###### Art. 161b[^241] Disposizioni transitorie della modifica del 3 maggio 2018: diritto applicabile
+###### Art. 161b[^245] Disposizioni transitorie della modifica del 3 maggio 2018: diritto applicabile
 
 <sup>1</sup> Tutti i rapporti di lavoro conclusi prima del 1° gennaio 2019 e che proseguono oltre questa data sono retti dal nuovo diritto dal 1° gennaio 2019.
 
-<sup>2</sup> Gli impiegati dei servizi di carriera secondo l’articolo 2 capoverso 2 O-OPers-DFAE nella versione del 1° gennaio 2017 ricevono entro il 1° gennaio 2019 un nuovo contratto di lavoro scritto secondo l’articolo 8 LPers[^242].
+<sup>2</sup> Gli impiegati dei servizi di carriera secondo l’articolo 2 capoverso 2 O-OPers-DFAE nella versione del 1° gennaio 2017 ricevono entro il 1° gennaio 2019 un nuovo contratto di lavoro scritto secondo l’articolo 8 LPers[^246].
 
-###### Art. 161c[^243] Disposizioni transitorie della modifica del 3 maggio 2018: appartenenza ai servizi
+###### Art. 161c[^247] Disposizioni transitorie della modifica del 3 maggio 2018: appartenenza ai servizi
 
 Dal 1° gennaio 2019 l’appartenenza ai servizi è la seguente:
 
@@ -1340,7 +1383,7 @@ Dal 1° gennaio 2019 l’appartenenza ai servizi è la seguente:
 - d. gli impiegati del servizio consolare secondo l’articolo 2 capoverso 2 lettera b del diritto anteriore che sono già stati promossi nella fascia di funzione 2 del servizio consolare o svolgono al DFAE una funzione finora classificata nella fascia di funzione 2 o 3 del servizio consolare appartengono alla carriera affari consolari, gestione e finanze secondo l’articolo 2 lettera c del nuovo diritto;
 - e. i restanti impiegati del servizio consolare secondo il diritto anteriore appartengono al personale specializzato secondo l’articolo 2 del nuovo diritto soggetto all’obbligo di trasferimento.
 
-###### Art. 161d[^244] Disposizioni transitorie della modifica del 3 maggio 2018: stipendio acquisito
+###### Art. 161d[^248] Disposizioni transitorie della modifica del 3 maggio 2018: stipendio acquisito
 
 <sup>1</sup> Se lo stipendio degli impiegati dei servizi di carriera secondo l’articolo 2 capoverso 2 del diritto anteriore supera l’importo massimo della classe di stipendio della funzione che svolgono il 1° gennaio 2019, esso rimane invariato almeno fino al successivo trasferimento.
 
@@ -1359,9 +1402,16 @@ Lo stipendio degli impiegati di cui all’articolo 2 capoverso 2 lettera b del d
 
 <sup>5</sup> Nei casi di cui ai capoversi 1–4 e fintantoché lo stipendio supera l’ammontare giustificato in base alla valutazione della funzione, non è versata la compensazione del rincaro e non è accordato alcun aumento di stipendio.
 
-###### Art. 161e[^245] Disposizione transitoria della modifica del 30 ottobre 2020
+###### Art. 161e[^249] Disposizione transitoria della modifica del 30 ottobre 2020
 
 I contributi alle spese di formazione in Svizzera che al momento dell’entrata in vigore della modifica del 30 ottobre sono stati concessi agli impiegati secondo l’articolo 130 del diritto anteriore possono essere accordati secondo il diritto anteriore fino al prossimo trasferimento all’estero, al massimo tuttavia fino al 31 luglio 2023.
+
+###### Art. 161f[^250] Disposizioni transitorie della modifica del 31 marzo 2025: appartenenza ai servizi
+
+Dal 1° aprile 2025 l’appartenenza ai servizi è la seguente:
+
+- a. gli impiegati della carriera affari consolari, gestione e finanze secondo l’articolo 2 lettera c del diritto anteriore appartengono al personale consolare con funzioni dirigenziali della carriera consolare secondo l’articolo 2 lettera c del nuovo diritto;
+- b. i membri del personale specializzato secondo l’articolo 2 del diritto anteriore che svolgono compiti consolari appartengono al personale consolare specializzato della carriera consolare secondo l’articolo 2 lettera c del nuovo diritto.
 
 ## Sezione 4: Entrata in vigore
 
@@ -1475,247 +1525,252 @@ L’adeguamento al potere d’acquisto (APA) da applicare dipende dall’indice 
 | * Per indici comparativi inferiori o superiori secondo lo stesso modello. |  |
 
 [^1]: RS 172.220.111.3
-[^2]: Nuovo testo giusta il n. I dell’O del DFAE del 16 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4453).
-[^3]: Nuovo testo giusta il n. I dell’O del DFAE del 3 mag. 2018, in vigore dal 1° gen. 2019 (RU 2018 1867).
-[^4]: Nuovo testo giusta il n. I dell’O del DFAE del 30 ott. 2020, in vigore dal 1° gen. 2021 (RU 2020 4745).
-[^5]: Introdotta dal n. I dell’O del DFAE del 29 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4569).
-[^6]: Nuovo testo giusta il n. I dell’O del DFAE del 29 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4569).
-[^7]: Nuovo testo giusta il n. I dell’O del DFAE del 15 set. 2009, in vigore dal 1° ott. 2009 (RU 2009 4705).
-[^8]: Nuova espr. giusta il n. I dell’O del DFAE del 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1771). Di detta mod. é tenuto conto in tutto il presente testo.
-[^9]: Abrogata dal n. I dell’O del DFAE del 3 mag. 2018, con effetto dal 1° gen. 2019 (RU 2018 1867).
-[^10]: Nuovo testo giusta il n. I dell’O del DFAE del 9 mar. 2014, in vigore dal 1° apr. 2014 (RU 2014 691).
-[^11]: Nuovo testo giusta il n. I dell’O del DFAE del 3 mag. 2018, in vigore dal 1° gen. 2019 (RU 2018 1867).
-[^12]: Abrogato dal n. I dell’O del DFAE del 3 mag. 2018, con effetto dal 1° gen. 2019 (RU 2018 1867).
-[^13]: Nuovo testo giusta il n. I dell’O del DFAE del 3 mag. 2018, in vigore dal 1° gen. 2019 (RU 2018 1867).
-[^14]: Nuovo testo giusta il n. I dell’O del DFAE del 30 ott. 2020, in vigore dal 1° gen. 2021 (RU 2020 4745).
-[^15]: Introdotto dal n. I dell’O del DFAE del 30 ott. 2020, in vigore dal 1° gen. 2021 (RU 2020 4745).
-[^16]: Abrogata dal n. I dell’O del DFAE del 30 ott. 2020, con effetto dal 1° gen. 2021 (RU 2020 4745).
-[^17]: Nuovo testo giusta il n. I dell’O del DFAE del 1° feb. 2008, in vigore dal 15 feb. 2008 (RU 2008 347).
-[^18]: RS 0.191.01
-[^19]: RS 0.191.02
-[^20]: Abrogata dal n. I dell’O del DFAE del 14 giu. 2013, con effetto dal 1° lug. 2013 (RU 2013 1771).
-[^21]: Nuovo testo giusta il n. I dell’O del DFAE del 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1771).
-[^22]: Nuovo testo giusta il n. I dell’O del DFAE del 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1771).
-[^23]: Nuovo testo giusta il n. I dell’O del DFAE del 3 mag. 2018, in vigore dal 1° gen. 2019 (RU 2018 1867).
-[^24]: Nuovo testo giusta il n. I dell’O del DFAE del 3 mag. 2018, in vigore dal 1° gen. 2019 (RU 2018 1867).
-[^25]: Abrogata dal n. I dell’O del DFAE del 9 mar. 2014, con effetto dal 1° apr. 2014 (RU 2014 691).
-[^26]: Nuovo testo giusta il n. I dell’O del DFAE del 3 mag. 2018, in vigore dal 1° gen. 2019 (RU 2018 1867).
-[^27]: Nuovo testo giusta il n. I dell’O del DFAE del 3 mag. 2018, in vigore dal 1° gen. 2019 (RU 2018 1867).
-[^28]: Nuovo testo giusta il n. I dell’O del DFAE del 16 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4453).
-[^29]: Abrogato dal n. I dell’O del DFAE del 3 mag. 2018, con effetto dal 1° gen. 2019 (RU 2018 1867).
-[^30]: Nuovo testo giusta il n. I dell’O del DFAE del 3 mag. 2018, in vigore dal 1° gen. 2019 (RU 2018 1867).
-[^31]: Nuovo testo giusta il n. I dell’O del DFAE del 13 dic. 2021, in vigore dal 1° mar. 2022 (RU 2021 874).
-[^32]: Nuovo testo giusta il n. I dell’O del DFAE del 30 ott. 2020, in vigore dal 1° gen. 2021 (RU 2020 4745).
-[^33]: Nuovo testo giusta il n. I dell’O del DFAE del 30 ott. 2020, in vigore dal 1° gen. 2021 (RU 2020 4745).
-[^34]: Nuovo testo giusta il n. I dell’O del DFAE del 13 dic. 2021, in vigore dal 1° mar. 2022 (RU 2021 874).
-[^35]: Nuovo testo giusta il n. I dell’O del DFAE del 13 dic. 2021, in vigore dal 1° mar. 2022 (RU 2021 874).
-[^36]: Nuovo testo giusta il n. I dell’O del DFAE del 13 dic. 2021, in vigore dal 1° mar. 2022 (RU 2021 874).
-[^37]: Introdotta dal n. I dell’O del DFAE del 30 ott. 2020, in vigore dal 1° gen. 2021 (RU 2020 4745).
-[^38]: Nuovo testo giusta il n. I dell’O del DFAE del 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1771).
-[^39]: Nuovo testo giusta il n. I dell’O del DFAE del 3 mag. 2018, in vigore dal 1° gen. 2019 (RU 2018 1867).
-[^40]: Abrogati dal n. I dell’O del DFAE del 3 mag. 2018, con effetto dal 1° gen. 2019 (RU 2018 1867).
-[^41]: Abrogato dal n. I dell’O del DFAE del 17 feb. 2009, con effetto dal 1° mar. 2009 (RU 2009 737).
-[^42]: Abrogati dal n. I dell’O del DFAE del 3 mag. 2018, con effetto dal 1° gen. 2019 (RU 2018 1867).
-[^43]: Nuovo testo giusta il n. I dell’O del DFAE del 3 mag. 2018, in vigore dal 1° gen. 2019 (RU 2018 1867).
-[^44]: Nuovo testo giusta il n. I dell’O del DFAE del 28 set. 2005, in vigore dal 1° nov. 2005 (RU 2005 4703).
-[^45]: Nuovo testo giusta il n. I dell’O del DFAE del 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1771).
-[^46]: Nuovo testo giusta il n. I dell’O del DFAE del 16 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4453).
-[^47]: RS 832.20
-[^48]: RS 832.20
-[^49]: RS 172.220.111.31
-[^50]: Nuovo testo giusta il n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 4959).
-[^51]: Abrogati dal n. I dell’O del DFAE del 24 ott. 2008, con effetto dal 1° gen. 2009 (RU 2008 4959).
-[^52]: Nuovo testo giusta il n. I dell’O del DFAE del 29 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4569).
-[^53]: Nuovo testo giusta il n. I dell’O del DFAE del 29 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4569).
-[^54]: Nuovo testo giusta il n. I dell’O del DFAE del 13 dic. 2021, in vigore dal 1° mar. 2022 (RU 2021 874).
-[^55]: Nuovo testo giusta il n. I dell’O del DFAE del 29 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4569).
-[^56]: RS 172.220.111.31
-[^57]: Nuovo testo giusta il n. I dell’O del DFAE del 29 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4569).
-[^58]: Abrogati dal n. I dell’O del DFAE del 17 feb. 2009, con effetto dal 1° mar. 2009 (RU 2009 737).
-[^59]: Nuovo testo giusta il n. I dell’O del DFAE del 9 mar. 2014, in vigore dal 1° apr. 2014 (RU 2014 691).
-[^60]: Nuovo testo giusta il n. I dell’O del DFAE del 29 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4569).
-[^61]: Nuovo testo giusta il n. I dell’O del DFAE del 17 feb. 2009, in vigore dal 1° mar. 2009 (RU 2009 737).
-[^62]: Nuovo testo giusta il n. I dell’O del DFAE del 9 mar. 2014, in vigore dal 1° apr. 2014 (RU 2014 691).
-[^63]: Abrogato dal n. I dell’O del DFAE del 29 nov. 2013, con effetto dal 1° gen. 2014 (RU 2013 4569).
-[^64]: Nuovo testo giusta il n. I dell’O del DFAE del 29 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4569).
-[^65]: Nuovo testo giusta il n. I dell’O del DFAE del 9 mar. 2014, in vigore dal 1° apr. 2014 (RU 2014 691).
-[^66]: Abrogato dal n. I dell’O del DFAE del 24 ott. 2008, con effetto dal 1° gen. 2009 (RU 2008 4959).
-[^67]: Nuovo testo giusta il n. I dell’O del DFAE del 29 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4569).
-[^68]: Nuovo testo giusta il n. I dell’O del DFAE del 28 set. 2005, in vigore dal 1° nov. 2005 (RU 2005 4703).
-[^69]: Nuovo testo giusta il n. I dell’O del DFAE del 28 set. 2005, in vigore dal 1° nov. 2005 (RU 2005 4703).
-[^70]: Abrogati dal n. I dell’O del DFAE del 2 lug. 2023, con effetto dal 1° gen. 2024 (RU 2023 420).
-[^71]: Nuovo testo giusta il n. I dell’O del DFAE del 2 lug. 2023, in vigore dal 1° gen. 2024 (RU 2023 420).
-[^72]: Nuovo testo giusta il n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 4959).
-[^73]: Nuovo testo giusta il n. I dell’O del DFAE del 28 set. 2005, in vigore dal 1° nov. 2005 (RU 2005 4703).
-[^74]: Nuovo testo giusta il n. I dell’O del DFAE del 2 lug. 2023, in vigore dal 1° gen. 2024 (RU 2023 420).
-[^75]: RS 172.220.111.31
-[^76]: Nuovo testo giusta il n. I dell’O del DFAE del 28 set. 2005, in vigore dal 1° nov. 2005 (RU 2005 4703).
-[^77]: Nuovo testo giusta il n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 4959).
-[^78]: Nuovo testo giusta il n. I dell’O del DFAE del 1° feb. 2008, in vigore dal 15 feb. 2008 (RU 2008 347).
-[^79]: Nuovo testo giusta il n. I dell’O del DFAE del 19 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4897).
-[^80]: Nuovo testo giusta il n. I dell’O del DFAE del 15 set. 2009, in vigore dal 1° ott. 2009 (RU 2009 4705).
-[^81]: Introdotta dal n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 4959).
-[^82]: Nuovo testo giusta il n. I dell’O del DFAE del 29 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4569).
-[^83]: RS 172.220.111.31
-[^84]: Nuovo testo giusta il n. I dell’O del DFAE del 9 mar. 2014, in vigore dal 1° apr. 2014 (RU 2014 691).
-[^85]: Nuovo testo giusta il n. I dell’O del DFAE del 29 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4569).
-[^86]: RS 172.220.111.31
-[^87]: Nuovo testo giusta il n. I dell’O del DFAE del 3 mag. 2018, in vigore dal 1° gen. 2019 (RU 2018 1867).
-[^88]: Nuovo testo giusta il n. I dell’O del DFAE del 29 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4569).
-[^89]: Nuovo testo giusta il n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 4959).
-[^90]: Nuovo testo giusta il n. I dell’O del DFAE del 30 ott. 2020, in vigore dal 1° gen. 2021 (RU 2020 4745).
-[^91]: Nuovo testo giusta il n. I dell’O del DFAE del 9 mar. 2014, in vigore dal 1° apr. 2014 (RU 2014 691).
-[^92]: Nuovo testo giusta il n. I dell’O del DFAE del 30 ott. 2020, in vigore dal 1° gen. 2021 (RU 2020 4745).
-[^93]: Abrogato dal n. I dell’O del DFAE del 24 ott. 2008, con effetto dal 1° gen. 2009 (RU 2008 4959).
-[^94]: Nuovo testo giusta il n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 4959).
-[^95]: Nuovo testo giusta il n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 4959).
-[^96]: Nuovo testo giusta il n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 4959).
-[^97]: RS 172.220.111.31
-[^98]: Nuovo testo giusta il n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 4959).
-[^99]: Introdotto dal n. I dell’O del DFAE del 30 ott. 2020, in vigore dal 1° gen. 2021 (RU 2020 4745).
-[^100]: Nuovo testo giusta il n. I dell’O del DFAE del 29 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4569).
-[^101]: Nuovo testo giusta il n. I dell’O del DFAE del 29 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4569).
-[^102]: RS 172.220.111.31
-[^103]: Abrogato dal n. I dell’O del DFAE del 24 ott. 2008, con effetto dal 1° gen. 2009 (RU 2008 4959).
-[^104]: Nuovo testo giusta il n. I dell’O del DFAE del 29 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4569).
-[^105]: RS 172.220.111.31
-[^106]: Nuovo testo giusta il n. I dell’O del DFAE del 9 mar. 2014, in vigore dal 1° apr. 2014 (RU 2014 691).
-[^107]: Nuovo testo giusta il n. I dell’O del DFAE del 15 set. 2009, in vigore dal 1° ott. 2009 (RU 2009 4705).
-[^108]: Nuovo testo giusta il n. I dell’O del DFAE del 1° feb. 2008, in vigore dal 15 feb. 2008 (RU 2008 347).
-[^109]: Abrogata dal n. I dell’O del DFAE del 24 ott. 2008, con effetto dal 1° gen. 2009 (RU 2008 4959).
-[^110]: Introdotto dal n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 4959).
-[^111]: Nuovo testo giusta il n. I dell’O del DFAE del 28 set. 2005, in vigore dal 1° nov. 2005 (RU 2005 4703).
-[^112]: Nuovo testo giusta il n. I dell’O del DFAE del 13 dic. 2021, in vigore dal 1° mar. 2022 (RU 2021 874).
-[^113]: Nuovo testo giusta il n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 4959).
-[^114]: Nuovo testo giusta il n. I dell’O del DFAE del 13 dic. 2021, in vigore dal 1° mar. 2022 (RU 2021 874).
-[^115]: Nuovo testo giusta il n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 4959).
-[^116]: Nuovo testo giusta il n. I dell’O del DFAE del 30 ott. 2020, in vigore dal 1° gen. 2021 (RU 2020 4745).
-[^117]: Nuovo testo giusta il n. I dell’O del DFAE del 29 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4569).
-[^118]: Nuovo testo giusta il n. I dell’O del DFAE del 13 dic. 2021, in vigore dal 1° mar. 2022 (RU 2021 874).
-[^119]: Nuovo testo giusta il n. I dell’O del DFAE del 29 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4569).
-[^120]: Introdotto dal n. I dell’O del DFAE del 29 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4569).
-[^121]: Nuovo testo giusta il n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 4959).
-[^122]: Nuovo testo giusta il n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 4959).
-[^123]: Nuovo testo giusta il n. I dell’O del DFAE del 15 set. 2009, in vigore dal 1° ott. 2009 (RU 2009 4705).
-[^124]: Nuovo testo giusta il n. I dell’O del DFAE del 15 set. 2009, in vigore dal 1° ott. 2009 (RU 2009 4705).
-[^125]: Nuovo testo giusta il n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 4959).
-[^126]: Nuovo testo giusta il n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 4959).
-[^127]: Nuovo testo giusta il n. I dell’O del DFAE del 29 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4569).
-[^128]: Nuovo testo giusta il n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 4959).
-[^129]: Introdotto dal n. I dell’O del DFAE del 24 ott. 2008 (RU 2008 4959). Nuovo testo giusta il n. I dell’O del DFAE del 29 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4569).
-[^130]: Nuovo testo giusta il n. I dell’O del DFAE del 1° feb. 2008, in vigore dal 15 feb. 2008 (RU 2008 347).
-[^131]: Nuovo testo giusta il n. I dell’O del DFAE del 1° feb. 2008, in vigore dal 15 feb. 2008 (RU 2008 347).
-[^132]: Introdotto dal n. I dell’O del DFAE del 29 nov. 2013 (RU 2013 4569). Nuovo testo giusta il n. I dell’O del DFAE del 16 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4453).
-[^133]: Nuovo testo giusta il n. I dell’O del DFAE del 28 set. 2005, in vigore dal 1° nov. 2005 (RU 2005 4703).
-[^134]: Nuovo testo giusta il n. I dell’O del DFAE del 1° feb. 2008, in vigore dal 15 feb. 2008 (RU 2008 347).
-[^135]: Nuovo testo giusta il n. I dell’O del DFAE del 29 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4569).
-[^136]: Introdotto dal n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 4959).
-[^137]: Nuovo testo giusta il n. I dell’O del DFAE del 13 dic. 2021, in vigore dal 1° mar. 2022 (RU 2021 874).
-[^138]: Nuovo testo giusta il n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 4959).
-[^139]: Nuovo testo giusta il n. I dell’O del DFAE del 19 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4897).
-[^140]: Nuovo testo giusta il n. I dell’O del DFAE del 29 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4569).
-[^141]: Nuovo testo giusta il n. I dell’O del DFAE del 29 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4569).
-[^142]: Nuovo testo giusta il n. I dell’O del DFAE del 19 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4897).
-[^143]: Nuovo testo giusta il n. I dell’O del DFAE del 19 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4897).
-[^144]: Introdotto dal n. I dell’O del DFAE del 3 mag. 2018, in vigore dal 1° gen. 2019 (RU 2018 1867).
-[^145]: Introdotto dal n. I dell’O del DFAE del 19 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4897).
-[^146]: Introdotto dal n. I dell’O del DFAE del 19 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4897).
-[^147]: Nuovo testo giusta il n. I dell’O del DFAE del 13 dic. 2021, in vigore dal 1° mar. 2022 (RU 2021 874).
-[^148]: Nuovo testo giusta il n. I dell’O del DFAE del 19 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4897).
-[^149]: Nuovo testo giusta il n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 4959).
-[^150]: Nuovo testo giusta il n. I dell’O del DFAE del 28 set. 2005, in vigore dal 1° nov. 2005 (RU 2005 4703).
-[^151]: Nuovo testo giusta il n. I dell’O del DFAE del 29 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4569).
-[^152]: Abrogato dal n. I dell’O del DFAE del 3 mag. 2018, con effetto dal 1° gen. 2019 (RU 2018 1867).
-[^153]: Abrogato dal n. I dell’O del DFAE del 28 set. 2005, con effetto dal 1° nov. 2005 (RU 2005 4703).
-[^154]: Nuovo testo giusta il n. I dell’O del DFAE del 15 set. 2009, in vigore dal 1° ott. 2009 (RU 2009 4705).
-[^155]: Nuovo testo giusta il n. I dell’O del DFAE del 19 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4897).
-[^156]: Nuovo testo giusta il n. I dell’O del DFAE del 3 mag. 2018, in vigore dal 1° gen. 2019 (RU 2018 1867).
-[^157]: Nuovo testo giusta il n. I dell’O del DFAE del 15 set. 2009, in vigore dal 1° ott. 2009 (RU 2009 4705).
-[^158]: Nuovo testo giusta il n. I dell’O del DFAE del 15 set. 2009, in vigore dal 1° ott. 2009 (RU 2009 4705).
-[^159]: Nuovo testo giusta il n. I dell’O del DFAE del 15 set. 2009, in vigore dal 1° ott. 2009 (RU 2009 4705).
-[^160]: Nuovo testo giusta il n. I dell’O del DFAE del 19 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4897).
-[^161]: Abrogato dal n. I dell’O del DFAE del 19 nov. 2015, con effetto dal 1° gen. 2016 (RU 2015 4897).
-[^162]: Nuovo testo giusta il n. I dell’O del DFAE del 3 mag. 2018, in vigore dal 1° gen. 2019 (RU 2018 1867).
-[^163]: Nuovo testo giusta il n. I dell’O del DFAE del 30 ott. 2020, in vigore dal 1° gen. 2021 (RU 2020 4745).
-[^164]: Nuovo testo giusta il n. I dell’O del DFAE del 3 mag. 2018, in vigore dal 1° gen. 2019 (RU 2018 1867).
-[^165]: Nuovo testo giusta il n. I dell’O del DFAE del 30 ott. 2020, in vigore dal 1° gen. 2021 (RU 2020 4745).
-[^166]: Nuovo testo giusta il n. I dell’O del DFAE del 28 set. 2005, in vigore dal 1° nov. 2005 (RU 2005 4703).
-[^167]: Nuovo testo giusta il n. I dell’O del DFAE del 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1771).
-[^168]: Nuovo testo giusta il n. I dell’O del DFAE del 13 dic. 2021, in vigore dal 1° mar. 2022 (RU 2021 874).
-[^169]: Nuovo testo giusta il n. I dell’O del DFAE del 28 set. 2005, in vigore dal 1° nov. 2005 (RU 2005 4703).
-[^170]: Nuovo testo giusta il n. I dell’O del DFAE del 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1771).
-[^171]: Nuovo testo giusta il n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 4959).
-[^172]: Abrogata dal n. I dell’O del DFAE del 13 dic. 2021, con effetto dal 1° mar. 2022 (RU 2021 874).
-[^173]: Nuovo testo giusta il n. I dell’O del DFAE del 28 set. 2005, in vigore dal 1° nov. 2005 (RU 2005 4703).
-[^174]: Nuovo testo giusta il n. I dell’O del DFAE del 28 set. 2005, in vigore dal 1° nov. 2005 (RU 2005 4703).
-[^175]: Nuovo testo giusta il n. I dell’O del DFAE del 9 mar. 2014, in vigore dal 1° apr. 2014 (RU 2014 691).
-[^176]: Nuovo testo giusta il n. I dell’O del DFAE del 9 mar. 2014, in vigore dal 1° apr. 2014 (RU 2014 691).
-[^177]: Nuovo testo giusta il n. I dell’O del DFAE del 29 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4569).
-[^178]: Nuovo testo giusta il n. I dell’O del DFAE del 29 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4569).
-[^179]: Abrogato dal n. I dell’O del DFAE del 29 nov. 2013, con effetto dal 1° gen. 2014 (RU 2013 4569).
-[^180]: Nuovo testo giusta il n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 4959).
-[^181]: Introdotto dal n. I dell’O del DFAE del 15 set. 2009 (RU 2009 4705). Nuovo testo giusta il n. I dell’O del DFAE del 9 mar. 2014, in vigore dal 1° apr. 2014 (RU 2014 691).
-[^182]: Nuovo testo giusta il n. I dell’O del DFAE del 15 set. 2009, in vigore dal 1° ott. 2009 (RU 2009 4705).
-[^183]: Nuovo testo giusta il n. I dell’O del DFAE del 28 set. 2005, in vigore dal 1° nov. 2005 (RU 2005 4703).
-[^184]: Nuovo testo giusta il n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 4959).
-[^185]: Nuovo testo giusta il n. I dell’O del DFAE del 13 dic. 2021, in vigore dal 1° mar. 2022 (RU 2021 874).
-[^186]: Nuovo testo giusta il n. I dell’O del DFAE del 15 set. 2009, in vigore dal 1° ott. 2009 (RU 2009 4705).
-[^187]: Nuovo testo giusta il n. I dell’O del DFAE del 15 set. 2009, in vigore dal 1° ott. 2009 (RU 2009 4705).
-[^188]: Nuovo testo giusta il n. I dell’O del DFAE del 30 ott. 2020, in vigore dal 1° gen. 2021 (RU 2020 4745).
-[^189]: Introdotta dal n. I dell’O del DFAE del 30 ott. 2020, in vigore dal 1° gen. 2021 (RU 2020 4745).
-[^190]: Abrogata dal n. I dell’O del DFAE del 30 ott. 2020, con effetto dal 1° gen. 2021 (RU 2020 4745).
-[^191]: Abrogata dal n. I dell’O del DFAE del 29 nov. 2013, con effetto dal 1° gen. 2014 (RU 2013 4569).
-[^192]: Introdotto dal n. I dell’O del DFAE del 3 mag. 2018, in vigore dal 1° gen. 2019 (RU 2018 1867).
-[^193]: Introdotto dal n. I dell’O del DFAE del 28 set. 2005 (RU 2005 4703). Nuovo testo giusta il n. I dell’O del DFAE del 16 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4453).
-[^194]: Nuovo testo giusta il n. I dell’O del DFAE del 29 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4569).
-[^195]: Nuovo testo giusta il n. I dell’O del DFAE del 16 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4453).
-[^196]: Nuovo testo giusta il n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 4959).
-[^197]: Nuovo testo giusta il n. I dell’O del DFAE del 13 dic. 2021, in vigore dal 1° mar. 2022 (RU 2021 874).
-[^198]: Nuovo testo giusta il n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 4959).
-[^199]: Introdotta dal n. I dell’O del DFAE del 13 ago. 2012, in vigore dal 1° set. 2012 (RU 2012 4245).
-[^200]: Nuovo testo giusta il n. I dell’O del DFAE del 28 set. 2005, in vigore dal 1° nov. 2005 (RU 2005 4703).
-[^201]: Introdotto dal n. I dell’O del DFAE del 19 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4897).
-[^202]: Nuovo testo giusta il n. I dell’O del DFAE del 13 dic. 2021, in vigore dal 1° mar. 2022 (RU 2021 874).
-[^203]: Nuovo testo giusta il n. I dell’O del DFAE del 30 ott. 2020, in vigore dal 1° gen. 2021 (RU 2020 4745).
-[^204]: Nuovo testo giusta il n. I dell’O del DFAE del 3 mag. 2018, in vigore dal 1° gen. 2019 (RU 2018 1867).
-[^205]: L del 24 mar. 2000 sul personale federale (RS 172.220.1).
-[^206]: Nuovo testo giusta il n. I dell’O del DFAE del 29 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4569).
-[^207]: Nuovo testo giusta il n. I dell’O del DFAE del 9 mar. 2014, in vigore dal 1° apr. 2014 (RU 2014 691).
-[^208]: Nuovo testo giusta il n. I dell’O del DFAE del 29 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4569).
-[^209]: Nuovo testo giusta il n. I dell’O del DFAE del 9 mar. 2014, in vigore dal 1° apr. 2014 (RU 2014 691).
-[^210]: Nuovo testo giusta il n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 4959).
-[^211]: Abrogato dal n. I dell’O del DFAE del 14 giu. 2013, con effetto dal 1° lug. 2013 (RU 2013 1771).
-[^212]: RS 172.220.1
-[^213]: Nuovo testo giusta il n. I dell’O del DFAE del 3 mag. 2018, in vigore dal 1° gen. 2019 (RU 2018 1867).
-[^214]: Nuovo testo giusta il n. I dell’O del DFAE del 3 mag. 2018, in vigore dal 1° gen. 2019 (RU 2018 1867).
-[^215]: Nuovo testo giusta il n. I dell’O del DFAE del 3 mag. 2018, in vigore dal 1° gen. 2019 (RU 2018 1867).
-[^216]: Abrogato dal n. I dell’O del DFAE del 3 mag. 2018, con effetto dal 1° gen. 2019 (RU 2018 1867).
-[^217]: Nuovo testo giusta il n. I dell’O del DFAE del 29 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4569).
-[^218]: Abrogata dal n. I dell’O del DFAE del 3 mag. 2018, con effetto dal 1° gen. 2019 (RU 2018 1867).
-[^219]: RS 172.220.111.31
-[^220]: Abrogati dal n. I dell’O del DFAE del 3 mag. 2018, con effetto dal 1° gen. 2019 (RU 2018 1867).
-[^221]: Abrogati dal n. I dell’O del DFAE del 14 giu. 2013, con effetto dal 1° lug. 2013 (RU 2013 1771).
-[^222]: Abrogata dal n. I dell’O del DFAE del 29 nov. 2013, con effetto dal 1° gen. 2014 (RU 2013 4569).
-[^223]: Nuovo testo giusta il n. I dell’O del DFAE del 3 mag. 2018, in vigore dal 1° gen. 2019 (RU 2018 1867).
-[^224]: Abrogata dal n. I dell’O del DFAE del 29 nov. 2013, con effetto dal 1° gen. 2014 (RU 2013 4569).
-[^225]: Nuovo testo giusta il n. I dell’O del DFAE del 29 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4569).
-[^226]: Nuovo testo giusta il n. I dell’O del DFAE del 29 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4569).
-[^227]: Nuovo testo giusta il n. I dell’O del DFAE del 19 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4897).
-[^228]: Nuovo testo giusta il n. I dell’O del DFAE del 15 set. 2009, in vigore dal 1° ott. 2009 (RU 2009 4705).
-[^229]: Nuovo testo giusta il n. I dell’O del DFAE del 15 set. 2009, in vigore dal 1° ott. 2009 (RU 2009 4705).
-[^230]: Non pubblicato nella RU.
-[^231]: Non pubblicato nella RU.
-[^232]: Non pubblicato nella RU.
-[^233]: Non pubblicato nella RU.
-[^234]: Le mod. possono essere consultate alla RU 2002 2917.
-[^235]: Abrogato dal n. I dell’O del DFAE del 14 giu. 2013, con effetto dal 1° lug. 2013 (RU 2013 1771).
-[^236]: Nuovo testo giusta il n. I dell’O del DFAE del 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1771).
-[^237]: RS 172.220.111.35
-[^238]: RU 2002 2917, 2005 4703, 2009 4705
-[^239]: Nuovo testo giusta il n. I dell’O del DFAE del 29 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4569).
-[^240]: Introdotto dal n. I dell’O del DFAE del 6 ago. 2008 (RU 2008 3935). Nuovo testo giusta il n. I dell’O del DFAE del 16 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4453).
-[^241]: Introdotto dal n. I dell’O del DFAE del 3 mag. 2018, in vigore dal 1° giu. 2018 per il cpv. 2 e dal 1° gen. 2019 per il cpv. 1 (RU 2018 1867).
-[^242]: RS 172.220.1
-[^243]: Introdotto dal n. I dell’O del DFAE del 3 mag. 2018, in vigore dal 1° gen. 2019 (RU 2018 1867).
-[^244]: Introdotto dal n. I dell’O del DFAE del 3 mag. 2018, in vigore dal 1° gen. 2019 (RU 2018 1867).
-[^245]: Introdotto dal n. I dell’O del DFAE del 30 ott. 2020, in vigore dal 1° gen. 2021 (RU 2020 4745).
+[^2]: Nuovo testo giusta la cifra I dell’O del DFAE del 16 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4453).
+[^3]: Nuovo testo giusta la cifra I dell’O del DFAE del 3 mag. 2018, in vigore dal 1° gen. 2019 (RU 2018 1867).
+[^4]: Nuovo testo giusta la cifra I dell’O del DFAE del 31 mar. 2025, in vigore dal 1° mag. 2025 (RU 2025 232).
+[^5]: Nuovo testo giusta la cifra I dell’O del DFAE del 30 ott. 2020, in vigore dal 1° gen. 2021 (RU 2020 4745).
+[^6]: Introdotta dalla cifra I dell’O del DFAE del 29 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4569).
+[^7]: Nuovo testo giusta la cifra I dell’O del DFAE del 29 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4569).
+[^8]: Nuovo testo giusta la cifra I dell’O del DFAE del 15 set. 2009, in vigore dal 1° ott. 2009 (RU 2009 4705).
+[^9]: Nuova espr. giusta la cifra I dell’O del DFAE del 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1771). Di detta mod. é tenuto conto in tutto il presente testo.
+[^10]: Abrogata dalla cifra I dell’O del DFAE del 3 mag. 2018, con effetto dal 1° gen. 2019 (RU 2018 1867).
+[^11]: Nuovo testo giusta la cifra I dell’O del DFAE del 9 mar. 2014, in vigore dal 1° apr. 2014 (RU 2014 691).
+[^12]: Nuovo testo giusta la cifra I dell’O del DFAE del 3 mag. 2018, in vigore dal 1° gen. 2019 (RU 2018 1867).
+[^13]: Abrogato dalla cifra I dell’O del DFAE del 3 mag. 2018, con effetto dal 1° gen. 2019 (RU 2018 1867).
+[^14]: Nuovo testo giusta la cifra I dell’O del DFAE del 3 mag. 2018, in vigore dal 1° gen. 2019 (RU 2018 1867).
+[^15]: Nuovo testo giusta la cifra I dell’O del DFAE del 30 ott. 2020, in vigore dal 1° gen. 2021 (RU 2020 4745).
+[^16]: Introdotto dalla cifra I dell’O del DFAE del 30 ott. 2020, in vigore dal 1° gen. 2021 (RU 2020 4745).
+[^17]: Abrogata dalla cifra I dell’O del DFAE del 30 ott. 2020, con effetto dal 1° gen. 2021 (RU 2020 4745).
+[^18]: Nuovo testo giusta la cifra I dell’O del DFAE del 1° feb. 2008, in vigore dal 15 feb. 2008 (RU 2008 347).
+[^19]: RS 0.191.01
+[^20]: RS 0.191.02
+[^21]: Abrogata dalla cifra I dell’O del DFAE del 14 giu. 2013, con effetto dal 1° lug. 2013 (RU 2013 1771).
+[^22]: Nuovo testo giusta la cifra I dell’O del DFAE del 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1771).
+[^23]: Nuovo testo giusta la cifra I dell’O del DFAE del 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1771).
+[^24]: Nuovo testo giusta la cifra I dell’O del DFAE del 3 mag. 2018, in vigore dal 1° gen. 2019 (RU 2018 1867).
+[^25]: Nuovo testo giusta la cifra I dell’O del DFAE del 3 mag. 2018, in vigore dal 1° gen. 2019 (RU 2018 1867).
+[^26]: Abrogata dalla cifra I dell’O del DFAE del 9 mar. 2014, con effetto dal 1° apr. 2014 (RU 2014 691).
+[^27]: Nuovo testo giusta la cifra I dell’O del DFAE del 3 mag. 2018, in vigore dal 1° gen. 2019 (RU 2018 1867).
+[^28]: Nuovo testo giusta la cifra I dell’O del DFAE del 3 mag. 2018, in vigore dal 1° gen. 2019 (RU 2018 1867).
+[^29]: Nuovo testo giusta la cifra I dell’O del DFAE del 16 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4453).
+[^30]: Abrogato dalla cifra I dell’O del DFAE del 3 mag. 2018, con effetto dal 1° gen. 2019 (RU 2018 1867).
+[^31]: Nuovo testo giusta la cifra I dell’O del DFAE del 3 mag. 2018, in vigore dal 1° gen. 2019 (RU 2018 1867).
+[^32]: Nuovo testo giusta la cifra I dell’O del DFAE del 13 dic. 2021, in vigore dal 1° mar. 2022 (RU 2021 874).
+[^33]: Nuovo testo giusta la cifra I dell’O del DFAE del 31 mar. 2025, in vigore dal 1° mag. 2025 (RU 2025 232).
+[^34]: Nuovo testo giusta la cifra I dell’O del DFAE del 31 mar. 2025, in vigore dal 1° mag. 2025 (RU 2025 232).
+[^35]: Introdotto dalla cifra I dell’O del DFAE del 31 mar. 2025, in vigore dal 1° mag. 2025 (RU 2025 232).
+[^36]: Nuovo testo giusta la cifra I dell’O del DFAE del 30 ott. 2020, in vigore dal 1° gen. 2021 (RU 2020 4745).
+[^37]: Nuovo testo giusta la cifra I dell’O del DFAE del 31 mar. 2025, in vigore dal 1° mag. 2025 (RU 2025 232).
+[^38]: Nuovo testo giusta la cifra I dell’O del DFAE del 13 dic. 2021, in vigore dal 1° mar. 2022 (RU 2021 874).
+[^39]: Introdotta dalla cifra I dell’O del DFAE del 31 mar. 2025, in vigore dal 1° mag. 2025 (RU 2025 232).
+[^40]: Nuovo testo giusta la cifra I dell’O del DFAE del 31 mar. 2025, in vigore dal 1° mag. 2025 (RU 2025 232).
+[^41]: Introdotto dalla cifra I dell’O del DFAE del 30 ott. 2020 (RU 2020 4745). Abrogato dalla cifra I dell’O del DFAE del 31 mar. 2025, con effetto dal 1° mag. 2025 (RU 2025 232).
+[^42]: Nuovo testo giusta la cifra I dell’O del DFAE del 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1771).
+[^43]: Nuovo testo giusta la cifra I dell’O del DFAE del 3 mag. 2018, in vigore dal 1° gen. 2019 (RU 2018 1867).
+[^44]: Abrogati dalla cifra I dell’O del DFAE del 3 mag. 2018, con effetto dal 1° gen. 2019 (RU 2018 1867).
+[^45]: Abrogato dalla cifra I dell’O del DFAE del 17 feb. 2009, con effetto dal 1° mar. 2009 (RU 2009 737).
+[^46]: Abrogati dalla cifra I dell’O del DFAE del 3 mag. 2018, con effetto dal 1° gen. 2019 (RU 2018 1867).
+[^47]: Nuovo testo giusta la cifra I dell’O del DFAE del 3 mag. 2018, in vigore dal 1° gen. 2019 (RU 2018 1867).
+[^48]: Nuovo testo giusta la cifra I dell’O del DFAE del 28 set. 2005, in vigore dal 1° nov. 2005 (RU 2005 4703).
+[^49]: Nuovo testo giusta la cifra I dell’O del DFAE del 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1771).
+[^50]: Nuovo testo giusta la cifra I dell’O del DFAE del 16 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4453).
+[^51]: RS 832.20
+[^52]: RS 832.20
+[^53]: RS 172.220.111.31
+[^54]: Nuovo testo giusta la cifra I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 4959).
+[^55]: Abrogati dalla cifra I dell’O del DFAE del 24 ott. 2008, con effetto dal 1° gen. 2009 (RU 2008 4959).
+[^56]: Nuovo testo giusta la cifra I dell’O del DFAE del 29 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4569).
+[^57]: Nuovo testo giusta la cifra I dell’O del DFAE del 29 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4569).
+[^58]: Nuovo testo giusta la cifra I dell’O del DFAE del 13 dic. 2021, in vigore dal 1° mar. 2022 (RU 2021 874).
+[^59]: Nuovo testo giusta la cifra I dell’O del DFAE del 29 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4569).
+[^60]: RS 172.220.111.31
+[^61]: Nuovo testo giusta la cifra I dell’O del DFAE del 29 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4569).
+[^62]: Abrogati dalla cifra I dell’O del DFAE del 17 feb. 2009, con effetto dal 1° mar. 2009 (RU 2009 737).
+[^63]: Nuovo testo giusta la cifra I dell’O del DFAE del 9 mar. 2014, in vigore dal 1° apr. 2014 (RU 2014 691).
+[^64]: Nuovo testo giusta la cifra I dell’O del DFAE del 29 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4569).
+[^65]: Nuovo testo giusta la cifra I dell’O del DFAE del 17 feb. 2009, in vigore dal 1° mar. 2009 (RU 2009 737).
+[^66]: Nuovo testo giusta la cifra I dell’O del DFAE del 9 mar. 2014, in vigore dal 1° apr. 2014 (RU 2014 691).
+[^67]: Abrogato dalla cifra I dell’O del DFAE del 29 nov. 2013, con effetto dal 1° gen. 2014 (RU 2013 4569).
+[^68]: Nuovo testo giusta la cifra I dell’O del DFAE del 29 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4569).
+[^69]: Nuovo testo giusta la cifra I dell’O del DFAE del 9 mar. 2014, in vigore dal 1° apr. 2014 (RU 2014 691).
+[^70]: Abrogato dalla cifra I dell’O del DFAE del 24 ott. 2008, con effetto dal 1° gen. 2009 (RU 2008 4959).
+[^71]: Nuovo testo giusta la cifra I dell’O del DFAE del 29 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4569).
+[^72]: Nuovo testo giusta la cifra I dell’O del DFAE del 28 set. 2005, in vigore dal 1° nov. 2005 (RU 2005 4703).
+[^73]: Nuovo testo giusta la cifra I dell’O del DFAE del 28 set. 2005, in vigore dal 1° nov. 2005 (RU 2005 4703).
+[^74]: Abrogati dalla cifra I dell’O del DFAE del 2 lug. 2023, con effetto dal 1° gen. 2024 (RU 2023 420).
+[^75]: Nuovo testo giusta la cifra I dell’O del DFAE del 2 lug. 2023, in vigore dal 1° gen. 2024 (RU 2023 420).
+[^76]: Nuovo testo giusta la cifra I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 4959).
+[^77]: Nuovo testo giusta la cifra I dell’O del DFAE del 28 set. 2005, in vigore dal 1° nov. 2005 (RU 2005 4703).
+[^78]: Nuovo testo giusta la cifra I dell’O del DFAE del 2 lug. 2023, in vigore dal 1° gen. 2024 (RU 2023 420).
+[^79]: RS 172.220.111.31
+[^80]: Nuovo testo giusta la cifra I dell’O del DFAE del 28 set. 2005, in vigore dal 1° nov. 2005 (RU 2005 4703).
+[^81]: Nuovo testo giusta la cifra I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 4959).
+[^82]: Nuovo testo giusta la cifra I dell’O del DFAE del 1° feb. 2008, in vigore dal 15 feb. 2008 (RU 2008 347).
+[^83]: Nuovo testo giusta la cifra I dell’O del DFAE del 19 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4897).
+[^84]: Nuovo testo giusta la cifra I dell’O del DFAE del 15 set. 2009, in vigore dal 1° ott. 2009 (RU 2009 4705).
+[^85]: Introdotta dalla cifra I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 4959).
+[^86]: Nuovo testo giusta la cifra I dell’O del DFAE del 29 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4569).
+[^87]: RS 172.220.111.31
+[^88]: Nuovo testo giusta la cifra I dell’O del DFAE del 9 mar. 2014, in vigore dal 1° apr. 2014 (RU 2014 691).
+[^89]: Nuovo testo giusta la cifra I dell’O del DFAE del 29 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4569).
+[^90]: RS 172.220.111.31
+[^91]: Nuovo testo giusta la cifra I dell’O del DFAE del 3 mag. 2018, in vigore dal 1° gen. 2019 (RU 2018 1867).
+[^92]: Nuovo testo giusta la cifra I dell’O del DFAE del 29 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4569).
+[^93]: Nuovo testo giusta la cifra I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 4959).
+[^94]: Nuovo testo giusta la cifra I dell’O del DFAE del 30 ott. 2020, in vigore dal 1° gen. 2021 (RU 2020 4745).
+[^95]: Nuovo testo giusta la cifra I dell’O del DFAE del 9 mar. 2014, in vigore dal 1° apr. 2014 (RU 2014 691).
+[^96]: Nuovo testo giusta la cifra I dell’O del DFAE del 30 ott. 2020, in vigore dal 1° gen. 2021 (RU 2020 4745).
+[^97]: Abrogato dalla cifra I dell’O del DFAE del 24 ott. 2008, con effetto dal 1° gen. 2009 (RU 2008 4959).
+[^98]: Nuovo testo giusta la cifra I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 4959).
+[^99]: Nuovo testo giusta la cifra I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 4959).
+[^100]: Nuovo testo giusta la cifra I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 4959).
+[^101]: RS 172.220.111.31
+[^102]: Nuovo testo giusta la cifra I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 4959).
+[^103]: Introdotto dalla cifra I dell’O del DFAE del 30 ott. 2020, in vigore dal 1° gen. 2021 (RU 2020 4745).
+[^104]: Nuovo testo giusta la cifra I dell’O del DFAE del 29 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4569).
+[^105]: Nuovo testo giusta la cifra I dell’O del DFAE del 29 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4569).
+[^106]: RS 172.220.111.31
+[^107]: Abrogato dalla cifra I dell’O del DFAE del 24 ott. 2008, con effetto dal 1° gen. 2009 (RU 2008 4959).
+[^108]: Nuovo testo giusta la cifra I dell’O del DFAE del 29 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4569).
+[^109]: RS 172.220.111.31
+[^110]: Nuovo testo giusta la cifra I dell’O del DFAE del 9 mar. 2014, in vigore dal 1° apr. 2014 (RU 2014 691).
+[^111]: Nuovo testo giusta la cifra I dell’O del DFAE del 15 set. 2009, in vigore dal 1° ott. 2009 (RU 2009 4705).
+[^112]: Nuovo testo giusta la cifra I dell’O del DFAE del 1° feb. 2008, in vigore dal 15 feb. 2008 (RU 2008 347).
+[^113]: Abrogata dalla cifra I dell’O del DFAE del 24 ott. 2008, con effetto dal 1° gen. 2009 (RU 2008 4959).
+[^114]: Introdotto dalla cifra I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 4959).
+[^115]: Nuovo testo giusta la cifra I dell’O del DFAE del 28 set. 2005, in vigore dal 1° nov. 2005 (RU 2005 4703).
+[^116]: Nuovo testo giusta la cifra I dell’O del DFAE del 13 dic. 2021, in vigore dal 1° mar. 2022 (RU 2021 874).
+[^117]: Nuovo testo giusta la cifra I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 4959).
+[^118]: Nuovo testo giusta la cifra I dell’O del DFAE del 13 dic. 2021, in vigore dal 1° mar. 2022 (RU 2021 874).
+[^119]: Nuovo testo giusta la cifra I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 4959).
+[^120]: Nuovo testo giusta la cifra I dell’O del DFAE del 30 ott. 2020, in vigore dal 1° gen. 2021 (RU 2020 4745).
+[^121]: Nuovo testo giusta la cifra I dell’O del DFAE del 29 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4569).
+[^122]: Nuovo testo giusta la cifra I dell’O del DFAE del 13 dic. 2021, in vigore dal 1° mar. 2022 (RU 2021 874).
+[^123]: Nuovo testo giusta la cifra I dell’O del DFAE del 29 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4569).
+[^124]: Introdotto dalla cifra I dell’O del DFAE del 29 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4569).
+[^125]: Nuovo testo giusta la cifra I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 4959).
+[^126]: Nuovo testo giusta la cifra I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 4959).
+[^127]: Nuovo testo giusta la cifra I dell’O del DFAE del 15 set. 2009, in vigore dal 1° ott. 2009 (RU 2009 4705).
+[^128]: Nuovo testo giusta la cifra I dell’O del DFAE del 15 set. 2009, in vigore dal 1° ott. 2009 (RU 2009 4705).
+[^129]: Nuovo testo giusta la cifra I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 4959).
+[^130]: Nuovo testo giusta la cifra I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 4959).
+[^131]: Nuovo testo giusta la cifra I dell’O del DFAE del 29 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4569).
+[^132]: Nuovo testo giusta la cifra I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 4959).
+[^133]: Introdotto dalla cifra I dell’O del DFAE del 24 ott. 2008 (RU 2008 4959). Nuovo testo giusta la cifra I dell’O del DFAE del 29 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4569).
+[^134]: Nuovo testo giusta la cifra I dell’O del DFAE del 1° feb. 2008, in vigore dal 15 feb. 2008 (RU 2008 347).
+[^135]: Nuovo testo giusta la cifra I dell’O del DFAE del 1° feb. 2008, in vigore dal 15 feb. 2008 (RU 2008 347).
+[^136]: Introdotto dalla cifra I dell’O del DFAE del 29 nov. 2013 (RU 2013 4569). Nuovo testo giusta la cifra I dell’O del DFAE del 16 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4453).
+[^137]: Nuovo testo giusta la cifra I dell’O del DFAE del 28 set. 2005, in vigore dal 1° nov. 2005 (RU 2005 4703).
+[^138]: Nuovo testo giusta la cifra I dell’O del DFAE del 1° feb. 2008, in vigore dal 15 feb. 2008 (RU 2008 347).
+[^139]: Nuovo testo giusta la cifra I dell’O del DFAE del 29 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4569).
+[^140]: Introdotto dalla cifra I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 4959).
+[^141]: Nuovo testo giusta la cifra I dell’O del DFAE del 13 dic. 2021, in vigore dal 1° mar. 2022 (RU 2021 874).
+[^142]: Nuovo testo giusta la cifra I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 4959).
+[^143]: Nuovo testo giusta la cifra I dell’O del DFAE del 19 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4897).
+[^144]: Nuovo testo giusta la cifra I dell’O del DFAE del 29 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4569).
+[^145]: Nuovo testo giusta la cifra I dell’O del DFAE del 29 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4569).
+[^146]: Nuovo testo giusta la cifra I dell’O del DFAE del 19 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4897).
+[^147]: Nuovo testo giusta la cifra I dell’O del DFAE del 19 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4897).
+[^148]: Introdotto dalla cifra I dell’O del DFAE del 3 mag. 2018, in vigore dal 1° gen. 2019 (RU 2018 1867).
+[^149]: Introdotto dalla cifra I dell’O del DFAE del 19 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4897).
+[^150]: Introdotto dalla cifra I dell’O del DFAE del 19 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4897).
+[^151]: Nuovo testo giusta la cifra I dell’O del DFAE del 13 dic. 2021, in vigore dal 1° mar. 2022 (RU 2021 874).
+[^152]: Nuovo testo giusta la cifra I dell’O del DFAE del 19 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4897).
+[^153]: Nuovo testo giusta la cifra I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 4959).
+[^154]: Nuovo testo giusta la cifra I dell’O del DFAE del 28 set. 2005, in vigore dal 1° nov. 2005 (RU 2005 4703).
+[^155]: Nuovo testo giusta la cifra I dell’O del DFAE del 29 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4569).
+[^156]: Abrogato dalla cifra I dell’O del DFAE del 3 mag. 2018, con effetto dal 1° gen. 2019 (RU 2018 1867).
+[^157]: Abrogato dalla cifra I dell’O del DFAE del 28 set. 2005, con effetto dal 1° nov. 2005 (RU 2005 4703).
+[^158]: Nuovo testo giusta la cifra I dell’O del DFAE del 15 set. 2009, in vigore dal 1° ott. 2009 (RU 2009 4705).
+[^159]: Nuovo testo giusta la cifra I dell’O del DFAE del 19 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4897).
+[^160]: Nuovo testo giusta la cifra I dell’O del DFAE del 3 mag. 2018, in vigore dal 1° gen. 2019 (RU 2018 1867).
+[^161]: Nuovo testo giusta la cifra I dell’O del DFAE del 15 set. 2009, in vigore dal 1° ott. 2009 (RU 2009 4705).
+[^162]: Nuovo testo giusta la cifra I dell’O del DFAE del 15 set. 2009, in vigore dal 1° ott. 2009 (RU 2009 4705).
+[^163]: Nuovo testo giusta la cifra I dell’O del DFAE del 15 set. 2009, in vigore dal 1° ott. 2009 (RU 2009 4705).
+[^164]: Nuovo testo giusta la cifra I dell’O del DFAE del 19 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4897).
+[^165]: Abrogato dalla cifra I dell’O del DFAE del 19 nov. 2015, con effetto dal 1° gen. 2016 (RU 2015 4897).
+[^166]: Nuovo testo giusta la cifra I dell’O del DFAE del 3 mag. 2018, in vigore dal 1° gen. 2019 (RU 2018 1867).
+[^167]: Nuovo testo giusta la cifra I dell’O del DFAE del 30 ott. 2020, in vigore dal 1° gen. 2021 (RU 2020 4745).
+[^168]: Nuovo testo giusta la cifra I dell’O del DFAE del 3 mag. 2018, in vigore dal 1° gen. 2019 (RU 2018 1867).
+[^169]: Nuovo testo giusta la cifra I dell’O del DFAE del 30 ott. 2020, in vigore dal 1° gen. 2021 (RU 2020 4745).
+[^170]: Nuovo testo giusta la cifra I dell’O del DFAE del 28 set. 2005, in vigore dal 1° nov. 2005 (RU 2005 4703).
+[^171]: Nuovo testo giusta la cifra I dell’O del DFAE del 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1771).
+[^172]: Nuovo testo giusta la cifra I dell’O del DFAE del 13 dic. 2021, in vigore dal 1° mar. 2022 (RU 2021 874).
+[^173]: Nuovo testo giusta la cifra I dell’O del DFAE del 28 set. 2005, in vigore dal 1° nov. 2005 (RU 2005 4703).
+[^174]: Nuovo testo giusta la cifra I dell’O del DFAE del 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1771).
+[^175]: Nuovo testo giusta la cifra I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 4959).
+[^176]: Abrogata dalla cifra I dell’O del DFAE del 13 dic. 2021, con effetto dal 1° mar. 2022 (RU 2021 874).
+[^177]: Nuovo testo giusta la cifra I dell’O del DFAE del 28 set. 2005, in vigore dal 1° nov. 2005 (RU 2005 4703).
+[^178]: Nuovo testo giusta la cifra I dell’O del DFAE del 28 set. 2005, in vigore dal 1° nov. 2005 (RU 2005 4703).
+[^179]: Nuovo testo giusta la cifra I dell’O del DFAE del 9 mar. 2014, in vigore dal 1° apr. 2014 (RU 2014 691).
+[^180]: Nuovo testo giusta la cifra I dell’O del DFAE del 9 mar. 2014, in vigore dal 1° apr. 2014 (RU 2014 691).
+[^181]: Nuovo testo giusta la cifra I dell’O del DFAE del 29 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4569).
+[^182]: Nuovo testo giusta la cifra I dell’O del DFAE del 29 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4569).
+[^183]: Abrogato dalla cifra I dell’O del DFAE del 29 nov. 2013, con effetto dal 1° gen. 2014 (RU 2013 4569).
+[^184]: Nuovo testo giusta la cifra I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 4959).
+[^185]: Introdotto dalla cifra I dell’O del DFAE del 15 set. 2009 (RU 2009 4705). Nuovo testo giusta la cifra I dell’O del DFAE del 9 mar. 2014, in vigore dal 1° apr. 2014 (RU 2014 691).
+[^186]: Nuovo testo giusta la cifra I dell’O del DFAE del 15 set. 2009, in vigore dal 1° ott. 2009 (RU 2009 4705).
+[^187]: Nuovo testo giusta la cifra I dell’O del DFAE del 28 set. 2005, in vigore dal 1° nov. 2005 (RU 2005 4703).
+[^188]: Nuovo testo giusta la cifra I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 4959).
+[^189]: Nuovo testo giusta la cifra I dell’O del DFAE del 13 dic. 2021, in vigore dal 1° mar. 2022 (RU 2021 874).
+[^190]: Nuovo testo giusta la cifra I dell’O del DFAE del 15 set. 2009, in vigore dal 1° ott. 2009 (RU 2009 4705).
+[^191]: Nuovo testo giusta la cifra I dell’O del DFAE del 15 set. 2009, in vigore dal 1° ott. 2009 (RU 2009 4705).
+[^192]: Nuovo testo giusta la cifra I dell’O del DFAE del 30 ott. 2020, in vigore dal 1° gen. 2021 (RU 2020 4745).
+[^193]: Introdotta dalla cifra I dell’O del DFAE del 30 ott. 2020, in vigore dal 1° gen. 2021 (RU 2020 4745).
+[^194]: Abrogata dalla cifra I dell’O del DFAE del 30 ott. 2020, con effetto dal 1° gen. 2021 (RU 2020 4745).
+[^195]: Abrogata dalla cifra I dell’O del DFAE del 29 nov. 2013, con effetto dal 1° gen. 2014 (RU 2013 4569).
+[^196]: Introdotto dalla cifra I dell’O del DFAE del 3 mag. 2018, in vigore dal 1° gen. 2019 (RU 2018 1867).
+[^197]: Introdotto dalla cifra I dell’O del DFAE del 28 set. 2005 (RU 2005 4703). Nuovo testo giusta la cifra I dell’O del DFAE del 16 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4453).
+[^198]: Nuovo testo giusta la cifra I dell’O del DFAE del 29 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4569).
+[^199]: Nuovo testo giusta la cifra I dell’O del DFAE del 16 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4453).
+[^200]: Nuovo testo giusta la cifra I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 4959).
+[^201]: Nuovo testo giusta la cifra I dell’O del DFAE del 13 dic. 2021, in vigore dal 1° mar. 2022 (RU 2021 874).
+[^202]: Nuovo testo giusta la cifra I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 4959).
+[^203]: Introdotta dalla cifra I dell’O del DFAE del 13 ago. 2012, in vigore dal 1° set. 2012 (RU 2012 4245).
+[^204]: Nuovo testo giusta la cifra I dell’O del DFAE del 28 set. 2005, in vigore dal 1° nov. 2005 (RU 2005 4703).
+[^205]: Introdotto dalla cifra I dell’O del DFAE del 19 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4897).
+[^206]: Nuovo testo giusta la cifra I dell’O del DFAE del 13 dic. 2021, in vigore dal 1° mar. 2022 (RU 2021 874).
+[^207]: Nuovo testo giusta la cifra I dell’O del DFAE del 30 ott. 2020, in vigore dal 1° gen. 2021 (RU 2020 4745).
+[^208]: Nuovo testo giusta la cifra I dell’O del DFAE del 3 mag. 2018, in vigore dal 1° gen. 2019 (RU 2018 1867).
+[^209]: L del 24 mar. 2000 sul personale federale (RS 172.220.1).
+[^210]: Nuovo testo giusta la cifra I dell’O del DFAE del 29 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4569).
+[^211]: Nuovo testo giusta la cifra I dell’O del DFAE del 9 mar. 2014, in vigore dal 1° apr. 2014 (RU 2014 691).
+[^212]: Nuovo testo giusta la cifra I dell’O del DFAE del 29 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4569).
+[^213]: Nuovo testo giusta la cifra I dell’O del DFAE del 9 mar. 2014, in vigore dal 1° apr. 2014 (RU 2014 691).
+[^214]: Nuovo testo giusta la cifra I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 4959).
+[^215]: Abrogato dalla cifra I dell’O del DFAE del 14 giu. 2013, con effetto dal 1° lug. 2013 (RU 2013 1771).
+[^216]: RS 172.220.1
+[^217]: Nuovo testo giusta la cifra I dell’O del DFAE del 3 mag. 2018, in vigore dal 1° gen. 2019 (RU 2018 1867).
+[^218]: Nuovo testo giusta la cifra I dell’O del DFAE del 3 mag. 2018, in vigore dal 1° gen. 2019 (RU 2018 1867).
+[^219]: Nuovo testo giusta la cifra I dell’O del DFAE del 3 mag. 2018, in vigore dal 1° gen. 2019 (RU 2018 1867).
+[^220]: Abrogato dalla cifra I dell’O del DFAE del 3 mag. 2018, con effetto dal 1° gen. 2019 (RU 2018 1867).
+[^221]: Nuovo testo giusta la cifra I dell’O del DFAE del 29 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4569).
+[^222]: Abrogata dalla cifra I dell’O del DFAE del 3 mag. 2018, con effetto dal 1° gen. 2019 (RU 2018 1867).
+[^223]: RS 172.220.111.31
+[^224]: Abrogati dalla cifra I dell’O del DFAE del 3 mag. 2018, con effetto dal 1° gen. 2019 (RU 2018 1867).
+[^225]: Abrogati dalla cifra I dell’O del DFAE del 14 giu. 2013, con effetto dal 1° lug. 2013 (RU 2013 1771).
+[^226]: Abrogata dalla cifra I dell’O del DFAE del 29 nov. 2013, con effetto dal 1° gen. 2014 (RU 2013 4569).
+[^227]: Nuovo testo giusta la cifra I dell’O del DFAE del 3 mag. 2018, in vigore dal 1° gen. 2019 (RU 2018 1867).
+[^228]: Abrogata dalla cifra I dell’O del DFAE del 29 nov. 2013, con effetto dal 1° gen. 2014 (RU 2013 4569).
+[^229]: Nuovo testo giusta la cifra I dell’O del DFAE del 29 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4569).
+[^230]: Nuovo testo giusta la cifra I dell’O del DFAE del 29 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4569).
+[^231]: Nuovo testo giusta la cifra I dell’O del DFAE del 19 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4897).
+[^232]: Nuovo testo giusta la cifra I dell’O del DFAE del 15 set. 2009, in vigore dal 1° ott. 2009 (RU 2009 4705).
+[^233]: Nuovo testo giusta la cifra I dell’O del DFAE del 15 set. 2009, in vigore dal 1° ott. 2009 (RU 2009 4705).
+[^234]: Non pubblicato nella RU.
+[^235]: Non pubblicato nella RU.
+[^236]: Non pubblicato nella RU.
+[^237]: Non pubblicato nella RU.
+[^238]: Le mod. possono essere consultate alla RU 2002 2917.
+[^239]: Abrogato dalla cifra I dell’O del DFAE del 14 giu. 2013, con effetto dal 1° lug. 2013 (RU 2013 1771).
+[^240]: Nuovo testo giusta la cifra I dell’O del DFAE del 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1771).
+[^241]: RS 172.220.111.35
+[^242]: RU 2002 2917, 2005 4703, 2009 4705
+[^243]: Nuovo testo giusta la cifra I dell’O del DFAE del 29 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4569).
+[^244]: Introdotto dalla cifra I dell’O del DFAE del 6 ago. 2008 (RU 2008 3935). Nuovo testo giusta la cifra I dell’O del DFAE del 16 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4453).
+[^245]: Introdotto dalla cifra I dell’O del DFAE del 3 mag. 2018, in vigore dal 1° giu. 2018 per il cpv. 2 e dal 1° gen. 2019 per il cpv. 1 (RU 2018 1867).
+[^246]: RS 172.220.1
+[^247]: Introdotto dalla cifra I dell’O del DFAE del 3 mag. 2018, in vigore dal 1° gen. 2019 (RU 2018 1867).
+[^248]: Introdotto dalla cifra I dell’O del DFAE del 3 mag. 2018, in vigore dal 1° gen. 2019 (RU 2018 1867).
+[^249]: Introdotto dalla cifra I dell’O del DFAE del 30 ott. 2020, in vigore dal 1° gen. 2021 (RU 2020 4745).
+[^250]: Introdotto dalla cifra I dell’O del DFAE del 31 mar. 2025, in vigore dal 1° mag. 2025 (RU 2025 232).
