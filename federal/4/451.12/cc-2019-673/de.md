@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/673"
 title: "Verordnung vom 13. November 2019 über das Bundesinventar der schützenswerten Ortsbilder der Schweiz (VISOS)"
 short: "VISOS"
 lang: "de"
-version: "2024-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/673/20240501/de/xml/fedlex-data-admin-ch-eli-cc-2019-673-20240501-de-xml-5.xml"
+version: "2025-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/673/20250501/de/xml/fedlex-data-admin-ch-eli-cc-2019-673-20250501-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über das Bundesinventar der <br>schützenswerten Ortsbilder der 
 
 (VISOS)
 
-vom 13. November 2019 (Stand am 1. Mai 2024)
+vom 13. November 2019 (Stand am 1. Mai 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -484,7 +484,6 @@ Anhang 1
 | FR | 1604 | Bulle | petite ville/bourg |
 | FR | 1458 | Bussy (Estavayer) | village |
 | FR | 1773 | Châtel-Saint-Denis | petite ville/bourg |
-| FR | 1467 | Chavannes-les-Forts (Siviriez) | village |
 | FR | 1608 | Corbières | cas particulier |
 | FR | 1734 | Cressier | village |
 | FR | 1613 | Estavannens (Bas-Intyamon) | village |
@@ -501,23 +500,20 @@ Anhang 1
 | FR | 1744 | Kerzers | Verstädtertes Dorf |
 | FR | 1621 | Lessoc (Haut-Intyamon) | village |
 | FR | 1751 | Lurtigen | Dorf |
-| FR | 1517 | Mézières | village |
 | FR | 1625 | Montbovon (Haut-Intyamon) | cas particulier |
 | FR | 1755 | Môtier (Haut-Vully) | village |
 | FR | 1756 | Muntelier | Dorf |
 | FR | 1758 | Murten | Kleinstadt/Flecken |
 | FR | 1628 | Neirivue (Haut-Intyamon) | village |
 | FR | 1536 | Orsonnens (Villorsonnens) | village |
-| FR | 1630 | Part Dieu, La (Gruyères) | cas particulier |
+| FR | 1630 | Part-Dieu, La (Gruyères) | cas particulier |
 | FR | 1538 | Plaffeien (Oberschrot, Plaffeien) | Dorf |
 | FR | 1786 | Prayoud (Châtel-Saint-Denis) | hameau |
 | FR | 1761 | Praz (Bas-Vully) | village |
-| FR | 1544 | Promasens (Rue) | village |
 | FR | 1548 | Richterwil (Bösingen) | Weiler |
 | FR | 1703 | Riedera, La (Le Mouret) | cas particulier |
 | FR | 1550 | Romont | petite ville/bourg |
 | FR | 1551 | Rue | petite ville/bourg |
-| FR | 1638 | Rueyres/Treyfayes (Sâles) | hameau |
 | FR | 1763 | Salvenach | Dorf |
 | FR | 1559 | Sensebrücke (Wünnewil-Flamatt) | Spezialfall |
 | FR | 1572 | Torny-le-Petit (Torny) | hameau |
@@ -525,7 +521,6 @@ Anhang 1
 | FR | 1711 | Vallon du Gottéron (Fribourg) | cas particulier |
 | FR | 1642 | Valsainte, La (Cerniat) | cas particulier |
 | FR | 1716 | Villarsel-sur-Marly | hameau |
-| FR | 1645 | Villars-sous-Mont (Bas-Intyamon) | village |
 | FR | 1715 | Villars-sur-Marly (Pierrafortscha) | hameau |
 | FR | 1646 | Villarvolard | village |
 | FR | 1648 | Vuippens (Marsens) | cas particulier |
@@ -572,11 +567,11 @@ Anhang 1
 | GR | 6292 | Bondo (Bregaglia) | villaggio |
 | GR | 2320 | Borgonovo (Bregaglia) | villaggio |
 | GR | 1956 | Braggio con Aira, Mezzana, Miaddi, Oer, Refontana, Stabbio (Braggio) | villaggio |
-| GR | 1960 | Brün (Valendas) | Weiler |
+| GR | 1960 | Brün (Safiental) | Weiler |
 | GR | 1966 | Calfreisen (Arosa) | Weiler |
 | GR | 1977 | Cantone (Poschiavo) | casale/piccolo villaggio |
 | GR | 2322 | Castasegna (Bregaglia) | villaggio |
-| GR | 1983 | Castrisch | vitg |
+| GR | 1983 | Castrisch (Ilanz/Glion) | vitg |
 | GR | 1984 | Cavaione (Brusio) | caso particolare |
 | GR | 1985 | Cavardiras (Disentis/Mustér) | fracziun |
 | GR | 1991 | Chur | Stadt |
@@ -587,24 +582,20 @@ Anhang 1
 | GR | 2023 | Disla (Disentis/Mustér) | fracziun |
 | GR | 2204 | Dörfji/Schmitten (Arosa (Sapün)) | Spezialfall |
 | GR | 6284 | Dusch (Domleschg) | Spezialfall |
-| GR | 2026 | Duvin | vitg |
+| GR | 2026 | Duvin (Ilanz/Glion) | vitg |
 | GR | 2036 | Fideris | Dorf |
 | GR | 2037 | Filisur (Bergün Filisur) | vitg |
 | GR | 2038 | Fläsch | Dorf |
 | GR | 2049 | Fürstenau | Kleinstadt/Flecken |
-| GR | 2057 | Grono con Pont del Ram e San Clemente (Grono) | villaggio |
-| GR | 2058 | Grüsch/Schmitten (Grüsch, Seewis im Prättigau) | vitg |
 | GR | 2059 | Guarda (Scuol) | vitg |
 | GR | 2060 | Haldenstein | Dorf |
-| GR | 2063 | Ilanz | citadina |
+| GR | 2063 | Ilanz (Ilanz/Glion) | Kleinstadt/Flecken |
 | GR | 2066 | Jenins | Dorf |
-| GR | 2071 | Küblis | Spezialfall |
 | GR | 2075 | Landarenca (Arvigo) | casale/piccolo villaggio |
 | GR | 2080 | Latsch (Bergün Filisur) | vitg |
 | GR | 2081 | Lavin (Zernez) | vitg |
 | GR | 2086 | Lohn | Dorf |
 | GR | 2090 | Lumbrein | vitg |
-| GR | 2093 | Luven | vitg |
 | GR | 2094 | Luzein | Dorf |
 | GR | 2096 | Maienfeld | Kleinstadt/Flecken |
 | GR | 2099 | Malans | Kleinstadt/Flecken |
@@ -628,7 +619,6 @@ Anhang 1
 | GR | 2176 | Riom (Surses) | vitg |
 | GR | 2181 | Rossa | villaggio |
 | GR | 2183 | Roveredo con Ai Rogg, Beffeno, Carasole, Guerra, Mot, Rugno, San Fedele, San Giulio (Roveredo) | villaggio urbanizzato |
-| GR | 2193 | Sagogn | vitg |
 | GR | 2194 | Salouf (Surses) | vitg |
 | GR | 2195 | Samedan | vitg urban |
 | GR | 2199 | San Vittore | villaggio |
@@ -636,13 +626,14 @@ Anhang 1
 | GR | 2202 | Santa Maria Val Müstair (Val Müstair) | vitg |
 | GR | 2188 | S-chanf | vitg |
 | GR | 2209 | Scharans | Dorf |
-| GR | 2213 | Schlans | vitg |
+| GR | 2213 | Schlans (Trun) | vitg |
 | GR | 6285 | Schloss Sins (Domleschg) | Spezialfall |
 | GR | 2215 | Schmitten | Dorf |
 | GR | 2218 | Scuol | vitg urban |
 | GR | 2220 | Seewis im Prättigau | Dorf |
 | GR | 2221 | Segnes (Disentis/Mustér) | vitg |
-| GR | 2225 | Sent (Scuol) | vitg urban |
+| GR | 2225 | Sent (Scuol) | vitg |
+| GR | 2229 | Siat (Ilanz/Glion) | vitg |
 | GR | 2231 | Sils im Domleschg | Verstädtertes Dorf |
 | GR | 2234 | Soazza | villaggio |
 | GR | 2328 | Soglio (Bregaglia) | villaggio |
@@ -651,7 +642,6 @@ Anhang 1
 | GR | 2330 | Stampa (Bregaglia) | villaggio |
 | GR | 2248 | Strassberg (Arosa) | Spezialfall |
 | GR | 2249 | Stugl/Stuls (Bergün Filisur) | fracziun |
-| GR | 2251 | Somvix | vitg |
 | GR | 2253 | Sur En (Scuol) | fracziun |
 | GR | 2264 | Tamins | Dorf |
 | GR | 2265 | Tarasp (Scuol) | cas spezial |
@@ -660,12 +650,12 @@ Anhang 1
 | GR | 2271 | Tiefencastel (Albula/Alvra) | Dorf |
 | GR | 2277 | Trun | vitg urban |
 | GR | 2283 | Tschlin (Valsot) | vitg |
-| GR | 2295 | Valendas | Dorf |
+| GR | 2295 | Valendas (Safiental) | Dorf |
 | GR | 2300 | Villa | vitg |
 | GR | 2331 | Vicosoprano (Bregaglia) | villaggio |
 | GR | 2305 | Vnà (Valsot) | vitg |
 | GR | 2306 | Vrin | vitg |
-| GR | 2309 | Waltensburg | vitg |
+| GR | 2309 | Waltensburg/Vuorz (Breil/Brigels) | vitg |
 | GR | 2313 | Zernez | vitg urban |
 | GR | 2315 | Zillis (Zillis-Reischen) | vitg |
 | GR | 2318 | Zuoz | vitg |
