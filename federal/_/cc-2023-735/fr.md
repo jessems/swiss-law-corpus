@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2023/735"
 title: "Ordonnance du 8 novembre 2023 sur la sécurité de l’information dans l’administration fédérale et l’armée (Ordonnance sur la sécurité de l’information, OSI)"
 short: "OSI"
 lang: "fr"
-version: "2024-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/735/20240701/fr/xml/fedlex-data-admin-ch-eli-cc-2023-735-20240701-fr-xml-3.xml"
+version: "2025-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/735/20250501/fr/xml/fedlex-data-admin-ch-eli-cc-2023-735-20250501-fr-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance <br>sur la sécurité de l’information dans l’administration féd
 
 (Ordonnance sur la sécurité de l’information, OSI)
 
-du 8 novembre 2023 (État le 1<sup>er</sup> juillet 2024)
+du 8 novembre 2023 (État le 1<sup>er</sup> mai 2025)
 
 Le Conseil fédéral suisse,
 
@@ -42,10 +42,10 @@ La présente ordonnance s’applique:
 
 <sup>2</sup>
 
-Les dispositions suivantes de la LSI et de la présente ordonnance s’appliquent aux unités de l’administration fédérale décentralisée au sens de l’art. 2, al. 3, de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration (LOGA)[^2] et aux organisations visées à l’art. 2, al. 4, LOGA:
+Les dispositions suivantes de la LSI et de la présente ordonnance s’appliquent aux unités de l’administration fédérale décentralisée au sens de l’art. 2, al. 3, de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration (LOGA)[^2] et aux organisations et personnes visées à l’art. 2, al. 4, LOGA:[^3]
 
 - a. les art. 5, 6, 9, 10, 12 à 15, 20 à 23 et 27 à 73 LSI et les art. 16, 21, 24, 26, 32, 34 et 35 de la présente ordonnance, lorsqu’elles traitent des informations classifiées de la Confédération;
-- b. les art. 5, 6, 9, 10 et 16 à 73 LSI et les art. 10 à 12, 27 et 29 à 35 de la présente ordonnance, lorsqu’elles accèdent aux moyens informatiques des fournisseurs internes de prestations informatiques visés à l’art. 9 de l’ordonnance du 25 novembre 2020 sur la transformation numérique et l’informatique (OTNI)[^3] ou délèguent l’exploitation de leurs moyens informatiques à ces fournisseurs.
+- b.[^4] les art. 5, 6, 9, 10 et 16 à 73 LSI et 10 à 12, 27 et 29 à 35 de la présente ordonnance, lorsqu’elles accèdent aux moyens informatiques des fournisseurs internes de prestations informatiques visés à l’art. 10 de l’ordonnance du 2 avril 2025 sur la numérisation (ONum)[^5] ou délèguent l’exploitation de leurs moyens informatiques à ces fournisseurs.
 
 <sup>3</sup> La ChF et les départements peuvent, dans leur domaine de compétence, soumettre les unités de l’administration fédérale décentralisée qui exercent constamment des activités sensibles à l’ensemble des dispositions de la LSI.
 
@@ -136,7 +136,7 @@ Les unités administratives visées à l’art. 2, al. 1, let. c, évaluent en c
 
 <sup>1</sup> Si une unité administrative n’est pas en mesure d’observer une consigne contraignante pour elle d’une directive générale et abstraite visée à l’art. 85 LSI concernant un objet à protéger, elle doit obtenir une autorisation exceptionnelle du service ayant émis la directive.
 
-<sup>2</sup> Si une exception relevant du domaine de compétence du service spécialisé de la Confédération pour la sécurité de l’information concerne également des directives de la ChF sur la transformation numérique et la gouvernance de l’informatique, le service spécialisé de la Confédération pour la sécurité de l’information consulte au préalable le délégué TNI visé à l’art. 4, al. 1, OTNI[^4].
+<sup>2</sup> Si une exception relevant du domaine de compétence du service spécialisé de la Confédération pour la sécurité de l’information concerne également des directives de la ChF sur la transformation numérique et la gouvernance de l’informatique, le service spécialisé consulte au préalable le délégué TNI.[^6]
 
 <sup>3</sup> Les unités administratives visées à l’art. 2, al. 1, let. c, les départements et le service spécialisé de la Confédération pour la sécurité de l’information établissent la liste de leurs autorisations exceptionnelles en vigueur.
 
@@ -144,9 +144,9 @@ Les unités administratives visées à l’art. 2, al. 1, let. c, évaluent en c
 
 <sup>1</sup> Les unités administratives visées à l’art. 2, al. 1, let. c, évaluent les risques pour leurs objets à protéger lors de la collaboration avec des tiers et leur dépendance vis-à-vis de tiers.
 
-<sup>2</sup> Les services d’achat centraux visés à l’art. 5 de l’ordonnance du 1<sup>er</sup> mai 2024 sur l’organisation des marchés publics de l’administration fédérale (Org‑OMP)[^5] collaborent à l’évaluation et mettent les informations nécessaires à disposition.[^6]
+<sup>2</sup> Les services d’achat centraux visés à l’art. 5 de l’ordonnance du 1<sup>er</sup> mai 2024 sur l’organisation des marchés publics de l’administration fédérale (Org‑OMP)[^7] collaborent à l’évaluation et mettent les informations nécessaires à disposition.[^8]
 
-<sup>3</sup> Le service spécialisé de la Confédération pour la sécurité de l’information, après avoir consulté l’OFCS et la Conférence des achats de la Confédération visée à l’art. 30 Org‑OMP, émet des recommandations quant aux dispositions relatives à la sécurité de l’information devant figurer dans tous les contrats d’acquisition ou de prestation de la Confédération.[^7]
+<sup>3</sup> Le service spécialisé de la Confédération pour la sécurité de l’information, après avoir consulté l’OFCS et la Conférence des achats de la Confédération visée à l’art. 30 Org OMP, émet des recommandations quant aux dispositions relatives à la sécurité de l’information devant figurer dans tous les contrats d’acquisition ou de prestation de la Confédération.[^9]
 
 ###### Art. 11 Formation et sensibilisation (art. 7, al. 1, et 20, al. 1, let. c, LSI)
 
@@ -213,7 +213,7 @@ Dans les cas visés à l’al. 5, il peut, en accord avec l’unité administrat
 
 ###### Art. 14 Compte rendu (art. 7, al. 1, 81, al. 2, let. c, et 83, al. 1, let. h, LSI)
 
-<sup>1</sup> La ChF, les départements, l’OFCS et les fournisseurs internes de prestations informatiques visés à l’art. 9 OTNI[^8] rendent compte chaque année au service spécialisé de la Confédération pour la sécurité de l’information de la situation en matière de sécurité de l’information dans leur domaine de compétence. Ils collectent les informations nécessaires auprès des unités administratives et de leurs fournisseurs de prestations.
+<sup>1</sup> La ChF, les départements, l’OFCS et les fournisseurs internes de prestations informatiques visés à l’art. 10 ONum[^10] rendent compte chaque année au service spécialisé de la Confédération pour la sécurité de l’information de la situation en matière de sécurité de l’information dans leur domaine de compétence. Ils collectent les informations nécessaires auprès des unités administratives et de leurs fournisseurs de prestations.[^11]
 
 <sup>2</sup> Le service spécialisé de la Confédération pour la sécurité de l’information rend compte chaque année au Conseil fédéral de la situation en matière de sécurité de l’information au sein de la Confédération.
 
@@ -299,7 +299,7 @@ Il consulte au préalable les services suivants:
 
 - a. l’OFCS;
 - b. le service cryptographique de l’armée;
-- c.[^9] l’Office fédéral de l’armement (armasuisse);
+- c.[^12] l’Office fédéral de l’armement (armasuisse);
 - d. les organes de l’administration fédérale et de l’armée responsables de la sécurité des objets.
 
 <sup>3</sup> La ChF règle le traitement des affaires classifiées du Conseil fédéral.
@@ -326,7 +326,7 @@ Si des informations classifiées sont traitées dans le cadre d’un engagement 
 
 <sup>1</sup> Les moyens informatiques sont certifiés sur le plan de la sécurité avant leur mise en exploitation si cela est nécessaire à la collaboration nationale ou internationale.
 
-<sup>2</sup> La certification de sécurité est effectuée par le service spécialisé de la Confédération pour la sécurité de l’information, après consultation du service cryptographique de l’armée et d’armasuisse.[^10]
+<sup>2</sup> La certification de sécurité est effectuée par le service spécialisé de la Confédération pour la sécurité de l’information, après consultation du service cryptographique de l’armée et d’armasuisse.[^13]
 
 <sup>3</sup> Elle atteste que le moyen informatique remplit les exigences minimales correspondant à l’échelon de classification concerné et que les risques résiduels sont acceptables en fonction de l’état des connaissances techniques.
 
@@ -350,7 +350,7 @@ Les auteurs de la classification contrôlent le besoin de protection de leurs in
 
 <sup>2</sup> Les Archives fédérales veillent à ce que la sécurité de l’information visée dans la présente ordonnance soit garantie.
 
-<sup>3</sup> Les archives cessent d’être classifiées une fois que le délai de protection est échu. La prolongation du délai de protection est régie par l’art. 14 de l’ordonnance du 8 septembre 1999 sur l’archivage[^11].
+<sup>3</sup> Les archives cessent d’être classifiées une fois que le délai de protection est échu. La prolongation du délai de protection est régie par l’art. 14 de l’ordonnance du 8 septembre 1999 sur l’archivage[^14].
 
 # Section 5 Sécurité des moyens informatiques
 
@@ -401,7 +401,7 @@ L’efficacité des mesures de sécurité applicables aux moyens informatiques s
 
 <sup>4</sup> Ils surveillent l’utilisation de leur infrastructure informatique et l’examinent régulièrement à la recherche de menaces et de vulnérabilités techniques. Ils peuvent charger des tiers d’effectuer cet examen.
 
-<sup>5</sup> Le traitement des données personnelles dans le cadre de la surveillance et de l’examen visés à l’al. 4 est régi par l’ordonnance du 22 février 2012 sur le traitement des données personnelles et des données des personnes morales lors de l’utilisation de l’infrastructure électronique de la Confédération[^12].
+<sup>5</sup> Le traitement des données personnelles dans le cadre de la surveillance et de l’examen visés à l’al. 4 est régi par l’ordonnance du 22 février 2012 sur le traitement des données personnelles et des données des personnes morales lors de l’utilisation de l’infrastructure électronique de la Confédération[^15].
 
 # Section 6 Mesures relatives aux personnes et protection physique
 
@@ -409,11 +409,11 @@ L’efficacité des mesures de sécurité applicables aux moyens informatiques s
 
 <sup>1</sup> Après avoir consulté le délégué TNI, le service spécialisé de la Confédération pour la sécurité de l’information peut émettre des directives générales et abstraites s’appliquant à toutes les organisations visées à l’art. 2, al. 1 à 3, qui concernent les exigences techniques minimales auxquelles doit satisfaire la vérification, en fonction du risque, de l’identité des personnes et des machines qui ont besoin d’accéder à des informations, à des moyens informatiques, à des locaux et à d’autres infrastructures de la Confédération.
 
-<sup>2</sup> Le traitement des données personnelles effectué lors de la vérification de l’identité dans les systèmes de gestion des données d’identification visés à l’art. 24 LSI est régi par les dispositions de l’ordonnance du 19 octobre 2016 sur les systèmes de gestion des données d’identification et les services d’annuaires de la Confédération[^13].
+<sup>2</sup> Le traitement des données personnelles effectué lors de la vérification de l’identité dans les systèmes de gestion des données d’identification visés à l’art. 24 LSI est régi par les dispositions de l’ordonnance du 19 octobre 2016 sur les systèmes de gestion des données d’identification et les services d’annuaires de la Confédération[^16].
 
 ###### Art. 32 Sécurité relative aux personnes (art. 6, al. 2 et 3, 8 et 20, al. 1, let. a et c, LSI)
 
-<sup>1</sup> Les unités administratives visées à l’art. 2, al. 1, let. c, veillent à ce que les collaborateurs soumis à un contrôle de sécurité relatif aux personnes visé dans l’ordonnance du 8 novembre 2023 sur les contrôles de sécurité relatifs aux personnes (OCSP)[^14] soient sensibilisés chaque année à l’activité sensible déterminante et aux risques qui y sont liés.
+<sup>1</sup> Les unités administratives visées à l’art. 2, al. 1, let. c, veillent à ce que les collaborateurs soumis à un contrôle de sécurité relatif aux personnes visé dans l’ordonnance du 8 novembre 2023 sur les contrôles de sécurité relatifs aux personnes (OCSP)[^17] soient sensibilisés chaque année à l’activité sensible déterminante et aux risques qui y sont liés.
 
 <sup>2</sup> Ces collaborateurs sont tenus d’annoncer à leur employeur les circonstances privées ou professionnelles susceptibles de les empêcher d’exercer leur activité sensible dans le respect des prescriptions.
 
@@ -488,20 +488,20 @@ Les préposés à la sécurité de l’information accomplissent les tâches et 
 - d. ils veillent à la mise en œuvre des directives en matière de sécurité de l’information et à l’application de la procédure de sécurité visée à l’art. 27;
 - e. ils exercent la surveillance de la liste des bases légales, de l’inventaire des objets à protéger et de la liste des autorisations exceptionnelles;
 - f. ils exercent la surveillance de la planification de la formation et de la sensibilisation visées à l’art. 11 et proposent au responsable de la sécurité de l’information l’organisation de mesures de formation et de sensibilisation supplémentaires;
-- g. ils demandent l’ouverture de la procédure de sécurité relative aux entreprises visée à l’art. 4 de l’ordonnance du 8 novembre 2023 sur la procédure de sécurité relative aux entreprises (OPSEnt)[^15];
+- g. ils demandent l’ouverture de la procédure de sécurité relative aux entreprises visée à l’art. 4 de l’ordonnance du 8 novembre 2023 sur la procédure de sécurité relative aux entreprises (OPSEnt)[^18];
 - h. ils coordonnent la maîtrise des incidents de sécurité et le traitement des failles de sécurité dans l’unité administrative et auprès des tiers mandatés;
 - i. ils établissent la planification annuelle de contrôle et d’audit et la soumettent au responsable de la sécurité de l’information pour approbation;
 - j. ils contrôlent périodiquement la présence de supports d’information classifiés «secret» et la sécurité de ceux-ci dans leur domaine de compétence;
 - k. sur mandat du responsable de la sécurité de l’information, ils peuvent contrôler ou faire contrôler l’utilisation des informations aux postes de travail ouverts, partagés ou non verrouillables et dans les moyens informatiques de l’unité administrative;
 - l. ils rendent compte chaque semestre au responsable de la sécurité de l’information de la situation en matière de sécurité de l’information.
 
-###### Art. 38 Sécurité de l’information dans les services standard (art. 7, al. 1, LSI)
+###### Art. 38[^19] Sécurité de l’information dans les moyens informatiques mis à disposition de manière centralisée
 
-<sup>1</sup> Le délégué TNI est chargé de garantir la sécurité de l’information dans les services standard visés à l’art. 17, al. 1, let. e, OTNI[^16].
+<sup>1</sup> Le délégué TNI est chargé de garantir la sécurité de l’information dans les moyens informatiques mis à disposition de manière centralisée par le secteur TNI.
 
-<sup>2</sup> Il désigne un ou plusieurs préposés à la sécurité de l’information pour les services standard et leurs suppléants.
+<sup>2</sup> Il désigne un ou plusieurs préposés à la sécurité de l’information et leurs suppléants.
 
-<sup>3</sup> Les préposés à la sécurité de l’information assument les tâches visées à l’art. 37, al. 2, pour les services standard et informent l’administration fédérale et l’armée des risques pour la sécurité de l’information.
+<sup>3</sup> Les préposés à la sécurité de l’information assument les tâches visées à l’art. 37, al. 2, pour les moyens informatiques mis à disposition de manière centralisée par le secteur TNI et informent l’administration fédérale et l’armée des risques pour la sécurité de l’information*.*
 
 ###### Art. 39 Responsabilité des départements en matière de sécurité de l’information (art. 7, al. 1, et 81 LSI)
 
@@ -566,7 +566,7 @@ Il représente la Suisse dans les relations internationales en tant qu’autorit
 - c. il exécute les contrôles prévus dans les traités internationaux ou les fait exécuter;
 - d. il représente la Suisse dans des organismes internationaux spécialisés;
 - e. il autorise l’arrivée d’étrangers en Suisse pour participer à des projets classifiés et l’envoi de personnes à l’étranger pour participer à des projets classifiés;
-- f. il délivre les certificats de sécurité visés à l’art. 30 OCSP[^17].
+- f. il délivre les certificats de sécurité visés à l’art. 30 OCSP[^20].
 
 <sup>4</sup> Il fait partie du Secrétariat d’État à la politique de sécurité du DDPS.
 
@@ -590,7 +590,7 @@ L’OFCS accomplit les tâches et assume les compétences suivantes:
 
 <sup>2</sup> Les unités administratives visées à l’art. 2, al. 1, let. c, veillent à ce que les coûts soient suffisamment pris en compte et démontrés lors de la planification.
 
-<sup>3</sup> Le service spécialisé de la Confédération pour la sécurité de l’information perçoit un émolument de 100 francs pour établir et envoyer les certificats de sécurité visés à art. 30 OCSP[^18] pour les personnes qui n’exercent pas d’activité sensible de la Confédération.
+<sup>3</sup> Le service spécialisé de la Confédération pour la sécurité de l’information perçoit un émolument de 100 francs pour établir et envoyer les certificats de sécurité visés à art. 30 OCSP[^21] pour les personnes qui n’exercent pas d’activité sensible de la Confédération.
 
 ###### Art. 45 Évaluation (art. 88 LSI)
 
@@ -611,7 +611,7 @@ Ils peuvent échanger les informations, y compris les données personnelles, vis
 - c. les dispositions de la législation fédérale en matière de protection des données sont respectées, et
 - d. ces organisations assument des tâches légales dans le domaine de la sécurité de l’information qui correspondent à celles de l’autorité ou de l’organisation qui communique les informations.
 
-<sup>3</sup> Pour autant que cela soit nécessaire pour maîtriser un incident de sécurité ou traiter une faille de sécurité, ils peuvent également traiter et échanger des données sensibles visées à l’art. 5, let. c, de la loi fédérale du 25 septembre 2020 sur la protection des données[^19] de personnes qui ont ou auraient participé à l’incident ou à la faille de sécurité ou qui sont ou seraient concernées par l’incident ou la faille de sécurité.
+<sup>3</sup> Pour autant que cela soit nécessaire pour maîtriser un incident de sécurité ou traiter une faille de sécurité, ils peuvent également traiter et échanger des données sensibles visées à l’art. 5, let. c, de la loi fédérale du 25 septembre 2020 sur la protection des données[^22] de personnes qui ont ou auraient participé à l’incident ou à la faille de sécurité ou qui sont ou seraient concernées par l’incident ou la faille de sécurité.
 
 <sup>4</sup> Si, lors d’un incident de sécurité survenant au sein de la Confédération ou auprès de tiers collaborant avec la Confédération, des informations de la Confédération sont dérobées et publiées sur Internet, ils peuvent télécharger et analyser ces informations afin d’évaluer l’atteinte portée à la Confédération et de prendre les mesures de protection nécessaires. Ils ne peuvent pas traiter les données qui ne sont pas utiles à cette évaluation.
 
@@ -632,7 +632,7 @@ Ils peuvent échanger les informations, y compris les données personnelles, vis
 Le service spécialisé de la Confédération pour la sécurité de l’information peut exploiter des services électroniques de formulaire et les relier à son application SMSI dans les buts suivants:
 
 - a. gérer les déplacements visés à l’art. 42, al. 3, let. e;
-- b. établir et envoyer les certificats internationaux de sécurité visés à l’art. 30 OCSP[^20];
+- b. établir et envoyer les certificats internationaux de sécurité visés à l’art. 30 OCSP[^23];
 - c. établir et envoyer les certificats internationaux de sécurité visés à l’art. 66 LSI.
 
 <sup>2</sup> Les données personnelles figurant dans l’annexe 1 peuvent être traitées à l’aide des services de formulaire visés à l’al. 1. Elles peuvent être conservées pendant dix ans au plus.
@@ -778,33 +778,36 @@ Annexe 2
 
 I
 
-L’ordonnance du 27 mai 2020 sur les cyberrisques[^21] est abrogée.
+L’ordonnance du 27 mai 2020 sur les cyberrisques[^24] est abrogée.
 
 II
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-…[^22]
+…[^25]
 
 [^1]: RS 128
 [^2]: RS 172.010
-[^3]: RS 172.010.58
-[^4]: RS 172.010.58
-[^5]: RS 172.056.15
-[^6]: Nouvelle teneur selon l’art. 44 al. 2 ch. 1 de l’O du 1er mai 2024 sur l’organisation des marchés publics de l’administration fédérale, en vigueur depuis le 1er juil. 2024 (RO 2024 224).
-[^7]: Nouvelle teneur selon l’art. 44 al. 2 ch. 1 de l’O du 1er mai 2024 sur l’organisation des marchés publics de l’administration fédérale, en vigueur depuis le 1er juil. 2024 (RO 2024 224).
-[^8]: RS 172.010.58
+[^3]: Nouvelle teneur selon l’annexe 2 ch. II 1 de l’O du 2 avr. 2025 sur la numérisation, en vigueur depuis le 1er mai 2025 (RO 2025 235).
+[^4]: Nouvelle teneur selon l’annexe 2 ch. II 1 de l’O du 2 avr. 2025 sur la numérisation, en vigueur depuis le 1er mai 2025 (RO 2025 235).
+[^5]: RS 172.019.1
+[^6]: Nouvelle teneur selon l’annexe 2 ch. II 1 de l’O du 2 avr. 2025 sur la numérisation, en vigueur depuis le 1er mai 2025 (RO 2025 235).
+[^7]: RS 172.056.15
+[^8]: Nouvelle teneur selon l’art. 44 al. 2 ch. 1 de l’O du 1er mai 2024 sur l’organisation des marchés publics de l’administration fédérale, en vigueur depuis le 1er juil. 2024 (RO 2024 224).
 [^9]: Nouvelle teneur selon l’art. 44 al. 2 ch. 1 de l’O du 1er mai 2024 sur l’organisation des marchés publics de l’administration fédérale, en vigueur depuis le 1er juil. 2024 (RO 2024 224).
-[^10]: Nouvelle teneur selon l’art. 44 al. 2 ch. 1 de l’O du 1er mai 2024 sur l’organisation des marchés publics de l’administration fédérale, en vigueur depuis le 1er juil. 2024 (RO 2024 224).
-[^11]: RS 152.11
-[^12]: RS 172.010.442
-[^13]: RS 172.010.59
-[^14]: RS 128.31
-[^15]: RS 128.41
-[^16]: RS 172.010.58
+[^10]: RS 172.019.1
+[^11]: Nouvelle teneur selon l’annexe 2 ch. II 1 de l’O du 2 avr. 2025 sur la numérisation, en vigueur depuis le 1er mai 2025 (RO 2025 235).
+[^12]: Nouvelle teneur selon l’art. 44 al. 2 ch. 1 de l’O du 1er mai 2024 sur l’organisation des marchés publics de l’administration fédérale, en vigueur depuis le 1er juil. 2024 (RO 2024 224).
+[^13]: Nouvelle teneur selon l’art. 44 al. 2 ch. 1 de l’O du 1er mai 2024 sur l’organisation des marchés publics de l’administration fédérale, en vigueur depuis le 1er juil. 2024 (RO 2024 224).
+[^14]: RS 152.11
+[^15]: RS 172.010.442
+[^16]: RS 172.010.59
 [^17]: RS 128.31
-[^18]: RS 128.31
-[^19]: RS 235.1
+[^18]: RS 128.41
+[^19]: Nouvelle teneur selon l’annexe 2 ch. II 1 de l’O du 2 avr. 2025 sur la numérisation, en vigueur depuis le 1er mai 2025 (RO 2025 235).
 [^20]: RS 128.31
-[^21]: [RO 2020 2107, 5871 annexe ch. 1; 2021 132]
-[^22]: Les mod. peuvent être consultées au RO 2023 735.
+[^21]: RS 128.31
+[^22]: RS 235.1
+[^23]: RS 128.31
+[^24]: [RO 2020 2107, 5871 annexe ch. 1; 2021 132]
+[^25]: Les mod. peuvent être consultées au RO 2023 735.
