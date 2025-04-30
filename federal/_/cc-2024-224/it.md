@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2024/224"
 title: "Ordinanza del 1° maggio 2024 concernente l’organizzazione degli appalti pubblici dell’Amministrazione federale (OOAPub)"
 short: "OOAPub"
 lang: "it"
-version: "2024-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/224/20240701/it/xml/fedlex-data-admin-ch-eli-cc-2024-224-20240701-it-xml-3.xml"
+version: "2025-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/224/20250501/it/xml/fedlex-data-admin-ch-eli-cc-2024-224-20250501-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza<br>concernente l’organizzazione degli appalti pubblici dell’Ammini
 
 (OOAPub)
 
-del 1° maggio 2024 (Stato 1° luglio 2024)
+del 1° maggio 2024 (Stato 1° maggio 2025)
 
 Il Consiglio federale svizzero,
 
@@ -104,7 +104,7 @@ Le seguenti unità amministrative acquistano beni e prestazioni di servizi in qu
 
 <sup>2</sup> I servizi centrali d’acquisto collaborano per rilevare il fabbisogno e provvedono a un adeguato raggruppamento degli acquisti. Nel farlo, si basano sul fabbisogno comunicato dai servizi richiedenti.
 
-<sup>3</sup> Il settore Trasformazione digitale e governance delle TIC della Cancelleria federale (settore TDT della CaF), d’intesa con i servizi centrali d’acquisto competenti, promuove e sostiene il raggruppamento degli acquisti di beni e prestazioni di servizi nell’ambito delle tecnologie dell’informazione e della comunicazione (TIC).
+<sup>3</sup> Il settore Trasformazione digitale e governance delle TIC della Cancelleria federale (settore TDT[^7]), d’intesa con i servizi centrali d’acquisto competenti, promuove e sostiene il raggruppamento degli acquisti di beni e prestazioni di servizi nell’ambito delle tecnologie dell’informazione e della comunicazione (TIC).
 
 <sup>4</sup> I bandi relativi ad acquisti raggruppati vengono indetti dal servizio centrale d’acquisto competente. Per gli acquisti di beni e prestazioni di servizi che hanno finalità sia civili che militari, i servizi centrali d’acquisto determinano la competenza caso per caso.
 
@@ -122,7 +122,7 @@ Le seguenti unità amministrative acquistano beni e prestazioni di servizi in qu
 
 <sup>1</sup> I servizi centrali d’acquisto acquistano, se possibile, beni correnti che durante il loro intero ciclo di vita rispettano elevati requisiti economici, ecologici e sociali.
 
-<sup>2</sup> Nell’acquisto di servizi standard TIC osservano le disposizioni del cancelliere della Confederazione e del settore TDT della CaF.
+<sup>2</sup> Nell’acquisto di servizi standard TIC osservano le disposizioni del cancelliere della Confederazione e del settore TDT.
 
 ###### Art. 10 Eccezioni previste dall’articolo 10 LAPub
 
@@ -219,8 +219,8 @@ Per le deleghe seguenti devono inoltre sussistere i presupposti indicati di segu
 
 Per i seguenti acquisti, i servizi centrali d’acquisto possono delegare l’esecuzione delle procedure di aggiudicazione alle organizzazioni indicate di seguito:
 
-- a. acquisti comuni di mezzi TIC o prestazioni di servizi connesse a mezzi TIC di Confederazione, Cantoni e Comuni: la società «eOperations Svizzera SA» (art. 2 dell’ordinanza del 22 novembre 2023[^7] concernente l’impiego di mezzi elettronici per l’adempimento dei compiti delle autorità);
-- b. acquisti comuni di applicazioni specifiche, sistemi, interfacce con terzi e mezzi d’intervento di polizia di Confederazione e Cantoni: corporazione «TIP Svizzera» (art. 3 della convenzione TIP del 2 settembre 2020[^8]).
+- a.[^8] acquisti comuni di mezzi TIC o prestazioni di servizi connesse a mezzi TIC di Confederazione, Cantoni e Comuni: eOperations Svizzera SA (art. 13 dell’ordinanza del 2 aprile 2025[^9] sulla digitalizzazione);
+- b. acquisti comuni di applicazioni specifiche, sistemi, interfacce con terzi e mezzi d’intervento di polizia di Confederazione e Cantoni: corporazione «TIP Svizzera» (art. 3 della convenzione TIP del 2 settembre 2020[^10]).
 
 <sup>2</sup> Il servizio centrale d’acquisto competente stabilisce per scritto, in un accordo concluso con l’organizzazione, le condizioni e gli oneri per l’esecuzione della procedura di aggiudicazione, inclusi gli obblighi di rendicontazione.
 
@@ -246,7 +246,7 @@ Sono competenti per l’acquisto dei beni e delle prestazioni di servizi indicat
 
 - a.
   la Farmacia dell’esercito:
-  - 1. medicamenti e dispositivi medici secondo la legge del 15 dicembre 2000[^9] sugli agenti terapeutici (LATer), comprese tutte le prestazioni per la fabbricazione, l’omologazione, il trasporto, il deposito e lo smercio degli stessi,
+  - 1. medicamenti e dispositivi medici secondo la legge del 15 dicembre 2000[^11] sugli agenti terapeutici (LATer), comprese tutte le prestazioni per la fabbricazione, l’omologazione, il trasporto, il deposito e lo smercio degli stessi,
   - 2. il materiale d’istruzione medica per l’Esercito svizzero, comprese le relative prestazioni d’esercizio, manutenzione e riparazione;
 - b. l’Ufficio federale della sanità pubblica: prestazioni di servizi per l’approvvigionamento della popolazione con gli agenti terapeutici più importanti per la lotta contro le malattie trasmissibili secondo la LATer.
 
@@ -308,7 +308,7 @@ Tale servizio specializzato adempie segnatamente i seguenti compiti:
 - b. consolida i dati dei dipartimenti e della Cancelleria federale a livello di Amministrazione federale, compresi quelli per verificare l’attuazione della strategia dell’Amministrazione federale in materia di appalti pubblici;
 - c. offre attività di formazione e formazione continua inerenti al controllo gestionale degli acquisti;
 - d. promuove e coordina il miglioramento della qualità dei dati in materia di appalti pubblici;
-- e. stila ogni anno un elenco degli appalti d’importo uguale o superiore a 50 000 franchi conformemente all’articolo 27 dell’ordinanza del 12 febbraio 2020[^10] sugli appalti pubblici (OAPub).
+- e. stila ogni anno un elenco degli appalti d’importo uguale o superiore a 50 000 franchi conformemente all’articolo 27 dell’ordinanza del 12 febbraio 2020[^12] sugli appalti pubblici (OAPub).
 
 ###### Art. 29 Rapporti e misure
 
@@ -338,17 +338,17 @@ La CA adempie segnatamente i seguenti compiti:
 - b. elabora la strategia dell’Amministrazione federale in materia di appalti pubblici e ne sostiene l’attuazione, collaborando con la Conferenza di coordinamento degli organi della costruzione e degli immobili dei committenti pubblici (KBOB);
 - c. si pronuncia sulle questioni essenziali in materia di politica e di strategia degli appalti e può emanare raccomandazioni al riguardo;
 - d. promuove appalti sostenibili sotto il profilo economico, ecologico, sociale e dell’economia pubblica;
-- e. promuove l’impiego di tecnologie moderne nel settore degli appalti pubblici, collaborando con il settore TDT della CaF;
+- e. promuove l’impiego di tecnologie moderne nel settore degli appalti pubblici, collaborando con il settore TDT;
 - f. promuove e sostiene la prevenzione della corruzione negli appalti pubblici della Confederazione;
-- g. nel quadro della legge del 5 ottobre 2007[^11] sulle lingue, promuove il plurilinguismo nel settore degli appalti pubblici della Confederazione;
+- g. nel quadro della legge del 5 ottobre 2007[^13] sulle lingue, promuove il plurilinguismo nel settore degli appalti pubblici della Confederazione;
 - h. approva i programmi di formazione e di formazione continua del CCAP;
 - i. emana le condizioni generali della Confederazione; bada affinché queste siano per quanto possibile armonizzate con le condizioni generali delle Ferrovie federali svizzere (FFS) e della Posta Svizzera SA (Posta);
 - j. provvede al coordinamento tra i servizi centrali d’acquisto e i servizi richiedenti;
 - k. decide in merito a deleghe speciali;
 - l. armonizza tra loro i lavori dei servizi specializzati di cui al capitolo 6 e favorisce l’accesso centralizzato dei servizi d’acquisto agli strumenti di tali servizi specializzati;
 - m. dirige il centro di competenza della Confederazione per Simap, che rappresenta la Confederazione nell’associazione «simap.ch»;
-- n. pubblica ogni anno un elenco degli appalti d’importo uguale o superiore a 50 000 franchi conformemente all’articolo 27 OAPub[^12];
-- o. coordina i compensi per le copie dell’Amministrazione federale centrale secondo l’articolo 20 capoverso 2 della legge del 9 ottobre 1992[^13] sul diritto d’autore.
+- n. pubblica ogni anno un elenco degli appalti d’importo uguale o superiore a 50 000 franchi conformemente all’articolo 27 OAPub[^14];
+- o. coordina i compensi per le copie dell’Amministrazione federale centrale secondo l’articolo 20 capoverso 2 della legge del 9 ottobre 1992[^15] sul diritto d’autore.
 
 <sup>3</sup> La CA tratta temi d’interesse comune in stretta collaborazione con la KBOB.
 
@@ -361,7 +361,7 @@ La CA adempie segnatamente i seguenti compiti:
 La CA si compone di dieci membri al massimo. Essi sono scelti in particolare in seno a:
 
 - a. i servizi centrali d’acquisto;
-- b. il settore TDT della CaF;
+- b. il settore TDT;
 - c. l’Ufficio federale dell’ambiente (UFAM);
 - d. la Segreteria di Stato dell’economia (SECO);
 - e. la Segreteria generale del DFAE.
@@ -498,11 +498,11 @@ Se non si giunge a una soluzione amichevole, per le seguenti divergenze decidono
 
 ###### Art. 44 Abrogazione e modifica di altri atti normativi
 
-<sup>1</sup> L’ordinanza del 24 ottobre 2012[^14] concernente l’organizzazione degli acquisti pubblici dell’Amministrazione federale è abrogata.
+<sup>1</sup> L’ordinanza del 24 ottobre 2012[^16] concernente l’organizzazione degli acquisti pubblici dell’Amministrazione federale è abrogata.
 
 <sup>2</sup> Gli atti normativi qui appresso sono modificati come segue:
 
-....[^15]
+....[^17]
 
 ###### Art. 45 Entrata in vigore
 
@@ -528,7 +528,7 @@ Allegato 1
 | Valutazione delle offerte | Valutazione delle offerte | Valutazione delle offerte |  |
 | Redazione del rapporto di valutazione | Redazione del rapporto di valutazione | Redazione del rapporto di valutazione |  |
 | Aggiudicazione (art. 4 cpv. 2 lett. c) |  |  |  |
-| Pubblicazione dell’aggiudicazione | Pubblicazione dell’aggiudicazione | Pubblicazione dell’aggiudicazione[^16] | Pubblicazione dell’aggiudicazione[^17] |
+| Pubblicazione dell’aggiudicazione | Pubblicazione dell’aggiudicazione | Pubblicazione dell’aggiudicazione[^18] | Pubblicazione dell’aggiudicazione[^19] |
 | Conclusione del contratto (art. 4 cpv. 2 lett. d) |  |  |  |
 
 Allegato 2
@@ -556,7 +556,7 @@ Allegato 2
 | Beni e prestazioni di servizi nonché fornitura di personale a prestito nell’ambito delle TIC, salvo disposizione contraria qui di seguito |  | x |  |  |
 | Beni, prestazioni di servizi e fornitura di personale a prestito nell’ambito delle (TIC), se indispensabili per scopi di difesa e di sicurezza o in relazione all’acquisto di armi, munizioni, materiale bellico | x |  |  |  |
 | Beni e prestazioni di servizi che hanno come finalità primaria la cifratura di caratteri e dati (crittografia) o la decodifica senza conoscenza della chiave (crittoanalisi) | x |  |  |  |
-| Beni e prestazioni di servizi, incluse le TIC, per parti costitutive delle strade nazionali conformemente all’ordinanza del 7 novembre 2007[^18] sulle strade nazionali |  |  |  | x |
+| Beni e prestazioni di servizi, incluse le TIC, per parti costitutive delle strade nazionali conformemente all’ordinanza del 7 novembre 2007[^20] sulle strade nazionali |  |  |  | x |
 | Prestazioni di servizi nell’ambito dei viaggi aerei, servizi nel settore alberghiero, servizi di prenotazione e intermediazione di alberghi nonché servizi di prenotazione e intermediazione di veicoli a noleggio e limousine in relazione a viaggi d’affari della Confederazione |  |  | x |  |
 | La competenza per l’acquisto di beni comprende anche l’acquisto delle relative prestazioni d’esercizio, manutenzione e riparazione. |  |  |  |  |
 
@@ -645,15 +645,17 @@ Legenda:
 [^4]: RS 172.019
 [^5]: RS 172.010.1
 [^6]: RS 172.010.21
-[^7]: RS 172.019.1
-[^8]: RS 367.1
-[^9]: RS 812.21
-[^10]: RS 172.056.11
-[^11]: RS 441.1
+[^7]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° mag. 2025. Di detta mod. è tenuto conto in tutto il presente testo.
+[^8]: Nuovo testo giusta l’all. 2 cifra II n. 5 dell’O del 2 apr. 2025 sulla digitalizzazione, in vigore dal 1° mag. 2025 (RU 2025 235).
+[^9]: RS 172.019.1
+[^10]: RS 367.1
+[^11]: RS 812.21
 [^12]: RS 172.056.11
-[^13]: RS 231.1
-[^14]: [RU 2012 5935; 2015 549, 4873; 2018 2429; 2020 691 art. 31 cpv. 2 n. 2, 5871 all. n. 9]
-[^15]: Le mod. possono essere consultate alla RU 2024 224.
-[^16]: Per appalti d’importo uguale o superiore al valore soglia determinante per la procedura di pubblico concorso o selettiva. Ciò non si applica alle aggiudicazioni di cui all’art. 20 cpv. 3 LAPub.
-[^17]: Per appalti d’importo uguale o superiore al valore soglia determinante per la procedura di pubblico concorso o selettiva. Ciò non si applica alle aggiudicazioni di cui all’all. 5 n. 1 lett. c e d LAPub.
-[^18]: RS 725.111
+[^13]: RS 441.1
+[^14]: RS 172.056.11
+[^15]: RS 231.1
+[^16]: [RU 2012 5935; 2015 549, 4873; 2018 2429; 2020 691 art. 31 cpv. 2 n. 2, 5871 all. n. 9]
+[^17]: Le mod. possono essere consultate alla RU 2024 224.
+[^18]: Per appalti d’importo uguale o superiore al valore soglia determinante per la procedura di pubblico concorso o selettiva. Ciò non si applica alle aggiudicazioni di cui all’art. 20 cpv. 3 LAPub.
+[^19]: Per appalti d’importo uguale o superiore al valore soglia determinante per la procedura di pubblico concorso o selettiva. Ciò non si applica alle aggiudicazioni di cui all’all. 5 n. 1 lett. c e d LAPub.
+[^20]: RS 725.111
