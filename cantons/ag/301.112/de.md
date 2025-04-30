@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "301.112"
 title: "Verordnung über die Durchführung von Pilotprojekten in der Gesundheitsversorgung"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/245670/de"
+version: "2025-05-01"
+source: "https://www.lexfind.ch/tolv/251959/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33680"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Durchführung von Pilotprojekten in der
 Gesundheitsversorgung (VDPG)
-Vom 5. Mai 2021 (Stand 1. Januar 2024)
+Vom 5. Mai 2021 (Stand 1. Mai 2025)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf § 39a des Gesundheitsgesetzes (GesG) vom 20. Januar 2009 1),
@@ -23,7 +23,7 @@ beschliesst:
 Geltungsbereich
 1
 Diese Verordnung regelt die Durchführung von Pilotprojekten in der Gesundheitsversorgung gemäss § 39a GesG und die Unterstützung von Pilotprojekten und deren
-Träger (Projektträger) durch den Kanton.
+Trägerinnen und Träger (Projektträgerschaft) durch den Kanton. *
 § 2
 Zuständigkeit
 1
@@ -55,7 +55,8 @@ SAR 301.100
 § 4
 Unterstützung durch den Kanton
 1
-Der Kanton kann die Projektträger für die Durchführung von Pilotprojekten unterstützen durch
+Der Kanton kann die Projektträgerschaft für die Durchführung von Pilotprojekten
+unterstützen durch *
 a)
 die Erteilung der Erlaubnis von kantonalen Normen und Weisungen ausnahmsweise und für eine definierte Dauer abzuweichen, und/oder
 b)
@@ -63,9 +64,7 @@ die Gewährung eines finanziellen Beitrags.
 § 5
 Abweichung von kantonalen Bestimmungen
 1
-Auf Gesuch hin erlaubt der Regierungsrat dem Projektträger und der vollziehenden
-kantonalen Stelle für die Durchführung von Pilotprojekten von genau benannten
-kantonalen Bestimmungen für eine definierte Dauer abzuweichen.
+Auf Gesuch hin erlaubt der Regierungsrat der Projektträgerschaft und der vollziehenden kantonalen Stelle für die Durchführung von Pilotprojekten von genau benannten kantonalen Bestimmungen für eine definierte Dauer abzuweichen. *
 2
 Eine Abweichung von kantonalen Bestimmungen ist unabhängig von einer finanziellen Beteiligung des Kantons möglich.
 3
@@ -73,8 +72,7 @@ Von Bestimmungen zu den Rechten und Bedürfnissen der Patientinnen und Patienten
 4
 Sofern für die Durchführung eines Pilotprojekts von den kantonalen Bestimmungen abgewichen werden soll, wird jeweils in einem gesonderten und für die Dauer
 des Pilotprojekts befristeten Anhang zu dieser Verordnung festgehalten:
-a)
-Projektträger,
+a) * Projektträgerschaft,
 b)
 Beschreibung des Pilotprojekts,
 c)
@@ -87,60 +85,60 @@ Finanzielle Beiträge
 Der Kanton kann finanzielle Beiträge an die Durchführung von Pilotprojekten leisten. Die Höhe der Beiträge bestimmt der Kanton nach freiem Ermessen, wobei er
 nicht an die beantragte Höhe der Beiträge gebunden ist.
 2
-Er kann finanzielle Beiträge nur dann leisten, wenn die Finanzierung durch den
-Projektträger nachweislich anderweitig nicht sichergestellt werden kann.
+Er kann finanzielle Beiträge nur dann leisten, wenn die Projektträgerschaft in nachvollziehbarer Weise aufzeigt, aus welchen Gründen sie auf die finanzielle Unterstützung des Kantons für die Projektumsetzung angewiesen ist. *
 3
-Der Projektträger hat sich im Hinblick auf die mögliche zukünftige Verbesserung
-der eigenen wirtschaftlichen Situation angemessen am Projektaufwand zu beteiligen.
+Die Projektträgerschaft hat sich angemessen am Projektaufwand zu beteiligen. *
+3bis
+Die Angemessenheit beurteilt sich insbesondere nach: *
+a)
+der Unternehmensgrösse und -struktur der Projektträgerschaft,
+b)
+der beantragten Summe,
+c)
+dem zu erwartenden Nutzen an der Projektumsetzung für die Allgemeinheit
+und die öffentliche Hand,
+d)
+der möglichen Verbesserung der wirtschaftlichen Situation der Projektträgerschaft durch die Projektumsetzung.
 4
-Durch die finanziellen Beiträge des Kantons dürfen dem Projektträger aus der
-Durchführung des Projekts selbst keine finanziellen Gewinne entstehen.
+Der Projektträgerschaft dürfen während der Projektdauer durch die finanziellen
+Beiträge des Kantons keine finanziellen Gewinne entstehen. *
 5
 Es besteht kein Rechtsanspruch auf die Gewährung finanzieller Beiträge.
-§ 7
-Gesuche
-1
-Projektträger können durch Gesuch an die Abteilung die Unterstützung von Pilotprojekten gemäss § 4 beantragen. Im Gesuch ist anzugeben, welche Art der Unterstützung beantragt wird.
-
 2
 
 301.112
+§ 7
+Gesuche
+1
+Die Projektträgerschaft kann durch Gesuch an die Abteilung die Unterstützung von
+Pilotprojekten gemäss § 4 beantragen. *
 2
-
 Gesuche um Durchführung von Pilotprojekten müssen vor dem Beginn der Pilotprojekte zusammen mit einer detaillierten Projektdokumentation eingereicht werden.
 Eine nachträgliche Genehmigung ist nicht möglich.
 3
 Die Projektdokumentationen müssen mindestens folgende Punkte beinhalten:
-a)
-Detaillierte Umschreibung des Pilotprojekts,
-b)
-Art der angestrebten Verbesserung,
-c)
-Dauer des Projekts,
-d)
-Ort der Projektdurchführung,
-e)
-detailliertes Budget,
-f)
-verantwortliche Person respektive verantwortliche Personen oder Institution,
-g)
-Beschrieb des Mehrwerts des Pilotprojekts,
-h)
-Begründung, warum das Projekt als Pilotprojekt durchgeführt werden soll und
-nicht im Rahmen der ordentlichen Geschäftstätigkeit des Projektträgers angegangen werden kann,
-i)
-geplante Massnahmen zur Dokumentation, Auswertung und Evaluation des
-Projekts, und
-j)
-eingesetzte eigene Ressourcen.
+a) * Nennung der federführenden Projektträgerschaft und allfälliger Partnerinnen
+und Partner,
+b) * detaillierte Umschreibung des Pilotprojekts,
+c) * konkreten Antrag gemäss § 4, namentlich Nennung der beantragten Summe,
+d) * Ausführungen zur Innovation/Neuheit der Projektidee,
+e) * Ausführungen zum erwarteten Verbesserungspotenzial des Projekts in medizinischer, versorgungstechnischer und/oder wirtschaftlicher Hinsicht,
+f) * Dauer und geplanten Startzeitpunkt des Projekts,
+g) * Ort der Projektdurchführung,
+h) * detailliertes Budget mit Ausweis der Gesamtprojektsumme, der Eigenleistung
+gemäss § 6 Abs. 3, der beantragten Summe und möglicher Gewinnerzielung,
+i) * Begründung, warum das Projekt als Pilotprojekt durchgeführt werden soll und
+nicht im Rahmen der ordentlichen Geschäftstätigkeit der Projektträgerschaft
+angegangen werden kann, und
+j) * geplante Massnahmen zur Dokumentation, Auswertung und Evaluation des
+Projekts.
 4
 Wird um die Erteilung der Erlaubnis zur Abweichung von kantonalen Bestimmungen ersucht, sind diese genau zu benennen und die Notwendigkeit der Abweichung
-zu begründen. Gleichzeitig ist aufzuzeigen, wie die Qualität und Sicherheit der Versorgung sowie die Sicherheit und Rechte der Patientinnen und Patienten auch während der Durchführung des Pilotprojekts jederzeit sichergestellt werden kann.
+zu begründen. Gleichzeitig ist aufzuzeigen, wie die Qualität und Sicherheit der Versorgung sowie die Sicherheit und Rechte der Patientinnen und Patienten auch während der Durchführung des Pilotprojekts jederzeit sichergestellt werden können. *
 § 8
-Verträge zwischen dem Kanton und den Projektträgern
+Verträge zwischen dem Kanton und der Projektträgerschaft *
 1
-Die Abteilung schliesst mit den Trägern von Pilotprojekten einen Leistungsvertrag
-ab. Dieser enthält mindestens folgende Punkte:
+Die Abteilung schliesst mit der Trägerschaft von Pilotprojekten einen Leistungsvertrag ab. Dieser enthält mindestens folgende Punkte: *
 a)
 Modalitäten der Projektdurchführung,
 b)
@@ -152,20 +150,22 @@ Regelungen zur Finanzierung des Projekts.
 § 9
 Anforderungen an die Durchführung von Pilotprojekten
 1
-Der Projektträger muss das Pilotprojekt umfassend dokumentieren. Nach Abschluss des Pilotprojekts ist ein Schlussbericht zuhanden der Abteilung zu erstellen.
+Die Projektträgerschaft muss das Pilotprojekt umfassend dokumentieren. Nach Abschluss des Pilotprojekts ist ein Schlussbericht zuhanden der Abteilung zu erstellen.
 Darin ist zu evaluieren, ob die angestrebten medizinischen, versorgungstechnischen
-oder wirtschaftlichen Verbesserungen erzielt werden konnten.
+oder wirtschaftlichen Verbesserungen erzielt werden konnten. *
+
+3
+
+301.112
 2
-Die Abteilung kann bei den Projektträgern jederzeit ein Audit durchführen. Ihr sind
-Zutritt zu den Räumlichkeiten zu gewähren, die erforderlichen Auskünfte zu erteilen
-und die Unterlagen zur Verfügung zu stellen.
+
+Die Abteilung kann bei der Projektträgerschaft jederzeit ein Audit durchführen. Ihr
+sind Zutritt zu den Räumlichkeiten zu gewähren, die erforderlichen Auskünfte zu erteilen und die Unterlagen zur Verfügung zu stellen. *
 § 10
 Inkrafttreten
 1
 Diese Verordnung tritt am 1. Januar 2022 in Kraft.
-3
 
-301.112
 Aarau, 5. Mai 2021
 
 Regierungsrat Aargau
@@ -182,22 +182,147 @@ I.V. MEIER
 Beschluss
 05.05.2021
 05.07.2023
+12.03.2025
+12.03.2025
+12.03.2025
+12.03.2025
+12.03.2025
+12.03.2025
+12.03.2025
+12.03.2025
+12.03.2025
+12.03.2025
+12.03.2025
+12.03.2025
+12.03.2025
+12.03.2025
+12.03.2025
+12.03.2025
+12.03.2025
+12.03.2025
+12.03.2025
+12.03.2025
+12.03.2025
+12.03.2025
+12.03.2025
+12.03.2025
+12.03.2025
 
 Inkrafttreten
 01.01.2022
 01.01.2024
+01.05.2025
+01.05.2025
+01.05.2025
+01.05.2025
+01.05.2025
+01.05.2025
+01.05.2025
+01.05.2025
+01.05.2025
+01.05.2025
+01.05.2025
+01.05.2025
+01.05.2025
+01.05.2025
+01.05.2025
+01.05.2025
+01.05.2025
+01.05.2025
+01.05.2025
+01.05.2025
+01.05.2025
+01.05.2025
+01.05.2025
+01.05.2025
+01.05.2025
 
 Element
 Erlass
+Anhang 1
+§ 1 Abs. 1
+§ 4 Abs. 1
+§ 5 Abs. 1
+§ 5 Abs. 4, lit. a)
+§ 6 Abs. 2
+§ 6 Abs. 3
+§ 6 Abs. 3bis
+§ 6 Abs. 4
+§ 7 Abs. 1
+§ 7 Abs. 3, lit. a)
+§ 7 Abs. 3, lit. b)
+§ 7 Abs. 3, lit. c)
+§ 7 Abs. 3, lit. d)
+§ 7 Abs. 3, lit. e)
+§ 7 Abs. 3, lit. f)
+§ 7 Abs. 3, lit. g)
+§ 7 Abs. 3, lit. h)
+§ 7 Abs. 3, lit. i)
+§ 7 Abs. 3, lit. j)
+§ 7 Abs. 4
+§8
+§ 8 Abs. 1
+§ 9 Abs. 1
+§ 9 Abs. 2
 Anhang 1
 
 Änderung
 Erstfassung
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+Inhalt geändert
 
 AGS Fundstelle
 2021/07-06
 2023/09-04
+2025/02-07
+2025/02-07
+2025/02-07
+2025/02-07
+2025/02-07
+2025/02-07
+2025/02-07
+2025/02-07
+2025/02-07
+2025/02-07
+2025/02-07
+2025/02-07
+2025/02-07
+2025/02-07
+2025/02-07
+2025/02-07
+2025/02-07
+2025/02-07
+2025/02-07
+2025/02-07
+2025/02-07
+2025/02-07
+2025/02-07
+2025/02-07
+2025/02-07
 
 5
 
@@ -206,32 +331,157 @@ AGS Fundstelle
 Änderungstabelle - Nach Paragraph
 Element
 Erlass
+§ 1 Abs. 1
+§ 4 Abs. 1
+§ 5 Abs. 1
+§ 5 Abs. 4, lit. a)
+§ 6 Abs. 2
+§ 6 Abs. 3
+§ 6 Abs. 3bis
+§ 6 Abs. 4
+§ 7 Abs. 1
+§ 7 Abs. 3, lit. a)
+§ 7 Abs. 3, lit. b)
+§ 7 Abs. 3, lit. c)
+§ 7 Abs. 3, lit. d)
+§ 7 Abs. 3, lit. e)
+§ 7 Abs. 3, lit. f)
+§ 7 Abs. 3, lit. g)
+§ 7 Abs. 3, lit. h)
+§ 7 Abs. 3, lit. i)
+§ 7 Abs. 3, lit. j)
+§ 7 Abs. 4
+§8
+§ 8 Abs. 1
+§ 9 Abs. 1
+§ 9 Abs. 2
+Anhang 1
 Anhang 1
 
 6
 
 Beschluss
 05.05.2021
+12.03.2025
+12.03.2025
+12.03.2025
+12.03.2025
+12.03.2025
+12.03.2025
+12.03.2025
+12.03.2025
+12.03.2025
+12.03.2025
+12.03.2025
+12.03.2025
+12.03.2025
+12.03.2025
+12.03.2025
+12.03.2025
+12.03.2025
+12.03.2025
+12.03.2025
+12.03.2025
+12.03.2025
+12.03.2025
+12.03.2025
+12.03.2025
 05.07.2023
+12.03.2025
 
 Inkrafttreten
 01.01.2022
+01.05.2025
+01.05.2025
+01.05.2025
+01.05.2025
+01.05.2025
+01.05.2025
+01.05.2025
+01.05.2025
+01.05.2025
+01.05.2025
+01.05.2025
+01.05.2025
+01.05.2025
+01.05.2025
+01.05.2025
+01.05.2025
+01.05.2025
+01.05.2025
+01.05.2025
+01.05.2025
+01.05.2025
+01.05.2025
+01.05.2025
+01.05.2025
 01.01.2024
+01.05.2025
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+eingefügt
+Inhalt geändert
 
 AGS Fundstelle
 2021/07-06
+2025/02-07
+2025/02-07
+2025/02-07
+2025/02-07
+2025/02-07
+2025/02-07
+2025/02-07
+2025/02-07
+2025/02-07
+2025/02-07
+2025/02-07
+2025/02-07
+2025/02-07
+2025/02-07
+2025/02-07
+2025/02-07
+2025/02-07
+2025/02-07
+2025/02-07
+2025/02-07
+2025/02-07
+2025/02-07
+2025/02-07
+2025/02-07
 2023/09-04
+2025/02-07
 
 301.112
-Anhang 1 1 (Stand 1. Januar 2024)
+Anhang 1 1 (Stand 1. Mai 2025)
 
 Effingerhort AG, Pilotprojekt "kT55+" (kontrolliertes Trinken)
 
-1. Projektträger
+1. Projektträgerschaft
 Effingerhort AG, von Effingerstrasse 194, 5113 Holderbank
 
 2. Beschreibung des Pilotprojekts
