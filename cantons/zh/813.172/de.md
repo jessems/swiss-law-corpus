@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "813.172"
 title: "Personalreglement der Psychiatrischen Universitätsklinik Zürich"
 lang: "de"
-version: "2023-10-01"
-source: "https://zh.odat.ch/cc/813.172-122.html"
+version: "2025-05-01"
+source: "https://zh.odat.ch/cc/813.172-129.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34137"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -181,6 +181,12 @@ Der Spitalrat bestimmt die Personalpolitik im Rahmen der Eigentümerstrategie so
 
 <sup>2</sup> Die Entschädigung entspricht mindestens dem kantonalen Ansatz.
 
+###### § 15a[^8] Arbeitszeit Assistenz- und Oberärztinnen und -ärzte
+
+<sup>1</sup> Die Wochenarbeitszeit für Assistenz- und Oberärztinnen und -ärzte beträgt 46 Stunden.
+
+<sup>2</sup> Assistenzärztinnen und -ärzte können davon durchschnittlich vier Stunden für strukturierte Weiterbildung nutzen.
+
 ###### § 16 Versicherungen
 
 <sup>1</sup> Die Psychiatrische Universitätsklinik kann für das Personal eine die gesetzlichen Lohnfortzahlungspflichten ersetzende Krankentaggeldversicherung abschliessen.
@@ -232,7 +238,7 @@ Vor der Übernahme einer Nebenbeschäftigung informiert die oder der Angestellte
 
 <sup>2</sup> Beanspruchen sie Infrastruktur oder Personal der Psychiatrischen Universitätsklinik, holen sie eine Bewilligung der Geschäftsleitung ein. Im Übrigen sind sie vom Bewilligungserfordernis entbunden, soweit die Nebenbeschäftigungen von der Universität bewilligt worden sind.
 
-<sup>3</sup> Die Geschäftsleitung kann die Bewilligungen gemäss § 57 der Personalverordnung der Universität Zürich vom 29. November 2014[^8] einfordern. Sie kann bei den Betroffenen und der Universität weitere Auskünfte einholen.
+<sup>3</sup> Die Geschäftsleitung kann die Bewilligungen gemäss § 57 der Personalverordnung der Universität Zürich vom 29. November 2014[^9] einfordern. Sie kann bei den Betroffenen und der Universität weitere Auskünfte einholen.
 
 <sup>4</sup> Sie kann die Abgeltung der Infrastruktur- und Personalkosten verlangen. In Absprache mit der Universität kann sie einen Teil der erzielten Nebeneinkünfte als Abgabe einfordern und Bewilligungen nach Abs. 2 unter Auflagen erteilen.
 
@@ -258,7 +264,7 @@ Die Psychiatrische Universitätsklinik unterstützt die Entwicklung und Verwertu
 
 <sup>2</sup> Die Geschäftsleitung kann den Angestellten die Auswertung oder das Verwendungsrecht überlassen. Angestellte, denen die Auswertung einer Erfindung von erheblicher wirtschaftlicher oder technischer Bedeutung nicht überlassen wird, haben Anspruch auf eine angemessene Vergütung. Das Obligationenrecht gilt sinngemäss.
 
-<sup>3</sup> Für Erfindungen im Bereich der universitären Forschung und Lehre gelten die Bestimmungen der Verordnung über die Forschung und Lehre der Universität im Gesundheitsbereich vom 16. April 2003[^9].
+<sup>3</sup> Für Erfindungen im Bereich der universitären Forschung und Lehre gelten die Bestimmungen der Verordnung über die Forschung und Lehre der Universität im Gesundheitsbereich vom 16. April 2003[^10].
 
 ###### § 27 Urheberrechtlich geschützte Werke
 
@@ -285,5 +291,6 @@ Die Geschäftsleitung passt Bewilligungen, Auflagen und andere im Zeitpunkt des 
 [^5]: Inkrafttreten: 1. Oktober 2023 (OS 78, 378; ABl 2023-09-01).
 [^6]: Aufgehoben durch Urteil des Verwaltungsgerichts vom 2. März 2023 (AN. 2022.00007).
 [^7]: LS 177.111.
-[^8]: LS 415.21.
-[^9]: LS 415.16.
+[^8]: Eingefügt durch B vom 4. Februar 2025 (OS 80, 87; ABl 2025-03-21). In Kraft seit 1. Mai 2025.
+[^9]: LS 415.21.
+[^10]: LS 415.16.
