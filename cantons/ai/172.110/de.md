@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "172.110"
 title: "Verordnung über die Departemente"
 lang: "de"
-version: "2021-01-01"
-source: "https://ai.clex.ch/api/de/texts_of_law/172.110/versions/1864/show_as_json"
+version: "2025-05-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/172.110/versions/2359/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1131"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Departemente \*
 
 (DepV)
 
-vom 26.03.2001 (Stand 01.01.2021)
+vom 26.03.2001 (Stand 01.05.2025)
 
 Der Grosse Rat des Kantons Appenzell I. Rh.,
 
@@ -218,6 +218,18 @@ beschliesst:
 
 <sup>1</sup> Aufgaben, die unter den Art. 2 bis 9 nicht aufgeführt sind, werden von der Standeskommission zugewiesen.
 
+# III. Unterschriften \*
+
+###### Art. 10a \*
+
+<sup>1</sup> Für das Departement unterzeichnet die Departementsvorsteherin oder der Departementsvorsteher oder deren oder dessen Stellvertretung, für die übrigen Dienststellen deren Leitung oder ihre Stellvertretung.
+
+<sup>2</sup> Die Departementsvorsteherin oder der Departementsvorsteher kann Mitarbeitende ermächtigen, in bestimmten Aufgabengebieten für das Departement oder für eine seiner Dienststellen zu unterzeichnen. Für die Ratskanzlei und ihre Dienststellen hat die Ratschreiberin oder der Ratschreiber diese Befugnis.
+
+<sup>3</sup> Die Ratskanzlei führt ein öffentliches Register über die Unterschriftsberechtigung.
+
+## IV. Schlussbestimmung \*
+
 ###### Art. 11 \*
 
 <sup>1</sup> Diese Verordnung tritt nach Annahme durch den Grossen Rat in Kraft.
@@ -290,6 +302,9 @@ cGS -
 | 19.10.2020 | 01.01.2021 | Art. 8 Abs. 1, n) | eingefügt | 2020-40 |
 | 19.10.2020 | 01.01.2021 | Art. 9 Abs. 1, c) | geändert | 2020-40 |
 | 19.10.2020 | 01.01.2021 | Art. 9 Abs. 1, j) | geändert | 2020-40 |
+| 01.04.2025 | 01.05.2025 | Titel III. | eingefügt | 2025-14 |
+| 01.04.2025 | 01.05.2025 | Art. 10a | eingefügt | 2025-14 |
+| 01.04.2025 | 01.05.2025 | Titel IV. | eingefügt | 2025-14 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -356,4 +371,7 @@ cGS -
 | Art. 9 | 03.12.2012 | 03.12.2012 | geändert | - |
 | Art. 9 Abs. 1, c) | 19.10.2020 | 01.01.2021 | geändert | 2020-40 |
 | Art. 9 Abs. 1, j) | 19.10.2020 | 01.01.2021 | geändert | 2020-40 |
+| Titel III. | 01.04.2025 | 01.05.2025 | eingefügt | 2025-14 |
+| Art. 10a | 01.04.2025 | 01.05.2025 | eingefügt | 2025-14 |
+| Titel IV. | 01.04.2025 | 01.05.2025 | eingefügt | 2025-14 |
 | Art. 11 | 23.06.2003 | 23.06.2003 | geändert | - |
