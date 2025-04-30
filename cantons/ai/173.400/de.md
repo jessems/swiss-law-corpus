@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "173.400"
 title: "Verwaltungsgerichtsgesetz"
 lang: "de"
-version: "2014-04-27"
-source: "https://ai.clex.ch/api/de/texts_of_law/173.400/versions/1644/show_as_json"
+version: "2025-05-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/173.400/versions/2355/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/907"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verwaltungsgerichtsgesetz
 
 (VerwGG)
 
-vom 25.04.2010 (Stand 27.04.2014)
+vom 25.04.2010 (Stand 01.05.2025)
 
 Die Landsgemeinde des Kantons Appenzell I. Rh.,
 
@@ -424,7 +424,7 @@ beschliesst:
 
 <sup>1</sup> Für die Berechnung der Fristen gilt grundsätzlich das kantonale Gesetz über den Fristenlauf.
 
-<sup>2</sup> Wird eine Frist nach Monaten bemessen, endet sie am Tag, der durch seine Zahl dem Tag der Fristeröffnung entspricht, oder, wenn der Tag fehlt, am letzten Tag des Monats.
+<sup>2</sup> … \*
 
 <sup>3</sup> Wird eine Eingabe rechtzeitig einer unzuständigen Stelle eingereicht, gilt die Frist als eingehalten.
 
@@ -533,6 +533,7 @@ cGS -
 | 27.04.2014 | 27.04.2014 | Art. 39 | aufgehoben | - |
 | 27.04.2014 | 27.04.2014 | Art. 44 Abs. 5 | geändert | - |
 | 27.04.2014 | 27.04.2014 | Art. 44 Abs. 6 | eingefügt | - |
+| 27.04.2025 | 01.05.2025 | Art. 58 Abs. 2 | aufgehoben | 2025-12 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -550,6 +551,7 @@ cGS -
 | Art. 39 | 27.04.2014 | 27.04.2014 | aufgehoben | - |
 | Art. 44 Abs. 5 | 27.04.2014 | 27.04.2014 | geändert | - |
 | Art. 44 Abs. 6 | 27.04.2014 | 27.04.2014 | eingefügt | - |
+| Art. 58 Abs. 2 | 27.04.2025 | 01.05.2025 | aufgehoben | 2025-12 |
 
 [^1]: Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
 [^2]: Gemäss GrRB vom 6. Dezember 2010 am 1. Januar 2011 in Kraft getreten.
