@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "802.310"
 title: "Loi sur le Centre neuchâtelois de psychiatrie"
 lang: "fr"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/227019/fr"
+version: "2025-05-01"
+source: "https://www.lexfind.ch/tolv/252060/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10174"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Loi
 sur le Centre neuchâtelois de psychiatrie (LCNP)
 
 Etat au
-1er janvier 2023
+1er mai 2025
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu les articles 5, alinéa 1, lettre e, 13 et 34, alinéa 1, lettre d, de la Constitution
@@ -201,7 +201,7 @@ b) la direction générale.
 Section 1: Le Conseil d'administration
 Composition
 
-Art. 15 1Le Conseil d'administration se compose d’au moins cinq membres,
+Art. 155) 1Le Conseil d'administration se compose d’au moins cinq membres,
 mais d’au plus sept, nommés par le Conseil d'Etat.
 2
 
@@ -210,26 +210,34 @@ Le Conseil d'Etat désigne parmi eux ou elles le ou la président-e et le ou la 
 
 Le ou la président-e du Conseil d'administration assure le lien avec le Conseil
 d'Etat et le département compétent.
-Récusation
+La composition du Conseil d’administration est représentative de la population,
+notamment quant à l’âge et au genre.
+4
+
+5)
+
+Teneur selon L du 18 février 2025 (FO 2025 N° 10) avec effet au 1er mai 2025
 
 3
 
 802.310
+Récusation
+
 Art. 16 Les membres du Conseil d’administration du CNP doivent se récuser
 d’office lors de discussion ou de vote dans les cas prévus à l’article 11 de la loi
-sur la procédure et la juridiction administratives (LPJA), du 27 juin 19795).
+sur la procédure et la juridiction administratives (LPJA), du 27 juin 19796).
+
 Durée
 
-Art. 17 1Les membres du Conseil d'administration du CNP sont nommés pour
+Art. 177) 1Les membres du Conseil d'administration du CNP sont nommés pour
 quatre ans au début de chaque période de législature.
 2
 
-Ils sont immédiatement rééligibles au maximum trois fois.
+La durée totale des mandats est limitée à douze années consécutives.
 
 Limite d'âge
 
-Art. 18 L'âge limite des membres du Conseil d'administration est fixée à 70
-ans.
+Art. 188)
 
 Compétences
 1. Généralités
@@ -286,11 +294,15 @@ b) définit la politique du personnel;
 c) détermine le mode de signature;
 d) établit le rapport de gestion annuel à l'attention du Conseil d'Etat;
 e) fixe les délégations de compétence entre les administrateurs;
-5)
+6)
+7)
+8)
 
 4
 
 RSN 152.130
+Teneur selon L du 18 février 2025 (FO 2025 N° 10) avec effet au 1er mai 2025
+Abrogé par L du 18 février 2025 (FO 2025 N° 10) avec effet au 1er mai 2025
 
 802.310
 f) arrête la politique de formation du personnel.
@@ -455,7 +467,7 @@ prestations psychiatriques hospitalières et ambulatoires sont versées au CNP.
 Etendue des
 subventions
 
-Art. 416) Le subventionnement global annuel du CNP comprend notamment:
+Art. 419) Le subventionnement global annuel du CNP comprend notamment:
 a) le coût de la part cantonale au financement des prestations hospitalières
 réalisées par le CNP, conformément à son mandat;
 b) le coût de la part cantonale au financement des prestations hospitalières
@@ -465,7 +477,7 @@ alinéa 3 LAMal, pour raisons médicales;
 c) le coût des prestations d'intérêt général au sens de l'article 49, alinéa 3
 LAMal, fournies par le CNP, conformément à son mandat;
 d) le coût qui résulte de la prise en charge des patient-e-s par ses partenaires.
-Art. 427)
+Art. 4210)
 
 Paiement des
 indemnités
@@ -486,26 +498,21 @@ Chaque convention d'intégration doit être approuvée par le Conseil d'Etat.
 Cadre des
 négociations
 
-Art. 458) Les principes généraux suivants doivent prévaloir dans le cadre des
+Art. 4511) Les principes généraux suivants doivent prévaloir dans le cadre des
 négociations, à savoir:
 a) le personnel des institutions est repris par le CNP sur la base de la convention
 collective de travail CCT Santé 21 de droit public, l'article 44 de la loi sur le
-statut de la fonction publique (LSt), du 28 juin 19959), n'étant pas applicable
+statut de la fonction publique (LSt), du 28 juin 199512), n'étant pas applicable
 à cette reprise;
 
-6)
-
-7)
-
-8)
 9)
 
 Teneur selon L du 27 septembre 2011 (RSN 800.1; FO 2011 N° 41) avec effet au 1 er janvier
 2012
-Abrogé par L du 27 septembre 2011 (RSN 800.1; FO 2011 N° 41) avec effet au 1 er janvier
+10) Abrogé par L du 27 septembre 2011 (RSN 800.1; FO 2011 N° 41) avec effet au 1 er janvier
 2012
-Teneur selon L du 1er octobre 2008 (FO 2008 N° 48) avec effet au 1er janvier 2009
-RSN 152.510
+11) Teneur selon L du 1er octobre 2008 (FO 2008 N° 48) avec effet au 1 er janvier 2009
+12) RSN 152.510
 
 7
 
@@ -567,11 +574,11 @@ Section 3: Modification du droit antérieur
 Loi de santé
 
 Art. 50 La loi de santé (LS), du 6 février 1995, est modifiée comme suit:
-Art. 9, al. 2, let. g10)
-Art. 83, al. 4 (nouveau)11)
+Art. 9, al. 2, let. g13)
+Art. 83, al. 4 (nouveau)14)
 Art. 97, al. 1, let. c
-10)
-11)
+13)
+14)
 
 8
 
@@ -589,8 +596,15 @@ Perreux sur
 Boudry
 
 Art. 51 La loi sur l’Hôpital psychiatrique cantonal de Perreux sur Boudry, du 14
-mars 197812), est abrogée.
+mars 197815), est abrogée.
 
+Section 3bis : Disposition transitoire de la modification du 18 février
+202516)
+Durant la période du 1er janvier 2026 au 31 décembre 2029, l’article 17, alinéa
+2, n’est pas applicable aux membres en place lors de l’entrée en vigueur de
+cette disposition.
+
+Section 4: Dispositions finales
 Référendum
 facultatif
 
@@ -600,8 +614,6 @@ Promulgation et
 entrée en vigueur
 
 Art. 53
-
-Section 4: Dispositions finales
 
 1
 
@@ -614,15 +626,10 @@ Il pourvoit, s'il y a lieu, à sa promulgation et à son exécution.
 Loi promulguée par le Conseil d'Etat le 5 mars 2008.
 L'entrée en vigueur est immédiate.
 
-Modification temporaire du 7 décembre 202213)
-Les membres du Conseil d'administration nommés pour la période du 1er janvier
-2022 au 31 décembre 2025 atteignant l'âge de 70 ans durant cette période sont
-autorisés à siéger jusqu'à son terme.
-
-12)
-13)
+15)
+16)
 
 RLN VI 893
-FO 2022 N° 51
+Introduit par L du 18 février 2025 (FO 2025 N° 10) avec effet au 1er mai 2025
 
 9
