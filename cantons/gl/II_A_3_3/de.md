@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "II A/3/3"
 title: "Verordnung über die Organisation des Regierungsrates und der Verwaltung"
 lang: "de"
-version: "2025-04-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/II%20A/3/3/versions/2542/show_as_json"
+version: "2025-05-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/II%20A/3/3/versions/2544/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7458"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Organisation des Regierungsrates und der Verwaltung
 
 (Regierungs- und Verwaltungsorganisationsverordnung; RVOV)
 
-Vom 21.03.2006 (Stand 01.04.2025)
+Vom 21.03.2006 (Stand 01.05.2025)
 
 Der Regierungsrat,
 
@@ -390,13 +390,13 @@ Der Departementsvorsteher oder die Departementsvorsteherin bzw. der Ratsschreibe
 - k1. \* Telefonie (Beschaffung und technischer Support),
 - l. Steuerwesen (ohne Motorfahrzeug- und Wasserfahrzeugsteuer),
 - m. Gesundheitsförderung und Prävention,
-- n. Gesundheitsversorgung einschliesslich Spitalwesen und Spitex,
+- n. \* Gesundheitsversorgung,
 - o. Rettungswesen,
 - p. Aufsicht über die Berufe des Gesundheitswesens,
-- q. \* Aufsicht über die Einrichtungen der Gesundheitsversorgung mit Ausnahme der spitalexternen Pflege,
-- r. Heilmittel-, Betäubungsmittel- und Giftkontrolle,
-- s. Lebensmittelkontrolle,
-- t. \* Vollzug Krankenversicherungsgesetz mit Ausnahme der spitalexternen Pflege,
+- q. \* Aufsicht über die Einrichtungen der Gesundheitsversorgung,
+- r. \* Heilmittel- und Betäubungsmittelkontrolle,
+- s. \* Lebensmittel- und Chemikalienkontrolle,
+- t. \* Vollzug Krankenversicherungsgesetz,
 - u. \* Veterinärwesen.
 
 ###### Art. A1-3 Departement Bildung und Kultur
@@ -469,7 +469,7 @@ Der Departementsvorsteher oder die Departementsvorsteherin bzw. der Ratsschreibe
 - p. Arbeitnehmerschutz,
 - q. Seilbahnen und Skilifte,
 - r. Sozialwesen, Kindes- und Erwachsenenschutz,
-- s. \* spitalexterne Pflege und Betreuung,
+- s. \* …
 - t. Opferhilfe,
 - u. Sozialversicherungen und Kinderzulagen.
 
@@ -659,7 +659,7 @@ Der Departementsvorsteher oder die Departementsvorsteherin bzw. der Ratsschreibe
   -  Behindertenfragen und soziale Einrichtungen
   -  …
   -  Kommission für Behindertenbauten
-  -  Pflege und Betreuung
+  -  …
   -  Abteilung Kindes- und Erwachsenenschutz
   -  Kindes- und Erwachsenenschutz
   -  Erbschaft
@@ -899,6 +899,13 @@ SBE IX/6 318
 | 17.12.2024 | 01.02.2025 | Art. A1-1a | eingefügt | SBE 2024 46 |
 | 17.12.2024 | 01.02.2025 | Art. A2-1 | aufgehoben | SBE 2024 46 |
 | 17.12.2024 | 01.02.2025 | Art. A2-1a | eingefügt | SBE 2024 46 |
+| 04.03.2025 | 01.05.2025 | Art. A1-2 Abs. 1, n. | geändert | SBE 2025 4 |
+| 04.03.2025 | 01.05.2025 | Art. A1-2 Abs. 1, q. | geändert | SBE 2025 4 |
+| 04.03.2025 | 01.05.2025 | Art. A1-2 Abs. 1, r. | geändert | SBE 2025 4 |
+| 04.03.2025 | 01.05.2025 | Art. A1-2 Abs. 1, s. | geändert | SBE 2025 4 |
+| 04.03.2025 | 01.05.2025 | Art. A1-2 Abs. 1, t. | geändert | SBE 2025 4 |
+| 04.03.2025 | 01.05.2025 | Art. A1-5 Abs. 1, s. | aufgehoben | SBE 2025 4 |
+| 04.03.2025 | 01.05.2025 | Art. A2-5 Abs. 1, c., 0.5. | aufgehoben | SBE 2025 4 |
 | 11.03.2025 | 01.04.2025 | Art. A1-4 Abs. 1, e. | geändert | SBE 2025 6 |
 
 # Änderungstabelle - Nach Artikel
@@ -937,8 +944,13 @@ SBE IX/6 318
 | Art. A1-1 Abs. 1, s. | 08.11.2022 | 01.01.2023 | eingefügt | SBE 2022 48 |
 | Art. A1-1a | 17.12.2024 | 01.02.2025 | eingefügt | SBE 2024 46 |
 | Art. A1-2 Abs. 1, k1. | 22.04.2014 | 01.09.2014 | eingefügt | SBE 2014 22 |
+| Art. A1-2 Abs. 1, n. | 04.03.2025 | 01.05.2025 | geändert | SBE 2025 4 |
 | Art. A1-2 Abs. 1, q. | 29.11.2022 | 01.01.2023 | geändert | SBE 2022 55 |
+| Art. A1-2 Abs. 1, q. | 04.03.2025 | 01.05.2025 | geändert | SBE 2025 4 |
+| Art. A1-2 Abs. 1, r. | 04.03.2025 | 01.05.2025 | geändert | SBE 2025 4 |
+| Art. A1-2 Abs. 1, s. | 04.03.2025 | 01.05.2025 | geändert | SBE 2025 4 |
 | Art. A1-2 Abs. 1, t. | 29.11.2022 | 01.01.2023 | geändert | SBE 2022 55 |
+| Art. A1-2 Abs. 1, t. | 04.03.2025 | 01.05.2025 | geändert | SBE 2025 4 |
 | Art. A1-2 Abs. 1, u. | 17.09.2013 | 01.01.2014 | geändert | SBE 2013 35 |
 | Art. A1-3 Abs. 1, a. | 25.01.2011 | 01.02.2011 | geändert | SBE XII/1 8 |
 | Art. A1-3 Abs. 1, c. | 25.01.2011 | 01.02.2011 | geändert | SBE XII/1 8 |
@@ -952,6 +964,7 @@ SBE IX/6 318
 | Art. A1-5 Abs. 1, f. | 17.09.2013 | 01.01.2014 | aufgehoben | SBE 2013 35 |
 | Art. A1-5 Abs. 1, l. | 23.05.2023 | 01.07.2023 | aufgehoben | SBE 2023 16 |
 | Art. A1-5 Abs. 1, s. | 29.11.2022 | 01.01.2023 | geändert | SBE 2022 55 |
+| Art. A1-5 Abs. 1, s. | 04.03.2025 | 01.05.2025 | aufgehoben | SBE 2025 4 |
 | Art. A1-6 Abs. 1, e. | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 22 |
 | Art. A1-6 Abs. 1, q. | 25.01.2011 | 01.02.2011 | geändert | SBE XII/1 8 |
 | Art. A2-1 | 17.12.2024 | 01.02.2025 | aufgehoben | SBE 2024 46 |
@@ -1037,6 +1050,7 @@ SBE IX/6 318
 | Art. A2-5 Abs. 1, c., 0.2. | 23.05.2023 | 01.07.2023 | geändert | SBE 2023 16 |
 | Art. A2-5 Abs. 1, c., 0.3. | 23.05.2023 | 01.07.2023 | aufgehoben | SBE 2023 16 |
 | Art. A2-5 Abs. 1, c., 0.5. | 29.11.2022 | 01.01.2023 | eingefügt | SBE 2022 55 |
+| Art. A2-5 Abs. 1, c., 0.5. | 04.03.2025 | 01.05.2025 | aufgehoben | SBE 2025 4 |
 | Art. A2-5 Abs. 1, c., 1.2. | 18.06.2019 | 01.07.2019 | geändert | SBE 2019 11 |
 | Art. A2-5 Abs. 1, c., 1.3. | 23.05.2023 | 01.07.2023 | eingefügt | SBE 2023 16 |
 | Art. A2-5 Abs. 1, c., 2.1. | 23.05.2023 | 01.07.2023 | geändert | SBE 2023 16 |
