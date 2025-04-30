@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "802.4"
 title: "Loi sur le Réseau hospitalier neuchâtelois"
 lang: "fr"
-version: "2019-11-01"
-source: "https://www.lexfind.ch/tolv/56202/fr"
+version: "2025-05-01"
+source: "https://www.lexfind.ch/tolv/252057/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10580"
 format: "pdf"
 ---
@@ -17,8 +17,8 @@ février
 Loi
 sur le Réseau hospitalier neuchâtelois (LRHNe)
 
-État au
-1er novembre 2019
+Etat au
+1er mai 2025
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu la Constitution de la République et Canton de Neuchâtel (Cst. NE), en
@@ -31,9 +31,9 @@ CHAPITRE PREMIER
 Dispositions générales
 Forme juridique
 
-Article premier 1Le « Réseau hospitalier neuchâtelois » (ci-après : RHNe)
-est un établissement cantonal de droit public, indépendant de l'État et doté de
-la personnalité juridique.
+Article premier 1Le « Réseau hospitalier neuchâtelois » (ci-après : RHNe) est
+un établissement cantonal de droit public, indépendant de l'État et doté de la
+personnalité juridique.
 2
 
 Le RHNe est un hôpital au sens de la loi de santé (LS).
@@ -57,8 +57,8 @@ Il bénéficie de subventions étatiques.
 But et missions
 
 Art. 3 1Le RHNe a pour but de garantir à la population, en exploitant les
-infrastructures et les équipements adéquats, l’accès pour tous, en toute
-sécurité, et en tout temps à des prestations de qualité.
+infrastructures et les équipements adéquats, l’accès pour tous, en toute sécurité,
+et en tout temps à des prestations de qualité.
 2
 
 Le RHNe a notamment pour missions :
@@ -70,8 +70,8 @@ b) de favoriser la coopération avec les autres acteurs publics et privés du
 système sanitaire cantonal et avec d’autres établissements hospitaliers,
 notamment dans le but d'assurer la continuité des soins ;
 c) de participer à la maîtrise des coûts de la santé par une affectation optimale
-des ressources à disposition et par une recherche de la complémentarité
-tant interne qu’externe ;
+des ressources à disposition et par une recherche de la complémentarité tant
+interne qu’externe ;
 d) de contribuer à la relève du personnel médical et soignant en déployant des
 activités de formation ;
 
@@ -111,10 +111,10 @@ générale du
 réseau
 
 Art. 5 1Le RHNe est composé de deux sites de soins (ci-après : site) à large
-autonomie, situés sur les deux pôles urbains du canton, chacun des sites
-offrant au minimum une prise en charge médico-chirurgicale 24/24, des
-prestations de soins aigus de médecine interne, de chirurgie, d’anesthésie, de
-soins intensifs ou continus.
+autonomie, situés sur les deux pôles urbains du canton, chacun des sites offrant
+au minimum une prise en charge médico-chirurgicale 24/24, des prestations de
+soins aigus de médecine interne, de chirurgie, d’anesthésie, de soins intensifs
+ou continus.
 2
 
 Il est appuyé par un centre de services transversaux (ci-après : CST).
@@ -123,8 +123,8 @@ Il peut gérer et développer des antennes qui sont rattachées, à l’un ou l�
 des sites ou aux deux.
 3
 
-Il développe des partenariats avec d’autres établissements de soins publics
-ou privés, pour l’un ou l’autre de ses sites ou les deux.
+Il développe des partenariats avec d’autres établissements de soins publics ou
+privés, pour l’un ou l’autre de ses sites ou les deux.
 4
 
 Autonomie des
@@ -142,8 +142,8 @@ Par autonomie, on entend qu’ils :
 
 – s’organisent librement en fonction des missions et des budgets propres qui
 leur sont dévolus ;
-– sont responsables de l’engagement, de la conduite et du licenciement de
-leur personnel ;
+– sont responsables de l’engagement, de la conduite et du licenciement de leur
+personnel ;
 – sont responsables de leur gestion opérationnelle et de celle de leurs
 antennes ;
 – sont responsables de l’entretien des bâtiments qu’ils occupent.
@@ -173,26 +173,26 @@ comptabilité des investissements.
 2
 
 Le RHNe établit ses statistiques médicales, administratives et financières
-conformément aux dispositions fédérales et cantonales. Il conserve les
-données permettant un contrôle des critères de qualité et d'économicité.
+conformément aux dispositions fédérales et cantonales. Il conserve les données
+permettant un contrôle des critères de qualité et d'économicité.
 3
 
-La comptabilité et les statistiques comprennent toutes les données
-nécessaires pour juger du caractère économique des prestations, pour
-procéder à des comparaisons entre hôpitaux suisses et pour établir la
-tarification ainsi que la planification hospitalière.
+La comptabilité et les statistiques comprennent toutes les données nécessaires
+pour juger du caractère économique des prestations, pour procéder à des
+comparaisons entre hôpitaux suisses et pour établir la tarification ainsi que la
+planification hospitalière.
 Participations
 
 Art. 9 Le RHNe peut participer à la constitution d'entités tierces, ou y prendre
-des participations, lorsqu'elles poursuivent des buts similaires à ceux de
-l'article 3 ou contribuent à leur réalisation.
+des participations, lorsqu'elles poursuivent des buts similaires à ceux de l'article
+3 ou contribuent à leur réalisation.
 
 Prise en charge
 des patient-e-s
 
 Art. 10 Le RHNe garantit aux patient-e-s :
-a) une assistance médicale et sanitaire d'égale qualité, quelle que soit la
-nature de la couverture d'assurance ;
+a) une assistance médicale et sanitaire d'égale qualité, quelle que soit la nature
+de la couverture d'assurance ;
 b) un traitement médical adapté à leur situation et en adéquation avec les
 moyens disponibles et les connaissances scientifiques du moment ;
 c) le respect de leur dignité et de leurs droits, conformément aux dispositions
@@ -210,8 +210,8 @@ Rapports de travail Art. 12
 1
 
 La convention collective de travail CCT Santé 21 régit les rapports de
-travail du personnel du RHNe, sous réserve des exceptions prévues par la
-CCT Santé 21 elle-même.
+travail du personnel du RHNe, sous réserve des exceptions prévues par la CCT
+Santé 21 elle-même.
 Si les partenaires sociaux ne sont pas parvenus à un accord, le Conseil d’État
 fixe les conditions de travail.
 2
@@ -229,8 +229,8 @@ Art. 13 1Le RHNe favorise la formation, notamment par la création et la
 coordination de places de stage et d'apprentissage à l'intérieur de son réseau.
 2
 
-Il favorise le maintien et l'acquisition de compétences de son personnel par
-des activités de formation continue et de perfectionnement et, au besoin, à sa
+Il favorise le maintien et l'acquisition de compétences de son personnel par des
+activités de formation continue et de perfectionnement et, au besoin, à sa
 reconversion professionnelle.
 3
 
@@ -282,10 +282,10 @@ d) approuve les mesures de mise en œuvre des options stratégiques
 lorsqu'elles ont un impact sur la répartition géographique des activités, ou
 impliquent l'acquisition, la construction ou la rénovation importante de
 bâtiments ;
-e) veille à ce que l'activité du RHNe contribue à un développement
-économique et social équilibré du canton et de ses régions ;
-f) attribue les mandats de prestations dans le cadre des planifications
-sanitaire et hospitalière ;
+e) veille à ce que l'activité du RHNe contribue à un développement économique
+et social équilibré du canton et de ses régions ;
+f) attribue les mandats de prestations dans le cadre des planifications sanitaire
+et hospitalière ;
 g) définit et négocie avec le RHNe les mandats de prestations spécifiques aux
 prestations d’intérêt général (PIG) et les autres mandats de prestations ;
 h) fixe avec le RHNe le mode de financement de ses prestations, dans le
@@ -300,8 +300,8 @@ appel de celui-ci.
 2
 
 Il désigne le département compétent pour l'exécution de ces tâches, lequel
-dispose du service en charge de la santé publique (ci-après : le service)
-comme organe opérationnel.
+dispose du service en charge de la santé publique (ci-après : le service) comme
+organe opérationnel.
 
 4
 
@@ -322,20 +322,24 @@ g) l'organe de révision.
 Section 1 : Le Conseil d'administration
 Composition
 
-Art. 18 1Le Conseil d'administration se compose au minimum de cinq
+Art. 184) 1Le Conseil d'administration se compose au minimum de cinq
 membres et au maximum de neuf membres. Ils sont nommés par le Conseil
 d’État.
 2
 
 Les Villes de Neuchâtel et de La Chaux-de-Fonds proposent chacune un
 membre.
-Les membres du Conseil d’administration disposent des compétences
-requises pour exercer leur mandat.
+Les membres du Conseil d’administration disposent des compétences requises
+pour exercer leur mandat.
 3
+
+La composition du Conseil d’administration est représentative de la population,
+notamment quant à l’âge et au genre.
+4
 
 Présidence
 
-Art. 19 1Le Conseil d'État désigne le ou la président-e et le ou la viceprésident-e du Conseil d'administration.
+Art. 19 1Le Conseil d'État désigne le ou la président-e et le ou la vice-présidente du Conseil d'administration.
 2
 
 Le ou la président-e du Conseil d'administration assure le lien avec le Conseil
@@ -348,31 +352,32 @@ b) les personnes se trouvant en situation de conflit d'intérêt.
 
 Récusation
 
-Art. 21 Appelés à prendre part à une discussion ou à un vote, les membres
-du Conseil d'administration du RHNe doivent se récuser d'office pour les motifs
+Art. 21 Appelés à prendre part à une discussion ou à un vote, les membres du
+Conseil d'administration du RHNe doivent se récuser d'office pour les motifs
 prévus à l'article 11 de la loi sur la procédure et la juridiction administratives
-(LPJA), du 27 juin 19794).
+(LPJA), du 27 juin 19795).
 
 Durée du mandat
 
-Art. 22 1Les membres du Conseil d'administration du RHNe sont nommés en
+Art. 226) 1Les membres du Conseil d'administration du RHNe sont nommés en
 principe pour le début de l'année civile suivant le début de chaque nouvelle
 législature.
 2
 
-Ils peuvent être renommés au maximum deux fois.
+La durée totale des mandats est limitée à douze années consécutives.
 
 Limite d'âge
 
-Art. 23 1L'âge limite des membres du Conseil d'administration est fixé à
-septante ans.
-Lorsque le membre atteint l’âge de septante ans en cours de mandat, il peut
-aller au terme de son mandat avec l’accord du Conseil d’État.
-2
-
+Art. 237)
 4)
+5)
+6)
+7)
 
+Teneur selon L du 18 février 2025 (FO 2025 N° 10) avec effet au 1er mai 2025
 RSN 152.130
+Teneur selon L du 18 février 2025 (FO 2025 N° 10) avec effet au 1er mai 2025
+Abrogé par L du 18 février 2025 (FO 2025 N° 10) avec effet au 1 er mai 2025
 
 5
 
@@ -408,8 +413,8 @@ stratégiques
 Art. 26 Le Conseil d'administration, notamment :
 a) définit la stratégie et la politique du RHNe dans le cadre fixé par la loi et le
 Conseil d'État ;
-b) sollicite l’inscription du RHNe sur les listes hospitalières cantonales et
-décide des mandats sollicités ;
+b) sollicite l’inscription du RHNe sur les listes hospitalières cantonales et décide
+des mandats sollicités ;
 c) négocie avec le Conseil d’État les mandats de prestations ;
 d) valide la répartition des missions entre les sites proposée par le Collège des
 directions afin d’assurer leur complémentarité dans le respect de la
@@ -533,10 +538,9 @@ Il peut faire appel à des experts externes.
 Devoir de
 discrétion
 
-Art. 38 1Les membres du Conseil d'administration et les personnes
-participant aux séances du Conseil d'administration ont un devoir de discrétion
-s'agissant des faits dont ils ont eu connaissance dans le cadre de ces
-séances.
+Art. 38 1Les membres du Conseil d'administration et les personnes participant
+aux séances du Conseil d'administration ont un devoir de discrétion s'agissant
+des faits dont ils ont eu connaissance dans le cadre de ces séances.
 2
 
 Le Conseil d'administration décide, le cas échéant, de la divulgation.
@@ -553,8 +557,8 @@ ou de leur suppléant-e.
 
 Présidence
 
-Art. 40 1Le Collège des directions nomme son président ou sa présidente
-pour une période de deux ans.
+Art. 40 1Le Collège des directions nomme son président ou sa présidente pour
+une période de deux ans.
 2
 
 Chaque directeur-trice de site assure la présidence du collège à tour de rôle.
@@ -587,48 +591,47 @@ But
 
 Art. 44 1Le Collège des directions assure la collaboration entre les directions
 et la complémentarité entre les sites.
-Les membres se coordonnent et se mettent d’accord par le biais de
-conventions internes.
+Les membres se coordonnent et se mettent d’accord par le biais de conventions
+internes.
 2
 
 Tâches
 
 Art. 45 Le Collège des directions a pour tâches de :
 a) proposer au Conseil d’administration une répartition équitable, économique,
-complémentaire, cohérente et sécuritaire des missions, en fonction des
-pôles de compétences et en respect du cadre posé par la planification
-hospitalière cantonale et des exigences fédérales ;
+complémentaire, cohérente et sécuritaire des missions, en fonction des pôles
+de compétences et en respect du cadre posé par la planification hospitalière
+cantonale et des exigences fédérales ;
 b) engager les cadres supérieurs sous réserve de la ratification par le Conseil
 d’administration et les licencier si nécessaire;
-c) instruire et préaviser, à l'intention du Conseil d'administration, les dossiers
-de la compétence du Conseil d'administration ;
+c) instruire et préaviser, à l'intention du Conseil d'administration, les dossiers de
+la compétence du Conseil d'administration ;
 d) proposer des collaborations et des partenariats avec des entités publiques
 ou privées ;
 e) définir les tâches et les attributions au CST ;
+f) préparer le développement des centres de soins et l’organisation des filières
+de traitement et de réadaptation ;
 
 8
 
 802.4
-f) préparer le développement des centres de soins et l’organisation des filières
-de traitement et de réadaptation ;
 g) élaborer des solutions pour répondre aux demandes de l’État et du Conseil
 d’administration.
 
 Section 3 : Les directions des sites
 Composition
 
-Art. 46 1Chaque direction de site réunit, sous la présidence du/de la
-directeur-trice, les collaborateurs qui l'assistent dans l'exécution des tâches de
-gestion et de coordination au sein du site.
+Art. 46 1Chaque direction de site réunit, sous la présidence du/de la directeurtrice, les collaborateurs qui l'assistent dans l'exécution des tâches de gestion et
+de coordination au sein du site.
 2
 
 La direction du site de La Chaux-de-Fonds comprend au minimum le/la
 directeur-trice de site, le/la directeur-trice médical-e du RHNe et le/la directeurtrice adjoint/e des soins du RHNe.
 3
 
-La direction du site de Neuchâtel comprend au minimum le/la directeur/trice
-de site, le/la directeur-trice médical-e adjoint-e du RHNE et le/la directeur-trice
-des soins du RHNe.
+La direction du site de Neuchâtel comprend au minimum le/la directeur/trice de
+site, le/la directeur-trice médical-e adjoint-e du RHNE et le/la directeur-trice des
+soins du RHNe.
 Compétences
 
 Art. 47 La direction de site :
@@ -670,12 +673,11 @@ ressources humaines, que le Collège des directions a décidé de mutualiser.
 Compétences
 
 Art. 52 La direction du CST :
-
+a) exerce la direction opérationnelle du CST ;
+b) prépare et gère son budget ;
 9
 
 802.4
-a) exerce la direction opérationnelle du CST ;
-b) prépare et gère son budget ;
 c) exécute les décisions du Conseil d'administration et du Collège des
 directions ;
 d) engage et licencie le personnel du CST ;
@@ -718,8 +720,8 @@ a) vérifier si la comptabilité, les comptes annuels et les opérations de gest
 sont conformes à la loi ;
 b) recommander au Conseil d'État l'approbation des comptes annuels avec ou
 sans restriction ou leur renvoi au Conseil d'administration ;
-c) attester dans son rapport annuel qu'il remplit les exigences de qualification
-et d'indépendance ;
+c) attester dans son rapport annuel qu'il remplit les exigences de qualification et
+d'indépendance ;
 d) établir à l'intention du Conseil d'administration un rapport dans lequel il
 commente l'exécution et le résultat de sa vérification.
 
@@ -740,19 +742,20 @@ Subventions
 
 Art. 59
 
-10
-
 1
 
 La contribution annuelle de l'État au RHNe comprend :
 
-802.4
 a) le coût de la part cantonale au financement des prestations hospitalières
 réalisées par le RHNe, conformément à son mandat de prestations ;
-b) le coût des prestations d'intérêt général au sens de l'article 49, alinéa 3, de
-la loi fédérale sur l'assurance-maladie (LAMal), du 18 mars 19945),
-négociées avec le Conseil d’État et fournies par le RHNe, conformément
-aux contrats de prestations spécifiques ;
+
+10
+
+802.4
+b) le coût des prestations d'intérêt général au sens de l'article 49, alinéa 3, de la
+loi fédérale sur l'assurance-maladie (LAMal), du 18 mars 19948), négociées
+avec le Conseil d’État et fournies par le RHNe, conformément aux contrats
+de prestations spécifiques ;
 2
 
 Le RHNe peut recevoir des mandats particuliers et être financé pour ce faire.
@@ -772,8 +775,8 @@ Dispositions transitoires et finales
 Section 1 : Financement transitoire
 Principe
 
-Art. 61 1Un financement transitoire, complémentaire à celui prévu à l'article
-59, sous forme d'indemnités, peut être accordé au RHNe.
+Art. 61 1Un financement transitoire, complémentaire à celui prévu à l'article 59,
+sous forme d'indemnités, peut être accordé au RHNe.
 2
 
 Le Conseil d'État en fixe le montant et le terme, sous réserve de l'approbation
@@ -787,10 +790,10 @@ Modification du
 droit antérieur
 
 Art. 62 La loi de santé (LS), du 6 février 1995, est modifiée comme suit :
-L'expression « loi sur l'Hôpital neuchâtelois (LHNE), du 1er novembre
-2016 », est remplacée par l'expression « loi sur le Réseau hospitalier
-neuchâtelois (LRHNe), du 19 février 2019 », à l'article 105, alinéa 1,
-lettre a.
+L'expression « loi sur l'Hôpital neuchâtelois (LHNE), du 1er novembre 2016
+», est remplacée par l'expression « loi sur le Réseau hospitalier
+neuchâtelois (LRHNe), du 19 février 2019 », à l'article 105, alinéa 1, lettre
+a.
 
 Dispositions
 Art. 63 1Le nouveau Conseil d’administration entre en fonction dès l’entrée en
@@ -815,20 +818,21 @@ directeur du site de La Chaux-de-Fonds.
 c) rattachement
 des antennes
 
-Art. 65 Dans l’attente de la répartition des missions conformément aux
-articles 26, lettre d et 45, lettres b et f, La Chrysalide et le site du Locle sont
-5)
+Art. 65 Dans l’attente de la répartition des missions conformément aux articles
+26, lettre d et 45, lettres b et f, La Chrysalide et le site du Locle sont rattachés
+en tant qu’antennes au site de La Chaux-de-Fonds, le site du Val-de-Ruz et la
+polyclinique du Val-de-Travers au site de Neuchâtel.
+8)
 
 RS 832.10
 
 11
 
 802.4
-rattachés en tant qu’antennes au site de La Chaux-de-Fonds, le site du Val-deRuz et la polyclinique du Val-de-Travers au site de Neuchâtel.
 Abrogation du droit Art. 66
 en vigueur
 
-La loi sur l’Hôpital neuchâtelois (LHNE), du 1er novembre 20166), est
+La loi sur l’Hôpital neuchâtelois (LHNE), du 1er novembre 20169), est
 
 abrogée.
 
@@ -858,7 +862,7 @@ Recueil de la législation neuchâteloise.
 Loi promulguée par le Conseil d'État le 15 mai 2019.
 L’entrée en vigueur est fixée avec effet au 1er novembre 2019.
 
-6)
+9)
 
 12
 
