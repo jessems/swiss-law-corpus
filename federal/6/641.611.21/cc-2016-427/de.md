@@ -2,42 +2,42 @@
 jurisdiction: "CH"
 sr: "641.611.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/427"
-title: "Verordnung des UVEK vom 15. Juni 2016 über den Nachweis der Erfüllung der ökologischen Anforderungen an biogene Treibstoffe (BTrV)"
+title: "Verordnung des UVEK vom 15. Juni 2016 über den Nachweis der Erfüllung der ökologischen Anforderungen an erneuerbare Treibstoffe (ETrV)"
 short: "BTrV"
 lang: "de"
-version: "2016-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/427/20160801/de/xml/fedlex-data-admin-ch-eli-cc-2016-427-20160801-de-xml-2.xml"
+version: "2025-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/427/20250501/de/xml/fedlex-data-admin-ch-eli-cc-2016-427-20250501-de-xml.xml"
 format: "akn"
 ---
 
 641.611.21
 
-Verordnung des UVEK<br>über den Nachweis der Erfüllung der ökologischen <br>Anforderungen an biogene Treibstoffe
+Verordnung des UVEK<br>über den Nachweis der Erfüllung der ökologischen <br>Anforderungen an erneuerbare Treibstoffe
 
-(BTrV)
+(ETrV)[^1]
 
-vom 15. Juni 2016 (Stand am 1. August 2016)
+vom 15. Juni 2016 (Stand am 1. Mai 2025)
 
 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und <br>Kommunikation (UVEK),
 
-gestützt auf Artikel 19*f* Absatz 2 der Mineralölsteuerverordnung <br>vom 20. November 1996[^1] (MinöStV),
+gestützt auf Artikel 19*f* Absatz 2 der Mineralölsteuerverordnung <br>vom 20. November 1996[^2] (MinöStV),
 
 verordnet:
 
 ###### Art. 1 Gegenstand
 
-Diese Verordnung regelt die Einzelheiten des Nachweises der Erfüllung der ökologischen Anforderungen an biogene Treibstoffe, den der Gesuchsteller erbringen muss, damit die Steuererleichterung nach Artikel 12*b* des Mineralölsteuergesetzes vom 21. Juni 1996[^2] gewährt wird.
+Diese Verordnung regelt die Einzelheiten des Nachweises der Erfüllung der ökologischen Anforderungen an erneuerbare[^3] Treibstoffe, den der Gesuchsteller erbringen muss, damit die Steuererleichterung nach Artikel 12*b* des Mineralölsteuergesetzes vom 21. Juni 1996[^4] gewährt wird.
 
 ###### Art. 2 Nachweis der Erfüllung der ökologischen Anforderungen
 
 Für den Nachweis, dass die ökologischen Anforderungen nach Artikel 19*c* MinöStV erfüllt sind, muss der Gesuchsteller die Angaben nach den Artikeln 3–7 machen.
 
-###### Art. 3 Angaben über die Art und die Qualität des biogenen Treibstoffs
+###### Art. 3 Angaben über die Art und die Qualität des erneuerbaren Treibstoffs
 
 Es sind Angaben zu machen über:
 
-- a. die Art des biogenen Treibstoffs;
-- b. die Qualität des biogenen Treibstoffs unter Angabe anerkannter Normen;
+- a. die Art des erneuerbaren Treibstoffs;
+- b. die Qualität des erneuerbaren Treibstoffs unter Angabe anerkannter Normen;
 - c. die eingesetzte Biomasse oder die anderen erneuerbaren Energieträger, die zur Herstellung eingesetzt werden.
 
 ###### Art. 4 Angaben über die genutzten Flächen
@@ -58,7 +58,7 @@ Es sind Angaben zu Anbau und Ernte zu machen über:
 - e. den wertmässigen Ertrag aller Haupt- und Nebenprodukte;
 - f. die Art und die Menge der entstandenen Abfälle sowie deren Entsorgung.
 
-###### Art. 6 Angaben über die Herstellung des biogenen Treibstoffs
+###### Art. 6 Angaben über die Herstellung des erneuerbaren Treibstoffs
 
 Es sind Angaben zur Herstellung zu machen über:
 
@@ -75,24 +75,24 @@ Es sind Angaben zur Herstellung zu machen über:
 Es sind Angaben zu machen über:
 
 - a. die Verarbeitungsorte;
-- b. die Transportmittel und Transportdistanzen vom Anbauort der Rohstoffe bis zum Ort der Entgegennahme des biogenen Treibstoffs durch Konsumentinnen und Konsumenten.
+- b. die Transportmittel und Transportdistanzen vom Anbauort der Rohstoffe bis zum Ort der Entgegennahme des erneuerbaren Treibstoffs durch Konsumentinnen und Konsumenten.
 
 ###### Art. 8 Vereinfachter Nachweis
 
 <sup>1</sup> Die Angaben nach den Artikeln 3–7 müssen nicht gemacht werden, wenn der Gesuchsteller nachweist, dass der Treibstoff in Übereinstimmung mit den Anforderungen einer nationalen Gesetzgebung oder eines national oder international anerkannten Standards hergestellt wurde, die mit den ökologischen Anforderungen nach Artikel 19*c* MinöStV gleichwertig sind. Ist die Gleichwertigkeit nur teilweise gegeben, so sind jene Angaben nach den Artikeln 3–7 zu machen, die für die Prüfung der Erfüllung der ökologischen Anforderungen nach Artikel 19*c* MinöStV erforderlich sind.
 
-<sup>2</sup> Sind gewisse Angaben nach den Artikeln 3–7 aufgrund der Art und der Herstellung des biogenen Treibstoffs für die Prüfung, ob die ökologischen Anforderungen nach Artikel 19*c* MinöStV erfüllt sind, nicht erforderlich, so müssen diese Angaben nicht gemacht werden.
+<sup>2</sup> Sind gewisse Angaben nach den Artikeln 3–7 aufgrund der Art und der Herstellung des erneuerbaren Treibstoffs für die Prüfung, ob die ökologischen Anforderungen nach Artikel 19*c* MinöStV erfüllt sind, nicht erforderlich, so müssen diese Angaben nicht gemacht werden.
 
 ###### Art. 9 Bilanzierung der Treibhausgase und der Umweltbelastung
 
-<sup>1</sup> Das Bundesamt für Umwelt (BAFU) bilanziert die Treibhausgase und die Umweltbelastung auf der Grundlage der gemachten Angaben und unter Einbezug von Standardwerten für die Verbrauchsphase des biogenen Treibstoffs.
+<sup>1</sup> Das Bundesamt für Umwelt (BAFU) bilanziert die Treibhausgase und die Umweltbelastung auf der Grundlage der gemachten Angaben und unter Einbezug von Standardwerten für die Verbrauchsphase des erneuerbaren Treibstoffs.
 
 <sup>2</sup>
 
 Bei der Bilanzierung verwendet es insbesondere:
 
-- a. die Datensätze der Ökoinventardatenbank des Ecoinvent-Zentrums[^3] oder von Ökoinventardatenbanken von vergleichbarer Qualität hinsichtlich Überprüfbarkeit und Nachvollziehbarkeit sowie hinsichtlich Überprüfung durch Dritte;
-- b. die Methode der ökologischen Knappheit[^4] oder andere Methoden von vergleichbarer Qualität hinsichtlich Überprüfbarkeit, Nachvollziehbarkeit und Vollständigkeit.
+- a. die Datensätze der Ökoinventardatenbank des Ecoinvent-Zentrums[^5] oder von Ökoinventardatenbanken von vergleichbarer Qualität hinsichtlich Überprüfbarkeit und Nachvollziehbarkeit sowie hinsichtlich Überprüfung durch Dritte;
+- b. die Methode der ökologischen Knappheit[^6] oder andere Methoden von vergleichbarer Qualität hinsichtlich Überprüfbarkeit, Nachvollziehbarkeit und Vollständigkeit.
 
 ###### Art. 10 Prüfung und Beurteilung der Erfüllung der ökologischen Anforderungen
 
@@ -106,14 +106,16 @@ Bei der Bilanzierung verwendet es insbesondere:
 
 ###### Art. 11 Aufhebung eines anderen Erlasses
 
-Die Treibstoffökobilanz-Verordnung vom 3. April 2009[^5] wird aufgehoben.
+Die Treibstoffökobilanz-Verordnung vom 3. April 2009[^7] wird aufgehoben.
 
 ###### Art. 12 Inkrafttreten
 
 Diese Verordnung tritt am 1. August 2016 in Kraft.
 
-[^1]: SR 641.611
-[^2]: SR 641.61
-[^3]: Die Datensätze können im Internet beim Ecoinvent-Zentrum unter www.ecoinvent.ch gegen Bezahlung abgerufen werden.
-[^4]: BAFU, Ökofaktoren Schweiz 2013 gemäss der Methode der ökologischen Knappheit, Umwelt-Wissen Nr. 1330, Bern 2013. Die Publikation kann im Internet beim BAFU kostenlos abgerufen werden unter www.bafu.admin.ch > Themen A–Z > Ökobilanzen > Methode der ökologischen Knappheit.
-[^5]: [AS 2009 1509, 2013 4145 Anhang 9 Ziff. 7]
+[^1]: Fassung gemäss Ziff. II der V des UVEK vom 3. April 2025, in Kraft seit 1. Mai 2025 (AS 2025 249).
+[^2]: SR 641.611
+[^3]: Ausdruck gemäss Ziff. II der V des UVEK vom 3. April 2025, in Kraft seit 1. Mai 2025 (AS 2025 249). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^4]: SR 641.61
+[^5]: Die Datensätze können im Internet beim Ecoinvent-Zentrum unter: www.ecoinvent.ch gegen Bezahlung abgerufen werden.
+[^6]: BAFU, Ökofaktoren Schweiz 2013 gemäss der Methode der ökologischen Knappheit, Umwelt-Wissen Nr. 1330, Bern 2013. Die Publikation kann im Internet beim BAFU kostenlos abgerufen werden unter: www.bafu.admin.ch > Themen A–Z > Ökobilanzen > Methode der ökologischen Knappheit.
+[^7]: [AS 2009 1509; 2013 4145 Anhang 9 Ziff. 7]
