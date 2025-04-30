@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "423.120"
 title: "Dekret über die Mittelschulen"
 lang: "de"
-version: "2023-08-01"
-source: "https://www.lexfind.ch/tolv/243833/de"
+version: "2025-05-01"
+source: "https://www.lexfind.ch/tolv/251960/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1489"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Dekret
 über die Mittelschulen (Mittelschuldekret)
-Vom 20. Oktober 2009 (Stand 1. August 2023)
+Vom 20. Oktober 2009 (Stand 1. Mai 2025)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf § 33 des Schulgesetzes vom 17. März 1981 1),
@@ -37,7 +37,9 @@ Kantonsschule Wohlen,
 f)
 Kantonsschule Zofingen,
 g) * Aargauische Maturitätsschule für Erwachsene,
-h) * Kantonsschule Stein.
+h) * Kantonsschule Stein,
+i) * Kantonsschule Lenzburg,
+j) * Kantonsschule Windisch.
 § 2
 Abteilungsbildung
 1
@@ -47,7 +49,6 @@ den einzelnen Mittelschulen zu führenden Abteilungen pro Klasse.
 Schülermitsprache
 1
 Der Regierungsrat regelt die Mitsprache der Schülerinnen und Schüler.
-
 1)
 
 SAR 401.100
@@ -464,6 +465,9 @@ Beschluss
 13.09.2016
 09.11.2021
 09.11.2021
+10.09.2024
+10.09.2024
+10.09.2024
 
 Inkrafttreten
 01.08.2010
@@ -475,6 +479,9 @@ Inkrafttreten
 01.08.2017
 01.08.2023
 01.08.2023
+01.05.2025
+01.05.2025
+01.05.2025
 
 Element
 Erlass
@@ -486,6 +493,9 @@ Erlass
 § 41
 § 1 Abs. 1, lit. g)
 § 1 Abs. 1, lit. h)
+§ 1 Abs. 1, lit. h)
+§ 1 Abs. 1, lit. i)
+§ 1 Abs. 1, lit. j)
 
 Änderung
 Erstfassung
@@ -496,6 +506,9 @@ geändert
 aufgehoben
 aufgehoben
 geändert
+eingefügt
+geändert
+eingefügt
 eingefügt
 
 AGS Fundstelle
@@ -508,6 +521,9 @@ AGS Fundstelle
 2017/5-08
 2022/15-03
 2022/15-03
+2025/01-02
+2025/01-02
+2025/01-02
 
 11
 
@@ -518,6 +534,9 @@ Element
 Erlass
 § 1 Abs. 1, lit. g)
 § 1 Abs. 1, lit. h)
+§ 1 Abs. 1, lit. h)
+§ 1 Abs. 1, lit. i)
+§ 1 Abs. 1, lit. j)
 § 4 Abs. 1
 §6
 § 17 Abs. 1
@@ -531,6 +550,9 @@ Beschluss
 20.10.2009
 09.11.2021
 09.11.2021
+10.09.2024
+10.09.2024
+10.09.2024
 13.09.2016
 13.09.2016
 01.03.2011
@@ -542,6 +564,9 @@ Inkrafttreten
 01.08.2010
 01.08.2023
 01.08.2023
+01.05.2025
+01.05.2025
+01.05.2025
 01.08.2017
 01.08.2017
 01.08.2011
@@ -554,6 +579,9 @@ Erstfassung
 geändert
 eingefügt
 geändert
+eingefügt
+eingefügt
+geändert
 aufgehoben
 geändert
 aufgehoben
@@ -564,6 +592,9 @@ AGS Fundstelle
 2010 S. 61
 2022/15-03
 2022/15-03
+2025/01-02
+2025/01-02
+2025/01-02
 2017/5-08
 2017/5-08
 2011/3-18
