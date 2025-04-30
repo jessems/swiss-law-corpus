@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2023/735"
 title: "Verordnung vom 8. November 2023 über die Informationssicherheit in der Bundesverwaltung und der Armee (Informationssicherheitsverordnung, ISV)"
 short: "ISV"
 lang: "de"
-version: "2024-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/735/20240701/de/xml/fedlex-data-admin-ch-eli-cc-2023-735-20240701-de-xml-3.xml"
+version: "2025-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/735/20250501/de/xml/fedlex-data-admin-ch-eli-cc-2023-735-20250501-de-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung <br>über die Informationssicherheit in der Bundesverwaltung und der 
 
 (Informationssicherheitsverordnung, ISV)
 
-vom 8. November 2023 (Stand am 1. Juli 2024)
+vom 8. November 2023 (Stand am 1. Mai 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -42,10 +42,10 @@ Diese Verordnung gilt für:
 
 <sup>2</sup>
 
-Für Verwaltungseinheiten der dezentralen Bundesverwaltung nach Artikel 2 Absatz 3 des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^2] (RVOG) und Organisationen nach Artikel 2 Absatz 4 RVOG gelten die folgenden Bestimmungen des ISG und der vorliegenden Verordnung:
+Für Verwaltungseinheiten der dezentralen Bundesverwaltung nach Artikel 2 Absatz 3 des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^2] (RVOG) und Organisationen und Personen nach Artikel 2 Absatz 4 RVOG gelten die folgenden Bestimmungen des ISG und der vorliegenden Verordnung:[^3]
 
 - a. wenn sie klassifizierte Informationen des Bundes bearbeiten: die Artikel 5–6, 9–10, 12–15, 20–23 und 27–73 ISG sowie die Artikel 16, 21, 24, 26 und 32, 34–35 dieser Verordnung;
-- b. wenn sie auf Informatikmittel der internen IKT-Leistungserbringer nach Artikel 9 der Verordnung vom 25. November 2020[^3] über die digitale Transformation und die Informatik (VDTI) zugreifen oder ihre eigenen Informatikmittel durch diese Leistungserbringer betreiben lassen: die Artikel 5–6, 9–10, 16–73 ISG sowie die Artikel 10–12, 27 und 29–35 dieser Verordnung.
+- b.[^4] wenn sie auf Informatikmittel der internen IKT-Leistungserbringer nach Artikel 10 der Digitalisierungsverordnung vom 2. April 2025[^5] (DigiV) zugreifen oder ihre eigenen Informatikmittel durch diese Leistungserbringer betreiben lassen: die Artikel 5–6, 9–10, 16–73 ISG sowie die Artikel 10–12, 27 und 29–35 dieser Verordnung.
 
 <sup>3</sup> Die BK und die Departemente können in ihrem Zuständigkeitsbereich Verwaltungseinheiten der dezentralen Bundesverwaltung, die ständig sicherheitsempfindliche Tätigkeiten ausüben, dem gesamten ISG unterstellen.
 
@@ -136,7 +136,7 @@ Die Verwaltungseinheiten nach Artikel 2 Absatz 1 Buchstabe c beurteilen laufend 
 
 <sup>1</sup> Kann eine Verwaltungseinheit für ein Schutzobjekt eine für sie verbindliche Vorgabe einer generell-abstrakten Weisung nach Artikel 85 ISG nicht erfüllen, so benötigt sie eine Ausnahmebewilligung der Stelle, welche die Weisungen erlassen hat.
 
-<sup>2</sup> Betrifft eine Ausnahme, die im Kompetenzbereich der Fachstelle des Bundes für Informationssicherheit liegt, auch Vorgaben der BK über die digitale Transformation und die IKT-Lenkung, so hört die Fachstelle des Bundes für Informationssicherheit vorgängig die DTI-Delegierte oder den DTI-Delegierten nach Artikel 4 Absatz 1 VDTI[^4] an.
+<sup>2</sup> Betrifft eine Ausnahme, die im Kompetenzbereich der Fachstelle des Bundes für Informationssicherheit liegt, auch Vorgaben der BK über die digitale Transformation und die IKT-Lenkung, so hört die Fachstelle vorgängig die DTI-Delegierte oder den DTI-Delegierten an.[^6]
 
 <sup>3</sup> Die Verwaltungseinheiten nach Artikel 2 Absatz 1 Buchstabe c, die Departemente und die Fachstelle des Bundes für Informationssicherheit führen je ein Verzeichnis der gültigen Ausnahmebewilligungen.
 
@@ -144,9 +144,9 @@ Die Verwaltungseinheiten nach Artikel 2 Absatz 1 Buchstabe c beurteilen laufend 
 
 <sup>1</sup> Die Verwaltungseinheiten nach Artikel 2 Absatz 1 Buchstabe c beurteilen die Risiken für ihre Schutzobjekte bei der Zusammenarbeit mit Dritten und ihre Abhängigkeit von Dritten.
 
-<sup>2</sup> Die zentralen Beschaffungsstellen nach Artikel 5 der Verordnung vom 1. Mai 2024[^5] über die Organisation des öffentlichen Beschaffungswesens der Bundesverwaltung (Org‑VöB) wirken bei der Beurteilung mit und stellen die nötigen Informationen zur Verfügung.[^6]
+<sup>2</sup> Die zentralen Beschaffungsstellen nach Artikel 5 der Verordnung vom 1. Mai 2024[^7] über die Organisation des öffentlichen Beschaffungswesens der Bundesverwaltung (Org‑VöB) wirken bei der Beurteilung mit und stellen die nötigen Informationen zur Verfügung.[^8]
 
-<sup>3</sup> Die Fachstelle des Bundes für Informationssicherheit empfiehlt nach Konsultation des BACS und der Beschaffungskonferenz des Bundes nach Artikel 30 Org‑VöB, welche Bestimmungen zur Informationssicherheit in allen Beschaffungs- und Dienstleistungsverträgen des Bundes enthalten sein sollen.[^7]
+<sup>3</sup> Die Fachstelle des Bundes für Informationssicherheit empfiehlt nach Konsultation des BACS und der Beschaffungskonferenz des Bundes nach Artikel 30 Org‑VöB, welche Bestimmungen zur Informationssicherheit in allen Beschaffungs- und Dienstleistungsverträgen des Bundes enthalten sein sollen.[^9]
 
 ###### Art. 11 Schulung und Sensibilisierung (Art. 7 Abs. 1 und 20 Abs. 1 Bst. c ISG)
 
@@ -213,7 +213,7 @@ Sie kann in Fällen nach Absatz 5 nach Rücksprache mit der betroffenen Verwaltu
 
 ###### Art. 14 Berichterstattung (Art. 7 Abs. 1, 81 Abs. 2 Bst. c und 83 Abs. 1 Bst. h ISG)
 
-<sup>1</sup> Die BK, die Departemente, das BACS und die internen IKT-Leistungserbringer nach Artikel 9 VDTI[^8] erstatten der Fachstelle des Bundes für Informationssicherheit jährlich Bericht über den Stand der Informationssicherheit in ihrem Zuständigkeitsbereich. Sie erheben bei den Verwaltungseinheiten und ihren Leistungserbringern die dafür nötigen Informationen.
+<sup>1</sup> Die BK, die Departemente, das BACS und die internen IKT-Leistungserbringer nach Artikel 10 DigiV[^10] erstatten der Fachstelle des Bundes für Informationssicherheit jährlich Bericht über den Stand der Informationssicherheit in ihrem Zuständigkeitsbereich. Sie erheben bei den Verwaltungseinheiten und ihren Leistungserbringern die dafür nötigen Informationen.[^11]
 
 <sup>2</sup> Die Fachstelle des Bundes für Informationssicherheit erstattet dem Bundesrat jährlich Bericht über den Stand der Informationssicherheit beim Bund.
 
@@ -299,7 +299,7 @@ Sie hört vorgängig die folgenden Stellen an:
 
 - a. das BACS;
 - b. den kryptografischen Dienst der Armee;
-- c.[^9] das Bundesamt für Rüstung (armasuisse);
+- c.[^12] das Bundesamt für Rüstung (armasuisse);
 - d. die für die Objektsicherheit zuständigen Stellen der Bundesverwaltung und der Armee.
 
 <sup>3</sup> Die BK regelt die Bearbeitung klassifizierter Bundesratsgeschäfte.
@@ -326,7 +326,7 @@ Werden klassifizierte Informationen im Rahmen eines Einsatzes oder einer Operati
 
 <sup>1</sup> Informatikmittel müssen vor der Inbetriebnahme sicherheitsmässig zertifiziert werden, wenn dies für die nationale oder internationale Zusammenarbeit erforderlich ist.
 
-<sup>2</sup> Die Sicherheitszertifizierung erfolgt durch die Fachstelle des Bundes für Informationssicherheit nach Konsultation des kryptografischen Diensts der Armee und von armasuisse.[^10]
+<sup>2</sup> Die Sicherheitszertifizierung erfolgt durch die Fachstelle des Bundes für Informationssicherheit nach Konsultation des kryptografischen Diensts der Armee und von armasuisse.[^13]
 
 <sup>3</sup> Sie belegt, dass das Informatikmittel die Mindestanforderungen für die entsprechende Klassifizierungsstufe erfüllt und die Restrisiken nach dem Stand der Technik tragbar sind.
 
@@ -350,7 +350,7 @@ Die klassifizierenden Stellen überprüfen den Schutzbedarf ihrer klassifizierte
 
 <sup>2</sup> Das Bundesarchiv sorgt dafür, dass die Informationssicherheit nach dieser Verordnung gewährleistet ist.
 
-<sup>3</sup> Die Klassifizierung von Archivgut entfällt mit Ablauf der Schutzfrist. Verlängerungen der Schutzfrist richten sich nach Artikel 14 der Archivierungsverordnung vom 8. September 1999[^11].
+<sup>3</sup> Die Klassifizierung von Archivgut entfällt mit Ablauf der Schutzfrist. Verlängerungen der Schutzfrist richten sich nach Artikel 14 der Archivierungsverordnung vom 8. September 1999[^14].
 
 # 5. Abschnitt: Sicherheit beim Einsatz von Informatikmitteln
 
@@ -401,7 +401,7 @@ Bei den folgenden Informatikmitteln muss die Wirksamkeit der Sicherheitsmassnahm
 
 <sup>4</sup> Sie überwachen die Nutzung ihrer Informatikinfrastruktur und durchsuchen sie regelmässig nach technischen Bedrohungen und Schwachstellen. Sie können Dritte mit der Durchsuchung beauftragen.
 
-<sup>5</sup> Die Bearbeitung von Personendaten im Rahmen der Überwachung und Durchsuchung nach Absatz 4 richtet sich nach der Verordnung vom 22. Februar 2012[^12] über die Bearbeitung von Personendaten und Daten juristischer Personen bei der Nutzung der elektronischen Infrastruktur des Bundes.
+<sup>5</sup> Die Bearbeitung von Personendaten im Rahmen der Überwachung und Durchsuchung nach Absatz 4 richtet sich nach der Verordnung vom 22. Februar 2012[^15] über die Bearbeitung von Personendaten und Daten juristischer Personen bei der Nutzung der elektronischen Infrastruktur des Bundes.
 
 # 6. Abschnitt: Personelle Massnahmen und physischer Schutz
 
@@ -409,11 +409,11 @@ Bei den folgenden Informatikmitteln muss die Wirksamkeit der Sicherheitsmassnahm
 
 <sup>1</sup> Die Fachstelle des Bundes für Informationssicherheit kann nach Konsultation der oder des DTI-Delegierten generell-abstrakte Weisungen mit Geltung für alle Organisationen nach Artikel 2 Absätze 1–3 über die technischen Mindestanforderungen an die risikobasierte Prüfung der Identität von Personen und Maschinen, die Zugang zu Informationen, Informatikmitteln, Räumlichkeiten und anderen Infrastrukturen des Bundes benötigen, erlassen.
 
-<sup>2</sup> Die Bearbeitung von Personendaten bei der Prüfung der Identität in Identitätsverwaltungs-Systemen nach Artikel 24 ISG richtet sich nach den Bestimmungen der Verordnung vom 19. Oktober 2016[^13] über Identitätsverwaltungs-Systeme und Verzeichnisdienste des Bundes.
+<sup>2</sup> Die Bearbeitung von Personendaten bei der Prüfung der Identität in Identitätsverwaltungs-Systemen nach Artikel 24 ISG richtet sich nach den Bestimmungen der Verordnung vom 19. Oktober 2016[^16] über Identitätsverwaltungs-Systeme und Verzeichnisdienste des Bundes.
 
 ###### Art. 32 Personensicherheit (Art. 6 Abs. 2 und 3, 8 sowie 20 Abs. 1 Bst. a und c ISG)
 
-<sup>1</sup> Die Verwaltungseinheiten nach Artikel 2 Absatz 1 Buchstabe c stellen sicher, dass Mitarbeitende, die einer Personensicherheitsprüfung nach der Verordnung vom 8. November 2023[^14] über die Personensicherheitsprüfungen (VPSP) unterliegen, jährlich für die massgebende sicherheitsempfindliche Tätigkeit und die entsprechenden Risiken sensibilisiert werden.
+<sup>1</sup> Die Verwaltungseinheiten nach Artikel 2 Absatz 1 Buchstabe c stellen sicher, dass Mitarbeitende, die einer Personensicherheitsprüfung nach der Verordnung vom 8. November 2023[^17] über die Personensicherheitsprüfungen (VPSP) unterliegen, jährlich für die massgebende sicherheitsempfindliche Tätigkeit und die entsprechenden Risiken sensibilisiert werden.
 
 <sup>2</sup> Diese Mitarbeitende sind verpflichtet, ihrem Arbeitgeber Umstände aus ihrem privaten und beruflichen Umfeld, welche die vorschriftskonforme Ausübung der sicherheitsempfindlichen Tätigkeit gefährden können, zu melden.
 
@@ -488,20 +488,20 @@ Die Informationssicherheitsbeauftragten haben insbesondere folgende Aufgaben und
 - d. Sie sorgen für die Umsetzung der Informationssicherheitsvorgaben und für die Anwendung des Sicherheitsverfahrens nach Artikel 27.
 - e. Sie beaufsichtigen das Verzeichnis der Rechtsgrundlagen, das Inventar der Schutzobjekte und das Verzeichnis der Ausnahmebewilligungen.
 - f. Sie beaufsichtigen die Planung der Schulung und Sensibilisierung nach Artikel 11 und beantragen der oder dem Informationssicherheitsverantwortlichen die Durchführung von zusätzlichen Schulungs- und Sensibilisierungsmassnahmen.
-- g. Sie stellen Antrag auf Einleitung des Betriebssicherheitsverfahrens nach Artikel 4 der Verordnung vom 8. November 2023[^15] über das Betriebssicherheitsverfahren (VBSV).
+- g. Sie stellen Antrag auf Einleitung des Betriebssicherheitsverfahrens nach Artikel 4 der Verordnung vom 8. November 2023[^18] über das Betriebssicherheitsverfahren (VBSV).
 - h. Sie koordinieren die Bewältigung von Sicherheitsvorfällen und Behandlung von Sicherheitslücken in der Verwaltungseinheit sowie bei beauftragten Dritten.
 - i. Sie erstellen den jährlichen Kontroll- und Auditplan und unterbreiten ihn der oder dem Informationssicherheitsverantwortlichen zur Genehmigung.
 - j. Sie überprüfen periodisch das Vorhandensein und die Sicherheit von als «geheim» klassifizierten Informationsträgern in ihrem Zuständigkeitsbereich.
 - k. Sie können im Auftrag der oder des Informationssicherheitsverantwortlichen den Umgang mit Informationen an offenen, geteilten oder nicht abschliessbaren Arbeitsplätzen und in den Informatikmitteln der Verwaltungseinheit kontrollieren oder kontrollieren lassen.
 - l. Sie berichten der oder dem Informationssicherheitsverantwortlichen halbjährlich über den Stand der Informationssicherheit.
 
-###### Art. 38 Informationssicherheit bei den Standarddiensten (Art. 7 Abs. 1 ISG)
+###### Art. 38[^19] Informationssicherheit bei zentral bereitgestellten Informatikmitteln
 
-<sup>1</sup> Die oder der DTI-Delegierte ist für die Gewährleistung der Informationssicherheit bei den Standarddiensten nach Artikel 17 Absatz 1 Buchstabe e VDTI[^16] zuständig.
+<sup>1</sup> Die oder der DTI-Delegierte ist für die Gewährleistung der Informationssicherheit der vom Bereich DTI zentral bereitgestellten Informatikmittel zuständig.
 
-<sup>2</sup> Sie oder er bezeichnet eine Informationssicherheitsbeauftragte oder einen Informationssicherheitsbeauftragten oder mehrere Informationssicherheitsbeauftragte für die Standarddienste sowie deren oder dessen Stellvertretung.
+<sup>2</sup> Sie oder er bezeichnet eine Informationssicherheitsbeauftragte oder einen Informationssicherheitsbeauftragten oder mehrere Informationssicherheitsbeauftragte sowie deren oder dessen Stellvertretung.
 
-<sup>3</sup> Die Informationssicherheitsbeauftragten nehmen für die Standarddienste die Aufgaben nach Artikel 37 Absatz 2 wahr und informieren die Bundesverwaltung und die Armee über die Informationssicherheitsrisiken.
+<sup>3</sup> Die Informationssicherheitsbeauftragten nehmen für die vom Bereich DTI zentral bereitgestellten Informatikmittel die Aufgaben nach Artikel 37 Absatz 2 wahr und informieren die Bundesverwaltung und die Armee über die Informationssicherheitsrisiken*.*
 
 ###### Art. 39 Informationssicherheitsverantwortung der Departemente (Art. 7 Abs. 1 und 81 ISG)
 
@@ -566,7 +566,7 @@ Sie vertritt im internationalen Verhältnis als nationale Sicherheitsbehörde di
 - c. Sie führt die in den völkerrechtlichen Verträgen vorgesehenen Kontrollen durch oder gibt diese in Auftrag.
 - d. Sie vertritt die Schweiz in internationalen Fachgremien.
 - e. Sie bewilligt den Empfang von Personen aus dem Ausland, die für klassifizierte Projekte in die Schweiz reisen, sowie die Entsendung von Personen, die für klassifizierte Projekte ins Ausland reisen.
-- f. Sie stellt die Sicherheitsbescheinigungen nach Artikel 30 VPSP[^17] aus.
+- f. Sie stellt die Sicherheitsbescheinigungen nach Artikel 30 VPSP[^20] aus.
 
 <sup>4</sup> Sie ist Teil des Staatssekretariats für Sicherheitspolitik im VBS.
 
@@ -590,7 +590,7 @@ Das BACS hat folgende Aufgaben und Kompetenzen:
 
 <sup>2</sup> Die Verwaltungseinheiten nach Artikel 2 Absatz 1 Buchstabe c stellen sicher, dass diese Kosten bei der Planung hinreichend berücksichtigt und ausgewiesen werden.
 
-<sup>3</sup> Für die Ausstellung und Zustellung von Sicherheitsbescheinigungen nach Artikel 30 VPSP[^18] für Personen, die keine sicherheitsempfindliche Tätigkeit des Bundes erfüllen, erhebt die Fachstelle des Bundes für Informationssicherheit eine Gebühr von 100 Franken.
+<sup>3</sup> Für die Ausstellung und Zustellung von Sicherheitsbescheinigungen nach Artikel 30 VPSP[^21] für Personen, die keine sicherheitsempfindliche Tätigkeit des Bundes erfüllen, erhebt die Fachstelle des Bundes für Informationssicherheit eine Gebühr von 100 Franken.
 
 ###### Art. 45 Evaluation (Art. 88 ISG)
 
@@ -611,7 +611,7 @@ Sie können untereinander sowie mit nationalen, internationalen und ausländisch
 - c. die Vorgaben der Bundesgesetzgebung über den Datenschutz eingehalten werden; und
 - d. diese Organisation gesetzliche Aufgaben im Bereich der Informationssicherheit wahrnehmen, die denjenigen der bekanntgebenden Behörde oder Organisation entsprechen.
 
-<sup>3</sup> Sofern dies für die Bewältigung eines Sicherheitsvorfalls oder die Behandlung einer Sicherheitslücke erforderlich ist, können sie auch besonders schützenswerte Personendaten nach Artikel 5 Buchstabe c des Datenschutzgesetzes vom 25. September 2020[^19] von Personen, die daran beteiligt oder davon betroffen sind respektive sein könnten, bearbeiten und untereinander austauschen.
+<sup>3</sup> Sofern dies für die Bewältigung eines Sicherheitsvorfalls oder die Behandlung einer Sicherheitslücke erforderlich ist, können sie auch besonders schützenswerte Personendaten nach Artikel 5 Buchstabe c des Datenschutzgesetzes vom 25. September 2020[^22] von Personen, die daran beteiligt oder davon betroffen sind respektive sein könnten, bearbeiten und untereinander austauschen.
 
 <sup>4</sup> Werden bei einem Sicherheitsvorfall beim Bund oder bei Dritten, die mit dem Bund zusammenarbeiten, Informationen des Bundes entwendet und im Internet veröffentlicht, so dürfen sie die Informationen herunterladen und analysieren, um die Betroffenheit des Bundes zu beurteilen und die nötigen Schutzmassnahmen zu ergreifen. Sie dürfen Daten, die für die Beurteilung nicht relevant sind, nicht bearbeiten.
 
@@ -632,7 +632,7 @@ Sie können untereinander sowie mit nationalen, internationalen und ausländisch
 Die Fachstelle des Bundes für Informationssicherheit kann für die nachfolgenden Zwecke elektronische Formulardienste betreiben und sie mit ihrer ISMS-Anwendung verknüpfen:
 
 - a. zur Abwicklung der Reisen nach Artikel 42 Absatz 3 Buchstabe e;
-- b. zur Ausstellung und Zustellung von Sicherheitsbescheinigungen im internationalen Verhältnis nach Artikel 30 VPSP[^20];
+- b. zur Ausstellung und Zustellung von Sicherheitsbescheinigungen im internationalen Verhältnis nach Artikel 30 VPSP[^23];
 - c. zur Ausstellung und Zustellung von internationalen Betriebssicherheitsbescheinigungen nach Artikel 66 ISG.
 
 <sup>2</sup> Mit den Formulardiensten nach Absatz 1 können die Personendaten nach Anhang 1 bearbeitet werden. Diese Daten dürfen längstens zehn Jahre aufbewahrt werden.
@@ -778,33 +778,36 @@ Anhang 2
 
 I
 
-Die Cyberrisikenverordnung vom 27. Mai 2020[^21] wird aufgehoben.
+Die Cyberrisikenverordnung vom 27. Mai 2020[^24] wird aufgehoben.
 
 II
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-…[^22]
+…[^25]
 
 [^1]: SR 128
 [^2]: SR 172.010
-[^3]: SR 172.010.58
-[^4]: SR 172.010.58
-[^5]: SR 172.056.15
-[^6]: Fassung gemäss Art. 44 Abs. 2 Ziff. 1 der V vom 1. Mai 2024 über die Organisation des öffentlichen Beschaffungswesens der Bundesverwaltung, in Kraft seit 1. Juli 2024 (AS 2024 224).
-[^7]: Fassung gemäss Art. 44 Abs. 2 Ziff. 1 der V vom 1. Mai 2024 über die Organisation des öffentlichen Beschaffungswesens der Bundesverwaltung, in Kraft seit 1. Juli 2024 (AS 2024 224).
-[^8]: SR 172.010.58
+[^3]: Fassung gemäss Anhang 2 Ziff. II 1 der Digitalisierungsverordnung vom 2. April 2025, in Kraft seit 1. Mai 2025 (AS 2025 235).
+[^4]: Fassung gemäss Anhang 2 Ziff. II 1 der Digitalisierungsverordnung vom 2. April 2025, in Kraft seit 1. Mai 2025 (AS 2025 235).
+[^5]: SR 172.019.1
+[^6]: Fassung gemäss Anhang 2 Ziff. II 1 der Digitalisierungsverordnung vom 2. April 2025, in Kraft seit 1. Mai 2025 (AS 2025 235).
+[^7]: SR 172.056.15
+[^8]: Fassung gemäss Art. 44 Abs. 2 Ziff. 1 der V vom 1. Mai 2024 über die Organisation des öffentlichen Beschaffungswesens der Bundesverwaltung, in Kraft seit 1. Juli 2024 (AS 2024 224).
 [^9]: Fassung gemäss Art. 44 Abs. 2 Ziff. 1 der V vom 1. Mai 2024 über die Organisation des öffentlichen Beschaffungswesens der Bundesverwaltung, in Kraft seit 1. Juli 2024 (AS 2024 224).
-[^10]: Fassung gemäss Art. 44 Abs. 2 Ziff. 1 der V vom 1. Mai 2024 über die Organisation des öffentlichen Beschaffungswesens der Bundesverwaltung, in Kraft seit 1. Juli 2024 (AS 2024 224).
-[^11]: SR 152.11
-[^12]: SR 172.010.442
-[^13]: SR 172.010.59
-[^14]: SR 128.31
-[^15]: SR 128.41
-[^16]: SR 172.010.58
+[^10]: SR 172.019.1
+[^11]: Fassung gemäss Anhang 2 Ziff. II 1 der Digitalisierungsverordnung vom 2. April 2025, in Kraft seit 1. Mai 2025 (AS 2025 235).
+[^12]: Fassung gemäss Art. 44 Abs. 2 Ziff. 1 der V vom 1. Mai 2024 über die Organisation des öffentlichen Beschaffungswesens der Bundesverwaltung, in Kraft seit 1. Juli 2024 (AS 2024 224).
+[^13]: Fassung gemäss Art. 44 Abs. 2 Ziff. 1 der V vom 1. Mai 2024 über die Organisation des öffentlichen Beschaffungswesens der Bundesverwaltung, in Kraft seit 1. Juli 2024 (AS 2024 224).
+[^14]: SR 152.11
+[^15]: SR 172.010.442
+[^16]: SR 172.010.59
 [^17]: SR 128.31
-[^18]: SR 128.31
-[^19]: SR 235.1
+[^18]: SR 128.41
+[^19]: Fassung gemäss Anhang 2 Ziff. II 1 der Digitalisierungsverordnung vom 2. April 2025, in Kraft seit 1. Mai 2025 (AS 2025 235).
 [^20]: SR 128.31
-[^21]: [AS 2020 2107, 5871 Anhang Ziff. 1; 2021 132]
-[^22]: Die Änderungen können unter AS 2023 735 konsultiert werden.
+[^21]: SR 128.31
+[^22]: SR 235.1
+[^23]: SR 128.31
+[^24]: [AS 2020 2107, 5871 Anhang Ziff. 1; 2021 132]
+[^25]: Die Änderungen können unter AS 2023 735 konsultiert werden.
