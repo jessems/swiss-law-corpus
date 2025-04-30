@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2022/61"
 title: "Ordonnance du 2 février 2022 concernant les mesures pour les cas de rigueur destinées aux entreprises en lien avec l’épidémie de COVID-19 en 2022 (Ordonnance COVID-19 cas de rigueur 2022, OMCR 22)"
 short: "OMCR 22"
 lang: "fr"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/61/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2022-61-20230101-fr-xml-3.xml"
+version: "2025-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/61/20250501/fr/xml/fedlex-data-admin-ch-eli-cc-2022-61-20250501-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance <br>concernant les mesures pour les cas de rigueur <br>destinées aux
 
 (Ordonnance COVID-19 cas de rigueur 2022, OMCR 22)
 
-du 2 février 2022 (État le 1<sup>er</sup> janvier 2023)
+du 2 février 2022 (État le 1<sup>er</sup> mai 2025)
 
 Le Conseil fédéral suisse,
 
@@ -23,7 +23,7 @@ vu les art. 9, let. c, 11*b*, 12 et 19, al. 2, de la loi COVID-19 du 25 septembr
 
 arrête:
 
-# Section 1 ...
+# Section 1 …
 
 ###### Art. 1[^2]
 
@@ -33,6 +33,8 @@ arrête:
 
 ###### Art. 3 Restriction de l’utilisation
 
+<sup>1</sup>
+
 L’entreprise a fourni au canton les garanties suivantes:
 
 - a.
@@ -41,21 +43,23 @@ L’entreprise a fourni au canton les garanties suivantes:
   - 2. elle n’octroie pas de prêts à ses propriétaires et ne rembourse pas les prêts de ses propriétaires; il lui est toutefois permis en particulier de s’acquitter d’obligations préexistantes de paiement d’intérêts et d’amortissements;
 - b. elle ne transfère pas les fonds accordés à une société du groupe qui lui est liée directement ou indirectement et n’a pas son siège en Suisse; il lui est toutefois permis en particulier de s’acquitter d’obligations préexistantes de paiement d’intérêts et d’amortissements à l’intérieur d’un groupe.
 
+<sup>2</sup> Dès lors qu’une entreprise individuelle qui a obtenu des contributions non remboursables réalise un bénéfice de liquidation au moment de la cessation définitive de ses activités, les exigences prévues à l’al. 1, let. a, ch. 1, sont considérées comme respectées en ce qui concerne ce cas de figure.[^4]
+
 # Section 3 <br>Exigences relatives à la forme des mesures pour les cas de rigueur
 
-###### Art. 4 et 5[^4]
+###### Art. 4 et 5[^5]
 
 ###### Art. 6 Base déterminant la participation conditionnelle au bénéfice des entreprises dont le chiffre d’affaires annuel est supérieur à 5 millions de francs
 
-Le bénéfice annuel imposable de 2022 avant compensation des pertes au sens des art. 58 à 67 de la loi fédérale du 14 décembre 1990 sur l’impôt fédéral direct[^5] est déterminant pour calculer la participation conditionnelle au bénéfice visée à l’art. 12, al. 1<sup>septies</sup>, de la loi COVID-19 du 25 septembre 2020. Les pertes subies au cours des exercices 2020 et 2021 qui sont déterminantes sur le plan fiscal peuvent être déduites du bénéfice annuel imposable; une perte subie au cours de l’exercice 2020 ne peut être déduite que si elle n’a pas pu être prise en compte pour le calcul du bénéfice net imposable de l’exercice 2021.
+Le bénéfice annuel imposable de 2022 avant compensation des pertes au sens des art. 58 à 67 de la loi fédérale du 14 décembre 1990 sur l’impôt fédéral direct[^6] est déterminant pour calculer la participation conditionnelle au bénéfice visée à l’art. 12, al. 1<sup>septies</sup>, de la loi COVID-19 du 25 septembre 2020. Les pertes subies au cours des exercices 2020 et 2021 qui sont déterminantes sur le plan fiscal peuvent être déduites du bénéfice annuel imposable; une perte subie au cours de l’exercice 2020 ne peut être déduite que si elle n’a pas pu être prise en compte pour le calcul du bénéfice net imposable de l’exercice 2021.
 
-###### Art. 7[^6]
+###### Art. 7[^7]
 
 ###### Art. 8 Communication des données
 
 Le formulaire de demande du canton, le contrat que le canton conclut avec une entreprise concernant l’octroi de contributions ou la décision du canton prévoit que le canton peut se procurer des données sur l’entreprise concernée auprès d’autres offices de la Confédération et des cantons ou qu’il peut communiquer à ces offices des données sur l’entreprise, dans la mesure où celles-ci sont nécessaires à l’examen des demandes, à la gestion des aides et à la lutte contre les abus.
 
-###### Art. 9[^7]
+###### Art. 9[^8]
 
 ###### Art. 10 Gestion par les cantons et lutte contre les abus
 
@@ -65,13 +69,13 @@ Le formulaire de demande du canton, le contrat que le canton conclut avec une en
 
 <sup>3</sup> La Confédération peut effectuer à tout moment des contrôles ponctuels auprès des cantons.
 
-# Section 4 ...
+# Section 4 …
 
-###### Art. 11 et 12[^8]
+###### Art. 11 et 12[^9]
 
 # Section 5 Contributions de la Confédération et comptes rendus des cantons
 
-###### Art. 13 et 14[^9]
+###### Art. 13 et 14[^10]
 
 ###### Art. 15 Moment du versement et remboursements
 
@@ -104,7 +108,14 @@ Les comptes rendus des cantons sur les mesures de soutien versées ou allouées 
 
 ###### Art. 17 Demande de restitution
 
-La Confédération peut retenir des paiements destinés à un canton ou réclamer la restitution des versements effectués à un canton s’il apparaît que les exigences de la présente ordonnance ou du contrat, avenant compris, visé à l’art. 14 n’ont pas été respectées.
+<sup>1</sup> La Confédération peut retenir des paiements destinés à un canton ou réclamer la restitution des versements effectués à un canton s’il apparaît que les exigences de la présente ordonnance ou du contrat, avenant compris, visé à l’art. 14 n’ont pas été respectées.
+
+<sup>2</sup>
+
+Dès lors qu’un canton a renoncé, avant l’entrée vigueur de la modification du 2 avril 2025, ou renonce, après l’entrée en vigueur de cette modification, à demander la restitution des contributions non remboursables à une entreprise individuelle qui a réalisé un bénéfice de liquidation au sens de l’art. 3, al. 2, au moment de la cessation définitive de ses activités:
+
+- a. il ne doit rien rembourser à la Confédération en ce qui concerne ce cas de figure;
+- b. il peut réclamer à la Confédération les montants qu’il lui a déjà remboursés en ce qui concerne ce cas de figure.[^11]
 
 # Section 6 Dispositions finales
 
@@ -114,7 +125,7 @@ Le SECO est compétent pour l’exécution de la présente ordonnance pour ce qu
 
 ###### Art. 19 Modification d’un autre acte
 
-…[^10]
+…[^12]
 
 ###### Art. 20 Entrée en vigueur et durée de validité
 
@@ -127,10 +138,12 @@ Le SECO est compétent pour l’exécution de la présente ordonnance pour ce qu
 [^1]: RS 818.102
 [^2]: En vigueur jusqu’au 31 déc. 2022 (art. 20, al. 2).
 [^3]: En vigueur jusqu’au 31 déc. 2022 (art. 20, al. 2).
-[^4]: En vigueur jusqu’au 31 déc. 2022 (art. 20, al. 2).
-[^5]: RS 642.11
-[^6]: En vigueur jusqu’au 31 déc. 2022 (art. 20, al. 2).
+[^4]: Introduit par le ch. II de l’O du 2 avr. 2025, en vigueur depuis le 1er mai 2025 (RO 2025 238).
+[^5]: En vigueur jusqu’au 31 déc. 2022 (art. 20, al. 2).
+[^6]: RS 642.11
 [^7]: En vigueur jusqu’au 31 déc. 2022 (art. 20, al. 2).
 [^8]: En vigueur jusqu’au 31 déc. 2022 (art. 20, al. 2).
 [^9]: En vigueur jusqu’au 31 déc. 2022 (art. 20, al. 2).
-[^10]: La mod. peut être consultée au RO 2022 61.
+[^10]: En vigueur jusqu’au 31 déc. 2022 (art. 20, al. 2).
+[^11]: Introduit par le ch. II de l’O du 2 avr. 2025, en vigueur depuis le 1er mai 2025 (RO 2025 238).
+[^12]: La mod. peut être consultée au RO 2022 61.
