@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/786"
 title: "Ordonnance du 7 novembre 2007 régissant les émoluments de l'Office fédéral des routes (Ordonnance sur les émoluments de l'OFROU, OEmol-OFROU)"
 short: "OEmol-OFRO"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/786/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2007-786-20220101-fr-xml-5.xml"
+version: "2025-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/786/20250501/fr/xml/fedlex-data-admin-ch-eli-cc-2007-786-20250501-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>régissant les émoluments de l’Office fédéral des routes
 
 (Ordonnance sur les émoluments de l’OFROU, OEmol-OFROU)
 
-du 7 novembre 2007 (État le 1<sup>er</sup> janvier 2022)
+du 7 novembre 2007 (État le 1<sup>er</sup> mai 2025)
 
 Le Conseil fédéral suisse,
 
@@ -113,7 +113,7 @@ Annexe
 |  |  | francs |
 |---|---|---|
 | 1 | Octroi ou refus d’autorisations pour l’importation ou le transit transfrontalier avec un véhicule spécial ou un chargement indivisible (art. 78, al. 2, et 79, al. 1 et 5, de l’ordonnance du 13 nov. 1962 sur les règles de la circulation routière, OCR[^17]) |  |
-| 1.1 | Autorisation unique : |  |
+| 1.1 | Autorisation unique: |  |
 | 1.1.1 | Pour des dépassements de dimensions et de poids compris dans les valeurs fixées à l’art. 79, al. 2 et 3, OCR | 80 |
 | 1.1.2 | Pour des dépassements de dimensions et de poids au-delà des valeurs fixées à l’art. 79, al. 2 et 3, OCR | <br> |
 |  | – émolument de base | 200 |
@@ -159,7 +159,12 @@ Annexe
 | 5.4 | Examen préliminaire des demandes d’autorisation de construire et des demandes d’autorisation de réclames dans la zone des routes nationales ainsi que leur octroi ou leur refus: en fonction du temps consacré |  |
 |  | – jusqu’à 2 heures | gratuit |
 |  | – tarif horaire dès la 3<sup>e</sup> heure | 150 |
-| 6 | Autres décisions du domaine du droit de la circulation routière | jusqu’à 5000 |
+| 6 | Reconnaissance (art. 17*a*, al. 1, de l’ordonnance du 19 juin 1995 sur la réception par type des véhicules routiers [ORT][^20]), notification (art. 17*c*, al. 2, ORT), annulation de la reconnaissance (17*d*, al. 1, ORT) et contrôle de la plausibilité du plan d’expertise d’un organe d’expertise (19*a*, al. 4, ORT) |  |
+| 6.1 | Par procédure de reconnaissance | 300 |
+| 6.2 | Par procédure de notification | 200 |
+| 6.3 | Par procédure d’annulation | 300 |
+| 6.4 | Contrôle de la plausibilité du plan d’expertise | 500 |
+| 7 | Autres décisions dans le domaine du droit de la circulation routière | jusqu’à <br>5000 |
 
 [^1]: RS 172.010
 [^2]: RS 741.511
@@ -180,3 +185,4 @@ Annexe
 [^17]: RS 741.11
 [^18]: RS 725.111
 [^19]: RS 725.11
+[^20]: RS 741.511
