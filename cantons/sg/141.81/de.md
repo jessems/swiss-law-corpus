@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "141.81"
 title: "Verordnung über die Raumnutzung im Regierungsgebäude"
 lang: "de"
-version: "2014-02-01"
-source: "https://www.lexfind.ch/tolv/219542/de"
+version: "2025-05-01"
+source: "https://www.lexfind.ch/tolv/251904/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17016"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Verordnung
 über die Raumnutzung im Regierungsgebäude
-vom 20. September 2011 (Stand 1. Februar 2014)
+vom 20. September 2011 (Stand 1. Mai 2025)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -150,9 +150,11 @@ Sitzungszimmer
 Zur Nutzung verfügbare Sitzungszimmer sind:
 a) das Tafelzimmer Nr. 200;
 b) das Lesezimmer Nr. 215 a;
+bbis)* das Sitzungszimmer Nr. 219;
 c) das Sitzungszimmer Nr. 308;
 d) das Sitzungszimmer Nr. 310;
-e) der Medien- und Schulungsraum Nr. 311.
+e)* …
+f)* das Botschafterzimmer Nr. 315.
 1
 
 Die Sitzungszimmer stehen gemeinsam mit der Nutzung eines anderen Raums
@@ -167,11 +169,11 @@ Bewirtung
 Die Bewirtung im Pfalzkeller sowie im Forum des Pfalzkellers und im Hofkeller
 erfolgt durch die von der Staatskanzlei bezeichneten Catering-Unternehmen. Im
 Pfalzkeller sowie im Forum des Pfalzkellers kann die nutzungsberechtigte Person
-in Absprache mit der Dienststelle Raumnutzung ein anderes CateringUnternehmen oder andere Private mit der Bewirtung beauftragen oder die Bewirtung selbst besorgen.
+in Absprache mit der Raumnutzung der Staatskanzlei ein anderes CateringUnternehmen oder andere Private mit der Bewirtung beauftragen oder die Bewirtung selbst besorgen.*
 1
 
 Die Bewirtung im Ratsstübli und in den Sitzungszimmern erfolgt in Absprache
-mit der Dienststelle Raumnutzung.
+mit der Raumnutzung der Staatskanzlei.*
 2
 
 3
@@ -190,7 +192,8 @@ Art. 10
 Gesuch
 a) Einreichung
 
-Wer einen Raum nutzen möchte, reicht der Dienststelle Raumnutzung das Nutzungsgesuch ein.
+Wer einen Raum nutzen möchte, reicht der Raumnutzung der Staatskanzlei das
+Nutzungsgesuch ein.*
 1
 
 Art. 11
@@ -208,7 +211,7 @@ e) allfällige Bewirtung und damit verbundene Informationen.
 
 2
 
-Die Dienststelle Raumnutzung kann weitere Angaben verlangen.
+Die Raumnutzung der Staatskanzlei kann weitere Angaben verlangen.*
 
 Art. 12
 
@@ -265,8 +268,8 @@ Art. 16
 
 Parkfelder
 
-Die Dienststelle Raumnutzung kann Catering-Unternehmen oder Privaten, die
-mit der Bewirtung beauftragt sind, Parkfelder auf dem Areal des Regierungsgebäudes zur Verfügung stellen.
+Die Raumnutzung der Staatskanzlei kann Catering-Unternehmen oder Privaten,
+die mit der Bewirtung beauftragt sind, Parkfelder auf dem Areal des Regierungsgebäudes zur Verfügung stellen.*
 1
 
 Sie kann die Dauer der Belegung festsetzen und andere Anordnungen für die Benützung der Parkfelder treffen.
@@ -293,14 +296,17 @@ e)* den Kantonsratssaal: halber Tag Fr. 900.–, ganzer Tag Fr. 1400.–
 f) das Sitzungszimmer:
 1.* Nummer 200 (Tafelzimmer): halber Tag Fr. 300.–, ganzer Tag Fr. 500.–
 2.* Nummer 215 a (Lesezimmer): halber Tag Fr. 110.–, ganzer Tag Fr. 150.–
+2bis.*Nummer 219: halber Tag Fr. 110.–, ganzer Tag Fr. 150.–
 3.* Nummer 308: halber Tag Fr. 110.–, ganzer Tag Fr. 150.–
 4.* Nummer 310: halber Tag Fr. 110.–, ganzer Tag Fr. 150.–
-5.* Nummer 311 (Medien- und Schulungsraum): halber Tag Fr. 180.–, ganzer Tag Fr. 300.–
+5.* …
 1
 
 5
 
 141.81
+6.* Nummer 315 (Botschafterzimmer): halber Tag Fr. 200.–, ganzer Tag Fr.
+400.–
 Die Benützungsgebühr wird zusätzlich für die Tage oder die halben Tage, die für
 die Bereitstellung der Räume sowie für den Auf- und Abbau von Einrichtungen
 benötigt werden, entrichtet.
@@ -320,11 +326,10 @@ Art. 19
 
 c) Verzicht auf Erhebung
 
-Auf die Erhebung der Benützungsgebühr kann verzichtet werden, wenn die Veranstaltung für die Teilnehmenden kostenlos ist und:
+Auf die Erhebung der Benützungsgebühr kann verzichtet werden, wenn die Veranstaltung:*
 a) von einer gemeinnützig tätigen Organisation durchgeführt wird oder einem
 gemeinnützigen Zweck dient;
-b) der Standortförderung durch Vermittlung von Informationen über den
-Wirtschaftsstandort St.Gallen dient;
+b)* der wirtschaftlichen oder kulturellen Standortförderung dient;
 c) der Vermittlung von wissenschaftlichen Erkenntnissen oder dem wissenschaftlichen Erfahrungsaustausch dient;
 d) der politischen Meinungsbildung der Allgemeinheit dient;
 e) von militärischen Organisationen sowie von Organisationen des Bevölkerungsschutzes durchgeführt wird und der Wissensvermittlung oder dem Erfahrungsaustausch dient.
@@ -341,23 +346,10 @@ Die Bereitstellungsgebühr wird für das Einrichten der Räume sowie deren Reini
 
 Sie entspricht den tatsächlichen Kosten.
 
-Art. 21
+Art. 21*
 
-Einrichtungsgebühr
+…
 
-Die Einrichtungsgebühr wird für zusätzliche, die Grundausstattung ergänzende
-Einrichtungen entrichtet.
-1
-
-Sie wird als Pauschale erhoben für:
-a) Hellraumprojektor mit Leinwand: Fr. 50.–
-b) Beamer, DVD und Videogeräte sowie Telematikanschlüsse: Fr. 100.–
-c) Konzert-Flügel im Forum des Pfalzkellers: Fr. 300.–
-2
-
-6
-
-141.81
 Art. 22
 
 Annullierungsgebühr
@@ -366,13 +358,17 @@ Die Annullierungsgebühr wird bei Absage der Veranstaltung entrichtet. Sie wird
 nicht erhoben, wenn die Veranstaltung aus Gründen, welche die nutzungsberechtigte Person nicht zu verantworten hat, oder infolge höherer Gewalt nicht durchgeführt werden kann.
 1
 
+6
+
+141.81
 Die Annullierungsgebühr beträgt:
 a) 50 Prozent der Benützungsgebühr bei Annullierung zwischen dem 60. und
 dem 15. Tag vor Veranstaltungsbeginn;
 b) 100 Prozent der Benützungsgebühr ab dem 14. Tag vor Veranstaltungsbeginn.
 2
 
-Zusätzlich werden die tatsächlichen Sach- und Personalkosten, die der Dienststelle Raumnutzung bei der Vorbereitung der Veranstaltung entstanden sind, ersetzt.
+Zusätzlich werden die tatsächlichen Sach- und Personalkosten, die der Raumnutzung der Staatskanzlei bei der Vorbereitung der Veranstaltung entstanden sind,
+ersetzt.*
 3
 
 Art. 23
@@ -414,6 +410,14 @@ Dieser Erlass wird ab 1. Januar 2012 angewendet.
 * Änderungstabelle - Nach Bestimmung
 Bestimmung
 Erlass
+Art. 8, Abs. 1, bbis)
+Art. 8, Abs. 1, e)
+Art. 8, Abs. 1, f)
+Art. 9, Abs. 1
+Art. 9, Abs. 2
+Art. 10, Abs. 1
+Art. 11, Abs. 2
+Art. 16, Abs. 1
 Art. 17, Abs. 1, a)
 Art. 17, Abs. 1, b)
 Art. 17, Abs. 1, c)
@@ -421,12 +425,22 @@ Art. 17, Abs. 1, d)
 Art. 17, Abs. 1, e)
 Art. 17, Abs. 1, f), 1.
 Art. 17, Abs. 1, f), 2.
+Art. 17, Abs. 1, f), 2bis.
 Art. 17, Abs. 1, f), 3.
 Art. 17, Abs. 1, f), 4.
 Art. 17, Abs. 1, f), 5.
+Art. 17, Abs. 1, f), 5.
+Art. 17, Abs. 1, f), 6.
+Art. 19, Abs. 1
+Art. 19, Abs. 1, b)
+Art. 21
+Art. 22, Abs. 3
 
 Änderungstyp
 Grunderlass
+eingefügt
+aufgehoben
+eingefügt
 geändert
 geändert
 geändert
@@ -436,10 +450,30 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+geändert
+geändert
+aufgehoben
 geändert
 
 nGS-Fundstelle
 46–101
+2025-011
+2025-011
+2025-011
+2025-011
+2025-011
+2025-011
+2025-011
+2025-011
 2014–025
 2014–025
 2014–025
@@ -447,12 +481,27 @@ nGS-Fundstelle
 2014–025
 2014–025
 2014–025
+2025-011
 2014–025
 2014–025
 2014–025
+2025-011
+2025-011
+2025-011
+2025-011
+2025-011
+2025-011
 
 Erlassdatum
 20.09.2011
+18.03.2025
+18.03.2025
+18.03.2025
+18.03.2025
+18.03.2025
+18.03.2025
+18.03.2025
+18.03.2025
 07.01.2014
 07.01.2014
 07.01.2014
@@ -460,12 +509,27 @@ Erlassdatum
 07.01.2014
 07.01.2014
 07.01.2014
+18.03.2025
 07.01.2014
 07.01.2014
 07.01.2014
+18.03.2025
+18.03.2025
+18.03.2025
+18.03.2025
+18.03.2025
+18.03.2025
 
 Vollzugsbeginn
 01.01.2012
+01.05.2025
+01.05.2025
+01.05.2025
+01.05.2025
+01.05.2025
+01.05.2025
+01.05.2025
+01.05.2025
 01.02.2014
 01.02.2014
 01.02.2014
@@ -473,9 +537,16 @@ Vollzugsbeginn
 01.02.2014
 01.02.2014
 01.02.2014
+01.05.2025
 01.02.2014
 01.02.2014
 01.02.2014
+01.05.2025
+01.05.2025
+01.05.2025
+01.05.2025
+01.05.2025
+01.05.2025
 
 Änderungstyp
 Grunderlass
@@ -487,13 +558,9 @@ geändert
 geändert
 geändert
 geändert
-geändert
-geändert
 
 nGS-Fundstelle
 46–101
-2014–025
-2014–025
 2014–025
 2014–025
 2014–025
@@ -506,8 +573,6 @@ nGS-Fundstelle
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
 20.09.2011
-07.01.2014
-07.01.2014
 07.01.2014
 07.01.2014
 07.01.2014
@@ -529,8 +594,6 @@ Vollzugsbeginn
 01.02.2014
 01.02.2014
 01.02.2014
-01.02.2014
-01.02.2014
 
 Bestimmung
 Erlass
@@ -542,5 +605,101 @@ Art. 17, Abs. 1, e)
 Art. 17, Abs. 1, f), 1.
 Art. 17, Abs. 1, f), 2.
 Art. 17, Abs. 1, f), 3.
+
+141.81
+Erlassdatum
+07.01.2014
+07.01.2014
+18.03.2025
+18.03.2025
+18.03.2025
+18.03.2025
+18.03.2025
+18.03.2025
+18.03.2025
+18.03.2025
+18.03.2025
+18.03.2025
+18.03.2025
+18.03.2025
+18.03.2025
+18.03.2025
+18.03.2025
+
+Vollzugsbeginn
+01.02.2014
+01.02.2014
+01.05.2025
+01.05.2025
+01.05.2025
+01.05.2025
+01.05.2025
+01.05.2025
+01.05.2025
+01.05.2025
+01.05.2025
+01.05.2025
+01.05.2025
+01.05.2025
+01.05.2025
+01.05.2025
+01.05.2025
+
+Bestimmung
 Art. 17, Abs. 1, f), 4.
 Art. 17, Abs. 1, f), 5.
+Art. 8, Abs. 1, bbis)
+Art. 8, Abs. 1, e)
+Art. 8, Abs. 1, f)
+Art. 9, Abs. 1
+Art. 9, Abs. 2
+Art. 10, Abs. 1
+Art. 11, Abs. 2
+Art. 16, Abs. 1
+Art. 17, Abs. 1, f), 2bis.
+Art. 17, Abs. 1, f), 5.
+Art. 17, Abs. 1, f), 6.
+Art. 19, Abs. 1
+Art. 19, Abs. 1, b)
+Art. 21
+Art. 22, Abs. 3
+
+Änderungstyp
+geändert
+geändert
+eingefügt
+aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+eingefügt
+geändert
+geändert
+aufgehoben
+geändert
+
+nGS-Fundstelle
+2014–025
+2014–025
+2025-011
+2025-011
+2025-011
+2025-011
+2025-011
+2025-011
+2025-011
+2025-011
+2025-011
+2025-011
+2025-011
+2025-011
+2025-011
+2025-011
+2025-011
+
+9
