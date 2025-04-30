@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "172.010"
 title: "Verordnung über die Befugnisse des Präsidiums und der Departemente"
 lang: "de"
-version: "2021-05-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/172.010/versions/2928/show_as_json"
+version: "2025-05-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/172.010/versions/3494/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19318"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Befugnisse des Präsidiums und der Departemente
 
-vom 01.05.2021 (Stand 01.05.2021)
+vom 01.05.2025 (Stand 01.05.2025)
 
 Der Staatsrat des Kantons Wallis
 
@@ -27,7 +27,7 @@ verordnet: [^1]
 
 ###### Art. 1
 
-<sup>1</sup> Die Staatsverwaltung umfasst das Präsidium und die folgenden fünf Departemente:
+<sup>1</sup> Die Staatsverwaltung umfasst das Präsidium (PRÄS) und die folgenden fünf Departemente:
 
 - a) Departement für Finanzen und Energie (DFE);
 - b) Departement für Gesundheit, Soziales und Kultur (DGSK);
@@ -37,22 +37,18 @@ verordnet: [^1]
 
 ###### Art. 2
 
-<sup>1</sup> Das Präsidium umfasst:
+<sup>1</sup> Das Präsidium (PRÄS) umfasst:
 
 - a) die Staatskanzlei, die insbesondere für folgende Bereiche zuständig ist:
   -  Planung, Koordination und Begleitung der Geschäfte des Staatsrates,
-  -  Koordination der Beziehungen mit anderen Regierungen,
-  -  Beschwerden, Kontrolle der Gesetzgebung und Übersetzung,
-  -  Protokoll der Staatsratssitzungen,
-  -  Sicherheit der Angestellten des öffentlichen Dienstes,
+  -  strategische Führung und Regierungscontrolling,
   -  Beziehungen mit dem Parlamentsdienst,
-  -  Veröffentlichung der gesetzgeberischen Erlasse,
-  -  Information,
   -  eidgenössische und interkantonale Angelegenheiten,
-  -  Koordination der Regierungsgeschäfte,
-  -  vorausschauende Analyse zur Erkennung der mittel- und langfristigen Herausforderungen und Chancen,
-  -  Regierungscontrolling,
-  -  Postverteilung;
+  -  Beschwerden, Kontrolle der Gesetzgebung und Veröffentlichung der gesetzgeberischen Erlasse,
+  -  Übersetzung,
+  -  Protokoll der Staatsratssitzungen,
+  -  Information,
+  -  Logistik und Empfang;
 - b) das Finanzinspektorat.
 
 ###### Art. 3
@@ -71,8 +67,6 @@ verordnet: [^1]
   -  Personalverwaltung und Organisation,
   -  Energie,
   -  Informatik,
-  -  digitale Verwaltung,
-  -  auswärtige Angelegenheiten,
   -  Bau, Unterhalt und Verwaltung der Immobilien,
   -  Schutz des baulichen Erbes;
 - b) Departement für Gesundheit, Soziales und Kultur (DGSK):
@@ -101,7 +95,8 @@ verordnet: [^1]
   -  Studien- und Berufsberatung,
   -  Stipendien und Ausbildungsdarlehen,
   -  Leitung des Dossiers EPFL und Campus,
-  -  öffentliche Arbeitslosenkasse;
+  -  öffentliche Arbeitslosenkasse,
+  -  Jagd, Fischerei und Wildtiere;
 - d) Departement für Sicherheit, Institutionen und Sport (DSIS):
   -  Kantonspolizei,
   -  Militärwesen,
@@ -114,9 +109,9 @@ verordnet: [^1]
   -  Gemeindefinanzen,
   -  Institutionen,
   -  Sportförderung,
-  -  Jagd, Fischerei und Wildtiere,
   -  Geoinformation,
-  -  Grundbuchwesen und Verkauf an Ausländer;
+  -  Grundbuchwesen und Verkauf an Ausländer,
+  -  digitale Verwaltung;
 - e) Departement für Mobilität, Raumentwicklung und Umwelt (DMRU):
   -  Bau und Unterhalt der Strassen,
   -  Unterhalt der Flussläufe,
@@ -130,18 +125,18 @@ verordnet: [^1]
   -  Naturgefahren,
   -  Berufs- und Freizeitmobilität.
 
-CSW RO/AGS 2021-098
+CSW RO/AGS 2025-061
 
 # Änderungstabelle - Nach Beschluss
 
 | Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
 |---|---|---|---|---|
-| 01.05.2021 | 01.05.2021 | Erlass | Erstfassung | RO/AGS 2021-098 |
+| 01.05.2025 | 01.05.2025 | Erlass | Erstfassung | RO/AGS 2025-061 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
-| Erlass | 01.05.2021 | 01.05.2021 | Erstfassung | RO/AGS 2021-098 |
+| Erlass | 01.05.2025 | 01.05.2025 | Erstfassung | RO/AGS 2025-061 |
 
 [^1]: In der vorliegenden Verordnung gilt jede Bezeichnung der Person, des Status oder der Funktion in gleicher Weise für Mann und Frau.
