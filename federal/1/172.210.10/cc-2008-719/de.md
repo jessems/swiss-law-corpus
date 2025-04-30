@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/719"
 title: "Organisationsverordnung vom 29. Oktober 2008 für die Bundeskanzlei (OV-BK)"
 short: "OV-BK"
 lang: "de"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/719/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2008-719-20230901-de-xml-4.xml"
+version: "2025-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/719/20250501/de/xml/fedlex-data-admin-ch-eli-cc-2008-719-20250501-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Organisationsverordnung <br>für die Bundeskanzlei
 
 (OV-BK)
 
-vom 29. Oktober 2008 (Stand am 1. September 2023)
+vom 29. Oktober 2008 (Stand am 1. Mai 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -90,7 +90,7 @@ Sie bereitet in den folgenden Rechtsbereichen die Erlasse auf Gesetzes- und Vero
 
 ###### Art. 4a[^11] Digitale Transformation und IKT-Lenkung
 
-Die Bundeskanzlei erfüllt die Aufgaben nach der Verordnung vom 25. November 2020[^12] über die digitale Transformation und die Informatik.
+Die Bundeskanzlei erfüllt die Aufgaben nach der Digitalisierungsverordnung vom 2. April 2025[^12].
 
 ###### Art. 5 Veröffentlichung von Verzeichnissen und Personendaten
 
@@ -216,15 +216,15 @@ Anhang
 [^8]: Fassung gemäss Anhang Ziff. 2 der V vom 10. Nov. 2021, in Kraft seit 1. Juli 2022 (AS 2021 692).
 [^9]: SR 441.11
 [^10]: Eingefügt durch Anhang Ziff. 2 der V vom 10. Nov. 2021, in Kraft seit 1. Juli 2022 (AS 2021 692).
-[^11]: Eingefügt durch Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5893).
-[^12]: SR 172.010.58
+[^11]: Eingefügt durch Ziff. I der V vom 25. Nov. 2020 (AS 2020 5893). Fassung gemäss Anhang 2 Ziff. II 6 der Digitalisierungsverordnung vom 2. April 2025, in Kraft seit 1. Mai 2025 (AS 2025 235).
+[^12]: SR 172.019.1
 [^13]: Aufgehoben durch Art. 13 der V vom 6. Dez. 2013 über die vom BIT betriebenen Verzeichnisdienste des Bundes, mit Wirkung seit 1. Jan. 2014 (AS 2013 4553).
 [^14]: Eingefügt durch Ziff. I der V vom 17. Juni 2016, in Kraft seit 1. Aug. 2016 (AS 2016 2311).
 [^15]: Fassung gemäss Anhang 2 Ziff. II 22 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
 [^16]: Fassung gemäss Ziff. I der V vom 11. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5765).
 [^17]: Fassung gemäss Ziff. I der V vom 11. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5765).
 [^18]: Fassung gemäss Ziff. I der V vom 11. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5765).
-[^19]: Abrufbar unter www.admin.ch > Dokumentation > Studien.
+[^19]: Abrufbar unter: www.admin.ch > Dokumentation > Studien.
 [^20]: Eingefügt durch Ziff. I der V vom 27. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 6177).
 [^21]: Aufgehoben durch Ziff. I der V vom 11. Okt. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 5765).
 [^22]: SR 0.172.030.4

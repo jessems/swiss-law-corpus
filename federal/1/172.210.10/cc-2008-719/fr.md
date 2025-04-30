@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/719"
 title: "Ordonnance du 29 octobre 2008 sur l'organisation de la Chancellerie fédérale (Org ChF)"
 short: "Org ChF"
 lang: "fr"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/719/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2008-719-20230901-fr-xml-4.xml"
+version: "2025-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/719/20250501/fr/xml/fedlex-data-admin-ch-eli-cc-2008-719-20250501-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur l’organisation de la Chancellerie fédérale
 
 (Org ChF)
 
-du 29 octobre 2008 (État le 1<sup>er</sup> septembre 2023)
+du 29 octobre 2008 (État le 1<sup>er</sup> mai 2025)
 
 Le Conseil fédéral suisse,
 
@@ -90,7 +90,7 @@ Elle prépare et exécute les lois et les ordonnances relevant:
 
 ###### Art. 4a[^11] Transformation numérique et gouvernance de l’informatique
 
-La Chancellerie fédérale accomplit les tâches que lui assigne l’ordonnance du 25 novembre 2020 sur la transformation numérique et l’informatique[^12].
+La Chancellerie fédérale accomplit les tâches que lui assigne l’ordonnance du 2 avril 2025 sur la numérisation[^12].
 
 ###### Art. 5 Publication de répertoires et de données personnelles
 
@@ -216,8 +216,8 @@ Annexe
 [^8]: Nouvelle teneur selon l’annexe ch. 2 de l’O du 10 nov. 2021, en vigueur depuis le 1er juil. 2022 (RO 2021 692).
 [^9]: RS 441.11
 [^10]: Introduit par l’annexe ch. 2 de l’O du 10 nov. 2021, en vigueur depuis le 1er juil. 2022 (RO 2021 692).
-[^11]: Introduit par le ch. I de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5893).
-[^12]: RS 172.010.58
+[^11]: Introduit par le ch. I de l’O du 25 nov. 2020 (RO 2020 5893). Nouvelle teneur selon l’annexe 2 ch. II 6 de l’O du 2 avr. 2025 sur la numérisation, en vigueur depuis le 1er mai 2025 (RO 2025 235).
+[^12]: RS 172.019.1
 [^13]: Abrogé par l’art. 13 de l’O du 6 déc. 2013 sur les services d’annuaires de la Confédération exploités par l’OFIT, avec effet au 1er janv. 2014 (RO 2013 4553).
 [^14]: Introduit par le ch. I de l’O du 17 juin 2016, en vigueur depuis le 1er août 2016 (RO 2016 2311).
 [^15]: Nouvelle teneur selon l’annexe 2 ch. II 22 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
