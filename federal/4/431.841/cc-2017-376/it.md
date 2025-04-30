@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/376"
 title: "Ordinanza del 9 giugno 2017 sul Registro federale degli edifici e delle abitazioni (OREA)"
 short: "OREA"
 lang: "it"
-version: "2025-01-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/376/20250115/it/xml/fedlex-data-admin-ch-eli-cc-2017-376-20250115-it-xml-2.xml"
+version: "2025-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/376/20250501/it/xml/fedlex-data-admin-ch-eli-cc-2017-376-20250501-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sul Registro federale degli edifici e delle abitazioni
 
 (OREA)
 
-del 9 giugno 2017 (Stato 15 gennaio 2025)
+del 9 giugno 2017 (Stato 1° maggio 2025)
 
 Il Consiglio federale svizzero,
 
@@ -69,13 +69,14 @@ L’UST lavora in collaborazione con:
 - b. gli uffici cantonali e comunali delle costruzioni;
 - c. i servizi delle misurazioni catastali della Confederazione, dei Cantoni e dei Comuni;
 - d. i servizi cantonali di coordinamento;
-- e. i servizi cantonali e comunali incaricati dei registri riconosciuti.
+- e. i servizi cantonali e comunali incaricati dei registri riconosciuti;
+- f.[^14] i servizi dell’energia e dell’ambiente della Confederazione, dei Cantoni e dei Comuni.
 
 ###### Art. 5 Compiti dei Cantoni
 
 <sup>1</sup> Ogni Cantone designa un servizio responsabile del coordinamento delle attività connesse al REA e comunica all’UST quali sono i servizi responsabili dell’aggiornamento dei dati.
 
-<sup>2</sup> D’intesa con l’UST e in conformità con la convenzione organizzativa, il servizio cantonale di coordinamento si assicura che i servizi cantonali o comunali responsabili dell’aggiornamento del REA attualizzino periodicamente i dati del REA (art. 7), li aggiornino (art. 10) e li controllino e correggano (art. 12).[^14]
+<sup>2</sup> D’intesa con l’UST e in conformità con la convenzione organizzativa, il servizio cantonale di coordinamento si assicura che i servizi cantonali o comunali responsabili dell’aggiornamento del REA attualizzino periodicamente i dati del REA (art. 7), li aggiornino (art. 10) e li controllino e correggano (art. 12).[^15]
 
 ###### Art. 6 Registri cantonali e comunali riconosciuti
 
@@ -95,15 +96,15 @@ L’UST può delegare ai Cantoni o alle grandi città che gestiscono un registro
 
 Nel REA sono registrati gli oggetti seguenti:
 
-- a.[^15] i progetti di costruzione, al più tardi al momento del passaggio in giudicato del rilascio dell’autorizzazione edilizia;
-- b.[^16] tutti gli edifici con le loro entrate, compresi gli indirizzi, e, nel caso degli edifici con uso abitativo, le rispettive abitazioni nonché gli oggetti simili a edifici e quelli simili ad abitazioni;
+- a.[^16] i progetti di costruzione, al più tardi al momento del passaggio in giudicato del rilascio dell’autorizzazione edilizia;
+- b.[^17] tutti gli edifici con le loro entrate, compresi gli indirizzi, e, nel caso degli edifici con uso abitativo, le rispettive abitazioni nonché gli oggetti simili a edifici e quelli simili ad abitazioni;
 - c. altri oggetti costruiti o altri tipi di progetti di costruzione.
 
-<sup>2</sup> Gli edifici progettati e le loro entrate e abitazioni devono essere registrati al più tardi al momento del passaggio in giudicato del rilascio dell’autorizzazione edilizia.[^17]
+<sup>2</sup> Gli edifici progettati e le loro entrate e abitazioni devono essere registrati al più tardi al momento del passaggio in giudicato del rilascio dell’autorizzazione edilizia.[^18]
 
 <sup>3</sup> L’UST definisce nel catalogo delle caratteristiche in quali casi gli oggetti di cui al capoverso 1 sono esonerati dalla registrazione nel REA.
 
-<sup>4</sup> Gli oggetti, le costruzioni e le installazioni militari soggetti all’ordinanza del 2 maggio 1990[^18] concernente la protezione delle opere militari non sono registrati nel REA.
+<sup>4</sup> Gli oggetti, le costruzioni e le installazioni militari soggetti all’ordinanza del 2 maggio 1990[^19] concernente la protezione delle opere militari non sono registrati nel REA.
 
 ###### Art. 8 Informazioni registrate nel REA
 
@@ -120,32 +121,32 @@ Per ogni progetto di costruzione sono registrate nel REA le informazioni seguent
 - g. costi del progetto;
 - h. stato del progetto (stato di avanzamento del progetto);
 - i. tipo di deroga all’autorizzazione edilizia;
-- j. e k[^19] ...
+- j. e k[^20] ...
 
 <sup>2</sup>
 
-Per ogni edificio e oggetto simile a un edificio sono registrate nel REA le informazioni seguenti:[^20]
+Per ogni edificio e oggetto simile a un edificio sono registrate nel REA le informazioni seguenti:[^21]
 
-- a.[^21] identificatore dell’edificio e di oggetti simili a un edificio (EGID) attribuito dall’UST;
+- a.[^22] identificatore dell’edificio e di oggetti simili a un edificio (EGID) attribuito dall’UST;
 - b. numero dell’edificio attribuito dal Cantone o dal comune;
 - c. identificatore dell’entrata dell’edificio (EDID) attribuito dall’UST;
 - d. Comune politico;
 - e. riferimento ai fondi;
-- f. indicazione dell’indirizzo secondo gli articoli 26*a* e 26*b* ONGeo[^22];
+- f. indicazione dell’indirizzo secondo gli articoli 26*a* e 26*b* ONGeo[^23];
 - g. categoria dell’edificio;
 - h. stato dell’edificio (progettato, terminato, demolito);
 - i. data o periodo di costruzione e data o periodo di demolizione dell’edificio;
 - j. dimensioni dell’edificio (superfici, volumi);
 - k. struttura dell’edificio (numero di piani);
-- l. installazioni tecniche principali dell’edificio (sistema di riscaldamento, rifugio);
+- l.[^24] installazioni tecniche principali dell’edificio (sistema di riscaldamento, incluse le informazioni di cui all’art. 16*a* dell’ordinanza del 30 novembre 2012[^25] sul CO<sub>2</sub>, nonché rifugio);
 - m. appartenenza a zone statistiche, quartieri e altre unità territoriali infracomunali;
-- n.[^23] efficienza dell’involucro dell’edificio (anno di risanamento delle principali parti dell’edificio).
+- n.[^26] efficienza dell’involucro dell’edificio (anno di risanamento delle principali parti dell’edificio).
 
 <sup>3</sup>
 
-Per ogni abitazione e oggetto simile a un’abitazione sono registrate nel REA le informazioni seguenti:[^24]
+Per ogni abitazione e oggetto simile a un’abitazione sono registrate nel REA le informazioni seguenti:[^27]
 
-- a.[^25] identificatore dell’abitazione e di oggetti simili a un’abitazione (EWID) attribuito dall’UST;
+- a.[^28] identificatore dell’abitazione e di oggetti simili a un’abitazione (EWID) attribuito dall’UST;
 - b. numero dell’abitazione attribuito dal Cantone o dal comune;
 - c. riferimento ai fondi nel caso di abitazioni in proprietà per piani;
 - d. ubicazione dell’abitazione nell’edificio;
@@ -153,7 +154,7 @@ Per ogni abitazione e oggetto simile a un’abitazione sono registrate nel REA l
 - f. stato dell’abitazione (progettato, terminato, demolito);
 - g. dimensioni dell’abitazione (superficie);
 - h. struttura dell’abitazione (numero di locali, equipaggiata di cucina, su più piani);
-- i.[^26] destinazione dell’abitazione (secondo la LASec[^27]);
+- i.[^29] destinazione dell’abitazione (secondo la LASec[^30]);
 - j. limitazione d’uso dell’abitazione (secondo la LASec).
 
 <sup>4</sup> Un’informazione secondo i capoversi 1–3 può essere suddivisa in una o più caratteristiche.
@@ -162,7 +163,7 @@ Per ogni abitazione e oggetto simile a un’abitazione sono registrate nel REA l
 
 <sup>6</sup> L’UST può fare figurare nel REA caratteristiche o indicazioni complementari necessarie a tenere il registro o a effettuare elaborazioni statistiche. Queste informazioni non sono accessibili a terzi.
 
-###### Art. 8a[^28] Dati di base degli edifici e delle abitazioni
+###### Art. 8a[^31] Dati di base degli edifici e delle abitazioni
 
 <sup>1</sup> Sono considerati dati di base degli edifici e di oggetti simili a un edificio gli indentificatori e le caratteristiche definite come tali nel catalogo delle caratteristiche dell’UST secondo l’articolo 3 capoverso 1 per i dati del registro degli edifici e delle abitazioni secondo l’articolo 8 capoverso 2 lettere a, c, d, f–h e j–l.
 
@@ -181,17 +182,17 @@ Per l’aggiornamento delle informazioni registrate nel REA possono essere utili
 - c. serie di dati di base dei registri fondiari cantonali;
 - d. dati di riferimento relativi agli edifici e alle abitazioni per la determinazione del valore fiscale;
 - e. registri amministrativi delle assicurazioni immobiliari cantonali;
-- f.[^29] banche dati della Posta, dei servizi di telecomunicazione, dei fornitori di elettricità e di gas nonché dei gestori delle reti di riscaldamento a distanza;
-- g.[^30] notifiche di committenti, architetti, proprietari, società di gestione immobiliare, assicurazioni e di altre fonti private;
-- h. dati di altre rilevazioni statistiche a condizione che l’utilizzo nel REA sia espressamente menzionato nell’allegato dell’ordinanza del 30 giugno 1993[^31] sulle rilevazioni statistiche;
+- f.[^32] banche dati della Posta, dei servizi di telecomunicazione, dei fornitori di elettricità e di gas nonché dei gestori delle reti di riscaldamento a distanza;
+- g.[^33] notifiche di committenti, architetti, proprietari, società di gestione immobiliare, assicurazioni e di altre fonti private;
+- h. dati di altre rilevazioni statistiche a condizione che l’utilizzo nel REA sia espressamente menzionato nell’allegato dell’ordinanza del 30 giugno 1993[^34] sulle rilevazioni statistiche;
 - i. dati rilevati in occasione di controlli cantonali e comunali di impianti di combustione;
 - j. dati rilevati per il rilascio di certificati energetici cantonali degli edifici (CECE).
 
-<sup>3</sup> Per l’aggiornamento del REA i dati dei registri e degli elenchi della Confederazione, dei Cantoni e dei Comuni sono messi gratuitamente a disposizione dall’UST o da un servizio incaricato di un registro riconosciuto.[^32]
+<sup>3</sup> Per l’aggiornamento del REA i dati dei registri e degli elenchi della Confederazione, dei Cantoni e dei Comuni sono messi gratuitamente a disposizione dall’UST o da un servizio incaricato di un registro riconosciuto.[^35]
 
 <sup>4</sup> Le persone fisiche o giuridiche e le istituzioni con compiti di diritto pubblico sono tenute a fornire le informazioni di cui all’articolo 8.
 
-###### Art. 10[^33] Aggiornamento dei registri
+###### Art. 10[^36] Aggiornamento dei registri
 
 <sup>1</sup> I servizi comunali o cantonali responsabili dell’aggiornamento dei dati registrano in modo costante nel REA o in un registro riconosciuto tutte le informazioni relative ai progetti di costruzione, agli edifici e alle abitazioni, nonché agli altri oggetti simili a edifici e a quelli simili ad abitazioni, secondo l’articolo 8. L’aggiornamento deve essere formalmente concluso al più tardi alla fine di ogni trimestre, entro un termine di 30 giorni.
 
@@ -213,7 +214,7 @@ Per l’aggiornamento delle informazioni registrate nel REA possono essere utili
 
 <sup>4</sup> Se i dati registrati risultano incompleti o errati oppure se presentano anomalie l’UST ne ordina la correzione fissando un termine per provvedervi.
 
-<sup>5</sup> Le autorità e i servizi responsabili delle fonti dei dati menzionate nell’articolo 9 capoverso 2 segnalano al servizio responsabile dell’aggiornamento del REA eventuali irregolarità, quali lacune o errori, dei dati di base degli edifici e delle abitazioni.[^34]
+<sup>5</sup> Le autorità e i servizi responsabili delle fonti dei dati menzionate nell’articolo 9 capoverso 2 segnalano al servizio responsabile dell’aggiornamento del REA eventuali irregolarità, quali lacune o errori, dei dati di base degli edifici e delle abitazioni.[^37]
 
 ###### Art. 13 Interfacce
 
@@ -221,7 +222,7 @@ Per l’aggiornamento delle informazioni registrate nel REA possono essere utili
 
 <sup>2</sup> Stabilisce le interfacce per lo scambio di dati tra il REA e i registri riconosciuti come anche tra il REA e i Comuni che non sono collegati a un registro riconosciuto. Prima di apportare modifiche, consulta i servizi incaricati dei registri riconosciuti. Per l’applicazione concede scadenze appropriate.
 
-<sup>3</sup> Mette a disposizione un’interfaccia standardizzata per la segnalazione di irregolarità nei dati di base degli edifici e delle abitazioni nonché di altri dati. Le irregolarità segnalate e la loro correzione sono comunicate ai servizi responsabili dell’aggiornamento del REA a scopo di convalida.[^35]
+<sup>3</sup> Mette a disposizione un’interfaccia standardizzata per la segnalazione di irregolarità nei dati di base degli edifici e delle abitazioni nonché di altri dati. Le irregolarità segnalate e la loro correzione sono comunicate ai servizi responsabili dell’aggiornamento del REA a scopo di convalida.[^38]
 
 # Sezione 3: Impiego e comunicazione dei dati
 
@@ -255,7 +256,7 @@ L’UST consente di accedere on line ai dati del REA per eseguire lavori statist
 
 <sup>6</sup> I servizi che beneficiano di un’autorizzazione d’accesso secondo il capoverso 1 possono comunicare i dati a terzi se la loro legislazione cantonale lo prevede e se i terzi necessitano i dati per scopi di statistica, ricerca, pianificazione o l’esecuzione di un compito legale. Il trattamento dei dati da parte di terzi deve avvenire conformemente alle disposizioni della presente ordinanza.
 
-###### Art. 15a[^36] Impiego uniforme dei dati di base degli edifici e delle abitazioni
+###### Art. 15a[^39] Impiego uniforme dei dati di base degli edifici e delle abitazioni
 
 <sup>1</sup>
 
@@ -266,7 +267,7 @@ L’impiego di questi dati è vincolante per le seguenti autorità che necessita
 
 <sup>2</sup> Se le autorità federali, cantonali e comunali accertano discrepanze tra di dati di base degli edifici e delle abitazioni e i propri dati, lo segnalano all’UST utilizzando l’apposita interfaccia di cui all’articolo 13 capoverso 3.
 
-###### Art. 16[^37] Pubblicazione dei dati del REA
+###### Art. 16[^40] Pubblicazione dei dati del REA
 
 L’UST pubblica in Internet e attraverso interfacce standardizzate i dati del REA del livello di autorizzazione all’accesso A secondo l’allegato 1, compresi eventuali dati di base degli edifici e delle abitazioni. Ciò non si applica ai dati protetti dalle disposizioni di leggi speciali.
 
@@ -278,20 +279,20 @@ L’UST pubblica in Internet e attraverso interfacce standardizzate i dati del R
 
 <sup>3</sup> È riscosso un emolumento per il ricevimento di dati del REA risultanti da un’elaborazione individuale.
 
-<sup>4</sup> La riscossione degli emolumenti da parte dell’UST è disciplinata nell’ordinanza del 25 giugno 2003[^38] sugli emolumenti e le indennità per le prestazioni di servizi statistici delle unità amministrative della Confederazione.
+<sup>4</sup> La riscossione degli emolumenti da parte dell’UST è disciplinata nell’ordinanza del 25 giugno 2003[^41] sugli emolumenti e le indennità per le prestazioni di servizi statistici delle unità amministrative della Confederazione.
 
 # Sezione 4: Sicurezza dei dati
 
-###### Art. 18[^39]
+###### Art. 18[^42]
 
 <sup>1</sup>
 
 La sicurezza dei dati è disciplinata:
 
-- a.[^40] nell’ordinanza del 31 agosto 2022[^41] sulla protezione dei dati (OPDa);
-- b.[^42] nell’ordinanza dell’8 novembre 2023[^43] sulla sicurezza delle informazioni.
+- a.[^43] nell’ordinanza del 31 agosto 2022[^44] sulla protezione dei dati (OPDa);
+- b.[^45] nell’ordinanza dell’8 novembre 2023[^46] sulla sicurezza delle informazioni.
 
-<sup>2</sup> L’OPDa si applica per analogia alla sicurezza dei dati delle persone giuridiche.[^44]
+<sup>2</sup> L’OPDa si applica per analogia alla sicurezza dei dati delle persone giuridiche.[^47]
 
 # Sezione 5: Disposizioni finali
 
@@ -320,7 +321,7 @@ Allegato 1
 | Numero dell’edificio attribuito dal Cantone o dal Comune | A |
 | Comune politico | A* |
 | Riferimento ai fondi | A |
-| Indicazione dell’indirizzo secondo gli articoli 26*a* e 26*b* ONGeo[^45] | A* |
+| Indicazione dell’indirizzo secondo gli articoli 26*a* e 26*b* ONGeo[^48] | A* |
 | Categoria dell’edificio | A* |
 | Stato dell’edificio (progettato, terminato, demolito) | A* |
 | Data o periodo di costruzione e data o periodo di demolizione dell’edificio | A |
@@ -340,7 +341,7 @@ Allegato 1
 | Dimensioni dell’abitazione (superficie) | A* |
 | Struttura dell’abitazione (numero di locali, equipaggiata di cucina, su più piani) | A* |
 | Destinazione dell’abitazione | B |
-| Limitazione d’uso dell’abitazione (secondo la LASec[^46]) | B |
+| Limitazione d’uso dell’abitazione (secondo la LASec[^49]) | B |
 | Informazioni concernenti i progetti di costruzione |  |
 | Identificatore del progetto di costruzione (EPROID) attribuito dall’UST | B |
 | Comune politico | B |
@@ -362,13 +363,13 @@ Allegato 2
 
 I
 
-L’ordinanza del 31 maggio 2000[^47] sul Registro federale degli edifici e delle abitazioni è abrogata.
+L’ordinanza del 31 maggio 2000[^50] sul Registro federale degli edifici e delle abitazioni è abrogata.
 
 II
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-...[^48]
+...[^51]
 
 [^1]: RS 431.01
 [^2]: RS 510.62
@@ -383,38 +384,41 @@ Gli atti normativi qui appresso sono modificati come segue:
 [^11]: Introdotta dal cifra I dell’O del 27 nov. 2024, in vigore dal 15 gen. 2025 (RU 2024 760).
 [^12]: Introdotto dal cifra I dell’O del 27 nov. 2024, in vigore dal 15 gen. 2025 (RU 2024 760).
 [^13]: Introdotto dal cifra I dell’O del 27 nov. 2024, in vigore dal 15 gen. 2025 (RU 2024 760).
-[^14]: Nuovo testo giusta la cifra I dell’O del 27 nov. 2024, in vigore dal 15 gen. 2025 (RU 2024 760).
+[^14]: Introdotta dall’all. n. 1 dell’O del 2 apr. 2025, in vigore dal 1° mag. 2025 (RU 2025 248).
 [^15]: Nuovo testo giusta la cifra I dell’O del 27 nov. 2024, in vigore dal 15 gen. 2025 (RU 2024 760).
 [^16]: Nuovo testo giusta la cifra I dell’O del 27 nov. 2024, in vigore dal 15 gen. 2025 (RU 2024 760).
 [^17]: Nuovo testo giusta la cifra I dell’O del 27 nov. 2024, in vigore dal 15 gen. 2025 (RU 2024 760).
-[^18]: RS 510.518.1
-[^19]: Abrogate dalla cifra I dell’O del 27 nov. 2024, con effetto dal 15 gen. 2025 (RU 2024 760).
-[^20]: Nuovo testo giusta la cifra I dell’O del 27 nov. 2024, in vigore dal 15 gen. 2025 (RU 2024 760).
+[^18]: Nuovo testo giusta la cifra I dell’O del 27 nov. 2024, in vigore dal 15 gen. 2025 (RU 2024 760).
+[^19]: RS 510.518.1
+[^20]: Abrogate dalla cifra I dell’O del 27 nov. 2024, con effetto dal 15 gen. 2025 (RU 2024 760).
 [^21]: Nuovo testo giusta la cifra I dell’O del 27 nov. 2024, in vigore dal 15 gen. 2025 (RU 2024 760).
-[^22]: RS 510.625
-[^23]: Introdotta dal cifra I dell’O del 27 nov. 2024, in vigore dal 15 gen. 2025 (RU 2024 760).
-[^24]: Nuovo testo giusta la cifra I dell’O del 27 nov. 2024, in vigore dal 15 gen. 2025 (RU 2024 760).
-[^25]: Nuovo testo giusta la cifra I dell’O del 27 nov. 2024, in vigore dal 15 gen. 2025 (RU 2024 760).
-[^26]: Nuovo testo giusta la cifra I dell’O del 27 nov. 2024, in vigore dal 15 gen. 2025 (RU 2024 760).
-[^27]: RS 702
-[^28]: Introdotto dal cifra I dell’O del 27 nov. 2024, in vigore dal 15 gen. 2025 (RU 2024 760).
-[^29]: Nuovo testo giusta l’all. 2 cifra II n. 55 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^30]: Nuovo testo giusta la cifra I dell’O del 27 nov. 2024, in vigore dal 15 gen. 2025 (RU 2024 760).
-[^31]: RS 431.012.1
-[^32]: Nuovo testo giusta la cifra I dell’O del 27 nov. 2024, in vigore dal 15 gen. 2025 (RU 2024 760).
+[^22]: Nuovo testo giusta la cifra I dell’O del 27 nov. 2024, in vigore dal 15 gen. 2025 (RU 2024 760).
+[^23]: RS 510.625
+[^24]: Nuovo testo giusta l’all. n. 1 dell’O del 2 apr. 2025, in vigore dal 1° mag. 2025 (RU 2025 248).
+[^25]: RS 641.711
+[^26]: Introdotta dal cifra I dell’O del 27 nov. 2024, in vigore dal 15 gen. 2025 (RU 2024 760).
+[^27]: Nuovo testo giusta la cifra I dell’O del 27 nov. 2024, in vigore dal 15 gen. 2025 (RU 2024 760).
+[^28]: Nuovo testo giusta la cifra I dell’O del 27 nov. 2024, in vigore dal 15 gen. 2025 (RU 2024 760).
+[^29]: Nuovo testo giusta la cifra I dell’O del 27 nov. 2024, in vigore dal 15 gen. 2025 (RU 2024 760).
+[^30]: RS 702
+[^31]: Introdotto dal cifra I dell’O del 27 nov. 2024, in vigore dal 15 gen. 2025 (RU 2024 760).
+[^32]: Nuovo testo giusta l’all. 2 cifra II n. 55 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
 [^33]: Nuovo testo giusta la cifra I dell’O del 27 nov. 2024, in vigore dal 15 gen. 2025 (RU 2024 760).
-[^34]: Introdotto dal cifra I dell’O del 27 nov. 2024, in vigore dal 15 gen. 2025 (RU 2024 760).
-[^35]: Introdotto dal cifra I dell’O del 27 nov. 2024, in vigore dal 15 gen. 2025 (RU 2024 760).
-[^36]: Introdotto dal cifra I dell’O del 27 nov. 2024, in vigore dal 15 gen. 2025 (RU 2024 760).
-[^37]: Nuovo testo giusta la cifra I dell’O del 27 nov. 2024, in vigore dal 1°15 gen. 2025 (RU 2024 760).
-[^38]: RS 431.09
-[^39]: Nuovo testo giusta l’all. n. 25 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
-[^40]: Nuovo testo giusta l’all. 2 cifra II n. 55 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^41]: RS 235.11
-[^42]: Nuovo testo giusta l’all. 2 cifra II n. 26 dell’O dell’8 nov. 2023 sulla sicurezza delle informazioni, in vigore dal 1° gen. 2024 (RU 2023 735).
-[^43]: RS 128.1
-[^44]: Introdotto dall’all. 2 cifra II n. 55 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^45]: RS 510.625
-[^46]: RS 702
-[^47]: [RU 2000 1555; 2004 3367; 2005 3381; 2007 3399, 6719 all. n. 7; 2012 4707]
-[^48]: Le mod. possono essere consultate alla RU 2017 3459.
+[^34]: RS 431.012.1
+[^35]: Nuovo testo giusta la cifra I dell’O del 27 nov. 2024, in vigore dal 15 gen. 2025 (RU 2024 760).
+[^36]: Nuovo testo giusta la cifra I dell’O del 27 nov. 2024, in vigore dal 15 gen. 2025 (RU 2024 760).
+[^37]: Introdotto dal cifra I dell’O del 27 nov. 2024, in vigore dal 15 gen. 2025 (RU 2024 760).
+[^38]: Introdotto dal cifra I dell’O del 27 nov. 2024, in vigore dal 15 gen. 2025 (RU 2024 760).
+[^39]: Introdotto dal cifra I dell’O del 27 nov. 2024, in vigore dal 15 gen. 2025 (RU 2024 760).
+[^40]: Nuovo testo giusta la cifra I dell’O del 27 nov. 2024, in vigore dal 1°15 gen. 2025 (RU 2024 760).
+[^41]: RS 431.09
+[^42]: Nuovo testo giusta l’all. n. 25 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
+[^43]: Nuovo testo giusta l’all. 2 cifra II n. 55 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^44]: RS 235.11
+[^45]: Nuovo testo giusta l’all. 2 cifra II n. 26 dell’O dell’8 nov. 2023 sulla sicurezza delle informazioni, in vigore dal 1° gen. 2024 (RU 2023 735).
+[^46]: RS 128.1
+[^47]: Introdotto dall’all. 2 cifra II n. 55 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^48]: RS 510.625
+[^49]: RS 702
+[^50]: [RU 2000 1555; 2004 3367; 2005 3381; 2007 3399, 6719 all. n. 7; 2012 4707]
+[^51]: Le mod. possono essere consultate alla RU 2017 3459.
