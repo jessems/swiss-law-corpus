@@ -5,69 +5,94 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/681"
 title: "Legge federale del 20 marzo 2009 sull'accesso alle professioni di trasportatore su strada (LPTS)"
 short: "LPTS"
 lang: "it"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/681/20160101/it/xml/fedlex-data-admin-ch-eli-cc-2009-681-20160101-it-xml-2.xml"
+version: "2025-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/681/20250501/it/xml/fedlex-data-admin-ch-eli-cc-2009-681-20250501-it-xml-1.xml"
 format: "akn"
 ---
 
 744.10
 
-Legge federale<br>sull’accesso alle professioni di trasportatore su strada
+Legge federale <br>concernente i trasportatori su strada
 
-(LPTS)
+(LTrS)[^1]
 
-del 20 marzo 2009[^1] (Stato 1° gennaio 2016)
+del 20 marzo 2009[^2] (Stato 1° maggio 2025)
 
 L’Assemblea federale della Confederazione Svizzera,
 
-visti gli articoli 63 capoverso 1, 92 e 95 capoverso 1 della Costituzione federale[^2]; <br>visti il messaggio del Consiglio federale del 23 febbraio 2005[^3] <br>e il messaggio aggiuntivo del 9 marzo 2007[^4],
+visti gli articoli 63 capoverso 1, 92 e 95 capoverso 1 della Costituzione federale[^3]; <br>visti il messaggio del Consiglio federale del 23 febbraio 2005[^4] <br>e il messaggio aggiuntivo del 9 marzo 2007[^5],
 
 decreta:
 
-# Sezione 1: Campo di applicazione
+# Sezione 1: Disposizioni generali[^6]
 
-###### Art. 1
+###### Art. 1 Oggetto e diritto applicabile[^7]
 
-<sup>1</sup> La presente legge disciplina l’accesso alle professioni di trasportatore di viaggiatori su strada e di trasportatore di merci su strada.
+<sup>1</sup> La presente legge disciplina l’autorizzazione all’esercizio dell’attività di trasportatore di viaggiatori su strada o di trasportatore di merci su strada.[^8]
 
-<sup>2</sup> È fatto salvo il diritto di trasportare regolarmente viaggiatori conferito in virtù degli articoli 6–8 della legge del 20 marzo 2009[^5] sul trasporto di viaggiatori.
+<sup>1bis</sup> Disciplina inoltre il conferimento di incarichi alle imprese di trasporto di merci su strada.[^9]
 
-# Sezione 2: Accesso alle professioni di trasportatore su strada
+<sup>2</sup> È fatto salvo il diritto di trasportare regolarmente viaggiatori conferito in virtù degli articoli 6–8 della legge del 20 marzo 2009[^10] sul trasporto di viaggiatori.
 
-###### Art. 2 Definizioni
+###### Art. 2[^11] Definizioni
 
 Ai sensi della presente legge si intende per:
 
-- a. *professione di* *trasportatore di viaggiatori su strada:* professione esercitata mediante un’impresa i cui servizi siano offerti al pubblico o a talune categorie di utenti e che effettua a titolo professionale il trasporto di viaggiatori con autoveicoli atti e destinati, per costruzione ed attrezzatura, al trasporto di più di otto persone, non compreso l’autista; il trasporto di viaggiatori con autoveicoli esclusivamente per fini non professionali e il trasporto di propri impiegati da parte di un’impresa non occupata nel settore dei trasporti non rappresentano un’attività ai sensi della presente definizione;
-- b.[^6] *professione di trasportatore di merci su strada:*professione esercitata mediante un’impresa che trasporta merci a titolo professionale per mezzo di autocarri, autoarticolati o combinazioni di veicoli il cui peso totale supera 3,5 tonnellate secondo la licenza di circolazione;
-- c. *autoveicolo:* qualsiasi veicolo ai sensi dell’articolo 7 capoverso 1 della legge federale del 19 dicembre 1958[^7] sulla circolazione stradale;
-- d.[^8] *gestore dei trasporti:* la persona fisica che dirige effettivamente e continuativamente le attività di trasporto di un’impresa di trasporto su strada.
+- a. *autoveicolo:* qualsiasi veicolo ai sensi dell’articolo 7 capoverso 1 della legge federale del 19 dicembre 1958[^12] sulla circolazione stradale;
+- b. *trasporto professionale:* qualsiasi trasporto di viaggiatori o di merci per il quale un’impresa di trasporto su strada ottiene una controprestazione economica;
+- c. *gestore dei trasporti:* la persona fisica che dirige effettivamente e continuativamente le attività di trasporto di un’impresa di trasporto su strada.
+
+# Sezione 2:[^13] Autorizzazione all’esercizio dell’attività di trasportatore su strada[^14]
 
 ###### Art. 3 Autorizzazione
 
-<sup>1</sup> L’esercizio delle professioni di trasportatore di viaggiatori su strada e di trasportatore di merci su strada sottostà ad autorizzazione.
+<sup>1</sup> L’esercizio dell’attività di trasportatore su strada sottostà ad autorizzazione.[^15]
 
-<sup>2</sup> L’autorizzazione è rilasciata dall’Ufficio federale dei trasporti (UFT).
+<sup>1bis</sup>
+
+L’autorizzazione è necessaria per le imprese di trasporto su strada che effettuano il trasporto professionale di:
+
+- a. viaggiatori, con autoveicoli atti e destinati, per costruzione e attrezzatura, al trasporto di più di otto persone, escluso l’autista, e offrono tale servizio al pubblico o a talune categorie di utenti;
+- b. merci, con autofurgoni, autocarri, autoarticolati o combinazioni di veicoli il cui peso totale secondo la licenza di circolazione supera 2,5 tonnellate.[^16]
+
+<sup>1ter</sup>
+
+L’autorizzazione non è necessaria per le imprese che:
+
+- a. effettuano con autoveicoli il trasporto esclusivo di propri impiegati;
+- b. effettuano il trasporto di merci destinate esclusivamente alla fornitura di prestazioni che esulano dal trasporto in senso stretto;
+- c. effettuano il trasporto professionale di merci esclusivamente con autofurgoni e combinazioni di veicoli il cui peso totale secondo la licenza di circolazione supera 2,5 tonnellate, ma non eccede 3,5 tonnellate, e che impiegano questi veicoli esclusivamente per il trasporto di merci in Svizzera;
+- d. impiegano esclusivamente veicoli la cui velocità massima autorizzata è di 40 km/h.[^17]
+
+<sup>2</sup> L’autorizzazione è rilasciata dall’Ufficio federale dei trasporti (UFT). Ha durata quinquennale; è personale e non trasferibile.[^18]
 
 <sup>3</sup> Ogni veicolo dell’impresa deve essere munito di una copia autenticata dell’autorizzazione.
 
-<sup>4</sup> Il Consiglio federale può prevedere deroghe all’obbligo d’autorizzazione. A tal fine tiene conto in particolare delle disposizioni dell’Accordo del 21 giugno 1999[^9] fra la Confederazione Svizzera e la Comunità europea sul trasporto di merci e di passeggeri su strada e per ferrovia (Accordo sui trasporti terrestri).[^10]
+<sup>4</sup> Il Consiglio federale può prevedere deroghe all’obbligo d’autorizzazione. A tal fine tiene conto in particolare delle disposizioni dell’Accordo del 21 giugno 1999[^19] fra la Confederazione Svizzera e la Comunità europea sul trasporto di merci e di passeggeri su strada e per ferrovia (Accordo sui trasporti terrestri).[^20]
 
-###### Art. 3a[^11] Trasporto internazionale di viaggiatori e di merci
-
-<sup>1</sup> Il Consiglio federale può concludere con Stati terzi, al di fuori del campo d’applicazione dell’Accordo sui trasporti terrestri[^12], convenzioni sul trasporto internazionale a titolo professionale di viaggiatori e di merci, ad eccezione del cabotaggio all’interno della Svizzera.
-
-<sup>2</sup> In tali convenzioni il Consiglio federale può stabilire le condizioni definite nella presente legge alle quali le imprese estere di trasporto su strada possono derogare.
-
-###### Art. 4[^13] Condizioni
+###### Art. 3a[^21] Trasporto internazionale di viaggiatori e di merci
 
 <sup>1</sup>
 
-Per ottenere l’autorizzazione a esercitare la professione di trasportatore su strada, il richiedente deve adempiere le condizioni seguenti:
+Il Consiglio federale può, al di fuori del campo d’applicazione dell’Accordo sui trasporti terrestri[^22] e ad eccezione del cabotaggio all’interno della Svizzera:
+
+- a. concludere accordi con Stati terzi sul trasporto professionale internazionale di viaggiatori e di merci;
+- b. decidere, in virtù del Protocollo del 17 ottobre 1953[^23] concernente la Conferenza europea dei Ministri dei trasporti, la partecipazione della Svizzera al sistema multilaterale del trasporto internazionale di merci su strada.
+
+<sup>2</sup> In tali accordi e nella decisione il Consiglio federale può stabilire le condizioni definite nella presente legge alle quali le imprese estere di trasporto su strada possono derogare.
+
+<sup>3</sup> Può approvare modifiche degli allegati 1, 3 e 4 dell’Accordo sui trasporti terrestri per tener conto dell’evoluzione della legislazione dell’Unione europea (UE) in materia di autorizzazione all’esercizio dell’attività di trasportatore di viaggiatori su strada o di trasportatore di merci su strada e per assicurarne l’attuazione equivalente in Svizzera.
+
+###### Art. 4[^24] Condizioni
+
+<sup>1</sup>
+
+Per ottenere l’autorizzazione all’esercizio dell’attività di trasportatore su strada, il richiedente deve adempiere le condizioni seguenti:[^25]
 
 - a. affidabilità (art. 5);
-- b. capacità finanziaria (art. 6); e
-- c. capacità professionale (art. 7).
+- b. capacità finanziaria (art. 6);
+- c. capacità professionale (art. 7); e
+- d.[^26] sede effettiva e stabile in Svizzera.
 
 <sup>2</sup>
 
@@ -95,19 +120,19 @@ Si ritiene affidabile una persona che, negli ultimi dieci anni:
   - 2. alle disposizioni sulla sicurezza della circolazione stradale,
   - 3. alle disposizioni sulla costruzione e l’equipaggiamento dei veicoli stradali, in particolare quelle sul peso e le dimensioni degli stessi.
 
-<sup>2</sup> Inoltre, non devono sussistere altri motivi per cui la sua affidabilità possa essere messa in dubbio.
+<sup>2</sup> Inoltre, non devono sussistere altri motivi che facciano dubitare seriamente della sua affidabilità.[^27]
 
-<sup>3</sup> Il Consiglio federale può precisare i requisiti relativi all’affidabilità. A tal fine tiene conto del diritto europeo in materia di trasporti di viaggiatori e di merci.[^14]
+<sup>3</sup> Il Consiglio federale può precisare i requisiti relativi all’affidabilità. A tal fine tiene conto del diritto europeo in materia di trasporti di viaggiatori e di merci.[^28]
 
 ###### Art. 6 Capacità finanziaria
 
-<sup>1</sup> La capacità finanziaria di un’impresa è garantita quando sommando il capitale proprio e le riserve si ottiene un importo determinato. Per il calcolo di questo importo è determinante il numero di veicoli.
+<sup>1</sup> La capacità finanziaria di un’impresa è garantita quando sommando il capitale proprio e le riserve si ottiene un importo determinato. Per il calcolo di questo importo sono determinanti il numero di veicoli e il peso totale di ciascuno secondo la licenza di circolazione*.*[^29]
 
 <sup>2</sup> Il Consiglio federale determina gli importi di base.
 
 ###### Art. 7 Capacità professionale
 
-<sup>1</sup> Per soddisfare la condizione della capacità professionale, il gestore dei trasporti deve superare un esame concernente le conoscenze richieste per lo svolgimento dell’attività; chi supera l’esame ottiene un attestato di capacità.[^15]
+<sup>1</sup> Per soddisfare la condizione della capacità professionale, il gestore dei trasporti deve superare un esame concernente le conoscenze richieste per lo svolgimento dell’attività; chi supera l’esame ottiene un attestato di capacità.[^30]
 
 <sup>2</sup> Il Consiglio federale designa l’autorità incaricata dell’organizzazione dell’esame e ne stabilisce le materie. Può affidare l’organizzazione ad associazioni professionali o enti analoghi, sotto la sorveglianza dell’ufficio federale responsabile della formazione professionale.
 
@@ -115,7 +140,7 @@ Si ritiene affidabile una persona che, negli ultimi dieci anni:
 
 <sup>4</sup> L’ufficio federale responsabile della formazione professionale determina gli attestati di capacità e i diplomi che dispensano i titolari dall’esame in determinate materie. La dispensa riguarda le materie coperte dall’attestato di capacità o dal diploma.
 
-<sup>5</sup> …[^16]
+<sup>5</sup> …[^31]
 
 <sup>6</sup> Le persone che hanno superato con successo un esame professionale o un esame professionale superiore nel settore della circolazione stradale sono dispensate dall’esame.
 
@@ -123,41 +148,39 @@ Si ritiene affidabile una persona che, negli ultimi dieci anni:
 
 <sup>1</sup> L’UFT esamina regolarmente, ma almeno ogni cinque anni, se le singole imprese di trasporto su strada adempiono ancora le condizioni dell’autorizzazione.
 
-<sup>1bis</sup> Se in base a indizi concreti vi è da ritenere che le condizioni d’autorizzazione non sono più adempite, l’UFT ne informa l’impresa di trasporto su strada e le impartisce un termine per fornire la prova dell’adempimento delle condizioni. Se non fornisce tale prova, l’impresa deve ripristinare entro sei mesi uno stato conforme alle prescrizioni. L’UFT può prolungare tale termine di al massimo tre mesi se il gestore dei trasporti deve essere sostituito per decesso o malattia.[^17]
+<sup>1bis</sup> Se in base a indizi concreti vi è da ritenere che le condizioni d’autorizzazione non sono più adempite, l’UFT ne informa l’impresa di trasporto su strada e le impartisce un termine per fornire la prova dell’adempimento delle condizioni. Se non fornisce tale prova, l’impresa deve ripristinare entro sei mesi uno stato conforme alle prescrizioni. L’UFT può prolungare tale termine di al massimo tre mesi se il gestore dei trasporti deve essere sostituito per decesso o malattia.[^32]
 
-<sup>2</sup> L’UFT ritira o revoca l’autorizzazione senza indennità se una delle condizioni non è più adempita o se l’impresa o la sua direzione ha violato più volte o gravemente le disposizioni sulla circolazione stradale.
+<sup>2</sup> L’UFT ritira o revoca l’autorizzazione senza indennità se una delle condizioni non è più adempiuta o se l’impresa ha violato più volte o gravemente le disposizioni sulla circolazione stradale.[^33]
 
-###### Art. 9[^18] Registro delle imprese di trasporto su strada
+###### Art. 8a[^34] Conferimento di incarichi a imprese di trasporto di merci su strada
 
-<sup>1</sup> L’UFT tiene un registro delle imprese di trasporto di viaggiatori su strada e delle imprese di trasporto di merci su strada.
+Un’impresa non può conferire a un’impresa di trasporto di merci su strada un incarico di trasporto professionale di merci la cui esecuzione violi:
+
+- a. le disposizioni sul requisito di un’autorizzazione all’esercizio dell’attività o di un attestato di conducente secondo la presente legge, l’Accordo sui trasporti terrestri[^35], le prescrizioni emanate sulla base di quest’ultimo o il capitolo II del regolamento (CE) n. 1072/2009[^36]; o
+- b. le prescrizioni sul cabotaggio dell’Accordo sui trasporti terrestri o del capitolo III del regolamento (UE) n. 1072/2009.
+
+###### Art. 9[^37] Registro delle imprese di trasporto su strada
+
+<sup>1</sup> L’UFT tiene un registro delle imprese di trasporto su strada al fine di valutarne l’affidabilità e di verificare il rispetto delle prescrizioni determinanti per l’autorizzazione all’esercizio dell’attività. Il registro si articola in una parte accessibile al pubblico e una parte non accessibile.
 
 <sup>2</sup>
 
-Il registro indica:
+La parte del registro accessibile al pubblico contiene le informazioni seguenti:
 
 - a. il nome e la sede dell’impresa;
 - b. il tipo di autorizzazione;
 - c. il nome del gestore dei trasporti;
 - d. il numero di veicoli.
 
-<sup>3</sup> Il registro è accessibile al pubblico.
+<sup>3</sup>
 
-###### Art. 9a[^19] Registro per la valutazione dell’affidabilità dei gestori dei trasporti
+La parte del registro non accessibile al pubblico contiene le informazioni seguenti:
 
-<sup>1</sup> L’UFT tiene un registro per la valutazione dell’affidabilità dei gestori dei trasporti.
-
-<sup>2</sup>
-
-Nel registro l’UFT tratta i dati seguenti:
-
-- a. dati necessari all’identificazione della persona interessata;
-- b. condanne per reati secondo l’articolo 5 capoverso 1;
-- c. misure amministrative per reati secondo l’articolo 5 capoverso 1;
-- d. motivi per cui l’affidabilità possa essere messa in dubbio secondo l’articolo 5 capoverso 2;
-- e. constatazioni fatte nel quadro di un esame secondo l’articolo 8 capoverso 1 secondo cui la persona non soddisfa più i requisiti relativi all’affidabilità;
-- f. ritiro o revoca dell’autorizzazione dell’impresa di trasporto su strada interessata.
-
-<sup>3</sup> L’UFT comunica i dati di cui al capoverso 2 lettere a, e ed f, su richiesta e in conformità degli accordi applicabili, alle autorità degli Stati membri dell’UE e di Stati terzi competenti per l’accesso alle professioni di trasportatore su strada. Può rendere tali dati accessibili mediante procedura di richiamo.
+- a. i dati necessari all’identificazione delle persone che devono adempiere la condizione dell’affidabilità;
+- b. i dati concernenti perseguimenti e sanzioni amministrativi e penali per reati secondo l’articolo 5 capoverso 1 lettera a o b;
+- c. i motivi che fanno dubitare seriamente dell’affidabilità;
+- d. la constatazione, nel quadro dell’esame di cui all’articolo 8 capoverso 1, che la persona non adempie più la condizione dell’affidabilità;
+- e. il ritiro o la revoca dell’autorizzazione.
 
 <sup>4</sup> L’UFT distrugge i dati dopo dieci anni.
 
@@ -165,12 +188,21 @@ Nel registro l’UFT tratta i dati seguenti:
 
 Il Consiglio federale disciplina in particolare:
 
-- a. le modalità dell’accesso mediante procedura di richiamo;
-- b. l’esercizio del diritto d’accesso e di rettifica della persona interessata;
-- c. le esigenze in materia di sicurezza dei dati;
-- d. i termini per la cancellazione e la distruzione dei dati.
+- a. l’esercizio del diritto d’accesso ai dati e di rettifica degli stessi da parte della persona interessata;
+- b. le esigenze in materia di sicurezza dei dati;
+- c. i dettagli riguardanti la cancellazione e la distruzione dei dati.
 
-<sup>6</sup> Il Consiglio federale può concludere trattati internazionali concernenti la comunicazione dei dati secondo il capoverso 3.
+###### Art. 9a[^38] Assistenza amministrativa reciproca e scambio di informazioni
+
+<sup>1</sup> Nel quadro dell’assistenza amministrativa reciproca l’UFT informa, su richiesta, le autorità competenti degli Stati membri dell’UE e di Stati terzi se un’impresa di trasporto su strada adempie la condizione riguardante la sede effettiva e stabile in Svizzera.
+
+<sup>2</sup> Lo scambio di informazioni con gli Stati membri dell’UE sui dati di cui all’articolo 9 capoversi 2 e 3 lettere a, d ed e ha luogo mediante il sistema di informazione previsto nel regolamento di esecuzione (UE) 2016/480[^39].
+
+<sup>3</sup> Il Consiglio federale può concludere trattati internazionali concernenti l’accesso a sistemi di informazione per la cooperazione amministrativa transfrontaliera. Disciplina i dettagli quali le competenze in materia di coordinamento nazionale e i diritti di accesso.
+
+<sup>4</sup> Su richiesta di Stati terzi, l’UFT comunica i dati di cui all’articolo 9 capoversi 2 e 3 lettere a, d ed e in conformità degli accordi applicabili nel singolo caso. Può rendere tali dati accessibili mediante procedura di richiamo.
+
+<sup>5</sup> Il Consiglio federale può concludere trattati internazionali concernenti la comunicazione dei dati di cui al capoverso 4. Disciplina le modalità dell’accesso mediante procedura di richiamo.
 
 ###### Art. 10 Procedura di ricorso
 
@@ -178,13 +210,15 @@ La procedura di ricorso è retta dalle disposizioni sulla giurisdizione amminist
 
 # Sezione 3: Disposizioni penali
 
-###### Art. 11[^20] Contravvenzioni
+###### Art. 11[^40] Contravvenzioni
 
-<sup>1</sup> È punito con la multa fino a 100 000 franchi chiunque intenzionalmente esercita senza autorizzazione la professione di trasportatore di viaggiatori su strada o di trasportatore di merci su strada.
+<sup>1</sup> È punito con la multa fino a 100 000 franchi chiunque intenzionalmente esercita senza autorizzazione l’attività di trasportatore di viaggiatori su strada o di trasportatore di merci su strada.[^41]
 
 <sup>2</sup> Se l’autore ha agito per negligenza, la pena è della multa fino a 50 000 franchi.
 
 <sup>3</sup> È punito con la multa chiunque, intenzionalmente o per negligenza, contravviene all’autorizzazione.
+
+<sup>3bis</sup> È punito con la multa chiunque, intenzionalmente o per negligenza, viola il divieto di cui all’articolo 8*a*.[^42]
 
 <sup>4</sup> Il Consiglio federale può dichiarare punibili le violazioni delle disposizioni d’esecuzione.
 
@@ -192,55 +226,68 @@ La procedura di ricorso è retta dalle disposizioni sulla giurisdizione amminist
 
 <sup>1</sup> Il perseguimento e il giudizio delle infrazioni alle disposizioni dell’articolo 11 competono all’UFT.
 
-<sup>2</sup> La procedura è retta dalla legge federale del 22 marzo 1974[^21] sul diritto penale amministrativo.
+<sup>2</sup> La procedura è retta dalla legge federale del 22 marzo 1974[^43] sul diritto penale amministrativo.
 
-# Sezione 4: Disposizioni finali[^22]
+# Sezione 4: Disposizioni finali[^44]
 
-###### Art. 12a[^23] Disposizioni transitorie della modifica del 26 settembre 2014
+###### Art. 12a[^45] Disposizione transitoria della modifica del 14 giugno 2024
 
-<sup>1</sup> Le autorizzazioni esistenti all’entrata in vigore della modifica del 26 settembre 2014 rimangono valide secondo il diritto anteriore, sempre che non siano ritirate o revocate secondo il nuovo diritto.
+<sup>1</sup> Le autorizzazioni esistenti all’entrata in vigore della modifica del 14 giugno 2024 rimangono valide secondo il diritto anteriore, sempre che non siano ritirate o revocate secondo il nuovo diritto.
 
-<sup>2</sup>
+<sup>2</sup> Le imprese di trasporto su strada di cui all’articolo 3 capoverso 1<sup>bis</sup> lettera b in possesso di un’autorizzazione rilasciata secondo il diritto anteriore ottengono, per i veicoli il cui peso totale secondo la licenza di circolazione supera 2,5 tonnellate ma non eccede 3,5 tonnellate, una nuova autorizzazione per la durata di validità residua dell’autorizzazione esistente.
 
-Dopo l’entrata in vigore della presente modifica, sono considerate gestori dei trasporti le persone fisiche che:
+<sup>3</sup> Fino all’entrata in vigore degli accordi necessari per lo scambio di informazioni di cui all’articolo 9*a* capoverso 2 l’UFT comunica i dati alle autorità competenti degli Stati membri dell’UE su richiesta. Può rendere tali dati accessibili mediante procedura di richiamo.
 
-- a. esercitano la professione di trasportatore su strada e adempiono le condizioni di cui all’articolo 4 capoverso 1 del diritto anteriore[^24];
-- b. esercitano una funzione direttiva in un’impresa di trasporto su strada e adempiono le condizioni di cui all’articolo 4 capoverso 2 del diritto anteriore[^25].
-
-<sup>3</sup> Le imprese di trasporto su strada il cui gestore dei trasporti non adempie le condizioni di cui all’articolo 4 capoverso 2 devono notificare all’UFT, entro un anno dall’entrata in vigore della presente modifica, una persona che adempie tali condizioni.
-
-<sup>4</sup> Per il trasporto di merci con veicoli con un peso totale tra 3,5 e 6 tonnellate, per due anni dall’entrata in vigore della presente modifica non è necessaria l’autorizzazione.
-
-###### Art. 13 Esecuzione[^26]
+###### Art. 13 Esecuzione[^46]
 
 Il Consiglio federale emana le disposizioni esecutive.
 
-Data dell’entrata in vigore: 1° gennaio 2010[^27]
+Data dell’entrata in vigore: 1° gennaio 2010[^47]
 
-[^1]: All. 2 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2 (RU 2009 5597).
-[^2]: RS 101
-[^3]: FF 2005 2183
-[^4]: FF 2007 2457
-[^5]: RS 745.1
-[^6]: Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3191; FF 2013 6175).
-[^7]: RS 741.01
-[^8]: Introdotta dal n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3191; FF 2013 6175).
-[^9]: RS 0.740.72
-[^10]: Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3191; FF 2013 6175).
-[^11]: Introdotto dal n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3191; FF 2013 6175).
-[^12]: RS 0.740.72
-[^13]: Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3191; FF 2013 6175).
-[^14]: Introdotto dal n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3191; FF 2013 6175).
-[^15]: Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3191; FF 2013 6175).
-[^16]: Abrogato dal n. I della LF del 26 set. 2014, con effetto dal 1° gen. 2016 (RU 2015 3191; FF 2013 6175).
-[^17]: Introdotto dal n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3191; FF 2013 6175).
-[^18]: Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3191; FF 2013 6175).
-[^19]: Introdotto dal n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3191; FF 2013 6175).
-[^20]: Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3191; FF 2013 6175).
-[^21]: RS 313.0
-[^22]: Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3191; FF 2013 6175).
-[^23]: Introdotto dal n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3191; FF 2013 6175).
-[^24]: RU 2009 5651
-[^25]: RU 2009 5651
-[^26]: Introdotta dal n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3191; FF 2013 6175).
-[^27]: DCF del 4 nov. 2009 (RU 2009 5629).
+[^1]: Nuovo testo giusta la cifra I della LF del 14 giu. 2024, in vigore dal 1° mag. 2025 (RU 2025 174; FF 2023 1290).
+[^2]: All. 2 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2 (RU 2009 5597).
+[^3]: RS 101
+[^4]: FF 2005 2183
+[^5]: FF 2007 2457
+[^6]: Nuovo testo giusta la cifra I della LF del 14 giu. 2024, in vigore dal 1° mag. 2025 (RU 2025 174; FF 2023 1290).
+[^7]: Introdotto dalla cifra I della LF del 14 giu. 2024, in vigore dal 1° mag. 2025 (RU 2025 174; FF 2023 1290).
+[^8]: Nuovo testo giusta la cifra I della LF del 14 giu. 2024, in vigore dal 1° mag. 2025 (RU 2025 174; FF 2023 1290).
+[^9]: Introdotto dalla cifra I della LF del 14 giu. 2024, in vigore dal 1° mag. 2025 (RU 2025 174; FF 2023 1290).
+[^10]: RS 745.1
+[^11]: Nuovo testo giusta la cifra I della LF del 14 giu. 2024, in vigore dal 1° mag. 2025 (RU 2025 174; FF 2023 1290).
+[^12]: RS 741.01
+[^13]: Originaria avanti art. 2.
+[^14]: Nuovo testo giusta la cifra I della LF del 14 giu. 2024, in vigore dal 1° mag. 2025 (RU 2025 174; FF 2023 1290).
+[^15]: Nuovo testo giusta la cifra I della LF del 14 giu. 2024, in vigore dal 1° mag. 2025 (RU 2025 174; FF 2023 1290).
+[^16]: Introdotto dalla cifra I della LF del 14 giu. 2024, in vigore dal 1° mag. 2025 (RU 2025 174; FF 2023 1290).
+[^17]: Introdotto dalla cifra I della LF del 14 giu. 2024, in vigore dal 1° mag. 2025 (RU 2025 174; FF 2023 1290).
+[^18]: Per. introdotto dalla cifra I della LF del 14 giu. 2024, in vigore dal 1° mag. 2025 (RU 2025 174; FF 2023 1290).
+[^19]: RS 0.740.72
+[^20]: Nuovo testo giusta la cifra I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3191; FF 2013 6175).
+[^21]: Introdotto dalla cifra I della LF del 26 set. 2014 (RU 2015 3191; FF 2013 6175). Nuovo testo giusta la cifra I della LF del 14 giu. 2024, in vigore dal 1° mag. 2025 (RU 2025 174; FF 2023 1290).
+[^22]: RS 0.740.72
+[^23]: RS 0.740.1
+[^24]: Nuovo testo giusta la cifra I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3191; FF 2013 6175).
+[^25]: Nuovo testo giusta la cifra I della LF del 14 giu. 2024, in vigore dal 1° mag. 2025 (RU 2025 174; FF 2023 1290).
+[^26]: Introdotta dalla cifra I della LF del 14 giu. 2024, in vigore dal 1° mag. 2025 (RU 2025 174; FF 2023 1290).
+[^27]: Nuovo testo giusta la cifra I della LF del 14 giu. 2024, in vigore dal 1° mag. 2025 (RU 2025 174; FF 2023 1290).
+[^28]: Introdotto dalla cifra I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3191; FF 2013 6175).
+[^29]: Nuovo testo del per. giusta la cifra I della LF del 14 giu. 2024, in vigore dal 1° mag. 2025 (RU 2025 174; FF 2023 1290).
+[^30]: Nuovo testo giusta la cifra I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3191; FF 2013 6175).
+[^31]: Abrogato dalla cifra I della LF del 26 set. 2014, con effetto dal 1° gen. 2016 (RU 2015 3191; FF 2013 6175).
+[^32]: Introdotto dalla cifra I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3191; FF 2013 6175).
+[^33]: Nuovo testo giusta la cifra I della LF del 14 giu. 2024, in vigore dal 1° mag. 2025 (RU 2025 174; FF 2023 1290).
+[^34]: Introdotto dalla cifra I della LF del 14 giu. 2024, in vigore dal 1° mag. 2025 (RU 2025 174; FF 2023 1290).
+[^35]: RS 0.740.72
+[^36]: Regolamento (CE) n. 1072/2009 del Parlamento europeo e del Consiglio, del 21 ottobre 2009, che fissa norme comuni per l’accesso al mercato internazionale del trasporto di merci su strada, GU L 300 del 14.11.2009, pag. 72; modificato da ultimo dal regolamento (UE) 2020/1055, GU L 249 del 31.7.2020, pag. 17.
+[^37]: Nuovo testo giusta la cifra I della LF del 14 giu. 2024, in vigore dal 1° mag. 2025 (RU 2025 174; FF 2023 1290).
+[^38]: Introdotto dalla cifra I della LF del 26 set. 2014 (RU 2015 3191; FF 2013 6175). Nuovo testo giusta la cifra I della LF del 14 giu. 2024, in vigore dal 1° mag. 2025 (RU 2025 174; FF 2023 1290).
+[^39]: Regolamento di esecuzione (UE) 2016/480 della Commissione, del 1° aprile 2016, che stabilisce norme comuni sull’interconnessione dei registri elettronici nazionali delle imprese di trasporto su strada e che abroga il regolamento (UE) n. 1213/2010, GU L 87 del 2.4.2016, pag. 4; modificato da ultimo dal regolamento di esecuzione (UE) 2017/1440, GU L 206 del 9.8.2017, pag. 3.
+[^40]: Nuovo testo giusta la cifra I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3191; FF 2013 6175).
+[^41]: Nuovo testo giusta la cifra I della LF del 14 giu. 2024, in vigore dal 1° mag. 2025 (RU 2025 174; FF 2023 1290).
+[^42]: Introdotto dalla cifra I della LF del 14 giu. 2024, in vigore dal 1° mag. 2025 (RU 2025 174; FF 2023 1290).
+[^43]: RS 313.0
+[^44]: Nuovo testo giusta la cifra I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3191; FF 2013 6175).
+[^45]: Introdotto dalla cifra I della LF del 26 set. 2014 (RU 2015 3191; FF 2013 6175). Nuovo testo giusta la cifra I della LF del 14 giu. 2024, in vigore dal 1° mag. 2025 (RU 2025 174; FF 2023 1290).
+[^46]: Introdotta dalla cifra I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3191; FF 2013 6175).
+[^47]: DCF del 4 nov. 2009 (RU 2009 5629).
