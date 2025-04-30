@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "166.101"
 title: "Règlement d'exécution de la loi sur le notariat"
 lang: "fr"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/235035/fr"
+version: "2025-05-01"
+source: "https://www.lexfind.ch/tolv/252056/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11624"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Règlement
 d'exécution de la loi sur le notariat (RELN)1)
 
 Etat au
-1er janvier 2024
+1er mai 2025
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur le notariat (LN), du 26 août 19962);
@@ -63,7 +63,7 @@ particulières au sens de l'article 727b du code des obligations6).
 
 1)
 
-Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1er janvier 2011
+Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 er janvier 2011
 FO 1997 No 99
 2) RSN 166.10
 3) La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
@@ -72,7 +72,7 @@ attributions et l'organisation des départements et de la chancellerie d'État, 
 départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
 immédiat.
 4) RSN 166.10
-5) Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1er janvier 2011
+5) Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 er janvier 2011
 6) RS 220
 
 1
@@ -248,7 +248,7 @@ Elle peut au besoin se réunir plus souvent.
 
 9)
 
-Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1er janvier 2011
+Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 er janvier 2011
 RSN 152.510
 11) Teneur selon A du 21 octobre 2015 (FO 2015 N° 42) avec effet au 19 octobre 2015
 (approbation par la Confédération en date du 30 décembre 2015)
@@ -332,8 +332,8 @@ Appréciation de
 l'examen
 12)
 
-Teneur selon A du 21 décembre 2022 (FO 2022 N° 51) avec effet au 1er janvier 2024
 Teneur selon A du 21 décembre 2022 (FO 2022 N° 51) avec effet au 1 er janvier 2024
+Teneur selon A du 21 décembre 2022 (FO 2022 N° 51) avec effet au 1er janvier 2024
 14) Teneur selon A du 21 décembre 2022 (FO 2022 N° 51) avec effet au 1 er janvier 2024
 13)
 
@@ -418,7 +418,7 @@ volonté et de sauvegarder équitablement les intérêts en cause;
 
 15)
 
-Teneur selon A du 21 décembre 2022 (FO 2022 N° 51) avec effet au 1er janvier 2024
+Teneur selon A du 21 décembre 2022 (FO 2022 N° 51) avec effet au 1 er janvier 2024
 
 5
 
@@ -492,10 +492,10 @@ minutaires.
 
 16)
 
-Abrogé par A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 er janvier 2011
+Abrogé par A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1er janvier 2011
 Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 er janvier 2011
-18) Teneur selon A du 21 décembre 2022 (FO 2022 N° 51) avec effet au 1er janvier 2023
-19) Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 er janvier 2011
+18) Teneur selon A du 21 décembre 2022 (FO 2022 N° 51) avec effet au 1 er janvier 2023
+19) Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1er janvier 2011
 17)
 
 6
@@ -586,8 +586,8 @@ Art. 36 Chaque minute est paginée.
 20)
 
 Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 er janvier 2011 et A du
-21 décembre 2022 (FO 2022 N° 51) avec effet au 1er janvier 2023
-21) Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 er janvier 2011
+21 décembre 2022 (FO 2022 N° 51) avec effet au 1 er janvier 2023
+21) Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1er janvier 2011
 
 7
 
@@ -766,10 +766,10 @@ Art. 4926)
 
 23)
 
-Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1er janvier 2011
-Introduit par A du 21 décembre 2022 (FO 2022 N° 51) avec effet au 1 er janvier 2023
+Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 er janvier 2011
+Introduit par A du 21 décembre 2022 (FO 2022 N° 51) avec effet au 1er janvier 2023
 25) Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 er janvier 2011
-26) Abrogé par A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1er janvier 2011
+26) Abrogé par A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 er janvier 2011
 24)
 
 9
@@ -857,7 +857,7 @@ L'acte comprend au moins:
 
 10
 
-Introduit par A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 er janvier 2011
+Introduit par A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1er janvier 2011
 Abrogé par A du 21 décembre 2022 (FO 2022 N° 51) avec effet au 1 er janvier 2023
 
 166.101
@@ -917,6 +917,29 @@ b) verbalisation
 Art. 62 Le notaire ajoute à la déclaration du comparant une attestation
 constatant que celui-ci a signé la déclaration et l'a confirmée par serment.
 
+Section 7 : Procès-verbaux d’assemblées
+Assemblée
+multisite ou
+virtuelle
+
+Art. 62a29) 1Le notaire est réputé avoir assisté à l’assemblée tenue sous forme
+électronique qui lui a été retransmise en direct.
+Le notaire présent sur l’un des lieux de l’assemblée est réputé avoir assisté à
+l’assemblée tenue simultanément en plusieurs lieux.
+2
+
+3
+
+Le procès-verbal mentionne que les conditions de recours aux médias
+électroniques sont remplies et que l’assemblée s’est déroulée conformément
+aux prescriptions.
+29)
+
+Introduit par A du 31 mars 2025 (FO 2025 N° 14) avec effet au 1 er mai 2025
+
+11
+
+166.101
 CHAPITRE 4
 Archives notariales et mesures conservatoires
 Section 1: Dispositions générales
@@ -928,10 +951,7 @@ l'Etat.
 
 Délai de dépôt
 
-11
-
-166.101
-Art. 6429) 1Lorsqu'un notaire est atteint par la limite d'âge, quitte le canton,
+Art. 6430) 1Lorsqu'un notaire est atteint par la limite d'âge, quitte le canton,
 renonce à la pratique du notariat ou revêt une fonction incompatible avec celleci, il dépose son sceau à la chancellerie.
 2
 
@@ -945,7 +965,7 @@ Mesures
 conservatoires
 a) principes
 
-Art. 6530) 1En cas de décès, d'interdiction, de faillite, de sursis concordataire,
+Art. 6531) 1En cas de décès, d'interdiction, de faillite, de sursis concordataire,
 de délivrance d'un acte de défaut de biens définitif, de retrait de brevet ou de
 suspension, le Tribunal civil met sous scellés les minutes, registres et pièces de
 l'étude et prend le sceau sous sa garde.
@@ -980,27 +1000,27 @@ Art. 68 La minute des actes à cause de mort est conservée dans le minutaire.
 
 Répertoire
 
-Art. 6931) 1Le notaire tient un répertoire alphabétique avec renvoi aux minutes
+Art. 6932) 1Le notaire tient un répertoire alphabétique avec renvoi aux minutes
 et aux minutaires concernés de tous les actes à cause de mort et actes
 similaires, au sens de la loi sur le traitement des actes à cause de mort et actes
-similaires (LACDM), du 2 novembre 201032), qu'il reçoit en la forme authentique.
-2Ce répertoire contient le nom, le prénom, la date de naissance et le domicile du
+similaires (LACDM), du 2 novembre 201033), qu'il reçoit en la forme authentique.
 
-testateur ou des parties à l'acte.
-Art. 70 à 7233)
-
-29)
+30)
 
 Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1er janvier 2011
 Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 er janvier 2011
-31) Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 er janvier 2011
-32) RSN 214.10
-33) Abrogés par A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 er janvier 2011
-30)
+32) Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 er janvier 2011
+33) RSN 214.10
+31)
 
 12
 
 166.101
+2Ce répertoire contient le nom, le prénom, la date de naissance et le domicile du
+
+testateur ou des parties à l'acte.
+Art. 70 à 7234)
+
 CHAPITRE 5
 Dispositions transitoires et finales
 Dispositions
@@ -1025,8 +1045,8 @@ l'entrée en vigueur du nouveau droit.
 
 Ce délai peut être exceptionnellement prolongé par le département en cas de
 force majeure.
-Art. 7534)
-Abrogation du droit Art. 76 Le règlement d'exécution de la loi sur le notariat, du 29 mai 197335), est
+Art. 7535)
+Abrogation du droit Art. 76 Le règlement d'exécution de la loi sur le notariat, du 29 mai 197336), est
 antérieur
 abrogé.
 Entrée en vigueur
@@ -1042,15 +1062,16 @@ Le présent règlement entre en vigueur le 1er janvier 1998.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-Disposition transitoire à la modification du 1er janvier 202336)
+Disposition transitoire à la modification du 1er janvier 202337)
 Le matériel actuel fourni par l’Etat aux notaires, à leurs frais, peut continuer à
 être remis et utilisé par les notaires jusqu’à épuisement du stock.
 
 34)
 
+Abrogés par A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1er janvier 2011
 Abrogé par A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 er janvier 2011
-RLN V 384
-36) FO 2022 N° 51
+36) RLN V 384
+37) FO 2022 N° 51
 35)
 
 13
@@ -1257,6 +1278,11 @@ b) verbalisation ...............................................................
 61
 61
 62
+
+Section 7: Procès-verbaux d’assemblées
+Assemblée multisite ou virtuelle ......................................................
+
+62a
 
 CHAPITRE 4
 Archives notariales et mesures conservatoires
