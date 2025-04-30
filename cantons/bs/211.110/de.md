@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "211.110"
 title: "Verordnung zum Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 lang: "de"
-version: "2024-07-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/211.110/versions/6300/show_as_json"
+version: "2025-05-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/211.110/versions/6585/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3023"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung zum Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
 
-Vom 9. Dezember 1911 (Stand 1. Juli 2024)
+Vom 9. Dezember 1911 (Stand 1. Mai 2025)
 
 Der Regierungsrat des Kantons Basel-Stadt
 
@@ -261,7 +261,7 @@ Vorbehalten bleibt § 9 des Gesetzes über die Verwaltungsgebühren vom 9. März
 - a) Minimal- und Maximalgebühr bei Promilleansätzen: Die Gebühr wird mindestens vom Steuerwert berechnet, wenn sie sich nach dem Wert oder Preis bestimmt. Die Minimalgebühr beträgt CHF 200. Die Gebühr für die Vornahme einer Eintragung oder einer Änderung beträgt höchstens CHF 50’000.
 - b) Aufrundung: Der Wert bzw. Preis eines Grundstückes oder einer Pfandsumme wird für die Gebührenberechnung auf volle Tausend aufgerundet.
 - c) Gesamthandsverhältnisse: Bei Gesamthandsverhältnissen ist der Wert der internen Beteiligung massgebend.
-- d) Zuschlag: Wenn eine Eintragung, Änderung oder Löschung auf mehr als einem Grundstück vorgenommen wird, so ist für jedes weitere Grundstück ein Zuschlag von mind. CHF 20 zu berechnen; der Zuschlag beträgt höchstens CHF 200.
+- d) \* Zuschlag: Wenn eine Eintragung, Änderung oder Löschung auf mehr als einem Grundstück vorgenommen wird, so ist für jedes weitere Grundstück ein Zuschlag von mind. CHF 20 zu berechnen; der Zuschlag beträgt höchstens CHF 200. Keine Zuschläge werden erhoben bei Promillegebühren.
 - e) Besonderer Arbeitsaufwand: Für in der Gebührenordnung nicht besonders aufgeführte Verrichtungen wird für jede aufgewendete Stunde eine Gebühr von CHF 100 bis CHF 200 zuzüglich allfälliger Sachkosten erhoben. Nach dem Zeitaufwand können auch Verrichtungen berechnet werden, welche besonders arbeitsaufwändig und daher in keinem angemessenen Verhältnis zur ordentlichen Gebühr stehen.
 - f) Anlegung oder Löschung eines Grundstücks: Anlegung einer Parzelle oder Eintragung eines Parzellenindexes: CHF 100. Löschung einer Parzelle: CHF 50.
 
@@ -298,10 +298,10 @@ Eintragung und Änderung: CHF 100. \*
 - b) Schriftliche Bescheinigung: eines Grundbucheintrages pro Grundstück CHF 20.
 - c) Visum: CHF 20.
 - d) Ausstellung eines Schuldbriefes: CHF 100.
-- e) Auszüge aus dem Grundbuch: beglaubigt: CHF 40 pro Parzelle; CHF 20 für jede zusätzlich erforderliche Parzelle; unbeglaubigt: CHF 20 pro Parzelle; CHF 10 für jede zusätzlich erforderliche Parzelle
+- e) \* Grundbuchauszüge: CHF 30 pro Parzelle. Auszüge zusätzlich erforderlicher Parzellen sind gebührenfrei.
 - f) \* ....
-- g) Fotokopien: CHF 2 pro Seite
-- h) Mündliche Auskünfte: CHF 5 pro Grundstück, Inhalt einer Dienstbarkeit und Adresse eines Eigentümers. Telefonische Auskünfte: CHF 2 bis CHF 5 pro Minute und Anruf. Abgabe von Eigentümeradressen: √Anzahl x CHF 10 zuzüglich einer Grundgebühr von CHF 20.
+- g) \* Fotokopien: CHF 10 Grundgebühr; bis 10 Seiten CHF 1 pro Seite, darüber CHF 0.50 pro Seite.
+- h) \* Abgabe von Adressen der Eigentümerinnen und Eigentümer: √Anzahl x CHF 10 zuzüglich einer Grundgebühr von CHF 20.
 - i) Die Kosten für Porti, Verpackung und andere Auslagen sind hinzuzurechnen.
 
 <sup>8</sup> 8. Gebührenermässigung und Gebührenerlass
@@ -354,7 +354,7 @@ Die Gebühr für die Aufbereitung von Standard-Planauszügen beträgt:
 
 - a) Format A4 und A3
 - b) Format A2 bis A0
-- c) Situationsgrundlagen für Baubegehren
+- c) \* …
 
 Für Spezialausgaben wird ein Zuschlag entsprechend dem Mehraufwand verrechnet.
 
@@ -377,11 +377,11 @@ Für die Beglaubigung von Auszügen aus dem Plan für das Grundbuch wird eine Ge
 - c) Löschen von Grenzen und Servitutlinien bzw. Servitutflächen
   -  für jede Linie bzw. Fläche
   -  …
-- d) \* Für das Anfertigen von Plänen für Parzellierungen wird eine Grundgebühr von CHF 600, für Servitut-, Allmendparzellen und Parzellenvereinigungspläne eine solche von CHF 300 verrechnet. Für die erschwerte Festlegung der Linien und Flächen sowie für Abklärungen erfolgt ein Zuschlag, der nach dem Zeitaufwand berechnet wird.
+- d) \* Für das Anfertigen von Plänen für Parzellierungen wird eine Grundgebühr von CHF 600, für Servitut- und Parzellenvereinigungspläne eine solche von CHF 300 verrechnet. Für die erschwerte Festlegung der Linien und Flächen sowie für Abklärungen erfolgt ein Zuschlag, der nach dem Zeitaufwand berechnet wird.
 - e) Eintragen bzw. Löschen der rechtsgültigen Linien und Flächen in der amtlichen Vermessung
   -  für die erste Linie bzw. Fläche
   -  für jede weitere Linie bzw. Fläche
-  -  Für das Eintragen rechtsgültiger Linien und Flächen aus privaten Servitutplänen sowie neuer Baurechtsparzellen ohne Plan wird eine Grundgebühr von CHF 150 verrechnet.
+  -  Für das Eintragen rechtsgültiger Linien und Flächen aus privaten Servitutplänen wird eine Grundgebühr von CHF 150 verrechnet.
 - f) Gebührenreduktion: Bei der Änderung von Grenzen und Servitutlinien zur Anpassung an bestehende Bauten oder Nutzungen sowie bei geringfügigen Flächen- oder Linienänderungen kann eine angemessene Reduktion der Gebühr gewährt werden. Bei Nichtvollziehbarkeit eines Mutations- oder Servitutplanes infolge öffentlich-rechtlicher Hindernisse können die vorstehenden Gebühren ebenfalls angemessen reduziert werden.
 
 <sup>4</sup> 4. Nachführungsvermessung von Neubauten und von Um- und Anbauten
@@ -584,6 +584,13 @@ KB 16.12.1911
 | 03.12.2019 | 01.01.2020 | § 52 Abs. 5, lit. a) | aufgehoben | KB 07.12.2019 |
 | 03.12.2019 | 01.01.2020 | § 52 Abs. 5, lit. b) | geändert | KB 07.12.2019 |
 | 04.06.2024 | 01.07.2024 | § 38 Abs. 1. II, lit. 1. | aufgehoben | KB 08.06.2024 |
+| 25.03.2025 | 01.05.2025 | § 51 Abs. 1, lit. d) | geändert | KB 26.04.2025 |
+| 25.03.2025 | 01.05.2025 | § 51 Abs. 7, lit. e) | geändert | KB 26.04.2025 |
+| 25.03.2025 | 01.05.2025 | § 51 Abs. 7, lit. g) | geändert | KB 26.04.2025 |
+| 25.03.2025 | 01.05.2025 | § 51 Abs. 7, lit. h) | geändert | KB 26.04.2025 |
+| 25.03.2025 | 01.05.2025 | § 52 Abs. 2, lit. c) | aufgehoben | KB 26.04.2025 |
+| 25.03.2025 | 01.05.2025 | § 52 Abs. 3, lit. d) | geändert | KB 26.04.2025 |
+| 25.03.2025 | 01.05.2025 | § 52 Abs. 3, lit. e), ec) | geändert | KB 26.04.2025 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -665,13 +672,17 @@ KB 16.12.1911
 | § 50 Abs. 2 | 09.12.2008 | 01.01.2009 | geändert | - |
 | § 50 Abs. 3 | 07.01.2003 | 19.01.2003 | geändert | - |
 | § 51 Abs. 1 | 07.01.2003 | 19.01.2003 | geändert | - |
+| § 51 Abs. 1, lit. d) | 25.03.2025 | 01.05.2025 | geändert | KB 26.04.2025 |
 | § 51 Abs. 2 | 07.01.2003 | 19.01.2003 | geändert | - |
 | § 51 Abs. 3 | 07.01.2003 | 19.01.2003 | geändert | - |
 | § 51 Abs. 4 | 07.01.2003 | 19.01.2003 | geändert | - |
 | § 51 Abs. 5 | 07.01.2003 | 19.01.2003 | geändert | - |
 | § 51 Abs. 6 | 07.01.2003 | 19.01.2003 | geändert | - |
 | § 51 Abs. 7 | 07.01.2003 | 19.01.2003 | geändert | - |
+| § 51 Abs. 7, lit. e) | 25.03.2025 | 01.05.2025 | geändert | KB 26.04.2025 |
 | § 51 Abs. 7, lit. f) | 07.08.2012 | 01.09.2012 | aufgehoben | - |
+| § 51 Abs. 7, lit. g) | 25.03.2025 | 01.05.2025 | geändert | KB 26.04.2025 |
+| § 51 Abs. 7, lit. h) | 25.03.2025 | 01.05.2025 | geändert | KB 26.04.2025 |
 | § 51 Abs. 8 | 07.01.2003 | 19.01.2003 | geändert | - |
 | § 51 Abs. 9 | 05.12.2006 | 14.12.2006 | geändert | - |
 | § 51a | 12.05.1992 | 17.05.1992 | aufgehoben | - |
@@ -683,6 +694,7 @@ KB 16.12.1911
 | § 52 Abs. 1, lit. c) | 03.12.2019 | 01.01.2020 | geändert | KB 07.12.2019 |
 | § 52 Abs. 1, lit. d) | 03.12.2019 | 01.01.2020 | geändert | KB 07.12.2019 |
 | § 52 Abs. 1, lit. e) | 03.12.2019 | 01.01.2020 | geändert | KB 07.12.2019 |
+| § 52 Abs. 2, lit. c) | 25.03.2025 | 01.05.2025 | aufgehoben | KB 26.04.2025 |
 | § 52 Abs. 3 | 03.12.2019 | 01.01.2020 | geändert | KB 07.12.2019 |
 | § 52 Abs. 3, lit. a), aa) | 03.12.2019 | 01.01.2020 | geändert | KB 07.12.2019 |
 | § 52 Abs. 3, lit. a), ab) | 03.12.2019 | 01.01.2020 | aufgehoben | KB 07.12.2019 |
@@ -695,8 +707,10 @@ KB 16.12.1911
 | § 52 Abs. 3, lit. c), ca) | 03.12.2019 | 01.01.2020 | geändert | KB 07.12.2019 |
 | § 52 Abs. 3, lit. c), cb) | 03.12.2019 | 01.01.2020 | aufgehoben | KB 07.12.2019 |
 | § 52 Abs. 3, lit. d) | 03.12.2019 | 01.01.2020 | geändert | KB 07.12.2019 |
+| § 52 Abs. 3, lit. d) | 25.03.2025 | 01.05.2025 | geändert | KB 26.04.2025 |
 | § 52 Abs. 3, lit. e), ea) | 03.12.2019 | 01.01.2020 | geändert | KB 07.12.2019 |
 | § 52 Abs. 3, lit. e), ec) | 03.12.2019 | 01.01.2020 | eingefügt | KB 07.12.2019 |
+| § 52 Abs. 3, lit. e), ec) | 25.03.2025 | 01.05.2025 | geändert | KB 26.04.2025 |
 | § 52 Abs. 4, lit. a), aa) | 03.12.2019 | 01.01.2020 | geändert | KB 07.12.2019 |
 | § 52 Abs. 4, lit. a), ab) | 03.12.2019 | 01.01.2020 | geändert | KB 07.12.2019 |
 | § 52 Abs. 4, lit. a), ac) | 03.12.2019 | 01.01.2020 | geändert | KB 07.12.2019 |
