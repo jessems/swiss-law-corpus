@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/376"
 title: "Verordnung vom 9. Juni 2017 über das eidgenössische Gebäude- und Wohnungsregister (VGWR)"
 short: "VGWR"
 lang: "de"
-version: "2025-01-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/376/20250115/de/xml/fedlex-data-admin-ch-eli-cc-2017-376-20250115-de-xml-2.xml"
+version: "2025-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/376/20250501/de/xml/fedlex-data-admin-ch-eli-cc-2017-376-20250501-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über das eidgenössische Gebäude- und Wohnungsregister
 
 (VGWR)
 
-vom 9. Juni 2017 (Stand am 15. Januar 2025)
+vom 9. Juni 2017 (Stand am 1. Mai 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -69,13 +69,14 @@ Das BFS arbeitet mit folgenden Stellen zusammen:
 - b. den kantonalen und kommunalen Bauämtern;
 - c. den Vermessungsfachstellen von Bund, Kantonen und Gemeinden;
 - d. den kantonalen Koordinationsstellen;
-- e. den kantonalen oder kommunalen registerführenden Stellen von anerkannten Registern.
+- e. den kantonalen oder kommunalen registerführenden Stellen von anerkannten Registern;
+- f.[^14] Energie- und Umweltfachstellen von Bund, Kantonen und Gemeinden.
 
 ###### Art. 5 Aufgaben der Kantone
 
 <sup>1</sup> Jeder Kanton bestimmt eine Stelle, die für die Koordination der Tätigkeiten in Zusammenhang mit dem GWR zuständig ist, und teilt dem BFS die für die Nachführung der Daten zuständigen Stellen mit.
 
-<sup>2</sup> Die kantonale Koordinationsstelle stellt gemäss der Organisationsvereinbarung mit dem BFS sicher, dass die für die Nachführung des GWR zuständigen kantonalen oder kommunalen Stellen, die GWR-Daten regelmässig aktualisieren (Art. 7), nachführen (Art. 10) sowie überprüfen und berichtigen (Art. 12).[^14]
+<sup>2</sup> Die kantonale Koordinationsstelle stellt gemäss der Organisationsvereinbarung mit dem BFS sicher, dass die für die Nachführung des GWR zuständigen kantonalen oder kommunalen Stellen, die GWR-Daten regelmässig aktualisieren (Art. 7), nachführen (Art. 10) sowie überprüfen und berichtigen (Art. 12).[^15]
 
 ###### Art. 6 Anerkannte kantonale und kommunale Register
 
@@ -95,15 +96,15 @@ Das BFS kann die Qualitätssicherung und die Betreuung der für die Nachführung
 
 Im GWR werden folgende Objekte geführt:
 
-- a.[^15] Bauprojekte spätestens bei Erlangen der Rechtskraft der erteilten Baubewilligung;
-- b.[^16] alle Gebäude sowie ihre Eingänge, einschliesslich der Adressen, und bei Gebäuden mit Wohnnutzungdie dazugehörigen Wohnungen, sowie gebäude- und wohnungsähnliche Objekte;
+- a.[^16] Bauprojekte spätestens bei Erlangen der Rechtskraft der erteilten Baubewilligung;
+- b.[^17] alle Gebäude sowie ihre Eingänge, einschliesslich der Adressen, und bei Gebäuden mit Wohnnutzungdie dazugehörigen Wohnungen, sowie gebäude- und wohnungsähnliche Objekte;
 - c. weitere gebaute Objekte und weitere Arten von Bauprojekten.
 
-<sup>2</sup> Geplante Gebäude sowie ihre Eingänge und ihre Wohnungen müssen spätestens bei Erlangen der Rechtskraft der erteilten Baubewilligung geführt werden.[^17]
+<sup>2</sup> Geplante Gebäude sowie ihre Eingänge und ihre Wohnungen müssen spätestens bei Erlangen der Rechtskraft der erteilten Baubewilligung geführt werden.[^18]
 
 <sup>3</sup> Das BFS definiert im Merkmalskatalog, in welchen Fällen Objekte nach Absatz 1 von der Führung im GWR ausgenommen sind.
 
-<sup>4</sup> Militärische Objekte, Bauten und Einrichtungen, die der Anlagenschutzverordnung vom 2. Mai 1990[^18] unterstehen, werden im GWR nicht erfasst.
+<sup>4</sup> Militärische Objekte, Bauten und Einrichtungen, die der Anlagenschutzverordnung vom 2. Mai 1990[^19] unterstehen, werden im GWR nicht erfasst.
 
 ###### Art. 8 Im GWR geführte Informationen
 
@@ -120,32 +121,32 @@ Im GWR werden zu jedem Bauprojekt folgende Informationen geführt:
 - g. Projektkosten;
 - h. Projektstatus (Stand Bauverfahren);
 - i. Typ der Ausnahmebewilligung;
-- j. und k.[^19] …
+- j. und k.[^20] …
 
 <sup>2</sup>
 
-Im GWR werden zu jedem Gebäude und zu jedem gebäudeähnlichen Objekt folgende Informationen geführt:[^20]
+Im GWR werden zu jedem Gebäude und zu jedem gebäudeähnlichen Objekt folgende Informationen geführt:[^21]
 
-- a.[^21] vom BFS zugewiesener Identifikator für Gebäude und gebäudeähnliche Objekte (EGID);
+- a.[^22] vom BFS zugewiesener Identifikator für Gebäude und gebäudeähnliche Objekte (EGID);
 - b. Gebäudenummer des Kantons oder der Gemeinde;
 - c. Gebäudeeingangsidentifikator des BFS (EDID);
 - d. politische Gemeinde;
 - e. Referenz zu den Grundstücken;
-- f. Adressierungsangaben nach Artikel 26*a* und 26*b* GeoNV[^22];
+- f. Adressierungsangaben nach Artikel 26*a* und 26*b* GeoNV[^23];
 - g. Gebäudekategorie;
 - h. Gebäudestatus (projektiert, erstellt, abgebrochen);
 - i. Baudatum oder -periode und Abbruchdatum oder -periode des Gebäudes;
 - j. Gebäudedimensionen (Flächen, Volumen);
 - k. Gebäudestruktur (Anzahl Stockwerke);
-- l. gebäudetechnische Hauptinstallationen (Heizsystem, Schutzraum);
+- l.[^24] gebäudetechnische Hauptinstallationen (Heizsystem, einschliesslich der Angaben nach Art. 16*a* CO<sub>2</sub>-Verordnung vom 30. November 2012[^25], sowie Schutzraum);
 - m. Zugehörigkeit zu statistischen Zonen, Quartieren und weiteren infrakommunalen Gebietseinheiten;
-- n.[^23] Effizienz der Gebäudehülle (Sanierungsjahre wichtiger Bauteile).
+- n.[^26] Effizienz der Gebäudehülle (Sanierungsjahre wichtiger Bauteile).
 
 <sup>3</sup>
 
-Im GWR werden zu jeder Wohnung und zu jedem wohnungsähnlichen Objekt folgende Informationen geführt:[^24]
+Im GWR werden zu jeder Wohnung und zu jedem wohnungsähnlichen Objekt folgende Informationen geführt:[^27]
 
-- a.[^25] vom BFS zugewiesener Identifikator für Wohnung und wohnungsähnliche Objekte (EWID);
+- a.[^28] vom BFS zugewiesener Identifikator für Wohnung und wohnungsähnliche Objekte (EWID);
 - b. Wohnungsnummer des Kantons oder der Gemeinde;
 - c. Referenz zu den Grundstücken bei Wohnungen im Stockwerkeigentum;
 - d. Lokalisierung der Wohnung im Gebäude;
@@ -153,7 +154,7 @@ Im GWR werden zu jeder Wohnung und zu jedem wohnungsähnlichen Objekt folgende I
 - f. Wohnungsstatus (projektiert, erstellt, abgebrochen);
 - g. Wohnungsdimensionen (Fläche);
 - h. Wohnungsstruktur (Anzahl Zimmer, Kocheinrichtung, mehrstöckig);
-- i.[^26] Nutzungsart der Wohnung (im Sinne des ZWG[^27]);
+- i.[^29] Nutzungsart der Wohnung (im Sinne des ZWG[^30]);
 - j. Nutzungseinschränkung der Wohnung (im Sinne des ZWG).
 
 <sup>4</sup> Eine Information nach den Absätzen 1–3 kann in ein oder mehrere Merkmale unterteilt werden.
@@ -162,7 +163,7 @@ Im GWR werden zu jeder Wohnung und zu jedem wohnungsähnlichen Objekt folgende I
 
 <sup>6</sup> Es kann für die Führung des GWR oder die statistische Auswertung weitere Merkmale oder Hilfsangaben ins GWR aufnehmen. Diese Informationen sind für Dritte nicht zugänglich.
 
-###### Art. 8a[^28] Gebäude- und Wohnungsstammdaten
+###### Art. 8a[^31] Gebäude- und Wohnungsstammdaten
 
 <sup>1</sup> Als Gebäudestammdaten für Gebäude und gebäudeähnliche Objekte gelten die im Merkmalskatalog des BFS nach Artikel 3 Absatz 1 als solche definierten Identifikatoren und Merkmale für die Informationen des Gebäude- und Wohnungsregisters nach Artikel 8 Absatz 2 Buchstaben a, c, d, f–h, und j–l.
 
@@ -181,17 +182,17 @@ Für die Nachführung der im GWR geführten Informationen können insbesondere f
 - c. Grunddatensatz der kantonalen Grundbücher;
 - d. Gebäude- und Wohnungs-Referenzdaten für die Bestimmung des Steuerwertes;
 - e. Verwaltungsregister der kantonalen Gebäudeversicherungen;
-- f.[^29] Datenbanken der Post, der Fernmeldedienste, der Elektrizitäts- und Gasversorger und der Betreiber von Wärmeverbünden;
-- g.[^30] Meldungen der Bauherrschaft, von Architektinnen und Architekten, von Eigentümerinnen und Eigentümern, von Immobilienverwaltungen, von Versicherungen und von weiteren privaten Quellen;
-- h. Daten anderer statistischer Erhebungen, sofern deren Verwendung im GWR im Anhang zur Statistikerhebungsverordnung vom 30. Juni 1993[^31] ausdrücklich erwähnt ist;
+- f.[^32] Datenbanken der Post, der Fernmeldedienste, der Elektrizitäts- und Gasversorger und der Betreiber von Wärmeverbünden;
+- g.[^33] Meldungen der Bauherrschaft, von Architektinnen und Architekten, von Eigentümerinnen und Eigentümern, von Immobilienverwaltungen, von Versicherungen und von weiteren privaten Quellen;
+- h. Daten anderer statistischer Erhebungen, sofern deren Verwendung im GWR im Anhang zur Statistikerhebungsverordnung vom 30. Juni 1993[^34] ausdrücklich erwähnt ist;
 - i. Daten, die anlässlich kantonaler und kommunaler Feuerungskontrollen erhoben werden;
 - j. Daten, die für die Ausstellung kantonaler Gebäudeenergieausweise (GEAK) erhoben werden.
 
-<sup>3</sup> Daten aus Registern und Verzeichnissen des Bundes, der Kantone und der Gemeinden sind dem BFS oder der registerführenden Stelle eines anerkannten Registers für die Nachführung des GWR unentgeltlich zur Verfügung zu stellen.[^32]
+<sup>3</sup> Daten aus Registern und Verzeichnissen des Bundes, der Kantone und der Gemeinden sind dem BFS oder der registerführenden Stelle eines anerkannten Registers für die Nachführung des GWR unentgeltlich zur Verfügung zu stellen.[^35]
 
 <sup>4</sup> Natürliche und juristische Personen und Institutionen, die mit öffentlich-rechtlichen Aufgaben betraut sind, sind verpflichtet, die Informationen nach Artikel 8 zu liefern.
 
-###### Art. 10[^33] Nachführung der Register
+###### Art. 10[^36] Nachführung der Register
 
 <sup>1</sup> Die zuständigen kommunalen oder kantonalen Stellen führen alle Informationen zu Bauprojekten, Gebäuden und Wohnungen sowie zu gebäude- und wohnungsähnlichen Objekten nach Artikel 8 laufend im GWR oder in einem anerkannten Register nach. Die Nachführung muss spätestens auf Ende jedes Quartals innerhalb einer Frist von 30 Tagen formell abgeschlossen werden.
 
@@ -213,7 +214,7 @@ Für die Nachführung der im GWR geführten Informationen können insbesondere f
 
 <sup>4</sup> Sind die erfassten Daten unvollständig oder falsch oder weisen sie Abweichungen auf, so ordnet das BFS deren Korrektur an. Es setzt dazu eine Frist an.
 
-<sup>5</sup> Behörden und Stellen, die für die in Artikel 9 Absatz 2 erwähnten Datenquellen zuständig sind, melden der für die Nachführung des GWR zuständigen Stelle allfällige Mängel wie die Unvollständigkeit oder die Unrichtigkeit von Gebäude- und Wohnungsstammdaten.[^34]
+<sup>5</sup> Behörden und Stellen, die für die in Artikel 9 Absatz 2 erwähnten Datenquellen zuständig sind, melden der für die Nachführung des GWR zuständigen Stelle allfällige Mängel wie die Unvollständigkeit oder die Unrichtigkeit von Gebäude- und Wohnungsstammdaten.[^37]
 
 ###### Art. 13 Schnittstellen für die elektronische Verwaltung der Daten
 
@@ -221,7 +222,7 @@ Für die Nachführung der im GWR geführten Informationen können insbesondere f
 
 <sup>2</sup> Es legt die Schnittstellen für den Datenaustausch zwischen dem GWR und den anerkannten Registern sowie den Gemeinden, die nicht einem anerkannten Register angeschlossen sind, fest. Vor Änderungen konsultiert es die registerführenden Stellen von anerkannten Registern. Es räumt für die Umsetzung angemessene Fristen ein.
 
-<sup>3</sup> Es stellt für die Meldung von Mängeln der Gebäude- und Wohnungsstammdaten sowie weiterer Daten eine standardisierte Schnittstelle zur Verfügung. Die gemeldeten Mängel und ihre Behebung werden den für die Nachführung des GWR zuständigen Stellen zur Validierung mitgeteilt.[^35]
+<sup>3</sup> Es stellt für die Meldung von Mängeln der Gebäude- und Wohnungsstammdaten sowie weiterer Daten eine standardisierte Schnittstelle zur Verfügung. Die gemeldeten Mängel und ihre Behebung werden den für die Nachführung des GWR zuständigen Stellen zur Validierung mitgeteilt.[^38]
 
 # 3. Abschnitt: Verwendung und Bekanntgabe der Daten
 
@@ -255,7 +256,7 @@ Das BFS ermöglicht einen Online-Zugriff auf die Daten des GWR für die Durchfü
 
 <sup>6</sup> Stellen, die über einen Zugriff nach Absatz 1 verfügen, können die Daten Dritten bekannt geben, wenn die jeweilige kantonale Gesetzgebung dies vorsieht und Dritte die Daten entweder für die Durchführung von statistischen Arbeiten, zu Forschungs- und zu Planungszwecken oder zur Erfüllung einer gesetzlichen Aufgabe benötigen. Die Datenbearbeitung durch Dritte hat nach den Bestimmungen dieser Verordnung zu erfolgen.
 
-###### Art. 15a[^36] Einheitliche Verwendung von Gebäude- und Wohnungsstammdaten
+###### Art. 15a[^39] Einheitliche Verwendung von Gebäude- und Wohnungsstammdaten
 
 <sup>1</sup>
 
@@ -266,7 +267,7 @@ Für folgende Behörden, die zur Erfüllung ihrer gesetzlichen Aufgaben Gebäude
 
 <sup>2</sup> Stellen die Behörden des Bundes, der Kantone und der Gemeinde Unstimmigkeiten zwischen den Gebäude- und Wohnungsstammdaten und ihren eigenen Daten fest, so melden sie dies dem BFS über die Schnittstelle nach Artikel 13 Absatz 3.
 
-###### Art. 16[^37] Publikation der Daten des GWR
+###### Art. 16[^40] Publikation der Daten des GWR
 
 Das BFS veröffentlicht die Daten des GWR der Stufe A, einschliesslich allfälliger Gebäude- und Wohnungsstammdaten, nach Anhang 1 im Internet und über die standardisierten Schnittstellen. Ausgenommen sind Daten, die nach spezialgesetzlichen Bestimmungen geschützt sind.
 
@@ -278,20 +279,20 @@ Das BFS veröffentlicht die Daten des GWR der Stufe A, einschliesslich allfälli
 
 <sup>3</sup> Der Bezug von individuell aufbereiteten Daten des GWR ist gebührenpflichtig.
 
-<sup>4</sup> Die Gebührenerhebung durch das BFS richtet sich nach der Verordnung vom 25. Juni 2003[^38] über die Gebühren und Entschädigungen für statistische Dienstleistungen von Verwaltungseinheiten des Bundes.
+<sup>4</sup> Die Gebührenerhebung durch das BFS richtet sich nach der Verordnung vom 25. Juni 2003[^41] über die Gebühren und Entschädigungen für statistische Dienstleistungen von Verwaltungseinheiten des Bundes.
 
 # 4. Abschnitt: Datensicherheit
 
-###### Art. 18[^39]
+###### Art. 18[^42]
 
 <sup>1</sup>
 
 Für die Datensicherheit gelten:
 
-- a.[^40] die Datenschutzverordnung vom 31. August 2022[^41] (DSV);
-- b.[^42] die Informationssicherheitsverordnung vom 8. November 2023[^43].
+- a.[^43] die Datenschutzverordnung vom 31. August 2022[^44] (DSV);
+- b.[^45] die Informationssicherheitsverordnung vom 8. November 2023[^46].
 
-<sup>2</sup> Für die Sicherheit von Daten juristischer Personen gilt die DSV sinngemäss.[^44]
+<sup>2</sup> Für die Sicherheit von Daten juristischer Personen gilt die DSV sinngemäss.[^47]
 
 # 5. Abschnitt: Schlussbestimmungen
 
@@ -320,7 +321,7 @@ Anhang 1
 | Gebäudenummer des Kantons oder der Gemeinde | A |
 | Politische Gemeinde | A* |
 | Referenz zu den Grundstücken | A |
-| Adressierungsangaben nach Artikel 26*a* und 26*b* GeoNV[^45] | A* |
+| Adressierungsangaben nach Artikel 26*a* und 26*b* GeoNV[^48] | A* |
 | Gebäudekategorie | A* |
 | Gebäudestatus (projektiert, erstellt, abgebrochen) | A* |
 | Baudatum oder -periode und Abbruchdatum oder -periode des Gebäudes | A |
@@ -340,7 +341,7 @@ Anhang 1
 | Wohnungsdimensionen (Fläche) | A* |
 | Wohnungsstruktur (Anzahl Zimmer, Kocheinrichtung, mehrstöckig) | A* |
 | Nutzungsart der Wohnung | B |
-| Nutzungseinschränkung der Wohnung (im Sinne des ZWG[^46]) | B |
+| Nutzungseinschränkung der Wohnung (im Sinne des ZWG[^49]) | B |
 | Bauprojektinformationen |  |
 | Bauprojektidentifikator des BFS (EPROID) | B |
 | Politische Gemeinde | B |
@@ -362,13 +363,13 @@ Anhang 2
 
 I
 
-Die Verordnung vom 31. Mai 2000[^47] über das eidgenössische Gebäude- und Wohnungsregister wird aufgehoben.
+Die Verordnung vom 31. Mai 2000[^50] über das eidgenössische Gebäude- und Wohnungsregister wird aufgehoben.
 
 II
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-…[^48]
+…[^51]
 
 [^1]: SR 431.01
 [^2]: SR 510.62
@@ -383,38 +384,41 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^11]: Eingefügt durch Ziff. I der V vom 27. Nov. 2024, in Kraft seit 15. Jan. 2025 (AS 2024 760).
 [^12]: Eingefügt durch Ziff. I der V vom 27. Nov. 2024, in Kraft seit 15. Jan. 2025 (AS 2024 760).
 [^13]: Eingefügt durch Ziff. I der V vom 27. Nov. 2024, in Kraft seit 15. Jan. 2025 (AS 2024 760).
-[^14]: Fassung gemäss Ziff. I der V vom 27. Nov. 2024, in Kraft seit 15. Jan. 2025 (AS 2024 760).
+[^14]: Eingefügt durch Anhang Ziff. 1 der V vom 2. April 2025, in Kraft seit 1. Mai 2025 (AS 2025 248).
 [^15]: Fassung gemäss Ziff. I der V vom 27. Nov. 2024, in Kraft seit 15. Jan. 2025 (AS 2024 760).
 [^16]: Fassung gemäss Ziff. I der V vom 27. Nov. 2024, in Kraft seit 15. Jan. 2025 (AS 2024 760).
 [^17]: Fassung gemäss Ziff. I der V vom 27. Nov. 2024, in Kraft seit 15. Jan. 2025 (AS 2024 760).
-[^18]: SR 510.518.1
-[^19]: Aufgehoben durch Ziff. I der V vom 27. Nov. 2024, mit Wirkung seit 15. Jan. 2025 (AS 2024 760).
-[^20]: Fassung gemäss Ziff. I der V vom 27. Nov. 2024, in Kraft seit 15. Jan. 2025 (AS 2024 760).
+[^18]: Fassung gemäss Ziff. I der V vom 27. Nov. 2024, in Kraft seit 15. Jan. 2025 (AS 2024 760).
+[^19]: SR 510.518.1
+[^20]: Aufgehoben durch Ziff. I der V vom 27. Nov. 2024, mit Wirkung seit 15. Jan. 2025 (AS 2024 760).
 [^21]: Fassung gemäss Ziff. I der V vom 27. Nov. 2024, in Kraft seit 15. Jan. 2025 (AS 2024 760).
-[^22]: SR 510.625
-[^23]: Eingefügt durch Ziff. I der V vom 27. Nov. 2024, in Kraft seit 15. Jan. 2025 (AS 2024 760).
-[^24]: Fassung gemäss Ziff. I der V vom 27. Nov. 2024, in Kraft seit 15. Jan. 2025 (AS 2024 760).
-[^25]: Fassung gemäss Ziff. I der V vom 27. Nov. 2024, in Kraft seit 15. Jan. 2025 (AS 2024 760).
-[^26]: Fassung gemäss Ziff. I der V vom 27. Nov. 2024, in Kraft seit 15. Jan. 2025 (AS 2024 760).
-[^27]: SR 702
-[^28]: Eingefügt durch Ziff. I der V vom 27. Nov. 2024, in Kraft seit 15. Jan. 2025 (AS 2024 760).
-[^29]: Fassung gemäss Anhang 2 Ziff. II 55 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
-[^30]: Fassung gemäss Ziff. I der V vom 27. Nov. 2024, in Kraft seit 15. Jan. 2025 (AS 2024 760).
-[^31]: SR 431.012.1
-[^32]: Fassung gemäss Ziff. I der V vom 27. Nov. 2024, in Kraft seit 15. Jan. 2025 (AS 2024 760).
+[^22]: Fassung gemäss Ziff. I der V vom 27. Nov. 2024, in Kraft seit 15. Jan. 2025 (AS 2024 760).
+[^23]: SR 510.625
+[^24]: Fassung gemäss Anhang Ziff. 1 der V vom 2. April 2025, in Kraft seit 1. Mai 2025 (AS 2025 248).
+[^25]: SR 641.711
+[^26]: Eingefügt durch Ziff. I der V vom 27. Nov. 2024, in Kraft seit 15. Jan. 2025 (AS 2024 760).
+[^27]: Fassung gemäss Ziff. I der V vom 27. Nov. 2024, in Kraft seit 15. Jan. 2025 (AS 2024 760).
+[^28]: Fassung gemäss Ziff. I der V vom 27. Nov. 2024, in Kraft seit 15. Jan. 2025 (AS 2024 760).
+[^29]: Fassung gemäss Ziff. I der V vom 27. Nov. 2024, in Kraft seit 15. Jan. 2025 (AS 2024 760).
+[^30]: SR 702
+[^31]: Eingefügt durch Ziff. I der V vom 27. Nov. 2024, in Kraft seit 15. Jan. 2025 (AS 2024 760).
+[^32]: Fassung gemäss Anhang 2 Ziff. II 55 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
 [^33]: Fassung gemäss Ziff. I der V vom 27. Nov. 2024, in Kraft seit 15. Jan. 2025 (AS 2024 760).
-[^34]: Eingefügt durch Ziff. I der V vom 27. Nov. 2024, in Kraft seit 15. Jan. 2025 (AS 2024 760).
-[^35]: Eingefügt durch Ziff. I der V vom 27. Nov. 2024, in Kraft seit 15. Jan. 2025 (AS 2024 760).
-[^36]: Eingefügt durch Ziff. I der V vom 27. Nov. 2024, in Kraft seit 15. Jan. 2025 (AS 2024 760).
-[^37]: Fassung gemäss Ziff. I der V vom 27. Nov. 2024, in Kraft seit 15. Jan. 2025 (AS 2024 760).
-[^38]: SR 431.09
-[^39]: Fassung gemäss Anhang Ziff. 25 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
-[^40]: Fassung gemäss Anhang 2 Ziff. II 55 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
-[^41]: SR 235.11
-[^42]: Fassung gemäss Anhang 2 Ziff. II 26 der Informationssicherheitsverordnung vom 8. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 735).
-[^43]: SR 128.1
-[^44]: Eingefügt durch Anhang 2 Ziff. II 55 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
-[^45]: SR 510.625
-[^46]: SR 702
-[^47]: [AS 2000 1555; 2004 3367; 2005 3381; 2007 3399, 6719 Anhang Ziff. 7; 2012 4707]
-[^48]: Die Änderungen können unter AS 2017 3459 konsultiert werden.
+[^34]: SR 431.012.1
+[^35]: Fassung gemäss Ziff. I der V vom 27. Nov. 2024, in Kraft seit 15. Jan. 2025 (AS 2024 760).
+[^36]: Fassung gemäss Ziff. I der V vom 27. Nov. 2024, in Kraft seit 15. Jan. 2025 (AS 2024 760).
+[^37]: Eingefügt durch Ziff. I der V vom 27. Nov. 2024, in Kraft seit 15. Jan. 2025 (AS 2024 760).
+[^38]: Eingefügt durch Ziff. I der V vom 27. Nov. 2024, in Kraft seit 15. Jan. 2025 (AS 2024 760).
+[^39]: Eingefügt durch Ziff. I der V vom 27. Nov. 2024, in Kraft seit 15. Jan. 2025 (AS 2024 760).
+[^40]: Fassung gemäss Ziff. I der V vom 27. Nov. 2024, in Kraft seit 15. Jan. 2025 (AS 2024 760).
+[^41]: SR 431.09
+[^42]: Fassung gemäss Anhang Ziff. 25 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
+[^43]: Fassung gemäss Anhang 2 Ziff. II 55 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^44]: SR 235.11
+[^45]: Fassung gemäss Anhang 2 Ziff. II 26 der Informationssicherheitsverordnung vom 8. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 735).
+[^46]: SR 128.1
+[^47]: Eingefügt durch Anhang 2 Ziff. II 55 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^48]: SR 510.625
+[^49]: SR 702
+[^50]: [AS 2000 1555; 2004 3367; 2005 3381; 2007 3399, 6719 Anhang Ziff. 7; 2012 4707]
+[^51]: Die Änderungen können unter AS 2017 3459 konsultiert werden.
