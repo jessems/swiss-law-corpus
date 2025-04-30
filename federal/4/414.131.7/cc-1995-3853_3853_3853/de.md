@@ -4,8 +4,8 @@ sr: "414.131.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/3853_3853_3853"
 title: "Verordnung des ETH-Rates vom 31. Mai 1995 über die Gebühren im Bereich der Eidgenössischen Technischen Hochschulen (Gebührenverordnung ETH-Bereich)"
 lang: "de"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3853_3853_3853/20230101/de/xml/fedlex-data-admin-ch-eli-cc-1995-3853_3853_3853-20230101-de-xml-4.xml"
+version: "2025-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3853_3853_3853/20250501/de/xml/fedlex-data-admin-ch-eli-cc-1995-3853_3853_3853-20250501-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung des ETH-Rates<br>über die Gebühren im Bereich <br>der Eidgenössisc
 
 (Gebührenverordnung ETH-Bereich)<sup>[^1]</sup>
 
-vom 31. Mai 1995 (Stand am 1. Januar 2023)
+vom 31. Mai 1995 (Stand am 1. Mai 2025)
 
 Der ETH-Rat,[^2]
 
@@ -34,6 +34,10 @@ Diese Verordnung regelt die Gebühren für die von den Anstalten des ETH-Bereich
 ###### Art. 2[^5] Schulgeld für das Bachelor- und das Masterstudium
 
 <sup>1</sup> Die Studierenden entrichten für jedes Semester im Bachelor- und im Masterstudium sowie an der ETH Lausanne für jedes Semester des «cours de mathématiques spéciales» (CMS) ein Schulgeld. Dies gilt auch für jedes angefangene Semester.
+
+<sup>1bis</sup> Für ausländische Studierende, die zum Zweck des Studiums in der Schweiz oder im Fürstentum Liechtenstein Wohnsitz begründen oder die keinen Wohnsitz in einem der beiden Staaten haben, beträgt das Schulgeld nach Absatz 1 das Dreifache. Der Wohnsitz gilt als zum Zweck des Studiums begründet, wenn die betreffende Person im Zeitpunkt des Erwerbs des Hochschulzulassungsausweises weder in der Schweiz noch im Fürstentum Liechtenstein ihren Wohnsitz hatte.[^6]
+
+<sup>1ter</sup> Studierende mit liechtensteinischem Bürgerrecht sind in Bezug auf das Schulgeld Studierenden mit Schweizer Bürgerrecht gleichgestellt. Die Gleichstellung in Bezug auf das Schulgeld gilt auch für Studierende aus einem anderen Mitgliedsstaat der Europäischen Freihandelsassoziation oder aus einem Mitgliedstaat der Europäischen Union, soweit sie Arbeitnehmende, Selbstständigerwerbende oder Familienangehörige von Personen sind, die ihr Recht auf Freizügigkeit in der Schweiz ausüben. Für Kinder solcher Personen gilt die Gleichstellung in Bezug auf das Schulgeld, soweit die Kinder Wohnsitz in der Schweiz haben.[^7]
 
 <sup>2</sup>
 
@@ -54,15 +58,15 @@ Die Schulleitungen befreien Studierende anderer schweizerischer universitärer H
 - a. an ihrer Heimhochschule ein reguläres Schulgeld entrichten; und
 - b. im Rahmen einer institutionellen Zusammenarbeit an einer ETH Lehrveranstaltungen besuchen.
 
-<sup>6</sup> Für Studiengänge, die gemeinsam mit anderen Hochschulen durchgeführt werden, regeln die Partner, an welcher Hochschule das Schulgeld entrichtet wird. Ist dies eine ETH, so entspricht das Schulgeld demjenigen nach Absatz 1.
+<sup>6</sup> Für Studiengänge, die gemeinsam mit anderen Hochschulen durchgeführt werden, regeln die Partner, an welcher Hochschule das Schulgeld entrichtet wird. Ist dies eine ETH, so entspricht das Schulgeld demjenigen nach Absatz 1 und 1<sup>bis</sup>.[^8]
 
 <sup>7</sup> Studierende, die sowohl in einem Bachelor- als auch im daran anschliessenden Masterstudium immatrikuliert sind, entrichten das Schulgeld nur einmal.
 
-<sup>8</sup> Für die Masterarbeit ist in demjenigen Semester, in dem die Arbeit mehrheitlich durchgeführt wird, ein Schulgeld nach Absatz 1 zu entrichten.
+<sup>8</sup> Für die Masterarbeit ist in demjenigen Semester, in dem die Arbeit mehrheitlich durchgeführt wird, ein Schulgeld nach Absatz 1 und 1<sup>bis</sup> zu entrichten.[^9]
 
 <sup>9</sup> Die Höhe des Schulgeldes ist im Anhang Ziffer 1 geregelt.
 
-###### Art. 3[^6] Schulgeld für die didaktische Ausbildung an der ETH Zürich
+###### Art. 3[^10] Schulgeld für die didaktische Ausbildung an der ETH Zürich
 
 Personen, die während oder nach dem Studium eine ergänzende didaktische Ausbildung an der ETH Zürich absolvieren, entrichten dafür folgendes Schulgeld:
 
@@ -73,9 +77,9 @@ Personen, die während oder nach dem Studium eine ergänzende didaktische Ausbil
 
 <sup>1</sup> Für selbständige Arbeiten der Gaststudierenden sowie der Hörerinnen und Hörer, durch welche die Infrastruktur der ETH in Anspruch genommen wird, setzen die Schulleitungen Gebühren fest und ziehen sie ein.
 
-<sup>2</sup> Nicht als selbstständige Arbeiten gelten Semester-, Bachelor-, Master- und Doktorarbeiten.[^7]
+<sup>2</sup> Nicht als selbstständige Arbeiten gelten Semester-, Bachelor-, Master- und Doktorarbeiten.[^11]
 
-###### Art. 5[^8] Schulgeld für das Doktorat
+###### Art. 5[^12] Schulgeld für das Doktorat
 
 <sup>1</sup> Die Doktorierenden entrichten ein einmaliges pauschales Schulgeld.
 
@@ -83,13 +87,13 @@ Personen, die während oder nach dem Studium eine ergänzende didaktische Ausbil
 
 <sup>3</sup> Das Schulgeld ist im Zeitpunkt der Anmeldung zur Doktorprüfung zu bezahlen.
 
-###### Art. 6[^9] Teilnahmegebühren sowie andere Gebühren für Programme der universitären Weiterbildung und für Fortbildungskurse
+###### Art. 6[^13] Teilnahmegebühren sowie andere Gebühren für Programme der universitären Weiterbildung und für Fortbildungskurse
 
 <sup>1</sup> Wer an einem Masterprogramm der universitären Weiterbildung «Master of Advanced Studies (MAS)», «Master of Business Administration (MBA)», «Executive Master (EM)» teilnimmt, entrichtet für den ganzen Studiengang ein Schulgeld; dieses entspricht dem zweifachen Semesterschulgeld nach Artikel 2 Absatz 1.
 
 <sup>2</sup> Wer an einem Weiterbildungsprogramm teilnimmt, das zu einem Weiterbildungszertifikat «Certificate of Advanced Studies (CAS)» oder -diplom «Diploma of Advances Studies (DAS)» führt, entrichtet für das ganze Programm ein Schulgeld; dieses entspricht dem Semesterschulgeld nach Artikel 2 Absatz 1.
 
-<sup>2bis</sup> Wer an einem Weiterbildungsprogramm teilnimmt, das nicht unter die Absätze 1 und 2 fällt, entrichtet für das ganze Programm ein Schulgeld. Die Höhe des Schulgeldes ist im Anhang Ziffer 1.2.4 geregelt.[^10]
+<sup>2bis</sup> Wer an einem Weiterbildungsprogramm teilnimmt, das nicht unter die Absätze 1 und 2 fällt, entrichtet für das ganze Programm ein Schulgeld. Die Höhe des Schulgeldes ist im Anhang Ziffer 1.2.4 geregelt.[^14]
 
 <sup>3</sup> Für Weiterbildungsprogramme ist zudem ein marktüblicher Kostenbeitrag zur Deckung des Mehraufwandes wie zusätzliches Lehrpersonal, besondere Infrastruktur, Unterrichtsmaterial, Labor- und Administrationskosten zu leisten. Über die Höhe des Kostenbeitrages entscheiden die Schulleitungen im Einzelfall.
 
@@ -97,11 +101,17 @@ Personen, die während oder nach dem Studium eine ergänzende didaktische Ausbil
 
 <sup>5</sup> Im Falle der nicht termingerechten Abmeldung von einem Weiterbildungsprogramm oder einem Fortbildungskurs sowie bei einem Studienabbruch werden die Gebühren ganz oder teilweise eingefordert. Die Anstaltsleitungen regeln die Einzelheiten.
 
+###### Art. 6a[^15] Anpassung der Schulgelder an die Teuerung
+
+<sup>1</sup> Die Schulgelder nach den Artikeln 2–6 und nach Anhang Ziffer 1 basieren auf dem Stand des Landesindexes der Konsumentenpreise vom Mai 2024 von 107,7 Punkten.
+
+<sup>2</sup> Der ETH-Rat passt die Schuldgelder nach den Artikeln 2–6 in Anhang Ziffer 1 alle vier Jahre an den Stand des Landesindexes der Konsumentenpreise vom Mai des vorhergehenden Jahres an, erstmals auf das Herbstsemester 2029.
+
 ###### Art. 7 Gebühren für die Benutzung besonderer Einrichtungen
 
 Für die Benutzung von besonderen Einrichtungen wie Bibliotheken, Rechenzentren, Sprachzentren und Räumlichkeiten können die Anstaltsleitungen Gebühren festsetzen und einziehen, soweit die Benutzung nicht bereits durch andere Gebühren abgegolten ist.
 
-###### Art. 8[^11] Erlass von Schulgeld und anderen Benutzungsgebühren
+###### Art. 8[^16] Erlass von Schulgeld und anderen Benutzungsgebühren
 
 Die Anstaltsleitungen können bedürftigen Personen auf Gesuch hin das Schulgeld und andere Benutzungsgebühren ganz oder teilweise erlassen.
 
@@ -109,18 +119,18 @@ Die Anstaltsleitungen können bedürftigen Personen auf Gesuch hin das Schulgeld
 
 <sup>1</sup> Bedienstete des ETH-Bereiches, die an Lehrveranstaltungen der Weiterbildung teilnehmen, sind von der Bezahlung des Schulgeldes befreit, wenn die Weiterbildung von den Vorgesetzten bewilligt worden ist.
 
-<sup>2</sup> Bedienstete des ETH-Bereiches, die sich als Hörerinnen oder Hörer einschreiben, sind von der Bezahlung des Schulgeldes befreit.[^12]
+<sup>2</sup> Bedienstete des ETH-Bereiches, die sich als Hörerinnen oder Hörer einschreiben, sind von der Bezahlung des Schulgeldes befreit.[^17]
 
 # 3. Abschnitt: Verwaltungsgebühren
 
-###### Art. 10[^13]
+###### Art. 10[^18]
 
 <sup>1</sup>
 
 Verwaltungsgebühren sind zu entrichten für:
 
-- a.[^14] die Anmeldung als Studierende oder Doktorierende an einer ETH oder als Kandidierende für die Aufnahmeprüfung zur Zulassung an eine ETH;
-- a<sup>bis</sup>.[^15] die Teilnahme am Eignungstest für das Bachelor-Studium Humanmedizin;
+- a.[^19] die Anmeldung als Studierende oder Doktorierende an einer ETH oder als Kandidierende für die Aufnahmeprüfung zur Zulassung an eine ETH;
+- a<sup>bis</sup>.[^20] die Teilnahme am Eignungstest für das Bachelor-Studium Humanmedizin;
 - b. die Aufnahmeprüfungen für Studierende und die Zulassungsprüfungen für Doktorierende;
 - c. den Studiengangwechsel;
 - d. die Nichtbeachtung einer vorgeschriebenen Frist;
@@ -130,7 +140,7 @@ Verwaltungsgebühren sind zu entrichten für:
 
 <sup>2</sup> Die Höhe der Verwaltungsgebühren ist im Anhang Ziffer 2 geregelt.
 
-<sup>2bis</sup> Die Schulleitung der ETH Zürich kann Ziffer 2.2.5 des Anhangs betreffend die Gebühr für die Teilnahme am Eignungstest für das Bachelor-Studium Humanmedizin anpassen. Sie richtet sich dabei nach den Beschlüssen der Schweizerischen Hochschulkonferenz.[^16]
+<sup>2bis</sup> Die Schulleitung der ETH Zürich kann Ziffer 2.2.5 des Anhangs betreffend die Gebühr für die Teilnahme am Eignungstest für das Bachelor-Studium Humanmedizin anpassen. Sie richtet sich dabei nach den Beschlüssen der Schweizerischen Hochschulkonferenz.[^21]
 
 <sup>3</sup>
 
@@ -161,7 +171,7 @@ Die Schulleitungen können weitere Gebühren festsetzen für:
 
 ###### Art. 13 Art und Bemessung
 
-<sup>1</sup> Die Anstaltsleitungen legen Art und Höhe der Gebühren fest. Sie berücksichtigen dabei die Grundsätze der Kostendeckung und der Äquivalenz.[^17]
+<sup>1</sup> Die Anstaltsleitungen legen Art und Höhe der Gebühren fest. Sie berücksichtigen dabei die Grundsätze der Kostendeckung und der Äquivalenz.[^22]
 
 <sup>2</sup> Bei den Gebührenansätzen sind der Umfang und die Schwierigkeit der Dienstleistung zu berücksichtigen.
 
@@ -169,8 +179,8 @@ Die Schulleitungen können weitere Gebühren festsetzen für:
 
 Bei der Kostenberechnung sind insbesondere zu berücksichtigen:
 
-- a.[^18] die Kosten für den Arbeitsaufwand des eingesetzten Personals, einschliesslich der Sozialversicherungsbeiträge;
-- b.[^19] …
+- a.[^23] die Kosten für den Arbeitsaufwand des eingesetzten Personals, einschliesslich der Sozialversicherungsbeiträge;
+- b.[^24] …
 - c. die Kosten für die Benutzung der allgemeinen Infrastruktur, einschliesslich der Raumkosten, der Benutzung von Grossrechnern und anderer aufwendiger Einrichtungen;
 - d. die Kosten für die zusätzlich getätigten Sach- und Investitionsausgaben;
 - e. die anteilsmässigen Kosten für die allgemeinen Betriebs- und Verwaltungsaufwendungen;
@@ -188,9 +198,9 @@ Für Dienstleistungen, die auf Ersuchen hin ausserhalb des normalen Arbeitsablau
 
 Zu den Gebühren werden zusätzlich die Auslagen in Rechnung gestellt. Als Auslagen gelten Kosten, die für die einzelne Dienstleistung zusätzlich anfallen, namentlich:
 
-- a.[^20] Honorare für Expertinnen und Experten sowie Beauftragte;
+- a.[^25] Honorare für Expertinnen und Experten sowie Beauftragte;
 - b. Kosten, die durch Beweiserhebung, wissenschaftliche Untersuchungen, besondere Prüfungen oder für die Beschaffung von Unterlagen verursacht werden;
-- c.[^21] Porti, Telefon-, Telefax- und andere Übermittlungskosten;
+- c.[^26] Porti, Telefon-, Telefax- und andere Übermittlungskosten;
 - d. Reise- und Transportkosten;
 - e. Kosten für Arbeiten, welche die Anstalten zur Erbringung der Dienstleistung durch Dritte ausführen lassen;
 - f. Beschaffungs- oder Mietkosten von speziellen Maschinen oder Geräten, die zur Erfüllung der Dienstleistung eingesetzt werden müssen;
@@ -214,11 +224,11 @@ Die Anstaltsleitungen können die Gebühren ganz oder teilweise erlassen, wenn:
 
 Die Anstaltsleitungen können von den Gebührenpflichtigen einen Vorschuss verlangen.
 
-###### Art. 18–20[^22]
+###### Art. 18–20[^27]
 
 # 5. Abschnitt: …
 
-###### Art. 21 und 22[^23]
+###### Art. 21 und 22[^28]
 
 # 6. Abschnitt: Parkplatzgebühren
 
@@ -226,11 +236,11 @@ Die Anstaltsleitungen können von den Gebührenpflichtigen einen Vorschuss verla
 
 <sup>1</sup> Die Anstaltsleitungen erlassen für ihren Bereich eigene Parkordnungen.
 
-<sup>2</sup> Soweit die Bestimmungen dieses Abschnittes nichts anderes vorschreiben, gilt die Verordnung vom 20. Mai 1992[^24] über die Zuteilung von Parkplätzen in der Bundesverwaltung (Parkverordnung).
+<sup>2</sup> Soweit die Bestimmungen dieses Abschnittes nichts anderes vorschreiben, gilt die Verordnung vom 20. Mai 1992[^29] über die Zuteilung von Parkplätzen in der Bundesverwaltung (Parkverordnung).
 
 ###### Art. 24 Zuteilungskriterien
 
-<sup>1</sup> Die Zuteilungskriterien nach Artikel 3 der Parkverordnung[^25] gelten sinngemäss. Artikel 3 Absatz 3 Buchstabe a gilt auch für körperbehinderte Anstaltsangehörige ohne Dienstverhältnis, namentlich Studierende.
+<sup>1</sup> Die Zuteilungskriterien nach Artikel 3 der Parkverordnung[^30] gelten sinngemäss. Artikel 3 Absatz 3 Buchstabe a gilt auch für körperbehinderte Anstaltsangehörige ohne Dienstverhältnis, namentlich Studierende.
 
 <sup>2</sup> Bei der Zuteilung an übrige Bedienstete nach Artikel 3 Absatz 3 Buchstabe d der Parkverordnung kann entsprechend den örtlichen und betrieblichen Gegebenheiten vom Grundsatz abgewichen werden, wonach die im betreffenden Gebäude arbeitenden Bediensteten den Vorrang erhalten.
 
@@ -238,7 +248,7 @@ Die Anstaltsleitungen können von den Gebührenpflichtigen einen Vorschuss verla
 
 ###### Art. 25 Abweichungen bei den Gebührenansätzen
 
-<sup>1</sup> Die Anstalten können in begründeten Fällen, namentlich mit Rücksicht auf örtliche, betriebliche und bauliche Gegebenheiten, von den in Artikel 5 Absatz 2 der Parkverordnung[^26] genannten Ansätzen abweichen.
+<sup>1</sup> Die Anstalten können in begründeten Fällen, namentlich mit Rücksicht auf örtliche, betriebliche und bauliche Gegebenheiten, von den in Artikel 5 Absatz 2 der Parkverordnung[^31] genannten Ansätzen abweichen.
 
 <sup>2</sup>
 
@@ -249,7 +259,7 @@ Massgebende Kriterien für solche Abweichungen sind insbesondere:
 
 <sup>3</sup> Bei besonderen Veranstaltungen können Parkflächen gegen Gebühr vermietet werden.
 
-# 7. Abschnitt:[^27] Fälligkeit, Gebührenverfügung und Verjährung
+# 7. Abschnitt:[^32] Fälligkeit, Gebührenverfügung und Verjährung
 
 ###### Art. 25a
 
@@ -269,7 +279,7 @@ Massgebende Kriterien für solche Abweichungen sind insbesondere:
 
 <sup>2</sup> Die Verjährung wird durch jede Verwaltungshandlung unterbrochen, mit der die Gebührenforderung bei den Pflichtigen geltend gemacht wird.
 
-# 8. Abschnitt:[^28] Schlussbestimmungen
+# 8. Abschnitt:[^33] Schlussbestimmungen
 
 ###### Art. 26 Vollzug
 
@@ -279,12 +289,15 @@ Die Anstaltsleitungen sind mit dem Vollzug beauftragt.
 
 Es werden aufgehoben:
 
-- a. die Verordnung vom 12. September 1984[^29] über die Schulgelder der Hörer und übrigen Benützer der Eidgenössischen Technischen Hochschulen;
-- b. die Übergangsverordnung vom 31. März 1993[^30] über das Schulgeld der Eidgenössischen Technischen Hochschulen.
+- a. die Verordnung vom 12. September 1984[^34] über die Schulgelder der Hörer und übrigen Benützer der Eidgenössischen Technischen Hochschulen;
+- b. die Übergangsverordnung vom 31. März 1993[^35] über das Schulgeld der Eidgenössischen Technischen Hochschulen.
 
-###### Art. 28[^31] Übergangsbestimmungen zur Änderung vom 5. Juli 2018
+###### Art. 28[^36] Übergangsbestimmungen zur Änderung vom 5. Dezember 2024
 
-Die Höhe des Schulgeldes für die Zeit vom Herbstsemester 2018 bis und mit dem Frühjahrssemester 2020 richtet sich nach dem Anhang Ziffern 1<sup>bis</sup> und 1<sup>ter</sup>.
+Das Schulgeld nach bisherigem Recht bezahlen ausländische Studierende, die vor dem Inkrafttreten der Änderung vom 5. Dezember 2024:
+
+- a. an einer ETH immatrikuliert sind, bis zum Abschluss des Bachelorstudiums;
+- b. an einer ETH für das Masterstudium immatrikuliert sind, bis zum Abschluss des Masterstudiums.
 
 ###### Art. 29 Inkrafttreten
 
@@ -292,7 +305,7 @@ Diese Verordnung tritt am 1. Oktober 1995 in Kraft.
 
 Anhang
 
-(Art. 2 Abs. 9, 6 Abs. 2<sup>bis</sup> und 10 Abs. 2)
+(Art. 2 Abs. 9, 6 Abs. 2<sup>bis</sup>, 6*a* und 10 Abs. 2 und 2<sup>bis</sup>)
 
 # Schulgeld sowie andere Benutzungs- und Verwaltungsgebühren
 
@@ -302,6 +315,7 @@ Anhang
 |---|---|---|
 | 1.1 Semesterweise zu bezahlendes Schulgeld |  |  |
 | *1.1.1* *Studierende*im Bachelor- und Masterstudium | 730 | 730 |
+| *1.1.1**<sup>bis</sup>* *Ausländische Studierende im Sinn von Artikel 2 Absatz 1**<sup>bis</sup>* im Bachelor- und Masterstudium | 2190 | 2190 |
 | *1.1.2* *Studierende*im Urlaub mit Fächerbelegung, Gaststudierende sowie Hörerinnen und Hörer |  |  |
 | – pro Semesterwochenstunde (ETHZ) | 60 | – |
 | – oder pro Einheit Kreditpunkte (EPFL)(höchstens den entsprechenden Semesterbetrag) | – | 60 |
@@ -314,46 +328,6 @@ Anhang
 | – Schulgeld (im 1. Semester zu entrichten) | 730 | 730 |
 | – Kostenbeitrag individuell je nach Kurs |  |  |
 | *1.2.4* *Weiterbildungsprogramme gemäss Art. 6 Abs. 2**<sup>bis</sup>* | 730 | 730 |
-
-## 1<sup>bis</sup>. Schulgeld im Herbstsemester 2018 und im Frühjahrssemester 2019
-
-|  | ETHZ (in CHF) | EPFL (in CHF) |
-|---|---|---|
-| 1. Schulgeld |  |  |
-| 1.1 Semesterweise zu bezahlendes Schulgeld |  |  |
-| *1.1.1* *Studierende*im Bachelor- und Masterstudium | 580 | 580 |
-| *1.1.2* *Studierende*im Urlaub mit Fächerbelegung, Gaststudierende sowie Hörerinnen und Hörer |  |  |
-| – pro Semesterwochenstunde (ETHZ) | 50 | – |
-| – oder pro Einheit Kreditpunkte (EPFL)(höchstens den entsprechenden Semesterbetrag) | – | 50 |
-| 1.2 Einmaliges Schulgeld |  |  |
-| *1.2.1* *Doktorierende* (vor der Doktorprüfung) | 1200 | 1200 |
-| *1.2.2* *Masterprogramm der universitären Weiterbildung* |  |  |
-| – Schulgeld (je zur Hälfte im 1. und 2. Semester zu entrichten) | 1160 | 1160 |
-| – Kostenbeitrag individuell je nach Studiengang |  |  |
-| *1.2.3* *Weiterbildungszertifikat oder -diplom* |  |  |
-| – Schulgeld (im 1. Semester zu entrichten) | 580 | 580 |
-| – Kostenbeitrag individuell je nach Kurs |  |  |
-| *1.2.4* *Weiterbildungsprogramme gemäss Art. 6 Abs. 2**<sup>bis</sup>* | 580 | 580 |
-
-## 1<sup>ter</sup>. Schulgeld im Herbstsemester 2019 und im Frühjahrssemester 2020
-
-|  | ETHZ (in CHF) | EPFL (in CHF) |
-|---|---|---|
-| 1. Schulgeld |  |  |
-| 1.1 Semesterweise zu bezahlendes Schulgeld |  |  |
-| *1.1.1* *Studierende*im Bachelor- und Masterstudium | 660 | 660 |
-| *1.1.2* *Studierende*im Urlaub mit Fächerbelegung, Gaststudierende sowie Hörerinnen und Hörer |  |  |
-| – pro Semesterwochenstunde (ETHZ) | 50 | – |
-| – oder pro Einheit Kreditpunkte (EPFL)(höchstens den entsprechenden Semesterbetrag) | – | 50 |
-| 1.2 Einmaliges Schulgeld |  |  |
-| *1.2.1* *Doktorierende* (vor der Doktorprüfung) | 1350 | 1350 |
-| *1.2.2* *Masterprogramm der universitären Weiterbildung* |  |  |
-| – Schulgeld (je zur Hälfte im 1. und 2. Semester zu entrichten) | 1320 | 1320 |
-| – Kostenbeitrag individuell je nach Studiengang |  |  |
-| *1.2.3* *Weiterbildungszertifikat oder -diplom* |  |  |
-| – Schulgeld (im 1. Semester zu entrichten) | 660 | 660 |
-| – Kostenbeitrag individuell je nach Kurs |  |  |
-| *1.2.4* *Weiterbildungsprogramme gemäss Art. 6 Abs. 2**<sup>bis</sup>* | 660 | 660 |
 
 ## 2. Andere Benutzungs- und Verwaltungsgebühren
 
@@ -393,29 +367,34 @@ Anhang 2
 [^3]: SR 414.110
 [^4]: Fassung gemäss Ziff. I der V des ETH-Rates vom 3. März 2011, in Kraft seit 1. Mai. 2011 (AS 2011 1201).
 [^5]: Fassung gemäss Ziff. I der V des ETH-Rates vom 3. März 2011, in Kraft seit 1. Mai. 2011 (AS 2011 1201).
-[^6]: Fassung gemäss Ziff. I der V des ETH-Rates vom 3. März 2011, in Kraft seit 1. Mai. 2011 (AS 2011 1201).
-[^7]: Fassung gemäss Ziff. I der V des ETH-Rates vom 3. März 2011, in Kraft seit 1. Mai. 2011 (AS 2011 1201).
-[^8]: Fassung gemäss Ziff. I der V des ETH-Rates vom 3. März 2011, in Kraft seit 1. Mai. 2011 (AS 2011 1201).
-[^9]: Fassung gemäss Ziff. I der V des ETH-Rates vom 3. März 2011, in Kraft seit 1. Mai. 2011 (AS 2011 1201).
-[^10]: Eingefügt durch Ziff. I der V des ETH-Rates vom 8. Dez. 2016, in Kraft seit 15. Febr. 2017 (AS 2017 479).
-[^11]: Fassung gemäss Ziff. I der V des ETH-Rates vom 3. April 2008, in Kraft seit 1. Aug. 2008 (AS 2008 2263).
-[^12]: Eingefügt durch Ziff. I der V des ETH-Rates vom 3. März 2011, in Kraft seit 1. Mai. 2011 (AS 2011 1201).
+[^6]: Eingefügt durch Ziff. I der V des ETH-Rates vom 5. Dez. 2024, in Kraft seit 1. Mai 2025 (AS 2025 106).
+[^7]: Eingefügt durch Ziff. I der V des ETH-Rates vom 5. Dez. 2024, in Kraft seit 1. Mai 2025 (AS 2025 106).
+[^8]: Fassung gemäss Ziff. I der V des ETH-Rates vom 5. Dez. 2024, in Kraft seit 1. Mai 2025 (AS 2025 106).
+[^9]: Fassung gemäss Ziff. I der V des ETH-Rates vom 5. Dez. 2024, in Kraft seit 1. Mai 2025 (AS 2025 106).
+[^10]: Fassung gemäss Ziff. I der V des ETH-Rates vom 3. März 2011, in Kraft seit 1. Mai. 2011 (AS 2011 1201).
+[^11]: Fassung gemäss Ziff. I der V des ETH-Rates vom 3. März 2011, in Kraft seit 1. Mai. 2011 (AS 2011 1201).
+[^12]: Fassung gemäss Ziff. I der V des ETH-Rates vom 3. März 2011, in Kraft seit 1. Mai. 2011 (AS 2011 1201).
 [^13]: Fassung gemäss Ziff. I der V des ETH-Rates vom 3. März 2011, in Kraft seit 1. Mai. 2011 (AS 2011 1201).
-[^14]: Fassung gemäss Ziff. I der V des ETH-Rates vom 8. Dez. 2016, in Kraft seit 15. Febr. 2017 (AS 2017 479).
-[^15]: Eingefügt durch Ziff. I der V des ETH-Rates vom 8. Dez. 2016, in Kraft seit 15. Febr. 2017 (AS 2017 479).
-[^16]: Eingefügt durch Ziff. I der V des ETH-Rates vom 8. Dez. 2016, in Kraft seit 15. Febr. 2017 (AS 2017 479).
-[^17]: Fassung gemäss Ziff. I der V des ETH-Rates vom 3. März 2011, in Kraft seit 1. Mai. 2011 (AS 2011 1201).
+[^14]: Eingefügt durch Ziff. I der V des ETH-Rates vom 8. Dez. 2016, in Kraft seit 15. Febr. 2017 (AS 2017 479).
+[^15]: Eingefügt durch Ziff. I der V des ETH-Rates vom 5. Dez. 2024, in Kraft seit 1. Mai 2025 (AS 2025 106).
+[^16]: Fassung gemäss Ziff. I der V des ETH-Rates vom 3. April 2008, in Kraft seit 1. Aug. 2008 (AS 2008 2263).
+[^17]: Eingefügt durch Ziff. I der V des ETH-Rates vom 3. März 2011, in Kraft seit 1. Mai. 2011 (AS 2011 1201).
 [^18]: Fassung gemäss Ziff. I der V des ETH-Rates vom 3. März 2011, in Kraft seit 1. Mai. 2011 (AS 2011 1201).
-[^19]: Aufgehoben durch Ziff. I der V des ETH-Rates vom 3. März 2011, mit Wirkung seit 1. Mai. 2011 (AS 2011 1201).
-[^20]: Fassung gemäss Ziff. I der V des ETH-Rates vom 3. März 2011, in Kraft seit 1. Mai. 2011 (AS 2011 1201).
-[^21]: Fassung gemäss Ziff. I der V des ETH-Rates vom 3. März 2011, in Kraft seit 1. Mai. 2011 (AS 2011 1201).
-[^22]: Aufgehoben durch Ziff. I der V des ETH-Rates vom 3. März 2011, mit Wirkung seit 1. Mai. 2011 (AS 2011 1201).
-[^23]: Aufgehoben durch Ziff. I der V des ETH-Rates vom 3. März 2011, mit Wirkung seit 1. Mai. 2011 (AS 2011 1201).
-[^24]: SR 172.058.41
-[^25]: SR 172.058.41
-[^26]: SR 172.058.41
-[^27]: Eingefügt durch Ziff. I der V des ETH-Rates vom 3. März 2011, in Kraft seit 1. Mai. 2011 (AS 2011 1201).
-[^28]: Ursprünglich: 7. Abschnitt
-[^29]: [AS 1986 734]
-[^30]: [AS 1993 1443]
-[^31]: Fassung gemäss Ziff. I der V des ETH-Rates vom 5. Juli 2018, in Kraft seit 1. Sept. 2018 (AS 2018 2803).
+[^19]: Fassung gemäss Ziff. I der V des ETH-Rates vom 8. Dez. 2016, in Kraft seit 15. Febr. 2017 (AS 2017 479).
+[^20]: Eingefügt durch Ziff. I der V des ETH-Rates vom 8. Dez. 2016, in Kraft seit 15. Febr. 2017 (AS 2017 479).
+[^21]: Eingefügt durch Ziff. I der V des ETH-Rates vom 8. Dez. 2016, in Kraft seit 15. Febr. 2017 (AS 2017 479).
+[^22]: Fassung gemäss Ziff. I der V des ETH-Rates vom 3. März 2011, in Kraft seit 1. Mai. 2011 (AS 2011 1201).
+[^23]: Fassung gemäss Ziff. I der V des ETH-Rates vom 3. März 2011, in Kraft seit 1. Mai. 2011 (AS 2011 1201).
+[^24]: Aufgehoben durch Ziff. I der V des ETH-Rates vom 3. März 2011, mit Wirkung seit 1. Mai. 2011 (AS 2011 1201).
+[^25]: Fassung gemäss Ziff. I der V des ETH-Rates vom 3. März 2011, in Kraft seit 1. Mai. 2011 (AS 2011 1201).
+[^26]: Fassung gemäss Ziff. I der V des ETH-Rates vom 3. März 2011, in Kraft seit 1. Mai. 2011 (AS 2011 1201).
+[^27]: Aufgehoben durch Ziff. I der V des ETH-Rates vom 3. März 2011, mit Wirkung seit 1. Mai. 2011 (AS 2011 1201).
+[^28]: Aufgehoben durch Ziff. I der V des ETH-Rates vom 3. März 2011, mit Wirkung seit 1. Mai. 2011 (AS 2011 1201).
+[^29]: SR 172.058.41
+[^30]: SR 172.058.41
+[^31]: SR 172.058.41
+[^32]: Eingefügt durch Ziff. I der V des ETH-Rates vom 3. März 2011, in Kraft seit 1. Mai. 2011 (AS 2011 1201).
+[^33]: Ursprünglich: 7. Abschnitt
+[^34]: [AS 1986 734]
+[^35]: [AS 1993 1443]
+[^36]: Fassung gemäss Ziff. I der V des ETH-Rates vom 5. Dez. 2024, in Kraft seit 1. Mai 2025 (AS 2025 106).
