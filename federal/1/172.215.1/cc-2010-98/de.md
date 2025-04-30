@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/98"
 title: "Organisationsverordnung vom 17. Februar 2010 für das Eidgenössische Finanzdepartement (OV-EFD)"
 short: "OV-EFD"
 lang: "de"
-version: "2024-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/98/20240701/de/xml/fedlex-data-admin-ch-eli-cc-2010-98-20240701-de-xml-2.xml"
+version: "2025-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/98/20250501/de/xml/fedlex-data-admin-ch-eli-cc-2010-98-20250501-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Organisationsverordnung<br>für das Eidgenössische Finanzdepartement
 
 (OV-EFD)
 
-vom 17. Februar 2010 (Stand am 1. Juli 2024)
+vom 17. Februar 2010 (Stand am 1. Mai 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -186,7 +186,7 @@ Die EFV hat die folgenden besonderen Aufgaben:
 
 <sup>2</sup> Sie organisiert die Haushalt- und Rechnungsführung sowie die Zahlungsabwicklung in der Bundesverwaltung. Sie erlässt die dazu erforderlichen Weisungen.
 
-<sup>2bis</sup> Sie betreibt das System zur Stammdatenverwaltung (MDG[^33]) und erfüllt die übrigen Aufgaben der EFV nach dem 6. Kapitel der Verordnung vom 25. November 2020[^34] über die digitale Transformation und die Informatik.[^35]
+<sup>2bis</sup> Sie betreibt das Informationssystem zur Stammdatenverwaltung (MDG-System[^33]) und erfüllt die übrigen Aufgaben der EFV nach dem 4. Kapitel 3. Abschnitt der Digitalisierungsverordnung vom 2. April 2025[^34].[^35]
 
 <sup>3</sup>
 
@@ -504,8 +504,8 @@ Die nachstehenden Verordnungen werden wie folgt geändert:
 [^31]: Fassung gemäss Anhang Ziff. 4 der V vom 10. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 807).
 [^32]: Eingefügt durch Ziff. I der V vom 1. Juli 2015, in Kraft seit 1. Jan. 2016 (AS 2015 2241).
 [^33]: MDG = Master Data Governance
-[^34]: SR 172.010.58
-[^35]: Eingefügt durch Anhang Ziff. 3 der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5893).
+[^34]: SR 172.019.1
+[^35]: Eingefügt durch Anhang Ziff. 3 der V vom 25. Nov. 2020 (AS 2020 5893). Fassung gemäss Anhang 2 Ziff. II 8 der Digitalisierungsverordnung vom 2. April 2025, in Kraft seit 1. Mai 2025 (AS 2025 235).
 [^36]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 1. Okt. 2016 (AS 2016 4149).
 [^37]: Aufgehoben durch Anhang Ziff. 2 der V vom 14. Okt. 2015 (Optimierung Neues Rechnungsmodell und Neues Führungsmodell für die Bundesverwaltung), mit Wirkung seit 1. Jan. 2016 (AS 2015 4019).
 [^38]: Fassung gemäss Anhang Ziff. II 3 der Sprachenverordnung vom 4. Juni 2010, in Kraft seit 1. Juli 2010 (AS 2010 2653).
