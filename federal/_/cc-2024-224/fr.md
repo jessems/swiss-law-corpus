@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2024/224"
 title: "Ordonnance du 1er mai 2024 sur l’organisation des marchés publics de l’administration fédérale (Org-OMP)"
 short: "Org-OMP"
 lang: "fr"
-version: "2024-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/224/20240701/fr/xml/fedlex-data-admin-ch-eli-cc-2024-224-20240701-fr-xml-3.xml"
+version: "2025-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/224/20250501/fr/xml/fedlex-data-admin-ch-eli-cc-2024-224-20250501-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance<br>sur l’organisation des marchés publics de l’administration f�
 
 (Org-OMP)
 
-du 1<sup>er</sup> mai 2024 (État le 1<sup>er</sup> juillet 2024)
+du 1<sup>er</sup> mai 2024 (État le 1<sup>er</sup> mai 2025)
 
 Le Conseil fédéral suisse,
 
@@ -104,7 +104,7 @@ Les unités administratives suivantes acquièrent des marchandises et des servic
 
 <sup>2</sup> Les services d’achat centraux coopèrent pour recenser les besoins et veillent à un regroupement approprié des acquisitions. Ils se fondent à cet effet sur les besoins exprimés par les services demandeurs.
 
-<sup>3</sup> Le secteur Transformation numérique et gouvernance de l’informatique de la Chancellerie fédérale (secteur TNI de la ChF) encourage et soutient, en collaboration avec le service d’achat central compétent, le regroupement des acquisitions de marchandises et de services dans le domaine des technologies de l’information et de la communication (TIC).
+<sup>3</sup> Le secteur Transformation numérique et gouvernance de l’informatique de la Chancellerie fédérale (secteur TNI[^7]) encourage et soutient, en collaboration avec le service d’achat central compétent, le regroupement des acquisitions de marchandises et de services dans le domaine des technologies de l’information et de la communication (TIC).
 
 <sup>4</sup> L’appel d’offres d’une acquisition groupée est lancé par le service d’achat central compétent. Pour les acquisitions de marchandises et de services utilisés à des fins tant civiles que militaires, les services d’achat centraux déterminent les compétences au cas par cas.
 
@@ -122,7 +122,7 @@ Les unités administratives suivantes acquièrent des marchandises et des servic
 
 <sup>1</sup> Les services d’achat centraux acquièrent, dans la mesure du possible, des marchandises courantes qui satisfont à des exigences économiques, écologiques et sociales élevées tout au long de leur cycle de vie.
 
-<sup>2</sup> Ils respectent les directives du chancelier de la Confédération et du secteur TNI de la ChF pour toute acquisition de service informatique standard.
+<sup>2</sup> Ils respectent les directives du chancelier de la Confédération et du secteur TNI pour toute acquisition de service informatique standard.
 
 ###### Art. 10 Exceptions visées à l’art. 10 LMP
 
@@ -219,8 +219,8 @@ Les conditions ci-après doivent en outre être remplies pour les délégations 
 
 Les services d’achat centraux peuvent déléguer aux organisations suivantes l’exécution des procédures d’adjudication ci‑après:
 
-- a. acquisitions communes de moyens informatiques et de services en lien avec les moyens informatiques de la Confédération, des cantons et des communes: entreprise eOperations Suisse SA (art. 2 de l’ordonnance du 22 novembre 2023 sur l’utilisation de moyens électroniques pour l’exécution des tâches des autorités[^7]);
-- b. acquisitions communes d’applications et de systèmes de police, d’interfaces avec des tiers ou de moyens d’intervention communes à la Confédération et des cantons: corporation TIP Suisse (art. 3 de la Convention TIP du 2 septembre 2020[^8]).
+- a.[^8] acquisitions communes de moyens informatiques et de services en lien avec les moyens informatiques de la Confédération, des cantons et des communes: eOperations Suisse SA (art. 13 de l’ordonnance du 2 avril 2025 sur la numérisation[^9]);
+- b. acquisitions communes d’applications et de systèmes de police, d’interfaces avec des tiers ou de moyens d’intervention communes à la Confédération et des cantons: corporation TIP Suisse (art. 3 de la Convention TIP du 2 septembre 2020[^10]).
 
 <sup>2</sup> Le service d’achat central compétent conclut avec l’organisation un accord écrit qui fixe les modalités et les obligations liées à l’exécution de la procédure d’adjudication, y compris les obligations de *reporting*.
 
@@ -246,7 +246,7 @@ Les unités suivantes peuvent acquérir les marchandises et services ci-après:
 
 - a.
   la Pharmacie de l’armée:
-  - 1. pour tous les médicaments et les dispositifs médicaux au sens de la loi du 15 décembre 2000 sur les produits thérapeutiques (LPTh)[^9], y compris les prestations pour leur fabrication, leur autorisation de mise sur le marché, leur transport, leur stockage et leur distribution,
+  - 1. pour tous les médicaments et les dispositifs médicaux au sens de la loi du 15 décembre 2000 sur les produits thérapeutiques (LPTh)[^11], y compris les prestations pour leur fabrication, leur autorisation de mise sur le marché, leur transport, leur stockage et leur distribution,
   - 2. pour le matériel de formation médical de l’Armée suisse, y compris les prestations d’exploitation, de maintenance et de réparation;
 - b. l’Office fédéral de la santé publique: pour les services en vue de l’approvisionnement de la population en produits thérapeutiques essentiels à la lutte contre les maladies transmissibles selon la LPTh.
 
@@ -308,7 +308,7 @@ Le SCoA remplit notamment les tâches suivantes:
 - b. consolider au niveau de l’administration fédérale les données des départements et de la ChF, y compris celles qui servent au contrôle de la mise en œuvre de la stratégie de l’administration fédérale en matière d’acquisitions;
 - c. proposer des cours de formation et de perfectionnement sur le *controlling* des achats;
 - d. promouvoir et coordonner l’amélioration de la qualité des données relatives aux marchés publics;
-- e. établir chaque année une liste des marchés dont la valeur atteint au moins 50 000 francs, conformément à l’art. 27 de l’ordonnance du 12 février 2020 sur les marchés publics (OMP)[^10].
+- e. établir chaque année une liste des marchés dont la valeur atteint au moins 50 000 francs, conformément à l’art. 27 de l’ordonnance du 12 février 2020 sur les marchés publics (OMP)[^12].
 
 ###### Art. 29 Rapport et mesures
 
@@ -338,17 +338,17 @@ La CA remplit notamment les tâches suivantes:
 - b. élaborer et soutenir la mise en œuvre de la stratégie de l’administration fédérale en matière d’acquisitions, en collaborant avec la Conférence de coordination des services de la construction et des immeubles des maîtres d’ouvrage publics (KBOB);
 - c. se prononcer sur des questions fondamentales ayant trait à la politique et à la stratégie en matière d’acquisitions, et émettre des recommandations à ce sujet;
 - d. promouvoir des acquisitions durables sur les plans économique, écologique et social;
-- e. encourager l’utilisation des technologies modernes dans les marchés publics, en collaborant avec le secteur TNI de la ChF;
+- e. encourager l’utilisation des technologies modernes dans les marchés publics, en collaborant avec le secteur TNI;
 - f. encourager et soutenir la prévention de la corruption dans les marchés publics de la Confédération;
-- g. promouvoir le plurilinguisme dans les marchés publics de la Confédération conformément à la loi du 5 octobre 2007 sur les langues[^11];
+- g. promouvoir le plurilinguisme dans les marchés publics de la Confédération conformément à la loi du 5 octobre 2007 sur les langues[^13];
 - h. approuver les programmes de formation et de perfectionnement du CCMP;
 - i. édicter les conditions générales de la Confédération, en veillant à ce qu’elles soient harmonisées autant que possible avec celles des Chemins de fer fédéraux (CFF) et de La Poste Suisse SA (Poste);
 - j. assurer la coordination entre les services d’achat centraux et les services demandeurs;
 - k. décider de l’octroi des délégations spéciales;
 - l. coordonner les travaux des services spécialisés visés au chapitre 6 et favoriser l’accès centralisé des services d’achat aux instruments dont disposent ces services;
 - m. diriger le Centre de compétence de la Confédération pour Simap, qui représente la Confédération au sein de l’association simap.ch;
-- n. publier chaque année une liste des marchés dont la valeur atteint au moins 50 000 francs, conformément à l’art. 27 OMP[^12];
-- o. coordonner les rémunérations pour les copies de l’administration fédérale centrale visées à l’art. 20, al. 2, de la loi du 9 octobre 1992 sur le droit d’auteur[^13].
+- n. publier chaque année une liste des marchés dont la valeur atteint au moins 50 000 francs, conformément à l’art. 27 OMP[^14];
+- o. coordonner les rémunérations pour les copies de l’administration fédérale centrale visées à l’art. 20, al. 2, de la loi du 9 octobre 1992 sur le droit d’auteur[^15].
 
 <sup>3</sup> La CA traite en étroite collaboration avec la KBOB les sujets présentant des intérêts communs.
 
@@ -361,7 +361,7 @@ La CA remplit notamment les tâches suivantes:
 La CA comprend dix membres au maximum. Ceux-ci se recrutent notamment au sein des unités suivantes:
 
 - a. les services d’achat centraux;
-- b. le secteur TNI de la ChF;
+- b. le secteur TNI;
 - c. l’Office fédéral de l’environnement (OFEV);
 - d. le Secrétariat d’État à l’économie (SECO);
 - e. le Secrétariat général du DFAE.
@@ -498,11 +498,11 @@ Si aucune solution à l’amiable n’est trouvée, les unités suivantes tranch
 
 ###### Art. 44 Abrogation et modification d’autres actes
 
-<sup>1</sup> L’ordonnance du 24 octobre 2012 sur l’organisation des marchés publics de l’administration fédérale[^14] est abrogée.
+<sup>1</sup> L’ordonnance du 24 octobre 2012 sur l’organisation des marchés publics de l’administration fédérale[^16] est abrogée.
 
 <sup>2</sup> Les actes mentionnés ci-après sont modifiés comme suit:
 
-…[^15]
+…[^17]
 
 ###### Art. 45 Entrée en vigueur
 
@@ -528,7 +528,7 @@ Annexe 1
 | Évaluation des offres | Évaluation des offres | Évaluation des offres |  |
 | Rédaction d’un rapport d’évaluation | Rédaction d’un rapport d’évaluation | Rédaction d’un rapport d’évaluation |  |
 | Adjudication (art. 4, al. 2, let. c) |  |  |  |
-| Publication de l’adjudication | Publication de l’adjudication | Publication de l’adjudication[^16] | Publication de l’adjudication[^17] |
+| Publication de l’adjudication | Publication de l’adjudication | Publication de l’adjudication[^18] | Publication de l’adjudication[^19] |
 | Conclusion du contrat (art. 4, al. 2, let. d) |  |  |  |
 
 Annexe 2
@@ -556,7 +556,7 @@ Annexe 2
 | Marchandises, services et location de services liés aux TIC, sous réserve des dispositions ci-après |  | x |  |  |
 | Marchandises, services et location de services liés aux TIC indispensables à des fins de défense et de sécurité ou dans le cadre de l’acquisition d’armes, de munitions, de matériel de guerre | x |  |  |  |
 | Marchandises et services dont la destination première est la cryptographie (chiffrement de caractères et de données) ou la cryptanalyse (déchiffrement sans connaissance de la clé) | x |  |  |  |
-| Marchandises et services, TIC comprises, pour les parties intégrantes des routes nationales énumérées dans l’ordonnance du 7 novembre 2007 sur les routes nationales[^18] |  |  |  | x |
+| Marchandises et services, TIC comprises, pour les parties intégrantes des routes nationales énumérées dans l’ordonnance du 7 novembre 2007 sur les routes nationales[^20] |  |  |  | x |
 | Réservation de vols, acquisition de prestations d’hôtellerie et réservations d’hôtel, notamment par des tiers, acquisition d’autres prestations telles que la réservation et la location de voitures et de services de limousine, en relation avec des voyages d’affaires de la Confédération |  |  | x |  |
 | La compétence en matière d’acquisition de marchandises inclut l’achat de prestations d’exploitation, de maintenance et d’assistance. |  |  |  |  |
 
@@ -645,15 +645,17 @@ Légendes:
 [^4]: RS 172.019
 [^5]: RS 172.010.1
 [^6]: RS 172.010.21
-[^7]: RS 172.019.1
-[^8]: RS 367.1
-[^9]: RS 812.21
-[^10]: RS 172.056.11
-[^11]: RS 441.1
+[^7]: La dénomination de l'unité administrative a été adaptée au 1er mai 2025 en application de l'art. 20, al. 2, de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1). Il a été tenu compte de cette mod. dans tout le texte.
+[^8]: Nouvelle teneur selon l’annexe 2 ch. II 5 de l’O du 2 avr. 2025 sur la numérisation, en vigueur depuis le 1er mai 2025 (RO 2025 235).
+[^9]: RS 172.019.1
+[^10]: RS 367.1
+[^11]: RS 812.21
 [^12]: RS 172.056.11
-[^13]: RS 231.1
-[^14]: [RO 2012 5935; 2015 549, 4873; 2018 2429; 2020 691 art. 31 al. 2 ch. 2, 5871 annexe ch. 9]
-[^15]: Les mod. peuvent être consultées au RO 2024 224.
-[^16]: Pour les acquisitions dont la valeur atteint la valeur seuil déterminante pour la procédure ouverte ou la procédure sélective, à l’exception des adjudications visées à l’art. 20, al. 3, LMP.
-[^17]: Pour les acquisitions dont la valeur atteint la valeur seuil déterminante pour la procédure ouverte ou la procédure sélective, à l’exception des adjudications visées à l’annexe 5, ch. 1, let. c et d, LMP.
-[^18]: RS 725.111
+[^13]: RS 441.1
+[^14]: RS 172.056.11
+[^15]: RS 231.1
+[^16]: [RO 2012 5935; 2015 549, 4873; 2018 2429; 2020 691 art. 31 al. 2 ch. 2, 5871 annexe ch. 9]
+[^17]: Les mod. peuvent être consultées au RO 2024 224.
+[^18]: Pour les acquisitions dont la valeur atteint la valeur seuil déterminante pour la procédure ouverte ou la procédure sélective, à l’exception des adjudications visées à l’art. 20, al. 3, LMP.
+[^19]: Pour les acquisitions dont la valeur atteint la valeur seuil déterminante pour la procédure ouverte ou la procédure sélective, à l’exception des adjudications visées à l’annexe 5, ch. 1, let. c et d, LMP.
+[^20]: RS 725.111
