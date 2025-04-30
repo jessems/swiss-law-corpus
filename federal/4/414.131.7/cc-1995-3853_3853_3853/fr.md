@@ -4,8 +4,8 @@ sr: "414.131.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/3853_3853_3853"
 title: "Ordonnance du Conseil des EPF du 31 mai 1995 sur les taxes perçues dans le domaine des Ecoles polytechniques fédérales (Ordonnance sur les taxes du domaine des EPF)"
 lang: "fr"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3853_3853_3853/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-1995-3853_3853_3853-20230101-fr-xml-4.xml"
+version: "2025-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3853_3853_3853/20250501/fr/xml/fedlex-data-admin-ch-eli-cc-1995-3853_3853_3853-20250501-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance du Conseil des EPF<br>sur les taxes perçues dans le domaine des Éco
 
 (Ordonnance sur les taxes du domaine des EPF)[^1]
 
-du 31 mai 1995 (État le 1<sup>er</sup> janvier 2023)
+du 31 mai 1995 (État le 1<sup>er</sup> mai 2025)
 
 Le Conseil des Écoles polytechniques fédérales,
 
@@ -34,6 +34,10 @@ La présente ordonnance régit les taxes perçues pour l’enseignement, les act
 ###### Art. 2[^5] Taxes d’études pour la formation menant au bachelor ou au master
 
 <sup>1</sup> Les étudiants versent une taxe d’étude pour chaque semestre du bachelor et du master et, pour l’EPF de Lausanne (EPFL), du CMS (cours de mathématiques spéciales). Cela vaut également pour tout semestre entamé.
+
+<sup>1bis</sup> La taxe d’étude visée à l’al. 1 est trois fois plus élevée pour les étudiants étrangers qui élisent domicile en Suisse ou dans la Principauté de Liechtenstein pour étudier ou qui ne sont domiciliés dans aucun de ces deux pays. On considère que quelqu’un élit domicile pour étudier lorsque la personne concernée n’était domiciliée ni en Suisse ni dans la Principauté de Liechtenstein au moment de l’obtention du certificat donnant droit à l’admission aux études dans une haute école.[^6]
+
+<sup>1ter</sup> S’agissant de la taxe d’étude, les étudiants de nationalité liechtensteinoise bénéficient de l’égalité de traitement avec les étudiants suisses. L’égalité de traitement en matière de taxe d’étude est également valable pour les étudiants provenant d’un autre État membre de l’Association européenne de libre-échange ou d’un État membre de l’Union européenne s’ils sont salariés, indépendants ou membres de la famille de personnes qui exercent leur droit de libre circulation en Suisse. L’égalité en matière de taxe d’étude s’applique aux enfants de ces personnes pour autant qu’ils soient domiciliés en Suisse.[^7]
 
 <sup>2</sup>
 
@@ -54,15 +58,15 @@ Les directions des écoles exonèrent du paiement de la taxe d’étude les étu
 - a. sont soumis à une taxe d’étude régulière dans leur université, et
 - b. suivent des cours dans l’une des EPF dans le cadre d’une collaboration institutionnelle.
 
-<sup>6</sup> Pour les formations dispensées en partenariat avec d’autres hautes écoles, les partenaires déterminent à quelle école la taxe d’étude doit être versée. S’il s’agit d’une EPF, la taxe d’étude est réglée par l’al. 1.
+<sup>6</sup> Pour les formations dispensées en partenariat avec d’autres hautes écoles, les partenaires déterminent à quelle école la taxe d’étude doit être versée. S’il s’agit d’une EPF, la taxe d’étude est réglée par les al. 1 et 1<sup>bis</sup>.[^8]
 
 <sup>7</sup> Les étudiants immatriculés aussi bien dans une filière de bachelor que dans la filière de master consécutive ne versent qu’une taxe d’étude.
 
-<sup>8</sup> Pour le travail de master, la taxe d’étude selon l’al. 1 doit être versée au cours du semestre où l’étudiant a consacré le plus de temps à ce travail.
+<sup>8</sup> Pour le travail de master, la taxe d’étude selon les al. 1 et 1<sup>bis</sup> doit être versée au cours du semestre où l’étudiant a consacré le plus de temps à ce travail.[^9]
 
 <sup>9</sup> Le montant de la taxe d’étude est réglé à l’annexe, ch. 1.
 
-###### Art. 3[^6] Taxes d’études pour les formations didactiques de l’EPFZ
+###### Art. 3[^10] Taxes d’études pour les formations didactiques de l’EPFZ
 
 Les personnes qui, durant ou après leurs études, terminent une formation didactique complémentaire à l’EPF de Zurich, versent:
 
@@ -73,9 +77,9 @@ Les personnes qui, durant ou après leurs études, terminent une formation didac
 
 <sup>1</sup> Les étudiants hôtes et les auditeurs effectuant des travaux autonomes pour lesquels ils utilisent l’infrastructure de l’école, doivent acquitter une taxe dont le montant est fixé et perçue par les directions des écoles.
 
-<sup>2</sup> Ne sont pas considérés comme des travaux autonomes les travaux de semestre, les travaux de bachelor et de master et les thèses de doctorat.[^7]
+<sup>2</sup> Ne sont pas considérés comme des travaux autonomes les travaux de semestre, les travaux de bachelor et de master et les thèses de doctorat.[^11]
 
-###### Art. 5[^8] Taxe de doctorat
+###### Art. 5[^12] Taxe de doctorat
 
 <sup>1</sup> Les candidats au doctorat versent une taxe forfaitaire unique.
 
@@ -83,13 +87,13 @@ Les personnes qui, durant ou après leurs études, terminent une formation didac
 
 <sup>3</sup> La taxe est payable au moment de l’inscription à l’examen de doctorat.
 
-###### Art. 6[^9] Taxes de participation et autres taxes pour la formation continue et la formation approfondie universitaires
+###### Art. 6[^13] Taxes de participation et autres taxes pour la formation continue et la formation approfondie universitaires
 
 <sup>1</sup> Les personnes qui suivent des programmes de formation continue universitaire de types «Master of Advanced Studies» (MAS), «Master of Business Administration» (MBA) ou «Executive Master» (EM) versent pour l’ensemble du programme une taxe d’étude correspondant au double de la taxe d’étude semestrielle visée à l’art. 2, al. 1.
 
 <sup>2</sup> Les personnes qui suivent des programmes de formation continue en vue de l’obtention d’un certificat ou d’un diplôme «Certificate of Advanced Studies» (CAS) ou «Diploma of Advanced Studies» (DAS) versent pour l’ensemble du programme une taxe d’étude correspondant à la taxe d’étude semestrielle visée à l’art. 2, al. 1.
 
-<sup>2bis</sup> Les personnes qui suivent des programmes de formation continue qui ne relèvent pas des al. 1 et 2 versent une taxe d’étude pour l’ensemble du programme. Le montant de la taxe d’étude est fixé au ch. 1.2.4 de l’annexe.[^10]
+<sup>2bis</sup> Les personnes qui suivent des programmes de formation continue qui ne relèvent pas des al. 1 et 2 versent une taxe d’étude pour l’ensemble du programme. Le montant de la taxe d’étude est fixé au ch. 1.2.4 de l’annexe.[^14]
 
 <sup>3</sup> Pour les programmes de formation continue, les participants versent, en outre, une contribution aux frais correspondant au prix du marché; cette contribution est destinée à couvrir les dépenses supplémentaires telles que celles liées au personnel enseignant supplémentaire, à l’infrastructure particulière, au matériel d’enseignement, aux frais de laboratoires et aux frais administratifs. Les montants de ces contributions sont fixés par les directions des écoles au cas par cas.
 
@@ -97,30 +101,36 @@ Les personnes qui, durant ou après leurs études, terminent une formation didac
 
 <sup>5</sup> Lorsque le retrait d’une inscription à un programme de formation continue ou une formation non certifiante n’est pas annoncé dans les délais ou qu’une personne interrompt sa formation, les taxes sont perçues intégralement ou partiellement. Les directions des établissements fixent les modalités.
 
+###### Art. 6a[^15] Adaptation des taxes d’études au renchérissement
+
+<sup>1</sup> Les taxes d’études visées aux art. 2 à 6 et au ch. 1 de l’annexe sont basées sur le niveau de l’indice suisse des prix à la consommation de mai 2024, à savoir 107,7 points.
+
+<sup>2</sup> Le Conseil des EPF adapte le montant des taxes d’études visées aux art. 2 à 6, qui figure au ch. 1 de l’annexe, tous les quatre ans en fonction du niveau de l’indice suisse des prix à la consommation du mois de mai de l’année précédente, la première adaptation ayant lieu au semestre d’automne 2029.
+
 ###### Art. 7 Taxes d’utilisation des installations spéciales
 
 Pour l’utilisation des installations spéciales, telles que les bibliothèques, les centres de calcul, les centres de langues et les locaux disponibles, les directions des établissements peuvent fixer et percevoir des taxes dans la mesure où l’utilisation de cette infrastructure n’est pas couverte par d’autres taxes.
 
-###### Art. 8[^11] Exemption de la taxe d’étude et d’autres taxes d’utilisation
+###### Art. 8[^16] Exemption de la taxe d’étude et d’autres taxes d’utilisation
 
 Les directions des établissements peuvent à la demande de personnes nécessiteuses leur accorder l’exemption totale ou partielle de la taxe d’étude et d’autres taxes d’utilisation.
 
 ###### Art. 9 Exonération de la taxe d’étude
 
-<sup>1</sup> Les agents du domaine des EPF participant à des enseignements de formation continue sont exonérés de la taxe d’étude lorsque la formation continue suivie a été approuvée par leurs supérieurs.[^12]
+<sup>1</sup> Les agents du domaine des EPF participant à des enseignements de formation continue sont exonérés de la taxe d’étude lorsque la formation continue suivie a été approuvée par leurs supérieurs.[^17]
 
-<sup>2</sup> Les agents du domaine des EPF qui s’inscrivent comme auditeurs sont exonérés de la taxe d’étude.[^13]
+<sup>2</sup> Les agents du domaine des EPF qui s’inscrivent comme auditeurs sont exonérés de la taxe d’étude.[^18]
 
 # Section 3 Taxes administratives
 
-###### Art. 10[^14]
+###### Art. 10[^19]
 
 <sup>1</sup>
 
 Des taxes administratives doivent être versées pour:
 
-- a.[^15] l’inscription à une EPF en qualité d’étudiant ou de doctorant ou en qualité de candidat à l’examen d’admission;
-- a<sup>bis</sup>.[^16] la participation au test d’aptitudes aux études de bachelor en médecine humaine;
+- a.[^20] l’inscription à une EPF en qualité d’étudiant ou de doctorant ou en qualité de candidat à l’examen d’admission;
+- a<sup>bis</sup>.[^21] la participation au test d’aptitudes aux études de bachelor en médecine humaine;
 - b. les examens d’admission des étudiants et des candidats au doctorat;
 - c. un changement de filière;
 - d. le non-respect d’un délai prescrit;
@@ -130,7 +140,7 @@ Des taxes administratives doivent être versées pour:
 
 <sup>2</sup> Le montant des taxes administratives est réglé à l’annexe, ch. 2.
 
-<sup>2bis</sup> La direction de l’EPF de Zurich peut adapter le ch. 2.2.5 de l’annexe concernant les taxes à percevoir pour la participation au test d’aptitudes aux études de bachelor en médecine humaine. Elle se base pour cela sur les décisions prises par la Conférence suisse des hautes écoles.[^17]
+<sup>2bis</sup> La direction de l’EPF de Zurich peut adapter le ch. 2.2.5 de l’annexe concernant les taxes à percevoir pour la participation au test d’aptitudes aux études de bachelor en médecine humaine. Elle se base pour cela sur les décisions prises par la Conférence suisse des hautes écoles.[^22]
 
 <sup>3</sup>
 
@@ -161,7 +171,7 @@ Les directions des écoles peuvent fixer d’autres taxes pour:
 
 ###### Art. 13 Nature et calcul de la taxe
 
-<sup>1</sup> Les directions des établissements fixent la nature et le montant des taxes. Elles tiennent compte du principe de la couverture des frais et du principe de l’équivalence.[^18]
+<sup>1</sup> Les directions des établissements fixent la nature et le montant des taxes. Elles tiennent compte du principe de la couverture des frais et du principe de l’équivalence.[^23]
 
 <sup>2</sup> Le barème établi tient compte de l’ampleur et de la difficulté de la prestation.
 
@@ -169,8 +179,8 @@ Les directions des écoles peuvent fixer d’autres taxes pour:
 
 Le calcul des coûts tient en particulier compte des éléments suivants:
 
-- a.[^19] les coûts du travail du personnel engagé, cotisations d’assurances sociales comprises;
-- b.[^20] …
+- a.[^24] les coûts du travail du personnel engagé, cotisations d’assurances sociales comprises;
+- b.[^25] …
 - c. coût d’utilisation de l’infrastructure générale, frais de locaux et d’utilisation des gros calculateurs et des autres installations coûteuses compris;
 - d. montant des dépenses supplémentaires pour le matériel et les investissements,
 - e. quote-part des frais généraux d’exploitation et d’administration;
@@ -188,9 +198,9 @@ Pour les prestations effectuées, sur demande, en dehors des procédures ou des 
 
 Les débours sont comptés en sus des taxes. Sont réputés débours les coûts supplémentaires liés à une prestation, notamment:
 
-- a.[^21] les honoraires d’experts et de mandataires;
+- a.[^26] les honoraires d’experts et de mandataires;
 - b. les frais occasionnés par l’administration de la preuve, les expertises scientifiques, les examens spéciaux ou la constitution d’une documentation;
-- c.[^22] les frais de port, de téléphone, de télécopieur et autres moyens de transmission;
+- c.[^27] les frais de port, de téléphone, de télécopieur et autres moyens de transmission;
 - d. les frais de déplacement et de transport;
 - e. les frais afférents aux travaux que les établissements confient à des tiers en vue de l’exécution de la prestation;
 - f. les frais d’acquisition ou de location d’outils ou de machines spéciales nécessaires à l’exécution de la prestation;
@@ -214,11 +224,11 @@ Les directions des établissements peuvent accorder l’exemption complète ou p
 
 Les directions des établissements peuvent exiger une avance de l’assujetti.
 
-###### Art. 18 à 20[^23]
+###### Art. 18 à 20[^28]
 
 # Section 5 …
 
-###### Art. 21 et 22[^24]
+###### Art. 21 et 22[^29]
 
 # Section 6 Taxes de stationnement
 
@@ -226,11 +236,11 @@ Les directions des établissements peuvent exiger une avance de l’assujetti.
 
 <sup>1</sup> Les directions des établissements fixent leur propre règlement de stationnement pour leur domaine.
 
-<sup>2</sup> Sous réserve des dérogations suivantes, l’ordonnance du 20 mai 1992 concernant l’attribution de places de stationnement dans l’administration fédérale[^25] (ordonnance) est applicable.
+<sup>2</sup> Sous réserve des dérogations suivantes, l’ordonnance du 20 mai 1992 concernant l’attribution de places de stationnement dans l’administration fédérale[^30] (ordonnance) est applicable.
 
 ###### Art. 24 Critères d’attribution
 
-<sup>1</sup> Les critères d’attribution prévus à l’art. 3 de l’ordonnance[^26] s’appliquent par analogie. L’art. 3, al. 3, let. a, s’applique aussi aux personnes handicapées relevant des établissements qui n’y sont pas liées par des rapports de service, notamment aux étudiants.
+<sup>1</sup> Les critères d’attribution prévus à l’art. 3 de l’ordonnance[^31] s’appliquent par analogie. L’art. 3, al. 3, let. a, s’applique aussi aux personnes handicapées relevant des établissements qui n’y sont pas liées par des rapports de service, notamment aux étudiants.
 
 <sup>2</sup> Pour ce qui est de l’attribution de places de stationnement aux autres agents conformément à l’art. 3, al. 3, let. d, de l’ordonnance, il est possible, en fonction des conditions locales et des circonstances particulières, de déroger au principe selon lequel les agents travaillant dans l’immeuble concerné ont la priorité.
 
@@ -238,7 +248,7 @@ Les directions des établissements peuvent exiger une avance de l’assujetti.
 
 ###### Art. 25 Dérogations au barème des taxes
 
-<sup>1</sup> Les établissements peuvent, dans des cas dûment justifiés, et compte tenu notamment des conditions locales, des circonstances particulières et de la configuration des bâtiments, déroger au barème mentionné à l’art. 5, al. 2, de l’ordonnance[^27].
+<sup>1</sup> Les établissements peuvent, dans des cas dûment justifiés, et compte tenu notamment des conditions locales, des circonstances particulières et de la configuration des bâtiments, déroger au barème mentionné à l’art. 5, al. 2, de l’ordonnance[^32].
 
 <sup>2</sup>
 
@@ -249,7 +259,7 @@ Les critères déterminants à cet égard sont notamment les suivants:
 
 <sup>3</sup> Lors de manifestations spéciales, les surfaces de stationnement peuvent être mises en location contre paiement des taxes.
 
-# Section 7[^28] Échéance, décision concernant la taxe et prescription
+# Section 7[^33] Échéance, décision concernant la taxe et prescription
 
 ###### Art. 25a
 
@@ -269,7 +279,7 @@ Les critères déterminants à cet égard sont notamment les suivants:
 
 <sup>2</sup> La prescription est interrompue par tout acte administratif faisant valoir la créance auprès de l’assujetti.
 
-# Section 8[^29] Dispositions finales
+# Section 8[^34] Dispositions finales
 
 ###### Art. 26 Exécution
 
@@ -279,12 +289,15 @@ Les directions des établissements sont chargées de l’exécution de la prése
 
 Sont abrogées:
 
-- a. l’ordonnance du 12 septembre 1984 sur les taxes d’inscription des auditeurs et des autres utilisateurs des Écoles polytechniques fédérales[^30];
-- b. l’ordonnance transitoire du 31 mars 1993 sur la taxe d’inscription aux Écoles polytechniques fédérales[^31].
+- a. l’ordonnance du 12 septembre 1984 sur les taxes d’inscription des auditeurs et des autres utilisateurs des Écoles polytechniques fédérales[^35];
+- b. l’ordonnance transitoire du 31 mars 1993 sur la taxe d’inscription aux Écoles polytechniques fédérales[^36].
 
-###### Art. 28[^32] Disposition transitoire relative à la modification du 5 juillet 2018
+###### Art. 28[^37] Disposition transitoire relative à la modification du 5 décembre 2024
 
-Le montant des taxes d’études pour la période allant du semestre d’automne 2018 au semestre de printemps 2020 inclus est régi par les ch. 1<sup>bis</sup> et 1<sup>ter</sup> de l’annexe.
+Versent la taxe d’étude selon l’ancien droit:
+
+- a. les étudiants étrangers immatriculés dans une EPF avant l’entrée en vigueur de la modification du 5 décembre 2024, jusqu’ à la fin du bachelor;
+- b. les étudiants étrangers immatriculés en master dans une EPF avant l’entrée en vigueur de la modification du 5 décembre 2024, jusqu’à la fin du master.
 
 ###### Art. 29 Entrée en vigueur
 
@@ -292,7 +305,7 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> octobre 1995.
 
 Annexe
 
-(art. 2, al. 9, 6, al. 2<sup>bis</sup>, et 10, al. 2)
+(art. 2, al. 9, 6, al. 2<sup>bis</sup>, 6*a* et 10, al. 2 et 2<sup>bis</sup>)
 
 # Taxes d’études et autres taxes d’utilisation et d’administration
 
@@ -303,6 +316,7 @@ Annexe
 | 1. Taxes d’études |  |  |
 | 1.1 Taxes d’études par semestre |  |  |
 | *1.1.1* *Étudiants*en formation de bachelor et de master | 730 | 730 |
+| *1.1.1**<sup>bis</sup>* *Étudiants étrangers* *au sens de l’art. 2, al. 1**<sup>bis</sup>**,* en formation de bachelor et de master | 2190 | 2190 |
 | *1.1.2* *Étudiants*en congé suivant des matières séparées, étudiants hôtes et auditeurs |  |  |
 | – par heure de cours hebdomadaire par semestre (EPFZ) | 60 | – |
 | – par unité de crédit ECTS (EPFL)(au maximum montant semestriel correspondant) | – | 60 |
@@ -315,46 +329,6 @@ Annexe
 | – taxe d’étude (payable au 1<sup>er</sup> semestre) | 730 | 730 |
 | – contribution aux frais variable selon le programme |  |  |
 | *1.2.4* *Programme de formation continue selon l’art. 6, al. 2**<sup>bis</sup>* | 730 | 730 |
-
-## 1<sup>bis</sup>. Taxes d’études pour la période allant du semestre d’automne 2018 au semestre de printemps 2019
-
-|  | EPFZ (en francs) | EPFL (en francs) |
-|---|---|---|
-| 1. Taxes d’études |  |  |
-| 1.1 Taxes d’études par semestre |  |  |
-| *1.1.1* *Étudiants*en formation de bachelor et de master | 580 | 580 |
-| *1.1.2* *Étudiants*en congé suivant des matières séparées, étudiants hôtes et auditeurs |  |  |
-| – par heure de cours hebdomadaire par semestre (EPFZ) | 50 | – |
-| – par unité de crédit ECTS (EPFL)(au maximum montant semestriel correspondant) | – | 50 |
-| 1.2 Taxe d’études unique |  |  |
-| *1.2.1* *Doctorants*(avant l’examen de doctorat) | 1200 | 1200 |
-| *1.2.2* *Programme de formation continue universitaire: MAS, MBA, EM* |  |  |
-| – taxe d’études (payable pour moitié au 1<sup>er</sup> semestre et pour moitié au 2<sup>e</sup> semestre) | 1160 | 1160 |
-| – contribution aux frais variable selon le programme |  |  |
-| *1.2.3* *Programme de formation continue: CAS ou DAS* |  |  |
-| – taxe d’études (payable au 1<sup>er</sup> semestre) | 580 | 580 |
-| – contribution aux frais variable selon le programme |  |  |
-| *1.2.4* *Programme de formation continue selon l’art. 6, al. 2**<sup>bis</sup>* | 580 | 580 |
-
-## 1<sup>ter</sup>. Taxes d’études pour la période allant du semestre d’automne 2019 au semestre de printemps 2020
-
-|  | EPFZ (en francs) | EPFL (en francs) |
-|---|---|---|
-| 1. Taxes d’études |  |  |
-| 1.1 Taxes d’études par semestre |  |  |
-| *1.1.1* *Étudiants*en formation de bachelor et de master | 660 | 660 |
-| *1.1.2* *Étudiants*en congé suivant des matières séparées, étudiants hôtes et auditeurs |  |  |
-| – par heure de cours hebdomadaire par semestre (EPFZ) | 50 | – |
-| – par unité de crédit ECTS (EPFL)(au maximum montant semestriel correspondant) | – | 50 |
-| 1.2 Taxe d’étude unique |  |  |
-| *1.2.1* *Doctorants*(avant l’examen de doctorat) | 1350 | 1350 |
-| *1.2.2* *Programme de formation continue universitaire: MAS, MBA, EM* |  |  |
-| – taxe d’étude (payable pour moitié au 1<sup>er</sup> semestre et pour moitié au 2<sup>e</sup> semestre) | 1320 | 1320 |
-| – contribution aux frais variable selon le programme |  |  |
-| *1.2.3* *Programme de formation continue: CAS ou DAS* |  |  |
-| – taxe d’étude (payable au 1<sup>er</sup> semestre) | 660 | 660 |
-| – contribution aux frais variable selon le programme |  |  |
-| *1.2.4* *Programme de formation continue selon l’art. 6, al. 2**<sup>bis</sup>* | 660 | 660 |
 
 ## 2. Autres taxes d’utilisation et d’administration
 
@@ -394,30 +368,35 @@ Annexe 2
 [^3]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 3 mars 2011, en vigueur depuis le 1er mai 2011 (RO 2011 1201).
 [^4]: Nouvelle expression selon le ch. I de l’O du Conseil des EPF du 5 juil. 2018, en vigueur depuis le 1er sept. 2018 (RO 2018 2803). Il a été tenu compte de cette mod. dans tout le texte.
 [^5]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 3 mars 2011, en vigueur depuis le 1er mai 2011 (RO 2011 1201).
-[^6]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 3 mars 2011, en vigueur depuis le 1er mai 2011 (RO 2011 1201).
-[^7]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 3 mars 2011, en vigueur depuis le 1er mai 2011 (RO 2011 1201).
-[^8]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 3 mars 2011, en vigueur depuis le 1er mai 2011 (RO 2011 1201).
-[^9]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 3 mars 2011, en vigueur depuis le 1er mai 2011 (RO 2011 1201).
-[^10]: Introduit par le ch. I de l’O du Conseil des EPF du 8 déc. 2016, en vigueur depuis le 15 fév. 2017 (RO 2017 479).
-[^11]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 3 avr. 2008, en vigueur depuis le 1er août 2008 (RO 2008 2263).
+[^6]: Introduit par le ch. I de l’O du Conseil des EPF du 5 déc. 2024, en vigueur depuis le 1er mai 2025 (RO 2025 106).
+[^7]: Introduit par le ch. I de l’O du Conseil des EPF du 5 déc. 2024, en vigueur depuis le 1er mai 2025 (RO 2025 106).
+[^8]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 5 déc. 2024, en vigueur depuis le 1er mai 2025 (RO 2025 106).
+[^9]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 5 déc. 2024, en vigueur depuis le 1er mai 2025 (RO 2025 106).
+[^10]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 3 mars 2011, en vigueur depuis le 1er mai 2011 (RO 2011 1201).
+[^11]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 3 mars 2011, en vigueur depuis le 1er mai 2011 (RO 2011 1201).
 [^12]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 3 mars 2011, en vigueur depuis le 1er mai 2011 (RO 2011 1201).
-[^13]: Introduit par le ch. I de l’O du Conseil des EPF du 3 mars 2011, en vigueur depuis le 1er mai 2011 (RO 2011 1201).
-[^14]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 3 mars 2011, en vigueur depuis le 1er mai 2011 (RO 2011 1201).
-[^15]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 8 déc. 2016, en vigueur depuis le 15 fév. 2017 (RO 2017 479).
-[^16]: Introduite par le ch. I de l’O du Conseil des EPF du 8 déc. 2016, en vigueur depuis le 15 fév. 2017 (RO 2017 479).
-[^17]: Introduit par le ch. I de l’O du Conseil des EPF du 8 déc. 2016, en vigueur depuis le 15 fév. 2017 (RO 2017 479).
-[^18]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 3 mars 2011, en vigueur depuis le 1er mai 2011 (RO 2011 1201).
+[^13]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 3 mars 2011, en vigueur depuis le 1er mai 2011 (RO 2011 1201).
+[^14]: Introduit par le ch. I de l’O du Conseil des EPF du 8 déc. 2016, en vigueur depuis le 15 fév. 2017 (RO 2017 479).
+[^15]: Introduit par le ch. I de l’O du Conseil des EPF du 5 déc. 2024, en vigueur depuis le 1er mai 2025 (RO 2025 106).
+[^16]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 3 avr. 2008, en vigueur depuis le 1er août 2008 (RO 2008 2263).
+[^17]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 3 mars 2011, en vigueur depuis le 1er mai 2011 (RO 2011 1201).
+[^18]: Introduit par le ch. I de l’O du Conseil des EPF du 3 mars 2011, en vigueur depuis le 1er mai 2011 (RO 2011 1201).
 [^19]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 3 mars 2011, en vigueur depuis le 1er mai 2011 (RO 2011 1201).
-[^20]: Abrogée par le ch. I de l’O du Conseil des EPF du 3 mars 2011, avec effet au 1er mai 2011 (RO 2011 1201).
-[^21]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 3 mars 2011, en vigueur depuis le 1er mai 2011 (RO 2011 1201).
-[^22]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 3 mars 2011, en vigueur depuis le 1er mai 2011 (RO 2011 1201).
-[^23]: Abrogés par le ch. I de l’O du Conseil des EPF du 3 mars 2011, avec effet au 1er mai 2011 (RO 2011 1201).
-[^24]: Abrogés par le ch. I de l’O du Conseil des EPF du 3 mars 2011, avec effet au 1er mai 2011 (RO 2011 1201).
-[^25]: RS 172.058.41
-[^26]: RS 172.058.41
-[^27]: RS 172.058.41
-[^28]: Introduite par le ch. I de l’O du Conseil des EPF du 3 mars 2011, en vigueur depuis le 1er mai 2011 (RO 2011 1201).
-[^29]: Anciennement Section 7.
-[^30]: [RO 1986 734]
-[^31]: [RO 1993 1443]
-[^32]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 5 juil. 2018, en vigueur depuis le 1er sept. 2018 (RO 2018 2803).
+[^20]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 8 déc. 2016, en vigueur depuis le 15 fév. 2017 (RO 2017 479).
+[^21]: Introduite par le ch. I de l’O du Conseil des EPF du 8 déc. 2016, en vigueur depuis le 15 fév. 2017 (RO 2017 479).
+[^22]: Introduit par le ch. I de l’O du Conseil des EPF du 8 déc. 2016, en vigueur depuis le 15 fév. 2017 (RO 2017 479).
+[^23]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 3 mars 2011, en vigueur depuis le 1er mai 2011 (RO 2011 1201).
+[^24]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 3 mars 2011, en vigueur depuis le 1er mai 2011 (RO 2011 1201).
+[^25]: Abrogée par le ch. I de l’O du Conseil des EPF du 3 mars 2011, avec effet au 1er mai 2011 (RO 2011 1201).
+[^26]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 3 mars 2011, en vigueur depuis le 1er mai 2011 (RO 2011 1201).
+[^27]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 3 mars 2011, en vigueur depuis le 1er mai 2011 (RO 2011 1201).
+[^28]: Abrogés par le ch. I de l’O du Conseil des EPF du 3 mars 2011, avec effet au 1er mai 2011 (RO 2011 1201).
+[^29]: Abrogés par le ch. I de l’O du Conseil des EPF du 3 mars 2011, avec effet au 1er mai 2011 (RO 2011 1201).
+[^30]: RS 172.058.41
+[^31]: RS 172.058.41
+[^32]: RS 172.058.41
+[^33]: Introduite par le ch. I de l’O du Conseil des EPF du 3 mars 2011, en vigueur depuis le 1er mai 2011 (RO 2011 1201).
+[^34]: Anciennement Section 7.
+[^35]: [RO 1986 734]
+[^36]: [RO 1993 1443]
+[^37]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 5 déc. 2024, en vigueur depuis le 1er mai 2025 (RO 2025 106).
