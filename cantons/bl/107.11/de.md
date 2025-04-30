@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "107.11"
 title: "Kantonale Statistikverordnung"
 lang: "de"
-version: "2023-03-01"
-source: "https://www.lexfind.ch/tolv/248483/de"
+version: "2025-05-01"
+source: "https://www.lexfind.ch/tolv/252471/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3799"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 107.11
 
 Kantonale Statistikverordnung
-Vom 17. Juni 2008 (Stand 1. März 2023)
+Vom 17. Juni 2008 (Stand 1. Mai 2025)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
 17. Mai 19841) und das kantonale Statistikgesetz vom 21. Februar 20082), *
@@ -29,8 +29,7 @@ Das Amt für Daten und Statistik (kurz: Amt) ist zuständig für den Vollzug des
 kantonalen Statistikgesetzes sowie dieser Verordnung.
 3
 Das Amt:
-a.
-führt die Statistischen Erhebungen durch;
+a. * führt die statistischen Erhebungen durch;
 b.
 kann einzelne statistische Arbeiten an Dritte übertragen und stellt dabei
 sicher, dass der Datenschutz gewährleistet ist;
@@ -38,15 +37,12 @@ c. * unterstützt im Rahmen seiner personellen Kapazitäten kantonale Verwaltung
 § 2
 Statistische Prinzipien
 1
-Die Statistischen Erhebungen werden nach anerkannten beruflichen Grundsätzen, auf der Basis wissenschaftlicher Methoden, interdisziplinär sowie fachlich unabhängig durchgeführt (Professionalitätsprinzip).
+Die statistischen Erhebungen werden nach anerkannten beruflichen Grundsätzen, auf der Basis wissenschaftlicher Methoden, interdisziplinär sowie fachlich unabhängig durchgeführt (Professionalitätsprinzip). *
 2
-Die Ergebnisse der Statistischen Erhebungen sind unter Wahrung des Datenschutzes öffentlich (Öffentlichkeitsprinzip).
+Die Ergebnisse der statistischen Erhebungen sind unter Wahrung des Datenschutzes öffentlich (Öffentlichkeitsprinzip). *
 3
 Sie werden transparent dargestellt und insbesondere mit Angaben zum Geltungsbereich, zu den Quellen sowie zu den Erhebungs- und Auswertungsmethoden ergänzt (Transparenzprinzip).
-§ 3
-Statistikregister
-1
-Das Amt führt als Statistikregister gemäss § 6 des Gesetzes das Bodenpreisregister. *
+
 1) SGS 100
 2) SGS 107
 3) SGS 107
@@ -59,12 +55,21 @@ GS 36.0691
 
 107.11
 
+§ 3
+Statistikregister
+1
+Das Amt führt als Statistikregister gemäss § 6 des Gesetzes die folgenden
+Statistikregister: *
+a. * Statistikregister der Bodenpreise;
+b. * Statistikregister der Bildungsinstitutionen.
+2
+Die Einzelheiten der Statistikregister sind im Anhang 1 aufgeführt. *
 § 4
 Statistische Erhebungen
 1
-Das Amt führt die folgenden kantonalen Statistischen Erhebungen durch: *
+Das Amt führt die folgenden kantonalen statistischen Erhebungen durch: *
 a. * Steuerstatistik;
-b. * Steuerfüsse und -sätze, Gebühren und Ersatzabgaben;
+b. * Statistik der Steuerfüsse, Gebühren und Ersatzabgaben;
 c. * Bodenpreisstatistik;
 d. * Energiestatistik;
 e. * …
@@ -72,7 +77,7 @@ f. * …
 g. * * Statistik der Checks in der Volksschule.
 2
 Es führt die folgenden vom Bund angeordneten Statistiktätigkeiten durch und
-erweitert sie mit kantonalen Statistischen Erhebungen: *
+erweitert sie mit kantonalen statistischen Erhebungen: *
 a. * Staatsfinanzstatistik;
 b. * Gemeindefinanzstatistik;
 c. * Bevölkerungsstatistik;
@@ -89,21 +94,14 @@ b.
 Medizinische Statistik;
 c. * Statistik der sozialmedizinischen Institutionen;
 d. * Spitexstatistik;
-e. * Sozialhilfestatistik;
+e. * …
 f. * Statistik der Bildungsabschlüsse.
 § 4a *
-Einzelheiten der Statistischen Erhebungen
+Einzelheiten der statistischen Erhebungen *
 1
-Die Einzelheiten der Statistischen Erhebungen gemäss § 4 sind im Anhang 1
-aufgeführt.
-§ 5
-Verbreitung
-1
-Die Verbreitung von Statistikergebnissen erfolgt durch periodische Veröffentlichungen im Internet sowie in weiterer geeigneter Weise. *
-§ 6
-Dienstleistungen für Dritte
-1
-Das Amt kann für Dritte statistische Auswertungs-, Analyse- und Beratungstätigkeiten ausführen.
+Die Einzelheiten der statistischen Erhebungen gemäss § 4 sind im Anhang 2
+aufgeführt. *
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.0691
@@ -112,6 +110,15 @@ GS 36.0691
 
 107.11
 
+§ 5
+Verbreitung
+1
+Die Verbreitung von Statistikergebnissen erfolgt durch periodische Veröffentlichungen im Internet sowie in weiterer geeigneter Weise. *
+§ 6
+Dienstleistungen für Dritte
+1
+Das Amt kann für Dritte statistische Auswertungs-, Analyse- und Beratungstätigkeiten ausführen.
+2
 Der Arbeitsaufwand für statistische Auswertungs-, Analyse-, und Beratungstätigkeiten ist bis zu 1 Stunde kostenlos. *
 3
 Für jede weitere Stunde wird eine Aufwandsentschädigung von CHF 150.– in
@@ -121,8 +128,6 @@ Das Amt teilt dem oder der Dritten mit, wenn der Arbeitsaufwand voraussichtlich 
 5
 In Ausnahmefällen, insbesondere zum Zweck der wissenschaftlichen Forschung oder bei öffentlichem Interesse, kann das Amt eine Ermässigung
 gewähren oder von der Erhebung einer Gebühr absehen. *
-2
-
 § 7
 Änderung der Dienstordnung der Finanz- und Kirchendirektion
 1
@@ -148,8 +153,8 @@ GS 36.0691
 
 4
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -518,6 +523,26 @@ Anhang 1
 Inhalt geändert
 
 GS 2023.012
+
+25.03.2025
+
+01.05.2025
+
+§ 1 Abs. 3, Bst. a.
+
+geändert
+
+GS 2025.010
+
+25.03.2025
+
+01.05.2025
+
+§ 2 Abs. 1
+
+geändert
+
+GS 2025.010
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -526,11 +551,158 @@ GS 36.0691
 107.11
 
 5
+Beschlussdatum
 
-Änderungstabelle - Nach Artikel
+Inkraft seit
+
 Element
 
-Beschluss
+Wirkung
+
+Publiziert mit
+
+25.03.2025
+
+01.05.2025
+
+§ 2 Abs. 2
+
+geändert
+
+GS 2025.010
+
+25.03.2025
+
+01.05.2025
+
+§ 3 Abs. 1
+
+geändert
+
+GS 2025.010
+
+25.03.2025
+
+01.05.2025
+
+§ 3 Abs. 1, Bst. a.
+
+eingefügt
+
+GS 2025.010
+
+25.03.2025
+
+01.05.2025
+
+§ 3 Abs. 1, Bst. b.
+
+eingefügt
+
+GS 2025.010
+
+25.03.2025
+
+01.05.2025
+
+§ 3 Abs. 2
+
+eingefügt
+
+GS 2025.010
+
+25.03.2025
+
+01.05.2025
+
+§ 4 Abs. 1
+
+geändert
+
+GS 2025.010
+
+25.03.2025
+
+01.05.2025
+
+§ 4 Abs. 1, Bst. b.
+
+geändert
+
+GS 2025.010
+
+25.03.2025
+
+01.05.2025
+
+§ 4 Abs. 2
+
+geändert
+
+GS 2025.010
+
+25.03.2025
+
+01.05.2025
+
+§ 4 Abs. 3, Bst. e.
+
+aufgehoben
+
+GS 2025.010
+
+25.03.2025
+
+01.05.2025
+
+§ 4a
+
+Titel geändert
+
+GS 2025.010
+
+25.03.2025
+
+01.05.2025
+
+§ 4a Abs. 1
+
+geändert
+
+GS 2025.010
+
+25.03.2025
+
+01.05.2025
+
+Anhang 1
+
+Name und Inhalt geändert
+
+GS 2025.010
+
+25.03.2025
+
+01.05.2025
+
+Anhang 2
+
+eingefügt
+
+GS 2025.010
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0691
+
+107.11
+
+6
+
+Änderungstabelle - Nach Paragraf
+Element
+
+Beschlussdatum
 
 Inkraft seit
 
@@ -558,6 +730,16 @@ geändert
 
 GS 2023.012
 
+§ 1 Abs. 3, Bst. a.
+
+25.03.2025
+
+01.05.2025
+
+geändert
+
+GS 2025.010
+
 § 1 Abs. 3, Bst. c.
 
 17.01.2017
@@ -567,6 +749,26 @@ GS 2023.012
 geändert
 
 GS 2017.006
+
+§ 2 Abs. 1
+
+25.03.2025
+
+01.05.2025
+
+geändert
+
+GS 2025.010
+
+§ 2 Abs. 2
+
+25.03.2025
+
+01.05.2025
+
+geändert
+
+GS 2025.010
 
 § 3 Abs. 1
 
@@ -578,6 +780,46 @@ geändert
 
 GS 2017.006
 
+§ 3 Abs. 1
+
+25.03.2025
+
+01.05.2025
+
+geändert
+
+GS 2025.010
+
+§ 3 Abs. 1, Bst. a.
+
+25.03.2025
+
+01.05.2025
+
+eingefügt
+
+GS 2025.010
+
+§ 3 Abs. 1, Bst. b.
+
+25.03.2025
+
+01.05.2025
+
+eingefügt
+
+GS 2025.010
+
+§ 3 Abs. 2
+
+25.03.2025
+
+01.05.2025
+
+eingefügt
+
+GS 2025.010
+
 § 4 Abs. 1
 
 17.01.2017
@@ -587,6 +829,16 @@ GS 2017.006
 geändert
 
 GS 2017.006
+
+§ 4 Abs. 1
+
+25.03.2025
+
+01.05.2025
+
+geändert
+
+GS 2025.010
 
 § 4 Abs. 1, Bst. a.
 
@@ -607,6 +859,16 @@ GS 2017.006
 geändert
 
 GS 2017.006
+
+§ 4 Abs. 1, Bst. b.
+
+25.03.2025
+
+01.05.2025
+
+geändert
+
+GS 2025.010
 
 § 4 Abs. 1, Bst. c.
 
@@ -667,6 +929,16 @@ GS 2023.012
 geändert
 
 GS 2017.006
+
+§ 4 Abs. 2
+
+25.03.2025
+
+01.05.2025
+
+geändert
+
+GS 2025.010
 
 § 4 Abs. 2, Bst. a.
 
@@ -788,6 +1060,16 @@ eingefügt
 
 GS 2017.006
 
+§ 4 Abs. 3, Bst. e.
+
+25.03.2025
+
+01.05.2025
+
+aufgehoben
+
+GS 2025.010
+
 § 4 Abs. 3, Bst. f.
 
 17.01.2017
@@ -807,6 +1089,43 @@ GS 2017.006
 eingefügt
 
 GS 2017.006
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0691
+
+107.11
+
+7
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
+§ 4a
+
+25.03.2025
+
+01.05.2025
+
+Titel geändert
+
+GS 2025.010
+
+§ 4a Abs. 1
+
+25.03.2025
+
+01.05.2025
+
+geändert
+
+GS 2025.010
 
 § 5 Abs. 1
 
@@ -898,14 +1217,130 @@ Inhalt geändert
 
 GS 2023.012
 
+Anhang 1
+
+25.03.2025
+
+01.05.2025
+
+Name und Inhalt geändert
+
+GS 2025.010
+
+Anhang 2
+
+25.03.2025
+
+01.05.2025
+
+eingefügt
+
+GS 2025.010
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.0691
 
 SGS 107.11 – Anhang 1
+Stand 01.05.2025
 
-Anhang 1: Einzelheiten der Statistischen Erhebungen (§ 4)
-1. Kantonale Statistische Erhebungen (§ 4 Abs. 1)
+Anhang 1: Einzelheiten der Statistikregister (§ 3)
+1. Statistikregister der Bodenpreise (§ 3 Abs. 1, Bst. a)
+Zweck: Zentrale Verwaltung der Daten der Bodenpreisstatistik für zugriffsberechtigte Verwaltungsstellen
+Inhalt: Das Statistikregister der Bodenpreise umfasst die Basisdaten aller Freihandkäufe (Tagebuch- und Antrittsdatum). Des Weiteren werden Angaben zu den Vertragsparteien (Rechtsund Wirtschaftsform) wie auch zu den veräusserten Grundstücken erfasst. Die Merkmale der
+Grundstücke beinhalten u. a. den Standort (Gemeinde, Parzellennummer, Flur und Strasse),
+die Art (unbebaut, bebaut, Zonen), die Nutzung (Wohn-, Geschäftsgebäude, Wohnungen, Garagen, landwirtschaftliche Anwesen usw.) sowie die Fläche, den Preis und den daraus berechneten Quadratmeterpreis. Die georeferenzierten Daten beinhalten die Zonenangaben und die
+Koordinaten des veräusserten Grundstücks.
+Zugriffsberechtigte Verwaltungsstellen und Angabe ihres gesetzlichen Verwaltungsauftrags,
+für dessen Erfüllung der Zugriff auf das Statistikregister benötigt wird:
+Zugriffsberechtigte Stelle
+
+Gesetzlicher Verwaltungsauftrag
+
+Geschäftsbereich Spezialsteuern der Finanzund Kirchendirektion Basel-Landschaft
+
+Gesetz über die Staats- und Gemeindesteuern
+(Steuergesetz, SGS 331) § 77 Abs. 3 und § 83;
+Gesetz über die Erbschafts- und Schenkungssteuer (SGS 334) § 15
+
+Amt für Wald und Wild beider Basel der Volkswirtschafts- und Gesundheitsdirektion BaselLandschaft
+
+Kantonales Waldgesetz (kWaG, SGS 570) § 3
+Abs. 2; Kantonale Waldverordnung (kWaV, SGS
+570.11) § 7 Abs. 1
+
+Fachbereich Immobilienverkehr der Bau- und
+Umweltschutzdirektion Basel-Landschaft
+
+Gesetz über die Einführung des Zivilgesetzbuches (EG ZGB, SGS 211) § 156, Abs. 2 Bst. bbis;
+Gesetz über die Enteignung (SGS 410) § 17 ff;
+Verordnung zum Raumplanungs- und Baugesetz
+(RBV, SGS 400.11) § 46; Finanzhaushaltsgesetz
+(FHG, SGS 310) und Finanzhaushaltsverordnung (Vo FHG, SGS 310.11) für allgemeine Anforderungen bezüglich Verkehrswerten im Immobilienwesen
+
+2. Statistikregister der Bildungsinstitutionen (§ 3 Abs. 1, Bst. b)
+Zweck: Zentrale Verwaltung der Daten der Bildungsinstitutionen für zugriffsberechtigte Verwaltungsstellen
+Inhalt: Das Statistikregister der Bildungsinstitutionen umfasst Angaben zu den Bildungsinstitutionen im Kanton Basel-Landschaft (Adresse, Kontaktangaben etc.) sowie zu den von ihnen
+genutzten Schulanlagen/Schulhäusern (angereichert mit Merkmalen aus dem kantonalen Gebäude- und Wohnungsregister, kGWR).
+Zugriffsberechtigte Verwaltungsstellen und Angabe ihres gesetzlichen Verwaltungsauftrags,
+für dessen Erfüllung der Zugriff auf das Statistikregister benötigt wird:
+Zugriffsberechtigte Stelle
+
+Gesetzlicher Verwaltungsauftrag
+
+Amt für Raumplanung der Bau- und Umweltschutzdirektion Basel-Landschaft
+
+Dienstordnung der Bau- und Umweltschutzdirektion (SGS 144.12) § 16 Abs. 3 Bst. b
+
+Hochbauamt der Bau- und Umweltschutzdirektion Basel-Landschaft
+
+Dienstordnung der Bau- und Umweltschutzdirektion (SGS 144.12) § 22
+1/2
+
+SGS 107.11 – Anhang 1
+Stand 01.05.2025
+
+Generalsekretariat der Bildungs-, Kultur- und
+Sportdirektion Basel-Landschaft
+
+Bildungsgesetz (SGS 640) § 87, Dienstordnung
+der Bildungs-, Kultur- und Sportdirektion (SGS
+146.11) § 12 Abs. 1
+
+Amt für Kind, Jugend und Behindertenangebote
+der Bildungs-, Kultur- und Sportdirektion BaselLandschaft
+
+Bildungsgesetz (SGS 640) § 87, Dienstordnung
+der Bildungs-, Kultur- und Sportdirektion (SGS
+146.11) § 15
+
+Amt für Volksschulen der Bildungs-, Kultur- und
+Sportdirektion Basel-Landschaft
+
+Bildungsgesetz (SGS 640) § 87, Dienstordnung
+der Bildungs-, Kultur- und Sportdirektion (SGS
+146.11) § 24 Abs. 2
+
+Dienststelle Berufsbildung, Mittelschulen und
+Hochschulen der Bildungs-, Kultur- und Sportdirektion Basel-Landschaft
+
+Bildungsgesetz (SGS 640) § 87, Dienstordnung
+der Bildungs-, Kultur- und Sportdirektion (SGS
+146.11) § 31 Abs. 1
+
+Sportamt der Bildungs-, Kultur- und Sportdirektion Basel-Landschaft
+
+Gesetz über die Sportförderung (SGS 630) § 3
+Abs. 2; Verordnung über die Sportförderung
+(SGS 630.11) § 5
+
+2/2
+
+SGS 107.11 – Anhang 2
+Stand 01.05.2025
+
+Anhang 2: Einzelheiten der statistischen Erhebungen (§ 4)
+1. Kantonale statistische Erhebungen (§ 4 Abs. 1)
 a. Steuerstatistik
 Erhebungsgegenstand:
 Art der Erhebung:
@@ -925,12 +1360,13 @@ Kalenderjahr
 Jährlich
 SGS 107.11: § 4 Abs. 1 Bst. a
 
-b. Steuerfüsse und -sätze, Gebühren und Ersatzabgaben
-ErhebungsgegenBudgets, Steuern- und Gebührenverzeichnis der Gemeinden
+b. Statistik der Steuerfüsse, Gebühren und Ersatzabgaben
+ErhebungsgegenBudgets, Steuern- und Gebührenverzeichnis der Einwohner- und
 stand:
+Kirchgemeinden
 Art der Erhebung:
 Vollerhebung
-Datenbeschaffung bei: Gemeinden
+Datenbeschaffung bei: Gemeinden, Landeskirchen
 Auskunftspflicht:
 Ja
 Referenzperiode:
@@ -974,9 +1410,10 @@ Kalenderjahr
 2-jährlich
 SGS 490: § 3 Abs. 2 Bst. c; SGS 107.11: § 4 Abs. 1 Bst. d
 
-1/6
+1/5
 
-SGS 107.11 – Anhang 1
+SGS 107.11 – Anhang 2
+Stand 01.05.2025
 
 g. Statistik der Checks in der Volksschule
 Teilnehmende Personen und Ergebnisse der kantonalen LeisErhebungsgegentungstests (Checks)
@@ -992,7 +1429,7 @@ Periodizität:
 Jährlich
 Referenz Kanton:
 SGS 107.11: § 4 Abs. 1 Bst. g
-2. Vom Bund angeordnete Statistiktätigkeiten, erweitert um kantonale Statistische Erhebungen (§ 4 Abs. 2)
+2. Vom Bund angeordnete Statistiktätigkeiten, erweitert um kantonale statistische Erhebungen (§ 4 Abs. 2)
 a. Staatsfinanzstatistik
 Erhebungsgegenstand:
 Art der Erhebung:
@@ -1038,8 +1475,7 @@ Periodizität:
 Referenz Kanton:
 Referenz Bund:
 
-Bevölkerungsbestand sowie Bevölkerungsbewegungen nach
-ausgewählten Merkmalen
+Bevölkerungsbestand sowie Bevölkerungsbewegungen nach ausgewählten Merkmalen
 Registererhebung: Kantonales Personenregister arbo
 Amt für Daten und Statistik, Fachstelle Register, Kanton BaselLandschaft
 Ja
@@ -1049,16 +1485,16 @@ SGS 107.11: § 4 Abs. 2 Bst. c
 SR 431.012.1: Anhang 99
 
 d. Statistik der Lernenden
-ErhebungsgegenPersonen in Ausbildungsgängen an Baselbieter Schulen vom
-stand:
-Kindergarten bis zur Höheren Berufsbildung nach ausgewählten
+ErhebungsgegenPersonen in Ausbildungsgängen an Baselbieter Schulen vom Kinstand:
+dergarten bis zur Höheren Berufsbildung nach ausgewählten
 Merkmalen
 Art der Erhebung:
 Vollerhebung
 Datenbeschaffung bei: Bildungsinstitutionen
-2/6
+2/5
 
-SGS 107.11 – Anhang 1
+SGS 107.11 – Anhang 2
+Stand 01.05.2025
 
 Auskunftspflicht:
 Referenzperiode:
@@ -1073,8 +1509,9 @@ SGS 107.11: § 4 Abs. 2 Bst. d
 SR 431.012.1: Anhang 69
 
 e. Statistik des Schulpersonals
-ErhebungsgegenSchulpersonal nach ausgewählten Merkmalen der Bildungsinstistand:
-tutionen aller Bildungsstufen vom Kindergarten bis zur Tertiärstufe (ohne Hochschulen)
+ErhebungsgegenSchulpersonal nach ausgewählten Merkmalen der Bildungsinstitustand:
+tionen aller Bildungsstufen vom Kindergarten bis zur Tertiärstufe
+(ohne Hochschulen)
 Art der Erhebung:
 Vollerhebung (Kantonale und kommunale Schulen: Registererhebung, Kantonales Personalamt)
 Datenbeschaffung bei: Bildungsinstitutionen; Personalamt, Kanton Basel-Landschaft
@@ -1109,8 +1546,8 @@ ErhebungsgegenAnzahl, Kosten und Merkmale der geplanten, der im Bau befindlistan
 chen sowie der getätigten bewilligungspflichtigen Bauten; öffentliche Bauprojekte und Unterhaltsarbeiten
 Art der Erhebung:
 Vollerhebung
-Datenbeschaffung bei: Bauherren, Architekten, Immobilienverwaltungen, Amtsstellen
-und Gemeinden
+Datenbeschaffung bei: Bauherren, Architekten, Immobilienverwaltungen, Amtsstellen und
+Gemeinden
 Auskunftspflicht:
 Ja
 Referenzperiode:
@@ -1122,8 +1559,8 @@ SGS 107.11: § 4 Abs. 2 Bst. g
 Referenz Bund:
 SR 431.012.1: Anhang 41
 h. Statistik der leerstehenden Wohnungen und Geschäftslokale
-ErhebungsgegenAnzahl und Merkmale leerstehender Wohnungen und Einfamilistand:
-enhäuser
+ErhebungsgegenAnzahl und Merkmale leerstehender Wohnungen und Einfamilienstand:
+häuser
 Art der Erhebung:
 Vollerhebung
 Datenbeschaffung bei: Eigentümer/-innen, Liegenschaftsverwaltungen
@@ -1137,13 +1574,10 @@ Referenz Kanton:
 SGS 107.11: § 4 Abs. 2 Bst. h
 Referenz Bund:
 SR 431.012.1: Anhang 43
-3/6
+3/5
 
-SGS 107.11 – Anhang 1
-
-4/6
-
-SGS 107.11 – Anhang 1
+SGS 107.11 – Anhang 2
+Stand 01.05.2025
 
 3. Vom Bund angeordnete Statistiktätigkeiten (§ 4 Abs. 3)
 a. Krankenhausstatistik
@@ -1156,8 +1590,8 @@ Periodizität:
 Referenz Kanton:
 Referenz Bund:
 
-Betriebe nach Rechtsform, Art der Tätigkeit, Einrichtung und Ausstattung, Betten, Pflegetage und Austritte, Anzahl und Struktur
-der Beschäftigten, Finanzbuchhaltung, Kostenrechnung
+Betriebe nach Rechtsform, Art der Tätigkeit, Einrichtung und Ausstattung, Betten, Pflegetage und Austritte, Anzahl und Struktur der
+Beschäftigten, Finanzbuchhaltung, Kostenrechnung
 Vollerhebung
 Krankenhäuser und Geburtshäuser
 Ja
@@ -1167,10 +1601,9 @@ SGS 107.11: § 4 Abs. 3 Bst. a
 SR 431.012.1: Anhang 59
 
 b. Medizinische Statistik
-ErhebungsgegenSoziodemografische Merkmale, Angaben über die Aufenthalte
+ErhebungsgegenSoziodemografische Merkmale, Angaben über die Aufenthalte und
 stand:
-und die entsprechenden Kosten, Diagnose- und Operationscodes
-stationär behandelter Personen
+die entsprechenden Kosten, Diagnose- und Operationscodes stationär behandelter Personen
 Art der Erhebung:
 Vollerhebung
 Datenbeschaffung bei: Krankenhäuser und Geburtshäuser
@@ -1185,8 +1618,10 @@ SGS 107.11: § 4 Abs. 3 Bst. b
 Referenz Bund:
 SR 431.012.1: Anhang 62
 c. Statistik der sozialmedizinischen Institutionen
-ErhebungsgegenBetriebe nach Rechtsform, verfügbare Plätze, Anzahl und Strukstand:
-tur der Angestellten und der Klient/innen, Betriebsergebnis, Defizitdeckung und Anlagebuchhaltung, Kostenträgerrechnung, Erträge, Finanzbuchhaltung
+ErhebungsgegenBetriebe nach Rechtsform, verfügbare Plätze, Anzahl und Struktur
+stand:
+der Angestellten und der Klient/innen, Betriebsergebnis, Defizitdeckung und Anlagebuchhaltung, Kostenträgerrechnung, Erträge,
+Finanzbuchhaltung
 Art der Erhebung:
 Vollerhebung
 Datenbeschaffung bei: Alters- und Pflegeheime, Institutionen zur stationären Betreuung
@@ -1222,31 +1657,10 @@ Jährlich
 SGS 107.11: § 4 Abs. 3 Bst. d
 SR 431.012.1: Anhang 60
 
-5/6
+4/5
 
-SGS 107.11 – Anhang 1
-
-e. Sozialhilfestatistik
-Erhebungsgegenstand:
-Art der Erhebung:
-Datenbeschaffung bei:
-Auskunftspflicht:
-Referenzperiode:
-Periodizität:
-Referenz Kanton:
-Referenz Bund:
-
-Zahl der Sozialhilfeempfängerinnen und -empfänger, die Art der
-bezogenen bedarfsabhängigen Sozialleistungen, die Dauer des
-Bezugs sowie die Familienstruktur der Leistungsempfangenden
-Vollerhebung
-Gemeinden; Kantonales Sozialamt, Kanton Basel-Landschaft
-(Alimentenbevorschussung)
-Ja
-Kalenderjahr
-Jährlich
-SGS 107.11: § 4 Abs. 3 Bst. e
-SR 431.012.1: Anhang 67
+SGS 107.11 – Anhang 2
+Stand 01.05.2025
 
 f. Statistik der Bildungsabschlüsse
 Erhebungsgegenstand: Abschlüsse auf der Sekundarstufe II sowie der höheren Berufsbildung nach soziodemografischen Merkmalen der Kandidierenden und Diplomierten
@@ -1265,4 +1679,4 @@ SGS 107.11: § 4 Abs. 3 Bst. f
 Referenz Bund:
 SR 431.012.1: Anhang 70
 
-6/6
+5/5
