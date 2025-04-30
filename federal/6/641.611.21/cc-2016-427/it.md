@@ -2,42 +2,42 @@
 jurisdiction: "CH"
 sr: "641.611.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/427"
-title: "Ordinanza del DATEC del 15 giugno 2016 concernente la prova dell'adempimento delle esigenze ecologiche dei biocarburanti (OBcarb)"
+title: "Ordinanza del DATEC del 15 giugno 2016 concernente la prova dell'adempimento delle esigenze ecologiche dei carburanti rinnovabili (OCarbR)"
 short: "OBcarb"
 lang: "it"
-version: "2016-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/427/20160801/it/xml/fedlex-data-admin-ch-eli-cc-2016-427-20160801-it-xml-2.xml"
+version: "2025-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/427/20250501/it/xml/fedlex-data-admin-ch-eli-cc-2016-427-20250501-it-xml.xml"
 format: "akn"
 ---
 
 641.611.21
 
-Ordinanza del DATEC<br>concernente la prova dell’adempimento<br>delle esigenze ecologiche dei biocarburanti
+Ordinanza del DATEC<br>concernente la prova dell’adempimento <br>delle esigenze ecologiche dei carburanti rinnovabili
 
-(OBcarb)
+(OCarbR)[^1]
 
-del 15 giugno 2016 (Stato 1° agosto 2016)
+del 15 giugno 2016 (Stato 1° maggio 2025)
 
 Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni (DATEC),
 
-visto l’articolo 19*f* capoverso 2 dell’ordinanza del 20 novembre 1996[^1] sull’imposizione degli oli minerali (OIOm),
+visto l’articolo 19*f* capoverso 2 dell’ordinanza del 20 novembre 1996[^2] sull’imposizione degli oli minerali (OIOm),
 
 ordina:
 
 ###### Art. 1 Oggetto
 
-La presente ordinanza disciplina i dettagli concernenti la prova dell’adempimento delle esigenze ecologiche dei biocarburanti che il richiedente deve fornire per beneficiare dell’agevolazione fiscale secondo l’articolo 12*b* della legge federale del 21 giugno 1996[^2] sull’imposizione degli oli minerali.
+La presente ordinanza disciplina i dettagli concernenti la prova dell’adempimento delle esigenze ecologiche dei carburanti rinnovabili[^3] che il richiedente deve fornire per beneficiare dell’agevolazione fiscale secondo l’articolo 12*b* della legge federale del 21 giugno 1996[^4] sull’imposizione degli oli minerali.
 
 ###### Art. 2 Prova dell’adempimento delle esigenze ecologiche
 
 Per la prova dell’adempimento delle esigenze ecologiche secondo l’articolo 19*c* OIOm, il richiedente deve fornire le indicazioni di cui agli articoli 3–7.
 
-###### Art. 3 Indicazioni concernenti il tipo e la qualità del biocarburante
+###### Art. 3 Indicazioni concernenti il tipo e la qualità del carburante rinnovabile
 
 Il richiedente deve fornire indicazioni concernenti:
 
-- a. il tipo di biocarburante;
-- b. la qualità del biocarburante, indicando le norme riconosciute;
+- a. il tipo di carburante rinnovabile;
+- b. la qualità del carburante rinnovabile, indicando le norme riconosciute;
 - c. la biomassa utilizzata o gli altri agenti energetici rinnovabili impiegati per la produzione.
 
 ###### Art. 4 Indicazioni concernenti le superfici utilizzate
@@ -58,7 +58,7 @@ In merito alla coltivazione e alla raccolta il richiedente deve fornire indicazi
 - e. il rendimento in termini di valore di tutti i prodotti primari e di tutti i sottoprodotti;
 - f. il tipo e la quantità dei rifiuti prodotti e il loro smaltimento.
 
-###### Art. 6 Indicazioni concernenti la produzione del biocarburante
+###### Art. 6 Indicazioni concernenti la produzione del carburante rinnovabile
 
 In merito alla produzione il richiedente deve fornire indicazioni concernenti:
 
@@ -75,24 +75,24 @@ In merito alla produzione il richiedente deve fornire indicazioni concernenti:
 Il richiedente deve fornire indicazioni concernenti:
 
 - a. i luoghi di lavorazione;
-- b. i mezzi e le distanze di trasporto dal luogo di coltivazione delle materie prime fino al luogo in cui i consumatori acquistano il biocarburante.
+- b. i mezzi e le distanze di trasporto dal luogo di coltivazione delle materie prime fino al luogo in cui i consumatori acquistano il carburante rinnovabile.
 
 ###### Art. 8 Prova semplificata
 
 <sup>1</sup> Le indicazioni di cui agli articoli 3–7 non devono essere fornite se il richiedente dimostra che il carburante è stato prodotto nel rispetto delle esigenze di una legislazione nazionale o di uno standard riconosciuto sul piano nazionale o internazionale, equivalenti alle esigenze ecologiche secondo l’articolo 19*c* OIOm. Se l’equivalenza è solo parziale, il richiedente deve fornire le indicazioni di cui agli articoli 3–7 necessarie per la verifica dell’adempimento delle esigenze ecologiche di cui all’articolo 19*c* OIOm.
 
-<sup>2</sup> Se, visti il tipo e la produzione del biocarburante, alcune indicazioni di cui agli articoli 3–7 non sono necessarie per la verifica dell’adempimento delle esigenze ecologiche di cui all’articolo 19*c* OIOm, dette indicazioni non devono essere fornite.
+<sup>2</sup> Se, visti il tipo e la produzione del carburante rinnovabile, alcune indicazioni di cui agli articoli 3–7 non sono necessarie per la verifica dell’adempimento delle esigenze ecologiche di cui all’articolo 19*c* OIOm, dette indicazioni non devono essere fornite.
 
 ###### Art. 9 Bilancio relativo ai gas serra e al carico inquinante
 
-<sup>1</sup> L’Ufficio federale dell’ambiente (UFAM) effettua un bilancio relativo ai gas serra e al carico inquinante sulla base delle indicazioni fornite e tenendo conto di valori standard sulla fase di consumo dei biocarburanti.
+<sup>1</sup> L’Ufficio federale dell’ambiente (UFAM) effettua un bilancio relativo ai gas serra e al carico inquinante sulla base delle indicazioni fornite e tenendo conto di valori standard sulla fase di consumo dei carburanti rinnovabili.
 
 <sup>2</sup>
 
 Per effettuare il bilancio, utilizza in particolare:
 
-- a. le serie di dati della banca dati degli inventari ecologici del centro Ecoinvent[^3] o di banche dati di qualità comparabile in termini di verificabilità e di trasparenza nonché di controllo da parte di terzi;
-- b. il metodo della scarsità ecologica[^4] o altri metodi di qualità comparabile in termini di verificabilità, trasparenza e completezza.
+- a. le serie di dati della banca dati degli inventari ecologici del centro Ecoinvent[^5] o di banche dati di qualità comparabile in termini di verificabilità e di trasparenza nonché di controllo da parte di terzi;
+- b. il metodo della scarsità ecologica[^6] o altri metodi di qualità comparabile in termini di verificabilità, trasparenza e completezza.
 
 ###### Art. 10 Verifica e valutazione dell’adempimento delle esigenze ecologiche
 
@@ -106,14 +106,16 @@ Per effettuare il bilancio, utilizza in particolare:
 
 ###### Art. 11 Abrogazione di un altro atto normativo
 
-L’ordinanza del 3 aprile 2009[^5] sull’ecobilancio dei carburanti è abrogata.
+L’ordinanza del 3 aprile 2009[^7] sull’ecobilancio dei carburanti è abrogata.
 
 ###### Art. 12 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° agosto 2016.
 
-[^1]: RS 641.611
-[^2]: RS 641.61
-[^3]: Le serie di dati possono essere consultate previo pagamento sul sito Internet del centro Ecoinvent: www.ecoinvent.ch
-[^4]: UFAM, Ökofaktoren Schweiz 2013 gemäss der Methode der ökologischen Knappheit, Umwelt-Wissen Nr. 1330, Bern 2013. La pubblicazione, disponibile in tedesco, francese e inglese, può essere consultata gratuitamente sul sito www.bafu.admin.ch > Temi A–Z > Ecobilanci > Methode der ökologischen Knappheit.
-[^5]: [RU 2009 1509, 2013 4145 all. 9 n. 7]
+[^1]: Nuovo testo giusta la cifra II dell’O del DATEC del 3 apr. 2025, in vigore dal 1° mag. 2025 (RU 2025 249).
+[^2]: RS 641.611
+[^3]: Nuova espr. giusta la cifra II dell’O del DATEC del 3 apr. 2025, in vigore dal 1° mag. 2025 (RU 2025 249). Di detta mod. é tenuto conto in tutto il presente testo.
+[^4]: RS 641.61
+[^5]: Le serie di dati possono essere consultate previo pagamento sul sito Internet del centro Ecoinvent: www.ecoinvent.ch
+[^6]: UFAM, Ökofaktoren Schweiz 2013 gemäss der Methode der ökologischen Knappheit, Umwelt-Wissen Nr. 1330, Bern 2013. La pubblicazione, disponibile in tedesco, francese e inglese, può essere consultata gratuitamente sul sito www.bafu.admin.ch > Temi A–Z > Ecobilanci > Methode der ökologischen Knappheit.
+[^7]: [RU 2009 1509; 2013 4145 all. 9 n. 7]
