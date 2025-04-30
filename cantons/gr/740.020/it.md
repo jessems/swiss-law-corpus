@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "740.020"
 title: "Regierungsrätliche Jagdverordnung"
 lang: "it"
-version: "2017-09-01"
-source: "https://www.lexfind.ch/tolv/245116/it"
+version: "2025-05-01"
+source: "https://www.lexfind.ch/tolv/251912/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8040"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 740.020
 
 Ordinanza governativa sulla caccia (OGC)
-del 27 marzo 2007 (stato 1 settembre 2017)
+del 27 marzo 2007 (stato 1 maggio 2025)
 
 emanata dal Governo il 27 marzo 2007
 visto l'art. 38 della legge cantonale sulla caccia del 4 giugno 19891)
@@ -113,7 +113,7 @@ Le armi destinate alla caccia devono funzionare in modo ineccepibile e deve esse
 possibile mettere rispettivamente togliere la sicura. Prima di essere utilizzate devono
 essere controllate e registrate nel libretto per le licenze di caccia del cacciatore.
 2
-L'Ufficio per la caccia e la pesca dispone un controllo ogni dieci anni.
+…*
 Art. 9
 Custodia di armi da caccia
 1
@@ -259,9 +259,9 @@ Comportamento dopo il tiro
 Dopo il tiro devono essere osservati attentamente il comportamento e la direzione
 di fuga dell'animale. Se la selvaggina non muore subito, si devono contrassegnare la
 propria ubicazione e il punto nel quale la selvaggina è stata colpita. In questo punto
-devono essere cercati con la dovuta accortezza i segni che hanno lasciato gli spari.
-Se questi ultimi non sono sufficienti per ritrovare l'animale, deve essere utilizzato un
-cane da traccia.
+devono essere cercati con la dovuta accortezza segni lasciati dall'animale colpito. Se
+tali segni non sono sufficienti per ritrovare l'animale, deve essere utilizzato un cane
+da traccia. *
 Art. 22
 Assegnazione della preda
 1
@@ -467,6 +467,8 @@ Decisione
 15.08.2017
 15.08.2017
 15.08.2017
+08.04.2025
+08.04.2025
 
 10
 
@@ -501,6 +503,8 @@ Entrata in vigore
 01.09.2017
 01.09.2017
 01.09.2017
+01.05.2025
+01.05.2025
 
 Elemento
 atto normativo
@@ -533,6 +537,8 @@ Art. 6 cpv. 2
 Art. 6a
 Art. 12 cpv. 1
 Art. 12a
+Art. 8 cpv. 2
+Art. 21 cpv. 1
 
 Cambiamento
 prima versione
@@ -565,6 +571,8 @@ abrogazione
 introduzione
 modifica
 abrogazione
+abrogazione
+modifica
 
 Rimando AGS
 2010, 4816
@@ -590,6 +598,8 @@ Rimando AGS
 2017-031
 2017-031
 2017-031
+2025-029
+2025-029
 
 740.020
 
@@ -612,6 +622,7 @@ Art. 5 cpv. 1
 Art. 6 cpv. 2
 Art. 6 cpv. 2
 Art. 6a
+Art. 8 cpv. 2
 Art. 12 cpv. 1
 Art. 12 cpv. 1
 Art. 12 cpv. 1
@@ -620,6 +631,7 @@ Art. 12a
 Art. 13 cpv. 1
 Art. 15 cpv. 1
 Art. 20a
+Art. 21 cpv. 1
 Art. 29 cpv. 3
 Art. 30 cpv. 1
 Art. 31 cpv. 1
@@ -644,6 +656,7 @@ Decisione
 25.04.2017
 15.08.2017
 15.08.2017
+08.04.2025
 05.07.2011
 25.04.2017
 15.08.2017
@@ -652,6 +665,7 @@ Decisione
 17.11.2009
 25.04.2017
 01.04.2014
+08.04.2025
 25.04.2017
 25.04.2017
 21.12.2010
@@ -676,6 +690,7 @@ Entrata in vigore
 15.06.2017
 01.09.2017
 01.09.2017
+01.05.2025
 01.08.2011
 15.06.2017
 01.09.2017
@@ -684,6 +699,7 @@ Entrata in vigore
 01.01.2010
 15.06.2017
 01.06.2014
+01.05.2025
 15.06.2017
 15.06.2017
 01.01.2011
@@ -708,6 +724,7 @@ modifica
 introduzione
 abrogazione
 introduzione
+abrogazione
 modifica
 modifica
 modifica
@@ -716,6 +733,7 @@ abrogazione
 modifica
 modifica
 introduzione
+modifica
 modifica
 modifica
 modifica
@@ -736,11 +754,13 @@ Rimando AGS
 2017-015
 2017-031
 2017-031
+2025-029
 2017-015
 2017-031
 2017-015
 2017-031
 2017-015
+2025-029
 2017-015
 2017-015
 2010, 4816
