@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2022/61"
 title: "Ordinanza del 2 febbraio 2022 sui provvedimenti per i casi di rigore concernenti le imprese in relazione all’epidemia di COVID-19 nel 2022 (Ordinanza COVID-19 casi di rigore 2022, OPCR 22)"
 short: "OPCR 22"
 lang: "it"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/61/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2022-61-20230101-it-xml-3.xml"
+version: "2025-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/61/20250501/it/xml/fedlex-data-admin-ch-eli-cc-2022-61-20250501-it-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza<br>sui provvedimenti per i casi di rigore concernenti <br>le imprese i
 
 (Ordinanza COVID-19 casi di rigore 2022, OPCR 22)
 
-del 2 febbraio 2022 (Stato 1° gennaio 2023)
+del 2 febbraio 2022 (Stato 1° maggio 2025)
 
 Il Consiglio federale svizzero,
 
@@ -33,6 +33,8 @@ ordina:
 
 ###### Art. 3 Limitazione dell’impiego
 
+<sup>1</sup>
+
 L’impresa ha confermato al Cantone che:
 
 - a.
@@ -41,21 +43,23 @@ L’impresa ha confermato al Cantone che:
   - 2. non concede mutui ai suoi proprietari e non rimborsa i prestiti dei suoi proprietari; è però consentito in particolare l’adempimento di preesistenti obblighi ordinari di pagamento di interessi e di ammortamento;
 - b. non trasferisce fondi concessi a una società del gruppo non avente sede in Svizzera a cui è legata direttamente o indirettamente; è però consentito segnatamente l’adempimento di preesistenti obblighi ordinari di pagamento di interessi e di ammortamento all’interno di un gruppo.
 
+<sup>2</sup> Se un’impresa individuale che ha percepito contributi non rimborsabili consegue un utile di liquidazione al momento della cessazione definitiva dell’attività, per quel che concerne tale utile i requisiti di cui al capoverso 1 lettera a numero 1 sono considerati rispettati.[^4]
+
 # Sezione 3: Requisiti concernenti l’impostazione dei provvedimenti per i casi di rigore
 
-###### Art. 4 e 5[^4]
+###### Art. 4 e 5[^5]
 
 ###### Art. 6 Base determinante per la partecipazione condizionata agli utili per le imprese con una cifra d’affari annuale superiore a 5 milioni di franchi
 
-Per il calcolo della partecipazione condizionata agli utili secondo l’articolo 12 capoverso 1<sup>septies</sup> della legge COVID-19 del 25 settembre 2020 è determinante l’utile imponibile annuale del 2022 prima della compensazione delle perdite ai sensi degli articoli 58–67 della legge federale del 14 dicembre 1990[^5] sull’imposta federale diretta. Dall’utile imponibile annuale possono essere dedotte le perdite subite negli esercizi 2020 e 2021 rilevanti ai fini fiscali; un’eventuale perdita subita nell’esercizio 2020 è deducibile soltanto se non se ne è potuto tenere conto al momento del calcolo dell’utile netto imponibile nell’esercizio 2021.
+Per il calcolo della partecipazione condizionata agli utili secondo l’articolo 12 capoverso 1<sup>septies</sup> della legge COVID-19 del 25 settembre 2020 è determinante l’utile imponibile annuale del 2022 prima della compensazione delle perdite ai sensi degli articoli 58–67 della legge federale del 14 dicembre 1990[^6] sull’imposta federale diretta. Dall’utile imponibile annuale possono essere dedotte le perdite subite negli esercizi 2020 e 2021 rilevanti ai fini fiscali; un’eventuale perdita subita nell’esercizio 2020 è deducibile soltanto se non se ne è potuto tenere conto al momento del calcolo dell’utile netto imponibile nell’esercizio 2021.
 
-###### Art. 7[^6]
+###### Art. 7[^7]
 
 ###### Art. 8 Comunicazione dei dati
 
 Il modulo di richiesta predisposto dal Cantone, il contratto che il Cantone conclude con un’impresa relativo alla concessione di contributi oppure la decisione cantonale prevede che il Cantone possa ottenere i dati sull’impresa in questione da altri servizi competenti della Confederazione e dei Cantoni o comunicare a tali servizi i dati sull’impresa, se questo è necessario per la valutazione delle richieste, la gestione degli aiuti finanziari e la lotta agli abusi.
 
-###### Art. 9[^7]
+###### Art. 9[^8]
 
 ###### Art. 10 Gestione da parte dei Cantoni e lotta agli abusi
 
@@ -67,11 +71,11 @@ Il modulo di richiesta predisposto dal Cantone, il contratto che il Cantone conc
 
 # Sezione 4: ...
 
-###### Art. 11 e 12[^8]
+###### Art. 11 e 12[^9]
 
 # Sezione 5: Contributi della Confederazione e rapporti presentati dai Cantoni
 
-###### Art. 13 e14[^9]
+###### Art. 13 e14[^10]
 
 ###### Art. 15 Momento del pagamento e rimborsi
 
@@ -104,7 +108,14 @@ I rapporti dei Cantoni concernenti i provvedimenti di sostegno concessi o garant
 
 ###### Art. 17 Restituzione
 
-La Confederazione può trattenere i pagamenti ai Cantoni o chiedere la restituzione dei pagamenti versati a un Cantone se risulta che i requisiti della presente ordinanza o del contratto e del relativo complemento di cui all’articolo 14 non sono stati rispettati.
+<sup>1</sup> La Confederazione può trattenere i pagamenti ai Cantoni o chiedere la restituzione dei pagamenti versati a un Cantone se risulta che i requisiti della presente ordinanza o del contratto e del relativo complemento di cui all’articolo 14 non sono stati rispettati.
+
+<sup>2</sup>
+
+Se ha rinunciato, prima dell’entrata in vigore della modifica del 2 aprile 2025, o rinuncia, dopo l’entrata in vigore della presente ordinanza, a chiedere la restituzione dei contributi non rimborsabili a un’impresa individuale che al momento della cessazione definitiva dell’attività ha conseguito un utile di liquidazione secondo l’articolo 3 capoverso 2, per quel che concerne tale utile il Cantone:
+
+- a. non è tenuto a rimborsare la Confederazione;
+- b. può chiedere alla Confederazione la restituzione dei rimborsi già effettuati.[^11]
 
 # Sezione 6: Disposizioni finali
 
@@ -114,7 +125,7 @@ Per quanto concerne la Confederazione l’esecuzione della presente ordinanza è
 
 ###### Art. 19 Modifica di un altro atto normativo
 
-...[^10]
+...[^12]
 
 ###### Art. 20 Entrata in vigore e durata di validità
 
@@ -127,10 +138,12 @@ Per quanto concerne la Confederazione l’esecuzione della presente ordinanza è
 [^1]: RS 818.102
 [^2]: In vigore sino al 31 dicembre 2022 (art. 20 cpv. 2).
 [^3]: In vigore sino al 31 dicembre 2022 (art. 20 cpv. 2).
-[^4]: In vigore sino al 31 dicembre 2022 (art. 20 cpv. 2).
-[^5]: RS 642.11
-[^6]: In vigore sino al 31 dicembre 2022 (art. 20 cpv. 2).
+[^4]: Introdotto cifra II dell’O del 2 apr. 2025, in vigore dal 1° mag. 2025 (RU 2025 238).
+[^5]: In vigore sino al 31 dicembre 2022 (art. 20 cpv. 2).
+[^6]: RS 642.11
 [^7]: In vigore sino al 31 dicembre 2022 (art. 20 cpv. 2).
 [^8]: In vigore sino al 31 dicembre 2022 (art. 20 cpv. 2).
 [^9]: In vigore sino al 31 dicembre 2022 (art. 20 cpv. 2).
-[^10]: Le mod. possono essere consultate alla RU 2022 61.
+[^10]: In vigore sino al 31 dicembre 2022 (art. 20 cpv. 2).
+[^11]: Introdotto cifra II dell’O del 2 apr. 2025, in vigore dal 1° mag. 2025 (RU 2025 238).
+[^12]: Le mod. possono essere consultate alla RU 2022 61.
