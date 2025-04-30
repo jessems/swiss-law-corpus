@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2024/609"
 title: "Ordinanza del 16 ottobre 2024 sulle indennità e la presentazione dei conti nel traffico regionale viaggiatori (OITRV)"
 short: "OITRV"
 lang: "it"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/609/20250101/it/xml/fedlex-data-admin-ch-eli-cc-2024-609-20250101-it-xml-2.xml"
+version: "2025-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/609/20250501/it/xml/fedlex-data-admin-ch-eli-cc-2024-609-20250501-it-xml.xml"
 format: "akn"
 ---
 
@@ -15,11 +15,11 @@ Ordinanza <br>sulle indennità e la presentazione dei conti<br>nel traffico regi
 
 (OITRV)
 
-del 16 ottobre 2024 (Stato 1° gennaio 2025)
+del 16 ottobre 2024 (Stato 1° maggio 2025)
 
 Il Consiglio federale svizzero,
 
-visti gli articoli 29 capoverso 2, 30 capoverso 3, 31*a* capoverso 2, 31*a*<sup>ter</sup> capoverso 3, 31*a*<sup>quater</sup> capoverso 3, 31*b* capoverso 2, 35 capoverso 3, 35*a* capoverso 3 e 63 capoverso 1 della legge del 20 marzo 2009[^1] sul trasporto di viaggiatori (LTV); <br>visto l’articolo 97 della legge federale del 20 dicembre 1957[^2] sulle ferrovie (Lferr);<br>visto l’articolo 26 della legge del 23 giugno 2006[^3] sugli impianti a fune (LIFT),
+visti gli articoli 29 capoverso 2, 30 capoverso 3, 31*a* capoverso 2, 31*a*<sup>ter</sup> capoverso 3, 31*a*<sup>quater</sup> capoverso 3, 31*b* capoverso 2, 35 capoverso 3, 35*a* capoverso 3 e 63 capoverso 1 della legge del 20 marzo 2009[^1] sul trasporto di viaggiatori (LTV); <br>visto l’articolo 97 della legge federale del 20 dicembre 1957[^2] sulle ferrovie (Lferr); <br>visto l’articolo 26 della legge del 23 giugno 2006[^3] sugli impianti a fune (LIFT); <br>visto l’articolo 37*a* della legge del 23 dicembre 2011[^4] sul CO<sub>2</sub>,[^5]
 
 ordina:
 
@@ -38,7 +38,7 @@ La presente ordinanza disciplina:
 
 Nella presente ordinanza s’intende per:
 
-- a. *traffico regionale viaggiatori:* il traffico viaggiatori all’interno di una regione, compreso il collegamento generale tra località secondo l’articolo 5 capoverso 3 dell’ordinanza del 4 novembre 2009[^4] sul trasporto di viaggiatori (OTV) nonché il traffico viaggiatori con le regioni vicine, anche estere;
+- a. *traffico regionale viaggiatori:* il traffico viaggiatori all’interno di una regione, compreso il collegamento generale tra località secondo l’articolo 5 capoverso 3 dell’ordinanza del 4 novembre 2009[^6] sul trasporto di viaggiatori (OTV) nonché il traffico viaggiatori con le regioni vicine, anche estere;
 - b. *conto dei costi d’esercizio e delle prestazioni:* la contabilità analitica effettiva che funge da base per la documentazione del risultato dei singoli settori di un’impresa;
 - c.
   *settore:* le seguenti offerte dello stesso genere di un’impresa:
@@ -97,7 +97,7 @@ La Confederazione e i Cantoni possono concordare con un’impresa un’indennit�
 
 Un’offerta del traffico regionale viaggiatori viene indennizzata congiuntamente da Confederazione e Cantoni, se:
 
-- a. la linea serve per tutto l’anno al collegamento generale secondo l’articolo 5 capoverso 3 OTV[^5]; sono incluse le offerte stagionali o in singoli giorni della settimana che integrano il collegamento esistente;
+- a. la linea serve per tutto l’anno al collegamento generale secondo l’articolo 5 capoverso 3 OTV[^7]; sono incluse le offerte stagionali o in singoli giorni della settimana che integrano il collegamento esistente;
 - b. il tratto di linea situato all’estero serve prevalentemente al traffico svizzero o la stazione di confine delle linee ferroviarie è situata all’estero;
 - c. per la linea sono garantite una redditività minima e almeno una domanda secondo l’articolo 8 capoverso 2;
 - d. le prescrizioni del committente relative alla qualità e alla sicurezza dell’offerta e allo statuto degli occupati sono rispettate;
@@ -173,7 +173,7 @@ Ogni Cantone pianifica i bandi pubblici per le offerte da mettere a concorso con
 
 ###### Art. 12 Valori soglia
 
-<sup>1</sup> Il valore soglia dell’importo dell’indennità a partire dal quale i committenti mettono a concorso offerte su strada secondo l’articolo 32 capoverso 2 lettera b LTV è retto, per le offerte per le quali va rilasciata una nuova concessione, dall’allegato 4 numero 1.1 della legge federale del 21 giugno 2019[^6] sugli appalti pubblici.
+<sup>1</sup> Il valore soglia dell’importo dell’indennità a partire dal quale i committenti mettono a concorso offerte su strada secondo l’articolo 32 capoverso 2 lettera b LTV è retto, per le offerte per le quali va rilasciata una nuova concessione, dall’allegato 4 numero 1.1 della legge federale del 21 giugno 2019[^8] sugli appalti pubblici.
 
 <sup>2</sup> Per le offerte esistenti il valore soglia senza imposta sul valore aggiunto ammonta a 500 000 franchi.
 
@@ -267,7 +267,7 @@ I committenti possono chiedere informazioni su un’impresa offerente in partico
 
 <sup>1</sup> L’UFT comunica ai Cantoni partecipanti e alle imprese offerenti l’avviso di aggiudicazione.
 
-<sup>2</sup> Conduce la consultazione secondo l’articolo 13 OTV[^7].
+<sup>2</sup> Conduce la consultazione secondo l’articolo 13 OTV[^9].
 
 <sup>3</sup> Al termine della consultazione l’UFT emana una decisione in merito all’aggiudicazione e al rilascio o al rinnovo della concessione.
 
@@ -282,13 +282,13 @@ I committenti interrompono la procedura di messa a concorso se sussistono motivi
 
 ###### Art. 22 Pubblicazione
 
-<sup>1</sup> Le decisioni dell’UFT sono pubblicate sulla piattaforma Internet per gli appalti pubblici[^8].
+<sup>1</sup> Le decisioni dell’UFT sono pubblicate sulla piattaforma Internet per gli appalti pubblici[^10].
 
 <sup>2</sup> Le decisioni non vengono pubblicate nei casi di cui all’articolo 32 capoverso 2 lettere a, f e g LTV.
 
 ###### Art. 23 Cambiamento dell’impresa incaricata
 
-Non si prefigura un trasferimento del rapporto di lavoro secondo l’articolo 333 del Codice delle obbligazioni (CO)[^9] se la nuova impresa aggiudicataria impiega i dipendenti dell’impresa precedentemente incaricata in virtù dell’articolo 32*l* capoverso 3 LTV.
+Non si prefigura un trasferimento del rapporto di lavoro secondo l’articolo 333 del Codice delle obbligazioni (CO)[^11] se la nuova impresa aggiudicataria impiega i dipendenti dell’impresa precedentemente incaricata in virtù dell’articolo 32*l* capoverso 3 LTV.
 
 ## Sezione 5: Convenzioni sugli obiettivi
 
@@ -362,7 +362,7 @@ Il Consiglio federale prevede mezzi finanziari a favore del traffico regionale v
 
 <sup>1</sup> L’offerta per il successivo periodo di ordinazione va inoltrata ai committenti nell’ultimo anno di un periodo di ordinazione dopo la presentazione del conto dei costi d’esercizio e delle prestazioni dell’anno precedente, ma in ogni caso al più tardi entro la fine di aprile.
 
-<sup>2</sup> L’offerta va strutturata per linee. L’UFT può prescrivere che le linee secondo l’articolo 9 OTV[^10] siano suddivise o riunite.
+<sup>2</sup> L’offerta va strutturata per linee. L’UFT può prescrivere che le linee secondo l’articolo 9 OTV[^12] siano suddivise o riunite.
 
 <sup>3</sup>
 
@@ -381,7 +381,7 @@ L’offerta inoltrata deve contenere:
 
 <sup>4</sup> L’UFT stabilisce in che forma deve essere inoltrata l’offerta.
 
-<sup>5</sup> I committenti possono richiedere ulteriori documenti, in particolare le prove relative alle condizioni di assunzione del personale, allo stato di attuazione della legge del 13 dicembre 2002[^11] sui disabili, alla vendita e ai punti vendita, all’offerta nel trasporto di bagagli come pure al sistema e al livello tariffali.
+<sup>5</sup> I committenti possono richiedere ulteriori documenti, in particolare le prove relative alle condizioni di assunzione del personale, allo stato di attuazione della legge del 13 dicembre 2002[^13] sui disabili, alla vendita e ai punti vendita, all’offerta nel trasporto di bagagli come pure al sistema e al livello tariffali.
 
 ###### Art. 32 Conto di previsione
 
@@ -391,7 +391,7 @@ L’offerta inoltrata deve contenere:
 
 <sup>3</sup> I committenti possono esigere dalle imprese la contabilizzazione separata dei costi generali quali quelli per la vendita e la distribuzione, al fine di poterli indennizzare come offerta autonoma.
 
-<sup>4</sup> Se una linea è stata trasferita interamente o in parte a terzi mediante un contratto d’esercizio ai sensi dell’articolo 20 OTV[^12], i committenti possono esigere che nel conto di previsione i ricavi, i costi e le indennità dell’intera prestazione siano strutturati secondo l’allegato 1.
+<sup>4</sup> Se una linea è stata trasferita interamente o in parte a terzi mediante un contratto d’esercizio ai sensi dell’articolo 20 OTV[^14], i committenti possono esigere che nel conto di previsione i ricavi, i costi e le indennità dell’intera prestazione siano strutturati secondo l’allegato 1.
 
 <sup>5</sup> L’UFT disciplina la computabilità di costi e ricavi in una direttiva.
 
@@ -582,6 +582,97 @@ La conversione deve essere richiesta all’UFT almeno tre mesi prima.
 
 <sup>2</sup> L’UFT stabilisce in una direttiva le condizioni e il processo per il finanziamento degli investimenti di imprese di trasporto a fune beneficiarie di indennità.
 
+## Sezione 4:[^15] Promozione del trasporto ferroviario transfrontaliero di persone
+
+###### Art. 58a Promozione finanziaria
+
+La Confederazione promuove il trasporto ferroviario transfrontaliero di persone ai sensi dell’articolo 37*a* della legge sul CO<sub>2</sub> nel quadro dei crediti stanziati mediante contributi a fondo perso per l’esercizio o gli investimenti.
+
+###### Art. 58b Priorità nella promozione
+
+<sup>1</sup> Sono promosse in via prioritaria le nuove offerte di treni notturni che circolano tutto l’anno, dotati sia di posti a sedere sia di vagoni letto o cuccette. In tale contesto, si considera come può essere massimizzato, con i mezzi disponibili, il numero di viaggiatori-chilometro nel trasporto transfrontaliero di persone.
+
+<sup>2</sup>
+
+Se sono disponibili mezzi ulteriori, sono promossi inoltre:
+
+- a. nuove offerte di treni notturni stagionali;
+- b. nuovi collegamenti notturni e diurni transfrontalieri senza vagoni letto o cuccette;
+- c. l’aumento della capacità o dell’attrattiva delle offerte transfrontaliere attuali;
+- d. investimenti destinati prevalentemente al trasporto ferroviario transfrontaliero di persone.
+
+<sup>3</sup> La promozione di riduzioni di prezzo sui titoli di trasporto è esclusa.
+
+###### Art. 58c Condizioni
+
+<sup>1</sup>
+
+Possono chiedere contributi le imprese che:
+
+- a.
+  trasportano persone nel trasporto transfrontaliero sulla base di:
+  - 1. una concessione secondo l’articolo 6 LTV,
+  - 2. un’autorizzazione secondo l’articolo 8 LTV, oppure
+  - 3. un trattato internazionale; e
+- b. al momento della presentazione della domanda di promozione hanno già esperienza nell’esercizio di offerte comparabili.
+
+<sup>2</sup> Le offerte che cominciano o terminano in una stazione di confine in Svizzera sono promosse unicamente se corrispondono a un interesse preponderante della Svizzera.
+
+<sup>3</sup> Non sono promosse le offerte con un rapporto tra costi non coperti e viaggiatori-chilometro decisamente peggiore rispetto ad altre offerte.
+
+###### Art. 58d Piani dell’offerta
+
+<sup>1</sup> L’UFT stabilisce prescrizioni amministrative per la presentazione di piani dell’offerta e di piani degli investimenti e le pubblica.
+
+<sup>2</sup> Le imprese possono presentare all’UFT piani dell’offerta e piani degli investimenti da promuovere.
+
+<sup>3</sup> Dopo una verifica preliminare, l’UFT comunica alle imprese se i loro piani corrispondono alle prescrizioni o devono essere modificati e se altre imprese hanno presentato piani.
+
+###### Art. 58e Domande
+
+<sup>1</sup> Le imprese possono presentare all’UFT domande per la promozione delle loro offerte.
+
+<sup>2</sup>
+
+Le domande devono contenere le indicazioni e i documenti seguenti:
+
+- a. indicazioni sull’impresa richiedente;
+- b. il piano dell’offerta con analisi di mercato, tracciato della linea, politica delle fermate, tariffe, capacità, numero di collegamenti e orario;
+- c. costi e proventi attesi nonché contributi annui richiesti per almeno tre anni d’esercizio;
+- d. domanda attesa, in particolare i viaggiatori-chilometro annui nel trasporto transfrontaliero di persone e indicazioni sul trasferimento previsto del trasporto di persone dagli aerei alla ferrovia;
+- e. contributi garantiti di terzi;
+- f. garanzia che l’offerta sarà fornita per diversi anni;
+- g. per le offerte esistenti, spiegazioni in merito alla maggiore attrattiva per i viaggiatori.
+
+<sup>3</sup> L’UFT può esigere dalle imprese ulteriori indicazioni necessarie al trattamento delle domande.
+
+###### Art. 58f Valutazione delle domande
+
+L’UFT valuta le domande e ne stabilisce la priorità in base ai previsti costi non coperti e viaggiatori-chilometro nel trasporto transfrontaliero di persone.
+
+###### Art. 58g Ammontare dei contributi
+
+<sup>1</sup> I contributi sono concessi al massimo nella misura dei previsti costi non coperti dell’offerta riguardante tratti di linea in Svizzera e all’estero.
+
+<sup>2</sup> L’ammontare dei contributi è determinato senza considerare i margini di guadagno.
+
+<sup>3</sup> L’ammontare dei contributi per gli anni 2028–2030 è verificato sulla base dei risultati degli anni precedenti.
+
+###### Art. 58h Decisione
+
+<sup>1</sup> L’UFT emana una decisione concernente la domanda per la promozione delle offerte.
+
+<sup>2</sup>
+
+In particolare vi stabilisce:
+
+- a. l’ammontare dei contributi annui;
+- b. l’offerta promossa;
+- c. le condizioni da osservare;
+- d. le modalità della presentazione di rapporti;
+- e. le modalità di versamento dei contributi;
+- f. i motivi del rifiuto della domanda.
+
 # Capitolo 5: Presentazione dei conti
 
 ## Sezione 1: Principi
@@ -661,7 +752,7 @@ La conversione deve essere richiesta all’UFT almeno tre mesi prima.
 Le imprese che hanno ricevuto indennità o aiuti finanziari da Confederazione e Cantoni devono presentare all’UFT e ai rispettivi Cantoni, entro 30 giorni dall’assemblea generale, il conto annuale approvato da quest’ultima e la seguente documentazione ai fini della verifica dell’impiego conforme dei sussidi:
 
 - a. la dichiarazione relativa al rispetto dei principi per l’impiego dei sussidi;
-- b. la relazione sulla gestione secondo l’articolo 958 capoverso 2 CO[^13]; nell’allegato vanno indicate tutte le assicurazioni di cose e di responsabilità civile stipulate ai fini dell’esercizio delle linee e tratte concessionarie, con i relativi importi di copertura; nel caso dei gestori dell’infrastruttura, l’allegato della relazione sulla gestione deve contenere inoltre il conto degli investimenti per il settore dell’infrastruttura;
+- b. la relazione sulla gestione secondo l’articolo 958 capoverso 2 CO[^16]; nell’allegato vanno indicate tutte le assicurazioni di cose e di responsabilità civile stipulate ai fini dell’esercizio delle linee e tratte concessionarie, con i relativi importi di copertura; nel caso dei gestori dell’infrastruttura, l’allegato della relazione sulla gestione deve contenere inoltre il conto degli investimenti per il settore dell’infrastruttura;
 - c. il conto economico per linea, strutturato per settori, nonché i totali dei singoli ricavi, costi e indennità per settore e per tutti i settori;
 - d. le delimitazioni rispetto alla contabilità finanziaria per settore;
 - e. i dati di base per il calcolo degli indicatori;
@@ -829,28 +920,31 @@ I
 
 Sono abrogate:
 
-- 1. l’ordinanza dell’11 novembre 2009[^14] sulle indennità per il traffico regionale viaggiatori;
-- 2. l’ordinanza del DATEC del 18 gennaio 2011[^15] sulla contabilità delle imprese concessionarie.
+- 1. l’ordinanza dell’11 novembre 2009[^17] sulle indennità per il traffico regionale viaggiatori;
+- 2. l’ordinanza del DATEC del 18 gennaio 2011[^18] sulla contabilità delle imprese concessionarie.
 
 II
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-...[^16]
+...[^19]
 
 [^1]: RS 745.1
 [^2]: RS 742.101
 [^3]: RS 743.01
-[^4]: RS 745.11
-[^5]: RS 745.11
-[^6]: RS 172.056.1
+[^4]: RS 641.71
+[^5]: Nuovo testo giusta l’all. n. 3 dell’O del 2 apr. 2025, in vigore dal 1° mag. 2025 (RU 2025 248).
+[^6]: RS 745.11
 [^7]: RS 745.11
-[^8]: www.simap.ch
-[^9]: RS 220
-[^10]: RS 745.11
-[^11]: RS 151.3
+[^8]: RS 172.056.1
+[^9]: RS 745.11
+[^10]: www.simap.ch
+[^11]: RS 220
 [^12]: RS 745.11
-[^13]: RS 220
-[^14]: [RU 2009 6061; 2013 1701; 2015 4165; 2019 3581; 2023 514]
-[^15]: [RU 2011 351; 2016 597; 2020 1653]
-[^16]: Le mod. possono essere consultate sulla RU 2024 609.
+[^13]: RS 151.3
+[^14]: RS 745.11
+[^15]: Introdotta dall’all. n. 3 dell’O del 2 apr. 2025, in vigore dal 1° mag. 2025 (RU 2025 248).
+[^16]: RS 220
+[^17]: [RU 2009 6061; 2013 1701; 2015 4165; 2019 3581; 2023 514]
+[^18]: [RU 2011 351; 2016 597; 2020 1653]
+[^19]: Le mod. possono essere consultate sulla RU 2024 609.
