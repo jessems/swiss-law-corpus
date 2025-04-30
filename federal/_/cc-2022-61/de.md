@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2022/61"
 title: "Verordnung vom 2. Februar 2022 über Härtefallmassnahmen für Unternehmen im Zusammenhang mit der Covid-19-Epidemie im Jahr 2022 (Covid-19-Härtefallverordnung 2022, HFMV 22)"
 short: "HFMV 22"
 lang: "de"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/61/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2022-61-20230101-de-xml-3.xml"
+version: "2025-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/61/20250501/de/xml/fedlex-data-admin-ch-eli-cc-2022-61-20250501-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung<br>über Härtefallmassnahmen für Unternehmen <br>im Zusammenhang mi
 
 (Covid-19-Härtefallverordnung 2022, HFMV 22)
 
-vom 2. Februar 2022 (Stand am 1. Januar 2023)
+vom 2. Februar 2022 (Stand am 1. Mai 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -33,6 +33,8 @@ verordnet:
 
 ###### Art. 3 Einschränkung der Verwendung
 
+<sup>1</sup>
+
 Das Unternehmen hat gegenüber dem Kanton bestätigt, dass es:
 
 - a.
@@ -41,21 +43,23 @@ Das Unternehmen hat gegenüber dem Kanton bestätigt, dass es:
   - 2. keine Darlehen an seine Eigentümer vergibt und keine Darlehen von seinen Eigentümern zurückbezahlt; zulässig ist jedoch insbesondere das Erfüllen vorbestehender ordentlicher Zins- und Amortisationszahlungspflichten;
 - b. die ihm gewährten Mittel nicht an eine mit ihm direkt oder indirekt verbundene Gruppengesellschaft überträgt, die ihren Sitz nicht in der Schweiz hat; zulässig ist jedoch insbesondere das Erfüllen vorbestehender ordentlicher Zins- und Amortisationszahlungspflichten innerhalb einer Gruppenstruktur.
 
+<sup>2</sup> Erzielt ein Einzelunternehmen, das nicht rückzahlbare Beiträge erhalten hat, bei der definitiven Geschäftsaufgabe einen Liquidationsgewinn, so gelten diesbezüglich die Anforderungen nach Absatz 1 Buchstabe a Ziffer 1 als eingehalten.[^4]
+
 # 3. Abschnitt: Anforderungen an die Ausgestaltung der Härtefallmassnahmen
 
-###### Art. 4 und 5[^4]
+###### Art. 4 und 5[^5]
 
 ###### Art. 6 Massgebliche Basis für die bedingte Gewinnbeteiligung bei Unternehmen mit einem Jahresumsatz über 5 Millionen Franken
 
-Für die Berechnung der bedingten Gewinnbeteiligung nach Artikel 12 Absatz 1<sup>septies</sup>des Covid-19-Gesetzes vom 25. September 2020 massgeblich ist der steuerbare Jahresgewinn 2022 vor Verlustverrechnung nach den Artikeln 58–67 des Bundesgesetzes vom 14. Dezember 1990[^5] über die direkte Bundessteuer. Vom steuerbaren Jahresgewinn abziehbar sind in den Geschäftsjahren 2020 und 2021 entstandene steuerlich massgebliche Verluste; ein Verlust im Geschäftsjahr 2020 ist nur abziehbar, soweit er bei der Berechnung des steuerbaren Reingewinns im Geschäftsjahr 2021 nicht berücksichtigt werden konnte.
+Für die Berechnung der bedingten Gewinnbeteiligung nach Artikel 12 Absatz 1<sup>septies</sup>des Covid-19-Gesetzes vom 25. September 2020 massgeblich ist der steuerbare Jahresgewinn 2022 vor Verlustverrechnung nach den Artikeln 58–67 des Bundesgesetzes vom 14. Dezember 1990[^6] über die direkte Bundessteuer. Vom steuerbaren Jahresgewinn abziehbar sind in den Geschäftsjahren 2020 und 2021 entstandene steuerlich massgebliche Verluste; ein Verlust im Geschäftsjahr 2020 ist nur abziehbar, soweit er bei der Berechnung des steuerbaren Reingewinns im Geschäftsjahr 2021 nicht berücksichtigt werden konnte.
 
-###### Art. 7[^6]
+###### Art. 7[^7]
 
 ###### Art. 8 Datenbekanntgabe
 
 Das kantonale Gesuchsformular, der Vertrag über die Beiträge, den der Kanton mit einem Unternehmen schliesst, oder die kantonale Verfügung sieht vor, dass der Kanton bei anderen Amtsstellen von Bund und Kantonen Daten zum betreffenden Unternehmen einholen oder diesen Amtsstellen Daten zum Unternehmen bekannt geben kann, soweit dies für die Beurteilung der Gesuche, die Bewirtschaftung der Unterstützungen und die Missbrauchsbekämpfung nötig ist.
 
-###### Art. 9[^7]
+###### Art. 9[^8]
 
 ###### Art. 10 Bewirtschaftung durch die Kantone und Missbrauchsbekämpfung
 
@@ -67,11 +71,11 @@ Das kantonale Gesuchsformular, der Vertrag über die Beiträge, den der Kanton m
 
 # 4. Abschnitt: …
 
-###### Art. 11 und 12[^8]
+###### Art. 11 und 12[^9]
 
 # 5. Abschnitt: Beiträge des Bundes und Berichterstattung der Kantone
 
-###### Art. 13 und 14[^9]
+###### Art. 13 und 14[^10]
 
 ###### Art. 15 Zahlungszeitpunkt und Rückerstattungen
 
@@ -104,7 +108,14 @@ Die Berichterstattung der Kantone über die geleisteten und die zugesicherten Un
 
 ###### Art. 17 Rückforderung
 
-Der Bund kann Auszahlungen an Kantone zurückhalten oder geleistete Zahlungen von einem Kanton zurückfordern, wenn sich herausstellt, dass die Anforderungen dieser Verordnung oder des Vertrags einschliesslich Vertragszusatz nach Artikel 14 nicht eingehalten worden sind.
+<sup>1</sup> Der Bund kann Auszahlungen an Kantone zurückhalten oder geleistete Zahlungen von einem Kanton zurückfordern, wenn sich herausstellt, dass die Anforderungen dieser Verordnung oder des Vertrags einschliesslich Vertragszusatz nach Artikel 14 nicht eingehalten worden sind.
+
+<sup>2</sup>
+
+Hat ein Kanton vor dem Inkrafttreten der Änderung vom 2. April 2025 gegenüber einem Einzelunternehmen, das bei der definitiven Geschäftsaufgabe einen Liquidationsgewinn nach Artikel 3 Absatz 2 erzielt hat, auf eine Rückforderung der nicht rückzahlbaren Beiträge verzichtet oder verzichtet er nach dem Inkrafttreten dieser Verordnung darauf, so:
+
+- a. muss er dem Bund diesbezüglich keine Rückzahlung leisten;
+- b. kann er diesbezüglich bereits geleistete Rückzahlungen an den Bund von diesem zurückfordern.[^11]
 
 # 6. Abschnitt: Schlussbestimmungen
 
@@ -114,7 +125,7 @@ Für den Vollzug dieser Verordnung auf Seite des Bundes ist das SECO zuständig.
 
 ###### Art. 19 Änderung eines anderen Erlasses
 
-…[^10]
+…[^12]
 
 ###### Art. 20 Inkrafttreten und Geltungsdauer
 
@@ -127,10 +138,12 @@ Für den Vollzug dieser Verordnung auf Seite des Bundes ist das SECO zuständig.
 [^1]: SR 818.102
 [^2]: In Kraft bis zum 31. Dez. 2022 (Art. 20 Abs. 2).
 [^3]: In Kraft bis zum 31. Dez. 2022 (Art. 20 Abs. 2).
-[^4]: In Kraft bis zum 31. Dez. 2022 (Art. 20 Abs. 2).
-[^5]: SR 642.11
-[^6]: In Kraft bis zum 31. Dez. 2022 (Art. 20 Abs. 2).
+[^4]: Eingefügt durch Ziff. II der V vom 2. April 2025, in Kraft seit 1. Mai 2025 (AS 2025 238).
+[^5]: In Kraft bis zum 31. Dez. 2022 (Art. 20 Abs. 2).
+[^6]: SR 642.11
 [^7]: In Kraft bis zum 31. Dez. 2022 (Art. 20 Abs. 2).
 [^8]: In Kraft bis zum 31. Dez. 2022 (Art. 20 Abs. 2).
 [^9]: In Kraft bis zum 31. Dez. 2022 (Art. 20 Abs. 2).
-[^10]: Die Änderung kann unter AS 2022 61 konsultiert werden.
+[^10]: In Kraft bis zum 31. Dez. 2022 (Art. 20 Abs. 2).
+[^11]: Eingefügt durch Ziff. II der V vom 2. April 2025, in Kraft seit 1. Mai 2025 (AS 2025 238).
+[^12]: Die Änderung kann unter AS 2022 61 konsultiert werden.
