@@ -1,19 +1,19 @@
 ---
 jurisdiction: "VS"
 number: "221.600"
-title: "Beschluss betreffend den Erlass eines Normalarbeitsvertrags mit zwingenden Mindestlöhnen für Arbeitnehmer des Sektors der industriellen Wartung und Reinigung"
+title: "Beschluss über den Erlass eines Normalarbeitsvertrags mit zwingenden Mindestlöhnen für Arbeitnehmer des Sektors der industriellen Wartung und Reinigung"
 lang: "de"
-version: "2021-05-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/221.600/versions/2877/show_as_json"
+version: "2025-05-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/221.600/versions/3490/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33459"
 format: "lexwork"
 ---
 
 221.600
 
-Beschluss<br>betreffend den Erlass eines Normalarbeitsvertrags mit zwingenden Mindestlöhnen für Arbeitnehmer des Sektors der industriellen Wartung und Reinigung
+Beschluss<br>über den Erlass eines Normalarbeitsvertrags mit zwingenden Mindestlöhnen für Arbeitnehmer des Sektors der industriellen Wartung und Reinigung
 
-vom 14.04.2021 (Stand 01.05.2021)
+vom 30.04.2025 (Stand 01.05.2025)
 
 Der Staatsrat des Kantons Wallis
 
@@ -21,11 +21,11 @@ eingesehen die Artikel 360a bis 360f des Obligationenrechts (OR);
 
 eingesehen den Artikel 12 des Ausführungsgesetzes zum Entsendegesetz und zum Bundesgesetz gegen die Schwarzarbeit vom 12. Mai 2016 (AGEntsGBGSA);
 
-eingesehen den Artikel 31 des Kantonalen Arbeitsgesetzes vom 12. Mai 2016 (KArG);
+eingesehen den Artikel 31 des Kantonalen Arbeitsgesetzes vom 12. Mai 2016 (kArG);
 
 eingesehen die wiederholte missbräuchliche Lohnunterbietungen im Sektor der industriellen Wartung und Reinigung;
 
-eingesehen die Veröffentlichung des Entwurfs eines Normalarbeitsvertrages mit zwingenden Mindestlöhnen für Arbeitnehmer des Sektors der industriellen Wartung und Reinigung im Amtsblatt des Kantons Wallis Nummer 11 vom 19. März 2021;
+eingesehen die Veröffentlichung des Entwurfs eines Normalarbeitsvertrages mit zwingenden Mindestlöhnen für Arbeitnehmer des Sektors der industriellen Wartung und Reinigung im Amtsblatt des Kantons Wallis Nummer GE-VS40-0000000602 vom 7. April 2025;
 
 auf Antrag der kantonalen tripartiten Kommission sowie des für das Soziale zuständigen Departements,
 
@@ -45,8 +45,8 @@ beschliesst:
 
 | Kategorien | Stundenlohn | Monatslohn |
 |---|---|---|
-| unqualifizierter Arbeitnehmer | Fr. 25.90 | Fr. 4'714.‒ |
-| qualifizierter Arbeitnehmer | Fr. 27.60 | Fr. 5'023.‒ |
+| unqualifizierter Arbeitnehmer | Fr. 25,90 | Fr. 4'714.- |
+| qualifizierter Arbeitnehmer | Fr. 27,60 | Fr. 5'023.- |
 
 <sup>2</sup> Was den Monatslohn betrifft, berechnet sich der Mindestlohn auf der Grundlage von einer wöchentlichen Arbeitszeit von 42 Stunden.
 
@@ -54,16 +54,16 @@ beschliesst:
 
 <sup>1</sup> Dieser Normalarbeitsvertrag gilt direkt für die Arbeitverhältnisse, die er regelt. Von diesem Normalarbeitsvertrag darf nicht zu Ungunsten der Arbeitnehmerinnen oder Arbeitnehmer abgewichen werden.
 
-CSW RO/AGS 2021-040
+CSW RO/AGS 2025-051
 
 # Änderungstabelle - Nach Beschluss
 
 | Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
 |---|---|---|---|---|
-| 14.04.2021 | 01.05.2021 | Erlass | Erstfassung | RO/AGS 2021-040 |
+| 30.04.2025 | 01.05.2025 | Erlass | Erstfassung | RO/AGS 2025-051 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
-| Erlass | 14.04.2021 | 01.05.2021 | Erstfassung | RO/AGS 2021-040 |
+| Erlass | 30.04.2025 | 01.05.2025 | Erstfassung | RO/AGS 2025-051 |
