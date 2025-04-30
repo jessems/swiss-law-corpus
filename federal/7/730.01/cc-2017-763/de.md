@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/763"
 title: "Energieverordnung vom 1. November 2017 (EnV)"
 short: "EnV"
 lang: "de"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/763/20250101/de/xml/fedlex-data-admin-ch-eli-cc-2017-763-20250101-de-xml-3.xml"
+version: "2025-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/763/20250501/de/xml/fedlex-data-admin-ch-eli-cc-2017-763-20250501-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Energieverordnung
 
 (EnV)
 
-vom 1. November 2017 (Stand am 1. Januar 2025)
+vom 1. November 2017 (Stand am 1. Mai 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -1397,13 +1397,14 @@ Die Vollzugstelle gewährt Zugang zu den im Rahmen der Artikel 4*b* und 4*c* erh
   - 1. im Emissionshandelssystem (Art. 15–21 des CO<sub>2</sub>-Gesetzes),
   - 2. im Rahmen der Kompensation bei Treibstoffen (Art. 28*b*–28*e* des CO<sub>2</sub>-Gesetzes),
   - 3. im Rahmen der Verpflichtung zu Verminderung der Treibhausgasemissionen (Art. 31–32 des CO<sub>2</sub>-Gesetzes),
-  - 4. im Rahmen der Rückerstattung der CO<sub>2</sub>-Abgabe an Betreiber von Wärme-Kraft-Koppelungsanlagen, die weder am EHS teilnehmen noch eine Verminderungsverpflichtung eingegangen sind (Art. 32*a* und 32*b* des CO<sub>2</sub>-Gesetzes);
+  - 4. im Rahmen der Rückerstattung der CO<sub>2</sub>-Abgabe an Betreiber von Wärme-Kraft-Koppelungsanlagen, die weder am EHS teilnehmen noch eine Verminderungsverpflichtung eingegangen sind (Art. 32*a* und 32*b* des CO<sub>2</sub>-Gesetzes),
+  - 5.[^113] im Rahmen des Inverkehrbringens von erneuerbaren oder emissionsarmen Brenn- oder Treibstoffen (Art. 35*d* des Umweltschutzgesetzes vom 7. Oktober 1983[^114]);
 - c.
   dem Bundesamt für Zivilluftfahrt: für seine Vollzugsaufgaben:
   - 1. im Rahmen der Bereitstellung und Beimischung von emissionsarmen, erneuerbaren und erneuerbaren synthetischen Flugtreibstoffen (Art. 28*f* des CO<sub>2</sub>-Gesetzes),
-  - 2. im Rahmen des Carbon Offsetting and Reduction Scheme for International Aviation gemäss Anhang 16 Band IV zum Übereinkommen vom 7. Dezember 1944[^113] über die Internationale Zivilluftfahrt;
+  - 2. im Rahmen des Carbon Offsetting and Reduction Scheme for International Aviation gemäss Anhang 16 Band IV zum Übereinkommen vom 7. Dezember 1944[^115] über die Internationale Zivilluftfahrt;
 - d. dem Bundesamt für Zoll und Grenzsicherheit: für den Vollzug der Mineralölsteuergesetzgebung sowie für die Erhebung und die Rückerstattung der CO<sub>2</sub>-Abgabe;
-- e. den Kantonen: soweit sie diese für den Vollzug der kantonalen Vorschriften im Gebäudebereich benötigen (Art. 45 EnG und Art. 9 des CO<sub>2</sub>-Gesetzes).[^114]
+- e. den Kantonen: soweit sie diese für den Vollzug der kantonalen Vorschriften im Gebäudebereich benötigen (Art. 45 EnG und Art. 9 des CO<sub>2</sub>-Gesetzes).[^116]
 
 # 11. Kapitel: Vollzug
 
@@ -1411,7 +1412,7 @@ Die Vollzugstelle gewährt Zugang zu den im Rahmen der Artikel 4*b* und 4*c* erh
 
 <sup>1</sup> Das BFE vollzieht diese Verordnung, soweit das Gesetz oder diese Verordnung die Zuständigkeit nicht einer anderen Stelle zuweist.
 
-<sup>2</sup> Andere Bundesämter können mit Zustimmung des BFE Förderungen nach den Artikeln 52–54 gewähren.[^115]
+<sup>2</sup> Andere Bundesämter können mit Zustimmung des BFE Förderungen nach den Artikeln 52–54 gewähren.[^117]
 
 # 12. Kapitel: Vollzugsstelle
 
@@ -1443,9 +1444,9 @@ Die Vollzugstelle gewährt Zugang zu den im Rahmen der Artikel 4*b* und 4*c* erh
 
 <sup>1</sup> Das Rechnungsjahr entspricht dem Kalenderjahr.
 
-<sup>2</sup> Die Jahresrechnung ist nach den Vorschriften des OR[^116] über die kaufmännische Buchführung und Rechnungslegung und zusätzlich nach den Fachempfehlungen zur Rechnungslegung Swiss GAAP FER[^117] der Stiftung für Fachempfehlungen zur Rechnungslegung zu erstellen.
+<sup>2</sup> Die Jahresrechnung ist nach den Vorschriften des OR[^118] über die kaufmännische Buchführung und Rechnungslegung und zusätzlich nach den Fachempfehlungen zur Rechnungslegung Swiss GAAP FER[^119] der Stiftung für Fachempfehlungen zur Rechnungslegung zu erstellen.
 
-###### Art. 76[^118] Berichterstattung
+###### Art. 76[^120] Berichterstattung
 
 Die Vollzugsstelle übermittelt dem BFE die für die Finanzberichterstattung der Bundesverwaltung notwendigen Angaben jeweils bis zum 6. Januar des Folgejahrs.
 
@@ -1453,7 +1454,7 @@ Die Vollzugsstelle übermittelt dem BFE die für die Finanzberichterstattung der
 
 Das BFE erlässt Richtlinien über Inhalt und Struktur des Budgets, des Leistungskatalogs, der Abrechnung der Vollzugskosten und der Berichterstattung.
 
-# 12a. Kapitel:[^119] Strafbestimmungen
+# 12a. Kapitel:[^121] Strafbestimmungen
 
 ###### Art. 77a
 
@@ -1471,25 +1472,25 @@ Die Aufhebung und Änderung anderer Erlasse werden in Anhang 7 geregelt.
 
 <sup>2</sup> Die Stromkennzeichnung für mehrjährige Lieferverträge, die vor dem 1. November 2017 abgeschlossen wurden, darf bis zum Lieferjahr 2020 nach den Bestimmungen des bisherigen Rechts erfolgen.
 
-<sup>3</sup> Der Lieferantenmix kann für das Lieferjahr 2018 bis Ende 2019 nach Artikel 4 Absatz 3 veröffentlicht werden.[^120]
+<sup>3</sup> Der Lieferantenmix kann für das Lieferjahr 2018 bis Ende 2019 nach Artikel 4 Absatz 3 veröffentlicht werden.[^122]
 
 ###### Art. 80 Übergangsbestimmung zur Rückerstattung des Netzzuschlags
 
 Für nicht rückerstattungsberechtigte Endverbraucherinnen und Endverbraucher nach Artikel 39 Absatz 3 erster Satz EnG, die eine Zielvereinbarung nach bisherigem Recht abgeschlossen haben, entfällt ab Inkrafttreten des EnG die Pflicht zur Einhaltung der Zielvereinbarung.
 
-###### Art. 80a[^121] Übergangsbestimmung zur Änderung vom 20. November 2024: Herkunftsnachweise für Brenn‑ und Treibstoffe
+###### Art. 80a[^123] Übergangsbestimmung zur Änderung vom 20. November 2024: Herkunftsnachweise für Brenn‑ und Treibstoffe
 
-<sup>1</sup> Die von der Gasbranche eingesetzte Clearingstelle muss die Daten, die sie nach Artikel 45*e* der Mineralölsteuerverordnung vom 20. November 1996[^122] in der Fassung vom 1. Januar 2022[^123] bis zum 31. Dezember 2024 bearbeitet hat, bis zum 1. Januar 2025 der Vollzugsstelle nach Artikel 64 EnG übermitteln.
+<sup>1</sup> Die von der Gasbranche eingesetzte Clearingstelle muss die Daten, die sie nach Artikel 45*e* der Mineralölsteuerverordnung vom 20. November 1996[^124] in der Fassung vom 1. Januar 2022[^125] bis zum 31. Dezember 2024 bearbeitet hat, bis zum 1. Januar 2025 der Vollzugsstelle nach Artikel 64 EnG übermitteln.
 
 <sup>2</sup> Die Vollzugsstelle stellt für die Mengen an schweizerischem Biogas, Biowasserstoff und synthetischem Gas, die bis am 31. Dezember 2024 produziert und bis spätestens am 28. Februar 2025 der Clearingstelle nach Artikel 45*e* der Mineralölsteuerverordnung in der Fassung vom 1. Januar 2022 gemeldet wurden, Herkunftsnachweise aus. Diese sind 60 Monate gültig.
 
 <sup>3</sup> Die Vollzugsstelle stellt für die ausländischen Zertifikate für erneuerbare Gase, welche die Clearingstelle vom 1. April 2021 bis zum 31. Dezember 2024 erfasst hat und die noch nicht verwendet wurden, Herkunftsnachweise aus. Diese sind 24 Monate gültig.
 
-<sup>4</sup> Die Vollzugsstelle stellt für die ausländischen Zertifikate für erneuerbare Gase, welche die Clearingstelle vor dem 31. März 2021 erfasst hat und die noch nicht verwendet wurden, Herkunftsnachweise aus, wenn die Eigentümerinnen und Eigentümer nachweisen, dass die geltenden ökologischen Anforderungen nach den Grundsätzen der Schweizer Gasindustrie vom 1. April 2021[^124] für Biogas und andere erneuerbare Gase eingehalten wurden. Diese sind 24 Monate gültig.
+<sup>4</sup> Die Vollzugsstelle stellt für die ausländischen Zertifikate für erneuerbare Gase, welche die Clearingstelle vor dem 31. März 2021 erfasst hat und die noch nicht verwendet wurden, Herkunftsnachweise aus, wenn die Eigentümerinnen und Eigentümer nachweisen, dass die geltenden ökologischen Anforderungen nach den Grundsätzen der Schweizer Gasindustrie vom 1. April 2021[^126] für Biogas und andere erneuerbare Gase eingehalten wurden. Diese sind 24 Monate gültig.
 
 <sup>5</sup> Sie stellt für ausländische Zertifikate für erneuerbare Gase, die am 31. Dezember 2024 noch nicht in der Clearingstelle erfasst und deren zugrunde liegenden Stoffe zwischen dem 1. April 2021 und dem 31. Dezember 2024 produziert worden sind, Herkunftsnachweise aus, wenn die Eigentümerinnen und Eigentümer nachweisen, dass die geltenden ökologischen Anforderungen nach den Grundsätzen der Schweizer Gasindustrie für Biogas und andere erneuerbare Gase eingehalten wurden. Die Herkunftsnachweise sind ab dem Import der Zertifikate bis zum 31. Dezember 2026 gültig.
 
-###### Art. 80b[^125] Übergangsbestimmung zur Änderung vom 20. November 2024: Effizienzsteigerung durch Elektrizitätslieferanten
+###### Art. 80b[^127] Übergangsbestimmung zur Änderung vom 20. November 2024: Effizienzsteigerung durch Elektrizitätslieferanten
 
 <sup>1</sup> Elektrizitätslieferanten können beim BFE bis zum 30. April 2025 für Massnahmen, die sie vom 1. Januar 2022 bis zum 31. Dezember 2024 umgesetzt haben und welche die Anforderungen nach Artikel 51*b* erfüllen und keine nicht anrechenbare Massnahmen nach Artikel 51*c* sind, die Anrechenbarkeit beantragen. Früher durchgeführte Massnahmen sind nicht anrechenbar.
 
@@ -1511,7 +1512,7 @@ Anhang 2
 
 ## 1 Mindestanforderungen
 
-- Geothermie-Garantien können nur gewährt werden, wenn die geplante Anlage voraussichtlich die Mindestanforderungen nach Anhang 1.4 Ziffer 3 der Energieförderungsverordnung vom 1. November 2017[^126] einhalten wird.
+- Geothermie-Garantien können nur gewährt werden, wenn die geplante Anlage voraussichtlich die Mindestanforderungen nach Anhang 1.4 Ziffer 3 der Energieförderungsverordnung vom 1. November 2017[^128] einhalten wird.
 
 ## 2 Anrechenbare Investitionskosten
 
@@ -1582,12 +1583,12 @@ Anhang 2
 - 3.4.5 Das BFE stellt auf Gesuch hin fest, ob ein Erfolg, ein Teilerfolg oder ein Misserfolg vorliegt und verfügt gegebenenfalls die Höhe der auszuzahlenden Geothermie-Garantie. Es stützt sich dabei auf die vom Expertengremium empfohlenen Kriterien sowie auf den Ergebnisbericht des Expertengremiums.
 - 3.5 Berechnung des Auszahlungsbetrags
 - 3.5.1 Bei einer anteilsmässigen Auszahlung berechnet das BFE die Höhe des auszuzahlenden Betrags aufgrund einer Nettobarwertbetrachtung aller diskontierten Geldzuflüsse und Geldabflüsse.
-- 3.5.2 Die kalkulatorischen Kapitalzinsen berechnen sich aus der Multiplikation des betriebsnotwendigen Kapitals mit dem kalkulatorischen Zinssatz gemäss Anhang 3 der Energieförderungsverordnung vom 1. November 2017[^127].
+- 3.5.2 Die kalkulatorischen Kapitalzinsen berechnen sich aus der Multiplikation des betriebsnotwendigen Kapitals mit dem kalkulatorischen Zinssatz gemäss Anhang 3 der Energieförderungsverordnung vom 1. November 2017[^129].
 
 ## 4 Geodaten
 
 - 4.1 Die Gesuchstellerin oder der Gesuchsteller stellt dem swisstopo und dem Standortkanton jeweils spätestens sechs Monate nach der Erhebung die jeweiligen Geodaten nach den technischen Vorgaben des swisstopo unentgeltlich zur Verfügung.
-- 4.2 Das swisstopo darf diese Geodaten gemäss den Zielsetzungen des Geoinformationsgesetzes vom 5. Oktober 2007[^128] und der Landesgeologieverordnung vom 21. Mai 2008[^129] nutzen und bearbeiten, die Standortkantone gemäss ihren jeweiligen kantonalen Regelungen.
+- 4.2 Das swisstopo darf diese Geodaten gemäss den Zielsetzungen des Geoinformationsgesetzes vom 5. Oktober 2007[^130] und der Landesgeologieverordnung vom 21. Mai 2008[^131] nutzen und bearbeiten, die Standortkantone gemäss ihren jeweiligen kantonalen Regelungen.
 - 4.3 Wird die Geothermie-Garantie ausbezahlt, so stellt das swisstopo die primären und prozessierten primären Geodaten der Öffentlichkeit zur Verfügung.
 
 Anhang 3
@@ -1618,7 +1619,7 @@ Anhang 3
 
 -
   Die zuständige kantonale Behörde und das BAFU beurteilen das Gesuch hinsichtlich:
-  - a. der Erfüllung der Anforderungen nach den Artikeln 39*a* und 43*a* GSchG[^130] sowie nach Artikel 10 BGF[^131];
+  - a. der Erfüllung der Anforderungen nach den Artikeln 39*a* und 43*a* GSchG[^132] sowie nach Artikel 10 BGF[^133];
   - b. der Wirtschaftlichkeit der Massnahmen.
 
 ## 3 Anrechenbare Kosten
@@ -1657,7 +1658,7 @@ Anhang 5
 
 # Berechnung der Bruttowertschöpfung
 
-Bei Unternehmen, die der ordentlichen Revision nach Artikel 727 Absatz 1 OR[^132] unterliegen (Art. 43 Abs. 1), berechnet sich die Bruttowertschöpfung wie folgt:
+Bei Unternehmen, die der ordentlichen Revision nach Artikel 727 Absatz 1 OR[^134] unterliegen (Art. 43 Abs. 1), berechnet sich die Bruttowertschöpfung wie folgt:
 
 - a. nach der Entstehungsrechnung:
 
@@ -1717,8 +1718,8 @@ Der Ersatz wird gefördert, wenn die folgenden Voraussetzungen erfüllt sind:
   Die fossile Spitzenlastabdeckung der Gesamtanlage übersteigt den folgenden Anteil des jährlichen Gesamtwärmebedarfs für Heizung und Warmwasser nicht:
   - − 0 Prozent bei einer Gesamtanlage mit einer thermischen Nennleistung von höchstens 100 kW
   - − 10 Prozent bei einer Gesamtanlage mit einer thermischen Nennleistung von mehr als 100 kW
-- c. Es liegt der Nachweis vor, dass der Qualitäts-Management-Standard für Holzheizwerke[^133] vollständig und termingerecht angewendet wird.
-- d. Für Holzkessel bis 500 kW Nennwärmeleistung mit einem Wärmeverteilsystem liegt eine Konformitätserklärung nach Artikel 7 der Energieeffizienzverordnung vom 1. November 2017[^134] in Verbindung mit deren Anhang 1.20 vor.
+- c. Es liegt der Nachweis vor, dass der Qualitäts-Management-Standard für Holzheizwerke[^135] vollständig und termingerecht angewendet wird.
+- d. Für Holzkessel bis 500 kW Nennwärmeleistung mit einem Wärmeverteilsystem liegt eine Konformitätserklärung nach Artikel 7 der Energieeffizienzverordnung vom 1. November 2017[^136] in Verbindung mit deren Anhang 1.20 vor.
 - e. Die automatische Holzfeuerung verfügt über eine fachgerechte Strom- und Wärmemessung.
 
 #### 1.1.2 Einschränkungen
@@ -1746,7 +1747,7 @@ Für die Bemessung der Beiträge gilt:
 
 Der Ersatz wird gefördert, wenn die folgenden Voraussetzungen erfüllt sind:
 
-- a. Die thermische Nennleistung der Wärmepumpe ist grösser als 70 kW bei Betriebspunkt A‑7/W34 nach der Norm SN EN 14825, Juli 2022[^135].
+- a. Die thermische Nennleistung der Wärmepumpe ist grösser als 70 kW bei Betriebspunkt A‑7/W34 nach der Norm SN EN 14825, Juli 2022[^137].
 - b. Die Wärmepumpe ist eine Elektromotor-Wärmepumpe.
 - c.
   Die fossile Spitzenlastabdeckung der Gesamtanlage übersteigt den folgenden Anteil des jährlichen Gesamtwärmebedarfs für Heizung und Warmwasser nicht:
@@ -1773,7 +1774,7 @@ Für die Bemessung der Beiträge gilt:
 
 Der Ersatz wird gefördert, wenn die folgenden Voraussetzungen erfüllt sind:
 
-- a. Die thermische Nennleistung der Wärmepumpe ist grösser als 70 kW beim Betriebspunkt Sole/Wasser B0/W34 oder Wasser/Wasser W10/W34 nach der Norm SN EN 14825, Juli 2022[^136].
+- a. Die thermische Nennleistung der Wärmepumpe ist grösser als 70 kW beim Betriebspunkt Sole/Wasser B0/W34 oder Wasser/Wasser W10/W34 nach der Norm SN EN 14825, Juli 2022[^138].
 - b. Die Wärmepumpe ist eine Elektromotor-Wärmepumpe.
 - c.
   Die fossile Spitzenlastabdeckung der Gesamtanlage übersteigt den folgenden Anteil des jährlichen Gesamtwärmebedarfs für Heizung und Warmwasser nicht:
@@ -1834,9 +1835,9 @@ Die Installation neuer Solarkollektoranlagen und die Erweiterung bestehender Anl
   Die fossile Spitzenlastabdeckung der Gesamtanlage übersteigt den folgenden Anteil des jährlichen Gesamtwärmebedarfs für Heizung und Warmwasser nicht:
   - − 0 Prozent bei einer Gesamtanlage mit einer thermischen Nennleistung von höchstens 100 kW
   - − 10 Prozent bei einer Gesamtanlage mit einer thermischen Nennleistung von mehr als 100 kW
-- d. Die Kollektoren entsprechen den Anforderungen gemäss den «Erläuterungen zur kollektorliste.ch», 12/2021[^137].
+- d. Die Kollektoren entsprechen den Anforderungen gemäss den «Erläuterungen zur kollektorliste.ch», 12/2021[^139].
 - e. Es liegt eine validierte Leistungsgarantie (VLG) von Swissolar/Energie Schweiz vor.
-- f. Die Anlage verfügt über eine aktive Anlagenüberwachung gemäss den Vorgaben von Swissolar[^138].
+- f. Die Anlage verfügt über eine aktive Anlagenüberwachung gemäss den Vorgaben von Swissolar[^140].
 
 ### 2.2 Einschränkungen
 
@@ -1863,7 +1864,7 @@ Gefördert wird der Ersatz von dezentralen Heizöl-, Erdgas- und elektrischen Wi
 
 Der Ersatz wird gefördert, wenn die folgenden Voraussetzungen erfüllt sind:
 
-- a. Die zu ersetzende Heizung war für die Bereitstellung der nötigen Heizleistung zum Erreichen der Standard-Raumtemperatur nach Norm SIA 384.201 (2017)[^139] unerlässlich.
+- a. Die zu ersetzende Heizung war für die Bereitstellung der nötigen Heizleistung zum Erreichen der Standard-Raumtemperatur nach Norm SIA 384.201 (2017)[^141] unerlässlich.
 - b. Die zu ersetzende Heizung wurde zur Deckung von über 50 Prozent des jährlichen Heizwärmebedarfs des Gebäudes eingesetzt (Hauptheizung).
 - c. Es werden alle dezentralen Heizungen im Gebäude ersetzt, mit Ausnahme von Handtuchradiatoren.
 - d. Ist der Ausbau einer elektrischen Fussbodenheizung nicht möglich oder unverhältnismässig, so wird diese elektrisch dauerhaft von der Stromversorgung getrennt.
@@ -1889,7 +1890,7 @@ Für die Bemessung der Beiträge gilt:
 
 Gefördert werden:
 
-- a. umfassende Gebäudesanierungen mit Einzelmassnahmen gemäss M-01 «Wärmedämmung Fassade, Dach, Wand und Boden gegen Erdreich» des Harmonisiertem Fördermodells der Kantone 2015[^140] (HFM 2015);
+- a. umfassende Gebäudesanierungen mit Einzelmassnahmen gemäss M-01 «Wärmedämmung Fassade, Dach, Wand und Boden gegen Erdreich» des Harmonisiertem Fördermodells der Kantone 2015[^142] (HFM 2015);
 - b. umfassende Gebäudesanierungen in umfangreichen Etappen gemäss M-10 «Verbesserung GEAK‐Klasse Gebäudehülle und Gesamtenergieeffizienz» oder M‑11 «Reduktion Heizwärme‐ und Heizenergiebedarf» des HFM 2015.
 
 ### 4.2 Voraussetzungen
@@ -1898,7 +1899,7 @@ Gefördert werden:
   Gebäudesanierungen werden gefördert, wenn eine oder mehrere der folgenden Voraussetzungen erfüllt sind:
   - a. Mindestens 90 Prozent der Fassade und des Dachs, mit Ausnahme der Wand und des Bodens gegen das Erdreich, sind nach der Sanierung gemäss den Anforderungen nach M‑01 des HFM 2015 wärmegedämmt.
   - b. Das Gebäude weist nach der Sanierung für die Gebäudehülle die GEAK-Effizienzklasse C oder B auf.
-  - c. Der Heizwärmebedarf des Gebäudes liegt nach der Sanierung unter dem Grenzwert von 150 Prozent des Grenzwerts für den Heizwärmebedarf von Neubauten gemäss den Mustervorschriften der Kantone im Energiebereich 2014 (MuKEn 2014)[^141].
+  - c. Der Heizwärmebedarf des Gebäudes liegt nach der Sanierung unter dem Grenzwert von 150 Prozent des Grenzwerts für den Heizwärmebedarf von Neubauten gemäss den Mustervorschriften der Kantone im Energiebereich 2014 (MuKEn 2014)[^143].
 - 4.2.2. Der Kanton bestimmt, welche Gebäudesanierungen nach Ziffer 4.2.1 er fördert.
 
 ### 4.3 Einschränkungen
@@ -1930,13 +1931,13 @@ Anhang 7
 
 I
 
-Die Energieverordnung vom 7. Dezember 1998[^142] wird aufgehoben.
+Die Energieverordnung vom 7. Dezember 1998[^144] wird aufgehoben.
 
 II
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-…[^143]
+…[^145]
 
 [^1]: SR 730.0
 [^2]: SR 734.7
@@ -2050,34 +2051,36 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^110]: Fassung gemäss Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 702).
 [^111]: SR 641.71
 [^112]: SR 730.02
-[^113]: SR 0.748.0
-[^114]: Eingefügt durch Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 702).
-[^115]: Die Berichtigung vom 25. Juli 2024 betrifft nur den französischen Text (AS 2024 386).
-[^116]: SR 220
-[^117]: www.fer.ch
-[^118]: Fassung gemäss Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6121).
-[^119]: Eingefügt durch Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 702).
-[^120]: Eingefügt durch Ziff. I der V vom 27. Febr. 2019, in Kraft seit 1. April 2019 (AS 2019 913).
+[^113]: Eingefügt durch Art. 10 Ziff. 1 der V vom 2. April 2025 über das Inverkehrbringen von erneuerbaren oder emissionsarmen Brenn- und Treibstoffen, in Kraft seit 1. Mai 2025 (AS 2025 250).
+[^114]: SR 814.01
+[^115]: SR 0.748.0
+[^116]: Eingefügt durch Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 702).
+[^117]: Die Berichtigung vom 25. Juli 2024 betrifft nur den französischen Text (AS 2024 386).
+[^118]: SR 220
+[^119]: www.fer.ch
+[^120]: Fassung gemäss Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6121).
 [^121]: Eingefügt durch Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 702).
-[^122]: SR 641.611
-[^123]: AS 2021 589
-[^124]: www.gazenergie.ch > Wissen > Biogas / Erneuerbare Gase > 3. Biogas-Grundsätze > Biogas-Grundsätze – Basis für den Entwurf der Energieverordnung
-[^125]: Eingefügt durch Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 702).
-[^126]: SR 730.03
-[^127]: SR 730.03
-[^128]: SR 510.62
-[^129]: SR 510.624
-[^130]: SR 814.20
-[^131]: SR 923.0
-[^132]: SR 220
-[^133]: Der Standard kann kostenlos bezogen werden unter: www.qmholzheizwerke.ch > Publikationen > Band 1: Q‑Leitfaden, Version 2011.
-[^134]: SR 730.02
-[^135]: Die Norm SN EN 14825 vom Juli 2022 über Luftkonditionierer, Wärmepumpen und Flüssigkeitskühlsätze kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^136]: Die Norm SN EN 14825 vom Juli 2022 über Luftkonditionierer, Wärmepumpen und Flüssigkeitskühlsätze kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^137]: Die Erläuterungen zur kollektorliste.ch, 12/2021, können kostenlos bezogen werden unter: www.ost.ch > Forschung und Dienstleistungen > Technik > Erneuerbare Energien und Umwelttechnik > SPF Institut für Solartechnik > Testing > Kollektorliste.ch.
-[^138]: Die Vorgaben können kostenlos bezogen werden unter: www.swissolar.ch > Wissen > Planung & Umsetzung > Qualitätsmanagement Solarwärme.
-[^139]: Die Norm SIA 384.201 (2017) kann beim BFE kostenlos eingesehen oder gegen Bezahlung abgerufen werden unter www.shop.sia.ch > Europäische Normen > Architekt.
-[^140]: Das HFM 2015 kann abgerufen werden unter: www.endk.ch > Dokumentation / Archiv > Harmonisiertes Fördermodell der Kantone (HFM) > Harmonisiertes Fördermodell der Kantone 2015.
-[^141]: Die MuKEn 2014 können abgerufen werden unter: www.endk.ch > Dokumentation / Archiv > Gebäude / MuKEn > MuKEn 2014.
-[^142]: [AS 1999 207; 2002 181, 3005 Ziff. II, 4747; 2004 3011, 4709; 2005 4421; 2006 2411 Ziff. II, 4889 Anhang 2 Ziff. 2; 2007 4477 Ziff. IV 19, 4525 Ziff. II 4; 2008 1223 Anhang Ziff. 2; 2009 3473, 6837; 2010 809, 2941, 6125 Ziff. II; 2011 1955 Anhang Ziff. 2, 3477, 4067, 4799; 2012 607, 4555; 2013 2319, 3631, 4479 Anhang Ziff. 2, 4593 Art. 62 Abs. 2 Ziff. 2; 2014 611, 2193 Ziff. II, 2229, 3683; 2015 1415 Ziff. II, 2279, 4781; 2016 2479 Ziff. II, 2729, 2871, 4617]
-[^143]: Die Änderungen können unter AS 2017 6889 konsultiert werden.
+[^122]: Eingefügt durch Ziff. I der V vom 27. Febr. 2019, in Kraft seit 1. April 2019 (AS 2019 913).
+[^123]: Eingefügt durch Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 702).
+[^124]: SR 641.611
+[^125]: AS 2021 589
+[^126]: www.gazenergie.ch > Wissen > Biogas / Erneuerbare Gase > 3. Biogas-Grundsätze > Biogas-Grundsätze – Basis für den Entwurf der Energieverordnung
+[^127]: Eingefügt durch Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 702).
+[^128]: SR 730.03
+[^129]: SR 730.03
+[^130]: SR 510.62
+[^131]: SR 510.624
+[^132]: SR 814.20
+[^133]: SR 923.0
+[^134]: SR 220
+[^135]: Der Standard kann kostenlos bezogen werden unter: www.qmholzheizwerke.ch > Publikationen > Band 1: Q‑Leitfaden, Version 2011.
+[^136]: SR 730.02
+[^137]: Die Norm SN EN 14825 vom Juli 2022 über Luftkonditionierer, Wärmepumpen und Flüssigkeitskühlsätze kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^138]: Die Norm SN EN 14825 vom Juli 2022 über Luftkonditionierer, Wärmepumpen und Flüssigkeitskühlsätze kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^139]: Die Erläuterungen zur kollektorliste.ch, 12/2021, können kostenlos bezogen werden unter: www.ost.ch > Forschung und Dienstleistungen > Technik > Erneuerbare Energien und Umwelttechnik > SPF Institut für Solartechnik > Testing > Kollektorliste.ch.
+[^140]: Die Vorgaben können kostenlos bezogen werden unter: www.swissolar.ch > Wissen > Planung & Umsetzung > Qualitätsmanagement Solarwärme.
+[^141]: Die Norm SIA 384.201 (2017) kann beim BFE kostenlos eingesehen oder gegen Bezahlung abgerufen werden unter: www.shop.sia.ch > Europäische Normen > Architekt.
+[^142]: Das HFM 2015 kann abgerufen werden unter: www.endk.ch > Dokumentation / Archiv > Harmonisiertes Fördermodell der Kantone (HFM) > Harmonisiertes Fördermodell der Kantone 2015.
+[^143]: Die MuKEn 2014 können abgerufen werden unter: www.endk.ch > Dokumentation / Archiv > Gebäude / MuKEn > MuKEn 2014.
+[^144]: [AS 1999 207; 2002 181, 3005 Ziff. II, 4747; 2004 3011, 4709; 2005 4421; 2006 2411 Ziff. II, 4889 Anhang 2 Ziff. 2; 2007 4477 Ziff. IV 19, 4525 Ziff. II 4; 2008 1223 Anhang Ziff. 2; 2009 3473, 6837; 2010 809, 2941, 6125 Ziff. II; 2011 1955 Anhang Ziff. 2, 3477, 4067, 4799; 2012 607, 4555; 2013 2319, 3631, 4479 Anhang Ziff. 2, 4593 Art. 62 Abs. 2 Ziff. 2; 2014 611, 2193 Ziff. II, 2229, 3683; 2015 1415 Ziff. II, 2279, 4781; 2016 2479 Ziff. II, 2729, 2871, 4617]
+[^145]: Die Änderungen können unter AS 2017 6889 konsultiert werden.
