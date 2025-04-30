@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2021/604"
 title: "Ordinanza del 1° ottobre 2021 sulla Commissione di ricorso dei PF (OCRPF)"
 short: "OCRPF"
 lang: "it"
-version: "2023-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/604/20230601/it/xml/fedlex-data-admin-ch-eli-cc-2021-604-20230601-it-xml-3.xml"
+version: "2025-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/604/20250501/it/xml/fedlex-data-admin-ch-eli-cc-2021-604-20250501-it-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza<br>sulla Commissione di ricorso dei PF
 
 (OCRPF)
 
-del 1° ottobre 2021 (Stato 1° giugno 2023)
+del 1° ottobre 2021 (Stato 1° maggio 2025)
 
 Il Consiglio federale svizzero,
 
@@ -92,9 +92,9 @@ I membri della Commissione non possono far parte dei seguenti organi, né dei lo
 
 <sup>3</sup> Le indennità di cui al capoverso 2 coprono tutti gli oneri, escluse le spese soggette a rimborso.
 
-<sup>4</sup> Gli altri membri percepiscono una diaria di 500 franchi a seduta più 250 franchi per lo studio preparatorio degli atti. Se invece di una seduta si tiene una procedura per circolazione degli atti, l’indennità forfettaria ammonta a 500 franchi. I membri della Commissione impiegati nel settore dei PF non ricevono alcuna diaria.
+<sup>4</sup> Gli altri membri percepiscono una diaria di 500 franchi a seduta più 250 franchi per lo studio preparatorio degli atti. Se invece di una seduta si tiene una procedura per circolazione degli atti, l’indennità forfettaria ammonta a 500 franchi. I membri della Commissione impiegati nel settore dei PF non ricevono alcuna indennità.[^4]
 
-<sup>5</sup> Le indennità forfettarie e le diarie sono soggette alle detrazioni per i contributi sociali.
+<sup>5</sup> Le indennità sono soggette alle detrazioni per i contributi sociali.[^5]
 
 <sup>6</sup> Gli importi non sono soggetti all’adeguamento al rincaro.
 
@@ -106,7 +106,7 @@ I membri della Commissione non possono far parte dei seguenti organi, né dei lo
 
 <sup>1</sup> I membri della Commissione e i collaboratori della segreteria sono tenuti al segreto d’ufficio.
 
-<sup>2</sup> La Commissione è autorizzata all’esonero dal segreto d’ufficio in qualità di autorità superiore ai sensi dell’articolo 320 numero 2 del Codice penale[^4].
+<sup>2</sup> La Commissione è autorizzata all’esonero dal segreto d’ufficio in qualità di autorità superiore ai sensi dell’articolo 320 numero 2 del Codice penale[^6].
 
 ###### Art. 9 Informazione e rapporti
 
@@ -136,7 +136,7 @@ I membri della Commissione non possono far parte dei seguenti organi, né dei lo
 
 <sup>5</sup> Il direttore è responsabile di tutte le altre decisioni del datore di lavoro concernenti i collaboratori della segreteria.
 
-<sup>6</sup> I rapporti di lavoro dei collaboratori della segreteria sono disciplinati dalla legge del 24 marzo 2000[^5] sul personale federale e dall’ordinanza del 15 marzo 2001[^6] sul personale del settore dei PF.
+<sup>6</sup> I rapporti di lavoro dei collaboratori della segreteria sono disciplinati dalla legge del 24 marzo 2000[^7] sul personale federale e dall’ordinanza del 15 marzo 2001[^8] sul personale del settore dei PF.
 
 <sup>7</sup> Per far fronte a temporanei sovraccarichi di lavoro è possibile, in casi eccezionali, ricorrere a personale giuridico ausiliario sulla base di un mandato. Questi giuristi non possono esprimere un voto consultivo né possono firmare le decisioni.
 
@@ -151,7 +151,7 @@ La segreteria svolge compiti tecnici e amministrativi inerenti all’attività d
 - c. redazione di decisioni e rapporti, esecuzione delle procedure di consultazione e gestione della corrispondenza;
 - d. controllo delle pratiche e rilevazioni statistiche.
 
-<sup>2</sup> I segretari giuridici curano la corrispondenza per conto del presidente.
+<sup>2</sup> I segretari giuridici riscuotono l’anticipo delle spese e curano la corrispondenza per conto del presidente.[^9]
 
 <sup>3</sup> Redigono le proposte scritte da sottoporre al presidente e le bozze delle decisioni.
 
@@ -159,7 +159,7 @@ La segreteria svolge compiti tecnici e amministrativi inerenti all’attività d
 
 ###### Art. 13 Ricusazione
 
-<sup>1</sup> Alle persone che devono preparare o adottare una decisione si applicano i motivi di ricusazione di cui all’articolo 10 della legge federale del 20 dicembre 1968[^7] sulla procedura amministrativa (PA).
+<sup>1</sup> Alle persone che devono preparare o adottare una decisione si applicano i motivi di ricusazione di cui all’articolo 10 della legge federale del 20 dicembre 1968[^10] sulla procedura amministrativa (PA).
 
 <sup>2</sup> Se sussiste un motivo di ricusazione, la persona in questione deve comunicarlo tempestivamente al presidente.
 
@@ -196,7 +196,7 @@ Si occupa in particolare di emettere decisioni incidentali in materia di:
 
 <sup>1</sup> Il presidente esamina le bozze delle decisioni e formula una richiesta scritta di archiviazione del ricorso indirizzata ai membri.
 
-<sup>2</sup> La segreteria invia per posta o in formato elettronico ai membri della Commissione la documentazione relativa alle sedute almeno una settimana prima di ogni seduta.
+<sup>2</sup> La segreteria invia per posta o in formato elettronico ai membri della Commissione la documentazione relativa alle sedute. L’invio avviene in maniera scaglionata e i primi documenti devono pervenire ai membri almeno due settimane prima della seduta.[^11]
 
 ###### Art. 18 Sedute
 
@@ -232,19 +232,19 @@ Si occupa in particolare di emettere decisioni incidentali in materia di:
 
 ###### Art. 22 Spese processuali e spese ripetibili
 
-Le spese processuali e le spese ripetibili sono stabilite conformemente agli articoli 63 e 64 PA[^8] e all’ordinanza del 10 settembre 1969[^9] sulle tasse e spese nella procedura amministrativa.
+Le spese processuali e le spese ripetibili sono stabilite conformemente agli articoli 63 e 64 PA[^12] e all’ordinanza del 10 settembre 1969[^13] sulle tasse e spese nella procedura amministrativa.
 
 # Sezione 5: Disposizioni finali
 
 ###### Art. 23 Abrogazione di un altro atto normativo
 
-Il regolamento del 18 settembre 2003[^10] della Commissione di ricorso dei PF è abrogato.
+Il regolamento del 18 settembre 2003[^14] della Commissione di ricorso dei PF è abrogato.
 
 ###### Art. 24 Disposizioni transitorie
 
 <sup>1</sup> La disposizione relativa alle indennità di cui all’articolo 7 capoverso 4 terzo periodo è applicabile a partire dalla prossima legislatura.
 
-<sup>2</sup> Il rapporto per l’anno 2021 è presentato al Consiglio dei PF.
+<sup>2</sup> Il rapporto per l’anno 2021 è presentato al Consiglio dei PF
 
 ###### Art. 25 Entrata in vigore
 
@@ -255,10 +255,14 @@ Il regolamento del 18 settembre 2003[^10] della Commissione di ricorso dei PF è
 [^1]: RS 414.110
 [^2]: RS 172.010.1
 [^3]: RS 173.32
-[^4]: RS 311.0
-[^5]: RS 172.220.1
-[^6]: RS 172.220.113
-[^7]: RS 172.021
-[^8]: RS 172.021
-[^9]: RS 172.041.0
-[^10]: [RU 2003 5079; 2011 3563]
+[^4]: Nuovo testo giusta la cifra I dell’O del 21 mar. 2025, in vigore dal 1° mag. 2025 (RU 2025 236).
+[^5]: Nuovo testo giusta la cifra I dell’O del 21 mar. 2025, in vigore dal 1° mag. 2025 (RU 2025 236).
+[^6]: RS 311.0
+[^7]: RS 172.220.1
+[^8]: RS 172.220.113
+[^9]: Nuovo testo giusta la cifra I dell’O del 21 mar. 2025, in vigore dal 1° mag. 2025 (RU 2025 236).
+[^10]: RS 172.021
+[^11]: Nuovo testo giusta la cifra I dell’O del 21 mar. 2025, in vigore dal 1° mag. 2025 (RU 2025 236).
+[^12]: RS 172.021
+[^13]: RS 172.041.0
+[^14]: [RU 2003 5079; 2011 3563]

@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2021/604"
 title: "Verordnung vom 1. Oktober 2021 über die ETH-Beschwerdekommission (VETHBK)"
 short: "VETHBK"
 lang: "de"
-version: "2023-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/604/20230601/de/xml/fedlex-data-admin-ch-eli-cc-2021-604-20230601-de-xml-3.xml"
+version: "2025-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/604/20250501/de/xml/fedlex-data-admin-ch-eli-cc-2021-604-20250501-de-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung <br>über die ETH-Beschwerdekommission
 
 (VETHBK)
 
-vom 1. Oktober 2021 (Stand am 1. Juni 2023)
+vom 1. Oktober 2021 (Stand am 1. Mai 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -92,9 +92,9 @@ Die Mitglieder der Kommission dürfen den folgenden Stellen einschliesslich dere
 
 <sup>3</sup> Mit den Pauschalen nach Absatz 2 sind sämtliche Aufwendungen mit Ausnahme des Auslagenersatzes abgegolten.
 
-<sup>4</sup> Die weiteren Mitglieder erhalten pro Sitzung ein Taggeld von 500 Franken plus 250 Franken für das vorbereitende Aktenstudium. Wird anstelle einer Sitzung ein Zirkularverfahren durchgeführt, so beträgt die Entschädigung pauschal 500 Franken. Kommissionsmitglieder, die im ETH-Bereich angestellt sind, erhalten kein Taggeld.
+<sup>4</sup> Die weiteren Mitglieder erhalten pro Sitzung ein Taggeld von 500 Franken plus 250 Franken für das vorbereitende Aktenstudium. Wird anstelle einer Sitzung ein Zirkularverfahren durchgeführt, so beträgt die Entschädigung pauschal 500 Franken. Kommissionsmitglieder, die im ETH-Bereich angestellt sind, erhalten keine Entschädigung.[^4]
 
-<sup>5</sup> Auf den Pauschalen und Taggeldern sind sämtliche Sozialversicherungsbeiträge zu entrichten.
+<sup>5</sup> Auf den Entschädigungen sind sämtliche Sozialversicherungsbeiträge zu entrichten.[^5]
 
 <sup>6</sup> Die Ansätze unterliegen nicht dem Teuerungsausgleich.
 
@@ -106,7 +106,7 @@ Die Mitglieder der Kommission dürfen den folgenden Stellen einschliesslich dere
 
 <sup>1</sup> Die Kommissionsmitglieder und die Mitarbeiterinnen und Mitarbeiter des Sekretariats sind verpflichtet, das Amtsgeheimnis zu wahren.
 
-<sup>2</sup> Für die Entbindung vom Amtsgeheimnis ist die Kommission vorgesetzte Behörde im Sinne von Artikel 320 Ziffer 2 des Strafgesetzbuchs[^4].
+<sup>2</sup> Für die Entbindung vom Amtsgeheimnis ist die Kommission vorgesetzte Behörde im Sinne von Artikel 320 Ziffer 2 des Strafgesetzbuchs[^6].
 
 ###### Art. 9 Information und Berichterstattung
 
@@ -136,7 +136,7 @@ Die Mitglieder der Kommission dürfen den folgenden Stellen einschliesslich dere
 
 <sup>5</sup> Die Geschäftsführerin oder der Geschäftsführer ist zuständig für die weiteren Arbeitgeberentscheide betreffend die Mitarbeiterinnen und Mitarbeiter des Sekretariats.
 
-<sup>6</sup> Das Arbeitsverhältnis der Mitarbeiterinnen und Mitarbeiter des Sekretariats richtet sich nach dem Bundespersonalgesetz vom 24. März 2000[^5] und der Personalverordnung ETH-Bereich vom 15. März 2001[^6].
+<sup>6</sup> Das Arbeitsverhältnis der Mitarbeiterinnen und Mitarbeiter des Sekretariats richtet sich nach dem Bundespersonalgesetz vom 24. März 2000[^7] und der Personalverordnung ETH-Bereich vom 15. März 2001[^8].
 
 <sup>7</sup> Zur vorübergehenden Deckung personeller Engpässe können ausnahmsweise juristische Hilfskräfte im Auftragsverhältnis beigezogen werden. Die beigezogenen Juristen oder Juristinnen haben keine beratende Stimme und dürfen keine Entscheide unterzeichnen.
 
@@ -151,7 +151,7 @@ Das Sekretariat erledigt die mit der Kommissionstätigkeit verbundenen fachliche
 - c. die Redaktion von Entscheiden, Verfügungen und Berichten, die Durchführung von Vernehmlassungen und die übrige Korrespondenz;
 - d. die Geschäftskontrolle und die Statistik.
 
-<sup>2</sup> Die juristischen Sekretärinnen und Sekretäre leiten den Schriftenwechsel im Namen der Präsidentin oder des Präsidenten.
+<sup>2</sup> Im Namen der Präsidentin oder des Präsidenten erheben die juristischen Sekretärinnen und Sekretäre den Kostenvorschuss und leiten den Schriftenwechsel.[^9]
 
 <sup>3</sup> Sie arbeiten die schriftlichen Anträge zuhanden der Präsidentin oder des Präsidenten und die Entscheidentwürfe aus.
 
@@ -159,7 +159,7 @@ Das Sekretariat erledigt die mit der Kommissionstätigkeit verbundenen fachliche
 
 ###### Art. 13 Ausstand
 
-<sup>1</sup> Für Personen, die einen Entscheid vorzubereiten oder zu treffen haben, gelten die Ausstandsgründe nach Artikel 10 des Verwaltungsverfahrensgesetzes vom 20. Dezember 1968[^7] (VwVG).
+<sup>1</sup> Für Personen, die einen Entscheid vorzubereiten oder zu treffen haben, gelten die Ausstandsgründe nach Artikel 10 des Verwaltungsverfahrensgesetzes vom 20. Dezember 1968[^10] (VwVG).
 
 <sup>2</sup> Wer von einem Ausstandsgrund betroffen ist, hat dies der Präsidentin oder dem Präsidenten rechtzeitig mitzuteilen.
 
@@ -196,7 +196,7 @@ Sie oder er ist insbesondere zuständig für den Erlass von Zwischenverfügungen
 
 <sup>1</sup> Die Präsidentin oder der Präsident prüft die Entscheidentwürfe und stellt den Mitgliedern schriftlich Antrag auf Erledigung der Beschwerde.
 
-<sup>2</sup> Das Sekretariat versendet die Sitzungsunterlagen mindestens eine Woche vor der Sitzung per Post oder elektronisch an die Kommissionsmitglieder.
+<sup>2</sup> Das Sekretariat versendet die Sitzungsunterlagen per Post oder elektronisch an die Kommissionsmitglieder. Der Versand erfolgt gestaffelt, wobei die ersten Sitzungsunterlagen mindestens zwei Wochen vor der Sitzung bei den Mitgliedern eintreffen müssen.[^11]
 
 ###### Art. 18 Sitzungen
 
@@ -232,13 +232,13 @@ Sie oder er ist insbesondere zuständig für den Erlass von Zwischenverfügungen
 
 ###### Art. 22 Verfahrenskosten und Parteientschädigung
 
-Die Verfahrenskosten und die Parteientschädigungen richten sich nach den Artikeln 63 und 64 VwVG[^8] und nach der Verordnung vom 10. September 1969[^9] über Kosten und Entschädigungen im Verwaltungsverfahren.
+Die Verfahrenskosten und die Parteientschädigungen richten sich nach den Artikeln 63 und 64 VwVG[^12] und nach der Verordnung vom 10. September 1969[^13] über Kosten und Entschädigungen im Verwaltungsverfahren.
 
 # 5. Abschnitt: Schlussbestimmungen
 
 ###### Art. 23 Aufhebung eines anderen Erlasses
 
-Die Geschäftsordnung vom 18. September 2003[^10] der ETH-Beschwerdekommission wird aufgehoben.
+Die Geschäftsordnung vom 18. September 2003[^14] der ETH-Beschwerdekommission wird aufgehoben.
 
 ###### Art. 24 Übergangsbestimmungen
 
@@ -255,10 +255,14 @@ Die Geschäftsordnung vom 18. September 2003[^10] der ETH-Beschwerdekommission w
 [^1]: SR 414.110
 [^2]: SR 172.010.1
 [^3]: SR 173.32
-[^4]: SR 311.0
-[^5]: SR 172.220.1
-[^6]: SR 172.220.113
-[^7]: SR 172.021
-[^8]: SR 172.021
-[^9]: SR 172.041.0
-[^10]: [AS 2003 5079; 2011 3563]
+[^4]: Fassung gemäss Ziff. I der V vom 21. März 2025, in Kraft seit 1. Mai 2025 (AS 2025 236).
+[^5]: Fassung gemäss Ziff. I der V vom 21. März 2025, in Kraft seit 1. Mai 2025 (AS 2025 236).
+[^6]: SR 311.0
+[^7]: SR 172.220.1
+[^8]: SR 172.220.113
+[^9]: Fassung gemäss Ziff. I der V vom 21. März 2025, in Kraft seit 1. Mai 2025 (AS 2025 236).
+[^10]: SR 172.021
+[^11]: Fassung gemäss Ziff. I der V vom 21. März 2025, in Kraft seit 1. Mai 2025 (AS 2025 236).
+[^12]: SR 172.021
+[^13]: SR 172.041.0
+[^14]: [AS 2003 5079; 2011 3563]
