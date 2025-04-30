@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/2022_2022_2022"
 title: "Lescha dals 21 da mars 1997 davart l'organisaziun da la regenza e da l'administraziun (LORA)"
 short: "LORA"
 lang: "rm"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2022_2022_2022/20230901/rm/xml/fedlex-data-admin-ch-eli-cc-1997-2022_2022_2022-20230901-rm-xml-3.xml"
+version: "2025-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2022_2022_2022/20250501/rm/xml/fedlex-data-admin-ch-eli-cc-1997-2022_2022_2022-20250501-rm-xml-1.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Lescha<br>davart l’organisaziun da la regenza e da l’administraziun
 
 (LORA)
 
-dals 21 da mars 1997 (versiun dal 1. da settember 2023)
+dals 21 da mars 1997 (versiun dal 1. da matg 2025)
 
 L’Assamblea federala da la Confederaziun svizra,
 
@@ -469,9 +469,7 @@ Cun agid da cunvegnas da prestaziun annualas mainan ils departaments:
 
 <sup>3</sup> Sche gruppas ed uffizis mainan unitads administrativas cun in agen preventiv global, po il departament delegar a questas gruppas ed a quests uffizis la cumpetenza da concluder cunvegnas da prestaziun cun questas unitads administrativas.
 
-<sup>4</sup> En la cunvegna da prestaziun èn repartidas las incumbensas da las unitads administrativas tenor projects e tenor gruppas da prestaziun. Ellas ston vegnir munidas cun finamiras mesirablas.
-
-<sup>5</sup> Las unitads administrativas rapportan annualmain davart l’adempliment da las finamiras. Al cumenzament da la planisaziun da mintga legislatura examineschan ellas la structura e las finamiras da lur gruppas da prestaziun.
+<sup>4 e <sup>5</sup></sup> …[^43]
 
 ###### Art. 39 Collavuraturs persunals
 
@@ -513,25 +511,25 @@ En accord cun la Chanzlia federala prenda il schef dal departament las mesiras a
 
 <sup>5</sup> Ils directurs dals uffizis fixeschan l’organisaziun detagliada da lur uffizis.
 
-###### Art. 44<sup>[^43]</sup>
+###### Art. 44<sup>[^44]</sup>
 
 ###### Art. 45 Direcziun e responsabladad
 
 Ils directurs da las gruppas e dals uffizis èn responsabels envers lur superiurs per manar las unitads administrativas ch’èn subordinadas ad els sco er per ademplir las incumbensas ch’èn delegadas ad els.
 
-### 4. part Secretaris dal stadi[^44]
+### 4. part Secretaris da stadi[^45]
 
-###### Art. 45a[^45] Nominaziun e funcziun
+###### Art. 45a[^46] Nominaziun e funcziun
 
-<sup>1</sup> Il Cussegl federal po conferir il titel d’in secretari dal stadi a directurs d’uffizis u da gruppas ch’èn responsabels per champs d’incumbensa impurtants d’in departament. Uffizis u gruppas che vegnan manads d’in secretari dal stadi pon vegnir designads sco secretariats dal stadi.
+<sup>1</sup> Il Cussegl federal po conferir il titel d’in secretari da stadi a directurs d’uffizis u da gruppas ch’èn responsabels per champs d’incumbensa impurtants d’in departament. Uffizis u gruppas che vegnan manads d’in secretari da stadi pon vegnir designads sco secretariats da stadi.
 
-<sup>2</sup> Ils secretaris dal stadi sustegnan e distgargian ils schefs dals departaments, en spezial en las relaziuns cun l’exteriur.
+<sup>2</sup> Ils secretaris da stadi sustegnan e distgargian ils schefs dals departaments, en spezial en las relaziuns cun l’exteriur.
 
-###### Art. 46[^46] Surdada temporara dal titel «secretari dal stadi»
+###### Art. 46[^47] Surdada temporara dal titel «secretari da stadi»
 
-Il Cussegl federal po surdar temporarmain il titel «secretari dal stadi» a persunas da l’administraziun federala, sch’ellas represchentan per sia incumbensa la Svizra a tractativas internaziunalas sin il nivel il pli aut.
+Il Cussegl federal po surdar temporarmain il titel «secretari da stadi» a persunas da l’administraziun federala, sch’ellas represchentan per sia incumbensa la Svizra a tractativas internaziunalas sin il nivel il pli aut.
 
-## 3. chapitel[^47] Taxas
+## 3. chapitel[^48] Taxas
 
 ###### Art. 46a
 
@@ -566,7 +564,7 @@ El regla l’incassament da taxas en il cas singul, en spezial:
 
 <sup>5</sup> Resalvadas restan las cumpetenzas ch’èn d’observar en mintga cas tenor la legislaziun davart l’organisaziun giudiziala. Sch’in recurs al Cussegl federal è inadmissibel, po quel dar directivas a l’autoritad administrativa federala cumpetenta, co che la lescha stoppia vegnir interpretada.
 
-<sup>6</sup> Sch’i sa tracta da prender disposiziuns ch’èn suttamessas ad in recurs tar il Tribunal administrativ federal, vegnan affars dal Cussegl federal confidads tenor la lescha al departament ch’è cumpetent en chaussa. Il recurs cunter disposiziuns dal Cussegl federal tenor l’artitgel 33 literas a e b da la Lescha dals 17 da zercladur 2005[^48] davart il Tribunal administrativ federal resta resalvà.[^49]
+<sup>6</sup> Sch’i sa tracta da prender disposiziuns ch’èn suttamessas ad in recurs tar il Tribunal administrativ federal, vegnan affars dal Cussegl federal confidads tenor la lescha al departament ch’è cumpetent en chaussa. Il recurs cunter disposiziuns dal Cussegl federal tenor l’artitgel 33 literas a e b da la Lescha dals 17 da zercladur 2005[^49] davart il Tribunal administrativ federal resta resalvà.[^50]
 
 ###### Art. 48 Legislaziun
 
@@ -574,7 +572,7 @@ El regla l’incassament da taxas en il cas singul, en spezial:
 
 <sup>2</sup> Ina delegaziun da la legislaziun a gruppas ed ad uffizis è mo admissibla, sch’ina lescha federala u in conclus federal impegnativ permetta quai.
 
-###### Art. 48a[^50] Conclusiun, midada e disditga da contracts internaziunals
+###### Art. 48a[^51] Conclusiun, midada e disditga da contracts internaziunals
 
 <sup>1</sup> Il Cussegl federal po delegar ad in departament la cumpetenza da concluder, da midar e da disdir contracts internaziunals. Sch’ils contracts èn d’ina relevanza limitada u sche las midadas u las disditgas da contracts èn d’ina relevanza limitada, po el er delegar questa cumpetenza ad ina gruppa u ad in uffizi federal.
 
@@ -590,13 +588,13 @@ Il schef dal departament po autorisar las suandantas persunas da suttascriver ts
 - b. ils commembers da la direcziun da gruppas e d’uffizis;
 - c. ulteriuras persunas dal secretariat general en il rom da las cumpetenzas dal departament sco instanza da recurs.
 
-<sup>2</sup> L’autorisaziun po er includer la suttascripziun da disposiziuns.[^51]
+<sup>2</sup> L’autorisaziun po er includer la suttascripziun da disposiziuns.[^52]
 
-<sup>3</sup> Ils directurs da las gruppas e dals uffizis sco er ils secretaris generals reglan l’autorisaziun da suttascriver en lur sectur. Per contracts, per disposiziuns u per autras obligaziuns formalas da la Confederaziun davart ina summa da passa 100 000 francs dovri duas suttascripziuns.[^52]
+<sup>3</sup> Ils directurs da las gruppas e dals uffizis sco er ils secretaris generals reglan l’autorisaziun da suttascriver en lur sectur. Per contracts, per disposiziuns u per autras obligaziuns formalas da la Confederaziun davart ina summa da passa 100 000 francs dovri duas suttascripziuns.[^53]
 
-<sup>4</sup> Per avrir contos da banca e da posta en Svizra dovri ina suttascripziun supplementara da l’Administraziun federala da finanzas.[^53]
+<sup>4</sup> Per avrir contos da banca e da posta en Svizra dovri ina suttascripziun supplementara da l’Administraziun federala da finanzas.[^54]
 
-<sup>5</sup> Per cas spezials po il Cussegl federal permetter excepziuns da l’obligaziun da duas suttascripziuns.[^54]
+<sup>5</sup> Per cas spezials po il Cussegl federal permetter excepziuns da l’obligaziun da duas suttascripziuns.[^55]
 
 ###### Art. 50 Relaziuns cun l’exteriur
 
@@ -606,7 +604,7 @@ Il schef dal departament po autorisar las suandantas persunas da suttascriver ts
 
 <sup>3</sup> En il rom da lur cumpetenzas tgiran ils directurs da las gruppas e dals uffizis relaziuns directas cun autras autoritads ed auters uffizis federals, chantunals e communals sco er cun persunas privatas.
 
-## 2. chapitel Planisaziun e coordinaziun[^55]
+## 2. chapitel Planisaziun e coordinaziun[^56]
 
 ###### Art. 51 Planisaziun
 
@@ -624,15 +622,15 @@ Il Cussegl federal e sias delegaziuns sco er la Chanzlia federala liquideschan l
 
 <sup>3</sup> Tenor conclus dal Cussegl federal po ella tractar affars interdepartamentals e preparar tals per mauns dal Cussegl federal.
 
-<sup>4</sup> Il secretari general da l’Assamblea federala po sa participar cun vusch consultativa a la Conferenza dals secretaris generals.[^56]
+<sup>4</sup> Il secretari general da l’Assamblea federala po sa participar cun vusch consultativa a la Conferenza dals secretaris generals.[^57]
 
 ###### Art. 54 Conferenza d’infurmaziun
 
-<sup>1</sup> La Conferenza d’infurmaziun sa cumpona dal pledader dal Cussegl federal e da las persunas ch’èn responsablas per l’infurmaziun en ils departaments. In represchentant dals Servetschs dal parlament po sa participar cun vusch consultativa.[^57]
+<sup>1</sup> La Conferenza d’infurmaziun sa cumpona dal pledader dal Cussegl federal e da las persunas ch’èn responsablas per l’infurmaziun en ils departaments. In represchentant dals Servetschs dal parlament po sa participar cun vusch consultativa.[^58]
 
-<sup>2</sup> La Conferenza d’infurmaziun s’occupa dals problems currents dals departaments e dal Cussegl federal areguard l’infurmaziun; ella coordinescha e planisescha l’infurmaziun.[^58]
+<sup>2</sup> La Conferenza d’infurmaziun s’occupa dals problems currents dals departaments e dal Cussegl federal areguard l’infurmaziun; ella coordinescha e planisescha l’infurmaziun.[^59]
 
-<sup>3</sup> Il pledader dal Cussegl federal presidiescha la Conferenza d’infurmaziun.[^59]
+<sup>3</sup> Il pledader dal Cussegl federal presidiescha la Conferenza d’infurmaziun.[^60]
 
 ###### Art. 55 Auters organs permanents da stab, da planisaziun e da coordinaziun
 
@@ -642,17 +640,17 @@ Il Cussegl federal ed ils departaments pon nominar auters organs da stab, da pla
 
 Il Cussegl federal po furmar organisaziuns da project che han l’intent d’elavurar incumbensas interdepartamentalas impurtantas da durada limitada.
 
-## 3. chapitel Cussegliaziun externa da cumissiuns extraparlamentaras[^60]
+## 3. chapitel Cussegliaziun externa da cumissiuns extraparlamentaras[^61]
 
-### 1. part Cussegliaziun externa[^61]
+### 1. part Cussegliaziun externa[^62]
 
-###### Art. 57 …[^62]
+###### Art. 57 …[^63]
 
 <sup>1</sup> Il Cussegl federal ed ils departaments pon consultar organisaziuns e persunas che n’appartegnan betg a l’administraziun federala.
 
-<sup>2</sup> …[^63]
+<sup>2</sup> …[^64]
 
-### 2. part[^64] Cumissiuns extraparlamentaras
+### 2. part[^65] Cumissiuns extraparlamentaras
 
 ###### Art. 57a Intent
 
@@ -696,15 +694,15 @@ La necessitad, las incumbensas e la cumposiziun da las cumissiuns extraparlament
 
 <sup>2</sup> Tgi che refusa d’inditgar sias relaziuns d’interess, na po betg vegnir elegì sco commember d’ina cumissiun.
 
-###### Art. 57g[^65] Indemnisaziun
+###### Art. 57g[^66] Indemnisaziun
 
 <sup>1</sup> Il Cussegl federal fixescha criteris unitars per l’indemnisaziun dals commembers da las cumissiuns.
 
 <sup>2</sup> L’autezza da las indemnisaziuns è publica.
 
-## 4. chapitel[^66] Elavuraziun da datas persunalas e da datas da persunas giuridicas[^67]
+## 4. chapitel[^67] Elavuraziun da datas persunalas e da datas da persunas giuridicas[^68]
 
-### 1. part[^68] Sistems d’administraziun da las fatschentas
+### 1. part[^69] Sistems d’administraziun da las fatschentas
 
 ###### Art. 57h Gestiun da sistems d’administraziun da las fatschentas
 
@@ -716,7 +714,7 @@ La necessitad, las incumbensas e la cumposiziun da las cumissiuns extraparlament
 
 <sup>1</sup>
 
-Datas persunalas, inclusiv datas persunalas spezialmain sensiblas en il senn da la Lescha federala dals 25 da settember 2020[^69] davart la protecziun da datas (LPD), sco er datas da persunas giuridicas, inclusiv datas spezialmain sensiblas en il senn da l’artitgel 57*r* alinea 2 da questa lescha, dastgan vegnir elavuradas en sistems d’administraziun da las fatschentas, sch’ellas servan:
+Datas persunalas, inclusiv datas persunalas spezialmain sensiblas en il senn da la Lescha federala dals 25 da settember 2020[^70] davart la protecziun da datas (LPD), sco er datas da persunas giuridicas, inclusiv datas spezialmain sensiblas en il senn da l’artitgel 57*r* alinea 2 da questa lescha, dastgan vegnir elavuradas en sistems d’administraziun da las fatschentas, sch’ellas servan:
 
 - a. ad elavurar fatschentas;
 - b. ad organisar process da lavur;
@@ -733,21 +731,21 @@ Datas persunalas, inclusiv datas persunalas spezialmain sensiblas en il senn da 
 
 Il Cussegl federal decretescha las disposiziuns executivas, en spezial davart l’organisaziun e la gestiun dals sistems d’administraziun da las fatschentas sco er davart la protecziun da las datas persunalas e da las datas da persunas giuridicas ch’èn registradas en quests sistems.
 
-### 2. part[^70] Elavuraziun da datas persunalas e da datas da persunas giuridicas tar l’utilisaziun da l’infrastructura electronica[^71]
+### 2. part[^71] Elavuraziun da datas persunalas e da datas da persunas giuridicas tar l’utilisaziun da l’infrastructura electronica[^72]
 
-###### Art. 57i[^72] Relaziun cun l’ulteriur dretg federal
+###### Art. 57i[^73] Relaziun cun l’ulteriur dretg federal
 
 Las prescripziuns da questa part na valan betg, sch’ina autra lescha federala regla l’elavuraziun da las datas persunalas e da las datas da persunas giuridicas che resultan tras l’utilisaziun da l’infrastructura electronica.
 
-###### Art. 57j[^73] Princips
+###### Art. 57j[^74] Princips
 
-<sup>1</sup> Ils organs federals tenor la LPD[^74] na dastgan betg registrar ed evaluar datas persunalas e datas da persunas giuridicas che resultan tras l’utilisaziun da lur infrastructura electronica u da l’infrastructura electronica manada sin lur incarica, nun che quai saja necessari per ils intents numnads en ils artitgels 57*l*–57*o* da questa lescha.
+<sup>1</sup> Ils organs federals tenor la LPD[^75] na dastgan betg registrar ed evaluar datas persunalas e datas da persunas giuridicas che resultan tras l’utilisaziun da lur infrastructura electronica u da l’infrastructura electronica manada sin lur incarica, nun che quai saja necessari per ils intents numnads en ils artitgels 57*l*–57*o* da questa lescha.
 
 <sup>2</sup> L’elavuraziun da datas tenor questa part po er cumpigliar datas persunalas spezialmain sensiblas en il senn da la LPD sco er datas spezialmain sensiblas da persunas giuridicas en il senn da l’artitgel 57*r* alinea 2 da questa lescha.
 
 ###### Art. 57k Infrastructura electronica
 
-L’infrastructura electronica cumpiglia tut ils indrizs ed apparats staziunars u mobils che pon registrar datas persunalas e datas da persunas giuridicas, en spezial:[^75]
+L’infrastructura electronica cumpiglia tut ils indrizs ed apparats staziunars u mobils che pon registrar datas persunalas e datas da persunas giuridicas, en spezial:[^76]
 
 - a. indrizs d’elavuraziun da datas, cumponentas da rait e software;
 - b. arcuns da datas;
@@ -757,9 +755,9 @@ L’infrastructura electronica cumpiglia tut ils indrizs ed apparats staziunars 
 - f. sistems per controllar ils access ed ils locals;
 - g. sistems da geolocalisaziun.
 
-###### Art. 57l Registraziun da datas persunalas e da datas da persunas giuridicas[^76]
+###### Art. 57l Registraziun da datas persunalas e da datas da persunas giuridicas[^77]
 
-Ils organs federals dastgan registrar per ils suandants intents datas persunalas e datas da persunas giuridicas che resultan tras l’utilisaziun da l’infrastructura electronica:[^77]
+Ils organs federals dastgan registrar per ils suandants intents datas persunalas e datas da persunas giuridicas che resultan tras l’utilisaziun da l’infrastructura electronica:[^78]
 
 - a. tut las datas, inclusiv il cuntegn da la posta electronica: per segirar quellas (copias da segirezza);
 - b.
@@ -767,7 +765,7 @@ Ils organs federals dastgan registrar per ils suandants intents datas persunalas
   - 1. per garantir la segirezza da las infurmaziuns e dals servetschs,
   - 2. per segirar il mantegniment tecnic da l’infrastructura electronica,
   - 3. per controllar ch’ils reglaments d’utilisaziun vegnian observads,
-  - 4.[^78] per repersequitar l’access a l’infrastructura electronica,
+  - 4.[^79] per repersequitar l’access a l’infrastructura electronica,
   - 5. per registrar ils custs che resultan tras l’utilisaziun da l’infrastructura electronica;
 - c. las datas davart las uras da lavur dal persunal: per administrar las uras da lavur;
 - d. las datas davart l’entrar u il bandunar edifizis e locals dals organs federals e davart la preschientscha en tals: per garantir la segirezza.
@@ -821,7 +819,7 @@ Il Cussegl federal regla en spezial:
 
 <sup>3</sup> Questas disposiziuns executivas vegnan applitgadas per las datas dals commembers da l’Assamblea federala u dal persunal dals Servetschs dal parlament, nun ch’ina ordinaziun da l’Assamblea federala disponia insatge auter.
 
-### 3. part[^79] Elavuraziun da datas da persunas giuridicas
+### 3. part[^80] Elavuraziun da datas da persunas giuridicas
 
 ###### Art. 57r Elavuraziun da datas da persunas giuridicas
 
@@ -850,7 +848,7 @@ En divergenza dals alineas 1 e 2 dastgan els communitgar datas da persunas giuri
 
 <sup>4</sup>
 
-D’uffizi u sin basa da la Lescha da transparenza dals 17 da december 2004[^80] dastgan ils organs federals ultra da quai communitgar datas da persunas giuridicas en il rom da l’infurmaziun uffiziala da la publicitad, sche:
+D’uffizi u sin basa da la Lescha da transparenza dals 17 da december 2004[^81] dastgan ils organs federals ultra da quai communitgar datas da persunas giuridicas en il rom da l’infurmaziun uffiziala da la publicitad, sche:
 
 - a. las datas stattan en connex cun l’adempliment d’incumbensas publicas; e
 - b. igl exista in interess public predominant da communitgar las datas.
@@ -886,9 +884,9 @@ Ils commembers dal Cussegl federal ed il chancelier federal pon tscherner libram
 
 <sup>2</sup> Els na dastgan er betg esser directurs u mainagestiuns ubain commembers da l’administraziun, dal post da surveglianza u dal post da controlla d’organisaziuns che han in’activitad economica.
 
-<sup>3</sup> Als commembers dal Cussegl federal sco er al chancelier federal èsi scumandà d’exercitar ina funcziun uffiziala per in auter stadi e da surpigliar titels ed onurificaziuns d’autoritads estras.[^81]
+<sup>3</sup> Als commembers dal Cussegl federal sco er al chancelier federal èsi scumandà d’exercitar ina funcziun uffiziala per in auter stadi e da surpigliar titels ed onurificaziuns d’autoritads estras.[^82]
 
-###### Art. 61[^82] Incumpatibilitads persunalas
+###### Art. 61[^83] Incumpatibilitads persunalas
 
 <sup>1</sup>
 
@@ -900,11 +898,11 @@ Las suandantas persunas na pon betg esser il medem mument commembras dal Cussegl
 
 <sup>2</sup> Questa disposiziun vala tenor il senn tranter il chancelier federal ed ils commembers dal Cussegl federal.
 
-###### Art. 61a[^83]
+###### Art. 61a[^84]
 
-## 2. chapitel Approvaziun da decrets chantunals[^84]
+## 2. chapitel Approvaziun da decrets chantunals[^85]
 
-###### Art. 61b[^85]
+###### Art. 61b[^86]
 
 <sup>1</sup> Sch’ina lescha federala prevesa quai, suttamettan ils chantuns lur leschas ed ordinaziuns a la Confederaziun per las laschar approvar; l’approvaziun è ina cundiziun per lur valaivladad.
 
@@ -912,9 +910,9 @@ Las suandantas persunas na pon betg esser il medem mument commembras dal Cussegl
 
 <sup>3</sup> En cas dispitaivels decida il Cussegl federal. El po er approvar las leschas e las ordinaziuns cun resalva.
 
-## 3. chapitel Infurmaziun davart contracts dals chantuns tranter els u cun l’exteriur[^86]
+## 3. chapitel Infurmaziun davart contracts dals chantuns tranter els u cun l’exteriur[^87]
 
-###### Art. 61c[^87] Obligaziun d’infurmaziun
+###### Art. 61c[^88] Obligaziun d’infurmaziun
 
 <sup>1</sup> Ils chantuns infurmeschan la Confederaziun, sch’els fan contracts tranter els u cun l’exteriur (chantuns contractants). Davart contracts cun l’exteriur infurmeschan els la Confederaziun avant che concluder tals. La Confederaziun ed ils chantuns tschertgan soluziuns consensualas.
 
@@ -925,7 +923,7 @@ Betg suttamess a l’obligaziun d’infurmaziun n’èn contracts che:
 - a. servan ad exequir contracts, davart ils quals la Confederaziun è vegnida infurmada;
 - b. sa drizzan en emprima lingia a las autoritads u reglan dumondas tecnicas administrativas.
 
-###### Art. 62<sup>[^88]</sup> Procedura
+###### Art. 62<sup>[^89]</sup> Procedura
 
 <sup>1</sup> La Confederaziun orientescha la publicitad en il Fegl uffizial federal davart ils contracts ch’èn vegnids communitgads ad ella.
 
@@ -935,7 +933,7 @@ Betg suttamess a l’obligaziun d’infurmaziun n’èn contracts che:
 
 <sup>4</sup> Sch’els na chattan betg ina cunvegna, pon il Cussegl federal ed ils terzs chantuns far protesta tar l’Assamblea federala entaifer 6 mais dapi l’orientaziun tenor l’alinea 1.
 
-## 4. chapitel[^89] Procedura da decisiun concentrada
+## 4. chapitel[^90] Procedura da decisiun concentrada
 
 ###### Art. 62a Consultaziun
 
@@ -963,7 +961,7 @@ Betg suttamess a l’obligaziun d’infurmaziun n’èn contracts che:
 
 <sup>2</sup> Sch’in da quests termins na po betg vegnir observà, infurmescha l’autoritad directiva il petent inditgond ils motivs sco er il termin entaifer il qual la decisiun po vegnir prendida.
 
-## 5. chapitel[^90] Liberaziun da taglia e protecziun da la proprietad da la Confederaziun
+## 5. chapitel[^91] Liberaziun da taglia e protecziun da la proprietad da la Confederaziun
 
 ###### Art. 62d Liberaziun da taglia
 
@@ -975,21 +973,21 @@ La Confederaziun sco er sias instituziuns, sias interpresas e sias fundaziuns de
 
 <sup>2</sup> Las prescripziuns dals chantuns e da las vischnancas davart obligaziuns da s’assicurar na valan betg per la Confederaziun.
 
-## 6. chapitel[^91] Dretg da domicil
+## 6. chapitel[^92] Dretg da domicil
 
 ###### Art. 62f
 
 En ses edifizis exequescha la Confederaziun sezza il dretg da domicil.
 
-## 7. chapitel[^92] Disposiziuns finalas
+## 7. chapitel[^93] Disposiziuns finalas
 
 ###### Art. 63 Aboliziun da la Lescha davart l’organisaziun da l’administraziun
 
-La Lescha federala dals 19 da sett. 1978[^93] davart l’organisaziun e la gestiun dal Cussegl federal e da l’administraziun federala vegn abolida.
+La Lescha federala dals 19 da sett. 1978[^94] davart l’organisaziun e la gestiun dal Cussegl federal e da l’administraziun federala vegn abolida.
 
-###### Art. 64[^94]
+###### Art. 64[^95]
 
-###### Art. 65[^95]
+###### Art. 65[^96]
 
 ###### Art. 66 Referendum ed entrada en vigur
 
@@ -997,13 +995,13 @@ La Lescha federala dals 19 da sett. 1978[^93] davart l’organisaziun e la gesti
 
 <sup>2</sup> Il Cussegl federal fixescha l’entrada en vigur.
 
-Data da l’entrada en vigur: 1. d’october 1997[^96]
+Data da l’entrada en vigur: 1. d’october 1997[^97]
 
 Agiunta
 
 # Midada d’autras leschas federalas
 
-…[^97]
+…[^98]
 
 [^1]: SR 101
 [^2]: Versiun tenor la cifra I da la LF dal 1. d’oct. 2010 (protecziun da datas en il rom da l’utilisaziun da l’infrastructura electronica), en vigur dapi il 1. d’avr. 2012 (AS 2012 941; BBl 2009 8513).
@@ -1047,58 +1045,59 @@ Agiunta
 [^40]: Integrà tras la cifra I da la LF dals 28 da sett. 2012, en vigur dapi il 1. da schan. 2014 (AS 2013 4549; BBl 2002 2095, 2010 7811).
 [^41]: Versiun tenor la cifra I da la LF dals 24 da mars 2000, en vigur dapi il 1. da sett. 2000 (AS 2000 2095; BBl 1997 III 1568, 1999 2538).
 [^42]: Integrà tras la cifra 2 da l’agiunta da la LF dals 26 da sett. 2014 (nov model da gestiun per l’administraziun federala), en vigur dapi il 1. da schan. 2016 (AS 2015 1583; BBl 2014 767).
-[^43]: Abolì tras la cifra 2 da l’agiunta da la LF dals 26 da sett. 2014 (nov model da gestiun per l’administraziun federala), cun effect dapi il 1. da schan. 2016 (AS 2015 1583; BBl 2014 767).
-[^44]: Integrà tras la cifra I da la LF dals 28 da sett. 2012, en vigur dapi il 1. da schan. 2014 (AS 2013 4549; BBl 2002 2095, 2010 7811).
+[^43]: Abolì tras la cifra I 1 da la LF dals 27 da sett. 2024 davart las mesiras da distgargia finanziala ed administrativa a partir dal 2025, cun effect dapi il 1. da matg 2025 (AS 2025 196; BBl 2024 558).
+[^44]: Abolì tras la cifra 2 da l’agiunta da la LF dals 26 da sett. 2014 (nov model da gestiun per l’administraziun federala), cun effect dapi il 1. da schan. 2016 (AS 2015 1583; BBl 2014 767).
 [^45]: Integrà tras la cifra I da la LF dals 28 da sett. 2012, en vigur dapi il 1. da schan. 2014 (AS 2013 4549; BBl 2002 2095, 2010 7811).
-[^46]: Versiun tenor la cifra I da la LF dals 28 da sett. 2012, en vigur dapi il 1. da schan. 2014 (AS 2013 4549; BBl 2002 2095, 2010 7811).
-[^47]: Integrà tras la cifra I 3 da la LF dals 19 da dec. 2003 davart il program da distgargia 2003, en vigur dapi il 1. da schan. 2005 (AS 2004 1633; BBl 2003 5615).
-[^48]: SR 173.32
-[^49]: Versiun tenor la cifra 9 da l’agiunta da la LF dals 17 da zer. 2005 davart il TAF, en vigur dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-[^50]: Integrà tras la cifra II 3 da l’agiunta da la Lescha dal parlament dals 13 da dec. 2002 (AS 2003 3543; BBl 2001 3467 5428). Versiun tenor la cifra I 2 da la LF dals 21 da zer. 2019 davart las cumpetenzas per la conclusiun, la midada e la disditga da contracts internaziunals, en vigur dapi ils 2 da dec. 2019 (AS 2019 3119; BBl 2018 3471 5315).
-[^51]: Versiun tenor la cifra II 5 da la LF dals 20 da mars 2008 davart la rectificaziun formala dal dretg federal, en vigur dapi il 1. d’avust 2008 (AS 2008 3437; BBl 2007 6121).
-[^52]: Versiun tenor la cifra I 1 da la LF dals 17 da mars 2017 davart il program da stabilisaziun 2017–2019, en vigur dapi il 1. da schan. 2018 (AS 2017 5205; BBl 2016 4691).
-[^53]: Integrà tras la cifra I 1 da la LF dals 17 da mars 2017 davart il program da stabilisaziun 2017–2019, en vigur dapi il 1. da schan. 2018 (AS 2017 5205; BBl 2016 4691).
+[^46]: Integrà tras la cifra I da la LF dals 28 da sett. 2012, en vigur dapi il 1. da schan. 2014 (AS 2013 4549; BBl 2002 2095, 2010 7811).
+[^47]: Versiun tenor la cifra I da la LF dals 28 da sett. 2012, en vigur dapi il 1. da schan. 2014 (AS 2013 4549; BBl 2002 2095, 2010 7811).
+[^48]: Integrà tras la cifra I 3 da la LF dals 19 da dec. 2003 davart il program da distgargia 2003, en vigur dapi il 1. da schan. 2005 (AS 2004 1633; BBl 2003 5615).
+[^49]: SR 173.32
+[^50]: Versiun tenor la cifra 9 da l’agiunta da la LF dals 17 da zer. 2005 davart il TAF, en vigur dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^51]: Integrà tras la cifra II 3 da l’agiunta da la Lescha dal parlament dals 13 da dec. 2002 (AS 2003 3543; BBl 2001 3467 5428). Versiun tenor la cifra I 2 da la LF dals 21 da zer. 2019 davart las cumpetenzas per la conclusiun, la midada e la disditga da contracts internaziunals, en vigur dapi ils 2 da dec. 2019 (AS 2019 3119; BBl 2018 3471 5315).
+[^52]: Versiun tenor la cifra II 5 da la LF dals 20 da mars 2008 davart la rectificaziun formala dal dretg federal, en vigur dapi il 1. d’avust 2008 (AS 2008 3437; BBl 2007 6121).
+[^53]: Versiun tenor la cifra I 1 da la LF dals 17 da mars 2017 davart il program da stabilisaziun 2017–2019, en vigur dapi il 1. da schan. 2018 (AS 2017 5205; BBl 2016 4691).
 [^54]: Integrà tras la cifra I 1 da la LF dals 17 da mars 2017 davart il program da stabilisaziun 2017–2019, en vigur dapi il 1. da schan. 2018 (AS 2017 5205; BBl 2016 4691).
-[^55]: Versiun tenor la cifra I da la LF dals 20 da mars 2008 (reordinaziun da las cumissiuns extraparlamentaras), en vigur dapi il 1. da schan. 2009 (AS 2008 5941; BBl 2007 6641).
-[^56]: Integrà tras la cifra 3 da l’agiunta da la LF dals 8 d’oct. 1999, en vigur dapi il 1. da schan. 2000 (AS 2000 273; BBl 1999 4809 5979).
-[^57]: Versiun tenor la cifra I da la LF dals 24 da mars 2000, en vigur dapi il 1. da sett. 2000 (AS 2000 2095; BBl 1997 III 1568, 1999 2538).
-[^58]: Versiun tenor la cifra I da la LF dals 8 d’oct. 1999, en vigur dapi il 1. da schan. 2000 (AS 2000 273; BBl 1999 4809 5979).
-[^59]: Versiun tenor la cifra I da la LF dals 24 da mars 2000, en vigur dapi il 1. da sett. 2000 (AS 2000 2095; BBl 1997 III 1568, 1999 2538).
-[^60]: Versiun tenor la cifra I da la LF dals 20 da mars 2008 (reordinaziun da las cumissiuns extraparlamentaras), en vigur dapi il 1. da schan. 2009 (AS 2008 5941; BBl 2007 6641).
-[^61]: Integrà tras la cifra I da la LF dals 20 da mars 2008 (reordinaziun da las cumissiuns extraparlamentaras), en vigur dapi il 1. da schan. 2009 (AS 2008 5941; BBl 2007 6641).
-[^62]: Abolì tras la cifra I da la LF dals 20 da mars 2008 (reordinaziun da las cumissiuns extraparlamentaras), cun effect dapi il 1. da schan. 2009 (AS 2008 5941; BBl 2007 6641).
+[^55]: Integrà tras la cifra I 1 da la LF dals 17 da mars 2017 davart il program da stabilisaziun 2017–2019, en vigur dapi il 1. da schan. 2018 (AS 2017 5205; BBl 2016 4691).
+[^56]: Versiun tenor la cifra I da la LF dals 20 da mars 2008 (reordinaziun da las cumissiuns extraparlamentaras), en vigur dapi il 1. da schan. 2009 (AS 2008 5941; BBl 2007 6641).
+[^57]: Integrà tras la cifra 3 da l’agiunta da la LF dals 8 d’oct. 1999, en vigur dapi il 1. da schan. 2000 (AS 2000 273; BBl 1999 4809 5979).
+[^58]: Versiun tenor la cifra I da la LF dals 24 da mars 2000, en vigur dapi il 1. da sett. 2000 (AS 2000 2095; BBl 1997 III 1568, 1999 2538).
+[^59]: Versiun tenor la cifra I da la LF dals 8 d’oct. 1999, en vigur dapi il 1. da schan. 2000 (AS 2000 273; BBl 1999 4809 5979).
+[^60]: Versiun tenor la cifra I da la LF dals 24 da mars 2000, en vigur dapi il 1. da sett. 2000 (AS 2000 2095; BBl 1997 III 1568, 1999 2538).
+[^61]: Versiun tenor la cifra I da la LF dals 20 da mars 2008 (reordinaziun da las cumissiuns extraparlamentaras), en vigur dapi il 1. da schan. 2009 (AS 2008 5941; BBl 2007 6641).
+[^62]: Integrà tras la cifra I da la LF dals 20 da mars 2008 (reordinaziun da las cumissiuns extraparlamentaras), en vigur dapi il 1. da schan. 2009 (AS 2008 5941; BBl 2007 6641).
 [^63]: Abolì tras la cifra I da la LF dals 20 da mars 2008 (reordinaziun da las cumissiuns extraparlamentaras), cun effect dapi il 1. da schan. 2009 (AS 2008 5941; BBl 2007 6641).
-[^64]: Integrà tras la cifra I da la LF dals 20 da mars 2008 (reordinaziun da las cumissiuns extraparlamentaras), en vigur dapi il 1. da schan. 2009 (AS 2008 5941; BBl 2007 6641).
-[^65]: En vigur dapi il 1. da schan. 2010 (AS 2009 6135).
-[^66]: Oriundamain: 3. chapitel. Integrà tras la cifra I da la LF dals 24 da mars 2000 davart la creaziun e l’adattaziun da basas legalas per elavurar datas da persunas, en vigur dapi il 1. da sett. 2000 (AS 2000 1891; BBl 1999 9005).
-[^67]: Versiun tenor la cifra II 13 da l’agiunta 1 da la LF dals 25 da sett. 2020 davart la protecziun da datas, en vigur dapi il 1. da sett. 2023 (AS 2022 491; BBl 2017 6941).
-[^68]: Integrà tras la cifra I da la LF dal 1. d’oct. 2010 (protecziun da datas en il rom da l’utilisaziun da l’infrastructura electronica) (AS 2012 941; BBl 2009 8513). Versiun tenor la cifra II 13 da l’agiunta 1 da la LF dals 25 da sett. 2020 davart la protecziun da datas, en vigur dapi il 1. da sett. 2023 (AS 2022 491; BBl 2017 6941).
-[^69]: SR 235.1
-[^70]: Integrà tras la cifra I da la LF dal 1. d’oct. 2010 (protecziun da datas en il rom da l’utilisaziun da l’infrastructura electronica), en vigur dapi il 1. d’avr. 2012 (AS 2012 941; BBl 2009 8513).
-[^71]: Versiun tenor la cifra II 13 da l’agiunta 1 da la LF dals 25 da sett. 2020 davart la protecziun da datas, en vigur dapi il 1. da sett. 2023 (AS 2022 491; BBl 2017 6941).
+[^64]: Abolì tras la cifra I da la LF dals 20 da mars 2008 (reordinaziun da las cumissiuns extraparlamentaras), cun effect dapi il 1. da schan. 2009 (AS 2008 5941; BBl 2007 6641).
+[^65]: Integrà tras la cifra I da la LF dals 20 da mars 2008 (reordinaziun da las cumissiuns extraparlamentaras), en vigur dapi il 1. da schan. 2009 (AS 2008 5941; BBl 2007 6641).
+[^66]: En vigur dapi il 1. da schan. 2010 (AS 2009 6135).
+[^67]: Oriundamain: 3. chapitel. Integrà tras la cifra I da la LF dals 24 da mars 2000 davart la creaziun e l’adattaziun da basas legalas per elavurar datas da persunas, en vigur dapi il 1. da sett. 2000 (AS 2000 1891; BBl 1999 9005).
+[^68]: Versiun tenor la cifra II 13 da l’agiunta 1 da la LF dals 25 da sett. 2020 davart la protecziun da datas, en vigur dapi il 1. da sett. 2023 (AS 2022 491; BBl 2017 6941).
+[^69]: Integrà tras la cifra I da la LF dal 1. d’oct. 2010 (protecziun da datas en il rom da l’utilisaziun da l’infrastructura electronica) (AS 2012 941; BBl 2009 8513). Versiun tenor la cifra II 13 da l’agiunta 1 da la LF dals 25 da sett. 2020 davart la protecziun da datas, en vigur dapi il 1. da sett. 2023 (AS 2022 491; BBl 2017 6941).
+[^70]: SR 235.1
+[^71]: Integrà tras la cifra I da la LF dal 1. d’oct. 2010 (protecziun da datas en il rom da l’utilisaziun da l’infrastructura electronica), en vigur dapi il 1. d’avr. 2012 (AS 2012 941; BBl 2009 8513).
 [^72]: Versiun tenor la cifra II 13 da l’agiunta 1 da la LF dals 25 da sett. 2020 davart la protecziun da datas, en vigur dapi il 1. da sett. 2023 (AS 2022 491; BBl 2017 6941).
 [^73]: Versiun tenor la cifra II 13 da l’agiunta 1 da la LF dals 25 da sett. 2020 davart la protecziun da datas, en vigur dapi il 1. da sett. 2023 (AS 2022 491; BBl 2017 6941).
-[^74]: SR 235.1
-[^75]: Versiun tenor la cifra II 13 da l’agiunta 1 da la LF dals 25 da sett. 2020 davart la protecziun da datas, en vigur dapi il 1. da sett. 2023 (AS 2022 491; BBl 2017 6941).
+[^74]: Versiun tenor la cifra II 13 da l’agiunta 1 da la LF dals 25 da sett. 2020 davart la protecziun da datas, en vigur dapi il 1. da sett. 2023 (AS 2022 491; BBl 2017 6941).
+[^75]: SR 235.1
 [^76]: Versiun tenor la cifra II 13 da l’agiunta 1 da la LF dals 25 da sett. 2020 davart la protecziun da datas, en vigur dapi il 1. da sett. 2023 (AS 2022 491; BBl 2017 6941).
 [^77]: Versiun tenor la cifra II 13 da l’agiunta 1 da la LF dals 25 da sett. 2020 davart la protecziun da datas, en vigur dapi il 1. da sett. 2023 (AS 2022 491; BBl 2017 6941).
 [^78]: Versiun tenor la cifra II 13 da l’agiunta 1 da la LF dals 25 da sett. 2020 davart la protecziun da datas, en vigur dapi il 1. da sett. 2023 (AS 2022 491; BBl 2017 6941).
-[^79]: Integrà tras la cifra II 13 da l’agiunta 1 da la LF dals 25 da sett. 2020 davart la protecziun da datas, en vigur dapi il 1. da sett. 2023 (AS 2022 491; BBl 2017 6941).
-[^80]: SR 152.3
-[^81]: Integrà tras la cifra I 2 da la LF dals 23 da zer. 2000 davart titels ed onurificaziuns d’autoritads estras, en vigur dapi il 1. da favr. 2001 (AS 2001 114; BBl 1999 7922).
-[^82]: Versiun tenor la cifra 4 da la Lescha da partenadi dals 18 da zer. 2004, en vigur dapi il 1. da schan. 2007 (AS 2005 5685; BBl 2003 1288).
-[^83]: Integrà tras la cifra II 3 da l’agiunta da la Lescha dal parlament dals 13 da dec. 2002 (AS 2003 3543; BBl 2001 3467 5428). Abolì tras la cifra 2 da l’agiunta da la LF dals 17 da zer. 2011 (dumondas d’abolir l’immunitad), cun effect dapi ils 5 da dec. 2011 (AS 2011 4627; BBl 2010 7345 7385).
-[^84]: Oriundamain: avant l’art. 62. Versiun tenor la cifra I da la LF dals 7 d’oct. 2005, en vigur dapi il 1. da zer. 2006 (AS 2006 1265; BBl 2004 7103).
-[^85]: Oriundamain: art. 62, alura art. 61a. Versiun tenor la cifra I da la LF dals 7 d’oct. 2005, en vigur dapi il 1. da zer. 2006 (AS 2006 1265; BBl 2004 7103).
-[^86]: Integrà tras la cifra I da la LF dals 7 d’oct. 2005, en vigur dapi il 1. da zer. 2006 (AS 2006 1265; BBl 2004 7103).
+[^79]: Versiun tenor la cifra II 13 da l’agiunta 1 da la LF dals 25 da sett. 2020 davart la protecziun da datas, en vigur dapi il 1. da sett. 2023 (AS 2022 491; BBl 2017 6941).
+[^80]: Integrà tras la cifra II 13 da l’agiunta 1 da la LF dals 25 da sett. 2020 davart la protecziun da datas, en vigur dapi il 1. da sett. 2023 (AS 2022 491; BBl 2017 6941).
+[^81]: SR 152.3
+[^82]: Integrà tras la cifra I 2 da la LF dals 23 da zer. 2000 davart titels ed onurificaziuns d’autoritads estras, en vigur dapi il 1. da favr. 2001 (AS 2001 114; BBl 1999 7922).
+[^83]: Versiun tenor la cifra 4 da la Lescha da partenadi dals 18 da zer. 2004, en vigur dapi il 1. da schan. 2007 (AS 2005 5685; BBl 2003 1288).
+[^84]: Integrà tras la cifra II 3 da l’agiunta da la Lescha dal parlament dals 13 da dec. 2002 (AS 2003 3543; BBl 2001 3467 5428). Abolì tras la cifra 2 da l’agiunta da la LF dals 17 da zer. 2011 (dumondas d’abolir l’immunitad), cun effect dapi ils 5 da dec. 2011 (AS 2011 4627; BBl 2010 7345 7385).
+[^85]: Oriundamain: avant l’art. 62. Versiun tenor la cifra I da la LF dals 7 d’oct. 2005, en vigur dapi il 1. da zer. 2006 (AS 2006 1265; BBl 2004 7103).
+[^86]: Oriundamain: art. 62, alura art. 61a. Versiun tenor la cifra I da la LF dals 7 d’oct. 2005, en vigur dapi il 1. da zer. 2006 (AS 2006 1265; BBl 2004 7103).
 [^87]: Integrà tras la cifra I da la LF dals 7 d’oct. 2005, en vigur dapi il 1. da zer. 2006 (AS 2006 1265; BBl 2004 7103).
-[^88]: Integrà tras la cifra I da la LF dals 8 d’oct. 1999 (AS 2000 289; BBl 1999 7922). Versiun tenor la cifra I da la LF dals 7 d’oct. 2005, en vigur dapi il 1. da zer. 2006 (AS 2006 1265; BBl 2004 7103).
-[^89]: Oriundamain: 2. chapitelbis. Integrà tras la cifra I 1 da la LF dals 18 da zer. 1999 davart la coordinaziun e la simplificaziun da las proceduras da decisiun, en vigur dapi il 1. da schan. 2000 (AS 1999 3071; BBl 1998 2591).
-[^90]: Oriundamain: 2. chapitelter. Integrà tras la cifra II 3 da l’agiunta da la Lescha dal parlament dals 13 da dec. 2002, en vigur dapi il 1. da dec. 2003 (AS 2003 3543; BBl 2001 3467 5428).
-[^91]: Oriundamain: 2. chapitelquater. Integrà tras la cifra II 3 da l’agiunta da la Lescha dal parlament dals 13 da dec. 2002, en vigur dapi il 1. da dec. 2003 (AS 2003 3543; BBl 2001 3467 5428).
-[^92]: Oriundamain: 3. chapitel.
-[^93]: [AS 1979 114; 1983 170, 931 art. 59 cifra 2; 1985 699; 1987 226 cifra II 2, 808; 1989 2116; 1990 3 art. 1, 1530 cifra II 1, 1587 art. 1; 1991 362 cifra I; 1992 2 art. 1, 288 agiunta cifra 2, 510, 581 agiunta cifra 2; 1993 1770; 1995 978, 4093 agiunta cifra 2, 4362 art. 1, 5050 agiunta cifra 1; 1996 546 agiunta cifra 1, 1486, 1498 agiunta cifra 1]
-[^94]: Abolì tras la cifra I da la LF dals 22 da mars 2002 davart l’adattaziun da disposiziuns d’organisaziun dal dretg federal, cun effect dapi il 1. da favr. 2003 (AS 2003 187; BBl 2001 3845).
-[^95]: Abolì tras l’art. 65 cifra 2 da la Lescha da finanzas dals 7 d’oct. 2005, cun effect dapi il 1. da matg 2006 (AS 2006 1275; BBl 2005 5).
-[^96]: COCF dals 3 da sett. 1997.
-[^97]: Las midadas pon vegnir consultadas en la AS 1997 2022.
+[^88]: Integrà tras la cifra I da la LF dals 7 d’oct. 2005, en vigur dapi il 1. da zer. 2006 (AS 2006 1265; BBl 2004 7103).
+[^89]: Integrà tras la cifra I da la LF dals 8 d’oct. 1999 (AS 2000 289; BBl 1999 7922). Versiun tenor la cifra I da la LF dals 7 d’oct. 2005, en vigur dapi il 1. da zer. 2006 (AS 2006 1265; BBl 2004 7103).
+[^90]: Oriundamain: 2. chapitelbis. Integrà tras la cifra I 1 da la LF dals 18 da zer. 1999 davart la coordinaziun e la simplificaziun da las proceduras da decisiun, en vigur dapi il 1. da schan. 2000 (AS 1999 3071; BBl 1998 2591).
+[^91]: Oriundamain: 2. chapitelter. Integrà tras la cifra II 3 da l’agiunta da la Lescha dal parlament dals 13 da dec. 2002, en vigur dapi il 1. da dec. 2003 (AS 2003 3543; BBl 2001 3467 5428).
+[^92]: Oriundamain: 2. chapitelquater. Integrà tras la cifra II 3 da l’agiunta da la Lescha dal parlament dals 13 da dec. 2002, en vigur dapi il 1. da dec. 2003 (AS 2003 3543; BBl 2001 3467 5428).
+[^93]: Oriundamain: 3. chapitel.
+[^94]: [AS 1979 114; 1983 170, 931 art. 59 cifra 2; 1985 699; 1987 226 cifra II 2, 808; 1989 2116; 1990 3 art. 1, 1530 cifra II 1, 1587 art. 1; 1991 362 cifra I; 1992 2 art. 1, 288 agiunta cifra 2, 510, 581 agiunta cifra 2; 1993 1770; 1995 978, 4093 agiunta cifra 2, 4362 art. 1, 5050 agiunta cifra 1; 1996 546 agiunta cifra 1, 1486, 1498 agiunta cifra 1]
+[^95]: Abolì tras la cifra I da la LF dals 22 da mars 2002 davart l’adattaziun da disposiziuns d’organisaziun dal dretg federal, cun effect dapi il 1. da favr. 2003 (AS 2003 187; BBl 2001 3845).
+[^96]: Abolì tras l’art. 65 cifra 2 da la Lescha da finanzas dals 7 d’oct. 2005, cun effect dapi il 1. da matg 2006 (AS 2006 1275; BBl 2005 5).
+[^97]: COCF dals 3 da sett. 1997.
+[^98]: Las midadas pon vegnir consultadas en la AS 1997 2022.
