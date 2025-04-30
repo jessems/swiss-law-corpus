@@ -3,386 +3,275 @@ jurisdiction: "GR"
 number: "740.350"
 title: "Kantonale Jagdhundeverordnung"
 lang: "it"
-version: "2017-06-01"
-source: "https://www.lexfind.ch/tolv/245038/it"
+version: "2025-05-01"
+source: "https://www.lexfind.ch/tolv/263380/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8017"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-740.350
+Ordinanza cantonale sui cani da caccia \* (OCCC)
 
-Ordinanza cantonale sui cani da caccia
-del 20 gennaio 2004 (stato 1 giugno 2017)
+del 20 gennaio 2004 (stato 1 maggio 2025)
 
 emanata dal Governo il 20 gennaio 2004
-in base all'art. 14 cpv. 2 della legge cantonale sulla caccia del 4 giugno 19891)
 
-1. Disposizioni generali
-Art. 1
-Impiego di cani da caccia
-1
-I cani da caccia possono venire impiegati solo per la ricerca di selvaggina ferita,
-per la caccia bassa e per quella alla selvaggina acquatica. *
-2
-E' consentito portare con sé cani da traccia per la caccia alta, per la caccia allo
-stambecco o speciale se il conduttore del cane ha superato con il cane l'esame di ub bidienza e l'Ufficio per la caccia e la pesca (Ufficio) gli ha rilasciato per l'anno in
-questione un'autorizzazione per l'impiego di un cane da traccia secondo l'articolo 6
-della presente ordinanza. Durante l'esercizio della caccia il conduttore del cane deve
-tenere il cane al guinzaglio e non può fungere da battitore.
-Art. 1a *
-Addestramento ed esame dei cani da caccia
-1
-Gli impianti per l'addestramento e l'esame dei cani da caccia con l'impiego di animali selvatici vivi devono essere autorizzati dall'Ufficio. Questa autorizzazione non
-esonera il richiedente dalla richiesta di ulteriori autorizzazioni necessarie.
-2
-Qualsiasi manifestazione nella quale i cani da caccia sono addestrati o esaminati
-con l'impiego di animali selvatici vivi deve essere notificata all'Ufficio 30 giorni prima dello svolgimento. L'Ufficio provvede alla sorveglianza della manifestazione.
-Esso può limitare il numero degli impianti e delle manifestazioni.
-3
-Lo svolgimento di esami di prestazione sul campo è consentito soltanto con l'autorizzazione dell'Ufficio.
+in base all'art. 14 cpv. 2 della legge cantonale sulla caccia del 4 giugno 1989[^1]
 
-1)
+# 1. Disposizioni generali
 
-CSC 740.100
+###### Art. 1 Impiego di cani per la caccia \*
 
-* Tabelle con le modifiche in fondo all'atto normativo
+<sup>1</sup> I cani possono venire impiegati solo per la ricerca di selvaggina ferita, per la caccia bassa e per quella alla selvaggina acquatica. \*
 
-1
+<sup>2</sup> È consentito portare con sé cani durante la caccia alta, la caccia allo stambecco o la caccia speciale se il conduttore del cane ha superato con il cane l'esame di ubbidienza e l'Ufficio per la caccia e la pesca (Ufficio) gli ha rilasciato per l'anno in questione un'autorizzazione per l'impiego di un cane da traccia secondo l'articolo 6. Durante l'esercizio della caccia il conduttore del cane deve condurre il cane al piede e non può fungere da battitore. \*
 
-740.350
-Art. 2
-Esame di ubbidienza
-1
-L'esame di ubbidienza viene eseguito dal Club grigionese dei cani da traccia
-(CGCT) secondo i regolamenti elencati nell'articolo 10 capoverso 1 della presente
-ordinanza.
-2
-In caso di superamento dell'esame il conduttore del cane riceve dall'Ufficio un relativo certificato. Esso ha una validità illimitata.
-Art. 3
-Vigilanza
-1
-La vigilanza sulla formazione e sugli esami effettuati dal CGCT competono
-all'Ufficio.
-2
-La formazione e gli esami devono conformarsi ai regolamenti riconosciuti
-dall'Ufficio.
-3
-Se esistono dubbi fondati riguardo all'idoneità di cani da caccia, l'Ufficio può ordinare in ogni momento gli esami necessari e in caso di necessità vietare l'impiego dei
-relativi cani da caccia.
-Art. 4 *
+###### Art. 1a \* Addestramento ed esame dei cani da caccia
 
-…
+<sup>1</sup> Gli impianti per l'addestramento e l'esame dei cani da caccia con l'impiego di animali selvatici vivi devono essere autorizzati dall'Ufficio. Questa autorizzazione non esonera il richiedente dalla richiesta di ulteriori autorizzazioni necessarie. \*
 
-Art. 5 *
-Posteggio all'interno della zona di caccia
-1
-L'Ufficio può rilasciare ai conduttori di cani da traccia un'autorizzazione a posteggiare all'interno della zona di caccia durante la caccia alta. Le relative domande vanno presentate all'Ufficio insieme alla domanda per l'impiego di cani da traccia per la
-ricerca.
-2
-Per garantire un regolare esercizio della caccia, le autorizzazioni di posteggio nella
-zona di caccia possono essere vincolate a oneri e condizioni.
+<sup>2</sup> Qualsiasi manifestazione nella quale i cani da caccia sono addestrati o esaminati con l'impiego di animali selvatici vivi deve essere notificata all'Ufficio 30 giorni prima dello svolgimento. L'Ufficio provvede alla sorveglianza della manifestazione. Esso può limitare il numero degli impianti e delle manifestazioni.
 
-2. Cani da traccia
-Art. 6
+<sup>3</sup> Lo svolgimento di esami di prestazione sul campo è consentito soltanto con l'autorizzazione dell'Ufficio.
 
-Autorizzazione
-1. Competenza e validità
-1
-L'autorizzazione per l'impiego di cani da traccia per la ricerca viene rilasciata
-dall'Ufficio. Questa autorizzazione è personale e non trasmissibile. Essa è valida per
-un anno.
-Art. 7
-2. Presupposti
-1
-L'autorizzazione può essere rilasciata se il conduttore del cane: *
-a) * lavora per il Cantone quale guardiano della selvaggina oppure se quale cacciatore nel Cantone ha diritto di acquistare la patente di caccia;
-b)
-conduce un cane la cui capacità di seguire le tracce di sangue è stata provata
-nel Cantone,
-2
+###### Art. 2 Autorità esaminatrice \*
 
-740.350
-c)
-d)
-e)
-f)
+<sup>1</sup> L'esame dei cani da traccia e l'esame di ubbidienza vengono svolti dal Club grigionese dei cani da traccia (CGCT). \*
 
-si mette a disposizione di terzi per ricerche,
-ha stipulato un'assicurazione di responsabilità civile valida per la caccia,
-ha concluso con successo la formazione secondo il regolamento del CGCT e
-nell'anno in corso ha seguito prima dell'inizio della caccia almeno due giornate d'esercizio del CGCT.
-2
-Se il conduttore del cane non acquista la patente di caccia, per la ricerca l'Ufficio
-può consentirgli l'uso della propria arma iscritta nel libretto per la caccia.
-3
-In casi dubbi l'Ufficio emana su domanda dell'interessato una decisione sull'esistenza dei presupposti per l'autorizzazione (decisione d'accertamento).
-Art. 8
-3. Revoca
-1
-Se il conduttore del cane commette infrazioni alla legislazione sulla caccia o sulla
-protezione degli animali, l'Ufficio può revocargli l'autorizzazione rilasciata.
-Art. 9
-4. Formazione
-1
-L'Ufficio incarica il CGCT di svolgere la formazione per futuri conduttori di cani
-da traccia. La formazione prevede:
-a)
-la trasmissione di nozioni generali sui cani da traccia;
-b)
-esercizi pratici con il proprio cane;
-c)
-l'accompagnamento di un conduttore ed il suo ausiliare abilitati durante le ricerche in periodo di caccia.
-Art. 10
-5. Esame
-1
-L'Ufficio incarica il CGCT di svolgere gli esami dei cani da traccia. Questi ultimi
-vengono eseguiti in linea di principio in base ai regolamenti vigenti della Commissione tecnica per i cani da caccia della Società Cinologica Svizzera e del Club svizzero dei cani da traccia.
-2
-In caso di superamento dell'esame il conduttore del cane riceve dall'Ufficio un relativo certificato. Esso ha una validità di quattro anni. Alla scadenza di questo termine
-l'esame deve essere ripetuto e superato di nuovo con successo una volta. *
-3
-In caso di mancato superamento dell'esame alla prima ripetizione l'Ufficio può rilasciare un'autorizzazione d'eccezione valida per al massimo dodici mesi. *
-Art. 11
-Indennità
-1
-Il Cantone può versare un'indennità al CGCT per la formazione dei conduttori di
-cani da traccia e per lo svolgimento degli esami dei cani da traccia.
+<sup>2</sup> L'esame per la caccia alla selvaggina acquatica viene svolto dall'Ufficio. \*
 
-3
+###### Art. 3 Vigilanza
 
-740.350
-Art. 12
+<sup>1</sup> La vigilanza sulla formazione e sugli esami effettuati dal CGCT competono all'Ufficio.
 
-Ricerche
-1. Organizzazione dell'intervento
-1
-Il conduttore del cane da traccia dirige l'intervento. Quest'ultimo ed i cacciatori che
-partecipano alla ricerca possono utilizzare veicoli a motore, ricetrasmittenti e telefoni cellulari per la ricerca.
-2
-Durante la ricerca può venire abbattuto soltanto l'animale ferito. La ricerca nelle
-zone di protezione della selvaggina può essere effettuata soltanto se accompagnati o
-previa autorizzazione di un guardiano della selvaggina. *
-Art. 13
-2. Verbale di ricerca
-1
-Il conduttore del cane da traccia deve iscrivere ogni intervento nel verbale di ricerca. Esso deve consegnare lo stesso al guardiano della selvaggina competente entro la
-data fissata nelle prescrizioni per l'esercizio della caccia. *
+<sup>2</sup> La formazione e gli esami devono conformarsi ai regolamenti riconosciuti dall'Ufficio.
 
-3. Cani da caccia per la caccia bassa e la caccia alla selvaggina
-acquatica
-Art. 14
+<sup>3</sup> Se esistono dubbi fondati riguardo all'idoneità di cani da caccia, l'Ufficio può ordinare in ogni momento gli esami necessari e in caso di necessità vietare l'impiego dei relativi cani da caccia.
 
-Autorizzazione
-1. Competenza e validità
-1
-L'impiego di un cane da caccia per l'esercizio della caccia bassa o alla selvaggina
-acquatica necessita di un'autorizzazione. Quest'ultima deve essere acquistata presso
-gli uffici di rilascio della patente designati dall'Ufficio.
-2
-L'autorizzazione è personale e non trasmissibile. Essa è valida per la durata della
-caccia bassa dello stesso anno.
-Art. 15
-2. Presupposti
-1
-I cani da caccia possono venire impiegati per la caccia bassa o alla selvaggina acquatica soltanto se il conduttore del cane ha acquistato la patente di caccia per la
-caccia bassa.
-2
-Per la caccia alla selvaggina acquatica possono venire impiegati soltanto cani che
-hanno superato l'esame nel Cantone.
-3
-In casi dubbi l'Ufficio emana su domanda dell'interessato una decisione sull'esistenza dei presupposti per l'autorizzazione (decisione d'accertamento).
-Art. 16
-3. Limitazioni
-1
-Il titolare di una patente per la caccia bassa non può esercitare la caccia bassa o alla
-selvaggina acquatica contemporaneamente con più di due cani da caccia.
+###### Art. 4 \*…
 
-4
+###### Art. 5 \* Posteggio all'interno della zona di caccia
 
-740.350
-Art. 17
-Esami per la caccia alla selvaggina acquatica
-1
-Gli esami per la caccia alla selvaggina acquatica vengono svolti dall'Ufficio.
-Quest'ultimo è autorizzato a fissare i relativi presupposti per gli esami.
-2
-All'esame vengono ammessi quali conduttori di cani soltanto persone che possono
-esercitare la caccia nel Cantone dei Grigioni. *
-3
-In caso di superamento dell'esame il conduttore del cane riceve dall'Ufficio un relativo certificato. Esso ha una validità illimitata. *
+<sup>1</sup> L'Ufficio può rilasciare ai conduttori di cani da traccia un'autorizzazione a posteggiare all'interno della zona di caccia durante la caccia alta. Le relative domande vanno presentate all'Ufficio insieme alla domanda per l'impiego di cani da traccia per la ricerca. \*
 
-4. Protezione giuridica
-Art. 18 *
+<sup>2</sup> Per garantire un regolare esercizio della caccia, le autorizzazioni di posteggio nella zona di caccia possono essere vincolate a oneri e condizioni.
 
-…
+<sup>3</sup> Durante le giornate d'esercizio e gli esami obbligatori organizzati dal CGCT, i partecipanti possono transitare senza autorizzazione sulle strade forestali in analogia a quanto previsto per l'utilizzo per scopi di economia forestale. \*
 
-5. Disposizioni finali
-Art. 19
-Abrogazione del diritto previgente
-1
-Viene abrogata l'ordinanza sull'impiego di cani da caccia del 19 marzo 19902).
-Art. 20
-Entrata in vigore
-1
-La presente ordinanza entra in vigore il 15 febbraio 2004.
+# 2. Cani da traccia
 
-2)
+###### Art. 6 Autorizzazione 1. Competenza e validità
 
-AGS 1990, 2283; AGS 1996_3771, AGS 1998_4292
+<sup>1</sup> L'autorizzazione per l'impiego di cani da traccia per la ricerca viene rilasciata dall'Ufficio. Questa autorizzazione è personale e non trasmissibile. Essa è valida per un anno.
 
-5
+###### Art. 7 2. Presupposti
 
-740.350
+<sup>1</sup> L'autorizzazione può essere rilasciata se il conduttore del cane: \*
+
+- a) \* lavora per il Cantone quale guardiano della selvaggina oppure se quale cacciatore ha diritto di acquistare la patente di caccia nel Cantone,
+- b) \* conduce un cane la cui capacità di seguire le tracce di sangue e l'ubbidienza sono state esaminate nel Cantone,
+- c) si mette a disposizione di terzi per ricerche,
+- d) ha stipulato un'assicurazione di responsabilità civile valida per la caccia,
+- e) \* ha concluso con successo la formazione secondo il regolamento del CGCT,
+- f) \* nell'anno in corso ha seguito prima dell'inizio della caccia almeno due giornate d'esercizio del CGCT,
+- g) \* soddisfa i requisiti stabiliti dall'Ufficio per una ricerca adeguata.
+
+<sup>2</sup> Se il conduttore del cane non acquista la patente di caccia, per la ricerca l'Ufficio può consentirgli l'uso della propria arma iscritta nel libretto per la caccia. \*
+
+<sup>3</sup> In casi dubbi l'Ufficio emana su domanda degli interessati una decisione sull'esistenza dei presupposti per l'autorizzazione (decisione d'accertamento). \*
+
+###### Art. 8 3. Revoca
+
+<sup>1</sup> Se il conduttore del cane commette infrazioni alla legislazione sulla caccia o sulla protezione degli animali o a disposizioni che si basano su di esse, l'Ufficio può revocargli l'autorizzazione rilasciata. \*
+
+###### Art. 9 4. Formazione
+
+<sup>1</sup> L'Ufficio incarica il CGCT di svolgere la formazione per futuri conduttori di cani da traccia. La formazione prevede: \*
+
+- a) la trasmissione di nozioni generali sui cani da traccia;
+- b) esercizi pratici con il proprio cane;
+- c) \* l'accompagnamento durante le ricerche in periodo di caccia di un conduttore e del suo cane da traccia abilitati.
+
+###### Art. 10 5. Esame
+
+<sup>1</sup> L'Ufficio incarica il CGCT di svolgere l'esame dei cani da traccia e l'esame di ubbidienza. Questi vengono svolti in base ai regolamenti vigenti. \*
+
+<sup>2</sup> In caso di superamento dell'esame dei cani da traccia e dell'esame di ubbidienza il conduttore del cane riceve dall'Ufficio un relativo attestato di capacità. Esso ha una validità di quattro anni. Una volta scaduto questo termine i due esami devono essere ripetuti e superati nuovamente con successo. \*
+
+<sup>3</sup> In caso di mancato superamento della ripetizione dell'esame dei cani da traccia l'Ufficio può rilasciare un'autorizzazione d'eccezione valida per al massimo dodici mesi. \*
+
+<sup>4</sup> In caso di mancato superamento dell'esame di ubbidienza l'Ufficio può rilasciare un'autorizzazione d'eccezione valida per al massimo dodici mesi. \*
+
+###### Art. 11 Indennità
+
+<sup>1</sup> Il Cantone può versare un'indennità al CGCT per la formazione (continua) dei conduttori di cani da traccia e per lo svolgimento dell'esame dei cani da traccia e dell'esame di ubbidienza. \*
+
+###### Art. 12 Ricerche 1. Organizzazione dell'intervento
+
+<sup>1</sup> Il conduttore del cane da traccia dirige l'intervento. Quest'ultimo e i cacciatori che partecipano alla ricerca possono utilizzare veicoli a motore per la ricerca. \*
+
+<sup>2</sup> Durante la ricerca può venire abbattuto soltanto l'animale ferito. La ricerca nelle zone di protezione della selvaggina cantonali e federali nonché nel Parco nazionale può essere effettuata soltanto se accompagnati o previa autorizzazione di un guardiano della selvaggina oppure di un guardiano del Parco nazionale. \*
+
+###### Art. 13 2. Verbale di ricerca
+
+<sup>1</sup> Il conduttore del cane da traccia deve iscrivere ogni intervento nel verbale di ricerca. Esso lo deve poi consegnare all'ufficio competente entro la data fissata nelle prescrizioni per l'esercizio della caccia. \*
+
+# 3. Cani da caccia per la caccia bassa e la caccia alla selvaggina acquatica
+
+###### Art. 14 Autorizzazione 1. Competenza e validità
+
+<sup>1</sup> L'impiego di un cane da caccia per l'esercizio della caccia bassa o alla selvaggina acquatica necessita di un'autorizzazione. Quest'ultima deve essere acquistata presso gli uffici di rilascio della patente designati dall'Ufficio.
+
+<sup>2</sup> L'autorizzazione è personale e non trasmissibile. Essa è valida per la durata della caccia bassa dello stesso anno.
+
+###### Art. 15 2. Presupposti
+
+<sup>1</sup> I cani da caccia possono venire impiegati per la caccia bassa o alla selvaggina acquatica soltanto se il conduttore del cane ha acquistato la patente di caccia per la caccia bassa. \*
+
+<sup>2</sup> Per la caccia alla selvaggina acquatica possono venire impiegati soltanto cani che hanno superato l'esame nel Cantone.
+
+<sup>3</sup> In casi dubbi l'Ufficio emana su domanda degli interessati una decisione sull'esistenza dei presupposti per l'autorizzazione (decisione d'accertamento). \*
+
+###### Art. 16 3. Limitazioni
+
+<sup>1</sup> Il titolare di una patente per la caccia bassa non può esercitare la caccia bassa o alla selvaggina acquatica contemporaneamente con più di due cani da caccia. \*
+
+###### Art. 17 Esami per la caccia alla selvaggina acquatica
+
+<sup>1</sup> L'Ufficio fissa i presupposti per gli esami per la caccia alla selvaggina acquatica. \*
+
+<sup>2</sup> All'esame vengono ammesse quali conduttori di cani soltanto persone che possono esercitare la caccia nel Cantone dei Grigioni. \*
+
+<sup>3</sup> In caso di superamento dell'esame il conduttore del cane riceve dall'Ufficio un relativo certificato. Esso ha una validità illimitata. \*
+
+# 4. Protezione giuridica
+
+###### Art. 18 \*…
+
+# 5. Disposizioni finali
+
+###### Art. 19 Abrogazione del diritto previgente
+
+<sup>1</sup> Viene abrogata l'ordinanza sull'impiego di cani da caccia del 19 marzo 1990[^2].
+
+###### Art. 20 Entrata in vigore
+
+<sup>1</sup> La presente ordinanza entra in vigore il 15 febbraio 2004.
+
+###### Art. 21 \* Disposizioni transitorie relative alla modifica dell'8 aprile 2025
+
+<sup>1</sup> Non è necessaria alcuna comprova di superamento dell'esame di ubbidienza per conduttori e cani da traccia che hanno superato con successo l'esame dei cani da traccia prima del 1° maggio 2025.
+
+<sup>2</sup> I conduttori e i cani da traccia che hanno sostenuto il primo esame di ubbidienza prima del 1° maggio 2025 sono esentati dalla sua ripetizione conformemente all'articolo 10 capoverso 2.
 
 Tabella modifiche - Secondo decisione
-Decisione
-20.01.2004
-07.11.2006
-27.03.2007
-27.03.2007
-16.03.2010
-16.03.2010
-16.03.2010
-16.03.2010
-18.11.2014
-18.11.2014
-28.02.2017
-28.02.2017
-28.02.2017
-28.02.2017
 
-6
-
-Entrata in vigore
-15.02.2004
-01.01.2007
-01.06.2007
-01.06.2007
-01.04.2010
-01.04.2010
-01.04.2010
-01.04.2010
-01.01.2015
-01.01.2015
-01.06.2017
-01.06.2017
-01.06.2017
-01.06.2017
-
-Elemento
-atto normativo
-Art. 18
-Art. 17 cpv. 2
-Art. 17 cpv. 3
-Art. 1 cpv. 1
-Art. 5
-Art. 10 cpv. 2
-Art. 10 cpv. 3
-Art. 1a
-Art. 4
-Art. 7 cpv. 1
-Art. 7 cpv. 1, a)
-Art. 12 cpv. 2
-Art. 13 cpv. 1
-
-Cambiamento
-prima versione
-abrogazione
-modifica
-introduzione
-modifica
-revisione totale
-modifica
-modifica
-introduzione
-abrogazione
-modifica
-modifica
-modifica
-modifica
-
-Rimando AGS
-2014-030
-2014-030
-2017-007
-2017-007
-2017-007
-2017-007
-
-740.350
+| Decisione | Entrata in vigore | Elemento | Cambiamento | Rimando AGS |
+|---|---|---|---|---|
+| 20.01.2004 | 15.02.2004 | atto normativo | prima versione | - |
+| 07.11.2006 | 01.01.2007 | Art. 18 | abrogazione | - |
+| 27.03.2007 | 01.06.2007 | Art. 17 cpv. 2 | modifica | - |
+| 27.03.2007 | 01.06.2007 | Art. 17 cpv. 3 | introduzione | - |
+| 16.03.2010 | 01.04.2010 | Art. 1 cpv. 1 | modifica | - |
+| 16.03.2010 | 01.04.2010 | Art. 5 | revisione totale | - |
+| 16.03.2010 | 01.04.2010 | Art. 10 cpv. 2 | modifica | - |
+| 16.03.2010 | 01.04.2010 | Art. 10 cpv. 3 | modifica | - |
+| 18.11.2014 | 01.01.2015 | Art. 1a | introduzione | 2014-030 |
+| 18.11.2014 | 01.01.2015 | Art. 4 | abrogazione | 2014-030 |
+| 28.02.2017 | 01.06.2017 | Art. 7 cpv. 1 | modifica | 2017-007 |
+| 28.02.2017 | 01.06.2017 | Art. 7 cpv. 1, a) | modifica | 2017-007 |
+| 28.02.2017 | 01.06.2017 | Art. 12 cpv. 2 | modifica | 2017-007 |
+| 28.02.2017 | 01.06.2017 | Art. 13 cpv. 1 | modifica | 2017-007 |
+| 08.04.2025 | 01.05.2025 | titolo dell'atto normativo | modifica | 2025-031 |
+| 08.04.2025 | 01.05.2025 | Art. 1 | modifica titolo | 2025-031 |
+| 08.04.2025 | 01.05.2025 | Art. 1 cpv. 1 | modifica | 2025-031 |
+| 08.04.2025 | 01.05.2025 | Art. 1 cpv. 2 | modifica | 2025-031 |
+| 08.04.2025 | 01.05.2025 | Art. 1a cpv. 1 | modifica | 2025-031 |
+| 08.04.2025 | 01.05.2025 | Art. 2 | modifica titolo | 2025-031 |
+| 08.04.2025 | 01.05.2025 | Art. 2 cpv. 1 | modifica | 2025-031 |
+| 08.04.2025 | 01.05.2025 | Art. 2 cpv. 2 | modifica | 2025-031 |
+| 08.04.2025 | 01.05.2025 | Art. 5 cpv. 1 | modifica | 2025-031 |
+| 08.04.2025 | 01.05.2025 | Art. 5 cpv. 3 | introduzione | 2025-031 |
+| 08.04.2025 | 01.05.2025 | Art. 7 cpv. 1 | modifica | 2025-031 |
+| 08.04.2025 | 01.05.2025 | Art. 7 cpv. 1, a) | modifica | 2025-031 |
+| 08.04.2025 | 01.05.2025 | Art. 7 cpv. 1, b) | modifica | 2025-031 |
+| 08.04.2025 | 01.05.2025 | Art. 7 cpv. 1, e) | modifica | 2025-031 |
+| 08.04.2025 | 01.05.2025 | Art. 7 cpv. 1, f) | modifica | 2025-031 |
+| 08.04.2025 | 01.05.2025 | Art. 7 cpv. 1, g) | introduzione | 2025-031 |
+| 08.04.2025 | 01.05.2025 | Art. 7 cpv. 2 | modifica | 2025-031 |
+| 08.04.2025 | 01.05.2025 | Art. 7 cpv. 3 | modifica | 2025-031 |
+| 08.04.2025 | 01.05.2025 | Art. 8 cpv. 1 | modifica | 2025-031 |
+| 08.04.2025 | 01.05.2025 | Art. 9 cpv. 1 | modifica | 2025-031 |
+| 08.04.2025 | 01.05.2025 | Art. 9 cpv. 1, c) | modifica | 2025-031 |
+| 08.04.2025 | 01.05.2025 | Art. 10 cpv. 1 | modifica | 2025-031 |
+| 08.04.2025 | 01.05.2025 | Art. 10 cpv. 2 | modifica | 2025-031 |
+| 08.04.2025 | 01.05.2025 | Art. 10 cpv. 3 | modifica | 2025-031 |
+| 08.04.2025 | 01.05.2025 | Art. 10 cpv. 4 | introduzione | 2025-031 |
+| 08.04.2025 | 01.05.2025 | Art. 11 cpv. 1 | modifica | 2025-031 |
+| 08.04.2025 | 01.05.2025 | Art. 12 cpv. 1 | modifica | 2025-031 |
+| 08.04.2025 | 01.05.2025 | Art. 12 cpv. 2 | modifica | 2025-031 |
+| 08.04.2025 | 01.05.2025 | Art. 13 cpv. 1 | modifica | 2025-031 |
+| 08.04.2025 | 01.05.2025 | Art. 15 cpv. 1 | modifica | 2025-031 |
+| 08.04.2025 | 01.05.2025 | Art. 15 cpv. 3 | modifica | 2025-031 |
+| 08.04.2025 | 01.05.2025 | Art. 16 cpv. 1 | modifica | 2025-031 |
+| 08.04.2025 | 01.05.2025 | Art. 17 cpv. 1 | modifica | 2025-031 |
+| 08.04.2025 | 01.05.2025 | Art. 17 cpv. 2 | modifica | 2025-031 |
+| 08.04.2025 | 01.05.2025 | Art. 17 cpv. 3 | modifica | 2025-031 |
+| 08.04.2025 | 01.05.2025 | Art. 21 | introduzione | 2025-031 |
 
 Tabella modifiche - Secondo articolo
-Elemento
-atto normativo
-Art. 1 cpv. 1
-Art. 1a
-Art. 4
-Art. 5
-Art. 7 cpv. 1
-Art. 7 cpv. 1, a)
-Art. 10 cpv. 2
-Art. 10 cpv. 3
-Art. 12 cpv. 2
-Art. 13 cpv. 1
-Art. 17 cpv. 2
-Art. 17 cpv. 3
-Art. 18
 
-Decisione
-20.01.2004
-16.03.2010
-18.11.2014
-18.11.2014
-16.03.2010
-28.02.2017
-28.02.2017
-16.03.2010
-16.03.2010
-28.02.2017
-28.02.2017
-27.03.2007
-27.03.2007
-07.11.2006
+| Elemento | Decisione | Entrata in vigore | Cambiamento | Rimando AGS |
+|---|---|---|---|---|
+| atto normativo | 20.01.2004 | 15.02.2004 | prima versione | - |
+| titolo dell'atto normativo | 08.04.2025 | 01.05.2025 | modifica | 2025-031 |
+| Art. 1 | 08.04.2025 | 01.05.2025 | modifica titolo | 2025-031 |
+| Art. 1 cpv. 1 | 16.03.2010 | 01.04.2010 | modifica | - |
+| Art. 1 cpv. 1 | 08.04.2025 | 01.05.2025 | modifica | 2025-031 |
+| Art. 1 cpv. 2 | 08.04.2025 | 01.05.2025 | modifica | 2025-031 |
+| Art. 1a | 18.11.2014 | 01.01.2015 | introduzione | 2014-030 |
+| Art. 1a cpv. 1 | 08.04.2025 | 01.05.2025 | modifica | 2025-031 |
+| Art. 2 | 08.04.2025 | 01.05.2025 | modifica titolo | 2025-031 |
+| Art. 2 cpv. 1 | 08.04.2025 | 01.05.2025 | modifica | 2025-031 |
+| Art. 2 cpv. 2 | 08.04.2025 | 01.05.2025 | modifica | 2025-031 |
+| Art. 4 | 18.11.2014 | 01.01.2015 | abrogazione | 2014-030 |
+| Art. 5 | 16.03.2010 | 01.04.2010 | revisione totale | - |
+| Art. 5 cpv. 1 | 08.04.2025 | 01.05.2025 | modifica | 2025-031 |
+| Art. 5 cpv. 3 | 08.04.2025 | 01.05.2025 | introduzione | 2025-031 |
+| Art. 7 cpv. 1 | 28.02.2017 | 01.06.2017 | modifica | 2017-007 |
+| Art. 7 cpv. 1 | 08.04.2025 | 01.05.2025 | modifica | 2025-031 |
+| Art. 7 cpv. 1, a) | 28.02.2017 | 01.06.2017 | modifica | 2017-007 |
+| Art. 7 cpv. 1, a) | 08.04.2025 | 01.05.2025 | modifica | 2025-031 |
+| Art. 7 cpv. 1, b) | 08.04.2025 | 01.05.2025 | modifica | 2025-031 |
+| Art. 7 cpv. 1, e) | 08.04.2025 | 01.05.2025 | modifica | 2025-031 |
+| Art. 7 cpv. 1, f) | 08.04.2025 | 01.05.2025 | modifica | 2025-031 |
+| Art. 7 cpv. 1, g) | 08.04.2025 | 01.05.2025 | introduzione | 2025-031 |
+| Art. 7 cpv. 2 | 08.04.2025 | 01.05.2025 | modifica | 2025-031 |
+| Art. 7 cpv. 3 | 08.04.2025 | 01.05.2025 | modifica | 2025-031 |
+| Art. 8 cpv. 1 | 08.04.2025 | 01.05.2025 | modifica | 2025-031 |
+| Art. 9 cpv. 1 | 08.04.2025 | 01.05.2025 | modifica | 2025-031 |
+| Art. 9 cpv. 1, c) | 08.04.2025 | 01.05.2025 | modifica | 2025-031 |
+| Art. 10 cpv. 1 | 08.04.2025 | 01.05.2025 | modifica | 2025-031 |
+| Art. 10 cpv. 2 | 16.03.2010 | 01.04.2010 | modifica | - |
+| Art. 10 cpv. 2 | 08.04.2025 | 01.05.2025 | modifica | 2025-031 |
+| Art. 10 cpv. 3 | 16.03.2010 | 01.04.2010 | modifica | - |
+| Art. 10 cpv. 3 | 08.04.2025 | 01.05.2025 | modifica | 2025-031 |
+| Art. 10 cpv. 4 | 08.04.2025 | 01.05.2025 | introduzione | 2025-031 |
+| Art. 11 cpv. 1 | 08.04.2025 | 01.05.2025 | modifica | 2025-031 |
+| Art. 12 cpv. 1 | 08.04.2025 | 01.05.2025 | modifica | 2025-031 |
+| Art. 12 cpv. 2 | 28.02.2017 | 01.06.2017 | modifica | 2017-007 |
+| Art. 12 cpv. 2 | 08.04.2025 | 01.05.2025 | modifica | 2025-031 |
+| Art. 13 cpv. 1 | 28.02.2017 | 01.06.2017 | modifica | 2017-007 |
+| Art. 13 cpv. 1 | 08.04.2025 | 01.05.2025 | modifica | 2025-031 |
+| Art. 15 cpv. 1 | 08.04.2025 | 01.05.2025 | modifica | 2025-031 |
+| Art. 15 cpv. 3 | 08.04.2025 | 01.05.2025 | modifica | 2025-031 |
+| Art. 16 cpv. 1 | 08.04.2025 | 01.05.2025 | modifica | 2025-031 |
+| Art. 17 cpv. 1 | 08.04.2025 | 01.05.2025 | modifica | 2025-031 |
+| Art. 17 cpv. 2 | 27.03.2007 | 01.06.2007 | modifica | - |
+| Art. 17 cpv. 2 | 08.04.2025 | 01.05.2025 | modifica | 2025-031 |
+| Art. 17 cpv. 3 | 27.03.2007 | 01.06.2007 | introduzione | - |
+| Art. 17 cpv. 3 | 08.04.2025 | 01.05.2025 | modifica | 2025-031 |
+| Art. 18 | 07.11.2006 | 01.01.2007 | abrogazione | - |
+| Art. 21 | 08.04.2025 | 01.05.2025 | introduzione | 2025-031 |
 
-Entrata in vigore
-15.02.2004
-01.04.2010
-01.01.2015
-01.01.2015
-01.04.2010
-01.06.2017
-01.06.2017
-01.04.2010
-01.04.2010
-01.06.2017
-01.06.2017
-01.06.2007
-01.06.2007
-01.01.2007
-
-Cambiamento
-prima versione
-modifica
-introduzione
-abrogazione
-revisione totale
-modifica
-modifica
-modifica
-modifica
-modifica
-modifica
-modifica
-introduzione
-abrogazione
-
-Rimando AGS
-2014-030
-2014-030
-2017-007
-2017-007
-2017-007
-2017-007
--
-
-7
+[^1]: CSC 740.100
+[^2]: AGS 1990, 2283; AGS 1996_3771, AGS 1998_4292
