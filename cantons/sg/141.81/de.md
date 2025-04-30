@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "141.81"
 title: "Verordnung über die Raumnutzung im Regierungsgebäude"
 lang: "de"
-version: "2014-02-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/141.81/versions/1529/show_as_json"
+version: "2025-05-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/141.81/versions/3762/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17016"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Raumnutzung im Regierungsgebäude
 
-vom 20.09.2011 (Stand 01.02.2014)
+vom 20.09.2011 (Stand 01.05.2025)
 
 Die Regierung des Kantons St.Gallen
 
@@ -101,17 +101,19 @@ als Verordnung:[^1]
 
 - a) das Tafelzimmer Nr. 200;
 - b) das Lesezimmer Nr. 215 a;
+- b<sup>bis</sup>)\* das Sitzungszimmer Nr. 219;
 - c) das Sitzungszimmer Nr. 308;
 - d) das Sitzungszimmer Nr. 310;
-- e) der Medien- und Schulungsraum Nr. 311.
+- e)\* …
+- f)\* das Botschafterzimmer Nr. 315.
 
 <sup>2</sup> Die Sitzungszimmer stehen gemeinsam mit der Nutzung eines anderen Raums oder separat für Sitzungen, Besprechungen, Zusammenkünfte von Projekt- und Arbeitsgruppen zur Verfügung.
 
 ###### Art. 9 Bewirtung
 
-<sup>1</sup> Die Bewirtung im Pfalzkeller sowie im Forum des Pfalzkellers und im Hofkeller erfolgt durch die von der Staatskanzlei bezeichneten Catering-Unternehmen. Im Pfalzkeller sowie im Forum des Pfalzkellers kann die nutzungsberechtigte Person in Absprache mit der Dienststelle Raumnutzung ein anderes Catering-Unternehmen oder andere Private mit der Bewirtung beauftragen oder die Bewirtung selbst besorgen.
+<sup>1</sup> Die Bewirtung im Pfalzkeller sowie im Forum des Pfalzkellers und im Hofkeller erfolgt durch die von der Staatskanzlei bezeichneten Catering-Unternehmen. Im Pfalzkeller sowie im Forum des Pfalzkellers kann die nutzungsberechtigte Person in Absprache mit der Raumnutzung der Staatskanzlei ein anderes Catering-Unternehmen oder andere Private mit der Bewirtung beauftragen oder die Bewirtung selbst besorgen.\*
 
-<sup>2</sup> Die Bewirtung im Ratsstübli und in den Sitzungszimmern erfolgt in Absprache mit der Dienststelle Raumnutzung.
+<sup>2</sup> Die Bewirtung im Ratsstübli und in den Sitzungszimmern erfolgt in Absprache mit der Raumnutzung der Staatskanzlei.\*
 
 <sup>3</sup> Die Bewirtung im Kantonsratssaal ist ausgeschlossen.
 
@@ -119,7 +121,7 @@ als Verordnung:[^1]
 
 ###### Art. 10 Gesuch a) Einreichung
 
-<sup>1</sup> Wer einen Raum nutzen möchte, reicht der Dienststelle Raumnutzung das Nutzungsgesuch ein.
+<sup>1</sup> Wer einen Raum nutzen möchte, reicht der Raumnutzung der Staatskanzlei das Nutzungsgesuch ein.\*
 
 ###### Art. 11 b) Angaben
 
@@ -131,7 +133,7 @@ als Verordnung:[^1]
 - d) verantwortliche, für den Verkehr mit der Staatskanzlei zuständige Person;
 - e) allfällige Bewirtung und damit verbundene Informationen.
 
-<sup>2</sup> Die Dienststelle Raumnutzung kann weitere Angaben verlangen.
+<sup>2</sup> Die Raumnutzung der Staatskanzlei kann weitere Angaben verlangen.\*
 
 ###### Art. 12 Bewilligung
 
@@ -165,7 +167,7 @@ als Verordnung:[^1]
 
 ###### Art. 16 Parkfelder
 
-<sup>1</sup> Die Dienststelle Raumnutzung kann Catering-Unternehmen oder Privaten, die mit der Bewirtung beauftragt sind, Parkfelder auf dem Areal des Regierungsgebäudes zur Verfügung stellen.
+<sup>1</sup> Die Raumnutzung der Staatskanzlei kann Catering-Unternehmen oder Privaten, die mit der Bewirtung beauftragt sind, Parkfelder auf dem Areal des Regierungsgebäudes zur Verfügung stellen.\*
 
 <sup>2</sup> Sie kann die Dauer der Belegung festsetzen und andere Anordnungen für die Benützung der Parkfelder treffen.
 
@@ -185,9 +187,11 @@ als Verordnung:[^1]
 - f) das Sitzungszimmer:
   -  Nummer 200 (Tafelzimmer): halber Tag Fr. 300.–, ganzer Tag Fr. 500.–
   -  Nummer 215 a (Lesezimmer): halber Tag Fr. 110.–, ganzer Tag Fr. 150.–
+  -  Nummer 219: halber Tag Fr. 110.–, ganzer Tag Fr. 150.–
   -  Nummer 308: halber Tag Fr. 110.–, ganzer Tag Fr. 150.–
   -  Nummer 310: halber Tag Fr. 110.–, ganzer Tag Fr. 150.–
-  -  Nummer 311 (Medien- und Schulungsraum): halber Tag Fr. 180.–, ganzer Tag Fr. 300.–
+  -  …
+  -  Nummer 315 (Botschafterzimmer): halber Tag Fr. 200.–, ganzer Tag Fr. 400.–
 
 <sup>2</sup> Die Benützungsgebühr wird zusätzlich für die Tage oder die halben Tage, die für die Bereitstellung der Räume sowie für den Auf- und Abbau von Einrichtungen benötigt werden, entrichtet.
 
@@ -201,10 +205,10 @@ als Verordnung:[^1]
 
 ###### Art. 19 c) Verzicht auf Erhebung
 
-<sup>1</sup> Auf die Erhebung der Benützungsgebühr kann verzichtet werden, wenn die Veranstaltung für die Teilnehmenden kostenlos ist und:
+<sup>1</sup> Auf die Erhebung der Benützungsgebühr kann verzichtet werden, wenn die Veranstaltung:\*
 
 - a) von einer gemeinnützig tätigen Organisation durchgeführt wird oder einem gemeinnützigen Zweck dient;
-- b) der Standortförderung durch Vermittlung von Informationen über den Wirtschaftsstandort St.Gallen dient;
+- b)\* der wirtschaftlichen oder kulturellen Standortförderung dient;
 - c) der Vermittlung von wissenschaftlichen Erkenntnissen oder dem wissenschaftlichen Erfahrungsaustausch dient;
 - d) der politischen Meinungsbildung der Allgemeinheit dient;
 - e) von militärischen Organisationen sowie von Organisationen des Bevölkerungsschutzes durchgeführt wird und der Wissensvermittlung oder dem Erfahrungsaustausch dient.
@@ -215,15 +219,7 @@ als Verordnung:[^1]
 
 <sup>2</sup> Sie entspricht den tatsächlichen Kosten.
 
-###### Art. 21 Einrichtungsgebühr
-
-<sup>1</sup> Die Einrichtungsgebühr wird für zusätzliche, die Grundausstattung ergänzende Einrichtungen entrichtet.
-
-<sup>2</sup> Sie wird als Pauschale erhoben für:
-
-- a) Hellraumprojektor mit Leinwand: Fr. 50.–
-- b) Beamer, DVD und Videogeräte sowie Telematikanschlüsse: Fr. 100.–
-- c) Konzert-Flügel im Forum des Pfalzkellers: Fr. 300.–
+###### Art. 21\* …
 
 ###### Art. 22 Annullierungsgebühr
 
@@ -234,7 +230,7 @@ als Verordnung:[^1]
 - a) 50 Prozent der Benützungsgebühr bei Annullierung zwischen dem 60. und dem 15. Tag vor Veranstaltungsbeginn;
 - b) 100 Prozent der Benützungsgebühr ab dem 14. Tag vor Veranstaltungsbeginn.
 
-<sup>3</sup> Zusätzlich werden die tatsächlichen Sach- und Personalkosten, die der Dienststelle Raumnutzung bei der Vorbereitung der Veranstaltung entstanden sind, ersetzt.
+<sup>3</sup> Zusätzlich werden die tatsächlichen Sach- und Personalkosten, die der Raumnutzung der Staatskanzlei bei der Vorbereitung der Veranstaltung entstanden sind, ersetzt.\*
 
 ###### Art. 23 Mehrwertsteuer
 
@@ -259,6 +255,14 @@ nGS 46–101
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 46–101 | 20.09.2011 | 01.01.2012 |
+| Art. 8, Abs. 1, b<sup>bis</sup>) | eingefügt | 2025-011 | 18.03.2025 | 01.05.2025 |
+| Art. 8, Abs. 1, e) | aufgehoben | 2025-011 | 18.03.2025 | 01.05.2025 |
+| Art. 8, Abs. 1, f) | eingefügt | 2025-011 | 18.03.2025 | 01.05.2025 |
+| Art. 9, Abs. 1 | geändert | 2025-011 | 18.03.2025 | 01.05.2025 |
+| Art. 9, Abs. 2 | geändert | 2025-011 | 18.03.2025 | 01.05.2025 |
+| Art. 10, Abs. 1 | geändert | 2025-011 | 18.03.2025 | 01.05.2025 |
+| Art. 11, Abs. 2 | geändert | 2025-011 | 18.03.2025 | 01.05.2025 |
+| Art. 16, Abs. 1 | geändert | 2025-011 | 18.03.2025 | 01.05.2025 |
 | Art. 17, Abs. 1, a) | geändert | 2014–025 | 07.01.2014 | 01.02.2014 |
 | Art. 17, Abs. 1, b) | geändert | 2014–025 | 07.01.2014 | 01.02.2014 |
 | Art. 17, Abs. 1, c) | geändert | 2014–025 | 07.01.2014 | 01.02.2014 |
@@ -266,9 +270,16 @@ nGS 46–101
 | Art. 17, Abs. 1, e) | geändert | 2014–025 | 07.01.2014 | 01.02.2014 |
 | Art. 17, Abs. 1, f), 1. | geändert | 2014–025 | 07.01.2014 | 01.02.2014 |
 | Art. 17, Abs. 1, f), 2. | geändert | 2014–025 | 07.01.2014 | 01.02.2014 |
+| Art. 17, Abs. 1, f), 2<sup>bis</sup>. | eingefügt | 2025-011 | 18.03.2025 | 01.05.2025 |
 | Art. 17, Abs. 1, f), 3. | geändert | 2014–025 | 07.01.2014 | 01.02.2014 |
 | Art. 17, Abs. 1, f), 4. | geändert | 2014–025 | 07.01.2014 | 01.02.2014 |
 | Art. 17, Abs. 1, f), 5. | geändert | 2014–025 | 07.01.2014 | 01.02.2014 |
+| Art. 17, Abs. 1, f), 5. | aufgehoben | 2025-011 | 18.03.2025 | 01.05.2025 |
+| Art. 17, Abs. 1, f), 6. | eingefügt | 2025-011 | 18.03.2025 | 01.05.2025 |
+| Art. 19, Abs. 1 | geändert | 2025-011 | 18.03.2025 | 01.05.2025 |
+| Art. 19, Abs. 1, b) | geändert | 2025-011 | 18.03.2025 | 01.05.2025 |
+| Art. 21 | aufgehoben | 2025-011 | 18.03.2025 | 01.05.2025 |
+| Art. 22, Abs. 3 | geändert | 2025-011 | 18.03.2025 | 01.05.2025 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
@@ -285,6 +296,21 @@ nGS 46–101
 | 07.01.2014 | 01.02.2014 | Art. 17, Abs. 1, f), 3. | geändert | 2014–025 |
 | 07.01.2014 | 01.02.2014 | Art. 17, Abs. 1, f), 4. | geändert | 2014–025 |
 | 07.01.2014 | 01.02.2014 | Art. 17, Abs. 1, f), 5. | geändert | 2014–025 |
+| 18.03.2025 | 01.05.2025 | Art. 8, Abs. 1, b<sup>bis</sup>) | eingefügt | 2025-011 |
+| 18.03.2025 | 01.05.2025 | Art. 8, Abs. 1, e) | aufgehoben | 2025-011 |
+| 18.03.2025 | 01.05.2025 | Art. 8, Abs. 1, f) | eingefügt | 2025-011 |
+| 18.03.2025 | 01.05.2025 | Art. 9, Abs. 1 | geändert | 2025-011 |
+| 18.03.2025 | 01.05.2025 | Art. 9, Abs. 2 | geändert | 2025-011 |
+| 18.03.2025 | 01.05.2025 | Art. 10, Abs. 1 | geändert | 2025-011 |
+| 18.03.2025 | 01.05.2025 | Art. 11, Abs. 2 | geändert | 2025-011 |
+| 18.03.2025 | 01.05.2025 | Art. 16, Abs. 1 | geändert | 2025-011 |
+| 18.03.2025 | 01.05.2025 | Art. 17, Abs. 1, f), 2<sup>bis</sup>. | eingefügt | 2025-011 |
+| 18.03.2025 | 01.05.2025 | Art. 17, Abs. 1, f), 5. | aufgehoben | 2025-011 |
+| 18.03.2025 | 01.05.2025 | Art. 17, Abs. 1, f), 6. | eingefügt | 2025-011 |
+| 18.03.2025 | 01.05.2025 | Art. 19, Abs. 1 | geändert | 2025-011 |
+| 18.03.2025 | 01.05.2025 | Art. 19, Abs. 1, b) | geändert | 2025-011 |
+| 18.03.2025 | 01.05.2025 | Art. 21 | aufgehoben | 2025-011 |
+| 18.03.2025 | 01.05.2025 | Art. 22, Abs. 3 | geändert | 2025-011 |
 
 [^1]: In Vollzug ab 1. Januar 2012.
 [^2]: Änderungen bisherigen Rechts werden nicht aufgeführt.
