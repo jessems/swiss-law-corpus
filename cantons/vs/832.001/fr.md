@@ -1,10 +1,10 @@
 ---
 jurisdiction: "VS"
 number: "832.001"
-title: "Ausführungsverordnung über die Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung"
+title: "Ausführungsverordnung über die Beschränkung der Zulassung von Ärzten zur Abrechnung zu Lasten der obligatorischen Krankenpflegeversicherung"
 lang: "fr"
-version: "2021-07-01"
-source: "https://www.lexfind.ch/tolv/244031/fr"
+version: "2025-05-01"
+source: "https://www.lexfind.ch/tolv/251895/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19557"
 format: "pdf"
 ---
@@ -13,190 +13,283 @@ format: "pdf"
 
 Ordonnance
 d'application sur la limitation de l'admission
-des fournisseurs de prestations à pratiquer à
-la charge de l'assurance-maladie obligatoire
-du 16.06.2021 (état 01.07.2021)
+des médecins à facturer à la charge de
+l'assurance-maladie obligatoire
+(OALAM)
+du 23.04.2025 (état 01.05.2025)
 
 Le Conseil d'Etat du canton du Valais
-vu la modification du 19 juin 2020 de l'article 55a de la loi fédérale sur l'assurance-maladie du 18 mars 1994 (LAMal);
-vu l'ordonnance du Conseil fédéral sur la limitation de l'admission des fournisseurs de prestations à pratiquer à la charge de l'assurance-maladie obligatoire du 3 juillet 2013 (OLAF), état au 1er juillet 2019;
-vu l'article 91 de la loi sur l'organisation des Conseils et les rapports entre
-les pouvoirs du 28 mars 1996 (LOCRP);
+vu les articles 38 et 42 alinéa 2 de la Constitution cantonale;
+vu la loi fédérale sur l'assurance-maladie du 18 mars 1994 (LAMal), en particulier les articles 35 et suivants et 55a;
+vu l'ordonnance fédérale sur la fixation des nombres maximaux de médecins
+qui fournissent des prestations ambulatoires du 23 juin 2021;
+vu l'ordonnance fédérale sur la fixation des taux régionaux de couverture
+des besoins en prestation médicales ambulatoires par domaine de spécialisation du 28 novembre 2022;
+vu la loi cantonale sur la santé du 1 er mars 2020 (LS), en particulier les articles 57a à 57g;
 sur la proposition du département en charge de la santé,
 ordonne:
+
+1 Dispositions générales
 Art. 1
+
+But
+
+La présente ordonnance a pour but de fixer les modalités d'application de
+l'article 55a de la Loi fédérale sur l'assurance-maladie (LAMal) et des articles 57a et suivants de la loi sur la santé (LS) concernant la limitation de
+l'admission des médecins à facturer à la charge de l'assurance obligatoire
+des soins (ci-après: l'AOS) dans le domaine ambulatoire.
 1
-
-Buts
-
-La présente ordonnance a pour buts:
-
-a)
-
-b)
-c)
-
-de définir les catégories de fournisseurs de prestations dont l'admission à pratiquer à la charge de l'assurance-maladie obligatoire n'est
-pas limitée;
-de régler la procédure applicable aux admissions de fournisseurs de
-prestations soumis au régime général de la limitation;
-de fixer les modalités d'application relatives à l'expiration de l'admission à pratiquer à la charge de l'assurance-maladie obligatoire.
 
 * Tableaux des modifications à la fin du document
 
 1
 
 832.001
-Art. 2
-
-Limitation de l'admission à pratiquer à la charge de l'assurancemaladie
-
-Les fournisseurs de prestations au sens de l'article 36 LAMal ainsi que les
-médecins exerçant au sein d'institutions de soins ambulatoires au sens de
-l'article 36a LAMal sont en principe soumis à la limitation de l'admission à
-pratiquer à charge de l'assurance-maladie obligatoire.
-1
-
-Le régime fédéral de la limitation ne s'applique toutefois pas aux domaines
-de spécialité suivants: Médecine interne générale, Pédiatrie, Psychiatrie et
-psychothérapie, Psychiatrie et psychothérapie d'enfants et d'adolescents
-(art. 3 ch. a OLAF en relation avec l’annexe 1).
+En application de l'ordonnance fédérale sur la fixation des nombres maximaux de médecins qui fournissent des prestations ambulatoires (ci-après:
+l'ordonnance fédérale sur la fixation des nombres maximaux), la présente
+ordonnance fixe l'offre de médecins correspondant à la couverture répondant aux besoins, par domaine de spécialisation médicale et par région.
 2
 
-Le régime fédéral de la limitation ne s'applique toutefois pas aux médecins
-qui ont exercé pendant au moins trois ans dans un établissement suisse de
-formation reconnue.
-3
+Art. 2
 
-Les médecins qui ont été admis en vertu de l'article 36 LAMal et ont pratiqué dans leur propre cabinet à la charge de l'assurance obligatoire des
-soins avant l'entrée en vigueur de la modification du 19 juin 2020 de l'article
-55a LAMal ne sont pas soumis à la preuve du besoin.
-4
+Autorités compétentes
 
-Les médecins qui ont exercé au sein d'une institution au sens de l'article
-36a avant l'entrée en vigueur de la modification du 19 juin 2020 de l'article
-55a LAMal ne sont pas soumis à la preuve du besoin s'ils continuent d'exer cer au sein de la même institution.
-5
+Le département en charge de la santé (ci-après: le département) et le service en charge de la santé publique (ci-après: le SSP) sont chargés de l'exécution de la présente ordonnance, sous réserve des compétences que la législation fédérale et cantonale attribue à une autre instance.
+1
 
-Les autres catégories de fournisseurs de prestations, notamment les médecins-dentistes et les pharmaciens, sont admises sans limitation à pratiquer à la charge de l'assurance-maladie obligatoire.
-6
+Une commission consultative de planification de l'offre médicale ambulatoire (ci-après: la commission consultative) est constituée afin de suivre la
+mise en oeuvre des ordonnances fédérales et d'informer le département de
+l'évolution des besoins de couverture en soins de la population; elle peut,
+dans ce contexte, recommander la levée provisoire de la limitation de l'admission pour certains domaines de spécialité, en précisant, cas échéant, la
+sous-spécialité concernée.
+2
 
 Art. 3
 
-Devoir d'information
+Conditions générales d'admission
 
-Les médecins admis sans limitation à pratiquer à la charge de l'assurancemaladie obligatoire sont tenus d'informer le Département de la santé, des affaires sociales et de la culture (ci-après: le département), par l'intermédiaire
-du Service de la santé publique, lorsqu'ils entendent exercer leur profession
-à titre indépendant et à leur propre compte. Il en va de même lorsqu'ils
-cessent leur activité.
+Toute demande d'admission soumise à la limitation au sens de l'article 55a
+LAMal et de la présente ordonnance s'examine simultanément avec les
+conditions d'admission des articles 36 et suivants de la loi fédérale sur les
+professions médicales universitaires (LPMéd) et des articles 57a et suivants
+LS; l'examen a pour but d'assurer des prestations appropriées et d'une qualité de haut niveau.
 1
 
-Le médecin qui demande à être exclu de la limitation d'admission en vertu
-du droit fédéral doit informer le département de tous les titres postgrades qui
-lui ont été octroyés par l'autorité compétente suisse ou étrangère. Si les
-conditions d'exception sont remplies, le département le confirme par écrit.
-2
+2 Modalités de la limitation
+Art. 4
+
+Médecins concernés par la limitation de l'admission
+
+Les médecins visés par la limitation de l'admission sont ceux qui sont au
+bénéfice d'un titre postgrade fédéral ou jugé équivalent au sens de la LAMal
+et qui fournissent des prestations ambulatoires à la charge de l'AOS, y compris dans le domaine ambulatoire hospitalier.
+1
 
 2
 
 832.001
-Art. 4
-
-Admission ordinaire
-
-Un médecin peut être autorisé à pratiquer à charge de l'assurance-maladie
-obligatoire à condition:
-1
-
-a)
-b)
-
-de remplacer un médecin qui cesse son activité à titre indépendant et
-à son propre compte, ou
-d'être engagé par un hôpital figurant sur la liste des hôpitaux du canton
-au sens de l'article 39 LAMal avec un statut lui permettant d'avoir une
-activité privée en cabinet.
-
-Les médecins ayant cessé leur activité à titre indépendant (remise de cabinet) restent admis dans le cadre de leur activité résiduelle limitée, selon les
-modalités fixées par le département.
-2
-
 Art. 5
 
-Procédure
+Fixation du nombre maximal
 
-La demande d'admission doit être déposée auprès du département, par
-l'intermédiaire du Service de la santé publique, qui s'assure que les conditions des articles 4 ou 5 sont remplies. Le département délivre une autorisation de pratiquer à charge de l'assurance-maladie obligatoire.
+Les nombres maximaux de médecins admis dans les spécialités médicales
+soumises à la limitation, au sens de l'ordonnance fédérale sur la fixation des
+nombres maximaux, sont définis comme suit:
 1
 
-En cas de demande d'admission ordinaire ou exceptionnelle, le Service de
-la santé publique peut requérir le préavis de la Société Médicale du Valais,
-de santésuisse et des organisations de patients actives dans la région où le
-médecin entend s'installer.
+Domaine de spécialité Nombres maximaux en équivalents plein
+temps
+Cardiologie
+
+15.5
+
+Radiologie
+
+40.2
+
+L'admission à facturer à la charge de l'AOS est refusée sitôt que le nombre
+maximal est atteint.
 2
 
-Le département communique régulièrement à santésuisse l'ensemble des
-décisions positives et négatives prononcées sur la base de la présente ordonnance. Pour sa part, santésuisse transmet régulièrement au département la liste des médecins auxquels un numéro de registre de code-créancier (numéro RCC) de santésuisse a été délivré.
+Dans le cas où la spécialité n'est pas concernée par la limitation figurant à
+l'alinéa 1, le département peut toutefois décider, sur préavis de la commission consultative, de limiter l'admission dans les situations suivantes:
 3
+
+a)
+
+b)
+
+le taux de couverture arrêté sur la base de l'ordonnance fédérale sur la
+fixation des taux régionaux de couverture des besoins en prestation
+médicales ambulatoires par domaine de spécialisation est supérieur à
+90 pour cent, et
+le nombre maximal en équivalents à plein-temps (EPT) est supérieur à
+5.
 
 Art. 6
 
-Expiration des admissions et dispositions transitoires
+Exception à la limitation de l'admission
 
-L'admission est caduque lorsque le médecin n'en fait pas usage, en pratiquant à la charge de l'assurance-maladie obligatoire, dans un délai de
-douze mois après sa délivrance. Est notamment considéré comme ayant fait
-usage de son admission le médecin qui a obtenu un numéro de registre de
-code-créancier (numéro RCC) auprès de santésuisse.
+En fonction des besoins en soins de la population, en particulier dans une
+sous-spécialité médicale ou une région, ou pour des raisons d'intérêt public
+et après avoir consulté la commission consultative, le département peut exceptionnellement déroger à la limitation.
 1
-
-Si, dans des cas particuliers, le délai ne peut pas être respecté pour de
-justes motifs, en particulier en raison de maladie, de maternité ou de formation post graduée, le département peut, sur demande écrite et motivée, prolonger ce délai.
-2
-
-3
-
-832.001
-Sous réserve de l'article 4 alinéa 2, l'admission est caduque au moment de
-la cessation d'activité dans le canton.
-3
-
-Les admissions à pratiquer existant avant le 1 er juillet 2021 sont maintenues dans la mesure où elles en remplissent les conditions.
-4
 
 Art. 7
 
-Emolument
+Évaluation périodique
 
-Pour la délivrance d'une autorisation de pratiquer à la charge de l'assurance-maladie obligatoire, le département perçoit un émolument fixé à 500
-francs.
+Le département procède à une évaluation périodique de la démographie
+médicale et des limitations.
 1
 
 Art. 8
 
-Voies de droit
+Obligation de communication générale
 
-Les décisions prises en application de la présente ordonnance peuvent
-faire l'objet d'un recours auprès du Tribunal administratif fédéral dans les 30
-jours à compter de sa notification.
+Conformément à l'article 55a alinéa 4 LAMal, les fournisseurs de prestations, les assureurs et leurs fédérations respectives communiquent gratuitement au SSP, lorsqu'il en fait la demande, les données nécessaires pour
+fixer les nombres maximaux de médecins.
 1
 
+3
+
+832.001
 Art. 9
+
+Obligation de communication spécifique
+
+Les médecins admis à facturer à la charge de l'AOS ont l'obligation d'informer spontanément et sans retard le SSP, de tout changement concernant
+notamment le lieu et le taux d'activité influençant la fixation des nombres
+maximaux en vertu de l'article 55a alinéa 4 LAMal et de l'article 57 alinéa 1
+LS. Il en va de même lorsqu'ils cessent leur activité.
 1
+
+Ils transmettent les données statistiques que requiert l'application de la
+présente ordonnance en vertu de l'article 58 alinéa 2 LS, notamment dans le
+cadre du recensement de leur activité.
+2
+
+Le canton tient un inventaire de l'activité des médecins et le met à jour régulièrement.
+3
+
+Art. 10
+
+Mesures administratives
+
+En cas de non-respect des dispositions de la présente ordonnance, les
+mesures administratives de la LS sont applicables.
+1
+
+3 Commission consultative de planification de l'offre médicale
+ambulatoire
+Art. 11
+
+But
+
+La commission consultative a pour but de réunir les représentants des principaux partenaires de la santé concernés par la limitation.
+1
+
+Art. 12
+
+Compétences
+
+La commission consultative exerce les tâches prévues à l'article 57f alinéa
+1er LS; elle formule notamment un préavis lorsque le département envisage
+de rendre une décision en application de l'article 5 alinéa 3 de la présente
+ordonnance.
+1
+
+Elle peut recommander la levée provisoire de la limitation de l'admission,
+visée à l'article 6 alinéa 1.
+2
+
+Elle apporte au département les informations concernant les besoins par
+domaine de spécialité lorsqu'ils sont identifiés.
+3
 
 4
 
-Disposition finale
+832.001
+Art. 13
+1
 
-Le département est chargé de l'exécution de la présente ordonnance.
+Composition de la commission consultative de planification de
+l'offre médicale ambulatoire
+
+La commission consultative est composée des membres suivants:
+
+a)
+b)
+c)
+
+le médecin cantonal, qui préside;
+deux représentants de la Société médicale du Valais, dont un médecin
+de famille;
+un représentant des hôpitaux publics et privés du canton.
+
+Chaque membre se voit désigner un suppléant, qui doit disposer des
+mêmes qualifications. Le suppléant ne siège qu'en cas d'empêchement du
+membre titulaire.
+2
+
+Les représentants et leurs suppléants sont nommés par le département sur
+proposition des organismes et associations cités à l'alinéa 1.
+3
+
+4
+
+La commission consultative peut inviter d'autres représentants ou experts.
+
+Art. 14
+
+Mode de fonctionnement de la commission consultative
+
+La commission consultative s'organise de manière indépendante et se
+réunit sur convocation de la présidence ou sur demande de la majorité de
+ses membres. Les préavis sont rendus à la majorité des membres présents.
+En cas d'égalité de voix, le président a voix prépondérante.
+1
+
+Le secrétariat de la commission consultative est assuré par un collaborateur du SSP.
+2
+
+Art. 15
+
+Financement
+
+Les membres de la commission consultative sont rémunérés selon les directives de l'arrêté sur les indemnités de commissions.
+1
+
+4 Émolument
+Art. 16
+
+Emolument
+
+Pour la délivrance d'une autorisation à facturer à la charge de l'AOS, le
+SSP perçoit un émolument fixé entre 500 et 1'000 francs.
+1
+
+5
+
+832.001
+5 Voies de droit
+Art. 17
+
+Voies de droit
+
+La procédure de recours contre une décision prise en application de la présente ordonnance est régie par la loi sur la procédure et la juridiction administrative (LPJA).
+1
+
+6
 
 832.001
 
 Tableau des modifications par date de décision
 Adoption
-16.06.2021
+23.04.2025
 
 Entrée en vigueur
-01.07.2021
+01.05.2025
 
 Elément
 Acte législatif
@@ -205,9 +298,9 @@ Modification
 première version
 
 Source publication
-RO/AGS 2021-079
+RO/AGS 2025-046
 
-5
+7
 
 832.001
 
@@ -215,16 +308,16 @@ Tableau des modifications par disposition
 Elément
 Acte législatif
 
-6
+8
 
 Adoption
-16.06.2021
+23.04.2025
 
 Entrée en vigueur
-01.07.2021
+01.05.2025
 
 Modification
 première version
 
 Source publication
-RO/AGS 2021-079
+RO/AGS 2025-046
