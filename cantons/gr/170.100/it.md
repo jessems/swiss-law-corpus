@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.100"
 title: "Gesetz über den Grossen Rat"
 lang: "it"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/249162/it"
+version: "2025-05-01"
+source: "https://www.lexfind.ch/tolv/251913/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9486"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 170.100
 
 Legge sul Gran Consiglio (LGC)
-del 8 dicembre 2005 (stato 1 gennaio 2025)
+del 8 dicembre 2005 (stato 1 maggio 2025)
 
 Il Gran Consiglio del Cantone dei Grigioni1),
 visti gli art. 27 cpv. 5, 28 cpv. 3, 31, 32 cpv. 3 e 49 cpv. 2 della Costituzione canto nale2);
@@ -623,7 +623,7 @@ Art. 62
 1
 Il programma di Governo ed il piano finanziario fissano le priorità e il quadro finanziario per il periodo di pianificazione. *
 2
-Il Gran Consiglio decide la struttura dei gruppi di prodotti per ogni periodo di pia nificazione. Su proposta del Governo può decidere cambiamenti all'interno del periodo di pianificazione. *
+…*
 3
 …*
 4
@@ -633,15 +633,20 @@ Art. 62a *
 1
 Il piano dei compiti e delle finanze integrato (PCFI) viene elaborato sulla base del
 programma di Governo e del piano finanziario. Esso unisce compiti e finanze ai sensi di un quadro globale e quale pianificazione continua viene riveduto annualmente.
+
 13
 
 170.100
 Art. 63 *
-4. Efficacia
+4. Gruppi di prodotti ed effetti *
 1
-Il Gran Consiglio definisce regolarmente l'efficacia per ogni gruppo di prodotti stabilito nel preventivo globale.
+Su incarico del Governo e del Tribunale d'appello, il Gran Consiglio stabilisce i
+gruppi di prodotti per ogni preventivo globale. *
 2
-In questo modo il Gran Consiglio determina e verifica l'utilità auspicata.
+Esso stabilisce l'effetto per ogni gruppo di prodotti e quindi l'utilità auspicata. *
+3
+Il Governo e il Tribunale d'appello verificano periodicamente i gruppi di prodotti e
+gli effetti. *
 Art. 64
 5. Decisioni e incarichi *
 1
@@ -852,6 +857,11 @@ Decisione
 14.06.2022
 14.06.2022
 14.06.2022
+02.12.2024
+02.12.2024
+02.12.2024
+02.12.2024
+02.12.2024
 
 Entrata in vigore
 01.08.2006
@@ -910,6 +920,11 @@ Entrata in vigore
 01.01.2025
 01.01.2025
 01.01.2025
+01.05.2025
+01.05.2025
+01.05.2025
+01.05.2025
+01.05.2025
 
 Elemento
 atto normativo
@@ -968,6 +983,11 @@ Art. 64b
 Titolo 6a.
 Art. 68a
 Art. 68b
+Art. 62 cpv. 2
+Art. 63
+Art. 63 cpv. 1
+Art. 63 cpv. 2
+Art. 63 cpv. 3
 
 Cambiamento
 prima versione
@@ -1026,6 +1046,11 @@ introduzione
 introduzione
 introduzione
 introduzione
+abrogazione
+modifica titolo
+modifica
+modifica
+introduzione
 
 Rimando AGS
 2006, 4571
@@ -1066,6 +1091,11 @@ Rimando AGS
 2023-008
 2023-008
 2023-008
+2025-028
+2025-028
+2025-028
+2025-028
+2025-028
 
 17
 
@@ -1114,10 +1144,15 @@ Art. 56 cpv. 3
 Art. 57 cpv. 1
 Art. 62 cpv. 1
 Art. 62 cpv. 2
+Art. 62 cpv. 2
 Art. 62 cpv. 3
 Art. 62 cpv. 4
 Art. 62a
 Art. 63
+Art. 63
+Art. 63 cpv. 1
+Art. 63 cpv. 2
+Art. 63 cpv. 3
 Art. 64
 Titolo 6.1.a
 Art. 64a
@@ -1174,10 +1209,15 @@ Decisione
 14.06.2022
 17.10.2006
 19.10.2011
+02.12.2024
 19.10.2011
 19.10.2011
 17.10.2006
 17.10.2006
+02.12.2024
+02.12.2024
+02.12.2024
+02.12.2024
 17.10.2006
 09.12.2020
 09.12.2020
@@ -1232,10 +1272,15 @@ Entrata in vigore
 01.10.2023
 01.05.2007
 01.01.2013
+01.05.2025
 01.01.2013
 01.01.2013
 01.05.2007
 01.05.2007
+01.05.2025
+01.05.2025
+01.05.2025
+01.05.2025
 01.05.2007
 01.04.2021
 01.04.2021
@@ -1292,8 +1337,13 @@ modifica
 modifica
 abrogazione
 abrogazione
+abrogazione
 introduzione
 revisione totale
+modifica titolo
+modifica
+modifica
+introduzione
 modifica titolo
 introduzione
 introduzione
@@ -1337,6 +1387,11 @@ Rimando AGS
 2023-008
 2006, 3309
 2023-008
+2025-028
+2025-028
+2025-028
+2025-028
+2025-028
 2021-013
 2021-013
 2023-008
@@ -1345,3 +1400,7 @@ Rimando AGS
 2023-008
 2015-005
 2021-032
+
+170.100
+
+19

@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.100"
 title: "Gesetz über den Grossen Rat"
 lang: "de"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/249162/de"
+version: "2025-05-01"
+source: "https://www.lexfind.ch/tolv/251913/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9486"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 170.100
 
 Gesetz über den Grossen Rat (Grossratsgesetz; GRG)
-Vom 8. Dezember 2005 (Stand 1. Januar 2025)
+Vom 8. Dezember 2005 (Stand 1. Mai 2025)
 
 Der Grosse Rat des Kantons Graubünden1),
 gestützt auf Art. 27 Abs. 5, 28 Abs. 3, 31, 32 Abs. 3 und 49 Abs. 2 der Kantonsverfassung2),
@@ -628,8 +628,7 @@ Art. 62
 1
 Regierungsprogramm und Finanzplan legen die Schwerpunkte sowie den finanziellen Rahmen für die Planungsperiode fest. *
 2
-Der Grosse Rat beschliesst für jede Planungsperiode die Produktgruppenstruktur.
-Er kann auf Antrag der Regierung Änderungen innerhalb der Planungsperiode beschliessen. *
+…*
 3
 …*
 4
@@ -639,11 +638,15 @@ Art. 62a *
 1
 Der Integrierte Aufgaben- und Finanzplan (IAFP) wird gestützt auf das Regierungsprogramm und den Finanzplan erarbeitet. Er verknüpft im Sinne einer Gesamtschau Aufgaben und Finanzen und wird als rollende Planung jährlich überarbeitet.
 Art. 63 *
-4. Wirkung
+4. Produktgruppen und Wirkungen *
 1
-Der Grosse Rat definiert periodisch die Wirkung für jede im Globalbudget festgelegte Produktgruppe.
+Der Grosse Rat legt auf Antrag der Regierung und des Obergerichts für jedes Globalbudget die Produktgruppen fest. *
 2
-Der Grosse Rat legt damit den beabsichtigten Nutzen fest und überprüft diesen.
+Er legt die Wirkung für jede Produktgruppe und damit den beabsichtigten Nutzen
+fest. *
+3
+Die Regierung und das Obergericht überprüfen periodisch die Produktgruppen und
+Wirkungen. *
 Art. 64
 5. Beschlussfassung und Aufträge *
 1
@@ -855,6 +858,11 @@ Beschluss
 14.06.2022
 14.06.2022
 14.06.2022
+02.12.2024
+02.12.2024
+02.12.2024
+02.12.2024
+02.12.2024
 
 18
 
@@ -915,6 +923,11 @@ Inkrafttreten
 01.01.2025
 01.01.2025
 01.01.2025
+01.05.2025
+01.05.2025
+01.05.2025
+01.05.2025
+01.05.2025
 
 Element
 Erlass
@@ -973,6 +986,11 @@ Art. 64b
 Titel 6a.
 Art. 68a
 Art. 68b
+Art. 62 Abs. 2
+Art. 63
+Art. 63 Abs. 1
+Art. 63 Abs. 2
+Art. 63 Abs. 3
 
 Änderung
 Erstfassung
@@ -1031,6 +1049,11 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+aufgehoben
+Titel geändert
+geändert
+geändert
+eingefügt
 
 AGS Fundstelle
 2006, 4571
@@ -1071,6 +1094,11 @@ AGS Fundstelle
 2023-008
 2023-008
 2023-008
+2025-028
+2025-028
+2025-028
+2025-028
+2025-028
 
 170.100
 
@@ -1117,10 +1145,15 @@ Art. 56 Abs. 3
 Art. 57 Abs. 1
 Art. 62 Abs. 1
 Art. 62 Abs. 2
+Art. 62 Abs. 2
 Art. 62 Abs. 3
 Art. 62 Abs. 4
 Art. 62a
 Art. 63
+Art. 63
+Art. 63 Abs. 1
+Art. 63 Abs. 2
+Art. 63 Abs. 3
 Art. 64
 Titel 6.1.a
 Art. 64a
@@ -1175,10 +1208,15 @@ Beschluss
 14.06.2022
 17.10.2006
 19.10.2011
+02.12.2024
 19.10.2011
 19.10.2011
 17.10.2006
 17.10.2006
+02.12.2024
+02.12.2024
+02.12.2024
+02.12.2024
 17.10.2006
 09.12.2020
 09.12.2020
@@ -1233,10 +1271,15 @@ Inkrafttreten
 01.10.2023
 01.05.2007
 01.01.2013
+01.05.2025
 01.01.2013
 01.01.2013
 01.05.2007
 01.05.2007
+01.05.2025
+01.05.2025
+01.05.2025
+01.05.2025
 01.05.2007
 01.04.2021
 01.04.2021
@@ -1293,8 +1336,13 @@ geändert
 geändert
 aufgehoben
 aufgehoben
+aufgehoben
 eingefügt
 totalrevidiert
+Titel geändert
+geändert
+geändert
+eingefügt
 Titel geändert
 eingefügt
 eingefügt
@@ -1338,6 +1386,11 @@ AGS Fundstelle
 2023-008
 2006, 3309
 2023-008
+2025-028
+2025-028
+2025-028
+2025-028
+2025-028
 2021-013
 2021-013
 2023-008
@@ -1348,3 +1401,7 @@ AGS Fundstelle
 2021-032
 
 19
+
+170.100
+
+20
