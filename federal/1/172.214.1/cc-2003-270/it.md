@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/270"
 title: "Ordinanza del 7 marzo 2003 sull'organizzazione del Dipartimento federale della difesa, della protezione della popolazione e dello sport (OOrg-DDPS)"
 short: "OOrg-DDPS"
 lang: "it"
-version: "2025-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/270/20250401/it/xml/fedlex-data-admin-ch-eli-cc-2003-270-20250401-it-xml-1.xml"
+version: "2025-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/270/20250501/it/xml/fedlex-data-admin-ch-eli-cc-2003-270-20250501-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sull’organizzazione del Dipartimento federale della difesa, della
 
 (OOrg-DDPS)
 
-del 7 marzo 2003 (Stato 1° aprile 2025)
+del 7 marzo 2003 (Stato 1° maggio 2025)
 
 Il Consiglio federale svizzero,
 
@@ -245,24 +245,24 @@ All’Aggruppamento Difesa sono subordinati con le funzioni seguenti:
   - 1. pianifica e gestisce le tecnologie dell’informazione e della comunicazione critiche per gli impieghi a favore dell’esercito nel quadro dell’istruzione, degli esercizi e degli impieghi,
   - 2. pianifica e gestisce le tecnologie dell’informazione e della comunicazione critiche per gli impieghi a favore del Governo federale e della gestione nazionale delle crisi,
   - 3. assicura la prontezza delle infrastrutture e delle truppe ai fini della salvaguardia della capacità di condotta dell’esercito a livello di tecnologie dell’informazione e della comunicazione,
-  - 4. d’intesa con il settore Trasformazione digitale e governance delle TIC della Cancelleria federale può fornire prestazioni dal proprio catalogo delle prestazioni a favore dell’Amministrazione federale. In caso di divergenze la composizione delle controversie è retta dall’articolo 19 dell’ordinanza del 25 novembre 2020[^43] sulla trasformazione digitale e l’informatica,
+  - 4.[^43] d’intesa con il settore Trasformazione digitale e governance delle TIC della Cancelleria federale può fornire prestazioni dal proprio catalogo delle prestazioni a favore dell’Amministrazione federale. In caso di divergenze la composizione delle controversie è retta dall’articolo 42 dell’ordinanza del 2 aprile 2025[^44] sulla digitalizzazione.
   - 5. può fornire prestazioni a livello di tecnologie dell’informazione e della comunicazione per la salvaguardia della capacità di condotta di terzi, nella misura in cui sussista una relativa base legale,
-  - 6. è competente per la ciberdifesa militare secondo l’ordinanza del 30 gennaio 2019[^44] sulla ciberdifesa militare;
+  - 6. è competente per la ciberdifesa militare secondo l’ordinanza del 30 gennaio 2019[^45] sulla ciberdifesa militare;
 - e.
   Comando Istruzione:
   - 1. è responsabile dell’istruzione militare di base nelle formazioni d’addestramento e nei centri di competenza a esso subordinati, nonché nell’Istruzione superiore dei quadri dell’esercito,
   - 2. emana direttive in materia di istruzione per l’istruzione militare di base nell’esercito,
-  - 3.[^45] è responsabile dell’istruzione degli ufficiali e dei sottufficiali di professione dell’esercito,
+  - 3.[^46] è responsabile dell’istruzione degli ufficiali e dei sottufficiali di professione dell’esercito,
   - 4. emana direttive per le persone soggette all’obbligo di prestare servizio militare nell’ambito del Personale dell’esercito,
-  - 5.[^46] è responsabile del Servizio specializzato Donne nell’esercito e diversità.
+  - 5.[^47] è responsabile del Servizio specializzato Donne nell’esercito e diversità.
 
-###### Art. 11a[^47]
+###### Art. 11a[^48]
 
-###### Art. 11b[^48]
+###### Art. 11b[^49]
 
-## Sezione 6:[^49] Ufficio federale dell’armamento
+## Sezione 6:[^50] Ufficio federale dell’armamento
 
-###### Art. 12[^50]
+###### Art. 12[^51]
 
 <sup>1</sup>
 
@@ -273,7 +273,7 @@ L’Ufficio federale dell’armamento persegue gli obiettivi seguenti:
 
 <sup>2</sup>
 
-Per perseguire gli obiettivi di cui al capoverso 1, assume in quanto servizio centrale d’acquisto conformemente all’ordinanza del 24 ottobre 2012[^51] concernente l’organizzazione degli acquisti pubblici dell’Amministrazione federale (OOAPub), le funzioni seguenti:
+Per perseguire gli obiettivi di cui al capoverso 1, assume in quanto servizio centrale d’acquisto conformemente all’ordinanza del 24 ottobre 2012[^52] concernente l’organizzazione degli acquisti pubblici dell’Amministrazione federale (OOAPub), le funzioni seguenti:
 
 - a. appoggia l’esercito e il DDPS nella pianificazione degli acquisti di sistemi d’arma, sistemi informatici militari e materiale,
 - b. garantisce la valutazione preliminare e la valutazione, i primi acquisti e gli acquisti successivi nonché l’introduzione di sistemi d’arma e sistemi informatici militari tecnicamente complessi nel settore della difesa e della sicurezza;
@@ -286,13 +286,13 @@ Assume inoltre le funzioni seguenti:
 - a. appoggia l’esercito e il DDPS nell’esercizio e nella manutenzione di sistemi d’arma, sistemi informatici militari e del materiale,
 - b. liquida i sistemi d’arma, i sistemi informatici militari e il materiale radiati dall’inventario militare;
 - c. sottopone a test e valuta l’idoneità all’impiego, la funzionalità e l’efficacia, nonché le esigenze in materia di sicurezza di sistemi d’arma e sistemi informatici militari attuali e futuri nel settore della difesa e della sicurezza;
-- d. assume per il portafoglio immobiliare del DDPS il ruolo di organo della costruzione e degli immobili conformemente all’ordinanza del 5 dicembre 2008[^52] sulla gestione immobiliare e la logistica della Confederazione;
+- d. assume per il portafoglio immobiliare del DDPS il ruolo di organo della costruzione e degli immobili conformemente all’ordinanza del 5 dicembre 2008[^53] sulla gestione immobiliare e la logistica della Confederazione;
 - e. pianifica le attività di ricerca in seno all’esercito e sviluppa soluzioni per le sfide attuali e future;
 - f. partecipa a reti e cooperazioni nazionali e internazionali nei settori della scienza, della tecnologia e dell’innovazione.
 
-###### Art. 12a[^53]
+###### Art. 12a[^54]
 
-## Sezione 6a: Ufficio federale di topografia[^54]
+## Sezione 6a: Ufficio federale di topografia[^55]
 
 ###### Art. 13
 
@@ -300,7 +300,7 @@ Assume inoltre le funzioni seguenti:
 
 <sup>2</sup>
 
-Per perseguire gli obiettivi secondo la legge del 5 ottobre 2007[^55] sulla geoinformazione (LGI), swisstopo assume in particolare i compiti seguenti:
+Per perseguire gli obiettivi secondo la legge del 5 ottobre 2007[^56] sulla geoinformazione (LGI), swisstopo assume in particolare i compiti seguenti:
 
 - a. esegue una misurazione nazionale moderna e tridimensionale con il grado di attualità e la qualità richieste;
 - b. garantisce l’approvvigionamento conforme alle necessità dei clienti civili e militari con prodotti e prestazioni di servizi geodetici, topografici, cartografici e geologici;
@@ -313,7 +313,7 @@ Per perseguire gli obiettivi secondo la legge del 5 ottobre 2007[^55] sulla geoi
 
 ## Sezione 7: Ufficio federale della protezione della popolazione
 
-###### Art. 14[^56]
+###### Art. 14[^57]
 
 <sup>1</sup>
 
@@ -337,7 +337,7 @@ Per perseguire tali obiettivi assume le seguenti funzioni:
 
 ## Sezione 8: Ufficio federale dello sport
 
-###### Art. 15[^57]
+###### Art. 15[^58]
 
 <sup>1</sup> L’Ufficio federale dello sport è il centro nazionale di competenza della Confederazione per le questioni inerenti allo sport. Promuove, conformemente alle opzioni politiche, uno sviluppo duraturo dello sport e dell’attività fisica come elementi delle attitudini fisiche, della salute, dell’istruzione, dell’integrazione e della coesione sociali.
 
@@ -355,13 +355,13 @@ Per perseguire tali obiettivi l’Ufficio federale dello sport assume in partico
 - h. gestisce i centri di formazione nel campo dello sport di Macolin e di Tenero, e se necessario in altre località;
 - i. adotta misure per promuovere la correttezza e la sicurezza nello sport;
 - j. fornisce prestazioni per lo sport nell’esercito;
-- k.[^58] ...
+- k.[^59] ...
 - l. gestisce un centro di documentazione nel campo dello sport;
 - m. fornisce prestazioni commerciali nel suo settore d’attività;
 - n. coordina le proprie misure con quelle di Cantoni, Comuni e organizzazioni sportive e collabora con essi;
-- o.[^59] partecipa a organizzazioni e organismi internazionali nel suo ambito di competenza.
+- o.[^60] partecipa a organizzazioni e organismi internazionali nel suo ambito di competenza.
 
-## Sezione 9:[^60] Ufficio federale della cibersicurezza
+## Sezione 9:[^61] Ufficio federale della cibersicurezza
 
 ###### Art. 15a
 
@@ -369,16 +369,16 @@ Per perseguire tali obiettivi l’Ufficio federale dello sport assume in partico
 
 <sup>2</sup>
 
-Assume in particolare le funzioni seguenti:[^61]
+Assume in particolare le funzioni seguenti:[^62]
 
 - a. coordina i lavori della Confederazione nel settore della cibersicurezza;
 - b. effettua analisi tecniche per valutare e contrastare ciberincidenti e ciberminacce, nonché per identificare ed eliminare vulnerabilità nell’ambito della protezione della Svizzera dalle ciberminacce;
 - c. riceve le segnalazioni riguardanti ciberincidenti e ciberminacce e analizza le segnalazioni in relazione alla loro rilevanza per la protezione della Svizzera contro le ciberminacce; al riguardo gestisce il Servizio nazionale di contatto per le ciberminacce;
 - d. pubblica informazioni relative a ciberincidenti, sempre che ciò sia utile per la protezione contro le ciberminacce;
 - e. avvisa le autorità, le organizzazioni e le persone interessate in caso di ciberminacce imminenti o ciberattacchi in corso;
-- f.[^62] gestisce il team nazionale di risposta alle emergenze informatiche;
+- f.[^63] gestisce il team nazionale di risposta alle emergenze informatiche;
 - g. elabora all’attenzione del Consiglio federale la Ciberstrategia nazionale e ne coordina l’attuazione;
-- h.[^63] rappresenta la Svizzera in seno ad organi specialistici internazionali di cibersicurezza.
+- h.[^64] rappresenta la Svizzera in seno ad organi specialistici internazionali di cibersicurezza.
 
 # Capitolo 3: Disposizioni finali
 
@@ -388,7 +388,7 @@ Il DDPS emana un regolamento interno ai sensi dell’articolo 29 OLOGA.
 
 ###### Art. 17 Diritto previgente: abrogazione e modifica
 
-<sup>1</sup> L’ordinanza del 13 dicembre 1999[^64] sull’organizzazione del DDPS è abrogata.
+<sup>1</sup> L’ordinanza del 13 dicembre 1999[^65] sull’organizzazione del DDPS è abrogata.
 
 <sup>2</sup> La modifica del diritto vigente è disciplinata nell’allegato.
 
@@ -402,7 +402,7 @@ Allegato
 
 # Modifica del diritto vigente
 
-...[^65]
+...[^66]
 
 [^1]: RS 172.010
 [^2]: RS 172.010.1
@@ -446,26 +446,27 @@ Allegato
 [^40]: Introdotto dalla cifra I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 746).
 [^41]: Introdotto dalla cifra I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 746).
 [^42]: Nuovo testo giusta la cifra I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 746).
-[^43]: RS 172.010.58
-[^44]: RS 510.921
-[^45]: Nuovo testo giusta la cifra I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 746).
-[^46]: Introdotto dalla cifra I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 746).
-[^47]: Introdotto dalla cifra I dell’O del 10 dic. 2004 (RU 2004 5257). Abrogato dalla cifra I dell’O del 3 giu. 2016, con effetto dal 1° lug. 2016 (RU 2016 1785).
-[^48]: Introdotto dall’all. 2 n. 1 dell’O del 14 nov. 2012 (RU 2012 6493). Abrogato dalla cifra I dell’O del 22 nov. 2023, con effetto dal 1° gen. 2024 (RU 2023 746).
-[^49]: Nuovo testo giusta la cifra I dell’O del 28 gen. 2015, in vigore dal 1° mar. 2015 (RU 2015 423).
-[^50]: Nuovo testo giusta la cifra I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 746).
-[^51]: RS 172.056.15
-[^52]: RS 172.010.21
-[^53]: Abrogato dalla cifra I dell’O del 22 nov. 2023, con effetto dal 1° gen. 2024 (RU 2023 746).
-[^54]: Introdotto dalla cifra I dalla cifra I dell’O del 28 gen. 2015, in vigore dal 1° mar. 2015 (RU 2015 423).
-[^55]: RS 510.62
-[^56]: Nuovo testo giusta l’all. 3 cifra II n. 2 dell’O dell’11 nov. 2020 sulla protezione della popolazione, in vigore dal 1° gen. 2021 (RU 2020 5087).
-[^57]: Nuovo testo giusta l’art. 82 n. 2 dell’O del 23 mag. 2012 sulla promozione dello sport, in vigore dal 1° ott. 2012 (RU 2012 3967).
-[^58]: Abrogata dalla cifra I dell’O del 22 nov. 2023, con effetto dal 1° gen. 2024 (RU 2023 746).
-[^59]: Introdotta dalla cifra I dell’O del 29 giu. 2022, in vigore dal 1° ago. 2022 (RU 2022 392).
-[^60]: Introdotta dalla cifra I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 746).
-[^61]: Nuovo testo giusta l’all. n. 1 dell’O del 7 mar. 2025 sulla cibersicurezza, in vigore dal 1° apr. 2025 (RU 2025 169).
+[^43]: Nuovo testo giusta l’all. 2 cifra II n. 7 dell’O del 2 apr. 2025 sulla digitalizzazione, in vigore dal 1° mag. 2025 (RU 2025 235).
+[^44]: RS 172.019.1
+[^45]: RS 510.921
+[^46]: Nuovo testo giusta la cifra I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 746).
+[^47]: Introdotto dalla cifra I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 746).
+[^48]: Introdotto dalla cifra I dell’O del 10 dic. 2004 (RU 2004 5257). Abrogato dalla cifra I dell’O del 3 giu. 2016, con effetto dal 1° lug. 2016 (RU 2016 1785).
+[^49]: Introdotto dall’all. 2 n. 1 dell’O del 14 nov. 2012 (RU 2012 6493). Abrogato dalla cifra I dell’O del 22 nov. 2023, con effetto dal 1° gen. 2024 (RU 2023 746).
+[^50]: Nuovo testo giusta la cifra I dell’O del 28 gen. 2015, in vigore dal 1° mar. 2015 (RU 2015 423).
+[^51]: Nuovo testo giusta la cifra I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 746).
+[^52]: RS 172.056.15
+[^53]: RS 172.010.21
+[^54]: Abrogato dalla cifra I dell’O del 22 nov. 2023, con effetto dal 1° gen. 2024 (RU 2023 746).
+[^55]: Introdotto dalla cifra I dalla cifra I dell’O del 28 gen. 2015, in vigore dal 1° mar. 2015 (RU 2015 423).
+[^56]: RS 510.62
+[^57]: Nuovo testo giusta l’all. 3 cifra II n. 2 dell’O dell’11 nov. 2020 sulla protezione della popolazione, in vigore dal 1° gen. 2021 (RU 2020 5087).
+[^58]: Nuovo testo giusta l’art. 82 n. 2 dell’O del 23 mag. 2012 sulla promozione dello sport, in vigore dal 1° ott. 2012 (RU 2012 3967).
+[^59]: Abrogata dalla cifra I dell’O del 22 nov. 2023, con effetto dal 1° gen. 2024 (RU 2023 746).
+[^60]: Introdotta dalla cifra I dell’O del 29 giu. 2022, in vigore dal 1° ago. 2022 (RU 2022 392).
+[^61]: Introdotta dalla cifra I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 746).
 [^62]: Nuovo testo giusta l’all. n. 1 dell’O del 7 mar. 2025 sulla cibersicurezza, in vigore dal 1° apr. 2025 (RU 2025 169).
-[^63]: Introdotta dall’all. n. 1 dell’O del 7 mar. 2025 sulla cibersicurezza, in vigore dal 1° apr. 2025 (RU 2025 169).
-[^64]: [RU 2000 330; 2001 124 art. 12 cpv. 1; 2002 723 all. 2 n. 1, 1453; 2003 237]
-[^65]: La mod. può essere consultata alla RU 2003 1808.
+[^63]: Nuovo testo giusta l’all. n. 1 dell’O del 7 mar. 2025 sulla cibersicurezza, in vigore dal 1° apr. 2025 (RU 2025 169).
+[^64]: Introdotta dall’all. n. 1 dell’O del 7 mar. 2025 sulla cibersicurezza, in vigore dal 1° apr. 2025 (RU 2025 169).
+[^65]: [RU 2000 330; 2001 124 art. 12 cpv. 1; 2002 723 all. 2 n. 1, 1453; 2003 237]
+[^66]: La mod. può essere consultata alla RU 2003 1808.

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/270"
 title: "Ordonnance du 7 mars 2003 sur l'organisation du Département fédéral de la défense, de la protection de la population et des sports (Org-DDPS)"
 short: "Org-DDPS"
 lang: "fr"
-version: "2025-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/270/20250401/fr/xml/fedlex-data-admin-ch-eli-cc-2003-270-20250401-fr-xml-1.xml"
+version: "2025-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/270/20250501/fr/xml/fedlex-data-admin-ch-eli-cc-2003-270-20250501-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur l’organisation du Département fédéral de la défense, de 
 
 (Org-DDPS)
 
-du 7 mars 2003 (État le 1<sup>er</sup> avril 2025)
+du 7 mars 2003 (État le 1<sup>er</sup> mai 2025)
 
 Le Conseil fédéral suisse,
 
@@ -245,24 +245,24 @@ Sont subordonnés au Groupement Défense avec les fonctions suivantes:
   - 1. il planifie et assure le fonctionnement des techniques de l’information et de la communication indispensables aux engagements au profit de l’armée dans l’instruction, les exercices et les engagements,
   - 2. il planifie et assure le fonctionnement des techniques de l’information et de la communication indispensables aux engagements au profit du gouvernement fédéral et de la gestion nationale des crises,
   - 3. il assure la disponibilité des infrastructures et des troupes en matière d’information et de communication pour le maintien de la capacité de conduite de l’armée,
-  - 4. il peut, en accord avec le secteur Transformation numérique et gouvernance de l’informatique de la Chancellerie fédérale, fournir des prestations dans son domaine de compétences en faveur de l’administration fédérale; en cas de différend, la procédure décrite à l’art. 19 de l’ordonnance du 25 novembre 2020 sur la transformation numérique et l’informatique[^44] s’applique,
+  - 4.[^44] il peut, en accord avec le secteur Transformation numérique et gouvernance de l’informatique de la Chancellerie fédérale, fournir des prestations dans son domaine de compétences en faveur de l’administration fédérale; en cas de différend, la procédure décrite à l’art. 42 de l’ordonnance du 2 avril 2025 sur la numérisation[^45] s’applique,
   - 5. il peut fournir des prestations dans le domaine des technologies de l’information et de la communication pour maintenir la capacité de conduite de tiers, dans la mesure où une base légale le prévoit,
-  - 6. il est responsable de la cyberdéfense au sens de l’ordonnance du 30 janvier 2019 sur la cyberdéfense militaire[^45];
+  - 6. il est responsable de la cyberdéfense au sens de l’ordonnance du 30 janvier 2019 sur la cyberdéfense militaire[^46];
 - e.
   le commandement de l’Instruction:
   - 1. il est responsable de l’instruction militaire de base dispensée par les formations d’application et les centres de compétences qui lui sont subordonnés et par la Formation supérieure des cadres de l’armée,
   - 2. il édicte les directives concernant l’instruction pour l’instruction militaire de base à l’armée,
-  - 3.[^46] il est responsable de l’instruction des officiers de carrière et des sous-officiers de carrière de l’armée,
+  - 3.[^47] il est responsable de l’instruction des officiers de carrière et des sous-officiers de carrière de l’armée,
   - 4. il édicte des directives dans le domaine Personnel de l’armée concernant les militaires astreints au service,
-  - 5.[^47] il est responsable du service spécialisé Femmes dans l’armée et diversité.
+  - 5.[^48] il est responsable du service spécialisé Femmes dans l’armée et diversité.
 
-###### Art. 11a[^48]
+###### Art. 11a[^49]
 
-###### Art. 11b[^49]
+###### Art. 11b[^50]
 
-## Section 6[^50] Office fédéral de l’armement
+## Section 6[^51] Office fédéral de l’armement
 
-###### Art. 12[^51]
+###### Art. 12[^52]
 
 <sup>1</sup>
 
@@ -273,7 +273,7 @@ L’Office fédéral de l’armement poursuit les objectifs suivants:
 
 <sup>2</sup>
 
-Pour atteindre ces objectifs, il assume, en tant que service d’achat central au sens de l’ordonnance du 24 octobre 2012 sur l’organisation des marchés publics de l’administration fédérale (Org-OMP)[^52], les tâches suivantes:
+Pour atteindre ces objectifs, il assume, en tant que service d’achat central au sens de l’ordonnance du 24 octobre 2012 sur l’organisation des marchés publics de l’administration fédérale (Org-OMP)[^53], les tâches suivantes:
 
 - a. il appuie l’armée et le DDPS lors de la planification de l’acquisition de systèmes d’armes, de matériel et de systèmes informatiques militaires;
 - b. il assure l’évaluation préliminaire, l’évaluation, la première acquisition, l’acquisition subséquente et l’introduction de systèmes d’armes et de systèmes informatiques militaires complexes dans les domaines de la défense et de la sécurité;
@@ -286,21 +286,21 @@ Il assume en outre les tâches suivantes:
 - a. il appuie l’armée et le DDPS lors de l’utilisation et de la maintenance de systèmes d’armes, de matériel et de systèmes informatiques militaires;
 - b. il liquide les systèmes d’armes, le matériel et les systèmes informatiques militaires qui quittent l’inventaire;
 - c. il teste et évalue l’aptitude à l’engagement, l’adéquation de la fonction et les effets, ainsi que les exigences en matière de sécurité des systèmes d’armes et des systèmes informatiques militaires actuels et des acquisitions futures dans les domaines de la défense et de la sécurité;
-- d. s’agissant du portefeuille immobilier du DDPS, il assume le rôle de service de la construction et des immeubles au sens de l’ordonnance du 5 décembre 2008 concernant la gestion de l’immobilier et la logistique de la Confédération[^53];
+- d. s’agissant du portefeuille immobilier du DDPS, il assume le rôle de service de la construction et des immeubles au sens de l’ordonnance du 5 décembre 2008 concernant la gestion de l’immobilier et la logistique de la Confédération[^54];
 - e. il planifie les activités de recherche de l’armée et développe des solutions pour faire face aux défis actuels et futurs;
 - f. il participe à des réseaux et à des coopérations d’ordre national ou international dans les domaines de la science, de la technologie et de l’innovation.
 
-###### Art. 12a[^54]
+###### Art. 12a[^55]
 
-## Section 6a Office fédéral de topographie[^55]
+## Section 6a Office fédéral de topographie[^56]
 
-###### Art. 13[^56] Unités administratives subordonnées et leurs fonctions
+###### Art. 13[^57] Unités administratives subordonnées et leurs fonctions
 
 <sup>1</sup> Conformément aux directives politiques, l’Office fédéral de topographie (swisstopo) est le centre de compétences national de la Confédération suisse pour la description, la représentation et l’archivage de géodonnées à référence spatiale (géoinformation).
 
 <sup>2</sup>
 
-Pour poursuivre les objectifs fixés dans la loi du 5 octobre 2007 sur la géoinformation (LGéo)[^57], swisstopo assume notamment les tâches suivantes:
+Pour poursuivre les objectifs fixés dans la loi du 5 octobre 2007 sur la géoinformation (LGéo)[^58], swisstopo assume notamment les tâches suivantes:
 
 - a. il organise une mensuration tridimensionnelle nationale moderne fournissant des données ayant l’actualité et la qualité requises;
 - b. il fournit des produits et services géodésiques, topographiques, cartographiques et géologiques adaptés aux besoins des clients civils et militaires;
@@ -313,7 +313,7 @@ Pour poursuivre les objectifs fixés dans la loi du 5 octobre 2007 sur la géoin
 
 ## Section 7 Office fédéral de la protection de la population
 
-###### Art. 14[^58]
+###### Art. 14[^59]
 
 <sup>1</sup>
 
@@ -337,7 +337,7 @@ Pour atteindre ces objectifs, il assume les tâches suivantes:
 
 ## Section 8 Office fédéral du sport
 
-###### Art. 15[^59]
+###### Art. 15[^60]
 
 <sup>1</sup> L’Office fédéral du sport est le centre de compétences de la Confédération en matière de sport. Il encourage, conformément aux directives politiques, le développement durable du sport et de l’activité physique en tant qu’éléments des capacités physiques, de la santé, de la formation, de l’intégration sociale et de la cohésion sociale.
 
@@ -355,13 +355,13 @@ Dans ce cadre, il assume notamment les tâches suivantes:
 - h. il gère des centres de cours et de sport à Macolin et à Tenero, ainsi qu’à d’autres endroits si nécessaire;
 - i. il prend des mesures visant à encourager l’éthique et la sécurité dans le sport;
 - j. il fournit des prestations en faveur du sport dans l’armée;
-- k.[^60] …
+- k.[^61] …
 - l. il gère un centre de documentation dans le domaine du sport;
 - m. il fournit des prestations commerciales dans son domaine d’activité;
 - n. il accorde ses mesures avec celles des cantons, des communes et des organisations sportives et collabore avec eux;
-- o.[^61] il collabore dans des organisations et au sein d’enceintes internationales de son domaine de compétences.
+- o.[^62] il collabore dans des organisations et au sein d’enceintes internationales de son domaine de compétences.
 
-## Section 9[^62] Office fédéral de la cybersécurité
+## Section 9[^63] Office fédéral de la cybersécurité
 
 ###### Art. 15a
 
@@ -369,16 +369,16 @@ Dans ce cadre, il assume notamment les tâches suivantes:
 
 <sup>2</sup>
 
-Il assume notamment les tâches suivantes:[^63]
+Il assume notamment les tâches suivantes:[^64]
 
 - a. il coordonne les travaux de la Confédération dans le domaine de la cybersécurité;
 - b. il réalise des analyses techniques pour évaluer et contrer les cyberincidents et les cybermenaces, ainsi que pour identifier et éliminer les vulnérabilités dans le cadre de la protection de la Suisse contre les cybermenaces;
 - c. il reçoit les annonces de cyberincidents et de cybermenaces et analyse leur importance pour la protection de la Suisse contre les cybermenaces; il gère à cet effet le guichet national en matière des cybermenaces;
 - d. il publie des informations relatives aux cyberincidents dès lors que cela est utile à la protection contre les cybermenaces;
 - e. il alerte les autorités, les organisations et les personnes concernées en cas de cybermenace immédiate ou de cyberattaque en cours;
-- f.[^64] il gère l’équipe nationale d’intervention en cas d’urgence informatique;
+- f.[^65] il gère l’équipe nationale d’intervention en cas d’urgence informatique;
 - g. il élabore la cyberstratégie nationale à l’intention du Conseil fédéral et coordonne sa mise en œuvre;
-- h.[^65] il représente la Suisse dans les organes internationaux de cybersécurité.
+- h.[^66] il représente la Suisse dans les organes internationaux de cybersécurité.
 
 # Chapitre 3 Dispositions finales
 
@@ -388,7 +388,7 @@ Le DDPS édicte un règlement d’organisation au sens de l’art. 29 OLOGA.
 
 ###### Art. 17 Abrogation et modification du droit en vigueur
 
-<sup>1</sup> L’ordonnance du 13 décembre 1999 sur l’organisation du Département fédéral de la défense, de la protection de la population et des sports[^66] est abrogée.
+<sup>1</sup> L’ordonnance du 13 décembre 1999 sur l’organisation du Département fédéral de la défense, de la protection de la population et des sports[^67] est abrogée.
 
 <sup>2</sup> La modification du droit actuel figure dans l’annexe.
 
@@ -402,7 +402,7 @@ Annexe
 
 # Modification du droit en vigueur
 
-…[^67]
+…[^68]
 
 [^1]: RS 172.010
 [^2]: RS 172.010.1
@@ -447,27 +447,28 @@ Annexe
 [^41]: Introduit par le ch. I de l’O du 22 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 746).
 [^42]: Introduit par le ch. I de l’O du 22 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 746).
 [^43]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 746).
-[^44]: RS 172.010.58
-[^45]: RS 510.921
-[^46]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 746).
-[^47]: Introduit par le ch. I de l’O du 22 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 746).
-[^48]: Introduit par le ch. I de l’O du 10 déc. 2004 (RO 2004 5257). Abrogé par le ch. I de l’O du 3 juin 2016, avec effet au 1er juil. 2016 (RO 2016 1785).
-[^49]: Introduit par l’annexe 2 ch. I de l’O du 14 nov. 2012 (RO 2012 6493). Abrogé par le ch. I de l’O du 22 nov. 2023, avec effet au 1er janv. 2024 (RO 2023 746).
-[^50]: Nouvelle teneur selon le ch. I de l’O du 28 janv. 2015, en vigueur depuis le 1er mars 2015 (RO 2015 423).
-[^51]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 746).
-[^52]: RS 172.056.15
-[^53]: RS 172.010.21
-[^54]: Abrogé par le ch. I de l’O du 22 nov. 2023, avec effet au 1er janv. 2024 (RO 2023 746).
-[^55]: Introduit par le ch. I de l’O du 28 janv. 2015, en vigueur depuis le 1er mars 2015 (RO 2015 423).
-[^56]: Nouvelle teneur selon le ch. I de l’O du 28 janv. 2015, en vigueur depuis le 1er mars 2015 (RO 2015 423).
-[^57]: RS 510.62
-[^58]: Nouvelle teneur selon l’annexe 3 ch. II 2 de l’O du 11 nov. 2020 sur la protection de la population, en vigueur depuis le 1er janv. 2021 (RO 2020 5087).
-[^59]: Nouvelle teneur selon l’art. 82 ch. 2 de l’O du 23 mai 2012 sur l’encouragement du sport, en vigueur depuis le 1er oct. 2012 (RO 2012 3967).
-[^60]: Abrogée par le ch. I de l’O du 22 nov. 2023, avec effet au 1er janv. 2024 (RO 2023 746).
-[^61]: Introduite par le ch. I de l’O du 29 juin 2022, en vigueur depuis le 1er août 2022 (RO 2022 392).
-[^62]: Introduite par le ch. I de l’O du 22 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 746).
-[^63]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 7 mars 2025 sur la cybersécurité, en vigueur depuis le 1er avr. 2025 (RO 2025 169).
+[^44]: Nouvelle teneur selon l’annexe 2 ch. II 7 de l’O du 2 avr. 2025 sur la numérisation, en vigueur depuis le 1er mai 2025 (RO 2025 235).
+[^45]: RS 172.019.1
+[^46]: RS 510.921
+[^47]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 746).
+[^48]: Introduit par le ch. I de l’O du 22 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 746).
+[^49]: Introduit par le ch. I de l’O du 10 déc. 2004 (RO 2004 5257). Abrogé par le ch. I de l’O du 3 juin 2016, avec effet au 1er juil. 2016 (RO 2016 1785).
+[^50]: Introduit par l’annexe 2 ch. I de l’O du 14 nov. 2012 (RO 2012 6493). Abrogé par le ch. I de l’O du 22 nov. 2023, avec effet au 1er janv. 2024 (RO 2023 746).
+[^51]: Nouvelle teneur selon le ch. I de l’O du 28 janv. 2015, en vigueur depuis le 1er mars 2015 (RO 2015 423).
+[^52]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 746).
+[^53]: RS 172.056.15
+[^54]: RS 172.010.21
+[^55]: Abrogé par le ch. I de l’O du 22 nov. 2023, avec effet au 1er janv. 2024 (RO 2023 746).
+[^56]: Introduit par le ch. I de l’O du 28 janv. 2015, en vigueur depuis le 1er mars 2015 (RO 2015 423).
+[^57]: Nouvelle teneur selon le ch. I de l’O du 28 janv. 2015, en vigueur depuis le 1er mars 2015 (RO 2015 423).
+[^58]: RS 510.62
+[^59]: Nouvelle teneur selon l’annexe 3 ch. II 2 de l’O du 11 nov. 2020 sur la protection de la population, en vigueur depuis le 1er janv. 2021 (RO 2020 5087).
+[^60]: Nouvelle teneur selon l’art. 82 ch. 2 de l’O du 23 mai 2012 sur l’encouragement du sport, en vigueur depuis le 1er oct. 2012 (RO 2012 3967).
+[^61]: Abrogée par le ch. I de l’O du 22 nov. 2023, avec effet au 1er janv. 2024 (RO 2023 746).
+[^62]: Introduite par le ch. I de l’O du 29 juin 2022, en vigueur depuis le 1er août 2022 (RO 2022 392).
+[^63]: Introduite par le ch. I de l’O du 22 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 746).
 [^64]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 7 mars 2025 sur la cybersécurité, en vigueur depuis le 1er avr. 2025 (RO 2025 169).
-[^65]: Introduite par l’annexe ch. 1 de l’O du 7 mars 2025 sur la cybersécurité, en vigueur depuis le 1er avr. 2025 (RO 2025 169).
-[^66]: [RO 2000 330, 2001 124 art. 12 al. 1, 2002 723 app. 2 ch. 1 1453, 2003 237]
-[^67]: La mod. peut être consultée au RO 2003 1808.
+[^65]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 7 mars 2025 sur la cybersécurité, en vigueur depuis le 1er avr. 2025 (RO 2025 169).
+[^66]: Introduite par l’annexe ch. 1 de l’O du 7 mars 2025 sur la cybersécurité, en vigueur depuis le 1er avr. 2025 (RO 2025 169).
+[^67]: [RO 2000 330, 2001 124 art. 12 al. 1, 2002 723 app. 2 ch. 1 1453, 2003 237]
+[^68]: La mod. peut être consultée au RO 2003 1808.
