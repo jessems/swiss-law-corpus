@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "165.175"
 title: "Verordnung über die Löhne besonderer Personalkategorien"
 lang: "de"
-version: "2024-08-01"
-source: "https://www.lexfind.ch/tolv/243860/de"
+version: "2025-05-01"
+source: "https://www.lexfind.ch/tolv/251961/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/87"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 über die Löhne besonderer Personalkategorien
-Vom 19. September 2001 (Stand 1. August 2024)
+Vom 19. September 2001 (Stand 1. Mai 2025)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf § 25 Abs. 1 des Gesetzes über die Grundzüge des Personalrechts (Personalgesetz, PersG) vom 16. Mai 2000 1) und § 2 Abs. 1 lit. a und b sowie Anhang II
@@ -250,6 +250,7 @@ Beschluss
 12.06.2024
 12.06.2024
 12.06.2024
+12.03.2025
 
 6
 
@@ -287,6 +288,7 @@ Inkrafttreten
 01.08.2024
 01.08.2024
 01.08.2024
+01.05.2025
 
 Element
 Erlass
@@ -322,6 +324,7 @@ Anhang II
 Anhang III
 Anhang IV
 Anhang V
+Anhang I
 
 Änderung
 Erstfassung
@@ -352,6 +355,7 @@ eingefügt
 Inhalt geändert
 geändert
 geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -392,6 +396,7 @@ AGS Fundstelle
 2024/05-09
 2024/05-09
 2024/05-09
+2025/02-06
 
 165.175
 
@@ -414,6 +419,7 @@ Titel 3.
 § 10 Abs. 1
 § 12
 § 12 Abs. 3
+Anhang I
 Anhang I
 Anhang I
 Anhang I
@@ -453,6 +459,7 @@ Beschluss
 18.06.2014
 23.01.2019
 12.06.2024
+12.03.2025
 23.02.2011
 12.06.2024
 23.02.2011
@@ -488,6 +495,7 @@ Inkrafttreten
 01.08.2015
 01.05.2019
 01.08.2024
+01.05.2025
 01.08.2011
 01.08.2024
 01.08.2011
@@ -535,6 +543,7 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 
 AGS Fundstelle
 2001 S. 221
@@ -558,6 +567,7 @@ AGS Fundstelle
 2014/5-02
 2019/2-02
 2024/05-09
+2025/02-06
 2011/3-16
 2024/05-09
 2011/3-16
@@ -574,7 +584,7 @@ AGS Fundstelle
 7
 
 165.175
-Anhang I 1 (Stand 1. August 2024)
+Anhang I 1 (Stand 1. Mai 2025)
 Ziff. 1
 Lohnansätze für Berufslernende
 
@@ -655,13 +665,13 @@ Kaufmann/frau (EBA)
 1'030.–
 
 Unterhaltspraktiker/in
-1'050.–
-1'350.–
+820.–
+1'030.–
 (EBA)
 * Im Fall eines Basislehrjahrs an einer anerkannten Berufsschule gilt dieser Ansatz
 im 1. Lehrjahr.
 Ziff. 2
-Die Monatslöhne für Berufslernende in einer Zweitausbildung richten sich nach der
+1 Die Monatslöhne für Berufslernende in einer Zweitausbildung richten sich nach der
 Lohnstufe, die zwei Lohnstufen unterhalb der Lohnstufe der Zielfunktion liegt.
 
 1
@@ -670,6 +680,14 @@ Anhang I zur Verordnung über die Löhne besonderer Personalkategorien vom 19. S
 2001 (SAR 165.175)
 
 1
+
+165.175
+2 Davon ausgenommen sind Berufslernende der landwirtschaftlichen Lehrgänge in
+
+einer Zweitausbildung. Ihre Monatslöhne richten sich nach Ziffer 1, wobei die
+Ansätze um 50 % erhöht werden.
+
+2
 
 165.175
 Anhang II 1 (Stand 1. August 2024)
