@@ -3,270 +3,140 @@ jurisdiction: "VS"
 number: "172.010"
 title: "Verordnung über die Befugnisse des Präsidiums und der Departemente"
 lang: "fr"
-version: "2021-05-01"
-source: "https://www.lexfind.ch/tolv/244794/fr"
+version: "2025-05-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/172.010/versions/3494/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19318"
-format: "pdf"
+format: "lexwork"
 ---
 
 172.010
 
-Ordonnance
-sur les attributions de la présidence et des
-départements
-du 01.05.2021 (état 01.05.2021)
+Ordonnance<br>sur les attributions de la présidence et des départements
+
+du 01.05.2025 (état 01.05.2025)
 
 Le Conseil d'Etat du canton du Valais
+
 vu l'article 53 de la Constitution cantonale;
-vu l'article 79 alinéa 2 de la loi sur l'organisation des conseils et des rapports
-entre les pouvoirs du 28 mars 1996 (LOCRP);
+
+vu l'article 79 alinéa 2 de la loi sur l'organisation des conseils et des rapports entre les pouvoirs du 28 mars 1996 (LOCRP);
+
 sur la proposition de la présidence,
-ordonne: 1)
-Art. 1
-L'administration de l'Etat comprend la présidence et les cinq départements
-ci-après:
-1
 
-a)
-b)
-c)
-d)
-e)
+ordonne: [^1]
 
-le Département des finances et de l’énergie (DFE);
-le Département de la santé, des affaires sociales et de la culture
-(DSSC);
-le Département de l'économie et de la formation (DEF);
-le Département de la sécurité, des institutions et du sport (DSIS);
-le Département de la mobilité, du territoire et de l’environnement
-(DMTE).
+###### Art. 1
 
-Art. 2
-1
+<sup>1</sup> L'administration de l'Etat comprend la présidence (PRES) et les cinq départements ci-après:
 
-La présidence comprend:
+- a) le Département des finances et de l’énergie (DFE);
+- b) le Département de la santé, des affaires sociales et de la culture (DSSC);
+- c) le Département de l'économie et de la formation (DEF);
+- d) le Département de la sécurité, des institutions et du sport (DSIS);
+- e) le Département de la mobilité, du territoire et de l’environnement (DMTE).
 
-a)
+###### Art. 2
 
-la Chancellerie d'Etat dont relèvent notamment:
-1.
-planification, coordination et suivi des affaires du Conseil d'Etat,
-2.
-coordination des relations intergouvernementales,
+<sup>1</sup> La présidence (PRES) comprend:
 
-Dans la présente ordonnance, toute désignation de personne, de statut ou de fonction, vise indifféremment l’homme ou la femme.
-* Tableaux des modifications à la fin du document
-1)
+- a) la Chancellerie d'Etat dont relèvent notamment:
+  -  planification, coordination et suivi des affaires du Conseil d'Etat,
+  -  conduite stratégique et controlling gouvernemental,
+  -  relations avec le Service parlementaire,
+  -  affaires fédérales et intercantonales,
+  -  recours, contrôle législatif, publication des actes législatifs,
+  -  traduction,
+  -  protocole du Conseil d'Etat,
+  -  information,
+  -  logistique, accueil;
+- b) l'Inspection des finances.
 
-1
+###### Art. 3
 
-172.010
-3.
-4.
-5.
-6.
-7.
-8.
-9.
-10.
-11.
+<sup>1</sup> Le département assure, pour les services qui lui sont rattachés, la direction administrative, la planification, l'assistance juridique, la législation, l'information, la coordination, la gestion administrative et le controlling départemental.
 
-b)
+<sup>2</sup> Un ou plusieurs délégué/s peuvent assister le département pour des missions particulières.
 
-recours, contrôle législatif et traduction,
-protocole du Conseil d'Etat,
-sécurité des agents publics,
-relations avec le Service parlementaire,
-publication des actes législatifs,
-information,
-affaires fédérales et intercantonales,
-coordination des objets gouvernementaux,
-analyse prospective en vue de l’identification des défis, enjeux et
-opportunités à moyen et long termes,
-12. controlling gouvernemental,
-13. distribution du courrier;
-l'Inspection des finances.
+###### Art. 4
 
-Art. 3
-Le département assure, pour les services qui lui sont rattachés, la direction
-administrative, la planification, l'assistance juridique, la législation, l'information, la coordination, la gestion administrative et le controlling départemental.
-1
+<sup>1</sup> Les attributions des départements sont notamment les suivantes:
 
-Un ou plusieurs délégué/s peuvent assister le département pour des missions particulières.
-2
+- a) Département des finances et de l’énergie (DFE):
+  -  planification et gestion financières de l'Etat,
+  -  contributions publiques,
+  -  gestion de la politique du personnel et de l'organisation,
+  -  énergie,
+  -  informatique,
+  -  construction, entretien et gérance d'immeubles,
+  -  protection du patrimoine bâti;
+- b) Département de la santé, des affaires sociales et de la culture (DSSC):
+  -  santé publique,
+  -  laboratoire cantonal,
+  -  affaires vétérinaires,
+  -  promotion et encouragement des activités culturelles,
+  -  Médiathèque Valais, archives, musées,
+  -  fouilles et recherches archéologiques,
+  -  action sociale,
+  -  protection des travailleurs et relations du travail,
+  -  poursuites et faillites,
+  -  promotion de l’égalité et de la famille,
+  -  Caisse de compensation et Office cantonal AI;
+- c) Département de l’économie et de la formation (DEF):
+  -  développement économique,
+  -  tourisme, industrie, commerce, travail,
+  -  agriculture,
+  -  enseignement obligatoire,
+  -  formation professionnelle,
+  -  enseignement secondaire du deuxième degré,
+  -  formation tertiaire et universitaire,
+  -  recherche et transfert de technologie,
+  -  aide à la jeunesse,
+  -  éducation physique à l’école,
+  -  orientation scolaire et professionnelle,
+  -  bourses d’études et prêts d’honneur,
+  -  conduite du dossier EPFL et campus,
+  -  Caisse publique de chômage,
+  -  chasse, pêche et faune;
+- d) Département de la sécurité, des institutions et du sport (DSIS):
+  -  police cantonale,
+  -  affaires militaires,
+  -  police du feu, protection civile et protection de la population,
+  -  relations avec la justice et le Ministère public,
+  -  exécution des peines et mesures et établissements pénitentiaires,
+  -  état civil, police des étrangers et intégration,
+  -  circulation routière et navigation,
+  -  affaires intérieures,
+  -  finances communales,
+  -  institutions,
+  -  encouragement du sport,
+  -  géoinformation,
+  -  registre foncier et vente aux étrangers,
+  -  administration numérique;
+- e) Département de la mobilité, du territoire et de l’environnement (DMTE):
+  -  construction et entretien des routes,
+  -  entretien des cours d'eau,
+  -  achèvement et entretien de l’autoroute,
+  -  domaine du droit public des constructions,
+  -  transports publics,
+  -  nature, forêts et paysage,
+  -  protection de l'environnement,
+  -  construction du Rhône,
+  -  développement territorial,
+  -  dangers naturels,
+  -  mobilité professionnelle et de loisir.
 
-Art. 4
-1
+RCV RO/AGS 2025-061
 
-Les attributions des départements sont notamment les suivantes:
+# Tableau des modifications par date de décision
 
-a)
+| Adoption | Entrée en vigueur | Elément | Modification | Source publication |
+|---|---|---|---|---|
+| 01.05.2025 | 01.05.2025 | Acte législatif | première version | RO/AGS 2025-061 |
 
-2
+# Tableau des modifications par disposition
 
-Département des finances et de l’énergie (DFE):
-1.
-planification et gestion financières de l'Etat,
-2.
-contributions publiques,
-3.
-gestion de la politique du personnel et de l'organisation,
-4.
-énergie,
-5.
-informatique,
-6.
-administration numérique,
-7.
-affaires extérieures,
-8.
-construction, entretien et gérance d'immeubles,
-9.
-protection du patrimoine bâti;
+| Elément | Adoption | Entrée en vigueur | Modification | Source publication |
+|---|---|---|---|---|
+| Acte législatif | 01.05.2025 | 01.05.2025 | première version | RO/AGS 2025-061 |
 
-172.010
-b)
-
-c)
-
-d)
-
-Département de la santé, des affaires sociales et de la culture (DSSC):
-1.
-santé publique,
-2.
-laboratoire cantonal,
-3.
-affaires vétérinaires,
-4.
-promotion et encouragement des activités culturelles,
-5.
-Médiathèque Valais, archives, musées,
-6.
-fouilles et recherches archéologiques,
-7.
-action sociale,
-8.
-protection des travailleurs et relations du travail,
-9.
-poursuites et faillites,
-10. promotion de l’égalité et de la famille,
-11. Caisse de compensation et Office cantonal AI;
-Département de l’économie et de la formation (DEF):
-1.
-développement économique,
-2.
-tourisme, industrie, commerce, travail,
-3.
-agriculture,
-4.
-enseignement obligatoire,
-5.
-formation professionnelle,
-6.
-enseignement secondaire du deuxième degré,
-7.
-formation tertiaire et universitaire,
-8.
-recherche et transfert de technologie,
-9.
-aide à la jeunesse,
-10. éducation physique à l’école,
-11. orientation scolaire et professionnelle,
-12. bourses d’études et prêts d’honneur,
-13. conduite du dossier EPFL et campus,
-14. Caisse publique de chômage;
-Département de la sécurité, des institutions et du sport (DSIS):
-1.
-police cantonale,
-2.
-affaires militaires,
-3.
-police du feu, protection civile et protection de la population,
-4.
-relations avec la justice et le Ministère public,
-5.
-exécution des peines et mesures et établissements pénitentiaires,
-3
-
-172.010
-
-e)
-
-4
-
-6.
-état civil, police des étrangers et intégration,
-7.
-circulation routière et navigation,
-8.
-affaires intérieures,
-9.
-finances communales,
-10. institutions,
-11. encouragement du sport,
-12. chasse, pêche et faune,
-13. géoinformation,
-14. registre foncier et vente aux étrangers;
-Département de la mobilité, du territoire et de l’environnement
-(DMTE):
-1.
-construction et entretien des routes,
-2.
-entretien des cours d'eau,
-3.
-achèvement et entretien de l’autoroute,
-4.
-domaine du droit public des constructions,
-5.
-transports publics,
-6.
-nature, forêts et paysage,
-7.
-protection de l'environnement,
-8.
-construction du Rhône,
-9.
-développement territorial,
-10. dangers naturels,
-11. mobilité professionnelle et de loisir.
-
-172.010
-
-Tableau des modifications par date de décision
-Adoption
-01.05.2021
-
-Entrée en vigueur
-01.05.2021
-
-Elément
-Acte législatif
-
-Modification
-première version
-
-Source publication
-RO/AGS 2021-098
-
-5
-
-172.010
-
-Tableau des modifications par disposition
-Elément
-Acte législatif
-
-6
-
-Adoption
-01.05.2021
-
-Entrée en vigueur
-01.05.2021
-
-Modification
-première version
-
-Source publication
-RO/AGS 2021-098
+[^1]: Dans la présente ordonnance, toute désignation de personne, de statut ou de fonction, vise indifféremment l’homme ou la femme.
