@@ -4,8 +4,8 @@ sr: "414.110.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/16"
 title: "Ordonnance du 19 novembre 2003 sur le domaine des écoles polytechniques fédérales (Ordonnance sur le domaine des EPF)"
 lang: "fr"
-version: "2017-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/16/20170501/fr/xml/fedlex-data-admin-ch-eli-cc-2004-16-20170501-fr-xml-5.xml"
+version: "2025-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/16/20250501/fr/xml/fedlex-data-admin-ch-eli-cc-2004-16-20250501-fr-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance<br>sur le domaine des écoles polytechniques fédérales
 
 (Ordonnance sur le domaine des EPF)
 
-du 19 novembre 2003 (État le 1<sup>er</sup> mai 2017)
+du 19 novembre 2003 (État le 1<sup>er</sup> mai 2025)
 
 Le Conseil fédéral suisse,
 
@@ -23,11 +23,9 @@ vu l’art. 39, al. 2, de la loi du 4 octobre 1991 sur les EPF[^1],
 
 arrête:
 
-# Section 1 Domaine des EPF
+# Section 1 Dispositions générales[^2]
 
-###### Art. 1
-
-(art. 1 loi sur les EPF)
+###### Art. 1 Domaine des EPF[^3] (art. 1 loi sur les EPF)
 
 Le domaine des EPF comprend:
 
@@ -48,6 +46,10 @@ Le domaine des EPF comprend:
   l’organe de recours indépendant:
   - [tab] la Commission de recours interne des EPF.
 
+###### Art. 1a[^4] Tâches confiées par le Conseil fédéral au domaine des EPF
+
+Les tâches confiées par le Conseil fédéral au domaine des EPF sont énumérées dans l’annexe 1.
+
 # Section 2 Conseil des EPF
 
 ###### Art. 2 Membres du Conseil des EPF (art. 24, al. 1 et 2, loi sur les EPF)
@@ -58,37 +60,37 @@ Le domaine des EPF comprend:
 
 <sup>3</sup> Le Conseil fédéral fixe la rémunération de base ainsi que les indemnités journalières et le remboursement des frais lors de la nomination.
 
-<sup>4</sup> Demeurent réservées les dispositions particulières applicables au président du domaine des EPF, aux présidents des écoles et au directeur d’établissement de recherche siégeant au Conseil des EPF.
+<sup>4</sup> Demeurent réservées les dispositions particulières applicables au président du Conseil des EPF, aux présidents des écoles et au directeur d’établissement de recherche siégeant au Conseil des EPF.[^5]
 
-###### Art. 2a[^2] Obligation de signaler les intérêts (art. 24c loi sur les EPF)
+###### Art. 2a[^6] Obligation de signaler les intérêts (art. 24c loi sur les EPF)
 
-<sup>1</sup> Lors du signalement des intérêts, les activités mentionnées à l’art. 8*f*, al. 1, de l’ordonnance du 25 novembre 1998 sur l’organisation du gouvernement et de l’administration[^3] doivent être indiquées.
+<sup>1</sup> Lors du signalement des intérêts, les activités mentionnées à l’art. 8*f*, al. 1, de l’ordonnance du 25 novembre 1998 sur l’organisation du gouvernement et de l’administration[^7] doivent être indiquées.
 
-<sup>2</sup> Le secret professionnel au sens du code pénal[^4] est réservé.
+<sup>2</sup> Le secret professionnel au sens du code pénal[^8] est réservé.
 
 <sup>3</sup> Si un membre du Conseil des EPF omet de signaler ses intérêts lors de sa nomination ou de communiquer des modifications survenues au cours de son mandat et qu’il ne s’exécute pas alors que le Département fédéral de l’économie, de la formation et de la recherche (DEFR) le lui a demandé, il existe un juste motif de révocation au sens de l’art. 24, al. 4, de la loi sur les EPF.
 
 ###### Art. 3 Président (art. 17, al. 1, loi sur les EPF)
 
-<sup>1</sup> La naissance et la fin des rapports de travail du président du Conseil des EPF sont régies par l’art. 14, al. 2 et 3, de la loi du 24 mars 2000 sur le personnel de la Confédération (LPers)[^5].[^6]
+<sup>1</sup> La naissance et la fin des rapports de travail du président du Conseil des EPF sont régies par l’art. 14, al. 2 et 3, de la loi du 24 mars 2000 sur le personnel de la Confédération (LPers)[^9].[^10]
 
-<sup>2</sup> Les rapports de travail du président prennent fin à l’âge limite fixé à l’art. 21 de la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants (LAVS)[^7]. Exceptionnellement, le Conseil fédéral peut prolonger les rapports de travail au-delà de l’âge ordinaire de la retraite, d’entente avec le président.
+<sup>2</sup> Les rapports de travail du président prennent fin à l’âge limite fixé à l’art. 21 de la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants (LAVS)[^11]. Exceptionnellement, le Conseil fédéral peut prolonger les rapports de travail au-delà de l’âge ordinaire de la retraite, d’entente avec le président.
 
-<sup>3</sup> La rémunération se base sur la classe de salaire du secrétaire d’Etat du Secrétariat d’Etat à la formation, à la recherche et à l’innovation (SEFRI).[^8]
+<sup>3</sup> La rémunération se base sur la classe de salaire du secrétaire d’Etat du Secrétariat d’Etat à la formation, à la recherche et à l’innovation (SEFRI).[^12]
 
-<sup>4</sup> Le chef du Département fédéral des finances (DFF) procède à l’évaluation. Cette dernière est soumise à l’approbation de la Délégation des finances des Chambres fédérales (DélFin).[^9]
+<sup>4</sup> Le chef du Département fédéral des finances (DFF) procède à l’évaluation. Cette dernière est soumise à l’approbation de la Délégation des finances des Chambres fédérales (DélFin).[^13]
 
-<sup>5</sup> Au surplus, les dispositions de l’ordonnance du 15 mars 2001 sur le personnel du domaine des EPF[^10] s’appliquent par analogie.
+<sup>5</sup> Au surplus, les dispositions de l’ordonnance du 15 mars 2001 sur le personnel du domaine des EPF[^14] s’appliquent par analogie.
 
 ###### Art. 4 Planification, pilotage et controlling stratégique (art. 25, al. 1, let. a et c, loi sur les EPF)
 
 <sup>1</sup> Le Conseil des EPF assume la planification, la gouvernance et le contrôle au niveau stratégique (controlling stratégique).
 
-<sup>2</sup> Le controlling stratégique se réfère notamment aux objectifs stratégiques[^11] et aux contrats d’objectifs.
+<sup>2</sup> Le controlling stratégique se réfère notamment aux objectifs stratégiques[^15] et aux contrats d’objectifs.
 
 ###### Art. 5 Propositions
 
-Le Conseil des EPF soumet au DEFR ses propositions à l’intention du Conseil fédéral, en particulier en ce qui concerne:[^12]
+Le Conseil des EPF soumet au DEFR ses propositions à l’intention du Conseil fédéral, en particulier en ce qui concerne:[^16]
 
 - a. la planification de la Confédération pour le domaine des EPF;
 - b. le budget et les comptes;
@@ -96,19 +98,19 @@ Le Conseil des EPF soumet au DEFR ses propositions à l’intention du Conseil f
 - d. la nomination, le licenciement et la mise à la retraite des présidents des écoles et des directeurs des établissements de recherche;
 - e. la création et la suppression d’établissements de recherche.
 
-###### Art. 6 Auditions[^13]
+###### Art. 6 Auditions[^17]
 
 Avant de prendre des décisions sur des affaires mentionnées à l’art. 5, let. a, c et e, le Conseil des EPF prend connaissance de l’avis des EPF et des établissements de recherche, des groupements de personnes qui relèvent des EPF ainsi que des assemblées d’école.
 
 # Section 3 Direction des écoles et des établissements de recherche
 
-###### Art. 7[^14] Rapports de travail des présidents des écoles et des directeurs des établissements de recherche (art. 17, al. 1, loi sur les EPF)
+###### Art. 7[^18] Rapports de travail des présidents des écoles et des directeurs des établissements de recherche (art. 17, al. 1, loi sur les EPF)
 
 <sup>1</sup> Le Conseil fédéral fixe la date de l’entrée en fonction dans sa décision de nomination.
 
-<sup>2</sup> La naissance et la fin des rapports de travail des présidents des écoles et des directeurs des établissements de recherche sont régies par l’art. 14, al. 2 et 3, LPers[^15]; sont réservées les dispositions de l’art. 28, al. 2, de la loi du 4 octobre 1991 sur les EPF.
+<sup>2</sup> La naissance et la fin des rapports de travail des présidents des écoles et des directeurs des établissements de recherche sont régies par l’art. 14, al. 2 et 3, LPers[^19]; sont réservées les dispositions de l’art. 28, al. 2, de la loi du 4 octobre 1991 sur les EPF.
 
-<sup>3</sup> Les rapports de travail prennent fin à l’âge limite fixé à l’art. 21 LAVS[^16]. Exceptionnellement, le Conseil fédéral peut prolonger les rapports de travail au-delà de l’âge ordinaire de la retraite, d’entente avec la personne concernée.
+<sup>3</sup> Les rapports de travail prennent fin à l’âge limite fixé à l’art. 21 LAVS[^20]. Exceptionnellement, le Conseil fédéral peut prolonger les rapports de travail au-delà de l’âge ordinaire de la retraite, d’entente avec la personne concernée.
 
 <sup>4</sup>
 
@@ -123,13 +125,13 @@ En cas de résiliation des rapports de travail sans qu’il y ait faute de l’e
 
 <sup>6</sup> Le chef du DFF procède aux évaluations. Ces dernières sont soumises à l’approbation de la DélFin.
 
-<sup>7</sup> Au surplus, les dispositions de l’ordonnance du 15 mars 2001 sur le personnel du domaine des EPF[^17] s’appliquent par analogie.
+<sup>7</sup> Au surplus, les dispositions de l’ordonnance du 15 mars 2001 sur le personnel du domaine des EPF[^21] s’appliquent par analogie.
 
-<sup>8</sup> Dans des cas particuliers dûment motivés, le Conseil fédéral peut procéder à un engagement basé sur le code des obligations[^18].
+<sup>8</sup> Dans des cas particuliers dûment motivés, le Conseil fédéral peut procéder à un engagement basé sur le code des obligations[^22].
 
-###### Art. 7a[^19] Activités accessoires
+###### Art. 7a[^23] Activités accessoires
 
-<sup>1</sup> Les activités accessoires rémunérées exercées par les présidents des écoles et par les directeurs des établissements de recherche sont régies par les dispositions de l’art. 11 de l’ordonnance du 19 décembre 2003 sur les salaires des cadres[^20].
+<sup>1</sup> Les activités accessoires rémunérées exercées par les présidents des écoles et par les directeurs des établissements de recherche sont régies par les dispositions de l’art. 11 de l’ordonnance du 19 décembre 2003 sur les salaires des cadres[^24].
 
 <sup>2</sup>
 
@@ -148,21 +150,21 @@ L’activité accessoire non rémunérée envisagée doit être notifiée au Con
 
 <sup>7</sup> Le Conseil des EPF peut édicter des instructions sur la procédure de notification et le contrôle du respect des dispositions relatives aux activités accessoires.
 
-###### Art. 8[^21] Droit de proposition
+###### Art. 8[^25] Droit de proposition
 
 Les présidents des écoles et les directeurs des établissements de recherche soumettent au Conseil des EPF une proposition en vue de l’engagement des autres membres de la direction de leur école ou de leur établissement de recherche.
 
-###### Art. 9[^22]
+###### Art. 9[^26]
 
 # Section 4 Objectifs stratégiques et réalisation
 
 ###### Art. 10 Préparation des objectifs stratégiques (art. 33 loi sur les EPF)
 
-<sup>1</sup> Les objectifs stratégiques sont préparés par le DEFR[^23]. Le président du Conseil des EPF est associé à la préparation.
+<sup>1</sup> Les objectifs stratégiques sont préparés par le DEFR[^27]. Le président du Conseil des EPF est associé à la préparation.
 
 <sup>2</sup> Le Conseil des EPF prend position sur le projet après avoir consulté les EPF et les établissements de recherche.
 
-###### Art. 11 Modification des objectifs stratégiques (art. 33, al. 4, loi sur les EPF)[^24]
+###### Art. 11 Modification des objectifs stratégiques (art. 33, al. 4, loi sur les EPF)[^28]
 
 <sup>1</sup> Le Conseil des EPF peut proposer au DEFR des modifications des objectifs stratégiques.
 
@@ -170,19 +172,19 @@ Les présidents des écoles et les directeurs des établissements de recherche s
 
 ###### Art. 12 Contrats d’objectifs et allocation des ressources (art. 33a loi sur les EPF)
 
-<sup>1</sup> Le Conseil des EPF passe des contrats d’objectifs avec les EPF et les établissements de recherche sur la base des dispositions des objectifs stratégiques et du plafond des dépenses. Il prend en considération sa planification stratégique ainsi que les plans de développement des EPF et des établissements de recherche.[^25]
+<sup>1</sup> Le Conseil des EPF passe des contrats d’objectifs avec les EPF et les établissements de recherche sur la base des dispositions des objectifs stratégiques et du plafond des dépenses. Il prend en considération sa planification stratégique ainsi que les plans de développement des EPF et des établissements de recherche.[^29]
 
-<sup>2</sup> …[^26]
+<sup>2</sup> …[^30]
 
 <sup>3</sup> Le Conseil des EPF réserve, avant d’allouer les ressources, les fonds nécessaires à sa propre administration, au fonctionnement de la Commission de recours interne ainsi qu’un montant pour des financements incitatifs et d’aide au démarrage.
 
-<sup>4</sup> L’allocation des ressources annuelles dépend des crédits budgétaires autorisés.[^27]
+<sup>4</sup> L’allocation des ressources annuelles dépend des crédits budgétaires autorisés.[^31]
 
 <sup>5</sup> En cas de changement notable des conditions, les contrats d’objectifs et l’allocation des ressources sont adaptés aux nouvelles circonstances.
 
-###### Art. 13[^28]
+###### Art. 13[^32]
 
-###### Art. 14[^29] Évaluation intermédiaire de la réalisation du mandat
+###### Art. 14[^33] Évaluation intermédiaire de la réalisation du mandat
 
 <sup>1</sup> Le DEFR procède à une évaluation intermédiaire générale de la réalisation du mandat au milieu de la période de prestations. Il se fonde sur des évaluations et les rapports de gestion du Conseil des EPF ainsi que sur les rapports de celui-ci relatifs au degré de réalisation des objectifs stratégiques pour le domaine des EPF; il charge en outre un groupe international d’experts indépendants de procéder à une évaluation.
 
@@ -190,21 +192,65 @@ Les présidents des écoles et les directeurs des établissements de recherche s
 
 # Section 5 …
 
-###### Art. 15 à 19[^30]
+###### Art. 15 à 19[^34]
 
-###### Art. 19a[^31]
+###### Art. 19a[^35]
+
+# Section 5a[^36] Médias sociaux
+
+###### Art. 19b Utilisation des médias sociaux
+
+Le Conseil des EPF, les EPF et les établissements de recherche peuvent proposer des informations dans les médias sociaux et y gérer des profils à cet effet si les conditions suivantes sont remplies:
+
+- a. les contenus de leurs profils sont accessibles à toutes les personnes résidant en Suisse;
+- b. ils peuvent rendre leurs profils et leurs contenus inaccessibles à tout moment.
+
+###### Art. 19c Gestion de profils interactifs
+
+<sup>1</sup>
+
+Le Conseil des EPF, les EPF et les établissements de recherche peuvent gérer des profils interactifs dans les médias sociaux si les conditions suivantes sont remplies:
+
+- a. toutes les personnes résidant en Suisse peuvent y poster des contributions;
+- b. le Conseil des EPF, les EPF et les établissements de recherche peuvent réagir aux contributions des utilisateurs en postant leurs propres contributions;
+- c. le Conseil des EPF, les EPF et les établissements de recherche peuvent effacer ou faire disparaître d’une autre manière les contributions des utilisateurs;
+- d. le Conseil des EPF, les EPF et les établissements de recherche peuvent bloquer des utilisateurs de sorte que ces derniers ne puissent plus poster de contributions.
+
+<sup>2</sup> Ils font en sorte de pouvoir être contactés au moyen de leurs profils.
+
+###### Art. 19d Modération des profils interactifs
+
+<sup>1</sup>
+
+Le Conseil des EPF, les EPF et les établissements de recherche peuvent, sur leurs profils interactifs, faire disparaître des contributions:
+
+- a. qui incitent à commettre un délit ou un crime;
+- b. qui incitent à la haine ou à la violence;
+- c. qui ont des contenus qui, manifestement, portent atteinte à l’honneur, sont menaçants, discriminatoires ou pornographiques, ou représentent des actes de violence;
+- d. qui sont manifestement hors sujet;
+- e. qui sont manifestement contraires à la vérité;
+- f. qui contiennent de la publicité;
+- g. qui semblent avoir été générés automatiquement.
+
+<sup>2</sup> Lorsque les contributions sont extraordinairement nombreuses, ils peuvent les faire disparaître automatiquement pendant un certain temps.
+
+<sup>3</sup> Ils peuvent bloquer un utilisateur en cas d’infractions particulièrement graves ou réitérées. L’utilisateur concerné peut demander des informations sur le motif du blocage et demander la levée du blocage après deux ans.
+
+###### Art. 19e Directives
+
+Le Conseil des EPF, les EPF et les établissements de recherche peuvent établir des directives relatives à leur utilisation des médias sociaux.
 
 # Section 6 Dispositions finales
 
-###### Art. 20 Abrogation et modification du droit en vigueur
+###### Art. 20[^37] Abrogation et modification du droit en vigueur
 
-L’abrogation et la modification du droit en vigueur sont réglées en annexe.
+L’abrogation et la modification du droit en vigueur sont réglées dans l’annexe 2.
 
 ###### Art. 21 Dispositions transitoires
 
 <sup>1</sup> Les biens meubles acquis avant le 1<sup>er</sup> janvier 2000 sont transférés gratuitement au domaine des EPF au 1<sup>er</sup> janvier 2005 et passent au patrimoine des EPF et des établissements de recherche.
 
-<sup>2</sup> Les dispositions promulguées sur la base de l’ordonnance du 6 décembre 1999 sur le domaine des EPF[^32] restent en vigueur jusqu’à leur remplacement par de nouvelles dispositions fondées sur la modification du 21 mars 2003[^33] de la loi sur les EPF ou sur la présente ordonnance.
+<sup>2</sup> Les dispositions promulguées sur la base de l’ordonnance du 6 décembre 1999 sur le domaine des EPF[^38] restent en vigueur jusqu’à leur remplacement par de nouvelles dispositions fondées sur la modification du 21 mars 2003[^39] de la loi sur les EPF ou sur la présente ordonnance.
 
 <sup>3</sup> Les dispositions de la législation sur les finances fédérales s’appliquent subsidiairement jusqu’à l’entrée en vigueur de l’ordonnance sur la comptabilité du conseil des EPF.
 
@@ -212,7 +258,35 @@ L’abrogation et la modification du droit en vigueur sont réglées en annexe.
 
 La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2004.
 
-Annexe
+Annexe 1
+
+(art. 1*a*)
+
+Les tâches confiées par le Conseil fédéral au domaine des EPF comprennent:
+
+- 1 Atlas de la Suisse, EPFZ
+- 2. Center for Security Studies (CSS), EPFZ
+- 3. Centre suisse de calcul scientifique (CSCS/HPCN), EPFZ
+- 4. Service sismologique suisse (SSS), EPFZ
+- 5. Protection des plantes en forêt, FNP
+- 6. Prévisions nationales d’avalanches, FNP
+- 7. Réseau national d’observation des polluants atmosphériques (NABEL), LFEM
+- 8. Organisme d’évaluation technique pour les produits de construction, LFEM
+- 9. Centre Ecotox, IFAEPE et EPFL
+- 10.
+  Tâches découlant de l’ordonnance du 26 avril 2017 sur la radioprotection[^40]:
+  - 10.1 Maintien des compétences en matière de sécurité nucléaire, IPS
+  - 10.2 Collecte, conditionnement et stockage intermédiaire des déchets radioactifs de la médecine, de l’industrie et de la recherche, IPS
+  - 10.3 Piquet radioprotection sur mandat de la Centrale nationale d’alarme (CENAL), IPS
+  - 10.4 Gamma-Ray Laboratory, IFAEPE
+- 11.
+  Tâches découlant de l’ordonnance du 30 novembre 1992 sur les forêts[^41]:
+  - 11.1 Récolte de données et rôle consultatif pour la protection de la forêt, FNP
+  - 11.2 Processus d’évolution à long terme dans les réserves forestières naturelles, FNP
+  - 11.3 Recherches sur les écosystèmes forestiers, FNP
+  - 11.4 Inventaire forestier national (IFN), FNP
+
+Annexe 2
 
 (art. 20)
 
@@ -222,56 +296,64 @@ I
 
 Sont abrogées:
 
-- 1. l’ordonnance du 6 décembre 1999 sur le domaine des écoles polytechniques fédérales[^34];
-- 2. l’ordonnance du 13 janvier 1993 sur les Ecoles polytechniques fédérales[^35];
-- 3. l’ordonnance du 13 janvier 1993 concernant l’Institut fédéral pour l’aménagement, l’épuration et la protection des eaux[^36];
-- 4. l’ordonnance du 13 janvier 1993 concernant l’Institut Paul Scherrer[^37];
-- 5. l’ordonnance du 13 janvier 1993 concernant l’Institut fédéral de recherches sur la forêt, la neige et le paysage[^38];
-- 6. l’ordonnance du 13 janvier 1993 concernant le Laboratoire fédéral d’essai des matériaux et de recherche[^39].
+- 1. l’ordonnance du 6 décembre 1999 sur le domaine des écoles polytechniques fédérales[^42];
+- 2. l’ordonnance du 13 janvier 1993 sur les Ecoles polytechniques fédérales[^43];
+- 3. l’ordonnance du 13 janvier 1993 concernant l’Institut fédéral pour l’aménagement, l’épuration et la protection des eaux[^44];
+- 4. l’ordonnance du 13 janvier 1993 concernant l’Institut Paul Scherrer[^45];
+- 5. l’ordonnance du 13 janvier 1993 concernant l’Institut fédéral de recherches sur la forêt, la neige et le paysage[^46];
+- 6. l’ordonnance du 13 janvier 1993 concernant le Laboratoire fédéral d’essai des matériaux et de recherche[^47].
 
 II
 
 Les ordonnances suivantes sont modifiées comme suit:
 
-…[^40]
+…[^48]
 
 [^1]: RS 414.110
-[^2]: Introduit par le ch. I de l’O du 5 avr. 2017, en vigueur depuis le 1er mai 2017 (RO 2017 2555).
-[^3]: RS 172.010.1
-[^4]: RS 311.0
-[^5]: RS 172.220.1
-[^6]: Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1797).
-[^7]: RS 831.10
-[^8]: Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1797).
-[^9]: Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1797).
-[^10]: RS 172.220.113
-[^11]: Nouvelle expression selon le ch. I de l’O du 5 avr. 2017, en vigueur depuis le 1er mai 2017 (RO 2017 2555). Il a été tenu compte de cette mod. dans tout le texte.
-[^12]: Nouvelle teneur selon le ch. I de l’O du 5 avr. 2017, en vigueur depuis le 1er mai 2017 (RO 2017 2555).
-[^13]: Nouvelle teneur selon le ch. I de l’O du 31 janv. 2007, en vigueur depuis le 1er fév. 2007 (RO 2007 355).
-[^14]: Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1797).
-[^15]: RS 172.220.1
-[^16]: RS 831.10
-[^17]: RS 172.220.113
-[^18]: RS 220
-[^19]: Introduit par le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1797).
-[^20]: RS 172.220.12
-[^21]: Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1797).
-[^22]: Abrogé par le ch. I de l’O du 14 juin 2013, avec effet au 1er juil. 2013 (RO 2013 1797).
-[^23]: La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le texte.
-[^24]: Nouvelle teneur selon le ch. I de l’O du 5 avr. 2017, en vigueur depuis le 1er mai 2017 (RO 2017 2555).
-[^25]: Nouvelle teneur selon le ch. I de l’O du 5 avr. 2017, en vigueur depuis le 1er mai 2017 (RO 2017 2555).
-[^26]: Abrogé par le ch. I de l’O du 5 avr. 2017, avec effet au 1er mai 2017 (RO 2017 2555).
-[^27]: Nouvelle teneur selon le ch. I de l’O du 5 avr. 2017, en vigueur depuis le 1er mai 2017 (RO 2017 2555).
-[^28]: Abrogé par le ch. I de l’O du 5 avr. 2017, avec effet au 1er mai 2017 (RO 2017 2555).
+[^2]: Nouvelle teneur selon le ch. I de l’O du 21 mars 2025, en vigueur depuis le 1er mai 2025 (RO 2025 237).
+[^3]: Introduit par le ch. I de l’O du 21 mars 2025, en vigueur depuis le 1er mai 2025 (RO 2025 237).
+[^4]: Introduit par le ch. I de l’O du 21 mars 2025, en vigueur depuis le 1er mai 2025 (RO 2025 237).
+[^5]: Nouvelle teneur selon le ch. I de l’O du 21 mars 2025, en vigueur depuis le 1er mai 2025 (RO 2025 237).
+[^6]: Introduit par le ch. I de l’O du 5 avr. 2017, en vigueur depuis le 1er mai 2017 (RO 2017 2555).
+[^7]: RS 172.010.1
+[^8]: RS 311.0
+[^9]: RS 172.220.1
+[^10]: Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1797).
+[^11]: RS 831.10
+[^12]: Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1797).
+[^13]: Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1797).
+[^14]: RS 172.220.113
+[^15]: Nouvelle expression selon le ch. I de l’O du 5 avr. 2017, en vigueur depuis le 1er mai 2017 (RO 2017 2555). Il a été tenu compte de cette mod. dans tout le texte.
+[^16]: Nouvelle teneur selon le ch. I de l’O du 5 avr. 2017, en vigueur depuis le 1er mai 2017 (RO 2017 2555).
+[^17]: Nouvelle teneur selon le ch. I de l’O du 31 janv. 2007, en vigueur depuis le 1er fév. 2007 (RO 2007 355).
+[^18]: Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1797).
+[^19]: RS 172.220.1
+[^20]: RS 831.10
+[^21]: RS 172.220.113
+[^22]: RS 220
+[^23]: Introduit par le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1797).
+[^24]: RS 172.220.12
+[^25]: Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1797).
+[^26]: Abrogé par le ch. I de l’O du 14 juin 2013, avec effet au 1er juil. 2013 (RO 2013 1797).
+[^27]: La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le texte.
+[^28]: Nouvelle teneur selon le ch. I de l’O du 5 avr. 2017, en vigueur depuis le 1er mai 2017 (RO 2017 2555).
 [^29]: Nouvelle teneur selon le ch. I de l’O du 5 avr. 2017, en vigueur depuis le 1er mai 2017 (RO 2017 2555).
-[^30]: Abrogés par l’art. 39 ch. 1 de l’O du 5 déc. 2014 sur les finances et la comptabilité du domaine des EPF, avec effet au 1er janv. 2015 (RO 2014 4579).
-[^31]: Introduit par le ch. I de l’O du 31 janv. 2007 (RO 2007 355). Abrogé par l’art. 39 ch. 1 de l’O du 5 déc. 2014 sur les finances et la comptabilité du domaine des EPF, avec effet au 1er janv. 2015 (RO 2014 4579).
-[^32]: [RO 2000 198]
-[^33]: RO 2003 4265
-[^34]: [RO 2000 198, 2001 2197 annexe ch. II 5]
-[^35]: [RO 1993 832, 1995 3852]
-[^36]: [RO 1993 842]
-[^37]: [RO 1993 845 1730, 1996 2129 ch. II]
-[^38]: [RO 1993 849]
-[^39]: [RO 1993 853, 2002 1619]
-[^40]: Les mod. peuvent être consultées au RO 2004 305.
+[^30]: Abrogé par le ch. I de l’O du 5 avr. 2017, avec effet au 1er mai 2017 (RO 2017 2555).
+[^31]: Nouvelle teneur selon le ch. I de l’O du 5 avr. 2017, en vigueur depuis le 1er mai 2017 (RO 2017 2555).
+[^32]: Abrogé par le ch. I de l’O du 5 avr. 2017, avec effet au 1er mai 2017 (RO 2017 2555).
+[^33]: Nouvelle teneur selon le ch. I de l’O du 5 avr. 2017, en vigueur depuis le 1er mai 2017 (RO 2017 2555).
+[^34]: Abrogés par l’art. 39 ch. 1 de l’O du 5 déc. 2014 sur les finances et la comptabilité du domaine des EPF, avec effet au 1er janv. 2015 (RO 2014 4579).
+[^35]: Introduit par le ch. I de l’O du 31 janv. 2007 (RO 2007 355). Abrogé par l’art. 39 ch. 1 de l’O du 5 déc. 2014 sur les finances et la comptabilité du domaine des EPF, avec effet au 1er janv. 2015 (RO 2014 4579).
+[^36]: Introduite par le ch. I de l’O du 21 mars 2025, en vigueur depuis le 1er mai 2025 (RO 2025 237).
+[^37]: Nouvelle teneur selon le ch. I de l’O du 21 mars 2025, en vigueur depuis le 1er mai 2025 (RO 2025 237).
+[^38]: [RO 2000 198]
+[^39]: RO 2003 4265
+[^40]: RS 814.501
+[^41]: RS 921.01
+[^42]: [RO 2000 198, 2001 2197 annexe ch. II 5]
+[^43]: [RO 1993 832, 1995 3852]
+[^44]: [RO 1993 842]
+[^45]: [RO 1993 845 1730, 1996 2129 ch. II]
+[^46]: [RO 1993 849]
+[^47]: [RO 1993 853, 2002 1619]
+[^48]: Les mod. peuvent être consultées au RO 2004 305.

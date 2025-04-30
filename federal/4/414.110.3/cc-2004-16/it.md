@@ -4,8 +4,8 @@ sr: "414.110.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/16"
 title: "Ordinanza del 19 novembre 2003 sul settore dei politecnici federali (Ordinanza sul settore dei PF)"
 lang: "it"
-version: "2017-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/16/20170501/it/xml/fedlex-data-admin-ch-eli-cc-2004-16-20170501-it-xml-5.xml"
+version: "2025-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/16/20250501/it/xml/fedlex-data-admin-ch-eli-cc-2004-16-20250501-it-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza<br>sul settore dei politecnici federali
 
 (Ordinanza sul settore dei PF)
 
-del 19 novembre 2003 (Stato 1° maggio 2017)
+del 19 novembre 2003 (Stato 1° maggio 2025)
 
 Il Consiglio federale svizzero,
 
@@ -23,9 +23,9 @@ visto l’articolo 39 capoverso 2 della legge del 4 ottobre 1991[^1] sui PF,
 
 ordina:
 
-# Sezione 1: Settore dei PF
+# Sezione 1: Disposizioni generali[^2]
 
-###### Art. 1
+###### Art. 1 Settore dei PF[^3]
 
 (art. 1 legge sui PF)
 
@@ -48,6 +48,10 @@ Il settore dei politecnici federali (settore dei PF) è formato:
   dall’organo di ricorso indipendente:
   - [tab] la Commissione di ricorso dei PF.
 
+###### Art. 1a[^4] Compiti affidati dal Consiglio federale al settore dei PF
+
+I compiti affidati dal Consiglio federale al settore dei PF sono elencati nell’allegato 1.
+
 # Sezione 2: Consiglio dei PF
 
 ###### Art. 2 Membri del Consiglio dei PF (art. 24 cpv. 1 e 2 legge sui PF)
@@ -58,37 +62,37 @@ Il settore dei politecnici federali (settore dei PF) è formato:
 
 <sup>3</sup> Al momento della nomina, il Consiglio federale stabilisce la retribuzione di base, l’indennità giornaliera e il rimborso delle spese.
 
-<sup>4</sup> Sono fatte salve le prescrizioni speciali per il presidente del settore dei PF, i presidenti delle scuole e i direttori degli istituti di ricerca membri del Consiglio dei PF.
+<sup>4</sup> Sono fatte salve le prescrizioni speciali per il presidente del Consiglio dei PF, i presidenti delle scuole e i direttori degli istituti di ricerca membri del Consiglio dei PF.[^5]
 
-###### Art. 2a[^2] Indicazione delle relazioni d’interesse (art. 24c legge sui PF)
+###### Art. 2a[^6] Indicazione delle relazioni d’interesse (art. 24c legge sui PF)
 
-<sup>1</sup> Sono oggetto dell’indicazione delle relazioni d’interesse le attività di cui all’articolo 8*f* capoverso 1 dell’ordinanza del 25 novembre 1998[^3] sull’organizzazione del Governo e dell’Amministrazione.
+<sup>1</sup> Sono oggetto dell’indicazione delle relazioni d’interesse le attività di cui all’articolo 8*f* capoverso 1 dell’ordinanza del 25 novembre 1998[^7] sull’organizzazione del Governo e dell’Amministrazione.
 
-<sup>2</sup> È fatto salvo il segreto professionale ai sensi del Codice penale svizzero[^4].
+<sup>2</sup> È fatto salvo il segreto professionale ai sensi del Codice penale svizzero[^8].
 
 <sup>3</sup> Se in occasione della nomina il membro del Consiglio dei PF ha omesso di indicare tutte le sue relazioni d’interesse oppure ha omesso di comunicarne la modifica durante il suo mandato nonostante la richiesta in tal senso del Dipartimento federale dell’economia, della formazione e della ricerca (DEFR) sussiste un motivo grave secondo l’articolo 24 capoverso 4 della legge sui PF, e il membro può essere revocato.
 
 ###### Art. 3 Presidente (art. 17 cpv. 1 legge sui PF)
 
-<sup>1</sup> La costituzione e la fine del rapporto di lavoro del presidente del Consiglio dei PF sono rette dall’articolo 14 capoversi 2 e 3 della legge del 24 marzo 2000[^5] sul personale federale (LPers).[^6]
+<sup>1</sup> La costituzione e la fine del rapporto di lavoro del presidente del Consiglio dei PF sono rette dall’articolo 14 capoversi 2 e 3 della legge del 24 marzo 2000[^9] sul personale federale (LPers).[^10]
 
-<sup>2</sup> Il rapporto di lavoro del presidente termina con il raggiungimento dei limiti d’età stabiliti nell’articolo 21 della legge federale del 20 dicembre 1946[^7] su l’assicurazione per la vecchiaia e per i superstiti (LAVS). In casi eccezionali il Consiglio federale può, con il consenso del presidente, prolungare il rapporto di lavoro.
+<sup>2</sup> Il rapporto di lavoro del presidente termina con il raggiungimento dei limiti d’età stabiliti nell’articolo 21 della legge federale del 20 dicembre 1946[^11] su l’assicurazione per la vecchiaia e per i superstiti (LAVS). In casi eccezionali il Consiglio federale può, con il consenso del presidente, prolungare il rapporto di lavoro.
 
-<sup>3</sup> Lo stipendio è calcolato in base alla classificazione del segretario di Stato della Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI).[^8]
+<sup>3</sup> Lo stipendio è calcolato in base alla classificazione del segretario di Stato della Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI).[^12]
 
-<sup>4</sup> La valutazione è effettuata dal capo del Dipartimento federale delle finanze (DFF) e deve essere approvata dalla Delegazione delle finanze delle Camere federali (DelFin).[^9]
+<sup>4</sup> La valutazione è effettuata dal capo del Dipartimento federale delle finanze (DFF) e deve essere approvata dalla Delegazione delle finanze delle Camere federali (DelFin).[^13]
 
-<sup>5</sup> Per il resto si applicano per analogia le prescrizioni dell’ordinanza del 15 marzo 2001[^10] sul personale del settore dei PF.
+<sup>5</sup> Per il resto si applicano per analogia le prescrizioni dell’ordinanza del 15 marzo 2001[^14] sul personale del settore dei PF.
 
 ###### Art. 4 Pianificazione, gestione e supervisione strategica (art. 25 cpv. 1 lett. a e c legge sui PF)
 
 <sup>1</sup> Al Consiglio dei PF competono la pianificazione, la gestione e la supervisione a livello strategico (supervisione strategica).
 
-<sup>2</sup> La supervisione strategica riguarda in particolare gli obiettivi strategici[^11] e gli accordi sugli obiettivi.
+<sup>2</sup> La supervisione strategica riguarda in particolare gli obiettivi strategici[^15] e gli accordi sugli obiettivi.
 
 ###### Art. 5 Proposte
 
-Il Consiglio dei PF presenta proposte al DEFR, a destinazione del Consiglio federale, segnatamente in merito:[^12]
+Il Consiglio dei PF presenta proposte al DEFR, a destinazione del Consiglio federale, segnatamente in merito:[^16]
 
 - a. alla pianificazione della Confederazione, per quanto interessi il settore dei PF;
 - b. il preventivo e il consuntivo;
@@ -96,19 +100,19 @@ Il Consiglio dei PF presenta proposte al DEFR, a destinazione del Consiglio fede
 - d. la nomina, il licenziamento e le dimissioni dei presidenti delle scuole e dei direttori degli istituti di ricerca;
 - e. la creazione e la soppressione di istituti di ricerca.
 
-###### Art. 6 Indagini conoscitive[^13]
+###### Art. 6 Indagini conoscitive[^17]
 
 Prima di decidere sugli affari di cui all’articolo 5 lettere a, c ed e, il Consiglio dei PF consulta i PF e gli istituti di ricerca interessati, i gruppi di membri dei PF e le assemblee universitarie.
 
 # Sezione 3: Direttori delle scuole e degli istituti di ricerca
 
-###### Art. 7[^14] Rapporto di lavoro dei presidenti delle scuole e dei direttori degli istituti di ricerca (art. 17 cpv. 1 legge sui PF)
+###### Art. 7[^18] Rapporto di lavoro dei presidenti delle scuole e dei direttori degli istituti di ricerca (art. 17 cpv. 1 legge sui PF)
 
 <sup>1</sup> Nella decisione di nomina, il Consiglio federale fissa la data di entrata in funzione.
 
-<sup>2</sup> La costituzione e la fine del rapporto di lavoro dei presidenti delle scuole e dei direttori degli istituti di ricerca sono rette dall’articolo 14 capoversi 2 e 3 LPers[^15]; è fatto salvo l’articolo 28 capoverso 2 della legge del 4 ottobre 1991 sui PF.
+<sup>2</sup> La costituzione e la fine del rapporto di lavoro dei presidenti delle scuole e dei direttori degli istituti di ricerca sono rette dall’articolo 14 capoversi 2 e 3 LPers[^19]; è fatto salvo l’articolo 28 capoverso 2 della legge del 4 ottobre 1991 sui PF.
 
-<sup>3</sup> Il rapporto di lavoro termina con il raggiungimento dei limiti d’età stabiliti nell’articolo 21 LAVS[^16]. In casi eccezionali il Consiglio federale può prolungare il rapporto di lavoro d’intesa con la persona interessata.
+<sup>3</sup> Il rapporto di lavoro termina con il raggiungimento dei limiti d’età stabiliti nell’articolo 21 LAVS[^20]. In casi eccezionali il Consiglio federale può prolungare il rapporto di lavoro d’intesa con la persona interessata.
 
 <sup>4</sup>
 
@@ -123,13 +127,13 @@ In caso di risoluzione senza colpa o di cessazione consensuale del rapporto di l
 
 <sup>6</sup> Le valutazioni sono effettuate dal capo del DFF e devono essere approvate dalla DelFin.
 
-<sup>7</sup> Per il resto, si applicano per analogia le prescrizioni dell’ordinanza del 15 marzo 2001[^17] sul personale del settore dei politecnici federali.
+<sup>7</sup> Per il resto, si applicano per analogia le prescrizioni dell’ordinanza del 15 marzo 2001[^21] sul personale del settore dei politecnici federali.
 
-<sup>8</sup> In casi motivati, il Consiglio federale può assoggettare il rapporto di lavoro al Codice delle obbligazioni[^18].
+<sup>8</sup> In casi motivati, il Consiglio federale può assoggettare il rapporto di lavoro al Codice delle obbligazioni[^22].
 
-###### Art. 7a[^19] Occupazioni accessorie
+###### Art. 7a[^23] Occupazioni accessorie
 
-<sup>1</sup> L’esercizio di occupazioni accessorie remunerate da parte dei presidenti delle scuole e dei direttori degli istituti di ricerca è retto dall’articolo 11 dell’ordinanza del 19 dicembre 2003[^20] sulla retribuzione dei quadri.
+<sup>1</sup> L’esercizio di occupazioni accessorie remunerate da parte dei presidenti delle scuole e dei direttori degli istituti di ricerca è retto dall’articolo 11 dell’ordinanza del 19 dicembre 2003[^24] sulla retribuzione dei quadri.
 
 <sup>2</sup>
 
@@ -148,21 +152,21 @@ L’intenzione di esercitare occupazioni accessorie a titolo gratuito deve esser
 
 <sup>7</sup> Il Consiglio dei PF può emanare direttive sulla procedura di notifica e sul controllo del rispetto delle disposizioni relative alle occupazioni accessorie.
 
-###### Art. 8[^21] Diritto di presentare proposte
+###### Art. 8[^25] Diritto di presentare proposte
 
 I presidenti delle scuole e i direttori degli istituti di ricerca sottopongono al Consiglio dei PF proposte per l’assunzione degli altri membri delle direzioni delle loro scuole o delle loro direzioni.
 
-###### Art. 9[^22]
+###### Art. 9[^26]
 
 # Sezione 4: Obiettivi strategici e attuazione
 
 ###### Art. 10 Preparazione degli obiettivi strategici (art. 33 legge sui PF)
 
-<sup>1</sup> Il DEFR[^23] elabora gli obiettivi strategici. Il presidente del Consiglio dei PF viene coinvolto nella preparazione degli obiettivi strategici.
+<sup>1</sup> Il DEFR[^27] elabora gli obiettivi strategici. Il presidente del Consiglio dei PF viene coinvolto nella preparazione degli obiettivi strategici.
 
 <sup>2</sup> Dopo aver consultato i PF e gli istituti di ricerca, il Consiglio dei PF esprime il suo parere sul progetto di mandato di prestazione.
 
-###### Art. 11 Modifica degli obiettivi strategici (art. 33 cpv. 4 legge sui PF)[^24]
+###### Art. 11 Modifica degli obiettivi strategici (art. 33 cpv. 4 legge sui PF)[^28]
 
 <sup>1</sup> Il Consiglio dei PF può proporre al DEFR modifiche degli obiettivi strategici.
 
@@ -170,19 +174,19 @@ I presidenti delle scuole e i direttori degli istituti di ricerca sottopongono a
 
 ###### Art. 12 Accordi sugli obiettivi e ripartizione dei mezzi finanziari (art. 33a legge sui PF)
 
-<sup>1</sup> Il Consiglio dei PF definisce gli accordi sugli obiettivi con i PF e gli istituti di ricerca sulla base di quanto stabilito negli obiettivi strategici ed entro il limite di spesa. Per la definizione degli accordi, il Consiglio dei PF si fonda sulla sua pianificazione strategica e sui piani di sviluppo dei PF e degli istituti di ricerca.[^25]
+<sup>1</sup> Il Consiglio dei PF definisce gli accordi sugli obiettivi con i PF e gli istituti di ricerca sulla base di quanto stabilito negli obiettivi strategici ed entro il limite di spesa. Per la definizione degli accordi, il Consiglio dei PF si fonda sulla sua pianificazione strategica e sui piani di sviluppo dei PF e degli istituti di ricerca.[^29]
 
-<sup>2</sup> ...[^26]
+<sup>2</sup> ...[^30]
 
 <sup>3</sup> Prima di ripartire i mezzi finanziari tra i PF e gli istituti di ricerca, il Consiglio dei PF destina una parte della somma alla copertura delle proprie spese amministrative e delle spese di gestione della Commissione di ricorso dei PF, nonché al versamento di incentivi finanziari e di finanziamenti iniziali.
 
-<sup>4</sup> I mezzi finanziari ripartiti annualmente devono corrispondere ai crediti a preventivo autorizzati.[^27]
+<sup>4</sup> I mezzi finanziari ripartiti annualmente devono corrispondere ai crediti a preventivo autorizzati.[^31]
 
 <sup>5</sup> In caso di sostanziale cambiamento della situazione, gli accordi sugli obiettivi e la ripartizione dei mezzi finanziari vengono adeguati alle nuove circostanze.
 
-###### Art. 13[^28]
+###### Art. 13[^32]
 
-###### Art. 14[^29] Valutazione intermedia dell’adempimento del mandato
+###### Art. 14[^33] Valutazione intermedia dell’adempimento del mandato
 
 <sup>1</sup> Alla metà del periodo di prestazione, il DEFR effettua una valutazione intermedia globale dell’adempimento del mandato. A tal fine esso si basa sulle valutazioni e sui rapporti di gestione del Consiglio dei PF, nonché sui rapporti di quest’ultimo concernenti il raggiungimento degli obiettivi strategici; inoltre commissiona una valutazione a un gruppo di esperti internazionale e indipendente.
 
@@ -190,21 +194,65 @@ I presidenti delle scuole e i direttori degli istituti di ricerca sottopongono a
 
 # Sezione 5: ...
 
-###### Art. 15 a 19[^30]
+###### Art. 15 a 19[^34]
 
-###### Art. 19a[^31]
+###### Art. 19a[^35]
+
+# Sezione 5a:[^36] Media sociali
+
+###### Art. 19b Uso dei media sociali
+
+Il Consiglio dei PF, i PF e gli istituti di ricerca possono diffondere informazioni attraverso i media sociali e gestire a questo scopo propri profili se:
+
+- a. i contenuti di tali profili sono accessibili a tutte le persone residenti in Svizzera;
+- b. possono rendere inaccessibili in qualsiasi momento i loro profili e i contenuti.
+
+###### Art. 19c Gestione di profili interattivi
+
+<sup>1</sup>
+
+Il Consiglio dei PF, i PF e gli istituti di ricerca possono gestire nei media sociali profili con funzioni interattive se:
+
+- a. tutte le persone residenti in Svizzera possono apportarvi contribuiti;
+- b. il Consiglio dei PF, i PF e gli istituti di ricerca possono reagire con contributi propri ai contributi degli utenti;
+- c. il Consiglio dei PF, i PF e gli istituti di ricerca possono cancellare o sopprimere in altro modo i contributi degli utenti;
+- d. il Consiglio dei PF, i PF e gli istituti di ricerca possono bloccare degli utenti in modo tale che questi ultimi non possano più apportare contributi.
+
+<sup>2</sup> Essi garantiscono la possibilità di essere contattati attraverso i propri profili.
+
+###### Art. 19d Moderazione di profili interattivi
+
+<sup>1</sup>
+
+Il Consiglio dei PF, i PF e gli istituti di ricerca possono, sui loro profili interattivi, sopprimere contributi che:
+
+- a. incitano a commettere delitti o crimini;
+- b. incitano all’odio o alla violenza;
+- c. includono contenuti che, manifestamente, ledono l’onore, hanno carattere minatorio, discriminatorio o pornografico oppure rappresentano atti di cruda violenza;
+- d. sono manifestamente inappropriati;
+- e. sono manifestamente non veritieri;
+- f. contengono pubblicità;
+- g. appaiono generati automaticamente.
+
+<sup>2</sup> Se sono straordinariamente numerosi, i contributi possono essere soppressi automaticamente per un determinato periodo di tempo.
+
+<sup>3</sup> In caso di violazioni particolarmente gravi o reiterate, il Consiglio dei PF, i PF e gli istituti di ricerca possono bloccare un utente. L’utente può chiedere informazioni sul motivo del blocco e chiedere che sia tolto dopo due anni.
+
+###### Art. 19e Direttive
+
+Il Consiglio dei PF, i PF e gli istituti di ricerca possono definire in direttive il loro uso dei media sociali.
 
 # Sezione 6: Disposizioni finali
 
 ###### Art. 20 Abrogazione e modifica del diritto vigente
 
-L’abrogazione e la modifica del diritto vigente sono disciplinate nell’allegato.
+L’abrogazione e la modifica del diritto vigente sono disciplinate nell’allegato 2.[^37]
 
 ###### Art. 21 Disposizioni transitorie
 
 <sup>1</sup> Il 1° gennaio 2005 i beni mobili acquisiti prima del 1° gennaio 2000 saranno trasferiti gratuitamente al settore dei PF e diverranno proprietà dei PF e degli istituti di ricerca.
 
-<sup>2</sup> Le disposizioni emanate in virtù dell’ordinanza del 6 dicembre 1999[^32] sul settore dei PF restano in vigore fintanto che non saranno sostituite da nuove disposizioni emanate in virtù della modifica del 21 marzo 2003[^33] della legge sui PF o della presente ordinanza.
+<sup>2</sup> Le disposizioni emanate in virtù dell’ordinanza del 6 dicembre 1999[^38] sul settore dei PF restano in vigore fintanto che non saranno sostituite da nuove disposizioni emanate in virtù della modifica del 21 marzo 2003[^39] della legge sui PF o della presente ordinanza.
 
 <sup>3</sup> Fino all’entrata in vigore dell’ordinanza del Consiglio dei PF sulla contabilità, si applicano sussidiariamente alla presente ordinanza le disposizioni della legislazione sulle finanze federali.
 
@@ -212,7 +260,35 @@ L’abrogazione e la modifica del diritto vigente sono disciplinate nell’alleg
 
 La presente ordinanza entra in vigore il 1° gennaio 2004.
 
-Allegato
+Allegato 1
+
+(art. 1*a*)
+
+I compiti affidati dal Consiglio federale al settore dei PF comprendono:
+
+- 1. Atlante della Svizzera, PFZ
+- 2. Center for Security Studies (CSS), PFZ
+- 3. Centro svizzero di calcolo scientifico (CSCS/HPCN), PFZ
+- 4. Servizio sismico svizzero (SED), PFZ
+- 5. Protezione fitosanitaria forestale, FNP
+- 6. Bollettino valanghe nazionale, FNP
+- 7. Rete nazionale d’osservazione degli inquinanti atmosferici (NABEL), LPMR
+- 8. Organismo di valutazione tecnica per i prodotti da costruzione, LPMR
+- 9. Centro Ecotox, IFADPA e PFL
+- 10.
+  Compiti iscritti nell’ordinanza del 26 aprile 2017[^40] sulla radioprotezione:
+  - 10.1 Mantenimento delle competenze in materia di sicurezza nucleare, IPS
+  - 10.2 Raccolta, condizionamento e collocamento in un deposito intermedio di sostanze radioattive provenienti da medicina, ricerca e industria, IPS
+  - 10.3 Picchetto di radioprotezione su incarico della Centrale nazionale d’allarme (CENAL), IPS
+  - 10.4 Gamma-Ray Laboratory, IFADPA
+- 11.
+  Compiti iscritti nell’ordinanza del 30 novembre 1992[^41] sulle foreste:
+  - 11.1 Rilevazione di dati e ruolo di consulenza per la protezione delle foreste, FNP
+  - 11.2 Processi di sviluppo a lungo termine nelle riserve forestali naturali, FNP
+  - 11.3 Ricerca in materia di ecosistemi forestali, FNP
+  - 11.4 Inventario forestale nazionale (IFN), FNP
+
+Allegato 2
 
 (art. 20)
 
@@ -222,56 +298,64 @@ I
 
 Le seguenti ordinanze sono abrogate:
 
-- 1. Ordinanza del 6 dicembre 1999[^34] sul settore dei PF,
-- 2. Ordinanza del 13 gennaio 1993[^35] sui PF,
-- 3. Ordinanza del 13 gennaio 1993[^36] sull’IFADPA,
-- 4. Ordinanza IPS del 13 gennaio 1993[^37],
-- 5. Ordinanza del 13 gennaio 1993[^38] sul FNP,
-- 6. Ordinanza del 13 gennaio 1993[^39] sul LPMR.
+- 1. Ordinanza del 6 dicembre 1999[^42] sul settore dei PF,
+- 2. Ordinanza del 13 gennaio 1993[^43] sui PF,
+- 3. Ordinanza del 13 gennaio 1993[^44] sull’IFADPA,
+- 4. Ordinanza IPS del 13 gennaio 1993[^45],
+- 5. Ordinanza del 13 gennaio 1993[^46] sul FNP,
+- 6. Ordinanza del 13 gennaio 1993[^47] sul LPMR.
 
 II
 
 Le ordinanze qui appresso sono modificate come segue:
 
-…[^40]
+…[^48]
 
 [^1]: RU 2004 305 RS 414.110
-[^2]: Introdotto dal n. I dell’O del 5 apr. 2017, in vigore dal 1° mag. 2017 (RU 2017 2555).
-[^3]: RS 172.010.1
-[^4]: RS 311.0
-[^5]: RS 172.220.1
-[^6]: Nuovo testo giusta il n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1797).
-[^7]: RS 831.10
-[^8]: Nuovo testo giusta il n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1797).
-[^9]: Nuovo testo giusta il n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1797).
-[^10]: RS 172.220.113
-[^11]: Nuova espr. giusta il n. I dell’O del 5 apr. 2017, in vigore dal 1° mag. 2017 (RU 2017 2555). Di detta mod. é tenuto conto in tutto il presente testo.
-[^12]: Nuovo testo giusta il n. I dell’O del 5 apr. 2017, in vigore dal 1° mag. 2017 (RU 2017 2555).
-[^13]: Nuovo testo giusta il n. I dell’O del 31 gen. 2007, in vigore dal 1° feb. 2007 (RU 2007 355).
-[^14]: Nuovo testo giusta il n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1797).
-[^15]: RS 172.220.1
-[^16]: RS 831.10
-[^17]: RS 172.220.113
-[^18]: RS 220
-[^19]: Introdotto dal n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1797).
-[^20]: RS 172.220.12
-[^21]: Nuovo testo giusta il n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1797).
-[^22]: Abrogato dal n. I dell’O del 14 giu. 2013, con effetto dal 1° lug. 2013 (RU 2013 1797).
-[^23]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo
-[^24]: Nuovo testo giusta il n. I dell’O del 5 apr. 2017, in vigore dal 1° mag. 2017 (RU 2017 2555).
-[^25]: Nuovo testo giusta il n. I dell’O del 5 apr. 2017, in vigore dal 1° mag. 2017 (RU 2017 2555).
-[^26]: Abrogato dal I dell’O del 5 apr. 2017, con effetto dal 1° mag. 2017 (RU 2017 2555).
-[^27]: Nuovo testo giusta il n. I dell’O del 5 apr. 2017, in vigore dal 1° mag. 2017 (RU 2017 2555).
-[^28]: Abrogato dal I dell’O del 5 apr. 2017, con effetto dal 1° mag. 2017 (RU 2017 2555).
-[^29]: Nuovo testo giusta il n. I dell’O del 5 apr. 2017, in vigore dal 1° mag. 2017 (RU 2017 2555).
-[^30]: Abrogati dall’art. 39 n. 1 dell’O del 5 dic. 2014 sulle finanze e sulla contabilità nel settore dei PF, con effetto dal 1° gen. 2015 (RU 2014 4579).
-[^31]: Introdotto dal n. I dell’O del 31 gen. 2007 (RU 2007 355). Abrogato dall’art. 39 n. 1 dell’O del 5 dic. 2014 sulle finanze e sulla contabilità nel settore dei PF, con effetto dal 1° gen. 2015 (RU 2014 4579).
-[^32]: [RU 2000 198]
-[^33]: RU 2003 4265
-[^34]: [RU 2000 198, 2001 2197 all. n. II 5]
-[^35]: [RU 1993 832, 1995 3852]
-[^36]: [RU 1993 842 1350]
-[^37]: [RU 1993 845 1730, 1996 2129 n. II]
-[^38]: [RU 1993 849]
-[^39]: [RU 1993 853, 2002 1619]
-[^40]: Le mod. possono essere consultate alla RU 2001 1789.
+[^2]: Nuovo testo giusta la cifra I dell’O del 21 mar. 2025, in vigore dal 1° mag. 2025 (RU 2025 237).
+[^3]: Introdotto dalla cifra I dell’O del 21 mar. 2025, in vigore dal 1° mag. 2025 (RU 2025 237).
+[^4]: Introdotto dalla cifra I dell’O del 21 mar. 2025, in vigore dal 1° mag. 2025 (RU 2025 237).
+[^5]: Nuovo testo giusta la cifra I dell’O del 21 mar. 2025, in vigore dal 1° mag. 2025 (RU 2025 237).
+[^6]: Introdotto dalla cifra I dell’O del 5 apr. 2017, in vigore dal 1° mag. 2017 (RU 2017 2555).
+[^7]: RS 172.010.1
+[^8]: RS 311.0
+[^9]: RS 172.220.1
+[^10]: Nuovo testo giusta la cifra I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1797).
+[^11]: RS 831.10
+[^12]: Nuovo testo giusta la cifra I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1797).
+[^13]: Nuovo testo giusta la cifra I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1797).
+[^14]: RS 172.220.113
+[^15]: Nuova espr. giusta la cifra I dell’O del 5 apr. 2017, in vigore dal 1° mag. 2017 (RU 2017 2555). Di detta mod. é tenuto conto in tutto il presente testo.
+[^16]: Nuovo testo giusta la cifra I dell’O del 5 apr. 2017, in vigore dal 1° mag. 2017 (RU 2017 2555).
+[^17]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2007, in vigore dal 1° feb. 2007 (RU 2007 355).
+[^18]: Nuovo testo giusta la cifra I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1797).
+[^19]: RS 172.220.1
+[^20]: RS 831.10
+[^21]: RS 172.220.113
+[^22]: RS 220
+[^23]: Introdotto dalla cifra I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1797).
+[^24]: RS 172.220.12
+[^25]: Nuovo testo giusta la cifra I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1797).
+[^26]: Abrogato dalla cifra I dell’O del 14 giu. 2013, con effetto dal 1° lug. 2013 (RU 2013 1797).
+[^27]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo
+[^28]: Nuovo testo giusta la cifra I dell’O del 5 apr. 2017, in vigore dal 1° mag. 2017 (RU 2017 2555).
+[^29]: Nuovo testo giusta la cifra I dell’O del 5 apr. 2017, in vigore dal 1° mag. 2017 (RU 2017 2555).
+[^30]: Abrogato dalla cifra I dell’O del 5 apr. 2017, con effetto dal 1° mag. 2017 (RU 2017 2555).
+[^31]: Nuovo testo giusta la cifra I dell’O del 5 apr. 2017, in vigore dal 1° mag. 2017 (RU 2017 2555).
+[^32]: Abrogato dalla cifra I dell’O del 5 apr. 2017, con effetto dal 1° mag. 2017 (RU 2017 2555).
+[^33]: Nuovo testo giusta la cifra I dell’O del 5 apr. 2017, in vigore dal 1° mag. 2017 (RU 2017 2555).
+[^34]: Abrogati dall’art. 39 n. 1 dell’O del 5 dic. 2014 sulle finanze e sulla contabilità nel settore dei PF, con effetto dal 1° gen. 2015 (RU 2014 4579).
+[^35]: Introdotto dalla cifra I dell’O del 31 gen. 2007 (RU 2007 355). Abrogato dall’art. 39 n. 1 dell’O del 5 dic. 2014 sulle finanze e sulla contabilità nel settore dei PF, con effetto dal 1° gen. 2015 (RU 2014 4579).
+[^36]: Introdotta dalla cifra I dell’O del 21 mar. 2025, in vigore dal 1° mag. 2025 (RU 2025 237).
+[^37]: Nuovo testo giusta la cifra I dell’O del 21 mar. 2025, in vigore dal 1° mag. 2025 (RU 2025 237).
+[^38]: [RU 2000 198]
+[^39]: RU 2003 4265
+[^40]: RS 814.501
+[^41]: RS 921.01
+[^42]: [RU 2000 198, 2001 2197 all. cifra II n. 5]
+[^43]: [RU 1993 832, 1995 3852]
+[^44]: [RU 1993 842 1350]
+[^45]: [RU 1993 845 1730, 1996 2129 cifra II]
+[^46]: [RU 1993 849]
+[^47]: [RU 1993 853, 2002 1619]
+[^48]: Le mod. possono essere consultate alla RU 2001 1789.
