@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "761.400"
 title: "Loi sur le service cantonal des automobiles et de la navigation"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/182382/fr"
+version: "2025-05-01"
+source: "https://www.lexfind.ch/tolv/252052/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12192"
 format: "pdf"
 ---
@@ -15,11 +15,11 @@ juin
 2008
 
 Loi
-sur le service cantonal des automobiles et de la
-navigation (LSCAN)
+sur le service cantonal des automobiles et de la navigation
+(LSCAN)
 
 Etat au
-1er janvier 2020
+1er mai 2025
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu l’article 5, alinéa 1, lettre b, de la Constitution de la République et Canton de
@@ -32,8 +32,8 @@ Dispositions générales
 Nom et statut
 
 Article premier Sous le nom service cantonal des automobiles et de la
-navigation SCAN (ci-après: le service), il existe un établissement de droit
-public, doté de la personnalité juridique.
+navigation SCAN (ci-après: le service), il existe un établissement de droit public,
+doté de la personnalité juridique.
 
 Haute surveillance
 
@@ -71,9 +71,8 @@ et qu’il gère de manière autonome.
 Responsabilité
 
 Art. 5 La responsabilité des membres du Conseil d’administration et des
-collaborateurs du service est régie par la loi sur la responsabilité des
-collectivités publiques et de leurs agents (loi sur la responsabilité) (LResp), du
-26 juin 19892).
+collaborateurs du service est régie par la loi sur la responsabilité des collectivités
+publiques et de leurs agents (loi sur la responsabilité) (LResp), du 26 juin 19892).
 
 Missions
 
@@ -87,8 +86,9 @@ a) d’exécuter les tâches qui lui sont confiées par la législation sur la c
 routière;
 b) d’exécuter les tâches qui lui sont confiées par la législation sur la navigation
 intérieure;
-c) de percevoir les taxes et redevances auxquelles sont assujettis les
-véhicules et les bateaux.
+c) de percevoir les taxes et redevances auxquelles sont assujettis les véhicules
+et les bateaux.
+
 FO 2008 No 33
 1) RSN 101
 2) RSN 150.10
@@ -113,7 +113,7 @@ Conseil
 d’administration
 a) Composition
 
-Art. 8
+Art. 83)
 
 Le Conseil d’administration se compose de sept membres.
 
@@ -125,12 +125,17 @@ pas en tant que président.
 
 3
 
-Les six autres personnes, dont un membre du personnel, sont nommées par
-le Conseil d’Etat.
+Les six autres personnes, dont un membre du personnel, sont nommées par le
+Conseil d’Etat. La composition du Conseil d’administration est représentative de
+la population, notamment au niveau de l’âge et du genre.
 4
 
 Le Conseil d’administration désigne en son sein son président et son viceprésident. Il désigne également son secrétaire qui ne doit pas nécessairement
 être membre du Conseil.
+A l’exception du chef de département, la durée totale des mandats est limitée
+à douze années consécutives.
+5
+
 b) Attributions
 
 Art. 9 1Le Conseil d’administration est l’organe supérieur du service. Il répond
@@ -155,33 +160,38 @@ le cadre de référence;
 i) adopter le budget et arrêter les comptes et le rapport de gestion;
 j) préaviser les objets de la compétence du Conseil d’Etat qui concernent le
 service.
+
+3)
+
+2
+
+Teneur selon L du 18 février 2025 (FO 2025 N° 10) avec effet au 1er mai 2025
+
+761.400
 c) Réunions
 
-Art. 10 1Le Conseil d’administration se réunit aussi souvent que les affaires
-du service l’exigent, mais au moins deux fois par an.
+Art. 10 1Le Conseil d’administration se réunit aussi souvent que les affaires du
+service l’exigent, mais au moins deux fois par an.
 2
 
 Il est convoqué par son président ou son vice-président. Chaque membre du
 Conseil peut exiger, en indiquant par écrit les motifs, la convocation immédiate
 d’une séance du Conseil d’administration.
-2
-
-761.400
 3
 
-La convocation du Conseil d’administration doit intervenir en principe au
-moins cinq jours ouvrables avant le jour de séance. Le jour, l’heure et le lieu de
-séance ainsi que les objets portés à l’ordre du jour doivent être communiqués
-dans la convocation.
+La convocation du Conseil d’administration doit intervenir en principe au moins
+cinq jours ouvrables avant le jour de séance. Le jour, l’heure et le lieu de séance
+ainsi que les objets portés à l’ordre du jour doivent être communiqués dans la
+convocation.
 d) Décisions
 
 Art. 11 1Le Conseil d’administration est habilité à décider lorsque la majorité
 absolue de ses membres sont présents.
 2
 
-Il prend ses décisions et procède aux nominations à la majorité des voix
-émises. En cas d’égalité des voix, celle du président est prépondérante et, en
-cas de nomination, il est procédé par tirage au sort.
+Il prend ses décisions et procède aux nominations à la majorité des voix émises.
+En cas d’égalité des voix, celle du président est prépondérante et, en cas de
+nomination, il est procédé par tirage au sort.
 3
 
 A la requête du président ou du vice-président, les décisions du Conseil
@@ -193,11 +203,12 @@ Art. 12 1Les délibérations, les décisions et les nominations du Conseil
 d’administration sont consignées dans un procès-verbal.
 2
 
-Il mentionne les membres présents et est signé par le président et le
-secrétaire.
+Il mentionne les membres présents et est signé par le président et le secrétaire.
+
 f) Droit aux
 Art. 13 1Chaque membre du Conseil d’administration a le droit d’obtenir des
-renseignements renseignements sur toutes les affaires du service.
+renseignements
+renseignements sur toutes les affaires du service.
 et à la
 2
 consultation
@@ -231,8 +242,8 @@ Il assure l’application de la législation qui régit le champ d’activité d
 
 3
 
-Il est chargé de la conduite opérationnelle du service et procède à tous les
-actes de gestion courante.
+Il est chargé de la conduite opérationnelle du service et procède à tous les actes
+de gestion courante.
 4
 
 Il nomme les collaborateurs du service et engage le personnel temporaire.
@@ -241,6 +252,9 @@ Il participe aux séances du Conseil d’administration avec voix consultative, 
 moins que ses intérêts personnels ne soient en jeu.
 5
 
+3
+
+761.400
 6
 
 Ses attributions et compétences sont précisées dans un règlement qui est
@@ -253,15 +267,12 @@ a) Désignation
 
 1
 
-3
-
-761.400
 2
 
 L’organe de révision doit satisfaire aux exigences de qualifications applicables
 à l’expert-réviseur agréé, au sens de la loi fédérale sur l'agrément et la
 surveillance des réviseurs (loi sur la surveillance de la révision, LSR), du 16
-décembre 20053).
+décembre 20054).
 3
 
 L’organe de révision est rétribué par le service.
@@ -274,13 +285,8 @@ en toute objectivité.
 
 L’indépendance de l’organe de révision est, en particulier, incompatible avec:
 
-a) l’appartenance
-au
-Conseil
-d’administration,
-d’autres
-fonctions
-décisionnelles au sein du service ou des rapports de travail avec elle;
+a) l’appartenance au Conseil d’administration, d’autres fonctions décisionnelles
+au sein du service ou des rapports de travail avec elle;
 b) une relation étroite entre la personne qui dirige la révision et l’un des
 membres du Conseil d’administration ou une autre personne ayant des
 fonctions décisionnelles;
@@ -293,11 +299,11 @@ marché ou d’un contrat par lequel l’organe de révision acquiert un intér�
 résultat du contrôle.
 3
 
-Les dispositions relatives à l’indépendance s’appliquent à toutes les
-personnes participant à la révision. Si l’organe de révision est une société de
-personnes ou une personne morale, ces dispositions s’appliquent également
-aux membres de l’organe supérieur de direction ou d’administration et aux
-autres personnes qui exercent des fonctions décisionnelles.
+Les dispositions relatives à l’indépendance s’appliquent à toutes les personnes
+participant à la révision. Si l’organe de révision est une société de personnes ou
+une personne morale, ces dispositions s’appliquent également aux membres de
+l’organe supérieur de direction ou d’administration et aux autres personnes qui
+exercent des fonctions décisionnelles.
 c) Attributions
 
 Art. 19 L’organe de révision vérifie:
@@ -308,8 +314,8 @@ b) la qualité du système de contrôle interne.
 d) Rapport de
 révision
 
-Art. 20 1L’organe de révision établit à l’intention du Conseil d’administration
-un rapport détaillé contenant des constatations relatives à l’établissement des
+Art. 20 1L’organe de révision établit à l’intention du Conseil d’administration un
+rapport détaillé contenant des constatations relatives à l’établissement des
 comptes, au système de contrôle interne ainsi qu’à l’exécution et au résultat du
 contrôle.
 2
@@ -317,6 +323,13 @@ contrôle.
 L’organe de révision établit en outre un rapport qui résume le résultat de la
 révision et qui est joint aux comptes annuels.
 
+4)
+
+4
+
+RS 221.302
+
+761.400
 CHAPITRE 3
 Personnel
 Statut
@@ -331,20 +344,13 @@ Les collaborateurs ont un statut de droit public.
 
 Le service peut engager du personnel par contrat de droit privé pour faire face
 à des pointes de travail non récurrentes.
-3)
-
-4
-
-RS 221.302
-
-761.400
 Droit
 complémentaire
 
 Art. 22 Le Conseil d’Etat détermine par arrêté dans quelle mesure les
-dispositions de la loi sur le statut de la fonction publique (LSt), du 28 juin
-19954), et lesquelles de ses dispositions d’exécution, s’appliquent aux
-membres de la direction et du personnel de l’établissement.
+dispositions de la loi sur le statut de la fonction publique (LSt), du 28 juin 19955),
+et lesquelles de ses dispositions d’exécution, s’appliquent aux membres de la
+direction et du personnel de l’établissement.
 
 Commission du
 personnel
@@ -357,8 +363,8 @@ La commission est chargée de représenter le personnel du service auprès de
 la direction. Elle collabore à l’information et à la consultation du personnel.
 3
 
-Le règlement de la commission du personnel est établi par celle-ci et ratifié
-par le Conseil d’administration.
+Le règlement de la commission du personnel est établi par celle-ci et ratifié par
+le Conseil d’administration.
 
 CHAPITRE 4
 Gestion
@@ -396,28 +402,30 @@ période si des circonstances extraordinaires le justifient.
 
 L’Etat veille à ce que les émoluments et les prix des prestations ne dépassent
 pas la moyenne de ceux des services des automobiles cantonaux.
-Le service présente annuellement au Conseil d’Etat, pour être
-soumis au Grand Conseil:
-
 Rapports et
-Art. 26
-contrôle de gestion
-
-1
+Art. 26 1Le service présente annuellement au Conseil d’Etat, pour être soumis
+contrôle de gestion au Grand Conseil:
 
 a) les comptes et le rapport de gestion;
 b) un rapport sur l’exécution du mandat de prestations.
 Le Conseil d’Etat charge une entité indépendante de contrôler périodiquement
-l’exécution du mandat de prestations. Celle-ci consigne ses constatations et
-son opinion dans un rapport transmis au Conseil d’Etat à l’intention du Grand
+l’exécution du mandat de prestations. Celle-ci consigne ses constatations et son
+opinion dans un rapport transmis au Conseil d’Etat à l’intention du Grand
 Conseil.
 2
 
+5)
+
+RSN 152.510
+
+5
+
+761.400
 Relations
 financières avec
 l’Etat
 
-Art. 275)
+Art. 276)
 
 Les engagements du service sont garantis par l’Etat.
 
@@ -426,34 +434,26 @@ Les engagements du service sont garantis par l’Etat.
 2
 
 Le service est exonéré de tout impôt cantonal et communal.
+
+3
+
 Il conserve le produit des prestations fournies aux usagers. Les taxes et
 redevances auxquelles sont assujettis les véhicules et les bateaux sont en
 revanche acquises à l’Etat.
-3
-
-4)
-5)
-
-RSN 152.510
-Teneur selon L du 3 décembre 2019 (FO 2019 N° 51) avec effet au 1er janvier 2020
-
-5
-
-761.400
 4
-
-Le service verse à l’Etat une contribution annuelle dont le montant est fixé
-dans le mandat de prestations. En aucun cas, cette contribution annuelle ne
-peut dépasser 10% du bénéfice net annuel, abstraction faite de tout
-amortissement extraordinaire ou d'amortissement différé, ceci tant et aussi
-longtemps que la moyenne des émoluments et des prix des prestations est
-supérieure à celle des autres services des automobiles cantonaux.
-4bis
+Le service verse à l’Etat une contribution annuelle dont le montant est fixé dans
+le mandat de prestations. En aucun cas, cette contribution annuelle ne peut
+dépasser 10% du bénéfice net annuel, abstraction faite de tout amortissement
+extraordinaire ou d'amortissement différé, ceci tant et aussi longtemps que la
+moyenne des émoluments et des prix des prestations est supérieure à celle des
+autres services des automobiles cantonaux.
 En complément à l’article 27, alinéa 4, l’Etat peut percevoir, après
 consultation du Conseil d’administration, une redevance annuelle de 3%
 maximum sur les capitaux propres de l'entité. Par capitaux propres, on entend
-les réserves (hors réserve liée au retraitement du patrimoine administratif) et
-les excédents du bilan.
+les réserves (hors réserve liée au retraitement du patrimoine administratif) et les
+excédents du bilan.
+4bis
+
 5
 
 Les prestations que le service fournit à l’Etat, notamment la perception des
@@ -463,16 +463,16 @@ coûtant.
 Emoluments et
 prix
 
-Art. 28 1Les émoluments perçus par le service doivent couvrir tous les frais
-des prestations de celui-ci, y compris ceux relatifs aux investissements, à
+Art. 28 1Les émoluments perçus par le service doivent couvrir tous les frais des
+prestations de celui-ci, y compris ceux relatifs aux investissements, à
 l’amortissement des installations et aux activités exercées dans le domaine de
 la sécurité routière.
 2
 
 Le tarif y relatif est adopté par le Conseil d’Etat, sur le préavis du service.
 3
-Les prix des prestations fournies par le service sur une base contractuelle
-sont calculés selon les règles du marché. Ils sont fixés par le service.
+Les prix des prestations fournies par le service sur une base contractuelle sont
+calculés selon les règles du marché. Ils sont fixés par le service.
 Excédents de
 produits ou de
 charges
@@ -490,27 +490,42 @@ transitoires
 a) Collaborateurs
 du service
 
-Art. 30 1Le service reprend, en qualité d’employeur, les rapports de service
-des collaborateurs de l’Etat qui occupent une fonction au sein du service lors
-de l’entrée en vigueur de la présente loi.
+Art. 30 1Le service reprend, en qualité d’employeur, les rapports de service des
+collaborateurs de l’Etat qui occupent une fonction au sein du service lors de
+l’entrée en vigueur de la présente loi.
 Le traitement que ces collaborateurs recevaient de l’Etat leur est garanti.
-L’article 44 LSt n’est pas applicable au transfert de ces rapports de travail.
 
 2
 3
 
+L’article 44 LSt n’est pas applicable au transfert de ces rapports de travail.
+
 b) Droits réels
 
 Art. 31 Lors de l’entrée en vigueur de la présente loi, le service acquiert de
-l’Etat, à la valeur marchande, les biens immobiliers et mobiliers qui sont
-affectés à l’accomplissement de ses tâches.
+l’Etat, à la valeur marchande, les biens immobiliers et mobiliers qui sont affectés
+à l’accomplissement de ses tâches.
 
+6)
+
+6
+
+Teneur selon L du 3 décembre 2019 (FO 2019 N° 51) avec effet au 1 er janvier 2020
+
+761.400
 c) Droits et
 obligations
 
 Art. 32 Le service reprend, à l’entrée en vigueur de la présente loi, tous les
 engagements qui ont été pris par l’Etat pour le compte du service et acquiert
 tous les droits dont l’Etat est titulaire en relation avec les activités du service.
+
+Disposition
+transitoire
+
+Art. 32a7) Durant la période du 1er janvier 2026 au 31 décembre 2029, l’article
+8, alinéa 5, n’est pas applicable aux membres en place lors de l’entrée en
+vigueur de cette disposition.
 
 Promulgation
 
@@ -524,9 +539,6 @@ Le Conseil d’Etat pourvoit, s’il y a lieu, à la promulgation et à l’exé
 présente loi.
 2
 
-6
-
-761.400
 Il fixe la date d’entrée en vigueur.
 
 3
@@ -534,24 +546,26 @@ Il fixe la date d’entrée en vigueur.
 Loi promulguée par le Conseil d'Etat le 22 décembre 2008.
 L'entrée en vigueur est fixée avec effet au 1er janvier 2009.
 
-Modification temporaire selon la loi du 2 décembre 20096)
+Modification temporaire selon la loi du 2 décembre 20098)
 L'application des articles 25, alinéa 4, 27, alinéa 5, et 28, alinéa 1, LSCAN est
 suspendue pour les années 2009 et 2010.
 
-Modification temporaire selon la loi du 2 octobre 20187)
+Modification temporaire selon la loi du 2 octobre 20189)
 Pour les années 2018 et 2019, le Conseil d’État prélève exceptionnellement et
-par voie d’arrêté, dans la réserve générale du service une contribution
-annuelle en remplacement de celle visée à l’article 27, alinéa 4, à hauteur du
-bénéfice opérationnel du service.
+par voie d’arrêté, dans la réserve générale du service une contribution annuelle
+en remplacement de celle visée à l’article 27, alinéa 4, à hauteur du bénéfice
+opérationnel du service.
 1
 
 2
 
 Le prélèvement minimum est fixé à 300'000 francs.
 
-6)
 7)
+8)
+9)
 
+Introduit par L du 18 février 2025 (FO 2025 N° 10) avec effet au 1er mai 2025
 Introduit par L du 2 décembre 2009 (FO 2009 N° 49) avec effet rétroactif au 1 er janvier 2009
 Introduit par L du 2 octobre 2018 (FO 2018 N° 42) avec effet au 1 er décembre 2018
 
