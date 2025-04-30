@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/98"
 title: "Ordinanza del 17 febbraio 2010 sull'organizzazione del Dipartimento federale delle finanze (Org-DFF)"
 short: "Org-DFF"
 lang: "it"
-version: "2024-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/98/20240701/it/xml/fedlex-data-admin-ch-eli-cc-2010-98-20240701-it-xml-2.xml"
+version: "2025-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/98/20250501/it/xml/fedlex-data-admin-ch-eli-cc-2010-98-20250501-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sull’organizzazione del Dipartimento federale <br>delle finanze
 
 (Org-DFF)
 
-del 17 febbraio 2010 (Stato 1° luglio 2024)
+del 17 febbraio 2010 (Stato 1° maggio 2025)
 
 Il Consiglio federale svizzero,
 
@@ -186,7 +186,7 @@ L’AFF adempie i seguenti compiti particolari:
 
 <sup>2</sup> L’AFF organizza la gestione finanziaria, la contabilità e i pagamenti nell’Amministrazione federale. Emana le istruzioni necessarie.
 
-<sup>2bis</sup> Gestisce il sistema di gestione dei dati di base (sistema GDB) e svolge gli altri compiti che le sono assegnati dal capitolo 6 dall’ordinanza del 25 novembre 2020[^33] sulla trasformazione digitale e l’informatica.[^34]
+<sup>2bis</sup> Gestisce il sistema di informazione per la gestione dei dati di base (sistema GDB) e svolge gli altri compiti che le sono assegnati dal capitolo 4 sezione 3 dell’ordinanza del 2 aprile 2025[^33] sulla digitalizzazione.[^34]
 
 <sup>3</sup>
 
@@ -310,8 +310,6 @@ L’UDSC adempie i seguenti compiti particolari:
 ## Sezione 7: Ufficio federale dell’informatica e della telecomunicazione
 
 ###### Art. 16 Obiettivi
-
-<sup>1</sup>
 
 L’Ufficio federale dell’informatica e della telecomunicazione (UFIT) persegue, quale fornitore di prestazioni nel settore dell’informatica e della telecomunicazione, i seguenti obiettivi:
 
@@ -477,53 +475,53 @@ Allegato
 [^4]: RS 956.1
 [^5]: RS 170.32
 [^6]: RS 172.021
-[^7]: Nuovo testo giusta il n. II 5 dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 746).
-[^8]: Nuovo testo giusta il n. II 2 dell’O del 27 ago. 2014, in vigore dal 1° ott. 2014 (RU 2014 2987).
-[^9]: Nuovo testo giusta il n. I dell’O del 17 ago. 2011, in vigore dal 1° set. 2011 (RU 2011 3787).
-[^10]: Introdotta dal n. I dell’O del 17 ago. 2011 (RU 2011 3787). Nuovo testo giusta il n. I dell’O del 16 nov. 2016, in vigore dal 1° ott. 2016 (RU 2016 4149).
+[^7]: Nuovo testo giusta la cifra II n. 5 dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 746).
+[^8]: Nuovo testo giusta la cifra II n. 2 dell’O del 27 ago. 2014, in vigore dal 1° ott. 2014 (RU 2014 2987).
+[^9]: Nuovo testo giusta la cifra I dell’O del 17 ago. 2011, in vigore dal 1° set. 2011 (RU 2011 3787).
+[^10]: Introdotta dalla cifra I dell’O del 17 ago. 2011 (RU 2011 3787). Nuovo testo giusta la cifra I dell’O del 16 nov. 2016, in vigore dal 1° ott. 2016 (RU 2016 4149).
 [^11]: RS 952.02
-[^12]: Nuovo testo giusta il n. I dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4103).
+[^12]: Nuovo testo giusta la cifra I dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4103).
 [^13]: Abrogata dall’all n. 3 dell’O del 25 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 5893).
-[^14]: Introdotta dal n. I dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4103).
+[^14]: Introdotta dalla cifra I dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4103).
 [^15]: RS 950.1
-[^16]: Nuovo testo giusta il n. II 2 dell’O del 27 ago. 2014, in vigore dal 1° ott. 2014 (RU 2014 2987).
+[^16]: Nuovo testo giusta la cifra II n. 2 dell’O del 27 ago. 2014, in vigore dal 1° ott. 2014 (RU 2014 2987).
 [^17]: RS 441.11
-[^18]: Introdotto dal n. I dell’O del 18 feb. 2015 (RU 2015 615). Abrogato dal n. II 5 dell’O del 22 nov. 2023, con effetto dal 1° gen. 2024 (RU 2023 746).
+[^18]: Introdotto dalla cifra I dell’O del 18 feb. 2015 (RU 2015 615). Abrogato dalla cifra II n. 5 dell’O del 22 nov. 2023, con effetto dal 1° gen. 2024 (RU 2023 746).
 [^19]: Introdotto dall’all n. 3 dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5893).
-[^20]: Nuovo testo giusta il n. I dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4103).
-[^21]: Introdotta dal n. I dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4103).
-[^22]: Nuovo testo giusta il n. I dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4103).
-[^23]: Nuovo testo giusta il n. I dell’O del 16 nov. 2016, in vigore dal 1° ott. 2016 (RU 2016 4149).
-[^24]: Nuovo testo giusta il n. I dell’O del 16 nov. 2016, in vigore dal 1° ott. 2016 (RU 2016 4149).
-[^25]: Nuovo testo giusta il n. I dell’O del 12 giu. 2020, in vigore dal 1° gen. 2022 (RU 2020 2741).
-[^26]: Nuovo testo giusta il n. I dell’O del 16 nov. 2016, in vigore dal 1° ott. 2016 (RU 2016 4149).
-[^27]: Nuovo testo giusta il n. I dell’O del 17 ago. 2011, in vigore dal 1° set. 2011 (RU 2011 3787).
-[^28]: Introdotta dal n. I dell’O del 17 ago. 2011 (RU 2011 3787). Nuovo testo giusta il n. I dell’O del 16 nov. 2016, in vigore dal 1° ott. 2016 (RU 2016 4149).
-[^29]: Nuovo testo giusta il n. I dell’O del 17 ago. 2011, in vigore dal 1° set. 2011 (RU 2011 3787).
-[^30]: Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 1° gen. 2016 (RU 2015 2241).
+[^20]: Nuovo testo giusta la cifra I dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4103).
+[^21]: Introdotta dalla cifra I dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4103).
+[^22]: Nuovo testo giusta la cifra I dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4103).
+[^23]: Nuovo testo giusta la cifra I dell’O del 16 nov. 2016, in vigore dal 1° ott. 2016 (RU 2016 4149).
+[^24]: Nuovo testo giusta la cifra I dell’O del 16 nov. 2016, in vigore dal 1° ott. 2016 (RU 2016 4149).
+[^25]: Nuovo testo giusta la cifra I dell’O del 12 giu. 2020, in vigore dal 1° gen. 2022 (RU 2020 2741).
+[^26]: Nuovo testo giusta la cifra I dell’O del 16 nov. 2016, in vigore dal 1° ott. 2016 (RU 2016 4149).
+[^27]: Nuovo testo giusta la cifra I dell’O del 17 ago. 2011, in vigore dal 1° set. 2011 (RU 2011 3787).
+[^28]: Introdotta dalla cifra I dell’O del 17 ago. 2011 (RU 2011 3787). Nuovo testo giusta la cifra I dell’O del 16 nov. 2016, in vigore dal 1° ott. 2016 (RU 2016 4149).
+[^29]: Nuovo testo giusta la cifra I dell’O del 17 ago. 2011, in vigore dal 1° set. 2011 (RU 2011 3787).
+[^30]: Nuovo testo giusta la cifra I dell’O del 1° lug. 2015, in vigore dal 1° gen. 2016 (RU 2015 2241).
 [^31]: Nuovo testo giusta l’all. n. 4 dell’O del 10 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 807).
-[^32]: Introdotta dal n. I dell’O del 1° lug. 2015, in vigore dal 1° gen. 2016 (RU 2015 2241).
-[^33]: RS 172.010.58
-[^34]: Introdotto dall’all n. 3 dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5893).
-[^35]: Nuovo testo giusta il n. I dell’O del 16 nov. 2016, in vigore dal 1° ott. 2016 (RU 2016 4149).
+[^32]: Introdotta dalla cifra I dell’O del 1° lug. 2015, in vigore dal 1° gen. 2016 (RU 2015 2241).
+[^33]: RS 172.019.1
+[^34]: Introdotto dall’all n. 3 dell’O del 25 nov. 2020 (RU 2020 5893). Nuovo testo giusta l’all. 2 cifra II n. 8 dell’O del 2 apr. 2025 sulla digitalizzazione, in vigore dal 1° mag. 2025 (RU 2025 235).
+[^35]: Nuovo testo giusta la cifra I dell’O del 16 nov. 2016, in vigore dal 1° ott. 2016 (RU 2016 4149).
 [^36]: Abrogato dall’all. n. 2 dell’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello contabile e del Nuovo modello di gestione dell’Amministrazione federale), con effetto dal 1° gen. 2016 (RU 2015 4019).
-[^37]: Nuovo testo giusta l’all. n. II 3 dell’O sulle lingue del 4 giu. 2010, in vigore dal 1° lug. 2010 (RU 2010 2653).
-[^38]: Abrogata dal n. II 2 dell’O del 27 ago. 2014, con effetto dal 1° ott. 2014 (RU 2014 2987).
-[^39]: Introdotta dall’all. n. II 3 dell’O sulle lingue del 4 giu. 2010, in vigore dal 1° lug. 2010 (RU 2010 2653).
-[^40]: Introdotta dal n. I dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4103).
+[^37]: Nuovo testo giusta l’all. cifra II n. 3 dell’O sulle lingue del 4 giu. 2010, in vigore dal 1° lug. 2010 (RU 2010 2653).
+[^38]: Abrogata dalla cifra II n. 2 dell’O del 27 ago. 2014, con effetto dal 1° ott. 2014 (RU 2014 2987).
+[^39]: Introdotta dall’all. cifra II n. 3 dell’O sulle lingue del 4 giu. 2010, in vigore dal 1° lug. 2010 (RU 2010 2653).
+[^40]: Introdotta dalla cifra I dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4103).
 [^41]: RS 172.220.111.3
-[^42]: Nuovo testo giusta il n. I dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4103).
-[^43]: Nuovo testo giusta il n. I dell’O del 17 ago. 2011, in vigore dal 1° set. 2011 (RU 2011 3787).
-[^44]: Nuovo testo giusta il n. I dell’O del 17 ago. 2011, in vigore dal 1° set. 2011 (RU 2011 3787).
-[^45]: Nuovo testo giusta il n. I dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4103).
-[^46]: Nuovo testo giusta il n. I dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4103).
+[^42]: Nuovo testo giusta la cifra I dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4103).
+[^43]: Nuovo testo giusta la cifra I dell’O del 17 ago. 2011, in vigore dal 1° set. 2011 (RU 2011 3787).
+[^44]: Nuovo testo giusta la cifra I dell’O del 17 ago. 2011, in vigore dal 1° set. 2011 (RU 2011 3787).
+[^45]: Nuovo testo giusta la cifra I dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4103).
+[^46]: Nuovo testo giusta la cifra I dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4103).
 [^47]: RS 653.1
-[^48]: Introdotta dal n. I dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4103).
+[^48]: Introdotta dalla cifra I dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4103).
 [^49]: RS 784.40
-[^50]: Nuovo testo giusta il n. I dell’O del 12 giu. 2020, in vigore dal 1° gen. 2022 (RU 2020 2741).
-[^51]: Nuova espr. giusta il n. I dell’O del 12 giu. 2020, in vigore dal 1° gen. 2022 (RU 2020 2741). Di detta mod. è tenuto conto in tutto il presente testo.
-[^52]: Nuovo testo giusta il n. I dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4103).
-[^53]: Nuovo testo giusta il n. I dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4103).
+[^50]: Nuovo testo giusta la cifra I dell’O del 12 giu. 2020, in vigore dal 1° gen. 2022 (RU 2020 2741).
+[^51]: Nuova espr. giusta la cifra I dell’O del 12 giu. 2020, in vigore dal 1° gen. 2022 (RU 2020 2741). Di detta mod. è tenuto conto in tutto il presente testo.
+[^52]: Nuovo testo giusta la cifra I dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4103).
+[^53]: Nuovo testo giusta la cifra I dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4103).
 [^54]: Abrogato dall’all. n. 2 dell’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello contabile e del Nuovo modello di gestione dell’Amministrazione federale), con effetto dal 1° gen. 2016 (RU 2015 4019).
 [^55]: Nuovo testo giusta l’all. n. 2 dell’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello contabile e del Nuovo modello di gestione dell’Amministrazione federale), in vigore dal 1° gen. 2016 (RU 2015 4019).
 [^56]: RS 172.010.58
@@ -532,12 +530,12 @@ Allegato
 [^59]: Nuovo testo giusta l’art. 44 cpv. 2 n. 2 dell’O del 1° mag. 2024 concernente l’organizzazione degli appalti pubblici dell’Amministrazione federale, in vigore dal 1° lug. 2024 (RU 2024 224).
 [^60]: Nuovo testo giusta l’art. 44 cpv. 2 n. 2 dell’O del 1° mag. 2024 concernente l’organizzazione degli appalti pubblici dell’Amministrazione federale, in vigore dal 1° lug. 2024 (RU 2024 224).
 [^61]: [RU 2001 100, 2006 4291 IV, 2010 2631 all. n. 4. RU 2014 2887 art. 46]. Vedi ora l’O del 9 dic. 2014 (RS 933.01).
-[^62]: Introdotto dal n. I dell’O del 17 ago. 2011 (RU 2011 3787). Nuovo testo giusta l’all n. 3 dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5893).
-[^63]: Abrogati dall’all. 2 n. II 4 dell’O del 15 set. 2017 sull’acol, con effetto dal 1° gen. 2018 (RU 2017 5161).
+[^62]: Introdotto dalla cifra I dell’O del 17 ago. 2011 (RU 2011 3787). Nuovo testo giusta l’all n. 3 dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5893).
+[^63]: Abrogati dall’all. 2 cifra II n. 4 dell’O del 15 set. 2017 sull’acol, con effetto dal 1° gen. 2018 (RU 2017 5161).
 [^64]: RS 956.1
 [^65]: RS 172.222.1
-[^66]: [RU 2001 267, 2003 1801 art. 19 2122 3687 all. n. II 1, 2007 1409, 2008 2181 n. II 1 5363 all. n. 2]
-[^67]: Introdotto dall’all. 2 n. II 4 dell’O del 15 set. 2017 sull’acol, in vigore dal 1° gen. 2018 (RU 2017 5161).
+[^66]: [RU 2001 267, 2003 1801 art. 19 2122 3687 all. cifra II n. 1, 2007 1409, 2008 2181 cifra II n. 1 5363 all. n. 2]
+[^67]: Introdotto dall’all. 2 cifra II n. 4 dell’O del 15 set. 2017 sull’acol, in vigore dal 1° gen. 2018 (RU 2017 5161).
 [^68]: RU 2017 777
 [^69]: RS 680
 [^70]: Introdotto dall’art. 4 dell’O del 28 set. 2018 concernente la ripartizione del capitale della Regìa federale degli alcool in favore della Confederazione, in vigore dal 1° nov. 2018 (RU 2018 3503).
