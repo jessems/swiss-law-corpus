@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1982/2184_2184_2184"
 title: "Legge federale del 25 giugno 1982 sull'assicurazione obbligatoria contro la disoccupazione e l'indennità per insolvenza (Legge sull'assicurazione contro la disoccupazione, LADI)"
 short: "LADI"
 lang: "it"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/2184_2184_2184/20240101/it/xml/fedlex-data-admin-ch-eli-cc-1982-2184_2184_2184-20240101-it-xml-5.xml"
+version: "2025-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/2184_2184_2184/20250501/it/xml/fedlex-data-admin-ch-eli-cc-1982-2184_2184_2184-20250501-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sull’assicurazione obbligatoria contro<br>la disoccupazione 
 
 (Legge sull’assicurazione contro la disoccupazione, LADI[^1])
 
-del 25 giugno 1982 (Stato 1° gennaio 2024)
+del 25 giugno 1982 (Stato 1° maggio 2025)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -239,7 +239,7 @@ Sono parimente computati:
 - c.[^49] i periodi in cui l’assicurato è vincolato da un rapporto di lavoro, ma, per malattia (art. 3 LPGA[^50]) o infortunio (art. 4 LPGA), non riceve salario e non paga quindi contributi;
 - d.[^51] le interruzioni di lavoro dovute a maternità (art. 5 LPGA), purché prescritte nelle norme sulla protezione del lavoratore o convenute nei contratti collettivi di lavoro.
 
-<sup>2bis</sup> e <sup>2ter</sup>...[^52]
+<sup>2bis e <sup>2ter</sup></sup> ...[^52]
 
 <sup>3</sup> ...[^53]
 
@@ -263,7 +263,7 @@ Sono esonerate dall’adempimento del periodo di contribuzione le persone che, e
 
 <sup>4</sup> ...[^63]
 
-<sup>5</sup> e <sup>5bis</sup> ...[^64]
+<sup>5 e <sup>5bis</sup></sup> ...[^64]
 
 ###### Art. 15 Idoneità al collocamento
 
@@ -388,7 +388,7 @@ Ricevono un’indennità giornaliera pari al 70 per cento del guadagno assicurat
 
 <sup>3</sup> Il Consiglio federale adegua l’aliquota minima di cui al capoverso 2 lettera b di regola ogni due anni all’inizio dell’anno civile, secondo i principi dell’AVS.[^93]
 
-<sup>4</sup> e <sup>5</sup> ...[^94]
+<sup>4 e <sup>5</sup></sup> ...[^94]
 
 ###### Art. 22a[^95] Contributi alle assicurazioni sociali
 
@@ -655,7 +655,7 @@ Il datore di lavoro presenta alla cassa:
 
 ###### Art. 41 Occupazione provvisoria
 
-<sup>1</sup> e <sup>2</sup> ...[^164]
+<sup>1 e <sup>2</sup></sup> ...[^164]
 
 <sup>3</sup> Il lavoratore deve comunicare al datore di lavoro il reddito conseguito, durante il periodo di lavoro ridotto, grazie all’occupazione provvisoria o a un’attività indipendente. Il datore di lavoro ne informa la cassa.
 
@@ -719,7 +719,7 @@ Il calcolo dell’indennità si conforma all’articolo 34.
 
 <sup>1</sup> Il Consiglio federale disciplina la procedura di annuncio.[^175]
 
-<sup>2</sup> e <sup>3</sup> ...[^176]
+<sup>2 e <sup>3</sup></sup> ...[^176]
 
 <sup>4</sup> Il servizio cantonale, se ha dubbi sulla computabilità della perdita di lavoro, procede agli adeguati chiarimenti. Se non considera computabile la perdita di lavoro o se l’annuncio è tardivo, si oppone mediante decisione al pagamento dell’indennità per intemperie. Esso informa, in ogni caso, il datore di lavoro e la cassa da questo designata.
 
@@ -1807,22 +1807,28 @@ Le seguenti casse, fra quelle esistenti all’entrata in vigore della presente l
 
 <sup>2</sup> Se il livello dei debiti del fondo di compensazione alla fine del 2006 o del 2007 raggiunge il 2,5 per cento della somma dei salari soggetti a contribuzione, la riduzione della partecipazione della Confederazione è soppressa.
 
-## Capitolo 4:[^487] Relazione con il diritto europeo
+###### Art. 120b[^487] Partecipazione della Confederazione negli anni 2025–2029
 
-###### Art. 121[^488]
+<sup>1</sup> Negli anni 2025–2029 la partecipazione della Confederazione prevista nell’articolo 90*a* capoverso 1 è ridotta complessivamente di 1,25 miliardi di franchi.
+
+<sup>2</sup> Se alla fine dell’anno il capitale proprio del fondo di compensazione, compreso il capitale di esercizio necessario per la gestione, è inferiore a 2,5 miliardi di franchi, a partire dall’anno seguente la partecipazione della Confederazione non è più ridotta.
+
+## Capitolo 4:[^488] Relazione con il diritto europeo
+
+###### Art. 121[^489]
 
 <sup>1</sup>
 
-Ai cittadini svizzeri o di uno Stato membro dell’Unione europea che sono o sono stati soggetti alla legislazione in materia di sicurezza sociale della Svizzera o di uno o più Stati membri dell’Unione europea, ai rifugiati o agli apolidi residenti in Svizzera o in uno Stato membro dell’Unione europea, nonché ai familiari e ai superstiti di queste persone, in merito alle prestazioni che rientrano nel campo d’applicazione della presente legge, si applicano i seguenti atti normativi nella versione vincolante per la Svizzera dell’allegato II sezione A dell’Accordo del 21 giugno 1999[^489] sulla libera circolazione delle persone:
+Ai cittadini svizzeri o di uno Stato membro dell’Unione europea che sono o sono stati soggetti alla legislazione in materia di sicurezza sociale della Svizzera o di uno o più Stati membri dell’Unione europea, ai rifugiati o agli apolidi residenti in Svizzera o in uno Stato membro dell’Unione europea, nonché ai familiari e ai superstiti di queste persone, in merito alle prestazioni che rientrano nel campo d’applicazione della presente legge, si applicano i seguenti atti normativi nella versione vincolante per la Svizzera dell’allegato II sezione A dell’Accordo del 21 giugno 1999[^490] sulla libera circolazione delle persone:
 
-- a. regolamento (CE) n. 883/2004[^490];
-- b. regolamento (CE) n. 987/2009[^491];
-- c. regolamento (CEE) n. 1408/71[^492];
-- d. regolamento (CEE) n. 574/72[^493].
+- a. regolamento (CE) n. 883/2004[^491];
+- b. regolamento (CE) n. 987/2009[^492];
+- c. regolamento (CEE) n. 1408/71[^493];
+- d. regolamento (CEE) n. 574/72[^494].
 
 <sup>2</sup>
 
-Ai cittadini svizzeri, islandesi, norvegesi o del Principato del Liechtenstein che sono o sono stati soggetti alla legislazione in materia di sicurezza sociale della Svizzera, dell’Islanda, della Norvegia o del Principato del Liechtenstein, agli apolidi o ai rifugiati residenti in Svizzera o nel territorio dell’Islanda, della Norvegia o del Principato del Liechtenstein, nonché ai familiari e ai superstiti di queste persone, in merito alle prestazioni che rientrano nel campo d’applicazione della presente legge, si applicano i seguenti atti normativi nella versione vincolante per la Svizzera dell’allegato K appendice 2 della Convenzione del 4 gennaio 1960[^494] istitutiva dell’Associazione europea di libero scambio (Convenzione AELS):
+Ai cittadini svizzeri, islandesi, norvegesi o del Principato del Liechtenstein che sono o sono stati soggetti alla legislazione in materia di sicurezza sociale della Svizzera, dell’Islanda, della Norvegia o del Principato del Liechtenstein, agli apolidi o ai rifugiati residenti in Svizzera o nel territorio dell’Islanda, della Norvegia o del Principato del Liechtenstein, nonché ai familiari e ai superstiti di queste persone, in merito alle prestazioni che rientrano nel campo d’applicazione della presente legge, si applicano i seguenti atti normativi nella versione vincolante per la Svizzera dell’allegato K appendice 2 della Convenzione del 4 gennaio 1960[^495] istitutiva dell’Associazione europea di libero scambio (Convenzione AELS):
 
 - a. regolamento (CE) n. 883/2004;
 - b. regolamento (CE) n. 987/2009;
@@ -1833,37 +1839,37 @@ Ai cittadini svizzeri, islandesi, norvegesi o del Principato del Liechtenstein c
 
 <sup>4</sup> Nella presente legge le espressioni «Stati membri dell’Unione europea», «Stati membri della Comunità europea», «Stati dell’Unione europea» e «Stati della Comunità europea» designano gli Stati cui si applica l’Accordo sulla libera circolazione delle persone.
 
-## Capitolo 5:[^495] Referendum ed entrata in vigore
+## Capitolo 5:[^496] Referendum ed entrata in vigore
 
-###### Art. 122[^496]
+###### Art. 122[^497]
 
 <sup>1</sup> La presente legge sottostà al referendum facoltativo.
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore:<br>art. 51 a 58 e 109: 1° gennaio 1983[^497]<sup><br></sup>disposizioni rimanenti: 1° gennaio 1984[^498]
+Data dell’entrata in vigore:<br>art. 51 a 58 e 109: 1° gennaio 1983[^498]<sup><br></sup>disposizioni rimanenti: 1° gennaio 1984[^499]
 
-# Disposizione transitoria della modifica del 22 marzo 2002[^499]
+# Disposizione transitoria della modifica del 22 marzo 2002[^500]
 
-# Disposizione transitoria della modifica del 19 marzo 2010 della legge sull’assicurazione contro la disoccupazione[^500]
+# Disposizione transitoria della modifica del 19 marzo 2010 della legge sull’assicurazione contro la disoccupazione[^501]
 
-# Disposizione transitoria della modifica del 21 giugno 2013[^501]
+# Disposizione transitoria della modifica del 21 giugno 2013[^502]
 
 Sino alla fine dell’anno nel quale il capitale proprio del fondo di compensazione, dedotto il capitale di esercizio necessario per la gestione, raggiunge almeno 0,5 miliardi di franchi, è riscosso un contributo dell’1 per cento sulla parte di salario che supera il guadagno massimo assicurato. La competenza del Consiglio federale di riscuotere un contributo massimo dell’1 per cento su tale parte di salario secondo l’articolo 90*c* capoverso 1 è soppressa.
 
-# Disposizione transitoria della modifica del 19 marzo 2021[^502]
+# Disposizione transitoria della modifica del 19 marzo 2021[^503]
 
-[^1]: Nuova abbreviazione giusta il n. I della LF del 5 ott. 1990, in vigore dal 1° gen. 1992 (RU 1991 2125; FF 1989 III 325). Di questa mod. è tenuto conto in tutto il presente testo.
+[^1]: Nuova abbreviazione giusta la cifra I della LF del 5 ott. 1990, in vigore dal 1° gen. 1992 (RU 1991 2125; FF 1989 III 325). Di questa mod. è tenuto conto in tutto il presente testo.
 [^2]: [CS 1 3; RU 1976 2001]. Alle disp. menzionate corrispondono ora gli art. 110 cpv. 1 lett. a e c nonché 114 della Cost. del 18 apr. 1999 (RS 101).
 [^3]: Nuovo testo giusta l’all. n. 2 della LF del 23 giu. 2000, in vigore dal 1° gen. 2001 (RU 2000 2677; FF 1999 4303).
 [^4]: FF 1980 III 469
 [^5]: Introdotto dall’all. n. 16 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
 [^6]: RS 830.1
-[^7]: Nuovo testo giusta il n. I della LF del 21 giu. 2002, in vigore dal 1° gen. 2003 (RU 2002 3475; FF 2002 715).
-[^8]: Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^7]: Nuovo testo giusta la cifra I della LF del 21 giu. 2002, in vigore dal 1° gen. 2003 (RU 2002 3475; FF 2002 715).
+[^8]: Nuovo testo giusta la cifra I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
 [^9]: Originario tit. 1.
 [^10]: Originario art. 1.
-[^11]: Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^11]: Nuovo testo giusta la cifra I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
 [^12]: Nuovo testo giusta l’all. n. 7 della LF del 17 giu. 2011 (Miglioramento dell’esecuzione), in vigore dal 1° gen. 2012 (RU 2011 4745; FF 2011 497).
 [^13]: RS 830.1
 [^14]: RS 831.10
@@ -1874,484 +1880,485 @@ Sino alla fine dell’anno nel quale il capitale proprio del fondo di compensazi
 [^19]: Nuovo testo giusta l’all. n. 9 della LF del 17 dic. 2021 (AVS 21), in vigore dal 1° gen. 2024 (RU 2023 92; FF 2019 5179).
 [^20]: Nuovo testo giusta l’all. n.7 2 della LF del 17 giu. 2011 (Miglioramento dell’esecuzione), in vigore dal 1° gen. 2012 (RU 2011 4745; FF 2011 497).
 [^21]: Introdotta dall’all. n. 7 della LF del 17 giu. 2011 (Miglioramento dell’esecuzione), in vigore dal 1° gen. 2012 (RU 2011 4745; FF 2011 497).
-[^22]: Introdotto dall’all. n. 2 della LF del 23 giu. 2000 (RU 2000 2677; FF 1999 4303). Nuovo testo giusta l’all. n. II 13 della LF del 22 giu. 2007 sullo Stato ospite, in vigore dal 1° gen. 2008 (RU 2007 6637; FF 2006 7359).
+[^22]: Introdotto dall’all. n. 2 della LF del 23 giu. 2000 (RU 2000 2677; FF 1999 4303). Nuovo testo giusta l’all. cifra II n. 13 della LF del 22 giu. 2007 sullo Stato ospite, in vigore dal 1° gen. 2008 (RU 2007 6637; FF 2006 7359).
 [^23]: RS 192.12
-[^24]: Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
-[^25]: Nuovo testo giusta il n. I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
+[^24]: Nuovo testo giusta la cifra I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^25]: Nuovo testo giusta la cifra I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
 [^26]: RS 831.10
-[^27]: Abrogato dal n. I della LF del 22 mar. 2002, con effetto dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
-[^28]: Introdotto dal n. I della LF del 23 giu. 1995 (RU 1996 273; FF 1994 I 312). Abrogato dal n. I della LF del 22 mar. 2002, con effetto dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^27]: Abrogato dalla cifra I della LF del 22 mar. 2002, con effetto dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^28]: Introdotto dalla cifra I della LF del 23 giu. 1995 (RU 1996 273; FF 1994 I 312). Abrogato dal cifra I della LF del 22 mar. 2002, con effetto dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
 [^29]: Nuovo testo giusta l’all. n. 8 della L del 17 giu. 2005 contro il lavoro nero, in vigore dal 1° gen. 2008 (RU 2007 359; FF 2002 3243).
 [^30]: RS 830.1
-[^31]: Nuovo testo giusta il n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1996 273; FF 1994 I 312).
-[^32]: Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
-[^33]: Abrogata dal n. I della LF del 22 mar. 2002, con effetto dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^31]: Nuovo testo giusta la cifra I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1996 273; FF 1994 I 312).
+[^32]: Nuovo testo giusta la cifra I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^33]: Abrogata dalla cifra I della LF del 22 mar. 2002, con effetto dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
 [^34]: Nuovo testo giusta l’all. n. 9 della LF del 17 dic. 2021 (AVS 21), in vigore dal 1° gen. 2024 (RU 2023 92; FF 2019 5179).
 [^35]: RS 831.10
-[^36]: Nuovo testo giusta il n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1996 273; FF 1994 I 312).
-[^37]: Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
-[^38]: Introdotto dal n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
-[^39]: Introdotto dal n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
-[^40]: Introdotto dal n. I della LF del 5 ott. 1990, in vigore dal 1° gen. 1992 (RU 1991 2125; FF 1989 III 325).
-[^41]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° lug. 2021 (RU 2021 338; FF 2019 3659).
-[^42]: Abrogato dal n. I della LF del 22 mar. 2002, con effetto dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
-[^43]: Nuovo testo giusta il n. I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
-[^44]: Introdotto dal n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^36]: Nuovo testo giusta la cifra I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1996 273; FF 1994 I 312).
+[^37]: Nuovo testo giusta la cifra I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^38]: Introdotto dalla cifra I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^39]: Introdotto dalla cifra I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^40]: Introdotto dalla cifra I della LF del 5 ott. 1990, in vigore dal 1° gen. 1992 (RU 1991 2125; FF 1989 III 325).
+[^41]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020, in vigore dal 1° lug. 2021 (RU 2021 338; FF 2019 3659).
+[^42]: Abrogato dalla cifra I della LF del 22 mar. 2002, con effetto dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^43]: Nuovo testo giusta la cifra I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
+[^44]: Introdotto dalla cifra I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
 [^45]: Nuovo testo giusta l’all. n. 16 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
 [^46]: RS 830.1
-[^47]: Nuovo testo del cpv. giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^47]: Nuovo testo del cpv. giusta la cifra I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
 [^48]: Nuovo testo giusta l’all. n. 11 della LF 18 mar. 2016, in vigore dal 1° gen. 2018 (RU 2016 4277, 2017 2297; FF 2014 5939).
 [^49]: Nuovo testo giusta l’all. n. 16 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
 [^50]: RS 830.1
 [^51]: Nuovo testo giusta l’all. n. 16 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
-[^52]: Introdotti dal n. I della LF del 23 giu. 1995 (RU 1996 273; FF 1994 I 312). Abrogati dal n. I della LF del 22 mar. 2002, con effetto dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^52]: Introdotti dalla cifra I della LF del 23 giu. 1995 (RU 1996 273; FF 1994 I 312). Abrogati dal cifra I della LF del 22 mar. 2002, con effetto dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
 [^53]: Abrogato dall’all. n. 9 della LF del 17 dic. 2021 (AVS 21), con effetto dal 1° gen. 2024 (RU 2023 92; FF 2019 5179).
-[^54]: Introdotto dal n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
-[^55]: Introdotto dal n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^54]: Introdotto dalla cifra I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^55]: Introdotto dalla cifra I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
 [^56]: Nuovo testo giusta l’all. n. 40 della LF del 20 giu. 2014 sulla formazione continua, in vigore dal 1° gen. 2017 (RU 2016 689; FF 2013 3085).
 [^57]: RS 830.1
-[^58]: Nuovo testo giusta il n. I dell’O dell’AF del 21 giu. 2002, in vigore dal 1° gen. 2003 (RU 2002 3472; FF 2002 715).
-[^59]: Nuovo testo giusta il n. I dell’O dell’AF del 21 giu. 2002, in vigore dal 1° gen. 2003 (RU 2002 3472; FF 2002 715).
-[^60]: Nuovo testo giusta il n. I 12 della LF dell’8 ott. 1999 concernente l’Acc. tra la Confederazione Svizzera da una parte e la CE ed i suoi Stati membri dall’altra, sulla libera circolazione delle persone, in vigore dal 1° giu. 2002 (RU 2002 701; FF 1999 5092).
+[^58]: Nuovo testo giusta la cifra I dell’O dell’AF del 21 giu. 2002, in vigore dal 1° gen. 2003 (RU 2002 3472; FF 2002 715).
+[^59]: Nuovo testo giusta la cifra I dell’O dell’AF del 21 giu. 2002, in vigore dal 1° gen. 2003 (RU 2002 3472; FF 2002 715).
+[^60]: Nuovo testo giusta la cifra I n. 12 della LF dell’8 ott. 1999 concernente l’Acc. tra la Confederazione Svizzera da una parte e la CE ed i suoi Stati membri dall’altra, sulla libera circolazione delle persone, in vigore dal 1° giu. 2002 (RU 2002 701; FF 1999 5092).
 [^61]: Nuovo testo giusta l’all. n. 2 della LF del 16 dic. 2016 (Regolazione dell’immigrazione e miglioramenti nell’esecuzione degli accordi sulla libera circolazione), in vigore dal 1° lug. 2018 (RU 2018 733; FF 2016 2621).
-[^62]: Nuovo testo giusta il n. I 11 della LF del 14 dic. 2001 relativa alle disposizioni concernenti la libera circolazione delle persone dell’Acc. di emendamento della Conv. istitutiva dell’AELS, in vigore dal 1° giu. 2002 (RU 2002 685; FF 2001 4435).
-[^63]: Abrogato dal n. I della LF del 22 mar. 2002, con effetto dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
-[^64]: Introdotti dal n. I della LF del 23 giu. 1995 (RU 1996 273; FF 1994 I 312). Abrogati dal n. I della LF del 22 mar. 2002, con effetto dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
-[^65]: Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
-[^66]: Introdotto dal n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1996 273; FF 1994 I 312).
-[^67]: Nuovo testo giusta il n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1996 273; FF 1994 I 312).
-[^68]: Introdotto dal n. I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
-[^69]: Nuovo testo giusta il n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1996 273; FF 1994 I 312).
-[^70]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° lug. 2021 (RU 2021 338; FF 2019 3659).
-[^71]: Introdotto dal n. I della LF del 19 giu. 2020, in vigore dal 1° lug. 2021 (RU 2021 338; FF 2019 3659).
-[^72]: Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
-[^73]: Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^62]: Nuovo testo giusta la cifra I n. 11 della LF del 14 dic. 2001 relativa alle disposizioni concernenti la libera circolazione delle persone dell’Acc. di emendamento della Conv. istitutiva dell’AELS, in vigore dal 1° giu. 2002 (RU 2002 685; FF 2001 4435).
+[^63]: Abrogato dalla cifra I della LF del 22 mar. 2002, con effetto dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^64]: Introdotti dalla cifra I della LF del 23 giu. 1995 (RU 1996 273; FF 1994 I 312). Abrogati dal cifra I della LF del 22 mar. 2002, con effetto dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^65]: Nuovo testo giusta la cifra I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^66]: Introdotto dalla cifra I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1996 273; FF 1994 I 312).
+[^67]: Nuovo testo giusta la cifra I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1996 273; FF 1994 I 312).
+[^68]: Introdotto dalla cifra I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
+[^69]: Nuovo testo giusta la cifra I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1996 273; FF 1994 I 312).
+[^70]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020, in vigore dal 1° lug. 2021 (RU 2021 338; FF 2019 3659).
+[^71]: Introdotto dalla cifra I della LF del 19 giu. 2020, in vigore dal 1° lug. 2021 (RU 2021 338; FF 2019 3659).
+[^72]: Nuovo testo giusta la cifra I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^73]: Nuovo testo giusta la cifra I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
 [^74]: Nuovo testo giusta l’all. n. 6 della LF del 16 dic. 2016 (Integrazione), in vigore dal 1° gen. 2019 (RU 2017 6521, 2018 3171; FF 2013 2045, 2016 2471).
-[^75]: Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
-[^76]: Nuovo testo giusta il n. I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
-[^77]: Introdotto dal n. I del DF del 16 dic. 1994 concernente provvedimenti di risanamento nell’ambito dell’assicurazione contro la disoccupazione (RU 1994 3098; FF 1994 V 530). Nuovo testo giusta il n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1996 273; FF 1994 I 312).
-[^78]: Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
-[^79]: Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
-[^80]: Introdotto dal n. I della LF del 23 giu. 1995 (RU 1996 273; FF 1994 I 312). Abrogato dal n. I della LF del 22 mar. 2002, con effetto dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
-[^81]: Introdotto dal n. I 12 della LF dell’8 ott. 1999 concernente l’Acc. tra la Confederazione Svizzera da una parte e la CE ed i suoi Stati membri dall’altra, sulla libera circolazione delle persone, in vigore dal 1° giu. 2002 (RU 2002 701; FF 1999 5092). Abrogato dal n. I della LF del 22 mar. 2002, con effetto dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
-[^82]: Introdotto dal n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
-[^83]: Introdotto dal n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
-[^84]: Introdotto dal n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^75]: Nuovo testo giusta la cifra I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^76]: Nuovo testo giusta la cifra I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
+[^77]: Introdotto dalla cifra I del DF del 16 dic. 1994 concernente provvedimenti di risanamento nell’ambito dell’assicurazione contro la disoccupazione (RU 1994 3098; FF 1994 V 530). Nuovo testo giusta la cifra I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1996 273; FF 1994 I 312).
+[^78]: Nuovo testo giusta la cifra I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^79]: Nuovo testo giusta la cifra I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^80]: Introdotto dalla cifra I della LF del 23 giu. 1995 (RU 1996 273; FF 1994 I 312). Abrogato dal cifra I della LF del 22 mar. 2002, con effetto dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^81]: Introdotto dalla cifra I n. 12 della LF dell’8 ott. 1999 concernente l’Acc. tra la Confederazione Svizzera da una parte e la CE ed i suoi Stati membri dall’altra, sulla libera circolazione delle persone, in vigore dal 1° giu. 2002 (RU 2002 701; FF 1999 5092). Abrogato dal cifra I della LF del 22 mar. 2002, con effetto dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^82]: Introdotto dalla cifra I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^83]: Introdotto dalla cifra I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^84]: Introdotto dalla cifra I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
 [^85]: Nuovo testo giusta l’all. n. 9 della LF del 17 dic. 2021 (AVS 21), in vigore dal 1° gen. 2024 (RU 2023 92; FF 2019 5179).
-[^86]: Abrogato dal n. I della LF del 22 mar. 2002, con effetto dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^86]: Abrogato dalla cifra I della LF del 22 mar. 2002, con effetto dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
 [^87]: Abrogato dall’all. n. 16 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, con effetto dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
 [^88]: Nuovo testo giusta l’all. n. 3 della L del 24 mar. 2006 sugli assegni familiari, in vigore dal 1° gen. 2009 (RU 2008 131; FF 1999 2759, 2000 4167, 2004 6103 6159).
-[^89]: Nuovo testo giusta il n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1996 273; FF 1994 I 312).
-[^90]: Nuovo testo giusta il n. I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
-[^91]: Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
-[^92]: Nuovo testo giusta il n. I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
-[^93]: Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
-[^94]: Abrogati dal n. I della LF del 23 giu. 1995, con effetto dal 1° gen. 1996 (RU 1996 273; FF 1994 I 312).
-[^95]: Introdotto dal n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1996 273; FF 1994 I 312).
+[^89]: Nuovo testo giusta la cifra I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1996 273; FF 1994 I 312).
+[^90]: Nuovo testo giusta la cifra I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
+[^91]: Nuovo testo giusta la cifra I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^92]: Nuovo testo giusta la cifra I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
+[^93]: Nuovo testo giusta la cifra I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^94]: Abrogati dalla cifra I della LF del 23 giu. 1995, con effetto dal 1° gen. 1996 (RU 1996 273; FF 1994 I 312).
+[^95]: Introdotto dalla cifra I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1996 273; FF 1994 I 312).
 [^96]: RS 831.10
-[^97]: Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^97]: Nuovo testo giusta la cifra I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
 [^98]: Nuovo testo giusta l’all. n. 7 della LF del 17 giu. 2011 (Miglioramento dell’esecuzione), in vigore dal 1° gen. 2012 (RU 2011 4745; FF 2011 497).
 [^99]: Entrata in vigore il 1° lug. 1997 (RU 1997 60 II 1).
-[^100]: Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^100]: Nuovo testo giusta la cifra I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
 [^101]: RS 830.1
 [^102]: Nuovo testo del per. giusta l’all. n. 16 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
-[^103]: Nuovo testo giusta il n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1996 273; FF 1994 I 312).
-[^104]: Nuovo testo giusta il n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1996 273; FF 1994 I 312).
-[^105]: Introdotto dal n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
-[^106]: Introdotto dal n. I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
-[^107]: Abrogato dal n. I della LF del 19 mar. 2010, con effetto dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
-[^108]: Introdotto dal n. I della LF del 22 mar. 2002 (RU 2003 1728; FF 2001 1967). Abrogato dal n. I della LF del 19 mar. 2010, con effetto dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
-[^109]: Nuovo testo giusta il n. I della LF del 5 ott. 1990, in vigore dal 1° gen. 1992 (RU 1991 2125; FF 1989 III 325).
-[^110]: Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
-[^111]: Abrogato dal n. I della LF del 22 mar. 2002, con effetto dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
-[^112]: Introdotto dal n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
-[^113]: Nuovo testo giusta il n. I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
-[^114]: Introdotto dal n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1996 273; FF 1994 I 312).
-[^115]: Abrogato dal n. I della LF del 5 ott. 1990, con effetto dal 1° gen. 1992 (RU 1991 2125; FF 1989 III 325).
+[^103]: Nuovo testo giusta la cifra I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1996 273; FF 1994 I 312).
+[^104]: Nuovo testo giusta la cifra I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1996 273; FF 1994 I 312).
+[^105]: Introdotto dalla cifra I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^106]: Introdotto dalla cifra I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
+[^107]: Abrogato dalla cifra I della LF del 19 mar. 2010, con effetto dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
+[^108]: Introdotto dalla cifra I della LF del 22 mar. 2002 (RU 2003 1728; FF 2001 1967). Abrogato dalla cifra I della LF del 19 mar. 2010, con effetto dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
+[^109]: Nuovo testo giusta la cifra I della LF del 5 ott. 1990, in vigore dal 1° gen. 1992 (RU 1991 2125; FF 1989 III 325).
+[^110]: Nuovo testo giusta la cifra I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^111]: Abrogato dalla cifra I della LF del 22 mar. 2002, con effetto dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^112]: Introdotto dalla cifra I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^113]: Nuovo testo giusta la cifra I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
+[^114]: Introdotto dalla cifra I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1996 273; FF 1994 I 312).
+[^115]: Abrogato dalla cifra I della LF del 5 ott. 1990, con effetto dal 1° gen. 1992 (RU 1991 2125; FF 1989 III 325).
 [^116]: Nuovo testo giusta l’all. n. 13 della LF del 16 ott. 1995 sul servizio civile sostitutivo, in vigore dal 1° ott. 1996 (RU 1996 1445; FF 1994 III 1445).
-[^117]: Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
-[^118]: Nuovo testo giusta il n. I della LF del 30 set. 2011, in vigore dal 1° gen. 2012 (RU 2012 495; FF 2011 6469 6477).
-[^119]: Nuovo testo giusta il n. I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
+[^117]: Nuovo testo giusta la cifra I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^118]: Nuovo testo giusta la cifra I della LF del 30 set. 2011, in vigore dal 1° gen. 2012 (RU 2012 495; FF 2011 6469 6477).
+[^119]: Nuovo testo giusta la cifra I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
 [^120]: RS 831.10
 [^121]: Nuovo testo giusta l’all. n. 9 della LF del 17 dic. 2021 (AVS 21), in vigore dal 1° gen. 2024 (RU 2023 92; FF 2019 5179).
-[^122]: Nuovo testo giusta il n. I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
+[^122]: Nuovo testo giusta la cifra I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
 [^123]: Nuovo testo giusta l’all. n. 7 della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
-[^124]: Introdotto dal n. I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
+[^124]: Introdotto dalla cifra I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
 [^125]: RS 830.1
-[^126]: Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
-[^127]: Introdotto dal n. I della LF del 22 mar. 2002 (RU 2003 1728; FF 2001 1967). Abrogato dall’all. n. 5 della LF del 3 ott. 2003, con effetto dal 1° lug. 2005 (RU 2005 1429; FF 2002 6713, 2003 1014 2529).
-[^128]: Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
-[^129]: Nuovo testo giusta il n. I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
-[^130]: Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
-[^131]: Nuovo testo giusta il n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1996 273; FF 1994 I 312).
+[^126]: Nuovo testo giusta la cifra I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^127]: Introdotto dalla cifra I della LF del 22 mar. 2002 (RU 2003 1728; FF 2001 1967). Abrogato dall’all. n. 5 della LF del 3 ott. 2003, con effetto dal 1° lug. 2005 (RU 2005 1429; FF 2002 6713, 2003 1014 2529).
+[^128]: Nuovo testo giusta la cifra I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^129]: Nuovo testo giusta la cifra I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
+[^130]: Nuovo testo giusta la cifra I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^131]: Nuovo testo giusta la cifra I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1996 273; FF 1994 I 312).
 [^132]: RS 281.1
-[^133]: Nuovo testo dei per. 2 e 3 giusta il n. I della LF del 5 ott. 1990, in vigore dal 1° gen. 1992 (RU 1991 2125: FF 1989 III 325).
-[^134]: Nuovo testo giusta il n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1996 273; FF 1994 I 312).
-[^135]: Introdotto dal n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1996 273; FF 1994 I 312).
-[^136]: Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
-[^137]: Introdotta dal n. I della LF del 23 giu. 1995 (RU 1996 273; FF 1994 I 312). Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
-[^138]: Nuovo testo giusta il n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1996 273; FF 1994 I 312).
-[^139]: Nuovo testo del per. giusta il n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1996 273; FF 1994 I 312).
-[^140]: Nuovo testo del per. giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
-[^141]: Introdotto dal n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1996 273; FF 1994 I 312).
-[^142]: Introdotto dal n. I della LF del 23 giu. 1995 (RU 1996 273, 1997 60 II 1; FF 1994 I 312). Abrogato dal n. I della LF del 22 mar. 2002, con effetto dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
-[^143]: Nuovo testo giusta il n. I della LF del 5 ott. 1990, in vigore dal 1° gen. 1992 (RU 1991 2125; FF 1989 III 325).
-[^144]: Introdotto dal n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
-[^145]: Nuovo testo giusta il n. I della LF del 5 ott. 1990, in vigore dal 1° gen. 1992 (RU 1991 2125; FF 1989 III 325).
-[^146]: Nuovo testo giusta il n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1996 273; FF 1994 I 312).
-[^147]: Nuovo testo giusta il n. I della LF del 5 ott. 1990, in vigore dal 1° gen. 1992 (RU 1991 2125; FF 1989 III 325).
+[^133]: Nuovo testo dei per. 2 e 3 giusta la cifra I della LF del 5 ott. 1990, in vigore dal 1° gen. 1992 (RU 1991 2125: FF 1989 III 325).
+[^134]: Nuovo testo giusta la cifra I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1996 273; FF 1994 I 312).
+[^135]: Introdotto dalla cifra I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1996 273; FF 1994 I 312).
+[^136]: Nuovo testo giusta la cifra I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^137]: Introdotta dalla cifra I della LF del 23 giu. 1995 (RU 1996 273; FF 1994 I 312). Nuovo testo giusta la cifra I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^138]: Nuovo testo giusta la cifra I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1996 273; FF 1994 I 312).
+[^139]: Nuovo testo del per. giusta la cifra I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1996 273; FF 1994 I 312).
+[^140]: Nuovo testo del per. giusta la cifra I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^141]: Introdotto dalla cifra I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1996 273; FF 1994 I 312).
+[^142]: Introdotto dalla cifra I della LF del 23 giu. 1995 (RU 1996 273, 1997 60 II 1; FF 1994 I 312). Abrogato dalla cifra I della LF del 22 mar. 2002, con effetto dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^143]: Nuovo testo giusta la cifra I della LF del 5 ott. 1990, in vigore dal 1° gen. 1992 (RU 1991 2125; FF 1989 III 325).
+[^144]: Introdotto dalla cifra I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^145]: Nuovo testo giusta la cifra I della LF del 5 ott. 1990, in vigore dal 1° gen. 1992 (RU 1991 2125; FF 1989 III 325).
+[^146]: Nuovo testo giusta la cifra I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1996 273; FF 1994 I 312).
+[^147]: Nuovo testo giusta la cifra I della LF del 5 ott. 1990, in vigore dal 1° gen. 1992 (RU 1991 2125; FF 1989 III 325).
 [^148]: RS 412.10
-[^149]: Introdotto dal n. I della LF del 29 set. 2023 (Indennità per lavoro ridotto per i formatori), in vigore dal 1° gen. 2024 (RU 2024 38; FF 2023 577).
-[^150]: Introdotto dal n. I della LF del 5 ott. 1990, in vigore dal 1° gen. 1992 (RU 1991 2125; FF 1989 III 325).
-[^151]: Nuovo testo del per. 2 giusta il n. I della LF del 5 ott. 1990, in vigore dal 1° gen. 1992 (RU 1991 2125; FF 1989 III 325).
-[^152]: Nuovo testo giusta il n. I della LF del 5 ott. 1990, in vigore dal 1° gen. 1992 (RU 1991 2125; FF 1989 III 325).
-[^153]: Introdotto dal n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1996 273 294; FF 1994 I 312).
-[^154]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° lug. 2021 (RU 2021 338; FF 2019 3659).
-[^155]: Introdotto dal n. I della LF del 19 giu. 2020, in vigore dal 1° lug. 2021 (RU 2021 338; FF 2019 3659).
-[^156]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° lug. 2021 (RU 2021 338; FF 2019 3659).
-[^157]: Nuovo testo giusta il n. I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
-[^158]: Introdotto dal n. I della LF del 19 giu. 2020, in vigore dal 1° lug. 2021 (RU 2021 338; FF 2019 3659).
-[^159]: Nuovo testo giusta il n. I della LF del 5 ott. 1990, in vigore dal 1° gen. 1992 (RU 1991 2125; FF 1989 III 325).
-[^160]: Nuovo testo giusta il n. I della LF del 5 ott. 1990, in vigore dal 1° gen. 1992 (RU 1991 2125; FF 1989 III 325).
-[^161]: Introdotto dal n. I della LF del 29 set. 2023 (Indennità per lavoro ridotto per i formatori), in vigore dal 1° gen. 2024 (RU 2024 38; FF 2023 577).
-[^162]: Nuovo testo giusta il n. I della LF del 5 ott. 1990, in vigore dal 1° gen. 1992 (RU 1991 2125; FF 1989 III 325).
-[^163]: Abrogato dal n. I della LF del 19 giu. 2020, con effetto dal 1° lug. 2021 (RU 2021 338; FF 2019 3659).
-[^164]: Abrogati dal n. I della LF del 19 giu. 2020, con effetto dal 1° lug. 2021 (RU 2021 338; FF 2019 3659).
-[^165]: Abrogato dal n. I della LF del 19 giu. 2020, con effetto dal 1° lug. 2021 (RU 2021 338; FF 2019 3659).
-[^166]: Nuovo testo giusta il n. I della LF del 5 ott. 1990, in vigore dal 1° gen. 1992 (RU 1991 2125; FF 1989 III 325).
-[^167]: Nuovo testo giusta il n. I della LF del 5 ott. 1990, in vigore dal 1° gen. 1992 (RU 1991 2125; FF 1989 III 325).
-[^168]: Nuovo testo giusta il n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1996 273; FF 1994 I 312).
-[^169]: Nuovo testo giusta il n. I della LF del 5 ott. 1990, in vigore dal 1° gen. 1992 (RU 1991 2125; FF 1989 III 325).
-[^170]: Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
-[^171]: Abrogato dal n. I della LF del 5 ott. 1990, con effetto dal 1° gen. 1992 (RU 1991 2125; FF 1989 III 325).
-[^172]: Introdotto dal n. I della LF del 5 ott. 1990, in vigore dal 1° gen. 1992 (RU 1991 2125; FF 1989 III 325).
-[^173]: Nuovo testo giusta il n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1996 273; FF 1994 I 312).
-[^174]: Introdotto dal n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1996 273; FF 1994 I 312).
-[^175]: Nuovo testo giusta il n. I della LF del 5 ott. 1990, in vigore dal 1° gen. 1992 (RU 1991 2125; FF 1989 III 325).
-[^176]: Abrogati dal n. I della LF del 5 ott. 1990, con effetto dal 1° gen. 1992 (RU 1991 2125; FF 1989 III 325).
-[^177]: Nuovo testo giusta il n. I della LF del 5 ott. 1990, in vigore dal 1° gen. 1992 (RU 1991 2125; FF 1989 III 325).
-[^178]: Abrogato dal n. I della LF del 19 giu. 2020, con effetto dal 1° lug. 2021 (RU 2021 338; FF 2019 3659).
-[^179]: Introdotta dal n. I della LF del 5 ott. 1990, in vigore dal 1° gen. 1992 (RU 1991 2125; FF 1989 III 325).
+[^149]: Introdotto dalla cifra I della LF del 29 set. 2023 (Indennità per lavoro ridotto per i formatori), in vigore dal 1° gen. 2024 (RU 2024 38; FF 2023 577).
+[^150]: Introdotto dalla cifra I della LF del 5 ott. 1990, in vigore dal 1° gen. 1992 (RU 1991 2125; FF 1989 III 325).
+[^151]: Nuovo testo del per. 2 giusta la cifra I della LF del 5 ott. 1990, in vigore dal 1° gen. 1992 (RU 1991 2125; FF 1989 III 325).
+[^152]: Nuovo testo giusta la cifra I della LF del 5 ott. 1990, in vigore dal 1° gen. 1992 (RU 1991 2125; FF 1989 III 325).
+[^153]: Introdotto dalla cifra I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1996 273 294; FF 1994 I 312).
+[^154]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020, in vigore dal 1° lug. 2021 (RU 2021 338; FF 2019 3659).
+[^155]: Introdotto dalla cifra I della LF del 19 giu. 2020, in vigore dal 1° lug. 2021 (RU 2021 338; FF 2019 3659).
+[^156]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020, in vigore dal 1° lug. 2021 (RU 2021 338; FF 2019 3659).
+[^157]: Nuovo testo giusta la cifra I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
+[^158]: Introdotto dalla cifra I della LF del 19 giu. 2020, in vigore dal 1° lug. 2021 (RU 2021 338; FF 2019 3659).
+[^159]: Nuovo testo giusta la cifra I della LF del 5 ott. 1990, in vigore dal 1° gen. 1992 (RU 1991 2125; FF 1989 III 325).
+[^160]: Nuovo testo giusta la cifra I della LF del 5 ott. 1990, in vigore dal 1° gen. 1992 (RU 1991 2125; FF 1989 III 325).
+[^161]: Introdotto dalla cifra I della LF del 29 set. 2023 (Indennità per lavoro ridotto per i formatori), in vigore dal 1° gen. 2024 (RU 2024 38; FF 2023 577).
+[^162]: Nuovo testo giusta la cifra I della LF del 5 ott. 1990, in vigore dal 1° gen. 1992 (RU 1991 2125; FF 1989 III 325).
+[^163]: Abrogato dalla cifra I della LF del 19 giu. 2020, con effetto dal 1° lug. 2021 (RU 2021 338; FF 2019 3659).
+[^164]: Abrogati dalla cifra I della LF del 19 giu. 2020, con effetto dal 1° lug. 2021 (RU 2021 338; FF 2019 3659).
+[^165]: Abrogato dalla cifra I della LF del 19 giu. 2020, con effetto dal 1° lug. 2021 (RU 2021 338; FF 2019 3659).
+[^166]: Nuovo testo giusta la cifra I della LF del 5 ott. 1990, in vigore dal 1° gen. 1992 (RU 1991 2125; FF 1989 III 325).
+[^167]: Nuovo testo giusta la cifra I della LF del 5 ott. 1990, in vigore dal 1° gen. 1992 (RU 1991 2125; FF 1989 III 325).
+[^168]: Nuovo testo giusta la cifra I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1996 273; FF 1994 I 312).
+[^169]: Nuovo testo giusta la cifra I della LF del 5 ott. 1990, in vigore dal 1° gen. 1992 (RU 1991 2125; FF 1989 III 325).
+[^170]: Nuovo testo giusta la cifra I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^171]: Abrogato dalla cifra I della LF del 5 ott. 1990, con effetto dal 1° gen. 1992 (RU 1991 2125; FF 1989 III 325).
+[^172]: Introdotto dalla cifra I della LF del 5 ott. 1990, in vigore dal 1° gen. 1992 (RU 1991 2125; FF 1989 III 325).
+[^173]: Nuovo testo giusta la cifra I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1996 273; FF 1994 I 312).
+[^174]: Introdotto dalla cifra I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1996 273; FF 1994 I 312).
+[^175]: Nuovo testo giusta la cifra I della LF del 5 ott. 1990, in vigore dal 1° gen. 1992 (RU 1991 2125; FF 1989 III 325).
+[^176]: Abrogati dalla cifra I della LF del 5 ott. 1990, con effetto dal 1° gen. 1992 (RU 1991 2125; FF 1989 III 325).
+[^177]: Nuovo testo giusta la cifra I della LF del 5 ott. 1990, in vigore dal 1° gen. 1992 (RU 1991 2125; FF 1989 III 325).
+[^178]: Abrogato dalla cifra I della LF del 19 giu. 2020, con effetto dal 1° lug. 2021 (RU 2021 338; FF 2019 3659).
+[^179]: Introdotta dalla cifra I della LF del 5 ott. 1990, in vigore dal 1° gen. 1992 (RU 1991 2125; FF 1989 III 325).
 [^180]: Originaria lett. b.
-[^181]: Introdotto dal n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1996 273; FF 1994 I 312).
-[^182]: Nuovo testo giusta il n. I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
-[^183]: Introdotto dal n. I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
-[^184]: Introdotto dal n. I della LF del 19 giu. 2020, in vigore dal 1° lug. 2021 (RU 2021 338; FF 2019 3659).
+[^181]: Introdotto dalla cifra I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1996 273; FF 1994 I 312).
+[^182]: Nuovo testo giusta la cifra I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
+[^183]: Introdotto dalla cifra I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
+[^184]: Introdotto dalla cifra I della LF del 19 giu. 2020, in vigore dal 1° lug. 2021 (RU 2021 338; FF 2019 3659).
 [^185]: RS 281.1
 [^186]: RS 830.1
 [^187]: Nuovo testo giusta l’all. n. 16 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
-[^188]: Nuovo testo giusta il n. I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
-[^189]: Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
-[^190]: Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
-[^191]: Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
-[^192]: Introdotto dal n. I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
-[^193]: Introdotto dal n. I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
-[^194]: Introdotto dal n. I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
-[^195]: Introdotto dal n. I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
+[^188]: Nuovo testo giusta la cifra I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
+[^189]: Nuovo testo giusta la cifra I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^190]: Nuovo testo giusta la cifra I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^191]: Nuovo testo giusta la cifra I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^192]: Introdotto dalla cifra I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
+[^193]: Introdotto dalla cifra I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
+[^194]: Introdotto dalla cifra I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
+[^195]: Introdotto dalla cifra I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
 [^196]: Introdotto dall’all. n. 6 della LF del 16 dic. 2016 (Integrazione), in vigore dal 1° gen. 2019 (RU 2017 6521, 2018 3171; FF 2013 2045, 2016 2471).
-[^197]: Introdotto dal n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1996 273; FF 1994 I 312).
-[^198]: Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
-[^199]: Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^197]: Introdotto dalla cifra I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1996 273; FF 1994 I 312).
+[^198]: Nuovo testo giusta la cifra I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^199]: Nuovo testo giusta la cifra I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
 [^200]: Nuovo testo giusta l’all. n. 6 della LF del 16 dic. 2016 (Integrazione), in vigore dal 1° gen. 2019 (RU 2017 6521, 2018 3171; FF 2013 2045, 2016 2471).
 [^201]: Nuovo testo giusta l’all. n. 6 della LF del 16 dic. 2016 (Integrazione), in vigore dal 1° gen. 2019 (RU 2017 6521, 2018 3171; FF 2013 2045, 2016 2471).
-[^202]: Introdotto dal n. I della LF del 23 giu. 1995 (RU 1996 273; FF 1994 I 312). Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
-[^203]: Introdotto dal n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
-[^204]: Introdotto dal n. I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
-[^205]: Nuova espr. giusta il n. I 23 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), in vigore dal 1° gen. 2013 (RU 2012 3655). Di detta mod. è tenuto conto in tutto il presente testo.
-[^206]: Introdotto dal n. I della LF del 22 mar. 2002 (RU 2003 1728; FF 2001 1967). Nuovo testo giusta il n. I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
-[^207]: Introdotta dal n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
-[^208]: Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
-[^209]: Abrogato dal n. I della LF del 19 mar. 2010, con effetto dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
+[^202]: Introdotto dalla cifra I della LF del 23 giu. 1995 (RU 1996 273; FF 1994 I 312). Nuovo testo giusta la cifra I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^203]: Introdotto dalla cifra I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^204]: Introdotto dalla cifra I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
+[^205]: Nuova espr. giusta la cifra I n. 23 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), in vigore dal 1° gen. 2013 (RU 2012 3655). Di detta mod. è tenuto conto in tutto il presente testo.
+[^206]: Introdotto dalla cifra I della LF del 22 mar. 2002 (RU 2003 1728; FF 2001 1967). Nuovo testo giusta la cifra I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
+[^207]: Introdotta dalla cifra I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^208]: Nuovo testo giusta la cifra I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^209]: Abrogato dalla cifra I della LF del 19 mar. 2010, con effetto dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
 [^210]: Nuovo testo giusta l’all. n. 40 della LF del 20 giu. 2014 sulla formazione continua, in vigore dal 1° gen. 2017 (RU 2016 689; FF 2013 3085).
-[^211]: Nuovo testo giusta il n. I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
+[^211]: Nuovo testo giusta la cifra I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
 [^212]: RS 412.10
-[^213]: Nuovo testo giusta il n. I della LF del 29 set. 2023 (Indennità per lavoro ridotto per i formatori), in vigore dal 1° gen. 2024 (RU 2024 38; FF 2023 577).
-[^214]: Abrogati dal n. I della LF del 19 mar. 2010, con effetto dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
-[^215]: Abrogati dal n. I della LF del 22 mar. 2002, con effetto dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
-[^216]: Introdotta dal n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
-[^217]: Nuovo testo giusta il n. I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
-[^218]: Nuovo testo giusta il n. I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
-[^219]: Introdotto dal n. I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
-[^220]: Abrogato dal n. I della LF del 19 mar. 2010, con effetto dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
-[^221]: Introdotta dal n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
-[^222]: Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
-[^223]: Nuovo testo giusta il n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1996 273; FF 1994 I 312).
-[^224]: Abrogata dal n. I della LF del 22 mar. 2002, con effetto dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
-[^225]: Introdotto dal n. I della LF del 23 giu. 1995 (RU 1996 273, 1997 60 II 1; FF 1994 I 312). Abrogato dal n. I della LF del 22 mar. 2002, con effetto dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
-[^226]: Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
-[^227]: Nuovo testo giusta il n. I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
-[^228]: Introdotto dal n. I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
-[^229]: Per. introdotto dal n. I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
-[^230]: Introdotto dal n. I della LF del 5 ott. 1990, in vigore dal 1° gen. 1992 (RU 1991 2125; FF 1989 III 325).
-[^231]: Introdotto dal n. I della LF del 5 ott. 1990, in vigore dal 1° gen. 1992 (RU 1991 2125; FF 1989 III 325).
-[^232]: Introdotto dal n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1996 273; FF 1994 I 312).
-[^233]: Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
-[^234]: Abrogata dal n. I della LF del 22 mar. 2002, con effetto dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^213]: Nuovo testo giusta la cifra I della LF del 29 set. 2023 (Indennità per lavoro ridotto per i formatori), in vigore dal 1° gen. 2024 (RU 2024 38; FF 2023 577).
+[^214]: Abrogati dalla cifra I della LF del 19 mar. 2010, con effetto dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
+[^215]: Abrogati dalla cifra I della LF del 22 mar. 2002, con effetto dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^216]: Introdotta dalla cifra I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^217]: Nuovo testo giusta la cifra I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
+[^218]: Nuovo testo giusta la cifra I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
+[^219]: Introdotto dalla cifra I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
+[^220]: Abrogato dalla cifra I della LF del 19 mar. 2010, con effetto dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
+[^221]: Introdotta dalla cifra I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^222]: Nuovo testo giusta la cifra I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^223]: Nuovo testo giusta la cifra I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1996 273; FF 1994 I 312).
+[^224]: Abrogata dalla cifra I della LF del 22 mar. 2002, con effetto dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^225]: Introdotto dalla cifra I della LF del 23 giu. 1995 (RU 1996 273, 1997 60 II 1; FF 1994 I 312). Abrogato dalla cifra I della LF del 22 mar. 2002, con effetto dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^226]: Nuovo testo giusta la cifra I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^227]: Nuovo testo giusta la cifra I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
+[^228]: Introdotto dalla cifra I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
+[^229]: Per. introdotto dalla cifra I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
+[^230]: Introdotto dalla cifra I della LF del 5 ott. 1990, in vigore dal 1° gen. 1992 (RU 1991 2125; FF 1989 III 325).
+[^231]: Introdotto dalla cifra I della LF del 5 ott. 1990, in vigore dal 1° gen. 1992 (RU 1991 2125; FF 1989 III 325).
+[^232]: Introdotto dalla cifra I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1996 273; FF 1994 I 312).
+[^233]: Nuovo testo giusta la cifra I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^234]: Abrogata dalla cifra I della LF del 22 mar. 2002, con effetto dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
 [^235]: Nuovo testo giusta l’all. n. 6 della LF del 16 dic. 2016 (Integrazione), in vigore dal 1° gen. 2019 (RU 2017 6521, 2018 3171; FF 2013 2045, 2016 2471).
-[^236]: Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^236]: Nuovo testo giusta la cifra I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
 [^237]: Nuovo testo giusta l’all. n. 6 della LF del 16 dic. 2016 (Integrazione), in vigore dal 1° gen. 2019 (RU 2017 6521, 2018 3171; FF 2013 2045, 2016 2471).
-[^238]: Introdotto dal n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
-[^239]: Introdotto dal n. I della LF del 23 giu. 1995 (RU 1996 273; FF 1994 I 312). Abrogato dal n. I della LF del 22 mar. 2002, con effetto dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
-[^240]: Introdotto dal n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1996 273; FF 1994 I 312).
-[^241]: Nuovo testo giusta il n. I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
-[^242]: Nuovo testo giusta il n. I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
-[^243]: Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
-[^244]: Abrogato dal n. I della LF del 22 mar. 2002, con effetto dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
-[^245]: Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
-[^246]: Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
-[^247]: Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
-[^248]: Abrogato dal n. I della LF del 22 mar. 2002, con effetto dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
-[^249]: Introdotto dal n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1996 273; FF 1994 I 312).
-[^250]: Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
-[^251]: Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^238]: Introdotto dalla cifra I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^239]: Introdotto dalla cifra I della LF del 23 giu. 1995 (RU 1996 273; FF 1994 I 312). Abrogato dal cifra I della LF del 22 mar. 2002, con effetto dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^240]: Introdotto dalla cifra I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1996 273; FF 1994 I 312).
+[^241]: Nuovo testo giusta la cifra I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
+[^242]: Nuovo testo giusta la cifra I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
+[^243]: Nuovo testo giusta la cifra I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^244]: Abrogato dalla cifra I della LF del 22 mar. 2002, con effetto dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^245]: Nuovo testo giusta la cifra I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^246]: Nuovo testo giusta la cifra I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^247]: Nuovo testo giusta la cifra I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^248]: Abrogato dalla cifra I della LF del 22 mar. 2002, con effetto dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^249]: Introdotto dalla cifra I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1996 273; FF 1994 I 312).
+[^250]: Nuovo testo giusta la cifra I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^251]: Nuovo testo giusta la cifra I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
 [^252]: RS 951.25
 [^253]: Nuovo testo giusta l’art. 13 cpv. 2 n. 2 della LF del 6 ott. 2006 sugli aiuti finanziari alle organizzazioni che concedono fideiussioni alle piccole e medie imprese, in vigore dal 15 lug. 2007 (RU 2007 693; FF 2006 2771 2799).
-[^254]: Introdotto dal n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1996 273; FF 1994 I 312).
-[^255]: Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
-[^256]: Abrogata dal n. I della LF del 22 mar. 2002, con effetto dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^254]: Introdotto dalla cifra I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1996 273; FF 1994 I 312).
+[^255]: Nuovo testo giusta la cifra I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^256]: Abrogata dalla cifra I della LF del 22 mar. 2002, con effetto dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
 [^257]: RS 951.25
 [^258]: Nuovo testo giusta l’art. 13 cpv. 2 n. 2 della LF del 6 ott. 2006 sugli aiuti finanziari alle organizzazioni che concedono fideiussioni alle piccole e medie imprese, in vigore dal 15 lug. 2007 (RU 2007 693; FF 2006 2771 2799).
-[^259]: Introdotto dal n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
-[^260]: Introdotto dal n. I della LF del 23 giu. 1995 (RU 1996 273; FF 1994 I 312). Abrogato dal n. I della LF del 22 mar. 2002, con effetto dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
-[^261]: Introdotto dal n. I della LF del 23 giu. 1995 (RU 1996 273; FF 1994 I 312). Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^259]: Introdotto dalla cifra I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^260]: Introdotto dalla cifra I della LF del 23 giu. 1995 (RU 1996 273; FF 1994 I 312). Abrogato dal cifra I della LF del 22 mar. 2002, con effetto dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^261]: Introdotto dalla cifra I della LF del 23 giu. 1995 (RU 1996 273; FF 1994 I 312). Nuovo testo giusta la cifra I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
 [^262]: RS 951.25
 [^263]: Nuovo testo giusta l’art. 13 cpv. 2 n. 2 della LF del 6 ott. 2006 sugli aiuti finanziari alle organizzazioni che concedono fideiussioni alle piccole e medie imprese, in vigore dal 15 lug. 2007 (RU 2007 693; FF 2006 2771 2799).
-[^264]: Nuovo testo giusta il n. I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
-[^265]: Abrogato dal n. I della LF del 22 mar. 2002, con effetto dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
-[^266]: Introdotti dal n. I della LF del 23 giu. 1995 (RU 1996 273; FF 1994 I 312). Abrogati dal n. I della LF del 22 mar. 2002, con effetto dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
-[^267]: Introdotto dal n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
-[^268]: Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
-[^269]: Introdotto dal n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
-[^270]: Introdotto dal n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
-[^271]: Abrogati dal n. I della LF del 22 mar. 2002, con effetto dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
-[^272]: Introdotto dal n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
-[^273]: Introdotto dal n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
-[^274]: Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
-[^275]: Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
-[^276]: Abrogato dal n. I della LF del 22 mar. 2002, con effetto dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^264]: Nuovo testo giusta la cifra I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
+[^265]: Abrogato dalla cifra I della LF del 22 mar. 2002, con effetto dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^266]: Introdotti dalla cifra I della LF del 23 giu. 1995 (RU 1996 273; FF 1994 I 312). Abrogati dal cifra I della LF del 22 mar. 2002, con effetto dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^267]: Introdotto dalla cifra I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^268]: Nuovo testo giusta la cifra I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^269]: Introdotto dalla cifra I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^270]: Introdotto dalla cifra I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^271]: Abrogati dalla cifra I della LF del 22 mar. 2002, con effetto dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^272]: Introdotto dalla cifra I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^273]: Introdotto dalla cifra I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^274]: Nuovo testo giusta la cifra I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^275]: Nuovo testo giusta la cifra I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^276]: Abrogato dalla cifra I della LF del 22 mar. 2002, con effetto dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
 [^277]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937). Di detta mod. è tenuto conto in tutto il presente testo.
-[^278]: Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
-[^279]: Nuovo testo del per. giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
-[^280]: Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^278]: Nuovo testo giusta la cifra I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^279]: Nuovo testo del per. giusta la cifra I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^280]: Nuovo testo giusta la cifra I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
 [^281]: RS 281.1
-[^282]: Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
-[^283]: Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
-[^284]: Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
-[^285]: Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
-[^286]: Nuovo testo giusta il n. I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
-[^287]: Nuovo testo giusta il n. I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001 (RU 2000 3093; FF 2000 1588).
-[^288]: Nuovo testo giusta il n. I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001 (RU 2000 3093; FF 2000 1588).
-[^289]: Introdotto dal n. I della LF del 23 giu. 2000 (RU 2000 3093; FF 2000 1588). Nuovo testo giusta il n. I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011(RU 2011 1167; FF 2008 6761).
-[^290]: Introdotto dal n. I dell’O dell’AF del 21 giu. 2002, in vigore dal 1° gen. 2003 (RU 2002 3453; FF 2002 715).
+[^282]: Nuovo testo giusta la cifra I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^283]: Nuovo testo giusta la cifra I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^284]: Nuovo testo giusta la cifra I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^285]: Nuovo testo giusta la cifra I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^286]: Nuovo testo giusta la cifra I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
+[^287]: Nuovo testo giusta la cifra I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001 (RU 2000 3093; FF 2000 1588).
+[^288]: Nuovo testo giusta la cifra I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001 (RU 2000 3093; FF 2000 1588).
+[^289]: Introdotto dalla cifra I della LF del 23 giu. 2000 (RU 2000 3093; FF 2000 1588). Nuovo testo giusta la cifra I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011(RU 2011 1167; FF 2008 6761).
+[^290]: Introdotto dalla cifra I dell’O dell’AF del 21 giu. 2002, in vigore dal 1° gen. 2003 (RU 2002 3453; FF 2002 715).
 [^291]: Introdotto dall’all. n. 16 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
 [^292]: RS 830.1
-[^293]: Nuovo testo giusta il n. I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001 (RU 2000 3093; FF 2000 1588).
-[^294]: Introdotto dal n. I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001 (RU 2000 3093; FF 2000 1588).
-[^295]: Nuovo testo giusta il n. I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001 (RU 2000 3093; FF 2000 1588).
+[^293]: Nuovo testo giusta la cifra I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001 (RU 2000 3093; FF 2000 1588).
+[^294]: Introdotto dalla cifra I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001 (RU 2000 3093; FF 2000 1588).
+[^295]: Nuovo testo giusta la cifra I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001 (RU 2000 3093; FF 2000 1588).
 [^296]: Nuovo testo giusta l’all. n. 16 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
-[^297]: Nuovo testo giusta il n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1996 273; FF 1994 I 312).
-[^298]: Abrogata dal n. I della LF del 19 giu. 2020, con effetto dal 1° lug. 2021 (RU 2021 338; FF 2019 3659).
-[^299]: Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
-[^300]: Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^297]: Nuovo testo giusta la cifra I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1996 273; FF 1994 I 312).
+[^298]: Abrogata dalla cifra I della LF del 19 giu. 2020, con effetto dal 1° lug. 2021 (RU 2021 338; FF 2019 3659).
+[^299]: Nuovo testo giusta la cifra I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^300]: Nuovo testo giusta la cifra I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
 [^301]: Introdotto dall’art. 2 n. 15 del DF del 17 dic. 2004 (estensione dell’Acc. sulla libera circolazione delle persone ai nuovi Stati membri della CE e misure collaterali) (RU 2006 979; FF 2004 5203 5863). Nuovo testo giusta l’all. n. 10 del DF del 17 giu. 2016 (estensione alla Croazia dell’Acc. sulla libera circolazione delle persone), in vigore dal 1° gen. 2017 (RU 2016 5233; FF 2016 1899).
 [^302]: RS 0.142.112.681
-[^303]: Introdotto dal n. I della LF del 23 giu. 1995 (RU 1996 273; FF 1994 I 312). Abrogata
-[^304]: Introdotto dal n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1996 273; FF 1994 I 312).
-[^305]: Introdotto dal n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1996 273; FF 1994 I 312).
+[^303]: Introdotto dalla cifra I della LF del 23 giu. 1995 (RU 1996 273; FF 1994 I 312). Abrogata
+[^304]: Introdotto dalla cifra I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1996 273; FF 1994 I 312).
+[^305]: Introdotto dalla cifra I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1996 273; FF 1994 I 312).
 [^306]: Introdotta dall’all. n. 16 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
 [^307]: RS 830.1
-[^308]: Introdotta dal n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^308]: Introdotta dalla cifra I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
 [^309]: RS 823.11
-[^310]: Introdotto dal n. I della LF del 19 giu. 2020, in vigore dal 1° lug. 2021 (RU 2021 338; FF 2019 3659).
-[^311]: Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
-[^312]: Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
-[^313]: Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
-[^314]: Introdotto dal n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1996 273; FF 1994 I 312).
-[^315]: Introdotto dal n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
-[^316]: Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
-[^317]: Nuovo testo giusta il n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1996 273; FF 1994 I 312).
+[^310]: Introdotto dalla cifra I della LF del 19 giu. 2020, in vigore dal 1° lug. 2021 (RU 2021 338; FF 2019 3659).
+[^311]: Nuovo testo giusta la cifra I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^312]: Nuovo testo giusta la cifra I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^313]: Nuovo testo giusta la cifra I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^314]: Introdotto dalla cifra I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1996 273; FF 1994 I 312).
+[^315]: Introdotto dalla cifra I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^316]: Nuovo testo giusta la cifra I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^317]: Nuovo testo giusta la cifra I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1996 273; FF 1994 I 312).
 [^318]: Nuovo testo giusta l’all. n. 16 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
-[^319]: Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
-[^320]: Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
-[^321]: Introdotta dal n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
-[^322]: Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
-[^323]: Abrogato dal n. I della LF del 23 giu. 1995, con effetto dal 1° gen. 1997 (RU 1996 273; FF 1994 I 312).
+[^319]: Nuovo testo giusta la cifra I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^320]: Nuovo testo giusta la cifra I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^321]: Introdotta dalla cifra I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^322]: Nuovo testo giusta la cifra I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^323]: Abrogato dalla cifra I della LF del 23 giu. 1995, con effetto dal 1° gen. 1997 (RU 1996 273; FF 1994 I 312).
 [^324]: Introdotto dall’art. 42 cpv. 1 della LF del 6 ott. 1989 sul collocamento e il personale a prestito (RU 1991 392; FF 1985 III 503). Abrogato dall’all. n. 16 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, con effetto dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
-[^325]: Introdotto dal n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1996 273; FF 1994 I 312).
-[^326]: Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
-[^327]: Introdotto dal n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
-[^328]: Introdotto dal n. I della LF del 23 giu. 1995 (RU 1996 273; FF 1994 I 312). Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
-[^329]: Introdotto dal n. I dell’O dell’AF del 21 giu. 2002 (RU 2002 3453; FF 2002 715). Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
-[^330]: Introdotto dall’all. n. 16 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896). Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
-[^331]: Introdotto dal n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^325]: Introdotto dalla cifra I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1996 273; FF 1994 I 312).
+[^326]: Nuovo testo giusta la cifra I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^327]: Introdotto dalla cifra I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^328]: Introdotto dalla cifra I della LF del 23 giu. 1995 (RU 1996 273; FF 1994 I 312). Nuovo testo giusta la cifra I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^329]: Introdotto dalla cifra I dell’O dell’AF del 21 giu. 2002 (RU 2002 3453; FF 2002 715). Nuovo testo giusta la cifra I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^330]: Introdotto dall’all. n. 16 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896). Nuovo testo giusta la cifra I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^331]: Introdotto dalla cifra I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
 [^332]: Nuovo testo giusta l’all. n. 6 della LF del 16 dic. 2016 (Integrazione), in vigore dal 1° gen. 2019 (RU 2017 6521, 2018 3171; FF 2013 2045, 2016 2471).
 [^333]: RS 830.1
 [^334]: RS 823.11
-[^335]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° lug. 2021 (RU 2021 338; FF 2019 3659).
-[^336]: Introdotto dal n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
-[^337]: Nuovo testo giusta il n. I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
-[^338]: Introdotto dal n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^335]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020, in vigore dal 1° lug. 2021 (RU 2021 338; FF 2019 3659).
+[^336]: Introdotto dalla cifra I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^337]: Nuovo testo giusta la cifra I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
+[^338]: Introdotto dalla cifra I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
 [^339]: RS 830.1
-[^340]: Nuovo testo giusta il n. I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
+[^340]: Nuovo testo giusta la cifra I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
 [^341]: RS 830.1
-[^342]: Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
-[^343]: Introdotto dal n. I della LF del 22 mar. 2002 (RU 2003 1728; FF 2001 1967). Nuovo testo giusta l’all. n. 10 della LF del 21 giu. 2019, in vigore dal 1° gen. 2021 (RU 2020 5137; FF 2018 1303).
+[^342]: Nuovo testo giusta la cifra I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^343]: Introdotto dalla cifra I della LF del 22 mar. 2002 (RU 2003 1728; FF 2001 1967). Nuovo testo giusta l’all. n. 10 della LF del 21 giu. 2019, in vigore dal 1° gen. 2021 (RU 2020 5137; FF 2018 1303).
 [^344]: RS 830.1
-[^345]: Introdotto dal n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^345]: Introdotto dalla cifra I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
 [^346]: RS 220
 [^347]: Introdotto dall’all. n. 16 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896). Nuovo testo giusta l’all. n. 24 della LF del 15 giu. 2018 (Revisione della disciplina della prescrizione), in vigore dal 1° gen. 2020 (RU 2018 5343; FF 2014 211).
 [^348]: Introdotto dall’all. n. 16 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896). Abrogato dall’all. n. 24 della LF del 15 giu. 2018 (Revisione della disciplina della prescrizione), con effetto dal 1° gen. 2020 (RU 2018 5343; FF 2014 211).
 [^349]: Introdotto dall’all. n. 16 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
-[^350]: Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
-[^351]: Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
-[^352]: Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
-[^353]: Nuovo testo giusta il n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1996 273; FF 1994 I 312).
-[^354]: Nuovo testo giusta il n. I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001 (RU 2000 3093; FF 2000 1588).
+[^350]: Nuovo testo giusta la cifra I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^351]: Nuovo testo giusta la cifra I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^352]: Nuovo testo giusta la cifra I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^353]: Nuovo testo giusta la cifra I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1996 273; FF 1994 I 312).
+[^354]: Nuovo testo giusta la cifra I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001 (RU 2000 3093; FF 2000 1588).
 [^355]: Introdotto dall’all. n. 16 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
 [^356]: RS 830.1
 [^357]: RS 831.10
-[^358]: Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
-[^359]: Introdotto dal n. I della LF del 22 mar. 2002 (RU 2003 1728; FF 2001 1967). Nuovo testo giusta il n. I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
-[^360]: Introdotto dal n. I 3 della LF del 30 set. 2011 sulle misure per attenuare la forza del franco e migliorare la competitività (RU 2011 4497; FF 2011 6005). Nuovo testo giusta l’all. n. 4 della LF del 19 giu. 2020 sulle prestazioni transitorie per i disoccupati anziani, in vigore dal 1° lug. 2021 (RU 2021 373; FF 2019 6861).
-[^361]: Introdotto dal n. I della LF del 25 set. 2020 (Finanziamento supplementare dell’assicurazione contro la disoccupazione) (RU 2020 3847; FF 2020 5879). Nuovo testo giusta il n. III 4 della LF del 17 dic. 2021, in vigore dal 18 dic. 2021 al 31 dic. 2022 (RU 2021 878; FF 2021 2515).
-[^362]: Introdotto dal n. I della LF del 25 set. 2020 (Finanziamento supplementare dell’assicurazione contro la disoccupazione), in vigore dal 26 set. 2020 al 31 dic. 2022 (RU 2020 3847; FF 2020 5879).
-[^363]: Introdotto dal n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
-[^364]: [RU 1990 985; 1995 836 n. II; 1996 3042; 1997 2022 all. n. 2, 2465 all. n. 11; 1998 1202 art. 7 n. 3, 2847 all. n. 5; 1999 3131; 2000 273 all. n. 7; 2001 707 art. 31 n. 2; 2002 2471; 2003 535, 4265, 5191; 2004 1633 n. I 6, 1985 all. n. II 3, 2143. RU 2006 1275 art. 64]. Vedi ora: la LF del 7 ott. 2005 (RS 611.0).
-[^365]: Introdotto dal n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
-[^366]: Nuovo testo giusta il n. I della LF del 21 giu. 2013, in vigore dal 1° gen. 2014 (RU 2013 3519; FF 2013 1645).Vedi anche la disp. trans. di detta mod. alla fine del presente testo.
-[^367]: Nuovo testo giusta il n. I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001 (RU 2000 3093; FF 2000 1588).
-[^368]: Nuovo testo giusta il n. I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001 (RU 2000 3093; FF 2000 1588).
-[^369]: Nuovo testo giusta il n. I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001 (RU 2000 3093; FF 2000 1588).
-[^370]: Introdotto dall’art. 42 cpv. 1 della LF del 6 ott. 1989 sul collocamento e il personale a prestito (RU 1991 392; FF 1985 III 503). Nuovo testo giusta il n. I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001 (RU 2000 3093; FF 2000 1588).
+[^358]: Nuovo testo giusta la cifra I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^359]: Introdotto dalla cifra I della LF del 22 mar. 2002 (RU 2003 1728; FF 2001 1967). Nuovo testo giusta la cifra I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
+[^360]: Introdotto dalla cifra I n. 3 della LF del 30 set. 2011 sulle misure per attenuare la forza del franco e migliorare la competitività (RU 2011 4497; FF 2011 6005). Nuovo testo giusta l’all. n. 4 della LF del 19 giu. 2020 sulle prestazioni transitorie per i disoccupati anziani, in vigore dal 1° lug. 2021 (RU 2021 373; FF 2019 6861).
+[^361]: Introdotto dalla cifra I della LF del 25 set. 2020 (Finanziamento supplementare dell’assicurazione contro la disoccupazione) (RU 2020 3847; FF 2020 5879). Nuovo testo giusta la cifra III n. 4 della LF del 17 dic. 2021, in vigore dal 18 dic. 2021 al 31 dic. 2022 (RU 2021 878; FF 2021 2515).
+[^362]: Introdotto dalla cifra I della LF del 25 set. 2020 (Finanziamento supplementare dell’assicurazione contro la disoccupazione), in vigore dal 26 set. 2020 al 31 dic. 2022 (RU 2020 3847; FF 2020 5879).
+[^363]: Introdotto dalla cifra I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^364]: [RU 1990 985; 1995 836 cifra II; 1996 3042; 1997 2022 all. n. 2, 2465 all. n. 11; 1998 1202 art. 7 n. 3, 2847 all. n. 5; 1999 3131; 2000 273 all. n. 7; 2001 707 art. 31 n. 2; 2002 2471; 2003 535, 4265, 5191; 2004 1633 cifra I n. 6, 1985 all. cifra II n. 3, 2143. RU 2006 1275 art. 64]. Vedi ora: la LF del 7 ott. 2005 (RS 611.0).
+[^365]: Introdotto dalla cifra I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^366]: Nuovo testo giusta la cifra I della LF del 21 giu. 2013, in vigore dal 1° gen. 2014 (RU 2013 3519; FF 2013 1645).Vedi anche la disp. trans. di detta mod. alla fine del presente testo.
+[^367]: Nuovo testo giusta la cifra I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001 (RU 2000 3093; FF 2000 1588).
+[^368]: Nuovo testo giusta la cifra I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001 (RU 2000 3093; FF 2000 1588).
+[^369]: Nuovo testo giusta la cifra I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001 (RU 2000 3093; FF 2000 1588).
+[^370]: Introdotto dall’art. 42 cpv. 1 della LF del 6 ott. 1989 sul collocamento e il personale a prestito (RU 1991 392; FF 1985 III 503). Nuovo testo giusta la cifra I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001 (RU 2000 3093; FF 2000 1588).
 [^371]: Nuovo testo giusta l’art. 2 n. 15 del DF del 17 dic. 2004 (estensione dell’Acc. sulla libera circolazione delle persone ai nuovi Stati membri della CE e misure collaterali) (RU 2006 979; FF 2004 5203 5863), in vigore dal 1° apr. 2006 (RU 2006 979; FF 2004 5203 5863).
-[^372]: Introdotto dal n. I della LF del 23 giu. 1995 (RU 1996 273; FF 1994 I 312). Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
-[^373]: Nuovo testo giusta il n. I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
-[^374]: Nuovo testo del per. giusta il n. II 28 della LF del 6 ott. 2006 sulla nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni, in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
-[^375]: Introdotto dal n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
-[^376]: Introdotto dal n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1996 273; FF 1994 I 312).
+[^372]: Introdotto dalla cifra I della LF del 23 giu. 1995 (RU 1996 273; FF 1994 I 312). Nuovo testo giusta la cifra I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^373]: Nuovo testo giusta la cifra I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
+[^374]: Nuovo testo del per. giusta la cifra II n. 28 della LF del 6 ott. 2006 sulla nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni, in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
+[^375]: Introdotto dalla cifra I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^376]: Introdotto dalla cifra I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1996 273; FF 1994 I 312).
 [^377]: RS 831.40
-[^378]: Introdotto dal n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1997 (RU 1996 273, 1997 60 II 1; FF 1994 I 312).
-[^379]: Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
-[^380]: Nuovo testo giusta il n. I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
+[^378]: Introdotto dalla cifra I della LF del 23 giu. 1995, in vigore dal 1° gen. 1997 (RU 1996 273, 1997 60 II 1; FF 1994 I 312).
+[^379]: Nuovo testo giusta la cifra I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^380]: Nuovo testo giusta la cifra I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
 [^381]: RS 834.1
-[^382]: Nuovo testo giusta il n. I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
-[^383]: Introdotto dal n. I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
+[^382]: Nuovo testo giusta la cifra I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
+[^383]: Introdotto dalla cifra I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
 [^384]: Introdotto dall’all. n. 7 della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
 [^385]: Nuovo testo giusta l’all. n. 16 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
 [^386]: RS 830.1
-[^387]: Nuovo testo giusta il n. I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
+[^387]: Nuovo testo giusta la cifra I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
 [^388]: RS 834.1
-[^389]: Nuovo testo giusta il n. I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
-[^390]: Introdotto dal n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
-[^391]: Introdotto dal n. I della LF del 22 mar. 2002 (RU 2003 1728; FF 2001 1967). Nuovo testo giusta l’all. n. 40 della LF del 20 giu. 2014 sulla formazione continua, in vigore dal 1° gen. 2017 (RU 2016 689; FF 2013 3085).
+[^389]: Nuovo testo giusta la cifra I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
+[^390]: Introdotto dalla cifra I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^391]: Introdotto dalla cifra I della LF del 22 mar. 2002 (RU 2003 1728; FF 2001 1967). Nuovo testo giusta l’all. n. 40 della LF del 20 giu. 2014 sulla formazione continua, in vigore dal 1° gen. 2017 (RU 2016 689; FF 2013 3085).
 [^392]: Nuovo testo giusta l’all. n. 14 della lla LF del 23 giu. 2006 (Nuovo numero d’assicurato dell’AVS), in vigore dal 1° dic. 2007 (RU 2007 5259; FF 2006 471).
 [^393]: RS 831.10
-[^394]: Introdotto dal n. I della LF del 23 giu. 2000 (RU 2000 2772; FF 2000 205). Abrogato dal n. I dell’O dell’AF del 21 giu. 2002, con effetto dal 1° gen. 2003 (RU 2002 3453; FF 2002 715).
-[^395]: Introdotto dal n. I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001 (RU 2000 2772; FF 2000 205).
-[^396]: Nuovo testo giusta l’all. 1 n. II 85 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^394]: Introdotto dalla cifra I della LF del 23 giu. 2000 (RU 2000 2772; FF 2000 205). Abrogato dal cifra I dell’O dell’AF del 21 giu. 2002, con effetto dal 1° gen. 2003 (RU 2002 3453; FF 2002 715).
+[^395]: Introdotto dalla cifra I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001 (RU 2000 2772; FF 2000 205).
+[^396]: Nuovo testo giusta l’all. 1 cifra II n. 85 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
 [^397]: Introdotta dall’all. n. 14 della LF del 23 giu. 2006 (Nuovo numero d’assicurato dell’AVS), in vigore dal 1° dic. 2007 (RU 2007 5259; FF 2006 471).
-[^398]: Introdotto dall’all. 1 n. II 85 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
-[^399]: Introdotto dal n. I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001 (RU 2000 2772; FF 2000 205).
-[^400]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° lug. 2021 (RU 2021 338; FF 2019 3659).
-[^401]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° lug. 2021 (RU 2021 338; FF 2019 3659).
+[^398]: Introdotto dall’all. 1 cifra II n. 85 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^399]: Introdotto dalla cifra I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001 (RU 2000 2772; FF 2000 205).
+[^400]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020, in vigore dal 1° lug. 2021 (RU 2021 338; FF 2019 3659).
+[^401]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020, in vigore dal 1° lug. 2021 (RU 2021 338; FF 2019 3659).
 [^402]: RS 823.11
-[^403]: Introdotto dal n. I della LF del 19 giu. 2020, in vigore dal 1° lug. 2021 (RU 2021 338; FF 2019 3659).
-[^404]: Introdotto dal n. I della LF del 19 giu. 2020, in vigore dal 1° lug. 2021 (RU 2021 338; FF 2019 3659).
-[^405]: Introdotto dal n. I della LF del 19 giu. 2020, in vigore dal 1° lug. 2021 (RU 2021 338; FF 2019 3659).
-[^406]: Abrogato dal n. I della LF del 19 giu. 2020, con effetto dal 1° lug. 2021 (RU 2021 338; FF 2019 3659).
-[^407]: Introdotto dal n. I della LF del 19 mar. 2010 (RU 2011 1167; FF 2008 6761). Nuovo testo giusta l’all. 2 n. 4 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
-[^408]: Introdotto dal n. I della LF del 19 mar. 2010 (RU 2011 1167; FF 2008 6761). Abrogato dal n. I della LF del 19 giu. 2020, con effetto dal 1° lug. 2021 (RU 2021 338; FF 2019 3659).
-[^409]: Introdotto dal n. I della LF del 23 giu. 2000 (RU 2000 2772; FF 2000 205). Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° lug. 2021 (RU 2021 338; FF 2019 3659).
+[^403]: Introdotto dalla cifra I della LF del 19 giu. 2020, in vigore dal 1° lug. 2021 (RU 2021 338; FF 2019 3659).
+[^404]: Introdotto dalla cifra I della LF del 19 giu. 2020, in vigore dal 1° lug. 2021 (RU 2021 338; FF 2019 3659).
+[^405]: Introdotto dalla cifra I della LF del 19 giu. 2020, in vigore dal 1° lug. 2021 (RU 2021 338; FF 2019 3659).
+[^406]: Abrogato dalla cifra I della LF del 19 giu. 2020, con effetto dal 1° lug. 2021 (RU 2021 338; FF 2019 3659).
+[^407]: Introdotto dalla cifra I della LF del 19 mar. 2010 (RU 2011 1167; FF 2008 6761). Nuovo testo giusta l’all. 2 n. 4 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^408]: Introdotto dalla cifra I della LF del 19 mar. 2010 (RU 2011 1167; FF 2008 6761). Abrogato dalla cifra I della LF del 19 giu. 2020, con effetto dal 1° lug. 2021 (RU 2021 338; FF 2019 3659).
+[^409]: Introdotto dalla cifra I della LF del 23 giu. 2000 (RU 2000 2772; FF 2000 205). Nuovo testo giusta la cifra I della LF del 19 giu. 2020, in vigore dal 1° lug. 2021 (RU 2021 338; FF 2019 3659).
 [^410]: Abrogato dall’all. n. 16 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, con effetto dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
-[^411]: Introdotto dal n. I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001 (RU 2000 2772; FF 2000 205).
+[^411]: Introdotto dalla cifra I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001 (RU 2000 2772; FF 2000 205).
 [^412]: RS 830.1
 [^413]: Nuovo testo giusta l’all. n. 14 della LF del 23 giu. 2006 (Nuovo numero d’assicurato dell’AVS), in vigore dal 1° dic. 2007 (RU 2007 5259; FF 2006 471).
-[^414]: Introdotta dal n. I della LF del 19 giu. 2020, in vigore dal 1° lug. 2021 (RU 2021 338; FF 2019 3659).
+[^414]: Introdotta dalla cifra I della LF del 19 giu. 2020, in vigore dal 1° lug. 2021 (RU 2021 338; FF 2019 3659).
 [^415]: Introdotta dall’all. n. 14 della LF del 23 giu. 2006 (Nuovo numero d’assicurato dell’AVS), in vigore dal 1° dic. 2007 (RU 2007 5259; FF 2006 471).
 [^416]: Introdotta dall’all. n. 3 della LF del 14 dic. 2012, in vigore dal 1° gen. 2014 (RU 2013 4375; FF 2010 3889, 2011 6503).
 [^417]: RS 142.20
 [^418]: Il titolo è stato adattato in applicazione dell’art. 12 cpv. 2 della LF del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2019. Di detta mod. è tenuto conto in tutto il testo.
 [^419]: RS 642.11
-[^420]: Introdotta dal n. I della LF del 19 giu. 2020, in vigore dal 1° lug. 2021 (RU 2021 338; FF 2019 3659).
+[^420]: Introdotta dalla cifra I della LF del 19 giu. 2020, in vigore dal 1° lug. 2021 (RU 2021 338; FF 2019 3659).
 [^421]: RS 431.01
-[^422]: Introdotta dall’all. n. 14 della LF del 23 dic. 2011 (RU 2012 3745; FF 2007 4613, 2010 6923). Nuovo testo giusta l’all. n. II 20 della LF del 25 set. 2015 sulle attività informative, in vigore dal 1° set. 2017 (RU 2017 4095; FF 2014 1885).
+[^422]: Introdotta dall’all. n. 14 della LF del 23 dic. 2011 (RU 2012 3745; FF 2007 4613, 2010 6923). Nuovo testo giusta l’all. cifra II n. 20 della LF del 25 set. 2015 sulle attività informative, in vigore dal 1° set. 2017 (RU 2017 4095; FF 2014 1885).
 [^423]: RS 121
 [^424]: RS 281.1
 [^425]: Introdotto dall’all. n. 32 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
 [^426]: RS 210
-[^427]: Introdotto dal n. I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
+[^427]: Introdotto dalla cifra I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
 [^428]: RS 142.20
 [^429]: RS 0.142.112.681
-[^430]: Introdotto dall’all. n. 14 della LF del 23 dic. 2011 (RU 2012 3745; FF 2007 4613, 2010 6923). Abrogato dall’all. n. II 20 della LF del 25 set. 2015 sulle attività informative, con effetto dal 1° set. 2017 (RU 2017 4095; FF 2014 1885).
-[^431]: Nuovo testo giusta il n. I dell’O dell’AF del 21 giu. 2002, in vigore dal 1° gen. 2003 (RU 2002 3453; FF 2002 715).
+[^430]: Introdotto dall’all. n. 14 della LF del 23 dic. 2011 (RU 2012 3745; FF 2007 4613, 2010 6923). Abrogato dall’all. cifra II n. 20 della LF del 25 set. 2015 sulle attività informative, con effetto dal 1° set. 2017 (RU 2017 4095; FF 2014 1885).
+[^431]: Nuovo testo giusta la cifra I dell’O dell’AF del 21 giu. 2002, in vigore dal 1° gen. 2003 (RU 2002 3453; FF 2002 715).
 [^432]: RS 822.41
 [^433]: Nuovo testo giusta l’all. n. 8 della L del 17 giu. 2005 contro il lavoro nero, in vigore dal 1° gen. 2008 (RU 2007 359; FF 2002 3243).
 [^434]: RS 823.20
-[^435]: Introdotto dal n. I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
-[^436]: Nuovo testo giusta il n. I dell’O dell’AF del 21 giu. 2002, in vigore dal 1° gen. 2003 (RU 2002 3453; FF 2002 715).
-[^437]: Nuovo testo giusta il n. I dell’O dell’AF del 21 giu. 2002, in vigore dal 1° gen. 2003 (RU 2002 3453; FF 2002 715).
-[^438]: Introdotto dal n. I della LF del 19 giu. 2020, in vigore dal 1° lug. 2021 (RU 2021 338; FF 2019 3659).
+[^435]: Introdotto dalla cifra I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
+[^436]: Nuovo testo giusta la cifra I dell’O dell’AF del 21 giu. 2002, in vigore dal 1° gen. 2003 (RU 2002 3453; FF 2002 715).
+[^437]: Nuovo testo giusta la cifra I dell’O dell’AF del 21 giu. 2002, in vigore dal 1° gen. 2003 (RU 2002 3453; FF 2002 715).
+[^438]: Introdotto dalla cifra I della LF del 19 giu. 2020, in vigore dal 1° lug. 2021 (RU 2021 338; FF 2019 3659).
 [^439]: Nuovo testo giusta l’all. n. 4 della LF del 25 set. 2015 (Assicurazione contro gli infortuni e prevenzione degli infortuni), in vigore dal 1° gen. 2017 (RU 2016 4375; FF 2008 4703, 2014 6835).
 [^440]: Introdotto dall’all. n. 8 della LF del 19 giu. 1992 sull’assicurazione militare, in vigore dal 1° gen. 1994 (RU 1993 3043; FF 1990 III 185).
 [^441]: RS 833.1
 [^442]: Abrogato dall’all. n. 16 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, con effetto dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
 [^443]: Nuovo testo giusta l’all. n. 16 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
-[^444]: Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^444]: Nuovo testo giusta la cifra I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
 [^445]: RS 830.1
-[^446]: Nuovo testo giusta il n. I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
-[^447]: Introdotto dal n. I della LF del 21 giu. 2002, in vigore dal 1° gen. 2003 (RU 2002 3475; FF 2002 715).
-[^448]: Introdotto dal n. I della LF del 22 mar. 2002 (RU 2003 1728; FF 2001 1967). Nuovo testo giusta il n. II 46 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, in vigore dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
+[^446]: Nuovo testo giusta la cifra I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
+[^447]: Introdotto dalla cifra I della LF del 21 giu. 2002, in vigore dal 1° gen. 2003 (RU 2002 3475; FF 2002 715).
+[^448]: Introdotto dalla cifra I della LF del 22 mar. 2002 (RU 2003 1728; FF 2001 1967). Nuovo testo giusta la cifra II n. 46 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, in vigore dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
 [^449]: Nuovo testo giusta l’all. n. 115 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
 [^450]: RS 830.1
-[^451]: Nuovo testo giusta il n. I della LF del 21 giu. 2002, in vigore dal 1° gen. 2003 (RU 2002 3475; FF 2002 715).
-[^452]: Nuovo testo del comma giusta n. I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
+[^451]: Nuovo testo giusta la cifra I della LF del 21 giu. 2002, in vigore dal 1° gen. 2003 (RU 2002 3475; FF 2002 715).
+[^452]: Nuovo testo del comma giusta cifra I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
 [^453]: RS 311.0
-[^454]: Nuovo testo del comma giusta n. I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
-[^455]: Nuovo testo del comma giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
-[^456]: Nuovo testo del per. giusta il n. I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
+[^454]: Nuovo testo del comma giusta cifra I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
+[^455]: Nuovo testo del comma giusta la cifra I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^456]: Nuovo testo del per. giusta la cifra I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
 [^457]: RS 313.0
 [^458]: Abrogato dall’all. n. 16 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, con effetto dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
 [^459]: Nuovo testo giusta l’all. n. 16 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
 [^460]: RS 830.1
-[^461]: Introdotti dal n. I della LF del 23 giu. 1995 (RU 1996 273; FF 1994 I 312). Abrogati dal n. I della LF del 22 mar. 2002, con effetto dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
-[^462]: Abrogati dal n. I della LF del 22 mar. 2002, con effetto dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
-[^463]: Espressione modificata dal n. III della LF del 15 dic. 1989 conc. l’approvazione di atti legislativi dei Cantoni da parte della Confederazione, in vigore dal 1° feb. 1991 (RU 1991 362; FF 1988 II 1149).
-[^464]: Nuovo testo giusta il n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1996 273; FF 1994 I 312).
-[^465]: Nuovo testo giusta il n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1996 273; FF 1994 I 312).
+[^461]: Introdotti dalla cifra I della LF del 23 giu. 1995 (RU 1996 273; FF 1994 I 312). Abrogati dal cifra I della LF del 22 mar. 2002, con effetto dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^462]: Abrogati dalla cifra I della LF del 22 mar. 2002, con effetto dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^463]: Espressione modificata dalla cifra III della LF del 15 dic. 1989 conc. l’approvazione di atti legislativi dei Cantoni da parte della Confederazione, in vigore dal 1° feb. 1991 (RU 1991 362; FF 1988 II 1149).
+[^464]: Nuovo testo giusta la cifra I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1996 273; FF 1994 I 312).
+[^465]: Nuovo testo giusta la cifra I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1996 273; FF 1994 I 312).
 [^466]: Ora: secondo l’art. 85d.
-[^467]: Nuovo testo giusta il n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1996 273; FF 1994 I 312).
-[^468]: Introdotto dal n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1996 273; FF 1994 I 312).
-[^469]: Introdotto dal n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1996 273; FF 1994 I 312).
+[^467]: Nuovo testo giusta la cifra I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1996 273; FF 1994 I 312).
+[^468]: Introdotto dalla cifra I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1996 273; FF 1994 I 312).
+[^469]: Introdotto dalla cifra I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1996 273; FF 1994 I 312).
 [^470]: Questo art. è ora abrogato.
-[^471]: Abrogato dal n. I della LF del 23 giu. 1995, con effetto dal 1° gen. 1996 (RU 1996 273; FF 1994 I 312).
-[^472]: Abrogato dal n. II 46 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
+[^471]: Abrogato dalla cifra I della LF del 23 giu. 1995, con effetto dal 1° gen. 1996 (RU 1996 273; FF 1994 I 312).
+[^472]: Abrogato dalla cifra II n. 46 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
 [^473]: La mod. può essere consultata alla RU 1982 2184.
-[^474]: Abrogato dal n. II 46 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
+[^474]: Abrogato dalla cifra II n. 46 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
 [^475]: La mod. può essere consultata alla RU 1982 2184.
-[^476]: Introdotto dal n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1997 (RU 1996 273, 1997 60 II 1 806; FF 1994 I 312).
+[^476]: Introdotto dalla cifra I della LF del 23 giu. 1995, in vigore dal 1° gen. 1997 (RU 1996 273, 1997 60 II 1 806; FF 1994 I 312).
 [^477]: La mod. può essere consultata alla RU 1996 273.
 [^478]: [RU 1977 208; 1982 166, 1894]
-[^479]: [RU 1951 1197, 1959 535, 1965 321 art. 61, 1967 26, 1968 93, 1973 1535, 1975 1078 n. I II VI, 1977 208 art. 38 cpv. 1 lett. a, 1981 224, 1982 1209]
+[^479]: [RU 1951 1197, 1959 535, 1965 321 art. 61, 1967 26, 1968 93, 1973 1535, 1975 1078 cifra I II VI, 1977 208 art. 38 cpv. 1 lett. a, 1981 224, 1982 1209]
 [^480]: [RU 1975 1078, 1977 208 art. 37]
-[^481]: Introdotto dal n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1996 273; FF 1994 I 312).
+[^481]: Introdotto dalla cifra I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1996 273; FF 1994 I 312).
 [^482]: [RU 1993 1066]
-[^483]: Abrogato dal n. II 46 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
-[^484]: Nuovo testo giusta il n. I 5 della LF del 17 giu. 2005 sul programma di sgravio 2004, in vigore dal 1° gen. 2006 (RU 2005 5427; FF 2005 659).
-[^485]: Introdotta dal n. I 5 della LF del 17 giu. 2005 sul programma di sgravio 2004, in vigore dal 1° gen. 2006 (RU 2005 5427; FF 2005 659).
-[^486]: Introdotto dal n. I 5 della LF del 17 giu. 2005 sul programma di sgravio 2004, in vigore dal 1° gen. 2006 (RU 2005 5427; FF 2005 659).
-[^487]: Introdotto dal n. I 12 della LF dell’8 ott. 1999 concernente l’Acc. tra la Confederazione Svizzera da una parte e la CE ed i suoi Stati membri dall’altra, sulla libera circolazione delle persone, in vigore dal 1° giu. 2002 (RU 2002 701; FF 1999 5092).
-[^488]: Nuovo testo giusta l’all. n. 10 del DF del 17 giu. 2016 (estensione alla Croazia dell’Acc. sulla libera circolazione delle persone), in vigore dal 1° gen. 2017 (RU 2016 5233; FF 2016 1899).
-[^489]: RS 0.142.112.681
-[^490]: Regolamento (CE) n. 883/2004 del Parlamento europeo e del Consiglio, del 29 aprile 2004, relativo al coordinamento dei sistemi di sicurezza sociale (RS 0.831.109.268.1).
-[^491]: Regolamento (CE) n. 987/2009 del Parlamento europeo e del Consiglio, del 16 settembre 2009, che stabilisce le modalità di applicazione del regolamento (CE) n. 883/2004 relativo al coordinamento dei sistemi di sicurezza sociale (RS 0.831.109.268.11).
-[^492]: Regolamento (CEE) n. 1408/71 del Consiglio, del 14 giugno 1971, relativo all’applicazione dei regimi di sicurezza sociale ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari che si spostano all’interno della Comunità; nella versione in vigore dell’Accordo sulla libera circolazione delle persone (RU 2004 121, 2008 4219 4273, 2009 4831) e della Convenzione AELS riveduta.
-[^493]: Regolamento (CEE) n. 574/72 del Consiglio, del 21 marzo 1972, che stabilisce le modalità di applicazione del regolamento (CEE) n. 1408/71 relativo all’applicazione dei regimi di sicurezza sociale ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari che si spostano all’interno della Comunità; nella versione in vigore dell’Accordo sulla libera circolazione delle persone (RU 2005 3909, 2008 4273, 2009 621 4845) e della Convenzione AELS riveduta.
-[^494]: RS 0.632.31
-[^495]: Originario cap. 4.
-[^496]: Originario art. 121.
-[^497]: DCF del 6 dic. 1982
-[^498]: O del 31 ago. 1983 (RU 1983 1204).
-[^499]: RU 2003 1728. Abrogata dal n. II 46 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
-[^500]: RU 2011 1167. Abrogata dal n. II della LF del 21 giu. 2013, con effetto dal 1° gen. 2014 (RU 2013 3519; FF 2013 1645).
-[^501]: RU 2013 3519; FF 2013 1645
-[^502]: RU 2021 153; FF 2021 285. In vigore fino al 30 giu. 2021
+[^483]: Abrogato dalla cifra II n. 46 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
+[^484]: Nuovo testo giusta la cifra I n. 5 della LF del 17 giu. 2005 sul programma di sgravio 2004, in vigore dal 1° gen. 2006 (RU 2005 5427; FF 2005 659).
+[^485]: Introdotta dalla cifra I n. 5 della LF del 17 giu. 2005 sul programma di sgravio 2004, in vigore dal 1° gen. 2006 (RU 2005 5427; FF 2005 659).
+[^486]: Introdotto dalla cifra I n. 5 della LF del 17 giu. 2005 sul programma di sgravio 2004, in vigore dal 1° gen. 2006 (RU 2005 5427; FF 2005 659).
+[^487]: Introdotto dalla cifra I n. 2 della LF del 27 set. 2024, in vigore dal 1° mag. 2025 (RU 2025 196; FF 2024 558)
+[^488]: Introdotto dalla cifra I n. 12 della LF dell’8 ott. 1999 concernente l’Acc. tra la Confederazione Svizzera da una parte e la CE ed i suoi Stati membri dall’altra, sulla libera circolazione delle persone, in vigore dal 1° giu. 2002 (RU 2002 701; FF 1999 5092).
+[^489]: Nuovo testo giusta l’all. n. 10 del DF del 17 giu. 2016 (estensione alla Croazia dell’Acc. sulla libera circolazione delle persone), in vigore dal 1° gen. 2017 (RU 2016 5233; FF 2016 1899).
+[^490]: RS 0.142.112.681
+[^491]: Regolamento (CE) n. 883/2004 del Parlamento europeo e del Consiglio, del 29 aprile 2004, relativo al coordinamento dei sistemi di sicurezza sociale (RS 0.831.109.268.1).
+[^492]: Regolamento (CE) n. 987/2009 del Parlamento europeo e del Consiglio, del 16 settembre 2009, che stabilisce le modalità di applicazione del regolamento (CE) n. 883/2004 relativo al coordinamento dei sistemi di sicurezza sociale (RS 0.831.109.268.11).
+[^493]: Regolamento (CEE) n. 1408/71 del Consiglio, del 14 giugno 1971, relativo all’applicazione dei regimi di sicurezza sociale ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari che si spostano all’interno della Comunità; nella versione in vigore dell’Accordo sulla libera circolazione delle persone (RU 2004 121, 2008 4219 4273, 2009 4831) e della Convenzione AELS riveduta.
+[^494]: Regolamento (CEE) n. 574/72 del Consiglio, del 21 marzo 1972, che stabilisce le modalità di applicazione del regolamento (CEE) n. 1408/71 relativo all’applicazione dei regimi di sicurezza sociale ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari che si spostano all’interno della Comunità; nella versione in vigore dell’Accordo sulla libera circolazione delle persone (RU 2005 3909, 2008 4273, 2009 621 4845) e della Convenzione AELS riveduta.
+[^495]: RS 0.632.31
+[^496]: Originario cap. 4.
+[^497]: Originario art. 121.
+[^498]: DCF del 6 dic. 1982
+[^499]: O del 31 ago. 1983 (RU 1983 1204).
+[^500]: RU 2003 1728. Abrogata dalla cifra II n. 46 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
+[^501]: RU 2011 1167. Abrogata dalla cifra II della LF del 21 giu. 2013, con effetto dal 1° gen. 2014 (RU 2013 3519; FF 2013 1645).
+[^502]: RU 2013 3519; FF 2013 1645
+[^503]: RU 2021 153; FF 2021 285. In vigore fino al 30 giu. 2021
