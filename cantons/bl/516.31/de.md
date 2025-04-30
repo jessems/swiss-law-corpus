@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "516.31"
 title: "Verordnung über den Pflanzenbau"
 lang: "de"
-version: "2019-07-01"
-source: "https://www.lexfind.ch/tolv/251498/de"
+version: "2025-05-01"
+source: "https://www.lexfind.ch/tolv/252395/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2281"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über den Pflanzenbau
-Vom 19. April 2011 (Stand 1. Juli 2019)
+Vom 19. April 2011 (Stand 1. Mai 2025)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Abs. 2 der Kantonsverfassung vom 17. Mai 19841) und
 § 46 Abs. 1 des Landwirtschaftsgesetzes Basel-Landschaft (LG BL) vom 8. Januar 19982),
@@ -26,7 +26,7 @@ beschliesst:
 Geltungsbereich
 1
 Diese Verordnung regelt den Vollzug der Massnahmen von Bund und Kanton
-für den Obst-, Wein-, Gemüse- und Feldbau sowie den Pflanzenschutz.
+für den Obst-, Wein-, Gemüse- und Feldbau sowie die Wein- und Schaumweinbereitung. *
 § 2
 Zuständigkeit
 1
@@ -120,7 +120,7 @@ Bodenbeschaffenheit / Wasserhaushalt: keine Hang- oder Staunässe;
 Windzutritt: nach Norden geschützt durch mind. 20 m hohes Gelände
 oder Bewuchs;
 4
-Der Ebenrain holt vor dem Entscheid die Stellungnahme des Weinproduzentenverbandes Baselland und der kantonalen Naturschutzfachstelle ein. *
+Der Ebenrain holt vor dem Entscheid die Stellungnahme des regionalen Branchenverbands und der kantonalen Naturschutzfachstelle ein. *
 5
 Der Ebenrain kann Bedingungen und Auflagen an die Bewilligung knüpfen
 und in Abweichung von den Kriterien 1–7 in Abs. 3 zu Versuchszwecken befristete Pflanzbewilligungen erteilen. *
@@ -167,6 +167,16 @@ Rebflächen unter 400 m², deren Produkte ausschliesslich dem Eigengebrauch dien
 …*
 7
 …*
+8
+Widerrechtlich gepflanzte Reben werden nicht in den kantonalen Rebbaukataster aufgenommen. Der Ebenrain ordnet die Beseitigung widerrechtlich gepflanzter Reben an. *
+9
+Der Ebenrain kann aus Gründen des Pflanzenschutzes die Rodung nicht
+mehr genutzter und nicht mehr gepflegter Reben verfügen. *
+10
+Die Bewirtschafterin bzw. der Bewirtschafter oder die Grundeigentümerin
+bzw. der Grundeigentümer muss die Reben innerhalb von 12 Monaten nach
+Erhalt der Verfügung beseitigen. Nach unbenutztem Ablauf dieser Frist lässt
+der Ebenrain die Reben auf Kosten der bzw. des Fehlbaren beseitigen. *
 4
 
 3.2 Weinlesekontrolle
@@ -190,10 +200,6 @@ Die Bewirtschafterinnen und Bewirtschafter bestimmen ihre Einkellerinnen
 und Einkellerer und geben ihnen ihre Traubenpassdaten zur Einsicht frei. *
 5
 Der Ebenrain stellt den Einkellerinnen und Einkellerern jährlich die Kellerblätter gemäss der Weinverordnung des Bundes6) zur Verfügung. *
-6
-Der Ebenrain legt den Zeitraum und das Verfahren zu den Abs. 3, 4 und 5
-fest. *
-
 3)
 4)
 5)
@@ -212,15 +218,19 @@ GS 37.0488
 
 516.31
 
+Der Ebenrain legt den Zeitraum und das Verfahren zu den Abs. 3, 4 und 5
+fest. *
+6
+
 3.3 Kontrollierte Ursprungsbezeichnung (KUB, AOC)
 § 10
-Produktionsgebiete und Lagen
+Produktionsgebiete, Lagen und regionale Bezeichnungen *
 1
 Die Weinbaugebiete der Kantone Basel-Landschaft, Basel-Stadt und Solothurn bilden je 1 Produktionsgebiet.
 2
-Lagen sind begrenzte Ursprungsgebiete wie: Rebberg, Weingut, Schlossgut,
-Halde mit der ortsbekannten Flur-, Hof-, Kataster- oder anderer geografischer
-Bezeichnung für kleine Rebgebiete. *
+Lagebezeichnungen dürfen als Zusatzbezeichnung verwendet werden. Lagen
+sind begrenzte Ursprungsgebiete wie: Rebberg, Weingut, Schlossgut, Halde
+mit der ortsbekannten Flur-, Hof-, Kataster- oder anderer geografischer Bezeichnung für kleine Rebgebiete. *
 3
 Der Ebenrain: *
 a.
@@ -229,6 +239,11 @@ b.
 entscheidet über die Aufnahme neuer Lagen und die Lagenzugehörigkeit
 von Parzellen;
 c. * …
+4
+Regionale Bezeichnungen sind geografische Ursprungsgebiete, die nicht im
+kantonalen Reblagenverzeichnis aufgeführt sind. Sie dürfen als Zusatzbezeichnung verwendet werden. *
+5
+Regionale Bezeichnungen müssen vor der Verwendung beim Ebenrain beantragt werden. Der Ebenrain führt eine Liste der regionalen Bezeichnungen. *
 § 11
 Weine mit kontrollierter Ursprungsbezeichnung (KUB, AOC)
 1
@@ -244,18 +259,11 @@ b.
 «AOC Basel-Landschaft», «AOC Basel-Stadt», "AOC Solothurn».
 § 12
 
-Weinbezeichnung mit Gebietshinweis (Kanton, Gemeinde, Lage)
+Weinbezeichnung mit Gebietshinweis (Kanton, Gemeinde, regionale Bezeichnung, Lage) *
 1
 Die Weine können zusätzlich:
 a.
 als «Baselbieter Wein», «Basler Wein» oder «Solothurner Wein» bezeichnet werden, wenn die Trauben aus dem betreffenden Produktionsgebiet stammen;
-b. * den Namen einer Gemeinde tragen; sie müssen zu mindestens 70 % aus
-Trauben dieser Gemeinde und dürfen zu höchstens 30 % aus Trauben
-anderer Gemeinden des gleichen Produktionsgebietes hergestellt werden;
-c.
-den Namen einer Lage tragen. Sie müssen zu 100 % aus Trauben dieser
-Lage hergestellt werden. Die Lage muss im kantonalen Verzeichnis enthalten sein.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 37.0488
@@ -263,9 +271,21 @@ GS 37.0488
 516.31
 
 6
+b. *
 
+den Namen einer Gemeinde oder einer regionalen Bezeichnung tragen;
+sie müssen zu mindestens 70 % aus Trauben dieser Gemeinde oder dieser regionalen Bezeichnung und dürfen zu höchstens 30 % aus Trauben
+anderer Gemeinden oder anderer regionaler Bezeichnungen des gleichen
+Produktionsgebietes hergestellt werden;
+c.
+den Namen einer Lage tragen. Sie müssen zu 100 % aus Trauben dieser
+Lage hergestellt werden. Die Lage muss im kantonalen Verzeichnis enthalten sein.
+2
+Ein Los mit Weinbezeichnungen muss nach nachvollziehbaren und rückverfolgbaren Kriterien von den anderen unterschieden werden können. *
 § 13
+
 Weinbezeichnung mit Hinweis auf ein historisches Gebäude
+oder auf einen umfriedeten Rebberg *
 1
 Als «Schloss» kann ein Wein mit kontrollierter Ursprungsbezeichnung bezeichnet werden, der aus Parzellen stammt, die eine homogene Produktionseinheit bilden und zu einem Grundbesitz oder Rebberg gehören, auf dem sich
 ein Gebäude befindet oder befand, welches traditionsgemäss als Schloss bezeichnet wird.
@@ -274,20 +294,37 @@ Die Bezeichnung wird aus dem Ausdruck «Schloss», verbunden mit dem Namen des t
 3
 Dasselbe gilt für Bezeichnungen anderer historischer Gebäude wie Turm,
 Landsitz, Abtei.
+4
+Als «Clos» kann ein Wein aus einem umfriedeten (ummauerten oder umzäunten) Rebberg bezeichnet werden. *
 § 14
-Hervorgehobene Lese
+Zusätzliche hervorhebende Bezeichnungen *
 1
-Als «Auslese», «Sélection» kann ein Wein mit kontrollierter Ursprungsbezeichnung bezeichnet werden, den die Produzentin oder der Produzent hervorheben will. *
+Als «Auslese»/«Sélection», «Grosses Gewächs»/«Grand Cru», «Erste
+Lage»/«Premier Cru» kann ein Wein mit kontrollierter Ursprungsbezeichnung
+bezeichnet werden, den die Produzentin oder der Produzent hervorheben will. *
 2
 Pro Sorte, Jahrgang und Ursprungsbezeichnung, gegebenenfalls ergänzt
 durch die kantonalen Zusatzbezeichnungen, darf pro Betrieb nur 1 Los als
-Auslese bezeichnet werden. *
+«Auslese»/«Sélection»,
+«Grosses
+Gewächs»/«Grand
+Cru»,
+«Erste
+Lage»/«Premier Cru» bezeichnet werden. *
 3
 Das Los muss nach nachvollziehbaren und rückverfolgbaren Kriterien von
 den anderen unterschieden werden können. Die Kriterien sind schriftlich festzuhalten und die Einhaltung ist zu dokumentieren.
 § 15 *
 
 …
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 37.0488
+
+7
+
+516.31
 
 § 15a * Spätlese
 1
@@ -297,19 +334,11 @@ Kontrollierte Ursprungsbezeichnung, gegebenenfalls ergänzt durch die kantonalen
 § 15b * Beerenauslese
 1
 Wein mit kontrollierter Ursprungsbezeichnung, erzeugt aus Trauben mit Edelfäulebefall mit einem natürlichen Mindestzuckergehalt von mindestens
-125 °Oechsle. Jede Anreicherung bzw. Konzentration ist verboten. *
+110.2 °Oechsle. Jede Anreicherung bzw. Konzentration ist verboten. *
 § 15c * Reserve, Réserve
 1
 Wein mit kontrollierter Ursprungsbezeichnung, der nach einem Reifungsprozess von mindestens 18 Monaten ab dem 1. Oktober des Erntejahrs für Rotweine bzw. von 12 Monaten ab dem 1. Oktober des Erntejahrs für Weissweine
 auf den Markt gelangt.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 37.0488
-
-7
-
-516.31
-
 § 16
 Rebsorten
 1
@@ -338,7 +367,15 @@ Der Ebenrain kann weitere Anbausysteme bewilligen. *
 Mindestzuckergehalt
 1
 Der Mindest-Oechslegrad für Trauben, die für Weine mit kontrollierter Ursprungsbezeichnung bestimmt sind, beträgt:
-a. * für die weissen Sorten 65 °Oechsle;
+a. * für alle weissen Sorten 65 °Oechsle;
+* Änderungstabellen am Schluss des Erlasses
+
+GS 37.0488
+
+8
+
+516.31
+
 b. * für alle roten Sorten 70 °Oechsle.
 2
 …*
@@ -361,14 +398,6 @@ werden. *
 …*
 5
 …*
-* Änderungstabellen am Schluss des Erlasses
-
-GS 37.0488
-
-8
-
-516.31
-
 § 20
 Weinbereitung
 1
@@ -380,7 +409,7 @@ darf höchstens 10 % Weisswein beinhalten. *
 Oeil de Perdrix ist Roséwein mit KUB/AOC, hergestellt aus Trauben der Sorte
 Blauburgunder. Er darf ausschliesslich mit bis zu 10 % Grau- oder Weissburgunder oder deren Mischung verschnitten werden. *
 4
-Weine mit KUB/AOC dürfen maximal um 2,5 Volumenprozent Alkohol auf maximal 15 Volumenprozent Gesamtalkoholgehalt angereichert werden. *
+Weine mit KUB/AOC dürfen auf maximal 15 Volumenprozent Gesamtalkoholgehalt angereichert werden. *
 5
 Der Gehalt an flüchtiger Säure für Weine, die nach einem besonderen Verfahren hergestellt wurden, darf folgende Werte nicht überschreiten: *
 a.
@@ -388,8 +417,19 @@ a.
 b.
 35 Milliäquivalent pro Liter bei Eiswein.
 6
-Die Süssung von Weinen mit KUB/AOC ist zugelassen, wenn die Bedingungen nach Anlage 11 zu Anhang 9 der Verordnung des EDI über Getränke vom
-16. Dezember 20168) erfüllt sind. *
+Die Süssung von Weinen mit KUB/AOC ist zugelassen, wenn die Bedingungen nach Anhang 9 der Verordnung des EDI über Getränke vom 16. Dezember 20168) erfüllt sind. *
+
+7) Milliäquivalent entspricht 0,06 g/l flüchtiger Säure.
+8) SR 817.022.12
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 37.0488
+
+9
+
+516.31
+
 § 21
 Analyse und sensorische Prüfung
 1
@@ -407,33 +447,16 @@ Die sensorische Prüfung erfolgt nach der geltenden Norm der Organisation
 Internationale de la Vigne et du Vin (OIV). Sie ist bestanden, wenn mindestens
 60 von 100 Punkten erreicht werden.
 5
-Die Analyse und sensorische Prüfung entfallen für Weine, die mit einem anerkannten Label wie «Vinatura» oder «Winzerwy» versehen werden dürfen. Der
-Ebenrain entscheidet über die Anerkennung der Label. *
+Die Analyse und sensorische Prüfung entfallen für Weine, die mit einem anerkannten Label versehen werden dürfen. Der Ebenrain entscheidet über die Anerkennung der Label. *
 § 22
 Ablauf der Analyse und der sensorischen Prüfung *
 1
 Der Ebenrain: *
 a. * legt die zu kontrollierenden Weine, die Anzahl Stichproben und den Ablauf fest;
-
-7) Milliäquivalent entspricht 0,06 g/l flüchtiger Säure.
-8) SR 817.022.12
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 37.0488
-
-516.31
-
-9
-b. *
-c. *
-d. *
-
-teilt den Erzeugerinnen und Erzeugern die Resultate der Analyse und der
+b. * teilt den Erzeugerinnen und Erzeugern die Resultate der Analyse und der
 sensorischen Prüfung schriftlich mit;
-entzieht fehlerhaften Weinen die Bezeichnung «kontrollierte Ursprungsbezeichnung»;
-kann für die Durchführung der Analyse und der sensorischen Prüfung direkt mit geeigneten Institutionen zusammenarbeiten.
-
+c. * entzieht fehlerhaften Weinen die Bezeichnung «kontrollierte Ursprungsbezeichnung»;
+d. * kann für die Durchführung der Analyse und der sensorischen Prüfung direkt mit geeigneten Institutionen zusammenarbeiten.
 § 23
 Anhörung
 1
@@ -448,6 +471,13 @@ Der Ebenrain oder die durch den Ebenrain mit der Durchführung beauftragte
 Institution erhebt für die Analyse und die sensorische Prüfung eine Gebühr von
 CHF 50.– bis CHF 500.– pro Stichprobe. *
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 37.0488
+
+516.31
+
+10
 4 Schlussbestimmungen
 § 25
 1
@@ -473,10 +503,10 @@ GS 37.0488
 
 516.31
 
-10
+11
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -872,8 +902,8 @@ GS 37.0488
 
 516.31
 
-11
-Beschluss
+12
+Beschlussdatum
 
 Inkraft seit
 
@@ -1299,8 +1329,8 @@ GS 37.0488
 
 516.31
 
-12
-Beschluss
+13
+Beschlussdatum
 
 Inkraft seit
 
@@ -1390,18 +1420,248 @@ Inhalt geändert
 
 GS 2019.028
 
+06.05.2025
+
+01.05.2025
+
+§ 1 Abs. 1
+
+geändert
+
+GS 2025.016
+
+06.05.2025
+
+01.05.2025
+
+§ 6 Abs. 4
+
+geändert
+
+GS 2025.016
+
+06.05.2025
+
+01.05.2025
+
+§ 8 Abs. 8
+
+eingefügt
+
+GS 2025.016
+
+06.05.2025
+
+01.05.2025
+
+§ 8 Abs. 9
+
+eingefügt
+
+GS 2025.016
+
+06.05.2025
+
+01.05.2025
+
+§ 8 Abs. 10
+
+eingefügt
+
+GS 2025.016
+
+06.05.2025
+
+01.05.2025
+
+§ 10
+
+Titel geändert
+
+GS 2025.016
+
+06.05.2025
+
+01.05.2025
+
+§ 10 Abs. 2
+
+geändert
+
+GS 2025.016
+
+06.05.2025
+
+01.05.2025
+
+§ 10 Abs. 4
+
+eingefügt
+
+GS 2025.016
+
+06.05.2025
+
+01.05.2025
+
+§ 10 Abs. 5
+
+eingefügt
+
+GS 2025.016
+
+06.05.2025
+
+01.05.2025
+
+§ 12
+
+Titel geändert
+
+GS 2025.016
+
+06.05.2025
+
+01.05.2025
+
+§ 12 Abs. 1, Bst. b.
+
+geändert
+
+GS 2025.016
+
+06.05.2025
+
+01.05.2025
+
+§ 12 Abs. 2
+
+eingefügt
+
+GS 2025.016
+
+06.05.2025
+
+01.05.2025
+
+§ 13
+
+Titel geändert
+
+GS 2025.016
+
+06.05.2025
+
+01.05.2025
+
+§ 13 Abs. 4
+
+eingefügt
+
+GS 2025.016
+
+06.05.2025
+
+01.05.2025
+
+§ 14
+
+Titel geändert
+
+GS 2025.016
+
+06.05.2025
+
+01.05.2025
+
+§ 14 Abs. 1
+
+geändert
+
+GS 2025.016
+
+06.05.2025
+
+01.05.2025
+
+§ 14 Abs. 2
+
+geändert
+
+GS 2025.016
+
+06.05.2025
+
+01.05.2025
+
+§ 15b Abs. 1
+
+geändert
+
+GS 2025.016
+
+06.05.2025
+
+01.05.2025
+
+§ 18 Abs. 1, Bst. a.
+
+geändert
+
+GS 2025.016
+
+06.05.2025
+
+01.05.2025
+
+§ 20 Abs. 4
+
+geändert
+
+GS 2025.016
+
+06.05.2025
+
+01.05.2025
+
+§ 20 Abs. 6
+
+geändert
+
+GS 2025.016
+
+06.05.2025
+
+01.05.2025
+
+§ 21 Abs. 5
+
+geändert
+
+GS 2025.016
+
+06.05.2025
+
+01.05.2025
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2025.016
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 37.0488
 
 516.31
 
-13
+14
 
-Änderungstabelle - Nach Artikel
+Änderungstabelle - Nach Paragraf
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -1418,6 +1678,16 @@ Erlass
 Erstfassung
 
 GS 37.0488
+
+§ 1 Abs. 1
+
+06.05.2025
+
+01.05.2025
+
+geändert
+
+GS 2025.016
 
 § 2 Abs. 1
 
@@ -1659,6 +1929,16 @@ geändert
 
 GS 2019.028
 
+§ 6 Abs. 4
+
+06.05.2025
+
+01.05.2025
+
+geändert
+
+GS 2025.016
+
 § 6 Abs. 5
 
 11.06.2019
@@ -1760,453 +2040,6 @@ geändert
 GS 2019.028
 
 § 8 Abs. 5
-
-11.06.2019
-
-01.07.2019
-
-geändert
-
-GS 2019.028
-
-§ 8 Abs. 6
-
-23.09.2014
-
-01.07.2014
-
-eingefügt
-
-GS 2014.097
-
-§ 8 Abs. 6
-
-11.06.2019
-
-01.07.2019
-
-aufgehoben
-
-GS 2019.028
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 37.0488
-
-516.31
-
-14
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
-
-§ 8 Abs. 7
-
-23.09.2014
-
-01.07.2014
-
-eingefügt
-
-GS 2014.097
-
-§ 8 Abs. 7
-
-11.06.2019
-
-01.07.2019
-
-aufgehoben
-
-GS 2019.028
-
-§ 9 Abs. 1
-
-11.06.2019
-
-01.07.2019
-
-geändert
-
-GS 2019.028
-
-§ 9 Abs. 2
-
-11.06.2019
-
-01.07.2019
-
-geändert
-
-GS 2019.028
-
-§ 9 Abs. 2bis
-
-11.06.2019
-
-01.07.2019
-
-eingefügt
-
-GS 2019.028
-
-§ 9 Abs. 3
-
-11.06.2019
-
-01.07.2019
-
-geändert
-
-GS 2019.028
-
-§ 9 Abs. 4
-
-11.06.2019
-
-01.07.2019
-
-eingefügt
-
-GS 2019.028
-
-§ 9 Abs. 5
-
-11.06.2019
-
-01.07.2019
-
-eingefügt
-
-GS 2019.028
-
-§ 9 Abs. 6
-
-11.06.2019
-
-01.07.2019
-
-eingefügt
-
-GS 2019.028
-
-§ 10 Abs. 2
-
-11.06.2019
-
-01.07.2019
-
-geändert
-
-GS 2019.028
-
-§ 10 Abs. 3
-
-11.06.2019
-
-01.07.2019
-
-geändert
-
-GS 2019.028
-
-§ 10 Abs. 3, Bst. c.
-
-11.06.2019
-
-01.07.2019
-
-aufgehoben
-
-GS 2019.028
-
-§ 11 Abs. 2
-
-11.06.2019
-
-01.07.2019
-
-geändert
-
-GS 2019.028
-
-§ 12 Abs. 1, Bst. b.
-
-11.06.2019
-
-01.07.2019
-
-geändert
-
-GS 2019.028
-
-§ 14 Abs. 1
-
-23.09.2014
-
-01.07.2014
-
-geändert
-
-GS 2014.097
-
-§ 14 Abs. 2
-
-23.09.2014
-
-01.07.2014
-
-geändert
-
-GS 2014.097
-
-§ 15
-
-11.06.2019
-
-01.07.2019
-
-aufgehoben
-
-GS 2019.028
-
-§ 15a
-
-23.09.2014
-
-01.07.2014
-
-eingefügt
-
-GS 2014.097
-
-§ 15b
-
-23.09.2014
-
-01.07.2014
-
-eingefügt
-
-GS 2014.097
-
-§ 15b Abs. 1
-
-11.06.2019
-
-01.07.2019
-
-geändert
-
-GS 2019.028
-
-§ 15c
-
-23.09.2014
-
-01.07.2014
-
-eingefügt
-
-GS 2014.097
-
-§ 16 Abs. 2
-
-11.06.2019
-
-01.07.2019
-
-geändert
-
-GS 2019.028
-
-§ 16 Abs. 3
-
-11.06.2019
-
-01.07.2019
-
-geändert
-
-GS 2019.028
-
-§ 17 Abs. 3
-
-11.06.2019
-
-01.07.2019
-
-geändert
-
-GS 2019.028
-
-§ 18 Abs. 1, Bst. a.
-
-11.06.2019
-
-01.07.2019
-
-geändert
-
-GS 2019.028
-
-§ 18 Abs. 1, Bst. b.
-
-11.06.2019
-
-01.07.2019
-
-geändert
-
-GS 2019.028
-
-§ 18 Abs. 2
-
-11.06.2019
-
-01.07.2019
-
-aufgehoben
-
-GS 2019.028
-
-§ 19 Abs. 1
-
-23.09.2014
-
-01.07.2014
-
-geändert
-
-GS 2014.097
-
-§ 19 Abs. 2
-
-11.06.2019
-
-01.07.2019
-
-geändert
-
-GS 2019.028
-
-§ 19 Abs. 3
-
-11.06.2019
-
-01.07.2019
-
-geändert
-
-GS 2019.028
-
-§ 19 Abs. 4
-
-23.09.2014
-
-01.07.2014
-
-aufgehoben
-
-GS 2014.097
-
-§ 19 Abs. 5
-
-23.09.2014
-
-01.07.2014
-
-geändert
-
-GS 2014.097
-
-§ 19 Abs. 5
-
-11.06.2019
-
-01.07.2019
-
-aufgehoben
-
-GS 2019.028
-
-§ 20 Abs. 2
-
-23.09.2014
-
-01.07.2014
-
-eingefügt
-
-GS 2014.097
-
-§ 20 Abs. 3
-
-23.09.2014
-
-01.07.2014
-
-eingefügt
-
-GS 2014.097
-
-§ 20 Abs. 4
-
-23.09.2014
-
-01.07.2014
-
-eingefügt
-
-GS 2014.097
-
-§ 20 Abs. 5
-
-23.09.2014
-
-01.07.2014
-
-eingefügt
-
-GS 2014.097
-
-§ 20 Abs. 6
-
-11.06.2019
-
-01.07.2019
-
-eingefügt
-
-GS 2019.028
-
-§ 21 Abs. 5
-
-11.06.2019
-
-01.07.2019
-
-geändert
-
-GS 2019.028
-
-§ 22
-
-11.06.2019
-
-01.07.2019
-
-Titel geändert
-
-GS 2019.028
-
-§ 22 Abs. 1
 
 11.06.2019
 
@@ -2225,13 +2058,660 @@ GS 37.0488
 15
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
 Wirkung
 
 Publiziert mit
+
+§ 8 Abs. 6
+
+23.09.2014
+
+01.07.2014
+
+eingefügt
+
+GS 2014.097
+
+§ 8 Abs. 6
+
+11.06.2019
+
+01.07.2019
+
+aufgehoben
+
+GS 2019.028
+
+§ 8 Abs. 7
+
+23.09.2014
+
+01.07.2014
+
+eingefügt
+
+GS 2014.097
+
+§ 8 Abs. 7
+
+11.06.2019
+
+01.07.2019
+
+aufgehoben
+
+GS 2019.028
+
+§ 8 Abs. 8
+
+06.05.2025
+
+01.05.2025
+
+eingefügt
+
+GS 2025.016
+
+§ 8 Abs. 9
+
+06.05.2025
+
+01.05.2025
+
+eingefügt
+
+GS 2025.016
+
+§ 8 Abs. 10
+
+06.05.2025
+
+01.05.2025
+
+eingefügt
+
+GS 2025.016
+
+§ 9 Abs. 1
+
+11.06.2019
+
+01.07.2019
+
+geändert
+
+GS 2019.028
+
+§ 9 Abs. 2
+
+11.06.2019
+
+01.07.2019
+
+geändert
+
+GS 2019.028
+
+§ 9 Abs. 2bis
+
+11.06.2019
+
+01.07.2019
+
+eingefügt
+
+GS 2019.028
+
+§ 9 Abs. 3
+
+11.06.2019
+
+01.07.2019
+
+geändert
+
+GS 2019.028
+
+§ 9 Abs. 4
+
+11.06.2019
+
+01.07.2019
+
+eingefügt
+
+GS 2019.028
+
+§ 9 Abs. 5
+
+11.06.2019
+
+01.07.2019
+
+eingefügt
+
+GS 2019.028
+
+§ 9 Abs. 6
+
+11.06.2019
+
+01.07.2019
+
+eingefügt
+
+GS 2019.028
+
+§ 10
+
+06.05.2025
+
+01.05.2025
+
+Titel geändert
+
+GS 2025.016
+
+§ 10 Abs. 2
+
+11.06.2019
+
+01.07.2019
+
+geändert
+
+GS 2019.028
+
+§ 10 Abs. 2
+
+06.05.2025
+
+01.05.2025
+
+geändert
+
+GS 2025.016
+
+§ 10 Abs. 3
+
+11.06.2019
+
+01.07.2019
+
+geändert
+
+GS 2019.028
+
+§ 10 Abs. 3, Bst. c.
+
+11.06.2019
+
+01.07.2019
+
+aufgehoben
+
+GS 2019.028
+
+§ 10 Abs. 4
+
+06.05.2025
+
+01.05.2025
+
+eingefügt
+
+GS 2025.016
+
+§ 10 Abs. 5
+
+06.05.2025
+
+01.05.2025
+
+eingefügt
+
+GS 2025.016
+
+§ 11 Abs. 2
+
+11.06.2019
+
+01.07.2019
+
+geändert
+
+GS 2019.028
+
+§ 12
+
+06.05.2025
+
+01.05.2025
+
+Titel geändert
+
+GS 2025.016
+
+§ 12 Abs. 1, Bst. b.
+
+11.06.2019
+
+01.07.2019
+
+geändert
+
+GS 2019.028
+
+§ 12 Abs. 1, Bst. b.
+
+06.05.2025
+
+01.05.2025
+
+geändert
+
+GS 2025.016
+
+§ 12 Abs. 2
+
+06.05.2025
+
+01.05.2025
+
+eingefügt
+
+GS 2025.016
+
+§ 13
+
+06.05.2025
+
+01.05.2025
+
+Titel geändert
+
+GS 2025.016
+
+§ 13 Abs. 4
+
+06.05.2025
+
+01.05.2025
+
+eingefügt
+
+GS 2025.016
+
+§ 14
+
+06.05.2025
+
+01.05.2025
+
+Titel geändert
+
+GS 2025.016
+
+§ 14 Abs. 1
+
+23.09.2014
+
+01.07.2014
+
+geändert
+
+GS 2014.097
+
+§ 14 Abs. 1
+
+06.05.2025
+
+01.05.2025
+
+geändert
+
+GS 2025.016
+
+§ 14 Abs. 2
+
+23.09.2014
+
+01.07.2014
+
+geändert
+
+GS 2014.097
+
+§ 14 Abs. 2
+
+06.05.2025
+
+01.05.2025
+
+geändert
+
+GS 2025.016
+
+§ 15
+
+11.06.2019
+
+01.07.2019
+
+aufgehoben
+
+GS 2019.028
+
+§ 15a
+
+23.09.2014
+
+01.07.2014
+
+eingefügt
+
+GS 2014.097
+
+§ 15b
+
+23.09.2014
+
+01.07.2014
+
+eingefügt
+
+GS 2014.097
+
+§ 15b Abs. 1
+
+11.06.2019
+
+01.07.2019
+
+geändert
+
+GS 2019.028
+
+§ 15b Abs. 1
+
+06.05.2025
+
+01.05.2025
+
+geändert
+
+GS 2025.016
+
+§ 15c
+
+23.09.2014
+
+01.07.2014
+
+eingefügt
+
+GS 2014.097
+
+§ 16 Abs. 2
+
+11.06.2019
+
+01.07.2019
+
+geändert
+
+GS 2019.028
+
+§ 16 Abs. 3
+
+11.06.2019
+
+01.07.2019
+
+geändert
+
+GS 2019.028
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 37.0488
+
+516.31
+
+16
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
+§ 17 Abs. 3
+
+11.06.2019
+
+01.07.2019
+
+geändert
+
+GS 2019.028
+
+§ 18 Abs. 1, Bst. a.
+
+11.06.2019
+
+01.07.2019
+
+geändert
+
+GS 2019.028
+
+§ 18 Abs. 1, Bst. a.
+
+06.05.2025
+
+01.05.2025
+
+geändert
+
+GS 2025.016
+
+§ 18 Abs. 1, Bst. b.
+
+11.06.2019
+
+01.07.2019
+
+geändert
+
+GS 2019.028
+
+§ 18 Abs. 2
+
+11.06.2019
+
+01.07.2019
+
+aufgehoben
+
+GS 2019.028
+
+§ 19 Abs. 1
+
+23.09.2014
+
+01.07.2014
+
+geändert
+
+GS 2014.097
+
+§ 19 Abs. 2
+
+11.06.2019
+
+01.07.2019
+
+geändert
+
+GS 2019.028
+
+§ 19 Abs. 3
+
+11.06.2019
+
+01.07.2019
+
+geändert
+
+GS 2019.028
+
+§ 19 Abs. 4
+
+23.09.2014
+
+01.07.2014
+
+aufgehoben
+
+GS 2014.097
+
+§ 19 Abs. 5
+
+23.09.2014
+
+01.07.2014
+
+geändert
+
+GS 2014.097
+
+§ 19 Abs. 5
+
+11.06.2019
+
+01.07.2019
+
+aufgehoben
+
+GS 2019.028
+
+§ 20 Abs. 2
+
+23.09.2014
+
+01.07.2014
+
+eingefügt
+
+GS 2014.097
+
+§ 20 Abs. 3
+
+23.09.2014
+
+01.07.2014
+
+eingefügt
+
+GS 2014.097
+
+§ 20 Abs. 4
+
+23.09.2014
+
+01.07.2014
+
+eingefügt
+
+GS 2014.097
+
+§ 20 Abs. 4
+
+06.05.2025
+
+01.05.2025
+
+geändert
+
+GS 2025.016
+
+§ 20 Abs. 5
+
+23.09.2014
+
+01.07.2014
+
+eingefügt
+
+GS 2014.097
+
+§ 20 Abs. 6
+
+11.06.2019
+
+01.07.2019
+
+eingefügt
+
+GS 2019.028
+
+§ 20 Abs. 6
+
+06.05.2025
+
+01.05.2025
+
+geändert
+
+GS 2025.016
+
+§ 21 Abs. 5
+
+11.06.2019
+
+01.07.2019
+
+geändert
+
+GS 2019.028
+
+§ 21 Abs. 5
+
+06.05.2025
+
+01.05.2025
+
+geändert
+
+GS 2025.016
+
+§ 22
+
+11.06.2019
+
+01.07.2019
+
+Titel geändert
+
+GS 2019.028
+
+§ 22 Abs. 1
+
+11.06.2019
+
+01.07.2019
+
+geändert
+
+GS 2019.028
 
 § 22 Abs. 1, Bst. a.
 
@@ -2313,96 +2793,112 @@ Inhalt geändert
 
 GS 2019.028
 
+Anhang 1
+
+06.05.2025
+
+01.05.2025
+
+Inhalt geändert
+
+GS 2025.016
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 37.0488
 
 1
 
-Anhang zu SGS 516.31, Stand 1. Juli 2019
+516.31 – Anhang 1
 
-Anhang 1
+Anhang 1 – Zugelassene Rebsorten
+
+Stand 01.05.2025
+
 Die für die Weinherstellung zugelassenen Rebsorten gemäss § 16 Abs. 1 sind:
 Bacchus
-Bianca
-Blauburgunder
-Cabernet Carbon
-Cabernet Cubin
-Cabernet Franc
-Cabernet Mitos
-Cabertin, VB 91-26-18
-CAL 1-15
-CAL 1-22
-CAL 1-29
-CAL 1-36
-Carminoir
-Chardoris
-Dakapo
-Divico (IRAC 2091)
-Dunkelfelder
-Falkensteiner
-Gamaret
-Gewürztraminer
-Interspezifische rot
-Johanniter
-Lemberger (Blaufränkisch)
-Malbec
-Maréchal Foch
-Morio Muskat
-Muscat bleu
-Nobling
-Pinot blanc
-Prior
-Regent
-Réselle
-Riesling-Silvaner
-Saphira
-Schiller
-Solaris
-St. Laurent
-Triumph vom Elsass
-VB CAL 6-04
-Versuchssorten rot
-Zala Gyöngye
-
 Baco noir
-Birstaler Muskat
+Blauburgunder / Pinot Noir
 Cabernet blanc (VB 91-26-01)
+Cabernet Carbon
 Cabernet Cortis
+Cabernet Cubin
 Cabernet Dorsa
+Cabernet Franc
 Cabernet Jura
+Cabernet Mitos
+Cabernet Noir
 Cabernet Sauvignon
+Cabertin, VB 91-26-17
 CAL 1-14
 CAL 1-20
 CAL 1-28
+CAL 1-29
 CAL 1-33
-CAL 6-15
+CAL 1-36
+Calardis blanc
+Carminoir
+Chambourcin
 Chardonnay
+Chardoris
 Charmont
+Chenin blanc
+Completer
+Dakapo
 Diolynoir
+Divico (IRAC 2091)
+Divona (IRAC 2060)
+Donauriesling
 Dornfelder
+Dunkelfelder
 Elbling
 Galotta
+Gamaret
 Garanoir
+Gewürztraminer
 Gutedel
+Heida, Savagnin blanc
+Interspezifische rot
+
 Interspezifische weiss
+Johanniter
 Kerner
+Laurot
+Lemberger (Blaufränkisch)
 Léon Millot
+Malbec
 Mara (RAC 3022, C41)
+Maréchal Foch
 Merlot
+Monarch
+Morio Muskat
 Muscaris
+Muscat bleu
 Muscat Oliver
+Nobling
 Ortega
+Pinot blanc
 Pinot gris
+Prior
 Räuschling
+Regent
 Reichensteiner
+Réselle
 Riesling
+Riesling-Silvaner
+Rondo
 Roter Milan
+Saphira
+Sauvignac (VB CAL 6-04)
 Sauvignon blanc
+Sauvignon Soyhières (VB 32-7)
+Sauvitage
 Seyval blanc
+Solaris
 Souvignier gris, FR 392-83
+St. Laurent
 Syrah
-VB 32-7 (Sauvignon Soyhières)
 Vernatsch (Blauer Trollinger)
+Versuchssorten rot
 Versuchssorten weiss
 Zweigelt
