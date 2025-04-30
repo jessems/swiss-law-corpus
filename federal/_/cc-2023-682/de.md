@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2023/682"
 title: "Bundesgesetz vom 17. März 2023 über den Einsatz elektronischer Mittel zur Erfüllung von Behördenaufgaben (EMBAG)"
 short: "EMBAG"
 lang: "de"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/682/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2023-682-20240101-de-xml-3.xml"
+version: "2025-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/682/20250501/de/xml/fedlex-data-admin-ch-eli-cc-2023-682-20250501-de-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Bundesgesetz<br>über den Einsatz elektronischer Mittel zur Erfüllung von Behö
 
 (EMBAG)
 
-vom 17. März 2023 (Stand am 1. Januar 2024)
+vom 17. März 2023 (Stand am 1. Mai 2025)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -34,7 +34,7 @@ Dieses Gesetz soll die Voraussetzungen schaffen für:
 
 <sup>1</sup> Dieses Gesetz gilt für die zentrale Bundesverwaltung.
 
-<sup>2</sup> ... [^3]
+<sup>2</sup> Es gilt auch für Einheiten der dezentralen Bundesverwaltung. Der Bundesrat kann Ausnahmen vorsehen.
 
 <sup>3</sup> Die Parlamentsdienste, die eidgenössischen Gerichte und die Bundesanwaltschaft können sich diesem Gesetz oder Teilen davon durch Vereinbarung mit dem Bundesrat unterstellen.
 
@@ -124,7 +124,7 @@ Die Durchführung von Beschaffungsverfahren nach dem öffentlichen Beschaffungsr
 
 <sup>3</sup> Der Bundesrat kann den Organisationen Verfügungskompetenzen erteilen.
 
-<sup>4</sup> Er kann Aufgaben im Bereich der administrativen Hilfstätigkeit nur an Organisationen übertragen, die durch eine Vereinbarung nach Artikel 4 geschaffen wurden oder an denen sich der Bund nach Artikel 5 beteiligt. Das Bundesgesetz vom 21. Juni 2019[^4] über das öffentliche Beschaffungswesen ist bei der Auswahl der Organisation oder Person nicht anwendbar.
+<sup>4</sup> Er kann Aufgaben im Bereich der administrativen Hilfstätigkeit nur an Organisationen übertragen, die durch eine Vereinbarung nach Artikel 4 geschaffen wurden oder an denen sich der Bund nach Artikel 5 beteiligt. Das Bundesgesetz vom 21. Juni 2019[^3] über das öffentliche Beschaffungswesen ist bei der Auswahl der Organisation oder Person nicht anwendbar.
 
 ###### Art. 9 Open Source Software
 
@@ -156,7 +156,7 @@ Nicht öffentlich zugänglich gemacht werden:
 
 <sup>4</sup> Die Daten werden unentgeltlich, zeitnah, in maschinenlesbarer Form und in einem offenen Format im Internet veröffentlicht. Sie können uneingeschränkt weiterverwendet werden; vorbehalten bleiben spezialgesetzliche Pflichten zur Angabe der Datenquelle.
 
-<sup>5</sup> Für Daten nach Absatz 1, die gemäss dem Archivierungsgesetz vom 26. Juni 1998[^5] archiviert werden, entfällt die Veröffentlichungspflicht. Archivierte Daten, die zur Erfüllung von gesetzlichen Aufgaben beschafft oder generiert wurden und die elektronisch gespeichert und in Sammlungen strukturiert vorliegen, dürfen in begründeten Fällen öffentlich zugänglich gemacht werden.
+<sup>5</sup> Für Daten nach Absatz 1, die gemäss dem Archivierungsgesetz vom 26. Juni 1998[^4] archiviert werden, entfällt die Veröffentlichungspflicht. Archivierte Daten, die zur Erfüllung von gesetzlichen Aufgaben beschafft oder generiert wurden und die elektronisch gespeichert und in Sammlungen strukturiert vorliegen, dürfen in begründeten Fällen öffentlich zugänglich gemacht werden.
 
 <sup>6</sup> Die Verwaltungseinheiten sind nicht verpflichtet, die Daten nach Absatz 1 eigens zum Zweck der Veröffentlichung auf Richtigkeit, Vollständigkeit, Plausibilität oder in anderer Hinsicht zu prüfen.
 
@@ -222,7 +222,7 @@ Pilotversuche können durchgeführt werden, wenn die folgenden Voraussetzungen e
 - f. Der Kreis der Betroffenen wird auf das für den Versuchszweck erforderliche Mass beschränkt.
 - g. Alle vom Versuch, insbesondere von der Bearbeitung von Personendaten betroffenen Personen haben ihre Einwilligung erteilt und können diese jederzeit zurückziehen.
 
-<sup>2</sup> Artikel 35 des Datenschutzgesetzes vom 25. September 2020[^6] bleibt vorbehalten.
+<sup>2</sup> Artikel 35 des Datenschutzgesetzes vom 25. September 2020[^5] bleibt vorbehalten.
 
 <sup>3</sup>
 
@@ -275,7 +275,7 @@ Die Änderung anderer Erlasse wird im Anhang geregelt.
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 2024[^7]<br>Art. 2 Abs. 2 wird zu einem späteren Zeitpunkt in Kraft gesetzt.
+Datum des Inkrafttretens: 1. Januar 2024[^6] <br>Art. 2 Abs. 2: 1. Mai 2025[^7]
 
 Anhang
 
@@ -283,13 +283,13 @@ Anhang
 
 # Änderung anderer Erlasse
 
-...[^8]
+…[^8]
 
 [^1]: SR 101
 [^2]: BBl 2022 804
-[^3]: Noch nicht in Kraft
-[^4]: SR 172.056.1
-[^5]: SR 152.1
-[^6]: SR 235.1
-[^7]: BRB vom 22. Nov. 2023
-[^8]: Die Änd. können unter AS 2023 682 konsultiert werden.
+[^3]: SR 172.056.1
+[^4]: SR 152.1
+[^5]: SR 235.1
+[^6]: BRB vom 22. Nov. 2023
+[^7]: V vom 2. April 2025 (AS 2025 234)
+[^8]: Die Änderungen können unter AS 2023 682 konsultiert werden.
