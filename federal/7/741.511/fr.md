@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/3997_3997_3997"
 title: "Ordonnance du 19 juin 1995 sur la réception par type des véhicules routiers (ORT)"
 short: "ORT"
 lang: "fr"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3997_3997_3997/20240401/fr/xml/fedlex-data-admin-ch-eli-cc-1995-3997_3997_3997-20240401-fr-xml-3.xml"
+version: "2025-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3997_3997_3997/20250501/fr/xml/fedlex-data-admin-ch-eli-cc-1995-3997_3997_3997-20250501-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Ordonnance<br>sur la réception par type des véhicules routiers
 
 (ORT)
 
-du 19 juin 1995 (État le 1<sup>er</sup> avril 2024)
+du 19 juin 1995 (État le 1<sup>er</sup> mai 2025)
 
 Le Conseil fédéral suisse,
 
-vu les art. 12, 103, 104*d*, al. 5, et 106 de la loi fédérale du 19 décembre 1958 <br>sur la circulation routière (LCR)[^1],[^2]
+vu les art. 12, 103 et 106 de la loi fédérale du 19 décembre 1958 sur la circulation routière (LCR)[^1],[^2]
 
 arrête:
 
@@ -47,7 +47,7 @@ Au sens de la présente ordonnance, on entend par:
 - i.[^9] systèmes de véhicules: tous les systèmes d’un type de véhicule soumis à des prescriptions techniques, tels que le dispositif de freinage ou les dispositifs antipollution;
 - k.[^10] constructeur: la personne ou le service responsable, envers l’autorité compétente en matière de réception par type, de toutes les questions relatives à la procédure de réception par type, ainsi que la garantie de conformité de la production. La personne ou le service responsable n’a pas l’obligation de participer directement à toutes les phases de la production du véhicule, du système ou du composant de véhicule qui fait l’objet de la procédure de réception par type;
 - l.[^11] fiche de données: l’attestation délivrée en lieu et place d’une réception par type pour un véhicule bénéficiant d’une réception générale UE;
-- m.[^12] évaluation de conformité: l’attestation écrite, fondée sur un rapport établi par un des organes d’expertise énumérés à l’annexe 2, précisant qu’un objet répond aux prescriptions suisses;
+- m.[^12] évaluation de conformité: l’attestation écrite, fondée sur un rapport d’examen établi par un organe d’expertise reconnu en vertu de l’art. 17, al. 1, précisant qu’un objet répond aux prescriptions suisses;
 - n.[^13] attestation de conformité: l’attestation écrite, fondée sur un rapport d’examen établi par un organe d’expertise étranger, précisant qu’un objet répond aux prescriptions suisses.
 
 # Chapitre 2 Réception par type
@@ -64,7 +64,7 @@ Au sens de la présente ordonnance, on entend par:
 
 Une fiche de données est délivrée en lieu et place d’une réception par type pour un véhicule si le type de véhicule présente toutes les garanties de sécurité et:[^16]
 
-- a. une réception générale-UE a été établie sur la base de prescriptions aux moins équivalentes à celles qui sont en vigueur en Suisse en matière d’équipement et d’expertise; et si
+- a. une réception générale-UE a été établie sur la base de prescriptions aux moins équivalentes à celles qui sont en vigueur en Suisse en matière d’équipement et d’expertise, et si
 - b. les données requises par la Confédération et les cantons sont disponibles.
 
 ###### Art. 4 Dispense de la réception par type
@@ -83,7 +83,7 @@ Une fiche de données est délivrée en lieu et place d’une réception par typ
 
 <sup>6</sup> Les composants de véhicules, les objets d’équipement et les dispositifs de protection, sur lesquels sont apposées d’autres marques de conformité étrangères ou internationales, sont dispensés de la réception par type, si ces marques ont été délivrées en vertu de prescriptions reconnues comme au moins équivalentes aux prescriptions suisses par l’Office fédéral des routes (office fédéral).[^22]
 
-<sup>7</sup> Une évaluation ou une attestation de conformité ou un rapport d’expertise établi par un des organes énumérés à l’annexe 2 suffit pour l’admission des objets visés à l’annexe 1, ch. 2, et de véhicules transformés.[^23]
+<sup>7</sup> Une évaluation ou une attestation de conformité ou un rapport d’examen établi par un organe d’expertise reconnu en vertu de l’art. 17, al. 1, suffit pour l’admission des objets visés à l’annexe 1, ch. 2, et de véhicules transformés.[^23]
 
 ###### Art. 5[^24] Compétence
 
@@ -132,7 +132,7 @@ L’office fédéral refuse la réception par type si l’objet ne satisfait pas
 L’office fédéral, en se référant aux critères pertinents de différenciation et à la classification qui en découle dans le système d’information relatif à l’admission à la circulation et dans le permis de circulation, décide:[^31]
 
 - a s’il y a lieu de modifier la réception par type ou d’en délivrer une nouvelle;
-- b si un nouveau contrôle s’impose; ou
+- b si un nouveau contrôle s’impose, ou
 - c. si une réception étrangère par type, nouvelle ou élargie, est nécessaire.
 
 ## Section 2 Délivrance de la réception par type[^32]
@@ -145,7 +145,7 @@ La réception par type est délivrée si le type de véhicule présente toutes l
 
 - a. une réception générale-UE;
 - b. des réceptions partielles-UE;
-- c.[^34] des déclarations de conformité du constructeur avec rapport d’expertise selon l’art. 14; ou
+- c.[^34] des déclarations de conformité du constructeur avec rapport d’expertise selon l’art. 14, ou
 - d. des réceptions étrangères ou internationales selon l’art. 15.
 
 <sup>2</sup> Si aucun des documents visés à l’al. 1 n’est présenté, la réception par type est délivrée sur la base des expertises techniques de l’objet prévues à la section 3.[^35]
@@ -154,7 +154,7 @@ La réception par type est délivrée si le type de véhicule présente toutes l
 
 La déclaration de conformité est reconnue lorsque:
 
-- a.[^36] le constructeur dispose de l’infrastructure nécessaire à l’exécution de l’expertise ou qu’il confie cette tâche à un organe d’expertise agréé ou désigné par l’autorité compétente de l’État concerné;
+- a.[^36] le constructeur dispose de l’infrastructure nécessaire à l’exécution de l’expertise ou qu’il confie cette tâche à un organe d’expertise accrédité ou désigné par l’autorité compétente de l’État concerné;
 - b.[^37] le constructeur effectue un contrôle systématique de qualité dans l’entreprise (attesté p. ex. par un certificat de qualité ISO 9001, resp. EN 29001) et
 - c. l’office fédéral a accès aux données et aux résultats des expertises.
 
@@ -180,23 +180,101 @@ L’office fédéral conserve les documents sur support électronique pendant au
 
 ## Section 3 Expertise technique[^45]
 
-###### Art. 17[^46] Compétence et exigences[^47]
+###### Art. 17[^46] Compétence
 
-<sup>1</sup> La compétence qui permet d’effectuer l’expertise technique est réglée à l’annexe 2.[^48]
+<sup>1</sup> L’expertise technique doit être effectuée par un organe d’expertise reconnu pour celle-ci.
 
-<sup>2</sup> Pour l’exécution d’expertises techniques, l’office fédéral peut autoriser provisoirement d’autres organes.
+<sup>2</sup> L’office fédéral tient un répertoire des organes d’expertise reconnus, lequel est accessible au public. Dans ce répertoire, des domaines de compétence sont attribués auxdits organes pour des expertises techniques d’objets définis.
 
-<sup>3</sup> Les organes d’expertise doivent prouver, sur la base de normes internationales, leur aptitude à être désignés comme telles.[^49]
+<sup>3</sup> Si aucun organe d’expertise n’est reconnu pour l’exécution d’une expertise technique, l’office fédéral détermine la procédure.
 
-###### Art. 18[^50] Expertise
+###### Art. 17a[^47] Reconnaissance
 
-<sup>1</sup> Le requérant doit charger un organe d’expertise indiqué à l’annexe 2 d’expertiser l’objet.[^51]
+<sup>1</sup> Pour l’exécution d’expertises techniques, l’office fédéral peut reconnaître d’autres organes.
+
+<sup>2</sup> Les services qui souhaitent être reconnus comme organes d’expertise doivent présenter une demande de reconnaissance à l’office fédéral.
+
+<sup>3</sup>
+
+Ils sont reconnus pour l’expertise technique s’ils:
+
+- a. sont accrédités pour l’expertise par le Service d’accréditation suisse (SAS) ou, en vertu des art. 4, al. 3, et 38 de l’ordonnance du 17 juin 1996 sur l’accréditation et la désignation[^48], par un organisme d’accréditation public étranger ou mandaté par un État étranger;
+- b. peuvent démontrer de manière plausible qu’ils disposent de connaissances suffisantes concernant les prescriptions et documents relatifs aux expertises (art. 19) applicables en l’espèce, et
+- c. disposent d’une assurance-responsabilité civile avec un montant de couverture minimum de 10 millions de francs.
+
+<sup>4</sup>
+
+Les services sont reconnus pour une expertise technique selon un plan d’expertise (art. 19*a*) s’ils:
+
+- a. sont accrédités pour une expertise conformément à l’al. 3, let. a, et qu’il ressort de cette accréditation qu’ils disposent de la compétence requise pour l’exécution de l’expertise selon le plan d’expertise, et
+- b. disposent d’une assurance-responsabilité civile au sens de l’al. 3, let. c.
+
+<sup>5</sup> Une assurance-responsabilité civile n’est pas requise si la responsabilité civile est couverte par une autorité publique ou si l’expertise est réalisée par un organe d’expertise public.
+
+<sup>6</sup> Les services doivent présenter la demande d’accréditation au SAS ou à un organisme d’accréditation public étranger ou mandaté par un État étranger.
+
+<sup>7</sup> L’accréditation doit se référer aux prescriptions et documents relatifs aux expertises (art. 19).
+
+<sup>8</sup> Le SAS informe l’office fédéral en cas de modification, de suspension ou de retrait d’une accréditation.
+
+###### Art. 17b[^49] Droits et obligations des organes d’expertise reconnus
+
+<sup>1</sup> Les organes d’expertise reconnus en vertu de l’art. 17, al. 1, sont habilités à délivrer des évaluations de conformité, des attestations de conformité ou des rapports d’examen.
+
+<sup>2</sup> Les organes d’expertise reconnus en vertu de l’art. 17, al. 1, sur la base d’accréditations étrangères doivent informer l’OFROU en cas de modification, de suspension ou de retrait de celles-ci.
+
+<sup>3</sup> Les organes d’expertise reconnus en vertu de l’art. 17, al. 1, doivent communiquer à l’office fédéral toute modification concernant l’assurance-responsabilité civile.
+
+<sup>4</sup> Sur demande, ils doivent fournir à l’office fédéral et aux autorités d’immatriculation des renseignements sur leurs documents de contrôle.
+
+###### Art. 17c[^50] Possibilité de notification
+
+<sup>1</sup> Tout organe d’expertise reconnu est ensuite inscrit à l’annexe 2.
+
+<sup>2</sup>
+
+Son inscription à l’annexe 2 permet sa notification selon:
+
+- a. l’Accord du 21 juin 1999 entre la Confédération suisse et la Communauté européenne relatif à la reconnaissance mutuelle en matière d’évaluation de la conformité[^51];
+- b. l’Accord du 20 mars 1958 concernant l’adoption de Règlements techniques harmonisés de l’ONU applicables aux véhicules à roues et aux équipements et pièces susceptibles d’être montés ou utilisés sur les véhicules à roues et les conditions de reconnaissance réciproque des homologations délivrées conformément à ces Règlements[^52].
+
+<sup>3</sup> Les services qui souhaitent faire l’objet d’une notification doivent présenter une demande de notification à l’office fédéral. Celle-ci peut être déposée en même temps que la demande de reconnaissance.
+
+###### Art. 17d[^53] Annulation de la reconnaissance
+
+<sup>1</sup>
+
+La reconnaissance pour l’exécution d’une expertise technique est annulée:
+
+- a. à la demande de l’organe d’expertise reconnu;
+- b. si les conditions prévues à l’art. 17*a*, al. 3 ou 4 ne sont plus respectées, ou
+- c. si l’organe d’expertise reconnu ne se conforme pas aux prescriptions et documents relatifs aux expertises (art. 19) ni aux plans d’expertise (art. 19*a*).
+
+<sup>2</sup> L’office fédéral prononce l’annulation de la reconnaissance et des éventuelles notifications correspondantes au sens de l’art. 17*c,*al. 2. Un recours contre cette décision n’a pas d’effet suspensif.
+
+###### Art. 18[^54] Expertise
+
+<sup>1</sup> Le requérant doit charger un organe d’expertise reconnu en vertu de l’art. 17, al. 1, d’expertiser l’objet.[^55]
 
 <sup>2</sup> Pour chaque expertise technique, il est établi un procès-verbal qui contient les données nécessaires à l’immatriculation des véhicules et les renseignements importants pour déterminer les causes d’accidents.
 
-###### Art. 19[^52] Prescriptions et documents relatifs aux expertises
+###### Art. 19[^56] Prescriptions et documents relatifs aux expertises
 
-Les prescriptions et les documents relatifs aux expertises se fondent sur l’ordonnance du 19 juin 1995 concernant les exigences techniques requises pour les véhicules routiers (OETV)[^53] ainsi que sur les actes de l’UE et les règlements CEE-ONU qui y sont mentionnés.
+Les prescriptions et les documents relatifs aux expertises se fondent sur:
+
+- a. l’ordonnance du 19 juin 1995 concernant les exigences techniques requises pour les véhicules routiers (OETV)[^57] ainsi que sur les actes et normes internationaux qui y sont mentionnés;
+- b. la présente ordonnance;
+- c. les instructions basées sur l’OETV et sur la présente ordonnance, ainsi que sur d’autres réglementations officielles concernant les expertises techniques.
+
+###### Art. 19a[^58] Plans d’expertise
+
+<sup>1</sup> Si, pour des expertises au sens de l’art. 41, al. 4 et 5, OETV, il n’existe pas de prescriptions et documents relatifs aux expertises, l’organe d’expertise reconnu en vertu de l’art. 17, al. 1, établit son propre plan d’expertise.
+
+<sup>2</sup> La responsabilité de l’exactitude matérielle du plan d’expertise incombe à l’organe d’expertise.
+
+<sup>3</sup> Les plans d’expertise doivent être actualisés régulièrement et soumis tous les deux ans à l’office fédéral pour un contrôle de plausibilité.
+
+<sup>4</sup> Les coûts occasionnés à l’office fédéral pour le contrôle de la plausibilité du plan d’expertise sont à la charge de l’organe d’expertise.
 
 ###### Art. 20 Présentation
 
@@ -204,45 +282,45 @@ Les prescriptions et les documents relatifs aux expertises se fondent sur l’or
 
 <sup>2</sup> Il est responsable de l’état de l’objet à expertiser quant à sa conformité à la série de fabrication et à la sécurité de fonctionnement et, si la formule d’inscription le précise, également de l’arrimage sûr du chargement.
 
-<sup>3</sup> Les véhicules, les châssis et les systèmes de véhicules seront présentés par une personne capable de fournir des renseignements sur leurs caractéristiques techniques et sur l’équipement. …[^54]
+<sup>3</sup> Les véhicules, les châssis et les systèmes de véhicules seront présentés par une personne capable de fournir des renseignements sur leurs caractéristiques techniques et sur l’équipement. …[^59]
 
-###### Art. 21[^55] Lieu de l’expertise technique
+###### Art. 21[^60] Lieu de l’expertise technique
 
-L’organe d’expertise détermine le lieu de l’expertise. Dans la mesure où des locaux, des installations et des pistes d’essais idoines sont disponibles, il est aussi possible d’effectuer l’expertise par exemple chez l’importateur ou le constructeur.
+L’organe d’expertise reconnu en vertu de l’art. 17, al. 1[^61] détermine le lieu de l’expertise. Dans la mesure où des locaux, des installations et des pistes d’essais idoines sont disponibles, il est aussi possible d’effectuer l’expertise par exemple chez l’importateur ou le constructeur.
 
-###### Art. 22[^56]
+###### Art. 22[^62]
 
 ###### Art. 23 Exécution de l’expertise technique de composants de véhicules, d’objets d’équipement et de dispositifs de protection
 
-<sup>1</sup> À l’occasion de l’expertise technique de composants de véhicules, d’objets d’équipement et de dispositifs de protection, l’organe d’expertise peut conserver un modèle comme pièce justificative ou élément de comparaison.
+<sup>1</sup> À l’occasion de l’expertise technique de composants de véhicules, d’objets d’équipement et de dispositifs de protection, l’organe d’expertise reconnu en vertu de l’art. 17, al. 1 peut conserver un modèle comme pièce justificative ou élément de comparaison.
 
 <sup>2</sup> Aucune indemnité ne peut être requise pour des objets endommagés ou devenus inutilisables lors de l’expertise technique. Sur demande, les objets seront restitués au requérant.
 
 ###### Art. 24 Communication des défauts
 
-Si à la suite de l’expertise technique, il s’avère que l’objet expertisé ne satisfait pas en tout ou partie aux prescriptions suisses, l’organe d’expertise communiquera les défauts par écrit au requérant.
+Si à la suite de l’expertise technique, il s’avère que l’objet expertisé ne satisfait pas en tout ou partie aux prescriptions suisses, l’organe d’expertise reconnu en vertu de l’art. 17, al. 1 communiquera les défauts par écrit au requérant.
 
 ###### Art. 25 Marques de conformité
 
 <sup>1</sup> Conjointement à la réception par type établie par ses soins pour les composants de véhicules, les objets d’équipement ou les dispositifs de protection, l’organe de réception délivre une marque de conformité qui devra être apposée de manière indélébile sur tous les objets réceptionnés qui vont être mis sur le marché.
 
-<sup>2</sup> Les importateurs de composants de véhicules, d’objets d’équipement ou de dispositifs de protection doivent garantir, que la réception par type est délivrée, même si une marque de conformité existe pour l’objet en question.[^57]
+<sup>2</sup> Les importateurs de composants de véhicules, d’objets d’équipement ou de dispositifs de protection doivent garantir, que la réception par type est délivrée, même si une marque de conformité existe pour l’objet en question.[^63]
 
 # Chapitre 3 Vérification de conformité
 
 ###### Art. 26 Principes
 
-<sup>1</sup> L’office fédéral peut ordonner en tout temps des vérifications de conformité.[^58]
+<sup>1</sup> L’office fédéral peut ordonner en tout temps des vérifications de conformité.[^64]
 
-<sup>2</sup> La vérification de conformité est effectuée par l’office fédéral sur la base des documents ou en collaboration avec l’organe d’expertise compétent.[^59]
+<sup>2</sup> La vérification de conformité est effectuée par l’office fédéral sur la base des documents ou en collaboration avec l’organe d’expertise compétent reconnu en vertu de l’art. 17, al. 1.[^65]
 
-<sup>3</sup> Les frais résultant de la vérification de conformité et des mesures y relatives sont à la charge du titulaire de la réception par type. Lorsqu’il existe une réception par type étrangère, les frais sont à la charge de l’importateur.[^60]
+<sup>3</sup> Les frais résultant de la vérification de conformité et des mesures y relatives sont à la charge du titulaire de la réception par type. Lorsqu’il existe une réception par type étrangère, les frais sont à la charge de l’importateur.[^66]
 
-<sup>4</sup> Les vérifications de conformité peuvent être ordonnées pour des objets déjà admis au moyen d’une fiche de données, d’une évaluation ou d’une attestation de conformité.[^61]
+<sup>4</sup> Les vérifications de conformité peuvent être ordonnées pour des objets déjà admis au moyen d’une fiche de données, d’une évaluation ou d’une attestation de conformité.[^67]
 
 ###### Art. 27 Procédure pour le premier contrôle par sondage
 
-<sup>1</sup> L’office fédéral choisit au hasard l’échantillon test parmi un lot d’échantillons du type concerné ou charge l’organe d’expertise d’effectuer ce choix.[^62]
+<sup>1</sup> L’office fédéral choisit au hasard l’échantillon test parmi un lot d’échantillons du type concerné ou charge l’organe d’expertise reconnu en vertu de l’art. 17, al. 1 d’effectuer ce choix.[^68]
 
 <sup>2</sup> La vérification de conformité est effectuée selon les prescriptions d’expertise qui ont servi de base à la délivrance de la réception par type.
 
@@ -254,22 +332,22 @@ Si à la suite de l’expertise technique, il s’avère que l’objet expertis�
 
 Si lors du premier contrôle par sondage, il est constaté que l’objet contrôlé n’est pas conforme à l’objet réceptionné, le titulaire de la réception par type est tenu de communiquer dans les 30 jours à l’office fédéral s’il:
 
-- a. reconnaît le résultat du contrôle et s’il s’engage à lancer une action de rappel, de contrôle et de remise en état au sens de l’art. 31*b*; ou s’il
-- b. demande qu’un contrôle définitif par sondage au sens de l’art. 30 soit effectué.[^63]
+- a. reconnaît le résultat du contrôle et s’il s’engage à lancer une action de rappel, de contrôle et de remise en état au sens de l’art. 31*b*, ou s’il
+- b. demande qu’un contrôle définitif par sondage au sens de l’art. 30 soit effectué.[^69]
 
 <sup>2</sup> La procédure est identique lorsque le résultat négatif du contrôle relève d’une vérification de conformité étrangère.
 
-###### Art. 29[^64]
+###### Art. 29[^70]
 
 ###### Art. 30 Contrôle définitif par sondage
 
 <sup>1</sup> Si le titulaire de la réception par type demande le contrôle définitif par sondage, l’office fédéral fixera d’entente avec lui le nombre d’objets nécessaires au contrôle.
 
-<sup>2</sup> Si le résultat du contrôle définitif par sondage est négatif, on appliquera l’art. 31*b*.[^65]
+<sup>2</sup> Si le résultat du contrôle définitif par sondage est négatif, on appliquera l’art. 31*b*.[^71]
 
 <sup>3</sup> Les objets dont les défauts portent atteinte à la sécurité de fonctionnement ou à la sécurité routière seront exclus du contrôle définitif par sondage.
 
-# Chapitre 3a Mesures[^66]
+# Chapitre 3a Mesures[^72]
 
 ###### Art. 31 Retrait de la réception par type
 
@@ -277,14 +355,14 @@ Si lors du premier contrôle par sondage, il est constaté que l’objet contrô
 
 L’office fédéral retire la réception par type à son titulaire lorsque:
 
-- a. les attestations, informations ou objets demandés ne sont pas mis à disposition en temps utile; ou que
-- b.[^67] l’objet ne correspond pas au type réceptionné, aux prescriptions ou aux documents remis ou qu’il ne présente pas toutes les garanties de sécurité et que, dans le délai imparti, aucune demande n’est faite en vue de modifier la réception ou les documents remis selon l’art. 12, ou de rappeler, de contrôler et de remettre en état les objets mis sur le marché et ceux du même type qui sont prêts à être vendus.
+- a. les attestations, informations ou objets demandés ne sont pas mis à disposition en temps utile, ou que
+- b.[^73] l’objet ne correspond pas au type réceptionné, aux prescriptions ou aux documents remis ou qu’il ne présente pas toutes les garanties de sécurité et que, dans le délai imparti, aucune demande n’est faite en vue de modifier la réception ou les documents remis selon l’art. 12, ou de rappeler, de contrôler et de remettre en état les objets mis sur le marché et ceux du même type qui sont prêts à être vendus.
 
 <sup>2</sup> Dans des cas graves, l’office fédéral peut retirer la réception sans délai.
 
-<sup>3</sup> Si la réception par type est retirée à un titulaire, les objets de ce type ne pourront plus être remis sur le marché. L’office fédéral en informera les autorités d’immatriculation par écrit.[^68]
+<sup>3</sup> Si la réception par type est retirée à un titulaire, les objets de ce type ne pourront plus être remis sur le marché. L’office fédéral en informera les autorités d’immatriculation par écrit.[^74]
 
-<sup>3bis</sup> Dans des cas graves, l’office fédéral peut ordonner que les objets concernés soient retirés du marché.[^69]
+<sup>3bis</sup> Dans des cas graves, l’office fédéral peut ordonner que les objets concernés soient retirés du marché.[^75]
 
 <sup>4</sup> Une réception par type délivrée à partir d’une réception étrangère (p. ex. une réception générale-UE) peut être retirée à tous les titulaires sans tenir compte de la procédure mentionnée aux art. 27 à 30, lorsque la réception étrangère a été retirée sur la base d’une vérification de conformité étrangère.
 
@@ -292,18 +370,18 @@ L’office fédéral retire la réception par type à son titulaire lorsque:
 
 <sup>6</sup> Le retrait de la réception par type ne touche pas aux obligations de rappel, de contrôle et de remise en état.
 
-###### Art. 31a[^70] Interdiction de vente[^71]
+###### Art. 31a[^76] Interdiction de vente[^77]
 
 <sup>1</sup>
 
-L’office fédéral peut interdire la mise sur le marché de véhicules, de composants de véhicules, d’objets d’équipement et de dispositifs de protection, lorsque:[^72]
+L’office fédéral peut interdire la mise sur le marché de véhicules, de composants de véhicules, d’objets d’équipement et de dispositifs de protection, lorsque:[^78]
 
-- a. les preuves, informations ou objets requis ne sont pas mis à disposition dans les délais impartis; ou
+- a. les preuves, informations ou objets requis ne sont pas mis à disposition dans les délais impartis, ou
 - b. lorsque l’objet ne répond pas au type réceptionné ou aux prescriptions, et que les objets du même type ne sont pas rappelés, contrôlés et réparés dans le délai imparti.
 
 <sup>2</sup> L’office fédéral peut informer le public au sujet d’une interdiction de vente.
 
-###### Art. 31b[^73] Rappel
+###### Art. 31b[^79] Rappel
 
 <sup>1</sup> L’office fédéral peut ordonner un rappel sur la base d’une vérification de conformité ou s’il constate qu’un objet ne correspond pas ou plus au type réceptionné.
 
@@ -313,13 +391,13 @@ L’office fédéral peut interdire la mise sur le marché de véhicules, de com
 
 <sup>4</sup> L’office fédéral peut renoncer à prendre une telle mesure si l’objet, bien que différent du type réceptionné, satisfait aux prescriptions suisses.
 
-###### Art. 31c[^74] Sécurité routière insuffisante
+###### Art. 31c[^80] Sécurité routière insuffisante
 
 Si l’office fédéral constate qu’un type réceptionné ne présente pas toutes les garanties de sécurité, il peut ordonner un rappel ou, dans des cas graves, une interdiction de vente.
 
 # Chapitre 4 Émoluments
 
-###### Art. 32[^75] Champ d’application
+###### Art. 32[^81] Champ d’application
 
 L’office fédéral perçoit des émoluments pour ses actes, conformément à l’annexe 3.
 
@@ -329,7 +407,7 @@ L’office fédéral perçoit des émoluments pour ses actes, conformément à l
 
 <sup>2</sup> Si plusieurs personnes sont assujetties à un émolument, elles en répondent solidairement.
 
-###### Art. 34[^76] Exemption d’émoluments
+###### Art. 34[^82] Exemption d’émoluments
 
 Les autorités et les institutions de la Confédération, des cantons et des communes peuvent être exonérées de tout émolument si l’acte est destiné à leur propre usage.
 
@@ -345,10 +423,10 @@ Lorsque des circonstances particulières le justifient, l’office fédéral peu
 
 L’office fédéral peut majorer l’émolument, selon le tarif de l’annexe 3, de 50 % au plus, notamment lorsque:
 
-- a.[^77] à la demande dûment motivée du requérant, les actes sont traités exceptionnellement à titre prioritaire;
-- b.[^78] …
+- a.[^83] à la demande dûment motivée du requérant, les actes sont traités exceptionnellement à titre prioritaire;
+- b.[^84] …
 - c. le temps consacré au traitement administratif des documents est particulièrement élevé;
-- d.[^79] …
+- d.[^85] …
 
 ###### Art. 38 Débours
 
@@ -366,7 +444,7 @@ Sont réputés débours les frais supplémentaires afférents à un acte donné,
 L’office fédéral peut, pour des raisons importantes, réduire ou remettre les émoluments, notamment lorsque:
 
 - a. l’acte fourni est dans son intérêt;
-- b.[^80] une modification de la réception par type doit être effectuée sans que le requérant en soit responsable.
+- b.[^86] une modification de la réception par type doit être effectuée sans que le requérant en soit responsable.
 
 ###### Art. 40 Décision
 
@@ -389,33 +467,40 @@ L’émolument est échu:
 
 <sup>2</sup> La prescription est interrompue par tout acte de procédure par lequel l’office fédéral fait valoir sa créance à l’égard de l’assujetti.
 
-# Chapitre 5 Dispositions pénales[^81]
+# Chapitre 5 Dispositions pénales[^87]
 
-###### Art. 43[^82]
+###### Art. 43[^88]
 
-###### Art. 44 …[^83]
+###### Art. 44 …[^89]
 
-Est punie de l’amende, pour autant qu’aucune autre disposition pénale plus sévère ne soit applicable, toute personne qui:[^84]
+Est punie de l’amende, pour autant qu’aucune autre disposition pénale plus sévère ne soit applicable, toute personne qui:[^90]
 
 - a. fournit des indications erronées ou incomplètes dans le cadre de la procédure de réception par type;
 - b. entreprend des modifications sur des véhicules ou des objets dont le type a été réceptionné, sans les annoncer;
-- c.[^85] met sur le marché plus de véhicules ou de châssis que le nombre fixé à l’art. 4, al. 3.
+- c.[^91] met sur le marché plus de véhicules ou de châssis que le nombre fixé à l’art. 4, al. 3;
+- d.[^92] ne remplit pas ses obligations à titre d’organe d’expertise reconnu visées à l’art. 17*b,*al. 2 à 4.
 
 # Chapitre 6 Dispositions finales
 
 ###### Art. 45 Exécution
 
-<sup>1</sup> L’office fédéral peut édicter des directives et des instructions pour régler les modalités relatives à l’exécution de la présente ordonnance. Il peut autoriser des dérogations dans des cas particuliers.[^86]
+<sup>1</sup> L’office fédéral peut édicter des directives et des instructions pour régler les modalités relatives à l’exécution de la présente ordonnance. Il peut autoriser des dérogations dans des cas particuliers.[^93]
 
 <sup>2</sup> Il peut régler, en plus de la vérification de conformité selon l’art. 26 et suivants, la surveillance des véhicules immatriculés.
 
 ###### Art. 46 Abrogation du droit en vigueur
 
-Les art. 98 à 104 de l’ordonnance du 27 octobre 1976 réglant l’admission des personnes et des véhicules à la circulation routière (OAC)[^87] sont abrogés.
+Les art. 98 à 104 de l’ordonnance du 27 octobre 1976 réglant l’admission des personnes et des véhicules à la circulation routière (OAC)[^94] sont abrogés.
 
 ###### Art. 47 Dispositions transitoires
 
 La personne qui aura annoncé pour la réception par type, avant l’entrée en vigueur de la présente ordonnance, des véhicules, des châssis, des systèmes de véhicules, des composants de véhicules, des objets d’équipement ou des dispositifs de protection, sera soumise au droit en vigueur jusqu’à présent. La procédure de réception par type avec et sans expertise technique, selon la présente ordonnance, peut toutefois déjà être appliquée à partir du 1<sup>er</sup> juillet 1995.
+
+###### Art. 47a[^95] Dispositions transitoires relatives à la modification du 15 janvier 2025
+
+<sup>1</sup> Les organes d’expertise visés à l’art. 17, al. 1, et reconnus avant le 1<sup>er</sup> mai 2025 pour des expertises au sens de l’art. 41, al. 4 et 5, OETV soumettront pour la première fois leur plan d’expertise actualisé à l’office fédéral pour le contrôle de plausibilité dans les deux ans à compter de l’entrée en vigueur de la présente modification.
+
+<sup>2</sup> Les organes d’expertise visés à l’art. 17, al. 1, et reconnus avant le 1<sup>er</sup> mai 2025 devront satisfaire aux conditions visées à l’art. 17*a,*al. 3, let. a et c, ou 4 au plus tard dans les cinq ans à compter de l’entrée en vigueur de la présente modification.
 
 ###### Art. 48 Entrée en vigueur
 
@@ -435,7 +520,7 @@ Sont soumis à la réception par type les véhicules et objets suivants, fabriqu
 - 1.2
   Font exception:
   - – les trolleybus;
-  - – les véhicules militaires au sens de l’ordonnance du 11 février 2004 sur la circulation militaire[^88], si des dérogations à l’OETV[^89] sont prévues;
+  - – les véhicules militaires au sens de l’ordonnance du 11 février 2004 sur la circulation militaire[^96], si des dérogations à l’OETV[^97] sont prévues;
   - – les véhicules des personnes qui bénéficient de privilèges et d’immunités diplomatiques;
   - – les remorques agricoles et forestières;
   - – les traîneaux;
@@ -484,7 +569,7 @@ Sont soumis à la réception par type les véhicules et objets suivants, fabriqu
   - – l’équipement de tachygraphes numériques pour la liaison radio permettant la détection précoce d’abus et de manipulations;
   - – les récipients à gaz, soupapes comprises, les dispositifs de sécurité et les fixations pour le fonctionnement du véhicule;
   - – les dispositifs antidérapants reconnus comme chaînes à neige;
-  - – les dispositifs de retenue pour enfants selon l’art. 3*a*, al. 4, de l’ordonnance du 13 novembre 1962 sur la circulation routière[^90];
+  - – les dispositifs de retenue pour enfants selon l’art. 3*a*, al. 4, de l’ordonnance du 13 novembre 1962 sur la circulation routière[^98];
   - – les limiteurs de vitesse obligatoires;
   - – les casques pour motocyclistes et cyclomotoristes;
   - – les ceintures de sécurité pour voitures automobiles;
@@ -495,22 +580,29 @@ Sont soumis à la réception par type les véhicules et objets suivants, fabriqu
 
 Annexe 2
 
-(art. 2, let. m, 4, al. 7, 17, al. 1, et 18, al. 1)
+(art. 17*c,*al. 1)
 
-# Organes d’expertise
+# Organes d’expertise reconnus
 
-| Organes d’expertise | Compétents pour: |
-|---|---|
-| DTC Dynamic Test Center AG Route principale 127 2537 Vauffelin | Véhicules, châssis, systèmes et composants de véhicules, éléments d’équipement et dispositifs de protection pour les utilisateurs d’un véhicule selon l’annexe 1, pour autant qu’ils ne soient pas expertisés par un autre organe mentionné ci-après Mesures de la fumée et expertises selon l’art. 41, al. 4 et 5, OETV[^91] Fixation des récipients à gaz pour le fonctionnement du véhicule |
-| Fakt GmbH Grüntenstrasse 3–5 D-87751 Heimertingen Représenté par: FAKT AG Augrabenstrasse 9 9466 Sennwald | Véhicules, châssis, systèmes et composants de véhicules, éléments d’équipement et dispositifs de protection pour les utilisateurs d’un véhicule selon l’annexe 1, pour autant qu’ils ne soient pas expertisés par un autre organe mentionné ci-après Mesures de la fumée et expertises selon l’art. 41, al. 4 et 5, OETV Feux, catadioptres et dispositifs de signalisation Expertise électrotechnique des véhicules électriques, solaires, hybrides, etc. Fixation des récipients à gaz pour le fonctionnement du véhicule |
-| Institut fédéral de métrologie (METAS) Lindenweg 50 3084 Wabern | Feux, catadioptres et dispositifs de signalisation Dispositifs limiteurs de vitesse, tachygraphes, enregistreurs de données et contrôle des cartes d’enregistrement pour tachygraphes analogiques ainsi que des disques d’enregistrement et du papier d’imprimante des tachygraphes numériques Transparence et réflexion des vitres du véhicule |
-| Haute école spécialisée bernoise, Haute école technique et informatique, Bienne Section Technique automobile Laboratoire de gaz d’échappement Gwerdtstrasse 5 2560 Nidau | Mesure de la puissance des moteurs, expertise des émissions de gaz d’échappement et de fumées et mesure de la consommation de carburant |
-| Société suisse de l’industrie du gaz et des eaux (SSIGE) ou Inspection Technique de l’Industrie gazière suisse (ITIGS) Grütlistrasse 44 8002 Zurich | Installation de gaz sur les véhicules fonctionnant au gaz naturel, à l’exception du récipient à gaz, de ses soupapes, des dispositifs de sécurité et des éléments de fixation |
-| Association suisse pour la technique du soudage (ASS) St. Alban-Rheinweg 222 4052 Bâle | Installation de gaz sur les véhicules fonctionnant au gaz de pétrole liquéfié, à l’exception du récipient à gaz, de ses soupapes, des dispositifs de sécurité et des éléments de fixation |
-| Swiss Safety Center AG Industry Services Richtistrasse 15 8304 Wallisellen | Récipient à gaz, soupapes comprises, dispositifs de sécurité et fixations pour le fonctionnement du véhicule |
-| Eurofins Electrosuisse Product Testing AG Luppmenstrasse 3 8320 Fehraltorf | Compatibilité électromagnétique Expertise électrotechnique des véhicules électriques, solaires, hybrides, etc. |
-| EMC-TESTCENTER AG Moosäckerstrasse 77 8105 Regensdorf | Compatibilité électromagnétique Expertise électrotechnique des véhicules électriques, solaires, hybrides, etc. |
-| QUINEL AG Elsihof 3 6035 Perlen | Expertise électrotechnique des véhicules électriques, solaires, hybrides, etc. |
+DTC Dynamic Test Center AG<br>Route Principale 127<br>2537 Vauffelin
+
+Fakt GmbH<br>Grüntenstrasse 3–5<br>D-87751 Heimertingen
+
+Représenté par:<br>FAKT AG<br>Burstriet 11<br>9465 Salez
+
+Institut fédéral de métrologie (METAS)<br>Lindenweg 50<br>3084 Wabern
+
+Haute école spécialisée bernoise, Haute école technique et informatique, Bienne<br>Section Technique automobile<br>Laboratoire de gaz d’échappement<br>Gwerdtstrasse 5<br>2560 Nidau
+
+Association suisse pour la technique du soudage (ASS)<br>St. Alban-Rheinweg 222<br>4052 Bâle
+
+Swiss Safety Center AG<br>Industry Services<br>Richtistrasse 15<br>8304 Wallisellen
+
+Eurofins Electric & Electronic<br>Product Testing AG<br>Luppmenstrasse 3<br>8320 Fehraltorf
+
+EMC-TESTCENTER AG<br>Moosäckerstrasse 77<br>8105 Regensdorf
+
+QUINEL AG<br>Elsihof 3<br>6035 Perlen
 
 Annexe 3
 
@@ -531,7 +623,7 @@ Annexe 3
 | 3.1 | Pour les voitures automobiles | 5.50 |
 | 3.2 | Pour les remorques les motocycles et autres véhicules automobiles | 4.— |
 | 3.3 | Pour les cyclomoteurs et les véhicules qui leur sont assimilés | 1.50 |
-|  | Le justificatif du paiement de l’émolument additionnel perçu pour les véhicules automobiles et les remorques est un timbre de contrôle que le titulaire de la réception par type (selon l’annexe 1, ch. 1.1) doit coller sur les rapports d’expertise des véhicules. Les rapports d’expertise qui n’en sont pas munis sont renvoyés. Dans le cas de réceptions par type délivrées volontairement, il n’est pas nécessaire de coller un timbre de contrôle sur le rapport d’expertise. L’émolument additionnel pour les cyclomoteurs et les véhicules qui leur sont assimilés est perçu par l’organe de réception auprès du titulaire de la réception par type, conformément à des listes ad hoc (art. 92, al. 4, OAC[^92]). L’office fédéral peut consulter la déclaration de douane. |  |
+|  | Le justificatif du paiement de l’émolument additionnel perçu pour les véhicules automobiles et les remorques est un timbre de contrôle que le titulaire de la réception par type (selon l’annexe 1, ch. 1.1) doit coller sur les rapports d’expertise des véhicules. Les rapports d’expertise qui n’en sont pas munis sont renvoyés. Dans le cas de réceptions par type délivrées volontairement, il n’est pas nécessaire de coller un timbre de contrôle sur le rapport d’expertise. L’émolument additionnel pour les cyclomoteurs et les véhicules qui leur sont assimilés est perçu par l’organe de réception auprès du titulaire de la réception par type, conformément à des listes ad hoc (art. 92, al. 4, OAC[^99]). L’office fédéral peut consulter la déclaration de douane. |  |
 | 4 | Émoluments pour la réception par type de composants et de systèmes de véhicules, d’objets d’équipement et de dispositifs de protection |  |
 |  | L’émolument est fixé comme il suit: |  |
 |  |  | Francs |
@@ -553,7 +645,7 @@ Annexe 5
 (art. 8)
 
 [^1]: RS 741.01
-[^2]: Nouvelle teneur selon le ch. I de l’O du 27 oct. 2004, en vigueur depuis le 1er fév. 2005 (RO 2004 5069).
+[^2]: Nouvelle teneur selon le ch. I de l’O du 15 janv. 2025, en vigueur depuis le 1er mai 2025 (RO 2025 71).
 [^3]: RS 930.11
 [^4]: Nouvelle teneur selon le ch. I 4 de l’O du 11 juin 2010 portant adaptation d’O sectorielles dans le domaine de la sécurité des produits, en vigueur depuis le 1er juil. 2010 (RO 2010 2749).
 [^5]: Nouvelle teneur selon le ch. I de l’O du 2 sept. 1998, en vigueur depuis le 1er oct. 1998 (RO 1998 2501).
@@ -563,7 +655,7 @@ Annexe 5
 [^9]: Nouvelle teneur selon le ch. I de l’O du 2 sept. 1998, en vigueur depuis le 1er oct. 1998 (RO 1998 2501).
 [^10]: Introduite par le ch. I de l’O du 2 sept. 1998, en vigueur depuis le 1er oct. 1998 (RO 1998 2501).
 [^11]: Introduite par le ch. I de l’O du 29 nov. 2006, en vigueur depuis le 1er fév. 2007 (RO 2007 95).
-[^12]: Introduite par le ch. I de l’O du 29 nov. 2006, en vigueur depuis le 1er fév. 2007 (RO 2007 95).
+[^12]: Introduite par le ch. I de l’O du 29 nov. 2006 (RO 2007 95). Nouvelle teneur selon le ch. I de l’O du 15 janv. 2025, en vigueur depuis le 1er mai 2025 (RO 2025 71).
 [^13]: Introduite par le ch. I de l’O du 29 nov. 2006, en vigueur depuis le 1er fév. 2007 (RO 2007 95).
 [^14]: Introduit par le ch. I de l’O du 2 sept. 1998, en vigueur depuis le 1er oct. 1998 (RO 1998 2501).
 [^15]: Introduit par le ch. I de l’O du 29 nov. 2006, en vigueur depuis le 1er fév. 2007 (RO 2007 95).
@@ -574,20 +666,20 @@ Annexe 5
 [^20]: Nouvelle teneur selon le ch. I de l’O du 10 juin 2005, en vigueur depuis le 1er oct. 2005 (RO 2005 4193).
 [^21]: O du 19 juin 1995 concernant les exigences techniques requises pour les véhicules routiers (OETV) (RS 741.41).
 [^22]: Nouvelle teneur selon le ch. I de l’O du 10 juin 2005, en vigueur depuis le 1er oct. 2005 (RO 2005 4193).
-[^23]: Introduit par le ch. I de l’O du 29 nov. 2006, en vigueur depuis le 1er fév. 2007 (RO 2007 95).
+[^23]: Introduit par le ch. I de l’O du 29 nov. 2006 (RO 2007 95). Nouvelle teneur selon le ch. I de l’O du 15 janv. 2025, en vigueur depuis le 1er mai 2025 (RO 2025 71).
 [^24]: Nouvelle teneur selon le ch. I de l’O du 29 nov. 2006, en vigueur depuis le 1er fév. 2007 (RO 2007 95).
 [^25]: Nouvelle teneur selon le ch. I de l’O du 29 nov. 2006, en vigueur depuis le 1er fév. 2007 (RO 2007 95).
 [^26]: Introduit par le ch. I de l’O du 29 nov. 2006, en vigueur depuis le 1er fév. 2007 (RO 2007 95).
 [^27]: Nouvelle teneur selon le ch. I de l’O du 21 août 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3310).
 [^28]: Nouvelle teneur selon le ch. I de l’O du 29 nov. 2006, en vigueur depuis le 1er fév. 2007 (RO 2007 95).
-[^29]: Abrogé par le ch. II 9 de l’annexe 4 à l’O du 30 nov. 2018 sur le système d’information relatif à l’admission à la circulation, avec effet au 1er janv. 2019 (RO 2018 4997).
+[^29]: Abrogé par l’annexe 4 ch. II 9 de l’O du 30 nov. 2018 sur le système d’information relatif à l’admission à la circulation, avec effet au 1er janv. 2019 (RO 2018 4997).
 [^30]: Nouvelle teneur selon le ch. I de l’O du 29 nov. 2006, en vigueur depuis le 1er fév. 2007 (RO 2007 95).
-[^31]: Nouvelle teneur selon le ch. II 9 de l’annexe 4 à l’O du 30 nov. 2018 sur le système d’information relatif à l’admission à la circulation, en vigueur depuis le 1er janv. 2019 (RO 2018 4997).
+[^31]: Nouvelle teneur selon l’annexe 4 ch. II 9 de l’O du 30 nov. 2018 sur le système d’information relatif à l’admission à la circulation, en vigueur depuis le 1er janv. 2019 (RO 2018 4997).
 [^32]: Nouvelle teneur selon le ch. I de l’O du 6 sept. 2000, en vigueur depuis le 1er oct. 2000 (RO 2000 2291).
 [^33]: Nouvelle teneur selon le ch. I de l’O du 29 nov. 2006, en vigueur depuis le 1er fév. 2007 (RO 2007 95).
 [^34]: Nouvelle teneur selon le ch. I de l’O du 6 sept. 2000, en vigueur depuis le 1er oct. 2000 (RO 2000 2291).
 [^35]: Introduit par le ch. I de l’O du 6 sept. 2000, en vigueur depuis le 1er oct. 2000 (RO 2000 2291).
-[^36]: Nouvelle teneur selon le ch. I de l’O du 29 nov. 2006, en vigueur depuis le 1er fév. 2007 (RO 2007 95).
+[^36]: Nouvelle teneur selon le ch. I de l’O du 15 janv. 2025, en vigueur depuis le 1er mai 2025 (RO 2025 71).
 [^37]: Nouvelle teneur selon le ch. I de l’O du 2 sept. 1998, en vigueur depuis le 1er oct. 1998 (RO 1998 2501).
 [^38]: OETV du 19 juin 1995 (RS 741.41), OETV 1 du 19 juin 1995 (RS 741.412), OETV 2 du 19 juin 1995 (RS 741.413), OETV 3 du 2 sept. 1998 (RS 741.414) (voir RO 1998 2501).
 [^39]: Nouvelle teneur selon le ch. I de l’O du 29 nov. 2006, en vigueur depuis le 1er fév. 2007 (RO 2007 95).
@@ -597,50 +689,57 @@ Annexe 5
 [^43]: Introduit par le ch. I de l’O du 29 nov. 2006, en vigueur depuis le 1er fév. 2007 (RO 2007 95).
 [^44]: Introduit par le ch. I de l’O du 6 sept. 2000 (RO 2000 2291). Nouvelle teneur selon le ch. I de l’O du 29 nov. 2006, en vigueur depuis le 1er fév. 2007 (RO 2007 95).
 [^45]: Nouvelle teneur selon le ch. I de l’O du 6 sept. 2000, en vigueur depuis le 1er oct. 2000 (RO 2000 2291).
-[^46]: Nouvelle teneur selon le ch. I de l’O du 6 sept. 2000, en vigueur depuis le 1er oct. 2000 (RO 2000 2291).
-[^47]: Nouvelle teneur selon le ch. I de l’O du 29 nov. 2006, en vigueur depuis le 1er fév. 2007 (RO 2007 95).
-[^48]: Nouvelle teneur selon le ch. I de l’O du 29 nov. 2006, en vigueur depuis le 1er fév. 2007 (RO 2007 95).
-[^49]: Introduit par le ch. I de l’O du 29 nov. 2006, en vigueur depuis le 1er fév. 2007 (RO 2007 95).
-[^50]: Nouvelle teneur selon le ch. I de l’O du 6 sept. 2000, en vigueur depuis le 1er oct. 2000 (RO 2000 2291).
-[^51]: Nouvelle teneur selon le ch. I de l’O du 21 nov. 2018, en vigueur depuis le 1er fév. 2019 (RO 2019 325).
-[^52]: Nouvelle teneur selon le ch. I de l’O du 21 nov. 2018, en vigueur depuis le 1er fév. 2019 (RO 2019 325).
-[^53]: RS 741.41
-[^54]: Phrase abrogée par le ch. I de l’O du 6 sept. 2000, avec effet au 1er oct. 2000 (RO 2000 2291).
-[^55]: Nouvelle teneur selon le ch. I de l’O du 6 sept. 2000, en vigueur depuis le 1er oct. 2000 (RO 2000 2291).
-[^56]: Abrogé par le ch. I de l’O du 6 sept. 2000, avec effet au 1er oct. 2000 (RO 2000 2291).
-[^57]: Nouvelle teneur selon le ch. I de l’O du 2 sept. 1998, en vigueur depuis le 1er oct. 1998 (RO 1998 2501).
-[^58]: Nouvelle teneur selon le ch. I de l’O du 14 oct. 2009, en vigueur depuis le 1er avr. 2010 (RO 2009 5805).
-[^59]: Nouvelle teneur selon le ch. I de l’O du 14 oct. 2009, en vigueur depuis le 1er avr. 2010 (RO 2009 5805).
-[^60]: Nouvelle teneur selon le ch. I de l’O du 2 sept. 1998, en vigueur depuis le 1er oct. 1998 (RO 1998 2501).
-[^61]: Introduit par le ch. I de l’O du 29 nov. 2006, en vigueur depuis le 1er fév. 2007 (RO 2007 95).
-[^62]: Nouvelle teneur selon le ch. I de l’O du 14 oct. 2009, en vigueur depuis le 1er avr. 2010 (RO 2009 5805).
-[^63]: Nouvelle teneur selon le ch. I de l’O du 14 oct. 2009, en vigueur depuis le 1er avr. 2010 (RO 2009 5805).
-[^64]: Abrogé par le ch. I de l’O du 14 oct. 2009, avec effet au 1er avr. 2010 (RO 2009 5805).
-[^65]: Nouvelle teneur selon le ch. I de l’O du 14 oct. 2009, en vigueur depuis le 1er avr. 2010 (RO 2009 5805).
-[^66]: Introduit par le ch. I de l’O du 14 oct. 2009, en vigueur depuis le 1er avr. 2010 (RO 2009 5805).
-[^67]: Nouvelle teneur selon le ch. I de l’O du 29 nov. 2006, en vigueur depuis le 1er fév. 2007 (RO 2007 95).
+[^46]: Nouvelle teneur selon le ch. I de l’O du 15 janv. 2025, en vigueur depuis le 1er mai 2025 (RO 2025 71).
+[^47]: Introduit par le ch. I de l’O du 15 janv. 2025, en vigueur depuis le 1er mai 2025 (RO 2025 71).
+[^48]: RS 946.512
+[^49]: Introduit par le ch. I de l’O du 15 janv. 2025, en vigueur depuis le 1er mai 2025 (RO 2025 71).
+[^50]: Introduit par le ch. I de l’O du 15 janv. 2025, en vigueur depuis le 1er mai 2025 (RO 2025 71).
+[^51]: RS 0.946.526.81
+[^52]: RS 0.741.411
+[^53]: Introduit par le ch. I de l’O du 15 janv. 2025, en vigueur depuis le 1er mai 2025 (RO 2025 71).
+[^54]: Nouvelle teneur selon le ch. I de l’O du 6 sept. 2000, en vigueur depuis le 1er oct. 2000 (RO 2000 2291).
+[^55]: Nouvelle teneur selon le ch. I de l’O du 15 janv. 2025, en vigueur depuis le 1er mai 2025 (RO 2025 71).
+[^56]: Nouvelle teneur selon le ch. I de l’O du 15 janv. 2025, en vigueur depuis le 1er mai 2025 (RO 2025 71).
+[^57]: RS 741.41
+[^58]: Introduit par le ch. I de l’O du 15 janv. 2025, en vigueur depuis le 1er mai 2025 (RO 2025 71).
+[^59]: Phrase abrogée par le ch. I de l’O du 6 sept. 2000, avec effet au 1er oct. 2000 (RO 2000 2291).
+[^60]: Nouvelle teneur selon le ch. I de l’O du 6 sept. 2000, en vigueur depuis le 1er oct. 2000 (RO 2000 2291).
+[^61]: Nouvelle expression selon le ch. I al. 1 de l’O du 15 janv. 2025, en vigueur depuis le 1er mai 2025 (RO 2025 71). Il n’a été tenu compte de cette mod. que dans les disp. mentionnées au RO.
+[^62]: Abrogé par le ch. I de l’O du 6 sept. 2000, avec effet au 1er oct. 2000 (RO 2000 2291).
+[^63]: Nouvelle teneur selon le ch. I de l’O du 2 sept. 1998, en vigueur depuis le 1er oct. 1998 (RO 1998 2501).
+[^64]: Nouvelle teneur selon le ch. I de l’O du 14 oct. 2009, en vigueur depuis le 1er avr. 2010 (RO 2009 5805).
+[^65]: Nouvelle teneur selon le ch. I de l’O du 15 janv. 2025, en vigueur depuis le 1er mai 2025 (RO 2025 71).
+[^66]: Nouvelle teneur selon le ch. I de l’O du 2 sept. 1998, en vigueur depuis le 1er oct. 1998 (RO 1998 2501).
+[^67]: Introduit par le ch. I de l’O du 29 nov. 2006, en vigueur depuis le 1er fév. 2007 (RO 2007 95).
 [^68]: Nouvelle teneur selon le ch. I de l’O du 14 oct. 2009, en vigueur depuis le 1er avr. 2010 (RO 2009 5805).
-[^69]: Introduit par le ch. I de l’O du 14 oct. 2009, en vigueur depuis le 1er avr. 2010 (RO 2009 5805).
-[^70]: Introduit par le ch. I de l’O du 2 sept. 1998, en vigueur depuis le 1er oct. 1998 (RO 1998 2501).
+[^69]: Nouvelle teneur selon le ch. I de l’O du 14 oct. 2009, en vigueur depuis le 1er avr. 2010 (RO 2009 5805).
+[^70]: Abrogé par le ch. I de l’O du 14 oct. 2009, avec effet au 1er avr. 2010 (RO 2009 5805).
 [^71]: Nouvelle teneur selon le ch. I de l’O du 14 oct. 2009, en vigueur depuis le 1er avr. 2010 (RO 2009 5805).
-[^72]: Nouvelle teneur selon le ch. I de l’O du 14 oct. 2009, en vigueur depuis le 1er avr. 2010 (RO 2009 5805).
-[^73]: Introduit par le ch. I de l’O du 14 oct. 2009, en vigueur depuis le 1er avr. 2010 (RO 2009 5805).
-[^74]: Introduit par le ch. I de l’O du 14 oct. 2009, en vigueur depuis le 1er avr. 2010 (RO 2009 5805).
-[^75]: Nouvelle teneur selon le ch. I de l’O du 6 sept. 2000, en vigueur depuis le 1er oct. 2000 (RO 2000 2291).
-[^76]: Nouvelle teneur selon le ch. I de l’O du 29 nov. 2006, en vigueur depuis le 1er fév. 2007 (RO 2007 95).
-[^77]: Nouvelle teneur selon le ch. I de l’O du 21 août 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3310).
-[^78]: Abrogée par le ch. I de l’O du 6 sept. 2000, avec effet au 1er oct. 2000 (RO 2000 2291).
-[^79]: Abrogée par le ch. I de l’O du 6 sept. 2000, avec effet au 1er oct. 2000 (RO 2000 2291).
-[^80]: Nouvelle teneur selon le ch. I de l’O du 6 sept. 2000, en vigueur depuis le 1er oct. 2000 (RO 2000 2291).
-[^81]: Nouvelle teneur selon le ch. II 65 de l’O du 8 nov. 2006 portant adaptation d’O du CF à la révision totale de la procédure fédérale, en vigueur depuis le 1er janv. 2007 (RO 2006 4705).
-[^82]: Abrogé par le ch. II 65 de l’O du 8 nov. 2006 portant adaptation d’O du CF à la révision totale de la procédure fédérale, avec effet au 1er janv. 2007 (RO 2006 4705).
-[^83]: Abrogé par le ch. II 65 de l’O du 8 nov. 2006 portant adaptation d’O du CF à la révision totale de la procédure fédérale, avec effet au 1er janv. 2007 (RO 2006 4705).
-[^84]: Nouvelle teneur selon l’art. 333 du code pénal, dans la teneur de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
-[^85]: Nouvelle teneur selon le ch. I de l’O du 29 nov. 2006, en vigueur depuis le 1er fév. 2007 (RO 2007 95).
+[^72]: Introduit par le ch. I de l’O du 14 oct. 2009, en vigueur depuis le 1er avr. 2010 (RO 2009 5805).
+[^73]: Nouvelle teneur selon le ch. I de l’O du 29 nov. 2006, en vigueur depuis le 1er fév. 2007 (RO 2007 95).
+[^74]: Nouvelle teneur selon le ch. I de l’O du 14 oct. 2009, en vigueur depuis le 1er avr. 2010 (RO 2009 5805).
+[^75]: Introduit par le ch. I de l’O du 14 oct. 2009, en vigueur depuis le 1er avr. 2010 (RO 2009 5805).
+[^76]: Introduit par le ch. I de l’O du 2 sept. 1998, en vigueur depuis le 1er oct. 1998 (RO 1998 2501).
+[^77]: Nouvelle teneur selon le ch. I de l’O du 14 oct. 2009, en vigueur depuis le 1er avr. 2010 (RO 2009 5805).
+[^78]: Nouvelle teneur selon le ch. I de l’O du 14 oct. 2009, en vigueur depuis le 1er avr. 2010 (RO 2009 5805).
+[^79]: Introduit par le ch. I de l’O du 14 oct. 2009, en vigueur depuis le 1er avr. 2010 (RO 2009 5805).
+[^80]: Introduit par le ch. I de l’O du 14 oct. 2009, en vigueur depuis le 1er avr. 2010 (RO 2009 5805).
+[^81]: Nouvelle teneur selon le ch. I de l’O du 6 sept. 2000, en vigueur depuis le 1er oct. 2000 (RO 2000 2291).
+[^82]: Nouvelle teneur selon le ch. I de l’O du 29 nov. 2006, en vigueur depuis le 1er fév. 2007 (RO 2007 95).
+[^83]: Nouvelle teneur selon le ch. I de l’O du 21 août 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3310).
+[^84]: Abrogée par le ch. I de l’O du 6 sept. 2000, avec effet au 1er oct. 2000 (RO 2000 2291).
+[^85]: Abrogée par le ch. I de l’O du 6 sept. 2000, avec effet au 1er oct. 2000 (RO 2000 2291).
 [^86]: Nouvelle teneur selon le ch. I de l’O du 6 sept. 2000, en vigueur depuis le 1er oct. 2000 (RO 2000 2291).
-[^87]: RS 741.51
-[^88]: RS 510.710
-[^89]: RS 741.41
-[^90]: RS 741.11
-[^91]: RS 741.41
-[^92]: RS 741.51
+[^87]: Nouvelle teneur selon le ch. II 65 de l’O du 8 nov. 2006 portant adaptation d’O du CF à la révision totale de la procédure fédérale, en vigueur depuis le 1er janv. 2007 (RO 2006 4705).
+[^88]: Abrogé par le ch. II 65 de l’O du 8 nov. 2006 portant adaptation d’O du CF à la révision totale de la procédure fédérale, avec effet au 1er janv. 2007 (RO 2006 4705).
+[^89]: Abrogé par le ch. II 65 de l’O du 8 nov. 2006 portant adaptation d’O du CF à la révision totale de la procédure fédérale, avec effet au 1er janv. 2007 (RO 2006 4705).
+[^90]: Nouvelle teneur selon l’art. 333 du code pénal, dans la teneur de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
+[^91]: Nouvelle teneur selon le ch. I de l’O du 29 nov. 2006, en vigueur depuis le 1er fév. 2007 (RO 2007 95).
+[^92]: Introduite par le ch. I de l’O du 15 janv. 2025, en vigueur depuis le 1er mai 2025 (RO 2025 71).
+[^93]: Nouvelle teneur selon le ch. I de l’O du 6 sept. 2000, en vigueur depuis le 1er oct. 2000 (RO 2000 2291).
+[^94]: RS 741.51
+[^95]: Introduit par le ch. I de l’O du 15 janv. 2025, en vigueur depuis le 1er mai 2025 (RO 2025 71).
+[^96]: RS 510.710
+[^97]: RS 741.41
+[^98]: RS 741.11
+[^99]: RS 741.51
