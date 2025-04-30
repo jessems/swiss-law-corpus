@@ -2,21 +2,21 @@
 jurisdiction: "CH"
 sr: "747.201.55"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/290"
-title: "Ordonnance du DETEC du 2 juillet 2001 sur la perception d'émoluments de l'organe d'homologation des bateaux (OEOHB)"
-short: "OEOHB"
+title: "Ordonnance du DETEC du 2 juillet 2001 sur les émoluments de l’organe d’homologation des bateaux (OEmol-OHB)"
+short: "OEmol-OHB"
 lang: "fr"
-version: "2008-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/290/20080301/fr/xml/fedlex-data-admin-ch-eli-cc-2001-290-20080301-fr-xml-2.xml"
+version: "2025-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/290/20250501/fr/xml/fedlex-data-admin-ch-eli-cc-2001-290-20250501-fr-xml.xml"
 format: "akn"
 ---
 
 747.201.55
 
-Ordonnance du DETEC<br>sur la perception d’émoluments de l’organe d’homologation des bateaux
+Ordonnance du DETEC *<br>*sur les émoluments de l’organe d’homologation des bateaux
 
-(OEOHB)**[^1]**
+(OEmol-OHB)[^1]
 
-du 2 juillet 2001 (Etat le 1<sup>er</sup> mars 2008)
+du 2 juillet 2001 (État le 1<sup>er</sup> mai 2025)
 
 Le Département fédéral de l’environnement, des transports, de l’énergie et de la communication,
 
@@ -40,63 +40,52 @@ La présente ordonnance régit la perception des émoluments pour les expertises
 
 <sup>1</sup> Les débours peuvent être calculés séparément en fonction des coûts effectifs. Ils sont exigés avec les émoluments.
 
-<sup>2</sup> Sont réputés débours les frais non compris dans les émoluments, notamment les taxes postales et de télécommunication, les suppléments pour les travaux demandés dans de très brefs délais, les frais de production de doubles et de traduction.
+<sup>2</sup> Sont réputés débours les frais non compris dans les émoluments.[^3]
 
-###### Art. 4[^3] Emoluments administratifs
+###### Art. 4[^4] Émoluments administratifs
 
 L’émolument administratif s’élève aux montants suivants:
 
 |  | Francs |
 |---|---|
-| a. pour le procès-verbal d’expertise technique | 30.– |
-| b. pour le certificat de type | 50.– |
-| c. pour l’inscription supplémentaire dans le certificat de type | 30.– |
+| a. pour le procès-verbal d’expertise techniqueb. pour le certificat de typec. pour l’inscription supplémentaire dans le certificat de type | 50.– 70.– 40.– |
 
-###### Art. 5[^4] Emoluments pour l’expertise technique
+###### Art. 5[^5] Émoluments pour l’expertise technique
 
 <sup>1</sup> L’émolument de base perçu pour l’expertise technique d’un bateau de sport ou de plaisance s’élève aux montants suivants:
 
 |  | Francs |
 |---|---|
-| a. pour les bateaux jusqu’à 10 m de longueur | 120.– |
-| b. pour les bateaux plus de 10 m de longueur | 150.– |
+| a. pour les bateaux jusqu’à 10 m de longueurb. pour les bateaux plus de 10 m de longueur | 150.– 180.– |
 
-<sup>2</sup> Les suppléments suivants sont perçus:
+<sup>2</sup> Pour les bateaux de sport ou de plaisance, les suppléments suivants sont perçus:
 
 |  | Francs |
 |---|---|
-| a. pour les bateaux à moteur fixe | 30.– |
-| b. pour le contrôle: |  |
-| 1. des feux | 30.– |
-| 2. de la protection des eaux | 30.– |
-| 3. de l’aménagement sanitaire | 30.– |
-| 4. des installations fixes de carburant | 30.– |
-| 5. du réservoir fixe à matières fécales | 30.– |
-| c. pour la mesure des émissions sonores d’exploitation | 200.– |
-| d. pour le calcul de la surface vélique: |  |
-| 1. jusqu’à 15 m<sup>2</sup> de surface vélique | 100.– |
-| 2. plus de 15 m<sup>2</sup> de surface vélique | 150.– |
+| a. pour les bateaux à moteur fixeb. pour le contrôle: | 40.– |
+| 1. des feux2. de la protection des eaux3. de l’aménagement sanitaire4. des installations fixes de carburant5. du réservoir fixe à matières fécales | 40.– 40.– 40.– 40.– 40.– |
+| c. pour la mesure des émissions sonores d’exploitationd. pour le calcul de la surface vélique: | 250.– |
+| 1. jusqu’à 15 m<sup>2</sup> de surface vélique2. plus de 15 m<sup>2</sup> de surface vélique | 100.– 150.– |
 
 <sup>3</sup> Pour les bateaux de plaisance, les suppléments suivants sont perçus:
 
 |  | Francs |
 |---|---|
-| a. pour le calcul du nombre de personnes | 30.– |
-| b. pour le calcul de la puissance propulsive | 30.– |
-| c. pour le calcul du franc-bord | 30.– |
-| d. pour le calcul de la stabilité | 30.– |
+| a. pour le calcul du nombre de personnesb. pour le calcul de la puissance propulsivec. pour le calcul du franc-bordd. pour le calcul de la stabilité | 40.– 40.– 40.– 40.– |
 
 <sup>4</sup> Pour les contrôles ultérieurs, seuls les émoluments mentionnés aux al. 2 et 3 sont perçus.
 
 <sup>5</sup> Pour les autres bateaux, l’émolument se calcule selon les règles fixées à l’art. 7.
 
-###### Art. 6[^5]
+###### Art. 6[^6]
 
-###### Art. 7 Emoluments pour les autres actes administratifs
+###### Art. 7[^7] Émoluments pour les autres actes administratifs
 
 <sup>1</sup> Les émoluments perçus pour les autres actes administratifs se calculent en fonction du temps consacré.
 
-<sup>2</sup> Le tarif est compris entre 100 et 150 francs par heure de travail. Il est déterminé par l’ampleur et la difficulté de l’acte administratif et s’applique aux travaux qui dépassent le cadre de l’expertise habituelle.
+<sup>2</sup> Sont réputés autres actes administratifs les actes qui dépasse le cadre de l’expertise habituelle, en particulier les vérifications de documents, les investigations techniques et les temps de trajet sous forme de forfaits de déplacement.
+
+<sup>3</sup> Le tarif est compris entre 100 et 200 francs par heure de travail. Il est déterminé par l’ampleur et la difficulté de l’acte administratif.
 
 ###### Art. 8 Réduction ou remise de l’émolument
 
@@ -105,11 +94,11 @@ Pour des raisons importantes, l’organe d’homologation peut réduire l’émo
 - a. l’acte administratif est dans son intérêt;
 - b. un contrôle ultérieur est effectué sans qu’une faute soit imputable au détenteur du certificat de type.
 
-###### Art. 9 Décision sur les émoluments[^6]
+###### Art. 9 Décision sur les émoluments[^8]
 
 <sup>1</sup> A la demande de la personne assujettie à l’émolument, celui-ci est fixé par une décision en bonne et due forme.
 
-<sup>2</sup> ...[^7]
+<sup>2</sup> …[^9]
 
 ###### Art. 10 Echéance et délai de paiement
 
@@ -136,7 +125,7 @@ L’émolument est exigible:
 
 ###### Art. 13 Abrogation du droit en vigueur
 
-L’ordonnance du 5 août 1997 sur la perception d’émoluments par la Commission d’expertises fédérales des types de bateaux[^8] est abrogée.
+L’ordonnance du 5 août 1997 sur la perception d’émoluments par la Commission d’expertises fédérales des types de bateaux[^10] est abrogée.
 
 ###### Art. 14 Disposition transitoire
 
@@ -148,11 +137,13 @@ L’ordonnance du 5 août 1997 sur la perception d’émoluments par la Commissi
 
 La présente ordonnance entre en vigueur le 16 juillet 2001.
 
-[^1]: Nouvelle teneur selon le ch. I de l’O du DETEC du 8 fév. 2008, en vigueur depuis le 1er mars 2008 (RO 2008 553).
+[^1]: Nouvelle teneur selon le ch. I de l’O du DETEC du 4 avr. 2025, en vigueur depuis le 1er mai 2025 (RO 2025 233).
 [^2]: RS 747.201.5
-[^3]: Nouvelle teneur selon le ch. I de l’O du DETEC du 8 fév. 2008, en vigueur depuis le 1er mars 2008 (RO 2008 553).
-[^4]: Nouvelle teneur selon le ch. I de l’O du DETEC du 8 fév. 2008, en vigueur depuis le 1er mars 2008 (RO 2008 553).
-[^5]: Abrogé par le ch. I de l’O du DETEC du 8 fév. 2008, avec un effet au 1er mars 2008 (RO 2008 553).
-[^6]: Nouvelle teneur selon le ch. V 6 de l’O du 22 août 2007 relative à la mise à jour formelle du droit fédéral, en vigueur depuis le 1er janv. 2008 (RO 2007 4477).
-[^7]: Abrogé par le ch. V 6 de l’O du 22 août 2007 relative à la mise à jour formelle du droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
-[^8]: [RO 1997 2017]
+[^3]: Nouvelle teneur selon le ch. I de l’O du DETEC du 4 avr. 2025, en vigueur depuis le 1er mai 2025 (RO 2025 233).
+[^4]: Nouvelle teneur selon le ch. I de l’O du DETEC du 4 avr. 2025, en vigueur depuis le 1er mai 2025 (RO 2025 233).
+[^5]: Nouvelle teneur selon le ch. I de l’O du DETEC du 4 avr. 2025, en vigueur depuis le 1er mai 2025 (RO 2025 233).
+[^6]: Abrogé par le ch. I de l’O du DETEC du 8 fév. 2008, avec un effet au 1er mars 2008 (RO 2008 553).
+[^7]: Nouvelle teneur selon le ch. I de l’O du DETEC du 4 avr. 2025, en vigueur depuis le 1er mai 2025 (RO 2025 233).
+[^8]: Nouvelle teneur selon le ch. V 6 de l’O du 22 août 2007 relative à la mise à jour formelle du droit fédéral, en vigueur depuis le 1er janv. 2008 (RO 2007 4477).
+[^9]: Abrogé par le ch. V 6 de l’O du 22 août 2007 relative à la mise à jour formelle du droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
+[^10]: [RO 1997 2017]
