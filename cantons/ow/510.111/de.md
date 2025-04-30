@@ -3,893 +3,349 @@ jurisdiction: "OW"
 number: "510.111"
 title: "Ausführungsbestimmungen zum Polizeigesetz"
 lang: "de"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/249312/de"
+version: "2025-05-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/510.111/versions/1934/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13283"
-format: "pdf"
+format: "lexwork"
 ---
 
 510.111
-Ausführungsbestimmungen
-zum Polizeigesetz
+
+Ausführungsbestimmungen<br>zum Polizeigesetz
+
 (AB PolG)
-vom 23. August 2010 (Stand 1. Januar 2025)
+
+vom 23.08.2010 (Stand 01.05.2025)
+
 Der Regierungsrat des Kantons Obwalden,
-in Ausführung von Artikel 219 Absatz 5 der Schweizerischen Strafprozessordnung (Strafprozessordnung, StPO) vom 5. Oktober 20071),
-gestützt auf Artikel 31 Absatz 3, Artikel 51 Absatz 2, Artikel 52 Absatz 2
-und Artikel 60 des Polizeigesetzes (PolG) vom 11. März 20102),
+
+in Ausführung von Artikel 219 Absatz 5 der Schweizerischen Strafprozessordnung (Strafprozessordnung, StPO) vom 5. Oktober 2007[^1],
+
+gestützt auf Artikel 31 Absatz 3, Artikel 51 Absatz 2, Artikel 52 Absatz 2 und Artikel 60 des Polizeigesetzes (PolG) vom 11. März 2010[^2],
+
 beschliesst:
-1. Organisation und Zuständigkeiten
-Art. 1
-1
-
-Militärische Organisation
-
-Das Polizeikorps ist militärisch organisiert.
-
-Art. 2
-
-Regierungsrat
-
-1
-
-Der Regierungsrat stellt die Polizeikommandantin oder den Polizeikommandanten sowie einen Polizeioffizier als Stellvertreterin oder als Stellvertreter der Polizeikommandantin oder des Polizeikommandanten an.
-Art. 3
-
-Sicherheits- und Sozialdepartement3)
-
-1
-
-Das Sicherheits- und Sozialdepartement nimmt auf Antrag der Polizeikommandantin oder des Polizeikommandanten die Beförderung von
-Angehörigen des Polizeikorps vor.
-
-1)
-2)
-3)
 
-SR 312.0
-GDB 501.1
-Die Departementsbezeichnung wurde in Anwendung von Art. 11c Abs. 3 des Publikationsgesetzes (GDB 131.1) auf den 1. Juli 2022 (OGS 2022, 20) angepasst. Die
-Anpassung wurde im ganzen Erlass vorgenommen.
+# 1. Organisation und Zuständigkeiten
 
-OGS 2010, 54
+###### Art. 1 Militärische Organisation
 
-510.111
-Art. 4
+<sup>1</sup> Das Polizeikorps ist militärisch organisiert.
 
-Polizeikommandantin oder Polizeikommandant
+###### Art. 2 Regierungsrat
 
-1
+<sup>1</sup> Der Regierungsrat stellt die Polizeikommandantin oder den Polizeikommandanten sowie einen Polizeioffizier als Stellvertreterin oder als Stellvertreter der Polizeikommandantin oder des Polizeikommandanten an.
 
-Die Polizeikommandantin oder der Polizeikommandant hat insbesondere folgende Aufgaben. Er oder sie:
-a.
-erlässt die für die Erfüllung der Aufgaben notwendigen Dienstanweisungen und Befehle;
-b.
-regelt die Einsatzbereitschaft und erlässt den Einsatzplan für die
-Angehörigen des Polizeikorps;
-c.
-legt die Ausrüstung, Bewaffnung und Bekleidung für die Angehörigen des Polizeikorps fest;
-d.
-legt die Erfüllung des Polizeidienstes in Polizeiuniform oder Zivilkleidung fest;
-e.
-plant die Aus- und Weiterbildung auf allen Stufen;
-f.
-stellt durch geeignete technische und organisatorische Massnahmen
-sicher, dass polizeiliche Daten nicht missbräuchlich verwendet werden können;
-g.
-bestimmt eine verantwortliche Person für die Leitung und Überwachung des Polizeieinsatzes (einsatzleitender Offizier), sofern dieser
-nicht von ihr selbst bzw. von ihm selbst geleitet und überwacht wird;
-h.
-regelt die Zuständigkeiten für die Anordnung einer Überwachung gemäss Art. 22 Abs. 1 und 5 PolG sowie einer verdeckten Ermittlung
-gemäss Art. 23 PolG.
-Art. 5
+###### Art. 3 Sicherheits- und Sozialdepartement[^3]
 
-Einsatzleitender Offizier
+<sup>1</sup> Das Sicherheits- und Sozialdepartement nimmt auf Antrag der Polizeikommandantin oder des Polizeikommandanten die Beförderung von Angehörigen des Polizeikorps vor.
 
-1
+###### Art. 4 Polizeikommandantin oder Polizeikommandant
 
-Der einsatzleitende Offizier ist insbesondere zuständig für die Anordnung:
-a.
-einer vorläufigen Festnahme gemäss Art. 219 Abs. 5 StPO;
-b.
-eines Polizeigewahrsams gemäss Art. 16 PolG, wenn dieser mehr
-als 3 Stunden dauert;
-c.
-einer Wegweisung gemäss Art. 18 PolG;
-d.
-einer öffentlichen Personennachforschung gemäss Art. 19 PolG;
-e.
-einer Überwachung des Fernmeldeverkehrs gemäss Art. 20 PolG.
-2
+<sup>1</sup> Die Polizeikommandantin oder der Polizeikommandant hat insbesondere folgende Aufgaben. Er oder sie:
 
-Ausserhalb der ordentlichen Arbeitszeiten oder in Abwesenheit des einsatzleitenden Offiziers ist der Pikettoffizier zuständig für die Anordnungen
-gemäss Absatz 1.
+- a. erlässt die für die Erfüllung der Aufgaben notwendigen Dienstanweisungen und Befehle;
+- b. regelt die Einsatzbereitschaft und erlässt den Einsatzplan für die Angehörigen des Polizeikorps;
+- c. legt die Ausrüstung, Bewaffnung und Bekleidung für die Angehörigen des Polizeikorps fest;
+- d. legt die Erfüllung des Polizeidienstes in Polizeiuniform oder Zivilkleidung fest;
+- e. plant die Aus- und Weiterbildung auf allen Stufen;
+- f. stellt durch geeignete technische und organisatorische Massnahmen sicher, dass polizeiliche Daten nicht missbräuchlich verwendet werden können;
+- g. bestimmt eine verantwortliche Person für die Leitung und Überwachung des Polizeieinsatzes (einsatzleitender Offizier), sofern dieser nicht von ihr selbst bzw. von ihm selbst geleitet und überwacht wird;
+- h. regelt die Zuständigkeiten für die Anordnung einer Überwachung gemäss Art. 22 Abs. 1 und 5 PolG sowie einer verdeckten Ermittlung gemäss Art. 23 PolG.
 
-2
+###### Art. 5 Einsatzleitender Offizier
 
-510.111
-2. Dienstrecht
-Art. 6
+<sup>1</sup> Der einsatzleitende Offizier ist insbesondere zuständig für die Anordnung:
 
-Aufnahme ins Polizeikorps
+- a. einer vorläufigen Festnahme gemäss Art. 219 Abs. 5 StPO;
+- b. eines Polizeigewahrsams gemäss Art. 16 PolG, wenn dieser mehr als 3 Stunden dauert;
+- c. einer Wegweisung gemäss Art. 18 PolG;
+- d. einer öffentlichen Personennachforschung gemäss Art. 19 PolG;
+- e. einer Überwachung des Fernmeldeverkehrs gemäss Art. 20 PolG.
 
-1
+<sup>2</sup> Ausserhalb der ordentlichen Arbeitszeiten oder in Abwesenheit des einsatzleitenden Offiziers ist der Pikettoffizier zuständig für die Anordnungen gemäss Absatz 1.
 
-Für die Aufnahme ins Polizeikorps sind erforderlich:
-a.
-das Schweizer Bürgerrecht;
-b.
-ein guter Leumund;
-c.
-eine ausreichende Schulbildung, in der Regel ein Lehrabschluss
-oder eine gleichwertige Ausbildung und die Eignung für den Polizeidienst;
-d.
-der erfolgreiche Abschluss einer anerkannten Polizeischule mit Erwerb des eidgenössischen Fachausweises als Polizistin oder Polizist oder eine andere der Aufgabe entsprechende Ausbildung;
-e.
-die Erfüllung der erforderlichen charakterlichen, geistigen und körperlichen Voraussetzungen.
-2
+# 2. Dienstrecht
 
-Die Polizeikommandantin oder der Polizeikommandant zieht über die
-Bewerberinnen oder Bewerber mit deren Einverständnis die erforderlichen Erkundigungen ein.
-Art. 7
+###### Art. 6 Aufnahme ins Polizeikorps
 
-Legitimation
+<sup>1</sup> Für die Aufnahme ins Polizeikorps sind erforderlich:
 
-1
+- a. das Schweizer Bürgerrecht;
+- b. ein guter Leumund;
+- c. eine ausreichende Schulbildung, in der Regel ein Lehrabschluss oder eine gleichwertige Ausbildung und die Eignung für den Polizeidienst;
+- d. der erfolgreiche Abschluss einer anerkannten Polizeischule mit Erwerb des eidgenössischen Fachausweises als Polizistin oder Polizist oder eine andere der Aufgabe entsprechende Ausbildung;
+- e. die Erfüllung der erforderlichen charakterlichen, geistigen und körperlichen Voraussetzungen.
 
-Die Polizeiuniform gilt in der Regel als Ausweis für polizeiliches Handeln. Auf Verlangen legitimieren sich Angehörige des Polizeikorps zusätzlich mit ihrem Polizeiausweis.
-2
+<sup>2</sup> Die Polizeikommandantin oder der Polizeikommandant zieht über die Bewerberinnen oder Bewerber mit deren Einverständnis die erforderlichen Erkundigungen ein.
 
-Soweit Angehörige des Polizeikorps polizeiliche Aufgaben in Zivil erfüllen, legitimieren sie sich vor jeder Amtshandlung mit ihrem Polizeiausweis.
-3
+<sup>3</sup> Geeignete Bewerberinnen und Bewerber können ausnahmsweise auch ohne Schweizer Bürgerrecht ins Polizeikorps aufgenommen werden. \*
 
-Der Ausweis muss nicht vorgelegt werden, wenn dadurch die polizeiliche Aufgabenerfüllung gefährdet oder verunmöglicht wird.
-Art. 8
+###### Art. 7 Legitimation
 
-Aufgaben
+<sup>1</sup> Die Polizeiuniform gilt in der Regel als Ausweis für polizeiliches Handeln. Auf Verlangen legitimieren sich Angehörige des Polizeikorps zusätzlich mit ihrem Polizeiausweis.
 
-1
+<sup>2</sup> Soweit Angehörige des Polizeikorps polizeiliche Aufgaben in Zivil erfüllen, legitimieren sie sich vor jeder Amtshandlung mit ihrem Polizeiausweis.
 
-Grundsätzlich haben die Angehörigen des Polizeikorps alle ihnen zugewiesenen polizeilichen Aufgaben wahrzunehmen.
-2
+<sup>3</sup> Der Ausweis muss nicht vorgelegt werden, wenn dadurch die polizeiliche Aufgabenerfüllung gefährdet oder verunmöglicht wird.
 
-Die Angehörigen des Polizeikorps haben den Dienst gewissenhaft, unparteiisch, diszipliniert, höflich und entschlossen zu erfüllen.
+###### Art. 8 Aufgaben
 
-3
+<sup>1</sup> Grundsätzlich haben die Angehörigen des Polizeikorps alle ihnen zugewiesenen polizeilichen Aufgaben wahrzunehmen.
 
-510.111
-Art. 9
+<sup>2</sup> Die Angehörigen des Polizeikorps haben den Dienst gewissenhaft, unparteiisch, diszipliniert, höflich und entschlossen zu erfüllen.
 
-Arbeitszeiten
-a. Grundsätze
+###### Art. 9 Arbeitszeiten a. Grundsätze
 
-1
+<sup>1</sup> Die Ausführungsbestimmungen über die Arbeitszeit bei der kantonalen Verwaltung[^4] betreffend die Öffnungszeiten (Art. 4), die Block- und Gleitzeiten (Art. 5), die gleitende Arbeitszeit (Art. 9 bis 12) sowie die Jahresarbeitszeit (Art. 15 bis 17) sind für Angehörige der Kantonspolizei nicht anwendbar.
 
-Die Ausführungsbestimmungen über die Arbeitszeit bei der kantonalen
-Verwaltung4) betreffend die Öffnungszeiten (Art. 4), die Block- und Gleitzeiten (Art. 5), die gleitende Arbeitszeit (Art. 9 bis 12) sowie die Jahresarbeitszeit (Art. 15 bis 17) sind für Angehörige der Kantonspolizei nicht anwendbar.
-2
+<sup>2</sup> Die Polizeikommandantin oder der Polizeikommandant kann für zivile Angestellte Ausnahmen vorsehen.
 
-Die Polizeikommandantin oder der Polizeikommandant kann für zivile
-Angestellte Ausnahmen vorsehen.
-Art. 10
+###### Art. 10 b. Dienstzeiten und Einsatzplan
 
-b. Dienstzeiten und Einsatzplan
+<sup>1</sup> Die Arbeitszeiten für die Angehörigen der Kantonspolizei sind auf die besonderen Umstände der polizeilichen Aufgabenerfüllung ausgerichtet.
 
-1
+<sup>2</sup> Angehörige der Kantonspolizei haben soweit erforderlich unregelmässig Dienst zu leisten.
 
-Die Arbeitszeiten für die Angehörigen der Kantonspolizei sind auf die besonderen Umstände der polizeilichen Aufgabenerfüllung ausgerichtet.
-2
+<sup>3</sup> Die Dienstzeiten für Angehörige der Kantonspolizei werden im Einsatzplan festgelegt.
 
-Angehörige der Kantonspolizei haben soweit erforderlich unregelmässig
-Dienst zu leisten.
-3
+###### Art. 11 c. Zeitguthaben und Zeitschulden
 
-Die Dienstzeiten für Angehörige der Kantonspolizei werden im Einsatzplan festgelegt.
-Art. 11
+<sup>1</sup> Aus der Differenz zwischen der vorgeschriebenen Arbeitszeit gemäss gewähltem Bandbreitenmodell und der geleisteten Dienstzeit ergeben sich Zeitguthaben oder Zeitschulden.
 
-c. Zeitguthaben und Zeitschulden
+<sup>2</sup> Der Ausgleich von Zeitguthaben oder Zeitschulden erfolgt im Rahmen des Einsatzplans.
 
-1
+###### Art. 12 d. Übertrag von Zeitguthaben und Zeitschulden am Jahresende
 
-Aus der Differenz zwischen der vorgeschriebenen Arbeitszeit gemäss
-gewähltem Bandbreitenmodell und der geleisteten Dienstzeit ergeben
-sich Zeitguthaben oder Zeitschulden.
-2
+<sup>1</sup> Für die Angehörigen des Polizeikorps kann ein Zeitguthaben im Umfang von insgesamt 3 000 Stunden auf das Folgejahr übertragen werden. Ein höherer Übertrag muss dem Regierungsrat zur Genehmigung unterbreitet werden.
 
-Der Ausgleich von Zeitguthaben oder Zeitschulden erfolgt im Rahmen
-des Einsatzplans.
-Art. 12
+<sup>2</sup> Die Polizeikommandantin oder der Polizeikommandant sorgt im Rahmen der betrieblichen Möglichkeiten dafür, dass Zeitguthaben oder Zeitschulden aus dem Vorjahr so rasch wie möglich abgebaut werden.
 
-d. Übertrag von Zeitguthaben und Zeitschulden am
-Jahresende
+<sup>3</sup> Ein Übertrag von Zeitguthaben oder Zeitschulden von mehr als 60 Stunden einer Person ist der Departementsvorsteherin oder dem Departementsvorsteher und dem Personalamt zu melden.
 
-1
+###### Art. 13 e. Zeitguthaben und Zeitschulden bei Auflösung des Arbeitsverhältnisses
 
-Für die Angehörigen des Polizeikorps kann ein Zeitguthaben im Umfang
-von insgesamt 3 000 Stunden auf das Folgejahr übertragen werden. Ein
-höherer Übertrag muss dem Regierungsrat zur Genehmigung unterbreitet
-werden.
-2
+<sup>1</sup> Wird das Arbeitsverhältnis beendet, so sind Zeitguthaben oder Zeitschulden bis zum Austrittstag auszugleichen.
 
-Die Polizeikommandantin oder der Polizeikommandant sorgt im Rahmen
-der betrieblichen Möglichkeiten dafür, dass Zeitguthaben oder Zeitschulden aus dem Vorjahr so rasch wie möglich abgebaut werden.
+<sup>2</sup> Ein Zeitguthaben bei Beendigung des Arbeitsverhältnisses verfällt. Eine Zeitschuld führt zu einem entsprechenden Lohnabzug. Der Lohnabzug beträgt 1/2184 des Jahreslohnes je Stunde.
 
-4)
+<sup>3</sup> Kann ein Zeitguthaben aus betrieblichen Gründen oder wegen Krankheit oder Unfall bis zum Austrittstag nicht abgebaut werden, so kann unter Mitbericht des Personalamts eine Entschädigung mit Bewilligung des Regierungsrats ausgerichtet werden.
 
-4
+###### Art. 14 Einsatzbereitschaft
 
-GDB 141.113
+<sup>1</sup> Angehörige des Polizeikorps im Bereitschaftsdienst müssen innert 15 Minuten ihren Dienst im Einsatzraum Sarneraatal bzw. Engelberg aufnehmen können.
 
-510.111
-3
+<sup>2</sup> Angehörige des Polizeikorps im Kommando-Pikett müssen in der Regel innert 30 Minuten ihren Dienst aufnehmen können.
 
-Ein Übertrag von Zeitguthaben oder Zeitschulden von mehr als 60 Stunden einer Person ist der Departementsvorsteherin oder dem Departementsvorsteher und dem Personalamt zu melden.
-Art. 13
+<sup>3</sup> Die Polizeikommandantin oder der Polizeikommandant kann in begründeten Fällen und soweit es sich mit den betrieblichen Bedürfnissen vereinbaren lässt, längere Zeiten für die Einsatzbereitschaft gemäss Absatz 1 und Absatz 2 bewilligen.
 
-e. Zeitguthaben und Zeitschulden bei Auflösung des
-Arbeitsverhältnisses
+###### Art. 15 Aus- und Weiterbildung
 
-1
+<sup>1</sup> Die Angehörigen des Polizeikorps können zum Erhalt der polizeilichen Handlungskompetenzen zum Besuch von Weiterbildungen und zur Teilnahme an Trainings verpflichtet werden. Die Ausführungsbestimmungen über die Weiterbildung bei der kantonalen Verwaltung[^5] finden in diesen Fällen grundsätzlich keine Anwendung.
 
-Wird das Arbeitsverhältnis beendet, so sind Zeitguthaben oder Zeitschulden bis zum Austrittstag auszugleichen.
-2
+###### Art. 16 Überstunden
 
-Ein Zeitguthaben bei Beendigung des Arbeitsverhältnisses verfällt. Eine
-Zeitschuld führt zu einem entsprechenden Lohnabzug. Der Lohnabzug
-beträgt 1/2184 des Jahreslohnes je Stunde.
-3
+<sup>1</sup> Überstunden, die durch interkantonale Einsätze oder durch Experten- oder Lehrtätigkeiten an einer Schulinstitution entstehen, sind den direkt und den indirekt betroffenen Polizeiangehörigen, ausgenommen die Polizeikommandantin oder der Polizeikommandant, zum normalen Grundlohn pro Stunde zu entschädigen, soweit sie nicht abgebaut werden können und der Einsatz oder die Tätigkeit dem Kanton vergütet wird.
 
-Kann ein Zeitguthaben aus betrieblichen Gründen oder wegen Krankheit
-oder Unfall bis zum Austrittstag nicht abgebaut werden, so kann unter Mitbericht des Personalamts eine Entschädigung mit Bewilligung des Regierungsrats ausgerichtet werden.
-Art. 14
+<sup>2</sup> Direkt betroffen sind die Polizeiangehörigen, die im interkantonalen Einsatz eingeteilt sind und dort Dienst leisten und die Polizeiangehörigen, welche die Experten- oder Lehrtätigkeit ausüben.
 
-Einsatzbereitschaft
+<sup>3</sup> Indirekt betroffen sind die Polizeiangehörigen, welche aufgrund des Abzugs des Personals für interkantonale Einsätze oder für Experten- oder Lehrtätigkeiten im Normaldienst zwingend Überstunden leisten müssen.
 
-1
+###### Art. 17 Ausrüstungsgegenstände
 
-Angehörige des Polizeikorps im Bereitschaftsdienst müssen innert
-15 Minuten ihren Dienst im Einsatzraum Sarneraatal bzw. Engelberg aufnehmen können.
-2
+<sup>1</sup> Die von den Angehörigen des Polizeikorps gefassten persönlichen Ausrüstungsgegenstände verbleiben im Eigentum des Kantons und dürfen nur zu dienstlichen Zwecken verwendet werden.
 
-Angehörige des Polizeikorps im Kommando-Pikett müssen in der Regel
-innert 30 Minuten ihren Dienst aufnehmen können.
-3
+<sup>2</sup> Die Dienstwaffe kann den Angehörigen des Polizeikorps auf Ersuchen beim Versetzen in den Ruhestand oder bei Austritt aus dem Polizeikorps nach mehr als zehn Dienstjahren zu Eigentum überlassen werden. Die entstehenden Kosten aus der Eigentumsübertragung gehen zulasten der gesuchstellenden Person.
 
-Die Polizeikommandantin oder der Polizeikommandant kann in begründeten Fällen und soweit es sich mit den betrieblichen Bedürfnissen vereinbaren lässt, längere Zeiten für die Einsatzbereitschaft gemäss Absatz 1 und Absatz 2 bewilligen.
-Art. 15
+###### Art. 18 Funktionsstufen
 
-Aus- und Weiterbildung
+<sup>1</sup> Die Polizeifunktionen werden nach den Vorschriften für das Staatspersonal bewertet.
 
-1
+<sup>2</sup> Besonders ausgebildete und erfahrene Angehörige des Polizeikorps mit vertieften Kenntnissen in wichtigen und anspruchsvollen Spezialgebieten sowie mit direkter Verantwortung für zusätzliche Aufgaben werden als Fachverantwortliche bezeichnet.
 
-Die Angehörigen des Polizeikorps können zum Erhalt der polizeilichen
-Handlungskompetenzen zum Besuch von Weiterbildungen und zur Teilnahme an Trainings verpflichtet werden. Die Ausführungsbestimmungen
-über die Weiterbildung bei der kantonalen Verwaltung5) finden in diesen
-Fällen grundsätzlich keine Anwendung.
+###### Art. 19 Dienstgrade
 
-5)
+<sup>1</sup> Den Polizeifunktionen werden folgende Dienstgrade zugeordnet:
 
-GDB 141.115
-5
+| Funktionen | Dienstgrade |
+|---|---|
+| Sachbearbeiter/in | Polizist/in, Gefreiter, Korporal, Wachtmeister \* |
+| Fachverantwortliche/r \* | Wachtmeister, Wachtmeister mbA |
+| Stv. Gruppenleiter/in \* | Wachtmeister, Wachtmeister mbV \* |
+| Gruppenleiter/in | Wachtmeister mbV, Feldweibel \* |
+| Stv. Abteilungsleiter/in | Adjutant Unteroffizier, Leutnant, Oberleutnant \* |
+| Abteilungsleiter/in | Oberleutnant, Hauptmann \* |
+| Stv. Kommandant/in | Hauptmann, Major \* |
+| Kommandant/in | Major, Oberstleutnant \* |
 
-510.111
-Art. 16
+<sup>2</sup> Die Zuständigkeit für den Entscheid über die Verleihung der Dienstgrade richtet sich nach der Anstellungskompetenz.
 
-Überstunden
+<sup>3</sup> Die Dienstgrade sind nicht lohnwirksam.
 
-1
+###### Art. 20 Dienstgrade bei Funktionsänderung
 
-Überstunden, die durch interkantonale Einsätze oder durch Expertenoder Lehrtätigkeiten an einer Schulinstitution entstehen, sind den direkt
-und den indirekt betroffenen Polizeiangehörigen, ausgenommen die Polizeikommandantin oder der Polizeikommandant, zum normalen Grundlohn
-pro Stunde zu entschädigen, soweit sie nicht abgebaut werden können
-und der Einsatz oder die Tätigkeit dem Kanton vergütet wird.
-2
+<sup>1</sup> Werden Angehörige des Polizeikorps infolge Veränderung ihrer beruflichen Tätigkeit in eine tiefere Funktion eingereiht, behalten sie in der Regel den erworbenen Dienstgrad.
 
-Direkt betroffen sind die Polizeiangehörigen, die im interkantonalen Einsatz eingeteilt sind und dort Dienst leisten und die Polizeiangehörigen,
-welche die Experten- oder Lehrtätigkeit ausüben.
-3
+<sup>2</sup> Werden Angehörige des Polizeikorps wegen Verletzung von Dienstpflichten oder wegen Nichterfüllens der Leistungserwartungen in eine tiefere Funktion eingereiht, kann deren Dienstgrad der neuen Funktion angepasst werden.
 
-Indirekt betroffen sind die Polizeiangehörigen, welche aufgrund des
-Abzugs des Personals für interkantonale Einsätze oder für Experten- oder
-Lehrtätigkeiten im Normaldienst zwingend Überstunden leisten müssen.
-Art. 17
+# 3. Polizeianwärterin und Polizeianwärter
 
-Ausrüstungsgegenstände
+###### Art. 21 Anstellung
 
-1
+<sup>1</sup> Die Voraussetzungen für die Anstellung als Polizeianwärterin oder Polizeianwärter richten sich sinngemäss nach den Bestimmungen für die Aufnahme ins Polizeikorps gemäss Art. 6 dieser Ausführungsbestimmungen.
 
-Die von den Angehörigen des Polizeikorps gefassten persönlichen Ausrüstungsgegenstände verbleiben im Eigentum des Kantons und dürfen
-nur zu dienstlichen Zwecken verwendet werden.
-2
+###### Art. 22 Besoldung
 
-Die Dienstwaffe kann den Angehörigen des Polizeikorps auf Ersuchen
-beim Versetzen in den Ruhestand oder bei Austritt aus dem Polizeikorps
-nach mehr als zehn Dienstjahren zu Eigentum überlassen werden. Die
-entstehenden Kosten aus der Eigentumsübertragung gehen zulasten der
-gesuchstellenden Person.
-Art. 18
+<sup>1</sup> Die Polizeianwärterin oder der Polizeianwärter erhält während der Ausbildung eine angemessene Besoldung.
 
-Funktionsstufen
+<sup>2</sup> Der Lohn wird aufgrund der Vorbildung sowie der Berufs- und Lebenserfahrung im Einzelfall in Absprache mit dem Personalamt festgelegt.
 
-1
+###### Art. 23 Einsatz im Polizeikorps
 
-Die Polizeifunktionen werden nach den Vorschriften für das Staatspersonal bewertet.
-2
+<sup>1</sup> In Bezug auf den praktischen Einsatz im Polizeikorps untersteht die Polizeianwärterin oder der Polizeianwärter sinngemäss den gleichen Vorschriften wie die Angehörigen des Polizeikorps.
 
-Besonders ausgebildete und erfahrene Angehörige des Polizeikorps mit
-vertieften Kenntnissen in wichtigen und anspruchsvollen Spezialgebieten
-sowie mit direkter Verantwortung für zusätzliche Aufgaben werden als
-Fachverantwortliche bezeichnet.
-Art. 19
-1
+<sup>2</sup> Die Polizeianwärterin oder der Polizeianwärter wird entsprechend dem Ausbildungsstand im Polizeikorps eingesetzt.
 
-Dienstgrade
+###### Art. 24 Entlassung, Austritt
 
-Den Polizeifunktionen werden folgende Dienstgrade zugeordnet:
+<sup>1</sup> Bei Widerhandlung gegen die Ausführungsbestimmungen oder die von der Polizeikommandantin oder vom Polizeikommandanten erlassenen Dienstanweisungen und Befehle kann die Polizeianwärterin oder der Polizeianwärter fristlos entlassen werden.
 
-Funktionen
-Sachbearbeiter/in
+<sup>2</sup> Sind Fleiss, Leistung oder das persönliche Verhalten einer Polizeianwärterin oder eines Polizeianwärters ungenügend, so kann ihr oder ihm unter Einhaltung einer Frist von 14 Tagen gekündigt werden.
 
-6
+<sup>3</sup> Die Polizeianwärterin oder der Polizeianwärter kann nach einer Kündigungsfrist von 14 Tagen aus dem Dienstverhältnis austreten.
 
-Dienstgrade
-Polizist/in, Gefreiter, Korporal,
-Wachtmeister *
+<sup>4</sup> Die Rückzahlung der Ausbildungskosten richtet sich nach der vertraglichen Regelung.
 
-510.111
+# 3a. Polizeiliche Massnahmen \*
 
-Funktionen
-Fachverantwortliche/r *
-Stv. Gruppenleiter/in *
-Gruppenleiter/in
-Stv. Abteilungsleiter/in
-Abteilungsleiter/in
-Stv. Kommandant/in
-Kommandant/in
+###### Art. 24a \* Mitteilung nach Überwachung
 
-Dienstgrade
-Wachtmeister, Wachtmeister mbA
-Wachtmeister, Wachtmeister mbV *
-Wachtmeister mbV, Feldweibel *
-Adjutant Unteroffizier, Leutnant,
-Oberleutnant *
-Oberleutnant, Hauptmann *
-Hauptmann, Major *
-Major, Oberstleutnant *
+<sup>1</sup> Nach einer Überwachung gemäss Art. 22 Abs. 5 PolG gilt die Mitteilungspflicht laut Art. 283 StPO sinngemäss.
 
-2
+# 4. Polizeilicher Zwang
 
-Die Zuständigkeit für den Entscheid über die Verleihung der Dienstgrade
-richtet sich nach der Anstellungskompetenz.
-3
+###### Art. 25 Grundsätze
 
-Die Dienstgrade sind nicht lohnwirksam.
+<sup>1</sup> Die Anwendung von polizeilichem Zwang ist nur Angehörigen des Polizeikorps erlaubt.
 
-Art. 20
+<sup>2</sup> Angehörige des Polizeikorps, die polizeilichen Zwang ausüben, müssen dazu ausgebildet sein und regelmässig Trainings und Weiterbildungen absolvieren.
 
-Dienstgrade bei Funktionsänderung
+<sup>3</sup> Die Polizeikommandantin oder der Polizeikommandant erlässt Dienstanweisungen über die Verwendung von Einsatzmitteln. Sie oder er berücksichtigt dabei den Stand der Technik, anerkannte Sicherheitsstandards und Empfehlungen von Fachinstitutionen.
 
-1
+###### Art. 26 Meldepflicht
 
-Werden Angehörige des Polizeikorps infolge Veränderung ihrer beruflichen Tätigkeit in eine tiefere Funktion eingereiht, behalten sie in der Regel den erworbenen Dienstgrad.
-2
+<sup>1</sup> Ist bei einem polizeilichen Einsatz eine Person verletzt worden, ist dem einsatzleitenden Offizier unverzüglich Bericht zu erstatten.
 
-Werden Angehörige des Polizeikorps wegen Verletzung von Dienstpflichten oder wegen Nichterfüllens der Leistungserwartungen in eine
-tiefere Funktion eingereiht, kann deren Dienstgrad der neuen Funktion
-angepasst werden.
-3. Polizeianwärterin und Polizeianwärter
-Art. 21
+###### Art. 27 Einsatzmittel a. Augenbinden
 
-Anstellung
+<sup>1</sup> Der Einsatz von Augenbinden ist Angehörigen von Sondereinheiten vorbehalten und setzt voraus, dass dieser für den Schutz der Angehörigen der Sondereinheiten unerlässlich ist.
 
-1
+###### Art. 28 b. Diensthunde
 
-Die Voraussetzungen für die Anstellung als Polizeianwärterin oder Polizeianwärter richten sich sinngemäss nach den Bestimmungen für die Aufnahme ins Polizeikorps gemäss Art. 6 dieser Ausführungsbestimmungen.
-Art. 22
+<sup>1</sup> Die Einsatzfähigkeit der Diensthunde und ihrer Führerinnen und Führer ist regelmässig zu prüfen.
 
-Besoldung
+<sup>2</sup> Für die Beurteilung der Einsatzfähigkeit sind die Vorgaben des „Schweizerischen Polizeihundeführer-Verbands“ zu berücksichtigen.
 
-1
+###### Art. 29 c. Destabilisierungsgeräte
 
-Die Polizeianwärterin oder der Polizeianwärter erhält während der Ausbildung eine angemessene Besoldung.
-2
+<sup>1</sup> Der Einsatz von Destabilisierungsgeräten erfolgt nach den Richtlinien der Konferenz der Kantonalen Justiz- und Polizeidirektorinnen und Polizeidirektoren (KKJPD). Die Polizeikommandantin oder der Polizeikommandant erlässt die notwendigen Dienstanweisungen.
 
-Der Lohn wird aufgrund der Vorbildung sowie der Berufs- und Lebenserfahrung im Einzelfall in Absprache mit dem Personalamt festgelegt.
+###### Art. 30 d. Schusswaffen
 
-7
+<sup>1</sup> Jeder Schusswaffengebrauch ist unverzüglich dem einsatzleitenden Offizier zu melden.
 
-510.111
-Art. 23
+<sup>2</sup> Im täglichen Dienst wie auch bei Einsätzen der Sondergruppe Luchs wird Munition mit leicht deformierbaren Geschossen für Pistolen und Maschinenpistolen verwendet. Die Munition muss der Empfehlung der KKJPD entsprechen.
 
-Einsatz im Polizeikorps
+<sup>3</sup> Zu Übungszwecken kann mit anderen Munitionstypen und Geschossen trainiert werden.
 
-1
+###### Art. 31 e. weitere Einsatzmittel
 
-In Bezug auf den praktischen Einsatz im Polizeikorps untersteht die Polizeianwärterin oder der Polizeianwärter sinngemäss den gleichen Vorschriften wie die Angehörigen des Polizeikorps.
-2
+<sup>1</sup> Die Anwendung von weiteren Einsatzmitteln regelt die Polizeikommandantin oder der Polizeikommandant in Dienstanweisungen.
 
-Die Polizeianwärterin oder der Polizeianwärter wird entsprechend dem
-Ausbildungsstand im Polizeikorps eingesetzt.
-Art. 24
+# 5. Private Sicherheitsunternehmen
 
-Entlassung, Austritt
+###### Art. 32 Bewilligungsverfahren
 
-1
+<sup>1</sup> Bewilligungsgesuche gemäss Art. 42 ff. PolG sind beim Sicherheits- und Sozialdepartement einzureichen.
 
-Bei Widerhandlung gegen die Ausführungsbestimmungen oder die von
-der Polizeikommandantin oder vom Polizeikommandanten erlassenen
-Dienstanweisungen und Befehle kann die Polizeianwärterin oder der Polizeianwärter fristlos entlassen werden.
-2
+<sup>2</sup> Das Gesuch hat insbesondere Angaben zu machen über:
 
-Sind Fleiss, Leistung oder das persönliche Verhalten einer Polizeianwärterin oder eines Polizeianwärters ungenügend, so kann ihr oder ihm unter
-Einhaltung einer Frist von 14 Tagen gekündigt werden.
-3
+- a. das private Sicherheitsunternehmen;
+- b. die Personalien der für das private Sicherheitsunternehmen verantwortlich zeichnenden Person, und
+- c. die anzubietenden oder zu leistenden privaten Sicherheitsdienstleistungen.
 
-Die Polizeianwärterin oder der Polizeianwärter kann nach einer Kündigungsfrist von 14 Tagen aus dem Dienstverhältnis austreten.
-4
+<sup>3</sup> Mit dem Gesuch sind folgende Unterlagen einzureichen:
 
-Die Rückzahlung der Ausbildungskosten richtet sich nach der vertraglichen Regelung.
-3a. Polizeiliche Massnahmen *
-Art. 24a *
+- a. Kopie des Handelsregistereintrags;
+- b. Kopie der abgeschlossenen Betriebshaftpflichtversicherung;
+- c. Kopien der gültigen Pässe oder gültigen Identitätskarten bzw. Kopie der Niederlassungsbewilligungen sowie Wohnsitzbescheinigungen für die verantwortlich zeichnende Person sowie die Sicherheitsangestellten;
+- d. Auszüge aus dem schweizerischen Strafregister im Original, nicht älter als drei Monate, für die verantwortlich zeichnende Person sowie die Sicherheitsangestellten;
+- e. Leumundszeugnisse der Wohngemeinde im Original, nicht älter als drei Monate, für die verantwortlich zeichnende Person sowie die Sicherheitsangestellten;
+- f. Ausbildungsnachweise für die Sicherheitsangestellten.
 
-Mitteilung nach Überwachung
+<sup>4</sup> Für die Beurteilung des Gesuches können bei Bedarf weitere Unterlagen eingefordert werden.
 
-1
+<sup>5</sup> Nach erteilter Bewilligung hat die für das private Sicherheitsunternehmen verantwortlich zeichnende Person sicherzustellen, dass die Voraussetzungen gemäss Art. 43 Abs. 1 PolG eingehalten bleiben. Die Kantonspolizei kann für die Überprüfung jederzeit entsprechende Nachweise einfordern.
 
-Nach einer Überwachung gemäss Art. 22 Abs. 5 PolG gilt die Mitteilungspflicht laut Art. 283 StPO sinngemäss.
-4. Polizeilicher Zwang
-Art. 25
+###### Art. 33 Betriebshaftpflichtversicherung
 
-Grundsätze
+<sup>1</sup> Die Erteilung einer Bewilligung setzt voraus, dass die Betriebshaftpflichtversicherung gemäss Art. 43 Abs. 1 Bst. e PolG eine Deckungssumme von mindestens drei Millionen Franken umfasst.
 
-1
+# 6. Schlussbestimmungen
 
-Die Anwendung von polizeilichem Zwang ist nur Angehörigen des Polizeikorps erlaubt.
-2
+###### Art. 34 Inkrafttreten
 
-Angehörige des Polizeikorps, die polizeilichen Zwang ausüben, müssen
-dazu ausgebildet sein und regelmässig Trainings und Weiterbildungen
-absolvieren.
+<sup>1</sup> Diese Ausführungsbestimmungen treten am 1. Januar 2011 in Kraft.
 
-8
+**Informationen zum Erlass**
 
-510.111
-3
-
-Die Polizeikommandantin oder der Polizeikommandant erlässt Dienstanweisungen über die Verwendung von Einsatzmitteln. Sie oder er berücksichtigt dabei den Stand der Technik, anerkannte Sicherheitsstandards
-und Empfehlungen von Fachinstitutionen.
-Art. 26
-
-Meldepflicht
-
-1
-
-Ist bei einem polizeilichen Einsatz eine Person verletzt worden, ist dem
-einsatzleitenden Offizier unverzüglich Bericht zu erstatten.
-Art. 27
-
-Einsatzmittel
-a. Augenbinden
-
-1
-
-Der Einsatz von Augenbinden ist Angehörigen von Sondereinheiten vorbehalten und setzt voraus, dass dieser für den Schutz der Angehörigen
-der Sondereinheiten unerlässlich ist.
-Art. 28
-
-b. Diensthunde
-
-1
-
-Die Einsatzfähigkeit der Diensthunde und ihrer Führerinnen und Führer
-ist regelmässig zu prüfen.
-2
-
-Für die Beurteilung der Einsatzfähigkeit sind die Vorgaben des „Schweizerischen Polizeihundeführer-Verbands“ zu berücksichtigen.
-Art. 29
-
-c. Destabilisierungsgeräte
-
-1
-
-Der Einsatz von Destabilisierungsgeräten erfolgt nach den Richtlinien
-der Konferenz der Kantonalen Justiz- und Polizeidirektorinnen und Polizeidirektoren (KKJPD). Die Polizeikommandantin oder der Polizeikommandant erlässt die notwendigen Dienstanweisungen.
-Art. 30
-
-d. Schusswaffen
-
-1
-
-Jeder Schusswaffengebrauch ist unverzüglich dem einsatzleitenden Offizier zu melden.
-2
-
-Im täglichen Dienst wie auch bei Einsätzen der Sondergruppe Luchs
-wird Munition mit leicht deformierbaren Geschossen für Pistolen und Maschinenpistolen verwendet. Die Munition muss der Empfehlung der
-KKJPD entsprechen.
-3
-
-Zu Übungszwecken kann mit anderen Munitionstypen und Geschossen
-trainiert werden.
-9
-
-510.111
-Art. 31
-
-e. weitere Einsatzmittel
-
-1
-
-Die Anwendung von weiteren Einsatzmitteln regelt die Polizeikommandantin oder der Polizeikommandant in Dienstanweisungen.
-5. Private Sicherheitsunternehmen
-Art. 32
-
-Bewilligungsverfahren
-
-1
-
-Bewilligungsgesuche gemäss Art. 42 ff. PolG sind beim Sicherheits- und
-Sozialdepartement einzureichen.
-2
-
-Das Gesuch hat insbesondere Angaben zu machen über:
-a.
-das private Sicherheitsunternehmen;
-b.
-die Personalien der für das private Sicherheitsunternehmen verantwortlich zeichnenden Person, und
-c.
-die anzubietenden oder zu leistenden privaten Sicherheitsdienstleistungen.
-3
-
-Mit dem Gesuch sind folgende Unterlagen einzureichen:
-a.
-Kopie des Handelsregistereintrags;
-b.
-Kopie der abgeschlossenen Betriebshaftpflichtversicherung;
-c.
-Kopien der gültigen Pässe oder gültigen Identitätskarten bzw. Kopie
-der Niederlassungsbewilligungen sowie Wohnsitzbescheinigungen
-für die verantwortlich zeichnende Person sowie die Sicherheitsangestellten;
-d.
-Auszüge aus dem schweizerischen Strafregister im Original, nicht
-älter als drei Monate, für die verantwortlich zeichnende Person sowie die Sicherheitsangestellten;
-e.
-Leumundszeugnisse der Wohngemeinde im Original, nicht älter als
-drei Monate, für die verantwortlich zeichnende Person sowie die Sicherheitsangestellten;
-f.
-Ausbildungsnachweise für die Sicherheitsangestellten.
-4
-
-Für die Beurteilung des Gesuches können bei Bedarf weitere Unterlagen
-eingefordert werden.
-5
-
-Nach erteilter Bewilligung hat die für das private Sicherheitsunternehmen verantwortlich zeichnende Person sicherzustellen, dass die Voraussetzungen gemäss Art. 43 Abs. 1 PolG eingehalten bleiben. Die Kantonspolizei kann für die Überprüfung jederzeit entsprechende Nachweise einfordern.
-
-10
-
-510.111
-Art. 33
-
-Betriebshaftpflichtversicherung
-
-1
-
-Die Erteilung einer Bewilligung setzt voraus, dass die Betriebshaftpflichtversicherung gemäss Art. 43 Abs. 1 Bst. e PolG eine Deckungssumme
-von mindestens drei Millionen Franken umfasst.
-6. Schlussbestimmungen
-Art. 34
-1
-
-Inkrafttreten
-
-Diese Ausführungsbestimmungen treten am 1. Januar 2011 in Kraft.
-
-Informationen zum Erlass
 Ursprüngliche Fundstelle: OGS 2010, 54
+
 Geändert durch:
-- Nachtrag vom 6. Dezember 2016, in Kraft seit 1. Januar 2017 (OGS
-2016, 82),
-- Nachtrag vom 15. Oktober 2024, in Kraft seit 1. Januar 2025 (OGS
-2024, 23)
 
-11
-
-510.111
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-Fundstelle
-
-23.08.2010
-06.12.2016
-06.12.2016
-15.10.2024
-
-01.01.2011
-01.01.2017
-01.01.2017
-01.01.2025
-
-Erstfassung
-eingefügt
-eingefügt
-geändert
+- Nachtrag vom 6. Dezember 2016, in Kraft seit 1. Januar 2017 (OGS 2016, 82),
+- Nachtrag vom 15. Oktober 2024, in Kraft seit 1. Januar 2025 (OGS 2024, 23),
+- Nachtrag vom 25. März 2025, in Kraft seit 1. Mai 2025 (OGS 2025, 5)
 
 OGS 2010, 54
-OGS 2016, 82
-OGS 2016, 82
-OGS 2024, 23
 
-15.10.2024
-
-01.01.2025
-
-eingefügt
-
-OGS 2024, 23
-
-15.10.2024
-
-01.01.2025
-
-umbenannt
-
-OGS 2024, 23
-
-15.10.2024
-
-01.01.2025
-
-geändert
-
-OGS 2024, 23
-
-15.10.2024
-
-01.01.2025
-
-geändert
-
-OGS 2024, 23
-
-15.10.2024
-
-01.01.2025
-
-geändert
-
-OGS 2024, 23
-
-15.10.2024
-
-01.01.2025
-
-geändert
-
-OGS 2024, 23
-
-15.10.2024
-
-01.01.2025
-
-Erlass
-Titel 3a.
-Art. 24a
-Art. 19 Abs. 1,
-Tabelle, "Sachbearbeiter/in" /
-"Dienstgrade"
-Art. 19 Abs. 1,
-Tabelle, "Fachverantwortliche/
-r"
-Art. 19 Abs. 1,
-Tabelle, "Stv.
-Gruppenleiter/
-in"
-Art. 19 Abs. 1,
-Tabelle, "Stv.
-Gruppenleiter/
-in" / "Dienstgrade"
-Art. 19 Abs. 1,
-Tabelle, "Gruppenleiter/in" /
-"Dienstgrade"
-Art. 19 Abs. 1,
-Tabelle, "Stv.
-Abteilungsleiter/in" / "Dienstgrade"
-Art. 19 Abs. 1,
-Tabelle, "Abteilungsleiter/in" /
-"Dienstgrade"
-Art. 19 Abs. 1,
-Tabelle, "Stv.
-Kommandant/
-in" / "Dienstgrade"
-
-geändert
-
-OGS 2024, 23
-
-12
-
-510.111
-
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-Fundstelle
-
-15.10.2024
-
-01.01.2025
-
-Art. 19 Abs. 1,
-Tabelle, "Kommandant/in" /
-"Dienstgrade"
-
-geändert
-
-OGS 2024, 23
-
-13
-
-510.111
-
-Änderungstabelle - Nach Artikel
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
-
-Erlass
-Art. 19 Abs. 1,
-Tabelle, "Sachbearbeiter/in" /
-"Dienstgrade"
-Art. 19 Abs. 1,
-Tabelle, "Fachverantwortliche/
-r"
-Art. 19 Abs. 1,
-Tabelle, "Stv.
-Gruppenleiter/
-in"
-Art. 19 Abs. 1,
-Tabelle, "Stv.
-Gruppenleiter/
-in" / "Dienstgrade"
-Art. 19 Abs. 1,
-Tabelle, "Gruppenleiter/in" /
-"Dienstgrade"
-Art. 19 Abs. 1,
-Tabelle, "Stv.
-Abteilungsleiter/in" / "Dienstgrade"
-Art. 19 Abs. 1,
-Tabelle, "Abteilungsleiter/in" /
-"Dienstgrade"
-Art. 19 Abs. 1,
-Tabelle, "Stv.
-Kommandant/
-in" / "Dienstgrade"
-Art. 19 Abs. 1,
-Tabelle, "Kommandant/in" /
-"Dienstgrade"
-
-23.08.2010
-15.10.2024
-
-01.01.2011
-01.01.2025
-
-Erstfassung
-geändert
-
-OGS 2010, 54
-OGS 2024, 23
-
-15.10.2024
-
-01.01.2025
-
-eingefügt
-
-OGS 2024, 23
-
-15.10.2024
-
-01.01.2025
-
-umbenannt
-
-OGS 2024, 23
-
-15.10.2024
-
-01.01.2025
-
-geändert
-
-OGS 2024, 23
-
-15.10.2024
-
-01.01.2025
-
-geändert
-
-OGS 2024, 23
-
-15.10.2024
-
-01.01.2025
-
-geändert
-
-OGS 2024, 23
-
-15.10.2024
-
-01.01.2025
-
-geändert
-
-OGS 2024, 23
-
-15.10.2024
-
-01.01.2025
-
-geändert
-
-OGS 2024, 23
-
-15.10.2024
-
-01.01.2025
-
-geändert
-
-OGS 2024, 23
-
-14
-
-510.111
-
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
-
-Titel 3a.
-Art. 24a
-
-06.12.2016
-06.12.2016
-
-01.01.2017
-01.01.2017
-
-eingefügt
-eingefügt
-
-OGS 2016, 82
-OGS 2016, 82
-
-15
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 23.08.2010 | 01.01.2011 | Erlass | Erstfassung | OGS 2010, 54 |
+| 06.12.2016 | 01.01.2017 | Titel 3a. | eingefügt | OGS 2016, 82 |
+| 06.12.2016 | 01.01.2017 | Art. 24a | eingefügt | OGS 2016, 82 |
+| 15.10.2024 | 01.01.2025 | Art. 19 Abs. 1, Tabelle, "Sachbearbeiter/in" / "Dienstgrade" | geändert | OGS 2024, 23 |
+| 15.10.2024 | 01.01.2025 | Art. 19 Abs. 1, Tabelle, "Fachverantwortliche/r" | eingefügt | OGS 2024, 23 |
+| 15.10.2024 | 01.01.2025 | Art. 19 Abs. 1, Tabelle, "Stv. Gruppenleiter/in" | umbenannt | OGS 2024, 23 |
+| 15.10.2024 | 01.01.2025 | Art. 19 Abs. 1, Tabelle, "Stv. Gruppenleiter/in" / "Dienstgrade" | geändert | OGS 2024, 23 |
+| 15.10.2024 | 01.01.2025 | Art. 19 Abs. 1, Tabelle, "Gruppenleiter/in" / "Dienstgrade" | geändert | OGS 2024, 23 |
+| 15.10.2024 | 01.01.2025 | Art. 19 Abs. 1, Tabelle, "Stv. Abteilungsleiter/in" / "Dienstgrade" | geändert | OGS 2024, 23 |
+| 15.10.2024 | 01.01.2025 | Art. 19 Abs. 1, Tabelle, "Abteilungsleiter/in" / "Dienstgrade" | geändert | OGS 2024, 23 |
+| 15.10.2024 | 01.01.2025 | Art. 19 Abs. 1, Tabelle, "Stv. Kommandant/in" / "Dienstgrade" | geändert | OGS 2024, 23 |
+| 15.10.2024 | 01.01.2025 | Art. 19 Abs. 1, Tabelle, "Kommandant/in" / "Dienstgrade" | geändert | OGS 2024, 23 |
+| 25.03.2025 | 01.05.2025 | Art. 6 Abs. 3 | eingefügt | OGS 2025, 5 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 23.08.2010 | 01.01.2011 | Erstfassung | OGS 2010, 54 |
+| Art. 6 Abs. 3 | 25.03.2025 | 01.05.2025 | eingefügt | OGS 2025, 5 |
+| Art. 19 Abs. 1, Tabelle, "Sachbearbeiter/in" / "Dienstgrade" | 15.10.2024 | 01.01.2025 | geändert | OGS 2024, 23 |
+| Art. 19 Abs. 1, Tabelle, "Fachverantwortliche/r" | 15.10.2024 | 01.01.2025 | eingefügt | OGS 2024, 23 |
+| Art. 19 Abs. 1, Tabelle, "Stv. Gruppenleiter/in" | 15.10.2024 | 01.01.2025 | umbenannt | OGS 2024, 23 |
+| Art. 19 Abs. 1, Tabelle, "Stv. Gruppenleiter/in" / "Dienstgrade" | 15.10.2024 | 01.01.2025 | geändert | OGS 2024, 23 |
+| Art. 19 Abs. 1, Tabelle, "Gruppenleiter/in" / "Dienstgrade" | 15.10.2024 | 01.01.2025 | geändert | OGS 2024, 23 |
+| Art. 19 Abs. 1, Tabelle, "Stv. Abteilungsleiter/in" / "Dienstgrade" | 15.10.2024 | 01.01.2025 | geändert | OGS 2024, 23 |
+| Art. 19 Abs. 1, Tabelle, "Abteilungsleiter/in" / "Dienstgrade" | 15.10.2024 | 01.01.2025 | geändert | OGS 2024, 23 |
+| Art. 19 Abs. 1, Tabelle, "Stv. Kommandant/in" / "Dienstgrade" | 15.10.2024 | 01.01.2025 | geändert | OGS 2024, 23 |
+| Art. 19 Abs. 1, Tabelle, "Kommandant/in" / "Dienstgrade" | 15.10.2024 | 01.01.2025 | geändert | OGS 2024, 23 |
+| Titel 3a. | 06.12.2016 | 01.01.2017 | eingefügt | OGS 2016, 82 |
+| Art. 24a | 06.12.2016 | 01.01.2017 | eingefügt | OGS 2016, 82 |
+
+[^1]: SR 312.0
+[^2]: GDB 501.1
+[^3]: Die Departementsbezeichnung wurde in Anwendung von Art. 11c Abs. 3 des Publikationsgesetzes (GDB 131.1) auf den 1. Juli 2022 (OGS 2022, 20) angepasst. Die Anpassung wurde im ganzen Erlass vorgenommen.
+[^4]: GDB 141.113
+[^5]: GDB 141.115
