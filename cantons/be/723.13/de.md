@@ -3,1140 +3,389 @@ jurisdiction: "BE"
 number: "723.13"
 title: "Dekret über das Normalbaureglement"
 lang: "de"
-version: "2020-08-01"
-source: "https://www.lexfind.ch/tolv/242560/de"
+version: "2025-05-01"
+source: "https://www.lexfind.ch/tolv/253643/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20376"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-1
+Dekret über das Normalbaureglement \* (NBRD)
 
-723.13
-
-Dekret
-über das Normalbaureglement * (NBRD)
-vom 10.02.1970 (Stand 01.08.2020)
+vom 10.02.1970 (Stand 01.05.2025)
 
 Der Grosse Rat des Kantons Bern,
-gestützt auf Artikel 15, 16 und 111 Absatz 1 des Baugesetzes vom 7. Juni
-19701),
+
+gestützt auf Artikel 15, 16 und 111 Absatz 1 des Baugesetzes vom 7. Juni 1970[^1],
+
 auf Antrag des Regierungsrates,
+
 beschliesst:
 
-1 Geltungsbereich
-Art. 1
-Grundsatz
-1
-Das Normalbaureglement gilt für jene ländlichen Gemeinden mit geringer
-baulicher Entwicklung, welche die Direktion für Inneres und Justiz in Anwendung von Artikel 67 des Baugesetzes2) vorläufig von den Aufgaben der Ortsplanung entbunden hat. *
-2
-
-Soweit bestehende Gemeindebauvorschriften einen baurechtlich wesentlichen Sachverhalt nicht oder nur lückenhaft ordnen, gilt das Normalbaureglement als ergänzendes Recht, wenn es eine den Verhältnissen der Gemeinde
-angemessene Regelung enthält. *
-3
-
-…*
-
-Art. 2
-Vorbehalt öffentlichrechtlicher Vorschriften von Bund und Kanton
-1
-Die öffentlich-rechtlichen Vorschriften von Bund und Kanton gehen vor.
-Art. 3
-Geltung privatrechtlicher Bestimmungen als Gemeindebaurecht
-1
-Die nachbarrechtlichen Bestimmungen des Einführungsgesetzes3) zum Zivilgesetzbuch über Stützmauern und Einfriedigungen sowie über die Ausführung
-der Brandmauern gelten als öffentlich-rechtliche Vorschriften der Gemeinde.
-
-1)
-
-Aufgehoben durch BauG vom 9. 6. 1985; BSG 721.0
-Aufgehoben durch BauG vom 9. 6. 1985; BSG 721.0
-3)
-BSG 211.1
-* Änderungstabellen am Schluss des Erlasses
-1970 d 11 | f 11
-2)
-
-723.13
-
-2
-
-2 Voraussetzungen der Bauberechtigung
-Art. 4 *
-Bewilligungserfordernis
-1
-Das Baugesetz4) und das Baubewilligungsdekret5) bestimmen, für welche
-Bauvorhaben eine Baubewilligung erforderlich ist.
-2
-
-Ausser der Baubewilligung sind für die Ausführung von Bauvorhaben die in
-der Gesetzgebung verlangten weiteren Bewilligungen notwendig (Art. 42 des
-Baubewilligungsdekretes).
-3
-
-Bewilligungsbedürftige Bauvorhaben dürfen erst begonnen werden, wenn die
-Baubewilligung und die erforderlichen weiteren Bewilligungen rechtskräftig erteilt sind; vorbehalten bleibt ein von den zuständigen Behörden gestatteter vorzeitiger Baubeginn.
-Art. 5 *
-Voraussetzungen der Baubewilligung
-1
-Bauvorhaben werden bewilligt, wenn
-a
-b
-c
-
-die vorgesehene Nutzung zulässig ist;
-das Baugrundstück genügend erschlossen ist;
-die für das Baugrundstück und für Bauvorhaben der vorgesehenen Art
-geltenden weiteren Vorschriften des öffentlichen Rechts eingehalten sind;
-d
-keine Bauverbote, Baubeschränkungen oder Bausperren im Sinne von
-Artikel 6 entgegenstehen.
-2
-Ausnahmebewilligungen gemäss Artikel 26 ff. und 81 ff. des Baugesetzes 6)
-bleiben vorbehalten.
-3
-
-…*
-
-Art. 6
-Bauvorhaben, Baubeschränkungen, Bausperren *
-1
-Bauten und Anlagen dürfen die Sicherheit und Gesundheit von Personen wie
-auch Sachen nicht gefährden. Ihre Erstellung in Gefahrengebieten ist gemäss
-Artikel 6 des Baugesetzes7) grundsätzlich verboten. *
-2
-
-Bauvorhaben müssen den Bestimmungen des Umweltschutzes, den energierechtlichen Vorschriften und den Anforderungen einer behindertengerechten
-Bauweise (Art. 22 und 23 BauG) genügen. *
-
-4)
-5)
-6)
-7)
-
-BSG 721.0
-BSG 725.1
-BSG 721.0
-BSG 721.0
-
-3
-
-723.13
-
-3
-
-In Immissionsgebieten (Art. 87 BauG) dürfen Wohnungen und immissionsempfindliche Bauten (Spitäler, Heime, Schulen und dgl.) nur bei genügenden
-Schutzmassnahmen erstellt werden. *
-4
-
-Bausperren, die aufgrund aufgelegter neuer Vorschriften oder Pläne (Art. 36
-Abs. 2 BauG) oder einer Planungszone (Art. 62 BauG) bestehen, bleiben vorbehalten. *
-
-3 Zulässige bauliche Nutzungsart
-Art. 7
-Bauzone *
-1
-Als Bauzone gilt das im Zonenplan als solche ausgeschiedene Gebiet, solange diese Gebietsausscheidung fehlt – jedoch längstens bis zum 31. Dezember
-1987 – das aufgrund des bisherigen Rechts provisorisch ausgeschiedene Baugebiet (Art. 67 Abs. 2 BauG8)). *
-2
-
-Die Bauzone ist für das Wohnen, die konventionelle Landwirtschaft und das in
-Dorfgemeinden übliche Gewerbe bestimmt (gemischte Nutzung). *
-3
-
-In Ortsteilen, welche einen einheitlichen baulichen Charakter aufweisen, sind
-Bauten anderer Nutzungsart nur zugelassen, wenn sie ohne wesentliche Störung dieses Charakters in die bestehende Überbauung eingegliedert werden
-können.
-Art. 8
-Landwirtschaftszone *
-1
-Als Landwirtschaftszone gilt das Gebiet ausserhalb der Bauzone, soweit es
-landwirtschaftlich oder für den Rebbau oder den Gartenbau genutzt wird oder
-im Gesamtinteresse landwirtschaftlich genutzt werden soll. *
-2
-
-Für die zulässige bauliche Nutzung der Landwirtschaftszone sind die Artikel
-80 ff. des Baugesetzes9) massgebend. *
-3
-
-…*
-
-Art. 9 *
-Wald, Gewässer, übriges Gebiet
-1
-Die Umschreibung und die Nutzung des Waldes sind durch die Waldgesetzgebung bestimmt. *
-2
-
-Für die bauliche Nutzung der Gewässer und ihrer Ufer gilt Artikel 11 des Baugesetzes10), soweit nicht das Gesetz über See- und Flussufer11) anwendbar ist.
-8)
-
-BSG 721.0
-BSG 721.0
-10)
-BSG 721.0
-11)
-BSG 704.1
-9)
-
-723.13
-
-4
-
-3
-
-In den keiner Nutzungszone zugeordneten Gebieten (Hochgebirge, Fels, Geröllhalden) sind Bauvorhaben grundsätzlich nicht zugelassen. Vorbehalten bleiben Ausnahmebewilligungen gemäss Artikel 81 ff. des Baugesetzes.
-
-4 Bauweise und Mass der Nutzung *
-Art. 10 *
-Bauweise
-1
-Die Länge nichtlandwirtschaftlicher Gebäude und von Häuserreihen darf –
-einschliesslich allfälliger Anbauten – 30 Meter nicht überschreiten.
-2
-
-Im Rahmen der Gestaltungsfreiheit gemäss Artikel 75 des Baugesetzes12) ist
-die geschlossene oder die annähernd geschlossene Bauweise zugelassen.
-Art. 11
-Mass der Nutzung *
-1
-Das Mass der zulässigen Nutzung ergibt sich aus den Vorschriften über die
-zulässigen Gebäudedimensionen und die Grenz- und Gebäudeabstände. *
-2–3
-
-…*
-
-5 Bauabstände
-Art. 12 *
-Grenzabstand
-1
-Für Bauten, die das massgebende Terrain überragen, ist ein kleiner Grenzabstand von 3 m, auf der besonnten Längsseite ein grosser Grenzabstand von
-6 m, einzuhalten. Kann die besonnte Längsseite nicht eindeutig ermittelt werden, wie bei annähernd quadratischen oder unregelmässigen Gebäuden und
-bei Ost-West-Orientierung der Wohn- und Arbeitsräume, so bestimmt die Baupolizeibehörde, für welche Seite, mit Ausnahme der Nordseite, der grosse
-Grenzabstand gilt. *
-2
-
-Der grosse Grenzabstand wird rechtwinklig zur entsprechenden projizierten
-Fassadenlinie gemessen. *
-3
-
-Für eingeschossige Gebäude, die nicht für den Aufenthalt von Menschen
-oder Tieren bestimmt sind (unbewohnte Gebäude), genügt allseitig der kleine
-Grenzabstand. Für unbewohnte eingeschossige An- und Kleinbauten mit einer
-mittleren Fassadenhöhe im Mittel aller Fassaden bis zu 4 Meter und einer
-Grundfläche bis zu 60 m² gilt ein Grenzabstand von 2 Meter. *
-4
-
-Vorspringende offene Bauteile wie Vordächer, Vortreppen, Balkone dürfen
-von der Fassadenflucht aus gemessen höchstens 1,20 Meter in den Grenzabstand hineinragen. *
-12)
-
-BSG 721.0
-
-5
-
-723.13
-
-5
-
-Gegenüber der Bauzonengrenze gelten die Grenzabstände gemäss Absatz 1.
-In Zonen für öffentliche Nutzungen gelten die Grenzabstände der angrenzenden Nutzungszonen. *
-Art. 13
-Gebäudeabstand
-1
-Der Abstand zweier Gebäude muss wenigstens der Summe der beiden dazwischenliegenden Grenzabstände entsprechen. Bei Gebäuden auf demselben
-Grundstück wird er berechnet, wie wenn eine Grenze zwischen ihnen läge.
-2
-
-Für An- und Kleinbauten im Sinne von Artikel 12 Absatz 3 gilt ein minimaler
-Gebäudeabstand von 2 Meter. *
-Art. 14
-Näherbau
-1
-Mit schriftlicher Zustimmung des Nachbars darf der Grenzabstand unterschritten werden, sofern der Gebäudeabstand gemäss Artikel 13 gewahrt bleibt.
-2
-
-An- und Kleinbauten im Sinne von Artikel 12 Absatz 3 können auf der Grenze
-zusammengebaut werden, wenn dadurch die höchstzulässige Gebäudelänge
-(Art. 10 Abs. 1) nicht überschritten wird. *
-Art. 15
-Abstände nach Ortsgebrauch
-1
-An Orten, wo traditionell oder aufgrund bisherigen Rechts die Gebäude zusammengebaut sind (geschlossene Bauweise) oder nur geringe Gebäudeabstände aufweisen (annähernd geschlossene Bauweise), ist diese Bauweise
-beizubehalten, soweit es die Erhaltung der Eigenart der Ortschaft erfordert.
-Art. 16
-Abstand von öffentlichen Strassen
-1
-Für den Bauabstand zu öffentlichen Strassen und Plätzen und die innerhalb
-dieses Bauabstandes zulässigen Bauten und Bauteile gelten die Bestimmungen des Strassengesetzes vom 4. Juni 2008 (SG13)). *
-
-6 Fassadenhöhe, Dachausbau, Attikageschoss *
-Art. 17 *
-
-…
-
-Art. 18 *
-Fassadenhöhe *
-1
-Es wird zwischen einer traufseitigen und einer giebelseitigen Fassadenhöhe
-unterschieden. Bei Flachdächern gilt einzig die traufseitige Fassadenhöhe; sie
-wird bei begehbaren Flachdächern bis oberkant Brüstung und bei nicht begehbaren Flachdächern bis oberkant Dachrand gemessen. *
-13)
-
-BSG 732.11
-
-723.13
-
-6
-
-2
-
-Die traufseitige Fassadenhöhe beträgt 7 m, die giebelseitige 10 m. Vorbehalten bleibt Absatz 3. *
-3
-
-Bei Bauten am Hang ist talseits eine Mehrhöhe von 1 m gestattet. Als Hang
-gilt eine Neigung des massgebenden Terrains, welche in der Falllinie gemessen innerhalb des Gebäudegrundrisses wenigstens zehn Prozent beträgt. *
-4
-
-Landwirtschaftliche und gewerbliche Silobauten und ähnliche Zweckbauten
-mit einer Grundfläche von nicht mehr als 60 m² dürfen bis zu 13 m hoch sein.
-Diese Höhe wird gemessen vom massgebenden Terrain bis zum höchsten
-Dachpunkt. *
-Art. 19 *
-Dachausbau; Attikageschoss
-1
-Im Dachraum ist der Einbau von Wohn- und Arbeitsräumen gestattet. Dachaufbauten (Lukarnen und dgl.) und liegende Dachfenster dürfen insgesamt
-nicht mehr als einen Drittel der Fassadenbreite des darunter liegenden Geschosses ausmachen. *
-2
-
-Wo das Flachdach zugelassen ist, kann ein Attikageschoss erstellt werden.
-Dieses ist mit Ausnahme des Treppenhauses allseitig um wenigstens 1,5 Meter von der Fassade des darunter liegenden Geschosses zurückzunehmen. Auf
-der Attika sind Dachaufbauten nicht gestattet.
-
-7 Orts- und Landschaftsbild
-Art. 20 *
-Gestaltung von Bauten und Anlagen
-1
-Bauten und Anlagen sind so zu gestalten, dass sie sich gut in die Landschaft
-und das Orts- und Strassenbild einordnen.
-2
-
-An Orten mit traditioneller Bauweise sind ortsfremde Gebäude- und Dachformen untersagt. Dachneigung und Dachflächen sind den umliegenden Gebäuden anzupassen.
-3
-
-Zur äusseren Gestaltung der Gebäude dürfen nur Materialien und Farben verwendet werden, die im Orts- und im Strassenbild nicht störend auffallen. Die
-Wahl glänzender oder sonstwie auffälliger Bedachungsmaterialien ist verboten.
-4
-
-…*
-
-Art. 21
-Stellung der Gebäude
-1
-In Gebieten mit traditioneller Bauweise sind Neubauten in der Stellung und
-Firstrichtung der überlieferten Bauart anzupassen.
-
-7
-
-723.13
-
-8 Umgebungsgestaltung *
-Art. 22
-Umgebungsgestaltung, Aufenthaltsbereiche, Spielplätze
-1
-Die Umgebung (Aussenräume) von Bauten und Anlagen ist so zu gestalten,
-dass sich eine gute Einordnung in die Landschaft und Siedlung ergibt und dass
-sie den Bedürfnissen der Benützer entspricht. *
-2
-
-Für die Gestaltung der Aufenthaltsbereiche und von Spielplätzen gilt Artikel
-15 des Baugesetzes14). *
-3
-
-Im Siedlungsgebiet sind Grundstückteile, die nicht für Bauzwecke beansprucht sind, in ortsüblicher Weise gärtnerisch zu gestalten, zu begrünen oder
-zu bepflanzen. *
-4
-
-Eine das herkömmliche Orts- oder Landschaftsbild verändernde Umgebungsgestaltung ist untersagt. *
-
-9 Abstellräume und Abstellplätze *
-Art. 23
-Grundsätze *
-1
-In Mehrfamilienhäusern sind den Bewohnern genügende Abstellräume (Reduits, abschliessbarer Estrich- oder Kellerteil) zur Verfügung zu stellen. Die Gesamtfläche soll für Ein- und Zweizimmerwohnungen wenigstens 5 m², für grössere Wohnungen wenigstens 7 m² betragen. In der Nähe des Hauseingangs
-sind ausserdem besondere witterungsgeschützte Abstellflächen für Kinderwagen, Fahrräder und dergleichen vorzusehen. *
-2
-
-Die Pflicht zur Anlage von Abstellplätzen für Motorfahrzeuge und Zweiräder
-richtet sich nach Artikel 16 und 17 des Baugesetzes 15). Die nachstehende Bestimmung bleibt vorbehalten. *
-3
-
-In verkehrsberuhigten oder verkehrsfreien Gebieten dürfen Parkplätze nur
-angelegt werden, soweit sie für Fahrzeuge benötigt werden, die nach der Verkehrsregelung und der strassenbaulichen Gestaltung zum Gebiet Zugang haben. *
-
-10 Zuständigkeit und Verfahren *
-Art. 24
-Zuständigkeit
-1
-Zuständige Gemeindebehörde ist der Gemeinderat.
-14)
-15)
-
-BSG 721.0
-BSG 721.0
-
-723.13
-
-8
-
-Art. 25
-Baubewilligungsverfahren
-1
-Baugesuche und Gesuche um Ausnahmebewilligungen sind beim Gemeinderat einzureichen.
-2
-
-Das Bewilligungsverfahren richtet sich nach den Bestimmungen des Baubewilligungsdekretes16).
-Art. 26 *
-
-…
-
-11 Schlussbestimmung
-Art. 27
-Inkrafttreten
-1
-Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens 17) des Normalbaureglements.
-
-Bern, 10. Februar 1970
-
-16)
-17)
-
-BSG 725.1
-1. 1. 1971
-
-Im Namen des Grossen Rates
-Der Präsident: Rohrbach
-Der Staatsschreiber: Stucki
-
-9
-
-723.13
+# 1 Geltungsbereich
+
+###### Art. 1 Grundsatz
+
+<sup>1</sup> Das Normalbaureglement gilt für jene ländlichen Gemeinden mit geringer baulicher Entwicklung, welche die Direktion für Inneres und Justiz in Anwendung von Artikel 67 des Baugesetzes[^2] vorläufig von den Aufgaben der Ortsplanung entbunden hat. \*
+
+<sup>2</sup> Soweit bestehende Gemeindebauvorschriften einen baurechtlich wesentlichen Sachverhalt nicht oder nur lückenhaft ordnen, gilt das Normalbaureglement als ergänzendes Recht, wenn es eine den Verhältnissen der Gemeinde angemessene Regelung enthält. \*
+
+<sup>3</sup> … \*
+
+###### Art. 2 Vorbehalt öffentlichrechtlicher Vorschriften von Bund und Kanton
+
+<sup>1</sup> Die öffentlich-rechtlichen Vorschriften von Bund und Kanton gehen vor.
+
+###### Art. 3 Geltung privatrechtlicher Bestimmungen als Gemeindebaurecht
+
+<sup>1</sup> Die nachbarrechtlichen Bestimmungen des Einführungsgesetzes[^3] zum Zivilgesetzbuch über Stützmauern und Einfriedigungen sowie über die Ausführung der Brandmauern gelten als öffentlich-rechtliche Vorschriften der Gemeinde.
+
+# 2 Voraussetzungen der Bauberechtigung
+
+###### Art. 4 \* Bewilligungserfordernis
+
+<sup>1</sup> Das Baugesetz[^4] und das Baubewilligungsdekret[^5] bestimmen, für welche Bauvorhaben eine Baubewilligung erforderlich ist.
+
+<sup>2</sup> Ausser der Baubewilligung sind für die Ausführung von Bauvorhaben die in der Gesetzgebung verlangten weiteren Bewilligungen notwendig (Art. 42 des Baubewilligungsdekretes).
+
+<sup>3</sup> Bewilligungsbedürftige Bauvorhaben dürfen erst begonnen werden, wenn die Baubewilligung und die erforderlichen weiteren Bewilligungen rechtskräftig erteilt sind; vorbehalten bleibt ein von den zuständigen Behörden gestatteter vorzeitiger Baubeginn.
+
+###### Art. 5 \* Voraussetzungen der Baubewilligung
+
+<sup>1</sup> Bauvorhaben werden bewilligt, wenn
+
+- a die vorgesehene Nutzung zulässig ist;
+- b das Baugrundstück genügend erschlossen ist;
+- c die für das Baugrundstück und für Bauvorhaben der vorgesehenen Art geltenden weiteren Vorschriften des öffentlichen Rechts eingehalten sind;
+- d keine Bauverbote, Baubeschränkungen oder Bausperren im Sinne von Artikel 6 entgegenstehen.
+
+<sup>2</sup> Ausnahmebewilligungen gemäss Artikel 26 ff. und 81 ff. des Baugesetzes[^6] bleiben vorbehalten.
+
+<sup>3</sup> … \*
+
+###### Art. 6 Bauvorhaben, Baubeschränkungen, Bausperren \*
+
+<sup>1</sup> Bauten und Anlagen dürfen die Sicherheit und Gesundheit von Personen wie auch Sachen nicht gefährden. Ihre Erstellung in Gefahrengebieten ist gemäss Artikel 6 des Baugesetzes[^7] grundsätzlich verboten. \*
+
+<sup>2</sup> Bauvorhaben müssen den Bestimmungen des Umweltschutzes, den energierechtlichen Vorschriften und den Anforderungen einer behindertengerechten Bauweise (Art. 22 und 23 BauG) genügen. \*
+
+<sup>3</sup> In Immissionsgebieten (Art. 87 BauG) dürfen Wohnungen und immissionsempfindliche Bauten (Spitäler, Heime, Schulen und dgl.) nur bei genügenden Schutzmassnahmen erstellt werden. \*
+
+<sup>4</sup> Bausperren, die aufgrund aufgelegter neuer Vorschriften oder Pläne (Art. 36 Abs. 2 BauG) oder einer Planungszone (Art. 62 BauG) bestehen, bleiben vorbehalten. \*
+
+# 3 Zulässige bauliche Nutzungsart
+
+###### Art. 7 Bauzone \*
+
+<sup>1</sup> Als Bauzone gilt das im Zonenplan als solche ausgeschiedene Gebiet, solange diese Gebietsausscheidung fehlt – jedoch längstens bis zum 31. Dezember 1987 – das aufgrund des bisherigen Rechts provisorisch ausgeschiedene Baugebiet (Art. 67 Abs. 2 BauG[^8]). \*
+
+<sup>2</sup> Die Bauzone ist für das Wohnen, die konventionelle Landwirtschaft und das in Dorfgemeinden übliche Gewerbe bestimmt (gemischte Nutzung). \*
+
+<sup>3</sup> In Ortsteilen, welche einen einheitlichen baulichen Charakter aufweisen, sind Bauten anderer Nutzungsart nur zugelassen, wenn sie ohne wesentliche Störung dieses Charakters in die bestehende Überbauung eingegliedert werden können.
+
+###### Art. 8 Landwirtschaftszone \*
+
+<sup>1</sup> Als Landwirtschaftszone gilt das Gebiet ausserhalb der Bauzone, soweit es landwirtschaftlich oder für den Rebbau oder den Gartenbau genutzt wird oder im Gesamtinteresse landwirtschaftlich genutzt werden soll. \*
+
+<sup>2</sup> Für die zulässige bauliche Nutzung der Landwirtschaftszone sind die Artikel 80 ff. des Baugesetzes[^9] massgebend. \*
+
+<sup>3</sup> … \*
+
+###### Art. 9 \* Wald, Gewässer, übriges Gebiet
+
+<sup>1</sup> Die Umschreibung und die Nutzung des Waldes sind durch die Waldgesetzgebung bestimmt. \*
+
+<sup>2</sup> Für die bauliche Nutzung der Gewässer und ihrer Ufer gilt Artikel 11 des Baugesetzes[^10], soweit nicht das Gesetz über See- und Flussufer[^11] anwendbar ist.
+
+<sup>3</sup> In den keiner Nutzungszone zugeordneten Gebieten (Hochgebirge, Fels, Geröllhalden) sind Bauvorhaben grundsätzlich nicht zugelassen. Vorbehalten bleiben Ausnahmebewilligungen gemäss Artikel 81 ff. des Baugesetzes.
+
+# 4 Bauweise und Mass der Nutzung \*
+
+###### Art. 10 \* Bauweise
+
+<sup>1</sup> Die Länge nichtlandwirtschaftlicher Gebäude und von Häuserreihen darf – einschliesslich allfälliger Anbauten – 30 Meter nicht überschreiten.
+
+<sup>2</sup> Im Rahmen der Gestaltungsfreiheit gemäss Artikel 75 des Baugesetzes[^12] ist die geschlossene oder die annähernd geschlossene Bauweise zugelassen.
+
+###### Art. 11 Mass der Nutzung \*
+
+<sup>1</sup> Das Mass der zulässigen Nutzung ergibt sich aus den Vorschriften über die zulässigen Gebäudedimensionen und die Grenz- und Gebäudeabstände. \*
+
+<sup>2–3</sup> … \*
+
+# 5 Bauabstände
+
+###### Art. 12 \* Grenzabstand
+
+<sup>1</sup> Für Bauten, die das massgebende Terrain überragen, ist ein kleiner Grenzabstand von 3 m, auf der besonnten Längsseite ein grosser Grenzabstand von 6 m, einzuhalten. Kann die besonnte Längsseite nicht eindeutig ermittelt werden, wie bei annähernd quadratischen oder unregelmässigen Gebäuden und bei Ost-West-Orientierung der Wohn- und Arbeitsräume, so bestimmt die Baupolizeibehörde, für welche Seite, mit Ausnahme der Nordseite, der grosse Grenzabstand gilt. \*
+
+<sup>2</sup> Der grosse Grenzabstand wird rechtwinklig zur entsprechenden projizierten Fassadenlinie gemessen. \*
+
+<sup>3</sup> Für eingeschossige Gebäude, die nicht für den Aufenthalt von Menschen oder Tieren bestimmt sind (unbewohnte Gebäude), genügt allseitig der kleine Grenzabstand. Für unbewohnte eingeschossige An- und Kleinbauten mit einer mittleren Fassadenhöhe im Mittel aller Fassaden bis zu 4 Meter und einer Grundfläche bis zu 60 m² gilt ein Grenzabstand von 2 Meter. \*
+
+<sup>4</sup> Vorspringende offene Bauteile wie Vordächer, Vortreppen, Balkone dürfen von der Fassadenflucht aus gemessen höchstens 1,20 Meter in den Grenzabstand hineinragen. \*
+
+<sup>5</sup> Gegenüber der Bauzonengrenze gelten die Grenzabstände gemäss Absatz 1. In Zonen für öffentliche Nutzungen gelten die Grenzabstände der angrenzenden Nutzungszonen. \*
+
+###### Art. 13 Gebäudeabstand
+
+<sup>1</sup> Der Abstand zweier Gebäude muss wenigstens der Summe der beiden dazwischenliegenden Grenzabstände entsprechen. Bei Gebäuden auf demselben Grundstück wird er berechnet, wie wenn eine Grenze zwischen ihnen läge.
+
+<sup>2</sup> Für An- und Kleinbauten im Sinne von Artikel 12 Absatz 3 gilt ein minimaler Gebäudeabstand von 2 Meter. \*
+
+###### Art. 14 Näherbau
+
+<sup>1</sup> Mit schriftlicher Zustimmung des Nachbars darf der Grenzabstand unterschritten werden, sofern der Gebäudeabstand gemäss Artikel 13 gewahrt bleibt.
+
+<sup>2</sup> An- und Kleinbauten im Sinne von Artikel 12 Absatz 3 können auf der Grenze zusammengebaut werden, wenn dadurch die höchstzulässige Gebäudelänge (Art. 10 Abs. 1) nicht überschritten wird. \*
+
+###### Art. 15 Abstände nach Ortsgebrauch
+
+<sup>1</sup> An Orten, wo traditionell oder aufgrund bisherigen Rechts die Gebäude zusammengebaut sind (geschlossene Bauweise) oder nur geringe Gebäudeabstände aufweisen (annähernd geschlossene Bauweise), ist diese Bauweise beizubehalten, soweit es die Erhaltung der Eigenart der Ortschaft erfordert.
+
+###### Art. 16 Abstand von öffentlichen Strassen
+
+<sup>1</sup> Für den Bauabstand zu öffentlichen Strassen und Plätzen und die innerhalb dieses Bauabstandes zulässigen Bauten und Bauteile gelten die Bestimmungen des Strassengesetzes vom 4. Juni 2008 (SG[^13]). \*
+
+# 6 Fassadenhöhe, Dachausbau, Attikageschoss \*
+
+###### Art. 17 \*…
+
+###### Art. 18 \* Fassadenhöhe \*
+
+<sup>1</sup> Es wird zwischen einer traufseitigen und einer giebelseitigen Fassadenhöhe unterschieden. Bei Flachdächern gilt einzig die traufseitige Fassadenhöhe; sie wird bei begehbaren Flachdächern bis oberkant Brüstung und bei nicht begehbaren Flachdächern bis oberkant Dachrand gemessen. \*
+
+<sup>2</sup> Die traufseitige Fassadenhöhe beträgt 7 m, die giebelseitige 10 m. Vorbehalten bleibt Absatz 3. \*
+
+<sup>3</sup> Bei Bauten am Hang ist talseits eine Mehrhöhe von 1 m gestattet. Als Hang gilt eine Neigung des massgebenden Terrains, welche in der Falllinie gemessen innerhalb des Gebäudegrundrisses wenigstens zehn Prozent beträgt. \*
+
+<sup>4</sup> Landwirtschaftliche und gewerbliche Silobauten und ähnliche Zweckbauten mit einer Grundfläche von nicht mehr als 60 m² dürfen bis zu 13 m hoch sein. Diese Höhe wird gemessen vom massgebenden Terrain bis zum höchsten Dachpunkt. \*
+
+###### Art. 19 \* Dachausbau; Attikageschoss
+
+<sup>1</sup> Im Dachraum ist der Einbau von Wohn- und Arbeitsräumen gestattet. Dachaufbauten (Lukarnen und dgl.) und liegende Dachfenster dürfen insgesamt nicht mehr als einen Drittel der Fassadenbreite des darunter liegenden Geschosses ausmachen. \*
+
+<sup>2</sup> Wo das Flachdach zugelassen ist, kann ein Attikageschoss erstellt werden. Dieses ist mit Ausnahme des Treppenhauses allseitig um wenigstens 1,5 Meter von der Fassade des darunter liegenden Geschosses zurückzunehmen. Auf der Attika sind Dachaufbauten nicht gestattet.
+
+# 7 Orts- und Landschaftsbild
+
+###### Art. 20 \* Gestaltung von Bauten und Anlagen
+
+<sup>1</sup> Bauten und Anlagen sind so zu gestalten, dass sie sich gut in die Landschaft und das Orts- und Strassenbild einordnen.
+
+<sup>2</sup> An Orten mit traditioneller Bauweise sind ortsfremde Gebäude- und Dachformen untersagt. Dachneigung und Dachflächen sind den umliegenden Gebäuden anzupassen.
+
+<sup>3</sup> Zur äusseren Gestaltung der Gebäude dürfen nur Materialien und Farben verwendet werden, die im Orts- und im Strassenbild nicht störend auffallen. Die Wahl glänzender oder sonstwie auffälliger Bedachungsmaterialien ist verboten.
+
+<sup>4</sup> … \*
+
+###### Art. 21 Stellung der Gebäude
+
+<sup>1</sup> In Gebieten mit traditioneller Bauweise sind Neubauten in der Stellung und Firstrichtung der überlieferten Bauart anzupassen.
+
+# 8 Umgebungsgestaltung \*
+
+###### Art. 22 Umgebungsgestaltung, Aufenthaltsbereiche, Spielplätze
+
+<sup>1</sup> Die Umgebung (Aussenräume) von Bauten und Anlagen ist so zu gestalten, dass sich eine gute Einordnung in die Landschaft und Siedlung ergibt und dass sie den Bedürfnissen der Benützer entspricht. \*
+
+<sup>2</sup> Für die Gestaltung der Aufenthaltsbereiche und von Spielplätzen gilt Artikel 15 des Baugesetzes[^14]. \*
+
+<sup>3</sup> Im Siedlungsgebiet sind Grundstückteile, die nicht für Bauzwecke beansprucht sind, in ortsüblicher Weise gärtnerisch zu gestalten, zu begrünen oder zu bepflanzen. \*
+
+<sup>4</sup> Eine das herkömmliche Orts- oder Landschaftsbild verändernde Umgebungsgestaltung ist untersagt. \*
+
+# 9 Abstellräume und Abstellplätze \*
+
+###### Art. 23 Grundsätze \*
+
+<sup>1</sup> In Mehrfamilienhäusern sind den Bewohnern genügende Abstellräume (Reduits, abschliessbarer Estrich- oder Kellerteil) zur Verfügung zu stellen. Die Gesamtfläche soll für Ein- und Zweizimmerwohnungen wenigstens 5 m², für grössere Wohnungen wenigstens 7 m² betragen. In der Nähe des Hauseingangs sind ausserdem besondere witterungsgeschützte Abstellflächen für Kinderwagen, Fahrräder und dergleichen vorzusehen. \*
+
+<sup>2</sup> Die Pflicht zur Anlage von Abstellplätzen für Motorfahrzeuge und Zweiräder richtet sich nach Artikel 16 und 17 des Baugesetzes[^15]. Die nachstehende Bestimmung bleibt vorbehalten. \*
+
+<sup>3</sup> In verkehrsberuhigten oder verkehrsfreien Gebieten dürfen Parkplätze nur angelegt werden, soweit sie für Fahrzeuge benötigt werden, die nach der Verkehrsregelung und der strassenbaulichen Gestaltung zum Gebiet Zugang haben. \*
+
+# 10 Zuständigkeit und Verfahren \*
+
+###### Art. 24 Zuständigkeit
+
+<sup>1</sup> Zuständige Gemeindebehörde ist der Gemeinderat.
+
+###### Art. 25 Baubewilligungsverfahren
+
+<sup>1</sup> Baugesuche und Gesuche um Ausnahmebewilligungen sind beim Gemeinderat einzureichen.
+
+<sup>2</sup> Das Bewilligungsverfahren richtet sich nach den Bestimmungen des Baubewilligungsdekretes[^16].
+
+###### Art. 26 \*…
+
+# 11 Schlussbestimmung
+
+###### Art. 27 Inkrafttreten
+
+<sup>1</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens[^17] des Normalbaureglements.
+
+Bern, 10. Februar 1970 Im Namen des Grossen Rates Der Präsident: Rohrbach Der Staatsschreiber: Stucki
 
 Änderungstabelle - nach Beschluss
-Beschluss
-10.02.1970
-11.09.1984
-11.09.1984
-11.09.1984
-11.09.1984
-11.09.1984
-11.09.1984
-11.09.1984
-11.09.1984
-11.09.1984
-11.09.1984
-11.09.1984
-11.09.1984
-11.09.1984
-11.09.1984
-11.09.1984
-11.09.1984
-11.09.1984
-11.09.1984
-11.09.1984
-11.09.1984
-11.09.1984
-11.09.1984
-11.09.1984
-11.09.1984
-11.09.1984
-11.09.1984
-11.09.1984
-11.09.1984
-11.09.1984
-11.09.1984
-11.09.1984
-11.09.1984
-11.09.1984
-11.09.1984
-11.09.1984
-11.09.1984
-10.11.1993
-23.03.1994
-23.03.1994
-14.12.2004
-04.06.2008
 
-Inkrafttreten
-01.01.1971
-01.01.1986
-01.01.1986
-01.01.1986
-01.01.1986
-01.01.1986
-01.01.1986
-01.01.1986
-01.01.1986
-01.01.1986
-01.01.1986
-01.01.1986
-01.01.1986
-01.01.1986
-01.01.1986
-01.01.1986
-01.01.1986
-01.01.1986
-01.01.1986
-01.01.1986
-01.01.1986
-01.01.1986
-01.01.1986
-01.01.1986
-01.01.1986
-01.01.1986
-01.01.1986
-01.01.1986
-01.01.1986
-01.01.1986
-01.01.1986
-01.01.1986
-01.01.1986
-01.01.1986
-01.01.1986
-01.01.1986
-01.01.1986
-01.01.1994
-01.01.1995
-01.01.1995
-01.01.2007
-01.01.2009
-
-Element
-Erlass
-Art. 1 Abs. 1
-Art. 1 Abs. 2
-Art. 1 Abs. 3
-Art. 4
-Art. 5
-Art. 5 Abs. 3
-Art. 6 Abs. 1
-Art. 6 Abs. 2
-Art. 6 Abs. 3
-Art. 7
-Art. 7 Abs. 1
-Art. 7 Abs. 2
-Art. 8
-Art. 8 Abs. 1
-Art. 8 Abs. 2
-Art. 8 Abs. 3
-Art. 9
-Art. 10
-Art. 11
-Art. 11 Abs. 1
-Art. 11 Abs. 2
-Art. 11 Abs. 3
-Art. 12
-Art. 14 Abs. 2
-Art. 20
-Titel 8
-Art. 22 Abs. 1
-Art. 22 Abs. 2
-Art. 22 Abs. 3
-Art. 22 Abs. 4
-Titel 9
-Art. 23
-Art. 23 Abs. 1
-Art. 23 Abs. 2
-Art. 23 Abs. 3
-Art. 26
-Art. 1 Abs. 1
-Art. 6
-Art. 6 Abs. 4
-Art. 26 Abs. 2
-Art. 16 Abs. 1
-
-Änderung
-Erstfassung
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-Titel geändert
-geändert
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-Titel geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-
-BAG-Fundstelle
-1970 d 11 | f 11
-1984 d 129 | f 135
-1984 d 129 | f 135
-1984 d 129 | f 135
-1984 d 129 | f 135
-1984 d 129 | f 135
-1984 d 129 | f 135
-1984 d 129 | f 135
-1984 d 129 | f 135
-1984 d 129 | f 135
-1984 d 129 | f 135
-1984 d 129 | f 135
-1984 d 129 | f 135
-1984 d 129 | f 135
-1984 d 129 | f 135
-1984 d 129 | f 135
-1984 d 129 | f 135
-1984 d 129 | f 135
-1984 d 129 | f 135
-1984 d 129 | f 135
-1984 d 129 | f 135
-1984 d 129 | f 135
-1984 d 129 | f 135
-1984 d 129 | f 135
-1984 d 129 | f 135
-1984 d 129 | f 135
-1984 d 129 | f 135
-1984 d 129 | f 135
-1984 d 129 | f 135
-1984 d 129 | f 135
-1984 d 129 | f 135
-1984 d 129 | f 135
-1984 d 129 | f 135
-1984 d 129 | f 135
-1984 d 129 | f 135
-1984 d 129 | f 135
-1984 d 129 | f 135
-1993 d 696 | f 714
-94-79
-94-79
-06-81 | 06-89
-08-132
-
-723.13
-Beschluss
-28.01.2009
-28.01.2009
-28.01.2009
-28.01.2009
-28.01.2009
-28.01.2009
-09.06.2016
-09.06.2016
-09.06.2016
-09.06.2016
-09.06.2016
-09.06.2016
-09.06.2016
-09.06.2016
-09.06.2016
-09.06.2016
-09.06.2016
-09.06.2016
-09.06.2016
-09.06.2016
-09.06.2016
-09.06.2016
-09.06.2016
-09.06.2016
-24.06.2020
-
-10
-Inkrafttreten
-01.09.2009
-01.09.2009
-01.09.2009
-01.09.2009
-01.09.2009
-01.09.2009
-01.04.2017
-01.04.2017
-01.04.2017
-01.04.2017
-01.04.2017
-01.04.2017
-01.04.2017
-01.04.2017
-01.04.2017
-01.04.2017
-01.04.2017
-01.04.2017
-01.04.2017
-01.04.2017
-01.04.2017
-01.04.2017
-01.04.2017
-01.04.2017
-01.08.2020
-
-Element
-Erlasstitel
-Art. 9 Abs. 1
-Titel 6
-Art. 17
-Art. 18
-Art. 19
-Titel 4
-Art. 12 Abs. 1
-Art. 12 Abs. 2
-Art. 12 Abs. 3
-Art. 12 Abs. 4
-Art. 12 Abs. 5
-Art. 13 Abs. 2
-Art. 14 Abs. 2
-Titel 6
-Art. 18
-Art. 18 Abs. 1
-Art. 18 Abs. 2
-Art. 18 Abs. 3
-Art. 18 Abs. 4
-Art. 19 Abs. 1
-Art. 20 Abs. 4
-Titel 10
-Art. 26
-Art. 1 Abs. 1
-
-Änderung
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-aufgehoben
-geändert
-
-BAG-Fundstelle
-09-66
-09-66
-09-66
-09-66
-09-66
-09-66
-17-009
-17-009
-17-009
-17-009
-17-009
-17-009
-17-009
-17-009
-17-009
-17-009
-17-009
-17-009
-17-009
-17-009
-17-009
-17-009
-17-009
-17-009
-20-065
-
-11
-
-723.13
+| Beschluss |  | Inkrafttreten |  | Element |  | Änderung |  | BAG-Fundstelle |  |
+|---|---|---|---|---|---|---|---|---|---|
+| 10.02.1970 |  | 01.01.1971 |  | Erlass |  | Erstfassung |  | 1970 d 11 \| f 11 |  |
+| 11.09.1984 |  | 01.01.1986 |  | Art. 1 Abs. 1 |  | geändert |  | 1984 d 129 \| f 135 |  |
+| 11.09.1984 |  | 01.01.1986 |  | Art. 1 Abs. 2 |  | geändert |  | 1984 d 129 \| f 135 |  |
+| 11.09.1984 |  | 01.01.1986 |  | Art. 1 Abs. 3 |  | aufgehoben |  | 1984 d 129 \| f 135 |  |
+| 11.09.1984 |  | 01.01.1986 |  | Art. 4 |  | geändert |  | 1984 d 129 \| f 135 |  |
+| 11.09.1984 |  | 01.01.1986 |  | Art. 5 |  | geändert |  | 1984 d 129 \| f 135 |  |
+| 11.09.1984 |  | 01.01.1986 |  | Art. 5 Abs. 3 |  | aufgehoben |  | 1984 d 129 \| f 135 |  |
+| 11.09.1984 |  | 01.01.1986 |  | Art. 6 Abs. 1 |  | geändert |  | 1984 d 129 \| f 135 |  |
+| 11.09.1984 |  | 01.01.1986 |  | Art. 6 Abs. 2 |  | geändert |  | 1984 d 129 \| f 135 |  |
+| 11.09.1984 |  | 01.01.1986 |  | Art. 6 Abs. 3 |  | geändert |  | 1984 d 129 \| f 135 |  |
+| 11.09.1984 |  | 01.01.1986 |  | Art. 7 |  | Titel geändert |  | 1984 d 129 \| f 135 |  |
+| 11.09.1984 |  | 01.01.1986 |  | Art. 7 Abs. 1 |  | geändert |  | 1984 d 129 \| f 135 |  |
+| 11.09.1984 |  | 01.01.1986 |  | Art. 7 Abs. 2 |  | geändert |  | 1984 d 129 \| f 135 |  |
+| 11.09.1984 |  | 01.01.1986 |  | Art. 8 |  | Titel geändert |  | 1984 d 129 \| f 135 |  |
+| 11.09.1984 |  | 01.01.1986 |  | Art. 8 Abs. 1 |  | geändert |  | 1984 d 129 \| f 135 |  |
+| 11.09.1984 |  | 01.01.1986 |  | Art. 8 Abs. 2 |  | geändert |  | 1984 d 129 \| f 135 |  |
+| 11.09.1984 |  | 01.01.1986 |  | Art. 8 Abs. 3 |  | aufgehoben |  | 1984 d 129 \| f 135 |  |
+| 11.09.1984 |  | 01.01.1986 |  | Art. 9 |  | geändert |  | 1984 d 129 \| f 135 |  |
+| 11.09.1984 |  | 01.01.1986 |  | Art. 10 |  | geändert |  | 1984 d 129 \| f 135 |  |
+| 11.09.1984 |  | 01.01.1986 |  | Art. 11 |  | Titel geändert |  | 1984 d 129 \| f 135 |  |
+| 11.09.1984 |  | 01.01.1986 |  | Art. 11 Abs. 1 |  | geändert |  | 1984 d 129 \| f 135 |  |
+| 11.09.1984 |  | 01.01.1986 |  | Art. 11 Abs. 2 |  | aufgehoben |  | 1984 d 129 \| f 135 |  |
+| 11.09.1984 |  | 01.01.1986 |  | Art. 11 Abs. 3 |  | aufgehoben |  | 1984 d 129 \| f 135 |  |
+| 11.09.1984 |  | 01.01.1986 |  | Art. 12 |  | geändert |  | 1984 d 129 \| f 135 |  |
+| 11.09.1984 |  | 01.01.1986 |  | Art. 14 Abs. 2 |  | geändert |  | 1984 d 129 \| f 135 |  |
+| 11.09.1984 |  | 01.01.1986 |  | Art. 20 |  | geändert |  | 1984 d 129 \| f 135 |  |
+| 11.09.1984 |  | 01.01.1986 |  | Titel 8 |  | geändert |  | 1984 d 129 \| f 135 |  |
+| 11.09.1984 |  | 01.01.1986 |  | Art. 22 Abs. 1 |  | geändert |  | 1984 d 129 \| f 135 |  |
+| 11.09.1984 |  | 01.01.1986 |  | Art. 22 Abs. 2 |  | geändert |  | 1984 d 129 \| f 135 |  |
+| 11.09.1984 |  | 01.01.1986 |  | Art. 22 Abs. 3 |  | eingefügt |  | 1984 d 129 \| f 135 |  |
+| 11.09.1984 |  | 01.01.1986 |  | Art. 22 Abs. 4 |  | eingefügt |  | 1984 d 129 \| f 135 |  |
+| 11.09.1984 |  | 01.01.1986 |  | Titel 9 |  | geändert |  | 1984 d 129 \| f 135 |  |
+| 11.09.1984 |  | 01.01.1986 |  | Art. 23 |  | Titel geändert |  | 1984 d 129 \| f 135 |  |
+| 11.09.1984 |  | 01.01.1986 |  | Art. 23 Abs. 1 |  | geändert |  | 1984 d 129 \| f 135 |  |
+| 11.09.1984 |  | 01.01.1986 |  | Art. 23 Abs. 2 |  | eingefügt |  | 1984 d 129 \| f 135 |  |
+| 11.09.1984 |  | 01.01.1986 |  | Art. 23 Abs. 3 |  | eingefügt |  | 1984 d 129 \| f 135 |  |
+| 11.09.1984 |  | 01.01.1986 |  | Art. 26 |  | geändert |  | 1984 d 129 \| f 135 |  |
+| 10.11.1993 |  | 01.01.1994 |  | Art. 1 Abs. 1 |  | geändert |  | 1993 d 696 \| f 714 |  |
+| 23.03.1994 |  | 01.01.1995 |  | Art. 6 |  | Titel geändert |  | 94-79 |  |
+| 23.03.1994 |  | 01.01.1995 |  | Art. 6 Abs. 4 |  | geändert |  | 94-79 |  |
+| 14.12.2004 |  | 01.01.2007 |  | Art. 26 Abs. 2 |  | geändert |  | 06-81 \| 06-89 |  |
+| 04.06.2008 |  | 01.01.2009 |  | Art. 16 Abs. 1 |  | geändert |  | 08-132 |  |
+| 28.01.2009 |  | 01.09.2009 |  | Erlasstitel |  | geändert |  | 09-66 |  |
+| 28.01.2009 |  | 01.09.2009 |  | Art. 9 Abs. 1 |  | geändert |  | 09-66 |  |
+| 28.01.2009 |  | 01.09.2009 |  | Titel 6 |  | geändert |  | 09-66 |  |
+| 28.01.2009 |  | 01.09.2009 |  | Art. 17 |  | aufgehoben |  | 09-66 |  |
+| 28.01.2009 |  | 01.09.2009 |  | Art. 18 |  | geändert |  | 09-66 |  |
+| 28.01.2009 |  | 01.09.2009 |  | Art. 19 |  | geändert |  | 09-66 |  |
+| 09.06.2016 |  | 01.04.2017 |  | Titel 4 |  | geändert |  | 17-009 |  |
+| 09.06.2016 |  | 01.04.2017 |  | Art. 12 Abs. 1 |  | geändert |  | 17-009 |  |
+| 09.06.2016 |  | 01.04.2017 |  | Art. 12 Abs. 2 |  | geändert |  | 17-009 |  |
+| 09.06.2016 |  | 01.04.2017 |  | Art. 12 Abs. 3 |  | geändert |  | 17-009 |  |
+| 09.06.2016 |  | 01.04.2017 |  | Art. 12 Abs. 4 |  | geändert |  | 17-009 |  |
+| 09.06.2016 |  | 01.04.2017 |  | Art. 12 Abs. 5 |  | eingefügt |  | 17-009 |  |
+| 09.06.2016 |  | 01.04.2017 |  | Art. 13 Abs. 2 |  | geändert |  | 17-009 |  |
+| 09.06.2016 |  | 01.04.2017 |  | Art. 14 Abs. 2 |  | geändert |  | 17-009 |  |
+| 09.06.2016 |  | 01.04.2017 |  | Titel 6 |  | geändert |  | 17-009 |  |
+| 09.06.2016 |  | 01.04.2017 |  | Art. 18 |  | Titel geändert |  | 17-009 |  |
+| 09.06.2016 |  | 01.04.2017 |  | Art. 18 Abs. 1 |  | geändert |  | 17-009 |  |
+| 09.06.2016 |  | 01.04.2017 |  | Art. 18 Abs. 2 |  | geändert |  | 17-009 |  |
+| 09.06.2016 |  | 01.04.2017 |  | Art. 18 Abs. 3 |  | geändert |  | 17-009 |  |
+| 09.06.2016 |  | 01.04.2017 |  | Art. 18 Abs. 4 |  | geändert |  | 17-009 |  |
+| 09.06.2016 |  | 01.04.2017 |  | Art. 19 Abs. 1 |  | geändert |  | 17-009 |  |
+| 09.06.2016 |  | 01.04.2017 |  | Art. 20 Abs. 4 |  | aufgehoben |  | 17-009 |  |
+| 09.06.2016 |  | 01.04.2017 |  | Titel 10 |  | geändert |  | 17-009 |  |
+| 09.06.2016 |  | 01.04.2017 |  | Art. 26 |  | aufgehoben |  | 17-009 |  |
+| 24.06.2020 |  | 01.08.2020 |  | Art. 1 Abs. 1 |  | geändert |  | 20-065 |  |
+| 04.04.2025 |  | 01.05.2025 |  | Art. 12 Abs. 5 |  | geändert |  | 25-030 |  |
 
 Änderungstabelle - nach Artikel
-Element
-Erlass
-Erlasstitel
-Art. 1 Abs. 1
-Art. 1 Abs. 1
-Art. 1 Abs. 1
-Art. 1 Abs. 2
-Art. 1 Abs. 3
-Art. 4
-Art. 5
-Art. 5 Abs. 3
-Art. 6
-Art. 6 Abs. 1
-Art. 6 Abs. 2
-Art. 6 Abs. 3
-Art. 6 Abs. 4
-Art. 7
-Art. 7 Abs. 1
-Art. 7 Abs. 2
-Art. 8
-Art. 8 Abs. 1
-Art. 8 Abs. 2
-Art. 8 Abs. 3
-Art. 9
-Art. 9 Abs. 1
-Titel 4
-Art. 10
-Art. 11
-Art. 11 Abs. 1
-Art. 11 Abs. 2
-Art. 11 Abs. 3
-Art. 12
-Art. 12 Abs. 1
-Art. 12 Abs. 2
-Art. 12 Abs. 3
-Art. 12 Abs. 4
-Art. 12 Abs. 5
-Art. 13 Abs. 2
-Art. 14 Abs. 2
-Art. 14 Abs. 2
-Art. 16 Abs. 1
-Titel 6
-Titel 6
 
-Beschluss
-10.02.1970
-28.01.2009
-11.09.1984
-10.11.1993
-24.06.2020
-11.09.1984
-11.09.1984
-11.09.1984
-11.09.1984
-11.09.1984
-23.03.1994
-11.09.1984
-11.09.1984
-11.09.1984
-23.03.1994
-11.09.1984
-11.09.1984
-11.09.1984
-11.09.1984
-11.09.1984
-11.09.1984
-11.09.1984
-11.09.1984
-28.01.2009
-09.06.2016
-11.09.1984
-11.09.1984
-11.09.1984
-11.09.1984
-11.09.1984
-11.09.1984
-09.06.2016
-09.06.2016
-09.06.2016
-09.06.2016
-09.06.2016
-09.06.2016
-11.09.1984
-09.06.2016
-04.06.2008
-28.01.2009
-09.06.2016
+| Element |  | Beschluss |  | Inkrafttreten |  | Änderung |  | BAG-Fundstelle |  |
+|---|---|---|---|---|---|---|---|---|---|
+| Erlass |  | 10.02.1970 |  | 01.01.1971 |  | Erstfassung |  | 1970 d 11 \| f 11 |  |
+| Erlasstitel |  | 28.01.2009 |  | 01.09.2009 |  | geändert |  | 09-66 |  |
+| Art. 1 Abs. 1 |  | 11.09.1984 |  | 01.01.1986 |  | geändert |  | 1984 d 129 \| f 135 |  |
+| Art. 1 Abs. 1 |  | 10.11.1993 |  | 01.01.1994 |  | geändert |  | 1993 d 696 \| f 714 |  |
+| Art. 1 Abs. 1 |  | 24.06.2020 |  | 01.08.2020 |  | geändert |  | 20-065 |  |
+| Art. 1 Abs. 2 |  | 11.09.1984 |  | 01.01.1986 |  | geändert |  | 1984 d 129 \| f 135 |  |
+| Art. 1 Abs. 3 |  | 11.09.1984 |  | 01.01.1986 |  | aufgehoben |  | 1984 d 129 \| f 135 |  |
+| Art. 4 |  | 11.09.1984 |  | 01.01.1986 |  | geändert |  | 1984 d 129 \| f 135 |  |
+| Art. 5 |  | 11.09.1984 |  | 01.01.1986 |  | geändert |  | 1984 d 129 \| f 135 |  |
+| Art. 5 Abs. 3 |  | 11.09.1984 |  | 01.01.1986 |  | aufgehoben |  | 1984 d 129 \| f 135 |  |
+| Art. 6 |  | 23.03.1994 |  | 01.01.1995 |  | Titel geändert |  | 94-79 |  |
+| Art. 6 Abs. 1 |  | 11.09.1984 |  | 01.01.1986 |  | geändert |  | 1984 d 129 \| f 135 |  |
+| Art. 6 Abs. 2 |  | 11.09.1984 |  | 01.01.1986 |  | geändert |  | 1984 d 129 \| f 135 |  |
+| Art. 6 Abs. 3 |  | 11.09.1984 |  | 01.01.1986 |  | geändert |  | 1984 d 129 \| f 135 |  |
+| Art. 6 Abs. 4 |  | 23.03.1994 |  | 01.01.1995 |  | geändert |  | 94-79 |  |
+| Art. 7 |  | 11.09.1984 |  | 01.01.1986 |  | Titel geändert |  | 1984 d 129 \| f 135 |  |
+| Art. 7 Abs. 1 |  | 11.09.1984 |  | 01.01.1986 |  | geändert |  | 1984 d 129 \| f 135 |  |
+| Art. 7 Abs. 2 |  | 11.09.1984 |  | 01.01.1986 |  | geändert |  | 1984 d 129 \| f 135 |  |
+| Art. 8 |  | 11.09.1984 |  | 01.01.1986 |  | Titel geändert |  | 1984 d 129 \| f 135 |  |
+| Art. 8 Abs. 1 |  | 11.09.1984 |  | 01.01.1986 |  | geändert |  | 1984 d 129 \| f 135 |  |
+| Art. 8 Abs. 2 |  | 11.09.1984 |  | 01.01.1986 |  | geändert |  | 1984 d 129 \| f 135 |  |
+| Art. 8 Abs. 3 |  | 11.09.1984 |  | 01.01.1986 |  | aufgehoben |  | 1984 d 129 \| f 135 |  |
+| Art. 9 |  | 11.09.1984 |  | 01.01.1986 |  | geändert |  | 1984 d 129 \| f 135 |  |
+| Art. 9 Abs. 1 |  | 28.01.2009 |  | 01.09.2009 |  | geändert |  | 09-66 |  |
+| Titel 4 |  | 09.06.2016 |  | 01.04.2017 |  | geändert |  | 17-009 |  |
+| Art. 10 |  | 11.09.1984 |  | 01.01.1986 |  | geändert |  | 1984 d 129 \| f 135 |  |
+| Art. 11 |  | 11.09.1984 |  | 01.01.1986 |  | Titel geändert |  | 1984 d 129 \| f 135 |  |
+| Art. 11 Abs. 1 |  | 11.09.1984 |  | 01.01.1986 |  | geändert |  | 1984 d 129 \| f 135 |  |
+| Art. 11 Abs. 2 |  | 11.09.1984 |  | 01.01.1986 |  | aufgehoben |  | 1984 d 129 \| f 135 |  |
+| Art. 11 Abs. 3 |  | 11.09.1984 |  | 01.01.1986 |  | aufgehoben |  | 1984 d 129 \| f 135 |  |
+| Art. 12 |  | 11.09.1984 |  | 01.01.1986 |  | geändert |  | 1984 d 129 \| f 135 |  |
+| Art. 12 Abs. 1 |  | 09.06.2016 |  | 01.04.2017 |  | geändert |  | 17-009 |  |
+| Art. 12 Abs. 2 |  | 09.06.2016 |  | 01.04.2017 |  | geändert |  | 17-009 |  |
+| Art. 12 Abs. 3 |  | 09.06.2016 |  | 01.04.2017 |  | geändert |  | 17-009 |  |
+| Art. 12 Abs. 4 |  | 09.06.2016 |  | 01.04.2017 |  | geändert |  | 17-009 |  |
+| Art. 12 Abs. 5 |  | 09.06.2016 |  | 01.04.2017 |  | eingefügt |  | 17-009 |  |
+| Art. 12 Abs. 5 |  | 04.04.2025 |  | 01.05.2025 |  | geändert |  | 25-030 |  |
+| Art. 13 Abs. 2 |  | 09.06.2016 |  | 01.04.2017 |  | geändert |  | 17-009 |  |
+| Art. 14 Abs. 2 |  | 11.09.1984 |  | 01.01.1986 |  | geändert |  | 1984 d 129 \| f 135 |  |
+| Art. 14 Abs. 2 |  | 09.06.2016 |  | 01.04.2017 |  | geändert |  | 17-009 |  |
+| Art. 16 Abs. 1 |  | 04.06.2008 |  | 01.01.2009 |  | geändert |  | 08-132 |  |
+| Titel 6 |  | 28.01.2009 |  | 01.09.2009 |  | geändert |  | 09-66 |  |
+| Titel 6 |  | 09.06.2016 |  | 01.04.2017 |  | geändert |  | 17-009 |  |
+| Art. 17 |  | 28.01.2009 |  | 01.09.2009 |  | aufgehoben |  | 09-66 |  |
+| Art. 18 |  | 28.01.2009 |  | 01.09.2009 |  | geändert |  | 09-66 |  |
+| Art. 18 |  | 09.06.2016 |  | 01.04.2017 |  | Titel geändert |  | 17-009 |  |
+| Art. 18 Abs. 1 |  | 09.06.2016 |  | 01.04.2017 |  | geändert |  | 17-009 |  |
+| Art. 18 Abs. 2 |  | 09.06.2016 |  | 01.04.2017 |  | geändert |  | 17-009 |  |
+| Art. 18 Abs. 3 |  | 09.06.2016 |  | 01.04.2017 |  | geändert |  | 17-009 |  |
+| Art. 18 Abs. 4 |  | 09.06.2016 |  | 01.04.2017 |  | geändert |  | 17-009 |  |
+| Art. 19 |  | 28.01.2009 |  | 01.09.2009 |  | geändert |  | 09-66 |  |
+| Art. 19 Abs. 1 |  | 09.06.2016 |  | 01.04.2017 |  | geändert |  | 17-009 |  |
+| Art. 20 |  | 11.09.1984 |  | 01.01.1986 |  | geändert |  | 1984 d 129 \| f 135 |  |
+| Art. 20 Abs. 4 |  | 09.06.2016 |  | 01.04.2017 |  | aufgehoben |  | 17-009 |  |
+| Titel 8 |  | 11.09.1984 |  | 01.01.1986 |  | geändert |  | 1984 d 129 \| f 135 |  |
+| Art. 22 Abs. 1 |  | 11.09.1984 |  | 01.01.1986 |  | geändert |  | 1984 d 129 \| f 135 |  |
+| Art. 22 Abs. 2 |  | 11.09.1984 |  | 01.01.1986 |  | geändert |  | 1984 d 129 \| f 135 |  |
+| Art. 22 Abs. 3 |  | 11.09.1984 |  | 01.01.1986 |  | eingefügt |  | 1984 d 129 \| f 135 |  |
+| Art. 22 Abs. 4 |  | 11.09.1984 |  | 01.01.1986 |  | eingefügt |  | 1984 d 129 \| f 135 |  |
+| Titel 9 |  | 11.09.1984 |  | 01.01.1986 |  | geändert |  | 1984 d 129 \| f 135 |  |
+| Art. 23 |  | 11.09.1984 |  | 01.01.1986 |  | Titel geändert |  | 1984 d 129 \| f 135 |  |
+| Art. 23 Abs. 1 |  | 11.09.1984 |  | 01.01.1986 |  | geändert |  | 1984 d 129 \| f 135 |  |
+| Art. 23 Abs. 2 |  | 11.09.1984 |  | 01.01.1986 |  | eingefügt |  | 1984 d 129 \| f 135 |  |
+| Art. 23 Abs. 3 |  | 11.09.1984 |  | 01.01.1986 |  | eingefügt |  | 1984 d 129 \| f 135 |  |
+| Titel 10 |  | 09.06.2016 |  | 01.04.2017 |  | geändert |  | 17-009 |  |
+| Art. 26 |  | 11.09.1984 |  | 01.01.1986 |  | geändert |  | 1984 d 129 \| f 135 |  |
+| Art. 26 |  | 09.06.2016 |  | 01.04.2017 |  | aufgehoben |  | 17-009 |  |
+| Art. 26 Abs. 2 |  | 14.12.2004 |  | 01.01.2007 |  | geändert |  | 06-81 \| 06-89 |  |
 
-Inkrafttreten
-01.01.1971
-01.09.2009
-01.01.1986
-01.01.1994
-01.08.2020
-01.01.1986
-01.01.1986
-01.01.1986
-01.01.1986
-01.01.1986
-01.01.1995
-01.01.1986
-01.01.1986
-01.01.1986
-01.01.1995
-01.01.1986
-01.01.1986
-01.01.1986
-01.01.1986
-01.01.1986
-01.01.1986
-01.01.1986
-01.01.1986
-01.09.2009
-01.04.2017
-01.01.1986
-01.01.1986
-01.01.1986
-01.01.1986
-01.01.1986
-01.01.1986
-01.04.2017
-01.04.2017
-01.04.2017
-01.04.2017
-01.04.2017
-01.04.2017
-01.01.1986
-01.04.2017
-01.01.2009
-01.09.2009
-01.04.2017
-
-Änderung
-Erstfassung
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-aufgehoben
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-
-BAG-Fundstelle
-1970 d 11 | f 11
-09-66
-1984 d 129 | f 135
-1993 d 696 | f 714
-20-065
-1984 d 129 | f 135
-1984 d 129 | f 135
-1984 d 129 | f 135
-1984 d 129 | f 135
-1984 d 129 | f 135
-94-79
-1984 d 129 | f 135
-1984 d 129 | f 135
-1984 d 129 | f 135
-94-79
-1984 d 129 | f 135
-1984 d 129 | f 135
-1984 d 129 | f 135
-1984 d 129 | f 135
-1984 d 129 | f 135
-1984 d 129 | f 135
-1984 d 129 | f 135
-1984 d 129 | f 135
-09-66
-17-009
-1984 d 129 | f 135
-1984 d 129 | f 135
-1984 d 129 | f 135
-1984 d 129 | f 135
-1984 d 129 | f 135
-1984 d 129 | f 135
-17-009
-17-009
-17-009
-17-009
-17-009
-17-009
-1984 d 129 | f 135
-17-009
-08-132
-09-66
-17-009
-
-723.13
-Element
-Art. 17
-Art. 18
-Art. 18
-Art. 18 Abs. 1
-Art. 18 Abs. 2
-Art. 18 Abs. 3
-Art. 18 Abs. 4
-Art. 19
-Art. 19 Abs. 1
-Art. 20
-Art. 20 Abs. 4
-Titel 8
-Art. 22 Abs. 1
-Art. 22 Abs. 2
-Art. 22 Abs. 3
-Art. 22 Abs. 4
-Titel 9
-Art. 23
-Art. 23 Abs. 1
-Art. 23 Abs. 2
-Art. 23 Abs. 3
-Titel 10
-Art. 26
-Art. 26
-Art. 26 Abs. 2
-
-12
-Beschluss
-28.01.2009
-28.01.2009
-09.06.2016
-09.06.2016
-09.06.2016
-09.06.2016
-09.06.2016
-28.01.2009
-09.06.2016
-11.09.1984
-09.06.2016
-11.09.1984
-11.09.1984
-11.09.1984
-11.09.1984
-11.09.1984
-11.09.1984
-11.09.1984
-11.09.1984
-11.09.1984
-11.09.1984
-09.06.2016
-11.09.1984
-09.06.2016
-14.12.2004
-
-Inkrafttreten
-01.09.2009
-01.09.2009
-01.04.2017
-01.04.2017
-01.04.2017
-01.04.2017
-01.04.2017
-01.09.2009
-01.04.2017
-01.01.1986
-01.04.2017
-01.01.1986
-01.01.1986
-01.01.1986
-01.01.1986
-01.01.1986
-01.01.1986
-01.01.1986
-01.01.1986
-01.01.1986
-01.01.1986
-01.04.2017
-01.01.1986
-01.04.2017
-01.01.2007
-
-Änderung
-aufgehoben
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-Titel geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-aufgehoben
-geändert
-
-BAG-Fundstelle
-09-66
-09-66
-17-009
-17-009
-17-009
-17-009
-17-009
-09-66
-17-009
-1984 d 129 | f 135
-17-009
-1984 d 129 | f 135
-1984 d 129 | f 135
-1984 d 129 | f 135
-1984 d 129 | f 135
-1984 d 129 | f 135
-1984 d 129 | f 135
-1984 d 129 | f 135
-1984 d 129 | f 135
-1984 d 129 | f 135
-1984 d 129 | f 135
-17-009
-1984 d 129 | f 135
-17-009
-06-81 | 06-89
+[^1]: Aufgehoben durch BauG vom 9. 6. 1985; BSG 721.0
+[^2]: Aufgehoben durch BauG vom 9. 6. 1985; BSG 721.0
+[^3]: BSG 211.1
+[^4]: BSG 721.0
+[^5]: BSG 725.1
+[^6]: BSG 721.0
+[^7]: BSG 721.0
+[^8]: BSG 721.0
+[^9]: BSG 721.0
+[^10]: BSG 721.0
+[^11]: BSG 704.1
+[^12]: BSG 721.0
+[^13]: BSG 732.11
+[^14]: BSG 721.0
+[^15]: BSG 721.0
+[^16]: BSG 725.1
+[^17]: 1. 1. 1971
