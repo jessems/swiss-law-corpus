@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "510.111"
 title: "Ausführungsbestimmungen zum Polizeigesetz"
 lang: "de"
-version: "2025-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/510.111/versions/1892/show_as_json"
+version: "2025-05-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/510.111/versions/1934/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13283"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ausführungsbestimmungen<br>zum Polizeigesetz
 
 (AB PolG)
 
-vom 23.08.2010 (Stand 01.01.2025)
+vom 23.08.2010 (Stand 01.05.2025)
 
 Der Regierungsrat des Kantons Obwalden,
 
@@ -77,6 +77,8 @@ beschliesst:
 - e. die Erfüllung der erforderlichen charakterlichen, geistigen und körperlichen Voraussetzungen.
 
 <sup>2</sup> Die Polizeikommandantin oder der Polizeikommandant zieht über die Bewerberinnen oder Bewerber mit deren Einverständnis die erforderlichen Erkundigungen ein.
+
+<sup>3</sup> Geeignete Bewerberinnen und Bewerber können ausnahmsweise auch ohne Schweizer Bürgerrecht ins Polizeikorps aufgenommen werden. \*
 
 ###### Art. 7 Legitimation
 
@@ -301,7 +303,8 @@ Ursprüngliche Fundstelle: OGS 2010, 54
 Geändert durch:
 
 - Nachtrag vom 6. Dezember 2016, in Kraft seit 1. Januar 2017 (OGS 2016, 82),
-- Nachtrag vom 15. Oktober 2024, in Kraft seit 1. Januar 2025 (OGS 2024, 23)
+- Nachtrag vom 15. Oktober 2024, in Kraft seit 1. Januar 2025 (OGS 2024, 23),
+- Nachtrag vom 25. März 2025, in Kraft seit 1. Mai 2025 (OGS 2025, 5)
 
 OGS 2010, 54
 
@@ -321,12 +324,14 @@ OGS 2010, 54
 | 15.10.2024 | 01.01.2025 | Art. 19 Abs. 1, Tabelle, "Abteilungsleiter/in" / "Dienstgrade" | geändert | OGS 2024, 23 |
 | 15.10.2024 | 01.01.2025 | Art. 19 Abs. 1, Tabelle, "Stv. Kommandant/in" / "Dienstgrade" | geändert | OGS 2024, 23 |
 | 15.10.2024 | 01.01.2025 | Art. 19 Abs. 1, Tabelle, "Kommandant/in" / "Dienstgrade" | geändert | OGS 2024, 23 |
+| 25.03.2025 | 01.05.2025 | Art. 6 Abs. 3 | eingefügt | OGS 2025, 5 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 23.08.2010 | 01.01.2011 | Erstfassung | OGS 2010, 54 |
+| Art. 6 Abs. 3 | 25.03.2025 | 01.05.2025 | eingefügt | OGS 2025, 5 |
 | Art. 19 Abs. 1, Tabelle, "Sachbearbeiter/in" / "Dienstgrade" | 15.10.2024 | 01.01.2025 | geändert | OGS 2024, 23 |
 | Art. 19 Abs. 1, Tabelle, "Fachverantwortliche/r" | 15.10.2024 | 01.01.2025 | eingefügt | OGS 2024, 23 |
 | Art. 19 Abs. 1, Tabelle, "Stv. Gruppenleiter/in" | 15.10.2024 | 01.01.2025 | umbenannt | OGS 2024, 23 |
