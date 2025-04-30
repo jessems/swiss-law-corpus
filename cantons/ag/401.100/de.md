@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "401.100"
 title: "Schulgesetz"
 lang: "de"
-version: "2024-07-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/401.100/versions/3671/show_as_json"
+version: "2025-05-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/401.100/versions/3736/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/45"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Schulgesetz
 
-Vom 17.03.1981 (Stand 01.07.2024)
+Vom 17.03.1981 (Stand 01.05.2025)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -957,7 +957,7 @@ beschliesst:
 
 <sup>2</sup> Der Grosse Rat kann Schulversuche anordnen und dafür den Rahmen festlegen. \*
 
-<sup>3</sup> Er ist endgültig zuständig für Ausgabenbeschlüsse über die Errichtung, die Erweiterung und die Aufhebung der Mittelschulen in Aarau, Baden, Stein, Wettingen, Wohlen und Zofingen.
+<sup>3</sup> Er ist endgültig zuständig für Ausgabenbeschlüsse über die Errichtung, die Erweiterung und die Aufhebung der Mittelschulen in Aarau, Baden, Lenzburg, Stein, Wettingen, Windisch, Wohlen und Zofingen. \*
 
 <sup>4</sup> Er beschliesst über die Errichtung von Schulen, die vom Kanton gemeinsam mit anderen Trägern geführt werden. Er kann festlegen, dass von Studierenden dieser Schulen mit Wohnsitz im Kanton ein Kostenbeitrag erhoben wird, wenn der Kanton selbst für vergleichbare Ausbildungen persönliche Studiengelder vorsieht. \*
 
@@ -976,6 +976,10 @@ beschliesst:
 ###### § 90d \* Organisation der Bezirksschulen
 
 <sup>1</sup> Die zum Zeitpunkt des Inkrafttretens von § 22a bestehenden Bezirksschulen mit weniger als sechs Abteilungen dürfen längstens acht Jahre weitergeführt werden, müssen aber mindestens drei Abteilungen umfassen.
+
+###### § 90e \* Provisorien der Mittelschulen
+
+<sup>1</sup> Der Grosse Rat ist bis 31. Dezember 2035 endgültig zuständig für Ausgabenbeschlüsse über die Errichtung, die Erweiterung und die Aufhebung von Provisorien der Mittelschulen in den angrenzenden Gemeinden der Standorte gemäss § 89 Abs. 3.
 
 ###### § 91 Inkrafttreten
 
@@ -1377,6 +1381,8 @@ Bd. 10 S. 529
 | 19.09.2023 | 01.07.2024 | § 7 Abs. 1 | geändert | 2024/04-01 |
 | 19.09.2023 | 01.07.2024 | § 8a | eingefügt | 2024/04-01 |
 | 19.09.2023 | 01.07.2024 | § 89 Abs. 4 | geändert | 2024/04-01 |
+| 10.09.2024 | 01.05.2025 | § 89 Abs. 3 | geändert | 2025/01-01 |
+| 10.09.2024 | 01.05.2025 | § 90e | eingefügt | 2025/01-01 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -1740,6 +1746,7 @@ Bd. 10 S. 529
 | § 88 Abs. 1 | 13.09.2016 | 01.01.2017 | aufgehoben | 2016/7-07 |
 | § 89 Abs. 1 | 08.11.2011 | 01.08.2013 | aufgehoben | 2012/7-04 |
 | § 89 Abs. 2 | 08.11.2011 | 01.08.2013 | geändert | 2012/7-04 |
+| § 89 Abs. 3 | 10.09.2024 | 01.05.2025 | geändert | 2025/01-01 |
 | § 89 Abs. 4 | 09.03.1999 | 01.08.1999 | geändert | 1999 S. 119 |
 | § 89 Abs. 4 | 19.09.2023 | 01.07.2024 | geändert | 2024/04-01 |
 | § 90a | 01.03.2005 | 01.08.2005 | eingefügt | 2005 S. 254 |
@@ -1749,6 +1756,7 @@ Bd. 10 S. 529
 | § 90c | 08.11.2011 | 01.08.2013 | eingefügt | 2012/7-04 |
 | § 90c | 10.12.2019 | 01.01.2022 | aufgehoben | 2021/12-03 |
 | § 90d | 08.11.2011 | 01.08.2014 | eingefügt | 2012/7-04 |
+| § 90e | 10.09.2024 | 01.05.2025 | eingefügt | 2025/01-01 |
 | § 91 Abs. 2 | 08.11.2011 | 01.08.2013 | aufgehoben | 2012/7-04 |
 | § 91 Abs. 3 | 08.11.2011 | 01.08.2013 | aufgehoben | 2012/7-04 |
 | § 91 Abs. 4 | 08.11.2011 | 01.08.2013 | aufgehoben | 2012/7-04 |
