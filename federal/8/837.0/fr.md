@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1982/2184_2184_2184"
 title: "Loi fédérale du 25 juin 1982 sur l'assurance-chômage obligatoire et l'indemnité en cas d'insolvabilité (Loi sur l'assurance-chômage, LACI)"
 short: "LACI"
 lang: "fr"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/2184_2184_2184/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-1982-2184_2184_2184-20240101-fr-xml-5.xml"
+version: "2025-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/2184_2184_2184/20250501/fr/xml/fedlex-data-admin-ch-eli-cc-1982-2184_2184_2184-20250501-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>sur l’assurance-chômage obligatoire <br>et l’indemnité e
 
 (Loi sur l’assurance-chômage, LACI)
 
-du 25 juin 1982 (État le 1<sup>er</sup> janvier 2024)
+du 25 juin 1982 (État le 1<sup>er</sup> mai 2025)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -239,7 +239,7 @@ Compte également comme période de cotisation le temps durant lequel l’assur�
 - c.[^50] est partie à un rapport de travail, mais ne touche pas de salaire parce qu’il est malade (art. 3 LPGA[^51]) ou victime d’un accident (art. 4 LPGA) et, partant, ne paie pas de cotisations;
 - d.[^52] a interrompu son travail pour cause de maternité (art. 5 LPGA) dans la mesure où ces absences sont prescrites par les dispositions de protection des travailleurs ou sont conformes aux clauses des conventions collectives de travail.
 
-<sup>2bis</sup> et<sup>2ter</sup> …[^53]
+<sup>2bis et<sup>2ter</sup></sup> …[^53]
 
 <sup>3</sup> …[^54]
 
@@ -263,7 +263,7 @@ Sont libérées des conditions relatives à la période de cotisation les person
 
 <sup>4</sup> …[^64]
 
-<sup>5</sup> et <sup>5bis</sup> …[^65]
+<sup>5 et <sup>5bis</sup></sup> …[^65]
 
 ###### Art. 15 Aptitude au placement
 
@@ -388,7 +388,7 @@ Une indemnité journalière s’élevant à 70 % du gain assuré est octroyée a
 
 <sup>3</sup> Le Conseil fédéral adapte le taux minimum fixé à l’al. 2, let. b, en règle générale tous les deux ans avec effet au début de l’année civile, conformément aux principes qui régissent l’AVS.[^96]
 
-<sup>4</sup> et <sup>5</sup> …[^97]
+<sup>4 et <sup>5</sup></sup> …[^97]
 
 ###### Art. 22a[^98] Cotisations versées aux assurances sociales
 
@@ -655,7 +655,7 @@ L’employeur remet à la caisse:
 
 ###### Art. 41 Occupation provisoire
 
-<sup>1</sup> et <sup>2</sup>…[^169]
+<sup>1 et <sup>2</sup></sup> …[^169]
 
 <sup>3</sup> Le travailleur doit déclarer à l’employeur le revenu qu’il tire d’une occupation provisoire ou d’une activité indépendante pendant la période où l’horaire de travail est réduit. L’employeur en informe la caisse.
 
@@ -719,7 +719,7 @@ Le calcul de l’indemnité est régi par les dispositions de l’art. 34.
 
 <sup>1</sup> Le Conseil fédéral règle la procédure d’avis.[^180]
 
-<sup>2</sup> et <sup>3</sup> …[^181]
+<sup>2 et <sup>3</sup></sup> …[^181]
 
 <sup>4</sup> Lorsque l’autorité cantonale doute que la perte de travail puisse être prise en considération, elle examine le cas de façon appropriée. Si elle estime que la perte de travail ne peut être prise en considération ou si celle-ci a été annoncée trop tard, elle s’oppose par décision au versement de l’indemnité. Dans chaque cas, elle informe l’employeur et la caisse qu’il a désignée.
 
@@ -1807,22 +1807,28 @@ Parmi les caisses existantes au moment de l’entrée en vigueur de la présente
 
 <sup>2</sup> Si l’état des dettes du fonds de compensation atteint à la fin 2006 ou à la fin 2007 le 2,5 % de la somme des salaires soumis à cotisations, la réduction de la participation de la Confédération ne sera pas poursuivie.
 
-## Chapitre 4[^490] Relation avec le droit européen
+###### Art. 120b[^490] Participation de la Confédération de 2025 à 2029
 
-###### Art. 121[^491]
+<sup>1</sup> La participation de la Confédération visée à l’art. 90*a*, al. 1, est réduite de 1,25 milliard de francs au total pour les années 2025 à 2029.
+
+<sup>2</sup> Si le capital propre du fonds de compensation, y compris les fonds de roulement nécessaires à l’exploitation, est inférieur à 2,5 milliards de francs en fin d’année, la participation de la Confédération n’est plus réduite à partir de l’année suivante.
+
+## Chapitre 4[^491] Relation avec le droit européen
+
+###### Art. 121[^492]
 
 <sup>1</sup>
 
 Pour les personnes qui sont ou qui ont été soumises à la législation sur la sécurité sociale de la Suisse ou d’un ou de plusieurs États de l’Union européenne et qui sont des ressortissants suisses ou des ressortissants de l’un des États de l’Union européenne, pour les réfugiés ou les apatrides qui résident en Suisse ou dans un État de l’Union européenne, ainsi que pour les membres de la famille et les survivants de ces personnes, les actes ci-après, dans leur version qui lie la Suisse en vertu de l’annexe II, section A, de l’accord sur la libre circulation des personnes sont applicables aux prestations comprises dans le champ d’application de la présente loi:
 
-- a. le règlement (CE) n<sup>o</sup> 883/2004[^492];
-- b. le règlement (CE) n<sup>o</sup> 987/2009[^493];
-- c. le règlement (CEE) n<sup>o</sup> 1408/71[^494];
-- d. le règlement (CEE) n<sup>o</sup> 574/72[^495].
+- a. le règlement (CE) n<sup>o</sup> 883/2004[^493];
+- b. le règlement (CE) n<sup>o</sup> 987/2009[^494];
+- c. le règlement (CEE) n<sup>o</sup> 1408/71[^495];
+- d. le règlement (CEE) n<sup>o</sup> 574/72[^496].
 
 <sup>2</sup>
 
-Pour les personnes qui sont ou qui ont été soumises à la législation sur la sécurité sociale de la Suisse, de l’Islande, de la Norvège ou du Liechtenstein et qui sont des ressortissants suisses ou des ressortissants de l’Islande, de la Norvège ou du Liechtenstein, ou qui résident en tant que réfugiés ou apatrides en Suisse ou sur le territoire de l’Islande, de la Norvège ou du Liechtenstein, ainsi que pour les membres de la famille et les survivants de ces personnes, les actes ci-après, dans leur version qui lie la Suisse en vertu de l’appendice 2 de l’annexe K de la Convention du 4 janvier 1960 instituant l’Association européenne de libre-échange[^496] (convention AELE) sont applicables aux prestations comprises dans le champ d’application de la présente loi:
+Pour les personnes qui sont ou qui ont été soumises à la législation sur la sécurité sociale de la Suisse, de l’Islande, de la Norvège ou du Liechtenstein et qui sont des ressortissants suisses ou des ressortissants de l’Islande, de la Norvège ou du Liechtenstein, ou qui résident en tant que réfugiés ou apatrides en Suisse ou sur le territoire de l’Islande, de la Norvège ou du Liechtenstein, ainsi que pour les membres de la famille et les survivants de ces personnes, les actes ci-après, dans leur version qui lie la Suisse en vertu de l’appendice 2 de l’annexe K de la Convention du 4 janvier 1960 instituant l’Association européenne de libre-échange[^497] (convention AELE) sont applicables aux prestations comprises dans le champ d’application de la présente loi:
 
 - a. le règlement (CE) n<sup>o</sup> 883/2004;
 - b. le règlement (CE) n<sup>o</sup> 987/2009;
@@ -1833,25 +1839,25 @@ Pour les personnes qui sont ou qui ont été soumises à la législation sur la 
 
 <sup>4</sup> Les expressions «États membres de l’Union européenne», «États membres de la Communauté européenne», «États de l’Union européenne» et «États de la Communauté européenne» figurant dans la présente loi désignent les États auxquels s’applique l’accord sur la libre circulation des personnes.
 
-## Chapitre 5[^497] Référendum et entrée en vigueur
+## Chapitre 5[^498] Référendum et entrée en vigueur
 
-###### Art. 122[^498]
+###### Art. 122[^499]
 
 <sup>1</sup> La présente loi est soumise au référendum facultatif.
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: <br>Art. 51 à 58 et 109: 1<sup>er</sup> janvier 1983[^499] <br>Toutes les autres dispositions: 1<sup>er</sup> janvier 1984[^500]
+Date de l’entrée en vigueur: <br>Art. 51 à 58 et 109: 1<sup>er</sup> janvier 1983[^500] <br>Toutes les autres dispositions: 1<sup>er</sup> janvier 1984[^501]
 
-# Dispositions transitoires de la modification du 22 mars 2002[^501]
+# Dispositions transitoires de la modification du 22 mars 2002[^502]
 
-# Disposition transitoire de la modification du 19 mars 2010[^502]
+# Disposition transitoire de la modification du 19 mars 2010[^503]
 
-# Disposition transitoire de la modification du 21 juin 2013[^503]
+# Disposition transitoire de la modification du 21 juin 2013[^504]
 
 Une cotisation de 1 % est prélevée sur les tranches de salaires supérieures au montant maximal du gain assuré, jusqu’à la fin de l’année au cours de laquelle le capital propre du fonds de compensation, sous déduction des fonds de roulement nécessaires à l’exploitation, atteint ou dépasse 0,5 milliard de francs. La compétence du Conseil fédéral de percevoir une cotisation de 1 % au plus sur ces tranches de salaires en vertu de l’art. 90*c*, al. 1, est alors supprimée.
 
-# Disposition transitoire de la modification du 19 mars 2021[^504]
+# Disposition transitoire de la modification du 19 mars 2021[^505]
 
 [^1]: [RS 1 3; RO 1976 2001]. Aux disp. mentionnées correspondent actuellement les art. 110, al. 1, let. a et c, et 114 de la Cst. du 18 avr. 1999 (RS 101).
 [^2]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 23 juin 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2677; FF 1999 4601).
@@ -2342,18 +2348,19 @@ Une cotisation de 1 % est prélevée sur les tranches de salaires supérieures a
 [^487]: Nouvelle teneur selon le ch. I 5 de la LF du 17 juin 2005 sur le programme d’allégement budgétaire 2004, en vigueur depuis le 1er janv. 2006 (RO 2005 5427; FF 2005 693).
 [^488]: Introduit par le ch. I 5 de la LF du 17 juin 2005 sur le programme d’allégement budgétaire 2004, en vigueur depuis le 1er janv. 2006 (RO 2005 5427; FF 2005 693).
 [^489]: Introduit par le ch. I 5 de la LF du 17 juin 2005 sur le programme d’allégement budgétaire 2004, en vigueur depuis le 1er janv. 2006 (RO 2005 5427; FF 2005 693).
-[^490]: Introduit par le ch. I 12 de la LF du 8 oct. 1999 sur l’Ac. entre d’une part, la Suisse et, d’autre part, la CE et ses Etats membres sur la libre circulation des personnes, en vigueur depuis le 1er juin 2002 (RO 2002 701; FF 1999 5440).
-[^491]: Nouvelle teneur selon l’annexe ch. 10 de l’AF du 17 juin 2016 (Extension de l’Ac. sur la libre circulation des personnes à la Croatie), en vigueur depuis le 1er janv. 2017 (RO 2016 5233; FF 2016 2059).
-[^492]: Règlement (CE) no 883/2004 du Parlement européen et du Conseil du 29 avr. 2004 portant sur la coordination des systèmes de sécurité sociale (RS 0.831.109.268.1).
-[^493]: Règlement (CE) no 987/2009 du Parlement européen et du Conseil du 16 sept. 2009 fixant les modalités d’application du règlement (CE) no 883/2004 portant sur la coordination des systèmes de sécurité sociale (RS 0.831.109.268.11).
-[^494]: Règlement (CEE) no 1408/71 du Conseil du 14 juin 1971 relatif à l’application des régimes de sécurité sociale aux travailleurs salariés, aux travailleurs non salariés et aux membres de leur famille qui se déplacent à l’intérieur de la Communauté; dans la dernière version en vigueur selon l’accord sur la libre circulation des personnes (RO 2004 121, 2008 4219 4273, 2009 4831) et la convention AELE révisée.
-[^495]: Règlement (CEE) no 574/72 du Conseil du 21 mars 1972 fixant les modalités d’application du Règlement (CEE) 1408/71 relatif à l’application des régimes de sécurité sociale aux travailleurs salariés, aux travailleurs non salariés et aux membres de leur famille qui se déplacent à l’intérieur de la Communauté; dans la dernière version en vigueur selon l’accord sur la libre circulation des personnes (RO 2005 3909, 2008 4273, 2009 621 4845) et la convention AELE révisée.
-[^496]: RS 0.632.31
-[^497]: Anciennement chap. 4.
-[^498]: Anciennement art. 121.
-[^499]: ACF du 6 déc. 1982
-[^500]: O du 31 août 1983 (RO 1983 1204)
-[^501]: RO 2003 1728. Abrogées par le ch. II 46 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
-[^502]: RO 2011 1167 . Abrogée par le ch. II de la LF du 21 juin 2013, avec effet au 1er janv. 2014 (RO 2013 3519; FF 2013 1715).
-[^503]: RO 2013 3519; FF 2013 1715
-[^504]: RO 2021 153; FF 2021 285. En vigueur jusqu’au 30 juin 2021
+[^490]: Introduit par le ch. I 2 de la LF du 27 sept. 2024 sur des mesures d’allègement financier et administratif à partir de 2025, en vigueur depuis le 1er mai 2025 (RO 2025 196; FF 2024 558).
+[^491]: Introduit par le ch. I 12 de la LF du 8 oct. 1999 sur l’Ac. entre d’une part, la Suisse et, d’autre part, la CE et ses Etats membres sur la libre circulation des personnes, en vigueur depuis le 1er juin 2002 (RO 2002 701; FF 1999 5440).
+[^492]: Nouvelle teneur selon l’annexe ch. 10 de l’AF du 17 juin 2016 (Extension de l’Ac. sur la libre circulation des personnes à la Croatie), en vigueur depuis le 1er janv. 2017 (RO 2016 5233; FF 2016 2059).
+[^493]: Règlement (CE) no 883/2004 du Parlement européen et du Conseil du 29 avr. 2004 portant sur la coordination des systèmes de sécurité sociale (RS 0.831.109.268.1).
+[^494]: Règlement (CE) no 987/2009 du Parlement européen et du Conseil du 16 sept. 2009 fixant les modalités d’application du règlement (CE) no 883/2004 portant sur la coordination des systèmes de sécurité sociale (RS 0.831.109.268.11).
+[^495]: Règlement (CEE) no 1408/71 du Conseil du 14 juin 1971 relatif à l’application des régimes de sécurité sociale aux travailleurs salariés, aux travailleurs non salariés et aux membres de leur famille qui se déplacent à l’intérieur de la Communauté; dans la dernière version en vigueur selon l’accord sur la libre circulation des personnes (RO 2004 121, 2008 4219 4273, 2009 4831) et la convention AELE révisée.
+[^496]: Règlement (CEE) no 574/72 du Conseil du 21 mars 1972 fixant les modalités d’application du Règlement (CEE) 1408/71 relatif à l’application des régimes de sécurité sociale aux travailleurs salariés, aux travailleurs non salariés et aux membres de leur famille qui se déplacent à l’intérieur de la Communauté; dans la dernière version en vigueur selon l’accord sur la libre circulation des personnes (RO 2005 3909, 2008 4273, 2009 621 4845) et la convention AELE révisée.
+[^497]: RS 0.632.31
+[^498]: Anciennement chap. 4.
+[^499]: Anciennement art. 121.
+[^500]: ACF du 6 déc. 1982
+[^501]: O du 31 août 1983 (RO 1983 1204)
+[^502]: RO 2003 1728. Abrogées par le ch. II 46 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
+[^503]: RO 2011 1167 . Abrogée par le ch. II de la LF du 21 juin 2013, avec effet au 1er janv. 2014 (RO 2013 3519; FF 2013 1715).
+[^504]: RO 2013 3519; FF 2013 1715
+[^505]: RO 2021 153; FF 2021 285. En vigueur jusqu’au 30 juin 2021
