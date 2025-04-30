@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2024/224"
 title: "Verordnung vom 1. Mai 2024 über die Organisation des öffentlichen Beschaffungswesens der Bundesverwaltung (Org-VöB)"
 short: "Org-VöB"
 lang: "de"
-version: "2024-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/224/20240701/de/xml/fedlex-data-admin-ch-eli-cc-2024-224-20240701-de-xml-3.xml"
+version: "2025-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/224/20250501/de/xml/fedlex-data-admin-ch-eli-cc-2024-224-20250501-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung <br>über die Organisation des öffentlichen Beschaffungswesens der B
 
 (Org-VöB)
 
-vom 1. Mai 2024 (Stand am 1. Juli 2024)
+vom 1. Mai 2024 (Stand am 1. Mai 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -104,7 +104,7 @@ Die folgenden Verwaltungseinheiten beschaffen als zentrale Beschaffungsstellen W
 
 <sup>2</sup> Die zentralen Beschaffungsstellen stimmen sich bei der Bedarfserhebung ab und sorgen für eine angemessene Bündelung. Sie stützen sich dabei auf die Bedarfsmeldungen der Bedarfsstellen.
 
-<sup>3</sup> Der Bereich Digitale Transformation und IKT-Lenkung der Bundeskanzlei (Bereich DTI der BK) fördert und unterstützt in Absprache mit der zuständigen zentralen Beschaffungsstelle die Bündelung der Beschaffung von Waren und Dienstleistungen der Informations- und Kommunikationstechnik (IKT).
+<sup>3</sup> Der Bereich Digitale Transformation und IKT-Lenkung der Bundeskanzlei (Bereich DTI[^7]) fördert und unterstützt in Absprache mit der zuständigen zentralen Beschaffungsstelle die Bündelung der Beschaffung von Waren und Dienstleistungen der Informations- und Kommunikationstechnik (IKT).
 
 <sup>4</sup> Die Ausschreibung von gebündelten Beschaffungen erfolgt durch die jeweils zuständige zentrale Beschaffungsstelle. Bei Beschaffungen von Waren oder Dienstleistungen, die sowohl zivilen als auch militärischen Zwecken dienen, bestimmen die zentralen Beschaffungsstellen die Zuständigkeit im Einzelfall.
 
@@ -122,7 +122,7 @@ Die folgenden Verwaltungseinheiten beschaffen als zentrale Beschaffungsstellen W
 
 <sup>1</sup> Die zentralen Beschaffungsstellen beschaffen nach Möglichkeit marktgängige Waren, die über ihren gesamten Lebensweg hohen wirtschaftlichen, ökologischen und sozialen Anforderungen genügen.
 
-<sup>2</sup> Bei der Beschaffung von IKT-Standarddiensten beachten sie die Vorgaben der Bundeskanzlerin oder des Bundeskanzlers und des Bereichs DTI der BK.
+<sup>2</sup> Bei der Beschaffung von IKT-Standarddiensten beachten sie die Vorgaben der Bundeskanzlerin oder des Bundeskanzlers und des Bereichs DTI.
 
 ###### Art. 10 Ausnahmen nach Artikel 10 BöB
 
@@ -219,8 +219,8 @@ Für die folgenden Delegationen müssen zusätzlich die nachstehenden Voraussetz
 
 Die zentralen Beschaffungsstellen können für folgende Beschaffungen den nachstehenden Organisationen die Durchführung von Vergabeverfahren übertragen:
 
-- a. gemeinsame Beschaffungen von IKT-Mitteln oder Dienstleistungen in Zusammenhang mit IKT‑Mitteln von Bund, Kantonen und Gemeinden: dem Unternehmen «eOperations Schweiz AG» (Art. 2 der Verordnung vom 22. November 2023[^7] über den Einsatz elektronischer Mittel zur Erfüllung von Behördenaufgaben);
-- b. gemeinsame Beschaffungen von polizeilichen Fachanwendungen, Systemen, Schnittstellen zu Dritten oder Einsatzmitteln von Bund und Kantonen: der Körperschaft «PTI Schweiz» (Art. 3 der PTI-Vereinbarung vom 2. September 2020[^8]).
+- a.[^8] gemeinsame Beschaffungen von IKT-Mitteln oder Dienstleistungen in Zusammenhang mit IKT‑Mitteln von Bund, Kantonen und Gemeinden: der eOperations Schweiz AG (Art. 13 der Digitalisierungsverordnung vom 2. April 2025[^9]);
+- b. gemeinsame Beschaffungen von polizeilichen Fachanwendungen, Systemen, Schnittstellen zu Dritten oder Einsatzmitteln von Bund und Kantonen: der Körperschaft «PTI Schweiz» (Art. 3 der PTI-Vereinbarung vom 2. September 2020[^10]).
 
 <sup>2</sup> Die zuständige zentrale Beschaffungsstelle hält die Bedingungen und Auflagen für die Durchführung des Vergabeverfahrens, einschliesslich der Reportingpflichten, in einer Vereinbarung mit der Organisation schriftlich fest.
 
@@ -246,7 +246,7 @@ Die folgenden Stellen sind zuständig für die Beschaffung der nachstehenden War
 
 - a.
   die Armeeapotheke:
-  - 1. Arzneimittel und Medizinprodukte gemäss dem Heilmittelgesetz vom 15. Dezember 2000[^9] (HMG), einschliesslich aller Leistungen für deren Herstellung, Zulassung, Transport, Lagerung und Vertrieb,
+  - 1. Arzneimittel und Medizinprodukte gemäss dem Heilmittelgesetz vom 15. Dezember 2000[^11] (HMG), einschliesslich aller Leistungen für deren Herstellung, Zulassung, Transport, Lagerung und Vertrieb,
   - 2. das medizinische Ausbildungsmaterial für die Schweizer Armee, einschliesslich der dazugehörigen Betriebs-, Wartungs- und Reparaturleistungen;
 - b. das Bundesamt für Gesundheit: Dienstleistungen zwecks Versorgung der Bevölkerung mit den wichtigsten zur Bekämpfung übertragbarer Krankheiten geeigneten Heilmitteln gemäss HMG.
 
@@ -308,7 +308,7 @@ Die FSBC hat insbesondere folgende Aufgaben:
 - b. Sie konsolidiert die Daten der Departemente und der Bundeskanzlei auf Stufe Bundesverwaltung, einschliesslich der Daten für die Überprüfung der Umsetzung der Beschaffungsstrategie der Bundesverwaltung.
 - c. Sie bietet Aus- und Weiterbildungen zum Beschaffungscontrolling an.
 - d. Sie fördert und koordiniert die Verbesserung der Qualität der Daten zum Beschaffungswesen.
-- e. Sie erstellt jährlich eine Liste der Beschaffungen ab 50 000 Franken gemäss Artikel 27 der Verordnung vom 12. Februar 2020[^10] über das öffentliche Beschaffungswesen (VöB).
+- e. Sie erstellt jährlich eine Liste der Beschaffungen ab 50 000 Franken gemäss Artikel 27 der Verordnung vom 12. Februar 2020[^12] über das öffentliche Beschaffungswesen (VöB).
 
 ###### Art. 29 Berichterstattung und Massnahmen
 
@@ -338,17 +338,17 @@ Die BKB nimmt insbesondere folgende Aufgaben wahr:
 - b. Sie erarbeitet und unterstützt die Umsetzung der Beschaffungsstrategie der Bundesverwaltung; sie arbeitet dabei mit der Koordinationskonferenz der Bau- und Liegenschaftsorgane der öffentlichen Bauherren (KBOB) zusammen.
 - c. Sie nimmt Stellung zu beschaffungspolitischen und -strategischen Grundsatzfragen und kann dazu Empfehlungen abgeben.
 - d. Sie fördert wirtschaftlich sowie volkswirtschaftlich, ökologisch und sozial nachhaltige Beschaffungen.
-- e. Sie fördert den Einsatz moderner Technologien im öffentlichen Beschaffungswesen; sie arbeitet dabei mit dem Bereich DTI der BK zusammen.
+- e. Sie fördert den Einsatz moderner Technologien im öffentlichen Beschaffungswesen; sie arbeitet dabei mit dem Bereich DTI zusammen.
 - f. Sie fördert und unterstützt die Korruptionsprävention im öffentlichen Beschaffungswesen des Bundes.
-- g. Sie fördert im Rahmen des Sprachengesetzes vom 5. Oktober 2007[^11] die Mehrsprachigkeit im öffentlichen Beschaffungswesen des Bundes.
+- g. Sie fördert im Rahmen des Sprachengesetzes vom 5. Oktober 2007[^13] die Mehrsprachigkeit im öffentlichen Beschaffungswesen des Bundes.
 - h. Sie genehmigt die Aus- und Weiterbildungskonzepte des Kompetenzzentrums Beschaffungswesen Bund.
 - i. Sie erlässt die allgemeinen Geschäftsbedingungen des Bundes; sie achtet darauf, dass diese so weit als möglich mit den allgemeinen Geschäftsbedingungen der Schweizerischen Bundesbahnen SBB (SBB) und der Schweizerischen Post AG (Post) harmonisiert sind.
 - j. Sie sorgt für die Koordination unter den zentralen Beschaffungs- und den Bedarfsstellen.
 - k. Sie entscheidet über Sonderdelegationen.
 - l. Sie stimmt die Arbeiten der Fachstellen nach dem 6. Kapitel aufeinander ab und fördert den zentralen Zugang der Beschaffungsstellen zu den Instrumenten dieser Fachstellen.
 - m. Sie führt das Kompetenzzentrum Simap Bund, das den Bund im Verein «simap.ch» vertritt.
-- n. Sie veröffentlicht jährlich eine Liste der Beschaffungen ab 50 000 Franken gemäss Artikel 27 VöB[^12].
-- o. Sie koordiniert die Kopiervergütungen der zentralen Bundesverwaltung nach Artikel 20 Absatz 2 des Urheberrechtsgesetzes vom 9. Oktober 1992[^13].
+- n. Sie veröffentlicht jährlich eine Liste der Beschaffungen ab 50 000 Franken gemäss Artikel 27 VöB[^14].
+- o. Sie koordiniert die Kopiervergütungen der zentralen Bundesverwaltung nach Artikel 20 Absatz 2 des Urheberrechtsgesetzes vom 9. Oktober 1992[^15].
 
 <sup>3</sup> Die BKB arbeitet bei Themen von gemeinsamem Interesse eng mit der KBOB zusammen.
 
@@ -361,7 +361,7 @@ Die BKB nimmt insbesondere folgende Aufgaben wahr:
 Die BKB besteht aus höchstens zehn Mitgliedern. Diese rekrutieren sich insbesondere aus:
 
 - a. den zentralen Beschaffungsstellen;
-- b. dem Bereich DTI der BK;
+- b. dem Bereich DTI;
 - c. dem Bundesamt für Umwelt (BAFU);
 - d. dem Staatsekretariat für Wirtschaft (SECO);
 - e. dem Generalsekretariat des EDA.
@@ -498,11 +498,11 @@ Kommt keine einvernehmliche Lösung zustande, so entscheiden bei folgenden Diffe
 
 ###### Art. 44 Aufhebung und Änderung anderer Erlasse
 
-<sup>1</sup> Die Verordnung vom 24. Oktober 2012[^14] über die Organisation des öffentlichen Beschaffungswesens der Bundesverwaltung wird aufgehoben.
+<sup>1</sup> Die Verordnung vom 24. Oktober 2012[^16] über die Organisation des öffentlichen Beschaffungswesens der Bundesverwaltung wird aufgehoben.
 
 <sup>2</sup> Die nachstehenden Erlasse werden wie folgt geändert:
 
-…[^15]
+…[^17]
 
 ###### Art. 45 Inkrafttreten
 
@@ -528,7 +528,7 @@ Anhang 1
 | Angebote evaluieren | Angebote evaluieren | Angebote evaluieren |  |
 | Evaluationsbericht verfassen | Evaluationsbericht verfassen | Evaluationsbericht verfassen |  |
 | Zuschlagserteilung (Art. 4 Abs. 2 Bst. c) |  |  |  |
-| Zuschlag öffentlich bekanntmachen | Zuschlag öffentlich bekanntmachen | Zuschlag öffentlich bekanntmachen[^16] | Zuschlag öffentlich bekanntmachen[^17] |
+| Zuschlag öffentlich bekanntmachen | Zuschlag öffentlich bekanntmachen | Zuschlag öffentlich bekanntmachen[^18] | Zuschlag öffentlich bekanntmachen[^19] |
 | Vertragsabschluss (Art. 4 Abs. 2 Bst. d) |  |  |  |
 
 Anhang 2
@@ -556,7 +556,7 @@ Anhang 2
 | Waren und Dienstleistungen sowie Personalverleih im Bereich der IKT, soweit im Folgenden nicht anders geregelt ist |  | x |  |  |
 | Waren, Dienstleistungen und Personalverleih im Bereich der IKT, die für Verteidigungs- und Sicherheitszwecke unerlässlich sind oder die im Zusammenhang mit der Beschaffung von Waffen, Munition, Kriegsmaterial stehen | x |  |  |  |
 | Waren und Dienstleistungen, deren primärer Verwendungszweck die Verschlüsselung von Zeichen und Daten (Kryptografie) oder die Entschlüsselung ohne Kenntnis des Schlüssels (Kryptoanalyse) ist | x |  |  |  |
-| Waren und Dienstleistungen, einschliesslich IKT, für Bestandteile der Nationalstrassen gemäss der Nationalstrassenverordnung vom 7. November 2007[^18] |  |  |  | x |
+| Waren und Dienstleistungen, einschliesslich IKT, für Bestandteile der Nationalstrassen gemäss der Nationalstrassenverordnung vom 7. November 2007[^20] |  |  |  | x |
 | Flugreisedienstleistungen, Einkäufe von Hotelleistungen, Hotelbuchungen und Hotelvermittlungen sowie Einkauf, Organisation, Buchung und Vermittlung von Mietwagenleistungen und Limousinenservices im Zusammenhang mit Geschäftsreisen des Bundes |  |  | x |  |
 | Die Zuständigkeit für die Beschaffung von Waren schliesst jeweils die Beschaffung von Betriebs-, Wartungs- und Reparaturleistungen mit ein. |  |  |  |  |
 
@@ -645,15 +645,17 @@ Legende:
 [^4]: SR 172.019
 [^5]: SR 172.010.1
 [^6]: SR 172.010.21
-[^7]: SR 172.019.1
-[^8]: SR 367.1
-[^9]: SR 812.21
-[^10]: SR 172.056.11
-[^11]: SR 441.1
+[^7]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Mai 2025 angepasst. Diese Anpassung wurde im ganzen Text vorgenommen.
+[^8]: Fassung gemäss Anhang 2 Ziff. II 5 der Digitalisierungsverordnung vom 2. April 2025, in Kraft seit 1. Mai 2025 (AS 2025 235).
+[^9]: SR 172.019.1
+[^10]: SR 367.1
+[^11]: SR 812.21
 [^12]: SR 172.056.11
-[^13]: SR 231.1
-[^14]: [AS 2012 5935; 2015 549, 4873; 2018 2429; 2020 691 Art. 31 Abs. 2 Ziff. 2, 5871 Anhang Ziff. 9]
-[^15]: Die Änderungen können unter AS 2024 224 konsultiert werden.
-[^16]: Bei Beschaffungen ab dem für das offene oder selektive Verfahren massgebenden Schwellenwert; gilt nicht für Zuschläge nach Art. 20 Abs. 3 BöB.
-[^17]: Bei Beschaffungen ab dem für das offene oder selektive Verfahren massgebenden Schwellenwert; gilt nicht für Zuschläge nach Anhang 5 Ziff. 1 Bst. c und d BöB.
-[^18]: SR 725.111
+[^13]: SR 441.1
+[^14]: SR 172.056.11
+[^15]: SR 231.1
+[^16]: [AS 2012 5935; 2015 549, 4873; 2018 2429; 2020 691 Art. 31 Abs. 2 Ziff. 2, 5871 Anhang Ziff. 9]
+[^17]: Die Änderungen können unter AS 2024 224 konsultiert werden.
+[^18]: Bei Beschaffungen ab dem für das offene oder selektive Verfahren massgebenden Schwellenwert; gilt nicht für Zuschläge nach Art. 20 Abs. 3 BöB.
+[^19]: Bei Beschaffungen ab dem für das offene oder selektive Verfahren massgebenden Schwellenwert; gilt nicht für Zuschläge nach Anhang 5 Ziff. 1 Bst. c und d BöB.
+[^20]: SR 725.111
