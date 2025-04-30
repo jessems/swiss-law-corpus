@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/352"
 title: "Ordonnance du 3 juin 2016 sur le contrôle des biens utilisables à des fins civiles et militaires, des biens militaires spécifiques et des biens stratégiques (Ordonnance sur le contrôle des biens, OCB)"
 short: "OCB"
 lang: "fr"
-version: "2025-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/352/20250201/fr/xml/fedlex-data-admin-ch-eli-cc-2016-352-20250201-fr-xml-2.xml"
+version: "2025-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/352/20250501/fr/xml/fedlex-data-admin-ch-eli-cc-2016-352-20250501-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur le contrôle des biens utilisables à des fins civiles et mili
 
 (Ordonnance sur le contrôle des biens, OCB)
 
-du 3 juin 2016 (État le 1<sup>er</sup> février 2025)
+du 3 juin 2016 (État le 1<sup>er</sup> mai 2025)
 
 Le Conseil fédéral suisse,
 
@@ -501,7 +501,7 @@ Les actes mentionnés ci-après sont modifiés comme suit:
 [^14]: Erratum du 23 août 2016, ne concerne que le texte italien (RO 2016 2969).
 [^15]: RS 311.0
 [^16]: [RO 1997 1704, 1999 2471, 2000 187 art. 21 ch. 11, 2002 349 ch. II, 2005 601 annexe 7 ch. 4 3537, 2007 1469 annexe 4 ch. 63, 2008 5525 annexe 4 ch. II 3, 2009 6937 annexe 4 ch. II 22, 2011 3981, 2012 1703 annexe 6 ch. II 1 1773 6781 app. 2 ch. 4, 2014 2507 4553, 2016 493]
-[^17]: Le contenu des présentes annexes est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2024/184 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
+[^17]: Le contenu des présentes annexes est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2025/229 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
 [^18]: RS 514.541
 [^19]: RS 941.41
 [^20]: Les mod. peuvent être consultées au RO 2016 2195.

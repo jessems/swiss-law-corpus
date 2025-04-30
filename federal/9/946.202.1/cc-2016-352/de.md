@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/352"
 title: "Verordnung vom 3. Juni 2016 über die Kontrolle zivil und militärisch verwendbarer Güter, besonderer militärischer Güter sowie strategischer Güter (Güterkontrollverordnung, GKV)"
 short: "GKV"
 lang: "de"
-version: "2025-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/352/20250201/de/xml/fedlex-data-admin-ch-eli-cc-2016-352-20250201-de-xml-2.xml"
+version: "2025-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/352/20250501/de/xml/fedlex-data-admin-ch-eli-cc-2016-352-20250501-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Kontrolle zivil und <br>militärisch verwendbarer Güter
 
 (Güterkontrollverordnung, GKV)
 
-vom 3. Juni 2016 (Stand am 1. Februar 2025)
+vom 3. Juni 2016 (Stand am 1. Mai 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -501,7 +501,7 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^14]: Die Berichtigung vom 23. Aug. 2016 betrifft nur den italienischen Text (AS 2016 2969).
 [^15]: SR 311.0
 [^16]: [AS 1997 1704; 1999 2471; 2000 187 Art. 21 Ziff. 11; 2002 349 Ziff. II; 2005 601 Anhang 7 Ziff. 4, 3537; 2007 1469 Anhang 4 Ziff. 63; 2008 5525 Anhang 4 Ziff. II 3; 2009 6937 Anhang 4 Ziff. II 22; 2011 3981; 2012 1703 Anhang 6 Ziff. II 1, 1773, 6781 Beilage 2 Ziff. 4; 2014 2507, 4553; 2016 493]
-[^17]: Der Inhalt dieser Anhänge wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2024/184 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
+[^17]: Der Inhalt dieser Anhänge wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2025/229> Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
 [^18]: SR 514.541
 [^19]: SR 941.41
 [^20]: Die Änderungen können unter AS 2016 2195 konsultiert werden.

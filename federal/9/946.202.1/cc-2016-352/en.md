@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/352"
 title: "Ordinance of 3 June 2016 on the Export, Import and Transit of Dual Use Goods, Specific Military Goods and Strategic Goods (Goods Control Ordinance, GCO)"
 short: "GCO"
 lang: "en"
-version: "2025-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/352/20250201/en/xml/fedlex-data-admin-ch-eli-cc-2016-352-20250201-en-xml.xml"
+version: "2025-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/352/20250501/en/xml/fedlex-data-admin-ch-eli-cc-2016-352-20250501-en-xml.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinance <br>on the Control of Dual Use Goods, <br>Specific Military Goods and 
 
 (Goods Control Ordinance, GCO)
 
-of 3 June 2016 (Status as of 1 February 2025)
+of 3 June 2016 (Status as of 1 May 2025)
 
 The Swiss Federal Council,
 
@@ -503,7 +503,7 @@ The legislation below is amended as follows:
 [^14]: The correction of 23 Aug. 2016 relates to the Italian text only (AS 2016 2969).
 [^15]: SR 311.0
 [^16]: [AS 1997 1704; 1999 2471; 2000 187 Art. 21 No 11; 2002 349 No II; 2005 601 Annex 7 No 4, 3537; 2007 1469 Annex 4 No 63; 2008 5525 Annex 4 No II 3; 2009 6937 Annex 4 No II 22; 2011 3981; 2012 1703 Annex 6 No II 1, 1773, 6781 Attachment 2 No 4; 2014 2507, 4553; 2016 493]
-[^17]: The content of these annexes is published in the AS and the SR by reference only. It may be obtained under: https://fedlex.data.admin.ch/eli/oc/2024/184 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis
+[^17]: The content of these annexes is published in the AS and the SR by reference only. It may be obtained under: https://fedlex.data.admin.ch/eli/oc/2025/229 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis
 [^18]: SR 514.541
 [^19]: SR 941.41
 [^20]: The amendments may be consulted under AS 2016 2195..
