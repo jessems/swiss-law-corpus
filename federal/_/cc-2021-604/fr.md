@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2021/604"
 title: "Ordonnance du 1er octobre 2021 sur la Commission de recours interne des EPF (OCREPF)"
 short: "OCREPF"
 lang: "fr"
-version: "2023-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/604/20230601/fr/xml/fedlex-data-admin-ch-eli-cc-2021-604-20230601-fr-xml-3.xml"
+version: "2025-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/604/20250501/fr/xml/fedlex-data-admin-ch-eli-cc-2021-604-20250501-fr-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance<br>sur la Commission de recours interne des EPF
 
 (OCREPF)
 
-du 1<sup>er</sup> octobre 2021 (Etat le 1<sup>er</sup> juin 2023)
+du 1<sup>er</sup> octobre 2021 (État le 1<sup>er</sup> mai 2025)
 
 Le Conseil fédéral suisse,
 
@@ -92,11 +92,11 @@ Les membres de la commission ne peuvent faire partie des services suivants ni de
 
 <sup>3</sup> Les forfaits visés à l’al. 2 couvrent l’ensemble des frais, sauf ceux soumis à remboursement.
 
-<sup>4</sup> Les autres membres touchent une indemnité journalière de 500 francs par séance, à laquelle s’ajoute un montant de 250 francs pour le temps consacré à l’étude des dossiers en vue de la séance. Si une procédure par voie de circulation est organisée en lieu et place d’une séance, les membres touchent uniquement une indemnité forfaitaire de 500 francs. Les membres de la commission qui sont employés dans le domaine des EPF ne touchent pas d’indemnité journalière.
+<sup>4</sup> Les autres membres touchent une indemnité journalière de 500 francs par séance, à laquelle s’ajoute un montant de 250 francs pour le temps consacré à l’étude des dossiers en vue de la séance. Si une procédure par voie de circulation est organisée en lieu et place d’une séance, ils touchent une rémunération forfaitaire de 500 francs. Les membres de la commission qui sont employés dans le domaine des EPF ne touchent pas de rémunération.[^4]
 
-<sup>5</sup> Les forfaits et les indemnités journalières sont soumis à toutes les cotisations sociales.
+<sup>5</sup> La rémunération est soumise à toutes les cotisations sociales.[^5]
 
-<sup>6</sup> Le montant des indemnités et des forfaits n’est pas adapté au renchérissement.
+<sup>6</sup> Son montant n’est pas adapté au renchérissement.[^6]
 
 <sup>7</sup> Le remboursement des frais est régi par les dispositions applicables du domaine des EPF.
 
@@ -106,7 +106,7 @@ Les membres de la commission ne peuvent faire partie des services suivants ni de
 
 <sup>1</sup> Les membres de la commission et le personnel du secrétariat sont tenus au secret de fonction.
 
-<sup>2</sup> La commission est l’autorité supérieure habilitée à délier du secret de fonction au sens de l’art. 320, ch. 2, du code pénal[^4].
+<sup>2</sup> La commission est l’autorité supérieure habilitée à délier du secret de fonction au sens de l’art. 320, ch. 2, du code pénal[^7].
 
 ###### Art. 9 Information et rapport d’activité
 
@@ -136,7 +136,7 @@ Les membres de la commission ne peuvent faire partie des services suivants ni de
 
 <sup>5</sup> Le directeur du secrétariat est compétent pour les autres décisions de l’employeur qui concernent les membres du secrétariat.
 
-<sup>6</sup> Les rapports de travail des membres du secrétariat sont régis par la loi du 24 mars 2000 sur le personnel de la Confédération[^5] et par l’ordonnance du 15 mars 2001 sur le personnel du domaine des EPF[^6].
+<sup>6</sup> Les rapports de travail des membres du secrétariat sont régis par la loi du 24 mars 2000 sur le personnel de la Confédération[^8] et par l’ordonnance du 15 mars 2001 sur le personnel du domaine des EPF[^9].
 
 <sup>7</sup> En cas de surcharge de travail momentanée, il est exceptionnellement possible de mandater des adjoints juridiques. Ces juristes n’ont pas de voix consultative et ne peuvent pas signer de décisions.
 
@@ -151,7 +151,7 @@ Le secrétariat exécute les tâches techniques et administratives liées à l�
 - c. établissement des décisions et des rapports, organisation des procédures de consultation et rédaction de toute autre correspondance;
 - d. suivi des dossiers et statistiques.
 
-<sup>2</sup> Les secrétaires juridiques procèdent aux échanges d’écritures au nom du président.
+<sup>2</sup> Au nom du président, les secrétaires juridiques perçoivent les avances de frais et procèdent aux échanges d’écritures.[^10]
 
 <sup>3</sup> Ils rédigent les propositions écrites à l’intention du président ainsi que les projets de décision.
 
@@ -159,7 +159,7 @@ Le secrétariat exécute les tâches techniques et administratives liées à l�
 
 ###### Art. 13 Récusation
 
-<sup>1</sup> Les personnes appelées à prendre une décision ou à la préparer sont soumises aux règles de récusation prévues à l’art. 10 de la loi fédérale du 20 décembre 1968 sur la procédure administrative (PA)[^7].
+<sup>1</sup> Les personnes appelées à prendre une décision ou à la préparer sont soumises aux règles de récusation prévues à l’art. 10 de la loi fédérale du 20 décembre 1968 sur la procédure administrative (PA)[^11].
 
 <sup>2</sup> Les personnes concernées par un motif de récusation sont tenues d’en informer le président en temps utile.
 
@@ -196,7 +196,7 @@ Il est notamment compétent pour édicter des décisions incidentes:
 
 <sup>1</sup> Le président examine les projets de décision et soumet aux membres une proposition écrite de liquidation du recours.
 
-<sup>2</sup> Le secrétariat envoie les documents de séance aux membres de la commission par voie postale ou par voie électronique au moins une semaine avant la date de la séance.
+<sup>2</sup> Le secrétariat envoie les documents de séance aux membres de la commission par voie postale ou par voie électronique. L’envoi est échelonné; les premiers documents de séance doivent parvenir aux membres au moins deux semaines avant la date de la séance.[^12]
 
 ###### Art. 18 Séances
 
@@ -232,13 +232,13 @@ Il est notamment compétent pour édicter des décisions incidentes:
 
 ###### Art. 22 Frais de procédure et dépens alloués à la partie adverse
 
-Les frais de procédure et les dépens sont fixés conformément aux art. 63 et 64 PA[^8] et à l’ordonnance du 10 septembre 1969 sur les frais et indemnités en procédure administrative[^9].
+Les frais de procédure et les dépens sont fixés conformément aux art. 63 et 64 PA[^13] et à l’ordonnance du 10 septembre 1969 sur les frais et indemnités en procédure administrative[^14].
 
 # Section 5 Dispositions finales
 
 ###### Art. 23 Abrogation d’un autre acte
 
-Le règlement de la Commission de recours interne des EPF du 18 septembre 2003[^10] est abrogé.
+Le règlement de la Commission de recours interne des EPF du 18 septembre 2003[^15] est abrogé.
 
 ###### Art. 24 Dispositions transitoires
 
@@ -255,10 +255,15 @@ Le règlement de la Commission de recours interne des EPF du 18 septembre 2003[^
 [^1]: RS 414.110
 [^2]: RS 172.010.1
 [^3]: RS 173.32
-[^4]: RS 311.0
-[^5]: RS 172.220.1
-[^6]: RS 172.220.113
-[^7]: RS 172.021
-[^8]: RS 172.021
-[^9]: RS 172.041.0
-[^10]: [RO 2003 5079; 2010 4537; 2011 3563]
+[^4]: Nouvelle teneur selon le ch. I de l’O du 21 mars 2025, en vigueur depuis le 1er mai 2025 (RO 2025 236).
+[^5]: Nouvelle teneur selon le ch. I de l’O du 21 mars 2025, en vigueur depuis le 1er mai 2025 (RO 2025 236).
+[^6]: Nouvelle teneur selon le ch. I de l’O du 21 mars 2025, en vigueur depuis le 1er mai 2025 (RO 2025 236).
+[^7]: RS 311.0
+[^8]: RS 172.220.1
+[^9]: RS 172.220.113
+[^10]: Nouvelle teneur selon le ch. I de l’O du 21 mars 2025, en vigueur depuis le 1er mai 2025 (RO 2025 236).
+[^11]: RS 172.021
+[^12]: Nouvelle teneur selon le ch. I de l’O du 21 mars 2025, en vigueur depuis le 1er mai 2025 (RO 2025 236).
+[^13]: RS 172.021
+[^14]: RS 172.041.0
+[^15]: [RO 2003 5079; 2010 4537; 2011 3563]
