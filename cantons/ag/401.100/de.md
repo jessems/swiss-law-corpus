@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "401.100"
 title: "Schulgesetz"
 lang: "de"
-version: "2024-07-01"
-source: "https://www.lexfind.ch/tolv/247298/de"
+version: "2025-05-01"
+source: "https://www.lexfind.ch/tolv/251962/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/45"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 401.100
 
 Schulgesetz
-Vom 17. März 1981 (Stand 1. Juli 2024)
+Vom 17. März 1981 (Stand 1. Mai 2025)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf die §§ 28–35 und 38bis der Kantonsverfassung,
@@ -1372,8 +1372,7 @@ Zuständigkeit
 2
 Der Grosse Rat kann Schulversuche anordnen und dafür den Rahmen festlegen. *
 3
-Er ist endgültig zuständig für Ausgabenbeschlüsse über die Errichtung, die Erweiterung und die Aufhebung der Mittelschulen in Aarau, Baden, Stein, Wettingen,
-Wohlen und Zofingen.
+Er ist endgültig zuständig für Ausgabenbeschlüsse über die Errichtung, die Erweiterung und die Aufhebung der Mittelschulen in Aarau, Baden, Lenzburg, Stein, Wettingen, Windisch, Wohlen und Zofingen. *
 4
 Er beschliesst über die Errichtung von Schulen, die vom Kanton gemeinsam mit
 anderen Trägern geführt werden. Er kann festlegen, dass von Studierenden dieser
@@ -1405,6 +1404,11 @@ AGS Bd. 1 S. 87
 Die zum Zeitpunkt des Inkrafttretens von § 22a bestehenden Bezirksschulen mit
 weniger als sechs Abteilungen dürfen längstens acht Jahre weitergeführt werden,
 müssen aber mindestens drei Abteilungen umfassen.
+§ 90e * Provisorien der Mittelschulen
+1
+Der Grosse Rat ist bis 31. Dezember 2035 endgültig zuständig für Ausgabenbeschlüsse über die Errichtung, die Erweiterung und die Aufhebung von Provisorien
+der Mittelschulen in den angrenzenden Gemeinden der Standorte gemäss § 89 Abs.
+3.
 § 91
 Inkrafttreten
 1
@@ -3173,6 +3177,8 @@ Beschluss
 19.09.2023
 19.09.2023
 19.09.2023
+10.09.2024
+10.09.2024
 
 Inkrafttreten
 01.01.2022
@@ -3220,6 +3226,8 @@ Inkrafttreten
 01.07.2024
 01.07.2024
 01.07.2024
+01.05.2025
+01.05.2025
 
 Element
 § 13a Abs. 2
@@ -3267,6 +3275,8 @@ Titel 7.1.
 § 7 Abs. 1
 § 8a
 § 89 Abs. 4
+§ 89 Abs. 3
+§ 90e
 
 Änderung
 geändert
@@ -3314,6 +3324,8 @@ geändert
 geändert
 eingefügt
 geändert
+geändert
+eingefügt
 
 AGS Fundstelle
 2021/12-03
@@ -3361,6 +3373,8 @@ AGS Fundstelle
 2024/04-01
 2024/04-01
 2024/04-01
+2025/01-01
+2025/01-01
 
 37
 
@@ -5091,6 +5105,7 @@ Titel 7.4.
 § 88 Abs. 1
 § 89 Abs. 1
 § 89 Abs. 2
+§ 89 Abs. 3
 § 89 Abs. 4
 § 89 Abs. 4
 § 90a
@@ -5100,6 +5115,7 @@ Titel 7.4.
 § 90c
 § 90c
 § 90d
+§ 90e
 § 91 Abs. 2
 § 91 Abs. 3
 § 91 Abs. 4
@@ -5138,6 +5154,7 @@ Beschluss
 13.09.2016
 08.11.2011
 08.11.2011
+10.09.2024
 09.03.1999
 19.09.2023
 01.03.2005
@@ -5147,6 +5164,7 @@ Beschluss
 08.11.2011
 10.12.2019
 08.11.2011
+10.09.2024
 08.11.2011
 08.11.2011
 08.11.2011
@@ -5185,6 +5203,7 @@ Inkrafttreten
 01.01.2017
 01.08.2013
 01.08.2013
+01.05.2025
 01.08.1999
 01.07.2024
 01.08.2005
@@ -5194,6 +5213,7 @@ Inkrafttreten
 01.08.2013
 01.01.2022
 01.08.2014
+01.05.2025
 01.08.2013
 01.08.2013
 01.08.2013
@@ -5234,12 +5254,14 @@ aufgehoben
 geändert
 geändert
 geändert
+geändert
 eingefügt
 aufgehoben
 eingefügt
 aufgehoben
 eingefügt
 aufgehoben
+eingefügt
 eingefügt
 aufgehoben
 aufgehoben
@@ -5279,6 +5301,7 @@ AGS Fundstelle
 2016/7-07
 2012/7-04
 2012/7-04
+2025/01-01
 1999 S. 119
 2024/04-01
 2005 S. 254
@@ -5288,6 +5311,7 @@ AGS Fundstelle
 2012/7-04
 2021/12-03
 2012/7-04
+2025/01-01
 2012/7-04
 2012/7-04
 2012/7-04
