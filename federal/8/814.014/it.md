@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/449"
 title: "Ordinanza del 3 giugno 2005 sugli emolumenti dell'Ufficio federale dell'ambiente (Ordinanza sugli emolumenti dell'UFAM, OE-UFAM)"
 short: "OE-UFAM"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/449/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2005-449-20220101-it-xml-7.xml"
+version: "2025-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/449/20250501/it/xml/fedlex-data-admin-ch-eli-cc-2005-449-20250501-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sugli emolumenti dell’Ufficio federale dell’ambiente
 
 (Ordinanza sugli emolumenti dell’UFAM; OE-UFAM)[^1]
 
-del 3 giugno 2005 (Stato 1° gennaio 2022)
+del 3 giugno 2005 (Stato 1° maggio 2025)
 
 Il Consiglio federale svizzero,
 
@@ -204,6 +204,7 @@ Allegato
 | – Esecuzione del controllo | secondo il dispendio |
 | – Decisione in caso di constatazione di violazioni | secondo il dispendio ma al massimo 2 000 |
 | 3. Revoca del riconoscimento | secondo il dispendio ma al massimo 2 000 |
+| 11. Atti amministrativi e controlli secondo l’ordinanza del 2 aprile 2025[^38] sull’immissione in commercio di combustibili e carburanti rinnovabili o a basso tenore di emissioni (OCoCr):elaborazione delle domande relative all’autorizzazione di combustibili o carburanti rinnovabili o a basso tenore di emissioni secondo l’articolo 4 OCoCr | secondo il <br>dispendio ma <br>al massimo 10 000 |
 
 [^1]: Nuovo testo giusta l’all. 2 n. 5 dell’O del 22 nov. 2006 sugli emolumenti dell’UFE, in vigore dal 1° gen. 2007 (RU 2006 4889).
 [^2]: RS 814.01
@@ -214,7 +215,7 @@ Allegato
 [^7]: Nuovo testo giusta l’all. 3 n. 1 dell’O del 12 mag. 2021 sul commercio di legno, in vigore dal 1° gen. 2022 (RU 2021 306).
 [^8]: Nuova espr. giusta l’all. 2 n. 5 dell’O del 22 nov. 2006 sugli emolumenti dell’UFE, in vigore dal 1° gen. 2007 (RU 2006 4889). Di detta mod. é tenuto conto in tutto il presente testo.
 [^9]: RS 172.041.1
-[^10]: Nuovo testo giusta il n. III dell’O dell’8 ott. 2014, in vigore dal 1° dic. 2014 (RU 2014 3293).
+[^10]: Nuovo testo giusta la cifra III dell’O dell’8 ott. 2014, in vigore dal 1° dic. 2014 (RU 2014 3293).
 [^11]: [RU 1996 272; 2000 548]
 [^12]: [RU 2001 2877]
 [^13]: Le mod. possono essere consultate alla RU 2005 2603.
@@ -225,9 +226,9 @@ Allegato
 [^18]: RS 814.011
 [^19]: RS 814.911
 [^20]: RS 814.912
-[^21]: [RU 2005 3035, 4097, 5211; 2006 4851; 2007 821 n. III, 1469 all. 4 n. 54, 1843, 4541, 6291; 2008 2155, 4377 all. 5 n. 11, 5271; 2009 401 all. n. 3, 2845; 2010 2101. RU 2010 2331 art. 84]. Vedi ora l’O del 12 mag. 2010 (RS 916.161).
+[^21]: [RU 2005 3035, 4097, 5211; 2006 4851; 2007 821 cifra III, 1469 all. 4 n. 54, 1843, 4541, 6291; 2008 2155, 4377 all. 5 n. 11, 5271; 2009 401 all. n. 3, 2845; 2010 2101. RU 2010 2331 art. 84]. Vedi ora l’O del 12 mag. 2010 (RS 916.161).
 [^22]: RS 916.171
-[^23]: [RU 1999 1780, 2748 all. 5 n. 6; 2001 3294 n. II 14; 2002 4065; 2003 4927; 2005 973, 2695 n. II 19, 5555; 2007 4477 n. IV 70; 2008 3655, 4377 all. 5 n. 14; 2009 2599; 2011 2405]. Vedi ora l’O del 26 ott. 2011 (RS 916.307).
+[^23]: [RU 1999 1780, 2748 all. 5 n. 6; 2001 3294 cifra II 14; 2002 4065; 2003 4927; 2005 973, 2695 cifra II 19, 5555; 2007 4477 cifra IV 70; 2008 3655, 4377 all. 5 n. 14; 2009 2599; 2011 2405]. Vedi ora l’O del 26 ott. 2011 (RS 916.307).
 [^24]: RS 916.401
 [^25]: RS 921.0
 [^26]: RS 923.0
@@ -242,3 +243,4 @@ Allegato
 [^35]: RS 721.100.1
 [^36]: RS 641.711
 [^37]: RS 814.021
+[^38]: RS 814.311.1
