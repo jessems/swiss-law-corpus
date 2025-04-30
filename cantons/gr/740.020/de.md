@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "740.020"
 title: "Regierungsrätliche Jagdverordnung"
 lang: "de"
-version: "2017-09-01"
-source: "https://www.lexfind.ch/tolv/245116/de"
+version: "2025-05-01"
+source: "https://www.lexfind.ch/tolv/251912/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8040"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 740.020
 
 Regierungsrätliche Jagdverordnung (RJV)
-Vom 27. März 2007 (Stand 1. September 2017)
+Vom 27. März 2007 (Stand 1. Mai 2025)
 
 Gestützt auf Art. 38 des kantonalen Jagdgesetzes vom 4. Juni 19891)
 von der Regierung erlassen am 27. März 2007
@@ -109,7 +109,7 @@ Art. 8
 Für den Jagdgebrauch bestimmte Waffen müssen einwandfrei funktionieren und
 gesichert beziehungsweise entspannt werden können. Vor deren Verwendung müssen sie kontrolliert und im Jagdpatentbüchlein der Jägerin oder des Jägers eingetragen werden.
 2
-Das Amt für Jagd und Fischerei ordnet alle zehn Jahre eine Nachkontrolle der Waffen an.
+…*
 Art. 9
 Aufbewahren von Jagdwaffen
 1
@@ -149,6 +149,7 @@ Jagdausübung im Kanton Graubünden erfolgt.
 3
 Die Regierung kann in den Jagdbetriebsvorschriften ausserordentliche Parkplätze
 bezeichnen und abweichende Regelungen über das Verwenden von Motorfahrzeugen erlassen.
+
 3
 
 740.020
@@ -242,8 +243,9 @@ Art. 21
 Verhalten nach dem Schuss
 1
 Nach dem Schuss sind Verhalten und Fluchtweg des Tieres genau zu beobachten.
-Liegt das Wild nicht im Feuer, ist der eigene Standort und der Anschussort des Wildes zu kennzeichnen. Am Schussort ist vorsichtig nach Schusszeichen zu suchen.
-Sind die Schusszeichen ungünstig für das Auffinden des Tieres, ist ein Schweisshund anzufordern.
+Liegt das Wild nicht im Feuer, ist der eigene Standort und der Anschussort des Wildes zu kennzeichnen. Am Schussort ist vorsichtig nach Pirschzeichen zu suchen.
+Sind die Pirschzeichen ungünstig für das Auffinden des Tieres, ist ein Schweisshund
+anzufordern. *
 
 2)
 
@@ -465,6 +467,8 @@ Beschluss
 15.08.2017
 15.08.2017
 15.08.2017
+08.04.2025
+08.04.2025
 
 10
 
@@ -499,6 +503,8 @@ Inkrafttreten
 01.09.2017
 01.09.2017
 01.09.2017
+01.05.2025
+01.05.2025
 
 Element
 Erlass
@@ -531,6 +537,8 @@ Art. 6 Abs. 2
 Art. 6a
 Art. 12 Abs. 1
 Art. 12a
+Art. 8 Abs. 2
+Art. 21 Abs. 1
 
 Änderung
 Erstfassung
@@ -563,6 +571,8 @@ aufgehoben
 eingefügt
 geändert
 aufgehoben
+aufgehoben
+geändert
 
 AGS Fundstelle
 2010, 4816
@@ -588,6 +598,8 @@ AGS Fundstelle
 2017-031
 2017-031
 2017-031
+2025-029
+2025-029
 
 740.020
 
@@ -610,6 +622,7 @@ Art. 5 Abs. 1
 Art. 6 Abs. 2
 Art. 6 Abs. 2
 Art. 6a
+Art. 8 Abs. 2
 Art. 12 Abs. 1
 Art. 12 Abs. 1
 Art. 12 Abs. 1
@@ -618,6 +631,7 @@ Art. 12a
 Art. 13 Abs. 1
 Art. 15 Abs. 1
 Art. 20a
+Art. 21 Abs. 1
 Art. 29 Abs. 3
 Art. 30 Abs. 1
 Art. 31 Abs. 1
@@ -642,6 +656,7 @@ Beschluss
 25.04.2017
 15.08.2017
 15.08.2017
+08.04.2025
 05.07.2011
 25.04.2017
 15.08.2017
@@ -650,6 +665,7 @@ Beschluss
 17.11.2009
 25.04.2017
 01.04.2014
+08.04.2025
 25.04.2017
 25.04.2017
 21.12.2010
@@ -674,6 +690,7 @@ Inkrafttreten
 15.06.2017
 01.09.2017
 01.09.2017
+01.05.2025
 01.08.2011
 15.06.2017
 01.09.2017
@@ -682,6 +699,7 @@ Inkrafttreten
 01.01.2010
 15.06.2017
 01.06.2014
+01.05.2025
 15.06.2017
 15.06.2017
 01.01.2011
@@ -706,6 +724,7 @@ geändert
 eingefügt
 aufgehoben
 eingefügt
+aufgehoben
 geändert
 geändert
 geändert
@@ -714,6 +733,7 @@ aufgehoben
 geändert
 geändert
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -734,11 +754,13 @@ AGS Fundstelle
 2017-015
 2017-031
 2017-031
+2025-029
 2017-015
 2017-031
 2017-015
 2017-031
 2017-015
+2025-029
 2017-015
 2017-015
 2010, 4816
