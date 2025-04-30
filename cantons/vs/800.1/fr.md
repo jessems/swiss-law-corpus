@@ -3,3322 +3,1698 @@ jurisdiction: "VS"
 number: "800.1"
 title: "Gesundheitsgesetz"
 lang: "fr"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/244213/fr"
+version: "2025-05-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/800.1/versions/3484/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19255"
-format: "pdf"
+format: "lexwork"
 ---
 
 800.1
 
-Loi
-sur la santé
+Loi<br>sur la santé
+
 (LS)
-du 12.03.2020 (état 01.01.2021)
+
+du 12.03.2020 (état 01.05.2025)
 
 Le Grand Conseil du canton du Valais
+
 vu les articles 19, 31 et 42 de la Constitution cantonale;
-vu la loi fédérale sur les stupéfiants du 3 octobre 1951 (LStup);
+
+vu la loi fédérale sur les stupéfiants et les substances psychotropes du 3 octobre 1951 (LStup);
+
 vu la loi fédérale sur l'assurance-maladie du 18 mars 1994 (LAMal);
-vu la loi fédérale sur la procréation médicalement assistée du 18 décembre
-1998 (LPMA);
-vu la loi fédérale sur les produits thérapeutiques du 15 décembre 2000
-(LPTh);
-vu la loi fédérale sur l'analyse génétique humaine du 8 octobre 2004
-(LAGH);
-vu la loi fédérale sur la protection contre le tabagisme passif du 3 octobre
-2008;
-vu la loi fédérale sur la transplantation d'organes, de tissus et de cellules du
-8 octobre 2004 (loi sur la transplantation);
-vu la loi fédérale sur les conditions et la procédure régissant la stérilisation
-de personnes du 17 décembre 2004 (loi sur la stérilisation);
-vu la loi fédérale sur les professions médicales du 23 juin 2006 (LPMéd);
-vu la loi fédérale relative à la recherche sur l'être humain du 30 septembre
-2011 (LRH);
-vu la loi fédérale sur les épidémies du 28 septembre 2012 (LEp);
-vu la loi fédérale sur le dossier électronique du patient du 19 juin 2015
-(LDEP);
-vu la loi fédérale sur l’enregistrement des maladies oncologiques du 18 mars
-2016 (LEMO);
-sur la proposition du Conseil d'Etat,
-ordonne:1)
-Dans la présente loi, toute désignation de personne, de statut ou de fonction vise indifféremment l’homme ou la femme.
-* Tableaux des modifications à la fin du document
-1)
-
-1
-
-800.1
-1 Principes généraux
-Art. 1
-
-Buts
-
-La présente loi a pour buts de contribuer à la promotion, à la sauvegarde et
-au rétablissement de la santé humaine, dans le respect de la dignité, de la liberté, de l'intégrité et de l'égalité des personnes, en prenant en considération leurs éventuels besoins spécifiques.
-1
-
-A cette fin, elle encourage la responsabilité individuelle et la solidarité collective. Elle contribue à la réduction des inégalités sociales de santé.
-2
-
-Art. 2
-
-Définitions
 
-La santé est un état de complet bien-être physique, psychique et social, et
-ne consiste pas seulement en une absence de maladie ou d'infirmité.
-1
+vu la loi fédérale sur la procréation médicalement assistée du 18 décembre 1998 (LPMA);
 
-La promotion de la santé est un processus qui donne les moyens à l’indivi du et à la collectivité d’agir favorablement sur les facteurs déterminants de la
-santé et qui encourage les modes de vie sains.
-2
+vu la loi fédérale sur les médicaments et les dispositifs médicaux du 15 décembre 2000 (LPTh);
 
-La prévention en santé publique vise à empêcher la survenue des maladies et des accidents, à diagnostiquer précocement les maladies avant l’apparition de symptômes, à retarder leur apparition, à arrêter leur progression
-ou à limiter leurs conséquences.
-3
-
-Les soins curatifs comprennent tout service fourni à une personne, à un
-groupe de personnes ou à la population dans le but de promouvoir, de protéger, d'évaluer, de surveiller, de maintenir, d'améliorer ou de rétablir la santé humaine.
-4
+vu la loi fédérale sur l'analyse génétique humaine du 15 juin 2018 (LAGH);
 
-On entend par soins palliatifs une approche qui favorise la qualité de vie
-des patients et des proches face aux problèmes associés à une maladie
-mettant en jeu le pronostic vital, au moyen de la prévention et du soulagement de toute souffrance, par l’identification des situations, l'évaluation rigoureuse et le traitement de la douleur et de tous les autres problèmes physiques, psychosociaux et spirituels.
-5
-
-Art. 3
+vu la loi fédérale sur la protection contre le tabagisme passif du 3 octobre 2008;
 
-Champ d’application
-
-La présente loi régit les activités de nature sanitaire des personnes phy siques et morales, de droit privé ou public.
-1
+vu la loi fédérale sur la transplantation d'organes, de tissus et de cellules du 8 octobre 2004;
 
-2
-
-Sont notamment définis par la présente loi:
+vu la loi fédérale sur les conditions et la procédure régissant la stérilisation de personnes du 17 décembre 2004;
 
-a)
-2
+vu la loi fédérale sur les professions médicales universitaires du 23 juin 2006 (LPMéd);
 
-l’organisation des autorités de la santé;
-
-800.1
-b)
-c)
-d)
-e)
-f)
-g)
-
-les droits et les devoirs des patients;
-les droits, les devoirs et la surveillance des professionnels soumis à la
-présente loi;
-les droits, les devoirs et la surveillance des institutions sanitaires;
-les mesures médicales spéciales et la recherche;
-la promotion de la santé et la prévention;
-les médicaments et dispositifs médicaux.
+vu la loi fédérale sur les professions de la santé du 30 septembre 2016 (LPSan);
 
-Art. 4
-1
+vu la loi fédérale relative à la recherche sur l'être humain du 30 septembre 2011 (LRH);
 
-Moyens
+vu la loi fédérale sur la lutte contre les maladies transmissibles de l’homme du 28 septembre 2012 (LEp);
 
-Les objectifs fixés à l'article 1 doivent être atteints à un coût acceptable.
+vu la loi fédérale sur le dossier électronique du patient du 19 juin 2015 (LDEP);
 
-Afin d'atteindre les buts de la présente loi, l'Etat collabore notamment avec
-les communes ainsi qu'avec d'autres institutions et organismes publics et
-privés.
-2
+vu la loi fédérale sur l’enregistrement des maladies oncologiques du 18 mars 2016 (LEMO);
 
-Les dépenses engendrées par la présente loi sont des dépenses ordinaires
-au sens de l'article 31 alinéa 3 chiffre 2 de la Constitution cantonale.
-3
+sur la proposition du Conseil d'Etat, \*
 
-Les prestations que l'Etat fournit en vertu de la présente loi, notamment la
-délivrance d'autorisations, les inspections et les contrôles, peuvent faire l'objet d'un émolument, dont le montant est fixé par le Conseil d'Etat.
-4
+ordonne:[^1]
 
-L' Etat doit veiller à disposer en suffisance de professionnels de la santé
-pour répondre aux besoins de la population, le cas échéant en collaboration
-avec le département en charge de la formation.
-5
+# 1 Principes généraux
 
-L’Etat peut financer des projets dans le but de garantir une prise en charge
-couvrant les besoins de la population, notamment en cas de pénurie de professionnels de la santé.
-6
+###### Art. 1 Buts
 
-Art. 5
+<sup>1</sup> La présente loi a pour buts de contribuer à la promotion, à la sauvegarde et au rétablissement de la santé humaine, dans le respect de la dignité, de la liberté, de l'intégrité et de l'égalité des personnes, en prenant en considération leurs éventuels besoins spécifiques.
 
-Couverture des besoins en soins: principes
+<sup>2</sup> A cette fin, elle encourage la responsabilité individuelle et la solidarité collective. Elle contribue à la réduction des inégalités sociales de santé.
 
-La couverture des besoins en soins hospitaliers et de longue durée, stationnaires et ambulatoires, est régie par la loi sur les établissements et institutions sanitaires, respectivement la loi sur les soins de longue durée.
-1
+###### Art. 2 Définitions
 
-En principe, la médecine de premier recours est assurée prioritairement
-par les fournisseurs privés. Les fournisseurs publics la dispensent de façon
-subsidiaire dans le cadre des mandats de prestations qui leur sont confiés.
-2
+<sup>1</sup> La santé est un état de complet bien-être physique, psychique et social, et ne consiste pas seulement en une absence de maladie ou d'infirmité.
 
-3
+<sup>2</sup> La promotion de la santé est un processus qui donne les moyens à l’individu et à la collectivité d’agir favorablement sur les facteurs déterminants de la santé et qui encourage les modes de vie sains.
 
-800.1
-Art. 6
+<sup>3</sup> La prévention en santé publique vise à empêcher la survenue des maladies et des accidents, à diagnostiquer précocement les maladies avant l’apparition de symptômes, à retarder leur apparition, à arrêter leur progression ou à limiter leurs conséquences.
 
-Projets pilotes
+<sup>4</sup> Les soins curatifs comprennent tout service fourni à une personne, à un groupe de personnes ou à la population dans le but de promouvoir, de protéger, d'évaluer, de surveiller, de maintenir, d'améliorer ou de rétablir la santé humaine.
 
-Le canton peut développer et financer des projets pilotes dans le domaine
-de la santé, notamment dans les domaines de la cybersanté ("eHealth"), des
-soins ambulatoires et de la télémédecine.
-1
+<sup>5</sup> On entend par soins palliatifs une approche qui favorise la qualité de vie des patients et des proches face aux problèmes associés à une maladie mettant en jeu le pronostic vital, au moyen de la prévention et du soulagement de toute souffrance, par l’identification des situations, l'évaluation rigoureuse et le traitement de la douleur et de tous les autres problèmes physiques, psychosociaux et spirituels.
 
-Le cas échéant, le Conseil d’Etat règle l’utilisation des données et les droits
-d’accès par voie d’ordonnance dans le respect de la législation cantonale et
-fédérale sur la protection des données personnelles. Le consentement du
-patient est garanti.
-2
+###### Art. 3 Champ d’application
 
-2 Organisation et autorités de la santé
-Art. 7
+<sup>1</sup> La présente loi régit les activités de nature sanitaire des personnes physiques et morales, de droit privé ou public.
 
-Conseil d'Etat
+<sup>2</sup> Sont notamment définis par la présente loi:
 
-Le Conseil d'Etat définit périodiquement, par la planification sanitaire, sa
-politique cantonale en matière de santé. Il peut définir des régions sanitaires
-en fonction des types de soins.
-1
+- a) l’organisation des autorités de la santé;
+- b) les droits et les devoirs des patients;
+- c) les droits, les devoirs et la surveillance des professionnels soumis à la présente loi;
+- d) les droits, les devoirs et la surveillance des institutions sanitaires;
+- e) les mesures médicales spéciales et la recherche;
+- f) la promotion de la santé et la prévention;
+- g) les médicaments et dispositifs médicaux.
 
-Lors de l'élaboration de sa politique sanitaire, il tient compte de l'offre des
-fournisseurs privés.
-2
+###### Art. 4 Moyens
 
-Le Conseil d'Etat prévoit annuellement, par voie budgétaire, les moyens
-nécessaires à l’exécution de la présente loi.
-3
+<sup>1</sup> Les objectifs fixés à l'article 1 doivent être atteints à un coût acceptable.
 
-Il peut déléguer des tâches d'exécution à des organismes et institutions publics ou privés, en précisant les tâches déléguées, les objectifs à atteindre et
-le mode de financement, par voie d’ordonnance.
-4
+<sup>2</sup> Afin d'atteindre les buts de la présente loi, l'Etat collabore notamment avec les communes ainsi qu'avec d'autres institutions et organismes publics et privés.
 
-Il pourvoit à l'exécution des conventions internationales, du droit fédéral,
-des concordats intercantonaux et du droit cantonal, sous réserve des compétences du Grand Conseil.
-5
+<sup>3</sup> Les dépenses engendrées par la présente loi sont des dépenses ordinaires au sens de l'article 31 alinéa 3 chiffre 2 de la Constitution cantonale.
 
-Il est notamment compétent pour l’application des dispositions fédérales
-sur la planification et sur la limitation des fournisseurs de prestations admis
-à pratiquer à charge de l’assurance maladie.
-6
+<sup>4</sup> Les prestations que l'Etat fournit en vertu de la présente loi, notamment la délivrance d'autorisations, les inspections et les contrôles, peuvent faire l'objet d'un émolument, dont le montant est fixé par le Conseil d'Etat.
 
-Il accompagne d'une évaluation tout projet législatif pouvant affecter la
-santé.
-7
+<sup>5</sup> L' Etat doit veiller à disposer en suffisance de professionnels de la santé pour répondre aux besoins de la population, le cas échéant en collaboration avec le département en charge de la formation.
 
-Le Conseil d'Etat établit un rapport annuel sur sa politique sanitaire à l'attention du Grand Conseil.
-8
+<sup>6</sup> L’Etat peut financer des projets dans le but de garantir une prise en charge couvrant les besoins de la population, notamment en cas de pénurie de professionnels de la santé.
 
-4
+###### Art. 5 Couverture des besoins en soins: principes
 
-800.1
-Art. 8
+<sup>1</sup> La couverture des besoins en soins hospitaliers et de longue durée, stationnaires et ambulatoires, est régie par la loi sur les établissements et institutions sanitaires, respectivement la loi sur les soins de longue durée.
 
-Département de la santé
+<sup>2</sup> En principe, la médecine de premier recours est assurée prioritairement par les fournisseurs privés. Les fournisseurs publics la dispensent de façon subsidiaire dans le cadre des mandats de prestations qui leur sont confiés.
 
-Le département désigné par le Conseil d'Etat (ci-après: département) coordonne et met en œuvre la politique sanitaire du canton.
-1
+<sup>3</sup> Le Conseil d'Etat favorise toutes les mesures qui permettent et facilitent la mise en place de projets partenariaux et de collaboration interprofessionnelle, tant au niveau régional que cantonal. Il publie ses travaux dans son rapport annuel. \*
 
-Il exerce ses attributions en collaboration avec les autres départements
-agissant dans le domaine de la santé et, au besoin, avec le concours des
-communes, des organisations professionnelles concernées et d'autres organismes et institutions publics ou privés.
-2
+###### Art. 6 Projets pilotes
 
-Il effectue le contrôle périodique des institutions sanitaires dans le cadre
-des moyens financiers et des ressources à sa disposition.
-3
+<sup>1</sup> Le canton peut développer et financer des projets pilotes dans le domaine de la santé, notamment dans les domaines de la cybersanté ("eHealth"), des soins ambulatoires et de la télémédecine.
 
-Il peut déléguer des tâches d'exécution à des organismes et institutions publics ou privés, en précisant les tâches déléguées, les objectifs à atteindre,
-la qualité des prestations et le mode de financement, compte tenu de la planification sanitaire cantonale.
-4
+<sup>2</sup> Le cas échéant, le Conseil d’Etat règle l’utilisation des données et les droits d’accès par voie d’ordonnance dans le respect de la législation cantonale et fédérale sur la protection des données personnelles. Le consentement du patient est garanti.
 
-Il fixe les modalités de financement des projets destinés à couvrir les besoins en soins de la population.
-5
+# 2 Organisation et autorités de la santé
 
-Au besoin, le département peut également s'adjoindre la collaboration d'experts extérieurs.
-6
+###### Art. 7 Conseil d'Etat
 
-Art. 9
+<sup>1</sup> Le Conseil d'Etat définit périodiquement, par la planification sanitaire, sa politique cantonale en matière de santé. Il peut définir des régions sanitaires en fonction des types de soins.
 
-Service de la santé publique
+<sup>2</sup> Lors de l'élaboration de sa politique sanitaire, il tient compte de l'offre des fournisseurs privés.
 
-Le Service de la santé publique exécute les tâches qui lui sont confiées par
-le département.
-1
+<sup>3</sup> Le Conseil d'Etat prévoit annuellement, par voie budgétaire, les moyens nécessaires à l’exécution de la présente loi.
 
-Art. 10
+<sup>4</sup> Il peut déléguer des tâches d'exécution à des organismes et institutions publics ou privés, en précisant les tâches déléguées, les objectifs à atteindre et le mode de financement, par voie d’ordonnance.
 
-Médecin cantonal
+<sup>5</sup> Il pourvoit à l'exécution des conventions internationales, du droit fédéral, des concordats intercantonaux et du droit cantonal, sous réserve des compétences du Grand Conseil.
 
-Le médecin cantonal est chargé de toutes les questions médicales concernant la santé publique et fait partie de la direction du Service de la santé publique. Il est autonome dans l’exécution de ses tâches. Il peut s'adjoindre
-des collaborateurs dans l'exécution de ses tâches, notamment des médecins scolaires et un médecin-dentiste conseil.
-1
+<sup>6</sup> Il est notamment compétent pour l’application des dispositions fédérales sur la planification et sur la limitation des fournisseurs de prestations admis à pratiquer à charge de l’assurance maladie.
 
-Le médecin cantonal peut s’adjoindre des médecins cantonaux remplaçants ou adjoints pour certaines tâches spécifiques telles les maladies transmissibles.
-2
+<sup>7</sup> Il accompagne d'une évaluation tout projet législatif pouvant affecter la santé.
 
-Il peut aussi s'adjoindre des médecins de district, qui l'assistent dans ses
-tâches de lutte contre les maladies transmissibles, dans ses tâches médicolégales ou dans toute autre question relative à la santé publique.
-3
+<sup>8</sup> Le Conseil d'Etat établit un rapport annuel sur sa politique sanitaire à l'attention du Grand Conseil.
 
-Il conseille les départements et les services de l'administration cantonale
-dans ces domaines.
-4
+###### Art. 8 Département de la santé
 
-5
+<sup>1</sup> Le département désigné par le Conseil d'Etat (ci-après: département) coordonne et met en œuvre la politique sanitaire du canton.
 
-800.1
-Les services de l’administration cantonale collaborent avec le médecin
-cantonal pour tous les aspects ayant un impact sur la santé, en particulier le
-chimiste cantonal, le vétérinaire cantonal, ainsi que le service en charge de
-la protection de l’environnement.
-5
+<sup>2</sup> Il exerce ses attributions en collaboration avec les autres départements agissant dans le domaine de la santé et, au besoin, avec le concours des communes, des organisations professionnelles concernées et d'autres organismes et institutions publics ou privés.
 
-Le médecin cantonal accomplit les autres tâches qui lui sont confiées par
-les législations fédérale et cantonale.
-6
+<sup>3</sup> Il effectue le contrôle périodique des institutions sanitaires dans le cadre des moyens financiers et des ressources à sa disposition.
 
-Art. 11
+<sup>4</sup> Il peut déléguer des tâches d'exécution à des organismes et institutions publics ou privés, en précisant les tâches déléguées, les objectifs à atteindre, la qualité des prestations et le mode de financement, compte tenu de la planification sanitaire cantonale.
 
-Pharmacien cantonal
+<sup>5</sup> Il fixe les modalités de financement des projets destinés à couvrir les besoins en soins de la population.
 
-Le pharmacien cantonal est chargé, dans le cadre du Service de la santé
-publique, des tâches que lui attribuent la présente loi, la législation cantonale et la législation fédérale, notamment le contrôle des produits thérapeutiques et des stupéfiants.
-1
+<sup>6</sup> Au besoin, le département peut également s'adjoindre la collaboration d'experts extérieurs.
 
-Il conseille les départements et les services de l'administration cantonale
-dans ces domaines.
-2
+###### Art. 9 Service de la santé publique
 
-Art. 12
+<sup>1</sup> Le Service de la santé publique exécute les tâches qui lui sont confiées par le département.
 
-Communes
+###### Art. 10 Médecin cantonal
 
-Les communes collaborent à l'exécution de la présente loi, notamment
-dans le domaine de la police sanitaire.
-1
+<sup>1</sup> Le médecin cantonal est chargé de toutes les questions médicales concernant la santé publique et fait partie de la direction du Service de la santé publique. Il est autonome dans l’exécution de ses tâches. Il peut s'adjoindre des collaborateurs dans l'exécution de ses tâches, notamment des médecins scolaires et un médecin-dentiste conseil.
 
-Elles veillent à une couverture adéquate des besoins de leur population en
-soins de base ambulatoires. Au besoin, elles prennent, en collaboration
-avec le canton et les autres communes de la région, des mesures incitatives
-visant à renforcer l'offre, dans le cadre de la politique sanitaire cantonale et
-sous réserve des compétences spécifiques du canton.
-2
+<sup>2</sup> Le médecin cantonal peut s’adjoindre des médecins cantonaux remplaçants ou adjoints pour certaines tâches spécifiques telles les maladies transmissibles.
 
-Elles peuvent proposer au Conseil d'Etat toutes mesures qui leur paraissent nécessaires dans le domaine de la santé.
-3
+<sup>3</sup> Il peut aussi s'adjoindre des médecins de district, qui l'assistent dans ses tâches de lutte contre les maladies transmissibles, dans ses tâches médico-légales ou dans toute autre question relative à la santé publique.
 
-Elles remplissent les tâches qui leur sont confiées par la législation fédérale et cantonale en matière de santé.
-4
+<sup>4</sup> Il conseille les départements et les services de l'administration cantonale dans ces domaines.
 
-Elles sont responsables de la salubrité publique sur leur territoire et ordonnent les mesures commandées par les circonstances lorsque celle-ci est
-menacée. Elles élaborent en la matière des dispositions soumises à l'approbation du Conseil d'Etat.
-5
+<sup>5</sup> Les services de l’administration cantonale collaborent avec le médecin cantonal pour tous les aspects ayant un impact sur la santé, en particulier le chimiste cantonal, le vétérinaire cantonal, ainsi que le service en charge de la protection de l’environnement.
 
-Art. 13
+<sup>6</sup> Le médecin cantonal accomplit les autres tâches qui lui sont confiées par les législations fédérale et cantonale.
 
-Conseil de santé et d’éthique
+###### Art. 11 Pharmacien cantonal
 
-Le Conseil d'Etat nomme un conseil de santé et d’éthique. Ce conseil est
-un organe consultatif en matière de politique et d'éthique de la santé.
-1
+<sup>1</sup> Le pharmacien cantonal est chargé, dans le cadre du Service de la santé publique, des tâches que lui attribuent la présente loi, la législation cantonale et la législation fédérale, notamment le contrôle des produits thérapeutiques et des stupéfiants.
 
-6
+<sup>2</sup> Il conseille les départements et les services de l'administration cantonale dans ces domaines.
 
-800.1
-Sur requête du Conseil d’Etat, le conseil de santé et d’éthique donne des
-avis et des préavis sur des projets législatifs et sur des questions en lien
-avec l’éthique de la santé.
-2
+###### Art. 11a \* Infirmier cantonal
 
-3
+<sup>1</sup> L’infirmier cantonal est chargé, dans le cadre du Service de la santé publique, de veiller à l'adéquation de la démographie, des responsabilités et des missions des professions de la santé au sens des législations fédérale et cantonale, pour répondre aux besoins de la population et du système sanitaire.
 
-Le conseil de santé et d’éthique peut lui-même présenter des propositions.
+<sup>2</sup> Il développe une vision stratégique cantonale des soins infirmiers et des professions de la santé et contribue à sa mise en œuvre.
 
-Le Conseil d'Etat définit la composition, le mode de fonctionnement et les
-tâches du conseil de santé et d’éthique.
-4
+<sup>3</sup> Il conseille les départements et les services de l’administration cantonale dans ces domaines.
 
-Art. 14
+<sup>4</sup> Il collabore avec le médecin cantonal dans l'exécution de ses tâches.
 
-Observatoire valaisan de la santé
+###### Art. 12 Communes
 
-L'observatoire valaisan de la santé est un établissement de droit public autonome. Les rapports de travail du personnel de l’observatoire valaisan de la
-santé sont régis par le droit privé.
-1
+<sup>1</sup> Les communes collaborent à l'exécution de la présente loi, notamment dans le domaine de la police sanitaire.
 
-L'observatoire valaisan de la santé est chargé de rassembler et d'analyser
-les données d'intérêt sanitaire. Il est notamment en charge des relevés statistiques fédéraux et cantonaux dans le domaine sanitaire.
-2
+<sup>2</sup> Elles veillent à une couverture adéquate des besoins de leur population en soins de base ambulatoires. Au besoin, elles prennent, en collaboration avec le canton et les autres communes de la région, des mesures incitatives visant à renforcer l'offre, dans le cadre de la politique sanitaire cantonale et sous réserve des compétences spécifiques du canton.
 
-Il rend disponibles les informations recueillies auprès des autorités, des
-professionnels et du public.
-3
+<sup>3</sup> Elles peuvent proposer au Conseil d'Etat toutes mesures qui leur paraissent nécessaires dans le domaine de la santé.
 
-Les dépenses retenues de l'observatoire valaisan de la santé sont prises
-en charge par le canton.
-4
+<sup>4</sup> Elles remplissent les tâches qui leur sont confiées par la législation fédérale et cantonale en matière de santé.
 
-Le Conseil d'Etat règle, pour le surplus, dans une ordonnance, la composition de l'observatoire, ses activités, son fonctionnement et son financement,
-ainsi que la coordination avec le département en charge de la statistique
-cantonale.
-5
+<sup>5</sup> Elles sont responsables de la salubrité publique sur leur territoire et ordonnent les mesures commandées par les circonstances lorsque celle-ci est menacée. Elles élaborent en la matière des dispositions soumises à l'approbation du Conseil d'Etat.
 
-Art. 15
+###### Art. 13 Conseil de santé et d’éthique
 
-Office de l’Ombudsman de la santé et des institutions sociales
+<sup>1</sup> Le Conseil d'Etat nomme un conseil de santé et d’éthique. Ce conseil est un organe consultatif en matière de politique et d'éthique de la santé.
 
-Le bureau de l’Ombudsman de la santé et des institutions sociales (ciaprès: le bureau) est chargé de recueillir des préoccupations, des plaintes
-ou des signalements de dysfonctionnements touchant au domaine de la
-santé ou à la prise en charge dans des institutions sociales émanant de
-toute personne physique, notamment de patients et d’employés. Le bureau
-est indépendant de l’administration.
-1
+<sup>2</sup> Sur requête du Conseil d’Etat, le conseil de santé et d’éthique donne des avis et des préavis sur des projets législatifs et sur des questions en lien avec l’éthique de la santé.
 
-Il donne des renseignements, informe sur les différentes procédures et propose cas échéant une médiation par les organes de médiation des associations professionnelles, des institutions sanitaires, du canton ou du bureau. Il
-peut faire des recommandations au département.
-2
+<sup>3</sup> Le conseil de santé et d’éthique peut lui-même présenter des propositions.
 
-7
+<sup>4</sup> Le Conseil d'Etat définit la composition, le mode de fonctionnement et les tâches du conseil de santé et d’éthique.
 
-800.1
-Lorsque les préoccupations, les plaintes et les signalements de dysfonctionnements lui sont communiqués de façon anonyme, le bureau les transmet, si les faits sont pertinents et suffisamment étayés, aux autorités qu’il
-juge compétentes.
-3
+###### Art. 14 Observatoire valaisan de la santé
 
-En particulier, le bureau peut être saisi par tout patient qui estime que les
-droits qui lui sont reconnus par la présente loi n'ont pas été respectés. Il propose une médiation si le cas s’y prête.
-4
+<sup>1</sup> L'observatoire valaisan de la santé est un établissement de droit public autonome. Les rapports de travail du personnel de l’observatoire valaisan de la santé sont régis par le droit privé.
 
-Les personnes actives au sein du bureau ne peuvent pas être appelées à
-témoigner ou à fournir des renseignements sur le contenu d’une procédure
-de médiation devant une autre autorité.
-5
+<sup>2</sup> L'observatoire valaisan de la santé est chargé de rassembler et d'analyser les données d'intérêt sanitaire. Il est notamment en charge des relevés statistiques fédéraux et cantonaux dans le domaine sanitaire.
 
-Les droits et obligations d’informer les autorités prévus par la législation
-cantonale et fédérale sont réservés.
-6
+<sup>3</sup> Il rend disponibles les informations recueillies auprès des autorités, des professionnels et du public.
 
-A la suite de la mise au concours du poste, le Conseil d'Etat nomme le responsable du bureau de l’Ombudsman de la santé et des institutions sociales
-(Ombudsman).
-7
+<sup>4</sup> Les dépenses retenues de l'observatoire valaisan de la santé sont prises en charge par le canton.
 
-Il précise par voie d'ordonnance les compétences du bureau et les règles
-de procédure.
-8
+<sup>5</sup> Le Conseil d'Etat règle, pour le surplus, dans une ordonnance, la composition de l'observatoire, ses activités, son fonctionnement et son financement, ainsi que la coordination avec le département en charge de la statistique cantonale.
 
-Art. 16
+###### Art. 15 Office de l’Ombudsman de la santé et des institutions sociales
 
-Organes consultatifs
+<sup>1</sup> Le bureau de l’Ombudsman de la santé et des institutions sociales (ci-après: le bureau) est chargé de recueillir des préoccupations, des plaintes ou des signalements de dysfonctionnements touchant au domaine de la santé ou à la prise en charge dans des institutions sociales émanant de toute personne physique, notamment de patients et d’employés. Le bureau est indépendant de l’administration.
 
-Le Conseil d'Etat nomme des commissions consultatives notamment en
-matière de promotion de la santé, de sécurité des patients et qualité des
-soins, d’évaluation des équipements médico-techniques lourds et de surveillance des professions de la santé. Les commissions intègrent un représentant des milieux concernés.
-1
+<sup>2</sup> Il donne des renseignements, informe sur les différentes procédures et propose cas échéant une médiation par les organes de médiation des associations professionnelles, des institutions sanitaires, du canton ou du bureau. Il peut faire des recommandations au département.
 
-Il peut nommer d'autres organes consultatifs pour l'étude de problèmes
-particuliers, les milieux concernés entendus.
-2
+<sup>3</sup> Lorsque les préoccupations, les plaintes et les signalements de dysfonctionnements lui sont communiqués de façon anonyme, le bureau les transmet, si les faits sont pertinents et suffisamment étayés, aux autorités qu’il juge compétentes.
 
-3 Patients
-3.1 Dispositions générales
-Art. 17
+<sup>4</sup> En particulier, le bureau peut être saisi par tout patient qui estime que les droits qui lui sont reconnus par la présente loi n'ont pas été respectés. Il propose une médiation si le cas s’y prête.
 
-Respect réciproque
+<sup>5</sup> Les personnes actives au sein du bureau ne peuvent pas être appelées à témoigner ou à fournir des renseignements sur le contenu d’une procédure de médiation devant une autre autorité.
 
-Les professionnels soumis à la présente loi veillent au respect de la dignité
-humaine et des droits individuels des patients.
-1
+<sup>6</sup> Les droits et obligations d’informer les autorités prévus par la législation cantonale et fédérale sont réservés.
 
-8
+<sup>7</sup> A la suite de la mise au concours du poste, le Conseil d'Etat nomme le responsable du bureau de l’Ombudsman de la santé et des institutions sociales (Ombudsman).
 
-800.1
-Le patient fait preuve d'égards envers les professionnels soumis à la présente loi et les autres patients.
-2
+<sup>8</sup> Il précise par voie d'ordonnance les compétences du bureau et les règles de procédure.
 
-Art. 18
+###### Art. 16 Organes consultatifs
 
-Droit aux soins
+<sup>1</sup> Le Conseil d'Etat nomme des commissions consultatives notamment en matière de promotion de la santé, de sécurité des patients et qualité des soins, d’évaluation des équipements médico-techniques lourds et de surveillance des professions de la santé. Les commissions intègrent un représentant des milieux concernés.
 
-Chacun a droit aux soins que son état de santé requiert, dans le respect de
-sa dignité et indépendamment de sa situation économique et sociale.
-1
+<sup>2</sup> Il peut nommer d'autres organes consultatifs pour l'étude de problèmes particuliers, les milieux concernés entendus.
 
-Art. 19
+# 3 Patients
 
-Accompagnement des patients en institution de santé
+## 3.1 Dispositions générales
 
-Toute personne séjournant dans une institution de santé a droit à une assistance et à des conseils pendant toute la durée de son séjour. Elle a droit
-en particulier au soutien de ses proches.
-1
+###### Art. 17 Respect réciproque
 
-A la demande du patient, des organismes indépendants à but non lucratif
-reconnus par le Conseil d’Etat peuvent contribuer à l'accompagnement des
-patients en institution qui tient à leur disposition une liste de ces organismes.
-2
+<sup>1</sup> Les professionnels soumis à la présente loi veillent au respect de la dignité humaine et des droits individuels des patients.
 
-Art. 20
+<sup>2</sup> Le patient fait preuve d'égards envers les professionnels soumis à la présente loi et les autres patients.
 
-Traitement approprié
+###### Art. 18 Droit aux soins
 
-Le professionnel de la santé agit conformément aux règles de l'art en
-s'abstenant de tout acte superflu ou inapproprié, même sur requête du patient ou d'un autre professionnel de la santé.
-1
+<sup>1</sup> Chacun a droit aux soins que son état de santé requiert, dans le respect de sa dignité et indépendamment de sa situation économique et sociale.
 
-A efficacité thérapeutique égale, le professionnel de la santé indique le traitement le plus économique.
-2
+###### Art. 19 Accompagnement des patients en institution de santé
 
-Il veille à assurer la coordination entre les acteurs de la santé impliqués
-dans la prise en charge.
-3
+<sup>1</sup> Toute personne séjournant dans une institution de santé a droit à une assistance et à des conseils pendant toute la durée de son séjour. Elle a droit en particulier au soutien de ses proches.
 
-Art. 21
+<sup>2</sup> A la demande du patient, des organismes indépendants à but non lucratif reconnus par le Conseil d’Etat peuvent contribuer à l'accompagnement des patients en institution qui tient à leur disposition une liste de ces organismes.
 
-Collaboration du patient
+###### Art. 20 Traitement approprié
 
-Le patient renseigne le professionnel de la santé de manière complète et
-véridique.
-1
+<sup>1</sup> Le professionnel de la santé agit conformément aux règles de l'art en s'abstenant de tout acte superflu ou inapproprié, même sur requête du patient ou d'un autre professionnel de la santé.
 
-Il s'efforce de contribuer au bon déroulement du traitement en suivant les
-prescriptions qu'il a acceptées.
-2
+<sup>2</sup> A efficacité thérapeutique égale, le professionnel de la santé indique le traitement le plus économique.
 
-3
+<sup>3</sup> Il veille à assurer la coordination entre les acteurs de la santé impliqués dans la prise en charge.
 
-Dans une institution sanitaire, le patient observe le règlement interne.
+###### Art. 21 Collaboration du patient
 
-9
+<sup>1</sup> Le patient renseigne le professionnel de la santé de manière complète et véridique.
 
-800.1
-Art. 22
+<sup>2</sup> Il s'efforce de contribuer au bon déroulement du traitement en suivant les prescriptions qu'il a acceptées.
 
-Libre choix du professionnel de la santé
+<sup>3</sup> Dans une institution sanitaire, le patient observe le règlement interne.
 
-Chacun a le droit de s'adresser au professionnel de la santé de son choix
-dans le cadre des dispositions légales fédérales et cantonales en vigueur,
-pour autant que ce dernier soit disponible et estime pouvoir lui prodiguer utilement ses soins.
-1
+###### Art. 22 Libre choix du professionnel de la santé
 
-Art. 23
+<sup>1</sup> Chacun a le droit de s'adresser au professionnel de la santé de son choix dans le cadre des dispositions légales fédérales et cantonales en vigueur, pour autant que ce dernier soit disponible et estime pouvoir lui prodiguer utilement ses soins.
 
-Accompagnement en fin de vie
+###### Art. 23 Accompagnement en fin de vie
 
-Les personnes en fin de vie ont droit aux soins, notamment palliatifs, au
-soulagement, à l'encadrement et au réconfort dont elles ont besoin, avec dignité et dans la mesure du possible dans leur cadre de vie habituel.
-1
+<sup>1</sup> Les personnes en fin de vie ont droit aux soins, notamment palliatifs, au soulagement, à l'encadrement et au réconfort dont elles ont besoin, avec dignité et dans la mesure du possible dans leur cadre de vie habituel.
 
-L'Etat garantit le développement et le soutien des soins palliatifs dans le
-canton, dans le cadre de la planification sanitaire.
-2
+<sup>2</sup> L'Etat garantit le développement et le soutien des soins palliatifs dans le canton, dans le cadre de la planification sanitaire.
 
-Art. 24
+###### Art. 24 Information et procédures
 
-Information et procédures
+<sup>1</sup> Le patient a le droit d’être informé sur ses droits par les professionnels soumis à la présente loi. Le canton édicte une brochure à cet effet.
 
-Le patient a le droit d’être informé sur ses droits par les professionnels soumis à la présente loi. Le canton édicte une brochure à cet effet.
-1
+<sup>2</sup> Le patient qui estime que ses droits n’ont pas été respectés peut:
 
-2
+- a) interpeler l’institution concernée ou le professionnel concerné;
+- b) s’adresser aux services de médiation des associations professionnelles ou des institutions sanitaires;
+- c) s’adresser au bureau de l’Ombudsman de la santé et des institutions sociales;
+- d) former une plainte auprès du département ou du Service de la santé publique;
+- e) ouvrir une procédure civile ou pénale auprès des autorités compétentes.
 
-Le patient qui estime que ses droits n’ont pas été respectés peut:
+## 3.2 Choix éclairé des soins
 
-a)
-b)
-c)
-d)
-e)
+###### Art. 25 Principe du consentement libre et éclairé
 
-interpeler l’institution concernée ou le professionnel concerné;
-s’adresser aux services de médiation des associations professionnelles ou des institutions sanitaires;
-s’adresser au bureau de l’Ombudsman de la santé et des institutions
-sociales;
-former une plainte auprès du département ou du Service de la santé
-publique;
-ouvrir une procédure civile ou pénale auprès des autorités compétentes.
+<sup>1</sup> Aucun soin ne peut être fourni sans le consentement libre et éclairé du patient capable de discernement, qu’il soit majeur ou mineur, sous réserve des exceptions prévues par la législation fédérale et cantonale.
 
-3.2 Choix éclairé des soins
-Art. 25
+<sup>2</sup> Le patient peut retirer son consentement en tout temps.
 
-Principe du consentement libre et éclairé
+###### Art. 26 Directives anticipées et représentant thérapeutique
 
-Aucun soin ne peut être fourni sans le consentement libre et éclairé du patient capable de discernement, qu’il soit majeur ou mineur, sous réserve des
-exceptions prévues par la législation fédérale et cantonale.
-1
+<sup>1</sup> Toute personne capable de discernement peut déterminer, dans des directives anticipées ou dans un mandat pour cause d'inaptitude, les traitements médicaux auxquels elle consent ou non au cas où elle deviendrait incapable de discernement.
 
-2
+<sup>2</sup> Elle peut également désigner une personne physique, en qualité de représentant thérapeutique, qui sera appelée à s'entretenir avec le médecin sur les soins à lui administrer et à décider en son nom au cas où elle deviendrait incapable de discernement. Elle peut donner des instructions à cette personne.
 
-10
+<sup>3</sup> Les dispositions du Code civil suisse sur les directives anticipées du patient s'appliquent pour le surplus.
 
-Le patient peut retirer son consentement en tout temps.
+###### Art. 27 Représentation dans le domaine médical de la personne incapable de discernement
 
-800.1
-Art. 26
+<sup>1</sup> Lorsqu'une personne incapable de discernement doit recevoir des soins médicaux sur lesquels elle ne s'est pas déterminée dans des directives anticipées, le professionnel de la santé établit le traitement avec la personne habilitée à la représenter dans le domaine médical.
 
-Directives anticipées et représentant thérapeutique
+<sup>2</sup> Les personnes habilitées à représenter la personne incapable de discernement dans le domaine médical sont celles désignées par le Code civil suisse, dont les dispositions en la matière s'appliquent pour le surplus.
 
-Toute personne capable de discernement peut déterminer, dans des directives anticipées ou dans un mandat pour cause d'inaptitude, les traitements
-médicaux auxquels elle consent ou non au cas où elle deviendrait incapable
-de discernement.
-1
+###### Art. 28 Cas d'urgence
 
-Elle peut également désigner une personne physique, en qualité de représentant thérapeutique, qui sera appelée à s'entretenir avec le médecin sur
-les soins à lui administrer et à décider en son nom au cas où elle deviendrait
-incapable de discernement. Elle peut donner des instructions à cette personne.
-2
+<sup>1</sup> En cas d'urgence, le professionnel de la santé administre les soins conformément à la volonté présumée et aux intérêts de la personne incapable de discernement.
 
-Les dispositions du Code civil suisse sur les directives anticipées du patient s'appliquent pour le surplus.
-3
+<sup>2</sup> Les dispositions du Code civil suisse s'appliquent pour le surplus.
 
-Art. 27
+###### Art. 29 Droit d'être informé
 
-Représentation dans le domaine médical de la personne incapable de discernement
+<sup>1</sup> Le patient a le droit d'être informé de façon simple, compréhensible et acceptable pour lui sur:
 
-Lorsqu'une personne incapable de discernement doit recevoir des soins
-médicaux sur lesquels elle ne s'est pas déterminée dans des directives anticipées, le professionnel de la santé établit le traitement avec la personne habilitée à la représenter dans le domaine médical.
-1
+- a) son état de santé, le diagnostic et le pronostic;
+- b) la nature, les modalités, le but, les risques et le coût des mesures prophylactiques, diagnostiques ou thérapeutiques envisagées;
+- c) les moyens d’exprimer sa volonté au cas où il deviendrait incapable de discernement, notamment par les directives anticipées et le représentant thérapeutique;
+- d) les moyens de conservation de la santé et de prévention des maladies.
 
-Les personnes habilitées à représenter la personne incapable de discernement dans le domaine médical sont celles désignées par le Code civil
-suisse, dont les dispositions en la matière s'appliquent pour le surplus.
-2
+<sup>2</sup> Il peut demander un résumé écrit de ces informations.
 
-Art. 28
+<sup>3</sup> Il peut solliciter un deuxième avis d’un professionnel de la santé.
 
-Cas d'urgence
+<sup>4</sup> Le professionnel de la santé avertit le patient lorsque la prise en charge financière des prestations par l'assurance maladie n'est pas garantie.
 
-En cas d'urgence, le professionnel de la santé administre les soins conformément à la volonté présumée et aux intérêts de la personne incapable de
-discernement.
-1
+<sup>5</sup> Lorsque le patient est incapable de discernement, le droit d'être informé est exercé par la personne habilitée à le représenter.
 
-2
+<sup>6</sup> Quand un professionnel de la santé intervient à titre d'expert, il informe la personne expertisée sur la nature et le but de sa mission, sur ses constatations ainsi que sur le tiers à qui il les transmet.
 
-Les dispositions du Code civil suisse s'appliquent pour le surplus.
+###### Art. 30 Mesures de contrainte: généralités
 
-Art. 29
+<sup>1</sup> Par principe, toute mesure de contrainte à l'égard des patients est interdite. Le droit pénal et civil, notamment en matière de mesures thérapeutiques et d'internement, ainsi que la réglementation en matière de placement à des fins d'assistance sont réservés, de même que la législation en matière de lutte contre les maladies transmissibles à l'homme.
 
-Droit d'être informé
+<sup>2</sup> A titre exceptionnel, et dans la mesure du possible, après en avoir discuté avec le patient, respectivement la personne habilitée à le représenter, le médecin responsable d'une institution sanitaire peut, après consultation de l'équipe soignante, imposer pour une durée limitée des mesures de contrainte strictement nécessaires à la prise en charge du patient si:
 
-Le patient a le droit d'être informé de façon simple, compréhensible et acceptable pour lui sur:
-1
+- a) d'autres mesures moins restrictives de la liberté personnelle ont échoué ou n'existent pas;
+- b) le comportement du patient présente un grave danger menaçant sa vie ou son intégrité corporelle ou celles d'un tiers.
 
-a)
-b)
+<sup>3</sup> Le médecin responsable d’une institution sanitaire peut déléguer cette prérogative à un autre professionnel de la santé compétent.
 
-son état de santé, le diagnostic et le pronostic;
-la nature, les modalités, le but, les risques et le coût des mesures prophylactiques, diagnostiques ou thérapeutiques envisagées;
+<sup>4</sup> Les mesures de contrainte qui ne constituent que des atteintes légères à la liberté personnelle et qui n’entravent pas la liberté de mouvement du patient peuvent être mises en place pour une durée prolongée et sans les modalités de surveillance renforcée prévues à l’article 31. Les dispositions relatives à la procédure de recours restent applicables.
 
-11
+<sup>5</sup> Le Conseil d’Etat précise les procédures applicables en matière de mesures de contrainte.
 
-800.1
-c)
+###### Art. 31 Mesures de contrainte: modalités et protection du patient
 
-d)
+<sup>1</sup> La surveillance du patient est renforcée pendant toute la durée de la mesure de contrainte, dont le maintien fait l’objet d’évaluations régulières et fréquentes impliquant un autre professionnel de la santé que celui qui a ordonné la mesure de contrainte.
 
-les moyens d’exprimer sa volonté au cas où il deviendrait incapable de
-discernement, notamment par les directives anticipées et le représentant thérapeutique;
-les moyens de conservation de la santé et de prévention des maladies.
+<sup>2</sup> Un protocole comprenant le but et le type de chaque mesure utilisée ainsi que le nom de la personne responsable et le résultat des évaluations est inséré dans le dossier du patient.
 
-2
+<sup>3</sup> Chaque mesure de contrainte fait l’objet d’une décision formelle, signée par le médecin responsable de l’institution de santé ou le professionnel de santé délégué et portant indication de la voie d’appel à l'Autorité de protection de l'enfant et de l'adulte.
 
-Il peut demander un résumé écrit de ces informations.
+<sup>4</sup> Le patient, la personne habilitée à le représenter ou un proche peut s'adresser à cette autorité pour demander l'interdiction ou la levée des mesures de contrainte.
 
-3
+<sup>5</sup> Les dispositions du Code civil suisse régissant la procédure en matière de mesures limitant la liberté de mouvement s'appliquent par analogie.
 
-Il peut solliciter un deuxième avis d’un professionnel de la santé.
+## 3.3 Protection des données du patient
 
-Le professionnel de la santé avertit le patient lorsque la prise en charge financière des prestations par l'assurance maladie n'est pas garantie.
-4
+###### Art. 32 Obligation de tenir un dossier du patient
 
-Lorsque le patient est incapable de discernement, le droit d'être informé est
-exercé par la personne habilitée à le représenter.
-5
+<sup>1</sup> Toute personne qui dispense des soins doit tenir un dossier pour chaque patient et l'en informer.
 
-Quand un professionnel de la santé intervient à titre d'expert, il informe la
-personne expertisée sur la nature et le but de sa mission, sur ses constatations ainsi que sur le tiers à qui il les transmet.
-6
+<sup>2</sup> Les éléments du dossier doivent être conservés aussi longtemps qu'ils présentent un intérêt pour la santé du patient ou de sa famille, mais au moins pendant 20 ans.
 
-Art. 30
+<sup>3</sup> Le dossier peut être tenu sous forme informatisée, pour autant que toute adjonction, suppression ou autre modification reste décelable et que l'on puisse identifier son auteur et sa date.
 
-Mesures de contrainte: généralités
+<sup>4</sup> Le Conseil d’Etat fixe, par voie d’ordonnance, les modalités de tenue du dossier et son contenu minimal. Il désigne les professions de la santé qui sont exemptées de cette obligation et à quelles conditions.
 
-Par principe, toute mesure de contrainte à l'égard des patients est interdite.
-Le droit pénal et civil, notamment en matière de mesures thérapeutiques et
-d'internement, ainsi que la réglementation en matière de placement à des
-fins d'assistance sont réservés, de même que la législation en matière de
-lutte contre les maladies transmissibles à l'homme.
-1
+###### Art. 33 Accès au dossier du patient
 
-A titre exceptionnel, et dans la mesure du possible, après en avoir discuté
-avec le patient, respectivement la personne habilitée à le représenter, le médecin responsable d'une institution sanitaire peut, après consultation de
-l'équipe soignante, imposer pour une durée limitée des mesures de
-contrainte strictement nécessaires à la prise en charge du patient si:
-2
+<sup>1</sup> Le patient a le droit de consulter son dossier et de s'en faire expliquer le contenu. Il peut se faire remettre en principe gratuitement les pièces de son dossier, en original ou en copie, les faire transmettre à un autre professionnel de la santé ou en interdire la transmission.
 
-a)
-b)
+<sup>2</sup> Ce droit ne s'étend pas aux notes rédigées par le professionnel de la santé exclusivement pour son usage personnel, ni aux données concernant des tiers et protégées par le secret professionnel.
 
-d'autres mesures moins restrictives de la liberté personnelle ont
-échoué ou n'existent pas;
-le comportement du patient présente un grave danger menaçant sa vie
-ou son intégrité corporelle ou celles d'un tiers.
+<sup>3</sup> Lorsque la consultation du dossier fait courir un risque concret du point de vue psychologique au patient, le professionnel de la santé peut exiger qu'elle se fasse en sa présence ou en la présence du médecin traitant du patient.
 
-Le médecin responsable d’une institution sanitaire peut déléguer cette prérogative à un autre professionnel de la santé compétent.
-3
+###### Art. 34 Information des proches d'un patient décédé
 
-Les mesures de contrainte qui ne constituent que des atteintes légères à la
-liberté personnelle et qui n’entravent pas la liberté de mouvement du patient
-peuvent être mises en place pour une durée prolongée et sans les modalités
-de surveillance renforcée prévues à l’article 31. Les dispositions relatives à
-la procédure de recours restent applicables.
-4
+<sup>1</sup> Pour autant qu’ils puissent justifier d’un intérêt digne de protection, les proches d’un patient décédé peuvent être informés sur les causes de son décès et sur le traitement qui l’a précédé, à moins que le défunt ne s’y soit expressément opposé. L’intérêt des proches ne doit pas se heurter à l’intérêt du défunt à la sauvegarde du secret médical, ni à l’intérêt prépondérant de tiers.
 
-12
+<sup>2</sup> A cet effet, l’autorité compétente prévue à l’article 38 désigne, sur proposition des proches, un médecin chargé de consulter les données médicales nécessaires à leur information et de les informer à ce sujet.
 
-800.1
-Le Conseil d’Etat précise les procédures applicables en matière de mesures de contrainte.
-5
+<sup>3</sup> Les médecins concernés doivent saisir l’autorité compétente chargée de statuer sur les demandes de levée du secret professionnel.
 
-Art. 31
+<sup>4</sup> Par proches, on entend les personnes visées au sens du Code civil suisse.
 
-Mesures de contrainte: modalités et protection du patient
+###### Art. 35 Sort des dossiers en cas de cessation d'activité
 
-La surveillance du patient est renforcée pendant toute la durée de la mesure de contrainte, dont le maintien fait l’objet d’évaluations régulières et fré quentes impliquant un autre professionnel de la santé que celui qui a ordonné la mesure de contrainte.
-1
+<sup>1</sup> Le professionnel de la santé qui cesse son activité en informe ses patients. Selon leurs instructions, il leur remet gratuitement leur dossier ou le transmet gratuitement au professionnel de la santé désigné par ceux-ci.
 
-Un protocole comprenant le but et le type de chaque mesure utilisée ainsi
-que le nom de la personne responsable et le résultat des évaluations est inséré dans le dossier du patient.
-2
+<sup>2</sup> En cas de décès du professionnel de la santé, ses dossiers sont placés sous la responsabilité du Service de la santé publique.
 
-Chaque mesure de contrainte fait l’objet d’une décision formelle, signée
-par le médecin responsable de l’institution de santé ou le professionnel de
-santé délégué et portant indication de la voie d’appel à l'Autorité de protection de l'enfant et de l'adulte.
-3
+<sup>3</sup> Le Service de la santé publique est chargé de transmettre les dossiers aux patients concernés dans la mesure du possible. En cas d’impossibilité, les dossiers sont détruits 10 ans après la dernière consultation du patient, sous réserve d’un autre délai prévu par une législation spécifique.
 
-Le patient, la personne habilitée à le représenter ou un proche peut
-s'adresser à cette autorité pour demander l'interdiction ou la levée des mesures de contrainte.
-4
+###### Art. 36 Secret professionnel
 
-Les dispositions du Code civil suisse régissant la procédure en matière de
-mesures limitant la liberté de mouvement s'appliquent par analogie.
-5
+<sup>1</sup> Tous les professionnels de la santé et leurs auxiliaires sont tenus au secret professionnel.
 
-3.3 Protection des données du patient
-Art. 32
+<sup>2</sup> Dans la mesure où les intérêts du patient le justifient et avec l'accord de celui-ci, un professionnel de la santé qui prend en charge un patient a le droit de prendre connaissance de son dossier auprès d'autres professionnels de la santé.
 
-Obligation de tenir un dossier du patient
+<sup>3</sup> Le traitement des données du patient est au surplus régi par la législation fédérale et cantonale sur la protection des données personnelles.
 
-Toute personne qui dispense des soins doit tenir un dossier pour chaque
-patient et l'en informer.
-1
+###### Art. 37 Principes de levée du secret professionnel
 
-Les éléments du dossier doivent être conservés aussi longtemps qu'ils présentent un intérêt pour la santé du patient ou de sa famille, mais au moins
-pendant 20 ans.
-2
+<sup>1</sup> Le professionnel de la santé peut être libéré du secret par le consentement de l'intéressé ou, à défaut, par l'autorisation écrite de l'autorité compétente prévue à l'article 38.
 
-Le dossier peut être tenu sous forme informatisée, pour autant que toute
-adjonction, suppression ou autre modification reste décelable et que l'on
-puisse identifier son auteur et sa date.
-3
+<sup>2</sup> Lorsque l'obtention du consentement des intéressés pose des difficultés disproportionnées, notamment lors d’expertises ordonnées par le Conseil d’Etat pour des raisons importantes de sécurité en santé publique portant sur la qualité ou sur la nature des soins dispensés par des institutions sanitaires à un nombre important de patients, les professionnels de la santé peuvent s’adresser directement à l’autorité compétente sans requérir l’avis du patient.
 
-Le Conseil d’Etat fixe, par voie d’ordonnance, les modalités de tenue du
-dossier et son contenu minimal. Il désigne les professions de la santé qui
-sont exemptées de cette obligation et à quelles conditions.
-4
+<sup>3</sup> Sont en outre réservées les dispositions légales statuant un état de nécessité, une obligation de renseigner ou de témoigner en justice.
 
-13
+###### Art. 38 Autorité compétente pour la levée du secret professionnel au sens du Code pénal suisse
 
-800.1
-Art. 33
+<sup>1</sup> L'autorité compétente au sens du Code pénal suisse, pour délier du secret professionnel les personnes qui y sont tenues en raison de leur activité, est le médecin cantonal ou son adjoint. Il est assisté d’un juriste.
 
-Accès au dossier du patient
+<sup>2</sup> Les décisions de l’autorité compétente peuvent faire l'objet d'un recours auprès du Conseil d'Etat.
 
-Le patient a le droit de consulter son dossier et de s'en faire expliquer le
-contenu. Il peut se faire remettre en principe gratuitement les pièces de son
-dossier, en original ou en copie, les faire transmettre à un autre professionnel de la santé ou en interdire la transmission.
-1
+###### Art. 39 Obligation de renseigner et droit d'aviser
 
-Ce droit ne s'étend pas aux notes rédigées par le professionnel de la santé
-exclusivement pour son usage personnel, ni aux données concernant des
-tiers et protégées par le secret professionnel.
-2
+<sup>1</sup> Les professionnels de la santé sont tenus d'aviser les autorités pénales et sanitaires s'ils constatent qu'une personne n'est pas décédée de mort naturelle, s'ils ont des motifs de le supposer ou lorsque l'identité du cadavre n'est pas connue.
 
-Lorsque la consultation du dossier fait courir un risque concret du point de
-vue psychologique au patient, le professionnel de la santé peut exiger
-qu'elle se fasse en sa présence ou en la présence du médecin traitant du
-patient.
-3
+<sup>2</sup> Ils peuvent, sans le consentement du patient et sans être déliés du secret professionnel par l’autorité compétente, aviser les autorités pénales des cas où ils considèrent qu'une infraction contre la vie, l'intégrité corporelle ou l'intégrité sexuelle a été commise. Demeurent réservées les législations spécifiques.
 
-Art. 34
+###### Art. 40 Levée du secret de fonction
 
-Information des proches d'un patient décédé
+<sup>1</sup> Lorsque le chef du Service de la santé publique ou le médecin cantonal constate une éventuelle infraction qui se poursuit d'office, il saisit immédiatement l'autorité de poursuite pénale compétente, sans devoir être délié du secret de fonction. Il en informe le Conseil d'Etat. En cas de doute, il requiert l’avis du département.
 
-Pour autant qu’ils puissent justifier d’un intérêt digne de protection, les
-proches d’un patient décédé peuvent être informés sur les causes de son
-décès et sur le traitement qui l’a précédé, à moins que le défunt ne s’y soit
-expressément opposé. L’intérêt des proches ne doit pas se heurter à l’intérêt
-du défunt à la sauvegarde du secret médical, ni à l’intérêt prépondérant de
-tiers.
-1
+## 3.4 Sécurité des patients et qualité des soins
 
-A cet effet, l’autorité compétente prévue à l’article 38 désigne, sur proposition des proches, un médecin chargé de consulter les données médicales
-nécessaires à leur information et de les informer à ce sujet.
-2
+###### Art. 41 Buts
 
-Les médecins concernés doivent saisir l’autorité compétente chargée de
-statuer sur les demandes de levée du secret professionnel.
-3
+<sup>1</sup> Les institutions sanitaires de même que les professionnels de la santé s'engagent activement pour assurer et développer la qualité des soins et pour promouvoir la sécurité des patients.
 
-4
+###### Art. 42 Standards de sécurité et de qualité
 
-Par proches, on entend les personnes visées au sens du Code civil suisse.
+<sup>1</sup> Les institutions sanitaires doivent respecter les standards de sécurité et de qualité qui sont scientifiquement reconnus aux niveaux national et international, notamment en ce qui concerne les qualifications des équipes médico-soignantes, les équipements, les pratiques cliniques, ainsi que le nombre de cas par institution et par professionnel de la santé et par année.
 
-Art. 35
+<sup>2</sup> Les institutions sanitaires ont l'obligation de faire transférer un patient dans une autre institution sanitaire en Suisse lorsqu'une prise en charge respectant les standards ne peut pas être assurée.
 
-Sort des dossiers en cas de cessation d'activité
+###### Art. 43 Commission consultative cantonale
 
-Le professionnel de la santé qui cesse son activité en informe ses patients.
-Selon leurs instructions, il leur remet gratuitement leur dossier ou le transmet gratuitement au professionnel de la santé désigné par ceux-ci.
-1
+<sup>1</sup> La commission consultative cantonale pour la sécurité des patients et la qualité des soins (CSPQS) est chargée de proposer au département des stratégies pour l’évaluation et le développement de la qualité́ et de l’efficacité́ du système de santé, en particulier en matière de structures, de processus et de résultats, en concertation avec les partenaires sanitaires.
 
-En cas de décès du professionnel de la santé, ses dossiers sont placés
-sous la responsabilité du Service de la santé publique.
-2
+<sup>2</sup> Le Conseil d'Etat nomme les membres de la CSPQS. Il précise, par voie d'ordonnance, la composition, les compétences et les tâches de la CSPQS.
 
-Le Service de la santé publique est chargé de transmettre les dossiers aux
-patients concernés dans la mesure du possible. En cas d’impossibilité, les
-dossiers sont détruits 10 ans après la dernière consultation du patient, sous
-réserve d’un autre délai prévu par une législation spécifique.
-3
+<sup>3</sup> La CSPQS rédige un rapport annuel à l'intention du département. Ce rapport est rendu public.
 
-14
+###### Art. 44 Rôle des institutions sanitaires et des professionnels de la santé
 
-800.1
-Art. 36
+<sup>1</sup> Les prestataires de soins sont responsables de la qualité des soins qu’ils fournissent et de la sécurité de leurs patients.
 
-Secret professionnel
+<sup>2</sup> Ils sont tenus de fournir les données demandées par la CSPQS, en lien avec leur système de qualité des soins, dans un cadre spécifiquement prédéterminé et concret, de façon proportionnée, en respectant la protection des données et en assurant la confidentialité.
 
-Tous les professionnels de la santé et leurs auxiliaires sont tenus au secret
-professionnel.
-1
+<sup>3</sup> Chaque institution sanitaire met en place un système de qualité des soins comprenant une procédure de déclaration obligatoire des incidents et de leur gestion.
 
-Dans la mesure où les intérêts du patient le justifient et avec l'accord de
-celui-ci, un professionnel de la santé qui prend en charge un patient a le
-droit de prendre connaissance de son dossier auprès d'autres professionnels de la santé.
-2
+<sup>4</sup> Chaque collaborateur d'une institution sanitaire est tenu de respecter la procédure de déclaration et de gestion des incidents. Son immunité disciplinaire est garantie en cas d’incident mineur.
 
-Le traitement des données du patient est au surplus régi par la législation
-fédérale et cantonale sur la protection des données personnelles.
-3
+<sup>5</sup> Les institutions sanitaires informent le public sur leur système qualité et indicateurs y relatifs.
 
-Art. 37
+# 4 Professionnels soumis à la présente loi
 
-Principes de levée du secret professionnel
+## 4.1 Dispositions générales
 
-Le professionnel de la santé peut être libéré du secret par le consentement
-de l'intéressé ou, à défaut, par l'autorisation écrite de l'autorité compétente
-prévue à l'article 38.
-1
+###### Art. 45 Professions soumises à la présente loi
 
-Lorsque l'obtention du consentement des intéressés pose des difficultés
-disproportionnées, notamment lors d’expertises ordonnées par le Conseil
-d’Etat pour des raisons importantes de sécurité en santé publique portant
-sur la qualité ou sur la nature des soins dispensés par des institutions sanitaires à un nombre important de patients, les professionnels de la santé
-peuvent s’adresser directement à l’autorité compétente sans requérir l’avis
-du patient.
-2
+<sup>1</sup> La présente loi s’applique respectivement:
 
-Sont en outre réservées les dispositions légales statuant un état de nécessité, une obligation de renseigner ou de témoigner en justice.
-3
+- a) aux professions médicales (médecins, dentistes, chiropraticiens, pharmaciens);
+- b) aux professions de la santé régies par le droit fédéral;
+- c) aux autres professions de la santé dont le Conseil d'Etat établit périodiquement la liste par voie d'ordonnance;
+- d) aux employés des institutions sanitaires qui fournissent des soins;
+- e) aux indépendants qui fournissent des soins et aux personnes exerçant de la médecine complémentaire ou des pratiques alternatives;
+- f) aux responsables et employés des institutions sanitaires et de structures ambulatoires qui ont un impact sur la prise en charge.
 
-Art. 38
+<sup>2</sup> Au sens de la présente loi, on entend par professions ou professionnels de la santé les professions ou professionnels relevant des lettres a, b, c et d de l’alinéa 1.
 
-Autorité compétente pour la levée du secret professionnel au
-sens du Code pénal suisse
+<sup>3</sup> Les dispositions de la présente loi concernant les droits et devoirs des patients ainsi que celles concernant les droits et devoirs des professionnels s'appliquent par analogie aux professionnels désignés aux lettres e et f de l’alinéa 1. Ces personnes sont en outre soumises aux dispositions concernant les mesures disciplinaires.
 
-L'autorité compétente au sens du Code pénal suisse, pour délier du secret
-professionnel les personnes qui y sont tenues en raison de leur activité, est
-le médecin cantonal ou son adjoint. Il est assisté d’un juriste.
-1
+<sup>4</sup> Une personne qui ne pratique pas une profession soumise à la présente loi doit s’abstenir de tout acte inapproprié, même sur requête du patient ou d’un professionnel de la santé.
 
-Les décisions de l’autorité compétente peuvent faire l'objet d'un recours
-auprès du Conseil d'Etat.
-2
+<sup>5</sup> En cas de doute sur l’état de santé du patient, elle a en outre l’obligation de l’en informer et de l’inciter à consulter un professionnel de la santé compétent en la matière.
 
-Art. 39
+###### Art. 46 Médecines complémentaires et pratiques alternatives
 
-Obligation de renseigner et droit d'aviser
+<sup>1</sup> Une personne qui ne pratique pas une profession médicale peut exercer uniquement des méthodes de médecines complémentaires et de pratiques alternatives:
 
-Les professionnels de la santé sont tenus d'aviser les autorités pénales et
-sanitaires s'ils constatent qu'une personne n'est pas décédée de mort naturelle, s'ils ont des motifs de le supposer ou lorsque l'identité du cadavre n'est
-pas connue.
-1
+- a) s'il n'y a pas de danger pour la santé des patients ou de la population;
+- b) s'il n'y a pas risque de confusion avec des soins qui relèvent spécifiquement d'une profession médicale ou d'une profession de la santé;
+- c) si elle dispose de la formation et de l’expérience nécessaires.
 
-15
+<sup>2</sup> Dans l’exercice des médecines complémentaires et des pratiques alternatives, elle n’a pas le droit:
 
-800.1
-Ils peuvent, sans le consentement du patient et sans être déliés du secret
-professionnel par l’autorité compétente, aviser les autorités pénales des cas
-où ils considèrent qu'une infraction contre la vie, l'intégrité corporelle ou l'intégrité sexuelle a été commise. Demeurent réservées les législations spécifiques.
-2
+- a) de traiter des personnes atteintes de maladies transmissibles au sens de la législation fédérale, lors de la phase contagieuse;
+- b) d’inciter un patient à interrompre ou de substituer le traitement institué par une personne exerçant une profession médicale;
+- c) de procéder à des actes réservés à des professions médicales ou d’opérer des prélèvements sur le corps humain, notamment les prises de sang et les injections;
+- d) de proposer à la vente, d’administrer ou de remettre des médicaments, ou de prescrire ceux dont la vente est soumise à ordonnance médicale;
+- e) d’utiliser des appareils de radiologie, le droit fédéral sur les dispositifs médicaux étant réservé;
+- f) d’utiliser des titres ou des qualifications pouvant prêter à confusion avec une profession médicale ou de la santé.
 
-Art. 40
+###### Art. 47 Conditions
 
-Levée du secret de fonction
+<sup>1</sup> Le Conseil d’Etat peut soumettre à conditions ou interdire des médecines complémentaires et des pratiques alternatives ou toute pratique présentant un danger pour la santé publique. Le cas échéant, le département peut édicter les directives y relatives.
 
-Lorsque le chef du Service de la santé publique ou le médecin cantonal
-constate une éventuelle infraction qui se poursuit d'office, il saisit immédiatement l'autorité de poursuite pénale compétente, sans devoir être délié du secret de fonction. Il en informe le Conseil d'Etat. En cas de doute, il requiert
-l’avis du département.
-1
+<sup>2</sup> Le département peut procéder aux contrôles nécessaires afin de s’assurer du respect des exigences de la présente loi.
 
-3.4 Sécurité des patients et qualité des soins
-Art. 41
+###### Art. 48 Devoir d'annonce
 
-Buts
+<sup>1</sup> Les ressortissants étrangers qui, en vertu de traités internationaux, ont le droit d’exercer à titre indépendant, sans autorisation, une profession médicale ou une autre profession de la santé en Suisse pendant 90 jours au plus par année civile doivent s’annoncer auprès de l'autorité fédérale compétente avant leur début d'activité. Ils doivent préciser la nature des activités qu’ils entendent exercer, ainsi que leur lieu de travail et les dates prévues, et fournir les attestations exigées par le droit fédéral. \*
 
-Les institutions sanitaires de même que les professionnels de la santé
-s'engagent activement pour assurer et développer la qualité des soins et
-pour promouvoir la sécurité des patients.
-1
+<sup>2</sup> Les titulaires d’une autorisation d’un autre canton suisse ont le droit d’exercer leur profession de la santé en Valais au sens de la présente loi pendant 90 jours au plus par année civile, aux conditions prévues par le droit fédéral. Ils doivent s’annoncer auprès du Service de la santé publique. Ils doivent préciser la nature des activités qu’ils entendent exercer, ainsi que leur lieu de travail et les dates prévues, et fournir un document de l’autorité ayant délivré l’autorisation attestant qu’ils ne font pas l’objet d’une procédure disciplinaire.
 
-Art. 42
+<sup>3</sup> Le Conseil d'Etat fixe, par voie d'ordonnance, les modalités du devoir d'annonce, en conformité avec le droit fédéral.
 
-Standards de sécurité et de qualité
+## 4.2 Autorisation de pratiquer
 
-Les institutions sanitaires doivent respecter les standards de sécurité et de
-qualité qui sont scientifiquement reconnus aux niveaux national et international, notamment en ce qui concerne les qualifications des équipes médicosoignantes, les équipements, les pratiques cliniques, ainsi que le nombre de
-cas par institution et par professionnel de la santé et par année.
-1
+###### Art. 49 Régime d'autorisation pour les professions médicales
 
-Les institutions sanitaires ont l'obligation de faire transférer un patient dans
-une autre institution sanitaire en Suisse lorsqu'une prise en charge respectant les standards ne peut pas être assurée.
-2
+<sup>1</sup> Toute personne qui entend pratiquer une activité relevant des professions médicales doit être au bénéfice d'une autorisation selon la législation cantonale.
 
-Art. 43
+<sup>2</sup> Les personnes qui pratiquent une activité relevant des professions médicales dans le cadre d’une institution sanitaire autorisée bénéficient d’un régime particulier.
 
-Commission consultative cantonale
+<sup>3</sup> Les catégories d’autorisations et l’autorité compétente pour chaque catégorie sont définies par voie d’ordonnance; le canton peut déléguer aux institutions sanitaires des compétences en matière d’autorisation pour les professions médicales; le département édicte les directives nécessaires.
 
-La commission consultative cantonale pour la sécurité des patients et la
-qualité des soins (CSPQS) est chargée de proposer au département des
-stratégies pour l’évaluation et le développement de la qualité́ et de l’efficacité́ du système de santé, en particulier en matière de structures, de processus et de résultats, en concertation avec les partenaires sanitaires.
-1
+<sup>4</sup> La pratique de la télémédecine à partir du territoire cantonal est soumise à autorisation.
 
-16
+###### Art. 50 Professions médicales: formation postgrade
 
-800.1
-Le Conseil d'Etat nomme les membres de la CSPQS. Il précise, par voie
-d'ordonnance, la composition, les compétences et les tâches de la CSPQS.
-2
+<sup>1</sup> Une personne qui pratique une profession médicale tout en poursuivant une formation postgrade doit être au bénéfice d’une autorisation. L’autorisation est limitée dans le temps en fonction de la durée de la formation requise pour la spécialisation choisie.
 
-La CSPQS rédige un rapport annuel à l'intention du département. Ce rapport est rendu public.
-3
+<sup>2</sup> Le professionnel en formation postgrade exerce sous la responsabilité et la surveillance directe d'un médecin, d'un médecin-dentiste, d'un pharmacien ou d'un chiropraticien autorisé à pratiquer.
 
-Art. 44
+<sup>3</sup> Le médecin, le médecin-dentiste, le pharmacien ou le chiropraticien qui désire engager un professionnel en formation postgrade au sens de l’alinéa 1 doit demander l'autorisation du département si le professionnel en formation postgrade n'est pas porteur du diplôme fédéral ou d'un diplôme jugé équivalent par le droit fédéral. Si le professionnel en formation postgrade est porteur d'un tel diplôme, l'employeur informe le département de cet engagement.
 
-Rôle des institutions sanitaires et des professionnels de la santé
+<sup>4</sup> Un médecin, un médecin-dentiste, un pharmacien ou un chiropraticien autorisé à pratiquer peut engager des professionnels en formation postgrade dans la mesure où il peut en assurer la surveillance sur place et la formation. Le département peut limiter ce nombre et définir des conditions spécifiques.
 
-Les prestataires de soins sont responsables de la qualité des soins qu’ils
-fournissent et de la sécurité de leurs patients.
-1
+<sup>5</sup> Pour des motifs de santé publique, notamment en cas de pénurie dans une région ou dans une spécialité, ou en raison de compétences spécifiques, le département peut autoriser des médecins titulaires d'un diplôme ou d'un titre postgrade délivré par un Etat avec lequel la Suisse n'a pas conclu de traité de reconnaissance réciproque à exercer leur profession à titre indépendant si leur diplôme ou leur titre postgrade est équivalent à un diplôme ou à un titre postgrade fédéral. Le département s’assure des qualifications du médecin et peut consulter les milieux intéressés.
 
-Ils sont tenus de fournir les données demandées par la CSPQS, en lien
-avec leur système de qualité des soins, dans un cadre spécifiquement prédéterminé et concret, de façon proportionnée, en respectant la protection
-des données et en assurant la confidentialité.
-2
+###### Art. 51 Régime d'autorisation pour les professions de la santé régies par le droit fédéral et pour les autres professions de la santé
 
-Chaque institution sanitaire met en place un système de qualité des soins
-comprenant une procédure de déclaration obligatoire des incidents et de
-leur gestion.
-3
+<sup>1</sup> Toute personne qui entend exercer, sous sa propre responsabilité professionnelle, une activité relevant d’une profession de la santé régie par le droit fédéral ou d’une autre profession de la santé doit être au bénéfice d'une autorisation délivrée par le Service de la santé publique.
 
-Chaque collaborateur d'une institution sanitaire est tenu de respecter la
-procédure de déclaration et de gestion des incidents. Son immunité disciplinaire est garantie en cas d’incident mineur.
-4
+<sup>2</sup> Le professionnel de la santé autorisé ou l'institution sanitaire autorisée qui engage un professionnel de la santé doit s’assurer que ce dernier remplit les conditions fixées dans la présente loi. Le Service de la santé publique peut, pour certaines professions, exiger la liste actualisée des professionnels employés.
 
-Les institutions sanitaires informent le public sur leur système qualité et indicateurs y relatifs.
-5
+###### Art. 52 Conditions d'octroi de l'autorisation pour les professions médicales
 
-4 Professionnels soumis à la présente loi
-4.1 Dispositions générales
-Art. 45
-1
+<sup>1</sup> L'autorisation de pratiquer une profession médicale est délivrée aux conditions fixées par la LPMéd. Demeurent réservées les conditions cantonales spécifiques pour les professionnels visés à l’article 48.
 
-Professions soumises à la présente loi
+###### Art. 53 Conditions d'octroi de l'autorisation pour les professions de la santé régies par le droit fédéral et pour les autres professions de la santé
 
-La présente loi s’applique respectivement:
+<sup>1</sup> L’autorisation de pratiquer une profession de la santé régie par le droit fédéral est délivrée aux conditions fixées par la législation fédérale.
 
-a)
-b)
-c)
-d)
-e)
+<sup>2</sup> L'autorisation de pratiquer sous sa propre responsabilité professionnelle une autre profession de la santé est délivrée si le requérant:
 
-aux professions médicales (médecins, dentistes, chiropraticiens, pharmaciens);
-aux professions de la santé régies par le droit fédéral;
-aux autres professions de la santé dont le Conseil d'Etat établit périodiquement la liste par voie d'ordonnance;
-aux employés des institutions sanitaires qui fournissent des soins;
-aux indépendants qui fournissent des soins et aux personnes exerçant
-de la médecine complémentaire ou des pratiques alternatives;
-17
+- a) possède le diplôme ou le titre correspondant requis;
+- b) possède l'expérience pratique nécessaire;
+- c) ne souffre pas dans sa santé psychique ou physique d'atteinte incompatible avec l'exercice de sa profession;
+- d) n'a pas fait l'objet de sanction administrative ou de condamnation pénale pour faute professionnelle grave ou répétée ou pour un comportement indigne de sa profession;
+- e) a l'exercice des droits civils;
+- f) dispose des connaissances nécessaires dans une langue officielle du canton.
 
-800.1
-f)
+<sup>3</sup> Quand la reconnaissance des diplômes et des titres étrangers ne relève pas d'une autorité fédérale, le Service de la santé publique statue conformément aux critères fixés à l'alinéa 2. \*
 
-aux responsables et employés des institutions sanitaires et de structures ambulatoires qui ont un impact sur la prise en charge.
+<sup>4</sup> Le Conseil d'Etat définit par voie d'ordonnance les conditions détaillées.
 
-Au sens de la présente loi, on entend par professions ou professionnels de
-la santé les professions ou professionnels relevant des lettres a, b, c et d de
-l’alinéa 1.
-2
+###### Art. 54 Contrôle des conditions de l’autorisation à partir de 70 ans
 
-Les dispositions de la présente loi concernant les droits et devoirs des patients ainsi que celles concernant les droits et devoirs des professionnels
-s'appliquent par analogie aux professionnels désignés aux lettres e et f de
-l’alinéa 1. Ces personnes sont en outre soumises aux dispositions concernant les mesures disciplinaires.
-3
+<sup>1</sup> Dès que son titulaire a 70 ans, les conditions de l'autorisation de pratiquer doivent être contrôlées tous les deux ans, sur présentation d'un certificat médical émanant d’un médecin conseil désigné par le département attestant que le requérant jouit d'une santé lui permettant de continuer d'exercer sa profession en toute sécurité pour les patients. Dès l’âge de 80 ans, le contrôle des conditions doit être annuel.
 
-Une personne qui ne pratique pas une profession soumise à la présente loi
-doit s’abstenir de tout acte inapproprié, même sur requête du patient ou d’un
-professionnel de la santé.
-4
+<sup>2</sup> Le département peut exiger qu'une expertise soit menée par un médecin-conseil désigné par le département afin d'évaluer l'aptitude physique ou psychique à l'exercice de la profession.
 
-En cas de doute sur l’état de santé du patient, elle a en outre l’obligation de
-l’en informer et de l’inciter à consulter un professionnel de la santé compétent en la matière.
-5
+<sup>3</sup> Demeurent réservées les dispositions particulières fixées par le département pour une activité résiduelle pour les proches.
 
-Art. 46
+###### Art. 55 Cessation d'activité
 
-Médecines complémentaires et pratiques alternatives
+<sup>1</sup> La cessation d'activité d’un professionnel de la santé autorisé sur le territoire valaisan doit être annoncée au Service de la santé publique.
 
-Une personne qui ne pratique pas une profession médicale peut exercer
-uniquement des méthodes de médecines complémentaires et de pratiques
-alternatives:
-1
+<sup>2</sup> La cessation d'activité sur le territoire valaisan entraîne la caducité de l’autorisation après 12 mois.
 
-a)
-b)
-c)
+<sup>3</sup> En cas de reprise de l’activité, la procédure d’autorisation peut être simplifiée.
 
-s'il n'y a pas de danger pour la santé des patients ou de la population;
-s'il n'y a pas risque de confusion avec des soins qui relèvent spécifiquement d'une profession médicale ou d'une profession de la santé;
-si elle dispose de la formation et de l’expérience nécessaires.
+<sup>4</sup> Demeurent réservées les dispositions particulières fixées par le département pour une activité résiduelle pour les proches.
 
-Dans l’exercice des médecines complémentaires et des pratiques alternatives, elle n’a pas le droit:
-2
+###### Art. 56 Retrait ou limitation de l'autorisation
 
-a)
-b)
-c)
+<sup>1</sup> Lorsque les conditions de son octroi ne sont plus réalisées, l’autorisation est limitée ou retirée.
 
-d)
+<sup>2</sup> Si le professionnel n’exerce pas sur le territoire cantonal dans un délai de 12 mois après la délivrance de l’autorisation, celle-ci devient caduque.
 
-18
+<sup>3</sup> Sont réservées les dispositions de la présente loi prévoyant le retrait ou la limitation de l'autorisation à titre de sanction.
 
-de traiter des personnes atteintes de maladies transmissibles au sens
-de la législation fédérale, lors de la phase contagieuse;
-d’inciter un patient à interrompre ou de substituer le traitement institué
-par une personne exerçant une profession médicale;
-de procéder à des actes réservés à des professions médicales ou
-d’opérer des prélèvements sur le corps humain, notamment les prises
-de sang et les injections;
-de proposer à la vente, d’administrer ou de remettre des médicaments,
-ou de prescrire ceux dont la vente est soumise à ordonnance médicale;
+<sup>4</sup> Le département est compétent pour prononcer d'éventuelles mesures provisionnelles.
 
-800.1
-e)
-f)
+<sup>5</sup> Le département peut requérir le préavis de la commission consultative de surveillance des professions de la santé prévue à l’article 68.
 
-d’utiliser des appareils de radiologie, le droit fédéral sur les dispositifs
-médicaux étant réservé;
-d’utiliser des titres ou des qualifications pouvant prêter à confusion
-avec une profession médicale ou de la santé.
+###### Art. 57 Devoir d’annonce et registre des autorisations
 
-Art. 47
+<sup>1</sup> Les titulaires d’une autorisation de pratique ou de toute autre autorisation prévue par la loi ou l’ordonnance sont tenus d’informer par écrit le Service de la santé publique de tout fait pouvant entraîner une modification de leur autorisation, notamment les changements d'état civil, d'adresse, de taux d’activité ou de l’état de santé pouvant affecter la pratique professionnelle.
 
-Conditions
+<sup>2</sup> Le Service de la santé publique tient un registre des professions nécessitant une autorisation dans lequel toutes les autorisations délivrées ainsi que les décisions de limitation ou de retrait sont inscrites.
 
-Le Conseil d’Etat peut soumettre à conditions ou interdire des médecines
-complémentaires et des pratiques alternatives ou toute pratique présentant
-un danger pour la santé publique. Le cas échéant, le département peut édicter les directives y relatives.
-1
+<sup>3</sup> Le Service de la santé publique peut exiger les informations en lien avec leur activité ainsi que les documents qu’il juge utiles à la bonne tenue de ses dossiers et à la gestion des professionnels autorisés.
 
-Le département peut procéder aux contrôles nécessaires afin de s’assurer
-du respect des exigences de la présente loi.
-2
+<sup>4</sup> La communication des données publiques a lieu conformément à la législation fédérale relative aux professions médicales, par analogie pour toutes les autres professions nécessitant une autorisation.
 
-Art. 48
+## 4.2a Limitation de l’admission à pratiquer à la charge de l’assurance obligatoire des soins pour la profession de médecin \*
 
-Devoir d'annonce
+###### Art. 57a \* Champ d’application
 
-Les ressortissants étrangers qui, en vertu de traités internationaux, ont le
-droit d’exercer à titre indépendant, sans autorisation, une profession médicale ou une autre profession de la santé en Suisse pendant 90 jours au plus
-par année civile doivent s’annoncer auprès du Service de la santé publique
-avant leur début d'activité. Ils doivent préciser la nature des activités qu’ils
-entendent exercer, ainsi que leur lieu de travail et les dates prévues, et fournir les attestations exigées par le droit fédéral.
-1
+<sup>1</sup> La présente section définit les principes applicables, les compétences du Conseil d’Etat et la procédure applicable en matière de limitation des admissions des médecins soumis au régime général de la limitation à pratiquer à charge de l’assurance obligatoire des soins au sens de l’article 55a de la loi fédérale sur l’assurance-maladie (LAMal) et de l’ordonnance fédérale sur la fixation de nombres maximaux de médecins qui fournissent des prestations ambulatoires.
 
-Les titulaires d’une autorisation d’un autre canton suisse ont le droit d’exercer leur profession de la santé en Valais au sens de la présente loi pendant
-90 jours au plus par année civile, aux conditions prévues par le droit fédéral.
-Ils doivent s’annoncer auprès du Service de la santé publique. Ils doivent
-préciser la nature des activités qu’ils entendent exercer, ainsi que leur lieu
-de travail et les dates prévues, et fournir un document de l’autorité ayant délivré l’autorisation attestant qu’ils ne font pas l’objet d’une procédure disciplinaire.
-2
+###### Art. 57b \* Objectifs
 
-Le Conseil d'Etat fixe, par voie d'ordonnance, les modalités du devoir d'annonce, en conformité avec le droit fédéral.
-3
+<sup>1</sup> La fixation de nombres maximaux a pour objectifs de garantir une offre médicale adéquate correspondant aux besoins de la population.
 
-19
+<sup>2</sup> Dans son rapport annuel de politique sanitaire, le Conseil d'Etat compare le taux de couverture par spécialité médicale à la moyenne nationale. Il formule dans le rapport les mesures prévues pour couvrir les besoins.
 
-800.1
-4.2 Autorisation de pratiquer
-Art. 49
+###### Art. 57c \* Médecins concernés par la limitation
 
-Régime d'autorisation pour les professions médicales
+<sup>1</sup> Les médecins concernés par la limitation de l’admission sont ceux qui sont au bénéfice d’un titre postgrade ou jugé équivalent au sens de la LAMal et qui fournissent des prestations ambulatoires à la charge de l’assurance obligatoire des soins, y compris dans le domaine ambulatoire hospitalier.
 
-Toute personne qui entend pratiquer une activité relevant des professions
-médicales doit être au bénéfice d'une autorisation selon la législation cantonale.
-1
+###### Art. 57d \* Domaines de spécialité visés par la limitation de l’admission
 
-Les personnes qui pratiquent une activité relevant des professions médicales dans le cadre d’une institution sanitaire autorisée bénéficient d’un régime particulier.
-2
+<sup>1</sup> Le Conseil d’Etat fixe dans une ordonnance les domaines de spécialité soumis à la limitation et les nombres maximaux de médecins des domaines de spécialité soumis à la limitation et admis à fournir des soins ambulatoires à la charge de l’assurance obligatoire des soins, selon les critères et les principes méthodologiques définis dans l’ordonnance fédérale sur la fixation de nombres maximaux de médecins qui fournissent des prestations ambulatoires.
 
-Les catégories d’autorisations et l’autorité compétente pour chaque catégorie sont définies par voie d’ordonnance; le canton peut déléguer aux institutions sanitaires des compétences en matière d’autorisation pour les professions médicales; le département édicte les directives nécessaires.
-3
+<sup>2</sup> Lorsqu’il fixe les nombres maximaux de médecins, le Conseil d’Etat prévoit des facteurs de pondération afin de tenir compte de circonstances qui ne sont pas prises en considération dans le calcul du taux de couverture.
 
-La pratique de la télémédecine à partir du territoire cantonal est soumise à
-autorisation.
-4
+<sup>3</sup> Dans des cas particuliers, le département peut déroger à la limitation pour des raisons de santé publique ou d’équilibre régional.
 
-Art. 50
+<sup>4</sup> Le département procède à une évaluation périodique de la démographie médicale, des facteurs de pondération et des limitations.
 
-Professions médicales: formation postgrade
+###### Art. 57e \* Caducité de l’admission
 
-Une personne qui pratique une profession médicale tout en poursuivant
-une formation postgrade doit être au bénéfice d’une autorisation. L’autorisation est limitée dans le temps en fonction de la durée de la formation requise
-pour la spécialisation choisie.
-1
+<sup>1</sup> L'admission à pratiquer à la charge de l’assurance obligatoire des soins est caduque lorsque le médecin n'en fait pas usage dans un délai de 12 mois après sa délivrance. Est notamment considéré comme ayant fait usage de son admission le médecin qui a obtenu un numéro de registre de code-créancier (numéro RCC) auprès de l’organisme compétent.
 
-Le professionnel en formation postgrade exerce sous la responsabilité et la
-surveillance directe d'un médecin, d'un médecin-dentiste, d'un pharmacien
-ou d'un chiropraticien autorisé à pratiquer.
-2
+<sup>2</sup> Si, dans des cas particuliers, le délai ne peut pas être respecté pour de justes motifs, notamment en raison de maladie, de maternité ou de formation postgraduée, le département peut, sur demande écrite et motivée, prolonger ce délai.
 
-Le médecin, le médecin-dentiste, le pharmacien ou le chiropraticien qui désire engager un professionnel en formation postgrade au sens de l’alinéa 1
-doit demander l'autorisation du département si le professionnel en formation
-postgrade n'est pas porteur du diplôme fédéral ou d'un diplôme jugé équivalent par le droit fédéral. Si le professionnel en formation postgrade est porteur d'un tel diplôme, l'employeur informe le département de cet engagement.
-3
+<sup>3</sup> L'admission est caduque au moment de la cessation d'activité dans le canton.
 
-Un médecin, un médecin-dentiste, un pharmacien ou un chiropraticien autorisé à pratiquer peut engager des professionnels en formation postgrade
-dans la mesure où il peut en assurer la surveillance sur place et la formation. Le département peut limiter ce nombre et définir des conditions spécifiques.
-4
+###### Art. 57f \* Commission consultative de planification de l’offre médicale ambulatoire
 
-20
+<sup>1</sup> Une commission cantonale de planification de l’offre médicale apporte ses recommandations au département sur l’évolution des besoins en offre médicale, ainsi que sur l’impact des mesures en cours visant à l’adapter.
 
-800.1
-Pour des motifs de santé publique, notamment en cas de pénurie dans une
-région ou dans une spécialité, ou en raison de compétences spécifiques, le
-département peut autoriser des médecins titulaires d'un diplôme ou d'un titre
-postgrade délivré par un Etat avec lequel la Suisse n'a pas conclu de traité
-de reconnaissance réciproque à exercer leur profession à titre indépendant
-si leur diplôme ou leur titre postgrade est équivalent à un diplôme ou à un
-titre postgrade fédéral. Le département s’assure des qualifications du médecin et peut consulter les milieux intéressés.
-5
+<sup>2</sup> Le Conseil d’Etat détermine dans une ordonnance le mode de fonctionnement, la composition et les tâches de la commission consultative, qui doit réunir périodiquement les membres représentant les milieux concernés.
 
-Art. 51
+<sup>3</sup> La commission consultative, sous la présidence du médecin cantonal, analyse et propose toute mesure utile pour éviter une couverture médicale régionale et cantonale insuffisante ou excédentaire ou y remédier.
 
-Régime d'autorisation pour les professions de la santé régies
-par le droit fédéral et pour les autres professions de la santé
+###### Art. 57g \* Autorité compétente et procédure
 
-Toute personne qui entend exercer, sous sa propre responsabilité professionnelle, une activité relevant d’une profession de la santé régie par le droit
-fédéral ou d’une autre profession de la santé doit être au bénéfice d'une au torisation délivrée par le Service de la santé publique.
-1
+<sup>1</sup> L’admission à pratiquer à la charge de l’assurance obligatoire des soins est délivrée contre émolument par le département.
 
-Le professionnel de la santé autorisé ou l'institution sanitaire autorisée qui
-engage un professionnel de la santé doit s’assurer que ce dernier remplit les
-conditions fixées dans la présente loi. Le Service de la santé publique peut,
-pour certaines professions, exiger la liste actualisée des professionnels employés.
-2
+<sup>2</sup> L’autorisation est délivrée lorsque les critères d’admission sont remplis. Elle précise notamment le domaine de spécialité, le taux d’activité et la région de pratique admis.
 
-Art. 52
+<sup>3</sup> Le Conseil d’Etat fixe dans une ordonnance les modalités particulières de la procédure. La LPJA est applicable pour le surplus.
 
-Conditions d'octroi de l'autorisation pour les professions médicales
+<sup>4</sup> Le département peut édicter les directives utiles.
 
-L'autorisation de pratiquer une profession médicale est délivrée aux conditions fixées par la LPMéd. Demeurent réservées les conditions cantonales
-spécifiques pour les professionnels visés à l’article 48.
-1
+## 4.3 Droits et devoirs professionnels
 
-Art. 53
+###### Art. 58 Professions de la santé
 
-Conditions d'octroi de l'autorisation pour les professions de la
-santé régies par le droit fédéral et pour les autres professions
-de la santé
+<sup>1</sup> Toute personne qui exerce une profession de la santé doit respecter les devoirs professionnels prévus dans la législation fédérale, ainsi que ceux prévus dans la présente loi.
 
-L’autorisation de pratiquer une profession de la santé régie par le droit fédéral est délivrée aux conditions fixées par la législation fédérale.
-1
+<sup>2</sup> Toute personne qui exerce une profession de la santé doit transmettre gratuitement les données statistiques que requiert l’application de la présente loi, dans un cadre spécifiquement prédéterminé et concret, de façon proportionnée et en respectant la protection des données. Le Conseil d’Etat définit par voie d’ordonnance les professions soumises, les données concernées, ainsi que leur publication.
 
-L'autorisation de pratiquer sous sa propre responsabilité professionnelle
-une autre profession de la santé est délivrée si le requérant:
-2
+<sup>3</sup> Le département peut édicter des directives précisant les devoirs professionnels attachés par la loi à l’exercice de certaines professions de la santé.
 
-a)
-b)
-c)
+###### Art. 59 Objection de conscience
 
-possède le diplôme ou le titre correspondant requis;
-possède l'expérience pratique nécessaire;
-ne souffre pas dans sa santé psychique ou physique d'atteinte incompatible avec l'exercice de sa profession;
-21
+<sup>1</sup> Chaque professionnel de la santé a le droit de refuser de fournir des prestations contraires à ses convictions personnelles, de nature éthique ou religieuse. Sont réservés les cas où l'absence de traitement présente un danger grave et imminent pour la santé du patient.
 
-800.1
-d)
+<sup>2</sup> En cas de risque majeur pour la santé publique, les professionnels de la santé sont tenus d'accepter certaines missions, sur réquisition du médecin cantonal.
 
-e)
-f)
+###### Art. 60 Interprofessionnalité
 
-n'a pas fait l'objet de sanction administrative ou de condamnation pénale pour faute professionnelle grave ou répétée ou pour un comportement indigne de sa profession;
-a l'exercice des droits civils;
-dispose des connaissances nécessaires dans une langue officielle du
-canton.
+<sup>1</sup> L’Etat encourage l’interprofessionnalité dans l’exercice des professions de la santé et peut soutenir les initiatives publiques ou privées qui visent à la favoriser.
 
-Quand la reconnaissance des diplômes et des titres étrangers ne relève
-pas d'une autorité fédérale, le Service de la santé publique statue.
-3
+###### Art. 61 Protection des titres
 
-4
+<sup>1</sup> Un professionnel de la santé ne peut porter un titre ou se référer à une formation particulière que s'il possède le titre correspondant selon la législation fédérale ou, à défaut, que si la formation a été reconnue par le département sur préavis de la commission consultative de surveillance des professions de la santé prévue à l’article 71.
 
-Le Conseil d'Etat définit par voie d'ordonnance les conditions détaillées.
+###### Art. 62 Locaux et équipements professionnels
 
-Art. 54
+<sup>1</sup> Le professionnel de la santé doit disposer d’un local professionnel approprié dans le canton. Il ne peut pratiquer que dans son cabinet, dans une institution sanitaire, dans un local spécialement aménagé à cet effet ou sur le lieu de vie ou de travail du patient, les cas d'urgence étant réservés.
 
-Contrôle des conditions de l’autorisation à partir de 70 ans
+<sup>2</sup> Les locaux où pratique le professionnel de la santé et les instruments dont il se sert doivent répondre aux impératifs de l’hygiène ainsi qu’aux exigences et standards professionnels.
 
-Dès que son titulaire a 70 ans, les conditions de l'autorisation de pratiquer
-doivent être contrôlées tous les deux ans, sur présentation d'un certificat
-médical émanant d’un médecin conseil désigné par le département attestant
-que le requérant jouit d'une santé lui permettant de continuer d'exercer sa
-profession en toute sécurité pour les patients. Dès l’âge de 80 ans, le
-contrôle des conditions doit être annuel.
-1
+<sup>3</sup> Lorsqu'un professionnel de la santé exploite plusieurs lieux de pratique, il est tenu d'exercer personnellement dans chacun d'eux.
 
-Le département peut exiger qu'une expertise soit menée par un médecinconseil désigné par le département afin d'évaluer l'aptitude physique ou psychique à l'exercice de la profession.
-2
+###### Art. 63 Compétences
 
-Demeurent réservées les dispositions particulières fixées par le département pour une activité résiduelle pour les proches.
-3
+<sup>1</sup> Le professionnel soumis à la présente loi ne peut fournir que les prestations pour lesquelles il a été dûment formé et possède l'expérience nécessaire.
 
-Art. 55
+<sup>2</sup> Il doit s’abstenir de tout acte superflu ou inapproprié, même sur requête du patient ou d’un autre professionnel.
 
-Cessation d'activité
+<sup>3</sup> Il ne peut déléguer des soins à un autre professionnel que si ce dernier possède la formation, les compétences et, le cas échéant, l’autorisation pour fournir ces soins.
 
-La cessation d'activité d’un professionnel de la santé autorisé sur le territoire valaisan doit être annoncée au Service de la santé publique.
-1
+<sup>4</sup> Il doit maintenir à jour ses connaissances pratiques et théoriques en suivant régulièrement une formation continue. Les directives du département peuvent préciser les exigences en matière de formation continue, en se référant notamment aux règles posées par la législation fédérale et les associations professionnelles.
 
-La cessation d'activité sur le territoire valaisan entraîne la caducité de l’autorisation après 12 mois.
-2
+<sup>5</sup> Lorsque la prestation à effectuer auprès d'un patient sort de ses compétences, le professionnel est tenu de s'adjoindre le concours d'un autre professionnel habilité à fournir cette prestation ou d'adresser le patient à un professionnel compétent.
 
-En cas de reprise de l’activité, la procédure d’autorisation peut être simplifiée.
-3
+<sup>6</sup> Le Conseil d'Etat peut autoriser par voie d'ordonnance certains actes ou reconnaître certaines compétences spécifiques pour certains professionnels de la santé.
 
-Demeurent réservées les dispositions particulières fixées par le département pour une activité résiduelle pour les proches.
-4
+###### Art. 63a \* Compétences – pharmaciens
 
-Art. 56
+<sup>1</sup> Les pharmaciens au bénéfice de la formation requise sont autorisés à administrer des tests et à délivrer sans ordonnance des médicaments en matière de diagnostic et de traitement des troubles de la santé et des maladies fréquentes, conformément à la législation fédérale.
 
-Retrait ou limitation de l'autorisation
+<sup>2</sup> Les pharmaciens peuvent contribuer à la réalisation du plan national de vaccination.
 
-Lorsque les conditions de son octroi ne sont plus réalisées, l’autorisation
-est limitée ou retirée.
-1
+<sup>3</sup> Les prestations pouvant être effectuées par les pharmaciens et les modalités de leur mise en œuvre sont définies par voie d’ordonnance.
 
-22
+###### Art. 64 Compérage – collusion
 
-800.1
-Si le professionnel n’exerce pas sur le territoire cantonal dans un délai de
-12 mois après la délivrance de l’autorisation, celle-ci devient caduque.
-2
+<sup>1</sup> Tout accord entre professionnels, notamment de nature financière, susceptible de porter atteinte aux intérêts du patient ou de la collectivité est interdit.
 
-Sont réservées les dispositions de la présente loi prévoyant le retrait ou la
-limitation de l'autorisation à titre de sanction.
-3
+###### Art. 65 Obligation de participer au service de garde
 
-Le département est compétent pour prononcer d'éventuelles mesures provisionnelles.
-4
+<sup>1</sup> Les professionnels de la santé assurent, sur tout le territoire cantonal, des services de garde de manière à garantir les besoins en soins de la population. Chaque professionnel de la santé est tenu d'y participer. Le Conseil d’Etat désigne les professions de la santé ou, au sein de ces dernières, les catégories de professionnels de la santé qui sont tenus d'assurer de tels services.
 
-Le département peut requérir le préavis de la commission consultative de
-surveillance des professions de la santé prévue à l’article 68.
-5
+<sup>2</sup> Le Conseil d’Etat peut déléguer l’organisation du service de garde aux associations professionnelles concernées qui définissent les compétences et la formation requises pour participer au service de garde. L’association des médecins garantit en particulier la disponibilité des médecins pour les décisions de placements à des fins d’assistance et pour les constats de décès sur tout le territoire cantonal.
 
-Art. 57
+<sup>3</sup> Le Conseil d'Etat intervient lorsque les modalités des services de garde mis en place par les associations professionnelles concernées ne répondent plus aux besoins de la population.
 
-Devoir d’annonce et registre des autorisations
+###### Art. 66 Exemption du service de garde
 
-Les titulaires d’une autorisation de pratique ou de toute autre autorisation
-prévue par la loi ou l’ordonnance sont tenus d’informer par écrit le Service
-de la santé publique de tout fait pouvant entraîner une modification de leur
-autorisation, notamment les changements d'état civil, d'adresse, de taux
-d’activité ou de l’état de santé pouvant affecter la pratique professionnelle.
-1
+<sup>1</sup> Le professionnel de la santé qui, pour de justes motifs, ne peut pas participer au service de garde peut en être dispensé, sur demande, par l’association professionnelle concernée.
 
-Le Service de la santé publique tient un registre des professions nécessitant une autorisation dans lequel toutes les autorisations délivrées ainsi que
-les décisions de limitation ou de retrait sont inscrites.
-2
+<sup>2</sup> Les associations professionnelles concernées définissent les critères et exigences pour la participation au service de garde. Le cas échéant, elles fixent les modalités d’exemption dans un règlement soumis pour approbation au Conseil d’Etat.
 
-Le Service de la santé publique peut exiger les informations en lien avec
-leur activité ainsi que les documents qu’il juge utiles à la bonne tenue de ses
-dossiers et à la gestion des professionnels autorisés.
-3
+###### Art. 66a \* Taxe de garde
 
-La communication des données publiques a lieu conformément à la législation fédérale relative aux professions médicales, par analogie pour toutes les
-autres professions nécessitant une autorisation.
-4
+<sup>1</sup> Les professionnels de la santé exemptés du service de garde peuvent être tenus de verser une taxe annuelle aux associations professionnelles chargées de son organisation. Ces dernières définissent les modalités et les montants dans un règlement interne approuvé par le Conseil d’Etat.
 
-4.3 Droits et devoirs professionnels
-Art. 58
+<sup>2</sup> Les montants perçus par les associations professionnelles sont affectés exclusivement au financement du service de garde et des dispositifs y relatifs.
 
-Professions de la santé
+<sup>3</sup> Le Conseil d'Etat définit par voie d'ordonnance les professions assujetties à la taxe.
 
-Toute personne qui exerce une profession de la santé doit respecter les
-devoirs professionnels prévus dans la législation fédérale, ainsi que ceux
-prévus dans la présente loi.
-1
+<sup>4</sup> La taxe définie par les associations professionnelles s’élève à 12'000 francs par année au maximum.
 
-Toute personne qui exerce une profession de la santé doit transmettre gratuitement les données statistiques que requiert l’application de la présente
-loi, dans un cadre spécifiquement prédéterminé et concret, de façon proportionnée et en respectant la protection des données. Le Conseil d’Etat définit
-par voie d’ordonnance les professions soumises, les données concernées,
-ainsi que leur publication.
-2
+###### Art. 67 Commission de coordination pour le service de garde
 
-23
+<sup>1</sup> Le Conseil d'Etat nomme une commission de coordination pour le service de garde, composée notamment de représentants des associations professionnelles concernées, de l’Organisation cantonale valaisanne des secours (OCVS), des hôpitaux assurant un service d’urgences et du Service de la santé publique.
 
-800.1
-Le département peut édicter des directives précisant les devoirs professionnels attachés par la loi à l’exercice de certaines professions de la santé.
-3
+<sup>2</sup> La commission adresse aux partenaires les instructions et directives utiles pour un fonctionnement optimal du service de garde.
 
-Art. 59
+<sup>3</sup> En cas de dysfonctionnement, elle soumet au Conseil d'Etat des propositions de mesures correctives et, le cas échéant, de sanctions.
 
-Objection de conscience
+<sup>4</sup> Sur proposition de la commission, l'Etat peut subventionner, à titre subsidiaire, de manière temporaire ou permanente, des dispositifs spécifiques en lien avec le service de garde. Dans le cadre de ses compétences financières et du budget, le Conseil d'Etat précise les conditions et modalités de ces subventions.
 
-Chaque professionnel de la santé a le droit de refuser de fournir des prestations contraires à ses convictions personnelles, de nature éthique ou religieuse. Sont réservés les cas où l'absence de traitement présente un danger grave et imminent pour la santé du patient.
-1
+###### Art. 68 Publicité pour les professionnels soumis à la présente loi
 
-En cas de risque majeur pour la santé publique, les professionnels de la
-santé sont tenus d'accepter certaines missions, sur réquisition du médecin
-cantonal.
-2
+<sup>1</sup> La publicité est permise aux personnes qui exercent une profession soumise à la présente loi.
 
-Art. 60
+<sup>2</sup> La publicité doit être objective et répondre à l'intérêt général; en outre, elle ne doit ni induire en erreur ni importuner.
 
-Interprofessionnalité
+<sup>3</sup> Est notamment interdite l'utilisation de titres ou de qualifications pouvant prêter à confusion:
 
-L’Etat encourage l’interprofessionnalité dans l’exercice des professions de
-la santé et peut soutenir les initiatives publiques ou privées qui visent à la fa voriser.
-1
+- a) sur la formation du professionnel;
+- b) avec la formation d'un autre professionnel, ou
+- c) sur la nature des prestations fournies.
 
-Art. 61
+###### Art. 69 Assurance responsabilité civile
 
-Protection des titres
+<sup>1</sup> Les professionnels de la santé doivent être couverts, personnellement ou par leur employeur, par une assurance responsabilité civile professionnelle offrant une couverture adaptée à la nature et à l'étendue des risques liés à leur activité.
 
-Un professionnel de la santé ne peut porter un titre ou se référer à une formation particulière que s'il possède le titre correspondant selon la législation
-fédérale ou, à défaut, que si la formation a été reconnue par le département
-sur préavis de la commission consultative de surveillance des professions
-de la santé prévue à l’article 71.
-1
+## 4.4 Surveillance
 
-Art. 62
+###### Art. 70 Autorités compétentes
 
-Locaux et équipements professionnels
+<sup>1</sup> Le département est chargé de la surveillance des professions de la santé.
 
-Le professionnel de la santé doit disposer d’un local professionnel approprié dans le canton. Il ne peut pratiquer que dans son cabinet, dans une institution sanitaire, dans un local spécialement aménagé à cet effet ou sur le
-lieu de vie ou de travail du patient, les cas d'urgence étant réservés.
-1
+<sup>2</sup> En cas de violation des dispositions de la présente loi et de ses ordonnances ou règlements par des professionnels de la santé, le Service de la santé publique instruit la cause et transmet, pour préavis, une proposition de décision à la commission consultative de surveillance des professions de la santé prévue à l’article 71.
 
-Les locaux où pratique le professionnel de la santé et les instruments dont
-il se sert doivent répondre aux impératifs de l’hygiène ainsi qu’aux exigences
-et standards professionnels.
-2
+<sup>3</sup> Lorsque la plainte émane du patient concerné, les professionnels visés par la plainte sont automatiquement déliés du secret professionnel à l’égard du département et du Service de la santé publique, respectivement de la commission consultative de surveillance des professions de la santé et, le cas échéant, du secret de fonction, dans les limites des données nécessaires à l’instruction de la plainte. Dans les autres cas, la procédure ordinaire de levée du secret s’applique.
 
-Lorsqu'un professionnel de la santé exploite plusieurs lieux de pratique, il
-est tenu d'exercer personnellement dans chacun d'eux.
-3
+###### Art. 71 Commission consultative de surveillance des professions de la santé
 
-24
+<sup>1</sup> Le Conseil d'Etat nomme une commission consultative de surveillance des professions de la santé. Elle est composée de représentants des différentes professions de la santé et des patients.
 
-800.1
-Art. 63
+<sup>2</sup> La commission est chargée de donner un préavis au département sur toutes les propositions de décision de ce dernier pour des plaintes à l’encontre de professionnels se rapportant à:
 
-Compétences
+- a) un agissement professionnel incorrect, notamment un comportement susceptible de mettre en danger ou ayant porté atteinte à l'intégrité physique ou psychique du patient;
+- b) une violation d'un droit reconnu aux patients par la présente loi.
 
-Le professionnel soumis à la présente loi ne peut fournir que les prestations pour lesquelles il a été dûment formé et possède l'expérience nécessaire.
-1
+<sup>3</sup> La commission peut également être consultée par le département sur toutes les questions liées aux professionnels soumis à la présente loi.
 
-Il doit s’abstenir de tout acte superflu ou inapproprié, même sur requête du
-patient ou d’un autre professionnel.
-2
+<sup>4</sup> Le Conseil d'Etat définit la composition et le mode de fonctionnement de la commission.
 
-Il ne peut déléguer des soins à un autre professionnel que si ce dernier
-possède la formation, les compétences et, le cas échéant, l’autorisation pour
-fournir ces soins.
-3
+# 5 Institutions sanitaires
 
-Il doit maintenir à jour ses connaissances pratiques et théoriques en suivant régulièrement une formation continue. Les directives du département
-peuvent préciser les exigences en matière de formation continue, en se référant notamment aux règles posées par la législation fédérale et les associations professionnelles.
-4
+## 5.1 Dispositions générales
 
-Lorsque la prestation à effectuer auprès d'un patient sort de ses compétences, le professionnel est tenu de s'adjoindre le concours d'un autre professionnel habilité à fournir cette prestation ou d'adresser le patient à un professionnel compétent.
-5
+###### Art. 72 Objet et définition
 
-Le Conseil d'Etat peut autoriser par voie d'ordonnance certains actes ou
-reconnaître certaines compétences spécifiques pour certains professionnels
-de la santé.
-6
+<sup>1</sup> Le chapitre 5 a pour objet l'autorisation d'exploiter des institutions sanitaires afin de garantir la santé publique et la protection des patients.
 
-Art. 64
+<sup>2</sup> Au sens de la présente loi, les institutions sanitaires publiques ou privées ont pour buts la promotion, l'amélioration, la conservation ou le rétablissement de la santé. Leurs prestations relèvent notamment du domaine de la prévention, du diagnostic, de l'aide et des soins curatifs et palliatifs, du traitement, de la réadaptation, du transport, de l'hébergement et de l'encadrement des patients.
 
-Compérage – collusion
+###### Art. 73 Catégories
 
-Tout accord entre professionnels, notamment de nature financière, susceptible de porter atteinte aux intérêts du patient ou de la collectivité est interdit.
-1
+<sup>1</sup> Les institutions sanitaires soumises à la présente loi se répartissent dans les catégories suivantes, quelle que soit la forme juridique utilisée:
 
-Art. 65
+- a) hôpitaux;
+- b) établissements médico-sociaux;
+- c) organisations de soins et d’aide à domicile;
+- d) structures de soins de jour et de nuit;
+- e) instituts médico-techniques, notamment: laboratoire, pharmacie, radiologie, imagerie médicale, centre de transfusion;
+- f) autres établissements, institutions ou organisations sanitaires mentionnés dans la législation fédérale;
+- g) les institutions mettant à disposition des patients des moyens de télémédecine dans le canton au sens de l'article 106.
 
-Obligation de participer au service de garde
+<sup>2</sup> Le Conseil d'Etat peut définir d'autres catégories d’institutions sanitaires.
 
-Les professionnels de la santé assurent, sur tout le territoire cantonal, des
-services de garde de manière à garantir les besoins en soins de la population. Chaque professionnel de la santé est tenu d'y participer. Le Conseil
-d’Etat désigne les professions de la santé ou, au sein de ces dernières, les
-catégories de professionnels de la santé qui sont tenus d'assurer de tels
-services.
-1
+## 5.2 Autorisation d'exploiter
 
-25
+###### Art. 74 Régime d'autorisation d’exploiter
 
-800.1
-Le Conseil d’Etat peut déléguer l’organisation du service de garde aux associations professionnelles concernées qui définissent les compétences et
-la formation requises pour participer au service de garde. L’association des
-médecins garantit en particulier la disponibilité des médecins pour les décisions de placements à des fins d’assistance et pour les constats de décès
-sur tout le territoire cantonal.
-2
+<sup>1</sup> Afin de protéger la santé des patients et de la population et de garantir des soins appropriés et de qualité, la création, l'extension, la transformation et l'exploitation des institutions sanitaires suivantes sont soumises à l’autorisation du département:
 
-Le Conseil d'Etat intervient lorsque les modalités des services de garde
-mis en place par les associations professionnelles concernées ne répondent
-plus aux besoins de la population.
-3
+- a) les hôpitaux;
+- b) les établissements médico-sociaux;
+- c) les organisations de soins et d’aide à domicile;
+- d) les structures de soins de jour et de nuit;
+- e) certaines structures de soins ambulatoires selon le degré de complexité de prise en charge ou organisationnelle, défini par voie d’ordonnance;
+- f) certains instituts médico-techniques selon le degré de complexité de prise en charge ou organisationnelle, défini par voie d’ordonnance, notamment les pharmacies;
+- g) certains établissements, institutions ou organisations sanitaires mentionnés dans la législation fédérale selon le degré de complexité de prise en charge ou organisationnelle, défini par voie d’ordonnance;
+- h) les institutions mettant à disposition des patients des moyens de télémédecine dans le canton au sens de l'article 106.
 
-Art. 66
+<sup>2</sup> Le Conseil d’Etat peut soumettre à autorisation certaines institutions spécialisées pour les soins qui y sont fournis.
 
-Exemption du service de garde
+<sup>3</sup> Tous les professionnels qui pratiquent dans une institution sanitaire, autorisée ou non, sont soumis au régime d’autorisation au sens des articles 49 et suivants.
 
-Le professionnel de la santé qui, pour de justes motifs, ne peut pas participer au service de garde peut en être dispensé, sur demande, par l’association professionnelle concernée.
-1
+<sup>4</sup> Le Conseil d’Etat règle les modalités d’autorisation par voie d’ordonnance.
 
-Les associations professionnelles concernées définissent les critères et
-exigences pour la participation au service de garde. Le cas échéant, elles
-fixent les modalités d’exemption dans un règlement soumis pour approbation au Conseil d’Etat.
-2
+<sup>5</sup> Le département tient à jour la liste des institutions sanitaires autorisées. Ces registres sont publics.
 
-Art. 67
+###### Art. 75 Conditions d'octroi de l'autorisation d’exploiter
 
-Commission de coordination pour le service de garde
+<sup>1</sup> L'autorisation est délivrée aux institutions sanitaires qui, en fonction des buts poursuivis, des prestations offertes et, le cas échéant, de la capacité d'accueil prévue:
 
-Le Conseil d'Etat nomme une commission de coordination pour le service
-de garde, composée notamment de représentants des associations professionnelles concernées, de l’Organisation cantonale valaisanne des secours
-(OCVS), des hôpitaux assurant un service d’urgences et du Service de la
-santé publique.
-1
+- a) sont dirigés par un ou des responsables qui possèdent la formation et les titres nécessaires;
+- b) disposent du personnel qualifié en nombre suffisant;
+- c) sont organisés de manière adéquate afin d'atteindre les buts poursuivis;
+- d) disposent de l'équipement nécessaire;
+- e) disposent de locaux fonctionnels qui répondent aux exigences d'hygiène et de sécurité des patients.
 
-La commission adresse aux partenaires les instructions et directives utiles
-pour un fonctionnement optimal du service de garde.
-2
+<sup>2</sup> Le Conseil d'Etat peut définir par voie d'ordonnance des conditions supplémentaires.
 
-En cas de dysfonctionnement, elle soumet au Conseil d'Etat des propositions de mesures correctives et, le cas échéant, de sanctions.
-3
+<sup>3</sup> Les directives du département précisent les conditions détaillées d'octroi de l'autorisation.
 
-Sur proposition de la commission, l'Etat peut subventionner, à titre subsidiaire, de manière temporaire ou permanente, des dispositifs spécifiques en
-lien avec le service de garde. Dans le cadre de ses compétences financières
-et du budget, le Conseil d'Etat précise les conditions et modalités de ces
-subventions.
-4
+###### Art. 76 Durée de l'autorisation d’exploiter
 
-26
+<sup>1</sup> L’autorisation d’exploiter du département est délivrée en principe pour 5 ans. Le renouvellement de l’autorisation se fait tacitement, à condition que les exigences requises pour son octroi soient toujours respectées.
 
-800.1
-Art. 68
+<sup>2</sup> Si les conditions d’attribution de l’autorisation sont modifiées, il appartient à l’institution sanitaire d’annoncer au département les modifications. Celui-ci examine si les conditions sont toujours respectées.
 
-Publicité pour les professionnels soumis à la présente loi
+###### Art. 77 Retrait ou limitation de l'autorisation d’exploiter
 
-La publicité est permise aux personnes qui exercent une profession soumise à la présente loi.
-1
+<sup>1</sup> L’autorisation d’exploiter une institution sanitaire peut être limitée ou retirée notamment:
 
-La publicité doit être objective et répondre à l'intérêt général; en outre, elle
-ne doit ni induire en erreur ni importuner.
-2
+- a) si l’une des conditions d’octroi n’est pas ou plus remplie;
+- b) si la ou les personnes responsables ne respectent pas, de manière grave ou répétée, leurs devoirs découlant de la présente loi;
+- c) en cas de manquements graves ou répétés dans la gestion ou l’organisation de l’institution sanitaire, qui en compromettent sa mission;
+- d) en cas de manquements graves ou répétés dans la qualité de la prise en charge.
 
-Est notamment interdite l'utilisation de titres ou de qualifications pouvant
-prêter à confusion:
-3
+<sup>2</sup> Lorsque le retrait de l’autorisation ou la cessation d’activité entraîne le transfert de patients dans d’autres institutions sanitaires, le département peut en assurer l’organisation, les frais étant en principe à la charge de l’institution sanitaire responsable.
 
-a)
-b)
-c)
+<sup>3</sup> Le retrait de l'autorisation est rendu public. La limitation peut l’être.
 
-sur la formation du professionnel;
-avec la formation d'un autre professionnel, ou
-sur la nature des prestations fournies.
+###### Art. 78 Devoir d'information
 
-Art. 69
+<sup>1</sup> Toute modification relative aux conditions d'octroi de l'autorisation doit être communiquée sans retard au département.
 
-Assurance responsabilité civile
+<sup>2</sup> Tout dysfonctionnement important lié à la prise en charge ou aux droits des patients doit être signalé sans délai ainsi que les mesures correctrices déjà prises.
 
-Les professionnels de la santé doivent être couverts, personnellement ou
-par leur employeur, par une assurance responsabilité civile professionnelle
-offrant une couverture adaptée à la nature et à l'étendue des risques liés à
-leur activité.
-1
+<sup>3</sup> Le département définit la procédure ainsi que les modalités et le contenu de l’annonce. Il examine les mesures prises et prévues. Il peut cas échéant ordonner des mesures complémentaires.
 
-4.4 Surveillance
-Art. 70
-1
+## 5.3 Relations entre les patients et les institutions sanitaires
 
-Autorités compétentes
+###### Art. 79 Admission et information
 
-Le département est chargé de la surveillance des professions de la santé.
+<sup>1</sup> Chacun a le droit d'être admis dans une institution sanitaire autorisée afin d'y recevoir les soins requis par son état de santé, pour autant que les soins requis entrent dans la mission de l’institution sanitaire et dans la limite de ses capacités.
 
-En cas de violation des dispositions de la présente loi et de ses ordonnances ou règlements par des professionnels de la santé, le Service de la
-santé publique instruit la cause et transmet, pour préavis, une proposition de
-décision à la commission consultative de surveillance des professions de la
-santé prévue à l’article 71.
-2
+<sup>2</sup> Lors de l'admission dans une institution sanitaire, chaque patient doit être informé par écrit sur ses droits et ses obligations.
 
-Lorsque la plainte émane du patient concerné, les professionnels visés par
-la plainte sont automatiquement déliés du secret professionnel à l’égard du
-département et du Service de la santé publique, respectivement de la commission consultative de surveillance des professions de la santé et, le cas
-échéant, du secret de fonction, dans les limites des données nécessaires à
-l’instruction de la plainte. Dans les autres cas, la procédure ordinaire de levée du secret s’applique.
-3
+<sup>3</sup> Les hôpitaux et les centres de chirurgie de jour ou institutions analogues indiquent au patient quel est le médecin qui a la responsabilité de son traitement.
 
-27
+<sup>4</sup> Les institutions sanitaires rendent publique la liste des responsables médicaux et soignants avec l'indication de leur titre et de leur domaine d'activité, dont la liste des médecins-cadres et/ou des médecins agréés pour les hôpitaux et les centres de chirurgie.
 
-800.1
-Art. 71
+<sup>5</sup> Les institutions sanitaires rendent publique la tarification de leurs prestations.
 
-Commission consultative de surveillance des professions de la
-santé
+###### Art. 80 Soutien spirituel et assistance sociale
 
-Le Conseil d'Etat nomme une commission consultative de surveillance des
-professions de la santé. Elle est composée de représentants des différentes
-professions de la santé et des patients.
-1
+<sup>1</sup> Le patient a droit à un soutien spirituel ainsi qu'au respect de sa liberté de conscience et de croyance.
 
-La commission est chargée de donner un préavis au département sur
-toutes les propositions de décision de ce dernier pour des plaintes à l’encontre de professionnels se rapportant à:
-2
+<sup>2</sup> Le patient a le droit de recevoir aide et conseils de la part des services sociaux.
 
-a)
+###### Art. 81 Liens avec l'extérieur
 
-b)
+<sup>1</sup> Le patient a le droit de maintenir des liens avec les personnes de l'extérieur dans la mesure la plus large possible, compte tenu des exigences du traitement et du fonctionnement de l’institution sanitaire.
 
-un agissement professionnel incorrect, notamment un comportement
-susceptible de mettre en danger ou ayant porté atteinte à l'intégrité
-physique ou psychique du patient;
-une violation d'un droit reconnu aux patients par la présente loi.
+<sup>2</sup> L'enfant hospitalisé a le droit d'entretenir des contacts avec ses parents sans contrainte d'horaire et dans un environnement approprié.
 
-La commission peut également être consultée par le département sur
-toutes les questions liées aux professionnels soumis à la présente loi.
-3
+<sup>3</sup> Le patient en fin de vie ou en situation de crise a le droit d'être entouré de ses proches sans contrainte d'horaire et dans un environnement approprié.
 
-Le Conseil d'Etat définit la composition et le mode de fonctionnement de la
-commission.
-4
+<sup>4</sup> L'accès de tiers à l’institution sanitaire peut être limité ou interdit lorsque ceux-ci interfèrent indûment avec le traitement du patient ou perturbent de manière insupportable le bon fonctionnement du service.
 
-5 Institutions sanitaires
-5.1 Dispositions générales
-Art. 72
+###### Art. 82 Vidéosurveillance
 
-Objet et définition
+<sup>1</sup> Les hôpitaux et entreprises de secours de droit public peuvent, avec le consentement présumé du patient et uniquement afin d’assurer sa sécurité, mettre en place un système de vidéosurveillance dans les unités de soins ou lors d’interventions de secours.
 
-Le chapitre 5 a pour objet l'autorisation d'exploiter des institutions sanitaires afin de garantir la santé publique et la protection des patients.
-1
+<sup>2</sup> Les images ne doivent pas être enregistrées.
 
-Au sens de la présente loi, les institutions sanitaires publiques ou privées
-ont pour buts la promotion, l'amélioration, la conservation ou le rétablissement de la santé. Leurs prestations relèvent notamment du domaine de la
-prévention, du diagnostic, de l'aide et des soins curatifs et palliatifs, du traitement, de la réadaptation, du transport, de l'hébergement et de l'encadrement des patients.
-2
+<sup>3</sup> Pour les institutions de droit privé, le droit fédéral s’applique.
 
-Art. 73
+###### Art. 83 Sortie d'une institution sanitaire
 
-Catégories
+<sup>1</sup> Une personne capable de discernement ne peut être gardée contre son gré dans une institution sanitaire.
 
-Les institutions sanitaires soumises à la présente loi se répartissent dans
-les catégories suivantes, quelle que soit la forme juridique utilisée:
-1
+<sup>2</sup> Lorsqu'un patient désire quitter une institution sanitaire contre l'avis du professionnel de la santé, ce dernier et l’institution sanitaire ont le droit de demander au patient de confirmer sa décision par écrit, après l'avoir clairement informé des risques qu'il encourt.
 
-a)
-28
+<sup>3</sup> Sont réservées les dispositions concernant les placements à des fins d'assistance et la lutte contre les maladies transmissibles.
 
-hôpitaux;
+###### Art. 84 Renvoi d'un patient pour des raisons disciplinaires
 
-800.1
-b)
-c)
-d)
-e)
-f)
-g)
-2
+<sup>1</sup> Un patient peut être renvoyé d’une institution sanitaire pour des raisons disciplinaires si celui-ci ou son représentant légal perturbe volontairement et de manière insupportable le bon fonctionnement du service.
 
-établissements médico-sociaux;
-organisations de soins et d’aide à domicile;
-structures de soins de jour et de nuit;
-instituts médico-techniques, notamment: laboratoire, pharmacie, radiologie, imagerie médicale, centre de transfusion;
-autres établissements, institutions ou organisations sanitaires mentionnés dans la législation fédérale;
-les institutions mettant à disposition des patients des moyens de télémédecine dans le canton au sens de l'article 106.
+<sup>2</sup> Le renvoi ne doit pas être ordonné lorsque des mesures moins contraignantes sont envisageables ou si l'on peut craindre une aggravation sévère de l'état de santé du patient.
 
-Le Conseil d'Etat peut définir d'autres catégories d’institutions sanitaires.
+<sup>3</sup> Lors d’un renvoi pour des raisons disciplinaires, l’institution, le patient ou ses représentants collaborent pour organiser une prise en charge adéquate. Demeurent réservées les situations d’urgence qui font l’objet d’une annonce par l’institution sanitaire concernée, sans délai, auprès du département et d’éventuelles autres autorités compétentes.
 
-5.2 Autorisation d'exploiter
-Art. 74
+<sup>4</sup> Le présent article s’applique également par analogie aux prestations des organisations de soins et d’aide à domicile.
 
-Régime d'autorisation d’exploiter
+## 5.4 Surveillance
 
-Afin de protéger la santé des patients et de la population et de garantir des
-soins appropriés et de qualité, la création, l'extension, la transformation et
-l'exploitation des institutions sanitaires suivantes sont soumises à l’autorisation du département:
-1
+###### Art. 85 Surveillance et inspection
 
-a)
-b)
-c)
-d)
-e)
+<sup>1</sup> Le département et le Service de la santé publique sont habilités à inspecter en tout temps les institutions sanitaires afin de s'assurer que les conditions requises pour leur autorisation sont respectées. A cette fin, ils peuvent faire appel à des experts ou à des organismes et institutions publics ou privés.
 
-f)
+###### Art. 86 Publicité
 
-g)
+<sup>1</sup> Les dispositions de l'article 68 concernant la publicité sont applicables aux institutions sanitaires.
 
-h)
+## 5.5 Equipements médico-techniques lourds
 
-les hôpitaux;
-les établissements médico-sociaux;
-les organisations de soins et d’aide à domicile;
-les structures de soins de jour et de nuit;
-certaines structures de soins ambulatoires selon le degré de complexité de prise en charge ou organisationnelle, défini par voie d’ordonnance;
-certains instituts médico-techniques selon le degré de complexité de
-prise en charge ou organisationnelle, défini par voie d’ordonnance, notamment les pharmacies;
-certains établissements, institutions ou organisations sanitaires mentionnés dans la législation fédérale selon le degré de complexité de
-prise en charge ou organisationnelle, défini par voie d’ordonnance;
-les institutions mettant à disposition des patients des moyens de télémédecine dans le canton au sens de l'article 106.
+###### Art. 87 But et champ d'application
 
-Le Conseil d’Etat peut soumettre à autorisation certaines institutions spécialisées pour les soins qui y sont fournis.
-2
+<sup>1</sup> Le chapitre 5.5 a pour but d’instituer un dispositif de régulation des équipements médico-techniques lourds ou d’autres équipements de médecine de pointe (ci-après: équipements lourds).
 
-29
+<sup>2</sup> Il s’applique aux équipements lourds du domaine hospitalier et ambulatoire, public et privé.
 
-800.1
-Tous les professionnels qui pratiquent dans une institution sanitaire, autorisée ou non, sont soumis au régime d’autorisation au sens des articles 49 et
-suivants.
-3
+<sup>3</sup> La régulation vise à garantir que la mise en service d’équipements lourds qui génèrent des prestations facturées à charge de l’assurance obligatoire des soins se fasse conformément aux besoins de la population, tout en favorisant le partenariat entre les prestataires.
 
-4
+<sup>4</sup> Cette régulation ne doit pas freiner la mise en service d'équipements technologiquement plus performants favorisant une meilleure efficience de la prise en charge.
 
-Le Conseil d’Etat règle les modalités d’autorisation par voie d’ordonnance.
+###### Art. 88 Définition
 
-Le département tient à jour la liste des institutions sanitaires autorisées.
-Ces registres sont publics.
-5
+<sup>1</sup> Sont considérés comme équipements lourds, uniquement les équipements médico-techniques figurant sur la liste prévue à l'article 89 alinéa 3 dont le coût d’acquisition, de location ou d’utilisation est en principe égal ou supérieur à un million de francs, frais d’installation et de mise en œuvre compris, et dont le développement incontrôlé peut entraîner un risque d’atteinte à l’intérêt général du point de vue de la couverture des besoins de santé de la population valaisanne, de l’accessibilité aux prestations, de leur qualité ou de leur économicité.
 
-Art. 75
+<sup>2</sup> Les équipements lourds dont l’exploitant peut prouver qu’il ne facture pas les prestations à charge de l’assurance obligatoire des soins durant toute leur durée de vie ne sont pas soumis à régulation.
 
-Conditions d'octroi de l'autorisation d’exploiter
+###### Art. 89 Autorité compétente et liste des équipements lourds
 
-L'autorisation est délivrée aux institutions sanitaires qui, en fonction des
-buts poursuivis, des prestations offertes et, le cas échéant, de la capacité
-d'accueil prévue:
-1
+<sup>1</sup> L’autorisation du Conseil d’Etat est requise pour la mise en service des équipements lourds fixes ou mobiles figurant sur la liste prévue à l’alinéa 3.
 
-a)
-b)
-c)
-d)
-e)
+<sup>2</sup> L’autorisation du Conseil d’Etat n’est pas requise lors du remplacement des équipements lourds existants. Un inventaire est établi par le Conseil d’Etat à l’entrée en vigueur de la loi. Le remplacement doit être annoncé au Service de la santé publique
 
-sont dirigés par un ou des responsables qui possèdent la formation et
-les titres nécessaires;
-disposent du personnel qualifié en nombre suffisant;
-sont organisés de manière adéquate afin d'atteindre les buts poursuivis;
-disposent de l'équipement nécessaire;
-disposent de locaux fonctionnels qui répondent aux exigences d'hygiène et de sécurité des patients.
+<sup>3</sup> Le Conseil d’Etat établit la liste des équipements lourds par voie d’ordonnance et l’adapte périodiquement, la commission cantonale d'évaluation entendue.
 
-Le Conseil d'Etat peut définir par voie d'ordonnance des conditions supplémentaires.
-2
+###### Art. 90 Commission cantonale d’évaluation
 
-Les directives du département précisent les conditions détaillées d'octroi
-de l'autorisation.
-3
+<sup>1</sup> Une commission cantonale d’évaluation est instituée. Elle est composée en principe de 10 membres nommés par le Conseil d’Etat. Les représentants désignés sous lettres b, c et f font l’objet d’une simple ratification:
 
-Art. 76
+- a) un membre désigné par le Conseil d’Etat qui assure la présidence;
+- b) 5 membres représentant les exploitants d’équipements lourds, soit:
+  -  un représentant des établissements privés situés en Valais,
+  -  un représentant de l’Hôpital Riviera-Chablais Vaud-Valais,
+  -  deux représentants de l’Hôpital du Valais (un pour chaque centre hospitalier),
+  -  un représentant de la Société Médicale du Valais;
+- c) un représentant des assureurs proposé par leurs associations représentatives;
+- d) un médecin de premier recours;
+- e) un expert indépendant;
+- f) un représentant d'une association valaisanne de patients.
 
-Durée de l'autorisation d’exploiter
+<sup>2</sup> Si un des exploitants cités à l’alinéa 1 lettre b renonce à proposer un membre, le nombre de membres de la commission cantonale d’évaluation est réduit d’autant.
 
-L’autorisation d’exploiter du département est délivrée en principe pour 5
-ans. Le renouvellement de l’autorisation se fait tacitement, à condition que
-les exigences requises pour son octroi soient toujours respectées.
-1
+<sup>3</sup> Le suivi scientifique et administratif est assuré par le Service de la santé publique.
 
-Si les conditions d’attribution de l’autorisation sont modifiées, il appartient à
-l’institution sanitaire d’annoncer au département les modifications. Celui-ci
-examine si les conditions sont toujours respectées.
-2
+###### Art. 91 Organisation de la commission cantonale d’évaluation
 
-30
+<sup>1</sup> Chaque membre de la commission cantonale d’évaluation, y compris le président, possède une voix. Les décisions sont prises à la majorité simple des membres présents. Le président tranche en cas d’égalité.
 
-800.1
-Art. 77
+<sup>2</sup> Pour chaque procédure, les membres de la commission cantonale d’évaluation veillent à annoncer de manière transparente leurs éventuels intérêts dans la cause. Cas échéant, le préavis les mentionne.
 
-Retrait ou limitation de l'autorisation d’exploiter
+<sup>3</sup> La commission cantonale d’évaluation peut requérir l’appui d’experts qui participent sur demande aux séances avec voix consultative.
 
-L’autorisation d’exploiter une institution sanitaire peut être limitée ou retirée
-notamment:
-1
+<sup>4</sup> Pour le surplus, la commission cantonale d’évaluation s’organise librement.
 
-a)
-b)
-c)
-d)
+###### Art. 92 Mission et rôle de la commission cantonale d’évaluation
 
-si l’une des conditions d’octroi n’est pas ou plus remplie;
-si la ou les personnes responsables ne respectent pas, de manière
-grave ou répétée, leurs devoirs découlant de la présente loi;
-en cas de manquements graves ou répétés dans la gestion ou l’organisation de l’institution sanitaire, qui en compromettent sa mission;
-en cas de manquements graves ou répétés dans la qualité de la prise
-en charge.
+<sup>1</sup> La commission cantonale d’évaluation a pour mission générale d’assister le Conseil d’Etat et le département dans la mise en œuvre du dispositif de régulation des équipements lourds.
 
-Lorsque le retrait de l’autorisation ou la cessation d’activité entraîne le
-transfert de patients dans d’autres institutions sanitaires, le département
-peut en assurer l’organisation, les frais étant en principe à la charge de l’institution sanitaire responsable.
-2
+<sup>2</sup> Elle a un rôle de préavis pour les demandes d’autorisation de mise en service d’équipements lourds figurant sur la liste. Elle peut assortir ses préavis de conditions particulières au sens de l’article 95 alinéa 2.
 
-3
+<sup>3</sup> Elle établit ses préavis en tenant compte des besoins et des études scientifiques existantes.
 
-Le retrait de l'autorisation est rendu public. La limitation peut l’être.
+###### Art. 93 Suivi de l'évolution de l'offre
 
-Art. 78
+<sup>1</sup> Le département met en place, avec l’appui de la commission cantonale d’évaluation, un dispositif de veille et de suivi régulier de l’évolution de l’offre en équipements lourds et d’identification des situations problématiques.
 
-Devoir d'information
+###### Art. 94 Dépôt de la demande
 
-Toute modification relative aux conditions d'octroi de l'autorisation doit être
-communiquée sans retard au département.
-1
+<sup>1</sup> L’exploitant qui souhaite mettre en service un équipement figurant sur la liste adresse une demande motivée au département, par l’intermédiaire du service de la santé publique.
 
-Tout dysfonctionnement important lié à la prise en charge ou aux droits des
-patients doit être signalé sans délai ainsi que les mesures correctrices déjà
-prises.
-2
+<sup>2</sup> L’exploitant fournit au Service de la santé publique toutes les informations nécessaires au traitement de sa demande.
 
-Le département définit la procédure ainsi que les modalités et le contenu
-de l’annonce. Il examine les mesures prises et prévues. Il peut cas échéant
-ordonner des mesures complémentaires.
-3
+<sup>3</sup> Une fois le dossier constitué, le Service de la santé publique le transmet à la commission cantonale d’évaluation.
 
-5.3 Relations entre les patients et les institutions sanitaires
-Art. 79
+###### Art. 95 Procédure d'autorisation
 
-Admission et information
+<sup>1</sup> Le Conseil d’Etat accorde l’autorisation si les critères cumulatifs suivants sont remplis:
 
-Chacun a le droit d'être admis dans une institution sanitaire autorisée afin
-d'y recevoir les soins requis par son état de santé, pour autant que les soins
-requis entrent dans la mission de l’institution sanitaire et dans la limite de
-ses capacités.
-1
+- a) la mise en service de l’équipement lourd répond à un besoin de santé publique avéré;
+- b) les coûts induits à charge de l’assurance obligatoire des soins, des pouvoirs publics ou des patients sont proportionnés par rapport au bénéfice sanitaire attendu;
+- c) le requérant dispose du personnel qualifié requis.
 
-Lors de l'admission dans une institution sanitaire, chaque patient doit être
-informé par écrit sur ses droits et ses obligations.
-2
+<sup>2</sup> Le Conseil d’Etat peut assortir l’autorisation de conditions, en particulier la mise en place d’une convention de collaboration entre les exploitants d’équipements ou l’obligation d’une disponibilité de l’équipement lourd dans des horaires particuliers.
 
-31
+<sup>3</sup> Les décisions du Conseil d’Etat doivent être rendues dans un délai de 6 mois à compter de la transmission du dossier complet à la commission cantonale d’évaluation. Ces décisions sont susceptibles d’un recours de droit administratif auprès du Tribunal cantonal.
 
-800.1
-Les hôpitaux et les centres de chirurgie de jour ou institutions analogues
-indiquent au patient quel est le médecin qui a la responsabilité de son traitement.
-3
+###### Art. 96 Emoluments
 
-Les institutions sanitaires rendent publique la liste des responsables médicaux et soignants avec l'indication de leur titre et de leur domaine d'activité,
-dont la liste des médecins-cadres et/ou des médecins agréés pour les hôpitaux et les centres de chirurgie.
-4
+<sup>1</sup> L’examen de la requête et le refus ou la délivrance d’une autorisation donnent lieu à la perception d’un émolument à la charge du requérant, dont le montant est fixé par le Conseil d’Etat.
 
-Les institutions sanitaires rendent publique la tarification de leurs prestations.
-5
+###### Art. 97 Registre et devoir d'information
 
-Art. 80
+<sup>1</sup> Le département constitue et tient à jour un registre des équipements lourds autorisés.
 
-Soutien spirituel et assistance sociale
+<sup>2</sup> Les exploitants d’équipements sont tenus de communiquer au Service de la santé publique les informations nécessaires à la tenue de ce registre, selon les instructions du département.
 
-Le patient a droit à un soutien spirituel ainsi qu'au respect de sa liberté de
-conscience et de croyance.
-1
+<sup>3</sup> Ce registre est mis à disposition du public.
 
-Le patient a le droit de recevoir aide et conseils de la part des services sociaux.
-2
+###### Art. 98 Contrôle et sanctions
 
-Art. 81
+<sup>1</sup> Le département est chargé du contrôle du respect du chapitre 5.5. Le Service de la santé publique peut notamment effectuer des visites sur site.
 
-Liens avec l'extérieur
+<sup>2</sup> En cas de non-respect du chapitre 5.5, les sanctions prévues au chapitre 9 sont applicables.
 
-Le patient a le droit de maintenir des liens avec les personnes de l'extérieur dans la mesure la plus large possible, compte tenu des exigences du
-traitement et du fonctionnement de l’institution sanitaire.
-1
+# 6 Mesures médicales spéciales, recherche et pratiques interdites \*
 
-L'enfant hospitalisé a le droit d'entretenir des contacts avec ses parents
-sans contrainte d'horaire et dans un environnement approprié.
-2
+###### Art. 99 Procréation médicalement assistée
 
-Le patient en fin de vie ou en situation de crise a le droit d'être entouré de
-ses proches sans contrainte d'horaire et dans un environnement approprié.
-3
+<sup>1</sup> La pratique de la procréation médicalement assistée s'effectue en conformité avec le droit fédéral et elle est soumise à autorisation du département.
 
-L'accès de tiers à l’institution sanitaire peut être limité ou interdit lorsque
-ceux-ci interfèrent indûment avec le traitement du patient ou perturbent de
-manière insupportable le bon fonctionnement du service.
-4
+<sup>2</sup> La surveillance relève de la compétence du département, conformément aux dispositions de la loi fédérale.
 
-Art. 82
+###### Art. 100 Analyse génétique humaine
 
-Vidéosurveillance
+<sup>1</sup> L'analyse génétique humaine s'effectue en conformité avec le droit fédéral.
 
-Les hôpitaux et entreprises de secours de droit public peuvent, avec le
-consentement présumé du patient et uniquement afin d’assurer sa sécurité,
-mettre en place un système de vidéosurveillance dans les unités de soins ou
-lors d’interventions de secours.
-1
+<sup>2</sup> Le département veille à ce qu'il existe des services d'information et de conseil indépendants en matière d'analyse prénatale, dont le personnel dispose des connaissances nécessaires en la matière.
 
-2
+###### Art. 101 Interruption de grossesse
 
-Les images ne doivent pas être enregistrées.
+<sup>1</sup> Les interruptions de grossesse doivent être effectuées en conformité avec les dispositions du Code pénal suisse.
 
-3
+<sup>2</sup> Toute interruption de grossesse doit être annoncée à des fins statistiques au médecin cantonal, en respectant l'anonymat de la femme concernée.
 
-Pour les institutions de droit privé, le droit fédéral s’applique.
+###### Art. 102 Stérilisation de personnes
 
-32
+<sup>1</sup> La stérilisation de personnes s'effectue en conformité avec le droit fédéral.
 
-800.1
-Art. 83
+<sup>2</sup> Le médecin qui a stérilisé une personne sous curatelle de portée générale ou durablement incapable de discernement l'annonce dans les 30 jours au médecin cantonal.
 
-Sortie d'une institution sanitaire
+<sup>3</sup> L'annonce ne doit pas contenir de données permettant d'identifier des personnes.
 
-Une personne capable de discernement ne peut être gardée contre son
-gré dans une institution sanitaire.
-1
+###### Art. 102a \* "Thérapies de conversion" : pratiques visant à modifier l'orientation affective ou sexuelle ou l'identité de genre d'autrui
 
-Lorsqu'un patient désire quitter une institution sanitaire contre l'avis du professionnel de la santé, ce dernier et l’institution sanitaire ont le droit de demander au patient de confirmer sa décision par écrit, après l'avoir clairement
-informé des risques qu'il encourt.
-2
+<sup>1</sup> Les "thérapies de conversion", incluant toute pratique visant à modifier ou réprimer l'orientation affective ou sexuelle ou l'identité de genre d'autrui, sont interdites et passibles des sanctions prévues par la présente loi.
 
-Sont réservées les dispositions concernant les placements à des fins d'assistance et la lutte contre les maladies transmissibles.
-3
+<sup>2</sup> Est également interdite et passible des sanctions prévues par la présente loi la promotion ou le fait de faciliter ou d'encourager l'accès ou le recours à de telles pratiques.
 
-Art. 84
+<sup>3</sup> Les professionnels œuvrant notamment dans le domaine de la santé, de l’éducation, du social, du sport, des activités de jeunesse ou des activités religieuses, qui constatent qu'une personne mineure ou incapable de discernement subit des pratiques désignées à l'alinéa 1 ou 2, avisent le médecin cantonal, l'autorité de protection de l'enfant et de l'adulte selon la législation applicable en la matière et, le cas échéant, l'autorité administrative dont ils dépendent.
 
-Renvoi d'un patient pour des raisons disciplinaires
+<sup>4</sup> Demeurent réservées les dispositions de la loi en faveur de la jeunesse relatives au devoir de signalement lorsque les personnes sont mineures.
 
-Un patient peut être renvoyé d’une institution sanitaire pour des raisons
-disciplinaires si celui-ci ou son représentant légal perturbe volontairement et
-de manière insupportable le bon fonctionnement du service.
-1
+<sup>5</sup> Ne sont pas concernés par les alinéas 1 à 4:
 
-Le renvoi ne doit pas être ordonné lorsque des mesures moins contraignantes sont envisageables ou si l'on peut craindre une aggravation sévère
-de l'état de santé du patient.
-2
+- a) les thérapies et prestations d'aide et de soutien de nature psychosociale ou psychothérapeutique respectueuses de l'autodétermination de la personne et contribuant à la libre expression de son orientation affective ou sexuelle ou de son identité de genre;
+- b) les traitements hormonaux et les chirurgies d'affirmation du genre effectués avec le consentement libre et éclairé de la personne et indiqués médicalement dans le cadre des traitements reconnus de l'incongruence de genre;
+- c) le fait d’inviter à la réflexion, tout en respectant son autodétermination sans entraver ou retarder son accès aux soins d'affirmation, une personne qui s’interroge sur son identité de genre et qui envisage un traitement prévu à la lettre b.
 
-Lors d’un renvoi pour des raisons disciplinaires, l’institution, le patient ou
-ses représentants collaborent pour organiser une prise en charge adéquate.
-Demeurent réservées les situations d’urgence qui font l’objet d’une annonce
-par l’institution sanitaire concernée, sans délai, auprès du département et
-d’éventuelles autres autorités compétentes.
-3
+###### Art. 103 Prélèvement et transplantation
 
-Le présent article s’applique également par analogie aux prestations des
-organisations de soins et d’aide à domicile.
-4
+<sup>1</sup> Le prélèvement et l'implantation d'organes, de tissus et de cellules ainsi que les transfusions de sang s'effectuent en conformité avec le droit fédéral.
 
-5.4 Surveillance
-Art. 85
+<sup>2</sup> Les établissements hospitaliers concernés désignent un coordinateur local et organisent les programmes de perfectionnement professionnel et de formation continue du personnel médical.
 
-Surveillance et inspection
+<sup>3</sup> Pour la personne vivante mineure ou incapable de discernement, le prélèvement et l’implantation de tissus et de cellules régénérables sont réglés comme suit:
 
-Le département et le Service de la santé publique sont habilités à inspecter
-en tout temps les institutions sanitaires afin de s'assurer que les conditions
-requises pour leur autorisation sont respectées. A cette fin, ils peuvent faire
-appel à des experts ou à des organismes et institutions publics ou privés.
-1
+- a) le médecin cantonal est l’autorité compétente indépendante au sens de la loi fédérale sur la transplantation;
+- b) la procédure sommaire selon le Code de procédure civile suisse est applicable;
+- c) l’autorisation délivrée par le médecin cantonal peut être déférée, dans les dix jours dès sa communication, au Tribunal cantonal, par voie d’appel au sens du Code de procédure civile suisse.
 
-Art. 86
+<sup>4</sup> L'Etat soutient des campagnes d'information visant à favoriser les dons d'organes et tient un registre cantonal des donneurs qu’il met à disposition des professionnels concernés dans les hôpitaux.
 
-Publicité
+###### Art. 104 Recherche sur l'être humain
 
-Les dispositions de l'article 68 concernant la publicité sont applicables aux
-institutions sanitaires.
-1
+<sup>1</sup> La recherche biomédicale avec des personnes s’effectue en conformité avec le droit fédéral.
 
-33
+###### Art. 105 Protocoles de recherche
 
-800.1
-5.5 Equipements médico-techniques lourds
-Art. 87
+<sup>1</sup> Le département désigne les commissions d'éthique de la recherche sur l’être humain, cantonales ou extra-cantonales, ayant la compétence d'approuver un projet de recherche biomédicale conformément à la législation fédérale.
 
-But et champ d'application
+###### Art. 106 Télémédecine
 
-Le chapitre 5.5 a pour but d’instituer un dispositif de régulation des équipements médico-techniques lourds ou d’autres équipements de médecine de
-pointe (ci-après: équipements lourds).
-1
+<sup>1</sup> On entend par télémédecine une forme de pratique médicale à distance utilisant les technologies de l'information et de la télécommunication, qui met en rapport un patient avec un ou plusieurs professionnels de la santé ou plusieurs professionnels de la santé entre eux. N’est pas considérée comme de la télémédecine la transmission de données sur un réseau sécurisé au sein d’une institution sanitaire, respectivement d’une institution sanitaire vers l’extérieur.
 
-Il s’applique aux équipements lourds du domaine hospitalier et ambulatoire, public et privé.
-2
+<sup>2</sup> Le cas échéant, le patient doit être informé que la télémédecine est utilisée dans sa prise en charge.
 
-La régulation vise à garantir que la mise en service d’équipements lourds
-qui génèrent des prestations facturées à charge de l’assurance obligatoire
-des soins se fasse conformément aux besoins de la population, tout en favorisant le partenariat entre les prestataires.
-3
+<sup>3</sup> Le traitement des données du patient recueillies de cette manière est soumise à la législation fédérale et cantonale sur la protection des données personnelles.
 
-Cette régulation ne doit pas freiner la mise en service d'équipements technologiquement plus performants favorisant une meilleure efficience de la
-prise en charge.
-4
+###### Art. 107 Enseignement
 
-Art. 88
+<sup>1</sup> La participation du patient à l'enseignement requiert son consentement ou celui de son représentant. Ce consentement peut être révoqué en tout temps sans conséquence négative sur la prise en charge du patient.
 
-Définition
+<sup>2</sup> Si l'enseignement fait l'objet d'un enregistrement sonore ou visuel, le patient doit en être informé préalablement et donner son accord.
 
-Sont considérés comme équipements lourds, uniquement les équipements
-médico-techniques figurant sur la liste prévue à l'article 89 alinéa 3 dont le
-coût d’acquisition, de location ou d’utilisation est en principe égal ou supérieur à un million de francs, frais d’installation et de mise en œuvre compris,
-et dont le développement incontrôlé peut entraîner un risque d’atteinte à l’intérêt général du point de vue de la couverture des besoins de santé de la
-population valaisanne, de l’accessibilité aux prestations, de leur qualité ou
-de leur économicité.
-1
+<sup>3</sup> L'enseignement doit être donné dans le respect de la dignité et de la sphère privée du patient.
 
-Les équipements lourds dont l’exploitant peut prouver qu’il ne facture pas
-les prestations à charge de l’assurance obligatoire des soins durant toute
-leur durée de vie ne sont pas soumis à régulation.
-2
+###### Art. 108 Constatation de la mort
 
-Art. 89
+<sup>1</sup> Le permis d'inhumer ou d'incinérer une personne décédée ne peut être délivré que sur la base d'un certificat de décès établi par un médecin autorisé à pratiquer dans le canton.
 
-Autorité compétente et liste des équipements lourds
+<sup>2</sup> En cas de mort suspecte, soit lorsque les indices laissent présumer que le décès n'est pas dû à une cause naturelle, et notamment qu'une infraction a été commise, ou que l'identité du cadavre n'est pas connue ou en cas de mort par maladie transmissible présentant un risque pour la santé publique, le médecin avise les autorités compétentes pour procéder à l’inspection légale.
 
-L’autorisation du Conseil d’Etat est requise pour la mise en service des
-équipements lourds fixes ou mobiles figurant sur la liste prévue à l’alinéa 3.
-1
+<sup>3</sup> Le Conseil d'Etat fixe par voie d'ordonnance les modalités de constatation de la mort.
 
-L’autorisation du Conseil d’Etat n’est pas requise lors du remplacement
-des équipements lourds existants. Un inventaire est établi par le Conseil
-d’Etat à l’entrée en vigueur de la loi. Le remplacement doit être annoncé au
-Service de la santé publique
-2
+###### Art. 109 Autopsie
 
-34
+<sup>1</sup> Une autopsie ne peut être pratiquée que si le défunt ou ses proches y ont consenti.
 
-800.1
-Le Conseil d’Etat établit la liste des équipements lourds par voie d’ordonnance et l’adapte périodiquement, la commission cantonale d'évaluation entendue.
-3
+<sup>2</sup> Lorsque l'intérêt de la santé publique l'exige, le médecin cantonal peut ordonner une autopsie.
 
-Art. 90
+<sup>3</sup> Les proches peuvent obtenir et se faire expliquer le résultat de l'autopsie pour autant qu’un intérêt légitime puisse leur être reconnu, sauf si le défunt s’y était opposé. Les dispositions relatives au secret professionnel s’appliquent.
 
-Commission cantonale d’évaluation
+<sup>4</sup> Demeurent réservées les décisions des autorités pénales.
 
-Une commission cantonale d’évaluation est instituée. Elle est composée en
-principe de 10 membres nommés par le Conseil d’Etat. Les représentants
-désignés sous lettres b, c et f font l’objet d’une simple ratification:
-1
+# 7 Promotion de la santé et prévention
 
-a)
-b)
+## 7.1 Dispositions générales
 
-c)
-d)
-e)
-f)
+###### Art. 110 Objet
 
-un membre désigné par le Conseil d’Etat qui assure la présidence;
-5 membres représentant les exploitants d’équipements lourds, soit:
-1.
-un représentant des établissements privés situés en Valais,
-2.
-un représentant de l’Hôpital Riviera-Chablais Vaud-Valais,
-3.
-deux représentants de l’Hôpital du Valais (un pour chaque centre
-hospitalier),
-4.
-un représentant de la Société Médicale du Valais;
-un représentant des assureurs proposé par leurs associations représentatives;
-un médecin de premier recours;
-un expert indépendant;
-un représentant d'une association valaisanne de patients.
+<sup>1</sup> Le chapitre 7 vise la promotion de la santé et la prévention des maladies et des accidents en encourageant la responsabilité individuelle et la solidarité collective.
 
-Si un des exploitants cités à l’alinéa 1 lettre b renonce à proposer un
-membre, le nombre de membres de la commission cantonale d’évaluation
-est réduit d’autant.
-2
+<sup>2</sup> Il a notamment pour objet:
 
-Le suivi scientifique et administratif est assuré par le Service de la santé
-publique.
-3
+- a) le développement des compétences individuelles en matière de santé;
+- b) la protection parentale et infantile;
+- c) la prévention des problèmes de santé liés au vieillissement;
+- d) la santé sexuelle et reproductive;
+- e) la santé scolaire et les soins dentaires scolaires;
+- f) la santé psychique;
+- g) la prévention des addictions;
+- h) la prévention des maladies transmissibles et infectieuses;
+- i) la prévention des maladies non transmissibles et la prévention des accidents;
+- j) la promotion de la santé au travail;
+- k) le soutien aux proches aidants.
 
-Art. 91
+###### Art. 111 Programmes de promotion de la santé et de prévention
 
-Organisation de la commission cantonale d’évaluation
+<sup>1</sup> Au sens de la présente loi, on entend par programmes de promotion de la santé et de prévention des maladies et des accidents la conception et la réalisation de mesures concernant notamment:
 
-Chaque membre de la commission cantonale d’évaluation, y compris le
-président, possède une voix. Les décisions sont prises à la majorité simple
-des membres présents. Le président tranche en cas d’égalité.
-1
+- a) l'information de la population sur les thèmes de santé, les moyens d'assurer un plus grand contrôle sur sa propre santé et d'améliorer celle-ci;
+- b) le dépistage précoce des problèmes de santé;
+- c) le traitement préventif ou précoce des problèmes de santé;
+- d) l'aide et le conseil aux personnes directement concernées, notamment aux parents et aux proches;
+- e) la recherche épidémiologique;
+- f) la formation et le perfectionnement des professionnels de la santé et des autres intervenants chargés de la promotion de la santé et de la prévention des maladies et des accidents.
 
-Pour chaque procédure, les membres de la commission cantonale d’évaluation veillent à annoncer de manière transparente leurs éventuels intérêts
-dans la cause. Cas échéant, le préavis les mentionne.
-2
+<sup>2</sup> Ces mesures doivent être conçues et réalisées dans une perspective interdisciplinaire et de manière coordonnée entre les partenaires publics et privés.
 
-La commission cantonale d’évaluation peut requérir l’appui d’experts qui
-participent sur demande aux séances avec voix consultative.
-3
+###### Art. 112 Rôle de l'Etat
 
-35
+<sup>1</sup> Dans le cadre de la planification sanitaire, le Conseil d'Etat définit la politique cantonale par l’élaboration d'un concept global de promotion de la santé et de prévention des maladies et des accidents en fixant périodiquement les priorités.
 
-800.1
-4
+<sup>2</sup> Le département a notamment les tâches suivantes:
 
-Pour le surplus, la commission cantonale d’évaluation s’organise librement.
+- a) élaboration périodique d'un inventaire de l'état de santé de la population;
+- b) coordination des programmes de promotion de la santé et de prévention des maladies et des accidents;
+- c) encouragement de la recherche dans ce domaine;
+- d) évaluation des programmes appliqués de promotion de la santé et de prévention des maladies et des accidents.
 
-Art. 92
+###### Art. 113 Commission cantonale pour la promotion de la santé
 
-Mission et rôle de la commission cantonale d’évaluation
+<sup>1</sup> Le Conseil d'Etat nomme une commission cantonale pour la promotion de la santé.
 
-La commission cantonale d’évaluation a pour mission générale d’assister
-le Conseil d’Etat et le département dans la mise en œuvre du dispositif de
-régulation des équipements lourds.
-1
+<sup>2</sup> La commission est l'organe consultatif du Conseil d'Etat pour l'élaboration de la politique de promotion de la santé, de prévention des maladies et des accidents et de lutte contre les addictions. Elle veille à la mise en œuvre de cette politique et peut également proposer les mesures qui lui paraissent nécessaires dans ces domaines.
 
-Elle a un rôle de préavis pour les demandes d’autorisation de mise en service d’équipements lourds figurant sur la liste. Elle peut assortir ses préavis
-de conditions particulières au sens de l’article 95 alinéa 2.
-2
+<sup>3</sup> La commission est composée de représentants des différents partenaires en la matière. Elle est présidée par le médecin cantonal.
 
-Elle établit ses préavis en tenant compte des besoins et des études scientifiques existantes.
-3
+###### Art. 114 Financement
 
-Art. 93
+<sup>1</sup> Le département subventionne les programmes de promotion de la santé et de prévention, en complément des moyens prélevés, pour le compte du département, sur la dîme de l'alcool ainsi que des ressources provenant du fonds pour la promotion cantonale de la santé.
 
-Suivi de l'évolution de l'offre
+###### Art. 115 Fonds pour la promotion cantonale de la santé
 
-Le département met en place, avec l’appui de la commission cantonale
-d’évaluation, un dispositif de veille et de suivi régulier de l’évolution de l’offre
-en équipements lourds et d’identification des situations problématiques.
-1
+<sup>1</sup> Le fonds est financé par un droit spécial perçu sur les actes, décisions, permis et patentes délivrés par les autorités administratives et judiciaires, selon un barème établi dans un arrêté du Conseil d'Etat.
 
-Art. 94
+<sup>2</sup> Le Conseil d'Etat fixe par voie d'ordonnance les modalités de gestion, d'utilisation et de contrôle du fonds.
 
-Dépôt de la demande
+## 7.2 Dispositions spécifiques
 
-L’exploitant qui souhaite mettre en service un équipement figurant sur la
-liste adresse une demande motivée au département, par l’intermédiaire du
-service de la santé publique.
-1
+###### Art. 116 Développement des compétences individuelles en matière de santé
 
-L’exploitant fournit au Service de la santé publique toutes les informations
-nécessaires au traitement de sa demande.
-2
+<sup>1</sup> Le développement des compétences individuelles en matière de santé vise à donner aux personnes davantage de connaissances afin de gérer leur propre santé et leur environnement et de procéder à des choix judicieux.
 
-Une fois le dossier constitué, le Service de la santé publique le transmet à
-la commission cantonale d’évaluation.
-3
+<sup>2</sup> Ces démarches commencent dès l'enfance et s'adressent à l'ensemble de la population.
 
-Art. 95
+<sup>3</sup> Elles concernent notamment les domaines de l’alimentation et du mouvement, la santé bucco-dentaire, la santé des personnes âgées, la santé sexuelle, la santé psychique, les addictions et les maladies transmissibles et non transmissibles.
 
-Procédure d'autorisation
+###### Art. 117 Protection parentale et infantile
 
-Le Conseil d’Etat accorde l’autorisation si les critères cumulatifs suivants
-sont remplis:
-1
+<sup>1</sup> La protection parentale et infantile doit permettre à chaque enfant de naître et de se développer dans les meilleures conditions possibles pour les parents et l'enfant.
 
-a)
-b)
+<sup>2</sup> Elle se réalise en particulier sous la forme d'aide et de conseils aux futurs parents et aux familles, d'examens de contrôle nécessaires et de mesures visant à prévenir toute forme de maltraitance. Les prestations y relatives reconnues dans le cadre du mandat de prestations du canton sont dispensées gratuitement.
 
-c)
-36
+<sup>3</sup> Demeurent réservées les dispositions du Code civil suisse et de la législation cantonale relatives à la protection de la jeunesse.
 
-la mise en service de l’équipement lourd répond à un besoin de santé
-publique avéré;
-les coûts induits à charge de l’assurance obligatoire des soins, des
-pouvoirs publics ou des patients sont proportionnés par rapport au bénéfice sanitaire attendu;
-le requérant dispose du personnel qualifié requis.
+###### Art. 118 Prévention des problèmes de santé liés au vieillissement
 
-800.1
-Le Conseil d’Etat peut assortir l’autorisation de conditions, en particulier la
-mise en place d’une convention de collaboration entre les exploitants d’équipements ou l’obligation d’une disponibilité de l’équipement lourd dans des
-horaires particuliers.
-2
+<sup>1</sup> L'Etat soutient et encourage les mesures de promotion de la santé et de prévention en faveur des personnes âgées, visant à maintenir et à prolonger leur autonomie, si possible dans leur cadre de vie habituel.
 
-Les décisions du Conseil d’Etat doivent être rendues dans un délai de 6
-mois à compter de la transmission du dossier complet à la commission can tonale d’évaluation. Ces décisions sont susceptibles d’un recours de droit
-administratif auprès du Tribunal cantonal.
-3
+<sup>2</sup> L'Etat soutient et encourage les mesures d'hygiène bucco-dentaire en faveur des personnes âgées.
 
-Art. 96
+<sup>3</sup> Le Conseil d'Etat définit par voie d'ordonnance l'organisation des soins dentaires dans les institutions de soins de longue durée.
 
-Emoluments
+###### Art. 119 Mesures visant à éviter l’abandon de nouveau-nés
 
-L’examen de la requête et le refus ou la délivrance d’une autorisation
-donnent lieu à la perception d’un émolument à la charge du requérant, dont
-le montant est fixé par le Conseil d’Etat.
-1
+<sup>1</sup> Le canton favorise les mesures permettant d’éviter l’abandon de nouveau-nés, et notamment:
 
-Art. 97
+- a) les mesures anonymes d’aide à la grossesse;
+- b) les mesures anonymes d’aide à la naissance, telles que l’accouchement confidentiel;
+- c) les mesures anonymes ou non d’aide après la naissance, telles que le placement temporaire, l’adoption, ou d’autres mesures;
+- d) l’information ciblée et l’accompagnement en cas de grossesse en situation de détresse;
+- e) l’installation d’une boîte à bébé qui doit concilier sécurité médicale, facilité d’accès, discrétion et anonymat. Le dispositif est neutre sur les plans politique, idéologique et religieux.
 
-Registre et devoir d'information
+###### Art. 120 Santé sexuelle et reproductive
 
-Le département constitue et tient à jour un registre des équipements lourds
-autorisés.
-1
+<sup>1</sup> L'Etat soutient les mesures d'information et d'éducation sexuelles et de planning familial.
 
-Les exploitants d’équipements sont tenus de communiquer au Service de
-la santé publique les informations nécessaires à la tenue de ce registre, selon les instructions du département.
-2
+<sup>2</sup> Le Conseil d'Etat définit les lignes directrices de l'éducation en matière de santé sexuelle et reproductive.
 
-3
+###### Art. 121 Santé scolaire et soins dentaires scolaires
 
-Ce registre est mis à disposition du public.
+<sup>1</sup> Les mesures de santé scolaire comprennent en particulier la surveillance de l'état de santé des élèves fréquentant les établissements scolaires publics et privés, ainsi que la promotion de la santé à l’école.
 
-Art. 98
+<sup>2</sup> Les mesures de santé scolaire sont mises en œuvre par les médecins scolaires désignés par le Conseil d'Etat, les infirmières scolaires et les autres professionnels de la santé, en collaboration avec le corps enseignant et les parents.
 
-Contrôle et sanctions
+<sup>3</sup> Le Conseil d'Etat définit par voie d'ordonnance les tâches et l'organisation de la santé scolaire.
 
-Le département est chargé du contrôle du respect du chapitre 5.5. Le Service de la santé publique peut notamment effectuer des visites sur site.
-1
+<sup>4</sup> Le Conseil d'Etat définit par voie d'ordonnance l'organisation des soins dentaires scolaires, les mesures préventives et thérapeutiques dans ce domaine, les prestations prises en charge par l'Etat ou les communes et les conditions de ces prises en charge.
 
-En cas de non-respect du chapitre 5.5, les sanctions prévues au chapitre 9
-sont applicables.
-2
+###### Art. 122 Santé psychique
 
-6 Mesures médicales spéciales et recherche
-Art. 99
+<sup>1</sup> L'Etat soutient des programmes:
 
-Procréation médicalement assistée
+- a) de promotion de la santé psychique;
+- b) de prévention des troubles du développement et des maladies psychiques;
+- c) d'assistance aux personnes confrontées à une souffrance existentielle pouvant notamment les conduire à des actes suicidaires.
 
-La pratique de la procréation médicalement assistée s'effectue en conformité avec le droit fédéral et elle est soumise à autorisation du département.
-1
+###### Art. 123 Prévention des addictions
 
-La surveillance relève de la compétence du département, conformément
-aux dispositions de la loi fédérale.
-2
+<sup>1</sup> L'Etat soutient des programmes de prévention du tabagisme, de l'alcoolisme, des toxicomanies, de l’addiction aux jeux excessifs et d’autres addictions, en particulier les mesures d'aide et de soutien à l'intention des jeunes.
 
-37
+<sup>2</sup> La vente de cigarettes électroniques jetables est interdite. \*
 
-800.1
-Art. 100
-1
+<sup>3</sup> Toute contravention à l'alinéa 2 est passible d'une sanction en vertu de l'article 137 appliqué par analogie. \*
 
-Analyse génétique humaine
+###### Art. 124 Prévention des maladies transmissibles et infectieuses
 
-L'analyse génétique humaine s'effectue en conformité avec le droit fédéral.
+<sup>1</sup> L'Etat organise la prévention des maladies transmissibles et infectieuses.
 
-Le département veille à ce qu'il existe des services d'information et de
-conseil indépendants en matière d'analyse prénatale, dont le personnel dispose des connaissances nécessaires en la matière.
-2
+<sup>2</sup> Il soutient les mesures d'information concernant ces maladies et encourage, suivant les cas, leur prévention par des vaccinations. Dans le cadre du droit fédéral, l'Etat peut, dans certaines situations exceptionnelles, rendre des vaccinations obligatoires. Il prend en charge le coût des vaccinations qu'il impose.
 
-Art. 101
+###### Art. 125 Prévention des maladies non transmissibles et prévention des accidents
 
-Interruption de grossesse
+<sup>1</sup> L'Etat soutient des programmes de prévention des maladies non transmissibles et des programmes de prévention des accidents et encourage en particulier les mesures d'information et de sensibilisation les concernant.
 
-Les interruptions de grossesse doivent être effectuées en conformité avec
-les dispositions du Code pénal suisse.
-1
+###### Art. 126 Promotion de la santé au travail
 
-Toute interruption de grossesse doit être annoncée à des fins statistiques
-au médecin cantonal, en respectant l'anonymat de la femme concernée.
-2
+<sup>1</sup> L'Etat encourage les mesures de promotion de la santé au travail dans tous les secteurs d'activité professionnelle.
 
-Art. 102
-1
+<sup>2</sup> Demeure réservée la législation spécifique concernant la protection de la santé et la sécurité au travail.
 
-Stérilisation de personnes
+###### Art. 127 Soutien aux proches aidants
 
-La stérilisation de personnes s'effectue en conformité avec le droit fédéral.
+<sup>1</sup> L'Etat soutient les actions de sensibilisation des proches aidants.
 
-Le médecin qui a stérilisé une personne sous curatelle de portée générale
-ou durablement incapable de discernement l'annonce dans les 30 jours au
-médecin cantonal.
-2
+<sup>2</sup> L'Etat reconnaît les proches aidants et les bénévoles qui leur viennent en aide comme des acteurs importants du maintien à domicile.
 
-L'annonce ne doit pas contenir de données permettant d'identifier des personnes.
-3
+<sup>3</sup> L'Etat encourage le développement des prestations de répit en faveur des proches aidants.
 
-Art. 103
+<sup>4</sup> L'Etat peut participer au financement de prestations en faveur des proches aidants.
 
-Prélèvement et transplantation
+###### Art. 128 Modalités de mise en oeuvre
 
-Le prélèvement et l'implantation d'organes, de tissus et de cellules ainsi
-que les transfusions de sang s'effectuent en conformité avec le droit fédéral.
-1
+<sup>1</sup> Le Conseil d'Etat fixe par voie d'ordonnance les modalités de mise en œuvre des dispositions relatives à la promotion de la santé et à la prévention.
 
-Les établissements hospitaliers concernés désignent un coordinateur local
-et organisent les programmes de perfectionnement professionnel et de formation continue du personnel médical.
-2
+<sup>2</sup> Le Conseil d'Etat peut déléguer par voie de convention l'exécution de tâches de promotion de la santé et de prévention des maladies et des accidents à des organismes publics ou privés, en précisant les tâches déléguées, les objectifs à atteindre et le mode de financement.
 
-Pour la personne vivante mineure ou incapable de discernement, le prélèvement et l’implantation de tissus et de cellules régénérables sont réglés
-comme suit:
-3
+## 7.3 Lutte contre les maladies transmissibles
 
-a)
-b)
+###### Art. 129 Autorités
 
-38
+<sup>1</sup> Par l'intermédiaire du médecin cantonal et du Service de la santé publique, le département est chargé de l'application de la législation fédérale relative à la lutte contre les maladies transmissibles.
 
-le médecin cantonal est l’autorité compétente indépendante au sens
-de la loi fédérale sur la transplantation;
-la procédure sommaire selon le Code de procédure civile suisse est
-applicable;
+<sup>2</sup> Le médecin cantonal remplit les tâches nécessaires pour lutter contre les maladies transmissibles prévues par la législation fédérale, notamment:
 
-800.1
-c)
+- a) il assume la coordination entre la Confédération, les cantons et les organes concernés au niveau cantonal et communal;
+- b) il ordonne en particulier:
+  -  les enquêtes épidémiologiques et la surveillance médicale,
+  -  l'isolement des malades ou leur transfert dans une institution sanitaire,
+  -  la mise en quarantaine des personnes concernées,
+  -  la désinfection des locaux publics ou privés,
+  -  toutes autres mesures justifiées par les circonstances, notamment la réquisition de professionnels de la santé en cas d'épidémie ou de pandémie;
+- c) il est responsable de l'application des dispositions sur la déclaration des maladies transmissibles.
 
-l’autorisation délivrée par le médecin cantonal peut être déférée, dans
-les dix jours dès sa communication, au Tribunal cantonal, par voie
-d’appel au sens du Code de procédure civile suisse.
+<sup>3</sup> Le Conseil d'Etat précise, par voie d'ordonnance, les modalités d'application de la législation fédérale sur la lutte contre les maladies transmissibles, notamment les compétences du médecin cantonal, du Service de la santé publique, des communes, des médecins de districts et des institutions sanitaires.
 
-L'Etat soutient des campagnes d'information visant à favoriser les dons
-d'organes et tient un registre cantonal des donneurs qu’il met à disposition
-des professionnels concernés dans les hôpitaux.
-4
+###### Art. 130 Commission de coordination
 
-Art. 104
+<sup>1</sup> Le Conseil d'Etat nomme une commission de coordination pour la lutte contre les maladies transmissibles.
 
-Recherche sur l'être humain
+<sup>2</sup> Celle-ci coordonne l'activité des services de médecine humaine, de médecine vétérinaire et de contrôle des denrées alimentaires, qui participent à la lutte contre les maladies transmissibles.
 
-La recherche biomédicale avec des personnes s’effectue en conformité
-avec le droit fédéral.
-1
+<sup>3</sup> Le Conseil d'Etat définit la composition, le mode de fonctionnement et les tâches de cette commission.
 
-Art. 105
+###### Art. 131 Couverture des frais
 
-Protocoles de recherche
+<sup>1</sup> Le département prend en charge les frais engendrés par les mesures de lutte contre les maladies transmissibles, notamment les mesures de prévention en cas d'épidémie, si ces frais ne peuvent être imputés à des tiers.
 
-Le département désigne les commissions d'éthique de la recherche sur
-l’être humain, cantonales ou extra-cantonales, ayant la compétence d'approuver un projet de recherche biomédicale conformément à la législation
-fédérale.
-1
+<sup>2</sup> Les analyses microbiologiques effectuées dans un but épidémiologique sont gratuites pour les personnes domiciliées dans le canton.
 
-Art. 106
+<sup>3</sup> Si la source d'infection est détectée au sein d'un commerce ou d'une entreprise qui fabrique, traite, entrepose, transporte ou distribue des denrées alimentaires, les frais provoqués par l'enquête épidémiologique du personnel et ceux de désinfection sont à la charge de ceux-ci.
 
-Télémédecine
+###### Art. 132 Obligation de déclarer des maladies transmissibles
 
-On entend par télémédecine une forme de pratique médicale à distance
-utilisant les technologies de l'information et de la télécommunication, qui met
-en rapport un patient avec un ou plusieurs professionnels de la santé ou plusieurs professionnels de la santé entre eux. N’est pas considérée comme de
-la télémédecine la transmission de données sur un réseau sécurisé au sein
-d’une institution sanitaire, respectivement d’une institution sanitaire vers l’extérieur.
-1
+<sup>1</sup> Les professionnels de la santé soumis à l'obligation de déclarer des maladies transmissibles doivent, dans les délais, annoncer au médecin cantonal et/ou à l’office fédéral en charge de la santé publique les cas de maladies prévues dans la législation fédérale.
 
-Le cas échéant, le patient doit être informé que la télémédecine est utilisée
-dans sa prise en charge.
-2
+###### Art. 133 Cimetières, inhumation, incinération et exhumation
 
-Le traitement des données du patient recueillies de cette manière est soumise à la législation fédérale et cantonale sur la protection des données personnelles.
-3
+<sup>1</sup> Les cimetières et les autres lieux de sépulture relèvent de la compétence des autorités communales.
 
-Art. 107
+<sup>2</sup> En vue de protéger la santé publique, en particulier d'éviter la propagation de maladies transmissibles, les conditions d'inhumation, d'incinération, de transport des cadavres ainsi que d'interventions pratiquées sur eux font l'objet d'une ordonnance du Conseil d'Etat.
 
-Enseignement
+<sup>3</sup> Le département fixe les conditions à respecter sous l’angle de la santé publique par les entreprises de pompes funèbres. Ces dernières sont en outre soumises aux dispositions concernant les mesures disciplinaires.
 
-La participation du patient à l'enseignement requiert son consentement ou
-celui de son représentant. Ce consentement peut être révoqué en tout
-temps sans conséquence négative sur la prise en charge du patient.
-1
+<sup>4</sup> En dehors des cimetières et des lieux prévus à cet effet par l'autorité communale, tout dépôt ou dispersion de cendres d'êtres humains à des fins commerciales est interdit sur l'ensemble du territoire cantonal.
 
-Si l'enseignement fait l'objet d'un enregistrement sonore ou visuel, le patient doit en être informé préalablement et donner son accord.
-2
+## 7.4 Fumée passive
 
-39
+###### Art. 134 Principes généraux
 
-800.1
-L'enseignement doit être donné dans le respect de la dignité et de la
-sphère privée du patient.
-3
+<sup>1</sup> Il est interdit de fumer du tabac, du cannabis légal et autres produits, de consommer du tabac chauffé et de vapoter dans tous les lieux fermés publics ou à usage public, en particulier dans:
 
-Art. 108
+- a) les bâtiments ou locaux publics appartenant aux collectivités publiques;
+- b) les écoles et autres établissements de formation;
+- c) les bâtiments ou locaux dédiés à la culture, aux sports et aux loisirs;
+- d) les institutions sanitaires;
+- e) les établissements d'hôtellerie et de restauration, y compris les bars, cabarets et discothèques;
+- f) les transports publics.
 
-Constatation de la mort
+<sup>2</sup> Est réservée la possibilité d'aménager des espaces fermés et suffisamment ventilés pour les fumeurs (fumoirs). Ces espaces ne sont pas destinés au service de nourriture, de boissons ou d'autres prestations qui nécessitent une présence régulière de personnel.
 
-Le permis d'inhumer ou d'incinérer une personne décédée ne peut être délivré que sur la base d'un certificat de décès établi par un médecin autorisé à
-pratiquer dans le canton.
-1
+###### Art. 135 Exceptions
 
-En cas de mort suspecte, soit lorsque les indices laissent présumer que le
-décès n'est pas dû à une cause naturelle, et notamment qu'une infraction a
-été commise, ou que l'identité du cadavre n'est pas connue ou en cas de
-mort par maladie transmissible présentant un risque pour la santé publique,
-le médecin avise les autorités compétentes pour procéder à l’inspection légale.
-2
+<sup>1</sup> Le Conseil d'Etat peut prévoir des exceptions pour tenir compte de situations particulières telles que:
 
-Le Conseil d'Etat fixe par voie d'ordonnance les modalités de constatation
-de la mort.
-3
+- a) les chambres d'établissements médico-sociaux;
+- b) les chambres d'hôtel et des lieux d'hébergement;
+- c) les cellules des prisons.
 
-Art. 109
+###### Art. 136 Publicité pour le tabac
 
-Autopsie
+<sup>1</sup> La publicité pour les produits du tabac, la cigarette électronique, la vaporette, le cannabis légal, les produits nicotiniques et autres produits à fumer est interdite sur le domaine et dans les lieux publics, sur le domaine privé visible du domaine public, dans les salles de cinéma, lors de manifestations culturelles et sportives. \*
 
-Une autopsie ne peut être pratiquée que si le défunt ou ses proches y ont
-consenti.
-1
+<sup>2</sup> La publicité pour les produits du tabac, la cigarette électronique, la vaporette, le cannabis légal, les produits nicotiniques et autres produits à fumer qui atteint les mineurs est également interdite dans les lieux privés accessibles au public. \*
 
-Lorsque l'intérêt de la santé publique l'exige, le médecin cantonal peut ordonner une autopsie.
-2
+###### Art. 137 Sanctions
 
-Les proches peuvent obtenir et se faire expliquer le résultat de l'autopsie
-pour autant qu’un intérêt légitime puisse leur être reconnu, sauf si le défunt
-s’y était opposé. Les dispositions relatives au secret professionnel s’appliquent.
-3
+<sup>1</sup> Toute contravention aux articles 134 à 136, notamment par les responsables de l'exploitation des lieux publics visés aux articles 134 et 136, est passible d'une amende jusqu'à 20'000 francs. Le Conseil d’Etat fixe par voie d’arrêté les montants retenus par catégorie d’infraction.
 
-4
+<sup>2</sup> Dans les cas clairs, les polices municipales rendent un prononcé pénal administratif sans audition préalable du contrevenant, en la forme d'un mandat de répression sommairement motivé aux conditions de l’article 34j de la loi sur la procédure et la juridiction administratives (LPJA).
 
-Demeurent réservées les décisions des autorités pénales.
+<sup>3</sup> Dans les autres cas, le département rend un prononcé pénal après instruction.
 
-7 Promotion de la santé et prévention
-7.1 Dispositions générales
-Art. 110
+<sup>4</sup> Indépendamment des sanctions prévues au présent article, le département peut prendre toute mesure propre à faire cesser un état de fait contraire au droit.
 
-Objet
+###### Art. 138 Modalités d'application
 
-Le chapitre 7 vise la promotion de la santé et la prévention des maladies et
-des accidents en encourageant la responsabilité individuelle et la solidarité
-collective.
-1
+<sup>1</sup> Les polices municipales sont responsables du contrôle de l’application des dispositions sur la fumée passive. Le canton peut intervenir à titre subsidiaire.
 
-40
+<sup>2</sup> Le Conseil d'Etat précise, par voie d'ordonnance, les modalités d'application des dispositions sur la fumée passive notamment les aspects techniques liés à l'application de l'article 134 alinéa 2, les exceptions mentionnées à l'article 135 ainsi que les autorités chargées des contrôles et de la répression des contraventions.
 
-800.1
-2
+## 7.5 Registres de santé publique
 
-Il a notamment pour objet:
+###### Art. 139 Registres de santé publique
 
-a)
-b)
-c)
-d)
-e)
-f)
-g)
-h)
-i)
-j)
-k)
+<sup>1</sup> L’Etat gère et finance un registre cantonal des maladies oncologiques, conformément à la législation fédérale.
 
-le développement des compétences individuelles en matière de santé;
-la protection parentale et infantile;
-la prévention des problèmes de santé liés au vieillissement;
-la santé sexuelle et reproductive;
-la santé scolaire et les soins dentaires scolaires;
-la santé psychique;
-la prévention des addictions;
-la prévention des maladies transmissibles et infectieuses;
-la prévention des maladies non transmissibles et la prévention des accidents;
-la promotion de la santé au travail;
-le soutien aux proches aidants.
+<sup>2</sup> Le registre cantonal des maladies oncologiques communique les résultats aux programmes de dépistage précoce, ainsi que les données nécessaires à l’assurance qualité conformément à la LEMO.
 
-Art. 111
+<sup>3</sup> L’Etat peut créer et financer d’autres registres relatifs à des maladies non transmissibles très répandues ou particulièrement dangereuses, ou à d’autres maladies ayant un impact sur la santé publique, par exemple le diabète. Pour ces registres, les dispositions de la législation fédérale s’appliquent par analogie.
 
-Programmes de promotion de la santé et de prévention
+<sup>4</sup> Les principes de proportionnalité, de consentement et de protection des données sont garantis, notamment l’accès, la modification et l’annulation de données.
 
-Au sens de la présente loi, on entend par programmes de promotion de la
-santé et de prévention des maladies et des accidents la conception et la réalisation de mesures concernant notamment:
-1
+<sup>5</sup> Les registres de santé publique ont accès aux registres cantonaux de l’état civil ou de la population, dans la mesure nécessaire à la collecte et à la vérification des données qu’ils traitent.
 
-a)
+<sup>6</sup> Le Conseil d’Etat fixe par voie d’ordonnance, dans la mesure où la législation fédérale ne le prévoit pas:
 
-b)
-c)
-d)
-e)
-f)
+- a) le contenu des registres;
+- b) l’exploitant et le financement des registres;
+- c) la liste des déclarants soumis à l’obligation de déclarer;
+- d) les modalités de collecte, de vérification, de traitement et d’archivage des données;
+- e) la communication des données à l’organe national d’enregistrement ou à des tiers.
 
-l'information de la population sur les thèmes de santé, les moyens
-d'assurer un plus grand contrôle sur sa propre santé et d'améliorer
-celle-ci;
-le dépistage précoce des problèmes de santé;
-le traitement préventif ou précoce des problèmes de santé;
-l'aide et le conseil aux personnes directement concernées, notamment
-aux parents et aux proches;
-la recherche épidémiologique;
-la formation et le perfectionnement des professionnels de la santé et
-des autres intervenants chargés de la promotion de la santé et de la
-prévention des maladies et des accidents.
+# 8 Médicaments et dispositifs médicaux
 
-Ces mesures doivent être conçues et réalisées dans une perspective interdisciplinaire et de manière coordonnée entre les partenaires publics et privés.
-2
+###### Art. 140 Objet
 
-41
+<sup>1</sup> Le département assume les tâches prévues par la législation fédérale relative à la fabrication, à la mise sur le marché et au commerce de détail de médicaments et de dispositifs médicaux, ainsi qu’au contrôle ultérieur de ces derniers.
 
-800.1
-Art. 112
+<sup>2</sup> Il procède aux contrôles nécessaires et délivre les autorisations.
 
-Rôle de l'Etat
+<sup>3</sup> Le Conseil d'Etat précise, par voie d'ordonnance, les modalités d'application de la législation fédérale sur les médicaments et les dispositifs médicaux, notamment les compétences du Service de la santé publique, du médecin cantonal et du pharmacien cantonal, ainsi que les obligations des professionnels de la santé et des institutions sanitaires.
 
-Dans le cadre de la planification sanitaire, le Conseil d'Etat définit la politique cantonale par l’élaboration d'un concept global de promotion de la santé et de prévention des maladies et des accidents en fixant périodiquement
-les priorités.
-1
+###### Art. 141 Autorisation de fabrication
 
-2
+<sup>1</sup> Sous réserve des dérogations prévues par la législation fédérale, la fabrication de médicaments est soumise à autorisation délivrée par l'Institut suisse des produits thérapeutiques (ci-après: l'institut) ou, dans le cadre des attributions cantonales, par le département.
 
-Le département a notamment les tâches suivantes:
+<sup>2</sup> Les conditions de délivrance de l'autorisation et les exigences en matière de fabrication sont régies par la législation fédérale.
 
-a)
-b)
-c)
-d)
+###### Art. 142 Autorisation de mise sur le marché
 
-élaboration périodique d'un inventaire de l'état de santé de la population;
-coordination des programmes de promotion de la santé et de prévention des maladies et des accidents;
-encouragement de la recherche dans ce domaine;
-évaluation des programmes appliqués de promotion de la santé et de
-prévention des maladies et des accidents.
+<sup>1</sup> La mise sur le marché des médicaments est soumise à autorisation délivrée par l'institut, sous réserve des exceptions prévues par la législation fédérale.
 
-Art. 113
+<sup>2</sup> Est soumise à autorisation du département la mise sur le marché des médicaments produits selon une formule propre à l'établissement titulaire d'une autorisation de fabrication.
 
-Commission cantonale pour la promotion de la santé
+<sup>3</sup> L'autorisation de mise sur le marché de préparations magistrales est incluse dans l'autorisation de commerce de détail.
 
-Le Conseil d'Etat nomme une commission cantonale pour la promotion de
-la santé.
-1
+<sup>4</sup> Le département peut interdire la fabrication et/ou la mise sur le marché de médicaments préparés d'après une formule magistrale, officinale ou d'après une formule propre à l'établissement titulaire d'une autorisation de fabrication s'ils sont inadaptés ou s'ils présentent un danger pour la santé.
 
-La commission est l'organe consultatif du Conseil d'Etat pour l'élaboration
-de la politique de promotion de la santé, de prévention des maladies et des
-accidents et de lutte contre les addictions. Elle veille à la mise en œuvre de
-cette politique et peut également proposer les mesures qui lui paraissent nécessaires dans ces domaines.
-2
+###### Art. 143 Prescription et administration de médicaments
 
-La commission est composée de représentants des différents partenaires
-en la matière. Elle est présidée par le médecin cantonal.
-3
+<sup>1</sup> La législation fédérale énonce la liste des professionnels de la santé autorisés à prescrire des médicaments soumis à ordonnance, chacun dans les limites de ses compétences.
 
-Art. 114
+<sup>2</sup> Le département peut également établir des listes de médicaments pouvant être prescrits par d’autres professionnels de la santé et à quelles conditions.
 
-Financement
+<sup>3</sup> Les ordonnances médicales sont exécutées sous la responsabilité d’un pharmacien dans une officine.
 
-Le département subventionne les programmes de promotion de la santé et
-de prévention, en complément des moyens prélevés, pour le compte du département, sur la dîme de l'alcool ainsi que des ressources provenant du
-fonds pour la promotion cantonale de la santé.
-1
+<sup>4</sup> Avant d'exécuter une ordonnance, le pharmacien doit vérifier qu'elle:
 
-Art. 115
+- a) a été délivrée par un professionnel autorisé et porte son nom et l'adresse de son cabinet;
+- b) indique la désignation (nom de spécialité), la teneur en substances actives et la forme galénique du médicament, la taille et la quantité des emballages à remettre ainsi que la posologie;
+- c) est un original daté et signé ou porte une signature électronique qualifiée avec horodatage électronique qualifié au sens de la loi fédérale sur la signature électronique (SCSE).
 
-Fonds pour la promotion cantonale de la santé
+<sup>5</sup> Le pharmacien peut vérifier l'identité du patient auquel il remet les substances soumises à contrôle selon l’ordonnance fédérale sur le contrôle des stupéfiants (OCStup).
 
-Le fonds est financé par un droit spécial perçu sur les actes, décisions,
-permis et patentes délivrés par les autorités administratives et judiciaires,
-selon un barème établi dans un arrêté du Conseil d'Etat.
-1
+<sup>6</sup> Les professionnels de la santé sont tenus de contribuer à la lutte contre l'usage inadéquat et dangereux des médicaments, en particulier en matière de résistance aux antibiotiques. Dans la mesure du possible, ils favorisent l'utilisation de génériques.
 
-42
+###### Art. 144 Remise de médicaments
 
-800.1
-Le Conseil d'Etat fixe par voie d'ordonnance les modalités de gestion, d'utilisation et de contrôle du fonds.
-2
+<sup>1</sup> La remise des médicaments doit avoir lieu en pharmacie ou, dans la mesure fixée par la législation fédérale, en droguerie ou auprès des autres personnes désignées par le droit fédéral. Sont réservés les médicaments rangés par l'institut dans la catégorie des médicaments en vente libre.
 
-7.2 Dispositions spécifiques
-Art. 116
+<sup>2</sup> La remise des médicaments par les professionnels de la santé autorisés au sens de l’article 143 alinéa 1 pour l'instauration immédiate d'un traitement est autorisée uniquement pour répondre à une situation d’urgence et dans des quantités appropriées.
 
-Développement des compétences individuelles en matière de
-santé
+<sup>3</sup> En cas de soupçon de violation de l’alinéa 2, le pharmacien cantonal peut consulter les documents utiles, notamment les factures des fournisseurs et les factures adressées aux assureurs.
 
-Le développement des compétences individuelles en matière de santé vise
-à donner aux personnes davantage de connaissances afin de gérer leur
-propre santé et leur environnement et de procéder à des choix judicieux.
-1
+<sup>4</sup> Le Conseil d'Etat fixe par voie d'ordonnance les conditions auxquelles ces professionnels de la santé sont autorisés à tenir une pharmacie. Il tient compte en particulier des possibilités d'accès des patients à une pharmacie.
 
-Ces démarches commencent dès l'enfance et s'adressent à l'ensemble de
-la population.
-2
+###### Art. 145 Fausses ordonnances
 
-Elles concernent notamment les domaines de l’alimentation et du mouvement, la santé bucco-dentaire, la santé des personnes âgées, la santé
-sexuelle, la santé psychique, les addictions et les maladies transmissibles et
-non transmissibles.
-3
+<sup>1</sup> Les ordonnances falsifiées sont remises au pharmacien cantonal.
 
-Art. 117
+<sup>2</sup> Afin d’empêcher l'utilisation d'ordonnances falsifiées contenant la prescription d'un médicament soumis à la LStup, le pharmacien cantonal peut, après vérification, communiquer aux pharmaciens et/ou aux médecins du canton l’identité, l’adresse et la date de naissance du patient figurant sur une ordonnance falsifiée, de même que les médicaments prescrits.
 
-Protection parentale et infantile
+<sup>3</sup> Les destinataires de l’information ne peuvent utiliser les données à d’autres fins que celles d’empêcher l’utilisation d’ordonnances falsifiées contenant la prescription d'un médicament au sens de l'alinéa 2. Après un délai de six mois, les communications sont détruites.
 
-La protection parentale et infantile doit permettre à chaque enfant de naître
-et de se développer dans les meilleures conditions possibles pour les parents et l'enfant.
-1
+<sup>4</sup> Lorsqu’il existe de fortes suspicions que la personne utilise des ordonnances falsifiées en dehors du canton, le pharmacien cantonal peut transmettre ces informations aux autorités compétentes d’autres cantons.
 
-Elle se réalise en particulier sous la forme d'aide et de conseils aux futurs
-parents et aux familles, d'examens de contrôle nécessaires et de mesures
-visant à prévenir toute forme de maltraitance. Les prestations y relatives reconnues dans le cadre du mandat de prestations du canton sont dispensées
-gratuitement.
-2
+<sup>5</sup> La loi sur l'information du public, la protection des données et l'archivage (LIPDA) est par ailleurs applicable.
 
-Demeurent réservées les dispositions du Code civil suisse et de la législation cantonale relatives à la protection de la jeunesse.
-3
+###### Art. 146 Abus de médicaments \*
 
-Art. 118
+<sup>1</sup> Avec le consentement du patient, le médecin traitant peut requérir l'aide des autorités de santé pour limiter, en cas d'abus manifeste, l'accès de l'intéressé aux médicaments, notamment aux médicaments psychotropes et stimulants. \*
 
-Prévention des problèmes de santé liés au vieillissement
+<sup>2</sup> Si l'abus est dangereux pour autrui ou pour le patient lui-même, le consentement du patient n'est pas nécessaire.
 
-L'Etat soutient et encourage les mesures de promotion de la santé et de
-prévention en faveur des personnes âgées, visant à maintenir et à prolonger
-leur autonomie, si possible dans leur cadre de vie habituel.
-1
+###### Art. 147 Vente par correspondance
 
-L'Etat soutient et encourage les mesures d'hygiène bucco-dentaire en faveur des personnes âgées.
-2
+<sup>1</sup> La vente par correspondance de médicaments est en principe interdite.
 
-43
+<sup>2</sup> Aux conditions prévues par la législation fédérale, le département est compétent pour délivrer une autorisation de vente par correspondance.
 
-800.1
-Le Conseil d'Etat définit par voie d'ordonnance l'organisation des soins
-dentaires dans les institutions de soins de longue durée.
-3
+###### Art. 148 Autorisation du commerce de détail
 
-Art. 119
+<sup>1</sup> Le commerce de détail des médicaments est soumis à l'autorisation du département.
 
-Mesures visant à éviter l’abandon de nouveau-nés
+<sup>2</sup> Cette autorisation n'est délivrée qu'aux personnes qui possèdent les titres, qualifications et les connaissances nécessaires et qui disposent des locaux et des équipements appropriés.
 
-Le canton favorise les mesures permettant d’éviter l’abandon de nouveaunés, et notamment:
-1
+<sup>3</sup> Le Conseil d'Etat fixe par voie d'ordonnance les exigences requises.
 
-a)
-b)
-c)
-d)
-e)
+###### Art. 149 Publicité
 
-les mesures anonymes d’aide à la grossesse;
-les mesures anonymes d’aide à la naissance, telles que l’accouchement confidentiel;
-les mesures anonymes ou non d’aide après la naissance, telles que le
-placement temporaire, l’adoption, ou d’autres mesures;
-l’information ciblée et l’accompagnement en cas de grossesse en situation de détresse;
-l’installation d’une boîte à bébé qui doit concilier sécurité médicale, facilité d’accès, discrétion et anonymat. Le dispositif est neutre sur les
-plans politique, idéologique et religieux.
+<sup>1</sup> La publicité pour les médicaments et dispositifs médicaux est autorisée dans les limites prévues par la législation fédérale.
 
-Art. 120
+###### Art. 150 Stockage du sang et des produits sanguins
 
-Santé sexuelle et reproductive
+<sup>1</sup> Les institutions qui entendent stocker du sang et des produits sanguins doivent être au bénéfice d'une autorisation délivrée par le département.
 
-L'Etat soutient les mesures d'information et d'éducation sexuelles et de
-planning familial.
-1
+<sup>2</sup> Le Conseil d'Etat fixe les conditions d'octroi et la procédure d'autorisation.
 
-Le Conseil d'Etat définit les lignes directrices de l'éducation en matière de
-santé sexuelle et reproductive.
-2
+###### Art. 151 Surveillance et inspection
 
-Art. 121
+<sup>1</sup> Par l'intermédiaire du pharmacien cantonal, le département s'assure que les conditions d'octroi des autorisations délivrées dans le cadre des attributions cantonales sont respectées, en effectuant des contrôles périodiques ou inopinés.
 
-Santé scolaire et soins dentaires scolaires
+<sup>2</sup> Le pharmacien cantonal est habilité à inspecter les lieux où sont fabriqués, entreposés ou délivrés des médicaments et dispositifs médicaux.
 
-Les mesures de santé scolaire comprennent en particulier la surveillance
-de l'état de santé des élèves fréquentant les établissements scolaires publics et privés, ainsi que la promotion de la santé à l’école.
-1
+<sup>3</sup> Le département peut déléguer une partie de ces tâches à un organisme indépendant.
 
-Les mesures de santé scolaire sont mises en œuvre par les médecins sco laires désignés par le Conseil d'Etat, les infirmières scolaires et les autres
-professionnels de la santé, en collaboration avec le corps enseignant et les
-parents.
-2
+###### Art. 152 Séquestre, destruction et autres mesures administratives
 
-Le Conseil d'Etat définit par voie d'ordonnance les tâches et l'organisation
-de la santé scolaire.
-3
+<sup>1</sup> Dans les limites des attributions cantonales, le département peut prendre toutes les mesures administratives nécessaires à l'exécution de la législation fédérale en la matière.
 
-44
+<sup>2</sup> Le département peut notamment ordonner le séquestre et la destruction de tout médicament ou dispositif médical ou lot de médicaments ou de dispositifs médicaux qui présente un danger pour la santé des êtres humains.
 
-800.1
-Le Conseil d'Etat définit par voie d'ordonnance l'organisation des soins
-dentaires scolaires, les mesures préventives et thérapeutiques dans ce domaine, les prestations prises en charge par l'Etat ou les communes et les
-conditions de ces prises en charge.
-4
+###### Art. 153 Stupéfiants
 
-Art. 122
-1
+<sup>1</sup> Le département assume les tâches prévues par la législation fédérale relative à la fabrication, à la remise, à l'acquisition et à l'utilisation des stupéfiants. Il procède aux contrôles nécessaires et délivre les autorisations.
 
-Santé psychique
+<sup>2</sup> Le Conseil d'Etat précise, par voie d'ordonnance, les modalités d'application de la législation fédérale sur les stupéfiants, notamment les compétences du Service de la santé publique, du médecin cantonal et du pharmacien cantonal, ainsi que les obligations des professionnels de la santé et des institutions sanitaires.
 
-L'Etat soutient des programmes:
+# 9 Sanctions et procédure
 
-a)
-b)
-c)
+###### Art. 154 Mesures disciplinaires: professionnels
 
-de promotion de la santé psychique;
-de prévention des troubles du développement et des maladies psychiques;
-d'assistance aux personnes confrontées à une souffrance existentielle
-pouvant notamment les conduire à des actes suicidaires.
+<sup>1</sup> En cas de violation des devoirs professionnels ou des dispositions de la présente loi, le département peut prononcer à l'encontre des professionnels soumis à la présente loi au sens de l’article 45 les mesures disciplinaires suivantes:
 
-Art. 123
+- a) l'avertissement;
+- b) le blâme;
+- c) l'amende jusqu'à 20'000 francs;
+- d) l'interdiction temporaire de pratiquer pendant 6 ans au plus;
+- e) l'interdiction définitive de pratiquer pour tout ou partie du champ d'activité.
 
-Prévention des addictions
+<sup>2</sup> L'amende peut être prononcée en plus de l'interdiction de pratiquer.
 
-L'Etat soutient des programmes de prévention du tabagisme, de l'alcoolisme, des toxicomanies, de l’addiction aux jeux excessifs et d’autres addictions, en particulier les mesures d'aide et de soutien à l'intention des jeunes.
-1
+<sup>3</sup> Pendant la procédure disciplinaire, le département peut restreindre l'autorisation de pratiquer, l'assortir de charges ou la retirer.
 
-Art. 124
-1
+###### Art. 155 Mesures disciplinaires: institutions sanitaires
 
-Prévention des maladies transmissibles et infectieuses
+<sup>1</sup> Une violation des règles de l’art ou de la législation sanitaire au sein d'une institution sanitaire lui est imputée si elle ne peut être imputée à aucune personne physique déterminée et si cette violation résulte du manque d'organisation de l'institution sanitaire.
 
-L'Etat organise la prévention des maladies transmissibles et infectieuses.
+<sup>2</sup> L'institution sanitaire est punie indépendamment de la punissabilité des personnes physiques s'il doit lui être reproché de ne pas avoir pris toutes les mesures d'organisation raisonnables et nécessaires pour empêcher l'infraction.
 
-Il soutient les mesures d'information concernant ces maladies et encourage, suivant les cas, leur prévention par des vaccinations. Dans le cadre du
-droit fédéral, l'Etat peut, dans certaines situations exceptionnelles, rendre
-des vaccinations obligatoires. Il prend en charge le coût des vaccinations
-qu'il impose.
-2
+<sup>3</sup> Les mesures disciplinaires sont l’avertissement et l’amende jusqu’à 100’000 francs.
 
-Art. 125
+###### Art. 156 Autres mesures administratives
 
-Prévention des maladies non transmissibles et prévention des
-accidents
+<sup>1</sup> Indépendamment des mesures disciplinaires prévues dans la présente loi, le département peut prendre toute mesure propre à faire cesser un état de fait contraire au droit.
 
-L'Etat soutient des programmes de prévention des maladies non transmissibles et des programmes de prévention des accidents et encourage en particulier les mesures d'information et de sensibilisation les concernant.
-1
+<sup>2</sup> Il peut notamment ordonner la fermeture de locaux, le séquestre, la confiscation ou la destruction de choses servant, ayant servi ou pouvant servir à une activité illicite.
 
-Art. 126
+<sup>3</sup> En tout temps, l’autorité compétente peut ordonner le suivi d’une formation complémentaire ou faire procéder aux aménagements nécessaires pour une mise en conformité avec les conditions de pratique ou d'exploitation.
 
-Promotion de la santé au travail
+###### Art. 157 Procédure
 
-L'Etat encourage les mesures de promotion de la santé au travail dans
-tous les secteurs d'activité professionnelle.
-1
+<sup>1</sup> Sous réserve des dispositions particulières de la présente loi et de ses ordonnances, la LPJA s'applique.
 
-45
+<sup>2</sup> En première instance toutefois, dans les cas clairs, la sanction administrative peut être prononcée sans audition préalable du contrevenant qui peut former réclamation au sens des articles 34a et suivants LPJA.
 
-800.1
-Demeure réservée la législation spécifique concernant la protection de la
-santé et la sécurité au travail.
-2
+<sup>3</sup> Les membres de l’autorité de surveillance acquérant, dans l’exercice de leurs fonctions, connaissance d’un crime ou d’un délit poursuivi d’office, notamment d’une infraction contre la vie, l’intégrité corporelle ou l’intégrité sexuelle, sont tenus d’en aviser l’autorité pénale, sans être déliés du secret de fonction, et le Conseil d’Etat.
 
-Art. 127
-1
+###### Art. 158 Assistance administrative
 
-Soutien aux proches aidants
+<sup>1</sup> Les autorités judiciaires et les autorités administratives annoncent sans retard au département les faits susceptibles de constituer une violation des devoirs professionnels.
 
-L'Etat soutient les actions de sensibilisation des proches aidants.
+###### Art. 159 Sanctions pénales
 
-L'Etat reconnaît les proches aidants et les bénévoles qui leur viennent en
-aide comme des acteurs importants du maintien à domicile.
-2
+<sup>1</sup> Est passible de l'amende jusqu'à 100'000 francs ou d'une peine privative de liberté jusqu'à 3 mois, les deux peines pouvant être cumulées, celui qui:
 
-L'Etat encourage le développement des prestations de répit en faveur des
-proches aidants.
-3
+- a) prétend être titulaire d'un diplôme ou d'un titre postgrade alors qu'il ne l'a pas obtenu régulièrement;
+- b) utilise une dénomination faisant croire à tort qu'il a terminé une formation universitaire ou une formation postgrade;
+- c) exerce sans autorisation une profession de la santé;
+- d) contrevient aux dispositions de la présente loi et de ses ordonnances.
 
-L'Etat peut participer au financement de prestations en faveur des proches
-aidants.
-4
+<sup>2</sup> En cas de récidive, l'amende peut être doublée.
 
-Art. 128
+<sup>3</sup> La tentative et la complicité sont punissables.
 
-Modalités de mise en oeuvre
+<sup>4</sup> Les dispositions du Code pénal suisse sont réservées.
 
-Le Conseil d'Etat fixe par voie d'ordonnance les modalités de mise en
-œuvre des dispositions relatives à la promotion de la santé et à la prévention.
-1
+# T1 Dispositions transitoires
 
-Le Conseil d'Etat peut déléguer par voie de convention l'exécution de
-tâches de promotion de la santé et de prévention des maladies et des accidents à des organismes publics ou privés, en précisant les tâches déléguées, les objectifs à atteindre et le mode de financement.
-2
+###### Art. T1-1 Directives
 
-7.3 Lutte contre les maladies transmissibles
-Art. 129
+<sup>1</sup> Le département édicte les directives utiles à l’application de la présente loi.
 
-Autorités
+###### Art. T1-2 Commission consultative de surveillance des professions de la santé
 
-Par l'intermédiaire du médecin cantonal et du Service de la santé publique,
-le département est chargé de l'application de la législation fédérale relative à
-la lutte contre les maladies transmissibles.
-1
+<sup>1</sup> A l’entrée en vigueur de la présente loi, les instructions en cours devant la commission sont traitées par cette dernière jusqu’à la fin de la période administrative et les nouvelles instructions sont conduites par le Service de la santé publique.
 
-Le médecin cantonal remplit les tâches nécessaires pour lutter contre les
-maladies transmissibles prévues par la législation fédérale, notamment:
-2
+###### Art. T1-3 Equipements médico-techniques lourds
 
-a)
-b)
+<sup>1</sup> La mise en service d’équipements médico-techniques lourds est soumise à régulation dès l’entrée en vigueur de la présente loi.
 
-46
+<sup>2</sup> Les exploitants ont un délai de 3 mois, à compter de l’entrée en vigueur de la présente loi, pour transmettre au département une liste de leurs équipements médico-techniques lourds. Tout équipement non annoncé est considéré comme non autorisé, à moins que de justes motifs ne rendent le retard excusable.
 
-il assume la coordination entre la Confédération, les cantons et les organes concernés au niveau cantonal et communal;
-il ordonne en particulier:
-1.
-les enquêtes épidémiologiques et la surveillance médicale,
-2.
-l'isolement des malades ou leur transfert dans une institution sanitaire,
+###### Art. T1-4 Office de l'ombudsman de la santé et des institutions sociales
 
-800.1
-3.
-4.
-5.
+<sup>1</sup> A l'entrée en vigueur de la présente loi, le responsable de l'Office de l'ombudsman reste en fonction jusqu'à la fin de la période administrative en cours.
 
-c)
+RCV RO/AGS 2020-103, 2020-104
 
-la mise en quarantaine des personnes concernées,
-la désinfection des locaux publics ou privés,
-toutes autres mesures justifiées par les circonstances, notamment la réquisition de professionnels de la santé en cas d'épidémie ou de pandémie;
-il est responsable de l'application des dispositions sur la déclaration
-des maladies transmissibles.
+# Tableau des modifications par date de décision
 
-Le Conseil d'Etat précise, par voie d'ordonnance, les modalités d'application de la législation fédérale sur la lutte contre les maladies transmissibles,
-notamment les compétences du médecin cantonal, du Service de la santé
-publique, des communes, des médecins de districts et des institutions sanitaires.
-3
+| Adoption | Entrée en vigueur | Elément | Modification | Source publication |
+|---|---|---|---|---|
+| 12.03.2020 | 01.01.2021 | Acte législatif | première version | RO/AGS 2020-103, 2020-104 |
+| 14.11.2024 | 01.05.2025 | Préambule | modifié | RO/AGS 2025-045 |
+| 14.11.2024 | 01.05.2025 | Art. 5 al. 3 | introduit | RO/AGS 2025-045 |
+| 14.11.2024 | 01.05.2025 | Art. 11a | introduit | RO/AGS 2025-045 |
+| 14.11.2024 | 01.05.2025 | Art. 48 al. 1 | modifié | RO/AGS 2025-045 |
+| 14.11.2024 | 01.05.2025 | Art. 53 al. 3 | modifié | RO/AGS 2025-045 |
+| 14.11.2024 | 01.05.2025 | Titre 4.2a | introduit | RO/AGS 2025-045 |
+| 14.11.2024 | 01.05.2025 | Art. 57a | introduit | RO/AGS 2025-045 |
+| 14.11.2024 | 01.05.2025 | Art. 57b | introduit | RO/AGS 2025-045 |
+| 14.11.2024 | 01.05.2025 | Art. 57c | introduit | RO/AGS 2025-045 |
+| 14.11.2024 | 01.05.2025 | Art. 57d | introduit | RO/AGS 2025-045 |
+| 14.11.2024 | 01.05.2025 | Art. 57e | introduit | RO/AGS 2025-045 |
+| 14.11.2024 | 01.05.2025 | Art. 57f | introduit | RO/AGS 2025-045 |
+| 14.11.2024 | 01.05.2025 | Art. 57g | introduit | RO/AGS 2025-045 |
+| 14.11.2024 | 01.05.2025 | Art. 63a | introduit | RO/AGS 2025-045 |
+| 14.11.2024 | 01.05.2025 | Art. 66a | introduit | RO/AGS 2025-045 |
+| 14.11.2024 | 01.05.2025 | Titre 6 | modifié | RO/AGS 2025-045 |
+| 14.11.2024 | 01.05.2025 | Art. 102a | introduit | RO/AGS 2025-045 |
+| 14.11.2024 | 01.05.2025 | Art. 123 al. 2 | introduit | RO/AGS 2025-045 |
+| 14.11.2024 | 01.05.2025 | Art. 123 al. 3 | introduit | RO/AGS 2025-045 |
+| 14.11.2024 | 01.05.2025 | Art. 136 al. 1 | modifié | RO/AGS 2025-045 |
+| 14.11.2024 | 01.05.2025 | Art. 136 al. 2 | modifié | RO/AGS 2025-045 |
+| 14.11.2024 | 01.05.2025 | Art. 146 | titre modifié | RO/AGS 2025-045 |
+| 14.11.2024 | 01.05.2025 | Art. 146 al. 1 | modifié | RO/AGS 2025-045 |
 
-Art. 130
+# Tableau des modifications par disposition
 
-Commission de coordination
+| Elément | Adoption | Entrée en vigueur | Modification | Source publication |
+|---|---|---|---|---|
+| Acte législatif | 12.03.2020 | 01.01.2021 | première version | RO/AGS 2020-103, 2020-104 |
+| Préambule | 14.11.2024 | 01.05.2025 | modifié | RO/AGS 2025-045 |
+| Art. 5 al. 3 | 14.11.2024 | 01.05.2025 | introduit | RO/AGS 2025-045 |
+| Art. 11a | 14.11.2024 | 01.05.2025 | introduit | RO/AGS 2025-045 |
+| Art. 48 al. 1 | 14.11.2024 | 01.05.2025 | modifié | RO/AGS 2025-045 |
+| Art. 53 al. 3 | 14.11.2024 | 01.05.2025 | modifié | RO/AGS 2025-045 |
+| Titre 4.2a | 14.11.2024 | 01.05.2025 | introduit | RO/AGS 2025-045 |
+| Art. 57a | 14.11.2024 | 01.05.2025 | introduit | RO/AGS 2025-045 |
+| Art. 57b | 14.11.2024 | 01.05.2025 | introduit | RO/AGS 2025-045 |
+| Art. 57c | 14.11.2024 | 01.05.2025 | introduit | RO/AGS 2025-045 |
+| Art. 57d | 14.11.2024 | 01.05.2025 | introduit | RO/AGS 2025-045 |
+| Art. 57e | 14.11.2024 | 01.05.2025 | introduit | RO/AGS 2025-045 |
+| Art. 57f | 14.11.2024 | 01.05.2025 | introduit | RO/AGS 2025-045 |
+| Art. 57g | 14.11.2024 | 01.05.2025 | introduit | RO/AGS 2025-045 |
+| Art. 63a | 14.11.2024 | 01.05.2025 | introduit | RO/AGS 2025-045 |
+| Art. 66a | 14.11.2024 | 01.05.2025 | introduit | RO/AGS 2025-045 |
+| Titre 6 | 14.11.2024 | 01.05.2025 | modifié | RO/AGS 2025-045 |
+| Art. 102a | 14.11.2024 | 01.05.2025 | introduit | RO/AGS 2025-045 |
+| Art. 123 al. 2 | 14.11.2024 | 01.05.2025 | introduit | RO/AGS 2025-045 |
+| Art. 123 al. 3 | 14.11.2024 | 01.05.2025 | introduit | RO/AGS 2025-045 |
+| Art. 136 al. 1 | 14.11.2024 | 01.05.2025 | modifié | RO/AGS 2025-045 |
+| Art. 136 al. 2 | 14.11.2024 | 01.05.2025 | modifié | RO/AGS 2025-045 |
+| Art. 146 | 14.11.2024 | 01.05.2025 | titre modifié | RO/AGS 2025-045 |
+| Art. 146 al. 1 | 14.11.2024 | 01.05.2025 | modifié | RO/AGS 2025-045 |
 
-Le Conseil d'Etat nomme une commission de coordination pour la lutte
-contre les maladies transmissibles.
-1
-
-Celle-ci coordonne l'activité des services de médecine humaine, de médecine vétérinaire et de contrôle des denrées alimentaires, qui participent à la
-lutte contre les maladies transmissibles.
-2
-
-Le Conseil d'Etat définit la composition, le mode de fonctionnement et les
-tâches de cette commission.
-3
-
-Art. 131
-
-Couverture des frais
-
-Le département prend en charge les frais engendrés par les mesures de
-lutte contre les maladies transmissibles, notamment les mesures de prévention en cas d'épidémie, si ces frais ne peuvent être imputés à des tiers.
-1
-
-Les analyses microbiologiques effectuées dans un but épidémiologique
-sont gratuites pour les personnes domiciliées dans le canton.
-2
-
-Si la source d'infection est détectée au sein d'un commerce ou d'une entreprise qui fabrique, traite, entrepose, transporte ou distribue des denrées alimentaires, les frais provoqués par l'enquête épidémiologique du personnel
-et ceux de désinfection sont à la charge de ceux-ci.
-3
-
-47
-
-800.1
-Art. 132
-
-Obligation de déclarer des maladies transmissibles
-
-Les professionnels de la santé soumis à l'obligation de déclarer des maladies transmissibles doivent, dans les délais, annoncer au médecin cantonal
-et/ou à l’office fédéral en charge de la santé publique les cas de maladies
-prévues dans la législation fédérale.
-1
-
-Art. 133
-
-Cimetières, inhumation, incinération et exhumation
-
-Les cimetières et les autres lieux de sépulture relèvent de la compétence
-des autorités communales.
-1
-
-En vue de protéger la santé publique, en particulier d'éviter la propagation
-de maladies transmissibles, les conditions d'inhumation, d'incinération, de
-transport des cadavres ainsi que d'interventions pratiquées sur eux font l'objet d'une ordonnance du Conseil d'Etat.
-2
-
-Le département fixe les conditions à respecter sous l’angle de la santé publique par les entreprises de pompes funèbres. Ces dernières sont en outre
-soumises aux dispositions concernant les mesures disciplinaires.
-3
-
-En dehors des cimetières et des lieux prévus à cet effet par l'autorité communale, tout dépôt ou dispersion de cendres d'êtres humains à des fins
-commerciales est interdit sur l'ensemble du territoire cantonal.
-4
-
-7.4 Fumée passive
-Art. 134
-
-Principes généraux
-
-Il est interdit de fumer du tabac, du cannabis légal et autres produits, de
-consommer du tabac chauffé et de vapoter dans tous les lieux fermés publics ou à usage public, en particulier dans:
-1
-
-a)
-b)
-c)
-d)
-e)
-f)
-
-48
-
-les bâtiments ou locaux publics appartenant aux collectivités publiques;
-les écoles et autres établissements de formation;
-les bâtiments ou locaux dédiés à la culture, aux sports et aux loisirs;
-les institutions sanitaires;
-les établissements d'hôtellerie et de restauration, y compris les bars,
-cabarets et discothèques;
-les transports publics.
-
-800.1
-Est réservée la possibilité d'aménager des espaces fermés et suffisamment ventilés pour les fumeurs (fumoirs). Ces espaces ne sont pas destinés
-au service de nourriture, de boissons ou d'autres prestations qui nécessitent
-une présence régulière de personnel.
-2
-
-Art. 135
-
-Exceptions
-
-Le Conseil d'Etat peut prévoir des exceptions pour tenir compte de situations particulières telles que:
-1
-
-a)
-b)
-c)
-
-les chambres d'établissements médico-sociaux;
-les chambres d'hôtel et des lieux d'hébergement;
-les cellules des prisons.
-
-Art. 136
-
-Publicité pour le tabac
-
-La publicité pour les produits du tabac, la cigarette électronique, la vaporette, le cannabis légal et autres produits à fumer est interdite sur le domaine
-et dans les lieux publics, sur le domaine privé visible du domaine public,
-dans les salles de cinéma, lors de manifestations culturelles et sportives.
-1
-
-La publicité pour les produits du tabac, la cigarette électronique, la vaporette, le cannabis légal et autres produits à fumer qui atteint les mineurs est
-également interdite dans les lieux privés accessibles du public.
-2
-
-Art. 137
-
-Sanctions
-
-Toute contravention aux articles 134 à 136, notamment par les responsables de l'exploitation des lieux publics visés aux articles 134 et 136, est
-passible d'une amende jusqu'à 20'000 francs. Le Conseil d’Etat fixe par voie
-d’arrêté les montants retenus par catégorie d’infraction.
-1
-
-Dans les cas clairs, les polices municipales rendent un prononcé pénal administratif sans audition préalable du contrevenant, en la forme d'un mandat
-de répression sommairement motivé aux conditions de l’article 34j de la loi
-sur la procédure et la juridiction administratives (LPJA).
-2
-
-Dans les autres cas, le département rend un prononcé pénal après instruction.
-3
-
-Indépendamment des sanctions prévues au présent article, le département
-peut prendre toute mesure propre à faire cesser un état de fait contraire au
-droit.
-4
-
-49
-
-800.1
-Art. 138
-
-Modalités d'application
-
-Les polices municipales sont responsables du contrôle de l’application des
-dispositions sur la fumée passive. Le canton peut intervenir à titre subsidiaire.
-1
-
-Le Conseil d'Etat précise, par voie d'ordonnance, les modalités d'application des dispositions sur la fumée passive notamment les aspects techniques liés à l'application de l'article 134 alinéa 2, les exceptions mentionnées à l'article 135 ainsi que les autorités chargées des contrôles et de la répression des contraventions.
-2
-
-7.5 Registres de santé publique
-Art. 139
-
-Registres de santé publique
-
-L’Etat gère et finance un registre cantonal des maladies oncologiques,
-conformément à la législation fédérale.
-1
-
-Le registre cantonal des maladies oncologiques communique les résultats
-aux programmes de dépistage précoce, ainsi que les données nécessaires
-à l’assurance qualité conformément à la LEMO.
-2
-
-L’Etat peut créer et financer d’autres registres relatifs à des maladies non
-transmissibles très répandues ou particulièrement dangereuses, ou à
-d’autres maladies ayant un impact sur la santé publique, par exemple le diabète. Pour ces registres, les dispositions de la législation fédérale s’appliquent par analogie.
-3
-
-Les principes de proportionnalité, de consentement et de protection des
-données sont garantis, notamment l’accès, la modification et l’annulation de
-données.
-4
-
-Les registres de santé publique ont accès aux registres cantonaux de l’état
-civil ou de la population, dans la mesure nécessaire à la collecte et à la vérification des données qu’ils traitent.
-5
-
-Le Conseil d’Etat fixe par voie d’ordonnance, dans la mesure où la législation fédérale ne le prévoit pas:
-6
-
-a)
-b)
-c)
-d)
-
-50
-
-le contenu des registres;
-l’exploitant et le financement des registres;
-la liste des déclarants soumis à l’obligation de déclarer;
-les modalités de collecte, de vérification, de traitement et d’archivage
-des données;
-
-800.1
-e)
-
-la communication des données à l’organe national d’enregistrement ou
-à des tiers.
-
-8 Médicaments et dispositifs médicaux
-Art. 140
-
-Objet
-
-Le département assume les tâches prévues par la législation fédérale relative à la fabrication, à la mise sur le marché et au commerce de détail de
-médicaments et de dispositifs médicaux, ainsi qu’au contrôle ultérieur de ces
-derniers.
-1
-
-2
-
-Il procède aux contrôles nécessaires et délivre les autorisations.
-
-Le Conseil d'Etat précise, par voie d'ordonnance, les modalités d'application de la législation fédérale sur les médicaments et les dispositifs médicaux, notamment les compétences du Service de la santé publique, du médecin cantonal et du pharmacien cantonal, ainsi que les obligations des professionnels de la santé et des institutions sanitaires.
-3
-
-Art. 141
-
-Autorisation de fabrication
-
-Sous réserve des dérogations prévues par la législation fédérale, la fabrication de médicaments est soumise à autorisation délivrée par l'Institut
-suisse des produits thérapeutiques (ci-après: l'institut) ou, dans le cadre des
-attributions cantonales, par le département.
-1
-
-Les conditions de délivrance de l'autorisation et les exigences en matière
-de fabrication sont régies par la législation fédérale.
-2
-
-Art. 142
-
-Autorisation de mise sur le marché
-
-La mise sur le marché des médicaments est soumise à autorisation délivrée par l'institut, sous réserve des exceptions prévues par la législation fédérale.
-1
-
-Est soumise à autorisation du département la mise sur le marché des médicaments produits selon une formule propre à l'établissement titulaire d'une
-autorisation de fabrication.
-2
-
-L'autorisation de mise sur le marché de préparations magistrales est incluse dans l'autorisation de commerce de détail.
-3
-
-51
-
-800.1
-Le département peut interdire la fabrication et/ou la mise sur le marché de
-médicaments préparés d'après une formule magistrale, officinale ou d'après
-une formule propre à l'établissement titulaire d'une autorisation de fabrication s'ils sont inadaptés ou s'ils présentent un danger pour la santé.
-4
-
-Art. 143
-
-Prescription et administration de médicaments
-
-La législation fédérale énonce la liste des professionnels de la santé autorisés à prescrire des médicaments soumis à ordonnance, chacun dans les limites de ses compétences.
-1
-
-Le département peut également établir des listes de médicaments pouvant
-être prescrits par d’autres professionnels de la santé et à quelles conditions.
-2
-
-Les ordonnances médicales sont exécutées sous la responsabilité d’un
-pharmacien dans une officine.
-3
-
-4
-
-Avant d'exécuter une ordonnance, le pharmacien doit vérifier qu'elle:
-
-a)
-b)
-
-c)
-
-a été délivrée par un professionnel autorisé et porte son nom et
-l'adresse de son cabinet;
-indique la désignation (nom de spécialité), la teneur en substances actives et la forme galénique du médicament, la taille et la quantité des
-emballages à remettre ainsi que la posologie;
-est un original daté et signé ou porte une signature électronique qualifiée avec horodatage électronique qualifié au sens de la loi fédérale
-sur la signature électronique (SCSE).
-
-Le pharmacien peut vérifier l'identité du patient auquel il remet les substances soumises à contrôle selon l’ordonnance fédérale sur le contrôle des
-stupéfiants (OCStup).
-5
-
-Les professionnels de la santé sont tenus de contribuer à la lutte contre
-l'usage inadéquat et dangereux des médicaments, en particulier en matière
-de résistance aux antibiotiques. Dans la mesure du possible, ils favorisent
-l'utilisation de génériques.
-6
-
-Art. 144
-
-Remise de médicaments
-
-La remise des médicaments doit avoir lieu en pharmacie ou, dans la mesure fixée par la législation fédérale, en droguerie ou auprès des autres personnes désignées par le droit fédéral. Sont réservés les médicaments rangés par l'institut dans la catégorie des médicaments en vente libre.
-1
-
-52
-
-800.1
-La remise des médicaments par les professionnels de la santé autorisés
-au sens de l’article 143 alinéa 1 pour l'instauration immédiate d'un traitement
-est autorisée uniquement pour répondre à une situation d’urgence et dans
-des quantités appropriées.
-2
-
-En cas de soupçon de violation de l’alinéa 2, le pharmacien cantonal peut
-consulter les documents utiles, notamment les factures des fournisseurs et
-les factures adressées aux assureurs.
-3
-
-Le Conseil d'Etat fixe par voie d'ordonnance les conditions auxquelles ces
-professionnels de la santé sont autorisés à tenir une pharmacie. Il tient
-compte en particulier des possibilités d'accès des patients à une pharmacie.
-4
-
-Art. 145
-1
-
-Fausses ordonnances
-
-Les ordonnances falsifiées sont remises au pharmacien cantonal.
-
-Afin d’empêcher l'utilisation d'ordonnances falsifiées contenant la prescription d'un médicament soumis à la LStup, le pharmacien cantonal peut, après
-vérification, communiquer aux pharmaciens et/ou aux médecins du canton
-l’identité, l’adresse et la date de naissance du patient figurant sur une ordonnance falsifiée, de même que les médicaments prescrits.
-2
-
-Les destinataires de l’information ne peuvent utiliser les données à d’autres
-fins que celles d’empêcher l’utilisation d’ordonnances falsifiées contenant la
-prescription d'un médicament au sens de l'alinéa 2. Après un délai de six
-mois, les communications sont détruites.
-3
-
-Lorsqu’il existe de fortes suspicions que la personne utilise des ordonnances falsifiées en dehors du canton, le pharmacien cantonal peut transmettre ces informations aux autorités compétentes d’autres cantons.
-4
-
-La loi sur l'information du public, la protection des données et l'archivage
-(LIPDA) est par ailleurs applicable.
-5
-
-Art. 146
-
-Abus de médicaments psychotropes et stimulants
-
-Avec le consentement du patient, le médecin traitant peut requérir l'aide
-des autorités de santé pour limiter, en cas d'abus manifeste, l'accès de l'intéressé aux médicaments psychotropes et stimulants.
-1
-
-Si l'abus est dangereux pour autrui ou pour le patient lui-même, le consentement du patient n'est pas nécessaire.
-2
-
-53
-
-800.1
-Art. 147
-1
-
-Vente par correspondance
-
-La vente par correspondance de médicaments est en principe interdite.
-
-Aux conditions prévues par la législation fédérale, le département est compétent pour délivrer une autorisation de vente par correspondance.
-2
-
-Art. 148
-
-Autorisation du commerce de détail
-
-Le commerce de détail des médicaments est soumis à l'autorisation du département.
-1
-
-Cette autorisation n'est délivrée qu'aux personnes qui possèdent les titres,
-qualifications et les connaissances nécessaires et qui disposent des locaux
-et des équipements appropriés.
-2
-
-3
-
-Le Conseil d'Etat fixe par voie d'ordonnance les exigences requises.
-
-Art. 149
-
-Publicité
-
-La publicité pour les médicaments et dispositifs médicaux est autorisée
-dans les limites prévues par la législation fédérale.
-1
-
-Art. 150
-
-Stockage du sang et des produits sanguins
-
-Les institutions qui entendent stocker du sang et des produits sanguins
-doivent être au bénéfice d'une autorisation délivrée par le département.
-1
-
-2
-
-Le Conseil d'Etat fixe les conditions d'octroi et la procédure d'autorisation.
-
-Art. 151
-
-Surveillance et inspection
-
-Par l'intermédiaire du pharmacien cantonal, le département s'assure que
-les conditions d'octroi des autorisations délivrées dans le cadre des attributions cantonales sont respectées, en effectuant des contrôles périodiques ou
-inopinés.
-1
-
-Le pharmacien cantonal est habilité à inspecter les lieux où sont fabriqués,
-entreposés ou délivrés des médicaments et dispositifs médicaux.
-2
-
-Le département peut déléguer une partie de ces tâches à un organisme indépendant.
-3
-
-54
-
-800.1
-Art. 152
-
-Séquestre, destruction et autres mesures administratives
-
-Dans les limites des attributions cantonales, le département peut prendre
-toutes les mesures administratives nécessaires à l'exécution de la législation
-fédérale en la matière.
-1
-
-Le département peut notamment ordonner le séquestre et la destruction de
-tout médicament ou dispositif médical ou lot de médicaments ou de dispositifs médicaux qui présente un danger pour la santé des êtres humains.
-2
-
-Art. 153
-
-Stupéfiants
-
-Le département assume les tâches prévues par la législation fédérale relative à la fabrication, à la remise, à l'acquisition et à l'utilisation des stupéfiants. Il procède aux contrôles nécessaires et délivre les autorisations.
-1
-
-Le Conseil d'Etat précise, par voie d'ordonnance, les modalités d'application de la législation fédérale sur les stupéfiants, notamment les compétences du Service de la santé publique, du médecin cantonal et du pharmacien cantonal, ainsi que les obligations des professionnels de la santé et des
-institutions sanitaires.
-2
-
-9 Sanctions et procédure
-Art. 154
-
-Mesures disciplinaires: professionnels
-
-En cas de violation des devoirs professionnels ou des dispositions de la
-présente loi, le département peut prononcer à l'encontre des professionnels
-soumis à la présente loi au sens de l’article 45 les mesures disciplinaires
-suivantes:
-1
-
-a)
-b)
-c)
-d)
-e)
-2
-
-l'avertissement;
-le blâme;
-l'amende jusqu'à 20'000 francs;
-l'interdiction temporaire de pratiquer pendant 6 ans au plus;
-l'interdiction définitive de pratiquer pour tout ou partie du champ d'activité.
-
-L'amende peut être prononcée en plus de l'interdiction de pratiquer.
-
-Pendant la procédure disciplinaire, le département peut restreindre l'autorisation de pratiquer, l'assortir de charges ou la retirer.
-3
-
-55
-
-800.1
-Art. 155
-
-Mesures disciplinaires: institutions sanitaires
-
-Une violation des règles de l’art ou de la législation sanitaire au sein d'une
-institution sanitaire lui est imputée si elle ne peut être imputée à aucune personne physique déterminée et si cette violation résulte du manque d'organisation de l'institution sanitaire.
-1
-
-L'institution sanitaire est punie indépendamment de la punissabilité des
-personnes physiques s'il doit lui être reproché de ne pas avoir pris toutes les
-mesures d'organisation raisonnables et nécessaires pour empêcher l'infraction.
-2
-
-Les mesures disciplinaires sont l’avertissement et l’amende jusqu’à
-100’000 francs.
-3
-
-Art. 156
-
-Autres mesures administratives
-
-Indépendamment des mesures disciplinaires prévues dans la présente loi,
-le département peut prendre toute mesure propre à faire cesser un état de
-fait contraire au droit.
-1
-
-Il peut notamment ordonner la fermeture de locaux, le séquestre, la confiscation ou la destruction de choses servant, ayant servi ou pouvant servir à
-une activité illicite.
-2
-
-En tout temps, l’autorité compétente peut ordonner le suivi d’une formation
-complémentaire ou faire procéder aux aménagements nécessaires pour une
-mise en conformité avec les conditions de pratique ou d'exploitation.
-3
-
-Art. 157
-
-Procédure
-
-Sous réserve des dispositions particulières de la présente loi et de ses ordonnances, la LPJA s'applique.
-1
-
-En première instance toutefois, dans les cas clairs, la sanction administrative peut être prononcée sans audition préalable du contrevenant qui peut
-former réclamation au sens des articles 34a et suivants LPJA.
-2
-
-Les membres de l’autorité de surveillance acquérant, dans l’exercice de
-leurs fonctions, connaissance d’un crime ou d’un délit poursuivi d’office, notamment d’une infraction contre la vie, l’intégrité corporelle ou l’intégrité
-sexuelle, sont tenus d’en aviser l’autorité pénale, sans être déliés du secret
-de fonction, et le Conseil d’Etat.
-3
-
-56
-
-800.1
-Art. 158
-
-Assistance administrative
-
-Les autorités judiciaires et les autorités administratives annoncent sans retard au département les faits susceptibles de constituer une violation des devoirs professionnels.
-1
-
-Art. 159
-
-Sanctions pénales
-
-Est passible de l'amende jusqu'à 100'000 francs ou d'une peine privative
-de liberté jusqu'à 3 mois, les deux peines pouvant être cumulées, celui qui:
-1
-
-a)
-b)
-c)
-d)
-
-prétend être titulaire d'un diplôme ou d'un titre postgrade alors qu'il ne
-l'a pas obtenu régulièrement;
-utilise une dénomination faisant croire à tort qu'il a terminé une formation universitaire ou une formation postgrade;
-exerce sans autorisation une profession de la santé;
-contrevient aux dispositions de la présente loi et de ses ordonnances.
-
-2
-
-En cas de récidive, l'amende peut être doublée.
-
-3
-
-La tentative et la complicité sont punissables.
-
-4
-
-Les dispositions du Code pénal suisse sont réservées.
-
-T1 Dispositions transitoires
-Art. T1-1
-1
-
-Directives
-
-Le département édicte les directives utiles à l’application de la présente loi.
-
-Art. T1-2
-
-Commission consultative de surveillance des professions de la
-santé
-
-A l’entrée en vigueur de la présente loi, les instructions en cours devant la
-commission sont traitées par cette dernière jusqu’à la fin de la période administrative et les nouvelles instructions sont conduites par le Service de la
-santé publique.
-1
-
-Art. T1-3
-
-Equipements médico-techniques lourds
-
-La mise en service d’équipements médico-techniques lourds est soumise à
-régulation dès l’entrée en vigueur de la présente loi.
-1
-
-57
-
-800.1
-Les exploitants ont un délai de 3 mois, à compter de l’entrée en vigueur de
-la présente loi, pour transmettre au département une liste de leurs équipements médico-techniques lourds. Tout équipement non annoncé est considéré comme non autorisé, à moins que de justes motifs ne rendent le retard
-excusable.
-2
-
-Art. T1-4
-
-Office de l'ombudsman de la santé et des institutions sociales
-
-A l'entrée en vigueur de la présente loi, le responsable de l'Office de l'om budsman reste en fonction jusqu'à la fin de la période administrative en
-cours.
-1
-
-58
-
-800.1
-
-Tableau des modifications par date de décision
-Adoption
-Entrée en vigueur Elément
-Modification
-Source publication
-12.03.2020 01.01.2021
-Acte législatif première version RO/AGS 2020-103, 2020104
-
-59
-
-800.1
-
-Tableau des modifications par disposition
-Elément
-Adoption
-Entrée en vigueur Modification
-Source publication
-Acte législatif 12.03.2020 01.01.2021
-première version RO/AGS 2020-103, 2020104
-
-60
+[^1]: Dans la présente loi, toute désignation de personne, de statut ou de fonction vise indifféremment l’homme ou la femme.
