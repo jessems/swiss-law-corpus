@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "423.120"
 title: "Dekret über die Mittelschulen"
 lang: "de"
-version: "2023-08-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/423.120/versions/3240/show_as_json"
+version: "2025-05-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/423.120/versions/3737/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1489"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Dekret<br>über die Mittelschulen
 
 (Mittelschuldekret)
 
-Vom 20.10.2009 (Stand 01.08.2023)
+Vom 20.10.2009 (Stand 01.05.2025)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -36,7 +36,9 @@ beschliesst:
 - e) Kantonsschule Wohlen,
 - f) Kantonsschule Zofingen,
 - g) \* Aargauische Maturitätsschule für Erwachsene,
-- h) \* Kantonsschule Stein.
+- h) \* Kantonsschule Stein,
+- i) \* Kantonsschule Lenzburg,
+- j) \* Kantonsschule Windisch.
 
 ###### § 2 Abteilungsbildung
 
@@ -353,6 +355,9 @@ i.V. Ommerli
 | 13.09.2016 | 01.08.2017 | § 41 | aufgehoben | 2017/5-08 |
 | 09.11.2021 | 01.08.2023 | § 1 Abs. 1, lit. g) | geändert | 2022/15-03 |
 | 09.11.2021 | 01.08.2023 | § 1 Abs. 1, lit. h) | eingefügt | 2022/15-03 |
+| 10.09.2024 | 01.05.2025 | § 1 Abs. 1, lit. h) | geändert | 2025/01-02 |
+| 10.09.2024 | 01.05.2025 | § 1 Abs. 1, lit. i) | eingefügt | 2025/01-02 |
+| 10.09.2024 | 01.05.2025 | § 1 Abs. 1, lit. j) | eingefügt | 2025/01-02 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -361,6 +366,9 @@ i.V. Ommerli
 | Erlass | 20.10.2009 | 01.08.2010 | Erstfassung | 2010 S. 61 |
 | § 1 Abs. 1, lit. g) | 09.11.2021 | 01.08.2023 | geändert | 2022/15-03 |
 | § 1 Abs. 1, lit. h) | 09.11.2021 | 01.08.2023 | eingefügt | 2022/15-03 |
+| § 1 Abs. 1, lit. h) | 10.09.2024 | 01.05.2025 | geändert | 2025/01-02 |
+| § 1 Abs. 1, lit. i) | 10.09.2024 | 01.05.2025 | eingefügt | 2025/01-02 |
+| § 1 Abs. 1, lit. j) | 10.09.2024 | 01.05.2025 | eingefügt | 2025/01-02 |
 | § 4 Abs. 1 | 13.09.2016 | 01.08.2017 | geändert | 2017/5-08 |
 | § 6 | 13.09.2016 | 01.08.2017 | aufgehoben | 2017/5-08 |
 | § 17 Abs. 1 | 01.03.2011 | 01.08.2011 | geändert | 2011/3-18 |
