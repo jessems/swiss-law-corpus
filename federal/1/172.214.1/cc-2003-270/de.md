@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/270"
 title: "Organisationsverordnung vom 7. März 2003 für das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport (OV-VBS)"
 short: "OV-VBS"
 lang: "de"
-version: "2025-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/270/20250401/de/xml/fedlex-data-admin-ch-eli-cc-2003-270-20250401-de-xml-1.xml"
+version: "2025-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/270/20250501/de/xml/fedlex-data-admin-ch-eli-cc-2003-270-20250501-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Organisationsverordnung<br>für das Eidgenössische Departement für <br>Verteid
 
 (OV-VBS)
 
-vom 7. März 2003 (Stand am 1. April 2025)
+vom 7. März 2003 (Stand am 1. Mai 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -97,7 +97,7 @@ Das Generalsekretariat übt die Funktionen nach Artikel 42 RVOG aus und nimmt au
 Dem Generalsekretariat sind administrativ zugeordnet:
 
 - a. die Vertrauensstelle VBS;
-- [tab] b. und c.[^24] …
+- b. und c.[^24] …
 - d.[^25] die unabhängige Aufsichtsbehörde über die nachrichtendienstlichen Tätigkeiten;
 - e.[^26] die Interne Revision VBS;
 - f.[^27] …
@@ -245,24 +245,24 @@ Der Gruppe Verteidigung sind mit folgenden Funktionen unterstellt:
   - 1. Es plant und betreibt die einsatzkritische Informations- und Kommunikationstechnik zugunsten der Armee in der Ausbildung, bei Übungen und in Einsätzen.
   - 2. Es plant und betreibt die einsatzkritische Informations- und Kommunikationstechnik zugunsten der Landesregierung und des nationalen Krisenmanagements.
   - 3. Es stellt die informations- und kommunikationstechnische Bereitschaft der Infrastrukturen und der Truppen zur Aufrechterhaltung der Führungsfähigkeit der Armee sicher.
-  - 4. Es kann im Einvernehmen mit dem Bereich Digitale Transformation und IKT-Lenkung der Bundeskanzlei Leistungen aus seinem Leistungskatalog zugunsten der Bundesverwaltung erbringen. Bei Differenzen erfolgt die Streitbeilegung in Anwendung von Artikel 19 der Verordnung vom 25. November 2020[^43] über die digitale Transformation und die Informatik.
+  - 4.[^43] Es kann im Einvernehmen mit dem Bereich Digitale Transformation und IKT-Lenkung der Bundeskanzlei Leistungen aus seinem Leistungskatalog zugunsten der Bundesverwaltung erbringen. Bei Differenzen erfolgt die Streitbeilegung nach Artikel 42 der Digitalisierungsverordnung vom 2. April 2025[^44].
   - 5. Es kann informations- und kommunikationstechnische Leistungen zur Aufrechterhaltung der Führungsfähigkeit von Dritten erbringen, sofern dafür eine gesetzliche Grundlage besteht.
-  - 6. Es ist zuständig für die militärische Cyberabwehr nach der Verordnung vom 30. Januar 2019[^44] über die militärische Cyberabwehr.
+  - 6. Es ist zuständig für die militärische Cyberabwehr nach der Verordnung vom 30. Januar 2019[^45] über die militärische Cyberabwehr.
 - e.
   Kommando Ausbildung:
   - 1. Es ist verantwortlich für die militärische Grundausbildung in den ihm unterstellten Lehrverbänden, in den Kompetenzzentren und in der Höheren Kaderausbildung in der Armee.
   - 2. Es erlässt die Ausbildungsvorgaben für die militärische Grundausbildung in der Armee.
-  - 3.[^45] Es ist verantwortlich für die Ausbildung der Berufsoffiziere und Berufsunteroffiziere der Armee.
+  - 3.[^46] Es ist verantwortlich für die Ausbildung der Berufsoffiziere und Berufsunteroffiziere der Armee.
   - 4. Es erlässt Vorgaben für die Militärdienstpflichtigen im Bereich Personelles der Armee.
-  - 5.[^46] Es ist verantwortlich für die Fachstelle Frauen in der Armee und Diversity.
+  - 5.[^47] Es ist verantwortlich für die Fachstelle Frauen in der Armee und Diversity.
 
-###### Art. 11a[^47]
+###### Art. 11a[^48]
 
-###### Art. 11b[^48]
+###### Art. 11b[^49]
 
-## 6. Abschnitt:[^49] Bundesamt für Rüstung
+## 6. Abschnitt:[^50] Bundesamt für Rüstung
 
-###### Art. 12[^50]
+###### Art. 12[^51]
 
 <sup>1</sup>
 
@@ -273,7 +273,7 @@ Das Bundesamt für Rüstung verfolgt folgende Ziele:
 
 <sup>2</sup>
 
-Zur Verfolgung dieser Ziele nimmt es als zentrale Beschaffungsstelle gemäss der Verordnung vom 24. Oktober 2012[^51] über die Organisation des öffentlichen Beschaffungswesens der Bundesverwaltung (Org-VöB) folgende Funktionen wahr:
+Zur Verfolgung dieser Ziele nimmt es als zentrale Beschaffungsstelle gemäss der Verordnung vom 24. Oktober 2012[^52] über die Organisation des öffentlichen Beschaffungswesens der Bundesverwaltung (Org-VöB) folgende Funktionen wahr:
 
 - a. Es unterstützt die Armee und das VBS bei der Planung der Beschaffung von Waffensystemen, militärischen Informatiksystemen und Material.
 - b. Es stellt die Vorevaluation und die Evaluation, die Erst- und die Nachbeschaffung und die Einführung technisch komplexer Waffen- und militärischer Informatiksysteme im Wehr- und Sicherheitsbereich sicher.
@@ -286,21 +286,21 @@ Es nimmt zudem die folgenden Funktionen wahr:
 - a. Es unterstützt die Armee und das VBS beim Betrieb und der Instandhaltung von Waffensystemen, militärischen Informatiksystemen und Material.
 - b. Es liquidiert aus dem militärischen Inventar ausgeschiedene Waffensysteme, militärische Informatiksysteme und Materialien.
 - c. Es testet und beurteilt die Einsatz-, Funktions- und Wirkungsfähigkeit sowie die Sicherheitserfordernisse aktueller und künftiger Waffen- und militärischer Informatiksysteme im Wehr- und Sicherheitsbereich.
-- d. Es nimmt für das Immobilienportfolio des VBS die Rolle des Bau- und Liegenschaftsorgans gemäss der Verordnung vom 5. Dezember 2008[^52] über das Immobilienmanagement und die Logistik des Bundes wahr.
+- d. Es nimmt für das Immobilienportfolio des VBS die Rolle des Bau- und Liegenschaftsorgans gemäss der Verordnung vom 5. Dezember 2008[^53] über das Immobilienmanagement und die Logistik des Bundes wahr.
 - e. Es plant die Forschungsaktivitäten der Armee und entwickelt Lösungen für aktuelle und künftige Herausforderungen.
 - f. Es beteiligt sich an nationalen und internationalen Netzwerken und Kooperationen in den Bereichen Wissenschaft, Technologie und Innovation.
 
-###### Art. 12a[^53]
+###### Art. 12a[^54]
 
-## 6a. Abschnitt: Bundesamt für Landestopografie[^54]
+## 6a. Abschnitt: Bundesamt für Landestopografie[^55]
 
-###### Art. 13[^55]
+###### Art. 13[^56]
 
 <sup>1</sup> Das Bundesamt für Landestopografie (swisstopo) ist entsprechend den politischen Vorgaben das nationale Kompetenzzentrum der Schweizerischen Eidgenossenschaft für die Beschreibung, Darstellung und Archivierung von raumbezogenen Geodaten (Geoinformation).
 
 <sup>2</sup>
 
-Zur Verfolgung der Ziele gemäss dem Geoinformationsgesetz vom 5. Oktober 2007[^56] (GeoIG) nimmt das swisstopo insbesondere folgende Aufgaben wahr:
+Zur Verfolgung der Ziele gemäss dem Geoinformationsgesetz vom 5. Oktober 2007[^57] (GeoIG) nimmt das swisstopo insbesondere folgende Aufgaben wahr:
 
 - a. Es führt eine moderne, dreidimensionale Landesvermessung in erforderlicher Aktualität und Qualität durch.
 - b. Es stellt die bedarfsgerechte Versorgung ziviler und militärischer Kunden mit geodätischen, topografischen, kartografischen und geologischen Produkten und Dienstleistungen sicher.
@@ -313,7 +313,7 @@ Zur Verfolgung der Ziele gemäss dem Geoinformationsgesetz vom 5. Oktober 2007[^
 
 ## 7. Abschnitt: Bundesamt für Bevölkerungsschutz
 
-###### Art. 14[^57]
+###### Art. 14[^58]
 
 <sup>1</sup>
 
@@ -337,7 +337,7 @@ Zur Verfolgung dieser Ziele nimmt es folgende Funktionen wahr:
 
 ## 8. Abschnitt: Bundesamt für Sport
 
-###### Art. 15[^58]
+###### Art. 15[^59]
 
 <sup>1</sup> Das Bundesamt für Sport ist das nationale Kompetenzzentrum des Bundes für die Belange des Sports. Es fördert entsprechend den politischen Vorgaben die nachhaltige Entwicklung von Sport und Bewegung als Element der körperlichen Leistungsfähigkeit, der Gesundheit, der Bildung, der sozialen Integration und des gesellschaftlichen Zusammenhalts.
 
@@ -355,13 +355,13 @@ Zur Verfolgung dieser Ziele nimmt das Bundesamt für Sport insbesondere folgende
 - h. Es betreibt Sportkurszentren in Magglingen und Tenero sowie bei Bedarf an weiteren Orten.
 - i. Es trifft Massnahmen zur Förderung von Fairness und Sicherheit im Sport.
 - j. Es erbringt Dienstleistungen für den Sport in der Armee.
-- k.[^59] …
+- k.[^60] …
 - l. Es führt eine Dokumentationsstelle auf dem Gebiet des Sports.
 - m. Es erbringt gewerbliche Leistungen in seinem Tätigkeitsbereich.
 - n. Es stimmt seine Massnahmen auf diejenigen von Kantonen, Gemeinden und Sportorganisationen ab und arbeitet mit diesen zusammen.
-- o.[^60] Es arbeitet in internationalen Organisationen und Gremien aus seinem Zuständigkeitsbereich mit.
+- o.[^61] Es arbeitet in internationalen Organisationen und Gremien aus seinem Zuständigkeitsbereich mit.
 
-## 9. Abschnitt:[^61] Bundesamt für Cybersicherheit
+## 9. Abschnitt:[^62] Bundesamt für Cybersicherheit
 
 ###### Art. 15a
 
@@ -369,16 +369,16 @@ Zur Verfolgung dieser Ziele nimmt das Bundesamt für Sport insbesondere folgende
 
 <sup>2</sup>
 
-Es nimmt insbesondere folgende Funktionen wahr:[^62]
+Es nimmt insbesondere folgende Funktionen wahr:[^63]
 
 - a. Es koordiniert die Arbeiten des Bundes im Bereich der Cybersicherheit.
 - b. Es erstellt technische Analysen zur Bewertung und Abwehr von Cybervorfällen und Cyberbedrohungen sowie zur Identifikation und Behebung von Schwachstellen beim Schutz der Schweiz vor Cyberbedrohungen.
 - c. Es nimmt Meldungen zu Cybervorfällen und Cyberbedrohungen entgegen und analysiert diese Meldungen bezüglich ihrer Bedeutung für den Schutz der Schweiz vor Cyberbedrohungen; es betreibt dazu die nationale Anlaufstelle für Cyberbedrohungen.
 - d. Es veröffentlicht Informationen zu Cybervorfällen, soweit dies dem Schutz vor Cyberbedrohungen dient.
 - e. Es warnt betroffene Behörden, Organisationen und Personen vor unmittelbaren Cyberbedrohungen oder laufenden Cyberangriffen.
-- f.[^63] Es betreibt das nationale Einsatzteam für Computersicherheit.
+- f.[^64] Es betreibt das nationale Einsatzteam für Computersicherheit.
 - g. Es erarbeitet zuhanden des Bundesrats die Nationale Cyberstrategie und koordiniert deren Umsetzung.
-- h.[^64] Es vertritt die Schweiz in internationalen Fachgremien zur Cybersicherheit.
+- h.[^65] Es vertritt die Schweiz in internationalen Fachgremien zur Cybersicherheit.
 
 # 3. Kapitel: Schlussbestimmungen
 
@@ -388,7 +388,7 @@ Das VBS erlässt eine Geschäftsordnung im Sinne von Artikel 29 RVOV.
 
 ###### Art. 17 Aufhebung und Änderung bisherigen Rechts
 
-<sup>1</sup> Die Organisationsverordnung vom 13. Dezember 1999[^65] für das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport wird aufgehoben.
+<sup>1</sup> Die Organisationsverordnung vom 13. Dezember 1999[^66] für das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport wird aufgehoben.
 
 <sup>2</sup> Die Änderung bisherigen Rechts findet sich im Anhang.
 
@@ -402,7 +402,7 @@ Anhang
 
 # Änderung bisherigen Rechts
 
-…[^66]
+…[^67]
 
 [^1]: SR 172.010
 [^2]: SR 172.010.1
@@ -446,27 +446,28 @@ Anhang
 [^40]: Eingefügt durch Ziff. I der V vom 22. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 746).
 [^41]: Eingefügt durch Ziff. I der V vom 22. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 746).
 [^42]: Fassung gemäss Ziff. I der V vom 22. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 746).
-[^43]: SR 172.010.58
-[^44]: SR 510.921
-[^45]: Fassung gemäss Ziff. I der V vom 22. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 746).
-[^46]: Eingefügt durch Ziff. I der V vom 22. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 746).
-[^47]: Eingefügt durch Ziff. I der V vom 10. Dez. 2004 (AS 2004 5257). Aufgehoben durch Ziff. I der V vom 3. Juni 2016, mit Wirkung seit 1. Juli 2016 (AS 2016 1785).
-[^48]: Eingefügt durch Anhang 2 Ziff. 1 der V vom 14. Nov. 2012 (AS 2012 6493). Aufgehoben durch Ziff. I der V vom 22. Nov. 2023, mit Wirkung seit 1. Jan. 2024 (AS 2023 746).
-[^49]: Fassung gemäss Ziff. I der V vom 28. Jan. 2015, in Kraft seit 1. März 2015 (AS 2015 423).
-[^50]: Fassung gemäss Ziff. I der V vom 22. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 746).
-[^51]: SR 172.056.15
-[^52]: SR 172.010.21
-[^53]: Aufgehoben durch Ziff. I der V vom 22. Nov. 2023, mit Wirkung seit 1. Jan. 2024 (AS 2023 746).
-[^54]: Eingefügt durch Ziff. I der V vom 28. Jan. 2015, in Kraft seit 1. März 2015 (AS 2015 423).
-[^55]: Fassung gemäss Ziff. I der V vom 28. Jan. 2015, in Kraft seit 1. März 2015 (AS 2015 423).
-[^56]: SR 510.62
-[^57]: Fassung gemäss Anhang 3 Ziff. II 2 der Bevölkerungsschutzverordnung vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5087).
-[^58]: Fassung gemäss Art. 82 Ziff. 2 der Sportförderungsverordnung vom 23. Mai 2012, in Kraft seit 1. Okt. 2012 (AS 2012 3967).
-[^59]: Aufgehoben durch Ziff. I der V vom 22. Nov. 2023, mit Wirkung seit 1. Jan. 2024 (AS 2023 746).
-[^60]: Eingefügt durch Ziff. I der V vom 29. Juni 2022, in Kraft seit 1. Aug. 2022 (AS 2022 392).
-[^61]: Eingefügt durch Ziff. I der V vom 22. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 746).
-[^62]: Fassung gemäss Anhang Ziff. 1 der Cybersicherheitsverordnung vom 7. März 2025, in Kraft seit 1. April 2025 (AS 2025 169).
+[^43]: Fassung gemäss Anhang 2 Ziff. II 7 der Digitalisierungsverordnung vom 2. April 2025, in Kraft seit 1. Mai 2025 (AS 2025 235).
+[^44]: SR 172.019.1
+[^45]: SR 510.921
+[^46]: Fassung gemäss Ziff. I der V vom 22. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 746).
+[^47]: Eingefügt durch Ziff. I der V vom 22. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 746).
+[^48]: Eingefügt durch Ziff. I der V vom 10. Dez. 2004 (AS 2004 5257). Aufgehoben durch Ziff. I der V vom 3. Juni 2016, mit Wirkung seit 1. Juli 2016 (AS 2016 1785).
+[^49]: Eingefügt durch Anhang 2 Ziff. 1 der V vom 14. Nov. 2012 (AS 2012 6493). Aufgehoben durch Ziff. I der V vom 22. Nov. 2023, mit Wirkung seit 1. Jan. 2024 (AS 2023 746).
+[^50]: Fassung gemäss Ziff. I der V vom 28. Jan. 2015, in Kraft seit 1. März 2015 (AS 2015 423).
+[^51]: Fassung gemäss Ziff. I der V vom 22. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 746).
+[^52]: SR 172.056.15
+[^53]: SR 172.010.21
+[^54]: Aufgehoben durch Ziff. I der V vom 22. Nov. 2023, mit Wirkung seit 1. Jan. 2024 (AS 2023 746).
+[^55]: Eingefügt durch Ziff. I der V vom 28. Jan. 2015, in Kraft seit 1. März 2015 (AS 2015 423).
+[^56]: Fassung gemäss Ziff. I der V vom 28. Jan. 2015, in Kraft seit 1. März 2015 (AS 2015 423).
+[^57]: SR 510.62
+[^58]: Fassung gemäss Anhang 3 Ziff. II 2 der Bevölkerungsschutzverordnung vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5087).
+[^59]: Fassung gemäss Art. 82 Ziff. 2 der Sportförderungsverordnung vom 23. Mai 2012, in Kraft seit 1. Okt. 2012 (AS 2012 3967).
+[^60]: Aufgehoben durch Ziff. I der V vom 22. Nov. 2023, mit Wirkung seit 1. Jan. 2024 (AS 2023 746).
+[^61]: Eingefügt durch Ziff. I der V vom 29. Juni 2022, in Kraft seit 1. Aug. 2022 (AS 2022 392).
+[^62]: Eingefügt durch Ziff. I der V vom 22. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 746).
 [^63]: Fassung gemäss Anhang Ziff. 1 der Cybersicherheitsverordnung vom 7. März 2025, in Kraft seit 1. April 2025 (AS 2025 169).
-[^64]: Eingefügt durch Anhang Ziff. 1 der Cybersicherheitsverordnung vom 7. März 2025, in Kraft seit 1. April 2025 (AS 2025 169).
-[^65]: [AS 2000 330; 2001 124 Art. 12 Abs. 3; 2002 723 Anh. 2 Ziff. 1, 1453; 2003 237]
-[^66]: Die Änderung kann unter AS 2003 1808 konsultiert werden.
+[^64]: Fassung gemäss Anhang Ziff. 1 der Cybersicherheitsverordnung vom 7. März 2025, in Kraft seit 1. April 2025 (AS 2025 169).
+[^65]: Eingefügt durch Anhang Ziff. 1 der Cybersicherheitsverordnung vom 7. März 2025, in Kraft seit 1. April 2025 (AS 2025 169).
+[^66]: [AS 2000 330; 2001 124 Art. 12 Abs. 3; 2002 723 Anh. 2 Ziff. 1, 1453; 2003 237]
+[^67]: Die Änderung kann unter AS 2003 1808 konsultiert werden.
