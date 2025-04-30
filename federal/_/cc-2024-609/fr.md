@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2024/609"
 title: "Ordonnance du 16 octobre 2024 sur l’indemnisation et la présentation des comptes du transport régional de voyageurs (OITRV)"
 short: "OITRV"
 lang: "fr"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/609/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-2024-609-20250101-fr-xml-2.xml"
+version: "2025-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/609/20250501/fr/xml/fedlex-data-admin-ch-eli-cc-2024-609-20250501-fr-xml.xml"
 format: "akn"
 ---
 
@@ -15,11 +15,11 @@ Ordonnance <br>sur l’indemnisation et la présentation des comptes du transpor
 
 (OITRV)
 
-du 16 octobre 2024 (État le 1<sup>er</sup> janvier 2025)
+du 16 octobre 2024 (État le 1<sup>er</sup> mai 2025)
 
 Le Conseil fédéral suisse,
 
-vu les art. 29, al. 2, 30, al. 3, 31*a*, al. 2, 31*a*<sup>ter</sup>, al. 3, 31*a*<sup>quater</sup>, al. 3, 31*b*, al. 2, 35, al. 3, 35*a*, al. 3, et 63, al. 1, de la loi du 20 mars 2009 sur le transport <br>de voyageurs (LTV)[^1],<br>vu l’art. 97 de la loi fédérale du 20 décembre 1957 sur les chemins de fer (LCdF)[^2], <br>vu l’art. 26 de la loi du 23 juin 2006 sur les installations à câbles (LICa)[^3],
+vu les art. 29, al. 2, 30, al. 3, 31*a*, al. 2, 31*a*<sup>ter</sup>, al. 3, 31*a*<sup>quater</sup>, al. 3, 31*b*, al. 2, 35, al. 3, 35*a*, al. 3, et 63, al. 1 de la loi du 20 mars 2009 sur le transport de voyageurs (LTV)[^1], <br>vu l’art. 97 de la loi fédérale du 20 décembre 1957 sur les chemins de fer (LCdF)[^2],<br>vu l’art. 26 de la loi du 23 juin 2006 sur les installations à câbles (LICa)[^3], <br>vu l’art. 37*a* de la loi du 23 décembre 2011 sur le CO<sub>2</sub>[^4],[^5]
 
 arrête:
 
@@ -38,7 +38,7 @@ La présente ordonnance règle:
 
 Au sens de la présente ordonnance, on entend par:
 
-- a. *transport régional de voyageurs:* le transport de voyageurs à l’intérieur d’une région, y compris la desserte générale de localités visée à l’art. 5, al. 3, de l’ordonnance du 4 novembre 2009 sur le transport de voyageurs (OTV)[^4], ainsi que le transport de voyageurs entre une région et des régions voisines, même étrangères;
+- a. *transport régional de voyageurs:* le transport de voyageurs à l’intérieur d’une région, y compris la desserte générale de localités visée à l’art. 5, al. 3, de l’ordonnance du 4 novembre 2009 sur le transport de voyageurs (OTV)[^6], ainsi que le transport de voyageurs entre une région et des régions voisines, même étrangères;
 - b. *comptabilité analytique:* le compte des coûts effectifs, qui sert de base à l’attestation du résultat des différents secteurs d’une entreprise;
 - *c.*
   *secteur:* les offres ci-après de prestations similaires d’une entreprise:
@@ -97,7 +97,7 @@ La Confédération et les cantons peuvent convenir avec une entreprise d’une i
 
 La Confédération et les cantons indemnisent conjointement une offre de prestations du transport régional de voyageurs dans les cas suivants:
 
-- a. la ligne a une fonction de desserte générale pendant toute l’année conformément à l’art. 5, al. 3, OTV[^5], y compris les offres de prestations saisonnières ou fournies certains jours de la semaine afin de compléter la desserte;
+- a. la ligne a une fonction de desserte générale pendant toute l’année conformément à l’art. 5, al. 3, OTV[^7], y compris les offres de prestations saisonnières ou fournies certains jours de la semaine afin de compléter la desserte;
 - b. des sections de ligne situées à l’étranger servent surtout au trafic suisse ou, pour les lignes ferroviaires, la gare frontière se situe à l’étranger;
 - c. la ligne présente une rentabilité minimale et au moins la demande visée à l’art. 8, al. 2;
 - d. les prescriptions des commanditaires concernant la qualité et la sécurité de l’offre de prestations et le statut des employés sont respectées;
@@ -173,7 +173,7 @@ Chaque canton dresse une planification des mises au concours des offres de prest
 
 ###### Art. 12 Valeurs seuils
 
-<sup>1</sup> La valeur seuil du montant de l’indemnité à partir de laquelle les commanditaires mettent au concours des offres de prestations en transport par route conformément à l’art. 32, al. 2, let. b, LTV, est fixée d’après l’annexe 4, ch. 1.1, de la loi fédérale du 21 juin 2019 sur les marchés publics[^6] pour les offres de prestations qui font l’objet d’un octroi de concession.
+<sup>1</sup> La valeur seuil du montant de l’indemnité à partir de laquelle les commanditaires mettent au concours des offres de prestations en transport par route conformément à l’art. 32, al. 2, let. b, LTV, est fixée d’après l’annexe 4, ch. 1.1, de la loi fédérale du 21 juin 2019 sur les marchés publics[^8] pour les offres de prestations qui font l’objet d’un octroi de concession.
 
 <sup>2</sup> Elle est de 500 000 francs hors TVA pour les offres de prestations préexistantes.
 
@@ -267,7 +267,7 @@ Les commanditaires peuvent s’informer sur une entreprise soumissionnaire, nota
 
 <sup>1</sup> L’OFT informe les cantons concernés et les entreprises soumissionnaires de l’intention d’adjudication.
 
-<sup>2</sup> Il procède à la consultation selon l’art. 13 OTV[^7].
+<sup>2</sup> Il procède à la consultation selon l’art. 13 OTV[^9].
 
 <sup>3</sup> Après la consultation, l’OFT décide de l’adjudication ainsi que de l’octroi ou du renouvellement de la concession.
 
@@ -282,13 +282,13 @@ Les commanditaires interrompent la procédure de mise au concours pour des motif
 
 ###### Art. 22 Publication
 
-<sup>1</sup> Les décisions de l’OFT sont publiées sur la plate-forme internet des marchés publics[^8].
+<sup>1</sup> Les décisions de l’OFT sont publiées sur la plate-forme internet des marchés publics[^10].
 
 <sup>2</sup> Ne sont pas publiées les décisions dans les cas visés à l’art. 32, al. 2, let. a, f et g, LTV.
 
 ###### Art. 23 Changement d’entreprise adjudicataire
 
-Si la nouvelle entreprise engage des employés de l’entreprise précédemment mandatée en vertu de l’art. 32*l*, al. 3, LTV, il ne s’agit pas d’un transfert des rapports de travail tel que visé à l’art. 333 du code des obligations (CO)[^9].
+Si la nouvelle entreprise engage des employés de l’entreprise précédemment mandatée en vertu de l’art. 32*l*, al. 3, LTV, il ne s’agit pas d’un transfert des rapports de travail tel que visé à l’art. 333 du code des obligations (CO)[^11].
 
 ## Section 5 Conventions d’objectifs
 
@@ -362,7 +362,7 @@ Le Conseil fédéral fixe les moyens financiers destinés au transport régional
 
 <sup>1</sup> Les offres pour la période de commande suivante doivent être présentées aux commanditaires au cours de la dernière année de la période de commande en cours, lorsque la comptabilité analytique de l’année précédente est disponible, mais au plus tard à la fin avril.
 
-<sup>2</sup> Les offres sont structurées par ligne. Selon les prescriptions de l’OFT, les lignes au sens de l’art. 9 OTV[^10] peuvent être subdivisées ou regroupées.
+<sup>2</sup> Les offres sont structurées par ligne. Selon les prescriptions de l’OFT, les lignes au sens de l’art. 9 OTV[^12] peuvent être subdivisées ou regroupées.
 
 <sup>3</sup>
 
@@ -381,7 +381,7 @@ Les offres comprennent:
 
 <sup>4</sup> L’OFT fixe sous quelles formes l’offre doit être transmise.
 
-<sup>5</sup> Les commanditaires peuvent exiger des documents supplémentaires, notamment des preuves quant aux conditions d’engagement du personnel, à l’état d’avancement de la mise en œuvre de la loi du 13 décembre 2002 sur l’égalité pour les handicapés[^11], à la vente et aux points de vente, aux offres de transport de bagages ainsi qu’au système et au niveau tarifaires.
+<sup>5</sup> Les commanditaires peuvent exiger des documents supplémentaires, notamment des preuves quant aux conditions d’engagement du personnel, à l’état d’avancement de la mise en œuvre de la loi du 13 décembre 2002 sur l’égalité pour les handicapés[^13], à la vente et aux points de vente, aux offres de transport de bagages ainsi qu’au système et au niveau tarifaires.
 
 ###### Art. 32 Compte prévisionnel
 
@@ -391,7 +391,7 @@ Les offres comprennent:
 
 <sup>3</sup> Les commanditaires peuvent exiger des entreprises qu’elles présentent séparément les coûts généraux tels que la vente et la distribution afin de pouvoir indemniser ces coûts en tant qu’offres de prestations autonomes.
 
-<sup>4</sup> Pour les lignes transférées en tout ou en partie à un tiers par un contrat d’exploitation selon l’art. 20 OTV[^12], les commanditaires peuvent exiger que les recettes, les coûts et les indemnités de la prestation complète soient structurés selon l’annexe 1 dans le compte prévisionnel.
+<sup>4</sup> Pour les lignes transférées en tout ou en partie à un tiers par un contrat d’exploitation selon l’art. 20 OTV[^14], les commanditaires peuvent exiger que les recettes, les coûts et les indemnités de la prestation complète soient structurés selon l’annexe 1 dans le compte prévisionnel.
 
 <sup>5</sup> L’OFT règle dans une directive l’imputabilité des coûts et des recettes.
 
@@ -582,6 +582,97 @@ La conversion doit être demandée à l’OFT au moins trois mois à l’avance.
 
 <sup>2</sup> L’OFT règle dans une directive les conditions et le processus de financement des investissements des entreprises de transport à câbles ayant droit aux indemnités.
 
+## Section 4[^15] <br>Encouragement du transport ferroviaire transfrontalier de voyageurs grandes lignes
+
+###### Art. 58a Soutien financier
+
+Pour encourager le transport ferroviaire transfrontalier de voyageurs grandes lignes visé à l’art. 37*a* de la loi sur le CO<sub>2</sub>, la Confédération accorde des contributions à fonds perdu à l’exploitation ou aux investissements dans les limites des crédits approuvés.
+
+###### Art. 58b Priorités en matière de soutien
+
+<sup>1</sup> La priorité est donnée aux nouvelles offres de trains de nuit exploités toute l’année et combinant des voitures à places assises, des voitures-lits ou des voitures-couchettes. La manière dont le nombre de voyageurs-kilomètres en transport transfrontalier de voyageurs grandes lignes peut être maximisé avec les moyens disponibles est prise en considération.
+
+<sup>2</sup>
+
+Si des moyens supplémentaires sont disponibles, ils sont utilisés pour:
+
+- a. promouvoir de nouvelles offres de trains de nuit saisonniers;
+- b. promouvoir de nouvelles liaisons transfrontalières de jour et de nuit sans voitures-lits ni voitures-couchettes;
+- c. améliorer la capacité ou l’attractivité des offres transfrontalières existantes;
+- d. investir principalement dans le transport ferroviaire transfrontalier de voyageurs grandes lignes.
+
+<sup>3</sup> Aucun moyen n’est accordé pour réduire le tarif des titres de transport.
+
+###### Art. 58c Conditions
+
+<sup>1</sup>
+
+Peuvent demander des contributions les entreprises qui remplissent les conditions suivantes:
+
+- a.
+  elles sont actives dans le transport ferroviaire transfrontalier de voyageurs grandes lignes et bénéficient:
+  - 1. d’une concession visée à l’art. 6 LTV,
+  - 2. d’une autorisation visée à l’art. 8 LTV, ou
+  - 3. d’un traité international, et
+- b. elles disposent déjà d’une expérience dans l’exploitation d’offres comparables au moment où elles déposent la demande de soutien financier.
+
+<sup>2</sup> Les offres à destination ou au départ d’une gare frontière en Suisse ne sont soutenues que si elles sont dans l’intérêt prépondérant de la Suisse.
+
+<sup>3</sup> Aucun soutien n’est accordé à des offres dont le rapport entre les coûts non couverts et les voyageurs-kilomètres est nettement moins bon que celui d’autres offres.
+
+###### Art. 58d Projets d’offre
+
+<sup>1</sup> L’OFT édicte des prescriptions administratives pour la présentation de projets d’offre et de projets d’investissement et publie ces prescriptions.
+
+<sup>2</sup> Les entreprises peuvent soumettre à l’OFT des projets pour les offres et les investissements à encourager.
+
+<sup>3</sup> À l’issue d’un examen préalable, l’OFT communique aux entreprises si les projets correspondent aux prescriptions ou doivent être adaptés, et si d’autres entreprises ont également présenté des projets.
+
+###### Art. 58e Demandes
+
+<sup>1</sup> Les entreprises peuvent soumettre à l’OFT des demandes d’encouragement de leurs offres.
+
+<sup>2</sup>
+
+Les demandes doivent comporter les données et documents suivants:
+
+- a. données relatives à l’entreprise requérante;
+- b. projet d’offre avec analyse du marché, tracé des lignes, politique des arrêts, tarifs, capacité, structure quantitative et horaires;
+- c. coûts et recettes attendus, ainsi que contributions demandées par an pendant au moins trois années d’exploitation;
+- d. demande escomptée, en particulier les voyageurs-kilomètres en transport transfrontalier de voyageurs grandes lignes annuels et indications sur le transfert attendu du transport aérien des voyageurs vers le rail;
+- e. contributions accordées par des tiers;
+- f. assurance que l’offre sera fournie pendant plusieurs années;
+- g. pour les offres existantes: explications sur l’amélioration de l’attractivité pour les voyageurs.
+
+<sup>3</sup> L’OFT peut exiger des entreprises d’autres données nécessaires pour le traitement des demandes.
+
+###### Art. 58f Évaluation des demandes
+
+L’OFT évalue et classe par ordre de priorité les demandes sur la base des coûts non couverts et des voyageurs-kilomètres en transport transfrontalier de voyageurs grandes lignes attendus.
+
+###### Art. 58g Montant des contributions
+
+<sup>1</sup> Les contributions accordées correspondent au maximum au montant prévu des coûts non couverts de l’offre, incluant toutes les sections de ligne en Suisse et à l’étranger.
+
+<sup>2</sup> Aucune marge bénéficiaire n’est prise en compte dans la détermination du montant des contributions.
+
+<sup>3</sup> Pour les années 2028 à 2030, le montant des contributions est réexaminé sur la base des résultats des années précédentes.
+
+###### Art. 58h Décision
+
+<sup>1</sup> L’OFT édicte une décision concernant la demande d’encouragement des offres.
+
+<sup>2</sup>
+
+Il y fixe notamment:
+
+- a. le montant des contributions annuelles;
+- b. l’offre encouragée;
+- c. les conditions à respecter;
+- d. les modalités d’établissement des rapports;
+- e. les modalités de versement des contributions;
+- f. les motifs du rejet de la demande.
+
 # Chapitre 5 Présentation des comptes
 
 ## Section 1 Principes
@@ -661,7 +752,7 @@ La conversion doit être demandée à l’OFT au moins trois mois à l’avance.
 Les entreprises qui perçoivent des indemnités ou des aides financières de la Confédération et des cantons présentent à l’OFT et aux cantons concernés, dans les 30 jours qui suivent l’assemblée générale, les comptes annuels approuvés lors de celle-ci et assortis des documents ci-après pour la vérification sous l’angle du droit des subventions:
 
 - a. la déclaration du respect des principes du droit des subventions;
-- b. le rapport de gestion conformément à l’art. 958, al. 2, CO[^13]; toutes les assurances de choses et assurances responsabilité civile, montants de couverture compris, conclues en vue de l’exploitation des lignes et tronçons sont présentés en annexe; l’annexe du rapport de gestion d’un gestionnaire d’infrastructure contient par ailleurs le compte des investissements du secteur Infrastructure;
+- b. le rapport de gestion conformément à l’art. 958, al. 2, CO[^16]; toutes les assurances de choses et assurances responsabilité civile, montants de couverture compris, conclues en vue de l’exploitation des lignes et tronçons sont présentés en annexe; l’annexe du rapport de gestion d’un gestionnaire d’infrastructure contient par ailleurs le compte des investissements du secteur Infrastructure;
 - c. le compte de résultat par ligne, structuré par secteur, ainsi que les sommes des recettes, coûts et indemnités par secteur et de tous les secteurs;
 - d. les délimitations par rapport à la comptabilité financière par secteur;
 - e. les indicateurs servant au calcul des chiffres-clés;
@@ -829,28 +920,31 @@ I
 
 Sont abrogées:
 
-- 1. l’ordonnance du 11 novembre 2009 sur l’indemnisation du trafic régional de voyageurs[^14];
-- 2. l’ordonnance du DETEC du 18 janvier 2011 sur la comptabilité des entreprises concessionnaires[^15].
+- 1. l’ordonnance du 11 novembre 2009 sur l’indemnisation du trafic régional de voyageurs[^17];
+- 2. l’ordonnance du DETEC du 18 janvier 2011 sur la comptabilité des entreprises concessionnaires[^18].
 
 II
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-…[^16]
+…[^19]
 
 [^1]: RS 745.1
 [^2]: RS 742.101
 [^3]: RS 743.01
-[^4]: RS 745.11
-[^5]: RS 745.11
-[^6]: RS 172.056.1
+[^4]: RS 641.71
+[^5]: Nouvelle teneur selon l’annexe ch. 3 de l’O du 2 avr. 2025, en vigueur depuis le 1er mai 2025 (RO 2025 248).
+[^6]: RS 745.11
 [^7]: RS 745.11
-[^8]: www.simap.ch
-[^9]: RS 220
-[^10]: RS 745.11
-[^11]: RS 151.3
+[^8]: RS 172.056.1
+[^9]: RS 745.11
+[^10]: www.simap.ch
+[^11]: RS 220
 [^12]: RS 745.11
-[^13]: RS 220
-[^14]: [RO 2009 6061; 2013 1701; 2015 4165; 2019 3581; 2023 514]
-[^15]: [RO 2011 351; 2016 597; 2020 1653]
-[^16]: Les mod. peuvent être consultées au RO 2024 609.
+[^13]: RS 151.3
+[^14]: RS 745.11
+[^15]: Introduite par l’annexe ch. 3 de l’O du 2 avr. 2025, en vigueur depuis le 1er mai 2025 (RO 2025 248).
+[^16]: RS 220
+[^17]: [RO 2009 6061; 2013 1701; 2015 4165; 2019 3581; 2023 514]
+[^18]: [RO 2011 351; 2016 597; 2020 1653]
+[^19]: Les mod. peuvent être consultées au RO 2024 609.
