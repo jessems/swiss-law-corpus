@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/98"
 title: "Ordonnance du 17 février 2010 sur l'organisation du Département fédéral des finances (Org DFF)"
 short: "Org DFF"
 lang: "fr"
-version: "2024-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/98/20240701/fr/xml/fedlex-data-admin-ch-eli-cc-2010-98-20240701-fr-xml-2.xml"
+version: "2025-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/98/20250501/fr/xml/fedlex-data-admin-ch-eli-cc-2010-98-20250501-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur l’organisation du Département fédéral des finances
 
 (Org DFF)
 
-du 17 février 2010 (État le 1<sup>er</sup> juillet 2024)
+du 17 février 2010 (État le 1<sup>er</sup> mai 2025)
 
 Le Conseil fédéral suisse,
 
@@ -186,7 +186,7 @@ L’AFF assume les tâches particulières suivantes:
 
 <sup>2</sup> L’AFF définit les modalités de la gestion budgétaire, de la comptabilité et des paiements de l’administration fédérale. Elle édicte les directives requises en la matière.
 
-<sup>2bis</sup> Elle exploite le système de gestion des données de référence (GDR) et assume les autres tâches qui lui sont assignées par le chapitre 6 de l’ordonnance du 25 novembre 2020 sur la transformation numérique et l’informatique[^34].[^35]
+<sup>2bis</sup> Elle exploite le système d’information de gestion des données de référence (système GDR) et assume les autres tâches qui lui sont assignées par le chapitre 4, section 3, de l’ordonnance du 2 avril 2025 sur la numérisation[^34].[^35]
 
 <sup>3</sup>
 
@@ -502,8 +502,8 @@ Annexe
 [^31]: Nouvelle teneur selon le ch. I de l’O du 1er juil. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 2241).
 [^32]: Nouvelle teneur selon l’annexe ch. 4 de l’O du 10 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 807).
 [^33]: Introduite par le ch. I de l’O du 1er juil. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 2241).
-[^34]: RS 172.010.58
-[^35]: Introduit par l’annexe ch. 3 de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5893).
+[^34]: RS 172.019.1
+[^35]: Introduit par l’annexe ch. 3 de l’O du 25 nov. 2020 (RO 2020 5893). Nouvelle teneur selon l’annexe 2 ch. II 8 de l’O du 2 avr. 2025 sur la numérisation, en vigueur depuis le 1er mai 2025 (RO 2025 235).
 [^36]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2016, en vigueur depuis le 1er oct. 2016 (RO 2016 4149).
 [^37]: Abrogé par l’annexe ch. 2 de l’O du 14 oct. 2015 (Optimisation du nouveau modèle comptable de la Confédération et nouveau modèle de gestion de l’administration fédérale), avec effet au le 1er janv. 2016 (RO 2016 4019).
 [^38]: Nouvelle teneur selon l’annexe ch. II 3 de l’O du 4 juin 2010 sur les langues, en vigueur depuis le 1er juil. 2010 (RO 2010 2653).
