@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.100"
 title: "Gesetz über den Grossen Rat"
 lang: "rm"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/249162/rm"
+version: "2025-05-01"
+source: "https://www.lexfind.ch/tolv/251913/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9486"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 170.100
 
 Lescha davart il cussegl grond (LCG)
-dals 08-12-2005 (versiun dals 01-01-2025)
+dals 08-12-2005 (versiun dals 01-05-2025)
 
 Il cussegl grond dal chantun Grischun1),
 sa basond sin ils art. 27 al. 5, 28 al. 3, 31, 32 al. 3 e 49 al. 2 da la constituziun
@@ -738,9 +738,7 @@ Art. 62
 Il program da la regenza ed il plan da finanzas fixeschan ils puncts centrals sco er il
 rom finanzial per la perioda da planisaziun. *
 2
-Per mintga perioda da planisaziun concluda il cussegl grond la structura da las
-gruppas da products. Sin proposta da la regenza po el concluder midadas entaifer la
-perioda da planisaziun. *
+…*
 3
 …*
 4
@@ -753,12 +751,16 @@ d'incumbensas e da finanzas integrà (PIFI). En il senn d'ina vista cumplessiva 
 el las incumbensas e las finanzas e vegn repassà annualmain sco planisaziun
 successiva.
 Art. 63 *
-4. effect
+4. gruppas da products ed effects *
 1
-Il cussegl grond definescha periodicamain l'effect per mintga gruppa da products
-ch'è fixada en il preventiv global.
+Sin proposta da la Regenza e da la Dretgira superiura fixescha il Cussegl grond las
+gruppas da products per mintga preventiv global. *
 2
-Il cussegl grond fixescha uschia il niz intenziunà e controllescha tal.
+El determinescha l'effect per mintga gruppa da products e fixescha uschia il niz
+intenziunà. *
+3
+La Regenza e la Dretgira superiura controlleschan periodicamain las gruppas da
+products ed ils effects. *
 
 14
 
@@ -989,6 +991,11 @@ Conclus
 14-06-2022
 14-06-2022
 14-06-2022
+02-12-2024
+02-12-2024
+02-12-2024
+02-12-2024
+02-12-2024
 
 18
 
@@ -1049,6 +1056,11 @@ Entrada en vigur
 01-01-2025
 01-01-2025
 01-01-2025
+01-05-2025
+01-05-2025
+01-05-2025
+01-05-2025
+01-05-2025
 
 Element
 relasch
@@ -1107,6 +1119,11 @@ Art. 64b
 Titel 6a.
 Art. 68a
 Art. 68b
+Art. 62 al. 2
+Art. 63
+Art. 63 al. 1
+Art. 63 al. 2
+Art. 63 al. 3
 
 Modificaziun
 emprima versiun
@@ -1165,6 +1182,11 @@ integraziun
 integraziun
 integraziun
 integraziun
+aboliziun
+midada dal titel
+midada
+midada
+integraziun
 
 Publicaziun en la CUL
 2006, 4571
@@ -1205,6 +1227,11 @@ Publicaziun en la CUL
 2023-008
 2023-008
 2023-008
+2025-028
+2025-028
+2025-028
+2025-028
+2025-028
 
 170.100
 
@@ -1251,10 +1278,15 @@ Art. 56 al. 3
 Art. 57 al. 1
 Art. 62 al. 1
 Art. 62 al. 2
+Art. 62 al. 2
 Art. 62 al. 3
 Art. 62 al. 4
 Art. 62a
 Art. 63
+Art. 63
+Art. 63 al. 1
+Art. 63 al. 2
+Art. 63 al. 3
 Art. 64
 Titel 6.1.a
 Art. 64a
@@ -1309,10 +1341,15 @@ Conclus
 14-06-2022
 17-10-2006
 19-10-2011
+02-12-2024
 19-10-2011
 19-10-2011
 17-10-2006
 17-10-2006
+02-12-2024
+02-12-2024
+02-12-2024
+02-12-2024
 17-10-2006
 09-12-2020
 09-12-2020
@@ -1367,10 +1404,15 @@ Entrada en vigur
 01-10-2023
 01-05-2007
 01-01-2013
+01-05-2025
 01-01-2013
 01-01-2013
 01-05-2007
 01-05-2007
+01-05-2025
+01-05-2025
+01-05-2025
+01-05-2025
 01-05-2007
 01-04-2021
 01-04-2021
@@ -1427,8 +1469,13 @@ midada
 midada
 aboliziun
 aboliziun
+aboliziun
 integraziun
 revisiun totala
+midada dal titel
+midada
+midada
+integraziun
 midada dal titel
 integraziun
 integraziun
@@ -1472,6 +1519,11 @@ Publicaziun en la CUL
 2023-008
 2006, 3309
 2023-008
+2025-028
+2025-028
+2025-028
+2025-028
+2025-028
 2021-013
 2021-013
 2023-008
@@ -1482,3 +1534,7 @@ Publicaziun en la CUL
 2021-032
 
 19
+
+170.100
+
+20
