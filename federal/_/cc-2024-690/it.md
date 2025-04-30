@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2024/690"
 title: "Ordinanza del DATEC 20 novembre 2024 sulla garanzia di origine per combustibili e carburanti (OGOCC)"
 short: "OGOCC"
 lang: "it"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/690/20250101/it/xml/fedlex-data-admin-ch-eli-cc-2024-690-20250101-it-xml-2.xml"
+version: "2025-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/690/20250501/it/xml/fedlex-data-admin-ch-eli-cc-2024-690-20250501-it-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza del DATEC <br>sulla garanzia di origine per combustibili e carburanti
 
 (OGOCC)
 
-del 20 novembre 2024 (Stato 1° gennaio 2025)
+del 20 novembre 2024 (Stato 1° maggio 2025)
 
 Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni (DATEC),
 
@@ -52,6 +52,8 @@ La garanzia di origine riporta come minimo:
 
 <sup>3</sup> Su richiesta, il termine di 18 mesi è sospeso per la durata dello stoccaggio a lungo termine dei combustibili e carburanti in questione.
 
+<sup>4</sup> Su richiesta, il termine di 18 mesi è sospeso per la durata della procedura di decisione in merito al rilascio di attestati internazionali secondo l’articolo 92*e* dell’ordinanza del 30 novembre 2012[^3] sul CO<sub>2</sub>.[^4]
+
 ###### Art. 3 Registrazione dei gruppi di consumatori finali
 
 Chi annulla garanzie di origine secondo l’articolo 4*c* capoverso 1 lettere a, b e c numeri 1 e 2 nonché capoverso 2 OEn, registra il gruppo di consumatori finali nella banca dati.
@@ -62,9 +64,11 @@ Chi annulla garanzie di origine secondo l’articolo 4*c* capoverso 1 lettere a,
 
 <sup>1</sup> I produttori di combustibili e carburanti notificano all’organo d’esecuzione gli impianti di produzione situati in Svizzera fornendo i dati di cui all’articolo 1 capoverso 1 lettere a, c, d e g–j.
 
-<sup>2</sup> I dati di cui al capoverso 1 devono essere certificati da un organismo di valutazione della conformità accreditato per questo settore.
+<sup>2</sup> In mancanza di un’autorizzazione all’immissione in commercio di un combustibile o carburante rinnovabile o a basso tenore di emissioni (art. 4 cpv. 6 dell’ordinanza del 2 aprile 2025[^5] sull’immissione in commercio di combustibili e carburanti rinnovabili o a basso tenore di emissioni [OCoCR]), i dati di cui all’articolo 1 capoverso 1 lettere a, c, d e g–j devono essere certificati da un organismo di valutazione della conformità accreditato per questo settore.[^6]
 
-<sup>3</sup> Per gli impianti di produzione di carburanti rinnovabili, oltre ai dati di cui al capoverso 1, i produttori registrano l’autorizzazione quale stabilimento di produzione secondo l’articolo 28 capoverso 1 lettera b della legge del 21 giugno 1996[^3] sull’imposizione degli oli minerali (LIOm) e la concessione di un’agevolazione fiscale per carburanti rinnovabili secondo l’articolo 12*b* LIOm.
+<sup>3</sup> Per gli impianti di produzione di carburanti rinnovabili, oltre ai dati di cui al capoverso 1, i produttori registrano l’autorizzazione quale stabilimento di produzione secondo l’articolo 28 capoverso 1 lettera b della legge del 21 giugno 1996[^7] sull’imposizione degli oli minerali (LIOm) e la concessione di un’agevolazione fiscale per carburanti rinnovabili secondo l’articolo 12*b* LIOm.
+
+<sup>3bis</sup> Per gli impianti di produzione di combustibili e carburanti, oltre ai dati di cui all’articolo 1 capoverso 1 lettere a, c, d e g–j, i produttori registrano l’autorizzazione all’immissione in commercio.[^8]
 
 <sup>4</sup> Qualsiasi modifica dei dati è notificata tempestivamente all’organo d’esecuzione.
 
@@ -72,12 +76,13 @@ Chi annulla garanzie di origine secondo l’articolo 4*c* capoverso 1 lettere a,
 
 <sup>1</sup>
 
-Gli importatori di combustibili e carburanti provenienti da impianti di produzione esteri notificano all’organo d’esecuzione quanto segue:
+Gli importatori di combustibili e carburanti provenienti da impianti di produzione esteri notificano quanto segue:[^9]
 
 - a. gli impianti di produzione esteri con i dati di cui all’articolo 1 capoverso 1 lettere a, c, d, e g–j;
-- b. se disponibile, la concessione di un’agevolazione fiscale per carburanti rinnovabili secondo l’articolo 12*b* LIOm[^4].
+- b. se disponibile, la concessione di un’agevolazione fiscale per carburanti rinnovabili secondo l’articolo 12*b* LIOm[^10];
+- c.[^11] se disponibile: autorizzazione all’immissione in commercio di un combustibile o carburante rinnovabile o a basso tenore di emissioni (art. 4 cpv. 6 OCoCR[^12]).
 
-<sup>2</sup> Se non è stata concessa un’agevolazione fiscale, l’importatore fa certificare i dati di cui al capoverso 1 lettera a da un organismo di valutazione della conformità accreditato per questo settore.
+<sup>2</sup> Se non è stata concessa un’autorizzazione all’immissione in commercio di cui al capoverso 1 lettera c, l’importatore fa certificare i dati di cui al capoverso 1 lettera a da un organismo di valutazione della conformità accreditato per questo settore.[^13]
 
 <sup>3</sup> Qualsiasi modifica dei dati è notificata tempestivamente all’organo d’esecuzione.
 
@@ -102,11 +107,11 @@ I produttori di combustibili o carburanti o terzi da loro incaricati rilevano i 
 
 <sup>3</sup> L’Ufficio federale della dogana e della sicurezza dei confini notifica all’organo d’esecuzione mensilmente, entro la fine del mese successivo, i dati concernenti l’importazione e l’esportazione.
 
-<sup>4</sup> Gli importatori di carburanti o combustibili bilanciati in massa ai sensi dell’articolo 30 della direttiva (UE) 2018/2001[^5] registrano la documentazione di accompagnamento del sistema di bilanciamento di massa.
+<sup>4</sup> Gli importatori di carburanti o combustibili bilanciati in massa ai sensi dell’articolo 30 della direttiva (UE) 2018/2001[^14] registrano la documentazione di accompagnamento del sistema di bilanciamento di massa.
 
 ###### Art. 7 Obbligo di notifica per la statistica globale dell’energia
 
-<sup>1</sup> I produttori che non immettono tutto il biogas da loro prodotto nella rete o che non vendono tutto il gas da loro prodotto a una stazione di rifornimento, notificano all’organo d’esecuzione per la statistica globale dell’energia, di cui al numero 167 dell’allegato dell’ordinanza del 30 giugno 1993[^6] sulle rilevazioni statistiche, la potenza del combustibile e la potenza nominale elettrica e termica installata, inclusi eventuali ampliamenti.
+<sup>1</sup> I produttori che non immettono tutto il biogas da loro prodotto nella rete o che non vendono tutto il gas da loro prodotto a una stazione di rifornimento, notificano all’organo d’esecuzione per la statistica globale dell’energia, di cui al numero 167 dell’allegato dell’ordinanza del 30 giugno 1993[^15] sulle rilevazioni statistiche, la potenza del combustibile e la potenza nominale elettrica e termica installata, inclusi eventuali ampliamenti.
 
 <sup>2</sup>
 
@@ -126,16 +131,14 @@ I produttori di biogas che dispongono di un contatore di calore notificano annua
 Per essere registrati nella banca dati di cui all’articolo 9, le garanzie di origine estere per gas rinnovabili o altri certificati esteri per gas rinnovabili devono soddisfare le seguenti condizioni:
 
 - a. il gas rinnovabile viene prodotto secondo lo stato della tecnica a partire da rifiuti o residui di produzione biogeni;
-- b. il gas rinnovabile prodotto a partire da vettori energetici rinnovabili diversi dalla biomassa soddisfa le esigenze ecologiche;
-- c. il certificato estero per gas rinnovabile è stato emesso da un registro nazionale, negoziato attraverso lo «European Renewable Gas Registry»[^7] o si basa sullo Standard europeo di certificazione energetica[^8] della «Association of Issuing Bodies»[^9];
+- b.[^16]
+  per il gas rinnovabile prodotto a partire da vettori energetici rinnovabili diversi dalla biomassa devono essere disponibili:
+  - 1. un certificato valido emesso tramite un sistema riconosciuto di cui all’articolo 30 paragrafo 4 della direttiva (UE) 2018/2001[^17],
+  - 2. una documentazione di accompagnamento che dimostri che si tratta di un combustibile rinnovabile di origine non biologica secondo l’articolo 2 paragrafo 36 della direttiva (UE) 2018/2001.
+- c. il certificato estero per gas rinnovabile è stato emesso da un registro nazionale, negoziato attraverso lo «European Renewable Gas Registry»[^18] o si basa sullo Standard europeo di certificazione energetica[^19] della «Association of Issuing Bodies»[^20];
 - d. il gas rinnovabile è stato immesso nella rete europea del gas.
 
-<sup>2</sup>
-
-L’UFE pubblica direttive sui giustificativi che consentono di dimostrare che:
-
-- a. il gas rinnovabile viene prodotto secondo lo stato della tecnica a partire da rifiuti o residui di produzione biogeni;
-- b. il gas rinnovabile prodotto a partire da vettori energetici rinnovabili diversi dalla biomassa soddisfa le esigenze ecologiche.
+<sup>2</sup> L’UFE pubblica direttive sui giustificativi che consentono di dimostrare che il gas rinnovabile è prodotto secondo lo stato della tecnica a partire da rifiuti o residui di produzione biogeni.[^21]
 
 <sup>3</sup> Se un certificato estero per gas rinnovabile viene registrato nella banca dati di cui all’articolo 9, deve essere cancellato nel registro originale.
 
@@ -174,7 +177,7 @@ L’organo d’esecuzione verifica a cadenza regolare la plausibilità:
 
 <sup>4</sup> Mette a disposizione dell’UFE tutta la documentazione e tutte le informazioni necessarie ai fini della vigilanza.
 
-<sup>5</sup> Rappresenta la Svizzera in seno alla «Association of Issuing Bodies»[^10] e in altri organismi internazionali.
+<sup>5</sup> Rappresenta la Svizzera in seno alla «Association of Issuing Bodies»[^22] e in altri organismi internazionali.
 
 # Sezione 6: Entrata in vigore
 
@@ -184,11 +187,23 @@ La presente ordinanza entra in vigore il 1° gennaio 2025.
 
 [^1]: RS 730.01
 [^2]: RS 730.0
-[^3]: RS 641.61
-[^4]: RS 641.61
-[^5]: Direttiva (UE) 2018/2001 del Parlamento europeo e del Consiglio, dell’11 dicembre 2018, sulla promozione dell’uso dell’energia da fonti rinnovabili (rifusione), GU L 328 del 21.12.2018, pag. 82, modificata da ultimo dalla direttiva (UE) 2024/1711 del Parlamento europeo e del consiglio, GU L 2024/1711, 26.06.2024.
-[^6]: RS 431.012.1
-[^7]: www.ergar.org > ERGaR Schemes
-[^8]: www.aib-net.org > EECS > EECS Rules
-[^9]: www.aib-net.org > AIB
-[^10]: www.aib-net.org > AIB
+[^3]: RS 641.711
+[^4]: Introdotto dalla cifra I dell’O del DATEC del 3 apr. 2025, in vigore dal 1° mag. 2025 (RU 2025 249).
+[^5]: RS 814.311.1
+[^6]: Nuovo testo giusta la cifra I dell’O del DATEC del 3 apr. 2025, in vigore dal 1° mag. 2025 (RU 2025 249).
+[^7]: RS 641.61
+[^8]: Introdotto dalla cifra I dell’O del DATEC del 3 apr. 2025, in vigore dal 1° mag. 2025 (RU 2025 249).
+[^9]: Nuovo testo giusta la cifra I dell’O del DATEC del 3 apr. 2025, in vigore dal 1° mag. 2025 (RU 2025 249).
+[^10]: RS 641.61
+[^11]: Introdotta dalla cifra I dell’O del DATEC del 3 apr. 2025, in vigore dal 1° mag. 2025 (RU 2025 249).
+[^12]: RS 814.311.1
+[^13]: Nuovo testo giusta la cifra I dell’O del DATEC del 3 apr. 2025, in vigore dal 1° mag. 2025 (RU 2025 249).
+[^14]: Direttiva (UE) 2018/2001 del Parlamento europeo e del Consiglio, dell’11 dicembre 2018, sulla promozione dell’uso dell’energia da fonti rinnovabili (rifusione), GU L 328 del 21.12.2018, pag. 82, modificata da ultimo dalla direttiva (UE) 2024/1711 del Parlamento europeo e del consiglio, GU L 2024/1711, 26.6.2024.
+[^15]: RS 431.012.1
+[^16]: Nuovo testo giusta la cifra I dell’O del DATEC del 3 apr. 2025, in vigore dal 1° mag. 2025 (RU 2025 249).
+[^17]: Direttiva (UE) 2018/2001 del Parlamento europeo e del Consiglio, dell’11 dicembre 2018, sulla promozione dell’uso dell’energia da fonti rinnovabili (rifusione), GU L 328 del 21 dic. 2018, pag. 82; modificata da ultimo dalla direttiva (UE) 2024/1711, GU L 2024/1711, 26.6.2023.
+[^18]: www.ergar.org > ERGaR Schemes
+[^19]: www.aib-net.org > EECS > EECS Rules
+[^20]: www.aib-net.org > AIB
+[^21]: Nuovo testo giusta la cifra I dell’O del DATEC del 3 apr. 2025, in vigore dal 1° mag. 2025 (RU 2025 249).
+[^22]: www.aib-net.org > AIB

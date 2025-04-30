@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2024/690"
 title: "Verordnung des UVEK vom 20. November 2024 über den Herkunftsnachweis für Brenn- und Treibstoffe (VHBT)"
 short: "VHBT"
 lang: "de"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/690/20250101/de/xml/fedlex-data-admin-ch-eli-cc-2024-690-20250101-de-xml-2.xml"
+version: "2025-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/690/20250501/de/xml/fedlex-data-admin-ch-eli-cc-2024-690-20250501-de-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung des UVEK <br>über den Herkunftsnachweis für Brenn- und Treibstoffe
 
 (VHBT)
 
-vom 20. November 2024 (Stand am 1. Januar 2025)
+vom 20. November 2024 (Stand am 1. Mai 2025)
 
 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK),
 
@@ -52,6 +52,8 @@ Der Herkunftsnachweis umfasst mindestens:
 
 <sup>3</sup> Die 18-monatige Frist steht auf Gesuch hin für die Dauer der langfristigen Einlagerung der zugehörigen Brenn- oder Treibstoffe still.
 
+<sup>4</sup> Die 18-monatige Frist steht auf Gesuch hin für die Dauer des Verfahrens über den Entscheid gemäss Artikel 92*e* der CO<sub>2</sub>-Verordnung vom 30. November 2012[^3] zur Ausstellung von internationalen Bescheinigungen still.[^4]
+
 ###### Art. 3 Erfassung der Verbrauchergruppen
 
 Wer Herkunftsnachweise nach Artikel 4*c* Absatz 1 Buchstaben a, b und c Ziffern 1 und 2 sowie Absatz 2 EnV entwertet, muss die Verbrauchergruppe in der Datenbank erfassen.
@@ -62,9 +64,11 @@ Wer Herkunftsnachweise nach Artikel 4*c* Absatz 1 Buchstaben a, b und c Ziffern 
 
 <sup>1</sup> Produzenten von Brenn- und Treibstoffen müssen der Vollzugsstelle inländische Produktionsanlagen mit den Angaben nach Artikel 1 Absatz 1 Buchstaben a, c, d und g–j melden.
 
-<sup>2</sup> Die Angaben nach Absatz 1 müssen von einer für diesen Fachbereich akkreditierten Konformitätsbewertungsstelle beglaubigt werden.
+<sup>2</sup> Wenn keine Bewilligung zum Inverkehrbringen eines erneuerbaren oder emissionsarmen Brenn- oder Treibstoffes vorliegt (Art. 4 Abs. 6 der Verordnung vom 2. April 2025[^5] über das Inverkehrbringen von erneuerbaren oder emissionsarmen Brenn- und Treibstoffen [IBTV]), müssen die Angaben nach Artikel 1 Absatz 1 Buchstaben a, c, d und g–j von einer für diesen Fachbereich akkreditierten Konformitätsbewertungsstelle beglaubigt werden.[^6]
 
-<sup>3</sup> Bei Anlagen zur Produktion von erneuerbaren Treibstoffen müssen die Produzenten zusätzlich zu den Angaben nach Absatz 1 die Bewilligung als Herstellungsbetrieb gemäss Artikel 28 Absatz 1 Buchstabe b des Mineralölsteuergesetzes vom 21. Juni 1996[^3] und die Gewährung einer Steuererleichterung für erneuerbare Treibstoffe nach Artikel 12*b* des Mineralsteuergesetzes erfassen.
+<sup>3</sup> Bei Anlagen zur Produktion von erneuerbaren Treibstoffen müssen die Produzenten zusätzlich zu den Angaben nach Absatz 1 die Bewilligung als Herstellungsbetrieb gemäss Artikel 28 Absatz 1 Buchstabe b des Mineralölsteuergesetzes vom 21. Juni 1996[^7] und die Gewährung einer Steuererleichterung für erneuerbare Treibstoffe nach Artikel 12*b* des Mineralsteuergesetzes erfassen.
+
+<sup>3bis</sup> Bei Anlagen zur Produktion von Brenn- und Treibstoffen müssen die Produzenten zusätzlich zu den Angaben nach Artikel 1 Absatz 1 Buchstaben a, c, d und g–j die Bewilligung zum Inverkehrbringen erfassen.[^8]
 
 <sup>4</sup> Jede Änderung der Daten muss der Vollzugstelle unverzüglich gemeldet werden.
 
@@ -72,12 +76,13 @@ Wer Herkunftsnachweise nach Artikel 4*c* Absatz 1 Buchstaben a, b und c Ziffern 
 
 <sup>1</sup>
 
-Importeure von Brenn- und Treibstoffen aus ausländischen Produktionsanlagen müssen der Vollzugsstelle Folgendes melden:
+Importeure von Brenn- und Treibstoffen aus ausländischen Produktionsanlagen müssen Folgendes erfassen:[^9]
 
-- a. ausländische Produktionsanlagen mit den Angaben nach Artikel 1 Absatz 1 Buchstaben a, c, d und g–j;
-- b. falls vorhanden: die Gewährung einer Steuererleichterung für erneuerbare Treibstoffe nach Artikel 12*b* des Mineralölsteuergesetzes vom 21. Juni 1996[^4].
+- a.[^10] die ausländischen Produktionsanlagen mit den Angaben nach Artikel 1 Absatz 1 Buchstaben a, c, d und g–j;
+- b. falls vorhanden: die Gewährung einer Steuererleichterung für erneuerbare Treibstoffe nach Artikel 12*b* des Mineralölsteuergesetzes vom 21. Juni 1996[^11];
+- c.[^12] falls vorhanden: die Bewilligung zum Inverkehrbringen eines erneuerbaren oder emissionsarmen Brenn- oder Treibstoffes (Art. 4 Abs. 6 IBTV[^13]).
 
-<sup>2</sup> Wurde keine Steuererleichterung gewährt, so muss der Importeur die Angaben nach Absatz 1 Buchstabe a von einer für diesen Fachbereich akkreditierten Konformitätsbewertungsstelle beglaubigen lassen.
+<sup>2</sup> Wurde keine Bewilligung zum Inverkehrbringen nach Absatz 1 Buchstabe c gewährt, so muss der Importeur die Angaben nach Absatz 1 Buchstabe a von einer für diesen Fachbereich akkreditierten Konformitätsbewertungsstelle beglaubigen lassen.[^14]
 
 <sup>3</sup> Jede Änderung der Daten muss der Vollzugsstelle unverzüglich gemeldet werden.
 
@@ -102,11 +107,11 @@ Produzenten von Brenn- oder Treibstoffen oder von ihnen beauftragte Dritte müss
 
 <sup>3</sup> Das Bundesamt für Zoll und Grenzsicherheit meldet der Vollzugsstelle monatlich bis Ende des Folgemonats die Import- und Exportdaten.
 
-<sup>4</sup> Importeure von massenbilanzierten Brenn- oder Treibstoffen nach Artikel 30 der Richtlinie (EU) 2018/2001[^5] müssen die Begleitdokumentation des Massenbilanzsystems erfassen.
+<sup>4</sup> Importeure von massenbilanzierten Brenn- oder Treibstoffen nach Artikel 30 der Richtlinie (EU) 2018/2001[^15] müssen die Begleitdokumentation des Massenbilanzsystems erfassen.
 
 ###### Art. 7 Meldepflicht für die Gesamtenergiestatistik
 
-<sup>1</sup> Produzenten, die das von ihnen produzierte Biogas nicht vollumfänglich ins Gasnetz einspeisen oder nicht vollumfänglich an einer Tankstelle verkaufen, müssen der Vollzugsstelle für die Gesamtenergiestatistik nach Anhang Ziffer 167 der Statistikerhebungserhebungsverordnung vom 30. Juni 1993[^6] die Brennstoffleistung sowie die installierte elektrische und thermische Nennleistung unter Berücksichtigung allfälliger Erweiterungen melden.
+<sup>1</sup> Produzenten, die das von ihnen produzierte Biogas nicht vollumfänglich ins Gasnetz einspeisen oder nicht vollumfänglich an einer Tankstelle verkaufen, müssen der Vollzugsstelle für die Gesamtenergiestatistik nach Anhang Ziffer 167 der Statistikerhebungserhebungsverordnung vom 30. Juni 1993[^16] die Brennstoffleistung sowie die installierte elektrische und thermische Nennleistung unter Berücksichtigung allfälliger Erweiterungen melden.
 
 <sup>2</sup>
 
@@ -126,16 +131,14 @@ Produzenten von Biogas, die über einen Wärmezähler verfügen, müssen der Vol
 Um in der Datenbank nach Artikel 9 erfasst zu werden, muss ein ausländischer Herkunftsnachweis für erneuerbare Gase oder ein anderes ausländisches Zertifikat für erneuerbare Gase folgende Bedingungen erfüllen:
 
 - a. Das erneuerbare Gas wird nach dem Stand der Technik aus biogenen Abfällen oder Produktionsrückständen hergestellt.
-- b. Das erneuerbare Gas, das aus anderen erneuerbaren Energieträgern als Biomasse hergestellt wird, erfüllt ökologische Anforderungen.
-- c. Das ausländische Zertifikat für erneuerbare Gase wurde von einem nationalen Register ausgegeben oder über das «European Renewable Gas Registry»[^7] gehandelt oder beruht auf dem europäischen Energiezertifikatsstandard[^8] der «Association of Issuing Bodies» [^9].
+- b.[^17]
+  Für das erneuerbare Gas, das aus anderen erneuerbaren Energieträgern als Biomasse hergestellt wird, muss vorliegen:
+  - 1. ein gültiges Zertifikat, das durch ein anerkanntes System nach Artikel 30 Absatz 4 der Richtlinie (EU) 2018/2001[^18] ausgestellt worden ist;
+  - 2. eine Begleitdokumentation, aus der hervorgeht, dass es sich um einen erneuerbaren Kraftstoff nicht biogenen Ursprungs nach Artikel 2 Nummer 36 der Richtlinie (EU) 2018/2001 handelt.
+- c. Das ausländische Zertifikat für erneuerbare Gase wurde von einem nationalen Register ausgegeben oder über das «European Renewable Gas Registry»[^19] gehandelt oder beruht auf dem europäischen Energiezertifikatsstandard[^20] der «Association of Issuing Bodies» [^21].
 - d. Das erneuerbare Gas wurde in das europäische Gasnetz eingespeist.
 
-<sup>2</sup>
-
-Das BFE veröffentlicht Richtlinien zu den Belegen, nach denen:
-
-- a. das erneuerbare Gas nach dem Stand der Technik aus biogenen Abfällen oder Produktionsrückständen hergestellt wurde;
-- b. das erneuerbare Gas, das aus anderen erneuerbaren Energieträgern als Biomasse hergestellt wird, ökologische Anforderungen erfüllt.
+<sup>2</sup> Das BFE veröffentlicht Richtlinien zu den Belegen, nach denen das erneuerbare Gas nach dem Stand der Technik aus biogenen Abfällen oder Produktionsrückständen hergestellt wurde.[^22]
 
 <sup>3</sup> Wird ein ausländisches Zertifikat für erneuerbare Gase in der Datenbank nach Artikel 9 erfasst, so ist es im ursprünglichen Register zu löschen.
 
@@ -174,7 +177,7 @@ Die Vollzugsstelle plausibilisiert regelmässig:
 
 <sup>4</sup> Sie stellt dem BFE alle zur Aufsicht notwendigen Unterlagen und Informationen zur Verfügung.
 
-<sup>5</sup> Sie vertritt die Schweiz in der «Association of Issuing Bodies»[^10] und in weiteren internationalen Gremien.
+<sup>5</sup> Sie vertritt die Schweiz in der «Association of Issuing Bodies»[^23] und in weiteren internationalen Gremien.
 
 # 6. Abschnitt: Inkrafttreten
 
@@ -184,11 +187,24 @@ Diese Verordnung tritt am 1. Januar 2025 in Kraft.
 
 [^1]: SR 730.01
 [^2]: SR 730.0
-[^3]: SR 641.61
-[^4]: SR 641.61
-[^5]: Richtlinie (EU) 2018/2001 des Europäischen Parlaments und des Rates vom 11. Dezember 2018 zur Förderung der Nutzung von Energie aus erneuerbaren Quellen (Neufassung), ABl. L 328 vom 21. Dezember 2018, S. 82, zuletzt geändert durch Richtlinie (EU) 2024/1711 des Europäischen Parlaments und des Rates, ABl. L, 2024/1711, 26.6. 2024.
-[^6]: SR 431.012.1
-[^7]: www.ergar.org > ERGaR Schemes
-[^8]: www.aib-net.org > EECS > EECS Rules
-[^9]: www.aib-net.org > AIB
-[^10]: www.aib-net.org > AIB
+[^3]: SR 641.711
+[^4]: Eingefügt durch Ziff. I der V des UVEK vom 3. April 2025, in Kraft seit 1. Mai 2025 (AS 2025 249).
+[^5]: SR 814.311.1
+[^6]: Fassung gemäss Ziff. I der V des UVEK vom 3. April 2025, in Kraft seit 1. Mai 2025 (AS 2025 249).
+[^7]: SR 641.61
+[^8]: Eingefügt durch Ziff. I der V des UVEK vom 3. April 2025, in Kraft seit 1. Mai 2025 (AS 2025 249).
+[^9]: Fassung gemäss Ziff. I der V des UVEK vom 3. April 2025, in Kraft seit 1. Mai 2025 (AS 2025 249).
+[^10]: Fassung gemäss Ziff. I der V des UVEK vom 3. April 2025, in Kraft seit 1. Mai 2025 (AS 2025 249).
+[^11]: SR 641.61
+[^12]: Eingefügt durch Ziff. I der V des UVEK vom 3. April 2025, in Kraft seit 1. Mai 2025 (AS 2025 249).
+[^13]: SR 814.311.1
+[^14]: Fassung gemäss Ziff. I der V des UVEK vom 3. April 2025, in Kraft seit 1. Mai 2025 (AS 2025 249).
+[^15]: Richtlinie (EU) 2018/2001 des Europäischen Parlaments und des Rates vom 11. Dezember 2018 zur Förderung der Nutzung von Energie aus erneuerbaren Quellen (Neufassung), ABl. L 328 vom 21. Dezember 2018, S. 82, zuletzt geändert durch Richtlinie (EU) 2024/1711 des Europäischen Parlaments und des Rates, ABl. L, 2024/1711, 26.6. 2024.
+[^16]: SR 431.012.1
+[^17]: Fassung gemäss Ziff. I der V des UVEK vom 3. April 2025, in Kraft seit 1. Mai 2025 (AS 2025 249).
+[^18]: Richtlinie (EU) 2018/2001 des Europäischen Parlaments und des Rates vom 11. Dezember 2018 zur Förderung der Nutzung von Energie aus erneuerbaren Quellen (Neufassung), ABl. L 328 vom 21.12.2018, S. 82; zuletzt geändert durch Richtlinie (EU) 2024/1711, ABl. L 2024/1711, 26.6.2023.
+[^19]: www.ergar.org > ERGaR Schemes
+[^20]: www.aib-net.org > EECS > EECS Rules
+[^21]: www.aib-net.org > AIB
+[^22]: Fassung gemäss Ziff. I der V des UVEK vom 3. April 2025, in Kraft seit 1. Mai 2025 (AS 2025 249).
+[^23]: www.aib-net.org > AIB

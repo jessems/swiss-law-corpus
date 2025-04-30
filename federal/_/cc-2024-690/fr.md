@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2024/690"
 title: "Ordonnance du DETEC du 20 novembre 2024 sur la garantie d’origine pour les combustibles et les carburants (OGOC)"
 short: "OGOC"
 lang: "fr"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/690/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-2024-690-20250101-fr-xml-2.xml"
+version: "2025-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/690/20250501/fr/xml/fedlex-data-admin-ch-eli-cc-2024-690-20250501-fr-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance du DETEC<br>sur la garantie d’origine pour les combustibles et les 
 
 (OGOC)
 
-du 20 novembre 2024 (État le 1<sup>er</sup> janvier 2025)
+du 20 novembre 2024 (État le 1<sup>er</sup> mai 2025)
 
 Le Département fédéral de l’environnement, des transports, de l’énergie et de la communication (DETEC),
 
@@ -52,6 +52,8 @@ La garantie d’origine comprend au moins les indications suivantes:
 
 <sup>3</sup> En cas de stockage à long terme du combustible ou carburant concerné, le délai de 18 mois est suspendu, sur demande, pour la durée du stockage.
 
+<sup>4</sup> Le délai de 18 mois est suspendu, sur demande, pour la durée de la procédure de décision relative à la délivrance d’attestations internationales prévue à l’art. 92*e* de l’ordonnance du 30 novembre 2012 sur le CO<sub>2</sub>[^3].[^4]
+
 ###### Art. 3 Saisie des groupes de consommateurs
 
 Quiconque annule des garanties d’origine conformément à l’art. 4*c*, al. 1, let. a, b et c, ch. 1 et 2, et al. 2, OEne saisit dans la base de données le groupe de consommateurs.
@@ -62,9 +64,11 @@ Quiconque annule des garanties d’origine conformément à l’art. 4*c*, al. 1
 
 <sup>1</sup> Le producteur de combustibles ou de carburants annonce à l’organe d’exécution les installations de production situées en Suisse en fournissant les indications mentionnées à l’art. 1, al. 1, let. a, c, d et g à j.
 
-<sup>2</sup> Les indications visées à l’al. 1 doivent être certifiées par un organisme d’évaluation de la conformité accrédité pour ce domaine.
+<sup>2</sup> S’il n’existe pas d’autorisation de mise sur le marché pour un combustible ou un carburant renouvelable ou à faible taux d’émission (art. 4, al. 6, de l’ordonnance du 2 avril 2025 concernant la mise sur le marché de combustibles et carburants renouvelables ou à faible taux d’émission [OMCC]<sup>[^5]</sup>), les indications visées à l’art. 1, al. 1, let. a, c, d et g à j, doivent être certifiées par un organisme d’évaluation de la conformité accrédité pour ce domaine.[^6]
 
-<sup>3</sup> Pour les installations de production de carburants renouvelables, le producteur saisit, en plus des indications visées à l’al. 1, l’autorisation en tant qu’établissement conformément à l’art. 28, al. 1, let. b, de la loi du 21 juin 1996 sur l’imposition des huiles minérales[^3] et l’allègement fiscal accordé aux carburants renouvelables conformément à l’art. 12*b* de la loi sur l’imposition des huiles minérales.
+<sup>3</sup> Pour les installations de production de carburants renouvelables, le producteur saisit, en plus des indications visées à l’al. 1, l’autorisation en tant qu’établissement conformément à l’art. 28, al. 1, let. b, de la loi du 21 juin 1996 sur l’imposition des huiles minérales[^7] et l’allègement fiscal accordé aux carburants renouvelables conformément à l’art. 12*b* de la loi sur l’imposition des huiles minérales.
+
+<sup>3bis</sup> Pour les installations de production de combustibles et de carburants, le producteur saisit l’autorisation de mise sur le marché en plus des indications visées à l’art. 1, al. 1, let. a, c, d et g à j.[^8]
 
 <sup>4</sup> Toute modification des données doit être annoncée immédiatement à l’organe d’exécution.
 
@@ -72,12 +76,13 @@ Quiconque annule des garanties d’origine conformément à l’art. 4*c*, al. 1
 
 <sup>1</sup>
 
-L’importateur de combustibles ou de carburants issus d’installations de production situées à l’étranger annonce à l’organe d’exécution:
+L’importateur de combustibles ou de carburants issus d’installations de production situées à l’étranger saisit:[^9]
 
 - a. les installations de production situées à l’étranger en fournissant les indications mentionnées à l’art. 1, al. 1, let. a, c, d et g à j;
-- b. le cas échéant, l’allègement fiscal accordé aux carburants renouvelables conformément à l’art. 12*b* de la loi du 21 juin 1996 sur l’imposition des huiles minérales[^4].
+- b. le cas échéant, l’allègement fiscal accordé aux carburants renouvelables conformément à l’art. 12*b* de la loi du 21 juin 1996 sur l’imposition des huiles minérales[^10];
+- c.[^11] le cas échéant, l’autorisation de mise sur le marché d’un combustible ou d’un carburant renouvelable ou à faible taux d’émission (art. 4, al. 6, OMCC<sup>[^12]</sup>).
 
-<sup>2</sup> Si aucun allègement fiscal n’est accordé, l’importateur fait certifier les indications visées à l’al. 1, let. a, par un organisme d’évaluation de la conformité accrédité pour ce domaine.
+<sup>2</sup> Si l’autorisation de mise sur le marché visée à l’al. 1, let. c, n’a pas été accordée, l’importateur fait certifier les indications visées à l’al. 1, let. a, par un organisme d’évaluation de la conformité accrédité pour ce domaine.[^13]
 
 <sup>3</sup> Toute modification des données doit être annoncée immédiatement à l’organe d’exécution.
 
@@ -102,11 +107,11 @@ Le producteur de combustibles ou de carburants, ou un tiers qu’il a mandaté, 
 
 <sup>3</sup> L’Office fédéral de la douane et de la sécurité des frontières transmet à l’organe d’exécution, au plus tard à la fin du mois suivant, les données mensuelles relatives à l’importation et à l’exportation.
 
-<sup>4</sup> L’importateur de combustibles ou de carburants faisant l’objet d’un bilan massique conformément à l’art. 30 de la directive (UE) 2018/2001[^5] enregistre les documents d’accompagnement provenant du système du bilan massique.
+<sup>4</sup> L’importateur de combustibles ou de carburants faisant l’objet d’un bilan massique conformément à l’art. 30 de la directive (UE) 2018/2001[^14] enregistre les documents d’accompagnement provenant du système du bilan massique.
 
 ###### Art. 7 Obligation d’annonce pour la statistique globale de l’énergie
 
-<sup>1</sup> Le producteur qui n’injecte pas intégralement sa production de biogaz dans le réseau gazier ou qui ne la vend pas intégralement à une station-service annonce à l’organe d’exécution, pour la statistique globale de l’énergie visée à l’annexe, ch. 167, de l’ordonnance du 30 juin 1993 sur les relevés statistiques[^6], la puissance du combustible et la puissance électrique et thermique nominale installée, en tenant compte, le cas échéant, des agrandissements effectués.
+<sup>1</sup> Le producteur qui n’injecte pas intégralement sa production de biogaz dans le réseau gazier ou qui ne la vend pas intégralement à une station-service annonce à l’organe d’exécution, pour la statistique globale de l’énergie visée à l’annexe, ch. 167, de l’ordonnance du 30 juin 1993 sur les relevés statistiques[^15], la puissance du combustible et la puissance électrique et thermique nominale installée, en tenant compte, le cas échéant, des agrandissements effectués.
 
 <sup>2</sup>
 
@@ -123,19 +128,17 @@ Le producteur de biogaz qui dispose d’un compteur d’énergie thermique annon
 
 <sup>1</sup>
 
-Une garantie d’origine étrangère pour du gaz renouvelable ou un autre certificat étranger pour du gaz renouvelable doit remplir les conditions suivantes pour être enregistrée dans la base de données visée à l’art. 9:
+Une garantie d’origine étrangère pour du gaz renouvelable ou un autre certificat étranger pour du gaz renouvelable doit remplir les conditions suivantes pour être enregistré dans la base de données visée à l’art. 9:[^16]
 
 - a. le gaz renouvelable est fabriqué conformément aux techniques les plus récentes et obtenu à partir de déchets ou de résidus de production biogènes;
-- b. le gaz renouvelable qui est produit à partir d’agents énergétiques renouvelables autres que la biomasse respecte des exigences écologiques;
-- c. le certificat étranger pour du gaz renouvelable a été délivré par un registre national, négocié via le Registre européen des gaz renouvelables (ERGaR)[^7] ou se fonde sur le système européen de certification de l’énergie (EECS)[^8] de l’Association des organismes émetteurs (*Association of Issuing Bodies*)[^9];
+- b.[^17]
+  le gaz renouvelable qui est produit à partir d’agents énergétiques renouvelables autres que la biomasse est doté:
+  - 1. d’un certificat valable établi par un système reconnu au sens de l’art. 30, par. 4, de la directive (UE) 2018/2001[^18],
+  - 2. d’une documentation d’accompagnement montrant qu’il s’agit d’un carburant renouvelable d’origine non biologique au sens de l’art. 2, point 36, de la directive (UE) 2018/2001;
+- c. le certificat étranger pour du gaz renouvelable a été délivré par un registre national, négocié via le Registre européen des gaz renouvelables (ERGaR)[^19] ou se fonde sur le système européen de certification de l’énergie (EECS)[^20] de l’Association des organismes émetteurs (*Association of Issuing Bodies*)[^21];
 - d. le gaz renouvelable a été injecté dans le réseau de gaz européen.
 
-<sup>2</sup>
-
-L’OFEN publie les directives sur les justificatifs attestant que les conditions suivantes ont été remplies:
-
-- a. le gaz renouvelable a été fabriqué conformément aux techniques les plus récentes et obtenu à partir de déchets ou de résidus de production biogènes;
-- b. le gaz renouvelable qui est produit à partir d’agents énergétiques renouvelables autres que la biomasse respecte des exigences écologiques.
+<sup>2</sup> L’OFEN publie les directives sur les justificatifs attestant que le gaz renouvelable a été fabriqué conformément aux techniques les plus récentes et obtenu à partir de déchets ou de résidus de production biogènes.[^22]
 
 <sup>3</sup> Lorsqu’un certificat étranger pour du gaz renouvelable est saisi dans la base de données visée à l’art. 9, il doit être supprimé du registre initial.
 
@@ -174,7 +177,7 @@ L’organe d’exécution vérifie régulièrement la plausibilité:
 
 <sup>4</sup> Il met à la disposition de l’OFEN tous les documents et toutes les informations nécessaires à des fins de surveillance.
 
-<sup>5</sup> Il représente la Suisse au sein de l’Association des organismes émetteurs (*Association of Issuing Bodies*)[^10] et d’autres organismes internationaux.
+<sup>5</sup> Il représente la Suisse au sein de l’Association des organismes émetteurs (*Association of Issuing Bodies*)[^23] et d’autres organismes internationaux.
 
 # Section 6 Entrée en vigueur
 
@@ -184,11 +187,24 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2025.
 
 [^1]: RS 730.01
 [^2]: RS 730.0
-[^3]: RS 641.61
-[^4]: RS 641.61
-[^5]: Directive (EU) 2018/2001 du Parlement européen et du Conseil du 11 décembre 2018 relative à la promotion de l’utilisation de l’énergie produite à partir de sources renouvelables (refonte), JO L 328 du 21. décembre 2018, p. 82; modifiée en dernier lieu par la directive (UE) 2024/1711, JO L, 2024/1711, 26.6.2024.
-[^6]: RS 431.012.1
-[^7]: www.ergar.org > ERGaR Schemes
-[^8]: www.aib-net.org > EECS > EECS Rules
-[^9]: www.aib-net.org > AIB
-[^10]: www.aib-net.org > AIB
+[^3]: RS 641.711
+[^4]: Introduit par le ch. I de l’O du DETEC du 3 avr. 2025, en vigueur depuis le 1er mai 2025 (RO 2025 249).
+[^5]: RS 814.311.1
+[^6]: Nouvelle teneur selon le ch. I de l’O du DETEC du 3 avr. 2025, en vigueur depuis le 1er mai 2025 (RO 2025 249).
+[^7]: RS 641.61
+[^8]: Introduit par le ch. I de l’O du DETEC du 3 avr. 2025, en vigueur depuis le 1er mai 2025 (RO 2025 249).
+[^9]: Nouvelle teneur selon le ch. I de l’O du DETEC du 3 avr. 2025, en vigueur depuis le 1er mai 2025 (RO 2025 249).
+[^10]: RS 641.61
+[^11]: Introduite par le ch. I de l’O du DETEC du 3 avr. 2025, en vigueur depuis le 1er mai 2025 (RO 2025 249).
+[^12]: RS 814.311.1
+[^13]: Nouvelle teneur selon le ch. I de l’O du DETEC du 3 avr. 2025, en vigueur depuis le 1er mai 2025 (RO 2025 249).
+[^14]: Directive (EU) 2018/2001 du Parlement européen et du Conseil du 11 décembre 2018 relative à la promotion de l’utilisation de l’énergie produite à partir de sources renouvelables (refonte), JO L 328 du 21. décembre 2018, p. 82; modifiée en dernier lieu par la directive (UE) 2024/1711, JO L, 2024/1711, 26.6.2024.
+[^15]: RS 431.012.1
+[^16]: Nouvelle teneur selon le ch. I de l’O du DETEC du 3 avr. 2025, en vigueur depuis le 1er mai 2025 (RO 2025 249).
+[^17]: Nouvelle teneur selon le ch. I de l’O du DETEC du 3 avr. 2025, en vigueur depuis le 1er mai 2025 (RO 2025 249).
+[^18]: Directive (UE) 2018/2001 du Parlement européen et du Conseil du 11 décembre 2018 relative à la promotion de l’utilisation de l’énergie produite à partir de sources renouvelables (refonte), JO L 328 du 21.12.2018, p. 82; modifiée en dernier lieu par la directive (UE) 2024/1711, JO L, 2024/1711, 26.6.2023.
+[^19]: www.ergar.org > ERGaR Schemes
+[^20]: www.aib-net.org > EECS > EECS Rules
+[^21]: www.aib-net.org > AIB
+[^22]: Nouvelle teneur selon le ch. I de l’O du DETEC du 3 avr. 2025, en vigueur depuis le 1er mai 2025 (RO 2025 249).
+[^23]: www.aib-net.org > AIB
