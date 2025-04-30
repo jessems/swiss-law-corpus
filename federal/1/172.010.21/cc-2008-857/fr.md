@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/857"
 title: "Ordonnance du 5 décembre 2008 concernant la gestion de l'immobilier et la logistique de la Confédération (OILC)"
 short: "OILC"
 lang: "fr"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/857/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2008-857-20240101-fr-xml-2.xml"
+version: "2025-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/857/20250501/fr/xml/fedlex-data-admin-ch-eli-cc-2008-857-20250501-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>concernant la gestion de l’immobilier et<br>la logistique de la 
 
 (OILC)
 
-du 5 décembre 2008 (État le 1<sup>er</sup> janvier 2024)
+du 5 décembre 2008 (État le 1<sup>er</sup> mai 2025)
 
 Le Conseil fédéral suisse,
 
@@ -612,12 +612,12 @@ Sont réservées les procédures de conciliation et d’arbitrage divergentes ap
 
 L’OFCL édicte des instructions pour le domaine de la logistique. Sont réservées:
 
-- a. l’ordonnance du 25 novembre 2020 sur la transformation numérique et l’informatique[^47];
-- b.[^48] l’ordonnance du 8 novembre 2023 sur la sécurité de l’information[^49].[^50]
+- a.[^47] l’ordonnance du 2 avril 2025 sur la numérisation[^48];
+- b.[^49] l’ordonnance du 8 novembre 2023 sur la sécurité de l’information[^50].[^51]
 
 ###### Art. 42 Abrogation du droit en vigueur
 
-L’ordonnance du 14 décembre 1998 concernant la gestion de l’immobilier et la logistique de la Confédération[^51] est abrogée.
+L’ordonnance du 14 décembre 1998 concernant la gestion de l’immobilier et la logistique de la Confédération[^52] est abrogée.
 
 ###### Art. 43 Entrée en vigueur
 
@@ -660,9 +660,7 @@ Légende:
 | 4. Cession de bien-fonds en droit de superficie |  |  |  |  |  |  |  |
 | 4.1 Octroi de droits de superficie à des tiers pour des utilisations sans rapport avec le mandat de prestations du domaine des EPF | selon besoins |  |  |  | A |  | E/D/P |
 | 4.2 Modèles d’investissement pour les utilisations complémentaires par rapport au mandat de prestations, par exemple logements pour étudiants, hôtel, etc. (utilisations ne répondant pas aux besoins du domaine des EPF, exploitation et entretien assurés par des tiers) | selon besoins |  |  |  | A |  | E/D/P |
-| 4.3 Leasing et PPP (pour les surfaces nécessaires pour remplir le mandat de prestations du domaine des EPF, avec location et/ou amortissement); également sans cession de droits de superficie |  |  |  |  |  |  |  |
-| 4.3.1 Location/leasing d’exploitation (selon la loi du 7 octobre 2005 sur les finances[^52]) | selon besoins |  |  | D2 | D2 | i | E/D1/P |
-| 4.3.2 Leasing financier (compris dans le programme des constructions) | selon besoins | A | D4 | K | D2 | D3 | E/D1/P |
+| 4.3 Contrats de bail directement liés à une transaction portant sur des droits réels, même sans cession en droit de superficie | selon besoins |  | i |  | A |  | E/D/P |
 | 4.4 Paiement des charges liées aux opérations susmentionnées et encaissement des revenus | continue |  |  |  |  |  | E |
 | 5. Copropriété / propriété commune | selon besoins |  |  | i | D2 | D2 | E/D1/P |
 | 6. Servitudes |  |  |  |  |  |  |  |
@@ -812,9 +810,9 @@ Tâches du représentant de l’OU dans les projets de construction (pour les gr
 [^44]: Nouvelle teneur selon le ch. III 1 de l’O du 18 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4873).
 [^45]: http://intranet.accounting.admin.ch (Intranet de l’Administration fédérale)
 [^46]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 5023).
-[^47]: RS 172.010.58
-[^48]: Nouvelle teneur selon l’annexe 2 ch. II 7 de l’O du 8 nov. 2023 sur la sécurité de l’information, en vigueur depuis le 1er janv. 2024 (RO 2023 735).
-[^49]: RS 128.1
-[^50]: Nouvelle teneur selon l’annexe ch. 6 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
-[^51]: [RO 1999 1167, 2000 1227 annexe ch. II 3, 2002 2047, 2003 4501 annexe 2 ch. 1 5047 annexe ch. II 1, 2004 305 annexe ch. II 2, 2005 481, 2006 5613 art. 30 al. 2 ch. 2, 2007 2819 5957 annexe 4 ch. II 1]
-[^52]: RS 611.0
+[^47]: Nouvelle teneur selon l’annexe 2 ch. II 2 de l’O du 2 avr. 2025 sur la numérisation, en vigueur depuis le 1er mai 2025 (RO 2025 235).
+[^48]: RS 172.019.1
+[^49]: Nouvelle teneur selon l’annexe 2 ch. II 7 de l’O du 8 nov. 2023 sur la sécurité de l’information, en vigueur depuis le 1er janv. 2024 (RO 2023 735).
+[^50]: RS 128.1
+[^51]: Nouvelle teneur selon l’annexe ch. 6 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
+[^52]: [RO 1999 1167, 2000 1227 annexe ch. II 3, 2002 2047, 2003 4501 annexe 2 ch. 1 5047 annexe ch. II 1, 2004 305 annexe ch. II 2, 2005 481, 2006 5613 art. 30 al. 2 ch. 2, 2007 2819 5957 annexe 4 ch. II 1]

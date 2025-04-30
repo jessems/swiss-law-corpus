@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/857"
 title: "Verordnung vom 5. Dezember 2008 über das Immobilienmanagement und die Logistik des Bundes (VILB)"
 short: "VILB"
 lang: "de"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/857/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2008-857-20240101-de-xml-2.xml"
+version: "2025-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/857/20250501/de/xml/fedlex-data-admin-ch-eli-cc-2008-857-20250501-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über das Immobilienmanagement und <br>die Logistik des Bundes
 
 (VILB)
 
-vom 5. Dezember 2008 (Stand am 1. Januar 2024)
+vom 5. Dezember 2008 (Stand am 1. Mai 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -163,7 +163,7 @@ Im Bereich der strategischen Steuerung erfüllen die BLO insbesondere folgende A
 - c. *Immobilien-Portfolio-Management:* Sie definieren Strategien, Gesamtkonzepte, Vorgaben und das Controlling zur Kosten-Nutzen-Optimierung des Immobilien-Portfolios des Bundes.
 - d. *Schaffung von Kostentransparenz:* Sie schaffen Kostentransparenz durch den Ausweis der effektiven Kosten des Bundes als Liegenschaftseigentümer und -besitzer sowie als Bauherr, Liegenschaftsbewirtschafter und -betreiber.
 - e. *Mehrjahresplanung und Zielsetzung:*Im Rahmen einer rollenden Mehrjahresplanung erarbeiten sie strategische Ziele und legen, auf diese abgestimmt, jedes Jahr die operativen Ziele fest.
-- f.[^21] ...
+- f.[^21] …
 
 <sup>3</sup>
 
@@ -612,12 +612,12 @@ Vorbehalten bleiben abweichende Vermittlungs- und Schiedsverfahren bei Streitigk
 
 Das BBL erlässt Weisungen für den Bereich Logistik. Vorbehalten bleiben:
 
-- a. die Verordnung vom 25. November 2020[^47] über die digitale Transformation und die Informatik;
-- b.[^48] der Informationssicherheitsverordnung vom 8. November 2023[^49].[^50]
+- a.[^47] die Digitalisierungsverordnung vom 2. April 2025[^48];
+- b.[^49] der Informationssicherheitsverordnung vom 8. November 2023[^50].[^51]
 
 ###### Art. 42 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 14. Dezember 1998[^51] über das Immobilienmanagement und die Logistik des Bundes wird aufgehoben.
+Die Verordnung vom 14. Dezember 1998[^52] über das Immobilienmanagement und die Logistik des Bundes wird aufgehoben.
 
 ###### Art. 43 Inkrafttreten
 
@@ -660,9 +660,7 @@ Legende:
 | 4. Abgabe von Grundstücken im Baurecht: |  |  |  |  |  |  |  |
 | 4.1 Baurechte an Dritte für Nutzungen ohne Bezug zum Leistungsauftrag ETH | bedarfsweise |  |  |  | G |  | D/E/A |
 | 4.2 Investorenmodelle für Nutzungen in Ergänzung des Leistungsauftrags, z.B. studentisches Wohnen, Hotel etc. (kein Eigenbedarf ETH, Betrieb und Unterhalt durch Dritte) | bedarfsweise |  |  |  | G |  | D/E/A |
-| 4.3 Leasing- und PPP-Geschäfte (Deckung des Eigenbedarfs zur Erfüllung des Leistungsauftrags der ETH, jeweils mit Rückmiete und/oder Amortisation); auch ohne Abgabe von Baurechten |  |  |  |  |  |  |  |
-| 4.3.1 Rückmiete / Operatives Leasing <br>(gemäss Finanzhaushaltgesetz vom 7. Okt. 2005[^52]) | bedarfsweise |  |  | E2 | E2 | i | D/E1/A |
-| 4.3.2 Finanzierungsleasing (Bestandteil Bauprogramm) | bedarfsweise | G | E4 | K | E2 | E3 | D/E1/A |
+| 4.3 Mietverträge welche in direktem Zusammenhang mit einem sachenrechtlichen Geschäft stehen, auch ohne Abgabe im Baurecht | bedarfsweise |  | i |  | G |  | D/E/A |
 | 4.4 Abgeltung des damit verbundenen Aufwands <br>und Vereinnahmung des Ertrags | laufend |  |  |  |  |  | D |
 | 5. Mit-/Gesamteigentum | bedarfsweise |  |  | i | E2 | E2 | D/E1/A |
 | 6. Dienstbarkeiten |  |  |  |  |  |  |  |
@@ -817,10 +815,10 @@ Aufgaben der Vertreterin oder des Vertreters der BO in Bauprojekten (bei grösse
 [^44]: Fassung gemäss Ziff. III 1 der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4873).
 [^45]: http://intranet.accounting.admin.ch (Intranet Bundesverwaltung)
 [^46]: Fassung gemäss Ziff. I der V vom 25. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5023).
-[^47]: SR 172.010.58
-[^48]: Fassung gemäss Anhang 2 Ziff. II 7 der Informationssicherheitsverordnung vom 8. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 735).
-[^49]: SR 128.1
-[^50]: Fassung gemäss Anhang Ziff. 6 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
-[^51]: [AS 1999 1167; 2000 1227 Anhang Ziff. II 3; 2002 2047; 2003 4501 Anhang 2 Ziff. 1, 5047 Anhang Ziff. II 1; 2004 305 Anhang Ziff. II 2; 2005 481; 2006 5613 Art. 30 Abs. 2 Ziff. 2; 2007 2819, 5957 Anhang 4 Ziff. II 1]
-[^52]: SR 611.0
+[^47]: Fassung gemäss Anhang 2 Ziff. II 2 der Digitalisierungsverordnung vom 2. April 2025, in Kraft seit 1. Mai 2025 (AS 2025 235).
+[^48]: SR 172.019.1
+[^49]: Fassung gemäss Anhang 2 Ziff. II 7 der Informationssicherheitsverordnung vom 8. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 735).
+[^50]: SR 128.1
+[^51]: Fassung gemäss Anhang Ziff. 6 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
+[^52]: [AS 1999 1167; 2000 1227 Anhang Ziff. II 3; 2002 2047; 2003 4501 Anhang 2 Ziff. 1, 5047 Anhang Ziff. II 1; 2004 305 Anhang Ziff. II 2; 2005 481; 2006 5613 Art. 30 Abs. 2 Ziff. 2; 2007 2819, 5957 Anhang 4 Ziff. II 1]
 [^53]: SR 414.110
