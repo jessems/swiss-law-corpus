@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/376"
 title: "Ordonnance du 9 juin 2017 sur le Registre fédéral des bâtiments et des logements (ORegBL)"
 short: "ORegBL"
 lang: "fr"
-version: "2025-01-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/376/20250115/fr/xml/fedlex-data-admin-ch-eli-cc-2017-376-20250115-fr-xml-2.xml"
+version: "2025-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/376/20250501/fr/xml/fedlex-data-admin-ch-eli-cc-2017-376-20250501-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur le Registre fédéral des bâtiments et des logements
 
 (ORegBL)
 
-du 9 juin 2017 (État le 15 janvier 2025)
+du 9 juin 2017 (État le 1<sup>er</sup> mai 2025)
 
 Le Conseil fédéral suisse,
 
@@ -69,13 +69,14 @@ L’OFS travaille en collaboration avec:
 - b. les offices cantonaux et communaux des constructions;
 - c. les services fédéraux, cantonaux et communaux des mensurations cadastrales;
 - d. les services de coordination cantonaux;
-- e. les services cantonaux et communaux en charge de registres reconnus.
+- e. les services cantonaux et communaux en charge de registres reconnus;
+- f.[^14] les services fédéraux, cantonaux et communaux de l’énergie et de l’environnement.
 
 ###### Art. 5 Tâches des cantons
 
 <sup>1</sup> Chaque canton désigne un service responsable de la coordination des activités du RegBL et communique à l’OFS quels sont les services responsables de la mise à jour des données.
 
-<sup>2</sup> Le service de coordination cantonal s’assure, conformément à la convention d’organisation conclue avec l’OFS, que les services cantonaux ou communaux responsables de la mise à jour du RegBL actualisent (art. 7), mettent à jour (art. 10), vérifient et corrigent (art. 12) régulièrement les données du registre.[^14]
+<sup>2</sup> Le service de coordination cantonal s’assure, conformément à la convention d’organisation conclue avec l’OFS, que les services cantonaux ou communaux responsables de la mise à jour du RegBL actualisent (art. 7), mettent à jour (art. 10), vérifient et corrigent (art. 12) régulièrement les données du registre.[^15]
 
 ###### Art. 6 Registres cantonaux et communaux reconnus
 
@@ -95,15 +96,15 @@ L’OFS peut déléguer le contrôle de la qualité et le soutien aux services r
 
 Les objets suivants sont enregistrés dans le RegBL:
 
-- a.[^15] les projets de construction, au plus tard au moment de l’entrée en force de l’autorisation de construire;
-- b.[^16] tous les bâtiments avec leurs entrées, y compris les adresses, et, pour les bâtiments avec usage d’habitation, les logements qui en font partie, ainsi que les objets similaires à un bâtiment ou à un logement;
+- a.[^16] les projets de construction, au plus tard au moment de l’entrée en force de l’autorisation de construire;
+- b.[^17] tous les bâtiments avec leurs entrées, y compris les adresses, et, pour les bâtiments avec usage d’habitation, les logements qui en font partie, ainsi que les objets similaires à un bâtiment ou à un logement;
 - c. d’autres objets construits ou d’autres types de projets de construction.
 
-<sup>2</sup> Les bâtiments projetés, leurs entrées et leurs logements doivent être enregistrés au plus tard au moment de l’entrée en force de l’autorisation de construire.[^17]
+<sup>2</sup> Les bâtiments projetés, leurs entrées et leurs logements doivent être enregistrés au plus tard au moment de l’entrée en force de l’autorisation de construire.[^18]
 
 <sup>3</sup> L’OFS définit dans le catalogue des caractères dans quels cas les objets selon l’al. 1 sont exceptés de l’enregistrement dans le RegBL.
 
-<sup>4</sup> Les objets, constructions et installations militaires assujettis à l’ordonnance du 2 mai 1990 concernant la protection des ouvrages militaires[^18] ne sont pas enregistrés dans le RegBL.
+<sup>4</sup> Les objets, constructions et installations militaires assujettis à l’ordonnance du 2 mai 1990 concernant la protection des ouvrages militaires[^19] ne sont pas enregistrés dans le RegBL.
 
 ###### Art. 8 Informations enregistrées dans le RegBL
 
@@ -120,32 +121,32 @@ Pour chaque projet de construction, les informations suivantes sont enregistrée
 - g. les coûts du projet;
 - h. le statut du projet (état d’avancement du projet);
 - i. le type de dérogation;
-- j. et k.[^19] …
+- j. et k.[^20] …
 
 <sup>2</sup>
 
-Pour chaque bâtiment et objet similaire à un bâtiment, les informations suivantes sont enregistrées dans le RegBL:[^20]
+Pour chaque bâtiment et objet similaire à un bâtiment, les informations suivantes sont enregistrées dans le RegBL:[^21]
 
-- a.[^21] l’identificateur de bâtiment et d’objet similaire à un bâtiment attribué par l’OFS (EGID);
+- a.[^22] l’identificateur de bâtiment et d’objet similaire à un bâtiment attribué par l’OFS (EGID);
 - b. le numéro de bâtiment attribué par le canton ou la commune;
 - c. l’identificateur de l’entrée du bâtiment attribué par l’OFS (EDID);
 - d. la commune politique;
 - e. la référence aux biens-fonds;
-- f. l’indication d’adressage selon les art. 26*a* et 26*b* ONGéo[^22];
+- f. l’indication d’adressage selon les art. 26*a* et 26*b* ONGéo[^23];
 - g. la catégorie du bâtiment;
 - h. le statut du bâtiment (projeté, achevé, démoli);
 - i. la date ou la période de construction et de démolition du bâtiment;
 - j. les dimensions du bâtiment (surfaces, volume);
 - k. la structure du bâtiment (nombre d’étages);
-- l. les installations techniques principales du bâtiment (système de chauffage, abri PC);
+- l.[^24] les installations techniques principales du bâtiment (système de chauffage, y c. les informations visées à l’art. 16*a* de l’ordonnance du 30 novembre 2012 sur le CO<sub>2</sub>[^25], et abri PC);
 - m. l’appartenance à des zones statistiques, à des quartiers et à d’autres unités territoriales infracommunales;
-- n.[^23] l’efficacité de l’enveloppe du bâtiment (années de rénovation des éléments de construction importants).
+- n.[^26] l’efficacité de l’enveloppe du bâtiment (années de rénovation des éléments de construction importants).
 
 <sup>3</sup>
 
-Pour chaque logement et objet similaire à un logement, les informations suivantes sont enregistrées dans le RegBL:[^24]
+Pour chaque logement et objet similaire à un logement, les informations suivantes sont enregistrées dans le RegBL:[^27]
 
-- a.[^25] l’identificateur de logement et d’objet similaire à un logement attribué par l’OFS (EWID);
+- a.[^28] l’identificateur de logement et d’objet similaire à un logement attribué par l’OFS (EWID);
 - b. le numéro de logement attribué par le canton ou la commune;
 - c. la référence aux biens-fonds pour les logements en propriété par étage;
 - d. la situation du logement dans le bâtiment;
@@ -153,7 +154,7 @@ Pour chaque logement et objet similaire à un logement, les informations suivant
 - f. le statut du logement (projeté, achevé, démoli);
 - g. les dimensions du logement (surface);
 - h. la structure du logement (nombre de pièces, installation de cuisine, multiniveau);
-- i.[^26] l’affectation du logement (au sens de la LRS[^27]);
+- i.[^29] l’affectation du logement (au sens de la LRS[^30]);
 - j. la restriction d’utilisation du logement (au sens de la LRS).
 
 <sup>4</sup> Une information selon les al. 1 à 3 peut être détaillée en un ou plusieurs caractères.
@@ -162,7 +163,7 @@ Pour chaque logement et objet similaire à un logement, les informations suivant
 
 <sup>6</sup> Il peut faire figurer dans le RegBL des caractères ou des indications complémentaires nécessaires à la tenue du registre ou à l’exploitation statistique. Ces informations ne sont pas accessibles à des tiers.
 
-###### Art. 8a[^28] Données de référence des bâtiments et des logements
+###### Art. 8a[^31] Données de référence des bâtiments et des logements
 
 <sup>1</sup> Sont réputées données de référence des bâtiments et des objets similaires à un bâtiment les identificateurs et caractères définis comme tels dans le catalogue des caractères de l’OFS selon l’art. 3, al. 1, pour les informations du registre des bâtiments et des logements selon l’art. 8, al. 2, let. a, c, d, f à h et j à l.
 
@@ -182,16 +183,16 @@ Les sources suivantes, en particulier, peuvent être utilisées pour la mise à 
 - d. les données de référence (bâtiments et logements) servant à la détermination de la valeur fiscale;
 - e. les registres administratifs des assurances immobilières cantonales;
 - f. les données collectées par la Poste, les services de télécommunication et les distributeurs d’électricité et de gaz ainsi que par les opérateurs de réseaux de chaleur;
-- g.[^29] les communications faites par des maîtres d’ouvrage, des architectes, des propriétaires, des sociétés de gestion immobilière, des assurances ainsi que d’autres sources privées;
-- h. les données d’autres relevés statistiques, pour autant que cette utilisation dans le RegBL soit explicitement mentionnée dans l’annexe à l’ordonnance du 30 juin 1993 sur les relevés statistiques[^30];
+- g.[^32] les communications faites par des maîtres d’ouvrage, des architectes, des propriétaires, des sociétés de gestion immobilière, des assurances ainsi que d’autres sources privées;
+- h. les données d’autres relevés statistiques, pour autant que cette utilisation dans le RegBL soit explicitement mentionnée dans l’annexe à l’ordonnance du 30 juin 1993 sur les relevés statistiques[^33];
 - i. les données relevées lors du contrôle cantonal et communal des installations de combustion;
 - j. les données relevées pour l’établissement des certificats énergétiques cantonaux des bâtiments (CECB).
 
-<sup>3</sup> Les données tirées de registres et de répertoires de la Confédération, des cantons et des communes doivent être mises gratuitement à la disposition de l’OFS ou d’un service en charge d’un registre reconnu pour la mise à jour du RegBL.[^31]
+<sup>3</sup> Les données tirées de registres et de répertoires de la Confédération, des cantons et des communes doivent être mises gratuitement à la disposition de l’OFS ou d’un service en charge d’un registre reconnu pour la mise à jour du RegBL.[^34]
 
 <sup>4</sup> Les personnes physiques ou morales et les institutions chargées de tâches de droit public sont tenues de fournir les informations selon art. 8.
 
-###### Art. 10[^32] Mise à jour des registres
+###### Art. 10[^35] Mise à jour des registres
 
 <sup>1</sup> Les services communaux ou cantonaux responsables de la mise à jour des données enregistrent de manière permanente dans le RegBL ou dans un registre reconnu toutes les informations relatives aux projets de construction, aux bâtiments et aux logements ainsi qu’aux objets similaires à un bâtiment ou à un logement selon l’art. 8. La mise à jour doit être clôturée formellement au plus tard à la fin de chaque trimestre dans un délai de 30 jours.
 
@@ -213,7 +214,7 @@ Les sources suivantes, en particulier, peuvent être utilisées pour la mise à 
 
 <sup>4</sup> Si les données enregistrées sont incomplètes ou erronées ou qu’elles comportent des anomalies, l’OFS ordonne leur correction en fixant un délai.
 
-<sup>5</sup> Les autorités et les services responsables des sources mentionnées à l’art. 9, al. 2, communiquent au service chargé de la mise à jour du RegBL les défauts constatés dans les données de référence des bâtiments et des logements, tels que des données incomplètes ou erronées.[^33]
+<sup>5</sup> Les autorités et les services responsables des sources mentionnées à l’art. 9, al. 2, communiquent au service chargé de la mise à jour du RegBL les défauts constatés dans les données de référence des bâtiments et des logements, tels que des données incomplètes ou erronées.[^36]
 
 ###### Art. 13 Interfaces pour la gestion électronique de données
 
@@ -221,7 +222,7 @@ Les sources suivantes, en particulier, peuvent être utilisées pour la mise à 
 
 <sup>2</sup> Il définit les interfaces d’échange de données entre le RegBL et les registres reconnus, ainsi qu’entre le RegBL et les communes qui ne sont pas liées à un registre reconnu. Lors de changements, il consulte les services en charges des registres reconnus. Il accorde un délai raisonnable pour la mise en œuvre.
 
-<sup>3</sup> Il met à disposition une interface standardisée pour communiquer les défauts constatés dans les données de référence des bâtiments et des logements ou dans d’autres données. Les défauts communiqués et leur correction sont transmis aux services responsables de la mise à jour des données du RegBL aux fins de validation.[^34]
+<sup>3</sup> Il met à disposition une interface standardisée pour communiquer les défauts constatés dans les données de référence des bâtiments et des logements ou dans d’autres données. Les défauts communiqués et leur correction sont transmis aux services responsables de la mise à jour des données du RegBL aux fins de validation.[^37]
 
 # Section 3 Utilisation et communication des données
 
@@ -255,7 +256,7 @@ L’OFS permet un accès en ligne aux données du RegBL pour la réalisation de 
 
 <sup>6</sup> Les services au bénéfice d’une autorisation d’accès selon l’al. 1 peuvent communiquer les données à des tiers si leur législation cantonale le prévoit et si les tiers ont besoin des données pour l’exécution de travaux statistiques, à but de recherche ou de planification ou pour l’accomplissement d’une tâche légale. Le traitement des données par un tiers doit se faire conformément aux dispositions de la présente ordonnance.
 
-###### Art. 15a[^35] Utilisation uniforme des données de référence des bâtiments et des logements
+###### Art. 15a[^38] Utilisation uniforme des données de référence des bâtiments et des logements
 
 <sup>1</sup>
 
@@ -266,7 +267,7 @@ Les autorités ci-après qui ont besoin de données de référence des bâtiment
 
 <sup>2</sup> Les autorités fédérales, cantonales et communales communiquent à l’OFS toute incohérence constatée entre les données de référence des bâtiments et des logements et leurs propres données via l’interface standardisée selon l’art. 13, al. 3.
 
-###### Art. 16[^36] Publication des données du RegBL
+###### Art. 16[^39] Publication des données du RegBL
 
 L’OFS publie, sur Internet et via l’interface standardisée, les données du RegBL du niveau d’accès A selon l’annexe 1, y compris les éventuelles données de référence des bâtiments et des logements. Sont exclues les données protégées par des dispositions de lois spéciales.
 
@@ -278,20 +279,20 @@ L’OFS publie, sur Internet et via l’interface standardisée, les données du
 
 <sup>3</sup> Un émolument est dû pour la remise de données du RegBL résultant d’un traitement individualisé.
 
-<sup>4</sup> La perception d’émoluments par l’OFS est réglée par l’ordonnance du 25 juin 2003 sur les émoluments et les indemnités perçus pour les prestations de services statistiques des unités administratives de la Confédération[^37].
+<sup>4</sup> La perception d’émoluments par l’OFS est réglée par l’ordonnance du 25 juin 2003 sur les émoluments et les indemnités perçus pour les prestations de services statistiques des unités administratives de la Confédération[^40].
 
 # Section 4 Sécurité des données
 
-###### Art. 18[^38]
+###### Art. 18[^41]
 
 <sup>1</sup>
 
 La sécurité des données est régie par:
 
-- a.[^39] l’ordonnance du 31 août 2022 sur la protection des données (OPDo)[^40];
-- b.[^41] l’ordonnance du 8 novembre 2023 sur la sécurité de l’information[^42].
+- a.[^42] l’ordonnance du 31 août 2022 sur la protection des données (OPDo)[^43];
+- b.[^44] l’ordonnance du 8 novembre 2023 sur la sécurité de l’information[^45].
 
-<sup>2</sup> L’OPDo s’applique par analogie à la sécurité des données des personnes morales.[^43]
+<sup>2</sup> L’OPDo s’applique par analogie à la sécurité des données des personnes morales.[^46]
 
 # Section 5 Dispositions finales
 
@@ -320,7 +321,7 @@ Annexe 1
 | Numéro du bâtiment attribué par le canton ou la commune | A |
 | Commune politique | A* |
 | Référence aux biens-fonds | A |
-| Indication d’adressage selon art. 26*a* et 26*b* ONGéo[^44] | A* |
+| Indication d’adressage selon art. 26*a* et 26*b* ONGéo[^47] | A* |
 | Catégorie du bâtiment | A* |
 | Statut du bâtiment (projeté, achevé, démoli) | A* |
 | Date ou période de construction et de démolition du bâtiment | A |
@@ -340,7 +341,7 @@ Annexe 1
 | Dimensions du logement (surface) | A* |
 | Structure du logement (nombre de pièces, installation de cuisine, multiniveau) | A* |
 | Affectation du logement | B |
-| Restriction d’utilisation du logement (au sens de la LRS[^45]) | B |
+| Restriction d’utilisation du logement (au sens de la LRS[^48]) | B |
 | Informations concernant les projets de construction |  |
 | Identificateur du projet attribué par l’OFS (EPROID) | B |
 | Commune politique | B |
@@ -362,13 +363,13 @@ Annexe 2
 
 I
 
-L’ordonnance du 31 mai 2000 sur le Registre fédéral des bâtiments et des logements[^46] est abrogée.
+L’ordonnance du 31 mai 2000 sur le Registre fédéral des bâtiments et des logements[^49] est abrogée.
 
 II
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-…[^47]
+…[^50]
 
 [^1]: RS 431.01
 [^2]: RS 510.62
@@ -383,37 +384,40 @@ Les actes mentionnés ci-après sont modifiés comme suit:
 [^11]: Introduite par le ch. I de l’O du 27 nov. 2024, en vigueur depuis le 15 janv. 2025 (RO 2024 760).
 [^12]: Introduit par le ch. I de l’O du 27 nov. 2024, en vigueur depuis le 15 janv. 2025 (RO 2024 760).
 [^13]: Introduit par le ch. I de l’O du 27 nov. 2024, en vigueur depuis le 15 janv. 2025 (RO 2024 760).
-[^14]: Nouvelle teneur selon le ch. I de l’O du 27 nov. 2024, en vigueur depuis le 15 janv. 2025 (RO 2024 760).
+[^14]: Introduite par l’annexe ch. 1 de l’O du 2 avr. 2025, en vigueur depuis le 1er mai 2025 (RO 2025 248).
 [^15]: Nouvelle teneur selon le ch. I de l’O du 27 nov. 2024, en vigueur depuis le 15 janv. 2025 (RO 2024 760).
 [^16]: Nouvelle teneur selon le ch. I de l’O du 27 nov. 2024, en vigueur depuis le 15 janv. 2025 (RO 2024 760).
 [^17]: Nouvelle teneur selon le ch. I de l’O du 27 nov. 2024, en vigueur depuis le 15 janv. 2025 (RO 2024 760).
-[^18]: RS 510.518.1
-[^19]: Abrogées par le ch. I de l’O du 27 nov. 2024, avec effet au 15 janv. 2025 (RO 2024 760).
-[^20]: Nouvelle teneur selon le ch. I de l’O du 27 nov. 2024, en vigueur depuis le 15 janv. 2025 (RO 2024 760).
+[^18]: Nouvelle teneur selon le ch. I de l’O du 27 nov. 2024, en vigueur depuis le 15 janv. 2025 (RO 2024 760).
+[^19]: RS 510.518.1
+[^20]: Abrogées par le ch. I de l’O du 27 nov. 2024, avec effet au 15 janv. 2025 (RO 2024 760).
 [^21]: Nouvelle teneur selon le ch. I de l’O du 27 nov. 2024, en vigueur depuis le 15 janv. 2025 (RO 2024 760).
-[^22]: RS 510.625
-[^23]: Introduite par le ch. I de l’O du 27 nov. 2024, en vigueur depuis le 15 janv. 2025 (RO 2024 760).
-[^24]: Nouvelle teneur selon le ch. I de l’O du 27 nov. 2024, en vigueur depuis le 15 janv. 2025 (RO 2024 760).
-[^25]: Nouvelle teneur selon le ch. I de l’O du 27 nov. 2024, en vigueur depuis le 15 janv. 2025 (RO 2024 760).
-[^26]: Nouvelle teneur selon le ch. I de l’O du 27 nov. 2024, en vigueur depuis le 15 janv. 2025 (RO 2024 760).
-[^27]: RS 702
-[^28]: Introduit par le ch. I de l’O du 27 nov. 2024, en vigueur depuis le 15 janv. 2025 (RO 2024 760).
+[^22]: Nouvelle teneur selon le ch. I de l’O du 27 nov. 2024, en vigueur depuis le 15 janv. 2025 (RO 2024 760).
+[^23]: RS 510.625
+[^24]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 2 avr. 2025, en vigueur depuis le 1er mai 2025 (RO 2025 248).
+[^25]: RS 641.711
+[^26]: Introduite par le ch. I de l’O du 27 nov. 2024, en vigueur depuis le 15 janv. 2025 (RO 2024 760).
+[^27]: Nouvelle teneur selon le ch. I de l’O du 27 nov. 2024, en vigueur depuis le 15 janv. 2025 (RO 2024 760).
+[^28]: Nouvelle teneur selon le ch. I de l’O du 27 nov. 2024, en vigueur depuis le 15 janv. 2025 (RO 2024 760).
 [^29]: Nouvelle teneur selon le ch. I de l’O du 27 nov. 2024, en vigueur depuis le 15 janv. 2025 (RO 2024 760).
-[^30]: RS 431.012.1
-[^31]: Nouvelle teneur selon le ch. I de l’O du 27 nov. 2024, en vigueur depuis le 15 janv. 2025 (RO 2024 760).
+[^30]: RS 702
+[^31]: Introduit par le ch. I de l’O du 27 nov. 2024, en vigueur depuis le 15 janv. 2025 (RO 2024 760).
 [^32]: Nouvelle teneur selon le ch. I de l’O du 27 nov. 2024, en vigueur depuis le 15 janv. 2025 (RO 2024 760).
-[^33]: Introduit par le ch. I de l’O du 27 nov. 2024, en vigueur depuis le 15 janv. 2025 (RO 2024 760).
-[^34]: Introduit par le ch. I de l’O du 27 nov. 2024, en vigueur depuis le 15 janv. 2025 (RO 2024 760).
-[^35]: Introduit par le ch. I de l’O du 27 nov. 2024, en vigueur depuis le 15 janv. 2025 (RO 2024 760).
-[^36]: Nouvelle teneur selon le ch. I de l’O du 27 nov. 2024, en vigueur depuis le 15 janv. 2025 (RO 2024 760).
-[^37]: RS 431.09
-[^38]: Nouvelle teneur selon l’annexe ch. 25 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
-[^39]: Nouvelle teneur selon l’annexe 2 ch. II 55 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
-[^40]: RS 235.11
-[^41]: Nouvelle teneur selon l’annexe 2 ch. II 26 de l’O du 8 nov. 2023 sur la sécurité de l’information, en vigueur depuis le 1er janv. 2024 (RO 2023 735).
-[^42]: RS 128.1
-[^43]: Introduit par l’annexe 2 ch. II 55 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
-[^44]: RS 510.625
-[^45]: RS 702
-[^46]: [RO 2000 1555; 2004 3367; 2005 3381; 2007 3399, 6719 annexe ch. 7; 2012 4707]
-[^47]: Les mod. peuvent être consultées au RO 2017 3459.
+[^33]: RS 431.012.1
+[^34]: Nouvelle teneur selon le ch. I de l’O du 27 nov. 2024, en vigueur depuis le 15 janv. 2025 (RO 2024 760).
+[^35]: Nouvelle teneur selon le ch. I de l’O du 27 nov. 2024, en vigueur depuis le 15 janv. 2025 (RO 2024 760).
+[^36]: Introduit par le ch. I de l’O du 27 nov. 2024, en vigueur depuis le 15 janv. 2025 (RO 2024 760).
+[^37]: Introduit par le ch. I de l’O du 27 nov. 2024, en vigueur depuis le 15 janv. 2025 (RO 2024 760).
+[^38]: Introduit par le ch. I de l’O du 27 nov. 2024, en vigueur depuis le 15 janv. 2025 (RO 2024 760).
+[^39]: Nouvelle teneur selon le ch. I de l’O du 27 nov. 2024, en vigueur depuis le 15 janv. 2025 (RO 2024 760).
+[^40]: RS 431.09
+[^41]: Nouvelle teneur selon l’annexe ch. 25 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
+[^42]: Nouvelle teneur selon l’annexe 2 ch. II 55 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^43]: RS 235.11
+[^44]: Nouvelle teneur selon l’annexe 2 ch. II 26 de l’O du 8 nov. 2023 sur la sécurité de l’information, en vigueur depuis le 1er janv. 2024 (RO 2023 735).
+[^45]: RS 128.1
+[^46]: Introduit par l’annexe 2 ch. II 55 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^47]: RS 510.625
+[^48]: RS 702
+[^49]: [RO 2000 1555; 2004 3367; 2005 3381; 2007 3399, 6719 annexe ch. 7; 2012 4707]
+[^50]: Les mod. peuvent être consultées au RO 2017 3459.
