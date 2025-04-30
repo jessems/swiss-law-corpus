@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VIII A/1/6"
 title: "Pflege- und Betreuungsverordnung"
 lang: "de"
-version: "2024-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20A/1/6/versions/2453/show_as_json"
+version: "2025-05-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20A/1/6/versions/2540/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34104"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Pflege- und Betreuungsverordnung
 
 (PBV)
 
-Vom 29.11.2022 (Stand 01.01.2024)
+Vom 29.11.2022 (Stand 01.05.2025)
 
 Der Regierungsrat,
 
@@ -45,13 +45,13 @@ erlässt:
 
 ###### Art. 3 Zuständiges Departement
 
-<sup>1</sup> Zuständiges Departement ist das Departement Volkswirtschaft und Inneres (Departement).
+<sup>1</sup> Zuständiges Departement ist das Departement Finanzen und Gesundheit (Departement). \*
 
 <sup>2</sup> Es ist für die Erteilung der Betriebsbewilligungen und die Aufsicht über die bewilligungspflichtigen Einrichtungen zuständig. Im Übrigen übt es die Aufgaben nach dieser Verordnung und die unmittelbare Aufsicht über den Vollzug aus.
 
-###### Art. 4 Fachstelle Pflege und Betreuung
+###### Art. 4 Hauptabteilung Gesundheit \*
 
-<sup>1</sup> Die Fachstelle Pflege und Betreuung (Fachstelle) vollzieht das PBG und diese Verordnung, soweit diese nichts anderes bestimmen.
+<sup>1</sup> Die Hauptabteilung Gesundheit (Hauptabteilung) vollzieht das PBG und diese Verordnung, soweit diese nichts anderes bestimmen. \*
 
 ###### Art. 5 Kommission Pflege und Betreuung
 
@@ -60,7 +60,7 @@ erlässt:
 <sup>2</sup> Die Leitung der Kommission obliegt der Departementsvorsteherin oder dem Departementsvorsteher des Departements. Im Übrigen setzt sie sich aus Vertretern folgender Organisationen bzw. deren Verbände zusammen:
 
 - a. des Departements;
-- b. des Departements Finanzen und Gesundheit;
+- b. \* …
 - c. der Gemeinden;
 - d. der ambulanten Leistungserbringer;
 - e. der stationären Leistungserbringer;
@@ -170,7 +170,7 @@ erlässt:
 
 ###### Art. 15 Meldepflicht
 
-<sup>1</sup> Änderungen von bewilligungs- oder zulassungsrelevanten Tatbeständen sind der Fachstelle unverzüglich und unaufgefordert schriftlich unter Beilage der erforderlichen Unterlagen zu melden.
+<sup>1</sup> Änderungen von bewilligungs- oder zulassungsrelevanten Tatbeständen sind der Hauptabteilung unverzüglich und unaufgefordert schriftlich unter Beilage der erforderlichen Unterlagen zu melden. \*
 
 <sup>2</sup> Als bewilligungs- oder zulassungsrelevante Tatbestände gelten insbesondere die in Artikel 7 genannten Angaben.
 
@@ -178,9 +178,9 @@ erlässt:
 
 ###### Art. 16 Aufsicht
 
-<sup>1</sup> Die Fachstelle besucht mindestens alle vier Jahre die bewilligten Einrichtungen. Sie prüft, ob die Bewilligungsvoraussetzungen eingehalten und das Wohlergehen der Leistungsbezügerinnen und Leistungsbezüger gewährleistet sind.
+<sup>1</sup> Die Hauptabteilung besucht mindestens alle vier Jahre die bewilligten Einrichtungen. Sie prüft, ob die Bewilligungsvoraussetzungen eingehalten und das Wohlergehen der Leistungsbezügerinnen und Leistungsbezüger gewährleistet sind. \*
 
-<sup>2</sup> Der Fachstelle ist jederzeit Einsicht in die für die Wahrnehmung der Aufsicht erforderlichen Akten zu geben.
+<sup>2</sup> Der Hauptabteilung ist jederzeit Einsicht in die für die Wahrnehmung der Aufsicht erforderlichen Akten zu geben. \*
 
 # 3. Versorgung
 
@@ -288,14 +288,14 @@ erlässt:
 
 ###### Art. 26 Befreiung von der Versorgungspflicht
 
-<sup>1</sup> Ein Leistungserbringer kann von der Fachstelle von der Versorgungspflicht befreit werden:
+<sup>1</sup> Ein Leistungserbringer kann von der Hauptabteilung von der Versorgungspflicht befreit werden: \*
 
 - a. bei aufwendigen Therapien, welche den Einsatz von ständig zu überwachenden medizinischen Geräten erfordern;
 - b. wenn die Pflege und Betreuung aus fachlichen, menschlichen oder wirtschaftlichen Gründen nicht mehr verantwortbar ist.
 
 <sup>2</sup> Er trifft in diesen Fällen geeignete Massnahmen oder hilft bei der Suche nach einem geeigneten Leistungserbringer.
 
-<sup>3</sup> In dringenden Fällen kann der Leistungserbringer seine Leistungen unmittelbar einstellen. Er informiert umgehend die Fachstelle.
+<sup>3</sup> In dringenden Fällen kann der Leistungserbringer seine Leistungen unmittelbar einstellen. Er informiert umgehend die Hauptabteilung. \*
 
 ###### Art. 27 Nichteinhaltung der Leistungsvereinbarung
 
@@ -372,7 +372,7 @@ erlässt:
 - a. Beitrag der Leistungsbezügerin bzw. des Leistungsbezügers;
 - b. Beitrag des Kantons.
 
-<sup>7</sup> Die Fachstelle definiert die Anforderungen an die Rechnungsstellung gegenüber dem Kanton für die Restfinanzierung (Art. 31) und die Mitfinanzierung ambulanter Leistungen (Art. 32).
+<sup>7</sup> Die Hauptabteilung definiert die Anforderungen an die Rechnungsstellung gegenüber dem Kanton für die Restfinanzierung (Art. 31) und die Mitfinanzierung ambulanter Leistungen (Art. 32). \*
 
 ## 3.3. Information und Beratung
 
@@ -385,7 +385,7 @@ erlässt:
 - a. die pflege- oder betreuungsbedürftige Person ihren Wohnsitz im Kanton Glarus hat;
 - b. die Person glaubhaft macht, dass sie die Massnahme nicht selber finanzieren kann und auch Beiträge Dritter nicht bzw. nur mit einem unverhältnismässigen Aufwand erhältlich sind;
 - c. die Massnahme mit einem Beratungsgespräch verbunden ist; und
-- d. die Massnahme geeignet ist, pflegende- oder betreuende Bezugspersonen zu entlasten oder einen Heimeintritt zu verzögern oder ganz zu vermeiden.
+- d. \* die Massnahme geeignet ist, den Gesundheitszustand der pflege- oder betreuungsbedürftigen Person zu stabilisieren oder zu verbessern, pflegende- oder betreuende Bezugspersonen zu entlasten oder einen Heimeintritt zu verzögern oder ganz zu vermeiden.
 
 <sup>3</sup> Über Beiträge an Massnahmen gemäss Absatz 2 von mehr als 3000 Franken entscheidet das Departement Finanzen und Gesundheit.
 
@@ -412,7 +412,7 @@ erlässt:
 
 <sup>4</sup> Der Kantonsbeitrag wird an die gesuchstellende Person ausbezahlt, sofern diese die Voraussetzungen gemäss Absatz 2 nachweist und eine Anmeldebestätigung eines anerkannten Kurses vorlegt.
 
-<sup>5</sup> Nach Abschluss des Kurses ist der Fachstelle eine Bestätigung über die erfolgreiche Absolvierung einzureichen. Der Kantonsbeitrag ist vollumfänglich zu erstatten, falls der Kurs nicht oder nicht vollständig absolviert wurde.
+<sup>5</sup> Nach Abschluss des Kurses ist der Hauptabteilung eine Bestätigung über die erfolgreiche Absolvierung einzureichen. Der Kantonsbeitrag ist vollumfänglich zu erstatten, falls der Kurs nicht oder nicht vollständig absolviert wurde. \*
 
 ###### Art. 36 Beiträge für pflegende und betreuende Bezugspersonen
 
@@ -426,13 +426,13 @@ erlässt:
 
 ###### Art. 37 Beitragsgewährung
 
-<sup>1</sup> Beiträge gemäss Artikel 35 und 36 sind durch die Bezugspersonen bei der Fachstelle mit dem dafür vorgesehenen Formular zu beantragen.
+<sup>1</sup> Beiträge gemäss Artikel 35 und 36 sind durch die Bezugspersonen bei der Hauptabteilung mit dem dafür vorgesehenen Formular zu beantragen. \*
 
-<sup>2</sup> Die Fachstelle befindet über die Beitragsgewährung mit anfechtbarer Verfügung.
+<sup>2</sup> Die Hauptabteilung befindet über die Beitragsgewährung mit anfechtbarer Verfügung. \*
 
 <sup>3</sup> Die Beiträge gemäss Artikel 36 werden frühestens ab dem Monat des Antragseingangs für längstens zwölf Monate gewährt. Für eine Fortführung ist ein erneuter Antrag zu stellen.
 
-<sup>4</sup> Die Bezugspersonen sind verpflichtet, sämtliche Änderungen der Beitragsvoraussetzungen der Fachstelle zu melden. Allfällige zu Unrecht ausbezahlte Beiträge sind dem Kanton zurückzuerstatten.
+<sup>4</sup> Die Bezugspersonen sind verpflichtet, sämtliche Änderungen der Beitragsvoraussetzungen der Hauptabteilung zu melden. Allfällige zu Unrecht ausbezahlte Beiträge sind dem Kanton zurückzuerstatten. \*
 
 # 5. Weitere Bestimmungen
 
@@ -455,7 +455,7 @@ erlässt:
 
 ###### Art. 39 Datenerhebung
 
-<sup>1</sup> Die Leistungserbringer mit Leistungsvereinbarung sind verpflichtet, der Fachstelle jährlich bis Ende April des Folgejahres folgende Unterlagen einzureichen:
+<sup>1</sup> Die Leistungserbringer mit Leistungsvereinbarung sind verpflichtet, der Hauptabteilung jährlich bis Ende April des Folgejahres folgende Unterlagen einzureichen: \*
 
 - a. die Jahresrechnung, bestehend aus Bilanz, Erfolgsrechnung, Anhang und Revisionsbericht;
 - b. den Jahresbericht;
@@ -463,7 +463,7 @@ erlässt:
 
 ###### Art. 40 Datenbearbeitung
 
-<sup>1</sup> Die Software der Fachstelle darf zum Zweck der Überprüfung der Rechnungen gemäss Artikel 31–33 und der Beiträge gemäss Artikel 35–37 mittels automatischem Abgleichverfahren mit der kantonalen Datenplattform der Einwohnerregister verknüpft werden.
+<sup>1</sup> Die Software der Hauptabteilung darf zum Zweck der Überprüfung der Rechnungen gemäss Artikel 31–33 und der Beiträge gemäss Artikel 35–37 mittels automatischem Abgleichverfahren mit der kantonalen Datenplattform der Einwohnerregister verknüpft werden. \*
 
 <sup>2</sup> Der automatisierte Zugriff und Abgleich betrifft die Personendaten der Merkmalsgruppen 1–4 und 6 gemäss Anhang 1 der Verordnung zum Betrieb einer kantonalen Datenplattform gemäss dem Einführungsgesetz zum Registerharmonisierungsgesetz[^9].
 
@@ -525,14 +525,48 @@ SBE 2022 55
 | 29.11.2022 | 01.01.2023 | Erlass | Erstfassung | SBE 2022 55 |
 | 21.11.2023 | 01.01.2024 | Art. 31 Abs. 3 | geändert | SBE 2023 39 |
 | 21.11.2023 | 01.01.2024 | Art. 31 Abs. 4 | aufgehoben | SBE 2023 39 |
+| 04.03.2025 | 01.05.2025 | Art. 3 Abs. 1 | geändert | SBE 2025 4 |
+| 04.03.2025 | 01.05.2025 | Art. 4 | Sachüberschrift geänd. | SBE 2025 4 |
+| 04.03.2025 | 01.05.2025 | Art. 4 Abs. 1 | geändert | SBE 2025 4 |
+| 04.03.2025 | 01.05.2025 | Art. 5 Abs. 2, b. | aufgehoben | SBE 2025 4 |
+| 04.03.2025 | 01.05.2025 | Art. 15 Abs. 1 | geändert | SBE 2025 4 |
+| 04.03.2025 | 01.05.2025 | Art. 16 Abs. 1 | geändert | SBE 2025 4 |
+| 04.03.2025 | 01.05.2025 | Art. 16 Abs. 2 | geändert | SBE 2025 4 |
+| 04.03.2025 | 01.05.2025 | Art. 26 Abs. 1 | geändert | SBE 2025 4 |
+| 04.03.2025 | 01.05.2025 | Art. 26 Abs. 3 | geändert | SBE 2025 4 |
+| 04.03.2025 | 01.05.2025 | Art. 33 Abs. 7 | geändert | SBE 2025 4 |
+| 04.03.2025 | 01.05.2025 | Art. 34 Abs. 2, d. | geändert | SBE 2025 4 |
+| 04.03.2025 | 01.05.2025 | Art. 35 Abs. 5 | geändert | SBE 2025 4 |
+| 04.03.2025 | 01.05.2025 | Art. 37 Abs. 1 | geändert | SBE 2025 4 |
+| 04.03.2025 | 01.05.2025 | Art. 37 Abs. 2 | geändert | SBE 2025 4 |
+| 04.03.2025 | 01.05.2025 | Art. 37 Abs. 4 | geändert | SBE 2025 4 |
+| 04.03.2025 | 01.05.2025 | Art. 39 Abs. 1 | geändert | SBE 2025 4 |
+| 04.03.2025 | 01.05.2025 | Art. 40 Abs. 1 | geändert | SBE 2025 4 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 29.11.2022 | 01.01.2023 | Erstfassung | SBE 2022 55 |
+| Art. 3 Abs. 1 | 04.03.2025 | 01.05.2025 | geändert | SBE 2025 4 |
+| Art. 4 | 04.03.2025 | 01.05.2025 | Sachüberschrift geänd. | SBE 2025 4 |
+| Art. 4 Abs. 1 | 04.03.2025 | 01.05.2025 | geändert | SBE 2025 4 |
+| Art. 5 Abs. 2, b. | 04.03.2025 | 01.05.2025 | aufgehoben | SBE 2025 4 |
+| Art. 15 Abs. 1 | 04.03.2025 | 01.05.2025 | geändert | SBE 2025 4 |
+| Art. 16 Abs. 1 | 04.03.2025 | 01.05.2025 | geändert | SBE 2025 4 |
+| Art. 16 Abs. 2 | 04.03.2025 | 01.05.2025 | geändert | SBE 2025 4 |
+| Art. 26 Abs. 1 | 04.03.2025 | 01.05.2025 | geändert | SBE 2025 4 |
+| Art. 26 Abs. 3 | 04.03.2025 | 01.05.2025 | geändert | SBE 2025 4 |
 | Art. 31 Abs. 3 | 21.11.2023 | 01.01.2024 | geändert | SBE 2023 39 |
 | Art. 31 Abs. 4 | 21.11.2023 | 01.01.2024 | aufgehoben | SBE 2023 39 |
+| Art. 33 Abs. 7 | 04.03.2025 | 01.05.2025 | geändert | SBE 2025 4 |
+| Art. 34 Abs. 2, d. | 04.03.2025 | 01.05.2025 | geändert | SBE 2025 4 |
+| Art. 35 Abs. 5 | 04.03.2025 | 01.05.2025 | geändert | SBE 2025 4 |
+| Art. 37 Abs. 1 | 04.03.2025 | 01.05.2025 | geändert | SBE 2025 4 |
+| Art. 37 Abs. 2 | 04.03.2025 | 01.05.2025 | geändert | SBE 2025 4 |
+| Art. 37 Abs. 4 | 04.03.2025 | 01.05.2025 | geändert | SBE 2025 4 |
+| Art. 39 Abs. 1 | 04.03.2025 | 01.05.2025 | geändert | SBE 2025 4 |
+| Art. 40 Abs. 1 | 04.03.2025 | 01.05.2025 | geändert | SBE 2025 4 |
 
 [^1]: GS VIII A/1/5
 [^2]: GS VIII D/21/1
