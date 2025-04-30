@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VIII A/1/6"
 title: "Pflege- und Betreuungsverordnung"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/243599/de"
+version: "2025-05-01"
+source: "https://www.lexfind.ch/tolv/251918/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34104"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 VIII A/1/6
 Pflege- und Betreuungsverordnung
 (PBV)
-Vom 29. November 2022 (Stand 1. Januar 2024)
+Vom 29. November 2022 (Stand 1. Mai 2025)
 
 Der Regierungsrat,
 gestützt auf das Pflege- und Betreuungsgesetz (PBG) 1) und die Artikel 23,
@@ -53,8 +53,8 @@ Art. 3
 
 Zuständiges Departement
 
-Zuständiges Departement ist das Departement Volkswirtschaft und Inneres
-(Departement).
+Zuständiges Departement ist das Departement Finanzen und Gesundheit
+(Departement). *
 2
 Es ist für die Erteilung der Betriebsbewilligungen und die Aufsicht über die
 bewilligungspflichtigen Einrichtungen zuständig. Im Übrigen übt es die Aufgaben nach dieser Verordnung und die unmittelbare Aufsicht über den
@@ -74,10 +74,10 @@ SBE 2022 55
 VIII A/1/6
 Art. 4
 
-Fachstelle Pflege und Betreuung
+Hauptabteilung Gesundheit *
 
-Die Fachstelle Pflege und Betreuung (Fachstelle) vollzieht das PBG und
-diese Verordnung, soweit diese nichts anderes bestimmen.
+Die Hauptabteilung Gesundheit (Hauptabteilung) vollzieht das PBG und
+diese Verordnung, soweit diese nichts anderes bestimmen. *
 1
 
 Art. 5
@@ -91,8 +91,8 @@ dem Departementsvorsteher des Departements. Im Übrigen setzt sie sich
 aus Vertretern folgender Organisationen bzw. deren Verbände zusammen:
 a.
 des Departements;
-b.
-des Departements Finanzen und Gesundheit;
+b. *
+…
 c.
 der Gemeinden;
 d.
@@ -307,8 +307,8 @@ Art. 15
 Meldepflicht
 
 Änderungen von bewilligungs- oder zulassungsrelevanten Tatbeständen
-sind der Fachstelle unverzüglich und unaufgefordert schriftlich unter Beilage
-der erforderlichen Unterlagen zu melden.
+sind der Hauptabteilung unverzüglich und unaufgefordert schriftlich unter
+Beilage der erforderlichen Unterlagen zu melden. *
 2
 Als bewilligungs- oder zulassungsrelevante Tatbestände gelten insbesondere die in Artikel 7 genannten Angaben.
 3
@@ -328,10 +328,12 @@ Art. 16
 
 Aufsicht
 
-Die Fachstelle besucht mindestens alle vier Jahre die bewilligten Einrichtungen. Sie prüft, ob die Bewilligungsvoraussetzungen eingehalten und das
-Wohlergehen der Leistungsbezügerinnen und Leistungsbezüger gewährleistet sind.
+Die Hauptabteilung besucht mindestens alle vier Jahre die bewilligten Einrichtungen. Sie prüft, ob die Bewilligungsvoraussetzungen eingehalten und
+das Wohlergehen der Leistungsbezügerinnen und Leistungsbezüger
+gewährleistet sind. *
 2
-Der Fachstelle ist jederzeit Einsicht in die für die Wahrnehmung der Aufsicht erforderlichen Akten zu geben.
+Der Hauptabteilung ist jederzeit Einsicht in die für die Wahrnehmung der
+Aufsicht erforderlichen Akten zu geben. *
 1
 
 3. Versorgung
@@ -535,8 +537,7 @@ Art. 26
 
 Befreiung von der Versorgungspflicht
 
-Ein Leistungserbringer kann von der Fachstelle von der Versorgungspflicht
-befreit werden:
+Ein Leistungserbringer kann von der Hauptabteilung von der Versorgungspflicht befreit werden: *
 a.
 bei aufwendigen Therapien, welche den Einsatz von ständig zu
 überwachenden medizinischen Geräten erfordern;
@@ -547,7 +548,7 @@ wirtschaftlichen Gründen nicht mehr verantwortbar ist.
 Er trifft in diesen Fällen geeignete Massnahmen oder hilft bei der Suche
 nach einem geeigneten Leistungserbringer.
 3
-In dringenden Fällen kann der Leistungserbringer seine Leistungen unmittelbar einstellen. Er informiert umgehend die Fachstelle.
+In dringenden Fällen kann der Leistungserbringer seine Leistungen unmittelbar einstellen. Er informiert umgehend die Hauptabteilung. *
 1
 
 Art. 27
@@ -673,7 +674,8 @@ Beitrag der Leistungsbezügerin bzw. des Leistungsbezügers;
 b.
 Beitrag des Kantons.
 7
-Die Fachstelle definiert die Anforderungen an die Rechnungsstellung gegenüber dem Kanton für die Restfinanzierung (Art. 31) und die Mitfinanzierung ambulanter Leistungen (Art. 32).
+Die Hauptabteilung definiert die Anforderungen an die Rechnungsstellung
+gegenüber dem Kanton für die Restfinanzierung (Art. 31) und die Mitfinanzierung ambulanter Leistungen (Art. 32). *
 1
 
 3.3. Information und Beratung
@@ -701,9 +703,8 @@ die Person glaubhaft macht, dass sie die Massnahme nicht selber
 finanzieren kann und auch Beiträge Dritter nicht bzw. nur mit einem unverhältnismässigen Aufwand erhältlich sind;
 c.
 die Massnahme mit einem Beratungsgespräch verbunden ist; und
-d.
-die Massnahme geeignet ist, pflegende- oder betreuende Bezugspersonen zu entlasten oder einen Heimeintritt zu verzögern oder
-ganz zu vermeiden.
+d. *
+die Massnahme geeignet ist, den Gesundheitszustand der pflegeoder betreuungsbedürftigen Person zu stabilisieren oder zu verbessern, pflegende- oder betreuende Bezugspersonen zu entlasten oder einen Heimeintritt zu verzögern oder ganz zu vermeiden.
 3
 Über Beiträge an Massnahmen gemäss Absatz 2 von mehr als 3000 Franken entscheidet das Departement Finanzen und Gesundheit.
 2
@@ -749,8 +750,9 @@ diese die Voraussetzungen gemäss Absatz 2 nachweist und eine Anmeldebestätigun
 12
 
 VIII A/1/6
-Nach Abschluss des Kurses ist der Fachstelle eine Bestätigung über die
-erfolgreiche Absolvierung einzureichen. Der Kantonsbeitrag ist vollumfänglich zu erstatten, falls der Kurs nicht oder nicht vollständig absolviert wurde.
+Nach Abschluss des Kurses ist der Hauptabteilung eine Bestätigung über
+die erfolgreiche Absolvierung einzureichen. Der Kantonsbeitrag ist vollumfänglich zu erstatten, falls der Kurs nicht oder nicht vollständig absolviert
+wurde. *
 5
 
 Art. 36
@@ -778,15 +780,15 @@ Art. 37
 Beitragsgewährung
 
 Beiträge gemäss Artikel 35 und 36 sind durch die Bezugspersonen bei der
-Fachstelle mit dem dafür vorgesehenen Formular zu beantragen.
+Hauptabteilung mit dem dafür vorgesehenen Formular zu beantragen. *
 2
-Die Fachstelle befindet über die Beitragsgewährung mit anfechtbarer Verfügung.
+Die Hauptabteilung befindet über die Beitragsgewährung mit anfechtbarer
+Verfügung. *
 3
 Die Beiträge gemäss Artikel 36 werden frühestens ab dem Monat des Antragseingangs für längstens zwölf Monate gewährt. Für eine Fortführung ist
 ein erneuter Antrag zu stellen.
 4
-Die Bezugspersonen sind verpflichtet, sämtliche Änderungen der Beitragsvoraussetzungen der Fachstelle zu melden. Allfällige zu Unrecht ausbezahlte
-Beiträge sind dem Kanton zurückzuerstatten.
+Die Bezugspersonen sind verpflichtet, sämtliche Änderungen der Beitragsvoraussetzungen der Hauptabteilung zu melden. Allfällige zu Unrecht ausbezahlte Beiträge sind dem Kanton zurückzuerstatten. *
 1
 
 5. Weitere Bestimmungen
@@ -796,20 +798,16 @@ Kosten- und Leistungsrechnung
 
 Für Organisationen der Hilfe und Pflege zu Hause (Spitex) und Pflegefachpersonen, die ihren Beruf in eigener fachlicher Verantwortung ausüben, ist
 das Handbuch zum Rechnungswesen für Spitex-Organisationen (Finanzmanual, Version 2020) von Spitex Schweiz für die Kosten- und Leistungsrechnung verbindlich.
-2
-Für Pflegeheime sowie Tages- und Nachtstätten sind verbindlich:
-a.
-Artikel 9, 10 Absätze 3-5, 10a und 11 der Verordnung über die
-Kostenermittlung und die Leistungserfassung durch Spitäler, Geburtshäuser und Pflegeheime in der Krankenversicherung (VKL)8);
 1
-
-8)
-
-SR 832.104
 
 13
 
 VIII A/1/6
+Für Pflegeheime sowie Tages- und Nachtstätten sind verbindlich:
+a.
+Artikel 9, 10 Absätze 3-5, 10a und 11 der Verordnung über die
+Kostenermittlung und die Leistungserfassung durch Spitäler, Geburtshäuser und Pflegeheime in der Krankenversicherung (VKL)8);
+b.
 Handbuch Kostenrechnung und Leistungsstatistik für Alters- und
 Pflegeheime (Version 2019) von Curaviva Schweiz;
 c.
@@ -824,14 +822,15 @@ einheitlichen Kosten- und Leistungsrechnung erlassen;
 b.
 für spezialisierte Leistungserbringer andere Vorgaben für die
 Kosten- und Leistungsrechnung anerkennen oder eigene Vorgaben erlassen.
-b.
+2
 
 Art. 39
 
 Datenerhebung
 
 Die Leistungserbringer mit Leistungsvereinbarung sind verpflichtet, der
-Fachstelle jährlich bis Ende April des Folgejahres folgende Unterlagen einzureichen:
+Hauptabteilung jährlich bis Ende April des Folgejahres folgende Unterlagen
+einzureichen: *
 a.
 die Jahresrechnung, bestehend aus Bilanz, Erfolgsrechnung, Anhang und Revisionsbericht;
 b.
@@ -844,9 +843,10 @@ Art. 40
 
 Datenbearbeitung
 
-Die Software der Fachstelle darf zum Zweck der Überprüfung der Rechnungen gemäss Artikel 31–33 und der Beiträge gemäss Artikel 35–37 mittels
-automatischem Abgleichverfahren mit der kantonalen Datenplattform der
-Einwohnerregister verknüpft werden.
+Die Software der Hauptabteilung darf zum Zweck der Überprüfung der
+Rechnungen gemäss Artikel 31–33 und der Beiträge gemäss Artikel 35–37
+mittels automatischem Abgleichverfahren mit der kantonalen Datenplattform
+der Einwohnerregister verknüpft werden. *
 2
 Der automatisierte Zugriff und Abgleich betrifft die Personendaten der
 Merkmalsgruppen 1–4 und 6 gemäss Anhang 1 der Verordnung zum Betrieb
@@ -858,23 +858,25 @@ Art. 41
 Haftung
 
 Die Geltendmachung von Haftungsbegehren im Sinne von Artikel 11 Absatz 1 des Staatshaftungsgesetzes10) gegen öffentlich beauftragte Organisationen des Privatrechts erfolgt bei dessen leitendem Organ.
-2
+1
+
+SR 832.104
+GS I C/21/3
+10)
+GS II F/2
+8)
+9)
+
+14
+
+VIII A/1/6
 Das leitende Organ entscheidet binnen sechs Monaten durch Verfügung
 über die Begehren der geschädigten Person. Diese Frist kann im Einverständnis mit der geschädigten Person verlängert werden.
 3
 Die geschädigte Person kann innert 30 Tagen beim Departement Beschwerde führen, namentlich wenn das leitende Organ seinen Anspruch
 ganz oder teilweise bestritten oder nicht innert Frist entschieden hat.
-1
+2
 
-9)
-10)
-
-GS I C/21/3
-GS II F/2
-
-14
-
-VIII A/1/6
 Art. 42
 
 Gebühren
@@ -944,17 +946,28 @@ Glarus
 Fridlihuus
 Glarus
 16
-Glarus Süd Alters- und Pflegeheime Glarus Süd Schwanden 149
-Glarus Süd Alters- und Pflegeheime Glarus Süd Linthal
-49
-Glarus Süd Alters- und Pflegeheime Glarus Süd Elm
-35
-Glarus Süd Glarnersteg
-Schwanden 28
-Total
-762
 
 15
+
+VIII A/1/6
+Gemeinde Organisation
+Glarus Süd Alters- und Pflegeheime Glarus Süd
+Glarus Süd Alters- und Pflegeheime Glarus Süd
+Glarus Süd Alters- und Pflegeheime Glarus Süd
+Glarus Süd Glarnersteg
+Total
+
+16
+
+Standort
+Bewilligte Betten
+Schwanden 149
+Linthal
+49
+Elm
+35
+Schwanden 28
+762
 
 VIII A/1/6
 
@@ -989,7 +1002,177 @@ aufgehoben
 
 SBE 2023 39
 
-16
+04.03.2025
+
+01.05.2025
+
+Art. 3 Abs. 1
+
+geändert
+
+SBE 2025 4
+
+04.03.2025
+
+01.05.2025
+
+Art. 4
+
+Sachüberschrift geänd.
+
+SBE 2025 4
+
+04.03.2025
+
+01.05.2025
+
+Art. 4 Abs. 1
+
+geändert
+
+SBE 2025 4
+
+04.03.2025
+
+01.05.2025
+
+Art. 5 Abs. 2, b.
+
+aufgehoben
+
+SBE 2025 4
+
+04.03.2025
+
+01.05.2025
+
+Art. 15 Abs. 1
+
+geändert
+
+SBE 2025 4
+
+04.03.2025
+
+01.05.2025
+
+Art. 16 Abs. 1
+
+geändert
+
+SBE 2025 4
+
+04.03.2025
+
+01.05.2025
+
+Art. 16 Abs. 2
+
+geändert
+
+SBE 2025 4
+
+04.03.2025
+
+01.05.2025
+
+Art. 26 Abs. 1
+
+geändert
+
+SBE 2025 4
+
+04.03.2025
+
+01.05.2025
+
+Art. 26 Abs. 3
+
+geändert
+
+SBE 2025 4
+
+04.03.2025
+
+01.05.2025
+
+Art. 33 Abs. 7
+
+geändert
+
+SBE 2025 4
+
+04.03.2025
+
+01.05.2025
+
+Art. 34 Abs. 2, d.
+
+geändert
+
+SBE 2025 4
+
+04.03.2025
+
+01.05.2025
+
+Art. 35 Abs. 5
+
+geändert
+
+SBE 2025 4
+
+04.03.2025
+
+01.05.2025
+
+Art. 37 Abs. 1
+
+geändert
+
+SBE 2025 4
+
+04.03.2025
+
+01.05.2025
+
+Art. 37 Abs. 2
+
+geändert
+
+SBE 2025 4
+
+04.03.2025
+
+01.05.2025
+
+Art. 37 Abs. 4
+
+geändert
+
+SBE 2025 4
+
+04.03.2025
+
+01.05.2025
+
+Art. 39 Abs. 1
+
+geändert
+
+SBE 2025 4
+
+04.03.2025
+
+01.05.2025
+
+Art. 40 Abs. 1
+
+geändert
+
+SBE 2025 4
+
+17
 
 VIII A/1/6
 
@@ -1003,6 +1186,96 @@ Inkrafttreten
 Änderung
 
 SBE Fundstelle
+
+Art. 3 Abs. 1
+
+04.03.2025
+
+01.05.2025
+
+geändert
+
+SBE 2025 4
+
+Art. 4
+
+04.03.2025
+
+01.05.2025
+
+Sachüberschrift geänd.
+
+SBE 2025 4
+
+Art. 4 Abs. 1
+
+04.03.2025
+
+01.05.2025
+
+geändert
+
+SBE 2025 4
+
+Art. 5 Abs. 2, b.
+
+04.03.2025
+
+01.05.2025
+
+aufgehoben
+
+SBE 2025 4
+
+Art. 15 Abs. 1
+
+04.03.2025
+
+01.05.2025
+
+geändert
+
+SBE 2025 4
+
+Art. 16 Abs. 1
+
+04.03.2025
+
+01.05.2025
+
+geändert
+
+SBE 2025 4
+
+Art. 16 Abs. 2
+
+04.03.2025
+
+01.05.2025
+
+geändert
+
+SBE 2025 4
+
+Art. 26 Abs. 1
+
+04.03.2025
+
+01.05.2025
+
+geändert
+
+SBE 2025 4
+
+Art. 26 Abs. 3
+
+04.03.2025
+
+01.05.2025
+
+geändert
+
+SBE 2025 4
 
 Art. 31 Abs. 3
 
@@ -1024,4 +1297,84 @@ aufgehoben
 
 SBE 2023 39
 
-17
+Art. 33 Abs. 7
+
+04.03.2025
+
+01.05.2025
+
+geändert
+
+SBE 2025 4
+
+Art. 34 Abs. 2, d.
+
+04.03.2025
+
+01.05.2025
+
+geändert
+
+SBE 2025 4
+
+Art. 35 Abs. 5
+
+04.03.2025
+
+01.05.2025
+
+geändert
+
+SBE 2025 4
+
+Art. 37 Abs. 1
+
+04.03.2025
+
+01.05.2025
+
+geändert
+
+SBE 2025 4
+
+Art. 37 Abs. 2
+
+04.03.2025
+
+01.05.2025
+
+geändert
+
+SBE 2025 4
+
+Art. 37 Abs. 4
+
+04.03.2025
+
+01.05.2025
+
+geändert
+
+SBE 2025 4
+
+Art. 39 Abs. 1
+
+04.03.2025
+
+01.05.2025
+
+geändert
+
+SBE 2025 4
+
+Art. 40 Abs. 1
+
+04.03.2025
+
+01.05.2025
+
+geändert
+
+SBE 2025 4
+
+18
