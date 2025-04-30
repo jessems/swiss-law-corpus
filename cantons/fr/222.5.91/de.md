@@ -1,29 +1,29 @@
 ---
 jurisdiction: "FR"
 number: "222.5.91"
-title: "Beschluss über die Festsetzung eines Normalarbeitsvertrages für die Mitarbeiter im Hausdienst"
+title: "Verordnung über die Festsetzung eines Normalarbeitsvertrages für die Mitarbeiterinnen und Mitarbeiter im Hausdienst"
 lang: "de"
-version: "2017-02-14"
-source: "https://www.lexfind.ch/tolv/215180/de"
+version: "2025-05-01"
+source: "https://www.lexfind.ch/tolv/251921/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5194"
 format: "pdf"
 ---
 
 222.5.91
-Beschluss über die Festsetzung eines Normalarbeitsvertrages
-für die Mitarbeiter im Hausdienst
-vom 07.03.1989 (Fassung in Kraft getreten am 14.02.2017)
+Verordnung über die Festsetzung eines
+Normalarbeitsvertrages für die Mitarbeiterinnen und
+Mitarbeiter im Hausdienst
+vom 01.04.2025 (Fassung in Kraft getreten am 01.05.2025)
 
 Der Staatsrat des Kantons Freiburg
-gestützt auf die Artikel 359 und folgende des Obligationenrechts (nachstehend: OR);
-gestützt auf das Revisionsgesuch vom 12. Juni 1987 der freiburgischen
-Christlichen Gewerkschaftsvereinigung,
+gestützt auf die Artikel 359 ff. des Obligationenrechts (OR);
+gestützt auf die Artikel 62 ff. des Gesetzes vom 6. Oktober 2010 über die Beschäftigung und den Arbeitsmarkt (BAMG);
 in Erwägung:
-Der Normalarbeitsvertragsentwurf (nachstehend: NAV) wurde im Amtsblatt
-des Kantons Freiburg vom 6. Januar 1989 veröffentlicht;
-Der Gutachten der Berufsverbände und der Vereine mit gemeinnützigem
+des Normalarbeitsvertrags (NAV), der im Amtsblatt des Kantons Freiburg
+vom 6. Januar 1989 veröffentlicht wurde;
+der Gutachten der Berufsverbände und der Vereine mit gemeinnützigem
 Zweck;
-Auf Antrag der Volkswirtschafts-, Verkehrs- und Energiedirektion,
+auf Antrag der Volkswirtschafts- und Berufsbildungsdirektion,
 
 beschliesst:
 1
@@ -33,127 +33,107 @@ Allgemeine Bestimmungen
 Art. 1
 Geltungsbereich
 1
-Der Normalarbeitsvertrag ist auf dem gesamten Gebiet des Kantons Freiburg anwendbar. Er legt die Arbeitsbedingungen zwischen den Mitarbeitern
-und den Mitarbeiterinnen (nachstehend: die Mitarbeiter) der privaten oder
-kollektiven Hausdienste und ihren Arbeitgebern fest.
+Der Normalarbeitsvertrag ist auf dem gesamten Gebiet des Kantons Freiburg anwendbar.
 2
-Unter Mitarbeiter des Hausdienstes versteht man alle Personen, beim
-Arbeitgeber wohnhaft oder nicht, die voll- oder teilzeitlich in der Hauswirtschaft als Gouvernante, Köchin, Küchenmädchen, Zimmermädchen, Wäscherin, Officemädchen, Haushälterin, Kindermädchen, Hausbursche, Koch, Officebursche, Kammerdiener usw. beschäftigt sind.
+Er legt die Arbeitsbedingungen zwischen den privatrechtlichen Arbeitgeberinnen oder Arbeitgebern und den Personen fest, die, bei der Arbeitgeberin
+oder beim Arbeitgeber wohnhaft oder nicht, voll- oder teilzeitlich als
+Hausangestellte, Haushaltshilfen, Küchenhilfen, Köchinnen oder Köche,
+Gouvernanten, Kinderbetreuerinnen oder Kinderbetreuer, Gärtnerinnen oder
+Gärtner, Chauffeurinnen oder Chauffeure oder Tierpflegerinnen oder Tierpfleger beschäftigt sind (die Arbeitnehmerin oder der Arbeitnehmer).
 3
 Vom Geltungsbereich des NAV sind ausgenommen:
-a) Lehrlinge, die im Besitze eines offiziellen Vertrages sind;
-b) Hausangestellte in Landwirtschaftsbetrieben;
+a)
+b)
+
+Lernende mit einem Lehrvertrag;
+Hausangestellte in Landwirtschaftsbetrieben;
 
 1
 
 222.5.91
 
-Normalarbeitsvertrag für den Hausdienst – B
+Normalarbeitsvertrag für den Hausdienst – V
 
 c)
+
 d)
 
-Arbeitnehmer, die ihre Tätigkeit nicht vorwiegend im Hausdienst ausüben;
-Arbeitnehmer, welche einem vorteilhafteren Normalarbeitsvertrag, Gesamtarbeitsvertrag oder öffentlich-rechtlichen Vertrag des Bundes, des
-Kantons oder der Gemeinde unterstellt sind.
+e)
+
+Arbeitnehmerinnen und Arbeitnehmer, die ihre Tätigkeit bei ihrer
+Arbeitgeberin oder ihrem Arbeitgeber nicht vorwiegend im Hausdienst
+ausüben;
+Arbeitnehmerinnen und Arbeitnehmer, die einem vorteilhafteren Normalarbeitsvertrag oder Gesamtarbeitsvertrag unterstellt sind oder in einem öffentlich-rechtlichen Dienstverhältnis mit dem Bund, dem Kanton
+oder der Gemeinde stehen;
+Personen, die gelegentlich für die Kinderbetreuung beschäftigt werden
+(Babysitterin oder Babysitter).
 
 Art. 2
-Wirkungen (Art. 360 OR)
+Wirkungen
 1
-Die Bestimmungen des vorliegenden NAV gelten unmittelbar für die ihm
-unterstellten Arbeitsverhältnisse, soweit nichts anderes verabredet wurde.
-2
-Abweichungen von nachfolgenden Bestimmungen des NAV bedürfen zu ihrer Gültigkeit der schriftlichen Form:
-a) Artikel 4 Absatz 3
-b) Artikel 5 Absatz 3
-c) Artikel 7 Absätze 1 und 2
-d) Artikel 8 Absatz 1
-e) Artikel 10 Absatz 4
-f)
-Artikel 11 Absatz 3
-g) Artikel 13 Absatz 2
-h) Artikel 15 Absatz 2
-i)
-Artikel 18 Absatz 1
-j)
-Artikel 19
-k) Artikel 21
-l)
-Artikel 27 Absatz 1
-m) Artikel 29 Absatz 3
+Der Normalarbeitsvertrag gilt als Vertragswille, soweit schriftlich keine Abweichungen innerhalb des zulässigen Rahmens nach Artikel 361 und 362 des
+Obligationenrechts (OR) 1) vereinbart wurden.
 Art. 3
 Vorbehalt zwingender Vorschriften
 1
-Von den zwingenden Vorschriften des OR darf nicht abgewichen werden.
+Es wird darauf hingewiesen, dass, wo sowohl Vereinbarungen als auch Bestimmungen im vorliegenden NAV fehlen, die verfügenden Bestimmungen
+des OR 2) die Rechte und Pflichten der Parteien regeln.
+Art. 4
+Vertragsentstehung
+1
+Der Vertrag gilt als abgeschlossen, wenn die Arbeitgeberin oder der Arbeitgeber Arbeit in ihrem oder seinem Dienst auf befristete oder unbefristete Zeit
+gewährt, deren Leistung nach den Umständen nur gegen Entgelt zu erwarten
+ist.
 2
-Die nachfolgenden Bestimmungen des NAV umschreiben jedoch die zwingenden Vorschriften des OR genauer:
-a) Artikel 6 Absatz 1, 1. Satz und Absatz 3
-b) Artikel 8 Absatz 1
-c) Artikel 9 Absätze 1 und 2
-d) Artikel 10 Absatz 1
-e) Artikel 14
-f)
-Artikel 15 Absatz 1
+Die Arbeitgeberin oder der Arbeitgeber ist verpflichtet, der Arbeitnehmerin
+oder dem Arbeitnehmer beim Stellenantritt ein Exemplar des vorliegenden
+NAV auszuhändigen. Ebenfalls übergibt sie oder er ihr oder ihm nachträgliche Änderungen.
+3
+Die Arbeitgeberin oder der Arbeitgeber vergütet die Reisekosten, wenn sie
+oder er von der Arbeitnehmerin oder vom Arbeitnehmer verlangt, sich persönlich vor der Anstellung vorzustellen, es sei denn, diese Leistung sei vorgängig ausgeschlossen worden.
+
+1)
+2)
+
+SR 220
+SR 220
+
 2
 
 222.5.91
 
-Normalarbeitsvertrag für den Hausdienst – B
+Normalarbeitsvertrag für den Hausdienst – V
 
-g) Artikel 16
-h) Artikel 19
-i)
-Artikel 20 Absätze 1 und 2
-3
-Ferner wird darauf hingewiesen, dass, wo sowohl Vereinbarungen als auch
-Bestimmungen im vorliegenden NAV fehlen, die verfügenden Bestimmungen des OR die Rechte und Pflichten der Parteien regeln.
-Art. 4
-Vertragsentstehung (Art. 320 OR)
-1
-Der Vertrag gilt als abgeschlossen, wenn der Arbeitgeber Arbeit in seinem
-Dienst auf befristete oder unbefristete Zeit gewährt, deren Leistung nach den
-Umständen nur gegen Entgelt zu erwarten ist.
-2
-Der Arbeitgeber ist verpflichtet, seinem Mitarbeiter beim Stellenantritt ein
-Exemplar des vorliegenden NAV auszuhändigen. Ebenfalls übergibt er ihm
-nachträglich erfolgte Änderungen.
-3
-Der Arbeitgeber vergütet die Reisekosten, wenn er vom Mitarbeiter verlangt, sich persönlich vor der Anstellung vorzustellen, es sei denn, diese Leistung sei vorgängig ausgeschlossen worden.
 2
 
 Allgemeine Pflichten
 
 Art. 5
-Sorgfalts- und Treuepflicht (Art. 321a OR)
+Sorgfalts- und Treuepflicht
 1
-Der Mitarbeiter hat die ihm übertragene Arbeit persönlich und sorgfältig
-auszuführen und die Anordnungen des Arbeitgebers zu befolgen.
+Die Arbeitnehmerin oder der Arbeitnehmer hat die ihr oder ihm übertragene
+Arbeit persönlich und sorgfältig auszuführen und die Anordnungen der
+Arbeitgeberin oder des Arbeitgebers zu befolgen.
 2
-Er beachtet die Hausordnung, zeigt ein gebührendes Verhalten und ist zur
-Diskretion verpflichtet.
+Sie oder er beachtet die Hausordnung, zeigt ein gebührendes Verhalten und
+ist zur Diskretion verpflichtet.
 3
-Während der Dauer des Arbeitsverhältnisses ist es dem Arbeiter untersagt,
-für Dritte zu arbeiten, soweit er dadurch die Interessen des Arbeitgebers verletzt.
+Während der Dauer des Arbeitsverhältnisses ist es der Arbeiternehmerin
+oder dem Arbeitnehmer untersagt, für Dritte zu arbeiten, soweit sie oder er
+dadurch die Interessen der Arbeitgeberin oder des Arbeitgebers verletzt.
 Art. 6
-Schutz der Persönlichkeit des Mitarbeiters (Art. 328 OR)
+
+Schutz der Persönlichkeit der Arbeitnehmerin oder des Arbeitnehmers
 1
-Der Arbeitgeber achtet und schützt die Persönlichkeit seines Mitarbeiters.
-Er verlangt das gleiche Verhalten von seinen Verwandten.
+Die Arbeitgeberin oder der Arbeitgeber achtet und schützt die Persönlichkeit der Arbeitnehmerin oder des Arbeitnehmers. Sie oder er verlangt das
+gleiche Verhalten von den ihr oder ihm nahestehenden Personen.
 2
-Der Mitarbeiter ist vorgängig über das Ausmass der übertragenen Arbeiten
-sowie die Arbeits- und Freizeit zu informieren.
+Die Arbeitnehmerin oder der Arbeitnehmer ist vorgängig über das Ausmass
+der übertragenen Arbeiten sowie die Arbeits- und Freizeit zu informieren.
 3
-Zum Schutz vor Unfällen und Krankheiten nimmt der Arbeitgeber auf die
-Gesundheit des Mitarbeiters gebührend Rücksicht und trifft Massnahmen, die
-nach den Umständen notwendig und nach dem Stand der Technik anwendbar
-sind.
-
-3
-
-222.5.91
-
-Normalarbeitsvertrag für den Hausdienst – B
-
+Zum Schutz vor Unfällen und Krankheiten nimmt die Arbeitgeberin oder
+der Arbeitgeber auf die Gesundheit der Arbeitnehmerin oder des Arbeitnehmers gebührend Rücksicht und trifft Massnahmen, die nach den Umständen
+notwendig und nach dem Stand der Technik anwendbar sind.
 3
 
 Arbeitszeit und Ferien
@@ -167,229 +147,276 @@ Arbeitszeit
 1
 Die tägliche Arbeitszeit beträgt neun Stunden.
 2
+Die durchschnittliche wöchentliche Arbeitszeit beträgt 45 Stunden.
+3
 In der Regel versteht sich ein Arbeitstag zwischen 6 Uhr morgens und 20
 Uhr abends.
-3
-Der Mitarbeiter hat Anrecht auf eine oder mehrere entschädigte halbstündige Pausen. Im Falle häuslicher Gemeinschaft gewährt der Arbeitgeber unter
-anderem eine ausreichende Pause anlässlich der Mahlzeiten.
-4
-Ausserdem muss der Arbeitstag während einer Stunde unterbrochen werden; während dieser Zeit hat der Mitarbeiter das Recht, seinen Arbeitsplatz
-zu verlassen.
-5
-Beim Festsetzen der Arbeitszeit nimmt der Arbeitgeber so weit Rücksicht
-auf die Wünsche des Mitarbeiters, als diese mit den Bedürfnissen des Haushaltes vereinbar sind.
-Art. 8
-Überstunden (Art. 321c OR)
-1
-Wenn Überstunden zwischen 20 Uhr abends und 6 Uhr morgens auszuführen sind, wird der Ausgleich der Überstunden zu 125 % der Arbeitsstunden
-und die Vergütung zu 150 % des Lohnes festgesetzt.
-Im Allgemeinen beträgt die Ruhezeit zwischen zwei Arbeitstagen mindestens elf aufeinander folgende Stunden. Für Mitarbeiter, die ihr 20. Lebensjahr
-noch nicht vollendet haben, und für schwangere Frauen darf die Ruhezeit
-nicht weniger als zwölf Stunden betragen.
-2
 
+3
+
+222.5.91
+
+Normalarbeitsvertrag für den Hausdienst – V
+
+Die Arbeitnehmerin oder der Arbeitnehmer hat Anrecht auf eine oder mehrere entlöhnte Pausen von mindestens einer Viertelstunde, wenn der Arbeitstag länger als fünfeinhalb Stunden dauert, und von mindestens einer halben
+Stunde, wenn der Arbeitstag länger als sieben Stunden dauert. Im Falle häuslicher Gemeinschaft gewährt die Arbeitgeberin oder der Arbeitgeber unter
+anderem eine ausreichende Pause anlässlich der Mahlzeiten, die grundsätzlich eine halbe Stunde beträgt und nicht entlöhnt wird.
+5
+Beim Festsetzen der Arbeitszeit nimmt die Arbeitgeberin oder der Arbeitgeber so weit Rücksicht auf die Wünsche der Arbeitnehmerin oder des Arbeitnehmers, als diese mit den Bedürfnissen des Haushaltes vereinbar sind.
+6
+Die Arbeitgeberin oder der Arbeitgeber führt ein schriftliches Verzeichnis
+der geleisteten Stunden (einschliesslich Überstunden) und lässt dieses jeden
+Monat von der Arbeitnehmerin oder vom Arbeitnehmer unterzeichnen.
+Andernfalls gilt im Streitfall das von der Arbeitnehmerin oder vom Arbeitnehmer geführte Verzeichnis als Beweismittel.
+4
+
+Art. 8
+Überstunden
+1
+Liegen besondere Umstände vor, so kann die Arbeitnehmerin oder der
+Arbeitnehmer bis zu einer wöchentlichen Gesamtarbeitszeit von 50 Stunden
+zur Leistung von Diensten ausserhalb der normalen Arbeitszeit herangezogen
+werden.
+2
+Mit der Zustimmung der Arbeitnehmerin oder des Arbeitnehmers kann die
+Arbeitgeberin oder der Arbeitgeber die Überstunden innerhalb von vier Monaten durch Freizeit von mindestens gleicher Dauer ausgleichen. Die nicht
+ausgeglichenen Überstunden geben Anrecht auf den Lohn mit einem Zuschlag von 25 Prozent.
+3
+Im Allgemeinen beträgt die Ruhezeit zwischen zwei Arbeitstagen mindestens elf aufeinander folgende Stunden. Für Arbeitnehmerinnen und Arbeitnehmer, die ihr 20. Lebensjahr noch nicht vollendet haben, und für schwangere Frauen darf die Ruhezeit nicht weniger als zwölf Stunden betragen.
 3.2
 
 Freizeit und Ferien
 
 Art. 9
-Freizeit (Art. 329 OR)
+Urlaub
 1
-Der Mitarbeiter hat Anrecht auf 1½ Tage Freizeit pro Woche, in der Regel
-am Sonntag und an den gesetzlichen Feiertagen.
+Die Arbeitnehmerin oder der Arbeitnehmer hat Anrecht auf zwei Tage Freizeit pro Woche, in der Regel am Sonntag und an den gesetzlichen Feiertagen.
 2
-Mit der Zustimmung des Mitarbeiters kann der Arbeitgeber ausnahmsweise
-mehrere Tage zusammenhängend oder statt eines freien Tages zwei freie
-Halbtage gewähren.
-3
-Am Sonntag sowie an gesetzlichen Feiertagen kann einzig die Ausführung
-der allernötigsten Arbeiten verlangt werden.
+Mit der Zustimmung der Arbeitnehmerin oder des Arbeitnehmers kann die
+Arbeitgeberin oder der Arbeitgeber mehrere Tage zusammenhängend oder
+statt eines freien Tages zwei freie Halbtage gewähren.
 
 4
 
 222.5.91
 
-Normalarbeitsvertrag für den Hausdienst – B
+Normalarbeitsvertrag für den Hausdienst – V
 
-Zusätzlich zu der üblichen Freizeit hat der Arbeiter Anrecht auf:
-a) fünf freie Tage bei Heirat oder Eintragung einer Partnerschaft;
-b) drei freie Tage bei Geburt eines Kindes;
-c) zwei freie Tage beim Tod des Ehegatten oder des eingetragenen Partners, eines Kindes, des Vaters, der Mutter oder einer mit dem Mitarbeiter im gemeinsamen Haushalt lebenden Person, und einen freien Tag
-für die übrigen Verwandten;
-d) einen freien Tag bei Umzug.
-5
-Die freien Tage im Sinne dieser Bestimmungen geben Anrecht auf Bezahlung des Lohnes und können nicht von der Feriendauer abgezogen werden.
+Am Sonntag sowie an gesetzlichen Feiertagen kann einzig die Ausführung
+der allernötigsten Arbeiten verlangt werden. Innert zweier Wochen muss wenigstens einmal ein ganzer Sonntag als wöchentlicher Ruhetag unmittelbar
+vor oder nach der täglichen Ruhezeit freigegeben werden.
 4
+Die Arbeitgeberin oder der Arbeitgeber gewährt der Arbeitnehmerin oder
+dem Arbeitnehmer ferner die üblichen freien Stunden und Tage und nach einer Kündigung die für die Suche einer anderen Arbeitsstelle erforderliche
+Zeit.
+5
+Zusätzlich zur üblichen Freizeit hat die Arbeitnehmerin oder der Arbeitnehmer Anrecht auf:
+a) fünf freie Tage bei Heirat oder Eintragung einer Partnerschaft;
+b) zwei freie Tage beim Tod der Ehegattin oder des Ehegatten, der eingetragenen Partnerin oder des eingetragenen Partners, eines Kindes, des
+Vaters, der Mutter oder einer mit der Arbeitnehmerin oder dem Arbeitnehmer im gemeinsamen Haushalt lebenden Person, und einen freien
+Tag für die übrigen nahen Verwandten;
+c) einen freien Tag bei Umzug;
+d) alle Urlaube gemäss den Bedingungen der Artikel 329e ff. OR 3).
+6
+Bei der Bestimmung der Freizeit ist auf die Interessen der Arbeitgeberin
+oder des Arbeitgebers und der Arbeitnehmerin oder des Arbeitnehmers angemessen Rücksicht zu nehmen.
+7
+Die freien Tage im Sinne dieser Bestimmungen geben Anrecht auf Bezahlung des Lohnes und können nicht von der Feriendauer abgezogen werden.
+3
 
 Art. 10
-Ferien (Art. 329a OR)
+Ferien
 1
-Gemäss Artikel 329a OR hat der Mitarbeiter pro Dienstjahr Anrecht auf folgende Ferien:
-a) im allgemeinen 4 Wochen;
-b) fünf Wochen bis zum vollendeten 20. Lebensjahr.
+Die Arbeitnehmerin oder der Arbeitnehmer hat pro Dienstjahr Anrecht auf
+folgende Ferien:
+a) im Allgemeinen 4 Wochen;
+b) fünf Wochen bis zum vollendeten 20. Lebensjahr;
+c) fünf Wochen ab dem vollendeten 50. Lebensjahr, sofern das Dienstverhältnis mindestens drei Jahre gedauert hat.
 2
-Nach vollendetem 50. Altersjahr kann der Mitarbeiter ebenfalls 5 Wochen
-Ferien beziehen, jedoch muss das Dienstverhältnis mindestens 3 Jahre gedauert haben.
-3
-Der Arbeitgeber bestimmt den Zeitpunkt der Ferien unter Berücksichtigung
-der Wünsche des Arbeitnehmers, soweit sich dies mit den Bedürfnissen des
-Haushaltes vereinbaren lässt.
-4
-Die Zeit, während der der Mitarbeiter sich mit seinem Arbeitgeber auf Reisen oder in den Ferien befindet, gelten nicht als Ferien, es sei denn, die Parteien hätten vorgängig etwas Abweichendes vereinbart.
-4 Lohn
-Art. 11
-Allgemeines (Art. 322 OR)
-1
-Der Mitarbeiter hat Anrecht auf einen Barlohn und, im Rahmen des Vertrages oder wo dies sich aus den Umständen ergibt, auf einen Naturallohn.
-2
-Unter Berücksichtigung des Alters, der Erfahrung, der Ausbildung und der
-Forderung des Arbeiters sowie der auszuführenden Tätigkeiten wird der
-Lohn im voraus festgelegt.
-3
-Er wird jährlich im Hinblick auf die allgemeine Lohnentwicklung überprüft.
-4
-Der Lohn ist monatlich auszurichten. Zu diesem Zweck händigt der Arbeitgeber dem Mitarbeiter, unter Erwähnung der Lohnperiode, des Bruttolohnes
-und der verschiedenen gemachten Abzüge, eine Abrechnung aus.
+Die Arbeitgeberin oder der Arbeitgeber bestimmt den Zeitpunkt der Ferien
+unter Berücksichtigung der Wünsche der Arbeitnehmerin oder des Arbeitnehmers, soweit sich dies mit den Bedürfnissen des Haushaltes vereinbaren lässt.
+
+3)
+
+SR 220
+
 5
 
 222.5.91
 
-Normalarbeitsvertrag für den Hausdienst – B
+Normalarbeitsvertrag für den Hausdienst – V
 
+Bei variabler Arbeitszeit zahlt die Arbeitgeberin oder der Arbeitgeber der
+Arbeitnehmerin oder dem Arbeitnehmer einen Ferienlohn, der bei vier Wochen Ferien 8,33 % des Bruttolohns und bei fünf Wochen Ferien 10,64 % des
+Bruttolohns beträgt.
+4
+Die Zeit, während der die Arbeitnehmerin oder der Arbeitnehmer sich mit
+der Arbeitgeberin oder dem Arbeitgeber auf Reisen oder in den Ferien befindet, gilt nicht als Ferien, es sei denn, die Parteien hätten vorgängig etwas Ab weichendes vereinbart.
+3
+
+4
+
+Lohn
+
+Art. 11
+Allgemeines
+1
+Die Arbeitnehmerin oder der Arbeitnehmer hat Anrecht auf einen Geldlohn
+und, soweit es im Vertrag vorgesehen ist oder wo es sich aus den Umständen
+ergibt, auf einen Naturallohn.
+2
+Der Lohn wird im Voraus festgelegt. Dabei werden das Alter, die Erfahrung, die Ausbildung und die Leistung der Arbeitnehmerin oder des Arbeitnehmers sowie die auszuführenden Tätigkeiten berücksichtigt.
+3
+Er wird jährlich angesichts der allgemeinen Lohnentwicklung überprüft.
+4
+Der Lohn ist monatlich auszurichten. Zu diesem Zweck händigt die Arbeitgeberin oder der Arbeitgeber der Arbeitnehmerin oder dem Arbeitnehmer eine Abrechnung aus, auf der die Lohnperiode, der Bruttolohn und die verschiedenen Abzüge aufgeführt sind.
 Art. 12
 Mindestlöhne
 1
-Auf dem gesamten Kantonsgebiet betragen die minimalen monatlichen
-Bruttolöhne inklusive 990 Franken für nicht gewährte Naturallöhne:
-a) Arbeiter bis zum vollendeten 20. Lebensjahr:
-Fr. 3090
-b) Arbeiter ohne Ausbildung, älter als 20 Jahre:
-Fr. 3648
-c) qualifizierte Arbeiter:
-Fr. 4205
-2
-Die Mindestlöhne sind am Anfang jedes Jahres dem Landesindex der Konsumentenpreise anzupassen (Basis: November des vorhergehenden Jahres;
-Indexstand 100: Dezember 1982).
-3
-Die Absätze 1 und 2 sind nach wie vor anwendbar für Arbeitsverhältnisse,
-die vom «Persönlichen Geltungsbereich» nach Artikel 2 der Verordnung des
-Bundes vom 20. Oktober 2010 über den Normalarbeitsvertrag für Arbeitnehmerinnen und Arbeitnehmer in der Hauswirtschaft (die Verordnung des Bundes) ausgenommen sind.
-4
-Für Arbeitsverhältnisse, die in den «Persönlichen Geltungsbereich» nach
-Artikel 2 der Verordnung des Bundes fallen, gilt:
-a) Die Absätze 1 und 2 werden bis am 31. Dezember 2019 suspendiert.
-b) Die Verordnung des Bundes ist anwendbar.
+Die minimalen Bruttostundenlöhne betragen:
+a) Qualifizierte Arbeitnehmende mit EFZ (oder gleichwertigem Diplom)
+b) Qualifizierte Arbeitnehmende mit EBA
+c) Nicht qualifizierte Arbeitnehmende mit mindestens 4
+Jahren Berufserfahrung in der Branche
+d) Nicht qualifizierte Arbeitnehmende
+
+Fr. 24.05
+Fr. 21.85
+Fr. 21.85
+Fr. 21.–
+
 Art. 13
 Naturallöhne
 1
-Der Naturallohn umfasst Unterkunft, Nahrung und Besorgung der Wäsche.
-2
-…
-3
-Wenn der Arbeitgeber dem Arbeitnehmer einen Naturallohn gewährt, muss
-dieser Naturallohn gemäss Artikel 12 Abs. 1 vom Monatslohn abgezogen
-werden. Die Parteien berechnen die Höhe des Abzugs und den restlichen
-Lohn anhand der Anhang 1 dieser Verordnung. Anhang 1 entspricht den Vorschriften der AHV.
-4
-Die Absätze 1 und 3 sind nach wie vor anwendbar für Arbeitsverhältnisse,
-die vom «Persönlichen Geltungsbereich» nach Artikel 2 der Verordnung des
-Bundes ausgenommen sind.
-5
-Für Arbeitsverhältnisse, die in den «Persönlichen Geltungsbereich» nach
-Artikel 2 der Verordnung des Bundes fallen, gilt:
-a) Die Absätze 1 und 3 werden bis am 31. Dezember 2019 suspendiert.
-b) Die Verordnung des Bundes ist anwendbar.
+Der Naturallohn wird nach den Ansätzen der Gesetzgebung über die Altersund Hinterlassenenversicherung (AHV) berechnet. Der Wert der Naturalleistungen entspricht demjenigen nach Artikel 11 und 13 AHVV 4).
+4)
+
+SR 831.101
 
 6
 
 222.5.91
 
-Normalarbeitsvertrag für den Hausdienst – B
+Normalarbeitsvertrag für den Hausdienst – V
+
+Gewährt die Arbeitgeberin oder der Arbeitgeber der Arbeitnehmerin oder
+dem Arbeitnehmer einen Naturallohn, so muss dieser vom Monatslohn abgezogen werden.
+2
 
 Art. 14
-Lohn bei Arbeitsunfähigkeit (Art. 324a OR)
+Lohn bei Arbeitsunfähigkeit
 1
-Falls der Mitarbeiter im Sinne von Artikel 324a OR zur Arbeitsleistung verhindert ist, hat der Arbeitgeber den Lohn innerhalb nachfolgender Grenzen
-zu entrichten:
+Falls die Arbeitnehmerin oder der Arbeitnehmer im Sinne von Artikel 324a
+OR 5) an der Arbeitsleistung verhindert ist, hat die Arbeitgeberin oder der
+Arbeitgeber den Lohn innerhalb nachfolgender Grenzen zu entrichten:
 a) drei Wochen während des ersten Dienstjahres;
 b) einen Monat nach einem Dienstjahr;
 c) zwei Monate nach zwei Dienstjahren;
 d) drei Monate nach fünf Dienstjahren;
-e) einen zusätzlichen Monat nach jeder neuen Periode von fünf Dienstjahren, dies bis zur Höchstdauer einer Lohnzahlung von sechs Monaten.
+e) einen zusätzlichen Monat nach jeder neuen Periode von fünf Dienstjahren, bis zur Höchstdauer einer Lohnzahlung von sechs Monaten.
 5
 
 Verschiedene Pflichten
 
 Art. 15
-Haftung für Schäden (Art. 321e OR)
+Haftung für Schäden
 1
-Der Mitarbeiter ist für den Schaden verantwortlich, den er absichtlich oder
-fahrlässig dem Arbeitgeber zufügt.
+Die Arbeitnehmerin oder der Arbeitnehmer haftet gegenüber der Arbeitgeberin oder dem Arbeitgeber für den Schaden, den sie oder er ihr oder ihm ab sichtlich oder fahrlässig zufügt.
 2
-Jedoch geben Schäden von geringem Ausmass nur Anspruch auf Entschädigung, wenn sie sich wiederholen, absichtlich oder grobfahrlässig verursacht
+Schäden von geringem Ausmass müssen jedoch nur entschädigt werden,
+wenn sie sich wiederholen bzw. absichtlich oder grobfahrlässig verursacht
 worden sind.
 Art. 16
-Hausgemeinschaft (Art. 328a OR)
+Hausgemeinschaft
 1
-Falls der Arbeitnehmer in Hausgemeinschaft mit dem Arbeitgeber lebt, so
-hat dieser für ein Einzelzimmer, das abgeschlossen werden kann, zu sorgen.
-Das Zimmer muss den hygienischen Anforderungen entsprechen, bei kaltem
-Wetter geheizt und ausreichend hell sein. Die nötigen Möbel sind zur Verfügung zu stellen, namentlich ein Einzelbett und ein abschliessbarer Schrank.
-Der Mitarbeiter verfügt über entsprechende sanitäre Installationen.
+Lebt die Arbeitnehmerin oder der Arbeitnehmer in Hausgemeinschaft mit
+der Arbeitgeberin oder dem Arbeitgeber, so hat diese oder dieser für ein Einzelzimmer, das abgeschlossen werden kann, zu sorgen. Das Zimmer muss
+den hygienischen Anforderungen entsprechen, bei kaltem Wetter geheizt und
+ausreichend hell sein. Die nötigen Möbel sind zur Verfügung zu stellen, namentlich ein Einzelbett und ein abschliessbarer Schrank. Die Arbeitnehmerin
+oder der Arbeitnehmer verfügt über angemessene Sanitäranlagen.
 2
 Die Nahrung muss gesund und ausreichend sein.
-3
-Wird der Arbeitnehmer ohne sein Verschulden durch Krankheit, Unfall,
-Schwangerschaft oder Entbindung an der Arbeitsleistung gehindert, so hat
-der Arbeitgeber Pflege und ärztliche Behandlung zu gewähren, solange er zur
-Lohnzahlung verpflichtet ist.
+
+5)
+
+SR 220
 
 7
 
 222.5.91
 
-Normalarbeitsvertrag für den Hausdienst – B
+Normalarbeitsvertrag für den Hausdienst – V
+
+Wird die Arbeitnehmerin oder der Arbeitnehmer ohne eigenes Verschulden
+durch Krankheit, Unfall, Schwangerschaft oder Entbindung an der Arbeitsleistung gehindert, so hat die Arbeitgeberin oder der Arbeitgeber Pflege und
+ärztliche Behandlung zu gewähren, solange sie oder er zur Lohnzahlung verpflichtet ist.
+3
 
 Art. 17
-Sozialversicherungen
+
+Überprüfung und Anmeldung durch die Arbeitgeberin oder den
+Arbeitgeber
 1
-Der Arbeitgeber achtet darauf, dass alle neuen Mitarbeiter bei den nachfolgenden Sozialversicherungen angemeldet werden:
+Die Arbeitgeberin oder der Arbeitgeber achtet darauf, dass alle neuen
+Arbeitnehmenden bei den nachfolgenden Sozialversicherungen angemeldet
+werden, besondere Bestimmungen der betreffenden Gesetze bleiben vorbehalten:
 a) bei der Alters-, Hinterlassenen- und Invalidenversicherung sowie
 Arbeitslosenversicherung und den zuständigen Organen für den
 Vollzug der eidg. Erwerbsersatzordnung für Dienstleistende in Armee
 und Zivilschutz;
-b) bei der obligatorischen Unfallversicherung für Lohnempfänger;
+b) bei der obligatorischen Unfallversicherung für Lohnempfängerinnen
+und Lohnempfänger;
 c) bei den zuständigen Stellen für den Vollzug der eidg. beruflichen Vorsorge;
 d) bei einer anerkannten Familienausgleichskasse des Kantons.
 2
-Er ist ebenfalls gehalten zu überwachen:
-a) dass der Mitarbeiter sich für medizinisch-pharmazeutische Behandlungen und Unterbringung in einem Krankenhaus gemäss kantonalem Gesetz versichert;
-b) dass die Anträge auf Familienzulagen rechtzeitig an die zuständige Kasse gelangen.
-6 Beendigung des Vertrages
-6.1 Bedingungen
-Art. 18
-Probezeit (Art. 335b OR)
-1
-Wenn eine Probezeit vorgesehen ist, so wird deren Dauer auf zwei Monate
-festgesetzt.
-2
-Während der Probezeit beträgt die gegenseitige Kündigungsfrist sieben
-Tage, jeweils auf das Ende der Arbeitswoche.
-Art. 19
-Unbefristetes Arbeitsverhältnis (Art. 335c OR)
-1
-Nach Ablauf der Probezeit kann das unbefristete Arbeitsverhältnis gegenseitig auf das Ende eines Monats gekündigt werden, unter Einhaltung folgender Fristen:
-a) einen Monat, wenn der Arbeitsvertrag weniger als ein Jahr gedauert hat;
-b) zwei Monate, wenn der Arbeitsvertrag weniger als 5 Jahre gedauert hat;
-c) drei Monate, wenn der Arbeitsvertrag weniger als 10 Jahre gedauert
-hat;
-d) vier Monate bei einer längeren Dauer des Arbeitsvertrages.
+Sie oder er stellt ebenfalls sicher, dass die Anträge auf Familienzulagen
+rechtzeitig an die zuständige Kasse gelangen.
+3
+Die Arbeitgeberin oder der Arbeitgeber weist die Arbeitnehmerin oder den
+Arbeitnehmer auf die Pflicht hin, eine obligatorische Krankenpflegeversicherung nach KVG 6) abzuschliessen.
+4
+Die Arbeitgeberin oder der Arbeitgeber ist verpflichtet zu überprüfen, ob
+die Arbeitnehmerin oder der Arbeitnehmer eine Arbeitsbewilligung im Sinne
+der Ausländer- und Integrationsgesetzgebung besitzt.
+5
+Die Arbeitgeberin oder der Arbeitgeber ist verpflichtet, den zuständigen
+Steuerbehörden die Arbeitnehmenden zu melden, die der Quellensteuer unterliegen.
+
+6)
+
+SR 832.10
+
 8
 
 222.5.91
 
-Normalarbeitsvertrag für den Hausdienst – B
+Normalarbeitsvertrag für den Hausdienst – V
 
+6
+
+Beendigung des Vertrages
+
+6.1
+
+Bedingungen
+
+Art. 18
+Probezeit
+1
+Wenn eine Probezeit vorgesehen ist, so wird deren Dauer auf zwei Monate
+festgesetzt.
+2
+Während der Probezeit kann das Arbeitsverhältnis von jeder Partei jederzeit
+unter Einhaltung einer siebentägigen Kündigungsfrist auf das Ende einer
+Arbeitswoche gekündigt werden.
+Art. 19
+Unbefristeter Arbeitsvertrag
+1
+Nach Ablauf der Probezeit kann das unbefristete Arbeitsverhältnis von jeder
+Partei auf das Ende eines Monats unter Einhaltung folgender Fristen gekündigt werden:
+a) ein Monat im Voraus auf das Ende eines Monats, wenn der Arbeitsvertrag weniger als ein Jahr gedauert hat;
+b) ab dem 2. Dienstjahr zwei Monate im Voraus auf das Ende eines Monats;
+c) ab dem 10. Dienstjahr drei Monate im Voraus auf das Ende eines Monats.
 6.2
 
 Folgen der Beendigung des Arbeitsverhältnisses
@@ -397,788 +424,917 @@ Folgen der Beendigung des Arbeitsverhältnisses
 Art. 20
 Allgemeine Pflichten
 1
-Es wird daran erinnert, dass gemäss Artikel 339 OR mit der Beendigung des
-Arbeitsverhältnisses alle daraus entstehenden Forderungen fällig werden.
+Es wird daran erinnert, dass gemäss Artikel 339 OR 7) mit der Beendigung
+des Arbeitsverhältnisses alle daraus entstehenden Forderungen fällig werden.
 2
-Nach erfolgter Kündigung hat der Arbeitgeber dem Mitarbeiter die erforderliche Zeit für das Aufsuchen einer anderen Arbeitsstelle zu gewähren.
+Nach der Kündigung gewährt die Arbeitgeberin oder der Arbeitgeber der
+Arbeitnehmerin oder dem Arbeitnehmer die erforderliche Zeit für die Suche
+einer anderen Arbeitsstelle.
 3
-Der Arbeitgeber ist verpflichtet, ein Zeugnis auszustellen, das sich über die
-Art und Dauer des Arbeitsverhältnisses sowie über die Leistungen des Mitarbeiters ausspricht. Auf Verlangen des letzteren hat sich das Zeugnis auf Angaben über die Art und Dauer des Arbeitsverhältnisses zu beschränken.
-Art. 21
+Die Arbeitgeberin oder der Arbeitgeber stellt ein Zeugnis aus, in dem die
+Art und Dauer des Arbeitsverhältnisses sowie die Leistungen und das Verhalten der Arbeitnehmerin oder des Arbeitnehmers erwähnt werden. Auf Verlangen der Arbeitnehmerin oder des Arbeitnehmers hat sich das Zeugnis auf Angaben über die Art und Dauer des Arbeitsverhältnisses zu beschränken.
 
-Abgangsentschädigung bei langjährigem Arbeitsverhältnis (Art.
-339c OR)
-1
-Die Abgangsentschädigung bei langjährigem Arbeitsverhältnis ermittelt
-sich aufgrund der angegebenen Basis der Rechnungstabelle in Anhang 2.
-7 Besondere Arbeitsverhältnisse
-7.1 Teilzeitmitarbeiter
-Art. 22
-Begriff
-1
-Den nachfolgenden abweichenden Bestimmungen sind Mitarbeiter im Stundenlohn, welche mindestens zwei Stunden pro Woche bei einem oder mehreren Arbeitgebern arbeiten, unterstellt.
-2
-Der Mitarbeiter, der jedoch mindestens zehn Stunden pro Woche für den
-gleichen Arbeitgeber arbeitet, ist den allgemeinen Bestimmungen des NAV
-unterstellt, was diesen Teil seiner Tätigkeit anbetrifft. Der Artikel 23 bleibt
-vorbehalten.
-3
-Die Absätze 1 und 2 sind nach wie vor anwendbar für Arbeitsverhältnisse,
-die vom «Persönlichen Geltungsbereich» nach Artikel 2 der Verordnung des
-Bundes ausgenommen sind. Ebenfalls anwendbar sind sie für Arbeitsverhältnisse, die in den «Persönlichen Geltungsbereich» nach Artikel 2 der Verordnung des Bundes fallen, bei denen die Arbeitnehmerinnen und Arbeitnehmer
-aber durchschnittlich weniger als fünf Stunden pro Woche für den gleichen
-Arbeitgeber tätig sind.
+7)
+
+SR 220
 
 9
 
 222.5.91
 
-Normalarbeitsvertrag für den Hausdienst – B
+Normalarbeitsvertrag für den Hausdienst – V
 
-Für Arbeitsverhältnisse, die in den «Persönlichen Geltungsbereich» nach
-Artikel 2 der Verordnung des Bundes fallen und bei denen die Arbeitnehmerinnen und Arbeitnehmer durchschnittlich mindestens fünf Stunden pro Woche für den gleichen Arbeitgeber tätig sind, gilt:
-a) Die Absätze 1 und 2 werden bis am 31. Dezember 2019 suspendiert.
-b) Die Verordnung des Bundes ist anwendbar.
-4
+Art. 21
 
-Art. 23
-Arbeitszeit
+Abgangsentschädigung bei langjährigem Arbeitsverhältnis (Art.
+339b f. OR 8))
 1
-Der Mitarbeiter kann sich nicht verpflichten, mehr als neun Stunden pro
-Tag zu arbeiten.
-2
-Die in einem anderen Beruf geleistete Arbeitszeit ist der obengenannten maximalen täglichen Dauer zu belasten.
-Art. 24
-Mindestlohn
-1
-Für das gesamte Gebiet des Kantons wird der minimale Bruttolohn auf
-18.30 Franken pro Stunde festgesetzt.
-Art. 25
-Lohnzuschlag für Ferien
-1
-Für jede geleistete Arbeitsstunde bezahlt der Arbeitgeber eine Zulage von
-8,33 % des Bruttolohns, wenn der Mitarbeiter einen Anspruch auf 4 Wochen
-Ferien hat, und 10,64 % im Falle eines Anspruches auf 5 Wochen.
-7.2
+Der Arbeitnehmerin oder dem Arbeitnehmer wird bei langjährigem Arbeitsverhältnis unter den Bedingungen von Artikel 339b f. OR 9) eine Abgangsentschädigung auf der Grundlage der Referenzskala im Anhang 1 gezahlt.
+7
+
+Besondere Arbeitsverhältnisse
+
+7.1
 
 Junge Au-pair-Angestellte
 
-Art. 26
+Art. 22
 Begriff
 1
-Den nachfolgenden Bestimmungen sind junge Frauen und Männer unterstellt, mindestens 18 und höchstens 30 Jahre alt, welche sich in einem Privathaushalt verpflichten, gegen Verpflegung, Unterkunft, Besorgung der Wäsche und Sackgeld in der Eigenschaft als junge Au-pair-Frauen und -Männer,
-Praktikanten oder Freiwillige zu arbeiten, mit der Absicht, ihre Sprachkenntnisse zu verbessern oder sich eine Ausbildung anzueignen.
-Art. 27
-Arbeitszeit
+Den nachfolgenden abweichenden Bestimmungen sind junge Frauen und
+Männer unterstellt, die mindestens 15 und höchstens 30 Jahre alt sind und
+sich in einem Privathaushalt verpflichten, gegen Verpflegung, Unterkunft,
+Besorgung der Wäsche und Lohn in der Eigenschaft als Au-pair-Frau oder Mann zu arbeiten, mit der Absicht, ihre Sprachkenntnisse zu verbessern oder
+sich eine Ausbildung anzueignen.
+Art. 23
+Arbeitszeit:
 1
 Die Arbeitszeit darf 5 Stunden pro Tag und 30 pro Woche nicht überschreiten.
-Art. 28
+Art. 24
+
 Lohn
+
+Der Lohn beträgt mindestens:
+a) 760 Franken pro Monat bis zum 20. Lebensjahr;
+b) 960 Franken pro Monat nach dem 20. Lebensjahr.
 1
-Das Sackgeld beträgt mindestens:
-a) 735 Franken pro Monat bis zum 20. Lebensjahr;
+
+Art. 25
+Ausbildung
+1
+Die Au-pair-Angestellten müssen während mindestens 4 Stunden pro Woche einen Unterricht besuchen.
+2
+Beim Festlegen des Arbeitsplanes achtet die Arbeitgeberin oder der Arbeitgeber darauf, ihnen die nötige Freizeit zum Besuch des Unterrichts und dessen Vorbereitung einzuräumen.
+
+8)
+9)
+
+SR 220
+SR 220
+
 10
 
 222.5.91
 
-Normalarbeitsvertrag für den Hausdienst – B
+Normalarbeitsvertrag für den Hausdienst – V
 
-b) 925 Franken pro Monat nach dem 20. Lebensjahr.
-2
-Wenn der Arbeitgeber ausnahmsweise keine Naturallöhne gewährt, so sind
-diese durch einen monatlichen Pauschalbeitrag zu ersetzen, der sich gemäss
-Vorschriften der AHV bestimmt.
-Art. 29
-Ausbildung
-1
-Der Mitarbeiter muss während mindestens 4 Stunden pro Woche einen Unterricht besuchen.
-2
-Beim Festlegen des Arbeitsplanes achtet der Arbeitgeber darauf, ihm die
-nötige Freizeit zum Besuch des Lehrgangs und dessen Vorbereitung einzuräumen.
-7.3
+8
 
-Junge Freiwillige
+Schlussbestimmungen
 
-Art. 30
-1
-Den nachfolgenden, von den Artikeln 26-28 NAV abweichenden Bestimmungen sind die Freiwilligen vom 15. bis zum vollendeten 17. Lebensjahr
-unterstellt, welche von der obligatorischen Schulpflicht befreit sind und sich
-im Sinne einer allgemeinen Ausbildung in einem privaten Haushalt anstellen
-lassen, um die dort gesprochene Sprache zu erlernen und sich die Lebensart
-und die Kultur des Aufenthaltsortes anzueignen.
-2
-Die nachfolgenden Bestimmungen bleiben vorbehalten:
-a) Die tägliche Arbeitszeit beträgt 8 Stunden.
-b) Aufsichtsstunden können zweimal pro Woche bis höchstens 22 Uhr
-vorgeschrieben werden; das gilt nicht für Freiwillige bis zum vollendeten 16. Altersjahr, die nur bis höchstens 20 Uhr beschäftigt werden dürfen.
-c) Die Bewilligung für die abendlichen Ausgänge ist im voraus zwischen
-dem Arbeitgeber und den Eltern der Freiwilligen zu vereinbaren.
-d) Jugendliche dürfen bis zum vollendeten 16. Altersjahr nicht zu Überzeitarbeit eingesetzt werden.
-8 Schlussbestimmungen
-Art. 31
+Art. 26
 Übergangsrecht
 1
-Ab dem Inkrafttreten ist der vorliegende NAV auf die laufenden Verträge
-anwendbar.
+Ab dem Inkrafttreten gilt dieser NAV für die laufenden Verträge.
+Art. 27
+Überwachung
+1
+Das Amt für den Arbeitsmarkt überwacht die Entwicklung der Beschäftigung und der Löhne, unterrichtet die betreffenden Verbände und beantragt
+Änderungen des NAV.
+2
+Es sorgt für die Veröffentlichung der Vorschriften über den Mindestlohn
+und der pauschalen Entschädigungsansätze für Naturallohn.
+Art. 28
+Streitigkeiten über das Arbeitsverhältnis
+1
+Das Arbeitsgericht ist für die Entscheidung über Streitigkeiten im Zusammenhang mit privatrechtlichen Arbeitsverhältnissen zwischen einer Arbeitnehmerin oder einem Arbeitnehmer und einer Arbeitgeberin oder einem
+Arbeitgeber zuständig.
+
+ANHÄNGE IN DER FORM SEPARATER DOKUMENTE
+Anhang 1:
+
+Entschädigung für lange Arbeitsverhältnisse (Art. 339c OR) –
+Referenzskala
 
 11
 
 222.5.91
 
-Normalarbeitsvertrag für den Hausdienst – B
-
-Die Arbeitgeber sind verpflichtet, die alten, weniger vorteilhaften Verträge
-bezüglich Arbeitszeit- und Mindestlohnvorschriften in den 12 Monaten nach
-Inkrafttreten des NAV anzupassen.
-2
-
-Art. 32
-Überwachung
-1
-Das Amt für den Arbeitsmarkt überwacht die Entwicklung der Beschäftigung und der Löhne und unterrichtet die betreffenden Verbände.
-2
-Es überwacht die Veröffentlichung der Vorschriften bezüglich Mindestlohn
-sowie der pauschalen Entschädigungsansätze für Naturallohn.
-Art. 33
-Inkrafttreten
-1
-Dieser Normalarbeitsvertrag tritt am 1. Juli 1989 in Kraft.
-2
-Er ersetzt den am 7. Mai 1973 promulgierten Normalarbeitsvertrag für die
-Hausangestellten.
-3
-Er ist im Amtsblatt zu veröffentlichen, in die amtliche Gesetzessammlung
-aufzunehmen und im Sonderdruck herauszugeben.
-
-ANHÄNGE IN DER FORM SEPARATER DOKUMENTE
-Anhang 1:
-Anhang 2:
-
-Berechnung des Naturallohnes (Art. 13 Abs. 3)
-Tabelle für die Berechnung der Abgangsentschädigung bei
-langjährigem Arbeitsverhältnis nach Artikel 339c OR (Art. 21)
-
-12
-
-222.5.91
-
-Normalarbeitsvertrag für den Hausdienst – B
+Normalarbeitsvertrag für den Hausdienst – V
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
-07.03.1989
-04.02.1991
-04.02.1991
-04.02.1991
-04.02.1991
-04.02.1991
-12.01.1993
-12.01.1993
-12.01.1993
-12.01.1993
-20.12.1994
-20.12.1994
-20.12.1994
-22.12.1995
-22.12.1995
-20.12.1996
-20.12.1996
-26.02.2002
-26.02.2002
-26.02.2002
-26.02.2002
-03.12.2002
-07.11.2006
-27.02.2007
-27.02.2007
-27.02.2007
-27.02.2007
-27.02.2007
-27.02.2007
-31.03.2008
-04.05.2009
-04.05.2009
-04.05.2009
-04.05.2009
-20.05.2014
-20.05.2014
-20.05.2014
-20.05.2014
-14.02.2017
-14.02.2017
-14.02.2017
+01.04.2025
 
 Berührtes Element
 Erlass
-Art. 12
-Art. 24
-Art. 28
-Art. 30
-Art. 32
-Art. 12
-Art. 24
-Art. 28
-Anhang 1
-Art. 12
-Art. 24
-Art. 28
-Art. 12
-Art. 28
-Art. 12
-Art. 28
-Art. 12
-Art. 24
-Art. 28
-Anhang 1
-Art. 32
-Art. 9
-Art. 8
-Art. 12
-Art. 24
-Art. 28
-Art. 30
-Anhang 1
-Art. 12
-Art. 12
-Art. 13
-Art. 24
-Art. 28
-Art. 22
-Art. 12
-Art. 13
-Anhang 1
-Art. 12
-Art. 13
-Art. 22
 
 Änderungstyp
 Grunderlass
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-Inhalt geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-Inhalt geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-Inhalt geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-Inhalt geändert
-geändert
-geändert
-geändert
 
-Inkrafttreten
-01.07.1989
-01.01.1991
-01.01.1991
-01.01.1991
-01.01.1991
-01.01.1991
-01.01.1993
-01.01.1993
-01.01.1993
-01.01.1993
-01.01.1995
-01.01.1995
-01.01.1995
-01.01.1996
-01.01.1996
-01.01.1997
-01.01.1997
-01.03.2002
-01.03.2002
-01.03.2002
-01.03.2002
-01.01.2003
-01.01.2007
-01.04.2007
-01.04.2007
-01.04.2007
-01.04.2007
-01.04.2007
-01.04.2007
-01.01.2008
-01.05.2009
-01.05.2009
-01.05.2009
-01.05.2009
-20.05.2014
-20.05.2014
-20.05.2014
-20.05.2014
-14.02.2017
-14.02.2017
-14.02.2017
-
-Quelle (ASF seit 2002)
-BL/AGS 1989 f 132 / d 134
-FO/ABl 1991_6
-FO/ABl 1991_6
-FO/ABl 1991_6
-FO/ABl 1991_6
-FO/ABl 1991_6
-BL/AGS 1993 f 47 / d 47
-BL/AGS 1993 f 47 / d 47
-BL/AGS 1993 f 47 / d 47
-BL/AGS 1993 f 47 / d 47
-BL/AGS 1994 f 725 / d 732
-BL/AGS 1994 f 725 / d 732
-BL/AGS 1994 f 725 / d 732
-BL/AGS 1995 f 675 / d 673
-BL/AGS 1995 f 675 / d 673
-BL/AGS 1996 f 838 / d 850
-BL/AGS 1996 f 838 / d 850
-2002_020
-2002_020
-2002_020
-2002_020
-2002_132
-2006_140
-2007_031
-2007_031
-2007_031
-2007_031
-2007_031
-2007_031
-2008_036
-2009_048
-2009_048
-2009_048
-2009_048
-20.05.2014
-2014_045
-2014_045
-2014_045
-2017_014
-2017_014
-2017_014
+Inkrafttreten Quelle (ASF seit 2002)
+01.05.2025
+2025_016
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
-Art. 8
 
 Änderungstyp
 Grunderlass
-geändert
 
 Beschluss
-07.03.1989
-27.02.2007
+01.04.2025
 
-13
+12
 
 Inkrafttreten Quelle (ASF seit 2002)
-01.07.1989
-BL/AGS 1989 f 132 / d 134
-01.04.2007
-2007_031
+01.05.2025
+2025_016
 
 222.5.91
 
-Normalarbeitsvertrag für den Hausdienst – B
-Berührtes Element
-Art. 9
-Art. 12
-Art. 12
-Art. 12
-Art. 12
-Art. 12
-Art. 12
-Art. 12
-Art. 12
-Art. 12
-Art. 12
-Art. 12
-Art. 13
-Art. 13
-Art. 13
-Art. 22
-Art. 22
-Art. 24
-Art. 24
-Art. 24
-Art. 24
-Art. 24
-Art. 24
-Art. 28
-Art. 28
-Art. 28
-Art. 28
-Art. 28
-Art. 28
-Art. 28
-Art. 28
-Art. 30
-Art. 30
-Art. 32
-Art. 32
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-
-Änderungstyp
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-
-Beschluss
-07.11.2006
-04.02.1991
-12.01.1993
-20.12.1994
-22.12.1995
-20.12.1996
-26.02.2002
-27.02.2007
-31.03.2008
-04.05.2009
-20.05.2014
-14.02.2017
-04.05.2009
-20.05.2014
-14.02.2017
-20.05.2014
-14.02.2017
-04.02.1991
-12.01.1993
-20.12.1994
-26.02.2002
-27.02.2007
-04.05.2009
-04.02.1991
-12.01.1993
-20.12.1994
-22.12.1995
-20.12.1996
-26.02.2002
-27.02.2007
-04.05.2009
-04.02.1991
-27.02.2007
-04.02.1991
-03.12.2002
-12.01.1993
-26.02.2002
-27.02.2007
-20.05.2014
-
-14
-
-Inkrafttreten
-01.01.2007
-01.01.1991
-01.01.1993
-01.01.1995
-01.01.1996
-01.01.1997
-01.03.2002
-01.04.2007
-01.01.2008
-01.05.2009
-20.05.2014
-14.02.2017
-01.05.2009
-20.05.2014
-14.02.2017
-20.05.2014
-14.02.2017
-01.01.1991
-01.01.1993
-01.01.1995
-01.03.2002
-01.04.2007
-01.05.2009
-01.01.1991
-01.01.1993
-01.01.1995
-01.01.1996
-01.01.1997
-01.03.2002
-01.04.2007
-01.05.2009
-01.01.1991
-01.04.2007
-01.01.1991
-01.01.2003
-01.01.1993
-01.03.2002
-01.04.2007
-20.05.2014
-
-Quelle (ASF seit 2002)
-2006_140
-FO/ABl 1991_6
-BL/AGS 1993 f 47 / d 47
-BL/AGS 1994 f 725 / d 732
-BL/AGS 1995 f 675 / d 673
-BL/AGS 1996 f 838 / d 850
-2002_020
-2007_031
-2008_036
-2009_048
-2014_045
-2017_014
-2009_048
-2014_045
-2017_014
-20.05.2014
-2017_014
-FO/ABl 1991_6
-BL/AGS 1993 f 47 / d 47
-BL/AGS 1994 f 725 / d 732
-2002_020
-2007_031
-2009_048
-FO/ABl 1991_6
-BL/AGS 1993 f 47 / d 47
-BL/AGS 1994 f 725 / d 732
-BL/AGS 1995 f 675 / d 673
-BL/AGS 1996 f 838 / d 850
-2002_020
-2007_031
-2009_048
-FO/ABl 1991_6
-2007_031
-FO/ABl 1991_6
-2002_132
-BL/AGS 1993 f 47 / d 47
-2002_020
-2007_031
-2014_045
-
-222.5.91
-
-Normalarbeitsvertrag für den Hausdienst – B
+Normalarbeitsvertrag für den Hausdienst – V
 
 ANHANG 1
-Berechnung des Naturallohnes (Art. 13 Abs. 3)
+Entschädigung für lange Arbeitsverhältnisse (Art. 339c OR) – Referenzskala
 
-(Art. 13 und 28 des Normalarbeitsvertrages; Art. 7 der Verordnung des
-Bundes vom 20. Oktober 2010 über den Normalarbeitsvertrag für
-Arbeitnehmerinnen und Arbeitnehmer in der Hauswirtschaft; Art. 11 des
-Reglements der AHV)
-Ansätze
+51
 
-Betrag
+52
 
-%
+(Alter) (Alter)
 
-Pro Tag
-Fr.
+50
 
-Pro Monat
-Fr.
+(Alter
 
-Frühstück
+53
 
-15
+54
 
-3.50
+55
 
-105.–
+56
 
-Mittagessen
+57
 
-30
+58
 
-10.–
+59
 
-300.–
+60
 
-Abendessen
+61
 
-25
+62
 
-8.–
+(Alter) (Alter) (Alter) (Alter) (Alter) (Alter) (Alter) (Alter) (Alter) (Alter)
 
-240.–
+20
 
-Essen
-
-70
-
-21.50
-
-645.–
-
-Unterkunft
-
-30
-
-11.50
-
-345.–
-
-33.–
-
-990.–
-
-Essen und Unterkunft
-
-Leistungen anderer Art sind gemäss den Vorschriften der direkten
-Bundessteuer einzuschätzen.
+2()
 
 1
 
-Normalarbeitsvertrag für den Hausdienst – B
+2,5
 
-222.5.91
+3
 
-ANHANG 2
-Tabelle für die Berechnung der Abgangsentschädigung bei
-langjährigem Arbeitsverhältnis nach Artikel 339c OR (Art. 21)
-Die Zahlen der Tabelle entsprechen der Anzahl der monatlichen Löhne.
+3,5
+
+4
+
+4,5
+
+5
+
+5,5
+
+6
+
+6,5
+
+7
+
+7,5
+
+8
+
 Dienstjahre
 
-Alter
+Mte
 
-50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65
-20
+Mte
 
-2.0 2.0 2.0 2.0 2.0 2.0 2.0 2.0 2.0 2.0 3.0 3.0 3.0 3.0 3.0 3.0
+Mte
+
+Mte
+
+Mte
+
+Mte
+
+Mte
+
+Mte
+
+Mte
+
+Mte
+
+Mte
+
+Mte
+
+Mte
 
 21
 
-2.0 2.0 2.0 2.0 2.0 2.0 2.0 2.0 3.0 3.0 3.0 3.0 3.0 3.0 3.0 3.0
+2,5
 
-22
+3
 
-2.0 2.0 2.0 2.0 2.0 3.0 3.0 3.0 3.0 3.0 3.0 3.0 3.0 3.0 4.0 4.0
+3,5
+
+4
+
+4,5
+
+5
+
+5,5
+
+6
+
+6,5
+
+7
+
+7,5
+
+8
+
+8
+
+Dienstjahre
+
+Mte
+
+Mte
+
+Mte
+
+Mte
+
+Mte
+
+Mte
+
+Mte
+
+Mte
+
+Mte
+
+Mte
+
+Mte
+
+Mte
+
+Mte
+
+3
+
+3,5
+
+4
+
+4,5
+
+5
+
+5,5
+
+6
+
+6,5
+
+7
+
+7,5
+
+8
+
+8
+
+8
+
+Dienstjahre
+
+Mte
+
+Mte
+
+Mte
+
+Mte
+
+Mte
+
+Mte
+
+Mte
+
+Mte
+
+Mte
+
+Mte
+
+Mte
+
+Mte
+
+Mte
 
 23
 
-2.0 2.0 2.0 3.0 3.0 3.0 3.0 3.0 3.0 3.0 3.0 4.0 4.0 4.0 4.0 4.0
+3,5
+
+4
+
+4,5
+
+5
+
+5,5
+
+6
+
+6,5
+
+7
+
+7,5
+
+8
+
+8
+
+8
+
+8
+
+Dienstjahre
+
+Mte
+
+Mte
+
+Mte
+
+Mte
+
+Mte
+
+Mte
+
+Mte
+
+Mte
+
+Mte
+
+Mte
+
+Mte
+
+Mte
+
+Mte
+
+22
 
 24
+Dienstjahre
 
-3.0 3.0 3.0 3.0 3.0 3.0 3.0 3.0 3.0 4.0 4.0 4.0 4.0 4.0 4.0 4.0
+4
+
+4,5
+
+5
+
+5,5
+
+6
+
+6,5
+
+7
+
+7,5
+
+8
+
+8
+
+8
+
+8
+
+8
+
+Mte
+
+Mte
+
+Mte
+
+Mte
+
+Mte
+
+Mte
+
+Mte
+
+Mte
+
+Mte
+
+Mte
+
+Mte
+
+Mte
+
+Mte
+
+__________
+1 Die Mitarbeiterin oder der Mitarbeiter (Arbeitnehmer/in) hat Anspruch auf eine Entschädigung, die dem Lohn für zwei Monate
+
+entspricht.
+1
+
+222.5.91
+
+Normalarbeitsvertrag für den Hausdienst – V
 
 25
 
-3.0 3.0 3.0 3.0 3.0 3.0 4.0 4.0 4.0 4.0 4.0 4.0 4.0 4.0 5.0 5.0
+4,5
 
-26
+5
 
-3.0 3.0 3.0 3.0 4.0 4.0 4.0 4.0 4.0 4.0 4.0 4.0 5.0 5.0 5.0 5.0
+5,5
+
+6
+
+6,5
+
+7
+
+7,5
+
+8
+
+8
+
+8
+
+8
+
+8
+
+8
+
+Dienstjahre
+
+Mte
+
+Mte
+
+Mte
+
+Mte
+
+Mte
+
+Mte
+
+Mte
+
+Mte
+
+Mte
+
+Mte
+
+Mte
+
+Mte
+
+Mte
+
+5
+
+5,5
+
+6
+
+6,5
+
+7
+
+7,5
+
+8
+
+8
+
+8
+
+8
+
+8
+
+8
+
+8
+
+Dienstjahre
+
+Mte
+
+Mte
+
+Mte
+
+Mte
+
+Mte
+
+Mte
+
+Mte
+
+Mte
+
+Mte
+
+Mte
+
+Mte
+
+Mte
+
+Mte
 
 27
 
-3.0 3.0 4.0 4.0 4.0 4.0 4.0 4.0 4.0 4.0 5.0 5.0 5.0 5.0 5.0 5.0
+5,5
 
-28
+6
 
-4.0 4.0 4.0 4.0 4.0 4.0 4.0 4.0 5.0 5.0 5.0 5.0 5.0 5.0 5.0 6.0
+6,5
+
+7
+
+7,5
+
+8
+
+8
+
+8
+
+8
+
+8
+
+8
+
+8
+
+8
+
+Dienstjahre
+
+Mte
+
+Mte
+
+Mte
+
+Mte
+
+Mte
+
+Mte
+
+Mte
+
+Mte
+
+Mte
+
+Mte
+
+Mte
+
+Mte
+
+Mte
+
+6
+
+6,5
+
+7
+
+7,5
+
+8
+
+8
+
+8
+
+8
+
+8
+
+8
+
+8
+
+8
+
+8
+
+Dienstjahre
+
+Mte
+
+Mte
+
+Mte
+
+Mte
+
+Mte
+
+Mte
+
+Mte
+
+Mte
+
+Mte
+
+Mte
+
+Mte
+
+Mte
+
+Mte
 
 29
 
-4.0 4.0 4.0 4.0 4.0 4.0 5.0 5.0 5.0 5.0 5.0 5.0 5.0 6.0 6.0 6.0
+6,5
+
+7
+
+7,5
+
+8
+
+8
+
+8
+
+8
+
+8
+
+8
+
+8
+
+8
+
+8
+
+8
+
+Dienstjahre
+
+Mte
+
+Mte
+
+Mte
+
+Mte
+
+Mte
+
+Mte
+
+Mte
+
+Mte
+
+Mte
+
+Mte
+
+Mte
+
+Mte
+
+Mte
+
+26
+
+28
 
 30
+Dienstjahre
 
-4.0 4.0 4.0 4.0 5.0 5.0 5.0 5.0 5.0 5.0 6.0 6.0 6.0 6.0 6.0 6.0
+7
+
+7,5
+
+8
+
+8
+
+8
+
+8
+
+8
+
+8
+
+8
+
+8
+
+8
+
+8
+
+8
+
+Mte
+
+Mte
+
+Mte
+
+Mte
+
+Mte
+
+Mte
+
+Mte
+
+Mte
+
+Mte
+
+Mte
+
+Mte
+
+Mte
+
+Mte
 
 31
 
-4.0 4.0 5.0 5.0 5.0 5.0 5.0 5.0 5.0 6.0 6.0 6.0 6.0 6.0 6.0 7.0
+7,5
 
-32
+8
 
-5.0 5.0 5.0 5.0 5.0 5.0 5.0 6.0 6.0 6.0 6.0 6.0 6.0 7.0 7.0 7.0
+8
 
-33
+8
 
-5.0 5.0 5.0 5.0 5.0 6.0 6.0 6.0 6.0 6.0 6.0 6.0 7.0 7.0 7.0 7.0
+8
 
-34
+8
 
-5.0 5.0 5.0 6.0 6.0 6.0 6.0 6.0 6.0 7.0 7.0 7.0 7.0 7.0 7.0 8.0
+8
 
-35
+8
 
-5.0 5.0 6.0 6.0 6.0 6.0 6.0 6.0 7.0 7.0 7.0 7.0 7.0 8.0 8.0 8.0
+8
 
-36
+8
 
-5.0 6.0 6.0 6.0 6.0 6.0 7.0 7.0 7.0 7.0 7.0 7.0 8.0 8.0 8.0 8.0
+8
 
-37
+8
 
-6.0 6.0 6.0 6.0 7.0 7.0 7.0 7.0 7.0 8.0 8.0 8.0 8.0 8.0 8.0
+8
 
-38
+Dienstjahre
 
-6.0 7.0 7.0 7.0 7.0 7.0 8.0 8.0 8.0 8.0 8.0 8.0 8.0 8.0
+Mte
 
-39
+Mte
 
-7.0 7.0 7.0 7.0 8.0 8.0 8.0 8.0 8.0 8.0 8.0 8.0 8.0
+Mte
 
-40
+Mte
 
-7.0 8.0 8.0 8.0 8.0 8.0 8.0 8.0 8.0 8.0 8.0 8.0
+Mte
 
-1
+Mte
+
+Mte
+
+Mte
+
+Mte
+
+Mte
+
+Mte
+
+Mte
+
+Mte
+
+ab 32
+Dienstjahre
+
+8
+
+8
+
+8
+
+8
+
+8
+
+8
+
+8
+
+8
+
+8
+
+8
+
+8
+
+8
+
+8
+
+Mte
+
+Mte
+
+Mte
+
+Mte
+
+Mte
+
+Mte
+
+Mte
+
+Mte
+
+Mte
+
+Mte
+
+Mte
+
+Mte
+
+Mte
+
+2
