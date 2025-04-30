@@ -3,15 +3,15 @@ jurisdiction: "GL"
 number: "VII B/1/2"
 title: "Bauverordnung"
 lang: "de"
-version: "2021-11-03"
-source: "https://www.lexfind.ch/tolv/243104/de"
+version: "2025-05-01"
+source: "https://www.lexfind.ch/tolv/251915/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6778"
 format: "pdf"
 ---
 
 VII B/1/2
 Bauverordnung
-Vom 23. Februar 2011 (Stand 3. November 2021)
+Vom 23. Februar 2011 (Stand 1. Mai 2025)
 
 Der Landrat,
 gestützt auf das Raumentwicklungs- und Baugesetz vom 2. Mai 2010
@@ -1014,8 +1014,8 @@ Bauten, einschliesslich Um- und Innenumbauten, die dem Eidgenössischen Lebensmi
 o. *
 Abbruch von Bauten und Anlagen;
 p. *
-Solaranlagen, die nicht genügend an die Baute angepasst sind
-oder sich auf Kulturobjekten oder in geschützten Ortsbildern befinden.
+Solaranlagen, die unter Vorbehalt von Artikel 75a Absatz 1 Buchstabe b nicht genügend an die Baute angepasst sind oder sich auf
+Kulturobjekten oder in geschützten Ortsbildern befinden.
 2
 Betreffen Vorhaben nur Teile einer bestehenden Baute oder Anlage, sind
 sie ebenfalls bewilligungspflichtig, sofern sie baupolizeilich oder in ihren
@@ -1045,6 +1045,8 @@ e.
 provisorische Bauten, soweit sie nicht bewilligungsfrei sind;
 f. *
 …
+1a
+Das Meldeverfahren findet insbesondere Anwendung bei aussenaufgestellten Luft-Wasser-Wärmepumpen innerhalb der Bauzone. *
 2
 Werden dabei Bestimmungen der Brandschutzgesetzgebung tangiert,
 muss das Vorhaben der Brandschutzbehörde vorgelegt werden.
@@ -1105,17 +1107,29 @@ Verkehrssignale,
 Strassentafeln,
 Strassenbeleuchtungseinrichtungen, Vermessungszeichen, einzelne Pfähle und Stangen, Messeinrichtungen,
 Schaltkästen, Hydranten und dergleichen;
-f.
-kleinere Anlagen der Garten- und Aussenraumgestaltung im ortsüblichen Rahmen, wie Gartenwege, Treppen, Brunnen, kleine Teiche, Sandkästen, Gartencheminées, Planschbecken, Kinderspielgeräte, künstlerische Plastiken.
+f. *
+kleinere Anlagen der Garten- und Aussenraumgestaltung im ortsüblichen Rahmen, wie Gartenwege, Treppen, Brunnen, kleine Teiche, Sandkästen, Gartencheminées, Planschbecken, Kinderspielgeräte, künstlerische Plastiken;
+g. *
+innenaufgestellte Luft-Wasser-Wärmepumpen innerhalb der Bauzone, ausser in Kulturobjekten oder in geschützten Ortsbildern.
 3
 Die Errichtung von baubewilligungsfreien Bauten und Anlagen entbindet
 nicht von der Einhaltung aller übrigen Vorschriften, insbesondere der Gestaltungs-, Grenzabstands-, Brandschutz- und Immissionsvorschriften. Die Befreiung erstreckt sich auf die Pflicht zur Einreichung eines Baugesuchs sowie auf die Visierung und öffentliche Bekanntmachung des Vorhabens. Falls
 notwendig, trifft die Gemeindebaubehörde nach Anhörung der Betroffenen
 die erforderlichen Anordnungen.
 4
-Auf Dächern installierte, genügend angepasste Solaranlagen unterstehen
-nicht der Bewilligungspflicht; sie sind der Baubewilligungsbehörde jedoch
-anzuzeigen. *
+…*
+Art. 75a * Anzeigepflichtige Vorhaben
+Nicht bewilligungspflichtig, aber der Baubewilligungsbehörde anzuzeigen
+sind:
+a.
+auf Dächern installierte, genügend angepasste Solaranlagen;
+b.
+auf Dächern installierte Solaranlagen in Arbeitszonen nach Artikel 12, auch wenn sie nicht genügend angepasst sind.
+1
+
+19
+
+VII B/1/2
 Art. 76
 
 Visierung
@@ -1127,9 +1141,6 @@ sowie Aufschüttungen und Abgrabungen über 1,2 m Höhe bzw. Tiefe deutlich zu m
 Die Visierung ist bis zur Rechtskraft der Bewilligungsentscheide zu belassen. Über Ausnahmen entscheidet die zuständige Behörde.
 1
 
-19
-
-VII B/1/2
 Art. 77
 
 Profilierung von Sondernutzungsplänen
@@ -1178,6 +1189,9 @@ kontrolliert.
 Die Ergebnisse der Baukontrolle sind schriftlich festzuhalten.
 1
 
+20
+
+VII B/1/2
 Art. 81
 
 Kontrollpflichtige Baustadien
@@ -1190,9 +1204,6 @@ Die Kontrollen erfolgen so kurzfristig, dass der Bauablauf nicht verzögert
 wird. Nach Behebung gerügter Mängel ist für die Nachkontrolle erneut Anzeige zu machen.
 1
 
-20
-
-VII B/1/2
 3.4. Durchführung der Koordination
 Art. 82
 
@@ -1233,6 +1244,9 @@ sich Widersprüche, nimmt sie mit der zentralen kantonalen Stelle Verbindung auf
 Die gesetzliche Zuständigkeitsordnung bleibt unberührt.
 1
 
+21
+
+VII B/1/2
 Art. 84
 
 Zentrale kantonale Stelle
@@ -1242,13 +1256,9 @@ Die zentrale kantonale Stelle sorgt für die formelle und materielle Koordinatio
 Stellt sie Widersprüche fest, versucht sie, diese im direkten Kontakt mit
 den betroffenen Stellen zu bereinigen. Sofern sich dies als notwendig erweist, lädt sie die entsprechenden Stellen zu einem Einigungsgespräch ein
 und sucht nach einer einvernehmlichen Lösung, die allen Vorschriften entspricht.
-1
-
-21
-
-VII B/1/2
-Lassen sich die Widersprüche nicht bereinigen, entscheidet das zuständige Departement.
 3
+Lassen sich die Widersprüche nicht bereinigen, entscheidet das zuständige Departement.
+1
 
 Art. 85
 
@@ -1297,6 +1307,9 @@ d.
 die Durchführung der Koordination (Art. 82–86).
 1
 
+22
+
+VII B/1/2
 Art. 89
 
 Aufhebung bisherigen Rechts
@@ -1312,9 +1325,6 @@ Inkrafttreten
 
 Der Regierungsrat bestimmt das Inkrafttreten.
 
-22
-
-VII B/1/2
 In Kraft ab 1. Juli 20113)
 
 3)
@@ -1829,6 +1839,66 @@ geändert
 
 SBE 2021 25
 
+06.11.2024
+
+01.05.2025
+
+Art. 73 Abs. 1, p.
+
+geändert
+
+SBE 2025 8
+
+06.11.2024
+
+01.05.2025
+
+Art. 74 Abs. 1a
+
+eingefügt
+
+SBE 2025 8
+
+06.11.2024
+
+01.05.2025
+
+Art. 75 Abs. 2, f.
+
+geändert
+
+SBE 2025 8
+
+06.11.2024
+
+01.05.2025
+
+Art. 75 Abs. 2, g.
+
+eingefügt
+
+SBE 2025 8
+
+06.11.2024
+
+01.05.2025
+
+Art. 75 Abs. 4
+
+aufgehoben
+
+SBE 2025 8
+
+06.11.2024
+
+01.05.2025
+
+Art. 75a
+
+eingefügt
+
+SBE 2025 8
+
 25
 
 VII B/1/2
@@ -2267,6 +2337,16 @@ eingefügt
 
 SBE 2018 06
 
+Art. 73 Abs. 1, p.
+
+06.11.2024
+
+01.05.2025
+
+geändert
+
+SBE 2025 8
+
 Art. 74 Abs. 1, a.
 
 28.02.2018
@@ -2286,6 +2366,16 @@ Art. 74 Abs. 1, f.
 aufgehoben
 
 SBE 2018 06
+
+Art. 74 Abs. 1a
+
+06.11.2024
+
+01.05.2025
+
+eingefügt
+
+SBE 2025 8
 
 Art. 75 Abs. 1
 
@@ -2327,6 +2417,26 @@ geändert
 
 SBE 2018 06
 
+Art. 75 Abs. 2, f.
+
+06.11.2024
+
+01.05.2025
+
+geändert
+
+SBE 2025 8
+
+Art. 75 Abs. 2, g.
+
+06.11.2024
+
+01.05.2025
+
+eingefügt
+
+SBE 2025 8
+
 Art. 75 Abs. 4
 
 28.02.2018
@@ -2336,6 +2446,26 @@ Art. 75 Abs. 4
 eingefügt
 
 SBE 2018 06
+
+Art. 75 Abs. 4
+
+06.11.2024
+
+01.05.2025
+
+aufgehoben
+
+SBE 2025 8
+
+Art. 75a
+
+06.11.2024
+
+01.05.2025
+
+eingefügt
+
+SBE 2025 8
 
 27
 
