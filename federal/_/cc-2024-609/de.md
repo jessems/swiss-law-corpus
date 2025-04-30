@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2024/609"
 title: "Verordnung vom 16. Oktober 2024 über die Abgeltung und die Rechnungslegung im regionalen Personenverkehr (ARPV)"
 short: "ARPV"
 lang: "de"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/609/20250101/de/xml/fedlex-data-admin-ch-eli-cc-2024-609-20250101-de-xml-2.xml"
+version: "2025-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/609/20250501/de/xml/fedlex-data-admin-ch-eli-cc-2024-609-20250501-de-xml.xml"
 format: "akn"
 ---
 
@@ -15,11 +15,11 @@ Verordnung <br>über die Abgeltung und die Rechnungslegung im regionalen Persone
 
 (ARPV)
 
-vom 16. Oktober 2024 (Stand am 1. Januar 2025)
+vom 16. Oktober 2024 (Stand am 1. Mai 2025)
 
 Der Schweizerische Bundesrat,
 
-gestützt auf die Artikel 29 Absatz 2, 30 Absatz 3, 31*a* Absatz 2, 31*a*<sup>ter</sup> Absatz 3, 31*a*<sup>quater</sup> Absatz 3, 31*b* Absatz 2, 35 Absatz 3, 35*a* Absatz 3 und 63 Absatz 1 des Personenbeförderungsgesetzes vom 20. März 2009[^1] (PBG), <br>Artikel 97 des Eisenbahngesetzes vom 20. Dezember 1957[^2] (EBG) und <br>Artikel 26 des Seilbahngesetzes vom 23. Juni 2006[^3] (SebG)
+gestützt auf die Artikel 29 Absatz 2, 30 Absatz 3, 31*a* Absatz 2, 31*a*<sup>ter</sup> Absatz 3, 31*a*<sup>quater</sup> Absatz 3, 31*b* Absatz 2, 35 Absatz 3, 35*a* Absatz 3 und 63 Absatz 1 des Personenbeförderungsgesetzes vom 20. März 2009[^1] (PBG), <br>Artikel 97 des Eisenbahngesetzes vom 20. Dezember 1957[^2] (EBG),<br>Artikel 26 des Seilbahngesetzes vom 23. Juni 2006[^3] (SebG)<br>und auf Artikel 37*a* des CO<sub>2</sub>-Gesetzes vom 23. Dezember 2011[^4],[^5]
 
 verordnet:
 
@@ -38,7 +38,7 @@ Diese Verordnung regelt:
 
 In dieser Verordnung gelten als:
 
-- a. *regionaler Personenverkehr:* der Personenverkehr innerhalb einer Region, einschliesslich der Groberschliessung von Ortschaften nach Artikel 5 Absatz 3 der Verordnung vom 4. November 2009[^4] über die Personenbeförderung (VPB), sowie der Personenverkehr mit benachbarten, auch ausländischen Regionen;
+- a. *regionaler Personenverkehr:* der Personenverkehr innerhalb einer Region, einschliesslich der Groberschliessung von Ortschaften nach Artikel 5 Absatz 3 der Verordnung vom 4. November 2009[^6] über die Personenbeförderung (VPB), sowie der Personenverkehr mit benachbarten, auch ausländischen Regionen;
 - b. *Betriebskosten- und Leistungsrechnung:* Ist-Kostenrechnung als Grundlage für den Ergebnisausweis der einzelnen Sparten eines Unternehmens;
 - c.
   *Sparte:* folgende gleichartigen Angebote eines Unternehmens:
@@ -97,7 +97,7 @@ Bund und Kantone können mit einem Unternehmen eine von den geplanten ungedeckte
 
 Ein Angebot des regionalen Personenverkehrs wird gemeinsam von Bund und Kantonen abgegolten, wenn:
 
-- a. die Linie ganzjährig der Groberschliessung nach Artikel 5 Absatz 3 VPB[^5] dient; darin inbegriffen sind saisonal oder an einzelnen Wochentagen verkehrende Angebote zur Ergänzung der bestehenden Erschliessung;
+- a. die Linie ganzjährig der Groberschliessung nach Artikel 5 Absatz 3 VPB[^7] dient; darin inbegriffen sind saisonal oder an einzelnen Wochentagen verkehrende Angebote zur Ergänzung der bestehenden Erschliessung;
 - b. es bei im Ausland liegenden Linienabschnitten überwiegend schweizerischem Verkehr dient oder der Grenzbahnhof bei Eisenbahnlinien im Ausland liegt;
 - c. für die Linie eine minimale Wirtschaftlichkeit und mindestens eine Nachfrage nach Artikel 8 Absatz 2 gegeben sind;
 - d. die Vorgaben der Besteller zur Qualität und Sicherheit des Angebots sowie zur Stellung der Beschäftigten eingehalten werden;
@@ -173,7 +173,7 @@ Jeder Kanton erstellt eine Ausschreibungsplanung über die gemeinsam mit dem Bun
 
 ###### Art. 12 Schwellenwerte
 
-<sup>1</sup> Der Schwellenwert des Abgeltungsbetrages, ab welchem die Besteller Angebote auf der Strasse nach Artikel 32 Absatz 2 Buchstabe b PBG ausschreiben, richtet sich bei Angeboten, für die eine Konzession neu erteilt werden soll, nach Anhang 4 Ziffer 1.1 des Bundesgesetzes vom 21. Juni 2019[^6] über das öffentliche Beschaffungswesen.
+<sup>1</sup> Der Schwellenwert des Abgeltungsbetrages, ab welchem die Besteller Angebote auf der Strasse nach Artikel 32 Absatz 2 Buchstabe b PBG ausschreiben, richtet sich bei Angeboten, für die eine Konzession neu erteilt werden soll, nach Anhang 4 Ziffer 1.1 des Bundesgesetzes vom 21. Juni 2019[^8] über das öffentliche Beschaffungswesen.
 
 <sup>2</sup> Bei bestehenden Angeboten beträgt der Schwellenwert ohne Mehrwertsteuer 500 000 Franken.
 
@@ -267,7 +267,7 @@ Die Besteller können über ein offerierendes Unternehmen Erkundigungen einholen
 
 <sup>1</sup> Das BAV gibt die Vergabeabsicht den beteiligten Kantonen und den offerierenden Unternehmen bekannt.
 
-<sup>2</sup> Es führt die Anhörung nach Artikel 13 VPB[^7] durch.
+<sup>2</sup> Es führt die Anhörung nach Artikel 13 VPB[^9] durch.
 
 <sup>3</sup> Nach Abschluss der Anhörung verfügt das BAV den Vergabeentscheid sowie die Erteilung oder Erneuerung der Konzession.
 
@@ -282,13 +282,13 @@ Die Besteller brechen das Ausschreibungsverfahren aus wichtigen Gründen ab, ins
 
 ###### Art. 22 Veröffentlichung
 
-<sup>1</sup> Die Veröffentlichungen des BAV erfolgen auf der Internetplattform für öffentliche Beschaffungen[^8].
+<sup>1</sup> Die Veröffentlichungen des BAV erfolgen auf der Internetplattform für öffentliche Beschaffungen[^10].
 
 <sup>2</sup> Nicht veröffentlicht werden Verfügungen in Fällen nach Artikel 32 Absatz 2 Buchstaben a, f und g PBG.
 
 ###### Art. 23 Wechsel des beauftragten Unternehmens
 
-Stellt das neu beauftragte Unternehmen Arbeitnehmerinnen und Arbeitnehmer des bisher beauftragten Unternehmens aufgrund von Artikel 32*l* Absatz 3 PBG an, so handelt es sich dabei nicht um einen Übergang des Arbeitsverhältnisses nach Artikel 333 des Obligationenrechts (OR)[^9].
+Stellt das neu beauftragte Unternehmen Arbeitnehmerinnen und Arbeitnehmer des bisher beauftragten Unternehmens aufgrund von Artikel 32*l* Absatz 3 PBG an, so handelt es sich dabei nicht um einen Übergang des Arbeitsverhältnisses nach Artikel 333 des Obligationenrechts (OR)[^11].
 
 ## 5. Abschnitt: Zielvereinbarungen
 
@@ -362,7 +362,7 @@ Der Bundesrat stellt die für den regionalen Personenverkehr einzusetzenden Mitt
 
 <sup>1</sup> Die Offerte für die nachfolgende Bestellperiode ist den Bestellern im letzten Jahr einer Bestellperiode nach Vorliegen der Betriebskosten- und Leistungsrechnung des Vorjahres, spätestens jedoch Ende April, einzureichen.
 
-<sup>2</sup> Die Offerte ist nach Linien zu gliedern. Nach Vorgabe des BAV können Linien nach Artikel 9 VPB[^10] unterteilt oder zusammengefasst werden.
+<sup>2</sup> Die Offerte ist nach Linien zu gliedern. Nach Vorgabe des BAV können Linien nach Artikel 9 VPB[^12] unterteilt oder zusammengefasst werden.
 
 <sup>3</sup>
 
@@ -381,7 +381,7 @@ Die Offerte muss enthalten:
 
 <sup>4</sup> Das BAV legt fest, in welcher Form die Offerte einzureichen ist.
 
-<sup>5</sup> Die Besteller können weitere Unterlagen verlangen, insbesondere Nachweise zu den Anstellungsbedingungen des Personals, zum Stand der Umsetzung des Behindertengleichstellungsgesetzes vom 13. Dezember 2002[^11], zum Verkauf und zu den Verkaufsstellen, zum Angebot im Transport von Reisegepäck sowie zum Tarifsystem und Tarifniveau.
+<sup>5</sup> Die Besteller können weitere Unterlagen verlangen, insbesondere Nachweise zu den Anstellungsbedingungen des Personals, zum Stand der Umsetzung des Behindertengleichstellungsgesetzes vom 13. Dezember 2002[^13], zum Verkauf und zu den Verkaufsstellen, zum Angebot im Transport von Reisegepäck sowie zum Tarifsystem und Tarifniveau.
 
 ###### Art. 32 Planrechnung
 
@@ -391,7 +391,7 @@ Die Offerte muss enthalten:
 
 <sup>3</sup> Die Besteller können von den Unternehmen verlangen, allgemeine Kosten wie Kosten für den Verkauf und Vertrieb separat auszuweisen, damit sie diese als eigenständiges Angebot abgelten können.
 
-<sup>4</sup> Wurden Linien mit einem Betriebsvertrag nach Artikel 20 VPB[^12] ganz oder teilweise auf eine Drittperson übertragen, so können die Besteller verlangen, dass in der Planrechnung die Erlöse, Kosten und Abgeltungen der gesamten Leistung gemäss Anhang 1 gegliedert werden.
+<sup>4</sup> Wurden Linien mit einem Betriebsvertrag nach Artikel 20 VPB[^14] ganz oder teilweise auf eine Drittperson übertragen, so können die Besteller verlangen, dass in der Planrechnung die Erlöse, Kosten und Abgeltungen der gesamten Leistung gemäss Anhang 1 gegliedert werden.
 
 <sup>5</sup> Das BAV regelt die Anrechenbarkeit von Kosten und Erlösen in einer Richtlinie.
 
@@ -582,6 +582,97 @@ Die Umwandlung ist spätestens drei Monate zum Voraus beim BAV zu beantragen.
 
 <sup>2</sup> Das BAV regelt die Voraussetzungen und den Prozess der Finanzierung von Investitionen abgeltungsberechtigter Seilbahnunternehmen in einer Richtlinie.
 
+## 4. Abschnitt:[^15] Förderung des grenzüberschreitenden Personenfernverkehrs auf der Schiene
+
+###### Art. 58a Finanzielle Förderung
+
+Der Bund fördert den grenzüberschreitenden Personenfernverkehr auf der Schiene gestützt auf Artikel 37*a* des CO<sub>2</sub>-Gesetzes im Rahmen der bewilligten Kredite durch A‑Fonds-perdu-Beiträge an den Betrieb oder an Investitionen.
+
+###### Art. 58b Prioritäten bei der Förderung
+
+<sup>1</sup> Vorrangig gefördert werden neue Angebote ganzjährig betriebener Nachtzüge, die neben Sitzplatz- auch Schlaf- oder Liegewagen mitführen. Dabei wird berücksichtigt, wie mit den vorhandenen Mitteln die Anzahl der Personenkilometer im grenzüberschreitenden Personenfernverkehr maximiert werden kann.
+
+<sup>2</sup>
+
+Stehen zusätzliche Mittel zur Verfügung, so werden zudem gefördert:
+
+- a. neue Angebote saisonal verkehrender Nachtzüge;
+- b. neue grenzüberschreitende Nacht- und Tagesverbindungen ohne Schlaf- oder Liegewagen;
+- c. die Erhöhung der Kapazität oder Attraktivität bestehender grenzüberschreitender Angebote;
+- d. Investitionen, die überwiegend dem grenzüberschreitenden Personenfernverkehr auf der Schiene dienen.
+
+<sup>3</sup> Die Förderung der Vergünstigung der Fahrausweise ist ausgeschlossen.
+
+###### Art. 58c Voraussetzungen
+
+<sup>1</sup>
+
+Beiträge beantragen können Unternehmen, die:
+
+- a.
+  im grenzüberschreitenden Personenfernverkehr Personen befördern auf der Basis:
+  - 1. einer Konzession nach Artikel 6 PBG,
+  - 2. einer Bewilligung nach Artikel 8 PBG, oder
+  - 3. eines Staatsvertrages; und
+- b. zum Zeitpunkt der Einreichung des Fördergesuchs bereits über Erfahrung im Betrieb vergleichbarer Angebote verfügen.
+
+<sup>2</sup> Angebote, die an einem Grenzbahnhof in der Schweiz starten oder enden, werden nur gefördert, wenn sie im überwiegenden Interesse der Schweiz liegen.
+
+<sup>3</sup> Angebote, die ein wesentlich schlechteres Verhältnis zwischen den ungedeckten Kosten und den Personenkilometern aufweisen als andere Angebote, werden nicht gefördert.
+
+###### Art. 58d Angebotskonzepte
+
+<sup>1</sup> Das BAV macht administrative Vorgaben für die Einreichung von Angebotskonzepten und von Investitionskonzepten und veröffentlicht diese.
+
+<sup>2</sup> Die Unternehmen können dem BAV Konzepte für die zu fördernden Angebote und die Investitionen einreichen.
+
+<sup>3</sup> Nach einer Vorprüfung informiert das BAV die Unternehmen, ob ihre Konzepte den Vorgaben entsprechen oder angepasst werden müssen und ob andere Unternehmen Konzepte eingereicht haben.
+
+###### Art. 58e Gesuche
+
+<sup>1</sup> Die Unternehmen können dem BAV Gesuche für die Förderung ihrer Angebote einreichen.
+
+<sup>2</sup>
+
+Die Gesuche müssen die folgenden Angaben und Unterlagen enthalten:
+
+- a. Angaben zum gesuchstellenden Unternehmen;
+- b. das Angebotskonzept mit Marktanalyse, Linienführung, Haltepolitik, Tarifen, Kapazität, Mengengerüst und Fahrplan;
+- c. erwartete Kosten und Erlöse sowie beantragte Beiträge pro Jahr für mindestens drei Betriebsjahre;
+- d. erwartete Nachfrage, insbesondere die jährlichen Personenkilometer im grenzüberschreitenden Personenfernverkehr sowie Angaben zur erwarteten Verlagerung des Personenverkehrs von der Luft auf die Schiene;
+- e. zugesicherte Beiträge Dritter;
+- f. Zusicherung, dass das Angebot während mehrerer Jahre erbracht wird;
+- g. bei bestehenden Angeboten: Ausführungen über die Attraktivitätsverbesserung für die Reisenden.
+
+<sup>3</sup> Das BAV kann von den Unternehmen weitere Angaben verlangen, die für die Behandlung der Gesuche erforderlich sind.
+
+###### Art. 58f Bewertung der Gesuche
+
+Das BAV bewertet und priorisiert die Gesuche aufgrund der erwarteten ungedeckten Kosten und Personenkilometer im grenzüberschreitenden Personenfernverkehr.
+
+###### Art. 58g Bemessung der Beiträge
+
+<sup>1</sup> Beiträge werden maximal in der Höhe der geplanten ungedeckten Kosten des Angebots bestehend aus den in- und ausländischen Linienabschnitten gewährt.
+
+<sup>2</sup> Bei der Festlegung der Höhe der Beiträge werden keine Gewinnzuschläge berücksichtigt.
+
+<sup>3</sup> Die Höhe der Beiträge für die Jahre 2028–2030 wird aufgrund der Ergebnisse der Vorjahre überprüft.
+
+###### Art. 58h Verfügung
+
+<sup>1</sup> Das BAV erlässt eine Verfügung zum Gesuch für die Förderung von Angeboten.
+
+<sup>2</sup>
+
+Es legt darin insbesondere fest:
+
+- a. die Höhe der jährlichen Beiträge;
+- b. das geförderte Angebot;
+- c. die einzuhaltenden Bedingungen;
+- d. die Modalitäten der Berichterstattung;
+- e. die Modalitäten der Auszahlung der Beiträge;
+- f. die Gründe für die Ablehnung des Gesuchs.
+
 # 5. Kapitel: Rechnungslegung
 
 ## 1. Abschnitt: Grundsätze
@@ -661,7 +752,7 @@ Die Umwandlung ist spätestens drei Monate zum Voraus beim BAV zu beantragen.
 Unternehmen mit Abgeltungen oder Finanzhilfen von Bund und Kantonen müssen dem BAV und den betreffenden Kantonen innert dreissig Tagen nach der Generalversammlung die von dieser genehmigte Jahresrechnung mit den folgenden Unterlagen zur subventionsrechtlichen Prüfung einreichen:
 
 - a. Erklärung der Einhaltung der subventionsrechtlichen Grundsätze;
-- b. Geschäftsbericht nach Artikel 958 Absatz 2 OR[^13]; im Anhang sind alle für den Betrieb der Linien und Strecken abgeschlossenen Sach- und Haftpflichtversicherungen mit deren Deckungssummen auszuweisen; der Anhang des Geschäftsberichts einer Infrastrukturbetreiberin enthält zudem die Investitionsrechnung für die Sparte Infrastruktur;
+- b. Geschäftsbericht nach Artikel 958 Absatz 2 OR[^16]; im Anhang sind alle für den Betrieb der Linien und Strecken abgeschlossenen Sach- und Haftpflichtversicherungen mit deren Deckungssummen auszuweisen; der Anhang des Geschäftsberichts einer Infrastrukturbetreiberin enthält zudem die Investitionsrechnung für die Sparte Infrastruktur;
 - c. Linienerfolgsrechnung, gegliedert nach Sparten sowie den Summen der einzelnen Erlöse, Kosten und Abgeltungen pro Sparte und über alle Sparten;
 - d. Abgrenzungen zur Finanzbuchhaltung pro Sparte;
 - e. Indikatoren für die Berechnung der Kennzahlen;
@@ -829,28 +920,31 @@ I
 
 Die folgenden Erlasse werden aufgehoben:
 
-- 1. Verordnung vom 11. November 2009[^14] über die Abgeltung des regionalen Personenverkehrs;
-- 2. Verordnung des UVEK vom 18. Januar 2011[^15] über das Rechnungswesen der konzessionierten Unternehmen.
+- 1. Verordnung vom 11. November 2009[^17] über die Abgeltung des regionalen Personenverkehrs;
+- 2. Verordnung des UVEK vom 18. Januar 2011[^18] über das Rechnungswesen der konzessionierten Unternehmen.
 
 II
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-…[^16]
+…[^19]
 
 [^1]: SR 745.1
 [^2]: SR 742.101
 [^3]: SR 743.01
-[^4]: SR 745.11
-[^5]: SR 745.11
-[^6]: SR 172.056.1
+[^4]: SR 641.71
+[^5]: Fassung gemäss Anhang Ziff. 3 der V vom 2. April 2025, in Kraft seit 1. Mai 2025 (AS 2025 248).
+[^6]: SR 745.11
 [^7]: SR 745.11
-[^8]: www.simap.ch
-[^9]: SR 220
-[^10]: SR 745.11
-[^11]: SR 151.3
+[^8]: SR 172.056.1
+[^9]: SR 745.11
+[^10]: www.simap.ch
+[^11]: SR 220
 [^12]: SR 745.11
-[^13]: SR 220
-[^14]: [AS 2009 6061; 2013 1701; 2015 4165; 2019 3581; 2023 514]
-[^15]: [AS 2011 351; 2016 597; 2020 1653]
-[^16]: Die Änderungen können unter AS 2024 609 konsultiert werden.
+[^13]: SR 151.3
+[^14]: SR 745.11
+[^15]: Eingefügt durch Anhang Ziff. 3 der V vom 2. April 2025, in Kraft seit 1. Mai 2025 (AS 2025 248).
+[^16]: SR 220
+[^17]: [AS 2009 6061; 2013 1701; 2015 4165; 2019 3581; 2023 514]
+[^18]: [AS 2011 351; 2016 597; 2020 1653]
+[^19]: Die Änderungen können unter AS 2024 609 konsultiert werden.
