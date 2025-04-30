@@ -4,8 +4,8 @@ sr: "784.101.113"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/480_480_480"
 title: "Verordnung des BAKOM vom 9. Dezember 1997 über Fernmeldedienste und Adressierungselemente"
 lang: "de"
-version: "2025-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/480_480_480/20250401/de/xml/fedlex-data-admin-ch-eli-cc-1998-480_480_480-20250401-de-xml-2.xml"
+version: "2025-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/480_480_480/20250501/de/xml/fedlex-data-admin-ch-eli-cc-1998-480_480_480-20250501-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung des BAKOM <br>über Fernmeldedienste und Adressierungselemente<sup>[^1]</sup>
 
-vom 9. Dezember 1997 (Stand am 1. April 2025)
+vom 9. Dezember 1997 (Stand am 1. Mai 2025)
 
 Das Bundesamt für Kommunikation (BAKOM),
 
@@ -41,7 +41,7 @@ Anhang 1
 
 - 1. Technische und administrative Vorschriften betreffend die Verwaltung und Bereitstellung von Verzeichnisdaten der Anbieterinnen des öffentlichen Telefondienstes (Ausgabe 7)
 - 2. Technische und administrative Vorschriften betreffend die Dienstqualität der Grundversorgung (Ausgabe 10)
-- 3. Technische und administrative Vorschriften betreffend die Leitweglenkung und die Standortidentifikation der Notrufe (Ausgabe 18)
+- 3. Technische und administrative Vorschriften betreffend die Leitweglenkung und die Standortidentifikation der Notrufe (Ausgabe 19)
 - 4. Technische und administrative Vorschriften betreffend Schnittstellen von Fernmeldenetzen und -diensten (Ausgabe 7)
 - 5. …
 - 6. Technische und administrative Vorschriften betreffend die Eigenschaften von Schnittstellen der Grundversorgung (Ausgabe 8)
@@ -73,7 +73,7 @@ Anhang 2
 - 12. Technische und administrative Vorschriften betreffend die Kurznummern der Auskunftsdienste über die Verzeichnisse (Ausgabe 9)
 - 13. Technische und administrative Vorschriften betreffend die Zuteilung und Verwaltung der Domain-Namen der zweiten Ebene, die der Internet-Domain «.ch» untergeordnet sind (Ausgabe 8)
 - 14. Technische und administrative Vorschriften betreffend die Zuteilung und Verwaltung der Domain-Namen der zweiten Ebene, die der Internet-Domain «.swiss» untergeordnet sind (Ausgabe 3)
-- 15. Technische und administrative Vorschriften betreffend Verwendung von Adressierungselementen ohne formelle Zuteilung (Ausgabe 6)
+- 15. Technische und administrative Vorschriften betreffend Verwendung von Adressierungselementen ohne formelle Zuteilung (Ausgabe 7)
 
 [^1]: Fassung gemäss Ziff. I der V des BAKOM vom 25. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4631).
 [^2]: SR 784.10
