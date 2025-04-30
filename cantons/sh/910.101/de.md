@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "910.101"
 title: "Landwirtschaftsverordnung"
 lang: "de"
-version: "2021-01-01"
-source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/910.101/versions/1654/show_as_json"
+version: "2025-05-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/910.101/versions/1985/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14726"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Landwirtschaftsverordnung
 
-Vom 12.12.2000 (Stand 01.01.2021)
+Vom 12.12.2000 (Stand 01.05.2025)
 
 Der Regierungsrat des Kantons Schaffhausen,
 
@@ -99,7 +99,12 @@ beschliesst:
 
 ###### § 10 \* Gemeindebeitrag an Bodenverbesserungen gemäss Art. 16 LwG
 
-<sup>1</sup> Der Gemeindeanteil am gemeinsamen Beitrag von Kanton und Gemeinde nach Art. 13 LwG beträgt 25 Prozent des Kantonsbeitrages.
+<sup>1</sup> Der Gemeindeanteil am gemeinsamen Beitrag von Kanton und Gemeinde nach Art. 13 LwG beträgt: \*
+
+- a) \* 5% -10% des Kantonsbeitrages bei überwiegend kantonalem Interesse gegenüber dem kommunalen Interesse
+- b) \* 10% - 20% des Kantonsbeitrages bei vergleichbarem kantonalem und kommunalem Interesse
+- c) \* 20% - 30% des Kantonsbeitrages bei überwiegend kommunalem Interesse gegenüber dem kantonalen Interesse
+- d) \* 30% - 40% des Kantonsbeitrages bei ausschliesslich kommunalem Interesse
 
 ### 1.1.2 Verfahren bei Güterzusammenlegungen
 
@@ -667,6 +672,11 @@ Abl. 2000, S. 1889
 | 23.09.2014 | 01.10.2014 | § 55g | eingefügt | Abl. 2014, S. 1405 |
 | 23.09.2014 | 01.10.2014 | § 81 Abs. 1, j) | eingefügt | Abl. 2014, S. 1405 |
 | 15.12.2020 | 01.01.2021 | § 5 Abs. 4 | geändert | Abl. 2020, S. 2254 |
+| 29.04.2025 | 01.05.2025 | § 10 Abs. 1 | geändert | 2025-04 |
+| 29.04.2025 | 01.05.2025 | § 10 Abs. 1, a) | eingefügt | 2025-04 |
+| 29.04.2025 | 01.05.2025 | § 10 Abs. 1, b) | eingefügt | 2025-04 |
+| 29.04.2025 | 01.05.2025 | § 10 Abs. 1, c) | eingefügt | 2025-04 |
+| 29.04.2025 | 01.05.2025 | § 10 Abs. 1, d) | eingefügt | 2025-04 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -679,6 +689,11 @@ Abl. 2000, S. 1889
 | § 9 | 06.04.2004 | 01.01.2004 | Titel geändert | Abl. 2004, S. 491 |
 | § 9 Abs. 2 | 23.09.2014 | 01.10.2014 | geändert | Abl. 2014, S. 1405 |
 | § 10 | 06.04.2004 | 01.01.2004 | totalrevidiert | Abl. 2004, S. 491 |
+| § 10 Abs. 1 | 29.04.2025 | 01.05.2025 | geändert | 2025-04 |
+| § 10 Abs. 1, a) | 29.04.2025 | 01.05.2025 | eingefügt | 2025-04 |
+| § 10 Abs. 1, b) | 29.04.2025 | 01.05.2025 | eingefügt | 2025-04 |
+| § 10 Abs. 1, c) | 29.04.2025 | 01.05.2025 | eingefügt | 2025-04 |
+| § 10 Abs. 1, d) | 29.04.2025 | 01.05.2025 | eingefügt | 2025-04 |
 | § 13 Abs. 3 | 23.09.2014 | 01.10.2014 | aufgehoben | Abl. 2014, S. 1405 |
 | § 35 Abs. 1 | 23.09.2014 | 01.10.2014 | geändert | Abl. 2014, S. 1405 |
 | § 39 Abs. 4 | 23.09.2014 | 01.10.2014 | aufgehoben | Abl. 2014, S. 1405 |
