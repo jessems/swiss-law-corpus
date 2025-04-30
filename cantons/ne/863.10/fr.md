@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "863.10"
 title: "Loi sur la préservation et l’assurance des bâtiments"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/225934/fr"
+version: "2025-05-01"
+source: "https://www.lexfind.ch/tolv/252073/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11342"
 format: "pdf"
 ---
@@ -18,11 +18,11 @@ Loi
 sur la préservation et l’assurance des bâtiments (LAB)
 
 État au
-1er janvier 2017
+1er mai 2025
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
-vu les articles 5, alinéa 1, lettres b et j, et 55 de la Constitution de la
-République et Canton de Neuchâtel (Cst. NE), du 24 septembre 20001) ;
+vu les articles 5, alinéa 1, lettres b et j, et 55 de la Constitution de la République
+et Canton de Neuchâtel (Cst. NE), du 24 septembre 20001) ;
 vu le préavis de la Chambre d'assurance immobilière ;
 sur la proposition du Conseil d'État, du 23 mai 2016,
 décrète :
@@ -33,22 +33,21 @@ CHAPITRE PREMIER
 But, institution et missions
 But
 
-Article premier La présente loi a pour but de préserver le patrimoine
-construit du canton au moyen de l'assurance obligatoire des bâtiments, fondée
-sur le principe de la mutualité, tout en contribuant à la protection de ses
-habitant-e-s.
+Article premier La présente loi a pour but de préserver le patrimoine construit
+du canton au moyen de l'assurance obligatoire des bâtiments, fondée sur le
+principe de la mutualité, tout en contribuant à la protection de ses habitant-e-s.
 
 Établissement :
 1. Statut et siège
 
-Art. 2 1Pour atteindre ce but, la présente loi institue un établissement
-cantonal de prévention et d'assurance des dommages dus à l’incendie et aux
-éléments naturels dénommé Établissement cantonal d'assurance et de
-prévention (ECAP), (ci-après : l'établissement).
+Art. 2 1Pour atteindre ce but, la présente loi institue un établissement cantonal
+de prévention et d'assurance des dommages dus à l’incendie et aux éléments
+naturels dénommé Établissement cantonal d'assurance et de prévention
+(ECAP), (ci-après : l'établissement).
 2
 
-Cet établissement autonome de droit public, doté de la personnalité juridique
-et financièrement indépendant, est placé sous la haute surveillance du Conseil
+Cet établissement autonome de droit public, doté de la personnalité juridique et
+financièrement indépendant, est placé sous la haute surveillance du Conseil
 d'État.
 3
 
@@ -63,35 +62,33 @@ Art. 3
 L'établissement a pour missions essentielles de :
 
 a) gérer l'assurance des bâtiments ;
-b) promouvoir les mesures visant à réduire et prévenir les risques dus au feu
-et aux éléments naturels ;
-c) participer à l'organisation, au financement et au contrôle de la défense
-contre l'incendie du canton et exécuter à cet effet les missions qui lui sont
-confiées par la législation cantonale et le Conseil d'État ;
+b) promouvoir les mesures visant à réduire et prévenir les risques dus au feu et
+aux éléments naturels ;
+c) participer à l'organisation, au financement et au contrôle de la défense contre
+l'incendie du canton et exécuter à cet effet les missions qui lui sont confiées
+par la législation cantonale et le Conseil d'État ;
 d) former les sapeuses-pompières et les sapeurs-pompiers volontaires.
 2
 
 Pour accomplir ses tâches, l'établissement peut participer à des pools de
 réassurance ou de couverture de risques, ainsi qu'à d'autres organisations.
+
 FO 2016 No 37
 1) RSN 101
 
 1
 
 863.10
-Procédure et voies Art. 4
+Procédure et voies Art. 4 1Les dispositions de la loi sur la procédure et la juridiction administratives
 de recours
+(LPJA), du 27 juin 19792), sont applicables aux décisions prises en application
 
-1
-
-Les dispositions de la loi sur la procédure et la juridiction
-administratives (LPJA), du 27 juin 19792), sont applicables aux décisions prises
-en application de la présente loi.
+de la présente loi.
 2
 
 Un recours contre les décisions de l'établissement peut être formé dans les 30
-jours auprès de la Chambre d'assurance immobilière, puis contre la décision
-de cette dernière auprès du Tribunal cantonal.
+jours auprès de la Chambre d'assurance immobilière, puis contre la décision de
+cette dernière auprès du Tribunal cantonal.
 3
 
 La Chambre perçoit du recourant une avance de frais équivalente aux frais de
@@ -102,8 +99,8 @@ Organisation
 Organisation :
 1. Principe
 
-Art. 5 La haute surveillance, la direction stratégique, la direction
-opérationnelle ainsi que le contrôle, sont assumés respectivement par :
+Art. 5 La haute surveillance, la direction stratégique, la direction opérationnelle
+ainsi que le contrôle, sont assumés respectivement par :
 a) le Conseil d'État ;
 b) la Chambre d'assurance immobilière (désignée ci-après : la Chambre) ;
 c) la direction ;
@@ -112,7 +109,7 @@ d) l'organe de révision.
 2. Le Conseil
 d'État
 
-Art. 6 1Le Conseil d'État exerce la haute surveillance de l'établissement ; il
+Art. 63) 1Le Conseil d'État exerce la haute surveillance de l'établissement ; il
 reçoit chaque année, pour information, les comptes et le rapport de gestion qui
 est publié.
 Il sanctionne les règlements nécessaires à l’exécution de la présente loi.
@@ -121,40 +118,49 @@ Il sanctionne les règlements nécessaires à l’exécution de la présente loi
 3
 
 Il désigne parmi ses membres son représentant ou sa représentante à la
-Chambre et nomme, au début de chaque législature, les six autres membres
-en les choisissant parmi les propriétaires de bâtiments du canton, en principe
-au moins un par région de défense et de secours ; il désigne le ou la présidente.
+Chambre et nomme, au début de chaque législature, les six autres membres en
+les choisissant parmi les propriétaires de bâtiments du canton, en principe au
+moins un par région de défense et de secours ; il désigne le ou la président-e.
+La composition de la Chambre est représentative de la population, notamment
+quant à l’âge et au genre.
+À l’exception du représentant ou de la représentante du Conseil d’État, la durée
+totale des mandats est limitée à douze années consécutives.
+4
+
 3. La Chambre
 
 Art. 7 1La Chambre a les attributions suivantes :
-a) elle établit les règlements nécessaires à l'exécution de la présente loi en
-vue de leur sanction par le Conseil d'État ;
+a) elle établit les règlements nécessaires à l'exécution de la présente loi en vue
+de leur sanction par le Conseil d'État ;
 b) elle arrête le taux des primes et de la contribution aux frais de prévention et
-de défense contre les dommages, le montant des franchises pour les
-sinistres incendie et éléments naturels, ainsi que la participation éventuelle
-des assurés aux résultats ;
+de défense contre les dommages, le montant des franchises pour les sinistres
+incendie et éléments naturels, ainsi que la participation éventuelle des
+assurés aux résultats ;
 c) elle se prononce sur la gestion, le budget et les comptes ;
 d) elle détermine la politique de placement des réserves ;
 e) elle approuve les contrats de réassurance et les conventions similaires ;
 f) elle statue sur les recours formés contre les décisions de l'établissement ;
-g) elle engage le directeur ou la directrice, et sur sa proposition, les membres
-de la direction ;
-h) elle définit les compétences de la direction et du personnel en matière de
-signature ;
+
 2)
+3)
 
 2
 
 RSN 152.130
+Teneur selon L du 18 février 2025 (FO 2025 N°10) avec effet au 1er mai 2025
 
 863.10
+g) elle engage le directeur ou la directrice, et sur sa proposition, les membres
+de la direction ;
+h) elle définit les compétences de la direction et du personnel en matière de
+signature ;
 i) elle désigne l'organe de révision ;
 j) elle désigne ses représentant-e-s au sein des organisations dont
 l'établissement est membre ;
 k) elle approuve les règlements de subventions ;
 l) elle désigne les expert-e-s externes chargé-e-s des estimations ;
-m) elle désigne les membres du comité de placement présidé par le directeur
-ou la directrice.
+m) elle désigne les membres du comité de placement présidé par le directeur ou
+la directrice.
 2
 
 La Chambre est convoquée chaque fois que cela est nécessaire dans l'intérêt
@@ -194,8 +200,8 @@ Il vérifie l'existence du système de contrôle interne.
 
 3
 
-Il établit un rapport à l'attention de la Chambre et formule une
-recommandation quant à l'approbation des comptes.
+Il établit un rapport à l'attention de la Chambre et formule une recommandation
+quant à l'approbation des comptes.
 Statut du
 personnel
 
@@ -210,6 +216,9 @@ a) procèdent à l'estimation de la valeur d'assurance des bâtiments ;
 b) participent à l'estimation des dommages ;
 c) contribuent au contrôle des mesures de prévention.
 
+3
+
+863.10
 TITRE II
 Assurance
 CHAPITRE PREMIER
@@ -217,18 +226,15 @@ CHAPITRE PREMIER
 Assurance
 obligatoire
 
-Art. 12 Tous les bâtiments situés dans le canton sont obligatoirement
-assurés auprès de l'établissement pour les risques qu'il assure, à l'exception :
-
-3
-
-863.10
-a) des bâtiments dont la valeur d'assurance est inférieure au minimum fixé
-dans le règlement d'exécution et qui ne peuvent pas être assurés avec le
-bâtiment principal ;
+Art. 12 Tous les bâtiments situés dans le canton sont obligatoirement assurés
+auprès de l'établissement pour les risques qu'il assure, à l'exception :
+a) des bâtiments dont la valeur d'assurance est inférieure au minimum fixé dans
+le règlement d'exécution et qui ne peuvent pas être assurés avec le bâtiment
+principal ;
 b) des bâtiments construits pour un usage passager ;
 c) des constructions mobiles ou posées sur le sol sans fondement ;
 d) des bâtiments propriété de la Confédération.
+
 Assurance
 facultative
 
@@ -244,9 +250,8 @@ a) la valeur du sol ;
 b) la valeur des ouvrages spéciaux de consolidation au-dessous du sol qui ne
 peuvent en aucune manière être endommagés par le feu, les éléments
 naturels ou par les interventions d'extinction ;
-c) les travaux faits pour la construction, pour la transformation ou pour
-l'entretien d'un bâtiment qui ne sont pas représentés d'une manière
-tangible ;
+c) les travaux faits pour la construction, pour la transformation ou pour l'entretien
+d'un bâtiment qui ne sont pas représentés d'une manière tangible ;
 d) les droits qui sont attachés au bâtiment ;
 e) les avantages résultant de la situation du bâtiment.
 
@@ -283,6 +288,9 @@ d'annoncer la fin de ceux-ci.
 
 Les articles 53, alinéa 2 et 83, alinéa 1, lettre h, sont réservés.
 
+4
+
+863.10
 Début de
 l'assurance
 
@@ -293,10 +301,6 @@ d'assurance, dûment complété, est parvenu à l'établissement.
 Toute demande d'assurance relative à une construction ou à une
 transformation illicite restera sans effet; aucune indemnité n’est due en cas de
 sinistre.
-
-4
-
-863.10
 Suspension de
 l'assurance :
 1. Principe
@@ -331,9 +335,9 @@ propriétaires ne prouvent que le dommage n'est pas dû aux défectuosités qui
 ont motivé la suspension; l'alinéa 3 est réservé.
 2
 
-En cas de suspension partielle, la prime entière est due; en cas de
-suspension totale, elle est due tant que les droits des créanciers hypothécaires
-sont sauvegardés.
+En cas de suspension partielle, la prime entière est due; en cas de suspension
+totale, elle est due tant que les droits des créanciers hypothécaires sont
+sauvegardés.
 3
 
 En cas de suspension, partielle ou totale, les droits des créanciers
@@ -367,22 +371,21 @@ couverts
 Art. 21 Les bâtiments sont assurés contre les dommages causés par :
 a) l’incendie ;
 b) les fumées soudaines et accidentelles ;
-c) la foudre, qu'il y ait eu ou non inflammation ;
-d) les explosions ;
-e) les chutes d'aéronefs ou de leur fret, dans la mesure où aucun tiers n'est
-tenu ou à même de les réparer.
-
 5
 
 863.10
+c) la foudre, qu'il y ait eu ou non inflammation ;
+d) les explosions ;
+e) les chutes d'aéronefs ou de leur fret, dans la mesure où aucun tiers n'est tenu
+ou à même de les réparer.
+
 Risques incendie
 non couverts
 
 Art. 22 Ne sont pas couverts les dommages dus à d’autres causes que celles
 expressément mentionnées à l'article 21, notamment :
 a) les dommages dus à l'usure ou à l'utilisation normale des installations d’un
-bâtiment, ainsi que ceux dus aux effets normaux des activités
-d’exploitation ;
+bâtiment, ainsi que ceux dus aux effets normaux des activités d’exploitation ;
 b) les dommages de roussissement dus à l’effet de la chaleur sans ignition ;
 c) les dommages causés à des appareils ou installations électriques sous
 tension et dus à un incident extraordinaire tel qu'un court-circuit ou une
@@ -409,10 +412,10 @@ couverts
 Art. 24 Ne sont pas des dommages dus aux éléments naturels et ne sont pas
 couverts les risques qui ne sont pas expressément mentionnés à l'article 23
 notamment :
-a) les dommages qui ne sont pas dus à une action d'une violence
-extraordinaire ou qui résultent d'une action continue, tels que, par exemple,
-la pression du terrain, l'affaissement, l'érosion, les effets du gel, de
-l'humidité ou de la sécheresse ;
+a) les dommages qui ne sont pas dus à une action d'une violence extraordinaire
+ou qui résultent d'une action continue, tels que, par exemple, la pression du
+terrain, l'affaissement, l'érosion, les effets du gel, de l'humidité ou de la
+sécheresse ;
 b) les dommages prévisibles qui auraient pu être évités par des mesures
 appropriées, tels que ceux dus, par exemple, à la nature défavorable du
 terrain ou de l’emplacement ;
@@ -426,29 +429,30 @@ fluctuations de la nappe phréatique ;
 f) les dommages dus à la rupture ou aux reflux de canalisations ;
 g) les dommages dus à des travaux exécutés sur le fonds du bâtiment assuré
 ou à proximité, tels que terrassements ou fouilles ;
-h) les dommages dus à une construction ou un entretien défectueux
-d’ouvrages sis sur le fonds du bâtiment ou à proximité ;
-i) les dommages causés par des animaux (en particulier des insectes),
-végétaux ou champignons; l'article 26, lettre c, est réservé.
 
 6
 
 863.10
+h) les dommages dus à une construction ou un entretien défectueux d’ouvrages
+sis sur le fonds du bâtiment ou à proximité ;
+i) les dommages causés par des animaux (en particulier des insectes),
+végétaux ou champignons; l'article 26, lettre c, est réservé.
+
 Risques exclus
 
-Art. 25 Sont exclus de l'assurance les dommages, qui résultent directement
-ou indirectement d'un tremblement de terre, d'une éruption volcanique, de la
-chute de météorites, de l'eau des lacs artificiels et des installations
-hydrauliques, de modifications de la structure nucléaire, d'événements de
-guerre, y compris d'infractions à la neutralité, de troubles intérieurs, de
-mesures prises par l'armée, la police ou la protection civile, de bangs
-supersoniques et de contaminations dues à des objets non assurés.
+Art. 25 Sont exclus de l'assurance les dommages, qui résultent directement ou
+indirectement d'un tremblement de terre, d'une éruption volcanique, de la chute
+de météorites, de l'eau des lacs artificiels et des installations hydrauliques, de
+modifications de la structure nucléaire, d'événements de guerre, y compris
+d'infractions à la neutralité, de troubles intérieurs, de mesures prises par l'armée,
+la police ou la protection civile, de bangs supersoniques et de contaminations
+dues à des objets non assurés.
 
 Étendue
 
 Art. 26 Les dispositions d’exécution précisent :
-a) l’étendue des risques incendie et éléments naturels, couverts et non
-couverts ;
+a) l’étendue des risques incendie et éléments naturels, couverts et non couverts
+;
 b) l’étendue des risques exclus ;
 c) les risques dont la couverture d'assurance peut éventuellement être limitée
 ou, au contraire, étendue par convention spéciale.
@@ -457,14 +461,14 @@ CHAPITRE 3
 Valeurs d'assurance
 Valeur à neuf
 
-Art. 27 1En principe, les bâtiments sont assurés à la valeur à neuf. Cette
-valeur doit permettre de couvrir les dépenses qu'exigerait la reconstruction, en
-exécution contemporaine, d'un bâtiment de même affectation, de même
-volume, de structure et de qualité similaires et élevé au même emplacement.
+Art. 27 1En principe, les bâtiments sont assurés à la valeur à neuf. Cette valeur
+doit permettre de couvrir les dépenses qu'exigerait la reconstruction, en
+exécution contemporaine, d'un bâtiment de même affectation, de même volume,
+de structure et de qualité similaires et élevé au même emplacement.
 2
 
-La valeur à neuf s'établit sur la base des prix de construction pratiqués dans
-la région.
+La valeur à neuf s'établit sur la base des prix de construction pratiqués dans la
+région.
 3
 
 Elle est estimée systématiquement pour tous les bâtiments.
@@ -482,8 +486,8 @@ Valeur convenue
 
 Art. 29 1Lorsque les circonstances le justifient, l'établissement et l'assuré-e
 peuvent convenir d'une valeur d'assurance inférieure à la valeur à neuf,
-notamment s'il apparaît probable que le bâtiment ne sera pas rétabli tel qu'il
-était avant le sinistre.
+notamment s'il apparaît probable que le bâtiment ne sera pas rétabli tel qu'il était
+avant le sinistre.
 2
 
 La valeur convenue peut être supérieure à la valeur à neuf, notamment
@@ -491,8 +495,12 @@ lorsqu'elle comprend les frais supplémentaires occasionnés par des travaux de
 restauration à l'ancienne.
 3
 
-En cas de réduction de la valeur initiale d'assurance, l'établissement en
-informe, par écrit, les créanciers hypothécaires connus.
+En cas de réduction de la valeur initiale d'assurance, l'établissement en informe,
+par écrit, les créanciers hypothécaires connus.
+
+7
+
+863.10
 Valeur de
 démolition
 
@@ -500,13 +508,8 @@ Art. 30 1Les bâtiments voués à la démolition ou qui ne sont plus utilisés p
 cause de délabrement sont assurés à la valeur de démolition.
 2
 
-Cette valeur s'établit sur la base du volume du bâtiment et prend en compte
-les frais de démolition, les frais d'enlèvement, de tri et d'élimination des
-matériaux.
-
-7
-
-863.10
+Cette valeur s'établit sur la base du volume du bâtiment et prend en compte les
+frais de démolition, les frais d'enlèvement, de tri et d'élimination des matériaux.
 Valeur provisoire
 
 Art. 31 1Pour les immeubles en construction, la valeur d'assurance provisoire
@@ -522,8 +525,8 @@ Estimation :
 1. d'office
 
 Art. 32 1L'estimation définitive de la valeur d'assurance des nouveaux
-bâtiments et de ceux qui ont subi des transformations importantes se fait dès
-la fin des travaux.
+bâtiments et de ceux qui ont subi des transformations importantes se fait dès la
+fin des travaux.
 2
 
 La vérification périodique des estimations est effectuée systématiquement en
@@ -537,8 +540,8 @@ des
 propriétaires
 
 Art. 33 Les propriétaires peuvent, en tout temps, demander à l'établissement
-de procéder à une nouvelle estimation si des raisons susceptibles de modifier
-la valeur d'assurance sont invoquées; les articles 16 et 39 demeurent réservés.
+de procéder à une nouvelle estimation si des raisons susceptibles de modifier la
+valeur d'assurance sont invoquées; les articles 16 et 39 demeurent réservés.
 
 Obligations des
 propriétaires
@@ -555,8 +558,8 @@ Procédure
 d'estimation
 
 Art. 35 1L'estimation du bâtiment est effectuée par la ou les personnes
-chargées par l'établissement de l'expertise, en présence des propriétaires ou
-de leur représentant-e.
+chargées par l'établissement de l'expertise, en présence des propriétaires ou de
+leur représentant-e.
 2
 
 L'estimation est effectuée et réputée valable malgré l'absence des
@@ -577,14 +580,14 @@ d'assurance sont notifiés, par écrit aux propriétaires.
 
 Sauf exception, l'estimation entre en force à la date à laquelle elle a été
 effectuée.
-3
-
-La police d'assurance, accompagnée de ses éventuelles annexes, constitue
-le justificatif du contrat liant les deux parties.
-
 8
 
 863.10
+3
+
+La police d'assurance, accompagnée de ses éventuelles annexes, constitue le
+justificatif du contrat liant les deux parties.
+
 Réclamation
 
 Art. 38 1Les propriétaires peuvent former auprès de l'établissement une
@@ -616,8 +619,8 @@ Indexation
 périodique
 
 Art. 40 Lorsque l'indice des prix à la construction est modifié de manière
-significative, l'établissement adapte, en principe, toutes les valeurs assurées
-au nouvel indice, sans nouvelle estimation.
+significative, l'établissement adapte, en principe, toutes les valeurs assurées au
+nouvel indice, sans nouvelle estimation.
 
 Frais d'estimation
 
@@ -630,8 +633,8 @@ Les estimations sont effectuées sans frais.
 2
 
 Toutefois, l'établissement peut mettre tout ou partie des frais d'estimation à la
-charge de l'assuré-e si l'estimation a été sollicitée sans raisons pertinentes
-(art. 33).
+charge de l'assuré-e si l'estimation a été sollicitée sans raisons pertinentes (art.
+33).
 Interdiction de
 communiquer les
 valeurs
@@ -648,31 +651,33 @@ CHAPITRE 5
 Primes d'assurance
 Principes
 
-Art. 43 1Les primes, ainsi que la contribution pour les frais de prévention et
-de défense contre les dommages, doivent être fixées de manière à ce que
-l’ensemble des recettes couvrent les indemnités, les charges liées à
-l'assurance, la constitution des fonds de réserve et des fonds d’indemnisation,
-ainsi qu’une participation équitable à la prévention et à la lutte contre les
-dommages assurés par l’établissement.
+Art. 43 1Les primes, ainsi que la contribution pour les frais de prévention et de
+défense contre les dommages, doivent être fixées de manière à ce que
+l’ensemble des recettes couvrent les indemnités, les charges liées à l'assurance,
+la constitution des fonds de réserve et des fonds d’indemnisation, ainsi qu’une
+participation équitable à la prévention et à la lutte contre les dommages assurés
+par l’établissement.
 2
 
 Les primes, ainsi que la contribution pour les frais de prévention et de défense
-contre les dommages, sont facturés annuellement; la facturation peut faire
-l'objet d'un montant minimal.
+contre les dommages, sont facturés annuellement; la facturation peut faire l'objet
+d'un montant minimal.
 3
 
 Les primes et la contribution aux frais de prévention et de défense contre les
 dommages sont calculées prorata temporis.
-Prime de base
 
-Art. 44 La prime de base, dont le taux est identique pour toutes les classes
-de risque, permet de couvrir :
-a) les charges de fonctionnement relatives à l'assurance ;
 9
 
 863.10
+Prime de base
+
+Art. 44 La prime de base, dont le taux est identique pour toutes les classes de
+risque, permet de couvrir :
+a) les charges de fonctionnement relatives à l'assurance ;
 b) solidairement, une part des risques incendie et éléments naturels ;
 c) la dotation adéquate des réserves.
+
 Prime de risque :
 1. Principe
 
@@ -697,8 +702,8 @@ dommages
 
 Art. 47 1Il est perçu une contribution permettant de couvrir les charges
 financées par l'établissement relatives à la prévention des dommages assurés
-et à la défense contre ceux-ci, dont le taux est identique pour toutes les
-classes de risque.
+et à la défense contre ceux-ci, dont le taux est identique pour toutes les classes
+de risque.
 2
 
 Le taux de la contribution ne peut excéder le taux moyen pondéré de la prime
@@ -708,28 +713,28 @@ construction ou en
 transformation
 importante
 
-Art. 48 1Pour les bâtiments en construction ou les transformations
-importantes, les primes et la contribution sont calculées sur la base de la
-valeur d'assurance provisoire (art. 31).
+Art. 48 1Pour les bâtiments en construction ou les transformations importantes,
+les primes et la contribution sont calculées sur la base de la valeur d'assurance
+provisoire (art. 31).
 2
 
 Les primes et la contribution sont dues à partir du début des travaux, dont la
 date est dûment établie par les propriétaires; à défaut, c'est la date de
-l'autorisation de construire ou de transformer qui fait foi; l'article 53, alinéa 2,
-est réservé.
+l'autorisation de construire ou de transformer qui fait foi; l'article 53, alinéa 2, est
+réservé.
 Débiteur de la
 prime
 
-Art. 49 1Les primes et la contribution sont dues par celui qui est propriétaire
-au moment de la facturation.
+Art. 49 1Les primes et la contribution sont dues par celui qui est propriétaire au
+moment de la facturation.
 2
 
 Lorsque le bâtiment est propriété de plusieurs personnes, elles répondent
 solidairement du paiement des primes et de la contribution.
 3
 
-En cas de propriété par étage, la communauté des copropriétaires est
-débitrice des primes et de la contribution.
+En cas de propriété par étage, la communauté des copropriétaires est débitrice
+des primes et de la contribution.
 4
 
 L'acquéreur d'un bâtiment est tenu solidairement avec le vendeur du paiement
@@ -746,18 +751,18 @@ Art. 51 Les primes et contributions impayées, ainsi que les intérêts et les f
 y relatifs, peuvent être compensés, le cas échéant, avec le montant des
 indemnités dues.
 
+10
+
+863.10
 Garanties
 
 Art. 52 Les primes et contributions des deux années écoulées lors de la
 réquisition de vente ou l'ouverture de la faillite ainsi que les primes et la
 contribution courantes dues à l'établissement par les propriétaires peuvent être
 garanties par une hypothèque légale inscrite au registre foncier, au sens des
+articles 836 du code civil suisse et 99 de la loi concernant l'introduction du code
+civil suisse (LI-CC), du 22 mars 19104).
 
-10
-
-863.10
-articles 836 du code civil suisse et 99 de la loi concernant l'introduction du
-code civil suisse (LI-CC), du 22 mars 19103).
 Primes et
 contributions
 rétroactives et
@@ -770,9 +775,9 @@ contrat, mais au plus sur une période de cinq ans.
 2
 
 Lorsque l'assuré-e ne respecte pas l'obligation d'annoncer, conformément aux
-articles 16 et 39, alinéa 1, les primes et contributions rétroactives, majorées
-d'un intérêt de 5%, sont dues depuis le début de l'obligation d'annoncer, mais
-au maximum sur cinq ans.
+articles 16 et 39, alinéa 1, les primes et contributions rétroactives, majorées d'un
+intérêt de 5%, sont dues depuis le début de l'obligation d'annoncer, mais au
+maximum sur cinq ans.
 Communications
 du registre foncier
 
@@ -791,8 +796,8 @@ Art. 55 1Les propriétaires ou leur représentant-e sont tenus d'annoncer
 immédiatement le dommage à l'établissement, dès la connaissance du sinistre.
 2
 
-Le droit aux prestations s'éteint si le dommage n'est pas annoncé dans un
-délai d'une année à compter de la date du sinistre.
+Le droit aux prestations s'éteint si le dommage n'est pas annoncé dans un délai
+d'une année à compter de la date du sinistre.
 Obligations des
 propriétaires
 
@@ -816,31 +821,33 @@ Les propriétaires sont tenus de fournir toutes les informations et documents
 utiles à l'estimation du dommage.
 3
 
-Lorsque le bâtiment ou une partie de celui-ci est assuré à une valeur
-inférieure à la valeur à neuf, le montant de l'indemnité sera réduit dans la
-même proportion que celle existant entre la valeur à neuf et la valeur assurée.
-4
+Lorsque le bâtiment ou une partie de celui-ci est assuré à une valeur inférieure
+à la valeur à neuf, le montant de l'indemnité sera réduit dans la même proportion
+que celle existant entre la valeur à neuf et la valeur assurée.
 
-Le dommage causé à des bâtiments, que leur état de délabrement rend
-inutilisables ou qui sont voués à la démolition, se calcule, au plus, sur la base
-de la valeur de démolition.
-
-3)
+4)
 
 RSN 211.1
 
 11
 
 863.10
+4
+
+Le dommage causé à des bâtiments, que leur état de délabrement rend
+inutilisables ou qui sont voués à la démolition, se calcule, au plus, sur la base
+de la valeur de démolition.
+
 Dommage total
 
 Art. 58 1Lorsque la destruction du bâtiment est considérée comme totale,
-l’estimation du dommage est calculée sur la base de la valeur d’assurance
-sous déduction de la valeur des restes.
+l’estimation du dommage est calculée sur la base de la valeur d’assurance sous
+déduction de la valeur des restes.
 Lorsqu’il y a lieu de supposer que le bâtiment ne sera pas reconstruit, ou qu’il
 sera reconstruit différemment, on procède, parallèlement à l'estimation des
-restes, à celle de la valeur vénale du bâtiment; cette dernière pourra, au
-besoin, être fixée par un-e expert-e choisi-e d'un commun accord par l'assurée et l'établissement.
+restes, à celle de la valeur vénale du bâtiment; cette dernière pourra, au besoin,
+être fixée par un-e expert-e choisi-e d'un commun accord par l'assuré-e et
+l'établissement.
 2
 
 3
@@ -858,9 +865,9 @@ réparé qu'à des prix excessifs peut être compensé par une indemnité forfai
 qui tienne compte de la moins-value.
 3
 
-Lorsqu'un bâtiment est assuré à la valeur à neuf, mais que l'élément détruit
-était fortement déprécié et que cet état a contribué à la réalisation du
-dommage, il sera procédé à une réduction équitable de l'indemnité.
+Lorsqu'un bâtiment est assuré à la valeur à neuf, mais que l'élément détruit était
+fortement déprécié et que cet état a contribué à la réalisation du dommage, il
+sera procédé à une réduction équitable de l'indemnité.
 Sinistres
 bagatelles
 
@@ -878,8 +885,8 @@ présent chapitre.
 2
 
 Les propriétaires sont tenus de fournir tous les renseignements nécessaires à
-l'estimation, notamment les plans, devis, contrats, états de situation des
-travaux, factures, etc.
+l'estimation, notamment les plans, devis, contrats, états de situation des travaux,
+factures, etc.
 Dommage en
 cours de
 procédure de
@@ -904,6 +911,9 @@ d'indemnisation
 Art. 64 1Le montant des indemnités, le cas échéant, le refus d'indemnisation,
 est communiqué par écrit aux propriétaires.
 
+12
+
+863.10
 Réclamation
 
 Art. 65 1Les propriétaires peuvent former auprès de l'établissement une
@@ -913,9 +923,6 @@ notification.
 
 Un-e expert-e désigné-e par la direction entend les propriétaires sur place, en
 présence de l’expert-e qui a procédé à l'estimation.
-12
-
-863.10
 3
 
 En cas de maintien de la réclamation, le directeur ou la directrice statue.
@@ -987,6 +994,9 @@ reconstruite et à celle qui ne l'est pas sont calculées séparément.
 En cas de dommage total, si la reconstruction est empêchée pour des raisons
 de droit public, l'indemnité sera calculée sur la base de la valeur d'assurance,
 sous déduction de la valeur des restes, pour autant que le bâtiment soit
+13
+
+863.10
 reconstruit dans des dimensions et à des fins similaires, dans le même
 périmètre.
 Nonreconstruction :
@@ -995,31 +1005,28 @@ Nonreconstruction :
 Art. 72 1En cas de dommage total, si les propriétaires choisissent de ne pas
 rétablir le bâtiment ou si les travaux ne sont pas effectués dans le délai imparti,
 l'indemnité est calculée sur la base de la valeur vénale, pour autant qu'elle ne
-13
-
-863.10
 soit pas supérieure à la valeur d'assurance, sous déduction de la valeur des
 restes.
 2
 
-En cas de dommage partiel, les travaux qui ne sont pas exécutés dans le
-délai imparti ne sont pas indemnisés.
+En cas de dommage partiel, les travaux qui ne sont pas exécutés dans le délai
+imparti ne sont pas indemnisés.
 2. Remise en état
 
 Art. 73 1En cas de non-reconstruction, les propriétaires ont l'obligation de
-mettre en ordre l'emplacement, le cas échéant, de démolir les restes du
-bâtiment sinistré à la satisfaction de l'autorité communale dans les deux ans
-qui suivent la date du sinistre. Les frais inhérents à ces travaux font l'objet
-d'une retenue sur l'indemnité jusqu'à ce que ceux-ci soient réalisés.
+mettre en ordre l'emplacement, le cas échéant, de démolir les restes du bâtiment
+sinistré à la satisfaction de l'autorité communale dans les deux ans qui suivent
+la date du sinistre. Les frais inhérents à ces travaux font l'objet d'une retenue sur
+l'indemnité jusqu'à ce que ceux-ci soient réalisés.
 2
 
-À défaut d'exécution dans le délai, l'autorité communale peut se substituer
-aux propriétaires et faire exécuter les travaux.
+À défaut d'exécution dans le délai, l'autorité communale peut se substituer aux
+propriétaires et faire exécuter les travaux.
 3
 
-Les propriétaires perdent toute prétention sur la retenue effectuée si les
-travaux sont exécutés par l'autorité communale; la retenue est alors versée à
-cette dernière, jusqu'à concurrence des frais effectifs.
+Les propriétaires perdent toute prétention sur la retenue effectuée si les travaux
+sont exécutés par l'autorité communale; la retenue est alors versée à cette
+dernière, jusqu'à concurrence des frais effectifs.
 Indemnité
 supplémentaire
 
@@ -1050,9 +1057,8 @@ sinistre.
 Paiement :
 1. Principe
 
-Art. 76 1Aucun versement n’est effectué avant que l’enquête officielle ait
-établi la cause du sinistre ou fait constater qu’aucune faute n’est imputable à
-l’assuré-e.
+Art. 76 1Aucun versement n’est effectué avant que l’enquête officielle ait établi
+la cause du sinistre ou fait constater qu’aucune faute n’est imputable à l’assurée.
 Suivant l’importance du sinistre, l’établissement procédera au versement
 d’acomptes en fonction de l’évolution des travaux de reconstruction ou
 procédera à des versements sur la base des factures présentées par les
@@ -1063,23 +1069,23 @@ propriétaires. Une preuve de paiement peut être exigée.
 dommage
 important
 
-Art. 77 Lorsque le bâtiment est hypothéqué, un montant correspondant à
-celui dû en cas de non-reconstruction est versé au créancier hypothécaire
-jusqu’à concurrence du montant de l’hypothèque.
+14
 
+Art. 77 Lorsque le bâtiment est hypothéqué, un montant correspondant à celui
+dû en cas de non-reconstruction est versé au créancier hypothécaire jusqu’à
+concurrence du montant de l’hypothèque.
+
+863.10
 Franchise
 
 Art. 78 Une franchise peut être déduite du paiement de l'indemnité.
 
-14
-
-863.10
 Créanciers
 hypothécaires
 
 Art. 79 Si le bâtiment qui a été endommagé est hypothéqué, l'indemnité n'est
-payée aux propriétaires que sur le consentement de tous les créanciers
-connus ayant un droit de gage sur l'immeuble (art. 804 et 822 CCS).
+payée aux propriétaires que sur le consentement de tous les créanciers connus
+ayant un droit de gage sur l'immeuble (art. 804 et 822 CCS).
 
 Restitution
 
@@ -1093,17 +1099,17 @@ nouveaux et, dans tous les cas, dix ans à compter du versement du solde de
 l'indemnité.
 Subrogation
 
-Art. 81 1Dans la mesure où il verse une indemnité, l'établissement est
-subrogé aux droits des propriétaires à des dommages-intérêts contre tout tiers
-qui est responsable du dommage.
+Art. 81 1Dans la mesure où il verse une indemnité, l'établissement est subrogé
+aux droits des propriétaires à des dommages-intérêts contre tout tiers qui est
+responsable du dommage.
 2
 
 Cette subrogation est régie par les dispositions du code des obligations.
 
 3
 
-Les propriétaires répondent de tout acte par lequel il est porté atteinte à ce
-droit de l'établissement.
+Les propriétaires répondent de tout acte par lequel il est porté atteinte à ce droit
+de l'établissement.
 
 CHAPITRE III
 Déchéance et réduction de l'indemnité
@@ -1136,19 +1142,19 @@ entravé ou faussé celle-ci (art. 56, al. 2) ;
 e) ont tardé à donner l'avis de sinistre, les informations et documents utiles à
 l'estimation du dommage ou entravent la détermination du dommage ou de
 sa cause, sans pouvoir justifier d'un motif légitime ;
-f) ont tenté astucieusement d'induire l'établissement en erreur pour obtenir
-des prestations supérieures à celles auxquelles ils ont droit ;
-g) ont compromis, intentionnellement ou par négligence, les actions
-récursoires de l'établissement (art. 81, al. 3) ;
+f) ont tenté astucieusement d'induire l'établissement en erreur pour obtenir des
+prestations supérieures à celles auxquelles ils ont droit ;
+g) ont compromis, intentionnellement ou par négligence, les actions récursoires
+de l'établissement (art. 81, al. 3) ;
+15
+
+863.10
 h) n’ont pas rempli, intentionnellement ou par négligence, leur
 d’annonce (art. 16 et 39, al. 1) ;
 
 obligation
 
 i) ont contrevenu à toute autre obligation découlant de la présente loi.
-15
-
-863.10
 2
 
 L'indemnité peut aussi être réduite si le sinistre a été causé intentionnellement
@@ -1161,8 +1167,8 @@ gagistes
 Art. 84 1Même lorsque les propriétaires perdent, totalement ou partiellement,
 leur droit à l'indemnité, l'établissement répond, en cas de sinistre, jusqu'à
 concurrence de l'indemnité, envers les créanciers ayant sur l'immeuble un droit
-de gage inscrit au registre foncier, s'ils prouvent que leurs créances ne sont
-pas couvertes par la fortune des propriétaires.
+de gage inscrit au registre foncier, s'ils prouvent que leurs créances ne sont pas
+couvertes par la fortune des propriétaires.
 2
 
 Les propriétaires sont tenus de restituer à l'établissement les prestations que
@@ -1196,13 +1202,13 @@ lutte contre les
 dommages
 
 Art. 87 Les apports de cette contribution sont utilisés exclusivement pour
-financer équitablement les mesures visant à prévenir, réduire et lutter contre
-les dommages couverts par l’assurance obligatoire.
+financer équitablement les mesures visant à prévenir, réduire et lutter contre les
+dommages couverts par l’assurance obligatoire.
 
 Fonds spéciaux
 
-Art. 88 L'établissement peut notamment constituer un fonds pour venir en
-aide aux victimes de sinistres qui ne peuvent être couverts ou qui ne sont que
+Art. 88 L'établissement peut notamment constituer un fonds pour venir en aide
+aux victimes de sinistres qui ne peuvent être couverts ou qui ne sont que
 partiellement couverts par une assurance.
 
 Participation au
@@ -1217,16 +1223,16 @@ dispositions d'exécution.
 Si le résultat de l'exercice est favorable et que les capitaux atteignent leur
 niveau requis, l'excédent peut, en tout ou partie, être redistribué aux assurés
 sous forme de réduction de primes.
+16
+
+863.10
 Fin de l'assurance
 mutuelle
 
-16
-
 Art. 90 En cas de suppression de l'assurance mutuelle obligatoire des
-bâtiments, le Grand Conseil statuera, s'il y a lieu, sur la destination des
-capitaux propres.
+bâtiments, le Grand Conseil statuera, s'il y a lieu, sur la destination des capitaux
+propres.
 
-863.10
 CHAPITRE 2
 Dispositions transitoires et finales
 Droit applicable
@@ -1235,8 +1241,8 @@ Art. 91 1Les procédures d'estimation en cours sont traitées selon les
 dispositions de l'ancien droit.
 2
 
-Les valeurs d'assurance en vigueur sur la base de la loi antérieure le
-demeurent jusqu'à une nouvelle estimation.
+Les valeurs d'assurance en vigueur sur la base de la loi antérieure le demeurent
+jusqu'à une nouvelle estimation.
 Dispositions
 modifiées
 
@@ -1244,7 +1250,7 @@ Art. 92 La modification du droit en vigueur figure en annexe.
 
 Abrogation
 
-Art. 93 La loi sur l'assurance des bâtiments (LAB), du 29 avril 20034), est
+Art. 93 La loi sur l'assurance des bâtiments (LAB), du 29 avril 20035), est
 abrogée.
 
 Promulgation
@@ -1266,7 +1272,7 @@ Il fixe la date d'entrée en vigueur.
 Loi promulguée par le Conseil d'État le 21 décembre 2016.
 L'entrée en vigueur est fixée avec effet au 1er janvier 2017.
 
-4)
+5)
 
 FO 2003 N° 5
 
@@ -1282,21 +1288,21 @@ Le droit en vigueur est modifié comme suit :
 Art. 99, al. 1, ch. 2
 2. Les primes et contributions des deux années écoulées lors de la
 réquisition de vente ou l'ouverture de la faillite et les primes et la
-contribution courantes dues à l'établissement cantonal de prévention
-et d'assurance des dommages dus à l’incendie et aux éléments
-naturels, en application de l'article 52 de la loi sur la préservation et
-l'assurance des bâtiments (LAB), du 30 août 2016.
+contribution courantes dues à l'établissement cantonal de prévention et
+d'assurance des dommages dus à l’incendie et aux éléments naturels,
+en application de l'article 52 de la loi sur la préservation et l'assurance
+des bâtiments (LAB), du 30 août 2016.
 2. Arrêté fixant la mesure dans laquelle les dispositions de la loi sur le
 statut de la fonction publique sont applicables au directeur, à l'expert
-cantonal et au personnel de l'Etablissement cantonal d'assurance et
-de prévention, du 10 décembre 2003
+cantonal et au personnel de l'Etablissement cantonal d'assurance et de
+prévention, du 10 décembre 2003
 Préambule, 3ème incise
 vu l'article 10 de la loi sur la préservation et l'assurance des bâtiments
 (LAB), du 30 août 2016
 3. Règlement concernant l'accès aux données de l'assurance immobilière
 par le guichet sécurisé unique, du 13 avril 2005
 Préambule, 1ère incise
-vu la loi sur la préservation et l’assurance des bâtiments (LAB), du 30
-août 2016, et son règlement d’exécution (RLAB), du 1er décembre 2003
+vu la loi sur la préservation et l’assurance des bâtiments (LAB), du 30 août
+2016, et son règlement d’exécution (RLAB), du 1er décembre 2003
 
 18
