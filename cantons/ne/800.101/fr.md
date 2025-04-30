@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "800.101"
 title: "Loi sur Nomad"
 lang: "fr"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/225206/fr"
+version: "2025-05-01"
+source: "https://www.lexfind.ch/tolv/252076/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11987"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Loi
 sur Nomad (LNomad)1)
 
 Etat au
-1er janvier 2023
+1er mai 2025
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu l'article 5, alinéa 1, lettre e, de la Constitution de la République et Canton de
@@ -260,55 +260,48 @@ du Conseil d'administration.
 
 Le ou la président-e du Conseil d'administration assure le lien avec le Conseil
 d'Etat et le département compétent.
+La composition du Conseil d’administration est représentative de la population,
+notamment quant à l’âge et au genre.
+4
+
 Durée
 
 Art. 1616) 1Les membres du Conseil d'administration de Nomad sont nommés
 pour quatre ans au début de chaque période de législature.
 2
 
-Ils peuvent être repourvus dans leur fonction au maximum deux fois.
+La durée totale des mandats est limitée à douze années consécutives.
 
 Limite d'âge
 
 Art. 1717)
-ans.
 
-1
-
-L'âge limite des membres du Conseil d'administration est fixée à 70
-
-2
-
-Lorsque le membre atteint 70 ans en cours de mandat, il peut aller au terme de
-son mandat avec l’accord du Conseil d’Etat.
 Incompatibilités
 
 Art. 17a18) Ne peuvent être nommés au Conseil d'administration:
 a) les membres du personnel de Nomad;
 b) les personnes se trouvant en situation de conflit d'intérêt.
+
+Récusation
 14)
 
 Teneur selon L du 1er novembre 2022 (FO 800.4; FO 2022 N° 46) avec effet au 1er janvier
 2023
 15) Teneur selon L du 1er novembre 2022 (FO 800.4; FO 2022 N° 46) avec effet au 1er janvier
-2023
+2023 et L du 18 février 2025 (FO 2025 N° 10) avec effet au 1er mai 2025
 16) Teneur selon L du 1er novembre 2022 (FO 800.4; FO 2022 N° 46) avec effet au 1er janvier
-2023
-17) Teneur selon L du 2 octobre 2018 (FO 2018 N° 42) avec effet au 1 er décembre 2018 et L du
-1er novembre 2022 (FO 800.4; FO 2022 N° 46) avec effet au 1er janvier 2023
+2023 et L du 18 février 2025 (FO 2025 N° 10) avec effet au 1er mai 2025
+17) Abrogé par L du 18 février 2025 (FO 2025 N° 10) avec effet au 1er mai 2025
 18) Introduit par L du 1er novembre 2022 (FO 800.4; FO 2022 N° 46) avec effet au 1er janvier
 2023
 
 4
 
 800.101
-Récusation
-
 Art. 17b19) Appelés à prendre part à une discussion ou à un vote, les membres
 du Conseil d'administration de Nomad doivent se récuser d'office pour les motifs
 prévus à l'article 11 de la loi sur la procédure et la juridiction administratives
 (LPJA), du 27 juin 197920).
-
 Compétences
 1. Généralités
 
@@ -643,18 +636,8 @@ facultatif
 
 Art. 57 La présente loi est soumise au référendum facultatif.
 
-Promulgation et
-entrée en vigueur
-
-Art. 58
-
-1
-
-Le Conseil d'Etat fixe l'entrée en vigueur de la présente loi.
-
-2
-
-Il pourvoit, s'il y a lieu, à sa promulgation et à son exécution.
+Disposition
+transitoire
 
 36)
 
@@ -674,16 +657,36 @@ Abrogés par L du 1er novembre 2022 (FO 800.4; FO 2022 N° 46) avec effet au 1er
 2023
 43) Abrogée par L du 1er novembre 2022 (FO 800.4; FO 2022 N° 46) avec effet au 1er janvier
 2023
-44) Abrogé par L du 1er novembre 2022 (FO 800.4; FO 2022 N° 46) avec effet au 1er janvier 2023
+44) Abrogée par L du 1er novembre 2022 (FO 800.4; FO 2022 N° 46) avec effet au 1er janvier
+2023
 
 9
 
 800.101
+Art. 57a45) Durant la période du 1er janvier 2026 au 31 décembre 2029, l’article
+16, alinéa 2, n’est pas applicable aux membres en place lors de l’entrée en
+vigueur de cette disposition.
+Promulgation et
+entrée en vigueur
+
+Art. 58
+
+1
+
+Le Conseil d'Etat fixe l'entrée en vigueur de la présente loi.
+
+2
+
+Il pourvoit, s'il y a lieu, à sa promulgation et à son exécution.
 
 Loi promulguée par le Conseil d’Etat le 30 octobre 2006.
 L’entrée en vigueur est immédiate.
 
+45)
+
 10
+
+Introduit par L du 18 février 2025 (FO 2025 N° 10) avec effet au 1er mai 2025
 
 800.101
 Annexe
@@ -692,37 +695,37 @@ Loi portant constitution d'un établissement de droit public
 pour le maintien à domicile
 (NOMAD – Neuchâtel organise le maintien à domicile)
 Modification du droit en vigueur (art. 56)
-1. Loi de santé (LS), du 6 février 199545)
-Art. 9, al. 2, let. h (nouvelle)46)
-Art. 16, al. 347)
-Art. 53, al. 2, let. a48)
-Art. 7749)
-Art. 78, let. b50)
-Art. 83, al. 351)
-Titre précédant l'art. 8752)
-Art. 87, al. 2 et 353)
-Art. 8854)
-Titre précédant l'art. 90a55)
-Art. 90a56)
-2. Loi sur l'aide aux institutions de santé (LAIS), du 25 mars 199657)
-Article premier58)
+1. Loi de santé (LS), du 6 février 199546)
+Art. 9, al. 2, let. h (nouvelle)47)
+Art. 16, al. 348)
+Art. 53, al. 2, let. a49)
+Art. 7750)
+Art. 78, let. b51)
+Art. 83, al. 352)
+Titre précédant l'art. 8753)
+Art. 87, al. 2 et 354)
+Art. 8855)
+Titre précédant l'art. 90a56)
+Art. 90a57)
+2. Loi sur l'aide aux institutions de santé (LAIS), du 25 mars 199658)
+Article premier59)
 
-45)
+46)
 
 RSN 800.1
 Texte inséré dans ladite L
-47) Texte inséré dans ladite L
 48) Texte inséré dans ladite L
 49) Texte inséré dans ladite L
 50) Texte inséré dans ladite L
 51) Texte inséré dans ladite L
 52) Texte inséré dans ladite L
 53) Texte inséré dans ladite L
-54) Abrogé
-55) Texte inséré dans ladite L
+54) Texte inséré dans ladite L
+55) Abrogé
 56) Texte inséré dans ladite L
-57) RSN 802.10
-58) Texte inséré dans ladite L
-46)
+57) Texte inséré dans ladite L
+58) RSN 802.10
+59) Texte inséré dans ladite L
+47)
 
 11
