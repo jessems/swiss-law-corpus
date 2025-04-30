@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/763"
 title: "Ordonnance du 1<sup>er</sup> novembre 2017 sur l'énergie (OEne)"
 short: "OEne"
 lang: "fr"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/763/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-2017-763-20250101-fr-xml-3.xml"
+version: "2025-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/763/20250501/fr/xml/fedlex-data-admin-ch-eli-cc-2017-763-20250501-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur l’énergie
 
 (OEne)
 
-du 1<sup>er</sup> novembre 2017 (État le 1<sup>er</sup> janvier 2025)
+du 1<sup>er</sup> novembre 2017 (État le 1<sup>er</sup> mai 2025)
 
 Le Conseil fédéral suisse,
 
@@ -1397,13 +1397,14 @@ L’organe d’exécution octroie l’accès aux données personnelles ainsi qu�
   - 1. dans le cadre du système d’échange de quotas d’émission (art. 15 à 21 de la loi sur le CO<sub>2</sub>),
   - 2. dans le cadre de la compensation s’appliquant aux carburants (art. 28*b* à 28*e* de la loi sur le CO<sub>2</sub>),
   - 3. dans le cadre de l’engagement à réduire les émissions de gaz à effet de serre (art. 31 à 32 de la loi sur le CO<sub>2</sub>),
-  - 4. dans le cadre du remboursement de la taxe sur le CO<sub>2</sub> aux exploitants d’installations de couplage chaleur-force qui ne participent pas au système SEQE et n’ont pas pris d’engagement de réduction (art. 32*a* et 32*b* de la loi sur le CO<sub>2</sub>);
+  - 4. dans le cadre du remboursement de la taxe sur le CO<sub>2</sub> aux exploitants d’installations de couplage chaleur-force qui ne participent pas au système SEQE et n’ont pas pris d’engagement de réduction (art. 32*a* et 32*b* de la loi sur le CO<sub>2</sub>),
+  - 5.[^111] dans le cadre de la mise sur le marché de combustibles et carburants renouvelables ou à faible taux d’émission (art. 35*d* de la loi du 7 octobre 1983 sur la protection de l’environnement[^112]);
 - c.
   à l’Office fédéral de l’aviation civile, pour ses tâches d’exécution:
   - 1. dans le cadre de la mise à disposition et du mélange de carburants d’aviation à faible taux d’émission, renouvelables et synthétiques renouvelables (art. 28*f* de la loi sur le CO<sub>2</sub>),
-  - 2. dans le cadre du régime de compensation et de réduction de carbone pour l’aviation internationale visé à l’annexe 16, volume IV, de la Convention du 7 décembre 1944 relative à l’aviation civile internationale[^111];
+  - 2. dans le cadre du régime de compensation et de réduction de carbone pour l’aviation internationale visé à l’annexe 16, volume IV, de la Convention du 7 décembre 1944 relative à l’aviation civile internationale[^113];
 - d. à l’Office fédéral de la douane et de la sécurité des frontières, pour l’exécution de la législation concernant l’impôt sur les huiles minérales ainsi que pour la perception et le remboursement de la taxe sur le CO<sub>2</sub>;
-- e. les cantons, dans la mesure où l’exécution des dispositions cantonales dans le domaine des bâtiments le requiert (art. 45 LEne et art. 9 de la loi sur le CO<sub>2</sub>).[^112]
+- e. les cantons, dans la mesure où l’exécution des dispositions cantonales dans le domaine des bâtiments le requiert (art. 45 LEne et art. 9 de la loi sur le CO<sub>2</sub>).[^114]
 
 # Chapitre 11 Exécution
 
@@ -1411,7 +1412,7 @@ L’organe d’exécution octroie l’accès aux données personnelles ainsi qu�
 
 <sup>1</sup> L’OFEN est chargé de l’exécution de la présente ordonnance, à moins que la loi ou la présente ordonnance ne confie cette compétence à une autre unité administrative.
 
-<sup>2</sup> En accord avec l’OFEN, d’autres offices fédéraux peuvent accorder les aides visées aux art. 52 à 54.[^113]
+<sup>2</sup> En accord avec l’OFEN, d’autres offices fédéraux peuvent accorder les aides visées aux art. 52 à 54.[^115]
 
 # Chapitre 12 Organe d’exécution
 
@@ -1443,9 +1444,9 @@ L’organe d’exécution octroie l’accès aux données personnelles ainsi qu�
 
 <sup>1</sup> L’exercice comptable correspond à l’année civile.
 
-<sup>2</sup> Les comptes annuels doivent être établis conformément aux dispositions du CO[^114] relatives à la comptabilité commerciale et à la présentation des comptes ainsi que conformément aux «Recommandations relatives à la présentation des comptes» (Swiss GAAP RPC)[^115] de la Fondation pour les recommandations relatives à la présentation des comptes.
+<sup>2</sup> Les comptes annuels doivent être établis conformément aux dispositions du CO[^116] relatives à la comptabilité commerciale et à la présentation des comptes ainsi que conformément aux «Recommandations relatives à la présentation des comptes» (Swiss GAAP RPC)[^117] de la Fondation pour les recommandations relatives à la présentation des comptes.
 
-###### Art. 76[^116] Rapport
+###### Art. 76[^118] Rapport
 
 L’organe d’exécution transmet à l’OFEN les données requises pour les rapports financiers de l’administration fédérale le 6 janvier de l’année suivante au plus tard.
 
@@ -1453,7 +1454,7 @@ L’organe d’exécution transmet à l’OFEN les données requises pour les ra
 
 L’OFEN émet des directives sur le contenu et la structure du budget, le catalogue de prestations, le décompte des coûts d’exécution et les rapports.
 
-# Chapitre 12a [^117]Dispositions pénales
+# Chapitre 12a [^119]Dispositions pénales
 
 ###### Art. 77a
 
@@ -1471,25 +1472,25 @@ L’abrogation et la modification d’autres actes législatifs sont réglées �
 
 <sup>2</sup> Le marquage de l’électricité pour les contrats pluriannuels conclus avant le 1<sup>er</sup> novembre 2017 peut être effectué jusqu’à l’année de livraison 2020, conformément à l’ancien droit.
 
-<sup>3</sup> Le mix du fournisseur peut être publié selon la règle fixée à l’art. 4, al. 3, jusqu’à fin 2019 pour l’année de livraison 2018.[^118]
+<sup>3</sup> Le mix du fournisseur peut être publié selon la règle fixée à l’art. 4, al. 3, jusqu’à fin 2019 pour l’année de livraison 2018.[^120]
 
 ###### Art. 80 Disposition transitoire concernant le remboursement du supplément
 
 Pour les consommateurs finaux visés à l’art. 39, al. 3, 1<sup>re</sup> phrase, LEne qui n’ont pas droit au remboursement et qui ont conclu une convention d’objectifs conformément à l’ancien droit, l’obligation de se conformer à la convention d’objectifs s’éteint à compter de l’entrée en vigueur de la LENe.
 
-###### Art. 80a[^119] Dispositions transitoires concernant la modification du 20 novembre 2024: garanties d’origine pour les combustibles et les carburants
+###### Art. 80a[^121] Dispositions transitoires concernant la modification du 20 novembre 2024: garanties d’origine pour les combustibles et les carburants
 
-<sup>1</sup> Le service de clearing exploité par l’industrie gazière doit transférer les données qu’il a traitées jusqu’au 31 décembre 2024 en vertu de l’art. 45*e* de l’ordonnance sdu 20 novembre 1996 ur l’imposition des huiles minérales[^120] dans sa version du 1<sup>er</sup> janvier 2022[^121] à l’organe d’exécution visé à l’art. 64 LEne le 1<sup>er</sup> janvier 2025 au plus tard.
+<sup>1</sup> Le service de clearing exploité par l’industrie gazière doit transférer les données qu’il a traitées jusqu’au 31 décembre 2024 en vertu de l’art. 45*e* de l’ordonnance sdu 20 novembre 1996 ur l’imposition des huiles minérales[^122] dans sa version du 1<sup>er</sup> janvier 2022[^123] à l’organe d’exécution visé à l’art. 64 LEne le 1<sup>er</sup> janvier 2025 au plus tard.
 
 <sup>2</sup> L’organe d’exécution établit des garanties d’origine pour les quantités de biogaz, de biohydrogène et de gaz synthétique suisses produites jusqu’au 31 décembre 2024 et annoncées au service de clearing en vertu de l’art. 45*e* de l’ordonnance sur l’imposition des huiles minérales dans sa version du 1<sup>er</sup> janvier 2022 le 28 février 2025 au plus tard. Les garanties d’origine ont une durée de validité de 60 mois.
 
 <sup>3</sup> L’organe d’exécution établit des garanties d’origine pour les certificats étrangers pour du gaz renouvelable qui ont été enregistrés par le service de clearing du 1<sup>er</sup> avril 2021 au 31 décembre 2024 et qui n’ont pas encore été utilisés. Les garanties d’origine ont une durée de validité de 24 mois.
 
-<sup>4</sup> L’organe d’exécution établit des garanties d’origine pour les certificats étrangers pour du gaz renouvelable qui ont été enregistrés par le service de clearing avant le 31 mars 2021 et qui n’ont pas encore été utilisés si les détenteurs peuvent attester du respect des exigences écologiques fixées dans les principes directeurs de l’Industrie gazière suisse pour le biogaz et autres gaz renouvelables du 1<sup>er</sup> avril 2021[^122]. Les garanties d’origine ont une durée de validité de 24 mois.
+<sup>4</sup> L’organe d’exécution établit des garanties d’origine pour les certificats étrangers pour du gaz renouvelable qui ont été enregistrés par le service de clearing avant le 31 mars 2021 et qui n’ont pas encore été utilisés si les détenteurs peuvent attester du respect des exigences écologiques fixées dans les principes directeurs de l’Industrie gazière suisse pour le biogaz et autres gaz renouvelables du 1<sup>er</sup> avril 2021[^124]. Les garanties d’origine ont une durée de validité de 24 mois.
 
 <sup>5</sup> Il établit des garanties d’origine pour les certificats étrangers pour du gaz renouvelable qui n’ont pas encore été enregistrés par le service de clearing au 31 décembre 2024 et qui portent sur des substances produites entre le 1<sup>er</sup> avril 2021 et le 31 décembre 2024 si les détenteurs peuvent attester du respect des exigences écologiques fixées dans les principes directeurs de l’Industrie gazière suisse pour le biogaz et autres gaz renouvelables. Les garanties d’origine sont valables dès l’importation des certificats et jusqu’au 31 décembre 2026.
 
-###### Art. 80b[^123] Dispositions transitoires concernant la modification du 20 novembre 2024: gains d’efficacité par les fournisseurs d’électricité
+###### Art. 80b[^125] Dispositions transitoires concernant la modification du 20 novembre 2024: gains d’efficacité par les fournisseurs d’électricité
 
 <sup>1</sup> Les fournisseurs d’électricité ont jusqu’au 30 avril 2025 pour demander à l’OFEN si les mesures mises en œuvre du 1<sup>er</sup> janvier 2022 au 31 décembre 2024 qui remplissent les exigences visées à l’art. 51*b* et qui ne sont pas des mesures non prises en compte visées à l’art. 51*c* peuvent être prises en compte. Les mesures mises en œuvre antérieurement ne sont pas prises en compte.
 
@@ -1511,7 +1512,7 @@ Annexe 2
 
 ## 1 Exigences minimales
 
-- Les garanties pour la géothermie peuvent seulement être accordées si l’installation planifiée satisfait vraisemblablement aux exigences minimales de l’annexe 1.4, ch. 3, de l’ordonnance du 1<sup>er</sup> novembre 2017 sur l’encouragement de la production d’électricité issue d’énergies renouvelables[^124].
+- Les garanties pour la géothermie peuvent seulement être accordées si l’installation planifiée satisfait vraisemblablement aux exigences minimales de l’annexe 1.4, ch. 3, de l’ordonnance du 1<sup>er</sup> novembre 2017 sur l’encouragement de la production d’électricité issue d’énergies renouvelables[^126].
 
 ## 2 Coûts d’investissement imputables
 
@@ -1582,12 +1583,12 @@ Annexe 2
 - 3.4.5 Sur demande, l’OFEN établit si le projet est un succès, une réussite partielle ou un échec et fixe le cas échéant par décision le montant à verser sur la base de la garantie pour la géothermie. Il se fonde pour ce faire sur les critères recommandés par le groupe d’experts et sur le rapport de celui-ci.
 - 3.5 Calcul du montant versé
 - 3.5.1 En cas de versement au prorata, l’OFEN calcule le montant du versement à effectuer sur la base d’une évaluation de la valeur actuelle nette de toutes les entrées et sorties de trésorerie escomptées.
-- 3.5.2 Les intérêts du capital calculés s’obtiennent en multipliant le capital nécessaire à l’exploitation par le taux d’intérêt calculé, conformément à l’annexe 3 de l’ordonnance du 1<sup>er</sup> novembre 2017 sur l’encouragement de la production d’électricité issue d’énergies renouvelables[^125].
+- 3.5.2 Les intérêts du capital calculés s’obtiennent en multipliant le capital nécessaire à l’exploitation par le taux d’intérêt calculé, conformément à l’annexe 3 de l’ordonnance du 1<sup>er</sup> novembre 2017 sur l’encouragement de la production d’électricité issue d’énergies renouvelables[^127].
 
 ## 4 Géodonnées
 
 - 4.1 Le requérant met gratuitement à la disposition de swisstopo et du canton d’implantation, au plus tard six mois après leur relevé, les géodonnées correspondantes, conformément aux prescriptions techniques de swisstopo.
-- 4.2 swisstopo peut utiliser et adapter ces géodonnées conformément aux objectifs de la loi du 5 octobre 2007 sur la géoinformation[^126] et de l’ordonnance du 21 mai 2008 sur la géologie nationale[^127]; les cantons d’implantation peuvent le faire conformément à leur propre réglementation cantonale.
+- 4.2 swisstopo peut utiliser et adapter ces géodonnées conformément aux objectifs de la loi du 5 octobre 2007 sur la géoinformation[^128] et de l’ordonnance du 21 mai 2008 sur la géologie nationale[^129]; les cantons d’implantation peuvent le faire conformément à leur propre réglementation cantonale.
 - 4.3 Lorsque la garantie pour la géothermie est payée, swisstopo met les géodonnées primaires et les géodonnées primaires traitées à la disposition du public.
 
 Annexe 3
@@ -1618,7 +1619,7 @@ Annexe 3
 
 -
   L’autorité cantonale compétente et l’OFEV évaluent la demande en fonction des critères suivants:
-  - a. le respect des exigences selon les art. 39*a* et 43*a* LEaux[^128] et selon l’art. 10 LFSP[^129];
+  - a. le respect des exigences selon les art. 39*a* et 43*a* LEaux[^130] et selon l’art. 10 LFSP[^131];
   - b. le caractère économique des mesures.
 
 ## 3 Coûts imputables
@@ -1657,7 +1658,7 @@ Annexe 5
 
 # Calcul de la valeur ajoutée brute
 
-Dans le cas des entreprises qui répondent aux exigences de la révision ordinaire selon l’art. 727, al. 1, CO[^130] (art. 43, al. 1), la valeur ajoutée brute est calculée comme suit:
+Dans le cas des entreprises qui répondent aux exigences de la révision ordinaire selon l’art. 727, al. 1, CO[^132] (art. 43, al. 1), la valeur ajoutée brute est calculée comme suit:
 
 - a. Selon l’approche de la production:
 
@@ -1717,8 +1718,8 @@ Le remplacement est encouragé si les conditions suivantes sont remplies:
   la part d’énergie fossile autorisée pour la couverture des pointes de consommation pour l’ensemble de l’installation ne dépasse pas les parts suivantes des besoins annuels totaux en chaleur pour le chauffage et l’eau chaude:
   - – 0 % en cas de puissance thermique nominale de 100 kW au plus pour l’ensemble de l’installation
   - – 10 % en cas de puissance thermique nominale supérieure à 100 kW pour l’ensemble de l’installation;
-- c. il est prouvé que la norme de gestion de la qualité pour les chauffages au bois[^131] est appliquée intégralement et dans les délais;
-- d. les chaudières au bois d’une puissance thermique nominale maximale de 500 kW et équipées d’un système de distribution de chaleur sont munies d’une déclaration de conformité au sens de l’art. 7 de l’ordonnance du 1<sup>er</sup> novembre 2017 sur les exigences relatives à l’efficacité énergétique[^132] en relation avec l’annexe 1.20 de ladite ordonnance;
+- c. il est prouvé que la norme de gestion de la qualité pour les chauffages au bois[^133] est appliquée intégralement et dans les délais;
+- d. les chaudières au bois d’une puissance thermique nominale maximale de 500 kW et équipées d’un système de distribution de chaleur sont munies d’une déclaration de conformité au sens de l’art. 7 de l’ordonnance du 1<sup>er</sup> novembre 2017 sur les exigences relatives à l’efficacité énergétique[^134] en relation avec l’annexe 1.20 de ladite ordonnance;
 - e. le chauffage au bois automatique est équipé d’un système de mesure dans les règles de l’art de la consommation d’électricité et de la production de chaleur.
 
 #### 1.1.2 Restrictions
@@ -1746,7 +1747,7 @@ Les principes suivants s’appliquent au calcul des contributions:
 
 Le remplacement est encouragé si les conditions suivantes sont remplies:
 
-- a. la puissance thermique nominale de la pompe à chaleur est supérieure à 70 kW pour un point de fonctionnement A‑7/W34 selon la norme SN EN 14825, juillet 2022[^133];
+- a. la puissance thermique nominale de la pompe à chaleur est supérieure à 70 kW pour un point de fonctionnement A‑7/W34 selon la norme SN EN 14825, juillet 2022[^135];
 - b. la pompe à chaleur est équipée d’un moteur électrique;
 - c.
   la part d’énergie fossile autorisée pour la couverture des pointes de consommation pour l’ensemble de l’installation ne dépasse pas les parts suivantes des besoins annuels totaux en chaleur pour le chauffage et l’eau chaude:
@@ -1773,7 +1774,7 @@ Les principes suivants s’appliquent au calcul des contributions:
 
 Le remplacement est encouragé si les conditions suivantes sont remplies:
 
-- a. la puissance thermique nominale de la pompe à chaleur est supérieure à 70 kW pour un point de fonctionnement saumure/eau B0/W34 ou eau/eau W10/W34 selon la norme SN EN 14825, version de juillet 2022[^134];
+- a. la puissance thermique nominale de la pompe à chaleur est supérieure à 70 kW pour un point de fonctionnement saumure/eau B0/W34 ou eau/eau W10/W34 selon la norme SN EN 14825, version de juillet 2022[^136];
 - b. la pompe à chaleur est équipée d’un moteur électrique;
 - c.
   la part d’énergie fossile autorisée pour la couverture des pointes de consommation pour l’ensemble de l’installation ne dépasse pas les parts suivantes des besoins annuels totaux en chaleur pour le chauffage et l’eau chaude:
@@ -1834,9 +1835,9 @@ La construction d’installations de capteurs solaires et l’extension d’inst
   la part d’énergie fossile autorisée pour la couverture des pointes de consommation pour l’ensemble de l’installation ne dépasse pas les parts suivantes des besoins annuels totaux en chaleur pour le chauffage et l’eau chaude:
   - – 0 % en cas de puissance thermique nominale de 100 kW au plus pour l’ensemble de l’installation
   - – 10 % en cas de puissance thermique nominale supérieure à 100 kW pour l’ensemble de l’installation;
-- d. les capteurs respectent les conditions définies dans les «explications de la liste des capteurs 12/2021»[^135];
+- d. les capteurs respectent les conditions définies dans les «explications de la liste des capteurs 12/2021»[^137];
 - e. l’installation dispose d’une garantie de performance validée (GPV) de Swissolar/SuisseEnergie;
-- f. l’installation fait l’objet d’un suivi actif selon les prescriptions de Swissolar[^136].
+- f. l’installation fait l’objet d’un suivi actif selon les prescriptions de Swissolar[^138].
 
 ### 2.2 Restrictions
 
@@ -1863,7 +1864,7 @@ Est encouragé le remplacement de chauffages décentralisés au mazout, au gaz n
 
 Le remplacement est encouragé si les conditions suivantes sont remplies:
 
-- a. le chauffage à remplacer était indispensable pour fournir la puissance de chauffage nécessaire pour atteindre la température ambiante standard selon la norme SIA 384.201 (2017)[^137];
+- a. le chauffage à remplacer était indispensable pour fournir la puissance de chauffage nécessaire pour atteindre la température ambiante standard selon la norme SIA 384.201 (2017)[^139];
 - b. le chauffage à remplacer était utilisé pour couvrir plus de 50 % des besoins annuels en chauffage du bâtiment (chauffage principal);
 - c. tous les chauffages décentralisés du bâtiment sont remplacés, à l’exception des sèche-serviettes;
 - d. si le retrait d’un chauffage au sol électrique individuel est impossible ou disproportionné, ce chauffage est séparé durablement de l’alimentation électrique.
@@ -1889,15 +1890,16 @@ Les principes suivants s’appliquent au calcul des contributions:
 
 Sont encouragés:
 
-- a. l’assainissement complet du bâtiment avec mesures ponctuelles selon la mesure M‑01 «Isolation thermique de la façade, du toit, des murs et du sol contre terre» du Modèle d’encouragement harmonisé des cantons 2015 (ModEnHa 2015)[^138];
+- a. l’assainissement complet du bâtiment avec mesures ponctuelles selon la mesure M‑01 «Isolation thermique de la façade, du toit, des murs et du sol contre terre» du Modèle d’encouragement harmonisé des cantons 2015 (ModEnHa 2015)[^140];
 - b. l’assainissement complet du bâtiment en plusieurs grandes étapes selon les mesures M‑10 «Amélioration de la classe CECB pour l’enveloppe et pour l’efficacité énerg. globale» ou M‑11 «Réduction des besoins de chaleur et des besoins en énergie pour le chauffage» du ModEnHa 2015.
 
 ### 4.2 Conditions
 
-- 4.2.1 L’assainissement du bâtiment est encouragé si l’une ou plusieurs des conditions suivantes sont remplies:
-- a. au moins 90 % des surfaces des façades et du toit, à l’exception des murs et du sol contre terre, sont isolées conformément aux conditions de la mesure M‑01 du ModEnHa 2015;
-- b. après assainissement, le bâtiment présente une classe d’efficacité CECB C ou B au niveau de l’enveloppe du bâtiment;
-- c. après assainissement, le besoin en chauffage du bâtiment se situe sous la valeur limite de 150 % du seuil fixé pour le besoin en chauffage des nouvelles constructions selon le Modèle de prescriptions énergétiques des cantons 2014 (MoPEC 2014)[^139].
+- 4.2.1
+  L’assainissement du bâtiment est encouragé si l’une ou plusieurs des conditions suivantes sont remplies:
+  - a. au moins 90 % des surfaces des façades et du toit, à l’exception des murs et du sol contre terre, sont isolées conformément aux conditions de la mesure M‑01 du ModEnHa 2015;
+  - b. après assainissement, le bâtiment présente une classe d’efficacité CECB C ou B au niveau de l’enveloppe du bâtiment;
+  - c. après assainissement, le besoin en chauffage du bâtiment se situe sous la valeur limite de 150 % du seuil fixé pour le besoin en chauffage des nouvelles constructions selon le Modèle de prescriptions énergétiques des cantons 2014 (MoPEC 2014)[^141].
 - 4.2.2. Le canton détermine les assainissements au sens du ch. 4.2.1 qu’il encourage.
 
 ### 4.3 Restrictions
@@ -1929,13 +1931,13 @@ Annexe 7
 
 I
 
-L’ordonnance du 7 décembre 1998 sur l’énergie[^140] est abrogée.
+L’ordonnance du 7 décembre 1998 sur l’énergie[^142] est abrogée.
 
 II
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-…[^141]
+…[^143]
 
 [^1]: RS 730.0
 [^2]: RS 734.7
@@ -2047,34 +2049,36 @@ Les actes mentionnés ci-après sont modifiés comme suit:
 [^108]: Nouvelle teneur selon l’annexe 2 ch. II 74 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
 [^109]: RS 641.71
 [^110]: RS 730.02
-[^111]: RS 0.748.0
-[^112]: Introduit par le ch. I de l’O du 20 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 702).
-[^113]: Erratum du 25 juil. 2024 (RO 2024 386).
-[^114]: RS 220
-[^115]: www.fer.ch
-[^116]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6121).
-[^117]: Introduit par le ch. I de l’O du 20 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 702).
-[^118]: Introduit par le ch. I de l’O du 27 fév. 2019, en vigueur depuis le 1er avr. 2019 (RO 2019 913).
+[^111]: Introduit par l’art. 10 ch. 1 de l’O du 2 avr. 2025 concernant la mise sur le marché de combustibles et carburants renouvelables ou à faible taux d’émission, en vigueur depuis le 1er mai 2025 (RO 2025 250).
+[^112]: RS 814.01
+[^113]: RS 0.748.0
+[^114]: Introduit par le ch. I de l’O du 20 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 702).
+[^115]: Erratum du 25 juil. 2024 (RO 2024 386).
+[^116]: RS 220
+[^117]: www.fer.ch
+[^118]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6121).
 [^119]: Introduit par le ch. I de l’O du 20 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 702).
-[^120]: RS 641.611
-[^121]: RO 2021 589
-[^122]: www.gazenergie.ch > Savoir > Biogaz / gaz renouvelables > 3. Les principes du biogaz > Principes du biogaz – base du projet d’ordonnance sur l’énergie
-[^123]: Introduit par le ch. I de l’O du 20 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 702).
-[^124]: RS 730.03
-[^125]: RS 730.03
-[^126]: RS 510.62
-[^127]: RS 510.624
-[^128]: RS 814.20
-[^129]: RS 923.0
-[^130]: RS 220
-[^131]: La norme peut être obtenue gratuitement sur www.qm-chauffage-bois.ch > Publications > Tome 1: Guide QM, version 2011.
-[^132]: RS 730.02
-[^133]: La norme SN EN 14825 de juillet 2022 pour les climatiseurs, refroidisseurs de liquide et pompes à chaleur peut être consultée gratuitement ou obtenue contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
-[^134]: La norme SN EN 14825 de juillet 2022 pour les climatiseurs, refroidisseurs de liquide et pompes à chaleur peut être obtenue auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
-[^135]: Les explications de la liste des capteurs 12/2021 peuvent être obtenues gratuitement sur www.ost.ch > Forschung und Dienstleistungen > Technik > Erneuerbare Energien und Umwelttechnik > SPF Institut für Solartechnik > Testing > Kollektorliste.ch (uniquement en allemand ou en anglais).
-[^136]: Les prescriptions peuvent être obtenues gratuitement sur www.swissolar.ch > Connaissances > Planification et mise en œuvre > Gestion de la qualité solaire thermique.
-[^137]: La norme SIA 384.201 (2017) peut être consultée gratuitement auprès de l’OFEN ou obtenues contre paiement sur www.shop.sia.ch > Normes européennes > Architecte.
-[^138]: Le ModEnHa 2015 peut être obtenu sur www.endk.ch > Documentation / Archives > Modèle d’encouragement harmonisé des cantons (ModEnHa) > Modèle d’encouragement harmonisé des cantons 2015.
-[^139]: Le MoPEC 2014 peut être obtenu sur www.endk.ch > Documentation / Archives > Bâtiments / MoPEC > MoPEC 2014.
-[^140]: [RO 1999 207, 2002 181 3005 II, 2004 4709, 2006 2411 ch. II 4889 annexe 2 ch 2, 2007 4477 ch. IV 19 4525 ch. II 4, 2008 1223 annexe ch. 2, 2009 3473, 2010 809 6125 ch. II, 2011 1955 annexe ch. 2 3477 4067 4799, 2012 607 4555, 2013 3631 4479 annexe ch. 2 4593 art. 62 al. 2 ch. 2, 2014 611 2193 ch. II 2229 3683, 2015 1415 4781, 2016 2479 ch. II 2729 2871 4617]
-[^141]: Les mod. peuvent être consultées au RO 2017 6889.
+[^120]: Introduit par le ch. I de l’O du 27 fév. 2019, en vigueur depuis le 1er avr. 2019 (RO 2019 913).
+[^121]: Introduit par le ch. I de l’O du 20 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 702).
+[^122]: RS 641.611
+[^123]: RO 2021 589
+[^124]: www.gazenergie.ch > Savoir > Biogaz / gaz renouvelables > 3. Les principes du biogaz > Principes du biogaz – base du projet d’ordonnance sur l’énergie
+[^125]: Introduit par le ch. I de l’O du 20 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 702).
+[^126]: RS 730.03
+[^127]: RS 730.03
+[^128]: RS 510.62
+[^129]: RS 510.624
+[^130]: RS 814.20
+[^131]: RS 923.0
+[^132]: RS 220
+[^133]: La norme peut être obtenue gratuitement sur www.qm-chauffage-bois.ch > Publications > Tome 1: Guide QM, version 2011.
+[^134]: RS 730.02
+[^135]: La norme SN EN 14825 de juillet 2022 pour les climatiseurs, refroidisseurs de liquide et pompes à chaleur peut être consultée gratuitement ou obtenue contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
+[^136]: La norme SN EN 14825 de juillet 2022 pour les climatiseurs, refroidisseurs de liquide et pompes à chaleur peut être obtenue auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
+[^137]: Les explications de la liste des capteurs 12/2021 peuvent être obtenues gratuitement sur www.ost.ch > Forschung und Dienstleistungen > Technik > Erneuerbare Energien und Umwelttechnik > SPF Institut für Solartechnik > Testing > Kollektorliste.ch (uniquement en allemand ou en anglais).
+[^138]: Les prescriptions peuvent être obtenues gratuitement sur www.swissolar.ch > Connaissances > Planification et mise en œuvre > Gestion de la qualité solaire thermique.
+[^139]: La norme SIA 384.201 (2017) peut être consultée gratuitement auprès de l’OFEN ou obtenues contre paiement sur www.shop.sia.ch > Normes européennes > Architecte.
+[^140]: Le ModEnHa 2015 peut être obtenu sur www.endk.ch > Documentation / Archives > Modèle d’encouragement harmonisé des cantons (ModEnHa) > Modèle d’encouragement harmonisé des cantons 2015.
+[^141]: Le MoPEC 2014 peut être obtenu sur www.endk.ch > Documentation / Archives > Bâtiments / MoPEC > MoPEC 2014.
+[^142]: [RO 1999 207, 2002 181 3005 II, 2004 4709, 2006 2411 ch. II 4889 annexe 2 ch 2, 2007 4477 ch. IV 19 4525 ch. II 4, 2008 1223 annexe ch. 2, 2009 3473, 2010 809 6125 ch. II, 2011 1955 annexe ch. 2 3477 4067 4799, 2012 607 4555, 2013 3631 4479 annexe ch. 2 4593 art. 62 al. 2 ch. 2, 2014 611 2193 ch. II 2229 3683, 2015 1415 4781, 2016 2479 ch. II 2729 2871 4617]
+[^143]: Les mod. peuvent être consultées au RO 2017 6889.
