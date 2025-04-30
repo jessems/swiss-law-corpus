@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/352"
 title: "Ordinanza del 3 giugno 2016 sul controllo dei beni utilizzabili a fini civili e militari, dei beni militari speciali e dei beni strategici (Ordinanza sul controllo dei beni a duplice impiego, OBDI)"
 short: "OBDI"
 lang: "it"
-version: "2025-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/352/20250201/it/xml/fedlex-data-admin-ch-eli-cc-2016-352-20250201-it-xml-2.xml"
+version: "2025-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/352/20250501/it/xml/fedlex-data-admin-ch-eli-cc-2016-352-20250501-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sul controllo dei beni utilizzabili a fini civili e militari, <br>d
 
 (Ordinanza sul controllo dei beni a duplice impiego, OBDI)
 
-del 3 giugno 2016 (Stato 1° febbraio 2025)
+del 3 giugno 2016 (Stato 1° maggio 2025)
 
 Il Consiglio federale svizzero,
 
@@ -501,7 +501,7 @@ Gli atti normativi qui appresso sono modificati come segue:
 [^14]: Correzione del 23 ago. 2016 (RU 2016 2969).
 [^15]: RS 311.0
 [^16]: [RU 1997 1704; 1999 2471; 2000 187 art. 21 n. 11; 2002 349 cifra II; 2005 601 all. 7 n. 4337; 2007 1469 all. 4 n. 63; 2008 5525 all. 4 cifra II n. 3; 2009 6937 all. 4 cifra II n. 22; 2011 3981; 2012 1703 all. 6 cifra II n. 1, 1773, 6781 appendice 2 n. 4; 2014 2507, 4553; 2016 493]
-[^17]: Il contenuto dei presenti all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2024/184 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^17]: Il contenuto degli all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2025/229 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
 [^18]: RS 514.541
 [^19]: RS 941.41
 [^20]: Le mod. possono essere consultate alla RU 2016 2195.
