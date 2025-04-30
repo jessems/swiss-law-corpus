@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/763"
 title: "Ordinanza sull'energia del 1° novembre 2017 (OEn)"
 short: "OEn"
 lang: "it"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/763/20250101/it/xml/fedlex-data-admin-ch-eli-cc-2017-763-20250101-it-xml-3.xml"
+version: "2025-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/763/20250501/it/xml/fedlex-data-admin-ch-eli-cc-2017-763-20250501-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza <br>sull’energia
 
 (OEn)
 
-del 1° novembre 2017 (Stato 1° gennaio 2025)
+del 1° novembre 2017 (Stato 1° maggio 2025)
 
 Il Consiglio federale svizzero,
 
@@ -1397,13 +1397,14 @@ L’organo d’esecuzione concede l’accesso ai dati personali e ai dati di per
   - 1. nel sistema di scambio di quote di emissioni (art. 15–21 della legge sul CO<sub>2</sub>),
   - 2. nel quadro della compensazione per i carburanti (art. 28*b*–28*e* della legge sul CO<sub>2</sub>),
   - 3. nel quadro dell’impegno a ridurre le emissioni di gas serra (art. 31–32 della legge sul CO<sub>2</sub>),
-  - 4. nel quadro della restituzione della tassa sul CO<sub>2</sub> ai gestori di impianti di cogenerazione che non partecipano al SSQE e non hanno sottoscritto un impegno di riduzione (art. 32*a* e 32*b* della legge sul CO<sub>2</sub>);
+  - 4. nel quadro della restituzione della tassa sul CO<sub>2</sub> ai gestori di impianti di cogenerazione che non partecipano al SSQE e non hanno sottoscritto un impegno di riduzione (art. 32*a* e 32*b* della legge sul CO<sub>2</sub>),
+  - 5.[^113] nel quadro dell’immissione in commercio di combustibili o carburanti rinnovabili o a basso tenore di emissioni (art. 35*d* della legge del 7 ottobre 1983[^114] sulla protezione dell’ambiente);
 - c.
   all’Ufficio federale dell’aviazione civile per i suoi compiti d’esecuzione:
   - 1. nel quadro della fornitura e miscelazione di carburanti per l’aviazione a basso tenore di emissioni, rinnovabili e sintetici rinnovabili (art. 28*f* della legge sul CO<sub>2</sub>),
-  - 2. nel quadro del Carbon Offsetting and Reduction Scheme for International Aviation di cui all’allegato 16 volume IV della convenzione del 7 dicembre 1944[^113] sull’aviazione civile internazionale;
+  - 2. nel quadro del Carbon Offsetting and Reduction Scheme for International Aviation di cui all’allegato 16 volume IV della convenzione del 7 dicembre 1944[^115] sull’aviazione civile internazionale;
 - d. all’Ufficio federale della dogana e della sicurezza dei confini per l’esecuzione della legislazione sull’imposizione degli oli minerali e la riscossione e il rimborso della tassa sul CO<sub>2</sub>;
-- e. ai Cantoni nella misura in cui ne necessitano per l’esecuzione delle prescrizioni cantonali in materia di edifici (art. 45 LEne e art. 9 della legge sul CO<sub>2</sub>).[^114]
+- e. ai Cantoni nella misura in cui ne necessitano per l’esecuzione delle prescrizioni cantonali in materia di edifici (art. 45 LEne e art. 9 della legge sul CO<sub>2</sub>).[^116]
 
 # Capitolo 11: Esecuzione
 
@@ -1411,7 +1412,7 @@ L’organo d’esecuzione concede l’accesso ai dati personali e ai dati di per
 
 <sup>1</sup> L’UFE esegue la presente ordinanza, nella misura in cui la legge o la presente ordinanza non assegni la competenza ad altro organo.
 
-<sup>2</sup> Altri uffici federali, con l’approvazione dell’UFE, possono concedere contributi di promozione secondo gli articoli 52–54.[^115]
+<sup>2</sup> Altri uffici federali, con l’approvazione dell’UFE, possono concedere contributi di promozione secondo gli articoli 52–54.[^117]
 
 # Capitolo 12: Organo d’esecuzione
 
@@ -1443,9 +1444,9 @@ L’organo d’esecuzione concede l’accesso ai dati personali e ai dati di per
 
 <sup>1</sup> L’anno contabile corrisponde all’anno civile.
 
-<sup>2</sup> Il conto annuale viene redatto conformemente alle prescrizioni del CO[^116] in materia di tenuta della contabilità commerciale e presentazione dei conti e alle «Raccomandazioni concernenti la presentazione dei conti» (Swiss GAAP FER)[^117] della Fondazione per le raccomandazioni concernenti la presentazione dei conti.
+<sup>2</sup> Il conto annuale viene redatto conformemente alle prescrizioni del CO[^118] in materia di tenuta della contabilità commerciale e presentazione dei conti e alle «Raccomandazioni concernenti la presentazione dei conti» (Swiss GAAP FER)[^119] della Fondazione per le raccomandazioni concernenti la presentazione dei conti.
 
-###### Art. 76[^118] Rendiconto
+###### Art. 76[^120] Rendiconto
 
 L’organo d’esecuzione trasmette all’UFE entro il 6 gennaio dell’anno successivo le indicazioni necessarie al rendiconto finanziario dell’Amministrazione federale.
 
@@ -1453,7 +1454,7 @@ L’organo d’esecuzione trasmette all’UFE entro il 6 gennaio dell’anno suc
 
 L’UFE emana direttive concernenti il contenuto e la struttura del preventivo, del catalogo delle prestazioni, del conteggio dei costi di esecuzione e del rendiconto.
 
-# Capitolo 12a:[^119] Disposizioni penali
+# Capitolo 12a:[^121] Disposizioni penali
 
 ###### Art. 77a
 
@@ -1471,25 +1472,25 @@ L’abrogazione e la modifica di altri atti normativi sono disciplinate nell’a
 
 <sup>2</sup> L’etichettatura dell’elettricità per contratti di fornitura pluriennali conclusi prima del 1° novembre 2017 può essere effettuata fino all’anno di fornitura 2020 secondo le disposizioni del diritto previgente.
 
-<sup>3</sup> Il mix del fornitore può essere pubblicato per l’anno di fornitura 2018 entro la fine del 2019 secondo l’articolo 4 capoverso 3.[^120]
+<sup>3</sup> Il mix del fornitore può essere pubblicato per l’anno di fornitura 2018 entro la fine del 2019 secondo l’articolo 4 capoverso 3.[^122]
 
 ###### Art. 80 Disposizione transitoria relativa al rimborso del supplemento rete
 
 Per i consumatori finali non aventi diritto al rimborso secondo l’articolo 39 capoverso 3 primo periodo LEne, che hanno concluso un accordo sugli obiettivi secondo il diritto previgente, a partire dall’entrata in vigore della LEne decade l’obbligo di rispetto della convenzione sugli obiettivi.
 
-###### Art. 80a[^121] Disposizione transitoria della modifica del 20 novembre 2024: garanzie di origine per combustibili e carburanti
+###### Art. 80a[^123] Disposizione transitoria della modifica del 20 novembre 2024: garanzie di origine per combustibili e carburanti
 
-<sup>1</sup> Il servizio di clearing designato dall’industria del gas deve trasmettere entro il 1° gennaio 2025 all’organo d’esecuzione di cui all’articolo 64 LEne i dati che ha trattato fino al 31 dicembre 2024 ai sensi dell’articolo 45*e*dell’ordinanza del 20 novembre 1996[^122] sull’imposizione degli oli minerali nella versione del 1° gennaio 2022[^123].
+<sup>1</sup> Il servizio di clearing designato dall’industria del gas deve trasmettere entro il 1° gennaio 2025 all’organo d’esecuzione di cui all’articolo 64 LEne i dati che ha trattato fino al 31 dicembre 2024 ai sensi dell’articolo 45*e*dell’ordinanza del 20 novembre 1996[^124] sull’imposizione degli oli minerali nella versione del 1° gennaio 2022[^125].
 
 <sup>2</sup> L’organo d’esecuzione rilascia garanzie di origine per le quantità di biogas, bioidrogeno e gas sintetico svizzero prodotte fino al 31 dicembre 2024 e notificate entro il 28 febbraio 2025 al servizio di clearing di cui all’articolo 45*e* dell’ordinanza sull’imposizione degli oli minerali nella versione del 1° gennaio 2022. Le garanzie d’origine sono valide 60 mesi.
 
 <sup>3</sup> L’organo d’esecuzione rilascia garanzie di origine per i certificati esteri non ancora utilizzati di gas rinnovabili che il servizio di clearing ha registrato dal 1° aprile 2021 al 31 dicembre 2024. Le garanzie d’origine sono valide 24 mesi.
 
-<sup>4</sup> L’organo d’esecuzione rilascia garanzie di origine per i certificati esteri di gas rinnovabili che il servizio di clearing ha registrato prima del 31 marzo 2021 e che non sono ancora stati utilizzati, se i proprietari dimostrano che le vigenti esigenze ecologiche sancite nei principi dell’industria svizzera del gas del 1° aprile 2021[^124] per il biogas e altri gas rinnovabili sono state soddisfatte. Le garanzie d’origine sono valide 24 mesi.
+<sup>4</sup> L’organo d’esecuzione rilascia garanzie di origine per i certificati esteri di gas rinnovabili che il servizio di clearing ha registrato prima del 31 marzo 2021 e che non sono ancora stati utilizzati, se i proprietari dimostrano che le vigenti esigenze ecologiche sancite nei principi dell’industria svizzera del gas del 1° aprile 2021[^126] per il biogas e altri gas rinnovabili sono state soddisfatte. Le garanzie d’origine sono valide 24 mesi.
 
 <sup>5</sup> L’organo d’esecuzione rilascia garanzie di origine per i certificati esteri di gas rinnovabili che al 31 dicembre 2024 non sono ancora stati registrati presso il servizio di clearing e le cui sostanze sottostanti sono state prodotte tra il 1° aprile 2021 e il 31 dicembre 2024, se i proprietari dimostrano che le vigenti esigenze ecologiche sancite nei principi dell’industria svizzera del gas per il biogas e altri gas rinnovabili sono state soddisfatte. Le garanzie di origine sono valide dall’importazione dei certificati fino al 31 dicembre 2026.
 
-###### Art. 80b[^125] Disposizione transitoria della modifica del 20 novembre 2024: miglioramento dell’efficienza energetica da parte dei fornitori di elettricità
+###### Art. 80b[^127] Disposizione transitoria della modifica del 20 novembre 2024: miglioramento dell’efficienza energetica da parte dei fornitori di elettricità
 
 <sup>1</sup> I fornitori di elettricità possono chiedere all’UFE entro il 30 aprile 2025 la computabilità per le misure che hanno attuato dal 1° gennaio 2022 al 31 dicembre 2024 e che soddisfano i requisiti di cui all’articolo 51*b* e che non sono considerate non computabili secondo l’articolo 51*c*. Le misure attuate in precedenza e non notificate non sono computabili.
 
@@ -1511,7 +1512,7 @@ Allegato 2
 
 ## 1 Requisiti minimi
 
-- Le garanzie per la geotermia possono essere prestate soltanto se l’impianto previsto rispetterà presumibilmente i requisiti minimi di cui all’allegato 1.4 numero 3 dell’ordinanza del 1° novembre 2017[^126] sulla promozione dell’energia.
+- Le garanzie per la geotermia possono essere prestate soltanto se l’impianto previsto rispetterà presumibilmente i requisiti minimi di cui all’allegato 1.4 numero 3 dell’ordinanza del 1° novembre 2017[^128] sulla promozione dell’energia.
 
 ## 2 Costi d’investimento computabili
 
@@ -1582,12 +1583,12 @@ Allegato 2
 - 3.4.5 Su richiesta, l’UFE accerta se si è in presenza di un successo, un successo parziale o un insuccesso ed eventualmente stabilisce l’ammontare dell’importo da versare in virtù della garanzia per la geotermia. A tal fine esso si orienta ai criteri raccomandati dal gruppo di esperti e al rapporto sui risultati da questo redatto.
 - 3.5 Calcolo dell’importo da versare
 - 3.5.1 In caso di versamento proporzionale l’UFE calcola il relativo importo sulla base di un’analisi del valore attuale netto di tutti gli afflussi e i deflussi di cassa scontati.
-- 3.5.2 I tassi d’interesse calcolatori del capitale si ottengono moltiplicando il capitale necessario all’esercizio per il tasso d’interesse calcolatorio secondo l’allegato 3 dell’ordinanza del 1° novembre 2017[^127] sulla promozione dell’energia.
+- 3.5.2 I tassi d’interesse calcolatori del capitale si ottengono moltiplicando il capitale necessario all’esercizio per il tasso d’interesse calcolatorio secondo l’allegato 3 dell’ordinanza del 1° novembre 2017[^129] sulla promozione dell’energia.
 
 ## 4 Geodati
 
 - 4.1 Il richiedente fornisce a titolo gratuito a swisstopo e al Cantone di ubicazione, entro al massimo sei mesi dopo il rilevamento effettuato secondo le disposizioni tecniche di swisstopo, i rispettivi geodati.
-- 4.2 Nel quadro degli obiettivi della legge del 5 ottobre 2007[^128] sulla geoinformazione e dell’ordinanza del 21 maggio 2008[^129] sulla geologia nazionale swisstopo può utilizzare ed elaborare questi geodati; lo stesso vale per i Cantoni di ubicazione secondo le rispettive regolamentazioni cantonali.
+- 4.2 Nel quadro degli obiettivi della legge del 5 ottobre 2007[^130] sulla geoinformazione e dell’ordinanza del 21 maggio 2008[^131] sulla geologia nazionale swisstopo può utilizzare ed elaborare questi geodati; lo stesso vale per i Cantoni di ubicazione secondo le rispettive regolamentazioni cantonali.
 - 4.3 Se la garanzia per la geotermia viene versata, swisstopo mette a disposizione del pubblico i geodati primari e i geodati primari processati.
 
 Allegato 3
@@ -1618,7 +1619,7 @@ Allegato 3
 
 -
   L’autorità cantonale competente e l’UFAM valutano la domanda in relazione ai seguenti aspetti:
-  - a. adempimento dei requisiti di cui agli articoli 39*a* e 43*a* LPAc[^130] nonché all’articolo 10 LFSP[^131];
+  - a. adempimento dei requisiti di cui agli articoli 39*a* e 43*a* LPAc[^132] nonché all’articolo 10 LFSP[^133];
   - b. economicità delle misure.
 
 ## 3 Costi computabili
@@ -1657,7 +1658,7 @@ Allegato 5
 
 # Calcolo del plusvalore lordo
 
-Per le imprese che soggiacciono alla revisione ordinaria secondo l’articolo 727 capoverso 1 CO[^132] (art. 43 cpv. 1), il plusvalore lordo si calcola nel modo seguente:
+Per le imprese che soggiacciono alla revisione ordinaria secondo l’articolo 727 capoverso 1 CO[^134] (art. 43 cpv. 1), il plusvalore lordo si calcola nel modo seguente:
 
 - a. secondo il procedimento della sottrazione:
 
@@ -1717,8 +1718,8 @@ La sostituzione viene promossa se sono soddisfatte le seguenti condizioni:
   la copertura dei picchi di carico dell’intero impianto con combustibili fossili non supera la seguente percentuale del fabbisogno annuo complessivo di calore per il riscaldamento e l’acqua calda:
   - – 0 per cento per un intero impianto con una potenza termica nominale pari al massimo a 100 kW,
   - – 10 per cento per un intero impianto con una potenza termica nominale superiore a 100 kW;
-- c. è dimostrato che la norma di gestione della qualità per gli impianti termici a legna[^133] è applicata in modo completo ed entro il termine stabilito;
-- d. per le caldaie a legna con potenza termica nominale fino a 500 kW e dotate di un sistema di distribuzione del calore, è disponibile una dichiarazione di conformità secondo l’articolo 7 dell’ordinanza del 1° novembre 2017[^134] sull’efficienza energetica in combinato disposto con l’allegato 1.20 di detta ordinanza;
+- c. è dimostrato che la norma di gestione della qualità per gli impianti termici a legna[^135] è applicata in modo completo ed entro il termine stabilito;
+- d. per le caldaie a legna con potenza termica nominale fino a 500 kW e dotate di un sistema di distribuzione del calore, è disponibile una dichiarazione di conformità secondo l’articolo 7 dell’ordinanza del 1° novembre 2017[^136] sull’efficienza energetica in combinato disposto con l’allegato 1.20 di detta ordinanza;
 - e. l’impianto di riscaldamento a legna automatico dispone di una misurazione a regola d’arte dell’elettricità e del calore.
 
 #### 1.1.2 Restrizioni
@@ -1746,7 +1747,7 @@ Al calcolo dei contributi si applica quanto segue:
 
 La sostituzione viene promossa se sono soddisfatte le seguenti condizioni:
 
-- a. la potenza termica nominale della pompa di calore è superiore a 70 kW in corrispondenza del punto di funzionamento A-7/W34 secondo la norma SN EN 14825, luglio 2022[^135];
+- a. la potenza termica nominale della pompa di calore è superiore a 70 kW in corrispondenza del punto di funzionamento A-7/W34 secondo la norma SN EN 14825, luglio 2022[^137];
 - b. la pompa di calore è una pompa di calore a motore elettrico;
 - c.
   la copertura dei picchi di carico dell’intero impianto con combustibili fossili non supera la seguente percentuale del fabbisogno annuo complessivo di calore per il riscaldamento e l’acqua calda:
@@ -1773,7 +1774,7 @@ Al calcolo dei contributi si applica quanto segue:
 
 La sostituzione viene promossa se sono soddisfatte le seguenti condizioni:
 
-- a. la potenza termica nominale della pompa di calore è superiore a 70 kW in corrispondenza del punto di funzionamento salamoia/acqua B0/W34 o acqua/acqua W10/W34 secondo la norma SN EN 14825, luglio 2022[^136];
+- a. la potenza termica nominale della pompa di calore è superiore a 70 kW in corrispondenza del punto di funzionamento salamoia/acqua B0/W34 o acqua/acqua W10/W34 secondo la norma SN EN 14825, luglio 2022[^138];
 - b. la pompa di calore è una pompa di calore a motore elettrico;
 - c.
   la copertura dei picchi di carico dell’intero impianto con combustibili fossili non supera la seguente percentuale del fabbisogno annuo complessivo di calore per il riscaldamento e l’acqua calda:
@@ -1834,9 +1835,9 @@ L’installazione di nuovi impianti di collettori solari termici e l’ampliamen
   la copertura dei picchi di carico dell’intero impianto con combustibili fossili non supera la seguente percentuale del fabbisogno annuo complessivo di calore per il riscaldamento e l’acqua calda:
   - – 0 per cento per un intero impianto con una potenza termica nominale pari al massimo a 100 kW,
   - – 10 per cento per un intero impianto con una potenza termica nominale superiore a 100 kW;
-- d. i collettori rispondono ai criteri secondo le spiegazioni che figurano nella lista collettori 12/2021[^137];
+- d. i collettori rispondono ai criteri secondo le spiegazioni che figurano nella lista collettori 12/2021[^139];
 - e. è disponibile una garanzia di prestazione validata (GPV) di Swissolar/SvizzeraEnergia;
-- f. l’impianto dispone di una sorveglianza attiva secondo le disposizioni di Swissolar[^138].
+- f. l’impianto dispone di una sorveglianza attiva secondo le disposizioni di Swissolar[^140].
 
 ### 2.2 Restrizioni
 
@@ -1863,7 +1864,7 @@ La promozione è destinata alla sostituzione di impianti di riscaldamento a olio
 
 La sostituzione viene promossa se sono soddisfatte le seguenti condizioni:
 
-- a. il riscaldamento da sostituire è indispensabile per generare la potenza termica necessaria per raggiungere la temperatura ambiente standard secondo la norma SIA 384.201(2017)[^139];
+- a. il riscaldamento da sostituire è indispensabile per generare la potenza termica necessaria per raggiungere la temperatura ambiente standard secondo la norma SIA 384.201(2017)[^141];
 - b. l’impianto di riscaldamento da sostituire è impiegato per coprire oltre il 50 per cento del fabbisogno termico per il riscaldamento dell’edificio (riscaldamento principale);
 - c. vengono sostituiti tutti i riscaldamenti decentralizzati nell’edificio, ad eccezione dei radiatori scaldasalviette;
 - d. qualora non sia possibile disinstallare un riscaldamento elettrico a pavimento o ciò risulti eccessivamente oneroso, questo sarà separato in modo permanente dall’approvvigionamento elettrico.
@@ -1889,15 +1890,16 @@ Al calcolo dei contributi si applica quanto segue:
 
 La promozione è destinata a:
 
-- a. risanamenti completi di edifici con misure individuali secondo la misura <br> M-01 (Isolamento termico di facciate, tetti, pareti e pavimenti dal terreno) del Modèle d’encouragement harmonisé des cantons 2015[^140] (ModEnHa 2015);
+- a. risanamenti completi di edifici con misure individuali secondo la misura <br> M-01 (Isolamento termico di facciate, tetti, pareti e pavimenti dal terreno) del Modèle d’encouragement harmonisé des cantons 2015[^142] (ModEnHa 2015);
 - b. risanamenti completi di edifici in più tappe secondo la misura M-10 (Miglioramento della classe CECE dell’involucro dell’edificio e dell’efficienza energetica complessiva) o la misura M-11 (Riduzione del fabbisogno di riscaldamento e dell’energia per il riscaldamento) del ModEnHa 2015.
 
 ### 4.2 Condizioni
 
-- 4.2.1 I risanamenti di edifici vengono promossi se è soddisfatta una o più delle seguenti condizioni:
-- a. dopo il risanamento, almeno il 90 per cento della facciata e del tetto, ad eccezione della parete e del pavimento contro terra, è isolato termicamente secondo i requisiti della misura M-01 del ModEnHa 2015;
-- b. dopo il risanamento, all’edificio è attribuita la classe di efficienza CECE C o B per l’involucro dell’edificio;
-- c. dopo il risanamento, il fabbisogno termico per il riscaldamento dell’edificio è inferiore al 150 per cento del valore limite per il fabbisogno termico per il riscaldamento dei nuovi edifici secondo il modello di prescrizioni energetiche dei Cantoni 2014 (MoPEC)[^141].
+- 4.2.1
+  I risanamenti di edifici vengono promossi se è soddisfatta una o più delle seguenti condizioni:
+  - a. dopo il risanamento, almeno il 90 per cento della facciata e del tetto, ad eccezione della parete e del pavimento contro terra, è isolato termicamente secondo i requisiti della misura M-01 del ModEnHa 2015;
+  - b. dopo il risanamento, all’edificio è attribuita la classe di efficienza CECE C o B per l’involucro dell’edificio;
+  - c. dopo il risanamento, il fabbisogno termico per il riscaldamento dell’edificio è inferiore al 150 per cento del valore limite per il fabbisogno termico per il riscaldamento dei nuovi edifici secondo il modello di prescrizioni energetiche dei Cantoni 2014 (MoPEC)[^143].
 - 4.2.2. Il Cantone stabilisce quali risanamenti di edifici secondo il numero 4.2.1 intende promuovere.
 
 ### 4.3 Restrizioni
@@ -1929,13 +1931,13 @@ Allegato 7
 
 I
 
-L’ordinanza del 7 dicembre 1998[^142] sull’energia è abrogata.
+L’ordinanza del 7 dicembre 1998[^144] sull’energia è abrogata.
 
 II
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-...[^143]
+...[^145]
 
 [^1]: RS 730.0
 [^2]: RS 734.7
@@ -2046,37 +2048,39 @@ Gli atti normativi qui appresso sono modificati come segue:
 [^107]: Introdotto dalla cifra I dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6121).
 [^108]: Introdotta dalla cifra I dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 702).
 [^109]: Introdotto dalla cifra I dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 702).
-[^110]: Nuovo testo giusta l’all. 2 n. II 74 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^110]: Nuovo testo giusta l’all. 2 cifra II n. 74 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
 [^111]: RS 641.71
 [^112]: RS 730.02
-[^113]: RS 0.748.0
-[^114]: Introdotto dalla cifra I dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 702).
-[^115]: La correzione del 25 lug. 2024 concerne soltanto il testo francese (RU 2024 386).
-[^116]: RS 220
-[^117]: www.fer.ch
-[^118]: Nuovo testo giusta la cifra I dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6121).
-[^119]: Introdotto dalla cifra I dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 702).
-[^120]: Introdotto dalla cifra I dell’O del 27 feb. 2019, in vigore dal 1° apr. 2019 (RU 2019 913).
+[^113]: Introdotta dall’art. 10 n. 1 dell’O del 2 apr. 2025 sull’immissione in commercio di combustibili e carburanti rinnovabili o a basso tenore di emissioni, in vigore dal 1° mag. 2025 (RU 2025 250).
+[^114]: RS 814.01
+[^115]: RS 0.748.0
+[^116]: Introdotto dalla cifra I dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 702).
+[^117]: La correzione del 25 lug. 2024 concerne soltanto il testo francese (RU 2024 386).
+[^118]: RS 220
+[^119]: www.fer.ch
+[^120]: Nuovo testo giusta la cifra I dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6121).
 [^121]: Introdotto dalla cifra I dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 702).
-[^122]: RS 641.611
-[^123]: RU 2021 589
-[^124]: www.gazenergie.ch > Sapere > Biogas / gas rinnovabili > 3. Principi applicati al biogas > Biogas-Grundsätze – Basis für den Entwurf der Energieverordnung (non disponibile in italiano)
-[^125]: Introdotto dalla cifra I dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 702).
-[^126]: RS 730.03
-[^127]: RS 730.03
-[^128]: RS 510.62
-[^129]: RS 510.624
-[^130]: RS 814.20
-[^131]: RS 923.0
-[^132]: RS 220
-[^133]: La norma può essere ottenuta gratuitamente all’indirizzo Internet www.qmholzheizwerke.ch > Publikationen > Band 1: Q-Leitfaden, versione 2011.
-[^134]: RS 730.02
-[^135]: La norma SN EN 14825 del luglio 2022 su condizionatori d’aria, refrigeratori di liquidi e pompe di calore può essere consultata gratuitamente od ottenuta a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^136]: La norma SN EN 14825 del luglio 2022 su condizionatori d’aria, refrigeratori di liquidi e pompe di calore può essere consultata gratuitamente od ottenuta a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^137]: Le spiegazioni possono essere ottenute gratuitamente all’indirizzo Internet www.ost.ch > Forschung und Dienstleistung > Technik > Erneuerbare Energien und Umwelttechnik > SPF Institut für Solartechnik > Testing > Kollektorliste.ch.
-[^138]: Le disposizioni possono essere ottenute gratuitamente all’indirizzo Internet www.swissolar.ch/it > Know-how > Progettazione e realizzazione > Gestione qualità solare termico.
-[^139]: La norma SIA 384.201 (2017) può essere consultata gratuitamente presso l’UFE od ottenuta a pagamento all’indirizzo Internet www.shop.sia.ch > Europäische Normen > Architekt.
-[^140]: Il ModEnHa può essere consultato all’indirizzo Internet www.endk.ch/it > Documentazione > Modèle d’encouragement harmonisé des cantons (ModEnHa) > Modèle d’encouragement harmonisé des cantons 2015.
-[^141]: Il MoPEC può essere consultato all’indirizzo Internet www.endk.ch/it > Documentazione > Edifici / MoPEC > MoPEC.
-[^142]: [RU 1999 207; 2002 181, 3005 II; 2004 4709; 2006 2411 cifra II n. 4889 all. 2 n. 2; 2007 4477 cifra IV n. 19, 4525 cifra II n. 4; 2008 1223 all. n. 2; 2009 3473; 2010 809, 6125 cifra II; 2011 1955 all. n. 2, 3477, 4067, 4799; 2012 607, 4555; 2013 3631, 4479 all. n. 2, 4593 art. 62 cpv. 2 n. 2; 2014 611, 2193 cifra II n. 2229, 3683; 2015 1415, 4781; 2016 2479 cifra II n. 2729, 2871, 4617]
-[^143]: Le mod. possono essere consultate alla RU 2017 6889.
+[^122]: Introdotto dalla cifra I dell’O del 27 feb. 2019, in vigore dal 1° apr. 2019 (RU 2019 913).
+[^123]: Introdotto dalla cifra I dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 702).
+[^124]: RS 641.611
+[^125]: RU 2021 589
+[^126]: www.gazenergie.ch > Sapere > Biogas / gas rinnovabili > 3. Principi applicati al biogas > Biogas-Grundsätze – Basis für den Entwurf der Energieverordnung (non disponibile in italiano)
+[^127]: Introdotto dalla cifra I dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 702).
+[^128]: RS 730.03
+[^129]: RS 730.03
+[^130]: RS 510.62
+[^131]: RS 510.624
+[^132]: RS 814.20
+[^133]: RS 923.0
+[^134]: RS 220
+[^135]: La norma può essere ottenuta gratuitamente all’indirizzo Internet www.qmholzheizwerke.ch > Publikationen > Band 1: Q-Leitfaden, versione 2011.
+[^136]: RS 730.02
+[^137]: La norma SN EN 14825 del luglio 2022 su condizionatori d’aria, refrigeratori di liquidi e pompe di calore può essere consultata gratuitamente od ottenuta a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^138]: La norma SN EN 14825 del luglio 2022 su condizionatori d’aria, refrigeratori di liquidi e pompe di calore può essere consultata gratuitamente od ottenuta a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^139]: Le spiegazioni possono essere ottenute gratuitamente all’indirizzo Internet www.ost.ch > Forschung und Dienstleistung > Technik > Erneuerbare Energien und Umwelttechnik > SPF Institut für Solartechnik > Testing > Kollektorliste.ch.
+[^140]: Le disposizioni possono essere ottenute gratuitamente all’indirizzo Internet www.swissolar.ch/it > Know-how > Progettazione e realizzazione > Gestione qualità solare termico.
+[^141]: La norma SIA 384.201 (2017) può essere consultata gratuitamente presso l’UFE od ottenuta a pagamento all’indirizzo Internet www.shop.sia.ch > Europäische Normen > Architekt.
+[^142]: Il ModEnHa può essere consultato all’indirizzo Internet www.endk.ch/it > Documentazione > Modèle d’encouragement harmonisé des cantons (ModEnHa) > Modèle d’encouragement harmonisé des cantons 2015.
+[^143]: Il MoPEC può essere consultato all’indirizzo Internet www.endk.ch/it > Documentazione > Edifici / MoPEC > MoPEC.
+[^144]: [RU 1999 207; 2002 181, 3005 II; 2004 4709; 2006 2411 cifra II n. 4889 all. 2 n. 2; 2007 4477 cifra IV n. 19, 4525 cifra II n. 4; 2008 1223 all. n. 2; 2009 3473; 2010 809, 6125 cifra II; 2011 1955 all. n. 2, 3477, 4067, 4799; 2012 607, 4555; 2013 3631, 4479 all. n. 2, 4593 art. 62 cpv. 2 n. 2; 2014 611, 2193 cifra II n. 2229, 3683; 2015 1415, 4781; 2016 2479 cifra II n. 2729, 2871, 4617]
+[^145]: Le mod. possono essere consultate alla RU 2017 6889.
