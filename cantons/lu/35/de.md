@@ -3,658 +3,283 @@ jurisdiction: "LU"
 number: "35"
 title: "Geschäftsordnung des Regierungsrates"
 lang: "de"
-version: "2021-08-01"
-source: "https://www.lexfind.ch/tolv/207821/de"
+version: "2025-05-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/35/versions/4429/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10243"
-format: "pdf"
+format: "lexwork"
 ---
 
-Nr. 35
-Geschäftsordnung
-des Regierungsrates
+35
+
+Geschäftsordnung<br>des Regierungsrates
+
 (GORR)
-vom 26. August 2014 (Stand 1. August 2021)
+
+vom 26.08.2014 (Stand 01.05.2025)
 
 Der Regierungsrat des Kantons Luzern,
-gestützt auf § 12 des Organisationsgesetzes vom 13. März 19951,
+
+gestützt auf § 12 des Organisationsgesetzes vom 13. März 1995[^1],
+
 auf Antrag der Staatskanzlei,
+
 beschliesst:
 
-1 Regierungspräsident oder -präsidentin
-§ 1
-1
+# 1 Regierungspräsident oder -präsidentin
 
-Der Regierungspräsident oder die Regierungspräsidentin führt den Vorsitz im Regierungsrat.
-2
+###### § 1
 
-Er oder sie sorgt dafür, dass
-a.
-die Aufgaben des Regierungsrates rechtzeitig und zweckmässig an die Hand genommen und abgeschlossen werden,
-b.
-die Verhandlungen des Regierungsrates ordnungsgemäss vorbereitet werden,
-c.
-die Aufsicht des Regierungsrates über die kantonale Verwaltung zweckmässig organisiert und ausgeübt wird.
-3
-Dem Regierungspräsidenten oder der Regierungspräsidentin steht für die Erfüllung seiner oder ihrer Aufgaben der Staatsschreiber oder die Staatsschreiberin mit der Staatskanzlei zur Verfügung.
+<sup>1</sup> Der Regierungspräsident oder die Regierungspräsidentin führt den Vorsitz im Regierungsrat.
 
-1
+<sup>2</sup> Er oder sie sorgt dafür, dass
 
-*
+- a. die Aufgaben des Regierungsrates rechtzeitig und zweckmässig an die Hand genommen und abgeschlossen werden,
+- b. die Verhandlungen des Regierungsrates ordnungsgemäss vorbereitet werden,
+- c. die Aufsicht des Regierungsrates über die kantonale Verwaltung zweckmässig organisiert und ausgeübt wird.
 
-SRL Nr. 20
-Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses.
+<sup>3</sup> Dem Regierungspräsidenten oder der Regierungspräsidentin steht für die Erfüllung seiner oder ihrer Aufgaben der Staatsschreiber oder die Staatsschreiberin mit der Staatskanzlei zur Verfügung.
+
+# 2 Allgemeine Bestimmungen
+
+###### § 2 Sitzungen, Teilnahmepflicht
+
+<sup>1</sup> Der Regierungsrat behandelt seine Geschäfte an Sitzungen. Vorbehalten bleiben die Zirkulationsbeschlüsse gemäss § 17.
+
+<sup>2</sup> Die Mitglieder des Regierungsrates sind verpflichtet, an den Sitzungen teilzunehmen.
+
+###### § 3 Sitzungsdaten, Einberufung
+
+<sup>1</sup> Die Staatskanzlei legt die ordentlichen Sitzungsdaten nach Rücksprache mit den Departementen für vier Jahre in einem Sitzungsplan fest. Der Sitzungsplan wird jährlich nachgeführt.
+
+<sup>2</sup> Der Regierungspräsident oder die Regierungspräsidentin kann von sich aus oder auf Verlangen eines Mitglieds des Regierungsrates ausserordentliche Sitzungen festsetzen.
+
+<sup>3</sup> Der Regierungsrat wird gestützt auf den Sitzungsplan oder im Auftrag des Regierungspräsidenten oder der Regierungspräsidentin vom Staatsschreiber oder von der Staatsschreiberin zu Sitzungen einberufen.
+
+###### § 4 Vertretung der Geschäfte
+
+<sup>1</sup> Jedes Mitglied des Regierungsrates vertritt die Geschäfte aus dem Aufgabenbereich seines Departementes, der Staatsschreiber oder die Staatsschreiberin diejenigen aus dem Aufgabenbereich der Staatskanzlei.
+
+###### § 4a \* Offenlegung der Interessenbindungen
+
+<sup>1</sup> Jedes Mitglied des Regierungsrates und der Staatsschreiber oder die Staatsschreiberin legt zu Beginn der Amtsdauer und bei Veränderungen die Interessenbindungen, die das Amt betreffen könnten, offen. Die Interessenbindungen werden im Internet veröffentlicht.
+
+<sup>2</sup> Bevor sie sich an Sitzungen zu einem Geschäft äussern, das ihre Interessen oder die Interessen Dritter, zu denen sie eine wesentliche persönliche, wirtschaftliche oder rechtliche Beziehung haben, unmittelbar berührt, legen sie ihre Interessenbindung offen.
+
+###### § 5 Stellvertretung, Ausstandsfolgen
+
+<sup>1</sup> Ist ein Mitglied des Regierungsrates oder der Staatsschreiber oder die Staatsschreiberin verhindert oder im Ausstand, handelt der Stellvertreter oder die Stellvertreterin.
+
+<sup>2</sup> Wer im Ausstand ist, beteiligt sich beim betreffenden Geschäft weder an der Beratung noch an der Beschlussfassung und verlässt das Sitzungszimmer. § 14 Absatz 1d des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^2] bleibt vorbehalten.
+
+<sup>3</sup> Der Ausstand ist im Protokoll zu vermerken.
+
+###### § 6 Überweisung von Eingaben
+
+<sup>1</sup> Alle Eingaben an den Regierungsrat werden von der Staatskanzlei dem zuständigen Departement oder der Staatskanzlei zur Antragstellung an den Regierungsrat oder zur direkten Erledigung überwiesen. \*
+
+<sup>2</sup> Eingaben, die für den Regierungsrat von besonderem Interesse sind oder zu deren Erledigung keine weiteren Abklärungen erforderlich sind, werden dem Regierungsrat an einer Sitzung eröffnet.
+
+<sup>3</sup> Die Staatskanzlei führt eine Eingangs- und Überweisungskontrolle.
+
+###### § 7 Weibeldienst
+
+<sup>1</sup> Der Standesweibel oder die Standesweibelin erfüllt für den Regierungsrat den Weibeldienst.
+
+<sup>2</sup> Die Staatskanzlei legt die Einsätze des Standesweibels oder der Standesweibelin nach Rücksprache mit den Mitgliedern des Regierungsrates unter Berücksichtigung der Einsätze für den Kantonsratspräsidenten oder die Kantonsratspräsidentin fest.
+
+# 3 Vorbereitung der Sitzungen
+
+###### § 8 Vorlage der Geschäfte
+
+<sup>1</sup> Die Geschäfte, welche die Departemente und die Staatskanzlei dem Regierungsrat unterbreiten, setzen sich aus den Beschlussentwürfen und den Beratungsunterlagen zusammen.
+
+<sup>2</sup> Die Beschlussentwürfe gelten als Anträge des Departementes oder der Staatskanzlei an den Regierungsrat zur Geschäftserledigung. Sie sind in der Form abzufassen, in der sie vom Regierungsrat beschlossen werden sollen.
+
+<sup>3</sup> Über Ergebnisse von Mitberichtsverfahren ist der Regierungsrat bei der Antragstellung in Kenntnis zu setzen. \*
+
+###### § 9 Traktandenliste
+
+<sup>1</sup> Die Staatskanzlei erstellt auf der Basis der Eingaben aus den Departementen und der Staatskanzlei die Traktandenliste.
+
+<sup>2</sup> Die Traktandenliste gliedert sich in die Geschäftsgruppen A bis D. Die Departemente und die Staatskanzlei vermerken bei der Eingabe eines Geschäfts, in welche Gruppe dieses einzuteilen ist. Die Gruppen sind wie folgt definiert:
+
+- a. \* Die Gruppe A umfasst die Geschäfte, die aus rechtlichen oder inhaltlichen Gründen besonders vertraulich zu behandeln sind und in die nur Personen gemäss § 10 Absatz 2 Einsicht haben.
+- b. \* Die Gruppe B umfasst die weiteren vertraulichen Geschäfte, in die gemäss § 10 Absatz 3 nur eingeschränkt Einsicht gewährt werden darf. Dazu gehören insbesondere vertrauliche Aussprachen, Personalgeschäfte und Beschwerdeentscheide.
+- c. \* Die Gruppe C umfasst die Geschäfte mit möglichem Diskussionsbedarf. Dies sind Aussprache- und Planungsgeschäfte, alle Geschäfte zuhanden des Kantonsrates, wie Botschaften und Stellungnahmen zu Vorstössen, sowie Verordnungen, Vollmachtschreiben und Vernehmlassungen.
+- d. Die Gruppe D umfasst die Geschäfte, die gestützt auf die Beratungsunterlagen ohne Diskussion erledigt werden können.
+
+<sup>3</sup> Für die Traktandierung der Geschäfte innerhalb einer Gruppe gilt in der Regel die folgende Reihenfolge:
+
+- 1. \* …
+- 2. Geschäfte aus dem Departement des Vizepräsidenten oder der Vizepräsidentin,
+- 3. Geschäfte aus den Departementen, geordnet nach Amtsalter der weiteren Regierungsrätinnen und -räte,
+- 4. Geschäfte des Regierungspräsidenten oder der Regierungspräsidentin,
+- 5. Geschäfte der Staatskanzlei.
+
+###### § 10 Geschäftsführung und Einsicht in die Geschäfte
+
+<sup>1</sup> Die Geschäfte des Regierungsrates werden in einem elektronischen Geschäftsverwaltungssystem geführt.
+
+<sup>2</sup> Einsicht in alle Geschäfte haben die Mitglieder des Regierungsrates, der Staatsschreiber oder die Staatsschreiberin, der Rechtskonsulent oder die Rechtskonsulentin, der Protokollführer oder die Protokollführerin und der Leiter oder die Leiterin des Sekretariates des Regierungsrates. \*
+
+<sup>3</sup> Über die generelle oder einzelfallweise Berechtigung weiterer Personen entscheidet der zuständige Departementsvorsteher oder die zuständige Departementsvorsteherin beziehungsweise der Staatsschreiber oder die Staatsschreiberin. Die Berechtigung zur generellen Einsichtnahme in die vertraulichen Geschäfte der Gruppe B erteilt der Regierungsrat. Die Berechtigung zur Einsichtnahme in besonders vertrauliche Geschäfte der Gruppe A darf keinen weiteren Personen als den in Absatz 2 genannten erteilt werden. Die Staatskanzlei führt über die Erlaubnis zur Einsichtnahme in vertrauliche Geschäfte Protokoll. \*
+
+<sup>4</sup> Besondere Beilagen zu Geschäften, wie Pläne oder Modelle, können vom zuständigen Departement oder der Staatskanzlei im Regierungsratssaal aufgelegt werden.
+
+###### § 11 Bereinigungen vor der Sitzung
+
+<sup>1</sup> Haben die Departemente oder die Staatskanzlei zu einem Geschäft einen Einwand, der im Regierungsrat voraussichtlich keiner Diskussion bedarf, melden sie diesen soweit möglich vor der Sitzung schriftlich dem antragstellenden Departement. Die Einsichtsberechtigten gemäss § 10 Absatz 2 sind dabei mit Kopie zu informieren.
+
+# 4 Sitzungsablauf
+
+###### § 12 Reihenfolge der Geschäfte
+
+<sup>1</sup> Zu Beginn der Sitzung des Regierungsrates findet ein Informations- und Meinungsaustausch über nicht traktandierte Themen statt. Die Mitglieder und der Staatsschreiber oder die Staatsschreiberin orientieren insbesondere über bedeutende Geschäfte und wichtige Vorgänge in ihren Organisationseinheiten, in den Organisationen mit kantonaler Beteiligung und in interkantonalen Gremien sowie über wichtige Veranstaltungen und Medienauftritte. Weiter werden die übrigen ständigen Traktanden behandelt und es wird über Ordnungsanträge entschieden (Ergänzung der Traktandenliste, Verschiebung traktandierter Geschäfte, Beizug von Sachverständigen usw.). \*
+
+<sup>2</sup> Anschliessend werden die Geschäfte auf der Traktandenliste in der Reihenfolge A bis D behandelt. In dringenden Fällen oder aus sitzungsorganisatorischen Gründen kann der Regierungsrat von dieser Reihenfolge abweichen. \*
+
+###### § 13 Behandlung der Geschäfte
+
+<sup>1</sup> Die Geschäfte der Gruppe A sowie Aussprachegeschäfte sind vor der Beschlussfassung zu beraten. Im Übrigen gelten die Geschäfte als gemäss Antrag beschlossen, sofern kein Einspruch erhoben wird. \*
+
+<sup>2</sup> … \*
+
+<sup>3</sup> Bei der Beratung von Geschäften erhält zuerst das zuständige Regierungsratsmitglied oder der Staatsschreiber oder die Staatsschreiberin das Wort. Danach ist die Diskussion frei. Wird kein Einspruch gegen einen Antrag erhoben, gilt er ohne Abstimmung als angenommen.
+
+###### § 14 Verschiebung eines Geschäfts
+
+<sup>1</sup> Verlangt ein Mitglied des Regierungsrates die Verschiebung eines Geschäfts, wird darüber an der nächsten Sitzung Beschluss gefasst. Ein solches Begehren können auch Mitglieder stellen, die nicht an der Sitzung teilnehmen. Der Staatsschreiber oder die Staatsschreiberin und der Rechtskonsulent oder die Rechtskonsulentin können die Verschiebung eines Geschäfts beantragen. Nach zweimaliger Verschiebung hat der Regierungsrat das Geschäft entweder zu behandeln oder über das weitere Vorgehen Beschluss zu fassen.
+
+###### § 15 Beschlussfassung
+
+<sup>1</sup> Der Regierungsrat fasst seine Beschlüsse in offener Abstimmung.
+
+<sup>2</sup> Abwesende Mitglieder des Regierungsrates können weder stimmen noch sich bei der Stimmabgabe vertreten lassen.
+
+<sup>3</sup> Zieht der Regierungsrat zu seinen Sitzungen Sachverständige bei, fasst er zur Wahrung des Sitzungsgeheimnisses keine Beschlüsse in Anwesenheit dieser Personen.
+
+###### § 16 Rückkommen
+
+<sup>1</sup> Der Regierungsrat kann auf einen Beschluss zurückkommen, wenn dieser noch nicht rechtskräftig ist und mindestens zwei Mitglieder dem Rückkommensantrag zustimmen.
+
+###### § 17 Zirkulationsbeschlüsse
+
+<sup>1</sup> In dringenden Fällen können auf Antrag eines Mitglieds des Regierungsrates oder des Staatsschreibers oder der Staatsschreiberin Zirkulationsbeschlüsse gefasst werden.
+
+<sup>2</sup> Die Beschlussentwürfe sind allen Mitgliedern des Regierungsrates auf elektronischem Weg vorzulegen. Die zugehörigen Beratungsunterlagen sind beizufügen. \*
+
+# 5 Protokoll
+
+###### § 18 Bestandteile und Genehmigung
+
+<sup>1</sup> Das Protokoll der Sitzung des Regierungsrates besteht aus den Beschlüssen, den Protokollnotizen und den vertraulichen Protokollen. \*
+
+<sup>2</sup> Die Protokollnotizen und die vertraulichen Protokolle werden in der Regel an der folgenden Sitzung genehmigt. \*
+
+###### § 19 Protokollnotizen und vertrauliche Protokolle
+
+<sup>1</sup> In den Protokollnotizen werden die Änderungsanträge und -beschlüsse mit den wichtigsten Begründungen zu den einzelnen Geschäften der Gruppen C und D aufgeführt. \*
+
+<sup>2</sup> Das vertrauliche Protokoll umfasst den Informations- und Meinungsaustausch gemäss § 12 Absatz 1 sowie die Änderungsanträge und -beschlüsse mit den wichtigsten Begründungen zu den Geschäften der Gruppe B. Zu den besonders vertraulichen Geschäften der Gruppe A wird ein separates vertrauliches Protokoll erstellt. \*
+
+<sup>3</sup> Die Mitglieder des Regierungsrates, der Staatsschreiber oder die Staatsschreiberin, der Rechtskonsulent oder die Rechtskonsulentin, der Protokollführer oder die Protokollführerin und der Leiter oder die Leiterin des Sekretariates des Regierungsrates haben Einsicht in die Protokollnotizen und die vertraulichen Protokolle. Weitere Personen erhalten diese, soweit sie gemäss § 10 Absatz 3 zur Einsichtnahme in die betreffenden Geschäfte berechtigt sind. \*
+
+# 6 Ausfertigung, Zustellung und Veröffentlichung der Beschlüsse
+
+###### § 20 Ausfertigung und Zustellung der Beschlüsse
+
+<sup>1</sup> Beschlüsse, die in der Form eines formellen Regierungsratsbeschlusses ergehen, werden vom Staatsschreiber oder von der Staatsschreiberin oder vom Protokollführer oder von der Protokollführerin unterzeichnet. Sie werden den Beteiligten in der Regel durch Zustellung von Kopien mitgeteilt.
+
+<sup>2</sup> Vorlagen des Regierungsrates an den Kantonsrat, Berichte an die Stimmberechtigten, rechtsetzende Erlasse und Wahlurkunden sind vom Regierungspräsidenten oder von der Regierungspräsidentin und vom Staatsschreiber oder von der Staatsschreiberin zu unterzeichnen. Ist der Staatsschreiber oder die Staatsschreiberin verhindert, unterzeichnet an seiner oder ihrer Stelle der Protokollführer oder die Protokollführerin.
+
+<sup>3</sup> Beschlüsse in der Form von Briefen (z.B. Vollmachtschreiben) und Wahlurkunden sind den Adressatinnen und Adressaten im Original zuzustellen.
+
+###### § 21 Veröffentlichung von Beschlüssen
+
+<sup>1</sup> Die Beschlüsse des Regierungsrates, deren Publikation durch die Rechtsordnung vorgeschrieben ist oder die von allgemeinem Interesse sind, sind der Staatskanzlei vom zuständigen Departement zur Veröffentlichung im Luzerner Kantonsblatt oder in der Gesetzessammlung des Kantons Luzern zuzustellen.
+
+<sup>2</sup> Die Leitentscheide des Regierungsrates werden in der Datenbank des Kantonsgerichtes über die Luzerner Gerichts- und Verwaltungsentscheide veröffentlicht. Mit Ermächtigung des Regierungsrates kann die Staatskanzlei Entscheide oder andere Beschlüsse ganz oder auszugsweise auch in andern Publikationsorganen veröffentlichen.
+
+# 7 Ergänzende Vorschriften
+
+###### § 22 Richtlinien des Regierungsrates zur Vorbereitung der Geschäfte
+
+<sup>1</sup> Der Regierungsrat stellt im Einvernehmen mit der Redaktionskommission des Kantonsrates Richtlinien über die Gesetzestechnik auf.
+
+<sup>2</sup> … \*
+
+###### § 23 Weisungen der Staatskanzlei
+
+<sup>1</sup> Einzelheiten zur Überweisung von Eingaben, zur Darstellung von Entwürfen zu Beschlüssen des Regierungsrates, zur Vorlage, Traktandierung und Klassifizierung der Geschäfte sowie zur Einsichtnahme regelt die Staatskanzlei nach Rücksprache mit den Departementen in Weisungen.
+
+# 8 Schlussbestimmungen
+
+###### § 24 Aufhebung eines Erlasses
+
+<sup>1</sup> Die Geschäftsordnung des Regierungsrates vom 5. September 1995[^3] wird aufgehoben.
+
+###### § 25 Inkrafttreten
+
+<sup>1</sup> Die Geschäftsordnung tritt am 1. Oktober 2014 in Kraft. Sie ist zu veröffentlichen.
 
 G 2014 333
 
-2
-
-Nr. 35
-
-2 Allgemeine Bestimmungen
-§ 2
-
-Sitzungen, Teilnahmepflicht
-Der Regierungsrat behandelt seine Geschäfte an Sitzungen. Vorbehalten bleiben die
-Zirkulationsbeschlüsse gemäss § 17.
-1
-
-2
-
-Die Mitglieder des Regierungsrates sind verpflichtet, an den Sitzungen teilzunehmen.
-
-§ 3
-
-Sitzungsdaten, Einberufung
-Die Staatskanzlei legt die ordentlichen Sitzungsdaten nach Rücksprache mit den Departementen für vier Jahre in einem Sitzungsplan fest. Der Sitzungsplan wird jährlich
-nachgeführt.
-1
-
-2
-
-Der Regierungspräsident oder die Regierungspräsidentin kann von sich aus oder auf
-Verlangen eines Mitglieds des Regierungsrates ausserordentliche Sitzungen festsetzen.
-3
-
-Der Regierungsrat wird gestützt auf den Sitzungsplan oder im Auftrag des Regierungspräsidenten oder der Regierungspräsidentin vom Staatsschreiber oder von der Staatsschreiberin zu Sitzungen einberufen.
-
-§ 4
-
-Vertretung der Geschäfte
-Jedes Mitglied des Regierungsrates vertritt die Geschäfte aus dem Aufgabenbereich
-seines Departementes, der Staatsschreiber oder die Staatsschreiberin diejenigen aus dem
-Aufgabenbereich der Staatskanzlei.
-1
-
-§ 4a *
-
-Offenlegung der Interessenbindungen
-Jedes Mitglied des Regierungsrates und der Staatsschreiber oder die Staatsschreiberin
-legt zu Beginn der Amtsdauer und bei Veränderungen die Interessenbindungen, die das
-Amt betreffen könnten, offen. Die Interessenbindungen werden im Internet veröffentlicht.
-1
-
-2
-
-Bevor sie sich an Sitzungen zu einem Geschäft äussern, das ihre Interessen oder die Interessen Dritter, zu denen sie eine wesentliche persönliche, wirtschaftliche oder rechtliche Beziehung haben, unmittelbar berührt, legen sie ihre Interessenbindung offen.
-
-§ 5
-
-Stellvertretung, Ausstandsfolgen
-Ist ein Mitglied des Regierungsrates oder der Staatsschreiber oder die Staatsschreiberin
-verhindert oder im Ausstand, handelt der Stellvertreter oder die Stellvertreterin.
-1
-
-Nr. 35
-
-3
-
-2
-
-Wer im Ausstand ist, beteiligt sich beim betreffenden Geschäft weder an der Beratung
-noch an der Beschlussfassung und verlässt das Sitzungszimmer. § 14 Absatz 1d des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 19722 bleibt vorbehalten.
-3
-
-Der Ausstand ist im Protokoll zu vermerken.
-
-§ 6
-
-Überweisung von Eingaben
-Alle Eingaben an den Regierungsrat werden von der Staatskanzlei dem zuständigen
-Departement oder der Staatskanzlei zur Antragstellung an den Regierungsrat oder zur direkten Erledigung überwiesen. *
-1
-
-2
-
-Eingaben, die für den Regierungsrat von besonderem Interesse sind oder zu deren Erledigung keine weiteren Abklärungen erforderlich sind, werden dem Regierungsrat an einer Sitzung eröffnet.
-3
-
-Die Staatskanzlei führt eine Eingangs- und Überweisungskontrolle.
-
-§ 7
-
-Weibeldienst
-Der Standesweibel oder die Standesweibelin erfüllt für den Regierungsrat den Weibeldienst.
-1
-
-2
-
-Die Staatskanzlei legt die Einsätze des Standesweibels oder der Standesweibelin nach
-Rücksprache mit den Mitgliedern des Regierungsrates unter Berücksichtigung der Einsätze für den Kantonsratspräsidenten oder die Kantonsratspräsidentin fest.
-
-3 Vorbereitung der Sitzungen
-§ 8
-
-Vorlage der Geschäfte
-Die Geschäfte, welche die Departemente und die Staatskanzlei dem Regierungsrat unterbreiten, setzen sich aus den Beschlussentwürfen und den Beratungsunterlagen zusammen.
-1
-
-2
-
-Die Beschlussentwürfe gelten als Anträge des Departementes oder der Staatskanzlei an
-den Regierungsrat zur Geschäftserledigung. Sie sind in der Form abzufassen, in der sie
-vom Regierungsrat beschlossen werden sollen.
-3
-
-Über Ergebnisse von Mitberichtsverfahren ist der Regierungsrat bei der Antragstellung
-in Kenntnis zu setzen. *
-
-2
-
-SRL Nr. 40
-
-4
-
-Nr. 35
-
-§ 9
-
-Traktandenliste
-Die Staatskanzlei erstellt auf der Basis der Eingaben aus den Departementen und der
-Staatskanzlei die Traktandenliste.
-1
-
-2
-
-Die Traktandenliste gliedert sich in die Geschäftsgruppen A bis D. Die Departemente
-und die Staatskanzlei vermerken bei der Eingabe eines Geschäfts, in welche Gruppe dieses einzuteilen ist. Die Gruppen sind wie folgt definiert:
-a. * Die Gruppe A umfasst die Geschäfte, die aus rechtlichen oder inhaltlichen Gründen besonders vertraulich zu behandeln sind und in die nur Personen gemäss § 10
-Absatz 2 Einsicht haben.
-b. * Die Gruppe B umfasst die weiteren vertraulichen Geschäfte, in die gemäss § 10
-Absatz 3 nur eingeschränkt Einsicht gewährt werden darf. Dazu gehören insbesondere vertrauliche Aussprachen, Personalgeschäfte und Beschwerdeentscheide.
-c. * Die Gruppe C umfasst die Geschäfte mit möglichem Diskussionsbedarf. Dies sind
-Aussprache- und Planungsgeschäfte, alle Geschäfte zuhanden des Kantonsrates,
-wie Botschaften und Stellungnahmen zu Vorstössen, sowie Verordnungen, Vollmachtschreiben und Vernehmlassungen.
-d.
-Die Gruppe D umfasst die Geschäfte, die gestützt auf die Beratungsunterlagen
-ohne Diskussion erledigt werden können.
-3
-Für die Traktandierung der Geschäfte innerhalb einer Gruppe gilt in der Regel die folgende Reihenfolge:
-1. * …
-2.
-Geschäfte aus dem Departement des Vizepräsidenten oder der Vizepräsidentin,
-3.
-Geschäfte aus den Departementen, geordnet nach Amtsalter der weiteren Regierungsrätinnen und -räte,
-4.
-Geschäfte des Regierungspräsidenten oder der Regierungspräsidentin,
-5.
-Geschäfte der Staatskanzlei.
-
-§ 10
-
-Geschäftsführung und Einsicht in die Geschäfte
-Die Geschäfte des Regierungsrates werden in einem elektronischen Geschäftsverwaltungssystem geführt.
-1
-
-2
-
-Einsicht in alle Geschäfte haben die Mitglieder des Regierungsrates, der Staatsschreiber oder die Staatsschreiberin, der Rechtskonsulent oder die Rechtskonsulentin und der
-Protokollführer oder die Protokollführerin.
-3
-
-Über die generelle oder einzelfallweise Berechtigung weiterer Personen entscheidet der
-zuständige Departementsvorsteher oder die zuständige Departementsvorsteherin beziehungsweise der Staatsschreiber oder die Staatsschreiberin. Die Berechtigung zur generellen Einsichtnahme in die vertraulichen Geschäfte der Gruppe B erteilt der Regierungsrat. Die Berechtigung zur Einsichtnahme in besonders vertrauliche Geschäfte der
-Gruppe A darf keinen weiteren Personen als den in Absatz 2 genannten erteilt werden.
-Die Staatskanzlei führt über die Erlaubnis zur Einsichtnahme in vertrauliche Geschäfte
-Protokoll. *
-
-Nr. 35
-
-5
-
-4
-
-Besondere Beilagen zu Geschäften, wie Pläne oder Modelle, können vom zuständigen
-Departement oder der Staatskanzlei im Regierungsratssaal aufgelegt werden.
-
-§ 11
-
-Bereinigungen vor der Sitzung
-Haben die Departemente oder die Staatskanzlei zu einem Geschäft einen Einwand, der
-im Regierungsrat voraussichtlich keiner Diskussion bedarf, melden sie diesen soweit
-möglich vor der Sitzung schriftlich dem antragstellenden Departement. Die Einsichtsberechtigten gemäss § 10 Absatz 2 sind dabei mit Kopie zu informieren.
-1
-
-4 Sitzungsablauf
-§ 12
-
-Reihenfolge der Geschäfte
-Zu Beginn der Sitzung des Regierungsrates findet ein Informations- und Meinungsaustausch über nicht traktandierte Themen statt. Die Mitglieder und der Staatsschreiber oder
-die Staatsschreiberin orientieren insbesondere über bedeutende Geschäfte und wichtige
-Vorgänge in ihren Organisationseinheiten, in den Organisationen mit kantonaler Beteiligung und in interkantonalen Gremien sowie über wichtige Veranstaltungen und Medienauftritte. Weiter werden die übrigen ständigen Traktanden behandelt und es wird über
-Ordnungsanträge entschieden (Ergänzung der Traktandenliste, Verschiebung traktandierter Geschäfte, Beizug von Sachverständigen usw.). *
-1
-
-2
-
-Anschliessend werden die Geschäfte auf der Traktandenliste in der Reihenfolge A bis
-D behandelt. In dringenden Fällen oder aus sitzungsorganisatorischen Gründen kann der
-Regierungsrat von dieser Reihenfolge abweichen. *
-
-§ 13
-
-Behandlung der Geschäfte
-Die Geschäfte der Gruppe A sowie Aussprachegeschäfte sind vor der Beschlussfassung
-zu beraten. Im Übrigen gelten die Geschäfte als gemäss Antrag beschlossen, sofern kein
-Einspruch erhoben wird. *
-1
-
-2
-3
-
-…*
-
-Bei der Beratung von Geschäften erhält zuerst das zuständige Regierungsratsmitglied
-oder der Staatsschreiber oder die Staatsschreiberin das Wort. Danach ist die Diskussion
-frei. Wird kein Einspruch gegen einen Antrag erhoben, gilt er ohne Abstimmung als
-angenommen.
-
-6
-
-Nr. 35
-
-§ 14
-
-Verschiebung eines Geschäfts
-Verlangt ein Mitglied des Regierungsrates die Verschiebung eines Geschäfts, wird darüber an der nächsten Sitzung Beschluss gefasst. Ein solches Begehren können auch Mitglieder stellen, die nicht an der Sitzung teilnehmen. Der Staatsschreiber oder die Staatsschreiberin und der Rechtskonsulent oder die Rechtskonsulentin können die Verschiebung eines Geschäfts beantragen. Nach zweimaliger Verschiebung hat der Regierungsrat
-das Geschäft entweder zu behandeln oder über das weitere Vorgehen Beschluss zu fassen.
-1
-
-§ 15
-1
-
-Beschlussfassung
-Der Regierungsrat fasst seine Beschlüsse in offener Abstimmung.
-
-2
-
-Abwesende Mitglieder des Regierungsrates können weder stimmen noch sich bei der
-Stimmabgabe vertreten lassen.
-3
-
-Zieht der Regierungsrat zu seinen Sitzungen Sachverständige bei, fasst er zur Wahrung
-des Sitzungsgeheimnisses keine Beschlüsse in Anwesenheit dieser Personen.
-
-§ 16
-
-Rückkommen
-Der Regierungsrat kann auf einen Beschluss zurückkommen, wenn dieser noch nicht
-rechtskräftig ist und mindestens zwei Mitglieder dem Rückkommensantrag zustimmen.
-1
-
-§ 17
-
-Zirkulationsbeschlüsse
-In dringenden Fällen können auf Antrag eines Mitglieds des Regierungsrates oder des
-Staatsschreibers oder der Staatsschreiberin Zirkulationsbeschlüsse gefasst werden.
-1
-
-2
-
-Die Beschlussentwürfe sind allen Mitgliedern des Regierungsrates auf elektronischem
-Weg vorzulegen. Die zugehörigen Beratungsunterlagen sind beizufügen. *
-
-5 Protokoll
-§ 18
-
-Bestandteile und Genehmigung
-Das Protokoll der Sitzung des Regierungsrates besteht aus den Beschlüssen, den Protokollnotizen und den vertraulichen Protokollen. *
-1
-
-2
-
-Die Protokollnotizen und die vertraulichen Protokolle werden in der Regel an der folgenden Sitzung genehmigt. *
-
-Nr. 35
-
-7
-
-§ 19
-
-Protokollnotizen und vertrauliche Protokolle
-In den Protokollnotizen werden die Änderungsanträge und -beschlüsse mit den wichtigsten Begründungen zu den einzelnen Geschäften der Gruppen C und D aufgeführt. *
-1
-
-2
-
-Das vertrauliche Protokoll umfasst den Informations- und Meinungsaustausch gemäss
-§ 12 Absatz 1 sowie die Änderungsanträge und -beschlüsse mit den wichtigsten Begründungen zu den Geschäften der Gruppe B. Zu den besonders vertraulichen Geschäften
-der Gruppe A wird ein separates vertrauliches Protokoll erstellt. *
-3
-
-Die Mitglieder des Regierungsrates, der Staatsschreiber oder die Staatsschreiberin, der
-Rechtskonsulent oder die Rechtskonsulentin und der Protokollführer oder die Protokollführerin haben Einsicht in die Protokollnotizen und die vertraulichen Protokolle. Weitere
-Personen erhalten diese, soweit sie gemäss § 10 Absatz 3 zur Einsichtnahme in die
-betreffenden Geschäfte berechtigt sind. *
-
-6 Ausfertigung, Zustellung und Veröffentlichung der
-Beschlüsse
-§ 20
-
-Ausfertigung und Zustellung der Beschlüsse
-Beschlüsse, die in der Form eines formellen Regierungsratsbeschlusses ergehen, werden vom Staatsschreiber oder von der Staatsschreiberin oder vom Protokollführer oder
-von der Protokollführerin unterzeichnet. Sie werden den Beteiligten in der Regel durch
-Zustellung von Kopien mitgeteilt.
-1
-
-2
-
-Vorlagen des Regierungsrates an den Kantonsrat, Berichte an die Stimmberechtigten,
-rechtsetzende Erlasse und Wahlurkunden sind vom Regierungspräsidenten oder von der
-Regierungspräsidentin und vom Staatsschreiber oder von der Staatsschreiberin zu unterzeichnen. Ist der Staatsschreiber oder die Staatsschreiberin verhindert, unterzeichnet an
-seiner oder ihrer Stelle der Protokollführer oder die Protokollführerin.
-3
-
-Beschlüsse in der Form von Briefen (z.B. Vollmachtschreiben) und Wahlurkunden sind
-den Adressatinnen und Adressaten im Original zuzustellen.
-
-§ 21
-
-Veröffentlichung von Beschlüssen
-Die Beschlüsse des Regierungsrates, deren Publikation durch die Rechtsordnung vorgeschrieben ist oder die von allgemeinem Interesse sind, sind der Staatskanzlei vom zuständigen Departement zur Veröffentlichung im Luzerner Kantonsblatt oder in der Gesetzessammlung des Kantons Luzern zuzustellen.
-1
-
-2
-
-Die Leitentscheide des Regierungsrates werden in der Datenbank des Kantonsgerichtes
-über die Luzerner Gerichts- und Verwaltungsentscheide veröffentlicht. Mit Ermächtigung des Regierungsrates kann die Staatskanzlei Entscheide oder andere Beschlüsse
-ganz oder auszugsweise auch in andern Publikationsorganen veröffentlichen.
-
-8
-
-Nr. 35
-
-7 Ergänzende Vorschriften
-§ 22
-
-Richtlinien des Regierungsrates zur Vorbereitung der Geschäfte
-Der Regierungsrat stellt im Einvernehmen mit der Redaktionskommission des
-Kantonsrates Richtlinien über die Gesetzestechnik auf.
-1
-
-2
-
-…*
-
-§ 23
-
-Weisungen der Staatskanzlei
-Einzelheiten zur Überweisung von Eingaben, zur Darstellung von Entwürfen zu Beschlüssen des Regierungsrates, zur Vorlage, Traktandierung und Klassifizierung der Geschäfte sowie zur Einsichtnahme regelt die Staatskanzlei nach Rücksprache mit den Departementen in Weisungen.
-1
-
-8 Schlussbestimmungen
-§ 24
-1
-
-Aufhebung eines Erlasses
-
-Die Geschäftsordnung des Regierungsrates vom 5. September 19953 wird aufgehoben.
-
-§ 25
-1
-
-3
-
-Inkrafttreten
-Die Geschäftsordnung tritt am 1. Oktober 2014 in Kraft. Sie ist zu veröffentlichen.
-
-G 1995 360 (SRL Nr. 35)
-
-Nr. 35
-
-9
-
-Änderungstabelle - nach Paragraf
-Element
-Erlass
-§ 4a
-§ 6 Abs. 1
-§ 8 Abs. 3
-§ 9 Abs. 2, a.
-§ 9 Abs. 2, b.
-§ 9 Abs. 2, c.
-§ 9 Abs. 3, 1.
-§ 10 Abs. 3
-§ 12 Abs. 1
-§ 12 Abs. 1
-§ 12 Abs. 2
-§ 13 Abs. 1
-§ 13 Abs. 2
-§ 17 Abs. 2
-§ 18 Abs. 1
-§ 18 Abs. 2
-§ 19 Abs. 1
-§ 19 Abs. 2
-§ 19 Abs. 3
-§ 22 Abs. 2
-
-Beschlussdatum
-26.08.2014
-04.07.2017
-04.07.2017
-04.07.2017
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-04.07.2017
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-07.07.2017
-
-Inkrafttreten
-01.10.2014
-01.09.2017
-01.09.2017
-01.09.2017
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.09.2017
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.09.2017
-
-Änderung
-Erstfassung
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-
-Fundstelle G
-G 2014 333
-G 2017-086
-G 2017-088
-G 2017-086
-G 2021-053
-G 2021-053
-G 2021-053
-G 2021-053
-G 2021-053
-G 2017-086
-G 2021-053
-G 2021-053
-G 2021-053
-G 2021-053
-G 2021-053
-G 2021-053
-G 2021-053
-G 2021-053
-G 2021-053
-G 2021-053
-G 2017-087
-
-10
-
-Nr. 35
-
-Änderungstabelle - nach Beschlussdatum
-Beschlussdatum
-26.08.2014
-04.07.2017
-04.07.2017
-04.07.2017
-04.07.2017
-07.07.2017
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-
-Inkrafttreten
-01.10.2014
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.09.2017
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-
-Element
-Erlass
-§ 4a
-§ 6 Abs. 1
-§ 8 Abs. 3
-§ 12 Abs. 1
-§ 22 Abs. 2
-§ 9 Abs. 2, a.
-§ 9 Abs. 2, b.
-§ 9 Abs. 2, c.
-§ 9 Abs. 3, 1.
-§ 10 Abs. 3
-§ 12 Abs. 1
-§ 12 Abs. 2
-§ 13 Abs. 1
-§ 13 Abs. 2
-§ 17 Abs. 2
-§ 18 Abs. 1
-§ 18 Abs. 2
-§ 19 Abs. 1
-§ 19 Abs. 2
-§ 19 Abs. 3
-
-Änderung
-Erstfassung
-eingefügt
-geändert
-eingefügt
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-
-Fundstelle G
-G 2014 333
-G 2017-086
-G 2017-088
-G 2017-086
-G 2017-086
-G 2017-087
-G 2021-053
-G 2021-053
-G 2021-053
-G 2021-053
-G 2021-053
-G 2021-053
-G 2021-053
-G 2021-053
-G 2021-053
-G 2021-053
-G 2021-053
-G 2021-053
-G 2021-053
-G 2021-053
-G 2021-053
+# Änderungstabelle - nach Paragraf
+
+| Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| Erlass | 26.08.2014 | 01.10.2014 | Erstfassung | G 2014 333 |
+| § 4a | 04.07.2017 | 01.09.2017 | eingefügt | G 2017-086 |
+| § 6 Abs. 1 | 04.07.2017 | 01.09.2017 | geändert | G 2017-088 |
+| § 8 Abs. 3 | 04.07.2017 | 01.09.2017 | eingefügt | G 2017-086 |
+| § 9 Abs. 2, a. | 06.07.2021 | 01.08.2021 | geändert | G 2021-053 |
+| § 9 Abs. 2, b. | 06.07.2021 | 01.08.2021 | geändert | G 2021-053 |
+| § 9 Abs. 2, c. | 06.07.2021 | 01.08.2021 | geändert | G 2021-053 |
+| § 9 Abs. 3, 1. | 06.07.2021 | 01.08.2021 | aufgehoben | G 2021-053 |
+| § 10 Abs. 2 | 01.04.2025 | 01.05.2025 | geändert | G 2025-032 |
+| § 10 Abs. 3 | 06.07.2021 | 01.08.2021 | geändert | G 2021-053 |
+| § 12 Abs. 1 | 04.07.2017 | 01.09.2017 | geändert | G 2017-086 |
+| § 12 Abs. 1 | 06.07.2021 | 01.08.2021 | geändert | G 2021-053 |
+| § 12 Abs. 2 | 06.07.2021 | 01.08.2021 | geändert | G 2021-053 |
+| § 13 Abs. 1 | 06.07.2021 | 01.08.2021 | geändert | G 2021-053 |
+| § 13 Abs. 2 | 06.07.2021 | 01.08.2021 | aufgehoben | G 2021-053 |
+| § 17 Abs. 2 | 06.07.2021 | 01.08.2021 | geändert | G 2021-053 |
+| § 18 Abs. 1 | 06.07.2021 | 01.08.2021 | geändert | G 2021-053 |
+| § 18 Abs. 2 | 06.07.2021 | 01.08.2021 | geändert | G 2021-053 |
+| § 19 Abs. 1 | 06.07.2021 | 01.08.2021 | geändert | G 2021-053 |
+| § 19 Abs. 2 | 06.07.2021 | 01.08.2021 | geändert | G 2021-053 |
+| § 19 Abs. 3 | 06.07.2021 | 01.08.2021 | geändert | G 2021-053 |
+| § 19 Abs. 3 | 01.04.2025 | 01.05.2025 | geändert | G 2025-032 |
+| § 22 Abs. 2 | 07.07.2017 | 01.09.2017 | aufgehoben | G 2017-087 |
+
+# Änderungstabelle - nach Beschlussdatum
+
+| Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| 26.08.2014 | 01.10.2014 | Erlass | Erstfassung | G 2014 333 |
+| 04.07.2017 | 01.09.2017 | § 4a | eingefügt | G 2017-086 |
+| 04.07.2017 | 01.09.2017 | § 6 Abs. 1 | geändert | G 2017-088 |
+| 04.07.2017 | 01.09.2017 | § 8 Abs. 3 | eingefügt | G 2017-086 |
+| 04.07.2017 | 01.09.2017 | § 12 Abs. 1 | geändert | G 2017-086 |
+| 07.07.2017 | 01.09.2017 | § 22 Abs. 2 | aufgehoben | G 2017-087 |
+| 06.07.2021 | 01.08.2021 | § 9 Abs. 2, a. | geändert | G 2021-053 |
+| 06.07.2021 | 01.08.2021 | § 9 Abs. 2, b. | geändert | G 2021-053 |
+| 06.07.2021 | 01.08.2021 | § 9 Abs. 2, c. | geändert | G 2021-053 |
+| 06.07.2021 | 01.08.2021 | § 9 Abs. 3, 1. | aufgehoben | G 2021-053 |
+| 06.07.2021 | 01.08.2021 | § 10 Abs. 3 | geändert | G 2021-053 |
+| 06.07.2021 | 01.08.2021 | § 12 Abs. 1 | geändert | G 2021-053 |
+| 06.07.2021 | 01.08.2021 | § 12 Abs. 2 | geändert | G 2021-053 |
+| 06.07.2021 | 01.08.2021 | § 13 Abs. 1 | geändert | G 2021-053 |
+| 06.07.2021 | 01.08.2021 | § 13 Abs. 2 | aufgehoben | G 2021-053 |
+| 06.07.2021 | 01.08.2021 | § 17 Abs. 2 | geändert | G 2021-053 |
+| 06.07.2021 | 01.08.2021 | § 18 Abs. 1 | geändert | G 2021-053 |
+| 06.07.2021 | 01.08.2021 | § 18 Abs. 2 | geändert | G 2021-053 |
+| 06.07.2021 | 01.08.2021 | § 19 Abs. 1 | geändert | G 2021-053 |
+| 06.07.2021 | 01.08.2021 | § 19 Abs. 2 | geändert | G 2021-053 |
+| 06.07.2021 | 01.08.2021 | § 19 Abs. 3 | geändert | G 2021-053 |
+| 01.04.2025 | 01.05.2025 | § 10 Abs. 2 | geändert | G 2025-032 |
+| 01.04.2025 | 01.05.2025 | § 19 Abs. 3 | geändert | G 2025-032 |
+
+[^1]: SRL Nr. 20
+[^2]: SRL Nr. 40
+[^3]: G 1995 360 (SRL Nr. 35)
