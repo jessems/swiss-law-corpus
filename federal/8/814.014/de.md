@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/449"
 title: "Verordnung vom 3. Juni 2005 über die Gebühren des Bundesamtes für Umwelt (Gebührenverordnung BAFU, GebV-BAFU)"
 short: "GebV-BAFU"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/449/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2005-449-20220101-de-xml-7.xml"
+version: "2025-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/449/20250501/de/xml/fedlex-data-admin-ch-eli-cc-2005-449-20250501-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Gebühren des Bundesamtes für Umwelt
 
 (Gebührenverordnung BAFU, GebV-BAFU)[^1]
 
-vom 3. Juni 2005 (Stand am 1. Januar 2022)
+vom 3. Juni 2005 (Stand am 1. Mai 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -85,7 +85,7 @@ Es werden aufgehoben:
 
 ###### Art. 8 Änderung bisherigen Rechts
 
-...[^13]
+…[^13]
 
 ###### Art. 8a[^14] Übergangsbestimmung zur Änderung vom 22. November 2006
 
@@ -202,6 +202,7 @@ Anhang
 | – Durchführung der Kontrolle | Zeitaufwand |
 | – Verfügung bei festgestellten Verstössen | Zeitaufwand, höchstens aber 2000 |
 | 3. Entziehung der Anerkennung | Zeitaufwand, höchstens aber 2000 |
+| 11. Verwaltungshandlungen und Kontrollen nach der Verordnung vom 2. April 2025[^38] über das Inverkehrbringen von erneuerbaren oder emissionsarmen Brenn- und Treibstoffen (IBTV):Bearbeitung von Gesuchen betreffend Bewilligung von erneuerbaren oder emissionsarmen Brenn- oder Treibstoffen nach Artikel 4 IBTV | Zeitaufwand, <br>höchstens aber 10 000 |
 
 [^1]: Fassung gemäss Anhang 2 Ziff. 5 der V vom 22. Nov. 2006 über die Gebühren und Aufsichtsabgaben des Bundesamtes für Energie, in Kraft seit 1. Jan. 2007 (AS 2006 4889).
 [^2]: SR 814.01
@@ -240,3 +241,4 @@ Anhang
 [^35]: SR 721.100.1
 [^36]: SR 641.711
 [^37]: SR 814.021
+[^38]: SR 814.311.1

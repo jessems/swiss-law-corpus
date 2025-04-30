@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/449"
 title: "Ordonnance du 3 juin 2005 sur les émoluments de l'Office fédéral de l'environnement (Ordonnance sur les émoluments de l'OFEV, OEmol-OFEV)"
 short: "OEmol-OFEV"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/449/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2005-449-20220101-fr-xml-7.xml"
+version: "2025-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/449/20250501/fr/xml/fedlex-data-admin-ch-eli-cc-2005-449-20250501-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les émoluments de l’Office fédéral de l’environnement
 
 (Ordonnance sur les émoluments de l’OFEV, OEmol-OFEV)[^1]
 
-du 3 juin 2005 (État le 1<sup>er</sup> janvier 2022)
+du 3 juin 2005 (État le 1<sup>er</sup> mai 2025)
 
 Le Conseil fédéral suisse,
 
@@ -202,6 +202,7 @@ Annexe
 | – exécution du contrôle | tarif horaire |
 | – décision en cas de constat d’infraction | tarif horaire, mais au maximum 2000 |
 | 3. retrait de la reconnaissance | tarif horaire, mais au maximum 2000 |
+| 11. Actes administratifs et contrôles selon l’ordonnance du 2 avril 2025[^38] concernant la mise sur le marché de combustibles et carburants renouvelables ou à faible taux d’émission (OMCC):traitement des demandes d’autorisation de combustibles ou carburants renouvelables ou à faible taux d’émission au sens de l’art. 4 OMCC | tarif horaire, <br>mais au maximum 10 000 |
 
 [^1]: Nouvelle teneur selon l’annexe 2 ch. 5 de l’O du 22 nov. 2006 sur les émoluments de l’OFEN, en vigueur depuis le 1er janv. 2007 (RO 2006 4889).
 [^2]: RS 814.01
@@ -240,3 +241,4 @@ Annexe
 [^35]: RS 721.100.1
 [^36]: RS 641.711
 [^37]: RS 814.021
+[^38]: RS 814.311.1
