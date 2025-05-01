@@ -3,23 +3,23 @@ jurisdiction: "NE"
 number: "727.22"
 title: "Arrêté portant sur la mise à disposition d’un site provisoire pour le séjour des convois nomades suisses"
 lang: "fr"
-version: "2024-05-03"
-source: "https://www.lexfind.ch/tolv/239447/fr"
+version: "2025-05-02"
+source: "https://www.lexfind.ch/tolv/252061/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12528"
 format: "pdf"
 ---
 
 727.22
-22
+29
 avril
-2024
+2025
 
 Arrêté
 portant sur la mise à disposition d’un site provisoire pour
 le séjour des convois nomades suisses
 
 État au
-3 mai 2024
+2 mai 2025
 
 Le Conseil d’État de la République et Canton de Neuchâtel,
 vu la loi fédérale sur le commerce itinérant, du 23 mars 20011) ;
@@ -45,7 +45,7 @@ précité.
 Période
 d’ouverture
 
-Art. 2 1Le site provisoire est ouvert du 3 mai 2024 au 30 septembre 2024. Des
+Art. 2 1Le site provisoire est ouvert du 2 mai 2025 au 30 septembre 2025. Des
 fermetures temporaires peuvent intervenir pour des manifestations particulières.
 2
 
@@ -71,9 +71,9 @@ Art. 5 1Les utilisateurs ou les utilisatrices du site provisoire annoncent au mo
 neuchâteloise, au numéro de téléphone +41 32 889 90 00, les jours ouvrables
 du lundi au vendredi de 09h00 à 12h00 et de 14h00 à 17h00.
 
-FO 2024 No 17
+FO 2025 No 18
 1) RS 943.1
-2) RSN 727.2
+2) RSN 727.1
 
 1
 
@@ -182,8 +182,8 @@ Les dispositions du code pénal demeurent par ailleurs réservées.
 Entrée en vigueur
 et publication
 
-Art. 15 1Le présent arrêté entre en vigueur au 3 mai 2024 et a effet jusqu’au
-30 septembre 2024.
+Art. 15 1Le présent arrêté entre en vigueur au 2 mai 2025 et a effet jusqu’au
+30 septembre 2025.
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
