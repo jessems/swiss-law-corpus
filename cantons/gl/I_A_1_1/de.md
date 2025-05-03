@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "I A/1/1"
 title: "Verfassung des Kantons Glarus"
 lang: "de"
-version: "2023-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/I%20A/1/1/versions/2372/show_as_json"
+version: "2025-05-04"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/I%20A/1/1/versions/2572/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7326"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ I A/1/1
 
 Verfassung des Kantons Glarus
 
-Vom 01.05.1988 (Stand 01.01.2023)
+Vom 01.05.1988 (Stand 04.05.2025)
 
 Das Volk des Landes Glarus, eingedenk seiner Verantwortung vor Gott, den Menschen und der Schweizerischen Eidgenossenschaft, gibt sich folgende
 
@@ -423,7 +423,7 @@ Verfassung:
 
 <sup>1</sup> Alle Schweizer sind im Kanton und in der Gemeinde stimmberechtigt, wenn sie hier wohnhaft sind und das 16. Altersjahr zurückgelegt haben. \*
 
-<sup>2</sup> Ausgeschlossen vom Stimmrecht ist, wer wegen geistiger Behinderung oder psychischer Störung unter umfassender Beistandschaft steht. \*
+<sup>2</sup> … \*
 
 <sup>3</sup> Das Stimmrecht wird an der Landsgemeinde und im Übrigen, soweit das Gesetz keine Erleichterungen vorsieht, am Wohnort ausgeübt; es wird mit der Niederlassung erlangt.
 
@@ -441,6 +441,12 @@ Verfassung:
 - a. \* an der Gemeindeversammlung oder an der Urne zu wählen und, ab zurückgelegtem 18. Altersjahr, gewählt zu werden;
 - b. Anträge zuhanden der Gemeindeversammlung zu stellen;
 - c. an der Gemeindeversammlung zu raten sowie an der Gemeindeversammlung oder an der Urne abzustimmen.
+
+###### Art. 57a \* Politische Partizipation
+
+<sup>1</sup> Der Kanton fördert die politische Partizipation.
+
+<sup>2</sup> Der Regierungsrat kann Massnahmen dazu ergreifen, damit auch stimmen kann, wer insbesondere wegen einer Behinderung unfähig ist, die für die Stimmabgabe nötigen Handlungen selbst vorzunehmen.
 
 ###### Art. 58 Memorialsanträge
 
@@ -486,7 +492,7 @@ Verfassung:
 
 <sup>3</sup> … \*
 
-<sup>4</sup> Das Landsgemeindememorial wird in einer ausreichenden Anzahl spätestens vier Wochen vor der Landsgemeinde an die Stimmberechtigten verteilt. \*
+<sup>4</sup> Das Landsgemeindememorial wird den Stimmberechtigten spätestens vier Wochen vor der Landsgemeinde zugänglich gemacht. \*
 
 <sup>5</sup> … \*
 
@@ -500,7 +506,7 @@ Verfassung:
 
 <sup>4</sup> … \*
 
-<sup>5</sup> Der Regierungsrat kann Massnahmen zur Erleichterung der Teilnahme treffen, besonders für Stimmberechtigte aus entfernteren Gemeinden.
+<sup>5</sup> Der Kanton kann Massnahmen zur Erleichterung der Teilnahme treffen. \*
 
 ###### Art. 64 Leitung und Eröffnung
 
@@ -1448,6 +1454,10 @@ SBE III/5 372
 | 01.05.2022 | 01.07.2022 | Art. 90 Abs. 1, a. | geändert | SBE 2022 29 |
 | 01.05.2022 | 01.07.2022 | Titel 2.1. | geändert | SBE 2022 31 |
 | 01.05.2022 | 01.07.2022 | Art. 22a | eingefügt | SBE 2022 31 |
+| 04.05.2025 | 04.05.2025 | Art. 56 Abs. 2 | aufgehoben | SBE 2025 20 |
+| 04.05.2025 | 04.05.2025 | Art. 57a | eingefügt | SBE 2025 20 |
+| 04.05.2025 | 04.05.2025 | Art. 62 Abs. 4 | geändert | SBE 2025 20 |
+| 04.05.2025 | 04.05.2025 | Art. 63 Abs. 5 | geändert | SBE 2025 20 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -1493,8 +1503,10 @@ SBE III/5 372
 | Art. 55a | 02.05.2010 | 01.01.2011 | eingefügt | SBE XI/5 333 |
 | Art. 56 Abs. 1 | 06.05.2007 | 06.05.2007 | geändert | SBE X/4 236 |
 | Art. 56 Abs. 2 | 06.05.2012 | 01.01.2013 | geändert | SBE XII/4 282 |
+| Art. 56 Abs. 2 | 04.05.2025 | 04.05.2025 | aufgehoben | SBE 2025 20 |
 | Art. 57 Abs. 1, a. | 06.05.2007 | 06.05.2007 | geändert | SBE X/4 236 |
 | Art. 57 Abs. 2, a. | 06.05.2007 | 06.05.2007 | geändert | SBE X/4 236 |
+| Art. 57a | 04.05.2025 | 04.05.2025 | eingefügt | SBE 2025 20 |
 | Art. 58 Abs. 1 | 06.05.2007 | 06.05.2007 | geändert | SBE X/4 236 |
 | Art. 58 Abs. 1 | 07.05.2017 | 01.01.2018 | geändert | SBE 2017 25 |
 | Art. 58 Abs. 2 | 07.05.2017 | 01.01.2018 | geändert | SBE 2017 25 |
@@ -1507,8 +1519,10 @@ SBE III/5 372
 | Art. 62 Abs. 3 | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 37 |
 | Art. 62 Abs. 3 | 01.05.2022 | 01.07.2022 | aufgehoben | SBE 2022 29 |
 | Art. 62 Abs. 4 | 07.05.2017 | 01.01.2018 | geändert | SBE 2017 25 |
+| Art. 62 Abs. 4 | 04.05.2025 | 04.05.2025 | geändert | SBE 2025 20 |
 | Art. 62 Abs. 5 | 07.05.2017 | 01.01.2018 | aufgehoben | SBE 2017 25 |
 | Art. 63 Abs. 4 | 07.05.2017 | 01.01.2018 | aufgehoben | SBE 2017 25 |
+| Art. 63 Abs. 5 | 04.05.2025 | 04.05.2025 | geändert | SBE 2025 20 |
 | Art. 68 | 02.05.2010 | 01.01.2011 | totalrevidiert | SBE XI/6 385 |
 | Art. 68 Abs. 1, b. | 02.05.2004 | 05.10.2005 | geändert | SBE IX/2 109 |
 | Art. 68 Abs. 1, b. | 05.09.2021 | 01.07.2022 | geändert | SBE 2022 09 |
