@@ -3,76 +3,100 @@ jurisdiction: "GL"
 number: "VII A/1/2"
 title: "Kantonaler Richtplan 2018"
 lang: "de"
-version: "2022-08-17"
-source: "https://www.lexfind.ch/tolv/245614/de"
+version: "2025-05-05"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VII%20A/1/2/versions/2643/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7122"
-format: "pdf"
+format: "lexwork"
 ---
 
 VII A/1/2
+
 Kantonaler Richtplan 2018
-Vom 30. Oktober 2018 (Stand 17. August 2022)
+
+Vom 30.10.2018 (Stand 05.05.2025)
 
 Der Regierungsrat,
-gestützt auf Artikel 11 Absatz 1 des Raumentwicklungs- und Baugesetzes1),
+
+gestützt auf Artikel 11 Absatz 1 des Raumentwicklungs- und Baugesetzes[^1], \*
+
 erlässt:
-Ziff. 1
-Der Regierungsrat hat den kantonalen Richtplan 2018 am 30. Oktober
-20182) erlassen3).
-1
 
-Ziff. 2
-Der Landrat hat den kantonalen Richtplan Glarus 2018 am 24. April 2019
-genehmigt. Die Kapitel S1, V1.2, V3, N3.1, N6, T2 und T4 wurden zur Überarbeitung zurückgewiesen.
-1
+###### Ziff. 1
 
-Ziff. 3
-Der Regierungsrat hat die Kapitel S1, N3.1, und N6 des kantonalen Richtplans 2018 am 13. August 2019 erlassen.
-1
+<sup>1</sup> Der Regierungsrat hat den kantonalen Richtplan 2018 am 30. Oktober 2018[^2] erlassen[^3]. \*
 
-Ziff. 4
-Der Landrat hat die Kapitel S1, N3.1, und N6 des kantonalen Richtplans
-2018 am 6. November 2019 genehmigt.
-1
+###### Ziff. 2
 
-Ziff. 5
-Der Regierungsrat hat die Kapitel V1.2, V3, T2 und T4 des kantonalen
-Richtplans 2018 am 23. Juni 2020 erlassen.
-1
+<sup>1</sup> Der Landrat hat den kantonalen Richtplan Glarus 2018 am 24. April 2019 genehmigt. Die Kapitel S1, V1.2, V3, N3.1, N6, T2 und T4 wurden zur Überarbeitung zurückgewiesen.
 
-Ziff. 6
-Der Landrat hat die Kapitel V1.2, V3, T2 und T4 des kantonalen Richtplans
-Glarus 2018 am 4. November 2020 genehmigt.
-1
+###### Ziff. 3
 
-Ziff. 7
-Der Regierungsrat hat die Kapitel S3 und S4 des kantonalen Richtplans
-2018 am 29. Juni 2021 erlassen.
-1
+<sup>1</sup> Der Regierungsrat hat die Kapitel S1, N3.1, und N6 des kantonalen Richtplans 2018 am 13. August 2019 erlassen.
 
-1)
-2)
-3)
+###### Ziff. 4
 
-VII B/1/1
-Text unter VII A/1/3, Plan unter VII A/1/4
-B RR 13. August 2024
+<sup>1</sup> Der Landrat hat die Kapitel S1, N3.1, und N6 des kantonalen Richtplans 2018 am 6. November 2019 genehmigt.
+
+###### Ziff. 5
+
+<sup>1</sup> Der Regierungsrat hat die Kapitel V1.2, V3, T2 und T4 des kantonalen Richtplans 2018 am 23. Juni 2020 erlassen.
+
+###### Ziff. 6
+
+<sup>1</sup> Der Landrat hat die Kapitel V1.2, V3, T2 und T4 des kantonalen Richtplans Glarus 2018 am 4. November 2020 genehmigt.
+
+###### Ziff. 7
+
+<sup>1</sup> Der Regierungsrat hat die Kapitel S3 und S4 des kantonalen Richtplans 2018 am 29. Juni 2021 erlassen.
+
+###### Ziff. 8
+
+<sup>1</sup> Gestützt auf den Prüfungsbericht des Bundesamtes für Raumentwicklung (ARE) vom 10. November 2021 wurde die Gesamtüberarbeitung 2018 des Richtplans des Kantons Glarus ohne die Kapitel Verkehr und Tourismus unter den aufgeführten Vorbehalten vom Bundesrat am 3. Dezember 2021 genehmigt (siehe Vorbehalte aus Genehmigung vom 3. Dezember 2021).
+
+###### Ziff. 9
+
+<sup>1</sup> Gestützt auf den Prüfungsbericht des Bundesamtes für Raumentwicklung (ARE) vom 25. Juni 2022 wurde die Gesamtüberarbeitung 2018 des Richtplans des Kantons Glarus mit Ergänzung der Kapitel Verkehr und Tourismus zur Genehmigungseingabe unter den aufgeführten Vorbehalten vom Bundesrat am 17. August 2022 genehmigt (siehe Vorbehalte aus Genehmigung vom 17. August 2022).
+
+###### Ziff. 10 \*
+
+<sup>1</sup> Das Departement Bau und Umwelt hat den Erlass der Fortschreibung des kantonalen Richtplans 2018 Objekt Nr. S3.01 «700 ha Umfang Siedlungsgebiet» in der Gemeinde Glarus Nord[^4] am 26. Juli 2024 beschlossen[^5].
+
+###### Ziff. 11 \*
+
+<sup>1</sup> Das Departement Bau und Umwelt hat den Erlass der Fortschreibung des kantonalen Richtplans 2018 Objekt Nr. E5.01 «Haltengut, Mollis»[^6] am 26. Juli 2024 beschlossen[^7].
+
+###### Ziff. 12 \*
+
+<sup>1</sup> Gestützt auf den Prüfungsbericht des Bundesamtes für Raumentwicklung (ARE) vom 16. April 2025 wurden die Richtplananpassungen des Kantons Glarus «Siedlungsgebiet Glarus Nord und Abbaugebiet Haltengut» unter den aufgeführten Vorbehalten vom Bundesrat am 5. Mai 2025 genehmigt (siehe Vorbehalte aus Genehmigung vom 5. Mai 2025).
 
 SBE 2024 25
 
-1
+# Änderungstabelle - Nach Beschluss
 
-VII A/1/2
-Ziff. 8
-Gestützt auf den Prüfungsbericht des Bundesamtes für Raumentwicklung
-(ARE) vom 10. November 2021 wurde die Gesamtüberarbeitung 2018 des
-Richtplans des Kantons Glarus ohne die Kapitel Verkehr und Tourismus unter den aufgeführten Vorbehalten vom Bundesrat am 3. Dezember 2021 genehmigt (siehe Vorbehalte aus Genehmigung vom 3. Dezember 2021).
-1
+| Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| 30.10.2018 | 17.08.2022 | Erlass | Erstfassung | SBE 2024 25 |
+| 26.07.2024 | 05.05.2025 | Ingress | geändert | SBE 2026 19 |
+| 26.07.2024 | 05.05.2025 | Ziff. 1 Abs. 1 | geändert | SBE 2026 19 |
+| 26.07.2024 | 05.05.2025 | Ziff. 10 | eingefügt | SBE 2026 19 |
+| 26.07.2024 | 05.05.2025 | Ziff. 11 | eingefügt | SBE 2026 19 |
+| 26.07.2024 | 05.05.2025 | Ziff. 12 | eingefügt | SBE 2026 19 |
 
-Ziff. 9
-Gestützt auf den Prüfungsbericht des Bundesamtes für Raumentwicklung
-(ARE) vom 25. Juni 2022 wurde die Gesamtüberarbeitung 2018 des Richtplans des Kantons Glarus mit Ergänzung der Kapitel Verkehr und Tourismus
-zur Genehmigungseingabe unter den aufgeführten Vorbehalten vom Bundesrat am 17. August 2022 genehmigt (siehe Vorbehalte aus Genehmigung vom 17. August 2022).
-1
+# Änderungstabelle - Nach Artikel
 
-2
+| Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| Erlass | 30.10.2018 | 17.08.2022 | Erstfassung | SBE 2024 25 |
+| Ingress | 26.07.2024 | 05.05.2025 | geändert | SBE 2026 19 |
+| Ziff. 1 Abs. 1 | 26.07.2024 | 05.05.2025 | geändert | SBE 2026 19 |
+| Ziff. 10 | 26.07.2024 | 05.05.2025 | eingefügt | SBE 2026 19 |
+| Ziff. 11 | 26.07.2024 | 05.05.2025 | eingefügt | SBE 2026 19 |
+| Ziff. 12 | 26.07.2024 | 05.05.2025 | eingefügt | SBE 2026 19 |
+
+[^1]: GS VII B/1/1
+[^2]: Text unter GS VII A/1/3, Plan unter GS VII A/1/4
+[^3]: B RR 13. August 2024
+[^4]: GS VII A/1/6
+[^5]: B DBU 26. Juli 2024 (siehe Erläuterungsbericht sowie Anhänge)
+[^6]: GS VII A/1/7
+[^7]: B DBU 26. Juli 2024 (siehe Erläuterungsbericht sowie Anhänge)
