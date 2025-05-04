@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/514"
 title: "Regolamento del Consiglio nazionale del 3 ottobre 2003 (RCN)"
 short: "RCN"
 lang: "it"
-version: "2023-12-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/514/20231204/it/xml/fedlex-data-admin-ch-eli-cc-2003-514-20231204-it-xml-5.xml"
+version: "2025-05-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/514/20250505/it/xml/fedlex-data-admin-ch-eli-cc-2003-514-20250505-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Regolamento del Consiglio nazionale
 
 (RCN)
 
-del 3 ottobre 2003 (Stato 4 dicembre 2023)
+del 3 ottobre 2003 (Stato 5 maggio 2025)
 
 Il Consiglio nazionale,
 
@@ -745,7 +745,9 @@ Sull’elenco nominativo si menziona per ogni deputato se:
 
 ###### Art. 58[^57] Eccezioni all’espressione del voto mediante procedimento elettronico
 
-In caso di guasto dei dispositivi elettronici di voto, la votazione avviene per appello nominale.
+<sup>1</sup> In caso di deliberazione segreta o di difetto del sistema di voto elettronico, la votazione si svolge per alzata e seduta o mediante un segno oppure per appello nominale (art. 60 cpv. 1).
+
+### <sup>2</sup> Il numero di voti è accertato.
 
 ###### Art. 58a[^58]
 
@@ -753,7 +755,7 @@ In caso di guasto dei dispositivi elettronici di voto, la votazione avviene per 
 
 ###### Art. 60 Votazione per appello nominale
 
-<sup>1</sup> ... [^60]
+<sup>1</sup> La votazione si svolge per appello nominale se la mozione d’ordine presentata a tal fine è accolta da almeno 30 deputati. Salvo nei casi di deliberazione segreta, il risultato della votazione è pubblicato secondo l’articolo 57.[^60]
 
 <sup>2</sup> Nella votazione per appello nominale i deputati, nominati in ordine alfabetico, rispondono dal loro banco con «sì» o «no» oppure con «astensione» al quesito posto dal presidente.
 
@@ -836,63 +838,63 @@ L’articolo 28 capoverso 2 secondo periodo si applica agli interventi che diven
 [^1]: RS 171.10
 [^2]: FF 2003 2961
 [^3]: RS 161.1
-[^4]: Nuovo testo giusta il n. I del D del CN del 30 set. 2011 (Commissione dell’immunità), in vigore dal 5 dic. 2011 (RU 2011 4633; FF 2010 6497 6537).
-[^5]: Nuovo testo giusta il n. I del D del CN del 25 set. 2015 (Procedura relativa al programma di legislatura), in vigore dal 30 nov. 2015 (RU 2015 4485; FF 2015 5737).
-[^6]: Introdotto dal n. I del D del CN del 30 set. 2011 (Commissione dell’immunità), in vigore dal 5 dic. 2011 (RU 2011 4633; FF 2010 6497 6537).
+[^4]: Nuovo testo giusta la cifra I del D del CN del 30 set. 2011 (Commissione dell’immunità), in vigore dal 5 dic. 2011 (RU 2011 4633; FF 2010 6497 6537).
+[^5]: Nuovo testo giusta la cifra I del D del CN del 25 set. 2015 (Procedura relativa al programma di legislatura), in vigore dal 30 nov. 2015 (RU 2015 4485; FF 2015 5737).
+[^6]: Introdotto dalla cifra I del D del CN del 30 set. 2011 (Commissione dell’immunità), in vigore dal 5 dic. 2011 (RU 2011 4633; FF 2010 6497 6537).
 [^7]: La mod. del 18 mar. 2022, in vigore dal 30 mag. 2022, concerne soltanto i testi tedesco e francese (RU 2022 295; FF 2022 301, 433).
-[^8]: Introdotto dal n. I del D del CN del 29 set. 2023 (Sottocommissione permanente per le questioni europee della Commissione della politica estera del Consiglio nazionale), in vigore dal 4 dic. 2023 (RU 2023 673; FF 2023 1574, 1988)
+[^8]: Introdotto dalla cifra I del D del CN del 29 set. 2023 (Sottocommissione permanente per le questioni europee della Commissione della politica estera del Consiglio nazionale), in vigore dal 4 dic. 2023 (RU 2023 673; FF 2023 1574, 1988)
 [^9]: RS 161.1
-[^10]: Nuovo testo giusta il n. I del D del CN del 15 giu. 2018, in vigore dal 2 dic. 2019 (RU 2018 3473; FF 2017 5807 5873).
-[^11]: Introdotta dal n. I del D del CN del 3 ott. 2008, in vigore dal 2 mar. 2009 (RU 2009 733; FF 2008 1583 2665).
-[^12]: Abrogato dal n. I del D del CN del 3 ott. 2008, con effetto dal 2 mar. 2009 (RU 2009 733; FF 2008 1583 2665).
-[^13]: Nuovo testo giusta il n. I del D del CN del 1° ott. 2010, in vigore dal 5 dic. 2011 (RU 2010 4543; FF 2010 5241 5247).
-[^14]: Introdotto dal n. I del D del CN del 3 ott. 2008, in vigore con l’inizio della sessione d’inverno 2011 (RU 2009 733; FF 2008 1583 2665).
-[^15]: Introdotto dal n. I del D del CN del 15 giu. 2018, in vigore dal 26 nov. 2018 (RU 2018 3473; FF 2017 5807 5873).
-[^16]: Abrogato dal n. I del D del CN del 30 set. 2011 (Commissione dell’immunità), con effetto dal 5 dic. 2011 (RU 2011 4633; FF 2010 6497 6537).
-[^17]: Introdotto dal n. I del D del CN del 4 mag. 2020 (Deliberazioni in una sede diversa dal Palazzo del Parlamento), in vigore dal 4 mag. 2020 sino a che il CN non tornerà a riunirsi nel Palazzo del Parlamento (7 set. 2020) (RU 2020 1601; FF 2020 3901).
-[^18]: Nuovo testo giusta il n. I del D del CN del 3 ott. 2008, in vigore dal 2 mar. 2009 (RU 2009 733; FF 2008 1583 2665).
-[^19]: Nuovo testo giusta il n. I del D del CN del 3 ott. 2008, in vigore dal 2 mar. 2009 (RU 2009 733; FF 2008 1583 2665).
-[^20]: Nuovo testo giusta il n. I del D del CN del 3 ott. 2008, in vigore dal 2 mar. 2009 (RU 2009 733; FF 2008 1583 2665).
-[^21]: Per. introdotto dal n. I del D del CN del 12 dic. 2014 (Trattazione prioritaria degli interventi parlamentari controversi in seno alla Camera), in vigore dal 2 mar. 2015 (RU 2015 649; FF 2014 8145). Vedi anche la disp. trans. di detta mod. alla fine del presente testo.
-[^22]: Introdotto dal n. I del D del CN del 3 ott. 2008, in vigore dal 2 mar. 2009 (RU 2009 733; FF 2008 1583 2665).Vedi anche la disp. trans. di detta mod. alla fine del presente testo.
-[^23]: Introdotto dal n. I del D del CN del 17 dic. 2010 (RU 2011 637; FF 2010 7133 7141). Abrogato dal n. I del D del CN del 21 giu. 2013 (Miglioramento dell’organizzazione e delle procedure del Parlamento), con effetto dal 25 nov. 2013 (RU 2013 3693; FF 2011 6049 6085).
-[^24]: Introdotto dal n. I del D del CN del 3 ott. 2008, in vigore dal 2 mar. 2009 (RU 2009 733; FF 2008 1583 2665).Vedi anche la disp. trans. di detta mod. alla fine del presente testo.
-[^25]: Abrogato dal n. I del D del CN del 21 giu. 2013 (Miglioramento dell’organizzazione e delle procedure del Parlamento), con effetto dal 25 nov. 2013 (RU 2013 3693; FF 2011 6049 6085).
-[^26]: Introdotto dal n. I del D del CN del 4 mag. 2020 (Deliberazioni in una sede diversa dal Palazzo del Parlamento), in vigore dal 4 mag. 2020 sino a che il CN non tornerà a riunirsi nel Palazzo del Parlamento (7 set. 2020) (RU 2020 1601; FF 2020 3901).
-[^27]: Nuovo testo giusta il n. I del D del CN del 3 ott. 2008, in vigore dal 2 mar. 2009 (RU 2009 733; FF 2008 1583 2665).
-[^28]: Nuovo testo giusta il n. I del D del CN del 21 giu. 2013 (Miglioramento dell’organizzazione e delle procedure del Parlamento), in vigore dal 25 nov. 2013 (RU 2013 3693; FF 2011 6049 6085).
-[^29]: Nuovo testo giusta il n. I del D del CN del 21 giu. 2013 (Miglioramento dell’organizzazione e delle procedure del Parlamento), in vigore dal 25 nov. 2013 (RU 2013 3693; FF 2011 6049 6085).
-[^30]: Introdotto dal n. I del D del CN del 21 giu. 2013 (Miglioramento dell’organizzazione e delle procedure del Parlamento), in vigore dal 25 nov. 2013 (RU 2013 3693; FF 2011 6049 6085).
-[^31]: Nuovo testo giusta il n. I del D del CN del 3 ott. 2008, in vigore dal 2 mar. 2009 (RU 2009 733; FF 2008 1583 2665).
-[^32]: Introdotto dal n. I del D del CN del 4 mag. 2020 (Deliberazioni in una sede diversa dal Palazzo del Parlamento), in vigore dal 4 mag. 2020 sino a che il CN non tornerà a riunirsi nel Palazzo del Parlamento (7 set. 2020) (RU 2020 1601; FF 2020 3901).
-[^33]: Introdotto dal n. I del D del CN del 22 giu. 2007 (Programma di legislatura), in vigore dal 1° dic. 2007 (RU 2007 3773 5231; FF 2006 1715 1735).
+[^10]: Nuovo testo giusta la cifra I del D del CN del 15 giu. 2018, in vigore dal 2 dic. 2019 (RU 2018 3473; FF 2017 5807 5873).
+[^11]: Introdotta dalla cifra I del D del CN del 3 ott. 2008, in vigore dal 2 mar. 2009 (RU 2009 733; FF 2008 1583 2665).
+[^12]: Abrogato dalla cifra I del D del CN del 3 ott. 2008, con effetto dal 2 mar. 2009 (RU 2009 733; FF 2008 1583 2665).
+[^13]: Nuovo testo giusta la cifra I del D del CN del 1° ott. 2010, in vigore dal 5 dic. 2011 (RU 2010 4543; FF 2010 5241 5247).
+[^14]: Introdotto dalla cifra I del D del CN del 3 ott. 2008, in vigore con l’inizio della sessione d’inverno 2011 (RU 2009 733; FF 2008 1583 2665).
+[^15]: Introdotto dalla cifra I del D del CN del 15 giu. 2018, in vigore dal 26 nov. 2018 (RU 2018 3473; FF 2017 5807 5873).
+[^16]: Abrogato dalla cifra I del D del CN del 30 set. 2011 (Commissione dell’immunità), con effetto dal 5 dic. 2011 (RU 2011 4633; FF 2010 6497 6537).
+[^17]: Introdotto dalla cifra I del D del CN del 4 mag. 2020 (Deliberazioni in una sede diversa dal Palazzo del Parlamento), in vigore dal 4 mag. 2020 sino a che il CN non tornerà a riunirsi nel Palazzo del Parlamento (7 set. 2020) (RU 2020 1601; FF 2020 3901).
+[^18]: Nuovo testo giusta la cifra I del D del CN del 3 ott. 2008, in vigore dal 2 mar. 2009 (RU 2009 733; FF 2008 1583 2665).
+[^19]: Nuovo testo giusta la cifra I del D del CN del 3 ott. 2008, in vigore dal 2 mar. 2009 (RU 2009 733; FF 2008 1583 2665).
+[^20]: Nuovo testo giusta la cifra I del D del CN del 3 ott. 2008, in vigore dal 2 mar. 2009 (RU 2009 733; FF 2008 1583 2665).
+[^21]: Per. introdotto dalla cifra I del D del CN del 12 dic. 2014 (Trattazione prioritaria degli interventi parlamentari controversi in seno alla Camera), in vigore dal 2 mar. 2015 (RU 2015 649; FF 2014 8145). Vedi anche la disp. trans. di detta mod. alla fine del presente testo.
+[^22]: Introdotto dalla cifra I del D del CN del 3 ott. 2008, in vigore dal 2 mar. 2009 (RU 2009 733; FF 2008 1583 2665).Vedi anche la disp. trans. di detta mod. alla fine del presente testo.
+[^23]: Introdotto dalla cifra I del D del CN del 17 dic. 2010 (RU 2011 637; FF 2010 7133 7141). Abrogato dalla cifra I del D del CN del 21 giu. 2013 (Miglioramento dell’organizzazione e delle procedure del Parlamento), con effetto dal 25 nov. 2013 (RU 2013 3693; FF 2011 6049 6085).
+[^24]: Introdotto dalla cifra I del D del CN del 3 ott. 2008, in vigore dal 2 mar. 2009 (RU 2009 733; FF 2008 1583 2665).Vedi anche la disp. trans. di detta mod. alla fine del presente testo.
+[^25]: Abrogato dalla cifra I del D del CN del 21 giu. 2013 (Miglioramento dell’organizzazione e delle procedure del Parlamento), con effetto dal 25 nov. 2013 (RU 2013 3693; FF 2011 6049 6085).
+[^26]: Introdotto dalla cifra I del D del CN del 4 mag. 2020 (Deliberazioni in una sede diversa dal Palazzo del Parlamento), in vigore dal 4 mag. 2020 sino a che il CN non tornerà a riunirsi nel Palazzo del Parlamento (7 set. 2020) (RU 2020 1601; FF 2020 3901).
+[^27]: Nuovo testo giusta la cifra I del D del CN del 3 ott. 2008, in vigore dal 2 mar. 2009 (RU 2009 733; FF 2008 1583 2665).
+[^28]: Nuovo testo giusta la cifra I del D del CN del 21 giu. 2013 (Miglioramento dell’organizzazione e delle procedure del Parlamento), in vigore dal 25 nov. 2013 (RU 2013 3693; FF 2011 6049 6085).
+[^29]: Nuovo testo giusta la cifra I del D del CN del 21 giu. 2013 (Miglioramento dell’organizzazione e delle procedure del Parlamento), in vigore dal 25 nov. 2013 (RU 2013 3693; FF 2011 6049 6085).
+[^30]: Introdotto dalla cifra I del D del CN del 21 giu. 2013 (Miglioramento dell’organizzazione e delle procedure del Parlamento), in vigore dal 25 nov. 2013 (RU 2013 3693; FF 2011 6049 6085).
+[^31]: Nuovo testo giusta la cifra I del D del CN del 3 ott. 2008, in vigore dal 2 mar. 2009 (RU 2009 733; FF 2008 1583 2665).
+[^32]: Introdotto dalla cifra I del D del CN del 4 mag. 2020 (Deliberazioni in una sede diversa dal Palazzo del Parlamento), in vigore dal 4 mag. 2020 sino a che il CN non tornerà a riunirsi nel Palazzo del Parlamento (7 set. 2020) (RU 2020 1601; FF 2020 3901).
+[^33]: Introdotto dalla cifra I del D del CN del 22 giu. 2007 (Programma di legislatura), in vigore dal 1° dic. 2007 (RU 2007 3773 5231; FF 2006 1715 1735).
 [^34]: Abrogato dalla D del CN del 25 set. 2015 (Procedura relativa al programma di legislatura), in vigore dal 30 nov. 2015 (RU 2015 4485; FF 2015 5737).
 [^35]: Abrogato dalla D del CN del 25 set. 2015 (Procedura relativa al programma di legislatura), in vigore dal 30 nov. 2015 (RU 2015 4485; FF 2015 5737).
-[^36]: Nuovo testo giusta il n. I del D del CN del 25 set. 2015 (Procedura relativa al programma di legislatura), in vigore dal 30 nov. 2015 (RU 2015 4485; FF 2015 5737).
-[^37]: Introdotto dal n. I del D del CN del 19 dic. 2008 (Rapporto di gestione del Consiglio federale) (RU 2009 699; FF 2008 939 949). Abrogato del n. I del D del CN del 29 set. 2017 (Rapporto di gestione del Consiglio federale), con effetto dal 1° gen. 2018 (RU 2017 5141; FF 2017 2977 2983).
-[^38]: Introdotto dal n. I del D del CN del 30 set. 2011 (Commissione dell’immunità), in vigore dal 5 dic. 2011 (RU 2011 4633; FF 2010 6497 6537).
-[^39]: Introdotto dal n. I del D del CN del 3 ott. 2008, in vigore dal 2 mar. 2009 (RU 2009 733; FF 2008 1583 2665).
-[^40]: Abrogata dal n. I del D del CN del 26 set. 2014 (Considerare il decesso di un parente come motivo d’impedimento), con effetto dal 24 nov. 2014 (RU 2014 3621; FF 2014 6193).
-[^41]: Nuovo testo giusta il n. I del D del CN del 26 set. 2014 (Considerare il decesso di un parente come motivo d’impedimento), in vigore dal 24 nov. 2014 (RU 2014 3621; FF 2014 6193).
+[^36]: Nuovo testo giusta la cifra I del D del CN del 25 set. 2015 (Procedura relativa al programma di legislatura), in vigore dal 30 nov. 2015 (RU 2015 4485; FF 2015 5737).
+[^37]: Introdotto dalla cifra I del D del CN del 19 dic. 2008 (Rapporto di gestione del Consiglio federale) (RU 2009 699; FF 2008 939 949). Abrogato della cifra I del D del CN del 29 set. 2017 (Rapporto di gestione del Consiglio federale), con effetto dal 1° gen. 2018 (RU 2017 5141; FF 2017 2977 2983).
+[^38]: Introdotto dalla cifra I del D del CN del 30 set. 2011 (Commissione dell’immunità), in vigore dal 5 dic. 2011 (RU 2011 4633; FF 2010 6497 6537).
+[^39]: Introdotto dalla cifra I del D del CN del 3 ott. 2008, in vigore dal 2 mar. 2009 (RU 2009 733; FF 2008 1583 2665).
+[^40]: Abrogata dalla cifra I del D del CN del 26 set. 2014 (Considerare il decesso di un parente come motivo d’impedimento), con effetto dal 24 nov. 2014 (RU 2014 3621; FF 2014 6193).
+[^41]: Nuovo testo giusta la cifra I del D del CN del 26 set. 2014 (Considerare il decesso di un parente come motivo d’impedimento), in vigore dal 24 nov. 2014 (RU 2014 3621; FF 2014 6193).
 [^42]: RS 101
-[^43]: Originario n. III. Nuovo testo giusta il n. I del D del CN del 3 ott. 2008, in vigore dal 2 mar. 2009 (RU 2009 733; FF 2008 1583 2665).
-[^44]: Introdotta n. I del D del CN del 3 ott. 2008, in vigore dal 2 mar. 2009 (RU 2009 733; FF 2008 1583 2665).
-[^45]: Nuovo testo giusta il n. I del D del CN del 21 giu. 2013 (Miglioramento dell’organizzazione e delle procedure del Parlamento), in vigore dal 25 nov. 2013 (RU 2013 3693; FF 2011 6049 6085).
-[^46]: Introdotto dal n. I del D del CN del 21 giu. 2013 (Miglioramento dell’organizzazione e delle procedure del Parlamento), in vigore dal 25 nov. 2013 (RU 2013 3693; FF 2011 6049 6085).
-[^47]: Nuovo testo giusta il n. I del D del CN del 25 set. 2015 (Procedura relativa al programma di legislatura), in vigore dal 30 nov. 2015 (RU 2015 4485; FF 2015 5737).
+[^43]: Originario n. III. Nuovo testo giusta la cifra I del D del CN del 3 ott. 2008, in vigore dal 2 mar. 2009 (RU 2009 733; FF 2008 1583 2665).
+[^44]: Introdotta dalla cifra I del D del CN del 3 ott. 2008, in vigore dal 2 mar. 2009 (RU 2009 733; FF 2008 1583 2665).
+[^45]: Nuovo testo giusta la cifra I del D del CN del 21 giu. 2013 (Miglioramento dell’organizzazione e delle procedure del Parlamento), in vigore dal 25 nov. 2013 (RU 2013 3693; FF 2011 6049 6085).
+[^46]: Introdotto dalla cifra I del D del CN del 21 giu. 2013 (Miglioramento dell’organizzazione e delle procedure del Parlamento), in vigore dal 25 nov. 2013 (RU 2013 3693; FF 2011 6049 6085).
+[^47]: Nuovo testo giusta la cifra I del D del CN del 25 set. 2015 (Procedura relativa al programma di legislatura), in vigore dal 30 nov. 2015 (RU 2015 4485; FF 2015 5737).
 [^48]: Abrogato dalla D del CN del 25 set. 2015 (Procedura relativa al programma di legislatura), con effetto dal 30 nov. 2015 (RU 2015 4485; FF 2015 5737).
-[^49]: Nuovo testo giusta il n. I del D del CN del 3 ott. 2008, in vigore dal 2 mar. 2009 (RU 2009 733; FF 2008 1583 2665).
-[^50]: Nuovo testo giusta il n. I del D del CN del 3 ott. 2008, in vigore dal 2 mar. 2009 (RU 2009 733; FF 2008 1583 2665).
-[^51]: Introdotta dal n. I del D del CN del 3 ott. 2008, in vigore dal 2 mar. 2009 (RU 2009 733; FF 2008 1583 2665).
-[^52]: Terzo per. introdotto dal n. I del D del CN del 21 giu. 2013 (Miglioramento dell’organizzazione e delle procedure del Parlamento), in vigore dal 25 nov. 2013 (RU 2013 3693; FF 2011 6049 6085).
-[^53]: Nuovo testo giusta il n. I del D del CN del 3 ott. 2008, in vigore dal 2 mar. 2009 (RU 2009 733; FF 2008 1583 2665).
-[^54]: Nuovo testo giusta il n. I del D del CN del 18 mar. 2022 (Miglioramenti del funzionamento del Parlamento, in particolare in situazioni di crisi), in vigore dal 1° gen. 2021 (RU 2022 295; FF 2022 301, 433).
-[^55]: Nuovo testo giusta il n. I del D del CN del 1° ott. 2010 (Assenze giustificate dalle votazioni sugli elenchi nominativi), in vigore dal 29 nov. 2010 (RU 2011 1; FF 2010 5261 5271).
-[^56]: Abrogato dal n. I del D del CN del 3 ott. 2008, con effetto dal 2 mar. 2009 (RU 2009 733; FF 2008 1583 2665).
-[^57]: Nuovo testo giusta il n. I del D del CN del 15 giu. 2018, in vigore dal 26 nov. 2018 (RU 2018 3473; FF 2017 5807 5873).
-[^58]: Introdotto dal n. I del D del CN del 4 mag. 2020 (Deliberazioni in una sede diversa dal Palazzo del Parlamento), in vigore dal 4 mag. 2020 sino a che il CN non tornerà a riunirsi nel Palazzo del Parlamento (7 set. 2020) (RU 2020 1601; FF 2020 3901).
-[^59]: Abrogato dal n. I del D del CN del 15 giu. 2018, con effetto dal 26 nov. 2018 (RU 2018 3473; FF 2017 5807 5873).
-[^60]: Abrogato dal n. I del D del CN del 15 giu. 2018, con effetto dal 26 nov. 2018 (RU 2018 3473; FF 2017 5807 5873).
+[^49]: Nuovo testo giusta la cifra I del D del CN del 3 ott. 2008, in vigore dal 2 mar. 2009 (RU 2009 733; FF 2008 1583 2665).
+[^50]: Nuovo testo giusta la cifra I del D del CN del 3 ott. 2008, in vigore dal 2 mar. 2009 (RU 2009 733; FF 2008 1583 2665).
+[^51]: Introdotta dalla cifra I del D del CN del 3 ott. 2008, in vigore dal 2 mar. 2009 (RU 2009 733; FF 2008 1583 2665).
+[^52]: Terzo per. introdotto dalla cifra I del D del CN del 21 giu. 2013 (Miglioramento dell’organizzazione e delle procedure del Parlamento), in vigore dal 25 nov. 2013 (RU 2013 3693; FF 2011 6049 6085).
+[^53]: Nuovo testo giusta la cifra I del D del CN del 3 ott. 2008, in vigore dal 2 mar. 2009 (RU 2009 733; FF 2008 1583 2665).
+[^54]: Nuovo testo giusta la cifra I del D del CN del 18 mar. 2022 (Miglioramenti del funzionamento del Parlamento, in particolare in situazioni di crisi), in vigore dal 1° gen. 2021 (RU 2022 295; FF 2022 301, 433).
+[^55]: Nuovo testo giusta la cifra I del D del CN del 1° ott. 2010 (Assenze giustificate dalle votazioni sugli elenchi nominativi), in vigore dal 29 nov. 2010 (RU 2011 1; FF 2010 5261 5271).
+[^56]: Abrogato dalla cifra I del D del CN del 3 ott. 2008, con effetto dal 2 mar. 2009 (RU 2009 733; FF 2008 1583 2665).
+[^57]: Nuovo testo giusta la cifra I del D del CN del 21 mar. 2025 (Consentire di nuovo la votazione senza appello nominale), in vigore dal 5 mag. 2025 (RU 2025 183; FF 2025 501).
+[^58]: Introdotto dalla cifra I del D del CN del 4 mag. 2020 (Deliberazioni in una sede diversa dal Palazzo del Parlamento), in vigore dal 4 mag. 2020 sino a che il CN non tornerà a riunirsi nel Palazzo del Parlamento (7 set. 2020) (RU 2020 1601; FF 2020 3901).
+[^59]: Abrogato dalla cifra I del D del CN del 15 giu. 2018, con effetto dal 26 nov. 2018 (RU 2018 3473; FF 2017 5807 5873).
+[^60]: Nuovo testo giusta la cifra I del D del CN del 21 mar. 2025 (Consentire di nuovo la votazione senza appello nominale), in vigore dal 5 mag. 2025 (RU 2025 183; FF 2025 501).
 [^61]: [RU 1990 954, 1991 2158, 1992 505; 1994 362 2150, 1995 530 4358, 1998 782, 1999 161 2612]
 [^62]: RS 101. Questo art. è entrato in vigore il 1° gen. 2007.
 [^63]: RU 2009 733
