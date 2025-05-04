@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/514"
 title: "Standing Orders of the National Council of 3 October 2003 (SO-NC)"
 short: "SO-NC"
 lang: "en"
-version: "2023-12-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/514/20231204/en/xml/fedlex-data-admin-ch-eli-cc-2003-514-20231204-en-xml-4.xml"
+version: "2025-05-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/514/20250505/en/xml/fedlex-data-admin-ch-eli-cc-2003-514-20250505-en-xml.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Standing Orders of the National Council
 
 (SO-NC)
 
-of 3 October 2003 (Status as of 4 December 2023)
+of 3 October 2003 (Status as of 5 May 2025)
 
 The National Council,
 
@@ -465,7 +465,7 @@ The party responsible for the declaration of urgency is:
 
 ### e. ...
 
-###### Art. 33c<sup>bis</sup>[^37]
+###### Art. 33c<sup>bis</sup> [^37]
 
 ### f.[^38] Relative Immunity
 
@@ -747,7 +747,9 @@ On the list of names, an indication is given for each member of the Council if h
 
 ###### Art. 58[^57] Exceptions from electronic voting
 
-If the electronic voting equipment is out of order, voting takes place by roll call.
+<sup>1</sup> When sitting in camera or if the electronic voting equipment is out of order, votes shall be cast by standing up or giving a signal or by roll call (Art. 60 para. 1).
+
+<sup>2</sup> The number of votes cast must be counted.
 
 ###### Art. 58a[^58]
 
@@ -755,7 +757,7 @@ If the electronic voting equipment is out of order, voting takes place by roll c
 
 ###### Art. 60 Roll call voting
 
-<sup>1</sup> ...[^60]
+<sup>1</sup> Votes shall be cast by roll call if at least 30 members of the Council agree to a point of order to that effect. The result of the vote shall be published in accordance with Article 57, apart from when sitting in camera.[^60]
 
 <sup>2</sup> In a vote by calling the roll, the members of the Council respond from their seats in alphabetical order of their names to question put to the vote by the President with a «Yes», «No» or «Abstain».
 
@@ -891,10 +893,10 @@ Article 28 paragraph 2 second sentence applies to procedural requests that are o
 [^54]: Amended by No I of the NC Decree of 18 March 2022 (Improving the Functioning of Parliament, in particular in Crisis Situations), in force since 1 Jan. 2021 (AS 2022 295; BBl 2022 301, 433).
 [^55]: Amended by No I of the NC Decree of 1 Oct. 2010 (Excused absences on name lists for votes), in force since 29 Nov. 2010 (AS 2011 1; BBl 2010 5997 6007).
 [^56]: Repealed by No I of the NC Decree of 3 Oct. 2008, with effect from 2 March 2009 (AS 2009 733; BBl 2008 1869 3177).
-[^57]: Amended by No I of the NC Decree of 15 June 2018, in force since 2 Dec. 2019 (AS 2018 3473; BBl 2017 6797 6865).
+[^57]: Amended by No I of the NC Decree of 21 March 2025 (Re-Enabling Voting without Roll Call), in force since 5 May 2025 (AS 2025 183; BBl 2025 501).
 [^58]: Inserted by No I of the NC Decree of 4 May 2020 (Sessions outside the Parliament Building), in force from 4 May 2020 until the NC sits in the Parliament Building again (7 Sept. 2020) (AS 2020 1601; BBl 2020 4305).
 [^59]: Repealed by No I of the NC Decree of 15 June 2018, with effect from 26 Nov. 2018 (AS 2018 3473; BBl 2017 6797 6865).
-[^60]: Repealed by No I of the NC Decree of 15 June 2018, with effect from 26 Nov. 2018 (AS 2018 3473; BBl 2017 6797 6865).
+[^60]: Amended by No I of the NC Decree of 21 March 2025 (Re-Enabling Voting without Roll Call), in force since 5 May 2025 (AS 2025 183; BBl 2025 501).
 [^61]: [AS 1990 954; 1991 2158; 1992 505; 1994 362, 2150; 1995 530, 4358; 1998 782; 1999 161, 2612]
 [^62]: SR 101. This Art. came into force on 1 Jan. 2007.
 [^63]: AS 2009 733
