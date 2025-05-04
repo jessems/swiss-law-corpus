@@ -4,8 +4,8 @@ sr: "0.672.932.51"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/736"
 title: "Abkommen vom 6. Oktober 2011 zwischen der Schweizerischen Eidgenossenschaft und den Vereinigten Arabischen Emiraten zur Vermeidung der Doppelbesteuerung auf dem Gebiet der Steuern vom Einkommen (mit Prot.)"
 lang: "de"
-version: "2018-01-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/736/20180130/de/xml/fedlex-data-admin-ch-eli-cc-2012-736-20180130-de-xml-3.xml"
+version: "2025-05-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/736/20250505/de/xml/fedlex-data-admin-ch-eli-cc-2012-736-20250505-de-xml.xml"
 format: "akn"
 ---
 
@@ -23,13 +23,17 @@ Von der Bundesversammlung genehmigt am 15. Juni 2012[^1]
 
 In Kraft getreten durch Notenaustausch am 21. Oktober 2012
 
-(Stand am 30. Januar 2018)
+(Stand am 5. Mai 2025)
 
 Der Schweizerische Bundesrat <br>und <br>die Regierung der Vereinigten Arabischen Emirate,
 
 vom Wunsch geleitet, ein Abkommen zur Vermeidung der Doppelbesteuerung auf dem Gebiet der Steuern vom Einkommen abzuschliessen,
 
-haben Folgendes vereinbart:
+vom Wunsch geleitet, ihre wirtschaftlichen Beziehungen weiterzuentwickeln und die Zusammenarbeit in steuerlichen Angelegenheiten zu vertiefen,
+
+in der Absicht, in Bezug auf die Steuern vom Einkommen eine Doppelbesteuerung zu beseitigen, ohne Möglichkeiten zur Nichtbesteuerung oder reduzierten Besteuerung durch Steuerhinterziehung oder -umgehung (unter anderem durch missbräuchliche Gestaltungen mit dem Ziel des Erhalts von in diesem Abkommen vorgesehenen Erleichterungen zum mittelbaren Nutzen von in Drittstaaten ansässigen Personen) zu schaffen,
+
+haben Folgendes vereinbart:[^2]
 
 ###### Art. 1 Persönlicher Geltungsbereich
 
@@ -58,26 +62,28 @@ Zu den bestehenden Steuern, für welche das Abkommen gilt, gehören insbesondere
 
 <sup>5.</sup> Das Abkommen gilt nicht für die an der Quelle erhobenen Steuern auf Lotteriegewinnen.
 
-###### Art. 3 Allgemeine Begriffsbestimmungen
+###### Art. 3[^3] Allgemeine Begriffsbestimmungen
 
-l. Im Sinne dieses Abkommens, wenn der Zusammenhang nichts anderes erfordert:
+<sup>1.</sup>
 
-- 2. a) (i) bedeutet der Ausdruck «Schweiz» die Schweizerische Eidgenossenschaft,
-- (ii) bedeutet der Ausdruck «Vereinigte Arabische Emirate» die Vereinigten Arabischen Emirate und umfasst, wenn im geografischen Sinne verwendet, deren Hoheitsgebiet, einschliesslich der Hoheitsgewässer, des Luftraums sowie des Meeresuntergrunds, in dem die Vereinigten Arabischen Emirate nach ihrem innerstaatlichen Recht und in Übereinstimmung mit dem Völkerrecht Hoheitsrechte ausüben;
+Im Sinne dieses Abkommens, wenn der Zusammenhang nichts anderes erfordert:
+
+- a) (i) bedeutet der Ausdruck «Schweiz» die Schweizerische Eidgenossenschaft,
+  - (ii) bedeutet der Ausdruck «Vereinigte Arabische Emirate» die Vereinigten Arabischen Emirate und umfasst, wenn im geografischen Sinne verwendet, deren Hoheitsgebiet, einschliesslich der Hoheitsgewässer, des Luftraums sowie des Meeresuntergrunds, in dem die Vereinigten Arabischen Emirate nach ihrem innerstaatlichen Recht und in Übereinstimmung mit dem Völkerrecht Hoheitsrechte ausüben;
 - b) umfasst der Ausdruck «Person» natürliche Personen, juristische Personen, Gesellschaften und alle anderen Personenvereinigungen;
 - c) bedeutet der Ausdruck «Gesellschaft» juristische Personen oder jegliche Rechtsträger, die für die Besteuerung wie juristische Personen behandelt werden;
 - d) bedeuten die Ausdrücke «Unternehmen eines Vertragsstaats» und «Unternehmen des anderen Vertragsstaats», je nachdem, ein Unternehmen, das von einer in einem Vertragsstaat ansässigen Person betrieben wird, oder ein Unternehmen, das von einer im anderen Vertragsstaat ansässigen Person betrieben wird;
-- e) bedeutet der Ausdruck «internationaler Verkehr» jede Beförderung mit einem Schiff[^2] oder Luftfahrzeug, das von einem Unternehmen mit tatsächlicher Geschäftsleitung in einem Vertragsstaat betrieben wird, es sei denn, das Schiff oder Luftfahrzeug wird ausschliesslich zwischen Orten im anderen Vertragsstaat betrieben;
+- e) bedeutet der Ausdruck «internationaler Verkehr» jede Beförderung mit einem Schiff[^4] oder Luftfahrzeug, das von einem Unternehmen mit tatsächlicher Geschäftsleitung in einem Vertragsstaat betrieben wird, es sei denn, das Schiff oder Luftfahrzeug wird ausschliesslich zwischen Orten im anderen Vertragsstaat betrieben;
 - f)
   bedeutet der Ausdruck «zuständige Behörde»:
-  - (i) in der Schweiz den Direktor der Eidgenössischen Steuerverwaltung oder seinen bevollmächtigten Vertreter;
+  - (i) in der Schweiz den Vorsteher des Eidgenössischen Finanzdepartements oder seinen bevollmächtigten Vertreter;
   - (ii) in den Vereinigten Arabischen Emiraten den Finanzminister oder seinen bevollmächtigten Vertreter,
 - g)
   bedeutet der Ausdruck «Staatsangehöriger»:
   - (i) jede natürliche Person, die die Staatsangehörigkeit eines Vertragsstaats besitzt,
   - (ii) jede juristische Person, Personengesellschaft oder andere Personenvereinigung, die nach dem in einem Vertragsstaat geltenden Recht errichtet worden ist.
 
-<sup>3.</sup> Bei der Anwendung des Abkommens durch einen Vertragsstaat hat, wenn der Zusammenhang keine andere Auslegung erfordert, jeder im Abkommen nicht definierte Begriff oder Ausdruck die Bedeutung, die ihm im Anwendungszeitpunkt nach dem Recht dieses Staats über die Steuern zukommt, für die das Abkommen gilt, wobei die in der Steuergesetzgebung geltende Bedeutung derjenigen nach anderen Gesetzen des gleichen Staats vorgeht.
+<sup>2.</sup> Bei der Anwendung des Abkommens durch einen Vertragsstaat hat, wenn der Zusammenhang keine andere Auslegung erfordert, jeder im Abkommen nicht definierte Begriff oder Ausdruck die Bedeutung, die ihm im Anwendungszeitpunkt nach dem Recht dieses Staats über die Steuern zukommt, für die das Abkommen gilt, wobei die in der Steuergesetzgebung geltende Bedeutung derjenigen nach anderen Gesetzen des gleichen Staats vorgeht.
 
 ###### Art. 4 Ansässige Person
 
@@ -165,9 +171,11 @@ Ungeachtet der vorstehenden Bestimmungen dieses Artikels gelten nicht als «Betr
 
 <sup>6.</sup> Bei der Anwendung der vorstehenden Absätze sind die der Betriebsstätte zuzurechnenden Gewinne jedes Jahr auf dieselbe Art zu ermitteln, es sei denn, dass ausreichende Gründe dafür bestehen, anders zu verfahren.
 
-<sup>7.</sup> Gehören zu den Gewinnen Einkünfte, die in anderen Artikeln dieses Abkommens behandelt werden, so werden die Bestimmungen jener Artikel durch die Bestimmungen des vorliegenden Artikels nicht berührt.
+<sup>7.</sup> Ein Vertragsstaat darf keine Berichtigung der Gewinne, die einer Betriebsstätte eines Unternehmens eines der Vertragsstaaten zugerechnet werden können, nach Ablauf von fünf Jahren ab dem Ende des Steuerjahres vornehmen, in dem die Gewinne der Betriebsstätte hätten zugerechnet werden können. Dieser Absatz ist nicht anzuwenden im Fall von Betrug, grober Fahrlässigkeit oder vorsätzlicher Unterlassung.[^5]
 
-###### Art. 8 Schifffahrt[^3] und Luftfahrt
+<sup>8.</sup> Gehören zu den Gewinnen Einkünfte, die in anderen Artikeln dieses Abkommens behandelt werden, so werden die Bestimmungen jener Artikel durch die Bestimmungen des vorliegenden Artikels nicht berührt.[^6]
+
+###### Art. 8 Schifffahrt[^7] und Luftfahrt
 
 <sup>1.</sup> Gewinne aus dem Betrieb von Schiffen oder Luftfahrzeugen im internationalen Verkehr können nur in dem Vertragsstaat besteuert werden, in dem sich der Ort der tatsächlichen Geschäftsleitung des Unternehmens befindet.
 
@@ -186,9 +194,9 @@ Wenn:
 
 und in diesen Fällen die beiden Unternehmen in ihren kaufmännischen oder finanziellen Beziehungen an vereinbarte oder auferlegte Bedingungen gebunden sind, die von denen abweichen, die unabhängige Unternehmen miteinander vereinbaren würden, so dürfen die Gewinne, die eines der Unternehmen ohne diese Bedingungen erzielt hätte, wegen dieser Bedingungen aber nicht erzielt hat, den Gewinnen dieses Unternehmens zugerechnet und entsprechend besteuert werden.
 
-<sup>2.</sup> Werden Gewinne, mit denen ein Unternehmen eines Vertragsstaats in diesem Staat besteuert worden ist, auch den Gewinnen eines Unternehmens des anderen Vertragsstaats zugerechnet und entsprechend besteuert und handelt es sich dabei um Gewinne, die das Unternehmen des anderen Vertragsstaats erzielt hätte, wenn die zwischen den beiden Unternehmen vereinbarten Bedingungen die gleichen gewesen wären, wie sie unabhängige Unternehmen miteinander vereinbaren würden, so können sich die zuständigen Behörden der Vertragsstaaten zur Herbeiführung einer Einigung über die Berichtigung der Gewinne in den beiden Vertragsstaaten konsultieren.
+<sup>2.</sup> Werden in einem Vertragsstaat den Gewinnen eines Unternehmens dieses Staates Gewinne zugerechnet und entsprechend besteuert, mit denen ein Unternehmen des anderen Vertragsstaats in diesem Staat besteuert worden ist, und handelt es sich bei den zugerechneten Gewinnen um solche, die das Unternehmen des erstgenannten Staates erzielt hätte, wenn die zwischen den beiden Unternehmen vereinbarten Bedingungen die gleichen gewesen wären, die unabhängige Unternehmen miteinander vereinbaren würden, so nimmt der andere Staat eine entsprechende Änderung der dort von diesen Gewinnen erhobenen Steuer vor. Bei dieser Änderung sind die übrigen Bestimmungen dieses Abkommens zu berücksichtigen; soweit erforderlich, konsultieren sich die zuständigen Behörden der Vertragsstaaten.[^8]
 
-<sup>3.</sup> Ein Vertragsstaat soll die Gewinne eines Unternehmens in den in Absatz 1 genannten Fällen nicht mehr berichtigen, wenn die in seinem innerstaatlichen Recht vorgesehenen Fristen abgelaufen sind, und keinesfalls, wenn seit dem Ende des Jahres, in dem ein Unternehmen dieses Staates die Gewinne, die Gegenstand einer solchen Berichtigung wären, erzielt hätte, mehr als fünf Jahre verflossen sind. Dieser Absatz ist in Fällen von Betrug oder vorsätzlicher Unterlassung nicht anzuwenden.
+<sup>3.</sup> Ein Vertragsstaat darf nach Ablauf von fünf Jahren ab dem Ende des Steuerjahres, in dem ein Unternehmen die Gewinne erzielt hätte, den Gewinnen des Unternehmens keine Gewinne zurechnen und entsprechend besteuern, die das Unternehmen erzielt hätte, aufgrund der in Absatz 1 genannten Bedingungen jedoch nicht erzielt hat. Dieser Absatz ist nicht anzuwenden im Fall von Betrug, grober Fahrlässigkeit oder vorsätzlicher Unterlassung.[^9]
 
 ###### Art. 10 Dividenden
 
@@ -205,7 +213,7 @@ Die zuständigen Behörden der Vertragsstaaten regeln die Anwendung dieser Begre
 
 Dieser Absatz berührt nicht die Besteuerung der Gesellschaft in Bezug auf die Gewinne, aus denen die Dividenden gezahlt werden.
 
-<sup>3.</sup> Ungeachtet der Bestimmungen von Absatz 1 und 2 können Dividenden, die von einer in einem Vertragsstaat ansässigen Gesellschaft gezahlt werden, nur im anderen Vertragsstaat besteuert werden, wenn die tatsächlich zur Nutzung der Dividenden berechtigte Person dieser andere Vertragsstaat ist oder eine seiner politischen Unterabteilungen oder seiner lokalen Körperschaften oder die Zentralbank dieses Staates, eine Pensionskasse, eine Investitionsbehörde oder eine andere Einrichtung, die von der Regierung dieses Vertragsstaates, seinen politischen Unterabteilungen oder seinen Gebietskörperschaften geschaffen wurde und von den zuständigen Behörden der Vertragsstaaten einvernehmlich als fester Bestandteil dieser Regierung anerkannt wurde.[^4]
+<sup>3.</sup> Ungeachtet der Bestimmungen von Absatz 1 und 2 können Dividenden, die von einer in einem Vertragsstaat ansässigen Gesellschaft gezahlt werden, nur im anderen Vertragsstaat besteuert werden, wenn die tatsächlich zur Nutzung der Dividenden berechtigte Person dieser andere Vertragsstaat ist oder eine seiner politischen Unterabteilungen oder seiner lokalen Körperschaften oder die Zentralbank dieses Staates, eine Pensionskasse, eine Investitionsbehörde oder eine andere Einrichtung, die von der Regierung dieses Vertragsstaates, seinen politischen Unterabteilungen oder seinen Gebietskörperschaften geschaffen wurde und von den zuständigen Behörden der Vertragsstaaten einvernehmlich als fester Bestandteil dieser Regierung anerkannt wurde.[^10]
 
 <sup>4.</sup> Der in diesem Artikel verwendete Ausdruck «Dividenden» bedeutet Einkünfte aus Aktien, Genussaktien oder Genussscheinen, Kuxen, Gründeranteilen oder anderen Rechten – ausgenommen Forderungen – mit Gewinnbeteiligung sowie aus sonstigen Gesellschaftsanteilen stammende Einkünfte, die nach dem Recht des Staates, in dem die ausschüttende Gesellschaft ansässig ist, den Einkünften aus Aktien steuerlich gleichgestellt sind.
 
@@ -318,6 +326,7 @@ Die Schweiz bestimmt die Art der Entlastung nach den schweizerischen Vorschrifte
 
 - c) Bezieht eine in der Schweiz ansässige Person Einkünfte im Sinne von Artikel 18, so gewährt die Schweiz ihr auf Antrag eine Anrechnung auf die schweizerische Steuer, die auf diese Einkünfte entfällt in Höhe der von den Vereinigten Arabischen Emiraten nach Artikel 18 auf diesen Einkünften erhobenen Steuer; der anzurechnende Betrag darf jedoch den Teil der vor der Anrechnung ermittelten schweizerischen Steuer nicht übersteigen, der auf die Einkünfte entfällt, die in den Vereinigten Arabischen Emiraten besteuert werden können.
 - d) Eine in der Schweiz ansässige Gesellschaft, die Dividenden von einer in den Vereinigten Arabischen Emiraten ansässigen Gesellschaft bezieht, geniesst bei der Erhebung der schweizerischen Steuer auf diesen Dividenden die gleichen Vergünstigungen, die ihr zustehen würden, wenn die die Dividenden zahlende Gesellschaft in der Schweiz ansässig wäre.
+- e)[^11] Buchstabe a) gilt nicht für Einkünfte einer in der Schweiz ansässigen Person, wenn die Vereinigten Arabischen Emirate dieses Abkommen anwenden, um solche Einkünfte von der Besteuerung auszunehmen, oder wenn sie Artikel 10 Absatz 2 für solche Einkünfte anwenden.
 
 <sup>2.</sup> In den Vereinigten Arabischen Emiraten wird die Doppelbesteuerung wie folgt vermieden:
 
@@ -337,7 +346,7 @@ Bezieht eine in den Vereinigten Arabischen Emiraten ansässige Person Einkünfte
 
 ###### Art. 24 Verständigungsverfahren
 
-<sup>1.</sup> Ist eine Person der Auffassung, dass Massnahmen eines Vertragsstaats oder beider Vertragsstaaten für sie zu einer Besteuerung führen oder führen werden, die diesem Abkommen nicht entspricht, so kann sie ungeachtet der nach dem innerstaatlichen Recht dieser Staaten vorgesehenen Rechtsmittel ihren Fall der zuständigen Behörde des Vertragsstaats, in dem sie ansässig ist, oder, sofern ihr Fall von Artikel 23 Absatz 1 erfasst wird, der zuständigen Behörde des Vertragsstaats unterbreiten, dessen Staatsangehörige sie ist. Der Fall muss innerhalb von drei Jahren nach der ersten Mitteilung der Massnahme unterbreitet werden, die zu einer dem Abkommen nicht entsprechenden Besteuerung führt.
+<sup>1.</sup> Ist eine Person der Auffassung, dass die Massnahmen eines Vertragsstaats oder beider Vertragsstaaten für sie zu einer Besteuerung führen oder führen werden, die diesem Abkommen nicht entspricht, so kann sie ungeachtet der nach dem innerstaatlichen Recht dieser Staaten vorgesehenen Rechtsmittel den Fall der zuständigen Behörde eines der beiden Vertragsstaaten unterbreiten.[^12] Der Fall muss innerhalb von drei Jahren nach der ersten Mitteilung der Massnahme unterbreitet werden, die zu einer dem Abkommen nicht entsprechenden Besteuerung führt.
 
 <sup>2.</sup> Hält die zuständige Behörde die Einwendung für begründet und ist sie selbst nicht in der Lage, eine befriedigende Lösung herbeizuführen, so bemüht sie sich, den Fall durch Verständigung mit der zuständigen Behörde des anderen Vertragsstaats so zu regeln, dass eine dem Abkommen nicht entsprechende Besteuerung vermieden wird.
 
@@ -367,6 +376,10 @@ Die Absätze 1 und 2 sind nicht so auszulegen, als verpflichteten sie einen Vert
 
 Dieses Abkommen berührt nicht die steuerlichen Vorrechte, die den Mitgliedern diplomatischer Missionen und konsularischer Vertretungen nach den allgemeinen Regeln des Völkerrechts oder aufgrund besonderer Vereinbarungen zustehen.
 
+###### Art. 26A[^13] Anspruch auf Vorteile
+
+Ungeachtet der übrigen Bestimmungen dieses Abkommens wird ein Vorteil nach diesem Abkommen nicht für bestimmte Einkünfte gewährt, wenn unter Berücksichtigung aller massgeblichen Tatsachen und Umstände die Feststellung gerechtfertigt ist, dass der Erhalt dieses Vorteils einer der Hauptzwecke einer Gestaltung oder Transaktion war, die unmittelbar oder mittelbar zu diesem Vorteil geführt hat, es sei denn, es wird nachgewiesen, dass die Gewährung dieses Vorteils unter diesen Umständen mit dem Ziel und Zweck der einschlägigen Bestimmungen dieses Abkommens im Einklang steht.
+
 ###### Art. 27 Inkrafttreten
 
 <sup>1.</sup> Jeder Vertragsstaat notifiziert dem anderen Vertragsstaat auf diplomatischem Weg, dass die innerstaatlichen gesetzlichen Erfordernisse für das Inkrafttreten dieses Abkommens erfüllt sind. Das Abkommen tritt am Tag des Empfangs der späteren dieser Notifikationen in Kraft.
@@ -379,7 +392,7 @@ Die Bestimmungen des Abkommens finden Anwendung:
 - b) hinsichtlich der übrigen Steuern auf Steuerjahre, die am oder nach dem 1. Januar des auf das Inkrafttreten des Abkommens folgenden Kalenderjahres beginnen.
 - [tab] 3. Ungeachtet des Absatzes 2 dieses Artikels wird der Informationsaustausch nach Artikel 25 des Abkommens für Steuerjahre gewährt, die am oder nach dem 1. Januar des auf das Inkrafttreten des Abkommens folgenden Kalenderjahres beginnen.
 
-<sup>4.</sup> Die Vereinbarung vom 8. Januar 1992[^5] zwischen der Schweiz und den Vereinigten Arabischen Emiraten zur Vermeidung der Doppelbesteuerung von Luftfahrtunternehmen ist nicht mehr anwendbar ab dem Zeitpunkt, an welchem dieses Abkommen Anwendung findet.
+<sup>4.</sup> Die Vereinbarung vom 8. Januar 1992[^14] zwischen der Schweiz und den Vereinigten Arabischen Emiraten zur Vermeidung der Doppelbesteuerung von Luftfahrtunternehmen ist nicht mehr anwendbar ab dem Zeitpunkt, an welchem dieses Abkommen Anwendung findet.
 
 ###### Art. 28 Kündigung
 
@@ -453,8 +466,27 @@ Geschehen zu Dubai, am 6. Oktober 2011, im Doppel in französischer, arabischer 
 | Für den <br>Schweizerischen Bundesrat: Wolfgang Amadeus Bruelhart | Für die Regierung <br>der Vereinigten Arabischen Emirate: Younis Haji Al Khoori |
 |---|---|
 
+# Art. VIII Abs. 2 und 3 des Prot. vom 5. November 2022[^15]
+
+2. Das Protokoll tritt am Tag des Eingangs der späteren dieser beiden Notifikationen in Kraft, und seine Bestimmungen finden Anwendung:
+
+- a) hinsichtlich der an der Quelle erhobenen Steuern auf Einkünfte, die am oder nach dem 1. Januar des auf das Inkrafttreten dieses Protokolls folgenden Kalenderjahres gezahlt oder gutgeschrieben werden;
+- b) hinsichtlich der übrigen Steuern auf Steuerjahre, die am oder nach dem 1. Januar des auf das Inkrafttreten des Protokolls folgenden Kalenderjahres beginnen.
+
+3. Ungeachtet der Bestimmungen von Absatz 2 finden die in Artikel IV Absatz 1 und Artikel VI dieses Protokolls vorgesehenen Änderungen vom Tag des Inkrafttretens dieses Protokolls an Anwendung ohne Berücksichtigung der Steuerperiode, auf die sich die Sache bezieht.
+
 [^1]: AS 2012 6243
-[^2]: Der Begriff wurde in Anwendung von Art. 12 Abs. 1 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) formlos berichtigt. Die Berichtigung wurde im ganzen Erlass vorgenommen.
-[^3]: Der Begriff wurde in Anwendung von Art. 12 Abs. 1 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) formlos berichtigt. Die Berichtigung wurde im ganzen Erlass vorgenommen.
-[^4]: Berichtigung vom 14. Dezember 2017, veröffentlicht am 30. Januar 2018 (AS 2018 529).
-[^5]: [AS 1992 1767]
+[^2]: Fassung gemäss Art. I des Prot. vom 5. Nov. 2022, von der BVers genehmigt am 22. Dez. 2023 und in Kraft seit 5. Mai 2025 (AS 2025 330, 329; BBl 2023 1347).
+[^3]: Bereinigt gemäss Art. II des Prot. vom 5. Nov. 2022, von der BVers genehmigt am 22. Dez. 2023 und in Kraft seit 5. Mai 2025 (AS 2025 330, 329; BBl 2023 1347).
+[^4]: Der Begriff wurde in Anwendung von Art. 12 Abs. 1 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) formlos berichtigt. Die Berichtigung wurde im ganzen Erlass vorgenommen.
+[^5]: Eingefügt durch Art. III des Prot. vom 5. Nov. 2022, von der BVers genehmigt am 22. Dez. 2023 und in Kraft seit 5. Mai 2025 (AS 2025 330, 329; BBl 2023 1347).
+[^6]: Ursprünglich: Abs. 7.
+[^7]: Der Begriff wurde in Anwendung von Art. 12 Abs. 1 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) formlos berichtigt. Die Berichtigung wurde im ganzen Erlass vorgenommen.
+[^8]: Fassung gemäss Art. IV Abs. 1 des Prot. vom 5. Nov. 2022, von der BVers genehmigt am 22. Dez. 2023 und in Kraft seit 5. Mai 2025 (AS 2025 330, 329; BBl 2023 1347).
+[^9]: Fassung gemäss Art. IV Abs. 2 des Prot. vom 5. Nov. 2022, von der BVers genehmigt am 22. Dez. 2023 und in Kraft seit 5. Mai 2025 (AS 2025 330, 329; BBl 2023 1347).
+[^10]: Berichtigung vom 14. Dezember 2017, veröffentlicht am 30. Januar 2018 (AS 2018 529).
+[^11]: Eingefügt durch Art. V des Prot. vom 5. Nov. 2022, von der BVers genehmigt am 22. Dez. 2023 und in Kraft seit 5. Mai 2025 (AS 2025 330, 329; BBl 2023 1347).
+[^12]: Fassung gemäss Art. VI des Prot. vom 5. Nov. 2022, von der BVers genehmigt am 22. Dez. 2023 und in Kraft seit 5. Mai 2025 (AS 2025 330, 329; BBl 2023 1347).
+[^13]: Eingefügt durch Art. VII des Prot. vom 5. Nov. 2022, von der BVers genehmigt am 22. Dez. 2023 und in Kraft seit 5. Mai 2025 (AS 2025 330, 329; BBl 2023 1347).
+[^14]: [AS 1992 1767]
+[^15]: AS 2025 330, 329; BBl 2023 1347

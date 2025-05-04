@@ -4,8 +4,8 @@ sr: "0.672.932.51"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/736"
 title: "Convenzione del 6 ottobre 2011 tra la Confederazione Svizzera e gli Emirati Arabi Uniti per evitare le doppie imposizioni in materia di imposte sul reddito (con Prot.)"
 lang: "it"
-version: "2018-01-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/736/20180130/it/xml/fedlex-data-admin-ch-eli-cc-2012-736-20180130-it-xml-3.xml"
+version: "2025-05-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/736/20250505/it/xml/fedlex-data-admin-ch-eli-cc-2012-736-20250505-it-xml.xml"
 format: "akn"
 ---
 
@@ -17,19 +17,19 @@ Traduzione
 
 Convenzione<br>tra la Confederazione Svizzera e gli Emirati Arabi Uniti per <br>evitare le doppie imposizioni in materia di imposte sul reddito
 
-Conclusa il 6 ottobre 2011
+Conclusa il 6 ottobre 2011<br>Approvata dall’Assemblea federale il 15 giugno 2012[^1]<br>Entrata in vigore mediante scambio di note il 21 ottobre 2012
 
-Approvata dall’Assemblea federale il 15 giugno 2012[^1]
+(Stato 5 maggio 2025)
 
-Entrata in vigore mediante scambio di note il 21 ottobre 2012
+Il Consiglio federale svizzero <br>e <br>il Governo degli Emirati Arabi Uniti,
 
-(Stato 30 gennaio 2018)
+desiderosi di concludere una convenzione per evitare le doppie imposizioni in materia di imposte sul reddito;
 
-Il Consiglio federale svizzero <br>e <br>il Governo degli Emirati Arabi Uniti
+desiderosi di sviluppare ulteriormente le loro relazioni economiche e di migliorare la cooperazione in materia fiscale;
 
-animati dal desiderio di concludere una convenzione per evitare le doppie imposizioni in materia di imposte sul reddito,
+nell’intento di eliminare la doppia imposizione in materia di imposte sul reddito, senza creare opportunità di non imposizione o di ridotta imposizione attraverso l’evasione o l’elusione fiscale (incluse le strategie di abuso dei trattati fiscali [«treaty-shopping»] finalizzate a ottenere i benefici previsti dalla presente Convenzione a beneficio indiretto di residenti in Stati terzi),
 
-hanno convenuto quanto segue:
+hanno convenuto quanto segue:[^2]
 
 ###### Art. 1 Soggetti
 
@@ -58,13 +58,13 @@ Le imposte attuali cui si applica la Convenzione sono in particolare:
 
 <sup>5.</sup> La Convenzione non si applica alle imposte prelevate alla fonte sulle vincite alle lotterie.
 
-###### Art. 3 Definizioni generali
+###### Art. 3[^3] Definizioni generali
 
 <sup>1.</sup>
 
 Ai fini della presente Convenzione, a meno che il contesto non richieda una diversa interpretazione:
 
-- 2. a) (i) il termine «Svizzera» designa la Confederazione Svizzera,
+- a) (i) il termine «Svizzera» designa la Confederazione Svizzera,
   - (ii) l’espressione «Emirati Arabi Uniti» designa gli Emirati Arabi Uniti e, geograficamente impiegata, designa tutto il territorio sotto la loro sovranità, compresi le acque territoriali, lo spazio aereo e il sottosuolo marino sul quale gli Emirati Arabi Uniti, in accordo con il diritto internazionale e il loro diritto interno, possono esercitare i loro diritti territoriali;
 - b) il termine «persona» comprende le persone fisiche, le persone giuridiche, le società e ogni altra associazione di persone;
 - c) il termine «società» designa qualsiasi persona giuridica o qualsiasi ente considerato persona giuridica ai fini dell’imposizione;
@@ -72,14 +72,14 @@ Ai fini della presente Convenzione, a meno che il contesto non richieda una dive
 - e) l’espressione «traffico internazionale» designa qualsiasi attività di trasporto effettuata per mezzo di una nave o di un aeromobile da parte di un’impresa la cui sede di direzione effettiva è situata in uno Stato contraente, ad eccezione del caso in cui la nave o l’aeromobile sia utilizzato esclusivamente tra località situate nell’altro Stato contraente;
 - f)
   l’espressione «autorità competente» designa:
-  - (i) per quanto concerne la Svizzera, il direttore dell’Amministrazione federale delle contribuzioni o il suo rappresentante autorizzato,
+  - (i) per quanto concerne la Svizzera, il capo del Dipartimento federale delle finanze o il suo rappresentante autorizzato,
   - (ii) per quanto concerne gli Emirati Arabi Uniti, il Ministro delle finanze o il suo rappresentante autorizzato;
 - g)
   il termine «cittadini» designa:
   - (i) le persone fisiche che possiedono la cittadinanza di uno Stato contraente,
   - (ii) tutte le persone giuridiche, società di persone o associazioni costituite in conformità della legislazione in vigore in uno Stato contraente.
 
-<sup>3.</sup> Per l’applicazione della Convenzione da parte di uno Stato contraente, a meno che il contesto non richieda una diversa interpretazione, le espressioni non diversamente definite hanno il significato che ad esse è attribuito nel momento in cui la Convenzione è applicata conformemente alla legislazione di detto Stato relativa alle imposte oggetto della Convenzione, ritenuto che il senso attribuito a queste espressioni dalla legislazione fiscale applicabile in questo Stato prevale sul senso loro attribuito da un’altra legislazione di detto Stato.
+<sup>2.</sup> Per l’applicazione della Convenzione da parte di uno Stato contraente, a meno che il contesto non richieda una diversa interpretazione, le espressioni non diversamente definite hanno il significato che ad esse è attribuito nel momento in cui la Convenzione è applicata conformemente alla legislazione di detto Stato relativa alle imposte oggetto della Convenzione, ritenuto che il senso attribuito a queste espressioni dalla legislazione fiscale applicabile in questo Stato prevale sul senso loro attribuito da un’altra legislazione di detto Stato.
 
 ###### Art. 4 Residenza
 
@@ -167,7 +167,9 @@ Nonostante le precedenti disposizioni del presente articolo non si considera che
 
 <sup>6.</sup> Ai fini dell’applicazione dei paragrafi precedenti, gli utili da attribuire alla stabile organizzazione sono determinati ogni anno con lo stesso metodo, a meno che non esistano validi e sufficienti motivi per procedere diversamente.
 
-<sup>7.</sup> Quando gli utili comprendono elementi di reddito considerati separatamente in altri articoli della presente Convenzione, le disposizioni di tali articoli non sono pregiudicate da quelle del presente articolo.
+<sup>7.</sup> Uno Stato contraente non può eseguire una rettifica degli utili attribuibili a una stabile organizzazione di un’impresa di uno Stato contraente decorsi cinque anni dalla fine dell’anno fiscale in cui gli utili sarebbero stati attribuibili alla stabile organizzazione. Le disposizioni del presente paragrafo non sono applicabili in caso di frode, negligenza grave od omissione volontaria.[^4]
+
+<sup>8.</sup> Quando gli utili comprendono elementi di reddito considerati separatamente in altri articoli della presente Convenzione, le disposizioni di tali articoli non sono pregiudicate da quelle del presente articolo. [^5]
 
 ###### Art. 8 Navigazione marittima e aerea
 
@@ -188,9 +190,9 @@ Se:
 
 e, nell’uno e nell’altro caso, le due imprese, nelle loro relazioni commerciali o finanziarie, sono vincolate da condizioni accettate o imposte diverse da quelle che sarebbero state convenute tra imprese indipendenti, gli utili che in mancanza di tali condizioni sarebbero stati realizzati da una delle imprese ma che a causa di dette condizioni non lo sono stati, possono essere inclusi negli utili di questa impresa e tassati in conseguenza.
 
-<sup>2.</sup> Quando utili in base ai quali un’impresa di uno Stato contraente è stata imposta in questo Stato sono inclusi anche negli utili di un’impresa dell’altro Stato contraente e tassati in conseguenza, e gli utili così inclusi sono utili che sarebbero stati conseguiti dall’impresa dell’altro Stato contraente se le condizioni convenute tra le due imprese fossero state quelle che sarebbero state fissate tra imprese indipendenti, le autorità competenti degli Stati contraenti possono consultarsi in vista di raggiungere un accordo sugli adeguamenti da apportare agli utili nei due Stati contraenti.
+<sup>2.</sup> Quando uno Stato contraente include negli utili di un’impresa di questo Stato, e tassa di conseguenza, utili sui quali un’impresa dell’altro Stato contraente è stata tassata in questo altro Stato e gli utili così inclusi sono utili che sarebbero stati conseguiti dall’impresa del primo Stato se le condizioni convenute tra le due imprese fossero state quelle che sarebbero state fissate tra imprese indipendenti, l’altro Stato procede a una rettifica appropriata dell’ammontare d’imposta prelevato su questi utili. Per determinare la rettifica occorre tener conto delle altre disposizioni della presente Convenzione; se necessario, le autorità competenti degli Stati contraenti si consultano.[^6]
 
-<sup>3.</sup> Uno Stato contraente non rettificherà gli utili di un’impresa nei casi previsti dal paragrafo 1 dopo lo spirare dei termini previsti dalla sua legislazione nazionale e, in ogni caso, non dopo lo spirare di cinque anni a partire dalla fine dell’anno in cui gli utili oggetto di tale rettifica sarebbero stati conseguiti da un’impresa di questo Stato. Il presente paragrafo non è applicabile in caso di frode od omissione volontaria.
+<sup>3.</sup> Uno Stato contraente non può includere negli utili di un’impresa, e tassare di conseguenza, utili che sarebbero stati conseguiti da detta impresa ma che non lo sono stati a motivo delle condizioni indicate nel paragrafo 1 decorsi cinque anni dalla fine dell’anno fiscale in cui gli utili sarebbero stati conseguiti dall’impresa. Le disposizioni del presente paragrafo non sono applicabili in caso di frode, negligenza grave od omissione volontaria.[^7]
 
 ###### Art. 10 Dividendi
 
@@ -207,7 +209,7 @@ Le autorità competenti degli Stati contraenti regolano di comune accordo le mod
 
 Le disposizioni del presente paragrafo non riguardano l’imposizione della società per gli utili con i quali sono pagati i dividendi.
 
-<sup>3.</sup> Nonostante le disposizioni dei paragrafi 1 e 2, i dividendi pagati da una società residente di uno Stato contraente sono imponibili soltanto nell’altro Stato contraente se il beneficiario effettivo è questo altro Stato, le sue suddivisioni politiche, i suoi enti locali o la Banca centrale di detto Stato, le istituzioni di previdenza, un’autorità d’investimento od ogni altra istituzione costituita dal governo, una suddivisione politica, un ente locale di questo altro Stato e riconosciuta come parte integrante di questo governo tramite un accordo amichevole tra le autorità competenti degli Stati contraenti.[^2]
+<sup>3.</sup> Nonostante le disposizioni dei paragrafi 1 e 2, i dividendi pagati da una società residente di uno Stato contraente sono imponibili soltanto nell’altro Stato contraente se il beneficiario effettivo è questo altro Stato, le sue suddivisioni politiche, i suoi enti locali o la Banca centrale di detto Stato, le istituzioni di previdenza, un’autorità d’investimento od ogni altra istituzione costituita dal governo, una suddivisione politica, un ente locale di questo altro Stato e riconosciuta come parte integrante di questo governo tramite un accordo amichevole tra le autorità competenti degli Stati contraenti.[^8]
 
 <sup>4.</sup> Ai fini del presente articolo il termine «dividendi» designa i redditi derivanti da azioni, da azioni o diritti di godimento, da quote minerarie, da quote di fondatore o da altre quote di partecipazione agli utili, ad eccezione dei crediti, nonché i redditi di altre quote sociali assoggettati al medesimo regime fiscale dei redditi delle azioni secondo la legislazione dello Stato di cui è residente la società distributrice.
 
@@ -320,6 +322,7 @@ La Svizzera determina il tipo di sgravio applicabile e regola la procedura confo
 
 - c) Qualora un residente di Svizzera ritragga redditi ai sensi dell’articolo 18, la Svizzera accorda, su domanda, un computo sull’imposta svizzera di questo reddito pari all’imposta riscossa negli Emirati Arabi Uniti giusta l’articolo 18; questo computo non può tuttavia eccedere la frazione d’imposta svizzera calcolata prima del computo accordato su questo reddito imponibile negli Emirati Arabi Uniti.
 - d) Qualora una società residente di Svizzera riceva dividendi da una società residente degli Emirati Arabi Uniti, essa fruisce, per quanto concerne la riscossione dell’imposta svizzera afferente a detti dividendi, delle medesime agevolazioni di cui beneficerebbe se la società che paga i dividendi fosse residente della Svizzera.
+- e)[^9] Le disposizioni della lettera a) non sono applicabili ai redditi di un residente di Svizzera se gli Emirati Arabi Uniti applicano le disposizioni della presente Convenzione per esentare questi redditi dall’imposta oppure applica a questi redditi le disposizioni di cui al paragrafo 2 dell’articolo 10.
 
 <sup>2.</sup> Per quanto concerne gli Emirati Arabi Uniti, la doppia imposizione sarà evitata nel modo seguente:
 
@@ -339,7 +342,7 @@ qualora un residente degli Emirati Arabi Uniti riceva dividendi che secondo le d
 
 ###### Art. 24 Procedura amichevole
 
-<sup>1.</sup> Quando ritiene che le misure adottate da uno o da entrambi gli Stati contraenti comportano o comporteranno per lei un’imposizione non conforme alla presente Convenzione, una persona può, indipendentemente dai mezzi giuridici previsti dalla legislazione nazionale di tali Stati, sottoporre il suo caso all’autorità competente dello Stato contraente di cui è residente o, se il suo caso ricade nell’ambito di applicazione paragrafo 1 dell’articolo 23, a quella dello Stato contraente di cui possiede la cittadinanza. Il caso deve essere sottoposto entro i tre anni che seguono la prima notificazione della misura che comporta un’imposizione non conforme alle disposizioni della presente Convenzione.
+<sup>1.</sup> Quando ritiene che le misure adottate da uno o da entrambi gli Stati contraenti comportano o comporteranno per lei un’imposizione non conforme alle disposizioni della presente Convenzione, questa persona può, indipendentemente dai mezzi giuridici previsti dalla legislazione nazionale di tali Stati, sottoporre il suo caso all’autorità competente di uno dei due Stati contraenti.[^10] Il caso deve essere sottoposto entro i tre anni che seguono la prima notificazione della misura che comporta un’imposizione non conforme alle disposizioni della presente Convenzione.
 
 <sup>2.</sup> Se il reclamo le appare fondato e se non è in grado di giungere ad una soluzione soddisfacente, l’autorità competente fa del suo meglio per regolare il caso per via di amichevole composizione con l’autorità competente dell’altro Stato contraente, al fine di evitare un’imposizione non conforme alla Convenzione.
 
@@ -369,6 +372,10 @@ I paragrafi 1 e 2 non possono essere interpretati nel senso che facciano obbligo
 
 Le disposizioni della presente Convenzione non pregiudicano i privilegi fiscali di cui beneficiano i membri di missioni diplomatiche e di rappresentanze consolari in virtù delle regole generali del diritto internazionale o di accordi particolari.
 
+###### Art. 26A[^11] Diritto ai benefici
+
+Nonostante le altre disposizioni della presente Convenzione, un beneficio ai sensi della presente Convenzione non è concesso in relazione a un elemento di reddito, se è ragionevole concludere, tenuto conto di tutti i fatti e di tutte le circostanze pertinenti, che l’ottenimento di tale beneficio era uno degli scopi principali di qualsiasi accordo, strumento o transazione che ha portato direttamente o indirettamente a tale beneficio, a meno che venga stabilito che la concessione di tale beneficio in dette circostanze sarebbe conforme all’oggetto e allo scopo delle pertinenti disposizioni della presente Convenzione.
+
 ###### Art. 27 Entrata in vigore
 
 <sup>1.</sup> I due Stati contraenti si notificheranno vicendevolmente per via diplomatica che sono adempiuti i presupposti legali interni necessari all’entrata in vigore della presente Convenzione. La Convenzione entra in vigore il giorno in cui perviene l’ultima di queste notificazioni.
@@ -381,7 +388,7 @@ Le disposizioni della Convenzione si applicheranno:
 - b) alle rimanenti imposte per gli anni fiscali che iniziano il 1° gennaio <br> dell’anno civile seguente quello dell’entrata in vigore della Convenzione o successivamente.
 - [tab] 3. Nonostante le disposizioni del paragrafo 2 del presente articolo, con riferimento all’articolo 25 della Convenzione, lo scambio di informazioni si applica alle informazioni che si riferiscono agli anni fiscali che iniziano al 1° gennaio dell’anno civile seguente quello dell’entrata in vigore della Convenzione, o dopo tale data.
 
-<sup>4.</sup> L’Accordo dell’8 gennaio 1992[^3] fra la Confederazione Svizzera e gli Emirati Arabi Uniti in materia di imposizione delle imprese che esercitano aeromobili nel traffico internazionale cessa di esplicare i suoi effetti alla data in cui la presente Convenzione trova applicazione.
+<sup>4.</sup> L’Accordo dell’8 gennaio 1992[^12] fra la Confederazione Svizzera e gli Emirati Arabi Uniti in materia di imposizione delle imprese che esercitano aeromobili nel traffico internazionale cessa di esplicare i suoi effetti alla data in cui la presente Convenzione trova applicazione.
 
 ###### Art. 28 Denuncia
 
@@ -459,6 +466,27 @@ Fatto in doppio esemplare a Dubaï, il 6 ottobre 2011, in lingua francese, araba
 | Per il <br>Consiglio federale svizzero: Wolfgang Amadeus Bruelhart | Per il <br>Governo degli Emirati Arabi Uniti: Younis Haji Al Khoori |
 |---|---|
 
+###### Art. VIII paragrafo 2 e 3 del Pototocollo del 5 novembre 2022[^13]
+
+<sup>2.</sup>
+
+Il presente Protocollo entrerà in vigore alla data di ricezione dell’ultima di queste notifiche e le sue disposizioni si applicano:
+
+- a) con riferimento alle imposte prelevate alla fonte, ai redditi pagati o accreditati il 1° gennaio dell’anno civile successivo all’entrata in vigore del presente Protocollo, o dopo tale data;
+- b) con riferimento alle altre imposte, agli anni fiscali che iniziano il 1° gennaio dell’anno civile successivo all’entrata in vigore del presente Protocollo, o dopo tale data.
+
+<sup>3.</sup> Nonostante le disposizioni del paragrafo 2, le modifiche previste al paragrafo 1 dell’articolo IV e all’articolo VI del presente Protocollo saranno applicabili dalla data dell’entrata in vigore del presente Protocollo senza tenere conto del periodo fiscale considerato.
+
 [^1]: RU 2012 6243
-[^2]: La correzione del 14 dic. 2017, pubblicata il 30 gen. 2018, concerne soltanto il testo tedesco (RU 2018 529).
-[^3]: [RU 1992 1767]
+[^2]: Nuovo testo giusta l’art. I del Prot. del 5 nov. 2022, approvato dall’AS il 22 dic. 2023, in vigore mediante scambio di note il 5 mag. 2025 (RU 2025 330; 329; FF 2023 1347).
+[^3]: Aggiornato dall’art. II del Prot. del 5 nov. 2022, approvato dall’AS il 22 dic. 2023, in vigore mediante scambio di note il 5 mag. 2025 (RU 2025 330; 329; FF 2023 1347).
+[^4]: Introdotto dall’art. III par. 2 del Prot. del 5 nov. 2022, approvato dall’AS il 22 dic. 2023, in vigore mediante scambio di note il 5 mag. 2025 (RU 2025 330; 329; FF 2023 1347).
+[^5]: Originale par. 7.
+[^6]: Nuovo testo giusta l’art. IV par. 2 del Prot. del 5 nov. 2022, approvato dall’AS il 22 dic. 2023, in vigore mediante scambio di note il 5 mag. 2025 (RU 2025 330; 329; FF 2023 1347).
+[^7]: Nuovo testo giusta l’art. IV par. 3 del Prot. del 5 nov. 2022, approvato dall’AS il 22 dic. 2023, in vigore mediante scambio di note il 5 mag. 2025 (RU 2025 330; 329; FF 2023 1347).
+[^8]: La correzione del 14 dic. 2017, pubblicata il 30 gen. 2018, concerne soltanto il testo tedesco (RU 2018 529).
+[^9]: Introdotta dall’art. V del Prot. del 5 nov. 2022, approvato dall’AS il 22 dic. 2023, in vigore mediante scambio di note il 5 mag. 2025 (RU 2025 330; 329; FF 2023 1347).
+[^10]: Nuovo testo giusta l’art. VI del Prot. del 5 nov. 2022, approvato dall’AS il 22 dic. 2023, in vigore mediante scambio di note il 5 mag. 2025 (RU 2025 330; 329; FF 2023 1347).
+[^11]: Introdotto dall’art. VII del Prot. del 5 nov. 2022, approvato dall’AS il 22 dic. 2023, in vigore mediante scambio di note il 5 mag. 2025 (RU 2025 330; 329; FF 2023 1347).
+[^12]: [RU 1992 1767]
+[^13]: RU 2025 330, 329; FF 2023 1347
