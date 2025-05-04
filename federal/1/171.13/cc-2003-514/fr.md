@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/514"
 title: "Règlement du Conseil national du 3 octobre 2003 (RCN)"
 short: "RCN"
 lang: "fr"
-version: "2023-12-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/514/20231204/fr/xml/fedlex-data-admin-ch-eli-cc-2003-514-20231204-fr-xml-5.xml"
+version: "2025-05-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/514/20250505/fr/xml/fedlex-data-admin-ch-eli-cc-2003-514-20250505-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Règlement du Conseil national
 
 (RCN)
 
-du 3 octobre 2003 (État le 4 décembre 2023)
+du 3 octobre 2003 (État le 5 mai 2025)
 
 Le Conseil national,
 
@@ -745,7 +745,9 @@ Pour chacun des députés, une des mentions suivantes figure sur la liste nomina
 
 ###### Art. 58[^58] Exceptions à l’utilisation du système de vote électronique
 
-Lorsque le système électronique tombe en panne, le vote a lieu à l’appel nominal.
+<sup>1</sup> Lorsque les délibérations ont lieu à huis clos ou que le système électronique tombe en panne, le vote a lieu par assis et levé, ou par un autre signe, ou à l’appel nominal (art. 60, al. 1).
+
+<sup>2</sup> Les voix sont comptées.
 
 ###### Art. 58a[^59]
 
@@ -753,7 +755,7 @@ Lorsque le système électronique tombe en panne, le vote a lieu à l’appel no
 
 ###### Art. 60 Vote par appel nominal
 
-<sup>1</sup> ...[^61]
+<sup>1</sup> Le vote a lieu à l’appel nominal si la demande en est faite au moyen d’une motion d’ordre approuvée par 30 députés au moins. Sauf en cas de délibération à huis clos, le résultat du vote est publié selon les modalités prévues à l’art. 57.[^61]
 
 <sup>2</sup> Lorsqu’un vote a lieu par appel nominal, les députés répondent dans l’ordre alphabétique et de leur place par «oui», «non» ou «abstention» à la question posée par le président.
 
@@ -890,10 +892,10 @@ L’art. 28, al. 2, 2<sup>e</sup> phrase, s’applique aux interventions qui son
 [^55]: Nouvelle teneur selon le ch. I de l’A du CN du 18 mars 2022 (Amélioration du fonctionnement du Parlement, notamment en situation de crise), en vigueur depuis le 1er janv. 2021 (RO 2022 295; FF 2022 301, 433).
 [^56]: Nouvelle teneur selon le ch. I de l’A du CN du 1er oct. 2010 (Députés excusés sur les listes nominatives présentant le résultat des votes), en vigueur depuis le 29 nov. 2010 (RO 2011 1; FF 2010 5451, 5461).
 [^57]: Abrogé par le ch. I de l’A du CN du 3 oct. 2008, avec effet au 2 mars 2009 (RO 2009 733; FF 2008 1687, 2813).
-[^58]: Nouvelle teneur selon le ch. I de l’A du CN du 15 juin 2018 (Droit parlementaire. Mod. diverses), en vigueur depuis le 26 nov. 2018 (RO 2018 3473; FF 2017 6425, 6493).
+[^58]: Nouvelle teneur selon le ch. I de l’A du CN du 21 mars 2025 (Réintroduire le vote sans appel nominal), en vigueur depuis le 5 mai 2025 (RO 2025 183; FF 2025 501).
 [^59]: Introduit par le ch. I de l’A du CN du 4 mai 2020 (Délibérations ayant lieu ailleurs que dans le Palais du Parlement), en vigueur depuis le 4 mai 2020 jusqu’à ce que le CN siège de nouveau au Palais du Parlement (7 sept. 2020) (RO 2020 1601; FF 2020 4199).
 [^60]: Abrogé par le ch. I de l’A du CN du 15 juin 2018 (Droit parlementaire. Mod. diverses), avec effet au 26 nov. 2018 (RO 2018 3473; FF 2017 6425, 6493).
-[^61]: Abrogé par le ch. I de l’A du CN du 15 juin 2018 (Droit parlementaire. Mod. diverses), avec effet au 26 nov. 2018 (RO 2018 3473; FF 2017 6425, 6493).
+[^61]: Nouvelle teneur selon le ch. I de l’A du CN du 21 mars 2025 (Réintroduire le vote sans appel nominal), en vigueur depuis le 5 mai 2025 (RO 2025 183; FF 2025 501).
 [^62]: [RO 1990 954; 1991 2158; 1992 505; 1994 362, 2150; 1995 530, 4358; 1998 782; 1999 161, 2612]
 [^63]: RS 101. Cet art. est entré en vigueur le 1er janv. 2007.
 [^64]: RO 2009 733

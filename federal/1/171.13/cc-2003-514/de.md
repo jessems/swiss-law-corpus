@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/514"
 title: "Geschäftsreglement des Nationalrates vom 3. Oktober 2003 (GRN)"
 short: "GRN"
 lang: "de"
-version: "2023-12-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/514/20231204/de/xml/fedlex-data-admin-ch-eli-cc-2003-514-20231204-de-xml-5.xml"
+version: "2025-05-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/514/20250505/de/xml/fedlex-data-admin-ch-eli-cc-2003-514-20250505-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Geschäftsreglement des Nationalrates
 
 (GRN)
 
-vom 3. Oktober 2003 (Stand am 4. Dezember 2023)
+vom 3. Oktober 2003 (Stand am 5. Mai 2025)
 
 Der Nationalrat,
 
@@ -745,7 +745,9 @@ Auf der Namensliste wird für jedes Ratsmitglied vermerkt, ob es:
 
 ###### Art. 58[^57] Ausnahmen von der elektronischen Stimmabgabe
 
-Bei Ausfall der elektronischen Abstimmungsanlage erfolgt die Stimmabgabe unter Namensaufruf.
+<sup>1</sup> Bei geheimer Beratung oder bei Ausfall der elektronischen Abstimmungsanlage erfolgt die Stimmabgabe durch Aufstehen beziehungsweise Zeichengeben oder unter Namensaufruf (Art. 60 Abs. 1).
+
+<sup>2</sup> Die Stimmenzahlen sind zu ermitteln.
 
 ###### Art. 58a[^58]
 
@@ -753,7 +755,7 @@ Bei Ausfall der elektronischen Abstimmungsanlage erfolgt die Stimmabgabe unter N
 
 ###### Art. 60 Namensaufruf
 
-<sup>1</sup> …[^60]
+<sup>1</sup> Die Abstimmung findet unter Namensaufruf statt, wenn mindestens 30 Ratsmitglieder einem entsprechenden Ordnungsantrag zustimmen. Ausser bei geheimer Beratung wird das Abstimmungsergebnis nach Artikel 57 veröffentlicht.[^60]
 
 <sup>2</sup> Bei der Abstimmung unter Namensaufruf antworten die Ratsmitglieder in der alphabetischen Reihenfolge ihrer Namen auf die von der Präsidentin oder vom Präsidenten vorgelegte Abstimmungsfrage von ihrem Platz aus mit «Ja», «Nein» oder «Enthaltung».
 
@@ -889,10 +891,10 @@ Artikel 28 Absatz 2 zweiter Satz gilt für Vorstösse, die ab dem Zeitpunkt des 
 [^54]: Fassung gemäss Ziff. I des Beschlusses des N vom 18. März 2022 (Verbesserungen der Funktionsweise des Parlamentes, insbesondere in Krisensituationen), in Kraft seit 1. Jan. 2021 (AS 2022 295; BBl 2022 301, 433).
 [^55]: Fassung gemäss Ziff. I des Beschlusses des N vom 1. Okt. 2010 (Entschuldigungen auf Namenslisten bei Abstimmungen), in Kraft seit 29. Nov. 2010 (AS 2011 1; BBl 2010 5997, 6007).
 [^56]: Aufgehoben durch Ziff. I des Beschlusses des N vom 3. Okt. 2008, mit Wirkung seit 2. März 2009 (AS 2009 733; BBl 2008 1869, 3177).
-[^57]: Fassung gemäss Ziff. I des Beschlusses des N vom 15. Juni 2018, in Kraft seit 26. Nov. 2018 (AS 2018 3473; BBl 2017 6797, 6865).
+[^57]: Fassung gemäss Ziff. I des Beschlusses des N vom 21. März 2025 (Abstimmen ohne Namensaufruf wieder ermöglichen), in Kraft seit 5. Mai 2025 (AS 2025 183; BBl 2025 501).
 [^58]: Eingefügt durch Ziff. I des Beschlusses des N vom 4. Mai 2020 (Beratungen ausserhalb des Parlamentsgebäudes), in Kraft seit 4. Mai 2020, bis der N wieder im Parlamentsgebäude tagt (7. Sept. 2020) (AS 2020 1601; BBl 2020 4305).
 [^59]: Aufgehoben durch Ziff. I des Beschlusses des N vom 15. Juni 2018, mit Wirkung seit 26. Nov. 2018 (AS 2018 3473; BBl 2017 6797, 6865).
-[^60]: Aufgehoben durch Ziff. I des Beschlusses des N vom 15. Juni 2018, mit Wirkung seit 26. Nov. 2018 (AS 2018 3473; BBl 2017 6797, 6865).
+[^60]: Fassung gemäss Ziff. I des Beschlusses des N vom 21. März 2025 (Abstimmen ohne Namensaufruf wieder ermöglichen), in Kraft seit 5. Mai 2025 (AS 2025 183; BBl 2025 501).
 [^61]: [AS 1990 954; 1991 2158; 1992 505; 1994 362, 2150; 1995 530, 4358; 1998 782; 1999 161, 2612]
 [^62]: SR 101. Dieser Art. ist am 1. Jan. 2007 in Kraft getreten.
 [^63]: AS 2009 733
