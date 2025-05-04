@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "935.91"
 title: "CONCORDAT sur les entreprises de sécurité"
 lang: "fr"
-version: "2014-04-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/98481300-7214-4113-8a6a-5f01fc6a97da/html"
+version: "2025-05-05"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/935.91?id=3a1b6a49-b5c7-4a85-8a88-8aa8971e6d2b"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32153"
 format: "portal-html"
 ---
@@ -115,7 +115,7 @@ décrète
 
 - a. est de nationalité suisse, ressortissant d'un Etat membre de l'Union européenne ou de l'Association européenne de libre-échange ou, pour les ressortissants d'autres Etats étrangers, titulaire d'un permis d'établissement ou d'un permis de séjour depuis deux ans au moins ;
 - b. a l'exercice des droits civils ;
-- c. est solvable ou ne fait pas l'objet d'actes de défaut de biens définitifs ;
+- c. ...
 - d. offre, par ses antécédents, par son caractère et son comportement, toute garantie d'honorabilité concernant la sphère d'activité envisagée. La commission concordataire édicte une directive à cet égard (cf. art. 8, al. 1, let. d, 2e phr.) ;
 
 <sup>2</sup> En outre, le chef de succursale doit avoir subi avec succès l'examen prévu à l'article 8, alinéa 1, lettre f.
@@ -399,7 +399,7 @@ décrète
 [^4]: Historique: Modif. 1 du 03.07.2003 (Introduction Al. 1 c; entrée en vigueur au 01.07.2004) / Modif. 2 du 05.10.2012 (Modification Al. 1; entrée en vigueur au 01.04.2014; Modification Al. 1, a; entrée en vigueur au 01.04.2014; Introduction Al. 1, abis; entrée en vigueur au 01.04.2014; Modification Al. 1, b; entrée en vigueur au 01.04.2014) / Modif. 2 du 05.10.2012 (Introduction Art. 9, Al. 1, e; entrée en vigueur pas fixée; Introduction Art. 9, Al. 3; entrée en vigueur pas fixée; Introduction Art. 26, Al. 2; entrée en vigueur pas fixée)
 [^5]: Historique: Modif. 1 du 03.07.2003 (Introduction Al. 1 c; entrée en vigueur au 01.07.2004; Modification Al. 2,3; entrée en vigueur au 01.07.2004) / Modif. 2 du 05.10.2012 (Modification Al. 1; entrée en vigueur au 01.04.2014; Introduction Al. 2bis; entrée en vigueur au 01.04.2014; Modification Al. 3; entrée en vigueur au 01.04.2014) / Modif. 2 du 05.10.2012 (Introduction Art. 9, Al. 1, e; entrée en vigueur pas fixée; Introduction Art. 9, Al. 3; entrée en vigueur pas fixée; Introduction Art. 26, Al. 2; entrée en vigueur pas fixée)
 [^6]: Historique: Modif. 1 du 03.07.2003 (Modification Al. 1 a,c,d,f; entrée en vigueur au 01.07.2004) / Modif. 2 du 05.10.2012 (Modification tArt; entrée en vigueur au 01.04.2014; Modification Al. 1; entrée en vigueur au 01.04.2014; Modification Al. 1, d; entrée en vigueur au 01.04.2014; Abrogation Al. 1, e; entrée en vigueur au 01.04.2014; Modification Al. 1, f; entrée en vigueur au 01.04.2014; Introduction Al. 1bis; entrée en vigueur au 01.04.2014; Modification Al. 2; entrée en vigueur au 01.04.2014) / Modif. 2 du 05.10.2012 (Introduction Art. 9, Al. 1, e; entrée en vigueur pas fixée; Introduction Art. 9, Al. 3; entrée en vigueur pas fixée; Introduction Art. 26, Al. 2; entrée en vigueur pas fixée)
-[^7]: Historique: Modif. 1 du 03.07.2003 (Modification Al. 1 a,c,2; entrée en vigueur au 01.07.2004; Introduction Al. 1 d; entrée en vigueur au 01.07.2004) / Modif. 2 du 05.10.2012 (Modification tArt; entrée en vigueur au 01.04.2014; Modification Al. 1; entrée en vigueur au 01.04.2014; Modification Al. 1, c-d; entrée en vigueur au 01.04.2014) / Modif. 2 du 05.10.2012 (Introduction Al. 1, e; entrée en vigueur pas fixée; Introduction Al. 3; entrée en vigueur pas fixée; Introduction Art. 26, Al. 2; entrée en vigueur pas fixée) / Modif. 3 du 21.03.2024 (Abrogation Al. 1, c; entrée en vigueur au 05.05.2025)
+[^7]: Historique: Modif. 1 du 03.07.2003 (Modification Al. 1 a,c,2; entrée en vigueur au 01.07.2004; Introduction Al. 1 d; entrée en vigueur au 01.07.2004) / Modif. 2 du 05.10.2012 (Modification tArt; entrée en vigueur au 01.04.2014; Modification Al. 1; entrée en vigueur au 01.04.2014; Modification Al. 1, c-d; entrée en vigueur au 01.04.2014) / Modif. 3 du 21.03.2024 (Abrogation Al. 1, c; entrée en vigueur au 05.05.2025) / Modif. 2 du 05.10.2012 (Introduction Al. 1, e; entrée en vigueur pas fixée; Introduction Al. 3; entrée en vigueur pas fixée; Introduction Art. 26, Al. 2; entrée en vigueur pas fixée)
 [^8]: Historique: Modif. 1 du 03.07.2003 (Modification Al. 1,3; entrée en vigueur au 01.07.2004) / Modif. 2 du 05.10.2012 (Modification tArt; entrée en vigueur au 01.04.2014; Modification Al. 1,3; entrée en vigueur au 01.04.2014) / Modif. 2 du 05.10.2012 (Introduction Art. 9, Al. 1, e; entrée en vigueur pas fixée; Introduction Art. 9, Al. 3; entrée en vigueur pas fixée; Introduction Art. 26, Al. 2; entrée en vigueur pas fixée)
 [^9]: Historique: Modif. 1 du 03.07.2003 (Introduction Art. 10a; entrée en vigueur au 01.07.2004) / Modif. 2 du 05.10.2012 (Modification tArt; entrée en vigueur au 01.04.2014; Modification Al. 1,3; entrée en vigueur au 01.04.2014) / Modif. 2 du 05.10.2012 (Introduction Art. 9, Al. 1, e; entrée en vigueur pas fixée; Introduction Art. 9, Al. 3; entrée en vigueur pas fixée; Introduction Art. 26, Al. 2; entrée en vigueur pas fixée)
 [^10]: Historique: Modif. 1 du 03.07.2003 (Introduction Art. 10b; entrée en vigueur au 01.07.2004) / Modif. 2 du 05.10.2012 (Introduction Al. 5; entrée en vigueur au 01.04.2014) / Modif. 2 du 05.10.2012 (Introduction Art. 9, Al. 1, e; entrée en vigueur pas fixée; Introduction Art. 9, Al. 3; entrée en vigueur pas fixée; Introduction Art. 26, Al. 2; entrée en vigueur pas fixée)
