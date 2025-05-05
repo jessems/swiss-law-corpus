@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.21"
 title: "Règlement de l’enseignement primaire"
 lang: "fr"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/249877/fr"
+version: "2025-05-06"
+source: "https://www.lexfind.ch/tolv/252028/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31366"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE C 1 10.21: Règlement de l’enseignement primaire (REP)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er janvier 2025
+Dernières modifications au 6 mai 2025
 
 Règlement de l’enseignement
 primaire
@@ -281,8 +281,8 @@ rsGE C 1 10.21: Règlement de l’enseignement primaire (REP)
 1 Sous la responsabilité de l’Université de Genève, les étudiants sont formés par des études théoriques et
 
 pratiques selon les articles 129, alinéa 3, et 132 de la loi sur l’instruction publique, du 17 septembre 2015.(31)
-2 La Conférence suisse des directeurs cantonaux de l’instruction publique est l’autorité habilitée à reconnaître
-l’équivalence d’une autre formation professionnelle.
+2 La Conférence des directrices et directeurs cantonaux de l'instruction publique (49) est l’autorité habilitée à
+reconnaître l’équivalence d’une autre formation professionnelle.
 Art. 12B(35) Critères d’admission à la formation initiale
 Pour être admis à la formation professionnelle initiale, le candidat à la fonction de maître généraliste du degré
 primaire doit, cumulativement :
@@ -681,7 +681,7 @@ n'excédant pas 3 semaines au cours de la même année scolaire, assorti d'un en
 sous la responsabilité de ses parents.(32)
 3 Toute sanction peut au besoin être assortie d'un accompagnement éducatif ou d'un soutien psychologique de
 l'élève avec l'accord des parents. Les services de l’office cantonal de l'enfance et de la jeunesse, de l'office
-médico-pédagogique ou d'autres institutions peuvent être sollicités à cet effet. (48)
+médico-pédagogique ou d'autres institutions peuvent être sollicités à cet effet.(48)
 4 Les parents sont informés à l'avance de l'exécution de la sanction et du travail attendu de l'élève. (32)
 Art. 38C(18) Suspension provisoire
 1 L'élève auquel une faute disciplinaire est reprochée peut être provisoirement suspendu des cours par la
@@ -755,7 +755,7 @@ Evaluation certificative
 des travaux exécutés en classe, des interrogations écrites ou orales, des travaux personnels ou de la
 contribution effective de l'élève à des travaux de groupe.
 2 Dans l’évaluation du travail, il peut être tenu compte de la situation particulière de l’élève, telle que la santé,
-la langue maternelle ou un contexte exceptionnel, sous la responsabilité du directeur d’établissement scolaire.(32)
+la langue maternelle ou un contexte exceptionnel, sous la responsabilité du directeur d’établissement scolaire. (32)
 3 L'évaluation concerne les disciplines suivantes :
 a) français I (compréhension de l'écrit, production de l'écrit, compréhension de l'oral, production de l'oral);
 b) français II (grammaire, conjugaison, vocabulaire, orthographe);
@@ -1345,6 +1345,8 @@ a. : 66, 68, 69, 70, 71 (d. : 72-75 >> 6164)
 (12C/2, 12D/1)
 48. n.t. : 19/3, 20A/4, 38B/3, 38C/4,
 chap. VIII, 60
+49. n.t. : rectification selon 7C/1, B 2 05
+(12A/2)
 
 20.01.2016
 
@@ -1395,5 +1397,9 @@ chap. VIII, 60
 18.12.2024
 
 01.01.2025
+
+06.05.2025
+
+06.05.2025
 
 Source SILGENEVE PUBLIC, 19
