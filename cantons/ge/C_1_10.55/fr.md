@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.55"
 title: "Règlement du centre de formation professionnelle nature et environnement"
 lang: "fr"
-version: "2024-08-27"
-source: "https://www.lexfind.ch/tolv/245437/fr"
+version: "2025-05-06"
+source: "https://www.lexfind.ch/tolv/252025/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32007"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE C 1 10.55: Règlement du centre de formation professionnelle nature et envi
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 27 août 2024
+Dernières modifications au 6 mai 2025
 
 Règlement du centre de
 formation professionnelle nature
@@ -146,7 +146,7 @@ Source SILGENEVE PUBLIC, 2
 
 rsGE C 1 10.55: Règlement du centre de formation professionnelle nature et environnement (RCFPNE)
 d) la Haute école spécialisée de Suisse occidentale;
-e) la Conférence suisse des directeurs cantonaux de l’instruction publique;
+e) la Conférence des directrices et directeurs cantonaux de l'instruction publique (5);
 f) la Conférence intercantonale de l’instruction publique de la Suisse romande et du Tessin;
 g) la Conférence suisse des directrices et directeurs d'écoles professionnelles;
 h) la Conférence suisse des écoles supérieures;
@@ -241,7 +241,7 @@ Attestation de formation professionnelle
 suivantes :(3)
 a) une moyenne générale égale ou supérieure à 4,0;
 b) au maximum 1 regroupement de cours professionnel et général compris entre 3,5 et 3,9;
-c) au maximum 2 moyennes insuffisantes totalisant un écart à la moyenne de 2,0 au maximum;(3)
+c) au maximum 2 moyennes insuffisantes totalisant un écart à la moyenne de 2,0 au maximum; (3)
 d) aucune moyenne inférieure à 4,0 dans les branches de pratique professionnelle. (3)
 Certificat fédéral de capacité et diplôme cantonal
 4 Est promu par tolérance, à l’issue de chaque année scolaire, l'élève dont les résultats satisfont aux conditions
@@ -440,6 +440,8 @@ a. : 2
 28/1, 28/3 phr. 1, 28/3c, 28/3d
 4. n.t. : rectification selon 7C/1, B 2 05
 (12/k)
+5. n.t. : rectification selon 7C/1, B 2 05
+(12/e)
 
 28.06.2017
 
@@ -454,5 +456,9 @@ a. : 2
 27.08.2024
 
 27.08.2024
+
+06.05.2025
+
+06.05.2025
 
 Source SILGENEVE PUBLIC, 7
