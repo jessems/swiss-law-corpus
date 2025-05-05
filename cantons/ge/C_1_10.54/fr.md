@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.54"
 title: "Règlement du centre de formation professionnelle services et hôtellerie / restauration"
 lang: "fr"
-version: "2024-08-27"
-source: "https://www.lexfind.ch/tolv/245439/fr"
+version: "2025-05-06"
+source: "https://www.lexfind.ch/tolv/252027/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32010"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE C 1 10.54: Règlement du centre de formation professionnelle services et h�
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 27 août 2024
+Dernières modifications au 6 mai 2025
 
 Règlement du centre de
 formation professionnelle
@@ -136,7 +136,7 @@ a) la conférence des directeurs des centres de formation professionnelle;
 b) la direction générale de l'enseignement secondaire II;
 c) l'office pour l'orientation, la formation professionnelle et continue;
 d) les hautes écoles spécialisées;
-e) la Conférence suisse des directeurs cantonaux de l’instruction publique;
+e) la Conférence des directrices et directeurs cantonaux de l'instruction publique (3);
 f) la Conférence intercantonale de l’instruction publique de la Suisse romande et du Tessin;
 g) la Conférence suisse des directrices et directeurs d'écoles professionnelles;
 h) les organes représentatifs du monde du travail local, régional, cantonal et fédéral;
@@ -247,6 +247,8 @@ Modifications :
 1. n.t. : 12; a. : 13, 14
 2. n.t. : rectification selon 7C/1, B 2 05
 (10/j)
+3. n.t. : rectification selon 7C/1, B 2 05
+(10/e)
 
 Date
 d'adoption
@@ -263,5 +265,9 @@ vigueur
 
 21.04.2021
 27.08.2024
+
+06.05.2025
+
+06.05.2025
 
 Source SILGENEVE PUBLIC, 4
