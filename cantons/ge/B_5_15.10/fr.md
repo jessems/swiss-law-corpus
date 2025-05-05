@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 15.10"
 title: "Règlement relatif au traitement des membres du personnel enseignant non nommé"
 lang: "fr"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/249875/fr"
+version: "2025-05-06"
+source: "https://www.lexfind.ch/tolv/252021/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31095"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE B 5 15.10: Règlement relatif au traitement des membres du personnel enseig
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er janvier 2025
+Dernières modifications au 6 mai 2025
 
 Règlement relatif au traitement
 des membres du personnel
@@ -77,7 +77,6 @@ professionnelles.(12)
 Source SILGENEVE PUBLIC, 1
 
 rsGE B 5 15.10: Règlement relatif au traitement des membres du personnel enseignant non nommé(15) ...
-
 Art. 3
 Absence de titres requis
 En principe, seuls les candidates et candidats qualifiés peuvent être engagés. Toutefois, la candidate ou le
@@ -139,10 +138,12 @@ annuel élaboré sous la responsabilité générale de la direction à laquelle 
 administratif.
 2 Demeure réservée la résiliation des rapports de service selon les dispositions du statut des membres du corps
 enseignant.(12)
+Art. 7A(9)
+
+Prolongation de la période probatoire
 Source SILGENEVE PUBLIC, 2
 
 rsGE B 5 15.10: Règlement relatif au traitement des membres du personnel enseignant non nommé(15) ...
-Art. 7A(9) Prolongation de la période probatoire
 La période probatoire peut être prolongée :
 a) d'un an au maximum en cas d'absence, quels qu'en soient les motifs, dépassant 180 jours civils durant les
 2 années scolaires précédentes. La nomination ne sera possible, en principe, que si les absences, quels
@@ -198,25 +199,27 @@ Les traitements applicables aux maîtresses et maîtres visés à l’article 9 
 selon les classifications suivantes :
 a) chargées et chargés d'enseignement :
 1° généralistes en enseignement
+classe 18
 primaire et spécialisé :
-classe 18
 2° spécialistes en éducation physique
-classe 18
 et en santé sexuelle et bien-être :
+classe 18
 3° spécialistes dans les domaines
 artistiques, de l'alimentation, du
-classe 16
 textile et des travaux manuels :
+classe 16
+b) suppléantes et suppléants :
 Source SILGENEVE PUBLIC, 3
 
 rsGE B 5 15.10: Règlement relatif au traitement des membres du personnel enseignant non nommé(15) ...
-b)
+1°
+2°
+3°
 
-suppléantes et suppléants :
-1° généralistes :
-2° spécialistes en éducation physique
+généralistes :
+spécialistes en éducation physique
 et en santé sexuelle et bien-être :
-3° spécialistes dans les domaines
+spécialistes dans les domaines
 artistiques, de l'alimentation, du
 textile et des travaux manuels :
 
@@ -238,9 +241,9 @@ a) chargées et chargés d'enseignement au bénéfice du grade universitaire ou 
 culture générale exigés, titulaires du diplôme d'enseignement requis par le règlement concernant la
 reconnaissance des diplômes d'enseignement pour les écoles de maturité, du 4 juin 1998, et le règlement
 concernant la reconnaissance des diplômes de hautes écoles pour les enseignantes et enseignants du
-degré secondaire I, du 26 août 1999, adoptés par la Conférence suisse des directeurs cantonaux de
-l'instruction publique, ou d'un diplôme ou d'une formation pédagogique conforme à la législation fédérale
-sur la formation professionnelle;
+degré secondaire I, du 26 août 1999, adoptés par la Conférence des directrices et directeurs cantonaux
+de l'instruction publique(19), ou d'un diplôme ou d'une formation pédagogique conforme à la législation
+fédérale sur la formation professionnelle;
 b) maîtresses et maîtres en formation dans l'enseignement professionnel au bénéfice du grade d'une haute
 école ou du diplôme professionnel et de culture générale et de l'expérience professionnelle exigée engagés
 pour faire face à une pénurie de candidats formés et qui suivent régulièrement, dès l'engagement et en
@@ -253,7 +256,7 @@ de l’instruction publique, de la formation et de la jeunesse (13), en vue d'ob
 requis par le règlement concernant la reconnaissance des diplômes d'enseignement pour les écoles de
 maturité, du 4 juin 1998, et le règlement concernant la reconnaissance des diplômes de hautes écoles
 pour les enseignantes et enseignants du degré secondaire I, du 26 août 1999, adoptés par la Conférence
-suisse des directeurs cantonaux de l'instruction publique;
+des directrices et directeurs cantonaux de l'instruction publique(19);
 d) suppléantes et suppléants dans l'enseignement secondaire au bénéfice du titre d'une haute école exigé
 pour l'enseignement secondaire, engagés pour une durée dûment précisée inférieure à une année scolaire
 et qui ne sont pas inscrits en formation professionnelle initiale ou engagés pour une durée égale à une
@@ -267,36 +270,35 @@ Les traitements applicables aux maîtresses et maîtres rattachés à l'enseigne
 B sont basés sur l'échelle des traitements selon les classifications suivantes :(15)
 a) chargées et chargés d’enseignement :
 1° maîtresses et maîtres d’enseignement général ou de
-formation et d’enseignement professionnel :
 classe 20(12)
+formation et d’enseignement professionnel :
 2° maîtresses et maîtres de métiers :
 classe 19(12)
 3° maîtresses et maîtres de disciplines spéciales :
 – éducation physique :
 classe 19
 – autres disciplines (économie familiale, alimentation,
-textile, travaux manuels et expression orale) :
 classe 16(15)
+textile, travaux manuels et expression orale) :
 b) maîtresses et maîtres en formation dans l'enseignement
 professionnel :
 1° maîtresses et maîtres de formation et d’enseignement
-classe 18(12)
 professionnel :
+classe 18(12)
 2° maîtresses et maîtres de métiers :
 classe 17(12)
 c) maîtresses et maîtres stagiaires en responsabilité :
 1° maîtresses et maîtres d'enseignement général :
 classe 18
+2° maîtresses et maîtres de disciplines spéciales :
 Source SILGENEVE PUBLIC, 4
 
 rsGE B 5 15.10: Règlement relatif au traitement des membres du personnel enseignant non nommé(15) ...
-2°
 
 d)
 
 e)
 
-maîtresses et maîtres de disciplines spéciales :
 – éducation physique :
 – autres disciplines (économie familiale, alimentation,
 textile, travaux manuels et expression orale) :
@@ -417,6 +419,8 @@ chap. III, 11 phr. 1, 12 phr. 1, 12/a 3°,
 17. n.t. : rectification selon 7C/1, B 2 05 (9/a,
 9/b, 9/c, 9/d, 11/c)
 18. n.t. : 9 phr. 1
+19. n.t. : rectification selon 7C/1, B 2 05
+(11/a, 11/c)
 
 29.11.2004
 
@@ -467,7 +471,9 @@ chap. III, 11 phr. 1, 12 phr. 1, 12/a 3°,
 27.08.2024
 
 18.12.2024
+06.05.2025
 
 01.01.2025
+06.05.2025
 
 Source SILGENEVE PUBLIC, 6
