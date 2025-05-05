@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 3 02.01"
 title: "Règlement sur les professions de la santé"
 lang: "fr"
-version: "2024-10-09"
-source: "https://www.lexfind.ch/tolv/246893/fr"
+version: "2025-05-06"
+source: "https://www.lexfind.ch/tolv/252030/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31734"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE K 3 02.01: Règlement sur les professions de la santé (RPS)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 9 octobre 2024
+Dernières modifications au 6 mai 2025
 
 Règlement sur les professions de
 la santé
@@ -275,14 +275,15 @@ Titre
 1 Toute personne qui veut exercer la profession de médecin-dentiste sous sa propre responsabilité
 professionnelle doit être titulaire du diplôme fédéral de médecin-dentiste ou d'un titre reconnu en vertu du droit
 fédéral.
-2 Toute personne qui ne possède pas les titres mentionnés à l'alinéa 1 ne peut exercer que sous surveillance
-professionnelle. Elle doit être inscrite au registre des professions médicales universitaires visé à l'article 51 de
-la loi fédérale sur les professions médicales universitaires, du 23 juin 2006.
+
 Source SILGENEVE PUBLIC, 4
 
 rsGE K 3 02.01: Règlement sur les professions de la santé (RPS)
-3 La profession de médecin-dentiste sous surveillance ne peut être exercée que sous la responsabilité d'un
+2 Toute personne qui ne possède pas les titres mentionnés à l'alinéa 1 ne peut exercer que sous surveillance
 
+professionnelle. Elle doit être inscrite au registre des professions médicales universitaires visé à l'article 51 de
+la loi fédérale sur les professions médicales universitaires, du 23 juin 2006.
+3 La profession de médecin-dentiste sous surveillance ne peut être exercée que sous la responsabilité d'un
 professionnel autorisé à exercer ladite profession sous sa propre responsabilité et qui exerce lui-même dans
 des établissements de formation reconnus.
 Art. 21
@@ -346,11 +347,11 @@ a) de traiter les maladies et les lésions;
 b) d'utiliser toutes les ressources diagnostiques et thérapeutiques;
 c) de prescrire tous médicaments;
 d) d'exécuter toute opération chirurgicale;
-e) de pratiquer l'obstétrique;
-f) de pratiquer la médecine préventive.
 Source SILGENEVE PUBLIC, 5
 
 rsGE K 3 02.01: Règlement sur les professions de la santé (RPS)
+e) de pratiquer l'obstétrique;
+f) de pratiquer la médecine préventive.
 Art. 27
 Devoirs
 Les vétérinaires sont tenus de signaler immédiatement au médecin cantonal tout cas de zoonose qu'ils
@@ -416,15 +417,14 @@ Art. 32
 Psychologues spécialisés en psychologie clinique
 1 Toute personne qui veut exercer la profession de psychologue spécialisé en psychologie clinique à titre
 indépendant, ou à titre dépendant sous sa propre responsabilité, doit être titulaire, au choix :
-a) d’un master en psychologie;
-b) d’une licence en psychologie;
-c) d’un diplôme en psychologie;
 Source SILGENEVE PUBLIC, 6
 
 rsGE K 3 02.01: Règlement sur les professions de la santé (RPS)
+a) d’un master en psychologie;
+b) d’une licence en psychologie;
+c) d’un diplôme en psychologie;
 d) d’un diplôme étranger en psychologie reconnu en vertu du droit fédéral.
 2 Elle doit également être titulaire, au choix :
-
 a) d’un titre postgrade fédéral en psychologie clinique;
 b) d’un titre postgrade étranger en psychologie clinique reconnu en vertu du droit fédéral.
 3 Toute personne qui veut exercer la psychologie clinique à titre dépendant, sous la responsabilité d’un
@@ -484,16 +484,16 @@ situations et détermine la nécessité d’avoir recours à un médecin ou à u
 ambulance.
 2 Dans ce sens, il appelle la centrale 144 sans délai. Dès l'arrivée du médecin sur les lieux, il se conforme à ses
 instructions.
-
-Chapitre II
-Art. 37
-
-Assistants dentaires
-
-Titre
 Source SILGENEVE PUBLIC, 7
 
 rsGE K 3 02.01: Règlement sur les professions de la santé (RPS)
+
+Chapitre II
+
+Assistants dentaires
+
+Art. 37
+Titre
 L’exercice de la profession d’assistant dentaire est réservé aux titulaires d’un diplôme d’assistant dentaire
 délivré par une école suisse ou d’un diplôme étranger, reconnu par l’autorité fédérale compétente.
 Art. 38
@@ -563,15 +563,12 @@ Art. 45
 Titre
 L’exercice de la profession de diététicien est réservé aux titulaires des diplômes de diététicien délivrés par une
 école suisse ou étrangère, reconnus par l’autorité fédérale compétente.
-Art. 46
-
-Droits
-
 Source SILGENEVE PUBLIC, 8
 
 rsGE K 3 02.01: Règlement sur les professions de la santé (RPS)
+Art. 46
+Droits
 1 Les diététiciens inscrits ont le droit de prendre en charge d’un point de vue nutritionnel des individus ou des
-
 groupes et de contribuer ainsi à la prévention des maladies, à l’amélioration de l’état de santé et à l’éducation
 à la santé.
 2 En cas de prescription médicale, les diététiciens déterminent par leurs propres évaluations les méthodes et
@@ -640,10 +637,10 @@ c) d’informer le patient sur sa santé buccale et de l’éduquer sur les moye
 équilibre santé;
 d) de procéder à une fluoration préventive;
 e) de prendre des empreintes et de réaliser des modèles d’études;
-f) de réaliser des tests salivaires ou microbiens;
 Source SILGENEVE PUBLIC, 9
 
 rsGE K 3 02.01: Règlement sur les professions de la santé (RPS)
+f) de réaliser des tests salivaires ou microbiens;
 g) de procéder au polissage et à l'ajustage des marges d'obturations existantes;
 h) de procéder au blanchiment externe au fauteuil;
 i) de procéder à l’élimination de points de suture et aux soins post chirurgicaux;
@@ -688,8 +685,8 @@ Logopédistes
 Art. 59
 Titre
 L’exercice de la profession de logopédiste est réservé aux titulaires des diplômes de logopédiste délivrés par
-une école suisse ou étrangère, reconnus par la Conférence suisse des directeurs cantonaux de l'instruction
-publique.
+une école suisse ou étrangère, reconnus par la Conférence des directrices et directeurs cantonaux de
+l'instruction publique(6).
 Art. 60
 Droits
 1 Sous réserve des dispositions de la loi et de ses règlements, les logopédistes inscrits ont le droit :
@@ -932,8 +929,8 @@ Thérapeutes en psychomotricité
 Art. 80
 Titre
 L’exercice de la profession de thérapeute en psychomotricité est réservé aux titulaires des diplômes de
-thérapeute en psychomotricité délivrés par une école suisse ou étrangère, reconnus par la Conférence suisse
-des directeurs cantonaux de l'instruction publique.
+thérapeute en psychomotricité délivrés par une école suisse ou étrangère, reconnus par la Conférence des
+directrices et directeurs cantonaux de l'instruction publique (6).
 Art. 81
 Droits
 1 Les thérapeutes en psychomotricité ont le droit :
@@ -1033,7 +1030,7 @@ susceptibles de faire l'objet de sanctions prévues par la loi.
 Modification du 26 mai 2021
 7 Les institutions de santé, les professionnelles ou professionnels de la santé responsables du domaine
 d’activité concerné ou les entités requérantes visés à l'article 81B ont 2 ans à compter de l’entrée en vigueur
-de la modification du 26 mai 2021 pour se conformer aux exigences de cette disposition.(3)
+de la modification du 26 mai 2021 pour se conformer aux exigences de cette disposition. (3)
 Modification du 2 octobre 2024
 8 L'office cantonal de la santé peut accorder un délai supplémentaire pour la formation des auxiliaires de soins
 des établissements accueillant des personnes handicapées au sens de la loi sur l'intégration des personnes
@@ -1082,9 +1079,13 @@ Source SILGENEVE PUBLIC, 15
 
 rsGE K 3 02.01: Règlement sur les professions de la santé (RPS)
 5. n. : 84/8
+6. n.t. : rectification selon 7C/1, B 2 05 (59,
+80)
 
 02.10.2024
+06.05.2025
 
 09.10.2024
+06.05.2025
 
 Source SILGENEVE PUBLIC, 16
