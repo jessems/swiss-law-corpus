@@ -4,8 +4,8 @@ sr: "0.814.03"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/347"
 title: "Convention de Stockholm du 22 mai 2001 sur les polluants organiques persistants (Convention POP) (avec annexes)"
 lang: "fr"
-version: "2025-02-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/347/20250226/fr/xml/fedlex-data-admin-ch-eli-cc-2004-347-20250226-fr-xml-1.xml"
+version: "2025-05-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/347/20250506/fr/xml/fedlex-data-admin-ch-eli-cc-2004-347-20250506-fr-xml.xml"
 format: "akn"
 ---
 
@@ -27,7 +27,7 @@ Instrument de ratification déposé par la Suisse le 30 juillet 2003
 
 Entrée en vigueur pour la Suisse le 17 mai 2004
 
-(État le 26 février 2025)
+(État le 6 mai 2025)
 
 Les Parties à la présente Convention,
 
@@ -668,8 +668,8 @@ Chaque Partie:
 
 Aux fins de la présente Annexe:
 
-- a. «Hexabromodiphényléther» et «heptabromodiphényléther» désignent le 2,2',4,4',5,5'-hexabromodiphényléther (BDE-153, N<sup>o</sup> de CAS: 68631-49-2), le 2,2',4,4',5,6'-hexabromodiphényléther (BDE-154, N<sup>o</sup> de CAS: 207122-15-4), le 2,2',3,3',4,5',6-heptabromodiphényléther (BDE-175, N<sup>o</sup> de CAS: 446255-22-7) et le 2,2',3,4,4',5',6-heptabromodiphényléther (BDE-183, N<sup>o</sup> de CAS: 207122-16-5) ainsi que les autres hexa- et heptabromodiphényléthers présents dans l’octabromodiphényléther commercial.
-- b. «Tétrabromodiphényléther» et «pentabromodiphényléther» désignent le 2,2',4,4'-tétrabromodiphényléther (BDE-47, N<sup>o</sup> de CAS: 5436-43-1) et le 2,2',4,4',5-pentabromodiphényléther (BDE-99, N<sup>o</sup> de CAS: 60348-60-9) ainsi que les autres tétra- et pentabromodiphényléthers présents dans le pentabromodiphényléther commercial.
+- a. «Hexabromodiphényléther» et «heptabromodiphényléther» désignent le 2,2’,4,4’,5,5’-hexabromodiphényléther (BDE-153, N<sup>o</sup> de CAS: 68631-49-2), le 2,2’,4,4’,5,6’-hexabromodiphényléther (BDE-154, N<sup>o</sup> de CAS: 207122-15-4), le 2,2’,3,3’,4,5’,6-heptabromodiphényléther (BDE-175, N<sup>o</sup> de CAS: 446255-22-7) et le 2,2’,3,4,4’,5’,6-heptabromodiphényléther (BDE-183, N<sup>o</sup> de CAS: 207122-16-5) ainsi que les autres hexa- et heptabromodiphényléthers présents dans l’octabromodiphényléther commercial.
+- b. «Tétrabromodiphényléther» et «pentabromodiphényléther» désignent le 2,2’,4,4’-tétrabromodiphényléther (BDE-47, N<sup>o</sup> de CAS: 5436-43-1) et le 2,2’,4,4’,5-pentabromodiphényléther (BDE-99, N<sup>o</sup> de CAS: 60348-60-9) ainsi que les autres tétra- et pentabromodiphényléthers présents dans le pentabromodiphényléther commercial.
 - c. On entend par «Hexabromocyclododécane» l’hexabromocyclododécane (N<sup>o</sup> de CAS: 25637-99-4), le 1,2,5,6,9,10-hexabromocyclododécane (N<sup>o</sup> de CAS: 3194-55-6) et ses principaux diastéréoisomères: l’alphahexabromocyclododécane (N<sup>o</sup> de CAS: 134237-50-6); le bêta-hexabromocyclododécane (N<sup>o</sup> de CAS: 134237-51-7); et le gamma-hexabromocyclododécane (N<sup>o</sup> de CAS: 134237-52-8).
 
 ## Partie IV Hexabromodiphényléther et heptabromodiphényléther
@@ -1208,7 +1208,7 @@ En cas de désaccord au sujet de la compétence de la commission de conciliation
 
 Les frais de la commission sont supportés par les parties au différend dans des proportions dont elles conviennent. La commission tient un relevé de tous ses frais et en fournit un état final aux parties.
 
-Champ d’application le 13 mai 2022
+Champ d’application le 6 mai 2025
 
 | États parties | Ratification<br>Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -1246,8 +1246,8 @@ Champ d’application le 13 mai 2022
 | Cap-Vert | 1<sup>er</sup> mars | 2006 A | 30 mai | 2006 |
 | Chili | 20 janvier | 2005 | 20 avril | 2005 |
 | Chine* | 13 août | 2004 | 11 novembre | 2004 |
-| [tab] Hong Kong | 13 août | 2004 | 11 novembre | 2004 |
-| [tab] Macao | 13 août | 2004 | 11 novembre | 2004 |
+| Hong Kong | 13 août | 2004 | 11 novembre | 2004 |
+| Macao | 13 août | 2004 | 11 novembre | 2004 |
 | Chypre | 7 mars | 2005 A | 5 juin | 2005 |
 | Colombie | 22 octobre | 2008 | 20 janvier | 2009 |
 | Comores | 23 février | 2007 | 24 mai | 2007 |
@@ -1259,7 +1259,8 @@ Champ d’application le 13 mai 2022
 | Côte d’Ivoire | 20 janvier | 2004 | 17 mai | 2004 |
 | Croatie | 30 janvier | 2007 | 30 avril | 2007 |
 | Cuba | 21 décembre | 2007 | 20 mars | 2008 |
-| Danemark <sup>a</sup> | 17 décembre | 2003 | 17 mai | 2004 |
+| Danemark | 17 décembre | 2003 | 17 mai | 2004 |
+| Groenland | 22 mars | 2024 | 22 mars | 2024 |
 | Îles Féroé | 10 février | 2012 | 10 février | 2012 |
 | Djibouti | 11 mars | 2004 | 9 juin | 2004 |
 | Dominique | 8 août | 2003 A | 17 mai | 2004 |
@@ -1297,6 +1298,7 @@ Champ d’application le 13 mai 2022
 | Iraq | 8 mars | 2016 A | 6 juin | 2016 |
 | Irlande | 5 août | 2010 | 3 novembre | 2010 |
 | Islande | 29 mai | 2002 | 17 mai | 2004 |
+| Italie | 29 septembre | 2022 | 28 décembre | 2022 |
 | Jamaïque | 1<sup>er</sup> juin | 2007 | 30 août | 2007 |
 | Japon | 30 août | 2002 A | 17 mai | 2004 |
 | Jordanie | 8 novembre | 2004 | 6 février | 2005 |
@@ -1338,7 +1340,7 @@ Champ d’application le 13 mai 2022
 | Nigéria | 24 mai | 2004 | 22 août | 2004 |
 | Nioué | 2 septembre | 2005 | 1<sup>er</sup> décembre | 2005 |
 | Norvège | 11 juillet | 2002 | 17 mai | 2004 |
-| Nouvelle-Zélande <sup>b</sup> | 24 septembre | 2004 | 23 décembre | 2004 |
+| Nouvelle-Zélande <sup>a</sup> | 24 septembre | 2004 | 23 décembre | 2004 |
 | Oman | 19 janvier | 2005 | 19 avril | 2005 |
 | Ouganda | 20 juillet | 2004 A | 18 octobre | 2004 |
 | Ouzbékistan* | 28 juin | 2019 A | 26 septembre | 2019 |
@@ -1348,7 +1350,7 @@ Champ d’application le 13 mai 2022
 | Panama | 5 mars | 2003 | 17 mai | 2004 |
 | Papouasie-Nouvelle-Guinée | 7 octobre | 2003 | 17 mai | 2004 |
 | Paraguay | 1<sup>er</sup> avril | 2004 | 30 juin | 2004 |
-| Pays-Bas* <sup>c</sup> | 28 janvier | 2002 | 17 mai | 2004 |
+| Pays-Bas* <sup>b</sup> | 28 janvier | 2002 | 17 mai | 2004 |
 | Pérou | 14 septembre | 2005 | 13 décembre | 2005 |
 | Philippines | 27 février | 2004 | 27 mai | 2004 |
 | Pologne | 23 octobre | 2008 | 21 janvier | 2009 |
@@ -1399,7 +1401,7 @@ Champ d’application le 13 mai 2022
 | Yémen | 9 janvier | 2004 | 17 mai | 2004 |
 | Zambie | 7 juillet | 2006 | 5 octobre | 2006 |
 | Zimbabwe | 1<sup>er</sup> mars | 2012 | 30 mai | 2012 |
-| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation des Nations Unies (ONU): http://treaties.un.org ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> La Convention ne s’applique pas au Groenland.<sup>b</sup> La Convention ne s’applique pas aux Tokélaou.<sup>c</sup> Pour le Royaume en Europe. |  |  |  |  |
+| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation des Nations Unies (ONU): http://treaties.un.org ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> La Convention ne s’applique pas aux Tokélaou.<sup>b</sup> Pour le Royaume en Europe. |  |  |  |  |
 
 [^1]: RO 2004 2795
 [^2]: RS 0.916.21

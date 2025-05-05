@@ -4,8 +4,8 @@ sr: "0.814.03"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/347"
 title: "Convenzione di Stoccolma del 22 maggio 2001 sugli inquinanti organici persistenti (Convenzione POP) (con allegati)"
 lang: "it"
-version: "2025-02-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/347/20250226/it/xml/fedlex-data-admin-ch-eli-cc-2004-347-20250226-it-xml-1.xml"
+version: "2025-05-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/347/20250506/it/xml/fedlex-data-admin-ch-eli-cc-2004-347-20250506-it-xml.xml"
 format: "akn"
 ---
 
@@ -21,7 +21,7 @@ Convenzione di Stoccolma<br>sugli inquinanti organici persistenti
 
 Conclusa a Stoccolma il 22 maggio 2001<br>Approvata dall’Assemblea federale il 2 giugno 2003[^1]<br>Ratificata con strumenti depositati dalla Svizzera il 30 luglio 2003<br>Entrata in vigore per la Svizzera il 17 maggio 2004
 
-(Stato 26 febbraio 2025)
+(Stato 6 maggio 2025)
 
 Le Parti alla presente Convenzione,
 
@@ -1194,7 +1194,7 @@ In caso di disaccordo sulla competenza della commissione di conciliazione, è la
 
 Le spese della commissione sono sostenute dalle Parti in causa secondo le proporzioni da esse convenute. La commissione tiene un registro di tutte le proprie spese e ne fornisce un estratto finale alle.
 
-Campo d’applicazione il 13 maggio 2022
+Campo d’applicazione il 6 maggio 2025
 
 | Stati partecipanti | Ratifica<br>Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -1246,8 +1246,9 @@ Campo d’applicazione il 13 maggio 2022
 | Côte d’Ivoire | 20 gennaio | 2004 | 17 maggio | 2004 |
 | Croazia | 30 gennaio | 2007 | 30 aprile | 2007 |
 | Cuba | 21 dicembre | 2007 | 20 marzo | 2008 |
-| Danimarca <sup>a</sup> | 17 dicembre | 2003 | 17 maggio | 2004 |
+| Danimarca | 17 dicembre | 2003 | 17 maggio | 2004 |
 | Faeröer, Isole | 10 febbraio | 2012 | 10 febbraio | 2012 |
+| Groenlandia | 22 marzo | 2024 | 22 marzo | 2024 |
 | Dominica | 8 agosto | 2003 A | 17 maggio | 2004 |
 | Dominicana, Repubblica | 4 maggio | 2007 | 2 agosto | 2007 |
 | Ecuador | 7 giugno | 2004 | 5 settembre | 2004 |
@@ -1287,6 +1288,7 @@ Campo d’applicazione il 13 maggio 2022
 | Islanda | 29 maggio | 2002 | 17 maggio | 2004 |
 | Isole Cook | 29 giugno | 2004 A | 27 settembre | 2004 |
 | Isole Marshall | 27 gennaio | 2003 A | 17 maggio | 2004 |
+| Italia | 29 settembre | 2022 | 28 dicembre | 2022 |
 | Kazakistan | 9 novembre | 2007 | 7 febbraio | 2008 |
 | Kenya | 24 settembre | 2004 | 23 dicembre | 2004 |
 | Kirghizistan | 12 dicembre | 2006 | 12 marzo | 2007 |
@@ -1385,10 +1387,9 @@ Campo d’applicazione il 13 maggio 2022
 | Yemen | 9 gennaio | 2004 | 17 maggio | 2004 |
 | Zambia | 7 luglio | 2006 | 5 ottobre | 2006 |
 | Zimbabwe | 1° marzo | 2012 | 30 maggio | 2012 |
-| <sup>*</sup> Riserve e dichiarazioni.Le riserve e dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: <br>http://treaties.un.org, oppure ottenuto presso la Direzione del diritto interna-zionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
-| <sup>a</sup> La Conv. non si applica alla Groenlandia. |  |  |  |  |
-| <sup>b</sup> La Conv. non vale per Tokelau. |  |  |  |  |
-| <sup>c</sup> Al Regno in Europa. |  |  |  |  |
+| <sup>*</sup> Riserve e dichiarazioni.Le riserve e dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: <br> http://treaties.un.org , oppure ottenuto presso la Direzione del diritto interna-zionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
+| <sup>a</sup> La Conv. non vale per Tokelau |  |  |  |  |
+| <sup>b</sup> Al Regno in Europa. |  |  |  |  |
 
 [^1]: RU 2004 2795
 [^2]: RS 0.916.21

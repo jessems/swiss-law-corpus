@@ -4,8 +4,8 @@ sr: "0.814.03"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/347"
 title: "Stockholmer Übereinkommen vom 22. Mai 2001 über persistente organische Schadstoffe (POP-Konvention) (mit Anlagen)"
 lang: "de"
-version: "2025-02-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/347/20250226/de/xml/fedlex-data-admin-ch-eli-cc-2004-347-20250226-de-xml-1.xml"
+version: "2025-05-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/347/20250506/de/xml/fedlex-data-admin-ch-eli-cc-2004-347-20250506-de-xml.xml"
 format: "akn"
 ---
 
@@ -27,7 +27,7 @@ Ratifikationsurkunde von der Schweiz hinterlegt am 30. Juli 2003
 
 In Kraft getreten für die Schweiz am 17. Mai 2004
 
-(Stand am 26. Februar 2025)
+(Stand am 6. Mai 2025)
 
 Die Vertragsparteien dieses Übereinkommens,
 
@@ -1197,7 +1197,7 @@ Bei Meinungsverschiedenheiten über die Zuständigkeit der Vergleichskommission 
 
 Die Kosten der Vergleichskommission werden von den Streitparteien zu zwischen ihnen vereinbarten Teilen getragen. Die Kommission verzeichnet alle ihre Kosten und legt den Streitparteien eine Schlussabrechnung vor.
 
-Geltungsbereich am 13. Mai 2022
+Geltungsbereich am 6. Mai 2025
 
 | Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -1235,8 +1235,9 @@ Geltungsbereich am 13. Mai 2022
 | Cook-Inseln | 29. Juni | 2004 B | 27. September | 2004 |
 | Costa Rica | 6. Februar | 2007 | 7. Mai | 2007 |
 | Côte d’Ivoire | 20. Januar | 2004 | 17. Mai | 2004 |
-| Dänemark <sup>a</sup> | 17. Dezember | 2003 | 17. Mai | 2004 |
+| Dänemark | 17. Dezember | 2003 | 17. Mai | 2004 |
 | Färöer | 10. Februar | 2012 | 10. Februar | 2012 |
+| Grönland | 22. März | 2024 | 22. März | 2024 |
 | Deutschland | 25. April | 2002 | 17. Mai | 2004 |
 | Dominica | 8. August | 2003 B | 17. Mai | 2004 |
 | Dominikanische Republik | 4. Mai | 2007 | 2. August | 2007 |
@@ -1267,6 +1268,7 @@ Geltungsbereich am 13. Mai 2022
 | Iran | 6. Februar | 2006 | 7. Mai | 2006 |
 | Irland | 5. August | 2010 | 3. November | 2010 |
 | Island | 29. Mai | 2002 | 17. Mai | 2004 |
+| Italien | 29. September | 2022 | 28. Dezember | 2022 |
 | Jamaika | 1. Juni | 2007 | 30. August | 2007 |
 | Japan | 30. August | 2002 B | 17. Mai | 2004 |
 | Jemen | 9. Januar | 2004 | 17. Mai | 2004 |
@@ -1317,9 +1319,9 @@ Geltungsbereich am 13. Mai 2022
 | Namibia | 24. Juni | 2005 B | 22. September | 2005 |
 | Nauru | 9. Mai | 2002 | 17. Mai | 2004 |
 | Nepal | 6. März | 2007 | 4. Juni | 2007 |
-| Neuseeland <sup>b</sup> | 24. September | 2004 | 23. Dezember | 2004 |
+| Neuseeland <sup>a</sup> | 24. September | 2004 | 23. Dezember | 2004 |
 | Nicaragua | 1. Dezember | 2005 | 1. März | 2006 |
-| Niederlande* <sup>c</sup> | 28. Januar | 2002 | 17. Mai | 2004 |
+| Niederlande* <sup>b</sup> | 28. Januar | 2002 | 17. Mai | 2004 |
 | Niger | 12. April | 2006 | 11. Juli | 2006 |
 | Nigeria | 24. Mai | 2004 | 22. August | 2004 |
 | Niue | 2. September | 2005 | 1. Dezember | 2005 |
@@ -1388,7 +1390,7 @@ Geltungsbereich am 13. Mai 2022
 | Vietnam | 22. Juli | 2002 | 17. Mai | 2004 |
 | Zentralafrikanische Republik | 12. Februar | 2008 | 12. Mai | 2008 |
 | Zypern | 7. März | 2005 B | 5. Juni | 2005 |
-| * Vorbehalte und Erklärungen.Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.<sup>a</sup> Das Übereinkommen gilt nicht für Grönland.<sup>b</sup> Das Übereink. gilt nicht für Tokelau.<sup>c</sup> Für das Königreich in Europa. |  |  |  |  |
+| * Vorbehalte und Erklärungen.Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.<sup>a</sup> Das Übereink. gilt nicht für Tokelau.<sup>b</sup> Für das Königreich in Europa. |  |  |  |  |
 
 [^1]: AS 2004 2795
 [^2]: SR 0.916.21
