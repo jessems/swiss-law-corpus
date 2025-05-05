@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.57"
 title: "Règlement du centre de formation professionnelle arts"
 lang: "fr"
-version: "2025-04-23"
-source: "https://www.lexfind.ch/tolv/251851/fr"
+version: "2025-05-06"
+source: "https://www.lexfind.ch/tolv/252022/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32032"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE C 1 10.57: Règlement du centre de formation professionnelle arts (RCFPA)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 23 avril 2025
+Dernières modifications au 6 mai 2025
 
 Règlement du centre de
 formation professionnelle arts
@@ -164,7 +164,7 @@ Le centre assure la coordination externe en collaboration avec :
 a) la conférence des directeurs des centres de formation professionnelle;
 b) la direction générale de l'enseignement secondaire II;
 c) l'office pour l'orientation, la formation professionnelle et continue;
-d) la Conférence suisse des directeurs cantonaux de l’instruction publique;
+d) la Conférence des directrices et directeurs cantonaux de l'instruction publique (6);
 e) le service cantonal de la culture;(5)
 f) la Conférence intercantonale de l’instruction publique de la Suisse romande et du Tessin;
 g) la Conférence suisse des directrices et directeurs d'écoles professionnelles;
@@ -362,7 +362,7 @@ Source SILGENEVE PUBLIC, 5
 rsGE C 1 10.57: Règlement du centre de formation professionnelle arts (RCFPA)
 jugé équivalent, peuvent être autorisés, exceptionnellement et sur la base d’un dossier, à se présenter au test
 d’aptitudes. Elles ou ils peuvent être dispensés du dossier si elles ou ils justifient d'un stage de pratique
-professionnelle en communication visuelle ou d'une expérience jugée équivalente. (3)
+professionnelle en communication visuelle ou d'une expérience jugée équivalente.(3)
 Art. 38
 Nombre de candidats
 Le nombre de places étant limité, les candidats sont départagés en fonction des résultats au test d'aptitudes.
@@ -588,6 +588,8 @@ titre III, 52, 54/1, 54/2
 4. n.t. : rectification selon 7C/1, B 2 05
 (12/l)
 5. n.t. : 12/e
+6. n.t. : rectification selon 7C/1, B 2 05
+(12/d)
 
 Date
 d'adoption
@@ -614,7 +616,9 @@ vigueur
 27.08.2024
 
 16.04.2025
+06.05.2025
 
 23.04.2025
+06.05.2025
 
 Source SILGENEVE PUBLIC, 9
