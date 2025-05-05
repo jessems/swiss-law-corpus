@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.52"
 title: "Règlement du centre de formation professionnelle technique"
 lang: "fr"
-version: "2024-08-27"
-source: "https://www.lexfind.ch/tolv/245391/fr"
+version: "2025-05-06"
+source: "https://www.lexfind.ch/tolv/252024/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32012"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE C 1 10.52: Règlement du centre de formation professionnelle technique (RCF
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 27 août 2024
+Dernières modifications au 6 mai 2025
 
 Règlement du centre de
 formation professionnelle
@@ -170,7 +170,7 @@ a) la conférence des directeurs des centres de formation professionnelle;
 b) la direction générale de l'enseignement secondaire II;
 c) l'office pour l'orientation, la formation professionnelle et continue;
 d) les hautes écoles spécialisées;
-e) la Conférence suisse des directeurs cantonaux de l’instruction publique;
+e) la Conférence des directrices et directeurs cantonaux de l'instruction publique (5);
 f) la Conférence intercantonale de l’instruction publique de la Suisse romande et du Tessin;
 g) la Conférence suisse des directrices et directeurs d'écoles professionnelles;
 h) la Conférence suisse des écoles supérieures;
@@ -389,7 +389,7 @@ déterminées selon les filières.
 Art. 43
 Conditions de promotion en 2e année
 1 Est promu en 2e année l’élève qui obtient une moyenne annuelle de 4,0 au minimum pour chaque groupe.
-2 Les élèves terminant leur CFC durant la 1 re année doivent obtenir leur certification pour être promus en 2e
+2 Les élèves terminant leur CFC durant la 1 re année doivent obtenir leur certification pour être promus en 2 e
 année.
 3 L’élève non promu doit redoubler l’année ou quitter la formation.
 4 L’élève n’est pas autorisé à redoubler plus d’une fois la même année.
@@ -546,6 +546,8 @@ n.t. : 17/3
 3. n.t. : 15, 25/2; a. : 16, 17, 18, 19, 20, 21
 4. n.t. : rectification selon 7C/1, B 2 05
 (12/k)
+5. n.t. : rectification selon 7C/1, B 2 05
+(12/e)
 
 Date
 d'adoption
@@ -570,5 +572,9 @@ vigueur
 
 21.04.2021
 27.08.2024
+
+06.05.2025
+
+06.05.2025
 
 Source SILGENEVE PUBLIC, 8
