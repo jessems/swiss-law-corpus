@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.51"
 title: "Règlement du centre de formation professionnelle construction"
 lang: "fr"
-version: "2024-08-27"
-source: "https://www.lexfind.ch/tolv/245392/fr"
+version: "2025-05-06"
+source: "https://www.lexfind.ch/tolv/252026/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32011"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE C 1 10.51: Règlement du centre de formation professionnelle construction (
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 27 août 2024
+Dernières modifications au 6 mai 2025
 
 Règlement du centre de
 formation professionnelle
@@ -164,7 +164,7 @@ De manière générale, le centre travaille en collaboration avec :
 a) la conférence des directeurs des centres de formation professionnelle;
 b) la direction générale de l'enseignement secondaire II;
 c) l'office pour l'orientation, la formation professionnelle et continue;
-d) la Conférence suisse des directeurs cantonaux de l’instruction publique;
+d) la Conférence des directrices et directeurs cantonaux de l'instruction publique (5);
 e) la Conférence intercantonale de l’instruction publique de la Suisse romande et du Tessin;
 f) la Conférence suisse des directrices et directeurs d'écoles professionnelles;
 g) la Conférence suisse des écoles supérieures;
@@ -294,7 +294,7 @@ L'examen de maturité professionnelle et les conditions de réussite sont fixés
 professionnelle, du 29 juin 2016.
 Art. 31
 Attestation de formation complémentaire à un titre du degré secondaire II (1)
-L'attestation de formation complémentaire à un titre du degré secondaire II (1) est délivrée aux conditions
+L'attestation de formation complémentaire à un titre du degré secondaire II(1) est délivrée aux conditions
 suivantes :
 a) la moyenne générale est de 4,0 au minimum;
 b) aucune note ne doit être inférieure à 2,5;
@@ -395,7 +395,7 @@ Art. 44
 Stage
 1 Entre la 1re et la 2e année de formation, chaque étudiant effectue un stage de 10 semaines dans une entreprise
 de son choix à la fin duquel il constituera un dossier y relatif.
-2 La note du rapport de stage, calculée au dixième, compte comme une note de branche au 3e semestre, avec
+2 La note du rapport de stage, calculée au dixième, compte comme une note de branche au 3 e semestre, avec
 un coefficient de 2.
 3 La réalisation du stage en entreprise est conditionnée par la promotion au deuxième niveau de formation,
 conformément à l'article 42.
@@ -527,6 +527,8 @@ n.t. : 15/3
 3. n.t. : 10, 14; a. : 15, 16, 17, 18, 19
 4. n.t. : rectification selon 7C/1, B 2 05
 (12/j)
+5. n.t. : rectification selon 7C/1, B 2 05
+(12/d)
 
 Date
 d'adoption
@@ -551,5 +553,9 @@ vigueur
 
 21.04.2021
 27.08.2024
+
+06.05.2025
+
+06.05.2025
 
 Source SILGENEVE PUBLIC, 8
