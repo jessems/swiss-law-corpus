@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.69"
 title: "Règlement relatif à l'école de culture générale pour adultes"
 lang: "fr"
-version: "2023-02-08"
-source: "https://www.lexfind.ch/tolv/225577/fr"
+version: "2025-05-06"
+source: "https://www.lexfind.ch/tolv/252023/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32008"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE C 1 10.69: Règlement relatif à l'école de culture générale pour adulte
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 8 février 2023
+Dernières modifications au 6 mai 2025
 
 Règlement relatif à l'école de
 culture générale pour adultes
@@ -25,8 +25,8 @@ du 25 mai 2022
 (Entrée en vigueur : 1er juin 2022)
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
-vu le règlement de la Conférence suisse des directeurs cantonaux de l'instruction publique concernant la
-reconnaissance des certificats délivrés par les écoles de culture générale, du 25 octobre 2018;
+vu le règlement de la Conférence des directrices et directeurs cantonaux de l'instruction publique (2) concernant
+la reconnaissance des certificats délivrés par les écoles de culture générale, du 25 octobre 2018;
 vu la loi sur l'instruction publique, du 17 septembre 2015;
 vu le règlement de l'enseignement secondaire II et tertiaire B, du 29 juin 2016;
 vu le règlement relatif à l'admission dans l'enseignement secondaire II, du 14 avril 2021;
@@ -343,13 +343,15 @@ Art. 23
 Entrée en vigueur
 Le présent règlement entre en vigueur le lendemain de sa publication dans la Feuille d'avis officielle.
 Art. 24
+
 Disposition transitoire
-Les étudiantes ou étudiants ayant commencé leur formation avant la rentrée scolaire 2021 restent soumis aux
-normes en vigueur lors de leur entrée en formation, à l'exception des étudiantes ou étudiants qui doublent à la
-rentrée 2021 et dont la majorité des cours sont de niveau 1.
+
 Source SILGENEVE PUBLIC, 5
 
 rsGE C 1 10.69: Règlement relatif à l'école de culture générale pour adultes (RECGAd)
+Les étudiantes ou étudiants ayant commencé leur formation avant la rentrée scolaire 2021 restent soumis aux
+normes en vigueur lors de leur entrée en formation, à l'exception des étudiantes ou étudiants qui doublent à la
+rentrée 2021 et dont la majorité des cours sont de niveau 1.
 
 RSG
 
@@ -359,6 +361,8 @@ C 1 10.69 R relatif à l'école de culture
 générale pour adultes
 Modifications :
 1. n.t. : 5°cons., 20
+2. n.t. : rectification selon 7C/1, B 2 05
+(1°cons.)
 
 Date
 d'adoption
@@ -371,7 +375,9 @@ vigueur
 01.06.2022
 
 01.02.2023
+06.05.2025
 
 08.02.2023
+06.05.2025
 
 Source SILGENEVE PUBLIC, 6
