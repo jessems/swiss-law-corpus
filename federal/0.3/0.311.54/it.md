@@ -4,28 +4,22 @@ sr: "0.311.54"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/862"
 title: "Convenzione delle Nazioni Unite del 15 novembre 2000 contro la criminalità organizzata transnazionale"
 lang: "it"
-version: "2020-03-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/862/20200326/it/xml/fedlex-data-admin-ch-eli-cc-2006-862-20200326-it-xml-2.xml"
+version: "2025-05-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/862/20250507/it/xml/fedlex-data-admin-ch-eli-cc-2006-862-20250507-it-xml.xml"
 format: "akn"
 ---
 
 0.311.54
 
-RU **2006** 5861; FF **2005** 5961
+<sup></sup>RU **2006** 5861; FF **2005** 5961
 
 Traduzione
 
 Convenzione delle Nazioni Unite<br>contro la criminalità organizzata transnazionale
 
-Conclusa a New York il 15 novembre 2000
+Conclusa a New York il 15 novembre 2000<br>Approvata dall’Assemblea federale il 23 giugno 2006[^1]<br>Ratificata con strumenti depositati dalla Svizzera il 27 ottobre 2006<br>Entrata in vigore per la Svizzera il 26 novembre 2006
 
-Approvata dall’Assemblea federale il 23 giugno 2006[^1]
-
-Ratificata con strumenti depositati dalla Svizzera il 27 ottobre 2006
-
-Entrata in vigore per la Svizzera il 26 novembre 2006
-
-(Stato 26 marzo 2020)
+(Stato 7 maggio 2025)
 
 ###### Art. 1 Scopo
 
@@ -699,9 +693,9 @@ Il segretariato:
 
 (Seguono le firme)
 
-Campo d’applicazione il 26 marzo 2020
+Campo d’applicazione il 7 maggio 2025
 
-| Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione <br>di successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Afghanistan | 24 settembre | 2003 | 24 ottobre | 2003 |
 | Albania | 21 agosto | 2002 | 29 settembre | 2003 |
@@ -723,6 +717,7 @@ Campo d’applicazione il 26 marzo 2020
 | Belgio | 11 agosto | 2004 | 10 settembre | 2004 |
 | Belize<sup>*</sup> | 26 settembre | 2003 A | 26 ottobre | 2003 |
 | Benin | 30 agosto | 2004 | 29 settembre | 2004 |
+| Bhutan* | 20 febbraio | 2023 A | 22 marzo | 2023 |
 | Bolivia<sup>*</sup> | 10 ottobre | 2005 | 9 novembre | 2005 |
 | Bosnia e Erzegovina | 24 aprile | 2002 | 29 settembre | 2003 |
 | Botswana | 29 agosto | 2002 | 29 settembre | 2003 |
@@ -745,7 +740,6 @@ Campo d’applicazione il 26 marzo 2020
 | Colombia<sup>*</sup> | 4 agosto | 2004 | 3 settembre | 2004 |
 | Comore | 25 settembre | 2003 A | 25 ottobre | 2003 |
 | Congo (Kinshasa) | 28 ottobre | 2005 A | 27 novembre | 2005 |
-| Cook, Isole | 4 marzo | 2004 A | 3 aprile | 2004 |
 | Corea del Nord<sup>*</sup> | 17 giugno | 2016 A | 17 luglio | 2016 |
 | Corea del Sud | 5 novembre | 2015 | 5 dicembre | 2015 |
 | Costa d’Avorio | 25 ottobre | 2012 | 24 novembre | 2012 |
@@ -831,9 +825,10 @@ Campo d’applicazione il 26 marzo 2020
 | Nicaragua | 9 settembre | 2002 | 29 settembre | 2003 |
 | Niger | 30 settembre | 2004 | 30 ottobre | 2004 |
 | Nigeria | 28 giugno | 2001 | 29 settembre | 2003 |
-| Niue | 16 luglio | 2012 A | 15 agosto | 2012 |
 | Norvegia | 23 settembre | 2003 | 23 ottobre | 2003 |
 | Nuova Zelanda <sup>b</sup> | 19 luglio | 2002 | 29 settembre | 2003 |
+| Cook, Isole | 4 marzo | 2004 A | 3 aprile | 2004 |
+| Niue | 16 luglio | 2012 A | 15 agosto | 2012 |
 | Oman | 13 maggio | 2005 A | 12 giugno | 2005 |
 | Paesi Bassi <sup>c</sup> | 26 maggio | 2004 | 25 giugno | 2004 |
 | [tab] Aruba | 18 gennaio | 2007 | 18 gennaio | 2007 |
@@ -879,11 +874,13 @@ Campo d’applicazione il 26 marzo 2020
 | Siria<sup>*</sup> | 8 aprile | 2009 | 8 maggio | 2009 |
 | Slovacchia<sup>*</sup> | 3 dicembre | 2003 | 2 gennaio | 2004 |
 | Slovenia | 21 maggio | 2004 | 20 giugno | 2004 |
+| Somalia* | 25 marzo | 2025 A | 24 aprile | 2025 |
 | Spagna<sup>*</sup> | 1° marzo | 2002 | 29 settembre | 2003 |
 | Sri Lanka | 22 settembre | 2006 | 22 ottobre | 2006 |
 | Stati Uniti<sup>*</sup> | 3 novembre | 2005 | 3 dicembre | 2005 |
 | Sudafrica<sup>*</sup> | 20 febbraio | 2004 | 21 marzo | 2004 |
 | Sudan | 10 dicembre | 2004 | 9 gennaio | 2005 |
+| Sudan del Sud | 20 ottobre | 2023 A | 19 novembre | 2023 |
 | Suriname | 25 maggio | 2007 A | 24 giugno | 2007 |
 | Svezia | 30 aprile | 2004 | 30 maggio | 2004 |
 | Svizzera | 27 ottobre | 2006 | 26 novembre | 2006 |
@@ -909,7 +906,7 @@ Campo d’applicazione il 26 marzo 2020
 | Yemen<sup>*</sup> | 8 febbraio | 2010 | 10 marzo | 2010 |
 | Zambia | 24 aprile | 2005 A | 24 maggio | 2005 |
 | Zimbabwe | 12 dicembre | 2007 | 11 gennaio | 2008 |
-| * Riserve e dichiarazioni.Nel campo d’applicazione qui sopra le notifiche degli Stati Parte trasmesse attraverso le autorità centrali conformemente all’art. 18 par. 13 nonché le notifiche conformemente agli art. 5 par. 3, 16 par. 5*a* e 5*b*, 18 par. 14 e art. 31 par. 6 non sono contrassegnate con *.Le riserve, le dichiarazioni e le notifiche degli Stati parte ai citati articoli non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
+| * Riserve e dichiarazioni.<br>Nel campo d’applicazione qui sopra le notifiche degli Stati Parte trasmesse attraverso le autorità centrali conformemente all’art. 18 para. 13 nonché le notifiche conformemente agli art. 5 para. 3, 16 para. 5*a* e 5*b*, 18 para. 14 e art. 31 para. 6 non sono contrassegnate con *.Le riserve, le dichiarazioni e le notifiche degli Stati parte ai citati articoli non sono <br>pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
 | <sup>a</sup> La Conv. non vale per la Groenlandia né per le Isole Faeröer. |  |  |  |  |
 | <sup>b</sup> La Conv. non vale per il Tokelau. |  |  |  |  |
 | <sup>c</sup> Per il Regno in Europa. |  |  |  |  |
