@@ -4,14 +4,14 @@ sr: "0.311.54"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/862"
 title: "Convention des Nations Unies du 15 novembre 2000 contre la criminalité transnationale organisée"
 lang: "fr"
-version: "2020-03-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/862/20200326/fr/xml/fedlex-data-admin-ch-eli-cc-2006-862-20200326-fr-xml-2.xml"
+version: "2025-05-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/862/20250507/fr/xml/fedlex-data-admin-ch-eli-cc-2006-862-20250507-fr-xml.xml"
 format: "akn"
 ---
 
 0.311.54
 
-RO **2006** 5861; FF **2005** 6269
+<sup></sup>RO **2006** 5861; FF **2005** 6269
 
 Texte original
 
@@ -25,7 +25,7 @@ Instrument de ratification suisse déposé le 27 octobre 2006
 
 Entrée en vigueur pour la Suisse le 26 novembre 2006
 
-(Etat le 26 mars 2020)
+(État le 7 mai 2025)
 
 ###### Art. 1 Objet
 
@@ -699,9 +699,9 @@ Le secrétariat:
 
 (Suivent les signatures)
 
-Champ d’application le 26 mars 2020
+Champ d’application le 7 mai 2025
 
-| États parties | Ratification Adhésion (A) Déclaration de succession (S) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A)<br>Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Afghanistan | 24 septembre | 2003 | 24 octobre | 2003 |
 | Afrique du Sud* | 20 février | 2004 | 21 mars | 2004 |
@@ -725,6 +725,7 @@ Champ d’application le 26 mars 2020
 | Belgique | 11 août | 2004 | 10 septembre | 2004 |
 | Belize* | 26 septembre | 2003 A | 26 octobre | 2003 |
 | Bénin | 30 août | 2004 | 29 septembre | 2004 |
+| Bhoutan* | 20 février | 2023 A | 22 mars | 2023 |
 | Bolivie* | 10 octobre | 2005 | 9 novembre | 2005 |
 | Bosnie et Herzégovine | 24 avril | 2002 | 29 septembre | 2003 |
 | Botswana | 29 août | 2002 | 29 septembre | 2003 |
@@ -781,7 +782,6 @@ Champ d’application le 26 mars 2020
 | Haïti | 19 avril | 2011 | 19 mai | 2011 |
 | Honduras | 2 décembre | 2003 | 1<sup>er</sup> janvier | 2004 |
 | Hongrie | 22 décembre | 2006 | 21 janvier | 2007 |
-| Îles Cook | 4 mars | 2004 A | 3 avril | 2004 |
 | Îles Marshall | 5 novembre | 2010 A | 5 décembre | 2010 |
 | Inde* | 5 mai | 2011 | 4 juin | 2011 |
 | Indonésie* | 20 avril | 2009 | 20 mai | 2009 |
@@ -831,9 +831,10 @@ Champ d’application le 26 mars 2020
 | Nicaragua | 9 septembre | 2002 | 29 septembre | 2003 |
 | Niger | 30 septembre | 2004 | 30 octobre | 2004 |
 | Nigéria | 28 juin | 2001 | 29 septembre | 2003 |
-| Nioué | 16 juillet | 2012 A | 15 août | 2012 |
 | Norvège | 23 septembre | 2003 | 23 octobre | 2003 |
 | Nouvelle-Zélande <sup>b</sup> | 19 juillet | 2002 | 29 septembre | 2003 |
+| Îles Cook | 4 mars | 2004 A | 3 avril | 2004 |
+| Nioué | 16 juillet | 2012 A | 15 août | 2012 |
 | Oman | 13 mai | 2005 A | 12 juin | 2005 |
 | Ouganda | 9 mars | 2005 | 8 avril | 2005 |
 | Ouzbékistan* | 9 décembre | 2003 | 8 janvier | 2004 |
@@ -845,7 +846,7 @@ Champ d’application le 26 mars 2020
 | Pays-Bas <sup>c</sup> | 26 mai | 2004 | 25 juin | 2004 |
 | Aruba | 18 janvier | 2007 | 18 janvier | 2007 |
 | Curaçao | 9 septembre | 2010 | 9 septembre | 2010 |
-| Partie caraïbe (Bonaire, Sint Eustatius et Saba) | 9 septembre | 2010 | 9 septembre | 2010 |
+| Partie caraïbe (Bonaire,<br> Sint Eustatius et Saba) | 9 septembre | 2010 | 9 septembre | 2010 |
 | Sint Maarten | 9 septembre | 2010 | 9 septembre | 2010 |
 | Pérou | 23 janvier | 2002 | 29 septembre | 2003 |
 | Philippines | 28 mai | 2002 | 29 septembre | 2003 |
@@ -862,8 +863,8 @@ Champ d’application le 26 mars 2020
 | Gibraltar | 27 novembre | 2007 | 27 novembre | 2007 |
 | Guernesey | 17 décembre | 2014 | 17 décembre | 2014 |
 | Île de Man | 1<sup>er</sup> juin | 2012 | 1<sup>er</sup> juillet | 2012 |
-| Îles Falkland | 11 janvier | 2007 | 11 janvier | 2007 |
 | Îles Cayman | 17 mai | 2012 | 16 juin | 2012 |
+| Îles Falkland | 11 janvier | 2007 | 11 janvier | 2007 |
 | Îles Turques et Caïques | 31 juillet | 2015 | 31 juillet | 2015 |
 | Îles Vierges britanniques | 17 mai | 2012 | 16 juin | 2012 |
 | Jersey | 17 décembre | 2014 | 17 décembre | 2014 |
@@ -883,7 +884,9 @@ Champ d’application le 26 mars 2020
 | Singapour* | 28 août | 2007 | 27 septembre | 2007 |
 | Slovaquie* | 3 décembre | 2003 | 2 janvier | 2004 |
 | Slovénie | 21 mai | 2004 | 20 juin | 2004 |
+| Somalie* | 25 mars | 2025 A | 24 avril | 2025 |
 | Soudan | 10 décembre | 2004 | 9 janvier | 2005 |
+| Soudan du Sud | 20 octobre | 2023 A | 19 novembre | 2023 |
 | Sri Lanka | 22 septembre | 2006 | 22 octobre | 2006 |
 | Suède | 30 avril | 2004 | 30 mai | 2004 |
 | Suisse | 27 octobre | 2006 | 26 novembre | 2006 |
@@ -909,9 +912,9 @@ Champ d’application le 26 mars 2020
 | Yémen* | 8 février | 2010 | 10 mars | 2010 |
 | Zambie | 24 avril | 2005 A | 24 mai | 2005 |
 | Zimbabwe | 12 décembre | 2007 | 11 janvier | 2008 |
-| <sup>*</sup> Réserves et déclarations.La * du champ d’application ci-dessus ne comprend pas les notifications des États parties concernant les autorités centrales, selon l’art. 18, par. 13 ainsi que les notifications aux art. 5, par. 3, art. 16, par. 5*a* et 5*b*, art. 18, par. 14, et art. 31, par. 6.Les réserves, déclarations et les notifications des États parties aux articles mentionnées ci-dessus ne sont pas publiées au RO, à l’exception de celles de la Suisse. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup>La Convention ne s’applique pas au Groenland et aux Îles Féroé.<sup>b</sup>La Convention ne s’applique pas à Tokélaou.<sup>c</sup>Pour le Royaume en Europe. |  |  |  |  |
+| <sup>*</sup> Réserves et déclarations.Les * du champ d’application ci-dessus ne comprennent pas les notifications des États parties concernant les autorités centrales, selon l’art. 18, par. 13 ainsi que les notifications aux art. 5, par. 3, art. 16, par. 5*a* et 5*b*, art. 18, par. 14, et art. 31, par. 6.<br>Les réserves, déclarations et les notifications des États parties aux articles mentionnées ci‑dessus ne sont pas publiées au RO, à l’exception de celles de la Suisse. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> La Convention ne s’applique pas au Groenland et aux Îles Féroé.<sup>b</sup> La Convention ne s’applique pas à Tokélaou.<sup>c</sup> Pour le Royaume en Europe. |  |  |  |  |
 
-Notification en vertu de l’art 18
+# Notification en vertu de l’art 18
 
 **Suisse**
 

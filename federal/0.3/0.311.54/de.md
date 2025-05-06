@@ -4,8 +4,8 @@ sr: "0.311.54"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/862"
 title: "Übereinkommen der Vereinten Nationen vom 15. November 2000 gegen die grenzüberschreitende organisierte Kriminalität"
 lang: "de"
-version: "2020-03-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/862/20200326/de/xml/fedlex-data-admin-ch-eli-cc-2006-862-20200326-de-xml-2.xml"
+version: "2025-05-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/862/20250507/de/xml/fedlex-data-admin-ch-eli-cc-2006-862-20250507-de-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ AS **2006** 5861; BBl **2005** 6693
 
 Abgeschlossen in New York am 15. November 2000 <br>Von der Bundesversammlung genehmigt am 23. Juni 2006[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 27. Oktober 2006 <br>Für die Schweiz in Kraft getreten am 26. November 2006
 
-(Stand am 26. März 2020)
+(Stand am 7. Mai 2025)
 
 ###### Art. 1 Zweck
 
@@ -659,7 +659,7 @@ Jeder Vertragsstaat trifft die erforderlichen gesetzgeberischen und anderen Mass
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 26. März 2020
+Geltungsbereich am 7. Mai 2025
 
 | Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -684,6 +684,7 @@ Geltungsbereich am 26. März 2020
 | Belgien | 11. August | 2004 | 10. September | 2004 |
 | Belize* | 26. September | 2003 B | 26. Oktober | 2003 |
 | Benin | 30. August | 2004 | 29. September | 2004 |
+| Bhutan* | 20. Februar | 2023 B | 22. März | 2023 |
 | Bolivien* | 10. Oktober | 2005 | 9. November | 2005 |
 | Bosnien und Herzegowina | 24. April | 2002 | 29. September | 2003 |
 | Botsuana | 29. August | 2002 | 29. September | 2003 |
@@ -696,7 +697,6 @@ Geltungsbereich am 26. März 2020
 | China* | 23. September | 2003 | 23. Oktober | 2003 |
 | Hongkong | 27. September | 2006 | 27. September | 2006 |
 | Macau | 23. September | 2003 | 23. Oktober | 2003 |
-| Cook-Inseln | 4. März | 2004 B | 3. April | 2004 |
 | Costa Rica | 24. Juli | 2003 | 29. September | 2003 |
 | Côte d’Ivoire | 25. Oktober | 2012 | 24. November | 2012 |
 | Dänemark <sup>a</sup> | 30. September | 2003 | 30. Oktober | 2003 |
@@ -785,6 +785,8 @@ Geltungsbereich am 26. März 2020
 | Nauru | 12. Juli | 2012 | 11. August | 2012 |
 | Nepal* | 23. Dezember | 2011 | 22. Januar | 2012 |
 | Neuseeland <sup>b</sup> | 19. Juli | 2002 | 29. September | 2003 |
+| Cook-Inseln | 4. März | 2004 B | 3. April | 2004 |
+| Niue | 16. Juli | 2012 B | 15. August | 2012 |
 | Nicaragua | 9. September | 2002 | 29. September | 2003 |
 | Niederlande <sup>c</sup> | 26. Mai | 2004 | 25. Juni | 2004 |
 | Aruba | 18. Januar | 2007 | 18. Januar | 2007 |
@@ -793,7 +795,6 @@ Geltungsbereich am 26. März 2020
 | Sint Maarten | 9. September | 2010 | 9. September | 2010 |
 | Niger | 30. September | 2004 | 30. Oktober | 2004 |
 | Nigeria | 28. Juni | 2001 | 29. September | 2003 |
-| Niue | 16. Juli | 2012 B | 15. August | 2012 |
 | Nordmazedonien* | 12. Januar | 2005 | 11. Februar | 2005 |
 | Norwegen | 23. September | 2003 | 23. Oktober | 2003 |
 | Oman | 13. Mai | 2005 B | 12. Juni | 2005 |
@@ -825,6 +826,7 @@ Geltungsbereich am 26. März 2020
 | Singapur* | 28. August | 2007 | 27. September | 2007 |
 | Slowakei* | 3. Dezember | 2003 | 2. Januar | 2004 |
 | Slowenien | 21. Mai | 2004 | 20. Juni | 2004 |
+| Somalia* | 25. März | 2025 B | 24. April | 2025 |
 | Spanien* | 1. März | 2002 | 29. September | 2003 |
 | Sri Lanka | 22. September | 2006 | 22. Oktober | 2006 |
 | St. Kitts und Nevis | 21. Mai | 2004 | 20. Juni | 2004 |
@@ -832,6 +834,7 @@ Geltungsbereich am 26. März 2020
 | St. Vincent und die Grenadinen | 29. Oktober | 2010 | 28. November | 2010 |
 | Südafrika* | 20. Februar | 2004 | 21. März | 2004 |
 | Sudan | 10. Dezember | 2004 | 9. Januar | 2005 |
+| Südsudan | 20. Oktober | 2023 B | 19. November | 2023 |
 | Suriname | 25. Mai | 2007 B | 24. Juni | 2007 |
 | Syrien* | 8. April | 2009 | 8. Mai | 2009 |
 | Tadschikistan | 8. Juli | 2002 | 29. September | 2003 |
@@ -869,7 +872,7 @@ Geltungsbereich am 26. März 2020
 | Vietnam* | 8. Juni | 2012 | 8. Juli | 2012 |
 | Zentralafrikanische Republik | 14. September | 2004 B | 14. Oktober | 2004 |
 | Zypern | 22. April | 2003 | 29. September | 2003 |
-| * Vorbehalte und Erklärungen.Die Notifikationen der Vertragsstaaten über die zentralen Behörden, gemäss Art. 18 Abs. 13 sowie die Notifikationen gemäss den Art. 5 Abs. 3, 16 Abs. 5*a* und 5*b*, Art. 18 Abs. 14 und Art. 31 Abs. 6, sind im oben erwähnten Geltungsbereich nicht mit * aufgeführt.Die Vorbehalte, Erklärungen sowie die Notifikationen der Vertragsstaaten zu den erwähnten Artikeln werden, mit Ausnahme jener der Schweiz, in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Das Übereinkommen gilt nicht für Grönland und die Färöer.<sup>b</sup> Das Übereinkommen gilt nicht für Tokelau.<sup>c</sup> Für das Königreich in Europa. |  |  |  |  |
+| * Vorbehalte und Erklärungen.Die Notifikationen der Vertragsstaaten über die zentralen Behörden, gemäss Art. 18 Abs. 13 sowie die Notifikationen gemäss den Art. 5 Abs. 3, 16 Abs. 5*a*und 5*b*, Art. 18 Abs. 14 und Art. 31 Abs. 6, sind im oben erwähnten Geltungsbereich nicht mit * aufgeführt.Die Vorbehalte, Erklärungen sowie die Notifikationen der Vertragsstaaten zu den erwähnten Artikeln werden, mit Ausnahme jener der Schweiz, in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Das Übereinkommen gilt nicht für Grönland und die Färöer.<sup>b</sup> Das Übereinkommen gilt nicht für Tokelau.<sup>c</sup> Für das Königreich in Europa. |  |  |  |  |
 
 Notifizierung auf Grund des Artikels 18
 
