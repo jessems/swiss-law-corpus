@@ -4,8 +4,8 @@ sr: "0.211.221.311"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/99"
 title: "Convention du 29 mai 1993 sur la protection des enfants et la coopération en matière d'adoption internationale (avec liste)"
 lang: "fr"
-version: "2023-05-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/99/20230517/fr/xml/fedlex-data-admin-ch-eli-cc-2003-99-20230517-fr-xml-2.xml"
+version: "2025-05-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/99/20250507/fr/xml/fedlex-data-admin-ch-eli-cc-2003-99-20250507-fr-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convention<br>sur la protection des enfants et la coopération en matière d’a
 
 Conclue à La Haye le 29 mai 1993<br>Approuvée par l’Assemblée fédérale le 22 juin 2001[^1]<br>Instrument de ratification déposé par la Suisse le 24 septembre 2002<br>Entrée en vigueur pour la Suisse le 1<sup>er</sup> janvier 2003
 
-(État le 17 mai 2023)
+(État le 7 mai 2025)
 
 Les États signataires de la présente Convention,
 
@@ -149,7 +149,9 @@ Les personnes résidant habituellement dans un État contractant, qui désirent 
 
 ###### Art. 16
 
-<sup>(1)</sup> Si l’Autorité centrale de l’État d’origine considère que l’enfant est adoptable,
+<sup>(1)</sup>
+
+Si l’Autorité centrale de l’État d’origine considère que l’enfant est adoptable:
 
 - a) elle établit un rapport contenant des renseignements sur l’identité de l’enfant, son adoptabilité, son milieu social, son évolution personnelle et familiale, son passé médical et celui de sa famille, ainsi que sur ses besoins particuliers;
 - b) elle tient dûment compte des conditions d’éducation de l’enfant, ainsi que de son origine ethnique, religieuse et culturelle;
@@ -160,7 +162,7 @@ Les personnes résidant habituellement dans un État contractant, qui désirent 
 
 ###### Art. 17
 
-Toute décision de confier un enfant à des futurs parents adoptifs ne peut être prise dans l’État d’origine que
+Toute décision de confier un enfant à des futurs parents adoptifs ne peut être prise dans l’État d’origine que:
 
 - a) si l’Autorité centrale de cet État s’est assurée de l’accord des futurs parents adoptifs;
 - b) si l’Autorité centrale de l’État d’accueil a approuvé cette décision, lorsque la loi de cet État ou l’Autorité centrale de l’État d’origine le requiert;
@@ -230,7 +232,9 @@ Tout État contractant peut déclarer au dépositaire de la Convention qu’il n
 
 ###### Art. 26
 
-<sup>(1)</sup> La reconnaissance de l’adoption comporte celle
+<sup>(1)</sup>
+
+La reconnaissance de l’adoption comporte celle:
 
 - a) du lien de filiation entre l’enfant et ses parents adoptifs;
 - b) de la responsabilité parentale des parents adoptifs à l’égard de l’enfant;
@@ -384,29 +388,15 @@ Fait à La Haye, le 29 mai 1993, en français et en anglais, les deux textes fai
 
 Liste des autorités centrales et autorités compétentes chargées de satisfaire aux obligations qui lui sont imposées par la Convention sur la protection des enfants et la coopération en matière d’adoption internationale selon art. 6 et 23
 
-**Suisse**
-
-Autorité centrale fédérale:
-
-Office fédéral de la justice
-
-Unité Droit international privé
-
-Bundesrain 20
-
-3003 Berne
-
 Suisse
 
-Téléphone +41 (58) 463 8864
+A. Autorité centrale fédérale:
 
-Téléfax +41 (58) 462 7864
+Office fédéral de la justice<br>Autorité centrale en matière d’adoptions internationales<br>Bundesrain 20<br>3003 Berne<br>Suisse<br>Téléphone: +41 (58) 463 88 64<br>Téléfax: +41 (58) 462 78 64<br>E-mail: Adoption@bj.admin.ch
 
-e-mail: kindesschutz@bj.admin.ch
+B. Autorités centrales cantonales[^3]
 
-Autorités centrales cantonales[^3]
-
-Champ d’application le 17 mai 2023
+Champ d’application le 7 mai 2025
 
 | États parties | Ratification<br>Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -414,8 +404,16 @@ Champ d’application le 17 mai 2023
 | Albanie | 12 septembre | 2000 | 1<sup>er</sup> janvier | 2001 |
 | Allemagne* | 22 novembre | 2001 | 1<sup>er</sup> mars | 2002 |
 | Andorre* | 3 janvier | 1997 A | 1<sup>er</sup> mai | 1997 |
-| Arménie * | 1<sup>er</sup> mars | 2007 A | 1<sup>er</sup> juin | 2007 |
+| Angola | 14 mars | 2024 A | 1<sup>er</sup> juillet | 2024 |
+| Arménie* | 1<sup>er</sup> mars | 2007 A | 1<sup>er</sup> juin | 2007 |
 | Australie* | 25 août | 1998 | 1<sup>er</sup> décembre | 1998 |
+| Territoire antarctique australien | 25 août | 1998 | 1<sup>er</sup> décembre | 1998 |
+| Territoire de l’Île de Heard <br> et des Îles Mc Donald | 25 août | 1998 | 1<sup>er</sup> décembre | 1998 |
+| Territoire des Îles de la mer <br> de Corail | 25 août | 1998 | 1<sup>er</sup> décembre | 1998 |
+| Île Christmas | 25 août | 1998 | 1<sup>er</sup> décembre | 1998 |
+| Île Norfolk | 25 août | 1998 | 1<sup>er</sup> décembre | 1998 |
+| Îles Ashmore et Cartier | 25 août | 1998 | 1<sup>er</sup> décembre | 1998 |
+| Îles Cocos | 25 août | 1998 | 1<sup>er</sup> décembre | 1998 |
 | Autriche* | 19 mai | 1999 | 1<sup>er</sup> septembre | 1999 |
 | Azerbaïdjan* | 22 juin | 2004 A | 1<sup>er</sup> octobre | 2004 |
 | Bélarus* | 17 juillet | 2003 | 1<sup>er</sup> novembre | 2003 |
@@ -428,8 +426,21 @@ Champ d’application le 17 mai 2023
 | Bulgarie* | 15 mai | 2002 | 1<sup>er</sup> septembre | 2002 |
 | Burkina Faso* | 11 janvier | 1996 | 1<sup>er</sup> mai | 1996 |
 | Burundi | 15 octobre | 1998 A | 1<sup>er</sup> février | 1999 |
-| Cambodge <sup>a</sup> | 6 avril | 2007 A | 1<sup>er</sup> août | 2007 |
+| Cambodge | 6 avril | 2007 A | 1<sup>er</sup> août | 2007 |
 | Canada* | 19 décembre | 1996 | 1<sup>er</sup> avril | 1997 |
+| Alberta | 23 juillet | 1997 | 1<sup>er</sup> novembre | 1997 |
+| Colombie britannique | 19 décembre | 1996 | 1<sup>er</sup> avril | 1997 |
+| Île-du-Prince-Edouard | 19 décembre | 1996 | 1<sup>er</sup> avril | 1997 |
+| Manitoba | 19 décembre | 1996 | 1<sup>er</sup> avril | 1997 |
+| Nouveau-Brunswick | 19 décembre | 1996 | 1<sup>er</sup> avril | 1997 |
+| Nouvelle-Ecosse | 21 juin | 1999 | 1<sup>er</sup> octobre | 1999 |
+| Nunavut | 15 mai | 2001 | 1<sup>er</sup> septembre | 2001 |
+| Ontario | 6 août | 1999 | 1<sup>er</sup> décembre | 1999 |
+| Québec | 28 octobre | 2005 | 1<sup>er</sup> février | 2006 |
+| Saskatchewan | 19 décembre | 1996 | 1<sup>er</sup> avril | 1997 |
+| Terre-Neuve-et-Labrador | 15 août | 2003 | 1<sup>er</sup> décembre | 2003 |
+| Territoires du Nord-Ouest | 22 décembre | 1999 | 1<sup>er</sup> avril | 2000 |
+| Yukon | 24 avril | 1998 | 1<sup>er</sup> août | 1998 |
 | Cap-Vert | 4 septembre | 2009 A | 1<sup>er</sup> janvier | 2010 |
 | Chili | 13 juillet | 1999 | 1<sup>er</sup> novembre | 1999 |
 | Chine* | 16 septembre | 2005 | 1<sup>er</sup> janvier | 2006 |
@@ -437,14 +448,14 @@ Champ d’application le 17 mai 2023
 | Macao | 1<sup>er</sup> janvier | 2006 | 1<sup>er</sup> janvier | 2006 |
 | Chypre | 20 février | 1995 | 1<sup>er</sup> juin | 1995 |
 | Colombie* | 13 juillet | 1998 | 1<sup>er</sup> novembre | 1998 |
-| Congo (Kinshasa) | 11 décembre | 2019 A | 1<sup>er</sup> avril | 2020 |
+| Congo (Brazzaville) | 11 décembre | 2019 A | 1<sup>er</sup> avril | 2020 |
 | Costa Rica | 30 octobre | 1995 | 1<sup>er</sup> février | 1996 |
 | Côte d’Ivoire | 11 juin | 2015 A | 1<sup>er</sup> octobre | 2015 |
 | Croatie* | 5 décembre | 2013 A | 1<sup>er</sup> avril | 2014 |
 | Cuba | 20 février | 2007 A | 1<sup>er</sup> juin | 2007 |
-| Danemark* | 2 juillet | 1997 | 1<sup>er</sup> novembre | 1997 |
-| [tab] Groenland | 4 septembre | 2009 | 1<sup>er</sup> janvier | 2010 |
-| [tab] Îles Féroé | 15 décembre | 2006 | 1<sup>er</sup> avril | 2007 |
+| Danemark | 2 juillet | 1997 | 1<sup>er</sup> novembre | 1997 |
+| Groenland | 28 janvier | 2010 | 1<sup>er</sup> mai | 2010 |
+| Îles Féroé | 18 décembre | 2006 | 1<sup>er</sup> avril | 2007 |
 | El Salvador* | 17 novembre | 1998 | 1<sup>er</sup> mars | 1999 |
 | Équateur | 7 septembre | 1995 | 1<sup>er</sup> janvier | 1996 |
 | Espagne* | 11 juillet | 1995 | 1<sup>er</sup> novembre | 1995 |
@@ -455,10 +466,10 @@ Champ d’application le 17 mai 2023
 | Finlande | 27 mars | 1997 | 1<sup>er</sup> juillet | 1997 |
 | France* | 30 juin | 1998 | 1<sup>er</sup> octobre | 1998 |
 | Géorgie | 9 avril | 1999 A | 1<sup>er</sup> août | 1999 |
-| Ghana <sup>b</sup> | 16 septembre | 2016 A | 1<sup>er</sup> janvier | 2017 |
+| Ghana | 16 septembre | 2016 A | 1<sup>er</sup> janvier | 2017 |
 | Grèce* | 2 septembre | 2009 | 1<sup>er</sup> janvier | 2010 |
-| Guatemala <sup>c</sup> | 26 novembre | 2002 A | 1<sup>er</sup> mars | 2003 |
-| Guinée <sup>d</sup> | 21 octobre | 2003 A | 1<sup>er</sup> février | 2004 |
+| Guatemala | 26 novembre | 2002 A | 1<sup>er</sup> mars | 2003 |
+| Guinée | 21 octobre | 2003 A | 1<sup>er</sup> février | 2004 |
 | Guyana | 5 février | 2019 A | 1<sup>er</sup> juin | 2019 |
 | Haïti | 16 décembre | 2013 | 1<sup>er</sup> avril | 2014 |
 | Honduras | 6 mars | 2019 | 1<sup>er</sup> juillet | 2019 |
@@ -470,8 +481,8 @@ Champ d’application le 17 mai 2023
 | Italie* | 18 janvier | 2000 | 1<sup>er</sup> mai | 2000 |
 | Kazakhstan | 9 juillet | 2010 A | 1<sup>er</sup> novembre | 2010 |
 | Kenya | 12 février | 2007 A | 1<sup>er</sup> juin | 2007 |
-| Kirghizistan | 12 août | 2016 A | 1<sup>er</sup> novembre | 2016 |
-| Lesotho <sup>e</sup> | 24 août | 2012 A | 1<sup>er</sup> décembre | 2012 |
+| Kirghizistan | 25 juillet | 2016 A | 1<sup>er</sup> novembre | 2016 |
+| Lesotho | 24 août | 2012 A | 1<sup>er</sup> décembre | 2012 |
 | Lettonie* | 9 août | 2002 | 1<sup>er</sup> décembre | 2002 |
 | Liechtenstein* | 26 janvier | 2009 A | 1<sup>er</sup> mai | 2009 |
 | Lituanie | 29 avril | 1998 A | 1<sup>er</sup> août | 1998 |
@@ -487,13 +498,13 @@ Champ d’application le 17 mai 2023
 | Mongolie | 25 avril | 2000 A | 1<sup>er</sup> août | 2000 |
 | Monténégro* | 9 mars | 2012 A | 1<sup>er</sup> juillet | 2012 |
 | Namibie* | 21 septembre | 2015 A | 1<sup>er</sup> janvier | 2016 |
-| Niger <sup>f</sup> | 24 mai | 2021 A | 1<sup>er</sup> septembre | 2021 |
+| Niger | 24 mai | 2021 A | 1<sup>er</sup> septembre | 2021 |
 | Norvège* | 25 septembre | 1997 | 1<sup>er</sup> janvier | 1998 |
 | Nouvelle-Zélande | 18 septembre | 1998 A | 1<sup>er</sup> janvier | 1999 |
 | Panama* | 29 septembre | 1999 | 1<sup>er</sup> janvier | 2000 |
 | Paraguay | 13 mai | 1998 A | 1<sup>er</sup> septembre | 1998 |
 | Pays-Bas | 26 juin | 1998 | 1<sup>er</sup> octobre | 1998 |
-| Partie caraïbe (Bonaire, <br> Sint Eustatius et Saba) | 18 octobre | 2010 | 1<sup>er</sup> février | 2011 |
+| Partie caraïbe (Bonaire, Sint <br> Eustatius et Saba) | 18 octobre | 2010 | 1<sup>er</sup> février | 2011 |
 | Pérou | 14 septembre | 1995 | 1<sup>er</sup> janvier | 1996 |
 | Philippines | 2 juillet | 1996 | 1<sup>er</sup> novembre | 1996 |
 | Pologne* | 12 juin | 1995 | 1<sup>er</sup> octobre | 1995 |
@@ -502,8 +513,8 @@ Champ d’application le 17 mai 2023
 | République tchèque | 11 février | 2000 | 1<sup>er</sup> juin | 2000 |
 | Roumanie | 28 décembre | 1994 | 1<sup>er</sup> mai | 1995 |
 | Royaume-Uni* | 27 février | 2003 | 1<sup>er</sup> juin | 2003 |
-| [tab] Île de Man | 1<sup>er</sup> juillet | 2003 | 1<sup>er</sup> novembre | 2003 |
-| Rwanda <sup>g</sup> | 28 mars | 2012 A | 1<sup>er</sup> juillet | 2012 |
+| Île de Man | 1<sup>er</sup> juillet | 2003 | 1<sup>er</sup> novembre | 2003 |
+| Rwanda | 28 mars | 2012 A | 1<sup>er</sup> juillet | 2012 |
 | Saint-Kitts-et-Nevis | 26 octobre | 2020 A | 1<sup>er</sup> février | 2021 |
 | Saint-Marin | 6 octobre | 2004 A | 1<sup>er</sup> février | 2005 |
 | Sénégal | 24 août | 2011 A | 1<sup>er</sup> décembre | 2011 |
@@ -521,11 +532,11 @@ Champ d’application le 17 mai 2023
 | Venezuela* | 10 janvier | 1997 | 1<sup>er</sup> mai | 1997 |
 | Vietnam | 1<sup>er</sup> novembre | 2011 | 1<sup>er</sup> février | 2012 |
 | Zambie | 11 juin | 2015 A | 1<sup>er</sup> octobre | 2015 |
-| * Réserves et déclarations.Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au RO. Les textes en anglais peuvent être consultés à l’adresse du site Internet du Gouvernement des Pays-Bas: www.overheid.nl > English > Treaty Database, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> L’adhésion du Cambodge n’a pas été accéptée par l’Allemagne, les Pay-Bas et<br>le Royaume-Uni.<sup>b</sup> L’adhésion du Ghana n’a pas été accéptée par Chypre et l’Espagne.<sup>c</sup> L’adhésion du Guatemala n’a pas été acceptée par l’Allemagne, le Canada, l’Espagne, les Pays-Bas et le Royaume-Uni.<sup>d</sup> L’adhésion de la Guinée n’a pas été acceptée par l’Allemagne.<sup>e</sup> L’adhésion du Lesotho n’a pas été accéptée par l’Allemagne.<sup>f</sup> L’adhésion du Niger n’est pas acceptée par l’Allemagne, la Grèce et les Pays-Bas.<sup>g</sup> L’adhésion du Rwanda n’a pas été accéptée par l’Allemagne. |  |  |  |  |
+| * Réserves et déclarations.Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au RO.<br>Les textes en anglais pourront être consultés à l’adresse du site internet du dépositaire, du Ministère des Affaires Étrangères du Royaume des Pays-Bas: https://treatydatabase.overheid.nl/en/Treaty/Details/005234.html ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.Les objections à l’adhésion d’un autre État au sens de l’art. 44, par. 3, de la Convention ne sont pas publiées au RO. Elles peuvent être consultées sur le site Internet du dépositaire: https://treatydatabase.overheid.nl/en/Treaty/Details/005234_db.html .[tab] |  |  |  |  |
 
 Déclarations
 
-**Suisse**
+Suisse
 
 Art. 22
 
@@ -533,7 +544,7 @@ La Suisse déclare que les adoptions d’enfants dont la résidence habituelle e
 
 Art. 25
 
-La Suisse déclare qu’elle ne sera pas tenue de reconnaître en vertu de la Convention les adoptions faites conformément à un accord conclu en application de l’art. 39 par. 2, de celle -ci.
+La Suisse déclare qu’elle ne sera pas tenue de reconnaître en vertu de la Convention les adoptions faites conformément à un accord conclu en application de l’art. 39 par. 2, de celle-ci.
 
 [^1]: RO 2003 414
 [^2]: RS 0.107
