@@ -4,8 +4,8 @@ sr: "0.211.221.311"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/99"
 title: "Übereinkommen vom 29. Mai 1993 über den Schutz von Kindern und die Zusammenarbeit auf dem Gebiet der Internationalen Adoption (mit Verzeichnis)"
 lang: "de"
-version: "2023-05-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/99/20230517/de/xml/fedlex-data-admin-ch-eli-cc-2003-99-20230517-de-xml-2.xml"
+version: "2025-05-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/99/20250507/de/xml/fedlex-data-admin-ch-eli-cc-2003-99-20250507-de-xml.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Ratifikationsurkunde von der Schweiz hinterlegt am 24. September 2002
 
 In Kraft getreten für die Schweiz am 1. Januar 2003
 
-(Stand am 17. Mai 2023)
+(Stand am 7. Mai 2025)
 
 Die Unterzeichnerstaaten dieses Übereinkommens,
 
@@ -45,7 +45,7 @@ haben die folgenden Bestimmungen vereinbart:
 
 ###### Art. 1
 
-Ziel dieses Übereinkommens ist es,
+Ziel dieses Übereinkommens ist es:
 
 - a) Schutzvorschriften einzuführen, damit internationale Adoptionen zum Wohl des Kindes und unter Wahrung seiner völkerrechtlich anerkannten Grundrechte stattfinden;
 - b) ein System der Zusammenarbeit unter den Vertragsstaaten einzurichten, um die Einhaltung dieser Schutzvorschriften sicherzustellen und dadurch die Entführung und den Verkauf von Kindern sowie den Handel mit Kindern zu verhindern;
@@ -65,7 +65,7 @@ Das Übereinkommen ist nicht mehr anzuwenden, wenn die in Artikel 17 Buchstabe c
 
 ###### Art. 4
 
-Eine Adoption nach dem Übereinkommen kann nur durchgeführt werden, wenn die zuständigen Behörden des Heimatstaats
+Eine Adoption nach dem Übereinkommen kann nur durchgeführt werden, wenn die zuständigen Behörden des Heimatstaats:
 
 - a) festgestellt haben, dass das Kind adoptiert werden kann;
 - b) nach gebührender Prüfung der Unterbringungsmöglichkeiten für das Kind im Heimatstaat entschieden haben, dass eine internationale Adoption dem Wohl des Kindes dient;
@@ -82,7 +82,7 @@ Eine Adoption nach dem Übereinkommen kann nur durchgeführt werden, wenn die zu
 
 ###### Art. 5
 
-Eine Adoption nach dem Übereinkommen kann nur durchgeführt werden, wenn die zuständigen Behörden des Aufnahmestaats
+Eine Adoption nach dem Übereinkommen kann nur durchgeführt werden, wenn die zuständigen Behörden des Aufnahmestaats:
 
 - a) entschieden haben, dass die künftigen Adoptiveltern für eine Adoption in Betracht kommen und dazu geeignet sind;
 - b) sich vergewissert haben, dass die künftigen Adoptiveltern soweit erforderlich beraten worden sind, und
@@ -100,7 +100,9 @@ Eine Adoption nach dem Übereinkommen kann nur durchgeführt werden, wenn die zu
 
 <sup>(1)</sup> Die Zentralen Behörden arbeiten zusammen und fördern die Zusammenarbeit der zuständigen Behörden ihrer Staaten, um Kinder zu schützen und die anderen Ziele des Übereinkommens zu verwirklichen.
 
-<sup>(2)</sup> Sie treffen unmittelbar alle geeigneten Massnahmen, um
+<sup>(2)</sup>
+
+Sie treffen unmittelbar alle geeigneten Massnahmen, um:
 
 - a) Auskünfte über das Recht ihrer Staaten auf dem Gebiet der Adoption zu erteilen und andere allgemeine Informationen, wie beispielsweise statistische Daten und Musterformulare, zu übermitteln;
 - b) einander über die Wirkungsweise des Übereinkommens zu unterrichten und Hindernisse, die seiner Anwendung entgegenstehen, so weit wie möglich auszuräumen.
@@ -111,7 +113,7 @@ Die Zentralen Behörden treffen unmittelbar oder mit Hilfe staatlicher Stellen a
 
 ###### Art. 9
 
-Die Zentralen Behörden treffen unmittelbar oder mit Hilfe staatlicher Stellen oder anderer in ihrem Staat ordnungsgemäss zugelassener Organisationen alle geeigneten Massnahmen, um insbesondere
+Die Zentralen Behörden treffen unmittelbar oder mit Hilfe staatlicher Stellen oder anderer in ihrem Staat ordnungsgemäss zugelassener Organisationen alle geeigneten Massnahmen, um insbesondere:
 
 - a) Auskünfte über die Lage des Kindes und der künftigen Adoptiveltern einzuholen, aufzubewahren und auszutauschen, soweit dies für das Zustandekommen der Adoption erforderlich ist;
 - b) das Adoptionsverfahren zu erleichtern, zu überwachen und zu beschleunigen;
@@ -125,7 +127,7 @@ Die Zulassung erhalten und behalten nur Organisationen, die darlegen, dass sie f
 
 ###### Art. 11
 
-Eine zugelassene Organisation muss
+Eine zugelassene Organisation muss:
 
 - a) unter Einhaltung der von den zuständigen Behörden des Zulassungsstaats festgelegten Voraussetzungen und Beschränkungen ausschliesslich gemeinnützige Zwecke verfolgen;
 - b) von Personen geleitet und verwaltet werden, die nach ihren ethischen Grundsätzen und durch Ausbildung oder Erfahrung für die Arbeit auf dem Gebiet der internationalen Adoption qualifiziert sind, und
@@ -153,7 +155,9 @@ Personen mit gewöhnlichem Aufenthalt in einem Vertragsstaat, die ein Kind mit g
 
 ###### Art. 16
 
-<sup>(1)</sup> Hat sich die Zentrale Behörde des Heimatstaats davon überzeugt, dass das Kind adoptiert werden kann, so
+<sup>(1)</sup>
+
+Hat sich die Zentrale Behörde des Heimatstaats davon überzeugt, dass das Kind adoptiert werden kann, so:
 
 - a) verfasst sie einen Bericht, der Angaben zur Person des Kindes und darüber, dass es adoptiert werden kann, über sein soziales Umfeld, seine persönliche und familiäre Entwicklung, seine Krankheitsgeschichte einschliesslich derjenigen seiner Familie sowie besondere Bedürfnisse des Kindes enthält;
 - b) trägt sie der Erziehung des Kindes sowie seiner ethnischen, religiösen und kulturellen Herkunft gebührend Rechnung;
@@ -164,7 +168,7 @@ Personen mit gewöhnlichem Aufenthalt in einem Vertragsstaat, die ein Kind mit g
 
 ###### Art. 17
 
-Eine Entscheidung, ein Kind künftigen Adoptiveltern anzuvertrauen, kann im Heimatstaat nur getroffen werden, wenn
+Eine Entscheidung, ein Kind künftigen Adoptiveltern anzuvertrauen, kann im Heimatstaat nur getroffen werden, wenn:
 
 - a) die Zentrale Behörde dieses Staates sich vergewissert hat, dass die künftigen Adoptiveltern einverstanden sind;
 - b) die Zentrale Behörde des Aufnahmestaats diese Entscheidung gebilligt hat, sofern das Recht dieses Staates oder die Zentrale Behörde des Heimatstaats dies verlangt;
@@ -189,7 +193,9 @@ Die Zentralen Behörden halten einander über das Adoptionsverfahren und die zu 
 
 ###### Art. 21
 
-<sup>(1)</sup> Soll die Adoption erst durchgeführt werden, nachdem das Kind in den Aufnahmestaat gebracht worden ist, und dient es nach Auffassung der Zentralen Behörde dieses Staates nicht mehr dem Wohl des Kindes, wenn es in der Aufnahmefamilie bleibt, so trifft diese Zentrale Behörde die zum Schutz des Kindes erforderlichen Massnahmen, indem sie insbesondere
+<sup>(1)</sup>
+
+Soll die Adoption erst durchgeführt werden, nachdem das Kind in den Aufnahmestaat gebracht worden ist, und dient es nach Auffassung der Zentralen Behörde dieses Staates nicht mehr dem Wohl des Kindes, wenn es in der Aufnahmefamilie bleibt, so trifft diese Zentrale Behörde die zum Schutz des Kindes erforderlichen Massnahmen, indem sie insbesondere:
 
 - a) veranlasst, dass das Kind aus der Aufnahmefamilie entfernt und vorläufig betreut wird;
 - b) in Absprache mit der Zentralen Behörde des Heimatstaats unverzüglich die Unterbringung des Kindes in einer neuen Familie mit dem Ziel der Adoption veranlasst oder, falls dies nicht angebracht ist, für eine andere dauerhafte Betreuung sorgt; eine Adoption kann erst durchgeführt werden, wenn die Zentrale Behörde des Heimatstaats gebührend über die neuen Adoptiveltern unterrichtet worden ist;
@@ -201,7 +207,9 @@ Die Zentralen Behörden halten einander über das Adoptionsverfahren und die zu 
 
 <sup>(1)</sup> Die Aufgaben einer Zentralen Behörde nach diesem Kapitel können von staatlichen Stellen oder nach Kapitel III zugelassenen Organisationen wahrgenommen werden, soweit das Recht des Staates der Zentralen Behörde dies zulässt.
 
-<sup>(2)</sup> Ein Vertragsstaat kann gegenüber dem Depositar des Übereinkommens erklären, dass die Aufgaben der Zentralen Behörde nach den Artikeln 15 bis 21 in diesem Staat in dem nach seinem Recht zulässigen Umfang und unter Aufsicht seiner zuständigen Behörden auch von Organisationen oder Personen wahrgenommen werden können, welche
+<sup>(2)</sup>
+
+Ein Vertragsstaat kann gegenüber dem Depositar des Übereinkommens erklären, dass die Aufgaben der Zentralen Behörde nach den Artikeln 15 bis 21 in diesem Staat in dem nach seinem Recht zulässigen Umfang und unter Aufsicht seiner zuständigen Behörden auch von Organisationen oder Personen wahrgenommen werden können, welche:
 
 - a) die von diesem Staat verlangten Voraussetzungen der Integrität, fachlichen Kompetenz, Erfahrung und Verantwortlichkeit erfüllen und
 - b) nach ihren ethischen Grundsätzen und durch Ausbildung oder Erfahrung für die Arbeit auf dem Gebiet der internationalen Adoption qualifiziert sind.
@@ -230,7 +238,9 @@ Jeder Vertragsstaat kann gegenüber dem Depositar des Übereinkommens erklären,
 
 ###### Art. 26
 
-<sup>(1)</sup> Die Anerkennung einer Adoption umfasst die Anerkennung
+<sup>(1)</sup>
+
+Die Anerkennung einer Adoption umfasst die Anerkennung:
 
 - a) des Eltern-Kind-Verhältnisses zwischen dem Kind und seinen Adoptiveltern;
 - b) der elterlichen Verantwortlichkeit der Adoptiveltern für das Kind;
@@ -291,7 +301,7 @@ Die zuständigen Behörden der Vertragsstaaten handeln in Adoptionsverfahren mit
 
 ###### Art. 36
 
-Bestehen in einem Staat auf dem Gebiet der Adoption zwei oder mehr Rechtssysteme, die in verschiedenen Gebietseinheiten gelten, so ist
+Bestehen in einem Staat auf dem Gebiet der Adoption zwei oder mehr Rechtssysteme, die in verschiedenen Gebietseinheiten gelten, so ist:
 
 - a) eine Verweisung auf den gewöhnlichen Aufenthalt in diesem Staat als Verweisung auf den gewöhnlichen Aufenthalt in einer Gebietseinheit dieses Staates zu verstehen;
 - b) eine Verweisung auf das Recht dieses Staates als Verweisung auf das in der betreffenden Gebietseinheit geltende Recht zu verstehen;
@@ -352,7 +362,9 @@ Der Generalsekretär der Haager Konferenz für Internationales Privatrecht beruf
 
 <sup>(1)</sup> Das Übereinkommen tritt am ersten Tag des Monats in Kraft, der auf einen Zeitabschnitt von drei Monaten nach der in Artikel 43 vorgesehenen Hinterlegung der dritten Ratifikations‑, Annahme- oder Genehmigungsurkunde folgt.
 
-<sup>(2)</sup> Danach tritt das Übereinkommen in Kraft
+<sup>(2)</sup>
+
+Danach tritt das Übereinkommen in Kraft:
 
 - a) für jeden Staat, der es später ratifiziert, annimmt oder genehmigt oder der ihm beitritt, am ersten Tag des Monats, der auf einen Zeitabschnitt von drei Monaten nach Hinterlegung seiner Ratifikations‑, Annahme‑, Genehmigungs- oder Beitrittsurkunde folgt;
 - b) für jede Gebietseinheit, auf die es nach Artikel 45 erstreckt worden ist, am ersten Tag des Monats, der auf einen Zeitabschnitt von drei Monaten nach der in jenem Artikel vorgesehenen Notifikation folgt.
@@ -365,7 +377,7 @@ Der Generalsekretär der Haager Konferenz für Internationales Privatrecht beruf
 
 ###### Art. 48
 
-Der Depositar notifiziert den Mitgliedstaaten der Haager Konferenz für Internationales Privatrecht, den anderen Staaten, die an der siebzehnten Tagung teilgenommen haben, sowie den Staaten, die nach Artikel 44 beigetreten sind,
+Der Depositar notifiziert den Mitgliedstaaten der Haager Konferenz für Internationales Privatrecht, den anderen Staaten, die an der siebzehnten Tagung teilgenommen haben, sowie den Staaten, die nach Artikel 44 beigetreten sind:
 
 - a) jede Unterzeichnung, Ratifikation, Annahme und Genehmigung nach Artikel 43;
 - b) jeden Beitritt und jeden Einspruch gegen einen Beitritt nach Artikel 44;
@@ -380,27 +392,33 @@ Geschehen in Den Haag am 29. Mai 1993, in französischer und englischer Sprache,
 
 (Es folgen die Unterschriften)
 
-Verzeichnis der zentralen und der zuständigen Behörden, welche die ihnen gemäss Artikel 6 und 23 des Übereinkommens über den Schutz von Kindern und die Zusammenarbeit auf dem Gebiet der
-
-Internationalen Adoption übertragenen Aufgaben wahrnehmen
+Verzeichnis der zentralen und der zuständigen Behörden, welche die ihnen gemäss Artikel 6 und 23 des Übereinkommens über den Schutz von Kindern und die Zusammenarbeit auf dem Gebiet der Internationalen Adoption übertragenen Aufgaben wahrnehmen
 
 Schweiz
 
-Zentrale eidgenössische Behörde
+A. Zentrale eidgenössische Behörde:
 
-Bundesamt für Justiz <br>Fachbereich Internationales Privatrecht <br>Bundesrain 20 <br>3003 Bern <br>Schweiz<br>Telefon +41 (58) 463 8864 <br>Telefax +41 (58) 462 7864 <br>E-Mail: kindesschutz@bj.admin.ch
+Bundesamt für Justiz<br>Zentralbehörde zur Behandlung internationaler Adoptionen<br>Bundesrain 20<br>3003 Bern<br>Schweiz <br>Telefon: +41 (58) 463 88 64<br>Telefax: +41 (58) 462 78 64<br>E-Mail: Adoption@bj.admin.ch
 
-Zuständige kantonale Behörden[^4]
+B. Zuständige kantonale Behörden[^4]
 
-Geltungsbereich am 17. Mai 2023
+Geltungsbereich am 7. Mai 2025
 
-| Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten |  |
+| Vertragsstaaten | Ratifikation<br>Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Albanien | 12. September | 2000 | 1. Januar | 2001 |
 | Andorra* | 3. Januar | 1997 B | 1. Mai | 1997 |
+| Angola | 14. März | 2024 B | 1. Juli | 2024 |
 | Armenien* | 1. März | 2007 B | 1. Juni | 2007 |
 | Aserbaidschan* | 22. Juni | 2004 B | 1. Oktober | 2004 |
 | Australien* | 25. August | 1998 | 1. Dezember | 1998 |
+| Ashmore- und Cartier-Inseln | 25. August | 1998 | 1. Dezember | 1998 |
+| Australisches <br> Antarktis-Territorium | 25. August | 1998 | 1. Dezember | 1998 |
+| Kokos-Inseln | 25. August | 1998 | 1. Dezember | 1998 |
+| Korallensee-Territorium | 25. August | 1998 | 1. Dezember | 1998 |
+| Norfolk-Insel | 25. August | 1998 | 1. Dezember | 1998 |
+| Territorium der Insel Heard <br> und der McDonald-Inseln | 25. August | 1998 | 1. Dezember | 1998 |
+| Weihnachts-Insel | 25. August | 1998 | 1. Dezember | 1998 |
 | Belarus* | 17. Juli | 2003 | 1. November | 2003 |
 | Belgien* | 26. Mai | 2005 | 1. September | 2005 |
 | Belize | 20. Dezember | 2005 B | 1. April | 2006 |
@@ -417,11 +435,11 @@ Geltungsbereich am 17. Mai 2023
 | Macau | 1. Januar | 2006 | 1. Januar | 2006 |
 | Costa Rica | 30. Oktober | 1995 | 1. Februar | 1996 |
 | Côte d’Ivoire | 11. Juni | 2015 B | 1. Oktober | 2015 |
-| Dänemark* | 2. Juli | 1997 | 1. November | 1997 |
-| Färöer | 15. Dezember | 2006 | 1. April | 2007 |
-| Grönland | 4. September | 2009 | 1. Januar | 2010 |
 | Deutschland* | 22. November | 2001 | 1. März | 2002 |
 | Dominikanische Republik | 22. November | 2006 B | 1. März | 2007 |
+| Dänemark | 2. Juli | 1997 | 1. November | 1997 |
+| Färöer | 18. Dezember | 2006 | 1. April | 2007 |
+| Grönland | 28. Januar | 2010 | 1. Mai | 2010 |
 | Ecuador | 7. September | 1995 | 1. Januar | 1996 |
 | El Salvador* | 17. November | 1998 | 1. März | 1999 |
 | Estland | 22. Februar | 2002 B | 1. Juni | 2002 |
@@ -430,10 +448,10 @@ Geltungsbereich am 17. Mai 2023
 | Finnland | 27. März | 1997 | 1. Juli | 1997 |
 | Frankreich* | 30. Juni | 1998 | 1. Oktober | 1998 |
 | Georgien | 9. April | 1999 B | 1. August | 1999 |
-| Ghana <sup>a</sup> | 16. September | 2016 B | 1. Januar | 2017 |
+| Ghana | 16. September | 2016 B | 1. Januar | 2017 |
 | Griechenland* | 2. September | 2009 | 1. Januar | 2010 |
-| Guatemala <sup>b</sup> | 26. November | 2002 B | 1. März | 2003 |
-| Guinea <sup>c</sup> | 21. Oktober | 2003 B | 1. Februar | 2004 |
+| Guatemala | 26. November | 2002 B | 1. März | 2003 |
+| Guinea | 21. Oktober | 2003 B | 1. Februar | 2004 |
 | Guyana | 5. Februar | 2019 B | 1. Juni | 2019 |
 | Haiti | 16. Dezember | 2013 | 1. April | 2014 |
 | Honduras | 6. März | 2019 | 1. Juli | 2019 |
@@ -442,17 +460,30 @@ Geltungsbereich am 17. Mai 2023
 | Island | 17. Januar | 2000 B | 1. Mai | 2000 |
 | Israel | 3. Februar | 1999 | 1. Juni | 1999 |
 | Italien* | 18. Januar | 2000 | 1. Mai | 2000 |
-| Kambodscha <sup>d</sup> | 6. April | 2007 B | 1. August | 2007 |
+| Kambodscha | 6. April | 2007 B | 1. August | 2007 |
 | Kanada* | 19. Dezember | 1996 | 1. April | 1997 |
+| Alberta | 23. Juli | 1997 | 1. November | 1997 |
+| Britisch Kolumbien | 19. Dezember | 1996 | 1. April | 1997 |
+| Manitoba | 19. Dezember | 1996 | 1. April | 1997 |
+| Neubraunschweig | 19. Dezember | 1996 | 1. April | 1997 |
+| Neufundland und Labrador | 15. August | 2003 | 1. Dezember | 2003 |
+| Neuschottland | 21. Juni | 1999 | 1. Oktober | 1999 |
+| Nordwestterritorien | 22. Dezember | 1999 | 1. April | 2000 |
+| Nunavut | 15. Mai | 2001 | 1. September | 2001 |
+| Ontario | 6. August | 1999 | 1. Dezember | 1999 |
+| Prinz Eduard Insel | 19. Dezember | 1996 | 1. April | 1997 |
+| Quebec | 28. Oktober | 2005 | 1. Februar | 2006 |
+| Saskatchewan | 19. Dezember | 1996 | 1. April | 1997 |
+| Yukon | 24. April | 1998 | 1. August | 1998 |
 | Kap Verde | 4. September | 2009 B | 1. Januar | 2010 |
 | Kasachstan | 9. Juli | 2010 B | 1. November | 2010 |
 | Kenia | 12. Februar | 2007 B | 1. Juni | 2007 |
-| Kirgisistan | 12. August | 2016 B | 1. November | 2016 |
+| Kirgisistan | 25. Juli | 2016 B | 1. November | 2016 |
 | Kolumbien* | 13. Juli | 1998 | 1. November | 1998 |
-| Kongo (Kinshasa) | 11. Dezember | 2019 B | 1. April | 2020 |
-| Kroatien<sup>*</sup> | 5. Dezember | 2013 B | 1. April | 2014 |
+| Kongo (Brazzaville) | 11. Dezember | 2019 B | 1. April | 2020 |
+| Kroatien* | 5. Dezember | 2013 B | 1. April | 2014 |
 | Kuba | 20. Februar | 2007 B | 1. Juni | 2007 |
-| Lesotho <sup>e</sup> | 24. August | 2012 B | 1. Dezember | 2012 |
+| Lesotho | 24. August | 2012 B | 1. Dezember | 2012 |
 | Lettland* | 9. August | 2002 | 1. Dezember | 2002 |
 | Liechtenstein* | 26. Januar | 2009 B | 1. Mai | 2009 |
 | Litauen | 29. April | 1998 B | 1. August | 1998 |
@@ -465,12 +496,12 @@ Geltungsbereich am 17. Mai 2023
 | Moldau | 10. April | 1998 B | 1. August | 1998 |
 | Monaco | 29. Juni | 1999 B | 1. Oktober | 1999 |
 | Mongolei | 25. April | 2000 B | 1. August | 2000 |
-| Montenegro<sup>*</sup> | 9. März | 2012 B | 1. Juli | 2012 |
+| Montenegro* | 9. März | 2012 B | 1. Juli | 2012 |
 | Namibia* | 21. September | 2015 B | 1. Januar | 2016 |
 | Neuseeland | 18. September | 1998 B | 1. Januar | 1999 |
 | Niederlande | 26. Juni | 1998 | 1. Oktober | 1998 |
 | Karibische Gebiete (Bonaire, <br> Sint Eustatius und Saba) | 18. Oktober | 2010 | 1. Februar | 2011 |
-| Niger <sup>f</sup> | 24. Mai | 2021 B | 1. September | 2021 |
+| Niger | 24. Mai | 2021 B | 1. September | 2021 |
 | Nordmazedonien | 23. Dezember | 2008 B | 1. April | 2009 |
 | Norwegen* | 25. September | 1997 | 1. Januar | 1998 |
 | Österreich* | 19. Mai | 1999 | 1. September | 1999 |
@@ -480,7 +511,7 @@ Geltungsbereich am 17. Mai 2023
 | Philippinen | 2. Juli | 1996 | 1. November | 1996 |
 | Polen* | 12. Juni | 1995 | 1. Oktober | 1995 |
 | Portugal* | 19. März | 2004 | 1. Juli | 2004 |
-| Ruanda <sup>g</sup> | 28. März | 2012 B | 1. Juli | 2012 |
+| Ruanda | 28. März | 2012 B | 1. Juli | 2012 |
 | Rumänien | 28. Dezember | 1994 | 1. Mai | 1995 |
 | Sambia | 11. Juni | 2015 B | 1. Oktober | 2015 |
 | San Marino | 6. Oktober | 2004 B | 1. Februar | 2005 |
@@ -507,16 +538,9 @@ Geltungsbereich am 17. Mai 2023
 | Insel Man | 1. Juli | 2003 | 1. November | 2003 |
 | Vietnam | 1. November | 2011 | 1. Februar | 2012 |
 | Zypern | 20. Februar | 1995 | 1. Juni | 1995 |
-| * Vorbehalte und Erklärungen. <br>Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die englischen Texte können auf der Internetseite der Niederländischen Regierung: www.overheid.nl > English > Treaty Database > 005234 eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
-| <sup>a</sup> Der Beitritt Ghanas wurde durch Zypern und Spanien nicht angenommen. |  |  |  |  |
-| <sup>b</sup> Der Beitritt Guatemalas wurde durch Kanada, Deutschland, die Niederlande, Spanien und das Vereinigte Königreich nicht angenommen. |  |  |  |  |
-| <sup>c</sup> Der Beitritt Guineas wurde durch Deutschland nicht angenommen. |  |  |  |  |
-| <sup>d</sup> Der Beitritt Kambodschas wurde durch Deutschland, die Niederlande und das Vereinigte Königreich nicht angenommen. |  |  |  |  |
-| <sup>e</sup> Der Beitritt Lesothos wurde durch Deutschland nicht angenommen. |  |  |  |  |
-| <sup>f</sup> Der Beitritt Nigers wurde von Deutschland, Griechenland und den Niederlanden nicht angenommen. |  |  |  |  |
-| <sup>g</sup> Der Beitritt Ruandas wurde durch Deutschland nicht angenommen. |  |  |  |  |
+| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. <br>Die englischen Texte können auf der Internetseite des Depositars, des Ministeriums für Auswärtige Angelegenheiten des Königreichs der Niederlande: https://treatydatabase.overheid.nl/en/Treaty/Details/005234.html eingesehen oder bei der Direktion für Völkerrecht (DV), Sektion Staatsverträge, 3003 Bern, bezogen werden. Die Einsprüche gegen Beitritte von Staaten gemäss Artikel 44 Absatz 3 des Übereinkommens werden in der AS nicht publiziert. Sie können auf der Internetseite des Depositars: https://treatydatabase.overheid.nl/en/Treaty/Details/005234_db.html eingesehen werden.[tab] |  |  |  |  |
 
-# Erklärungen
+Erklärungen
 
 Schweiz
 
@@ -531,4 +555,4 @@ Nach Artikel 25 erklärt die Schweiz, dass sie nicht verpflichtet ist, aufgrund 
 [^1]: AS 2003 414
 [^2]: SR 0.107
 [^3]: AS 2008 5909
-[^4]: Die Übersicht über die Zuständige kantonale Behörde kann eingesehen werden auf der Internetseite des Bundesamt für Justiz: www.bj.admin.ch/ > Gesellschaft > Internationale Adoptionen.
+[^4]: Die Übersicht über die zuständigen kantonalen Behörden kann eingesehen werden auf der Internetseite des Bundesamtes für Justiz: www.bj.admin.ch/ > Gesellschaft > Internationale Adoption.
