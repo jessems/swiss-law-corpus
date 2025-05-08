@@ -4,22 +4,22 @@ sr: "0.814.04"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/142"
 title: "Convenzione del 17 marzo 1992 sugli effetti transfrontalieri degli incidenti industriali (con all.)"
 lang: "it"
-version: "2016-02-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/142/20160205/it/xml/fedlex-data-admin-ch-eli-cc-2005-142-20160205-it-xml-2.xml"
+version: "2025-05-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/142/20250509/it/xml/fedlex-data-admin-ch-eli-cc-2005-142-20250509-it-xml.xml"
 format: "akn"
 ---
 
 0.814.04
 
-RU **2005** 1079; FF **1998** 4338
+<sup></sup>RU **2005** 1079; FF **1998** 4338
 
-Traduzione*[^1]*
+Traduzione
 
 Convenzione*<br>*sugli effetti transfrontalieri degli incidenti industriali
 
-Conclusa a Helsinki il 17 marzo 1992<br>Approvata dall’Assemblea federale il 10 marzo 1999[^2]<br>Ratificato con strumenti depositati dalla Svizzera il 21 maggio 1999<br>Entrato in vigore per la Svizzera il 19 aprile 2000
+Conclusa a Helsinki il 17 marzo 1992<br>Approvata dall’Assemblea federale il 10 marzo 1999[^1]<br>Ratificato con strumenti depositati dalla Svizzera il 21 maggio 1999<br>Entrato in vigore per la Svizzera il 19 aprile 2000
 
-(Stato 5 febbraio 2016)
+(Stato 9 maggio 2025)
 
 *Preambolo*
 
@@ -39,7 +39,7 @@ consapevoli del ruolo svolto al riguardo dalla Commissione Economica delle Nazio
 
 in considerazione delle disposizioni pertinenti dell’Atto Finale della Conferenza sulla sicurezza e la cooperazione in Europa (CSCE), del Documento conclusivo della Riunione di Vienna dei rappresentanti degli Stati partecipanti alla CSCE, e dei risultati della Riunione di Sofia sulla Protezione dell’ambiente della CSCE, nonché delle attività e dei meccanismi pertinenti del Programma delle Nazioni Unite per l’Ambiente (UNEP), in particolare il programma APELL, dell’Organizzazione internazionale del Lavoro (OIL) in particolare la Raccolta di direttive pratiche per la prevenzione dei gravi incidenti industriali e di altre organizzazioni internazionali competenti;
 
-considerando le disposizioni pertinenti della dichiarazione della Conferenza delle Nazioni Unite sull’ambiente dell’uomo ed in particolare il principio 21 secondo il quale gli Stati hanno, in conformità con la Carta delle Nazioni Unite[^3] ed i principi del diritto internazionale, il diritto sovrano di sfruttare le proprie risorse secondo le loro politiche ambientali sono responsabili di assicurare che le attività entro la loro giurisdizione o il loro controllo non causino danni all’ambiente di altri Stati o di zone oltre i limiti della giurisdizione nazionale;
+considerando le disposizioni pertinenti della dichiarazione della Conferenza delle Nazioni Unite sull’ambiente dell’uomo ed in particolare il principio 21 secondo il quale gli Stati hanno, in conformità con la Carta delle Nazioni Unite[^2] ed i principi del diritto internazionale, il diritto sovrano di sfruttare le proprie risorse secondo le loro politiche ambientali sono responsabili di assicurare che le attività entro la loro giurisdizione o il loro controllo non causino danni all’ambiente di altri Stati o di zone oltre i limiti della giurisdizione nazionale;
 
 tenendo conto del principio di «chi inquina paga» come principio generale del diritto internazionale dell’ambiente;
 
@@ -55,7 +55,7 @@ Ai fini della presente Convenzione:
   L’espressione «incidente industriale» significa un avvenimento risultante da uno sviluppo incontrollato nel corso di qualsiasi attività implicante sostanze a rischio, sia:
   - i) in un impianto, ad esempio durante la fabbricazione, l’uso, l’immagazzinamento, la gestione o la rimozione,
   - ii) durante il trasporto, nella misura in cui ciò è previsto dal paragrafo 2(d) dell’articolo 2;
-- b) l’espressione «attività a rischio» significa ogni attività in cui una o più sostanze a rischio sono presenti o possono essere presenti in quantità o in eccedenza dei quantitativi-limite elencati all’Annesso I[^4] al presente documento, attività suscettibile di causare effetti transfrontalieri;
+- b) l’espressione «attività a rischio» significa ogni attività in cui una o più sostanze a rischio sono presenti o possono essere presenti in quantità o in eccedenza dei quantitativi-limite elencati all’Annesso I[^3] al presente documento, attività suscettibile di causare effetti transfrontalieri;
 - c)
   l’espressione «effetti» significa ogni conseguenza negativa diretta o indiretta, immediata o differita causata da un incidente industriale a danno di *int**e**ralia*:
   - i) gli esseri umani, la flora e la fauna,
@@ -336,9 +336,9 @@ Fatto a Helsinki, il diciassette marzo millenovecentonovantadue.
 
 (Seguono le firme)
 
-Campo d’applicazione il 5 febbraio 2016
+Campo d’applicazione il 9 maggio 2025
 
-| Stati partecipanti | Ratifica Adesione (A) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Albania | 5 gennaio | 1994 | 19 aprile | 2000 |
 | Armenia | 21 febbraio | 1997 A | 19 aprile | 2000 |
@@ -362,30 +362,30 @@ Campo d’applicazione il 5 febbraio 2016
 | Lettonia | 29 giugno | 2004 | 27 settembre | 2004 |
 | Lituania | 2 novembre | 2000 | 1° febbraio | 2001 |
 | Lussemburgo | 8 agosto | 1994 | 19 aprile | 2000 |
-| Macedonia | 2 marzo | 2010 A | 31 maggio | 2010 |
+| Macedonia del Nord | 2 marzo | 2010 A | 31 maggio | 2010 |
 | Moldova | 4 gennaio | 1994 A | 19 aprile | 2000 |
 | Monaco | 28 agosto | 2001 A | 26 novembre | 2001 |
 | Montenegro | 19 maggio | 2009 A | 17 agosto | 2009 |
 | Norvegia | 1° aprile | 1993 | 19 aprile | 2000 |
-| Paesi Bassi* <sup>b</sup> | 6 novembre | 2006 | 4 febbraio | 2007 |
+| Paesi Bassi<sup>*</sup> <sup>b</sup> | 6 novembre | 2006 | 4 febbraio | 2007 |
 | Polonia | 8 settembre | 2003 | 7 dicembre | 2003 |
 | Portogallo | 2 novembre | 2006 | 31 gennaio | 2007 |
 | Regno Unito | 5 agosto | 2002 | 3 novembre | 2002 |
 | Romania | 22 maggio | 2003 A | 20 agosto | 2003 |
 | Russia | 1° febbraio | 1994 | 19 aprile | 2000 |
-| Serbia* | 31 luglio | 2009 A | 29 ottobre | 2009 |
+| Serbia<sup>*</sup> | 31 luglio | 2009 A | 29 ottobre | 2009 |
 | Slovacchia | 9 settembre | 2003 A | 8 dicembre | 2003 |
 | Slovenia | 13 maggio | 2002 A | 11 agosto | 2002 |
 | Spagna | 16 maggio | 1997 | 19 aprile | 2000 |
 | Svezia | 22 settembre | 1999 | 19 aprile | 2000 |
 | Svizzera | 21 maggio | 1999 | 19 aprile | 2000 |
+| Ucraina<sup>*</sup> | 6 luglio | 2022 A | 4 ottobre | 2022 |
 | Ungheria<sup>*</sup> | 2 giugno | 1994 | 19 aprile | 2000 |
 | Unione Europea<sup>*</sup> | 24 aprile | 1998 | 19 aprile | 2000 |
-| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU, ad eccezione di quelle della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite (ONU): https://treaties.un.org oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
 | <sup>a</sup> La Conv. non è applicabile alle Isole Faeröer né alla Groenlandia. |  |  |  |  |
-| <sup>b</sup>Per il Regno in Europa. |  |  |  |  |
+| <sup>b</sup> Per il Regno in Europa. |  |  |  |  |
 
-[^1]: Dal testo originale francese.
-[^2]: RU 2005 1077
-[^3]: RS 0.120
-[^4]: Il testo degli annessi non è pubblicato né nella RU né nella RS. Una tiratura separata può essere richiesta all’Ufficio federale dell’ambiente, delle foreste e del paesaggio, 3003 Berna.
+[^1]: RU 2005 1077
+[^2]: RS 0.120
+[^3]: Il testo degli annessi non è pubblicato né nella RU né nella RS. Una tiratura separata può essere richiesta all’Ufficio federale dell’ambiente, delle foreste e del paesaggio, 3003 Berna.
