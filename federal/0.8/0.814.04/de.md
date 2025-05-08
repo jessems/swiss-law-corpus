@@ -4,8 +4,8 @@ sr: "0.814.04"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/142"
 title: "Übereinkommen vom 17. März 1992 über die grenzüberschreitenden Auswirkungen von Industrieunfällen (mit Anhängen)"
 lang: "de"
-version: "2016-02-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/142/20160205/de/xml/fedlex-data-admin-ch-eli-cc-2005-142-20160205-de-xml-2.xml"
+version: "2025-05-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/142/20250509/de/xml/fedlex-data-admin-ch-eli-cc-2005-142-20250509-de-xml.xml"
 format: "akn"
 ---
 
@@ -13,13 +13,13 @@ format: "akn"
 
 AS **2005** 1079; BBl **1998** 5467
 
-Übersetzung*[^1]*
+Übersetzung
 
 Übereinkommen<br>über die grenzüberschreitenden Auswirkungen <br>von Industrieunfällen
 
-Abgeschlossen in Helsinki am 17. März 1992 <br>Von der Bundesversammlung genehmigt am 10. März 1999[^2] <br>Schweizerische Ratifikationsurkunde hinterlegt am 21. Mai 1999 <br>In Kraft getreten für die Schweiz am 19. April 2000
+Abgeschlossen in Helsinki am 17. März 1992 <br>Von der Bundesversammlung genehmigt am 10. März 1999[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 21. Mai 1999 <br>In Kraft getreten für die Schweiz am 19. April 2000
 
-(Stand am 5. Februar 2016)
+(Stand am 9. Mai 2025)
 
 *Präambel*
 
@@ -39,7 +39,7 @@ im Bewusstsein der Rolle, welche die Wirtschaftskommission der Vereinten Natione
 
 im Hinblick auf die einschlägigen Bestimmungen der Schlussakte der Konferenz für Sicherheit und Zusammenarbeit in Europa (KSZE), das Abschliessende Dokument des Wiener Treffens der Vertreter der KSZE-Teilnehmerstaaten, das Ergebnis des Treffens in Sofia zum Thema Umweltschutz der KSZE und die sachbezogenen Tätigkeiten und Mechanismen beim Umweltprogramm der Vereinten Nationen (UNEP), insbesondere das APELL-Programm, bei der Internationalen Arbeitsorganisation (IAO), vor allem der Verfahrenskodex zur Verhütung industrieller Grossschadensfälle, und bei anderen fachkundigen internationalen Organisationen,
 
-in Anbetracht der einschlägigen Bestimmungen der Erklärung der Konferenz der Vereinten Nationen über die Umwelt des Menschen, insbesondere des Grundsatzes 21, aufgrund dessen die Staaten nach der Charta der Vereinten Nationen[^3] und den Grundsätzen des Völkerrechts das souveräne Recht haben, ihre eigenen Naturschätze gemäss ihrer eigenen Umweltpolitik zu nutzen, sowie die Pflicht, dafür zu sorgen, dass durch Tätigkeiten, die innerhalb ihres Hoheitsbereichs oder unter ihrer Kontrolle ausgeübt werden, der Umwelt in anderen Staaten oder in Gebieten ausserhalb der nationalen Hoheitsbereiche kein Schaden zugefügt wird,
+in Anbetracht der einschlägigen Bestimmungen der Erklärung der Konferenz der Vereinten Nationen über die Umwelt des Menschen, insbesondere des Grundsatzes 21, aufgrund dessen die Staaten nach der Charta der Vereinten Nationen[^2] und den Grundsätzen des Völkerrechts das souveräne Recht haben, ihre eigenen Naturschätze gemäss ihrer eigenen Umweltpolitik zu nutzen, sowie die Pflicht, dafür zu sorgen, dass durch Tätigkeiten, die innerhalb ihres Hoheitsbereichs oder unter ihrer Kontrolle ausgeübt werden, der Umwelt in anderen Staaten oder in Gebieten ausserhalb der nationalen Hoheitsbereiche kein Schaden zugefügt wird,
 
 unter Berücksichtigung des Verursacherprinzips als ein allgemeiner Grundsatz des internationalen Umweltrechts,
 
@@ -49,12 +49,12 @@ sind wie folgt übereingekommen:
 
 ###### Art. 1 Begriffsbestimmungen
 
-Im Sinne dieses Übereinkommens
+Im Sinne dieses Übereinkommens:
 
 - a) bedeutet «Industrieunfall» ein Ereignis, das die Folge einer unkontrollierten Entwicklung im Verlauf einer mit gefährlichen Stoffen verbundenen Tätigkeit ist, und zwar
   - i) entweder in einem Betrieb, zum Beispiel bei der Herstellung, Verwendung, Lagerung, dem Umgang oder der Entsorgung, oder
   - ii) während der Beförderung, soweit sie unter Artikel 2 Absatz 2 Buchstabe d fällt;
-- b) bedeutet «gefährliche Tätigkeit» jede Tätigkeit, bei der einzelne oder mehrere gefährliche Stoffe in Mengen vorhanden sind oder sein können, welche mindestens die in Anhang I[^4] angegebenen Mengenschwellen erreichen, und die grenzüberschreitende Auswirkungen verursachen kann;
+- b) bedeutet «gefährliche Tätigkeit» jede Tätigkeit, bei der einzelne oder mehrere gefährliche Stoffe in Mengen vorhanden sind oder sein können, welche mindestens die in Anhang I[^3] angegebenen Mengenschwellen erreichen, und die grenzüberschreitende Auswirkungen verursachen kann;
 - c) bedeutet «Auswirkungen» jede durch einen Industrieunfall verursachte unmittelbare oder mittelbare, sofortige oder spätere nachteilige Folge, insbesondere
   - i) für den Menschen, die Tier- und Pflanzenwelt;
   - ii) für den Boden, das Wasser, die Luft und die Landschaft;
@@ -72,7 +72,9 @@ Im Sinne dieses Übereinkommens
 
 <sup>1.</sup> Dieses Übereinkommen findet Anwendung auf die Verhütung von Industrieunfällen, die grenzüberschreitende Auswirkungen haben können, sowie auf die entsprechenden Bereitschafts- und Bekämpfungsmassnahmen; es gilt auch für Auswirkungen solcher Unfälle, die durch Naturkatastrophen verursacht wurden, sowie auf die internationale Zusammenarbeit bei gegenseitiger Hilfe, bei Forschung und Entwicklung, beim Austausch von Informationen sowie beim Austausch von Technologie im Bereich der Verhütung von Industrieunfällen und der entsprechenden Bereitschafts- und Bekämpfungsmassnahmen.
 
-<sup>2.</sup> Dieses Übereinkommen findet keine Anwendung auf
+<sup>2.</sup>
+
+Dieses Übereinkommen findet keine Anwendung auf:
 
 - a) nukleare Unfälle oder strahlungsbedingte Notfälle;
 - b) Unfälle in militärischen Einrichtungen;
@@ -201,7 +203,9 @@ Die Vertragsparteien erleichtern im Einklang mit ihren Gesetzen, sonstigen Vorsc
 
 <sup>1.</sup> Die Vertreter der Vertragsparteien bilden die Konferenz der Vertragsparteien dieses Übereinkommens; sie treten zu regelmässigen Tagungen zusammen. Die erste Tagung der Konferenz der Vertragsparteien wird spätestens ein Jahr nach Inkrafttreten des Übereinkommens einberufen. Danach finden die Tagungen der Konferenz der Vertragsparteien mindestens einmal jährlich oder auf schriftliches Ersuchen einer Vertragspartei statt, sofern das Ersuchen innerhalb von sechs Monaten, nachdem es vom Sekretariat an die Vertragsparteien übermittelt wurde, von mindestens einem Drittel der Vertragsparteien unterstützt wird.
 
-<sup>2.</sup> Die Konferenz der Vertragsparteien
+<sup>2.</sup>
+
+Die Konferenz der Vertragsparteien:
 
 - a) überprüft die Anwendung dieses Übereinkommens;
 - b) nimmt beratende Aufgaben wahr zu dem Zweck, die Fähigkeit der Vertragsparteien zu stärken, grenzüberschreitende Auswirkungen von Industrieunfällen zu verhüten, sich darauf vorzubereiten und sie zu bekämpfen sowie die Leistung technischer Hilfe und die Beratung auf Ersuchen von Vertragsparteien, die von einem Industrieunfall betroffen sind, zu erleichtern;
@@ -329,7 +333,7 @@ Geschehen zu Helsinki am 17. März 1992.
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 7. März 2012
+Geltungsbereich am 9. Mai 2025
 
 | Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -353,11 +357,11 @@ Geltungsbereich am 7. März 2012
 | Lettland | 29. Juni | 2004 | 27. September | 2004 |
 | Litauen | 2. November | 2000 | 1. Februar | 2001 |
 | Luxemburg | 8. August | 1994 | 19. April | 2000 |
-| Mazedonien | 2. März | 2010 B | 31. Mai | 2010 |
 | Moldau | 4. Januar | 1994 B | 19. April | 2000 |
 | Monaco | 28. August | 2001 B | 26. November | 2001 |
 | Montenegro | 19. Mai | 2009 B | 17. August | 2009 |
 | Niederlande* <sup>b</sup> | 6. November | 2006 | 4. Februar | 2007 |
+| Nordmazedonien | 2. März | 2010 B | 31. Mai | 2010 |
 | Norwegen | 1. April | 1993 | 19. April | 2000 |
 | Österreich* | 4. August | 1999 | 19. April | 2000 |
 | Polen | 8. September | 2003 | 7. Dezember | 2003 |
@@ -371,12 +375,12 @@ Geltungsbereich am 7. März 2012
 | Slowenien | 13. Mai | 2002 B | 11. August | 2002 |
 | Spanien | 16. Mai | 1997 | 19. April | 2000 |
 | Tschechische Republik | 12. Juni | 2000 B | 10. September | 2000 |
+| Ukraine* | 6. Juli | 2022 B | 4. Oktober | 2022 |
 | Ungarn* | 2. Juni | 1994 | 19. April | 2000 |
 | Vereinigtes Königreich | 5. August | 2002 | 3. November | 2002 |
 | Zypern | 31. August | 2005 B | 29. November | 2005 |
-| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion <br>Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup>Das Übereink. gilt nicht für die Färöer und Grönland.<sup>b</sup>Für das Königreich in Europa. |  |  |  |  |
+| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Organisation der Vereinten Nationen (UNO): https://treaties.un.org eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Das Übereink. gilt nicht für die Färöer und Grönland.<sup>b</sup> Für das Königreich in Europa. |  |  |  |  |
 
-[^1]: Übersetzung des französischen Originaltexts.
-[^2]: AS 2005 1077
-[^3]: SR 0.120
-[^4]: Der Text der im Übereink. aufgeführten Anhänge wird in der AS nicht veröffentlicht. Sonderdrucke können beim Bundesamt für Umwelt, Wald und Landschaft, 3003 Bern, bezogen werden.
+[^1]: AS 2005 1077
+[^2]: SR 0.120
+[^3]: Der Text der im Übereink. aufgeführten Anhänge wird in der AS nicht veröffentlicht. Sonderdrucke können beim Bundesamt für Umwelt, Wald und Landschaft, 3003 Bern, bezogen werden.
