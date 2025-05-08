@@ -4,14 +4,14 @@ sr: "0.814.021.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/455"
 title: "Amendement au Protocole de Montréal relatif à des substances qui appauvrissent la couche d'ozone, du 17 septembre 1997"
 lang: "fr"
-version: "2021-11-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/455/20211119/fr/xml/fedlex-data-admin-ch-eli-cc-2003-455-20211119-fr-xml-2.xml"
+version: "2025-05-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/455/20250509/fr/xml/fedlex-data-admin-ch-eli-cc-2003-455-20250509-fr-xml-4.xml"
 format: "akn"
 ---
 
 0.814.021.3
 
-RO **2003** 3288; FF **2002** 906
+<sup></sup>RO **2003** 3288; FF **2002** 906
 
 Texte original
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 28 août 2002
 
 Entré en vigueur pour la Suisse le 26 novembre 2002
 
-(Etat le 19 novembre 2021)
+(État le 9 mai 2025)
 
 ###### Art. 1 Amendement
 
@@ -83,7 +83,7 @@ Aucun État ni aucune organisation régionale d’intégration économique ne pe
 
 (Suivent les signatures)
 
-Champ d’application le 19 novembre 2021
+Champ d’application le 9 mai 2025
 
 | États parties | Ratification<br>Adhésion (A)<br>Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -138,6 +138,7 @@ Champ d’application le 19 novembre 2021
 | Croatie | 8 septembre | 2000 | 7 décembre | 2000 |
 | Cuba | 12 septembre | 2005 | 11 décembre | 2005 |
 | Danemark | 24 septembre | 2003 | 23 décembre | 2003 |
+| Îles Féroé | 3 décembre | 2009 | 3 décembre | 2009 |
 | Djibouti | 30 juillet | 1999 A | 10 novembre | 1999 |
 | Dominique | 7 mars | 2006 A | 5 juin | 2006 |
 | Égypte | 20 juillet | 2000 | 18 octobre | 2000 |
@@ -243,15 +244,16 @@ Champ d’application le 19 novembre 2021
 | Roumanie | 21 mai | 2001 | 19 août | 2001 |
 | Royaume-Uni | 12 octobre | 2001 | 10 janvier | 2002 |
 | Gibraltar | 5 août | 2014 | 5 août | 2014 |
-| Jersey | 4 août | 2020 | 4 août | 2020 |
+| Guernesey | 2 novembre | 2022 | 2 novembre | 2022 |
 | Île de Man | 25 février | 2021 | 25 février | 2021 |
+| Jersey | 4 août | 2020 | 4 août | 2020 |
 | Russie | 14 décembre | 2005 | 14 mars | 2006 |
 | Rwanda | 7 janvier | 2004 A | 6 avril | 2004 |
-| Sainte-Lucie | 24 août | 1999 A | 22 novembre | 1999 |
 | Saint-Kitts-et-Nevis | 25 février | 1999 | 10 novembre | 1999 |
 | Saint-Marin | 23 avril | 2009 A | 22 juillet | 2009 |
-| Saint-Siège<sup>*</sup> | 5 mai | 2008 A | 3 août | 2008 |
+| Saint-Siège* | 5 mai | 2008 A | 3 août | 2008 |
 | Saint-Vincent-et-les Grenadines | 11 mai | 2009 A | 9 août | 2009 |
+| Sainte-Lucie | 24 août | 1999 A | 22 novembre | 1999 |
 | Samoa | 4 octobre | 2001 | 2 janvier | 2002 |
 | Sao Tomé-et-Principe | 19 novembre | 2001 A | 17 février | 2002 |
 | Sénégal | 12 août | 1999 A | 10 novembre | 1999 |
@@ -290,7 +292,7 @@ Champ d’application le 19 novembre 2021
 | Yémen | 23 avril | 2001 A | 22 juillet | 2001 |
 | Zambie | 11 octobre | 2007 A | 9 janvier | 2008 |
 | Zimbabwe | 1<sup>er</sup> mars | 2012 A | 30 mai | 2012 |
-| <sup>*</sup> Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
+| <sup>*</sup> Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation des Nations Unies (ONU): http://treaties.un.org ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
 
 [^1]: RO 2003 3287
 [^2]: RS 0.814.021
