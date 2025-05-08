@@ -4,8 +4,8 @@ sr: "0.814.021.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/455"
 title: "Änderung des Montrealer Protokolls über Stoffe, die zu einem Abbau der Ozonschicht führen, vom 17. September 1997"
 lang: "de"
-version: "2021-11-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/455/20211119/de/xml/fedlex-data-admin-ch-eli-cc-2003-455-20211119-de-xml-2.xml"
+version: "2025-05-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/455/20250509/de/xml/fedlex-data-admin-ch-eli-cc-2003-455-20250509-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -25,13 +25,13 @@ Ratifikationsurkunde von der Schweiz hinterlegt am 28. August 2002
 
 In Kraft getreten für die Schweiz am 26. November 2002
 
-(Stand am 19. November 2021)
+(Stand am 9. Mai 2025)
 
 ###### Art. 1 Änderung
 
 ## A. Artikel 4 Absatz 1<sup>quater</sup>
 
-Nach Artikel 4 Absatz 1<sup>ter</sup> des Protokolls*[^2]* wird folgender Absatz eingefügt:
+Nach Artikel 4 Absatz 1<sup>ter</sup> des Protokolls[^2] wird folgender Absatz eingefügt:
 
 1<sup>quater</sup>. Innerhalb eines Jahres nach Inkrafttreten dieses Absatzes verbietet jede Vertragspartei die Einfuhr des geregelten Stoffes in Anlage E aus jedem Staat, der nicht Vertragspartei des Protokolls ist.
 
@@ -83,9 +83,9 @@ Kein Staat oder keine Organisation der regionalen Wirtschaftsintegration kann ei
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 19. November 2021
+Geltungsbereich am 9. Mai 2025
 
-| Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
+| Vertragsstaaten | Ratifikation<br>Beitritt (B)<br>Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Afghanistan | 17. Juni | 2004 B | 15. September | 2004 |
 | Ägypten | 20. Juli | 2000 | 18. Oktober | 2000 |
@@ -125,6 +125,7 @@ Geltungsbereich am 19. November 2021
 | Costa Rica | 1. Dezember | 2005 | 1. März | 2006 |
 | Côte d’Ivoire | 28. Juni | 2012 | 26. September | 2012 |
 | Dänemark | 24. September | 2003 | 23. Dezember | 2003 |
+| Färöer | 3. Dezember | 2009 | 3. Dezember | 2009 |
 | Deutschland | 5. Januar | 1999 | 10. November | 1999 |
 | Dominica | 7. März | 2006 B | 5. Juni | 2006 |
 | Dominikanische Republik | 1. Oktober | 2009 B | 30. Dezember | 2009 |
@@ -285,12 +286,13 @@ Geltungsbereich am 19. November 2021
 | Vereinigte Staaten | 1. Oktober | 2003 | 30. Dezember | 2003 |
 | Vereinigtes Königreich | 12. Oktober | 2001 | 10. Januar | 2002 |
 | Gibraltar | 5. August | 2014 | 5. August | 2014 |
+| Guernsey | 2. November | 2022 | 2. November | 2022 |
 | Insel Man | 25. Februar | 2021 | 25. Februar | 2021 |
 | Jersey | 4. August | 2020 | 4. August | 2020 |
 | Vietnam | 3. Dezember | 2004 | 3. März | 2005 |
 | Zentralafrikanische Republik | 29. Mai | 2008 | 27. August | 2008 |
 | Zypern | 2. Juni | 2003 | 31. August | 2003 |
-| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden. |  |  |  |  |
+| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Organisation der Vereinten Nationen (UNO): http://treaties.un.org eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
 
 [^1]: AS 2003 3287
 [^2]: SR 0.814.021
