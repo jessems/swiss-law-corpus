@@ -4,8 +4,8 @@ sr: "0.822.81"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/530"
 title: "Convenzione sul lavoro marittimo, 2006 del 23 febbraio 2006 (con norme, codice e allegati)"
 lang: "it"
-version: "2024-12-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/530/20241223/it/xml/fedlex-data-admin-ch-eli-cc-2013-530-20241223-it-xml.xml"
+version: "2025-05-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/530/20250512/it/xml/fedlex-data-admin-ch-eli-cc-2013-530-20250512-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convenzione sul lavoro marittimo, 2006
 
 Conclusa a Ginevra il 23 febbraio 2006<br>Approvata dall’Assemblea federale il 1° ottobre 2010[^1]<br>Documento di ratifica svizzero depositato il 21 febbraio 2011<br>Entrata in vigore per la Svizzera il 20 agosto 2013
 
-(Stato 23 dicembre 2024)
+(Stato 12 maggio 2025)
 
 La Conferenza Generale dell’Organizzazione Internazionale del Lavoro (OIL),
 
@@ -1497,8 +1497,6 @@ d) l’autorità competente deve garantire, in virtù di un sistema predisposto,
 
 6. Se un marittimo muore durante il viaggio di una nave, lo Stato Membro nel cui territorio avviene il decesso o, se il decesso avviene in alto mare, nelle cui acque territoriali la nave entra successivamente, deve facilitare il rimpatrio del corpo o delle ceneri da parte dell’armatore conformemente ai desideri del marittimo o dei suoi parenti più stretti, a seconda dei casi.[^41]
 
-- [tab]
-
 Linea guida B4.1 Assistenza medica a bordo della nave e a terra
 
 Linea guida B4.1.1 Fornitura dell’assistenza medica
@@ -2774,7 +2772,6 @@ Le seguenti misure sono state redatte dall’armatore, menzionato nel Certificat
 - 13. Procedure per i reclami a bordo (Regolamento 5.1.5) ................................ ◻<br> ...........................................................................................................................
 - 14. Pagamento dei salari (Regolamento 2.2) ..................................................... ◻<br> ...........................................................................................................................
 - 15. Garanzia finanziaria per il rimpatrio (Regolamento 2.5) ◻<br> ...........................................................................................................................
-- [tab]
 - 16. Garanzia finanziaria relativa alla responsabilità dell’armatore (Regolamento 4.2) ◻
 -
 
@@ -2951,7 +2948,7 @@ I certificati medici sono conservati in maniera strettamente confidenziale dall�
 
 In ogni caso di possibile dubbio sulla possibilità che il marittimo sia adatto dal punto di vista medico ad una mansione o a più mansioni in particolare, l’ufficiale competente consulta il medico curante del marittimo o qualsiasi altro esperto qualificato e registra un riassunto delle conclusioni dello specialista, così come il nome ed il numero di telefono dello specialista e la data della consultazione.
 
-Campo d’applicazione il 29 agosto 2023
+Campo d’applicazione il 12 maggio 2025
 
 | Stati partecipanti | Ratifica<br>Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -2975,11 +2972,14 @@ Campo d’applicazione il 29 agosto 2023
 | Cina | 12 novembre | 2015 | 12 novembre | 2016 |
 | Hong Kong | 6 agosto | 2018 | 20 dicembre | 2018 |
 | Cipro | 20 luglio | 2012 | 20 agosto | 2013 |
+| Comore | 18 febbraio | 2024 | 18 febbraio | 2025 |
 | Congo (Brazzaville) | 26 marzo | 2014 | 26 marzo | 2015 |
+| Cook, Isole | 18 dicembre | 2019 | 18 dicembre | 2020 |
 | Corea del Sud | 9 gennaio | 2014 | 9 gennaio | 2015 |
 | Croazia | 12 febbraio | 2010 | 20 agosto | 2013 |
 | Danimarca | 23 giugno | 2011 | 20 agosto | 2013 |
 | Faeröer, Isole | 9 luglio | 2013 | 9 luglio | 2014 |
+| Egitto | 7 giugno | 2024 | 7 giugno | 2025 |
 | Estonia | 5 maggio | 2016 | 5 maggio | 2017 |
 | Etiopia | 28 marzo | 2019 | 28 marzo | 2020 |
 | Figi | 10 ottobre | 2014 | 10 ottobre | 2015 |
@@ -2988,6 +2988,8 @@ Campo d’applicazione il 29 agosto 2023
 | Francia | 28 febbraio | 2013 | 28 febbraio | 2014 |
 | Nuova Caledonia | 28 febbraio | 2013 | 28 febbraio | 2014 |
 | Gabon | 25 settembre | 2014 | 25 settembre | 2015 |
+| Gambia | 9 novembre | 2018 | 9 novembre | 2019 |
+| Georgia | 14 febbraio | 2024 | 14 febbraio | 2025 |
 | Germania | 16 agosto | 2013 | 16 agosto | 2014 |
 | Ghana | 16 agosto | 2013 | 16 agosto | 2014 |
 | Giamaica | 13 giugno | 2017 | 13 giugno | 2018 |
@@ -2996,6 +2998,7 @@ Campo d’applicazione il 29 agosto 2023
 | Giordania | 27 aprile | 2016 | 27 maggio | 2016 |
 | Grecia | 4 gennaio | 2013 | 4 gennaio | 2014 |
 | Grenada | 12 novembre | 2018 | 12 novembre | 2019 |
+| Guinea-Bissau | 10 giugno | 2024 | 10 giugno | 2025 |
 | Honduras | 6 giugno | 2016 | 6 giugno | 2017 |
 | India | 9 ottobre | 2015 | 9 ottobre | 2016 |
 | Indonesia | 12 giugno | 2017 | 12 giugno | 2018 |
@@ -3026,7 +3029,6 @@ Campo d’applicazione il 29 agosto 2023
 | Nigeria | 18 giugno | 2013 | 18 giugno | 2014 |
 | Norvegia | 10 febbraio | 2009 | 20 agosto | 2013 |
 | Nuova Zelanda <sup>a</sup> | 9 marzo | 2016 | 9 marzo | 2017 |
-| Cook, Isole | 18 dicembre | 2019 | 18 dicembre | 2020 |
 | Oman | 29 marzo | 2022 | 29 marzo | 2023 |
 | Paesi Bassi | 13 dicembre | 2011 | 20 agosto | 2013 |
 | Curaçao | 14 aprile | 2015 | 14 aprile | 2015 |
