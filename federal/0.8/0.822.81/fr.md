@@ -4,8 +4,8 @@ sr: "0.822.81"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/530"
 title: "Convention du travail maritime, 2006 du 23 février 2006 (avec règles, code et annexes)"
 lang: "fr"
-version: "2024-12-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/530/20241223/fr/xml/fedlex-data-admin-ch-eli-cc-2013-530-20241223-fr-xml.xml"
+version: "2025-05-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/530/20250512/fr/xml/fedlex-data-admin-ch-eli-cc-2013-530-20250512-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 21 février 2011
 
 Entrée en vigueur pour la Suisse le 20 août 2013
 
-(État le 23 décembre 2024)
+(État le 12 mai 2025)
 
 La Conférence générale de l’Organisation internationale du Travail (OIT),
 
@@ -42,25 +42,25 @@ désireuse de créer un instrument unique et cohérent qui intègre autant que p
 - – la Convention n<sup>o</sup> 138 sur l’âge minimum[^8], 1973,
 - – la Convention n<sup>o</sup> 182 sur les pires formes de travail des enfants[^9], 1999,
 
-consciente que l’OIT a pour mandat fondamental de promouvoir des conditions de travail décentes;
+consciente que l’OIT a pour mandat fondamental de promouvoir des conditions de travail décentes,
 
-rappelant la Déclaration de l’OIT relative aux principes et droits fondamentaux au travail, 1998;
+rappelant la Déclaration de l’OIT relative aux principes et droits fondamentaux au travail, 1998,
 
-consciente également que les gens de mer peuvent se prévaloir des dispositions d’autres instruments de l’OIT et doivent jouir des libertés et droits fondamentaux reconnus à toutes les personnes;
+consciente également que les gens de mer peuvent se prévaloir des dispositions d’autres instruments de l’OIT et doivent jouir des libertés et droits fondamentaux reconnus à toutes les personnes,
 
-considérant que les activités du secteur maritime se déploient dans le monde entier et que les gens de mer doivent par conséquent bénéficier d’une protection particulière;
+considérant que les activités du secteur maritime se déploient dans le monde entier et que les gens de mer doivent par conséquent bénéficier d’une protection particulière,
 
-tenant compte également des normes internationales sur la sécurité des navires, la sécurité et la sûreté des personnes et la qualité de la gestion des navires édictées dans la Convention internationale de 1974 pour la sauvegarde de la vie humaine en mer[^10], telle que modifiée, et dans la Convention de 1972 sur le règlement international pour prévenir les abordages en mer[^11] telle que modifiée, ainsi que des prescriptions relatives à la formation et aux compétences requises des gens de mer qui figurent dans la Convention internationale de 1978 sur les normes de formation des gens de mer, de délivrance des brevets et de veille[^12],, telle que modifiée;
+tenant compte également des normes internationales sur la sécurité des navires, la sécurité et la sûreté des personnes et la qualité de la gestion des navires édictées dans la Convention internationale de 1974 pour la sauvegarde de la vie humaine en mer[^10], telle que modifiée, et dans la Convention de 1972 sur le règlement international pour prévenir les abordages en mer[^11] telle que modifiée, ainsi que des prescriptions relatives à la formation et aux compétences requises des gens de mer qui figurent dans la Convention internationale de 1978 sur les normes de formation des gens de mer, de délivrance des brevets et de veille[^12], telle que modifiée,
 
-rappelant que la Convention des Nations Unies de 1982 sur le droit de la mer[^13] établit un cadre juridique général régissant l’ensemble des activités sur les mers et les océans, qu’elle revêt une importance stratégique comme base de l’action et de la coopération nationales, régionales et mondiales dans le secteur maritime et que son intégrité doit être préservée;
+rappelant que la Convention des Nations Unies de 1982 sur le droit de la mer[^13] établit un cadre juridique général régissant l’ensemble des activités sur les mers et les océans, qu’elle revêt une importance stratégique comme base de l’action et de la coopération nationales, régionales et mondiales dans le secteur maritime et que son intégrité doit être préservée,
 
-rappelant l’art. 94 de la Convention des Nations Unies de 1982 sur le droit de la mer qui définit les devoirs et les obligations incombant à l’État du pavillon notamment en ce qui concerne les conditions de travail, les effectifs et les questions sociales à bord des navires qui battent son pavillon;
+rappelant l’art. 94 de la Convention des Nations Unies de 1982 sur le droit de la mer qui définit les devoirs et les obligations incombant à l’État du pavillon notamment en ce qui concerne les conditions de travail, les effectifs et les questions sociales à bord des navires qui battent son pavillon,
 
-rappelant le par. 8 de l’art. 19 de la Constitution de l’Organisation internationale du Travail[^14] qui dispose que l’adoption d’une convention ou d’une recommandation par la Conférence ou la ratification d’une convention par un Membre ne devront en aucun cas être considérées comme affectant toute loi, toute sentence, toute coutume ou tout accord qui assurent des conditions plus favorables aux travailleurs intéressés que celles prévues par la convention ou la recommandation;
+rappelant le par. 8 de l’art. 19 de la Constitution de l’Organisation internationale du Travail[^14] qui dispose que l’adoption d’une convention ou d’une recommandation par la Conférence ou la ratification d’une convention par un Membre ne devront en aucun cas être considérées comme affectant toute loi, toute sentence, toute coutume ou tout accord qui assurent des conditions plus favorables aux travailleurs intéressés que celles prévues par la convention ou la recommandation,
 
-déterminée à faire en sorte que ce nouvel instrument soit conçu de manière à recueillir la plus large acceptation possible par les gouvernements, les armateurs et les gens de mer attachés aux principes du travail décent, qu’il soit facile à mettre à jour et qu’il puisse être appliqué et respecté de manière effective;
+déterminée à faire en sorte que ce nouvel instrument soit conçu de manière à recueillir la plus large acceptation possible par les gouvernements, les armateurs et les gens de mer attachés aux principes du travail décent, qu’il soit facile à mettre à jour et qu’il puisse être appliqué et respecté de manière effective,
 
-après avoir décidé d’adopter diverses propositions relatives à l’élaboration d’un tel instrument, question qui constitue le seul point à l’ordre du jour de la session;
+après avoir décidé d’adopter diverses propositions relatives à l’élaboration d’un tel instrument, question qui constitue le seul point à l’ordre du jour de la session,
 
 après avoir décidé que ces propositions prendraient la forme d’une convention internationale,
 
@@ -2780,7 +2780,7 @@ Certificat de travail maritime
 
 Délivré en vertu des dispositions de l’art. V et du titre 5 de la Convention du travail maritime, 2006 (ci-après «la Convention») sous l’autorité du gouvernement de:
 
-(dénomination exacte de l’État dont le navire est autorisé à battre pavillon) par .................................................................................................................................
+(dénomination exacte de l’État dont le navire est autorisé à battre pavillon) par …………………………………………………………………………………………………………………
 
 (désignation exacte et adresse complète de l’autorité compétente ou de l’organisme reconnu dûment habilité en vertu des dispositions de la Convention)
 
@@ -2807,15 +2807,15 @@ Il est certifié:
 - 1. Que ce navire a été inspecté et que sa conformité aux prescriptions de la Convention et aux dispositions de la déclaration de conformité du travail maritime ci-jointe a été vérifiée.
 - 2. Que les conditions de travail et de vie des gens de mer telles que spécifiées à l’annexe A5-I de la Convention ont été jugées correspondre aux prescriptions nationales adoptées par le pays susmentionné pour mettre en œuvre la Convention. La déclaration de conformité du travail maritime figurant en annexe contient dans sa partie I un récapitulatif de ces prescriptions nationales.
 
-Le présent certificat est valide jusqu’au .........................................., sous réserve d’inspections réalisées conformément aux dispositions des normes A5.1.3 et A5.1.4 de la Convention.
+Le présent certificat est valide jusqu’au ……………………………………, sous réserve d’inspections réalisées conformément aux dispositions des normes A5.1.3 et A5.1.4 de la Convention.
 
-Le présent certificat n’est valide que s’il est accompagné de la déclaration de conformité du travail maritime délivrée à ............................................................... le .......................................
+Le présent certificat n’est valide que s’il est accompagné de la déclaration de conformité du travail maritime délivrée à ……………………………………………………… le …………………………………
 
 Date de l’inspection sur la base de laquelle le présent certificat est établi
 
-......................................................
+………………………………………………
 
-Établi à ..................................................... le ................................................................
+Établi à …………………………………………….. le ……………………………………………………….
 
 Signature du fonctionnaire dûment autorisé qui délivre le certificat
 
@@ -2825,40 +2825,40 @@ Inspection intermédiaire obligatoire et, le cas échéant, inspection suppléme
 
 Il est certifié que le navire a été inspecté conformément aux dispositions des normes A.5.1.3 et A5.1.4 de la Convention et que les conditions de travail et de vie des gens de mer spécifiées à l’annexe A5-I de la Convention ont été jugées correspondre aux prescriptions nationales adoptées par le pays susmentionné pour mettre en œuvre la Convention.
 
-| *Inspection intermédiaire:* | Signé: .................................................................... |
+| *Inspection intermédiaire:* | Signé: ………………………………………………………….. |
 |---|---|
 | (à effectuer entre le deuxième | (Signature du fonctionnaire autorisé) |
-| et le troisième anniversaire de la date d’établissement du certificat) | ................................................................................ |
-|  | Lieu: ...................................................................... |
-|  | Date: ...................................................................... |
+| et le troisième anniversaire de la date d’établissement du certificat) | …………………………………………………………………….. |
+|  | Lieu: ……………………………………………………………. |
+|  | Date: ……………………………………………………………. |
 |  | (Sceau ou cachet, selon le cas, de l’autorité) |
 
 *Mentions supplémentaires (le cas échéant)*
 
 Il est certifié que le navire a fait l’objet d’une inspection supplémentaire pour vérifier qu’il continuait d’être en conformité avec les prescriptions nationales mettant en œuvre la Convention, conformément aux dispositions de la norme A3.1, par. 3, de la Convention (nouvelle immatriculation ou modification substantielle du logement) ou pour d’autres raisons.
 
-| *Inspection supplémentaire:* | Signé: .................................................................... |
+| *Inspection supplémentaire:* | Signé: ………………………………………………………….. |
 |---|---|
 | (le cas échéant) | (Signature du fonctionnaire autorisé) |
-|  | ............................................................................... |
-|  | Lieu: ..................................................................... |
-|  | Date: ..................................................................... |
+|  | ……………………………………………………………………. |
+|  | Lieu: …………………………………………………………… |
+|  | Date: …………………………………………………………… |
 |  | (Sceau ou cachet, selon le cas, de l’autorité) |
 
-| *Inspection supplémentaire:* | Signé: .................................................................... |
+| *Inspection supplémentaire:* | Signé: ………………………………………………………….. |
 |---|---|
 | (le cas échéant) | (Signature du fonctionnaire autorisé) |
-|  | ................................................................................ |
-|  | Lieu: ...................................................................... |
-|  | Date: ...................................................................... |
+|  | …………………………………………………………………….. |
+|  | Lieu: ……………………………………………………………. |
+|  | Date: ……………………………………………………………. |
 |  | (Sceau ou cachet, selon le cas, de l’autorité) |
 
-| *Inspection supplémentaire:* | Signé: .................................................................... |
+| *Inspection supplémentaire:* | Signé: ………………………………………………………….. |
 |---|---|
 | (le cas échéant) | (Signature du fonctionnaire autorisé) |
-|  | ................................................................................ |
-|  | Lieu: ...................................................................... |
-|  | Date: ...................................................................... |
+|  | …………………………………………………………………….. |
+|  | Lieu: ……………………………………………………………. |
+|  | Date: ……………………………………………………………. |
 |  | (Sceau ou cachet, selon le cas, de l’autorité) |
 
 Prorogation du certificat après l’inspection effectuée aux fins de son renouvellement (le cas échéant)
@@ -2883,7 +2883,7 @@ Déclaration de conformité du travail maritime – Partie I
 
 *(Note: la présente déclaration doit être annexée au certificat de travail maritime du navire)*
 
-Délivrée sous l’autorité de: ............................ *(insérer le nom de l’autorité compétente telle que définie à l’art. II, par. 1* a)*, de la Convention)*
+Délivrée sous l’autorité de: ………………………. *(insérer le nom de l’autorité compétente telle que définie à l’art. II, par. 1* a)*, de la Convention)*
 
 Le navire répondant aux caractéristiques suivantes:
 
@@ -2982,34 +2982,34 @@ Les mesures ci-après ont été établies par l’armateur dont le nom figure da
 
 (Veuillez mentionner ci-dessous les mesures établies pour assurer la conformité à chacun des éléments énoncés dans la partie I)
 
-- 1. Âge minimum (règle 1.1) ............................................................................. ◻
-- ...........................................................................................................................
-- 2. Certificat médical (règle 1.2) ....................................................................... ◻
-- ...........................................................................................................................
-- 3. Qualifications des gens de mer (règle 1.3) .................................................. ◻
-- ...........................................................................................................................
-- 4. Contrats d’engagement maritime (règle 2.1) ............................................... ◻
-- ...........................................................................................................................
-- 5. Recours à tout service de recrutement et de placement privé sous licence ou agréé ou réglementé (règle 1.4) ................................................................... ◻
-- ...........................................................................................................................
-- 6. Durée du travail ou du repos (règle 2.3) ..................................................... ◻
-- ...........................................................................................................................
-- 7. Effectifs du navire (règle 2.7) ...................................................................... ◻
-- ...........................................................................................................................
-- 8. Logement (règle 3.1) .................................................................................... ◻
-- ...........................................................................................................................
-- 9. Installations de loisirs à bord (règle 3.1) ...................................................... ◻
-- ...........................................................................................................................
-- 10. Alimentation et service de table (règle 3.2) ................................................. ◻
-- ...........................................................................................................................
-- 11. Santé et sécurité et prévention des accidents (règle 4.3) ............................. ◻
-- ...........................................................................................................................
-- 12. Soins médicaux à bord (règle 4.1) ............................................................... ◻
-- ...........................................................................................................................
-- 13. Procédures de plainte à bord (règle 5.1.5) ................................................... ◻
-- ...........................................................................................................................
-- 14. Paiement des salaires (règle 2.2) .................................................................. ◻
-- ...........................................................................................................................
+- 1. Âge minimum (règle 1.1) ………………………………………………………………….. ◻
+- ……………………………………………………………………………………………………………
+- 2. Certificat médical (règle 1.2) …………………………………………………………….. ◻
+- ……………………………………………………………………………………………………………
+- 3. Qualifications des gens de mer (règle 1.3) ………………………………………….. ◻
+- ……………………………………………………………………………………………………………
+- 4. Contrats d’engagement maritime (règle 2.1) ……………………………………….. ◻
+- ……………………………………………………………………………………………………………
+- 5. Recours à tout service de recrutement et de placement privé sous licence ou agréé ou réglementé (règle 1.4) …………………………………………………………. ◻
+- ……………………………………………………………………………………………………………
+- 6. Durée du travail ou du repos (règle 2.3) …………………………………………….. ◻
+- ……………………………………………………………………………………………………………
+- 7. Effectifs du navire (règle 2.7) ……………………………………………………………. ◻
+- ……………………………………………………………………………………………………………
+- 8. Logement (règle 3.1) ………………………………………………………………………… ◻
+- ……………………………………………………………………………………………………………
+- 9. Installations de loisirs à bord (règle 3.1) ……………………………………………… ◻
+- ……………………………………………………………………………………………………………
+- 10. Alimentation et service de table (règle 3.2) …………………………………………. ◻
+- ……………………………………………………………………………………………………………
+- 11. Santé et sécurité et prévention des accidents (règle 4.3) ……………………….. ◻
+- ……………………………………………………………………………………………………………
+- 12. Soins médicaux à bord (règle 4.1) ……………………………………………………… ◻
+- ……………………………………………………………………………………………………………
+- 13. Procédures de plainte à bord (règle 5.1.5) …………………………………………… ◻
+- ……………………………………………………………………………………………………………
+- 14. Paiement des salaires (règle 2.2) ………………………………………………………… ◻
+- ……………………………………………………………………………………………………………
 - 15. Garantie financière pour rapatriement (règle 2.5) ◻
 -
 - 16. Garantie financière relative à la responsabilité de l’armateur (règle 4.2) ◻
@@ -3072,13 +3072,13 @@ Il est certifié, aux fins du par. 7 de la norme A5.1.3 de la Convention, que:
 - c) le capitaine est averti des prescriptions de la Convention et des obligations relatives à sa mise en œuvre;
 - d) les informations requises ont été présentées à l’autorité compétente ou à l’organisme reconnu en vue de l’établissement d’une déclaration de conformité du travail maritime.
 
-Le présent certificat est valide jusqu’au .................................., sous réserve d’inspections effectuées conformément aux dispositions des normes A5.1.3 et A5.1.4 de la Convention.
+Le présent certificat est valide jusqu’au ……………………………., sous réserve d’inspections effectuées conformément aux dispositions des normes A5.1.3 et A5.1.4 de la Convention.
 
-Date de l’inspection visée au point a) ci-dessus ...........................................................
+Date de l’inspection visée au point a) ci-dessus …………………………………………………..
 
-Établi à ……………......………............. le ..................................................................
+Établi à ……………………………………. le …………………………………………………………
 
-Signature du fonctionnaire dûment autorisé ayant établi le présent certificat provisoire ...............................................................................................................................
+Signature du fonctionnaire dûment autorisé ayant établi le présent certificat provisoire ……………………………………………………………………………………………………………….
 
 (Sceau ou cachet, selon le cas, de l’autorité qui délivre le certificat)
 
@@ -3174,7 +3174,7 @@ Les mesures ci-après ont été établies par l’armateur dont le nom figure da
 
 (Veuillez mentionner ci-dessous les mesures établies pour assurer la conformité à chacun des éléments énoncés dans la partie I)
 
-1. Âge minimum (règle 1.1) .................................................................................... ◻
+1. Âge minimum (règle 1.1) ………………………………………………………………………… ◻
 
 La date de naissance de chaque marin est mentionnée à côté de son nom sur le rôle d’équipage.
 
@@ -3182,15 +3182,15 @@ Le capitaine ou un officier agissant en son nom («l’officier compétent») v�
 
 Chaque marin de moins de 18 ans reçoit, au moment de son engagement, une note qui lui interdit de travailler de nuit ou d’effectuer les travaux jugés dangereux énumérés dans l’annexe (voir partie I, section 1) ou tout autre travail dangereux. Cette note prescrit également au marin de consulter l’officier compétent en cas de doute en la matière. L’officier compétent conserve une copie de la note portant la signature du marin au-dessous de la mention «reçu et lu» ainsi que la date du jour de signature.
 
-2. Certificat médical (règle 1.2) ............................................................................... ◻
+2. Certificat médical (règle 1.2) ……………………………………………………………………. ◻
 
 L’officier compétent conserve les certificats médicaux à titre strictement confidentiel, ainsi qu’une liste, élaborée sous sa responsabilité, qui indique pour chaque marin à bord: les fonctions, la date du certificat médical/des certificats médicaux en cours de validité ainsi que l’état de santé indiqué sur le certificat.
 
 En cas de doute quant à l’aptitude du marin à exercer une fonction ou des fonctions particulières, l’officier compétent consulte le médecin traitant du marin ou tout autre praticien qualifié et consigne un résumé de ses conclusions, ainsi que son nom, son numéro de téléphone et la date de la consultation.
 
-Champ d’application le 29 août 2023
+Champ d’application le 12 mai 2025
 
-| États parties | Ratification |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Afrique du Sud | 20 juin | 2013 | 20 juin | 2014 |
 | Albanie | 28 octobre | 2016 | 28 octobre | 2017 |
@@ -3214,12 +3214,14 @@ Champ d’application le 29 août 2023
 | Chine | 12 novembre | 2015 | 12 novembre | 2016 |
 | Hong Kong | 6 août | 2018 | 20 décembre | 2018 |
 | Chypre | 20 juillet | 2012 | 20 août | 2013 |
+| Comores | 18 février | 2024 | 18 février | 2025 |
 | Congo (Brazzaville) | 26 mars | 2014 | 26 mars | 2015 |
 | Corée (Sud) | 9 janvier | 2014 | 9 janvier | 2015 |
 | Croatie | 12 février | 2010 | 20 août | 2013 |
 | Danemark | 23 juin | 2011 | 20 août | 2013 |
 | Îles Féroé | 9 juillet | 2013 | 9 juillet | 2014 |
 | Djibouti | 20 juillet | 2018 | 20 juillet | 2019 |
+| Égypte | 7 juin | 2024 | 7 juin | 2025 |
 | Espagne | 4 février | 2010 | 20 août | 2013 |
 | Estonie | 5 mai | 2016 | 5 mai | 2017 |
 | Éthiopie | 28 mars | 2019 | 28 mars | 2020 |
@@ -3228,11 +3230,15 @@ Champ d’application le 29 août 2023
 | France | 28 février | 2013 | 28 février | 2014 |
 | Nouvelle-Calédonie | 28 février | 2013 | 28 février | 2014 |
 | Gabon | 25 septembre | 2014 | 25 septembre | 2015 |
+| Gambie | 9 novembre | 2018 | 9 novembre | 2019 |
+| Géorgie | 14 février | 2024 | 14 février | 2025 |
 | Ghana | 16 août | 2013 | 16 août | 2014 |
 | Grèce | 4 janvier | 2013 | 4 janvier | 2014 |
 | Grenade | 12 novembre | 2018 | 12 novembre | 2019 |
+| Guinée-Bissau | 10 juin | 2024 | 10 juin | 2025 |
 | Honduras | 6 juin | 2016 | 6 juin | 2017 |
 | Hongrie | 31 juillet | 2013 | 31 juillet | 2014 |
+| Îles Cook | 18 décembre | 2019 | 18 décembre | 2020 |
 | Îles Marshall | 25 septembre | 2007 | 20 août | 2013 |
 | Inde | 9 octobre | 2015 | 9 octobre | 2016 |
 | Indonésie | 12 juin | 2017 | 12 juin | 2018 |
@@ -3265,7 +3271,6 @@ Champ d’application le 29 août 2023
 | Nigéria | 18 juin | 2013 | 18 juin | 2014 |
 | Norvège | 10 février | 2009 | 20 août | 2013 |
 | Nouvelle-Zélande <sup>a</sup> | 9 mars | 2016 | 9 mars | 2017 |
-| Îles Cook | 18 décembre | 2019 | 18 décembre | 2020 |
 | Oman | 29 mars | 2022 | 29 mars | 2023 |
 | Palaos | 29 mai | 2012 | 20 août | 2013 |
 | Panama | 6 février | 2009 | 20 août | 2013 |
@@ -3294,8 +3299,8 @@ Champ d’application le 29 août 2023
 | Slovénie | 15 avril | 2016 | 15 avril | 2017 |
 | Soudan | 4 octobre | 2019 | 4 octobre | 2020 |
 | Sri Lanka | 12 janvier | 2017 | 12 janvier | 2018 |
-| Suisse | 21 février | 2011 | 20 août | 2013 |
 | Suède | 12 juin | 2012 | 20 août | 2013 |
+| Suisse | 21 février | 2011 | 20 août | 2013 |
 | Syrie | 6 avril | 2023 | 6 avril | 2024 |
 | Tanzanie | 3 avril | 2019 | 3 avril | 2020 |
 | Thaïlande | 7 juin | 2016 | 7 juin | 2017 |

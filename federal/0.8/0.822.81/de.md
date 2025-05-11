@@ -4,8 +4,8 @@ sr: "0.822.81"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/530"
 title: "Seearbeitsübereinkommen, 2006 vom 23. Februar 2006 (mit Regeln und Code sowie Anhängen)"
 lang: "de"
-version: "2024-12-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/530/20241223/de/xml/fedlex-data-admin-ch-eli-cc-2013-530-20241223-de-xml.xml"
+version: "2025-05-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/530/20250512/de/xml/fedlex-data-admin-ch-eli-cc-2013-530-20250512-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 21. Februar 2011
 
 Für die Schweiz in Kraft getreten am 20. August 2013
 
-(Stand am 23. Dezember 2024)
+(Stand am 12. Mai 2025)
 
 Die Allgemeine Konferenz der Internationalen Arbeitsorganisation (IAO)
 
@@ -2953,10 +2953,11 @@ Die ärztlichen Zeugnisse werden vom zuständigen Offizier streng vertraulich ge
 
 Bei Zweifel an der Tauglichkeit des Betreffenden für eine bestimmte Aufgabe/für bestimmte Aufgaben konsultiert der zuständige Offizier den Hausarzt des Betreffenden oder einen anderen qualifizierten Arzt und verzeichnet eine Zusammenfassung dessen Schlussfolgerungen sowie dessen Namen, dessen Telefonnummer und das Datum der Konsultation.
 
-Geltungsbereich am 29. August 2023
+Geltungsbereich am 12. Mai 2025
 
-| Vertragsstaaten | Ratifikation |  | Inkrafttreten |  |
+| Vertragsstaaten | Ratifikation <br>Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
+| Ägypten | 7. Juni | 2024 | 7. Juni | 2025 |
 | Albanien | 28. Oktober | 2016 | 28. Oktober | 2017 |
 | Algerien | 22. Juli | 2016 | 22. Juli | 2017 |
 | Antigua und Barbuda | 11. August | 2011 | 20. August | 2013 |
@@ -2975,6 +2976,7 @@ Geltungsbereich am 29. August 2023
 | Chile | 22. Februar | 2018 | 22. Februar | 2019 |
 | China | 12. November | 2015 | 12. November | 2016 |
 | Hongkong | 6. August | 2018 | 20. Dezember | 2018 |
+| Cook-Inseln | 18. Dezember | 2019 | 18. Dezember | 2020 |
 | Dänemark | 23. Juni | 2011 | 20. August | 2013 |
 | Färöer | 9. Juli | 2013 | 9. Juli | 2014 |
 | Deutschland | 16. August | 2013 | 16. August | 2014 |
@@ -2985,9 +2987,12 @@ Geltungsbereich am 29. August 2023
 | Frankreich | 28. Februar | 2013 | 28. Februar | 2014 |
 | Neukaledonien | 28. Februar | 2013 | 28. Februar | 2014 |
 | Gabun | 25. September | 2014 | 25. September | 2015 |
+| Gambia | 9. November | 2018 | 9. November | 2019 |
+| Georgien | 14. Februar | 2024 | 14. Februar | 2025 |
 | Ghana | 16. August | 2013 | 16. August | 2014 |
 | Grenada | 12. November | 2018 | 12. November | 2019 |
 | Griechenland | 4. Januar | 2013 | 4. Januar | 2014 |
+| Guinea-Bissau | 10. Juni | 2024 | 10. Juni | 2025 |
 | Honduras | 6. Juni | 2016 | 6. Juni | 2017 |
 | Indien | 9. Oktober | 2015 | 9. Oktober | 2016 |
 | Indonesien | 12. Juni | 2017 | 12. Juni | 2018 |
@@ -3003,6 +3008,7 @@ Geltungsbereich am 29. August 2023
 | Kap Verde | 6. Oktober | 2015 | 6. Oktober | 2016 |
 | Kiribati | 24. Oktober | 2011 | 20. August | 2013 |
 | Kenia | 31. Juli | 2014 | 31. Juli | 2015 |
+| Komoren | 18. Februar | 2024 | 18. Februar | 2025 |
 | Kongo (Brazzaville) | 26. März | 2014 | 26. März | 2015 |
 | Korea (Süd-) | 9. Januar | 2014 | 9. Januar | 2015 |
 | Kroatien | 12. Februar | 2010 | 20. August | 2013 |
@@ -3023,7 +3029,6 @@ Geltungsbereich am 29. August 2023
 | Mosambik | 25. Mai | 2021 B | 25. Mai | 2022 |
 | Myanmar | 25. Mai | 2016 | 25. Mai | 2017 |
 | Neuseeland <sup>a</sup> | 9. März | 2016 | 9. März | 2017 |
-| Cook-Inseln | 18. Dezember | 2019 | 18. Dezember | 2020 |
 | Nicaragua | 20. Dezember | 2013 | 20. Dezember | 2014 |
 | Niederlande | 13. Dezember | 2011 | 20. August | 2013 |
 | Curaçao | 14. April | 2015 | 14. April | 2015 |
