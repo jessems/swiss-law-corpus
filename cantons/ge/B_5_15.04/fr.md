@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 15.04"
 title: "Règlement instituant une commission de réexamen en matière d'évaluation des fonctions"
 lang: "fr"
-version: "2023-08-29"
-source: "https://www.lexfind.ch/tolv/232831/fr"
+version: "2025-05-14"
+source: "https://www.lexfind.ch/tolv/252113/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31461"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE B 5 15.04: Règlement instituant une commission de réexamen en matière d�
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 29 août 2023
+Dernières modifications au 14 mai 2025
 
 Règlement instituant une
 commission de réexamen en
@@ -48,11 +48,12 @@ Organisation
 Art. 2
 Composition
 1 La commission est désignée pour une période de 5 ans par le collège des secrétaires généraux. (7)
-2 Elle est composée de 6 membres désignés parmi les secrétaires généraux, les responsables des ressources
-humaines ou les hauts fonctionnaires en activité ou à la retraite.(3)
+2 Elle est composée de 12 membres au maximum, désignés parmi les secrétaires générales et secrétaires
+généraux, les responsables des ressources humaines, les cadres supérieures et cadres supérieurs ou les
+cadres intermédiaires en activité ou à la retraite.(10)
 3 Elle siège à 3 membres.(3)
-4 Le collège des secrétaires généraux nomme, parmi les membres désignés, le président et le vice-président
-de la commission pour une durée de 2 ans, le vice-président devenant président à son tour.(3)
+4 Le collège des secrétaires généraux nomme, parmi les membres désignés, la présidente ou le président et la
+vice-présidente ou le vice-président de la commission pour une durée de 30 mois, la vice-présidente ou le viceprésident assumant à son tour la présidence.(10)
 5 Le département des finances, des ressources humaines et des affaires extérieures (9) assure le secrétariat de
 la commission.(3)
 6 Le président convoque la commission en fonction des dossiers à traiter et prend toutes les dispositions
@@ -71,13 +72,15 @@ Objet
 Sont susceptibles d’opposition toutes les décisions relatives à l’évaluation des fonctions mentionnées à l’article
 1 à l’exclusion des décisions prises lors de l’engagement.
 Art. 5(4)
+
 Opposants
-Peuvent faire opposition les membres du personnel de l'Etat et des établissements publics médicaux intéressés
-à titre individuel ou collectif pour la fonction qui les concerne ainsi que le département, l'établissement concerné
-ou le Grand Conseil, ce dernier étant représenté par son bureau.
+
 Source SILGENEVE PUBLIC, 1
 
 rsGE B 5 15.04: Règlement instituant une commission de réexamen en matière d’évaluation des ...
+Peuvent faire opposition les membres du personnel de l'Etat et des établissements publics médicaux intéressés
+à titre individuel ou collectif pour la fonction qui les concerne ainsi que le département, l'établissement concerné
+ou le Grand Conseil, ce dernier étant représenté par son bureau.
 
 Chapitre IV
 
@@ -104,7 +107,7 @@ Etablissement des faits
 3 La commission doit entendre également le département ou l’établissement concerné et le service d’évaluation
 des fonctions.(2)
 4 La commission peut procéder à l’audition de toute autre personne susceptible de lui fournir des informations
-complémentaires, en particulier, un membre de la direction générale de l’office du personnel de l’Etat.(2)
+complémentaires, en particulier, un membre de la direction générale de l’office du personnel de l’Etat. (2)
 Art. 10
 Consultation
 Chaque partie peut consulter le dossier soumis à la commission.
@@ -135,15 +138,16 @@ Dispositions finales et transitoires
 Art. 15
 Entrée en vigueur
 Le présent règlement entre en vigueur le 17 avril 1982.
-Art. 16(1) Dispositions transitoires
-Le présent règlement n’est pas applicable aux oppositions pendantes devant la commission au moment de son
-entrée en vigueur. Ces dernières restent soumises aux anciennes règles.
-Art. 17
+Art. 16(1)
 
-Clause abrogatoire
+Dispositions transitoires
 Source SILGENEVE PUBLIC, 2
 
 rsGE B 5 15.04: Règlement instituant une commission de réexamen en matière d’évaluation des ...
+Le présent règlement n’est pas applicable aux oppositions pendantes devant la commission au moment de son
+entrée en vigueur. Ces dernières restent soumises aux anciennes règles.
+Art. 17
+Clause abrogatoire
 Le règlement instituant une commission de recours en matière d’évaluation des fonctions, du 27 juin 1979, est
 abrogé.
 
@@ -168,6 +172,7 @@ n.t. : 2/2, 10A
 7. n.t. : 2/1
 8. n.t. : rectification selon 7C/1, B 2 05 (2/5)
 9. n.t. : rectification selon 7C/1, B 2 05 (2/5)
+10. n.t. : 2/2, 2/4
 
 Date
 d'adoption
@@ -197,6 +202,7 @@ vigueur
 16.12.2015
 04.09.2018
 29.08.2023
+07.05.2025
 
 09.11.2002
 12.05.2005
@@ -204,5 +210,6 @@ vigueur
 19.12.2015
 04.09.2018
 29.08.2023
+14.05.2025
 
 Source SILGENEVE PUBLIC, 3
