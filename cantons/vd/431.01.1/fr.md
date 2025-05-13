@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "431.01.1"
 title: "RÈGLEMENT d'application de la loi du 15 septembre 1999 sur la statistique cantonale"
 lang: "fr"
-version: "2022-08-01"
-source: "https://www.lexfind.ch/tolv/219920/fr"
+version: "2025-05-14"
+source: "https://www.lexfind.ch/tolv/253038/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21895"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.08.2022 (Actuelle)
-Document généré le : 01.08.2022
+Entrée en vigueur dès le 14.05.2025 (Actuelle)
+Document généré le : 20.05.2025
 
 RÈGLEMENT
 431.01.1
@@ -401,7 +401,7 @@ Entrée en vigueur
 
 immédiatement en vigueur.
 
-Annexes 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14
+Annexes 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15
 1. Enquêtes
 
 Modifié par le règlement du 05.05.2000 entré en vigueur le 05.05.2000
@@ -425,6 +425,7 @@ Modifié par le arrêté du 12.08.2009 entré en vigueur le 01.09.2009
 12 Modifié par le arrêté du 07.09.2011 entré en vigueur le 01.09.2011
 13 Modifié par le arrêté du 19.09.2012 entré en vigueur le 01.10.2012
 14 Modifié par le arrêté du 13.04.2022 entré en vigueur le 13.04.2022
+15 Modifié par le arrêté du 14.05.2025 entré en vigueur le 14.05.2025
 1
 2
 
@@ -1821,3 +1822,85 @@ Fiche no 26
 Adoptée par le Conseil d’Etat le 13.04.2022
 
 31/31
+
+ANNEXE 1
+Enquêtes réalisées en application des articles 8 et 9
+de la loi sur la statistique cantonale
+(Annexe au règlement d’application du 7 février 2000
+de la loi sur la statistique cantonale)
+
+Organe responsable de l'enquête
+
+Statistique Vaud (StatVD)
+
+Définition de l'enquête
+
+Enquête statistique auprès des municipales et
+municipaux démissionnaires
+
+Objet de l'enquête
+
+Classe d’âges, sexe, profession et situation
+professionnelle, commune, fonction exercée,
+sources de satisfaction et d’insatisfaction dans la
+fonction, raisons ayant motivé la démission
+
+Type et méthode de l'enquête
+
+Enquête directe exhaustive par questionnaire en
+ligne
+
+Responsable du traitement
+
+StatVD
+
+Milieux interrogés
+
+Municipales et municipaux ayant démissionné au
+cours de la législature 2021-2026
+
+Renseignement
+
+Facultatif
+
+Date de l'enquête
+
+Printemps-été 2025
+
+Périodicité
+
+Unique
+
+Milieu participant à l'enquête
+
+Union des communes vaudoises (UCV),
+Association des communes vaudoises (AdCV)
+
+Dispositions particulières
+
+Afin de permettre d’envoyer le questionnaire à
+l’adresse actuelle des personnes enquêtées, la
+Direction générale de la fiscalité (DGF) transmet
+à StatVD un extrait du registre cantonal des
+personnes (RCPers) contenant les noms, prénoms,
+date de naissance, sexe et adresse postale ainsi
+qu’une mise à jour à une date la plus proche
+possible de l’envoi de l’enquête. Ces extraits
+seront détruits dès la fin de l’enquête.
+
+Coût de l’enquête pour le canton
+
+30 jours équivalents plein temps
+
+But de l’enquête
+
+Connaître les motifs des démissions des
+municipales et municipaux afin de pouvoir mettre
+en place des mesures permettant de diminuer le
+taux de rotation des municipales et municipaux.
+
+2
+
+Fiche n° 27
+
+Adoptée par le Conseil d’Etat le 14.05.2025
