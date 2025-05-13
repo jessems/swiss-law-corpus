@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 20.01"
 title: "Règlement sur les commissions officielles"
 lang: "fr"
-version: "2025-02-01"
-source: "https://www.lexfind.ch/tolv/250530/fr"
+version: "2025-05-14"
+source: "https://www.lexfind.ch/tolv/252114/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31856"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE A 2 20.01: Règlement sur les commissions officielles (RCOf)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er février 2025
+Dernières modifications au 14 mai 2025
 
 Règlement sur les commissions
 officielles
@@ -181,7 +181,7 @@ b) la commission cantonale d'indication;
 c) la commission consultative de la politique d'asile;
 d) la commission consultative en matière de bourses et prêts d’études;(70)
 e) le conseil consultatif de la culture;(70)
-f) la commission cantonale d'accès à la culture;(70)
+f) la commission cantonale consultative d'accès à la culture;(80)
 g) la commission consultative du Fonds cantonal d'art contemporain;(70)
 h) le conseil consultatif du sport;(70)
 i) la commission cantonale d’aide au sport;(70)
@@ -681,6 +681,7 @@ n.t. : 25/4, 28/3
 77. n. : 5/hh
 78. n. : 5/ii
 79. n. : 5/jj
+80. n.t. : 8/f
 
 17.10.2018
 28.11.2018
@@ -753,6 +754,7 @@ n.t. : 25/4, 28/3
 11.12.2024
 15.01.2025
 15.01.2025
+07.05.2025
 
 01.01.2024
 29.05.2024
@@ -761,5 +763,6 @@ n.t. : 25/4, 28/3
 01.01.2025
 22.01.2025
 01.02.2025
+14.05.2025
 
 Source SILGENEVE PUBLIC, 9
