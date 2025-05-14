@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "257.110"
 title: "Verordnung über die Durchführung des polizeilichen Ermittlungsverfahrens bei Vergehen und Übertretungen"
 lang: "de"
-version: "2024-04-01"
-source: "https://www.lexfind.ch/tolv/247030/de"
+version: "2025-05-15"
+source: "https://www.lexfind.ch/tolv/252111/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3060"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Strafprozess / Rechtshilfe / Opferhilfe
 
 Verordnung über die Durchführung des polizeilichen
 Ermittlungsverfahrens bei Vergehen und Übertretungen
-Vom 21. Dezember 2010 (Stand 1. April 2024)
+Vom 21. Dezember 2010 (Stand 15. Mai 2025)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf Art. 14 Abs. 4 und Art. 17 Abs. 1 der Schweizerischen Strafprozessordnung (Strafprozessordnung, StPO) vom 5. Oktober 2007 1) sowie §§ 7, 12, 19 und 28 des Gesetzes über die Einführung der Schweizerischen Strafprozessordnung (EG StPO) vom 13. Oktober 2010 2),
 beschliesst:
@@ -221,6 +221,16 @@ Inhalt geändert
 
 KB 16.03.2024
 
+06.05.2025
+
+15.05.2025
+
+Anhang 2
+
+Inhalt geändert
+
+KB 10.05.2025
+
 3
 
 257.110
@@ -297,6 +307,16 @@ Anhang 2
 Inhalt geändert
 
 KB 16.03.2024
+
+Anhang 2
+
+06.05.2025
+
+15.05.2025
+
+Inhalt geändert
+
+KB 10.05.2025
 
 Anhang 3
 
@@ -491,26 +511,18 @@ Konkursamt)
 
 Stawa
 
-Berufsbildungsgesetz (SR 412.10)
-
-62, 63
-
-ED
-
-Bundesgesetz über den Natur- und
-Heimatschutz (SR 451)
-
-24a
-
-JSD, BVD
-
 Bundeserlasse
 Ausländer- und Integrationsgesetz
 (SR 142.20)
 
+Bundesgesetz
+3
+über das Verbot der Verhüllung des Gesichts (SR 311.6)
 1)
 
-Fassung vom 12. März 2024, in Kraft seit 1. April 2024 (KB 16.03.2024)
+JSD
+
+Fassung vom 6. Mai 2025, in Kraft seit 15. Mai 2025 (KB 10.05.2025)
 
 1
 
@@ -523,6 +535,19 @@ Erlass
 Artikel / §
 
 Zuständige Behörde
+
+Berufsbildungsgesetz (SR 412.10)
+
+62, 63
+
+ED
+
+Bundesgesetz über den Natur- und
+Heimatschutz (SR 451)
+
+24a
+
+JSD, BVD
 
 Tierschutzgesetz (SR 455)
 
@@ -652,23 +677,11 @@ JSD, Stawa
 
 Stawa
 
-Heilmittelgesetz (SR 812.21)
-
 87 Abs. 1 und 3
 
 GD
 
-Chemikaliengesetz (SR 813.1)
-
-50
-
-JSD, GD
-
-Umweltschutzgesetz (SR 814.01)
-
-61
-
-WSU
+Heilmittelgesetz (SR 812.21)
 
 2
 
@@ -681,6 +694,18 @@ Erlass
 Artikel / §
 
 Zuständige Behörde
+
+Chemikaliengesetz (SR 813.1)
+
+50
+
+JSD, GD
+
+Umweltschutzgesetz (SR 814.01)
+
+61
+
+WSU
 
 61 Abs. 1 lit. d und e sowie
 61 Abs. 1 lit. d und e in Verbindung mit 61 Abs. 2
@@ -816,13 +841,6 @@ Psychologieberufegesetz (SR 935.81)
 
 GD
 
-Sprengstoffgesetz (SR 941.41)
-
-37 Ziff. 1 (Übertretungen)
-und Ziff. 2
-
-JSD
-
 3
 
 Anhang 2 257.110
@@ -834,6 +852,13 @@ Erlass
 Artikel / §
 
 Zuständige Behörde
+
+Sprengstoffgesetz (SR 941.41)
+
+37 Ziff. 1 (Übertretungen)
+und Ziff. 2
+
+JSD
 
 38 Ziff. 1 (Übertretungen)
 und Ziff. 2
@@ -938,14 +963,6 @@ JSD
 
 JSD, BVD, WSU
 
-14 Abs. 1 lit. b
-
-JSD, WSU
-
-15
-
-JSD
-
 Kantonale Erlasse
 
 4
@@ -959,6 +976,14 @@ Erlass
 Artikel / §
 
 Zuständige Behörde
+
+14 Abs. 1 lit. b
+
+JSD, WSU
+
+15
+
+JSD
 
 16 Abs. 1 lit. a und b
 
@@ -1077,18 +1102,6 @@ Einführungsgesetz zum Bundesgesetz 10
 
 JSD
 
-Gesetz betreffend die Erhebung einer
-Gasttaxe (SG 650.400)
-
-15
-
-WSU
-
-Gesetz über die Nutzung des öffentli-
-
-48
-
-BVD
 5
 
 Anhang 2 257.110
@@ -1100,6 +1113,19 @@ Erlass
 Artikel / §
 
 Zuständige Behörde
+
+Gesetz betreffend die Erhebung einer
+Gasttaxe (SG 650.400)
+
+15
+
+WSU
+
+Gesetz über die Nutzung des öffentlichen Raumes (SG 724.100)
+
+48
+
+BVD
 
 Bau- und Planungsgesetz (SG 730.100)
 
@@ -1196,7 +1222,7 @@ Kantonsforstingenieur,
 Gemeinden Bettingen und
 Riehen
 
-Wildtier- und Jagdgesetz
+Wildtier- und Jagdgesetz (SG 912.200)
 
 41
 
@@ -1218,6 +1244,18 @@ Strassenverkehrsverordnung
 
 JSD
 
+6
+
+Anhang 2 257.110
+
+Durchführung des polizeilichen Ermittlungsverfahrens: Verordnung
+
+Erlass
+
+Artikel / §
+
+Zuständige Behörde
+
 Zufahrtsverordnung (SG 952.300)
 
 11
@@ -1227,20 +1265,6 @@ JSD
 Parkraumbewirtschaftung (SG 952.560) 20
 
 JSD
-
-chen Raumes (SG 724.100)
-
-6
-
-Durchführung des polizeilichen Ermittlungsverfahrens: Verordnung
-
-Erlass
-
-Artikel / §
-
-Anhang 2 257.110
-
-Zuständige Behörde
 
 Interkantonale Vereinbarungen (Konkordate)
 Interkantonale Vereinbarung über die
@@ -1255,69 +1279,6 @@ Rheinhafen-Vertrag (SG 955.400)
 35
 
 Schweizerische Rheinhäfen (SRH)
-
-Ordnung betreffend Gartenarbeiten mit
-motorisch betriebenen Geräten
-(BeE 253.150)
-
-Übertretungen
-
-Gemeinde Bettingen
-
-Strassen- und Kanalisationsordnung
-(BeE 750.100)
-
-18
-
-Gemeinde Bettingen
-
-Abfallordnung (BeE 786.100)
-
-25
-
-Gemeinde Bettingen
-
-Reglement zum Schutz von Ort, Feld,
-Wald und Flur (RiE 253.100)
-
-Übertretungen
-
-Gemeinde Riehen
-
-Allmendordnung (RiE 724.100)
-
-14 Abs. 2
-
-Gemeinde Riehen
-
-Reglement über die Strassenreinigung
-in der Gemeinde Riehen (RiE 727.200)
-
-9
-
-Gemeinde Riehen
-
-Strassen- und Kanalisationsordnung
-(RiE 750.100)
-
-19
-
-Gemeinde Riehen
-
-Wässerungsordnung für den Aubach
-und das Immenbächlein (RiE 771.200)
-
-7
-
-Gemeinde Riehen
-
-Abfallordnung (RiE 786.100)
-
-25
-
-Gemeinde Riehen
-
-Kommunale Erlasse
 
 Abkürzungen:
 BeE Gesetzessammlung der Einwohnergemeinde Bettingen
@@ -1340,16 +1301,9 @@ SG
 Systematische Gesetzessammlung des Kantons Basel-Stadt
 SR
 Systematische Sammlung des Bundesrechts
-7
-
-Durchführung des polizeilichen Ermittlungsverfahrens: Verordnung
-
-Anhang 2 257.110
-
 Stawa Staatsanwaltschaft des Kantons Basel-Stadt
 WSU Departement für Wirtschaft, Soziales und Umwelt
-
-8
+7
 
 Anhang 3 257.110
 
