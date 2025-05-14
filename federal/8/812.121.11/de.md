@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/363"
 title: "Verordnung des EDI vom 30. Mai 2011 über die Verzeichnisse der Betäubungsmittel, psychotropen Stoffe, Vorläuferstoffe und Hilfschemikalien (Betäubungsmittelverzeichnisverordnung, BetmVV-EDI)"
 short: "BetmVV-EDI"
 lang: "de"
-version: "2024-11-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/363/20241105/de/xml/fedlex-data-admin-ch-eli-cc-2011-363-20241105-de-xml-2.xml"
+version: "2025-05-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/363/20250515/de/xml/fedlex-data-admin-ch-eli-cc-2011-363-20250515-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des EDI <br>über die Verzeichnisse der Betäubungsmittel, <br>psycho
 
 (Betäubungsmittelverzeichnisverordnung, BetmVV-EDI)
 
-vom 30. Mai 2011 (Stand am 5. November 2024)
+vom 30. Mai 2011 (Stand am 15. Mai 2025)
 
 Das Eidgenössische Departement des Innern (EDI),
 
@@ -30,11 +30,11 @@ verordnet:
 
 <sup>2</sup>
 
-Betäubungsmittel, psychotrope Stoffe, Rohmaterialien und Erzeugnisse mit vermuteter betäubungsmittelähnlicher Wirkung nach Artikel 2*a* und Artikel 7 BetmG sind:
+Betäubungsmittel, psychotrope Stoffe, Rohmaterialien und Erzeugnisse mit vermuteter betäubungsmittelähnlicher Wirkung nach den Artikeln 2*a* und 7 BetmG sind:[^3]
 
 - a. die in den Verzeichnissen in den Anhängen 1–6 aufgeführten Stoffe;
-- b. die Salze, Ester, Ether und Stereoisomere der Stoffe nach Buchstabe a;
-- c. die Salze, Ester und Ether der Stereoisomere nach Buchstabe b;
+- b.[^4] die Salze, Ester, Ether, Carbamate und Stereoisomere der Stoffe nach Buchstabe a;
+- c.[^5] die Salze, Ester, Ether und Carbamate der Stereoisomere nach Buchstabe b;
 - d. Präparate, die Stoffe nach den Buchstaben a–c enthalten.
 
 <sup>3</sup>
@@ -64,7 +64,7 @@ Vorläuferstoffe und Hilfschemikalien nach Artikel 2*a* BetmG sind:
 
 Mohnstroh (Mohnkapseln, Mohnköpfe, Mohnstängel), das nicht zur Herstellung von Betäubungsmitteln dient, darf nur mit Bewilligung des Instituts ein- oder ausgeführt werden. Dessen Handel im Inland bedarf keiner Bewilligung.
 
-###### Art. 4[^3]
+###### Art. 4[^6]
 
 ###### Art. 5 Vorläuferstoffe
 
@@ -105,6 +105,7 @@ Anhang 1
 | **Acetylmethadol** [(±)-Isomer] | 7611746002000 | a |
 | **Acetyl-****alpha****-methylfentanyl** | 7611746240006 | a |
 | **Acrylfentanyl,** Acryloylfentanyl, N-(1-Phenethylpiperidin-4-yl)-N-phenylacrylamid | 7611746941194 | d |
+| **ADB-BUTINACA****<br>**N-[1-(aminocarbonyl)-2,2-dimethylpropyl]-1-butyl-1H-indazol-3-carboxamid | 7611746946465 | d |
 | **ADB-CHMINACA (MAB-CHMINACA)****,****<br>**N-[1-(Aminocarbonyl)-2,2-dimethylpropyl]-1-(cyclohexylmethyl)-1H-indazol-3-carboxamid,<br>N-[1-Amino-3,3-dimethyl-1-oxobutan-2-yl]-1-(cyclohexylmethyl)-1H-indazol-3-carboxamid | 7611746943273 | d |
 | **ADB-FUBINACA,**N-[1-(Aminocarbonyl)-2,2-dimethylpropyl]-1-[(4-fluorphenyl)methyl]-1H-indazol-3-carboxamid, N-[1-Amino-3,3-dimethyl-1-oxobutan-2-yl]-1-[(4-fluorphenyl)methyl]-1H-indazol-3-carboxamid | 7611746941699 | d |
 | **AH-7921,**3,4-Dichlor-N-[(1-dimethylamino)cyclohexylmethyl]benzamid | 7611746960867 | d |
@@ -116,6 +117,7 @@ Anhang 1
 | **Alphamethadol** | 7611746007005 | a |
 | **Alphaprodin** [(±)-Isomer; cis] | 7611746008002 | a |
 | **alpha-PHP, alpha-Pyrrolidinohexanophenon,****<br>**1-Phenyl-2-(pyrrolidin-1-yl)hexan-1-on | 7611746943396 | d |
+| **alpha-PiHP****<br>**4-methyl-1-phenyl-2-(pyrrolidin-1-yl)pentan-1-on | 7611746946625 | d |
 | **alpha-Pyrrolidinovalerophenon,**alpha-Pyrrolidinopentiophenon, alpha-PVP | 7611746958123 | d |
 | **Alprazolam** | 7611746165002 | b |
 | **AM-2201,**[1-(5-Fluorpentyl)-indol-3-yl]-(naphthalen-1-yl)methanon | 7611746960690 | d |
@@ -145,6 +147,7 @@ Anhang 1
 | **Bezitramid** | 7611746016007 | a |
 | **Brolamfetamin****<br>**siehe unter 4-Brom-2,5-dimethoxyamphetamin | 7611746137009 | d |
 | **Bromazepam** | 7611746170006 | b |
+| **Bromazolam**<br>8-Brom-1-methyl-6-phenyl-4*H*-[1,2,4]triazol[4,3-*a*][1,4]benzodiazepin | 7611746946762 | b |
 | **4-Brom-2,5-dimethoxyamphetamin** (DOB)<br>[(±)-Isomer] | 7611746137009 | d |
 | **4-Brom-2,5-dimethoxyphenylethylamin** (2C-B) | 7611746350002 | d |
 | **Brorphin****<br>**1-[1-[1-(4-Bromphenyl)ethyl]-piperidin-4-yl]-1,3-dihydro-2H-imidazol-2-on | 7611746013464 | d |
@@ -152,6 +155,7 @@ Anhang 1
 | **Buprenorphin** | 7611746017004 | a |
 | **Butalbital** | 7611746171003 | b |
 | **Butobarbital** | 7611746239000 | b |
+| **Butonitazen****<br>**N,N-Diethyl-2-[(4-butoxyphenyl)methyl]-5-nitro-1H-benzimidazol-1-ethanamin | 7611746946786 | d |
 | **1-Butyl-3-(1-Naphthoyl)indol**siehe unter JWH-073 | 7611746990901 | d |
 | **Butylon**siehe unter 2-Methylamino-1-(3,4-methylenedioxyphenyl)butan-1-on | 7611746990994 | d |
 | **Butyrfentanyl,**Butanoylfentanyl,N-Phenyl-N-(1-(2-phenylethyl)-4-piperidinyl)-butanamid | 7611746958673 | d |
@@ -177,6 +181,7 @@ Anhang 1
 | **2C-B****<br>**siehe unter 4-Brom-2,5-dimethoxyphenylethylamin | 7611746350002 | d |
 | **Cetobemidon** siehe unter Ketobemidon | 7611746058007 | a |
 | **Chlordiazepoxid** | 7611746174004 | b |
+| **3-Chlormethcathinon (3-CMC)****<br>**1-(3-Chlorphenyl)-2-(methylamino)propan-1-on | 7611746946175 | d |
 | **1-(2-Chlorphenyl)piperazin****<br>**siehe unter o-Chlorphenyl-piperazin | 7611746991045 | d |
 | **1-(3-Chlorphenyl)piperazin****<br>**siehe unter m-Chlorphenyl-piperazin | 7611746991038 | d |
 | **1-(4-Chlorphenyl)piperazin****<br>**siehe unter p-Chlorphenyl-piperazin | 7611746991021 | d |
@@ -197,7 +202,7 @@ Anhang 1
 | **Cocain** | 7611746021001 | a |
 | **Cocatinkturen** | 7611746999454 | a |
 | **Codein** *(unter Vorbehalt der Bestimmungen,**<br>die für codeinhaltige Präparate anwendbar sind)* | 7611746022008 | a |
-| **Codeinhaltige Präparate****<br>**sind von der Kontrolle teilweise ausgenommen, wenn <br>sie einen oder mehrere andere Bestandteile (Wirk- oder Hilfsstoff) und als Base berechnet je Einnahme-Einheit nicht mehr als 100 mg Codein oder in nicht abgeteilter Form höchstens 2,5 % Codein enthalten. Die Einteilung dieser Präparate in Abgabekategorien erfolgt durch das Institut (siehe Art. 40 Abs. 1–3 der Arzneimittelverordnung vom 21. Sept. 2018[^4]). |  | c |
+| **Codeinhaltige Präparate****<br>**sind von der Kontrolle teilweise ausgenommen, wenn <br>sie einen oder mehrere andere Bestandteile (Wirk- oder Hilfsstoff) und als Base berechnet je Einnahme-Einheit nicht mehr als 100 mg Codein oder in nicht abgeteilter Form höchstens 2,5 % Codein enthalten. Die Einteilung dieser Präparate in Abgabekategorien erfolgt durch das Institut (siehe Art. 40 Abs. 1–3 der Arzneimittelverordnung vom 21. Sept. 2018[^7]). |  | c |
 | **Codein-N-Oxid** | 7611746023005 | a |
 | **Codoxim** | 7611746024002 | a |
 | **Conocybe** siehe unter Halluzinogene Pilze | 7611746370000 | d |
@@ -265,6 +270,7 @@ Anhang 1
 | **Dimethylthiambuten** | 7611746030003 | a |
 | **N,N-Dimethyltryptamin**(DMT) | 7611746297000 | d |
 | **Dioxaphetylbutyrat** | 7611746037002 | a |
+| **Dipentylon**<br>1-(1,3-Benzodioxol-5-yl)-2-(dimethylamino)pentan-1-on N,N-Dimethylpentylon | 7611746946946 | d |
 | **Diphenidin**<br>1-(1,2-Diphenylethyl)piperidin | 7611746013938 | d |
 | **Diphenoxylat** | 7611746038009 | a |
 | **Dipipanon** | 7611746039006 | a |
@@ -281,6 +287,7 @@ Anhang 1
 | **Ecgonin und seine Ester und Derivate, die in Ecgonin oder Cocain verwandelt werden können** | 7611746041009 | a |
 | **Ephedron** siehe unter Methcathinon | 7611746331001 | d |
 | **Estazolam** | 7611746182009 | b |
+| **Etazen**<br>2-[(4-Ethoxyphenyl)methyl]-N,N-diethyl-1H-benzimidazole-1-ethanamin | 7611746947103 | d |
 | **Ethchlorvynol** | 7611746183006 | b |
 | **Ethinamat** | 7611746184003 | b |
 | **N-Ethylamphetamin**siehe unter Etilamfetamin | 7611746186007 | b |
@@ -299,6 +306,7 @@ Anhang 1
 | **Etilamfetamin** [(+)-Isomer] | 7611746186007 | b |
 | **Etizolam** | 7611746965459 | b |
 | **Etonitazen** | 7611746044000 | a |
+| **Etonitazepyn****<br>**2-[(4-Ethoxyphenyl)methyl]-5-nitro-1-(2-pyrrolidin-1-ylethyl)-1H-benzoimidazol | 7611746947264 | d |
 | **Etorphin** | 7611746045007 | a |
 | **Etoxeridin** | 7611746046004 | a |
 | **Etryptamin** | 7611746227007 | d |
@@ -312,6 +320,7 @@ Anhang 1
 | **Fludiazepam** | 7611746189008 | b |
 | **Flunitrazepam** | 7611746190004 | b |
 | **4-Fluorbutyrylfentanyl, Parafluorbutyrylfentanyl****,**N-(4-Fluorphenyl)-N-[1-(2-phenylethyl)piperidin-4-yl]butanamid | 7611746943327 | d |
+| **2-Fluordeschlorketamin****<br>**2-(2-Fluorphenyl)-2-(methylamino)cyclohexan-1-on 2-Fluorketamin | 7611746947424 | d |
 | **2-Fluorfentanyl, Ortho-fluorfentanyl****,****<br>**N-(2-Fluorphenyl)-N-[1-(2-phenylethyl)piperidin-4-yl]propanamid | 7611746943310 | d |
 | **4-Fluorisobutyrfentanyl,** N-(4-Fluorphenyl)-N-(1-phenethylpiperidin-4-yl)isobutyramid | 7611746941200 | d |
 | **4-Fluoroamphetamin** | 7611746991052 | d |
@@ -415,6 +424,7 @@ Anhang 1
 | **2-(Methylamino)-1-phenylpropan-1-on** <br>siehe unter Methcathinon | 7611746331001 | d |
 | **4-Methylaminorex** | 7611746999379 | d |
 | **N-Methyl-1-(1,3-benzodioxol-5-yl)-2-butylamin** <br>siehe unter alpha-Ethyl-N-methyl-3,4-methylendioxyamphetamin | 7611746976806 | d |
+| **2-Methyl-AP-237****<br>**1-{2-Methyl-4-[(2E)-3-phenylprop-2-en-1-yl]piperazin-1-yl}butan-1-on | 7611746947585 | d |
 | **Methyldesorphin** | 7611746066002 | a |
 | **Methyldihydromorphin** | 7611746067009 | a |
 | **3,4-Methylendioxyamphetamin** (MDA) [(±)-Isomer] | 7611746459002 | d |
@@ -424,6 +434,7 @@ Anhang 1
 | **3,4-Methylenedioxypyrovaleron**(MDPV) | 7611746990970 | d |
 | **alpha-Methylfentanyl** | 7611746068006 | a |
 | **3-Methylfentanyl** | 7611746997795 | a |
+| **3-Methylmethcathinon****<br>**2-(Methylamino)-1-(3-methylphenyl)propan-1-on | 7611746946144 | d |
 | **4-Methylmethcathinon**(Mephedron) | 7611746991007 | d |
 | **Methylon**siehe unter 3,4-Methylenedioxymethcathinon | 7611746990987 | d |
 | **Methylphenidat** | 7611746122005 | a |
@@ -449,6 +460,7 @@ Anhang 1
 | **MPPP** siehe unter 1-Methyl-4-phenyl-4-propionoxypiperidin | 7611746070009 | a |
 | **4-MTA** siehe unter 4-Methylthioamphetamin | 7611746354000 | d |
 | **MT-45,**1-Cyclohexyl-4-(1,2-diphenylethyl)piperazin | 7611746958130 | d |
+| **Muscimol****<br>**5-(Aminomethyl)-1,2-oxazol-3-ol Von der Kontrolle ausgenommen ist die industrielle und die wissenschaftliche Verwendung. Der private Gebrauch ist nicht von der Kontrolle ausgenommen. | 7611746949305 | a |
 | **Myrophin** | 7611746081005 | a |
 | **(Naphtalen-1-yl)(1-butyl-1H-indol-3-yl)methanon**siehe unter JWH-073 | 7611746990901 | d |
 | **(Naphtalen-1-yl)(1-hexyl-1H-indol-3-yl)methanon**siehe unter JWH-019 | 7611746990918 | d |
@@ -538,6 +550,7 @@ Anhang 1
 | **Proheptazin** | 7611746106005 | a |
 | **Properidin** | 7611746107002 | a |
 | **Propiram** | 7611746108009 | a |
+| **Protonitazen****<br>**N,N-Diethyl-5-nitro-2-[(4-propoxyphenyl)methyl]-1H-benzimidazol-1-ethanamin | 7611746947745 | d |
 | **Psilocin** | 7611746151005 | d |
 | **Psilocybe** siehe unter Halluzinogene Pilze | 7611746370000 | d |
 | **Psilocybin** | 7611746152002 | d |
@@ -727,6 +740,7 @@ Anhang 2
 | **Morphinmethobromid und andere Morphin****abkömmlinge mit fünfwertigem Stickstoff** | 7611746079002 | a |
 | **Morphin-N-oxid** | 7611746080008 | a |
 | **MPPP** <br>siehe unter 1-Methyl-4-phenyl-4-propionoxypiperidin | 7611746070009 | a |
+| **Muscimol****<br>**5-(Aminomethyl)-1,2-oxazol-3-ol Von der Kontrolle ausgenommen ist die industrielle und die wissenschaftliche Verwendung. Der private Gebrauch ist nicht von der Kontrolle ausgenommen. | 7611746949305 | a |
 | **Myrophin** | 7611746081005 | a |
 | **Nicocodin** | 7611746082002 | a |
 | **Nicodicodin** | 7611746083009 | a |
@@ -804,6 +818,7 @@ Anhang 3
 | **Barbital** | 7611746168003 | b |
 | **Benzphetamin** | 7611746169000 | b |
 | **Bromazepam** | 7611746170006 | b |
+| **Bromazolam** <br>8-Brom-1-methyl-6-phenyl-4*H*-[1,2,4]triazol[4,3-*a*][1,4]benzodiazepin | 7611746946762 | b |
 | **Brotizolam** | 7611746226000 | b |
 | **Butalbital** | 7611746171003 | b |
 | **Butobarbital** | 7611746239000 | b |
@@ -890,7 +905,7 @@ Anhang 4
 
 | Bezeichnung | GTIN | Verzeichnis |
 |---|---|---|
-| **Codeinhaltige Präparate** sind von der Kontrolle teilweise ausgenommen, wenn <br>sie einen oder mehrere andere Bestandteile (Wirk- oder Hilfsstoff) und als Base berechnet je Einnahme-Einheit nicht mehr als 100 mg Codein oder in nicht abgeteilter Form höchstens 2,5 % Codein enthalten. Die Einteilung dieser Präparate in Abgabekategorien erfolgt durch das Institut (siehe Art. 40 Abs. 1–3 der Arzneimittelverordnung vom 21. Sept. 2018[^5]). |  | c |
+| **Codeinhaltige Präparate** sind von der Kontrolle teilweise ausgenommen, wenn <br>sie einen oder mehrere andere Bestandteile (Wirk- oder Hilfsstoff) und als Base berechnet je Einnahme-Einheit nicht mehr als 100 mg Codein oder in nicht abgeteilter Form höchstens 2,5 % Codein enthalten. Die Einteilung dieser Präparate in Abgabekategorien erfolgt durch das Institut (siehe Art. 40 Abs. 1–3 der Arzneimittelverordnung vom 21. Sept. 2018[^8]). |  | c |
 | **Dextropropoxyphenhaltige Präparate** sind von der Kontrolle teilweise ausgenommen, wenn sie zur oralen Anwendung bestimmt sind und die Dosis als Base berechnet je Einnahme-Einheit nicht mehr als <br>135 mg Dextropropoxyphen beträgt oder die Konzentration in nicht abgeteilter Form 2,5 % Dextropropoxyphen nicht übersteigt. Sie dürfen keine anderen Betäubungsmittel oder psychotropen Stoffe enthalten. Die Einteilung dieser Präparate in Abgabekategorien erfolgt durch das Institut (siehe Art. 40 Abs. 1–3 der Arzneimittelverordnung vom 21. Sept. 2018). |  | c |
 | **Difenoxinhaltige Präparate** sind von der Kontrolle teilweise ausgenommen, wenn sie als Base berechnet je Abgabe-Einheit höchstens <br>0,5 mg Difenoxin und eine mindestens 5 % der Difenoxin-Menge entsprechende Menge Atropinsulfat enthalten. Die Einteilung dieser Präparate in Abgabekategorien erfolgt durch das Institut (siehe Art. 40 Abs. 1–3 der Arzneimittelverordnung vom 21. Sept. 2018). |  | c |
 | **Dihydrocodeinhaltige Präparate** sind von der Kontrolle teilweise ausgenommen, wenn sie einen oder mehrere andere Bestandteile (Wirk- oder Hilfsstoff) und als Base berechnet je Einnahme-Einheit nicht mehr als 100 mg Dihydrocodein oder in nicht abgeteilter Form höchstens 2,5 % Dihydrocodein enthalten. Die Einteilung dieser Präparate in Abgabekategorien erfolgt durch das Institut (siehe Art. 40 Abs. 1–3 der Arzneimittelverordnung vom 21. Sept. 2018). |  | c |
@@ -911,10 +926,12 @@ Anhang 5
 | **AB-PINACA****,** N-[1-(Aminocarbonyl)-2-methylpropyl]-1-pentyl-1H-indazolyl-3-carboxamid | 7611746941248 | d |
 | **Acetylfentanyl,**N-[1-(2-phenylethyl)-4-piperidyl]-N-phenylacetamid | 7611746960522 | d |
 | **Acrylfentanyl****,**Acryloylfentanyl, N-(1-Phenethylpiperidin-4-yl)-N-phenylacrylamid | 7611746941194 | d |
+| **ADB-BUTINACA****<br>**N-[1-(aminocarbonyl)-2,2-dimethylpropyl]-1-butyl-1H-indazol-3-carboxamid | 7611746946465 | d |
 | **ADB-CHMINACA (MAB-CHMINACA)****,****<br>**N-[1-(Aminocarbonyl)-2,2-dimethylpropyl]-1-(cyclohexylmethyl)-1H-indazol-3-carboxamid,<br>N-[1-Amino-3,3-dimethyl-1-oxobutan-2-yl]-1-(cyclohexylmethyl)-1H-indazol-3-carboxamid | 7611746943273 | d |
 | **ADB-FUBINACA,**N-[1-(Aminocarbonyl)-2,2-dimethylpropyl]-1-[(4-fluorphenyl)methyl]-1H-indazol-3-carboxamid, N-[1-Amino-3,3-dimethyl-1-oxobutan-2-yl]-1-[(4-fluorphenyl)methyl]-1H-indazol-3-carboxamid | 7611746941699 | d |
 | **AH-7921,**(3,4-Dichlor-N-[(1-dimethylamino)cyclohexylmethyl]benzamid | 7611746960867 | d |
 | **alpha-PHP, alpha-Pyrrolidinohexanophenon,**<br>1-Phenyl-2-(pyrrolidin-1-yl)hexan-1-on | 7611746943396 | d |
+| **alpha-PiHP****<br>**4-methyl-1-phenyl-2-(pyrrolidin-1-yl)pentan-1-on | 7611746946625 | d |
 | **alpha-Pyrrolidinovalerophenon,**alpha-Pyrrolidinopentiophenon, alpha-PVP | 7611746958123 | d |
 | **AM-2201,**[1-(5-Fluorpentyl)-indol-3-yl]-(naphthalen-1-yl)methanon | 7611746960690 | d |
 | **5F-AMB-PINACA (5F-AMB, 5F-MMB-PINACA),****<br>**2-{[1-(5-Fluorpentyl)-1H-indazol-3-yl]formamido}-3-methylmethylbutanoat, Methyl-2-{[1-(5-fluorpentyl)-1H-indazol-3-carbonyl]amino}-3-methylbutanoat | 7611746943211 | d |
@@ -928,6 +945,7 @@ Anhang 5
 | **4-Brom-2,5-dimethoxyamphetamin** (DOB) <br>[(±)-Isomer] | 7611746137009 | d |
 | **4-Brom-2,5-dimethoxyphenylethylamin** (2C-B) | 7611746350002 | d |
 | **Brorphin****<br>**1-[1-[1-(4-Bromphenyl)ethyl]-piperidin-4-yl]-1,3-dihydro-2H-imidazol-2-on | 7611746013464 | d |
+| **Butonitazen****<br>**N,N-Diethyl-2-[(4-butoxyphenyl)methyl]-5-nitro-1H-benzimidazol-1-ethanamin | 7611746946786 | d |
 | **1-Butyl-3-(1-Naphthoyl)indol**siehe unter JWH-073 | 7611746990901 | d |
 | **Butylon**siehe unter 2-Methylamino-1-(3,4-methylenedioxyphenyl)butan-1-on | 7611746990994 | d |
 | **Butyrfentanyl,**Butanoylfentanyl,N-Phenyl-N-(1-(2-Phenylethyl)-4-piperidinyl)-butanamid | 7611746958673 | d |
@@ -941,6 +959,7 @@ Anhang 5
 | **Catha edulis, Blätter** (Blätter der Kath-Pflanze) | 7611746999270 | d |
 | **Cathinon** | 7611746134008 | d |
 | **2C-B** siehe unter 4-Brom-2,5-dimethoxyphenylethylamin | 7611746350002 | d |
+| **3-Chlormethcathinon (3-CMC)****<br>**1-(3-Chlorphenyl)-2-(methylamino)propan-1-on | 7611746946175 | d |
 | **1-(2-Chlorphenyl)piperazin**siehe unter <br>o-Chlorphenyl-piperazin | 7611746991045 | d |
 | **1-(3-Chlorphenyl)piperazin**siehe unter <br>m-Chlorphenyl-piperazin | 7611746991038 | d |
 | **1-(4-Chlorphenyl)piperazin**siehe unter <br>p-Chlorphenyl-piperazin | 7611746991021 | d |
@@ -988,6 +1007,7 @@ Anhang 5
 | **5-(1,1-Dimethyloctyl)-2-[3-hydroxy-cyclohexyl]-phenol**siehe unter CP 47,497-C8-Homologes | 7611746990949 | d |
 | **3-[4-(1,1-Dimethyloctyl)-2-hydroxyphenyl]-cyclohexanol**siehe unter CP 47,497-C8-Homologes | 7611746990949 | d |
 | **N,N-Dimethyltryptamin**(DMT) | 7611746297000 | d |
+| **Dipentylon**<br>1-(1,3-Benzodioxol-5-yl)-2-(dimethylamino)pentan-1-on N,N-Dimethylpentylon | 7611746946946 | d |
 | **Diphenidin**<br>1-(1,2-Diphenylethyl)piperidin | 7611746013938 | d |
 | **DMA** siehe unter 2,5-Dimethoxyamphetamin | 7611746136002 | d |
 | **DMHP** siehe unter Dimethylheptyltetrahydrocannabinol | 7611746141006 | d |
@@ -998,6 +1018,7 @@ Anhang 5
 | **DOM**(STP) siehe unter <br>2,5-Dimethoxy-4-methylamphetamin | 7611746133001 | d |
 | **Dronabinol****<br>**siehe unter (-)-trans-delta-9-Tetrahydrocannabinol (unter Vorbehalt der Bestimmungen, die auf Dronabinol für medizinische Zwecke anwendbar sind) | 7611746155010 | d |
 | **Ephedron** siehe unter Methcathinon | 7611746331001 | d |
+| **Etazen**<br>2-[(4-Ethoxyphenyl)methyl]-N,N-diethyl-1H-benzimidazole-1-ethanamin | 7611746947103 | d |
 | **N-Ethyl-MDA** siehe unter N-Ethyl-3,4-methylendioxyamphetamin | 7611746132004 | d |
 | **N-Ethyl-3,4-methylendioxyamphetamin** <br>(MDE, MDEA) [(±)-Isomer] | 7611746132004 | d |
 | **alpha-Ethyl-N-methyl-3,4-methylendioxyamphetamin** (MBDB) | 7611746976806 | d |
@@ -1008,10 +1029,12 @@ Anhang 5
 | **N-Ethyl-1-phenyl-cyclohexylamin** siehe unter <br>Eticyclidin | 7611746140009 | d |
 | **4-Ethylthio-2,5-dimethoxyphenethylamin** (2C-T-2) | 7611746137016 | d |
 | **Eticyclidin** (PCE) | 7611746140009 | d |
+| **Etonitazepyn****<br>**2-[(4-Ethoxyphenyl)methyl]-5-nitro-1-(2-pyrrolidin-1-ylethyl)-1H-benzoimidazol | 7611746947264 | d |
 | **Etryptamin** | 7611746227007 | d |
 | **Eutylon****<br>**1-(1,3-Benzodioxol-5-yl)-2-(ethylamino)butan-1-on | 7611746946199 | d |
 | **Flualprazolam****,**8-Chlor-6-(2-fluorphenyl)-1-methyl-4H-[1,2,4]triazol[4,3-a][1,4]benzodiazepin | 7611746943402 | d |
 | **4-Fluorbutyrylfentanyl, Parafluorbutyrylfentanyl****,****<br>**N-(4-Fluorphenyl)-N-[1-(2-phenylethyl)piperidin-4-yl]butanamid | 7611746943327 | d |
+| **2-****Fluordeschlorketamin****<br>**2-(2-Fluorphenyl)-2-(methylamino)cyclohexan-1-on 2-Fluorketamin | 7611746947424 | d |
 | **2-Fluorfentanyl, Ortho-fluorfentanyl****,****<br>**N-(2-Fluorphenyl)-N-[1-(2-phenylethyl)piperidin-4-yl]propanamid | 7611746943310 | d |
 | **4-Fluorisobutyrfentanyl****,**N-(4-Fluorphenyl)-N-(1-phenethylpiperidin-4-yl)isobutyramid | 7611746941200 | d |
 | **4-Fluoroamphetamin** | 7611746991052 | d |
@@ -1064,11 +1087,13 @@ Anhang 5
 | **2-(Methylamino)-1-phenylpropan-1-on** <br>siehe unter Methcathinon | 7611746331001 | d |
 | **4-Methylaminorex** | 7611746999379 | d |
 | **N-Methyl-1-(1,3-benzodioxol-5-yl)-2-butylamin** <br>siehe unter alpha-Ethyl-N-methyl-3,4-methylendioxyamphetamin | 7611746976806 | d |
+| **2-Methyl-AP-237****<br>**1-{2-Methyl-4-[(2E)-3-phenylprop-2-en-1-yl]piperazin-1-yl}butan-1-on | 7611746947585 | d |
 | **3,4-Methylendioxyamphetamin** (MDA) [(±)-Isomer] | 7611746459002 | d |
 | **3,4-Methylendioxymethamphetamin** (MDMA) <br>[(±)-Isomer] | 7611746148005 | d |
 | **3,4-Methylenedioxymethcathinon**(Methylon) | 7611746990987 | d |
 | **(3,4-Methylenedioxyphenyl)-2-methylaminopropan-1-on**siehe unter 3,4-Methylenedioxymethcathinon | 7611746990987 | d |
 | **3,4-Methylenedioxypyrovaleron**(MDPV) | 7611746990970 | d |
+| **3-Methylmethcathinon****<br>**2-(Methylamino)-1-(3-methylphenyl)propan-1-on | 7611746946144 | d |
 | **4-Methylmethcathinon**(Mephedron) | 7611746991007 | d |
 | **para-Methyl-4-methylaminorex,**4,4‘-DMAR | 7611746958116 | d |
 | **Methylon**siehe unter 3,4-Methylenedioxymethcathinon | 7611746990987 | d |
@@ -1100,6 +1125,7 @@ Anhang 5
 | **PHP**siehe unter Rolicyclidin | 7611746153009 | d |
 | **PMA** siehe unter Paramethoxyamphetamin | 7611746150008 | d |
 | **PMMA** siehe unter Para-methoxymethamphetamin | 7611746150015 | d |
+| **Protonitazen****<br>**N,N-Diethyl-5-nitro-2-[(4-propoxyphenyl)methyl]-1H-benzimidazol-1-ethanamin | 7611746947745 | d |
 | **Psilocin** | 7611746151005 | d |
 | **Psilocybe** siehe unter Halluzinogene Pilze | 7611746370000 | d |
 | **Psilocybin** | 7611746152002 | d |
@@ -1146,7 +1172,7 @@ Anhang 6
 | [tab] | – durch Substitution im Phenylring mit Alkyl-, Alkoxy-, Alkylendioxy-, Halogenalkyl- oder Halogenid-Substituenten in irgendeinem Ausmass, unabhängig davon, ob diese im Phenylring durch einen oder mehrere andere univalente Substituenten weiter substituiert werden; |
 | [tab] | – durch Substitution an der Position 3 mit einem Alkyl-Substituenten; |
 | [tab] | – durch Substitution am Stickstoffatom mit Alkyl- oder Dialkylgruppen oder durch Einschluss des Stickstoffatoms in eine zyklische Struktur. |
-|  | Cathinone sind von der Kontrolle nach den Kapiteln 5 und 6 der Verordnung über die Betäubungsmittelkontrolle vom 25. Mai 2011[^6] ausgenommen, wenn sie von Unternehmen mit einer Betriebsbewilligung für den Umgang mit kontrollierten Substanzen des Verzeichnisses e industriell eingesetzt werden. Für Substanzmengen bis zu 100 g benötigen diese Unternehmen keine Ein- oder Ausfuhrbewilligung. |
+|  | Cathinone sind von der Kontrolle nach den Kapiteln 5 und 6 der Verordnung über die Betäubungsmittelkontrolle vom 25. Mai 2011[^9] ausgenommen, wenn sie von Unternehmen mit einer Betriebsbewilligung für den Umgang mit kontrollierten Substanzen des Verzeichnisses e industriell eingesetzt werden. Für Substanzmengen bis zu 100 g benötigen diese Unternehmen keine Ein- oder Ausfuhrbewilligung. |
 | 2 | Naphthylpyrovalerone |
 |  | Jede Substanz (ausgenommen kontrollierte Substanzen der Verzeichnisse a, b, d, f und g), deren Struktur abgeleitet wird von 2-Aminopropan-1-on durch Substitution an der Position 1 mit irgendeinem monozyklischen oder kondensierten polyzyklischen Ringsystem (ausgenommen einem Phenylring oder einem Alkylendioxyphenyl-Ringsystem), unabhängig davon, ob die Verbindung durch eine der folgenden Arten modifiziert wird: |
 | [tab] | – durch Substitution im Ringsystem mit Alkyl-, Alkoxy-, Halogenalkyl- oder Halogenid-Substituenten in irgendeinem Ausmass, unabhängig davon, ob diese im Ringsystem durch einen oder mehrere andere univalente Substituenten weiter substituiert werden; |
@@ -1501,7 +1527,7 @@ Anhang 6
 | 237 | Flunitrazolam 1-Methyl-8-nitro-6-(2-fluorphenyl)-4H-[1,2,4]triazol[4,3-a][1,4]benzodiazepin Von der Kontrolle ausgenommen ist die industrielle und die wissenschaftliche Verwendung. Der private Gebrauch ist nicht von der Kontrolle ausgenommen. |
 | 238 | Adinazolam 1-(8-Chlor-6-phenyl-4H-[1,2,4]triazol[4,3-a][1,4]benzodiazepin-1-yl)-N,N-dimethylmethanamin Von der Kontrolle ausgenommen ist die industrielle und die wissenschaftliche Verwendung. Der private Gebrauch ist nicht von der Kontrolle ausgenommen. |
 | 239 | Dichloropan Methyl-3-(3,4-dichlorophenyl)-8-methyl-8-azabicyclo[3.2.1]octan-2-carboxylat |
-| 240 | 2-Fluorketamin 2-(2-Fluorphenyl)-2-methylaminocyclohexanon 2-Fluordeschlorketamin |
+| 240 | … |
 | 241 | 3-HO-PCE 3-(1-Ethylaminocyclohexyl)phenol 3-Hydroxyeticyclidin |
 | 242 | Fluclotizolam 2-Chlor-4-(2-fluorphenyl)-9-methyl-6H-thien[3,2-f][1,2,4]triazol[4,3-a] [1,4]diazepin Von der Kontrolle ausgenommen ist die industrielle und die wissenschaftliche Verwendung. Der private Gebrauch ist nicht von der Kontrolle ausgenommen. |
 | 243 | Troparil Methyl-8-methyl-3-phenyl-8-azabicyclo[3.2.1]octane-2-carboxylat Von der Kontrolle ausgenommen ist die industrielle und die wissenschaftliche Verwendung. Der private Gebrauch ist nicht von der Kontrolle ausgenommen. |
@@ -1519,7 +1545,7 @@ Anhang 6
 | 255 | 5F-Cumyl-Pegaclone 5-(5-Fluorpentyl)-2-(2-phenylpropan-2-yl)-2,5-dihydro-1H-pyrido[4,3-b]indol-1-on |
 | 256 | 5F-MDMB-P7AICA Methyl-2-[(1-(5-fluorpentyl)-1H-pyrrol[2,3-b]pyridin-3-carboxamido)]-3,3-dimethylbutanoat |
 | 257 | 3-HO-PCP 3-[1-(1-Piperidinyl)cyclohexyl]phenol 3-Hydroxyphencyclidin |
-| 258 | Bromazolam 8-Brom-1-methyl-6-phenyl-4H-[1,2,4]triazol[4,3-a]benzodiazepine Von der Kontrolle ausgenommen ist die industrielle und die wissenschaft-liche Verwendung. Der private Gebrauch ist nicht von der Kontrolle ausge-nommen. |
+| 258 | … |
 | 259 | … |
 | 260 | 4'-Fluor-4-methylaminorex 5-(4-Fluorphenyl)-4,5-dihydro-4-methyl-2-oxazolamin 4F-MAR |
 | 261 | Thiothinon 2-(Methylamino)-1-(2-thiophenyl)-1-propanon **β**k-MPA |
@@ -1573,7 +1599,7 @@ Anhang 6
 | 309 | delta-8-THCP 3-Heptyl-6,6,9-trimethyl-6a,7,10,10a-tetrahydro-6H-benzo[c]chromen-1-ol delta-8-Tetrahydrocannabiphorol Von der Kontrolle ausgenommen ist die industrielle und die wissenschaftliche Verwendung. Der private Gebrauch ist nicht von der Kontrolle ausgenommen. |
 | 310 | A-PONASA N-Adamantyl-4-(pentyloxynaphthalin-1-yl)-sulfonamid |
 | 311 | A-FUBIATA N-(Adamantan-1-yl)-2-(1-(4-fluorbenzyl)-1H-indol-3-yl)acetamid |
-| 312 | N,N-Dimethylpentylon 1-(1,3-Benzodioxol-5-yl)-2-(dimethylamino)pentan-1-on Dipentylon |
+| 312 | … |
 | 313 | H4CBD 2-(2-Isopropyl-5-methylcyclohexyl)-5-pentylbenzo-1,3-diol Tetrahydrocannabidiol Von der Kontrolle ausgenommen ist die industrielle und die wissenschaftliche Verwendung. Der private Gebrauch ist nicht von der Kontrolle ausgenommen. |
 | 314 | Nitromethaqualon 2-Methyl-3-(2-methoxy-4-nitrophenyl)-4(3H)-chinazolinon Von der Kontrolle ausgenommen ist die industrielle und die wissenschaftliche Verwendung. Der private Gebrauch ist nicht von der Kontrolle ausgenommen. |
 
@@ -1608,12 +1634,16 @@ Anhang 7
 | 21 | N-Phenethyl-4-piperidon (NPP) |
 | 22 | 4-Aminophenyl-N-phenethylpiperidin (4-ANPP) |
 | 23 | 3-Oxo-2-phenylbutanamid (APAA, alpha-Phenylacetoacetamid) |
-| 24 | 2-Methyl-3-[3’,4’-(Methylendioxy)phenyl]oxirancarbonsäure-methylester |
-| 25 | 2-Methyl-3-[3’,4’-(Methylendioxy)phenyl]oxirancarbonsäure |
+| 24 | … |
+| 25 | … |
 | 26 | **Methyl-alpha-phenylacetoacetat (Methyl-alpha-acetylphenylacetat, MAPA, Methyl 3-oxo-2-phenylbutanoat)** |
 | 27 | N-Phenyl-4-piperidinamin (4-AP, 4-anilinopiperidin) |
 | 28 | tert-butyl 4-(phenylamino)piperidin-1-carboxylat <br>(1-boc-4-anilinopiperidin, 1-boc-4-AP) |
 | 29 | Norfentanyl (N-phenyl-N-(piperidin-4-yl)propionamid) |
+| 30 | 4-Piperidon (Piperidin-4-on) |
+| 31 | tert-Butyl 4-oxopiperidin-1-carboxylat (1-boc-4-Piperidon) |
+| 32 | P-2-P methyl glycidsäure, (BMK glycidsäure, 2-Methyl-3-phenyloxiran-2-carbonsäure) und deren Ester ab 100g |
+| 33 | 3,4-MDP-2-P methyl glycidsäure (2-Methyl-3-[3’,4’-(Methylendioxy)phenyl]oxirancarbonsäure, 3-(1,3-benzodioxol-5-yl)-2-methyl-2-oxirancarbonsäure) und deren Ester ab 100g |
 | 100 | Pseudoephedrinhaltige Präparate Von der Kontrolle ausgenommen sind Präparate, wenn sie einen oder mehrere andere Bestandteile (Wirk- oder Hilfsstoff) und als Base berechnet je Einnahme-Einheit nicht mehr als 50mg Pseudoephedrin enthalten. |
 | 101 | Ephedrinhaltige Präparate Von der Kontrolle ausgenommen sind Präparate, wenn sie einen oder mehrere andere Bestandteile (Wirk- oder Hilfsstoff) und als Base berechnet je Einnahme-Einheit nicht mehr als 15mg Ephedrin oder in nicht abgeteilter Form höchstens 10mg/ml Ephedrin enthalten. |
 | 102 | Chlorephedrin Von der Kontrolle ausgenommen sind Unternehmen mit einer Betriebsbewilligung zum Umgang mit kontrollierten Substanzen des Verzeichnisses f. |
@@ -1621,10 +1651,10 @@ Anhang 7
 | 104 | … |
 | 105 | Phenyl-2-hydroxypropansulfonsäure Von der Kontrolle ausgenommen sind Unternehmen mit einer Betriebsbewilligung zum Umgang mit kontrollierten Substanzen des Verzeichnisses f. |
 | 106 | Ester der Phenylessigsäure ab 100g Von der Kontrolle ausgenommen sind Unternehmen mit einer Betriebsbewilligung zum Umgang mit kontrollierten Substanzen des Verzeichnisses f. |
-| 107 | 2-Methyl-3-phenyloxirancarbonsäure und deren Ester ab 100g Von der Kontrolle ausgenommen sind Unternehmen mit einer Betriebsbewilligung zum Umgang mit kontrollierten Substanzen des Verzeichnisses f. |
+| 107 | … |
 | 108 | 3-Methyl-3-phenyloxirancarbonsäure und deren Ester ab 100g |
 |  | Von der Kontrolle ausgenommen sind Unternehmen mit einer Betriebsbewilligung zum Umgang mit kontrollierten Substanzen des Verzeichnisses f. |
-| 109 | Esther der 2-Methyl-3-[3’,4’-(Methylendioxy)phenyl]oxirancarbonsäure ab 100g Von der Kontrolle ausgenommen sind Unternehmen mit einer Betriebsbewilligung zum Umgang mit kontrollierten Substanzen des Verzeichnisses f. |
+| 109 | … |
 | 110 | N-Alkyl-N-[3’,4’-(Methylendioxy)phenyl]propan-2-ylcarbaminsäure und deren Ester ab 100g Von der Kontrolle ausgenommen sind Unternehmen mit einer Betriebsbewilligung zum Umgang mit kontrollierten Substanzen des Verzeichnisses f. |
 | 111 | N-[3’,4’-(Methylendioxy)phenyl]propan-2-ylcarbaminsäure und deren Ester ab 100g Von der Kontrolle ausgenommen sind Unternehmen mit einer Betriebsbewilligung zum Umgang mit kontrollierten Substanzen des Verzeichnisses f. |
 | 112 | Olivetol (5-Pentylbenzene-1,3-diol) Von der Kontrolle ausgenommen sind Unternehmen mit einer Betriebsbewilligung zum Umgang mit kontrollierten Substanzen des Verzeichnisses f. |
@@ -1677,7 +1707,10 @@ Die Zielländer sind:
 
 [^1]: SR 812.121.1
 [^2]: SR 812.121
-[^3]: Aufgehoben durch Ziff. I der V des EDI vom 22. Juni 2022, mit Wirkung seit 1. Aug. 2022 (AS 2022 387).
-[^4]: SR 812.212.21. Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2019 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
-[^5]: SR 812.212.21
-[^6]: SR 812.121.1
+[^3]: Fassung gemäss Ziff. I der V des EDI vom 21. März 2025, in Kraft seit 15. Mai 2025 (AS 2025 225).
+[^4]: Fassung gemäss Ziff. I der V des EDI vom 21. März 2025, in Kraft seit 15. Mai 2025 (AS 2025 225).
+[^5]: Fassung gemäss Ziff. I der V des EDI vom 21. März 2025, in Kraft seit 15. Mai 2025 (AS 2025 225).
+[^6]: Aufgehoben durch Ziff. I der V des EDI vom 22. Juni 2022, mit Wirkung seit 1. Aug. 2022 (AS 2022 387).
+[^7]: SR 812.212.21. Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2019 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+[^8]: SR 812.212.21
+[^9]: SR 812.121.1
