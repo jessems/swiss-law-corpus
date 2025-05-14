@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/151"
 title: "Ordinanza del 4 marzo 2022 che istituisce provvedimenti in relazione alla situazione in Ucraina"
 lang: "it"
-version: "2025-04-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/151/20250423/it/xml/fedlex-data-admin-ch-eli-cc-2022-151-20250423-it-xml.xml"
+version: "2025-05-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/151/20250515/it/xml/fedlex-data-admin-ch-eli-cc-2022-151-20250515-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordinanza <br>che istituisce provvedimenti in relazione <br>alla situazione in Ucraina
 
-del 4 marzo 2022 (Stato 23 aprile 2025)
+del 4 marzo 2022 (Stato 15 maggio 2025)
 
 Il Consiglio federale svizzero,
 
@@ -72,7 +72,7 @@ Nella presente ordinanza si intende per:
 
 <sup>3</sup> Sono vietate la fornitura di servizi di ogni genere, compresi i servizi finanziari, i servizi di mediazione, la consulenza tecnica, la concessione di mezzi finanziari, nonché la messa a disposizione e l’intermediazione assicurativa e riassicurativa in relazione con l’acquisto, la vendita, l’acquisizione, la fornitura, l’importazione, l’esportazione, il transito, la fabbricazione o l’impiego dei beni di cui ai capoversi 1 e 2.
 
-<sup>3bis</sup> È vietato vendere, dare in licenza o altrimenti trasferire, direttamente o indirettamente, diritti di proprietà intellettuale o segreti commerciali, così come riconoscere diritti di accesso o di riutilizzo di materiale o informazioni che sono tutelati da diritti di proprietà intellettuale o che costituiscono segreti commerciali in relazione ai beni di cui al capoverso 1 o alla fornitura, alla fabbricazione, alla manutenzione e all’uso di tali beni, a qualsiasi persona fisica o giuridica, organizzazione od organismo nella Federazione Russa o in Ucraina, o per un uso nella Federazione Russa o in Ucraina.[^13]
+<sup>3bis</sup> È vietato vendere, dare in licenza o altrimenti trasferire, direttamente o indirettamente, diritti di proprietà intellettuale o segreti commerciali, così come riconoscere diritti di accesso o di riutilizzo di materiale o informazioni che sono tutelati da diritti di proprietà intellettuale o che costituiscono segreti commerciali in relazione con armi e munizioni nonché i relativi componenti, accessori e pezzi di ricambio o con la fornitura, la fabbricazione, la manutenzione e l’uso di tali beni, a qualsiasi persona fisica o giuridica, organizzazione od organismo nella Federazione Russa o in Ucraina, o per un uso nella Federazione Russa o in Ucraina.[^13]
 
 <sup>4</sup> I divieti di cui ai capoversi 1–3<sup>bis</sup> non si applicano ai pezzi di ricambio e ai servizi necessari per la manutenzione, la riparazione e la sicurezza delle capacità militari esistenti in Svizzera o in uno Stato membro dello Spazio economico europeo (SEE).[^14]
 
@@ -80,45 +80,50 @@ Nella presente ordinanza si intende per:
 
 <sup>6</sup> I divieti di cui ai capoversi 1, 1<sup>bis</sup>, 3 e 3<sup>bis</sup> non si applicano ai beni e ai servizi richiesti alla Svizzera come assistenza dall’Organizzazione per la proibizione delle armi chimiche conformemente all’articolo X paragrafo 7 della Convenzione del 13 gennaio 1993[^16] sulle armi chimiche.[^17]
 
+<sup>6bis</sup> I divieti di cui ai capoversi 1, 3 e 3<sup>bis</sup> non si applicano ai beni esportati dalla Svizzera in uno Stato di cui all’allegato 34 se sono destinati a essere incorporati in un bene d’armamento e i loro costi di fabbricazione sono inferiori al 50 per cento dei costi di fabbricazione del bene d’armamento finito.[^18]
+
 <sup>7</sup>
 
-D’intesa con i servizi competenti del Dipartimento federale degli affari esteri (DFAE), la Segreteria di Stato dell’economia (SECO) può autorizzare deroghe ai divieti di cui ai capoversi 1–3<sup>bis</sup>:[^18]
+D’intesa con i servizi competenti del Dipartimento federale degli affari esteri (DFAE), la Segreteria di Stato dell’economia (SECO) può autorizzare deroghe ai divieti di cui ai capoversi 1–3<sup>bis</sup>:[^19]
 
 - a.
   per le seguenti sostanze se sono utilizzate per i sistemi vettori gestiti da organizzazioni di lancio europee, per lanci nell’ambito di programmi spaziali europei o per il rifornimento di satelliti da parte di produttori di satelliti europei:
   - 1. idrazina (n. CAS 302-01-2);
   - 2. dimetilidrazina asimmetrica (n. CAS 57-14-7),
   - 3. monometilidrazina (n. CAS 60-34-4);
-- b. per le attrezzature di sminamento e il materiale da impiegare in operazioni di sminamento esclusivamente destinati a fini umanitari.[^19]
+- b. per le attrezzature di sminamento e il materiale da impiegare in operazioni di sminamento esclusivamente destinati a fini umanitari.[^20]
 
-###### Art. 3[^20]
+###### Art. 3[^21]
 
 ###### Art. 4 Beni utilizzabili a fini civili e militari
 
 <sup>1</sup>
 
-La vendita, la fornitura, l’esportazione, il transito e il trasporto dei beni di cui all’allegato 2 dell’ordinanza del 3 giugno 2016[^21] sul controllo dei beni a duplice impiego (OBDI):[^22]
+La vendita, la fornitura, l’esportazione, il transito e il trasporto dei beni di cui all’allegato 2 dell’ordinanza del 3 giugno 2016[^22] sul controllo dei beni a duplice impiego (OBDI):[^23]
 
 - a. a destinazione della Federazione Russa o per un uso nella Federazione Russa sono vietati;
-- b.[^23] a destinazione dell’Ucraina o per un uso in Ucraina sono vietati se i beni sono in parte o interamente destinati a fini militari o a destinatari finali militari.
+- b.[^24] a destinazione dell’Ucraina o per un uso in Ucraina sono vietati se i beni sono in parte o interamente destinati a fini militari o a destinatari finali militari;
+- c.[^25] a destinatari finali di cui all’allegato 2 della presente ordinanza sono vietati.
 
-<sup>1bis</sup> È vietato il transito attraverso la Federazione Russa dei beni di cui all’allegato 2 OBDI.[^24]
+<sup>1bis</sup> È vietato il transito attraverso la Federazione Russa dei beni di cui all’allegato 2 OBDI.[^26]
 
 <sup>2</sup>
 
 La fornitura di servizi di ogni genere, compresi i servizi finanziari, l’intermediazione e la consulenza tecnica, così come la concessione di mezzi finanziari in relazione con la vendita, la fornitura, l’esportazione, il transito, il trasporto, la messa a disposizione, la fabbricazione, la manutenzione o l’impiego di beni di cui all’allegato 2 OBDI:
 
 - a. a destinazione della Federazione Russa o per un uso nella Federazione Russa sono vietati;
-- b.[^25] a destinazione dell’Ucraina o per un uso in Ucraina sottostanno all’obbligo di autorizzazione.
+- b.[^27] a destinazione dell’Ucraina o per un uso in Ucraina sottostanno all’obbligo di autorizzazione;
+- c.[^28] a destinatari finali di cui all’allegato 2 della presente ordinanza sono vietati.
 
 <sup>2bis</sup>
 
 La vendita diretta o indiretta, la cessione in licenza o il trasferimento in altro modo di diritti di proprietà intellettuale o di segreti commerciali, così come il riconoscimento di diritti di accesso o di riutilizzo di materiale o informazioni che sono tutelati da diritti di proprietà intellettuale o che costituiscono segreti commerciali in relazione ai beni di cui all’allegato 2 OBDI o alla fornitura, alla fabbricazione, alla manutenzione e all’uso di tali beni, a qualsiasi persona fisica o giuridica, organizzazione od organismo:
 
 - a. nella Federazione Russa o per un uso nella Federazione Russa sono vietati;
-- b.[^26] in Ucraina o per un uso in Ucraina sottostanno all’obbligo di autorizzazione.[^27]
+- b.[^29] in Ucraina o per un uso in Ucraina sottostanno all’obbligo di autorizzazione;
+- c.[^30] a destinatari finali di cui all’allegato 2 della presente ordinanza sono vietati.[^31]
 
-<sup>3</sup> La SECO nega l’autorizzazione per i servizi di cui al capoverso 2 lettera b se i servizi sono in parte o interamente destinati a fini militari o a destinatari finali militari.[^28]
+<sup>3</sup> La SECO nega l’autorizzazione per i servizi di cui al capoverso 2 lettera b se i servizi sono in parte o interamente destinati a fini militari o a destinatari finali militari.[^32]
 
 ###### Art. 5 Beni per il rafforzamento militare e tecnologico o per lo sviluppo del settore della difesa e della sicurezza
 
@@ -127,61 +132,65 @@ La vendita diretta o indiretta, la cessione in licenza o il trasferimento in alt
 La vendita, la fornitura, l’esportazione, il transito e il trasporto di beni di cui all’allegato 1:
 
 - a. a destinazione della Federazione Russa o per un uso nella Federazione Russa sono vietati;
-- b.[^29] a destinazione dell’Ucraina o per un uso in Ucraina sottostanno all’obbligo di autorizzazione.
+- b.[^33] a destinazione dell’Ucraina o per un uso in Ucraina sottostanno all’obbligo di autorizzazione;
+- c.[^34] a destinatari finali di cui all’allegato 2 sono vietati.
 
-<sup>1bis</sup> È vietato il transito attraverso la Federazione Russa dei beni di cui all’allegato 1.[^30]
+<sup>1bis</sup> È vietato il transito attraverso la Federazione Russa dei beni di cui all’allegato 1.[^35]
 
 <sup>2</sup>
 
 La fornitura di servizi di ogni genere, compresi i servizi finanziari, l’intermediazione e la consulenza tecnica, così come la concessione di mezzi finanziari in relazione con la vendita, la fornitura, l’esportazione, il transito, il trasporto, la messa a disposizione, la fabbricazione, la manutenzione o l’impiego di beni di cui all’allegato 1:
 
 - a. a destinazione della Federazione Russa o per un uso nella Federazione Russa sono vietati;
-- b.[^31] a destinazione dell’Ucraina o per un uso in Ucraina sottostanno all’obbligo di autorizzazione.
+- b.[^36] a destinazione dell’Ucraina o per un uso in Ucraina sottostanno all’obbligo di autorizzazione;
+- c.[^37] a destinatari finali di cui all’allegato 2 sono vietati.
 
 <sup>2bis</sup>
 
 La vendita diretta o indiretta, la cessione in licenza o il trasferimento in altro modo di diritti di proprietà intellettuale o di segreti commerciali, così come il riconoscimento di diritti di accesso o di riutilizzo di materiale o informazioni che sono tutelati da diritti di proprietà intellettuale o che costituiscono segreti commerciali in relazione ai beni di cui all’allegato 1 o alla fornitura, alla fabbricazione, alla manutenzione e all’uso di tali beni, a qualsiasi persona fisica o giuridica, organizzazione od organismo:
 
 - a. nella Federazione Russa o per un uso nella Federazione Russa sono vietati;
-- b.[^32] in Ucraina o per un uso in Ucraina sottostanno all’obbligo di autorizzazione.[^33]
+- b.[^38] in Ucraina o per un uso in Ucraina sottostanno all’obbligo di autorizzazione;
+- c.[^39] a destinatari finali di cui all’allegato 2 sono vietati.[^40]
 
-<sup>3</sup> La SECO nega l’autorizzazione per i beni e i servizi di cui ai capoversi 1 lettera b e 2 lettera b se sono in parte o interamente destinati a fini militari o a destinatari finali militari.[^34]
+<sup>3</sup> La SECO nega l’autorizzazione per i beni e i servizi di cui ai capoversi 1 lettera b e 2 lettera b se sono in parte o interamente destinati a fini militari o a destinatari finali militari.[^41]
 
-###### Art. 6[^35] Deroghe ai divieti di cui agli articoli 4 e 5
+###### Art. 6[^42] Deroghe ai divieti di cui agli articoli 4 e 5
 
 <sup>1</sup>
 
-I divieti e gli obblighi di autorizzazione secondo l’articolo 4 capoversi 1, 2 e 3 e secondo l’articolo 5 capoversi 1, 2 e 3 non si applicano ai beni e ai servizi destinati:[^36]
+I divieti e gli obblighi di autorizzazione secondo l’articolo 4 capoversi 1 e 2−3 e secondo l’articolo 5 capoversi 1 e 2−3 non si applicano ai beni e ai servizi destinati:[^43]
 
 - a esclusivamente ad attività umanitarie e mediche svolte da un’organizzazione umanitaria imparziale, a emergenze sanitarie, alla prevenzione o mitigazione urgente di un evento che potrebbe avere conseguenze gravi e rilevanti sulla salute e sulla sicurezza delle persone o sull’ambiente, o alla risposta a catastrofi naturali;
-- b. a scopi medici o farmaceutici;
-- c. all’esportazione temporanea di oggetti per un uso da parte dei media;
-- d. ad aggiornamenti di software;
-- e.[^37] a essere usati come dispositivi di comunicazione di uso quotidiano; o
-- f.[^38] …
-- g.
-  a uso personale da parte di persone fisiche che si recano nella Federazione Russa o dei loro familiari che li accompagnano, a condizione che siano appartenenti a tali persone e non siano destinati alla vendita, e limitatamente agli oggetti seguenti:
-  - 1. effetti personali,
-  - 2. effetti di uso domestico,
-  - 3. mezzi di trasporto o utensili professionali.
+- b.[^44] a scopi medici o farmaceutici, tranne se sono elencati nell’allegato 31;
+- c.–e.[^45] ...
+- f.[^46] …
+- g.[^47] ...
 
-<sup>1bis</sup> Il divieto di cui agli articoli 4 capoverso 1<sup>bis</sup> e 5 capoverso 1<sup>bis</sup> non si applica ai beni di cui all’allegato 2 OBDI[^39] e all’allegato 1 della presente ordinanza destinati agli scopi di cui al capoverso 1 lettere a–e.[^40]
+<sup>1bis</sup> Il divieto di cui agli articoli 4 capoverso 1<sup>bis</sup> e 5 capoverso 1<sup>bis</sup> non si applica ai beni di cui all’allegato 2 OBDI[^48] e all’allegato 1 della presente ordinanza destinati agli scopi di cui al capoverso 1.[^49]
+
+<sup>1ter</sup> I divieti e gli obblighi di autorizzazione secondo l’articolo 4 capoversi 1 e 2−3 e secondo l’articolo 5 capoversi 1 e 2−3 non si applicano ai beni esportati dalla Svizzera in uno Stato di cui all’allegato 34 se sono destinati a essere incorporati in un bene di cui all’allegato 2 OBDI o all’allegato 1 della presente ordinanza e i loro costi di fabbricazione sono inferiori al 50 per cento dei costi di fabbricazione del bene finito.[^50]
+
+<sup>1quater</sup> Se un esportatore si avvale per la prima volta della deroga di cui al capoverso 1 per un determinato destinatario nella Federazione Russa, deve indicarlo sulla dichiarazione doganale e notificarlo senza indugio alla SECO.[^51]
 
 <sup>2</sup>
 
-La SECO può autorizzare deroghe ai divieti di cui agli articoli 4 capoversi 1 e 2 lettera a e 5 capoversi 1 e 2 lettera a per beni e servizi destinati ai seguenti fini civili o destinatari finali civili:[^41]
+La SECO può autorizzare deroghe ai divieti di cui agli articoli 4 capoversi 1 e 2 lettera a e 5 capoversi 1 e 2 lettera a per beni e servizi destinati ai seguenti fini civili o destinatari finali civili:[^52]
 
 - a. alla cooperazione tra la Svizzera e la Federazione Russa in ambiti puramente civili;
 - b. alla cooperazione intergovernativa nei programmi spaziali;
 - c. alla gestione, alla manutenzione, al ritrattamento del combustibile e alla sicurezza delle capacità nucleari a uso civile, nonché alla cooperazione nucleare per fini civili, in particolare nel campo della ricerca e dello sviluppo;
 - d. alla sicurezza marittima;
-- e.[^42] alle reti di comunicazione elettronica civile e servizi internet non accessibili al pubblico che non sono di proprietà di un’organizzazione sotto controllo pubblico o di proprietà pubblica per oltre il 50 per cento;
-- f.[^43] all’uso da parte di organizzazioni che siano di proprietà o sotto il controllo, esclusivo o congiunto, di una persona giuridica, un’organizzazione o un organismo costituiti o registrati secondo il diritto svizzero o il diritto di un Paese partner;
-- g.[^44] alle rappresentanze diplomatiche della Svizzera o dei suoi Paesi partner;
-- h.[^45] alla garanzia della cibersicurezza e della sicurezza dell’informazione delle persone fisiche e giuridiche, delle organizzazioni e degli organismi nella Federazione Russa, fatta eccezione per il suo governo e le imprese direttamente o indirettamente controllate da tale governo; oppure
-- i.[^46] per l’uso esclusivo della Svizzera, e sotto il suo pieno controllo, affinché la Svizzera possa adempiere i propri obblighi di manutenzione in settori che sono oggetto di un contratto di locazione a lungo termine tra la Svizzera e la Federazione Russa.
+- e.[^53] alle reti di comunicazione elettronica civile e servizi internet non accessibili al pubblico che non sono di proprietà di un’organizzazione sotto controllo pubblico o di proprietà pubblica per oltre il 50 per cento;
+- f.[^54] all’uso da parte di organizzazioni che siano di proprietà o sotto il controllo, esclusivo o congiunto, di una persona giuridica, un’organizzazione o un organismo costituiti o registrati secondo il diritto svizzero o il diritto di un Paese partner;
+- g.[^55] alle rappresentanze diplomatiche della Svizzera o dei suoi Paesi partner;
+- h.[^56] alla garanzia della cibersicurezza e della sicurezza dell’informazione delle persone fisiche e giuridiche, delle organizzazioni e degli organismi nella Federazione Russa, fatta eccezione per il suo governo e le imprese direttamente o indirettamente controllate da tale governo;
+- i.[^57] per l’uso esclusivo della Svizzera, e sotto il suo pieno controllo, affinché la Svizzera possa adempiere i propri obblighi di manutenzione in settori che sono oggetto di un contratto di locazione a lungo termine tra la Svizzera e la Federazione Russa;
+- j.[^58] aggiornamenti di software;
+- k.[^59] utilizzo come dispositivi di comunicazione di uso quotidiano; oppure
+- l.[^60] scopi medici o farmaceutici, purché i beni o i servizi siano elencati nell’allegato 31.
 
-<sup>2bis</sup> La SECO può autorizzare deroghe al divieto di cui agli articoli 4 capoverso 1<sup>bis</sup> e 5 capoverso 1<sup>bis</sup> per i beni di cui all’allegato 2 OBDI e all’allegato 1 della presente ordinanza destinati ai fini civili o ai destinatari finali civili di cui al capoverso 2 lettere b, c, d e h.[^47]
+<sup>2bis</sup> La SECO può autorizzare deroghe ai divieti di cui agli articoli 4 capoverso 1<sup>bis</sup> e 5 capoverso 1<sup>bis</sup> per i beni di cui all’allegato 2 OBDI e all’allegato 1 della presente ordinanza destinati ai fini civili o ai destinatari finali civili di cui al capoverso 2 lettere b, c, d, h e l.[^61]
 
 <sup>3</sup>
 
@@ -189,15 +198,15 @@ La SECO nega l’autorizzazione di deroghe secondo il capoverso 2 se vi è motiv
 
 - a. a un utilizzatore finale militare, una persona fisica, un’impresa o un’organizzazione di cui all’allegato 2;
 - b. all’aviazione o all’industria spaziale;
-- c. a un’attività destinata al settore energetico, salvo se è consentita conformemente all’articolo 11 capoversi 3–5.[^48]
+- c. a un’attività destinata al settore energetico, salvo se è consentita conformemente all’articolo 11 capoversi 3–5.[^62]
 
-<sup>4</sup> L’obbligo di autorizzazione per i beni utilizzabili a fini civili e militari di cui all’articolo 3 OBDI[^49] si applica anche in caso di deroghe secondo i capoversi 1 e 2.[^50]
+<sup>4</sup> L’obbligo di autorizzazione per i beni utilizzabili a fini civili e militari di cui all’articolo 3 OBDI[^63] si applica anche in caso di deroghe secondo i capoversi 1 e 2.[^64]
 
-###### Art. 7[^51] Procedura di autorizzazione
+###### Art. 7[^65] Procedura di autorizzazione
 
-Salvo disposizioni contrarie, la procedura di autorizzazione secondo gli articoli 2*a* e 4–6 è retta dalle disposizioni dell’OBDI[^52].
+Salvo disposizioni contrarie, la procedura di autorizzazione secondo gli articoli 2*a* e 4–6 è retta dalle disposizioni dell’OBDI[^66].
 
-###### Art. 8[^53] Sospensione e revoca delle autorizzazioni
+###### Art. 8[^67] Sospensione e revoca delle autorizzazioni
 
 Le autorizzazioni secondo gli articoli 2*a* e 4–6 sono sospese o revocate se dopo la loro concessione le circostanze sono cambiate in modo tale che le condizioni per la loro concessione non sono più soddisfatte.
 
@@ -205,7 +214,7 @@ Le autorizzazioni secondo gli articoli 2*a* e 4–6 sono sospese o revocate se d
 
 <sup>1</sup> È vietato vendere, fornire, esportare o far transitare, direttamente o indirettamente, i beni di cui all’allegato 3 idonei a essere utilizzati nell’aviazione e nell’industria spaziale e destinati a persone fisiche o giuridiche o a organizzazioni nella Federazione Russa o per un uso nella Federazione Russa.
 
-<sup>1bis</sup> È vietato il transito attraverso la Federazione Russa dei beni di cui all’allegato 3.[^54]
+<sup>1bis</sup> È vietato il transito attraverso la Federazione Russa dei beni di cui all’allegato 3.[^68]
 
 <sup>2</sup> È vietato fornire direttamente o indirettamente assicurazioni e riassicurazioni per i beni di cui all’allegato 3 a persone fisiche o giuridiche o a organizzazioni nella Federazione Russa o per un uso nella Federazione Russa.
 
@@ -215,190 +224,201 @@ Le autorizzazioni secondo gli articoli 2*a* e 4–6 sono sospese o revocate se d
 
 <sup>5</sup> È vietato fornire mezzi finanziari o assistenza finanziaria in relazione ai beni e di cui al capoverso 1 per la vendita, la fornitura, l’esportazione o il transito di tali beni, o per i servizi connessi, a persone o organizzazioni nella Federazione Russa o per un uso nella Federazione Russa.
 
-<sup>5bis</sup> È vietato vendere, dare in licenza o altrimenti trasferire, direttamente o indirettamente, diritti di proprietà intellettuale o segreti commerciali, così come riconoscere diritti di accesso o di riutilizzo di materiale o informazioni che sono tutelati da diritti di proprietà intellettuale o che costituiscono segreti commerciali in relazione ai beni di cui al capoverso 1 o alla fornitura, alla fabbricazione, alla manutenzione e all’uso di tali beni, a qualsiasi persona fisica o giuridica, organizzazione od organismo nella Federazione Russa o per un uso nella Federazione Russa.[^55]
+<sup>5bis</sup> È vietato vendere, dare in licenza o altrimenti trasferire, direttamente o indirettamente, diritti di proprietà intellettuale o segreti commerciali, così come riconoscere diritti di accesso o di riutilizzo di materiale o informazioni che sono tutelati da diritti di proprietà intellettuale o che costituiscono segreti commerciali in relazione ai beni di cui al capoverso 1 o alla fornitura, alla fabbricazione, alla manutenzione e all’uso di tali beni, a qualsiasi persona fisica o giuridica, organizzazione od organismo nella Federazione Russa o per un uso nella Federazione Russa.[^69]
 
 <sup>6</sup>
 
 La SECO può autorizzare deroghe ai divieti di cui ai capoversi 1, 4 e 5 per l’esecuzione di un contratto di leasing finanziario di aeromobili concluso prima del 5 marzo 2022, se:
 
-- a.[^56] è necessario per garantire il pagamento dei canoni del leasing a una persona giuridica, un’impresa o un’organizzazione registrate o costituite a norma del diritto svizzero o di uno Stato membro dello SEE cui non si applica nessuna delle misure restrittive di cui al presente regolamento; e
-- b. nessuna risorsa economica verrà messa a disposizione della controparte russa, a eccezione del trasferimento di proprietà dell’aeromobile dopo il rimborso integrale del leasing finanziario.[^57]
+- a.[^70] è necessario per garantire il pagamento dei canoni del leasing a una persona giuridica, un’impresa o un’organizzazione registrate o costituite a norma del diritto svizzero o di uno Stato membro dello SEE cui non si applica nessuna delle misure restrittive di cui al presente regolamento; e
+- b. nessuna risorsa economica verrà messa a disposizione della controparte russa, a eccezione del trasferimento di proprietà dell’aeromobile dopo il rimborso integrale del leasing finanziario.[^71]
 
 <sup>6bis</sup>
 
 La SECO può autorizzare deroghe ai divieti di cui ai capoversi 1, 4 e 5:
 
 - a. per i beni di cui all’allegato 3 numero 2 se ciò è necessario per la produzione di beni in titanio indispensabili all’industria aeronautica e quest’ultima non può acquisirli altrimenti;
-- b. per i beni delle voci di tariffa doganale 8517 71 00, 8517 79 00 e 9026 se ciò è necessario per scopi medici, farmaceutici o umanitari. [^58]
+- b. per i beni delle voci di tariffa doganale 8517 71 00, 8517 79 00 e 9026 se ciò è necessario per scopi medici, farmaceutici o umanitari. [^72]
 
-<sup>6ter</sup> La SECO può autorizzare deroghe ai divieti di cui ai capoversi 4 e 5 per la fornitura di assistenza tecnica in relazione con l’uso dei beni di cui all’allegato 3 se ciò è necessario per evitare collisioni tra satelliti o il loro rientro involontario nell’atmosfera.[^59]
+<sup>6ter</sup> La SECO può autorizzare deroghe ai divieti di cui ai capoversi 4 e 5 per la fornitura di assistenza tecnica in relazione con l’uso dei beni di cui all’allegato 3 se ciò è necessario per evitare collisioni tra satelliti o il loro rientro involontario nell’atmosfera.[^73]
 
-<sup>6quater</sup> La SECO può autorizzare deroghe al divieto di cui al capoverso 1 per i beni di cui all’allegato 3 numero 2, a condizione che siano destinati all’uso esclusivo della Svizzera e siano sotto il suo pieno controllo, affinché la Svizzera possa adempiere i propri obblighi di manutenzione in settori che sono oggetto di un contratto di locazione a lungo termine tra la Svizzera e la Federazione Russa.[^60]
+<sup>6quater</sup> La SECO può autorizzare deroghe al divieto di cui al capoverso 1 per i beni di cui all’allegato 3 numero 2, a condizione che siano destinati all’uso esclusivo della Svizzera e siano sotto il suo pieno controllo, affinché la Svizzera possa adempiere i propri obblighi di manutenzione in settori che sono oggetto di un contratto di locazione a lungo termine tra la Svizzera e la Federazione Russa.[^74]
 
-<sup>6quinquies</sup> La SECO può autorizzare deroghe ai divieti di cui al capoverso 1bis per i beni di cui all’allegato 3 se tali beni sono destinati ai fini di cui ai capoversi 6bis e 6ter.[^61]
+<sup>6quinquies</sup> La SECO può autorizzare deroghe ai divieti di cui al capoverso 1bis per i beni di cui all’allegato 3 se tali beni sono destinati ai fini di cui ai capoversi 6bis e 6ter.[^75]
 
-<sup>6sexies</sup> La SECO può autorizzare deroghe ai divieti di cui ai capoversi 1, 2, 4, 5 e 5bis per i beni della voce di tariffa doganale 9026 00 00 che si trovavano fisicamente in Svizzera il 17 ottobre 2024, a condizione che ciò sia necessario nell’ambito del progetto Sachalin-2.[^62]
+<sup>6sexies</sup> La SECO può autorizzare deroghe ai divieti di cui ai capoversi 1, 2, 4, 5 e 5bis per i beni della voce di tariffa doganale 9026 00 00 che si trovavano fisicamente in Svizzera il 17 ottobre 2024, a condizione che ciò sia necessario nell’ambito del progetto Sachalin-2.[^76]
 
-<sup>7</sup> Il divieto di cui al capoverso 4 non si applica allo scambio di informazioni volto alla definizione di norme tecniche in sede di Organizzazione dell’aviazione civile internazionale.[^63]
+<sup>7</sup> Il divieto di cui al capoverso 4 non si applica allo scambio di informazioni volto alla definizione di norme tecniche in sede di Organizzazione dell’aviazione civile internazionale.[^77]
 
-###### Art. 9a[^64] Beni e tecnologie per la navigazione marittima
+###### Art. 9a[^78] Beni e tecnologie per la navigazione marittima
 
 <sup>1</sup>
 
 La vendita, la messa a disposizione, la fornitura, l’esportazione, il transito e il trasporto di beni e tecnologie per la navigazione marittima di cui all’allegato 16:
 
 - a. a destinazione della Federazione Russa o per un uso nella Federazione Russa o a bordo di una nave battente bandiera russa sono vietati;
-- b.[^65] a destinazione dell’Ucraina o per un uso in Ucraina o a bordo di una nave battente bandiera ucraina sottostanno all’obbligo di autorizzazione.
+- b.[^79] a destinazione dell’Ucraina o per un uso in Ucraina o a bordo di una nave battente bandiera ucraina sottostanno all’obbligo di autorizzazione.
 
 <sup>2</sup>
 
 La fornitura di servizi di ogni genere, compresi i servizi finanziari, l’intermediazione e l’assistenza tecnica, così come la concessione di mezzi finanziari in relazione con i beni e le tecnologie di cui al capoverso 1 o con la vendita, la fornitura, l’esportazione, il transito, il trasporto, la messa a disposizione, la fabbricazione, la manutenzione o l’impiego di tali beni e tecnologie:
 
 - a. a destinazione della Federazione Russa o per un uso nella Federazione Russa o a bordo di una nave battente bandiera russa sono vietati;
-- b. [^66] a destinazione dell’Ucraina o per un uso in Ucraina o a bordo di una nave battente bandiera ucraina sottostanno all’obbligo di autorizzazione.
+- b. [^80] a destinazione dell’Ucraina o per un uso in Ucraina o a bordo di una nave battente bandiera ucraina sottostanno all’obbligo di autorizzazione.
 
 <sup>2bis</sup>
 
 La vendita diretta o indiretta, la cessione in licenza o il trasferimento in altro modo di diritti di proprietà intellettuale o di segreti commerciali, così come il riconoscimento di diritti di accesso o di riutilizzo di materiale o informazioni che sono tutelati da diritti di proprietà intellettuale o che costituiscono segreti commerciali in relazione ai beni di cui al capoverso 1 o alla fornitura, alla fabbricazione, alla manutenzione e all’uso di tali beni, a qualsiasi persona fisica o giuridica, organizzazione od organismo:
 
 - a. nella Federazione Russa o per un uso nella Federazione Russa sono vietati;
-- b.[^67] in Ucraina o per un uso in Ucraina sottostanno all’obbligo di autorizzazione.[^68]
+- b.[^81] in Ucraina o per un uso in Ucraina sottostanno all’obbligo di autorizzazione.[^82]
 
-<sup>3</sup> I divieti di cui ai capoversi 1 lettera a e 2 lettera a nonché gli obblighi di autorizzazione di cui ai capoversi 1 lettera b e 2 lettera b non si applicano alla vendita, alla fornitura, al trasferimento, all’esportazione, al trasporto e al transito dei beni e delle tecnologie di cui al capoverso 1 e alla relativa prestazione di assistenza tecnica o finanziaria, per un uso non militare e per utenti finali non militari, destinati a scopi umanitari, emergenze sanitarie, prevenzione o mitigazione urgente di un evento che potrebbe avere conseguenze gravi e rilevanti sulla salute e sulla sicurezza delle persone o sull’ambiente, o in risposta a catastrofi naturali.[^69]
+<sup>3</sup> I divieti di cui ai capoversi 1 lettera a e 2 lettera a nonché gli obblighi di autorizzazione di cui ai capoversi 1 lettera b e 2 lettera b non si applicano alla vendita, alla fornitura, al trasferimento, all’esportazione, al trasporto e al transito dei beni e delle tecnologie di cui al capoverso 1 e alla relativa prestazione di assistenza tecnica o finanziaria, per un uso non militare e per utenti finali non militari, destinati a scopi umanitari, emergenze sanitarie, prevenzione o mitigazione urgente di un evento che potrebbe avere conseguenze gravi e rilevanti sulla salute e sulla sicurezza delle persone o sull’ambiente, o in risposta a catastrofi naturali.[^83]
+
+<sup>3bis</sup> I divieti e gli obblighi di autorizzazione di cui ai capoversi 1–2<sup>bis</sup> e 5 non si applicano ai beni esportati dalla Svizzera in uno Stato di cui all’allegato 34 se sono destinati a essere incorporati in un bene di cui all’allegato 16 e i loro costi di fabbricazione sono inferiori al 50 per cento dei costi di fabbricazione del bene finito.[^84]
 
 <sup>4</sup> La SECO può, in via eccezionale, autorizzare deroghe al divieto di cui al capoverso 1 lettera a o al divieto di fornire la relativa assistenza tecnica o finanziaria, per un uso non militare e per utenti finali non militari, se i beni o le tecnologie di cui al capoverso 1 o la relativa assistenza tecnica o finanziaria sono destinati alla sicurezza marittima.
 
-<sup>5</sup> La SECO nega l’autorizzazione per i beni e i servizi di cui ai capoversi 1 lettera b e 2 lettera b se essi sono in parte o interamente destinati a fini militari o a destinatari finali militari.[^70]
+<sup>5</sup> La SECO nega l’autorizzazione per i beni e i servizi di cui ai capoversi 1 lettera b e 2 lettera b se essi sono in parte o interamente destinati a fini militari o a destinatari finali militari.[^85]
 
-###### Art. 9b[^71] Carboturbi e additivi per carburanti
+###### Art. 9b[^86] Carboturbi e additivi per carburanti
 
 <sup>1</sup>
 
 La vendita, la fornitura, l’esportazione e il trasferimento di carboturbi e additivi per carburanti conformemente all’allegato 19:
 
 - a. a destinazione della Federazione Russa o per un uso nella Federazione Russa sono vietati;
-- b.[^72] a destinazione dell’Ucraina o per un uso in Ucraina sottostanno all’obbligo di autorizzazione.
+- b.[^87] a destinazione dell’Ucraina o per un uso in Ucraina sottostanno all’obbligo di autorizzazione.
 
 <sup>1bis</sup>
 
 Il transito attraverso la Federazione Russa di carboturbi e additivi per carburanti di cui all’allegato 19:
 
 - a. a destinazione della Federazione Russa o per un uso nella Federazione Russa è vietato;
-- b.[^73] a destinazione dell’Ucraina o per un uso in Ucraina sottostanno all’obbligo di autorizzazione.[^74]
+- b.[^88] a destinazione dell’Ucraina o per un uso in Ucraina sottostanno all’obbligo di autorizzazione.[^89]
 
 <sup>2</sup>
 
 La fornitura di servizi di ogni genere, compresi servizi finanziari, l’intermediazione, l’assistenza tecnica e la messa a disposizione di mezzi finanziari, in relazione con i beni di cui al capoverso 1 o con la vendita, la fornitura, l’esportazione, il transito, la messa a disposizione, la fabbricazione e l’impiego di tali beni:
 
 - a. a destinazione della Federazione Russa o per un uso nella Federazione Russa sono vietate;
-- b.[^75] a destinazione dell’Ucraina o per un uso in Ucraina sottostanno all’obbligo di autorizzazione.[^76]
+- b.[^90] a destinazione dell’Ucraina o per un uso in Ucraina sottostanno all’obbligo di autorizzazione.[^91]
 
 <sup>2bis</sup>
 
 La vendita diretta o indiretta, la cessione in licenza o il trasferimento in altro modo di diritti di proprietà intellettuale o di segreti commerciali, così come il riconoscimento di diritti di accesso o di riutilizzo di materiale o informazioni che sono tutelati da diritti di proprietà intellettuale o che costituiscono segreti commerciali in relazione ai beni di cui al capoverso 1 o alla fornitura, alla fabbricazione, alla manutenzione e all’uso di tali beni, a qualsiasi persona fisica o giuridica, organizzazione od organismo:
 
 - a. nella Federazione Russa o per un uso nella Federazione Russa sono vietati;
-- b.[^77] in Ucraina o per un uso in Ucraina sottostanno all’obbligo di autorizzazione.[^78]
+- b.[^92] in Ucraina o per un uso in Ucraina sottostanno all’obbligo di autorizzazione.[^93]
 
-<sup>2ter</sup>
+<sup>2ter</sup> I divieti e gli obblighi di autorizzazione di cui ai capoversi 1, 2, 2<sup>bis</sup> e 4 non si applicano ai beni esportati dalla Svizzera in uno Stato di cui all’allegato 34 se sono destinati a essere mescolati in un bene di cui all’allegato 19 e i loro costi di fabbricazione sono inferiori al 50 per cento dei costi di fabbricazione del bene finito.[^94]
+
+<sup>3</sup>
 
 La SECO può autorizzare deroghe al divieto di cui al capoverso 1<sup>bis</sup> per carboturbi e additivi per carburanti di cui all’allegato 19, se ciò è necessario per:
 
 - a. la produzione di beni in titanio indispensabili all’industria aeronautica e quest’ultima non può acquisirli altrimenti;
 - b. scopi medici, farmaceutici o umanitari; oppure
-- c. evitare collisioni tra satelliti o il loro rientro involontario nell’atmosfera.[^79]
+- c. evitare collisioni tra satelliti o il loro rientro involontario nell’atmosfera.[^95]
 
-<sup>3</sup> La SECO nega l’autorizzazione per i beni e i servizi di cui ai capoversi 1 lettera b, 1<sup>bis</sup> lettera b e 2 lettera b se sono in parte o interamente destinati a fini militari o a destinatari finali militari.[^80]
+<sup>4</sup> La SECO nega l’autorizzazione per i beni e i servizi di cui ai capoversi 1 lettera b, 1<sup>bis</sup> lettera b e 2 lettera b se sono in parte o interamente destinati a fini militari o a destinatari finali militari.[^96]
 
-###### Art. 10 Beni per la raffinazione del petrolio e la liquefazione del gas naturale[^81]
+###### Art. 10 Beni per la raffinazione del petrolio e la liquefazione del gas naturale[^97]
 
-<sup>1</sup> Sono vietati la vendita, la fornitura, l’esportazione e il transito di beni per la raffinazione del petrolio e per la liquefazione del gas naturale conformemente all’allegato 4 a destinazione della Federazione Russa o per un uso nella Federazione Russa.[^82]
+<sup>1</sup> Sono vietati la vendita, la fornitura, l’esportazione e il transito di beni per la raffinazione del petrolio e per la liquefazione del gas naturale conformemente all’allegato 4 a destinazione della Federazione Russa o per un uso nella Federazione Russa.[^98]
 
 <sup>2</sup> È vietato fornire servizi di qualsiasi tipo, compresi i servizi finanziari, l’intermediazione e la consulenza tecnica, così come concedere mezzi finanziari in relazione con la vendita, la fornitura, l’esportazione, il transito, la messa a disposizione, la fabbricazione, la manutenzione o l’uso di beni di cui al capoverso 1.
 
-<sup>2bis</sup> È vietato vendere, dare in licenza o altrimenti trasferire, direttamente o indirettamente, diritti di proprietà intellettuale o segreti commerciali, così come riconoscere diritti di accesso o di riutilizzo di materiale o informazioni che sono tutelati da diritti di proprietà intellettuale o che costituiscono segreti commerciali in relazione ai beni di cui al capoverso 1 o alla fornitura, alla fabbricazione, alla manutenzione e all’uso di tali beni, a qualsiasi persona fisica o giuridica, organizzazione od organismo nella Federazione Russa o per un uso nella Federazione Russa.[^83]
+<sup>2bis</sup> È vietato vendere, dare in licenza o altrimenti trasferire, direttamente o indirettamente, diritti di proprietà intellettuale o segreti commerciali, così come riconoscere diritti di accesso o di riutilizzo di materiale o informazioni che sono tutelati da diritti di proprietà intellettuale o che costituiscono segreti commerciali in relazione ai beni di cui al capoverso 1 o alla fornitura, alla fabbricazione, alla manutenzione e all’uso di tali beni, a qualsiasi persona fisica o giuridica, organizzazione od organismo nella Federazione Russa o per un uso nella Federazione Russa.[^99]
 
-<sup>3</sup> D’intesa con i servizi competenti del DFAE, la SECO può autorizzare deroghe ai divieti di cui ai capoversi 1 e 2 se ciò è necessario per la prevenzione o la mitigazione urgente di un evento che potrebbe avere conseguenze gravi e rilevanti sulla salute e sulla sicurezza delle persone o sull’ambiente.[^84]
+<sup>3</sup> D’intesa con i servizi competenti del DFAE, la SECO può autorizzare deroghe ai divieti di cui ai capoversi 1 e 2 se ciò è necessario per la prevenzione o la mitigazione urgente di un evento che potrebbe avere conseguenze gravi e rilevanti sulla salute e sulla sicurezza delle persone o sull’ambiente.[^100]
 
 <sup>4</sup> In casi urgenti debitamente motivati, la vendita, la fornitura, l’esportazione o il transito di beni e tecnologie di cui all’allegato 4 possono avvenire senza autorizzazione preventiva, a condizione che l’esportatore informi la SECO entro cinque giorni lavorativi dalla vendita, dalla fornitura, dall’esportazione o dal transito e ne spieghi i motivi.
 
-###### Art. 10a[^85] Beni per il completamento di progetti di gas naturale liquefatto
+###### Art. 10a[^101] Beni per il completamento di progetti di gas naturale liquefatto o del petrolio greggio[^102]
 
-<sup>1</sup> Sono vietati la vendita, la fornitura, l’esportazione, il transito e il trasporto, a destinazione della Federazione Russa o per un uso nella Federazione Russa, di beni per il completamento di progetti di gas naturale in fase di costruzione.
+<sup>1</sup> Sono vietati la vendita, la fornitura, l’esportazione, il transito e il trasporto, a destinazione della Federazione Russa o per un uso nella Federazione Russa, di beni per il completamento di progetti nel settore del gas naturale liquefatto o del petrolio greggio in fase di costruzione.[^103]
 
 <sup>2</sup> È vietato fornire servizi di qualsiasi tipo, compresi i servizi finanziari, l’intermediazione e l’assistenza tecnica, così come concedere mezzi finanziari in relazione con i beni di cui al capoverso 1.
 
-###### Art. 11[^86] Beni per il settore energetico
+<sup>3</sup> I divieti di cui ai capoversi 1 e 2 non si applicano ai progetti di produzione petrolifera che hanno avviato una produzione commerciale regolare prima del 25 febbraio 2025.[^104]
 
-<sup>1</sup> È vietato vendere, mettere a disposizione, fornire, esportare, far transitare o trasportare beni di cui all’allegato 5 per il settore energetico a destinazione della Federazione Russa o per un uso nella Federazione Russa, compresa la sua zona economica esclusiva e la sua piattaforma continentale.
+###### Art. 11[^105] Beni e software per il settore dell’energia[^106]
 
-<sup>2</sup> È vietato fornire servizi di qualsiasi tipo, compresi i servizi finanziari, l’intermediazione e l’assistenza tecnica, così come concedere mezzi finanziari in relazione con i beni di cui al capoverso 1 o con la vendita, la fornitura, l’esportazione, il transito, la messa a disposizione, la fabbricazione, la manutenzione, il trasporto o l’impiego di tali beni.
+<sup>1</sup> È vietato vendere, mettere a disposizione, fornire, esportare, far transitare o trasportare beni di cui all’allegato 5 per il settore dell’energia a destinazione della Federazione Russa o per un uso nella Federazione Russa, compresa la sua zona economica esclusiva e la sua piattaforma continentale.[^107]
 
-<sup>2bis</sup> È vietato vendere, dare in licenza o altrimenti trasferire, direttamente o indirettamente, diritti di proprietà intellettuale o segreti commerciali, così come riconoscere diritti di accesso o di riutilizzo di materiale o informazioni che sono tutelati da diritti di proprietà intellettuale o che costituiscono segreti commerciali in relazione ai beni di cui al capoverso 1 o alla fornitura, alla fabbricazione, alla manutenzione e all’uso di tali beni, a qualsiasi persona fisica o giuridica, organizzazione od organismo nella Federazione Russa o per un uso nella Federazione Russa.[^87]
+<sup>1bis</sup> È vietato vendere, fornire, esportare e mettere a disposizione i software per il settore dell’energia di cui all’allegato 5*a* a destinazione della Federazione Russa o per un uso nella Federazione Russa, comprese la sua zona economica esclusiva e la sua piattaforma continentale.[^108]
+
+<sup>2</sup> È vietato fornire servizi di qualsiasi tipo, compresi i servizi finanziari, l’intermediazione e l’assistenza tecnica, così come concedere mezzi finanziari in relazione con i beni e i software di cui ai capoversi 1 e 1<sup>bis</sup> o con la vendita, la fornitura, l’esportazione, il transito, la messa a disposizione, la fabbricazione, la manutenzione, il trasporto o l’impiego di tali beni e software.[^109]
+
+<sup>2bis</sup> È vietato vendere, dare in licenza o altrimenti trasferire, direttamente o indirettamente, diritti di proprietà intellettuale o segreti commerciali, così come riconoscere diritti di accesso o di riutilizzo di materiale o informazioni che sono tutelati da diritti di proprietà intellettuale o che costituiscono segreti commerciali in relazione con i beni e i software di cui ai capoversi 1 e 1<sup>bis</sup> o con la fornitura, la fabbricazione, la manutenzione e l’uso di tali beni e software, a qualsiasi persona fisica o giuridica, organizzazione od organismo nella Federazione Russa o per un uso nella Federazione Russa.[^110]
 
 <sup>3</sup>
 
 I divieti di cui ai capoversi 1 e 2 non si applicano alla vendita, alla fornitura, all’esportazione, al transito e al trasporto di beni o alla fornitura di assistenza tecnica o alla concessione di mezzi finanziari in relazione con beni necessari:
 
-- a.[^88] per il trasporto di petrolio e gas naturale, compresi prodotti derivanti dalla raffinazione del petrolio, dalla Federazione Russa, o attraverso la Federazione Russa, in Svizzera o nello SEE; o
+- a.[^111] per il trasporto di petrolio e gas naturale, compresi prodotti derivanti dalla raffinazione del petrolio, dalla Federazione Russa, o attraverso la Federazione Russa, in Svizzera o nello SEE; o
 - b. per la prevenzione o mitigazione urgente di un evento che potrebbe avere conseguenze gravi e rilevanti sulla salute e sulla sicurezza delle persone o sull’ambiente.
 
-<sup>4</sup> …[^89]
+<sup>4</sup> …[^112]
 
 <sup>5</sup>
 
-D’intesa con i servizi competenti del DFAE e, nel caso di servizi finanziari o di approvvigionamento energetico, del Dipartimento federale delle finanze (DFF) o del Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni (DATEC), la SECO può autorizzare deroghe ai divieti di cui ai capoversi 1 e 2 se:
+D’intesa con i servizi competenti del DFAE e, nel caso di servizi finanziari o di approvvigionamento energetico, del Dipartimento federale delle finanze (DFF) o del Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni (DATEC), la SECO può autorizzare deroghe ai divieti di cui ai capoversi 1, 1<sup>bis</sup> e 2 se:
 
-- a. ciò è necessario per garantire l’approvvigionamento della Svizzera o di uno Stato membro dello SEE in caso di grave penuria imminente o esistente; o
-- b. i beni o i servizi sono destinati all’uso esclusivo di organizzazioni possedute o controllate, in tutto o in parte, da un’organizzazione costituita o registrata secondo il diritto svizzero o secondo il diritto di uno Stato membro dello SEE.
+- a. ciò è necessario per garantire l’approvvigionamento energetico della Svizzera o di uno Stato membro dello SEE in caso di grave penuria imminente o esistente; o
+- b. i beni, i software o i servizi sono destinati all’uso esclusivo di organizzazioni possedute o controllate, in tutto o in parte, da un’organizzazione costituita o registrata secondo il diritto svizzero o secondo il diritto di uno Stato membro dello SEE.[^113]
 
-<sup>6</sup> D’intesa con i servizi competenti del DFAE e, nel caso di servizi finanziari o di approvvigionamento energetico, del DFF o del DATEC, la SECO può autorizzare deroghe ai divieti di cui al capoverso 2 per la fornitura di assicurazioni e riassicurazioni a favore di un’impresa costituita o registrata secondo il diritto svizzero o secondo il diritto di uno Stato membro dello SEE per quanto riguarda le sue attività al di fuori del settore energetico russo. [^90]
+<sup>6</sup> D’intesa con i servizi competenti del DFAE e, nel caso di servizi finanziari o di approvvigionamento energetico, del DFF o del DATEC, la SECO può autorizzare deroghe ai divieti di cui al capoverso 2 per la fornitura di assicurazioni e riassicurazioni a favore di un’impresa costituita o registrata secondo il diritto svizzero o secondo il diritto di uno Stato membro dello SEE per quanto riguarda le sue attività al di fuori del settore energetico russo. [^114]
 
-###### Art. 11a[^91] Beni per il rafforzamento dell’industria
+###### Art. 11a[^115] Beni per il rafforzamento dell’industria
 
 <sup>1</sup> Sono vietati la vendita, la fornitura, l’esportazione, il transito e il trasporto dei beni per il rafforzamento dell’industria conformemente all’allegato 23 a destinazione della Federazione Russa o per un uso nella Federazione Russa.
 
-<sup>1bis</sup> È vietato il transito attraverso la Federazione Russa dei beni per il rafforzamento dell’industria di cui all’allegato 23*a*.[^92]
+<sup>1bis</sup> È vietato il transito attraverso la Federazione Russa dei beni per il rafforzamento dell’industria di cui all’allegato 23*a*.[^116]
 
 <sup>2</sup> È vietata la fornitura di servizi di ogni genere, compresi servizi finanziari, l’intermediazione, l’assistenza tecnica e la messa a disposizione di mezzi finanziari, in relazione con i beni di cui al capoverso 1 o in relazione con la vendita, l’esportazione, il transito, il trasporto, la messa a disposizione, la fabbricazione, la manutenzione o l’impiego di tali beni a destinazione della Federazione Russa o per un uso nella Federazione Russa.
 
-<sup>2bis</sup> È vietato vendere, dare in licenza o altrimenti trasferire, direttamente o indirettamente, diritti di proprietà intellettuale o segreti commerciali, così come riconoscere diritti di accesso o di riutilizzo di materiale o informazioni che sono tutelati da diritti di proprietà intellettuale o che costituiscono segreti commerciali in relazione ai beni di cui al capoverso 1 o alla fornitura, alla fabbricazione, alla manutenzione e all’uso di tali beni, a qualsiasi persona fisica o giuridica, organizzazione od organismo nella Federazione Russa o per un uso nella Federazione Russa.[^93]
+<sup>2bis</sup> È vietato vendere, dare in licenza o altrimenti trasferire, direttamente o indirettamente, diritti di proprietà intellettuale o segreti commerciali, così come riconoscere diritti di accesso o di riutilizzo di materiale o informazioni che sono tutelati da diritti di proprietà intellettuale o che costituiscono segreti commerciali in relazione ai beni di cui al capoverso 1 o alla fornitura, alla fabbricazione, alla manutenzione e all’uso di tali beni, a qualsiasi persona fisica o giuridica, organizzazione od organismo nella Federazione Russa o per un uso nella Federazione Russa.[^117]
 
 <sup>3</sup>
 
 I divieti di cui ai capoversi 1–2 non si applicano ai beni e ai servizi che:
 
 - a. sono necessari a garantire l’esercizio delle funzioni delle rappresentanze diplomatiche o consolari della Svizzera e dei suoi partner o di organizzazioni internazionali nella Federazione Russa;
-- b. sono necessari per la lotta contro emergenze di sanità pubblica, la prevenzione o la mitigazione urgente di un evento che potrebbe avere conseguenze gravi e rilevanti sulla salute e sulla sicurezza delle persone o sull’ambiente, o in risposta a catastrofi naturali, purché non siano destinati a fini militari né a destinatari finali militari.[^94]
+- b. sono necessari per la lotta contro emergenze di sanità pubblica, la prevenzione o la mitigazione urgente di un evento che potrebbe avere conseguenze gravi e rilevanti sulla salute e sulla sicurezza delle persone o sull’ambiente, o in risposta a catastrofi naturali, purché non siano destinati a fini militari né a destinatari finali militari.[^118]
 
 <sup>4</sup>
 
-D’intesa con i servizi competenti del DFAE, la SECO può autorizzare deroghe ai divieti di cui ai capoversi 1–2 se ciò è necessario:[^95]
+La SECO può autorizzare deroghe ai divieti di cui ai capoversi 1–2 se ciò è necessario:[^119]
 
 - a. per usi medici o farmaceutici e per un uso finale non militare;
 - b. per scopi umanitari o per evacuazioni;
-- c.[^96] per l’uso esclusivo della Svizzera in adempimento dei propri obblighi di manutenzione in aree che sono oggetto di un contratto di locazione a lungo termine tra la Svizzera e la Federazione Russa; oppure
-- d.[^97] per la costituzione, la gestione, la manutenzione, l’approvvigionamento e il ritrattamento del combustibile e la sicurezza delle capacità nucleari a uso civile, nonché la continuazione della progettazione, della costruzione e dell’attivazione necessaria per il completamento degli impianti nucleari civili, la fornitura di materiale precursore per la produzione di radioisotopi medici e applicazioni mediche analoghe, o di tecnologie critiche per il controllo delle radiazioni ambientali, e la cooperazione nucleare per fini civili, in particolare nel settore della ricerca e dello sviluppo.[^98]
+- c.[^120] per l’uso esclusivo della Svizzera in adempimento dei propri obblighi di manutenzione in aree che sono oggetto di un contratto di locazione a lungo termine tra la Svizzera e la Federazione Russa; oppure
+- d.[^121] per la costituzione, la gestione, la manutenzione, l’approvvigionamento e il ritrattamento del combustibile e la sicurezza delle capacità nucleari a uso civile, nonché la continuazione della progettazione, della costruzione e dell’attivazione necessaria per il completamento degli impianti nucleari civili, la fornitura di materiale precursore per la produzione di radioisotopi medici e applicazioni mediche analoghe, o di tecnologie critiche per il controllo delle radiazioni ambientali, e la cooperazione nucleare per fini civili, in particolare nel settore della ricerca e dello sviluppo.[^122]
 
 <sup>5</sup>
 
-D’intesa con i servizi competenti del DFAE e del DFF, la SECO può autorizzare deroghe ai capoversi 1–2:[^99]
+La SECO può autorizzare deroghe ai divieti di cui ai capoversi 1–2 se ciò è necessario:[^123]
 
 - a. per i beni della voce di tariffa doganale 8417 20 se sono utilizzati da persone fisiche in ambito domestico per la realizzazione di prodotti da forno, pasticcini e biscotti;
-- b.[^100] per i beni enumerati nei capitoli della tariffa doganale 72, 84, 85 e 90, se ciò è necessario per la produzione di beni in titanio indispensabili all’industria aeronautica e quest’ultima non può acquisirli altrimenti;
-- c.[^101] per i beni delle voci di tariffa doganale 3917, 8421, 8471, 8523, 8536 e 8544, a condizione che siano necessari per la manutenzione o la riparazione di dispositivi medici;
-- d.[^102] per i beni delle voci di tariffa doganale 8414 90 e 9026 che si trovano fisicamente in Svizzera dal 17 ottobre 2024, a condizione che siano necessari nell’ambito del progetto Sachalin-2 a scopo di manutenzione o riparazione;
-- e.[^103] per i beni delle voci di tariffa doganale 8481 80 progettati per impianti sanitari, di riscaldamento, di ventilazione o di condizionamento d’aria, se sono utilizzati da persone fisiche in ambito domestico;
-- f.[^104] per i beni delle voci di tariffa doganale 7411 e 7412 con diametro interno non superiore a 50 mm, se sono utilizzati da persone fisiche in ambito domestico;
-- g.[^105] per i beni della voce di tariffa doganale 3917 10, se sono necessari esclusivamente per la produzione di generi alimentari destinati al consumo umano.[^106]
+- b.[^124] per i beni enumerati nei capitoli della tariffa doganale 72, 84, 85 e 90, se ciò è necessario per la produzione di beni in titanio indispensabili all’industria aeronautica e quest’ultima non può acquisirli altrimenti;
+- c.[^125] per i beni delle voci di tariffa doganale 3917, 8421, 8471, 8523, 8536 e 8544, a condizione che siano necessari per la manutenzione o la riparazione di dispositivi medici;
+- d.[^126] per i beni delle voci di tariffa doganale 8414 90 e 9026 che si trovano fisicamente in Svizzera dal 17 ottobre 2024, a condizione che siano necessari nell’ambito del progetto Sachalin-2 a scopo di manutenzione o riparazione;
+- e.[^127] per i beni delle voci di tariffa doganale 8481 80 progettati per impianti sanitari, di riscaldamento, di ventilazione o di condizionamento d’aria, se sono utilizzati da persone fisiche in ambito domestico;
+- f.[^128] per i beni delle voci di tariffa doganale 7411 e 7412 con diametro interno non superiore a 50 mm, se sono utilizzati da persone fisiche in ambito domestico;
+- g.[^129] per i beni delle voci di tariffa doganale 2920, 3917 10 e 3920 62, se sono necessari esclusivamente per la produzione di generi alimentari destinati al consumo umano;
+- h.[^130] per i beni delle voci di tariffa doganale 7007 19, se sono utilizzati da persone fisiche in ambito domestico;
+- i.[^131] per i beni delle voci di tariffa doganale 9026, 9027 e 9031, se la loro importazione dalla Federazione Russa è stata autorizzata secondo l’articolo 14*c* capoverso 6 lettera c;
+- j.[^132] per i beni delle voci di tariffa doganale 8517 62 e 8523 52, se sono destinati a reti di comunicazione elettronica civile non accessibili al pubblico e non appartenenti a un organismo controllato da un ente pubblico o detenuto da un ente pubblico per oltre il 50 per cento. [^133]
 
-<sup>6</sup> D’intesa con i servizi competenti del DFAE e del DFF, la SECO può autorizzare deroghe al divieto di cui al capoverso 1<sup>bis</sup>, se ciò è necessario per la produzione di beni in titanio indispensabili all’industria aeronautica e quest’ultima non può acquisirli altrimenti.[^107]
+<sup>6</sup> La SECO può autorizzare deroghe al divieto di cui al capoverso 1<sup>bis</sup> se ciò è necessario per la produzione di beni in titanio indispensabili all’industria aeronautica e quest’ultima non può acquisirli altrimenti.[^134]
 
-<sup>7</sup> La SECO nega l’autorizzazione per i beni e i servizi di cui ai capoversi 4 e 5 se essi sono in parte o interamente destinati a fini militari o a destinatari finali militari. [^108]
+<sup>7</sup> La SECO nega l’autorizzazione per i beni e i servizi di cui ai capoversi 4 e 5 se essi sono in parte o interamente destinati a fini militari o a destinatari finali militari. [^135]
 
-###### Art. 12[^109]
+###### Art. 12[^136]
 
-###### Art. 12a[^110] Petrolio greggio e prodotti petroliferi
+###### Art. 12a[^137] Petrolio greggio e prodotti petroliferi
 
 <sup>1</sup> Sono vietati l’acquisto con destinazione in Svizzera, l’importazione, il transito e il trasporto in e attraverso la Svizzera di petrolio greggio e prodotti petroliferi di cui all’allegato 24 originari della Federazione Russa o provenienti dalla Federazione Russa.
 
@@ -408,16 +428,16 @@ D’intesa con i servizi competenti del DFAE e del DFF, la SECO può autorizzare
 
 I divieti di cui ai capoversi 1 e 2 non si applicano:
 
-- a.[^111] al petrolio greggio trasportato via mare e ai prodotti petroliferi di cui all’allegato 24 se questi beni sono solo in transito attraverso la Federazione Russa e non sono di proprietà russa;
+- a.[^138] al petrolio greggio trasportato via mare e ai prodotti petroliferi di cui all’allegato 24 se questi beni sono solo in transito attraverso la Federazione Russa e non sono di proprietà russa;
 - b. al petrolio greggio e ai prodotti petroliferi di cui all’allegato 24 originari o provenienti dalla Federazione Russa introdotti legalmente in uno Stato membro dell’UE.
 
-<sup>4</sup> Tutte le transazioni riguardanti l’acquisto con destinazione in Svizzera, o l’importazione o il trasporto in Svizzera di condensati di gas naturale della voce di tariffa doganale 2709 00 10 originari della Federazione Russa o provenienti dalla Federazione Russa devono essere notificate alla SECO entro due settimane indicando i quantitativi acquistati, importati o trasportati.[^112]
+<sup>4</sup> Tutte le transazioni riguardanti l’acquisto con destinazione in Svizzera, o l’importazione o il trasporto in Svizzera di condensati di gas naturale della voce di tariffa doganale 2709 00 10 originari della Federazione Russa o provenienti dalla Federazione Russa devono essere notificate alla SECO entro due settimane indicando i quantitativi acquistati, importati o trasportati.[^139]
 
-###### Art. 12b[^113] Scambi, intermediazione e trasporto di petrolio greggio e di prodotti petroliferi con o verso Paesi terzi
+###### Art. 12b[^140] Scambi, intermediazione e trasporto di petrolio greggio e di prodotti petroliferi con o verso Paesi terzi
 
 <sup>1</sup> Sono vietati gli scambi, l’intermediazione e il trasporto, incluso il trasbordo da nave a nave, di petrolio greggio e di prodotti petroliferi di cui all’allegato 24 originari della Federazione Russa o provenienti dalla Federazione Russa con o verso Stati al di fuori della Svizzera e dello SEE.
 
-<sup>1bis</sup> Sono vietati la vendita, il trasporto e il transito di prodotti petroliferi della voce di tariffa doganale 2710 ottenuti da petrolio greggio originario della Federazione Russa o proveniente dalla Federazione Russa importato in Bulgaria dopo il 5 dicembre 2022.[^114]
+<sup>1bis</sup> Sono vietati la vendita, il trasporto e il transito di prodotti petroliferi della voce di tariffa doganale 2710 ottenuti da petrolio greggio originario della Federazione Russa o proveniente dalla Federazione Russa importato in Bulgaria dopo il 5 dicembre 2022.[^141]
 
 <sup>2</sup> Sono vietati la fornitura di assistenza tecnica, di servizi di intermediazione e di servizi finanziari nonché la concessione di mezzi finanziari in relazione con le attività di cui al capoverso 1.
 
@@ -432,11 +452,11 @@ I divieti di cui ai capoversi 1 e 2 non si applicano:
 - c. ai beni di cui all’allegato 29 trasportati verso i Paesi terzi ivi menzionati per il periodo specificato in tale allegato;
 - d. alla prevenzione o mitigazione urgente di un evento che potrebbe avere conseguenze gravi e rilevanti sulla salute e sulla sicurezza delle persone o sull’ambiente, o alla risposta a catastrofi naturali, a condizione che la SECO sia stata informata senza indugio una volta constatato l’evento o la catastrofe naturale.
 
-<sup>5</sup> Per l’applicazione dei capoversi 1 e 4 lettera b per il petrolio greggio russo o i prodotti petroliferi russi di cui all’allegato 24 caricati a partire dal 20 febbraio 2024, le persone fisiche e giuridiche che forniscono servizi e non hanno accesso ai limiti massimi di prezzo al barile fissati nell’allegato 28 devono raccogliere informazioni dettagliate sui prezzi in relazione ai costi accessori; raccolgono tali informazioni dagli operatori più a monte nella catena di approvvigionamento del commercio del petrolio greggio o dei prodotti petroliferi russi. Su richiesta, le informazioni sui prezzi sono fornite alle controparti e alla SECO.[^115]
+<sup>5</sup> Per l’applicazione dei capoversi 1 e 4 lettera b per il petrolio greggio russo o i prodotti petroliferi russi di cui all’allegato 24 caricati a partire dal 20 febbraio 2024, le persone fisiche e giuridiche che forniscono servizi e non hanno accesso ai limiti massimi di prezzo al barile fissati nell’allegato 28 devono raccogliere informazioni dettagliate sui prezzi in relazione ai costi accessori; raccolgono tali informazioni dagli operatori più a monte nella catena di approvvigionamento del commercio del petrolio greggio o dei prodotti petroliferi russi. Su richiesta, le informazioni sui prezzi sono fornite alle controparti e alla SECO.[^142]
 
-<sup>6</sup> Tutte le transazioni per l’acquisto o il trasporto in Stati al di fuori della Svizzera di condensati di gas naturale della voce di tariffa doganale 2709 00 10 originari della Federazione Russa o provenienti dalla Federazione Russa devono essere notificate alla SECO entro due settimane, indicando i quantitativi acquistati o trasportati.[^116]
+<sup>6</sup> Tutte le transazioni per l’acquisto o il trasporto in Stati al di fuori della Svizzera di condensati di gas naturale della voce di tariffa doganale 2709 00 10 originari della Federazione Russa o provenienti dalla Federazione Russa devono essere notificate alla SECO entro due settimane, indicando i quantitativi acquistati o trasportati.[^143]
 
-###### Art. 12c[^117] Obbligo di autorizzazione per la vendita di navi cisterna
+###### Art. 12c[^144] Obbligo di autorizzazione per la vendita di navi cisterna
 
 <sup>1</sup> Sono vietati la vendita, la fornitura, l’esportazione, il trasporto e il transito di navi cisterna adibite al trasporto di petrolio greggio e dei prodotti petroliferi di cui all’allegato 24 che rientrano nella voce di tariffa doganale 8901 20 00, e qualsiasi altra forma di trasferimento di proprietà di tali beni a persone, imprese o organizzazioni nella Federazione Russa o per un uso nella Federazione Russa sottostà all’obbligo di autorizzazione.
 
@@ -448,7 +468,7 @@ I divieti di cui ai capoversi 1 e 2 non si applicano:
 
 <sup>5</sup> Le vendite e qualsiasi altra forma di trasferimento di proprietà di cui ai capoversi 1 e 4 che hanno avuto luogo tra il 5 dicembre 2022 e il 1° febbraio 2024 devono essere notificati alla SECO entro il 3 maggio 2024.
 
-###### Art. 12d[^118] Divieti in relazione con determinate navi
+###### Art. 12d[^145] Divieti in relazione con determinate navi
 
 <sup>1</sup> Sono vietati l’acquisto delle navi di cui all’allegato 33 nonché l’importazione, il transito e il trasporto di tali navi in e attraverso la Svizzera.
 
@@ -470,9 +490,10 @@ I divieti di cui ai capoversi 1–6 non si applicano:
 - b. allo scalo di emergenza in un porto per ragioni di sicurezza marittima o per salvare vite in mare;
 - c. ad attività umanitarie;
 - d. alla prevenzione o mitigazione urgente di un evento che potrebbe avere conseguenze gravi e rilevanti sulla salute e sulla sicurezza delle persone o sull’ambiente, o alla risposta a catastrofi naturali;
-- e. al riconoscimento o all’esecuzione di una sentenza o di un lodo arbitrale resi in Svizzera o in uno Stato membro dello SEE.
+- e. al riconoscimento o all’esecuzione di una sentenza o di un lodo arbitrale resi in Svizzera o in uno Stato membro dello SEE;
+- f.[^146] alle investigazioni su violazioni delle disposizioni della presente ordinanza o su altre attività illecite.
 
-###### Art. 12e[^119] Acquisto e importazione di gas naturale liquefatto
+###### Art. 12e[^147] Acquisto e importazione di gas naturale liquefatto
 
 <sup>1</sup> Sono vietati l’acquisto, l’importazione, il transito e il trasporto di gas naturale liquefatto della voce di tariffa doganale 2711 11 00 originario della Federazione Russa o proveniente dalla Federazione Russa attraverso terminali non connessi alla rete di gas naturale nell’Unione europea.
 
@@ -480,7 +501,14 @@ I divieti di cui ai capoversi 1–6 non si applicano:
 
 <sup>3</sup> I divieti di cui ai capoversi 1 e 2 non si applicano alla fornitura del gas naturale liquefatto di cui al capoverso 1 dalla terraferma dell’Unione europea alle sue regioni ultraperiferiche.
 
-###### Art. 12f[^120] Ricarica di gas naturale liquefatto
+<sup>4</sup>
+
+D’intesa con i servizi competenti del DFAE e del DATEC, la SECO può concedere deroghe ai capoversi 1 e 2 per l’acquisto, l’importazione, il transito o il trasporto di gas naturale liquefatto della voce di tariffa doganale 2711 11 00 da parte di uno Stato membro dell’UE con terminali di gas naturale liquefatto non connessi alla rete di gas naturale, a condizione che:
+
+- a. il gas naturale liquefatto sia stato acquistato, importato o trasportato da un terminale situato in un altro Stato membro dell’UE e tale terminale sia connesso alla rete di gas naturale; e
+- b. l’acquisto, l’importazione, il transito o il trasporto siano finalizzati all’approvvigionamento energetico.[^148]
+
+###### Art. 12f[^149] Ricarica di gas naturale liquefatto
 
 <sup>1</sup> È vietata la fornitura di servizi di qualsiasi tipo, compresi i servizi finanziari, l’intermediazione e l’assistenza tecnica nonché la concessione di mezzi finanziari in relazione con le operazioni di ricarica («reloading») nel territorio dell’Unione europea di gas naturale liquefatto della voce di tariffa doganale 2711 11 00 originario della Federazione Russa o proveniente dalla Federazione Russa.
 
@@ -491,7 +519,8 @@ Il divieto di cui al capoverso 1 non si applica:
 - a. alla ricerca di un luogo di rifugio da parte di navi che necessitano di assistenza;
 - b. allo scalo di emergenza in un porto per ragioni di sicurezza marittima o per salvare vite in mare;
 - c. alla prevenzione o mitigazione urgente di un evento che potrebbe avere conseguenze gravi e rilevanti sulla salute e sulla sicurezza delle persone o sull’ambiente, o alla risposta a catastrofi naturali.
-- d. alla fornitura di servizi di ricarica («reloading») necessari per il bunkeraggio di navi alimentate a gas naturale liquefatto.
+- d. alla fornitura di servizi di ricarica («reloading») necessari per il bunkeraggio di navi alimentate a gas naturale liquefatto;
+- e.[^150] alla fornitura di servizi di ricarica («reloading») necessari per il trasporto fra porti di uno Stato membro dell’UE, compresi i porti nelle sue regioni ultraperiferiche.
 
 <sup>3</sup> D’intesa con i servizi competenti del DFAE e del DFF, la SECO può autorizzare deroghe al divieto di cui al capoverso 1 se l’operazione di ricarica («reloading») è necessaria per il trasporto verso uno Stato membro dell’Unione europea e tale Stato membro ha confermato che l’operazione è necessaria per garantire il proprio approvvigionamento energetico.
 
@@ -503,37 +532,37 @@ Il divieto di cui al capoverso 1 non si applica:
 
 ###### Art. 14 Esportazione di beni verso i territori designati
 
-<sup>1</sup> La vendita, la fornitura, l’esportazione e il transito di beni di cui all’allegato 7 sono vietati se tali beni sono destinati a persone fisiche, imprese o organizzazioni nei territori designati di cui all’allegato 6 o a un uso in tali territori*.*[^121]
+<sup>1</sup> La vendita, la fornitura, l’esportazione e il transito di beni di cui all’allegato 7 sono vietati se tali beni sono destinati a persone fisiche, imprese o organizzazioni nei territori designati di cui all’allegato 6 o a un uso in tali territori*.*[^151]
 
 <sup>2</sup> È vietato fornire aiuto tecnico, servizi di intermediazione, servizi nel campo dell’edilizia e dell’ingegneria nonché mezzi finanziari o assistenza finanziaria in relazione a beni di cui all’allegato 7 a persone fisiche, imprese o organizzazioni nei territori designati di cui all’allegato 6.
 
-<sup>3</sup> I divieti di cui ai capoversi 1 e 2 non si applicano alle attività necessarie a garantire l’esercizio delle funzioni delle rappresentanze diplomatiche o consolari o delle organizzazioni internazionali, delle attività umanitarie nonché il funzionamento di ospedali o strutture educative con sede nei territori designati di cui all’allegato 6.
+<sup>3</sup> I divieti di cui ai capoversi 1 e 2 non si applicano alle attività necessarie a garantire l’esercizio delle funzioni delle organizzazioni internazionali, delle attività umanitarie nonché il funzionamento di ospedali o strutture educative con sede nei territori designati di cui all’allegato 6.[^152]
 
 <sup>4</sup> D’intesa con i servizi competenti del DFAE e del DFF, la SECO può concedere deroghe ai divieti di cui ai capoversi 1 e 2 se ciò è necessario per prevenire o mitigare un evento che potrebbe avere gravi e rilevanti ripercussioni sulla salute e sulla sicurezza delle persone, inclusa la sicurezza delle infrastrutture esistenti, oppure sull’ambiente.
 
 <sup>5</sup> In casi urgenti debitamente motivati, la vendita, la fornitura, il trasferimento o l’esportazione possono essere effettuati senza autorizzazione preventiva, a condizione che l’esportatore informi la SECO entro cinque giorni lavorativi dalla vendita, dalla fornitura, dal trasferimento o dall’esportazione senza autorizzazione preventiva e ne spieghi dettagliatamente i motivi.
 
-###### Art. 14a[^122] Prodotti siderurgici
+###### Art. 14a[^153] Prodotti siderurgici
 
 <sup>1</sup> Sono vietati l’importazione, il trasporto e l’acquisto dei prodotti siderurgici di cui all’allegato 17 provenienti dalla Federazione Russa o originari della Federazione Russa.
 
-<sup>2</sup> Sono vietati l’importazione, il trasporto e l’acquisto dei prodotti siderurgici di cui all’allegato 17 che sono stati sottoposti a trasformazione in un Paese terzo e incorporano prodotti siderurgici di cui all’allegato 17 provenienti dalla Federazione Russa o originari della Federazione Russa.[^123]
+<sup>2</sup> Sono vietati l’importazione, il trasporto e l’acquisto dei prodotti siderurgici di cui all’allegato 17 che sono stati sottoposti a trasformazione in un Paese terzo e incorporano prodotti siderurgici di cui all’allegato 17 provenienti dalla Federazione Russa o originari della Federazione Russa.[^154]
 
 <sup>3</sup> È vietato fornire, direttamente o indirettamente, assistenza tecnica, servizi di intermediazione, mezzi finanziari o sostegno finanziario, compresi derivati, assicurazioni o riassicurazioni, in relazione con le attività di cui ai capoversi 1 e 2.
 
-<sup>4</sup> I divieti di cui ai capoversi 1 e 2 non si applicano all’acquisto dei beni che rientrano nei contingenti di importazione stabiliti dall’UE, né all’importazione, al transito e al trasporto in e attraverso la Svizzera di tali beni.[^124]
+<sup>4</sup> I divieti di cui ai capoversi 1 e 2 non si applicano all’acquisto dei beni che rientrano nei contingenti di importazione stabiliti dall’UE, né all’importazione, al transito e al trasporto in e attraverso la Svizzera di tali beni.[^155]
 
-<sup>4bis</sup> All’atto dell’importazione dei beni di cui al capoverso 2 da Paesi terzi al di fuori dello SEE e del Regno Unito deve essere apportata una prova che fornisca informazioni sull’origine dei materiali lavorati nel Paese terzo. La prova deve essere indicata sulla dichiarazione doganale.[^125]
+<sup>4bis</sup> All’atto dell’importazione dei beni di cui al capoverso 2 da Paesi terzi al di fuori dello SEE e del Regno Unito deve essere apportata una prova che fornisca informazioni sull’origine dei materiali lavorati nel Paese terzo. La prova deve essere indicata sulla dichiarazione doganale.[^156]
 
 <sup>5</sup> La SECO può autorizzare deroghe ai divieti di cui ai capoversi 1 e 2 se ciò è necessario per la costituzione, la gestione, la manutenzione, l’approvvigionamento e il ritrattamento del combustibile e la sicurezza delle capacità nucleari a uso civile, nonché la continuazione della progettazione, della costruzione e dell’attivazione necessaria per il completamento degli impianti nucleari civili, la fornitura di materiale precursore per la produzione di radioisotopi medici e applicazioni mediche analoghe, o di tecnologie critiche per il controllo delle radiazioni ambientali, e la cooperazione nucleare per fini civili, in particolare nel settore della ricerca e dello sviluppo.
 
-###### Art. 14b[^126] Beni di lusso
+###### Art. 14b[^157] Beni di lusso
 
 <sup>1</sup> Sono vietati la vendita, la fornitura, l’esportazione, il trasporto e il transito dei beni di lusso di cui all’allegato 18 a persone, imprese o organizzazioni nella Federazione Russa o per un uso nella Federazione Russa.
 
-<sup>1bis</sup> Sono vietate la fornitura di servizi di ogni genere, compresi i servizi finanziari, i servizi di mediazione, l’assistenza tecnica, così come la concessione di mezzi finanziari in relazione con i beni di cui al capoverso 1 o con la vendita, la fornitura, l’esportazione, il transito, il trasporto, la messa a disposizione, la fabbricazione, la manutenzione o l’impiego di tali beni.[^127]
+<sup>1bis</sup> Sono vietate la fornitura di servizi di ogni genere, compresi i servizi finanziari, i servizi di mediazione, l’assistenza tecnica, così come la concessione di mezzi finanziari in relazione con i beni di cui al capoverso 1 o con la vendita, la fornitura, l’esportazione, il transito, il trasporto, la messa a disposizione, la fabbricazione, la manutenzione o l’impiego di tali beni.[^158]
 
-<sup>1ter</sup> È vietato vendere, dare in licenza o altrimenti trasferire, direttamente o indirettamente, diritti di proprietà intellettuale o segreti commerciali, così come riconoscere diritti di accesso o di riutilizzo di materiale o informazioni che sono tutelati da diritti di proprietà intellettuale o che costituiscono segreti commerciali in relazione ai beni di cui al capoverso 1 o alla fornitura, alla fabbricazione, alla manutenzione e all’uso di tali beni, a qualsiasi persona fisica o giuridica, organizzazione od organismo nella Federazione Russa o per un uso nella Federazione Russa.[^128]
+<sup>1ter</sup> È vietato vendere, dare in licenza o altrimenti trasferire, direttamente o indirettamente, diritti di proprietà intellettuale o segreti commerciali, così come riconoscere diritti di accesso o di riutilizzo di materiale o informazioni che sono tutelati da diritti di proprietà intellettuale o che costituiscono segreti commerciali in relazione ai beni di cui al capoverso 1 o alla fornitura, alla fabbricazione, alla manutenzione e all’uso di tali beni, a qualsiasi persona fisica o giuridica, organizzazione od organismo nella Federazione Russa o per un uso nella Federazione Russa.[^159]
 
 <sup>2</sup>
 
@@ -541,34 +570,34 @@ Il divieto di cui al capoverso 1 non si applica ai beni:
 
 - a. necessari per l’esercizio delle funzioni di rappresentanze diplomatiche o consolari della Svizzera o dei suoi partner nella Federazione Russa o di organizzazioni internazionali che godono di immunità conformemente al diritto internazionale;
 - b. destinati a uso personale da parte di collaboratori delle rappresentanze e organizzazioni di cui alla lettera a; o
-- c. rientranti nelle voci di tariffa doganale 7113 o 7114 che figurano nell’allegato 18 numero 10 e sono destinati a uso personale da parte di persone fisiche che viaggiano partendo dalla Svizzera o dei loro familiari più stretti che le accompagnano, appartenenti a tali persone e non destinate alla vendita.[^129]
+- c. rientranti nelle voci di tariffa doganale 7113 o 7114 che figurano nell’allegato 18 numero 10 e sono destinati a uso personale da parte di persone fisiche che viaggiano partendo dalla Svizzera o dei loro familiari più stretti che le accompagnano, appartenenti a tali persone e non destinate alla vendita.[^160]
 
-<sup>3</sup> La SECO può autorizzare deroghe al divieto di cui al capoverso 1 per il trasferimento o l’esportazione nella Federazione Russa di beni culturali in prestito nel contesto della cooperazione culturale ufficiale con la Federazione Russa.[^130]
+<sup>3</sup> La SECO può autorizzare deroghe al divieto di cui al capoverso 1 per il trasferimento o l’esportazione nella Federazione Russa di beni culturali in prestito nel contesto della cooperazione culturale ufficiale con la Federazione Russa.[^161]
 
 <sup>4</sup>
 
 D’intesa con i servizi competenti del DFAE e del DFF, la SECO può autorizzare fino al 31 dicembre 2023 deroghe ai divieti di cui ai capoversi 1 e 1<sup>bis</sup> per le navi delle voci di tariffa doganale 8901 10 e 8901 90, dopo aver accertato che:
 
 - a. le navi erano fisicamente situate nella Federazione Russa il 16 agosto 2023 e sono destinate all’uso nella Federazione Russa; e
-- b. le navi hanno battuto bandiera della Federazione Russa con una registrazione del contratto di locazione a scafo nudo inizialmente effettuata prima del 3 marzo 2022.[^131]
+- b. le navi hanno battuto bandiera della Federazione Russa con una registrazione del contratto di locazione a scafo nudo inizialmente effettuata prima del 3 marzo 2022.[^162]
 
-<sup>5</sup> La SECO rifiuta la domanda di deroga secondo il capoverso 4 se le navi di cui al capoverso 4 sono destinate a utenti finali militari o a un uso finale militare nella Federazione Russa.[^132]
+<sup>5</sup> La SECO rifiuta la domanda di deroga secondo il capoverso 4 se le navi di cui al capoverso 4 sono destinate a utenti finali militari o a un uso finale militare nella Federazione Russa.[^163]
 
-###### Art. 14c[^133] Beni economicamente importanti
+###### Art. 14c[^164] Beni economicamente importanti
 
-<sup>1</sup> Sono vietati l’acquisto di beni economicamente importanti per la Federazione Russa di cui all’allegato 20 originari della Federazione Russa o provenienti dalla Federazione Russa nonché l’importazione, il transito e il trasporto di questi beni in e attraverso la Svizzera.[^134]
+<sup>1</sup> Sono vietati l’acquisto di beni economicamente importanti per la Federazione Russa di cui all’allegato 20 originari della Federazione Russa o provenienti dalla Federazione Russa nonché l’importazione, il transito e il trasporto di questi beni in e attraverso la Svizzera.[^165]
 
-<sup>2</sup> Sono vietate la fornitura diretta o indiretta di servizi di ogni genere, compresi l’assistenza tecnica e l’intermediazione, nonché la concessione di mezzi finanziari in relazione con l’acquisto, l’importazione, il transito e il trasporto in e attraverso la Svizzera, nonché la messa a disposizione, la fabbricazione, la manutenzione o l’impiego dei beni di cui al capoverso 1.[^135]
+<sup>2</sup> Sono vietate la fornitura diretta o indiretta di servizi di ogni genere, compresi l’assistenza tecnica e l’intermediazione, nonché la concessione di mezzi finanziari in relazione con l’acquisto, l’importazione, il transito e il trasporto in e attraverso la Svizzera, nonché la messa a disposizione, la fabbricazione, la manutenzione o l’impiego dei beni di cui al capoverso 1.[^166]
 
-<sup>3</sup> L’acquisto con destinazione in Svizzera nonché l’importazione, il transito e il trasporto in e attraverso la Svizzera dei beni di cui all’allegato 21 sottostanno all’obbligo di autorizzazione. La SECO rilascia l’autorizzazione se non si superano i contingenti di importazione stabiliti nell’allegato 21.[^136]
+<sup>3</sup> L’acquisto con destinazione in Svizzera nonché l’importazione, il transito e il trasporto in e attraverso la Svizzera dei beni di cui all’allegato 21 sottostanno all’obbligo di autorizzazione. La SECO rilascia l’autorizzazione se non si superano i contingenti di importazione stabiliti nell’allegato 21.[^167]
 
 <sup>4</sup>
 
 I divieti di cui ai capoversi 1 e 2 non si applicano:
 
 - a. ai beni di cui all’allegato 21 che rientrano nei contingenti di importazione stabiliti dall’UE;
-- b. ai beni di cui all’allegato 21 numero 1 destinati a un Paese terzo al di fuori della Svizzera o dell’UE;
-- c.[^137] ai beni delle voci di tariffa doganale 7201 e 7203 che rientrano nei contingenti d’importazione stabiliti dall’UE.[^138]
+- b.[^168] ai beni di cui all’allegato 21 destinati a un Paese terzo al di fuori della Svizzera o dell’UE;
+- c.[^169] ai beni delle voci di tariffa doganale 7201 e 7203 e 7601 che rientrano nei contingenti d’importazione stabiliti dall’UE.[^170]
 
 <sup>5</sup>
 
@@ -577,12 +606,12 @@ Il divieto di cui al capoverso 1 non si applica:
 - a.
   agli acquisti nella Federazione Russa necessari per:
   - 1. l’esercizio delle funzioni di rappresentanze diplomatiche e consolari della Svizzera e dei suoi partner o di organizzazioni internazionali nella Federazione Russa che godono di immunità conformemente al diritto internazionale, oppure
-  - 2.[^139] l’uso personale da parte di cittadini svizzeri, di cittadini di uno Stato membro dello SEE, di persone fisiche titolari di un permesso di soggiorno temporaneo o permanente in Svizzera o dei loro familiari più stretti;
+  - 2.[^171] l’uso personale da parte di cittadini svizzeri, di cittadini di uno Stato membro dello SEE, di persone fisiche titolari di un permesso di soggiorno temporaneo o permanente in Svizzera o dei loro familiari più stretti;
 - b.
   all’importazione di:
   - 1. effetti personali destinati a uso personale da parte delle persone fisiche che entrano in Svizzera o dei loro familiari più stretti che li accompagnano, purché siano appartenenti a tali persone e non siano destinati alla vendita,
   - 2. autoveicoli della voce di tariffa doganale 8703 non destinati alla vendita, importati in Svizzera esclusivamente per uso personale e di proprietà di cittadini svizzeri o di cittadini uno Stato membro del SEE o dei loro familiari più stretti residenti nella Federazione Russa,
-  - 3. autoveicoli della voce di tariffa doganale 8703 che dispongono di una targa di immatricolazione di un veicolo diplomatico e sono necessari per il funzionamento delle rappresentanze diplomatiche e consolari o delle organizzazioni internazionali che godono di immunità conformemente al diritto internazionale, o per l’uso personale da parte del loro personale e dei loro familiari più stretti.[^140]
+  - 3. autoveicoli della voce di tariffa doganale 8703 che dispongono di una targa di immatricolazione di un veicolo diplomatico e sono necessari per il funzionamento delle rappresentanze diplomatiche e consolari o delle organizzazioni internazionali che godono di immunità conformemente al diritto internazionale, o per l’uso personale da parte del loro personale e dei loro familiari più stretti.[^172]
 
 <sup>6</sup>
 
@@ -594,15 +623,16 @@ La SECO può autorizzare deroghe ai divieti di cui ai capoversi 1 e 2:
   - 2. la continuazione della progettazione, della costruzione e dell’attivazione necessaria per il completamento degli impianti nucleari civili e la loro sicurezza,
   - 3. la fornitura di materiale precursore per la produzione di radioisotopi medici e applicazioni mediche analoghe o di tecnologie critiche per il controllo delle radiazioni ambientali, oppure
   - 4. la cooperazione nucleare per fini civili, in particolare nel settore della ricerca e dello sviluppo;
-- b. per la manutenzione, la riparazione o la restituzione in Svizzera di componenti difettosi di beni delle voci di tariffa doganale 8471, 8523, 8536 e 9027, se sono componenti di dispositivi medici e si trovavano nella Federazione Russa prima dell’entrata in vigore dei divieti.[^141]
+- b. per la manutenzione, la riparazione o la restituzione in Svizzera di componenti difettosi di beni delle voci di tariffa doganale 8471, 8523, 8536 e 9027, se sono componenti di dispositivi medici e si trovavano nella Federazione Russa prima dell’entrata in vigore dei divieti.
+- c.[^173] per i beni delle voci di tariffa doganale 9026, 9027 e 9031 necessari per la manutenzione, riparazione o certificazione periodica dei punti di misurazione primari e secondari del petrolio greggio lungo l’oleodotto Druzhba, purché siano strettamente necessari per l’approvvigionamento ininterrotto di petrolio greggio della voce di tariffa 2709 mediante l’oleodotto Druzhba dalla Russia nell’UE.[^174]
 
-###### Art. 14d[^142] Oro e prodotti contenenti oro[^143]
+###### Art. 14d[^175] Oro e prodotti contenenti oro[^176]
 
-<sup>1</sup> *<sup></sup>*Sono vietati l’acquisto di oro di cui all’allegato 26 originario della Federazione Russa che è stato esportato dalla Federazione Russa dopo il 4 agosto 2022 nonché l’importazione, il transito e il trasporto di tale oro in e attraverso la Svizzera*.*[^144]
+<sup>1</sup> *<sup></sup>*Sono vietati l’acquisto di oro di cui all’allegato 26 originario della Federazione Russa che è stato esportato dalla Federazione Russa dopo il 4 agosto 2022 nonché l’importazione, il transito e il trasporto di tale oro in e attraverso la Svizzera*.*[^177]
 
 <sup>2</sup> Sono vietati l’acquisto di oro di cui all’allegato 26 che è stato lavorato in un Paese terzo utilizzando oro di cui al capoverso 1 nonché l’importazione, il transito e il trasporto dell’oro così lavorato in e attraverso la Svizzera.
 
-<sup>3</sup> Sono vietati l’acquisto di prodotti contenenti oro di cui all’allegato 27 originari della Federazione Russa che sono stati importati in Svizzera dalla Federazione Russa dopo il 4 agosto 2022 nonché l’importazione, il transito e il trasporto di tali prodotti in e attraverso la Svizzera.[^145]
+<sup>3</sup> Sono vietati l’acquisto di prodotti contenenti oro di cui all’allegato 27 originari della Federazione Russa che sono stati importati in Svizzera dalla Federazione Russa dopo il 4 agosto 2022 nonché l’importazione, il transito e il trasporto di tali prodotti in e attraverso la Svizzera.[^178]
 
 <sup>4</sup> Sono vietate la fornitura di servizi di ogni genere, compresi i servizi finanziari, l’intermediazione e l’assistenza tecnica, nonché la concessione di mezzi finanziari in relazione con l’acquisto, l’importazione, il transito e il trasporto in e attraverso la Svizzera nonché con la messa a disposizione, la fabbricazione, la riparazione o l’impiego di oro o dei prodotti in oro di cui ai capoversi 1–3.
 
@@ -612,13 +642,13 @@ La SECO può autorizzare deroghe ai divieti di cui ai capoversi 1 e 2:
 
 <sup>7</sup> La SECO può autorizzare deroghe ai divieti di cui ai capoversi 1–3 per l’importazione o il trasporto dalla Federazione Russa di beni culturali in prestito nel contesto della cooperazione culturale ufficiale con la Federazione Russa.
 
-###### Art. 14e[^146] Diamanti e prodotti con diamanti
+###### Art. 14e[^179] Diamanti e prodotti con diamanti
 
 <sup>1</sup> Sono vietati l’acquisto di diamanti e prodotti con diamanti di cui all’allegato 27*a* originari della Federazione Russa o provenienti dalla Federazione Russa nonché l’importazione, il transito e il trasporto di questi beni in e attraverso la Svizzera.
 
 <sup>2</sup> Sono vietati l’acquisto di diamanti e prodotti con diamanti di cui all’allegato 27*a* di qualsiasi origine che sono transitati attraverso la Federazione Russa nonché l’importazione, il transito e il trasporto di tali beni in e attraverso la Svizzera.
 
-<sup>3</sup> Sono vietati l’acquisto di diamanti di cui all’allegato *27a* numeri 1 e 2 lavorati in un Paese terzo, contenenti o costituiti da diamanti originari della Federazione Russa o provenienti dalla Federazione Russa di peso pari o superiore a 0,5 carati o 0,1 grammi cadauno, nonché l’importazione, il transito e il trasporto di tali beni in e attraverso la Svizzera.[^147]
+<sup>3</sup> Sono vietati l’acquisto di diamanti di cui all’allegato *27a* numeri 1 e 2 lavorati in un Paese terzo, contenenti o costituiti da diamanti originari della Federazione Russa o provenienti dalla Federazione Russa di peso pari o superiore a 0,5 carati o 0,1 grammi cadauno, nonché l’importazione, il transito e il trasporto di tali beni in e attraverso la Svizzera.[^180]
 
 <sup>4</sup> Sono vietati l’acquisto di diamanti di cui all’allegato 27*a* numero 1 trasformati in un Paese terzo, costituiti da diamanti provenienti dalla Federazione Russa o originari della Federazione Russa di peso pari o superiore a 1,0 carati cadauno nonché l’importazione, il transito e il trasporto di tali beni in e attraverso la Svizzera.
 
@@ -631,20 +661,20 @@ La SECO può autorizzare deroghe ai divieti di cui ai capoversi 1 e 2:
 I divieti di cui ai capoversi 1, 3 e 4 non si applicano se all’atto dell’importazione viene provato e indicato sulla dichiarazione doganale che:
 
 - a. si tratta di beni delle voci di tariffa doganale 7102 10 00, 7102 31 00 e 7104 21 00: questi beni erano fisicamente presenti in Svizzera o nell’Unione europea prima dell’entrata in vigore del rispettivo divieto e sono stati successivamente esportati in un Paese terzo diverso dalla Federazione Russa;
-- b. si tratta di beni delle voci di tariffa doganale 7102 39 00 e 7104 91 00 e di beni di cui di cui all’allegato *27a* numero 3: questi beni erano fisicamente situati, sono stati lavorati o fabbricati in un Paese terzo diverso dalla Federazione Russa prima dell’entrata in vigore del rispettivo divieto.[^148]
+- b. si tratta di beni delle voci di tariffa doganale 7102 39 00 e 7104 91 00 e di beni di cui di cui all’allegato *27a* numero 3: questi beni erano fisicamente situati, sono stati lavorati o fabbricati in un Paese terzo diverso dalla Federazione Russa prima dell’entrata in vigore del rispettivo divieto.[^181]
 
 <sup>6ter</sup>
 
 Il divieto di cui al capoverso 5 non si applica ai prodotti con diamanti di cui all’allegato *27a* numero 3 fabbricati prima del 1° settembre 2024, se tali prodotti:
 
 - a. sono stati temporaneamente importati in Svizzera da un Paese o territorio terzo diverso dalla Federazione Russa o sono stati reimportati in Svizzera dopo l’esportazione temporanea dalla Svizzera in un Paese o territorio terzo diverso dalla Federazione Russa; e
-- b. all’atto dell’importazione in Svizzera o dell’esportazione dalla Svizzera sono stati vincolati al regime doganale di ammissione temporanea, perfezionamento attivo o perfezionamento passivo.[^149]
+- b. all’atto dell’importazione in Svizzera o dell’esportazione dalla Svizzera sono stati vincolati al regime doganale di ammissione temporanea, perfezionamento attivo o perfezionamento passivo.[^182]
 
 <sup>7</sup> La SECO può autorizzare deroghe ai divieti di cui ai capoversi 1–4 per l’importazione, il transito o il trasporto di beni culturali in prestito nel contesto della cooperazione culturale ufficiale con la Federazione Russa.
 
-<sup>8</sup> All’atto dell’importazione dei beni di cui ai capoversi 3 e 4 deve essere apportata una prova che fornisca informazioni sull’origine dei diamanti lavorati nel Paese terzo. La prova deve essere indicata sulla dichiarazione doganale.[^150]
+<sup>8</sup> All’atto dell’importazione dei beni di cui ai capoversi 3 e 4 deve essere apportata una prova che fornisca informazioni sull’origine dei diamanti lavorati nel Paese terzo. La prova deve essere indicata sulla dichiarazione doganale.[^183]
 
-###### Art. 14e<sup>bis</sup>[^151] Beni culturali dall’Ucraina
+###### Art. 14e<sup>bis</sup>[^184] Beni culturali dall’Ucraina
 
 <sup>1</sup> Sono vietati l’acquisto, l’importazione, il trasporto, il transito, la vendita, l’esportazione e la consegna di beni del patrimonio culturale ucraino e di altri beni che abbiano rilevanza archeologica, storica, culturale o religiosa o costituiscano una rarità scientifica, se sussiste il fondato sospetto che siano stati rimossi dall’Ucraina senza il consenso del legittimo proprietario o in violazione del diritto ucraino o del diritto internazionale.
 
@@ -659,7 +689,7 @@ I divieti di cui ai capoversi 1 e 3 non si applicano se:
 - a. è dimostrato che i beni sono stati esportati dall’Ucraina anteriormente al 1° marzo 2014; o
 - b. i beni sono restituiti intatti ai legittimi proprietari in Ucraina.
 
-###### Art. 14f[^152] Obbligo di vietare per contratto la riesportazione dei beni [^153]
+###### Art. 14f[^185] Obbligo di vietare per contratto la riesportazione dei beni [^186]
 
 <sup>1</sup> All’atto della vendita, fornitura, esportazione, trasporto e transito di beni elencati negli allegati 3 e 19 e di beni ad alta priorità di cui all’allegato 31 a un Paese terzo al di fuori dello SEE o di un suo partner, l’esportatore vieta per contratto la riesportazione di tali beni nella Federazione Russa e per un uso nella Federazione Russa.
 
@@ -668,7 +698,7 @@ I divieti di cui ai capoversi 1 e 3 non si applicano se:
 Il capoverso 1 non si applica:
 
 - a. all’esecuzione di contratti relativi ai beni delle voci di tariffa doganale 8457 10, 8458 11, 8458 91, 8459 61 e 8466 93;
-- b. agli appalti pubblici conclusi con un’autorità di un Paese terzo al di fuori dello SEE o con un partner o un’organizzazione internazionale.[^154]
+- b. agli appalti pubblici conclusi con un’autorità di un Paese terzo al di fuori dello SEE o con un partner o un’organizzazione internazionale.[^187]
 
 <sup>2</sup> I contratti con la controparte di cui al capoverso 1 prevedono adeguate misure correttive per i casi di violazione.
 
@@ -677,9 +707,9 @@ Il capoverso 1 non si applica:
 Gli esportatori devono notificare alla SECO:
 
 - a. gli appalti pubblici da loro conclusi secondo il capoverso 1<sup>bis</sup> lettera b, entro due settimane dalla loro conclusione;
-- b. le violazioni dei divieti di cui al capoverso 1, senza indugio.[^155]
+- b. le violazioni dei divieti di cui al capoverso 1, senza indugio.[^188]
 
-###### Art. 14g[^156] Obbligo di vietare per contratto il trasferimento di diritti di proprietà intellettuale e di segreti commerciali
+###### Art. 14g[^189] Obbligo di vietare per contratto il trasferimento di diritti di proprietà intellettuale e di segreti commerciali
 
 <sup>1</sup> All’atto della vendita, della concessione in licenza o di qualsiasi altro trasferimento di diritti di proprietà intellettuale o segreti commerciali, così come all’atto del riconoscimento di diritti di accesso o di riutilizzo di materiale o informazioni che sono tutelati da diritti di proprietà intellettuale o coperti da segreto commerciale in relazione ai prodotti ad alta priorità di cui all’allegato 31, alla controparte è vietato utilizzare tali diritti e segreti in relazione ai prodotti ad alta priorità di cui all’allegato 31 che sono destinati alla vendita, alla fornitura, all’esportazione, al trasporto o al transito nella Federazione Russa o a un uso nella Federazione Russa e la controparte deve altresì imporre lo stesso divieto agli eventuali sublicenziatari di tali diritti o segreti.
 
@@ -697,11 +727,11 @@ Sono bloccati gli averi e le risorse economiche di proprietà o sotto il control
 
 - a. delle persone fisiche, imprese e organizzazioni di cui all’allegato 8;
 - b. delle persone fisiche, imprese e organizzazioni che agiscono in nome o per conto delle persone fisiche, imprese od organizzazioni di cui alla lettera a;
-- c. delle imprese e organizzazioni di proprietà o sotto il controllo delle persone fisiche, imprese od organizzazioni di cui alle lettere a o b.[^157]
+- c. delle imprese e organizzazioni di proprietà o sotto il controllo delle persone fisiche, imprese od organizzazioni di cui alle lettere a o b.[^190]
 
 <sup>2</sup> È vietato fornire averi alle persone fisiche, alle imprese e alle organizzazioni di cui al capoverso 1 oppure mettere altrimenti a loro disposizione, direttamente o indirettamente, averi e risorse economiche.
 
-<sup>2bis</sup> Il capoverso 1 non si applica se la liberazione di determinati averi o risorse economiche bloccati è necessaria per il ricevimento e l’accredito di bonifici dalla Federazione Russa in Svizzera in cui una società o un’organizzazione di cui all’allegato 8 è coinvolta nel trasferimento in qualità di banca mittente o intermediaria, a condizione che il trasferimento avvenga tra persone fisiche, imprese o organizzazioni non soggette al capoverso 1.[^158]
+<sup>2bis</sup> Il capoverso 1 non si applica se la liberazione di determinati averi o risorse economiche bloccati è necessaria per ricevere e accreditare bonifici verso o all’interno della Svizzera, in cui un’impresa o un’organizzazione di cui all’allegato 8 è coinvolta nel trasferimento in qualità di banca mittente o intermediaria, a condizione che il trasferimento avvenga tra persone fisiche, imprese o organizzazioni non soggette al capoverso 1.[^191]
 
 <sup>3</sup>
 
@@ -709,7 +739,7 @@ Il divieto di cui al capoverso 2 non si applica quando la fornitura di averi o l
 
 - a. per lo svolgimento di attività umanitarie o di aiuto alla popolazione civile in relazione alla situazione in Ucraina da parte di organismi pubblici o di imprese e organizzazioni che ricevono un finanziamento dalla Confederazione per svolgere attività umanitarie o fornire aiuto alla popolazione civile;
 - b. per lo svolgimento delle attività ufficiali delle rappresentanze diplomatiche o consolari della Svizzera e l’adempimento di missioni ufficiali della Confederazione; oppure
-- c.[^159] …[^160]
+- c.[^192] …[^193]
 
 <sup>3bis</sup>
 
@@ -717,54 +747,59 @@ I divieti di cui ai capoversi 1 e 2 non si applicano inoltre se la liberazione d
 
 - a. di servizi di telecomunicazione nella Federazione Russa, in Ucraina, in Svizzera o in uno Stato membro dello SEE o tra la Federazione Russa e la Svizzera o uno Stato membro dello SEE o tra l’Ucraina e la Svizzera o uno Stato membro dello SEE da parte di un operatore con sede in Svizzera o in uno Stato membro dello SEE;
 - b. di risorse correlate e di servizi correlati necessari per il funzionamento, la manutenzione e la sicurezza dei servizi di telecomunicazione di cui alla lettera a;
-- c. di servizi dei centri di dati in Svizzera e negli Stati membri dello SEE.[^161]
+- c. di servizi dei centri di dati in Svizzera e negli Stati membri dello SEE.[^194]
 
 <sup>4</sup>
 
 La SECO può autorizzare deroghe ai divieti di cui al capoverso 2 per:
 
 - a. permettere lo svolgimento di attività umanitarie o di aiuto alla popolazione civile in relazione alla situazione in Ucraina;
-- b. autorizzare i pagamenti a favore di porti marittimi di Crimea per i servizi forniti al porto peschereccio di Kerch, al porto commerciale di Yalt e al porto commerciale di Evpatoria, nonché per i servizi forniti da Gosgidrografiya e dalle filiali di porti marittimi di Crimea nei terminali portuali.[^162]
+- b. autorizzare i pagamenti a favore di porti marittimi di Crimea per i servizi forniti al porto peschereccio di Kerch, al porto commerciale di Yalt e al porto commerciale di Evpatoria, nonché per i servizi forniti da Gosgidrografiya e dalle filiali di porti marittimi di Crimea nei terminali portuali.[^195]
 
 <sup>5</sup>
 
 La SECO può, in via eccezionale, autorizzare prelievi da conti bloccati, trasferimenti di valori patrimoniali bloccati, nonché la liberazione delle risorse economiche bloccate per:
 
-- a. prevenire casi di rigore;
+- a.[^196] ...
 - b. rispettare contratti esistenti;
-- c. soddisfare crediti in applicazione di una decisione giudiziaria, amministrativa o arbitrale;
-- d.[^163] svolgere attività ufficiali di rappresentanze diplomatiche o consolari o di organizzazioni internazionali che godono di immunità conformemente al diritto internazionale;
-- e.[^164] …
+- c.[^197]
+  soddisfare crediti in applicazione di:
+  - 1. una decisione arbitrale, oppure
+  - 2. una decisione amministrativa o giudiziaria che è stata emessa o è eseguibile in Svizzera, in uno Stato membro dello SEE o del Regno Unito;
+- d.[^198] ...
+- e.[^199] …
 - f. permettere lo svolgimento di attività umanitarie o di aiuto alla popolazione civile in relazione alla situazione in Ucraina;
-- g.[^165] la prevenzione o la mitigazione di un evento che potrebbe avere conseguenze gravi e rilevanti sulla salute e sulla sicurezza delle persone o sull’ambiente.[^166]
+- g.[^200] la prevenzione o la mitigazione di un evento che potrebbe avere conseguenze gravi e rilevanti sulla salute e sulla sicurezza delle persone o sull’ambiente.[^201]
 
 <sup>5bis</sup>
 
 La SECO può autorizzare la liberazione di determinati averi o risorse economiche bloccati o la messa a disposizione di determinati averi o risorse economiche a una persona fisica o giuridica, un’impresa o un’organizzazione di cui all’allegato 8 per consentire la vendita e il trasferimento di diritti di proprietà detenuti in persone giuridiche, imprese od organizzazioni stabilite in Svizzera o in uno Stato membro dello SEE fino al 30 giugno 2023 o, se posteriore, entro sei mesi dalla data di inserimento della persona, dell’impresa o dell’organizzazione nell’allegato 8, laddove:
 
 - a. tali diritti di proprietà sono direttamente o indirettamente detenuti da una persona fisica o giuridica, da un’impresa o da un’organizzazione elencate nell’allegato 8; e
-- b. il ricavato di tale vendita o trasferimento rimane congelato.[^167]
+- b. il ricavato di tale vendita o trasferimento rimane congelato.[^202]
 
 <sup>5ter</sup>
 
 La SECO può, in via eccezionale, autorizzare la liberazione di determinati averi o risorse economiche bloccati o la messa a disposizione di determinati averi o risorse economiche a una persona fisica o giuridica, un’impresa o un’organizzazione di cui al capoverso 1, se:
 
 - a. la tutela degli interessi del Paese lo richiede;
-- b. si è accertato che un’autorità giudiziaria o amministrativa in Svizzera, in uno Stato membro dello SEE o nel Regno Unito ha adottato una decisione, alle condizioni previste dalla legge, volta a privare, nel pubblico interesse, una persona fisica o giuridica, un’impresa o un’organizzazione di cui al capoverso 1, purché l’indennità compensativa versata per tale privazione di fondi o risorse economiche sia congelata;
-- c. si è accertato che ciò è necessario ai fini del pagamento del corrispettivo concordato contrattualmente dalle parti o dell’indennità compensativa stabilita da una autorità giudiziaria o amministrativa o fissata per legge nei casi in cui il governo o un’autorità della Federazione Russa ha disposto il trasferimento obbligatorio della proprietà o del controllo di una persona giuridica, un’impresa o un’organizzazione precedentemente posseduta o controllata da una persona giuridica, un’impresa o un’organizzazione stabilita in Svizzera, in uno Stato membro dello SEE o nel Regno Unito, a condizione che la persona giuridica, l’impresa o l’organizzazione stabilita nella Federazione Russa oggetto del trasferimento obbligatorio sia elencata nell’allegato I del regolamento (UE) n. 269/2014[^168], conformemente all’articolo 3 paragrafo 1 lettera j di tale regolamento; fanno eccezione gli averi e le risorse economiche bloccati e detenuti da depositari centrali.[^169]
+- b. ciò è necessario per prevenire casi di rigore;
+- c. ciò è necessario per svolgere attività ufficiali di rappresentanze diplomatiche o consolari o di organizzazioni internazionali che godono di immunità conformemente al diritto internazionale;
+- d. si è accertato che un’autorità giudiziaria o amministrativa in Svizzera, in uno Stato membro dello SEE o nel Regno Unito ha adottato una decisione, alle condizioni previste dalla legge, volta a privare, nel pubblico interesse, una persona fisica o giuridica, un’impresa o un’organizzazione di cui al capoverso 1, di averi o risorse economiche, purché l’indennità compensativa versata per tale privazione di averi o risorse economiche sia congelata;
+- e. si è accertato che ciò è necessario ai fini del pagamento del corrispettivo concordato contrattualmente dalle parti o dell’indennità compensativa stabilita da una autorità giudiziaria o amministrativa o fissata per legge nei casi in cui il governo o un’autorità della Federazione Russa ha disposto il trasferimento obbligatorio della proprietà o del controllo di una persona giuridica, un’impresa o un’organizzazione precedentemente posseduta o controllata da una persona giuridica, un’impresa o un’organizzazione stabilita in Svizzera, in uno Stato membro dello SEE o nel Regno Unito, a condizione che la persona giuridica, l’impresa o l’organizzazione stabilita nella Federazione Russa oggetto del trasferimento obbligatorio sia elencata nell’allegato I del regolamento (UE) n. 269/2014[^203], conformemente all’articolo 3 paragrafo 1 lettera j di tale regolamento; fanno eccezione gli averi e le risorse economiche bloccati e detenuti da depositari centrali.[^204]
 
-<sup>6</sup> La SECO può, in via eccezionale, autorizzare la liberazione di determinati averi o risorse economiche bloccate di proprietà delle organizzazioni menzionate nell’allegato 8 ai numeri SSID 175-48057, SSID 175-48067 e SSID 175-48076, oppure mettere a loro disposizione determinati averi e risorse economiche, dopo aver stabilito che tali averi e risorse economiche sono necessari per porre fine, al più tardi entro il 24 agosto 2022, alle operazioni, contratti o altri accordi, comprese le corrispondenti relazioni bancarie concluse con queste organizzazioni prima del 23 febbraio 2022.[^170]
+<sup>6</sup> La SECO può, in via eccezionale, autorizzare la liberazione di determinati averi o risorse economiche bloccate di proprietà delle organizzazioni menzionate nell’allegato 8 ai numeri SSID 175-48057, SSID 175-48067 e SSID 175-48076, oppure mettere a loro disposizione determinati averi e risorse economiche, dopo aver stabilito che tali averi e risorse economiche sono necessari per porre fine, al più tardi entro il 24 agosto 2022, alle operazioni, contratti o altri accordi, comprese le corrispondenti relazioni bancarie concluse con queste organizzazioni prima del 23 febbraio 2022.[^205]
 
-<sup>7</sup> La SECO può, in via eccezionale, autorizzare la liberazione di determinati averi o risorse economiche bloccati di proprietà delle organizzazioni menzionate nell’allegato 8 ai numeri SSID 175‑54306, 175‑54319, 175‑54329 e 175-54340, oppure mettere a loro disposizione determinati averi e risorse economiche, dopo aver stabilito che tali averi e risorse economiche sono necessari per porre fine, al più tardi entro il 28 ottobre 2022, alle operazioni, contratti o altri accordi, comprese le corrispondenti relazioni bancarie concluse con queste organizzazioni prima del 27 aprile 2022.[^171]
+<sup>7</sup> La SECO può, in via eccezionale, autorizzare la liberazione di determinati averi o risorse economiche bloccati di proprietà delle organizzazioni menzionate nell’allegato 8 ai numeri SSID 175‑54306, 175‑54319, 175‑54329 e 175-54340, oppure mettere a loro disposizione determinati averi e risorse economiche, dopo aver stabilito che tali averi e risorse economiche sono necessari per porre fine, al più tardi entro il 28 ottobre 2022, alle operazioni, contratti o altri accordi, comprese le corrispondenti relazioni bancarie concluse con queste organizzazioni prima del 27 aprile 2022.[^206]
 
 <sup>8</sup>
 
 La SECO può, in via eccezionale, autorizzare la liberazione di determinati averi o risorse economiche bloccati di proprietà dell’organizzazione menzionata nell’allegato 8 al numero SSID 175-56580, oppure mettere a sua disposizione determinati averi e risorse economiche, dopo aver stabilito che tali averi e risorse economiche sono necessari per:
 
 - a. porre fine, al più tardi entro il 22 agosto 2023, alle operazioni, contratti o altri accordi, comprese le corrispondenti relazioni bancarie concluse con tale organizzazione prima del 4 agosto 2022; oppure
-- b.[^172] permettere la vendita o il trasferimento fino al 26 luglio 2023 di diritti di proprietà direttamente o indirettamente detenuti da tale organizzazione in persone giuridiche, imprese od organizzazioni stabilite in Svizzera o in uno Stato membro dello SEE.[^173]
+- b.[^207] permettere la vendita o il trasferimento fino al 26 luglio 2023 di diritti di proprietà direttamente o indirettamente detenuti da tale organizzazione in persone giuridiche, imprese od organizzazioni stabilite in Svizzera o in uno Stato membro dello SEE.[^208]
 
-<sup>8bis</sup> La SECO può, in via eccezionale, autorizzare la liberazione di determinati averi o risorse economiche bloccate di proprietà delle organizzazioni menzionate nell’allegato 8 ai numeri SSID 175-58307 e 175-58343, oppure mettere a loro disposizione determinati averi e risorse economiche, dopo aver stabilito che tali averi e risorse economiche sono necessari per porre fine, al più tardi entro il 26 luglio 2023, alle operazioni, contratti o altri accordi, comprese le corrispondenti relazioni bancarie, conclusi con tali organizzazioni prima del 24 gennaio 2023.[^174]
+<sup>8bis</sup> La SECO può, in via eccezionale, autorizzare la liberazione di determinati averi o risorse economiche bloccate di proprietà delle organizzazioni menzionate nell’allegato 8 ai numeri SSID 175-58307 e 175-58343, oppure mettere a loro disposizione determinati averi e risorse economiche, dopo aver stabilito che tali averi e risorse economiche sono necessari per porre fine, al più tardi entro il 26 luglio 2023, alle operazioni, contratti o altri accordi, comprese le corrispondenti relazioni bancarie, conclusi con tali organizzazioni prima del 24 gennaio 2023.[^209]
 
 <sup>8ter</sup>
 
@@ -772,7 +807,7 @@ La SECO può, in via eccezionale, autorizzare la liberazione di determinati aver
 
 - a. tali averi e risorse economiche sono necessari per una vendita in corso o per il trasferimento in corso di diritti di proprietà detenuti in persone giuridiche, imprese od organizzazioni stabilite in Svizzera o in uno Stato membro dello SEE attualmente o precedentemente controllate da un’organizzazione menzionata nell’allegato 8 al numero SSID 175-54340;
 - b. la vendita o il trasferimento si conclude entro il 31 dicembre 2023; e
-- c. la vendita o il trasferimento si effettua in virtù di operazioni, contratti o altri accordi conclusi prima del 3 giugno 2022 con l’organizzazione menzionata nell’allegato 8 ai numeri SSID 175-54340 e 175-55580 o in cui tale organizzazione è coinvolta.[^175]
+- c. la vendita o il trasferimento si effettua in virtù di operazioni, contratti o altri accordi conclusi prima del 3 giugno 2022 con l’organizzazione menzionata nell’allegato 8 ai numeri SSID 175-54340 e 175-55580 o in cui tale organizzazione è coinvolta.[^210]
 
 <sup>8quater</sup>
 
@@ -782,59 +817,59 @@ La SECO può autorizzare entro il 25 dicembre 2023 la conversione di un certific
 - b. la domanda di deroga sia stata presentata entro il 17 novembre 2023;
 - c. il titolare del certificato azionario sia in grado di dimostrare che la conversione è necessaria per la vendita del valore mobiliare sottostante;
 - d. la vendita del valore mobiliare sottostante sia compatibile con i divieti imposti dagli articoli 18 e 23; e
-- e. nessun avere sia messo a disposizione di qualsiasi altra organizzazione menzionata nell’allegato 8.[^176]
+- e. nessun avere sia messo a disposizione di qualsiasi altra organizzazione menzionata nell’allegato 8.[^211]
 
-<sup>9</sup> La SECO può, in via eccezionale, autorizzare la liberazione di determinati averi o risorse economiche bloccati di proprietà delle organizzazioni menzionate nell’allegato 8 ai numeri SSID 175-48057, 175-48067, 175-48076, 175‑54306, 175‑54319, 175‑54329, 175-54340, 175-56580, 175-58307, 175-58343, 175-60615, 175-60628, 175-60640, 175-62977, 175-62994 e 175-70058 oppure mettere a loro disposizione averi e risorse economiche dopo aver stabilito che tali averi e risorse economiche sono necessari per l’acquisto, l’importazione o il trasporto di prodotti agricoli e alimentari, compresi il grano e i concimi.[^177]
+<sup>9</sup> La SECO può, in via eccezionale, autorizzare la liberazione di determinati averi o risorse economiche bloccati di proprietà delle organizzazioni menzionate nell’allegato 8 ai numeri SSID 175-48057, 175-48067, 175-48076, 175‑54306, 175‑54319, 175‑54329, 175-54340, 175-56580, 175-58307, 175-58343, 175-60615, 175-60628, 175-60640, 175-62977, 175-62994 e 175-70058 oppure mettere a loro disposizione averi e risorse economiche dopo aver stabilito che tali averi e risorse economiche sono necessari per l’acquisto, l’importazione o il trasporto di prodotti agricoli e alimentari, compresi il grano e i concimi.[^212]
 
-<sup>9bis</sup> La SECO può, in via eccezionale, autorizzare la liberazione di determinati averi o risorse economiche bloccati di proprietà dell’organizzazione menzionata nell’allegato 8 al numero SSID 175-55471, oppure mettere a sua disposizione determinati averi e risorse economiche dopo aver stabilito che tali averi e risorse economiche sono necessari per effettuare le transazioni, compresa la vendita, necessarie per la liquidazione, entro il 31 dicembre 2022, di una joint venture o di un istituto giuridico affine costituiti prima del 16 marzo 2022 e a cui partecipa una persona giuridica, un’organizzazione o un organismo di cui all’allegato 15.[^178]
+<sup>9bis</sup> La SECO può, in via eccezionale, autorizzare la liberazione di determinati averi o risorse economiche bloccati di proprietà dell’organizzazione menzionata nell’allegato 8 al numero SSID 175-55471, oppure mettere a sua disposizione determinati averi e risorse economiche dopo aver stabilito che tali averi e risorse economiche sono necessari per effettuare le transazioni, compresa la vendita, necessarie per la liquidazione, entro il 31 dicembre 2022, di una joint venture o di un istituto giuridico affine costituiti prima del 16 marzo 2022 e a cui partecipa una persona giuridica, un’organizzazione o un organismo di cui all’allegato 15.[^213]
 
-<sup>9ter</sup> La SECO può, in via eccezionale, autorizzare la liberazione di determinati averi o risorse economiche bloccati di proprietà dell’organizzazione menzionata nell’allegato 8 al numero SSID 175-55580 oppure mettere a sua disposizione determinati averi e risorse economiche dopo aver stabilito che tali averi e risorse economiche sono necessari per porre fine entro il 7 gennaio 2023 alle operazioni, contratti o altri accordi conclusi con tale organizzazione prima del 3 giugno 2022 o ai quali partecipa in altro modo.[^179]
+<sup>9ter</sup> La SECO può, in via eccezionale, autorizzare la liberazione di determinati averi o risorse economiche bloccati di proprietà dell’organizzazione menzionata nell’allegato 8 al numero SSID 175-55580 oppure mettere a sua disposizione determinati averi e risorse economiche dopo aver stabilito che tali averi e risorse economiche sono necessari per porre fine entro il 7 gennaio 2023 alle operazioni, contratti o altri accordi conclusi con tale organizzazione prima del 3 giugno 2022 o ai quali partecipa in altro modo.[^214]
 
-<sup>9quater</sup> La SECO può, in via eccezionale, autorizzare la liberazione di determinati averi o risorse economiche bloccate di proprietà delle persone fisiche di cui all’allegato 8 che, prima del loro inserimento nell’elenco, hanno svolto un ruolo significativo nel commercio internazionale di prodotti agricoli e alimentari, compresi il grano e i concimi, o la messa a disposizione di taluni averi o risorse economiche a favore di tali persone, dopo aver stabilito che tali averi e risorse economiche sono necessari per l’acquisto, la fornitura, il trasporto o l’esportazione di prodotti agricoli e alimentari, compresi il grano e i concimi, verso Paesi terzi al fine di garantire la sicurezza alimentare.[^180]
+<sup>9quater</sup> La SECO può, in via eccezionale, autorizzare la liberazione di determinati averi o risorse economiche bloccate di proprietà delle persone fisiche di cui all’allegato 8 che, prima del loro inserimento nell’elenco, hanno svolto un ruolo significativo nel commercio internazionale di prodotti agricoli e alimentari, compresi il grano e i concimi, o la messa a disposizione di taluni averi o risorse economiche a favore di tali persone, dopo aver stabilito che tali averi e risorse economiche sono necessari per l’acquisto, la fornitura, il trasporto o l’esportazione di prodotti agricoli e alimentari, compresi il grano e i concimi, verso Paesi terzi al fine di garantire la sicurezza alimentare.[^215]
 
 <sup>9quinquies</sup>
 
 La SECO può, in via eccezionale, autorizzare la liberazione di determinati averi o risorse economiche bloccati di proprietà delle organizzazioni menzionate nell’allegato 8 ai numeri SSID 175-60615, 175-60628 e 175-60640, oppure mettere a loro disposizione determinati averi e risorse economiche, dopo aver stabilito che tali averi e risorse economiche sono necessari per:
 
 - a. porre fine, al più tardi entro il 26 agosto 2023, alle operazioni, contratti o altri accordi, comprese le corrispondenti relazioni bancarie, conclusi con tali organizzazioni prima del 29 marzo 2023; oppure
-- b.[^181] le organizzazioni menzionate nell’allegato 8 al numero SSID 175-60615 in relazione a transazioni concernenti il versamento di averi da parte della *Jewish Claims Conference* a beneficiari nella Federazione Russa entro il 31 dicembre 2024, indipendentemente da quando le operazioni, i contratti o altri accordi sono stati conclusi.[^182]
+- b.[^216] le organizzazioni menzionate nell’allegato 8 al numero SSID 175-60615 in relazione a transazioni concernenti il versamento di averi da parte della *Jewish Claims Conference* a beneficiari nella Federazione Russa entro il 31 dicembre 2024, indipendentemente da quando le operazioni, i contratti o altri accordi sono stati conclusi.[^217]
 
-<sup>9sexies</sup> La SECO può, in via eccezionale, autorizzare la liberazione di determinati averi o risorse economiche bloccati di proprietà dell’organizzazione menzionata nell’allegato 8 al numero SSID 175-61336 oppure mettere a sua disposizione determinati averi e risorse economiche, dopo aver stabilito che tali averi e risorse economiche sono necessari per porre fine, al più tardi entro il 26 agosto 2023, a operazioni, contratti o altri accordi conclusi prima del 29 marzo 2023 in cui tale organizzazione è almeno coinvolta.[^183]
+<sup>9sexies</sup> La SECO può, in via eccezionale, autorizzare la liberazione di determinati averi o risorse economiche bloccati di proprietà dell’organizzazione menzionata nell’allegato 8 al numero SSID 175-61336 oppure mettere a sua disposizione determinati averi e risorse economiche, dopo aver stabilito che tali averi e risorse economiche sono necessari per porre fine, al più tardi entro il 26 agosto 2023, a operazioni, contratti o altri accordi conclusi prima del 29 marzo 2023 in cui tale organizzazione è almeno coinvolta.[^218]
 
-<sup>9septies</sup> La SECO può autorizzare la liberazione di determinati averi o risorse economiche bloccati di proprietà della persona fisica menzionata nell’allegato 8 al numero SSID 175-50994 oppure mettere determinati averi e risorse economiche a disposizione di questa persona fisica o di un’organizzazione posseduta da quest’ultima, dopo aver stabilito che tali averi o risorse economiche sono strettamente indispensabili per effettuare le transazioni, compresa la vendita, necessarie per la liquidazione, entro il 31 agosto 2023, di una joint venture o di un istituto giuridico affine stabiliti nella Federazione Russa e che prima dell’8 marzo 2022 erano posseduti da tale persona fisica o da un’organizzazione di proprietà di quest’ultima.[^184]
+<sup>9septies</sup> La SECO può autorizzare la liberazione di determinati averi o risorse economiche bloccati di proprietà della persona fisica menzionata nell’allegato 8 al numero SSID 175-50994 oppure mettere determinati averi e risorse economiche a disposizione di questa persona fisica o di un’organizzazione posseduta da quest’ultima, dopo aver stabilito che tali averi o risorse economiche sono strettamente indispensabili per effettuare le transazioni, compresa la vendita, necessarie per la liquidazione, entro il 31 agosto 2023, di una joint venture o di un istituto giuridico affine stabiliti nella Federazione Russa e che prima dell’8 marzo 2022 erano posseduti da tale persona fisica o da un’organizzazione di proprietà di quest’ultima.[^219]
 
 <sup>9octies</sup>
 
 La SECO può, in via eccezionale, autorizzare la liberazione di determinati averi o risorse economiche bloccati di proprietà dell’organizzazione menzionata nell’allegato 8 al numero SSID 175-70058, oppure mettere a sua disposizione determinati averi e risorse economiche, dopo aver stabilito che:
 
 - a. tali averi e risorse economiche sono necessari per un pagamento a una persona giuridica o un’organizzazione stabilita in Svizzera, in uno Stato membro dello SEE o nel Regno Unito o a cittadini svizzeri o di uno Stato membro dello SEE o del Regno Unito e a persone fisiche titolari di un permesso di soggiorno temporaneo o permanente rilasciato dalla Svizzera, da uno Stato membro dello SEE o dal Regno Unito; e
-- b. tale pagamento costituisce l’indennizzo o la prestazione assicurativa concessi a seguito dell’avverarsi di un rischio e non viola il capoverso 2.[^185]
+- b. tale pagamento costituisce l’indennizzo o la prestazione assicurativa concessi a seguito dell’avverarsi di un rischio e non viola il capoverso 2.[^220]
 
 <sup>9novies</sup>
 
-La SECO può, in via eccezionale, autorizzare la liberazione di determinati averi o risorse economiche bloccati di proprietà delle persone fisiche menzionate nell’allegato 8 ai numeri SSID 175-53092, 175-28544 e 175-50978, oppure mettere a loro disposizione averi e risorse economiche dopo aver stabilito che:[^186]
+La SECO può, in via eccezionale, autorizzare la liberazione di determinati averi o risorse economiche bloccati di proprietà delle persone fisiche menzionate nell’allegato 8 ai numeri 175‑53092, 175‑28544, 175‑50978, 175‑51272, 175‑51290 e 175‑52276 oppure mettere a loro disposizione averi e risorse economiche dopo aver stabilito che:[^221]
 
-- a.[^187] tali averi e risorse economiche sono necessari per la vendita o il trasferimento entro il 30 giugno 2025 dei diritti di proprietà in una persona giuridica o un’organizzazione stabilita in Svizzera, in uno Stato membro del SEE o nel Regno Unito che appartengono, direttamente o indirettamente, a una di dette persone fisiche; e
-- b. il ricavato di tale vendita o trasferimento rimane bloccato.[^188]
+- a.[^222] tali averi e risorse economiche sono necessari per la vendita o il trasferimento entro il 30 giugno 2025 dei diritti di proprietà in una persona giuridica o un’organizzazione stabilita in Svizzera, in uno Stato membro del SEE o nel Regno Unito che appartengono, direttamente o indirettamente, a una di dette persone fisiche; e
+- b. il ricavato di tale vendita o trasferimento rimane bloccato.[^223]
 
-<sup>9decies</sup> La SECO può, in via eccezionale, autorizzare la liberazione di determinati averi o risorse economiche bloccate di proprietà dell’organizzazione menzionata nell’allegato 8 al numero SSID 175-70575, oppure mettere a sua disposizione determinati averi e risorse economiche, dopo aver stabilito che tali averi o risorse economiche sono necessari per porre fine, al più tardi entro il 20 giugno 2024, alle operazioni, contratti o altri accordi, comprese le corrispondenti relazioni bancarie, conclusi con tale organizzazione prima del 1° febbraio 2024.[^189]
+<sup>9decies</sup> La SECO può, in via eccezionale, autorizzare la liberazione di determinati averi o risorse economiche bloccate di proprietà dell’organizzazione menzionata nell’allegato 8 al numero SSID 175-70575, oppure mettere a sua disposizione determinati averi e risorse economiche, dopo aver stabilito che tali averi o risorse economiche sono necessari per porre fine, al più tardi entro il 20 giugno 2024, alle operazioni, contratti o altri accordi, comprese le corrispondenti relazioni bancarie, conclusi con tale organizzazione prima del 1° febbraio 2024.[^224]
 
 <sup>10</sup>
 
 La SECO può autorizzare la liberazione di determinati averi o risorse economiche bloccati di proprietà o sotto il controllo di persone fisiche, imprese od organizzazioni elencate nell’allegato 8, o la fornitura di servizi per tali persone fisiche, imprese od organizzazioni, dopo aver stabilito che ciò è strettamente necessario per l’istituzione, la certificazione o la valutazione di un sistema che:
 
 - a. elimini il controllo, da parte di una persona fisica, di un’impresa o di un’organizzazione di cui all’allegato 8, sui valori patrimoniali di un’organizzazione o di un’impresa non elencata nell’allegato 8, che sia costituita o registrata secondo il diritto svizzero o secondo il diritto di uno Stato dello SEE e posseduta o controllata da tale persona fisica, impresa od organizzazione; e
-- b. garantisca che nessun ulteriore avere o nessuna ulteriore risorsa economica vada a beneficio della persona fisica, dell’impresa o dell’organizzazione di cui alla lettera a.[^190]
+- b. garantisca che nessun ulteriore avere o nessuna ulteriore risorsa economica vada a beneficio della persona fisica, dell’impresa o dell’organizzazione di cui alla lettera a.[^225]
 
-<sup>11</sup> La SECO può autorizzare deroghe secondo i capoversi 4‒10 d’intesa con i servizi competenti del DFAE e del DFF.[^191]
+<sup>11</sup> La SECO può autorizzare deroghe secondo i capoversi 4‒10 d’intesa con i servizi competenti del DFAE e del DFF.[^226]
 
 ###### Art. 16 Obbligo di notifica relativo al blocco degli averi e delle risorse economiche
 
-<sup>1</sup> Le persone[^192] e le istituzioni che detengono o amministrano averi oppure sono a conoscenza di risorse economiche presumibilmente soggette al blocco di cui all’articolo 15 capoverso 1 devono notificarlo senza indugio alla SECO.
+<sup>1</sup> Le persone[^227] e le istituzioni che detengono o amministrano averi oppure sono a conoscenza di risorse economiche presumibilmente soggette al blocco di cui all’articolo 15 capoverso 1 devono notificarlo senza indugio alla SECO.
 
-<sup>1bis</sup> Le persone e le istituzioni che detengono o amministrano averi oppure sono a conoscenza di risorse economiche di proprietà o sotto il controllo di persone, imprese od organizzazioni elencate nell’allegato 8 devono notificare senza indugio alla SECO tutte le transazioni effettuate nelle due settimane precedenti l’inserimento nell’allegato 8 di tali persone, imprese od organizzazioni.[^193]
+<sup>1bis</sup> Le persone e le istituzioni che detengono o amministrano averi oppure sono a conoscenza di risorse economiche di proprietà o sotto il controllo di persone, imprese od organizzazioni elencate nell’allegato 8 devono notificare senza indugio alla SECO tutte le transazioni effettuate nelle due settimane precedenti l’inserimento nell’allegato 8 di tali persone, imprese od organizzazioni.[^228]
 
-<sup>1ter</sup> Le persone e le istituzioni che ricevono e accreditano averi secondo l’articolo 15 capoverso 2<sup>bis</sup> devono notificarli alla SECO con cadenza trimestrale.[^194]
+<sup>1ter</sup> Le persone e le istituzioni che ricevono e accreditano averi secondo l’articolo 15 capoverso 2<sup>bis</sup> devono notificarli alla SECO con cadenza trimestrale.[^229]
 
 <sup>2</sup> Le notifiche devono indicare i nomi dei beneficiari, nonché il genere e il valore degli averi e delle risorse economiche bloccati.
 
@@ -847,10 +882,12 @@ La SECO può autorizzare la liberazione di determinati averi o risorse economich
 Il divieto di cui al capoverso 1 non si applica:
 
 - a. agli impegni finanziari o di assistenza finanziaria vincolanti stabiliti prima del 5 marzo 2022;
-- b.[^195] alla fornitura di finanziamenti pubblici o di assistenza finanziaria pubblica fino a un valore totale di 10 000 000 franchi per ogni progetto a favore di piccole e medie imprese stabilite in Svizzera;
+- b.[^230] ...
 - c. alla fornitura di finanziamenti pubblici o di assistenza finanziaria pubblica per gli scambi di prodotti alimentari, e per scopi agricoli, medici o umanitari.
 
-###### Art. 18[^196] Divieto di emissione e negoziazione di valori mobiliari e strumenti del mercato monetario
+<sup>3</sup> D’intesa con i servizi competenti del DFAE e del DFF, la SECO può autorizzare deroghe al divieto di cui al capoverso 1 per la fornitura di finanziamenti pubblici o di assistenza finanziaria pubblica per progetti a beneficio di piccole e medie imprese stabilite in Svizzera, fino a un massimo di 10 milioni di franchi a progetto.[^231]
+
+###### Art. 18[^232] Divieto di emissione e negoziazione di valori mobiliari e strumenti del mercato monetario
 
 <sup>1</sup>
 
@@ -889,7 +926,7 @@ Sono vietati l’assistenza all’emissione, la negoziazione o la prestazione di
 Nelle sedi di negoziazione, per i valori mobiliari di qualsiasi banca, impresa o organizzazione stabilita nella Federazione Russa sotto controllo pubblico o di proprietà pubblica per oltre il 50 per cento, sono vietate:
 
 - a. la quotazione e la fornitura di servizi;
-- b. l’ammissione alla negoziazione.[^197]
+- b. l’ammissione alla negoziazione.[^233]
 
 ###### Art. 19 Divieto di concessione di mutui
 
@@ -899,15 +936,15 @@ Nelle sedi di negoziazione, per i valori mobiliari di qualsiasi banca, impresa o
 
 <sup>3</sup>
 
-A condizione che siano notificati alla SECO entro tre mesi, sono eccettuati i mutui concessi per:[^198]
+A condizione che siano notificati alla SECO entro tre mesi, sono eccettuati i mutui concessi per:[^234]
 
 - a. finanziare scambi commerciali non oggetto della presente ordinanza tra la Svizzera o l’Unione europea e Paesi terzi;
 - b. finanziare la fornitura di beni e servizi, dall’Unione europea o da Paesi terzi, in adempimento di un trattato commerciale di cui alla lettera a;
-- c.[^199] garantire la liquidità prescritta dalla legge di persone giuridiche con sede in Svizzera o nell’Unione europea di proprietà per oltre il 50 per cento di banche o imprese elencate nell’allegato 9.
+- c.[^235] garantire la liquidità prescritta dalla legge di persone giuridiche con sede in Svizzera o nell’Unione europea di proprietà per oltre il 50 per cento di banche o imprese elencate nell’allegato 9.
 
 <sup>4</sup>
 
-È vietata la concessione diretta o indiretta di mutui ai destinatari di cui all’articolo 18 capoverso 4, dopo il 28 febbraio 2022; a condizione che siano notificati alla SECO entro tre mesi, sono eccettuati i mutui concessi per:[^200]
+È vietata la concessione diretta o indiretta di mutui ai destinatari di cui all’articolo 18 capoverso 4, dopo il 28 febbraio 2022; a condizione che siano notificati alla SECO entro tre mesi, sono eccettuati i mutui concessi per:[^236]
 
 - a. finanziare scambi commerciali non oggetto della presente ordinanza tra la Svizzera o l’Unione europea e Paesi terzi;
 - b. finanziare la fornitura di beni e servizi, dall’Unione europea o Paesi terzi, in adempimento di un trattato commerciale di cui alla lettera a.
@@ -921,7 +958,7 @@ Il divieto di cui al capoverso 4 non si applica all’utilizzo di fondi o agli e
   - 1. siano stati convenuti prima del 28 febbraio 2022, e
   - 2. non siano stati modificati in tale data o in data successiva;
 - b. prima del 28 febbraio 2022 sia stata fissata una data di scadenza contrattuale per il rimborso integrale di tutti i fondi messi a disposizione e per la cessazione di tutti gli impegni, diritti e obblighi previsti dal contratto;
-- c.[^201] i fondi e gli esborsi siano stati notificati alla SECO entro tre mesi dalla data in cui sono avvenuti.
+- c.[^237] i fondi e gli esborsi siano stati notificati alla SECO entro tre mesi dalla data in cui sono avvenuti.
 
 <sup>6</sup>
 
@@ -933,9 +970,9 @@ I divieti di cui ai capoversi 1 e 2 non si applicano all’utilizzo di fondi o a
   - 2. non siano stati modificati in tale data o in data successiva;
 - b. prima del 5 marzo 2022 sia stata fissata una data di scadenza contrattuale per il rimborso integrale di tutti i fondi messi a disposizione e per la cessazione di tutti gli impegni, diritti e obblighi previsti dal contratto;
 - c. all’atto della sua conclusione, il contratto non violasse i divieti allora vigenti di cui nella presente ordinanza;
-- d.[^202] i fondi e gli esborsi siano stati notificati alla SECO entro tre mesi dalla data in cui sono avvenuti.
+- d.[^238] i fondi e gli esborsi siano stati notificati alla SECO entro tre mesi dalla data in cui sono avvenuti.
 
-###### Art. 20[^203] Divieto di accettare depositi e valori patrimoniali basati su criptovalute
+###### Art. 20[^239] Divieto di accettare depositi e valori patrimoniali basati su criptovalute
 
 <sup>1</sup>
 
@@ -943,20 +980,20 @@ A persone e organismi che accettano depositi e concedono crediti a titolo profes
 
 - a. di cittadini russi;
 - b. di persone fisiche residenti nella Federazione Russa;
-- c.[^204] di banche, imprese od organizzazioni stabilite nella Federazione Russa; o
-- d. di banche, imprese od organizzazioni stabilite al di fuori della Svizzera e dello SEE e i cui diritti di proprietà sono direttamente o indirettamente detenuti per oltre il 50 per cento da cittadini russi o da persone fisiche residenti nella Federazione Russa.[^205]
+- c.[^240] di banche, imprese od organizzazioni stabilite nella Federazione Russa; o
+- d. di banche, imprese od organizzazioni stabilite al di fuori della Svizzera e dello SEE e i cui diritti di proprietà sono direttamente o indirettamente detenuti per oltre il 50 per cento da cittadini russi o da persone fisiche residenti nella Federazione Russa.[^241]
 
 <sup>2</sup>
 
-A persone e organismi che prestano a titolo professionale servizi di portafoglio, conti o custodia di valori patrimoniali basati su criptovalute è vietato fornire tali servizi alle seguenti persone, organizzazioni od organismi:[^206]
+A persone e organismi che prestano a titolo professionale servizi di portafoglio, conti o custodia di valori patrimoniali basati su criptovalute è vietato fornire tali servizi alle seguenti persone, organizzazioni od organismi:[^242]
 
 - a. a cittadini russi;
 - b. a persone fisiche residenti nella Federazione Russa; o
-- c. a persone giuridiche, imprese od organizzazioni stabilite nella Federazione Russa.[^207]
+- c. a persone giuridiche, imprese od organizzazioni stabilite nella Federazione Russa.[^243]
 
-<sup>2bis</sup> A cittadini russi o persone fisiche residenti nella Federazione Russa è vietato avere, direttamente o indirettamente, la proprietà o il controllo di una persona giuridica, un’organizzazione o un organismo costituito o registrato secondo il diritto svizzero o secondo il diritto di uno Stato membro del SEE che fornisce servizi di cui al capoverso 2 o ricoprirvi cariche negli organi direttivi.[^208]
+<sup>2bis</sup> A cittadini russi o persone fisiche residenti nella Federazione Russa è vietato avere, direttamente o indirettamente, la proprietà o il controllo di una persona giuridica, un’organizzazione o un organismo costituito o registrato secondo il diritto svizzero o secondo il diritto di uno Stato membro del SEE che fornisce servizi di cui al capoverso 2 o ricoprirvi cariche negli organi direttivi.[^244]
 
-<sup>3</sup> I divieti di cui ai 1–2<sup>bis</sup>non si applicano ai cittadini svizzeri, ai cittadini di uno Stato membro dello SEE e ai cittadini del Regno Unito o alle persone fisiche titolari di un permesso di soggiorno temporaneo o permanente in Svizzera, in uno Stato membro dello SEE o nel Regno Unito.[^209]
+<sup>3</sup> I divieti di cui ai 1–2<sup>bis</sup>non si applicano ai cittadini svizzeri, ai cittadini di uno Stato membro dello SEE e ai cittadini del Regno Unito o alle persone fisiche titolari di un permesso di soggiorno temporaneo o permanente in Svizzera, in uno Stato membro dello SEE o nel Regno Unito.[^245]
 
 <sup>4</sup>
 
@@ -965,30 +1002,31 @@ D’intesa con i servizi competenti del DFAE e del DFF, la SECO può autorizzare
 - a. prevenire casi di rigore;
 - b. scopi umanitari o scopi di evacuazione;
 - c. attività della società civile che promuovono direttamente la democrazia, i diritti umani o lo Stato di diritto nella Federazione Russa;
-- c<sup>bis</sup>.[^210] il pagamento di diritti o di spese connessi alla normale gestione o alla custodia dei fondi o delle risorse economiche congelati;
+- c<sup>bis</sup>.[^246] il pagamento di diritti o di spese connessi alla normale gestione o alla custodia dei fondi o delle risorse economiche congelati;
 - d. svolgere attività ufficiali di rappresentanze diplomatiche o consolari o di un’organizzazione internazionale;
 - e. tutelare gli interessi svizzeri;
-- f.[^211] gli scambi transfrontalieri non vietati di beni e servizi tra la Svizzera e la Federazione Russa, tra la Svizzera e lo SEE o tra lo SEE e la Federazione Russa.
+- f.[^247] gli scambi transfrontalieri non vietati di beni e servizi tra la Svizzera e la Federazione Russa, tra la Svizzera e lo SEE o tra lo SEE e la Federazione Russa;
+- g.[^248] la ristrutturazione o la liquidazione di una persona giuridica associata a un organismo di cui all’allegato 8 con il numero SSID 175‑54340.
 
-###### Art. 21[^212] Dichiarazione obbligatoria relativa ai depositi esistenti
+###### Art. 21[^249] Dichiarazione obbligatoria relativa ai depositi esistenti
 
 Le persone e gli organismi che accettano depositi e concedono crediti a titolo professionale forniscono alla SECO, entro il 3 giugno 2022, un elenco dei depositi superiori a 100 000 franchi detenuti da cittadini russi, da persone fisiche residenti nella Federazione Russa o da banche, imprese od organizzazioni stabilite nella Federazione Russa. Essi forniscono alla SECO aggiornamenti sugli importi di tali depositi ogni 12 mesi.
 
 ###### Art. 22 Divieto ai depositari centrali di prestare determinati servizi
 
-<sup>1</sup> Ai depositari centrali di titoli è vietato prestare qualsiasi servizio per i valori mobiliari emessi dopo il 12 aprile 2022 a qualsiasi cittadino russo, persona fisica residente nella Federazione Russa o a qualsiasi banca, impresa o organizzazione stabilita nella Federazione Russa.[^213]
+<sup>1</sup> Ai depositari centrali di titoli è vietato prestare qualsiasi servizio per i valori mobiliari emessi dopo il 12 aprile 2022 a qualsiasi cittadino russo, persona fisica residente nella Federazione Russa o a qualsiasi banca, impresa o organizzazione stabilita nella Federazione Russa.[^250]
 
-<sup>2</sup> Questo divieto non si applica ai cittadini svizzeri, ai cittadini di uno Stato membro dello SEE e ai cittadini del Regno Unito o alle persone fisiche titolari di un permesso di soggiorno temporaneo o permanente in Svizzera, in uno Stato membro dello SEE o nel Regno Unito.[^214]
+<sup>2</sup> Questo divieto non si applica ai cittadini svizzeri, ai cittadini di uno Stato membro dello SEE e ai cittadini del Regno Unito o alle persone fisiche titolari di un permesso di soggiorno temporaneo o permanente in Svizzera, in uno Stato membro dello SEE o nel Regno Unito.[^251]
 
 ###### Art. 23 Divieto di vendere valori mobiliari
 
-<sup>1</sup> È vietato vendere valori mobiliari denominati in franchi svizzeri o nella valuta ufficiale di uno Stato membro dell’UE emessi dopo il 12 aprile 2022, valori mobiliari denominati in un’altra valuta emessi dopo il 6 agosto 2023, o quote di investimenti collettivi di capitale che offrono esposizioni verso tali valori, a qualsiasi cittadino russo, persona fisica residente nella Federazione Russa, o a qualsiasi banca, impresa od organizzazione stabilita nella Federazione Russa.[^215]
+<sup>1</sup> È vietato vendere valori mobiliari denominati in franchi svizzeri o nella valuta ufficiale di uno Stato membro dell’UE emessi dopo il 12 aprile 2022, valori mobiliari denominati in un’altra valuta emessi dopo il 6 agosto 2023, o quote di investimenti collettivi di capitale che offrono esposizioni verso tali valori, a qualsiasi cittadino russo, persona fisica residente nella Federazione Russa, o a qualsiasi banca, impresa od organizzazione stabilita nella Federazione Russa.[^252]
 
-<sup>2</sup> Questo divieto non si applica ai cittadini svizzeri, ai cittadini di uno Stato membro dello SEE e ai cittadini del Regno Unito o alle persone fisiche titolari di un permesso di soggiorno temporaneo o permanente in Svizzera, in uno Stato membro dello SEE o nel Regno Unito.[^216]
+<sup>2</sup> Questo divieto non si applica ai cittadini svizzeri, ai cittadini di uno Stato membro dello SEE e ai cittadini del Regno Unito o alle persone fisiche titolari di un permesso di soggiorno temporaneo o permanente in Svizzera, in uno Stato membro dello SEE o nel Regno Unito.[^253]
 
-###### Art. 24[^217] Divieto di transazioni con la Banca centrale della Federazione Russa
+###### Art. 24[^254] Divieto di transazioni con la Banca centrale della Federazione Russa
 
-<sup>1</sup> Sono vietate le transazioni legate alla gestione delle riserve e dei valori patrimoniali della Banca centrale della Federazione Russa, comprese le transazioni con qualsiasi banca, impresa o organizzazione che agisce per conto o sotto la direzione della Banca centrale della Federazione Russa, come il fondo sovrano russo *National Wealth Fund*.[^218]
+<sup>1</sup> Sono vietate le transazioni legate alla gestione delle riserve e dei valori patrimoniali della Banca centrale della Federazione Russa, comprese le transazioni con qualsiasi banca, impresa o organizzazione che agisce per conto o sotto la direzione della Banca centrale della Federazione Russa, come il fondo sovrano russo *National Wealth Fund*.[^255]
 
 <sup>2</sup>
 
@@ -1002,18 +1040,18 @@ D’intesa con i servizi competenti del DFAE e del DFF, la SECO può autorizzare
 Le persone, le organizzazioni e gli organismi, segnatamente la Banca nazionale svizzera, le società finanziarie, le imprese di assicurazione e di riassicurazione, i depositari centrali di titoli e le controparti centrali, che detengono o controllano riserve e valori patrimoniali secondo il capoverso 1 o per le quali agiscono da controparte devono notificarlo alla SECO:
 
 - a. entro il 12 aprile 2023 e da tale data in poi trimestralmente; e
-- b. immediatamente una volta che hanno constatato il verificarsi di perdite o danni straordinari e imprevisti riguardanti le riserve e i valori patrimoniali di cui al capoverso 1.[^219]
+- b. immediatamente una volta che hanno constatato il verificarsi di perdite o danni straordinari e imprevisti riguardanti le riserve e i valori patrimoniali di cui al capoverso 1.[^256]
 
-<sup>4</sup> Le notifiche devono indicare i nomi delle persone, delle organizzazioni e degli organismi di cui al capoverso 3, nonché il genere e il valore degli averi e delle risorse economiche pertinenti.[^220]
+<sup>4</sup> Le notifiche devono indicare i nomi delle persone, delle organizzazioni e degli organismi di cui al capoverso 3, nonché il genere e il valore degli averi e delle risorse economiche pertinenti.[^257]
 
-###### Art. 24a[^221] Divieto di transazioni con imprese statali
+###### Art. 24a[^258] Divieto di transazioni con imprese statali
 
 <sup>1</sup>
 
 È vietato partecipare direttamente o indirettamente a qualsiasi transazione con:
 
 - a. una banca, un’impresa o un’organizzazione situata nella Federazione Russa elencata nell’allegato 15;
-- b.[^222] una banca, un’impresa o un’organizzazione situata al di fuori della Svizzera o di uno Stato membro dello SEE e controllata per oltre il 50 per cento da banche o imprese di cui alla lettera a;
+- b.[^259] una banca, un’impresa o un’organizzazione situata al di fuori della Svizzera o di uno Stato membro dello SEE e controllata per oltre il 50 per cento da banche o imprese di cui alla lettera a;
 - c. un’impresa o un’organizzazione che agisce per conto o sotto la direzione di una banca, di un’impresa o di un’organizzazione di cui alle lettere a o b.
 
 <sup>1bis</sup>
@@ -1023,30 +1061,30 @@ Le persone, le organizzazioni e gli organismi, segnatamente la Banca nazionale s
 - a. persone giuridiche, organizzazioni od organismi di cui al capoverso 1;
 - b. persone giuridiche, organizzazioni od organismi con sede nella Federazione Russa sotto controllo pubblico o di proprietà pubblica per oltre il 50 per cento, in cui la Federazione Russa e il suo Governo o la sua Banca Centrale hanno il diritto di partecipare agli utili, o con cui la Federazione Russa e il suo Governo o la sua Banca Centrale intrattengono altre relazioni economiche sostanziali;
 - c. persone giuridiche, organizzazioni od organismi con sede al di fuori della Svizzera o di uno Stato membro dello SEE e controllati per oltre il 50 per cento da una persona giuridica, un’organizzazione o un organismo di cui alla lettera b;
-- d. alle persone giuridiche, organizzazioni od organismi che agiscono per conto o sotto la direzione di una persona giuridica, di un’organizzazione o di un organismo di cui alle lettere b o c.[^223]
+- d. alle persone giuridiche, organizzazioni od organismi che agiscono per conto o sotto la direzione di una persona giuridica, di un’organizzazione o di un organismo di cui alle lettere b o c.[^260]
 
 <sup>2</sup>
 
-Se non altrimenti vietato, il divieto di cui al capoverso 1 non si applica:[^224]
+Se non altrimenti vietato, il divieto di cui al capoverso 1 non si applica:[^261]
 
-- a.[^225] alle transazioni necessarie per l’acquisto, l’importazione o il trasporto di gas, titanio, alluminio, rame, nichel, palladio e minerali di ferro dalla Federazione Russa, o attraverso la Federazione Russa, in Svizzera, in uno Stato membro dello SEE o in Albania, Bosnia ed Erzegovina, Macedonia del Nord, Montenegro, Kosovo o Serbia;
+- a.[^262] alle transazioni necessarie per l’acquisto, l’importazione o il trasporto di gas, titanio, alluminio, rame, nichel, palladio e minerali di ferro dalla Federazione Russa, o attraverso la Federazione Russa, in Svizzera, in uno Stato membro dello SEE o in Albania, Bosnia ed Erzegovina, Macedonia del Nord, Montenegro, Kosovo o Serbia;
 - b. alle transazioni relative a progetti energetici al di fuori della Federazione Russa in cui una banca, un’impresa o un’organizzazione elencata nell’allegato 15 è un azionista di minoranza;
 - c.
   alle transazioni effettuate per:
   - 1. permettere lo svolgimento di attività umanitarie o di aiuto alla popolazione civile in relazione alla situazione in Ucraina da parte di organismi pubblici o di imprese e organizzazioni che ricevono un finanziamento dalla Confederazione per svolgere attività umanitarie o fornire aiuto alla popolazione civile, oppure
   - 2. permettere lo svolgimento delle attività ufficiali delle rappresentanze diplomatiche o consolari della Svizzera e l’adempimento di missioni ufficiali della Confederazione;
-- d.[^226] alle transazioni relative alla fornitura di servizi di telecomunicazione o dei centri di dati oppure alla prestazione di servizi e alla fornitura di apparecchiature necessarie per il funzionamento, la manutenzione e la sicurezza dei servizi di telecomunicazione, compresa la messa a disposizione di firewall e di servizi di call center per una banca, un’impresa o un’organizzazione elencata nell’allegato 15;
-- e.[^227] alle transazioni necessarie per l’acquisto, l’importazione o il trasporto, diretti o indiretti, di petrolio, compresi i prodotti derivanti dalla raffinazione del petrolio, dalla Federazione Russa o attraverso la Federazione Russa;
-- f.[^228] alle transazioni necessarie per l’acquisto, l’importazione o il trasporto di prodotti farmaceutici, dispositivi medici e prodotti agricoli e alimentari, compresi il frumento e i concimi;
-- g.[^229] alle transazioni necessarie per garantire l’accesso a procedimenti giudiziari, amministrativi o arbitrali in Svizzera o in uno Stato membro del SEE o per il riconoscimento o l’esecuzione di una sentenza o di un lodo arbitrale resi in Svizzera o in uno Stato membro del SEE;
-- h.[^230] …
+- d.[^263] alle transazioni relative alla fornitura di servizi di telecomunicazione o dei centri di dati oppure alla prestazione di servizi e alla fornitura di apparecchiature necessarie per il funzionamento, la manutenzione e la sicurezza dei servizi di telecomunicazione, compresa la messa a disposizione di firewall e di servizi di call center per una banca, un’impresa o un’organizzazione elencata nell’allegato 15;
+- e.[^264] alle transazioni necessarie per l’acquisto, l’importazione o il trasporto, diretti o indiretti, di petrolio, compresi i prodotti derivanti dalla raffinazione del petrolio, dalla Federazione Russa o attraverso la Federazione Russa;
+- f.[^265] alle transazioni necessarie per l’acquisto, l’importazione o il trasporto di prodotti farmaceutici, dispositivi medici e prodotti agricoli e alimentari, compresi il frumento e i concimi;
+- g.[^266] alle transazioni necessarie per garantire l’accesso a procedimenti giudiziari, amministrativi o arbitrali in Svizzera o in uno Stato membro del SEE o per il riconoscimento o l’esecuzione di una sentenza o di un lodo arbitrale resi in Svizzera o in uno Stato membro del SEE;
+- h.[^267] …
 
 <sup>3</sup>
 
-D’intesa con i servizi competenti del DFAE e del DFF, la SECO può autorizzare deroghe al divieto di cui al capoverso 1 per:[^231]
+D’intesa con i servizi competenti del DFAE e del DFF, la SECO può autorizzare deroghe al divieto di cui al capoverso 1 per:[^268]
 
 - a. permettere lo svolgimento di attività umanitarie o di aiuto alla popolazione civile in relazione alla situazione in Ucraina;
-- b.[^232] permettere le transazioni di cui all’articolo 30*b*.[^233]
+- b.[^269] permettere le transazioni di cui all’articolo 30*b*.[^270]
 
 <sup>4</sup>
 
@@ -1055,9 +1093,9 @@ D’intesa con i servizi competenti del DFAE e del DFF, la SECO può, in via ecc
 - a. la persona giuridica, l’organizzazione o l’organismo è una joint venture o un istituto giuridico affine cui partecipa una persona giuridica, un’organizzazione o un organismo di cui al capoverso 1<sup>bis</sup> lettere b, c o d, che è stato concluso da una persona giuridica, un’organizzazione o un organismo costituito o registrato secondo il diritto svizzero o il diritto di uno Stato membro dello SEE prima del 25 gennaio 2023;
 - b. la persona giuridica, l’organizzazione o l’organismo è una persona giuridica, un’organizzazione o un organismo di cui al capoverso 1<sup>bis</sup> lettere b, c o d, che si è stabilito nella Federazione Russa prima del 25 gennaio 2023 ed è di proprietà o sotto il controllo, esclusivo o congiunto, di una persona giuridica, un’organizzazione o un organismo costituito o registrato secondo il diritto svizzero o il diritto di uno Stato membro dello SEE;
 - c. per garantire l’approvvigionamento energetico critico è necessario svolgere una funzione di cui al capoverso 1<sup>bis</sup> lettere b, c o d;
-- d. una persona giuridica, un’organizzazione o un organismo è coinvolto nel transito attraverso la Federazione Russa di petrolio proveniente da un Paese terzo e l’esercizio di una funzione di cui al capoverso 1<sup>bis</sup> lettere b, c o d è inteso a realizzare operazioni non vietate secondo gli articoli 12*a*e 12*b*. [^234]
+- d. una persona giuridica, un’organizzazione o un organismo è coinvolto nel transito attraverso la Federazione Russa di petrolio proveniente da un Paese terzo e l’esercizio di una funzione di cui al capoverso 1<sup>bis</sup> lettere b, c o d è inteso a realizzare operazioni non vietate secondo gli articoli 12*a*e 12*b*. [^271]
 
-###### Art. 24b[^235] Divieto di transazioni con attori di procedimenti arbitrali russi
+###### Art. 24b[^272] Divieto di transazioni con attori di procedimenti arbitrali russi
 
 <sup>1</sup> È vietato partecipare direttamente o indirettamente a qualsiasi transazione con attori di procedimenti arbitrali russi di cui all’allegato 15*a*.
 
@@ -1069,7 +1107,7 @@ Il divieto di cui al capoverso 1 non si applica alle transazioni che sono necess
 - b. garantire l’accesso a procedimenti giudiziari, amministrativi o arbitrali in Svizzera o in uno Stato membro dello SEE o per il riconoscimento o l’esecuzione di una sentenza o di un lodo arbitrale resi in Svizzera o in uno Stato membro dello SEE;
 - c. ottenere un risarcimento ai sensi dell’articolo *30f*.
 
-###### Art. 24c[^236] Divieto di transazioni in relazione con servizi di criptovaluta
+###### Art. 24c[^273] Divieto di transazioni in relazione con servizi di criptovaluta
 
 <sup>1</sup>
 
@@ -1085,6 +1123,43 @@ Il divieto di cui al capoverso 1 non si applica alle transazioni che sono necess
 - a. la vendita, la fornitura, l’esportazione o il trasporto di prodotti farmaceutici, dispositivi medici, prodotti agricoli e alimentari, compresi il frumento e i concimi;
 - b. garantire l’accesso a procedimenti giudiziari, amministrativi o arbitrali in Svizzera o in uno Stato membro dello SEE o per il riconoscimento o l’esecuzione di una sentenza o di un lodo arbitrale resi in Svizzera o in uno Stato membro dello SEE;
 - c. attività umanitarie, tra cui forniture mediche e di generi alimentari, il trasferimento di operatori umanitari e la relativa assistenza o evacuazioni.
+
+###### Art. 24d[^274] Divieto di transazioni con porti, chiuse e aeroporti
+
+<sup>1</sup>
+
+È vietato partecipare direttamente o indirettamente a qualsiasi transazione con:
+
+- a. i porti e le chiuse di cui all’allegato 15*c*;
+- b. gli aeroporti di cui all’allegato 15*c*.
+
+<sup>2</sup>
+
+Il divieto di cui al capoverso 1 lettera a non si applica alle transazioni necessarie per:
+
+- a. la ricerca di un luogo di rifugio da parte di navi che necessitano di assistenza;
+- b. allo scalo di emergenza in un porto per ragioni di sicurezza marittima o per salvare vite in mare;
+- c. attività umanitarie;
+- d. la prevenzione o mitigazione urgente di un evento che potrebbe avere conseguenze gravi e rilevanti sulla salute e sulla sicurezza delle persone o sull’ambiente, o per la risposta a catastrofi naturali;
+- e. l’acquisto, l’importazione o il trasporto di gas naturale, titanio, alluminio, rame, nichel, palladio e minerali di ferro dalla Russia, o attraverso la Russia, in Svizzera o in uno Stato membro dello SEE, in Albania, Bosnia ed Erzegovina, Kosovo, Macedonia del Nord, Montenegro o Serbia;
+- f. l’acquisto, l’importazione o il trasporto di petrolio, compresi i prodotti derivanti dalla raffinazione del petrolio, dalla Russia o attraverso la Russia, purché ciò non sia vietato secondo gli articoli 12*a* o 12*b*;
+- g. l’acquisto, l’importazione o il trasporto di prodotti farmaceutici, dispositivi medici, prodotti agricoli e alimentari, compreso il frumento e i concimi, la cui importazione, il cui acquisto e il cui trasporto sono consentiti secondo la presente ordinanza;
+- h. l’acquisto, l’importazione o il trasporto di petrolio greggio per via marittima e di prodotti petroliferi di cui all’allegato 24, purché tali beni non siano né originari della Federazione Russa né di proprietà russa e la Federazione Russa sia esclusivamente il loro luogo di carico, partenza o transito;
+- i. la costituzione e la gestione delle capacità nucleari a uso civile, la loro manutenzione, il loro approvvigionamento con combustibile e il ritrattamento di quest’ultimo e la loro sicurezza, nonché la continuazione della progettazione, della costruzione e dei test di collaudo per la messa in servizio di impianti nucleari civili.
+
+<sup>3</sup>
+
+Il divieto di cui al capoverso 1 lettera b non si applica alle transazioni necessarie per:
+
+- a. scopi umanitari o di evacuazione;
+- b. le iniziative di sostegno alle vittime di disastri naturali o nucleari o di incidenti chimici;
+- c. lo svolgimento di voli necessari per partecipare a riunioni finalizzate a trovare una soluzione alla situazione in Ucraina oppure per promuovere gli obiettivi perseguiti dai provvedimenti previsti dalla presente ordinanza;
+- d. l’atterraggio, il decollo o il sorvolo di emergenza;
+- e. attività ufficiali delle rappresentanze diplomatiche o consolari della Svizzera e dei suoi partner o di organizzazioni internazionali nella Federazione Russa che godono di immunità conformemente al diritto internazionale;
+- f. i viaggi privati di persone fisiche che si recano nella Federazione Russa o che partono dalla Federazione Russa;
+- g. l’acquisto, l’importazione o il trasporto di prodotti farmaceutici, dispositivi medici, prodotti agricoli e alimentari il cui acquisto, importazione o trasporto è consentito secondo la presente ordinanza.
+
+<sup>4</sup> Gli operatori registrati in Svizzera informano la SECO in merito agli affari di cui ai capoversi 2 e 3 entro due settimane dalla loro conclusione.
 
 ###### Art. 25 Divieto di finanziamenti, partecipazioni e servizi nei territori designati
 
@@ -1104,34 +1179,78 @@ Il divieto di cui al capoverso 1 non si applica alle transazioni che sono necess
 
 <sup>2</sup> In deroga al capoverso 1, d’intesa con i servizi competenti del DFAE e del DFF, la SECO può autorizzare la partecipazione a un investimento in progetti cofinanziati dal *Russian Direct Investment Fund*, o un contributo a tali progetti, dopo aver accertato che questa partecipazione all’investimento o questo contributo sono dovuti in forza di contratti conclusi prima del 5 marzo 2022 o di contratti accessori necessari all’esecuzione di tali contratti.
 
-###### Art. 27[^237] Divieto di fornire servizi specializzati di messaggistica finanziaria
+###### Art. 27[^275] Divieto di fornire servizi specializzati di messaggistica finanziaria
 
 È vietato fornire servizi specializzati di messaggistica finanziaria, utilizzati per scambiare dati finanziari, alle banche, imprese o organizzazioni elencate nell’allegato 14 o a qualsiasi banca, impresa o organizzazione stabilita nella Federazione Russa e controllata per oltre il 50 per cento da banche, imprese o organizzazioni elencate nell’allegato 14.
 
-###### Art. 28[^238] Divieto concernente le banconote
+###### Art. 27a[^276] Divieto di utilizzare determinati servizi specializzati di messaggistica finanziaria
 
-<sup>1</sup> Sono vietati la vendita, la fornitura, l’esportazione e il transito di banconote denominate in franchi svizzeri o nella valuta ufficiale di uno Stato membro dell’UE a qualsiasi persona fisica o giuridica, qualsiasi organizzazione o qualsiasi impresa nella Federazione Russa, compresi il governo e la Banca centrale della Federazione Russa, o per un uso nella Federazione Russa.
+<sup>1</sup> È vietato collegarsi direttamente al sistema di trasmissione dei messaggi finanziari della Banca centrale della Federazione Russa o a equivalenti servizi specializzati di messaggistica finanziaria istituiti dalla Banca centrale della Federazione Russa.
+
+<sup>2</sup> È vietato partecipare a transazioni con banche, imprese e organizzazioni di cui all’allegato 14*a*.
+
+<sup>3</sup>
+
+Il divieto di cui al capoverso 1 non si applica alle transazioni necessarie per:
+
+- a. l’acquisto, l’importazione, il transito e il trasporto di gas, titanio, alluminio, rame, nichel, palladio e minerali di ferro dalla e attraverso la Federazione Russa, in e attraverso la Svizzera o un Paese membro dello SEE, in Albania, Bosnia ed Erzegovina, Kosovo, Macedonia del Nord, Montenegro o Serbia;
+- b. l’acquisto, l’importazione e il trasporto di petrolio, compresi i prodotti derivanti dalla raffinazione del petrolio, dalla Federazione Russa o attraverso la Federazione Russa;
+- c. l’acquisto, l’importazione e il trasporto di prodotti farmaceutici, dispositivi medici e prodotti agricoli e alimentari, compresi il frumento e i concimi, in Svizzera o in uno Stato membro dello SEE;
+- d. il rimborso di un debito nei confronti di cittadini svizzeri, di cittadini di uno Stato membro dello SEE o di persone giuridiche od organizzazioni stabilite in Svizzera o in uno Stato membro dello SEE;
+- e. pagamenti nell’ambito di un sistema di previdenza professionale a una persona fisica con domicilio in Svizzera o in uno Stato membro dello SEE;
+- f. pagamenti da parte o a favore della Jewish Claims Conference.
+
+<sup>4</sup>
+
+Il divieto di cui al capoverso 2 non si applica alle transazioni che:
+
+- a. sono necessarie per l’acquisto, la vendita, la fornitura, l’esportazione o il trasporto di prodotti farmaceutici, dispositivi medici, prodotti agricoli e alimentari, compresi il frumento e i concimi;
+- b. sono necessarie per garantire l’accesso a procedimenti giudiziari, amministrativi o arbitrali in Svizzera o in uno Stato membro dello SEE o per il riconoscimento o l’esecuzione di una sentenza o di un lodo arbitrale resi in Svizzera o in uno Stato membro dello SEE;
+- c. sono necessarie per attività umanitarie o evacuazioni;
+- d. sono necessarie per il rimborso di un debito esigibile a cittadini svizzeri, cittadini di uno Stato membro dello SEE o a persone giuridiche od organizzazioni stabilite in Svizzera o in uno Stato membro dello SEE;
+- e. dipendono dalla fornitura di servizi bancari di corrispondenza da parte di banche, imprese od organizzazioni di cui all’allegato 14*a*;
+- f. sono necessarie per effettuare pagamenti da parte di cittadini svizzeri, di cittadini di uno Stato membro dello SEE o di persone giuridiche od organizzazioni stabilite in Svizzera o in uno Stato membro dello SEE nell’ambito di un contratto di mutuo concluso dalla Svizzera o da uno Stato membro dello SEE.
+
+<sup>5</sup> I divieti di cui ai capoversi 1 e 2 non si applicano all’accettazione dei pagamenti dovuti da banche, imprese o organizzazioni di cui all’allegato 14*a* nell’ambito di contratti eseguiti prima del 24 marzo 2024.
+
+<sup>6</sup>
+
+D’intesa con i servizi competenti del DFAE e del DFF, la SECO può autorizzare deroghe al divieto di cui al capoverso 2 se l’esecuzione delle transazioni è necessaria per:
+
+- a. il rimborso dei crediti all’esportazione garantiti;
+- b. l’esecuzione di contratti conclusi prima del 15 maggio 2025 fino alla loro data di scadenza, ma al massimo fino al 26 agosto 2025, purché i beneficiari abbiano sede in Svizzera o in uno Stato membro dello SEE.
+
+###### Art. 28[^277] Divieto concernente le banconote
+
+<sup>1</sup>
+
+La vendita, la fornitura, l’esportazione e il transito di banconote denominate in franchi svizzeri o nella valuta ufficiale di uno Stato membro dell’UE:
+
+- a. a destinazione della Federazione Russa o per un uso nella Federazione Russa, a qualsiasi persona fisica o giuridica, qualsiasi organizzazione o qualsiasi impresa nella Federazione Russa, compresi il Governo e la Banca centrale della Federazione Russa sono vietati;
+- b. a destinazione dei territori designati di cui all’allegato 6 o per un uso in tali territori, a qualsiasi persona fisica o giuridica, qualsiasi organizzazione o qualsiasi impresa in tali territori sono vietati.
 
 <sup>2</sup>
 
-Il divieto di cui al capoverso 1 non si applica alla vendita, alla fornitura, all’esportazione e al transito di banconote denominate in franchi svizzeri o nella valuta ufficiale di uno Stato membro dell’UE se tale vendita, fornitura, esportazione o trasporto è necessario per:
+Il divieto di cui al capoverso 1 non si applica alla vendita, alla fornitura, all’esportazione e al transito di banconote denominate in franchi svizzeri o nella valuta ufficiale di uno Stato membro dell’UE destinate:
 
-- a. uso personale da parte di persone fisiche che si recano nella Federazione Russa o dei loro familiari stretti che li accompagnano; o
-- b. permettere l’esercizio di attività ufficiali di rappresentanze diplomatiche o consolari o di un’organizzazione internazionale nella Federazione Russa.
+- a. a uso personale da parte di persone fisiche che si recano nella Federazione Russa o nei territori designati di cui allegato 6;
+- b. all’esercizio di attività ufficiali di rappresentanze diplomatiche o consolari o di organizzazioni internazionali nella Federazione Russa;
+- c. all’esercizio di attività ufficiali di organizzazioni internazionali con sede nei territori designati di cui all’allegato 6 che godono di immunità conformemente al diritto internazionale;
+- d. alle attività della società civile e dei media che promuovono direttamente la democrazia, i diritti umani o lo Stato di diritto nella Federazione Russa o nei territori designati di cui all’allegato 6 e che ricevono finanziamenti pubblici dalla Svizzera, da uno Stato membro dello SEE o da un partner.
 
-###### Art. 28a[^239] Divieto di servizi di rating del credito
+###### Art. 28a[^278] Divieto di servizi di rating del credito
 
-<sup>1</sup> È vietato prestare servizi di rating del credito o fornire accesso a servizi in abbonamento in relazione ad attività di rating del credito a o in merito a qualsiasi cittadino russo o persona fisica residente nella Federazione Russa o a qualsiasi banca, impresa o organizzazione stabilita nella Federazione Russa.[^240]
+<sup>1</sup> È vietato prestare servizi di rating del credito o fornire accesso a servizi in abbonamento in relazione ad attività di rating del credito a o in merito a qualsiasi cittadino russo o persona fisica residente nella Federazione Russa o a qualsiasi banca, impresa o organizzazione stabilita nella Federazione Russa.[^279]
 
 <sup>2</sup> I divieti di cui al capoverso 1 non si applicano ai cittadini svizzeri, ai cittadini di uno Stato membro dello SEE o alle persone fisiche titolari di un permesso di soggiorno temporaneo o permanente in Svizzera o in uno Stato membro dello SEE
 
-###### Art. 28b[^241] Divieti relativi a imprese operanti nel settore dell’energia e nel settore minerario nella Federazione Russa
+###### Art. 28b[^280] Divieti relativi a imprese operanti nel settore dell’energia e nel settore minerario nella Federazione Russa
 
 <sup>1</sup>
 
 Le seguenti attività in relazione a imprese operanti nel settore dell’energia e nel settore minerario nella Federazione Russa sono vietate:
 
-- a.[^242] acquisire nuove partecipazioni o aumentare la partecipazione in qualsiasi persona giuridica, impresa o organizzazione costituita o registrata secondo il diritto di uno Stato esterno alla Svizzera o allo SEE e operante nel settore dell’energia o nel settore minerario nella Federazione Russa, inclusi i progetti in costruzione per la produzione di gas naturale liquefatto;
+- a.[^281] acquisire nuove partecipazioni o aumentare la partecipazione in qualsiasi persona giuridica, impresa o organizzazione costituita o registrata secondo il diritto di uno Stato esterno alla Svizzera o allo SEE e operante nel settore dell’energia o nel settore minerario nella Federazione Russa, inclusi i progetti in costruzione per la produzione di gas naturale liquefatto;
 - b. concedere o partecipare ad accordi destinati a concedere nuovi prestiti o crediti o fornire in altro modo finanziamenti, incluso capitale proprio, a qualsiasi persona giuridica, impresa o organizzazione costituita o registrata secondo il diritto di uno Stato esterno alla Svizzera e allo SEE e operante nel settore dell’energia o nel settore minerario nella Federazione Russa o per il finanziamento di tale persona giuridica, impresa o organizzazione;
 - c. costituire nuove imprese in partecipazione con persone giuridiche, imprese o organizzazioni costituite o registrate secondo il diritto di uno Stato esterno alla Svizzera o allo SEE e operanti nel settore dell’energia o nel settore minerario nella Federazione Russa;
 - d. prestare servizi d’investimento direttamente o indirettamente connessi alle attività di cui alle lettere a, b e c.
@@ -1143,18 +1262,18 @@ D’intesa con i servizi competenti del DFAE, del DATEC e del DFF, la SECO può 
 - a. sono necessarie per garantire l’approvvigionamento energetico della Svizzera o di uno Stato membro dello SEE in caso di grave penuria imminente o esistente e per trasportare petrolio e gas naturale, compresi i prodotti derivanti dalla raffinazione del petrolio, dalla Federazione Russa, o attraverso la Federazione Russa, in Svizzera o negli Stati membri dello SEE; oppure
 - b. riguardano una persona giuridica, un’impresa o un’organizzazione operante nel settore dell’energia nella Federazione Russa posseduta da un’impresa o un’organizzazione costituita o registrata secondo il diritto svizzero o di uno Stato membro dello SEE.
 
-<sup>2bis</sup> D’intesa con i servizi competenti del DFAE, del DATEC e del DFF, la SECO può autorizzare deroghe ai divieti relativi al settore dell’energia di cui al capoverso 1 lettera b se le attività previste di cui all’articolo 24*a* capoverso 2 lettera b sono necessarie per garantire il funzionamento di un progetto offshore in acque profonde relativo al gas nel Mar Mediterraneo in cui una banca, un’impresa o un’organizzazione di cui all’allegato 15 è azionista di minoranza da prima del 31 ottobre 2017, a condizione che il progetto sia sotto il controllo o la gestione, esclusivi o congiunti, di una persona giuridica registrata o costituita secondo il diritto svizzero o secondo il diritto di uno Stato membro dello SEE.[^243]
+<sup>2bis</sup> D’intesa con i servizi competenti del DFAE, del DATEC e del DFF, la SECO può autorizzare deroghe ai divieti relativi al settore dell’energia di cui al capoverso 1 lettera b se le attività previste di cui all’articolo 24*a* capoverso 2 lettera b sono necessarie per garantire il funzionamento di un progetto offshore in acque profonde relativo al gas nel Mar Mediterraneo in cui una banca, un’impresa o un’organizzazione di cui all’allegato 15 è azionista di minoranza da prima del 31 ottobre 2017, a condizione che il progetto sia sotto il controllo o la gestione, esclusivi o congiunti, di una persona giuridica registrata o costituita secondo il diritto svizzero o secondo il diritto di uno Stato membro dello SEE.[^282]
 
-<sup>3</sup> Il divieto di cui al capoverso 1 relativo al settore minerario non si applica alle attività che generano la maggior parte del loro valore finanziario dalla produzione di uno dei materiali di cui all’allegato 30 o che hanno come obiettivo principale tale produzione.
+<sup>3</sup> D’intesa con i servizi competenti del DFAE e del DFF, la SECO può autorizzare deroghe ai divieti relativi al settore minerario di cui al capoverso 1 per le attività che hanno come obiettivo primario l’estrazione di materiali di cui all’allegato 30 o che traggono il loro principale profitto dall’estrazione di tali materiali.[^283]
 
-###### Art. 28c[^244] Divieti di fornire sostegno alle istituzioni pubbliche
+###### Art. 28c[^284] Divieti di fornire sostegno alle istituzioni pubbliche
 
 <sup>1</sup>
 
 È vietato fornire sostegno diretto o indiretto, soprattutto mediante la concessione di mezzi finanziari o qualsiasi altro beneficio nell’ambito di un programma nazionale della Svizzera alle seguenti persone giuridiche, imprese o organizzazioni:
 
 - a. persone giuridiche, imprese o organizzazioni stabilite nella Federazione Russa;
-- b. persone giuridiche, imprese o organizzazioni di proprietà per oltre il 50 per cento di persone giuridiche, imprese od organizzazioni di cui alla lettera a.[^245]
+- b. persone giuridiche, imprese o organizzazioni di proprietà per oltre il 50 per cento di persone giuridiche, imprese od organizzazioni di cui alla lettera a.[^285]
 
 <sup>2</sup>
 
@@ -1163,16 +1282,16 @@ Il divieto di cui al capoverso 1 non si applica:
 - a. ad attività umanitarie, alla lotta contro emergenze di sanità pubblica, prevenzione o mitigazione urgente di un evento che potrebbe avere conseguenze gravi e rilevanti sulla salute e sulla sicurezza delle persone o sull’ambiente, o in risposta a catastrofi naturali;
 - b. ai programmi veterinari e fitosanitari;
 - c. alla cooperazione intergovernativa nei programmi spaziali e nell’ambito del reattore sperimentale termonucleare internazionale ITER;
-- d. alla cooperazione intergovernativa nell’ambito della Convenzione del 30 novembre 2009[^246] relativa alla costruzione e all’esercizio di un Impianto laser europeo a elettroni liberi a raggi X e della Convenzione del 16 dicembre 1998[^247] sulla costruzione e sulla gestione di un laboratorio europeo di radiazione di sincrotrone;
+- d. alla cooperazione intergovernativa nell’ambito della Convenzione del 30 novembre 2009[^286] relativa alla costruzione e all’esercizio di un Impianto laser europeo a elettroni liberi a raggi X e della Convenzione del 16 dicembre 1998[^287] sulla costruzione e sulla gestione di un laboratorio europeo di radiazione di sincrotrone;
 - e. alla gestione, alla manutenzione, alla disattivazione di impianti nucleari civili, alla gestione dei rifiuti radioattivi, all’approvvigionamento e al ritrattamento del combustibile e alla sicurezza delle capacità nucleari a uso civile, alla fornitura di materiale precursore per la produzione di radioisotopi medici e applicazioni mediche analoghe, nonché di tecnologie critiche per il controllo delle radiazioni ambientali, e alla cooperazione nucleare per fini civili, in particolare nel campo della ricerca e dello sviluppo;
 - f. ai programmi di mobilità e scambio per singole persone e a provvedimenti per la promozione di contatti interpersonali;
 - g. ai programmi per il clima e l’ambiente che non sono a sostegno della ricerca e dell’innovazione; oppure
 - h. alle attività necessarie per l’esercizio delle funzioni di rappresentanze diplomatiche e consolari della Svizzera e dei suoi partner o di organizzazioni internazionali nella Federazione Russa che godono di immunità conformemente al diritto internazionale;
-- i.[^248] all’attività delle camere di commercio, delle associazioni di imprese, dei centri culturali e di istruzione e dei programmi di scambio accademico della Svizzera o degli Stati membri dello SEE nella Federazione Russa;
-- j.[^249] alle attività della società civile che promuovono direttamente la democrazia, i diritti umani, lo Stato di diritto, il giornalismo indipendente o la lotta alla disinformazione nella Federazione Russa;
-- k.[^250] ai programmi della Svizzera o degli Stati membri dello SEE per l’assunzione di responsabilità storiche e per il sostegno alle minoranze etniche della Svizzera o degli Stati membri dello SEE nella Federazione Russa.
+- i.[^288] all’attività delle camere di commercio, delle associazioni di imprese, dei centri culturali e di istruzione e dei programmi di scambio accademico della Svizzera o degli Stati membri dello SEE nella Federazione Russa;
+- j.[^289] alle attività della società civile che promuovono direttamente la democrazia, i diritti umani, lo Stato di diritto, il giornalismo indipendente o la lotta alla disinformazione nella Federazione Russa;
+- k.[^290] ai programmi della Svizzera o degli Stati membri dello SEE per l’assunzione di responsabilità storiche e per il sostegno alle minoranze etniche della Svizzera o degli Stati membri dello SEE nella Federazione Russa.
 
-###### Art. 28d[^251] Divieti relativi ai trust
+###### Art. 28d[^291] Divieti relativi ai trust
 
 <sup>1</sup>
 
@@ -1184,9 +1303,9 @@ Il divieto di cui al capoverso 1 non si applica:
 - d. persone giuridiche, imprese od organizzazioni sotto il controllo di una persona fisica o giuridica, un’impresa o un’organizzazione di cui alle lettere a, b o c;
 - e. persone giuridiche, imprese od organizzazioni che agiscono per conto di una persona fisica o giuridica, un’impresa o un’organizzazione di cui alle lettere a, b, c o d.
 
-<sup>2</sup> È vietato agire, o provvedere affinché un’altra persona agisca, in qualità di trustee, azionista fiduciario (nominee shareholder), amministratore, segretario generale (secretary) o in funzione analoga, per un trust o un istituto giuridico affine di cui al capoverso 1.[^252]
+<sup>2</sup> È vietato agire, o provvedere affinché un’altra persona agisca, in qualità di trustee, azionista fiduciario (nominee shareholder), amministratore, segretario generale (secretary) o in funzione analoga, per un trust o un istituto giuridico affine di cui al capoverso 1.[^292]
 
-<sup>3</sup> I divieti di cui ai capoversi 1 e 2 non si applicano quando il trustor o il beneficiario è un cittadino svizzero, di uno Stato membro dello SEE o del Regno Unito o una persona fisica titolare di un permesso di soggiorno temporaneo o permanente in Svizzera, in uno Stato membro dello SEE o nel Regno Unito.[^253]
+<sup>3</sup> I divieti di cui ai capoversi 1 e 2 non si applicano quando il trustor o il beneficiario è un cittadino svizzero, di uno Stato membro dello SEE o del Regno Unito o una persona fisica titolare di un permesso di soggiorno temporaneo o permanente in Svizzera, in uno Stato membro dello SEE o nel Regno Unito.[^293]
 
 <sup>4</sup>
 
@@ -1194,82 +1313,88 @@ D’intesa con i servizi competenti del DFAE e del DFF, la SECO può autorizzare
 
 - a. attività umanitarie, quali la prestazione o l’agevolazione della prestazione di assistenza, tra cui forniture mediche, generi alimentari, il trasferimento di operatori umanitari e la relativa assistenza, o evacuazioni; o
 - b. attività della società civile che promuovono direttamente la democrazia, i diritti umani o lo Stato di diritto nella Federazione Russa;
-- c.[^254] la gestione di un trust o di istituti giuridici affini il cui scopo è amministrare fondi della previdenza professionale, contratti di assicurazione o piani di azionariato per i dipendenti oppure organizzazioni di utilità pubblica, club sportivi amatoriali o fondi per minorenni e adulti vulnerabili.
+- c.[^294] la gestione di un trust o di istituti giuridici affini il cui scopo è amministrare fondi della previdenza professionale, contratti di assicurazione o piani di azionariato per i dipendenti oppure organizzazioni di utilità pubblica, club sportivi amatoriali o fondi per minorenni e adulti vulnerabili.
 
 <sup>5</sup>
 
 D’intesa con i servizi competenti del DFAE e del DFF, la SECO può autorizzare deroghe al divieto di cui al capoverso 2 per consentire la prosecuzione di questi servizi per i seguenti motivi:
 
 - a. effettuare le transazioni necessarie per porre fine ai contratti stipulati prima del 28 aprile 2022 incompatibili con il presente articolo, purché tali transazioni siano state avviate prima del 30 maggio 2022 e concluse entro il 1° ottobre 2022;
-- b. per motivi diversi da quelli di cui alla lettera a, purché i prestatori di servizi non accettino direttamente o indirettamente averi o risorse economiche da parte delle persone di cui al capoverso 1, non li mettano loro a disposizione o non procurino loro altri vantaggi derivanti dai valori patrimoniali collocati in un trust o in un istituto giuridico affine.[^255]
+- b. per motivi diversi da quelli di cui alla lettera a, purché i prestatori di servizi non accettino direttamente o indirettamente averi o risorse economiche da parte delle persone di cui al capoverso 1, non li mettano loro a disposizione o non procurino loro altri vantaggi derivanti dai valori patrimoniali collocati in un trust o in un istituto giuridico affine.[^295]
 
-###### Art. 28e[^256] Divieti concernenti servizi e software [^257]
+###### Art. 28e[^296] Divieti concernenti servizi e software [^297]
 
-<sup>1</sup> È vietata la fornitura diretta e indiretta di servizi nei settori della revisione contabile, comprese la revisione legale dei conti, la contabilità e la consulenza fiscale, nonché di consulenze aziendali e in materia di pubbliche relazioni al Governo della Federazione Russa o alle persone giuridiche, imprese o organizzazioni stabilite nella Federazione Russa.
+<sup>1</sup> È vietata la fornitura diretta e indiretta di servizi nei settori della revisione contabile, comprese la revisione legale dei conti, la contabilità e la consulenza fiscale, nonché di consulenze aziendali e in materia di pubbliche relazioni al Governo della Federazione Russa o alle persone giuridiche, imprese o organizzazioni stabilite nella Federazione Russa o nei territori designati di cui allegato 6.[^298]
 
-<sup>1bis</sup> È vietato fornire direttamente o indirettamente servizi di architettura e di ingegneria, nonché servizi di consulenza giuridica e informatica al Governo della Federazione Russa o alle persone giuridiche, imprese o organizzazioni stabilite nella Federazione Russa.[^258]
+<sup>1bis</sup> È vietata la fornitura diretta o indiretta di servizi nei settori dell’edilizia, dell’architettura e dell’ingegneria, nonché di servizi di consulenza giuridica e informatica al Governo della Federazione Russa o alle persone giuridiche, imprese o organizzazioni stabilite nella Federazione Russa o nei territori designati di cui allegato 6.[^299]
 
-<sup>1ter</sup> È vietata la fornitura diretta e indiretta di servizi di ricerca di mercato e sondaggi di opinione, servizi tecnici di prova e analisi nonché servizi pubblicitari al Governo della Federazione Russa o alle persone giuridiche, imprese o organizzazioni stabilite nella Federazione Russa.[^259]
+<sup>1ter</sup> È vietata la fornitura diretta e indiretta di servizi di ricerca di mercato e sondaggi di opinione, servizi tecnici di prova e analisi nonché servizi pubblicitari al Governo della Federazione Russa o alle persone giuridiche, imprese o organizzazioni stabilite nella Federazione Russa.[^300]
 
-<sup>1quater</sup> Sono vietati la vendita, la fornitura, l’esportazione e la messa a disposizione di software gestionali per le imprese e di software di progettazione e fabbricazione industriali di cui all’allegato 32 al governo della Federazione Russa o a persone giuridiche, imprese o organizzazioni stabilite nella Federazione Russa nonché il trasporto e il transito di tali beni attraverso la Svizzera.[^260]
+<sup>1quater</sup> Sono vietati la vendita, la fornitura, l’esportazione, il trasporto e la messa a disposizione di software gestionali per le imprese e di software di progettazione e fabbricazione industriali di cui all’allegato 32 al Governo della Federazione Russa o a persone giuridiche, imprese o organizzazioni stabilite nella Federazione Russa o nei territori designati di cui allegato 6 nonché il transito di tali software attraverso la Svizzera.[^301]
 
-<sup>1quinquies</sup> È vietata la fornitura di servizi di ogni genere, compresi i servizi finanziari, l’intermediazione, l’assistenza tecnica e la messa a disposizione di mezzi finanziari, in relazione con i servizi o i software di cui ai capoversi 1–1<sup>quater</sup> o in relazione con la vendita, l’esportazione, il transito, il trasporto o la messa a disposizione di tali servizi o software a destinazione della Federazione Russa o per un uso nella Federazione Russa.[^261]
+<sup>1quinquies</sup> È vietata la fornitura di servizi di ogni genere, compresi i servizi finanziari, l’intermediazione, l’assistenza tecnica e la messa a disposizione di mezzi finanziari, in relazione con i servizi o i software di cui ai capoversi 1–1<sup>quater</sup> o in relazione con la vendita, l’esportazione, il transito, il trasporto o la messa a disposizione di tali servizi o software a destinazione della Federazione Russa o per un uso nella Federazione Russa o nei territori designati di cui allegato 6.[^302]
+
+<sup>1sexies</sup> È vietata la fornitura diretta e indiretta di servizi nel settore della contabilità a persone giuridiche, organismi od organizzazioni nei territori designati di cui allegato 6.[^303]
+
+<sup>1septies</sup> È vietato vendere, direttamente o indirettamente, dare in licenza o altrimenti trasferire diritti di proprietà intellettuale o segreti commerciali, così come riconoscere diritti di accesso o di riutilizzo di materiale o informazioni che sono tutelati da diritti di proprietà intellettuale o che costituiscono segreti commerciali in relazione ai beni di cui al capoverso 1<sup>quater</sup> o in relazione alla fornitura, alla fabbricazione, alla manutenzione e all’uso di tali beni, al Governo della Federazione Russa, a persone giuridiche, imprese od organizzazioni nella Federazione Russa o nei territori designati di cui allegato 6 o per un uso nella Federazione Russa o nei territori designati di cui allegato 6.[^304]
 
 <sup>2</sup>
 
-I divieti di cui ai capoversi 1–1quinquies non si applicano:[^262]
+I divieti di cui ai capoversi 1–1quinquies non si applicano:[^305]
 
-- a.[^263] ai servizi e ai software destinati all’uso esclusivo da parte di persone giuridiche, imprese o organizzazioni stabilite nella Federazione Russa di proprietà o sotto il controllo, esclusivo o congiunto, di persone giuridiche, imprese od organizzazioni costituite o registrate secondo il diritto svizzero, il diritto di uno Stato membro dello SEE o il diritto di un partner;
-- b. alle attività umanitarie, quali la prestazione o l’agevolazione di prestazioni di assistenza, tra cui forniture mediche, generi alimentari, il trasferimento di operatori umanitari e la relativa assistenza o evacuazione, purché tali attività siano svolte da organismi pubblici o da imprese e organizzazioni che ricevono un finanziamento dalla Confederazione per svolgere attività umanitarie.[^264]
+- a.[^306] ai servizi e ai software destinati all’uso esclusivo da parte di persone giuridiche, imprese o organizzazioni stabilite nella Federazione Russa di proprietà o sotto il controllo, esclusivo o congiunto, di persone giuridiche, imprese od organizzazioni costituite o registrate secondo il diritto svizzero, il diritto di uno Stato membro dello SEE o il diritto di un partner;
+- b. alle attività umanitarie, quali la prestazione o l’agevolazione di prestazioni di assistenza, tra cui forniture mediche, generi alimentari, il trasferimento di operatori umanitari e la relativa assistenza o evacuazione, purché tali attività siano svolte da organismi pubblici o da imprese e organizzazioni che ricevono un finanziamento dalla Confederazione per svolgere attività umanitarie.[^307]
 
 <sup>2bis</sup>
 
 I divieti di cui ai capoversi 1 e 1bis non si applicano:
 
 - a. ai servizi necessari per avvalersi del diritto alla difesa nei procedimenti giudiziari e del diritto a un ricorso effettivo;
-- b. ai servizi necessari per garantire l’accesso a procedimenti giudiziari, amministrativi o arbitrali in Svizzera, in uno Stato membro dello SEE o nel Regno Unito oppure per il riconoscimento o l’esecuzione di una sentenza o di un lodo arbitrale resi in Svizzera, in uno Stato membro dello SEE o nel Regno Unito.[^265]
+- b. ai servizi necessari per garantire l’accesso a procedimenti giudiziari, amministrativi o arbitrali in Svizzera, in uno Stato membro dello SEE o nel Regno Unito oppure per il riconoscimento o l’esecuzione di una sentenza o di un lodo arbitrale resi in Svizzera, in uno Stato membro dello SEE o nel Regno Unito.[^308]
 
 <sup>2ter</sup>
 
-I divieti di cui ai capoversi 1<sup>bis</sup>–1<sup>quater</sup> non si applicano ai servizi e ai software necessari per:[^266]
+I divieti di cui ai capoversi 1<sup>bis</sup>–1<sup>quater</sup> non si applicano ai servizi e ai software necessari per:[^309]
 
 - a. la lotta contro emergenze di sanità pubblica;
 - b. la prevenzione o la mitigazione urgente di un evento che potrebbe avere conseguenze gravi e rilevanti sulla salute e sulla sicurezza delle persone o sull’ambiente;
-- c. gestire le catastrofi naturali.[^267]
+- c. gestire le catastrofi naturali.[^310]
 
-<sup>2quater</sup> …[^268]
+<sup>2quater</sup> …[^311]
 
 <sup>3</sup>
 
-D’intesa con i servizi competenti del DFAE e del DFF, la SECO può autorizzare deroghe ai divieti di cui ai capoversi 1–1quinquies per i servizi e i software necessari per:[^269]
+D’intesa con i servizi competenti del DFAE e del DFF, la SECO può autorizzare deroghe ai divieti di cui ai capoversi 1–1quinquies per i servizi e i software necessari per:[^312]
 
 - a. attività umanitarie, quali la prestazione o l’agevolazione della prestazione di assistenza, tra cui forniture mediche, generi alimentari, il trasferimento di operatori umanitari e la relativa assistenza, o evacuazioni;
-- b. attività della società civile che promuovono direttamente la democrazia, i diritti umani o lo Stato di diritto nella Federazione Russa;
-- c.[^270] l’esercizio delle funzioni di rappresentanze diplomatiche e consolari della Svizzera e dei suoi partner o di organizzazioni internazionali nella Federazione Russa che godono di immunità conformemente al diritto internazionale;
-- d.[^271] garantire l’approvvigionamento energetico della Svizzera o di uno Stato membro dello SEE in caso di grave penuria imminente o esistente;
-- e.[^272] l’acquisto, l’importazione o il trasporto in Svizzera o in uno Stato membro dello SEE di titanio, alluminio, rame, nichel, palladio e minerali di ferro;
-- f.[^273] garantire il funzionamento di infrastrutture, hardware e software critici per la salute e la sicurezza delle persone o per la sicurezza dell’ambiente;
-- g.[^274] la costituzione, la gestione, la manutenzione, l’approvvigionamento e il ritrattamento del combustibile e la sicurezza delle capacità nucleari a uso civile, nonché la continuazione della progettazione, della costruzione e dell’attivazione necessaria per il completamento degli impianti nucleari civili, la fornitura di materiale precursore per la produzione di radioisotopi medici e applicazioni mediche analoghe, o di tecnologie critiche per il controllo delle radiazioni ambientali, e la cooperazione nucleare per fini civili, in particolare nel settore della ricerca e dello sviluppo;
-- h.[^275]
+- b.[^313] attività della società civile che promuovono direttamente la democrazia, i diritti umani o lo Stato di diritto nella Federazione Russa o nei territori designati di cui allegato 6;
+- c.[^314] l’esercizio delle funzioni di rappresentanze diplomatiche e consolari della Svizzera e dei suoi partner o di organizzazioni internazionali che godono di immunità conformemente al diritto internazionale nella Federazione Russa o nei territori designati di cui allegato 6;
+- d.[^315] garantire l’approvvigionamento energetico della Svizzera o di uno Stato membro dello SEE in caso di grave penuria imminente o esistente;
+- e.[^316] l’acquisto, l’importazione o il trasporto in Svizzera o in uno Stato membro dello SEE di titanio, alluminio, rame, nichel, palladio e minerali di ferro;
+- f.[^317] garantire il funzionamento di infrastrutture, hardware e software critici per la salute e la sicurezza delle persone o per la sicurezza dell’ambiente;
+- g.[^318] la costituzione, la gestione, la manutenzione, l’approvvigionamento e il ritrattamento del combustibile e la sicurezza delle capacità nucleari a uso civile, nonché la continuazione della progettazione, della costruzione e dell’attivazione necessaria per il completamento degli impianti nucleari civili, la fornitura di materiale precursore per la produzione di radioisotopi medici e applicazioni mediche analoghe, o di tecnologie critiche per il controllo delle radiazioni ambientali, e la cooperazione nucleare per fini civili, in particolare nel settore della ricerca e dello sviluppo;
+- h.[^319]
   la fornitura di servizi da parte di operatori di telecomunicazioni in Svizzera o in uno Stato membro dello SEE necessari per:
   - 1. il funzionamento, la manutenzione e la sicurezza, compresa la cibersicurezza, dei servizi di comunicazione elettronica nella Federazione Russa, in Ucraina, in Svizzera o in uno Stato membro dello SEE, tra la Federazione Russa o l’Ucraina e la Svizzera o uno Stato membro dello SEE, o
   - 2. i servizi dei centri di dati in Svizzera o in uno Stato membro dello SEE.
 
-<sup>4</sup> D’intesa con i servizi competenti del DFAE e del DFF, la SECO può autorizzare deroghe ai divieti di cui ai capoversi 1–1<sup>bis</sup> per i servizi necessari per l’istituzione, la certificazione o la valutazione di un sistema secondo l’articolo 15 capoverso 10.[^276]
+<sup>3bis</sup> D’intesa con i servizi competenti del DFAE e del DFF, la SECO può autorizzare deroghe ai divieti di cui al capoverso 1<sup>bis</sup>, purché tali servizi siano necessari per l’attività di una rappresentanza consolare o diplomatica della Federazione Russa in Svizzera o in uno Stato membro dello SEE.[^320]
 
-<sup>5</sup> D’intesa con i servizi competenti del DFAE e del DFF, la SECO può autorizzare deroghe ai divieti di cui al capoverso 1<sup>quater</sup>, purché i software siano necessari per il contributo di cittadini russi a progetti di open source internazionali.[^277]
+<sup>4</sup> D’intesa con i servizi competenti del DFAE e del DFF, la SECO può autorizzare deroghe ai divieti di cui ai capoversi 1–1<sup>bis</sup> per i servizi necessari per l’istituzione, la certificazione o la valutazione di un sistema secondo l’articolo 15 capoverso 10.[^321]
 
-<sup>6</sup> Le persone giuridiche, le imprese o le organizzazioni notificano alla SECO entro il 31 luglio 2024 i servizi e i software che forniscono o mettono a disposizione conformemente al capoverso 2 lettera a; successivamente lo notificano con cadenza semestrale.[^278]
+<sup>5</sup> D’intesa con i servizi competenti del DFAE e del DFF, la SECO può autorizzare deroghe ai divieti di cui al capoverso 1<sup>quater</sup>, purché i software siano necessari per il contributo di cittadini russi a progetti di open source internazionali nella Federazione Russa o di cittadini ucraini nei territori designati di cui allegato 6.[^322]
 
-<sup>7</sup> Le notifiche devono contenere il nome dei beneficiari e dettagli sul tipo e sul valore dei servizi o dei software in questione.[^279]
+<sup>6</sup> Le persone giuridiche, le imprese o le organizzazioni notificano alla SECO entro il 31 luglio 2024 i servizi e i software che forniscono o mettono a disposizione conformemente al capoverso 2 lettera a; successivamente lo notificano con cadenza semestrale.[^323]
 
-###### Art. 28f[^280] Divieto di condizionare infrastrutture critiche
+<sup>7</sup> Le notifiche devono contenere il nome dei beneficiari e dettagli sul tipo e sul valore dei servizi o dei software in questione.[^324]
+
+###### Art. 28f[^325] Divieto di condizionare infrastrutture critiche
 
 <sup>1</sup> È vietato far esercitare a cittadini russi e a persone fisiche residenti in Russia funzioni negli organi direttivi dei proprietari o degli operatori di infrastrutture critiche.
 
 <sup>2</sup> Il divieto di cui al capoverso 1 non si applica all’esercizio delle funzioni di cui al capoverso 1 da parte di persone che hanno la cittadinanza esclusiva o condivisa della Svizzera, di uno Stato membro dello SEE o del Regno Unito.
 
-###### Art. 28g[^281] Divieto di accettare donazioni dal governo russo
+###### Art. 28g[^326] Divieto di accettare donazioni dal governo russo
 
 <sup>1</sup>
 
@@ -1297,21 +1422,28 @@ Il divieto di cui al capoverso 1 non si applica alle donazioni, ai benefici econ
 
 <sup>2</sup>
 
-La Segreteria di Stato della migrazione (SEM), o il DFAE nel quadro della sua competenza di cui all’articolo 38 dell’ordinanza del 15 agosto 2018[^282] concernente l’entrata e il rilascio del visto, può concedere deroghe:
+La Segreteria di Stato della migrazione (SEM), o il DFAE nel quadro della sua competenza di cui all’articolo 38 dell’ordinanza del 15 agosto 2018[^327] concernente l’entrata e il rilascio del visto, può concedere deroghe:
 
 - a. per motivi umanitari comprovati;
 - b. se la persona in questione si sposta per partecipare a conferenze internazionali o a un dialogo politico riguardanti la situazione in Ucraina; oppure
 - c. per tutelare interessi svizzeri.
 
-###### Art. 29a[^283] Traffico aereo
+###### Art. 29a[^328] Traffico aereo
 
 <sup>1</sup>
 
 È vietato decollare o atterrare sul territorio della Svizzera o sorvolare il territorio svizzero:
 
 - a. per i veicoli aerei di vettori aerei di compagnie aeree della Federazione Russa con una licenza di esercizio o una licenza equivalente rilasciata dalle autorità della Federazione Russa, anche per i veicoli aerei utilizzati da queste imprese nell’ambito di accordi di ripartizione di codici (*code sharing*) o di accordi di prenotazione di capacità (*blocked space*);
-- b.[^284] per i veicoli aerei registrati nella Federazione Russa o che sono di proprietà, noleggiati o altrimenti controllati da persone fisiche o giuridiche, organizzazioni o organismi russi.
-- c.[^285] per i veicoli aerei utilizzati per voli non di linea e per i quali una persona fisica o giuridica, un’organizzazione o un organismo russo sia in grado di stabilire il luogo o l’orario di decollo o atterraggio.
+- b.[^329] per i veicoli aerei registrati nella Federazione Russa o che sono di proprietà, noleggiati o altrimenti controllati da persone fisiche o giuridiche, organizzazioni o organismi russi.
+- c.[^330] per i veicoli aerei utilizzati per voli non di linea e per i quali una persona fisica o giuridica, un’organizzazione o un organismo russo sia in grado di stabilire il luogo o l’orario di decollo o atterraggio.
+
+<sup>1bis</sup>
+
+È vietato decollare o atterrare sul territorio della Svizzera o sorvolare il territorio svizzero:
+
+- a. per le compagnie aeree di cui all’allegato 35;
+- b. per le organizzazioni detenute o controllate da una compagnia aerea di cui alla lettera a.[^331]
 
 <sup>2</sup>
 
@@ -1320,35 +1452,39 @@ Sono esenti dal divieto di cui al capoverso 1:
 - a. voli per scopi umanitari;
 - b. voli di ricerca e salvataggio;
 - c. voli di rimpatrio una tantum di veicoli aerei in leasing con la relativa autorizzazione dell’Ufficio federale dell’aviazione civile (UFAC);
-- d. sorvoli e atterraggi in situazioni di emergenza;
-- e. voli di aerei militari e altri veicoli aerei di Stato stranieri con autorizzazione (diplomatic clearance) conformemente all’articolo 4 dell’ordinanza del 23 marzo 2005[^286] concernente la salvaguardia della sovranità sullo spazio aereo;
-- f.[^287] veicoli aerei con un numero massimo di quattro posti a sedere e massa massima al decollo non superiore a 2000 kg, a condizione che siano utilizzati per voli privati e non aziendali effettuati nel territorio della Svizzera a fini ricreativi o in vista del rilascio di licenze di pilota privato e relative abilitazioni mediante operatori di formazione sul territorio della Svizzera.
+- d.[^332] ...
+- e. voli di aerei militari e altri veicoli aerei di Stato stranieri con autorizzazione (diplomatic clearance) conformemente all’articolo 4 dell’ordinanza del 23 marzo 2005[^333] concernente la salvaguardia della sovranità sullo spazio aereo;
+- f.[^334] veicoli aerei con un numero massimo di quattro posti a sedere e massa massima al decollo non superiore a 2000 kg, a condizione che siano utilizzati per voli privati e non aziendali effettuati nel territorio della Svizzera a fini ricreativi o in vista del rilascio di licenze di pilota privato e relative abilitazioni mediante operatori di formazione sul territorio della Svizzera.
 
-<sup>3</sup> Previa consultazione degli organi competenti della SECO e del DFAE, l’UFAC può concedere ulteriori deroghe al divieto di cui al capoverso 1 per salvaguardare gli interessi della Svizzera o per altri scopi conformi agli obiettivi della presente ordinanza.
+<sup>2bis</sup> Il divieto di cui ai capoversi 1 e 1<sup>bis</sup> non si applica ai sorvoli e agli atterraggi in situazioni di emergenza.[^335]
 
-<sup>4</sup> Gli operatori aerei che effettuano voli non di linea tra la Federazione Russa e la Svizzera, inclusi i voli attraverso un Paese terzo, devono comunicare all’UFAC tutte le informazioni relative al volo con almeno 48 ore di anticipo.[^288]
+<sup>3</sup> D’intesa con i servizi competenti della SECO e del DFAE, l’UFAC può concedere ulteriori deroghe al divieto di cui ai capoversi 1 e 1<sup>bis</sup> per salvaguardare interessi della Svizzera o per altri scopi conformi agli obiettivi della presente ordinanza.[^336]
+
+<sup>3bis</sup> D’intesa con i servizi competenti della SECO e del DFAE, l’UFAC può concedere ulteriori deroghe al divieto di cui al capoverso 1 per l’esercizio di un sistema aeromobile senza equipaggio impiegato nella categoria aperta conformemente all’allegato dell’Accordo del 21 giugno 1999[^337] tra la Confederazione Svizzera e la Comunità europea sul trasporto aereo, purché sia utilizzato per voli privati, non commerciali e non aziendali effettuati nel territorio e nello spazio aereo della Svizzera a fini ricreativi.[^338]
+
+<sup>4</sup> Gli operatori aerei che effettuano voli non di linea tra la Federazione Russa e la Svizzera, inclusi i voli attraverso un Paese terzo, devono comunicare all’UFAC tutte le informazioni relative al volo con almeno 48 ore di anticipo.[^339]
 
 <sup>5</sup>
 
 Gli operatori aerei di cui al capoverso 1 lettera c devono comunicare all’UFAC, su sua richiesta ed entro il termine da esso stabilito, tutte le informazioni relative al volo prima dell’atterraggio o del decollo in Svizzera o prima del sorvolo della Svizzera, in particolare:
 
 - a. informazioni sull’effettivo proprietario del veicolo aereo e, se del caso, sulla persona fisica o giuridica, sull’organizzazione o sull’organismo che ha noleggiato il veicolo aereo;
-- b. una dichiarazione generale, la lista dei passeggeri o un documento ufficiale contenente il nome completo, la data di nascita, il luogo di nascita e la nazionalità di ciascun passeggero e di ciascun componente dell’equipaggio.[^289]
+- b. una dichiarazione generale, la lista dei passeggeri o un documento ufficiale contenente il nome completo, la data di nascita, il luogo di nascita e la nazionalità di ciascun passeggero e di ciascun componente dell’equipaggio.[^340]
 
-###### Art. 29b[^290] Divieti relativi alla pubblicità su alcuni media russi
+###### Art. 29b[^341] Divieti relativi alla pubblicità su alcuni media russi
 
 È vietato commissionare pubblicità o fungere da intermediario per la pubblicità di prodotti o servizi che viene trasmessa o diffusa in programmi radiofonici o televisivi o in altri contenuti elettronici creati o trasmessi da una persona giuridica, un’impresa o un’organizzazione di cui all’allegato 25. Questo vale a prescindere dal mezzo di trasmissione o di diffusione dei contenuti.
 
-###### Art 29c[^291] Divieti relativi agli appalti pubblici
+###### Art 29c[^342] Divieti relativi agli appalti pubblici
 
 <sup>1</sup>
 
-I committenti di appalti pubblici che rientrano nell’ambito di applicazione dei trattati internazionali in virtù dell’articolo 4 capoversi 1 e 2 della legge federale del 21 giugno 2019<sup>[^292]</sup> sugli appalti pubblici (LAPub), dell’articolo 8 capoverso 1 del Concordato intercantonale del 25 novembre 1994/15 marzo 2001[^293] sugli appalti pubblici (CIAP 2001) e dell’articolo 4 capoversi 1 e 2 del Concordato intercantonale del 15 novembre 2019[^294] sugli appalti pubblici (CIAP 2019) hanno il divieto, a partire dai valori soglia indicati nei trattati internazionali, di aggiudicare appalti pubblici secondo l’articolo 8 LAPub, l’articolo 6 CIAP 2001 e l’articolo 8 CIAP 2019 a:
+I committenti di appalti pubblici che rientrano nell’ambito di applicazione dei trattati internazionali in virtù dell’articolo 4 capoversi 1 e 2 della legge federale del 21 giugno 2019[^343] sugli appalti pubblici (LAPub), dell’articolo 8 capoverso 1 del Concordato intercantonale del 25 novembre 1994 / 15 marzo 2001[^344] sugli appalti pubblici (CIAP 2001) e dell’articolo 4 capoversi 1 e 2 del Concordato intercantonale del 15 novembre 2019[^345] sugli appalti pubblici (CIAP 2019) hanno il divieto, a partire dai valori soglia indicati nei trattati internazionali, di aggiudicare appalti pubblici secondo l’articolo 8 LAPub, l’articolo 6 CIAP 2001 e l’articolo 8 CIAP 2019 a:
 
 - a. un cittadino russo o una persona fisica residente nella Federazione Russa;
 - b. una persona giuridica, un’impresa o un’organizzazione stabilita nella Federazione Russa;
 - c. una persona giuridica, un’impresa o un’organizzazione direttamente o indirettamente detenuta per oltre il 50 per cento da una persona fisica o giuridica, un’impresa o un’organizzazione di cui alle lettere a o b;
-- d. una persona giuridica, un’impresa o un’organizzazione che agisce per conto o sotto la direzione di una persona fisica o giuridica, un’impresa o un’organizzazione di cui alle lettere a, b o c.
+- d.[^346] una persona fisica o giuridica, un’impresa o un’organizzazione che agisce per conto o sotto la direzione di una persona fisica o giuridica, un’impresa o un’organizzazione di cui alle lettere a, b o c.
 
 <sup>2</sup> Ai committenti di appalti pubblici di cui al capoverso 1 è vietato concludere contratti di appalti pubblici che rientrano nell’ambito di applicazione del capoverso 1 con le persone fisiche o giuridiche, le imprese o le organizzazioni di cui al capoverso 1 lettere a–d.
 
@@ -1379,30 +1515,31 @@ D’intesa con i servizi competenti del DFAE e del DFF, la SECO può autorizzare
 
 <sup>9</sup> I committenti di cui al capoverso 7 e i Cantoni di cui al capoverso 8 segnalano alla SECO i casi di applicazione del capoverso 3.
 
-###### Art. 29d[^295] Divieti in relazione con determinate decisioni di tribunali russi
+###### Art. 29d[^347] Divieti in relazione con determinate decisioni di tribunali russi
 
-<sup>1</sup> Non sono riconosciuti, attuati o eseguiti decisioni, ordinanze, decreti, sentenze e altre decisioni giudiziarie adottati conformemente o in combinato disposto con l’articolo 248 del codice di procedura arbitrale della Federazione russa o di disposizioni russe equivalenti.
+<sup>1</sup> Non sono riconosciuti, attuati o eseguiti ordinanze, decreti, decisioni, sentenze e altre decisioni giudiziarie adottati conformemente o in combinato disposto con gli articoli 248.1 e 248.2 del codice di procedura arbitrale della Federazione russa o di disposizioni russe equivalenti.
 
-<sup>2</sup> Non sono eseguite richieste di assistenza giudiziaria in materia penale in relazione a una presunta violazione di decisioni, ordinanze, decreti, sentenze o altre decisioni giudiziarie di cui al capoverso 1.
+<sup>2</sup> Non sono eseguite richieste di assistenza giudiziaria in materia penale in relazione a una presunta violazione di ordinanze, decreti, decisioni, sentenze o altre decisioni giudiziarie di cui al capoverso 1.
 
-<sup>3</sup> Non sono riconosciute o eseguite pene o altre sanzioni secondo il codice penale russo in relazione a una presunta violazione di decisioni, ordinanze, decreti, sentenze o altre decisioni giudiziarie di cui al capoverso 1.
+<sup>3</sup> Non sono riconosciute o eseguite pene o altre sanzioni secondo il codice penale russo in relazione a una presunta violazione di ordinanze, decreti, decisioni, sentenze o altre decisioni giudiziarie di cui al capoverso 1.
 
 ###### Art. 30 Divieto di soddisfare determinati crediti
 
-È vietato soddisfare i crediti su un contratto o un affare la cui esecuzione è stata impedita da o sulla quale hanno inciso, direttamente o indirettamente, misure imposte dalla presente ordinanza, dall’ordinanza del 27 agosto 2014[^296] che istituisce provvedimenti in relazione alla situazione in Ucraina o dall’ordinanza del 2 aprile 2014[^297] che istituisce provvedimenti per impedire l’aggiramento delle sanzioni internazionali in relazione alla situazione in Ucraina; questo divieto si applica ai crediti detenuti da:
+È vietato soddisfare i crediti su un contratto o un affare la cui esecuzione è stata impedita da o sulla quale hanno inciso, direttamente o indirettamente, misure imposte dalla presente ordinanza, dall’ordinanza del 27 agosto 2014[^348] che istituisce provvedimenti in relazione alla situazione in Ucraina o dall’ordinanza del 2 aprile 2014[^349] che istituisce provvedimenti per impedire l’aggiramento delle sanzioni internazionali in relazione alla situazione in Ucraina; questo divieto si applica ai crediti detenuti da:
 
-- a.[^298] persone giuridiche, imprese od organizzazioni elencate negli allegati della presente ordinanza;
-- a<sup>bis</sup>.[^299] persone giuridiche, imprese od organizzazioni stabilite fuori dalla Svizzera e dagli Stati membri dello SEE i cui diritti di proprietà sono direttamente o indirettamente detenuti per oltre il 50 per cento da persone giuridiche, imprese od organizzazioni elencate negli allegati della presente ordinanza;
+- a.[^350] persone giuridiche, imprese od organizzazioni elencate negli allegati della presente ordinanza;
+- a<sup>bis</sup>.[^351] persone giuridiche, imprese od organizzazioni stabilite fuori dalla Svizzera e dagli Stati membri dello SEE i cui diritti di proprietà sono direttamente o indirettamente detenuti per oltre il 50 per cento da persone giuridiche, imprese od organizzazioni elencate negli allegati della presente ordinanza;
 - b. qualsiasi altra persona fisica, impresa o organizzazione russa;
-- c.[^300] una persona fisica, impresa o organizzazione che agisce per conto o sotto la direzione di una persona fisica, impresa o organizzazione di cui alle lettere a, a<sup>bis</sup> o b.
+- b<sup>bis</sup>.[^352] persone fisiche, imprese od organizzazioni nei territori designati di cui allegato 6;
+- c.[^353] persone fisiche, imprese od organizzazioni che agiscono per conto o sotto la direzione di una persona fisica, impresa od organizzazione di cui alle lettere a–b<sup>bis</sup>.
 
-# Sezione 4a:[^301] Deroghe riguardanti i disinvestimenti dalla Federazione Russa
+# Sezione 4a:[^354] Deroghe riguardanti i disinvestimenti dalla Federazione Russa
 
 ###### Art. 30a Deroghe ai divieti riguardanti l’importazione, la vendita, la fornitura, il transito e il trasporto di beni
 
 <sup>1</sup>
 
-La SECO può autorizzare fino al 31 dicembre 2025 deroghe ai divieti di cui agli articoli 4, 5, 9, 9*a*, 9*b*, 10, 11, 11*a* e 14*b* per la vendita, la fornitura, il transito o il trasporto dei beni e delle tecnologie elencati nei corrispondenti allegati 1, 3, 4, 5, 16, 18, 19 e 23 e dei beni di cui all’allegato 2 OBDI[^302] nonché la vendita, la cessione in licenza o il trasferimento in altro modo di diritti di proprietà intellettuale o di segreti commerciali, così come il riconoscimento di diritti di accesso o di riutilizzo di materiale o informazioni in relazione ai beni e alle tecnologie di cui sopra, che sono tutelati da diritti di proprietà intellettuale o che costituiscono segreti commerciali, a condizione che:[^303]
+La SECO può autorizzare fino al 31 dicembre 2025 deroghe ai divieti di cui agli articoli 4, 5, 9, 9*a*, 9*b*, 10, 11, 11*a* e 14*b* per la vendita, la fornitura, il transito o il trasporto dei beni e delle tecnologie elencati nei corrispondenti allegati 1, 3, 4, 5, 16, 18, 19 e 23 e dei beni di cui all’allegato 2 OBDI[^355] nonché la vendita, la cessione in licenza o il trasferimento in altro modo di diritti di proprietà intellettuale o di segreti commerciali, così come il riconoscimento di diritti di accesso o di riutilizzo di materiale o informazioni in relazione ai beni e alle tecnologie di cui sopra, che sono tutelati da diritti di proprietà intellettuale o che costituiscono segreti commerciali, a condizione che:[^356]
 
 - a. tali attività siano strettamente necessarie per disinvestire dalla Federazione Russa o per liquidare attività commerciali nella Federazione Russa;
 - b.
@@ -1417,15 +1554,15 @@ La SECO può autorizzare fino al 31 dicembre 2025 deroghe ai divieti di cui agli
 
 <sup>2bis</sup>
 
-La SECO può autorizzare fino al 31 dicembre 2025 deroghe ai divieti di cui all’articolo 11 per la vendita, la fornitura, il transito o il trasporto dei beni elencati nell’allegato 5, a condizione che tali attività siano strettamente necessarie per disinvestire da una joint venture:[^304]
+La SECO può autorizzare fino al 31 dicembre 2025 deroghe ai divieti di cui all’articolo 11 per la vendita, la fornitura, il transito o il trasporto dei beni elencati nell’allegato 5, a condizione che tali attività siano strettamente necessarie per disinvestire da una joint venture:[^357]
 
 - a. che gestisce un’infrastruttura di gasdotti tra la Federazione Russa e Paesi terzi;
 - b. che è stata costituita o registrata secondo il diritto svizzero o secondo il diritto di uno Stato membro dello SEE prima del 3 marzo 2022; e
-- c. cui partecipa una persona giuridica russa, un’organizzazione russa o un organismo russo.[^305]
+- c. cui partecipa una persona giuridica russa, un’organizzazione russa o un organismo russo.[^358]
 
 <sup>3</sup>
 
-La SECO può autorizzare deroghe ai divieti di cui agli articoli 14*a*e 14*c* per l’importazione, il transito e il trasporto dei beni di cui agli allegati 17 e 20 fino al 31 dicembre 2025, a condizione che:[^306]
+La SECO può autorizzare deroghe ai divieti di cui agli articoli 14*a*e 14*c* per l’importazione, il transito e il trasporto dei beni di cui agli allegati 17 e 20 fino al 31 dicembre 2025, a condizione che:[^359]
 
 - a. tali attività siano strettamente necessarie per disinvestire dalla Federazione Russa o per liquidare attività commerciali nella Federazione Russa;
 - b.
@@ -1436,28 +1573,32 @@ La SECO può autorizzare deroghe ai divieti di cui agli articoli 14*a*e 14*c* pe
   - 4. di una persona giuridica, un’organizzazione o un organismo stabilito nella Federazione Russa di proprietà o sotto il controllo, esclusivo o congiunto, di una persona giuridica, un’organizzazione o un organismo costituito o registrato secondo il diritto svizzero o il diritto di uno Stato membro dello SEE; e
 - c. i beni interessati si trovassero fisicamente nella Federazione Russa prima dell’entrata in vigore dei divieti di cui agli articoli 14*a* e 14*c* relativi a tali beni.
 
-###### Art. 30b[^307] Deroghe al divieto di transazioni con imprese statali
+###### Art. 30b[^360] Deroghe al divieto di transazioni con imprese statali
 
 D’intesa con i servizi competenti del DFAE e del DFF, la SECO può autorizzare deroghe al divieto di transazioni con imprese statali di cui all’articolo 24*a* capoverso 1 per permettere le transazioni strettamente necessarie per il disinvestimento e il ritiro, entro il 31 dicembre 2025, di una persona giuridica, un’organizzazione o un organismo stabilito in Svizzera o in uno Stato membro dello SEE da parte delle organizzazioni di cui all’articolo 24*a* capoverso 1 o delle loro controllate in Svizzera o in uno Stato membro dello SEE.
 
-###### Art. 30c Deroghe ai divieti concernenti servizi e software [^308]
+###### Art. 30c Deroghe ai divieti concernenti servizi e software [^361]
 
 <sup>1</sup>
 
-D’intesa con i servizi competenti del DFAE e del DFF, la SECO può autorizzare fino al 31 dicembre 2025 deroghe ai divieti concernenti i servizi e i software di cui all’articolo 28*e*, a condizione che:[^309]
+D’intesa con i servizi competenti del DFAE e del DFF, la SECO può autorizzare fino al 31 dicembre 2025 deroghe ai divieti concernenti i servizi e i software di cui all’articolo 28*e*, a condizione che:[^362]
 
 - a. tali servizi o i software siano strettamente necessari per disinvestire dalla Federazione Russa o per liquidare attività commerciali nella Federazione Russa; e
-- b. i servizi o i software siano forniti a esclusivo beneficio delle persone giuridiche, delle organizzazioni o degli organismi risultanti dal disinvestimento.[^310]
+- b. i servizi o i software siano forniti a esclusivo beneficio delle persone giuridiche, delle organizzazioni o degli organismi risultanti dal disinvestimento.[^363]
 
-<sup>2</sup> La SECO rifiuta la domanda di deroga di cui al capoverso 1 se ha motivi sufficienti per ritenere che i servizi o i software possano essere destinati, direttamente o indirettamente, al governo della Federazione Russa, a utenti finali militari o a un uso finale militare nella Federazione Russa.[^311]
+<sup>2</sup> La SECO rifiuta la domanda di deroga di cui al capoverso 1 se ha motivi sufficienti per ritenere che i servizi o i software possano essere destinati, direttamente o indirettamente, al governo della Federazione Russa, a utenti finali militari o a un uso finale militare nella Federazione Russa.[^364]
 
-<sup>3</sup> D’intesa con i servizi competenti del DFAE e del DFF, la SECO può autorizzare fino al 31 marzo 2024 deroghe al divieto di cui all’articolo 28*e* capoverso 1<sup>bis</sup> per servizi nel settore della consulenza giuridica, a condizione che tali servizi siano necessari per legge per il perfezionamento della vendita o della cessione di diritti di proprietà detenuti direttamente o indirettamente da una persona giuridica, un’organizzazione o un organismo stabiliti nella Federazione Russa in una persona giuridica, un’organizzazione o un organismo stabiliti in uno Stato membro dello SEE o in Svizzera.[^312]
+<sup>3</sup> D’intesa con i servizi competenti del DFAE e del DFF, la SECO può autorizzare fino al 31 marzo 2024 deroghe al divieto di cui all’articolo 28*e* capoverso 1<sup>bis</sup> per servizi nel settore della consulenza giuridica, a condizione che tali servizi siano necessari per legge per il perfezionamento della vendita o della cessione di diritti di proprietà detenuti direttamente o indirettamente da una persona giuridica, un’organizzazione o un organismo stabiliti nella Federazione Russa in una persona giuridica, un’organizzazione o un organismo stabiliti in uno Stato membro dello SEE o in Svizzera.[^365]
 
-###### Art. 30c<sup>bis</sup>[^313] Deroghe al divieto di soddisfare determinati crediti
+###### Art. 30c<sup>bis</sup>[^366] Deroghe al divieto di soddisfare determinati crediti
 
 D’intesa con i servizi competenti del DFAE e del DFF, la SECO può autorizzare fino al 31 dicembre 2025 deroghe al divieto di soddisfare crediti da parte delle persone fisiche, imprese o organizzazioni di cui all’articolo 30 lettera b, a condizione che ciò sia necessario per disinvestire dalla Federazione Russa o per liquidare attività commerciali nella Federazione Russa.
 
-# Sezione 4b:[^314] Deroghe per beni e servizi in relazione con il Consorzio per l’oleodotto del Caspio
+###### Art. 30c<sup>ter</sup>[^367] Deroghe al divieto di utilizzare determinati servizi specializzati di messaggistica finanziaria
+
+D’intesa con i servizi competenti del DFAE e del DFF, la SECO può autorizzare deroghe al divieto di cui all’articolo 27*a* capoverso 2, a condizione che l’esecuzione delle transazioni sia necessaria per disinvestire dalla Federazione Russa o per liquidare attività commerciali nella Federazione Russa entro il 26 agosto 2025 che sono state coperte da garanzie svizzere per il credito all’esportazione.
+
+# Sezione 4b:[^368] Deroghe per beni e servizi in relazione con il Consorzio per l’oleodotto del Caspio
 
 ###### Art. 30d
 
@@ -1472,19 +1613,25 @@ D’intesa con i servizi competenti del DFAE e del DFF, la SECO può autorizzare
 
 <sup>2</sup> D’intesa con i servizi competenti del DFAE e del DFF, la SECO può autorizzare deroghe ai divieti di cui all’articolo 28*e* capoverso 1 concernenti i servizi nel settore della revisione contabile, all’articolo 28*e* capoverso 1<sup>bis</sup> concernenti i servizi nel settore dell’ingegneria e della consulenza giuridica nonché all’articolo 28*e*capoverso 1<sup>ter</sup> concernenti i servizi di prova e di analisi tecnica, a condizione che i servizi siano necessari per l’esercizio, la manutenzione essenziale, la riparazione o la sostituzione di componenti dell’oleodotto CPC e della relativa infrastruttura.
 
-# Sezione 4c:[^315] Deroghe ai divieti per motivi di sicurezza marittima
+# Sezione 4c:[^369] Deroghe ai divieti per motivi di sicurezza marittima
 
 ###### Art. 30e
 
 I divieti di cui alla presente ordinanza non si applicano alla prestazione dei servizi di pilotaggio necessari per motivi di sicurezza marittima.
 
-# Sezione 4d:[^316] Risarcimento e protezione per persone e organizzazioni svizzere
+# Sezione 4d:[^370] Risarcimento e protezione per persone e organizzazioni svizzere
 
 ###### Art. 30f
 
-<sup>1</sup> I cittadini svizzeri, le persone fisiche residenti in Svizzera e le persone giuridiche, le organizzazioni e gli organismi stabiliti in Svizzera hanno il diritto di richiedere, tramite procedimento giudiziario dinanzi al tribunale svizzero competente, il risarcimento di qualsiasi danno subìto, comprese le spese legali, in conseguenza all’azione proposta dinanzi a un giudice di un Paese terzo da persone, imprese e organizzazioni di cui all’articolo 30, in relazione a contratti o operazioni sulla cui esecuzione abbiano inciso, direttamente o indirettamente, le misure istituite secondo la presente ordinanza, secondo l’ordinanza del 27 agosto 2014[^317] che istituisce provvedimenti in relazione alla situazione in Ucraina o secondo l’ordinanza del 2 aprile 2014[^318] che istituisce provvedimenti per impedire l’aggiramento delle sanzioni internazionali in relazione alla situazione in Ucraina, a condizione che la persona non abbia accesso effettivo a mezzi di ricorso nella pertinente giurisdizione.
+<sup>1</sup> I cittadini svizzeri, le persone fisiche residenti in Svizzera e le persone giuridiche, le organizzazioni e gli organismi stabiliti in Svizzera hanno il diritto di richiedere, dinanzi al tribunale svizzero competente, il risarcimento di qualsiasi danno diretto o indiretto subìto, comprese le spese legali, in conseguenza all’azione proposta dinanzi a un giudice al di fuori della Svizzera o dello SEE da persone, imprese e organizzazioni di cui all’articolo 30, in relazione a contratti o operazioni sulla cui esecuzione abbiano inciso, direttamente o indirettamente, le misure istituite secondo la presente ordinanza, secondo l’ordinanza del 27 agosto 2014[^371] che istituisce provvedimenti in relazione alla situazione in Ucraina o secondo l’ordinanza del 2 aprile 2014[^372] che istituisce provvedimenti per impedire l’aggiramento delle sanzioni internazionali in relazione alla situazione in Ucraina, a condizione che la persona non abbia accesso effettivo a mezzi di ricorso nella pertinente giurisdizione.[^373]
 
-<sup>2</sup> I cittadini svizzeri, le persone fisiche residenti in Svizzera e le persone giuridiche, le organizzazioni e gli organismi stabiliti in Svizzera hanno il diritto di richiedere, tramite procedimento giudiziario dinanzi al tribunale svizzero competente, il risarcimento di qualsiasi danno, comprese le spese legali, che è stato loro recato da persone, imprese o organizzazioni di cui all’articolo 30, che hanno tratto beneficio da una decisione ai sensi del decreto del presidente della Federazione Russa n. 302 del 25 aprile 2023 e successive modifiche, o della normativa russa ad esso collegata o equivalente, a condizione che la decisione sia illegale ai sensi del diritto internazionale consuetudinario o dell’accordo del 1° dicembre 1990[^319] tra il Consiglio federale svizzero e il Governo dell’Unione delle Repubbliche Socialiste Sovietiche concernente la promozione e la tutela reciproca degli investimenti, e che la persona non abbia accesso effettivo a mezzi di ricorso nella pertinente giurisdizione.
+<sup>2</sup> I cittadini svizzeri, le persone fisiche residenti in Svizzera e le persone giuridiche, le organizzazioni e gli organismi stabiliti in Svizzera hanno il diritto di richiedere, dinanzi al tribunale svizzero competente, il risarcimento di qualsiasi danno diretto o indiretto, comprese le spese legali, che è stato loro recato da persone, imprese o organizzazioni di cui all’articolo 30, che hanno tratto beneficio da una decisione ai sensi del decreto del presidente della Federazione Russa n. 302 del 25 aprile 2023 nel tenore modificato secondo la legge federale 470‑FZ del 4 agosto 2023 e successive modifiche, o della normativa russa ad esso collegata o equivalente, o che sono responsabili dell’emanazione di tale decisione, a condizione che la decisione sia illegale ai sensi del diritto internazionale consuetudinario o dell’Accordo del 1° dicembre 1990[^374] tra il Consiglio federale svizzero e il Governo dell’Unione delle Repubbliche Socialiste Sovietiche concernente la promozione e la tutela reciproca degli investimenti, e che la persona non abbia accesso effettivo a mezzi di ricorso nella pertinente giurisdizione.[^375]
+
+<sup>2bis</sup> Le persone giuridiche, le organizzazioni e gli organismi stabiliti in Svizzera possono richiedere il risarcimento danni secondo i capoversi 1 e 2 anche per persone giuridiche, organizzazioni e organismi di loro proprietà o sotto il loro controllo, esclusivo o congiunto.[^376]
+
+<sup>2ter</sup> Il risarcimento danni può essere richiesto dalle persone, imprese e organizzazioni di cui all’articolo 30 o da persone, imprese od organizzazioni che detengono o controllano imprese od organizzazioni di cui all’articolo 30.[^377]
+
+<sup>2quater</sup> Se altre disposizioni del diritto svizzero non prevedono alcun foro in Svizzera, la competenza per le richieste di risarcimento di cui al capoverso 1 può essere comunque attribuita al tribunale svizzero di un luogo con cui la fattispecie denota sufficiente connessione.[^378]
 
 <sup>3</sup> La Svizzera non è responsabile delle decisioni giudiziarie emesse secondo il capoverso 2 o della loro esecuzione.
 
@@ -1492,25 +1639,25 @@ I divieti di cui alla presente ordinanza non si applicano alla prestazione dei s
 
 ###### Art. 31 Esecuzione e controllo
 
-<sup>1</sup> La SECO sorveglia l’esecuzione degli articoli 2*a*, 4–6, 9–28*f* e 29*c*–30*d*.[^320]
+<sup>1</sup> La SECO sorveglia l’esecuzione degli articoli 2*a*, 4–6, 9–28*f* e 29*c*–30*d*.[^379]
 
-<sup>1bis</sup> L’Ufficio federale della cultura sorveglia l’esecuzione dell’articolo 14*e*<sup>bis</sup>.[^321]
+<sup>1bis</sup> L’Ufficio federale della cultura sorveglia l’esecuzione dell’articolo 14*e*<sup>bis</sup>.[^380]
 
-<sup>1ter</sup> L’Ufficio federale dell’agricoltura sorveglia l’esecuzione dell’articolo 14c capoverso 3*.*[^322]
+<sup>1ter</sup> L’Ufficio federale dell’agricoltura sorveglia l’esecuzione dell’articolo 14c capoverso 3*.*[^381]
 
 <sup>2</sup> La SEM sorveglia l’esecuzione del divieto di entrata e di transito di cui all’articolo 29.
 
-<sup>2bis</sup> L’UFAC sorveglia l’esecuzione dell’articolo 29*a*.[^323]
+<sup>2bis</sup> L’UFAC sorveglia l’esecuzione dell’articolo 29*a*.[^382]
 
-<sup>2ter</sup> L’Ufficio federale delle comunicazioni sorveglia l’esecuzione dell’articolo 29*b.*[^324]
+<sup>2ter</sup> L’Ufficio federale delle comunicazioni sorveglia l’esecuzione dell’articolo 29*b.*[^383]
 
 <sup>3</sup> Il controllo al confine è di competenza dell’Ufficio federale della dogana e della sicurezza dei confini.
 
-<sup>4</sup> Su indicazione della SECO, le autorità competenti adottano i provvedimenti necessari al blocco delle risorse economiche, ad esempio la menzione nel registro fondiario di un divieto di disporre dei beni, oppure il pignoramento o il suggellamento di beni di lusso.[^325]
+<sup>4</sup> Su indicazione della SECO, le autorità competenti adottano i provvedimenti necessari al blocco delle risorse economiche, ad esempio la menzione nel registro fondiario di un divieto di disporre dei beni, oppure il pignoramento o il suggellamento di beni di lusso.[^384]
 
-###### Art. 31a[^326] Disposizioni per il vincolo dei beni a un regime doganale
+###### Art. 31a[^385] Disposizioni per il vincolo dei beni a un regime doganale
 
-<sup>1</sup> I beni che si trovano fisicamente in Svizzera e che sono stati presentati secondo l’articolo 24 della legge del 18 marzo 2015[^327] sulle dogane (LD) prima che entrasse in vigore un divieto d’importazione possono essere vincolati da parte dell’Ufficio federale della dogana e della sicurezza dei confini (UDSC) a un regime doganale secondo gli articoli 47 e 48 LD.
+<sup>1</sup> I beni che si trovano fisicamente in Svizzera e che sono stati presentati secondo l’articolo 24 della legge del 18 marzo 2015[^386] sulle dogane (LD) prima che entrasse in vigore un divieto d’importazione possono essere vincolati da parte dell’Ufficio federale della dogana e della sicurezza dei confini (UDSC) a un regime doganale secondo gli articoli 47 e 48 LD.
 
 <sup>2</sup> Sono consentite tutte le fasi procedurali necessarie per il vincolo a un regime doganale dei beni di cui al capoverso 1.
 
@@ -1520,7 +1667,7 @@ I divieti di cui alla presente ordinanza non si applicano alla prestazione dei s
 
 ###### Art. 32 Disposizioni penali
 
-<sup>1</sup> Chiunque viola gli articoli 2*a*, 4–6, 9–15, 17–20 e 22–30 è punito conformemente all’articolo 9 LEmb.[^328]
+<sup>1</sup> Chiunque viola gli articoli 2*a*, 4–6, 9–15, 17–20 e 22–30 è punito conformemente all’articolo 9 LEmb.[^387]
 
 <sup>2</sup> Chiunque viola gli articoli 16 e 21 è punito conformemente all’articolo 10 LEmb.
 
@@ -1528,13 +1675,13 @@ I divieti di cui alla presente ordinanza non si applicano alla prestazione dei s
 
 # Sezione 6: Pubblicazione e disposizioni finali
 
-###### Art. 33[^329] Pubblicazione
+###### Art. 33[^388] Pubblicazione
 
 I contenuti degli allegati 1, 2, 8–15, 23 e 25 sono pubblicati nella Raccolta ufficiale delle leggi federali e nella Raccolta sistematica del diritto federale solo mediante rimando.
 
 ###### Art. 34 Abrogazione di un altro atto normativo
 
-L’ordinanza del 27 agosto 2014[^330] che istituisce provvedimenti in relazione alla situazione in Ucraina è abrogata.
+L’ordinanza del 27 agosto 2014[^389] che istituisce provvedimenti in relazione alla situazione in Ucraina è abrogata.
 
 ###### Art. 35 Disposizioni transitorie
 
@@ -1546,52 +1693,45 @@ L’ordinanza del 27 agosto 2014[^330] che istituisce provvedimenti in relazione
 
 <sup>4</sup> In deroga ai divieti di cui agli articoli 4 capoversi 1 e 2 e 5 capoversi 1 e 2, la SECO autorizza le domande presentate entro l’8 maggio 2022 per attività destinate a fini civili e a destinatari finali civili basate su contratti conclusi prima del 5 marzo 2022. I destinatari finali di cui all’allegato 2 rientrano in questa disposizione se le attività per cui fanno domanda sono di natura esclusivamente civile.
 
-<sup>5 a <sup>7</sup></sup> …[^331]
+<sup>5 a <sup>7</sup></sup> …[^390]
 
-<sup>8</sup> L’articolo 14*a*capoversi 1 e 2[^332] non si applica agli affari concordati in via contrattuale prima del 26 marzo 2022 ed eseguiti entro il 17 giugno 2022.[^333]
+<sup>8</sup> L’articolo 14*a*capoversi 1 e 2[^391] non si applica agli affari concordati in via contrattuale prima del 26 marzo 2022 ed eseguiti entro il 17 giugno 2022.[^392]
 
-<sup>9</sup> L’articolo 10 non si applica agli affari concordati in via contrattuale prima del 5 marzo 2022 ed eseguiti entro il 3 giugno 2022.[^334]
+<sup>9</sup> L’articolo 10 non si applica agli affari concordati in via contrattuale prima del 5 marzo 2022 ed eseguiti entro il 3 giugno 2022.[^393]
 
-<sup>10</sup>
+<sup>10</sup> L’articolo 11*a* non si applica agli affari riguardanti i beni di cui all’allegato 23 numero 2 concordati prima del 15 maggio 2025 ed eseguiti entro il 16 agosto 2025.[^394]
 
-L’articolo 11*a* non si applica agli affari riguardanti:
+<sup>11</sup> …[^395]
 
-- a. i beni di cui all’allegato 23 numero 2, se l’affare è stato concordato prima del 1° febbraio 2024 ed eseguito entro il 1° giugno 2024;
-- b. i beni di cui all’allegato 23 numero 3, se l’affare è stato concordato prima del 17 ottobre 2024 ed eseguito entro il 17 gennaio 2025;
-- c. i beni della voce di tariffa doganale 2602, se l’affare è stato concordato prima del 17 ottobre 2024 ed eseguito entro il 17 novembre 2024;
-- d. i beni delle voci di tariffa doganale 8481 80 e 8708 99, se l’affare è stato concordato prima del 17 ottobre 2024 ed eseguito entro il 14 gennaio 2025.[^335]
+<sup>12 e <sup>13</sup></sup> …[^396]
 
-<sup>11</sup> …[^336]
-
-<sup>12 e <sup>13</sup></sup> …[^337]
-
-<sup>14</sup> L’articolo 28*c* capoverso 1 non si applica agli affari concordati in via contrattuale prima del 28 aprile 2022 ed eseguiti entro il 29 ottobre 2022.[^338]
+<sup>14</sup> L’articolo 28*c* capoverso 1 non si applica agli affari concordati in via contrattuale prima del 28 aprile 2022 ed eseguiti entro il 29 ottobre 2022.[^397]
 
 <sup>15</sup>
 
 L’articolo *12a*capoversi 1 e 2 non si applica:
 
 - a. agli affari riguardanti l’acquisto, l’importazione, il transito o il trasporto di merci della voce di tariffa 2709 00 concordati in via contrattuale prima del 30 giugno 2022 ed eseguiti entro il 5 dicembre 2022, e alle operazioni una tantum per consegna a breve termine dello stesso contenuto eseguite entro il 5 dicembre 2022, a condizione che i contratti esistenti siano notificati alla SECO entro il 21 luglio 2022 e le operazioni una tantum per consegna a breve termine siano notificate alla SECO entro 10 giorni dal completamento;
-- b. agli affari riguardanti l’acquisto, l’importazione, il transito o il trasporto di merci della voce di tariffa 2710 concordati in via contrattuale prima del 30 giugno 2022 ed eseguiti entro il 5 febbraio 2023, e alle operazioni una tantum per consegna a breve termine dello stesso contenuto eseguite entro il 5 febbraio 2023, a condizione che i contratti esistenti siano notificati alla SECO entro il 21 luglio 2022 e le operazioni una tantum per consegna a breve termine siano notificate alla SECO entro 10 giorni dal completamento.[^339]
+- b. agli affari riguardanti l’acquisto, l’importazione, il transito o il trasporto di merci della voce di tariffa 2710 concordati in via contrattuale prima del 30 giugno 2022 ed eseguiti entro il 5 febbraio 2023, e alle operazioni una tantum per consegna a breve termine dello stesso contenuto eseguite entro il 5 febbraio 2023, a condizione che i contratti esistenti siano notificati alla SECO entro il 21 luglio 2022 e le operazioni una tantum per consegna a breve termine siano notificate alla SECO entro 10 giorni dal completamento.[^398]
 
-<sup>16</sup> L’articolo 12*b* capoverso 1 non si applica agli affari concordati in via contrattuale prima del 30 giugno 2022 ed eseguiti entro il 5 dicembre 2022.[^340]
+<sup>16</sup> L’articolo 12*b* capoverso 1 non si applica agli affari concordati in via contrattuale prima del 30 giugno 2022 ed eseguiti entro il 5 dicembre 2022.[^399]
 
 <sup>17</sup>
 
 L’articolo 24*a* capoverso 1 non si applica:
 
 - a. all’accettazione dei pagamenti dovuti dalle banche, imprese o organizzazioni di cui all’articolo 24*a*capoverso 1 nell’ambito di contratti eseguiti prima del 15 maggio 2022;
-- [tab] b.[^341] alle transazioni, compresa la vendita, necessarie per la liquidazione, entro il 31 dicembre 2025, di una joint venture o di un istituto giuridico affine costituiti prima del 26 marzo 2022 e a cui partecipa una banca, un’impresa o un’organizzazione di cui all’articolo 24*a* capoverso 1.[^342]
+- b.[^400] alle transazioni, compresa la vendita, necessarie per la liquidazione, entro il 31 dicembre 2025, di una joint venture o di un istituto giuridico affine costituiti prima del 26 marzo 2022 e a cui partecipa una banca, un’impresa o un’organizzazione di cui all’articolo 24*a* capoverso 1.[^401]
 
-<sup>18</sup> L’articolo 28*d*capoverso 1 non si applica alle transazioni necessarie per porre fine entro il 31 luglio 2022 ai contratti stipulati prima del 28 aprile 2022 incompatibili con il presente articolo.[^343]
+<sup>18</sup> L’articolo 28*d*capoverso 1 non si applica alle transazioni necessarie per porre fine entro il 31 luglio 2022 ai contratti stipulati prima del 28 aprile 2022 incompatibili con il presente articolo.[^402]
 
-<sup>19</sup> …[^344]
+<sup>19</sup> …[^403]
 
-<sup>20</sup> …[^345]
+<sup>20</sup> …[^404]
 
-<sup>20bis</sup> …[^346]
+<sup>20bis</sup> …[^405]
 
-<sup>21 e <sup>23</sup></sup> …[^347]
+<sup>21 e <sup>23</sup></sup> …[^406]
 
 <sup>24</sup>
 
@@ -1600,7 +1740,7 @@ L’articolo 12*b*capoverso 2 non si applica:
 - a. agli affari riguardanti la fornitura di servizi di ogni genere in relazione con il petrolio greggio della voce di tariffa doganale 2709 00 concordati in via contrattuale prima del 30 giugno 2022 ed eseguiti entro il 5 dicembre 2022;
 - b. agli affari riguardanti la fornitura di servizi di ogni genere in relazione con i prodotti petroliferi della voce di tariffa doganale 2710 concordati in via contrattuale prima del 30 giugno 2022 ed eseguiti entro il 5 febbraio 2023;
 - c. al pagamento, dopo il 5 dicembre 2022, per il petrolio greggio della voce di tariffa doganale 2709 00 di crediti assicurativi sulla base di contratti di assicurazione conclusi prima del 30 giugno 2022 a condizione che la copertura assicurativa sia cessata alla data del pagamento;
-- d. al pagamento, dopo il 5 febbraio 2023, per i prodotti petroliferi della voce di tariffa doganale 2710 di crediti assicurativi sulla base di contratti di assicurazione conclusi prima del 30 giugno 2022 a condizione che la copertura assicurativa sia cessata alla data del pagamento.[^348]
+- d. al pagamento, dopo il 5 febbraio 2023, per i prodotti petroliferi della voce di tariffa doganale 2710 di crediti assicurativi sulla base di contratti di assicurazione conclusi prima del 30 giugno 2022 a condizione che la copertura assicurativa sia cessata alla data del pagamento.[^407]
 
 <sup>25</sup>
 
@@ -1608,44 +1748,45 @@ L’articolo 12*b* capoversi 1 e 2 non si applica:
 
 - a. al trasporto del petrolio greggio della voce di tariffa doganale 2709 00, se il trasporto avviene entro il 5 dicembre 2022;
 - b. al trasporto dei prodotti petroliferi della voce di tariffa doganale 2710, se il trasporto avviene entro il 5 febbraio 2023;
-- c.[^349]
+- c.[^408]
   al trasporto di petrolio greggio e di prodotti petroliferi per un periodo di 90 giorni dopo una modifica dell’allegato 28 né alla fornitura di assistenza tecnica, di servizi di intermediazione e di servizi finanziari né alla concessione di mezzi finanziari in relazione con tale trasporto, se:
   - 1. le attività menzionate sono svolte sulla base di un contratto concluso prima della modifica dell’allegato 28, e
   - 2. il prezzo di acquisto non supera il limite massimo fissato nell’allegato 28 alla data di conclusione di tale contratto;
-- d.[^350] al trasporto di petrolio greggio della voce di tariffa doganale 2709 00 originario della Federazione Russa o proveniente dalla Federazione Russa caricato su una nave nel porto di carico prima del 16 dicembre 2022 e scaricato nel porto di destinazione finale prima del 19 gennaio 2023 e il cui prezzo di acquisto supera il limite massimo fissato nell’allegato 28;
-- e.[^351] agli scambi, all’intermediazione e al trasporto di prodotti petroliferi della voce di tariffa doganale 2710 originari della Federazione Russa o provenienti dalla Federazione Russa caricati su una nave nel porto di carico prima del 15 febbraio 2023 e scaricati nel porto di destinazione finale prima dell’11 aprile 2023 e il cui prezzo di acquisto supera il limite massimo fissato nell’allegato 28.[^352]
+- d.[^409] al trasporto di petrolio greggio della voce di tariffa doganale 2709 00 originario della Federazione Russa o proveniente dalla Federazione Russa caricato su una nave nel porto di carico prima del 16 dicembre 2022 e scaricato nel porto di destinazione finale prima del 19 gennaio 2023 e il cui prezzo di acquisto supera il limite massimo fissato nell’allegato 28;
+- e.[^410] agli scambi, all’intermediazione e al trasporto di prodotti petroliferi della voce di tariffa doganale 2710 originari della Federazione Russa o provenienti dalla Federazione Russa caricati su una nave nel porto di carico prima del 15 febbraio 2023 e scaricati nel porto di destinazione finale prima dell’11 aprile 2023 e il cui prezzo di acquisto supera il limite massimo fissato nell’allegato 28.[^411]
 
 <sup>26</sup>
 
 L’articolo 24*a* capoverso 1 non si applica:
 
 - a. all’accettazione dei pagamenti dovuti dall’organizzazione menzionata nell’allegato 15 al numero SSID 175-57347 nell’ambito di contratti eseguiti entro il 4 febbraio 2023;
-- b.[^353] …
-- c.[^354] all’accettazione dei pagamenti dovuti dall’organizzazione menzionata nell’allegato 15 al numero SSID 175-59958 nell’ambito di contratti eseguiti entro il 26 aprile 2023;
-- d.[^355] … .[^356]
+- b.[^412] …
+- c.[^413] all’accettazione dei pagamenti dovuti dall’organizzazione menzionata nell’allegato 15 al numero SSID 175-59958 nell’ambito di contratti eseguiti entro il 26 aprile 2023;
+- d.[^414] … .[^415]
 
-<sup>27</sup> …[^357]
+<sup>27</sup> …[^416]
 
-<sup>28</sup> L’articolo 28*e* capoverso 1<sup>quater</sup> non si applica agli affari necessari per porre fine entro il 3 maggio 2024 ai contratti stipulati prima del 1° febbraio 2024 incompatibili con l’articolo 28*e*.[^358]
+<sup>28</sup> ...[^417]
 
-<sup>29</sup> L’articolo 14*f*capoverso 1 non si applica agli affari concordati in via contrattuale prima del 1° febbraio 2024 ed eseguiti entro il 1° gennaio 2025 o i cui contratti sono scaduti, a seconda dell’evento che si verifica per primo.[^359]
+<sup>29</sup> L’articolo 14*f*capoverso 1 non si applica agli affari concordati in via contrattuale prima del 1° febbraio 2024 ed eseguiti entro il 1° gennaio 2025 o i cui contratti sono scaduti, a seconda dell’evento che si verifica per primo.[^418]
 
-<sup>30</sup>
+<sup>30</sup> ...[^419]
 
-L’articolo 14*c* non si applica agli affari riguardanti:
+<sup>31</sup> L’articolo 14*g* capoverso 1 non si applica agli affari concordati in via contrattuale prima del 17 ottobre 2024 ed eseguiti entro il 26 giugno 2025 o i cui contratti sono scaduti, a seconda dell’evento che si verifica per primo.[^420]
 
-- a.[^360] i beni delle voci di tariffa doganale 2804 29 e 2845 40, se l’affare è stato concordato prima del 17 ottobre 2024 ed eseguito entro il 17 gennaio 2025;
-- b. i beni delle voci di tariffa doganale 2711 12, 2711 13, 2711 14, 2711 19 e 7202, se l’affare è stato concordato prima del 1° febbraio 2024 ed eseguito entro il 20 dicembre 2024.[^361]
+<sup>32</sup> L’articolo 10*a* non si applica agli affari concordati in via contrattuale prima del 17 ottobre 2024 ed eseguiti entro il 17 gennaio 2025.[^421]
 
-<sup>31</sup> L’articolo 14*g* capoverso 1 non si applica agli affari concordati in via contrattuale prima del 17 ottobre 2024 ed eseguiti entro il 26 giugno 2025 o i cui contratti sono scaduti, a seconda dell’evento che si verifica per primo.[^362]
+<sup>33</sup> L’articolo 12*f* capoverso 1 non si applica agli affari concordati in via contrattuale prima del 17 ottobre 2024 ed eseguiti entro il 14 aprile 2025.[^422]
 
-<sup>32</sup> L’articolo 10*a* non si applica agli affari concordati in via contrattuale prima del 17 ottobre 2024 ed eseguiti entro il 17 gennaio 2025.[^363]
+<sup>34</sup> L’articolo 12*e*capoversi 1 e 2 non si applica agli affari concordati in via contrattuale prima del 17 ottobre 2024 ed eseguiti entro il 17 gennaio 2025.[^423]
 
-<sup>33</sup> L’articolo 12*f* capoverso 1 non si applica agli affari concordati in via contrattuale prima del 17 ottobre 2024 ed eseguiti entro il 14 aprile 2025.[^364]
+<sup>35</sup> L’articolo 27*a* capoversi 1 e 2 non si applica agli affari concordati in via contrattuale prima del 15 maggio 2025 ed eseguiti entro il 16 agosto 2025.[^424]
 
-<sup>34</sup> L’articolo 12*e*capoversi 1 e 2 non si applica agli affari concordati in via contrattuale prima del 17 ottobre 2024 ed eseguiti entro il 17 gennaio 2025.[^365]
+<sup>36</sup> L’articolo 14*c* capoversi 1 e 2 non si applica agli affari in relazione con i beni della voce di tariffa doganale 7601 concordati prima del 15 maggio 2025 ed eseguiti entro il 31 dicembre 2026.[^425]
 
-<sup>35</sup> L’articolo 27*a* capoverso 2 non si applica agli affari concordati in via contrattuale prima del 24 marzo 2024 con banche, imprese o organizzazioni di cui all’allegato 14*a* ed eseguiti entro il 19 gennaio 2025.[^366]
+<sup>37</sup> L’articolo 10*a* non si applica agli affari in relazione con progetti nel settore del petrolio greggio concordati prima del 15 maggio 2025 ed eseguiti entro il 16 agosto 2025.[^426]
+
+<sup>38</sup> L’articolo 11 capoverso 1<sup>bis</sup> non si applica agli affari concordati prima del 15 maggio 2025 ed eseguiti entro il 16 agosto 2025.[^427]
 
 ###### Art. 36 Entrata in vigore
 
@@ -1655,17 +1796,17 @@ Allegato 1
 
 (art. 5 cpv. 1 e 2)
 
-# Beni per il rafforzamento militare e tecnologico o per lo sviluppo del settore della difesa e della sicurezza[^367]
+# Beni per il rafforzamento militare e tecnologico o per lo sviluppo del settore della difesa e della sicurezza[^428]
 
 Allegato 2
 
-(art. 6 cpv. 3 lett. a, 35 cpv. 4)
+(art. 4 cpv. 1 lett. c, 2 lett. c e 2<sup>bis</sup> lett. c, art. 5 cpv. 1 lett. c, 2 lett. c e 2<sup>bis</sup> lett. c <br>nonché art. 6 cpv. 3 lett. a e 35 cpv. 4)
 
-# Destinatari finali secondo gli articoli 6 capoverso 3 lettera a e<br>35 capoverso 4[^368]
+# Destinatari finali soggetti a restrizioni [^429]
 
 Allegato 3
 
-(art. 9 cpv. 1–3 e 6<sup>bis</sup>–6<sup>quinquies</sup>, nonché 14*f*cpv. 1[^369])
+(art. 9 cpv. 1–3 e 6<sup>bis</sup>–6<sup>quinquies</sup>, nonché 14*f*cpv. 1[^430])
 
 # Beni per l’aviazione e l’industria spaziale
 
@@ -1781,6 +1922,20 @@ Allegato 5
 | 8905 20 00 | Piattaforme di perforazione o di sfruttamento, galleggianti o sommergibili |
 | 8905 90 00 | Navi-faro, navi-pompa, pontoni-gru ed altri natanti, la cui navigazione ha carattere soltanto accessorio rispetto alla loro funzione principale, per la navigazione marittima (escl. draghe, piattaforme di perforazione o di sfruttamento, galleggianti o sommergibili, imbarcazioni da pesca e navi da guerra) |
 
+Allegato 5a
+
+(art. 11 cpv. 1<sup>bis</sup>)
+
+# Software per il settore dell’energia
+
+- 1. Software per la prospezione di giacimenti e relativi calcoli
+- 2. Software per il calcolo, l’elaborazione e l’analisi di dati sismici
+- 3. Software per indagini geologiche visive e per la relativa caratterizzazione/modellizzazione/visualizzazione o i relativi calcoli;
+- 4. Software per la trivellazione, per la pianificazione dei processi di trivellazione e per la traiettoria dei processi di trivellazione
+- 5. Software per sistemi di navigazione inerziale per la trivellazione
+- 6. Software di monitoraggio dei pozzi in tempo reale
+- 7. Software di osservazione e sicurezza per la produzione di petrolio e gas
+
 Allegato 6
 
 (art. 13 cpv. 1, 14 cpv. 1 e 2, 25 cpv. 1–4)
@@ -1805,7 +1960,7 @@ Allegato 7
 
 # Beni vietati
 
-| **Capitoli/Codice NC** | **Designazione delle merci** |
+| Capitoli/Codice NC | Designazione delle merci |
 |---|---|
 | Capitolo 25 | Sale; zolfo; terre e pietre; gessi, calce e cementi |
 | Capitolo 26 | Minerali, scorie e ceneri |
@@ -1814,6 +1969,9 @@ Allegato 7
 | Capitolo 29 | Prodotti chimici organici |
 | 3824 | Leganti preparati per forme o anime da fonderia; prodotti chimici e preparazioni delle industrie chimiche o delle industrie connesse (comprese quelle costituite da miscele di prodotti naturali), non nominati né compresi altrove |
 | 3826 | Biodiesel e sue miscele, non contenenti oli di petrolio né minerali bituminosi o contenenti, in peso, meno del 70 % |
+| 4011 20 | Pneumatici nuovi, di gomma, dei tipi utilizzati per autobus o autocarri |
+| 4011 30 | Pneumatici nuovi, di gomma, dei tipi utilizzati per veicoli aerei |
+| 4011 80 | Pneumatici nuovi, di gomma, dei tipi utilizzati per veicoli e congegni impiegati nel genio civile, nelle attività minerarie e per la manutenzione industriale |
 | Capitolo 72 | Ferro e acciaio |
 | Capitolo 73 | Lavori di ghisa, ferro o acciaio |
 | Capitolo 74 | Rame e lavori di rame |
@@ -1843,6 +2001,11 @@ Allegato 7
 | 8416 | Bruciatori per l’alimentazione di focolari, a combustibili liquidi, a combustibili solidi polverizzati o a gas; focolari automatici, compresi i loro avanfocolari, le loro griglie meccaniche, i loro dispositivi meccanici per l’eliminazione delle ceneri e dispositivi simili |
 | 8417 | Forni industriali o per laboratori, compresi gli inceneritori, non elettrici |
 | 8418 | Frigoriferi, congelatori-conservatori e altro materiale, altre macchine e apparecchi per la produzione del freddo, con attrezzatura elettrica o di altra specie; pompe di calore diverse dalle macchine e apparecchi per il condizionamento dell’aria della voce 8415 |
+| 8419 19 | Scaldacqua non elettrici, a riscaldamento immediato o ad accumulazione, esclusi gli scaldacqua a riscaldamento immediato a gas e gli scaldacqua solari |
+| 8419 40 | Apparecchi di distillazione o di rettificazione |
+| 8419 50 | Scambiatori di calore |
+| 8419 89 | Apparecchi, dispositivi o attrezzature di laboratorio, anche riscaldati elettricamente (esclusi i forni e gli altri apparecchi della voce 8514), per il trattamento di materie con operazioni che implicano un cambiamento, come il riscaldamento, la cottura, la torrefazione, la sterilizzazione, la pastorizzazione, la stufatura, l’evaporizzazione, la vaporizzazione, la condensazione o il raffreddamento, diversi dagli apparecchi domestici – altri |
+| 8419 90 | Parti di apparecchi, dispositivi o attrezzature di laboratorio, anche riscaldati elettricamente (esclusi i forni e gli altri apparecchi della voce 8514), per il trattamento di materie con operazioni che implicano un cambiamento, nonché scaldacqua non elettrici, a riscaldamento immediato o ad accumulazione |
 | 8420 | Calandre e laminatoi, diversi da quelli per i metalli o per il vetro, e cilindri per dette macchine |
 | 8421 | Centrifughe, compresi gli idroestrattori a centrifuga; apparecchi per filtrare o depurare liquidi o gas |
 | 8422 | Lavastoviglie; macchine ed apparecchi per pulire o asciugare le bottiglie o altri recipienti; macchine ed apparecchi per riempire, chiudere, tappare o etichettare bottiglie, scatole, sacchi o altri contenitori; macchine e apparecchi per incapsulare le bottiglie, i boccali, i tubi e gli analoghi contenitori; altre macchine ed apparecchi per impacchettare o imballare le merci (comprese le macchine e gli apparecchi per imballare con pellicola termoretraibile); macchine e apparecchi per gassare le bevande |
@@ -1914,6 +2077,7 @@ Allegato 7
 | 8511 | Apparecchi e dispositivi elettrici di accensione o di avviamento per motori con accensione a scintilla o per compressione (per esempio, magneti, dinamo-magneti, bobine di accensione, candele di accensione o di riscaldamento, avviatori); generatori (per esempio, dinamo, alternatori) e congiuntori-disgiuntori per detti motori |
 | 8514 | Forni elettrici industriali o di laboratorio, compresi quelli funzionanti a induzione o per perdite dielettriche; altri apparecchi industriali o di laboratorio per il trattamento termico delle materie per induzione o per perdite dielettriche |
 | 8515 | Macchine e apparecchi per la brasatura o la saldatura (anche in grado di tagliare), elettrici (compresi quelli a gas riscaldati elettricamente) od operanti con laser o con altri fasci di luce o di fotoni, con ultrasuoni, con fasci di elettroni, per impulsi magnetici o a getto di plasma; macchine ed apparecchi elettrici per spruzzare a caldo metalli o cermet |
+| 8517 | Apparecchi telefonici, compresi i telefoni intelligenti (smartphones) e gli altri telefoni per reti cellulari e per altre reti senza filo; altri apparecchi per l’emissione, per la trasmissione o la ricezione della voce, di immagini o di altri dati, compresi gli apparecchi per la comunicazione in una rete su filo o senza filo (come una rete locale o estesa), diversi da quelli delle voci 8443, 8525, 8527 o 8528 |
 | 8525 | Apparecchi trasmittenti per la radiodiffusione o la televisione, anche muniti di un apparecchio ricevente o di un apparecchio per la registrazione o la riproduzione del suono; telecamere, fotocamere digitali e videocamere digitali (camescopes) |
 | 8526 | Apparecchi di radiorilevamento e di radiolocalizzazione (radar), apparecchi di radionavigazione e apparecchi di radiotelecomando |
 | 8527 | Apparecchi riceventi per la radiodiffusione anche combinati, in uno stesso involucro, con un apparecchio per la registrazione o la riproduzione del suono o con un apparecchio di orologeria |
@@ -1939,12 +2103,25 @@ Allegato 7
 | 8547 | Pezzi isolanti, interamente di materie isolanti o con semplici parti metalliche di congiunzione (per esempio, boccole a vite) annegate nella massa, per macchine, apparecchi o impianti elettrici, diversi dagli isolatori della voce 8546; tubi isolanti e loro raccordi, di metalli comuni, isolati internamente |
 | 8548 | Cascami ed avanzi di pile, di batterie di pile e di accumulatori elettrici; pile e batterie di pile elettriche fuori uso e accumulatori elettrici fuori uso; parti elettriche di macchine o apparecchi, non nominate né comprese altrove in questo capitolo |
 |  | Prodotti a carattere riservato del capitolo 85; merci del capitolo 85 trasportate per posta o pacco postale (extra)/codice ricostituito per la diffusione statistica |
+| 8549 | Cascami ed avanzi elettrici ed elettronici |
 | Capitolo 86 | Veicoli e materiale per strade ferrate o simili e loro parti; apparecchi meccanici (compresi quelli elettromeccanici) di segnalazione per vie di comunicazione |
 | 8701 | Trattori (esclusi i carrelli-trattori della voce 8709) |
 | 8702 | Autoveicoli per il trasporto di 10 persone o più, compreso l’autista |
+| 8703 10 | Veicoli specialmente costruiti per lo spostamento sulla neve; veicoli speciali per il trasporto di persone sui campi da golf e veicoli simili |
+| Ex 8703 23 | Autoveicoli da turismo e altri autoveicoli costruiti principalmente per il trasporto di persone (diversi da quelli della voce 8702), compresi gli autoveicoli del tipo «break» e le auto da corsa, azionati unicamente da motore a pistone con accensione a scintilla, di cilindrata eccedente 1900 cm<sup>3</sup> ma non eccedente 3000 cm<sup>3</sup> (eccetto ambulanze) |
+| Ex 8703 24 | Autoveicoli da turismo e altri autoveicoli costruiti principalmente per il trasporto di persone (diversi da quelli della voce 8702), compresi gli autoveicoli del tipo «break» e le auto da corsa, azionati unicamente da motore a pistone con accensione a scintilla, di cilindrata eccedente 3000 cm<sup>3</sup> (eccetto ambulanze) |
+| Ex 8703 32 | Autoveicoli da turismo e altri autoveicoli costruiti principalmente per il trasporto di persone (diversi da quelli della voce 8702), compresi gli autoveicoli del tipo «break» e le auto da corsa, azionati unicamente da motore a pistone con accensione per compressione (diesel o semi-diesel), di cilindrata eccedente 1900 cm<sup>3</sup> ma non eccedente 2500 cm<sup>3</sup> (eccetto ambulanze) |
+| Ex 8703 33 | Autoveicoli da turismo e altri autoveicoli costruiti principalmente per il trasporto di persone (diversi da quelli della voce 8702), compresi gli autoveicoli del tipo «break» e le auto da corsa, azionati unicamente da motore a pistone con accensione per compressione (diesel o semi-diesel), di cilindrata eccedente 2500 cm<sup>3</sup> (eccetto ambulanze) |
+| 8703 40 | Autoveicoli da turismo e altri autoveicoli costruiti principalmente per il trasporto di persone (diversi da quelli della voce 8702), compresi gli autoveicoli del tipo «break» e le auto da corsa, azionati da motore a pistone con accensione a scintilla e da motore elettrico come motori per la propulsione, diversi da quelli che possono essere caricati mediante il collegamento a una fonte di energia elettrica esterna |
+| 8703 50 | Autoveicoli da turismo e altri autoveicoli costruiti principalmente per il trasporto di persone (diversi da quelli della voce 8702), compresi gli autoveicoli del tipo «break» e le auto da corsa, azionati da motore a pistone con accensione per compressione (diesel o semi-diesel) e da motore elettrico come motori per la propulsione, diversi da quelli che possono essere caricati mediante il collegamento a una fonte di energia elettrica esterna |
+| 8703 60 | Autoveicoli da turismo e altri autoveicoli costruiti principalmente per il trasporto di persone (diversi da quelli della voce 8702), compresi gli autoveicoli del tipo «break» e le auto da corsa, azionati da motore a pistone con accensione a scintilla e da motore elettrico come motori per la propulsione, caricabili mediante il collegamento a una fonte di energia elettrica esterna |
+| 8703 70 | Autoveicoli da turismo e altri autoveicoli costruiti principalmente per il trasporto di persone (diversi da quelli della voce 8702), compresi gli autoveicoli del tipo «break» e le auto da corsa, azionati da motore a pistone con accensione per compressione (diesel o semi-diesel) e da motore elettrico come motori per la propulsione, caricabili mediante il collegamento a una fonte di energia elettrica esterna |
+| 8703 80 | Autoveicoli da turismo e altri autoveicoli costruiti principalmente per il trasporto di persone (diversi da quelli della voce 8702), compresi gli autoveicoli del tipo «break» e le auto da corsa, azionati unicamente da motore elettrico per la propulsione |
+| 8703 90 | Autoveicoli da turismo e altri autoveicoli costruiti principalmente per il trasporto di persone (diversi da quelli della voce 8702), compresi gli autoveicoli del tipo «break» e le auto da corsa – altri |
 | 8704 | Autoveicoli per il trasporto di merci |
 | 8705 | Autoveicoli per usi speciali, diversi da quelli costruiti principalmente per il trasporto di persone o di merci (per esempio, carro-attrezzi, gru-automobili, autopompe, autocarri betoniera, autospazzatrici, veicoli spanditori, autocarri-officina, autovetture radiologiche) |
 | 8706 | Telai di autoveicoli delle voci da 8701 a 8705, con motore |
+| 8708 99 | Parti e accessori di autoveicoli delle voci da 8701 a 8705 – altri |
 | 8709 | Autocarrelli non muniti di un dispositivo di sollevamento, dei tipi utilizzati negli stabilimenti, nei depositi, nei porti o negli aeroporti, per il trasporto di merci su brevi distanze; carrelli-trattori dei tipi utilizzati nelle stazioni; loro parti |
 | 8710 00 00 | Carri da combattimento e autoblinde, anche armati; loro parti |
 | 8716 | Rimorchi e semirimorchi per qualsiasi veicolo; altri veicoli non automobili; loro parti |
@@ -1975,55 +2152,55 @@ Allegato 8
 
 (art. 15 cpv. 1 e 4, 29 cpv. 1)
 
-# Persone fisiche soggette alle misure finanziarie e al divieto di entrata e di transito, nonché imprese e organizzazioni soggette alle misure finanziarie[^370]
+# Persone fisiche soggette alle misure finanziarie e al divieto di entrata e di transito, nonché imprese e organizzazioni soggette alle misure finanziarie[^431]
 
 Allegato 9
 
 (art. 18 cpv. 1 lett. a e b, 19 cpv. 3 lett. c)
 
-# Banche e altre imprese soggette a restrizioni sui mercati monetari e finanziari[^371]
+# Banche e altre imprese soggette a restrizioni sui mercati monetari e finanziari[^432]
 
 Allegato 10
 
 (art. 18 cpv. 2 lett. a e b)
 
-# Banche e altre imprese soggette a restrizioni sui mercati monetari e finanziari[^372]
+# Banche e altre imprese soggette a restrizioni sui mercati monetari e finanziari[^433]
 
 Allegato 11
 
 (art. 18 cpv. 2 lett. a e b)
 
-# Banche e altre imprese soggette a restrizioni sui mercati monetari e finanziari[^373]
+# Banche e altre imprese soggette a restrizioni sui mercati monetari e finanziari[^434]
 
 Allegato 12
 
 (art. 18 cpv. 3 lett. a)
 
-# Banche e altre imprese soggette a restrizioni sui mercati monetari e finanziari[^374]
+# Banche e altre imprese soggette a restrizioni sui mercati monetari e finanziari[^435]
 
 Allegato 13
 
 (art. 18 cpv. 3 lett. a)
 
-# Banche e altre imprese soggette a restrizioni sui mercati monetari e finanziari[^375]
+# Banche e altre imprese soggette a restrizioni sui mercati monetari e finanziari[^436]
 
 Allegato 14
 
 (art. 27)
 
-# Banche e altre organizzazioni soggette al divieto di fornire servizi specializzati di messaggistica finanziaria[^376]
+# Banche e altre organizzazioni soggette al divieto di fornire servizi specializzati di messaggistica finanziaria[^437]
 
 Allegato 14a
 
 (art. 27*a* cpv. 2, 3 e 5 lett. e)
 
-# Banche, imprese e organizzazioni soggette al divieto di utilizzare determinati servizi specializzati di messaggistica finanziaria[^377]
+# Banche, imprese e organizzazioni soggette al divieto di utilizzare determinati servizi specializzati di messaggistica finanziaria[^438]
 
 Allegato 15
 
 (art. 15 cpv. 9<sup>bis</sup>, 24*a* cpv. 1 lett. a e 2 lett. b e d, nonché 28*b* cpv. 2<sup>bis</sup>)
 
-# Banche e altre organizzazioni soggette al divieto di transazioni[^378]
+# Banche e altre organizzazioni soggette al divieto di transazioni[^439]
 
 Allegato 15a
 
@@ -2040,6 +2217,12 @@ Allegato 15b
 # Persone e organismi soggetti al divieto di transazioni in relazione con servizi di criptovaluta
 
 Questo allegato attualmente non contiene voci.
+
+Allegato 15c
+
+(art. 24*d* cpv. 1)
+
+# Porti, chiuse e aeroporti soggetti a restrizioni[^440]
 
 Allegato 16
 
@@ -2523,7 +2706,7 @@ Il divieto di cui all’articolo 14*b* si applica ai beni di lusso di valore sup
 
 Allegato 19
 
-(art. 9*b* cpv. 1 e 14*f* cpv. 1[^379])
+(art. 9*b* cpv. 1 e 14*f* cpv. 1[^441])
 
 # Carboturbi e additivi per carburanti
 
@@ -2677,16 +2860,17 @@ Allegato 20
 |  | 7005 | Vetro del tipo «float glass» e vetro levigato o smerigliato su una o entrambe le facce, in lastre o in fogli, anche con strato assorbente, riflettente o non riflettente, ma non altrimenti lavorato |
 |  | 7007 | Vetro di sicurezza, costituito da vetri temperati o formati da fogli aderenti fra loro |
 |  | 7010 | Damigiane, bottiglie, boccette, barattoli, vasi, imballaggi tubolari, ampolle e altri recipienti per il trasporto o l’imballaggio, di vetro; barattoli per conserve, di vetro; tappi, coperchi e altri dispositivi di chiusura, di vetro |
-|  | 7019 | Fibre di vetro (compresa la lana di vetro) e lavori di queste materie (per esempio filati, filati accoppiati in parallelo senza torsione (rovings), tessuti) |
+|  | 7019 | Fibre di vetro (compresa la lana di vetro) e lavori di queste materie (per esempio filati, filati accoppiati in parallelo senza torsione [rovings], tessuti) |
 |  | 7104 | Pietre sintetiche o ricostituite, anche lavorate o assortite ma non infilate, né montate, né incastonate; pietre sintetiche o ricostituite non assortite, infilate temporaneamente per comodità di trasporto |
 |  | 7106 | Argento (compreso l’argento dorato e l’argento platinato) greggio o semilavorato, o in polvere |
 |  | 7112 | Cascami e rottami di metalli preziosi o di placcati o doppiati di metalli preziosi; altri cascami ed avanzi contenenti metalli preziosi o composti di metalli preziosi dei tipi utilizzati principalmente per il recupero dei metalli preziosi diversi dai prodotti della voce 8549 |
 |  | 7115 | Altri lavori di metalli preziosi o di metalli placcati o doppiati di metalli preziosi |
 |  | 7201 | Ghise gregge e ghise specolari in pani, salmoni o altre forme primarie |
 |  | 7202 | Ferro-leghe |
-|  | 7203 | Prodotti ferrosi ottenuti per riduzione diretta di minerali di ferro e altri prodotti ferrosi spugnosi, in pezzi, palline o forme simili; ferro di purezza minima, in peso, di 99,94%, in pezzi, palline o forme simili |
+|  | 7203 | Prodotti ferrosi ottenuti per riduzione diretta di minerali di ferro e altri prodotti ferrosi spugnosi, in pezzi, palline o forme simili; ferro di purezza minima, in peso, di 99,94 %, in pezzi, palline o forme simili |
 |  | 7205 | Graniglie e polveri, di ghisa greggia, di ghisa specolare, di ferro o di acciaio |
 |  | 7408 | Fili di rame |
+|  | 7601 | Alluminio greggio |
 |  | 7604 | Barre e profilati di alluminio |
 |  | 7605 | Fili di alluminio |
 |  | 7606 | Lamiere e nastri di alluminio, di spessore eccedente 0,2 mm |
@@ -2735,8 +2919,8 @@ Allegato 20
 |  | 8525 | Apparecchi trasmittenti per la radiodiffusione o la televisione, anche muniti di un apparecchio ricevente o di un apparecchio per la registrazione o la riproduzione del suono; telecamere, fotocamere digitali e videocamere digitali (camescopes) |
 |  | 8526 | Apparecchi di radiorilevamento e di radioscandaglio (radar), apparecchi di radionavigazione ed apparecchi di radiotelecomando |
 |  | 8531 | Apparecchi elettrici di segnalazione acustica o visiva (per esempio suonerie, sirene, quadri indicatori, apparecchi di avvertimento contro il furto e l’incendio), diversi da quelli delle voci 8512 o 8530 |
-|  | 8535 | Apparecchi per l’interruzione, il sezionamento, la protezione, la diramazione, il collegamento o l’allacciamento dei circuiti elettrici (per esempio interruttori, commutatori, interruttori di sicurezza, scaricatori, limitatori di tensione, parasovratensori, prese di corrente e altri elementi di collegamento, cassette di giunzione) per una tensione eccedente 1 000 Volt |
-|  | 8536 | Apparecchi per l’interruzione, il sezionamento, la protezione, la diramazione, il collegamento o l’allacciamento di circuiti elettrici (per esempio interruttori, commutatori, relè, interruttori di sicurezza, parasovratensori, spine e prese di corrente, portalampade, connettori, cassette di giunzione), per una tensione non eccedente 1 000 Volt; connettori per fibre ottiche, fasci o cavi di fibre ottiche |
+|  | 8535 | Apparecchi per l’interruzione, il sezionamento, la protezione, la diramazione, il collegamento o l’allacciamento dei circuiti elettrici (per esempio interruttori, commutatori, interruttori di sicurezza, scaricatori, limitatori di tensione, parasovratensori, prese di corrente e altri elementi di collegamento, cassette di giunzione) per una tensione eccedente 1000 Volt |
+|  | 8536 | Apparecchi per l’interruzione, il sezionamento, la protezione, la diramazione, il collegamento o l’allacciamento di circuiti elettrici (per esempio interruttori, commutatori, relè, interruttori di sicurezza, parasovratensori, spine e prese di corrente, portalampade, connettori, cassette di giunzione), per una tensione non eccedente 1000 Volt; connettori per fibre ottiche, fasci o cavi di fibre ottiche |
 |  | 8537 | Quadri, pannelli, mensole, banchi, armadi ed altri supporti provvisti di vari apparecchi delle voci 8535 o 8536, per il comando o la distribuzione elettrica, anche incorporanti strumenti e apparecchi del capitolo 90, e apparecchi di comando numerico, diversi dagli apparecchi di commutazione della voce 8517 |
 |  | 8538 | Parti riconoscibili come destinate esclusivamente o principalmente agli apparecchi delle voci 8535, 8536 o 8537 |
 |  | 8539 | Lampade e tubi elettrici a incandescenza o a scarica, compresi gli oggetti detti «fari e proiettori sigillati» e le lampade e tubi a raggi ultravioletti o infrarossi; lampade ad arco; fonti luminose con diodi emettitori di luce (LED) |
@@ -2777,19 +2961,10 @@ Allegato 21
 
 # Contingenti di importazione di determinati beni
 
-## 1. Beni che sono stati inseriti nell’allegato prima del 29 marzo 2023
-
-| Voce di tariffa doganale | Designazione | Quantità | Periodo |
+| Voce di tariffa <br>doganale | Designazione | Quantità | Periodo |
 |---|---|---|---|
-| 3104 20 | Cloruro <br>di potassio | 1720 tonnellate | Dal 29 luglio al 28 luglio dell’anno successivo |
-| 3105 20, 3105 60, 3105 90 | Concimi minerali o chimici contenenti i tre elementi fertilizzanti azoto, fosforo e potassio; concimi minerali o chimici contenenti i due elementi fertilizzanti fosforo e potassio; altri concimi contenenti cloruro di potassio | 1636 tonnellate combinate | Dal 29 luglio al 28 luglio dell’anno successivo |
-
-## 2. Beni che sono stati inseriti nell’allegato dopo il 29 marzo 2023
-
-| Voce di tariffa doganale | Designazione | Quantità | Periodo |
-|---|---|---|---|
-| 2803 | Carbonio (neri di carbonio e altre forme di carbonio non nominate né comprese altrove) | 42 tonnellate | Dal 29 marzo 2023 al 24 giugno 2024 |
-| 4002 | Gomma sintetica e fatturato (factis) in forme primarie o in lastre, fogli o nastri; mescole di prodotti della voce 4001 con prodotti di questa voce, in forme primarie o in lastre, fogli o nastri | 4072 tonnellate | Dal 29 marzo 2023 al 24 giugno 2024 |
+| 3104 20 | Cloruro di potassio | 1720 tonnellate | Dal 29 luglio al 28 luglio dell’anno successivo |
+| 3105 20, 3105 60, 3105 90 | Concimi minerali o chimici contenenti i tre elementi fertilizzanti azoto, fosforo e potassio; Concimi minerali o chimici contenenti i due elementi fertilizzanti fosforo e potassio; Altri concimi contenenti cloruro di potassio | 1636 tonnellate combinate | Dal 29 luglio al 28 luglio dell’anno successivo |
 
 Allegato 22
 
@@ -2797,7 +2972,7 @@ Allegato 23
 
 (art. 11*a* cpv. 1)
 
-# Beni per il rafforzamento dell’industria[^380]
+# Beni per il rafforzamento dell’industria[^442]
 
 Allegato 23a
 
@@ -2807,20 +2982,39 @@ Allegato 23a
 
 | Voce di tariffa | Designazione delle merci |
 |---|---|
-| 8409 99 00 | Parti riconoscibili come destinate, esclusivamente o principalmente, ai motori delle voci 8407 o 8408 - altre |
+| 3811 90 00 | Inibitori di ossidazione, additivi peptizzanti, preparazioni per migliorare la viscosità, additivi contro la corrosione ed altri additivi preparati, per oli minerali (compresa la benzina) o per altri liquidi adoperati per gli stessi scopi degli oli minerali (escl. preparazioni antidetonanti e additivi per oli lubrificanti) |
+| 3815 12 00 | Catalizzatori su supporti aventi come sostanza attiva un metallo prezioso o un composto di un metallo prezioso, non nominati altrove |
+| 7219 21 00 | Prodotti laminati piatti di acciai inossidabili, di larghezza uguale o superiore a 600 mm, semplicemente laminati a caldo, non arrotolati, di spessore superiore a 10 mm |
+| 7225 40 00 | Prodotti laminati piatti di altri acciai legati, diversi dagli acciai inossidabili, di larghezza uguale o superiore a 600 mm, semplicemente laminati a caldo, non arrotolati (escl. prodotti di acciai al silicio detti «magnetici») |
+| 7304 29 00 | Tubi di rivestimento o di produzione, senza saldatura, dei tipi utilizzati per l’estrazione del petrolio o del gas, di ferro o di acciaio (escl. prodotti di ghisa) |
+| 7311 00 00 | Recipienti di ghisa, ferro o acciaio, per gas compressi o liquefatti |
+| 8409 99 00 | Parti riconoscibili come destinate, esclusivamente o principalmente, ai motori delle voci 8407 o 8408 – altre |
 | 8412 21 00 | Motori idraulici a movimento rettilineo (cilindri) |
 | 8413 50 00 | Altre pompe volumetriche alternative per liquidi |
 | 8421 23 00 | Apparecchi per filtrare gli oli minerali nei motori con accensione a scintilla o per compressione |
 | 8421 31 00 | Filtri d’immissione dell’aria per motori con accensione a scintilla o per compressione |
+| 8425 11 00 | Paranchi con motore elettrico |
 | 8428 39 00 | Altri apparecchi elevatori, trasportatori o convogliatori, a azione continua, per merci – altri |
 | 8429 59 00 | Escavatori, caricatori e altri caricatrici-palatrici: semoventi (esclusi gli escavatori con sovrastruttura che può effettuare una rotazione di 360° e caricatori a caricamento frontale) |
 | 8431 39 00 | Parti riconoscibili come destinate, esclusivamente o principalmente, alle machine o apparecchi elevatori, trasportatori o convogliatori, a azione continua, per merci – altre |
+| 8456 30 00 | Macchine utensili che operano con asportazione di qualsiasi materia, operanti per elettroerosione |
+| 8460 | Macchine per sbavare, affilare, molare, rettificare, smerigliare, levigare o per altre operazioni di finitura dei metalli o dei cermet, operanti a mezzo di mole, abrasivi o prodotti per lucidare, diverse dalle macchine per il taglio o la finitura degli ingranaggi della voce 8461 |
+| 8466 20 00 | Portapezzi |
+| 8467 29 00 | Utensili a motore elettrico incorporato, per l’impiego a mano (escl. seghe, troncatrici e foratrici) |
 | 8471 30 00 | Macchine automatiche per l’elaborazione dell’informazione, portatili, di peso uguale o inferiore a 10 kg, che comportano almeno una unità centrale di elaborazione, una tastiera e uno schermo |
 | 8471 70 00 | Unità di memoria per macchine automatiche per l’elaborazione dell’informazione |
-| 8481 20 00 | valvole per trasmissioni oleoidrauliche o pneumatiche |
-| 8502 20 00 | gruppi elettrogeni con motore a pistone con accensione a scintilla (motori a scoppio) |
+| 8474 39 00 | Macchine ed apparecchi per mescolare o impastare le materie minerali solide, comprese le polveri e le paste (escl. betoniere ed apparecchi per preparare il cemento, macchine per mescolare le materie minerali al bitume e calandre) |
+| 8481 20 00 | Valvole per trasmissioni oleoidrauliche o pneumatiche |
+| 8482 99 00 | Parti di cuscinetti a rotolamento, a sfere, a cilindri, a rulli o ad aghi (a rullini) (escl. sfere, cilindri, rulli ed aghi) |
+| 8483 50 00 | Volani e pulegge, comprese le carrucole a staffa |
+| 8502 20 00 | Gruppi elettrogeni con motore a pistone con accensione a scintilla (motori a scoppio) |
 | 8507 10 00 | Accumulatori al piombo, dei tipi utilizzati per l’avviamento dei motori a pistone |
-| 8705 10 00 | gru-automobili |
+| 8511 10 00 | Candele di accensione per motori con accensione a scintilla o per compressione |
+| 8515 19 00 | Macchine per la brasatura forte o tenera (escl. ferri e pistole per brasare) |
+| 8543 30 00 | Macchine ed apparecchi per la galvanoplastica, l’elettrolisi o l’elettroforesi |
+| 8705 10 00 | Gru-automobili |
+| 8708 99 00 | Altre parti e accessori di autoveicoli delle voci da 8701 a 8705 |
+| 9024 | Macchine e apparecchi per prove di durezza, di trazione, di compressione, di elasticità o di altre proprietà meccaniche dei materiali (per esempio, metalli, legno, tessili, carta, materie plastiche) |
 
 Allegato 24
 
@@ -2837,7 +3031,7 @@ Allegato 25
 
 (art. 29*b*)
 
-# Media russi[^381]
+# Media russi[^443]
 
 Allegato 26
 
@@ -2968,7 +3162,7 @@ Allegato 31
 
 (art. 14*f*cpv. 1 e 14*g* cpv. 1)
 
-# Beni ad alta priorità[^382]
+# Beni ad alta priorità[^444]
 
 Allegato 32
 
@@ -3004,7 +3198,69 @@ Allegato 33
 
 (art. 12*d* cpv. 1–6)
 
-# Navi soggette a restrizioni[^383]
+# Navi soggette a restrizioni[^445]
+
+Allegato 34
+
+(art. 2*a* cpv. 4<sup>bis</sup>, 6 cpv. 1<sup>ter</sup>, 9*a* cpv. 3<sup>bis</sup> e 9*b* cpv. 2<sup>ter</sup>)
+
+# Lista dei Paesi verso i quali è consentita la fornitura di beni da incorporare in altri beni
+
+Argentina
+
+Australia
+
+Austria
+
+Belgio
+
+Canada
+
+Repubblica Ceca
+
+Danimarca
+
+Finlandia
+
+Francia
+
+Germania
+
+Giappone
+
+Grecia
+
+Irlanda EIRE
+
+Italia
+
+Lussemburgo
+
+Norvegia
+
+Nuova Zelanda
+
+Paesi Bassi
+
+Polonia
+
+Portogallo
+
+Regno Unito di Gran Bretagna e Irlanda
+
+Spagna
+
+Stati Uniti d’America
+
+Svezia
+
+Ungheria
+
+Allegato 35
+
+(art. 29*a* cpv. 1<sup>bis</sup> lett. a)
+
+# Vettori aerei soggetti a restrizioni[^446]
 
 [^1]: RS 101
 [^2]: RS 946.231
@@ -3018,374 +3274,437 @@ Allegato 33
 [^10]: Introdotto dalla cifra I dell’O del 23 nov. 2022, in vigore dal 23 nov. 2022 alle ore 18.00 (RU 2022 708).
 [^11]: Con effetto fino al 22 nov. 2026 (RU 2023 452 cifra III).
 [^12]: Introdotto dalla cifra I dell’O del 29 mar. 2023, in vigore dal 29 mar. 2023 alle ore 20.00 al 28 mar. 2027 (RU 2023 168).
-[^13]: Introdotto dalla cifra I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 al 15 ago. 2027 (RU 2023 452).
+[^13]: Introdotto dalla cifra I dell’O del 16 ago. 2023 (RU 2023 452). Nuovo testo giusta la cifra I dell’O del 14 mag. 2025, in vigore dal 15 mag. 2025 (RU 2025 310).
 [^14]: Nuovo testo giusta la cifra I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
 [^15]: Nuovo testo giusta la cifra I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
 [^16]: RS 0.515.08
 [^17]: Nuovo testo giusta la cifra I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
-[^18]: Nuovo testo giusta la cifra I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
-[^19]: Nuovo testo giusta la cifra I dell’O del 25 gen. 2023, in vigore dal 25 gen. 2023 alle ore 18.00 (RU 2023 31).
-[^20]: Abrogato dalla cifra I dell’O del 23 nov. 2022, con effetto dal 23 nov. 2022 alle ore 18.00 (RU 2022 708).
-[^21]: RS 946.202.1
-[^22]: Nuovo testo giusta la cifra I dell’O del 25 gen. 2023, in vigore dal 25 gen. 2023 alle ore 18.00 (RU 2023 31).
-[^23]: In vigore fino al 28 feb. 2026 (RU 2022 198).
-[^24]: Introdotto dalla cifra I dell’O del 29 mar. 2023, in vigore dal 29 mar. 2023 alle ore 20.00 (RU 2023 168).
-[^25]: In vigore fino al 28 feb. 2026 (RU 2022 198).
-[^26]: Con effetto fino al 15 ago. 2027 (RU 2023 452).
-[^27]: Introdotto dalla cifra I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
-[^28]: Nuovo testo giusta la cifra I dell’O del 23 nov. 2022, in vigore dal 23 nov. 2022 alle ore 18.00 (RU 2022 708).
-[^29]: Nuovo testo giusta la cifra I dell’O del 25 mar. 2022, in vigore dal 25 mar. 2022 alle ore 23.00 al 28 feb. 2026 (RU 2022 198).
-[^30]: Introdotto dalla cifra I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00, la lett. b con effetto fino al 15 ago. 2027 (RU 2023 452).
-[^31]: In vigore fino al 28 feb. 2026 (RU 2022 198).
-[^32]: Con effetto fino al 15 ago. 2027 (RU 2023 452).
-[^33]: Introdotto dalla cifra I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
-[^34]: Nuovo testo giusta la cifra I dell’O del 25 mar. 2022, in vigore dal 25 mar. 2022 alle ore 23.00 al 28 feb. 2026 (RU 2022 198).
-[^35]: In vigore fino al 28 feb. 2026 (RU 2022 198).
-[^36]: Nuovo testo giusta la cifra I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
-[^37]: Nuovo testo giusta la cifra I dell’O del 31 ago. 2022, in vigore dal 31 ago. 2022 alle ore 18.00 (RU 2022 477).
-[^38]: Abrogata dalla cifra I dell’O del 31 ago. 2022, con effetto dal 31 ago. 2022 alle ore 18.00 (RU 2022 477).
-[^39]: RS 946.202.1
-[^40]: Introdotto dalla cifra I dell’O del 29 mar. 2023 (RU 2023 168). Nuovo testo giusta la cifra I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
-[^41]: Nuovo testo giusta la cifra I dell’O del 27 apr. 2022, in vigore dal 27 apr. 2022 alle ore 18.00 (RU 2022 260).
-[^42]: Nuovo testo giusta la cifra I dell’O del 27 apr. 2022, in vigore dal 27 apr. 2022 alle ore 18.00 (RU 2022 260).
-[^43]: Nuovo testo giusta la cifra I dell’O del 31 ago. 2022, in vigore dal 31 ago. 2022 alle ore 18.00 (RU 2022 477).
-[^44]: Nuovo testo giusta la cifra I dell’O del 31 ago. 2022, in vigore dal 31 ago. 2022 alle ore 18.00 (RU 2022 477).
-[^45]: Introdotta dalla cifra I dell’O del 31 ago. 2022, in vigore dal 31 ago. 2022 alle ore 18.00 (RU 2022 477).
-[^46]: Introdotta dalla cifra I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
-[^47]: Introdotto dalla cifra I dell’O del 29 mar. 2023 (RU 2023 168). Nuovo testo giusta la cifra I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
-[^48]: Nuovo testo giusta la cifra I dell’O del 27 apr. 2022, in vigore dal 27 apr. 2022 alle ore 18.00 (RU 2022 260).
-[^49]: RS 946.202.1
-[^50]: Introdotto dalla cifra I dell’O del 25 mar. 2022, in vigore dal 25 mar. 2022 alle ore 23.00 (RU 2022 198).
-[^51]: Nuovo testo giusta la cifra I dell’O del 25 gen. 2023, in vigore dal 25 gen. 2023 alle ore 18.00 (RU 2023 31).
-[^52]: RS 946.202.1
-[^53]: Nuovo testo giusta la cifra I dell’O del 25 gen. 2023, in vigore dal 25 gen. 2023 alle ore 18.00 (RU 2023 31).
-[^54]: Introdotto dalla cifra I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
-[^55]: Introdotto dalla cifra I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
-[^56]: Nuovo testo giusta la cifra I dell’O del 23 nov. 2022, in vigore dal 23 nov. 2022 alle ore 18.00 (RU 2022 708).
-[^57]: Introdotto dalla cifra I dell’O del 27 apr. 2022, in vigore dal 27 apr. 2022 alle ore 18.00 (RU 2022 260).
-[^58]: Introdotto dalla cifra I dell’O del 23 nov. 2022 (RU 2022 708). Nuovo testo giusta la cifra I dell’O del 25 gen. 2023, in vigore dal 25 gen. 2023 alle ore 18.00 (RU 2023 31).
-[^59]: Introdotto dalla cifra I dell’O del 25 gen. 2023 (RU 2023 31). Nuovo testo giusta la cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
-[^60]: Introdotto dalla cifra I dell’O del 16 ago. 2023 (RU 2023 452). Nuovo testo giusta la cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
-[^61]: Introdotto dalla cifra I dell’O del 16 ago. 2023 (RU 2023 452). Nuovo testo giusta la cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
-[^62]: Introdotto dalla cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
-[^63]: Introdotto dalla cifra I dell’O del 31 ago. 2022, in vigore dal 31 ago. 2022 alle ore 18.00 (RU 2022 477).
+[^18]: Introdotto dalla cifra I dell’O del 14 mag. 2025, in vigore dal 15 mag. 2025 (RU 2025 310).
+[^19]: Nuovo testo giusta la cifra I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
+[^20]: Nuovo testo giusta la cifra I dell’O del 25 gen. 2023, in vigore dal 25 gen. 2023 alle ore 18.00 (RU 2023 31).
+[^21]: Abrogato dalla cifra I dell’O del 23 nov. 2022, con effetto dal 23 nov. 2022 alle ore 18.00 (RU 2022 708).
+[^22]: RS 946.202.1
+[^23]: Nuovo testo giusta la cifra I dell’O del 25 gen. 2023, in vigore dal 25 gen. 2023 alle ore 18.00 (RU 2023 31).
+[^24]: In vigore fino al 28 feb. 2026 (RU 2022 198).
+[^25]: Introdotta dalla cifra I dell’O del 14 mag. 2025, in vigore dal 15 mag. 2025 (RU 2025 310).
+[^26]: Introdotto dalla cifra I dell’O del 29 mar. 2023, in vigore dal 29 mar. 2023 alle ore 20.00 (RU 2023 168).
+[^27]: In vigore fino al 28 feb. 2026 (RU 2022 198).
+[^28]: Introdotta dalla cifra I dell’O del 14 mag. 2025, in vigore dal 15 mag. 2025 (RU 2025 310).
+[^29]: Con effetto fino al 15 ago. 2027 (RU 2023 452).
+[^30]: Introdotta dalla cifra I dell’O del 14 mag. 2025, in vigore dal 15 mag. 2025 (RU 2025 310).
+[^31]: Introdotto dalla cifra I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
+[^32]: Nuovo testo giusta la cifra I dell’O del 23 nov. 2022, in vigore dal 23 nov. 2022 alle ore 18.00 (RU 2022 708).
+[^33]: Nuovo testo giusta la cifra I dell’O del 25 mar. 2022, in vigore dal 25 mar. 2022 alle ore 23.00 al 28 feb. 2026 (RU 2022 198).
+[^34]: Introdotta dalla cifra I dell’O del 14 mag. 2025, in vigore dal 15 mag. 2025 (RU 2025 310).
+[^35]: Introdotto dalla cifra I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00, la lett. b con effetto fino al 15 ago. 2027 (RU 2023 452).
+[^36]: In vigore fino al 28 feb. 2026 (RU 2022 198).
+[^37]: Introdotta dalla cifra I dell’O del 14 mag. 2025, in vigore dal 15 mag. 2025 (RU 2025 310).
+[^38]: Con effetto fino al 15 ago. 2027 (RU 2023 452).
+[^39]: Introdotta dalla cifra I dell’O del 14 mag. 2025, in vigore dal 15 mag. 2025 (RU 2025 310).
+[^40]: Introdotto dalla cifra I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
+[^41]: Nuovo testo giusta la cifra I dell’O del 25 mar. 2022, in vigore dal 25 mar. 2022 alle ore 23.00 al 28 feb. 2026 (RU 2022 198).
+[^42]: In vigore fino al 28 feb. 2026 (RU 2022 198).
+[^43]: Nuovo testo giusta la cifra I dell’O del 14 mag. 2025, in vigore dal 15 mag. 2025 (RU 2025 310).
+[^44]: Nuovo testo giusta la cifra I dell’O del 14 mag. 2025, in vigore dal 15 mag. 2025 (RU 2025 310).
+[^45]: Abrogate dalla cifra I dell’O del 14 mag. 2025, con effetto dal 15 mag. 2025 (RU 2025 310).
+[^46]: Abrogata dalla cifra I dell’O del 31 ago. 2022, con effetto dal 31 ago. 2022 alle ore 18.00 (RU 2022 477).
+[^47]: Abrogata dalla cifra I dell’O del 14 mag. 2025, in vigore dal 15 mag. 2025 (RU 2025 310).
+[^48]: RS 946.202.1
+[^49]: Introdotto dalla cifra I dell’O del 29 mar. 2023 (RU 2023 168). Nuovo testo giusta la cifra I dell’O del 14 mag. 2025, in vigore dal 15 mag. 2025 (RU 2025 310).
+[^50]: Introdotto dalla cifra I dell’O del 14 mag. 2025, in vigore dal 15 mag. 2025 (RU 2025 310).
+[^51]: Introdotto dalla cifra I dell’O del 14 mag. 2025, in vigore dal 15 mag. 2025 (RU 2025 310).
+[^52]: Nuovo testo giusta la cifra I dell’O del 27 apr. 2022, in vigore dal 27 apr. 2022 alle ore 18.00 (RU 2022 260).
+[^53]: Nuovo testo giusta la cifra I dell’O del 27 apr. 2022, in vigore dal 27 apr. 2022 alle ore 18.00 (RU 2022 260).
+[^54]: Nuovo testo giusta la cifra I dell’O del 31 ago. 2022, in vigore dal 31 ago. 2022 alle ore 18.00 (RU 2022 477).
+[^55]: Nuovo testo giusta la cifra I dell’O del 31 ago. 2022, in vigore dal 31 ago. 2022 alle ore 18.00 (RU 2022 477).
+[^56]: Introdotta dalla cifra I dell’O del 31 ago. 2022, in vigore dal 31 ago. 2022 alle ore 18.00 (RU 2022 477).
+[^57]: Introdotta dalla cifra I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
+[^58]: Introdotta dalla cifra I dell’O del 14 mag. 2025, in vigore dal 15 mag. 2025 (RU 2025 310).
+[^59]: Introdotta dalla cifra I dell’O del 14 mag. 2025, in vigore dal 15 mag. 2025 (RU 2025 310).
+[^60]: Introdotta dalla cifra I dell’O del 14 mag. 2025, in vigore dal 15 mag. 2025 (RU 2025 310).
+[^61]: Introdotto dalla cifra I dell’O del 29 mar. 2023 (RU 2023 168). Nuovo testo giusta la cifra I dell’O del 14 mag. 2025, in vigore dal 15 mag. 2025 (RU 2025 310).
+[^62]: Nuovo testo giusta la cifra I dell’O del 27 apr. 2022, in vigore dal 27 apr. 2022 alle ore 18.00 (RU 2022 260).
+[^63]: RS 946.202.1
 [^64]: Introdotto dalla cifra I dell’O del 25 mar. 2022, in vigore dal 25 mar. 2022 alle ore 23.00 (RU 2022 198).
-[^65]: In vigore fino al 28 feb. 2026 (RU 2022 198).
-[^66]: In vigore fino al 28 feb. 2026 (RU 2022 198).
-[^67]: Con effetto fino al 15 ago. 2027 (RU 2023 452).
+[^65]: Nuovo testo giusta la cifra I dell’O del 25 gen. 2023, in vigore dal 25 gen. 2023 alle ore 18.00 (RU 2023 31).
+[^66]: RS 946.202.1
+[^67]: Nuovo testo giusta la cifra I dell’O del 25 gen. 2023, in vigore dal 25 gen. 2023 alle ore 18.00 (RU 2023 31).
 [^68]: Introdotto dalla cifra I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
-[^69]: In vigore fino al 28 feb. 2026 (RU 2022 198).
-[^70]: In vigore fino al 28 feb. 2026 (RU 2022 198).
+[^69]: Introdotto dalla cifra I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
+[^70]: Nuovo testo giusta la cifra I dell’O del 23 nov. 2022, in vigore dal 23 nov. 2022 alle ore 18.00 (RU 2022 708).
 [^71]: Introdotto dalla cifra I dell’O del 27 apr. 2022, in vigore dal 27 apr. 2022 alle ore 18.00 (RU 2022 260).
-[^72]: Nuovo testo giusta la cifra I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 fino al 26 apr. 2026 (RU 2023 452).
-[^73]: Con effetto fino al 15 ago. 2027 (RU 2023 452).
-[^74]: Introdotto dalla cifra I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
-[^75]: In vigore fino al 26 apr. 2026 (RU 2022 260).
-[^76]: Nuovo testo giusta la cifra I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
-[^77]: Con effetto fino al 15 ago. 2027 (RU 2023 452).
-[^78]: Introdotto dalla cifra I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
-[^79]: Introdotto dalla cifra I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
-[^80]: Nuovo testo giusta la cifra I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
-[^81]: Nuovo testo giusta la cifra I dell’O del 27 apr. 2022, in vigore dal 27 apr. 2022 alle ore 18.00 (RU 2022 260).
-[^82]: Nuovo testo giusta la cifra I dell’O del 27 apr. 2022, in vigore dal 27 apr. 2022 alle ore 18.00 (RU 2022 260).
-[^83]: Introdotto dalla cifra I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
-[^84]: Nuovo testo giusta la cifra I dell’O del 23 nov. 2022, in vigore dal 23 nov. 2022 alle ore 18.00 (RU 2022 708).
-[^85]: Introdotto dalla cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
-[^86]: Nuovo testo giusta la cifra I dell’O del 25 mar. 2022, in vigore dal 25 mar. 2022 alle ore 23.00 (RU 2022 198).
-[^87]: Introdotto dalla cifra I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
-[^88]: Nuovo testo giusta la cifra I dell’O del 27 apr. 2022, in vigore dal 27 apr. 2022 alle ore 18.00 (RU 2022 260).
-[^89]: Abrogato dalla cifra I dell’O del 31 gen. 2024, con effetto dal 20 giu. 2024 (RU 2024 51).
-[^90]: Introdotto dalla cifra I dell’O del 31 gen. 2024, in vigore dal 20 giu. 2024 (RU 2024 51).
-[^91]: Introdotto dalla cifra I dell’O del 27 apr. 2022, in vigore dal 27 apr. 2022 alle ore 18.00 (RU 2022 260).
-[^92]: Introdotto dalla cifra I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
+[^72]: Introdotto dalla cifra I dell’O del 23 nov. 2022 (RU 2022 708). Nuovo testo giusta la cifra I dell’O del 25 gen. 2023, in vigore dal 25 gen. 2023 alle ore 18.00 (RU 2023 31).
+[^73]: Introdotto dalla cifra I dell’O del 25 gen. 2023 (RU 2023 31). Nuovo testo giusta la cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
+[^74]: Introdotto dalla cifra I dell’O del 16 ago. 2023 (RU 2023 452). Nuovo testo giusta la cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
+[^75]: Introdotto dalla cifra I dell’O del 16 ago. 2023 (RU 2023 452). Nuovo testo giusta la cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
+[^76]: Introdotto dalla cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
+[^77]: Introdotto dalla cifra I dell’O del 31 ago. 2022, in vigore dal 31 ago. 2022 alle ore 18.00 (RU 2022 477).
+[^78]: Introdotto dalla cifra I dell’O del 25 mar. 2022, in vigore dal 25 mar. 2022 alle ore 23.00 (RU 2022 198).
+[^79]: In vigore fino al 28 feb. 2026 (RU 2022 198).
+[^80]: In vigore fino al 28 feb. 2026 (RU 2022 198).
+[^81]: Con effetto fino al 15 ago. 2027 (RU 2023 452).
+[^82]: Introdotto dalla cifra I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
+[^83]: In vigore fino al 28 feb. 2026 (RU 2022 198).
+[^84]: Introdotto dalla cifra I dell’O del 14 mag. 2025, in vigore dal 15 mag. 2025 (RU 2025 310).
+[^85]: In vigore fino al 28 feb. 2026 (RU 2022 198).
+[^86]: Introdotto dalla cifra I dell’O del 27 apr. 2022, in vigore dal 27 apr. 2022 alle ore 18.00 (RU 2022 260).
+[^87]: Nuovo testo giusta la cifra I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 fino al 26 apr. 2026 (RU 2023 452).
+[^88]: Con effetto fino al 15 ago. 2027 (RU 2023 452).
+[^89]: Introdotto dalla cifra I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
+[^90]: In vigore fino al 26 apr. 2026 (RU 2022 260).
+[^91]: Nuovo testo giusta la cifra I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
+[^92]: Con effetto fino al 15 ago. 2027 (RU 2023 452).
 [^93]: Introdotto dalla cifra I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
-[^94]: Nuovo testo giusta la cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
-[^95]: Nuovo testo giusta la cifra I dell’O del 12 feb. 2025, in vigore dal 13 feb. 2025 (RU 2025 98).
-[^96]: Nuovo testo giusta la cifra I dell’O del 23 nov. 2022, in vigore dal 23 nov. 2022 alle ore 18.00 (RU 2022 708).
-[^97]: Introdotta dalla cifra I dell’O del 23 nov. 2022, in vigore dal 23 nov. 2022 alle ore 18.00 (RU 2022 708).
-[^98]: Nuovo testo giusta la cifra I dell’O del 31 ago. 2022, in vigore dal 31 ago. 2022 alle ore 18.00 (RU 2022 477).
-[^99]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
-[^100]: Nuovo testo giusta la cifra I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
-[^101]: Introdotta dalla cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
-[^102]: Introdotta dalla cifra I dell’O del 16 ott. 2024 (RU 2024 564). Nuovo testo giusta la cifra I dell’O del 12 feb. 2025, in vigore dal 13 feb. 2025 (RU 2025 98).
-[^103]: Introdotta dalla cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
-[^104]: Introdotta dalla cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
-[^105]: Introdotto dalla cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
-[^106]: Introdotto dalla cifra I dell’O del 25 gen. 2023 (RU 2023 31). Nuovo testo giusta la cifra I dell’O del 29 mar. 2023, in vigore dal 29 mar. 2023 alle ore 20.00 (RU 2023 168).
-[^107]: Introdotto dalla cifra I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
-[^108]: Introdotta dalla cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
-[^109]: Abrogato dalla cifra I dell’O del 16 ago. 2023, con effetto dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
-[^110]: Introdotto dalla cifra I dell’O del 29 giu. 2022, in vigore dal 29 giu. 2022 alle ore 18.00 (RU 2022 381).
-[^111]: Nuovo testo giusta la cifra I dell’O del 16 dic. 2022, in vigore dal 16 dic. 2022 alle ore 18.00 (RU 2022 824).
-[^112]: Introdotto dalla cifra I dell’O del 25 gen. 2023, in vigore dal 25 gen. 2023 alle ore 18.00 (RU 2023 31).
-[^113]: Introdotto dalla cifra I dell’O del 29 giu. 2022 (RU 2022 381). Nuovo testo giusta la cifra I dell’O del 16 dic. 2022, in vigore dal 16 dic. 2022 alle ore 18.00 (RU 2022 824).
-[^114]: Introdotto dalla cifra I dell’O del 25 gen. 2023, in vigore dal 25 gen. 2023 alle ore 18.00 (RU 2023 31).
-[^115]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
-[^116]: Introdotto dalla cifra I dell’O del 25 gen. 2023 (RU 2023 31). Nuovo testo giusta la cifra I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
-[^117]: Introdotto dalla cifra I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
-[^118]: Introdotto dalla cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
-[^119]: Introdotto dalla cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
-[^120]: Introdotto dalla cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
-[^121]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
-[^122]: Introdotto dalla cifra I dell’O del 25 mar. 2022 (RU 2022 198). Nuovo testo giusta la cifra I dell’O del 23 nov. 2022, in vigore dal 23 nov. 2022 alle ore 18.00, il cpv. 2 in vigore dal 30 set. 2023 (RU 2022 708).
-[^123]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
-[^124]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
-[^125]: Introdotto dalla cifra I dell’O del 16 ago. 2023 (RU 2023 452). Nuovo testo giusta la cifra I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
-[^126]: Introdotto dalla cifra I dell’O del 25 mar. 2022, in vigore dal 25 mar. 2022 alle ore 23.00 (RU 2022 198).
-[^127]: Introdotto dalla cifra I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
-[^128]: Introdotto dalla cifra I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
-[^129]: Nuovo testo giusta la cifra I dell’O del 31 ago. 2022, in vigore dal 31 ago. 2022 alle ore 18.00 (RU 2022 477).
-[^130]: Introdotto dalla cifra I dell’O del 27 apr. 2022, in vigore dal 27 apr. 2022 alle ore 18.00 (RU 2022 260).
-[^131]: Introdotto dalla cifra I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
-[^132]: Introdotto dalla cifra I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
-[^133]: Introdotto dalla cifra I dell’O del 27 apr. 2022, in vigore dal 27 apr. 2022 alle ore 18.00, cpv. 3 vigore dal 29 lug. 2022 (RU 2022 260).
-[^134]: Nuovo testo giusta la cifra I dell’O del 29 giu. 2022, in vigore dal 29 giu. 2022 alle ore 18.00 (RU 2022 381).
-[^135]: Nuovo testo giusta la cifra I dell’O del 29 giu. 2022, in vigore dal 29 giu. 2022 alle ore 18.00 (RU 2022 381).
-[^136]: Nuovo testo giusta la cifra I dell’O del 23 nov. 2022, in vigore dal 23 nov. 2022 alle ore 18.00 (RU 2022 708).
-[^137]: Introdotta dalla cifra I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
-[^138]: Introdotto dalla cifra I dell’O del 23 nov. 2022 (RU 2022 708). Nuovo testo giusta la cifra I dell’O del 29 mar. 2023, in vigore dal 29 mar. 2023 alle ore 20.00 (RU 2023 168).
-[^139]: Nuovo testo giusta la cifra I dell’O del 21 ago. 2024, in vigore dal 27 ago. 2024 (RU 2024 433).
-[^140]: Introdotto dalla cifra I dell’O del 23 nov. 2022 (RU 2022 708). Nuovo testo giusta la cifra I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
-[^141]: Introdotto dalla cifra I dell’O del 23 nov. 2022 (RU 2022 708). Nuovo testo giusta la cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
-[^142]: Introdotto dalla cifra I dell’O del 3 ago. 2022, in vigore dal 3 ago. 2022 alle ore 18.00 (RU 2022 436).
-[^143]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
-[^144]: Nuovo testo giusta la cifra I dell’O del 31 ago. 2022, in vigore dal 31 ago. 2022 alle ore 18.00 (RU 2022 477).
-[^145]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
-[^146]: Introdotto dalla cifra I dell’O del 25 gen. 2023 (RU 2023 31). Nuovo testo giusta la cifra I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024, cpv. 4 dal 1° mar. 2024 dal 1° mar. 2024 (RU 2024 51).
-[^147]: Nuovo testo giusta la cifra I dell’O del 21 ago. 2024, in vigore dal 1° set. 2024 (RU 2024 433).
-[^148]: Introdotto dalla cifra I dell’O del 21 ago. 2024, in vigore dal 27 ago. 2024 (RU 2024 433).
-[^149]: Introdotto dalla cifra I dell’O del 21 ago. 2024, in vigore dal 27 ago. 2024 (RU 2024 433).
-[^150]: Nuovo testo giusta la cifra I dell’O del 21 ago. 2024, in vigore dal 27 ago. 2024 (RU 2024 433).
-[^151]: Introdotto dalla cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
-[^152]: Introdotto dalla cifra I dell’O del 31 gen. 2024, in vigore dal 20 mar. 2024 (RU 2024 51).
-[^153]: Nuovo testo giusta la cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
-[^154]: Introdotto dalla cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
-[^155]: Nuovo testo giusta la cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
-[^156]: Introdotto dalla cifra I dell’O del 16 ott. 2024, in vigore dal 26 dic. 2024 (RU 2024 564).
-[^157]: Nuovo testo giusta la cifra I dell’O del 31 ago. 2022, in vigore dal 31 ago. 2022 alle ore 18.00 (RU 2022 477).
-[^158]: Introdotto dalla cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
-[^159]: Introdotta dalla cifra I dell’O del 16 ago. 2023 (RU 2023 452). Abrogata dalla cifra I dell’O del 31 gen. 2024, con effetto dal 1° feb. 2024 (RU 2024 51).
-[^160]: Nuovo testo giusta la cifra I dell’O del 25 mar. 2022, in vigore dal 25 mar. 2022 alle ore 23.00 (RU 2022 198).
-[^161]: Introdotto dalla cifra I dell’O del 29 giu. 2022, in vigore dal 29 giu. 2022 alle ore 18.00 (RU 2022 381).
-[^162]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
-[^163]: Nuovo testo giusta la cifra I dell’O del 31 ago. 2022, in vigore dal 31 ago. 2022 alle ore 18.00 (RU 2022 477).
-[^164]: Abrogata dalla cifra I dell’O del 29 mar. 2023, con effetto dal 29 mar. 2023 alle ore 20.00 (RU 2023 168).
-[^165]: Introdotta dalla cifra I dell’O del 3 ago. 2022, in vigore dal 3 ago. 2022 alle ore 18.00 (RU 2022 436).
-[^166]: Nuovo testo giusta la cifra I dell’O del 25 mar. 2022, in vigore dal 25 mar. 2022 alle ore 23.00 (RU 2022 198).
-[^167]: Introdotto dalla cifra I dell’O del 27 apr. 2022 (RU 2022 260). Nuovo testo giusta la cifra I dell’O del 29 mar. 2023, in vigore dal 29 mar. 2023 alle ore 20.00 (RU 2023 168).
-[^168]: Regolamento (UE) n. 269/2014 del Consiglio, del 17 marzo 2014, concernente misure restrittive relative ad azioni che compromettono o minacciano l’integrità territoriale, al sovranità e l’indipendenza dell’Ucraina, versione della GU L 78 del 17.3.2014, modificato dal regolamento (UE) 2023/2873 del Consiglio, del 18 dicembre 2023, versione della GU L, 2023/2873, 18.12.2023.
-[^169]: Introdotto dalla cifra I dell’O del 29 mar. 2023 (RU 2023 168). Nuovo testo giusta la cifra I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
-[^170]: Introdotto dalla cifra I dell’O del 25 mar. 2022, in vigore dal 25 mar. 2022 alle ore 23.00 (RU 2022 198).
-[^171]: Introdotto dalla cifra I dell’O del 25 mar. 2022 (RU 2022 198). Nuovo testo giusta la cifra I dell’O del 27 apr. 2022, in vigore dal 27 apr. 2022 alle ore 18.00 (RU 2022 260).
-[^172]: Nuovo testo giusta la cifra I dell’O del 29 mar. 2023, in vigore dal 29 mar. 2023 alle ore 20.00 (RU 2023 168).
-[^173]: Introdotto dalla cifra I dell’O del 27 apr. 2022 (RU 2022 260). Nuovo testo giusta la cifra I dell’O del 3 ago. 2022, in vigore dal 3 ago. 2022 alle ore 18.00 (RU 2022 436).
-[^174]: Introdotto dalla cifra I dell’O del 25 gen. 2023, in vigore dal 25 gen. 2023 alle ore 18.00 (RU 2023 31).
-[^175]: Introdotto dalla cifra I dell’O del 29 mar. 2023 (RU 2023 168). Nuovo testo giusta la cifra I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
-[^176]: Introdotto dalla cifra I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
-[^177]: Introdotto dalla cifra I dell’O del 3 ago. 2022 (RU 2022 436). Nuovo testo giusta la cifra I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
-[^178]: Introdotto dalla cifra I dell’O del 23 nov. 2022, in vigore dal 23 nov. 2022 alle ore 18.00 (RU 2022 708).
-[^179]: Introdotto dalla cifra I dell’O del 23 nov. 2022, in vigore dal 23 nov. 2022 alle ore 18.00 (RU 2022 708).
-[^180]: Introdotto dalla cifra I dell’O del 25 gen. 2023, in vigore dal 25 gen. 2023 alle ore 18.00 (RU 2023 31).
-[^181]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
-[^182]: Introdotto dalla cifra I dell’O del 29 mar. 2023, in vigore dal 29 mar. 2023 alle ore 20.00 (RU 2023 168).
-[^183]: Introdotto dalla cifra I dell’O del 29 mar. 2023 (RU 2023 168). Nuovo testo giusta la cifra I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
-[^184]: Introdotto dalla cifra I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
-[^185]: Introdotto dalla cifra I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
-[^186]: Nuovo testo giusta la cifra I dell’O del 12 feb. 2025, in vigore dal 13 feb. 2025 (RU 2025 98).
-[^187]: Nuovo testo giusta la cifra I dell’O del 12 feb. 2025, in vigore dal 13 feb. 2025 (RU 2025 98).
-[^188]: Introdotto dalla cifra I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
-[^189]: Introdotto dalla cifra I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
-[^190]: Introdotto dalla cifra I dell’O del 3 ago. 2022 (RU 2022 436). Nuovo testo giusta la cifra I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
-[^191]: Introdotto dalla cifra I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
-[^192]: N. 13 della correzione del 15 mar. 2024 (RU 2024 107). Di detta mod. é tenuto conto unicamente nelle disp. menzionate nella RU.
-[^193]: Introdotto dalla cifra I dell’O del 29 mar. 2023, in vigore dal 29 mar. 2023 alle ore 20.00 (RU 2023 168).
-[^194]: Introdotto dalla cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
-[^195]: Nuovo testo giusta la cifra I dell’O del 25 mar. 2022, in vigore dal 25 mar. 2022 alle ore 23.00 (RU 2022 198).
-[^196]: Nuovo testo giusta la cifra I dell’O del 27 apr. 2022, in vigore dal 27 apr. 2022 alle ore 18.00 (RU 2022 260).
-[^197]: Nuovo testo giusta la cifra I dell’O del 25 gen. 2023, in vigore dal 25 gen. 2023 alle ore 18.00, la lett. b in vigore dal 17 mar. 2023 (RU 2023 31).
-[^198]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
-[^199]: Nuovo testo giusta la cifra I dell’O del 27 apr. 2022, in vigore dal 27 apr. 2022 alle ore 18.00 (RU 2022 260).
-[^200]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
-[^201]: Introdotta dalla cifra I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
-[^202]: Introdotta dalla cifra I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
-[^203]: Nuovo testo giusta la cifra I dell’O del 27 apr. 2022, in vigore dal 27 apr. 2022 alle ore 18.00 (RU 2022 260).
-[^204]: Nuovo testo giusta la cifra I dell’O del 23 nov. 2022, in vigore dal 23 nov. 2022 alle ore 18.00 (RU 2022 708).
-[^205]: Nuovo testo giusta la cifra I dell’O del 31 ago. 2022, in vigore dal 31 ago. 2022 alle ore 18.00 (RU 2022 477).
-[^206]: Nuovo testo giusta la cifra I dell’O del 25 gen. 2023, in vigore dal 25 gen. 2023 alle ore 18.00 (RU 2023 31).
-[^207]: Nuovo testo giusta la cifra I dell’O del 31 ago. 2022, in vigore dal 31 ago. 2022 alle ore 18.00 (RU 2022 477).
-[^208]: Introdotto dalla cifra I dell’O del 31 gen. 2024, in vigore dal 2 mar. 2024 (RU 2024 51).
-[^209]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
-[^210]: Introdotta dalla cifra I dell’O del 29 giu. 2022, in vigore dal 29 giu. 2022 alle ore 18.00 (RU 2022 381).
-[^211]: Introdotta dalla cifra I dell’O del 31 ago. 2022, in vigore dal 31 ago. 2022 alle ore 18.00 (RU 2022 477).
-[^212]: Nuovo testo giusta la cifra I dell’O del 27 apr. 2022, in vigore dal 27 apr. 2022 alle ore 18.00 (RU 2022 260).
-[^213]: Nuovo testo giusta la cifra I dell’O del 27 apr. 2022, in vigore dal 27 apr. 2022 alle ore 18.00 (RU 2022 260).
-[^214]: Nuovo testo giusta la cifra I dell’O del 23 nov. 2022, in vigore dal 23 nov. 2022 alle ore 18.00 (RU 2022 708).
-[^215]: Nuovo testo giusta la cifra I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
-[^216]: Nuovo testo giusta la cifra I dell’O del 23 nov. 2022, in vigore dal 23 nov. 2022 alle ore 18.00 (RU 2022 708).
-[^217]: Nuovo testo giusta la cifra I dell’O del 25 mar. 2022, in vigore dal 25 mar. 2022 alle ore 23.00 (RU 2022 198).
-[^218]: Nuovo testo giusta la cifra I dell’O del 29 mar. 2023, in vigore dal 29 mar. 2023 alle ore 20.00 (RU 2023 168).
-[^219]: Introdotto dalla cifra I dell’O del 29 mar. 2023, in vigore dal 29 mar. 2023 alle ore 20.00 (RU 2023 168).
-[^220]: Introdotto dalla cifra I dell’O del 29 mar. 2023, in vigore dal 29 mar. 2023 alle ore 20.00 (RU 2023 168).
-[^221]: Introdotto dalla cifra I dell’O del 25 mar. 2022, in vigore dal 25 mar. 2022 alle ore 23.00 (RU 2022 198).
-[^222]: Nuovo testo giusta la cifra I dell’O del 29 giu. 2022, in vigore dal 29 giu. 2022 alle ore 18.00 (RU 2022 381).
-[^223]: Introdotto dalla cifra I dell’O del 23 nov. 2022 (RU 2022 708). Nuovo testo giusta la cifra I dell’O del 25 gen. 2023, in vigore dal 25 gen. 2023 alle ore 18.00, le lett. b-d in vigore il 24 feb. 2023 (RU 2023 31).
-[^224]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
-[^225]: Nuovo testo giusta la cifra I dell’O del 3 ago. 2022, in vigore dal 3 ago. 2022 alle ore 18.00 (RU 2022 436).
-[^226]: Introdotta dalla cifra I dell’O del 29 giu. 2022, in vigore dal 29 giu. 2022 alle ore 18.00 (RU 2022 381).
-[^227]: Introdotta dalla cifra I dell’O del 3 ago. 2022 (RU 2022 436). Nuovo testo giusta la cifra I dell’O del 31 ago. 2022, in vigore dal 31 ago. 2022 alle ore 18.00 (RU 2022 477).
-[^228]: Introdotta dalla cifra I dell’O del 3 ago. 2022 (RU 2022 436). Nuovo testo giusta la cifra I dell’O del 31 ago. 2022, in vigore dal 31 ago. 2022 alle ore 18.00 (RU 2022 477).
-[^229]: Introdotta dalla cifra I dell’O del 3 ago. 2022, in vigore dal 3 ago. 2022 alle ore 18.00 (RU 2022 436).
-[^230]: Introdotta dalla cifra I dell’O del 29 mar. 2023 (RU 2023 168). Abrogata dalla cifra I dell’O del 31 gen. 2024, con effetto dal 1° feb. 2024 (RU 2024 51).
-[^231]: Nuovo testo giusta la cifra I dell’O del 29 mar. 2023, in vigore dal 29 mar. 2023 alle ore 20.00 (RU 2023 168).
-[^232]: Nuovo testo giusta la cifra I dell’O del 29 mar. 2023, in vigore dal 29 mar. 2023 alle ore 20.00 (RU 2023 168).
-[^233]: Nuovo testo giusta la cifra I dell’O del 25 gen. 2023, in vigore dal 25 gen. 2023 alle ore 18.00 (RU 2023 31).
-[^234]: Introdotto dalla cifra I dell’O del 25 gen. 2023, in vigore dal 25 gen. 2023 alle ore 18.00 (RU 2023 31).
-[^235]: Introdotto dalla cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
-[^236]: Introdotto dalla cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
-[^237]: Nuovo testo giusta la cifra I dell’O del 29 giu. 2022, in vigore dal 29 giu. 2022 alle ore 18.00 (RU 2022 381).
-[^238]: Nuovo testo giusta la cifra I dell’O del 27 apr. 2022, in vigore dal 27 apr. 2022 alle ore 18.00 (RU 2022 260).
-[^239]: Introdotto dalla cifra I dell’O del 25 mar. 2022, in vigore dal 15 apr. 2022 (RU 2022 198).
-[^240]: Nuovo testo giusta la cifra I dell’O del 31 ago. 2022, in vigore dal 31 ago. 2022 alle ore 18.00 (RU 2022 477).
-[^241]: Introdotto dalla cifra I dell’O del 25 mar. 2022 (RU 2022 198). Nuovo testo giusta la cifra I dell’O del 25 gen. 2023, in vigore dal 25 gen. 2023 alle ore 18.00 (RU 2023 31).
-[^242]: Nuovo testo giusta la cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
-[^243]: Introdotto dalla cifra I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
-[^244]: Introdotto dalla cifra I dell’O del 27 apr. 2022, in vigore dal 27 apr. 2022 alle ore 18.00 (RU 2022 260).
-[^245]: Nuovo testo giusta la cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
-[^246]: RS 0.422.10
-[^247]: RS 0.424.10
-[^248]: Introdotto dalla cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
-[^249]: Introdotto dalla cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
-[^250]: Introdotto dalla cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
-[^251]: Introdotto dalla cifra I dell’O del 27 apr. 2022, in vigore dal 27 apr. 2022 alle ore 18.00, il cpv. 2 entra in vigore il 29 mag. 2022 (RU 2022 260).
-[^252]: Abrogato temporanemente dalla cifra I dell’O del 29 giu. 2022, con effetto dal 29 giu. 2022 alle ore 18.00 al 31 lug. 2022 (RU 2022 381).
+[^94]: Introdotto dalla cifra I dell’O del 14 mag. 2025, in vigore dal 15 mag. 2025 (RU 2025 310).
+[^95]: Originario cpv. 2ter. Introdotto dalla cifra I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
+[^96]: Originario cpv. 3. Nuovo testo giusta la cifra I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
+[^97]: Nuovo testo giusta la cifra I dell’O del 27 apr. 2022, in vigore dal 27 apr. 2022 alle ore 18.00 (RU 2022 260).
+[^98]: Nuovo testo giusta la cifra I dell’O del 27 apr. 2022, in vigore dal 27 apr. 2022 alle ore 18.00 (RU 2022 260).
+[^99]: Introdotto dalla cifra I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
+[^100]: Nuovo testo giusta la cifra I dell’O del 23 nov. 2022, in vigore dal 23 nov. 2022 alle ore 18.00 (RU 2022 708).
+[^101]: Introdotto dalla cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
+[^102]: Nuovo testo giusta la cifra I dell’O del 14 mag. 2025, in vigore dal 15 mag. 2025 (RU 2025 310).
+[^103]: Nuovo testo giusta la cifra I dell’O del 14 mag. 2025, in vigore dal 15 mag. 2025 (RU 2025 310).
+[^104]: Introdotto dalla cifra I dell’O del 14 mag. 2025, in vigore dal 15 mag. 2025 (RU 2025 310).
+[^105]: Nuovo testo giusta la cifra I dell’O del 25 mar. 2022, in vigore dal 25 mar. 2022 alle ore 23.00 (RU 2022 198).
+[^106]: Nuovo testo giusta la cifra I dell’O del 14 mag. 2025, in vigore dal 15 mag. 2025 (RU 2025 310).
+[^107]: Nuovo testo giusta la cifra I dell’O del 14 mag. 2025, in vigore dal 15 mag. 2025 (RU 2025 310).
+[^108]: Introdotto dalla cifra I dell’O del 14 mag. 2025, in vigore dal 15 mag. 2025 (RU 2025 310).
+[^109]: Nuovo testo giusta la cifra I dell’O del 14 mag. 2025, in vigore dal 15 mag. 2025 (RU 2025 310).
+[^110]: Introdotto dalla cifra I dell’O del 16 ago. 2023 (RU 2023 452). Nuovo testo giusta la cifra I dell’O del 14 mag. 2025, in vigore dal 15 mag. 2025 (RU 2025 310).
+[^111]: Nuovo testo giusta la cifra I dell’O del 27 apr. 2022, in vigore dal 27 apr. 2022 alle ore 18.00 (RU 2022 260).
+[^112]: Abrogato dalla cifra I dell’O del 31 gen. 2024, con effetto dal 20 giu. 2024 (RU 2024 51).
+[^113]: Nuovo testo giusta la cifra I dell’O del 14 mag. 2025, in vigore dal 15 mag. 2025 (RU 2025 310).
+[^114]: Introdotto dalla cifra I dell’O del 31 gen. 2024, in vigore dal 20 giu. 2024 (RU 2024 51).
+[^115]: Introdotto dalla cifra I dell’O del 27 apr. 2022, in vigore dal 27 apr. 2022 alle ore 18.00 (RU 2022 260).
+[^116]: Introdotto dalla cifra I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
+[^117]: Introdotto dalla cifra I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
+[^118]: Nuovo testo giusta la cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
+[^119]: Nuovo testo giusta la cifra I dell’O del 14 mag. 2025, in vigore dal 15 mag. 2025 (RU 2025 310).
+[^120]: Nuovo testo giusta la cifra I dell’O del 23 nov. 2022, in vigore dal 23 nov. 2022 alle ore 18.00 (RU 2022 708).
+[^121]: Introdotta dalla cifra I dell’O del 23 nov. 2022, in vigore dal 23 nov. 2022 alle ore 18.00 (RU 2022 708).
+[^122]: Nuovo testo giusta la cifra I dell’O del 31 ago. 2022, in vigore dal 31 ago. 2022 alle ore 18.00 (RU 2022 477).
+[^123]: Nuovo testo giusta la cifra I dell’O del 14 mag. 2025, in vigore dal 15 mag. 2025 (RU 2025 310).
+[^124]: Nuovo testo giusta la cifra I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
+[^125]: Introdotta dalla cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
+[^126]: Introdotta dalla cifra I dell’O del 16 ott. 2024 (RU 2024 564). Nuovo testo giusta la cifra I dell’O del 12 feb. 2025, in vigore dal 13 feb. 2025 (RU 2025 98).
+[^127]: Introdotta dalla cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
+[^128]: Introdotta dalla cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
+[^129]: Introdotto dalla cifra I dell’O del 16 ott. 2024 (RU 2024 564). Nuovo testo giusta la cifra I dell’O del 14 mag. 2025, in vigore dal 15 mag. 2025 (RU 2025 310).
+[^130]: Introdotta dalla cifra I dell’O del 14 mag. 2025, in vigore dal 15 mag. 2025 (RU 2025 310).
+[^131]: Introdotta dalla cifra I dell’O del 14 mag. 2025, in vigore dal 15 mag. 2025 (RU 2025 310).
+[^132]: Introdotta dalla cifra I dell’O del 14 mag. 2025, in vigore dal 15 mag. 2025 (RU 2025 310).
+[^133]: Introdotto dalla cifra I dell’O del 25 gen. 2023 (RU 2023 31). Nuovo testo giusta la cifra I dell’O del 29 mar. 2023, in vigore dal 29 mar. 2023 alle ore 20.00 (RU 2023 168).
+[^134]: Introdotto dalla cifra I dell’O del 31 gen. 2024 (RU 2024 51). Nuovo testo giusta la cifra I dell’O del 14 mag. 2025, in vigore dal 15 mag. 2025 (RU 2025 310).
+[^135]: Introdotta dalla cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
+[^136]: Abrogato dalla cifra I dell’O del 16 ago. 2023, con effetto dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
+[^137]: Introdotto dalla cifra I dell’O del 29 giu. 2022, in vigore dal 29 giu. 2022 alle ore 18.00 (RU 2022 381).
+[^138]: Nuovo testo giusta la cifra I dell’O del 16 dic. 2022, in vigore dal 16 dic. 2022 alle ore 18.00 (RU 2022 824).
+[^139]: Introdotto dalla cifra I dell’O del 25 gen. 2023, in vigore dal 25 gen. 2023 alle ore 18.00 (RU 2023 31).
+[^140]: Introdotto dalla cifra I dell’O del 29 giu. 2022 (RU 2022 381). Nuovo testo giusta la cifra I dell’O del 16 dic. 2022, in vigore dal 16 dic. 2022 alle ore 18.00 (RU 2022 824).
+[^141]: Introdotto dalla cifra I dell’O del 25 gen. 2023, in vigore dal 25 gen. 2023 alle ore 18.00 (RU 2023 31).
+[^142]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
+[^143]: Introdotto dalla cifra I dell’O del 25 gen. 2023 (RU 2023 31). Nuovo testo giusta la cifra I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
+[^144]: Introdotto dalla cifra I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
+[^145]: Introdotto dalla cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
+[^146]: Introdotta dalla cifra I dell’O del 14 mag. 2025, in vigore dal 15 mag. 2025 (RU 2025 310).
+[^147]: Introdotto dalla cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
+[^148]: Introdotto dalla cifra I dell’O del 14 mag. 2025, in vigore dal 15 mag. 2025 (RU 2025 310).
+[^149]: Introdotto dalla cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
+[^150]: Introdotta dalla cifra I dell’O del 14 mag. 2025, in vigore dal 15 mag. 2025 (RU 2025 310).
+[^151]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
+[^152]: Nuovo testo giusta la cifra I dell’O del 14 mag. 2025, in vigore dal 15 mag. 2025 (RU 2025 310).
+[^153]: Introdotto dalla cifra I dell’O del 25 mar. 2022 (RU 2022 198). Nuovo testo giusta la cifra I dell’O del 23 nov. 2022, in vigore dal 23 nov. 2022 alle ore 18.00, il cpv. 2 in vigore dal 30 set. 2023 (RU 2022 708).
+[^154]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
+[^155]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
+[^156]: Introdotto dalla cifra I dell’O del 16 ago. 2023 (RU 2023 452). Nuovo testo giusta la cifra I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
+[^157]: Introdotto dalla cifra I dell’O del 25 mar. 2022, in vigore dal 25 mar. 2022 alle ore 23.00 (RU 2022 198).
+[^158]: Introdotto dalla cifra I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
+[^159]: Introdotto dalla cifra I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
+[^160]: Nuovo testo giusta la cifra I dell’O del 31 ago. 2022, in vigore dal 31 ago. 2022 alle ore 18.00 (RU 2022 477).
+[^161]: Introdotto dalla cifra I dell’O del 27 apr. 2022, in vigore dal 27 apr. 2022 alle ore 18.00 (RU 2022 260).
+[^162]: Introdotto dalla cifra I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
+[^163]: Introdotto dalla cifra I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
+[^164]: Introdotto dalla cifra I dell’O del 27 apr. 2022, in vigore dal 27 apr. 2022 alle ore 18.00, cpv. 3 vigore dal 29 lug. 2022 (RU 2022 260).
+[^165]: Nuovo testo giusta la cifra I dell’O del 29 giu. 2022, in vigore dal 29 giu. 2022 alle ore 18.00 (RU 2022 381).
+[^166]: Nuovo testo giusta la cifra I dell’O del 29 giu. 2022, in vigore dal 29 giu. 2022 alle ore 18.00 (RU 2022 381).
+[^167]: Nuovo testo giusta la cifra I dell’O del 23 nov. 2022, in vigore dal 23 nov. 2022 alle ore 18.00 (RU 2022 708).
+[^168]: Nuovo testo giusta la cifra I dell’O del 14 mag. 2025, in vigore dal 15 mag. 2025 (RU 2025 310).
+[^169]: Introdotta dalla cifra I dell’O del 31 gen. 2024 (RU 2024 51). Nuovo testo giusta la cifra I dell’O del 14 mag. 2025, in vigore dal 15 mag. 2025 (RU 2025 310).
+[^170]: Introdotto dalla cifra I dell’O del 23 nov. 2022 (RU 2022 708). Nuovo testo giusta la cifra I dell’O del 29 mar. 2023, in vigore dal 29 mar. 2023 alle ore 20.00 (RU 2023 168).
+[^171]: Nuovo testo giusta la cifra I dell’O del 21 ago. 2024, in vigore dal 27 ago. 2024 (RU 2024 433).
+[^172]: Introdotto dalla cifra I dell’O del 23 nov. 2022 (RU 2022 708). Nuovo testo giusta la cifra I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
+[^173]: Introdotta dalla cifra I dell’O del 14 mag. 2025, in vigore dal 15 mag. 2025 (RU 2025 310).
+[^174]: Introdotto dalla cifra I dell’O del 23 nov. 2022 (RU 2022 708). Nuovo testo giusta la cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
+[^175]: Introdotto dalla cifra I dell’O del 3 ago. 2022, in vigore dal 3 ago. 2022 alle ore 18.00 (RU 2022 436).
+[^176]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
+[^177]: Nuovo testo giusta la cifra I dell’O del 31 ago. 2022, in vigore dal 31 ago. 2022 alle ore 18.00 (RU 2022 477).
+[^178]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
+[^179]: Introdotto dalla cifra I dell’O del 25 gen. 2023 (RU 2023 31). Nuovo testo giusta la cifra I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024, cpv. 4 dal 1° mar. 2024 dal 1° mar. 2024 (RU 2024 51).
+[^180]: Nuovo testo giusta la cifra I dell’O del 21 ago. 2024, in vigore dal 1° set. 2024 (RU 2024 433).
+[^181]: Introdotto dalla cifra I dell’O del 21 ago. 2024, in vigore dal 27 ago. 2024 (RU 2024 433).
+[^182]: Introdotto dalla cifra I dell’O del 21 ago. 2024, in vigore dal 27 ago. 2024 (RU 2024 433).
+[^183]: Nuovo testo giusta la cifra I dell’O del 21 ago. 2024, in vigore dal 27 ago. 2024 (RU 2024 433).
+[^184]: Introdotto dalla cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
+[^185]: Introdotto dalla cifra I dell’O del 31 gen. 2024, in vigore dal 20 mar. 2024 (RU 2024 51).
+[^186]: Nuovo testo giusta la cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
+[^187]: Introdotto dalla cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
+[^188]: Nuovo testo giusta la cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
+[^189]: Introdotto dalla cifra I dell’O del 16 ott. 2024, in vigore dal 26 dic. 2024 (RU 2024 564).
+[^190]: Nuovo testo giusta la cifra I dell’O del 31 ago. 2022, in vigore dal 31 ago. 2022 alle ore 18.00 (RU 2022 477).
+[^191]: Introdotto dalla cifra I dell’O del 16 ott. 2024 (RU 2024 564). Nuovo testo giusta la cifra I dell’O del 14 mag. 2025, in vigore dal 15 mag. 2025 (RU 2025 310).
+[^192]: Introdotta dalla cifra I dell’O del 16 ago. 2023 (RU 2023 452). Abrogata dalla cifra I dell’O del 31 gen. 2024, con effetto dal 1° feb. 2024 (RU 2024 51).
+[^193]: Nuovo testo giusta la cifra I dell’O del 25 mar. 2022, in vigore dal 25 mar. 2022 alle ore 23.00 (RU 2022 198).
+[^194]: Introdotto dalla cifra I dell’O del 29 giu. 2022, in vigore dal 29 giu. 2022 alle ore 18.00 (RU 2022 381).
+[^195]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
+[^196]: Abrogata dalla cifra I dell’O del 14 mag. 2025, con effetto dal 15 mag. 2025 (RU 2025 310).
+[^197]: Nuovo testo giusta la cifra I dell’O del 14 mag. 2025, in vigore dal 15 mag. 2025 (RU 2025 310).
+[^198]: Abrogata dalla cifra I dell’O del 14 mag. 2025, con effetto dal 15 mag. 2025 (RU 2025 310).
+[^199]: Abrogata dalla cifra I dell’O del 29 mar. 2023, con effetto dal 29 mar. 2023 alle ore 20.00 (RU 2023 168).
+[^200]: Introdotta dalla cifra I dell’O del 3 ago. 2022, in vigore dal 3 ago. 2022 alle ore 18.00 (RU 2022 436).
+[^201]: Nuovo testo giusta la cifra I dell’O del 25 mar. 2022, in vigore dal 25 mar. 2022 alle ore 23.00 (RU 2022 198).
+[^202]: Introdotto dalla cifra I dell’O del 27 apr. 2022 (RU 2022 260). Nuovo testo giusta la cifra I dell’O del 29 mar. 2023, in vigore dal 29 mar. 2023 alle ore 20.00 (RU 2023 168).
+[^203]: Regolamento (UE) n. 269/2014 del Consiglio, del 17 mar. 2014, concernente misure restrittive relative ad azioni che compromettono o minacciano l’integrità territoriale, la sovranità e l’indipendenza dell’Ucraina, versione della GU L 78 del 17.3.2014, modificato dal regolamento (UE) 2023/2873 del Consiglio, del 18 dicembre 2023, versione della GU L, 2023/2873, 18.12.2023.
+[^204]: Introdotto dalla cifra I dell’O del 29 mar. 2023 (RU 2023 168). Nuovo testo giusta la cifra I dell’O del 14 mag. 2025, in vigore dal 15 mag. 2025 (RU 2025 310).
+[^205]: Introdotto dalla cifra I dell’O del 25 mar. 2022, in vigore dal 25 mar. 2022 alle ore 23.00 (RU 2022 198).
+[^206]: Introdotto dalla cifra I dell’O del 25 mar. 2022 (RU 2022 198). Nuovo testo giusta la cifra I dell’O del 27 apr. 2022, in vigore dal 27 apr. 2022 alle ore 18.00 (RU 2022 260).
+[^207]: Nuovo testo giusta la cifra I dell’O del 29 mar. 2023, in vigore dal 29 mar. 2023 alle ore 20.00 (RU 2023 168).
+[^208]: Introdotto dalla cifra I dell’O del 27 apr. 2022 (RU 2022 260). Nuovo testo giusta la cifra I dell’O del 3 ago. 2022, in vigore dal 3 ago. 2022 alle ore 18.00 (RU 2022 436).
+[^209]: Introdotto dalla cifra I dell’O del 25 gen. 2023, in vigore dal 25 gen. 2023 alle ore 18.00 (RU 2023 31).
+[^210]: Introdotto dalla cifra I dell’O del 29 mar. 2023 (RU 2023 168). Nuovo testo giusta la cifra I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
+[^211]: Introdotto dalla cifra I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
+[^212]: Introdotto dalla cifra I dell’O del 3 ago. 2022 (RU 2022 436). Nuovo testo giusta la cifra I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
+[^213]: Introdotto dalla cifra I dell’O del 23 nov. 2022, in vigore dal 23 nov. 2022 alle ore 18.00 (RU 2022 708).
+[^214]: Introdotto dalla cifra I dell’O del 23 nov. 2022, in vigore dal 23 nov. 2022 alle ore 18.00 (RU 2022 708).
+[^215]: Introdotto dalla cifra I dell’O del 25 gen. 2023, in vigore dal 25 gen. 2023 alle ore 18.00 (RU 2023 31).
+[^216]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
+[^217]: Introdotto dalla cifra I dell’O del 29 mar. 2023, in vigore dal 29 mar. 2023 alle ore 20.00 (RU 2023 168).
+[^218]: Introdotto dalla cifra I dell’O del 29 mar. 2023 (RU 2023 168). Nuovo testo giusta la cifra I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
+[^219]: Introdotto dalla cifra I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
+[^220]: Introdotto dalla cifra I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
+[^221]: Nuovo testo giusta la cifra I dell’O del 14 mag. 2025, in vigore dal 15 mag. 2025 (RU 2025 310).
+[^222]: Nuovo testo giusta la cifra I dell’O del 12 feb. 2025, in vigore dal 13 feb. 2025 (RU 2025 98).
+[^223]: Introdotto dalla cifra I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
+[^224]: Introdotto dalla cifra I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
+[^225]: Introdotto dalla cifra I dell’O del 3 ago. 2022 (RU 2022 436). Nuovo testo giusta la cifra I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
+[^226]: Introdotto dalla cifra I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
+[^227]: N. 13 della correzione del 15 mar. 2024 (RU 2024 107). Di detta mod. é tenuto conto unicamente nelle disp. menzionate nella RU.
+[^228]: Introdotto dalla cifra I dell’O del 29 mar. 2023, in vigore dal 29 mar. 2023 alle ore 20.00 (RU 2023 168).
+[^229]: Introdotto dalla cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
+[^230]: Abrogata dalla cifra I dell’O del 14 mag. 2025, con effetto dal 15 mag. 2025 (RU 2025 310).
+[^231]: Introdotto dalla cifra I dell’O del 14 mag. 2025, in vigore dal 15 mag. 2025 (RU 2025 310).
+[^232]: Nuovo testo giusta la cifra I dell’O del 27 apr. 2022, in vigore dal 27 apr. 2022 alle ore 18.00 (RU 2022 260).
+[^233]: Nuovo testo giusta la cifra I dell’O del 25 gen. 2023, in vigore dal 25 gen. 2023 alle ore 18.00, la lett. b in vigore dal 17 mar. 2023 (RU 2023 31).
+[^234]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
+[^235]: Nuovo testo giusta la cifra I dell’O del 27 apr. 2022, in vigore dal 27 apr. 2022 alle ore 18.00 (RU 2022 260).
+[^236]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
+[^237]: Introdotta dalla cifra I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
+[^238]: Introdotta dalla cifra I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
+[^239]: Nuovo testo giusta la cifra I dell’O del 27 apr. 2022, in vigore dal 27 apr. 2022 alle ore 18.00 (RU 2022 260).
+[^240]: Nuovo testo giusta la cifra I dell’O del 23 nov. 2022, in vigore dal 23 nov. 2022 alle ore 18.00 (RU 2022 708).
+[^241]: Nuovo testo giusta la cifra I dell’O del 31 ago. 2022, in vigore dal 31 ago. 2022 alle ore 18.00 (RU 2022 477).
+[^242]: Nuovo testo giusta la cifra I dell’O del 25 gen. 2023, in vigore dal 25 gen. 2023 alle ore 18.00 (RU 2023 31).
+[^243]: Nuovo testo giusta la cifra I dell’O del 31 ago. 2022, in vigore dal 31 ago. 2022 alle ore 18.00 (RU 2022 477).
+[^244]: Introdotto dalla cifra I dell’O del 31 gen. 2024, in vigore dal 2 mar. 2024 (RU 2024 51).
+[^245]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
+[^246]: Introdotta dalla cifra I dell’O del 29 giu. 2022, in vigore dal 29 giu. 2022 alle ore 18.00 (RU 2022 381).
+[^247]: Introdotta dalla cifra I dell’O del 31 ago. 2022, in vigore dal 31 ago. 2022 alle ore 18.00 (RU 2022 477).
+[^248]: Introdotta dalla cifra I dell’O del 14 mag. 2025, in vigore dal 15 mag. 2025 (RU 2025 310).
+[^249]: Nuovo testo giusta la cifra I dell’O del 27 apr. 2022, in vigore dal 27 apr. 2022 alle ore 18.00 (RU 2022 260).
+[^250]: Nuovo testo giusta la cifra I dell’O del 27 apr. 2022, in vigore dal 27 apr. 2022 alle ore 18.00 (RU 2022 260).
+[^251]: Nuovo testo giusta la cifra I dell’O del 23 nov. 2022, in vigore dal 23 nov. 2022 alle ore 18.00 (RU 2022 708).
+[^252]: Nuovo testo giusta la cifra I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
 [^253]: Nuovo testo giusta la cifra I dell’O del 23 nov. 2022, in vigore dal 23 nov. 2022 alle ore 18.00 (RU 2022 708).
-[^254]: Introdotta dalla cifra I dell’O del 29 giu. 2022, in vigore dal 29 giu. 2022 alle ore 18.00 (RU 2022 381).
-[^255]: Introdotto dalla cifra I dell’O del 29 giu. 2022, in vigore dal 1° ago. 2022 (RU 2022 381).
-[^256]: Introdotto dalla cifra I dell’O del 29 giu. 2022, in vigore dal 29 giu. 2022 alle ore 18.00 (RU 2022 381).
-[^257]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
-[^258]: Introdotto dalla cifra I dell’O del 23 nov. 2022, in vigore dal 23 nov. 2022 alle ore 18.00 (RU 2022 708).
-[^259]: Introdotto dalla cifra I dell’O del 25 gen. 2023, in vigore dal 25 gen. 2023 alle ore 18.00 (RU 2023 31).
-[^260]: Introdotto dalla cifra I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
-[^261]: Introdotto dalla cifra I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
-[^262]: Nuovo testo giusta la cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
-[^263]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
-[^264]: Nuovo testo giusta la cifra I dell’O del 29 mar. 2023, in vigore dal 29 mar. 2023 alle ore 20.00 (RU 2023 168).
-[^265]: Introdotto dalla cifra I dell’O del 23 nov. 2022 (RU 2022 708). Nuovo testo giusta la cifra I dell’O del 25 gen. 2023, in vigore dal 25 gen. 2023 alle ore 18.00 (RU 2023 31).
-[^266]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
-[^267]: Introdotto dalla cifra I dell’O del 25 gen. 2023, in vigore dal 25 gen. 2023 alle ore 18.00 (RU 2023 31).
-[^268]: Introdotto dalla cifra I dell’O del 25 gen. 2023 (RU 2023 31). Abrogato dalla cifra I dell’O del 31 gen. 2024, con effetto dal 1° feb. 2024 (RU 2024 51).
-[^269]: Nuovo testo giusta la cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
-[^270]: Introdotta dalla cifra I dell’O del 23 nov. 2022, in vigore dal 23 nov. 2022 alle ore 18.00 (RU 2022 708).
-[^271]: Introdotta dalla cifra I dell’O del 23 nov. 2022, in vigore dal 23 nov. 2022 alle ore 18.00 (RU 2022 708).
-[^272]: Introdotta dalla cifra I dell’O del 23 nov. 2022, in vigore dal 23 nov. 2022 alle ore 18.00 (RU 2022 708).
-[^273]: Introdotta dalla cifra I dell’O del 23 nov. 2022, in vigore dal 23 nov. 2022 alle ore 18.00 (RU 2022 708).
-[^274]: Introdotta dalla cifra I dell’O del 23 nov. 2022, in vigore dal 23 nov. 2022 alle ore 18.00 (RU 2022 708).
-[^275]: Introdotta dalla cifra I dell’O del 23 nov. 2022, in vigore dal 23 nov. 2022 alle ore 18.00 (RU 2022 708).
-[^276]: Introdotto dalla cifra I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
-[^277]: Introdotto dalla cifra I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
-[^278]: Introdotto dalla cifra I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
-[^279]: Introdotto dalla cifra I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
-[^280]: Introdotto dalla cifra I dell’O del 29 mar. 2023, in vigore dal 27 apr. 2023 (RU 2023 168).
-[^281]: Introdotto dalla cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
-[^282]: RS 142.204
-[^283]: Introdotto dalla cifra I dell’O del 27 apr. 2022, in vigore dal 27 apr. 2022 alle ore 18.00 (RU 2022 260).
-[^284]: Nuovo testo giusta la cifra I dell’O del 31 ago. 2022, in vigore dal 31 ago. 2022 alle ore 18.00 (RU 2022 477).
-[^285]: Introdotto dalla cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
-[^286]: RS 748.111.1
-[^287]: Introdotto dalla cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
-[^288]: Introdotto dalla cifra I dell’O del 29 mar. 2023, in vigore dal 29 mar. 2023 alle ore 20.00 (RU 2023 168).
+[^254]: Nuovo testo giusta la cifra I dell’O del 25 mar. 2022, in vigore dal 25 mar. 2022 alle ore 23.00 (RU 2022 198).
+[^255]: Nuovo testo giusta la cifra I dell’O del 29 mar. 2023, in vigore dal 29 mar. 2023 alle ore 20.00 (RU 2023 168).
+[^256]: Introdotto dalla cifra I dell’O del 29 mar. 2023, in vigore dal 29 mar. 2023 alle ore 20.00 (RU 2023 168).
+[^257]: Introdotto dalla cifra I dell’O del 29 mar. 2023, in vigore dal 29 mar. 2023 alle ore 20.00 (RU 2023 168).
+[^258]: Introdotto dalla cifra I dell’O del 25 mar. 2022, in vigore dal 25 mar. 2022 alle ore 23.00 (RU 2022 198).
+[^259]: Nuovo testo giusta la cifra I dell’O del 29 giu. 2022, in vigore dal 29 giu. 2022 alle ore 18.00 (RU 2022 381).
+[^260]: Introdotto dalla cifra I dell’O del 23 nov. 2022 (RU 2022 708). Nuovo testo giusta la cifra I dell’O del 25 gen. 2023, in vigore dal 25 gen. 2023 alle ore 18.00, le lett. b-d in vigore il 24 feb. 2023 (RU 2023 31).
+[^261]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
+[^262]: Nuovo testo giusta la cifra I dell’O del 3 ago. 2022, in vigore dal 3 ago. 2022 alle ore 18.00 (RU 2022 436).
+[^263]: Introdotta dalla cifra I dell’O del 29 giu. 2022, in vigore dal 29 giu. 2022 alle ore 18.00 (RU 2022 381).
+[^264]: Introdotta dalla cifra I dell’O del 3 ago. 2022 (RU 2022 436). Nuovo testo giusta la cifra I dell’O del 31 ago. 2022, in vigore dal 31 ago. 2022 alle ore 18.00 (RU 2022 477).
+[^265]: Introdotta dalla cifra I dell’O del 3 ago. 2022 (RU 2022 436). Nuovo testo giusta la cifra I dell’O del 31 ago. 2022, in vigore dal 31 ago. 2022 alle ore 18.00 (RU 2022 477).
+[^266]: Introdotta dalla cifra I dell’O del 3 ago. 2022, in vigore dal 3 ago. 2022 alle ore 18.00 (RU 2022 436).
+[^267]: Introdotta dalla cifra I dell’O del 29 mar. 2023 (RU 2023 168). Abrogata dalla cifra I dell’O del 31 gen. 2024, con effetto dal 1° feb. 2024 (RU 2024 51).
+[^268]: Nuovo testo giusta la cifra I dell’O del 29 mar. 2023, in vigore dal 29 mar. 2023 alle ore 20.00 (RU 2023 168).
+[^269]: Nuovo testo giusta la cifra I dell’O del 29 mar. 2023, in vigore dal 29 mar. 2023 alle ore 20.00 (RU 2023 168).
+[^270]: Nuovo testo giusta la cifra I dell’O del 25 gen. 2023, in vigore dal 25 gen. 2023 alle ore 18.00 (RU 2023 31).
+[^271]: Introdotto dalla cifra I dell’O del 25 gen. 2023, in vigore dal 25 gen. 2023 alle ore 18.00 (RU 2023 31).
+[^272]: Introdotto dalla cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
+[^273]: Introdotto dalla cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
+[^274]: Introdotto dalla cifra I dell’O del 14 mag. 2025, in vigore dal 15 mag. 2025 (RU 2025 310).
+[^275]: Nuovo testo giusta la cifra I dell’O del 29 giu. 2022, in vigore dal 29 giu. 2022 alle ore 18.00 (RU 2022 381).
+[^276]: Introdotto dalla cifra I dell’O del 14 mag. 2025, in vigore dal 15 mag. 2025 (RU 2025 310).
+[^277]: Nuovo testo giusta la cifra I dell’O del 14 mag. 2025, in vigore dal 15 mag. 2025 (RU 2025 310).
+[^278]: Introdotto dalla cifra I dell’O del 25 mar. 2022, in vigore dal 15 apr. 2022 (RU 2022 198).
+[^279]: Nuovo testo giusta la cifra I dell’O del 31 ago. 2022, in vigore dal 31 ago. 2022 alle ore 18.00 (RU 2022 477).
+[^280]: Introdotto dalla cifra I dell’O del 25 mar. 2022 (RU 2022 198). Nuovo testo giusta la cifra I dell’O del 25 gen. 2023, in vigore dal 25 gen. 2023 alle ore 18.00 (RU 2023 31).
+[^281]: Nuovo testo giusta la cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
+[^282]: Introdotto dalla cifra I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
+[^283]: Nuovo testo giusta la cifra I dell’O del 14 mag. 2025, in vigore dal 15 mag. 2025 (RU 2025 310).
+[^284]: Introdotto dalla cifra I dell’O del 27 apr. 2022, in vigore dal 27 apr. 2022 alle ore 18.00 (RU 2022 260).
+[^285]: Nuovo testo giusta la cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
+[^286]: RS 0.422.10
+[^287]: RS 0.424.10
+[^288]: Introdotto dalla cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
 [^289]: Introdotto dalla cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
-[^290]: Introdotto dalla cifra I dell’O del 29 giu. 2022, in vigore dal 29 giu. 2022 alle ore 18.00 (RU 2022 381).
-[^291]: Introdotto dalla cifra I dell’O del 31 ago. 2022, in vigore dal 31 ago. 2022 alle ore 18.00 (RU 2022 477).
-[^292]: RS 172.056.1
-[^293]: Questo Concordato intercantonale può essere consultato all’indirizzo www.lexfind.ch/fe/de/tol/33879/versions/219579/de
-[^294]: Questo Concordato intercantonale può essere consultato all’indirizzo www.lexfind.ch/fe/de/tol/33884/versions/219203/de
-[^295]: Introdotto dalla cifra I dell’O del 12 feb. 2025, in vigore dal 13 feb. 2025 (RU 2025 98).
-[^296]: RU 2014 2803, 4059; 2015 809, 1015, 2311, 3821; 2016 995, 3435, 3881; 2017 1681, 4037, 5065, 7657; 2018 1177, 2139, 2535, 3025, 3259, 5341; 2019 613, 1085, 1953, 3089; 2020 449, 1153, 3889, 4157; 2021 175, 568, 626; 2022 8, 138, 143, 144
-[^297]: RU 2014 877, 1003, 1213, 2479
-[^298]: Nuovo testo giusta la cifra I dell’O del 27 apr. 2022, in vigore dal 27 apr. 2022 alle ore 18.00 (RU 2022 260).
-[^299]: Introdotta dalla cifra I dell’O del 27 apr. 2022, in vigore dal 27 apr. 2022 alle ore 18.00 (RU 2022 260).
-[^300]: Nuovo testo giusta la cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
-[^301]: Introdotta dalla cifra I dell’O del 29 mar. 2023, in vigore dal 29 mar. 2023 alle ore 20.00 (RU 2023 168).
-[^302]: RS 946.202.1
-[^303]: Nuovo testo giusta la cifra I dell’O del 12 feb. 2025, in vigore dal 13 feb. 2025 (RU 2025 98).
-[^304]: Nuovo testo giusta la cifra I dell’O del 12 feb. 2025, in vigore dal 13 feb. 2025 (RU 2025 98).
-[^305]: Introdotto dalla cifra I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
-[^306]: Nuovo testo giusta la cifra I dell’O del 12 feb. 2025, in vigore dal 13 feb. 2025 (RU 2025 98).
-[^307]: Nuovo testo giusta la cifra I dell’O del 12 feb. 2025, in vigore dal 13 feb. 2025 (RU 2025 98).
-[^308]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
-[^309]: Nuovo testo giusta la cifra I dell’O del 12 feb. 2025, in vigore dal 13 feb. 2025 (RU 2025 98).
-[^310]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
-[^311]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
-[^312]: Introdotto dalla cifra I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
-[^313]: Introdotto dalla cifra I dell’O del 16 ott. 2024 (RU 2024 564). Nuovo testo giusta la cifra I dell’O del 12 feb. 2025, in vigore dal 13 feb. 2025 (RU 2025 98).
-[^314]: Introdotta dalla cifra I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
-[^315]: Introdotta dalla cifra I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
-[^316]: Introdotta dalla cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
-[^317]: RU 2014 2803, 4059; 2015 809, 1015, 2311, 3821; 2016 995, 3435, 3881; 2017 1681, 4037, 5065, 7657; 2018 1177, 2139, 2535, 3025, 3259, 5341; 2019 613, 1085, 1953, 3089; 2020 449, 1153, 3889, 4157; 2021 175, 568, 626; 2022 8, 138, 143, 144
-[^318]: RU 2014 877, 1003, 1213, 2479
-[^319]: RS 0.975.277.2
-[^320]: Nuovo testo giusta la cifra I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
-[^321]: Introdotto dalla cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
-[^322]: Originario cpv. 1bis. Introdotto dalla cifra I dell’O del 27 apr. 2022, in vigore dal 29 lug. 2022 (RU 2022 260).
-[^323]: Introdotto dalla cifra I dell’O del 27 apr. 2022, in vigore dal 27 apr. 2022 alle ore 18.00 (RU 2022 260).
-[^324]: Introdotto dalla cifra I dell’O del 29 giu. 2022, in vigore dal 29 giu. 2022 alle ore 18.00 (RU 2022 381).
-[^325]: Introdotto dalla cifra I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
-[^326]: Introdotto dalla cifra I dell’O del 29 mar. 2023, in vigore dal 29 mar. 2023 alle ore 20.00 (RU 2023 168).
-[^327]: RS 631.0
-[^328]: Nuovo testo giusta la cifra I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
-[^329]: Nuovo testo giusta la cifra I dell’O del 23 nov. 2022, in vigore dal 23 nov. 2022 alle ore 18.00 (RU 2022 708).
-[^330]: [RU 2014 2803, 4059; 2015 809, 1015, 2311, 3821; 2016 995, 3435, 3881; 2017 1681, 4037, 5065, 7657; 2018 1177, 2139, 2535, 3025, 3259, 5341; 2019 613, 1085, 1953, 3089; 2020 449, 1153, 3889, 4157; 2021 175, 568, 626; 2022 8, 138, 143, 144]
-[^331]: Introdotti dalla cifra I dell’O del 25 mar. 2022 (RU 2022 198). Abrogati dalla cifra I dell’O del 31 gen. 2024, con effetto dal 1° feb. 2024 (RU 2024 51).
-[^332]: Ora: articolo 14a capoversi 1 e 3
-[^333]: Introdotto dalla cifra I dell’O del 25 mar. 2022, in vigore dal 25 mar. 2022 alle ore 23.00 (RU 2022 198).
-[^334]: Introdotto dalla cifra I dell’O del 27 apr. 2022, in vigore dal 27 apr. 2022 alle ore 18.00 (RU 2022 260).
-[^335]: Introdotto dalla cifra I dell’O del 27 apr. 2022 (RU 2022 260). Nuovo testo giusta la cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
-[^336]: Introdotto dalla cifra I dell’O del 27 apr. 2022 (RU 2022 260). Abrogato dalla cifra I dell’O del 31 gen. 2024, con effetto dal 1° feb. 2024 (RU 2024 51).
-[^337]: Introdotti dalla cifra I dell’O del 27 apr. 2022 (RU 2022 260). Abrogati dalla cifra I dell’O del 16 ago. 2023, con effetto dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
-[^338]: Introdotto dalla cifra I dell’O del 27 apr. 2022, in vigore dal 27 apr. 2022 alle ore 18.00 (RU 2022 260).
-[^339]: Introdotto dalla cifra I dell’O del 27 apr. 2022 (RU 2022 260). Nuovo testo giusta la cifra I dell’O del 29 giu. 2022, in vigore dal 29 giu. 2022 alle ore 18.00 (RU 2022 381).
-[^340]: Introdotto dalla cifra I dell’O del 29 giu. 2022, in vigore dal 29 giu. 2022 alle ore 18.00 (RU 2022 381).
-[^341]: Nuovo testo giusta la cifra I dell’O del 12 feb. 2025, in vigore dal 13 feb. 2025 (RU 2025 98).
-[^342]: Introdotto dalla cifra I dell’O del 29 giu. 2022, in vigore dal 29 giu. 2022 alle ore 18.00 (RU 2022 381).
-[^343]: Introdotto dalla cifra I dell’O del 29 giu. 2022, in vigore dal 29 giu. 2022 alle ore 18.00 (RU 2022 381).
-[^344]: Introdotto dalla cifra I dell’O del 29 giu. 2022 (RU 2022 381). Abrogato dalla cifra I dell’O del 31 gen. 2024, con effetto dal 1° feb. 2024 (RU 2024 51).
-[^345]: Introdotto dalla cifra I dell’O del 23 nov. 2022 (RU 2022 708). Abrogato dalla cifra I dell’O del 31 gen. 2024, con effetto dal 1° feb. 2024 (RU 2024 51).
-[^346]: Introdotto dalla cifra I dell’O del 25 gen. 2023 (RU 2023 31). Abrogato dalla cifra I dell’O del 31 gen. 2024, con effetto dal 1° feb. 2024 (RU 2024 51).
-[^347]: Introdotti dalla cifra I dell’O del 23 nov. 2022 (RU 2022 708). Abrogati dalla cifra I dell’O del 16 ago. 2023, con effetto dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
-[^348]: Introdotto dalla cifra I dell’O del 23 nov. 2022, in vigore dal 23 nov. 2022 alle ore 18.00 (RU 2022 708).
-[^349]: Nuovo testo giusta la cifra I dell’O del 16 dic. 2022, in vigore dal 16 dic. 2022 alle ore 18.00 (RU 2022 824).
-[^350]: Introdotta dalla cifra I dell’O del 16 dic. 2022 (RU 2022 824). Nuovo testo giusta la cifra I dell’O del 25 gen. 2023, in vigore dal 25 gen. 2023 alle ore 18.00 (RU 2023 31).
-[^351]: Introdotta dalla cifra I dell’O del 15 feb. 2023, in vigore dal 15 feb. 2023 alle ore 18.00 (RU 2023 71).
-[^352]: Introdotto dalla cifra I dell’O del 23 nov. 2022, in vigore dal 23 nov. 2022 alle ore 18.00 (RU 2022 708).
-[^353]: Abrogata dalla cifra I dell’O del 31 gen. 2024, con effetto dal 1° feb. 2024 (RU 2024 51).
-[^354]: Introdotta dalla cifra I dell’O del 25 gen. 2023, in vigore dal 25 gen. 2023 alle ore 18.00 (RU 2023 31).
-[^355]: Introdotta dalla cifra I dell’O del 25 gen. 2023 (RU 2023 31). Abrogata dalla cifra I dell’O del 31 gen. 2024, con effetto dal 1° feb. 2024 (RU 2024 51).
-[^356]: Introdotto dalla cifra I dell’O del 23 nov. 2022, in vigore dal 23 nov. 2022 alle ore 18.00 (RU 2022 708).
-[^357]: Introdotto dalla cifra I dell’O del 23 nov. 2022 (RU 2022 708). Abrogato dalla cifra I dell’O del 31 gen. 2024, con effetto dal 1° feb. 2024 (RU 2024 51).
-[^358]: Introdotto dalla cifra I dell’O del 25 gen. 2023 (RU 2023 31). Nuovo testo giusta la cifra I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
-[^359]: Introdotto dalla cifra I dell’O del 31 gen. 2024 (RU 2024 51). Nuovo testo giusta la cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
-[^360]: Nuovo testo giusta la cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
-[^361]: Introdotto dalla cifra I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
-[^362]: Introdotto dalla cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
-[^363]: Introdotto dalla cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
-[^364]: Introdotto dalla cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
-[^365]: Introdotto dalla cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
-[^366]: Introdotto dalla cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
-[^367]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2024/769 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
-[^368]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2025/142 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
-[^369]: In vigore dal 20 mar. 2024.
-[^370]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2025/255 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
-[^371]: Questo all. non è pubblicato né nella RU né nella RS. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2022/432 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
-[^372]: Questo all. non è pubblicato né nella RU né nella RS. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2022/432 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
-[^373]: Questo all. non è pubblicato né nella RU né nella RS. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2022/432 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
-[^374]: Questo all. non è pubblicato né nella RU né nella RS. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2022/432 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
-[^375]: Questo all. non è pubblicato né nella RU né nella RS. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2022/432 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
-[^376]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2025/142 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
-[^377]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2025/142 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
-[^378]: Questo all. non è pubblicato né nella RU né nella RS. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2022/708 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
-[^379]: In vigore dal 20 mar. 2024.
-[^380]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2024/769 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
-[^381]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2025/255 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
-[^382]: Il contenuto del presente allegato è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2024/564 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
-[^383]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2025/142 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando
+[^290]: Introdotto dalla cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
+[^291]: Introdotto dalla cifra I dell’O del 27 apr. 2022, in vigore dal 27 apr. 2022 alle ore 18.00, il cpv. 2 entra in vigore il 29 mag. 2022 (RU 2022 260).
+[^292]: Abrogato temporanemente dalla cifra I dell’O del 29 giu. 2022, con effetto dal 29 giu. 2022 alle ore 18.00 al 31 lug. 2022 (RU 2022 381).
+[^293]: Nuovo testo giusta la cifra I dell’O del 23 nov. 2022, in vigore dal 23 nov. 2022 alle ore 18.00 (RU 2022 708).
+[^294]: Introdotta dalla cifra I dell’O del 29 giu. 2022, in vigore dal 29 giu. 2022 alle ore 18.00 (RU 2022 381).
+[^295]: Introdotto dalla cifra I dell’O del 29 giu. 2022, in vigore dal 1° ago. 2022 (RU 2022 381).
+[^296]: Introdotto dalla cifra I dell’O del 29 giu. 2022, in vigore dal 29 giu. 2022 alle ore 18.00 (RU 2022 381).
+[^297]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
+[^298]: Nuovo testo giusta la cifra I dell’O del 14 mag. 2025, in vigore dal 15 mag. 2025 (RU 2025 310).
+[^299]: Introdotto dalla cifra I dell’O del 23 nov. 2022 (RU 2022 708). Nuovo testo giusta la cifra I dell’O del 14 mag. 2025, in vigore dal 15 mag. 2025 (RU 2025 310).
+[^300]: Introdotto dalla cifra I dell’O del 25 gen. 2023, in vigore dal 25 gen. 2023 alle ore 18.00 (RU 2023 31).
+[^301]: Introdotto dalla cifra I dell’O del 31 gen. 2024 (RU 2024 51). Nuovo testo giusta la cifra I dell’O del 14 mag. 2025, in vigore dal 15 mag. 2025 (RU 2025 310).
+[^302]: Introdotto dalla cifra I dell’O del 31 gen. 2024 (RU 2024 51). Nuovo testo giusta la cifra I dell’O del 14 mag. 2025, in vigore dal 15 mag. 2025 (RU 2025 310).
+[^303]: Introdotto dalla cifra I dell’O del 14 mag. 2025, in vigore dal 15 mag. 2025 (RU 2025 310).
+[^304]: Introdotto dalla cifra I dell’O del 14 mag. 2025, in vigore dal 15 mag. 2025 (RU 2025 310).
+[^305]: Nuovo testo giusta la cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
+[^306]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
+[^307]: Nuovo testo giusta la cifra I dell’O del 29 mar. 2023, in vigore dal 29 mar. 2023 alle ore 20.00 (RU 2023 168).
+[^308]: Introdotto dalla cifra I dell’O del 23 nov. 2022 (RU 2022 708). Nuovo testo giusta la cifra I dell’O del 25 gen. 2023, in vigore dal 25 gen. 2023 alle ore 18.00 (RU 2023 31).
+[^309]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
+[^310]: Introdotto dalla cifra I dell’O del 25 gen. 2023, in vigore dal 25 gen. 2023 alle ore 18.00 (RU 2023 31).
+[^311]: Introdotto dalla cifra I dell’O del 25 gen. 2023 (RU 2023 31). Abrogato dalla cifra I dell’O del 31 gen. 2024, con effetto dal 1° feb. 2024 (RU 2024 51).
+[^312]: Nuovo testo giusta la cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
+[^313]: Nuovo testo giusta la cifra I dell’O del 14 mag. 2025, in vigore dal 15 mag. 2025 (RU 2025 310).
+[^314]: Introdotta dalla cifra I dell’O del 23 nov. 2022 (RU 2022 708). Nuovo testo giusta la cifra I dell’O del 14 mag. 2025, in vigore dal 15 mag. 2025 (RU 2025 310).
+[^315]: Introdotta dalla cifra I dell’O del 23 nov. 2022, in vigore dal 23 nov. 2022 alle ore 18.00 (RU 2022 708).
+[^316]: Introdotta dalla cifra I dell’O del 23 nov. 2022, in vigore dal 23 nov. 2022 alle ore 18.00 (RU 2022 708).
+[^317]: Introdotta dalla cifra I dell’O del 23 nov. 2022, in vigore dal 23 nov. 2022 alle ore 18.00 (RU 2022 708).
+[^318]: Introdotta dalla cifra I dell’O del 23 nov. 2022, in vigore dal 23 nov. 2022 alle ore 18.00 (RU 2022 708).
+[^319]: Introdotta dalla cifra I dell’O del 23 nov. 2022, in vigore dal 23 nov. 2022 alle ore 18.00 (RU 2022 708).
+[^320]: Introdotto dalla cifra I dell’O del 14 mag. 2025, in vigore dal 15 mag. 2025 (RU 2025 310).
+[^321]: Introdotto dalla cifra I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
+[^322]: Introdotto dalla cifra I dell’O del 31 gen. 2024 (RU 2024 51). Nuovo testo giusta la cifra I dell’O del 14 mag. 2025, in vigore dal 15 mag. 2025 (RU 2025 310).
+[^323]: Introdotto dalla cifra I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
+[^324]: Introdotto dalla cifra I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
+[^325]: Introdotto dalla cifra I dell’O del 29 mar. 2023, in vigore dal 27 apr. 2023 (RU 2023 168).
+[^326]: Introdotto dalla cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
+[^327]: RS 142.204
+[^328]: Introdotto dalla cifra I dell’O del 27 apr. 2022, in vigore dal 27 apr. 2022 alle ore 18.00 (RU 2022 260).
+[^329]: Nuovo testo giusta la cifra I dell’O del 31 ago. 2022, in vigore dal 31 ago. 2022 alle ore 18.00 (RU 2022 477).
+[^330]: Introdotto dalla cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
+[^331]: Introdotto dalla cifra I dell’O del 14 mag. 2025, in vigore dal 15 mag. 2025 (RU 2025 310).
+[^332]: Abrogata dalla cifra I dell’O del 14 mag. 2025, con effetto dal 15 mag. 2025 (RU 2025 310).
+[^333]: RS 748.111.1
+[^334]: Introdotto dalla cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
+[^335]: Introdotto dalla cifra I dell’O del 14 mag. 2025, in vigore dal 15 mag. 2025 (RU 2025 310).
+[^336]: Nuovo testo giusta la cifra I dell’O del 14 mag. 2025, in vigore dal 15 mag. 2025 (RU 2025 310).
+[^337]: RS 0.748.127.192.68
+[^338]: Introdotto dalla cifra I dell’O del 14 mag. 2025, in vigore dal 15 mag. 2025 (RU 2025 310).
+[^339]: Introdotto dalla cifra I dell’O del 29 mar. 2023, in vigore dal 29 mar. 2023 alle ore 20.00 (RU 2023 168).
+[^340]: Introdotto dalla cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
+[^341]: Introdotto dalla cifra I dell’O del 29 giu. 2022, in vigore dal 29 giu. 2022 alle ore 18.00 (RU 2022 381).
+[^342]: Introdotto dalla cifra I dell’O del 31 ago. 2022, in vigore dal 31 ago. 2022 alle ore 18.00 (RU 2022 477).
+[^343]: RS 172.056.1
+[^344]: Il Concordato intercantonale può essere consultato all’indirizzo: www.lexfind.ch/fe/de/tol/33879/versions/219579/de
+[^345]: Il Concordato intercantonale può essere consultato all’indirizzo: www.lexfind.ch/fe/de/tol/33884/versions/219203/de
+[^346]: Nuovo testo giusta la cifra I dell’O del 14 mag. 2025, in vigore dal 15 mag. 2025 (RU 2025 310).
+[^347]: Introdotto dalla cifra I dell’O del 12 feb. 2025 (RU 2025 98). Nuovo testo giusta la cifra I dell’O del 14 mag. 2025, in vigore dal 15 mag. 2025 (RU 2025 310).
+[^348]: RU 2014 2803, 4059; 2015 809, 1015, 2311, 3821; 2016 995, 3435, 3881; 2017 1681, 4037, 5065, 7657; 2018 1177, 2139, 2535, 3025, 3259, 5341; 2019 613, 1085, 1953, 3089; 2020 449, 1153, 3889, 4157; 2021 175, 568, 626; 2022 8, 138, 143, 144
+[^349]: RU 2014 877, 1003, 1213, 2479
+[^350]: Nuovo testo giusta la cifra I dell’O del 27 apr. 2022, in vigore dal 27 apr. 2022 alle ore 18.00 (RU 2022 260).
+[^351]: Introdotta dalla cifra I dell’O del 27 apr. 2022, in vigore dal 27 apr. 2022 alle ore 18.00 (RU 2022 260).
+[^352]: Introdotta dalla cifra I dell’O del 14 mag. 2025, in vigore dal 15 mag. 2025 (RU 2025 310).
+[^353]: Nuovo testo giusta la cifra I dell’O del 14 mag. 2025, in vigore dal 15 mag. 2025 (RU 2025 310).
+[^354]: Introdotta dalla cifra I dell’O del 29 mar. 2023, in vigore dal 29 mar. 2023 alle ore 20.00 (RU 2023 168).
+[^355]: RS 946.202.1
+[^356]: Nuovo testo giusta la cifra I dell’O del 12 feb. 2025, in vigore dal 13 feb. 2025 (RU 2025 98).
+[^357]: Nuovo testo giusta la cifra I dell’O del 12 feb. 2025, in vigore dal 13 feb. 2025 (RU 2025 98).
+[^358]: Introdotto dalla cifra I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
+[^359]: Nuovo testo giusta la cifra I dell’O del 12 feb. 2025, in vigore dal 13 feb. 2025 (RU 2025 98).
+[^360]: Nuovo testo giusta la cifra I dell’O del 12 feb. 2025, in vigore dal 13 feb. 2025 (RU 2025 98).
+[^361]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
+[^362]: Nuovo testo giusta la cifra I dell’O del 12 feb. 2025, in vigore dal 13 feb. 2025 (RU 2025 98).
+[^363]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
+[^364]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
+[^365]: Introdotto dalla cifra I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
+[^366]: Introdotto dalla cifra I dell’O del 16 ott. 2024 (RU 2024 564). Nuovo testo giusta la cifra I dell’O del 12 feb. 2025, in vigore dal 13 feb. 2025 (RU 2025 98).
+[^367]: Introdotto dalla cifra I dell’O del 14 mag. 2025, in vigore dal 15 mag. 2025 (RU 2025 310).
+[^368]: Introdotta dalla cifra I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
+[^369]: Introdotta dalla cifra I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
+[^370]: Introdotta dalla cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
+[^371]: RU 2014 2803, 4059; 2015 809, 1015, 2311, 3821; 2016 995, 3435, 3881; 2017 1681, 4037, 5065, 7657; 2018 1177, 2139, 2535, 3025, 3259, 5341; 2019 613, 1085, 1953, 3089; 2020 449, 1153, 3889, 4157; 2021 175, 568, 626; 2022 8, 138, 143, 144
+[^372]: RU 2014 877, 1003, 1213, 2479
+[^373]: Nuovo testo giusta la cifra I dell’O del 14 mag. 2025, in vigore dal 15 mag. 2025 (RU 2025 310).
+[^374]: RS 0.975.277.2
+[^375]: Nuovo testo giusta la cifra I dell’O del 14 mag. 2025, in vigore dal 15 mag. 2025 (RU 2025 310).
+[^376]: Introdotto dalla cifra I dell’O del 14 mag. 2025, in vigore dal 15 mag. 2025 (RU 2025 310).
+[^377]: Introdotto dalla cifra I dell’O del 14 mag. 2025, in vigore dal 15 mag. 2025 (RU 2025 310).
+[^378]: Introdotto dalla cifra I dell’O del 14 mag. 2025, in vigore dal 15 mag. 2025 (RU 2025 310).
+[^379]: Nuovo testo giusta la cifra I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
+[^380]: Introdotto dalla cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
+[^381]: Originario cpv. 1bis. Introdotto dalla cifra I dell’O del 27 apr. 2022, in vigore dal 29 lug. 2022 (RU 2022 260).
+[^382]: Introdotto dalla cifra I dell’O del 27 apr. 2022, in vigore dal 27 apr. 2022 alle ore 18.00 (RU 2022 260).
+[^383]: Introdotto dalla cifra I dell’O del 29 giu. 2022, in vigore dal 29 giu. 2022 alle ore 18.00 (RU 2022 381).
+[^384]: Introdotto dalla cifra I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
+[^385]: Introdotto dalla cifra I dell’O del 29 mar. 2023, in vigore dal 29 mar. 2023 alle ore 20.00 (RU 2023 168).
+[^386]: RS 631.0
+[^387]: Nuovo testo giusta la cifra I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
+[^388]: Nuovo testo giusta la cifra I dell’O del 23 nov. 2022, in vigore dal 23 nov. 2022 alle ore 18.00 (RU 2022 708).
+[^389]: [RU 2014 2803, 4059; 2015 809, 1015, 2311, 3821; 2016 995, 3435, 3881; 2017 1681, 4037, 5065, 7657; 2018 1177, 2139, 2535, 3025, 3259, 5341; 2019 613, 1085, 1953, 3089; 2020 449, 1153, 3889, 4157; 2021 175, 568, 626; 2022 8, 138, 143, 144]
+[^390]: Introdotti dalla cifra I dell’O del 25 mar. 2022 (RU 2022 198). Abrogati dalla cifra I dell’O del 31 gen. 2024, con effetto dal 1° feb. 2024 (RU 2024 51).
+[^391]: Ora: articolo 14a capoversi 1 e 3
+[^392]: Introdotto dalla cifra I dell’O del 25 mar. 2022, in vigore dal 25 mar. 2022 alle ore 23.00 (RU 2022 198).
+[^393]: Introdotto dalla cifra I dell’O del 27 apr. 2022, in vigore dal 27 apr. 2022 alle ore 18.00 (RU 2022 260).
+[^394]: Introdotto dalla cifra I dell’O del 27 apr. 2022 (RU 2022 260). Nuovo testo giusta la cifra I dell’O del 14 mag. 2025, in vigore dal 15 mag. 2025 (RU 2025 310).
+[^395]: Introdotto dalla cifra I dell’O del 27 apr. 2022 (RU 2022 260). Abrogato dalla cifra I dell’O del 31 gen. 2024, con effetto dal 1° feb. 2024 (RU 2024 51).
+[^396]: Introdotti dalla cifra I dell’O del 27 apr. 2022 (RU 2022 260). Abrogati dalla cifra I dell’O del 16 ago. 2023, con effetto dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
+[^397]: Introdotto dalla cifra I dell’O del 27 apr. 2022, in vigore dal 27 apr. 2022 alle ore 18.00 (RU 2022 260).
+[^398]: Introdotto dalla cifra I dell’O del 27 apr. 2022 (RU 2022 260). Nuovo testo giusta la cifra I dell’O del 29 giu. 2022, in vigore dal 29 giu. 2022 alle ore 18.00 (RU 2022 381).
+[^399]: Introdotto dalla cifra I dell’O del 29 giu. 2022, in vigore dal 29 giu. 2022 alle ore 18.00 (RU 2022 381).
+[^400]: Nuovo testo giusta la cifra I dell’O del 12 feb. 2025, in vigore dal 13 feb. 2025 (RU 2025 98).
+[^401]: Introdotto dalla cifra I dell’O del 29 giu. 2022, in vigore dal 29 giu. 2022 alle ore 18.00 (RU 2022 381).
+[^402]: Introdotto dalla cifra I dell’O del 29 giu. 2022, in vigore dal 29 giu. 2022 alle ore 18.00 (RU 2022 381).
+[^403]: Introdotto dalla cifra I dell’O del 29 giu. 2022 (RU 2022 381). Abrogato dalla cifra I dell’O del 31 gen. 2024, con effetto dal 1° feb. 2024 (RU 2024 51).
+[^404]: Introdotto dalla cifra I dell’O del 23 nov. 2022 (RU 2022 708). Abrogato dalla cifra I dell’O del 31 gen. 2024, con effetto dal 1° feb. 2024 (RU 2024 51).
+[^405]: Introdotto dalla cifra I dell’O del 25 gen. 2023 (RU 2023 31). Abrogato dalla cifra I dell’O del 31 gen. 2024, con effetto dal 1° feb. 2024 (RU 2024 51).
+[^406]: Introdotti dalla cifra I dell’O del 23 nov. 2022 (RU 2022 708). Abrogati dalla cifra I dell’O del 16 ago. 2023, con effetto dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
+[^407]: Introdotto dalla cifra I dell’O del 23 nov. 2022, in vigore dal 23 nov. 2022 alle ore 18.00 (RU 2022 708).
+[^408]: Nuovo testo giusta la cifra I dell’O del 16 dic. 2022, in vigore dal 16 dic. 2022 alle ore 18.00 (RU 2022 824).
+[^409]: Introdotta dalla cifra I dell’O del 16 dic. 2022 (RU 2022 824). Nuovo testo giusta la cifra I dell’O del 25 gen. 2023, in vigore dal 25 gen. 2023 alle ore 18.00 (RU 2023 31).
+[^410]: Introdotta dalla cifra I dell’O del 15 feb. 2023, in vigore dal 15 feb. 2023 alle ore 18.00 (RU 2023 71).
+[^411]: Introdotto dalla cifra I dell’O del 23 nov. 2022, in vigore dal 23 nov. 2022 alle ore 18.00 (RU 2022 708).
+[^412]: Abrogata dalla cifra I dell’O del 31 gen. 2024, con effetto dal 1° feb. 2024 (RU 2024 51).
+[^413]: Introdotta dalla cifra I dell’O del 25 gen. 2023, in vigore dal 25 gen. 2023 alle ore 18.00 (RU 2023 31).
+[^414]: Introdotta dalla cifra I dell’O del 25 gen. 2023 (RU 2023 31). Abrogata dalla cifra I dell’O del 31 gen. 2024, con effetto dal 1° feb. 2024 (RU 2024 51).
+[^415]: Introdotto dalla cifra I dell’O del 23 nov. 2022, in vigore dal 23 nov. 2022 alle ore 18.00 (RU 2022 708).
+[^416]: Introdotto dalla cifra I dell’O del 23 nov. 2022 (RU 2022 708). Abrogato dalla cifra I dell’O del 31 gen. 2024, con effetto dal 1° feb. 2024 (RU 2024 51).
+[^417]: Abrogato dalla cifra I dell’O del 14 mag. 2025, con effetto dal 15 mag. 2025 (RU 2025 310).
+[^418]: Introdotto dalla cifra I dell’O del 31 gen. 2024 (RU 2024 51). Nuovo testo giusta la cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
+[^419]: Introdotto dalla cifra I dell’O del 31 gen. 2024 (RU 2024 51). Abrogato dalla cifra I dell’O del 14 mag. 2025, con effetto dal 15 mag. 2025 (RU 2025 310).
+[^420]: Introdotto dalla cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
+[^421]: Introdotto dalla cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
+[^422]: Introdotto dalla cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
+[^423]: Introdotto dalla cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
+[^424]: Introdotto dalla cifra I dell’O del 16 ott. 2024 (RU 2024 564). Nuovo testo giusta la cifra I dell’O del 14 mag. 2025, in vigore dal 15 mag. 2025 (RU 2025 310).
+[^425]: Introdotto dalla cifra I dell’O del 14 mag. 2025, in vigore dal 15 mag. 2025 (RU 2025 310).
+[^426]: Introdotto dalla cifra I dell’O del 14 mag. 2025, in vigore dal 15 mag. 2025 (RU 2025 310).
+[^427]: Introdotto dalla cifra I dell’O del 14 mag. 2025, in vigore dal 15 mag. 2025 (RU 2025 310).
+[^428]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2025/310 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^429]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2025/310 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^430]: In vigore dal 20 mar. 2024.
+[^431]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2025/255 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^432]: Questo all. non è pubblicato né nella RU né nella RS. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2022/432 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^433]: Questo all. non è pubblicato né nella RU né nella RS. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2022/432 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^434]: Questo all. non è pubblicato né nella RU né nella RS. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2022/432 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^435]: Questo all. non è pubblicato né nella RU né nella RS. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2022/432 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^436]: Questo all. non è pubblicato né nella RU né nella RS. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2022/432 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^437]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2025/142 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^438]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2025/142 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^439]: Questo all. non è pubblicato né nella RU né nella RS. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2022/708 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^440]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2025/310 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^441]: In vigore dal 20 mar. 2024.
+[^442]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2024/769 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^443]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2025/255 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^444]: Il contenuto del presente allegato è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2024/564 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^445]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2025/142 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando
+[^446]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2025/310 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando..
