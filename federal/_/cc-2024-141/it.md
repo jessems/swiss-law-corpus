@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2024/141"
 title: "Ordinanza della FINMA del 6 marzo 2024 sui rischi di credito delle banche e delle società di intermediazione mobiliare (OCre-FINMA)"
 short: "OCre-FINMA"
 lang: "it"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/141/20250101/it/xml/fedlex-data-admin-ch-eli-cc-2024-141-20250101-it-xml-5.xml"
+version: "2025-05-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/141/20250519/it/xml/fedlex-data-admin-ch-eli-cc-2024-141-20250519-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza della FINMA<br>sui rischi di credito delle banche e delle società di 
 
 (OCre-FINMA)
 
-del 6 marzo 2024 (Stato 1° gennaio 2025)
+del 6 marzo 2024 (Stato 19 maggio 2025)
 
 L’Autorità federale di vigilanza sui mercati finanziari (FINMA),
 
@@ -1892,16 +1892,16 @@ Per gli swap su tassi d’interesse e i «credit default swap» (CDS) ordinari, 
 
 |  | Opzione acquistata | Opzione venduta |
 |---|---|---|
-| Opzione call | [Bild] | [Bild] |
-| Opzione put | [Bild] | [Bild] |
+| Opzione call | +Φ(ln⁡(P/K)+0.5∙σ2∙Tσ∙√T) | −Φ(ln⁡(P/K)+0.5∙σ2∙Tσ∙√T) |
+| Opzione put | −Φ(−ln⁡(P/K)−0.5∙σ2∙Tσ∙√T) | +Φ(−ln⁡(P/K)−0.5∙σ2∙Tσ∙√T) |
 
-| <sub>[Bild]</sub> | funzione di ripartizione cumulativa della ripartizione normale standard |
+| [Bild] | funzione di ripartizione cumulativa della ripartizione normale standard |
 |---|---|
 | ln(…) | funzione logaritmo naturale |
 | *K* | prezzo di esercizio dell’opzione («strike») |
 | *P* | prezzo di mercato del valore di base o, nel caso di opzioni asiatiche, l’importo momentaneo del valore medio sottostante al profilo di pagamento. Per le opzioni su tassi d’interesse espressi in valute con tassi d’interesse del mercato negativi o per contratti con tassi di esercizio negativi, P va sostituito con <sub>[Bild]</sub> e K con <sub>[Bild]</sub>; <sub>[Bild]</sub> > 0 e <sub>[Bild]</sub>. Per tutte le opzioni su tassi d’interesse nella stessa valuta, <sub>[Bild]</sub> ha lo stesso valore o va calcolato specificamente per l’opzione considerata come <br><sub>[Bild]</sub>. |
-| <sub>[Bild]</sub> | volatilità secondo il numero 15 |
-| *T* | durata residua in anni fino al termine ultimo di esercizio dell’opzione stabilito nel contratto («*time to maturity*»). |
+| [Bild] | volatilità secondo il numero 15 |
+| *T* | durata residua in anni fino al termine ultimo di esercizio dell’opzione stabilito nel contratto («*time to maturity*») |
 
 ## 13 Delta prudenziale per le tranche di CDO in cui la banca agisce come garante
 
