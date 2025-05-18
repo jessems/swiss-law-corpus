@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2024/141"
 title: "Ordonnance de la FINMA du 6 mars 2024 sur les risques de crédit des banques et des maisons de titres (OCré-FINMA)"
 short: "OCré-FINMA"
 lang: "fr"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/141/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-2024-141-20250101-fr-xml-5.xml"
+version: "2025-05-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/141/20250519/fr/xml/fedlex-data-admin-ch-eli-cc-2024-141-20250519-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance de la FINMA<br>sur les risques de crédit des banques et des maisons 
 
 (OCré-FINMA)
 
-du 6 mars 2024 (État le 1<sup>er</sup> janvier 2025)
+du 6 mars 2024 (État le 19 mai 2025)
 
 L’Autorité fédérale de surveillance des marchés financiers (FINMA),
 
@@ -1892,15 +1892,15 @@ Pour les *swaps* de taux d’intérêt et les *credit default swaps* (CDS) habit
 
 |  | Option achetée | Option vendue |
 |---|---|---|
-| Option *call* | [Bild] | [Bild] |
-| Option *put* | [Bild] | [Bild] |
+| Option *call* | +Φ(ln⁡(P/K)+0.5∙σ2∙Tσ∙√T) | −Φ(ln⁡(P/K)+0.5∙σ2∙Tσ∙√T) |
+| Option *put* | −Φ(−ln⁡(P/K)−0.5∙σ2∙Tσ∙√T) | +Φ(−ln⁡(P/K)−0.5∙σ2∙Tσ∙√T) |
 
-| <sub>[Bild]</sub> | fonction de répartition cumulative de la répartition normale standard |
+| [Bild] | fonction de répartition cumulative de la répartition normale standard |
 |---|---|
 | ln(…) | fonction logarithme naturel |
 | *K* | prix d’exercice (*strike*) de l’option |
-| *P* | prix de marché de la valeur de base ou, dans le cas d’options asiatiques, le montant actuel de la valeur moyenne sur laquelle repose le profil de paiement. Dans le cas d’options de taux libellés dans des devises à taux d’intérêt du marché négatifs ou de contrats aux taux d’exercice négatifs, *P* doit être remplacé par <sub>[Bild]</sub> et K par <sub>[Bild]</sub>, où <sub>[Bild]</sub> > 0 et <sub>[Bild]</sub>. Pour toutes les options sur taux libellées dans la même devise, <sub>[Bild]</sub> a la même valeur ou doit être calculée spécifiquement pour l’option considérée comme suit: <sub>[Bild]</sub>. |
-| <sub>[Bild]</sub> | volatilité selon ch. 15 |
+| *P* | prix de marché de la valeur de base ou, dans le cas d’options asiatiques, le montant actuel de la valeur moyenne sur laquelle repose le profil de paiement. Dans le cas d’options de taux libellés dans des devises à taux d’intérêt du marché négatifs ou de contrats aux taux d’exercice négatifs, *P* doit être remplacé par [Bild] et K par [Bild], où [Bild] > 0 et [Bild]. Pour toutes les options sur taux libellées dans la même devise, [Bild] a la même valeur ou doit être calculée spécifiquement pour l’option considérée comme suit: [Bild] |
+| [Bild] | volatilité selon ch. 15 |
 | *T* | durée résiduelle en années jusqu’au moment d’exercice de l’option le plus tardif prévu par le contrat (*time to maturity*) |
 
 ## 13 Delta prudentiel pour les tranches de CDO avec la banque comme preneuse de protection
