@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2024/141"
 title: "Verordnung der FINMA vom 6. März 2024 über die Kreditrisiken der Banken und Wertpapierhäuser (KreV-FINMA)"
 short: "KreV-FINMA"
 lang: "de"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/141/20250101/de/xml/fedlex-data-admin-ch-eli-cc-2024-141-20250101-de-xml-5.xml"
+version: "2025-05-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/141/20250519/de/xml/fedlex-data-admin-ch-eli-cc-2024-141-20250519-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung der FINMA<br>über die Kreditrisiken der Banken und Wertpapierhäuser
 
 (KreV-FINMA)
 
-vom 6. März 2024 (Stand am 1. Januar 2025)
+vom 6. März 2024 (Stand am 19. Mai 2025)
 
 Die Eidgenössische Finanzmarktaufsicht (FINMA),
 
@@ -290,7 +290,7 @@ Für binäre Optionen ist der SEN wie folgt zu berechnen:
 
 Der aggregierte Wertaufschlag eines Netting-Sets berechnet sich wie folgt:
 
-- a. Die SEN der Derivate eines Netting-Sets, mit Ausnahme der SEN von Derivaten in Form von Basistransaktionen und Volatilitätstransaktionen, werden nach den Artikeln 21–26 auf Stufe des Netting-Sets zu je einem Wert-aufschlag pro Risikofaktorkategorie aggregiert.
+- a. Die SEN der Derivate eines Netting-Sets, mit Ausnahme der SEN von Derivaten in Form von Basistransaktionen und Volatilitätstransaktionen, werden nach den Artikeln 21–26 auf Stufe des Netting-Sets zu je einem Wertaufschlag pro Risikofaktorkategorie aggregiert.
 - b. Die nach Buchstabe a berechneten Wertaufschläge werden addiert.
 
 <sup>2</sup> Die Wertaufschläge von Derivaten in Form von Basistransaktionen und Volatilitätstransaktionen sind nach Artikel 27 zu aggregieren. Die für diese Transaktionen zu berechnenden Wertaufschläge sind zum Wertaufschlag nach Absatz 1 hinzuzuzählen.
@@ -1892,15 +1892,15 @@ Gewöhnliche Zinsswaps und Kreditausfall-Swaps haben eine Startzeit von null und
 
 |  | Gekaufte Option | Verkaufte Option |
 |---|---|---|
-| Call-Option | [Bild] | [Bild] |
-| Put-Option | [Bild] | [Bild] |
+| Call-Option | +Φ(ln⁡(P/K)+0.5∙σ2∙Tσ∙√T) | −Φ(ln⁡(P/K)+0.5∙σ2∙Tσ∙√T) |
+| Put-Option | −Φ(−ln⁡(P/K)−0.5∙σ2∙Tσ∙√T) | +Φ(−ln⁡(P/K)−0.5∙σ2∙Tσ∙√T) |
 
-| <sub>[Bild]</sub> | kumulative Verteilungsfunktion der Standard-Normalverteilung |
+| [Bild] | kumulative Verteilungsfunktion der Standard-Normalverteilung |
 |---|---|
 | ln(…) | natürliche Logarithmusfunktion |
 | *K* | Ausübungspreis der Option (*Strike*) |
 | *P* | Marktwert des Basiswerts oder im Fall von asiatischen Optionen der momentane Betrag desjenigen Mittelwerts, der dem Auszahlungsprofil zugrunde liegt. Bei Zinsoptionen in Währungen mit negativen Marktzinsen oder bei Kontrakten mit negativen Ausübungszinsen ist *P* durch <sub>[Bild]</sub> und *K* durch <sub>[Bild]</sub> zu ersetzen, wobei <sub>[Bild]</sub> > 0 und <sub>[Bild]</sub>. Für alle Zinsoptionen in derselben Währung hat <sub>[Bild]</sub> denselben Wert oder ist optionsspezifisch zu berechnen als <sub>[Bild]</sub>. |
-| <sub>[Bild]</sub> | Volatilität nach Ziffer 15 |
+| [Bild] | Volatilität nach Ziffer 15 |
 | *T* | Restlaufzeit in Jahren bis zum vertraglich spätesten Ausübungszeitpunkt der Option (*Time to Maturity*) |
 
 ## 13 Aufsichtsrechtliches Delta für CDO-Tranchen mit der Bank als Sicherungsnehmer
