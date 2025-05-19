@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/643"
 title: "Ordinance of 20 September 2013 on Clinical Trials in Human Research (Clinical Trials Ordinance, ClinO)"
 short: "ClinO"
 lang: "en"
-version: "2025-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/643/20250301/en/xml/fedlex-data-admin-ch-eli-cc-2013-643-20250301-en-xml-3.xml"
+version: "2025-05-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/643/20250520/en/xml/fedlex-data-admin-ch-eli-cc-2013-643-20250520-en-xml.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinance<br>on Clinical Trials <br>with the exception of <br>Clinical Trials of
 
 (Clinical Trials Ordinance, ClinO)
 
-of 20 September 2013 (Status as of 1 March 2025)
+of 20 September 2013 (Status as of 20 May 2025)
 
 The Swiss Federal Council,
 
@@ -1042,7 +1042,7 @@ b. in the registry of the U.S. National Library of Medicine<sup>[^145]</sup>.
 
 <sup>1</sup> The sponsor must ensure that, within a year after completion or premature termination of the clinical trial, a summary of the trial results is entered and published in a registry as specified in Article 64 paragraph 1 letter a or b. An interruption lasting for more than two years is considered to be a premature termination.
 
-<sup>2</sup> For the purpose of publication on the portal specified in Article 67, the sponsor must additionally ensure that a lay summary of the trial results in accordance with Annex 5 number 2.15 is entered in the cantonal information system; the deadline specified in paragraph 1 applies. The entry must be made at least in those national languages of Switzerland in which persons were recruited.
+<sup>2</sup> For the purpose of publication on the portal specified in Article 67, the sponsor must additionally ensure that a lay summary of the trial results in accordance with Annex 5 number 2.15 is entered in the cantonal information system; the deadline specified in paragraph 1 applies. The entry must be made at least in the Swiss national languages used for recruiting the participants.[^153]
 
 <sup>3</sup> For Phase I clinical trials in which the medicinal product under investigation is administered exclusively to adults, publication of the trial results in accordance with paragraphs 1 and 2 must take place no later than within the period specified in Annex 5 number 3.2.
 
@@ -1052,11 +1052,11 @@ b. in the registry of the U.S. National Library of Medicine<sup>[^145]</sup>.
 
 The sponsor is responsible for the accuracy and completeness of the data entered.
 
-###### Art. 67<sup>[^153]</sup> Portal
+###### Art. 67<sup>[^154]</sup> Portal
 
 <sup>1</sup> The FOPH shall operate a portal ensuring public access to information on clinical trials conducted in Switzerland via online access to one or more registries.
 
-<sup>2</sup> The portal shall enable in particular the linking of data to be entered under Articles 64 and 65*a*, as well as Articles 41 and 42 ClinO-MD<sup>[^154]</sup>, and the publication of this and other data from the cantonal information system as specified in Annex 5.
+<sup>2</sup> The portal shall enable in particular the linking of data to be entered under Articles 64 and 65*a*, as well as Articles 41 and 42 ClinO-MD<sup>[^155]</sup>, and the publication of this and other data from the cantonal information system as specified in Annex 5.
 
 # Chapter 6 Final Provisions
 
@@ -1068,9 +1068,9 @@ The Federal Department of Home Affairs may update Annexes 1–5 in accordance wi
 
 The following Ordinances shall be repealed:
 
-- 1. Ordinance of 14 June 1993[^155] on the Waiver of Professional Confidentiality in Medical Research;
-- 2. Ordinance of 17 October 2001[^156] on Clinical Trials of medicinal products, in vitro diagnostic medical devices or combinations under Article 2 letters f–h MedDO;
-- 3. HIV Studies Ordinance of 30 June 1993[^157].
+- 1. Ordinance of 14 June 1993[^156] on the Waiver of Professional Confidentiality in Medical Research;
+- 2. Ordinance of 17 October 2001[^157] on Clinical Trials of medicinal products, in vitro diagnostic medical devices or combinations under Article 2 letters f–h MedDO;
+- 3. HIV Studies Ordinance of 30 June 1993[^158].
 
 ###### Art. 70 Amendment of other legislation
 
@@ -1084,11 +1084,11 @@ The amendment of other legislation is regulated in Annex 6.
 
 <sup>3</sup> On request, the authority which approved the clinical trial before 1 January 2014 may assign the clinical trial to a different category. In this case, the liability, coverage, notification, reporting and documentation requirements are governed by the new law.
 
-<sup>4</sup> The responsible ethics committee shall make the decision specified in paragraph 3 according to the simplified procedure specified in Article 6 of the HRA Organisation Ordinance of 20 September 2013[^158].
+<sup>4</sup> The responsible ethics committee shall make the decision specified in paragraph 3 according to the simplified procedure specified in Article 6 of the HRA Organisation Ordinance of 20 September 2013[^159].
 
 <sup>5</sup> The assessment of substantial modifications is governed by the new law.
 
-###### Art. 72<sup>[^159]</sup> Transitional provisions to the Amendment of 7 June 2024
+###### Art. 72<sup>[^160]</sup> Transitional provisions to the Amendment of 7 June 2024
 
 <sup>1</sup> The time limits specified in Article 23*a* paragraph 1, Article 38 paragraph 2 third sentence, and Article 65*a* paragraph 1 second sentence begin, for ongoing clinical trials approved before the Amendment of 7 June 2024 comes into force, when this Amendment comes into force; for clinical trials that have only one of two required approvals prior to this Amendment coming into force, the time limit specified in Article 23 paragraph 1<sup>bis</sup> and Article 50 paragraph 1<sup>bis</sup> begins when this Amendment comes into force.
 
@@ -1098,7 +1098,7 @@ The amendment of other legislation is regulated in Annex 6.
 
 <sup>4</sup> If, after the Amendment of 7 June 2024 comes into force, an approved clinical trial of medicinal products, under the amended law, comes under a different category in accordance with Article 19, then, for up to a year after the Amendment of 7 June 2024 comes into force, the sponsor may apply for an adjustment of the category in the form of a substantial modification. This application must be submitted first to Swissmedic and then, after being approved, to the responsible ethics committee.
 
-###### Art. 73<sup>[^160]</sup>
+###### Art. 73<sup>[^161]</sup>
 
 ###### Art. 74 Commencement
 
@@ -1112,19 +1112,19 @@ Annex 1
 
 ## 1 Guidelines on scientific integrity
 
-The applicable guidelines are the code of conduct for scientific integrity, issued by the Swiss Academies of Arts and Sciences, in the version dated May 2021<sup>[^161]</sup>.
+The applicable guidelines are the code of conduct for scientific integrity, issued by the Swiss Academies of Arts and Sciences, in the version dated May 2021<sup>[^162]</sup>.
 
 ## 2 Rules of Good Clinical Practice
 
 The applicable rules of Good Clinical Practice are:
 
-- 1. for clinical trials of medicinal products and transplant products: the Guideline for Good Clinical Practice issued by the International Conference on Harmonisation, in the version dated 9 November 2016[^162] (ICH Guideline);
-- 2. for clinical trials of products under Article 2*a* paragraph 2 TPA: Annexes VIII and X to Directive 93/42/EEC[^163] and Annexes 6 and 7 to Directive 90/385/EEC[^164] and the requirements specified in EN ISO 14155:2011[^165]. The definition of serious adverse events in accordance with Article 42 is based on the Guidelines on Medical Devices (MEDDEV 2.7/3) of May 2015[^166];
+- 1. for clinical trials of medicinal products and transplant products: the Guideline for Good Clinical Practice issued by the International Conference on Harmonisation, in the version dated 9 November 2016[^163] (ICH Guideline);
+- 2. for clinical trials of products under Article 2*a* paragraph 2 TPA: Annexes VIII and X to Directive 93/42/EEC[^164] and Annexes 6 and 7 to Directive 90/385/EEC[^165] and the requirements specified in EN ISO 14155:2011[^166]. The definition of serious adverse events in accordance with Article 42 is based on the Guidelines on Medical Devices (MEDDEV 2.7/3) of May 2015[^167];
 - 3. for clinical trials as specified in Chapters 3 and 4: the ICH Guideline *mutatis mutandis*.
 
 ## 3 International Classification of Diseases
 
-The applicable classification is the 2010 version of the International Classification of Diseases issued by the World Health Organization (WHO) (ICD-10)[^167]; the relevant disease groups are those identified by three-character codes.
+The applicable classification is the 2010 version of the International Classification of Diseases issued by the World Health Organization (WHO) (ICD-10)[^168]; the relevant disease groups are those identified by three-character codes.
 
 Annex 2
 
@@ -1172,7 +1172,7 @@ Annex 3
 - 1.5 other documents issued to participants;
 - 1.6 information on the type and amount of remuneration for participants;
 - 1.7 for clinical trials of medicinal products: the prescribing information;
-- 1.8 for clinical trials of products under Article 2*a* paragraph 2 TPA that have been notified under Article 6 paragraph 3 MedDO[^168] in its version of 1 January 2002[^169] in application of Article 108 paragraph 1 letter b MedDO: the information provided in the report on conformity, the intended use and instructions for use;
+- 1.8 for clinical trials of products under Article 2*a* paragraph 2 TPA that have been notified under Article 6 paragraph 3 MedDO[^169] in its version of 1 January 2002[^170] in application of Article 108 paragraph 1 letter b MedDO: the information provided in the report on conformity, the intended use and instructions for use;
 - 1.9 for clinical trials not using proprietary products: proof of compliance with Good Manufacturing Practice and correct labelling of the medicinal products, products under Article 2*a* paragraph 2 TPA;
 - 1.10 the investigator’s CV, including evidence of his or her knowledge and experience, and a list of the other persons conducting the clinical trial, indicating their responsibilities and relevant professional knowledge;
 - 1.11 information on the suitability and availability of infrastructure at the trial site;
@@ -1236,12 +1236,12 @@ Annex 3
 ## 5 Additional application documents for Category A clinical trials of medicinal products capable of emitting ionising radiation, and for accompanying examinations involving ionising radiation
 
 - 5.1 Details of all relevant radiological protection aspects, and in particular a calculation or estimate of the effective dose, organ doses and any tumour doses;
-- 5.2 the licences required under Article 28 of the Radiological Protection Act of 22 March 1991[^170].
+- 5.2 the licences required under Article 28 of the Radiological Protection Act of 22 March 1991[^171].
 
 ## 6 Additional application documents for clinical trials which include accompanying examinations involving ionising radiation and require an opinion from the FOPH in accordance with Article 36a paragraph 4
 
 - 6.1
-  Information specified in the FOPH form for clinical trials involving radiopharmaceuticals or radiolabelled compounds<sup>[^171]</sup>. This comprises:
+  Information specified in the FOPH form for clinical trials involving radiopharmaceuticals or radiolabelled compounds<sup>[^172]</sup>. This comprises:
   - a. information on the properties, and in particular on pharmacokinetics, quality, stability, radiochemical purity and radionuclide purity;
   - b. information on the effective dose and on organ doses;
   - c. for authorised radiopharmaceuticals: the prescribing information;
@@ -1273,11 +1273,11 @@ Annex 4
 - 3.2 protocol;
 - 3.3 case report form (CRF);
 - 3.4
-  for clinical trials of a product under Article 2*a* paragraph 2 TPA that has not been notified under Article 6 paragraph 3 MedDO[^172] in its version of 1 January 2002[^173] in application of Article 108 paragraph 1 letter b MedDO: the relevant documentation, comprising:
+  for clinical trials of a product under Article 2*a* paragraph 2 TPA that has not been notified under Article 6 paragraph 3 MedDO[^173] in its version of 1 January 2002[^174] in application of Article 108 paragraph 1 letter b MedDO: the relevant documentation, comprising:
   - a. Investigator’s Brochure (IB), with a compilation of current clinical and non-clinical information on the product under investigation and its components,
   - b. list of the applicable standards for products under Article 2*a* paragraph 2 TPA and description of all deviations,
   - c. documentation of and reasons for any deviations from the standard ISO 14155,
-  - d. manufacturer’s statement or release in accordance with Annex VIII to Directive 93/42/EEC[^174] or Annex 6 to Directive 90/385/EEC[^175],
+  - d. manufacturer’s statement or release in accordance with Annex VIII to Directive 93/42/EEC[^175] or Annex 6 to Directive 90/385/EEC[^176],
   - e. confirmation that documentation is being kept available as specified in Annex VIII to Directive 93/42/EEC or Annex 6 to Directive 90/385/EEC,
   - f. if the sponsor of the clinical trial and the manufacturer of the product are not identical: agreement on risk management between the sponsor and manufacturer;
 - 3.5
@@ -1297,9 +1297,9 @@ Annex 4
 ## 5 Additional application documents for clinical trials of medicinal products capable of emitting ionising radiation
 
 - 5.1 Details of all relevant radiological protection aspects, and in particular a calculation or estimate of the effective dose, organ doses and any tumour doses;
-- 5.2 the licences required under Article 28 of the Radiological Protection Act of 22 March 1991[^176];
+- 5.2 the licences required under Article 28 of the Radiological Protection Act of 22 March 1991[^177];
 - 5.3
-  for medicinal products capable of emitting ionising radiation: information specified in the FOPH form for clinical trials involving radio-pharmaceuticals or radiolabelled compounds<sup>[^177]</sup>. This comprises:
+  for medicinal products capable of emitting ionising radiation: information specified in the FOPH form for clinical trials involving radio-pharmaceuticals or radiolabelled compounds<sup>[^178]</sup>. This comprises:
   - a. information on the properties, and in particular on pharmacokinetics, quality, stability, radiochemical purity and radionuclide purity,
   - b. information on the effective dose and on organ doses,
   - c. for authorised radiopharmaceuticals: the prescribing information,
@@ -1326,7 +1326,7 @@ Annex 5
 
 ## 1 Data to be entered in a register
 
-The data specified in Version 1.3.1<sup>[^178]</sup> of the WHO Trial Registration Data Set must be entered in a register as specified in Article 64 paragraph 1.
+The data specified in Version 1.3.1<sup>[^179]</sup> of the WHO Trial Registration Data Set must be entered in a register as specified in Article 64 paragraph 1.
 
 ## 2. Data to be entered in the cantonal information system
 
@@ -1379,7 +1379,7 @@ Annex 6
 
 The following ordinances are amended as follows:
 
-…[^179]
+…[^180]
 
 [^1]: Amended by Annex 2 No 2 of the O of 1 July 2020 on Clinical Trials of Medical Devices, in force since 26 May 2021 (AS 2020 3033).
 [^2]: SR 810.30
@@ -1525,7 +1525,7 @@ The following ordinances are amended as follows:
 [^142]: Amended by No I of the O of 7 June 2024, in force since 1 March 2025 (AS 2024 322).
 [^143]: Amended by No I of the O of 7 June 2024, in force since 1 March 2025 (AS 2024 322).
 [^144]: The registries can be consulted at: www.who.int/ > Programmes and projects > Clinical Trials – International Registry Platform.
-[^145]: The registry can be consulted at: www.clinicaltrials.gov.
+[^145]: The registry can be consulted at: www.clinicaltrials.gov .
 [^146]: Amended by No I of the O of 7 June 2024, in force since 1 March 2025 (AS 2024 322).
 [^147]: Inserted by No I of the O of 7 June 2024, in force since 1 March 2025 (AS 2024 322).
 [^148]: Amended by No I of the O of 7 June 2024, in force since 1 March 2025 (AS 2024 322).
@@ -1533,30 +1533,31 @@ The following ordinances are amended as follows:
 [^150]: Inserted by No I of the O of 7 June 2024, in force since 1 March 2025 (AS 2024 322).
 [^151]: Repealed by No I of the O of 7 June 2024, with effect from 1 March 2025 (AS 2024 322).
 [^152]: Inserted by No I of the O of 7 June 2024, in force since 1 March 2025 (AS 2024 322).
-[^153]: Amended by No I of the O of 7 June 2024, in force since 1 March 2025 (AS 2024 322).
-[^154]: SR 810.306
-[^155]: [AS 1993 1983]
-[^156]: [AS 2001 3511; 2004 4037 No I 6; 2007 5651 No II 3; 2010 1215 Annex 7, 4043; 2012 2777 Annex 5 No 4]
-[^157]: [AS 1993 2294]
-[^158]: SR 810.308
-[^159]: Amended by No I of the O of 7 June 2024, in force since 1 Nov. 2024 (AS 2024 322).
-[^160]: Repealed by No I of the O of 7 June 2024, with effect from 1 Nov. 2024 (AS 2024 322).
-[^161]: www.akademien-schweiz.ch > Publikationen > Weitere Publikationen
-[^162]: This Guideline can be consulted free of charge at the Federal Office of Public Health, CH-3003 Bern; it can also be accessed online at: www.bag.admin.ch > Medizin & Forschung > Forschung am Menschen or at: www.clinicaltrials.gov > Work products > ICH Guidelines > Efficacy Guidelines.
-[^163]: Council Directive 93/42/EEC of 14 June 1993 concerning medical devices, OJ L 169, 12.7.1993, p. 1; last amended by Directive 2007/47/EC, OJ L 247, 21.9.2007, p. 21.
-[^164]: Council Directive 90/385/EEC of 20 June 1990 on the approximation of the laws of the Member States relating to active implantable medical devices, OJ L 189, 20.7.1990, p. 17; last amended by Directive 2007/47/EC, OJ L 247, 21.9.2007, p. 21.
-[^165]: This standard can be consulted free of charge at the Federal Office of Public Health, CH‑3003 Bern and at the Swiss Agency for Therapeutic Products, CH-3003 Bern. It can also be purchased from the Swiss Association for Standardisation, Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^166]: These guidelines can be consulted free of charge at the Federal Office of Public Health, CH-3003 Bern, or accessed online at: www.ec.europa.eu/growth/ > Sectors > Medical devices > Guidance.
-[^167]: The classification can be obtained against payment or consulted free of charge at the Federal Office of Public Health, CH-3003 Bern; it can also be accessed online at: www.bag.admin.ch > Medizin & Forschung > Forschung am Menschen, or at www.who.int/ > Data > Classifications.
-[^168]: SR 812.213
-[^169]: AS 2001 3487
-[^170]: SR 814.50
-[^171]: This form can be obtained [in French/German] from the Federal Office of Public Health, Radiological Protection Division, CH-3003 Bern; it can also be accessed online at: www.bag.admin.ch > Gesetze & Bewilligungen > Gesuche & Bewilligungen > Strahlenschutz: Bewilligungen, Voraussetzungen und Aufsicht.
-[^172]: SR 812.213
-[^173]: AS 2001 3487
-[^174]: Council Directive 93/42/EEC of 14 June 1993 concerning medical devices, OJ L 169, 12.7.1993, p. 1; last amended by Directive 2007/47/EC, OJ L 247, 21.9.2007, p. 21.
-[^175]: Council Directive 90/385/EEC of 20 June 1990 on the approximation of the laws of the Member States relating to active implantable medical devices, OJ L 189, 20.7.1990, p. 17; last amended by Directive 2007/47/EC, OJ L 247, 21.9.2007, p. 21.
-[^176]: SR 814.50
-[^177]: This form can be obtained [in French/German] from the Federal Office of Public Health, Radiological Protection Division, CH-3003 Bern; it can also be accessed online at: www.bag.admin.ch > Gesetze & Bewilligungen > Gesuche & Bewilligungen > Strahlenschutz: Bewilligungen, Voraussetzungen und Aufsicht.
-[^178]: www.who.int > Data > Data collections > International Clinical Trials Registry Platform (ICTRP) > ICTRP Registry Network > WHO data set
-[^179]: The amendments may be consulted under AS 2013 3407..
+[^153]: Correction of 20 May 2025 (AS 2025 325).
+[^154]: Amended by No I of the O of 7 June 2024, in force since 1 March 2025 (AS 2024 322).
+[^155]: SR 810.306
+[^156]: [AS 1993 1983]
+[^157]: [AS 2001 3511; 2004 4037 No I 6; 2007 5651 No II 3; 2010 1215 Annex 7, 4043; 2012 2777 Annex 5 No 4]
+[^158]: [AS 1993 2294]
+[^159]: SR 810.308
+[^160]: Amended by No I of the O of 7 June 2024, in force since 1 Nov. 2024 (AS 2024 322).
+[^161]: Repealed by No I of the O of 7 June 2024, with effect from 1 Nov. 2024 (AS 2024 322).
+[^162]: www.akademien-schweiz.ch > Publikationen > Weitere Publikationen
+[^163]: This Guideline can be consulted free of charge at the Federal Office of Public Health, CH-3003 Bern; it can also be accessed online at: www.bag.admin.ch > Medizin & Forschung > Forschung am Menschen or at: www.clinicaltrials.gov > Work products > ICH Guidelines > Efficacy Guidelines.
+[^164]: Council Directive 93/42/EEC of 14 June 1993 concerning medical devices, OJ L 169, 12.7.1993, p. 1; last amended by Directive 2007/47/EC, OJ L 247, 21.9.2007, p. 21.
+[^165]: Council Directive 90/385/EEC of 20 June 1990 on the approximation of the laws of the Member States relating to active implantable medical devices, OJ L 189, 20.7.1990, p. 17; last amended by Directive 2007/47/EC, OJ L 247, 21.9.2007, p. 21.
+[^166]: This standard can be consulted free of charge at the Federal Office of Public Health, CH‑3003 Bern and at the Swiss Agency for Therapeutic Products, CH-3003 Bern. It can also be purchased from the Swiss Association for Standardisation, Sulzerallee 70, 8404 Winterthur; www.snv.ch .
+[^167]: These guidelines can be consulted free of charge at the Federal Office of Public Health, CH-3003 Bern, or accessed online at: www.ec.europa.eu/growth/ > Sectors > Medical devices > Guidance.
+[^168]: The classification can be obtained against payment or consulted free of charge at the Federal Office of Public Health, CH-3003 Bern; it can also be accessed online at: www.bag.admin.ch > Medizin & Forschung > Forschung am Menschen, or at www.who.int/ > Data > Classifications.
+[^169]: SR 812.213
+[^170]: AS 2001 3487
+[^171]: SR 814.50
+[^172]: This form can be obtained [in French/German] from the Federal Office of Public Health, Radiological Protection Division, CH-3003 Bern; it can also be accessed online at: www.bag.admin.ch > Gesetze & Bewilligungen > Gesuche & Bewilligungen > Strahlenschutz: Bewilligungen, Voraussetzungen und Aufsicht.
+[^173]: SR 812.213
+[^174]: AS 2001 3487
+[^175]: Council Directive 93/42/EEC of 14 June 1993 concerning medical devices, OJ L 169, 12.7.1993, p. 1; last amended by Directive 2007/47/EC, OJ L 247, 21.9.2007, p. 21.
+[^176]: Council Directive 90/385/EEC of 20 June 1990 on the approximation of the laws of the Member States relating to active implantable medical devices, OJ L 189, 20.7.1990, p. 17; last amended by Directive 2007/47/EC, OJ L 247, 21.9.2007, p. 21.
+[^177]: SR 814.50
+[^178]: This form can be obtained [in French/German] from the Federal Office of Public Health, Radiological Protection Division, CH-3003 Bern; it can also be accessed online at: www.bag.admin.ch > Gesetze & Bewilligungen > Gesuche & Bewilligungen > Strahlenschutz: Bewilligungen, Voraussetzungen und Aufsicht.
+[^179]: www.who.int > Data > Data collections > International Clinical Trials Registry Platform (ICTRP) > ICTRP Registry Network > WHO data set
+[^180]: The amendments may be consulted under AS 2013 3407..
