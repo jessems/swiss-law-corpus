@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "880d"
 title: "Reglement über Organisation, Aufgaben, Kompetenzen und Verantwortlichkeiten der Kommissionen des Verwaltungsrates des Sozialversicherungszentrums (WAS)"
 lang: "de"
-version: "2020-02-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/880d/versions/3559/show_as_json"
+version: "2025-05-20"
+source: "https://srl.lu.ch/api/de/texts_of_law/880d/versions/4490/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11937"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement<br>über Organisation, Aufgaben, Kompetenzen und Verantwortlichkeiten der Kommissionen des Verwaltungsrates des Sozialversicherungszentrums (WAS)
 
-vom 18.03.2019 (Stand 01.02.2020)
+vom 18.03.2019 (Stand 20.05.2025)
 
 Der Verwaltungsrat des Sozialversicherungszentrums (WAS) des Kantons Luzern,
 
@@ -42,7 +42,7 @@ beschliesst:
 <sup>2</sup> Der Verwaltungsrat sieht folgende ständigen Kommissionen vor:
 
 - a. \* Finanzen und Riskmanagement,
-- b. \* Informatik, Personal und Changemanagement.
+- b. \* Personal und Unternehmensentwicklung.
 
 <sup>3</sup> Der Verwaltungsrat kann weitere ständige Kommissionen bestellen.
 
@@ -122,6 +122,7 @@ G 2019-015
 | Erlass | 18.03.2019 | 01.01.2019 | Erstfassung | G 2019-015 |
 | § 3 Abs. 2, a. | 06.02.2020 | 01.02.2020 | geändert | G 2020-016 |
 | § 3 Abs. 2, b. | 06.02.2020 | 01.02.2020 | geändert | G 2020-016 |
+| § 3 Abs. 2, b. | 20.05.2025 | 20.05.2025 | geändert | G 2025-051 |
 | § 5 Abs. 3 | 06.02.2020 | 01.02.2020 | geändert | G 2020-016 |
 
 # Änderungstabelle - nach Beschlussdatum
@@ -132,6 +133,7 @@ G 2019-015
 | 06.02.2020 | 01.02.2020 | § 3 Abs. 2, a. | geändert | G 2020-016 |
 | 06.02.2020 | 01.02.2020 | § 3 Abs. 2, b. | geändert | G 2020-016 |
 | 06.02.2020 | 01.02.2020 | § 5 Abs. 3 | geändert | G 2020-016 |
+| 20.05.2025 | 20.05.2025 | § 3 Abs. 2, b. | geändert | G 2025-051 |
 
 [^1]: SRL Nr. 880
 [^2]: SRL Nr. 880b
