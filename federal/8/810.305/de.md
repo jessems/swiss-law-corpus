@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/643"
 title: "Verordnung vom 20. September 2013 über klinische Versuche mit Ausnahme klinischer Versuche mit Medizinprodukten (Verordnung über klinische Versuche; KlinV)"
 short: "KlinV"
 lang: "de"
-version: "2025-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/643/20250301/de/xml/fedlex-data-admin-ch-eli-cc-2013-643-20250301-de-xml-14.xml"
+version: "2025-05-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/643/20250520/de/xml/fedlex-data-admin-ch-eli-cc-2013-643-20250520-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über klinische Versuche <br>mit Ausnahme klinischer Versuche mit
 
 (Verordnung über klinische Versuche; KlinV)
 
-vom 20. September 2013 (Stand am 1. März 2025)
+vom 20. September 2013 (Stand am 20. Mai 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -716,7 +716,7 @@ Treten bei der Durchführung eines klinischen Versuchs der Kategorie B unerwüns
 
 <sup>1</sup> Treten bei der Durchführung des klinischen Versuchs bei teilnehmenden Personen schwerwiegende unerwünschte Ereignisse auf, so muss die Prüfperson diese in standardisierter Weise dokumentieren und dem Sponsor innerhalb von 24 Stunden nach Bekanntwerden melden. Ausgenommen sind Ereignisse, die gemäss Prüfplan nicht meldepflichtig sind.
 
-<sup>2</sup> und <sup>3</sup> …[^92]
+<sup>2 und <sup>3</sup></sup> …[^92]
 
 <sup>4</sup> Die Definition schwerwiegender unerwünschter Ereignisse richtet sich nach den Regeln der Guten Klinischen Praxis nach Anhang 1 Ziffer 2.
 
@@ -1040,7 +1040,7 @@ Der Sponsor muss einen bewilligten klinischen Versuch registrieren und veröffen
 
 <sup>1</sup> Der Sponsor muss sicherstellen, dass eine Zusammenfassung der Versuchsergebnisse innert eines Jahres nach Abschluss oder Abbruch des klinischen Versuchs in einem Register nach Artikel 64 Absatz 1 Buchstabe a oder b eingetragen und veröffentlicht wird. Ein mehr als zwei Jahre dauernder Unterbruch gilt als Abbruch.
 
-<sup>2</sup> Zwecks Veröffentlichung im Portal nach Artikel 67 muss er zusätzlich sicherstellen, dass eine Laienzusammenfassung der Versuchsergebnisse nach Anhang 5 Ziffer 2.15 im Informationssystem der Kantone eingetragen wird; es gilt die Frist nach Absatz 1. Die Eintragung muss mindestens in den Landessprachen der Schweiz erfolgen, in welchen Personen rekrutiert wurden.
+<sup>2</sup> Zwecks Veröffentlichung im Portal nach Artikel 67 muss er zusätzlich sicherstellen, dass eine Laienzusammenfassung der Versuchsergebnisse nach Anhang 5 Ziffer 2.15 im Informationssystem der Kantone eingetragen wird; es gilt die Frist nach Absatz 1. Die Eintragung muss mindestens in den Landessprachen der Schweiz erfolgen, die zur Rekrutierung der teilnehmenden Personen verwendet wurden.[^153]
 
 <sup>3</sup> Bei klinischen Versuchen der Phase I in denen das zu untersuchende Arzneimittel ausschliesslich erwachsenen Personen verabreicht wird, muss die Veröffentlichung der Versuchsergebnisse nach den Absätzen 1 und 2 spätestens innert der in Anhang 5 Ziffer 3.2 angegebenen Frist erfolgen.
 
@@ -1050,11 +1050,11 @@ Der Sponsor muss einen bewilligten klinischen Versuch registrieren und veröffen
 
 Der Sponsor ist für die Richtigkeit und die Vollständigkeit der eingetragenen Daten verantwortlich.
 
-###### Art. 67[^153] Portal
+###### Art. 67[^154] Portal
 
 <sup>1</sup> Das BAG betreibt ein Portal, das den öffentlichen Zugang zu Informationen über in der Schweiz durchgeführte klinische Versuche durch einen informatikbasierten Zugang zu einem Register oder mehreren Registern sicherstellt.
 
-<sup>2</sup> Das Portal ermöglicht namentlich die Verknüpfung der nach Artikel 64 und 65*a* sowie Artikel 41 und 42 der KlinV‑Mep[^154] einzutragenden Daten und die Veröffentlichung derselben sowie weiterer Daten aus dem Informationssystem der Kantone entsprechend Anhang 5.
+<sup>2</sup> Das Portal ermöglicht namentlich die Verknüpfung der nach Artikel 64 und 65*a* sowie Artikel 41 und 42 der KlinV‑Mep[^155] einzutragenden Daten und die Veröffentlichung derselben sowie weiterer Daten aus dem Informationssystem der Kantone entsprechend Anhang 5.
 
 # 6. Kapitel: Schlussbestimmungen
 
@@ -1066,9 +1066,9 @@ Das Eidgenössische Departement des Innern kann die Anhänge 1–5 entsprechend 
 
 Folgende Verordnungen werden aufgehoben:
 
-- 1. Verordnung vom 14. Juni 1993[^155] über die Offenbarung des Berufsgeheimnisses im Bereich der medizinischen Forschung;
-- 2. Verordnung vom 17. Oktober 2001[^156] über klinische Versuche mit Heilmitteln;
-- 3. HIV-Studienverordnung vom 30. Juni 1993[^157].
+- 1. Verordnung vom 14. Juni 1993[^156] über die Offenbarung des Berufsgeheimnisses im Bereich der medizinischen Forschung;
+- 2. Verordnung vom 17. Oktober 2001[^157] über klinische Versuche mit Heilmitteln;
+- 3. HIV-Studienverordnung vom 30. Juni 1993[^158].
 
 ###### Art. 70 Änderungen anderer Erlasse
 
@@ -1082,11 +1082,11 @@ Die Änderung anderer Erlasse wird in Anhang 6 geregelt.
 
 <sup>3</sup> Auf Gesuch hin kann die Behörde, die den klinischen Versuch vor dem 1. Januar 2014 bewilligt hat, den klinischen Versuch in eine andere Kategorie einteilen. Diesfalls richten sich die Haftungs-, Sicherstellungs-, Melde-, Berichterstattungs- und Dokumentationspflichten nach neuem Recht.
 
-<sup>4</sup> Die zuständige Ethikkommission trifft den Entscheid nach Absatz 3 im vereinfachten Verfahren nach Artikel 6 der Organisationsverordnung HFG vom 20. September 2013[^158].
+<sup>4</sup> Die zuständige Ethikkommission trifft den Entscheid nach Absatz 3 im vereinfachten Verfahren nach Artikel 6 der Organisationsverordnung HFG vom 20. September 2013[^159].
 
 <sup>5</sup> Die Überprüfung von wesentlichen Änderungen richtet sich nach neuem Recht.
 
-###### Art. 72[^159] Übergangsbestimmungen zur Änderung vom 7. Juni 2024
+###### Art. 72[^160] Übergangsbestimmungen zur Änderung vom 7. Juni 2024
 
 <sup>1</sup> Die Fristen nach den Artikeln 23*a* Absatz 1, 38 Absatz 2 dritter Satz, und 65*a* Absatz 1 zweiter Satz beginnen bei laufenden klinischen Versuchen, die vor Inkrafttreten der Änderung vom 7. Juni 2024 bewilligt wurden, ab Inkrafttreten dieser Änderung zu laufen; bei klinischen Versuchen, die vor Inkrafttreten dieser Änderung erst über eine von zwei notwendigen Bewilligungen verfügen, beginnt die Frist nach den Artikeln 23 Absatz 1<sup>bis</sup> und 50 Absatz 1<sup>bis</sup> ab Inkrafttreten dieser Änderung zu laufen.
 
@@ -1096,7 +1096,7 @@ Die Änderung anderer Erlasse wird in Anhang 6 geregelt.
 
 <sup>4</sup> Fällt ein bewilligter klinischer Versuch mit Arzneimitteln nach dem Inkrafttreten der Änderung vom 7. Juni 2024 nach neuem Recht in eine andere Kategorie nach Artikel 19, so kann der Sponsor bis ein Jahr nach Inkrafttreten der Änderung vom 7. Juni 2024 eine Anpassung der Kategorie in Form einer wesentlichen Änderung beantragen. Diese muss zuerst bei der Swissmedic und nach deren Bewilligung bei der zuständigen Ethikkommission eingereicht werden.
 
-###### Art. 73[^160]
+###### Art. 73[^161]
 
 ###### Art. 74 Inkrafttreten
 
@@ -1110,19 +1110,19 @@ Anhang 1
 
 ## 1. Regeln über die wissenschaftliche Integrität
 
-Anwendbar ist der Kodex zur wissenschaftlichen Integrität der Akademien der Wissenschaften Schweiz in der Fassung vom Mai 2021[^161].
+Anwendbar ist der Kodex zur wissenschaftlichen Integrität der Akademien der Wissenschaften Schweiz in der Fassung vom Mai 2021[^162].
 
 ## 2. Regeln über die Gute Klinische Praxis
 
 Als Regeln der Guten Klinischen Praxis sind anwendbar:
 
-- 1. bei klinischen Versuchen mit Arzneimitteln und Transplantatprodukten: die Leitlinie der Guten Klinischen Praxis der Internationalen Harmonisierungskonferenz in der Fassung vom 9. November 2016<sup>[^162]</sup> (ICH-Leitlinie);
-- 2. bei klinischen Versuchen mit Produkten nach Art. 2*a* Absatz 2 HMG: die Anhänge VIII und X der Richtlinie 93/42/EWG[^163] sowie die Anhänge 6 und 7 der Richtlinie 90/385/EWG[^164] und die Konkretisierung durch die Norm EN ISO 14155: 2011[^165]. Die Definition des *Serious Adverse Event* nach Artikel 42 richtet sich nach den *Guidelines on Medical Devices* (MEDDEV 2.7/3) vom Mai 2015[^166];
+- 1. bei klinischen Versuchen mit Arzneimitteln und Transplantatprodukten: die Leitlinie der Guten Klinischen Praxis der Internationalen Harmonisierungskonferenz in der Fassung vom 9. November 2016<sup>[^163]</sup> (ICH-Leitlinie);
+- 2. bei klinischen Versuchen mit Produkten nach Art. 2*a* Absatz 2 HMG: die Anhänge VIII und X der Richtlinie 93/42/EWG[^164] sowie die Anhänge 6 und 7 der Richtlinie 90/385/EWG[^165] und die Konkretisierung durch die Norm EN ISO 14155: 2011[^166]. Die Definition des *Serious Adverse Event* nach Artikel 42 richtet sich nach den *Guidelines on Medical Devices* (MEDDEV 2.7/3) vom Mai 2015[^167];
 - 3. bei klinischen Versuchen nach dem 3. und 4. Kapitel sinngemäss die ICH-Leitlinie.
 
 ## 3. Internationale Klassifizierung von Krankheiten
 
-Anwendbar ist die *International Classification of Diseases* der WHO in der Fassung von 2010 (ICD-10)[^167]; massgebend ist die mit dreistelligem Code definierte Krankheitsgruppe.
+Anwendbar ist die *International Classification of Diseases* der WHO in der Fassung von 2010 (ICD-10)[^168]; massgebend ist die mit dreistelligem Code definierte Krankheitsgruppe.
 
 Anhang 2
 
@@ -1170,7 +1170,7 @@ Anhang 3
 - 1.5 weitere Unterlagen, die der teilnehmenden Person abgegeben werden;
 - 1.6 Angaben über Art und Ausmass der Entschädigung der teilnehmenden Personen;
 - 1.7 bei klinischen Versuchen mit Arzneimitteln: die Fachinformation;
-- 1.8 bei klinischen Versuchen mit Produkten nach Artikel 2*a* Absatz 2 HMG, die nach Artikel 6 Absatz 3 MepV[^168] in der Fassung vom 1. Januar 2002[^169] in Anwendung von Artikel 108 Absatz 1 Buchstabe b MepV gemeldet wurden: die bei der Meldung gemachten Angaben zur Konformität, deren Zweckbestimmung und Gebrauchsanweisung;
+- 1.8 bei klinischen Versuchen mit Produkten nach Artikel 2*a* Absatz 2 HMG, die nach Artikel 6 Absatz 3 MepV[^169] in der Fassung vom 1. Januar 2002[^170] in Anwendung von Artikel 108 Absatz 1 Buchstabe b MepV gemeldet wurden: die bei der Meldung gemachten Angaben zur Konformität, deren Zweckbestimmung und Gebrauchsanweisung;
 - 1.9 bei klinischen Versuchen, in denen nicht Originalpräparate angewendet werden: Nachweis über die Einhaltung der Guten Herstellungspraxis und der korrekten Kennzeichnung der Arzneimittel oder Produkte nach Art. 2*a* Absatz 2 HMG;
 - 1.10 Lebenslauf der Prüfperson einschliesslich des Nachweises über deren Kenntnisse und Erfahrungen sowie eine Auflistung der weiteren am klinischen Versuch beteiligten Personen, einschliesslich ihrer Funktionen und der entsprechenden fachlichen Kenntnisse;
 - 1.11 Angaben über die Geeignetheit und Verfügbarkeit der Infrastrukturen am Durchführungsort;
@@ -1234,19 +1234,18 @@ Anhang 3
 ## 5 Zusätzliche Gesuchsunterlagen für klinische Versuche der Kategorie A mit Arzneimitteln, die ionisierende Strahlung aussenden können, sowie für Begleituntersuchungen mit ionisierender Strahlung
 
 - 5.1 Angaben zu wesentlichen Strahlenschutzaspekten, insbesondere eine Berechnung beziehungsweise Abschätzung der effektiven Strahlendosis, der Organdosen und allfälliger Tumordosen;
-- 5.2 die erforderlichen Bewilligungen gemäss Artikel 28 des Strahlenschutzgesetzes vom 22. März 1991[^170].
+- 5.2 die erforderlichen Bewilligungen gemäss Artikel 28 des Strahlenschutzgesetzes vom 22. März 1991[^171].
 
 ## 6. Zusätzliche Gesuchsunterlagen für klinische Versuche, welche Begleituntersuchungen mit ionisierender Strahlung umfassen und eine Stellungnahme des BAG nach Artikel 36a Absatz 4 erfordern
 
 - 6.1
-  Angaben gemäss Formular des BAG für klinische Versuche mit Radiopharmazeutika oder mit radioaktiv markierten Stoffen[^171]. Darunter fallen:
+  Angaben gemäss Formular des BAG für klinische Versuche mit Radiopharmazeutika oder mit radioaktiv markierten Stoffen[^172]. Darunter fallen:
   - a. Angaben zu den Eigenschaften, namentlich zur Pharmakokinetik, Qualität, Stabilität, radiochemischen Reinheit und Radionuklidreinheit;
   - b. Angaben zur effektiven Dosis und zu Organdosen;
   - c. bei zugelassenen Radiopharmazeutika: die Fachinformation;
   - d. bei nicht zugelassenen Radiopharmazeutika oder radioaktiv markierten Stoffen: Angaben zur Herstellung und den fachlichen Qualifikationen der verantwortlichen Personen;
   - e. die für die Anwendung des Radiopharmazeutikums am Menschen verantwortlichen Personen und deren fachlichen Qualifikationen.
 - 6.2 Angaben zu den Eigenschaften des Medizinprodukts, insbesondere Art und Intensität der ionisierenden Strahlung, sowie zur Art der Abweichung von der Gebrauchsanweisung.
-- [tab]
 
 Anhang 4
 
@@ -1272,11 +1271,11 @@ Anhang 4
 - 3.2 Prüfplan;
 - 3.3 Datenerhebungsbogen *(Case Report Form, CRF)*;
 - 3.4
-  bei klinischen Versuchen mit einem Produkt nach Artikel 2*a* Absatz 2 HMG, das nicht nach Artikel 6 Absatz 3 MepV[^172] in der Fassung vom 1. Januar 2002[^173] in Anwendung von Artikel 108 Absatz 1 Buchstabe b MepV gemeldet wurde: dessen Dokumentation, enthaltend:
+  bei klinischen Versuchen mit einem Produkt nach Artikel 2*a* Absatz 2 HMG, das nicht nach Artikel 6 Absatz 3 MepV[^173] in der Fassung vom 1. Januar 2002[^174] in Anwendung von Artikel 108 Absatz 1 Buchstabe b MepV gemeldet wurde: dessen Dokumentation, enthaltend:
   - a. Prüferinformation (*Investigator’s Brochure, IB*) mit Zusammenstellung der aktuellen klinischen und nichtklinischen Informationen über das Prüfprodukt und seine Bestandteile,
   - b. Liste der anwendbaren Normen für Produkte nach Art. 2*a* Absatz 2 HMG und Beschreibung sämtlicher Abweichungen,
   - c. Dokumentation und Begründung allfälliger Abweichungen von der Norm ISO 14155,
-  - d. Versicherung beziehungsweise Freigabe des Herstellers gemäss Anhang VIII der Richtlinie 93/42/EWG[^174] oder Anhang 6 der Richtlinie 90/385/EWG[^175],
+  - d. Versicherung beziehungsweise Freigabe des Herstellers gemäss Anhang VIII der Richtlinie 93/42/EWG[^175] oder Anhang 6 der Richtlinie 90/385/EWG[^176],
   - e. Bestätigung der Bereithaltung der Unterlagen gemäss Anhang VIII der Richtlinie 93/42/EWG oder Anhang 6 der Richtlinie 90/385/EWG,
   - f. sofern der Sponsor des klinischen Versuchs und der Hersteller des Produkts nicht identisch sind: Vertrag zwischen Sponsor und Hersteller bezüglich Risikomanagement;
 - 3.5
@@ -1296,9 +1295,9 @@ Anhang 4
 ## 5 Zusätzliche Gesuchsunterlagen für klinische Versuche mit Arzneimitteln, die ionisierende Strahlung aussenden können
 
 - 5.1 Angaben zu wesentlichen Strahlenschutzaspekten, insbesondere eine Berechnung beziehungsweise Abschätzung der effektiven Strahlendosis, der Organdosen und allfälliger Tumordosen;
-- 5.2 die erforderlichen Bewilligungen gemäss Artikel 28 des Strahlenschutzgesetzes vom 22. März 1991[^176];
+- 5.2 die erforderlichen Bewilligungen gemäss Artikel 28 des Strahlenschutzgesetzes vom 22. März 1991[^177];
 - 5.3
-  bei Arzneimitteln, die ionisierende Strahlung aussenden können: Angaben gemäss Formular des BAG für klinische Versuche mit Radiopharmazeutika oder mit radioaktiv markierten Stoffen[^177]. Darunter fallen:
+  bei Arzneimitteln, die ionisierende Strahlung aussenden können: Angaben gemäss Formular des BAG für klinische Versuche mit Radiopharmazeutika oder mit radioaktiv markierten Stoffen[^178]. Darunter fallen:
   - a. Angaben zu den Eigenschaften, namentlich zur Pharmakokinetik, Qualität, Stabilität, radiochemischen Reinheit und Radionuklidreinheit,
   - b. Angaben zur effektiven Dosis und zu Organdosen,
   - c. bei zugelassenen Radiopharmazeutika: die Fachinformation,
@@ -1325,7 +1324,7 @@ Anhang 5
 
 ## 1. In einem Register einzutragende Daten
 
-In einem Register nach Artikel 64 Absatz 1 sind die Daten nach dem von der WHO festgelegten Minimaldatensatz der Version 1.3.1[^178] einzutragen.
+In einem Register nach Artikel 64 Absatz 1 sind die Daten nach dem von der WHO festgelegten Minimaldatensatz der Version 1.3.1[^179] einzutragen.
 
 ## 2. Im Informationssystem der Kantone einzutragende Daten
 
@@ -1378,7 +1377,7 @@ Anhang 6
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-…[^179]
+…[^180]
 
 [^1]: Fassung gemäss Anhang 2 Ziff. 2 der V vom 1. Juli 2020 über klinische Versuche mit Medizinprodukten, in Kraft seit 26. Mai 2021 (AS 2020 3033).
 [^2]: SR 810.30
@@ -1524,7 +1523,7 @@ Die nachstehenden Verordnungen werden wie folgt geändert:
 [^142]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. März 2025 (AS 2024 322).
 [^143]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. März 2025 (AS 2024 322).
 [^144]: Die Register sind einsehbar unter: www.who.int/ > Programmes and projects > Clinical Trials International Registry Platform.
-[^145]: Das Register ist einsehbar unter: www.clinicaltrials.gov.
+[^145]: Das Register ist einsehbar unter: www.clinicaltrials.gov .
 [^146]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. März 2025 (AS 2024 322).
 [^147]: Eingefügt durch Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. März 2025 (AS 2024 322).
 [^148]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. März 2025 (AS 2024 322).
@@ -1532,30 +1531,31 @@ Die nachstehenden Verordnungen werden wie folgt geändert:
 [^150]: Eingefügt durch Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. März 2025 (AS 2024 322).
 [^151]: Aufgehoben durch Ziff. I der V vom 7. Juni 2024, mit Wirkung seit 1. März 2025 (AS 2024 322).
 [^152]: Eingefügt durch Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. März 2025 (AS 2024 322).
-[^153]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. März 2025 (AS 2024 322).
-[^154]: SR 810.306
-[^155]: [AS 1993 1983]
-[^156]: [AS 2001 3511; 2004 4037 Ziff. I 6; 2007 5651 Ziff. II 3; 2010 1215 Anhang 7 4043; 2012 2777 Anhang 5 Ziff. 4]
-[^157]: [AS 1993 2294]
-[^158]: SR 810.308
-[^159]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 322).
-[^160]: Aufgehoben durch Ziff. I der V vom 7. Juni 2024, mit Wirkung seit 1. Nov. 2024 (AS 2024 322).
-[^161]: www.akademien-schweiz.ch > Publikationen > Weitere Publikationen
-[^162]: Der Text der Leitlinie kann beim Bundesamt für Gesundheit, 3003 Bern kostenlos eingesehen oder abgerufen werden unter: www.bag.admin.ch > Medizin & Forschung > Forschung am Menschen sowie unter: www.clinicaltrials.gov > Work products > ICH Guidelines > Efficacy Guidelines.
-[^163]: Richtlinie 93/42/EWG des Rates vom 14. Juni 1993 über Medizinprodukte, ABl. L 169 vom 12.7.1993, S. 1; zuletzt geändert durch die Richtlinie 2007/47/EG, ABl. L 247 vom 21.9.2007, S. 21.
-[^164]: Richtlinie 90/385/EWG des Rates vom 20. Juni 1990 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über aktive implantierbare medizinische Geräte, ABl. L 189 vom 20.7.1990, S. 17; zuletzt geändert durch die Richtlinie 2007/47/EG, ABl. L 247 vom 21.9.2007, S. 21.
-[^165]: Diese Norm kann beim Bundesamt für Gesundheit, 3003 Bern, sowie bei der Swissmedic, 3003 Bern, kostenlos eingesehen werden. Sie kann zudem gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^166]: Der Text der Leitlinie kann beim Bundesamt für Gesundheit, 3003 Bern kostenlos eingesehen oder abgerufen werden unter: www.ec.europa.eu/growth/ > Sectors > Medical devices > Guidance.
-[^167]: Der Text der Klassifizierung kann beim Bundesamt für Gesundheit, 3003 Bern gegen Verrechnung bezogen, kostenlos eingesehen oder abgerufen werden unter: www.bag.admin.ch > Medizin & Forschung > Forschung am Menschen, sowie unter: www.who.int/ > Health topics > Classifications of disease.
-[^168]: SR 812.213
-[^169]: AS 2001 3487
-[^170]: SR 814.50
-[^171]: Dieses Formular kann beim Bundesamt für Gesundheit, Abteilung Strahlenschutz, 3003 Bern, bezogen oder unter der Internetadresse: www.bag.admin.ch > Gesetze & Bewilligungen > Gesuche & Bewilligungen > Strahlenschutz: Bewilligungen, Voraussetzungen und Aufsicht.
-[^172]: SR 812.213
-[^173]: AS 2001 3487
-[^174]: Richtlinie 93/42/EWG des Rates vom 14. Juni 1993 über Medizinprodukte, ABl. L 169 vom 12.7.1993, S. 1; zuletzt geändert durch die Richtlinie 2007/47/EG, ABl. L 247 vom 21.9.2007, S. 21.
-[^175]: Richtlinie 90/385/EWG des Rates vom 20. Juni 1990 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über aktive implantierbare medizinische Geräte, ABl. L 189 vom 20.7.1990, S. 17; zuletzt geändert durch die Richtlinie 2007/47/EG, ABl. L 247 vom 21.9.2007, S. 21.
-[^176]: SR 814.50
-[^177]: Dieses Formular kann beim Bundesamt für Gesundheit, Abteilung Strahlenschutz, 3003 Bern, bezogen oder unter der Internetadresse www.bag.admin.ch > Gesetze & Bewilligungen > Gesuche & Bewilligungen > Strahlenschutz: Bewilligungen, Voraussetzungen und Aufsicht abgerufen werden.
-[^178]: www.who.int > Data > Data collections > International Clinical Trials Registry Platform (ICTRP) > ICTRP Registry Network > WHO data set
-[^179]: Die Änd. können unter AS 2013 3407 konsultiert werden.
+[^153]: Berichtigung vom 20. Mai 2025 (AS 2025 325).
+[^154]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. März 2025 (AS 2024 322).
+[^155]: SR 810.306
+[^156]: [AS 1993 1983]
+[^157]: [AS 2001 3511; 2004 4037 Ziff. I 6; 2007 5651 Ziff. II 3; 2010 1215 Anhang 7 4043; 2012 2777 Anhang 5 Ziff. 4]
+[^158]: [AS 1993 2294]
+[^159]: SR 810.308
+[^160]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 322).
+[^161]: Aufgehoben durch Ziff. I der V vom 7. Juni 2024, mit Wirkung seit 1. Nov. 2024 (AS 2024 322).
+[^162]: www.akademien-schweiz.ch > Publikationen > Weitere Publikationen
+[^163]: Der Text der Leitlinie kann beim Bundesamt für Gesundheit, 3003 Bern kostenlos eingesehen oder abgerufen werden unter: www.bag.admin.ch > Medizin & Forschung > Forschung am Menschen sowie unter: www.clinicaltrials.gov > Work products > ICH Guidelines > Efficacy Guidelines.
+[^164]: Richtlinie 93/42/EWG des Rates vom 14. Juni 1993 über Medizinprodukte, ABl. L 169 vom 12.7.1993, S. 1; zuletzt geändert durch die Richtlinie 2007/47/EG, ABl. L 247 vom 21.9.2007, S. 21.
+[^165]: Richtlinie 90/385/EWG des Rates vom 20. Juni 1990 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über aktive implantierbare medizinische Geräte, ABl. L 189 vom 20.7.1990, S. 17; zuletzt geändert durch die Richtlinie 2007/47/EG, ABl. L 247 vom 21.9.2007, S. 21.
+[^166]: Diese Norm kann beim Bundesamt für Gesundheit, 3003 Bern, sowie bei der Swissmedic, 3003 Bern, kostenlos eingesehen werden. Sie kann zudem gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch .
+[^167]: Der Text der Leitlinie kann beim Bundesamt für Gesundheit, 3003 Bern kostenlos eingesehen oder abgerufen werden unter: www.ec.europa.eu/growth/ > Sectors > Medical devices > Guidance.
+[^168]: Der Text der Klassifizierung kann beim Bundesamt für Gesundheit, 3003 Bern gegen Verrechnung bezogen, kostenlos eingesehen oder abgerufen werden unter: www.bag.admin.ch > Medizin & Forschung > Forschung am Menschen, sowie unter: www.who.int/ > Health topics > Classifications of disease.
+[^169]: SR 812.213
+[^170]: AS 2001 3487
+[^171]: SR 814.50
+[^172]: Dieses Formular kann beim Bundesamt für Gesundheit, Abteilung Strahlenschutz, 3003 Bern, bezogen oder unter der Internetadresse: www.bag.admin.ch > Gesetze & Bewilligungen > Gesuche & Bewilligungen > Strahlenschutz: Bewilligungen, Voraussetzungen und Aufsicht.
+[^173]: SR 812.213
+[^174]: AS 2001 3487
+[^175]: Richtlinie 93/42/EWG des Rates vom 14. Juni 1993 über Medizinprodukte, ABl. L 169 vom 12.7.1993, S. 1; zuletzt geändert durch die Richtlinie 2007/47/EG, ABl. L 247 vom 21.9.2007, S. 21.
+[^176]: Richtlinie 90/385/EWG des Rates vom 20. Juni 1990 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über aktive implantierbare medizinische Geräte, ABl. L 189 vom 20.7.1990, S. 17; zuletzt geändert durch die Richtlinie 2007/47/EG, ABl. L 247 vom 21.9.2007, S. 21.
+[^177]: SR 814.50
+[^178]: Dieses Formular kann beim Bundesamt für Gesundheit, Abteilung Strahlenschutz, 3003 Bern, bezogen oder unter der Internetadresse www.bag.admin.ch > Gesetze & Bewilligungen > Gesuche & Bewilligungen > Strahlenschutz: Bewilligungen, Voraussetzungen und Aufsicht abgerufen werden.
+[^179]: www.who.int > Data > Data collections > International Clinical Trials Registry Platform (ICTRP) > ICTRP Registry Network > WHO data set
+[^180]: Die Änd. können unter AS 2013 3407 konsultiert werden.
