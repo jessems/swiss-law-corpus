@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "880b"
 title: "Geschäftsreglement des Sozialversicherungszentrums"
 lang: "de"
-version: "2020-06-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/880b/versions/3900/show_as_json"
+version: "2025-05-20"
+source: "https://srl.lu.ch/api/de/texts_of_law/880b/versions/4489/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11932"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Geschäftsreglement<br>des Sozialversicherungszentrums
 
-vom 21.11.2018 (Stand 01.06.2020)
+vom 21.11.2018 (Stand 20.05.2025)
 
 Der Verwaltungsrat des Sozialversicherungszentrums des Kantons Luzern,
 
@@ -36,7 +36,7 @@ beschliesst:
 - a. die Ausgleichskasse Luzern (nachfolgend Ausgleichskasse),
 - b. die IV-Stelle Luzern (nachfolgend IV-Stelle),
 - c. das Geschäftsfeld Wirtschaft und Arbeit,
-- d. das Geschäftsfeld Personal und Dienste.
+- d. \* das Geschäftsfeld Services.
 
 <sup>2</sup> Im Übrigen gilt das vom Verwaltungsrat genehmigte Organigramm des Sozialversicherungszentrums. \*
 
@@ -46,7 +46,7 @@ beschliesst:
 
 ###### § 4 Zeichnungsbefugnis
 
-<sup>1</sup> Die Leiterinnen und Leiter der Ausgleichskasse, der IV-Stelle und der Geschäftsfelder Wirtschaft und Arbeit sowie Personal und Dienste regeln die Zeichnungsbefugnis in ihrem Geschäftsfeld. Über die Unterschriftsberechtigung ist auf Anfrage hin Auskunft zu geben.
+<sup>1</sup> Die Leiterinnen und Leiter der Ausgleichskasse, der IV-Stelle und der Geschäftsfelder Wirtschaft und Arbeit sowie Services regeln die Zeichnungsbefugnis in ihrem Geschäftsfeld. Über die Unterschriftsberechtigung ist auf Anfrage hin Auskunft zu geben. \*
 
 <sup>2</sup> Im Übrigen gelten die §§ 11 Absatz 1 und 19 Absatz 1. \*
 
@@ -92,7 +92,7 @@ beschliesst:
 
 <sup>5</sup> Der Präsident oder die Präsidentin leitet die Sitzung des Verwaltungsrates. Ist er oder sie verhindert, übernimmt der Vizepräsident oder die Vizepräsidentin die Sitzungsleitung.
 
-<sup>6</sup> Der oder die Vorsitzende der Geschäftsleitung nimmt an den Sitzungen des Verwaltungsrates mit beratender Stimme teil. Die Leiterinnen und Leiter der Ausgleichskasse, der IV-Stelle, des Geschäftsfeldes Wirtschaft und Arbeit und des Geschäftsfeldes Personal und Dienste nehmen an den Sitzungen des Verwaltungsrates zu ihren jeweiligen Geschäften mit beratender Stimme teil. Der Präsident oder die Präsidentin des Verwaltungsrates entscheidet über die Teilnahme weiterer Personen.
+<sup>6</sup> Der oder die Vorsitzende der Geschäftsleitung nimmt an den Sitzungen des Verwaltungsrates mit beratender Stimme teil. Die Leiterinnen und Leiter der Ausgleichskasse, der IV-Stelle, des Geschäftsfeldes Wirtschaft und Arbeit und des Geschäftsfeldes Services nehmen an den Sitzungen des Verwaltungsrates zu ihren jeweiligen Geschäften mit beratender Stimme teil. Der Präsident oder die Präsidentin des Verwaltungsrates entscheidet über die Teilnahme weiterer Personen. \*
 
 <sup>7</sup> Der Präsident oder die Präsidentin des Verwaltungsrates beziehungsweise der Vizepräsident oder die Vizepräsidentin und der oder die Vorsitzende der Geschäftsleitung bereiten die Sitzungen des Verwaltungsrates vor, verfassen die Traktandenliste und stellen Anträge zu den Sachgeschäften.
 
@@ -135,7 +135,7 @@ beschliesst:
 - a. der Leiter oder die Leiterin der Ausgleichskasse,
 - b. der Leiter oder die Leiterin der IV-Stelle,
 - c. der Leiter oder die Leiterin des Geschäftsfeldes Wirtschaft und Arbeit,
-- d. der Leiter oder die Leiterin des Geschäftsfeldes Personal und Dienste.
+- d. \* der Leiter oder die Leiterin des Geschäftsfeldes Services.
 
 <sup>2</sup> Der Verwaltungsrat wählt ein Mitglied nach Absatz 1 zum oder zur Vorsitzenden der Geschäftsleitung. Er wählt die Stellvertretung des oder der Vorsitzenden der Geschäftsleitung.
 
@@ -145,7 +145,7 @@ beschliesst:
 
 <sup>1</sup> Die Geschäftsleitung führt das Sozialversicherungszentrum.
 
-<sup>2</sup> Sie erfüllt diejenigen Aufgaben, die nach der Gesetzgebung des Bundes und des Kantons und nach einem Reglement des Verwaltungsrates nicht der Ausgleichskasse, der IV-Stelle, dem Geschäftsfeld Wirtschaft und Arbeit oder dem Geschäftsfeld Personal und Dienste zur selbständigen Erledigung zugewiesen sind.
+<sup>2</sup> Sie erfüllt diejenigen Aufgaben, die nach der Gesetzgebung des Bundes und des Kantons und nach einem Reglement des Verwaltungsrates nicht der Ausgleichskasse, der IV-Stelle, dem Geschäftsfeld Wirtschaft und Arbeit oder dem Geschäftsfeld Services zur selbständigen Erledigung zugewiesen sind. \*
 
 ###### § 15 Grundsätze der Zusammenarbeit
 
@@ -158,7 +158,7 @@ beschliesst:
 
 ###### § 16 Sitzungen, Einberufung, Teilnahmepflicht und Traktandierung
 
-<sup>1</sup> Der oder die Vorsitzende der Geschäftsleitung legt die ordentlichen Sitzungsdaten nach Rücksprache mit der Ausgleichskasse, der IV-Stelle und den Geschäftsfeldern Wirtschaft und Arbeit sowie Personal und Dienste in einem Sitzungsplan fest. Die Mitglieder der Geschäftsleitung sind zur Teilnahme an den Sitzungen verpflichtet. Im Verhinderungsfall nimmt der Stellvertreter oder die Stellvertreterin an den Sitzungen teil. Der oder die Vorsitzende der Geschäftsleitung entscheidet, ob weitere Personen an den Sitzungen teilnehmen.
+<sup>1</sup> Der oder die Vorsitzende der Geschäftsleitung legt die ordentlichen Sitzungsdaten nach Rücksprache mit der Ausgleichskasse, der IV-Stelle und den Geschäftsfeldern Wirtschaft und Arbeit sowie Services in einem Sitzungsplan fest. Die Mitglieder der Geschäftsleitung sind zur Teilnahme an den Sitzungen verpflichtet. Im Verhinderungsfall nimmt der Stellvertreter oder die Stellvertreterin an den Sitzungen teil. Der oder die Vorsitzende der Geschäftsleitung entscheidet, ob weitere Personen an den Sitzungen teilnehmen. \*
 
 <sup>2</sup> Die Einberufung zur Sitzung erfolgt durch den Vorsitzenden oder die Vorsitzende der Geschäftsleitung, im Verhinderungsfall durch den Stellvertreter oder die Stellvertreterin. Jedes Mitglied der Geschäftsleitung kann unter Angabe der Gründe die Einberufung einer Sitzung verlangen.
 
@@ -186,7 +186,7 @@ beschliesst:
 
 <sup>1</sup> Für die Akteneinsicht und das Sitzungsgeheimnis der Mitglieder der Geschäftsleitung gelten die §§ 9 und 10 sinngemäss.
 
-###### § 19 Zeichnungsebfugnis
+###### § 19 Zeichnungsbefugnis \*
 
 <sup>1</sup> Für die Geschäftsleitung zeichnet der oder die Vorsitzende zusammen mit einem Mitglied. Vorbehalten bleibt § 17 Absatz 4.
 
@@ -203,9 +203,16 @@ G 2018-095
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 21.11.2018 | 01.01.2019 | Erstfassung | G 2018-095 |
+| § 2 Abs. 1, d. | 20.05.2025 | 20.05.2025 | geändert | G 2025-050 |
 | § 2 Abs. 2 | 04.05.2020 | 01.06.2020 | geändert | G 2022-015 |
+| § 4 Abs. 1 | 20.05.2025 | 20.05.2025 | geändert | G 2025-050 |
 | § 4 Abs. 2 | 04.05.2020 | 01.06.2020 | geändert | G 2022-015 |
 | § 7 Abs. 1 | 04.05.2020 | 01.06.2020 | geändert | G 2022-015 |
+| § 7 Abs. 6 | 20.05.2025 | 20.05.2025 | geändert | G 2025-050 |
+| § 13 Abs. 1, d. | 20.05.2025 | 20.05.2025 | geändert | G 2025-050 |
+| § 14 Abs. 2 | 20.05.2025 | 20.05.2025 | geändert | G 2025-050 |
+| § 16 Abs. 1 | 20.05.2025 | 20.05.2025 | geändert | G 2025-050 |
+| § 19 | 20.05.2025 | 20.05.2025 | Titel geändert | G 2025-050 |
 
 # Änderungstabelle - nach Beschlussdatum
 
@@ -215,6 +222,13 @@ G 2018-095
 | 04.05.2020 | 01.06.2020 | § 2 Abs. 2 | geändert | G 2022-015 |
 | 04.05.2020 | 01.06.2020 | § 4 Abs. 2 | geändert | G 2022-015 |
 | 04.05.2020 | 01.06.2020 | § 7 Abs. 1 | geändert | G 2022-015 |
+| 20.05.2025 | 20.05.2025 | § 2 Abs. 1, d. | geändert | G 2025-050 |
+| 20.05.2025 | 20.05.2025 | § 4 Abs. 1 | geändert | G 2025-050 |
+| 20.05.2025 | 20.05.2025 | § 7 Abs. 6 | geändert | G 2025-050 |
+| 20.05.2025 | 20.05.2025 | § 13 Abs. 1, d. | geändert | G 2025-050 |
+| 20.05.2025 | 20.05.2025 | § 14 Abs. 2 | geändert | G 2025-050 |
+| 20.05.2025 | 20.05.2025 | § 16 Abs. 1 | geändert | G 2025-050 |
+| 20.05.2025 | 20.05.2025 | § 19 | Titel geändert | G 2025-050 |
 
 [^1]: SRL Nr. 880
 [^2]: SR 831.10
