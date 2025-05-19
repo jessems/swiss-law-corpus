@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/643"
 title: "Ordinanza del 20 settembre 2013 sulle sperimentazioni cliniche ad eccezione delle sperimentazioni cliniche con dispositivi medici (Ordinanza sulle sperimentazioni cliniche, OSRUm)"
 short: "OSRUm"
 lang: "it"
-version: "2025-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/643/20250301/it/xml/fedlex-data-admin-ch-eli-cc-2013-643-20250301-it-xml-14.xml"
+version: "2025-05-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/643/20250520/it/xml/fedlex-data-admin-ch-eli-cc-2013-643-20250520-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulle sperimentazioni cliniche ad eccezione delle sperimentazioni c
 
 (Ordinanza sulle sperimentazioni cliniche, OSRUm)
 
-del 20 settembre 2013 (Stato 1° marzo 2025)
+del 20 settembre 2013 (Stato 20 maggio 2025)
 
 Il Consiglio federale svizzero,
 
@@ -717,7 +717,7 @@ Se durante una sperimentazione clinica della categoria B si manifestano eventi i
 
 <sup>1</sup> Se durante una sperimentazione clinica si manifestano eventi indesiderati gravi in persone partecipanti, lo sperimentatore deve documentarli nella forma standardizzata e notificarli al promotore entro 24 ore da quando ne è venuto a conoscenza. Fanno eccezione gli eventi che non sono sottoposti all’obbligo di notifica secondo il protocollo della sperimentazione.
 
-<sup>2</sup> e <sup>3</sup> ... [^93]
+<sup>2 e <sup>3</sup></sup> ... [^93]
 
 <sup>4</sup> La definizione degli eventi indesiderati gravi è retta dalle norme della Buona prassi clinica di cui all’allegato 1 numero 2.
 
@@ -1041,7 +1041,7 @@ Il promotore deve registrare e pubblicare una sperimentazione clinica autorizzat
 
 <sup>1</sup> Il promotore deve garantire che una sintesi dei risultati della sperimentazione sia iscritta e pubblicata in un registro di cui all’articolo 64 capoverso 1 lettera a o b entro un anno dalla conclusione o dall’arresto prematuro della sperimentazione clinica. Un’interruzione che supera i due anni è considerata un arresto prematuro.
 
-<sup>2</sup> Al fine della pubblicazione nel portale di cui all’articolo 67, egli è inoltre tenuto a garantire che nel sistema d’informazione dei Cantoni sia iscritta una sintesi divulgativa dei risultati della sperimentazione secondo l’allegato 5 numero 2.15; si applica il termine di cui al capoverso 1. L’iscrizione deve avvenire almeno nelle lingue nazionali della Svizzera in cui le persone sono state reclutate.
+<sup>2</sup> Al fine della pubblicazione nel portale di cui all’articolo 67, egli è inoltre tenuto a garantire che nel sistema d’informazione dei Cantoni sia iscritta una sintesi divulgativa dei risultati della sperimentazione secondo l’allegato 5 numero 2.15; si applica il termine di cui al capoverso 1. L’iscrizione deve avvenire almeno nelle lingue nazionali della Svizzera in cui sono state reclutate le persone che hanno partecipato alla sperimentazione clinica.[^154]
 
 <sup>3</sup> Per le sperimentazioni cliniche della fase I in cui il medicamento in esame è somministrato esclusivamente a persone adulte, la pubblicazione dei risultati della sperimentazione di cui ai capoversi 1 e 2 deve avvenire al più tardi entro il termine indicato all’allegato 5 numero 3.2.
 
@@ -1051,11 +1051,11 @@ Il promotore deve registrare e pubblicare una sperimentazione clinica autorizzat
 
 Il promotore è responsabile dell’esattezza e della completezza dei dati registrati.
 
-###### Art. 67[^154] Portale
+###### Art. 67[^155] Portale
 
 <sup>1</sup> L’UFSP gestisce un portale che garantisce l’accesso pubblico a informazioni relative a sperimentazioni cliniche condotte in Svizzera mediante l’accesso informatizzato a un registro o a più registri.
 
-<sup>2</sup> Il portale permette segnatamente di collegare i dati da iscrivere di cui agli articoli 64 e 65*a*, nonché agli articoli 41 e 42 OSRUm-Dmed[^155], e di pubblicare questi dati nonché altri dati presenti nel sistema d’informazione dei Cantoni di cui all’allegato 5.
+<sup>2</sup> Il portale permette segnatamente di collegare i dati da iscrivere di cui agli articoli 64 e 65*a*, nonché agli articoli 41 e 42 OSRUm-Dmed[^156], e di pubblicare questi dati nonché altri dati presenti nel sistema d’informazione dei Cantoni di cui all’allegato 5.
 
 # Capitolo 6: Disposizioni finali
 
@@ -1067,9 +1067,9 @@ Il Dipartimento federale dell’interno può aggiornare gli allegati 1–5 confo
 
 Sono abrogate:
 
-- 1. l’ordinanza del 14 giugno 1993[^156] concernente l’autorizzazione a togliere il segreto professionale in materia di ricerca medica;
-- 2. l’ordinanza del 17 ottobre 2001[^157] sulle sperimentazioni cliniche con agenti terapeutici;
-- 3. l’ordinanza del 30 giugno 1993[^158] sugli studi HIV.
+- 1. l’ordinanza del 14 giugno 1993[^157] concernente l’autorizzazione a togliere il segreto professionale in materia di ricerca medica;
+- 2. l’ordinanza del 17 ottobre 2001[^158] sulle sperimentazioni cliniche con agenti terapeutici;
+- 3. l’ordinanza del 30 giugno 1993[^159] sugli studi HIV.
 
 ###### Art. 70 Modifica di altri atti normativi
 
@@ -1083,11 +1083,11 @@ La modifica di altri atti normativi è disciplinata nell’allegato 6.
 
 <sup>3</sup> Su richiesta, l’autorità che ha autorizzato la sperimentazione clinica prima del 1° gennaio 2014 può classificare la sperimentazione in un’altra categoria. In tal caso, gli obblighi di responsabilità, garanzia, notifica, rapporto e documentazione sono retti dal nuovo diritto.
 
-<sup>4</sup> La commissione d’etica competente prende la decisione di cui al capoverso 3 secondo la procedura semplificata prevista all’articolo 6 dell’ordinanza del 20 settembre 2013[^159] sull’organizzazione relativa alla LRUm.
+<sup>4</sup> La commissione d’etica competente prende la decisione di cui al capoverso 3 secondo la procedura semplificata prevista all’articolo 6 dell’ordinanza del 20 settembre 2013[^160] sull’organizzazione relativa alla LRUm.
 
 <sup>5</sup> La verifica delle modifiche essenziali è retta dal nuovo diritto.
 
-###### Art. 72[^160] Disposizioni transitorie relative alla modifica del 7 giugno 2024
+###### Art. 72[^161] Disposizioni transitorie relative alla modifica del 7 giugno 2024
 
 <sup>1</sup> Per le sperimentazioni cliniche in corso autorizzate prima dell’entrata in vigore della modifica del 7 giugno 2024 i termini di cui agli articoli 23*a* capoverso 1, 38 capoverso 2 terza frase e 65*a* capoverso 1 seconda frase iniziano a decorrere dall’entrata in vigore della presente modifica; per le sperimentazioni cliniche che prima dell’entrata in vigore della presente modifica dispongono di una sola delle due autorizzazioni necessarie, il termine di cui agli articoli 23 capoverso 1<sup>bis</sup> e 50 capoverso 1<sup>bis</sup> inizia a decorrere dall’entrata in vigore della presente modifica.
 
@@ -1097,7 +1097,7 @@ La modifica di altri atti normativi è disciplinata nell’allegato 6.
 
 <sup>4</sup> Se una sperimentazione clinica con medicamenti autorizzata dopo l’entrata in vigore della modifica del 7 giugno 2024 secondo il nuovo diritto rientra in un’altra categoria di cui all’articolo 19, il promotore può richiedere, entro un anno dall’entrata in vigore della modifica, un adeguamento della categoria in qualità di modifica essenziale. La richiesta deve essere presentata prima a Swissmedic e, dopo l’autorizzazione, alla commissione d’etica competente.
 
-###### Art. 73[^161]
+###### Art. 73[^162]
 
 ###### Art. 74 Entrata in vigore
 
@@ -1111,19 +1111,19 @@ Allegato 1
 
 ## 1. Regole in materia di integrità scientifica
 
-È applicabile il Codice di condotta sull’integrità scientifica delle Accademie svizzere delle scienze nella versione del maggio 2021[^162].
+È applicabile il Codice di condotta sull’integrità scientifica delle Accademie svizzere delle scienze nella versione del maggio 2021[^163].
 
 ## 2. Regole della Buona prassi clinica
 
 Quali regole della Buona prassi clinica sono applicabili:
 
-- 1. per le sperimentazioni cliniche con medicamenti ed espianti standardizzati, la direttiva sulla Buona prassi clinica della Conferenza internazionale di armonizzazione nella versione del 9 novembre 2016<sup>[^163]</sup> (Linea guida ICH);
-- 2. per le sperimentazioni cliniche con prodotti ai sensi dell’articolo 2*a* capoverso 2 LATer, gli allegati VIII e X della direttiva 93/42/CEE[^164] nonché gli allegati 6 e 7 della direttiva 90/385/CEE[^165] e la concretizzazione mediante la norma EN ISO 14155: 2011[^166]. La definizione di *«Serious Adverse Event»* di cui all’articolo 42 è retta dalle *Guidelines on Medical Devices* (MEDDEV 2.7/3) del maggio 2015<sup>[^167]</sup>;
+- 1. per le sperimentazioni cliniche con medicamenti ed espianti standardizzati, la direttiva sulla Buona prassi clinica della Conferenza internazionale di armonizzazione nella versione del 9 novembre 2016<sup>[^164]</sup> (Linea guida ICH);
+- 2. per le sperimentazioni cliniche con prodotti ai sensi dell’articolo 2*a* capoverso 2 LATer, gli allegati VIII e X della direttiva 93/42/CEE[^165] nonché gli allegati 6 e 7 della direttiva 90/385/CEE[^166] e la concretizzazione mediante la norma EN ISO 14155: 2011[^167]. La definizione di *«Serious Adverse Event»* di cui all’articolo 42 è retta dalle *Guidelines on Medical Devices* (MEDDEV 2.7/3) del maggio 2015<sup>[^168]</sup>;
 - 3. per le sperimentazioni cliniche di cui ai capitoli 3 e 4, per analogia la Linea guida ICH.
 
 ## 3. Classificazione internazionale delle malattie
 
-È applicabile l’*International Classification of Diseases* dell’OMS nella versione del 2010 (ICD-10)[^168]; è determinante il gruppo di malattie definito da un codice a tre caratteri.
+È applicabile l’*International Classification of Diseases* dell’OMS nella versione del 2010 (ICD-10)[^169]; è determinante il gruppo di malattie definito da un codice a tre caratteri.
 
 Allegato 2
 
@@ -1171,7 +1171,7 @@ Allegato 3
 - 1.5 altri documenti consegnati alla persona partecipante alla sperimentazione;
 - 1.6 indicazioni relative al genere e all’entità dell’indennizzo previsto per le persone partecipanti alla sperimentazione;
 - 1.7 in caso di sperimentazioni cliniche con medicamenti: l’informazione professionale;
-- 1.8 in caso di sperimentazioni cliniche con prodotti ai sensi dell’articolo 2*a* capoverso 2 LATer notificati secondo l’articolo 6 capoverso 3 ODmed[^169] nella versione del 1° gennaio 2002[^170] in applicazione dell’articolo 108 capoverso 1 lettera b ODmed: le indicazioni concernenti la conformità, la relativa destinazione d’uso e le istruzioni per l’uso fornite all’atto della notifica;
+- 1.8 in caso di sperimentazioni cliniche con prodotti ai sensi dell’articolo 2*a* capoverso 2 LATer notificati secondo l’articolo 6 capoverso 3 ODmed[^170] nella versione del 1° gennaio 2002[^171] in applicazione dell’articolo 108 capoverso 1 lettera b ODmed: le indicazioni concernenti la conformità, la relativa destinazione d’uso e le istruzioni per l’uso fornite all’atto della notifica;
 - 1.9 in caso di sperimentazioni cliniche in cui sono utilizzati preparati non originali: prova del rispetto della Buona prassi di fabbricazione e della corretta caratterizzazione dei medicamenti o prodotti ai sensi dell’articolo 2*a* capoverso 2 LATer;
 - 1.10 curriculum vitae dello sperimentatore, compreso l’attestato delle sue conoscenze ed esperienze, nonché un elenco delle altre persone coinvolte nella sperimentazione clinica con l’indicazione delle loro funzioni, conoscenze ed esperienze in materia;
 - 1.11 indicazioni sull’idoneità e sulla disponibilità delle infrastrutture nel luogo di svolgimento della sperimentazione;
@@ -1235,12 +1235,12 @@ Allegato 3
 ## 5. Ulteriori documenti per le sperimentazioni cliniche della categoria A con medicamenti che possono emettere radiazioni ionizzanti e per gli esami di accompagnamento con radiazioni ionizzanti
 
 - 5.1 Indicazioni relative ad aspetti essenziali della radioprotezione, in particolare un calcolo o una stima della dose efficace di radiazioni, delle dosi relative agli organi e delle dosi tumorali;
-- 5.2 le licenze richieste conformemente all’articolo 28 della legge del 22 marzo 1991[^171] sulla radioprotezione.
+- 5.2 le licenze richieste conformemente all’articolo 28 della legge del 22 marzo 1991[^172] sulla radioprotezione.
 
 ## 6. Ulteriori documenti per le sperimentazioni cliniche che comprendono esami di accompagnamento con radiazioni ionizzanti e richiedono un parere dell’UFSP conformemente all’articolo 36a capoverso 4
 
 - 6.1
-  Indicazioni secondo il modulo di domanda dell’UFSP per la realizzazione di sperimentazioni cliniche con radiofarmaci o con sostanze marcate radioattivamente[^172]. Tra queste figurano:
+  Indicazioni secondo il modulo di domanda dell’UFSP per la realizzazione di sperimentazioni cliniche con radiofarmaci o con sostanze marcate radioattivamente[^173]. Tra queste figurano:
   - a. le indicazioni sulle caratteristiche, segnatamente in materia di farmacocinetica, qualità, stabilità, purezza radiochimica e purezza del radionuclide,
   - b. le indicazioni sulla dose efficace e sulle dosi relative agli organi,
   - c. per i radiofarmaci omologati: l’informazione professionale,
@@ -1272,11 +1272,11 @@ Allegato 4
 - 3.2 protocollo della sperimentazione;
 - 3.3 scheda di raccolta dei dati (*Case Report Form, CRF*);
 - 3.4
-  in caso di sperimentazioni cliniche con un prodotto ai sensi dell’articolo 2*a* capoverso 2 LATer che non è stato notificato secondo l’articolo 6 capoverso 3 ODmed[^173] nella versione del 1° gennaio 2002[^174] in applicazione dell’articolo 108 capoverso 1 lettera b ODmed, la relativa documentazione comprendente:
+  in caso di sperimentazioni cliniche con un prodotto ai sensi dell’articolo 2*a* capoverso 2 LATer che non è stato notificato secondo l’articolo 6 capoverso 3 ODmed[^174] nella versione del 1° gennaio 2002[^175] in applicazione dell’articolo 108 capoverso 1 lettera b ODmed, la relativa documentazione comprendente:
   - a. il dossier per lo sperimentatore con un elenco delle informazioni cliniche e non cliniche attuali relative al prodotto oggetto della sperimentazione e ai suoi componenti,
   - b. l’elenco delle norme applicabili ai prodotti ai sensi dell’articolo 2*a* capoverso 2 LATer e la descrizione di tutte le divergenze,
   - c. la documentazione e la motivazione di eventuali divergenze rispetto alla norma ISO 14155,
-  - d. l’assicurazione o la liberazione del fabbricante conformemente all’allegato VIII della direttiva 93/42/CEE[^175] o all’allegato 6 della direttiva 90/385/CEE[^176],
+  - d. l’assicurazione o la liberazione del fabbricante conformemente all’allegato VIII della direttiva 93/42/CEE[^176] o all’allegato 6 della direttiva 90/385/CEE[^177],
   - e. conferma della disponibilità dei documenti conformemente all’allegato VIII della direttiva 93/42/CEE o all’allegato 6 della direttiva 90/385/CEE,
   - f. se il promotore della sperimentazione clinica e il fabbricante del prodotto non coincidono: il contratto concluso tra il promotore e il fabbricante in materia di gestione dei rischi;
 - 3.5
@@ -1296,9 +1296,9 @@ Allegato 4
 ## 5. Documenti supplementari per le sperimentazioni cliniche con medicamenti che possono emettere radiazioni ionizzanti
 
 - 5.1 Indicazioni relative ad aspetti essenziali della radioprotezione, in particolare un calcolo o una stima della dose efficace di radiazioni, delle dosi relative agli organi e delle dosi tumorali;
-- 5.2 le licenze richieste conformemente all’articolo 28 della legge del 22 marzo 1991[^177] sulla radioprotezione;
+- 5.2 le licenze richieste conformemente all’articolo 28 della legge del 22 marzo 1991[^178] sulla radioprotezione;
 - 5.3
-  per i medicamenti che possono emettere radiazioni ionizzanti: indicazioni secondo il modulo di domanda dell’UFSP per la realizzazione di sperimentazioni cliniche con radiofarmaci o con sostanze marcate radioattivamente[^178]. Tra queste figurano:
+  per i medicamenti che possono emettere radiazioni ionizzanti: indicazioni secondo il modulo di domanda dell’UFSP per la realizzazione di sperimentazioni cliniche con radiofarmaci o con sostanze marcate radioattivamente[^179]. Tra queste figurano:
   - a. le indicazioni sulle caratteristiche, segnatamente in materia di farmacocinetica, qualità, stabilità, purezza radiochimica e purezza del radionuclide,
   - b. le indicazioni sulla dose efficace e sulle dosi relative agli organi,
   - c. per i radiofarmaci omologati: l’informazione professionale,
@@ -1325,7 +1325,7 @@ Allegato 5
 
 ## 1. Dati da iscrivere in un registro
 
-Vanno iscritti in un registro conformemente all’articolo 64 capoverso 1 i dati corrispondenti alla serie minima di dati fissata dall’OMS nella versione 1.3.1[^179].
+Vanno iscritti in un registro conformemente all’articolo 64 capoverso 1 i dati corrispondenti alla serie minima di dati fissata dall’OMS nella versione 1.3.1[^180].
 
 ## 2. Dati da iscrivere nel sistema d’informazione dei Cantoni
 
@@ -1378,7 +1378,7 @@ Allegato 6
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-…[^180]
+…[^181]
 
 [^1]: Nuovo testo giusta l’all. 2 n. 2 dell’O del 1° lug. 2020 sulle sperimentazioni cliniche con dispositivi medici, in vigore dal 26 mag. 2021 (RU 2020 3033).
 [^2]: RS 810.30
@@ -1533,30 +1533,31 @@ Gli atti normativi qui appresso sono modificati come segue:
 [^151]: Introdotto dalla cifra I dell’O del 7 giu. 2024, in vigore dal 1° mar. 2025 (RU 2024 322).
 [^152]: Abrogato dalla cifra I dell’O del 7 giu. 2024, con effetto dal 1° mar. 2025 (RU 2024 322).
 [^153]: Introdotto dalla cifra I dell’O del 7 giu. 2024, in vigore dal 1° mar. 2025 (RU 2024 322).
-[^154]: Nuovo testo giusta la cifra I dell’O del 7 giu. 2024, in vigore dal 1° mar. 2025 (RU 2024 322).
-[^155]: RS 810.306
-[^156]: [RU 1993 1983]
-[^157]: [RU 2001 3511; 2004 4037 cifra I n. 6; 2007 5651 cifra II n. 3; 2010 1215 all. 7, 4043; 2012 2777 all. 5 n. 4]
-[^158]: [RU 1993 2294]
-[^159]: RS 810.308
-[^160]: Nuovo testo giusta la cifra I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
-[^161]: Abrogato dalla cifra I dell’O del 7 giu. 2024, con effetto dal 1° nov. 2024 (RU 2024 322).
-[^162]: www.akademien-schweiz.ch > Publications > Autres publications
-[^163]: Il testo della direttiva può essere consultato gratuitamente presso l’Ufficio federale della sanità pubblica, 3003 Berna, o scaricato dai siti www.bag.admin.ch > Medicina & ricerca > Ricerca sull’essere umano e www.ich.org > Work Products > ICH Guidelines > Efficacy Guidelines.
-[^164]: Direttiva 93/42/CEE del Consiglio, del 14 giugno 1993, concernente i dispositivi medici, GU L 169 del 12.7.1993, pag. 1; modificata da ultimo dalla direttiva 2007/47/CE, GU L 247 del 21.9.2007, pag. 21.
-[^165]: Direttiva 90/385/CEE del Consiglio, del 20 giugno 1990, per il ravvicinamento delle legislazioni degli Stati membri relative ai dispositivi medici impiantabili attivi, GU L 189 del 20.7.1990, pag. 17; modificata da ultimo dalla direttiva 2007/47/CE, GU L 247 del 21.9.2007, pag. 21.
-[^166]: Questa norma può essere consultata gratuitamente presso l’Ufficio federale della sanità pubblica, 3003 Berna, e Swissmedic, 3003 Berna. Può essere inoltre ottenuta a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch
-[^167]: Il testo della linea guida può essere consultato gratuitamente presso l’Ufficio federale della sanità pubblica, 3003 Berna oppure scaricato dal sito: www.ec.europa.eu/growth/ > Sectors > Medical devices > Guidance www.ec.europa.eu/growth/ > Sectors > Medical devices > Guidance.
-[^168]: Il testo della Classificazione può essere ottenuto dietro fattura, o consultato gratuitamente, presso l’Ufficio federale della sanità pubblica, 3003 Berna, o scaricato dai siti www.bag.admin.ch > Medicina & ricerca > Ricerca sull’essere umano e www.who.int/ > health topics > Classifications.
-[^169]: RS 812.213
-[^170]: RU 2001 3487
-[^171]: RS 814.50
-[^172]: Il modulo può essere ottenuto presso l’Ufficio federale della sanità pubblica, divisione Radioprotezione, 3003 Berna, oppure scaricato dal sito www.ufsp.admin.ch > Leggi e autorizzazioni > Domande & autorizzazioni > Radioprotezione: Licenze, condizioni e supervisione.
-[^173]: RS 812.213
-[^174]: RU 2001 3487
-[^175]: Direttiva 93/42/CEE del Consiglio del 14 giugno 1993 concernente i dispositivi medici, GU L 169 del 12.7.1993, pag. 1; modificata dalla direttiva 2007/47/CE, GU L 247 del 21.9.2007, pag. 21.
-[^176]: Direttiva 90/385/CEE del Consiglio del 20 giugno 1990 per il ravvicinamento delle legislazioni degli Stati membri relative ai dispositivi medici impiantabili attivi, GU L 189 del 20.7.1990, pag. 17; modificata dalla direttiva 2007/47/CE, GU L 247 del 21.9.2007, pag. 21.
-[^177]: RS 814.50
-[^178]: Il modulo può essere ottenuto presso l’Ufficio federale della sanità pubblica, divisione Radioprotezione, 3003 Berna, oppure scaricato dal sito www.ufsp.admin.ch > Leggi e autorizzazioni > Domande & autorizzazioni > Radioprotezione: Licenze, condizioni e supervisione.
-[^179]: www.who.int > Data > Data collections > International Clinical Trials Registry Platform (ICTRP) > ICTRP Registry Network > WHO data set
-[^180]: Le mod. possono essere consultate alla RU 2013 3407.
+[^154]: Correzione del 20 mag. 2025 (RU 2025 325).
+[^155]: Nuovo testo giusta la cifra I dell’O del 7 giu. 2024, in vigore dal 1° mar. 2025 (RU 2024 322).
+[^156]: RS 810.306
+[^157]: [RU 1993 1983]
+[^158]: [RU 2001 3511; 2004 4037 cifra I n. 6; 2007 5651 cifra II n. 3; 2010 1215 all. 7, 4043; 2012 2777 all. 5 n. 4]
+[^159]: [RU 1993 2294]
+[^160]: RS 810.308
+[^161]: Nuovo testo giusta la cifra I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
+[^162]: Abrogato dalla cifra I dell’O del 7 giu. 2024, con effetto dal 1° nov. 2024 (RU 2024 322).
+[^163]: www.akademien-schweiz.ch > Publications > Autres publications
+[^164]: Il testo della direttiva può essere consultato gratuitamente presso l’Ufficio federale della sanità pubblica, 3003 Berna, o scaricato dai siti www.bag.admin.ch > Medicina & ricerca > Ricerca sull’essere umano e www.ich.org > Work Products > ICH Guidelines > Efficacy Guidelines.
+[^165]: Direttiva 93/42/CEE del Consiglio, del 14 giugno 1993, concernente i dispositivi medici, GU L 169 del 12.7.1993, pag. 1; modificata da ultimo dalla direttiva 2007/47/CE, GU L 247 del 21.9.2007, pag. 21.
+[^166]: Direttiva 90/385/CEE del Consiglio, del 20 giugno 1990, per il ravvicinamento delle legislazioni degli Stati membri relative ai dispositivi medici impiantabili attivi, GU L 189 del 20.7.1990, pag. 17; modificata da ultimo dalla direttiva 2007/47/CE, GU L 247 del 21.9.2007, pag. 21.
+[^167]: Questa norma può essere consultata gratuitamente presso l’Ufficio federale della sanità pubblica, 3003 Berna, e Swissmedic, 3003 Berna. Può essere inoltre ottenuta a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch
+[^168]: Il testo della linea guida può essere consultato gratuitamente presso l’Ufficio federale della sanità pubblica, 3003 Berna oppure scaricato dal sito: www.ec.europa.eu/growth / > Sectors > Medical devices > Guidance www.ec.europa.eu/growth/ > Sectors > Medical devices > Guidance.
+[^169]: Il testo della Classificazione può essere ottenuto dietro fattura, o consultato gratuitamente, presso l’Ufficio federale della sanità pubblica, 3003 Berna, o scaricato dai siti www.bag.admin.ch > Medicina & ricerca > Ricerca sull’essere umano e www.who.int/ > health topics > Classifications.
+[^170]: RS 812.213
+[^171]: RU 2001 3487
+[^172]: RS 814.50
+[^173]: Il modulo può essere ottenuto presso l’Ufficio federale della sanità pubblica, divisione Radioprotezione, 3003 Berna, oppure scaricato dal sito www.ufsp.admin.ch > Leggi e autorizzazioni > Domande & autorizzazioni > Radioprotezione: Licenze, condizioni e supervisione.
+[^174]: RS 812.213
+[^175]: RU 2001 3487
+[^176]: Direttiva 93/42/CEE del Consiglio del 14 giugno 1993 concernente i dispositivi medici, GU L 169 del 12.7.1993, pag. 1; modificata dalla direttiva 2007/47/CE, GU L 247 del 21.9.2007, pag. 21.
+[^177]: Direttiva 90/385/CEE del Consiglio del 20 giugno 1990 per il ravvicinamento delle legislazioni degli Stati membri relative ai dispositivi medici impiantabili attivi, GU L 189 del 20.7.1990, pag. 17; modificata dalla direttiva 2007/47/CE, GU L 247 del 21.9.2007, pag. 21.
+[^178]: RS 814.50
+[^179]: Il modulo può essere ottenuto presso l’Ufficio federale della sanità pubblica, divisione Radioprotezione, 3003 Berna, oppure scaricato dal sito www.ufsp.admin.ch > Leggi e autorizzazioni > Domande & autorizzazioni > Radioprotezione: Licenze, condizioni e supervisione.
+[^180]: www.who.int > Data > Data collections > International Clinical Trials Registry Platform (ICTRP) > ICTRP Registry Network > WHO data set
+[^181]: Le mod. possono essere consultate alla RU 2013 3407.
