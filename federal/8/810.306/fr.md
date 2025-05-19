@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/553"
 title: "Ordonnance du 1<sup>er</sup> juillet 2020 sur les essais cliniques de dispositifs médicaux (OClin-Dim)"
 short: "OClin-Dim"
 lang: "fr"
-version: "2025-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/553/20250301/fr/xml/fedlex-data-admin-ch-eli-cc-2020-553-20250301-fr-xml-6.xml"
+version: "2025-05-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/553/20250520/fr/xml/fedlex-data-admin-ch-eli-cc-2020-553-20250520-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance <br>sur les essais cliniques de dispositifs médicaux
 
 (OClin-Dim)
 
-du 1<sup>er</sup> juillet 2020 (État le 1<sup>er</sup> mars 2025)
+du 1<sup>er</sup> juillet 2020 (État le 20 mai 2025)
 
 Le Conseil fédéral suisse,
 
@@ -85,14 +85,14 @@ Les essais cliniques de dispositifs sont soumis aux dispositions suivantes de l�
 
 - a.[^18] art. 3, 4 et 4*a* pour ce qui concerne l’intégrité scientifique, la qualité scientifique et l’inclusion des groupes de personnes pertinents;
 - b.[^19] art. 7 à 9 pour ce qui concerne l’information, le consentement, la communication des résultats et la révocation;
-- c. art. 10, al. 1, let. c, et 2, et 11 à 14 pour ce qui concerne la responsabilité et la garantie;
+- c.[^20] art. 10, al. 1, let. c, qui s’applique par analogie, et art. 10, al. 2 et 11 à 14 pour ce qui concerne la responsabilité et la garantie;
 - d. art. 15 à 17 pour ce qui concerne la réalisation d’essais cliniques en situation d’urgence;
-- e.[^20] art. 18 et 18*a* pour ce qui concerne la conservation de données personnelles liées à la santé, la conservation de matériel biologique et l’utilisation de données génétiques dans le cadre de rapports d’assurance;
+- e.[^21] art. 18 et 18*a* pour ce qui concerne la conservation de données personnelles liées à la santé, la conservation de matériel biologique et l’utilisation de données génétiques dans le cadre de rapports d’assurance;
 - f. art. 46, al. 1, 2, 4 et 5, 47 et 48 pour ce qui concerne les inspections et les mesures administratives.
 
-<sup>2</sup> Les compétences de Swissmedic et les obligations de collaboration et d’information du promoteur et de l’investigateur lors d’inspections et de mesures administratives sont régies par les art. 77 et 78 ODim[^21] ou par les art. 70 et 71 ODiv[^22].[^23]
+<sup>2</sup> Les compétences de Swissmedic et les obligations de collaboration et d’information du promoteur et de l’investigateur lors d’inspections et de mesures administratives sont régies par les art. 77 et 78 ODim[^22] ou par les art. 70 et 71 ODiv[^23].[^24]
 
-<sup>3</sup> …[^24]
+<sup>3</sup> …[^25]
 
 ## Section 2 Obligations générales du promoteur et de l’investigateur et qualification professionnelle
 
@@ -102,10 +102,10 @@ Les essais cliniques de dispositifs sont soumis aux dispositions suivantes de l�
 
 Le promoteur et l’investigateur doivent satisfaire aux exigences suivantes:
 
-- a.[^25] pour les investigations cliniques, à l’art. 72 et à l’annexe XV, chapitres I et III, du règlement (UE) 2017/745 (RDM-UE)[^26];
-- b. pour les études des performances, à l’art. 68 et à l’annexe XIII, partie A, du RDIV-UE[^27].[^28]
+- a.[^26] pour les investigations cliniques, à l’art. 72 et à l’annexe XV, chapitres I et III, du règlement (UE) 2017/745 (RDM-UE)[^27];
+- b. pour les études des performances, à l’art. 68 et à l’annexe XIII, partie A, du RDIV-UE[^28].[^29]
 
-<sup>2</sup> Les exigences visées à l’al. 1 qui sont précisées par des normes techniques désignées ou par des spécifications communes au sens de l’art. 9, par. 1, RDM-UE ou de l’art. 9, par. 1, RDIV-UE sont présumées satisfaites lorsque l’essai clinique est réalisé conformément auxdites normes ou spécifications. L’art. 6, al. 5, ODim[^29] et l’art. 6, al. 4, ODiv[^30] sont applicables par analogie.[^31]
+<sup>2</sup> Les exigences visées à l’al. 1 qui sont précisées par des normes techniques désignées ou par des spécifications communes au sens de l’art. 9, par. 1, RDM-UE ou de l’art. 9, par. 1, RDIV-UE sont présumées satisfaites lorsque l’essai clinique est réalisé conformément auxdites normes ou spécifications. L’art. 6, al. 5, ODim[^30] et l’art. 6, al. 4, ODiv[^31] sont applicables par analogie.[^32]
 
 <sup>3</sup> Si le promoteur n’a pas de siège ni d’établissement en Suisse, il désigne comme domicile de notification une représentation dont le siège ou l’établissement se trouve en Suisse. Celle-ci doit garantir le respect des obligations du promoteur.
 
@@ -113,12 +113,12 @@ Le promoteur et l’investigateur doivent satisfaire aux exigences suivantes:
 
 <sup>1</sup>
 
-L’investigateur d’un essai clinique doit:[^32]
+L’investigateur d’un essai clinique doit:[^33]
 
 - a. être habilité à exercer sous sa propre responsabilité la profession de médecin ou une autre profession lui donnant les qualifications spécifiquement requises pour pratiquer l’essai clinique;
 - b. disposer de connaissances suffisantes concernant les exigences reconnues à l’échelon international pour la réalisation d’essais cliniques et posséder des connaissances et l’expérience professionnelles nécessaires pour pratiquer lesdits essais;
 - c. connaître les exigences légales relatives aux essais cliniques ou être en mesure d’en garantir la connaissance en recourant à un expert;
-- d.[^33] disposer de connaissances et de compétences appropriées dans les domaines de la sécurité des données et de la protection des données ou être en mesure de garantir ces dernières en recourant à un expert.
+- d.[^34] disposer de connaissances et de compétences appropriées dans les domaines de la sécurité des données et de la protection des données ou être en mesure de garantir ces dernières en recourant à un expert.
 
 <sup>2</sup> Les autres personnes qui accomplissent l’essai clinique doivent posséder le niveau d’études, la formation ou l’expérience nécessaires dans la discipline concernée, nécessaires à la réalisation d’essais cliniques.
 
@@ -126,13 +126,13 @@ L’investigateur d’un essai clinique doit:[^32]
 
 ## Section 1 Dispositions générales
 
-###### Art. 6 Classification des investigations cliniques[^34]
+###### Art. 6 Classification des investigations cliniques[^35]
 
 <sup>1</sup>
 
-Les investigations cliniques sont de catégorie A lorsque le dispositif soumis à l’investigation clinique remplit les conditions suivantes:[^35]
+Les investigations cliniques sont de catégorie A lorsque le dispositif soumis à l’investigation clinique remplit les conditions suivantes:[^36]
 
-- a. il porte un marquage de conformité au sens de l’art. 13 ODim[^36];
+- a. il porte un marquage de conformité au sens de l’art. 13 ODim[^37];
 - b. il est utilisé conformément au mode d’emploi;
 - c. sa mise à disposition sur le marché, sa mise en service ou son utilisation n’est pas interdite en Suisse.
 
@@ -141,7 +141,7 @@ Les investigations cliniques sont de catégorie A lorsque le dispositif soumis �
 Les investigations cliniques de catégorie A correspondent aux sous-catégories suivantes:
 
 - a. la sous-catégorie A1 comprend les cas où les personnes concernées ne sont soumises à aucune procédure supplémentaire invasive ou lourde par rapport à la procédure suivie dans des conditions normales d’utilisation du dispositif à analyser;
-- b. la sous-catégorie A2 comprend les cas où les personnes concernées sont soumises à une procédure supplémentaire invasive ou lourde par rapport à la procédure suivie dans des conditions normales d’utilisation du dispositif à analyser.[^37]
+- b. la sous-catégorie A2 comprend les cas où les personnes concernées sont soumises à une procédure supplémentaire invasive ou lourde par rapport à la procédure suivie dans des conditions normales d’utilisation du dispositif à analyser.[^38]
 
 <sup>3</sup>
 
@@ -149,9 +149,9 @@ Les investigations cliniques sont de catégorie C dans les cas suivants:
 
 - a. le dispositif à analyser porte un marquage de conformité au sens de l’art. 13 ODim mais n’est pas utilisé conformément au mode d’emploi (sous-catégorie C1);
 - b. le dispositif à analyser ne porte pas de marquage de conformité au sens de l’art. 13 ODim (sous-catégorie C2);
-- c. la mise à disposition sur le marché du dispositif à analyser, sa mise en service ou son utilisation est interdite en Suisse (sous-catégorie C3).[^38]
+- c. la mise à disposition sur le marché du dispositif à analyser, sa mise en service ou son utilisation est interdite en Suisse (sous-catégorie C3).[^39]
 
-###### Art. 6a[^39] Classification des études des performances
+###### Art. 6a[^40] Classification des études des performances
 
 <sup>1</sup>
 
@@ -159,7 +159,7 @@ Les études des performances sont de catégorie A dans les cas suivants:
 
 - a.
   il s’agit d’une étude interventionnelle des performances et les conditions suivantes sont remplies (sous-catégorie A1):
-  - 1. le dispositif à analyser porte un marquage de conformité au sens de l’art. 12 ODiv[^40],
+  - 1. le dispositif à analyser porte un marquage de conformité au sens de l’art. 12 ODiv[^41],
   - 2. le dispositif à analyser est utilisé conformément au mode d’emploi,
   - 3. la mise à disposition sur le marché, la mise en service ou l’utilisation du dispositif à analyser n’est pas interdite en Suisse,
   - 4. aucune procédure au sens de la let. b, ch. 2, n’est menée;
@@ -183,7 +183,7 @@ Les études des performances sont de catégorie C lorsqu’il s’agit d’étud
 
 Les essais cliniques de catégorie A ne sont pas soumis à l’autorisation de Swissmedic au sens de l’art. 54, al. 1, LPTh.
 
-###### Art. 8[^41] Traitement des données dans les systèmes électroniques et échange d’informations
+###### Art. 8[^42] Traitement des données dans les systèmes électroniques et échange d’informations
 
 <sup>1</sup>
 
@@ -203,7 +203,7 @@ Les autorités suivantes doivent utiliser les systèmes d’information ci-aprè
 
 Le système d’information sur les dispositifs médicaux visé à l’art. 62*c* LPTh et le système d’information des cantons visé à l’art. 56*a* LRH peuvent contenir les informations suivantes sur les poursuites et sanctions administratives ou pénales:
 
-- a. informations qui concernent le promoteur, l’investigateur ou un acteur économique au sens de l’art. 4, al. 1, let. j, ODim[^42] ou de l’art. 4, al. 1, let. i, ODiv[^43];
+- a. informations qui concernent le promoteur, l’investigateur ou un acteur économique au sens de l’art. 4, al. 1, let. j, ODim[^43] ou de l’art. 4, al. 1, let. i, ODiv[^44];
 - b. informations qui sont nécessaires à l’accomplissement des tâches que la présente ordonnance assigne à Swissmedic et à la commission d’éthique compétente.
 
 <sup>4</sup> Swissmedic transmet, sur demande, aux commissions d’éthique les données sensibles visées à l’al. 3.
@@ -212,23 +212,23 @@ Le système d’information sur les dispositifs médicaux visé à l’art. 62*c
 
 La commission d’éthique compétente et Swissmedic coordonnent leurs évaluations et s’échangent les informations relatives:
 
-- a.[^44] à la classification des essais cliniques conformément aux prescriptions des art. 6 ou 6*a*;
+- a.[^45] à la classification des essais cliniques conformément aux prescriptions des art. 6 ou 6*a*;
 - b. aux aspects qui concernent les domaines de vérification visés tant à l’art. 11 qu’à l’art. 17;
-- c.[^45] à la réalisation des procédures visées aux art. 12 et 19.
+- c.[^46] à la réalisation des procédures visées aux art. 12 et 19.
 
 ## Section 2 Procédure auprès de la commission d’éthique compétente
 
 ###### Art. 10 Demande
 
-<sup>1</sup> Le promoteur fournit les documents de la demande visés à l’annexe 1.[^46]
+<sup>1</sup> Le promoteur fournit les documents de la demande visés à l’annexe 1.[^47]
 
 <sup>2</sup> La commission d’éthique peut exiger des informations supplémentaires.
 
-<sup>3</sup> L’investigateur peut déposer la demande en lieu et place du promoteur. En pareil cas, il assume les obligations du promoteur découlant des art. 14 et 15 et les obligations en matière de déclaration et de rapport à la commission d’éthique compétente.[^47]
+<sup>3</sup> L’investigateur peut déposer la demande en lieu et place du promoteur. En pareil cas, il assume les obligations du promoteur découlant des art. 14 et 15 et les obligations en matière de déclaration et de rapport à la commission d’éthique compétente.[^48]
 
-###### Art. 11[^48] Domaines de vérification
+###### Art. 11[^49] Domaines de vérification
 
-Les domaines que la commission d’éthique doit vérifier sont régis par analogie par l’art. 25 OClin[^49].
+Les domaines que la commission d’éthique doit vérifier sont régis par analogie par l’art. 25 OClin[^50].
 
 ###### Art. 12 Procédure et délais
 
@@ -250,7 +250,7 @@ Les domaines que la commission d’éthique doit vérifier sont régis par analo
 
 <sup>5</sup> La commission directrice rend une décision dans les 40 jours à compter de la confirmation de la réception du dossier de la demande conforme aux exigences formelles.
 
-###### Art. 14[^50] Procédure applicable aux examens complémentaires au moyen de rayonnements ionisants
+###### Art. 14[^51] Procédure applicable aux examens complémentaires au moyen de rayonnements ionisants
 
 <sup>1</sup> Pour les examens complémentaires au moyen de rayonnements ionisants, le promoteur fournit les documents supplémentaires visés à l’annexe 1, ch. 4. La procédure d’autorisation est régie par les art. 10 à 13 et 15, sous réserve des al. 2 à 6.
 
@@ -262,7 +262,7 @@ Le promoteur fournit les documents supplémentaires requis à l’annexe 1, ch. 
 - b.
   lorsqu’un dispositif médical susceptible d’émettre des rayonnements ionisants:
   - 1. n’est pas utilisé conformément au mode d’emploi, ou
-  - 2. qu’il ne porte pas de marquage de conformité au sens de l’art. 13 ODim[^51], ou
+  - 2. qu’il ne porte pas de marquage de conformité au sens de l’art. 13 ODim[^52], ou
 - c. lorsqu’une autre source radioactive est utilisée.
 
 <sup>3</sup> La commission d’éthique transmet à l’OFSP les documents de la demande visés à l’annexe 1, ch. 5.
@@ -282,7 +282,7 @@ La commission d’éthique accorde l’autorisation:
 
 <sup>1</sup> Toute modification apportée à un essai clinique autorisé susceptible d’avoir une incidence substantielle sur la sécurité, la santé ou les droits des personnes participantes ou sur la robustesse ou la fiabilité des données cliniques à obtenir (modification essentielle) est soumise à l’autorisation de la commission d’éthique avant sa mise en œuvre. Cette obligation ne s’applique pas aux mesures qui doivent être prises immédiatement pour assurer la protection des personnes participant à l’essai clinique.
 
-<sup>2</sup> Le promoteur fournit les documents visés à l’art. 10, al. 1, qui sont concernés par la modification. Les modifications doivent être clairement indiquées. Le promoteur informe en même temps la commission d’éthique des raisons et de la nature de la modification.[^52]
+<sup>2</sup> Le promoteur fournit les documents visés à l’art. 10, al. 1, qui sont concernés par la modification. Les modifications doivent être clairement indiquées. Le promoteur informe en même temps la commission d’éthique des raisons et de la nature de la modification.[^53]
 
 <sup>3</sup> La commission d’éthique rend une décision sur les modifications essentielles dans les 30 jours. L’art. 12 est applicable par analogie.
 
@@ -315,21 +315,21 @@ Pour les essais cliniques, Swissmedic vérifie:
 
 Il effectue une vérification simplifiée lorsque le promoteur peut prouver dans sa demande:
 
-- a.[^53]
+- a.[^54]
   qu’il s’agit:
-  - 1. d’une investigation clinique de sous-catégorie C1 ou C2 avec un dispositif non invasif des classes I ou IIa au sens de l’art. 15 ODim[^54], ou
-  - 2. d’une étude interventionnelle des performances de sous-catégorie C1 ou C2 avec un dispositif des classes A ou B au sens de l’art. 14 ODiv[^55];
+  - 1. d’une investigation clinique de sous-catégorie C1 ou C2 avec un dispositif non invasif des classes I ou IIa au sens de l’art. 15 ODim[^55], ou
+  - 2. d’une étude interventionnelle des performances de sous-catégorie C1 ou C2 avec un dispositif des classes A ou B au sens de l’art. 14 ODiv[^56];
 - b. que l’utilisation du dispositif examiné ne comporte que des risques minimes pour les personnes participantes;
 - c. que l’investigateur a convenu par écrit avec le promoteur de l’informer immédiatement de tous les événements indésirables graves ou de tout autre événement au sens de l’art. 32;
 - d. que le promoteur dispose d’un système de gestion des risques et de surveillance de la sécurité.
 
 <sup>3</sup> Dans le cas d’une vérification simplifiée, Swissmedic se limite à vérifier si la demande est complète et si les preuves visées à l’al. 2 ont été apportées.
 
-###### Art. 18 Essais cliniques de dispositifs susceptibles d’émettre des rayonnements ionisants[^56]
+###### Art. 18 Essais cliniques de dispositifs susceptibles d’émettre des rayonnements ionisants[^57]
 
-<sup>1</sup> Pour les essais cliniques de catégorie C, les documents supplémentaires visés à l’annexe 1, ch. 4 et 5, doivent être fournis.[^57]
+<sup>1</sup> Pour les essais cliniques de catégorie C, les documents supplémentaires visés à l’annexe 1, ch. 4 et 5, doivent être fournis.[^58]
 
-<sup>2</sup> Swissmedic sollicite l’avis de l’OFSP avant d’octroyer l’autorisation. L’OFSP vérifie la conformité à la législation sur la radioprotection ainsi que l’estimation de la dose.[^58]
+<sup>2</sup> Swissmedic sollicite l’avis de l’OFSP avant d’octroyer l’autorisation. L’OFSP vérifie la conformité à la législation sur la radioprotection ainsi que l’estimation de la dose.[^59]
 
 <sup>3</sup>
 
@@ -362,13 +362,13 @@ Swissmedic octroie l’autorisation si:
 
 <sup>4</sup> Les autres modifications qui concernent des documents de la demande doivent être déclarées le plus rapidement possible à Swissmedic.
 
-<sup>4bis</sup> Pour les essais cliniques des sous-catégories C1 et C2 liés à la conformité qui sont aussi ou doivent aussi être réalisés dans des États de l’Union européenne (UE) ou de l’Espace économique européen (EEE), le promoteur informe Swissmedic des raisons et de la nature des modifications essentielles apportées à l’essai clinique dans les États de l’UE ou de l’EEE qui affectent le protocole d’investigation, le dispositif à analyser ou le mode d’emploi de ce dispositif.[^59]
+<sup>4bis</sup> Pour les essais cliniques des sous-catégories C1 et C2 liés à la conformité qui sont aussi ou doivent aussi être réalisés dans des États de l’Union européenne (UE) ou de l’Espace économique européen (EEE), le promoteur informe Swissmedic des raisons et de la nature des modifications essentielles apportées à l’essai clinique dans les États de l’UE ou de l’EEE qui affectent le protocole d’investigation, le dispositif à analyser ou le mode d’emploi de ce dispositif.[^60]
 
 <sup>5</sup> Le promoteur d’un essai clinique réglementaire des sous-catégories C1 et C2 informe au surplus les États contractants dans lesquels l’essai clinique est ou doit être réalisé des raisons et de la nature des modifications; il y joint les documents visés à l’annexe 1 qui sont concernés par les modifications.
 
 # Chapitre 3 …
 
-###### Art. 21 à 31[^60]
+###### Art. 21 à 31[^61]
 
 # Chapitre 4 Documentation, déclarations et rapports
 
@@ -391,10 +391,10 @@ Le promoteur documente de manière standardisée les événements indésirables 
 
 Les événements indésirables et les défectuosités sont définis:
 
-- a. à l’art. 2, ch. 57 à 59, RDM-UE[^61] pour les dispositifs au sens de l’ODim[^62];
-- b. à l’art. 2, ch. 60 à 62, RDIV-UE[^63] pour les dispositifs au sens de l’ODiv[^64].[^65]
+- a. à l’art. 2, ch. 57 à 59, RDM-UE[^62] pour les dispositifs au sens de l’ODim[^63];
+- b. à l’art. 2, ch. 60 à 62, RDIV-UE[^64] pour les dispositifs au sens de l’ODiv[^65].[^66]
 
-###### Art. 33[^66] Déclaration en cas d’événements indésirables graves
+###### Art. 33[^67] Déclaration en cas d’événements indésirables graves
 
 <sup>1</sup>
 
@@ -419,29 +419,29 @@ Les déclarations visées à l’al. 1 doivent en outre être transmises aux Ét
 
 <sup>6</sup> Pour les investigations cliniques de catégorie A et les études des performances de sous-catégorie A1, le promoteur assume la responsabilité de la déclaration immédiate d’événements indésirables graves à la commission d’éthique compétente si un lien de causalité a été constaté entre l’événement et la procédure d’investigation appliquée à l’essai clinique. L’al. 4 est applicable.
 
-<sup>7</sup> Pour les essais cliniques de catégorie A, le promoteur assume la responsabilité de la déclaration d’événements indésirables graves à Swissmedic en application de l’art. 66 ODim[^67] ou de l’art. 59 ODiv[^68].
+<sup>7</sup> Pour les essais cliniques de catégorie A, le promoteur assume la responsabilité de la déclaration d’événements indésirables graves à Swissmedic en application de l’art. 66 ODim[^68] ou de l’art. 59 ODiv[^69].
 
 ###### Art. 34 Déclaration des mesures de sécurité et de protection
 
 <sup>1</sup> Si des mesures de sécurité et de protection immédiates sont requises pendant la réalisation de l’essai clinique, le promoteur déclare à la commission d’éthique dans un délai de 2 jours tant lesdites mesures que les circonstances qui les ont rendues nécessaires.
 
-<sup>1bis</sup> Pour les essais cliniques qui sont aussi ou doivent aussi être réalisés dans des États de l’UE ou de l’EEE, le promoteur déclare en sus à la commission d’éthique, dans un délai de deux jours, toutes les mesures de sécurité et de protection imposées ou volontaires prises dans des États de l’UE ou de l’EEE ainsi que les circonstances qui ont rendu lesdites mesures nécessaires.[^69]
+<sup>1bis</sup> Pour les essais cliniques qui sont aussi ou doivent aussi être réalisés dans des États de l’UE ou de l’EEE, le promoteur déclare en sus à la commission d’éthique, dans un délai de deux jours, toutes les mesures de sécurité et de protection imposées ou volontaires prises dans des États de l’UE ou de l’EEE ainsi que les circonstances qui ont rendu lesdites mesures nécessaires.[^70]
 
-<sup>2</sup> Le promoteur doit déclarer conformément à l’art. 36, al. 4, tout essai clinique qui a été arrêté prématurément[^70] ou interrompu pour des raisons de sécurité.
+<sup>2</sup> Le promoteur doit déclarer conformément à l’art. 36, al. 4, tout essai clinique qui a été arrêté prématurément[^71] ou interrompu pour des raisons de sécurité.
 
-<sup>3</sup> Pour les essais cliniques de catégorie C, la déclaration visée aux al. 1 et 1<sup>bis</sup> est également transmise à Swissmedic.[^71]
+<sup>3</sup> Pour les essais cliniques de catégorie C, la déclaration visée aux al. 1 et 1<sup>bis</sup> est également transmise à Swissmedic.[^72]
 
-<sup>4</sup> Pour les études des performances liées à la conformité de sous-catégorie A2 et pour les essais cliniques liés à la conformité des sous-catégories C1 et C2, le promoteur transmet en outre dans un délai de deux jours les déclarations visées à l’al. 1 aux États contractants dans lesquels l’essai clinique est ou doit être réalisé.[^72]
+<sup>4</sup> Pour les études des performances liées à la conformité de sous-catégorie A2 et pour les essais cliniques liés à la conformité des sous-catégories C1 et C2, le promoteur transmet en outre dans un délai de deux jours les déclarations visées à l’al. 1 aux États contractants dans lesquels l’essai clinique est ou doit être réalisé.[^73]
 
-## Section 2 Rapport sur la sécurité des personnes participant à l’essai clinique, déclaration et rapport à la fin ou en cas d’arrêt prématuré[^73] ou d’interruption d’un essai clinique
+## Section 2 Rapport sur la sécurité des personnes participant à l’essai clinique, déclaration et rapport à la fin ou en cas d’arrêt prématuré[^74] ou d’interruption d’un essai clinique
 
 ###### Art. 35 Rapport annuel sur la sécurité des personnes participant à l’essai clinique
 
-<sup>1</sup> Le promoteur soumet une fois par an à la commission d’éthique compétente une liste des événements indésirables graves et des défectuosités des dispositifs visés à l’art. 33 avec un rapport sur leur degré de gravité, le lien de causalité avec le dispositif et l’intervention et la sécurité des personnes participant à l’essai clinique. Il informe la commission d’éthique de l’avancement général de l’essai clinique.[^74]
+<sup>1</sup> Le promoteur soumet une fois par an à la commission d’éthique compétente une liste des événements indésirables graves et des défectuosités des dispositifs visés à l’art. 33 avec un rapport sur leur degré de gravité, le lien de causalité avec le dispositif et l’intervention et la sécurité des personnes participant à l’essai clinique. Il informe la commission d’éthique de l’avancement général de l’essai clinique.[^75]
 
 <sup>2</sup> Pour les essais cliniques de catégorie C qui sont aussi réalisés à l’étranger, les événements indésirables et défectuosités des dispositifs observés à l’étranger doivent figurer en sus dans la liste et le rapport.
 
-<sup>2bis</sup> Pour les essais cliniques de catégorie C qui sont aussi ou doivent aussi être réalisés dans des États de l’UE ou de l’EEE, le rapport visé à l’al. 2 doit être complété par l’état d’avancement de l’essai clinique dans les États concernés.[^75]
+<sup>2bis</sup> Pour les essais cliniques de catégorie C qui sont aussi ou doivent aussi être réalisés dans des États de l’UE ou de l’EEE, le rapport visé à l’al. 2 doit être complété par l’état d’avancement de l’essai clinique dans les États concernés.[^76]
 
 ###### Art. 36 Déclaration à la fin ou en cas d’arrêt prématuré ou d’interruption d’un essai clinique
 
@@ -458,7 +458,7 @@ Les règles suivantes s’appliquent en cas d’arrêt prématuré ou d’interr
 - a. la déclaration doit être effectuée dans les 24 heures;
 - b. la déclaration doit également être transmise aux États contractants dans lesquels l’essai clinique est ou doit être réalisé.
 
-<sup>4bis</sup> Pour les essais cliniques qui sont aussi réalisés dans des États de l’UE ou de l’EEE, le promoteur déclare en sus dans les 24 heures à la commission d’éthique l’arrêt prématuré ou l’interruption de l’essai clinique survenus pour des raisons de sécurité dans les États de l’UE ou de l’EEE.[^76]
+<sup>4bis</sup> Pour les essais cliniques qui sont aussi réalisés dans des États de l’UE ou de l’EEE, le promoteur déclare en sus dans les 24 heures à la commission d’éthique l’arrêt prématuré ou l’interruption de l’essai clinique survenus pour des raisons de sécurité dans les États de l’UE ou de l’EEE.[^77]
 
 <sup>5</sup> Si un essai clinique multicentrique est arrêté prématurément ou interrompu sur un lieu de réalisation, le promoteur remet la déclaration conformément aux al. 3 et 4 aux autres commissions d’éthique concernées.
 
@@ -466,7 +466,7 @@ Les règles suivantes s’appliquent en cas d’arrêt prématuré ou d’interr
 
 <sup>1</sup>
 
-Le promoteur remet dans les délais suivants à la commission d’éthique un rapport final tel que décrit dans l’annexe XV, chapitres I, section 2.8, et III, section 7, RDM-UE[^77] pour les investigations cliniques et dans l’annexe XIII, partie A, section 2.3.3, RDIV-UE[^78] pour les études des performances:[^79]
+Le promoteur remet dans les délais suivants à la commission d’éthique un rapport final tel que décrit dans l’annexe XV, chapitres I, section 2.8, et III, section 7, RDM-UE[^78] pour les investigations cliniques et dans l’annexe XIII, partie A, section 2.3.3, RDIV-UE[^79] pour les études des performances:[^80]
 
 - a. 1 an à compter de la fin de l’essai clinique, ou
 - b. 3 mois à compter de l’arrêt prématuré ou de l’interruption de l’essai clinique.
@@ -479,25 +479,25 @@ Le promoteur remet dans les délais suivants à la commission d’éthique un ra
 
 Pour les essais cliniques de catégorie C, les déclarations et les rapports visés aux art. 35 à 37 sont également remis à Swissmedic.
 
-## Section 3 Rapport en cas d’utilisation de rayonnements ionisants et obligation de conservation[^80]
+## Section 3 Rapport en cas d’utilisation de rayonnements ionisants et obligation de conservation[^81]
 
-###### Art. 39 Contrôle, déclaration et rapport en cas d’utilisation de rayonnements ionisants[^81]
+###### Art. 39 Contrôle, déclaration et rapport en cas d’utilisation de rayonnements ionisants[^82]
 
-<sup>1</sup> Lors des essais cliniques impliquant l’utilisation de rayonnements ionisants, l’investigateur contrôle le respect de la contrainte de dose visée à l’art. 45 de l’ordonnance du 26 avril 2017 sur la radioprotection[^82].[^83]
+<sup>1</sup> Lors des essais cliniques impliquant l’utilisation de rayonnements ionisants, l’investigateur contrôle le respect de la contrainte de dose visée à l’art. 45 de l’ordonnance du 26 avril 2017 sur la radioprotection[^83].[^84]
 
-<sup>2</sup> L’investigateur ou le promoteur déclare à la commission d’éthique compétente tout dépassement de la contrainte de dose dans un délai de sept jours ouvrables suivant la constatation de l’événement.[^84]
+<sup>2</sup> L’investigateur ou le promoteur déclare à la commission d’éthique compétente tout dépassement de la contrainte de dose dans un délai de sept jours ouvrables suivant la constatation de l’événement.[^85]
 
-<sup>3</sup> Pour les essais cliniques de catégorie C portant sur des dispositifs émettant des rayonnements ionisants, la déclaration visée à l’al. 2 doit également être remise à Swissmedic.[^85]
+<sup>3</sup> Pour les essais cliniques de catégorie C portant sur des dispositifs émettant des rayonnements ionisants, la déclaration visée à l’al. 2 doit également être remise à Swissmedic.[^86]
 
 <sup>4</sup> La commission d’éthique compétente et Swissmedic peuvent solliciter l’expertise technique de l’OFSP pour apprécier le calcul ou l’estimation des doses et pour déterminer les mesures nécessaires.
 
-<sup>5</sup> En cas d’essais cliniques au sens de l’al. 1, le promoteur documente dans le rapport final toutes les indications pertinentes pour la radioprotection, en particulier l’estimation a posteriori de la dose pour les personnes participant à l’essai clinique.[^86]
+<sup>5</sup> En cas d’essais cliniques au sens de l’al. 1, le promoteur documente dans le rapport final toutes les indications pertinentes pour la radioprotection, en particulier l’estimation a posteriori de la dose pour les personnes participant à l’essai clinique.[^87]
 
-<sup>6</sup> Aucun rapport visé à l’al. 5 n’est exigé en cas d’utilisation conforme à l’autorisation d’un produit radiopharmaceutique ou d’utilisation conforme au mode d’emploi d’un dispositif médical pourvu d’un marquage de conformité au sens de l’art. 13 ODim[^87].[^88]
+<sup>6</sup> Aucun rapport visé à l’al. 5 n’est exigé en cas d’utilisation conforme à l’autorisation d’un produit radiopharmaceutique ou d’utilisation conforme au mode d’emploi d’un dispositif médical pourvu d’un marquage de conformité au sens de l’art. 13 ODim[^88].[^89]
 
-<sup>7</sup> Dans le cadre de son avis au sens de l’art. 14 ou sur demande, l’OFSP peut prévoir d’autres exceptions à l’obligation d’établir un rapport visé à l’al. 5.[^89]
+<sup>7</sup> Dans le cadre de son avis au sens de l’art. 14 ou sur demande, l’OFSP peut prévoir d’autres exceptions à l’obligation d’établir un rapport visé à l’al. 5.[^90]
 
-<sup>8</sup> La commission d’éthique compétente transmet le rapport final à l’OFSP lorsque ce dernier a remis un avis au sens de l’art. 14 ou 18.[^90]
+<sup>8</sup> La commission d’éthique compétente transmet le rapport final à l’OFSP lorsque ce dernier a remis un avis au sens de l’art. 14 ou 18.[^91]
 
 ###### Art. 40 Obligation de conservation
 
@@ -505,26 +505,26 @@ Pour les essais cliniques de catégorie C, les déclarations et les rapports vis
 
 <sup>2</sup> L’investigateur est tenu de conserver tous les documents nécessaires à l’identification et au suivi médical des personnes ayant participé à l’essai clinique ainsi que toutes les autres données originales pendant 10 ans au moins à compter de la fin ou de l’arrêt prématuré de l’essai clinique. Pour les dispositifs implantables, le délai est de 15 ans au moins.
 
-# Chapitre 5 Enregistrement et publication[^91]
+# Chapitre 5 Enregistrement et publication[^92]
 
-###### Art. 41[^92] Enregistrement et données à saisir
+###### Art. 41[^93] Enregistrement et données à saisir
 
-<sup>1</sup> Le promoteur doit enregistrer les essais cliniques et saisir les données correspondantes conformément aux art. 64, al. 1, 2, 3 et 4, et 66 OClin[^93].
+<sup>1</sup> Le promoteur doit enregistrer les essais cliniques et saisir les données correspondantes conformément aux art. 64, al. 1, 2, 3 et 4, et 66 OClin[^94].
 
 <sup>2</sup> Les données à saisir conformément à l’al. 1 sont publiées automatiquement sur le portail visé à l’art. 67 OClin, au plus tard six mois après l’octroi de l’autorisation de l’essai clinique.
 
-###### Art. 42[^94] Publication des résultats des essais[^95]
+###### Art. 42[^95] Publication des résultats des essais[^96]
 
 <sup>1</sup>
 
-Le promoteur doit garantir qu’une synthèse des résultats des essais soit saisie et publiée dans un registre reconnu au sens de l’art. 64, al. 1, let. a ou b, OClin[^96], dans les délais suivants:[^97]
+Le promoteur doit garantir qu’une synthèse des résultats des essais soit saisie et publiée dans un registre reconnu au sens de l’art. 64, al. 1, let. a ou b, OClin[^97], dans les délais suivants:[^98]
 
-- a. pour les essais cliniques terminés portant sur des dispositifs déjà pourvus d’un marquage de conformité et utilisés conformément au mode d’emploi ainsi qu’en cas d’arrêt prématuré ou d’interruption d’un essai clinique, immédiatement après la remise du rapport final au sens de l’art. 37;
+- pour les essais cliniques terminés portant sur des dispositifs déjà pourvus d’un marquage de conformité et utilisés conformément au mode d’emploi ainsi qu’en cas d’arrêt prématuré ou d’interruption d’un essai clinique, immédiatement après la remise du rapport final au sens de l’art. 37;
 - b. pour tous les autres essais cliniques terminés, au plus tard avant la mise sur le marché du dispositif ou une année après la remise du rapport final au sens de l’art. 37 si le dispositif n’a pas encore été mis sur le marché à cette date.
 
-<sup>2</sup> Aux fins de la publication sur le portail visé à l’art. 67 OClin, il doit de plus garantir qu’une synthèse des résultats de l’essai destinée aux profanes, conformément à l’annexe 5, ch. 2.15, OClin soit saisie dans le système d’information des cantons, en respectant le délai fixé à l’al. 1; les données sont saisies au moins dans les langues nationales de la Suisse utilisées pour le recrutement.[^98]
+<sup>2</sup> Aux fins de la publication sur le portail visé à l’art. 67 OClin, il doit de plus garantir qu’une synthèse des résultats de l’essai destinée aux profanes, conformément à l’annexe 5, ch. 2.15, OClin soit saisie dans le système d’information des cantons, en respectant le délai fixé à l’al. 1; les données sont saisies au moins dans les langues nationales de la Suisse utilisées pour le recrutement.[^99]
 
-<sup>3</sup> S’il n’est pas possible de respecter le délai prévu aux al. 1 et 2 pour des raisons scientifiques, le promoteur doit le justifier dans les documents de la demande et indiquer à quel moment les données seront publiées.[^99]
+<sup>3</sup> S’il n’est pas possible de respecter le délai prévu aux al. 1 et 2 pour des raisons scientifiques, le promoteur doit le justifier dans les documents de la demande et indiquer à quel moment les données seront publiées.[^100]
 
 # Chapitre 6 Dispositions finales
 
@@ -536,7 +536,7 @@ Le Département fédéral de l’intérieur peut mettre à jour l’annexe 1 en 
 
 La modification d’autres actes est réglée dans l’annexe 2.
 
-###### Art. 45[^100] Information sur les actes de la Commission européenne directement applicables
+###### Art. 45[^101] Information sur les actes de la Commission européenne directement applicables
 
 Swissmedic publie sur son site Internet des informations sur les actes de la Commission européenne qui, en vertu de la présente ordonnance, s’appliquent également directement en Suisse dans la version qui s’applique aux États membres de l’UE.
 
@@ -546,15 +546,15 @@ Swissmedic publie sur son site Internet des informations sur les actes de la Com
 
 <sup>2</sup>
 
-Lorsqu’ils exécutent la présente ordonnance, en particulier lorsqu’ils mettent à disposition des formulaires électroniques et des aides à l’exécution, Swissmedic et les commissions d’éthique tiennent compte des actes d’exécution et des actes législatifs délégués édictés par la Commission européenne conformément aux art. 70, 78 et 81 RDM-UE[^101] et aux art. 66, 74 et 77 RDIV-UE[^102], notamment en ce qui concerne:[^103]
+Lorsqu’ils exécutent la présente ordonnance, en particulier lorsqu’ils mettent à disposition des formulaires électroniques et des aides à l’exécution, Swissmedic et les commissions d’éthique tiennent compte des actes d’exécution et des actes législatifs délégués édictés par la Commission européenne conformément aux art. 70, 78 et 81 RDM-UE[^102] et aux art. 66, 74 et 77 RDIV-UE[^103], notamment en ce qui concerne:[^104]
 
 - a. des formulaires électroniques harmonisés pour les demandes relatives aux investigations cliniques et leur évaluation, pour la procédure auprès des commissions d’éthique et de Swissmedic ainsi que pour la procédure d’évaluation coordonnée;
 - b. des formulaires électroniques harmonisés pour les modifications essentielles;
 - c. des formulaires électroniques harmonisés pour la déclaration d’événements indésirables graves et de défectuosités de dispositifs;
 - d. l’échange d’informations entre les États membres et la Suisse, dans le cadre de la déclaration des mesures, de l’arrêt prématuré d’un essai clinique pour des raisons de sécurité, du retrait de la demande et du refus d’autoriser un essai clinique;
 - e. les délais de déclaration d’événements indésirables graves et de défectuosités de dispositifs, eu égard à la gravité de l’événement devant faire l’objet d’un rapport;
-- f.[^104] les exigences visées à l’annexe XV, chapitre II, RDM-UE et à l’annexe XIV, chapitre I, RDIV-UE;
-- g.[^105] …
+- f.[^105] les exigences visées à l’annexe XV, chapitre II, RDM-UE et à l’annexe XIV, chapitre I, RDIV-UE;
+- g.[^106] …
 
 ###### Art. 47 Collaboration avec la Commission européenne et les autorités des États contractants
 
@@ -566,25 +566,25 @@ Lorsqu’ils exécutent la présente ordonnance, en particulier lorsqu’ils met
 
 <sup>1</sup> Les autorisations de la commission d’éthique compétente et de Swissmedic pour les essais cliniques de dispositifs qui ont été délivrées avant l’entrée en vigueur de la présente ordonnance restent valables jusqu’à leur expiration.
 
-<sup>2</sup> Les résultats des essais cliniques de dispositifs qui sont en cours à l’entrée en vigueur de la présente ordonnance doivent être publiés dans un registre reconnu conformément à l’art. 64, al. 1, OClin[^106], dans les délais impartis à l’art. 42.
+<sup>2</sup> Les résultats des essais cliniques de dispositifs qui sont en cours à l’entrée en vigueur de la présente ordonnance doivent être publiés dans un registre reconnu conformément à l’art. 64, al. 1, OClin[^107], dans les délais impartis à l’art. 42.
 
 <sup>3</sup> En cas de modifications essentielles des essais cliniques visés à l’al. 1, le promoteur doit demander en même temps une classification au sens de l’art. 6.
 
-###### Art. 48a[^107] Dispositions transitoires pour les études des performances autorisées avant l’entrée en vigueur de la modification du 4 mai 2022
+###### Art. 48a[^108] Dispositions transitoires pour les études des performances autorisées avant l’entrée en vigueur de la modification du 4 mai 2022
 
 Si l’essai clinique visé à l’art. 48 est une étude des performances, le promoteur doit demander en même temps une classification au sens de l’art. 6*a* en cas de modifications essentielles.
 
-###### Art. 48b[^108] Dispositions transitoires relatives à la modification du 7 juin 2024
+###### Art. 48b[^109] Dispositions transitoires relatives à la modification du 7 juin 2024
 
-Pour les obligations en matière de responsabilité et de garantie, les dispositions de l’art. 10, al. 1, let. c dans sa version du 26 mai 2022[^109], et 2, et des art. 11 à 14 OClin dans leur version du 1<sup>er</sup> janvier 2014[^110] sont applicables aux essais cliniques de dispositifs autorisés avant l’entrée en vigueur de la modification du 7 juin 2024. Si l’autorisation de l’essai clinique a été octroyée pour une durée limitée, ces obligations sont régies, en cas de renouvellement de l’autorisation, par le nouveau droit.[^111]
+Pour les obligations en matière de responsabilité et de garantie, les dispositions de l’art. 10, al. 1, let. c dans sa version du 26 mai 2022[^110], et 2, et des art. 11 à 14 OClin dans leur version du 1<sup>er</sup> janvier 2014[^111] sont applicables aux essais cliniques de dispositifs autorisés avant l’entrée en vigueur de la modification du 7 juin 2024. Si l’autorisation de l’essai clinique a été octroyée pour une durée limitée, ces obligations sont régies, en cas de renouvellement de l’autorisation, par le nouveau droit.[^112]
 
-###### Art. 49[^112]
+###### Art. 49[^113]
 
 ###### Art. 50 Entrée en vigueur
 
 <sup>1</sup> La présente ordonnance entre en vigueur le 26 mai 2021, sous réserve de l’al. 2.
 
-<sup>2</sup> …[^113]
+<sup>2</sup> …[^114]
 
 Annexe 1
 
@@ -595,7 +595,7 @@ Annexe 1
 ## 1 Documents requis pour les essais cliniques de catégorie A
 
 - 1.1
-  Le promoteur doit transmettre les documents visés à l’annexe XV, chapitre II, RDM-UE[^114] ou ceux visés à l’annexe XIV, chapitre I et à l’annexe XIII, section 2.3.2, let. c, RDIV-UE[^115], en tenant compte des amendements apportés par la Commission européenne au moyen de ses actes délégués en vertu de l’art. 70 RDM-UE ou de l’art. 66 RDIV-UE, avec:
+  Le promoteur doit transmettre les documents visés à l’annexe XV, chapitre II, RDM-UE[^115] ou ceux visés à l’annexe XIV, chapitre I et à l’annexe XIII, section 2.3.2, let. c, RDIV-UE[^116], en tenant compte des amendements apportés par la Commission européenne au moyen de ses actes délégués en vertu de l’art. 70 RDM-UE ou de l’art. 66 RDIV-UE, avec:
   - a. concernant l’annexe XV, chapitre II, sections 1.1 et 3.1.2, RDM-UE ou l’annexe XIV, chapitre I, section 1.1, RDIV-UE, les spécifications suivantes: le nom, l’adresse et les coordonnées du promoteur et, s’il n’a pas son siège ni un établissement en Suisse, ceux de son représentant en Suisse;
   - b. concernant l’annexe XV, chapitre II, section 3.1.3, RDM-UE ou l’annexe XIII, section 2.3.2, let. c, RDIV-UE, les données suivantes supplémentaires lors d’essais cliniques multicentriques en Suisse: le nom, l’adresse et les coordonnées de l’investigateur coordinateur en Suisse.
 - 1.1<sup>bis</sup> Pour les essais cliniques qui sont aussi ou doivent aussi être réalisés dans des États de l’UE ou de l’EEE, il doit en outre transmettre les éventuelles expertises établies par la commission d’éthique étrangère concernée sur l’essai clinique, y compris les éventuelles charges et la motivation de celles-ci.
@@ -624,14 +624,14 @@ Annexe 1
 Pour les essais cliniques avec des dispositifs pouvant émettre des rayonnements ionisants et pour les examens complémentaires au moyen de rayonnements ionisants (art. 14, al. 1), le promoteur doit également transmettre les données et documents ci-après:
 
 - a. les données sur les aspects essentiels de la radioprotection, en particulier un calcul ou une estimation de la dose effective, des doses délivrées aux organes et des éventuelles doses tumorales;
-- b. les autorisations nécessaires en vertu de l’art. 28 de la loi du 22 mars 1991 sur la radioprotection<sup>[^116]</sup>.
+- b. les autorisations nécessaires en vertu de l’art. 28 de la loi du 22 mars 1991 sur la radioprotection<sup>[^117]</sup>.
 
 ## 5. Documents supplémentaires requis pour les essais cliniques de catégorie C avec des dispositifs pouvant émettre des rayonnements ionisants et pour les essais cliniques comportant des examens complémentaires au moyen de rayonnements ionisants et nécessitant un avis de l’OFSP selon l’art. 14, al. 2
 
 Pour les essais cliniques de catégorie C avec des dispositifs pouvant émettre des rayonnements ionisants (art. 18) et pour les examens complémentaires au moyen de rayonnements ionisants nécessitant un avis de l’OFSP en vertu de l’art. 14, al. 2, le promoteur doit transmettre les données ci-après en sus de la documentation visée au ch. 4:
 
 - 5.1
-  Les données demandées dans le formulaire de l’OFSP pour les essais cliniques de produits radiopharmaceutiques ou de substances radiomarquées[^117]. En font partie:
+  Les données demandées dans le formulaire de l’OFSP pour les essais cliniques de produits radiopharmaceutiques ou de substances radiomarquées[^118]. En font partie:
   - a. les données relatives aux propriétés, notamment la pharmacocinétique, la qualité, la stabilité, la pureté radiochimique et la pureté du radionucléide;
   - b. les données sur la dose efficace et sur les doses aux organes;
   - c. pour les produits radiopharmaceutiques autorisés, l’information professionnelle;
@@ -647,7 +647,7 @@ Annexe 2
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-…[^118]
+…[^119]
 
 [^1]: RS 810.30
 [^2]: RS 812.21
@@ -668,102 +668,103 @@ Les actes mentionnés ci-après sont modifiés comme suit:
 [^17]: RS 810.305
 [^18]: Nouvelle teneur selon le ch. I de l’O du 7 juin 2024, en vigueur depuis le 1er nov. 2024 (RO 2024 323).
 [^19]: Nouvelle teneur selon le ch. I de l’O du 7 juin 2024, en vigueur depuis le 1er nov. 2024 (RO 2024 323).
-[^20]: Nouvelle teneur selon le ch. I de l’O du 7 juin 2024, en vigueur depuis le 1er nov. 2024 (RO 2024 323).
-[^21]: RS 812.213
-[^22]: RS 812.219
-[^23]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 26 mai 2022 (RO 2022 294).
-[^24]: Abrogé par le ch. I de l’O du 4 mai 2022, avec effet au 26 mai 2022 (RO 2022 294).
-[^25]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 29 sept. 2023, en vigueur depuis le 1er nov. 2023 (RO 2023 576).
-[^26]: Règlement (UE) 2017/745 du Parlement européen et du Conseil du 5 avril 2017 relatif aux dispositifs médicaux, modifiant la directive 2001/83/CE, le règlement (CE) no 178/2002 et le règlement (CE) no 1223/2009 et abrogeant les directives du Conseil 90/385/CEE et 93/42/CEE, JO L 117 du 5.5.2017, p. 1; modifié en dernier lieu par le règlement (UE) 2023/607, JO L 80 du 20.3.2023, p. 24.
-[^27]: Cf. note de bas de page relative à l’art. 2a, al. 3.
-[^28]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 26 mai 2022 (RO 2022 294).
-[^29]: RS 812.213
-[^30]: RS 812.219
-[^31]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 26 mai 2022 (RO 2022 294).
-[^32]: Nouvelle teneur selon le ch. I de l’O du 7 juin 2024, en vigueur depuis le 1er nov. 2024 (RO 2024 323).
-[^33]: Introduite par le ch. I de l’O du 7 juin 2024, en vigueur depuis le 1er nov. 2024 (RO 2024 323).
-[^34]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 26 mai 2022 (RO 2022 294).
+[^20]: Erratum du 20 mai 2025 (RO 2025 326).
+[^21]: Nouvelle teneur selon le ch. I de l’O du 7 juin 2024, en vigueur depuis le 1er nov. 2024 (RO 2024 323).
+[^22]: RS 812.213
+[^23]: RS 812.219
+[^24]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 26 mai 2022 (RO 2022 294).
+[^25]: Abrogé par le ch. I de l’O du 4 mai 2022, avec effet au 26 mai 2022 (RO 2022 294).
+[^26]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 29 sept. 2023, en vigueur depuis le 1er nov. 2023 (RO 2023 576).
+[^27]: Règlement (UE) 2017/745 du Parlement européen et du Conseil du 5 avril 2017 relatif aux dispositifs médicaux, modifiant la directive 2001/83/CE, le règlement (CE) no 178/2002 et le règlement (CE) no 1223/2009 et abrogeant les directives du Conseil 90/385/CEE et 93/42/CEE, JO L 117 du 5.5.2017, p. 1; modifié en dernier lieu par le règlement (UE) 2023/607, JO L 80 du 20.3.2023, p. 24.
+[^28]: Cf. note de bas de page relative à l’art. 2a, al. 3.
+[^29]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 26 mai 2022 (RO 2022 294).
+[^30]: RS 812.213
+[^31]: RS 812.219
+[^32]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 26 mai 2022 (RO 2022 294).
+[^33]: Nouvelle teneur selon le ch. I de l’O du 7 juin 2024, en vigueur depuis le 1er nov. 2024 (RO 2024 323).
+[^34]: Introduite par le ch. I de l’O du 7 juin 2024, en vigueur depuis le 1er nov. 2024 (RO 2024 323).
 [^35]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 26 mai 2022 (RO 2022 294).
-[^36]: RS 812.213
-[^37]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 26 mai 2022 (RO 2022 294).
+[^36]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 26 mai 2022 (RO 2022 294).
+[^37]: RS 812.213
 [^38]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 26 mai 2022 (RO 2022 294).
-[^39]: Introduit par le ch. I de l’O du 4 mai 2022, en vigueur depuis le 26 mai 2022 (RO 2022 294).
-[^40]: RS 812.219
-[^41]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 26 mai 2022 (RO 2022 294).
-[^42]: RS 812.213
-[^43]: RS 812.219
-[^44]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 26 mai 2022 (RO 2022 294).
-[^45]: Nouvelle teneur selon le ch. I de l’O du 7 juin 2024, en vigueur depuis le 1er nov. 2024 (RO 2024 323).
-[^46]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 19 mai 2021, en vigueur depuis le 26 mai 2021 (RO 2021 281).
-[^47]: Nouvelle teneur selon le ch. I de l’O du 7 juin 2024, en vigueur depuis le 1er nov. 2024 (RO 2024 323).
+[^39]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 26 mai 2022 (RO 2022 294).
+[^40]: Introduit par le ch. I de l’O du 4 mai 2022, en vigueur depuis le 26 mai 2022 (RO 2022 294).
+[^41]: RS 812.219
+[^42]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 26 mai 2022 (RO 2022 294).
+[^43]: RS 812.213
+[^44]: RS 812.219
+[^45]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 26 mai 2022 (RO 2022 294).
+[^46]: Nouvelle teneur selon le ch. I de l’O du 7 juin 2024, en vigueur depuis le 1er nov. 2024 (RO 2024 323).
+[^47]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 19 mai 2021, en vigueur depuis le 26 mai 2021 (RO 2021 281).
 [^48]: Nouvelle teneur selon le ch. I de l’O du 7 juin 2024, en vigueur depuis le 1er nov. 2024 (RO 2024 323).
-[^49]: RS 810.305
-[^50]: Nouvelle teneur selon le ch. I de l’O du 7 juin 2024, en vigueur depuis le 1er nov. 2024 (RO 2024 323).
-[^51]: RS 812.213
-[^52]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 26 mai 2022 (RO 2022 294).
+[^49]: Nouvelle teneur selon le ch. I de l’O du 7 juin 2024, en vigueur depuis le 1er nov. 2024 (RO 2024 323).
+[^50]: RS 810.305
+[^51]: Nouvelle teneur selon le ch. I de l’O du 7 juin 2024, en vigueur depuis le 1er nov. 2024 (RO 2024 323).
+[^52]: RS 812.213
 [^53]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 26 mai 2022 (RO 2022 294).
-[^54]: RS 812.213
-[^55]: RS 812.219
-[^56]: Nouvelle teneur selon le ch. I de l’O du 7 juin 2024, en vigueur depuis le 1er nov. 2024 (RO 2024 323).
-[^57]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 19 mai 2021, en vigueur depuis le 26 mai 2021 (RO 2021 281).
-[^58]: Nouvelle teneur selon le ch. I de l’O du 7 juin 2024, en vigueur depuis le 1er nov. 2024 (RO 2024 323).
-[^59]: Introduit par l’annexe ch. 1 de l’O du 19 mai 2021 (RO 2021 281). Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 26 mai 2022 (RO 2022 294).
-[^60]: Sans objet (RO 2022 294).
-[^61]: Cf. note de bas de page relative à l’art. 4, al. 1, let. a.
-[^62]: RS 812.213
-[^63]: Cf. note de bas de page relative à l’art. 2a, al. 3.
-[^64]: RS 812.219
-[^65]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 26 mai 2022 (RO 2022 294).
+[^54]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 26 mai 2022 (RO 2022 294).
+[^55]: RS 812.213
+[^56]: RS 812.219
+[^57]: Nouvelle teneur selon le ch. I de l’O du 7 juin 2024, en vigueur depuis le 1er nov. 2024 (RO 2024 323).
+[^58]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 19 mai 2021, en vigueur depuis le 26 mai 2021 (RO 2021 281).
+[^59]: Nouvelle teneur selon le ch. I de l’O du 7 juin 2024, en vigueur depuis le 1er nov. 2024 (RO 2024 323).
+[^60]: Introduit par l’annexe ch. 1 de l’O du 19 mai 2021 (RO 2021 281). Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 26 mai 2022 (RO 2022 294).
+[^61]: Sans objet (RO 2022 294).
+[^62]: Cf. note de bas de page relative à l’art. 4, al. 1, let. a.
+[^63]: RS 812.213
+[^64]: Cf. note de bas de page relative à l’art. 2a, al. 3.
+[^65]: RS 812.219
 [^66]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 26 mai 2022 (RO 2022 294).
-[^67]: RS 812.213
-[^68]: RS 812.219
-[^69]: Introduit par l’annexe ch. 1 de l’O du 19 mai 2021, en vigueur depuis le 26 mai 2021 (RO 2021 281).
-[^70]: Nouvelle expression selon le ch. I de l’O du 7 juin 2024, en vigueur depuis le 1er nov. 2024 (RO 2024 323). Il a été tenu compte de cette mod. dans tout le texte.
-[^71]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 19 mai 2021, en vigueur depuis le 26 mai 2021 (RO 2021 281).
-[^72]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 26 mai 2022 (RO 2022 294).
-[^73]: Nouvelle expression selon le ch. I de l’O du 7 juin 2024, en vigueur depuis le 1er nov. 2024 (RO 2024 323). Il a été tenu compte de cette mod. dans tout le texte.
-[^74]: Nouvelle teneur selon le ch. I de l’O du 7 juin 2024, en vigueur depuis le 1er nov. 2024 (RO 2024 323).
-[^75]: Introduit par l’annexe ch. 1 de l’O du 19 mai 2021, en vigueur depuis le 26 mai 2021 (RO 2021 281).
+[^67]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 26 mai 2022 (RO 2022 294).
+[^68]: RS 812.213
+[^69]: RS 812.219
+[^70]: Introduit par l’annexe ch. 1 de l’O du 19 mai 2021, en vigueur depuis le 26 mai 2021 (RO 2021 281).
+[^71]: Nouvelle expression selon le ch. I de l’O du 7 juin 2024, en vigueur depuis le 1er nov. 2024 (RO 2024 323). Il a été tenu compte de cette mod. dans tout le texte.
+[^72]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 19 mai 2021, en vigueur depuis le 26 mai 2021 (RO 2021 281).
+[^73]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 26 mai 2022 (RO 2022 294).
+[^74]: Nouvelle expression selon le ch. I de l’O du 7 juin 2024, en vigueur depuis le 1er nov. 2024 (RO 2024 323). Il a été tenu compte de cette mod. dans tout le texte.
+[^75]: Nouvelle teneur selon le ch. I de l’O du 7 juin 2024, en vigueur depuis le 1er nov. 2024 (RO 2024 323).
 [^76]: Introduit par l’annexe ch. 1 de l’O du 19 mai 2021, en vigueur depuis le 26 mai 2021 (RO 2021 281).
-[^77]: Cf. note de bas de page relative à l’art. 4, al. 1, let. a.
-[^78]: Cf. note de bas de page relative à l’art. 2a, al. 3.
-[^79]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 26 mai 2022 (RO 2022 294).
-[^80]: Nouvelle teneur selon le ch. I de l’O du 7 juin 2024, en vigueur depuis le 1er nov. 2024 (RO 2024 323).
+[^77]: Introduit par l’annexe ch. 1 de l’O du 19 mai 2021, en vigueur depuis le 26 mai 2021 (RO 2021 281).
+[^78]: Cf. note de bas de page relative à l’art. 4, al. 1, let. a.
+[^79]: Cf. note de bas de page relative à l’art. 2a, al. 3.
+[^80]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 26 mai 2022 (RO 2022 294).
 [^81]: Nouvelle teneur selon le ch. I de l’O du 7 juin 2024, en vigueur depuis le 1er nov. 2024 (RO 2024 323).
-[^82]: RS 814.501
-[^83]: Nouvelle teneur selon le ch. I de l’O du 7 juin 2024, en vigueur depuis le 1er nov. 2024 (RO 2024 323).
+[^82]: Nouvelle teneur selon le ch. I de l’O du 7 juin 2024, en vigueur depuis le 1er nov. 2024 (RO 2024 323).
+[^83]: RS 814.501
 [^84]: Nouvelle teneur selon le ch. I de l’O du 7 juin 2024, en vigueur depuis le 1er nov. 2024 (RO 2024 323).
 [^85]: Nouvelle teneur selon le ch. I de l’O du 7 juin 2024, en vigueur depuis le 1er nov. 2024 (RO 2024 323).
 [^86]: Nouvelle teneur selon le ch. I de l’O du 7 juin 2024, en vigueur depuis le 1er nov. 2024 (RO 2024 323).
-[^87]: RS 812.213
-[^88]: Nouvelle teneur selon le ch. I de l’O du 7 juin 2024, en vigueur depuis le 1er nov. 2024 (RO 2024 323).
-[^89]: Introduit par le ch. I de l’O du 7 juin 2024, en vigueur depuis le 1er nov. 2024 (RO 2024 323).
+[^87]: Nouvelle teneur selon le ch. I de l’O du 7 juin 2024, en vigueur depuis le 1er nov. 2024 (RO 2024 323).
+[^88]: RS 812.213
+[^89]: Nouvelle teneur selon le ch. I de l’O du 7 juin 2024, en vigueur depuis le 1er nov. 2024 (RO 2024 323).
 [^90]: Introduit par le ch. I de l’O du 7 juin 2024, en vigueur depuis le 1er nov. 2024 (RO 2024 323).
-[^91]: Nouvelle teneur selon le ch. I de l’O du 7 juin 2024, en vigueur depuis le 1er mars 2025 (RO 2024 323).
+[^91]: Introduit par le ch. I de l’O du 7 juin 2024, en vigueur depuis le 1er nov. 2024 (RO 2024 323).
 [^92]: Nouvelle teneur selon le ch. I de l’O du 7 juin 2024, en vigueur depuis le 1er mars 2025 (RO 2024 323).
-[^93]: RS 810.305
-[^94]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 26 mai 2022 (RO 2022 294).
-[^95]: Nouvelle teneur selon le ch. I de l’O du 7 juin 2024, en vigueur depuis le 1er mars 2025 (RO 2024 323).
-[^96]: RS 810.305
-[^97]: Nouvelle teneur selon le ch. I de l’O du 7 juin 2024, en vigueur depuis le 1er mars 2025 (RO 2024 323).
-[^98]: Introduit par le ch. I de l’O du 7 juin 2024, en vigueur depuis le 1er mars 2025 (RO 2024 323).
+[^93]: Nouvelle teneur selon le ch. I de l’O du 7 juin 2024, en vigueur depuis le 1er mars 2025 (RO 2024 323).
+[^94]: RS 810.305
+[^95]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 26 mai 2022 (RO 2022 294).
+[^96]: Nouvelle teneur selon le ch. I de l’O du 7 juin 2024, en vigueur depuis le 1er mars 2025 (RO 2024 323).
+[^97]: RS 810.305
+[^98]: Nouvelle teneur selon le ch. I de l’O du 7 juin 2024, en vigueur depuis le 1er mars 2025 (RO 2024 323).
 [^99]: Introduit par le ch. I de l’O du 7 juin 2024, en vigueur depuis le 1er mars 2025 (RO 2024 323).
-[^100]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 26 mai 2022 (RO 2022 294).
-[^101]: Cf. note de bas de page relative à l’art. 4, al. 1, let. a.
-[^102]: Cf. note de bas de page relative à l’art. 2a, al. 3.
-[^103]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 26 mai 2022 (RO 2022 294).
+[^100]: Introduit par le ch. I de l’O du 7 juin 2024, en vigueur depuis le 1er mars 2025 (RO 2024 323).
+[^101]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 26 mai 2022 (RO 2022 294).
+[^102]: Cf. note de bas de page relative à l’art. 4, al. 1, let. a.
+[^103]: Cf. note de bas de page relative à l’art. 2a, al. 3.
 [^104]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 26 mai 2022 (RO 2022 294).
-[^105]: Abrogée par le ch. I de l’O du 4 mai 2022, avec effet au 26 mai 2022 (RO 2022 294).
-[^106]: RS 810.305
-[^107]: Introduit par le ch. I de l’O du 4 mai 2022, en vigueur depuis le 26 mai 2022 (RO 2022 294).
-[^108]: Introduit par le ch. I de l’O du 7 juin 2024, en vigueur depuis le 1er nov. 2024 (RO 2024 323). Erratum du 17 déc. 2024 (RO 2024 779).
-[^109]: RO 2022 294
-[^110]: RS 810.305; RO 2013 3407
-[^111]: Erratum du 17 déc. 2024 (RO 2024 779).
-[^112]: Abrogé par le ch. I de l’O du 4 mai 2022, avec effet au 26 mai 2022 (RO 2022 294).
+[^105]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 26 mai 2022 (RO 2022 294).
+[^106]: Abrogée par le ch. I de l’O du 4 mai 2022, avec effet au 26 mai 2022 (RO 2022 294).
+[^107]: RS 810.305
+[^108]: Introduit par le ch. I de l’O du 4 mai 2022, en vigueur depuis le 26 mai 2022 (RO 2022 294).
+[^109]: Introduit par le ch. I de l’O du 7 juin 2024, en vigueur depuis le 1er nov. 2024 (RO 2024 323). Erratum du 17 déc. 2024 (RO 2024 779).
+[^110]: RO 2022 294
+[^111]: RS 810.305; RO 2013 3407
+[^112]: Erratum du 17 déc. 2024 (RO 2024 779).
 [^113]: Abrogé par le ch. I de l’O du 4 mai 2022, avec effet au 26 mai 2022 (RO 2022 294).
-[^114]: Cf. note de bas de page relative à l’art. 4, al. 1, let. a.
-[^115]: Cf. note de bas de page relative à l’art. 2a, al. 3.
-[^116]: RS 814.50
-[^117]: 11 Ce formulaire peut être obtenu auprès de l’Office fédéral de la santé publique, division Radioprotection, 3003 Berne, ou consulté sur le site de l’office à l’adresse suivante: www.ofsp.admin.ch > Lois & autorisations > Demandes & autorisations > Radioprotection: Autorisations, conditions et surveillance.
-[^118]: Les mod. peuvent être consultées au RO 2020 3033.
+[^114]: Abrogé par le ch. I de l’O du 4 mai 2022, avec effet au 26 mai 2022 (RO 2022 294).
+[^115]: Cf. note de bas de page relative à l’art. 4, al. 1, let. a.
+[^116]: Cf. note de bas de page relative à l’art. 2a, al. 3.
+[^117]: RS 814.50
+[^118]: 11 Ce formulaire peut être obtenu auprès de l’Office fédéral de la santé publique, division Radioprotection, 3003 Berne, ou consulté sur le site de l’office à l’adresse suivante: www.ofsp.admin.ch > Lois & autorisations > Demandes & autorisations > Radioprotection: Autorisations, conditions et surveillance.
+[^119]: Les mod. peuvent être consultées au RO 2020 3033.
