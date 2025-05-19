@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "736a"
 title: "Beschluss über die gemeindeweise Inkraftsetzung von neuen Bestimmungen im Planungs- und Baurecht"
 lang: "de"
-version: "2025-04-15"
-source: "https://srl.lu.ch/api/de/texts_of_law/736a/versions/4430/show_as_json"
+version: "2025-05-20"
+source: "https://srl.lu.ch/api/de/texts_of_law/736a/versions/4457/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11904"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Beschluss<br>über die gemeindeweise Inkraftsetzung von neuen Bestimmungen im Planungs- und Baurecht
 
-vom 04.07.2017 (Stand 15.04.2025)
+vom 04.07.2017 (Stand 20.05.2025)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -74,6 +74,7 @@ beschliesst:
 | Ruswil \* | 18. Juni 2023 | 8. April 2025 |
 | Horw \* | 3. März 2024 | 8. April 2025 |
 | Aesch \* | 12. August 2024 | 15. April 2025 |
+| Egolzwil \* | 4. September 2024 | 20. Mai 2025 |
 
 K 2017 1947 | G 2017-084
 
@@ -128,6 +129,7 @@ K 2017 1947 | G 2017-084
 | Ziff. 1 Abs. 1, Tabelle, "Ruswil" | 08.04.2025 | 08.04.2025 | eingefügt | G 2025-034 |
 | Ziff. 1 Abs. 1, Tabelle, "Horw" | 08.04.2025 | 08.04.2025 | eingefügt | G 2025-034 |
 | Ziff. 1 Abs. 1, Tabelle, "Aesch" | 15.04.2025 | 15.04.2025 | eingefügt | G 2025-036 |
+| Ziff. 1 Abs. 1, Tabelle, "Egolzwil" | 20.05.2025 | 20.05.2025 | eingefügt | G 2025-045 |
 
 # Änderungstabelle - nach Beschlussdatum
 
@@ -180,6 +182,7 @@ K 2017 1947 | G 2017-084
 | 08.04.2025 | 08.04.2025 | Ziff. 1 Abs. 1, Tabelle, "Ruswil" | eingefügt | G 2025-034 |
 | 08.04.2025 | 08.04.2025 | Ziff. 1 Abs. 1, Tabelle, "Horw" | eingefügt | G 2025-034 |
 | 15.04.2025 | 15.04.2025 | Ziff. 1 Abs. 1, Tabelle, "Aesch" | eingefügt | G 2025-036 |
+| 20.05.2025 | 20.05.2025 | Ziff. 1 Abs. 1, Tabelle, "Egolzwil" | eingefügt | G 2025-045 |
 
 [^1]: G 2013 490. Der Kanton Luzern trat auf den 1. Januar 2014 der Interkantonalen Vereinbarung über die Harmonisierung der Baubegriffe (IVHB; SRL Nr. 737) bei und passte auf dieses Datum hin das Planungs- und Baurecht an diese Vereinbarung an. Gemäss Teil III der Änderung des Planungs- und Baugesetzes (PBG; SRL Nr. 735) vom 17. Juni 2013 gelten für die Gemeinden die im Anhang 1 des PBG aufgeführten älteren Bestimmungen des PBG, Stand 1. Juni 2013, bis zur gemeindeweisen Inkraftsetzung der neuen Bestimmungen durch den Regierungsrat weiter. Dasselbe gilt für die im Anhang 1 der Planungs- und Bauverordnung (PBV; SRL Nr. 736) aufgeführten älteren Bestimmungen der PBV, Stand 1. Oktober 2011.
 [^2]: SRL Nr. 736
