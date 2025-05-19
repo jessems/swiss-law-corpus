@@ -4,8 +4,8 @@ sr: "0.747.305.411"
 eli: "https://fedlex.data.admin.ch/eli/cc/1968/728_753_747"
 title: "Convenzione internazionale del 5 aprile 1966 sulle linee di carico (con All.)"
 lang: "it"
-version: "2021-04-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1968/728_753_747/20210428/it/xml/fedlex-data-admin-ch-eli-cc-1968-728_753_747-20210428-it-xml-3.xml"
+version: "2025-05-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1968/728_753_747/20250520/it/xml/fedlex-data-admin-ch-eli-cc-1968-728_753_747-20250520-it-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convenzione internazionale del 1966<br>sulle linee di carico
 
 Conchiusa a Londra il 5 aprile 1966<br>Accettata dall’Assemblea federale il 12 marzo 1968[^1]<br>Approvata dalla Svizzera con strumento depositato il 23 aprile 1958<br>Entrata in vigore per la Svizzera il 23 luglio 1968
 
-(Stato 28 aprile 2021)
+(Stato 20 maggio 2025)
 
 I Governi contraenti,
 
@@ -369,7 +369,7 @@ Allegato I a
 
 III
 
-Campo d’applicazione il 28 aprile 2021
+Campo d’applicazione il 20 maggio 2025
 
 | Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) Firmato senza riserva di ratificazione (F) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -399,6 +399,7 @@ Campo d’applicazione il 28 aprile 2021
 | Canada | 14 gennaio | 1970 | 14 aprile | 1970 |
 | Capo Verde | 28 aprile | 1977 A | 28 luglio | 1977 |
 | Ceca, Repubblica | 19 ottobre | 1993 S | 1° gennaio | 1993 |
+| Cecoslovacchia |  |  |  |  |
 | Cile | 10 marzo | 1975 A | 10 giugno | 1975 |
 | Cina<sup>*</sup> | 5 ottobre | 1973 A | 5 gennaio | 1974 |
 | Hong Kong <sup>a</sup> | 5 giugno | 1997 | 1° luglio | 1997 |
@@ -439,15 +440,16 @@ Campo d’applicazione il 28 aprile 2021
 | Guatemala | 5 settembre | 1994 A | 5 dicembre | 1994 |
 | Guinea | 19 gennaio | 1981 A | 19 aprile | 1981 |
 | Guinea equatoriale | 24 aprile | 1996 A | 24 luglio | 1996 |
+| Guinea-Bissau | 12 maggio | 2022 A | 12 agosto | 2022 |
 | Guyana | 10 dicembre | 1997 A | 10 marzo | 1998 |
 | Haiti | 6 aprile | 1989 A | 6 luglio | 1989 |
 | Honduras | 16 novembre | 1977 A | 16 febbraio | 1978 |
 | India | 19 aprile | 1968 | 21 luglio | 1968 |
 | Indonesia | 17 gennaio | 1977 A | 17 aprile | 1977 |
 | Iran | 5 ottobre | 1973 A | 5 gennaio | 1974 |
+| Iraq | 13 febbraio | 2025 A | 13 maggio | 2025 |
 | Irlanda | 28 agosto | 1968 | 28 novembre | 1968 |
 | Islanda | 24 giugno | 1970 | 24 settembre | 1970 |
-| Isole Cook | 21 dicembre | 2001 A | 21 marzo | 2002 |
 | Isole Marshall | 26 aprile | 1988 A | 26 luglio | 1988 |
 | Israele | 5 luglio | 1967 | 21 luglio | 1968 |
 | Italia | 19 aprile | 1968 | 21 luglio | 1968 |
@@ -480,11 +482,12 @@ Campo d’applicazione il 28 aprile 2021
 | Nauru | 7 giugno | 2018 A | 7 settembre | 2018 |
 | Nicaragua | 2 febbraio | 1994 A | 2 maggio | 1994 |
 | Nigeria | 14 novembre | 1968 A | 14 febbraio | 1969 |
-| Niue | 27 giugno | 2012 A | 27 settembre | 2012 |
 | Norvegia | 18 marzo | 1968 | 21 luglio | 1968 |
 | Nuova Zelanda | 5 febbraio | 1970 | 5 maggio | 1970 |
+| Isole Cook | 21 dicembre | 2001 A | 21 marzo | 2002 |
+| Niue | 27 giugno | 2012 A | 27 settembre | 2012 |
 | Oman | 20 agosto | 1975 A | 20 novembre | 1975 |
-| Paesi Bassi | 21 luglio | 1967 | 21 luglio | 1968 |
+| Paesi bassi | 21 luglio | 1967 | 21 luglio | 1968 |
 | Aruba | 24 dicembre | 1985 | 1° gennaio | 1986 |
 | Curaçao | 21 luglio | 1967 | 21 luglio | 1968 |
 | Parte caraibica (Bonaire, <br> Sant’Eustachio e Saba) | 21 luglio | 1967 | 21 luglio | 1968 |
@@ -528,10 +531,12 @@ Campo d’applicazione il 28 aprile 2021
 | Spagna | 1° luglio | 1968 | 1° ottobre | 1968 |
 | Sri Lanka | 10 maggio | 1974 A | 10 agosto | 1974 |
 | Stati Uniti | 17 novembre | 1966 | 21 luglio | 1968 |
+| Guam | 9 settembre | 1975 A | 9 settembre | 1975 |
+| Isole Midway, Wake, Johnston | 18 marzo | 1976 A | 18 marzo | 1976 |
+| Isole Vergini americane | 9 settembre | 1975 A | 9 settembre | 1975 |
 | Portorico | 9 settembre | 1975 A | 9 settembre | 1975 |
 | Samoa americane | 9 settembre | 1975 A | 9 settembre | 1975 |
 | Territorio sotto tutela delle Isole<br> del Pacifico | 9 settembre | 1975 A | 9 settembre | 1975 |
-| Zona del canale di Panama | 9 settembre | 1975 A | 9 settembre | 1975 |
 | Sudafrica | 14 dicembre | 1966 | 21 luglio | 1968 |
 | Sudan | 26 settembre | 1991 A | 26 dicembre | 1991 |
 | Suriname | 29 novembre | 1975 S | 25 novembre | 1975 |
@@ -562,8 +567,6 @@ Campo d’applicazione il 28 aprile 2021
 | <sup>c</sup> Dal 24 ott. al 5 gen. 1974 (data d'adesione della Repubblica popolare Cinese), la Conv. era applicabile alla sola provincia di Taiwan (come anche per le isole Penghu, Kinmen e Matsu) in virtù dell'adesione delle autorità taiwanese alla Conv. Dal 5 gen. 1974, la <br>Conv. vale per la provincia di Taiwan e anche per le isole menzionate in virtù del fatto che sono considerate parte integrante della Cina e che la Cina è diventata partita alla Conv. |  |  |  |  |
 | <sup>d</sup> 24.06.1968: Adesione della Repubblica del Vietnam. |  |  |  |  |
 | <sup>e</sup> 22.05.1990: Unificazione della Repubblica araba dello Yemen e della Repubblica democratica popolare dello Yemen che diventano la Repubblica dello Yemen. |  |  |  |  |
-
-- [tab]
 
 [^1]: No 1 lett. b del DF del 12 mar. 1968 (RU 1968 725).
 [^2]: RS 0.193.501

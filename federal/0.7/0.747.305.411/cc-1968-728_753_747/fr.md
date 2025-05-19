@@ -4,8 +4,8 @@ sr: "0.747.305.411"
 eli: "https://fedlex.data.admin.ch/eli/cc/1968/728_753_747"
 title: "Convention internationale du 5 avril 1966 sur les lignes de charge (avec annexes)"
 lang: "fr"
-version: "2021-04-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1968/728_753_747/20210428/fr/xml/fedlex-data-admin-ch-eli-cc-1968-728_753_747-20210428-fr-xml-3.xml"
+version: "2025-05-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1968/728_753_747/20250520/fr/xml/fedlex-data-admin-ch-eli-cc-1968-728_753_747-20250520-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convention<br>internationale de 1966 sur les lignes de charge
 
 Conclue à Londres le 5 avril 1966<br>Approuvée par l’Assemblée fédérale le 12 mars 1968[^1]<br>Instrument d’approbation déposé par la Suisse le 23 avril 1968<br>Entrée en vigueur pour la Suisse le 23 juillet 1968[^2]
 
-(État le 28 avril 2021)
+(État le 20 mai 2025)
 
 Les Gouvernements contractants,
 
@@ -374,7 +374,7 @@ Fait à Londres, ce cinq avril 1966.
 
 Annexes I à III
 
-Champ d’application le 28 avril 2021
+Champ d’application le 20 mai 2025
 
 | États parties | Ratification<br>Adhésion (A)<br>Déclaration de succession (S)<br>Signature sans réserve de ratification (Si) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -434,7 +434,6 @@ Champ d’application le 28 avril 2021
 | Porto Rico | 9 septembre | 1975 A | 9 septembre | 1975 |
 | Samoa américaines | 9 septembre | 1975 A | 9 septembre | 1975 |
 | Territoires sous tutelle des Îles<br> du Pacifique | 9 septembre | 1975 A | 9 septembre | 1975 |
-| Zone du canal du Panama | 9 septembre | 1975 A | 9 septembre | 1975 |
 | Éthiopie | 18 juillet | 1985 A | 18 octobre | 1985 |
 | Fidji | 29 novembre | 1972 A | 1<sup>er</sup> mars | 1973 |
 | Finlande | 15 mai | 1968 A | 15 août | 1968 |
@@ -447,17 +446,18 @@ Champ d’application le 28 avril 2021
 | Grenade | 28 juin | 2004 A | 28 septembre | 2004 |
 | Guatemala | 5 septembre | 1994 A | 5 décembre | 1994 |
 | Guinée | 19 janvier | 1981 A | 19 avril | 1981 |
+| Guinée-Bissau | 12 mai | 2022 A | 12 août | 2022 |
 | Guinée équatoriale | 24 avril | 1996 A | 24 juillet | 1996 |
 | Guyana | 10 décembre | 1997 A | 10 mars | 1998 |
 | Haïti | 6 avril | 1989 A | 6 juillet | 1989 |
 | Honduras | 16 novembre | 1977 A | 16 février | 1978 |
 | Hongrie | 25 septembre | 1973 A | 25 décembre | 1973 |
-| Îles Cook | 21 décembre | 2001 A | 21 mars | 2002 |
 | Îles Marshall | 26 avril | 1988 A | 26 juillet | 1988 |
 | Îles Salomon | 30 juin | 2004 A | 30 septembre | 2004 |
 | Inde | 19 avril | 1968 | 21 juillet | 1968 |
 | Indonésie | 17 janvier | 1977 A | 17 avril | 1977 |
 | Iran | 5 octobre | 1973 A | 5 janvier | 1974 |
+| Iraq | 13 février | 2025 A | 13 mai | 2025 |
 | Irlande | 28 août | 1968 | 28 novembre | 1968 |
 | Islande | 24 juin | 1970 | 24 septembre | 1970 |
 | Israël | 5 juillet | 1967 | 21 juillet | 1968 |
@@ -494,9 +494,10 @@ Champ d’application le 28 avril 2021
 | Nauru | 7 juin | 2018 A | 7 septembre | 2018 |
 | Nicaragua | 2 février | 1994 A | 2 mai | 1994 |
 | Nigéria | 14 novembre | 1968 A | 14 février | 1969 |
-| Nioué | 27 juin | 2012 A | 27 septembre | 2012 |
 | Norvège | 18 mars | 1968 | 21 juillet | 1968 |
 | Nouvelle-Zélande | 5 février | 1970 | 5 mai | 1970 |
+| Îles Cook | 21 décembre | 2001 A | 21 mars | 2002 |
+| Nioué | 27 juin | 2012 A | 27 septembre | 2012 |
 | Oman | 20 août | 1975 A | 20 novembre | 1975 |
 | Ouganda | 10 octobre | 2019 A | 10 janvier | 2020 |
 | Pakistan | 5 décembre | 1968 | 5 mars | 1969 |
@@ -547,7 +548,7 @@ Champ d’application le 28 avril 2021
 | Suisse | 23 avril | 1968 | 23 juillet | 1968 |
 | Suriname | 29 novembre | 1975 S | 25 novembre | 1975 |
 | Syrie | 6 février | 1975 A | 6 mai | 1975 |
-| Taïwan (Taipei chinois) <sup>c</sup> | 24 juillet | 1968 | 24 octobre | 1968 |
+| Taipei chinois (Taïwan) <sup>c</sup> | 24 juillet | 1968 | 24 octobre | 1968 |
 | Tanzanie | 28 février | 1989 A | 28 mai | 1989 |
 | Thaïlande | 30 décembre | 1992 A | 30 mars | 1993 |
 | Togo | 19 juillet | 1989 A | 19 octobre | 1989 |
