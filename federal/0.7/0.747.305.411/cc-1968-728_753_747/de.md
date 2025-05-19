@@ -4,8 +4,8 @@ sr: "0.747.305.411"
 eli: "https://fedlex.data.admin.ch/eli/cc/1968/728_753_747"
 title: "Internationales Freibord-Übereinkommen vom 5. April 1966 (mit Anlagen)"
 lang: "de"
-version: "2021-04-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1968/728_753_747/20210428/de/xml/fedlex-data-admin-ch-eli-cc-1968-728_753_747-20210428-de-xml-3.xml"
+version: "2025-05-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1968/728_753_747/20250520/de/xml/fedlex-data-admin-ch-eli-cc-1968-728_753_747-20250520-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Internationales Freibord-Übereinkommen <br>von 1966
 
 Abgeschlossen in London am 5. April 1966 <br>Von der Bundesversammlung genehmigt am 12. März 1968[^1] <br>Schweizerische Annahme‑Urkunde hinterlegt am 23. April 1968 <br>In Kraft getreten für die Schweiz am 23. Juli 1968[^2]
 
-(Stand am 28. April 2021)
+(Stand am 20. Mai 2025)
 
 Die Vertragsregierungen
 
@@ -359,7 +359,7 @@ Geschehen zu London am 5. April 1966.
 
 Anlagen I–III
 
-Geltungsbereich am 28. April 2021
+Geltungsbereich am 20. Mai 2025
 
 | Vertragsstaaten | Ratifikation <br>Beitritt (B) <br>Nachfolgeerklärung (N) <br>Unterzeichnet ohne Ratifikationsvorbehalt (U) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -409,11 +409,13 @@ Geltungsbereich am 28. April 2021
 | Griechenland | 12. Juni | 1968 | 12. September | 1968 |
 | Guatemala | 5. September | 1994 B | 5. Dezember | 1994 |
 | Guinea | 19. Januar | 1981 B | 19. April | 1981 |
+| Guinea-Bissau | 12. Mai | 2022 B | 12. August | 2022 |
 | Guyana | 10. Dezember | 1997 B | 10. März | 1998 |
 | Haiti | 6. April | 1989 B | 6. Juli | 1989 |
 | Honduras | 16. November | 1977 B | 16. Februar | 1978 |
 | Indien | 19. April | 1968 | 21. Juli | 1968 |
 | Indonesien | 17. Januar | 1977 B | 17. April | 1977 |
+| Irak | 13. Februar | 2025 B | 13. Mai | 2025 |
 | Iran | 5. Oktober | 1973 B | 5. Januar | 1974 |
 | Irland | 28. August | 1968 | 28. November | 1968 |
 | Island | 24. Juni | 1970 | 24. September | 1970 |
