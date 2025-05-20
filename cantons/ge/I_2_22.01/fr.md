@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 22.01"
 title: "Règlement d'exécution de la loi sur la restauration, le débit de boissons, l'hébergement et le divertissement"
 lang: "fr"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/249911/fr"
+version: "2025-05-21"
+source: "https://www.lexfind.ch/tolv/253032/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31995"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE I 2 22.01: Règlement d'exécution de la loi sur la restauration, le débit
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er janvier 2025
+Dernières modifications au 21 mai 2025
 
 Règlement d'exécution de la loi
 sur la restauration, le débit de
@@ -641,7 +641,7 @@ ou si des intérêts publics prépondérants l’exigent.
 14 Lorsque la direction(13) accorde l’autorisation sollicitée, elle peut assortir sa décision de conditions et charges,
 afin de garantir le respect des intérêts publics poursuivis par la loi.
 15 La décision est notifiée par écrit à l’exploitant.
-16 Dans les cas exceptionnels, et sur demande dûment motivée, la direction(13) peut rendre une décision à
+16 Dans les cas exceptionnels, et sur demande dûment motivée, la direction (13) peut rendre une décision à
 caractère provisoire notifiée par courrier postal ou par courriel. L’autorisation provisoire cesse de déployer ses
 effets à l’échéance du délai fixé par la direction(13) si elle n’est pas confirmée avant son échéance.
 17 L’autorisation d’exploiter n’est en principe pas limitée dans la durée.
@@ -670,7 +670,7 @@ Art. 33
 
 Autorisation accessoire de dérogation relative aux horaires (art. 7 de la loi)
 Forme de la requête et délais de dépôt
-1 La demande de dérogation doit être faite au moyen de la formule officielle, établie par la direction (13).
+1 La demande de dérogation doit être faite au moyen de la formule officielle, établie par la direction(13).
 2 Lorsque la demande est fondée sur l'article 7, alinéas 1 et 2, de la loi, elle doit être déposée à la direction (13)
 au moins 30 jours avant le début souhaité de l'horaire dérogatoire. La demande fondée sur l’article 7, alinéa 3,
 de la loi (dérogation en cas d'événement exceptionnel) doit être déposée au moins 7 jours avant.
@@ -749,7 +749,7 @@ l’établissement concerné.
 Procédure pour motif de décès
 6 En cas de décès de l’exploitant, le propriétaire peut requérir une autorisation d’exploiter à titre précaire.
 7 Le propriétaire dispose d’un délai de 15 jours suivant le décès de l’exploitant pour informer la direction (13) de
-son intention de requérir une autorisation d’exploiter à titre précaire. A réception, la direction (13) lui impartit un
+son intention de requérir une autorisation d’exploiter à titre précaire. A réception, la direction(13) lui impartit un
 délai pour déposer une requête.
 8 L’autorisation d’exploiter à titre précaire n’est délivrée par la direction (13) que pour une durée maximale de 3
 mois. Elle est renouvelable pour justes motifs dans les limites prévues par la loi.
@@ -763,7 +763,7 @@ b) le déplacement à l’étranger pour une durée d’au moins 3 mois continus
 11 La requête doit être déposée à la direction (13) au plus tard dans les 15 jours suivant la connaissance du motif
 de l’empêchement. Dans des circonstances exceptionnelles, et moyennant une demande dûment motivée, la
 direction(13) peut prolonger de 15 jours le délai précité.
-12 L’autorisation d’exploiter à titre précaire est délivrée par la direction(13) pour une durée maximale d’une année.
+12 L’autorisation d’exploiter à titre précaire est délivrée par la direction (13) pour une durée maximale d’une année.
 Elle est renouvelable pour justes motifs.
 Effets des décisions d’octroi, respectivement de rejet de la demande
 13 Si l’autorisation d’exploiter à titre précaire est délivrée, les autorisations accessoires dont bénéficie
@@ -1075,7 +1075,9 @@ Informations accessibles aux autorités (registre des autorisations en vigueur)
 9 L'exploitant doit tenir un registre contenant l'ensemble des autorisations en vigueur qui lui ont été délivrées
 dans le cadre de son activité, y compris celles délivrées en application de la loi sur la remise à titre gratuit et la
 vente à l'emporter de boissons alcooliques, de produits du tabac et de produits assimilés au tabac, du 17 janvier
-2020.(11)
+2020, ainsi que les autorisations et attestations d'annonce délivrées pour les jeux d'argent de petite envergure
+qui se déroulent dans ses locaux, en vertu de la loi d'application de la loi fédérale sur les jeux d'argent, du 26
+juin 2020.(15)
 10 Ce registre doit être conservé au sein de l’établissement et être accessible en tout temps aux autorités visées
 à l’article 3, alinéas 2 et 3, du présent règlement.
 11 Le registre doit être tenu à jour. Il ne doit pas contenir des documents susceptibles d’induire en erreur ou de
@@ -1104,14 +1106,13 @@ Contrôles effectués par les agents de police et autres autorités
 6 Sur demande de la direction(13), ils procèdent en outre, à des contrôles ciblés.
 7 Les compétences de contrôle attribuées aux autres autorités visées à l’article 3, alinéa 3, du présent règlement
 sont réservées.
-Art. 47
-
-Obligation de collaborer (art. 34 de la loi)
 Source SILGENEVE PUBLIC, 17
 
 rsGE I 2 22.01: Règlement d'exécution de la loi sur la restauration, le débit de boissons, ...
-1 L’exploitant doit accorder, en tout temps, aux autorités de contrôle visées à l’article 46 du présent règlement
 
+Art. 47
+Obligation de collaborer (art. 34 de la loi)
+1 L’exploitant doit accorder, en tout temps, aux autorités de contrôle visées à l’article 46 du présent règlement
 le libre accès à tous les locaux de l’établissement et tenir à leur disposition les documents mentionnés à
 l’article 45, alinéas 9 à 11, du présent règlement (registre des autorisations en vigueur).
 2 L’utilisation de tout système, notamment vidéo, permettant de prévenir le contrôle de l’autorité, est strictement
@@ -1148,10 +1149,9 @@ service du médecin cantonal et/ou l’office cantonal de l’enfance et de la j
 entreprises de divertissement public accessibles aux mineurs de moins de 16 ans (art. 46 de la loi).
 
 Chapitre I
+Art. 49
 
 Etablissements de divertissement public
-
-Art. 49
 
 Etablissements de divertissement public et restrictions d’âge
 Définition
@@ -1175,15 +1175,15 @@ a) dès 10 ans : jeux de type simulateur de sport, de vol, de moto, de voiture o
 hockey), flippers, fléchettes, billards de café, baby-foot, jeux de sport (street basket-ball, kickboxer, dancing
 stage) ou assimilés;
 b) dès 14 ans : jeux de type simulateur de tir ou assimilés, bornes arcade-vidéos, jeux à lot.(1)
-7 La loi fédérale sur les jeux de hasard et les maisons de jeu, du 18 décembre 1998, est réservée. (1)
 Source SILGENEVE PUBLIC, 18
 
 rsGE I 2 22.01: Règlement d'exécution de la loi sur la restauration, le débit de boissons, ...
+7 La loi fédérale sur les jeux de hasard et les maisons de jeu, du 18 décembre 1998, est réservée. (1)
 8 L’exploitant doit désigner, au moyen d'autocollants, les restrictions d’âge d’accès selon les types de jeux. (1)
 9 Les
 
 enfants ayant jusqu’à 2 ans de moins que l’âge de restriction peuvent accéder aux jeux, s’ils sont
-accompagnés d’une personne adulte ayant autorité sur eux.(1)
+accompagnés d’une personne adulte ayant autorité sur eux. (1)
 Art. 50
 
 Autorisations
@@ -1232,24 +1232,25 @@ l’article 54, alinéa 3, de la loi, doit être déposée à la direction (13) 
 l’événement.(8)
 3 L’autorisation d’exploiter est délivrée à l’organisateur. Elle couvre l’événement de divertissement public
 d’importance cantonale ainsi que les buvettes d’événements qui sont exploitées durant cet événement, dont
-les critères correspondent au cahier des charges imposé par la direction(13) visé à l’article 54 du présent
+les critères correspondent au cahier des charges imposé par la direction (13) visé à l’article 54 du présent
 règlement.(1)
 4 La décision de la direction(13) fixe l’horaire d’exploitation de l’événement ainsi que celui des buvettes,
-conformément au cadre défini à l’article 44 de la loi. Elle peut prévoir des restrictions liées à l’âge. (1)
+conformément au cadre défini à l’article 44 de la loi. Elle peut prévoir des restrictions liées à l’âge.(1)
 5 La loi sur les manifestations sur le domaine public, du 26 juin 2008, et son règlement d’exécution, du 15
 octobre 2008, sont réservés.(1)
 Art. 54
 Cahier des charges relatif aux buvettes d’événements (art. 55, al. 2, de la loi)
 1 La direction(13) établit le cahier des charges des buvettes exploitées durant les événements de divertissement
 public d'importance cantonale. Celui-ci prescrit des standards minimums de qualité.
-2 Il peut notamment prévoir l’obligation de proposer une offre de restauration incluant des produits du terroir
-et/ou interdire le débit de boissons alcooliques afin de protéger la santé publique ou d’éviter des troubles à
-l’ordre public.
+
 Source SILGENEVE PUBLIC, 19
 
 rsGE I 2 22.01: Règlement d'exécution de la loi sur la restauration, le débit de boissons, ...
-3 Pour la sélection des buvettes d’événements, l’organisateur s’assure que les candidats réalisent les critères
+2 Il peut notamment prévoir l’obligation de proposer une offre de restauration incluant des produits du terroir
 
+et/ou interdire le débit de boissons alcooliques afin de protéger la santé publique ou d’éviter des troubles à
+l’ordre public.
+3 Pour la sélection des buvettes d’événements, l’organisateur s’assure que les candidats réalisent les critères
 fixés dans le cahier des charges, ont pris connaissance des conditions d’exploitation et les respectent.
 4 Le cahier des charges fait partie intégrante de l’autorisation d’exploiter.
 Art. 55
@@ -1272,7 +1273,7 @@ c) une animation musicale est programmée;
 d) des débits de boissons alcooliques sont prévus lors de l’événement.
 2 Pour que l’autorisation d’exploiter puisse être délivrée par la direction (13), l’organisateur doit produire dans le
 délai prévu à l’article 53, alinéa 2, du présent règlement un concept de prévention, préalablement validé par le
-service du médecin cantonal. Le concept de prévention est une condition d’octroi de l’autorisation sollicitée.(1)
+service du médecin cantonal. Le concept de prévention est une condition d’octroi de l’autorisation sollicitée. (1)
 3 La demande de validation doit parvenir au service du médecin cantonal 60 jours au moins avant la date prévue
 de l’événement.
 4 Pour établir son concept de prévention, l’organisateur peut se baser sur la documentation mise à sa disposition
@@ -1289,7 +1290,7 @@ l’événement sous peine de sanctions fondées sur la loi.
 8 Le contrôle du déploiement prévu est délégué au service du médecin cantonal. Celui-ci peut requérir la
 collaboration des autres autorités. Lorsque le service du médecin cantonal doit suppléer aux défaillances de
 l’organisateur, il lui facture son intervention conformément au tarif horaire figurant à l’article 1, lettre n, chiffre 2,
-du règlement fixant les émoluments perçus par le département chargé de la santé (9), du 22 août 2006. Les frais
+du règlement fixant les émoluments perçus par le département chargé de la santé(9), du 22 août 2006. Les frais
 résultant de l’exécution forcée ou du recours à des tiers sont réservés.
 Mesures contre le bruit (art. 1, al. 4, de la loi)
 9 Pour les événements à forte incidence sonore, un concept de prévention garantissant le respect des normes
@@ -1298,7 +1299,7 @@ a) l’animation musicale prévue a lieu en milieu urbain, en plein air et l’h
 fixé au-delà de 24 h 00;
 b) l’animation musicale prévue a lieu en milieu urbain, en plein air et est programmée sur une durée de plus
 de 2 jours.
-10 Pour que l’autorisation d’exploiter puisse être délivrée par la direction (13), l’organisateur doit produire dans le
+10 Pour que l’autorisation d’exploiter puisse être délivrée par la direction(13), l’organisateur doit produire dans le
 délai prévu à l’article 53, alinéa 2, du présent règlement un concept de prévention, préalablement validé par le
 service de l’air, du bruit et des rayonnements non ionisants. Le concept de prévention est une condition d’octroi
 de l’autorisation sollicitée.(1)
@@ -1309,7 +1310,6 @@ Art. 57
 
 Emoluments et taxes
 Disposition générale
-
 Source SILGENEVE PUBLIC, 20
 
 rsGE I 2 22.01: Règlement d'exécution de la loi sur la restauration, le débit de boissons, ...
@@ -1329,7 +1329,7 @@ l'obtention du diplôme.
 5 Les émoluments visés à l’article 58, alinéa 2, lettres c et d, du présent règlement (dispense d’examens,
 réclamation en rapport avec les examens) doivent être versés avant le dépôt de la demande, respectivement
 de la réclamation. La facture est mise à la charge du demandeur.
-6 Les taxes annuelles visées à l’article 59 du présent règlement sont exigibles dès le 1 er janvier de l’année civile
+6 Les taxes annuelles visées à l’article 59 du présent règlement sont exigibles dès le 1er janvier de l’année civile
 en cours, sous réserve de l’article 59C, alinéa 2, de la loi. La facture est mise à la charge de l'exploitant
 propriétaire de l’entreprise. Lorsque l'exploitant n'est pas le propriétaire de l’entreprise, tous deux répondent
 solidairement du paiement (art. 59B de la loi).
@@ -1337,7 +1337,7 @@ solidairement du paiement (art. 59B de la loi).
 sommation avant poursuite de 60 francs au plus.
 8 La créance de la direction(13) est productive d'intérêts au taux légal à partir de la date d'échéance du bordereau;
 elle se prescrit par 5 ans à compter de sa notification.
-9 La facture définitive de la direction (13) vaut titre de mainlevée définitive au sens de l’article 80, alinéa 2, chiffre
+9 La facture définitive de la direction(13) vaut titre de mainlevée définitive au sens de l’article 80, alinéa 2, chiffre
 2, de la loi fédérale sur la poursuite pour dettes et la faillite, du 11 avril 1889.
 10 La direction(13) peut en outre refuser d'entrer en matière sur une demande lorsque le demandeur est débiteur
 de la direction(13) d’une créance impayée.
@@ -1474,13 +1474,13 @@ règlement).
 3 Les buvettes associatives au sens de l’article 3, lettre k, de la loi ne sont pas soumises à la taxe d'exploitation.
 4 Les établissements autorisés en qualité de buvettes associatives qui font l’objet, dans l’année en cours, d’une
 décision de l’administration fédérale des contributions constatant leur assujettissement à la taxe sur la valeur
-ajoutée sont tenus de s’acquitter de la taxe annuelle d’exploitation avec effet rétroactif au 1 er janvier de ladite
+ajoutée sont tenus de s’acquitter de la taxe annuelle d’exploitation avec effet rétroactif au 1er janvier de ladite
 année.
 5 Les établissements voués au divertissement public ainsi que les buvettes d'événements au sens du titre III de
 la loi et du présent règlement ne sont pas soumis à la taxe annuelle d’exploitation.
 6 Pour bénéficier de la taxe préférentielle, les solutions d'hébergement visées à l'alinéa 1, lettre b, chiffre 6, ne
 peuvent comporter plus de 50 chambres. A défaut, l'alinéa 1, lettre b, chiffre 5, s'applique. (4)
-7 La loi sur le tourisme, du 24 juin 1993, et son règlement d’application, du 22 décembre 1993, sont réservés.(4)
+7 La loi sur le tourisme, du 24 juin 1993, et son règlement d’application, du 22 décembre 1993, sont réservés. (4)
 
 Titre V
 Art. 60
@@ -1500,7 +1500,7 @@ Obligation de suivre une formation complémentaire
 2 La direction(13) détermine la formation complémentaire qui doit être suivie par l’exploitant, en lien avec le
 domaine dans lequel l’infraction a été commise, parmi les sujets des épreuves mentionnées à l’article 24 du
 présent règlement.
-3 L’exploitant dispose d’une année pour faire parvenir à la direction(13) la preuve que la formation a été suivie
+3 L’exploitant dispose d’une année pour faire parvenir à la direction (13) la preuve que la formation a été suivie
 avec succès, sous peine de faire l’objet des mesures prévues à l’article 63, alinéa 1, lettres b et c, de la loi.
 
 Titre VI
@@ -1577,12 +1577,12 @@ Infractions commises sous l’empire de l’ancienne législation
 Modifications du 16 décembre 2020
 6 Les candidats qui n'ont pas rempli les conditions de réussite aux examens, sans avoir, au 1 er janvier 2021,
 épuisé leurs tentatives, respectivement le délai cadre prévu, disposent de 3 tentatives supplémentaires qu'ils
-peuvent faire valoir dans un délai de 6 sessions consécutives, à compter du 1 er janvier 2021.(10)
+peuvent faire valoir dans un délai de 6 sessions consécutives, à compter du 1er janvier 2021.(10)
 7 Les candidats ayant obtenu la note minimale de 4 aux épreuves couvrant l'ensemble d'un thème au sens de
 l'article 24, alinéa 1, du présent règlement peuvent obtenir une équivalence pour le thème en question. Les
-autres notes obtenues supérieures à 4 qui ne couvrent que partiellement un thème sont caduques.(10)
+autres notes obtenues supérieures à 4 qui ne couvrent que partiellement un thème sont caduques. (10)
 8 Seules les dispenses permettant de couvrir l'ensemble d'un thème peuvent être prises en considération. Les
-dispenses délivrées avant le 1er janvier 2021 ne remplissant pas cette condition sont caduques.(10)
+dispenses délivrées avant le 1er janvier 2021 ne remplissant pas cette condition sont caduques. (10)
 
 RSG
 
@@ -1696,9 +1696,12 @@ phr. 1, 33/6, 33/7, 33/8, 33/12, 33/15,
 62/5, 65/1, 65/2, 65/3, 65/4)
 14. n.t. : 31/7g, 35/10, 48/2, 52/2
 18.12.2024
+15. n.t. : 45/9
+14.05.2025
 
 07.05.2024
 
 01.01.2025
+21.05.2025
 
 Source SILGENEVE PUBLIC, 25
