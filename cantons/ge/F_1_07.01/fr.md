@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 07.01"
 title: "Règlement sur les agents de la police municipale"
 lang: "fr"
-version: "2024-05-22"
-source: "https://www.lexfind.ch/tolv/239526/fr"
+version: "2025-05-21"
+source: "https://www.lexfind.ch/tolv/253035/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31839"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE F 1 07.01: Règlement sur les agents de la police municipale (RAPM)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 22 mai 2024
+Dernières modifications au 21 mai 2025
 
 Règlement sur les agents de la
 police municipale
@@ -135,7 +135,7 @@ j) loi sur l'interdiction de fumer dans les lieux publics, du 22 janvier 2009, e
 k) règlement sur la protection contre le bruit et les vibrations, du 12 février 2003;(13)
 l) loi sur la gestion des déchets, du 20 mai 1999, et son règlement d'application;(13)
 m) loi sur l'énergie, du 18 septembre 1986;(13)
-n) règlement d’application de la loi sur la police rurale, du 25 avril 2018; (14)
+n) règlement d’application de la loi sur la police rurale, du 25 avril 2018;(14)
 o) règlement d'application de la loi fédérale sur les épizooties, du 11 novembre 2020;(17)
 p) loi sur les chiens, du 18 mars 2011, et son règlement d'application, du 27 juillet 2011, et règlement de la
 fourrière cantonale, du 2 mai 1990;(13)
@@ -147,7 +147,9 @@ rsGE F 1 07.01: Règlement sur les agents de la police municipale (RAPM)
 r) règlement de la plage publique des Eaux-Vives, du 29 mai 2019;(15)
 s) loi sur les forêts, du 20 mai 1999, articles 16, 17, alinéa 3, 19 à 23, 40 et 41;(20)
 t) règlement d'application de la loi sur les forêts, du 18 septembre 2019, articles 20, 22, 23, 25, 26, 40 et
-44.(20)
+44;(20)
+u) loi d'application de la loi fédérale sur les jeux d'argent, du 26 juin 2020, et son règlement d'application, du
+14 mai 2025.(21)
 Art. 9(20) Droit fédéral
 1 Les agentes et agents de la police municipale sont habilités à traiter les délits et contraventions :
 a) à la loi fédérale sur la circulation routière, du 19 décembre 1958;
@@ -207,17 +209,17 @@ d) de la cheffe ou du chef de l'unité de proximité de la police;
 e) de 3 magistrates ou magistrats communaux désignés par l’Association des communes genevoises;
 f) d’une agente ou d’un agent issu des rangs d'une police municipale, désigné par l’Association des
 communes genevoises;
-g) de la conseillère administrative ou du conseiller administratif chargé du département chargé de la sécurité
-de la Ville de Genève;
 Source SILGENEVE PUBLIC, 3
 
 rsGE F 1 07.01: Règlement sur les agents de la police municipale (RAPM)
+g) de la conseillère administrative ou du conseiller administratif chargé du département chargé de la sécurité
+de la Ville de Genève;
 h) de la cheffe ou du chef de la police municipale de la Ville de Genève.
 Art. 15
 Organisation
 1 La présidence et la vice-présidence de la commission sont assurées, en alternance, par la conseillère ou le
 conseiller d’Etat chargé du département, respectivement par une magistrate ou un magistrat communal désigné
-par ses pairs au sein de la commission. La commission organise son fonctionnement.(20)
+par ses pairs au sein de la commission. La commission organise son fonctionnement. (20)
 2 Les séances de la commission ne sont pas publiques.
 Art. 16
 Rôle
@@ -275,8 +277,6 @@ Modifications :
 12. n.t. : rectification selon 7C/1, B 2 05 (12)
 13. n.t. : 8/a, 8/b; a. : 8/c (d. : 8/d-s >> 8/c-q)
 14. n.t. : 8/n
-15. n. : 8/r
-16. n.t. : 8/f
 
 Date
 d'adoption
@@ -309,8 +309,6 @@ vigueur
 15.04.2017
 20.12.2017
 25.04.2018
-29.05.2019
-06.11.2019
 
 23.04.2014
 01.09.2015
@@ -321,26 +319,35 @@ vigueur
 15.04.2017
 01.01.2018
 01.05.2018
-22.06.2019
-15.01.2020
 Source SILGENEVE PUBLIC, 4
 
 rsGE F 1 07.01: Règlement sur les agents de la police municipale (RAPM)
+15. n. : 8/r
+16. n.t. : 8/f
 17. n.t. : 8/o
 18. n.t. : 8/i
 19. n. : 9/1e
 20. n. : 8/s, 8/t;
 n.t. : 8 phr. 1, 9, 14, 15/1;
 a. : 15/3
+21. n. : 8/u
 
+29.05.2019
+06.11.2019
 11.11.2020
 03.02.2021
 15.03.2023
 15.05.2024
 
+22.06.2019
+15.01.2020
 18.11.2020
 10.02.2021
 22.03.2023
 22.05.2024
+
+14.05.2025
+
+21.05.2025
 
 Source SILGENEVE PUBLIC, 5
