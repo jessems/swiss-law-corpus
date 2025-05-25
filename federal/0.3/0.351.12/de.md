@@ -4,8 +4,8 @@ sr: "0.351.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/46"
 title: "Zweites Zusatzprotokoll vom 8. November 2001 zum Europäischen Übereinkommen über die Rechtshilfe in Strafsachen"
 lang: "de"
-version: "2022-04-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/46/20220422/de/xml/fedlex-data-admin-ch-eli-cc-2005-46-20220422-de-xml-2.xml"
+version: "2025-05-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/46/20250526/de/xml/fedlex-data-admin-ch-eli-cc-2005-46-20250526-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Ratifikationsurkunde von der Schweiz hinterlegt am 4. Oktober 2004
 
 Inkrafttreten für die Schweiz am 1. Februar 2005
 
-(Stand am 22. April 2022)
+(Stand am 26. Mai 2025)
 
 Die Mitgliedstaaten des Europarats,
 
@@ -495,7 +495,7 @@ Geschehen zu Strassburg, am 8. November 2001, in englischer und französischer S
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 22. April 2022
+Geltungsbereich am 26. Mai 2025
 
 | Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -518,6 +518,7 @@ Geltungsbereich am 22. April 2022
 | Lettland* | 30. März | 2004 | 1. Juli | 2004 |
 | Liechtenstein<sup>*</sup> | 25. September | 2020 | 1. Januar | 2021 |
 | Litauen* | 6. April | 2004 | 1. August | 2004 |
+| Luxemburg* | 21. Januar | 2021 | 1. Februar | 2022 |
 | Malta* | 12. April | 2012 | 1. August | 2012 |
 | Moldau<sup>*</sup> | 8. August | 2013 | 1. Dezember | 2013 |
 | Montenegro* | 20. Oktober | 2008 | 1. Februar | 2009 |
@@ -541,7 +542,7 @@ Geltungsbereich am 22. April 2022
 | Ungarn | 9. Januar | 2018 | 1. Mai | 2018 |
 | Vereinigtes Königreich* | 30. Juni | 2010 | 1. Oktober | 2010 |
 | Zypern<sup>*</sup> | 12. Februar | 2015 | 1. Juni | 2015 |
-| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite des Europarates: www.coe.int > Deutsch > Mehr > Vertragsbüro > Gesamtverzeichnis eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
+| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite des Europarats: https://conventions.coe.int eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
 
 Erklärungen
 
@@ -569,7 +570,7 @@ Die Schweiz erklärt, dass als schweizerische Justizbehörden im Sinne des Über
 - – das Bundesamt für Justiz,
 - – die nach kantonalem oder eidgenössischem Recht mit der Instruktion von Straffällen betrauten, zur Ausstellung von Strafbefehlen ermächtigten oder Entscheide in Verfahren strafrechtlicher Angelegenheiten fällenden Behörden.
 
-Das genaue Verzeichnis der schweizerischen Justizbehörden ist unter folgender Internetadresse abrufbar: <br>https://www.rhf.admin.ch/dam/rhf/de/data/strafrecht/behoerden/direktverkehr-d.pdf.download.pdf/direktverkehr-d.pdf
+Das genaue Verzeichnis der schweizerischen Justizbehörden ist unter folgender Internetadresse abrufbar: <br>www.rhf.admin.ch/de/behoerden-strafsachen
 
 Art. 17 Abs. 4 (Grenzüberschreitende Observation)
 
@@ -607,9 +608,9 @@ Art. 27 (Verwaltungsbehörden)
 
 Die Schweiz erklärt, dass als schweizerische Verwaltungsbehörden nach Artikel 1 Absatz 3 des Übereinkommens die Amtsstellen des Bundes und der Kantone gelten, die nach kantonalem oder eidgenössischem Recht strafbare Handlungen verfolgen und nach Abschluss der Untersuchung die Eröffnung eines Gerichtsverfahrens beantragen können, das zu einer strafrechtlichen Verurteilung führen kann.
 
-Erklärung der Schweiz vom 1.2.2022 als Reaktion auf die Erklärungen der Teilnehmerstaaten der Europäischen Staatsanwaltschaft zur Benennung der Europäischen Staatsanwaltschaft als Justizbehörde*[^11]*
+Erklärung der Schweiz vom 1.2.2022 als Reaktion auf die Erklärungen der Teilnehmerstaaten der Europäischen Staatsanwaltschaft zur Benennung der Europäischen Staatsanwaltschaft als Justizbehörde[^11]
 
-Der englische und französische Text der Schweizer Erklärung ist auf der Website des Europarates unter http://conventions.coe.int abrufbar oder bei der Direktion für Völkerrecht (DV), Sektion Staatsverträge, 3003 Bern, erhältlich.
+Die französischen und englischen Texte können auf der Internetseite des Europarats: https://conventions.coe.int eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 
 [^1]: AS 2005 331
 [^2]: SR 0.192.030

@@ -4,14 +4,14 @@ sr: "0.351.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/46"
 title: "Secondo Protocollo addizionale dell' 8 novembre 2001 alla Convenzione europea di assistenza giudiziaria in materia penale"
 lang: "it"
-version: "2022-04-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/46/20220422/it/xml/fedlex-data-admin-ch-eli-cc-2005-46-20220422-it-xml-2.xml"
+version: "2025-05-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/46/20250526/it/xml/fedlex-data-admin-ch-eli-cc-2005-46-20250526-it-xml-3.xml"
 format: "akn"
 ---
 
 0.351.12
 
-RU **2005** 333; FF **2003** 2789
+<sup></sup>RU **2005** 333; FF **2003** 2789
 
 Traduzione
 
@@ -19,7 +19,7 @@ Secondo Protocollo addizionale<br>alla Convenzione europea di assistenza giudizi
 
 Concluso a Strasburgo l’8 novembre 2001<br>Approvato dall’Assemblea federale il 19 marzo 2004[^1]<br>Strumento di ratifica depositato dalla Svizzera il 4 ottobre 2004<br>Entrato in vigore per la Svizzera il 1° febbraio 2005
 
-(Stato 22 aprile 2022)
+(Stato 26 maggio 2025)
 
 Gli Stati membri del Consiglio d’Europa,
 
@@ -495,9 +495,9 @@ Fatto a Strasburgo, l’8 novembre 2001, nelle lingue francese e inglese, i cui 
 
 (Seguono le firme)
 
-Campo d’applicazione il 22 aprile 2022
+Campo d’applicazione il 26 maggio 2025
 
-| Stati partecipanti | Ratifica Adesione (A) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Albania | 20 giugno | 2002 | 1° gennaio | 2004 |
 | Armenia<sup>*</sup> | 8 dicembre | 2010 | 1° aprile | 2011 |
@@ -521,6 +521,7 @@ Campo d’applicazione il 22 aprile 2022
 | Lettonia<sup>*</sup> | 30 marzo | 2004 | 1° luglio | 2004 |
 | Liechtenstein<sup>*</sup> | 25 settembre | 2020 | 1° gennaio | 2021 |
 | Lituania<sup>*</sup> | 6 aprile | 2004 | 1° agosto | 2004 |
+| Lussemburgo<sup>*</sup> | 21 gennaio | 2021 | 1° febbraio | 2022 |
 | Macedonia del Nord<sup>*</sup> | 16 dicembre | 2008 | 1° aprile | 2009 |
 | Malta<sup>*</sup> | 12 aprile | 2012 | 1° agosto | 2012 |
 | Moldova<sup>*</sup> | 8 agosto | 2013 | 1° dicembre | 2013 |
@@ -541,7 +542,7 @@ Campo d’applicazione il 22 aprile 2022
 | Turchia<sup>*</sup> | 11 luglio | 2016 | 1° novembre | 2016 |
 | Ucraina<sup>*</sup> | 14 settembre | 2011 | 1° gennaio | 2012 |
 | Ungheria | 9 gennaio | 2018 | 1° maggio | 2018 |
-| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet del Consiglio d’Europa: www.coe.int > Explorer > Bureau des Traités > Liste complète, oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.. |  |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in francese e inglese può essere consultato sul sito Internet del Consiglio d’Europa: https://conventions.coe.int oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
 
 Dichiarazioni
 
@@ -569,7 +570,7 @@ La Svizzera dichiara che le autorità seguenti sono considerate autorità giudiz
 - – l’Ufficio federale di giustizia;
 - – le autorità abilitate dal diritto cantonale o federale a istruire cause penali, a emettere decreti d’accusa e a prendere decisioni in un procedimento connesso a una causa penale.
 
-L’elenco dettagliato delle autorità giudiziarie svizzere può essere consultato al seguente sito Internet: https://www.rhf.admin.ch/dam/rhf/it/data/strafrecht/behoerden/direktverkehr-i.pdf.download.pdf/direktverkehr-i.pdf
+L’elenco dettagliato delle autorità giudiziarie svizzere può essere consultato al seguente sito Internet: www.rhf.admin.ch/it/autorita-diritto-penale
 
 Art. 17 par. 4 (Osservazione transfrontaliera)
 
