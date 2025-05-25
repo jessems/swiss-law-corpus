@@ -4,14 +4,14 @@ sr: "0.351.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/46"
 title: "Deuxième Protocole additionnel du 8 novembre 2001 à la Convention européenne d'entraide judiciaire en matière pénale"
 lang: "fr"
-version: "2022-04-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/46/20220422/fr/xml/fedlex-data-admin-ch-eli-cc-2005-46-20220422-fr-xml-2.xml"
+version: "2025-05-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/46/20250526/fr/xml/fedlex-data-admin-ch-eli-cc-2005-46-20250526-fr-xml-3.xml"
 format: "akn"
 ---
 
 0.351.12
 
-RO **2005** 333; FF **2003** 2873
+<sup></sup>RO **2005** 333; FF **2003** 2873
 
 Texte original
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 4 octobre 2004
 
 Entré en vigueur pour la Suisse le 1<sup>er</sup> février 2005
 
-(Etat le 22 avril 2022)
+(État le 26 mai 2025)
 
 Les États membres du Conseil de l’Europe,<br>signataires du présent Protocole,
 
@@ -495,7 +495,7 @@ Fait à Strasbourg, le 8 novembre 2001, en français et en anglais, les deux tex
 
 (Suivent les signatures)
 
-Champ d’application le 22 avril 2022
+Champ d’application le 26 mai 2025
 
 | États parties | Ratification Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -522,6 +522,7 @@ Champ d’application le 22 avril 2022
 | Lettonie* | 30 mars | 2004 | 1<sup>er</sup> juillet | 2004 |
 | Liechtenstein<sup>*</sup> | 25 septembre | 2020 | 1<sup>er</sup> janvier | 2021 |
 | Lituanie* | 6 avril | 2004 | 1<sup>er</sup> août | 2004 |
+| Luxembourg* | 21 janvier | 2021 | 1<sup>er</sup> février | 2022 |
 | Macédoine du Nord* | 16 décembre | 2008 | 1<sup>er</sup> avril | 2009 |
 | Malte<sup>*</sup> | 12 avril | 2012 | 1<sup>er</sup> août | 2012 |
 | Moldova<sup>*</sup> | 8 août | 2013 | 1<sup>er</sup> décembre | 2013 |
@@ -541,7 +542,7 @@ Champ d’application le 22 avril 2022
 | Suisse* | 4 octobre | 2004 | 1<sup>er</sup> février | 2005 |
 | Turquie* | 11 juillet | 2016 | 1<sup>er</sup> novembre | 2016 |
 | Ukraine* | 14 septembre | 2011 | 1<sup>er</sup> janvier | 2012 |
-| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO, à l’exception de celles de la Suisse. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet du Conseil de l’Europe: www.coe.int > Explorer > Bureau des Traités > Liste complète, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
+| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO, à l’exception de celles de la Suisse. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet du Conseil de l’Europe: https://conventions.coe.int ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
 
 Réserves et déclarations
 
@@ -551,9 +552,9 @@ Art. 4 (Voies de communication)
 
 La Suisse déclare que l’Office fédéral de la justice du Département fédéral de justice et police, à Berne, est l’autorité centrale compétente, au sens de l’art. 4 (et 15 de la Convention), pour adresser et recevoir:
 
-- – les demandes d’entraide judiciaire, sauf si la demande est présentée directement à l’autorité compétente de l’État requis selon l’art. 4, par. 1, 3 et 4;
-- – les demandes de transfèrement temporaire de personnes détenues selon l’art. 4, par. 2;
-- – les demandes d’extraits du casier judiciaire, selon l’art. 4, par. 5.
+- les demandes d’entraide judiciaire, sauf si la demande est présentée directement à l’autorité compétente de l’État requis selon l’art. 4, par. 1, 3 et 4;
+- les demandes de transfèrement temporaire de personnes détenues selon l’art. 4, par. 2;
+- les demandes d’extraits du casier judiciaire, selon l’art. 4, par. 5.
 
 Lorsqu’en cas d’urgence, une demande d’entraide judiciaire est présentée directement à l’autorité compétente de l’État requis, une copie de la demande et de la réponse doit être communiquée à l’Office fédéral de la justice.
 
@@ -563,25 +564,25 @@ Art. 6 (Autorités judiciaires)
 
 La Suisse déclare que les autorités suivantes sont considérées comme autorités judiciaires suisses aux fins de la Convention et du Protocole:
 
-- – les tribunaux, leurs cours, chambres ou sections;
-- – le Ministère public (Procureur général) de la Confédération;
-- – les juges d’instructions fédéraux;
-- – l’Office fédéral de la justice;
-- – les autorités habilitées par le droit cantonal ou fédéral à instruire des affaires pénales, à décerner des mandats de répression et à prendre des décisions dans une procédure liée à une cause pénale.
+- les tribunaux, leurs cours, chambres ou sections;
+- le Ministère public (Procureur général) de la Confédération;
+- les juges d’instructions fédéraux;
+- l’Office fédéral de la justice;
+- les autorités habilitées par le droit cantonal ou fédéral à instruire des affaires pénales, à décerner des mandats de répression et à prendre des décisions dans une procédure liée à une cause pénale.
 
-La liste détaillée des autorités judiciaires suisses peut être consultée en ligne à l’adresse suivante: https://www.rhf.admin.ch/dam/rhf/fr/data/strafrecht/behoerden/direktverkehr-f.pdf.download.pdf/direktverkehr-f.pdf
+La liste détaillée des autorités judiciaires suisses peut être consultée en ligne à l’adresse suivante: www.rhf.admin.ch/fr/autorites-droit-penal
 
 Art. 17, par. 4 (Observation transfrontalière)
 
 La Suisse déclare que les autorités suivantes sont compétentes pour exécuter les demandes au titre de l’art. 17:
 
-- – l’Office fédéral de la police, à Berne;
-- – les commandements de la police des cantons.
+- l’Office fédéral de la police, à Berne;
+- les commandements de la police des cantons.
 
 Les demandes présentées à la Suisse au titre de l’art. 17, par. 1 et 2, doivent être adressées:
 
-- – aux autorités de poursuite pénale de la Confédération, ou
-- – aux autorités de poursuite pénale du canton sur le territoire duquel interviendra probablement le franchissement de la frontière.
+- aux autorités de poursuite pénale de la Confédération, ou
+- aux autorités de poursuite pénale du canton sur le territoire duquel interviendra probablement le franchissement de la frontière.
 
 En cas de doute, les demandes présentées au titre de l’art. 17, par. 1, peuvent être adressées à l’Office fédéral de la justice, à Berne, et celles présentées au titre de l’art. 17, par. 2, à l’Office fédéral de la police, à Berne.
 
@@ -589,25 +590,25 @@ Art. 18, par. 4 (Livraison surveillée)
 
 La Suisse déclare que les autorités suivantes sont compétentes pour exécuter les demandes au titre de l’art. 18:
 
-- – les autorités de poursuite pénale de la Confédération;
-- – les autorités de poursuite pénale du canton sur le territoire duquel le transport commence.
+- les autorités de poursuite pénale de la Confédération;
+- les autorités de poursuite pénale du canton sur le territoire duquel le transport commence.
 
 Art. 19, par. 4 (Enquêtes discrètes)
 
 La Suisse déclare que les autorités suivantes sont compétentes pour exécuter les demandes au titre de l’art. 19:
 
-- – le Ministère public (Procureur général) de la Confédération et les juges d’instruction fédéraux;
-- – les autorités de poursuite pénale du canton sur le territoire duquel l’enquête transfrontalière commence.
+- le Ministère public (Procureur général) de la Confédération et les juges d’instruction fédéraux;
+- les autorités de poursuite pénale du canton sur le territoire duquel l’enquête transfrontalière commence.
 
 Art. 26, par. 5 (Protection des données)
 
 La Suisse exige que les données à caractère personnel qu’elle transmet à une autre Partie aux fins citées à l’art. 26, par. 1, let. a et b, ne puissent être utilisées sans le consentement de la personne concernée qu’avec l’accord de l’Office fédéral de la justice aux fins d’une procédure pour laquelle la Suisse aurait pu, selon les termes de la Convention ou du Protocole, refuser ou limiter la transmission ou l’utilisation de données à caractère personnel.
 
-Art. 27 (Autorités administratives)*[^7]*
+Art. 27 (Autorités administratives)[^7]
 
 La Suisse déclare que sont considérées comme autorités administratives suisses au sens de l’art. 1, par. 3, de la Convention les services administratifs de la Confédération et des cantons qui, en vertu du droit fédéral ou cantonal, peuvent poursuivre des infractions et qui sont habilités, lorsque l’enquête est terminée, à demander l’ouverture d’une procédure judiciaire pouvant déboucher sur une condamnation pénale.
 
-Déclaration suisse du 1.2.2022 en réaction aux déclarations des États participants au Parquet européen relatives à la désignation de ce dernier comme autorité judiciaire*[^8]*<br>Les textes en français et en anglais de la déclaration suisse peuvent être consultés à l’adresse du site Internet du Conseil de l’Europe: http://conventions.coe.int ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
+Déclaration suisse du 1.2.2022 en réaction aux déclarations des États participants au Parquet européen relatives à la désignation de ce dernier comme autorité judiciaire[^8]<br>Les textes en français et en anglais de la déclaration suisse peuvent être consultés à l’adresse du site Internet du Conseil de l’Europe: http://conventions.coe.int ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
 
 [^1]: RO 2005 331
 [^2]: RS 0.192.030
