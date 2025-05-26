@@ -3,100 +3,72 @@ jurisdiction: "NE"
 number: "410.517.1"
 title: "Arrêté concernant la libération de la scolarité obligatoire"
 lang: "fr"
-version: "2024-03-01"
-source: "https://www.lexfind.ch/tolv/238535/fr"
+version: "2025-05-27"
+source: "https://rsn.ne.ch/DATA/program/books/rsne/htm/410.517.1.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11482"
-format: "pdf"
+format: "portal-html"
 ---
 
-410.517.1
-21
-février
-1990
+21 février 1990
 
-Arrêté
-concernant la libération de la scolarité obligatoire
+Arrêté concernant la libération de la scolarité obligatoire
 
-Etat au
-1er mars 2024
+[^1]
+
+Etat au 27 mai 2025
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi sur l'organisation scolaire, du 28 mars 19841);
-sur la proposition du conseiller d'Etat, chef du département de l'Instruction
-publique,
+
+vu la loi sur l'organisation scolaire, du 28 mars 1984[^2];
+
+sur la proposition du conseiller d'Etat, chef du département de l'Instruction publique,
+
 arrête:
 
-I. Principes
-Principe général
+# I. Principes
 
-Article premier2) Tout-e élève est tenu-e de fréquenter la scolarité obligatoire
-durant 11 années complètes sous réserve des exceptions suivantes.
+###### Article premier[^3] Principe général
 
-Avancement en
-cours de scolarité
-obligatoire
+Tout-e élève est tenu-e de fréquenter la scolarité obligatoire durant 11 années complètes sous réserve des exceptions suivantes.
 
-Art. 23) Les élèves bénéficiant d’avancement en cours de scolarité peuvent
-effectuer l'ensemble de leur scolarité au cours de 10 années complètes.
+###### Art. 2[^4] Avancement en cours de scolarité obligatoire
 
-Intégration en
-scolarité
-neuchâteloise
+Les élèves bénéficiant d’avancement en cours de scolarité peuvent effectuer l'ensemble de leur scolarité au cours de 10 années complètes.
 
-Art. 34) Les élèves intégré-e-s en scolarité neuchâteloise avec un avancement
-d'un an en vertu des dispositions relatives à l'arrêté relatif à l'intégration d'un
-élève externe dans la scolarité obligatoire, du 20 mai 2015, peuvent effectuer
-l'ensemble de leur scolarité au cours de 10 années complètes.
+###### Art. 3[^5] Intégration en scolarité neuchâteloise
 
-Limite en vertu de
-l'âge des élèves
+Les élèves intégré-e-s en scolarité neuchâteloise avec un avancement d'un an en vertu des dispositions relatives à l'arrêté relatif à l'intégration d'un élève externe dans la scolarité obligatoire, du 20 mai 2015, peuvent effectuer l'ensemble de leur scolarité au cours de 10 années complètes.
 
-Art. 45) Au plus tard, les élèves sont libéré-e-s de la scolarité obligatoire au
-terme de l'année scolaire au cours de laquelle elles ou ils atteignent 16 ans
-révolus.
+###### Art. 4[^6] Limite en vertu de l'âge des élèves
 
-12e ou 13e année
-de scolarité
+Au plus tard, les élèves sont libéré-e-s de la scolarité obligatoire au terme de l'année scolaire au cours de laquelle elles ou ils atteignent 16 ans révolus.
 
-Art. 56) L'article 24 de la loi sur l'organisation scolaire est réservé.
+###### Art. 5[^7] 12<sup>e</sup> ou 13<sup>e</sup> année de scolarité
 
-II. Dispositions finales
-Abrogation
+L'article 24 de la loi sur l'organisation scolaire est réservé.
 
-Art. 6 L'arrêté concernant la libération anticipée d'élèves en cours de scolarité
-obligatoire, du 2 juin 19867), est abrogé.
+# II. Dispositions finales
 
-Entrée en vigueur
+###### Art. 6 Abrogation
 
-Art. 7 Le présent arrêté entre en vigueur au début de l'année scolaire 19901991.
+L'arrêté concernant la libération anticipée d'élèves en cours de scolarité obligatoire, du 2 juin 1986[^8], est abrogé.
 
-RLN XIV 450
-1) RSN 410.10
-2) Teneur selon A du 13 décembre 2023 (FO 2023 N° 50) avec effet au 15 décembre 2023
-3) Teneur selon A du 13 décembre 2023 (FO 2023 N° 50) avec effet au 15 décembre 2023
-4) Teneur selon A du 13 décembre 2023 (FO 2023 N° 50) avec effet au 15 décembre 2023
-5) Teneur selon A du 13 décembre 2023 (FO 2023 N° 50) avec effet au 15 décembre 2023
-6) Teneur selon A du 13 décembre 2023 (FO 2023 N° 50) avec effet au 15 décembre 2023
-7) RLN XI 463
+###### Art. 7 Entrée en vigueur
 
-1
+Le présent arrêté entre en vigueur au début de l'année scolaire 1990-1991.
 
-410.517.1
-Exécution
+###### Art. 8[^9] Exécution
 
-Art. 88) 1Le Département de la formation, des finances et de la digitalisation
-(DFFD) est chargé de l'application du présent arrêté.
-2
+<sup>1</sup> Le Département de la formation et des finances est chargé de l'application du présent arrêté.
 
-Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
-neuchâteloise.
+<sup>2</sup> Il sera publié dans la Feuille officielle et inséré au Recueil de la législation neuchâteloise.
 
-8)
-
-2
-
-La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
-(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
-départements et de la chancellerie d'État, du 6 mars 2024 (FO 2024 N° 10), avec effet au 1er
-mars 2024
+[^1]: RLN XIV 450
+[^2]: RSN 410.10
+[^3]: Teneur selon A du 13 décembre 2023 (FO 2023 N° 50) avec effet au 15 décembre 2023
+[^4]: Teneur selon A du 13 décembre 2023 (FO 2023 N° 50) avec effet au 15 décembre 2023
+[^5]: Teneur selon A du 13 décembre 2023 (FO 2023 N° 50) avec effet au 15 décembre 2023
+[^6]: Teneur selon A du 13 décembre 2023 (FO 2023 N° 50) avec effet au 15 décembre 2023
+[^7]: Teneur selon A du 13 décembre 2023 (FO 2023 N° 50) avec effet au 15 décembre 2023
+[^8]: RLN XI 463
+[^9]: La désignation du département a été adaptée en application de l'article 12 de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'état, du 26 juillet 2013 (FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des départements et de la chancellerie d'état, du 27 mai 2025 (FO 2025 N° 23), avec effet immédiat.
