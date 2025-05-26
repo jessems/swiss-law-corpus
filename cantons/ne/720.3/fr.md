@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "720.3"
 title: "Arrêté concernant l'intervention artistique pour les bâtiments édifiés ou rénovés par l'Etat"
 lang: "fr"
-version: "2024-03-01"
-source: "https://www.lexfind.ch/tolv/238616/fr"
+version: "2025-05-27"
+source: "https://www.lexfind.ch/tolv/254380/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11387"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ concernant l'intervention artistique pour les bâtiments
 édifiés ou rénovés par l'Etat
 
 Etat au
-1er mars 2024
+27 mai 2025
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'encouragement des activités culturelles, du 25 juin 19911);
@@ -138,12 +138,12 @@ l'intérieur ou à l'extérieur des bâtiments.
 Entretien des
 œuvres d'art
 
-Art. 93) 1Le Département de la formation, des finances et de la digitalisation est
-responsable de l'entretien des œuvres d'art relevant du patrimoine immobilier.
-Le Département de l’économie, de la sécurité et de la culture est responsable
-de l'entretien des œuvres d'art relevant du patrimoine mobilier.
+Art. 93) 1Le Département de la formation et des finances est responsable de
+l'entretien des œuvres d'art relevant du patrimoine immobilier.
 2
 
+Le Département de la sécurité, de la digitalisation et de la culture est
+responsable de l'entretien des œuvres d'art relevant du patrimoine mobilier.
 Pérennité des
 œuvres d'art
 
@@ -158,21 +158,21 @@ détruite.
 2
 
 RSN 152.72
-Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
-de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'État, du
-26 juillet 2013 (FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et
-l'organisation des départements et de la chancellerie d'État, du 6 mars 2024 (FO 2024 N° 10),
-avec effet au 1er mars 2024
+Dans tout le texte, la désignation des départements a été adaptée en application de l'article
+12 de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'État,
+du 26 juillet 2013 (FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et
+l'organisation des départements et de la chancellerie d'État, du 27 mai 2025 (FO 2025 N° 23),
+avec effet immédiat.
 
 720.3
 2
 
 La loi fédérale sur le droit d'auteur et les droits voisins (LDA), du 9 octobre
 19924), est réservée.
-Une documentation sur l'œuvre sera constituée et conservée par le service de
-la culture.
 3
 
+Une documentation sur l'œuvre sera constituée et conservée par le service de
+la culture.
 Abrogation
 
 Art. 11 L'arrêté concernant la décoration artistique de bâtiments officiels, du 5
@@ -181,9 +181,9 @@ septembre 19785), est abrogé.
 Autorité
 compétente
 
-Art. 12 Le Département de la formation, des finances et de la digitalisation
-ainsi que le Département de l’économie, de la sécurité et de la culture sont
-chargés de l'application du présent arrêté.
+Art. 12 Le Département de la formation et des finances ainsi que le
+Département de la sécurité, de la digitalisation et de la culture sont chargés de
+l'application du présent arrêté.
 
 Entrée en vigueur
 et publication
