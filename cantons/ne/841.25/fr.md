@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "841.25"
 title: "Décret concernant l'encouragement de la construction de logements"
 lang: "fr"
-version: "2024-03-01"
-source: "https://www.lexfind.ch/tolv/238639/fr"
+version: "2025-05-27"
+source: "https://www.lexfind.ch/tolv/254436/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10344"
 format: "pdf"
 ---
@@ -15,11 +15,11 @@ mars
 1968
 
 Décret
-concernant l'encouragement
-de la construction de logements
+concernant l'encouragement de la construction de
+logements
 
 Etat au
-1er mars 2024
+27 mai 2025
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat et d'une commission spéciale,
@@ -90,8 +90,8 @@ leur demande de prêt à la commune.
 2
 
 Cette requête est transmise par la commune avec son préavis au Département
-de la santé, des régions et des sports (ci-après: le département), qui décide de
-l'aide de l'Etat.
+de la santé, de la jeunesse et des sports (ci-après: le département), qui décide
+de l'aide de l'Etat.
 3
 
 L'aide de l'Etat est subordonnée en outre aux conditions suivantes:
@@ -127,22 +127,20 @@ par la commune.
 Si le revenu du locataire dépasse le second plafond fixé par le Conseil d'Etat,
 le bail est résilié dès qu'une personne remplissant les conditions d'admission
 désire occuper le logement.
+4
+
+Le produit du supplément de loyer est partagé par moitié entre l'Etat et la
+commune.
 
 2)
 
 2
 
 Teneur selon D du 21 mars 1972. La désignation du département a été adaptée en application
-de l'article 12 de l'A fixant les attributions et l'organisation des départements et de la
-chancellerie d'État, du 26 juillet 2013 (FO 2013 N° 31) et de l’A portant modification de l’A
-fixant les attributions et l'organisation des départements et de la chancellerie d'État, du 6 mars
-2024 (FO 2024 N° 10), avec effet au 1er mars 2024
+de l'article 40a de la L portant modification de la loi sur l'organisation du Conseil d'État et de
+l'administration cantonale, du 29 juin 2021 (FO 2021 N° 27), avec effet au 1er septembre 2021.
 
 841.25
-4
-
-Le produit du supplément de loyer est partagé par moitié entre l'Etat et la
-commune.
 5
 
 Le loyer ne peut en aucun cas dépasser le montant fixé par le Conseil d'Etat,
@@ -198,6 +196,7 @@ que pour autant l'aide cantonale soit diminuée.
 L'aide cantonale est refusée lorsque le projet présenté est d'un coût supérieur
 au coût de la construction dans la région ou lorsque sa réalisation risquerait de
 porter préjudice à un aménagement rationnel du territoire.
+
 3)
 4)
 
