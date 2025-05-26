@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "410.524"
 title: "Arrêté concernant le cycle 2 et l’évaluation des apprentissages de l’élève dans les années 5 à 7 de la scolarité obligatoire"
 lang: "fr"
-version: "2024-08-19"
-source: "https://www.lexfind.ch/tolv/245601/fr"
+version: "2025-05-27"
+source: "https://www.lexfind.ch/tolv/254308/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12454"
 format: "pdf"
 ---
@@ -18,8 +18,8 @@ Arrêté
 concernant le cycle 2 et l’évaluation des apprentissages
 de l’élève dans les années 5 à 7 de la scolarité obligatoire 1)
 
-Etat en
-août 2024
+Etat au
+27 mai 2025
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi concernant les autorités scolaires (LAS), du 18 octobre 19832);
@@ -66,13 +66,14 @@ b) la reconnaissance des connaissances et des compétences.
 Rôle de
 l'enseignant-e
 
+1)
+
 Teneur selon A du 12 août 2016 (FO 2016 N° 33) avec effet au début de l’année scolaire 20162017 et A du 26 juin 2017 (FO 2017 N° 26) avec effet au début de l’année scolaire 2017-2018
 FO 2015 No 27
 2) RSN 410.23
 3) RSN 410.10
 4) Teneur selon A du 12 août 2016 (FO 2016 N° 33) avec effet au début de l’année scolaire 20162017 et A du 26 juin 2017 (FO 2017 N° 26) avec effet au début de l’année scolaire 2017-2018
 5) Teneur selon A du 12 août 2016 (FO 2016 N° 33) avec effet au début de l’année scolaire 20162017 et A du 26 juin 2017 (FO 2017 N° 26) avec effet au début de l’année scolaire 2017-2018
-1)
 
 1
 
@@ -111,10 +112,10 @@ Disciplines
 Art. 78) 1Les disciplines et domaines disciplinaires figurant dans le Plan
 d’études romand sont évalués tout au long des années 5 à 7 selon les modalités
 définies dans le présent arrêté.
-Les disciplines suivantes font l’objet d’un code de fin d’année inscrit dans le
-bulletin annuel:
 2
 
+Les disciplines suivantes font l’objet d’un code de fin d’année inscrit dans le
+bulletin annuel:
 a) français (FRA);
 b) allemand (ALL);
 c) anglais (ANG) dès la 7e année;
@@ -134,15 +135,9 @@ détermine les disciplines non évaluées dans certaines situations particulièr
 Epreuves de
 référence
 
-Art. 89) 1En fin d'année scolaire, le Département de la formation, des finances
-et de la digitalisation (DFFD) organise des épreuves de référence qui
 6)
-
 7)
-
 8)
-
-9)
 
 2
 
@@ -150,13 +145,11 @@ Teneur selon A du 12 août 2016 (FO 2016 N° 33) avec effet au début de l’ann
 Teneur selon A du 12 août 2016 (FO 2016 N° 33) avec effet au début de l’année scolaire 20162017
 Teneur selon A du 26 juin 2017 (FO 2017 N° 26) avec effet au début de l’année scolaire 20172018, A du 17 août 2022 (FO 2022 N° 33) avec effet au début de l’année scolaire 2022-2023
 et A du 8 juillet 2024 (FO 2024 N°28) avec effet au début de l’année scolaire 2024-2025
-La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
-(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
 
 410.524
-contribuent, entre autres moyens, à mesurer l'acquisition de connaissances et
-de compétences.
+Art. 89) 1En fin d'année scolaire, le Département de la formation et des finances
+organise des épreuves de référence qui contribuent, entre autres moyens, à
+mesurer l'acquisition de connaissances et de compétences.
 2
 
 Les résultats de l'élève aux épreuves de référence sont introduits dans le
@@ -214,22 +207,26 @@ d’origine.
 Entretien
 d'évaluation
 
+9)
+
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
+départements et de la chancellerie d'État, du 27 mai 2025 (FO 2025 N° 23), avec effet
+immédiat.
+10) Teneur selon A du 12 août 2016 (FO 2016 N° 33) avec effet au début de l’année scolaire 20162017
+11) Teneur selon A du 12 août 2016 (FO 2016 N° 33) avec effet au début de l’année scolaire 20162017
+12) Teneur selon A du 12 août 2016 (FO 2016 N° 33) avec effet au début de l’année scolaire 20162017
+13) Teneur selon A du 12 août 2016 (FO 2016 N° 33) avec effet au début de l’année scolaire 20162017 et A du 26 juin 2017 (FO 2017 N° 26) avec effet au début de l’année scolaire 2017-2018
+
+3
+
+410.524
 Art. 1414) L'enseignant-e rencontre les représentants légaux de l'élève au
 moins une fois par année, entre les mois de février et de mai, afin de les
 informer, en s'appuyant sur le classeur et le bilan, de l'état de la progression des
 apprentissages de l’élève.
 
-départements et de la chancellerie d'État, du 6 mars 2024 (FO 2024 N° 10), avec effet au 1er
-mars 2024
-10) Teneur selon A du 12 août 2016 (FO 2016 N° 33) avec effet au début de l’année scolaire 20162017
-11) Teneur selon A du 12 août 2016 (FO 2016 N° 33) avec effet au début de l’année scolaire 20162017
-12) Teneur selon A du 12 août 2016 (FO 2016 N° 33) avec effet au début de l’année scolaire 20162017
-13) Teneur selon A du 12 août 2016 (FO 2016 N° 33) avec effet au début de l’année scolaire 20162017 et A du 26 juin 2017 (FO 2017 N° 26) avec effet au début de l’année scolaire 2017-2018
-14) Teneur selon A du 12 août 2016 (FO 2016 N° 33) avec effet au début de l’année scolaire 20162017
-
-3
-
-410.524
 CHAPITRE 4
 Dispositions transitoires et finales
 Réforme du cycle
@@ -248,8 +245,10 @@ Art. 1616) 1Le présent arrêté entre en vigueur au début de l'année scolaire
 Il sera publié dans la Feuille officielle et inséré au Recueil systématique de la
 législation neuchâteloise.
 
-Teneur selon A du 12 août 2016 (FO 2016 N° 33) avec effet au début de l’année scolaire 20162017 et A du 26 juin 2017 (FO 2017 N° 26) avec effet au début de l’année scolaire 2017-2018
+14)
+
+Teneur selon A du 12 août 2016 (FO 2016 N° 33) avec effet au début de l’année scolaire 20162017
+15) Teneur selon A du 12 août 2016 (FO 2016 N° 33) avec effet au début de l’année scolaire 20162017 et A du 26 juin 2017 (FO 2017 N° 26) avec effet au début de l’année scolaire 2017-2018
 16) Teneur selon A du 12 août 2016 (FO 2016 N° 33) avec effet au début de l’année scolaire 20162017
-15)
 
 4
