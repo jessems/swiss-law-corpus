@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "410.101"
 title: "Règlement du cycle 3 de la scolarité obligatoire"
 lang: "fr"
-version: "2024-08-19"
-source: "https://www.lexfind.ch/tolv/245600/fr"
+version: "2025-05-27"
+source: "https://www.lexfind.ch/tolv/254283/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12436"
 format: "pdf"
 ---
@@ -17,8 +17,8 @@ mai
 Règlement
 du cycle 3 de la scolarité obligatoire
 
-Etat en
-août 2024
+Etat au
+27 mai 2025
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi concernant les autorités scolaires (LAS), du 18 octobre 19831);
@@ -197,19 +197,18 @@ Retard scolaire
 Art. 44) 1Un ou une élève ne peut rester plus de deux ans dans la même année
 scolaire, ni accuser, sauf circonstances spéciales, un retard scolaire de trois ans
 sur l'ensemble de sa scolarité.
+2
+
 La réorientation d'un ou d’une élève ayant un retard de plus d'un an est de la
 compétence de l'autorité scolaire communale ou intercommunale qui prend
 l'avis des représentants légaux, du conseil ou d’une conseillère de classe et, cas
 échéant, d'un conseiller ou d’une conseillère en orientation du Département de
-la formation, des finances et de la digitalisation (DFFD)5).
-2
-
+la formation et des finances5).
 3
 
 Un ou une élève dont les difficultés le justifient peut être orienté-e vers
 
 4)
-
 5)
 
 2
@@ -219,8 +218,8 @@ Teneur selon A du 19 mai 2021 (FO 2021 N° 20) avec effet au début de la rentr�
 La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
 attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
 (FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
-départements et de la chancellerie d'État, du 6 mars 2024 (FO 2024 N° 10), avec effet au 1er
-mars 2024
+départements et de la chancellerie d'État, du 27 mai 2025 (FO 2025 N° 23), avec effet
+immédiat.
 
 410.101
 l'enseignement spécialisé.
@@ -297,7 +296,6 @@ Teneur selon A du 8 juillet 2024 (FO 2024 N° 28) avec effet au début de la ren
 3
 
 410.101
-
 FRA
 MAT
 
@@ -317,6 +315,8 @@ SCN
 MIU
 
 Groupe B
+
+Groupe C
 
 ALL
 FRA
@@ -342,7 +342,6 @@ GEO
 HIS
 LCA
 
-Groupe C
 ANG
 
 (discipline à niveaux et à
@@ -368,14 +367,15 @@ Grille horaire et
 disciplines de 9e
 
 Art. 147)
+2
 
 1
 
 La grille horaire de l'élève comprend 34 périodes hebdomadaires.
 
-2
+e
 
-La 9e année est organisée comme suit:
+La 9 année est organisée comme suit:
 Enseignement ordinaire
 Disciplines à niveaux:
 FRA et MAT
@@ -404,7 +404,6 @@ Autres disciplines de la grille horaire
 Art. 158)
 
 7)
-
 8)
 
 4
@@ -419,16 +418,15 @@ Organisation de la 10e année
 Grille horaire et
 disciplines de 10e
 
-1
-
 Art. 16
-2
+
+1
 
 La grille horaire de l'élève comprend 33 périodes hebdomadaires.
 
-e
+2
 
-La 10 année est organisée comme suit:
+La 10e année est organisée comme suit:
 Enseignement ordinaire
 Disciplines à niveaux:
 FRA, MAT, ALL, ANG et SCN
@@ -741,7 +739,8 @@ peut avoir lieu chaque année au semestre, ou en fin de 9e et de 10e années.
 
 Changement du
 Art. 2915) 1A la fin du premier semestre ou en fin d'année, un changement du
-niveau 1 au niveau niveau 1 au niveau 2 est possible si la moyenne calculée au dixième dans les
+niveau 1 au niveau
+niveau 1 au niveau 2 est possible si la moyenne calculée au dixième dans les
 2
 
 disciplines considérées est égale ou supérieure à 5,1.
@@ -756,7 +755,8 @@ Pour tout changement du niveau 1 au niveau 2, l'accord des représentants
 légaux est requis.
 Changement du
 Art. 3016) 1Jusqu'à la fin du premier semestre, avec l'accord des représentants
-niveau 2 au niveau légaux, un changement du niveau 2 au niveau 1 est possible si la situation
+niveau 2 au niveau
+légaux, un changement du niveau 2 au niveau 1 est possible si la situation
 1
 
 scolaire de l'élève le justifie. Dans ce cas, la moyenne de fin d'année ne tient
@@ -823,9 +823,11 @@ résultats de fin d'année scolaire.
 2
 
 Elle permet à l'élève d'accéder aux apprentissages de l'année suivante.
-L’élève non promu-e recommence l'année.
 
 3
+
+L’élève non promu-e recommence l'année.
+
 4
 
 Toute moyenne de fin d'année inférieure à 3 sur l'ensemble des disciplines de
@@ -873,11 +875,11 @@ juillet 2024 (FO 2024 N°28) avec effet au début de la rentrée scolaire 2024-2
 9
 
 410.101
+2
+
 Pour les disciplines dans lesquelles un changement d’office intervient au sens
 de l’article 30, alinéa 3, les moyennes insuffisantes au niveau 2, ne sont pas
 comptabilisées dans les critères de promotion définis aux lettres c et d ci-avant.
-2
-
 3
 
 Avant toute décision de non-promotion, le ou la titulaire de classe prend contact
@@ -892,11 +894,11 @@ cas où un ou une élève est:
 a) non francophone et/ou externe et scolarisé-e dans le canton depuis une
 durée inférieure à deux ans;
 b) non promu-e mais dont la scolarité a déjà été prolongée de 2 ans.
+2
+
 Exceptionnellement, lorsque les intérêts de l’élève le commandent, une
 promotion par dérogation dans une autre situation que celles prévues à l’alinéa
 1 peut être envisagée.
-2
-
 3
 
 Avant toute décision de promotion par dérogation, le ou la titulaire de classe
@@ -1022,9 +1024,10 @@ Teneur selon A du 19 mai 2021 (FO 2021 N° 20) avec effet au début de la rentr�
 11
 
 410.101
+3
+
 Au terme de la 11e année, il certifie la promotion ou la non-promotion de l’élève.
 
-3
 4
 
 Au terme des 9e et 10e années, pour tout ou toute élève bénéficiant d'un projet
