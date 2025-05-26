@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.511"
 title: "Règlement général d'application de la loi sur le statut de la fonction publique"
 lang: "fr"
-version: "2024-07-01"
-source: "https://www.lexfind.ch/tolv/245587/fr"
+version: "2025-05-27"
+source: "https://www.lexfind.ch/tolv/254247/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10413"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ d'application de la loi sur le statut de la fonction publique
 (RSt)
 
 Etat au
-1er juillet 2024
+27 mai 2025
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur le statut de la fonction publique, du 28 juin 19951);
@@ -111,11 +111,11 @@ professionnelles équivalentes, la priorité sera donnée au sexe sous-représen
 
 Pour autant que la marche du service ne s'y oppose pas, les demandes
 d'occupation à temps partiel sont examinées favorablement.
+5
+
 Tout poste à plein temps mis au concours peut être repourvu à un taux d’activité
 compris entre 80% et 100%, sauf dérogation du Conseil d’Etat. Le cas échéant,
 l’entier de la réduction du taux d’activité peut être réaffecté au sein du service.
-5
-
 Partage de poste
 
 Art. 6a6) Pour autant que la bonne marche du service ne s’y oppose pas, un
@@ -132,11 +132,11 @@ sites Intranet et Internet de l’Etat.
 
 Les caractéristiques principales de l'offre publique d'emploi peuvent en outre
 être publiées dans le principal quotidien du canton.
+3
+
 La publication peut s’étendre à des médias hors canton, notamment lors de la
 mise au concours de postes exigeant des qualifications particulières ou pour
 assurer une meilleure visibilité de l’offre publique d’emploi.
-3
-
 4
 
 Le service des ressources humaines est seul compétent pour ordonner la
@@ -233,7 +233,7 @@ militaire et de protection civile ou pour tout autre cas de force majeure, les
 
 Teneur selon A du 19 décembre 2007 (FO 2007 N° 97) et A du 28 septembre 2009 (FO 2009
 N° 39)
-9) Teneur selon A du 8 juillet 2024 (FO 2024 N°28) avec effet rétroactif au 1 er juillet 2024
+9) Teneur selon A du 8 juillet 2024 (FO 2024 N°28) avec effet rétroactif au 1er juillet 2024
 10) Introduit par A du 8 juillet 2024 (FO 2024 N°28) avec effet rétroactif au 1er juillet 2024
 11) RSN 152.100.10
 
@@ -305,10 +305,11 @@ cours duquel la collaboratrice ou le collaborateur atteint l'âge de 61 ans.
 Pour autant que la marche du service le requiert, le personnel de la police
 neuchâteloise peut être admis à poursuivre son activité durant deux ans
 supplémentaires au maximum.
+3
+
 La personne qui souhaite poursuivre son activité au-delà de l’âge mentionné à
 l’alinéa premier doit déposer une demande six mois au plus tard avant la date
 de sa mise à la retraite.
-3
 
 CHAPITRE 4
 Allocation complémentaire
@@ -320,7 +321,7 @@ Principe
 4
 
 RSN 152.130
-Introduit par A du 3 avril 2019 (FO 2019 N° 14) avec effet au 1 er mai 2019
+Introduit par A du 3 avril 2019 (FO 2019 N° 14) avec effet au 1er mai 2019
 
 152.511
 Art. 17 1Sauf disposition spéciale, le versement de l'allocation complémentaire
@@ -535,6 +536,7 @@ e) en cas de déménagement: 1 jour;
 f) en cas de garde d’un enfant malade: 1 à 3 jours;
 g) en cas de prise en charge d’un membre de sa famille ou du partenaire atteint
 dans sa santé: jusqu’à 10 jours par an.
+
 b) accordés par le
 ou la chef-fe du
 département
@@ -547,14 +549,14 @@ durée
 
 Art. 3121) 1L'autorité de nomination est compétente pour accorder des congés
 payés ou non payés de plus longue durée. Elle en fixe les modalités.
+2
+
 Après cinq années d’activité ininterrompue, les titulaires de fonction publique
 ont en principe droit à un congé non payé d’une durée maximale de 12 mois.
-2
+2bis
 
 Pour garantir la bonne marche du service, l’autorité de nomination peut
 différer ou refuser l’octroi d’un tel congé.
-2bis
-
 2ter
 
 Pour les congés de plus de deux mois, la demande doit être présentée au ou
@@ -599,10 +601,10 @@ au père à la naissance du ou des enfants.
 
 Sauf circonstances exceptionnelles, les 5 premiers jours débutent le jour de la
 naissance et sont octroyés de manière ininterrompue.
-Le solde de 15 jours doit être fixé d’entente avec le ou la chef-fe de service, au
-moins 10 jours à l’avance, et il se répartit comme suit:
 3
 
+Le solde de 15 jours doit être fixé d’entente avec le ou la chef-fe de service, au
+moins 10 jours à l’avance, et il se répartit comme suit:
 a) 5 jours doivent être pris dans les six mois qui suivent la naissance;
 b) 10 jours peuvent être pris dans les 12 mois qui suivent la naissance.
 4
@@ -643,7 +645,7 @@ Teneur selon A du 21 décembre 2005 (FO 2005 N° 100) et A du 11 mai 2022 (FO 20
 avec effet au 1er mai 2022
 23) Teneur selon A du 10 avril 2019 (FO 2019 N° 15) avec effet au 1 er mai 2019 et A du 21
 décembre 2020 (FO 2020 N° 52) avec effet au 1er janvier 2022
-24) Teneur selon A du 10 avril 2019 (FO 2019 N° 15) avec effet au 1er mai 2019
+24) Teneur selon A du 10 avril 2019 (FO 2019 N° 15) avec effet au 1 er mai 2019
 25) Introduit par A du 10 avril 2019 (FO 2019 N° 15) avec effet au 1 er mai 2019
 26) RS 834.1
 
@@ -667,11 +669,11 @@ congé de prise en charge de 14 semaines au plus.
 Le congé de prise en charge doit être pris dans un délai-cadre de 18 mois. Le
 délai-cadre commence à courir le jour pour lequel la première indemnité
 journalière est versée.
+3
+
 Lorsque les deux parents travaillent, ils ne peuvent prétendre qu’à un seul
 congé de prise en charge de 14 semaines qu’ils peuvent, cas échéant, se
 partager à leur convenance.
-3
-
 4
 
 Le congé peut être pris en une fois ou sous forme de journées.
@@ -701,8 +703,8 @@ fonction
 
 Art. 3529) 1Lorsque l'occupation d'un logement déterminé est imposée à un ou
 une titulaire de fonction publique, le montant à payer est fixé dans chaque cas,
-lors de la nomination ou de l'engagement, par le Département de l’économie, de
-la sécurité et de la culture.
+lors de la nomination ou de l'engagement, par le Département de de la sécurité,
+de la digitalisation et de la culture.
 2
 
 Ce montant peut être déduit du traitement à la fin de chaque mois.
@@ -728,21 +730,21 @@ charge d’une assistance psychologique et juridique.
 
 Introduit par A du 21 décembre 2021 (FO 2021 N° 50) avec effet au 1er janvier 2022
 Teneur selon A du 9 avril 2008 (FO 2008 N° 16)
-29) Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
-de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'État, du
-26 juillet 2013 (FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et
-l'organisation des départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21),
-avec effet immédiat.
+29) La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
+départements et de la chancellerie d'État, du 27 mai 2025 (FO 2025 N° 23), avec effet
+immédiat.
 30) Introduit par A du 20 juin 2018 (FO 2018 N° 25) avec effet au 1 er octobre 2018
 28)
 
 9
 
 152.511
-Le Conseil d’État charge le service des ressources humaines d'édicter les
-directives y relatives et de statuer sur la prise en charge de l'assistance.
 2
 
+Le Conseil d’État charge le service des ressources humaines d'édicter les
+directives y relatives et de statuer sur la prise en charge de l'assistance.
 Réglementation
 
 Art. 36 Les titulaires de fonctions publiques peuvent obtenir du service des
