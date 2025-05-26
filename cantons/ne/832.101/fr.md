@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "832.101"
 title: "Règlement d’exécution de la loi sur l’aide financière aux établissements spécialisés pour enfants et adolescent du canton"
 lang: "fr"
-version: "2024-03-01"
-source: "https://www.lexfind.ch/tolv/238630/fr"
+version: "2025-05-27"
+source: "https://www.lexfind.ch/tolv/254428/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11553"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ d’exécution de la loi sur l’aide financière aux
 canton (RELESEA)
 
 État au
-1er mars 2024
+27 mai 2025
 
 Le Conseil d’État de la République et Canton de Neuchâtel,
 vu la loi sur l'aide financière aux établissements spécialisés pour enfants et
@@ -55,10 +55,10 @@ Art. 2
 
 La décision de reconnaissance est rendue par le Conseil d'État.
 
-L’IES ou le service d'action éducative en milieu ouvert dépose sa demande de
-reconnaissance auprès du service de protection de l'adulte et de la jeunesse (ciaprès : le service).
 2
 
+L’IES ou le service d'action éducative en milieu ouvert dépose sa demande de
+reconnaissance auprès du service de protection de l'adulte et de la jeunesse (ciaprès : le service).
 3
 
 L'ES dépose sa demande de reconnaissance auprès de l'office d'enseignement
@@ -73,11 +73,11 @@ FO 2017 No 48
 1
 
 832.101
+4
+
 Le service instruit le dossier et donne son préavis au Conseil d’État
 accompagné de celui de la commission cantonale des établissements
 spécialisés pour enfants et adolescents.
-4
-
 Chambre
 d'isolement
 
@@ -91,11 +91,12 @@ ouvert et aux ES est fixée :
 a) conformément à la loi et au présent règlement, s'il s'agit de coûts de
 construction, d'agrandissement ou de rénovation ;
 b) conformément à la loi, au présent règlement et aux directives du Département
-de la formation, des finances et de la digitalisation et du service ou de l’office,
-s'il s'agit de charges d'exploitation.
+de la formation et des finances et du service ou de l’office, s'il s'agit de
+charges d'exploitation.
+2
+
 L’aide financière s’étend également aux placements ordonnés par voie
 judiciaire.
-2
 
 TITRE II
 Personnel
@@ -112,12 +113,12 @@ si l'établissement dispense à ses pensionnaires un enseignement assimilé à
 celui qu'ils recevraient dans une école publique ;
 b) du Bachelor en travail social option éducation sociale ou d'enseignant-e, si
 l'établissement ne dispense pas ledit enseignement.
+3
+
 En cas de nécessité, le service, respectivement l’office, peut déroger
 exceptionnellement aux dispositions du présent article ; il peut subordonner sa
 décision à l'accomplissement de certaines conditions, notamment à la
 fréquentation de cours.
-3
-
 Enseignant-e-s
 
 Art. 6 Si l'établissement dispense à ses pensionnaires un enseignement
@@ -140,8 +141,8 @@ Sont considérées comme possédant la formation nécessaire :
 La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
 attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
 (FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
-départements et de la chancellerie d'État, du 6 mars 2024 (FO 2024 N° 10), avec effet au 1er
-mars 2024
+départements et de la chancellerie d'État, du 27 mai 2025 (FO 2025 N° 23), avec effet
+immédiat.
 
 832.101
 a) les personnes détentrices d'un Bachelor en travail social, option éducation
@@ -215,7 +216,7 @@ RSN 410.131.6
 
 832.101
 a) un budget, lequel fait l'objet d'un examen par le service ou l’office et est
-dûment approuvé par le Département ;
+dûment approuvé par le département ;
 b) des comptes, selon les plans comptables élaborés par le Conseil d'État
 respectivement pour les IES, les services d'action éducative en milieu ouvert
 et les ES ;
@@ -362,8 +363,12 @@ j) les sommes dont est débité le compte d'exploitation pour la constitution de
 fonds de réserve, en dehors des cas prévus à l'article 18 du présent
 règlement.
 
-Recettes prises en Art. 17 1En principe, toutes les recettes sont prises en considération, qu'elles
+Recettes prises en Art. 17
 considération
+
+1
+
+En principe, toutes les recettes sont prises en considération, qu'elles
 soient réalisées par l'établissement lui-même ou par un fonds qui en dépend.
 2
 
@@ -485,7 +490,7 @@ du service ou de l’office un ou des acomptes provisoires.
 Recours
 
 Art. 26 Les décisions du service respectivement de l'office peuvent faire l'objet
-d'un recours au Département, puis au Tribunal cantonal, conformément à la loi
+d'un recours au département, puis au Tribunal cantonal, conformément à la loi
 sur l'organisation du Conseil d'État et de l'administration cantonale, du 22 mars
 19837) et à la loi sur la procédure et la juridiction administratives, du 27 juin
 19798).
@@ -509,12 +514,13 @@ se trouve l’établissement.
 
 Les dispositions des articles 13, 14, 20 et 22 sont applicables.
 
+4
+
 Le Conseil d’État peut reconnaître par voie d’arrêté des IES, des services
 d’action éducative en milieu ouvert et des ES sis hors du canton pour lesquels
 un subside cantonal doit être versé en cas de placement ou de prise en charge
 d’enfants ou d’adolescents domiciliés dans le canton, agréé(e) au préalable par
 le service ou l’office.
-4
 
 TITRE VIII
 Coûts de construction
@@ -552,10 +558,10 @@ Procédure
 
 Art. 29 1Les demandes de subventions à la construction doivent parvenir au
 service ou à l’office, avant d'engager les dépenses.
-L’IES, le service d'action éducative en milieu ouvert ou l'ES doivent, dans ce
-but, constituer un dossier complet comprenant :
 2
 
+L’IES, le service d'action éducative en milieu ouvert ou l'ES doivent, dans ce
+but, constituer un dossier complet comprenant :
 a) un rapport à l'appui des motifs justifiant la nécessité du projet ;
 b) un descriptif détaillé du projet architectural et pédagogique ;
 c) un plan de situation (1:500 ou 1:1000) avec indication des constructions et
@@ -587,11 +593,13 @@ d'exploitation à compter du moment de leur octroi.
 
 TITRE IX
 Dispositions transitoires et finales
-Abrogation du droit Art. 32 Le présent règlement abroge et remplace le règlement d'exécution de
+Abrogation du droit Art. 32
 antérieur
-la loi sur l'aide financière aux établissements spécialisés pour enfants et
 
+Le présent règlement abroge et remplace le règlement d'exécution de
+la loi sur l'aide financière aux établissements spécialisés pour enfants et
 adolescents du canton, du 29 mars 198910).
+
 Exécution
 
 Art. 33 Le département est chargé de veiller à l'exécution du présent
