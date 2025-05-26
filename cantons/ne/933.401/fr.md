@@ -3,151 +3,94 @@ jurisdiction: "NE"
 number: "933.401"
 title: "Règlement d'exécution de la loi sur le cinéma"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/226296/fr"
+version: "2025-05-27"
+source: "https://rsn.ne.ch/DATA/program/books/rsne/htm/933.401.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10279"
-format: "pdf"
+format: "portal-html"
 ---
 
-933.401
-2
-avril
-2003
+2 avril 2003
 
-Règlement d'exécution
-de la loi sur le cinéma
+Règlement d'exécution<br>de la loi sur le cinéma
 
-Etat au
-1er août 2013
+[^1]
+
+Etat au<br>27 mai 2025
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi sur le cinéma, du 28 janvier 20031);
-sur la proposition du conseiller d'Etat, chef du Département de l'instruction
-publique et des affaires culturelles,
+
+vu la loi sur le cinéma, du 28 janvier 2003[^2];
+
+sur la proposition du conseiller d'Etat, chef du Département de l'instruction publique et des affaires culturelles,
+
 arrête:
 
-Ages d'admission
+###### Article premier Ages d'admission
 
-Article premier 1L'âge d'admission des mineurs dans les salles est fixé à 16
-ans, sous réserve des alinéas 2 et 3.
-2
+<sup>1</sup> L'âge d'admission des mineurs dans les salles est fixé à 16 ans, sous réserve des alinéas 2 et 3.
 
-Les films accessibles aux mineurs de moins de 16 ans sont répartis dans les
-catégories suivantes:
-–
-–
-–
-–
+<sup>2</sup> Les films accessibles aux mineurs de moins de 16 ans sont répartis dans les catégories suivantes:
 
-catégorie 1: sans limite;
-catégorie 2: 10 ans au moins;
-catégorie 3: 12 ans au moins;
-catégorie 4: 14 ans au moins.
+- catégorie 1: sans limite;
+- catégorie 2: 10 ans au moins;
+- catégorie 3: 12 ans au moins;
+- catégorie 4: 14 ans au moins.
 
-3
+<sup>3</sup> L'âge d'admission peut être élevé à 18 ans lorsque le genre du film le justifie.
 
-L'âge d'admission peut être élevé à 18 ans lorsque le genre du film le justifie.
+<sup>4</sup> L'âge d'admission peut être abaissé de deux ans si le mineur est accompagné d'un adulte ayant autorité sur lui.
 
-4
+<sup>5</sup> Afin de faciliter le choix des jeunes spectateurs et de leurs parents, l'âge légal est accompagné d'un âge conseillé.
 
-L'âge d'admission peut être abaissé de deux ans si le mineur est accompagné
-d'un adulte ayant autorité sur lui.
-5
+###### Art. 2[^3] Autorités compétentes
 
-Afin de faciliter le choix des jeunes spectateurs et de leurs parents, l'âge légal
-est accompagné d'un âge conseillé.
-Autorités
-compétentes
+<sup>1</sup> Le Département de la santé, de la jeunesse et des sports (ci-après: le département) est l'autorité compétente pour statuer au sens de l'article 8, alinéa 1, de la loi sur le cinéma.
 
-Art. 22) 1Le Département de l'éducation et de la famille (ci-après: le
-département) est l'autorité compétente pour statuer au sens de l'article 8,
-alinéa 1, de la loi sur le cinéma.
-2
+<sup>2</sup> Pour l'exécution de ses tâches, il dispose du service de protection de l'adulte et de la jeunesse.
 
-Pour l'exécution de ses tâches, il dispose du service de protection de l'adulte
-et de la jeunesse.
-3
+<sup>3</sup> Le département se réfère aux décisions prises sur le plan romand.
 
-Le département se réfère aux décisions prises sur le plan romand.
+###### Art. 3 Publicité
 
-Publicité
+Les films publicitaires ou de lancement ne peuvent être projetés devant des personnes qui ne sont pas autorisées à assister au spectacle annoncé.
 
-Art. 3 Les films publicitaires ou de lancement ne peuvent être projetés devant
-des personnes qui ne sont pas autorisées à assister au spectacle annoncé.
+###### Art. 4 Affichage
 
-Affichage
+Les directeurs de salles ont l'obligation d'indiquer dans leur publicité, ainsi que sur un placard affiché visiblement à l'entrée de leur établissement, la catégorie de personnes qui est autorisée à assister au spectacle.
 
-Art. 4 Les directeurs de salles ont l'obligation d'indiquer dans leur publicité,
-ainsi que sur un placard affiché visiblement à l'entrée de leur établissement, la
-catégorie de personnes qui est autorisée à assister au spectacle.
-FO 2003 No 28
-1) RSN 933.40
-2) Teneur selon A du 10 août 2005 (FO 2005 N° 62) et A du 22 juin 2011 (FO 2011 N° 27) avec
-effet au 1er juillet 2011. Dans tout le texte, la désignation du département a été adaptée en
-application de l'article 12 de l'A fixant les attributions et l'organisation des départements et de
-la chancellerie d'Etat, du 26 juillet 2013 (FO 2013 N° 31), avec effet au 1 er août 2013.
+###### Art. 5 Procédure
 
-1
+<sup>1</sup> Tout film doit être classé par l'autorité compétente, préalablement à sa projection:
 
-933.401
+- dans un cinéma;
+- en plein air;
+- dans le cadre scolaire;
+- dans tout autre cadre public.
 
-Procédure
+<sup>2</sup> Les organisateurs de spectacles cinématographiques ont l'obligation d'informer suffisamment à l'avance le département des films qu'ils entendent projeter et de contrôler l'âge d'admission des mineurs.
 
-Art. 5 1Tout film doit être classé par l'autorité compétente, préalablement à sa
-projection:
-–
-–
-–
-–
+###### Art. 6[^4] Libre accès
 
-dans un cinéma;
-en plein air;
-dans le cadre scolaire;
-dans tout autre cadre public.
+<sup>1</sup> Les personnes chargées du classement des films au département ont libre accès à toutes les représentations cinématographiques de caractère public qui sont données dans le canton, moyennant présentation d'une carte de légitimation donnant droit à deux places.
 
-2
+<sup>2</sup> Ce droit s'étend à toutes les manifestations publiques dans le programme desquelles figure la présentation d'un film.
 
-Les organisateurs de spectacles cinématographiques ont l'obligation
-d'informer suffisamment à l'avance le département des films qu'ils entendent
-projeter et de contrôler l'âge d'admission des mineurs.
-Libre accès
+###### Art. 7 Pénalités
 
-Art. 63) 1Les personnes chargées du classement des films au département
-ont libre accès à toutes les représentations cinématographiques de caractère
-public qui sont données dans le canton, moyennant présentation d'une carte
-de légitimation donnant droit à deux places.
-2
+Toute infraction au présent règlement est punie des arrêts ou de l'amende.
 
-Ce droit s'étend à toutes les manifestations publiques dans le programme
-desquelles figure la présentation d'un film.
-Pénalités
+###### Art. 8 Abrogation
 
-Art. 7 Toute infraction au présent règlement est punie des arrêts ou de
-l'amende.
+Le présent règlement abroge et remplace le règlement d'exécution de la loi sur le cinéma, du 6 décembre 1966[^5].
 
-Abrogation
+###### Art. 9 Entrée en vigueur et publication
 
-Art. 8 Le présent règlement abroge et remplace le règlement d'exécution de
-la loi sur le cinéma, du 6 décembre 19664).
+<sup>1</sup> Le présent règlement entre en vigueur au 1<sup>er</sup> mars 2003.
 
-Entrée en vigueur
-et publication
+<sup>2</sup> Il fera l'objet d'une publication dans la Feuille officielle et sera inséré au Recueil de la législation
 
-Art. 9
-
-1
-
-Le présent règlement entre en vigueur au 1er mars 2003.
-
-2
-
-Il fera l'objet d'une publication dans la Feuille officielle et sera inséré au
-Recueil de la législation
-
-3)
-4)
-
-2
-
-Teneur selon A du 10 août 2005 (FO 2005 N° 62)
-RLN III 779
+[^1]: FO 2003 No 28
+[^2]: RSN 933.40
+[^3]: Teneur selon A du 10 août 2005 (FO 2005 N° 62) et A du 22 juin 2011 (FO 2011 N° 27) avec effet au 1<sup>er</sup> juillet 2011. La désignation du département a été adaptée en application de l'article 12 de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'état, du 26 juillet 2013 (FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des départements et de la chancellerie d'état, du 27 mai 2025 (FO 2025 N° 23), avec effet immédiat.
+[^4]: Teneur selon A du 10 août 2005 (FO 2005 N° 62)
+[^5]: RLN III 779
