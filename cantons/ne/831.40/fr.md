@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "831.40"
 title: "Règlement d'exécution de la loi sur l'harmonisation et la coordination des prestations sociales"
 lang: "fr"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/213458/fr"
+version: "2025-05-27"
+source: "https://www.lexfind.ch/tolv/254426/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12123"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ d'exécution de la loi sur l'harmonisation et la coordination
 des prestations sociales (RELHaCoPS)
 
 Etat au
-1er janvier 2022
+27 mai 2025
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'harmonisation et la coordination des prestations sociales
@@ -65,10 +65,9 @@ invalidité (AVS/AI) et à l'aide sociale.
 Section 2: Autorités
 Département
 
-Art. 22) 1Le Département de l’emploi et de la cohésion sociale (ci-après: le
+Art. 22) 1Le Département de l’économie et de la cohésion sociale (ci-après: le
 département) est chargé de l’application des tâches dévolues à l’Etat par la
 LHaCoPS.
-
 FO 2013 No 51
 1) RSN 831.4
 2) La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
@@ -158,7 +157,7 @@ des GSR et l'application de la LHaCoPS.
 2
 
 (FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
-départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
+départements et de la chancellerie d'État, du 27 mai 2025 (FO 2025 N° 23), avec effet
 immédiat.
 RSN 831.0
 RSN 822.30
@@ -254,6 +253,7 @@ i) enregistrent et traitent les changements de situation annoncés par la
 personne qui a déposé une demande;
 j) fournissent au service les données statistiques et autres informations
 requises par ce dernier.
+
 Tâches des
 services et offices
 prestataires
@@ -426,9 +426,10 @@ séparation
 
 Art. 2012) 1En cas de divorce ou de séparation, l'enfant mineur ou majeur en
 formation fait partie de l'UER du parent dont il partage le domicile.
+2
+
 S'il ne partage le domicile d'aucun de ses parents, il fait partie de l'UER de l’un
 de ses parents, selon les modalités fixées par directive.
-2
 
 11)
 12)
@@ -488,12 +489,12 @@ a) suit une première formation;
 b) n'est ni marié, ni lié par un partenariat enregistré, ni séparé, ni divorcé, ni
 veuf, ni n'a de partenaire au sens de l'article 18, alinéa 1, chiffre 4;
 c) n'a pas d'enfant.
+2
+
 Est également considéré comme étant en formation l’enfant majeur qui suit une
 première formation et qui est séparé, divorcé, veuf, dont le partenariat a été
 dissous ou qui n’a plus de partenaire au sens de l’article 18, alinéa 1, chiffre 4,
 lorsqu’il partage à nouveau le domicile de ses parents.
-2
-
 Domicile
 
 Art. 25 Par domicile, on entend en principe le domicile défini aux articles 23 et
@@ -544,8 +545,12 @@ au sens de la loi sur les contributions directes (LCDir), les revenus, charges e
 fortune le concernant sont établis notamment sur la base des éléments résultant
 de la dernière décision de taxation, selon les modalités définies par directive.
 Référence à la
-Art. 3015) Les chiffres mentionnés dans le présent chapitre se réfèrent aux
-déclaration d'impôt rubriques de la déclaration d’impôt 2016 et à celles de la décision de taxation.
+Art. 3015)
+déclaration d'impôt
+
+Les chiffres mentionnés dans le présent chapitre se réfèrent aux
+rubriques de la déclaration d’impôt 2016 et à celles de la décision de taxation.
+
 Revenu de
 l'activité
 
@@ -747,10 +752,10 @@ Modification
 
 Art. 4420) 1Toute modification du RDU entraîne un réexamen du droit aux
 prestations.
-Les prestations énoncées aux lettres c) et d) de l’article 16 ne sont réexaminées
-que lorsque le RDU est modifié d'au moins 20%.
 2
 
+Les prestations énoncées aux lettres c) et d) de l’article 16 ne sont réexaminées
+que lorsque le RDU est modifié d'au moins 20%.
 Prestation
 
 Art. 45 1L'octroi, la suppression ou la modification d'une prestation n'entraîne
@@ -877,6 +882,7 @@ d) applique les règles concernant la conservation et la destruction des donnée
 de la BACEDOS;
 e) autorise la communication de données de la BACEDOS à des fins
 statistiques.
+
 Droits d'accès
 
 23)
@@ -926,7 +932,8 @@ dans la BACEDOS font l'objet d'une directive.
 
 Traitement des
 Art. 56 1L’organe d’exploitation de la BACEDOS est compétent pour autoriser,
-données à des fins à des fins statistiques, de planification ou de recherche, le traitement des
+données à des fins
+à des fins statistiques, de planification ou de recherche, le traitement des
 statistiques, de
 planification ou de données contenues dans la BACEDOS par les utilisateurs, ainsi que leur
 communication à des autorités et institutions cantonales, fédérales et
