@@ -3,179 +3,106 @@ jurisdiction: "NE"
 number: "414.195"
 title: "Arrêté concernant la formation professionnelle initiale de forestier-bûcheron/forestière-bûcheronne avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2024-03-01"
-source: "https://www.lexfind.ch/tolv/238577/fr"
+version: "2025-05-27"
+source: "https://rsn.ne.ch/DATA/program/books/rsne/htm/414.195.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11627"
-format: "pdf"
+format: "portal-html"
 ---
 
-414.195
-15
-août
-2007
+15 août 2007
 
-Arrêté
-concernant la formation professionnelle initiale de
-forestier-bûcheron/forestière-bûcheronne avec certificat
-fédéral de capacité (CFC)
+Arrêté concernant la formation professionnelle initiale de forestier-bûcheron/forestière-bûcheronne avec certificat fédéral de capacité (CFC)
 
-Etat au
-1er mars 2024
+[^1]
+
+Etat au 27 mai 2025
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi fédérale sur la formation professionnelle, du 13 décembre 20021);
-vu la loi fédérale sur les forêts, du 4 octobre 19912);
-vu l'ordonnance sur la formation professionnelle initiale de forestièrebûcheronne/forestier-bûcheron avec certificat fédéral de capacité (CFC), du
-1er décembre 20063);
-vu la loi cantonale sur la formation professionnelle, du 22 février 20054);
-vu la loi cantonale sur les forêts, du 6 février 19965);
-sur la proposition de la conseillère d'Etat, cheffe du Département de l'éducation,
-de la culture et des sports,
-sur la proposition du conseiller d'Etat, chef du Département de la gestion du
-territoire,
+
+vu la loi fédérale sur la formation professionnelle, du 13 décembre 2002[^2];
+
+vu la loi fédérale sur les forêts, du 4 octobre 1991[^3];
+
+vu l'ordonnance sur la formation professionnelle initiale de forestière-bûcheronne/forestier-bûcheron avec certificat fédéral de capacité (CFC), du 1<sup>er</sup>décembre 2006[^4];
+
+vu la loi cantonale sur la formation professionnelle, du 22 février 2005[^5];
+
+vu la loi cantonale sur les forêts, du 6 février 1996[^6];
+
+sur la proposition de la conseillère d'Etat, cheffe du Département de l'éducation, de la culture et des sports,
+
+sur la proposition du conseiller d'Etat, chef du Département de la gestion du territoire,
+
 arrête:
-Autorité
 
-Article premier6) Le Département de la formation, des finances et de la
-digitalisation (ci-après: le département) est l'autorité chargée de la formation de
-la profession de forestier-bûcheron/forestière-bûcheronne avec CFC.
+###### Article premier[^7] Autorité
 
-Partage de
-compétences
+Le Département de la formation et des finances (ci-après: le département) est l'autorité chargée de la formation de la profession de forestier-bûcheron/forestière-bûcheronne avec CFC.
 
-Art. 27) L'application des dispositions légales relève de la compétence du
-service des formations postobligatoires et de l'orientation s'agissant de la
-gestion administrative et de celle du service de la faune, des forêts et de la
-nature s'agissant de la gestion technique.
+###### Art. 2[^8] Partage de compétences
 
-Visites
-d'entreprises
+L'application des dispositions légales relève de la compétence du service des formations postobligatoires et de l'orientation s'agissant de la gestion administrative et de celle du service de la faune, des forêts et de la nature s'agissant de la gestion technique.
 
-Art. 38) Le service de la faune, des forêts et de la nature assume les visites
-d'entreprises destinées à s'assurer que les conditions pour former des
-apprenants sont réalisées. Il décide, d'entente avec le service des formations
-FO 2007 No 61
-1) RS 411.10
-2) RS 921.0
-3) RS 412.101.220.36
-4) RSN 414.10
-5) RSN 921.1
-6) Teneur selon A du 18 février 2008 (FO 2008 N° 14). Dans tout le texte, la désignation du
-département a été adaptée en application de l'article 12 de l'A fixant les attributions et
-l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013 (FO 2013 N° 31)
-et de l’A portant modification de l’A fixant les attributions et l'organisation des départements et
-de la chancellerie d'État, du 6 mars 2024 (FO 2024 N° 10), avec effet au 1er mars 2024
-7) Teneur selon A du 12 novembre 2008 (FO 2008 N° 52) et A du 27 septembre 2010 (FO 2010
-N° 39) avec effet rétroactif au 1er janvier 2010 et A du 26 octobre 2011 (FO 2011 N° 43) avec
-effet rétroactif au 1er août 2011
-8) Teneur selon A du 12 novembre 2008 (FO 2008 N° 52) et A du 27 septembre 2010 (FO 2010
-N° 39) avec effet rétroactif au 1er janvier 2010 et A du 26 octobre 2011 (FO 2011 N° 43) avec
-effet rétroactif au 1er août 2011
+###### Art. 3[^9] Visites d'entreprises
 
-1
+Le service de la faune, des forêts et de la nature assume les visites d'entreprises destinées à s'assurer que les conditions pour former des apprenants sont réalisées. Il décide, d'entente avec le service des formations postobligatoires et de l'orientation, de la capacité d'une entreprise à former des apprenants.
 
-414.195
-postobligatoires et de l'orientation, de la capacité d'une entreprise à former des
-apprenants.
-Contrat de
-formation
+###### Art. 4[^10] Contrat de formation
 
-Art. 49) Le contrat de formation professionnelle initiale, muni des signatures
-requises, doit être déposé avant le début de la formation auprès du service de
-la faune, des forêts et de la nature qui le transmet avec son préavis au service
-des formations postobligatoires et de l'orientation.
+Le contrat de formation professionnelle initiale, muni des signatures requises, doit être déposé avant le début de la formation auprès du service de la faune, des forêts et de la nature qui le transmet avec son préavis au service des formations postobligatoires et de l'orientation.
 
-Visites aux
-apprenants
+###### Art. 5[^11] Visites aux apprenants
 
-Art. 510) Le service de la faune, des forêts et de la nature assume les visites
-aux apprenants.
+Le service de la faune, des forêts et de la nature assume les visites aux apprenants.
 
-Cours
-interentreprises
+###### Art. 6 Cours interentreprises
 
-Art. 6 Les apprenants sont tenus de suivre les cours interentreprises suivants:
-1re année
+Les apprenants sont tenus de suivre les cours interentreprises suivants:
 
-Récolte des bois I
-Sylviculture et écologie I
-Premiers secours
+| 1<sup>re</sup> année | Récolte des bois I<br> Sylviculture et écologie I<br> Premiers secours |
+|---|---|
+| 2<sup>e</sup> année | Récolte des bois II<br> Sylviculture et écologie II<br> Génie forestier |
+| 5<sup>e</sup> semestre | Récolte des bois III |
 
-2e année
+###### Art. 7[^12] Commission responsable de la procédure de qualification et experts
 
-Récolte des bois II
-Sylviculture et écologie II
-Génie forestier
+Le département, sur proposition du Département du développement territorial et de l'environnement, nomme au début de chaque période administrative la commission responsable de la procédure de qualification et le collège d'experts.
 
-5e semestre
+###### Art. 8 Examen médical
 
-Récolte des bois III
+Les frais de l'examen médical obligatoire sont supportés par l'apprenant-e, ses représentants légaux ou son employeur.
 
-Commission
-responsable de la
-procédure de
-qualification et
-experts
+###### Art. 9 Frais des cours interentreprises
 
-Art. 711) Le département, sur proposition du Département du développement
-territorial et de l'environnement, nomme au début de chaque période
-administrative la commission responsable de la procédure de qualification et le
-collège d'experts.
+Le financement du solde des frais des cours interentreprises est supporté, après déduction des subventions de la Confédération et du fonds cantonal pour la formation et le perfectionnement professionnels, en totalité par l'Etat de Neuchâtel.
 
-Examen médical
+###### Art. 10[^13] Recours
 
-Art. 8 Les frais de l'examen médical obligatoire sont supportés par l'apprenante, ses représentants légaux ou son employeur.
+Les décisions rendues en application du présent arrêté peuvent faire l'objet d'un recours au département, puis auprès du Tribunal cantonal, conformément à la loi sur la procédure et la juridiction administratives, du 27 juin 1979[^14].
 
-Frais des cours
-interentreprises
+###### Art. 11 Abrogation
 
-Art. 9 Le financement du solde des frais des cours interentreprises est
-supporté, après déduction des subventions de la Confédération et du fonds
-cantonal pour la formation et le perfectionnement professionnels, en totalité par
-l'Etat de Neuchâtel.
+L'arrêté concernant l'apprentissage et l'examen de fin d'apprentissage de forestier-bûcheron, du 19 février 1997[^15], ainsi que l'arrêté portant modification de l'arrêté concernant l'apprentissage et l'examen de fin d'apprentissage de forestier-bûcheron, du 19 février 2007[^16], sont abrogés.
 
-Recours
+###### Art. 12 Entrée en vigueur
 
-Art. 1012) Les décisions rendues en application du présent arrêté peuvent faire
-l'objet d'un recours au département, puis auprès du Tribunal cantonal,
-conformément à la loi sur la procédure et la juridiction administratives, du 27 juin
-197913).
+<sup>1</sup> Le Département de formation et des finances et le Département du développement territorial et de l'environnement sont chargés de l'exécution du présent arrêté qui entre en vigueur immédiatement.
 
-Abrogation
+<sup>2</sup> Il sera publié dans la Feuille officielle et inséré au Recueil de la législation neuchâteloise.
 
-Art. 11 L'arrêté concernant l'apprentissage et l'examen de fin d'apprentissage
-de forestier-bûcheron, du 19 février 199714), ainsi que l'arrêté portant
-9)
-
-Teneur selon A du 12 novembre 2008 (FO 2008 N° 52) et A du 27 septembre 2010 (FO 2010
-N° 39) avec effet rétroactif au 1er janvier 2010 et A du 26 octobre 2011 (FO 2011 N° 43) avec
-effet rétroactif au 1er août 2011
-10) Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
-11) Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
-de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du
-26 juillet 2013 (FO 2013 N° 31), avec effet au 1 er août 2013.
-12) Teneur selon A du 18 février 2008 (FO 2008 N° 14) et A du 22 décembre 2010 (FO 2010 N°51)
-avec effet au 1er janvier 2011
-13) RSN 152.130
-14) FO 1997 N° 16
-
-2
-
-414.195
-modification de l'arrêté concernant l'apprentissage et l'examen de fin
-d'apprentissage de forestier-bûcheron, du 19 février 200715), sont abrogés.
-Entrée en vigueur
-
-Art. 12 1Le Département de formation, des finances et de la digitalisation et le
-Département du développement territorial et de l'environnement sont chargés
-de l'exécution du présent arrêté qui entre en vigueur immédiatement.
-2
-
-Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
-neuchâteloise.
-
-15)
-
-FO 2007 N° 15
-
-3
+[^1]: FO 2007 No 61
+[^2]: RS 411.10
+[^3]: RS 921.0
+[^4]: RS 412.101.220.36
+[^5]: RSN 414.10
+[^6]: RSN 921.1
+[^7]: Teneur selon A du 18 février 2008 (FO 2008 N° 14). Dans tout le texte, la désignation du département a été adaptée en application de l'article 12 de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'état, du 26 juillet 2013 (FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des départements et de la chancellerie d'état, du 27 mai 2025 (FO 2025 N° 23), avec effet immédiat.
+[^8]: Teneur selon A du 12 novembre 2008 (FO 2008 N° 52) et A du 27 septembre 2010 (FO 2010 N° 39) avec effet rétroactif au 1<sup>er</sup> janvier 2010 et A du 26 octobre 2011 (FO 2011 N° 43) avec effet rétroactif au 1<sup>er</sup> août 2011
+[^9]: Teneur selon A du 12 novembre 2008 (FO 2008 N° 52) et A du 27 septembre 2010 (FO 2010 N° 39) avec effet rétroactif au 1<sup>er</sup> janvier 2010 et A du 26 octobre 2011 (FO 2011 N° 43) avec effet rétroactif au 1<sup>er</sup> août 2011
+[^10]: Teneur selon A du 12 novembre 2008 (FO 2008 N° 52) et A du 27 septembre 2010 (FO 2010 N° 39) avec effet rétroactif au 1<sup>er</sup> janvier 2010 et A du 26 octobre 2011 (FO 2011 N° 43) avec effet rétroactif au 1<sup>er</sup> août 2011
+[^11]: Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
+[^12]: Dans tout le texte, la désignation du département a été adaptée en application de l'article 12 de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013 (FO 2013 N° 31), avec effet au 1<sup>er</sup> août 2013.
+[^13]: Teneur selon A du 18 février 2008 (FO 2008 N° 14) et A du 22 décembre 2010 (FO 2010 N°51) avec effet au 1<sup>er</sup> janvier 2011
+[^14]: RSN 152.130
+[^15]: FO 1997 N° 16
+[^16]: FO 2007 N° 15
