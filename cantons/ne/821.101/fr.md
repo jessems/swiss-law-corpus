@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "821.101"
 title: "Règlement d'application de la loi d'introduction de la loi fédérale sur l'assurance-maladie"
 lang: "fr"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/226232/fr"
+version: "2025-05-27"
+source: "https://www.lexfind.ch/tolv/254414/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10311"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ d'application de la loi d'introduction de la loi fédérale sur
 l'assurance-maladie (RALILAMal)
 
 Etat au
-1er janvier 2022
+27 mai 2025
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur l'assurance-maladie (LAMal), du 18 mars 19941);
@@ -34,7 +34,7 @@ arrête:
 
 CHAPITRE PREMIER
 Organisation
-Département de Article premier5) 1Le Département de l’emploi et de la cohésion sociale (cil’emploi et de la après: le département) est chargé de l’application de la législation fédérale et
+Département de Article premier5) 1Le Département de l’économie et de la cohésion sociale (cil’emploi et de la après: le département) est chargé de l’application de la législation fédérale et
 cohésion sociale
 
 cantonale en matière d’assurance-maladie obligatoire des soins.
@@ -65,7 +65,7 @@ FO 2013 No 51
 5) La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
 attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
 (FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
-départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
+départements et de la chancellerie d'État, du 27 mai 2025 (FO 2025 N° 23), avec effet
 immédiat.
 6) Teneur selon A du 6 décembre 2021 (FO 2021 N° 49) avec effet au 1er janvier 2022
 
@@ -145,16 +145,16 @@ requête
 Art. 1011) 1Les assureurs communiquent à l'office les admissions et démissions
 des personnes soumises à l’assurance sur requête au sens des articles 3 et 6,
 alinéa 1, OAMal.
-Les personnes concernées ne peuvent pas bénéficier d’un subside au sens de
-l’article 9 LILAMal.
 2
 
+Les personnes concernées ne peuvent pas bénéficier d’un subside au sens de
+l’article 9 LILAMal.
 7)
 
 Introduit par A du 20 septembre 2017 (FO 2017 N° 38) avec effet immédiat
 RS 142.31
 9) Teneur selon A du 22 février 2021 (FO 2021 N° 8) avec effet rétroactif au 1 er janvier 2021
-10) Abrogés par A du 22 février 2021 (FO 2021 N° 8) avec effet rétroactif au 1 er janvier 2021
+10) Abrogés par A du 22 février 2021 (FO 2021 N° 8) avec effet rétroactif au 1er janvier 2021
 11) Teneur selon A du 22 février 2021 (FO 2021 N° 8) avec effet rétroactif au 1 er janvier 2021
 8)
 
@@ -178,10 +178,10 @@ a) décision
 prouvée dans le délai prévu à l'article 9 du présent règlement et fixe la date à
 
 laquelle elle prend effet.
-Les affiliations d’office sont réparties équitablement entre les assureurs, en
-tenant compte, le cas échéant, du sociétariat des autres membres de la famille.
 2
 
+Les affiliations d’office sont réparties équitablement entre les assureurs, en
+tenant compte, le cas échéant, du sociétariat des autres membres de la famille.
 3Sont réservés les exceptions, les dates d’effets et les délais prévus par le droit
 
 fédéral.
@@ -353,9 +353,9 @@ et démission d’assurés, le type de couverture de l’assuré et sa modificat
 
 actes de défaut de biens délivrés contre leurs assurés en vue du remboursement
 de leurs créances.
-L’office règle les modalités d’application.
-
 3
+
+L’office règle les modalités d’application.
 
 Système
 d’information
@@ -363,10 +363,10 @@ a) généralités
 
 Art. 2615) 1L’office exploite un système d’information pour l’affiliation, la
 réduction des primes et le contentieux.
-A l’égard des assureurs et des personnes soumises à l’obligation d’assurance,
-les données du système d’information de l’office font foi.
 2
 
+A l’égard des assureurs et des personnes soumises à l’obligation d’assurance,
+les données du système d’information de l’office font foi.
 3L'office communique aux assureurs toutes les mutations utiles à l’exécution de
 
 leurs tâches.
@@ -382,10 +382,10 @@ formation (bourses et prêts d’études);
 d) le service chargé des contrôles au sens de l’article 28a LILAMal;
 e) le service en charge des contributions publiques, dans ses tâches portant sur
 la violation des obligations de procédure et la soustraction d’impôt.
-Ont en outre accès aux données en matière d’affiliation, les entités en charge
-de la facturation aux assureurs.
 2
 
+Ont en outre accès aux données en matière d’affiliation, les entités en charge
+de la facturation aux assureurs.
 3
 
 Le tableau en annexe précise pour chaque entité qui a accès au système
@@ -395,8 +395,8 @@ d’information et les modalités de cet accès
 
 Teneur selon A du 22 février 2021 (FO 2021 N° 8) avec effet rétroactif au 1 er janvier 2021
 Teneur selon A du 22 février 2021 (FO 2021 N° 8) avec effet rétroactif au 1 er janvier 2021
-15) Teneur selon A du 22 février 2021 (FO 2021 N° 8) avec effet rétroactif au 1 er janvier 2021
-16) Introduit par A du 22 février 2021 (FO 2021 N° 8) avec effet rétroactif au 1er janvier 2021
+15) Teneur selon A du 22 février 2021 (FO 2021 N° 8) avec effet rétroactif au 1er janvier 2021
+16) Introduit par A du 22 février 2021 (FO 2021 N° 8) avec effet rétroactif au 1 er janvier 2021
 14)
 
 5
@@ -417,9 +417,9 @@ d) responsabilité
 
 Art. 26c18) 1L’office est l’organe de gestion et d’organisation du système
 d’information.
-Il surveille l’application conforme des règles régissant le système et notamment:
-
 2
+
+Il surveille l’application conforme des règles régissant le système et notamment:
 
 a) suit l’utilisation adéquate du système en matière d’accès aux données et de
 leur traitement par les utilisateurs et utilisatrices. Il dispose d’un historique
@@ -459,8 +459,8 @@ qu’elles sont nécessaires.
 17)
 
 Introduit par A du 22 février 2021 (FO 2021 N° 8) avec effet rétroactif au 1 er janvier 2021
-Introduit par A du 22 février 2021 (FO 2021 N° 8) avec effet rétroactif au 1 er janvier 2021
-19) Introduit par A du 22 février 2021 (FO 2021 N° 8) avec effet rétroactif au 1er janvier 2021
+Introduit par A du 22 février 2021 (FO 2021 N° 8) avec effet rétroactif au 1er janvier 2021
+19) Introduit par A du 22 février 2021 (FO 2021 N° 8) avec effet rétroactif au 1 er janvier 2021
 20) Introduit par A du 22 février 2021 (FO 2021 N° 8) avec effet rétroactif au 1 er janvier 2021
 21) Introduit par A du 22 février 2021 (FO 2021 N° 8) avec effet rétroactif au 1 er janvier 2021
 18)
@@ -474,10 +474,10 @@ destruction
 Art. 26g22) 1A l’échéance de leur conservation, les données énumérées à
 l’article 26b sont proposées à l’office des archives de l’Etat (OAEN)
 conformément à l’article 7 de la loi sur l’archivage (LArch), du 22 février 201123).
-Les données proposées à l’OAEN sont ensuite éliminées du fichier par
-effacement irréversible.
 2
 
+Les données proposées à l’OAEN sont ensuite éliminées du fichier par
+effacement irréversible.
 i) règles
 
 Art. 26h24) Pour le surplus, la convention intercantonale relative à la protection
@@ -516,7 +516,8 @@ et à la fin de l’aide sociale matérielle. Le département peut prévoir des
 exceptions.
 b) personnes
 Art. 2926) 1Les personnes bénéficiaires de prestations complémentaires à
-bénéficiaires de l'AVS/AI sont classifiées d'office dans la classification des bénéficiaires dont la
+bénéficiaires de
+l'AVS/AI sont classifiées d'office dans la classification des bénéficiaires dont la
 prestations
 complémentaire prime est subsidiée au maximum à concurrence du montant fixé chaque année
 par le Conseil d’Etat, sur la base du montant fixé par le Département fédéral de
@@ -538,10 +539,10 @@ courant.
 
 Introduit par A du 22 février 2021 (FO 2021 N° 8) avec effet rétroactif au 1 er janvier 2021
 RSN 442.20
-24) Introduit par A du 22 février 2021 (FO 2021 N° 8) avec effet rétroactif au 1 er janvier 2021
+24) Introduit par A du 22 février 2021 (FO 2021 N° 8) avec effet rétroactif au 1er janvier 2021
 25) RSN 150.30
 26) Teneur selon A du 14 novembre 2017 (FO 2017 N° 46) avec effet au 1 er janvier 2018 et A du
-22 février 2021 (FO 2021 N° 8) avec effet rétroactif au 1 er janvier 2021
+22 février 2021 (FO 2021 N° 8) avec effet rétroactif au 1er janvier 2021
 23)
 
 7
@@ -617,33 +618,33 @@ A du 22 février 2021 (FO 2021 N° 8) avec effet rétroactif au 1er janvier 2021
 31) Teneur selon A du 20 février 2017 (FO 2017 N° 8) avec effet au 1er mars 2017 et A du 22
 février 2021 (FO 2021 N° 8) avec effet rétroactif au 1 er janvier 2021
 32) Teneur selon A du 14 novembre 2017 (FO 2017 N° 46) avec effet au 1 er janvier 2018 et A du
-22 février 2021 (FO 2021 N° 8) avec effet rétroactif au 1 er janvier 2021
+22 février 2021 (FO 2021 N° 8) avec effet rétroactif au 1er janvier 2021
 
 8
 
 821.101
+2
+
 L’office informe les assurés lorsque leur revenu déterminant s’inscrit dans les
 normes de classification pouvant donner droit à un subside. Celui-ci doit être
 confirmé par les assurés dans un délai de 30 jours à compter de la date de
 notification de la décision de l’office, par le biais du renvoi d’un questionnaire.
-2
+3
 
 A défaut de renvoi du questionnaire dans le délai fixé, les assurés n’ont pas
 droit au subside identifié. L’office les informe alors qu’ils peuvent déposer une
 nouvelle demande au GSR, selon la procédure prévue pour la classification
 intermédiaire au sens de l’article 18 LILAMal.
-3
-
 4
 
 Si les réponses données dans le questionnaire nécessitent un examen détaillé
 de la situation des assurés, leur droit au subside est suspendu et ils doivent
 déposer une nouvelle demande au GSR dans les 30 jours dès la notification de
 la décision de suspension.
-L’office se réserve le droit d’effectuer des contrôles portant sur les conditions
-d’octroi des subsides conformément à l’article 28a LILAMal.
 5
 
+L’office se réserve le droit d’effectuer des contrôles portant sur les conditions
+d’octroi des subsides conformément à l’article 28a LILAMal.
 b) date d'effet de
 la classification
 
@@ -698,13 +699,13 @@ Teneur selon A du 14 novembre 2017 (FO 2017 N° 46) avec effet au 1 er janvier 2
 9
 
 821.101
+4
+
 Dans les cas décrits aux alinéas 2 et 3, l’article 31, alinéa 2 ne s’applique pas.
 Pour pouvoir obtenir un subside, les assurés doivent déposer une demande
 formelle auprès de l’office, dans un délai de trois mois à compter de la
 notification de la taxation fiscale. La date de réception de la demande est
 déterminante.
-4
-
 d) autre taxation
 
 Art. 34 Toute décision de taxation d'office ou de taxation prorata temporis
@@ -754,15 +755,15 @@ Art. 3836)
 
 1Abrogé.
 
+2
+
 L’assuré majeur en formation initiale est classifié personnellement, sur sa
 demande écrite auprès du GSR. L'office peut procéder à une classification
 d'office lorsqu'il constate que les conditions sont réunies.
-2
+3
 
 Le droit au subside est établi en fonction du revenu déterminant de l’UER dont
 fait partie la personne en formation.
-3
-
 4
 
 En principe, le droit au subside arrêté par le Conseil d'Etat est accordé lorsque
@@ -787,6 +788,8 @@ Teneur selon A du 22 février 2021 (FO 2021 N° 8) avec effet rétroactif au 1er
 du 20 décembre 2021 (FO 2021 N° 51) avec effet au 1er janvier 2022
 
 821.101
+7
+
 Lorsque l’assuré majeur en formation a sa propre UER au motif qu’il est marié,
 en partenariat enregistré, séparé, divorcé, veuf, a un-e partenaire au sens de
 l’article 18, alinéa 1, chiffre 4 du règlement d'exécution de la loi sur
@@ -799,7 +802,7 @@ n’avait pas sa propre UER. Sont réservés les cas où les contributions des
 parents ont été fixées par décision judiciaire ou promesse juridiquement valable,
 lorsqu’elles correspondent manifestement aux capacités contributives actuelles
 des intéressés.
-7
+7bis
 
 Lorsque l’assuré majeur en formation a sa propre UER pour d’autres motifs,
 l’office calcule en principe son droit au subside comme s’il était dans l’UER de
@@ -808,8 +811,6 @@ RELHaCoPS s’il n’avait pas sa propre UER. Sont réservés les cas où les
 contributions des parents ont été fixées par décision judiciaire ou promesse
 juridiquement valable, lorsqu’elles correspondent manifestement aux capacités
 contributives actuelles des intéressés.
-7bis
-
 8Les cas de rigueur sont réservés.
 
 b) deuxième
@@ -817,9 +818,9 @@ formation
 
 Art. 38a37) 1Le droit au subside est établi en fonction du revenu déterminant de
 l’UER dont fait partie la personne en deuxième formation.
-L’article 23 LILAMal est réservé.
-
 2
+
+L’article 23 LILAMal est réservé.
 
 c) procédure
 d'octroi
@@ -831,10 +832,10 @@ conformément à l’article 18, alinéa 3 LILAMal.
 Le subside est accordé dès le mois du dépôt de la demande de prestations
 sociales, jusqu’au terme de l’année civile. Sont réservées l’interruption ou la fin
 de la formation en cours d’année.
-L’office peut prolonger l’octroi du subside, lorsque la formation s’étend sur
-plusieurs années.
 3
 
+L’office peut prolonger l’octroi du subside, lorsque la formation s’étend sur
+plusieurs années.
 Art. 4039)
 Classification
 extraordinaire
@@ -855,7 +856,7 @@ b) la situation familiale de l’assuré se modifie;
 
 Introduit par A du 20 décembre 2021 (FO 2021 N° 51) avec effet au 1 er janvier 2022
 Teneur selon A du 14 novembre 2017 (FO 2017 N° 46) avec effet au 1 er janvier 2018 et A du
-20 décembre 2021 (FO 2021 N° 51) avec effet au 1 er janvier 2022
+20 décembre 2021 (FO 2021 N° 51) avec effet au 1er janvier 2022
 39) Abrogé par A du 20 décembre 2021 (FO 2021 N° 51) avec effet au 1 er janvier 2022
 40) Teneur selon A du 20 décembre 2021 (FO 2021 N° 51) avec effet au 1er janvier 2022
 38)
@@ -898,17 +899,18 @@ Art. 44 L'office peut, en tout temps, procéder au réexamen de la classificatio
 lorsque les circonstances le justifient.
 
 Séjour temporaire Art. 45 Les assurés qui séjournent dans le canton à des fins d’études ou de
-à des fins d'études formation n’ont pas droit au subside jusqu’au terme de celles-ci.
+à des fins d'études
+formation n’ont pas droit au subside jusqu’au terme de celles-ci.
 ou de formation
 Déclaration de
 prise en charge
 
 Art. 45a41) 1Les assurés qui sont au bénéfice d’une déclaration de prise en
 charge n’ont pas droit au subside.
-Sont réservés les subsides versés aux personnes bénéficiaires de l’aide
-sociale.
 2
 
+Sont réservés les subsides versés aux personnes bénéficiaires de l’aide
+sociale.
 Perte du droit
 a) principes
 
@@ -1157,7 +1159,7 @@ Règlement d’application de la loi d’introduction de la loi fédérale sur
 l’assurance-maladie (RALILAMal)
 Articles
 CHAPITRE PREMIER – Organisation
-Département de l’emploi et de la cohésion sociale ……………….………..
+Département de l’économie et de la cohésion sociale……………………….
 
 1
 
@@ -1458,7 +1460,6 @@ Entrée en vigueur ……………………………………………………�
 ANNEXE47)
 Accès aux données du système d'information DIOCAM (art. 26a RALILAMal)
 Sigles et abréviations :
-
 O = Oui
 N = Non
 
