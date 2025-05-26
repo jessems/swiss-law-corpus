@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "133.2"
 title: "Arrêté d'application de la législation fédérale en matière d'établissement de documents d'identité"
 lang: "fr"
-version: "2021-05-25"
-source: "https://www.lexfind.ch/tolv/208790/fr"
+version: "2025-05-27"
+source: "https://www.lexfind.ch/tolv/254232/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11508"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ d'application de la législation fédérale en matière
 d'établissement de documents d'identité
 
 État au
-25 mai 2021
+27 mai 2025
 
 Le Conseil d’État de la République et Canton de Neuchâtel,
 vu l'article 4, alinéa 1, 4a, alinéa 1, et l'article 5, alinéa 1 de la loi fédérale sur les
@@ -105,15 +105,13 @@ d'établissement de documents d'identité, du 11 décembre 20026), est abrogé.
 
 Exécution
 
-Art. 87) Le Département de l’économie, de la sécurité et de la culture est chargé
-de l'exécution du présent arrêté.
+Art. 87) Le Département de la sécurité, de la digitalisation et de la culture est
+chargé de l'exécution du présent arrêté.
 
 Entrée en vigueur
 et publication
 
 Art. 9
-
-1
 
 Le présent arrêté entre en vigueur le 1er octobre 2016.
 
@@ -123,11 +121,12 @@ Il sera publié dans la Feuille officielle et inséré au Recueil de la législa
 neuchâteloise.
 
 5)
-
 6)
 7)
 
 2
+
+1
 
 Introduit par A du 2 mai 2018 (FO 2018 N° 18) avec effet au lendemain de sa publication dans
 la FO, soit le 5 mai 2018
@@ -135,5 +134,5 @@ FO 2002 N° 95
 La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
 attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
 (FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
-départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
+départements et de la chancellerie d'État, du 27 mai 2025 (FO 2025 N° 23), avec effet
 immédiat.
