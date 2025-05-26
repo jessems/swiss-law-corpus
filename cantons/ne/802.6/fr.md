@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "802.6"
 title: "Arrêté relatif à la surveillance et au financement des institutions prenant en charge des personnes sujettes à des conduites addictives et tributaires de soins"
 lang: "fr"
-version: "2021-05-25"
-source: "https://www.lexfind.ch/tolv/226203/fr"
+version: "2025-05-27"
+source: "https://www.lexfind.ch/tolv/254390/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11849"
 format: "pdf"
 ---
@@ -16,16 +16,16 @@ août
 
 Arrêté
 relatif à la surveillance et au financement des institutions
-prenant en charge des personnes sujettes à des
-conduites addictives et tributaires de soins1)
+prenant en charge des personnes sujettes à des conduites
+addictives et tributaires de soins1)
 
 Etat au
-25 mai 2021
+27 mai 2025
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu l'article 79 de la loi de santé, du 6 février 19952);
-vu les conditions-cadres concernant les institutions de thérapie résidentielle
-des toxicomanes édictées par la Conférence des délégués cantonaux aux
+vu les conditions-cadres concernant les institutions de thérapie résidentielle des
+toxicomanes édictées par la Conférence des délégués cantonaux aux
 problèmes de toxicomanie (CDCT), du 30 octobre 1997;
 vu les travaux du bureau exécutif de la commission cantonale de lutte contre la
 drogue;
@@ -37,17 +37,16 @@ arrête:
 Champ
 d'application
 
-Article premier Le présent arrêté s'applique aux institutions prenant en
-charge des personnes sujettes à des conduites addictives et tributaires de
-soins.
+Article premier Le présent arrêté s'applique aux institutions prenant en charge
+des personnes sujettes à des conduites addictives et tributaires de soins.
 
 Définition
 
-Art. 23) Est réputée institution au sens du présent arrêté, tout établissement
-de droit public ou privé accueillant, en mode résidentiel ou ambulatoire, des
-adultes auxquels il offre logement, nourriture, prise en charge et/ou soins, ainsi
-que toute communauté, famille ou personne prenant en charge plus d'une
-personne sujette à des conduites addictives et tributaire de soins.
+Art. 23) Est réputée institution au sens du présent arrêté, tout établissement de
+droit public ou privé accueillant, en mode résidentiel ou ambulatoire, des adultes
+auxquels il offre logement, nourriture, prise en charge et/ou soins, ainsi que toute
+communauté, famille ou personne prenant en charge plus d'une personne
+sujette à des conduites addictives et tributaire de soins.
 
 Exceptions
 
@@ -60,12 +59,14 @@ Régime de
 l'autorisation
 
 Art. 45) Nul ne peut exploiter une institution soumise au présent arrêté sans
-être au bénéfice d'une autorisation délivrée par le service d’accompagnement
-et d’hébergement de l’adulte (SAHA, ci-après: le service).
+être au bénéfice d'une autorisation délivrée par le service d’accompagnement et
+d’hébergement de l’adulte (SAHA, ci-après: le service).
+
+Demande
 
 1)
 
-Teneur selon A du 22 novembre 2017 (FO 2017 N° 47) avec effet rétroactif au 1er juin 2017
+Teneur selon A du 22 novembre 2017 (FO 2017 N° 47) avec effet rétroactif au 1 er juin 2017
 FO 1999 No 64
 2) RSN 800.1
 3) Teneur selon A du 22 novembre 2017 (FO 2017 N° 47) avec effet rétroactif au 1 er juin 2017
@@ -77,8 +78,6 @@ juin 2017
 1
 
 802.6
-Demande
-
 Art. 5 1Les demandes d'autorisation doivent être présentées au moyen des
 formules officielles délivrées par le service et être accompagnées des pièces
 justificatives suivantes:
@@ -104,9 +103,9 @@ c) l'adéquation de cursus professionnel et de la formation des intervenants;
 d) l'existence d'un personnel suffisant;
 e) la couverture médicale par un médecin possédant les titres requis et au
 bénéfice d'une autorisation de pratiquer dans le canton;
-f) l'existence et la tenue de dossiers individuels pour chaque personne prise
-en charge et ce, dans le cadre du respect des principes sur la protection
-des données et le secret professionnel;
+f) l'existence et la tenue de dossiers individuels pour chaque personne prise en
+charge et ce, dans le cadre du respect des principes sur la protection des
+données et le secret professionnel;
 g) l'existence de contacts extérieurs réguliers et la volonté de favoriser la
 réinsertion;
 h) le respect des droits des personnes prises en charge;
@@ -170,15 +169,15 @@ Retrait de
 l'autorisation
 a) conditions
 
-Art. 12 Le service peut, en tout temps, retirer l'autorisation si les conditions
-de son octroi ne sont plus remplies ou si son titulaire manque gravement à ses
+Art. 12 Le service peut, en tout temps, retirer l'autorisation si les conditions de
+son octroi ne sont plus remplies ou si son titulaire manque gravement à ses
 devoirs.
 
 b) procédure
 
-Art. 13 Avant de procéder à un retrait, le service informe les responsables
-des insuffisances constatées, les entend et, cas échéant, les met en demeure
-d'y remédier dans un délai déterminé.
+Art. 13 Avant de procéder à un retrait, le service informe les responsables des
+insuffisances constatées, les entend et, cas échéant, les met en demeure d'y
+remédier dans un délai déterminé.
 
 c) mesures
 d'urgence
@@ -190,8 +189,8 @@ Droit de plainte
 des pensionnaires
 
 Art. 15 1Tout pensionnaire a le droit de se plaindre de manière formelle ou
-informelle auprès du service, s'il estime avoir subi un traitement inapproprié,
-non respectueux de sa personne.
+informelle auprès du service, s'il estime avoir subi un traitement inapproprié, non
+respectueux de sa personne.
 2
 
 Le service entend le plaignant, établit les faits et rend sa décision qui est
@@ -199,15 +198,16 @@ communiquée aux parties avec indication des voies de recours.
 Subventions
 
 Art. 15a6) Les dispositions relatives aux institutions sociales du règlement
-d'exécution de la loi sur les mesures en faveur des invalides, du 29 mars
-19897) s'appliquent.
+d'exécution de la loi sur les mesures en faveur des invalides, du 29 mars 19897)
+s'appliquent.
 
 Recours
 
 Art. 168) Les décisions du service peuvent faire l'objet d'un recours au
-Département de l’économie, de la sécurité et de la culture (ci-après: le
-département), puis du Tribunal cantonal.
+Département de l’économie et de la cohésion sociale (ci-après: le département),
+puis du Tribunal cantonal.
 
+Exécution
 6)
 7)
 8)
@@ -215,22 +215,18 @@ département), puis du Tribunal cantonal.
 Introduit par A du 22 novembre 2017 (FO 2017 N° 47) avec effet rétroactif au 1er juin 2017
 RSN 820.221
 Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1er janvier 2011 et A du
-22 novembre 2017 (FO 2017 N° 47) avec effet rétroactif au 1 er juin 2017. L
-désignations du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
-(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation
-des départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
-immédiat.
+22 novembre 2017 (FO 2017 N° 47) avec effet rétroactif au 1 er juin 2017. La désignation du
+département a été adaptée en application de l'article 12 de l'A fixant les attributions et
+l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013 (FO 2013 N° 31)
+et de l’A portant modification de l’A fixant les attributions et l'organisation des départements et
+de la chancellerie d'État, du 27 mai 2025 (FO 2025 N° 23), avec effet immédiat.
 
 3
 
 802.6
-
-Exécution
-
-Art. 179) Le département est chargé de l'exécution du présent arrêté, qui
-entre immédiatement en vigueur, sera publié dans la Feuille officielle et inséré
-au Recueil de la législation neuchâteloise.
+Art. 179) Le département est chargé de l'exécution du présent arrêté, qui entre
+immédiatement en vigueur, sera publié dans la Feuille officielle et inséré au
+Recueil de la législation neuchâteloise.
 
 9)
 
