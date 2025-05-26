@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "841.21"
 title: "Décret concernant une deuxième action d'aide à la construction de logements à loyer modeste"
 lang: "fr"
-version: "2024-03-01"
-source: "https://www.lexfind.ch/tolv/238635/fr"
+version: "2025-05-27"
+source: "https://www.lexfind.ch/tolv/254432/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11448"
 format: "pdf"
 ---
@@ -15,11 +15,11 @@ février
 1957
 
 Décret
-concernant une deuxième action d'aide
-à la construction de logements à loyer modeste
+concernant une deuxième action d'aide à la construction
+de logements à loyer modeste
 
 Etat au
-1er mars 2024
+27 mai 2025
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat,
@@ -42,8 +42,7 @@ son emprunt.
 2
 
 La dépense de 25.000 francs incombant annuellement à l'Etat sera portée au
-chapitre des dépenses du Département de la formation, des finances et de la
-digitalisation.
+chapitre des dépenses du Département de la formation et des finances.
 Art. 3 En plus de l'engagement qu'elles ont à prendre vis-à-vis de l'Etat selon
 les dispositions de l'article 2 ci-devant, les communes intéressées doivent mettre
 à disposition des constructeurs de logements à loyer modeste des terrains à titre
@@ -57,12 +56,13 @@ fixé par l'Etat (½% inférieur à celui de l'emprunt conclu par l'Etat).
 
 Elles remboursent le capital au moyen d'un amortissement dont le taux initial
 est de 1% l'an et qui forme avec l'intérêt une annuité invariable.
+
 RLN II 630
 1) La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
 attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
 (FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
-départements et de la chancellerie d'État, du 6 mars 2024 (FO 2024 N° 10), avec effet au 1er
-mars 2024
+départements et de la chancellerie d'État, du 27 mai 2025 (FO 2025 N° 23), avec effet
+immédiat.
 
 1
 
