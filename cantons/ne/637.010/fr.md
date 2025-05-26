@@ -3,123 +3,73 @@ jurisdiction: "NE"
 number: "637.010"
 title: "Arrêté d'exécution de la loi d'introduction de la loi fédérale sur l'impôt fédéral direct"
 lang: "fr"
-version: "2024-03-01"
-source: "https://www.lexfind.ch/tolv/238662/fr"
+version: "2025-05-27"
+source: "https://rsn.ne.ch/DATA/program/books/rsne/htm/637.010.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11020"
-format: "pdf"
+format: "portal-html"
 ---
 
-637.010
-1er
-novembre
-2000
+1<sup>er</sup> novembre 2000
 
-Arrêté
-d'exécution de la loi d'introduction
-de la loi fédérale sur l'impôt fédéral direct
+Arrêté d'exécution de la loi d'introduction de la loi fédérale sur l'impôt fédéral direct
 
-Etat au
-1er mars 2024
+[^1]
+
+Etat au 27 mai 2025
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi d'introduction de la loi fédérale sur l'impôt fédéral direct, du 22 mars
-20001);
-sur la proposition du conseiller d'Etat, chef du Département des finances et des
-affaires sociales,
+
+vu la loi d'introduction de la loi fédérale sur l'impôt fédéral direct, du 22 mars 2000[^2];
+
+sur la proposition du conseiller d'Etat, chef du Département des finances et des affaires sociales,
+
 arrête:
 
-Administration
-cantonale de
-l'impôt fédéral
-direct
+###### Article premier Administration cantonale de l'impôt fédéral direct
 
-Article premier 1Le service des contributions
-administration cantonale de l'impôt fédéral direct.
+<sup>1</sup> Le service des contributions est désigné comme administration cantonale de l'impôt fédéral direct.
 
-Taxation
-a) préparation
+<sup>2</sup> Sauf disposition contraire, il est l'organe cantonal d'exécution de la législation fédérale en matière d'impôt fédéral direct.
 
-Art. 2 Le service des contributions procède, avec le concours du service
-financier de l'Etat et des autorités communales, à la préparation des opérations
-de taxation.
+###### Art. 2 Taxation – a) préparation
 
-b) décision
+Le service des contributions procède, avec le concours du service financier de l'Etat et des autorités communales, à la préparation des opérations de taxation.
 
-Art. 3 Les opérations de taxation sont effectuées par les autorités prévues par
-la loi sur les contributions directes, du 22 mars 2000.
+###### Art. 3 b) décision
 
-Réclamation
+Les opérations de taxation sont effectuées par les autorités prévues par la loi sur les contributions directes, du 22 mars 2000.
 
-Art. 4 Le service des contributions statue sur les réclamations déposées contre
-les décisions de taxation.
+###### Art. 4 Réclamation
 
-Perception
+Le service des contributions statue sur les réclamations déposées contre les décisions de taxation.
 
-Art. 5 L'impôt fédéral direct est perçu par le service financier avec le concours
-des communes.
+###### Art. 5 Perception
 
-Remise
+L'impôt fédéral direct est perçu par le service financier avec le concours des communes.
 
-Art. 6 1La demande en remise d'impôt doit être adressée au service financier,
-lequel statue à titre définitif sur les demandes dont le montant n'excède pas la
-somme fixée par le Département fédéral des finances.
+###### Art. 6 Remise
 
-est
+<sup>1</sup> La demande en remise d'impôt doit être adressée au service financier, lequel statue à titre définitif sur les demandes dont le montant n'excède pas la somme fixée par le Département fédéral des finances.
 
-désigné
+<sup>2</sup> Dans les cas d'impôt fédéral à la source, la demande doit être adressée conjointement avec la demande en remise déposée en matière d'impôts cantonal et communal, selon la procédure fixée par la loi sur les contributions directes, du 22 mars 2000.
 
-comme
+<sup>3</sup> Pour le surplus, la législation fédérale est applicable.
 
-2
+###### Art. 7 Répartition de l'impôt fédéral direct
 
-Sauf disposition contraire, il est l'organe cantonal d'exécution de la législation
-fédérale en matière d'impôt fédéral direct.
+Le service financier procède à la répartition de l'impôt fédéral direct entre la Confédération et les cantons.
 
-2
+###### Art. 8 Abrogation
 
-Dans les cas d'impôt fédéral à la source, la demande doit être adressée
-conjointement avec la demande en remise déposée en matière d'impôts
-cantonal et communal, selon la procédure fixée par la loi sur les contributions
-directes, du 22 mars 2000.
-3
+L'arrêté d'exécution de la loi d'introduction de la loi fédérale sur l'impôt fédéral direct, du 21 novembre 1994[^3], est abrogé.
 
-Pour le surplus, la législation fédérale est applicable.
+###### Art. 9[^4] Dispositions finales
 
-Répartition de
-l'impôt fédéral
-direct
-FO 2000 No 85
-1) RSN 631.0
+<sup>1</sup> Le Département de la formation et des finances est chargé de veiller à l'exécution du présent arrêté qui entrera en vigueur le 1<sup>er</sup> janvier 2001.
 
-1
+<sup>2</sup> Il sera publié dans la Feuille officielle et inséré au Recueil de la législation neuchâteloise.
 
-637.010
-Art. 7 Le service financier procède à la répartition de l'impôt fédéral direct entre
-la Confédération et les cantons.
-Abrogation
-
-Art. 8 L'arrêté d'exécution de la loi d'introduction de la loi fédérale sur l'impôt
-fédéral direct, du 21 novembre 19942), est abrogé.
-
-Dispositions
-finales
-
-Art. 93) 1Le Département de la formation, des finances et de la digitalisation est
-chargé de veiller à l'exécution du présent arrêté qui entrera en vigueur le 1er
-janvier 2001.
-2
-
-Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
-neuchâteloise.
-
-2)
-3)
-
-2
-
-FO 1994 N° 91
-La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
-(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
-départements et de la chancellerie d'État, du 6 mars 2024 (FO 2024 N° 10), avec effet au 1er
-mars 2024
+[^1]: FO 2000 No 85
+[^2]: RSN 631.0
+[^3]: FO 1994 N° 91
+[^4]: La désignation du département a été adaptée en application de l'article 12 de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'état, du 26 juillet 2013 (FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des départements et de la chancellerie d'état, du 27 mai 2025 (FO 2025 N° 23), avec effet immédiat.
