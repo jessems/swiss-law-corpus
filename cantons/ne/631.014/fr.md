@@ -3,160 +3,102 @@ jurisdiction: "NE"
 number: "631.014"
 title: "Règlement concernant l'accès aux données fiscales par le guichet sécurisé unique"
 lang: "fr"
-version: "2024-03-01"
-source: "https://www.lexfind.ch/tolv/238608/fr"
+version: "2025-05-27"
+source: "https://rsn.ne.ch/DATA/program/books/rsne/htm/631.014.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11296"
-format: "pdf"
+format: "portal-html"
 ---
 
-631.014
-9
-février
-2005
+9 février 2005
 
-Règlement
-concernant l'accès aux données fiscales
-par le guichet sécurisé unique
+Règlement concernant l'accès aux données fiscales par le guichet sécurisé unique
 
-Etat au
-1er mars 2024
+[^1]
+
+Etat au 27 mai 2025
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi sur les contributions directes (LCdir), du 21 mars 20001);
-vu la loi sur le guichet sécurisé unique (LGSU), du 28 septembre 20042);
-sur la proposition de la conseillère d'Etat, cheffe du Département des finances
-et des affaires sociales,
+
+vu la loi sur les contributions directes (LCdir), du 21 mars 2000[^2];
+
+vu la loi sur le guichet sécurisé unique (LGSU), du 28 septembre 2004[^3];
+
+sur la proposition de la conseillère d'Etat, cheffe du Département des finances et des affaires sociales,
+
 arrête:
 
-CHAPITRE PREMIER
-Taxation des impôts et des droits
-Prestations
+# CHAPITRE premier Taxation des impôts et des droits
 
-Article premier Les prestations suivantes sont disponibles sur le guichet
-sécurisé unique:
-a) la consultation des notifications de taxation de l'impôt direct des personnes
-physiques;
-b) la consultation des décomptes débiteurs de l'impôt à la source;
-c) la consultation des extraits immobiliers et des procès-verbaux de l'estimation
-cadastrale;
-d) la consultation des notifications de taxation des gains immobiliers;
-e) la consultation des notifications de taxation des droits de mutation.
+###### Article premier Prestations
 
-Accès et
-représentation
+Les prestations suivantes sont disponibles sur le guichet sécurisé unique:
 
-Art. 2 1Le contribuable a accès uniquement aux données relatives à sa propre
-situation.
-2
+- a) la consultation des notifications de taxation de l'impôt direct des personnes physiques;
+- b) la consultation des décomptes débiteurs de l'impôt à la source;
+- c) la consultation des extraits immobiliers et des procès-verbaux de l'estimation cadastrale;
+- d) la consultation des notifications de taxation des gains immobiliers;
+- e) la consultation des notifications de taxation des droits de mutation.
 
-Le débiteur d'impôt à la source a accès aux données relatives au décompte
-d'impôt à la source dont il est légalement responsable.
-3
+###### Art. 2 Accès et représentation
 
-Le mandataire a accès aux données relatives aux personnes qu'il représente,
-dans le cadre des pouvoirs de représentation conférés par le mandant. Est
-considérée comme mandataire la personne mentionnée en tant que tel sur la
-déclaration d'impôt signée par le contribuable, pour les prestations relatives à
-cet impôt.
-Toute personne peut consulter les extraits immobiliers à condition qu’elle rende
-son intérêt vraisemblable. Cet intérêt est rendu vraisemblable en particulier
-lorsque la demande d’extrait est directement liée à la conclusion d'un contrat.
-4
+<sup>1</sup> Le contribuable a accès uniquement aux données relatives à sa propre situation.
 
-FO 2005 N° 13
-1) RSN 631.0
-2) RSN 150.40
+<sup>2</sup> Le débiteur d'impôt à la source a accès aux données relatives au décompte d'impôt à la source dont il est légalement responsable.
 
-1
+<sup>3</sup> Le mandataire a accès aux données relatives aux personnes qu'il représente, dans le cadre des pouvoirs de représentation conférés par le mandant. Est considérée comme mandataire la personne mentionnée en tant que tel sur la déclaration d'impôt signée par le contribuable, pour les prestations relatives à cet impôt.
 
-631.014
-CHAPITRE 2
-Perception des impôts et des droits
-Prestations
+<sup>4</sup> Toute personne peut consulter les extraits immobiliers à condition qu’elle rende son intérêt vraisemblable. Cet intérêt est rendu vraisemblable en particulier lorsque la demande d’extrait est directement liée à la conclusion d'un contrat.
 
-Art. 3 Les prestations suivantes sont disponibles sur le guichet sécurisé
-unique:
-a) la consultation des comptes courants de l'impôt direct des personnes
-physiques;
-b) la consultation des échéances et les montants des documents de perception
-de l'impôt direct des personnes physiques;
-c) la consultation des bases de calcul des tranches de l'impôt direct des
-personnes physiques;
-d) la consultation des comptes courants de l'impôt à la source.
+# CHAPITRE 2 Perception des impôts et des droits
 
-Accès et
-représentation
+###### Art. 3 Prestations
 
-Art. 4 1Le contribuable a accès uniquement aux données relatives à sa propre
-situation.
-2
+Les prestations suivantes sont disponibles sur le guichet sécurisé unique:
 
-Le débiteur d'impôt à la source a accès aux données relatives au décompte
-d'impôt à la source dont il est légalement responsable.
-3
+- a) la consultation des comptes courants de l'impôt direct des personnes physiques;
+- b) la consultation des échéances et les montants des documents de perception de l'impôt direct des personnes physiques;
+- c) la consultation des bases de calcul des tranches de l'impôt direct des personnes physiques;
+- d) la consultation des comptes courants de l'impôt à la source.
 
-Le mandataire a accès aux données relatives aux personnes qu'il représente,
-dans le cadre des pouvoirs de représentation conférés par le mandant.
+###### Art. 4 Accès et représentation
 
-CHAPITRE 3
-Dispositions communes
-Responsabilité
+<sup>1</sup> Le contribuable a accès uniquement aux données relatives à sa propre situation.
 
-Art. 5 Les données informatiques sont fournies sans garantie. Seuls les
-documents officiels notifiés au contribuable et au débiteur font foi.
+<sup>2</sup> Le débiteur d'impôt à la source a accès aux données relatives au décompte d'impôt à la source dont il est légalement responsable.
 
-Frais
+<sup>3</sup> Le mandataire a accès aux données relatives aux personnes qu'il représente, dans le cadre des pouvoirs de représentation conférés par le mandant.
 
-Art. 6 Les prestations du guichet sécurisé unique sont gratuites, sous réserve
-des exceptions suivantes:
-a) la consultation du fichier immobilier par d'autres personnes que le
-propriétaire, pour la consultation des données se rapportant à ses propres
-immeubles, est soumise à un émolument de 8 francs;
-b) la consultation du fichier immobilier par un mandataire ou un notaire est
-soumise à un émolument de 5 francs.
+# chapitre 3 Dispositions communes
 
-Renvoi
+###### Art. 5 Responsabilité
 
-Art. 7 Au surplus, les conditions d'utilisation du guichet sécurisé unique sont
-régies par la législation cantonale applicable en matière du guichet sécurisé
-unique.
+Les données informatiques sont fournies sans garantie. Seuls les documents officiels notifiés au contribuable et au débiteur font foi.
 
-CHAPITRE 4
-Dispositions finales
-Abrogations
+###### Art. 6 Frais
 
-Art. 8 Sont abrogés les alinéas 3 et 4 de l'article 23 du règlement général
-d'application de la loi sur les contributions directes (RELCdir), du 1er novembre
-20003).
+Les prestations du guichet sécurisé unique sont gratuites, sous réserve des exceptions suivantes:
 
-3)
+- a) la consultation du fichier immobilier par d'autres personnes que le propriétaire, pour la consultation des données se rapportant à ses propres immeubles, est soumise à un émolument de 8 francs;
+- b) la consultation du fichier immobilier par un mandataire ou un notaire est soumise à un émolument de 5 francs.
 
-2
+###### Art. 7 Renvoi
 
-RSN 631.01
+Au surplus, les conditions d'utilisation du guichet sécurisé unique sont régies par la législation cantonale applicable en matière du guichet sécurisé unique.
 
-631.014
-Entrée en vigueur
-et exécution
+# chapitre 4 Dispositions finales
 
-Art. 94)
+###### Art. 8 Abrogations
 
-1
+Sont abrogés les alinéas 3 et 4 de l'article 23 du règlement général d'application de la loi sur les contributions directes (RELCdir), du 1<sup>er</sup>novembre 2000[^4].
 
-Le présent arrêté entre en vigueur avec effet au 1er mars 2005.
+###### Art. 9[^5] Entrée en vigueur et exécution
 
-2
+<sup>1</sup> Le présent arrêté entre en vigueur avec effet au 1<sup>er</sup> mars 2005.
 
-Le Département de la formation, des finances et de la digitalisation est chargé
-de veiller à l'exécution du présent règlement qui sera publié dans la Feuille
-officielle et inséré au Recueil de la législation neuchâteloise.
+<sup>2</sup> Le Département de la formation et des finances est chargé de veiller à l'exécution du présent règlement qui sera publié dans la Feuille officielle et inséré au Recueil de la législation neuchâteloise.
 
-4)
-
-La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
-(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
-départements et de la chancellerie d'État, du 6 mars 2024 (FO 2024 N° 10), avec effet au 1er
-mars 2024
-
-3
+[^1]: FO 2005 N° 13
+[^2]: RSN 631.0
+[^3]: RSN 150.40
+[^4]: RSN 631.01
+[^5]: La désignation du département a été adaptée en application de l'article 12 de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'état, du 26 juillet 2013 (FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des départements et de la chancellerie d'état, du 27 mai 2025 (FO 2025 N° 23), avec effet immédiat.
