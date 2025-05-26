@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.110.1"
 title: "Règlement général des filières de maturité professionnelle"
 lang: "fr"
-version: "2024-03-01"
-source: "https://www.lexfind.ch/tolv/238558/fr"
+version: "2025-05-27"
+source: "https://www.lexfind.ch/tolv/254313/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10888"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Règlement
 général des filières de maturité professionnelle
 
 Etat au
-1er mars 2024
+27 mai 2025
 
 La conseillère d’État, cheffe du Département de la formation, de la digitalisation
 et des sports,
@@ -63,7 +63,7 @@ FO 2015 No 34
 2) RS 412.103.1
 3) RSN 414.10
 4) RSN 414.110
-5) Teneur selon A du 8 juillet 2022 (FO 2022 N° 30) avec effet au 1 er août 2022 et A du 6 juillet
+5) Teneur selon A du 8 juillet 2022 (FO 2022 N° 30) avec effet au 1er août 2022 et A du 6 juillet
 2023 (FO 2023 N° 29) avec effet à la rentrée scolaire 2023-2024
 6) Teneur selon A du 29 juin 2016 (FO 2016 N° 28) avec effet au 1 er août 2016
 
@@ -77,9 +77,9 @@ Autorité de
 surveillance
 
 Art. 47) 1Sous réserve des compétences du Conseil d'État, le Département de
-la formation, des finances et de la digitalisation (DFFD) (ci-après : le
-département) exerce les attributions concernant la maturité professionnelle par
-l'intermédiaire du service des formations postobligatoires et de l'orientation (ciaprès : le service).
+la formation et des finances (ci-après : le département) exerce les attributions
+concernant la maturité professionnelle par l'intermédiaire du service des
+formations postobligatoires et de l'orientation (ci-après : le service).
 2
 
 Demeurent également réservées les compétences du conseil cantonal de la
@@ -125,12 +125,12 @@ c) comptabiliser 29 points dans les 5 disciplines à niveaux du cycle 3.
 
 Teneur selon A du 29 juin 2016 (FO 2016 N° 28) avec effet au 1 er août 2016, A du 8 juillet
 2022 (FO 2022 N° 30) avec effet au 1er août 2022 et A du 6 juillet 2023 (FO 2023 N° 29) avec
-effet à la rentrée scolaire 2023-2024. La désignation du département a été adaptée en
-application de l'article 12 de l'A fixant les attributions et l'organisation des départements et de
-la chancellerie d'État, du 26 juillet 2013 (FO 2013 N° 31) et de l’A portant modification de l’A
-fixant les attributions et l'organisation des départements et de la chancellerie d'État, du 6 mars
-2024 (FO 2024 N° 10), avec effet au 1er mars 2024
-8) Teneur selon A du 29 juin 2016 (FO 2016 N° 28) avec effet au 1er août 2016, A du 8 juillet
+effet à la rentrée scolaire 2023-2024. Dans tout le texte, la désignation du département a été
+adaptée en application de l'article 12 de l'A fixant les attributions et l'organisation des
+départements et de la chancellerie d'État, du 26 juillet 2013 (FO 2013 N° 31) et de l’A portant
+modification de l’A fixant les attributions et l'organisation des départements et de la
+chancellerie d'État, du 6 mars 2024 (FO 2024 N° 10), avec effet au 1er mars 2024
+8) Teneur selon A du 29 juin 2016 (FO 2016 N° 28) avec effet au 1 er août 2016, A du 8 juillet
 2022 (FO 2022 N° 30) avec effet au 1er août 2022 et A du 6 juillet 2023 (FO 2023 N° 29) avec
 effet à la rentrée scolaire 2023-2024
 9) Teneur selon A du 24 juin 2019 (FO 2020 N° 33) avec effet au 1 er janvier 2021
@@ -150,19 +150,19 @@ a) avoir suivi l'anglais pendant toute la 11e;
 b) avoir suivi au moins 3 disciplines en niveau 2 pendant toute la 11e parmi les
 5 disciplines à niveaux du cycle 3;
 c) comptabiliser 29 points sur les 5 disciplines à niveaux en fin de 11e.
+3
+
 Les conditions d’inscription font partie intégrante des conditions d’admission ;
 si elles ne sont pas remplies, l’élève ne peut être admis-e en fin d’année, sous
 réserve de l’article 10a.
-3
-
 4
 
 Les élèves qui ont terminé leur scolarité obligatoire avant 2018 doivent être
 promu-e-s de section maturité en fin de 11e.
-Les élèves qui remplissent les conditions d’admission en MP2 sont également
-admissibles en MP1.
 5
 
+Les élèves qui remplissent les conditions d’admission en MP2 sont également
+admissibles en MP1.
 Conditions
 d'admission en
 filière MP intégrée
@@ -182,11 +182,11 @@ suivantes:
 a) avoir suivi l’anglais pendant toute la 11e;
 b) comptabiliser 26 points dans les 5 disciplines à niveaux du cycle 3 en fin de
 11e.
+3
+
 Les conditions d’inscription font partie intégrante des conditions d’admission ;
 si elles ne sont pas remplies, l’élève ne peut être admis-e en fin d’année, sous
 réserve de l’article 10a.
-3
-
 4
 
 Pour celles et ceux qui ont terminé leur scolarité obligatoire avant 2018, sont
@@ -195,10 +195,10 @@ de la section moderne et d’une classe de raccordement qui ont rempli les
 conditions de promotion au terme du premier et du second semestre de 11e
 année avec un total de 18 points au moins en français, allemand, anglais ou
 italien et mathématiques.
-Les élèves qui remplissent les conditions d’admission en MP2 sont également
-admissibles en MP1.
 5
 
+Les élèves qui remplissent les conditions d’admission en MP2 sont également
+admissibles en MP1.
 Conditions
 d’admission en
 filière MP pour les
@@ -215,7 +215,7 @@ Teneur selon A du 24 juin 2019 (FO 2020 N° 33) avec effet au 1 er janvier 2021,
 2021 (FO 2021 N° 10) avec effet au 1er mars 2021 et A du 6 juillet 2023 (FO 2023 N° 29) avec
 effet à la rentrée scolaire 2023-2024
 12) Introduit par A du 20 mars 2018 (FO 2018 N° 14) avec effet immédiat, modifié par A du 24 juin
-2019 (FO 2020 N° 33) avec effet au 1 er janvier 2021 et A du 4 mars 2021 (FO 2021 N° 10)
+2019 (FO 2020 N° 33) avec effet au 1er janvier 2021 et A du 4 mars 2021 (FO 2021 N° 10)
 avec effet au 1er mars 2021
 
 3
@@ -230,11 +230,11 @@ ou précédente, remplissent les exigences suivantes:
 a) avoir suivi l’anglais pendant toute la 11e;
 b) comptabiliser 26 points sur les 5 disciplines à niveaux du cycle 3 en fin de
 11e.
+3
+
 Les conditions d’inscription font partie intégrante des conditions d’admission ;
 si elles ne sont pas remplies, l’élève ne peut être admis-e en fin d’année, sous
 réserve de l’article 10a.
-3
-
 4
 
 Pour celles et ceux qui ont terminé leur scolarité obligatoire avant 2018, sont
@@ -247,10 +247,10 @@ italien et mathématiques et qui sont au bénéfice d’un contrat d’apprentis
 
 Pour la MP Economie & services, sont admis également les élèves promus de
 la section moderne et qui sont au bénéfice d’un contrat d’apprentissage.
-Les élèves qui remplissent les conditions d’admission en MP2 sont également
-admissibles en MP1.
 6
 
+Les élèves qui remplissent les conditions d’admission en MP2 sont également
+admissibles en MP1.
 Pondération
 
 Art. 813) Pour calculer le nombre de points requis, à l’exception des résultats
@@ -284,11 +284,11 @@ filière.
 Les titulaires d'un CFC de commerce profil E peuvent accéder sans examen
 dans les orientations MP2 santé et social ou économie et services, type
 « économie ».
+3
+
 En MP2 santé et social, les titulaires d’un CFC d’une orientation autre que
 choisie (santé ou travail social) et qui répondent aux conditions d’admission,
 peuvent se voir admis dans l’autre orientation en fonction des effectifs.
-3
-
 Cas particuliers
 
 13)
@@ -304,12 +304,12 @@ la rentrée scolaire 2023-2024
 Art. 1015) 1Les élèves d’autres cantons issu-e-s de l’école publique sont admises comme élèves réguliers-ères s’ils-elles remplissent les conditions
 d’admission de leur canton pour la filière visée. Les conditions particulières
 fixées dans les accords intercantonaux restent réservées.
+2
+
 Les élèves issu-e-s d’une école publique ou privée de l’étranger sont admis sur
 dossier par la direction du pôle sous un statut provisoire. La direction peut
 décider de prolonger le statut provisoire de 6 mois si les conditions ne sont pas
 atteintes pour des raisons de maîtrise de la langue d’enseignement.
-2
-
 3
 
 Le statut provisoire implique que les conditions de promotion doivent être
@@ -317,20 +317,20 @@ atteintes à la fin du premier semestre pour pouvoir continuer le cursus. En cas
 de non-atteinte des conditions, l’élève doit arrêter sa formation et ne peut se
 présenter dans une filière présentant des conditions d’accès au moins
 équivalentes.
+4
+
 Les conditions d’accès pour les élèves issu-e-s d’une école privée suisse sont
 définies dans une directive du département.
-4
+5
 
 Sur décision de la direction de l’école, un-e élève peut être soumis-e à un
 examen d’admission.
-5
+6
 
 En principe, les titulaires d’une maturité gymnasiale, d’une maturité
 professionnelle ou une maturité spécialisée n’ont pas la possibilité de suivre
 gratuitement une voie de maturité professionnelle subséquente. Le service se
 prononce sur une éventuelle dérogation.
-6
-
 Inscription et
 admission tardive
 
@@ -339,11 +339,11 @@ semestre, mais qui remplit celles fixées en fin de 11e année peut déposer une
 demande d’admission tardive, sous réserve, pour les filières en 3 ans à plein
 temps (article 6), qu’il ou elle n’a suivi 3 disciplines en niveau 2 qu’au second
 semestre.
+2
+
 Si la capacité d’accueil le permet, l’admission est accordée à titre provisoire et
 l’article 10, alinéa 3 est applicable; l’admission tardive ne peut être demandée
 qu’une seule fois.
-2
-
 Clause d'âge
 
 Art. 1117) Pour pouvoir être admis-es en 1ère année de MP1 les élèves et
@@ -361,13 +361,13 @@ d’accueil.
 
 15)
 
-Teneur selon A du 21 mai 2021 (FO 2021 N° 21 et FO 2021 N° 22) avec effet au 1er mai 2021,
+Teneur selon A du 21 mai 2021 (FO 2021 N° 21 et FO 2021 N° 22) avec effet au 1 er mai 2021,
 A du 8 juillet 2022 (FO 2022 N° 30) avec effet au 1er août 2022 et A du 6 juillet 2023 (FO 2023
 N° 29) avec effet à la rentrée scolaire 2023-2024
-16) Introduit par A du 4 mars 2021 (FO 2021 N° 10) avec effet au 1er mars 2021, modifié par A du
-21 mai 2021 (FO 2021 N° 21 et FO 2021 N° 22) avec effet au 1 er mai 2021 et A du 6 juillet
+16) Introduit par A du 4 mars 2021 (FO 2021 N° 10) avec effet au 1 er mars 2021, modifié par A du
+21 mai 2021 (FO 2021 N° 21 et FO 2021 N° 22) avec effet au 1er mai 2021 et A du 6 juillet
 2023 (FO 2023 N° 29) avec effet à la rentrée scolaire 2023-2024
-17) Teneur selon A du 8 juillet 2022 (FO 2022 N° 30) avec effet au 1er août 2022 et A du 6 juillet
+17) Teneur selon A du 8 juillet 2022 (FO 2022 N° 30) avec effet au 1 er août 2022 et A du 6 juillet
 2023 (FO 2023 N° 29) avec effet à la rentrée scolaire 2023-2024
 18) Teneur selon A du 20 mars 2018 (FO 2018 N° 14) avec effet immédiat et A du 6 juillet 2023
 (FO 2023 N° 29) avec effet à la rentrée scolaire 2023-2024
@@ -482,14 +482,15 @@ personne en formation ne peut s’y soustraire.
 Une directive de la direction du pôle précise les modalités et conditions du
 stage, sous réserve des articles 52 et suivants, pour les filières économie et
 services.
+4
+
 Un contrat de stage est signé entre la personne en formation, l’entreprise et le
 pôle. Les contrats d’une durée supérieure à 6 mois doivent être soumis au
 service.
-4
+5
 
 L’entreprise qui accueille un ou une stagiaire pour une durée supérieure à 6
 mois doit être au bénéfice d’une autorisation de former.
-5
 
 CHAPITRE 4
 Promotion
@@ -535,9 +536,10 @@ Art. 2127) 1Les notes qui correspondent à la moyenne de plusieurs branches
 ayant fait l'objet d'une appréciation se calculent au centième de point et sont
 arrondies au demi-point supérieur à partir de vingt-cinq centièmes ou à l'entier
 supérieur à partir de septante-cinq centièmes.
+1bis
+
 Certaines branches peuvent être l’objet d’un regroupement de sous-branches
 pour le calcul de la moyenne.
-1bis
 
 25)
 
@@ -689,7 +691,7 @@ Teneur selon A du 21 mai 2021 (FO 2021 N° 21 et FO 2021 N° 22) avec effet au 1
 et A du 6 juillet 2023 (FO 2023 N° 29) avec effet à la rentrée scolaire 2023-2024
 32) Teneur selon A du 26 juin 2018 (FO 2018 N° 28) avec effet au 20 août 2018 et A du 6 juillet
 2023 (FO 2023 N° 29) avec effet à la rentrée scolaire 2023-2024
-33) Teneur selon A du 29 juin 2016 (FO 2016 N° 28) avec effet au 1 er août 2016 et A du 6 juillet
+33) Teneur selon A du 29 juin 2016 (FO 2016 N° 28) avec effet au 1er août 2016 et A du 6 juillet
 2023 (FO 2023 N° 29) avec effet à la rentrée scolaire 2023-2024
 31)
 
@@ -740,10 +742,10 @@ Art. 3437) 1En cas d'indiscipline ou de manquement grave durant un examen
 procédure de qualification menant à la maturité professionnelle. Le renvoi est
 considéré comme un échec à la session en cours. Les candidat-e-s ne peuvent
 se prévaloir d'aucun acquis.
-En cas d’absence ou de retard injustifié à un examen comptant dans la
-procédure de qualification, la note de 1.0 est attribuée à l’épreuve concernée.
 2
 
+En cas d’absence ou de retard injustifié à un examen comptant dans la
+procédure de qualification, la note de 1.0 est attribuée à l’épreuve concernée.
 Authenticité et
 engagement
 personnel
@@ -807,19 +809,19 @@ dossier et de sa présentation orale.
 La note du TIB correspond à la moyenne des notes de TIB 1 et 2 combinées
 entre elles et des notes de TIB 3 et 4 combinée entre elles; en filière MP2 en un
 an, elle correspond à la moyenne de 3 TIB.
+5
+
 Si le dossier relatif au TIP n’est pas remis, ne l’est qu’après le délai imparti ou
 contrevient aux règles d’authenticité, l'accès à l'examen oral est refusé et le TIP
 est sanctionné par la note 1.0.
-5
+6
 
 En cas de retard ou d’absence injustifiée à la soutenance orale, il est attribué
 zéro point à cette partie de l’examen.
-6
+7
 
 La soutenance orale a lieu durant l’année de stage longue durée pour les
 personnes en MP1 avec CFC d’employé-e de commerce modèle 3+1.
-7
-
 Calcul des notes
 
 Art. 3941) 1La note d'école correspond à la moyenne de toutes les moyennes
@@ -847,13 +849,13 @@ b) obtenir dans les branches de maturité professionnelle:
 – pas plus de deux moyennes de branche inférieures à 4.0;
 39)
 
-Teneur selon A du 8 juillet 2022 (FO 2022 N° 30) avec effet au 1er août 2022
-Teneur selon A du 29 juin 2016 (FO 2016 N° 28) avec effet au 1 er août 2016, A du 21 mai 2021
+Teneur selon A du 8 juillet 2022 (FO 2022 N° 30) avec effet au 1 er août 2022
+Teneur selon A du 29 juin 2016 (FO 2016 N° 28) avec effet au 1er août 2016, A du 21 mai 2021
 (FO 2021 N° 21 et FO 2021 N° 22) avec effet au 1 er mai 2021 et A du 6 juillet 2023 (FO 2023
 N° 29) avec effet à la rentrée scolaire 2023-2024
 41) Teneur selon A du 16 mars 2016 (FO 2016 N° 13) avec effet au 1 er avril 2016 et A du 6 juillet
 2023 (FO 2023 N° 29) avec effet à la rentrée scolaire 2023-2024
-42) Teneur selon A du 29 juin 2016 (FO 2016 N° 28) avec effet au 1er août 2016 et A du 6 juillet
+42) Teneur selon A du 29 juin 2016 (FO 2016 N° 28) avec effet au 1 er août 2016 et A du 6 juillet
 2023 (FO 2023 N° 29) avec effet à la rentrée scolaire 2023-2024
 40)
 
@@ -1069,8 +1071,13 @@ Cette dernière doit être égale ou supérieure à 4. Elle prend une valeur
 décisionnelle pour les élèves admis-es ou promu-e-s conditionnellement et pour
 celles ou ceux qui répètent l'année scolaire.
 Objectif et
-Art. 52b58 1Une fois la formation scolaire terminée, un stage de longue durée
-modalités du stage en entreprise doit être effectué.
+Art. 52b58
+modalités du stage
+
+1
+
+Une fois la formation scolaire terminée, un stage de longue durée
+en entreprise doit être effectué.
 2
 
 Le stage de longue durée a pour objectif de permettre d'acquérir les
@@ -1079,11 +1086,11 @@ compétences pratiques liées à l'obtention du CFC.
 
 Le stage doit prévoir un minimum de 35 heures hebdomadaires et se dérouler
 sur 5 jours par semaine.
+4
+
 Les modalités de préparation aux examens CFC durant l’année de stage sont
 définies par le pôle Commerce et Gestion. Elles peuvent combiner du présentiel
 (jusqu’à ½ jour par semaine de cours) et de la préparation à distance.
-4
-
 54)
 
 Introduit par A du 6 juillet 2023 (FO 2023 N° 29) avec effet à la rentrée scolaire 2023-2024
@@ -1101,10 +1108,10 @@ Lieu du stage
 Art. 52c59 1Le stage de longue durée se déroule dans une entreprise au
 bénéfice d'une autorisation de former au sens de la loi sur la formation
 professionnelle.
-Il peut se dérouler dans un autre canton dans une entreprise au bénéfice d’une
-autorisation de former, voire à l'étranger, sous certaines conditions.
 2
 
+Il peut se dérouler dans un autre canton dans une entreprise au bénéfice d’une
+autorisation de former, voire à l'étranger, sous certaines conditions.
 3
 
 Le service se prononce sur les cas particuliers.
@@ -1117,14 +1124,14 @@ la personne en formation.
 
 Il doit être validé par le service qui est en charge de la surveillance du stage
 dans les entreprises formatrices du canton.
+3
+
 Le pôle se charge de contrôler avec le service cantonal concerné, l’existence
 d’une autorisation de former pour une entreprise hors canton.
-3
+4
 
 Les stages ayant lieu à l’étranger sont supervisés et garantis par le prestataire
 défini par le service.
-4
-
 Évaluation durant
 le stage
 
@@ -1281,7 +1288,8 @@ Abrogé par A du 6 juillet 2023 (FO 2023 N° 29) avec effet à la rentrée scola
 
 414.110.1
 Promotion pour le Art. 5971 1En complément de l'article 23, les conditions cumulatives de
-CFC d'assistante promotion dans le semestre subséquent de la formation CFC sont:
+CFC d'assistante
+promotion dans le semestre subséquent de la formation CFC sont:
 socio-éducative et
 d'assistant socio- – une moyenne semestrielle des notes de connaissances professionnelles
 éducatif (formation
@@ -1465,25 +1473,24 @@ Art. 66 Le présent règlement abroge:
 Recours
 
 Art. 6781) 1Les décisions rendues en application du présent règlement peuvent
-faire l'objet d'un recours auprès du Département de la formation, de la
-digitalisation et des sports.
+faire l'objet d'un recours auprès du Département de la formation et des finances.
+2
 
+Le recours doit être adressé par écrit conformément à la loi sur la procédure et
+la juridiction administratives (LPJA), du 27 juin 197982).
 77)
 
-Introduit par A du 23 décembre 2020 (FO 2021 N° 2) avec effet au 1 er janvier 2021
+Introduit par A du 23 décembre 2020 (FO 2021 N° 2) avec effet au 1er janvier 2021
 Introduit par A du 23 décembre 2020 (FO 2021 N° 2) avec effet au 1 er janvier 2021
 79) Teneur selon A du 6 juillet 2023 (FO 2023 N° 29) avec effet à la rentrée scolaire 2023-2024
 80) FO 1999 N° 37
 81) Teneur selon A du 6 juillet 2023 (FO 2023 N° 29) avec effet à la rentrée scolaire 2023-2024
+82) RSN 152.130
 78)
 
 18
 
 414.110.1
-2
-
-Le recours doit être adressé par écrit conformément à la loi sur la procédure et
-la juridiction administratives (LPJA), du 27 juin 197982).
 Disposition
 transitoire
 
@@ -1496,7 +1503,8 @@ terminent leur formation au sein dudit Lycée.
 En cas de redoublement ou de répétition des procédures de qualification, les
 personnes en formation au sein du Lycée Jean-Piaget intègrent le CPNE.
 Disposition finale à Art. 68a84) Les anciens articles 53, alinéas 1 et 3 ainsi que 54a demeurent
-la modification du applicables pour les personnes qui ont commencé leur formation d’employé-e
+la modification du
+applicables pour les personnes qui ont commencé leur formation d’employé-e
 6 juillet 2023 (dès
 de commerce CFC avant l’entrée en vigueur de l’Ordonnance du SEFRI sur la
 la rentrée 2023formation professionnelle initiale d’employée de commerce / employée de
@@ -1506,12 +1514,10 @@ commerce avec certificat fédéral de capacité (CFC), du 16 août 2021, dans le
 limites fixées par l’article 31, intitulé «dispositions transitoires et première
 application de dispositions particulières» de ladite ordonnance.
 
-82)
+83)
 
-RSN 152.130
 Introduit par A du 8 juillet 2022 (FO 2022 N° 30) avec effet au 1 er août 2022 et modifié par A
 du 6 juillet 2023 (FO 2023 N° 29) avec effet à la rentrée scolaire 2023-2024
 84) Introduit par A du 6 juillet 2023 (FO 2023 N° 29) avec effet à la rentrée scolaire 2023-2024
-83)
 
 19
