@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.110.14"
 title: "Règlement interne du Centre de formation professionnelle neuchâtelois"
 lang: "fr"
-version: "2024-03-01"
-source: "https://www.lexfind.ch/tolv/238573/fr"
+version: "2025-05-27"
+source: "https://www.lexfind.ch/tolv/254301/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12144"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ interne du Centre de formation professionnelle
 neuchâtelois
 
 État au
-1er mars 2024
+27 mai 2025
 
 La conseillère d’État, cheffe du Département de la formation, de la digitalisation
 et des sports,
@@ -61,22 +61,21 @@ respectivement la préparent à suivre des filières de formation subséquentes.
 Délégation
 
 Art. 43) La direction générale peut prendre toute disposition utile qui n'est pas
-expressément réservée au Département de la formation, des finances et de la
+expressément réservée au Département de la formation et des finances (ci-
 
 FO 2022 No 36
 1) RSN 414.110.01
 2) RSN 414.110
-3) La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
-(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
-départements et de la chancellerie d'État, du 6 mars 2024 (FO 2024 N° 10), avec effet au 1er
-mars 2024
+3) Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
+de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'État, du
+26 juillet 2013 (FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et
+l'organisation des départements et de la chancellerie d'État, du 27 mai 2025 (FO 2025 N° 23),
+avec effet immédiat.
 
 1
 
 414.110.14
-digitalisation (ci-après : DFFD) ou au service des formations postobligatoires et
-de l’orientation (ci-après : SFPO).
+après : DFFI) ou au service des formations postobligatoires et de l’orientation (ciaprès : SFPO).
 
 Section 2 : Organisation
 CODIP
@@ -261,10 +260,10 @@ Art. 20 1Les personnes en formation ne pouvant pas respecter l'horaire des
 cours du fait de contraintes liées à l’utilisation des transports publics adressent
 à la direction du pôle une demande d'autorisation pour retards ou départs
 anticipés.
-Les autorisations sont accordées pour une durée n’excédant jamais l’année
-scolaire en cours.
 2
 
+Les autorisations sont accordées pour une durée n’excédant jamais l’année
+scolaire en cours.
 Congés
 
 Art. 21 1Les congés sont accordés uniquement en cas de force majeure, en
@@ -354,10 +353,10 @@ d) d'évaluer les progrès.
 
 Elles font partie intégrante de la qualification finale selon les plans de
 formation.
-D’autres systèmes d’appréciation peuvent être utilisés s’ils sont prévus dans
-les plans de formation.
 3
 
+D’autres systèmes d’appréciation peuvent être utilisés s’ils sont prévus dans
+les plans de formation.
 Transmission des
 notes
 
@@ -423,16 +422,16 @@ facture adressée par la direction générale du CPNE.
 Elles peuvent demander un échelonnement de paiement de leur frais ou
 solliciter des renseignements s’agissant des bourses d’études auprès du
 secrétariat du pôle.
-Tout défaut de paiement peut entraîner, après avoir fait l’objet d’une
-procédure de rappel, une exclusion des cours.
 3
 
+Tout défaut de paiement peut entraîner, après avoir fait l’objet d’une
+procédure de rappel, une exclusion des cours.
 Auditrices,
 auditeurs et
 candidat-e-s
 
 Art. 34 1Pour être admis aux cours, les candidat-e-s libres et les auditrices ou
-auditeurs s'acquittent de l’émolument fixé par le DFDS.
+auditeurs s'acquittent de l’émolument fixé par le DFFI.
 2
 
 La directrice ou le directeur du pôle peut, en tout temps, leur retirer le droit
@@ -493,10 +492,10 @@ responsable de la formation en entreprise ;
 - mise à pied avec information au service cantonal concerné ;
 - exclusion de la personne en formation avec information à la direction
 générale du CPNE et au service cantonal concerné.
-Une procédure d’exclusion à l'encontre d'une personne en formation duale ne
-peut être ouverte qu'avec l'accord du service cantonal concerné.
 2
 
+Une procédure d’exclusion à l'encontre d'une personne en formation duale ne
+peut être ouverte qu'avec l'accord du service cantonal concerné.
 3
 
 Les personnes en formation sanctionnées d'une mise à pied sont tenues de
@@ -508,10 +507,10 @@ d’évaluations
 Art. 40 1La personne en formation doit rattraper dès son retour et selon les
 modalités fixées par l’enseignant-e concerné-e l’épreuve à laquelle elle a été
 absente.
-En cas de fraude ou d’absence injustifiée à une épreuve d’évaluation ou de
-rattrapage, la note de 1 est attribuée.
 2
 
+En cas de fraude ou d’absence injustifiée à une épreuve d’évaluation ou de
+rattrapage, la note de 1 est attribuée.
 Dégâts
 
 7
@@ -538,7 +537,7 @@ directeur général-e du CPNE. La procédure est gratuite.
 
 Les décisions de la directrice ou du directeur général-e du CPNE peuvent faire
 l’objet d’un recours dans un délai de 30 jours auprès du Département de la
-formation, de la digitalisation et des sports.
+formation et des finances.
 3
 
 La loi sur la procédure et la juridiction administratives (LPJA), du 27 juin 19796),
