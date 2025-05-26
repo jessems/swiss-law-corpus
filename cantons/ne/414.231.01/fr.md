@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.231.01"
 title: "Règlement d'organisation du Centre neuchâtelois d'intégration professionnelle (CNIP)"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/230195/fr"
+version: "2025-05-27"
+source: "https://www.lexfind.ch/tolv/254326/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10846"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ d'organisation du Centre neuchâtelois d'intégration
 professionnelle (CNIP)
 
 Etat au
-1er août 2013
+27 mai 2025
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur le Centre neuchâtelois d’intégration professionnelle (LCNIP), du
@@ -84,8 +84,8 @@ CHAPITRE 3
 Organisation et compétence
 Le département
 
-Art. 43) Le Département de l'économie et de l'action sociale est le département
-désigné par le Conseil d'Etat pour exercer la surveillance du CNIP.
+Art. 43) Le Département de l’économie et de la cohésion sociale est le
+département désigné par le Conseil d'Etat pour exercer la surveillance du CNIP.
 
 Directeur
 
@@ -129,7 +129,6 @@ Art. 8 Le Conseil est convoqué par son président ou son vice-président. Il pe
 l'être également à la demande motivée par écrit de 3 de ses membres.
 Art. 9 1Le Conseil est habilité à décider lorsque la majorité absolue de ses
 membres sont présents.
-
 3)
 
 4)
@@ -138,8 +137,10 @@ membres sont présents.
 2
 
 La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
-(FO 2013 N° 31), avec effet au 1er août 2013.
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
+départements et de la chancellerie d'État, du 27 mai 2025 (FO 2025 N° 23), avec effet
+immédiat.
 RSN 152.510
 Teneur selon A du 29 août 2012 (FO 2012 N° 35) avec effet immédiat
 
@@ -214,7 +215,7 @@ existants se poursuivent conformément au nouveau droit.
 
 6)
 
-Teneur selon A du 12 décembre (FO 2012 N° 50) avec effet au 1 er janvier 2013 et A du 14 mai
+Teneur selon A du 12 décembre (FO 2012 N° 50) avec effet au 1er janvier 2013 et A du 14 mai
 2013 (FO 2013 N° 20) avec effet au 28 mai 2013
 7) RSN 151.10
 8) FO 1994 N° 52
