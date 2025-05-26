@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "944.161"
 title: "Règlement concernant les substances explosibles"
 lang: "fr"
-version: "2021-05-25"
-source: "https://www.lexfind.ch/tolv/226302/fr"
+version: "2025-05-27"
+source: "https://www.lexfind.ch/tolv/254465/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11002"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Règlement
 concernant les substances explosibles
 
 Etat au
-25 mai 2021
+27 mai 2025
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur les substances explosibles (loi sur les explosifs), du 25
@@ -123,8 +123,8 @@ l'obtention d'un permis d'emploi est délivrée par la police cantonale.
 2
 
 Si l'organisation des examens que doivent subir les candidats à un permis
-d'emploi est confiée au canton de Neuchâtel, le Département de l’économie, de
-la sécurité et de la culture prend les mesures qui s'imposent.
+d'emploi est confiée au canton de Neuchâtel, le Département de la sécurité, de
+la digitalisation et de la culture prend les mesures qui s'imposent.
 3
 
 Dans les cas prévus par le droit fédéral, la police cantonale est compétente
@@ -141,7 +141,7 @@ effet au 1er mai 2017
 département a été adaptée en application de l'article 12 de l'A fixant les attributions et
 l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013 (FO 2013 N° 31)
 et de l’A portant modification de l’A fixant les attributions et l'organisation des départements et
-de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet immédiat.
+de la chancellerie d'État, du 27 mai 2025 (FO 2025 N° 23), avec effet immédiat.
 
 2
 
@@ -360,22 +360,24 @@ Recours
 18)
 
 Teneur selon A du 6 décembre 2000 (FO 2000 N° 95)
-Teneur selon A du 3 mai 2017 (FO 2017 N° 18) avec effet au 1 er mai 2017
+Teneur selon A du 3 mai 2017 (FO 2017 N° 18) avec effet au 1er mai 2017
 
 5
 
 944.161
 Art. 1919) Les décisions du SCAV sont susceptibles d'un recours au
 Département du développement territorial et de l'environnement, celles de la
-police cantonale et de l'autorité communale compétente au Département de
-l’économie, de la sécurité et de la culture et celles des départements au Tribunal
-cantonal, conformément à la loi sur la procédure et la juridiction administratives
-(LPJA), du 27 juin 197920).
-Autres dispositions Art. 20 Le présent règlement s'applique sans préjudice des autres dispositions
+police cantonale et de l'autorité communale compétente au Département de la
+sécurité, de la digitalisation et de la culture et celles des départements au
+Tribunal cantonal, conformément à la loi sur la procédure et la juridiction
+administratives (LPJA), du 27 juin 197920).
+Autres dispositions Art. 20
 applicables
-de droit fédéral et cantonal, notamment en matière de commerce des toxiques,
 
+Le présent règlement s'applique sans préjudice des autres dispositions
+de droit fédéral et cantonal, notamment en matière de commerce des toxiques,
 des armes et des munitions, de la police du feu et des constructions.
+
 Contraventions
 
 Art. 21 1Les infractions aux dispositions du présent arrêté sont punies des
@@ -390,9 +392,9 @@ CHAPITRE 4
 Dispositions finales
 Exécution
 
-Art. 22 Le Département de l’économie, de la sécurité et de la culture, ainsi que
-le Département du développement territorial et de l'environnement sont chargés
-de l'application du présent règlement.
+Art. 22 Le Département de la sécurité, de la digitalisation et de la culture, ainsi
+que le Département du développement territorial et de l'environnement sont
+chargés de l'application du présent règlement.
 
 Abrogation
 
@@ -424,7 +426,7 @@ de la législation neuchâteloise.
 
 19)
 
-Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 er janvier 2011
+Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1er janvier 2011
 RSN 152.130
 21) RLN X 496
 20)
