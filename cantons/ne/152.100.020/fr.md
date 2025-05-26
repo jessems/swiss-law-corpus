@@ -1,58 +1,43 @@
 ---
 jurisdiction: "NE"
 number: "152.100.020"
-title: "Arrêté instituant le Département de l’économie, de la sécurité et de la culture comme autorité cantonale inférieure de surveillance des offices des poursuites et faillites"
+title: "Arrêté instituant le Département de la sécurité, de la digitalisation et de la culture comme autorité cantonale inférieure de surveillance des offices des poursuites et faillites"
 lang: "fr"
-version: "2021-05-25"
-source: "https://www.lexfind.ch/tolv/208667/fr"
+version: "2025-05-27"
+source: "https://rsn.ne.ch/DATA/program/books/rsne/htm/152.100.020.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12356"
-format: "pdf"
+format: "portal-html"
 ---
 
-152.100.020
-26
-juillet
-2013
+26 juillet 2013
 
-Arrêté
-instituant le Département de l’économie, de la sécurité et
-de la culture comme autorité cantonale inférieure de
-surveillance des offices des poursuites et faillites1)
+Arrêté instituant le Département de la sécurité, de la digitalisation et de la culture comme autorité cantonale inférieure de surveillance des offices des poursuites et faillites[^1]
 
-Etat au
-25 mai 2021
+[^2]
+
+Etat au 27 mai 2025
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
-vu la loi d'introduction de la loi fédérale sur la poursuite pour dettes et la faillite
-(LILP), du 12 décembre 19962);
-vu l'arrêté fixant les attributions et l'organisation des départements et de la
-chancellerie d'Etat, du 26 juillet 20133);
-sur la proposition du conseiller d'Etat, chef du Département de la justice, de la
-sécurité et des finances,
+
+vu la loi d'introduction de la loi fédérale sur la poursuite pour dettes et la faillite (LILP), du 12 décembre 1996[^3];
+
+vu l'arrêté fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013[^4];
+
+sur la proposition du conseiller d'Etat, chef du Département de la justice, de la sécurité et des finances,
+
 arrête:
 
-Article premier Le Département de l’économie, de la sécurité et de la culture
-est l'autorité inférieure de surveillance des offices des poursuites et des faillites.
-Art. 2
+###### Article premier
 
-1
+Le Département de la sécurité, de la digitalisation et de la culture est l'autorité inférieure de surveillance des offices des poursuites et des faillites.
 
-Le présent arrêté entre en vigueur le 1er août 2013.
+###### Art. 2
 
-2
+<sup>1</sup> Le présent arrêté entre en vigueur le 1<sup>er</sup>août 2013.
 
-Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
-neuchâteloise.
+<sup>2</sup> Il sera publié dans la Feuille officielle et inséré au Recueil de la législation neuchâteloise.
 
-1)
-
-Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
-de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'État, du
-26 juillet 2013 (FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et
-l'organisation des départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21),
-avec effet immédiat.
-FO 2013 No 31
-2) RSN 261.1
-3) RSN 152.100.0
-
-1
+[^1]: Dans tout le texte, la désignation du département a été adaptée en application de l'article 12 de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'état, du 26 juillet 2013 (FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des départements et de la chancellerie d'état, du 27 mai 2025 (FO 2025 N° 23), avec effet immédiat.
+[^2]: FO 2013 No 31
+[^3]: RSN 261.1
+[^4]: RSN 152.100.0
