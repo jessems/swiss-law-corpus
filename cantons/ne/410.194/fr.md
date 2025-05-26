@@ -3,175 +3,123 @@ jurisdiction: "NE"
 number: "410.194"
 title: "Arrêté concernant l'accès aux prestations du Service de l'enseignement obligatoire et du Service des formations postobligatoires et de l'orientation"
 lang: "fr"
-version: "2024-03-01"
-source: "https://www.lexfind.ch/tolv/238527/fr"
+version: "2025-05-27"
+source: "https://rsn.ne.ch/DATA/program/books/rsne/htm/410.194.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12274"
-format: "pdf"
+format: "portal-html"
 ---
 
-410.194
-30
-octobre
-2013
+30 octobre 2013
 
-Arrêté
-concernant l'accès aux prestations du Service de
-l'enseignement obligatoire et du Service des formations
-postobligatoires et de l'orientation
+Arrêté concernant l'accès aux prestations du Service de l'enseignement obligatoire et du Service des formations postobligatoires et de l'orientation
 
-Etat au
-1er mars 2024
+[^1]
+
+Etat au 27 mai 2025
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
-vu la loi sur le guichet sécurisé unique (LGSU), du 28 septembre 20041);
-vu la loi sur l'organisation scolaire (LOS), du 28 mars 19842);
-vu la loi concernant les autorités scolaires (LAS), du 18 octobre 19833);
-vu la loi sur l'enseignement secondaire supérieur, du 19 décembre 19844);
-vu la loi cantonale sur la formation professionnelle (LFP), du 22 février 20055);
-vu le règlement concernant les conditions d'admission, d'orientation, de
-promotion et de passage dans l'enseignement secondaire (année d'orientation,
-sections de maturités, moderne et préprofessionnelle), du 9 février 20016);
-vu le règlement d’application de la loi sur la formation professionnelle, du 16
-août 20067);
-vu le règlement général des lycées cantonaux, du 13 mai 19978);
-sur la proposition de la conseillère d'Etat, cheffe du Département de l'éducation
-et de la famille,
+
+vu la loi sur le guichet sécurisé unique (LGSU), du 28 septembre 2004[^2];
+
+vu la loi sur l'organisation scolaire (LOS), du 28 mars 1984[^3];
+
+vu la loi concernant les autorités scolaires (LAS), du 18 octobre 1983[^4];
+
+vu la loi sur l'enseignement secondaire supérieur, du 19 décembre 1984[^5];
+
+vu la loi cantonale sur la formation professionnelle (LFP), du 22 février 2005[^6];
+
+vu le règlement concernant les conditions d'admission, d'orientation, de promotion et de passage dans l'enseignement secondaire (année d'orientation, sections de maturités, moderne et préprofessionnelle), du 9 février 2001[^7];
+
+vu le règlement d’application de la loi sur la formation professionnelle, du 16 août 2006[^8];
+
+vu le règlement général des lycées cantonaux, du 13 mai 1997[^9];
+
+sur la proposition de la conseillère d'Etat, cheffe du Département de l'éducation et de la famille,
+
 arrête:
 
-CHAPITRE PREMIER
-Dispositions générales
-But et champ
-d'application
+# Chapitre premier Dispositions générales
 
-Article premier 1Le présent arrêté fixe les prestations en ligne offertes par le
-service de l'enseignement obligatoire et le service des formations
-postobligatoires et de l'orientation par le biais du guichet sécurisé unique.
-2
+###### Article premier But et champ d'application
 
-Les données transmises au guichet sécurisé unique proviennent du système
-d'information Cloée.
-Prestations
+<sup>1</sup> Le présent arrêté fixe les prestations en ligne offertes par le service de l'enseignement obligatoire et le service des formations postobligatoires et de l'orientation par le biais du guichet sécurisé unique.
 
-Art. 2 1Les prestations suivantes peuvent être déployées sur le guichet
-sécurisé unique:
-a) la consultation et l’impression de diverses attestations;
-b) la consultation et l’impression de bulletins et de listes de notes;
-c) la consultation et l’impression d'horaires;
-FO 2013 No 44
-1) RSN 150.40
-2) RSN 410.10
-3) RSN 410.23
-4) RSN 410.131
-5) RSN 414.10
-6) RSN 410.515.1
-7) RSN 410.110
-8) RSN 411.11
+<sup>2</sup> Les données transmises au guichet sécurisé unique proviennent du système d'information Cloée.
 
-1
+###### Art. 2 Prestations
 
-410.194
-d) la consultation et la gestion d'informations relatives aux absences, sans
-indication des détails des motifs saisis par les écoles.
-Droits d'accès
+<sup>1</sup> Les prestations suivantes peuvent être déployées sur le guichet sécurisé unique:
 
-Art. 3 1L'utilisateur a uniquement accès aux données relatives à sa propre
-situation, ou à celle de ses enfants mineurs ou des personnes dont il est le
-représentant légal.
-2
+- a) la consultation et l’impression de diverses attestations;
+- b) la consultation et l’impression de bulletins et de listes de notes;
+- c) la consultation et l’impression d'horaires;
+- d) la consultation et la gestion d'informations relatives aux absences, sans indication des détails des motifs saisis par les écoles.
 
-Sur demande, l'accès peut être accordé à un tiers qui a la charge de l'enfant
-mineur.
-3
+###### Art. 3 Droits d'accès
 
-Les informations sur la situation familiale transmises à l'école par les
-représentants de l'enfant font foi.
-4
+<sup>1</sup> L'utilisateur a uniquement accès aux données relatives à sa propre situation, ou à celle de ses enfants mineurs ou des personnes dont il est le représentant légal.
 
-Si un intérêt prépondérant l'exige, l'accès peut être supprimé.
+<sup>2</sup> Sur demande, l'accès peut être accordé à un tiers qui a la charge de l'enfant mineur.
 
-Enfants majeurs
-Art. 4 1Les représentants légaux perdent leur droit d'accès à la majorité de
-ou personnes sous l'enfant ou lorsque la mesure de protection est levée.
-protection
-2
+<sup>3</sup> Les informations sur la situation familiale transmises à l'école par les représentants de l'enfant font foi.
 
-Un droit d'accès peut continuer d'être accordé aux parents après la majorité,
-cela aux mêmes conditions que pour un formateur (art. 6).
-Etendue du droit
-d'accès
+<sup>4</sup> Si un intérêt prépondérant l'exige, l'accès peut être supprimé.
 
-Art. 5 1L'utilisateur accède aux attestations et bulletins de notes se rapportant
-à l'ensemble du parcours scolaire de l'élève.
-2
+###### Art. 4 Enfants majeurs ou personnes sous protection
 
-Le droit d'accès ne prend pas automatiquement fin une fois que s'achève la
-scolarité de l'élève, mais il se poursuit au-delà.
-Droit d'accès du
-formateur
+<sup>1</sup> Les représentants légaux perdent leur droit d'accès à la majorité de l'enfant ou lorsque la mesure de protection est levée.
 
-Art. 6 1Sur demande d'une école, l'accès peut être accordé à un formateur,
-pour l'apprenti, aux données relatives à la formation dispensée. L'apprenti doit
-donner son consentement.
-2
+<sup>2</sup> Un droit d'accès peut continuer d'être accordé aux parents après la majorité, cela aux mêmes conditions que pour un formateur (art. 6).
 
-Le droit d'accès du formateur prend fin une fois que s'achève le contrat
-d'apprentissage. Toutes les données relatives sont alors rendues indisponibles
-au formateur.
-Garantie
+###### Art. 5 Etendue du droit d'accès
 
-Art. 7 En cas de divergence entre les données fournies par le guichet sécurisé
-unique et celles des écoles, ces dernières font foi.
+<sup>1</sup> L'utilisateur accède aux attestations et bulletins de notes se rapportant à l'ensemble du parcours scolaire de l'élève.
 
-Exactitude des
-données
+<sup>2</sup> Le droit d'accès ne prend pas automatiquement fin une fois que s'achève la scolarité de l'élève, mais il se poursuit au-delà.
 
-Art. 8 Les écoles sont responsables de l'exactitude des données relatives à
-leurs élèves, étudiants et apprentis. Elles seules sont habilitées à apporter des
-modifications aux données fournies par le guichet sécurisé unique.
+###### Art. 6 Droit d'accès du formateur
 
-Renvoi
+<sup>1</sup> Sur demande d'une école, l'accès peut être accordé à un formateur, pour l'apprenti, aux données relatives à la formation dispensée. L'apprenti doit donner son consentement.
 
-Art. 9 Au surplus, les conditions d'utilisation du guichet sécurisé unique sont
-régies par la législation cantonale applicable en la matière.
+<sup>2</sup> Le droit d'accès du formateur prend fin une fois que s'achève le contrat d'apprentissage. Toutes les données relatives sont alors rendues indisponibles au formateur.
 
-CHAPITRE 2
-Dispositions finales
-Entrée en vigueur
-et abrogation du
-droit antérieur
+###### Art. 7 Garantie
 
-2
+En cas de divergence entre les données fournies par le guichet sécurisé unique et celles des écoles, ces dernières font foi.
 
-Art. 10
+###### Art. 8 Exactitude des données
 
-1
+Les écoles sont responsables de l'exactitude des données relatives à leurs élèves, étudiants et apprentis. Elles seules sont habilitées à apporter des modifications aux données fournies par le guichet sécurisé unique.
 
-Le présent arrêté entre en vigueur dès le 1er novembre 2013.
+###### Art. 9 Renvoi
 
-410.194
-2
+Au surplus, les conditions d'utilisation du guichet sécurisé unique sont régies par la législation cantonale applicable en la matière.
 
-Il abroge l'arrêté concernant l'accès aux prestations du Service de
-l'enseignement obligatoire et du Service de la formation professionnelle et des
-lycées par le guichet sécurisé unique, du 30 août 20099).
-Exécution
+# Chapitre 2 Dispositions finales
 
-Art. 1110) Le Département de la formation, des finances et de la digitalisation
-(DFFD) est chargé de l’application du présent arrêté.
+###### Art. 10 Entrée en vigueur et abrogation du droit antérieur
 
-Publication
+<sup>1</sup> Le présent arrêté entre en vigueur dès le 1<sup>er</sup> novembre 2013.
 
-Art. 12 Le présent arrêté sera publié dans la Feuille officielle et inséré au
-Recueil de la législation neuchâteloise.
+<sup>2</sup> Il abroge l'arrêté concernant l'accès aux prestations du Service de l'enseignement obligatoire et du Service de la formation professionnelle et des lycées par le guichet sécurisé unique, du 30 août 2009[^10].
 
-9)
-10)
+###### Art. 11[^11] Exécution
 
-FO 2009 N° 35
-La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
-(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
-départements et de la chancellerie d'État, du 6 mars 2024 (FO 2024 N° 10), avec effet au 1er
-mars 2024
+Le Département de la formation et des finances est chargé de l’application du présent arrêté.
 
-3
+###### Art. 12 Publication
+
+Le présent arrêté sera publié dans la Feuille officielle et inséré au Recueil de la législation neuchâteloise.
+
+[^1]: FO 2013 No 44
+[^2]: RSN 150.40
+[^3]: RSN 410.10
+[^4]: RSN 410.23
+[^5]: RSN 410.131
+[^6]: RSN 414.10
+[^7]: RSN 410.515.1
+[^8]: RSN 410.110
+[^9]: RSN 411.11
+[^10]: FO 2009 N° 35
+[^11]: La désignation du département a été adaptée en application de l'article 12 de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'état, du 26 juillet 2013 (FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des départements et de la chancellerie d'état, du 27 mai 2025 (FO 2025 N° 23), avec effet immédiat.
