@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "416.192"
 title: "Règlement de la Cité des étudiants"
 lang: "fr"
-version: "2024-03-01"
-source: "https://www.lexfind.ch/tolv/238663/fr"
+version: "2025-05-27"
+source: "https://www.lexfind.ch/tolv/254332/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11694"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Règlement
 de la Cité des étudiants
 
 Etat au
-1er mars 2024
+27 mai 2025
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu l'article 74 de la loi sur l'Université (LU), du 5 novembre 20021);
@@ -67,7 +67,7 @@ FO 2013 No 36
 2) RSN 416.634
 3) RSN 416.67
 4) RSN 416.633.2
-5) Teneur selon A du 21 décembre 2022 (FO 2022 N° 51) avec effet au 1 er janvier 2023
+5) Teneur selon A du 21 décembre 2022 (FO 2022 N° 51) avec effet au 1er janvier 2023
 
 1
 
@@ -126,7 +126,7 @@ l) elle peut solliciter des avis d'experts et confier des mandats;
 
 2
 
-Teneur selon A du 21 décembre 2022 (FO 2022 N° 51) avec effet au 1 er janvier 2023
+Teneur selon A du 21 décembre 2022 (FO 2022 N° 51) avec effet au 1er janvier 2023
 
 416.192
 m) elle conclut ou résilie les contrats visés à l'article premier, alinéa 2;
@@ -172,9 +172,8 @@ la commission.
 2
 
 Les décisions de la commission peuvent faire l'objet d'un recours auprès du
-Département de la formation, des finances et de la digitalisation, puis au Tribunal
-cantonal, conformément à la loi sur la procédure et la juridiction administratives
-(LPJA)8).
+Département de la formation et des finances, puis au Tribunal cantonal,
+conformément à la loi sur la procédure et la juridiction administratives (LPJA)8).
 Abrogation
 
 Art. 7 Le règlement de la Cité universitaire, du 5 mai 20049), est abrogé.
@@ -200,8 +199,8 @@ Recueil systématique de la législation neuchâteloise.
 La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
 attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
 (FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
-départements et de la chancellerie d'État, du 6 mars 2024 (FO 2024 N° 10), avec effet au 1er
-mars 2024
+départements et de la chancellerie d'État, du 27 mai 2025 (FO 2025 N° 23), avec effet
+immédiat.
 RSN 152.130
 FO 2004 N° 36
 
