@@ -3,94 +3,77 @@ jurisdiction: "NE"
 number: "811.30"
 title: "Règlement d'exécution de la loi fédérale sur le travail à domicile"
 lang: "fr"
-version: "2021-05-25"
-source: "https://www.lexfind.ch/tolv/225942/fr"
+version: "2025-05-27"
+source: "https://rsn.ne.ch/DATA/program/books/rsne/htm/811.30.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11502"
-format: "pdf"
+format: "portal-html"
 ---
 
-811.30
-20
-juin
-1983
+20 juin 1983
 
-Règlement d'exécution
-de la loi fédérale sur le travail à domicile
+Règlement d'exécution de la loi fédérale sur le travail à domicile
 
-Etat au
-25 mai 2021
+[^1]
+
+Etat au 27 mai 2025
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi fédérale sur le travail à domicile, du 20 mars 19811) et l'ordonnance
-fédérale concernant le travail à domicile, du 20 décembre 19822);
-vu la loi sur l'organisation du Conseil d'Etat et de l'administration cantonale, du
-22 mars 19833);
-sur la proposition du conseiller d'Etat, chef du département de l'Economie
-publique,
+
+vu la loi fédérale sur le travail à domicile, du 20 mars 1981[^2] et l'ordonnance fédérale concernant le travail à domicile, du 20 décembre 1982[^3];
+
+vu la loi sur l'organisation du Conseil d'Etat et de l'administration cantonale, du 22 mars 1983[^4];
+
+sur la proposition du conseiller d'Etat, chef du département de l'Economie publique,
+
 arrête:
 
-Article premier4) 1Le Département de l’emploi et de la cohésion sociale (ciaprès: le département) est chargé de veiller à l'application de la loi fédérale sur
-le travail à domicile.
-2
+###### Article premier[^5]
 
-Pour l'accomplissement de sa tâche, le département dispose de l'office des
-relations et des conditions de travail, rattaché au service de l'emploi (ci-après:
-l'ORCT).
-Art. 25) Les autorités communales sont tenues de prêter leur concours à
-l'ORCT.
-Art. 36) Le département adresse un rapport annuel sur l'exécution de la loi
-fédérale au Secrétariat d’Etat à l’économie (seco) à Berne.
-Art. 47) L'ORCT est chargé:
-1. de décider, lorsqu'il y a doute dans un cas particulier, de l'application de la
-loi;
-2. d'accorder des dérogations quant aux jours et heures auxquels un
-employeur peut donner ou peut se faire livrer de l'ouvrage à domicile,
-lorsque des conditions particulières l'exigent;
-3. de tenir le registre des employeurs donnant du travail à domicile, et de le
-mettre à jour une fois par année au moins;
-RLN IX 285
-1) RS 822.31
-2) RS 822.311
-3) RSN 152.100; actuellement L du 22 mars 1983
-4) La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
-(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation
-des départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
-immédiat.
-5) Teneur selon A du 3 mai 2017 (FO 2017 N° 18) avec effet au 1 er mai 2017
-6) Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-7) Teneur selon A du 3 mai 2017 (FO 2017 N° 18) avec effet au 1 er mai 2017
+<sup>1</sup> Le Département de l’économie et de la cohésion sociale (ci-après: le département) est chargé de veiller à l'application de la loi fédérale sur le travail à domicile.
 
-1
+<sup>2</sup> Pour l'accomplissement de sa tâche, le département dispose de l'office des relations et des conditions de travail, rattaché au service de l'emploi (ci-après: l'ORCT).
 
-811.30
-4. de procéder aux contrôles prévus par la législation fédérale;
-5. d'établir un rapport annuel sur l'exécution de la loi fédérale à l'intention du
-département;
-6. de prendre les décisions que requiert l'exécution de la loi fédérale.
-Art. 58) Toute décision de l'ORCT peut faire l'objet d'un recours au
-département, puis au Tribunal cantonal, conformément à la loi sur
-l'organisation du Conseil d'Etat et de l'administration cantonale, du 22 mars
-1983 et à la loi sur la procédure et la juridiction administratives, du 27 juin
-19799).
-Art. 6 Est abrogé l'arrêté d'exécution des prescriptions fédérales concernant
-le travail à domicile pris par le Conseil d'Etat le 21 avril 194210).
-Art. 7
+###### Art. 2[^6]
 
-1
+Les autorités communales sont tenues de prêter leur concours à l'ORCT.
 
-Le présent arrêté entre immédiatement en vigueur.
+###### Art. 3[^7]
 
-2
+Le département adresse un rapport annuel sur l'exécution de la loi fédérale au Secrétariat d’Etat à l’économie (SECO) à Berne.
 
-Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
-neuchâteloise.
+###### Art. 4[^8]
 
-8)
+L'ORCT est chargé:
 
-Teneur selon A du 22 décembre 2010 (FO 2010 N°51) avec effet au 1 er janvier 2011 et A du
-3 mai 2017 (FO 2017 N° 18) avec effet au 1er mai 2017
-9) RSN 152.130
-10) RLN I 779
+- 1. de décider, lorsqu'il y a doute dans un cas particulier, de l'application de la loi;
+- 2. d'accorder des dérogations quant aux jours et heures auxquels un employeur peut donner ou peut se faire livrer de l'ouvrage à domicile, lorsque des conditions particulières l'exigent;
+- 3. de tenir le registre des employeurs donnant du travail à domicile, et de le mettre à jour une fois par année au moins;
+- 4. de procéder aux contrôles prévus par la législation fédérale;
+- 5. d'établir un rapport annuel sur l'exécution de la loi fédérale à l'intention du département;
+- 6. de prendre les décisions que requiert l'exécution de la loi fédérale.
 
-2
+###### Art. 5[^9]
+
+Toute décision de l'ORCT peut faire l'objet d'un recours au département, puis au Tribunal cantonal, conformément à la loi sur l'organisation du Conseil d'Etat et de l'administration cantonale, du 22 mars 1983 et à la loi sur la procédure et la juridiction administratives, du 27 juin 1979[^10].
+
+###### Art. 6
+
+Est abrogé l'arrêté d'exécution des prescriptions fédérales concernant le travail à domicile pris par le Conseil d'Etat le 21 avril 1942[^11].
+
+###### Art. 7
+
+<sup>1</sup> Le présent arrêté entre immédiatement en vigueur.
+
+<sup>2</sup> Il sera publié dans la Feuille officielle et inséré au Recueil de la législation neuchâteloise.
+
+[^1]: RLN IX 285
+[^2]: RS 822.31
+[^3]: RS 822.311
+[^4]: RSN 152.100; actuellement L du 22 mars 1983
+[^5]: La désignation du département a été adaptée en application de l'article 12 de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'état, du 26 juillet 2013 (FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des départements et de la chancellerie d'état, du 27 mai 2025 (FO 2025 N° 23), avec effet immédiat.
+[^6]: Teneur selon A du 3 mai 2017 (FO 2017 N° 18) avec effet au 1<sup>er</sup> mai 2017
+[^7]: Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+[^8]: Teneur selon A du 3 mai 2017 (FO 2017 N° 18) avec effet au 1<sup>er</sup> mai 2017
+[^9]: Teneur selon A du 22 décembre 2010 (FO 2010 N°51) avec effet au 1<sup>er</sup> janvier 2011 et A du 3 mai 2017 (FO 2017 N° 18) avec effet au 1<sup>er</sup> mai 2017
+[^10]: RSN 152.130
+[^11]: RLN I 779
