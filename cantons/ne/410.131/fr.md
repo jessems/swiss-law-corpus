@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "410.131"
 title: "Loi sur l'enseignement secondaire supérieur"
 lang: "fr"
-version: "2024-03-01"
-source: "https://www.lexfind.ch/tolv/238523/fr"
+version: "2025-05-27"
+source: "https://www.lexfind.ch/tolv/254289/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10090"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Loi
 sur l'enseignement secondaire supérieur
 
 Etat au
-1er mars 2024
+27 mai 2025
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu les articles 74 et 79 de la Constitution cantonale, du 21 novembre 18581);
@@ -58,7 +58,6 @@ Art. 211) 1Donnent un tel enseignement et sont soumises à la présente loi les
 a) les Gymnases cantonaux, à Neuchâtel et à La Chaux-de-Fonds;
 b) le Gymnase Numa-Droz, à Neuchâtel;
 c) le Gymnase du Val-de-Travers, à Fleurier;
-
 RLN X 513
 1) RLN I 6; actuellement Constitution du 24 septembre 2000 (RSN 101)
 2) RSN 410.10
@@ -103,7 +102,7 @@ d'administration.
 2
 
 Elles peuvent délivrer d'autres titres sur autorisation du Département de la
-formation, des finances et de la digitalisation (DFFD) (ci-après: le département).
+formation et des finances (ci-après: le département).
 Durée des études
 
 Art. 5 La durée des études varie de deux à quatre ans, selon le titre délivré.
@@ -139,8 +138,9 @@ lycées) ainsi qu'une commission pour chacun des lycées.
 
 Teneur selon L du 31 août 2004 (FO 2004 N° 70) avec effet au 1er janvier 2005 et L du 25
 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005. La désignation du département a été
-adaptée en application de l'article 40a de la L portant modification de la L sur l'organisation du
-Conseil d'État et de l'administration cantonale (LCE), du 22 mars 1983
+adaptée en application de l'article 40a de la L portant modification de la loi sur l'organisation
+du Conseil d'État et de l'administration cantonale, du 29 juin 2021 (FO 2021 N° 27), avec effet
+au 1er septembre 2021.
 13) Teneur selon L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 er janvier 2005.
 14) Teneur selon L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 er janvier 2005 et L du 25
 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005
@@ -227,10 +227,10 @@ Elles déterminent les conditions d'admission.
 16)
 
 Teneur selon L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 er janvier 2005
-Abrogé par L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 er janvier 2005
+Abrogé par L du 31 août 2004 (FO 2004 N° 70) avec effet au 1er janvier 2005
 18) Teneur selon L du 18 février 2014 (FO 2014 N° 11) avec effet au 1 er août 2014
 19) Abrogé par L du 18 février 2014 (FO 2014 N° 11) avec effet au 1 er août 2014
-20) Teneur selon L du 18 février 2014 (FO 2014 N° 11) avec effet au 1 er août 2014
+20) Teneur selon L du 18 février 2014 (FO 2014 N° 11) avec effet au 1er août 2014
 17)
 
 3
@@ -300,10 +300,10 @@ comptable arrêté par l'Etat.
 
 21)
 
-Teneur selon L du 31 août 2004 (FO 2004 N° 70) avec effet au 1er janvier 2005
+Teneur selon L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 er janvier 2005
 Abrogé par L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 er janvier 2005
-23) Teneur selon L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 er janvier 2005
-24) Abrogé par L du 31 août 2004 (FO 2004 N° 70) avec effet au 1er janvier 2005
+23) Teneur selon L du 31 août 2004 (FO 2004 N° 70) avec effet au 1er janvier 2005
+24) Abrogé par L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 er janvier 2005
 22)
 
 4
@@ -357,7 +357,7 @@ de la fonction publique, du 28 juin 1995.
 Teneur selon L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 er janvier 2005
 Abrogé par L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 er janvier 2005
 27) RSN 410.131
-28) Abrogé par L du 31 août 2004 (FO 2004 N° 70) avec effet au 1er janvier 2005
+28) Abrogé par L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 er janvier 2005
 26)
 
 5
