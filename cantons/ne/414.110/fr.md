@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.110"
 title: "Règlement d'application de la loi sur la formation professionnelle"
 lang: "fr"
-version: "2025-04-29"
-source: "https://www.lexfind.ch/tolv/252054/fr"
+version: "2025-05-27"
+source: "https://www.lexfind.ch/tolv/254312/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10091"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Règlement
 d’application de la loi sur la formation professionnelle
 
 Etat au
-29 avril 2025
+27 mai 2025
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la formation professionnelle (LFPr), du 13 décembre 20021);
@@ -41,9 +41,9 @@ Autorités
 compétentes
 
 Art. 24) 1Sous réserve des compétences du Conseil d'Etat, le Département de
-la formation, des finances et de la digitalisation (DFFD) (ci-après: le
-département) est chargé de l'application des dispositions fédérales et
-cantonales en matière de formation professionnelle et continue.
+la formation et des finances (ci-après: le département) est chargé de l'application
+des dispositions fédérales et cantonales en matière de formation professionnelle
+et continue.
 2
 
 Le service des formations postobligatoires et de l'orientation (ci-après: le
@@ -66,7 +66,7 @@ et A du 26 octobre 2011 (FO 2011 N° 43) avec effet rétroactif au 1 er août 20
 du département a été adaptée en application de l'article 12 de l'A fixant les attributions et
 l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013 (FO 2013 N° 31)
 et de l’A portant modification de l’A fixant les attributions et l'organisation des départements et
-de la chancellerie d'État, du 6 mars 2024 (FO 2024 N° 10), avec effet au 1er mars 2024
+de la chancellerie d'État, du 27 mai 2025 (FO 2025 N° 23), avec effet immédiat.
 
 1
 
@@ -151,12 +151,11 @@ La procédure de validation qui intervient dans un délai de cinq ans dès le d�
 des mesures préparatoires est gratuite.
 
 5)
-
 6)
 
 2
 
-Teneur selon A du 19 février 2018 (FO 2018 N° 11) avec effet au 1er mai 2018 et A du 22 juin
+Teneur selon A du 19 février 2018 (FO 2018 N° 11) avec effet au 1 er mai 2018 et A du 22 juin
 2022 (FO 2022 N° 25) avec effet au 1er août 2022
 Teneur selon A du 22 juin 2022 (FO 2022 N° 25) avec effet au 1 er août 2022
 
@@ -220,11 +219,11 @@ scolaire sur mandat du canton (art. 14 LFP).
 Le certificat fédéral de maturité professionnelle est délivré aux personnes
 titulaires d’un CFC d’au minimum trois ans et qui remplissent les conditions de
 réussite définies dans la réglementation régissant la maturité professionnelle.
+3
+
 Un-e titulaire de maturité gymnasiale ou spécialisée ou d’autres titres
 équivalents n’a en principe pas accès aux cours de maturité professionnelle. Le
 service statue sur les cas particuliers.
-3
-
 4
 
 Abrogé.
@@ -245,10 +244,10 @@ professionnels.
 7)
 
 Teneur selon A du 19 février 2018 (FO 2018 N° 11) avec effet au 1er mai 2018
-Teneur selon A du 22 juin 2022 (FO 2022 N° 25) avec effet au 1 er août 2022
+Teneur selon A du 22 juin 2022 (FO 2022 N° 25) avec effet au 1er août 2022
 9) Introduit par A du 20 octobre 2021 (FO 2021 N° 42) avec effet au 1 er janvier 2022 et modifié
 par A du 22 juin 2022 (FO 2022 N° 25) avec effet au 1 er août 2022
-10) Teneur selon A du 19 février 2018 (FO 2018 N° 11) avec effet au 1 er mai 2018 et A du 22 juin
+10) Teneur selon A du 19 février 2018 (FO 2018 N° 11) avec effet au 1er mai 2018 et A du 22 juin
 2022 (FO 2022 N° 25) avec effet au 1er août 2022
 11) Teneur selon A du 19 février 2018 (FO 2018 N° 11) avec effet au 1 er mai 2018
 8)
@@ -275,20 +274,20 @@ compétences
 Art. 1112) 1Le département édicte un règlement sur les voies de maturité
 professionnelle et décide de l’offre d’une voie ou d’une orientation dans le
 canton.
-Il octroie des mandats de prestations à l’établissement scolaire pour la mise à
-disposition de l'offre.
 2
 
+Il octroie des mandats de prestations à l’établissement scolaire pour la mise à
+disposition de l'offre.
 6. Formation
 professionnelle
 supérieure
 
 Art. 1213) 1Par formation professionnelle supérieure on entend une formation
 tertiaire non universitaire (art. 15 LFP).
-Le Conseil d’Etat est compétent pour définir l'offre menant aux diplômes d’école
-supérieure; le département édicte les règlements de filière.
 2
 
+Le Conseil d’Etat est compétent pour définir l'offre menant aux diplômes d’école
+supérieure; le département édicte les règlements de filière.
 3
 
 Le mandat de prestations octroyé fixe les activités et compétences respectives
@@ -301,10 +300,11 @@ La formation proposée doit être reconnue par les autorités fédérales.
 
 Les organisations du monde du travail sont compétentes pour définir les filières
 et offres menant à un brevet ou un diplôme fédéral.
+6
+
 L’établissement scolaire peut, à la demande des organisations du monde du
 travail, organiser des cours préparatoires aux brevets et diplômes fédéraux dans
 la mesure où les inscriptions financent en totalité leur déroulement.
-6
 
 CHAPITRE 2
 Certifications et validations
@@ -336,7 +336,7 @@ Art. 13a15) 1Les pôles organisent les examens pour la maturité professionnelle
 et publient les résultats.
 12)
 
-Teneur selon A du 19 février 2018 (FO 2018 N° 11) avec effet au 1er mai 2018 et A du 22 juin
+Teneur selon A du 19 février 2018 (FO 2018 N° 11) avec effet au 1 er mai 2018 et A du 22 juin
 2022 (FO 2022 N° 25) avec effet au 1er août 2022
 13) Teneur selon A du 22 juin 2022 (FO 2022 N° 25) avec effet au 1 er août 2022 et A du 23 janvier
 2023 (FO 2023 N° 4) avec effet rétroactif au 1er janvier 2023
@@ -348,10 +348,10 @@ du 22 juin 2022 (FO 2022 N° 25) avec effet au 1er août 2022
 4
 
 414.110
-Une réglementation spécifique précise le déroulement et l’organisation des
-examens.
 2
 
+Une réglementation spécifique précise le déroulement et l’organisation des
+examens.
 1. Procédure de
 qualification
 CFC-AFP
@@ -359,10 +359,10 @@ a) généralités
 
 Art. 1416) 1La procédure de qualification est identique pour les personnes en
 formation en voie alternée et les personnes en formation en école de métier.
-Les candidat-e-s à la procédure de qualification, selon l’article 32 OFPr, suivent
-la procédure prévue aux articles 27 et suivants.
 2
 
+Les candidat-e-s à la procédure de qualification, selon l’article 32 OFPr, suivent
+la procédure prévue aux articles 27 et suivants.
 3
 
 Une procédure de qualification peut être répétée au maximum deux fois, en
@@ -388,10 +388,10 @@ Art. 1617) 1En cas d'indiscipline ou de manquement grave durant un examen
 (telles que fraude ou tentative de fraude), les candidat-e-s sont exclu-e-s de la
 procédure de qualification. Le renvoi est considéré comme un échec à la session
 en cours. Les candidat-e-s ne peuvent se prévaloir d'aucun acquis.
-En cas d’absence ou de retard injustifié à un examen comptant dans la
-procédure de qualification, la note de 1.0 est attribuée à l’épreuve concernée.
 2
 
+En cas d’absence ou de retard injustifié à un examen comptant dans la
+procédure de qualification, la note de 1.0 est attribuée à l’épreuve concernée.
 d)
 
 handicap
@@ -425,7 +425,6 @@ et prendre connaissance des lacunes relevées.
 Les représentant-e-s d'un-e candidat-e majeur-e et les formatrices ou
 formateurs qui souhaitent consulter les épreuves produisent une procuration
 signée de la ou du candidat-e.
-
 16)
 
 Teneur selon A du 19 février 2018 (FO 2018 N° 11) avec effet au 1 er mai 2018 et A du 20
@@ -434,7 +433,7 @@ octobre 2021 (FO 2021 N° 42) avec effet au 1er janvier 2022
 avec effet rétroactif au 1er janvier 2021
 18) Teneur selon A du 2 juillet 2014 (FO 2014 N° 27) avec effet à la rentrée scolaire 2014-2015 et
 A du 22 juin 2022 (FO 2022 N° 25) avec effet au 1er août 2022
-19) Teneur selon A du 22 juin 2022 (FO 2022 N° 25) avec effet au 1 er août 2022
+19) Teneur selon A du 22 juin 2022 (FO 2022 N° 25) avec effet au 1er août 2022
 
 5
 
@@ -492,11 +491,11 @@ FAPP).
 Les candidats à une répétition des procédures de qualification s'acquittent
 d'une taxe d'inscription dont le montant est fixé par le département, ainsi que
 des frais de matériel, s’ils sont sans contrat d’apprentissage (candidats libres).
+3
+
 Les frais d’organisation et d’experts générés par l’organisation d’une procédure
 de qualification en dehors des sessions ordinaires sont à la charge du-de la
 candidat-e.
-3
-
 4
 
 Les frais sont entièrement dus en cas d'absence injustifiée, totale ou partielle.
@@ -508,18 +507,18 @@ a) généralités
 Art. 2222) 1Le certificat fédéral de maturité professionnelle, le diplôme d'école
 supérieure, le certificat fédéral de capacité et l'attestation fédérale de formation
 professionnelle sont délivrés par le département.
-Les décisions d’échec aux CFC ou aux AFP sont émises par le service, celles
-à la maturité professionnelle et aux diplômes d’école supérieure par le pôle.
 2
 
+Les décisions d’échec aux CFC ou aux AFP sont émises par le service, celles
+à la maturité professionnelle et aux diplômes d’école supérieure par le pôle.
 3
 
 Le bulletin de notes qui accompagne le titre, CFC ou AFP, est établi par le
 service.
-Les candidats inscrits par d’autres cantons aux procédures de qualification
-CFC-AFP sont informés de leurs résultats par leur canton respectif.
 4
 
+Les candidats inscrits par d’autres cantons aux procédures de qualification
+CFC-AFP sont informés de leurs résultats par leur canton respectif.
 b)
 
 abus
@@ -613,7 +612,7 @@ Procédure
 
 23)
 
-Teneur selon A du 19 février 2018 (FO 2018 N° 11) avec effet au 1er mai 2018 et A du 22 juin
+Teneur selon A du 19 février 2018 (FO 2018 N° 11) avec effet au 1 er mai 2018 et A du 22 juin
 2022 (FO 2022 N° 25) avec effet au 1er août 2022
 24) Teneur selon A du 20 octobre 2021 (FO 2021 N° 42) avec effet au 1 er janvier 2021
 25) Teneur selon A du 20 février 2012 (FO 2012 N° 8) avec effet immédiat et A du 20 octobre 2021
@@ -632,10 +631,10 @@ Ces procédures de qualification sont précédées d'un entretien d'information 
 d'orientation permettant aux candidat-e-s de choisir la solution la plus adaptée
 à leur projet professionnel et au service d’identifier leurs besoins en termes de
 formation, notamment concernant les compétences de base.
-L’entretien d’information et d’orientation est, en principe, gratuit. Il est réalisé
-par le service ou un autre prestataire désigné par ce dernier.
 3
 
+L’entretien d’information et d’orientation est, en principe, gratuit. Il est réalisé
+par le service ou un autre prestataire désigné par ce dernier.
 4
 
 Après avoir été informés, les candidats déposent un formulaire de demande
@@ -693,7 +692,7 @@ rapport des expert-e-s et statue sur l’obtention ou non du titre visé.
 
 Teneur selon A du 20 février 2012 (FO 2012 N° 8) avec effet immédiat et A du 20 octobre 2021
 (FO 2021 N° 42) avec effet au 1er janvier 2022
-27) Introduit par A du 20 octobre 2021 (FO 2021 N° 42) avec effet au 1er janvier 2022
+27) Introduit par A du 20 octobre 2021 (FO 2021 N° 42) avec effet au 1 er janvier 2022
 28) Teneur selon A du 20 février 2012 (FO 2012 N° 8) avec effet immédiat et A du 20 octobre 2021
 (FO 2021 N° 42) avec effet au 1er janvier 2022
 29) Teneur selon A du 20 février 2012 (FO 2012 N° 8) avec effet immédiat et A du 20 octobre 2021
@@ -713,10 +712,10 @@ l’émolument fixé par le département.
 En cas de lacunes, la commission convoque le ou la candidat-e et lui signale
 les compléments de formation pouvant être suivis; ils peuvent prendre
 différentes formes et doivent faire l’objet d’une nouvelle évaluation.
-Seules les compétences et branches insuffisantes font l’objet d’une nouvelle
-évaluation, sauf demande expresse des candidat-e-s.
 4
 
+Seules les compétences et branches insuffisantes font l’objet d’une nouvelle
+évaluation, sauf demande expresse des candidat-e-s.
 4. recours
 
 Art. 3231) Les décisions de la commission de validation peuvent faire l'objet
@@ -750,16 +749,16 @@ effectuée par le service; en ce cas, la formation est gratuite.
 
 Les cours professionnels et les cours de maturité professionnelle font l'objet
 d'une facturation pour les auditeurs.
+5
+
 Le service statue sur l’octroi éventuel de dérogations, notamment au motif de
 déménagement en cours d’apprentissage, de changement d’employeur, de
 temps de déplacement excessif ou de motifs d’acquisition d’une autre langue
 que le français.
-5
+6
 
 L’établissement scolaire qui dispense la formation à la pratique professionnelle
 perçoit un écolage de l’entreprise ou institution formatrice qui la lui a déléguée.
-6
-
 Formation
 modulaire
 
@@ -814,10 +813,11 @@ Formation en
 Art. 3636) 1Les personnes domiciliées dans le canton et suivant une formation
 supérieure à plein temps ou en emploi bénéficient d'une formation gratuite à
 l'exception de l'écolage dû et fixé par le Conseil d'Etat.
+2
+
 Le domicile d’un élève majeur peut être reconnu comme domicile déterminant,
 aux conditions résultant des principes reconnus par les conventions
 intercantonales.
-2
 
 CHAPITRE 2
 Droits et devoirs
@@ -860,7 +860,7 @@ Teneur selon A du 19 février 2018 (FO 2018 N° 11) avec effet au 1 er mai 2018 
 2022 (FO 2022 N° 25) avec effet au 1er août 2022
 35) Introduit par A du 20 octobre 2021 (FO 2021 N° 42) avec effet au 1 er janvier 2022
 36) Teneur selon A du 19 février 2018 (FO 2018 N° 11) avec effet au 1 er mai 2018
-37) Teneur selon A du 19 février 2018 (FO 2018 N° 11) avec effet au 1 er mai 2018 et A du 22 juin
+37) Teneur selon A du 19 février 2018 (FO 2018 N° 11) avec effet au 1er mai 2018 et A du 22 juin
 2022 (FO 2022 N° 25) avec effet au 1er août 2022
 
 10
@@ -871,10 +871,10 @@ Teneur selon A du 19 février 2018 (FO 2018 N° 11) avec effet au 1 er mai 2018 
 Les personnes en formation se conforment à la réglementation de
 l’établissement scolaire, aux dispositions contractuelles et aux dispositions en
 vigueur dans l'entreprise.
-Les personnes en formation mettent tout en œuvre pour la réussite de leur
-formation professionnelle initiale.
 3
 
+Les personnes en formation mettent tout en œuvre pour la réussite de leur
+formation professionnelle initiale.
 4
 
 Les personnes en formation informent leur formatrice ou formateur du
@@ -925,14 +925,15 @@ mesures permettant le bon déroulement de la formation.
 Les personnes en formation souffrant d'un handicap peuvent bénéficier de
 mesures particulières visant à leur permettre de se conformer aux exigences de
 l'ordonnance sur la formation professionnelle initiale.
+3
+
 Ces mesures sont définies en principe en collaboration avec l’office AI et les
 questions financières sont réglées de cas en cas.
-3
 
 38)
 
 Introduit par A du 2 juillet 2014 (FO 2014 N° 27) avec effet à la rentrée scolaire 2014-2015 et
-modifié par A du 22 juin 2022 (FO 2022 N° 25) avec effet au 1er août 2022
+modifié par A du 22 juin 2022 (FO 2022 N° 25) avec effet au 1 er août 2022
 39) Teneur selon A du 19 février 2018 (FO 2018 N° 11) avec effet au 1 er mai 2018
 
 11
@@ -1021,7 +1022,7 @@ d'efficacité ainsi que le budget à disposition.
 
 Teneur selon A du 19 février 2018 (FO 2018 N° 11) avec effet au 1er mai 2018
 Teneur selon A du 19 février 2018 (FO 2018 N° 11) avec effet au 1er mai 2018
-42) Teneur selon A du 19 février 2018 (FO 2018 N° 11) avec effet au 1 er mai 2018
+42) Teneur selon A du 19 février 2018 (FO 2018 N° 11) avec effet au 1er mai 2018
 41)
 
 12
@@ -1094,9 +1095,9 @@ Art. 4844) 1Les enseignants au bénéfice d'un titre professionnel ou académiqu
 doivent suivre la formation menant à l'obtention du titre pédagogique délivré par
 l'Institut suisse de pédagogie pour la formation professionnelle ou d'un titre
 équivalent (art. 39 LFP).
-Cette formation peut être suivie en cours d’emploi.
-
 2
+
+Cette formation peut être suivie en cours d’emploi.
 
 2. Conséquences
 salariales
@@ -1105,7 +1106,7 @@ salariales
 
 Teneur selon A du 19 février 2018 (FO 2018 N° 11) avec effet au 1 er mai 2018 et modifié par
 A du 22 juin 2022 (FO 2022 N° 25) avec effet au 1er août 2022
-44) Teneur selon A du 19 février 2018 (FO 2018 N° 11) avec effet au 1 er mai 2018
+44) Teneur selon A du 19 février 2018 (FO 2018 N° 11) avec effet au 1er mai 2018
 
 13
 
@@ -1133,12 +1134,16 @@ durant sa formation.
 
 Abrogé.
 
-4. Cursus inférieur Art. 49b47 1Pour l'enseignante ou l'enseignant qui doit acquérir des
+4. Cursus inférieur Art. 49b47
 à 600 heures
-qualifications pédagogiques dans le cadre d'un cursus compris entre 300 et
 
+1
+
+Pour l'enseignante ou l'enseignant qui doit acquérir des
+qualifications pédagogiques dans le cadre d'un cursus compris entre 300 et
 jusqu'à 599 heures, la réduction de traitement est de 5% dès le début de la
 formation.
+
 Experts
 
 Art. 50 1A la demande des organisations du monde du travail, les experts sont
@@ -1282,12 +1287,12 @@ Teneur selon A du 31 août 2020 (FO 2020 N° 36) avec effet rétroactif à la re
 
 Les formations qui se déroulent exclusivement en établissement scolaire
 doivent faire l'objet d'un contrat de formation transmis au service pour validation.
+5
+
 L’autorisation peut être retirée lorsque le formateur ne remplit plus les
 exigences légales ou conventionnelles ou lorsqu’il contrevient à ses obligations.
 Un retard ou le non-paiement des frais des cours interentreprises (CIE) constitue
 une violation des obligations légales.
-5
-
 6
 
 Des critères de qualité de la formation peuvent faire l'objet d'une évaluation et
@@ -1351,10 +1356,10 @@ de constituer des classes d'un effectif ad hoc en regroupant des apprenti-e-s de
 
 52)
 
-Abrogé par A du 19 février 2018 (FO 2018 N° 11) avec effet au 1er mai 2018
+Abrogé par A du 19 février 2018 (FO 2018 N° 11) avec effet au 1 er mai 2018
 Teneur selon A du 19 février 2018 (FO 2018 N° 11) avec effet au 1 er mai 2018 et A du 22 juin
 2022 (FO 2022 N° 25) avec effet au 1er août 2022
-54) Teneur selon A du 19 février 2018 (FO 2018 N° 11) avec effet au 1er mai 2018 et A du 22 juin
+54) Teneur selon A du 19 février 2018 (FO 2018 N° 11) avec effet au 1 er mai 2018 et A du 22 juin
 2022 (FO 2022 N° 25) avec effet au 1er août 2022
 53)
 
@@ -1389,9 +1394,10 @@ a) les mesures préparatoires et d'insertion;
 b) la formation professionnelle initiale, continue et supérieure;
 c) l'encadrement, conformément aux prescriptions légales et réglementaires
 applicables.
+2
+
 D’autres mandats demeurent réservés.
 
-2
 3
 
 Le mandat est conclu entre le département et le prestataire de formation, en
@@ -1518,7 +1524,7 @@ aux normes qualité définies dans le manuel du-de la formateur-trice. La
 
 Teneur selon A du 22 juin 2020 (FO 2020 N° 26) avec effet à la rentrée scolaire 2020-2021 et
 A du 22 juin 2022 (FO 2022 N° 25) avec effet au 1er août 2022
-58) Teneur selon A du 22 juin 2022 (FO 2022 N° 25) avec effet au 1er août 2022
+58) Teneur selon A du 22 juin 2022 (FO 2022 N° 25) avec effet au 1 er août 2022
 59) Teneur selon A du 19 février 2018 (FO 2018 N° 11) avec effet au 1 er mai 2018 et A du 22 juin
 2022 (FO 2022 N° 25) avec effet au 1er août 2022
 60) Teneur selon A du 22 juin 2022 (FO 2022 N° 25) avec effet au 1 er août 2022
@@ -1587,7 +1593,8 @@ CHAPITRE 2
 Contrats
 Contrat
 Art. 69 1Un contrat d'apprentissage peut être signé par un-e prestataire à la
-1. D'apprentissage pratique professionnelle s'il-elle est au bénéfice d'une autorisation valable de
+1. D'apprentissage
+pratique professionnelle s'il-elle est au bénéfice d'une autorisation valable de
 a) généralités
 
 former définitive, provisoire ou exceptionnelle dans la profession.
@@ -1598,7 +1605,7 @@ la Confédération que le service tient à disposition sur divers supports.
 61)
 62)
 
-Teneur selon A du 22 juin 2022 (FO 2022 N° 25) avec effet au 1 er août 2022
+Teneur selon A du 22 juin 2022 (FO 2022 N° 25) avec effet au 1er août 2022
 Teneur selon A du 19 février 2018 (FO 2018 N° 11) avec effet au 1er mai 2018
 
 19
@@ -1616,10 +1623,10 @@ Il est conclu pour la durée totale de la formation professionnelle initiale.
 
 Le contrat peut être résilié par les parties par consentement mutuel.
 
-La résiliation est effectuée par écrit et peut l’être sur des formules de convention
-de résiliation que le service tient à disposition.
 6
 
+La résiliation est effectuée par écrit et peut l’être sur des formules de convention
+de résiliation que le service tient à disposition.
 7
 
 Les conditions du contrat peuvent faire l'objet d'une modification en tout temps
@@ -1693,7 +1700,7 @@ formatrice et la personne en formation.
 20
 
 Teneur selon A du 22 juin 2022 (FO 2022 N° 25) avec effet au 1 er août 2022
-Teneur selon A du 22 juin 2022 (FO 2022 N° 25) avec effet au 1 er août 2022
+Teneur selon A du 22 juin 2022 (FO 2022 N° 25) avec effet au 1er août 2022
 
 414.110
 CHAPITRE 3
@@ -1774,7 +1781,7 @@ cantonal de la formation professionnelle et de commissions par domaine.
 
 Teneur selon A du 22 juin 2022 (FO 2022 N° 25) avec effet au 1 er août 2022
 Teneur selon A du 22 juin 2022 (FO 2022 N° 25) avec effet au 1 er août 2022
-67) Teneur selon A du 22 juin 2022 (FO 2022 N° 25) avec effet au 1er août 2022
+67) Teneur selon A du 22 juin 2022 (FO 2022 N° 25) avec effet au 1 er août 2022
 68) Teneur selon A du 22 juin 2022 (FO 2022 N° 25) avec effet au 1 er août 2022
 66)
 
@@ -1891,7 +1898,6 @@ l'établissement;
 f) assurer le développement de la qualité au sein de l'établissement;
 g) préparer les dossiers et donner son préavis sur les décisions à prendre par
 les organes concernés;
-
 72)
 
 Teneur selon A du 14 mai 2014 (FO 2014 N° 20) avec effet au 16 mai 2014 et A du 22 juin
@@ -2035,7 +2041,7 @@ les membres des commissions.
 76)
 77)
 
-Teneur selon A du 22 juin 2022 (FO 2022 N° 25) avec effet au 1er août 2022
+Teneur selon A du 22 juin 2022 (FO 2022 N° 25) avec effet au 1 er août 2022
 Teneur selon A du 27 octobre 2021 (FO 2021 N° 43) avec effet au 1 er janvier 2022
 
 25
@@ -2164,12 +2170,12 @@ loi sont réunies (art. 64 LFP).
 
 Le financement est alors défini sur la base d'un forfait global fixé dans le mandat
 de prestation.
+4
+
 Par intérêt public au sens de l’article 64 LFP, on entend des formations et
 mesures qui contribuent à l'intégration de l'individu dans la société et dans le
 monde du travail, ainsi qu'à la consolidation des structures économiques,
 sociales et culturelles.
-4
-
 5
 
 Des directives du département définissent les critères de qualité des actions de
@@ -2179,7 +2185,7 @@ formation.
 
 Teneur selon A du 22 juin 2022 (FO 2022 N° 25) avec effet au 1 er août 2022
 Teneur selon A du 22 juin 2022 (FO 2022 N° 25) avec effet au 1 er août 2022
-83) Teneur selon A du 20 octobre 2021 (FO 2021 N° 42) avec effet au 1 er janvier 2022
+83) Teneur selon A du 20 octobre 2021 (FO 2021 N° 42) avec effet au 1er janvier 2022
 82)
 
 27
@@ -2195,64 +2201,63 @@ Art. 96a84) 1Sur requête, une aide peut être octroyée pour le suivi des
 formations, en principe dans le canton, pour l’obtention d’un titre de formation
 professionnelle initiale aux personnes qui y sont domiciliées, conformément aux
 accords intercantonaux en matière de formation.
+2
+
 L’aide comprend la formation théorique, ainsi que, pour la formation continue,
 les cours jugés nécessaires pour la mise à niveau des compétences de base,
 et, pour la formation modulaire uniquement, les cours de pratique
 professionnelle. Le département peut instituer une prise en charge différente par
 voie d’arrêté pour une filière particulière.
-2
+3
 
 Le service décide de l’octroi des aides. Il désigne les formations et prestataires
 dont l’activité peut être prise en charge, dans les limites et aux conditions
 inscrites aux articles 63a et 64a LFP. Le département peut arrêter les formations
 susceptibles d’être financées en tant que formations modulaires.
-3
+4
 
 Lorsqu’elle est déjà au bénéfice d’un premier titre de formation professionnelle,
 la personne prend en charge le coût résiduel de la formation, selon les modalités
 fixées par les articles 63a et 64a LFP.
-4
-
 b. procédure
 
 Art. 96b85) 1Les requêtes accompagnées des pièces justificatives complètes
 propres à chaque formation sont adressées au service.
+2
+
 Les requêtes doivent parvenir au plus tard le 31 janvier de l’année civile du
 début de la formation. A défaut, il n’est pas entré en matière sur la demande.
 L’alinéa 4 est réservé.
-2
+3
 
 Le service admet en priorité les aides concernant l’obtention d’un premier titre
 de formation professionnelle initiale, puis prend en compte l’ordre chronologique
 de réception, dans la mesure des moyens budgétaires.
-3
-
 4
 
 Les requêtes reçues après le 31 janvier ne sont traitées que dans la limite du
 budget disponible. Celles visant l’obtention d’un premier titre de formation sont
 toutefois retenues comme prioritaires, en vue d’admission l’année suivante.
+5
+
 Sont aussi considérées comme disposant d’un premier titre de formation
 professionnelle initiale, les personnes au bénéfice d’un titre académique du
 secondaire II ou de titres jugés au moins équivalents par le service. Le suivi
 d’une première formation qui porte sur l’obtention d’un CFC, pour la personne
 titulaire d’une AFP dans le même domaine, est traité comme première formation
 professionnelle initiale.
-5
-
-En cas d’échec de la procédure de qualification, la formation en
-vue de sa répétition n’est pas prise en charge.
-
 c. échec, abandon Art. 96c86)
 ou exclusion
 
 1
 
+En cas d’échec de la procédure de qualification, la formation en
+vue de sa répétition n’est pas prise en charge.
+2
+
 En cas d’abandon sans motif légitime ou d’exclusion fautive de la formation, le
 service peut réclamer au bénéficiaire le remboursement total ou partiel des
 aides.
-2
-
 d. versement
 
 Art. 96d87) 1En matière de formation continue, les aides sont, en principe,
@@ -2261,9 +2266,9 @@ versées directement à l’établissement scolaire ou au prestataire désigné.
 
 Introduit par A du 20 octobre 2021 (FO 2021 N° 42) avec effet au 1 er janvier 2022 et modifié
 par A du 29 avril 2025 (FO 2025 N° 18) avec effet immédiat
-85) Introduit par A du 20 octobre 2021 (FO 2021 N° 42) avec effet au 1 er janvier 2022 et modifié
+85) Introduit par A du 20 octobre 2021 (FO 2021 N° 42) avec effet au 1er janvier 2022 et modifié
 par A du 29 avril 2025 (FO 2025 N° 18) avec effet immédiat
-86) Introduit par A du 20 octobre 2021 (FO 2021 N° 42) avec effet au 1er janvier 2022
+86) Introduit par A du 20 octobre 2021 (FO 2021 N° 42) avec effet au 1 er janvier 2022
 87) Introduit par A du 20 octobre 2021 (FO 2021 N° 42) avec effet au 1 er janvier 2022 et modifié
 par A du 22 juin 2022 (FO 2022 N° 25) avec effet au 1 er août 2022
 
@@ -2331,10 +2336,10 @@ interentreprises
 Art. 10191) 1Le service détermine, sur la base des recommandations de la
 Conférence des directeurs de l’instruction publique, les montants des
 participations à accorder aux cours interentreprises (art. 69 LFP).
-Lorsque les cours sont organisés par l’établissement scolaire, la part cantonale
-lui est attribuée.
 2
 
+Lorsque les cours sont organisés par l’établissement scolaire, la part cantonale
+lui est attribuée.
 Autres efforts en
 faveur de la
 formation
@@ -2347,7 +2352,7 @@ Dérogations
 
 88)
 
-Teneur selon A du 20 octobre 2021 (FO 2021 N° 42) avec effet au 1er janvier 2022 et A du 22
+Teneur selon A du 20 octobre 2021 (FO 2021 N° 42) avec effet au 1 er janvier 2022 et A du 22
 juin 2022 (FO 2022 N° 25) avec effet au 1er août 2022
 89) Teneur selon A du 19 février 2018 (FO 2018 N° 11) avec effet au 1 er mai 2018 et A du 20
 octobre 2021 (FO 2021 N° 42) avec effet au 1er janvier 2022
@@ -2362,9 +2367,10 @@ Art. 10392) 1Le service est compétent pour accorder des dérogations aux
 personnes désirant effectuer leur formation hors canton. Ces dérogations
 tiendront notamment compte de la proximité géographique, de la maîtrise de la
 langue, de la filière envisagée (art. 71 LFP).
+2
+
 L’établissement scolaire est chargé de la facturation et de la perception des
 contributions prévues dans les accords intercantonaux.
-2
 
 TITRE VIII
 Dispositions transitoires et finales
@@ -2393,10 +2399,10 @@ ayant débuté une formation continue pour l’obtention d’un titre de formati
 professionnelle initiale, avant l’entrée en vigueur du présent arrêté, restent
 soumises aux dispositions du règlement régissant les formations de rattrapage
 (art. 32 OFPr), du 6 mai 2015, jusqu’à l’échéance de la rentrée scolaire 20242025.
-La prise en charge n’est octroyée que pour les coûts liés à la formation
-effectuée après l’entrée en vigueur du nouveau droit.
 2
 
+La prise en charge n’est octroyée que pour les coûts liés à la formation
+effectuée après l’entrée en vigueur du nouveau droit.
 Abrogation
 
 Art. 106 Sont abrogés:
@@ -2414,7 +2420,7 @@ Art. 3, al. 299)
 
 92)
 
-Teneur selon A du 22 juin 2022 (FO 2022 N° 25) avec effet au 1er août 2022
+Teneur selon A du 22 juin 2022 (FO 2022 N° 25) avec effet au 1 er août 2022
 Teneur selon A du 18 février 2008 (FO 2008 N° 14) et A du 22 décembre 2010 (FO 2010 N°45)
 avec effet au 1er janvier 2011
 94) RSN 152.130
@@ -2471,6 +2477,7 @@ législation neuchâteloise.
 105) Texte inséré dans ledit A
 106) Texte inséré dans ledit A
 107) RSN 414.310.4
+
 108) Texte inséré dans ledit A
 109) Texte inséré dans ledit A
 
