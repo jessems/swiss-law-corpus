@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "151.10"
 title: "Loi d'organisation du Grand Conseil"
 lang: "fr"
-version: "2024-09-01"
-source: "https://www.lexfind.ch/tolv/252066/fr"
+version: "2025-05-27"
+source: "https://www.lexfind.ch/tolv/254574/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11572"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Loi
 d'organisation du Grand Conseil (OGC)
 
 Etat au
-1er septembre 2024
+27 mai 2025
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu les articles 52 à 65 et 79 à 82 de la Constitution de la République et Canton
@@ -262,11 +262,11 @@ prononcer une telle limitation;
 b) lèse un intérêt public ou privé prépondérant ou les droits de la personnalité;
 c) interfère dans une procédure civile, pénale ou administrative en cours.
 
+2. Levée
+
 3
 
 151.10
-2. Levée
-
 Art. 20 1Le bureau décide de la levée du secret de fonction des membres du
 Grand Conseil.
 2
@@ -1410,7 +1410,7 @@ Art. 8831)
 
 1
 
-La commission des finances se compose de treize membres.
+La commission des finances se compose de quinze membres.
 
 2
 
@@ -1451,8 +1451,8 @@ son intention.
 18
 
 Teneur selon L du 7 décembre 2021 (FO 2022 N° 37) avec effet au 1 er août 2023
-Teneur selon L du 21 février 2017 (FO 2017 N° 14) et s’applique dès l’ouverture de la
-législature 2021-2025
+Teneur selon L du 21 février 2017 (FO 2017 N° 14) ; s’applique dès l’ouverture de la législature
+021-2025 et L du 23 janvier 2025 (FO 2024 N° 6) avec effet au 27 mai 2025
 
 151.10
 3
@@ -1868,8 +1868,8 @@ Grand Conseil à première réquisition du bureau.
 37)
 
 Teneur selon L du 24 juin 2014 (RSN 601; FO 2014 N° 28) avec effet au 1 er janvier 2015
-Teneur selon du 24 juin 2014 (RSN 601; FO 2014 N° 28) avec effet au 1 er janvier 2015
-39) Teneur selon L du 24 juin 2014 (RSN 601; FO 2014 N° 28) avec effet au 1er janvier 2015
+Teneur selon du 24 juin 2014 (RSN 601; FO 2014 N° 28) avec effet au 1er janvier 2015
+39) Teneur selon L du 24 juin 2014 (RSN 601; FO 2014 N° 28) avec effet au 1 er janvier 2015
 40) Teneur selon L du 24 juin 2014 (RSN 601; FO 2014 N° 28) avec effet au 1 er janvier 2015
 38)
 
@@ -2809,10 +2809,10 @@ Réponse écrite
 
 55)
 
-Teneur selon A du 28 juin 2017 (FO 2017 N° 27) avec effet au 1er juillet 2017
+Teneur selon A du 28 juin 2017 (FO 2017 N° 27) avec effet au 1 er juillet 2017
 Teneur selon L du 2 novembre 2021 (FO 2021 N° 46) avec effet immédiat
 57) Teneur selon L du 2 novembre 2021 (FO 2021 N° 46) avec effet immédiat
-58) Teneur selon L du 2 novembre 2021 (FO 2021 N° 46) avec effet immédiat et L du 1er novembre
+58) Teneur selon L du 2 novembre 2021 (FO 2021 N° 46) avec effet immédiat et L du 1 er novembre
 2022 (FO 2022 N° 46) avec effet au 1er septembre 2024
 56)
 
@@ -4620,7 +4620,7 @@ des mineurs
 
 89)
 
-Teneur selon L du 29 avril 2014 (FO 2014 N° 20) avec effet du 1 er mai 2014 au 31 décembre
+Teneur selon L du 29 avril 2014 (FO 2014 N° 20) avec effet du 1er mai 2014 au 31 décembre
 2015 et L du 21 mars 2016 (FO 2016 N° 14) avec effet au 11 mai 2016
 90) Introduit par L du 21 mars 2016 (FO 2016 N° 14) avec effet au 11 mai 2016
 91) Abrogé par L du 21 mars 2016 (FO 2016 N° 14) avec effet au 11 mai 2016
@@ -4773,7 +4773,7 @@ Introduit par D accepté en votation populaire du 30 novembre 2014; L promulgué
 99) RSN 152.130
 100) Introduit par D accepté en votation populaire du 30 novembre 2014; L promulguée le 19 janvier
 2015 (FO 2015 N° 3) avec effet au 30 novembre 2014
-101) Teneur selon L du 28 juin 2017 (FO 2017 N° 27) avec effet au 1er juillet 2017 et L du 23 janvier
+101) Teneur selon L du 28 juin 2017 (FO 2017 N° 27) avec effet au 1 er juillet 2017 et L du 23 janvier
 2024 (FO 2024 N° 69 avec effet à la rentrée scolaire 2024-2025
 
 57
@@ -4858,7 +4858,7 @@ bureau du Grand Conseil sur l’indemnisation des membres et membres
 21 mars 2016 (FO 2016 N° 14) avec effet au 11 mai 2016, L du 27
 septembre 2016 (FO 2016 N° 42) avec effet en mai 2017 et L du 28 juin 2017 (FO 2017 N°
 27) avec effet au 1er juillet 2017
-105) Teneur selon L du 7 décembre 2016 (FO 2016 N° 51) avec effet au 1er janvier 2017 et L du 28
+105) Teneur selon L du 7 décembre 2016 (FO 2016 N° 51) avec effet au 1 er janvier 2017 et L du 28
 mai 2019 (FO 2019 N° 24) avec effet à la date de la promulgation
 104) Teneur selon L du
 
