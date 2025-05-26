@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "831.03"
 title: "Arrêté fixant les normes pour le calcul de l'aide matérielle versée aux requérant-e-s d'asile, aux personnes admises provisoirement et aux personnes bénéficiaires d’une protection provisoire"
 lang: "fr"
-version: "2023-04-01"
-source: "https://www.lexfind.ch/tolv/230189/fr"
+version: "2025-05-27"
+source: "https://www.lexfind.ch/tolv/254424/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10103"
 format: "pdf"
 ---
@@ -21,7 +21,7 @@ provisoirement et aux personnes bénéficiaires d’une
 protection provisoire1)
 
 Etat au
-1er avril 2023
+27 mai 2025
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'action sociale (LASoc), du 25 juin 19962);
@@ -70,11 +70,11 @@ hébergées en second accueil en appartement sont de:
 Teneur selon A du 15 février 2023 (FO 2023 N° 7) avec effet au 1er avril 2023
 FO 2007 No 9
 2) RSN 831.0
-3) RSN 132.09. Teneur selon A du 17 décembre 2014 (FO 2014 N° 51) avec effet au 1 er janvier
+3) RSN 132.09. Teneur selon A du 17 décembre 2014 (FO 2014 N° 51) avec effet au 1er janvier
 2015
 4) Teneur selon A du 15 février 2023 (FO 2023 N° 7) avec effet au 1er avril 2023
 5) Teneur selon A du 15 février 2023 (FO 2023 N° 7) avec effet au 1er avril 2023
-6) Teneur selon A du 17 décembre 2014 (FO 2014 N° 51) avec effet au 1 er janvier 2015 et A du
+6) Teneur selon A du 17 décembre 2014 (FO 2014 N° 51) avec effet au 1er janvier 2015 et A du
 15 février 2023 (FO 2023 N° 7) avec effet au 1er avril 2023
 
 1
@@ -159,13 +159,13 @@ Art. 8 Le présent arrêté entre en vigueur le 1er février 2007.
 
 2
 
-Teneur selon A du 17 décembre 2014 (FO 2014 N° 51) avec effet au 1 er janvier 2015
+Teneur selon A du 17 décembre 2014 (FO 2014 N° 51) avec effet au 1er janvier 2015
 FO 2006 N° 4
 
 Exécution et
 publication
 
-Art. 99) Le Département de l’emploi et de la cohésion sociale est chargé de
+Art. 99) Le Département de l’économie et de la cohésion sociale est chargé de
 l'application du présent arrêté qui sera publié dans la Feuille officielle et inséré
 au Recueil de la législation neuchâteloise.
 
@@ -174,7 +174,7 @@ au Recueil de la législation neuchâteloise.
 La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
 attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
 (FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
-départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
+départements et de la chancellerie d'État, du 27 mai 2025 (FO 2025 N° 23), avec effet
 immédiat.
 
 3
