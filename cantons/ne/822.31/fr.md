@@ -3,200 +3,124 @@ jurisdiction: "NE"
 number: "822.31"
 title: "Règlement de la Caisse cantonale de compensation pour allocations familiales"
 lang: "fr"
-version: "2021-05-25"
-source: "https://www.lexfind.ch/tolv/226235/fr"
+version: "2025-05-27"
+source: "https://rsn.ne.ch/DATA/program/books/rsne/htm/822.31.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10236"
-format: "pdf"
+format: "portal-html"
 ---
 
-822.31
-28
-septembre
-2009
+28 septembre 2009
 
-Règlement
-de la Caisse cantonale de compensation pour allocations
-familiales
+Règlement<br>de la Caisse cantonale de compensation pour allocations familiales
 
-Etat au
-25 mai 2021
+[^1]
+
+Etat au<br>27 mai 2025
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi fédérale sur les allocations familiales (LAFam), du 24 mars 20061);
-vu l'ordonnance fédérale sur les allocations familiales (OAFam), du 31 octobre
-20072);
-vu la loi d'introduction de la loi fédérale sur les allocations familiales
-(LILAFam), du 3 septembre 20083);
-vu le règlement d'exécution de la loi d'introduction de la loi fédérale sur les
-allocations familiales (RELILAFam), du 15 décembre 20084);
+
+vu la loi fédérale sur les allocations familiales (LAFam), du 24 mars 2006[^2];
+
+vu l'ordonnance fédérale sur les allocations familiales (OAFam), du 31 octobre 2007[^3];
+
+vu la loi d'introduction de la loi fédérale sur les allocations familiales (LILAFam), du 3 septembre 2008[^4];
+
+vu le règlement d'exécution de la loi d'introduction de la loi fédérale sur les allocations familiales (RELILAFam), du 15 décembre 2008[^5];
+
 sur la proposition du conseiller d'Etat, chef du Département de l'économie,
+
 arrête:
 
-Organisation
+###### Article premier[^6] Organisation
 
-Article premier5) 1La Caisse cantonale de compensation pour allocations
-familiales (ci-après: la caisse), au sens de l'article 20 LILAFam, est placée
-sous la surveillance du Conseil d'Etat, au nom duquel agit le Département de
-l’emploi et de la cohésion sociale (ci-après: le département).
-2
+<sup>1</sup> La Caisse cantonale de compensation pour allocations familiales (ci-après: la caisse), au sens de l'article 20 LILAFam, est placée sous la surveillance du Conseil d'Etat, au nom duquel agit le Département de l’économie et de la cohésion sociale (ci-après: le département).
 
-La gestion de la caisse est assurée par la Caisse cantonale neuchâteloise de
-compensation.
-Tâches
+<sup>2</sup> La gestion de la caisse est assurée par la Caisse cantonale neuchâteloise de compensation.
 
-Art. 26) 1La caisse contrôle l'affiliation de tous les employeurs assujettis à la
-LAFam et tient le fichier des affiliés. Elle procède à l'affiliation d'office des
-employeurs qui ne sont affiliés à aucune caisse.
-2
+###### Art. 2[^7] Tâches
 
-Elle perçoit les cotisations dues par les employeurs et les indépendants
-affiliés.
-3
+<sup>1</sup> La caisse contrôle l'affiliation de tous les employeurs assujettis à la LAFam et tient le fichier des affiliés. Elle procède à l'affiliation d'office des employeurs qui ne sont affiliés à aucune caisse.
 
-Elle assure le service régulier des allocations familiales aux salariés des
-employeurs affiliés, aux indépendants affiliés et aux personnes sans activité
-lucrative soumises à la LILAFam.
-Commission
-consultative
-a) composition
+<sup>2</sup> Elle perçoit les cotisations dues par les employeurs et les indépendants affiliés.
 
-Art. 3 1Le Conseil d'Etat désigne au début de chaque législature les membres
-d'une commission consultative de la caisse sur proposition du département.
+<sup>3</sup> Elle assure le service régulier des allocations familiales aux salariés des employeurs affiliés, aux indépendants affiliés et aux personnes sans activité lucrative soumises à la LILAFam.
 
-FO 2009 No 39
-1) RS 836.2
-2) RS 836.21
-3) RSN 822.10
-4) RSN 822.101
-5) La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
-(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation
-des départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
-immédiat.
-6) Teneur selon A du 7 juillet 2014 (FO 2014 N° 27) avec effet rétroactif au 1 er janvier 2013
+###### Art. 3 Commission consultative – a) composition
 
-1
+<sup>1</sup> Le Conseil d'Etat désigne au début de chaque législature les membres d'une commission consultative de la caisse sur proposition du département.
 
-822.31
-2
+<sup>2</sup> La commission se compose de dix à douze membres représentant les principaux milieux intéressés. Elle est présidée par le chef du département. Pour le surplus, elle se constitue elle-même.
 
-La commission se compose de dix à douze membres représentant les
-principaux milieux intéressés. Elle est présidée par le chef du département.
-Pour le surplus, elle se constitue elle-même.
-3
+<sup>3</sup> Le secrétariat de la commission est assuré par la caisse.
 
-Le secrétariat de la commission est assuré par la caisse.
+###### Art. 4 b) tâches
 
-b) tâches
+<sup>1</sup> La commission traite des questions relatives à la gestion de la caisse; elle se prononce sur les propositions soumises à son appréciation par la direction de la caisse.
 
-Art. 4 1La commission traite des questions relatives à la gestion de la caisse;
-elle se prononce sur les propositions soumises à son appréciation par la
-direction de la caisse.
-2
+<sup>2</sup> Elle donne son préavis, à l'intention du Conseil d'Etat, sur le taux de cotisation et sur toutes les modifications projetées du présent règlement.
 
-Elle donne son préavis, à l'intention du Conseil d'Etat, sur le taux de cotisation
-et sur toutes les modifications projetées du présent règlement.
-c) organisation
+###### Art. 5 c) organisation
 
-Art. 5 1La commission se réunit, sur convocation du président, lorsque les
-affaires l'exigent, mais au moins une fois par année, ou lorsque trois membres
-au moins en font la demande.
-2
+<sup>1</sup> La commission se réunit, sur convocation du président, lorsque les affaires l'exigent, mais au moins une fois par année, ou lorsque trois membres au moins en font la demande.
 
-Les décisions sont prises à la majorité des membres présents; en cas
-d'égalité des voix, celle du président est prépondérante. Les décisions font
-l'objet d'un procès-verbal.
-Affiliation
-obligatoire
+<sup>2</sup> Les décisions sont prises à la majorité des membres présents; en cas d'égalité des voix, celle du président est prépondérante. Les décisions font l'objet d'un procès-verbal.
 
-Art. 6 Sont obligatoirement affiliés à la caisse:
-a) l'Etat de Neuchâtel et les établissements de droit public qu'il a créés;
-b) les communes et les établissements de droit public qu'elles ont créés;
-c) les employeurs assujettis à la LAFam qui ne sont affiliés à aucune caisse.
+###### Art. 6 Affiliation obligatoire
 
-Instructions
+Sont obligatoirement affiliés à la caisse:
 
-Art. 77) Les employeurs et les indépendants affiliés ont l'obligation de se
-conformer aux instructions de la caisse.
+- a) l'Etat de Neuchâtel et les établissements de droit public qu'il a créés;
+- b) les communes et les établissements de droit public qu'elles ont créés;
+- c) les employeurs assujettis à la LAFam qui ne sont affiliés à aucune caisse.
 
-Taux de cotisation
+###### Art. 7[^8] Instructions
 
-Art. 8 Sur préavis de la commission consultative de la caisse, le Conseil
-d'Etat fixe le taux de cotisation.
+Les employeurs et les indépendants affiliés ont l'obligation de se conformer aux instructions de la caisse.
 
-Versement des
-allocations
-familiales
+###### Art. 8 Taux de cotisation
 
-Art. 9 1Les employeurs affiliés versent mensuellement les allocations
-familiales aux ayants droit.
-2
+Sur préavis de la commission consultative de la caisse, le Conseil d'Etat fixe le taux de cotisation.
 
-Ils répondent envers la caisse du versement des allocations familiales.
+###### Art. 9 Versement des allocations familiales
 
-3
+<sup>1</sup> Les employeurs affiliés versent mensuellement les allocations familiales aux ayants droit.
 
-La caisse ne répond pas des allocations familiales versées à tort par les
-employeurs affiliés.
-4
+<sup>2</sup> Ils répondent envers la caisse du versement des allocations familiales.
 
-Dans les limites de la législation, la caisse peut se substituer aux employeurs
-affiliés pour le versement des allocations familiales, soit à leur demande
-justifiée, soit d'office lorsque les circonstances l'exigent.
-Rapport de
-l'organe de
-révision
+<sup>3</sup> La caisse ne répond pas des allocations familiales versées à tort par les employeurs affiliés.
 
-Art. 10 1Les comptes de la caisse sont soumis une fois par an, après clôture
-de l'exercice, à l'organe de révision de la Caisse cantonale neuchâteloise de
-compensation.
-2
+<sup>4</sup> Dans les limites de la législation, la caisse peut se substituer aux employeurs affiliés pour le versement des allocations familiales, soit à leur demande justifiée, soit d'office lorsque les circonstances l'exigent.
 
-Le rapport de cet organe de révision doit être adressé à la caisse en deux
-exemplaires. La caisse fait parvenir au président de la commission
-consultative, à l'intention de celle-ci, un exemplaire de chaque rapport de
-révision; elle y joint ses observations s'il y a lieu.
+###### Art. 10 Rapport de l'organe de révision
 
-7)
+<sup>1</sup> Les comptes de la caisse sont soumis une fois par an, après clôture de l'exercice, à l'organe de révision de la Caisse cantonale neuchâteloise de compensation.
 
-2
+<sup>2</sup> Le rapport de cet organe de révision doit être adressé à la caisse en deux exemplaires. La caisse fait parvenir au président de la commission consultative, à l'intention de celle-ci, un exemplaire de chaque rapport de révision; elle y joint ses observations s'il y a lieu.
 
-Teneur selon A du 7 juillet 2014 (FO 2014 N° 27) avec effet rétroactif au 1 er janvier 2013
+###### Art. 11 Contrôle des employeurs
 
-822.31
-Contrôle des
-employeurs
+Les employeurs affiliés doivent se soumettre aux contrôles que la caisse peut ordonner et doivent fournir aux réviseurs toutes pièces et renseignements nécessaires.
 
-Art. 11 Les employeurs affiliés doivent se soumettre aux contrôles que la
-caisse peut ordonner et doivent fournir aux réviseurs toutes pièces et
-renseignements nécessaires.
+###### Art. 12 Rapport de gestion
 
-Rapport de gestion Art. 12
+Pour chaque exercice, la caisse établit un rapport de gestion qui est remis à la commission consultative et au chef du département.
 
-Pour chaque exercice, la caisse établit un rapport de gestion qui est
-remis à la commission consultative et au chef du département.
+###### Art. 13 Abrogation
 
-Abrogation
+Le règlement de la Caisse cantonale de compensation pour allocations familiales, du 21 décembre 1988[^9], est abrogé.
 
-Art. 13 Le règlement de la Caisse cantonale de compensation pour
-allocations familiales, du 21 décembre 19888), est abrogé.
+###### Art. 14 Entrée en vigueur et publication
 
-Entrée en vigueur
-et publication
+<sup>1</sup> Le présent règlement entre en vigueur le 1<sup>er</sup> octobre 2009.
 
-Art. 14
+<sup>2</sup> Il sera publié dans la Feuille officielle et inséré au Recueil de la législation neuchâteloise.
 
-1
-
-Le présent règlement entre en vigueur le 1er octobre 2009.
-
-2
-
-Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
-neuchâteloise.
-
-8)
-
-RLN XIV 59
-
-3
+[^1]: FO 2009 No 39
+[^2]: RS 836.2
+[^3]: RS 836.21
+[^4]: RSN 822.10
+[^5]: RSN 822.101
+[^6]: La désignation du département a été adaptée en application de l'article 12 de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'état, du 26 juillet 2013 (FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des départements et de la chancellerie d'état, du 27 mai 2025 (FO 2025 N° 23), avec effet immédiat.
+[^7]: Teneur selon A du 7 juillet 2014 (FO 2014 N° 27) avec effet rétroactif au 1<sup>er</sup> janvier 2013
+[^8]: Teneur selon A du 7 juillet 2014 (FO 2014 N° 27) avec effet rétroactif au 1<sup>er</sup> janvier 2013
+[^9]: RLN XIV 59
