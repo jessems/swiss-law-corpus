@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "820.221"
 title: "Règlement d'exécution de la loi sur les mesures en faveur des invalides"
 lang: "fr"
-version: "2024-03-01"
-source: "https://www.lexfind.ch/tolv/238623/fr"
+version: "2025-05-27"
+source: "https://www.lexfind.ch/tolv/254413/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10571"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Règlement d'exécution
 de la loi sur les mesures en faveur des invalides
 
 Etat au
-1er mars 2024
+27 mai 2025
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur les mesures en faveur des invalides, du 11 décembre 19721);
@@ -54,25 +54,25 @@ f) remplissent les autres conditions prévues par le présent règlement.
 Reconnaissance
 
 Art. 34) La décision de reconnaissance est rendue par le Département de
-l’emploi et de la cohésion sociale (ci-après: le département), sur requête de l'IS
+l’économie et de la cohésion sociale (ci-après: le département), sur requête de
 RLN XIV 148
 1) RSN 820.22
 2) Teneur selon A du 15 août 2007 (FO 2007 N° 61) et A du 22 novembre 2017 (FO 2017 N° 47)
 avec effet rétroactif au 1er juin 2017
 3) Teneur selon A du 22 novembre 2017 (FO 2017 N° 47) avec effet rétroactif au 1 er juin 2017
 4) Teneur selon A du 15 août 2007 (FO 2007 N° 61), A du 22 juin 2011 (FO 2011 N° 27) avec
-effet au 1er juillet 2011 et A du 22 novembre 2017 (FO 2017 N° 47) avec effet rétroactif au 1er
-juin 2017. La désignation du département a été adaptée en application de l'article 12 de l'A
-fixant les attributions et l'organisation des départements et de la chancellerie d'État, du 26
-juillet 2013 (FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et
-l'organisation des départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21),
-avec effet immédiat.
+effet au 1er juillet 2011 et A du 22 novembre 2017 (FO 2017 N° 47) avec effet rétroactif au 1 er
+juin 2017. Dans tout le texte, la désignation des départements a été adaptée en application de
+l'article 12 de l'A fixant les attributions et l'organisation des départements et de la chancellerie
+d'État, du 26 juillet 2013 (FO 2013 N° 31) et de l’A portant modification de l’A fixant les
+attributions et l'organisation des départements et de la chancellerie d'État, du 27 mai 2025 (FO
+2025 N° 23), avec effet immédiat.
 
 1
 
 820.221
-ou de l'OS, après enquête du service d’accompagnement et d’hébergement de
-l’adulte (SAHA, ci-après: le service).
+l'IS ou de l'OS, après enquête du service d’accompagnement et d’hébergement
+de l’adulte (SAHA, ci-après: le service).
 Aide financière
 
 Art. 45) L'aide financière aux IS et aux OS est fixée:
@@ -87,7 +87,7 @@ soutien aux
 professions du
 domaine social
 
-Art. 4b7) Le Département de la santé, des régions et des sports soutient
+Art. 4b7) Le Département de la santé, de la jeunesse et des sports soutient
 financièrement, sous forme d'indemnités au sens de l'article 3, alinéa 1, lettre a
 de la loi sur les subventions (LSub), du 1er février 19998), l'organisation
 neuchâteloise du monde du travail santé-social (OrTra santé-social), en vue de
@@ -116,7 +116,7 @@ marche des IS et OS.
 5)
 
 Teneur selon A du 9 novembre 1994 (FO 1994 N° 88), A du 15 août 2007 (FO 2007 N° 61) et
-A du 22 novembre 2017 (FO 2017 N° 47) avec effet rétroactif au 1er juin 2017
+A du 22 novembre 2017 (FO 2017 N° 47) avec effet rétroactif au 1 er juin 2017
 6) Abrogé par A du 22 novembre 2017 (FO 2017 N° 47) avec effet rétroactif au 1 er juin 2017
 7) Introduit par A du 20 avril 2011 (FO 2011 N° 17) avec effet rétroactif au 1 er janvier 2011 et
 modifié par A du 22 novembre 2017 (FO 2017 N° 47) avec effet rétroactif au 1 er juin 2017. La
@@ -127,10 +127,10 @@ départements et de la chancellerie d'État, du 6 mars 2024 (FO 2024 N° 10), av
 mars 2024
 8) RSN 601.8
 9) Abrogé par A du 22 novembre 2017 (FO 2017 N° 47) avec effet rétroactif au 1 er juin 2017
-10) Abrogé par A du 22 novembre 2017 (FO 2017 N° 47) avec effet rétroactif au 1 er juin 2017
-11) Abrogé par A du 22 novembre 2017 (FO 2017 N° 47) avec effet rétroactif au 1er juin 2017
+10) Abrogé par A du 22 novembre 2017 (FO 2017 N° 47) avec effet rétroactif au 1er juin 2017
+11) Abrogé par A du 22 novembre 2017 (FO 2017 N° 47) avec effet rétroactif au 1 er juin 2017
 12) Abrogé par A du 22 novembre 2017 (FO 2017 N° 47) avec effet rétroactif au 1 er juin 2017
-13) Abrogé par A du 22 novembre 2017 (FO 2017 N° 47) avec effet rétroactif au 1 er juin 2017
+13) Abrogé par A du 22 novembre 2017 (FO 2017 N° 47) avec effet rétroactif au 1er juin 2017
 14) Teneur selon A du 15 août 2007 (FO 2007 N° 61), A du 22 juin 2011 (FO 2011 N° 27) avec
 effet au 1er juillet 2011 et A du 22 novembre 2017 (FO 2017 N° 47) avec effet rétroactif au 1 er
 juin 2017
@@ -256,7 +256,7 @@ Art. 1833)
 
 26)
 
-Abrogé par A du 22 novembre 2017 (FO 2017 N° 47) avec effet rétroactif au 1 er juin 2017
+Abrogé par A du 22 novembre 2017 (FO 2017 N° 47) avec effet rétroactif au 1er juin 2017
 Teneur selon A du 15 août 2007 (FO 2007 N° 61), A du 22 juin 2011 (FO 2011 N° 27) avec
 effet au 1er juillet 2011 et A du 22 novembre 2017 (FO 2017 N° 47) avec effet rétroactif au 1 er
 juin 2017
@@ -282,9 +282,9 @@ directives du service;
 règlement.
 Art. 2036) 1En principe, l’Etat verse le subside d’exploitation pour chaque
 bénéficiaire jusqu’à l’âge légal AVS.
-Le subside peut être versé au-delà de l’âge légal AVS:
-
 2
+
+Le subside peut être versé au-delà de l’âge légal AVS:
 
 a) lorsque le bénéficiaire est entré dans l'IS avant l’âge légal AVS;
 b) lorsque, après examen et validation par le service, la situation particulière du
@@ -316,17 +316,17 @@ prévoyance en faveur du personnel, mais au maximum jusqu'à concurrence
 
 Abrogé par A du 22 novembre 2017 (FO 2017 N° 47) avec effet rétroactif au 1 er juin 2017
 Teneur selon A du 15 août 2007 (FO 2007 N° 61), A du 22 juin 2011 (FO 2011 N° 27) avec
-effet au 1er juillet 2011 et A du 22 novembre 2017 (FO 2017 N° 47) avec effet rétroactif au 1 er
+effet au 1er juillet 2011 et A du 22 novembre 2017 (FO 2017 N° 47) avec effet rétroactif au 1er
 juin 2017
 36) Teneur selon A du 4 avril 2017 (FO 2017 N° 14) avec effet immédiat et A du 22 novembre
 2017 (FO 2017 N° 47) avec effet rétroactif au 1er juin 2017
-37) Abrogé par A du 22 novembre 2017 (FO 2017 N° 47) avec effet rétroactif au 1 er juin 2017
-38) Abrogé par A du 22 novembre 2017 (FO 2017 N° 47) avec effet rétroactif au 1er juin 2017
+37) Abrogé par A du 22 novembre 2017 (FO 2017 N° 47) avec effet rétroactif au 1er juin 2017
+38) Abrogé par A du 22 novembre 2017 (FO 2017 N° 47) avec effet rétroactif au 1 er juin 2017
 39) Abrogé par A du 22 novembre 2017 (FO 2017 N° 47) avec effet rétroactif au 1 er juin 2017
 40) Teneur selon A du 15 août 2007 (FO 2007 N° 61) et A du 22 novembre 2017 (FO 2017 N° 47)
 avec effet rétroactif au 1er juin 2017
 41) Teneur selon A du 15 août 2007 (FO 2007 N° 61), A du 22 juin 2011 (FO 2011 N° 27) avec
-effet au 1er juillet 2011 et A du 22 novembre 2017 (FO 2017 N° 47) avec effet rétroactif au 1 er
+effet au 1er juillet 2011 et A du 22 novembre 2017 (FO 2017 N° 47) avec effet rétroactif au 1er
 juin 2017
 35)
 
@@ -496,7 +496,7 @@ et 20 du présent règlement.
 
 44)
 
-Teneur A du 22 novembre 2017 (FO 2017 N° 47) avec effet rétroactif au 1 er juin 2017
+Teneur A du 22 novembre 2017 (FO 2017 N° 47) avec effet rétroactif au 1er juin 2017
 Teneur selon A du 15 août 2007 (FO 2007 N° 61), A du 22 juin 2011 (FO 2011 N° 27) avec
 effet au 1er juillet 2011 et A du 22 novembre 2017 (FO 2017 N° 47) avec effet rétroactif au 1 er
 juin 2017
@@ -619,7 +619,7 @@ neuchâteloise.
 
 54)
 
-Teneur A du 22 novembre 2017 (FO 2017 N° 47) avec effet rétroactif au 1 er juin 2017
+Teneur A du 22 novembre 2017 (FO 2017 N° 47) avec effet rétroactif au 1er juin 2017
 RLN V 645
 56) Teneur selon A du 9 novembre 1994 (FO 1994 N° 88) et A du 15 août 2007 (FO 2007 N° 61)
 55)
