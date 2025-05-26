@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.110.23"
 title: "Règlement concernant les filières de formation initiale du pôle Technologies et Industrie"
 lang: "fr"
-version: "2024-03-01"
-source: "https://www.lexfind.ch/tolv/238567/fr"
+version: "2025-05-27"
+source: "https://www.lexfind.ch/tolv/254317/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12224"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ concernant les filières de formation initiale du pôle
 Technologies et Industrie
 
 État au
-1er mars 2024
+27 mai 2025
 
 La conseillère d’État, cheffe du Département de la formation, de la digitalisation
 et des sports,
@@ -41,10 +41,10 @@ Objet
 Article premier 1Le présent règlement régit les filières de formation initiale
 dispensées par le pôle technologies et industrie (ci-après : pôle) du Centre de
 formation professionnelle neuchâtelois (CPNE).
-Il définit le système de notation, les conditions d’admission, de promotion et
-d’obtention des titres.
 2
 
+Il définit le système de notation, les conditions d’admission, de promotion et
+d’obtention des titres.
 3
 
 La direction du pôle est responsable de son application.
@@ -78,27 +78,27 @@ formation
 
 Art. 4
 
-L’apprentissage se compose de deux volets :
-
 1
+
+L’apprentissage se compose de deux volets :
 
 a) une formation pratique acquise dans les ateliers du pôle ou en entreprise ;
 b) un enseignement comprenant les branches de culture générale, d’éducation
 physique et sportive, et de connaissances professionnelles.
-Des branches supplémentaires obligatoires peuvent être mises à l’horaire des
-formations en école à plein temps.
 2
 
+Des branches supplémentaires obligatoires peuvent être mises à l’horaire des
+formations en école à plein temps.
 Plan de formation
 
 Art. 5 1 La répartition des objectifs de formation entre la formation pratique et
 l’enseignement est définie dans les plans de formation soumis à l’approbation
 du Secrétariat d’État à la formation, à la recherche et à l’innovation (ci-après :
 SEFRI).
-Des cours d’appui peuvent être organisés durant la formation. Ces cours
-s’ajoutent à ceux qui figurent au plan de formation.
 2
 
+Des cours d’appui peuvent être organisés durant la formation. Ces cours
+s’ajoutent à ceux qui figurent au plan de formation.
 Règlement
 d’établissement
 
@@ -110,10 +110,10 @@ Principe
 
 Art. 7 1Pour suivre une formation initiale technique, les candidat-e-s doivent
 être âgé-e-s de 15 ans révolus et être libéré-e-s de la scolarité obligatoire.
-En-dessous de 15 ans, elles ou ils doivent bénéficier d’une autorisation de
-l’office de l’inspection du travail.
 2
 
+En-dessous de 15 ans, elles ou ils doivent bénéficier d’une autorisation de
+l’office de l’inspection du travail.
 Conditions
 d’admission en
 formation duale
@@ -138,15 +138,18 @@ Sont admis-es comme élèves régulières ou réguliers les élèves promus en f
 de 11ème, pendant l’année civile en cours ou précédente, et qui comptabilisent
 16 points en fin de 11èmedans les 4 disciplines suivantes : français,
 mathématiques, allemand et sciences de la nature.
+3
+
 Les conditions d’inscription font partie intégrante des conditions d’admission ;
 si elles ne sont pas remplies, l’élève ne peut être admis-e en fin d’année, sous
 réserve de l’article 8c.
-3
-
 4
 
 Pour calculer le nombre de points requis, les moyennes du premier semestre
 et de fin d’année sont pondérées comme suit :
+
+5
+
 Niveau
 
 Facteur de pondération
@@ -161,7 +164,6 @@ Facteur de pondération
 
 Les conditions d’admission en filière maturité sont régies par le règlement
 général des filières de maturité professionnelle.
-5
 
 2
 
@@ -171,13 +173,14 @@ Cas particuliers
 Art. 8b 1Les élèves provenant d’une école officielle d’un autre canton sont
 admis-es en qualité d’élèves régulières ou réguliers si elles ou ils satisfont aux
 conditions de leur canton.
+2
+
 L’admission des élèves issu-e-s d’une école privée suisse est traitée dans une
 directive séparée du département.
-2
+3
 
 Les élèves provenant de l’étranger sont admis-es sur la base d’un dossier.
 
-3
 4
 
 Les candidat-e-s à une formation en école à plein temps ne sont pas
@@ -190,10 +193,10 @@ admission tardive
 Art. 8c 1L’élève qui ne remplissait pas les conditions d’inscription au semestre
 (art. 8a, al. 1) mais qui remplit celles fixées en fin de 11ème année (art. 8a, al. 2)
 peut déposer une demande d’admission tardive.
-L’admission tardive n’est accordée que si la capacité d’accueil le permet ; elle
-ne peut être demandée qu’une seule fois.
 2
 
+L’admission tardive n’est accordée que si la capacité d’accueil le permet ; elle
+ne peut être demandée qu’une seule fois.
 Examen
 d’admission
 
@@ -221,10 +224,10 @@ la matière.
 
 Le contrat est signé avant la rentrée scolaire. Il ne peut être modifié ou résilié
 que par écrit.
-Les apprenti-e-s ayant signé un contrat d’apprentissage tardivement peuvent
-être accepté-e-s jusqu’au 30 septembre, sous réserve des places disponibles.
 3
 
+Les apprenti-e-s ayant signé un contrat d’apprentissage tardivement peuvent
+être accepté-e-s jusqu’au 30 septembre, sous réserve des places disponibles.
 4
 
 Le contrat est approuvé par le service des formations postobligatoires et de
@@ -234,11 +237,11 @@ Période probatoire
 Art. 12 1Le premier semestre de la formation en école à plein temps constitue
 une période probatoire au terme de laquelle les conditions de promotion prévues
 par le présent règlement doivent être remplies.
+2
+
 Si au terme de la période probatoire, cette condition n’est pas réalisée, la
 personne en formation ne peut en principe pas poursuivre en école à plein
 temps.
-2
-
 3
 
 La directrice ou le directeur du pôle statue sur chaque dossier en fonction des
@@ -284,9 +287,10 @@ ou exclusion
 ou de problèmes disciplinaires, la direction du pôle peut rompre le contrat de
 
 formation.
+2
+
 Dans l’apprentissage en mode dual, l’exclusion ne peut être prononcée qu’avec
 l’accord du SFPO.
-2
 
 Section 3 : Système de notation
 Évaluation
@@ -332,12 +336,12 @@ Résultats
 Art. 19 1Les résultats sont consignés dans une liste de notes détaillées
 consultable en tout temps sur le guichet sécurisé unique cantonal par la
 personne en formation et son, sa représentant-e légal-e si elle est mineure.
+2
+
 Conformément à l’arrêté concernant l’accès aux prestations du service de
 l’enseignement obligatoire et du service des formations postobligatoires et de
 l’orientation, du 30 octobre 2013, l’accès à cette liste peut être accordé à
 certaines conditions :
-2
-
 a) aux représentants légaux de la personne majeure en formation ;
 b) à la formatrice ou au formateur en entreprise.
 Bulletin semestriel
@@ -378,21 +382,21 @@ de septante-cinq centièmes.
 
 Certaines branches peuvent être regroupées, selon les plans de formation
 spécifiques aux professions, pour le calcul de la moyenne.
+3
+
 Le calcul de la moyenne d’un regroupement de branches correspond à la
 moyenne arithmétique avec ou sans pondération de toutes les notes des
 branches qui composent ce regroupement.
-3
-
 4
 
 La moyenne annuelle de branche ou de regroupement de branches est
 calculée sur la base des moyennes semestrielles de l’année scolaire et arrondie
 au demi-point.
+5
+
 Pour les branches de l’enseignement de la culture générale (« société » et «
 langue et communication »), en dernière année de formation la note semestrielle
 équivaut à la note annuelle.
-5
-
 6
 
 La moyenne générale est calculée sur la base des moyennes annuelles de
@@ -437,14 +441,14 @@ année
 
 Art. 26 1En cas de non-promotion en école à plein temps, une année scolaire
 ne peut être répétée qu’une seule fois.
+2
+
 La répétition de deux années successives n’est pas autorisée.
 
-2
+3
 
 En mode dual, un avenant au contrat doit être transmis par l’entreprise tant au
 SFPO qu’au pôle.
-3
-
 Rupture du contrat Art. 27 Si les résultats d’une personne en formation en école à plein temps
 en cas de résultats sont très insuffisants, la direction du pôle peut rompre le contrat de formation en
 très insuffisants
@@ -473,11 +477,11 @@ Art. 29 1Pour être admis-es à l’examen final de culture générale, les cand
 les délais fixés. Le CFC n’est délivré qu’aux candidat-e-s qui se sont présentée-s à la procédure de qualification complète.
 
 414.110.23
+2
+
 Pour qu’un TPA soit considéré déposé, il doit être conforme aux consignes du
 guide méthodique. Un travail manifestement tiré d’un livre, d’internet ou d’un
 autre travail (plagiat), est considéré comme travail non déposé.
-2
-
 Répétition de la
 procédure de
 qualification
@@ -500,12 +504,12 @@ Art. 326) 1Les décisions rendues par la directrice ou le directeur du pôle en
 application du présent règlement peuvent faire l’objet d’un recours auprès de la
 directrice ou du directeur général-e du CPNE, sous réserve de l’alinéa 2. Les
 décisions ainsi rendues peuvent faire l’objet d’un recours auprès du
-Département de la formation, des finances et de la digitalisation (DFFD).
+Département de la formation et des finances.
 2
 
 Les décisions prises dans le cadre de la promotion ou des procédures de
 qualification peuvent faire l’objet d’un recours auprès du Département de la
-formation, des finances et de la digitalisation (DFFD).
+formation et des finances.
 3
 
 Le recours doit être adressé par écrit, dans les trente jours dès la
@@ -544,8 +548,8 @@ RS 412.101.61
 La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
 attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
 (FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
-départements et de la chancellerie d'État, du 6 mars 2024 (FO 2024 N° 10), avec effet au 1er
-mars 2024
+départements et de la chancellerie d'État, du 27 mai 2025 (FO 2025 N° 23), avec effet
+immédiat.
 RSN 152.130
 
 7
