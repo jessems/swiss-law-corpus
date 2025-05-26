@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "821.530"
 title: "Règlement relatif au permis de conducteur de machines de travail (permis de machiniste)"
 lang: "fr"
-version: "2021-05-25"
-source: "https://www.lexfind.ch/tolv/226234/fr"
+version: "2025-05-27"
+source: "https://www.lexfind.ch/tolv/254418/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12215"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ relatif au permis de conducteur de machines de travail
 (permis de machiniste)
 
 Etat au
-25 mai 2021
+27 mai 2025
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi concernant le permis de conducteur de machines de travail (permis de
@@ -30,7 +30,7 @@ arrête:
 Autorités
 compétentes
 
-Article premier2) 1Le Département de l’emploi et de la cohésion sociale (ciaprès: le département) est chargé de l'application de la législation relative aux
+Article premier2) 1Le Département de l’économie et de la cohésion sociale (ciaprès: le département) est chargé de l'application de la législation relative aux
 permis de machinistes.
 2
 
@@ -54,37 +54,38 @@ titulaires d'un permis de machiniste si le poids à vide est égal ou supérieur
 – M5: répandeuses / finisseuses;
 – M6: rouleaux compresseurs;
 – M7: engins spéciaux selon liste établie par la Commission paritaire
-neuchâteloise de formation pour machinistes et grutiers (spécification
-définie dans le permis).
+neuchâteloise de formation pour machinistes et grutiers (spécification définie
+dans le permis).
 2
 
-La circulation avec de tels engins et machines sur la voie publique relève de
-la législation fédérale sur la circulation routière.
-3
+La circulation avec de tels engins et machines sur la voie publique relève de la
+législation fédérale sur la circulation routière.
 
-Les modalités relatives aux permis de la catégorie grues (K) sont réglées par
-la législation fédérale applicable en la matière.
 FO 2009 No 21
 1) RSN 821.53
 2) Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
 de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'État, du
 26 juillet 2013 (FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et
-l'organisation des départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N°
-21), avec effet immédiat.
+l'organisation des départements et de la chancellerie d'État, du 27 mai 2025 (FO 2025 N° 23),
+avec effet immédiat.
 
 1
 
 821.530
+3
+
+Les modalités relatives aux permis de la catégorie grues (K) sont réglées par
+la législation fédérale applicable en la matière.
 Transporteurs
 
-Art. 2a3) Les transporteurs procédant aux chargements et déchargements
-des machines de chantier sont assimilés au personnel de maintenance et
-exemptés de l'obligation d'être titulaire d'un permis de machiniste.
+Art. 2a3) Les transporteurs procédant aux chargements et déchargements des
+machines de chantier sont assimilés au personnel de maintenance et exemptés
+de l'obligation d'être titulaire d'un permis de machiniste.
 
 Permis
 
-Art. 34) 1L'octroi du permis pour les conducteurs de machines de travail
-dépend de la réussite d'examens théoriques et/ou pratiques.
+Art. 34) 1L'octroi du permis pour les conducteurs de machines de travail dépend
+de la réussite d'examens théoriques et/ou pratiques.
 2
 
 La commission paritaire de formation statue sur les demandes de
@@ -113,24 +114,23 @@ formation.
 
 La durée du permis d'élève machiniste est fixée à une année. Sur demande
 motivée, la commission paritaire de formation peut accorder une prolongation
-unique de douze mois. En cas de circonstances personnelles particulières,
-telles que maladie ou accident, ou si le bénéficiaire du permis d'élève
-machiniste ne peut participer aux cours pour des raisons d'effectifs ou
-lorsqu'un cours ou un examen ne peut être mis sur pied pour d'autres motifs, la
-commission paritaire de formation peut exceptionnellement prolonger la
-validité du permis au-delà de vingt-quatre mois.
+unique de douze mois. En cas de circonstances personnelles particulières, telles
+que maladie ou accident, ou si le bénéficiaire du permis d'élève machiniste ne
+peut participer aux cours pour des raisons d'effectifs ou lorsqu'un cours ou un
+examen ne peut être mis sur pied pour d'autres motifs, la commission paritaire
+de formation peut exceptionnellement prolonger la validité du permis au-delà de
+vingt-quatre mois.
 Permis de
 machiniste
 
 Art. 5
-doit:
 
 1
 
-Pour obtenir le permis de machiniste, le titulaire du permis d'élève
+Pour obtenir le permis de machiniste, le titulaire du permis d'élève doit:
 
-a) avoir suivi un cours de perfectionnement au sens de l'article 6, alinéa 1,
-lettre b;
+a) avoir suivi un cours de perfectionnement au sens de l'article 6, alinéa 1, lettre
+b;
 b) pouvoir justifier d'une formation pratique au sens de l'article 7;
 c) avoir réussi les examens pratiques et/ou théoriques;
 d) être en bonne santé; un certificat médical peut être exigé;
@@ -139,11 +139,6 @@ e) être assuré contre les accidents.
 
 Le permis de machiniste est délivré par la commission paritaire de formation.
 
-Formation
-théorique
-
-Art. 65) 1La formation théorique des candidats au permis de machiniste
-comprend:
 3)
 4)
 
@@ -153,10 +148,15 @@ Introduit par A du 25 septembre 2017 (FO 2017 N° 39) avec effet au 1 er octobre
 Teneur selon A du 25 septembre 2017 (FO 2017 N° 39) avec effet au 1 er octobre 2017
 
 821.530
+Formation
+théorique
+
+Art. 65) 1La formation théorique des candidats au permis de machiniste
+comprend:
 a) un cours de formation de base de 24 périodes, suivi d'un test;
-b) un cours de perfectionnement, d'au minimum 70 périodes pour les
-catégories M2, M3, M4 et M7, et 40 périodes pour catégories M5 et M6,
-suivi d'un examen théorique.
+b) un cours de perfectionnement, d'au minimum 70 périodes pour les catégories
+M2, M3, M4 et M7, et 40 périodes pour catégories M5 et M6, suivi d'un
+examen théorique.
 2
 
 Le titulaire d'un permis de machiniste souhaitant obtenir un autre permis
@@ -218,30 +218,29 @@ administratives
 Art. 109) 1L'ORCT est l'autorité compétente pour prononcer les sanctions
 administratives prévues par les articles 5 et 6 de la loi concernant le permis de
 conducteur de machines de travail, du 30 septembre 2008.
-2
-
-L'interdiction de conduire des machines de travail prononcée conformément à
-l'article 5 de la loi concernant le permis de conducteur de machines de travail,
 
 5)
 6)
 7)
 8)
-
 9)
 
+Teneur selon A du 25 septembre 2017 (FO 2017 N° 39) avec effet au 1er octobre 2017
 Teneur selon A du 25 septembre 2017 (FO 2017 N° 39) avec effet au 1 er octobre 2017
 Teneur selon A du 25 septembre 2017 (FO 2017 N° 39) avec effet au 1 er octobre 2017
-Teneur selon A du 25 septembre 2017 (FO 2017 N° 39) avec effet au 1 er octobre 2017
-Teneur selon A du 3 mai 2017 (FO 2017 N° 18) avec effet au 1 er mai 2017 et A du 25
-septembre 2017 (FO 2017 N° 39) avec effet au 1 er octobre 2017
+Teneur selon A du 3 mai 2017 (FO 2017 N° 18) avec effet au 1er mai 2017 et A du 25 septembre
+2017 (FO 2017 N° 39) avec effet au 1er octobre 2017
 Teneur selon A du 3 mai 2017 (FO 2017 N° 18) avec effet au 1 er mai 2017
 
 3
 
 821.530
-du 30 septembre 2008 sera également signifiée au responsable du chantier
-ainsi qu'à l'employeur.
+2
+
+L'interdiction de conduire des machines de travail prononcée conformément à
+l'article 5 de la loi concernant le permis de conducteur de machines de travail,
+du 30 septembre 2008 sera également signifiée au responsable du chantier ainsi
+qu'à l'employeur.
 3
 
 Le retrait du permis de machiniste ou d'élève machiniste prononcé
@@ -254,12 +253,12 @@ de droit
 
 Art. 1110) 1Les décisions rendues par la commission paritaire de formation en
 vertu des articles 3, alinéa 2; 4, alinéa 3; 5, alinéa 2, doivent respecter les
-dispositions de la loi sur la procédure et la juridiction administratives (LPJA),
-du 27 juin 197911).
-Elles peuvent faire l'objet d'un recours auprès du Département de l’emploi et
-de la cohésion sociale.
+dispositions de la loi sur la procédure et la juridiction administratives (LPJA), du
+27 juin 197911).
 2
 
+Elles peuvent faire l'objet d'un recours auprès du Département de l’économie
+et de la cohésion sociale.
 3
 
 Les décisions de l'ORCT peuvent faire l'objet d'un recours auprès du
@@ -271,8 +270,8 @@ transitoire
 Art. 12 1Les candidats ayant acquis avant l'entrée en vigueur du présent
 règlement une expérience professionnelle comme conducteur de machines de
 travail, définies à l’article premier, peuvent obtenir le permis d'élève machiniste
-sans avoir suivi au préalable le cours de formation de base au sens des
-articles 4, alinéa 1, lettre a, et 6, alinéa 1, lettre a.
+sans avoir suivi au préalable le cours de formation de base au sens des articles
+4, alinéa 1, lettre a, et 6, alinéa 1, lettre a.
 2
 
 Ce permis d'élève machiniste est valable jusqu'au:
@@ -287,8 +286,8 @@ L'expérience professionnelle doit être attestée par l'employeur. La commissio
 paritaire de formation statue.
 4
 
-Le candidat doit suivre la formation conformément à l'article 6, alinéa 1,
-lettre b.
+Le candidat doit suivre la formation conformément à l'article 6, alinéa 1, lettre b.
+
 Entrée en vigueur
 et publication
 
@@ -305,8 +304,8 @@ neuchâteloise.
 
 10)
 
-Teneur selon A du 3 mai 2017 (FO 2017 N° 18) avec effet au 1 er mai 2017 et A du 25
-septembre 2017 (FO 2017 N° 39) avec effet au 1er octobre 2017
+Teneur selon A du 3 mai 2017 (FO 2017 N° 18) avec effet au 1er mai 2017 et A du 25 septembre
+2017 (FO 2017 N° 39) avec effet au 1er octobre 2017
 11) RSN 152.130
 
 4
