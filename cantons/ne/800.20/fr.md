@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "800.20"
 title: "Règlement concernant les commissions de salubrité publique et la police sanitaire"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/226222/fr"
+version: "2025-05-27"
+source: "https://www.lexfind.ch/tolv/254387/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11213"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ concernant les commissions de salubrité publique
 et la police sanitaire
 
 Etat au
-1er août 2013
+2
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi de santé, du 6 février 19951);
@@ -37,9 +37,9 @@ Organisation
 
 Article premier6) 1La commission locale de salubrité publique (ci-après: la
 commission) exerce son activité avec le concours des autorités communales,
-sous la surveillance du Département des finances et de la santé (ci-après: le
-département), du service de la santé publique (ci-après: le service) et en
-collaboration avec les services compétents.
+sous la surveillance du Département de la santé, de la jeunesse et des sports
+(ci-après: le département), du service de la santé publique (ci-après: le service)
+et en collaboration avec les services compétents.
 2
 
 Le département établit des directives d'application.
@@ -58,11 +58,7 @@ composition
 
 Art. 3 1La nomination des membres de la commission a lieu conformément à
 l'article 19 de la loi de santé, du 6 février 1995.
-2
 
-La commission, nommée au début de chaque période administrative, se
-compose d'au moins trois membres dont un conseiller communal qui la
-préside.
 FO 2001 No 33
 1) RSN 800.1
 2) RSN 171.1
@@ -70,12 +66,18 @@ FO 2001 No 33
 4) RSN 933.10
 5) RSN 941.01
 6) La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
-(FO 2013 N° 31), avec effet au 1er août 2013.
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
+départements et de la chancellerie d'État, du 27 mai 2025 (FO 2025 N° 23), avec effet
+immédiat.
 
 1
 
 800.20
+2
+
+La commission, nommée au début de chaque période administrative, se
+compose d'au moins trois membres dont un conseiller communal qui la préside.
 Présidence et
 secrétariat
 
@@ -101,10 +103,10 @@ CHAPITRE 2
 Tâches et attributions
 En général
 
-Art. 6 1La commission veille à l'hygiène et à la salubrité publique sur le
-territoire communal. Elle procède à l'inspection des bâtiments et autres lieux
-ouverts au public, ainsi que, selon les besoins, à celle des habitations et de
-leurs alentours, y compris les dépendances, locaux et installations avoisinants.
+Art. 6 1La commission veille à l'hygiène et à la salubrité publique sur le territoire
+communal. Elle procède à l'inspection des bâtiments et autres lieux ouverts au
+public, ainsi que, selon les besoins, à celle des habitations et de leurs alentours,
+y compris les dépendances, locaux et installations avoisinants.
 2
 
 Elle examine toutes les questions relatives à la santé et à l'hygiène publiques,
@@ -140,9 +142,6 @@ constatées dans les domaines suivants:
 2. eaux superficielles, souterraines;
 3. eau de boisson dans les immeubles non reliés au réseau public de
 distribution;
-4. déchets ménagers, industriels, d'artisanat, de chantier, agricoles et déchets
-générés par les animaux, cadavres;
-5. lieux de détention et d'élevage d'animaux;
 
 7)
 
@@ -151,6 +150,9 @@ générés par les animaux, cadavres;
 Teneur selon A du 18 juin 2001 (FO 2001 N° 45)
 
 800.20
+4. déchets ménagers, industriels, d'artisanat, de chantier, agricoles et déchets
+générés par les animaux, cadavres;
+5. lieux de détention et d'élevage d'animaux;
 6. animaux et insectes nuisibles, parasites;
 7. locaux ou objets nécessitant des opérations de désinfection ou de
 désinfestation;
@@ -158,8 +160,8 @@ désinfestation;
 9. nuisances industrielles, artisanales et autres;
 10.écoles, homes, pensions, locaux d'hébergement, établissements publics et
 commerciaux, établissements d'abattage, WC publics, ateliers et
-établissements industriels, emplacements destinés au sport, aux bains et
-aux soins corporels;
+établissements industriels, emplacements destinés au sport, aux bains et aux
+soins corporels;
 11. immeubles, habitations et ateliers;
 
 12.toxiques et substances dangereuses pour l'environnement, en particulier
@@ -169,8 +171,8 @@ agricoles;
 14.prévention des intoxications par les cueillettes privées de champignons.
 4
 
-Dans les situations relevant du droit fédéral ou d'autres dispositions
-cantonales, la commission transmet le dossier aux services compétents.
+Dans les situations relevant du droit fédéral ou d'autres dispositions cantonales,
+la commission transmet le dossier aux services compétents.
 
 CHAPITRE 3
 Inspections
@@ -182,8 +184,8 @@ des immeubles et de leurs abords. Elle doit notamment inspecter les bâtiments
 ou locaux mentionnés à l'article 8, alinéa 3, chiffres 10 et 11.
 2
 
-La commission n'a pas l'obligation d'aviser au préalable les propriétaires ou
-les locataires du jour et de l'heure de son inspection.
+La commission n'a pas l'obligation d'aviser au préalable les propriétaires ou les
+locataires du jour et de l'heure de son inspection.
 b) personnes
 chargées des
 inspections
@@ -195,9 +197,8 @@ accompagnés d'experts.
 c) objet des
 inspections
 
-Art. 11 1La commission s'assure que les dispositions des articles 8, 10 et 12
-à 19 de la loi sur les constructions (LConstr), du 25 mars 1996, sont
-observées.
+Art. 11 1La commission s'assure que les dispositions des articles 8, 10 et 12 à
+19 de la loi sur les constructions (LConstr), du 25 mars 1996, sont observées.
 2
 
 Elle examine en priorité:
@@ -206,14 +207,7 @@ Elle examine en priorité:
 2. l'aération, l'isolation thermique et phonique, le chauffage et le confort
 climatique des appartements et locaux;
 3. l'hygiène et les risques de santé liés à la pollution intérieure.
-2. A la demande
-d'un tiers
-a) requête
 
-Art. 12 Toute personne peut s'adresser à la commission pour lui faire
-constater soit dans un immeuble, soit dans le voisinage de ce dernier un état
-de fait qui lui paraît dangereux pour la santé, la sécurité ou la salubrité
-publique.
 8)
 
 Teneur selon A du 18 juin 2001 (FO 2001 N° 45)
@@ -221,22 +215,30 @@ Teneur selon A du 18 juin 2001 (FO 2001 N° 45)
 3
 
 800.20
+2. A la demande
+d'un tiers
+a) requête
+
+Art. 12 Toute personne peut s'adresser à la commission pour lui faire constater
+soit dans un immeuble, soit dans le voisinage de ce dernier un état de fait qui lui
+paraît dangereux pour la santé, la sécurité ou la salubrité publique.
+
 b) visites et
 mesures
 
 Art. 13 1A réception de la demande d'intervention, la commission évalue la
-situation et prend les mesures qui s'imposent, le cas échéant par une visite
-des lieux.
+situation et prend les mesures qui s'imposent, le cas échéant par une visite des
+lieux.
 2
 
 Dans les cas litigieux, la visite doit se faire en présence du locataire et du
 propriétaire ou de son représentant.
 3
 
-En cas de suspicion de danger pour la santé, la sécurité ou la salubrité
-publique et notamment après convocation écrite et absences répétées des
-personnes citées, la commission peut pénétrer de force dans les locaux. Elle
-peut faire appel à la force publique.
+En cas de suspicion de danger pour la santé, la sécurité ou la salubrité publique
+et notamment après convocation écrite et absences répétées des personnes
+citées, la commission peut pénétrer de force dans les locaux. Elle peut faire
+appel à la force publique.
 Rapport écrit et
 ordre sanitaire
 
@@ -259,8 +261,8 @@ ordres sanitaires
 
 Art. 16 1Les ordres sanitaires sont notifiés par écrit au propriétaire ou à son
 représentant, le cas échéant au locataire responsable de l'état d'insalubrité, de
-désordre ou de malpropreté constaté par les membres de la commission ou
-par les inspecteurs.
+désordre ou de malpropreté constaté par les membres de la commission ou par
+les inspecteurs.
 2
 
 Dans ses ordres sanitaires, la commission indique d'une manière précise les
@@ -290,9 +292,8 @@ Les ordres sanitaires fixent un délai convenable pour leur exécution.
 2
 
 En cas d'urgence, notamment pour assurer la sécurité des personnes, des
-animaux et des biens, la commission peut prendre des mesures
-provisionnelles sans que le propriétaire soit entendu au préalable et sans délai
-d'exécution.
+animaux et des biens, la commission peut prendre des mesures provisionnelles
+sans que le propriétaire soit entendu au préalable et sans délai d'exécution.
 Opposition
 
 Art. 18 1Le propriétaire, le cas échéant le locataire, peut former opposition
@@ -305,6 +306,7 @@ Dans les cas d'urgence, l'opposition n'a pas d'effet suspensif.
 4
 
 800.20
+
 Décision
 
 Art. 19 Les oppositions font l'objet d'une décision de la commission,
@@ -313,9 +315,8 @@ susceptible de recours.
 Contrôle de
 l'exécution
 
-Art. 20 1A l'expiration du délai fixé pour l'exécution de ses ordres sanitaires
-ou de ses décisions entrées en force, la commission procède à une nouvelle
-visite.
+Art. 20 1A l'expiration du délai fixé pour l'exécution de ses ordres sanitaires ou
+de ses décisions entrées en force, la commission procède à une nouvelle visite.
 2
 
 Lorsque les ordres sanitaires n'ont pas été exécutés, un ultime délai peut être
@@ -323,14 +324,14 @@ accordé si le retard est excusable.
 Exécution par
 substitution
 
-Art. 21 La commission peut décider de faire exécuter les décisions entrées
-en force aux frais du contrevenant, si ce dernier n'obtempère pas dans le délai
-qui lui a été imparti.
+Art. 21 La commission peut décider de faire exécuter les décisions entrées en
+force aux frais du contrevenant, si ce dernier n'obtempère pas dans le délai qui
+lui a été imparti.
 
 Frais
 
-Art. 22 1Une fois les travaux exécutés, la commission adresse au
-contrevenant une décision relative aux frais qui en découlent.
+Art. 22 1Une fois les travaux exécutés, la commission adresse au contrevenant
+une décision relative aux frais qui en découlent.
 2
 
 Cette décision est sujette à recours.
@@ -353,8 +354,8 @@ et la juridiction administratives (LPJA), du 27 juin 197910).
 Dispositions
 pénales
 
-Art. 25 Les dispositions pénales prévues par la loi de santé, du 6 février
-1995, sont applicables.
+Art. 25 Les dispositions pénales prévues par la loi de santé, du 6 février 1995,
+sont applicables.
 
 CHAPITRE 6
 Dispositions finales
