@@ -3,406 +3,224 @@ jurisdiction: "NE"
 number: "414.111.3"
 title: "Arrêté d'exécution du décret instituant des aides à la création de nouvelles filières de formation professionnelle duale dans les domaines techniques"
 lang: "fr"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/250238/fr"
+version: "2025-05-27"
+source: "https://rsn.ne.ch/DATA/program/books/rsne/htm/414.111.3.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12460"
-format: "pdf"
+format: "portal-html"
 ---
 
-414.111.3
-13
-avril
-2016
+13 avril 2016
 
-Arrêté
-d'exécution du décret instituant des aides à la création de
-nouvelles filières de formation professionnelle duale dans
-les domaines techniques
+Arrêté d'exécution du décret instituant des aides à la création de nouvelles filières de formation professionnelle duale dans les domaines techniques
 
-État au
-1er janvier 2025
+[^1]
+
+État au 27 mai 2025
 
 Le Conseil d’État de la République et Canton de Neuchâtel,
-vu la loi fédérale sur la formation professionnelle (LFPr), du 13 décembre
-20021) ;
-vu la loi sur la formation professionnelle (LFP), du 22 février 20052) ;
-vu la loi sur le fonds pour la formation et le perfectionnement professionnels
-(LFFPP), du 17 août 19993) ;
-vu le décret instituant des aides à la création de nouvelles filières de formation
-professionnelle duale dans les domaines techniques, du 4 novembre 20154) ;
-sur la proposition de la conseillère d'État, cheffe du Département de l'éducation
-et de la famille,
+
+vu la loi fédérale sur la formation professionnelle (LFPr), du 13 décembre 2002[^2] ;
+
+vu la loi sur la formation professionnelle (LFP), du 22 février 2005[^3] ;
+
+vu la loi sur le fonds pour la formation et le perfectionnement professionnels (LFFPP), du 17 août 1999[^4] ;
+
+vu le décret instituant des aides à la création de nouvelles filières de formation professionnelle duale dans les domaines techniques, du 4 novembre 2015[^5] ;
+
+sur la proposition de la conseillère d'État, cheffe du Département de l'éducation et de la famille,
+
 arrête :
 
-CHAPITRE PREMIER
-Dispositions générales
-But
+# CHAPITRE PREMIER Dispositions générales
 
-Article premier5) 1Le présent arrêté vise l'exécution du décret instituant des
-aides à la création de nouvelles filières de formation professionnelle duale dans
-les domaines techniques, du 4 novembre 2015 (ci-après : le décret).
-Il règlemente l’utilisation par le fonds pour l’apprentissage et le
-perfectionnement professionnel (ci-après : le Fonds), par le biais du service en
-charge de la formation professionnelle (ci-après : le service) qui en décide, des
-moyens mis à disposition dans le cadre du décret.
-2
+###### Article premier[^6] But
 
-Filières techniques Art. 26)
+<sup>1</sup> Le présent arrêté vise l'exécution du décret instituant des aides à la création de nouvelles filières de formation professionnelle duale dans les domaines techniques, du 4 novembre 2015 (ci-après : le décret).
 
-Le Fonds, par le service, établit une liste des professions dans les
-domaines techniques. La liste est approuvée par le Conseil d'État.
+<sup>2</sup> Il règlemente l’utilisation par le fonds pour l’apprentissage et le perfectionnement professionnel (ci-après : le Fonds), par le biais du service en charge de la formation professionnelle (ci-après : le service) qui en décide, des moyens mis à disposition dans le cadre du décret.
 
-Création de places Art. 37)
-d'apprentissage
+###### Art. 2[^7] Filières techniques
 
-1
+Le Fonds, par le service, établit une liste des professions dans les domaines techniques. La liste est approuvée par le Conseil d'État.
 
-Les aides peuvent être octroyées en lien avec la création de nouvelles
-places d'apprentissage.
-2
+###### Art. 3[^8] Création de places d'apprentissage
 
-La création de nouvelles places est en principe prise en considération au sein
-d'associations ou groupements d'entreprises représentatifs, de réseau, d'une
-unique entreprise, ou d’entités publiques ou parapubliques.
-FO 2016 No 15
-1) RS 412.10
-2) RSN 414.10
-3) RSN 414.111
-4) RSN 414.111.2
-5) Teneur selon A du 4 novembre 2024 (FO 2024 N° 45) avec effet au 1er janvier 2025
-6) Teneur selon A du 4 novembre 2024 (FO 2024 N° 45) avec effet au 1er janvier 2025
-7) Teneur selon A du 23 octobre 2019 (FO 2019 N° 43) avec effet immédiat
+<sup>1</sup> Les aides peuvent être octroyées en lien avec la création de nouvelles places d'apprentissage.
 
-1
+<sup>2</sup> La création de nouvelles places est en principe prise en considération au sein d'associations ou groupements d'entreprises représentatifs, de réseau, d'une unique entreprise, ou d’entités publiques ou parapubliques.
 
-414.111.3
-3
+<sup>3</sup> Elle prend en compte l'effort fourni par les requérants, la réalité économique, en particulier des relations existantes entre les requérants ou avec des tiers, le nombre de places créées et celles offertes.
 
-Elle prend en compte l'effort fourni par les requérants, la réalité économique,
-en particulier des relations existantes entre les requérants ou avec des tiers, le
-nombre de places créées et celles offertes.
-4
+<sup>4</sup> L'octroi des aides est en outre conditionné au maintien des places créées pour une durée d'en principe 10 ans.
 
-L'octroi des aides est en outre conditionné au maintien des places créées pour
-une durée d'en principe 10 ans.
-Priorité
+###### Art. 4 Priorité
 
-Art. 4 1Les aides sont octroyées prioritairement à la création de nouvelles
-places d'apprentissages relevant :
-- d'un partage de la durée de formation à plein temps au sein d'établissements
-publics d'enseignement et en entreprise (partenariat flexible). L'aide est alors
-conditionnée à un accord écrit entre les établissements d'enseignement et un
-groupement d'entreprises doté de la personnalité morale ;
+<sup>1</sup> Les aides sont octroyées prioritairement à la création de nouvelles places d'apprentissages relevant :
+
+- d'un partage de la durée de formation à plein temps au sein d'établissements publics d'enseignement et en entreprise (partenariat flexible). L'aide est alors conditionnée à un accord écrit entre les établissements d'enseignement et un groupement d'entreprises doté de la personnalité morale ;
 - de l'utilisation des infrastructures publiques existantes ;
 - d'une extension des centres privés existants.
-2
 
-La création de nouveaux centres ne peut être aidée que si l'utilisation ou
-l'adaptation des infrastructures existantes est impossible ou trop difficile.
-3
+<sup>2</sup> La création de nouveaux centres ne peut être aidée que si l'utilisation ou l'adaptation des infrastructures existantes est impossible ou trop difficile.
 
-Les aides sont par ailleurs octroyées en application de l'article 5 du décret.
+<sup>3</sup> Les aides sont par ailleurs octroyées en application de l'article 5 du décret.
 
-Evaluation de
-l'intérêt
+###### Art. 5[^9] Evaluation de l'intérêt
 
-Art. 58) Le service évalue, après avoir sollicité le préavis du Conseil de gestion
-du fonds, l’intérêt des projets présentés.
+Le service évalue, après avoir sollicité le préavis du Conseil de gestion du fonds, l’intérêt des projets présentés.
 
-CHAPITRE 2
-Type d'aides
-Section 1 : aides à la création individuelle de nouvelles places
-d'apprentissage
-Aide individuelle
+# CHAPITRE 2 Type d'aides
 
-Art. 69) 1Le Fonds verse une aide forfaitaire à la création de nouvelles places
-d'apprentissages.
-2
+## Section 1 : aides à la création individuelle de nouvelles places d'apprentissage
 
-Le forfait est établi par le service, pour le Fonds. Il peut tenir compte du nombre
-de places offertes et nouvellement créées, du domaine concerné, du type de
-projet, de la structure envisagée et du requérant, vu les priorités inscrites dans
-loi et le présent règlement.
-3
+###### Art. 6[^10] Aide individuelle
 
-Le service, pour le Fonds décide chaque année le montant des aides, au vu
-des ressources disponibles, des engagements déjà pris et des actions
-prévisibles.
+<sup>1</sup> Le Fonds verse une aide forfaitaire à la création de nouvelles places d'apprentissages.
 
-Section 2 : aides supplémentaires aux investissements
-Aides aux
-investissements
+<sup>2</sup> Le forfait est établi par le service, pour le Fonds. Il peut tenir compte du nombre de places offertes et nouvellement créées, du domaine concerné, du type de projet, de la structure envisagée et du requérant, vu les priorités inscrites dans loi et le présent règlement.
 
-Art. 7 1Le Fonds peut octroyer une aide supplémentaire destinée à soutenir les
-investissements nécessaires à la création d'un nombre important de nouvelles
-places d'apprentissages.
-2
+<sup>3</sup> Le service, pour le Fonds décide chaque année le montant des aides, au vu des ressources disponibles, des engagements déjà pris et des actions prévisibles.
 
-Les investissements aidés consistent en principe dans l'acquisition
-d'immeubles ou de meubles, en particulier d'outillage, qui seront spécifiquement
-affectés à la formation.
+## Section 2 : aides supplémentaires aux investissements
 
-8)
-9)
+###### Art. 7 Aides aux investissements
 
-2
+<sup>1</sup> Le Fonds peut octroyer une aide supplémentaire destinée à soutenir les investissements nécessaires à la création d'un nombre important de nouvelles places d'apprentissages.
 
-Teneur selon A du 4 novembre 2024 (FO 2024 N° 45) avec effet au 1er janvier 2025
-Teneur selon A du 4 novembre 2024 (FO 2024 N° 45) avec effet au 1er janvier 2025
+<sup>2</sup> Les investissements aidés consistent en principe dans l'acquisition d'immeubles ou de meubles, en particulier d'outillage, qui seront spécifiquement affectés à la formation.
 
-414.111.3
-3
+<sup>3</sup> Les aides peuvent éventuellement aussi être octroyées à des conventions par lesquelles le bénéficiaire s'assure, d'une autre manière que par l'acquisition directe de la propriété, de disposer à long terme des immeubles ou meubles nécessaires aux actions de formation.
 
-Les aides peuvent éventuellement aussi être octroyées à des conventions par
-lesquelles le bénéficiaire s'assure, d'une autre manière que par l'acquisition
-directe de la propriété, de disposer à long terme des immeubles ou meubles
-nécessaires aux actions de formation.
-Forme
+###### Art. 8[^11] Forme
 
-Art. 810) 1Les aides aux investissements sont en principe versées sur la base
-d'une convention.
-2
+<sup>1</sup> Les aides aux investissements sont en principe versées sur la base d'une convention.
 
-Elles consistent en la prise en charge d'une partie des coûts reconnus
-nécessaires à mettre en place l'infrastructure de formation.
-3
+<sup>2</sup> Elles consistent en la prise en charge d'une partie des coûts reconnus nécessaires à mettre en place l'infrastructure de formation.
 
-Le Fonds, par son service, décide annuellement des divers taux de participation
-qui peuvent être appliqués aux investissements, selon leur nature, vu les
-priorités établies par la loi et le règlement, l'intérêt des projets et les garanties
-octroyées.
+<sup>3</sup> Le Fonds, par son service, décide annuellement des divers taux de participation qui peuvent être appliqués aux investissements, selon leur nature, vu les priorités établies par la loi et le règlement, l'intérêt des projets et les garanties octroyées.
 
-Section 3 : participation aux frais d'engagement de personnel ou de
-mandataires
-Frais
-d’engagement de
-personnel ou de
-mandataires
+## Section 3 : participation aux frais d'engagement de personnel ou de mandataires
 
-Art. 8a11) Le Fonds, par son service, décide annuellement de l’opportunité de
-participer aux frais d’engagement de personnel ou de mandataires, prévus à
-l’article 2, alinéa 2, du décret.
+###### Art. 8a[^12] Frais d’engagement de personnel ou de mandataires
 
-CHAPITRE 3
-Procédure d'octroi, contrôle et restitution
-Demande
+Le Fonds, par son service, décide annuellement de l’opportunité de participer aux frais d’engagement de personnel ou de mandataires, prévus à l’article 2, alinéa 2, du décret.
 
-Art. 9 1Les demandes d'aides doivent être déposées avant le début de toute
-action.
-2
+# CHAPITRE 3 Procédure d'octroi, contrôle et restitution
 
-Lorsque la demande vise un investissement, elle est déposée en principe six
-mois avant le début des actions envisagées, accompagnée d'un plan d'affaire
-qui décrit les actions envisagées, leur déroulement et évalue la viabilité.
-3
+###### Art. 9 Demande
 
-Lorsque le Fonds sollicite des compléments, la demande n'est réputée déposée
-que lorsque le requérant a fourni les pièces ou informations demandées.
-Forme
+<sup>1</sup> Les demandes d'aides doivent être déposées avant le début de toute action.
 
-Art. 1012) 1Le Fonds, par son service, statue par décision, en particulier pour
-l'octroi d'aides de portée limitée, ainsi que pour le refus des aides.
-2
+<sup>2</sup> Lorsque la demande vise un investissement, elle est déposée en principe six mois avant le début des actions envisagées, accompagnée d'un plan d'affaire qui décrit les actions envisagées, leur déroulement et évalue la viabilité.
 
-Il peut négocier et conclure des conventions avec les bénéficiaires, lorsque les
-aides octroyés sont importantes.
-Conditions et
-charges
+<sup>3</sup> Lorsque le Fonds sollicite des compléments, la demande n'est réputée déposée que lorsque le requérant a fourni les pièces ou informations demandées.
 
-Art. 1113) 1En principe, le bénéficiaire doit maintenir les nouvelles places
-créées pour une durée de dix ans au moins.
-2
+###### Art. 10[^13] Forme
 
-Le service, pour le Fonds peut décider ou convenir de garanties ou prévoir un
-versement échelonné des aides, pour garantir l'exécution de cette charge.
-3
+<sup>1</sup> Le Fonds, par son service, statue par décision, en particulier pour l'octroi d'aides de portée limitée, ainsi que pour le refus des aides.
 
-Elle peut accompagner l'octroi de l'aide d'autres charges ou conditions.
+<sup>2</sup> Il peut négocier et conclure des conventions avec les bénéficiaires, lorsque les aides octroyés sont importantes.
 
-10)
+###### Art. 11[^14] Conditions et charges
 
-Teneur selon A du 4 novembre 2024 (FO 2024 N° 45) avec effet au 1er janvier 2025
-Introduit par A du 23 octobre 2019 (FO 2019 N° 43) avec effet immédiat et modifié par A du 4
-novembre 2024 (FO 2024 N° 45) avec effet au 1er janvier 2025
-12) Teneur selon A du 4 novembre 2024 (FO 2024 N° 45) avec effet au 1er janvier 2025
-13) Teneur selon A du 4 novembre 2024 (FO 2024 N° 45) avec effet au 1er janvier 2025
-11)
+<sup>1</sup> En principe, le bénéficiaire doit maintenir les nouvelles places créées pour une durée de dix ans au moins.
 
-3
+<sup>2</sup> Le service, pour le Fonds peut décider ou convenir de garanties ou prévoir un versement échelonné des aides, pour garantir l'exécution de cette charge.
 
-414.111.3
-Devoir
-d'information,
-contrôles et
-restitution
+<sup>3</sup> Elle peut accompagner l'octroi de l'aide d'autres charges ou conditions.
 
-Art. 12 1Le Fonds conditionne l'octroi de toute aide d'importance à l'obligation
-du tiers de l'informer ou de collaborer à la remise d'informations sur tout élément
-intéressant les actions aidées, l'utilisation des aides et le respect des charges.
-2
+###### Art. 12 Devoir d'information, contrôles et restitution
 
-Des informations, accompagnées de justificatifs, sont en principe exigées
-annuellement par le Fonds, mais celui-ci peut aussi les solliciter en tout temps,
-y compris auprès de tiers en lien avec le bénéficiaire. Il peut aussi procéder à la
-visite de locaux ou d'installations.
-3
+<sup>1</sup> Le Fonds conditionne l'octroi de toute aide d'importance à l'obligation du tiers de l'informer ou de collaborer à la remise d'informations sur tout élément intéressant les actions aidées, l'utilisation des aides et le respect des charges.
 
-Le devoir d'information découlant de la présente disposition est repris dans les
-conventions ou décisions octroyant les aides.
-4
+<sup>2</sup> Des informations, accompagnées de justificatifs, sont en principe exigées annuellement par le Fonds, mais celui-ci peut aussi les solliciter en tout temps, y compris auprès de tiers en lien avec le bénéficiaire. Il peut aussi procéder à la visite de locaux ou d'installations.
 
-En cas de violation par le bénéficiaire de son obligation de fournir les
-renseignements ou de collaborer à leur remise, ainsi qu'à défaut de respect des
-charges ou conditions, le Fonds peut, moyennant en principe sommation et
-fixation d'un délai convenable, révoquer la décision ou se départir de la
-convention. Il réclame alors la restitution des aides octroyées.
-Information au
-service
+<sup>3</sup> Le devoir d'information découlant de la présente disposition est repris dans les conventions ou décisions octroyant les aides.
 
-Art. 1314)
+<sup>4</sup> En cas de violation par le bénéficiaire de son obligation de fournir les renseignements ou de collaborer à leur remise, ainsi qu'à défaut de respect des charges ou conditions, le Fonds peut, moyennant en principe sommation et fixation d'un délai convenable, révoquer la décision ou se départir de la convention. Il réclame alors la restitution des aides octroyées.
 
-CHAPITRE 4
-Collaboration
-et
-partenariat
-d'enseignement publics
-Collaboration
+###### Art. 13[^15] Information au service
 
-avec
+# CHAPITRE 4 Collaboration et partenariat avec les établissements d'enseignement publics
 
-les
+###### Art. 14[^16] Collaboration
 
-établissements
+<sup>1</sup> Les établissements publics d'enseignement collaborent à la création de nouvelles places d'apprentissage en mode dual avec les bénéficiaires potentiels d'aides.
 
-Art. 1415 1Les établissements publics d'enseignement collaborent à la création
-de nouvelles places d'apprentissage en mode dual avec les bénéficiaires
-potentiels d'aides.
-2
+<sup>2</sup> Ils peuvent convenir avec les bénéficiaires potentiels d'aides, sous réserve de ratification par le Département de la formation et des finances (ci-après : le département), de conventions portant sur la mise à disposition d'infrastructures ou de matériels.
 
-Ils peuvent convenir avec les bénéficiaires potentiels d'aides, sous réserve de
-ratification par le Département de la formation, des finances et de la digitalisation
-(ci-après : le département), de conventions portant sur la mise à disposition
-d'infrastructures ou de matériels.
-3
+<sup>3</sup> Ils peuvent préparer des conventions visant l'aliénation en tout ou partie, de meubles ou d'immeubles, soumises ensuite à signature du département ou, lorsqu'un transfert immobilier est en cause, du Conseil d'État.
 
-Ils peuvent préparer des conventions visant l'aliénation en tout ou partie, de
-meubles ou d'immeubles, soumises ensuite à signature du département ou,
-lorsqu'un transfert immobilier est en cause, du Conseil d'État.
-Partenariat flexible Art. 15
+###### Art. 15 Partenariat flexible
 
-1
+<sup>1</sup> Avec l'approbation du département, les établissements d'enseignement public conviennent de partenariats flexibles, pour assurer la formation d'apprenti-e-s en formation à plein temps puis le suivi de celle-ci, lorsque les apprenti-e-s sont intégrés dans les entreprises qui les emploient.
 
-Avec
-l'approbation
-du
-département,
-les
-établissements
-d'enseignement public conviennent de partenariats flexibles, pour assurer la
-formation d'apprenti-e-s en formation à plein temps puis le suivi de celle-ci,
-lorsque les apprenti-e-s sont intégrés dans les entreprises qui les emploient.
-2
+<sup>2</sup> Les conventions sont convenues à titre onéreux.
 
-Les conventions sont convenues à titre onéreux.
+# CHAPITRE 5 Dispositions financières et rapports
 
-CHAPITRE 5
-Dispositions financières et rapports
-Planification des
-aides
+###### Art. 16 Planification des aides
 
-Art. 16 1L'État verse la contribution annuelle prévue aux conditions du décret
-durant le premier semestre de l'année civile concernée, cela dès 2016.
-14)
-15)
+<sup>1</sup> L'État verse la contribution annuelle prévue aux conditions du décret durant le premier semestre de l'année civile concernée, cela dès 2016.
 
-4
+<sup>2</sup> Le Fonds communique la première fois avec son rapport annuel, puis durant les trois derniers mois de l'année civile, et dans les limites du décret, une prévision des aides dont il prévoit qu'elles devraient être versées.
 
-Abrogé par A du 4 novembre 2024 (FO 2024 N° 45) avec effet au 1er janvier 2025
-Teneur selon A du 23 octobre 2019 (FO 2019 N° 43) avec effet immédiat. La désignation du
-département a été adaptée en application de l'article 12 de l'A fixant les attributions et
-l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013 (FO 2013 N° 31)
-et de l’A portant modification de l’A fixant les attributions et l'organisation des départements et
-de la chancellerie d'État, du 6 mars 2024 (FO 2024 N° 10), avec effet au 1er mars 2024
+###### Art. 17 Comptabilisation
 
-414.111.3
-2
+Le Fonds gère et comptabilise les sommes reçues et versées en application du décret de manière séparée.
 
-Le Fonds communique la première fois avec son rapport annuel, puis durant
-les trois derniers mois de l'année civile, et dans les limites du décret, une
-prévision des aides dont il prévoit qu'elles devraient être versées.
-Comptabilisation
+###### Art. 18 Révision
 
-Art. 17 Le Fonds gère et comptabilise les sommes reçues et versées en
-application du décret de manière séparée.
+Le Fonds est soumis à contrôle ordinaire dès l'exercice 2016 et jusqu'au versement ou à la restitution des montants résultant de l'exécution du décret.
 
-Révision
+###### Art. 19[^17] Remboursement
 
-Art. 18 Le Fonds est soumis à contrôle ordinaire dès l'exercice 2016 et
-jusqu'au versement ou à la restitution des montants résultant de l'exécution du
-décret.
+<sup>1</sup> Au 31 décembre 2026, le Fonds restitue à l'État les montants qui lui ont été versés en application du décret, et qui n'ont pas été utilisés ou promis à titre d'aide.
 
-Remboursement
-
-Art. 1916) 1Au 31 décembre 2026, le Fonds restitue à l'État les montants qui lui
-ont été versés en application du décret, et qui n'ont pas été utilisés ou promis à
-titre d'aide.
-2
-
-À cette fin, il établit et soumet au service un récapitulatif comprenant :
+<sup>2</sup> À cette fin, il établit et soumet au service un récapitulatif comprenant :
 
 - les montants déjà versés ;
-- ceux, maximaux, dont le versement a été promis, avec leur échéance
-probable ;
+- ceux, maximaux, dont le versement a été promis, avec leur échéance probable ;
 - les montants résultant d'aides dont la restitution doit être obtenue.
-3
 
-Le récapitulatif est mis à jour et transmis chaque semestre suivant le 31
-décembre 2026 et le Fonds convient d'entente, avec le service, des montants à
-restituer.
-4
+<sup>3</sup> Le récapitulatif est mis à jour et transmis chaque semestre suivant le 31 décembre 2026 et le Fonds convient d'entente, avec le service, des montants à restituer.
 
-À défaut de fixation selon l'alinéa précédent, le département est compétent pour
-décider, à l'encontre du Fonds, des montants dont la restitution doit être exigée.
-Rapports
+<sup>4</sup> À défaut de fixation selon l'alinéa précédent, le département est compétent pour décider, à l'encontre du Fonds, des montants dont la restitution doit être exigée.
 
-Art. 2017) Le service établit les rapports annuels prévus par la loi et les
-communique au département, à l'attention du Conseil d'Etat après les avoir
-soumis pour préavis au Conseil de gestion.
+###### Art. 20[^18] Rapports
 
-CHAPITRE 6
-Dispositions finales et exécution
-Exécution
+Le service établit les rapports annuels prévus par la loi et les communique au département, à l'attention du Conseil d'Etat après les avoir soumis pour préavis au Conseil de gestion.
 
-Art. 21
-arrêté.
+# CHAPITRE 6 Dispositions finales et exécution
 
-1
+###### Art. 21 Exécution
 
-Le Fonds peut édicter des directives pour l'exécution du présent
+<sup>1</sup> Le Fonds peut édicter des directives pour l'exécution du présent arrêté.
 
-2
+<sup>2</sup> Le département est, pour le surplus, chargé de son exécution.
 
-Le département est, pour le surplus, chargé de son exécution.
+###### Art. 22[^19] Entrée en vigueur
 
-Entrée en vigueur
+<sup>1</sup> Le présent arrêté entre en vigueur avec effet rétroactif au 1<sup>er</sup> janvier 2016.
 
-Art. 2218)
-2016.
+<sup>2</sup> Il sera publié dans la Feuille officielle et inséré au Recueil de la législation neuchâteloise.
 
-1
-
-Le présent arrêté entre en vigueur avec effet rétroactif au 1er janvier
-
-2
-
-Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
-neuchâteloise.
-
-16)
-
-Teneur selon A du 23 octobre 2019 (FO 2019 N° 43) avec effet immédiat
-Teneur selon A du 4 novembre 2024 (FO 2024 N° 45) avec effet au 1er janvier 2025
-18) Teneur selon rectificatif publié dans la FO N° 16, du 22 avril 2016
-17)
-
-5
+[^1]: FO 2016 No 15
+[^2]: RS 412.10
+[^3]: RSN 414.10
+[^4]: RSN 414.111
+[^5]: RSN 414.111.2
+[^6]: Teneur selon A du 4 novembre 2024 (FO 2024 N° 45) avec effet au 1er janvier 2025
+[^7]: Teneur selon A du 4 novembre 2024 (FO 2024 N° 45) avec effet au 1er janvier 2025
+[^8]: Teneur selon A du 23 octobre 2019 (FO 2019 N° 43) avec effet immédiat
+[^9]: Teneur selon A du 4 novembre 2024 (FO 2024 N° 45) avec effet au 1er janvier 2025
+[^10]: Teneur selon A du 4 novembre 2024 (FO 2024 N° 45) avec effet au 1er janvier 2025
+[^11]: Teneur selon A du 4 novembre 2024 (FO 2024 N° 45) avec effet au 1er janvier 2025
+[^12]: Introduit par A du 23 octobre 2019 (FO 2019 N° 43) avec effet immédiat et modifié par A du 4 novembre 2024 (FO 2024 N° 45) avec effet au 1er janvier 2025
+[^13]: Teneur selon A du 4 novembre 2024 (FO 2024 N° 45) avec effet au 1er janvier 2025
+[^14]: Teneur selon A du 4 novembre 2024 (FO 2024 N° 45) avec effet au 1er janvier 2025
+[^15]: Abrogé par A du 4 novembre 2024 (FO 2024 N° 45) avec effet au 1er janvier 2025
+[^16]: Teneur selon A du 23 octobre 2019 (FO 2019 N° 43) avec effet immédiat. La désignation du département a été adaptée en application de l'article 12 de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'état, du 26 juillet 2013 (FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des départements et de la chancellerie d'état, du 27 mai 2025 (FO 2025 N° 23), avec effet immédiat.
+[^17]: Teneur selon A du 23 octobre 2019 (FO 2019 N° 43) avec effet immédiat
+[^18]: Teneur selon A du 4 novembre 2024 (FO 2024 N° 45) avec effet au 1er janvier 2025
+[^19]: Teneur selon rectificatif publié dans la FO N° 16, du 22 avril 2016
