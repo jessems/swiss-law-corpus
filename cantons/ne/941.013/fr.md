@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "941.013"
 title: "Règlement concernant les distributeurs et les appareils automatiques"
 lang: "fr"
-version: "2021-05-25"
-source: "https://www.lexfind.ch/tolv/225862/fr"
+version: "2025-05-27"
+source: "https://www.lexfind.ch/tolv/254460/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10107"
 format: "pdf"
 ---
@@ -63,7 +63,7 @@ RLN XVI 556
 2) RSN 941.010
 3) Teneur selon A du 30 avril 1997 (FO 1997 N° 33)
 4) Anciennement service de la police administrative
-5) Teneur selon A du 23 février 1994 (FO 1994 N° 17) avec effet au 1 er juillet 1993
+5) Teneur selon A du 23 février 1994 (FO 1994 N° 17) avec effet au 1er juillet 1993
 
 1
 
@@ -196,11 +196,11 @@ et à ses auxiliaires.
 Mesures de police
 
 Art. 1111) Sous réserve des compétences reconnues à d'autres autorités, le
-Département de l’économie, de la sécurité et de la culture prend les mesures
-nécessaires pour que l'installation et l'exploitation de distributeurs ou d'appareils
-automatiques dans les établissements publics ou d'autres lieux accessibles au
-public ne troublent pas la sécurité, la tranquillité, la santé ou la moralité
-publiques.
+Département du développement territorial et de l’environnement prend les
+mesures nécessaires pour que l'installation et l'exploitation de distributeurs ou
+d'appareils automatiques dans les établissements publics ou d'autres lieux
+accessibles au public ne troublent pas la sécurité, la tranquillité, la santé ou la
+moralité publiques.
 
 Abrogation
 
