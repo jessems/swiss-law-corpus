@@ -3,88 +3,75 @@ jurisdiction: "NE"
 number: "228.1"
 title: "Arrêté concernant l'organisation du registre du commerce"
 lang: "fr"
-version: "2021-05-25"
-source: "https://www.lexfind.ch/tolv/208736/fr"
+version: "2025-05-27"
+source: "https://rsn.ne.ch/DATA/program/books/rsne/htm/228.1.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10359"
-format: "pdf"
+format: "portal-html"
 ---
 
-228.1
-8
-juillet
-1996
+8 juillet 1996
 
-Arrêté
-concernant l'organisation du registre du commerce
+Arrêté<br>concernant l'organisation du registre du commerce
 
-Etat au
-25 mai 2021
+[^1]
+
+Etat au<br>27 mai 2025
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu l'article 927 du code des obligations1);
-vu l'ordonnance sur le registre du commerce (ORC), du 7 juin 19372);
-vu l'article 52 du titre final du code civil suisse3);
-vu l'article 2, alinéa 2, de la loi sur l'organisation du Conseil d'Etat et de
-l'administration cantonale, du 22 mars 19834);
-sur la proposition du conseiller d'Etat, chef du Département de la justice, de la
-santé et de la sécurité,
+
+vu l'article 927 du code des obligations[^2];
+
+vu l'ordonnance sur le registre du commerce (ORC), du 7 juin 1937[^3];
+
+vu l'article 52 du titre final du code civil suisse[^4];
+
+vu l'article 2, alinéa 2, de la loi sur l'organisation du Conseil d'Etat et de l'administration cantonale, du 22 mars 1983[^5];
+
+sur la proposition du conseiller d'Etat, chef du Département de la justice, de la santé et de la sécurité,
+
 arrête:
 
-Article premier 1Le registre du commerce est organisé de manière centralisée
-pour l'ensemble du canton.
-2
+###### Article premier
 
-Il est tenu conformément aux dispositions du droit fédéral.
+<sup>1</sup> Le registre du commerce est organisé de manière centralisée pour l'ensemble du canton.
 
-Art. 25) 1Le Département de l’économie, de la sécurité et de la culture est
-l'autorité cantonale de surveillance.
-2
+<sup>2</sup> Il est tenu conformément aux dispositions du droit fédéral.
 
-Ses décisions peuvent faire l'objet d'un recours au Tribunal cantonal.
+###### Art. 2[^6]
 
-Art. 36) L'office du registre du commerce relève administrativement du service
-de l'économie.
-Art. 4 1Le préposé au registre du commerce est responsable de la
-conservation du registre des régimes matrimoniaux et des déclarations prévues
-aux articles 9e, alinéa 1, et 10b, alinéa 1, du titre final du code civil suisse.
-2
+<sup>1</sup> Le Département de l’économie et de la cohésion sociale est l'autorité cantonale de surveillance.
 
-Il en assure la consultation.
+<sup>2</sup> Ses décisions peuvent faire l'objet d'un recours au Tribunal cantonal.
 
-Art. 5 Le préposé au registre du commerce est compétent pour prononcer les
-amendes d'ordre prévues à l'article 943 du code des obligations.
+###### Art. 3[^7]
 
-FO 1996 No 51
-1) RS 220
-2) RS 221.411
-3) RS 210
-4) RSN 152.100
-5) Teneur selon A du 1er juillet 1998 (FO 1998 No 50) et A du 22 décembre 2010 (FO 2010 N°
-51) avec effet au 1er janvier 2011. La désignation du département a été adaptée en application
-de l'article 12 de l'A fixant les attributions et l'organisation des départements et de la
-chancellerie d'État, du 26 juillet 2013 (FO 2013 N° 31) et de l’A portant modification de l’A
-fixant les attributions et l'organisation des départements et de la chancellerie d'État, du 25 mai
-2021 (FO 2021 N° 21), avec effet immédiat.
-6) Teneur selon A du 28 janvier 2008 (FO 2008 N° 9) avec effet rétroactif au 1 er janvier 2008
+L'office du registre du commerce relève administrativement du service de l'économie.
 
-1
+###### Art. 4
 
-228.1
-Art. 6 L'arrêté concernant le registre du commerce, du 5 décembre 19947), est
-abrogé.
-Art. 7
+<sup>1</sup> Le préposé au registre du commerce est responsable de la conservation du registre des régimes matrimoniaux et des déclarations prévues aux articles 9e, alinéa 1, et 10b, alinéa 1, du titre final du code civil suisse.
 
-1
+<sup>2</sup> Il en assure la consultation.
 
-Le présent arrêté entre en vigueur le 1er octobre 1996.
+###### Art. 5
 
-2
+Le préposé au registre du commerce est compétent pour prononcer les amendes d'ordre prévues à l'article 943 du code des obligations.
 
-Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
-neuchâteloise.
+###### Art. 6
 
-7)
+L'arrêté concernant le registre du commerce, du 5 décembre 1994[^8], est abrogé.
 
-2
+###### Art. 7
 
-FO 1994 No 96
+<sup>1</sup> Le présent arrêté entre en vigueur le 1<sup>er</sup> octobre 1996.
+
+<sup>2</sup> Il sera publié dans la Feuille officielle et inséré au Recueil de la législation neuchâteloise.
+
+[^1]: FO 1996 No 51
+[^2]: RS 220
+[^3]: RS 221.411
+[^4]: RS 210
+[^5]: RSN 152.100
+[^6]: Teneur selon A du 1<sup>er</sup> juillet 1998 (FO 1998 N<sup>o</sup> 50) et A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1<sup>er</sup> janvier 2011. La désignation du département a été adaptée en application de l'article 12 de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'état, du 26 juillet 2013 (FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des départements et de la chancellerie d'état, du 27 mai 2025 (FO 2025 N° 23), avec effet immédiat.
+[^7]: Teneur selon A du 28 janvier 2008 (FO 2008 N° 9) avec effet rétroactif au 1<sup>er</sup> janvier 2008
+[^8]: FO 1994 N<sup>o</sup> 96
