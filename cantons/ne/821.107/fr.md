@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "821.107"
 title: "Règlement sur le financement résiduel des soins en cas de maladie"
 lang: "fr"
-version: "2024-03-01"
-source: "https://www.lexfind.ch/tolv/238625/fr"
+version: "2025-05-27"
+source: "https://www.lexfind.ch/tolv/254415/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12315"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ sur le financement résiduel des soins en cas de maladie
 (RFRS)
 
 État au
-1er mars 2024
+27 mai 2025
 
 Le Conseil d’État de la République et Canton de Neuchâtel,
 vu la loi fédérale sur l'assurance-maladie (LAMal), du 18 mars 19941) ;
@@ -103,9 +103,10 @@ autorisé à requérir, recevoir, traiter, contrôler et corriger, cas échéant
 données nécessaires au calcul et au remboursement de la part cantonale aux
 infirmières et infirmiers indépendant-e-s, ainsi qu'aux OSAD pratiquant dans le
 canton.
+2
+
 Il transmet les données au SCSP en vue de l’établissement des statistiques.
 
-2
 3
 
 Il procède au versement de la part cantonale aux infirmières et infirmiers
@@ -163,9 +164,9 @@ par l'assurance obligatoire des soins, dans les limites fixées par le droit fé
 La part du résident n'est due que si les prestations de soins sont admises par
 l'assureur-maladie conformément aux principes de l'assurance obligatoire des
 soins.
-Le résident est le débiteur de la part définie à l’alinéa 1.
-
 3
+
+Le résident est le débiteur de la part définie à l’alinéa 1.
 
 Part cantonale
 a) conditions
@@ -221,9 +222,9 @@ requises effectives de chaque résident.
 L'application par les EMS des CCT Santé21 donne droit à une majoration de la
 part cantonale. L'application de conditions générales de travail (CGT) émises
 par une association professionnelle et reconnues par le Département de la
-santé, des régions et des sports donne également droit à une majoration de la
-part cantonale, cette dernière étant toutefois inférieure à celle due à l'application
-des CCT Santé21.
+santé, de la jeunesse et des sports (DSJS) donne également droit à une
+majoration de la part cantonale, cette dernière étant toutefois inférieure à celle
+due à l'application des CCT Santé21.
 Accord
 transactionnel
 
@@ -237,20 +238,20 @@ bénéficiaires sur les soins.
 La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
 attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
 (FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
-départements et de la chancellerie d'État, du 6 mars 2024 (FO 2024 N° 10), avec effet au 1er
-mars 2024
+départements et de la chancellerie d'État, du 27 mai 2025 (FO 2025 N° 23), avec effet
+immédiat.
 
 3
 
 821.107
 2
 
-Le DFS définit les modalités du versement des montants compensatoires.
+Le DSJS définit les modalités du versement des montants compensatoires.
+
+3
 
 Les dispositions contenues dans les accords transactionnels n’engagent pas
 l'État de Neuchâtel en dehors de leur champ d’application.
-3
-
 Accueil de jour et
 de nuit
 
@@ -281,18 +282,18 @@ a) principe
 
 Art. 1213) 1Le Conseil d'État fixe, par voie d'arrêté, la part cantonale au sens
 de l'article 11. Ce montant est revu régulièrement.
-La part cantonale est fixée pour chaque prestation selon l’article 7, alinéa 2
-OPAS.
 2
 
+La part cantonale est fixée pour chaque prestation selon l’article 7, alinéa 2
+OPAS.
 3
 
 L'application par les organisations d'aide et de soins à domicile des CCT
 Santé21 donne droit à une majoration de la part cantonale. L'application de
 conditions générales de travail (CGT) émises par une association
-professionnelle et reconnues par le DFS donne également droit à une majoration
-de la part cantonale, cette dernière étant toutefois inférieure à celle due à
-l'application des CCT Santé21.
+professionnelle et reconnues par le DSJS donne également droit à une
+majoration de la part cantonale, cette dernière étant toutefois inférieure à celle
+due à l'application des CCT Santé21.
 b) restrictions
 
 Art. 1314) 1La part cantonale n'est versée que si les prestations de soins sont
@@ -305,7 +306,7 @@ La part cantonale n'est due que pour les clients ayant leur domicile dans le
 Canton de Neuchâtel.
 3
 
-Le DFS définit les modalités du versement de la part cantonale.
+Le DSJS définit les modalités du versement de la part cantonale.
 
 Section 3 : Infirmières et infirmiers indépendants
 En général
@@ -320,7 +321,7 @@ des soins selon l'article 49 OAMal, la part du coût des soins qui n’est pas p
 4
 
 Teneur selon A du 19 juin 2019 (FO 2019 N° 25) avec effet rétroactif au 1 er janvier 2019
-Teneur selon A du 19 juin 2019 (FO 2019 N° 25) avec effet rétroactif au 1 er janvier 2019
+Teneur selon A du 19 juin 2019 (FO 2019 N° 25) avec effet rétroactif au 1er janvier 2019
 
 821.107
 en charge par l’assurance-maladie incombe à l'État (part cantonale), selon
@@ -345,7 +346,7 @@ La part cantonale n'est due que pour les clients ayant leur domicile dans le
 Canton de Neuchâtel.
 3
 
-Le DFS définit les modalités du versement de la part cantonale.
+Le DSJS définit les modalités du versement de la part cantonale.
 
 Section 4 : Prise en charge coordonnée des soins
 Principe
@@ -387,7 +388,7 @@ sont remplies de manière cumulative :
 15)
 16)
 
-Teneur selon A du 19 juin 2019 (FO 2019 N° 25) avec effet rétroactif au 1er janvier 2019
+Teneur selon A du 19 juin 2019 (FO 2019 N° 25) avec effet rétroactif au 1 er janvier 2019
 Teneur selon A du 19 juin 2019 (FO 2019 N° 25) avec effet rétroactif au 1 er janvier 2019
 
 5
@@ -441,7 +442,7 @@ La part cantonale n'est due que pour les clients ou les résidents ayant leur
 domicile dans le Canton de Neuchâtel.
 3
 
-Le DFS définit les modalités du versement de la part cantonale.
+Le DSJS définit les modalités du versement de la part cantonale.
 
 CHAPITRE 4
 Soins fournis hors canton
@@ -456,7 +457,7 @@ soins est versée conformément à la législation du canton dans lequel ces soi
 
 6
 
-Teneur selon A du 19 juin 2019 (FO 2019 N° 25) avec effet rétroactif au 1 er janvier 2019
+Teneur selon A du 19 juin 2019 (FO 2019 N° 25) avec effet rétroactif au 1er janvier 2019
 
 821.107
 sont fournis, à condition que le SCSP ait donné son accord, conformément à
@@ -476,12 +477,12 @@ a) conditions
 Art. 24a18) 1Une demande ne peut être déposée que si la personne a bénéficié
 d’un entretien d’orientation au sens de l’article 83c de la loi de santé (LS), du 6
 février 1995.
+2
+
 L’EMS doit démontrer qu’aucune place n'est disponible dans un EMS du canton
 qui soit à proximité du domicile habituel de la personne, ou que le placement
 réponde à une volonté de rapprochement familial ou d’autres raisons
 personnelles.
-2
-
 b) dépôt
 
 Art. 24b19) 1L’EMS hors canton concerné dépose une demande écrite auprès
@@ -531,7 +532,7 @@ financement résiduel des soins en cas de maladie (RFRS), du 9 juillet
 18)
 
 Introduit par A du 19 juin 2019 (FO 2019 N° 25) avec effet rétroactif au 1 er janvier 2019
-Introduit par A du 19 juin 2019 (FO 2019 N° 25) avec effet rétroactif au 1 er janvier 2019
+Introduit par A du 19 juin 2019 (FO 2019 N° 25) avec effet rétroactif au 1er janvier 2019
 20) Introduit par A du 19 juin 2019 (FO 2019 N° 25) avec effet rétroactif au 1 er janvier 2019
 21) Teneur selon A du 19 juin 2019 (FO 2019 N° 25) avec effet rétroactif au 1 er janvier 2019
 22) RSN 832.300
@@ -540,11 +541,13 @@ Introduit par A du 19 juin 2019 (FO 2019 N° 25) avec effet rétroactif au 1 er 
 7
 
 821.107
-Abrogation du droit Art. 27 Le présent règlement abroge et remplace le règlement d'introduction
+Abrogation du droit Art. 27
 en vigueur
-de la loi fédérale sur le nouveau régime de financement des soins, du 19
 
+Le présent règlement abroge et remplace le règlement d'introduction
+de la loi fédérale sur le nouveau régime de financement des soins, du 19
 décembre 201223).
+
 Entrée en
 vigueur
 
