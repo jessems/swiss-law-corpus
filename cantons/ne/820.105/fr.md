@@ -3,186 +3,117 @@ jurisdiction: "NE"
 number: "820.105"
 title: "Règlement fixant l'organisation et les attributions de la commission de gestion de la Caisse cantonale de compensation"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/226219/fr"
+version: "2025-05-27"
+source: "https://rsn.ne.ch/DATA/program/books/rsne/htm/820.105.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12462"
-format: "pdf"
+format: "portal-html"
 ---
 
-820.105
-27
-août
-2008
+27 août 2008
 
-Règlement
-fixant l'organisation et les attributions de la commission
-de gestion de la Caisse cantonale de compensation
+Règlement fixant l'organisation et les attributions de la commission de gestion de la Caisse cantonale de compensation
 
-Etat au
-1er août 2013
+[^1]
+
+Etat au 27 mai 2025
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi d'application de la loi fédérale sur l'assurance-vieillesse et survivants
-et de la loi fédérale sur l'assurance-invalidité, du 6 octobre 19931);
-vu le règlement de la Caisse cantonale de compensation, du 11 juin 19712);
+
+vu la loi d'application de la loi fédérale sur l'assurance-vieillesse et survivants et de la loi fédérale sur l'assurance-invalidité, du 6 octobre 1993[^2];
+
+vu le règlement de la Caisse cantonale de compensation, du 11 juin 1971[^3];
+
 sur la proposition du conseiller d'Etat, chef du Département de l'économie,
+
 arrête:
 
-Mandat
+###### Article premier Mandat
 
-Article premier La commission de gestion de la Caisse de compensation de
-la République et Canton de Neuchâtel (ci-après: commission de gestion) est
-chargée de veiller au bon fonctionnement de la Caisse cantonale de
-compensation (ci-après: caisse).
+La commission de gestion de la Caisse de compensation de la République et Canton de Neuchâtel (ci-après: commission de gestion) est chargée de veiller au bon fonctionnement de la Caisse cantonale de compensation (ci-après: caisse).
 
-Composition
+###### Art. 2[^4] Composition
 
-Art. 23) 1La commission de gestion se compose de dix à douze membres
-désignés par le Conseil d’Etat au début de chaque législature, sur proposition
-du Département de l'économie et de l'action sociale (ci-après: département).
-Le Conseil d’Etat veille à ce que les principaux milieux intéressés soient
-représentés. Il fait appel à des personnes qualifiées en matière de placement
-de fonds, de gestion du personnel et du système de sécurité sociale suisse.
-2
+<sup>1</sup> La commission de gestion se compose de dix à douze membres désignés par le Conseil d’Etat au début de chaque législature, sur proposition du Département de l’économie et de la cohésion sociale (ci-après: département).
 
-3
+<sup>2</sup> Le Conseil d’Etat veille à ce que les principaux milieux intéressés soient représentés. Il fait appel à des personnes qualifiées en matière de placement de fonds, de gestion du personnel et du système de sécurité sociale suisse.
 
-La présidence est assumée par le chef du département. Pour le surplus, la
-commission de gestion se constitue elle-même.
-4
+<sup>3</sup> La présidence est assumée par le chef du département. Pour le surplus, la commission de gestion se constitue elle-même.
 
-Le directeur de la caisse participe aux séances de la commission de gestion
-avec voix consultative.
-Attributions
+<sup>4</sup> Le directeur de la caisse participe aux séances de la commission de gestion avec voix consultative.
 
-Art. 3 La commission de gestion:
-a) prend connaissance du budget, du compte d’administration, du bilan, du
-rapport de révision et du rapport annuel de la caisse;
-b) donne son préavis à l’attention de la direction de la caisse sur le taux de la
-contribution aux frais d’administration et sur l’exécution de travaux en faveur
-de tiers;
-c) s’informe périodiquement sur la marche des services et l’avancement du
-travail;
+###### Art. 3 Attributions
 
-FO 2008 No 41
-1) RSN 820.10
-2) RSN 822.30
-3) La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
-(FO 2013 N° 31), avec effet au 1er août 2013.
+La commission de gestion:
 
-1
+- a) prend connaissance du budget, du compte d’administration, du bilan, du rapport de révision et du rapport annuel de la caisse;
+- b) donne son préavis à l’attention de la direction de la caisse sur le taux de la contribution aux frais d’administration et sur l’exécution de travaux en faveur de tiers;
+- c) s’informe périodiquement sur la marche des services et l’avancement du travail;
+- d) conseille la direction de la caisse sur l’utilisation des fonds propres et sur l’acquisition des moyens techniques de gestion;
+- e) donne un préavis au département en ce qui concerne la nomination du directeur;
+- f) entend sur demande le personnel ou ses représentants, se fait renseigner périodiquement sur la politique des ressources humaines, en particulier les nominations et les promotions;
+- g) exécute les autres tâches qui pourraient lui être confiées;
+- h) communique sans délai les défauts constatés au chef du département et s’enquiert de leur élimination.
 
-820.105
-d) conseille la direction de la caisse sur l’utilisation des fonds propres et sur
-l’acquisition des moyens techniques de gestion;
-e) donne un préavis au département en ce qui concerne la nomination du
-directeur;
-f) entend sur demande le personnel ou ses représentants, se fait renseigner
-périodiquement sur la politique des ressources humaines, en particulier les
-nominations et les promotions;
-g) exécute les autres tâches qui pourraient lui être confiées;
-h) communique sans délai les défauts constatés au chef du département et
-s’enquiert de leur élimination.
-Secrétariat
+###### Art. 4 Secrétariat
 
-Art. 4 Le secrétariat de la commission de gestion est assumé par la caisse.
+Le secrétariat de la commission de gestion est assumé par la caisse.
 
-Bureau
+###### Art. 5 Bureau
 
-Art. 5 La commission peut désigner quatre de ses membres pour constituer
-un bureau, chargé de régler les affaires courantes de la caisse.
+La commission peut désigner quatre de ses membres pour constituer un bureau, chargé de régler les affaires courantes de la caisse.
 
-Séances
+###### Art. 6 Séances
 
-Art. 6 La commission de gestion se réunit, sur convocation du président,
-lorsque les affaires l'exigent, mais au moins une fois par année, ou lorsque
-trois membres au moins en font la demande.
+La commission de gestion se réunit, sur convocation du président, lorsque les affaires l'exigent, mais au moins une fois par année, ou lorsque trois membres au moins en font la demande.
 
-Décisions
+###### Art. 7 Décisions
 
-Art. 7 1Les décisions sont prises à la majorité des membres présents. En cas
-d'égalité de voix, celle du président est prépondérante.
-2
+<sup>1</sup> Les décisions sont prises à la majorité des membres présents. En cas d'égalité de voix, celle du président est prépondérante.
 
-Les décisions font l'objet d'un procès-verbal.
+<sup>2</sup> Les décisions font l'objet d'un procès-verbal.
 
-Obligation de
-garder le secret
+###### Art. 8 Obligation de garder le secret
 
-Art. 8 1Les séances de la commission de gestion ne sont pas publiques. Les
-délibérations et les actes des séances sont confidentiels.
-Les résultats des délibérations ne peuvent être publiés qu’avec l’approbation
-du chef de département.
-2
+<sup>1</sup> Les séances de la commission de gestion ne sont pas publiques. Les délibérations et les actes des séances sont confidentiels.
 
-3
+<sup>2</sup> Les résultats des délibérations ne peuvent être publiés qu’avec l’approbation du chef de département.
 
-Les membres de la commission de gestion sont tenus de garder le secret
-conformément au droit fédéral.
-Rapport d'activité
+<sup>3</sup> Les membres de la commission de gestion sont tenus de garder le secret conformément au droit fédéral.
 
-Art. 9
+###### Art. 9 Rapport d'activité
 
-La commission de gestion établit chaque année un rapport d’activité.
+<sup>1</sup> La commission de gestion établit chaque année un rapport d’activité.
 
-1
+<sup>2</sup> Il est partie intégrante du rapport annuel que dresse la caisse en application de l’article 72, alinéa 4, de la loi fédérale sur l’assurance-vieillesse et survivants.
 
-2
+###### Art. 10 Fonctionnement
 
-Il est partie intégrante du rapport annuel que dresse la caisse en application
-de l’article 72, alinéa 4, de la loi fédérale sur l’assurance-vieillesse et
-survivants.
-Fonctionnement
+La commission de gestion peut créer en son sein des groupes de travail et faire appel à des experts.
 
-Art. 10 La commission de gestion peut créer en son sein des groupes de
-travail et faire appel à des experts.
+###### Art. 11 Indemnisation
 
-Indemnisation
+<sup>1</sup> Les membres de la commission de gestion sont indemnisés conformément à l'arrêté concernant les indemnités de présence et de déplacement des membres des commissions administratives, consultatives, d'examens ou d'experts, du 26 décembre 1972[^5].
 
-Art. 11 1Les membres de la commission de gestion sont indemnisés
-conformément à l'arrêté concernant les indemnités de présence et de
-déplacement des membres des commissions administratives, consultatives,
-d'examens ou d'experts, du 26 décembre 19724).
+###### Art. 12 Financement
 
-Financement
+<sup>1</sup> Le financement de la commission est assuré par la caisse.
 
-Art. 12
-4)
+<sup>2</sup> Le financement de rapports d'experts au sens de l'article 10 doit être approuvé, pour chaque mandat, par la caisse.
 
-2
+###### Art. 13 Approbation fédérale
 
-1
+Le présent arrêté est soumis à l'approbation de la Confédération.
 
-Le financement de la commission est assuré par la caisse.
+###### Art. 14 Entrée en vigueur et publication
 
-RSN 152.72
+<sup>1</sup> Le présent règlement entre en vigueur le 1<sup>er</sup> janvier 2009.
 
-820.105
-2
+<sup>2</sup> Il sera publié dans la Feuille officielle et inséré au Recueil de la législation neuchâteloise.
 
-Le financement de rapports d'experts au sens de l'article 10 doit être
-approuvé, pour chaque mandat, par la caisse.
-Approbation
-fédérale
+Règlement approuvé par le Département fédéral de l'intérieur le 26 novembre 2008.
 
-Art. 13 Le présent arrêté est soumis à l'approbation de la Confédération.
-
-Entrée en vigueur
-et publication
-
-Art. 14
-
-1
-
-Le présent règlement entre en vigueur le 1er janvier 2009.
-
-2
-
-Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
-neuchâteloise.
-
-Règlement approuvé par le Département fédéral de l'intérieur le 26 novembre
-2008.
-
-3
+[^1]: FO 2008 No 41
+[^2]: RSN 820.10
+[^3]: RSN 822.30
+[^4]: La désignation du département a été adaptée en application de l'article 12 de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'état, du 26 juillet 2013 (FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des départements et de la chancellerie d'état, du 27 mai 2025 (FO 2025 N° 23), avec effet immédiat.
+[^5]: RSN 152.72
