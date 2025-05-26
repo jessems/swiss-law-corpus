@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "451.201.00"
 title: "Règlement concernant le système de thésaurisation personnelle proposé au personnel enseignant du Conservatoire neuchâtelois"
 lang: "fr"
-version: "2024-03-01"
-source: "https://www.lexfind.ch/tolv/238678/fr"
+version: "2025-05-27"
+source: "https://www.lexfind.ch/tolv/254343/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11226"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ proposé au personnel enseignant du Conservatoire
 neuchâtelois1)
 
 Etat au
-1er mars 2024
+27 mai 2025
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur le Conservatoire neuchâtelois, du 27 juin 19952),
@@ -220,8 +220,8 @@ législation neuchâteloise.
 
 Exécution
 
-Art. 1816) Le Département de la formation, des finances et de la digitalisation
-est chargé de l'application du présent règlement.
+Art. 1816) Le Département de la formation et des finances est chargé de
+l'application du présent règlement.
 
 12)
 
@@ -232,8 +232,8 @@ Teneur selon A du 19 décembre 2007 (FO 2007 N° 97) avec effet rétroactif au 2
 16) La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
 attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
 (FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
-départements et de la chancellerie d'État, du 6 mars 2024 (FO 2024 N° 10), avec effet au 1er
-mars 2024
+départements et de la chancellerie d'État, du 27 mai 2025 (FO 2025 N° 23), avec effet
+immédiat.
 13)
 
 3
