@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.212"
 title: "Règlement général concernant les filières ES"
 lang: "fr"
-version: "2024-03-01"
-source: "https://www.lexfind.ch/tolv/238579/fr"
+version: "2025-05-27"
+source: "https://www.lexfind.ch/tolv/254325/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10917"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Règlement
 général concernant les filières ES
 
 État au
-1er mars 2024
+27 mai 2025
 
 La Conseillère d’État, cheffe du Département de la formation, de la digitalisation
 et des sports,
@@ -94,11 +94,11 @@ pilotage
 
 Art. 2 1La gestion des filières ES est assurée selon les domaines par les pôles
 de compétences (ci-après : pôles) du CPNE.
+2
+
 Chaque filière ES dispose d’un règlement d’études, adopté par la direction
 générale du CPNE, qui précise la procédure d’admission, la structure de la filière
 de formation, la promotion et les voies de droit.
-2
-
 Contrat de
 prestation
 
@@ -135,11 +135,11 @@ d’admission
 414.212
 Art. 6 1La direction du pôle concerné décide de l'admission sur la base des
 dossiers d'inscription.
+2
+
 Conformément au règlement d’études, la direction du pôle peut soumettre les
 candidat-e-s à un entretien individuel, à un concours d’entrée ou à une période
 probatoire.
-2
-
 Capacité d’accueil
 et insuffisance du
 nombre de
@@ -160,11 +160,11 @@ Art. 8 1Les personnes en formation pouvant justifier de connaissances
 étendues dans une ou plusieurs branches figurant au programme
 d’enseignement peuvent être mises au bénéfice de dispenses accordées par la
 direction du pôle concerné.
+2
+
 Les personnes en formation au bénéfice d’une dispense de cours pour une ou
 plusieurs branches ont en principe l’obligation de subir les épreuves
 d’évaluation.
-2
-
 Équivalence
 
 Art. 9 Pour les personnes en formation qui peuvent se prévaloir de formations
@@ -180,16 +180,16 @@ Art. 10 1Chaque filière de formation satisfait aux exigences du PEC de la
 formation correspondante et de l’ordonnance du DEFR concernant les
 conditions minimales de reconnaissance des filières de formation et des études
 postdiplômes des écoles supérieures (OCM ES).
+2
+
 Les contenus d’enseignement sont précisés dans des référentiels spécifiques
 à chaque filière.
-2
+3
 
 Les contenus d’enseignement sont réexaminés périodiquement et sont adaptés
 afin de suivre les évolutions de la profession et de la formation. Une fois adaptés,
 les contenus d’enseignement sont applicables immédiatement à toutes les
 personnes en formation.
-3
-
 Forme de
 l’enseignement
 
@@ -249,17 +249,17 @@ ou de travaux personnels.
 
 Les épreuves écrites, les épreuves orales et les travaux personnels ont un
 caractère obligatoire.
+3
+
 La note 1.0 ou l’appréciation non-acquis est attribuée à toute épreuve écrite,
 orale ou travail personnel auquel les personnes en formation n'ont pas pris part
 et dont l'absence n'est pas justifiée.
-3
+4
 
 En cas d’absence annoncée, une épreuve de rattrapage peut être organisée
 par l'enseignant-e concerné-e, cas échéant, en dehors de l'horaire régulier des
 cours. La note de 1.0 ou l’appréciation non-acquis est attribuée, jusqu’au résultat
 obtenu à l’épreuve de rattrapage.
-4
-
 Notes et
 appréciations
 
@@ -342,28 +342,29 @@ durant la procédure de qualification, la direction peut prononcer l’une des
 mesures suivantes :
 a) l’exclusion de la session ;
 b) le refus de l’octroi du titre visé, en cas de manquements répétés.
+2
+
 Les personnes en formation exclues de la session selon l’alinéa 1, lettre a,
 peuvent se représenter selon les modalités fixées dans les règlements d’études,
 l’exclusion de la session valant échec.
-2
-
 Diplôme
 
 Art. 26 1Les personnes en formation qui ont rempli toutes les conditions de
 réussite, conformément au règlement d’études et au PEC y relatif, reçoivent le
 diplôme correspondant.
+2
+
 En cas d’échec, le règlement d’application de la loi sur la formation
 professionnelle, du 16 août 2006, est applicable.
-2
 
 Section 5 : Dispositions financières
 Frais
 
 Art. 27
 
-Les personnes en formation s’acquittent des frais suivants :
-
 1
+
+Les personnes en formation s’acquittent des frais suivants :
 
 a) la taxe d'inscription d’un montant de 150 francs ;
 b) l’écolage arrêté par le Conseil d’État ;
@@ -374,13 +375,14 @@ dans les règlements d’études.
 5
 
 414.212
+2
+
 Seules les personnes s’étant acquittées de leurs frais d’écolage sont autorisées
 à fréquenter les cours, la preuve du payement faisant foi.
-2
+3
 
 Toute annulation doit s’effectuer par écrit avant le premier jour du début du
 semestre. Tout semestre débuté est entièrement dû.
-3
 
 Section 6 : Dispositions finales
 Recours
@@ -392,7 +394,7 @@ directeur général-e du CPNE. La procédure est gratuite.
 
 Les décisions de la directrice ou du directeur général-e du CPNE peuvent faire
 l’objet d’un recours dans un délai de 30 jours auprès du Département de la
-formation, des finances et de la digitalisation.
+formation et des finances.
 3
 
 La loi sur la procédure et la juridiction administratives (LPJA), du 27 juin 19799),
@@ -423,8 +425,8 @@ neuchâteloise.
 La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
 attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
 (FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
-départements et de la chancellerie d'État, du 6 mars 2024 (FO 2024 N° 10), avec effet au 1er
-mars 2024
+départements et de la chancellerie d'État, du 27 mai 2025 (FO 2025 N° 23), avec effet
+immédiat.
 RSN 152.130
 
 414.212
