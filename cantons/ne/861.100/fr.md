@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "861.100"
 title: "Règlement d'application de la loi sur la prévention et la défense contre les incendies et les éléments naturels, ainsi que les secours"
 lang: "fr"
-version: "2021-05-25"
-source: "https://www.lexfind.ch/tolv/215585/fr"
+version: "2025-05-27"
+source: "https://www.lexfind.ch/tolv/254450/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10168"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ contre les incendies et les éléments naturels, ainsi que les
 secours (RALPDIENS)
 
 Etat au
-25 mai 2021
+27 mai 2025
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi sur la prévention et la défense contre les incendies et les éléments
@@ -93,14 +93,14 @@ CHAPITRE 2
 Autorité d'exécution
 Département
 
-Art. 45) Le Département de l’économie, de la sécurité et de la culture (ci-après:
-le DESC) est chargé de l'exécution de la loi en ce qui concerne les dispositions
-relatives à la défense contre les incendies et les éléments naturels ainsi que les
-secours; il peut à cet effet émettre des directives.
+Art. 45) Département de la sécurité, de la digitalisation et de la culture (DSDC)
+est chargé de l'exécution de la loi en ce qui concerne les dispositions relatives
+à la défense contre les incendies et les éléments naturels ainsi que les secours;
+il peut à cet effet émettre des directives.
 
 SSCM
 
-Art. 5 Le SSCM est l'organe d'exécution du DESC.
+Art. 5 Le SSCM est l'organe d'exécution du DSDC.
 
 CHAPITRE 3
 ECAP
@@ -133,9 +133,9 @@ Teneur selon A du 18 décembre 2019 (FO 2019 N° 51) avec effet au 1er janvier 2
 Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
 de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'État, du
 26 juillet 2013 (FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et
-l'organisation des départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21),
+l'organisation des départements et de la chancellerie d'État, du 27 mai 2025 (FO 2025 N° 23),
 avec effet immédiat.
-Teneur selon A du 18 décembre 2019 (FO 2019 N° 51) avec effet au 1 er janvier 2020
+Teneur selon A du 18 décembre 2019 (FO 2019 N° 51) avec effet au 1er janvier 2020
 
 861.100
 c) inspecter les services de défense contre les incendies et de secours internes
@@ -168,20 +168,21 @@ coordination;
 f) vérifier le respect des dispositions légales dans le domaine opérationnel,
 notamment en matière d'assurance, d'obligations et de responsabilité des
 intervenants.
+5
+
 L’inspecteur cantonal peut se faire assister d’inspecteurs suppléants. Ils sont
 nommés par l’ECAP après vérification des critères de qualification et
 d’indépendance.
-5
-
 Centre de
 formation
 
 Art. 77) 1L’ECAP est responsable de la gestion administrative, logistique et
 financière du Centre de formation destiné à la formation des sapeurs-pompiers
 et des astreints à la protection civile (ci-après: PCi).
+2
+
 Les prestations à la PCi font l’objet d’un contrat de prestations.
 
-2
 3
 
 L'ECAP organise tous les cours destinés aux sapeurs-pompiers volontaires et
@@ -205,9 +206,9 @@ des véhicules du service du feu.
 8)
 9)
 
-Teneur selon A du 18 décembre 2019 (FO 2019 N° 51) avec effet au 1 er janvier 2020
-Teneur selon A du 18 décembre 2019 (FO 2019 N° 51) avec effet au 1 er janvier 2020
-Teneur selon A du 18 décembre 2019 (FO 2019 N° 51) avec effet au 1 er janvier 2020
+Teneur selon A du 18 décembre 2019 (FO 2019 N° 51) avec effet au 1er janvier 2020
+Teneur selon A du 18 décembre 2019 (FO 2019 N° 51) avec effet au 1er janvier 2020
+Teneur selon A du 18 décembre 2019 (FO 2019 N° 51) avec effet au 1er janvier 2020
 
 3
 
@@ -275,7 +276,7 @@ sapeurs-pompiers selon les prescriptions légales et directives cantonales;
 
 4
 
-Teneur selon A du 18 décembre 2019 (FO 2019 N° 51) avec effet au 1 er janvier 2020
+Teneur selon A du 18 décembre 2019 (FO 2019 N° 51) avec effet au 1er janvier 2020
 
 861.100
 k) décider de l'organisation spatiale de la région notamment en fonction de
@@ -337,7 +338,7 @@ g) émettre, sur proposition de l’ECAP, des directives et des recommandations
 visant à harmoniser les pratiques des régions;
 11)
 
-Teneur selon A du 18 décembre 2019 (FO 2019 N° 51) avec effet au 1 er janvier 2020
+Teneur selon A du 18 décembre 2019 (FO 2019 N° 51) avec effet au 1er janvier 2020
 
 5
 
@@ -361,9 +362,10 @@ des travaux et les projets en cours.
 
 Il se réunit en principe une fois par mois, mais au minimum six fois par an, à la
 demande de l’inspecteur cantonal ou d’au moins deux de ses membres.
+3
+
 La présidence est assumée par l’inspecteur cantonal.
 
-3
 4
 
 En cas de désaccord, la COSTRADIS peut être appelée à trancher.
@@ -411,17 +413,17 @@ La présidence est assumée par le responsable du centre de formation.
 12)
 
 Introduit par A du 18 décembre 2019 (FO 2019 N° 51) avec effet au 1 er janvier 2020
-Teneur selon A du 18 décembre 2019 (FO 2019 N° 51) avec effet au 1 er janvier 2020
+Teneur selon A du 18 décembre 2019 (FO 2019 N° 51) avec effet au 1er janvier 2020
 14) Teneur selon A du 18 décembre 2019 (FO 2019 N° 51) avec effet au 1 er janvier 2020
 13)
 
 6
 
 861.100
-La commission est réunie à la demande de son président, d’au moins deux de
-ses membres ou du bureau permanent.
 3
 
+La commission est réunie à la demande de son président, d’au moins deux de
+ses membres ou du bureau permanent.
 4
 
 Ses attributions sont notamment les suivantes:
@@ -466,10 +468,10 @@ DPS
 
 Art. 2016) 1Les DPS sont constituées de sapeurs-pompiers dûment formés et
 équipés, intervenant en priorité dans le périmètre de leur secteur.
-Sur la base de l’analyse de risques et du standard de sécurité cantonal, les
-représentants de la région et l’ECAP déterminent la localisation des DPS.
 2
 
+Sur la base de l’analyse de risques et du standard de sécurité cantonal, les
+représentants de la région et l’ECAP déterminent la localisation des DPS.
 3
 
 Les DPS sont classés en catégories en fonction des missions qui leur sont
@@ -483,8 +485,8 @@ du standard de sécurité cantonal en matière de défense contre les incendies.
 
 15)
 
-Teneur selon A du 18 décembre 2019 (FO 2019 N° 51) avec effet au 1 er janvier 2020
-Teneur selon A du 18 décembre 2019 (FO 2019 N° 51) avec effet au 1 er janvier 2020
+Teneur selon A du 18 décembre 2019 (FO 2019 N° 51) avec effet au 1er janvier 2020
+Teneur selon A du 18 décembre 2019 (FO 2019 N° 51) avec effet au 1er janvier 2020
 17) Teneur selon A du 18 décembre 2019 (FO 2019 N° 51) avec effet au 1 er janvier 2020
 16)
 
@@ -493,20 +495,20 @@ Teneur selon A du 18 décembre 2019 (FO 2019 N° 51) avec effet au 1 er janvier 
 861.100
 Dans cette éventualité, les conditions de première intervention sont spécifiées
 dans un contrat de prestations conclu entre les régions en accord avec l’ECAP.
+2
+
 Une région peut étendre son espace d’intervention à un territoire limitrophe
 avec l'accord des autorités compétentes et dans le respect des accords
 internationaux et intercantonaux. Le contrat de prestations réglant cette
 collaboration est soumis à l'ECAP avant d'être approuvé par le Conseil d’État.
-2
-
 3
 
 Les corps de SPP interviennent dans leur périmètre d'intervention et en soutien
 pour le reste de la région.
-Ils interviennent en renfort dans les régions qui n’ont pas de corps de SPP
-contre le versement d’une indemnité fixée par arrêté du Conseil d’État.
 4
 
+Ils interviennent en renfort dans les régions qui n’ont pas de corps de SPP
+contre le versement d’une indemnité fixée par arrêté du Conseil d’État.
 Commandement
 
 Art. 2218) 1Le commandant dirige la région et répond de l’aptitude à
@@ -517,10 +519,10 @@ déléguer certaines de ses tâches, notamment à son adjoint.
 
 Un chef et son remplaçant sont désignés pour chaque DPS.
 
-Un cadre peut remplir plusieurs fonctions, pour autant qu’il ait les compétences
-requises.
 3
 
+Un cadre peut remplir plusieurs fonctions, pour autant qu’il ait les compétences
+requises.
 4
 
 Dans les régions dotées d'un corps de SPP, le commandant de la région est
@@ -562,24 +564,24 @@ entreposés de manière à être toujours opérationnels.
 
 18)
 
-Teneur selon A du 18 décembre 2019 (FO 2019 N° 51) avec effet au 1 er janvier 2020
-Teneur selon A du 18 décembre 2019 (FO 2019 N° 51) avec effet au 1 er janvier 2020
+Teneur selon A du 18 décembre 2019 (FO 2019 N° 51) avec effet au 1er janvier 2020
+Teneur selon A du 18 décembre 2019 (FO 2019 N° 51) avec effet au 1er janvier 2020
 20) Teneur selon A du 18 décembre 2019 (FO 2019 N° 51) avec effet au 1 er janvier 2020
 19)
 
 8
 
 861.100
+3
+
 L'organe compétent de la région établit, en collaboration avec l’ECAP, le plan
 de renouvellement.
-3
+4
 
 Les régions doivent, en cas de besoin et avec l’accord de l’inspecteur cantonal,
 se prêter gracieusement et momentanément les véhicules et matériels
 indispensables au maintien de leur aptitude à l’engagement. Le cas échéant, les
 frais de réparation d’éventuels dégâts sont à la charge de l’emprunteur.
-4
-
 Obligations de
 service
 
@@ -612,10 +614,10 @@ Formation
 
 Art. 27 1Le commandant de la région veille à ce que le niveau de formation de
 l’effectif soit en adéquation avec les tâches confiées.
-Pour pouvoir être nommé à une fonction, l’intéressé doit avoir suivi les
-formations cantonales et/ou fédérales requises.
 2
 
+Pour pouvoir être nommé à une fonction, l’intéressé doit avoir suivi les
+formations cantonales et/ou fédérales requises.
 Exercices des
 sapeurs-pompiers
 volontaires
@@ -645,7 +647,7 @@ partenaires concernés par la typologie du sinistre.
 21)
 
 Introduit par A du 18 décembre 2019 (FO 2019 N° 51) avec effet au 1 er janvier 2020
-Teneur selon A du 18 décembre 2019 (FO 2019 N° 51) avec effet au 1 er janvier 2020
+Teneur selon A du 18 décembre 2019 (FO 2019 N° 51) avec effet au 1er janvier 2020
 23) Teneur selon A du 18 décembre 2019 (FO 2019 N° 51) avec effet au 1 er janvier 2020
 22)
 
@@ -661,11 +663,11 @@ la région ayant acquis les compétences nécessaires.
 
 En cas de sinistre de grande ampleur, nécessitant le soutien de sapeurspompiers professionnels, l’inspecteur cantonal peut décider de confier la
 conduite au chef d’intervention professionnel.
+3
+
 Lorsque le début de l’intervention est assuré par des pompiers d’entreprise,
 ceux-ci remettent le commandement au chef d’intervention de la région venue
 en soutien.
-3
-
 4
 
 La responsabilité d'évacuer un bâtiment, selon l'article 67 du présent règlement,
@@ -673,17 +675,17 @@ est de la compétence de l'exploitant, du responsable du service de défense
 contre les incendies et de secours interne ou de leurs délégués. L'évacuation
 peut être suggérée à l'une de ces personnes par le chef d'intervention ou par la
 police. A défaut, elle est ordonnée par ces derniers.
+5
+
 Si nécessaire, l’inspecteur cantonal ou son suppléant peut confier la conduite
 de l’intervention à un autre chef.
-5
+6
 
 Le chef d’intervention veille à ce qu’il ne soit pas causé inutilement ou
 intentionnellement des dégâts et à éviter toute destruction ou démolition qui ne
 serait pas nécessaire. Il s’efforce en outre de préserver et de faire préserver
 toutes les preuves et les indices nécessaires aux besoins d’une éventuelle
 enquête; il ordonne à cet effet toute mesure utile.
-6
-
 7
 
 Au terme de l'intervention, le chef d'intervention établit dans les 48 heures un
@@ -692,10 +694,11 @@ rapport qui est tenu à la disposition de l'inspecteur cantonal.
 
 Les dispositions cantonales en matière de protection de la population sont
 réservées.
+9
+
 Si le sinistre nécessite l’engagement de plusieurs partenaires et/ou si
 l’intervention est supposée durer, le chef d’intervention est tenu de faire appel
 au poste de commandement cantonal.
-9
 
 CHAPITRE 7
 Sapeurs-pompiers professionnels (SPP)25)
@@ -713,10 +716,10 @@ L'ECAP est consulté dans le processus d'élaboration de la convention.
 
 Le Conseil d'Etat tranche en cas de désaccord.
 
-Le CMS s’organise pour assurer le renfort de lutte contre les incendies et les
-éléments naturels dans l’ensemble du canton.
 4
 
+Le CMS s’organise pour assurer le renfort de lutte contre les incendies et les
+éléments naturels dans l’ensemble du canton.
 5
 
 Les dotations de véhicules et matériels spécifiques aux missions de secours,
@@ -725,26 +728,26 @@ commission stratégique.
 
 24)
 
-Teneur selon A du 18 décembre 2019 (FO 2019 N° 51) avec effet au 1 er janvier 2020
-Teneur selon A du 18 décembre 2019 (FO 2019 N° 51) avec effet au 1 er janvier 2020
+Teneur selon A du 18 décembre 2019 (FO 2019 N° 51) avec effet au 1er janvier 2020
+Teneur selon A du 18 décembre 2019 (FO 2019 N° 51) avec effet au 1er janvier 2020
 26) Teneur selon A du 18 décembre 2019 (FO 2019 N° 51) avec effet au 1 er janvier 2020
 25)
 
 10
 
 861.100
+6
+
 Le CMS met à disposition de l’ensemble du canton les effectifs nécessaires au
 respect du standard de sécurité cantonal des missions de secours, sur la base
 d'un contrat de prestations avec l'ECAP ratifié par le Conseil d'Etat.
-6
+7
 
 Les missions de secours sont attribuées par l’ECAP au CMS qui s’organise
 pour les exécuter et qui peut associer à leur exécution des sapeurs-pompiers
 volontaires. D’éventuelles collaborations avec d’autres DPS font l’objet de
 contrats de prestations soumis pour préavis de l’ECAP et approuvés par le
 Conseil d’Etat.
-7
-
 8
 
 Le CMS assume la formation spécifique des sapeurs-pompiers volontaires
@@ -779,13 +782,13 @@ de l’ECAP).
 
 Les acquisitions qui ne respectent pas ou partiellement les directives ne sont
 pas subventionnées.
+3
+
 Au cas où le coût standard prévisionnel par unité de risque d’une région est
 sensiblement supérieur à celui des autres alors que la région a pris toutes les
 mesures de rationalisation recommandées, un subside supplémentaire peut être
 accordé temporairement en contrepartie de prestations offertes par la région
 et/ou subsidiairement une subvention extraordinaire.
-3
-
 4
 
 Les contributions des assureurs privés de biens mobiliers, encaissées par
@@ -806,13 +809,13 @@ coût identique par unité de risque.
 L'ECAP calcule chaque année les unités de risque de chaque commune sur la
 base des valeurs assurées, des primes de risque, du nombre d'habitants et du
 nombre d'emplois.
-Les coûts effectifs mis à charge d’une commune extérieure au canton sont
-calculés hors subventions:
 3
 
+Les coûts effectifs mis à charge d’une commune extérieure au canton sont
+calculés hors subventions:
 27)
 
-Teneur selon A du 18 décembre 2019 (FO 2019 N° 51) avec effet au 1 er janvier 2020
+Teneur selon A du 18 décembre 2019 (FO 2019 N° 51) avec effet au 1er janvier 2020
 
 11
 
@@ -830,9 +833,9 @@ secours
 Art. 3528)
 secours.
 
-L’ECAP gère le fonds nécessaire au financement des missions de
-
 1
+
+L’ECAP gère le fonds nécessaire au financement des missions de
 
 2
 
@@ -840,10 +843,10 @@ Le fonds est alimenté par les contributions des communes neuchâteloises ainsi
 que, le cas échéant, par celles des communes ou collectivités limitrophes en
 fonction de leur nombre d'habitants, par les recettes des facturations aux tiers
 et par les subventions spécifiques à ces missions.
-L’ECAP est chargé de déterminer le coût net annuel des missions de secours
-et de le facturer aux communes. Cette contribution est perçue par l'ECAP.
 3
 
+L’ECAP est chargé de déterminer le coût net annuel des missions de secours
+et de le facturer aux communes. Cette contribution est perçue par l'ECAP.
 4
 
 La fortune du fonds sert à atténuer les variations de la contribution des
@@ -893,8 +896,8 @@ intégrantes
 
 12
 
-Teneur selon A du 18 décembre 2019 (FO 2019 N° 51) avec effet au 1 er janvier 2020
-Teneur selon A du 18 décembre 2019 (FO 2019 N° 51) avec effet au 1 er janvier 2020
+Teneur selon A du 18 décembre 2019 (FO 2019 N° 51) avec effet au 1er janvier 2020
+Teneur selon A du 18 décembre 2019 (FO 2019 N° 51) avec effet au 1er janvier 2020
 
 861.100
 Art. 3730) 1Il incombe à l'Etat de veiller au respect des dispositions fédérales en
@@ -923,10 +926,10 @@ la base des unités de risque. Le forfait, calculé par l'ECAP et ratifié par l
 d'Etat, permet de participer aux charges de personnel liées au temps
 d’intervention, de formation, d’exercices et d’attente ainsi qu’aux charges
 inhérentes aux locaux, véhicules et matériels des deux corps de SPP.
-Le CMS attribue les secteurs d’intervention et répartit les montants perçus au
-titre des renforts.
 2
 
+Le CMS attribue les secteurs d’intervention et répartit les montants perçus au
+titre des renforts.
 Frais d’intervention Art. 3932)
 feu et inondations
 
@@ -934,9 +937,10 @@ feu et inondations
 
 Abrogé.
 
+2
+
 Les frais d’intervention facturables sont calculés sur la base du tarif arrêté par
 le Conseil d’Etat.
-2
 
 Tarif cantonal
 
@@ -961,8 +965,8 @@ a) le coût annuel brut d’exploitation à charge des cantons et communes;
 
 30)
 
-Teneur selon A du 18 décembre 2019 (FO 2019 N° 51) avec effet au 1 er janvier 2020
-Teneur selon A du 18 décembre 2019 (FO 2019 N° 51) avec effet au 1 er janvier 2020
+Teneur selon A du 18 décembre 2019 (FO 2019 N° 51) avec effet au 1er janvier 2020
+Teneur selon A du 18 décembre 2019 (FO 2019 N° 51) avec effet au 1er janvier 2020
 32) Teneur selon A du 18 décembre 2019 (FO 2019 N° 51) avec effet au 1 er janvier 2020
 33) Teneur selon A du 18 décembre 2019 (FO 2019 N° 51) avec effet au 1 er janvier 2020
 31)
@@ -975,20 +979,20 @@ calculé sur une moyenne mobile de 10 ans.
 Ces coûts sont rapportés à une valeur composite, appelée facteur de
 défense, constituée de l'effectif de la population et de deux fois l'effectif des
 emplois du canton.
+2
+
 L’ECAP compare les coûts unitaires des mêmes missions que celles comprises
 dans l’indicateur de référence et donne les instructions aux communes pour que
 leurs coûts soient comptabilisés dans les bonnes rubriques comptables.
-2
-
 3
 
 Les frais d'intervention ne doivent, dans la mesure où la comptabilité des
 communes et les données issues des autres cantons le permettent, pas être pris
 en considération dans les comparaisons.
-L’indicateur est calculé chaque année, l’objectif est de tenir les coûts du canton
-proche de la moyenne des coûts des autres cantons.
 4
 
+L’indicateur est calculé chaque année, l’objectif est de tenir les coûts du canton
+proche de la moyenne des coûts des autres cantons.
 Tableau de bord
 
 Art. 4234) L’ECAP élabore tous les ans un tableau de bord permettant de juger
@@ -1002,7 +1006,7 @@ CHAPITRE PREMIER
 Autorité d'exécution et organisation
 Département
 
-Art. 43 1Le DESC est chargé de l'exécution de la loi. A cet effet, il peut émettre
+Art. 43 1Le DSDC est chargé de l'exécution de la loi. A cet effet, il peut émettre
 des directives.
 2Outre les tâches incombant aux communes, il confie l'exécution des tâches en
 
@@ -1029,8 +1033,8 @@ d) analyser et préaviser les demandes de permis de construire concernées par
 la problématique des dangers naturels dans le cadre des préavis des services
 34)
 
-Teneur selon A du 18 décembre 2019 (FO 2019 N° 51) avec effet au 1 er janvier 2020
-Teneur selon A du 18 décembre 2019 (FO 2019 N° 51) avec effet au 1 er janvier 2020
+Teneur selon A du 18 décembre 2019 (FO 2019 N° 51) avec effet au 1er janvier 2020
+Teneur selon A du 18 décembre 2019 (FO 2019 N° 51) avec effet au 1er janvier 2020
 36) Teneur selon A du 18 décembre 2019 (FO 2019 N° 51) avec effet au 1 er janvier 2020
 35)
 
@@ -1088,7 +1092,7 @@ lui confèrent la LPDIENS et ses dispositions d'exécution.
 38)
 
 RSN 720.0
-Teneur selon A du 18 décembre 2019 (FO 2019 N° 51) avec effet au 1 er janvier 2020
+Teneur selon A du 18 décembre 2019 (FO 2019 N° 51) avec effet au 1er janvier 2020
 
 15
 
@@ -1097,7 +1101,8 @@ CHAPITRE 2
 Mesures de prévention
 Mesures de
 Art. 4739 1La prévention contre les incendies et les dangers dus aux éléments
-prévention contre naturels comprend notamment les mesures sur le plan de la construction, de la
+prévention contre
+naturels comprend notamment les mesures sur le plan de la construction, de la
 les incendies et les
 technique, de l'exploitation, de l’entretien et de l'organisation.
 dangers dus aux
@@ -1139,19 +1144,19 @@ d'application
 
 Art. 4841) 1Les mesures de prévention s'appliquent aux bâtiments nouveaux et
 existants.
+2
+
 Elles s’appliquent également en cas de transformation, d’agrandissement ou
 de changement d’affectation ou lorsque le danger est particulièrement important
 pour les personnes.
-2
-
 3Doivent être surveillés spécialement les installations de chauffage ainsi que
 
 leurs conduits d’évacuation, les installations électriques, les établissements et
 les locaux présentant des risques spéciaux ou une exposition particulière aux
 39)
 
-Teneur selon A du 18 décembre 2019 (FO 2019 N° 51) avec effet au 1 er janvier 2020
-Introduit par A du 18 décembre 2019 (FO 2019 N° 51) avec effet au 1er janvier 2020
+Teneur selon A du 18 décembre 2019 (FO 2019 N° 51) avec effet au 1er janvier 2020
+Introduit par A du 18 décembre 2019 (FO 2019 N° 51) avec effet au 1 er janvier 2020
 41) Teneur selon A du 18 décembre 2019 (FO 2019 N° 51) avec effet au 1 er janvier 2020
 40)
 
@@ -1213,11 +1218,11 @@ des communes.
 Les dispositions en matière de sécurité au travail, de protection de la santé, de
 l'environnement et des eaux demeurent réservées, de même que celles relatives
 à la prévention des dangers dus aux éléments naturels.
+Recommandations Art. 5046)
+
 Les recommandations en principe émises par l’AEAI et l’ECAP font
 l'objet de publications spécifiques; elles peuvent être consultées auprès de
 l’ECAP.
-
-Recommandations Art. 5046)
 
 Etablissements à
 risques:
@@ -1231,7 +1236,7 @@ centrales de distribution, les ateliers d’entretien de véhicules, les bâtime
 42)
 
 Introduit par A du 18 décembre 2019 (FO 2019 N° 51) avec effet au 1 er janvier 2020
-Introduit par A du 18 décembre 2019 (FO 2019 N° 51) avec effet au 1er janvier 2020
+Introduit par A du 18 décembre 2019 (FO 2019 N° 51) avec effet au 1 er janvier 2020
 44) Introduit par A du 18 décembre 2019 (FO 2019 N° 51) avec effet au 1 er janvier 2020
 45) Teneur selon A du 18 décembre 2019 (FO 2019 N° 51) avec effet au 1 er janvier 2020
 46) Teneur selon A du 18 décembre 2019 (FO 2019 N° 51) avec effet au 1er janvier 2020
@@ -1247,13 +1252,13 @@ les industries présentant des risques particuliers (traitement des déchets,
 fonderie, trempe, traitement de surfaces, galvanoplastie, zinguerie, chimie), les
 dépôts de produits ou matières combustibles, inflammables ou explosibles, les
 charpenteries et scieries ainsi que les séchoirs à herbe ou à bois.
+2
+
 Lorsqu’il s’agit d'établissements présentant des risques particuliers en fonction
 de leur affectation, de leur contenu ou du nombre d'occupants tels que ceux
 définis à l'alinéa 1, l'autorité communale exige du propriétaire ou de l’exploitant
 qu’il prenne, au besoin et à ses frais, toutes les mesures utiles de prévention et
 de défense contre les incendies et les dangers dus aux éléments naturels.
-2
-
 3
 
 Le personnel desdits établissements doit connaître la manipulation des
@@ -1333,12 +1338,12 @@ Art. 5550) 1Les bâtiments sont en principe visités par la commission de police
 du feu de la commune en cours et à la fin des travaux ou à la suite d’un
 changement d’affectation lorsque la nouvelle activité présente des risques plus
 importants.
+2
+
 Le propriétaire d’un bâtiment qui a fait l’objet d’exigences de prévention
 spécifiques doit pouvoir fournir à l’autorité communale l’ensemble des
 attestations certifiant que les mesures de prévention ont été réalisées
 conformément à ses exigences.
-2
-
 3
 
 Les établissements à risque au sens de l'article 51 du présent règlement, ainsi
@@ -1363,16 +1368,16 @@ par l’ECAP. Elles peuvent être appelées à participer aux coûts de maintena
 et d’exploitation de ce système de gestion.
 Art. 56a52)
 
-L’inspection aura lieu, en principe selon les périodicités suivantes:
-
 1
+
+L’inspection aura lieu, en principe selon les périodicités suivantes:
 
 a) tous les 5 ans pour les bâtiments à risque d’incendie élevé;
 b) tous les 10 ans pour les bâtiments à risque d’incendie modéré.
-L’ECAP précise par voie de directives les différentes catégories de risques en
-se basant sur les prescriptions de protection incendie de l’AEAI.
 2
 
+L’ECAP précise par voie de directives les différentes catégories de risques en
+se basant sur les prescriptions de protection incendie de l’AEAI.
 IV. Convention
 1. Principe
 
@@ -1399,9 +1404,9 @@ de la prévention est soumise pour approbation à l’ECAP.
 
 50)
 
-Teneur selon A du 18 décembre 2019 (FO 2019 N° 51) avec effet au 1 er janvier 2020
-Teneur selon A du 18 décembre 2019 (FO 2019 N° 51) avec effet au 1 er janvier 2020
-52) Introduit par A du 18 décembre 2019 (FO 2019 N° 51) avec effet au 1er janvier 2020
+Teneur selon A du 18 décembre 2019 (FO 2019 N° 51) avec effet au 1er janvier 2020
+Teneur selon A du 18 décembre 2019 (FO 2019 N° 51) avec effet au 1er janvier 2020
+52) Introduit par A du 18 décembre 2019 (FO 2019 N° 51) avec effet au 1 er janvier 2020
 53) Teneur selon A du 18 décembre 2019 (FO 2019 N° 51) avec effet au 1 er janvier 2020
 54) Teneur selon A du 18 décembre 2019 (FO 2019 N° 51) avec effet au 1 er janvier 2020
 51)
@@ -1434,14 +1439,11 @@ Art. 61 1Il est interdit de faire des feux découverts sur les places publiques,
 dans les rues, cours, allées et jardins à moins de 10 mètres de distance d'un
 bâtiment en pierre et de 30 mètres d'un bâtiment en bois.
 2Les feux doivent être surveillés jusqu'à complète extinction.
+3
 
 Les dispositions légales relatives à la protection de l’environnement sont
 réservées.
-3
-
 Art. 6256)
-1Il est interdit d’habiter dans les granges ou dans les galetas.
-
 Chambres
 dans les
 granges et
@@ -1491,6 +1493,8 @@ Art. 6760) 1Les plans d’évacuation sont obligatoires dans les locaux à risqu
 sens de l’article 51 et dans tout autre bâtiment désigné par l’autorité communale.
 
 2.
+
+1Il est interdit d’habiter dans les granges ou dans les galetas.
 
 2Une chambre habitable, contiguë à un galetas ou à une grange, doit accéder à
 
@@ -1547,9 +1551,9 @@ recouverts.
 4A défaut, l'autorité communale fera procéder au démontage des doublages ou
 
 autres revêtements, aux frais de l'installateur.
-Avant la mise en service, l’installateur contrôle les conduits.
-
 5
+
+Avant la mise en service, l’installateur contrôle les conduits.
 
 Art. 68a62) Au terme des travaux, l’installateur établit un procès-verbal de
 réception sur la base du formulaire fournit par l’ECAP et le fait contresigner par
@@ -1677,8 +1681,8 @@ concept de sécurité incendie soumis à l’autorité communale. Il doit orient
 65)
 
 Abrogé par A du 18 décembre 2019 (FO 2019 N° 51) avec effet au 1 er janvier 2020
-Teneur selon A du 18 décembre 2019 (FO 2019 N° 51) avec effet au 1 er janvier 2020
-67) Teneur selon A du 18 décembre 2019 (FO 2019 N° 51) avec effet au 1er janvier 2020
+Teneur selon A du 18 décembre 2019 (FO 2019 N° 51) avec effet au 1er janvier 2020
+67) Teneur selon A du 18 décembre 2019 (FO 2019 N° 51) avec effet au 1 er janvier 2020
 66)
 
 22
@@ -1767,9 +1771,9 @@ inflammables, combustibles ou explosibles, ainsi que les propriétaires
 d'installations avec colonnes de distribution doivent être assurés contre le risque
 68)
 
-Teneur selon A du 18 décembre 2019 (FO 2019 N° 51) avec effet au 1 er janvier 2020
-Teneur selon A du 18 décembre 2019 (FO 2019 N° 51) avec effet au 1 er janvier 2020
-70) Teneur selon A du 18 décembre 2019 (FO 2019 N° 51) avec effet au 1er janvier 2020
+Teneur selon A du 18 décembre 2019 (FO 2019 N° 51) avec effet au 1er janvier 2020
+Teneur selon A du 18 décembre 2019 (FO 2019 N° 51) avec effet au 1er janvier 2020
+70) Teneur selon A du 18 décembre 2019 (FO 2019 N° 51) avec effet au 1 er janvier 2020
 71) Teneur selon A du 18 décembre 2019 (FO 2019 N° 51) avec effet au 1 er janvier 2020
 69)
 
@@ -1853,11 +1857,10 @@ a) l'interdiction prévue au premier alinéa;
 b) que le sapin doit être placé de manière à ne pas se trouver proche d'une
 source de chaleur;
 c) que le tronc du sapin devra être plongé dans l'eau en permanence.
-
 72)
 
 Abrogé par A du 18 décembre 2019 (FO 2019 N° 51) avec effet au 1 er janvier 2020
-Teneur selon A du 18 décembre 2019 (FO 2019 N° 51) avec effet au 1 er janvier 2020
+Teneur selon A du 18 décembre 2019 (FO 2019 N° 51) avec effet au 1er janvier 2020
 74) Teneur selon A du 18 décembre 2019 (FO 2019 N° 51) avec effet au 1 er janvier 2020
 75) Teneur selon A du 18 décembre 2019 (FO 2019 N° 51) avec effet au 1 er janvier 2020
 73)
@@ -1879,12 +1882,12 @@ Art. 92 1En cas de dangers élevés pour les personnes, les animaux et les
 biens, notamment de chutes de pierres, de glissement de terrain ou
 d’inondation, le propriétaire a l’obligation de prendre les mesures adéquates de
 prévention. Les articles 28 à 36 de la LPDIENS sont applicables.
+2
+
 Les dispositions de la loi sur l’aménagement du territoire (LCAT), du 2 octobre
 199176) et son règlement d’application (RELCAT) du 16 octobre 199677), de la loi
 sur les constructions (LConstr.) et son règlement d’application (RELConstr.), du
 16 octobre 199678) ainsi que des règlements communaux sont réservées.
-2
-
 Arbres à proximité
 des constructions
 
@@ -1894,7 +1897,7 @@ spécifiques de la loi sur les forêts sont réservées.
 
 TITRE III
 Voies de recours
-Art. 94 1Le Département de l’économie, de la sécurité et de la culture est
+Art. 94 1Le Département de la sécurité, de la digitalisation et de la culture est
 l'autorité de recours au sens de l'article 43 LPDIENS.
 
 TITRE IV
@@ -1918,17 +1921,17 @@ dans la moyenne suisse d’ici à 2018, toutes choses restant égales par ailleu
 
 Le calcul du coût prévisionnel des missions de secours est établi pour la
 première fois pour l'année 2014.
+5
+
 Jusqu’à la mise en place de la solution cantonale prévue à l’article 56, alinéa 3
 du présent règlement, les communes continuent de transmettre le rapport sur
 les activités de la commission de police du feu selon l’article 60.
-5
-
 76)
 
 RSN 701.0
 RSN 701.02
 78) RSN 720.1
-79) Teneur selon A du 18 décembre 2019 (FO 2019 N° 51) avec effet au 1er janvier 2020
+79) Teneur selon A du 18 décembre 2019 (FO 2019 N° 51) avec effet au 1 er janvier 2020
 77)
 
 25
@@ -1966,6 +1969,7 @@ h) arrêté concernant les indemnités versées lors des cours pour sapeurspompi
 i) arrêté concernant l'allocation temporaire et extraordinaire de subsides aux
 communes pour l'acquisition des manteaux et des pantalons de protection
 contre le feu, du 25 mai 199888) (RSN 864.104.3).
+
 Entrée en vigueur
 et publication
 
