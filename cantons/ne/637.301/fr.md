@@ -3,120 +3,94 @@ jurisdiction: "NE"
 number: "637.301"
 title: "Arrêté d'exécution des prescriptions fédérales sur l'impôt anticipé"
 lang: "fr"
-version: "2024-03-01"
-source: "https://www.lexfind.ch/tolv/238661/fr"
+version: "2025-05-27"
+source: "https://rsn.ne.ch/DATA/program/books/rsne/htm/637.301.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10952"
-format: "pdf"
+format: "portal-html"
 ---
 
-637.301
-3
-février
-1967
+3 février 1967
 
-Arrêté
-d'exécution des prescriptions fédérales sur l'impôt
+Arrêté d'exécution des prescriptions fédérales sur l'impôt
+
 anticipé
 
-Etat au
-1er mars 2024
+[^1]
+
+Etat au 27 mai 2025
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi fédérale sur l'impôt anticipé, du 13 octobre 19651);
-vu l'ordonnance d'exécution de la loi fédérale sur l'impôt anticipé, du 19
-décembre 19662);
-vu le décret du Grand Conseil concernant l'exécution des prescriptions fédérales
-sur l'impôt anticipé, du 12 décembre 19663);
+
+vu la loi fédérale sur l'impôt anticipé, du 13 octobre 1965[^2];
+
+vu l'ordonnance d'exécution de la loi fédérale sur l'impôt anticipé, du 19 décembre 1966[^3];
+
+vu le décret du Grand Conseil concernant l'exécution des prescriptions fédérales sur l'impôt anticipé, du 12 décembre 1966[^4];
+
 sur la proposition du conseiller d'Etat, chef du département des Finances,
+
 arrête:
 
-Article premier4) Toutes les opérations relatives à l'impôt anticipé sont
-effectuées sous la direction et la surveillance du chef du Département de la
-formation, des finances et de la digitalisation (ci-après: le département).
-Art. 2 1Le service chargé de recevoir les demandes en remboursement de
-l'impôt anticipé et de statuer sur ces demandes est l'office cantonal de l'impôt
-anticipé, qui est rattaché à l'administration cantonale des contributions.
-2
+###### Article premier[^5]
 
-Ledit office est chargé en outre d'adresser à la Confédération le relevé des
-montants d'impôt anticipé qu'il a remboursés.
-Art. 35) 1Toute décision rendue sur réclamation par l'office cantonal de l'impôt
-anticipé peut, dans le délai et dans les formes prévus par les prescriptions
-fédérales, faire l'objet d'un recours au Tribunal cantonal.
-2
+Toutes les opérations relatives à l'impôt anticipé sont effectuées sous la direction et la surveillance du chef du Département de la formation et des finances (ci-après: le département).
 
-Lorsque la décision de remboursement est liée à une décision de taxation, la
-procédure de réclamation et de recours est réglée, sous réserve de l'article 54,
-alinéas 2 à 6, de la loi fédérale sur l'impôt anticipé, du 13 octobre 1965, d'après
-les prescriptions cantonales applicables en matière de contestation de la
-taxation.
-Art. 4 Le département est compétent pour attaquer devant le Tribunal fédéral,
-par la voie de la demande de droit administratif, les réductions provisoires,
-RLN III 808
-1) RS 642.21
-2) RS 642.211
-3) RSN 637.30
-4) La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
-(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
-départements et de la chancellerie d'État, du 6 mars 2024 (FO 2024 N° 10), avec effet au 1er
-mars 2024
-5) Teneur selon A du 27 juin 1980 (RLN VII 699) et A du 22 décembre 2010 (FO 2010 N° 51)
-avec effet au 1er janvier 2011
+###### Art. 2
 
-1
+<sup>1</sup> Le service chargé de recevoir les demandes en remboursement de l'impôt anticipé et de statuer sur ces demandes est l'office cantonal de l'impôt anticipé, qui est rattaché à l'administration cantonale des contributions.
 
-637.301
-ordonnées par l'Administration fédérale des contributions, des montants
-réclamés à la Confédération par l'office cantonal de l'impôt anticipé à titre de
-restitution de l'impôt remboursé à un contribuable.
-Art. 5 Les articles 137 et 138 de la loi cantonale sur les contributions directes,
-du 9 juin 19646), règlent la procédure selon laquelle sont infligées les amendes
-pour inobservation des prescriptions d'ordre.
-Art. 6 1Toute demande en révision et toute demande tendant à la rectification
-d'une erreur de calcul ou d'écriture doivent être adressées à l'autorité dont la
-décision est mise en cause.
-2
+<sup>2</sup> Ledit office est chargé en outre d'adresser à la Confédération le relevé des montants d'impôt anticipé qu'il a remboursés.
 
-La décision est rendue par cette autorité et peut faire l'objet, le cas échéant,
-d'une réclamation ou d'un recours conformément aux prescriptions en vigueur.
-Art. 77) 1L'impôt anticipé est imputé sur le montant de l'impôt direct cantonal et
-sur celui de la contribution aux charges sociales.
-2
+###### Art. 3[^6]
 
-Il est également imputé sur le montant de l'impôt direct communal et sur celui
-d'autres contributions communales éventuelles lorsque ces redevances sont
-perçues simultanément avec les impôts directs cantonaux sus-indiqués au
-moyen d'un bordereau unique.
-Art. 8 Si plusieurs personnes assujetties à l'impôt direct dans le canton ont fait,
-grâce à une mise commune, un gain de loterie ayant subi la déduction de l'impôt
-anticipé, le remboursement doit être demandé par chacun des participants au
-prorata de sa part au gain conformément aux dispositions de l'article 60, alinéa
-2, de l'ordonnance d'exécution de la loi fédérale sur l'impôt anticipé, du 19
-décembre 1966.
-Art. 9
+<sup>1</sup> Toute décision rendue sur réclamation par l'office cantonal de l'impôt anticipé peut, dans le délai et dans les formes prévus par les prescriptions fédérales, faire l'objet d'un recours au Tribunal cantonal.
 
-1
+<sup>2</sup> Lorsque la décision de remboursement est liée à une décision de taxation, la procédure de réclamation et de recours est réglée, sous réserve de l'article 54, alinéas 2 à 6, de la loi fédérale sur l'impôt anticipé, du 13 octobre 1965, d'après les prescriptions cantonales applicables en matière de contestation de la taxation.
 
-Le présent arrêté entre en vigueur avec effet au 1er janvier 1967.
+###### Art. 4
 
-2
+Le département est compétent pour attaquer devant le Tribunal fédéral, par la voie de la demande de droit administratif, les réductions provisoires, ordonnées par l'Administration fédérale des contributions, des montants réclamés à la Confédération par l'office cantonal de l'impôt anticipé à titre de restitution de l'impôt remboursé à un contribuable.
 
-Il abroge à partir de cette date:
+###### Art. 5
 
-1. l'arrêté d'exécution de l'arrêté du Conseil fédéral du 1er septembre 1943
-instituant un impôt anticipé, du 28 décembre 1943;
-2. toute autre disposition contraire.
-Art. 10 Le département est chargé de l'exécution du présent arrêté qui sera
-publié dans la Feuille officielle et inséré au Recueil de la législation
-neuchâteloise dès qu'il aura été approuvé par le Conseil fédéral.
+Les articles 137 et 138 de la loi cantonale sur les contributions directes, du 9 juin 1964[^7], règlent la procédure selon laquelle sont infligées les amendes pour inobservation des prescriptions d'ordre.
+
+###### Art. 6
+
+<sup>1</sup> Toute demande en révision et toute demande tendant à la rectification d'une erreur de calcul ou d'écriture doivent être adressées à l'autorité dont la décision est mise en cause.
+
+<sup>2</sup> La décision est rendue par cette autorité et peut faire l'objet, le cas échéant, d'une réclamation ou d'un recours conformément aux prescriptions en vigueur.
+
+###### Art. 7[^8]
+
+<sup>1</sup> L'impôt anticipé est imputé sur le montant de l'impôt direct cantonal et sur celui de la contribution aux charges sociales.
+
+<sup>2</sup> Il est également imputé sur le montant de l'impôt direct communal et sur celui d'autres contributions communales éventuelles lorsque ces redevances sont perçues simultanément avec les impôts directs cantonaux sus-indiqués au moyen d'un bordereau unique.
+
+###### Art. 8
+
+Si plusieurs personnes assujetties à l'impôt direct dans le canton ont fait, grâce à une mise commune, un gain de loterie ayant subi la déduction de l'impôt anticipé, le remboursement doit être demandé par chacun des participants au prorata de sa part au gain conformément aux dispositions de l'article 60, alinéa 2, de l'ordonnance d'exécution de la loi fédérale sur l'impôt anticipé, du 19 décembre 1966.
+
+###### Art. 9
+
+<sup>1</sup> Le présent arrêté entre en vigueur avec effet au 1<sup>er</sup> janvier 1967.
+
+<sup>2</sup> Il abroge à partir de cette date:
+
+- 1. l'arrêté d'exécution de l'arrêté du Conseil fédéral du 1<sup>er</sup> septembre 1943 instituant un impôt anticipé, du 28 décembre 1943;
+- 2. toute autre disposition contraire.
+
+###### Art. 10
+
+Le département est chargé de l'exécution du présent arrêté qui sera publié dans la Feuille officielle et inséré au Recueil de la législation neuchâteloise dès qu'il aura été approuvé par le Conseil fédéral.
 
 Arrêté approuvé par le Conseil fédéral le 13 mai 1967.
 
-6)
-7)
-
-2
-
-RLN III 407; actuellement L du 21 mars 2000 (RSN 631.0)
-Teneur selon A du 8 mai 1985 avec effet au 1 er janvier 1985 (RLN XI 55)
+[^1]: RLN III 808
+[^2]: RS 642.21
+[^3]: RS 642.211
+[^4]: RSN 637.30
+[^5]: La désignation du département a été adaptée en application de l'article 12 de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'état, du 26 juillet 2013 (FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des départements et de la chancellerie d'état, du 27 mai 2025 (FO 2025 N° 23), avec effet immédiat.
+[^6]: Teneur selon A du 27 juin 1980 (RLN VII 699) et A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1<sup>er</sup> janvier 2011
+[^7]: RLN III 407; actuellement L du 21 mars 2000 (RSN 631.0)
+[^8]: Teneur selon A du 8 mai 1985 avec effet au 1<sup>er</sup> janvier 1985 (RLN XI 55)
