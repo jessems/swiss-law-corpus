@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "410.110"
 title: "Arrêté concernant le soutien immédiat et temporaire"
 lang: "fr"
-version: "2024-03-01"
-source: "https://www.lexfind.ch/tolv/238522/fr"
+version: "2025-05-27"
+source: "https://www.lexfind.ch/tolv/254288/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12495"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Arrêté
 concernant le soutien immédiat et temporaire
 
 État au
-1er mars 2024
+27 mai 2025
 
 Le Conseil d’État de la République et Canton de Neuchâtel,
 vu la Constitution de la République et Canton de Neuchâtel, du 24 septembre
@@ -43,13 +43,13 @@ Article premier 1Le temps qu’un projet pédagogique et/ou éducatif adapté à
 l’élève concerné soit mis en place, le soutien immédiat et temporaire (ci-après :
 SIT) est une mesure dite ordinaire qui permet de favoriser la scolarisation d’une élève présentant d’importantes difficultés d’intégration scolaire qui empêchent
 le déroulement de l’enseignement en classe.
+2
+
 Il s’applique aux élèves qui commencent leur scolarité obligatoire ou qui
 rejoignent le cycle 1. Exceptionnellement, il peut également être mis en place
 pour des élèves qui intègrent le cycle 2 ou 3 et qui sont en provenance d’un
 autre canton, de l’étranger, d’une école privée ou qui étaient scolarisé-e-s à
 domicile.
-2
-
 Durée
 de la mesure
 
@@ -73,21 +73,14 @@ FO 2017 No 27
 
 410.110
 Art. 38) Les conditions d’octroi et de reconnaissance du SIT sont définies par
-le Département de la formation, des finances et de la digitalisation (DFFD) (ciaprès : le département).
+le Département de la formation et des finances (ci-après : le département).
+1
+
 Personnel
 dispensant le SIT
 
 Art. 4
 
-1
-
-Le profil du personnel dispensant le SIT est défini par le département.
-
-2
-
-Son statut est régi par le droit communal. Dans le cas des écoles
-intercommunales, les règles en la matière sont édictées par l'autorité
-compétente.
 Participation
 financière de l’État
 
@@ -98,11 +91,20 @@ Financement
 
 Art. 6 1Un crédit-cadre de 200'000 francs est prévu pour le financement de la
 part cantonale du SIT.
+
+Le profil du personnel dispensant le SIT est défini par le département.
+
+2
+
+Son statut est régi par le droit communal. Dans le cas des écoles
+intercommunales, les règles en la matière sont édictées par l'autorité
+compétente.
+
+2
+
 Ce crédit est accordé pour une durée limitée courant jusqu’à l’entrée en vigueur
 des modifications légales introduites par le concept cantonal de pédagogie
 spécialisée.
-2
-
 Entrée en vigueur
 
 Art. 7 Le présent arrêté entre en vigueur à la rentrée scolaire d’août 2017.
@@ -119,5 +121,5 @@ législation neuchâteloise.
 La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
 attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
 (FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
-départements et de la chancellerie d'État, du 6 mars 2024 (FO 2024 N° 10), avec effet au 1er
-mars 2024
+départements et de la chancellerie d'État, du 27 mai 2025 (FO 2025 N° 23), avec effet
+immédiat.
