@@ -3,182 +3,112 @@ jurisdiction: "NE"
 number: "417.105"
 title: "Règlement du sport scolaire facultatif"
 lang: "fr"
-version: "2024-03-01"
-source: "https://www.lexfind.ch/tolv/238591/fr"
+version: "2025-05-27"
+source: "https://rsn.ne.ch/DATA/program/books/rsne/htm/417.105.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10002"
-format: "pdf"
+format: "portal-html"
 ---
 
-417.105
-7
-décembre
-1987
+7 décembre 1987
 
-Règlement
-du sport scolaire facultatif
+Règlement<br>du sport scolaire facultatif
 
-Etat au
-1er mars 2024
+[^1]
+
+Etat au<br>27 mai 2025
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi sur l'éducation physique et les sports, du 27 février 19731);
-sur la proposition du conseiller d'Etat, chef du département de l'Instruction
-publique,
+
+vu la loi sur l'éducation physique et les sports, du 27 février 1973[^2];
+
+sur la proposition du conseiller d'Etat, chef du département de l'Instruction publique,
+
 arrête:
 
-Définition
+###### Article premier Définition
 
-Article premier Le sport scolaire facultatif comprend les cours de branches
-sportives et les manifestations ou compétitions sportives organisés par l'école
-en dehors de l'horaire normal des leçons pour approfondir et compléter le
-programme ordinaire d'éducation physique.
+Le sport scolaire facultatif comprend les cours de branches sportives et les manifestations ou compétitions sportives organisés par l'école en dehors de l'horaire normal des leçons pour approfondir et compléter le programme ordinaire d'éducation physique.
 
-Champ
-d'application,
-introduction du
-sport scolaire
-facultatif
+###### Art. 2[^3] Champ d'application, introduction du sport scolaire facultatif
 
-Art. 22) 1Les activités relevant du sport scolaire facultatif peuvent être
-organisées dans tous les établissements d'enseignement public.
+<sup>1</sup> Les activités relevant du sport scolaire facultatif peuvent être organisées dans tous les établissements d'enseignement public.
 
-Participation
+<sup>2</sup> L'introduction du sport scolaire facultatif est proposée par les autorités scolaires communales voire intercommunales ou par les directions du secondaire 2 concernées.
 
-Art. 3 La participation de l'élève aux activités citées à l'article premier est
-facultative.
+###### Art. 3 Participation
 
-Autorisation
+La participation de l'élève aux activités citées à l'article premier est facultative.
 
-Art. 43) L'organisation d'activités relevant du sport scolaire facultatif doit être
-préalablement autorisée par le Département de la formation, des finances et de
-la digitalisation (ci-après: le département).
+###### Art. 4[^4] Autorisation
 
-Responsabilité et
-surveillance
+L'organisation d'activités relevant du sport scolaire facultatif doit être préalablement autorisée par le Département de la formation et des finances (ci-après: le département).
 
-Art. 54) La responsabilité et la surveillance de l'organisation des activités du
-sport scolaire facultatif incombent à l’autorité scolaire communale voire
-intercommunale ou par la direction du secondaire 2 concernée qui règle tous les
-problèmes pédagogiques et techniques avec le département.
+###### Art. 5[^5] Responsabilité et surveillance
 
-Conditions
-d'engagement des
-moniteurs/trices
+La responsabilité et la surveillance de l'organisation des activités du sport scolaire facultatif incombent à l’autorité scolaire communale voire intercommunale ou par la direction du secondaire 2 concernée qui règle tous les problèmes pédagogiques et techniques avec le département.
 
-Art. 6 1Afin d'assurer le bon déroulement des cours ou manifestations
-sportives, les responsables de l'organisation du sport scolaire facultatif
+###### Art. 6 Conditions d'engagement des moniteurs/trices
 
-2
+<sup>1</sup> Afin d'assurer le bon déroulement des cours ou manifestations sportives, les responsables de l'organisation du sport scolaire facultatif engagent, pour un nombre déterminé de leçons, de demi-journées ou de journées, des moniteurs et des monitrices qualifiés.
 
-L'introduction du sport scolaire facultatif est proposée par les autorités scolaires
-communales voire intercommunales ou par les directions du secondaire 2
-concernées.
+<sup>2</sup> Les activités du sport scolaire facultatif ne doivent pas figurer à l'horaire des leçons d'un enseignant.
 
-RLN XIII 146
-1) RSN 417.10
-2) Teneur selon A du 21 janvier 2019 (FO 2019 N° 4) avec effet au 25 janvier 2019
-3) La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
-(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
-départements et de la chancellerie d'État, du 6 mars 2024 (FO 2024 N° 10), avec effet au 1er
-mars 2024
-4) Teneur selon A du 21 janvier 2019 (FO 2019 N° 4) avec effet au 25 janvier 2019
+###### Art. 7 Contenu des activités
 
-1
+<sup>1</sup> Le sport scolaire facultatif doit être adapté à l'âge, au sexe et aux aptitudes des élèves. Il ne doit offrir aucune discipline sportive comportant des risques majeurs d'accident.
 
-417.105
-engagent, pour un nombre déterminé de leçons, de demi-journées ou de
-journées, des moniteurs et des monitrices qualifiés.
-2
+<sup>2</sup> Le département décide quelles disciplines et quelles matières d'enseignement l'école est autorisée à introduire.
 
-Les activités du sport scolaire facultatif ne doivent pas figurer à l'horaire des
-leçons d'un enseignant.
-Contenu des
-activités
+###### Art. 8 Installations, matériel
 
-Art. 7 1Le sport scolaire facultatif doit être adapté à l'âge, au sexe et aux
-aptitudes des élèves. Il ne doit offrir aucune discipline sportive comportant des
-risques majeurs d'accident.
-2
+Les autorités responsables de l'école mettent gratuitement les installations et le matériel à la disposition des organisateurs lorsque des activités de sport scolaire facultatif sont organisées.
 
-Le département décide quelles disciplines et quelles matières d'enseignement
-l'école est autorisée à introduire.
-Installations,
-matériel
+###### Art. 9[^6] Assurance-accidents
 
-Art. 8 Les autorités responsables de l'école mettent gratuitement les
-installations et le matériel à la disposition des organisateurs lorsque des activités
-de sport scolaire facultatif sont organisées.
+L'école est tenue d'assurer, à ses frais, les moniteurs et les monitrices.
 
-Assuranceaccidents
+###### Art. 10 Frais
 
-Art. 95) L'école est tenue d'assurer, à ses frais, les moniteurs et les monitrices.
+En règle générale, l'élève participe gratuitement aux activités du sport scolaire facultatif. Toutefois, si des frais supplémentaires sont engagés (transport, équipement particulier, par exemple), il est possible de demander une participation financière aux parents ou aux participants et participantes.
 
-Frais
+###### Art. 11 Indemnités
 
-Art. 10 En règle générale, l'élève participe gratuitement aux activités du sport
-scolaire facultatif. Toutefois, si des frais supplémentaires sont engagés
-(transport, équipement particulier, par exemple), il est possible de demander une
-participation financière aux parents ou aux participants et participantes.
+Les indemnités versées par les écoles aux moniteurs et monitrices correspondent à celles des moniteurs des activités complémentaires à option (ACO) de l'enseignement secondaire inférieur.
 
-Indemnités
+###### Art. 12 Subventions
 
-Art. 11 Les indemnités versées par les écoles aux moniteurs et monitrices
-correspondent à celles des moniteurs des activités complémentaires à option
-(ACO) de l'enseignement secondaire inférieur.
+<sup>1</sup> L'Etat subventionne à raison de 50% la rétribution des moniteurs et monitrices engagés par les écoles.
 
-Subventions
+<sup>2</sup> Le versement des subsides est soumis aux conditions suivantes:
 
-Art. 12 1L'Etat subventionne à raison de 50% la rétribution des moniteurs et
-monitrices engagés par les écoles.
-2
+- le décompte doit être présenté dans un délai fixé par le département;
+- l'activité du sport scolaire facultatif ne peut être annoncée simultanément à Jeunesse et Sport.
 
-Le versement des subsides est soumis aux conditions suivantes:
+<sup>3</sup> Les activités du sport scolaire facultatif organisées pendant les vacances et lors des camps scolaires ne donnent droit à aucune subvention.
 
-– le décompte doit être présenté dans un délai fixé par le département;
-– l'activité du sport scolaire facultatif ne peut être annoncée simultanément à
-Jeunesse et Sport.
-3
+<sup>4</sup> Les subventions sont allouées par cours.
 
-Les activités du sport scolaire facultatif organisées pendant les vacances et lors
-des camps scolaires ne donnent droit à aucune subvention.
-4
+<sup>5</sup> Les subventions cantonales sont versées chaque année après la fin de l'année scolaire, sur la base des décomptes présentés.
 
-Les subventions sont allouées par cours.
+###### Art. 13[^7] Directives
 
-5
+###### Art. 14 Abrogation de textes
 
-Les subventions cantonales sont versées chaque année après la fin de l'année
-scolaire, sur la base des décomptes présentés.
-Directives
+Le présent règlement abroge toutes les dispositions qui lui sont contraires.
 
-Art. 136)
+###### Art. 15 Entrée en vigueur
 
-Abrogation de
-textes
+Le présent règlement entre en vigueur le 1<sup>er</sup> janvier 1988.
 
-Art. 14 Le présent règlement abroge toutes les dispositions qui lui sont
-contraires.
+###### Art. 16[^8]
 
-Entrée en vigueur
+Le département est chargé de l'application du présent règlement qui sera publié dans la Feuille officielle et inséré au Recueil de la législation neuchâteloise.
 
-Art. 15 Le présent règlement entre en vigueur le 1er janvier 1988.
-
-5)
-6)
-
-2
-
-Teneur selon A du 15 août 2007 (FO 2007 N° 61)
-Abrogé par A du 15 août 2007 (FO 2007 N° 61)
-
-152.510
-Art. 167) Le département est chargé de l'application du présent règlement qui
-sera publié dans la Feuille officielle et inséré au Recueil de la législation
-neuchâteloise.
-
-7)
-
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-
-3
+[^1]: RLN XIII 146
+[^2]: RSN 417.10
+[^3]: Teneur selon A du 21 janvier 2019 (FO 2019 N° 4) avec effet au 25 janvier 2019
+[^4]: La désignation du département a été adaptée en application de l'article 12 de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'état, du 26 juillet 2013 (FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des départements et de la chancellerie d'état, du 27 mai 2025 (FO 2025 N° 23), avec effet immédiat.
+[^5]: Teneur selon A du 21 janvier 2019 (FO 2019 N° 4) avec effet au 25 janvier 2019
+[^6]: Teneur selon A du 15 août 2007 (FO 2007 N° 61)
+[^7]: Abrogé par A du 15 août 2007 (FO 2007 N° 61)
+[^8]: Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
