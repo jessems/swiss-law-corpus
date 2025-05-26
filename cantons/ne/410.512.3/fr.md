@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "410.512.3"
 title: "Arrêté relatif aux mesures d'adaptation et de compensation destinées aux élèves de la scolarité obligatoire ayant des besoins éducatifs particuliers"
 lang: "fr"
-version: "2024-03-01"
-source: "https://www.lexfind.ch/tolv/238545/fr"
+version: "2025-05-27"
+source: "https://www.lexfind.ch/tolv/254297/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10739"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ destinées aux élèves de la scolarité obligatoire ayant des
 besoins éducatifs particuliers
 
 Etat au
-1er mars 2024
+27 mai 2025
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu l’article 20 de la loi fédérale du 13 décembre 2002 sur l’élimination des
@@ -63,8 +63,8 @@ FO 2014 No 27
 6) La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
 attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
 (FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
-départements et de la chancellerie d'État, du 6 mars 2024 (FO 2024 N° 10), avec effet au 1er
-mars 2024
+départements et de la chancellerie d'État, du 27 mai 2025 (FO 2025 N° 23), avec effet
+immédiat.
 
 1
 
@@ -84,8 +84,7 @@ ordinaire ou spécialisé, un soutien à l’intégration, un soutien par le
 mouvement ou un soutien langagier;
 e) mesures techniques: les mesures qui consistent à admettre l'usage d'outils
 spécifiques ou de mobiliers adaptés, dans le cadre défini par le Département
-de la formation, des finances et de la digitalisation (DFFD) (ci-après: le
-département);
+de la formation et des finances (ci-après: le département);
 f) partenaires concernés: notamment les enseignant-e-s, les services socioéducatifs, la direction d’école, les détenteurs de l’autorité parentale, les
 thérapeutes, les médecins, les services sociaux, les offices de protection de
 l'enfance, l'office cantonal de l'orientation scolaire et professionnelle.
@@ -130,13 +129,13 @@ individualisé
 Art. 7 1En collaboration avec les autres partenaires concernés, la direction
 d’école élabore un projet visant à mettre en place des mesures d’adaptation qui
 tiennent compte des besoins éducatifs particuliers de l'élève.
-Le projet décrit les mesures d’adaptation et leurs modalités de mise en œuvre
-dans le respect du cadre financier défini.
 2
 
-La direction d'école s'assure de la mise en œuvre et du suivi du projet.
-
+Le projet décrit les mesures d’adaptation et leurs modalités de mise en œuvre
+dans le respect du cadre financier défini.
 3
+
+La direction d'école s'assure de la mise en œuvre et du suivi du projet.
 
 2
 
@@ -149,10 +148,10 @@ ayant des besoins éducatifs particuliers.
 
 Les partenaires concernés fournissent à l'école les informations utiles à sa mise
 à jour.
-La direction d’école s'assure de sa mise à jour, de la communication de son
-contenu aux détenteurs de l'autorité parentale et de sa transmission.
 3
 
+La direction d’école s'assure de sa mise à jour, de la communication de son
+contenu aux détenteurs de l'autorité parentale et de sa transmission.
 Sortie de l'école
 obligatoire
 
@@ -166,11 +165,11 @@ Formation
 
 Art. 10 1Les mesures de soutien sont en principe dispensées par du personnel
 enseignant spécifiquement formé.
+2
+
 Le département veille à la mise en place de formations à l’intention des
 professionnel-le-s de l'école afin qu’ils-elles puissent mettre en œuvre les
 mesures d'adaptation dans leur pratique.
-2
-
 Remboursement
 des frais de
 déplacement
@@ -181,12 +180,13 @@ département.
 
 CHAPITRE 4
 Dispositions finales
-Abrogation du droit Art. 12 L’arrêté relatif à l’aide aux élèves
+Abrogation du droit Art. 12 L’arrêté
 en vigueur
-obligatoire, du 7 mai 19977), est abrogé.
-Entrée en vigueur
 
-en difficulté dans la scolarité
+relatif à l’aide aux élèves en difficulté dans la scolarité
+obligatoire, du 7 mai 19977), est abrogé.
+
+Entrée en vigueur
 
 Art. 13 Le présent arrêté entre en vigueur dès la rentrée scolaire 2014-2015. Il
 est publié dans la Feuille officielle et inséré au recueil de la législation
