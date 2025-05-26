@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.110.22"
 title: "Règlement concernant les filières CFC à plein temps en quatre ans du pôle Arts Appliqués"
 lang: "fr"
-version: "2024-03-01"
-source: "https://www.lexfind.ch/tolv/238566/fr"
+version: "2025-05-27"
+source: "https://www.lexfind.ch/tolv/254316/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12147"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ concernant les filières CFC à plein temps en quatre ans du
 pôle Arts Appliqués
 
 État au
-1er mars 2024
+27 mai 2025
 
 La conseillère d’État, cheffe du Département de la formation, de la digitalisation
 et des sports,
@@ -368,7 +368,7 @@ Recours
 6)
 7)
 
-Teneur selon A du 25 janvier 2023 (FO 2023 N° 5) avec effet rétroactif au 1er janvier 2023
+Teneur selon A du 25 janvier 2023 (FO 2023 N° 5) avec effet rétroactif au 1 er janvier 2023
 Teneur selon A du 25 janvier 2023 (FO 2023 N° 5) avec effet rétroactif au 1 er janvier 2023
 
 5
@@ -380,8 +380,7 @@ auprès de la directrice ou du directeur général-e du CPNE.
 2
 
 Les décisions prises dans le cadre de l'examen de fin de formation peuvent
-faire l'objet d'un recours auprès du Département de la formation, des finances
-et de la digitalisation (DFFD).
+faire l'objet d'un recours auprès du Département de la formation et des finances.
 3
 
 La loi sur la procédure et la juridiction administratives (LPJA), du 27 juin 19799),
@@ -415,6 +414,6 @@ neuchâteloise.
 La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
 attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
 (FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
-départements et de la chancellerie d'État, du 6 mars 2024 (FO 2024 N° 10), avec effet au 1er
-mars 2024
+départements et de la chancellerie d'État, du 27 mai 2025 (FO 2025 N° 23), avec effet
+immédiat.
 RSN 152.130
