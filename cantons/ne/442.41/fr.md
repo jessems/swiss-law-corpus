@@ -3,135 +3,88 @@ jurisdiction: "NE"
 number: "442.41"
 title: "Loi concernant l'aide à la lecture publique et aux bibliothèques"
 lang: "fr"
-version: "2021-09-01"
-source: "https://www.lexfind.ch/tolv/225919/fr"
+version: "2025-05-27"
+source: "https://rsn.ne.ch/DATA/program/books/rsne/htm/442.41.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10232"
-format: "pdf"
+format: "portal-html"
 ---
 
-442.41
-15
-décembre
-1981
+15 décembre 1981
 
-Loi
-concernant l'aide à la lecture publique et aux
-bibliothèques
+Loi<br>concernant l'aide à la lecture publique et aux bibliothèques
 
-Etat au
-1er septembre 2021
+[^1]
+
+Etat au<br>27 mai 2025
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
+
 sur la proposition du Conseil d'Etat,
+
 décrète:
 
-CHAPITRE PREMIER
-Dispositions générales
-Principe
+# ChapITRE PREMIER Dispositions générales
 
-Article premier1)
-publique.
+###### Article premier[^2] Principe
 
-1
+<sup>1</sup> L'Etat de Neuchâtel favorise la diffusion de la lecture publique.
 
-L'Etat de Neuchâtel favorise la diffusion de la lecture
+<sup>2</sup> Il reconnaît le rôle spécifique des bibliothèques des villes de Neuchâtel et de La Chaux-de-Fonds dans la vie culturelle et scientifique du canton.
 
-2
+<sup>3</sup> Il agit par le Département de la sécurité, de la digitalisation et de la culture.
 
-Il reconnaît le rôle spécifique des bibliothèques des villes de Neuchâtel et de
-La Chaux-de-Fonds dans la vie culturelle et scientifique du canton.
-3
+# Chapitre 2 Lecture publique
 
-Il agit par le Département de l’économie, de la sécurité et de la culture.
+###### Art. 2 Mode de diffusion
 
-CHAPITRE 2
-Lecture publique
-Mode de diffusion
+<sup>1</sup> La lecture publique est rendue accessible par des bibliothèques et un service ambulant (bibliobus).
 
-Art. 2 1La lecture publique est rendue accessible par des bibliothèques et un
-service ambulant (bibliobus).
-2
+<sup>2</sup> Elle est gratuite.
 
-Elle est gratuite.
+###### Art. 3 Aide au bibliobus
 
-Aide au bibliobus
+<sup>1</sup> L'Etat participe aux frais d'équipement et de fonctionnement du service ambulant, dont la gestion est assumée par l'association neuchâteloise pour le développement de la lecture par bibliobus.
 
-Art. 3 1L'Etat participe aux frais d'équipement et de fonctionnement du service
-ambulant, dont la gestion est assumée par l'association neuchâteloise pour le
-développement de la lecture par bibliobus.
-2
+<sup>2</sup> Il peut favoriser la création de bibliothèques alimentées par le bibliobus, dans les communes qui en démontrent le besoin.
 
-Il peut favoriser la création de bibliothèques alimentées par le bibliobus, dans
-les communes qui en démontrent le besoin.
-3
+<sup>3</sup> Les communes et institutions desservies par le bibliobus contribuent au financement dudit service.
 
-Les communes et institutions desservies par le bibliobus contribuent au
-financement dudit service.
+# Chapitre 3 Bibliothèques urbaines
 
-CHAPITRE 3
-Bibliothèques urbaines
+###### Art. 4 Rôle spécifique
 
-RLN VIII 221
-1) Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005. La désignation
-du département a été adaptée en application de l'article 40a de la L portant modification de la
-L sur l'organisation du Conseil d'État et de l'administration cantonale, du 29 juin 2021 (FO 2021
-N° 27), avec effet au 1er septembre 2021.
+<sup>1</sup> Les bibliothèques des villes de Neuchâtel et de La Chaux-de-Fonds, dans le cadre de leur région et conformément à leur vocation, rassemblent, conservent et mettent en valeur les archives intellectuelles du canton.
 
-1
+<sup>2</sup> Elles répondent aux besoins des établissements d'enseignement supérieur.
 
-442.41
-Rôle spécifique
+<sup>3</sup> L'Etat crée à cet effet une commission cantonale, dont la composition et les compétences sont fixées par le Conseil d'Etat.
 
-Art. 4 1Les bibliothèques des villes de Neuchâtel et de La Chaux-de-Fonds,
-dans le cadre de leur région et conformément à leur vocation, rassemblent,
-conservent et mettent en valeur les archives intellectuelles du canton.
-2
+###### Art. 5 Financement
 
-Elles répondent aux besoins des établissements d'enseignement supérieur.
+<sup>1</sup> L'Etat contribue au développement et au financement des bibliothèques de Neuchâtel et de La Chaux-de-Fonds par voie de convention.
 
-3
+<sup>2</sup> Il peut accorder un subside à d'autres bibliothèques.
 
-L'Etat crée à cet effet une commission cantonale, dont la composition et les
-compétences sont fixées par le Conseil d'Etat.
-Financement
+###### Art. 6 Conventions
 
-Art. 5 1L'Etat contribue au développement et au financement des bibliothèques
-de Neuchâtel et de La Chaux-de-Fonds par voie de convention.
-2
+Le Conseil d'Etat est autorisé à signer à cette fin:
 
-Il peut accorder un subside à d'autres bibliothèques.
+- a) Une convention avec la ville de Neuchâtel, relative à la création et à la gestion de la fondation "Bibliothèque publique et universitaire de Neuchâtel".
+- b) Une convention avec la ville de La Chaux-de-Fonds.
 
-Conventions
+# Chapitre 4 Dispositions finales
 
-Art. 6 Le Conseil d'Etat est autorisé à signer à cette fin:
-a) Une convention avec la ville de Neuchâtel, relative à la création et à la gestion
-de la fondation "Bibliothèque publique et universitaire de Neuchâtel".
-b) Une convention avec la ville de La Chaux-de-Fonds.
+###### Art. 7 Abrogation
 
-CHAPITRE 4
-Dispositions finales
-Abrogation
+La présente loi abroge le décret destiné à favoriser le développement de la lecture et portant octroi d'un crédit de 300.000 francs pour l'achat et l'équipement d'un bibliobus, du 9 octobre 1972.
 
-Art. 7 La présente loi abroge le décret destiné à favoriser le développement de
-la lecture et portant octroi d'un crédit de 300.000 francs pour l'achat et
-l'équipement d'un bibliobus, du 9 octobre 1972.
+###### Art. 8 Référendum, exécution et entrée en vigueur
 
-Référendum,
-exécution et
-entrée en vigueur
+<sup>1</sup> La présente loi est soumise au vote du peuple.
 
-Art. 8
+<sup>2</sup> Le Conseil d'Etat pourvoit, s'il y a lieu, à la promulgation et à l'exécution de la présente loi et fixe la date de son entrée en vigueur.
 
-1
+Loi promulguée par le Conseil d'Etat le 22 mars 1982, avec effet au 1<sup>er</sup> janvier 1983.
 
-La présente loi est soumise au vote du peuple.
-
-2
-
-Le Conseil d'Etat pourvoit, s'il y a lieu, à la promulgation et à l'exécution de la
-présente loi et fixe la date de son entrée en vigueur.
-
-Loi promulguée par le Conseil d'Etat le 22 mars 1982, avec effet au 1 er janvier
-1983.
-
-2
+[^1]: RLN VIII 221
+[^2]: Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005. La désignation du département a été adaptée en application de l'article 40a de la L portant modification de la L sur l'organisation du Conseil d'état et de l'administration cantonale, du 29 juin 2021 (FO 2021 N° 27), avec effet au 1<sup>er</sup> septembre 2021.
