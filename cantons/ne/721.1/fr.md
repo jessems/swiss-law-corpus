@@ -3,251 +3,136 @@ jurisdiction: "NE"
 number: "721.1"
 title: "Arrêté d'exécution de la loi sur le registre neuchâtelois des architectes, des ingénieurs civils, des urbanistes et des aménagistes"
 lang: "fr"
-version: "2024-03-01"
-source: "https://www.lexfind.ch/tolv/238617/fr"
+version: "2025-05-27"
+source: "https://rsn.ne.ch/DATA/program/books/rsne/htm/721.1.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11434"
-format: "pdf"
+format: "portal-html"
 ---
 
-721.1
-16
-octobre
-1996
+16 octobre 1996
 
-Arrêté d'exécution
-de la loi sur le registre neuchâtelois des architectes,
-des ingénieurs civils, des urbanistes et des aménagistes
+Arrêté d'exécution de la loi sur le registre neuchâtelois des architectes, des ingénieurs civils, des urbanistes et des aménagistes
+
 (Arrêté sur le registre)
 
-Etat au
-1er mars 2024
+[^1]
+
+Etat au 27 mai 2025
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi sur le registre neuchâtelois des architectes, des ingénieurs civils, des
-urbanistes et des aménagistes (Loi sur le registre), du 25 mars 19961);
-sur la proposition du conseiller d'Etat, chef du Département de la gestion du
-territoire,
+
+vu la loi sur le registre neuchâtelois des architectes, des ingénieurs civils, des urbanistes et des aménagistes (Loi sur le registre), du 25 mars 1996[^2];
+
+sur la proposition du conseiller d'Etat, chef du Département de la gestion du territoire,
+
 arrête:
 
-Département
-compétent
+###### Article premier[^3] Département compétent
 
-Article premier2) 1Le Département de la formation, des finances et de la
-digitalisation (ci-après: le département) est chargé de l'application de la loi sur
-le registre neuchâtelois des architectes, des ingénieurs civils, des urbanistes et
-des aménagistes (Loi sur le registre), du 25 mars 1996, et de ses dispositions
-d'exécution.
-2
+<sup>1</sup> Le Département de la santé, de la jeunesse et des sports (ci-après: le département) est chargé de l'application de la loi sur le registre neuchâtelois des architectes, des ingénieurs civils, des urbanistes et des aménagistes (Loi sur le registre), du 25 mars 1996, et de ses dispositions d'exécution.
 
-Il se prononce sur l'inscription des personnes au registre et sur leur radiation,
-ainsi que sur l'extension des effets de l'inscription.
-3
+<sup>2</sup> Il se prononce sur l'inscription des personnes au registre et sur leur radiation, ainsi que sur l'extension des effets de l'inscription.
 
-Il accorde les autorisations particulières.
+<sup>3</sup> Il accorde les autorisations particulières.
 
-4
+<sup>4</sup> Il prononce l'interdiction de déposer des plans dans le canton.
 
-Il prononce l'interdiction de déposer des plans dans le canton.
+###### Art. 2 Architecte cantonal
 
-Architecte
-cantonal
+<sup>1</sup> Le registre est tenu par l'architecte cantonal.
 
-Art. 2
+<sup>2</sup> Celui-ci reçoit les demandes d'inscription et d'autorisation particulière. Il les transmet au département avec son préavis.
 
-1
+<sup>3</sup> Il pourvoit à la publication des inscriptions et délivre les attestations nécessaires.
 
-Le registre est tenu par l'architecte cantonal.
+###### Art. 3 Demande d'inscription
 
-2
+<sup>1</sup> La demande d'inscription est adressée par écrit à l'architecte cantonal.
 
-Celui-ci reçoit les demandes d'inscription et d'autorisation particulière. Il les
-transmet au département avec son préavis.
-3
+<sup>2</sup> Elle indique notamment:
 
-Il pourvoit à la publication des inscriptions et délivre les attestations
-nécessaires.
-Demande
-d'inscription
+- a) les nom, prénom et adresse du requérant;
+- b) ses qualifications professionnelles;
+- c) la catégorie professionnelle dans laquelle il entend être inscrit, cas échéant l'extension des effets de l'inscription qu'il sollicite pour l'exécution de mandats étrangers au domaine de compétence reconnu à sa catégorie professionnelle.
 
-Art. 3
+###### Art. 4 Pièces à produire
 
-1
+La demande doit être accompagnée:
 
-La demande d'inscription est adressée par écrit à l'architecte cantonal.
+- a) des diplômes, certificats, titres et autres attestations nécessaires;
+- b) d'un extrait du casier judiciaire central suisse ou du casier judiciaire du canton d'origine du requérant.
 
-2
+###### Art. 5 Instruction
 
-Elle indique notamment:
+<sup>1</sup> L'architecte cantonal peut requérir tous autres renseignements ou justificatifs utiles.
 
-a) les nom, prénom et adresse du requérant;
-b) ses qualifications professionnelles;
-c) la catégorie professionnelle dans laquelle il entend être inscrit, cas échéant
-l'extension des effets de l'inscription qu'il sollicite pour l'exécution de mandats
+<sup>2</sup> Il consulte au besoin les services spécialisés de l'administration cantonale, ainsi que les organisations professionnelles intéressées.
 
-FO 1996 No 79
-1) RSN 721.0
-2) La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
-(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
-départements et de la chancellerie d'État, du 6 mars 2024 (FO 2024 N° 10), avec effet au 1er
-mars 2024
+###### Art. 6 Reconnaissance des titres étrangers
 
-1
+<sup>1</sup> Les diplômes, certificats et autres titres délivrés par les écoles d'enseignement supérieur étrangères sont reconnus comme équivalents, au sens de l'article 3, alinéa 1, lettre *c*, de la loi, lorsqu'ils permettent l'inscription de leurs titulaires au registre suisse des ingénieurs, des architectes et des techniciens, registre A ou B du REG.
 
-721.1
-étrangers au domaine
-professionnelle.
-Pièces à produire
+<sup>2</sup> Les dispositions des traités internationaux sont réservées.
 
-de
+###### Art. 7 Publication et attestation
 
-compétence
+<sup>1</sup> L'inscription au registre est publiée dans la Feuille officielle.
 
-reconnu
+<sup>2</sup> Elle fait en outre l'objet d'une attestation indiquant la catégorie professionnelle à laquelle l'intéressé appartient, cas échéant l'extension des effets de l'inscription.
 
-à
+###### Art. 8 Architectes
 
-sa
+<sup>1</sup> Les personnes inscrites au registre en qualité d'architectes sont autorisées à établir et à signer les plans de construction exigés par la loi sur les constructions (LConstr.), du 25 mars 1996[^4], et à assurer la direction des travaux.
 
-catégorie
+<sup>2</sup> Elles sont en outre autorisées à établir et à signer les plans de quartier et de lotissement.
 
-Art. 4 La demande doit être accompagnée:
-a) des diplômes, certificats, titres et autres attestations nécessaires;
-b) d'un extrait du casier judiciaire central suisse ou du casier judiciaire du canton
-d'origine du requérant.
+###### Art. 9 Architectes paysagistes
 
-Instruction
+Les personnes inscrites au registre en qualité d'architectes-paysagistes sont autorisées à établir et à signer les plans spécifiques des aménagements extérieurs exigés par la loi sur les constructions, et à assurer la direction des travaux.
 
-Art. 5 1L'architecte cantonal peut requérir tous autres renseignements ou
-justificatifs utiles.
-2
+###### Art. 10 Ingénieurs civils
 
-Il consulte au besoin les services spécialisés de l'administration cantonale, ainsi
-que les organisations professionnelles intéressées.
-Reconnaissance
-des titres
-étrangers
+<sup>1</sup> Les personnes inscrites au registre en qualité d'ingénieurs civils sont autorisées à établir et à signer les plans requis pour les ouvrages de génie civil, ainsi que les constructions industrielles, et à assurer la direction des travaux.
 
-Art. 6 1Les diplômes, certificats et autres titres délivrés par les écoles
-d'enseignement supérieur étrangères sont reconnus comme équivalents, au
-sens de l'article 3, alinéa 1, lettre c, de la loi, lorsqu'ils permettent l'inscription de
-leurs titulaires au registre suisse des ingénieurs, des architectes et des
-techniciens, registre A ou B du REG.
-2
+<sup>2</sup> Elles sont en outre autorisées à établir et à signer les plans routiers.
 
-Les dispositions des traités internationaux sont réservées.
+###### Art. 11 Urbanistes et aménagistes
 
-Publication et
-attestation
+Les personnes inscrites au registre en qualité d'urbanistes ou d'aménagistes sont autorisées à établir les plans prévus par la législation cantonale en matière d'aménagement du territoire.
 
-Art. 7
+###### Art. 12 Emoluments
 
-1
+Il est perçu un émolument:
 
-L'inscription au registre est publiée dans la Feuille officielle.
+- a) de 250 francs pour l'inscription d'une personne au registre;
+- b) de 100 à 500 francs pour sa radiation;
+- c) de 50 à 200 francs pour l'octroi ou le refus d'une autorisation particulière.
 
-2
+###### Art. 13 Dispositions transitoires – a) en général
 
-Elle fait en outre l'objet d'une attestation indiquant la catégorie professionnelle
-à laquelle l'intéressé appartient, cas échéant l'extension des effets de
-l'inscription.
-Architectes
+Les personnes inscrites au registre neuchâtelois des architectes et ingénieurs restent au bénéfice de leur inscription, avec tous les droits qui s'y rattachent, pendant les trois mois qui suivent l'entrée en vigueur de la loi sur le registre.
 
-Art. 8 1Les personnes inscrites au registre en qualité d'architectes sont
-autorisées à établir et à signer les plans de construction exigés par la loi sur les
-constructions (LConstr.), du 25 mars 19963), et à assurer la direction des
-travaux.
-2
+###### Art. 14 b) procédure de réinscription
 
-Elles sont en outre autorisées à établir et à signer les plans de quartier et de
-lotissement.
-Architectes
-paysagistes
+<sup>1</sup> Les personnes qui entendent être réinscrites au nouveau registre doivent en faire la demande par écrit.
 
-Art. 9 Les personnes inscrites au registre en qualité d'architectes-paysagistes
-sont autorisées à établir et à signer les plans spécifiques des aménagements
-extérieurs exigés par la loi sur les constructions, et à assurer la direction des
-travaux.
+<sup>2</sup> La demande est adressée à l'architecte cantonal.
 
-Ingénieurs civils
+<sup>3</sup> Elle indique la catégorie professionnelle dans laquelle l'intéressé entend être inscrit, cas échéant l'extension des effets de l'inscription qu'il sollicite pour l'exécution de mandats étrangers au domaine de compétence reconnu à sa catégorie professionnelle, et doit être accompagnée des diplômes, certificats, titres et autres attestations nécessaires.
 
-Art. 10 1Les personnes inscrites au registre en qualité d'ingénieurs civils sont
-autorisées à établir et à signer les plans requis pour les ouvrages de génie civil,
-ainsi que les constructions industrielles, et à assurer la direction des travaux.
-2
+###### Art. 15 c) pour les personnes qui ne satisfont pas aux nouvelles exigences
 
-Elles sont en outre autorisées à établir et à signer les plans routiers.
+<sup>1</sup> Les personnes qui ne satisfont pas aux nouvelles exigences peuvent obtenir un délai de trois ans au plus pour s'adapter, cas échéant pour compléter leur formation.
 
-Urbanistes et
-aménagistes
+<sup>2</sup> Ce délai est accordé par le département, qui en fixe la durée et détermine si, et dans quelle mesure l'intéressé reste au bénéfice de son inscription au registre neuchâtelois des architectes et ingénieurs.
 
-Art. 11 Les personnes inscrites au registre en qualité d'urbanistes ou
-d'aménagistes sont autorisées à établir les plans prévus par la législation
-cantonale en matière d'aménagement du territoire.
+###### Art. 16 Entrée en vigueur
 
-3)
+<sup>1</sup> Le présent arrêté entre en vigueur le 1<sup>er</sup> janvier 1997.
 
-2
+<sup>2</sup> Il sera publié dans la Feuille officielle et inséré au Recueil de la législation neuchâteloise.
 
-RSN 720.0
-
-721.1
-Emoluments
-
-Art. 12 Il est perçu un émolument:
-a) de 250 francs pour l'inscription d'une personne au registre;
-b) de 100 à 500 francs pour sa radiation;
-c) de 50 à 200 francs pour l'octroi ou le refus d'une autorisation particulière.
-
-Dispositions
-transitoires
-a) en général
-
-Art. 13 Les personnes inscrites au registre neuchâtelois des architectes et
-ingénieurs restent au bénéfice de leur inscription, avec tous les droits qui s'y
-rattachent, pendant les trois mois qui suivent l'entrée en vigueur de la loi sur le
-registre.
-
-b) procédure de
-réinscription
-
-Art. 14 1Les personnes qui entendent être réinscrites au nouveau registre
-doivent en faire la demande par écrit.
-2
-
-La demande est adressée à l'architecte cantonal.
-
-3
-
-Elle indique la catégorie professionnelle dans laquelle l'intéressé entend être
-inscrit, cas échéant l'extension des effets de l'inscription qu'il sollicite pour
-l'exécution de mandats étrangers au domaine de compétence reconnu à sa
-catégorie professionnelle, et doit être accompagnée des diplômes, certificats,
-titres et autres attestations nécessaires.
-c) pour les
-Art. 15 1Les personnes qui ne satisfont pas aux nouvelles exigences peuvent
-personnes qui obtenir un délai de trois ans au plus pour s'adapter, cas échéant pour compléter
-ne satisfont pas
-leur formation.
-aux nouvelles
-exigences
-2
-
-Ce délai est accordé par le département, qui en fixe la durée et détermine si, et
-dans quelle mesure l'intéressé reste au bénéfice de son inscription au registre
-neuchâtelois des architectes et ingénieurs.
-
-Entrée en vigueur
-
-Art. 16
-
-1
-
-Le présent arrêté entre en vigueur le 1er janvier 1997.
-
-2
-
-Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
-neuchâteloise.
-
-3
+[^1]: FO 1996 No 79
+[^2]: RSN 721.0
+[^3]: La désignation du département a été adaptée en application de l'article 12 de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'état, du 26 juillet 2013 (FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des départements et de la chancellerie d'état, du 27 mai 2025 (FO 2025 N° 23), avec effet immédiat.
+[^4]: RSN 720.0
