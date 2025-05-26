@@ -3,101 +3,62 @@ jurisdiction: "NE"
 number: "933.402.1"
 title: "Arrêté relatif à la création d'un fonds pour l'encouragement de la culture cinématographique"
 lang: "fr"
-version: "2021-05-25"
-source: "https://www.lexfind.ch/tolv/225399/fr"
+version: "2025-05-27"
+source: "https://rsn.ne.ch/DATA/program/books/rsne/htm/933.402.1.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11559"
-format: "pdf"
+format: "portal-html"
 ---
 
-933.402.1
-4
-février
-2004
+4 février 2004
 
-Arrêté
-relatif à la création d'un fonds pour l'encouragement de la
-culture cinématographique
+Arrêté relatif à la création d'un fonds pour l'encouragement de la culture cinématographique
 
-Etat au
-25 mai 2021
+[^1]
+
+Etat au 27 mai 2025
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu le décret autorisant les communes à percevoir une taxe spéciale du public
-assistant à des spectacles, représentations et autres manifestations publiques
-payantes, du 28 janvier 20031);
-vu la loi sur le cinéma, du 28 janvier 20032);
+
+vu le décret autorisant les communes à percevoir une taxe spéciale du public assistant à des spectacles, représentations et autres manifestations publiques payantes, du 28 janvier 2003[^2];
+
+vu la loi sur le cinéma, du 28 janvier 2003[^3];
+
 vu l'accord des communes concernées;
-sur la proposition du conseiller d'Etat, chef du Département de l'instruction
-publique et des affaires culturelles,
+
+sur la proposition du conseiller d'Etat, chef du Département de l'instruction publique et des affaires culturelles,
+
 arrête:
 
-Création du fonds
+###### Article premier Création du fonds
 
-Article premier Un
-fonds
-pour
-l'encouragement
-de
-la
-culture
-cinématographique est créé, conformément aux dispositions de la loi sur le
-cinéma, du 28 janvier 2003.
+Un fonds pour l'encouragement de la culture cinématographique est créé, conformément aux dispositions de la loi sur le cinéma, du 28 janvier 2003.
 
-Contribution
-cantonale
+###### Art. 2 Contribution cantonale
 
-Art. 2 La contribution cantonale au fonds pour l'encouragement de la culture
-cinématographique figure au budget annuel du service de la culture. Elle est au
-moins équivalente à la contribution de l'ensemble des communes concernées.
-Elle est virée au fonds en début d'année.
+La contribution cantonale au fonds pour l'encouragement de la culture cinématographique figure au budget annuel du service de la culture. Elle est au moins équivalente à la contribution de l'ensemble des communes concernées. Elle est virée au fonds en début d'année.
 
-Contribution des
-communes Taux de la
-rétrocession des
-communes
+###### Art. 3[^4] Contribution des communes - – Taux de la rétrocession des communes
 
-Art. 33) Le 40% du produit de la taxe perçue par les communes pour les
-représentations cinématographiques est versé au fonds cantonal cité à l'article
-premier du présent arrêté.
+Le 40% du produit de la taxe perçue par les communes pour les représentations cinématographiques est versé au fonds cantonal cité à l'article premier du présent arrêté.
 
-Mode de calcul
+###### Art. 4 Mode de calcul
 
-Art. 4 Le montant de la rétrocession communale annuelle au fonds est
-déterminé sur la base des taxes perçues par les communes l'année précédente
-auprès des propriétaires de salles de cinéma.
+Le montant de la rétrocession communale annuelle au fonds est déterminé sur la base des taxes perçues par les communes l'année précédente auprès des propriétaires de salles de cinéma.
 
-Versement au
-fonds
+###### Art. 5 Versement au fonds
 
-Art. 5 La rétrocession communale au fonds intervient en juin de chaque année,
-pour la première fois en juin 2004, en tenant compte des taxes perçues par les
-communes durant l'année 2003 auprès des propriétaires de salles de cinéma.
+La rétrocession communale au fonds intervient en juin de chaque année, pour la première fois en juin 2004, en tenant compte des taxes perçues par les communes durant l'année 2003 auprès des propriétaires de salles de cinéma.
 
-Entrée en vigueur
+###### Art. 6 Entrée en vigueur
 
-Art. 6 Le présent arrêté entre en vigueur avec effet au 1er janvier 2004. Il sera
-publié dans la Feuille officielle et inséré au Recueil de la législation
-neuchâteloise.
+Le présent arrêté entre en vigueur avec effet au 1<sup>er</sup> janvier 2004. Il sera publié dans la Feuille officielle et inséré au Recueil de la législation neuchâteloise.
 
-FO 2004 No 11
-1) RSN 636.10
-2) RSN 933.40
-3) Teneur selon A du 31 août 2009 (FO 2009 N° 35)
+###### Art. 7[^5] Exécution
 
-1
+Le Département de la sécurité, de la digitalisation et de la culture est chargé de l'application du présent arrêté.
 
-933.402.1
-Exécution
-
-Art. 74) Le Département de l’économie, de la sécurité et de la culture est chargé
-de l'application du présent arrêté.
-
-4)
-
-2
-
-La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
-(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
-départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
-immédiat.
+[^1]: FO 2004 No 11
+[^2]: RSN 636.10
+[^3]: RSN 933.40
+[^4]: Teneur selon A du 31 août 2009 (FO 2009 N° 35)
+[^5]: La désignation du département a été adaptée en application de l'article 12 de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'état, du 26 juillet 2013 (FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des départements et de la chancellerie d'état, du 27 mai 2025 (FO 2025 N° 23), avec effet immédiat.
