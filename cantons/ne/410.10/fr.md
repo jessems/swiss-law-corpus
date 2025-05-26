@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "410.10"
 title: "Loi sur l'organisation scolaire"
 lang: "fr"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/250207/fr"
+version: "2025-05-27"
+source: "https://www.lexfind.ch/tolv/254282/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10670"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Loi
 sur l'organisation scolaire (LOS)
 
 Etat au
-1er janvier 2025
+27 mai 2025
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu l'article 27 de la Constitution fédérale1);
@@ -40,16 +40,18 @@ Article premier8)
 
 1
 
+Définitions
+
+Art. 1a9) 1Les écoles du cycle 1 comprennent les quatre premières années de
+la scolarité obligatoire.
+
 La présente loi s'applique à la scolarité obligatoire.
 
 2
 
 Elle constitue la loi de référence de l'ensemble des lois cantonales sur
 l'instruction publique, à l'exception de la loi sur l'Université.
-Définitions
 
-Art. 1a9) 1Les écoles du cycle 1 comprennent les quatre premières années de
-la scolarité obligatoire.
 2
 
 Les écoles du cycle 2 comprennent les années cinq à huit de la scolarité
@@ -115,14 +117,6 @@ l'enseignement
 
 Art. 513)
 
-1
-
-L'enseignement dispensé dans les écoles publiques est laïque.
-
-2
-
-Il est donné dans le respect des conceptions religieuses, morales et sociales.
-
 Coordination
 intercantonale
 
@@ -134,11 +128,20 @@ privé
 
 Art. 714) 1L'enseignement privé correspondant à la scolarité obligatoire doit être
 équivalent à celui des écoles publiques.
+
+1
+
+L'enseignement dispensé dans les écoles publiques est laïque.
+
 2
 
-Le Département de la formation, des finances et de la digitalisation (DFFD) peut
-admettre des dérogations, notamment pour les élèves de langue maternelle
-étrangère dont le séjour dans le canton est temporaire.
+Il est donné dans le respect des conceptions religieuses, morales et sociales.
+
+2
+
+Le Département de la formation et des finances peut admettre des dérogations,
+notamment pour les élèves de langue maternelle étrangère dont le séjour dans
+le canton est temporaire.
 Scolarisation à
 domicile
 
@@ -168,8 +171,8 @@ Teneur selon L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'ann�
 2011-2012
 14) Teneur selon L du 30 janvier 1990 (RLN XV 15) et L du 25 janvier 2005 (FO 2005 N° 10) avec
 effet au 31 mai 2005. La désignation du département a été adaptée en application de l'article
-40a de la L portant modification de la L sur l'organisation du Conseil d'État et de l'administration
-cantonale (LCE), du 22 mars 1983
+40a de la L portant modification de la loi sur l'organisation du Conseil d'État et de
+l'administration cantonale, du 29 juin 2021 (FO 2021 N° 27), avec effet au 1er septembre 2021.
 15) Introduit par L du 5 novembre 2024 (FO 2024 N° 47) avec effet au 1 er janvier 2025
 
 2
@@ -183,10 +186,10 @@ ou retirée si l’une des conditions d’octroi n’est plus remplie.
 
 La scolarisation à domicile est soumise à la surveillance du service cantonal en
 charge de l’enseignement obligatoire.
-Par un suivi régulier, le service cantonal en charge de l’enseignement
-obligatoire vérifie que les conditions cumulatives suivantes sont respectées:
 6
 
+Par un suivi régulier, le service cantonal en charge de l’enseignement
+obligatoire vérifie que les conditions cumulatives suivantes sont respectées:
 a) l’enfant est domicilié valablement dans le canton de Neuchâtel;
 b) l’enseignement et l’éducation respectent les droits fondamentaux de la
 personne;
@@ -247,7 +250,7 @@ scolaire 2011-2012
 18) Teneur selon L du 30 janvier 1990 (RLN XV 15), L du 25 janvier 2005 (FO 2005 N° 10) avec
 effet au 31 mai 2005 et L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année
 scolaire 2011-2012
-19) Teneur selon L du18 février 2014 (FO 2014 N° 11) avec effet au 1 er août 2014
+19) Teneur selon L du18 février 2014 (FO 2014 N° 11) avec effet au 1er août 2014
 
 3
 
@@ -407,11 +410,11 @@ Teneur selon L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'ann�
 410.10
 domicile et à condition que l’organisation ou la bonne marche de l’école de son
 domicile n’en soit pas perturbée.
+2
+
 Avant de prendre sa décision, l’autorité compétente du cercle scolaire doit
 demander l’accord préalable à celle du cercle scolaire qui est appelé à accueillir
 l’élève.
-2
-
 Fréquentation:
 responsabilité des
 parents
@@ -565,7 +568,7 @@ effet au début de l'année scolaire 2011-2012
 2011-2012 et L du 18 février 2014 (FO 2014 N° 11) avec effet au 1er août 2014
 37) Teneur selon L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
 2011-2012
-38) Teneur selon L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 er janvier 2005
+38) Teneur selon L du 31 août 2004 (FO 2004 N° 70) avec effet au 1er janvier 2005
 
 7
 
@@ -629,7 +632,8 @@ Les communes assument seules les dépenses relatives:
 a) au mobilier scolaire;
 b) au matériel d'équipement de salles.
 Elèves en école ou Art. 45a43) La participation des communes aux frais de scolarisation de leurs
-en établissement ressortissants en école ou en établissement spécialisé est égale au coût moyen
+en établissement
+ressortissants en école ou en établissement spécialisé est égale au coût moyen
 spécialisés
 39)
 
@@ -679,9 +683,10 @@ différents cercles scolaires des élèves domiciliés dans la commune.
 4
 
 Elle correspond à la population résidante selon le recensement cantonal.
-Le décompte de l’année n est établi sur la base des données de l’année n-2.
 
 5
+
+Le décompte de l’année n est établi sur la base des données de l’année n-2.
 
 Responsabilité
 financière
@@ -754,7 +759,9 @@ transports d'élèves
 Limites et
 Art. 56 Le Conseil d'Etat fixe les limites et les modalités de subventionnement
 modalités
+
 pour l'application des articles 48 à 55.
+
 Réduction de la
 subvention
 
@@ -891,7 +898,7 @@ Teneur selon L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'ann�
 2011-2012
 56) Teneur selon L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
 2011-2012
-57) Introduit par L du 3 décembre 2015 (FO 2015 N° 50) avec effet au 1er janvier 2016
+57) Introduit par L du 3 décembre 2015 (FO 2015 N° 50) avec effet au 1 er janvier 2016
 58) Abrogé par L du 26 mars 1991 (RLN XV 454)
 
 11
@@ -1124,7 +1131,6 @@ Abrogé ........................................................................
 Limites et modalités .......................................................................
 Réduction de la subvention ............................................................
 Plan comptable ..............................................................................
-
 Contributions communales et écolages ..........................................
 Frais effectifs .................................................................................
 Participation des parents ................................................................
