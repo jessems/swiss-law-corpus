@@ -3,141 +3,94 @@ jurisdiction: "NE"
 number: "152.511.5"
 title: "Règlement relatif à l'interdiction de fumer dans les locaux de l'administration de la République et Canton de Neuchâtel"
 lang: "fr"
-version: "2024-03-01"
-source: "https://www.lexfind.ch/tolv/238489/fr"
+version: "2025-05-27"
+source: "https://rsn.ne.ch/DATA/program/books/rsne/htm/152.511.5.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12032"
-format: "pdf"
+format: "portal-html"
 ---
 
-152.511.5
-27
-juin
-2007
+27 juin 2007
 
-Règlement
-relatif à l'interdiction de fumer dans les locaux de
-l'administration de la République et Canton de Neuchâtel
+Règlement relatif à l'interdiction de fumer dans les locaux de l'administration de la République et Canton de Neuchâtel
 
-Etat au
-1er mars 2024
+[^1]
+
+Etat au 27 mai 2025
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi fédérale sur le travail dans l’industrie, l’artisanat et le commerce (loi sur
-le travail), du 13 mars 19641);
-vu l'article 19 de l'ordonnance fédérale 3 relative à la loi sur le travail (OLT 3),
-du 18 août 19932);
-vu la loi sur l'organisation du Conseil d'Etat et de l'administration cantonale
-(LCE), du 22 mars 19833);
-vu la loi sur le statut de la fonction publique (LSt), du 28 juin 19954);
-vu la loi de santé (LS), du 6 février 19955);
-vu les motions déposées par des députés au Grand Conseil visant à protéger la
-population de la fumée passive (04.178; 05.157; 05.158) et l'initiative populaire
-déposée le 13 décembre 2006, intitulée "Fumée passive et santé";
+
+vu la loi fédérale sur le travail dans l’industrie, l’artisanat et le commerce (loi sur le travail), du 13 mars 1964[^2];
+
+vu l'article 19 de l'ordonnance fédérale 3 relative à la loi sur le travail (OLT 3), du 18 août 1993[^3];
+
+vu la loi sur l'organisation du Conseil d'Etat et de l'administration cantonale (LCE), du 22 mars 1983[^4];
+
+vu la loi sur le statut de la fonction publique (LSt), du 28 juin 1995[^5];
+
+vu la loi de santé (LS), du 6 février 1995[^6];
+
+vu les motions déposées par des députés au Grand Conseil visant à protéger la population de la fumée passive (04.178; 05.157; 05.158) et l'initiative populaire déposée le 13 décembre 2006, intitulée "Fumée passive et santé";
+
 vu les connaissances actuelles sur la nocivité de l'exposition à la fumée passive;
-sur la proposition des conseillers d'Etat, chefs du Département de la santé et
-des affaires sociales et du Département de la justice, de la sécurité et des
-finances,
+
+sur la proposition des conseillers d'Etat, chefs du Département de la santé et des affaires sociales et du Département de la justice, de la sécurité et des finances,
+
 arrête:
 
-Buts
+###### Article premier Buts
 
-Article premier 1Le présent règlement a pour but de protéger la santé du
-personnel de l'Etat défini par la loi sur le statut de la fonction publique (LSt), du
-28 juin 1995, et du public qui en fréquente les locaux contre les conséquences
-nocives de la fumée passive.
-2
+<sup>1</sup> Le présent règlement a pour but de protéger la santé du personnel de l'Etat défini par la loi sur le statut de la fonction publique (LSt), du 28 juin 1995, et du public qui en fréquente les locaux contre les conséquences nocives de la fumée passive.
 
-Il tend également à permettre une cohabitation harmonieuse entre le personnel
-fumeur et non fumeur.
-3
+<sup>2</sup> Il tend également à permettre une cohabitation harmonieuse entre le personnel fumeur et non fumeur.
 
-Dans ce cadre, il est fait appel à la responsabilité individuelle et collective.
+<sup>3</sup> Dans ce cadre, il est fait appel à la responsabilité individuelle et collective.
 
-Principe:
-Interdiction
-générale de fumer
+###### Art. 2[^7] Principe: Interdiction générale de fumer
 
-Art. 26) 1Il est interdit de fumer dans tous les locaux de l'administration
-cantonale, dans tous les locaux des établissements cantonaux d'enseignement
-public et dans les véhicules de l’administration cantonale.
-L’interdiction de fumer concerne:
+<sup>1</sup> Il est interdit de fumer dans tous les locaux de l'administration cantonale, dans tous les locaux des établissements cantonaux d'enseignement public et dans les véhicules de l’administration cantonale.
 
-2
+<sup>2</sup> L’interdiction de fumer concerne:
 
-- les produits du tabac et produits contenant des succédanés de tabac destinés
-à être fumés, tels que définis par la législation fédérale sur le tabac;
-FO 2007 No 47
-1) RS 822.11
-2) RS 822.113
-3) RSN 152.100
-4) RSN 152.510
-5) RSN 800.1
-6) Teneur selon A du 31 août 2020 (FO 2020 N° 36) avec effet au 1er octobre 2020
-
-1
-
-152.511.5
+- les produits du tabac et produits contenant des succédanés de tabac destinés à être fumés, tels que définis par la législation fédérale sur le tabac;
 - les cigarettes électroniques (e-cigarettes) et les produits similaires.
-3
 
-Cette interdiction s'applique à toutes les personnes qui travaillent dans ces
-locaux, ainsi qu'à celles qui les fréquentent. Elle constitue un devoir de fonction
-au sens de l'article 15, alinéa 2, LSt.
-Exception
+<sup>3</sup> Cette interdiction s'applique à toutes les personnes qui travaillent dans ces locaux, ainsi qu'à celles qui les fréquentent. Elle constitue un devoir de fonction au sens de l'article 15, alinéa 2, LSt.
 
-Art. 3 L'interdiction visée à l'article 2 n'est pas applicable aux personnes qui
-séjournent dans des lieux tels que des établissements de détention ou
-d'hébergement de longue durée, en ce qui concerne les espaces à caractère
-privatif (cellule ou chambre individuelle).
+###### Art. 3 Exception
 
-Utilisation des
-Art. 4 Le personnel de l'Etat est autorisé à sortir des locaux mentionnés à
-pauses pour fumer l'article 2, alinéa 1, pour fumer durant les pauses. Les responsables des unités
+L'interdiction visée à l'article 2 n'est pas applicable aux personnes qui séjournent dans des lieux tels que des établissements de détention ou d'hébergement de longue durée, en ce qui concerne les espaces à caractère privatif (cellule ou chambre individuelle).
 
-administratives et les directeurs des établissements cantonaux d'enseignement
-public peuvent décider des modalités.
-Mesures
-d'accompagnement
+###### Art. 4 Utilisation des pauses pour fumer
 
-Art. 5 L'Etat organise des mesures d'accompagnement pour les membres de
-son personnel qui souhaitent arrêter de fumer.
+Le personnel de l'Etat est autorisé à sortir des locaux mentionnés à l'article 2, alinéa 1, pour fumer durant les pauses. Les responsables des unités administratives et les directeurs des établissements cantonaux d'enseignement public peuvent décider des modalités.
 
-Autorité
-d'application
+###### Art. 5 Mesures d'accompagnement
 
-Art. 6 Les responsables des unités administratives et les directeurs des
-établissements cantonaux d'enseignement public sont chargés du respect de
-l'interdiction de fumer dans leur sphère de compétence.
+L'Etat organise des mesures d'accompagnement pour les membres de son personnel qui souhaitent arrêter de fumer.
 
-Encouragement
+###### Art. 6 Autorité d'application
 
-Art. 7 L'Etat encourage notamment les communes, les établissements et
-autres institutions de droit public ou reconnus d'utilité publique, et plus
-généralement toutes les entreprises qui occupent du personnel et accueillent du
-public, à le suivre dans la démarche prévue dans le cadre du présent règlement.
-Art. 87) Le Département de la santé, des régions et des sports ainsi que le
-Département de l’économie, de la sécurité et de la culture sont chargés de
-l'exécution du présent arrêté et de veiller en particulier à son respect.
+Les responsables des unités administratives et les directeurs des établissements cantonaux d'enseignement public sont chargés du respect de l'interdiction de fumer dans leur sphère de compétence.
 
-Entrée en vigueur
+###### Art. 7 Encouragement
 
-Art. 9
+L'Etat encourage notamment les communes, les établissements et autres institutions de droit public ou reconnus d'utilité publique, et plus généralement toutes les entreprises qui occupent du personnel et accueillent du public, à le suivre dans la démarche prévue dans le cadre du présent règlement.
 
-1
+###### Art. 8[^8]
 
-Le présent règlement entre en vigueur le 1er octobre 2007.
+Le Département de la santé, de la jeunesse et des sports ainsi que le Département de la sécurité, de la digitalisation et de la culture sont chargés de l'exécution du présent arrêté et de veiller en particulier à son respect.
 
-2
+###### Art. 9 Entrée en vigueur
 
-Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
-neuchâteloise.
+<sup>1</sup> Le présent règlement entre en vigueur le 1<sup>er</sup> octobre 2007.
 
-7)
+<sup>2</sup> Il sera publié dans la Feuille officielle et inséré au Recueil de la législation neuchâteloise.
 
-2
-
-La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
-(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
-départements et de la chancellerie d'État, du 6 mars 2024 (FO 2024 N° 10), avec effet au 1er
-mars 2024
+[^1]: FO 2007 No 47
+[^2]: RS 822.11
+[^3]: RS 822.113
+[^4]: RSN 152.100
+[^5]: RSN 152.510
+[^6]: RSN 800.1
+[^7]: Teneur selon A du 31 août 2020 (FO 2020 N° 36) avec effet au 1<sup>er</sup> octobre 2020
+[^8]: La désignation des départements a été adaptée en application de l'article 12 de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'état, du 26 juillet 2013 (FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des départements et de la chancellerie d'état, du 27 mai 2025 (FO 2025 N° 23), avec effet immédiat.
