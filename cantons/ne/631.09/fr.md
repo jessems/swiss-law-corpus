@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "631.09"
 title: "Décret concernant la constitution de réserves de crise par l'économie privée"
 lang: "fr"
-version: "2024-03-01"
-source: "https://www.lexfind.ch/tolv/238679/fr"
+version: "2025-05-27"
+source: "https://www.lexfind.ch/tolv/254369/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11168"
 format: "pdf"
 ---
@@ -15,11 +15,11 @@ avril
 1952
 
 Décret
-concernant la constitution de réserves de crise
-par l'économie privée
+concernant la constitution de réserves de crise par
+l'économie privée
 
 Etat au
-1er mars 2024
+27 mai 2025
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat,
@@ -36,10 +36,9 @@ Art. 22) Le Conseil d'Etat est l'autorité compétente lorsque le canton est app
 administratives à une autorité subordonnée.
 Art. 33) Toute entreprise qui crée des réserves de crise, conformément à la loi
 fédérale sur la constitution de réserves de crise par l'économie privée, du 3
-octobre 1951, est annoncée au Département de la formation, des finances et de
-la digitalisation (ci-après: le département) et au Conseil communal du lieu où
-elle est imposable par l'administration cantonale de l'impôt fédéral direct qui leur
-indique le montant versé auxdites réserves et le montant de la ristourne.
+octobre 1951, est annoncée au Département de la formation et des finances (ciaprès: le département) et au Conseil communal du lieu où elle est imposable
+par l'administration cantonale de l'impôt fédéral direct qui leur indique le montant
+versé auxdites réserves et le montant de la ristourne.
 Art. 44) La décision définitive de ristourne de l'impôt fédéral direct emporte celle
 de la ristourne de l'impôt direct cantonal et de l'impôt direct communal.
 Art. 55) 1Dès que l'entreprise a acquitté son impôt direct cantonal et son impôt
@@ -53,10 +52,9 @@ RLN II 377
 1) Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005
 2) Teneur selon L du 25 janvier 1988 (RLN XIII 462) avec effet au 1er octobre 1988
 3) Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005. La désignation
-du département a été adaptée en application de l'article 12 de l'A fixant les attributions et
-l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013 (FO 2013 N° 31)
-et de l’A portant modification de l’A fixant les attributions et l'organisation des départements et
-de la chancellerie d'État, du 6 mars 2024 (FO 2024 N° 10), avec effet au 1er mars 2024
+du département a été adaptée en application de l'article 40a de la L portant modification de la
+loi sur l'organisation du Conseil d'État et de l'administration cantonale, du 29 juin 2021 (FO
+2021 N° 27), avec effet au 1er septembre 2021.
 4) Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005
 5) Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005
 
@@ -91,7 +89,6 @@ du référendum, à la promulgation et à l'exécution du présent décret.
 Décret promulgué par le Conseil d'Etat le 3 juin 1952.
 
 6)
-
 7)
 8)
 
