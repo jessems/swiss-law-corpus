@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "811.21"
 title: "Arrêté d’exécution concernant les ordonnances fédérales sur les chauffeurs OTR 1 et OTR 2"
 lang: "fr"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/235044/fr"
+version: "2025-05-27"
+source: "https://www.lexfind.ch/tolv/254400/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10198"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ d’exécution concernant les ordonnances fédérales sur les
 chauffeurs OTR 1 et OTR 2
 
 État au
-1er janvier 2024
+27 mai 2025
 
 Le Conseil d’État de la République et Canton de Neuchâtel,
 vu l’ordonnance fédérale sur la durée du travail et du repos des conducteurs
@@ -36,9 +36,9 @@ arrête :
 
 Département
 
-Article premier L’autorité cantonale d’exécution des ordonnances fédérales
-sur les chauffeurs OTR 1 et OTR 2 est le Département de l’économie, de la
-sécurité et de la culture (ci-après DESC).
+Article premier4) L’autorité cantonale d’exécution des ordonnances fédérales
+sur les chauffeurs OTR 1 et OTR 2 est le Département de la sécurité, de la
+digitalisation et de la culture (ci-après : DSDC).
 
 Police
 neuchâteloise
@@ -56,19 +56,24 @@ d) rendre les décisions, accorder, refuser ou retirer les dispenses spéciales
 après avoir contrôlé les disques d’enregistrement du tachygraphe ou les
 autres moyens de contrôle exigés (art. 13 et 16, al. 6, OTR 1 et 14, 19 et 21
 OTR 2) ;
-e) faire des contrôles dans les entreprises occupant des conducteurs de
-véhicules mentionnés aux articles 3 OTR 1 et 3 OTR 2 et, s’il y a lieu, prendre
-les mesures nécessaires (art. 23, al. 2 OTR 1 et art. 31, al. 2 OTR 2) ;
 
 FO 2023 No 50
 1) RS 822.221
 2) RS 822.22
 3) RSN 152.100
+4) La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
+départements et de la chancellerie d'État, du 27 mai 2025 (FO 2025 N° 23), avec effet
+immédiat.
 
 1
 
 811.21
-f) présenter au DESC (chaque année) et au Département fédéral de
+e) faire des contrôles dans les entreprises occupant des conducteurs de
+véhicules mentionnés aux articles 3 OTR 1 et 3 OTR 2 et, s’il y a lieu, prendre
+les mesures nécessaires (art. 23, al. 2 OTR 1 et art. 31, al. 2 OTR 2) ;
+f) présenter au DSDC (chaque année) et au Département fédéral de
 l’environnement, des transports, de l’énergie et de la communication (tous les
 deux ans) un rapport sur l’exécution des ordonnances OTR 1 et OTR 2.
 Service cantonal
@@ -114,29 +119,27 @@ heure de travail ...............................................................
 
 120.–
 
+2
+
 Pour le surplus, l’arrêté fixant le tarif des émoluments de la police et l’arrêté
 concernant les émoluments perçus par le service cantonal des automobiles et
 de la navigation sont applicables.
-2
-
 Voies de droit
 
 Art. 6 Les décisions prises en application du présent arrêté peuvent faire l’objet
 d’un recours auprès du département dont dépendent les instances qui les
 rendent, puis auprès du Tribunal cantonal, conformément à la loi sur la
-procédure et la juridiction administratives (LPJA), du 27 juin 19794).
+procédure et la juridiction administratives (LPJA), du 27 juin 19795).
 
 Abrogation
 
 Art. 7 L’arrêté d’exécution concernant les ordonnances fédérales sur les
-chauffeurs OTR 1 et OTR 2, du 18 décembre 19955), est abrogé.
+chauffeurs OTR 1 et OTR 2, du 18 décembre 19956), est abrogé.
 
 Entrée en vigueur
 et publication
 
 Art. 8
-
-1
 
 Le présent arrêté entre en vigueur le 1er janvier 2024.
 
@@ -144,11 +147,16 @@ Le présent arrêté entre en vigueur le 1er janvier 2024.
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
-
-4)
 5)
+6)
 
 2
 
+1
+
 RSN 152.130
 FO 1995 N° 98
+
+000.000
+
+3
