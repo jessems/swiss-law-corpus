@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.511.4"
 title: "Règlement relatif aux obligations attachées à certaines fonctions de l'administration cantonale"
 lang: "fr"
-version: "2024-11-01"
-source: "https://www.lexfind.ch/tolv/247435/fr"
+version: "2025-05-27"
+source: "https://www.lexfind.ch/tolv/254248/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10177"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ relatif aux obligations attachées à certaines fonctions de
 l'administration cantonale
 
 Etat au
-1er novembre 2024
+27 mai 2025
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur le statut de la fonction publique (LSt), du 28 juin 19951);
@@ -33,15 +33,18 @@ Objet
 
 Article premier3) 1Le présent règlement détermine les exigences particulières
 liées à l'exercice de certaines fonctions.
-2Les fonctions concernées figurent dans le tableau annexé.
+2
+
+Les fonctions concernées figurent dans le tableau annexé.
 
 Exigence de la
 nationalité suisse
 
 Art. 2 1La nationalité suisse est requise pour les fonctions et les domaines
 d'activité liés à l'exercice de la puissance publique.
-2Sont considérées comme telles notamment les fonctions qui impliquent pour
+2
 
+Sont considérées comme telles notamment les fonctions qui impliquent pour
 leurs titulaires:
 a) la prise de décision touchant gravement les administrés dans leur personne
 ou dans leurs biens;
@@ -54,28 +57,28 @@ a) principe
 Art. 3 1Les fonctionnaires exerçant des tâches de police qui peuvent porter
 atteinte à la liberté individuelle et qui sont armés pour leur service sont tenus de
 prêter serment.
-2Le
+2
 
-Conseil d'Etat peut imposer de prêter serment à d'autres titulaires de
+Le Conseil d'Etat peut imposer de prêter serment à d'autres titulaires de
 fonctions publiques.
 b) modalités
 
 Art. 44) 1Le ou la chef-fe du département concerné procède à l'assermentation
 des fonctionnaires intéressé-e-s.
-2La prestation de serment s'énonce par la formule: "Je jure (ou je promets) de
+2
 
+La prestation de serment s'énonce par la formule: "Je jure (ou je promets) de
 remplir fidèlement et consciencieusement les devoirs de ma charge".
 
 FO 1996 No 97
 1) RSN 152.510
 2) FO 1996 N° 5; actuellement R du 9 mars 2005 (RSN 152.511)
-3) Teneur selon A du 26 juin 2002 (FO 2002 N° 48) avec effet au 1er janvier 2003
-4) Teneur selon A du 28 mai 2018 (FO 2018 N° 22) avec effet au 1er juin 2018
+3) Teneur selon A du 26 juin 2002 (FO 2002 N° 48) avec effet au 1 er janvier 2003
+4) Teneur selon A du 28 mai 2018 (FO 2018 N° 22) avec effet au 1 er juin 2018
 
 1
 
 152.511.4
-
 Obligation de
 domicile dans le
 canton
@@ -85,9 +88,9 @@ lorsque l’intégration dans la communauté neuchâteloise est nécessaire ou q
 l’éloignement du domicile porte préjudice à l’accomplissement des devoirs de
 service, les titulaires de fonctions publiques doivent élire domicile dans le
 canton.
-2Les
+2
 
-fonctions mentionnées dans le tableau annexé requièrent dès la
+Les fonctions mentionnées dans le tableau annexé requièrent dès la
 nomination de leur titulaire, une domiciliation dans le canton. Le Conseil d’Etat
 peut, à titre exceptionnel, octroyer des dérogations en fonction de circonstances
 particulières ou au vu du marché du travail.
@@ -108,18 +111,21 @@ Art. 76) 1L'exercice de certaines fonctions peut être subordonné à la
 présentation d'un certificat médical satisfaisant, avant ou pendant les rapports
 de service, notamment lorsqu'un bon état de santé est nécessaire ou lorsque
 existe un risque de contracter une affection d'ordre professionnel.
-2L'examen médical s'effectue auprès d'un médecin autorisé à pratiquer dans le
+2
 
+L'examen médical s'effectue auprès d'un médecin autorisé à pratiquer dans le
 canton. L'avis du médecin cantonal peut être requis.
-3Le service des ressources humaines règle la procédure à suivre par voie de
+3
 
+Le service des ressources humaines règle la procédure à suivre par voie de
 directives.
 b) frais
 
 Art. 8 1Lorsque la présentation du certificat médical constitue une condition de
 l'engagement, les frais de l'examen sont à la charge de l'intéressé.
-2Les examens médicaux exigés pendant les rapports de service sont à la charge
+2
 
+Les examens médicaux exigés pendant les rapports de service sont à la charge
 de l'Etat dans la mesure où ils occasionnent des frais supplémentaires à
 l'intéressé.
 Dispositions
@@ -131,9 +137,9 @@ physiquement
 Art. 97) 1Sont considérées comme des fonctions éprouvantes physiquement,
 celles qui exigent de leurs titulaires des efforts physiques fréquents et importants
 ou qui opèrent dans un contexte sécuritaire présentant des risques particuliers.
-2Les
+2
 
-fonctions publiques pour lesquelles les titulaires bénéficient des
+Les fonctions publiques pour lesquelles les titulaires bénéficient des
 dispositions particulières des articles 94 et suivants du règlement d'assurance
 de la Caisse de pensions de la fonction publique du Canton de Neuchâtel (RAss)
 sont indiquées dans le tableau annexé.
@@ -143,7 +149,9 @@ Uniforme
 
 Art. 13 1Les titulaires de fonctions publiques tenus de porter un uniforme de
 service le reçoivent gratuitement.
-2Le port de l'uniforme est en principe obligatoire en service.
+2
+
+Le port de l'uniforme est en principe obligatoire en service.
 
 5)
 6)
@@ -152,19 +160,20 @@ service le reçoivent gratuitement.
 
 2
 
-Teneur selon A du 28 mai 2018 (FO 2018 N° 22) avec effet au 1er juin 2018
-Teneur selon A du 28 mai 2018 (FO 2018 N° 22) avec effet au 1er juin 2018
-Teneur selon A du 28 mai 2018 (FO 2018 N° 22) avec effet au 1er juin 2018
+Teneur selon A du 28 mai 2018 (FO 2018 N° 22) avec effet au 1 er juin 2018
+Teneur selon A du 28 mai 2018 (FO 2018 N° 22) avec effet au 1 er juin 2018
+Teneur selon A du 28 mai 2018 (FO 2018 N° 22) avec effet au 1 er juin 2018
 Abrogés par A du 28 mai 2018 (FO 2018 N° 22) avec effet au 1er juin 2018
 
 152.511.4
-3Des
+3
 
-exceptions peuvent être admises par les chefs de service, notamment
+Des exceptions peuvent être admises par les chefs de service, notamment
 lorsque l'activité donnant lieu au port de l'uniforme n'est momentanément pas
 exercée ou lorsqu'elle n'implique aucun contact avec des tiers.
-4Sont réservées les dispositions particulières pour l'uniforme militaire en tant
+4
 
+Sont réservées les dispositions particulières pour l'uniforme militaire en tant
 qu'uniforme de service ainsi que les directives particulières émises.
 Entrée en vigueur
 
@@ -173,22 +182,21 @@ Art. 14 Le présent règlement entre en vigueur le 1er janvier 1997.
 Exécution et
 publication
 
-Art. 159) Le Département de l’économie, de la sécurité et de la culture est
+Art. 159) Le Département de la sécurité, de la digitalisation et de la culture est
 chargé de l'exécution du présent règlement, qui sera publié dans la Feuille
 officielle et inséré au Recueil de la législation neuchâteloise.
 
 9)
 
-La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
-(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
-départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
-immédiat.
+Dans tout le texte, la désignation des départements a été adaptée en application de l'article
+12 de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'État,
+du 26 juillet 2013 (FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et
+l'organisation des départements et de la chancellerie d'État, du 27 mai 2025 (FO 2025 N° 23),
+avec effet immédiat.
 
 3
 
 152.511.4
-
 Tableau10) annexe au règlement relatif aux obligations attachées à
 certaines fonctions de l'administration cantonale11)
 Exigence de
@@ -230,7 +238,8 @@ Huissier-ère du
 Conseil d’État
 Huissier-èreréceptionniste
 
-DÉPARTEMENT DE LA SANTÉ, DES RÉGIONS ET DES SPORTS
+DÉPARTEMENT DE LA SANTÉ, DE LA JEUNESSE ET DES SPORTS
+(DSJS)
 Secrétariat
 général
 Chef-fe de l'office
@@ -256,18 +265,17 @@ itinérant-e
 Concierge
 Aide-concierge
 
+Service des
+communes
 10)
 
-La désignation des départements a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
-(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
-départements et de la chancellerie d'État, du 6 mars 2024 (FO 2024 N° 10), avec effet au 1er
-mars 2024
-11) Teneur selon A du 29 mars 2021 (FO 2021 N° 13) avec effet rétroactif au 1er février 2021, A
-du 24 août 2022 (FO 2022 N° 35) avec effet au 1er septembre 2022 et A du 23 octobre 2024
+Teneur selon A du 6 mars 2024 (FO 2024 N° 10), avec effet au 1er mars 2024
+Teneur selon A du 29 mars 2021 (FO 2021 N° 13) avec effet rétroactif au 1 er février 2021, A
+du 24 août 2022 (FO 2022 N° 35) avec effet au 1 er septembre 2022 et A du 23 octobre 2024
 (FO 2024 N° 43) avec effet au 1er novembre 2024
 12) Pour mémoire, les chef-fe-s de service et les secrétaires généraux-ales gèrent librement leur
 temps (art. 10 RDF)
+11)
 
 4
 
@@ -303,8 +311,6 @@ libre du
 temps de
 travail12)
 
-Service des
-communes
 Chef-fe de service
 
 Service de
@@ -315,7 +321,8 @@ Chef-fe de service
 adjoint-e
 Chef-fe d’office
 
-DÉPARTEMENT DE L’ÉCONOMIE, DE LA SÉCURITÉ ET DE LA CULTURE
+DÉPARTEMENT DE LA SÉCURITÉ, DE LA DIGITALISATION ET DE LA
+CULTURE (DSDC)
 Service
 pénitentiaire
 Chef-fe de service
@@ -349,6 +356,10 @@ la Police
 neuchâteloise
 Adjoint-e au/à la
 commandant-e
+Chef-fe de la Police
+judiciaire
+Chef-fe de la Police
+de proximité
 
 5
 
@@ -358,10 +369,6 @@ Exigence de
 la nationalité
 suisse
 
-Chef-fe de la Police
-judiciaire
-Chef-fe de la Police
-de proximité
 Chef-fe de Police
 secours
 Chef-fe de la Police
@@ -374,17 +381,6 @@ Ensemble du
 personnel du
 service
 
-Service de
-l'économie
-Chef-fe de service
-Chef-fe de service
-adjoint-e
-Chef-fe de l’office
-du registre du
-commerce
-Chef-fe de projets II
-Chef-fe de projets III
-
 Service de la
 sécurité civile et
 militaire
@@ -396,12 +392,30 @@ Conseil d’État,
 collaborateur-trice
 spécialisé-e
 
+Service
+informatique de
+l'Entité
+neuchâteloise
+Chef-fe de Centre
+Ingénieur-e en
+sécurité des
+systèmes
+Ingénieur-e sécurité
+et télécom
+Chef-fe du Centre
+d’exploitation des
+solutions
+informatiques
+Technicien-ne
+
 Service de la
 culture
 Chef-fe de service
 Conservateur-trice
 cantonal-e, chef-fe
 d’office
+Directeur-trice du
+Laténium
 
 6
 
@@ -464,8 +478,6 @@ libre du
 temps de
 travail12)
 
-Directeur-trice du
-Laténium
 Chef-fe d’office
 
 Service des
@@ -473,8 +485,11 @@ poursuites et
 des faillites
 Chef-fe de l’office
 
-DÉPARTEMENT DE LA FORMATION, DES FINANCES ET DE LA
-DIGITALISATION
+Service des
+transports
+Chef-fe de service
+
+DÉPARTEMENT DE LA FORMATION ET DES FINANCES (DFFI)
 Service de
 l'enseignement
 obligatoire
@@ -501,16 +516,14 @@ d’entité, taxation
 des dossiers
 moyens
 
-Service
-informatique de
-l'Entité
-neuchâteloise
-Chef-fe de Centre
-Ingénieur-e en
-sécurité des
-systèmes
-Ingénieur-e sécurité
-et télécom
+DÉPARTEMENT DU DÉVELOPPEMENT TERRITORIAL ET DE
+L'ENVIRONNEMENT (DDTE)
+Service de
+l'aménagement
+du territoire
+Chef-fe de service
+Chef-fe de service
+adjoint-e
 
 7
 
@@ -519,45 +532,6 @@ et télécom
 Exigence de
 la nationalité
 suisse
-
-Prestation
-de
-serment
-
-Domicile
-dans le
-canton
-
-Domicile à
-proximité du
-lieu de
-travail
-
-Certificat
-médical
-
-Fonction
-physiquement
-éprouvante
-
-Chef-fe du Centre
-d’exploitation des
-solutions
-informatiques
-Technicien-ne
-
-DÉPARTEMENT DU DÉVELOPPEMENT TERRITORIAL ET DE
-L'ENVIRONNEMENT
-Service des
-transports
-Chef-fe de service
-
-Service de
-l'aménagement
-du territoire
-Chef-fe de service
-Chef-fe de service
-adjoint-e
 
 Service des
 ponts et
@@ -588,7 +562,45 @@ adjoint-e
 Conservateur-trice
 du RF
 
+Service de la
+faune, des forêts
+et de la nature
+Chef-fe de service
+Chef-fe de service
+adjoint-e
+Chef-fe de la
+section forêt
+Chef-fe de la
+section nature
+Ingénieur-e
+forestier-ère
+d'arrondissement
+Forestier-ère de
+cantonnement
+Chef-fe d'équipe
+Forestier-èrebûcheron-ne
+
 8
+
+Prestation
+de
+serment
+
+Domicile
+dans le
+canton
+
+Domicile à
+proximité du
+lieu de
+travail
+
+Certificat
+médical
+
+Fonction
+physiquement
+éprouvante
 
 Uniforme
 
@@ -629,23 +641,6 @@ libre du
 temps de
 travail12)
 
-Service de la
-faune, des forêts
-et de la nature
-Chef-fe de service
-Chef-fe de service
-adjoint-e
-Chef-fe de la
-section forêt
-Chef-fe de la
-section nature
-Ingénieur-e
-forestier-ère
-d'arrondissement
-Forestier-ère de
-cantonnement
-Chef-fe d'équipe
-Forestier-èrebûcheron-ne
 Chargé-e de
 sensibilisation et de
 surveillance de la
@@ -703,6 +698,13 @@ Fonction
 physiquement
 éprouvante
 
+Uniforme
+
+Gestion
+libre du
+temps de
+travail12)
+
 Service de la
 consommation
 et des affaires
@@ -711,7 +713,7 @@ Chimiste cantonale, chef-fe de service
 adjoint-e
 Équarrisseur-euse
 
-DÉPARTEMENT DE L'EMPLOI ET DE LA COHÉSION SOCIALE
+DÉPARTEMENT DE L'ÉCONOMIE ET DE LA COHÉSION SOCIALE (DECS)
 Secrétariat
 général
 Secrétaire général-e
@@ -722,6 +724,17 @@ Chef-fe de l’office
 de la politique
 familiale et de
 l’égalité
+
+Service de
+l'économie
+Chef-fe de service
+Chef-fe de service
+adjoint-e
+Chef-fe de l’office
+du registre du
+commerce
+Chef-fe de projets II
+Chef-fe de projets III
 
 Service de
 l’action sociale
@@ -735,28 +748,8 @@ Chef-fe de service
 adjoint-e
 Chef-fe de l'office
 du marché du travail
-Chef-fe de l'office
-des relations et des
-conditions de travail
-Inspecteur-trice
-
-Service des
-migrations
-Chef-fe de service
-
-Service de la
-cohésion
-multiculturelle
-Chef-fe de service
 
 10
-
-Uniforme
-
-Gestion
-libre du
-temps de
-travail12)
 
 152.511.4
 Exigence de
@@ -789,6 +782,20 @@ Gestion
 libre du
 temps de
 travail12)
+
+Chef-fe de l'office
+des relations et des
+conditions de travail
+Inspecteur-trice
+
+Service des
+migrations
+Chef-fe de service
+
+Service de la
+cohésion
+multiculturelle
+Chef-fe de service
 
 Caisse
 cantonale
