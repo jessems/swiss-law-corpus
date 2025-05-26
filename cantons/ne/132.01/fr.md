@@ -3,440 +3,260 @@ jurisdiction: "NE"
 number: "132.01"
 title: "Règlement d'exécution de la loi sur l'harmonisation des registres officiels de personnes et le contrôle des habitants"
 lang: "fr"
-version: "2021-05-25"
-source: "https://www.lexfind.ch/tolv/208655/fr"
+version: "2025-05-27"
+source: "https://rsn.ne.ch/DATA/program/books/rsne/htm/132.01.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11560"
-format: "pdf"
+format: "portal-html"
 ---
 
-132.01
-2
-juin
-2010
+2 juin 2010
 
-Règlement
-d'exécution de la loi sur l'harmonisation des registres
-officiels de personnes et le contrôle des habitants
-(RHRCH)
+Règlement d'exécution de la loi sur l'harmonisation des registres officiels de personnes et le contrôle des habitants (RHRCH)
 
-Etat au
-25 mai 2021
+[^1]
+
+Etat au 27 mai 2025
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi fédérale sur l'harmonisation des registres des habitants et d'autres
-registres officiels de personnes (loi sur l'harmonisation des registres, LHR), du
-23 juin 20061);
-vu l'ordonnance sur l'harmonisation des registres (OHR), du 21 novembre
-20072);
-vu la loi concernant l'harmonisation des registres officiels de personnes et le
-contrôle des habitants (LHRCH), du 3 novembre 20093);
-sur la proposition des conseillers d'Etat, respectivement, chef du Département
-de la justice, de la sécurité et des finances, et chef du Département de
-l'économie,
+
+vu la loi fédérale sur l'harmonisation des registres des habitants et d'autres registres officiels de personnes (loi sur l'harmonisation des registres, LHR), du 23 juin 2006[^2];
+
+vu l'ordonnance sur l'harmonisation des registres (OHR), du 21 novembre 2007[^3];
+
+vu la loi concernant l'harmonisation des registres officiels de personnes et le contrôle des habitants (LHRCH), du 3 novembre 2009[^4];
+
+sur la proposition des conseillers d'Etat, respectivement, chef du Département de la justice, de la sécurité et des finances, et chef du Département de l'économie,
+
 arrête:
 
-CHAPITRE PREMIER
-Harmonisation des registres
-Section première: autorités compétentes
-Département
-
-Article premier4) 1Le Département de l’économie, de la sécurité et de la
-culture (ci-après: DESC) est le département compétent en matière
-d'harmonisation des registres officiels de personnes.
-2
-
-Il en est l'autorité de surveillance.
-
-Service et office
-
-Art. 2 Le DESC exerce ses tâches par l'intermédiaire du service de l'économie
-dont l'organe d'exécution est le service de statistique (ci-après: STAT) qui veille
-à la bonne exécution de l'harmonisation des registres.
+# chapitre premier Harmonisation des registres
 
-Service
-informatique
+## Section première: autorités compétentes
 
-Art. 3 Le service informatique de l'Entité neuchâteloise (ci-après: SIEN), se
-charge des tâches informatiques et techniques.
+###### Article premier[^5] Département
 
-FO 2010 No 22
-1) RS 431.02
-2) RS 431.021
-3) RSN 132.0
-4) Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
-de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'État, du
-26 juillet 2013 (FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et
-l'organisation des départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21),
-avec effet immédiat.
+<sup>1</sup> Le Département de la sécurité, de la digitalisation et de la culture (ci-après: DSDC) est le département compétent en matière d'harmonisation des registres officiels de personnes.
 
-1
+<sup>2</sup> Il en est l'autorité de surveillance.
 
-132.01
-Registres
+###### Art. 2 Service et office
 
-Art. 4 En collaboration avec le SIEN, sont tenus sous forme électronique:
-a) le registre des habitants;
-b) le registre des électeurs.
+Le DSJS exerce ses tâches par l'intermédiaire du service de l'économie dont l'organe d'exécution est le service de statistique (ci-après: STAT) qui veille à la bonne exécution de l'harmonisation des registres.
 
-Communes:
-1. Registres
+###### Art. 3 Service informatique
 
-Art. 5 1Les communes tiennent, sous forme électronique, le registre des
-habitants et celui des électeurs.
-2
+Le service informatique de l'Entité neuchâteloise (ci-après: SIEN), se charge des tâches informatiques et techniques.
 
-Elles s'assurent que les personnes vivant dans les ménages collectifs (art. 2,
-let. abis OHR) sont inscrites dans le registre des habitants et, le cas échéant,
-dans celui des électeurs.
-2. Base de
-données des
-personnes
+###### Art. 4 Registres
 
-Art. 6 1Les données communales sont réunies dans la Base de données des
-personnes (BDP) cantonale.
-2
+En collaboration avec le SIEN, sont tenus sous forme électronique:
 
-Les communes communiquent à la BDP, quotidiennement et via le réseau
-informatique cantonal, chaque événement d'état civil et changement d'adresse
-dans leur registre des habitants.
-3. Bâtiments et
-logements
+- a) le registre des habitants;
+- b) le registre des électeurs.
 
-Art. 7 Tant qu'il n'existe pas de registre cantonal des bâtiments et des
-logements, les communes doivent utiliser le Registre fédéral des bâtiments et
-des logements (RegBL) pour saisir, sous forme informatique, les bâtiments et
-logements se trouvant sur leur territoire, ainsi que pour la réalisation de la
-statistique de la construction exigée par l'Office fédéral de la statistique (OFS).
+###### Art. 5 Communes: – 1. Registres
 
-4. Rues et
-adresses
+<sup>1</sup> Les communes tiennent, sous forme électronique, le registre des habitants et celui des électeurs.
 
-Art. 8 1Les communes fournissent au Système d'information du Territoire
-Neuchâtelois (SITN) la nomenclature des rues et adresses situées sur leur
-territoire et doivent l'appliquer.
-2
+<sup>2</sup> Elles s'assurent que les personnes vivant dans les ménages collectifs (art. 2, let. a<sup>bis</sup> OHR) sont inscrites dans le registre des habitants et, le cas échéant, dans celui des électeurs.
 
-Le SITN gère le référentiel cantonal des rues et adresse et le met à disposition
-au travers de son guichet cartographique.
+###### Art. 6 2. Base de données des personnes
 
-Section 2: numéro AVS
-Compétences:
-1. STAT
+<sup>1</sup> Les données communales sont réunies dans la Base de données des personnes (BDP) cantonale.
 
-Art. 9 Conformément aux dispositions en la matière, le STAT:
-a) annonce, collectivement pour tous les services du canton qui tiennent les
-registres prévus par la LHR, l'utilisation systématique du numéro d'assuré
-AVS à la Centrale de compensation qui en publie la liste sur son site Internet;
-b) s'assure que les services communaux du contrôle des habitants (désigné ciaprès: le service communal) obtiennent par le biais du SIEN les numéros
-d'assuré AVS, lors de sa première attribution globale.
+<sup>2</sup> Les communes communiquent à la BDP, quotidiennement et via le réseau informatique cantonal, chaque événement d'état civil et changement d'adresse dans leur registre des habitants.
 
-2. Communes
+###### Art. 7 3. Bâtiments et logements
 
-Art. 10 Les communes sont responsables de la mise à jour des numéros
-d'assurés AVS, au même titre que les autres informations de son registre des
-habitants.
+Tant qu'il n'existe pas de registre cantonal des bâtiments et des logements, les communes doivent utiliser le Registre fédéral des bâtiments et des logements (RegBL) pour saisir, sous forme informatique, les bâtiments et logements se trouvant sur leur territoire, ainsi que pour la réalisation de la statistique de la construction exigée par l'Office fédéral de la statistique (OFS).
 
-Section 3: numéro de bâtiment et de logement
-Principe
+###### Art. 8 4. Rues et adresses
 
-2
+<sup>1</sup> Les communes fournissent au Système d'information du Territoire Neuchâtelois (SITN) la nomenclature des rues et adresses situées sur leur territoire et doivent l'appliquer.
 
-Art. 11 Dans le cadre de l'harmonisation des registres, un numéro de bâtiment
-(identificateur fédéral de bâtiment, EGID) et un numéro de logement
-(identificateur fédéral de logement, EWID) sont attribués, par le service
-communal, à chaque personne inscrite dans le registre des habitants.
+<sup>2</sup> Le SITN gère le référentiel cantonal des rues et adresse et le met à disposition au travers de son guichet cartographique.
 
-132.01
+## Section 2: numéro AVS
 
-Logement
+###### Art. 9 Compétences: – 1. STAT
 
-Art. 12
+Conformément aux dispositions en la matière, le STAT:
 
-1
+- a) annonce, collectivement pour tous les services du canton qui tiennent les registres prévus par la LHR, l'utilisation systématique du numéro d'assuré AVS à la Centrale de compensation qui en publie la liste sur son site Internet;
+- b) s'assure que les services communaux du contrôle des habitants (désigné ci-après: le service communal) obtiennent par le biais du SIEN les numéros d'assuré AVS, lors de sa première attribution globale.
 
-Chaque logement doit pouvoir être aisément identifié sans équivoque.
+###### Art. 10 2. Communes
 
-2
+Les communes sont responsables de la mise à jour des numéros d'assurés AVS, au même titre que les autres informations de son registre des habitants.
 
-A cette fin et en cas de nécessité, l'accès au logement doit être assuré.
+## Section 3: numéro de bâtiment et de logement
 
-3
+###### Art. 11 Principe
 
-Dans les bâtiments complexes, les communes peuvent choisir de numéroter
-physiquement les logements.
-Transmission des
-données
-
-Art. 13 1Les données qui permettent l'attribution et l'introduction du numéro de
-logement doivent être transmises, au service communal, sous une forme
-permettant un traitement informatique.
-2
-
-En principe, le service communal gère les contacts avec les fournisseurs de
-données (propriétaires, gérances, locataires).
-3
-
-En cas de besoin, le STAT peut proposer un format, un jour de référence et des
-modalités de transmission des données.
-
-Section 4: mise à disposition et utilisation des données
-Mise à disposition:
-1. de l'Etat
-
-Art. 14 1Les données contenues dans les registres communaux sont mises
-systématiquement à disposition de l'administration cantonale au travers de la
-BDP, aux fins de gestion administrative ou dans un but statistique.
-2
-
-Sur la proposition du STAT, en collaboration avec le SIEN, le DESC établit des
-directives concernant la procédure de consultation, la transmission et l'utilisation
-réciproques des données entre l'Etat et les communes.
-2. des registres
-des habitants
-
-Art. 15 La personne préposée au contrôle des habitants communique d'office,
-sous forme cryptée et par voie électronique, par le biais du réseau cantonal et
-de la plate-forme fédérale informatique sécurisés, les arrivées et les départs
-intercantonaux ou intercommunaux, respectivement aux communes de
-provenance et de destination.
-
-CHAPITRE 2
-Contrôle des habitants
-Section première: autorités compétentes
-Département
-
-Art. 16 Département de l’économie, de la sécurité et de la culture (DESC) est
-le département compétent en matière de contrôle des habitants.
-2
-
-Il en est l'autorité de surveillance.
-
-Service et office
-
-Art. 175) 1Le DESC exerce ses tâches par l'intermédiaire du service cantonal
-de la population6).
-
-5)
-
-6)
-
-Teneur selon A du 19 novembre 2014 (FO 2014 N° 47) avec effet rétroactif au 1 er septembre
-2014
-Anciennement service de la justice
-
-3
-
-132.01
-2
-
-Outre les attributions qui sont conférées par la loi et le DESC, le service
-cantonal de la population:
-a) veille à ce que les dispositions sur le contrôle des habitants soient appliquées
-de façon uniforme par les personnes préposées au contrôle des habitants;
-b) conseille et informe les personnes préposées au contrôle des habitants;
-c) élabore les directives nécessaires et les fait appliquer;
-d) établit, après consultation des personnes préposées au contrôle des
-habitants, les formulaires-type concernant, notamment, l'attestation de
-domicile, l'attestation de séjour et la déclaration de domicile;
-e) assure la formation des personnes préposées au contrôle des habitants et de
-leurs suppléants.
+Dans le cadre de l'harmonisation des registres, un numéro de bâtiment (identificateur fédéral de bâtiment, EGID) et un numéro de logement (identificateur fédéral de logement, EWID) sont attribués, par le service communal, à chaque personne inscrite dans le registre des habitants.
 
-Section 2: contrôle des habitants
-Déclaration
-d'arrivée
+###### Art. 12 Logement
 
-Art. 18 1La déclaration d'arrivée (art. 39 LHRCH) doit contenir, pour chaque
-personne, les renseignements suivants:
-a) le numéro d’assuré AVS à treize positions (NAVS 13);
-b) le numéro attribué par l’office à la commune et le nom officiel de la commune;
-c) l’identificateur de bâtiment selon le Registre fédéral des bâtiments et des
-logements (RegBL) de l’office;
-d) l’identificateur de logement selon le RegBL, le ménage dont la personne est
-membre et la catégorie de ménage;
-e) le nom officiel de la personne et autres noms enregistrés à l’état civil;
-f) la totalité des prénoms cités dans l’ordre exact;
-g) l’adresse et adresse postale, y compris le numéro postal d’acheminement et
-le lieu;
-h) la date de naissance et le lieu de naissance;
-i) le lieu d’origine, si la personne est de nationalité suisse;
-j) le sexe;
-k) l’état civil;
-l) l’appartenance à une communauté religieuse reconnue de droit public ou
-reconnue d’une autre manière par le canton;
-m) la nationalité;
-n) le type d’autorisation, si la personne est de nationalité étrangère;
-o) l’établissement ou le séjour dans la commune;
-p) la commune d’établissement ou la commune de séjour;
-q) la date, la commune ou l’Etat de provenance;
-r) le droit de vote et l'éligibilité aux niveaux fédéral, cantonal et communal.
-2
+<sup>1</sup> Chaque logement doit pouvoir être aisément identifié sans équivoque.
 
-En outre, elle peut contenir les renseignements suivants:
+<sup>2</sup> A cette fin et en cas de nécessité, l'accès au logement doit être assuré.
 
-a) la langue maternelle;
-b) la filiation complète;
-c) la profession;
-4
+<sup>3</sup> Dans les bâtiments complexes, les communes peuvent choisir de numéroter physiquement les logements.
 
-132.01
-d) le nom et l'adresse de l'employeur et, pour les personnes indépendantes, le
-lieu de travail;
-e) les autres nationalités;
-f) les relations familles (liens avec le conjoint ou les enfants mineurs);
-g) le représentant légal éventuel;
-h) les noms usuels ou de célibataire.
-3
+###### Art. 13 Transmission des données
 
-En cas de séjour (art. 44, al. 3 LHRCH), chaque personne de nationalité
-étrangère présentera comme pièce de légitimation, une carte d'identité ou un
-passeport non échu, établi par sa représentation diplomatique ou consulaire.
-Séjour particulier
+<sup>1</sup> Les données qui permettent l'attribution et l'introduction du numéro de logement doivent être transmises, au service communal, sous une forme permettant un traitement informatique.
 
-Art. 19 La déclaration de séjour (art. 47 LHRCH) est applicable, par analogie,
-aux personnes en séjour dans un ménage collectif (art. 2, al. abis OHR), ainsi
-qu'aux personnes ("globe-trotter") dont le dernier domicile est dans la commune
-et qui, ne s'étant pas créées un nouveau domicile, ni en Suisse, ni à l'étranger
-(art. 24, al. 1 CC), sont inscrites sous la rubrique "ménage administratif".
+<sup>2</sup> En principe, le service communal gère les contacts avec les fournisseurs de données (propriétaires, gérances, locataires).
 
-Déclaration de
-départ
+<sup>3</sup> En cas de besoin, le STAT peut proposer un format, un jour de référence et des modalités de transmission des données.
 
-Art. 20
+## Section 4: mise à disposition et utilisation des données
 
-1
-
-La déclaration de départ contient les informations suivantes:
+###### Art. 14 Mise à disposition: – 1. de l'Etat
 
-a) en cas de départ: la date, la commune ou l'Etat de destination;
-b) en cas de déménagement dans la commune: la date;
-c) en cas de décès: la date.
-2
+<sup>1</sup> Les données contenues dans les registres communaux sont mises systématiquement à disposition de l'administration cantonale au travers de la BDP, aux fins de gestion administrative ou dans un but statistique.
 
-Lors d'une déclaration de départ, (art. 50 LHRCH), les données recueillies
-peuvent être communiquées par la personne préposée au contrôle des
-habitants à d'autres services ou entités ayant besoins de celles-ci dans
-l'accomplissement de leurs tâches.
-Emoluments
-
-Art. 21
+<sup>2</sup> Sur la proposition du STAT, en collaboration avec le SIEN, le DESC établit des directives concernant la procédure de consultation, la transmission et l'utilisation réciproques des données entre l'Etat et les communes.
 
-1
+###### Art. 15 2. des registres des habitants
 
-Il est perçu les émoluments suivants par adulte:
+La personne préposée au contrôle des habitants communique d'office, sous forme cryptée et par voie électronique, par le biais du réseau cantonal et de la plate-forme fédérale informatique sécurisés, les arrivées et les départs intercantonaux ou intercommunaux, respectivement aux communes de provenance et de destination.
 
-a) délivrance d'une attestation de domicile lors d’arrivée, de
-changement de données ou sur demande.......................
+# chapitre 2 Contrôle des habitants
 
-Fr. 10.—
+## Section première: autorités compétentes
 
-b) délivrance et renouvellement d'une attestation de séjour.
+###### Art. 16 Département
 
-Fr. 10.—
+Le Département de la sécurité, de la digitalisation et de la culture (DSDC) est le département compétent en matière de contrôle des habitants.
 
-c) délivrance et renouvellement d'une déclaration de
-domicilie .........................................................................
+<sup>2</sup> Il en est l'autorité de surveillance.
 
-Fr. 10.—
+###### Art. 17[^6] Service et office
 
-d) duplicata et autres attestations .......................................
+<sup>1</sup> Le DSDC exerce ses tâches par l'intermédiaire du service cantonal de la population[^7].
 
-Fr. 10.—
+<sup>2</sup> Outre les attributions qui sont conférées par la loi et le DSDC, le service cantonal de la population:
 
-e) délivrance d'une attestation de domicile et de vie ...........
+- a) veille à ce que les dispositions sur le contrôle des habitants soient appliquées de façon uniforme par les personnes préposées au contrôle des habitants;
+- b) conseille et informe les personnes préposées au contrôle des habitants;
+- c) élabore les directives nécessaires et les fait appliquer;
+- d) établit, après consultation des personnes préposées au contrôle des habitants, les formulaires-type concernant, notamment, l'attestation de domicile, l'attestation de séjour et la déclaration de domicile;
+- e) assure la formation des personnes préposées au contrôle des habitants et de leurs suppléants.
 
-Fr. 10.—
+## Section 2: contrôle des habitants
 
-f) délivrance d'une attestation de départ ............................
+###### Art. 18 Déclaration d'arrivée
 
-Fr. 10.—
+<sup>1</sup> La déclaration d'arrivée (art. 39 LHRCH) doit contenir, pour chaque personne, les renseignements suivants:
 
-2
+- a) le numéro d’assuré AVS à treize positions (NAVS 13);
+- b) le numéro attribué par l’office à la commune et le nom officiel de la commune;
+- c) l’identificateur de bâtiment selon le Registre fédéral des bâtiments et des logements (RegBL) de l’office;
+- d) l’identificateur de logement selon le RegBL, le ménage dont la personne est membre et la catégorie de ménage;
+- e) le nom officiel de la personne et autres noms enregistrés à l’état civil;
+- f) la totalité des prénoms cités dans l’ordre exact;
+- g) l’adresse et adresse postale, y compris le numéro postal d’acheminement et le lieu;
+- h) la date de naissance et le lieu de naissance;
+- i) le lieu d’origine, si la personne est de nationalité suisse;
+- j) le sexe;
+- k) l’état civil;
+- l) l’appartenance à une communauté religieuse reconnue de droit public ou reconnue d’une autre manière par le canton;
+- m) la nationalité;
+- n) le type d’autorisation, si la personne est de nationalité étrangère;
+- o) l’établissement ou le séjour dans la commune;
+- p) la commune d’établissement ou la commune de séjour;
+- q) la date, la commune ou l’Etat de provenance;
+- r) le droit de vote et l'éligibilité aux niveaux fédéral, cantonal et communal.
 
-Les renseignements donnés, sous quelque forme que ce soit, sont soumis à un
-émolument compris entre 10 et 200 francs, en fonction du temps consacré; la
-gratuité peut être accordée pour des utilisations non commerciales.
-3
+<sup>2</sup> En outre, elle peut contenir les renseignements suivants:
 
-Les émoluments sont perçus et encaissés par les personnes préposées au
-contrôle des habitants; ils restent acquis à la commune.
+- a) la langue maternelle;
+- b) la filiation complète;
+- c) la profession;
+- d) le nom et l'adresse de l'employeur et, pour les personnes indépendantes, le lieu de travail;
+- e) les autres nationalités;
+- f) les relations familles (liens avec le conjoint ou les enfants mineurs);
+- g) le représentant légal éventuel;
+- h) les noms usuels ou de célibataire.
 
-Section 3: registre communal des habitants
-Contenu
+<sup>3</sup> En cas de séjour (art. 44, al. 3 LHRCH), chaque personne de nationalité étrangère présentera comme pièce de légitimation, une carte d'identité ou un passeport non échu, établi par sa représentation diplomatique ou consulaire.
 
-Art. 22 1En plus des renseignements figurant dans la déclaration d'arrivée, le
-registre communal des habitants doit contenir les informations à caractère
-technique suivantes:
-a) les numéros d'identification individuels (numéro de personnes, NAVS13);
+###### Art. 19 Séjour particulier
 
-5
+La déclaration de séjour (art. 47 LHRCH) est applicable, par analogie, aux personnes en séjour dans un ménage collectif (art. 2, al. a<sup>bis</sup>OHR), ainsi qu'aux personnes ("globe-trotter") dont le dernier domicile est dans la commune et qui, ne s'étant pas créées un nouveau domicile, ni en Suisse, ni à l'étranger (art. 24, al. 1 CC), sont inscrites sous la rubrique "ménage administratif".
 
-132.01
-b) le genre de papiers déposés;
-c) le type d'autorisation de séjour (pour les personnes de nationalité étrangère);
-d) les relations "ménage" (personnes vivant dans le même logement);
-e) l'adresse par les numéros EGID, EWID, administratifs ou autres du bâtiment
-et du logement;
-f) les autres types d'adresses (autres lieux de séjour éventuels, domicile actuel
-en cas de séjour, adresses précédentes dans la commune, etc.);
-g) les dates touchant l'un ou l'autre des événements ou caractéristiques de la
-déclaration d'arrivée ou de départ (date de dépôts des papiers, date de
-départ, date de décès, date de changement d'état civil, de nom, de
-nationalité, d'adresse, etc.);
-h) si elles sont connues, les dates relatives aux autorisations délivrées aux
-ressortissants étrangers (date d'entrée en Suisse, date de dépôt des papiers
-dans le canton, dates de début et d'échéance de validité de l'autorisation,
-date de dépôt d'une demande d'asile, date d'admission provisoire, date de
-changement du type d'autorisation de séjour, etc.);
-i) les dates de début de validité et d'échéance des documents fournis par le
-service communal du contrôle des habitants.
-2
+###### Art. 20 Déclaration de départ
 
-Le SIEN peut autoriser les personnes préposées au contrôle des habitants à
-différer provisoirement l'introduction de ces informations dans le registre
-communal, en tenant compte, notamment, des moyens informatiques dont ils
-disposent.
-Prescriptions
-techniques et
-contrôles de
-qualité
+<sup>1</sup> La déclaration de départ contient les informations suivantes:
 
-Art. 23 1Les personnes préposées au contrôle des habitants sont tenues de
-respecter les procédures définies par les éditeurs de logiciels pour les registres
-des habitants et agréées par le SIEN.
-2
+- a) en cas de départ: la date, la commune ou l'Etat de destination;
+- b) en cas de déménagement dans la commune: la date;
+- c) en cas de décès: la date.
 
-Elles doivent collaborer aux contrôles périodiques de qualité organisés par le
-SIEN et participer à la mise à jour nécessaire des registres.
-Transmission des
-données
+<sup>2</sup> Lors d'une déclaration de départ, (art. 50 LHRCH), les données recueillies peuvent être communiquées par la personne préposée au contrôle des habitants à d'autres services ou entités ayant besoins de celles-ci dans l'accomplissement de leurs tâches.
 
-Art. 24 Les informations contenues dans les registres communaux des
-habitants sont transmises, chaque jour, automatiquement entre registres, par le
-réseau sécurisé cantonal et fédéral.
+###### Art. 21 Emoluments
 
-CHAPITRE 3
-Dispositions finales
-Abrogation
+<sup>1</sup> Il est perçu les émoluments suivants par adulte:
 
-Art. 25 Le règlement d'exécution de la loi sur le contrôle des habitants
-(RLCdH), du 23 décembre 19987), est abrogé.
+- a) délivrance d'une attestation de domicile lors d’arrivée, de changement de données ou sur demande............................................................................... Fr. 10.—
+- b) délivrance et renouvellement d'une attestation de séjour.......... Fr. 10.—
+- c) délivrance et renouvellement d'une déclaration de domicilie Fr. 10.—
+- d) duplicata et autres attestations .................................................. Fr. 10.—
+- e) délivrance d'une attestation de domicile et de vie ..................... Fr. 10.—
+- f) délivrance d'une attestation de départ ....................................... Fr. 10.—
 
-Entrée en vigueur
-et publication
+<sup>2</sup> Les renseignements donnés, sous quelque forme que ce soit, sont soumis à un émolument compris entre 10 et 200 francs, en fonction du temps consacré; la gratuité peut être accordée pour des utilisations non commerciales.
 
-Art. 26
+<sup>3</sup> Les émoluments sont perçus et encaissés par les personnes préposées au contrôle des habitants; ils restent acquis à la commune.
 
-1
+## Section 3: registre communal des habitants
 
-Le présent règlement entre en vigueur le 15 juin 2010.
+###### Art. 22 Contenu
 
-2
+<sup>1</sup> En plus des renseignements figurant dans la déclaration d'arrivée, le registre communal des habitants doit contenir les informations à caractère technique suivantes:
 
-Il fera l'objet d'une publication dans la Feuille officielle et sera inséré au Recueil
-de la législation neuchâteloise.
+- a) les numéros d'identification individuels (numéro de personnes, NAVS13);
+- b) le genre de papiers déposés;
+- c) le type d'autorisation de séjour (pour les personnes de nationalité étrangère);
+- d) les relations "ménage" (personnes vivant dans le même logement);
+- e) l'adresse par les numéros EGID, EWID, administratifs ou autres du bâtiment et du logement;
+- f) les autres types d'adresses (autres lieux de séjour éventuels, domicile actuel en cas de séjour, adresses précédentes dans la commune, etc.);
+- g) les dates touchant l'un ou l'autre des événements ou caractéristiques de la déclaration d'arrivée ou de départ (date de dépôts des papiers, date de départ, date de décès, date de changement d'état civil, de nom, de nationalité, d'adresse, etc.);
+- h) si elles sont connues, les dates relatives aux autorisations délivrées aux ressortissants étrangers (date d'entrée en Suisse, date de dépôt des papiers dans le canton, dates de début et d'échéance de validité de l'autorisation, date de dépôt d'une demande d'asile, date d'admission provisoire, date de changement du type d'autorisation de séjour, etc.);
+- i) les dates de début de validité et d'échéance des documents fournis par le service communal du contrôle des habitants.
 
-7)
+<sup>2</sup> Le SIEN peut autoriser les personnes préposées au contrôle des habitants à différer provisoirement l'introduction de ces informations dans le registre communal, en tenant compte, notamment, des moyens informatiques dont ils disposent.
 
-6
+###### Art. 23 Prescriptions techniques et contrôles de qualité
 
-FO 1999 N° 1
+<sup>1</sup> Les personnes préposées au contrôle des habitants sont tenues de respecter les procédures définies par les éditeurs de logiciels pour les registres des habitants et agréées par le SIEN.
+
+<sup>2</sup> Elles doivent collaborer aux contrôles périodiques de qualité organisés par le SIEN et participer à la mise à jour nécessaire des registres.
+
+###### Art. 24 Transmission des données
+
+Les informations contenues dans les registres communaux des habitants sont transmises, chaque jour, automatiquement entre registres, par le réseau sécurisé cantonal et fédéral.
+
+# chapitre 3 Dispositions finales
+
+###### Art. 25 Abrogation
+
+Le règlement d'exécution de la loi sur le contrôle des habitants (RLCdH), du 23 décembre 1998[^8], est abrogé.
+
+###### Art. 26 Entrée en vigueur et publication
+
+<sup>1</sup> Le présent règlement entre en vigueur le 15 juin 2010.
+
+<sup>2</sup> Il fera l'objet d'une publication dans la Feuille officielle et sera inséré au Recueil de la législation neuchâteloise.
+
+[^1]: FO 2010 No 22
+[^2]: RS 431.02
+[^3]: RS 431.021
+[^4]: RSN 132.0
+[^5]: Dans tout le texte, la désignation du département a été adaptée en application de l'article 12 de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'état, du 26 juillet 2013 (FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des départements et de la chancellerie d'état, du 27 mai 2025 (FO 2025 N° 23), avec effet immédiat.
+[^6]: Teneur selon A du 19 novembre 2014 (FO 2014 N° 47) avec effet rétroactif au 1<sup>er</sup> septembre 2014
+[^7]: Anciennement service de la justice
+[^8]: FO 1999 N° 1
