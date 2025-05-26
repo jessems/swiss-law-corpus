@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "410.23"
 title: "Loi concernant les autorités scolaires"
 lang: "fr"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/250202/fr"
+version: "2025-05-27"
+source: "https://www.lexfind.ch/tolv/254303/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10129"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Loi
 concernant les autorités scolaires (LAS)
 
 Etat au
-1er janvier 2025
+27 mai 2025
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu l'article 27 de la Constitution fédérale1);
@@ -44,12 +44,12 @@ Autorités
 Art. 28) Les autorités chargées des affaires scolaires sont:
 a) au niveau cantonal:
 – le Conseil d'Etat;
-– le Département de la formation, des finances et de la digitalisation (DFFD)
-(ci-après: le département);
+– le Département de la formation et des finances (ci-après: le département);
 b) au niveau communal, intercommunal et régional:
 – le Conseil communal et le Conseil d’établissement scolaire pour les écoles
 communales;
-
+– le comité scolaire, le comité scolaire régional et le Conseil d'établissement
+scolaire pour les écoles intercommunales ou régionales.
 RLN X 53
 1) RS 101
 2) RLN I 6; actuellement Constitution du 24 septembre 2000 (RSN 101)
@@ -62,14 +62,12 @@ RLN X 53
 2011-2012
 8) Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005 et L du 25 juin
 2008 (FO 2008 N° 33). La désignation du département a été adaptée en application de l'article
-40a de la L portant modification de la L sur l'organisation du Conseil d'État et de l'administration
-cantonale (LCE), du 22 mars 1983
+40a de la L portant modification de la loi sur l'organisation du Conseil d'État et de
+l'administration cantonale, du 29 juin 2021 (FO 2021 N° 27), avec effet au 1er septembre 2021.
 
 1
 
 410.23
-– le comité scolaire, le comité scolaire régional et le Conseil d'établissement
-scolaire pour les écoles intercommunales ou régionales.
 Conseil d'Etat
 
 Art. 3 1Le Conseil d'Etat exerce la surveillance de l'enseignement, de
@@ -120,12 +118,17 @@ Il assure la surveillance cantonale des centres scolaires régionaux en matière
 de scolarité obligatoire.
 Art. 5a11) 1Le département évalue la qualité des tâches accomplies par les
 différentes écoles.
+2
+
+Il présente un rapport à l'autorité communale ou intercommunale sur les
+résultats de son évaluation et propose, cas échéant, des mesures visant à
+améliorer l'accomplissement des tâches
 
 9)
 
 Teneur selon L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
-2011-2012, L du 18 février 2014 (FO 2014 N° 11) avec effet au 1er août 2014 et L du 5
-novembre 2024 (FO 2024 N° 47) avec effet au 1 er janvier 2025
+2011-2012, L du 18 février 2014 (FO 2014 N° 11) avec effet au 1 er août 2014 et L du 5
+novembre 2024 (FO 2024 N° 47) avec effet au 1er janvier 2025
 10) Teneur selon L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
 2011-2012
 11) Introduit par L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire 20112012
@@ -133,11 +136,6 @@ novembre 2024 (FO 2024 N° 47) avec effet au 1 er janvier 2025
 2
 
 410.23
-2
-
-Il présente un rapport à l'autorité communale ou intercommunale sur les
-résultats de son évaluation et propose, cas échéant, des mesures visant à
-améliorer l'accomplissement des tâches
 Compétences
 
 Art. 612) 1Il décide des principes pédagogiques généraux et arrête les
@@ -205,6 +203,7 @@ b) il donne son préavis sur les plans d'études et les programmes
 d'enseignement, sur les dispositions réglementaires et les directives que le
 département élabore;
 c) il désigne ses délégués aux diverses commissions d'études.
+
 12)
 
 Teneur selon L du 25 juin 2008 (FO 2008 N° 33)
@@ -271,12 +270,18 @@ scolaire
 
 Art. 1518) 1Les compétences du Conseil d’établissement scolaire sont définies
 dans la LCo.
+
+Direction d’école
+
+Art. 1619) Sous réserve de ratification par le Conseil d’Etat, le Conseil
+communal, le comité scolaire ou le comité scolaire régional a la faculté d’instituer
+une direction d’école à laquelle il peut déléguer une partie de ses attributions.
+
+2
+
 Le Conseil d’établissement scolaire entretient régulièrement des contacts avec
 le Conseil communal, le comité scolaire ou le comité scolaire régional afin
 d’assurer la bonne marche des affaires scolaires.
-2
-
-Direction d’école
 
 15)
 
@@ -285,14 +290,12 @@ Teneur selon L du 25 juin 2008 (FO 2008 N° 33)
 17) Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 15 août 2005, L du 25 juin
 2008 (FO 2008 N° 33) et L du 5 novembre 2024 (FO 2024 N° 47) avec effet au 1 er janvier 2025
 18) Teneur selon L du 25 juin 2008 (FO 2008 N° 33)
+19) Teneur selon L du 25 juin 2008 (FO 2008 N° 33)
 16)
 
 4
 
 410.23
-Art. 1619) Sous réserve de ratification par le Conseil d’Etat, le Conseil
-communal, le comité scolaire ou le comité scolaire régional a la faculté d’instituer
-une direction d’école à laquelle il peut déléguer une partie de ses attributions.
 Membres de
 direction et
 personnel
@@ -306,11 +309,11 @@ régional engage les directeurs et le personnel enseignant.
 
 Le Conseil communal, le comité scolaire ou le comité scolaire régional propose
 leur nomination au département désigné par le Conseil d'Etat.
+3
+
 Les communes et le Conseil d’Etat coordonnent leurs procédures
 d’engagement et de nomination pour assurer la mobilité du personnel
 enseignant.
-3
-
 2. Réduction ou
 suppression de
 poste
@@ -332,10 +335,10 @@ Recours
 Art. 1923) 1Les décisions des Conseils communaux, des comités scolaires et
 des comités scolaires régionaux fondées sur la présente loi peuvent faire l’objet
 d’un recours au département.
-Les décisions du département peuvent faire l’objet d’un recours auprès du
-Tribunal cantonal.
 2
 
+Les décisions du département peuvent faire l’objet d’un recours auprès du
+Tribunal cantonal.
 3
 
 La loi sur la procédure et la juridiction administratives (LPJA), du 27 juin 197924),
@@ -347,15 +350,21 @@ Entrée en vigueur
 
 Art. 20 Les communes disposent d'un délai fixé par le Conseil d'Etat pour
 organiser, conformément à la présente loi, les écoles secondaires.
-Art. 21 Son abrogées, à partir de la mise en vigueur de la loi, toutes
+Art. 21 Sont abrogées, à partir de la mise en vigueur de la loi, toutes
 dispositions contraires, notamment:
 – les articles 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 97, 98 et 99 de la loi sur
 l'enseignement primaire, du 18 novembre 190825);
 – les articles 4, 5, 6, 7, 8 et 9 de la loi sur l'enseignement secondaire, du 22
 avril 191926);
-19)
+– la loi sur l'enseignement ménager, du 3 décembre 194227).
+Art. 22
 
-Teneur selon L du 25 juin 2008 (FO 2008 N° 33)
+1
+
+La présente loi est soumise au référendum facultatif.
+
+20)
+
 Teneur selon L du 25 juin 2008 (FO 2008 N° 33) et L du 25 janvier 2011 (FO 2011 N° 5) avec
 effet au début de l'année scolaire 2011-2012
 21) Introduit par L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire 20112012
@@ -365,18 +374,11 @@ effet au 1er janvier 2011
 24) RSN 152.130
 25) RSN 410.10; actuellement L du 28 mars 1984
 26) RSN 410.131
-20)
+27) RLN I 784
 
 5
 
 410.23
-– la loi sur l'enseignement ménager, du 3 décembre 194227).
-Art. 22
-
-1
-
-La présente loi est soumise au référendum facultatif.
-
 2
 
 Le Conseil d'Etat pourvoit, s'il y a lieu, à la promulgation et à l'exécution de la
@@ -385,32 +387,28 @@ présente loi.
 Loi promulguée par arrêté du 13 décembre 1983.
 L'entrée en vigueur est fixée au 1er janvier 1984.
 
-27)
-
 6
-
-RLN I 784
 
 410.23
 Dispositions transitoires à la modification législative du 25 juin 200828)
+1
+
 Les commissions scolaires peuvent demeurer en fonction jusqu’à la fin de
 l’année scolaire 2008-2009 dans leur composition et avec leurs compétences
 actuelles.
-1
+2
 
 Elles sont dissoutes de plein droit au plus tard à la fin de l’année scolaire 20082009.
-2
+3
 
 Les Conseils d’établissement scolaire peuvent quant à eux être nommés dès
 le renouvellement des autorités communales en 2008.
-3
-
-Ils doivent être nommés en tous les cas au début de l’année scolaire 20092010.
 4
 
-Ils entrent en fonction dès qu’ils sont constitués.
-
+Ils doivent être nommés en tous les cas au début de l’année scolaire 20092010.
 5
+
+Ils entrent en fonction dès qu’ils sont constitués.
 
 28)
 
