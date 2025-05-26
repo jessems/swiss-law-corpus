@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "801.100"
 title: "Règlement concernant l'exercice des professions médicales universitaires et des autres professions de la santé"
 lang: "fr"
-version: "2024-03-01"
-source: "https://www.lexfind.ch/tolv/238659/fr"
+version: "2025-05-27"
+source: "https://www.lexfind.ch/tolv/254389/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11905"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ concernant l'exercice des professions médicales
 universitaires et des autres professions de la santé1)
 
 Etat au
-1er mars 2024
+27 mai 2025
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu les articles 52 à 73 de la loi de santé, du 6 février 19952);
@@ -79,8 +79,8 @@ département a été adaptée en application de l'article 12 de l'A fixant les a
 801.100
 une activité relevant des professions médicales universitaires ou des autres
 professions de la santé doit être, sauf exception, au bénéfice d'une autorisation
-délivrée par le Département de la santé, des régions et des sports (ci-après: le
-département).
+délivrée par le Département de la santé, de la jeunesse et des sports (ci-après:
+le département).
 2
 
 L'autorisation peut être refusée à la personne qui ne remplit pas les conditions
@@ -141,11 +141,12 @@ appréciée en fonction du programme et de la durée de la formation suivie.
 
 2
 
-l'organisation des départements et de la chancellerie d'État, du 6 mars 2024 (FO 2024 N° 10),
-avec effet au 1er mars 2024
-Introduit par A du 9 mars 2009 (FO 2009 N° 10) avec effet au 1 er avril 2009
+l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013 (FO 2013 N° 31)
+et de l’A portant modification de l’A fixant les attributions et l'organisation des départements et
+de la chancellerie d'État, du 27 mai 2025 (FO 2025 N° 23), avec effet immédiat.
+Introduit par A du 9 mars 2009 (FO 2009 N° 10) avec effet au 1er avril 2009
 Teneur selon A du 9 mars 2009 (FO 2009 N° 10) avec effet au 1 er avril 2009
-Teneur selon A du 9 mars 2009 (FO 2009 N° 10) avec effet au 1er avril 2009
+Teneur selon A du 9 mars 2009 (FO 2009 N° 10) avec effet au 1 er avril 2009
 
 801.100
 2
@@ -221,9 +222,9 @@ d'articles ou d'autres moyens analogues.
 
 8)
 
+Teneur selon A du 9 mars 2009 (FO 2009 N° 10) avec effet au 1er avril 2009
 Teneur selon A du 9 mars 2009 (FO 2009 N° 10) avec effet au 1 er avril 2009
-Teneur selon A du 9 mars 2009 (FO 2009 N° 10) avec effet au 1 er avril 2009
-10) Teneur selon A du 9 mars 2009 (FO 2009 N° 10) avec effet au 1er avril 2009
+10) Teneur selon A du 9 mars 2009 (FO 2009 N° 10) avec effet au 1 er avril 2009
 9)
 
 3
@@ -479,18 +480,18 @@ diplôme reconnu par la commission fédérale des professions médicales
 universitaires qui suit une formation postgrade FPH peut exercer sous
 surveillance d’un-e pharmacien-ne autorisé-e à pratiquer sous sa propre
 responsabilité professionnelle.
-L’exercice sous surveillance est soumis à autorisation délivrée par le service.
-
 2
 
-L’autorisation est valable trois ans et peut être renouvelée une fois.
+L’exercice sous surveillance est soumis à autorisation délivrée par le service.
 
 3
 
-L’autorisation n’est pas inscrite au registre fédéral des professions médicales
-universitaires (MedReg).
+L’autorisation est valable trois ans et peut être renouvelée une fois.
+
 4
 
+L’autorisation n’est pas inscrite au registre fédéral des professions médicales
+universitaires (MedReg).
 c) vaccination
 
 Art. 22b23) 1Est habilité-e à vacciner le-la pharmacien-ne- autorisé-e- (art. 22
@@ -500,15 +501,15 @@ sanguin délivré par la Foederatio Pharmaceutica Helveticae (FPH), ou d’un
 certificat jugé équivalent;
 b) une attestation de cours BLS-AED (Generic Provider) en réanimation cardiopulmonaire et défibrillation automatique externe délivrée par le Swiss
 ressucitation council (SRC).
+2
+
 Le-la pharmacien-ne qui entend procéder à des vaccinations doit s’annoncer
 au service auprès du-de la pharmacien-ne cantonal-e.
-2
+3
 
 En plus de l’annonce selon l’alinéa 2, il-elle informe au préalable le-la
 pharmacien-ne cantonal-e, de chaque campagne de vaccination prévue hors de
 la pharmacie.
-3
-
 4
 
 Il-elle ne peut procéder à des vaccinations que si les conditions cumulatives
@@ -525,9 +526,10 @@ intégrées dans le système qualité;
 e) le vaccin à administrer ressort de la liste établie par le département;
 f) la personne à vacciner est âgée de 16 ans au moins et ne présente pas de
 risques particuliers.
+5
+
 Il-elle n’est pas autorisé-e à vacciner à domicile.
 
-5
 6
 
 Toute vaccination doit être documentée, figurer dans le dossier du-de la patiente et être inscrite dans son carnet de vaccination ou dans son dossier
@@ -537,15 +539,15 @@ Toute vaccination doit être documentée, figurer dans le dossier du-de la patie
 
 Introduit par A du 9 mars 2009 (FO 2009 N° 10) avec effet au 1 er avril 2009 et modifié par A
 du 4 juillet 2022 (FO 2022 N° 27) avec effet immédiat
-23) Introduit par A du 13 février 2019 (FO 2019 N° 7) avec effet rétroactif au 1 er janvier 2019 et
+23) Introduit par A du 13 février 2019 (FO 2019 N° 7) avec effet rétroactif au 1er janvier 2019 et
 modifié par A du 4 juillet 2022 (FO 2022 N° 27) avec effet immédiat
 
 7
 
 801.100
-La vaccination n’est pas soumise à ordonnance.
-
 7
+
+La vaccination n’est pas soumise à ordonnance.
 
 d) prélèvements
 sanguins
@@ -574,10 +576,10 @@ de prévention des maladies.
 Il-elle doit assurer et garantir la documentation de l'acte effectué et du résultat
 afin de permettre, en cas de besoin, sa traçabilité et la communication fiable du
 résultat aux autres professionnels du domaine de la santé.
-A la suite d'une analyse médicale en pharmacie, il-elle n’est pas habilité-e ni à
-poser des diagnostics ni à remettre un éventuel traitement médicamenteux.
 3
 
+A la suite d'une analyse médicale en pharmacie, il-elle n’est pas habilité-e ni à
+poser des diagnostics ni à remettre un éventuel traitement médicamenteux.
 4
 
 Les résultats de l'analyse médicale sont communiqués au-à la patient-e avec
@@ -589,9 +591,9 @@ Art. 22e27) 1Le-la pharmacien-ne autorisé-e (art. 22) peut déléguer l’acte 
 vaccination, de prélèvement sanguin ou la réalisation d’analyses médicales à
 des personnes ayant suivi les formations accréditées et les formations continues
 adéquates.
-La responsabilité de l’acte incombe à la personne qui délègue l’acte.
-
 2
+
+La responsabilité de l’acte incombe à la personne qui délègue l’acte.
 
 Chiropraticien-ne
 
@@ -754,7 +756,7 @@ stimulant sa capacité de les accomplir.
 
 10
 
-Abrogé par A du 9 mars 2009 (FO 2009 N° 10) avec effet au 1 er avril 2009
+Abrogé par A du 9 mars 2009 (FO 2009 N° 10) avec effet au 1er avril 2009
 
 801.100
 Titre et formation
@@ -814,7 +816,6 @@ règlement transitoire d’exécution de la loi fédérale concernant l’adopti
 modification d’actes dans le cadre de la réforme de la péréquation financière et
 de la répartition des tâches entre la Confédération et les cantons (RPT) en
 matière de formation scolaire spéciale (REFOSCOS), du 19 décembre 200732).
-
 31)
 32)
 
@@ -896,8 +897,8 @@ Conférence suisse des directrices et directeurs cantonaux de la santé.
 
 33)
 
-Introduit par A du 14 décembre 2011 (FO 2011 N° 50) avec effet au 1er janvier 2012
 Introduit par A du 14 décembre 2011 (FO 2011 N° 50) avec effet au 1 er janvier 2012
+Introduit par A du 14 décembre 2011 (FO 2011 N° 50) avec effet au 1er janvier 2012
 35) Introduit par A du 14 décembre 2011 (FO 2011 N° 50) avec effet au 1 er janvier 2012
 34)
 
