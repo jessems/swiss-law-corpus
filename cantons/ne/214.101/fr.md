@@ -3,197 +3,130 @@ jurisdiction: "NE"
 number: "214.101"
 title: "Règlement d'exécution de la loi sur le traitement des actes à cause de mort et actes similaires"
 lang: "fr"
-version: "2021-05-25"
-source: "https://www.lexfind.ch/tolv/208786/fr"
+version: "2025-05-27"
+source: "https://rsn.ne.ch/DATA/program/books/rsne/htm/214.101.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12272"
-format: "pdf"
+format: "portal-html"
 ---
 
-214.101
-22
-décembre
-2010
+22 décembre 2010
 
 Règlement
-d'exécution de la loi sur le traitement des actes à cause de
-mort et actes similaires (RE-LACDM)
 
-Etat au
-25 mai 2021
+d'exécution de la loi sur le traitement des actes à cause de mort et actes similaires (RE-LACDM)
+
+[^1]
+
+Etat au 27 mai 2025
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi sur le traitement des actes à cause de mort et actes similaires
-(LACDM)1), du 2 novembre 2010;
-sur la proposition du conseiller d'Etat, chef du Département de la justice, de la
-sécurité et des finances
+
+vu la loi sur le traitement des actes à cause de mort et actes similaires (LACDM)[^2], du 2 novembre 2010;
+
+sur la proposition du conseiller d'Etat, chef du Département de la justice, de la sécurité et des finances
+
 arrête:
 
-CHAPITRE PREMIER
-Organisation
-Département
+# CHAPITRE PREMIER Organisation
 
-Article premier2) Le Département de l’économie, de la sécurité et de la culture
-(ci-après: le département) est chargé de l'application de la LACDM.
+###### Article premier[^3] Département
 
-Service
+Le Département de la sécurité, de la digitalisation et de la culture (ci-après: le département) est chargé de l'application de la LACDM.
 
-Art. 2 Le département agit par le service cantonal de la population3).
+###### Art. 2 Service
 
-Fourniture du
-matériel
+Le département agit par le service cantonal de la population[^4].
 
-Art. 3 L'Etat fournit aux notaires, sur demande et à leurs frais:
-a) le répertoire alphabétique des actes à cause de mort et actes similaires qu'ils
-reçoivent en dépôt;
-b) le registre des bénéfices d'inventaire.
+###### Art. 3 Fourniture du matériel
 
-CHAPITRE 2
-Certificat d'hérédité
-Autorité
-administrative
+L'Etat fournit aux notaires, sur demande et à leurs frais:
 
-Art. 4 L'office des impôts immobiliers et de succession reçoit une expédition
-du certificat d'hérédité aux frais de la succession.
+- a) le répertoire alphabétique des actes à cause de mort et actes similaires qu'ils reçoivent en dépôt;
+- b) le registre des bénéfices d'inventaire.
 
-CHAPITRE 3
-Données personnelles
-Traitement des
-données
-personnelles
-FO 2010 No 51
-1) RSN 214.10
-2) La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
-(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
-départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
-immédiat.
-3) Anciennement service de la justice
+# CHAPITRE 2 Certificat d'hérédité
 
-1
+###### Art. 4 Autorité administrative
 
-214.101
-Art. 54) Sont autorisés à traiter des données personnelles en lien avec la
-LACDM ou à communiquer des données sous forme électronique:
-a) les communes;
-b) l'office des impôts immobiliers et de succession;
-c) le service des contributions;
-d) l'office des poursuites;
-e) l'office des faillites;
-f) le service informatique de l'entité neuchâteloise;
-g) le greffe du tribunal civil;
-h) l’office des archives de l’Etat;
-i) les notaires.
-Données traitées
+L'office des impôts immobiliers et de succession reçoit une expédition du certificat d'hérédité aux frais de la succession.
 
-Art. 5a5)
+# CHAPITRE 3 Données personnelles
 
-1
+###### Art. 5[^5] Traitement des données personnelles
 
-Le catalogue des données traitées se compose:
+Sont autorisés à traiter des données personnelles en lien avec la LACDM ou à communiquer des données sous forme électronique:
 
-a) des données relatives à la personne selon les registres des habitants;
-b) de la dernière taxation du défunt, en tant que personne seule ou mariée, du
-service des contributions;
-c) des inventaires successoraux déposés dans le cadre de la succession du
-conjoint prédécédé;
-d) des données des registres des offices des poursuites et faillites;
-e) des données du greffe du Tribunal civil en lien avec la LACDM (administration
-d'office de la succession, répudiation par un héritier, répudiation par tous les
-héritiers et liquidation par l'Office des faillites, liquidation officielle, désignation
-du représentant de la communauté héréditaire, requête d'inventaire, clôture
-d'inventaire);
-f) de l'existence des actes à cause de mort et actes similaires;
-g) de l’exécuteur testamentaire si le défunt en a désigné un.
-2
+- a) les communes;
+- b) l'office des impôts immobiliers et de succession;
+- c) le service des contributions;
+- d) l'office des poursuites;
+- e) l'office des faillites;
+- f) le service informatique de l'entité neuchâteloise;
+- g) le greffe du tribunal civil;
+- h) l’office des archives de l’Etat;
+- i) les notaires.
 
-Les notaires et le greffe du Tribunal civil ont un accès complet à ces données.
+###### Art. 5a[^6] Données traitées
 
-Protection et
-sécurité
+<sup>1</sup> Le catalogue des données traitées se compose:
 
-Art. 5b6) Le service informatique de l'entité neuchâteloise garantit la protection
-et la sécurité des données.
+- a) des données relatives à la personne selon les registres des habitants;
+- b) de la dernière taxation du défunt, en tant que personne seule ou mariée, du service des contributions;
+- c) des inventaires successoraux déposés dans le cadre de la succession du conjoint prédécédé;
+- d) des données des registres des offices des poursuites et faillites;
+- e) des données du greffe du Tribunal civil en lien avec la LACDM (administration d'office de la succession, répudiation par un héritier, répudiation par tous les héritiers et liquidation par l'Office des faillites, liquidation officielle, désignation du représentant de la communauté héréditaire, requête d'inventaire, clôture d'inventaire);
+- f) de l'existence des actes à cause de mort et actes similaires;
+- g) de l’exécuteur testamentaire si le défunt en a désigné un.
 
-Conservation
+<sup>2</sup> Les notaires et le greffe du Tribunal civil ont un accès complet à ces données.
 
-Art. 5c7)
+###### Art. 5b[^7] Protection et sécurité
 
-1
+Le service informatique de l'entité neuchâteloise garantit la protection et la sécurité des données.
 
-Les données sont conservées dans le fichier pendant vingt ans.
+###### Art. 5c[^8] Conservation
 
-2
+<sup>1</sup> Les données sont conservées dans le fichier pendant vingt ans.
 
-Pendant ce délai, l'accès à celles-ci est libre.
+<sup>2</sup> Pendant ce délai, l'accès à celles-ci est libre.
 
-Proposition
+###### Art. 5d[^9] Proposition
 
-Art. 5d8) 1A l’échéance du délai de conservation, les données énumérées à
-l'article 5a sont proposées à l’office des archives de l’Etat (OAEN) conformément
-à l’article 7 de la loi sur l’archivage (LArch)9).
-Les données proposées à l’OAEN sont ensuite éliminées du fichier par
-effacement irréversible.
-2
+<sup>1</sup> A l’échéance du délai de conservation, les données énumérées à l'article 5a sont proposées à l’office des archives de l’Etat (OAEN) conformément à l’article 7 de la loi sur l’archivage (LArch)[^10].
 
-Maître des fichiers
-4)
+<sup>2</sup> Les données proposées à l’OAEN sont ensuite éliminées du fichier par effacement irréversible.
 
-5)
-6)
-7)
-8)
-9)
+###### Art. 6[^11] Maître des fichiers
 
-2
+Le département, par le service cantonal de la population[^12], est le maître des fichiers constitués pour l'accomplissement des tâches découlant de la LACDM.
 
-Teneur selon A du 17 octobre 2012 (FO 2012 N° 42) avec effet immédiat et A du 10 mai 2017
-(FO 2017 N° 19) avec effet au 1er juin 2017
-Introduit par A du 10 mai 2017 (FO 2017 N° 19) avec effet au 1er juin 2017
-Introduit par A du 10 mai 2017 (FO 2017 N° 19) avec effet au 1er juin 2017
-Introduit par A du 10 mai 2017 (FO 2017 N° 19) avec effet au 1er juin 2017
-Introduit par A du 10 mai 2017 (FO 2017 N° 19) avec effet au 1er juin 2017
-RSN 442.20
+###### Art. 7 Renvoi
 
-214.101
-Art. 610) Le département, par le service cantonal de la population11), est le
-maître des fichiers constitués pour l'accomplissement des tâches découlant de
-la LACDM.
-Renvoi
+Les dispositions législatives et réglementaires relatives au guichet sécurisé unique (GSU) règlent au surplus les autorisations d'accès et les modalités d'établissement et d'exécution des fichiers.
 
-Art. 7 Les dispositions législatives et réglementaires relatives au guichet
-sécurisé unique (GSU) règlent au surplus les autorisations d'accès et les
-modalités d'établissement et d'exécution des fichiers.
+# CHAPITRE 4 Répertoire des actes à cause de mort
 
-CHAPITRE 4
-Répertoire des actes à cause de mort
-Conservation du
-répertoire des
-actes à cause de
-mort
+###### Art. 8 Conservation du répertoire des actes à cause de mort
 
-Art. 8 L'office des impôts immobiliers et de succession conserve le répertoire
-alphabétique des actes à cause de mort dans le cas prévu à l'article 59 LACDM.
+L'office des impôts immobiliers et de succession conserve le répertoire alphabétique des actes à cause de mort dans le cas prévu à l'article 59 LACDM.
 
-CHAPITRE 5
-Dispositions finales
-Entrée en vigueur
-et publication
+# CHAPITRE 5 Dispositions finales
 
-Art. 9
+###### Art. 9 Entrée en vigueur et publication
 
-1
+<sup>1</sup> Le présent règlement entre en vigueur le 1<sup>er</sup> janvier 2011.
 
-Le présent règlement entre en vigueur le 1er janvier 2011.
+<sup>2</sup> Il sera publié dans la Feuille officielle et inséré au Recueil de la législation neuchâteloise.
 
-2
-
-Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
-neuchâteloise.
-
-10)
-11)
-
-Teneur selon A du 10 mai 2017 (FO 2017 N° 19) avec effet au 1er juin 2017
-Anciennement service de la justice
-
-3
+[^1]: FO 2010 No 51
+[^2]: RSN 214.10
+[^3]: La désignation du département a été adaptée en application de l'article 12 de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'état, du 26 juillet 2013 (FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des départements et de la chancellerie d'état, du 27 mai 2025 (FO 2025 N° 23), avec effet immédiat.
+[^4]: Anciennement service de la justice
+[^5]: Teneur selon A du 17 octobre 2012 (FO 2012 N° 42) avec effet immédiat et A du 10 mai 2017 (FO 2017 N° 19) avec effet au 1<sup>er</sup> juin 2017
+[^6]: Introduit par A du 10 mai 2017 (FO 2017 N° 19) avec effet au 1<sup>er</sup> juin 2017
+[^7]: Introduit par A du 10 mai 2017 (FO 2017 N° 19) avec effet au 1<sup>er</sup> juin 2017
+[^8]: Introduit par A du 10 mai 2017 (FO 2017 N° 19) avec effet au 1<sup>er</sup> juin 2017
+[^9]: Introduit par A du 10 mai 2017 (FO 2017 N° 19) avec effet au 1<sup>er</sup> juin 2017
+[^10]: RSN 442.20
+[^11]: Teneur selon A du 10 mai 2017 (FO 2017 N° 19) avec effet au 1<sup>er</sup> juin 2017
+[^12]: Anciennement service de la justice
