@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "861.102"
 title: "Règlement concernant le service de ramonage"
 lang: "fr"
-version: "2021-05-25"
-source: "https://www.lexfind.ch/tolv/226262/fr"
+version: "2025-05-27"
+source: "https://www.lexfind.ch/tolv/254451/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10012"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Règlement
 concernant le service de ramonage (RSR)
 
 Etat au
-25 mai 2021
+27 mai 2025
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur la prévention et la défense contre les incendies et les éléments
@@ -34,7 +34,7 @@ CHAPITRE PREMIER
 Autorités de surveillance et d'organisation
 Département
 
-Article premier3) 1Le Département de l’économie, de la sécurité et de la
+Article premier3) 1Le Département de la sécurité, de la digitalisation et de la
 culture (le département) est chargé de la surveillance du service de ramonage.
 2
 
@@ -44,10 +44,10 @@ présent règlement.
 
 Il délivre les autorisations de pratiquer et approuve les conventions signées
 entre les maîtres ramoneurs et les communes.
-Il peut retirer l’autorisation de pratiquer en cas de manquement grave ou répété
-du maître ramoneur.
 4
 
+Il peut retirer l’autorisation de pratiquer en cas de manquement grave ou répété
+du maître ramoneur.
 Communes
 
 Art. 24) 1Chaque commune est tenue d'organiser un service régulier de
@@ -62,14 +62,14 @@ suivants LPDIENS.
 FO 1996 No 47
 1) RSN 861.10 ; Teneur selon A du 18 décembre 2019 (FO 2019 N° 51) avec effet au 1 er janvier
 2020
-2) RSN 861.100 ; Teneur selon A du 18 décembre 2019 (FO 2019 N° 51) avec effet au 1 er janvier
+2) RSN 861.100 ; Teneur selon A du 18 décembre 2019 (FO 2019 N° 51) avec effet au 1er janvier
 2020
-3) Teneur selon A du 18 décembre 2019 (FO 2019 N° 51) avec effet au 1 er janvier 2020. Dans
-tout le texte, la désignation du département a été adaptée en application de l'article 12 de l'A
-fixant les attributions et l'organisation des départements et de la chancellerie d'État, du 26
-juillet 2013 (FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et
-l'organisation des départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21),
-avec effet immédiat.
+3) Teneur selon A du 18 décembre 2019 (FO 2019 N° 51) avec effet au 1 er janvier 2020. La
+désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
+départements et de la chancellerie d'État, du 27 mai 2025 (FO 2025 N° 23), avec effet
+immédiat.
 4) Teneur selon A du 18 décembre 2019 (FO 2019 N° 51) avec effet au 1 er janvier 2020
 
 1
@@ -103,6 +103,7 @@ a) principes
 
 pas procéder à l'installation de conduits de fumée, ni au tubage de cheminées.
 Art. 4b9)
+
 b) frais
 
 Art. 4c10) 1Les frais de contrôle, d’un montant forfaitaire de 150 francs, pour le
@@ -366,17 +367,18 @@ Art. 1319)
 
 Abrogé.
 
-La convention entre l’autorité communale et le maître ramoneur est établie pour
-une durée de cinq ans, renouvelable. Le SSCM et l’ECAP sont consultés.
 2
 
+La convention entre l’autorité communale et le maître ramoneur est établie pour
+une durée de cinq ans, renouvelable. Le SSCM et l’ECAP sont consultés.
 3
 
 Elle est soumise à émolument.
 
+4
+
 Elle peut être dénoncée en tout temps par l’autorité communale en cas de
 manquement grave ou répété du maître ramoneur.
-4
 
 CHAPITRE 4
 Obligations des maîtres ramoneurs et ordre de réparations
@@ -389,12 +391,12 @@ matière de police du feu et de ramonage.
 Le maître ramoneur doit en outre connaître toutes les installations, cheminées,
 canaux, conduits de fumée et tuyaux en service qui existent dans sa
 circonscription. Il est tenu de les contrôler et de les nettoyer.
+3
+
 Sur demande de l’autorité communale ou du département, le maître ramoneur
 doit communiquer la liste des installations thermiques de sa circonscription, en
 y incluant la localisation, l’année de fabrication de la chaudière ainsi que les
 principales données techniques.
-3
-
 Infractions,
 défectuosités et
 dégradations
@@ -446,18 +448,22 @@ communale et à la centrale neuchâteloise d’urgence (CNU).
 Conformément à l'article 9 LPDIENS, les maîtres ramoneurs sont tenus
 d'organiser entre eux un service de piquet. Le plan du service de piquet est
 communiqué à la CNU.
-Lorsqu’il est requis par la CNU, le ramoneur de piquet doit pouvoir se rendre
-sur place dans un délai d’une heure.
 3
 
-Collaboration des Art. 1925) 1Sur demande de l'autorité communale, le maître ramoneur
-maîtres ramoneurs accompagne la commission de police du feu chargée de l'inspection des
+Lorsqu’il est requis par la CNU, le ramoneur de piquet doit pouvoir se rendre
+sur place dans un délai d’une heure.
+Collaboration des Art. 1925)
+maîtres ramoneurs
 
+1
+
+Sur demande de l'autorité communale, le maître ramoneur
+accompagne la commission de police du feu chargée de l'inspection des
 bâtiments.
-Il doit également prêter son concours à l’ECAP, lorsqu'il s'agit d'expertises de
-cheminées.
 2
 
+Il doit également prêter son concours à l’ECAP, lorsqu'il s'agit d'expertises de
+cheminées.
 Rapport de travail
 et réclamations
 
@@ -466,11 +472,11 @@ de travail détaillé mentionnant le temps de travail passé sur site et qui ser
 base de facturation si les prestations effectuées s’écartent de plus de 20% vers
 le haut ou vers le bas, du temps imparti selon le tarif annexé. Sur demande, il
 lui remet un exemplaire du tarif cantonal.
+2
+
 Les réclamations concernant la facturation ou l’exécution du travail doivent être
 adressées au maître ramoneur. Si le litige persiste, le propriétaire ou le locataire
 peut s’adresser à l’autorité communale qui statue.
-2
-
 Assurances et
 responsabilité
 
@@ -494,7 +500,7 @@ valables jusqu’au 31 décembre 2021.
 23)
 
 Teneur selon A du 18 décembre 2019 (FO 2019 N° 51) avec effet au 1er janvier 2020
-Teneur selon A du 18 décembre 2019 (FO 2019 N° 51) avec effet au 1 er janvier 2020
+Teneur selon A du 18 décembre 2019 (FO 2019 N° 51) avec effet au 1er janvier 2020
 25) Teneur selon A du 18 décembre 2019 (FO 2019 N° 51) avec effet au 1 er janvier 2020
 26) Teneur selon A du 18 décembre 2019 (FO 2019 N° 51) avec effet au 1er janvier 2020
 27) Introduit par A du 18 décembre 2019 (FO 2019 N° 51) avec effet au 1 er janvier 2020
