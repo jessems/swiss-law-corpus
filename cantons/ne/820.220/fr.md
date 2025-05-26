@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "820.220"
 title: "Arrêté instituant le Tribunal arbitral cantonal prévu par la loi fédérale sur l'assurance-invalidité"
 lang: "fr"
-version: "2021-05-25"
-source: "https://www.lexfind.ch/tolv/225542/fr"
+version: "2025-05-27"
+source: "https://www.lexfind.ch/tolv/254412/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12121"
 format: "pdf"
 ---
@@ -19,12 +19,12 @@ instituant le Tribunal arbitral cantonal prévu par la loi
 fédérale sur l'assurance-invalidité
 
 Etat au
-25 mai 2021
+27 mai 2025
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur l’assurance-invalidité (LAI), du 19 juin 19591);
-vu la loi d’application de la loi fédérale sur l’assurance-vieillesse et survivants
-et de la loi fédérale sur l’assurance-invalidité, du 6 octobre 19932);
+vu la loi d’application de la loi fédérale sur l’assurance-vieillesse et survivants et
+de la loi fédérale sur l’assurance-invalidité, du 6 octobre 19932);
 sur la proposition du conseiller d'Etat, chef du Département de l’économie,
 arrête:
 
@@ -47,8 +47,12 @@ cantonal.
 
 Procédure
 
-Art. 3 1Le Tribunal arbitral est saisi par la voie de l'action de droit
-administratif.
+Art. 3
+
+1
+
+Le Tribunal arbitral est saisi par la voie de l'action de droit administratif.
+
 2
 
 Les dispositions de la loi sur la procédure et la juridiction administratives
@@ -67,22 +71,20 @@ pour le faire.
 
 Si elle n'agit pas dans le délai fixé, l'arbitre est désigné par la Cour de droit
 public.
+Rémunération
 
 FO 2008 No 16
 1) RS 831.20
 2) RSN 820.10
 3) Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 er janvier 2011
 4) RSN 152.130
-5) Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 er janvier 2011
+5) Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1er janvier 2011
 
 1
 
 820.220
-Rémunération
-
 Art. 5 Le Conseil d'Etat arrête la rémunération des membres du Tribunal
 arbitral.
-
 Disposition
 transitoire
 
@@ -92,7 +94,7 @@ présent arrêté sont transmises au Tribunal arbitral.
 
 Exécution
 
-Art. 76) 1Le Département de l’emploi et de la cohésion sociale est chargé de
+Art. 76) 1Le Département de l’économie et de la cohésion sociale est chargé de
 l’application du présent arrêté, qui entre en vigueur le 15 mars 2008.
 2
 
@@ -105,6 +107,6 @@ neuchâteloise.
 
 La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
 attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
-(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation
-des départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
+départements et de la chancellerie d'État, du 27 mai 2025 (FO 2025 N° 23), avec effet
 immédiat.
