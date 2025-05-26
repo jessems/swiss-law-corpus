@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "417.103"
 title: "Règlement relatif aux programmes Sports-Arts-Études, Sports-Arts-Apprentissage et Sport-Élite dans l’enseignement postobligatoire (sports-arts et formation)"
 lang: "fr"
-version: "2024-03-01"
-source: "https://www.lexfind.ch/tolv/238672/fr"
+version: "2025-05-27"
+source: "https://www.lexfind.ch/tolv/254334/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12434"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ relatif aux programmes Sports-Arts-Études, Sports-ArtsApprentissage et Sport-É
 postobligatoire (sports-arts et formation)
 
 État au
-1er mars 2024
+27 mai 2025
 
 Le Conseil d’État de la République et Canton de Neuchâtel,
 vu la loi sur l'enseignement secondaire supérieur, du 19 décembre 19841) ;
@@ -42,12 +42,12 @@ les lycées cantonaux et au centre de formation professionnelle neuchâtelois
 (CPNE) de concilier une formation à plein temps répondant à leurs aptitudes,
 avec la pratique intensive et de haut niveau d'une discipline sportive ou
 artistique.
+3
+
 Le programme SAA a pour but de permettre à des personnes au bénéfice d’un
 contrat d’apprentissage neuchâtelois de concilier une formation en mode dual
 répondant à leurs aptitudes, avec la pratique intensive et de haut niveau d'une
 discipline sportive ou artistique.
-3
-
 4
 
 Le programme SE a pour but d'offrir la possibilité de concilier études et pratique
@@ -90,9 +90,10 @@ Les critères sportifs sont définis par le service cantonal des sports.
 Les critères artistiques sont définis, selon la discipline concernée, par les
 services en charge des formations postobligatoires, des sports ou de la culture,
 cas échéant conjointement.
+4
+
 L’admission ne porte effet que sur une année scolaire et doit être renouvelée
 chaque année, en tenant compte des conditions-cadres prévues à l’article 9.
-4
 
 Section 2 : Commission d'évaluation SAE, SAA, SE
 Compétences
@@ -121,8 +122,8 @@ sont pas validées par un organisme spécialisé reconnu.
 Organisation
 
 Art. 54) 1Les membres de la commission d'évaluation sont désignés par le
-Département de la formation, des finances et de la digitalisation (ci- après : le
-département) au début de chaque période administrative.
+Département de la formation et des finances (ci- après : le département) au
+début de chaque période administrative.
 2
 
 Le service confie, en alternance, à chaque établissement, la convocation et le
@@ -152,8 +153,8 @@ direction de pôle ;
 La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
 attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
 (FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
-départements et de la chancellerie d'État, du 6 mars 2024 (FO 2024 N° 10), avec effet au 1er
-mars 2024
+départements et de la chancellerie d'État, du 27 mai 2025 (FO 2025 N° 23), avec effet
+immédiat.
 
 417.103
 d) d’un-e représentant-e du service cantonal des sports ;
@@ -172,10 +173,10 @@ commission peut statuer sans représentation de l’office des apprentissages.
 
 Pour les cas à traiter en rapport avec le programme SAA, la commission peut
 statuer sans représentation des lycées cantonaux.
-Pour assurer la coordination avec l’école obligatoire, un-e représentant-e du
-service de l’enseignement obligatoire peut participer aux séances, à titre d’invitée, avec voix consultative.
 5
 
+Pour assurer la coordination avec l’école obligatoire, un-e représentant-e du
+service de l’enseignement obligatoire peut participer aux séances, à titre d’invitée, avec voix consultative.
 6
 
 Pour assurer la coordination avec le domaine de la culture, un-e représentant- e
@@ -193,10 +194,10 @@ prévues à l'article 8.
 
 Pour les programmes SAE et SE, les modalités des mesures sont à définir par
 la direction de l'établissement fréquenté.
-Pour le programme SAA, l’office des apprentissages définit les modalités des
-mesures, avec l’entreprise formatrice et l’établissement concerné.
 3
 
+Pour le programme SAA, l’office des apprentissages définit les modalités des
+mesures, avec l’entreprise formatrice et l’établissement concerné.
 Disposition au sein Art. 8 1Pour les programmes SAE ou SE, l’établissement peut prendre les
 de l’établissement mesures suivantes à l'égard des bénéficiaires :
 ou de l’entreprise
@@ -209,12 +210,12 @@ c) des mesures d'information générale sur la pratique sportive et artistique.
 
 Pour les programmes SE, l'établissement peut également proposer un soutien
 scolaire à l'égard des bénéficiaires.
+3
+
 Pour le programme SAA, l’office des apprentissages s’assure de la mise en
 place de mesures adéquates avec l’entreprise formatrice et l’établissement
 concerné. Un avenant au contrat d’apprentissage est signé entre les parties et
 validé par l’office des apprentissages.
-3
-
 4
 
 Dans les lycées cantonaux et le CPNE, un-e membre de direction est déléguée à la coordination, à l'organisation ainsi qu'au suivi pédagogique.
@@ -236,6 +237,8 @@ décident du retrait de tout ou partie de ces aménagements, en cas de résultat
 scolaires insuffisants ou en cas de violation des obligations prévues dans le
 présent règlement ou dans les conditions-cadres par la personne en formation
 bénéficiaire ou ses représentant-e-s.
+3
+
 Pour le programme SAA, l’entreprise formatrice, en collaboration avec le
 service, définit les conditions de retrait de tout ou partie de ces aménagements.
 Une décision de retrait peut être prononcée, par le service, en cas de résultats
@@ -243,8 +246,6 @@ scolaires insuffisants ou en cas de violation des obligations prévues dans le
 présent règlement, dans les conditions-cadres ou dans l’avenant au contrat
 d’apprentissage (art. 8, al. 2), par la personne en formation bénéficiaire ou ses
 représentant-e-s.
-3
-
 4
 
 Les décisions d'exclusion aux programmes SAE ou SE sont prononcées par
@@ -274,11 +275,11 @@ la plus prometteuse.
 La mise en place d'un CRP fait l'objet d'une convention passée entre
 l'association sportive régionale du sport en question et les directions des
 établissements concernés, après aval du service.
+3
+
 Dans le respect des accords intercantonaux en vigueur, l’établissement peut
 accueillir dans le cadre du CRP des personnes en formation en provenance
 d'autres cantons.
-3
-
 Mise en place
 
 Art. 12 Les personnes en formation pratiquant une activité sportive individuelle
@@ -329,12 +330,12 @@ ou artistique
 
 son établissement. Elle perd les conditions-cadres dont elle bénéficiait. La
 direction fixe les conditions de réintégration dans le cursus normal.
+2
 
 La personne au bénéfice d’un programme SAA, qui interrompt son activité
 sportive ou artistique, doit immédiatement en avertir l’entreprise formatrice et le
 coordinateur ou la coordinatrice cantonal-e. Elle perd les conditions-cadres dont
 elle bénéficiait. L’avenant au contrat d’apprentissage est annulé par les parties.
-2
 
 Section 6 : Procédure et dispositions finales
 Recours
