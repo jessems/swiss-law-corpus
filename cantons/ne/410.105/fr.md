@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "410.105"
 title: "Arrêté concernant le subventionnement des classes dans la scolarité obligatoire"
 lang: "fr"
-version: "2024-03-01"
-source: "https://www.lexfind.ch/tolv/238517/fr"
+version: "2025-05-27"
+source: "https://www.lexfind.ch/tolv/254284/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11390"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ concernant le subventionnement des classes dans la
 scolarité obligatoire
 
 Etat au
-1er mars 2024
+27 mai 2025
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'organisation scolaire (LOS), du 28 mars 19841);
@@ -35,10 +35,10 @@ l'enseignement obligatoire.
 
 Principes
 
-Art. 23) 1Le Département de la formation, des finances et de la digitalisation
-(DFFD) (ci-après: le département) fixe les modalités de calcul permettant de
-définir le nombre de classes qui sera autorisé et subventionné dans les cycles
-1, 2 et 3 de la scolarité obligatoire.
+Art. 23) 1Le Département de la formation et des finances (ci-après: le
+département) fixe les modalités de calcul permettant de définir le nombre de
+classes qui sera autorisé et subventionné dans les cycles 1, 2 et 3 de la scolarité
+obligatoire.
 2
 
 Les classes de l'enseignement spécialisé des écoles publiques ainsi que les
@@ -81,11 +81,11 @@ FO 2012 No 42
 RSN 410.10
 2
 RSN 410.23
-3) Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
-de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'État, du
-26 juillet 2013 (FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et
-l'organisation des départements et de la chancellerie d'État, du 6 mars 2024 (FO 2024 N° 10),
-avec effet au 1er mars 2024
+3) La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
+départements et de la chancellerie d'État, du 27 mai 2025 (FO 2025 N° 23), avec effet
+immédiat.
 
 1
 
