@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "132.09"
 title: "Arrêté d'application de la législation fédérale sur l'asile"
 lang: "fr"
-version: "2021-05-25"
-source: "https://www.lexfind.ch/tolv/208727/fr"
+version: "2025-05-27"
+source: "https://www.lexfind.ch/tolv/254229/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11885"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Arrêté
 d'application de la législation fédérale sur l'asile (ALAsi)
 
 Etat au
-25 mai 2021
+27 mai 2025
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu l’article 12 de la Constitution fédérale1), du 18 avril 1999;
@@ -93,7 +93,7 @@ CHAPITRE 3
 Autorités et organes d'exécution
 Département
 
-Art. 58) 1Le Département de l'emploi et de la cohésion sociale (ci-après: le
+Art. 58) 1Le Département de l'économie et de la cohésion sociale (ci-après: le
 département) est chargé de l'exécution du présent arrêté.
 2
 
@@ -127,10 +127,9 @@ Art. 6 Le service des migrations (ci-après: le service) est chargé notamment:
 
 Teneur selon A du 6 janvier 2015 (FO 2015 N° 1) avec effet immédiat. La désignation du
 département a été adaptée en application de l'article 12 de l'A fixant les attributions et
-l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013 (FO 2013 N°
-31), avec effet au 1er août 2013 et de l’A portant modification de l’A fixant les attributions et
-l'organisation des départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21),
-avec effet immédiat.
+l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013 (FO 2013 N° 31)
+et de l’A portant modification de l’A fixant les attributions et l'organisation des départements et
+de la chancellerie d'État, du 27 mai 2025 (FO 2025 N° 23), avec effet immédiat.
 
 132.09
 a) de l'accueil, l'hébergement, l'octroi de l'aide matérielle, l'encadrement et la
@@ -220,10 +219,10 @@ c) gestion
 
 Art. 13 1Le service entreprend toutes les démarches utiles pour l'ouverture, le
 fonctionnement et la fermeture des structures de premier accueil.
-Il en assure la gestion et procède notamment à l’engagement du personnel
-d'encadrement.
 2
 
+Il en assure la gestion et procède notamment à l’engagement du personnel
+d'encadrement.
 d) règlement
 
 Art. 14 Le département précise, par voie de règlement, l'organisation et le
@@ -233,10 +232,10 @@ e) attribution
 
 Art. 15 1A leur arrivée dans le canton, les titulaires de permis N, F ou S sont
 attribués à une structure de premier accueil.
-Les bénéficiaires de l’aide d’urgence sont logés, en principe, dans une structure
-de premier accueil, en attente de l'exécution de leur renvoi du territoire suisse.
 2
 
+Les bénéficiaires de l’aide d’urgence sont logés, en principe, dans une structure
+de premier accueil, en attente de l'exécution de leur renvoi du territoire suisse.
 2. Structure de
 second accueil
 
@@ -308,9 +307,9 @@ le besoin
 Art. 24
 besoin.
 
-Les prestations d’assistance sont délivrées aux personnes dans le
-
 1
+
+Les prestations d’assistance sont délivrées aux personnes dans le
 
 2
 
@@ -363,9 +362,9 @@ Définition
 
 Art. 30
 
-L'aide sociale en matière d’asile comprend:
-
 1
+
+L'aide sociale en matière d’asile comprend:
 
 a) l'aide personnelle, notamment l'écoute, l'information et le conseil, au besoin
 l'intervention auprès d'autres organismes;
@@ -428,9 +427,10 @@ sociale. Il peut notamment, cumulativement ou exclusivement:
 a) modifier les obligations de contrôle à l'égard des bénéficiaires;
 b) leur distribuer un colis alimentaire, à l’exclusion de toute remise d’aide en
 espèce.
+3
+
 Les personnes privées d’aide sociale sont mises au bénéfice de l’aide
 d’urgence si les conditions d’octroi sont réunies.
-3
 
 6
 
@@ -449,10 +449,10 @@ Modalités d’octroi
 
 Art. 38 1L’aide d’urgence est octroyée sous la forme de prestations en nature
 ou de prestations pécuniaires journalières aux lieux désignés par le service.
-Le service peut refuser d’octroyer séparément les prestations d'hébergement
-et d'entretien.
 2
 
+Le service peut refuser d’octroyer séparément les prestations d'hébergement
+et d'entretien.
 Bénéficiaires
 
 Art. 39 Les personnes frappées d’une décision de non-entrée en matière
@@ -582,7 +582,6 @@ conventions avec les organisateurs de programmes de formation ou
 d'occupation.
 
 CHAPITRE 11
-
 8
 
 132.09
@@ -667,6 +666,9 @@ Entrée en vigueur
 et publication
 
 Art. 62
+
+10
+
 2
 
 1
@@ -675,5 +677,3 @@ Le présent arrêté entre immédiatement en vigueur.
 
 Il sera publié dans le Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
-
-10
