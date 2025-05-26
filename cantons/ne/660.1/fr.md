@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "660.1"
 title: "Arrêté concernant la répartition de la dîme de l’alcool"
 lang: "fr"
-version: "2024-03-01"
-source: "https://www.lexfind.ch/tolv/238615/fr"
+version: "2025-05-27"
+source: "https://www.lexfind.ch/tolv/254379/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33814"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Arrêté
 concernant la répartition de la dîme de l’alcool (ARDîme)
 
 État au
-1er mars 2024
+27 mai 2025
 
 Le Conseil d’État de la République et Canton de Neuchâtel,
 vu l'article 131, alinéa 3, de la Constitution fédérale, du 29 mai 18741) ;
@@ -47,10 +47,10 @@ Principe
 Art. 3 1Toute personne morale sans but lucratif, les communes du canton et
 les services de l’administration cantonale peuvent solliciter des aides financières
 provenant de la dîme de l’alcool, sous réserve de la suffisance des fonds.
-Il n’existe pas de droit à l'obtention des aides financières provenant de la dîme
-de l’alcool.
 2
 
+Il n’existe pas de droit à l'obtention des aides financières provenant de la dîme
+de l’alcool.
 Demande
 
 Art. 4 1Le ou la requérant-e adresse sa demande au service, au moyen du
@@ -111,10 +111,10 @@ Art. 74) 1Le service rend les décisions en matière d’aide financière ne
 dépassant pas 100'000 francs.
 2
 
-Le Département de la formation, des finances et de la digitalisation (ci-après :
-le département) rend les décisions en matière d’aide financière dépassant le
-montant mentionné à l’alinéa précédent et lorsque le service entend s’écarter du
-préavis du groupe de travail.
+Le Département de la formation et des finances (ci-après : le département) rend
+les décisions en matière d’aide financière dépassant le montant mentionné à
+l’alinéa précédent et lorsque le service entend s’écarter du préavis du groupe de
+travail.
 Voies de droit
 
 Art. 8 Les décisions du service et du département sont susceptibles de recours
@@ -151,7 +151,7 @@ législation neuchâteloise.
 La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
 attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
 (FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
-départements et de la chancellerie d'État, du 6 mars 2024 (FO 2024 N° 10), avec effet au 1er
-mars 2024
+départements et de la chancellerie d'État, du 27 mai 2025 (FO 2025 N° 23), avec effet
+immédiat.
 RSN 152.130
 RSN 152.100
