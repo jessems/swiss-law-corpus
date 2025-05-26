@@ -3,302 +3,186 @@ jurisdiction: "NE"
 number: "813.100"
 title: "Règlement d'exécution de la législation en matière de placement public et d'assurance-chômage"
 lang: "fr"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/235043/fr"
+version: "2025-05-27"
+source: "https://rsn.ne.ch/DATA/program/books/rsne/htm/813.100.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11917"
-format: "pdf"
+format: "portal-html"
 ---
 
-813.100
-3
-mai
-2017
+3 mai 2017
 
-Règlement
-d'exécution de la législation en matière de placement
-public et d'assurance-chômage (RELPAC)
+Règlement d'exécution de la législation en matière de placement public et d'assurance-chômage (RELPAC)
 
-État au
-1er janvier 2024
+[^1]
+
+État au 27 mai 2025
 
 Le Conseil d’État de la République et Canton de Neuchâtel,
-vu la loi fédérale sur le service de l'emploi et la location de services (LSE), du 6
-octobre 19891) ;
-vu la loi fédérale sur l'assurance-chômage obligatoire et l'indemnité en cas
-d'insolvabilité (LACI), du 25 juin 19822) ;
-vu la loi fédérale sur la partie générale du droit des assurances sociales (LPGA),
-du 6 octobre 20003) ;
-vu la loi sur l'emploi et l'assurance-chômage (LEmpl), du 25 mai 20044) ;
-sur la proposition du conseiller d'État, chef du Département de l'économie et de
-l'action sociale,
+
+vu la loi fédérale sur le service de l'emploi et la location de services (LSE), du 6 octobre 1989[^2] ;
+
+vu la loi fédérale sur l'assurance-chômage obligatoire et l'indemnité en cas d'insolvabilité (LACI), du 25 juin 1982[^3] ;
+
+vu la loi fédérale sur la partie générale du droit des assurances sociales (LPGA), du 6 octobre 2000[^4] ;
+
+vu la loi sur l'emploi et l'assurance-chômage (LEmpl), du 25 mai 2004[^5] ;
+
+sur la proposition du conseiller d'état, chef du Département de l'économie et de l'action sociale,
+
 arrête :
 
-CHAPITRE PREMIER
-Généralités
-But
+# chapitre premier Généralités
 
-Article premier Le présent règlement fixe les mesures d'exécution des
-dispositions fédérales et cantonales en matière de placement public et
-d'assurance-chômage.
+###### Article premier But
 
-Département
+Le présent règlement fixe les mesures d'exécution des dispositions fédérales et cantonales en matière de placement public et d'assurance-chômage.
 
-Art. 25) Le Département de l’emploi et de la cohésion sociale (ci-après : le
-département) est chargé de l'application des dispositions fédérales et
-cantonales en matière de placement public et d'assurance-chômage.
+###### Art. 2[^6] Département
 
-Service
+Le Département de l’économie et de la cohésion sociale (ci-après : le département) est chargé de l'application des dispositions fédérales et cantonales en matière de placement public et d'assurance-chômage.
 
-Art. 3 1Le service de l'emploi (ci-après : le service) est l'organe d'exécution du
-département.
-2
+###### Art. 3 Service
 
-Il gère les entités suivantes :
+<sup>1</sup> Le service de l'emploi (ci-après : le service) est l'organe d'exécution du département.
 
-– l'office du marché du travail (ci-après : OMAT) ;
-– l'office des relations et des conditions de travail (ci-après : ORCT).
+<sup>2</sup> Il gère les entités suivantes :
 
-CHAPITRE 2
-FO 2017 No 18
-1) RS 823.11
-2) RS 837.0
-3) RS 830.1
-4) RSN 813.10
-5) La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
-(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
-départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
-immédiat.
+- l'office du marché du travail (ci-après : OMAT) ;
+- l'office des relations et des conditions de travail (ci-après : ORCT).
 
-1
+# chapitre 2 Répartition des tâches au sein du service
 
-813.100
-Répartition des tâches au sein du service
-Section 1 : en général
-Art. 4 1En application de l'article 4, alinéa 3 LEmpl, le service assume les
-tâches de service public de l'emploi au sens des articles 24 et suivants LSE et
-celles dévolues à l'autorité cantonale en vertu de la LACI.
-2
+## Section 1 : en général
 
-Il détermine les modalités de collaboration avec les autorités de l'assurancechômage des autres cantons et avec les placeurs privés.
-3
+###### Art. 4
 
-Il entretient les contacts utiles avec les partenaires sociaux.
+<sup>1</sup> En application de l'article 4, alinéa 3 LEmpl, le service assume les tâches de service public de l'emploi au sens des articles 24 et suivants LSE et celles dévolues à l'autorité cantonale en vertu de la LACI.
 
-4
+<sup>2</sup> Il détermine les modalités de collaboration avec les autorités de l'assurance-chômage des autres cantons et avec les placeurs privés.
 
-Il gère les ressources mises à disposition par le fonds de compensation de
-l'assurance-chômage pour les frais d'administration des entités du service et
-présente les décomptes à l'organe de compensation conformément à l'article
-85, alinéa 1, lettre k LACI.
-5
+<sup>3</sup> Il entretient les contacts utiles avec les partenaires sociaux.
 
-Il se prononce sur les demandes de subvention concernant les mesures du
-marché du travail et établit les rapports, à l'attention de l'organe de
-compensation et de la commission de surveillance, portant sur les décisions
-ayant trait aux mesures du marché du travail conformément à l’article 85, lettres
-h et j LACI.
-6
+<sup>4</sup> Il gère les ressources mises à disposition par le fonds de compensation de l'assurance-chômage pour les frais d'administration des entités du service et présente les décomptes à l'organe de compensation conformément à l'article 85, alinéa 1, lettre *k* LACI.
 
-Il est responsable de l'exploitation du système d'information et de placement
-pour ce qui relève de la compétence du canton et donne des instructions
-concernant son utilisation aux institutions habilitées à accéder à ce système.
-7
+<sup>5</sup> Il se prononce sur les demandes de subvention concernant les mesures du marché du travail et établit les rapports, à l'attention de l'organe de compensation et de la commission de surveillance, portant sur les décisions ayant trait aux mesures du marché du travail conformément à l’article 85, lettres *h* et *j* LACI.
 
-Il est chargé de l'observation du marché du travail au sens des articles 29 et
-suivants LEmpl et contribue à l'évaluation des besoins et des expériences au
-sens de l'article 59a LACI.
-8
+<sup>6</sup> Il est responsable de l'exploitation du système d'information et de placement pour ce qui relève de la compétence du canton et donne des instructions concernant son utilisation aux institutions habilitées à accéder à ce système.
 
-Il effectue toutes les tâches qui ne sont pas attribuées à l'OMAT ou l'ORCT.
+<sup>7</sup> Il est chargé de l'observation du marché du travail au sens des articles 29 et suivants LEmpl et contribue à l'évaluation des besoins et des expériences au sens de l'article 59a LACI.
 
-Section 2 : office du marché du travail (OMAT)
-Généralités
+<sup>8</sup> Il effectue toutes les tâches qui ne sont pas attribuées à l'OMAT ou l'ORCT.
 
-Art. 5 1L’OMAT gère l’office régional de placement (ORP) qui effectue les
-tâches énumérées à l’article 6.
-L’OMAT effectue par ailleurs également les tâches énumérées à l’article 7.
+## Section 2 : office du marché du travail (OMAT)
 
-2
+###### Art. 5 Généralités
 
-ORP
+<sup>1</sup> L’OMAT gère l’office régional de placement (ORP) qui effectue les tâches énumérées à l’article 6.
 
-Art. 66) 1L'ORP effectue les tâches confiées à l’autorité cantonale par l’article
-85, alinéa 1 LACI ; il est notamment compétent pour :
-a) conseiller les chômeurs et chômeuses et s’efforcer de les placer ;
-b) vérifier que les emplois proposés sont convenables au sens de l'article 16
-LACI et soumettre les cas douteux à l'ORCT ;
-c) procéder à un examen sommaire de l'aptitude au placement des assuré-es
-au sens de l'article 15 LACI et soumettre à l'ORCT les cas dans lesquels elle
-n'est pas clairement établie ;
-d) octroyer les autorisations d'exercer une activité bénévole au sens de l'article
-15, alinéa 4 LACI ;
-e) exécuter les prescriptions de contrôle au sens de l’article 85, alinéa 1, lettre f
-LACI ;
+<sup>2</sup> L’OMAT effectue par ailleurs également les tâches énumérées à l’article 7.
 
-6)
+###### Art. 6[^7] ORP
 
-2
+<sup>1</sup> L'ORP effectue les tâches confiées à l’autorité cantonale par l’article 85, alinéa 1 LACI ; il est notamment compétent pour :
 
-Teneur selon A du 13 décembre 2023 (FO 2023 N° 50) avec effet au 1er janvier 2024
+- a) conseiller les chômeurs et chômeuses et s’efforcer de les placer ;
+- b) vérifier que les emplois proposés sont convenables au sens de l'article 16 LACI et soumettre les cas douteux à l'ORCT ;
+- c) procéder à un examen sommaire de l'aptitude au placement des assuré-es au sens de l'article 15 LACI et soumettre à l'ORCT les cas dans lesquels elle n'est pas clairement établie ;
+- d) octroyer les autorisations d'exercer une activité bénévole au sens de l'article 15, alinéa 4 LACI *;*
+- e) exécuter les prescriptions de contrôle au sens de l’article 85, alinéa 1, lettre *f* LACI ;
+- f) *abrogée* ;
+- g) *abrogée* ;
+- h) statuer sur les demandes d'allègement de l'obligation de se présenter à l'entretien de conseil et de contrôle ainsi que sur la libération temporaire de la condition d'aptitude au placement au sens de l'article 25 OACI ;
+- i) statuer sur les demandes de prestations en faveur des travailleurs et travailleuses qui ont accepté des emplois situés hors de leur région de domicile (art. 68 à 70 LACI)*.*
 
-813.100
-f) abrogée ;
-g) abrogée ;
-h) statuer sur les demandes d'allègement de l'obligation de se présenter à
-l'entretien de conseil et de contrôle ainsi que sur la libération temporaire de
-la condition d'aptitude au placement au sens de l'article 25 OACI ;
-i) statuer sur les demandes de prestations en faveur des travailleurs et
-travailleuses qui ont accepté des emplois situés hors de leur région de
-domicile (art. 68 à 70 LACI).
-Il procède à l’inscription des demandeurs et des demandeuses d’emploi selon
-l’article 17, alinéa 2 LACI et décide de l’octroi de mesures de marché du travail
-au sens des articles 60 et 64a LACI.
-2
+<sup>2</sup> Il procède à l’inscription des demandeurs et des demandeuses d’emploi selon l’article 17, alinéa 2 LACI et décide de l’octroi de mesures de marché du travail au sens des articles 60 et 64a LACI.
 
-En outre, il effectue les tâches confiées à l’office du travail par l’article 24 LSE.
+<sup>3</sup> En outre, il effectue les tâches confiées à l’office du travail par l’article 24 LSE.
 
-3
+###### Art. 7[^8] Autres compétences de l'OMAT
 
-Autres
-compétences de
-l'OMAT
+L'OMAT est par ailleurs chargé de :
 
-Art. 77) L'OMAT est par ailleurs chargé de :
-a) entretenir des contacts réguliers avec les entreprises de la région et les
-autres acteurs, privés ou publics, du marché de l'emploi ;
-b) organiser les mesures de marché du travail prévues aux articles 39 et
-suivants LEmpl à l’attention des demandeurs et demandeuses d’emploi, en
-particulier de ceux et celles dont le placement est difficile (art. 28, al. 2 LSE) ;
-c) collaborer au réseau des services publics de l'emploi européens (EURES) ;
-d) statuer sur l’octroi d’allocations de formation (art. 66a et suivants LACI) ;
-e) conseiller les personnes qui sollicitent les indemnités visant à soutenir
-l’activité indépendante et statuer sur l’octroi de celles-ci (art. 71a et suivants
-LACI) ;
-f) statuer sur les demandes d'allocations d'initiation au travail au sens des
-articles 65 et suivants LACI ;
-g) recevoir les annonces de postes vacants au sens de l’article 21a de la loi
-fédérale sur les étrangers et l’intégration (LEI), du 16 décembre 20058).
+- a) entretenir des contacts réguliers avec les entreprises de la région et les autres acteurs, privés ou publics, du marché de l'emploi ;
+- b) organiser les mesures de marché du travail prévues aux articles 39 et suivants LEmpl à l’attention des demandeurs et demandeuses d’emploi, en particulier de ceux et celles dont le placement est difficile (art. 28, al. 2 LSE) ;
+- c) collaborer au réseau des services publics de l'emploi européens (EURES) ;
+- d) statuer sur l’octroi d’allocations de formation (art. 66a et suivants LACI) ;
+- e) conseiller les personnes qui sollicitent les indemnités visant à soutenir l’activité indépendante et statuer sur l’octroi de celles-ci (art. 71a et suivants LACI) *;*
+- f) statuer sur les demandes d'allocations d'initiation au travail au sens des articles 65 et suivants LACI ;
+- g) recevoir les annonces de postes vacants au sens de l’article 21a de la loi fédérale sur les étrangers et l’intégration (LEI), du 16 décembre 2005[^9].
 
-Section 2 : office des relations et des conditions de travail (ORCT)
-Traitement du
-contentieux
+## Section 2 : office des relations et des conditions de travail (ORCT)
 
-Art. 89) 1L’ORCT exerce les pouvoirs dévolus à l’autorité cantonale en vertu de
-l’article 85 LACI en ce qui concerne :
-a) l'examen de l'aptitude au placement (art. 8, al. 1, let. f et art. 15 LACI) ;
-b) le droit aux prestations (art. 85, al. 1, let. b LACI) ;
-c) la suspension ou les restrictions du droit à l'indemnité (art. 30, al. 2 ; 41, al. 5
-et 50 LACI) ;
-d) la détermination de l'aspect convenable des emplois proposés aux assuré-es
-(art. 16 LACI).
-2
+###### Art. 8[^10] Traitement du contentieux
 
-Dans ces domaines, il statue en principe sur les cas que lui soumettent les
-caisses de chômage (art. 81, al. 2 LACI), l'ORP ou d'autres organes d'exécution.
+<sup>1</sup> L’ORCT exerce les pouvoirs dévolus à l’autorité cantonale en vertu de l’article 85 LACI en ce qui concerne :
 
-7)
-8)
-9)
+- a) l'examen de l'aptitude au placement (art. 8, al. 1, let. *f* et art. 15 LACI) ;
+- b) le droit aux prestations (art. 85, al. 1, let. *b* LACI) ;
+- c) la suspension ou les restrictions du droit à l'indemnité (art. 30, al. 2 ; 41, al. 5 et 50 LACI) ;
+- d) la détermination de l'aspect convenable des emplois proposés aux assuré-es (art. 16 LACI).
 
-Teneur selon A du 13 décembre 2023 (FO 2023 N° 50) avec effet au 1er janvier 2024
-RS 142.20
-Teneur selon A du 13 décembre 2023 (FO 2023 N° 50) avec effet au 1er janvier 2024
+<sup>2</sup> Dans ces domaines, il statue en principe sur les cas que lui soumettent les caisses de chômage (art. 81, al. 2 LACI), l'ORP ou d'autres organes d'exécution. Il peut également statuer de sa propre initiative, notamment dans les cas mentionnés aux articles 30, alinéa 4 et 85, alinéa 1, lettre *d* LACI.
 
-3
+<sup>3</sup> Il se prononce sur les préavis en matière de réduction de l'horaire de travail (art. 36 LACI) et détermine les jours pour lesquels l'indemnité en cas d'intempéries peut être octroyée (art. 69 OACI).
 
-813.100
-Il peut également statuer de sa propre initiative, notamment dans les cas
-mentionnés aux articles 30, alinéa 4 et 85, alinéa 1, lettre d LACI.
-3
+<sup>4</sup> Il se prononce sur les demandes de remise de l'obligation de restituer au sens de l'article 95, alinéa 3, LACI.
 
-Il se prononce sur les préavis en matière de réduction de l'horaire de travail (art.
-36 LACI) et détermine les jours pour lesquels l'indemnité en cas d'intempéries
-peut être octroyée (art. 69 OACI).
-4
+###### Art. 9 Conseil
 
-Il se prononce sur les demandes de remise de l'obligation de restituer au sens
-de l'article 95, alinéa 3, LACI.
-Conseil
+L'ORCT renseigne dans les limites de ses compétences sur les questions juridiques liées à l'assurance-chômage (art. 27, al. 1 LPGA).
 
-Art. 9 L'ORCT renseigne dans les limites de ses compétences sur les
-questions juridiques liées à l'assurance-chômage (art. 27, al. 1 LPGA).
+###### Art. 10[^11] Contrôles
 
-Contrôles
+<sup>1</sup> L'ORCT procède à des contrôles afin de détecter les abus de prestations au sens de l'article 50, alinéa 2 LEmpl.
 
-Art. 1010) 1L'ORCT procède à des contrôles afin de détecter les abus de
-prestations au sens de l'article 50, alinéa 2 LEmpl.
-L’ORCT procède au contrôle du respect de l’obligation d’annonce des postes
-vacants au sens de l’article 21 LEI par les employeurs.
-2
+<sup>2</sup> L’ORCT procède au contrôle du respect de l’obligation d’annonce des postes vacants au sens de l’article 21 LEI par les employeurs.
 
-CHAPITRE 3
-Autres institutions
-Caisse cantonale
-d'assurancechômage
+# chapitre 3 Autres institutions
 
-Art. 11 Conformément à l'article 6 LEmpl, le Conseil d'État fixe les
-compétences et l'organisation de la Caisse cantonale neuchâteloise
-d'assurance-chômage dans un règlement distinct.
+###### Art. 11 Caisse cantonale d'assurance-chômage
 
-Commission
-tripartite de
-l'assurancechômage
+Conformément à l'article 6 LEmpl, le Conseil d'État fixe les compétences et l'organisation de la Caisse cantonale neuchâteloise d'assurance-chômage dans un règlement distinct.
 
-Art. 12 1La commission tripartite de l'assurance-chômage est informée des
-activités de l'OMAT et des mesures du marché du travail et conseille le service
-dans ces domaines.
-2
+###### Art. 12 Commission tripartite de l'assurance-chômage
 
-Son organisation et ses compétences font l'objet d'une réglementation distincte.
+<sup>1</sup> La commission tripartite de l'assurance-chômage est informée des activités de l'OMAT et des mesures du marché du travail et conseille le service dans ces domaines.
 
-Associations de
-défense des
-chômeurs
+<sup>2</sup> Son organisation et ses compétences font l'objet d'une réglementation distincte.
 
-Art. 13 1Conformément à l'article 38 LEmpl, les associations de défense des
-chômeurs reconnues peuvent bénéficier d'une subvention, sous forme
-d'indemnités.
-2
+###### Art. 13 Associations de défense des chômeurs
 
-Le département est compétent pour déterminer le montant et les conditions de
-la subvention qu'il fixe en tenant compte en particulier des prestations offertes
-par ces associations et du taux de chômage que connaît le canton.
+<sup>1</sup> Conformément à l'article 38 LEmpl, les associations de défense des chômeurs reconnues peuvent bénéficier d'une subvention, sous forme d'indemnités.
 
-CHAPITRE 4
-Dispositions finales
-Approbation
+<sup>2</sup> Le département est compétent pour déterminer le montant et les conditions de la subvention qu'il fixe en tenant compte en particulier des prestations offertes par ces associations et du taux de chômage que connaît le canton.
 
-Art. 14 Le présent règlement est soumis à l'approbation de la Confédération
-conformément à l'article 113 LACI.
+# chapitre 4 Dispositions finales
 
-Abrogation
+###### Art. 14 Approbation
 
-Art. 15 Le règlement concernant l'assurance-chômage (RAC), du 30 août
-200411), et les articles 11 à 15 du règlement d'exécution de la législation fédérale
-et cantonale en matière de licenciements collectifs, de placement public et privé
-et de location de services (RSE), du 30 août 200412), sont abrogés.
-10)
+Le présent règlement est soumis à l'approbation de la Confédération conformément à l'article 113 LACI.
 
-Teneur selon A du 13 décembre 2023 (FO 2023 N° 50) avec effet au 1er janvier 2024
-FO 2004 N° 68
-12) RSN 813.110
-11)
+###### Art. 15 Abrogation
 
-4
+Le règlement concernant l'assurance-chômage (RAC), du 30 août 2004[^12], et les articles 11 à 15 du règlement d'exécution de la législation fédérale et cantonale en matière de licenciements collectifs, de placement public et privé et de location de services (RSE), du 30 août 2004[^13], sont abrogés.
 
-813.100
-Entrée en vigueur
-et publication
+###### Art. 16 Entrée en vigueur et publication
 
-Art. 16 1Le présent règlement entre en vigueur rétroactivement avec effet au
-1er mai 2017.
-2
+<sup>1</sup> Le présent règlement entre en vigueur rétroactivement avec effet au 1<sup>er</sup> mai 2017.
 
-Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
-neuchâteloise.
+<sup>2</sup> Il sera publié dans la Feuille officielle et inséré au Recueil de la législation neuchâteloise.
 
-Arrêté approuvé par le Département fédéral de l'économie, de l’environnement,
-de la formation et de la recherche le 28 septembre 2017.
+Arrêté approuvé par le Département fédéral de l'économie, de l’environnement, de la formation et de la recherche le 28 septembre 2017.
 
-5
+[^1]: FO 2017 No 18
+[^2]: RS 823.11
+[^3]: RS 837.0
+[^4]: RS 830.1
+[^5]: RSN 813.10
+[^6]: La désignation du département a été adaptée en application de l'article 12 de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'état, du 26 juillet 2013 (FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des départements et de la chancellerie d'état, du 27 mai 2025 (FO 2025 N° 23), avec effet immédiat.
+[^7]: Teneur selon A du 13 décembre 2023 (FO 2023 N° 50) avec effet au 1er janvier 2024
+[^8]: Teneur selon A du 13 décembre 2023 (FO 2023 N° 50) avec effet au 1er janvier 2024
+[^9]: RS 142.20
+[^10]: Teneur selon A du 13 décembre 2023 (FO 2023 N° 50) avec effet au 1er janvier 2024
+[^11]: Teneur selon A du 13 décembre 2023 (FO 2023 N° 50) avec effet au 1er janvier 2024
+[^12]: FO 2004 N° 68
+[^13]: RSN 813.110
