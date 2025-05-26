@@ -3,206 +3,125 @@ jurisdiction: "NE"
 number: "843.121"
 title: "Règlement d'exécution du décret concernant l'encouragement à la transformation et à la modernisation de logements anciens"
 lang: "fr"
-version: "2024-03-01"
-source: "https://www.lexfind.ch/tolv/238647/fr"
+version: "2025-05-27"
+source: "https://rsn.ne.ch/DATA/program/books/rsne/htm/843.121.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11653"
-format: "pdf"
+format: "portal-html"
 ---
 
-843.121
-17
-août
-1994
+17 août 1994
 
-Règlement d'exécution
-du décret concernant l'encouragement à la transformation
-et à la modernisation de logements anciens
+Règlement d'exécution du décret concernant l'encouragement à la transformation et à la modernisation de logements anciens
 
-Etat au
-1er mars 2024
+[^1]
+
+Etat au 27 mai 2025
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu le décret concernant l'encouragement à la transformation et à la
-modernisation de logements anciens, du 20 juin 19941);
-vu la loi sur l'aide au logement, du 17 décembre 19852);
-vu la loi fédérale encourageant la construction et l'accession à la propriété de
-logements, du 4 octobre 19743);
-sur la proposition du conseiller d'Etat, chef du Département des finances et des
-affaires sociales,
+
+vu le décret concernant l'encouragement à la transformation et à la modernisation de logements anciens, du 20 juin 1994[^2];
+
+vu la loi sur l'aide au logement, du 17 décembre 1985[^3];
+
+vu la loi fédérale encourageant la construction et l'accession à la propriété de logements, du 4 octobre 1974[^4];
+
+sur la proposition du conseiller d'Etat, chef du Département des finances et des affaires sociales,
+
 arrête:
 
-Exécution
+###### Article premier[^5] Exécution
 
-Article premier4) 1Le département compétent au sens de l'article 15 du décret
-est le Département de la santé, des régions et des sports (ci-après: le
-département).
-2
+<sup>1</sup> Le département compétent au sens de l'article 15 du décret est le Département de la santé, de la jeunesse et des sports (ci-après: le département).
 
-Il exerce les attributions que lui confèrent le décret et ses dispositions
-d'exécution par l'office du logement, désigné ci-après: "OCL".
-Prise en
-considération
-a) nature des
-travaux
+<sup>2</sup> Il exerce les attributions que lui confèrent le décret et ses dispositions d'exécution par l'office du logement, désigné ci-après: "OCL".
 
-Art. 2 1Seuls peuvent être pris en considération des travaux de rénovation
-conférant à l'appartement une augmentation de sa valeur d'utilisation, à
-l'exclusion de tous travaux d'entretien.
-2
+###### Art. 2 Prise en considération – a) nature des travaux
 
-Des travaux impliquant un investissement inférieur à 20.000 francs par
-logement ne seront pas pris en considération.
-b) exécution des
-travaux
+<sup>1</sup> Seuls peuvent être pris en considération des travaux de rénovation conférant à l'appartement une augmentation de sa valeur d'utilisation, à l'exclusion de tous travaux d'entretien.
 
-Art. 3 1Aucun projet ne pourra être pris en considération après le début de sa
-réalisation.
-2
+<sup>2</sup> Des travaux impliquant un investissement inférieur à 20.000 francs par logement ne seront pas pris en considération.
 
-Les travaux doivent être entrepris immédiatement et achevés dans les deux
-années suivant la décision d'aide, sous réserve de délais plus longs accordés
-par l'autorité cantonale.
-c) priorités
+###### Art. 3 b) exécution des travaux
 
-Art. 4 1sous réserve de l'article 14 du présent règlement, le département traite
-en principe les demandes d'aide dans leur ordre d'enregistrement.
+<sup>1</sup> Aucun projet ne pourra être pris en considération après le début de sa réalisation.
 
-FO 1994 No 66
-1) RSN 843.12
-2) RSN 841.0
-3) RS 843
-4) La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
-(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
-départements et de la chancellerie d'État, du 6 mars 2024 (FO 2024 N° 10), avec effet au 1er
-mars 2024
+<sup>2</sup> Les travaux doivent être entrepris immédiatement et achevés dans les deux années suivant la décision d'aide, sous réserve de délais plus longs accordés par l'autorité cantonale.
 
-1
+###### Art. 4 c) priorités
 
-843.121
-2
+<sup>1</sup> sous réserve de l'article 14 du présent règlement, le département traite en principe les demandes d'aide dans leur ordre d'enregistrement.
 
-Il peut toutefois accorder une priorité aux projets pouvant bénéficier des aides
-instaurées par la législation fédérale en matière d'abaissement de loyer.
-Exclusion des
-aides
+<sup>2</sup> Il peut toutefois accorder une priorité aux projets pouvant bénéficier des aides instaurées par la législation fédérale en matière d'abaissement de loyer.
 
-Art. 5 Aucune aide ne peut être versée au titre du présent décret si l'immeuble
-concerné bénéficie déjà d'une autre aide de l'Etat (action HLM, décrets de 1976
-et 1977, etc.).
+###### Art. 5 Exclusion des aides
 
-Procédure
-a) demandes
+Aucune aide ne peut être versée au titre du présent décret si l'immeuble concerné bénéficie déjà d'une autre aide de l'Etat (action HLM, décrets de 1976 et 1977, etc.).
 
-Art. 6 1Les demandes d'aide doivent être adressées à l'OCL au moyen du
-formulaire préparé par celui-ci.
-2
+###### Art. 6 Procédure – a) demandes
 
-Les documents mentionnés dans le formulaire seront joints à la demande.
+<sup>1</sup> Les demandes d'aide doivent être adressées à l'OCL au moyen du formulaire préparé par celui-ci.
 
-b) instruction
+<sup>2</sup> Les documents mentionnés dans le formulaire seront joints à la demande.
 
-Art. 7
+###### Art. 7 b) instruction
 
-1
+<sup>1</sup> L'OCL se charge de l'instruction de chaque demande.
 
-L'OCL se charge de l'instruction de chaque demande.
+<sup>2</sup> Il peut requérir tout complément d'information qu'il juge utile, procéder à des visions locales et, si nécessaire, s'assurer la collaboration d'un expert.
 
-2
+<sup>3</sup> Il requiert le préavis de la commune du lieu de situation de l'immeuble concerné par la rénovation.
 
-Il peut requérir tout complément d'information qu'il juge utile, procéder à des
-visions locales et, si nécessaire, s'assurer la collaboration d'un expert.
-3
+###### Art. 8 c) transmissions
 
-Il requiert le préavis de la commune du lieu de situation de l'immeuble concerné
-par la rénovation.
-c) transmissions
+<sup>1</sup> Si, au terme de son examen, l'OCL est amené à préaviser négativement le dossier, il le transmet immédiatement pour décision au département.
 
-Art. 8 1Si, au terme de son examen, l'OCL est amené à préaviser négativement
-le dossier, il le transmet immédiatement pour décision au département.
-2
+<sup>2</sup> Dans l'hypothèse d'un préavis positif, l'OCL transmet le dossier à l'Office fédéral du logement chaque fois que le montant d'investissement est supérieur à 40.000 francs par logement. Il peut également transmettre des dossiers impliquant des travaux d'une valeur inférieure.
 
-Dans l'hypothèse d'un préavis positif, l'OCL transmet le dossier à l'Office fédéral
-du logement chaque fois que le montant d'investissement est supérieur à 40.000
-francs par logement. Il peut également transmettre des dossiers impliquant des
-travaux d'une valeur inférieure.
-3
+<sup>3</sup> L'OCL transmet le dossier accompagné de son préavis positif et, le cas échéant, de la décision de l'autorité fédérale pour décision au département.
 
-L'OCL transmet le dossier accompagné de son préavis positif et, le cas
-échéant, de la décision de l'autorité fédérale pour décision au département.
-Valeurs limites
+###### Art. 9 Valeurs limites
 
-Art. 9 Le coût de revient admissible des logements rénovés ne peut en aucun
-cas excéder les limites de coûts fixées par le Département fédéral de l'économie
-publique pour la construction de nouveaux logements en fonction d'une qualité
-"suffisant".
+Le coût de revient admissible des logements rénovés ne peut en aucun cas excéder les limites de coûts fixées par le Département fédéral de l'économie publique pour la construction de nouveaux logements en fonction d'une qualité "suffisant".
 
-Participation
+###### Art. 10 Participation
 
-Art. 10 La prise en charge d'intérêts par les pouvoirs publics intervient dès le
-complet achèvement des travaux.
+La prise en charge d'intérêts par les pouvoirs publics intervient dès le complet achèvement des travaux.
 
-Modalité de
-versement
+###### Art. 11 Modalité de versement
 
-Art. 11 1La part d'intérêts prise en charge par les pouvoirs publics est versée
-par année au propriétaire de l'immeuble.
-2
+<sup>1</sup> La part d'intérêts prise en charge par les pouvoirs publics est versée par année au propriétaire de l'immeuble.
 
-Elle est calculée au taux de l'intérêt hypothécaire en premier rang de la Banque
-cantonale neuchâteloise sur la base du montant des investissements admis,
-déduction faite de l'amortissement obligatoire.
-3
+<sup>2</sup> Elle est calculée au taux de l'intérêt hypothécaire en premier rang de la Banque cantonale neuchâteloise sur la base du montant des investissements admis, déduction faite de l'amortissement obligatoire.
 
-L'OCL donne ensuite les instructions au service financier de l'Etat et à la
-commune pour le versement des parts respectives.
-Surveillance des
-loyers
+<sup>3</sup> L'OCL donne ensuite les instructions au service financier de l'Etat et à la commune pour le versement des parts respectives.
 
-Art. 12 1Les loyers des logements rénovés sont soumis à la surveillance du
-département.
-2
+###### Art. 12 Surveillance des loyers
 
-Le propriétaire adresse chaque année à l'OCL un relevé des revenus locatifs
-de l'immeuble.
+<sup>1</sup> Les loyers des logements rénovés sont soumis à la surveillance du département.
 
-2
+<sup>2</sup> Le propriétaire adresse chaque année à l'OCL un relevé des revenus locatifs de l'immeuble.
 
-843.121
-3
+<sup>3</sup> Toute augmentation ultérieure des loyers doit faire l'objet d'une autorisation du département.
 
-Toute augmentation ultérieure des loyers doit faire l'objet d'une autorisation du
-département.
-Abaissements de
-loyers
+###### Art. 13 Abaissements de loyers
 
-Art. 13 1Les personnes qui occupent un logement rénové ayant fait l'objet
-d'une décision de l'autorité fédérale et qui répondent aux conditions de l'article
-10, alinéas 1 et 2, du règlement d'exécution de la loi sur l'aide au logement, du
-3 septembre 19865), peuvent bénéficier des abaissements supplémentaires
-prévus par le droit fédéral.
-2
+<sup>1</sup> Les personnes qui occupent un logement rénové ayant fait l'objet d'une décision de l'autorité fédérale et qui répondent aux conditions de l'article 10, alinéas 1 et 2, du règlement d'exécution de la loi sur l'aide au logement, du 3 septembre 1986[^6], peuvent bénéficier des abaissements supplémentaires prévus par le droit fédéral.
 
-Les conditions d'octroi posées par la loi fédérale encourageant la construction
-et l'accession à la propriété de logements, du 4 octobre 1974, sont réservées.
-Répartition
+<sup>2</sup> Les conditions d'octroi posées par la loi fédérale encourageant la construction et l'accession à la propriété de logements, du 4 octobre 1974, sont réservées.
 
-Art. 14 1Le département veille à une juste répartition de l'aide entre les
-différentes régions du canton, en tenant compte des besoins manifestés.
-2
+###### Art. 14 Répartition
 
-Il peut, en particulier, écarter un projet si son admission devait conduire à une
-trop forte concentration de projets subventionnés en une région déterminée du
-canton au détriment de projets d'égale qualité situés en d'autres points du
-canton.
-Entrée en vigueur
+<sup>1</sup> Le département veille à une juste répartition de l'aide entre les différentes régions du canton, en tenant compte des besoins manifestés.
 
-Art. 15 Le présent règlement, qui sera publié dans la Feuille officielle et inséré
-au Recueil de la législation neuchâteloise, entre en vigueur le 1er septembre
-1994.
+<sup>2</sup> Il peut, en particulier, écarter un projet si son admission devait conduire à une trop forte concentration de projets subventionnés en une région déterminée du canton au détriment de projets d'égale qualité situés en d'autres points du canton.
 
-5)
+###### Art. 15 Entrée en vigueur
 
-RSN 841.01
+Le présent règlement, qui sera publié dans la Feuille officielle et inséré au Recueil de la législation neuchâteloise, entre en vigueur le 1<sup>er</sup> septembre 1994.
 
-3
+[^1]: FO 1994 No 66
+[^2]: RSN 843.12
+[^3]: RSN 841.0
+[^4]: RS 843
+[^5]: La désignation du département a été adaptée en application de l'article 12 de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'état, du 26 juillet 2013 (FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des départements et de la chancellerie d'état, du 27 mai 2025 (FO 2025 N° 23), avec effet immédiat.
+[^6]: RSN 841.01
