@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.110.01"
 title: "Règlement général du Centre de formation professionnelle neuchâtelois"
 lang: "fr"
-version: "2024-03-01"
-source: "https://www.lexfind.ch/tolv/238559/fr"
+version: "2025-05-27"
+source: "https://www.lexfind.ch/tolv/254298/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12036"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ général du Centre de formation professionnelle
 neuchâtelois (RG-CPNE)
 
 État au
-1er mars 2024
+27 mai 2025
 
 Le Conseil d’État de la République et Canton de Neuchâtel,
 vu la loi cantonale sur la formation professionnelle (LFP), du 22 février 20051) ;
@@ -57,14 +57,14 @@ Le CPNE est constitué des unités suivantes :
 a) une direction générale ;
 b) sept pôles de compétences ;
 c) un pôle de formation ;
+2
+
 Deux unités agissent de manière transversale pour les pôles : l’entité de
 l’enseignement de la culture générale (ci-après : ECG) et l’entité de l’éducation
 physique et sportive (ci-après : EPS).
-2
+3
 
 L’activité du CPNE est répartie sur plusieurs sites.
-
-3
 
 Direction générale
 
@@ -106,10 +106,10 @@ g) Arts Appliqués (CPNE-AA).
 Les sept pôles de compétences dispensent la formation professionnelle initiale,
 la formation professionnelle supérieure, la formation continue ainsi que la
 formation passerelle vers les hautes écoles spécialisées.
-L’école supérieure de droguerie (ESD) est rattachée administrativement au
-pôle CPNE-CG mais bénéficie d’une direction propre.
 3
 
+L’école supérieure de droguerie (ESD) est rattachée administrativement au
+pôle CPNE-CG mais bénéficie d’une direction propre.
 Pôle de formation
 
 Art. 5 Le pôle de formation Préapprentissage et Transition (CPNE-PT)
@@ -128,11 +128,11 @@ Art. 7 1Les unités du CPNE pratiquent une politique d'ouverture auprès des
 institutions pédagogiques, culturelles, économiques et sociales, ainsi qu'auprès
 des associations professionnelles. Par leurs représentant-e-s, elles participent
 aux activités desdites institutions ou associations.
+2
+
 Avec l’accord de la directrice ou du directeur général-e, elles peuvent
 développer des actions à l'échelon cantonal, intercantonal, national, voire
 international.
-2
-
 3
 
 Dans cette perspective, elles accueillent des séminaires et favorisent les
@@ -140,24 +140,23 @@ rencontres et les échanges utiles au développement de la formation
 professionnelle.
 Délégation
 
-Art. 86) Le Département de la formation, des finances et de la digitalisation
-(DFFD) (ci-après : Département) adopte le règlement interne du CPNE. Il peut
-prendre toute disposition utile qui n'est pas expressément réservée au Conseil
-d'État.
+Art. 86) Le Département de la formation et des finances (ci-après :
+Département) adopte le règlement interne du CPNE. Il peut prendre toute
+disposition utile qui n'est pas expressément réservée au Conseil d'État.
 
 CHAPITRE 2
+Organisation et compétences
 6)
 
 2
 
-La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
-(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
-départements et de la chancellerie d'État, du 6 mars 2024 (FO 2024 N° 10), avec effet au 1er
-mars 2024
+Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
+de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'État, du
+26 juillet 2013 (FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et
+l'organisation des départements et de la chancellerie d'État, du 27 mai 2025 (FO 2025 N° 23),
+avec effet immédiat.
 
 414.110.01
-Organisation et compétences
 Section 1 : Direction générale et administration
 Sous-section 1 : La direction générale
 Direction générale
@@ -175,11 +174,11 @@ a) coordonner, avec les directions des pôles de compétences, la formation des
 adultes qu’ils dispensent ;
 b) assumer d’éventuels autres mandats dépassant le cadre strict du CPNE avec
 l’accord des autorités dont elle ou il dépend ;
+3
+
 Elle ou il dirige le CPNE et, à ce titre, peut prendre en cas d’urgence toutes les
 mesures nécessaires au maintien ou au rétablissement de son bon
 fonctionnement.
-3
-
 Secrétariat général Art. 10
 
 1
@@ -221,15 +220,16 @@ SiS2
 Art. 13 1Le SiS2 assure, sous la direction de sa ou son responsable, la
 conduite des domaines infrastructures, télécommunications (IT) et solutions, et
 garantit l’efficience des prestations.
+2
+
 Il lui appartient d’apporter son concours à la direction générale du CPNE et à
 la direction des lycées cantonaux pour recenser les besoins internes, analyser
-2
+le développement tant du matériel que du logiciel et pour établir des
+programmes annuels d’acquisition.
 
 3
 
 414.110.01
-le développement tant du matériel que du logiciel et pour établir des
-programmes annuels d’acquisition.
 3
 
 Il veille à ce que les dispositions cantonales concernant l'informatique scolaire
@@ -240,11 +240,11 @@ Art. 14 1Le service QES, sous la direction de sa ou son responsable, est en
 charge de la mise en œuvre du système intégré QES et veille au respect des
 exigences fédérales en matière de subventionnement de la formation
 professionnelle.
+2
+
 Il lui appartient d’accompagner la direction générale dans la définition de la
 vision commune de l’établissement, de la mission, des valeurs et des objectifs
 stratégiques et de piloter la certification intégrée QES.
-2
-
 3
 
 La responsabilité des domaines liés au développement durable, à la prévention
@@ -300,12 +300,11 @@ sont développées en fonction des besoins pédagogique.
 2
 
 Les responsables des médiathèques peuvent se voir confier des mandats
-
+relatifs aux prestations offertes dans l’établissement d'ordre culturel, d’éducation
+numérique ainsi qu’en lien avec les stages de mobilité.
 4
 
 414.110.01
-relatifs aux prestations offertes dans l’établissement d'ordre culturel, d’éducation
-numérique ainsi qu’en lien avec les stages de mobilité.
 Échange et
 mobilité
 
@@ -337,9 +336,10 @@ l'établissement.
 Les intendant-e-s sont chargé-e-s de régler toutes les questions techniques
 relatives aux sites auxquels elles ou ils sont rattaché-e-s, au personnel, aux
 personnes en formation et aux bâtiments.
+3
+
 Elles ou ils sont subordonné-e-s à l’administratrice ou l’administrateur
 infrastructure et projets.
-3
 
 Section 2 : Les pôles et entités
 Sous-section 1 : Les pôles
@@ -375,11 +375,11 @@ de tenir compte des besoins du marché du travail et du cadre légal de manière
 5
 
 414.110.01
+3
+
 Dans leur domaine d’activités, elle ou il est l’interlocutrice ou interlocuteur des
 représentant-e-s du tissu socio-économique régional et des partenaires de
 formation.
-3
-
 4
 
 À la demande des autorités ou de la directrice ou du directeur général-e, elle
@@ -394,9 +394,9 @@ Entité ECG
 
 Art. 23
 
-L’entité ECG est dirigée par une codirection organisée par régions.
-
 1
+
+L’entité ECG est dirigée par une codirection organisée par régions.
 
 2
 
@@ -427,9 +427,9 @@ Entité EPS
 
 Art. 25
 
-L’entité EPS est dirigée par une codirection organisée par régions.
-
 1
+
+L’entité EPS est dirigée par une codirection organisée par régions.
 
 2
 
@@ -476,14 +476,14 @@ fédéral de capacité (CFC) ou d'un certificat fédéral de maturité
 professionnelle (MP) ;
 c) la formation professionnelle supérieure ;
 d) la formation continue sanctionnée par un certificat ou une attestation.
+2
+
 La formation conduisant à l’obtention d’une AFP ou d’un CFC peut se dérouler
 en école à plein temps ou en voie duale en entreprise, institution formatrice.
-2
+3
 
 La formation conduisant à l’obtention d’une MP peut se dérouler en école à
 plein temps ou à temps partiel.
-3
-
 Organisation
 
 Art. 28 1Les pôles et entités collaborent à la préparation et au déroulement des
@@ -619,9 +619,10 @@ d’outillages
 
 Art. 40 1Les associations professionnelles peuvent participer au financement
 des équipements destinés aux cours de pratiques professionnelles.
+2
+
 Les équipements acquis deviennent propriété de l’établissement (État de
 Neuchâtel).
-2
 
 8
 
@@ -718,9 +719,10 @@ couvrir les frais effectifs de la formation notamment les frais suivants :
 a) les photocopies, les imprimés et le matériel divers ;
 b) une partie des dépenses entraînées par les activités extrascolaires ;
 c) d'autres frais particuliers liés à la formation.
+2
+
 En principe, cette taxe n’est pas remboursable en cas d’interruption de la
 formation.
-2
 
 CHAPITRE 7
 Dispositions finales
@@ -728,8 +730,8 @@ Recours
 
 Art. 50 1Les décisions prises en application du présent règlement par la
 directrice ou le directeur général-e peuvent faire l’objet d’un recours dans un
-délai de 30 jours auprès du Département de la formation, de la digitalisation et
-des sports, sous réserve de dispositions légales contraires.
+délai de 30 jours auprès du Département de la formation et des finances, sous
+réserve de dispositions légales contraires.
 2
 
 La loi sur la procédure et la juridiction administratives (LPJA), du 27 juin 19798),
