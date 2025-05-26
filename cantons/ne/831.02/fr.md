@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "831.02"
 title: "Arrêté fixant les normes pour le calcul de l'aide matérielle"
 lang: "fr"
-version: "2023-04-01"
-source: "https://www.lexfind.ch/tolv/230186/fr"
+version: "2025-05-27"
+source: "https://www.lexfind.ch/tolv/254423/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10749"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ fixant les normes pour le calcul de l'aide matérielle
 (ANCAM)1)
 
 Etat au
-1er avril 2023
+27 mai 2025
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu l'article 38 de la loi sur l'action sociale (LASoc), du 25 juin 19962);
@@ -158,10 +158,10 @@ forfait calculé selon l'article 2, alinéas 2 à 4, diminué en principe de 15%
 
 En cas de manquement grave et/ou répété, le forfait calculé selon l'article 2,
 alinéas 2 à 4, peut être diminuée de 30%.
-Dans les cas visés par l’alinéa précédent, le préavis favorable du service de
-l’action sociale est demandé avant la réduction.
 3
 
+Dans les cas visés par l’alinéa précédent, le préavis favorable du service de
+l’action sociale est demandé avant la réduction.
 2. Conditions
 
 Art. 510)
@@ -310,10 +310,11 @@ Charges
 
 Art. 918) 1Lorsque les charges ne sont pas comprises dans le loyer, elles sont
 garanties sur la base des frais effectifs.
+2
+
 La taxe de base pour l’enlèvement des déchets est garantie, à l’exclusion des
 autres frais liés au traitement des déchets, notamment de la taxe au sac et de
 celle au poids.
-2
 
 Section 4: Frais médicaux de base
 Assurancemaladie
@@ -540,9 +541,9 @@ Art. 26 Le présent arrêté entre en vigueur le 1er janvier 1999.
 
 Publication
 
-Art. 2729) Le Département de l’emploi et de la cohésion sociale est chargé de
-l'application du présent arrêté qui sera publié dans la Feuille officielle et inséré
-au Recueil de la législation neuchâteloise.
+Art. 2729) Le Département de l’économie et de la cohésion sociale est chargé
+de l'application du présent arrêté qui sera publié dans la Feuille officielle et
+inséré au Recueil de la législation neuchâteloise.
 
 28)
 29)
@@ -552,6 +553,6 @@ Teneur selon A du 31 octobre 2005 (FO 2005 N° 85). La désignation du départem
 adaptée en application de l'article 12 de l'A fixant les attributions et l'organisation des
 départements et de la chancellerie d'État, du 26 juillet 2013 (FO 2013 N° 31) et de l’A portant
 modification de l’A fixant les attributions et l'organisation des départements et de la
-chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet immédiat.
+chancellerie d'État, du 27 mai 2025 (FO 2025 N° 23), avec effet immédiat.
 
 7
