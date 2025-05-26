@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "400.10"
 title: "Règlement général sur l'accueil des enfants"
 lang: "fr"
-version: "2024-03-01"
-source: "https://www.lexfind.ch/tolv/238512/fr"
+version: "2025-05-27"
+source: "https://www.lexfind.ch/tolv/254281/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10098"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Règlement
 général sur l'accueil des enfants (REGAE)
 
 Etat au
-1er mars 2024
+27 mai 2025
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu l’article 316 du code civil suisse (CC), du 10 décembre 19071);
@@ -44,15 +44,16 @@ Autorités
 compétentes:
 1. Département
 
-Art. 27) Le Département de la de la formation, des finances et de la
-digitalisation (DFFD) exerce la surveillance générale en matière de protection
-d'enfants pris en charge hors du milieu familial.
+Art. 27) Le Département de la santé, de la jeunesse et des sports exerce la
+surveillance générale en matière de protection d'enfants pris en charge hors du
+milieu familial.
 
 2. Service
 
 Art. 38) 1Le service de protection de l'adulte et de la jeunesse (ci-après: le
 service) est l'organe d'exécution du département.
 2Il est aussi autorité compétente au sens de l'OPE.
+3Il soutient et conseille les structures d'accueil extrafamilial.
 
 FO 2011 No 49
 1) RS 210
@@ -62,19 +63,16 @@ FO 2011 No 49
 4) RSN 152.150
 5) RSN 400.1
 6) Teneur selon A du 16 octobre 2013 (FO 2013 N° 42) avec effet au 1 er janvier 2014
-7) Teneur selon A provisoire du 28 mai 2013 (FO 2013 N° 22) avec effet immédiat et A provisoire
-du 17 juin 2013 (FO 2013 N° 25) avec effet immédiat. Dans tout le texte, la désignation du
-département a été adaptée en application de l'article 12 de l'A fixant les attributions et
-l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013 (FO 2013 N° 31)
-et de l’A portant modification de l’A fixant les attributions et l'organisation des départements et
-de la chancellerie d'État, du 6 mars 2024 (FO 2024 N° 10), avec effet au 1er mars 2024
+7) La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
+départements et de la chancellerie d'État, du 27 mai 2025 (FO 2025 N° 23), avec effet
+immédiat.
 8) Teneur selon A du 16 octobre 2013 (FO 2013 N° 42) avec effet au 1 er janvier 2014
 
 1
 
 400.10
-3Il soutient et conseille les structures d'accueil extrafamilial.
-
 Définitions
 
 Art. 49) On entend par:
@@ -124,17 +122,17 @@ autorité;
 b) abrogée;
 c) les organisations de jeunesse, notamment mouvement scout, unions
 chrétiennes de jeunes gens, organisations de vacances et de camps,
+mouvements de jeunesse des églises reconnues, clubs sportifs et culturels,
 9)
 
 Teneur selon A du 27 avril 2015 (FO 2015 N° 17) avec effet au 1 er août 2015
-Teneur selon A du 16 octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2014
+Teneur selon A du 16 octobre 2013 (FO 2013 N° 42) avec effet au 1 er janvier 2014
 11) Teneur selon A du 22 novembre 2017 (FO 2017 N° 47) avec effet rétroactif au 1 er juin 2017
 10)
 
 2
 
 400.10
-mouvements de jeunesse des églises reconnues, clubs sportifs et culturels,
 groupements musicaux, ainsi que celles qui sont réservées exclusivement
 aux membres d’une association.
 2Les bâtiments abritant des camps et colonies de vacances ne sont pas soumis
@@ -148,14 +146,14 @@ Surveillance
 
 Art. 7 1Les lieux d'accueil soumis à autorisation font l’objet d’une surveillance
 exercée par le service.
+2
+
 Les institutions et les bâtiments non soumis à autorisation font l’objet d’une
 surveillance spéciale selon leur propre législation.
-2
+3
 
 Les organisations non soumises à autorisation font l’objet d’une surveillance du
 service, si les circonstances l’exigent.
-3
-
 Environnement et
 aménagement
 
@@ -218,9 +216,12 @@ charge de jour non-ouvertes en continu doivent avoir une capacité d'accueil d'a
 moins 6 places pour des enfants âgés de 0 à 12 ans.
 
 Conditions
-Art. 15 1L’espace, la lumière et les équipements doivent être suffisants pour
-environnementales permettre aux enfants d’évoluer, aux parents d’être accueillis et au personnel de
+Art. 15
+environnementales
 
+1L’espace, la lumière et les équipements doivent être suffisants pour
+
+permettre aux enfants d’évoluer, aux parents d’être accueillis et au personnel de
 travailler.
 2Pour
 
@@ -231,8 +232,13 @@ aménagé.
 personnel doit bénéficier d’un espace séparé de l’espace réservé aux
 enfants.
 Espace intérieur
-Art. 16 1Les institutions doivent disposer d'un espace intérieur équivalent à 3
-par place d'accueil m2 au moins par place d'accueil.
+Art. 16
+par place d'accueil
+2
+
+1Les institutions doivent disposer d'un espace intérieur équivalent à 3
+
+m au moins par place d'accueil.
 2Les
 
 meubles, la buanderie, la cuisine, l’espace réservé au personnel, les
@@ -276,7 +282,7 @@ le temps.
 
 4
 
-Teneur selon A du 27 avril 2015 (FO 2015 N° 17) avec effet au 1er août 2015
+Teneur selon A du 27 avril 2015 (FO 2015 N° 17) avec effet au 1 er août 2015
 
 400.10
 Sous-section 2: Exigences spécifiques aux institutions de prise en charge
@@ -372,9 +378,9 @@ l’autorisation
 
 Art. 27
 
-L’autorisation est établie au nom:
-
 1
+
+L’autorisation est établie au nom:
 
 a) des parents nourriciers;
 b) du directeur ou de la directrice de l’institution;
@@ -514,7 +520,6 @@ la subvention est réduite proportionnellement.
 
 Modification de la
 capacité d’accueil
-
 23)
 24)
 
@@ -616,8 +621,12 @@ caisses
 Art. 46 Les caisses perçoivent pour leurs tâches une rémunération forfaitaire
 correspondant à 3% des montants facturés.
 
-Collaboration entre Art. 47 1Le fonds et les caisses collaborent dans l'application des dispositions
+Collaboration entre Art. 47
 fonds et caisses
+
+1
+
+Le fonds et les caisses collaborent dans l'application des dispositions
 légales et réglementaires.
 2
 
@@ -746,7 +755,7 @@ Le premier enfant est le plus jeune enfant accueilli.
 
 29)
 
-Teneur selon A du 16 octobre 2013 (FO 2013 N° 42) avec effet au 1 er janvier 2014
+Teneur selon A du 16 octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2014
 Abrogé par A du 16 octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2014
 31) Teneur selon A du 16 octobre 2013 (FO 2013 N° 42) avec effet au 1 er janvier 2014
 32) Teneur selon A du 16 octobre 2013 (FO 2013 N° 42) avec effet au 1 er janvier 2014 et A du 27
