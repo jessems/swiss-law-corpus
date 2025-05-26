@@ -3,109 +3,60 @@ jurisdiction: "NE"
 number: "822.313"
 title: "Arrêté fixant les émoluments de surveillance des caisses de compensation pour allocations familiales"
 lang: "fr"
-version: "2021-05-25"
-source: "https://www.lexfind.ch/tolv/225584/fr"
+version: "2025-05-27"
+source: "https://rsn.ne.ch/DATA/program/books/rsne/htm/822.313.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12341"
-format: "pdf"
+format: "portal-html"
 ---
 
-822.313
-17
-décembre
-2014
+17 décembre 2014
 
-Arrêté
-fixant les émoluments de surveillance des caisses de
-compensation pour allocations familiales
+Arrêté fixant les émoluments de surveillance des caisses de compensation pour allocations familiales
 
-Etat au
-25 mai 2021
+[^1]
+
+Etat au 27 mai 2025
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
-vu la loi d'introduction de la loi fédérale sur les allocations familiales
-(LILAFam), du 3 septembre 20081);
-vu le règlement d'exécution de la loi d'introduction de la loi fédérale sur les
-allocations familiales (RELILAFam), du 15 décembre 20082);
-sur la proposition du conseiller d'Etat, chef du Département de l'économie et
-de l'action sociale,
+
+vu la loi d'introduction de la loi fédérale sur les allocations familiales (LILAFam), du 3 septembre 2008[^2];
+
+vu le règlement d'exécution de la loi d'introduction de la loi fédérale sur les allocations familiales (RELILAFam), du 15 décembre 2008[^3];
+
+sur la proposition du conseiller d'Etat, chef du Département de l'économie et de l'action sociale,
+
 arrête:
 
-Emoluments
+###### Article premier[^4] Emoluments
 
-Article premier3) 1Le secrétariat général du Département de l’emploi et de la
-cohésion sociale perçoit les émoluments suivants:
-– émolument annuel de base .......................................................
-1.500 francs
-– reconnaissance d'une caisse (art. 17 LILAFam) ........................
-de 300 à 1.500
-francs
-– admission d'une caisse (art. 19 LILAFam) .................................
-de 100 à 500 francs
-– examen de modifications statutaires ou
-réglementaires (art. 13 LILAFam) ..............................................
-de 100 à 400 francs
-– décision constatant des insuffisances (art. 12
-LILAFam) ..................................................................................
-de 300 à 2.000
-francs
-– mesures de substitution prises en cas
-en fonction des coûts
-d'insuffisance constatée (art. 12 LILAFam) ................................engendrés
-– retrait de reconnaissance ou interdiction de
-pratiquer (art. 17 ou 19 LILAFam) ..............................................
-de 200 à 1.000
-francs
-– dissolution (art. 16 LILAFam) .....................................................
-de 100 à 500 francs
-– fusion (art. 15 LILAFam) ............................................................
-de 100 à 500 francs
-– premier rappel pour la remise d'un document
-devant être remis en vertu des dispositions
-FO 2014 No 51
-1) RSN 822.10
-2) RSN 822.101
-3) Teneur selon A du 23 novembre 2016 (FO 2016 N° 47) avec effet au 1 er décembre 2016 et A
-du 2 mai 2018 (FO 2018 N° 18) avec effet au lendemain de sa publication dans la FO, soit le
-5 mai 2018. La désignation du département a été adaptée en application de l'article 12 de l'A
-fixant les attributions et l'organisation des départements et de la chancellerie d'État, du 26
-juillet 2013 (FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et
-l'organisation des départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N°
-21), avec effet immédiat.
+<sup>1</sup> Le secrétariat général du Département de l’économie et de la cohésion sociale perçoit les émoluments suivants:
 
-1
+| – émolument annuel de base …........................ – reconnaissance d'une caisse (art. 17 LILAFam) | 1.500 francs de 300 à 1.500 francs |
+|---|---|
+| – admission d'une caisse (art. 19 LILAFam) ............................................................................... | de 100 à 500 francs |
+| – examen de modifications statutaires ou réglementaires (art. 13 LILAFam) ............................................................................... | de 100 à 400 francs |
+| – décision constatant des insuffisances (art. 12 LILAFam) ............................................................................... | de 300 à 2.000 francs |
+| – mesures de substitution prises en cas d'insuffisance constatée (art. 12 LILAFam) ............................................................................... | en fonction des coûts engendrés |
+| – retrait de reconnaissance ou interdiction de pratiquer (art. 17 ou 19 LILAFam) ............................................................................... | de 200 à 1.000 francs |
+| – dissolution (art. 16 LILAFam) ............................................................................... | de 100 à 500 francs |
+| – fusion (art. 15 LILAFam) ............................................................................... | de 100 à 500 francs |
+| – premier rappel pour la remise d'un document devant être remis en vertu des dispositions légales ou réglementaires ou sur demande de l'autorité de surveillance ............................................................................... | 50 francs |
+| – dès le deuxième rappel ............................................................................... | 200 francs |
 
-822.313
-légales ou réglementaires ou sur demande de
-l'autorité de surveillance ............................................................
+<sup>2</sup> Lorsque le tarif est indiqué sous forme de fourchette, l'émolument est fixé en fonction du temps consacré par l'autorité de surveillance.
 
-50 francs
+###### Art. 2 Abrogation
 
-– dès le deuxième rappel .............................................................200 francs
-2
+L'arrêté fixant les émoluments de surveillance des caisses de compensation pour allocations familiales, du 12 décembre 2012[^5], est abrogé.
 
-Lorsque le tarif est indiqué sous forme de fourchette, l'émolument est fixé en
-fonction du temps consacré par l'autorité de surveillance.
-Abrogation
+###### Art. 3 Entrée en vigueur et publication
 
-Art. 2 L'arrêté fixant les émoluments de surveillance des caisses de
-compensation pour allocations familiales, du 12 décembre 20124), est abrogé.
+<sup>1</sup> Le présent arrêté entre en vigueur le 1<sup>er</sup> janvier 2015.
 
-Entrée en vigueur
-et publication
+<sup>2</sup> Il sera publié dans la Feuille officielle et inséré au Recueil de la législation neuchâteloise.
 
-Art. 3
-
-1
-
-Le présent arrêté entre en vigueur le 1er janvier 2015.
-
-2
-
-Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
-neuchâteloise.
-
-4)
-
-2
-
-FO 2012 N° 51
+[^1]: FO 2014 No 51
+[^2]: RSN 822.10
+[^3]: RSN 822.101
+[^4]: Teneur selon A du 23 novembre 2016 (FO 2016 N° 47) avec effet au 1<sup>er</sup> décembre 2016 et A du 2 mai 2018 (FO 2018 N° 18) avec effet au lendemain de sa publication dans la FO, soit le 5 mai 2018. La désignation du département a été adaptée en application de l'article 12 de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'état, du 26 juillet 2013 (FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des départements et de la chancellerie d'état, du 27 mai 2025 (FO 2025 N° 23), avec effet immédiat.
+[^5]: FO 2012 N° 51
