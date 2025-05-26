@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "807.301"
 title: "Règlement concernant la protection des patients hospitalisés en milieu psychiatrique"
 lang: "fr"
-version: "2024-03-01"
-source: "https://www.lexfind.ch/tolv/238621/fr"
+version: "2025-05-27"
+source: "https://www.lexfind.ch/tolv/254398/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11328"
 format: "pdf"
 ---
@@ -15,11 +15,11 @@ mai
 2004
 
 Règlement
-concernant la protection des patients hospitalisés
-en milieu psychiatrique (RPP)
+concernant la protection des patients hospitalisés en
+milieu psychiatrique (RPP)
 
 Etat au
-1er mars 2024
+27 mai 2025
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi de santé, du 6 février 19951);
@@ -162,10 +162,11 @@ Auditions
 
 2
 
-807.301
 Art. 8 1Lors des visites, la commission procède aux auditions des patients qui
 le désirent en présence, le cas échéant, d’une tierce personne qu’ils auraient
 spécialement désignée pour les assister à cette occasion.
+
+807.301
 2
 
 En dehors des visites annoncées, le président de la commission peut
@@ -227,9 +228,6 @@ personne qui les a appliquées.
 
 Il contient également le résultat des réévaluations.
 
-3
-
-807.301
 Section 3: Procédure spécifique aux mesures restreignant la liberté
 personnelle
 Saisine de la
@@ -239,6 +237,9 @@ Art. 15 Le patient, son représentant légal, la personne qu'il a désignée pou
 représenter ou l’un de ses proches peuvent en tout temps saisir la commission
 pour contester une mesure restreignant la liberté personnelle.
 
+3
+
+807.301
 Procédure
 
 Art. 16 1La commission ou, sur délégation, l'un de ses membres, procède
@@ -258,7 +259,7 @@ La décision est notifiée au patient et à l'institution.
 3
 
 La décision rendue par la commission peut faire l'objet d'un recours auprès du
-Département de la santé, des régions et des sports. Le recours est ouvert au
+Département de la santé, de la jeunesse et des sports. Le recours est ouvert au
 seul patient, à l'exclusion de l'institution.
 
 CHAPITRE 4
@@ -296,17 +297,6 @@ jours après l'examen de la personne. Sa validité n'excède pas 10 jours.
 Sauf exception, les médecins de l'établissement d'accueil ne peuvent délivrer
 un certificat médical d'admission.
 
-4)
-
-4
-
-La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
-(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
-départements et de la chancellerie d'État, du 6 mars 2024 (FO 2024 N° 10), avec effet au 1er
-mars 2024
-
-807.301
 Section 2: Types d'admission
 Principe
 
@@ -314,7 +304,17 @@ Art. 21 Les types d'admission sont les suivants:
 a) l'admission volontaire;
 b) l'admission non volontaire;
 c) les autres admissions.
+4)
 
+4
+
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
+départements et de la chancellerie d'État, du 27 mai 2025 (FO 2025 N° 23), avec effet
+immédiat.
+
+807.301
 Admission
 volontaire
 
@@ -388,14 +388,14 @@ Autorité tutélaire
 
 Art. 28 1Le patient peut en tout temps adresser à l'autorité tutélaire une
 demande visant à mettre fin à l'hospitalisation.
-5
-
-807.301
 2
 
 La procédure est fixée par la loi d'application des dispositions du code civil sur
 la privation de liberté à des fins d'assistance, du 4 février 1981.
 
+5
+
+807.301
 CHAPITRE 5
 Voies de droit
 Procédure
