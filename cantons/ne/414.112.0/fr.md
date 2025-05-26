@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.112.0"
 title: "Règlement d’application de la loi sur l’insertion des jeunes en formation professionnelle"
 lang: "fr"
-version: "2024-03-01"
-source: "https://www.lexfind.ch/tolv/238575/fr"
+version: "2025-05-27"
+source: "https://www.lexfind.ch/tolv/254323/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33547"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ d’application de la loi sur l’insertion des jeunes en
 formation professionnelle (RLIFP)
 
 État au
-1er mars 2024
+27 mai 2025
 
 Le Conseil d’État de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la formation professionnelle (LFPr), du 13 décembre
@@ -41,9 +41,9 @@ Autorités
 compétentes
 
 Art. 23) 1Sous réserve des compétences du Conseil d'État, le Département de
-la formation, des finances et de la digitalisation (ci-après : le département) est
-chargé de l'application des dispositions fédérales et cantonales en matière
-d'insertion en formation professionnelle.
+la formation et des finances (ci-après : le département) est chargé de
+l'application des dispositions fédérales et cantonales en matière d'insertion en
+formation professionnelle.
 2
 
 Le service des formations postobligatoires et de l'orientation (ci-après : le
@@ -68,8 +68,8 @@ FO 2021 No 20
 3) La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
 attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
 (FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
-départements et de la chancellerie d'État, du 6 mars 2024 (FO 2024 N° 10), avec effet au 1er
-mars 2024
+départements et de la chancellerie d'État, du 27 mai 2025 (FO 2025 N° 23), avec effet
+immédiat.
 
 1
 
@@ -77,12 +77,13 @@ mars 2024
 d) elle refuse le suivi ;
 e) le suivi de la personne bénéficiaire est intégralement assuré par une autre
 structure adéquate.
+3
+
 Sont réputées bénéficiaires des prestations de l’assurance-invalidité, au sens
 de l’article 4 LIFP, les personnes auxquelles sont versées des prestations en
 espèces au titre de la loi fédérale sur l’assurance-invalidité du 19 juin 1959 (LAI).
 Dans ces situations, une intervention de l’office au titre de l’article 22 du présent
 règlement est toutefois réservée.
-3
 
 CHAPITRE 2
 Prestations (art. 5 LIFP)
@@ -105,30 +106,32 @@ réseau
 Art. 5
 pour :
 
-L’office gère et coordonne le réseau professionnel des bénéficiaires
-
 1
+
+L’office gère et coordonne le réseau professionnel des bénéficiaires
 
 a) clarifier le rôle de chaque intervenant-e ;
 b) coordonner les mesures entre elles afin d’éviter, notamment, un
 chevauchement.
+2
+
 L’office collabore étroitement avec les autres services de l’État, notamment
 ceux en charge de l’aide sociale et du marché du travail, pour assurer la
 réinsertion des bénéficiaires en question.
-2
-
 Lutte contre
 l'endettement
 
 Art. 6 L’office conseille les bénéficiaires de manière à leur permettre de :
-a) stabiliser leur situation financière ;
-b) gérer leur budget en évitant le surendettement.
 
 Mesures pour
 apprendre à gérer
 son budget
 
 Art. 7 L’office propose des mesures en vue de :
+
+a) stabiliser leur situation financière ;
+b) gérer leur budget en évitant le surendettement.
+
 a) transmettre aux bénéficiaires les connaissances nécessaires à la gestion
 d’un budget ;
 b) sensibiliser les bénéficiaires aux risques liés au surendettement.
@@ -181,9 +184,6 @@ mentoring
 Art. 11 L’office met en place des mesures pour contacter les jeunes sans
 solution de formation à la sortie de l’école obligatoire ou se retrouvant en rupture
 de formation afin de leur proposer un soutien.
-Les bénéficiaires s’annoncent ou doivent être annoncé-e-s, auprès de
-l’office, pour la mise en place d’une mesure au sens de la LIFP et du présent
-règlement.
 
 Procédure et
 Art. 12
@@ -191,10 +191,13 @@ consentement écrit
 
 1
 
-Si la personne bénéficiaire émarge à l’aide sociale, l’intervention de l’OFIJ se
-fait en coordination avec l’assistant-e social-e.
+Les bénéficiaires s’annoncent ou doivent être annoncé-e-s, auprès de
+l’office, pour la mise en place d’une mesure au sens de la LIFP et du présent
+règlement.
 2
 
+Si la personne bénéficiaire émarge à l’aide sociale, l’intervention de l’OFIJ se
+fait en coordination avec l’assistant-e social-e.
 3
 
 La personne bénéficiaire et les représentants légaux consentent par écrit à
@@ -226,9 +229,9 @@ de données
 
 Art. 15
 
-L’office est chargé d'exploiter la base de données.
-
 1
+
+L’office est chargé d'exploiter la base de données.
 
 2
 
@@ -245,10 +248,10 @@ Il veille à l'intégrité, à la disponibilité et à la confidentialité des d
 3
 
 414.112.0
-Le prestataire au sens de l’article 8, alinéa 3 LIFP est le Service informatique
-de l’entité neuchâteloise (SIEN).
 5
 
+Le prestataire au sens de l’article 8, alinéa 3 LIFP est le Service informatique
+de l’entité neuchâteloise (SIEN).
 Accès à la base de Art. 16 La consultation de la base de données et son utilisation sont accordées
 données et
 aux personnes citées à l’article 13, si cet accès est nécessaire à
@@ -262,10 +265,10 @@ Niveaux d’accès
 
 Art. 17 1L'étendue de la consultation et de l'utilisation est déterminée en
 fonction des besoins du demandeur d'accès.
-L’office met à disposition des demandeurs d'accès les niveaux de consultation
-et d'utilisation suivants :
 2
 
+L’office met à disposition des demandeurs d'accès les niveaux de consultation
+et d'utilisation suivants :
 a) accès administrateur-trice (dit "Administrateur-trice") : saisie, consultation,
 traitement, gestion et statistique de tous les dossiers ;
 b) accès personne responsable du dossier (dit "Responsable") : saisie,
@@ -325,10 +328,11 @@ données
 
 Art. 20 1Les fichiers et les données sensibles et nécessaires sont conservés
 au maximum dix ans, dès la fin des prestations.
+2
+
 À l'échéance du délai de conservation de l’alinéa 1, les données sont versées
 aux archives de l'Etat, selon les prescriptions de la loi sur l’archivage (LArch),
 du 22 février 20115).
-2
 
 CHAPITRE 5
 Dispositions financières
