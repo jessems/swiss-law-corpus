@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "410.241"
 title: "Arrêté concernant le contrôle de l'enseignement privé"
 lang: "fr"
-version: "2024-03-01"
-source: "https://www.lexfind.ch/tolv/238529/fr"
+version: "2025-05-27"
+source: "https://www.lexfind.ch/tolv/254293/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11605"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Arrêté
 concernant le contrôle de l'enseignement privé
 
 Etat au
-1er mars 2024
+27 mai 2025
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'organisation scolaire, du 28 mars 19841);
@@ -30,7 +30,7 @@ arrête:
 Article premier3) 1Tout établissement d'enseignement privé ayant son siège
 dans le canton de Neuchâtel et dispensant un enseignement au niveau de la
 scolarité obligatoire est soumis au contrôle général du Département de la
-formation, des finances et de la digitalisation (DFFD) (ci-après: le département).
+formation et des finances (ci-après: le département).
 2
 
 L'enseignement privé dispensé à domicile fait également l'objet d'un contrôle.
@@ -57,8 +57,8 @@ RLN XI 348
 3) La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
 attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
 (FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
-départements et de la chancellerie d'État, du 6 mars 2024 (FO 2024 N° 10), avec effet au 1er
-mars 2024
+départements et de la chancellerie d'État, du 27 mai 2025 (FO 2025 N° 23), avec effet
+immédiat.
 4) Teneur selon A du 21 janvier 2019 (FO 2019 N° 4) avec effet au 25 janvier 2019
 5) Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 6) Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
