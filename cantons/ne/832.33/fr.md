@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "832.33"
 title: "Arrêté fixant la liste des établissements médico-sociaux (EMS) du Canton de Neuchâtel admis à pratiquer à charge de l’assurance obligatoire des soins"
 lang: "fr"
-version: "2025-03-05"
-source: "https://www.lexfind.ch/tolv/251392/fr"
+version: "2025-05-27"
+source: "https://www.lexfind.ch/tolv/254427/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11586"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ du Canton de Neuchâtel admis à pratiquer à charge de
 l’assurance obligatoire des soins
 
 État au
-5 mars 2025
+27 mai 2025
 
 Le Conseil d’État de la République et Canton de Neuchâtel,
 vu la loi fédérale sur l'assurance-maladie (LAMal), du 18 mars 19941) ;
@@ -56,32 +56,36 @@ réintègrent l’établissement après un séjour hospitalier.
 Places
 
 Art. 45) 1Les places indiquées comme « à attribuer » le seront ultérieurement
-par décision du Département des finances et de la santé (DFS).
-2
-
-Afin de garantir une capacité suffisante dans les EMS du canton, le service de
-la santé publique est habilité à octroyer des dérogations au cas par cas, et
-d’ouvrir un maximum de 25 lits complémentaires.
+par décision du Département de la santé, de la jeunesse et des sports .
 
 FO 2022 No 51
 1) RS 832.10
 2) RSN 800.1
 3) RSN 800.100.1
 4) RSN 832.30
-5) Teneur selon A du 15 novembre 2023 (FO 2023 N° 46) avec effet immédiat
+5) Teneur selon A du 15 novembre 2023 (FO 2023 N° 46) avec effet immédiat. La désignation
+du département a été adaptée en application de l'article 12 de l'A fixant les attributions et
+l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013 (FO 2013 N° 31)
+et de l’A portant modification de l’A fixant les attributions et l'organisation des départements et
+de la chancellerie d'État, du 27 mai 2025 (FO 2025 N° 23), avec effet immédiat.
 
 1
 
 832.33
+2
+
+Afin de garantir une capacité suffisante dans les EMS du canton, le service de
+la santé publique est habilité à octroyer des dérogations au cas par cas, et
+d’ouvrir un maximum de 25 lits complémentaires.
 Recours
 
 Art. 5 1Le nombre de lits ou de places fixé dans l’annexe pour chaque EMS ou
 foyer de jour devant être considéré comme une décision individuelle, chaque
 institution est habilitée à déposer un recours devant le Tribunal administratif
 fédéral au sens de l'article 53 LAMal, pour ce qui le concerne.
-Le recours est dépourvu d’effet suspensif.
-
 2
+
+Le recours est dépourvu d’effet suspensif.
 
 Émoluments
 
@@ -96,11 +100,11 @@ Art. 7
 
 Le présent arrêté prend effet au du 1er janvier 2023.
 
+2
+
 Il remplace l’arrêté fixant la liste des établissements médico-sociaux (EMS) du
 Canton de Neuchâtel admis à pratiquer à charge de l’assurance obligatoire des
 soins, du 21 décembre 20206), dont l’échéance est fixée au 31 décembre 2022 ;
-2
-
 3
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
@@ -275,6 +279,12 @@ Résidence La Source
 Foyer de jour Au 10b (Charmettes)
 Foyer de jour La Fontanette
 Foyer de jour L'Air DuPeyrou (Ligue pulmonaire)
+Nom de l’établissement
+Foyer de jour Les Trois Portes
+Foyer de jour Les Cerisiers (Clos-Brochet)
+Foyer du Parc
+Foyer Handicap
+Foyer Vert-Bois
 
 31
 45
@@ -287,16 +297,8 @@ Foyer de jour L'Air DuPeyrou (Ligue pulmonaire)
 65
 49
 
-Nom de l’établissement
-
 Nombre de
 lits d’EMS
-
-Foyer de jour Les Trois Portes
-Foyer de jour Les Cerisiers (Clos-Brochet)
-Foyer du Parc
-Foyer Handicap
-Foyer Vert-Bois
 
 17
 12
