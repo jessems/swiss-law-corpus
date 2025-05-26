@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "944.151"
 title: "Règlement d'application de la loi fédérale sur les armes, les accessoires d'armes et les munitions (LArm)"
 lang: "fr"
-version: "2021-05-25"
-source: "https://www.lexfind.ch/tolv/226301/fr"
+version: "2025-05-27"
+source: "https://www.lexfind.ch/tolv/254464/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10950"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ de la loi fédérale sur les armes, les accessoires d'armes et
 les munitions (LArm)
 
 Etat au
-25 mai 2021
+27 mai 2025
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur les armes, les accessoires d'armes et les munitions (LArm),
@@ -58,9 +58,8 @@ la patente de commerce d'armes et ceux compétents pour l'organisation des
 examens pour le permis de port d'armes.
 Département
 
-Art. 27) 1Département de l’économie, de la sécurité et de la culture (ci-après: le
-département) est chargé de l'application du droit fédéral et cantonal en matière
-d'armes, d'accessoires d'armes et de munitions.
+Art. 27) 1Le Département de la sécurité, de la digitalisation et de la culture (ciaprès: le département) est chargé de l'application du droit fédéral et cantonal en
+matière d'armes, d'accessoires d'armes et de munitions.
 FO 1998 No 97
 1) RS 514.54
 2) RS 514.541
@@ -68,11 +67,11 @@ FO 1998 No 97
 4) RS 514.544.2
 5) RS 514.544.3
 6) RSN 152.100
-7) Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
-de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'État, du
-26 juillet 2013 (FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et
-l'organisation des départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21),
-avec effet immédiat.
+7) La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
+départements et de la chancellerie d'État, du 27 mai 2025 (FO 2025 N° 23), avec effet
+immédiat.
 
 1
 
