@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.110.171"
 title: "Règlement portant sur le cours préparatoire et l’examen complémentaire permettant aux titulaires d’un certificat fédéral de maturité professionnelle ou d’un certificat de maturité spécialisée reconnu au niveau suisse d’être admis aux hautes écoles universitaires"
 lang: "fr"
-version: "2024-03-01"
-source: "https://www.lexfind.ch/tolv/238569/fr"
+version: "2025-05-27"
+source: "https://www.lexfind.ch/tolv/254319/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12534"
 format: "pdf"
 ---
@@ -22,7 +22,7 @@ maturité spécialisée reconnu au niveau suisse d’être
 admis aux hautes écoles universitaires
 
 État au
-1er mars 2024
+27 mai 2025
 
 La conseillère d'État, cheffe du Département de l'éducation et de la famille,
 vu l’ordonnance relative à l’examen complémentaire permettant aux titulaires
@@ -54,10 +54,10 @@ Définition
 Art. 2 1Le cours préparatoire à l’examen complémentaire dure un an et
 s'adresse aux titulaires d'un certificat fédéral de maturité professionnelle ou d'un
 certificat de maturité spécialisée reconnu au niveau suisse.
-Il se conclut par l’examen complémentaire, soit des épreuves dans chacune
-des disciplines requises par les directives de la commission suisse de maturité.
 2
 
+Il se conclut par l’examen complémentaire, soit des épreuves dans chacune
+des disciplines requises par les directives de la commission suisse de maturité.
 3
 
 En cas de succès, un certificat est décerné qui, en complément au certificat de
@@ -87,10 +87,10 @@ Frais d’études
 
 Art. 5 1Chaque élève doit s’acquitter d’une taxe d’inscription ainsi que d’un
 écolage ; le montant de l’écolage est fixé par le Conseil d’État, par voie d’arrêté.
-L’élève dont le canton de domicile ne prend pas en charge la contribution
-cantonale doit s’engager par écrit à supporter personnellement ces frais.
 2
 
+L’élève dont le canton de domicile ne prend pas en charge la contribution
+cantonale doit s’engager par écrit à supporter personnellement ces frais.
 3
 
 Une taxe forfaitaire annuelle correspondant à une participation financière à du
@@ -115,9 +115,9 @@ d’inscription
 
 Art. 7
 
-Le délai d’inscription est fixé au 15 mars de chaque année.
-
 1
+
+Le délai d’inscription est fixé au 15 mars de chaque année.
 
 2
 
@@ -133,16 +133,17 @@ et le taux prévisible d'occupation dans une activité professionnelle qui sera
 e) une attestation de domicile récente de ses parents ou représentants légaux ;
 f) si nécessaire, le formulaire de demande de mesures visant à pallier un
 handicap.
+3
+
 Si les documents fournis amènent le directeur ou la directrice de l’école à douter
 de l'adéquation du choix de suivre cette formation, le directeur ou la directrice
 de l’école convoque la personne candidate à un entretien d'entrée, au cours
 duquel tous les points sensibles sont abordés pour maximiser les chances de
 réussite.
-3
+4
 
 La personne candidate paie la taxe d’inscription afin de valider la procédure
 d’inscription.
-4
 
 2
 
@@ -158,25 +159,26 @@ Capacité d’accueil
 
 Art. 9
 
-L’ouverture des classes est décidée en fonction des effectifs.
-
 1
+
+L’ouverture des classes est décidée en fonction des effectifs.
 
 2
 
 Une première classe ne peut être ouverte que si douze inscriptions sont
 parvenues à l’école au délai du 15 mars. Les classes supplémentaires sont
 ouvertes de manière à optimiser les effectifs.
+3
+
 La personne inscrite après échéance du délai est mise sur liste d’attente.
 
-3
+4
 
 L'admission d’une personne candidate dont les parents ne sont pas domiciliés
 dans le canton peut être acceptée si elle n'engendre pas l'ouverture d'une classe
 supplémentaire. Sont réservées les conditions particulières des conventions
 intercantonales en matière de fréquentation d'une école dans un canton autre
 que celui de domicile.
-4
 
 CHAPITRE 3
 Coûts et financement de la formation
@@ -206,17 +208,17 @@ exigé de tous les élèves.
 La facturation se fait en deux fois et le délai de paiement est fixé au 31 juillet
 précédant la rentrée scolaire pour le premier semestre et au 31 décembre de
 l’année scolaire en cours pour le deuxième semestre.
+3
+
 La taxe d’inscription est décomptée du montant de l’écolage du premier
 semestre.
-3
+4
 
 Le premier semestre débute formellement à la rentrée scolaire d’août, le
 deuxième semestre le 1er janvier.
-4
+5
 
 L’écolage n’est pas remboursé pour un semestre en cours.
-
-5
 
 4)
 
@@ -226,11 +228,12 @@ Teneur selon A du 21 août 2020 (FO 2020 N° 35) avec effet rétroactif à la re
 3
 
 414.110.171
+6
+
 Des frais d’écolage sont facturés, en sus, à l’élève domicilié dans un autre
 canton ou à l'étranger ainsi qu’à l’élève répétant la formation suite à un échec à
 l’examen d’un montant équivalent à la contribution intercantonale et aux
 conditions prévus par l’accord intercantonal applicable.
-6
 
 CHAPITRE 4
 Fréquentation des cours, horaire et calendrier
@@ -240,29 +243,29 @@ Art. 125) 1L’école attend de l’élève une participation régulière aux co
 réalisation du travail à faire à domicile, la préparation systématique des cours à
 venir et l’accomplissement dans les délais des travaux à mener de manière
 autonome.
+2
+
 L‘élève doit fournir un important travail individuel d’apprentissage autonome en
 dehors des heures de cours. Pour cette raison, un éventuel emploi maintenu en
 parallèle aux études ne devrait pas excéder un taux d’occupation de 20%.
-2
+3
 
 L‘élève doit atteindre au minimum 80% de fréquentation des cours sur chaque
 semestre, quel que soit le motif de l’absence, pour pouvoir être admis au cours
 du 2ème semestre et pour pouvoir se présenter à l’examen.
-3
+4
 
 La direction de l’école peut refuser l’accès au 2ème semestre à l’élève ne
 remplissant pas les critères des alinéas 1, 2 et 3 de manière satisfaisante.
-4
+5
 
 En cas de répétition de l’année, il est possible d’obtenir du directeur ou de la
 directrice, sur demande et après analyse de la situation, une dispense de
 fréquentation d’une ou de plusieurs disciplines au 1er semestre. Le cours
 préparatoire ne peut être répété qu’une fois.
-5
+6
 
 Les élèves sont soumis au règlement interne de l’école.
-
-6
 
 Calendrier et
 horaire
@@ -293,7 +296,6 @@ l’examen
 complémentaire
 
 5)
-
 6)
 
 4
@@ -307,14 +309,14 @@ Teneur selon A du 21 août 2020 (FO 2020 N° 35) avec effet rétroactif à la re
 Art. 157) 1La direction de l’école décide de l’admission des élèves à l’examen
 complémentaire de fin de formation sur la base des critères formulés à l’article
 12 du présent règlement et des indications fournies par les enseignant-e-s.
+2
+
 Les élèves qui souhaitent ne pas se présenter à l’examen doivent en avertir la
 direction par écrit jusqu’au 15 mai précédant la session.
-2
+3
 
 En cas de désistement tardif ou de non-présentation à l’examen, une décision
 d’échec est prononcée à la session.
-3
-
 Organisation
 
 Art. 16 L’examen ne peut pas être scindé ; une seule session est organisée
@@ -375,11 +377,11 @@ Teneur selon A du 21 août 2020 (FO 2020 N° 35) avec effet rétroactif à la re
 5
 
 414.110.171
+2
+
 Lorsqu’un des membres du jury est victime d’un empêchement, le directeur ou
 la directrice prend les mesures nécessaires pour garantir le nombre requis
 d’experts.
-2
-
 Épreuves écrites
 
 Art. 21 1Les épreuves écrites comprennent, pour toutes les disciplines, des
@@ -478,12 +480,12 @@ fois
 
 l’examen
 
+2
+
 Les disciplines dans lesquelles l’élève a obtenu au moins la note finale de 5.0
 sont considérées, durant l’année qui suit la première tentative, comme acquises.
 En cas de nouvelle présentation aux examens après plus de 12 mois, tous les
 examens doivent être répétés.
-2
-
 Certificat
 
 Art. 278) 1Le Conseil du lycée prend acte des résultats et entérine la réussite
@@ -493,7 +495,7 @@ ou l'échec de tous les élèves.
 Le certificat porte les indications suivantes :
 
 a) l’inscription « Confédération suisse » et la dénomination du canton soit :
-« Département de la formation, des finances et de la digitalisation » ;
+« Département de la formation et des finances » ;
 c) les données personnelles de la personne certifiée, soit ses nom(s),
 prénom(s), date de naissance, lieu d'origine et la mention « titulaire d’une
 maturité professionnelle ou spécialisée (avec indication de l’orientation ou du
@@ -516,9 +518,9 @@ Recours
 
 Art. 28 Les décisions rendues en application du présent règlement peuvent
 faire l'objet d'un recours dans les 30 jours auprès du Département de la
-formation, des finances et de la digitalisation, Château, 2001 Neuchâtel,
-conformément à la loi sur la procédure et la juridiction administratives (LPJA),
-du 27 juin 19799).
+formation et des finances, Château, 2002 Neuchâtel, conformément à la loi sur
+la procédure et la juridiction administratives (LPJA), du 27 juin 19799).
+
 8)
 
 9)
@@ -527,8 +529,8 @@ Teneur selon A du 25 avril 2023 (FO 2023 N° 22) avec effet à la rentrée scola
 Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
 de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'État, du
 26 juillet 2013 (FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et
-l'organisation des départements et de la chancellerie d'État, du 6 mars 2024 (FO 2024 N° 10),
-avec effet au 1er mars 2024
+l'organisation des départements et de la chancellerie d'État, du 27 mai 2025 (FO 2025 N° 23),
+avec effet immédiat.
 RSN 152.130
 
 7
