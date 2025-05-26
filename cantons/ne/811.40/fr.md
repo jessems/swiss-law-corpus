@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "811.40"
 title: "Arrêté concernant les conditions d'engagement ainsi que la fixation du nombre par établissement des danseuses de cabaret"
 lang: "fr"
-version: "2021-05-25"
-source: "https://www.lexfind.ch/tolv/222548/fr"
+version: "2025-05-27"
+source: "https://www.lexfind.ch/tolv/254402/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10383"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ fixation du nombre par établissement des danseuses de
 cabaret
 
 Etat au
-25 mai 2021
+27 mai 2025
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur le séjour et l'établissement des étrangers (LSEE), du 26
@@ -41,8 +41,8 @@ dispositions de l'OLE et du présent arrêté.
 
 Les directives fédérales concernant les danseuses de cabaret, ainsi que les
 directives cantonales en la matière, relevant de la compétence du service des
-étrangers, développent les éléments à prendre en considération pour
-l'exécution correcte des dispositions précitées.
+étrangers, développent les éléments à prendre en considération pour l'exécution
+correcte des dispositions précitées.
 Autorité
 compétente
 
@@ -50,11 +50,11 @@ Art. 24) 1Le service des migrations (ci-après: le service) est l'autorité
 compétente pour fixer le nombre de danseuses de cabaret de nationalité
 étrangère pouvant être occupées en même temps par établissement et pour
 vérifier leurs conditions d’engagement.
-Il peut requérir des employeurs et des agences de placement d’artistes tous
-les documents nécessaires au bon déroulement des contrôles effectués en
-application de l’OLE et du présent arrêté.
 2
 
+Il peut requérir des employeurs et des agences de placement d’artistes tous les
+documents nécessaires au bon déroulement des contrôles effectués en
+application de l’OLE et du présent arrêté.
 Demandes
 d'autorisation
 
@@ -67,7 +67,7 @@ médicale d'aptitude au travail de nuit.
 Contrat de travail
 
 Art. 4 1Le contrat de travail doit comporter tous les éléments figurant dans le
-modèle élaboré par l'Association suisse des cafés-concerts, cabarets,
+modèle élaboré par l'Association suisse des cafés-concerts, cabarets, dancings
 FO 2004 No 49
 1) RS 142.20
 2) RS 823.21
@@ -77,20 +77,20 @@ FO 2004 No 49
 1
 
 811.40
-dancings et discothèques (ASCO) et approuvé par le Secrétariat d'Etat à
-l'économie (seco).
+et discothèques (ASCO) et approuvé par le Secrétariat d'Etat à l'économie
+(seco).
 2
 
 La nature exacte de la prestation à fournir par les danseuses doit être
-mentionnée avec précision. Aucune autre activité que celle inscrite sur le
-contrat de travail ne sera autorisée.
-Toutes les clauses du modèle de contrat de travail élaboré par l’ASCO doivent
-être rigoureusement respectées, en particulier celles concernant les
-déductions de salaire. Aucune autre clause que celles expressément prévues
-à cette fin ne peut être ajoutée ou remplie en vue d'opérer des retenues
-supplémentaires sur le salaire.
+mentionnée avec précision. Aucune autre activité que celle inscrite sur le contrat
+de travail ne sera autorisée.
 3
 
+Toutes les clauses du modèle de contrat de travail élaboré par l’ASCO doivent
+être rigoureusement respectées, en particulier celles concernant les déductions
+de salaire. Aucune autre clause que celles expressément prévues à cette fin ne
+peut être ajoutée ou remplie en vue d'opérer des retenues supplémentaires sur
+le salaire.
 Nombre de jours
 Art. 5
 de travail et salaire
@@ -104,27 +104,26 @@ Le nombre maximum de jours de travail autorisés par mois est de 23.
 Le montant du cachet brut journalier des danseuses doit s'élever au minimum
 à 192 francs, indemnités de vacances comprises, et celui du salaire mensuel
 net au minimum à 2.200 francs. Ce dernier montant doit impérativement être
-versé aux danseuses à la fin du mois et ne saurait comprendre une
-quelconque somme équivalant à une éventuelle commission.
+versé aux danseuses à la fin du mois et ne saurait comprendre une quelconque
+somme équivalant à une éventuelle commission.
 3
 
 En cas d'absences dûment attestées par un certificat médical, les règles des
 assurances perte de gain, maladie et accident s'appliqueront. S'agissant des
-congés, seuls ceux pris par les danseuses sans l'accord de l'employeur
-pourront être déduits du salaire mensuel minimum net.
+congés, seuls ceux pris par les danseuses sans l'accord de l'employeur pourront
+être déduits du salaire mensuel minimum net.
 Assurances
 maladie-accident
 
 Art. 65) 1L'employeur est tenu de contracter une assurance-maladie et
 accidents professionnels et non professionnels des danseuses qu'il engage et
-de verser régulièrement aux institutions d’assurance concernées le montant
-des primes dues qu'il déduit du salaire brut des danseuses.
+de verser régulièrement aux institutions d’assurance concernées le montant des
+primes dues qu'il déduit du salaire brut des danseuses.
 2
 
-L'employeur prend à sa charge la part des frais de traitement et
-d'hospitalisation non couverts, y compris les franchises, afférents aux cas
-survenus pendant la durée de l'engagement des danseuses dans son
-établissement.
+L'employeur prend à sa charge la part des frais de traitement et d'hospitalisation
+non couverts, y compris les franchises, afférents aux cas survenus pendant la
+durée de l'engagement des danseuses dans son établissement.
 3
 
 L'employeur, au plus tard le 5e jour suivant la prise d'emploi, est tenu de
@@ -183,12 +182,12 @@ Art. 98) 1Le nombre de danseuses de cabaret pouvant être occupées
 simultanément dans un établissement est fixé à six au maximum.
 2
 
-Il est déterminé chaque année en fonction de la surface, du nombre de
-places, de l'agencement du local, du chiffre d'affaires de l'établissement
-communiqué par le service en charge de la consommation, des jours et des
-heures d'ouverture, du nombre de productions par soirée, de la durée du
-temps de spectacle, ainsi que du nombre de chambres ou de studios mis à
-disposition des danseuses.
+Il est déterminé chaque année en fonction de la surface, du nombre de places,
+de l'agencement du local, du chiffre d'affaires de l'établissement communiqué
+par le service en charge de la consommation, des jours et des heures
+d'ouverture, du nombre de productions par soirée, de la durée du temps de
+spectacle, ainsi que du nombre de chambres ou de studios mis à disposition des
+danseuses.
 3
 
 Les employeurs remettent chaque année au service, jusqu'au 31 mars au plus
@@ -210,28 +209,28 @@ aux dispositions prévues aux articles 6 à 9 du présent arrêté.
 
 Il en va de même lorsque l'employeur ne s'acquitte pas des émoluments dus
 au service ou lorsqu'il apparaît que les montants prélevés sur les salaires des
-danseuses au titre de l'impôt à la source ou des déductions sociales
-obligatoires ne sont pas reversés aux instances ou institutions concernées.
-Les dispositions pénales sont en outre réservées.
+danseuses au titre de l'impôt à la source ou des déductions sociales obligatoires
+ne sont pas reversés aux instances ou institutions concernées. Les dispositions
+pénales sont en outre réservées.
+3
+
 Les demandes d’autorisation de travail sont renvoyées à leur expéditeur sans
 être traitées lorsque les formules et les contrats d’engagement ne sont pas
 dûment remplis.
-3
-
 Sanctions
 administratives
 
 Art. 1110) 1L'employeur qui occupe des danseuses de cabaret non autorisées
-à travailler ou qui, de toute autre manière, contrevient aux prescriptions du
-droit des étrangers, se verra notifier un avertissement écrit par le service, sous
+à travailler ou qui, de toute autre manière, contrevient aux prescriptions du droit
+des étrangers, se verra notifier un avertissement écrit par le service, sous
 menace d'application de sanctions.
 
 7)
 
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 Nouvelle teneur en application de l'article 12 de l'A fixant les attributions et l'organisation des
-départements et de la chancellerie d'Etat, du 26 juillet 2013 (FO 2013 N° 31), avec effet au
-1er août 2013.
+départements et de la chancellerie d'Etat, du 26 juillet 2013 (FO 2013 N° 31), avec effet au 1 er
+août 2013.
 9) Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 10) Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 8)
@@ -249,23 +248,22 @@ demandes de main-d’œuvre étrangère durant 6 mois au minimum.
 
 Les dispositions qui précèdent s'appliquent également à l'employeur qui
 contrevient à la loi sur le travail (LTr) et à ses ordonnances d’application, ainsi
-qu'à l’article 4, alinéa 2, du présent arrêté, en incitant notamment les
-danseuses à consommer des boissons alcooliques ou à se livrer à la
-prostitution.
+qu'à l’article 4, alinéa 2, du présent arrêté, en incitant notamment les danseuses
+à consommer des boissons alcooliques ou à se livrer à la prostitution.
 4
 
-L'employeur qui n'aura pas pris toutes les mesures nécessaires en vue
-d’éviter que les danseuses qu'il emploie ne se livrent à la prostitution dans
+L'employeur qui n'aura pas pris toutes les mesures nécessaires en vue d’éviter
+que les danseuses qu'il emploie ne se livrent à la prostitution dans
 l'établissement où elles se produisent ou dans les locaux qu'il met à leur
 disposition se verra refuser totalement ses nouvelles demandes de maind’œuvre étrangère durant 3 mois au minimum.
-Les sanctions prévues par la loi fédérale sur le séjour et l’établissement des
-étrangers ainsi que les dispositions pénales sont réservées.
 5
 
+Les sanctions prévues par la loi fédérale sur le séjour et l’établissement des
+étrangers ainsi que les dispositions pénales sont réservées.
 Recours
 
 Art. 1211) Les décisions du service peuvent faire l'objet d'un recours au
-Département de l’emploi et de la cohésion sociale (ci-après: le département),
+Département de l’économie et de la cohésion sociale (ci-après: le département),
 puis auprès du Tribunal cantonal, conformément à la loi sur la procédure et la
 juridiction administratives (LPJA), du 27 juin 197912).
 
@@ -281,11 +279,11 @@ Art. 14
 
 Le présent arrêté entre en vigueur immédiatement.
 
+2
+
 Il annule et remplace l’arrêté du Conseil d’Etat concernant les conditions
 d’engagement ainsi que la fixation du nombre par établissement de danseuses
 de cabaret, du 27 novembre 199613).
-2
-
 Publication
 
 Art. 15 Le présent arrêté sera publié dans la Feuille officielle et inséré au
@@ -294,11 +292,11 @@ Recueil de la législation neuchâteloise.
 11)
 
 Teneur selon A du 18 février 2008 (FO 2008 N° 14) et A du 22 décembre 2010 (FO 2010 N°
-51) avec effet au 1er janvier 2011. La désignation du département a été adaptée en
-application de l'article 12 de l'A fixant les attributions et l'organisation des départements et de
-la chancellerie d'État, du 26 juillet 2013 (FO 2013 N° 31) et de l’A portant modification de l’A
-fixant les attributions et l'organisation des départements et de la chancellerie d'État, du 25
-mai 2021 (FO 2021 N° 21), avec effet immédiat.
+51) avec effet au 1er janvier 2011. La désignation du département a été adaptée en application
+de l'article 12 de l'A fixant les attributions et l'organisation des départements et de la
+chancellerie d'État, du 26 juillet 2013 (FO 2013 N° 31) et de l’A portant modification de l’A
+fixant les attributions et l'organisation des départements et de la chancellerie d'État, du 27 mai
+2025 (FO 2025 N° 23), avec effet immédiat.
 12) RSN 152.130
 13) FO 1996 N° 91
 
