@@ -1,86 +1,83 @@
 ---
 jurisdiction: "NE"
 number: "152.100.04"
-title: "Règlement d’organisation du Département de la santé, des régions et des sports"
+title: "Règlement d’organisation du Département de la santé, de la jeunesse et des sports"
 lang: "fr"
-version: "2024-03-01"
-source: "https://www.lexfind.ch/tolv/238365/fr"
+version: "2025-05-27"
+source: "https://www.lexfind.ch/tolv/254242/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10313"
 format: "pdf"
 ---
 
 152.100.04
-6
-mars
-2024
+27
+mai
+2025
 
 Règlement
-d’organisation du Département de la santé, des régions et
-des sports (RO-DSRS)
+d’organisation du Département de la santé, de la jeunesse
+et des sports (RO-DSJS)
 
 État au
-1er mars 2024
+27 mai 2025
 
 Le Conseil d’État de la République et Canton de Neuchâtel,
 vu la loi sur l'organisation du Conseil d'État et de l'administration cantonale
 (LCE), du 22 mars 19831) ;
 vu l'arrêté fixant les attributions et l'organisation des départements et de la
-chancellerie d'État, du 23 juillet 20132) ;
-sur la proposition du conseiller d'État, chef du Département de la santé, des
-régions et des sports,
-arrête:
+chancellerie d'État, 27 mai 20252) ;
+sur la proposition du conseiller d'État, chef du Département de la santé, de la
+jeunesse et des sports,
+arrête :
 
-Section 1: Dispositions générales
+Section 1 : Dispositions générales
 Tâches
 
-Article premier 1Le Département de la santé, des régions et des sports
-(DSRS ;: ci-après : le département) assume les tâches dévolues à l'État dans
-les domaines de la santé publique, de la protection de l’adulte et de la jeunesse,
-des bâtiments, du logement, des sports, des relations avec les communes et du
-développement des régions, de la statistique ainsi qu’en matière d’organisation.
-Il assume également les relations entre les églises et l’État.
-2
+Article premier Le Département de la santé, de la jeunesse et des sports
+(DSJS ; ci-après : le département) assume les tâches dévolues à l'État dans les
+domaines de la santé publique, de la protection de l’adulte et de la jeunesse,
+des bâtiments, du logement, des sports, de la statistique ainsi qu’en matière
+d’organisation et de développement des régions.
 
-Il assume également les tâches dévolues à l'État en matière d'aide humanitaire
-et de coopération au développement.
 Organisation
 
 Art. 2
 
-Le département dispose d’un secrétariat général.
-
 1
+
+Le département dispose d’un secrétariat général.
 
 2
 
 Il comprend les services suivants :
 
 a) le service de la santé publique ;
-b) le service de protection de l'adulte et de la jeunesse ;
+b) le service de la protection de l'adulte et de la jeunesse ;
 c) le service des bâtiments ;
 d) le service des sports ;
-e) le service des communes ;
-f) le service de statistique.
+e) le service des communes
+e) le service de statistique.
 3
 
 Il est chargé des relations avec les entités suivantes :
 
 a) Réseau hospitalier neuchâtelois (RHNe) ;
 b) Centre neuchâtelois de psychiatrie (CNP) ;
-c) NOMAD – Neuchâtel organise le maintien à domicile ;
+c) NOMAD ;
 d) AROSS – Accueil réseau orientation santé social.
 Rencontre des
 services
 
-FO 2024 No 10
+Art. 3 1La cheffe ou le chef du département rencontre régulièrement les cheffe-s des services et des autres entités, sous forme de réunion générale ou
+individuelle.
+
+FO 2025 No 23
 1) RSN 152.100
 2) RSN 152.100.0
 
 1
 
 152.100.04
-Art. 3 1La cheffe ou le chef du département rencontre régulièrement les cheffe-s des services et des autres entités, sous forme de réunion générale ou
-individuelle.
 2
 
 La ou le secrétaire général-e participe à ces réunions et assure la liaison entre
@@ -98,7 +95,7 @@ Art. 4
 
 2L'attribution de tâches ou de mandats spéciaux est réservée.
 
-Section 2: Secrétariat général
+Section 2 : Secrétariat général
 Tâches
 
 Art. 5 1Le secrétariat général est chargé des tâches de coordination, de
@@ -114,7 +111,7 @@ c) la coordination des activités internes au département ;
 d) la coordination interdépartementale ;
 e) la planification, la direction et la coordination de la gestion financière en
 application de la loi sur les finances de l'État et des communes (LFinEC), du
-24 juin 2014 ;
+24 juin 20143) ;
 f) les tâches incombant au département en matière de ressources humaines ;
 g) la communication et l'information interne et externe en collaboration avec la
 chancellerie d'État.
@@ -130,8 +127,8 @@ d’État, les départements et les services de l'administration cantonale.
 2
 
 Il soutient le Conseil d'État et le Grand Conseil dans la conduite de l'État en tant
-que centre de compétences dans les domaines de l'organisation, de la gestion
-des projets et des mandats de prestations.
+que centre de compétences dans les domaines de l'organisation et de la gestion
+des projets.
 3
 
 Il aide les unités administratives à améliorer leur efficience et leur efficacité.
@@ -140,9 +137,9 @@ Il aide les unités administratives à améliorer leur efficience et leur effica
 
 Il agit en tant que cellule d'innovation et a pour tâche de développer, de tester
 et d'implémenter des solutions dans le domaine de la gestion des services, de
-l'organisation et du fonctionnement de l'administration et de l'e-government.
+l'organisation, du fonctionnement de l'administration et de l'e-government.
 
-Section 3: Services
+Section 3 : Services
 Service de la
 santé publique
 1. Généralités
@@ -155,7 +152,11 @@ publiques ainsi qu'à un accès équitable aux soins.
 Il assume dans ce cadre les tâches qui lui sont confiées par les législations
 fédérales et cantonales de la santé publique.
 
+3)
+
 2
+
+RSN 601
 
 152.100.04
 3
@@ -163,7 +164,7 @@ fédérales et cantonales de la santé publique.
 Le centre d'accompagnement et de prévention pour les professionnel-le-s des
 établissements scolaires lui est rattaché administrativement.
 2. Médecin
-cantonal et
+cantonal-e et
 pharmacien-ne
 cantonal-e
 
@@ -243,13 +244,19 @@ installations sportives, en collaboration avec les communes, les écoles et les
 organisations sportives ;
 c) la responsabilité et les tâches du canton en relation avec le mouvement
 Jeunesse+Sport ;
-d) l’administration des fonds provenant de la Confédération, du canton ou de
+d) l’administration de fonds provenant de la Confédération, du canton ou de
 toute autre source.
 Service des
 communes
 
-Art. 12 1Le service des communes contrôle la légalité des règlements des
-communes et des syndicats intercommunaux.
+Art. 12
+
+1
+
+Le service des communes contrôle :
+
+a) la gestion financière des communes et des syndicats intercommunaux ;
+b) la légalité des règlements de ces collectivités.
 2
 
 Il gère la péréquation financière intercommunale et propose les aides
@@ -267,9 +274,9 @@ statistique
 
 Art. 13 1Le service de statistique est chargé de l'application de la législation en
 matière de statistique.
-Il a notamment comme champ d’activité :
-
 2
+
+Il a notamment comme champ d’activité :
 
 a) la communication d’informations statistiques pertinentes, significatives,
 fiables et cohérentes aux autorités cantonales et communales, ainsi qu'à la
@@ -281,7 +288,7 @@ c) le développement du système suisse d'information statistique en collaborant
 avec la Confédération, les autres cantons, les communes et divers
 partenaires.
 
-Section 4: Dispositions finales
+Section 4 : Dispositions finales
 Dispositions
 particulières
 
@@ -290,24 +297,34 @@ les tâches et l'organisation interne des services.
 
 Abrogation
 
-Art. 15 Le règlement d’organisation du Département des finances et de la
-santé (RO-DFS), du 5 juillet 20213), est abrogé.
+Art. 15 Le règlement d’organisation du Département de la santé, des régions
+et des sports (RO-DSRS), du 6 mars 20244), est abrogé.
 
-Entrée en vigueur
-et publication
+Disposition
+transitoire
 
-Art. 16
-
-1Le présent règlement entre en vigueur le 1er mars 2024.
-
-2Il sera publié
-
-neuchâteloise.
-
-3)
+Art. 16 Dès le 1er septembre 2025, le service des communes deviendra l’office
+des communes et gestion fiduciaire au sein du service financier (DFFI). Jusqu’à
+4)
 
 4
 
-FO 2021 N° 27
+FO 2024 N°10
+
+152.100.04
+cette date, le DSJS exerce les tâches dévolues à l’État en matière de relations
+avec les communes.
+Entrée en vigueur
+et publication
+
+Art. 17
+
+1Le présent règlement entre en vigueur immédiatement.
+
+2Il sera publié
 
 dans la Feuille officielle et inséré au Recueil de la législation
+
+neuchâteloise.
+
+5
