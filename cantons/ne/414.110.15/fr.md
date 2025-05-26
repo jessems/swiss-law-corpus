@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.110.15"
 title: "Règlement concernant la filière CFC de commerce modèle i (intégré) en école à plein temps"
 lang: "fr"
-version: "2024-03-01"
-source: "https://www.lexfind.ch/tolv/238563/fr"
+version: "2025-05-27"
+source: "https://www.lexfind.ch/tolv/254302/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11303"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ concernant la filière CFC de commerce modèle i (intégré)
 en école à plein temps
 
 Etat au
-1er mars 2024
+27 mai 2025
 
 Le conseiller d'Etat, chef du Département de l'éducation, de la culture et des
 sports,
@@ -89,7 +89,7 @@ français, l'allemand, l'anglais ou l'italien et les mathématiques, les élève
 provenant:
 – de la section moderne qui au terme du premier semestre de 11e année ne
 remplissent pas les conditions énumérées à l'article 2;
-– de la section préprofessionnelle qui au terme du premier semestre de 11 e
+– de la section préprofessionnelle qui au terme du premier semestre de 11e
 année ont un total de 20 points en français, allemand, anglais et
 mathématiques, pour autant qu'ils remplissent les conditions de promotion.
 
@@ -164,9 +164,9 @@ formation est possible.
 2
 
 Des passerelles entre les différentes formations sont possibles, pour autant
-qu'elles respectent les directives du Département de la formation, des finances
-et de la digitalisation (DFFD)8) (ci-après: le département) et du service des
-formations postobligatoires et de l'orientation (ci-après: le service).
+qu'elles respectent les directives du Département de la formation et des
+finances8) (ci-après: le département) et du service des formations
+postobligatoires et de l'orientation (ci-après: le service).
 3
 
 Tout passage doit recevoir l'aval de la direction et du service. La mise à niveau
@@ -224,16 +224,15 @@ d'études. Les élèves au bénéfice d'une telle dispense sont néanmoins astre
 aux épreuves d'évaluation.
 
 7)
-
 8)
 
 Teneur selon A du 26 octobre 2011 (FO 2011 N° 43) avec effet rétroactif au 1 er août 2011 et
-A du 20 novembre 2013 (FO 2013 N° 49) avec effet au 1 er décembre 2013
+A du 20 novembre 2013 (FO 2013 N° 49) avec effet au 1er décembre 2013
 La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
 attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
 (FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
-départements et de la chancellerie d'État, du 6 mars 2024 (FO 2024 N° 10), avec effet au 1er
-mars 2024
+départements et de la chancellerie d'État, du 27 mai 2025 (FO 2025 N° 23), avec effet
+immédiat.
 
 3
 
@@ -383,7 +382,6 @@ circonstances indépendantes de sa volonté.
 L'élève au bénéfice d'une promotion conditionnelle doit remplir les conditions
 de promotion à la fin du premier semestre. Si tel n'est pas le cas, il retourne dans
 une classe du degré inférieur ou quitte la formation.
-
 9)
 
 Teneur selon A du 8 février 2012 (FO 2012 N° 7) avec effet immédiat
@@ -780,7 +778,7 @@ commerciales
 8
 
 Teneur selon A du 20 novembre 2013 (FO 2013 N° 49) avec effet au 1er décembre 2013
-Teneur selon A du 20 novembre 2013 (FO 2013 N° 49) avec effet au 1 er décembre 2013
+Teneur selon A du 20 novembre 2013 (FO 2013 N° 49) avec effet au 1er décembre 2013
 
 414.110.15
 Conditions de
@@ -894,18 +892,20 @@ Art. 4217)
 
 1
 
-Dès la rentrée 2020-2021, la filière est supprimée.
-
-2
-
-Dès la rentrée scolaire 2015-2016, il n'y a plus d'admission possible dans cette
-filière.
 Promotion en fin
 d'année scolaire
 2014-2015
 
 Art. 4318) 1En dérogation aux articles 20 et suivants ci-dessus, la première
 année de formation ne pourra pas être répétée.
+
+Dès la rentrée 2020-2021, la filière est supprimée.
+
+2
+
+Dès la rentrée scolaire 2015-2016, il n'y a plus d'admission possible dans cette
+filière.
+
 2
 
 Les élèves de première année en échec à la fin de l'année scolaire 2014-2015
@@ -952,7 +952,3 @@ Introduit par A du 1er juillet 2015 (FO 2015 N° 34) avec effet au début de l'a
 16)
 
 10
-
-414.110.15
-
-11
