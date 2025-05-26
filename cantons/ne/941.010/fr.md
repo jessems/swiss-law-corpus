@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "941.010"
 title: "Règlement d'exécution des lois sur la police du commerce et sur les établissements publics"
 lang: "fr"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/225167/fr"
+version: "2025-05-27"
+source: "https://www.lexfind.ch/tolv/254459/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11206"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ d'exécution des lois sur la police du commerce et sur les
 établissements publics (RELPComEP)
 
 Etat au
-1er janvier 2023
+27 mai 2025
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi sur la police du commerce (LPCom), du 18 février 20141),
@@ -38,10 +38,11 @@ celui dont dépend le service de la consommation et des affaires vétérinaires 
 
 Le service est l'organe d'exécution du département.
 
-S’agissant du contrôle des métaux précieux au sens de l’article 42 de la loi, le
-département compétent est le Département de l’économie, de la sécurité et de
-la culture (DESC)4) et le service compétent est le service de l’économie (NECO).
 3
+
+S’agissant du contrôle des métaux précieux au sens de l’article 42 de la loi, le
+département compétent est le Département de l’économie et de la cohésion
+sociale (DECS)4) et le service compétent est le service de l’économie (NECO).
 
 CHAPITRE 2
 Règles générales pour l'autorisation et l'annonce
@@ -64,7 +65,7 @@ FO 2014 No 51
 4) La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
 attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
 (FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
-départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
+départements et de la chancellerie d'État, du 27 mai 2025 (FO 2025 N° 23), avec effet
 immédiat.
 
 1
@@ -119,10 +120,10 @@ Titulaire
 
 Art. 66) 1Est considérée comme entité qui exerce l'activité celle qui en retire le
 bénéfice économique.
-Dans le cadre des autorisations pour petits tournois de poker, l’organisateur du
-tournoi est titulaire de l’autorisation.
 2
 
+Dans le cadre des autorisations pour petits tournois de poker, l’organisateur du
+tournoi est titulaire de l’autorisation.
 Conditions d'octroi
 pour l'entité
 
@@ -140,7 +141,6 @@ LPCom.
 
 5)
 6)
-
 7)
 
 2
@@ -163,12 +163,12 @@ c) exercer le commerce de détail de boissons alcooliques;
 d) exercer une activité de détective ou d'agent d'investigation privé;
 e) exercer le tatouage, le maquillage permanent et le perçage;
 f) exercer l’octroi de crédits à la consommation et le courtage en crédit.
+2
+
 Lorsque l’entité est une personne morale active dans toute la Suisse, au
 bénéfice d’une bonne réputation, une déclaration du requérant suffit pour ce qui
 concerne l’article 7, alinéa 1; le service requiert un extrait du casier judiciaire en
 cas de doute.
-2
-
 3
 
 Pour les autres activités soumises à autorisation, une déclaration du requérant
@@ -177,10 +177,10 @@ suffit; le service requiert un extrait du casier judiciaire en cas de doute.
 
 L'identité de l'entité exploitante inscrite au registre du commerce est établie par
 la fourniture d'un extrait datant de moins de trois mois.
-L’identité de l’entité exploitante qui revêt la forme d’une association et n’est pas
-inscrite au registre du commerce est établie par la production de ses statuts.
 5
 
+L’identité de l’entité exploitante qui revêt la forme d’une association et n’est pas
+inscrite au registre du commerce est établie par la production de ses statuts.
 6
 
 L'identité d'une autre entité exploitante qui n'est pas inscrite au registre du
@@ -203,10 +203,10 @@ suppléance
 
 Art. 99) Si la personne responsable désigne un suppléant, elle en communique
 l'identité au service.
-Dans des cas particuliers, le service peut accepter la désignation de plus d’un
-suppléant.
 2
 
+Dans des cas particuliers, le service peut accepter la désignation de plus d’un
+suppléant.
 Présence de la
 personne
 responsable
@@ -235,11 +235,11 @@ branche prévoient pour un emploi à plein temps.
 
 En l'absence de la personne responsable, le ou les suppléants doivent être
 présents dans l'entreprise lorsque l’activité autorisée y est exercée.
+4
+
 Si toutefois l’activité est exercée plus de 84 heures par semaine, le suppléant
 doit être présent dans l’entreprise selon ce que les usages de la branche
 prévoient pour un emploi à plein temps.
-4
-
 Remplacement de
 la personne
 responsable
@@ -452,10 +452,10 @@ La transmission est effectuée par le guichet unique.
 Pour les petits établissements totalisant moins de cinquante nuitées par année
 civile ou rencontrant des situations particulières, le service peut, avec l’accord
 préalable de la police, autoriser une autre forme de transmission.
-Le titulaire de l’autorisation ou son personnel peuvent faire appel à la police
-neuchâteloise en cas de refus de l’hôte de donner les informations requises.
 4
 
+Le titulaire de l’autorisation ou son personnel peuvent faire appel à la police
+neuchâteloise en cas de refus de l’hôte de donner les informations requises.
 Mandat de
 prestations
 17)
@@ -536,14 +536,15 @@ Restriction d'accès Art. 30
 Après minuit, l'accès aux établissements publics est interdit aux
 personnes de moins de 16 ans, sauf si elles sont accompagnées par un adulte,
 représentant légal ou à qui la garde a été confiée.
+2
+
 Le service peut prescrire une interdiction d’accès à l’établissement aux
 mineurs, si l’autorisation comprend l’organisation régulière d'attractions qui le
 justifient.
-2
+3
 
 Le titulaire de l’autorisation peut fixer un âge minimum pour l’accès à son
 établissement public, de façon permanente ou temporaire.
-3
 
 19)
 20)
@@ -574,17 +575,17 @@ qui exploite l'établissement public au 1er janvier.
 
 En cas de cessation d'activité au cours du premier semestre, l'établissement
 peut demander la rétrocession de la moitié de la taxe de base.
+3
+
 En cas d’ouverture d’un nouvel établissement public en cours d’année, la taxe
 de base pour la première année est perçue au prorata, pour le nombre de mois
 d’exploitation.
-3
+4
 
 Il n’est pas perçu de taxe de base lorsque le chiffre d’affaires annuel est
 inférieur ou égal à 10'000 francs ou lorsque l’établissement est ouvert au
 maximum 50 jours par an et que son chiffre d’affaires annuel ne dépasse pas
 30'000 francs.
-4
-
 5
 
 La taxe proportionnelle est perçue sur le chiffre d'affaires de l'année
@@ -752,10 +753,10 @@ commune, qui leur sont destinés.
 
 Le respect des activités annoncées pour chaque point de vente constitue une
 charge liée à l'autorisation.
-Dans le cadre de la fixation des redevances dues, si l’organisateur exploite luimême des points de vente, ses cinq premiers points de vente sont comptabilisés
-comme un seul, avec la classification d’alcool la plus haute.
 4
 
+Dans le cadre de la fixation des redevances dues, si l’organisateur exploite luimême des points de vente, ses cinq premiers points de vente sont comptabilisés
+comme un seul, avec la classification d’alcool la plus haute.
 Domaines
 d'activité et taille
 
@@ -788,7 +789,7 @@ LPCom sont notamment:
 
 10
 
-Teneur selon A du 15 février 2017 (FO 2017 N° 7) avec effet rétroactif au 1er janvier 2017
+Teneur selon A du 15 février 2017 (FO 2017 N° 7) avec effet rétroactif au 1 er janvier 2017
 Teneur selon R du 21 décembre 2020 (RSN 933.53 ; FO 2020 N° 52) avec effet au 1er janvier
 2021
 
@@ -855,11 +856,11 @@ e) débit de boissons alcooliques.
 
 31)
 
-Teneur selon A du 13 mai 2015 (FO 2015 N° 20) avec effet rétroactif au 1 er mai 2015 et A du
+Teneur selon A du 13 mai 2015 (FO 2015 N° 20) avec effet rétroactif au 1er mai 2015 et A du
 15 février 2017 (FO 2017 N° 7) avec effet au 1er janvier 2017
 32) Teneur selon A du 13 mai 2015 (FO 2015 N° 20) avec effet rétroactif au 1 er mai 2015 et A du
-15 février 2017 (FO 2017 N° 7) avec effet rétroactif au 1 er janvier 2017
-33) Teneur selon A du 13 mai 2015 (FO 2015 N° 20) avec effet rétroactif au 1er mai 2015, A du 15
+15 février 2017 (FO 2017 N° 7) avec effet rétroactif au 1er janvier 2017
+33) Teneur selon A du 13 mai 2015 (FO 2015 N° 20) avec effet rétroactif au 1 er mai 2015, A du 15
 février 2017 (FO 2017 N° 7) avec effet rétroactif au 1 er janvier 2017 et A du 2 décembre 2019
 (FO 2019 N° 49) avec effet au 1er janvier 2020
 
@@ -939,8 +940,8 @@ b) de 300 francs par jour pour les manifestations de taille C;
 
 34)
 
-Teneur selon A du 16 février 2015 (FO 2015 N° 7) avec effet rétroactif au 1er janvier 2015
 Teneur selon A du 16 février 2015 (FO 2015 N° 7) avec effet rétroactif au 1 er janvier 2015
+Teneur selon A du 16 février 2015 (FO 2015 N° 7) avec effet rétroactif au 1er janvier 2015
 36) Teneur selon A du 13 mai 2015 (FO 2015 N° 20) avec effet rétroactif au 1 er mai 2015 et A du
 15 février 2017 (FO 2017 N° 7) avec effet rétroactif au 1er janvier 2017
 35)
@@ -974,10 +975,10 @@ temporaire
 
 Art. 5337) 1La redevance minimale pour autorisation de débit de boissons
 alcooliques occasionnel est de 80 francs par jour et par point de vente.
-Elle est de 40 francs par jour et par point de vente si l’autorisation ne concerne
-que les boissons fermentées.
 2
 
+Elle est de 40 francs par jour et par point de vente si l’autorisation ne concerne
+que les boissons fermentées.
 3
 
 Abrogé.
@@ -1000,16 +1001,16 @@ occasionnels
 Art. 53b39) 1Les commerces dont le chiffre d’affaires annuel pour les boissons
 alcooliques fermentées n’excède pas 10'000 francs sont soumis à une
 redevance annuelle de 100 francs.
+2
+
 Les commerces dont le chiffre d’affaires annuel pour les boissons alcooliques
 distillées est inférieur à 5'000 francs sont soumis à une redevance annuelle de
 100 francs.
-2
+3
 
 Les commerces dont le chiffre d’affaires annuel pour les boissons alcooliques
 distillées se situe entre 5'000 francs et 15'000 francs sont soumis à une
 redevance annuelle de 250 francs.
-3
-
 Redevance en cas Art. 53c40) En cas de cessation d'activité, la redevance est calculée au prorata
 de cessation
 du nombre de mois d'activité sur le dernier chiffre d'affaires connu du service.
@@ -1027,15 +1028,15 @@ Art. 53d41) L'exemption et la réduction de redevances prévues à l'article 23
 LPCom sont applicables uniquement aux boissons alcooliques produites dans
 37)
 
-Teneur selon A du 13 mai 2015 (FO 2015 N° 20) avec effet rétroactif au 1 er mai 2015, A du 15
+Teneur selon A du 13 mai 2015 (FO 2015 N° 20) avec effet rétroactif au 1er mai 2015, A du 15
 février 2017 (FO 2017 N° 7) avec effet rétroactif au 1 er janvier 2017 et A du 2 décembre 2019
 (FO 2019 N° 49) avec effet au 1er janvier 2020
 38) Introduit par A du 13 mai 2015 (FO 2015 N° 20) avec effet rétroactif au 1 er mai 2015 et modifié
 par A du 15 février 2017 (FO 2017 N° 7) avec effet rétroactif au 1 er janvier 2017
-39) Introduit par A du 13 mai 2015 (FO 2015 N° 20) avec effet rétroactif au 1er mai 2015 et modifié
-par A du 15 février 2017 (FO 2017 N° 7) avec effet rétroactif au 1 er janvier 2017
+39) Introduit par A du 13 mai 2015 (FO 2015 N° 20) avec effet rétroactif au 1 er mai 2015 et modifié
+par A du 15 février 2017 (FO 2017 N° 7) avec effet rétroactif au 1er janvier 2017
 40) Introduit par A du 2 décembre 2019 (FO 2019 N° 49) effet rétroactif au 1 er janvier 2020
-41) Introduit par A du 2 décembre 2019 (FO 2019 N° 49) effet rétroactif au 1er janvier 2020
+41) Introduit par A du 2 décembre 2019 (FO 2019 N° 49) effet rétroactif au 1 er janvier 2020
 
 13
 
@@ -1102,13 +1103,13 @@ b) le nombre de joueurs ;
 c) le montant de la mise de départ ;
 d) les dates et les horaires du tournoi et le nombre de tournois par jour ;
 e) le montant de la taxe de participation.
-En sus des documents exigés par la législation fédérale et l’article 8, la
-demande contient une attestation de l’office des poursuites pour le requérant et
 2
 
+En sus des documents exigés par la législation fédérale et l’article 8, la
+demande contient une attestation de l’office des poursuites pour le requérant et
 42)
 
-Abrogé par A du 15 février 2017 (FO 2017 N° 7) avec effet rétroactif au 1 er janvier 2017
+Abrogé par A du 15 février 2017 (FO 2017 N° 7) avec effet rétroactif au 1er janvier 2017
 Teneur selon R du 21 décembre 2020 (RSN 933.53 ; FO 2020 N° 52) avec effet au 1er janvier
 2021
 44) Teneur selon R du 21 décembre 2020 (RSN 933.53 ; FO 2020 N° 52) avec effet au 1er janvier
@@ -1147,11 +1148,11 @@ de poker
 
 Art. 6146) 1Lors de tournois de poker occasionnels, l’organisateur doit fournir
 aux joueurs une information concernant les risques relatifs au jeu excessif.
+2
+
 Lors de tournois de poker réguliers, l’organisateur doit établir un programme
 indiquant les mesures concrètes qu’il prend pour lutter contre le jeu excessif et
 le jeu illégal dans ses locaux.
-2
-
 Paris sportifs
 locaux
 
@@ -1282,8 +1283,8 @@ importantes
 
 16
 
-Teneur selon A du 13 mai 2015 (FO 2015 N° 20) avec effet rétroactif au 1er mai 2015 et A du
-15 février 2017 (FO 2017 N° 7) avec effet rétroactif au 1 er janvier 2017
+Teneur selon A du 13 mai 2015 (FO 2015 N° 20) avec effet rétroactif au 1 er mai 2015 et A du
+15 février 2017 (FO 2017 N° 7) avec effet rétroactif au 1er janvier 2017
 
 941.010
 Art. 7050) 1Lorsqu’elle acquiert des objets mobiliers d’un même vendeur pour
@@ -1413,13 +1414,13 @@ de l'article 15 LEP a été établie.
 
 51)
 
-Introduit par A du 13 mai 2015 (FO 2015 N° 20) avec effet rétroactif au 1er mai 2015 et modifié
+Introduit par A du 13 mai 2015 (FO 2015 N° 20) avec effet rétroactif au 1 er mai 2015 et modifié
 par A du 15 février 2017 (FO 2017 N° 7) avec effet rétroactif au 1 er janvier 2017
 52) Introduit par A du 9 mars 2022 (FO 2022 N° 10) avec effet au 1 er avril 2022
-53) Introduit par A du 9 mars 2022 (FO 2022 N° 10) avec effet au 1er avril 2022
+53) Introduit par A du 9 mars 2022 (FO 2022 N° 10) avec effet au 1 er avril 2022
 54) Introduit par A du 9 mars 2022 (FO 2022 N° 10) avec effet au 1 er avril 2022
 55) RSN 720.0
-56) Introduit par A du 9 mars 2022 (FO 2022 N° 10) avec effet au 1er avril 2022
+56) Introduit par A du 9 mars 2022 (FO 2022 N° 10) avec effet au 1 er avril 2022
 
 18
 
@@ -1504,8 +1505,8 @@ dispositions du chapitre 11bis doivent déposer une demande d’autorisation
 complète dans un délai d’un an à compter de cette date.
 57)
 
-Teneur selon A du 13 mai 2015 (FO 2015 N° 20) avec effet rétroactif au 1er mai 2015 et A du
-15 février 2017 (FO 2017 N° 7) avec effet rétroactif au 1 er janvier 2017
+Teneur selon A du 13 mai 2015 (FO 2015 N° 20) avec effet rétroactif au 1 er mai 2015 et A du
+15 février 2017 (FO 2017 N° 7) avec effet rétroactif au 1er janvier 2017
 58) Introduit par A du 9 mars 2022 (FO 2022 n°10) avec effet au 1 er avril 2022
 
 19
