@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "821.105"
 title: "Arrêté fixant la procédure en matière de contestations relative à l'assurance-maladie sociale et aux assurances complémentaires"
 lang: "fr"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/213452/fr"
+version: "2025-05-27"
+source: "https://www.lexfind.ch/tolv/254439/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10956"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ relative à l'assurance-maladie sociale et aux assurances
 complémentaires
 
 Etat au
-1er janvier 2022
+27 mai 2025
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur l'assurance-maladie (LAMal), du 18 mars 19941);
@@ -54,8 +54,8 @@ Autorités de
 recours
 
 Art. 27) 1Les décisions sur opposition rendues par l'office peuvent faire l'objet
-d'un recours dans les trente jours auprès du Département de l’emploi et de la
-cohésion sociale, puis à la Cour de droit public.
+d'un recours dans les trente jours auprès du Département de l’économie et de
+la cohésion sociale, puis à la Cour de droit public.
 
 FO 2004 No 16
 1) RS 832.10
@@ -68,7 +68,7 @@ FO 2004 No 16
 désignation du département a été adaptée en application de l'article 12 de l'A fixant les
 attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
 (FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
-départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
+départements et de la chancellerie d'État, du 27 mai 2025 (FO 2025 N° 23), avec effet
 immédiat.
 
 1
@@ -148,8 +148,8 @@ Il administre les preuves nécessaires et les apprécie librement.
 8)
 
 RSN 152.130
-Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 er janvier 2011
-10) Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1er janvier 2011
+Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1er janvier 2011
+10) Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 er janvier 2011
 9)
 
 2
@@ -212,7 +212,7 @@ neuchâteloise.
 11)
 
 Teneur selon A du 14 mai 2013 (FO 2013 N° 20) avec effet au 28 mai 2013
-Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 er janvier 2011
+Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1er janvier 2011
 13) Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1er janvier 2011
 14) RS 272
 15) Abrogés par A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 er janvier 2011
