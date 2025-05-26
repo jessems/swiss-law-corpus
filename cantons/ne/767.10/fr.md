@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "767.10"
 title: "Règlement d’exécution de la loi sur les drones"
 lang: "fr"
-version: "2022-02-16"
-source: "https://www.lexfind.ch/tolv/231057/fr"
+version: "2025-05-27"
+source: "https://www.lexfind.ch/tolv/258733/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33870"
 format: "pdf"
 ---
@@ -17,6 +17,9 @@ février
 Règlement
 d’exécution de la loi sur les drones (RELDro)
 
+État au
+27 mai 2025
+
 Le Conseil d’État de la République et Canton de Neuchâtel,
 vu la loi sur les drones (LDro), du 26 janvier 20211) ;
 sur la proposition du conseiller d'État, chef du Département de l’économie, de la
@@ -24,14 +27,15 @@ sécurité et de la culture,
 arrête :
 
 Département
-Article premier 1Le Département de l’économie, de la sécurité et de la culture
+Article premier2) 1Le Département de la sécurité, de la digitalisation et de la
 compétent et
-(ci-après : le département) est le département compétent en matière de drones.
+culture (ci-après : le département) est le département compétent en matière de
 organe d’exécution
 
-La police neuchâteloise est son organe d’exécution.
-
+drones.
 2
+
+La police neuchâteloise est son organe d’exécution.
 
 Interdictions de
 survol
@@ -66,6 +70,18 @@ protection
 Art. 3 1La ou le requérant-e adresse au département une demande écrite et
 motivée par des raisons de sécurité des personnes, des animaux ou des biens
 ou de sécurité publique.
+
+FO 2022 No 7
+1) RSN 767.1.
+2) La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
+départements et de la chancellerie d'État, du 27 mai 2025 (FO 2025 N° 23), avec effet
+immédiat.
+
+1
+
+767.10
 2
 
 Cette demande ne peut porter que sur des mesures de protection et de sécurité
@@ -75,32 +91,25 @@ ou cantonal.
 
 La police neuchâteloise instruit la demande et peut requérir à cet effet tous
 renseignements ou justificatifs utiles.
-
-FO 2022 No 7
-1) RSN 767.1
-
-1
-
-767.10
-À l’issue de l’instruction, elle transmet le dossier au département pour préavis
-ou décision.
 4
 
+A l’issue de l’instruction, elle transmet le dossier au département pour préavis
+ou décision.
 Dérogations
 
 Art. 4 1La police neuchâteloise statue sur les demandes de dérogation aux
 interdictions de survol permanentes.
+2
+
 Sauf cas d’urgence, les demandes doivent être motivées et déposées par voie
 électronique au plus tard 2 jours ouvrables avant le survol ; un formulaire officiel
 est mis à disposition sur le site Internet de la police neuchâteloise.
-2
-
 3
 
 La police neuchâteloise consulte si besoin les entités concernées par les
 interdictions permanentes de survol et rend les décisions nécessaires au sens
-de la loi sur la procédure et la juridiction administratives (LPJA)2), en les
-communiquant auxdites entités.
+de la loi sur la procédure administrative (LPA)3), en les communiquant auxdites
+entités.
 Autorités et
 personnes
 habilitées à
@@ -134,11 +143,19 @@ interdiction de survol ;
 
 Le débiteur des frais et émoluments est le bénéficiaire de la prestation objet du
 tarif précité.
+3
+
 La restitution d’un drone capturé se fait auprès de la police neuchâteloise,
 moyennant remboursement des frais effectifs (ressources humaines et moyens
 techniques) de capture.
-3
 
+3)
+
+2
+
+RSN 152.130
+
+767.10
 Entrée en vigueur
 
 Art. 7
@@ -152,8 +169,4 @@ Le présent règlement entre en vigueur immédiatement.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-2)
-
-2
-
-RSN 152.130
+3
