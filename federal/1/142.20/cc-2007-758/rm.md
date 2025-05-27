@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/758"
 title: "Lescha federala dals 16 da december 2005 davart las persunas estras (LEst)"
 short: "LEst"
 lang: "rm"
-version: "2025-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/758/20250401/rm/xml/fedlex-data-admin-ch-eli-cc-2007-758-20250401-rm-xml-1.xml"
+version: "2025-05-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/758/20250528/rm/xml/fedlex-data-admin-ch-eli-cc-2007-758-20250528-rm-xml-1.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Lescha federala<br>davart las persunas estras e l’integraziun
 
 (LEI)<sup>[^1]</sup>
 
-dals 16 da december 2005 (versiun dal 1. d’avrigl 2025)
+dals 16 da december 2005 (versiun dals 28 da matg 2025)
 
 L’Assamblea federala da la Confederaziun svizra,
 
@@ -1304,7 +1304,7 @@ La durada maximala da l’arrest po vegnir prolungada cun il consentiment da l�
 
 ###### Art. 80 Ordinaziun da l’arrest e controlla da l’arrest
 
-<sup>1</sup> L’arrest vegn ordinà da las autoritads da quel chantun ch’è responsabel per l’execuziun da la spedida u da l’expulsiun. Per persunas che sa trategnan en ils centers da la Confederaziun è responsabel per l’ordinaziun da l’arrest preparatoric (art. 75) il chantun, nua ch’il center sa chatta. En ils cas tenor l’artitgel 76 alinea 1 litera b cifra 5 vegn l’arrest ordinà dal chantun, nua ch’il center da la Confederaziun sa chatta.[^223]
+<sup>1</sup> L’arrest vegn ordinà da las autoritads da quel chantun ch’è responsabel per l’execuziun da la spedida u da l’expulsiun. Per persunas che sa trategnan en ils centers da la Confederaziun è responsabel per l’ordinaziun da l’arrest preparatoric (art. 75) il chantun, nua ch’il center sa chatta.[^223]
 
 <sup>1bis</sup> En ils cas tenor l’artitgel 76 alinea 1 litera b cifra 5 vegn l’arrest ordinà dal chantun, nua ch’il center da la Confederaziun sa chatta; sch’in auter chantun ch’il chantun, nua ch’il center da la Confederaziun sa chatta, è – sin basa da l’artitgel 46 alinea 1<sup>bis</sup> terza frasa LAsil[^224] – vegnì declerà sco cumpetent per exequir la spedida, è el er cumpetent per ordinar l’arrest.[^225]
 
@@ -2922,7 +2922,7 @@ Las leschas federalas qua sutvart vegnan midadas sco suonda:
 [^220]: Versiun tenor l’art. 2 cifra 1 dal COF dals 18 da zer. 2010 concernent la surpigliada da la Directiva da repatriament da la CE (Directiva 2008/115/CE), en vigur dapi il 1. da schan. 2011 (AS 2010 5925; BBl 2009 8881).
 [^221]: Versiun tenor la cifra I 1 da l’agiunta dal COF dals 26 da sett. 2014 (surpigliada da l’Ordinaziun [UE] nr. 604/2013 davart la fixaziun dals criteris e dals mecanissems per determinar il stadi commember ch’è cumpetent per examinar ina dumonda da protecziun internaziunala), en vigur dapi il 1. da fan. 2015 (AS 2015 1841; BBl 2014 2675).
 [^222]: Versiun tenor l’art. 2 cifra 1 dal COF dals 18 da zer. 2010 concernent la surpigliada da la Directiva da repatriament da la CE (Directiva 2008/115/CE), en vigur dapi il 1. da schan. 2011 (AS 2010 5925; BBl 2009 8881).
-[^223]: Versiun tenor la cifra 1 da l’agiunta da la LF dals 25 da sett. 2015, en vigur dapi il 1. da mars 2019 (AS 2016 3101, 2018 2855; BBl 2014 7991).
+[^223]: Versiun tenor la cifra 1 da l’agiunta da la LF dals 25 da sett. 2015, en vigur dapi il 1. da mars 2019 (AS 2016 3101, 2018 2855; BBl 2014 7991). Rectificaziun da la Cumissiun da redacziun da la AF dals 26 da matg 2025, publitgà ils 28 da matg 2025 (AS 2025 342).
 [^224]: SR 142.31
 [^225]: Integrà tras la cifra 1 da l’agiunta da la LF dals 25 da sett. 2015, en vigur dapi il 1. da mars 2019 (AS 2016 3101, 2018 2855; BBl 2014 7991).
 [^226]: Versiun tenor l’art. 2 cifra 1 dal COF dals 18 da zer. 2010 concernent la surpigliada da la Directiva da repatriament da la CE (Directiva 2008/115/CE), en vigur dapi il 1. da schan. 2011 (AS 2010 5925; BBl 2009 8881).

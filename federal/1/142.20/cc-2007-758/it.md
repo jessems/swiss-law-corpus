@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/758"
 title: "Legge federale del 16 dicembre 2005 sugli stranieri e la loro integrazione (LStrI)"
 short: "LStrI"
 lang: "it"
-version: "2025-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/758/20250401/it/xml/fedlex-data-admin-ch-eli-cc-2007-758-20250401-it-xml-12.xml"
+version: "2025-05-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/758/20250528/it/xml/fedlex-data-admin-ch-eli-cc-2007-758-20250528-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sugli stranieri e la loro integrazione
 
 (LStrI)[^1]
 
-del 16 dicembre 2005 (Stato 1° aprile 2025)
+del 16 dicembre 2005 (Stato 28 maggio 2025)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -1449,7 +1449,7 @@ L’ammissione provvisoria secondo i capoversi 2 e 4 è esclusa se lo straniero 
 
 <sup>2</sup> Per la ripartizione delle persone ammesse provvisoriamente si applica per analogia l’articolo 27 LAsi[^268].
 
-<sup>3</sup> e <sup>4</sup> ... [^269]
+<sup>3 e <sup>4</sup></sup> ... [^269]
 
 <sup>5</sup> Lo straniero ammesso provvisoriamente può scegliere liberamente il luogo di residenza nell’attuale Cantone di soggiorno o nel Cantone attribuitogli. Le autorità cantonali possono assegnare un luogo di residenza o un alloggio nel Cantone allo straniero ammesso provvisoriamente che non è stato riconosciuto quale rifugiato e percepisce l’aiuto sociale.[^270]
 
@@ -2698,118 +2698,6 @@ Le leggi federali qui appresso sono modificate come segue:
 
 ...[^511]
 
-Indice
-
-Capitolo 1: Oggetto e campo d’applicazione
-
-Capitolo 2: Principi dell’ammissione e dell’integrazione
-
-Capitolo 3: Entrata e partenza
-
-*Abrogato* Art. 8
-
-Capitolo 4: Obbligo del permesso e di notificazione
-
-Capitolo 5: Condizioni d’ammissione
-
-Sezione 1: <br>Ammissione per un soggiorno con attività lucrativa
-
-Sezione 2: <br>Ammissione per un soggiorno senza attività lucrativa
-
-Sezione 3: Deroghe alle condizioni d’ammissione
-
-Art. 30
-
-Sezione 4: Apolidi
-
-Art. 31
-
-Capitolo 6: Regolamentazione del soggiorno
-
-Capitolo 7: Ricongiungimento familiare
-
-Capitolo 8: Integrazione
-
-Sezione 1: <br>Promozione dell’integrazione degli stranieri
-
-Sezione 2: Requisiti d’integrazione
-
-Capitolo 9: Documenti di viaggio e divieto di viaggiare
-
-Capitolo 10: Fine del soggiorno
-
-Sezione 1: Aiuto al ritorno e alla reintegrazione
-
-Art. 60
-
-Sezione 2: <br>Decadenza e revoca dei permessi ed estinzione del diritto di soggiorno
-
-Sezione 3: <br>Misure di allontanamento e di respingimento
-
-*Abrogato* Art. 66
-
-Sezione 4: <br>Rinvio coatto e operazioni internazionali di rimpatrio
-
-Sezione 5: Misure coercitive
-
-Capitolo 11: Ammissione provvisoria
-
-Unione domestica registrata Art. 88*a*
-
-Capitolo 12: Obblighi
-
-Sezione 1: <br>Obblighi degli stranieri, dei datori di lavoro e dei destinatari di servizi
-
-Sezione 2: Obblighi delle imprese di trasporto
-
-Sezione 3: Obblighi dei gestori di aeroporti
-
-Capitolo 13: Compiti e competenze delle autorità
-
-Capitolo 14: Trattamento e protezione dei dati
-
-Sezione 1: In generale
-
-Sezione 2: <br>Dati dei passeggeri, sorveglianza e controlli agli aeroporti e obbligo di comunicazione delle imprese di trasporto aereo
-
-Sezione 3: Comunicazione di dati personali all’estero
-
-Capitolo 14*a*: Sistemi d’informazione
-
-Sezione 1: <br>Sistema centrale d’informazione visti e sistema nazionale visti
-
-Sezione 2: <br>Sistema d’informazione per l’attuazione del ritorno
-
-Sezione 3: <br>Sistema di gestione dei fascicoli personali e della documentazione
-
-Capitolo 14*b*: <br>Protezione dei dati nell’ambito degli Accordi di associazione alla normativa di Schengen
-
-*Abrogato* Art. 111*e*
-
-*Abrogato* Art. 111*h*
-
-Capitolo 14*c*: Eurodac
-
-Art. 111*i*
-
-Capitolo 15: Rimedi giuridici
-
-Capitolo 16: <br>Disposizioni penali e sanzioni amministrative
-
-Sezione 1: Disposizioni penali
-
-Sezione 2: Sanzioni amministrative
-
-Messa al sicuro e confisca di documenti Art. 121
-
-Capitolo 17: Emolumenti
-
-Art. 123
-
-Capitolo 18: Disposizioni finali
-
-Disposizioni transitorie della modifica del <br>14 dicembre 2012
-
 [^1]: Nuovo testo giusta la cifra I della LF del 16 dic. 2016 (Integrazione), in vigore dal 1° gen. 2019 (RU 2017 6521, 2018 3171; FF 2013 2045, 2016 2471).
 [^2]: RS 101
 [^3]: FF 2002 3327
@@ -3037,7 +2925,7 @@ Disposizioni transitorie della modifica del <br>14 dicembre 2012
 [^225]: Nuovo testo giusta l’art. 2 n. 1 del DF del 18 giu. 2010 che approva e traspone nel diritto svizzero lo scambio di note tra la Svizzera e la CE concernente il recepimento della direttiva CE sul rimpatrio (direttiva 2008/115/CE), in vigore dal 1° gen. 2011 (RU 2010 5925; FF 2009 7737).
 [^226]: Nuovo testo giusta l’all. cifra I n. 1 del DF del 26 set. 2014 (Recepimento del regolamento [UE] n. 604/2013 che stabilisce i criteri e i meccanismi di determinazione dello Stato membro competente per l’esame di una domanda di protezione internazionale), in vigore dal 1° lug. 2015 (RU 2015 1841; FF 2014 2411).
 [^227]: Nuovo testo giusta l’art. 2 n. 1 del DF del 18 giu. 2010 che approva e traspone nel diritto svizzero lo scambio di note tra la Svizzera e la CE concernente il recepimento della direttiva CE sul rimpatrio (direttiva 2008/115/CE), in vigore dal 1° gen. 2011 (RU 2010 5925; FF 2009 7737).
-[^228]: Nuovo testo giusta l’all. n. 1 della LF del 25 set. 2015, in vigore dal 1° mar. 2019 (RU 2016 3101, 2018 2855; FF 2014 6917).
+[^228]: Nuovo testo giusta l’all. n. 1 della LF del 25 set. 2015, in vigore dal 1° mar. 2019 (RU 2016 3101, 2018 2855; FF 2014 6917). La correzione della CdR dell’AF del 26 mag. 2025, pubblicata il 28 mag. 2025, concerne soltanto il testo tedesco (RU 2025 342).
 [^229]: RS 142.31
 [^230]: Introdotto dall’all. n. 1 della LF del 25 set. 2015, in vigore dal 1° mar. 2019 (RU 2016 3101, 2018 2855; FF 2014 6917).
 [^231]: Nuovo testo giusta l’art. 2 n. 1 del DF del 18 giu. 2010 che approva e traspone nel diritto svizzero lo scambio di note tra la Svizzera e la CE concernente il recepimento della direttiva CE sul rimpatrio (direttiva 2008/115/CE), in vigore dal 1° gen. 2011 (RU 2010 5925; FF 2009 7737).
