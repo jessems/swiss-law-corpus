@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/166"
 title: "Verordnung vom 9. März 2007 über Fernmeldedienste (FDV)"
 short: "FDV"
 lang: "de"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/166/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2007-166-20240101-de-xml-10.xml"
+version: "2025-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/166/20250601/de/xml/fedlex-data-admin-ch-eli-cc-2007-166-20250601-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über Fernmeldedienste
 
 (FDV)
 
-vom 9. März 2007 (Stand am 1. Januar 2024)
+vom 9. März 2007 (Stand am 1. Juni 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -1261,7 +1261,7 @@ Wenn es mit vertretbarem Aufwand technisch möglich ist, müssen die Anbieterinn
 
 <sup>1</sup> Die in einem Verzeichnis aufgeführten Kundinnen und Kunden sind berechtigt, eindeutig vermerken zu lassen, dass sie keine Werbemitteilungen von Personen erhalten möchten, mit denen sie in keiner Geschäftsbeziehung stehen, und dass ihre Daten zu Zwecken der Direktwerbung nicht weitergegeben werden dürfen.[^136]
 
-<sup>2</sup> und<sup>3</sup> …[^137]
+<sup>2 und<sup>3</sup></sup> …[^137]
 
 <sup>4</sup> Die Anbieterin eines Online-Verzeichnisses muss die geeigneten technischen und organisatorischen Massnahmen treffen, um zu verhindern, dass der Inhalt einer Eintragung oder eines Teils des Verzeichnisses durch Unbefugte geändert oder gelöscht wird.
 
@@ -1399,7 +1399,7 @@ Die Artikel 96*e*–96*g* gelten für Mobilfunknetze, die den international fest
 
 <sup>2</sup> Es stellt die Erhebung und Bearbeitung der Daten sowie sämtliche statistischen Arbeiten im Rahmen von Absatz 1 sicher.
 
-<sup>3</sup> In Anwendung der Verordnung vom 30. Juni 1993[^154] über die Organisation der Bundesstatistik koordiniert es seine statistischen Arbeiten mit dem Bundesamt für Statistik und arbeitet mit diesem zusammen.
+<sup>3</sup> In Anwendung der Bundesstatistikverordnung vom 30. April 2025[^154] koordiniert es seine statistischen Arbeiten mit dem Bundesamt für Statistik und arbeitet mit diesem zusammen.[^155]
 
 ###### Art. 98 Durch das BAKOM erhobene Daten
 
@@ -1462,9 +1462,9 @@ Die mit der Durchführung von statistischen Arbeiten betrauten Personen unterlie
 
 ###### Art. 104
 
-<sup>1</sup> Anbieterinnen von internationalen Fernmeldediensten oder Anbieterinnen, deren Dienste schädliche Störungen verursachen könnten, gelten als anerkannte Betriebsunternehmen im Sinne von Artikel 19 der Konvention der Internationalen Fernmeldeunion vom 22. Dezember 1992[^155] (ITU-Konvention).
+<sup>1</sup> Anbieterinnen von internationalen Fernmeldediensten oder Anbieterinnen, deren Dienste schädliche Störungen verursachen könnten, gelten als anerkannte Betriebsunternehmen im Sinne von Artikel 19 der Konvention der Internationalen Fernmeldeunion vom 22. Dezember 1992[^156] (ITU-Konvention).
 
-<sup>2</sup> Die Generalsekretärin oder der Generalsekretär der Internationalen Fernmeldeunion (ITU) kann andere Anbieterinnen von Fernmeldediensten sowie andere Organisationen und Institutionen mit Sitz oder Geschäftstätigkeit in der Schweiz als Mitglieder der Sektoren im Sinne von Artikel 19 der ITU-Konvention anerkennen, wenn sie Gewähr bieten, dass sie die Anforderungen der ITU erfüllen.[^156]
+<sup>2</sup> Die Generalsekretärin oder der Generalsekretär der Internationalen Fernmeldeunion (ITU) kann andere Anbieterinnen von Fernmeldediensten sowie andere Organisationen und Institutionen mit Sitz oder Geschäftstätigkeit in der Schweiz als Mitglieder der Sektoren im Sinne von Artikel 19 der ITU-Konvention anerkennen, wenn sie Gewähr bieten, dass sie die Anforderungen der ITU erfüllen.[^157]
 
 # 13. Kapitel: Schlussbestimmungen
 
@@ -1480,27 +1480,27 @@ Die mit der Durchführung von statistischen Arbeiten betrauten Personen unterlie
 
 ###### Art. 106 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 31. Oktober 2001[^157] über Fernmeldedienste wird aufgehoben.
+Die Verordnung vom 31. Oktober 2001[^158] über Fernmeldedienste wird aufgehoben.
 
-###### Art. 106a[^158] Aufhebung eines anderen Erlasses
+###### Art. 106a[^159] Aufhebung eines anderen Erlasses
 
-Die Verordnung des UVEK vom 15. Dezember 1997[^159] über Fernmeldeanschlüsse ausserhalb des Siedlungsgebiets wird aufgehoben.
+Die Verordnung des UVEK vom 15. Dezember 1997[^160] über Fernmeldeanschlüsse ausserhalb des Siedlungsgebiets wird aufgehoben.
 
 ###### Art. 107 Änderung bisherigen Rechts
 
-…[^160]
+…[^161]
 
 ## 3. Abschnitt: Übergangsbestimmungen
 
-###### Art. 108[^161]
+###### Art. 108[^162]
 
-###### Art. 108a[^162]
+###### Art. 108a[^163]
 
-###### Art. 108b[^163] Übergangsbestimmung zur Änderung vom 18. November 2020
+###### Art. 108b[^164] Übergangsbestimmung zur Änderung vom 18. November 2020
 
 Die Anbieterinnen von Mehrwertdiensten, die im Zeitpunkt des Inkrafttretens dieser Verordnung weder ihren Sitz noch eine Niederlassung in der Schweiz haben, müssen innerhalb von sechs Monaten einen Sitz oder eine Niederlassung in der Schweiz bezeichnen.
 
-###### Art. 108c[^164] Übergangsbestimmung zur Änderung vom 16. November 2022
+###### Art. 108c[^165] Übergangsbestimmung zur Änderung vom 16. November 2022
 
 Artikel 96*a* Absätze 2 und 3 ist spätestens bis zum 1. Januar 2024 umzusetzen.
 
@@ -1668,13 +1668,14 @@ Artikel 96*a* Absätze 2 und 3 ist spätestens bis zum 1. Januar 2024 umzusetzen
 [^152]: Fassung gemäss Ziff. II 12 der V vom 22. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 746).
 [^153]: Eingefügt durch Ziff. I der V vom 16. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 726).
 [^154]: SR 431.011
-[^155]: SR 0.784.02
-[^156]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6183).
-[^157]: [AS 2001 2759; 2002 158, 271; 2003 544, 4767; 2005 669, 3555; 2006 3939]
-[^158]: Eingefügt durch Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 13).
-[^159]: [AS 1998 483; 2006 4393; 2009 477; 2013 4077]
-[^160]: Die Änderungen können unter AS 2007 945 konsultiert werden.
-[^161]: Aufgehoben durch Ziff. I der V vom 18. Nov. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 6183).
-[^162]: Eingefügt durch Ziff. I der V vom 2. Dez. 2016 (AS 2017 13). Aufgehoben durch Ziff. I der V vom 16. Dez. 2022, mit Wirkung seit 1. Jan. 2024 (AS 2022 849).
-[^163]: Eingefügt durch Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6183).
-[^164]: Eingefügt durch Ziff. I der V vom 16. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 726).
+[^155]: Fassung gemäss Anhang 3 Ziff. 13 der Bundesstatistikverordnung vom 30. April 2025, in Kraft seit 1. Juni 2025 (AS 2025 318).
+[^156]: SR 0.784.02
+[^157]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6183).
+[^158]: [AS 2001 2759; 2002 158, 271; 2003 544, 4767; 2005 669, 3555; 2006 3939]
+[^159]: Eingefügt durch Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 13).
+[^160]: [AS 1998 483; 2006 4393; 2009 477; 2013 4077]
+[^161]: Die Änderungen können unter AS 2007 945 konsultiert werden.
+[^162]: Aufgehoben durch Ziff. I der V vom 18. Nov. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 6183).
+[^163]: Eingefügt durch Ziff. I der V vom 2. Dez. 2016 (AS 2017 13). Aufgehoben durch Ziff. I der V vom 16. Dez. 2022, mit Wirkung seit 1. Jan. 2024 (AS 2022 849).
+[^164]: Eingefügt durch Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6183).
+[^165]: Eingefügt durch Ziff. I der V vom 16. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 726).

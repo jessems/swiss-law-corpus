@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/166"
 title: "Ordonnance du 9 mars 2007 sur les services de télécommunication (OST)"
 short: "OST"
 lang: "fr"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/166/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2007-166-20240101-fr-xml-10.xml"
+version: "2025-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/166/20250601/fr/xml/fedlex-data-admin-ch-eli-cc-2007-166-20250601-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les services de télécommunication
 
 (OST)
 
-du 9 mars 2007 (État le 1<sup>er</sup> janvier 2024)
+du 9 mars 2007 (État le 1<sup>er</sup> juin 2025)
 
 Le Conseil fédéral suisse,
 
@@ -73,7 +73,7 @@ Le Service de surveillance de la correspondance par poste et télécommunication
 
 ###### Art. 7[^11] Interfaces de réseaux et de services de télécommunication
 
-- [tab] <sup>1</sup> Les fournisseurs de services de télécommunication doivent publier les spécifications techniques des interfaces requises pour l’accès physique aux réseaux de télécommunication.
+<sup>1</sup> Les fournisseurs de services de télécommunication doivent publier les spécifications techniques des interfaces requises pour l’accès physique aux réseaux de télécommunication.
 
 <sup>2</sup> Sur demande, ils doivent indiquer à l’OFCOM, aux clients et aux fabricants d’installations de télécommunication et de logiciels pour l’utilisation de services de télécommunication les types d’interfaces qu’ils mettent à disposition pour le service d’accès à Internet et les services fournis au moyen des ressources visées à l’art. 4, al. 1, LTC. Ils communiquent ces informations dans un délai raisonnable et gratuitement.
 
@@ -601,12 +601,6 @@ Les fournisseurs de services de télécommunication offrant la portabilité des 
 ###### Art. 34e[^70] Accès aux informations
 
 Les fournisseurs de services de télécommunication ayant l’obligation d’assurer la portabilité des numéros doivent donner aux autres fournisseurs l’accès aux informations qui permettent l’acheminement correct des communications vers les numéros portés.
-
-<sup>3</sup> Les fournisseurs de services de télécommunication obligés de fournir des lignes louées établissent pour ces dernières une comptabilité séparée. La méthode de calcul des coûts se base sur les principes relatifs aux prestations en matière d’accès.
-
-<sup>4</sup> Les tarifs et les conditions de livraison doivent être communiqués à l’OFCOM. Celui-ci peut les publier.
-
-<sup>5</sup> L’OFCOM édicte les prescriptions techniques sur les interfaces et la qualité des services.
 
 # Chapitre 4b[^71] <br>Libre choix du fournisseur des liaisons nationales et internationales
 
@@ -1267,7 +1261,7 @@ Lorsque cela est techniquement réalisable à des conditions raisonnables, les f
 
 <sup>1</sup> Les clients figurant dans un annuaire ont le droit d’y faire mentionner clairement qu’ils ne souhaitent pas recevoir de messages publicitaires de personnes avec lesquelles ils n’entretiennent aucune relation commerciale, et que les données les concernant ne peuvent pas être communiquées à des fins de prospection publicitaire directe.[^133]
 
-<sup>2</sup> et <sup>3</sup> …[^134]
+<sup>2 et <sup>3</sup></sup> …[^134]
 
 <sup>4</sup> Le fournisseur d’un annuaire en ligne doit prendre les mesures techniques et organisationnelles appropriées pour empêcher que le contenu d’un enregistrement ou d’une partie de l’annuaire soit modifié ou effacé par une personne non autorisée.
 
@@ -1405,7 +1399,7 @@ Les art. 96*e* à 96*g* s’appliquent aux réseaux de radiocommunication mobile
 
 <sup>2</sup> Il assure la collecte et le traitement des données, ainsi que l’ensemble des travaux statistiques dans le cadre de l’al. 1.
 
-<sup>3</sup> Il collabore et coordonne ses travaux statistiques avec l’Office fédéral de la statistique en application de l’ordonnance du 30 juin 1993 concernant l’organisation de la statistique fédérale[^151].
+<sup>3</sup> Il collabore et coordonne ses travaux statistiques avec l’Office fédéral de la statistique en application de l’ordonnance du 30 avril 2025 sur la statistique fédérale[^151].[^152]
 
 ###### Art. 98 Données collectées par l’OFCOM
 
@@ -1468,9 +1462,9 @@ Les personnes chargées des travaux statistiques sont tenues de garder le secret
 
 ###### Art. 104
 
-<sup>1</sup> Les fournisseurs de services de télécommunication internationaux ou les fournisseurs dont les services sont susceptibles de causer des brouillages préjudiciables ont le statut «d’exploitation reconnue» au sens de l’art. 19 de la Convention de l’Union internationale des télécommunications du 22 décembre 1992[^152] (Convention de l’UIT).
+<sup>1</sup> Les fournisseurs de services de télécommunication internationaux ou les fournisseurs dont les services sont susceptibles de causer des brouillages préjudiciables ont le statut «d’exploitation reconnue» au sens de l’art. 19 de la Convention de l’Union internationale des télécommunications du 22 décembre 1992[^153] (Convention de l’UIT).
 
-<sup>2</sup> Le Secrétaire général de l’Union internationale des télécommunications (UIT) peut reconnaître comme membres des Secteurs au sens de l’art. 19 de la Convention de l’UIT tout autre fournisseur de services de télécommunication ainsi que toute autre organisation ou institution ayant son siège ou son activité commerciale en Suisse, s’ils garantissent qu’ils satisfont aux exigences de l’UIT.[^153]
+<sup>2</sup> Le Secrétaire général de l’Union internationale des télécommunications (UIT) peut reconnaître comme membres des Secteurs au sens de l’art. 19 de la Convention de l’UIT tout autre fournisseur de services de télécommunication ainsi que toute autre organisation ou institution ayant son siège ou son activité commerciale en Suisse, s’ils garantissent qu’ils satisfont aux exigences de l’UIT.[^154]
 
 # Chapitre 13 Dispositions finales
 
@@ -1486,27 +1480,27 @@ Les personnes chargées des travaux statistiques sont tenues de garder le secret
 
 ###### Art. 106 Abrogation du droit en vigueur
 
-L’ordonnance du 31 octobre 2001 sur les services de télécommunication[^154] est abrogée.
+L’ordonnance du 31 octobre 2001 sur les services de télécommunication[^155] est abrogée.
 
-###### Art. 106a[^155] Abrogation d’un autre acte
+###### Art. 106a[^156] Abrogation d’un autre acte
 
-L’ordonnance du DETEC du 15 décembre 1997 sur les raccordements de télécommunication situés hors des zones habitées[^156] est abrogée.
+L’ordonnance du DETEC du 15 décembre 1997 sur les raccordements de télécommunication situés hors des zones habitées[^157] est abrogée.
 
 ###### Art. 107 Modification du droit en vigueur
 
-…[^157]
+…[^158]
 
 ## Section 3 Dispositions transitoires
 
-###### Art. 108[^158]
+###### Art. 108[^159]
 
-###### Art. 108a[^159]
+###### Art. 108a[^160]
 
-###### Art. 108b[^160] Disposition transitoire relative à la modification du 18 novembre 2020
+###### Art. 108b[^161] Disposition transitoire relative à la modification du 18 novembre 2020
 
 Les fournisseurs de services à valeur ajoutée qui n’ont ni leur siège ni un établissement en Suisse au moment de l’entrée en vigueur de la présente ordonnance doivent indiquer un siège ou un établissement en Suisse dans un délai de six mois.
 
-###### Art. 108c[^161] Dispositions transitoires sur la modification du 16 novembre 2022
+###### Art. 108c[^162] Dispositions transitoires sur la modification du 16 novembre 2022
 
 L’art. 96*a*, al. 2 et 3, doit être mis en oeuvre au plus tard le 1<sup>er</sup> janvier 2024.
 
@@ -1671,13 +1665,14 @@ L’art. 96*a*, al. 2 et 3, doit être mis en oeuvre au plus tard le 1<sup>er</s
 [^149]: Nouvelle teneur selon le ch. II 12 de l’O du 22 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 746).
 [^150]: Introduite par le ch. I de l’O du 16 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 726).
 [^151]: RS 431.011
-[^152]: RS 0.784.02
-[^153]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6183).
-[^154]: [RO 2001 2759; 2002 158, 271; 2003 544, 4767; 2005 669, 3555; 2006 3939]
-[^155]: Introduit par le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2018 (RO 2017 13).
-[^156]: [RO 1998 483; 2006 4393; 2009 477; 2013 4077]
-[^157]: La mod. peut être consultée au RO 2007 945.
-[^158]: Abrogé par le ch. I de l’O du 18 nov. 2020, avec effet au 1er janv. 2021 (RO 2020 6183).
-[^159]: Introduit par le ch. I de l’O du 2 déc. 2016 (RO 2017 13). Abrogé par le ch. I de l’O du 16 déc. 2022, avec effet au 1er janv. 2024 (RO 2022 849).
-[^160]: Introduit par le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6183).
-[^161]: Introduit par le ch. I de l’O du 16 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 726).
+[^152]: Nouvelle teneur selon l’annexe 3 ch. 13 de l’O du 30 avr. 2025 sur la statistique fédérale, en vigueur depuis le 1er juin 2025 (RO 2025 318).
+[^153]: RS 0.784.02
+[^154]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6183).
+[^155]: [RO 2001 2759; 2002 158, 271; 2003 544, 4767; 2005 669, 3555; 2006 3939]
+[^156]: Introduit par le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2018 (RO 2017 13).
+[^157]: [RO 1998 483; 2006 4393; 2009 477; 2013 4077]
+[^158]: La mod. peut être consultée au RO 2007 945.
+[^159]: Abrogé par le ch. I de l’O du 18 nov. 2020, avec effet au 1er janv. 2021 (RO 2020 6183).
+[^160]: Introduit par le ch. I de l’O du 2 déc. 2016 (RO 2017 13). Abrogé par le ch. I de l’O du 16 déc. 2022, avec effet au 1er janv. 2024 (RO 2022 849).
+[^161]: Introduit par le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6183).
+[^162]: Introduit par le ch. I de l’O du 16 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 726).
