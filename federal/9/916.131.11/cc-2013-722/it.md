@@ -4,8 +4,8 @@ sr: "916.131.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/722"
 title: "Ordinanza del 23 ottobre 2013 concernente provvedimenti a favore della valorizzazione della frutta (Ordinanza sulla frutta)"
 lang: "it"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/722/20170101/it/xml/fedlex-data-admin-ch-eli-cc-2013-722-20170101-it-xml-2.xml"
+version: "2025-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/722/20250601/it/xml/fedlex-data-admin-ch-eli-cc-2013-722-20250601-it-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza<br>concernente provvedimenti a favore della <br>valorizzazione della f
 
 (Ordinanza sulla frutta)
 
-del 23 ottobre 2013 (Stato 1° gennaio 2017)
+del 23 ottobre 2013 (Stato 1° giugno 2025)
 
 Il Consiglio federale svizzero,
 
@@ -92,25 +92,25 @@ Per bacche, frutta a granella e a nocciolo e prodotti da esse ottenuti per i qua
 
 Per la concessione dei contributi di cui agli articoli 1 e 2 l’UFAG può rilevare e analizzare dati specifici delle aziende.
 
-###### Art. 9 Contributi a rilevazioni statistiche nell’ambito della frutta
+###### Art. 9[^8] Contributi a indagini statistiche nell’ambito della frutta
 
-L’UFAG accorda contributi a rilevazioni statistiche nell’ambito della frutta conformemente all’ordinanza del 30 giugno 1993[^8] sulle rilevazioni statistiche.
+L’UFAG accorda contributi a indagini statistiche nell’ambito della frutta conformemente all’ordinanza del 30 aprile 2025[^9] sulla statistica federale.
 
 ###### Art. 10 Esecuzione
 
 L’UFAG esegue la presente ordinanza.
 
-###### Art. 10a[^9] Disposizione transitoria della modifica del 16 settembre 2016
+###### Art. 10a[^10] Disposizione transitoria della modifica del 16 settembre 2016
 
 Alla frutta dei raccolti 2015 e 2016 si applica il diritto anteriore.
 
 ###### Art. 11 Abrogazione di un altro atto normativo
 
-L’ordinanza del 7 dicembre 1998[^10] sulla frutta e la verdura è abrogata.
+L’ordinanza del 7 dicembre 1998[^11] sulla frutta e la verdura è abrogata.
 
 ###### Art. 12 Modifica di un altro atto normativo
 
-…[^11]
+…[^12]
 
 ###### Art. 13 Entrata in vigore
 
@@ -137,13 +137,14 @@ Per le bacche, la frutta a granella e a nocciolo sottoelencate sono concessi i s
 | Altre bacche | 91.30 |
 
 [^1]: RS 910.1
-[^2]: Nuovo testo giusta il n. I dell’O del 16 set. 2016, in vigore dal 1° gen. 2017 (RU 2016 3341).
-[^3]: Nuovo testo giusta il n. I dell’O del 16 set. 2016, in vigore dal 1° gen. 2017 (RU 2016 3341).
-[^4]: Nuovo testo giusta il n. I dell’O del 16 set. 2016, in vigore dal 1° gen. 2017 (RU 2016 3341).
-[^5]: Nuovo testo giusta il n. I dell’O del 16 set. 2016, in vigore dal 1° gen. 2017 (RU 2016 3341).
-[^6]: Abrogato dal n. I dell’O del 16 set. 2016, con effetto dal 1° gen. 2017 (RU 2016 3341).
-[^7]: Nuovo testo giusta il n. I dell’O del 16 set. 2016, in vigore dal 1° gen. 2017 (RU 2016 3341).
-[^8]: RS 431.012.1
-[^9]: Introdotto dal n. I dell’O del 16 set. 2016, in vigore dal 1° gen. 2017 (RU 2016 3341).
-[^10]: [RU 1999 415, 2003 4909, 2004 4909, 2005 5267, 2007 4477 n. IV 66, 2008 3575, 2009 6363]
-[^11]: La mod. può essere consultata alla RU 2013 3961.
+[^2]: Nuovo testo giusta la cifra I dell’O del 16 set. 2016, in vigore dal 1° gen. 2017 (RU 2016 3341).
+[^3]: Nuovo testo giusta la cifra I dell’O del 16 set. 2016, in vigore dal 1° gen. 2017 (RU 2016 3341).
+[^4]: Nuovo testo giusta la cifra I dell’O del 16 set. 2016, in vigore dal 1° gen. 2017 (RU 2016 3341).
+[^5]: Nuovo testo giusta la cifra I dell’O del 16 set. 2016, in vigore dal 1° gen. 2017 (RU 2016 3341).
+[^6]: Abrogato dalla cifra I dell’O del 16 set. 2016, con effetto dal 1° gen. 2017 (RU 2016 3341).
+[^7]: Nuovo testo giusta la cifra I dell’O del 16 set. 2016, in vigore dal 1° gen. 2017 (RU 2016 3341).
+[^8]: Nuovo testo giusta l’all. 3 n. 23 dell’O del 30 apr. 2025 sulla statistica federale, in vigore dal 1° giu. 2025 (RU 2025 318).
+[^9]: RS 431.011
+[^10]: Introdotto dalla cifra I dell’O del 16 set. 2016, in vigore dal 1° gen. 2017 (RU 2016 3341).
+[^11]: [RU 1999 415, 2003 4909, 2004 4909, 2005 5267, 2007 4477 cifra IV n. 66, 2008 3575, 2009 6363]
+[^12]: La mod. può essere consultata alla RU 2013 3961.

@@ -4,8 +4,8 @@ sr: "916.131.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/722"
 title: "Verordnung vom 23. Oktober 2013 über Massnahmen zur Verwertung von Obst (Obstverordnung)"
 lang: "de"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/722/20170101/de/xml/fedlex-data-admin-ch-eli-cc-2013-722-20170101-de-xml-2.xml"
+version: "2025-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/722/20250601/de/xml/fedlex-data-admin-ch-eli-cc-2013-722-20250601-de-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung<br>über Massnahmen zur Verwertung von Obst
 
 (Obstverordnung)
 
-vom 23. Oktober 2013 (Stand am 1. Januar 2017)
+vom 23. Oktober 2013 (Stand am 1. Juni 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -92,25 +92,25 @@ Das BLW kann für Beeren-, Stein- und Kernobst und daraus hergestellte Produkte,
 
 Das BLW kann für die Gewährung der Beiträge nach den Artikeln 1 und 2 betriebsspezifische Daten erheben und auswerten.
 
-###### Art. 9 Beiträge an statistische Erhebungen im Obstbereich
+###### Art. 9[^8] Beiträge an statistische Befragungen im Obstbereich
 
-Das BLW leistet Beiträge an statistische Erhebungen im Obstbereich nach der Statistikerhebungsverordnung vom 30. Juni 1993[^8].
+Das BLW leistet Beiträge an statistische Befragungen im Obstbereich nach der Bundesstatistikverordnung vom 30. April 2025[^9].
 
 ###### Art. 10 Vollzug
 
 Das BLW vollzieht diese Verordnung.
 
-###### Art. 10a[^9] Übergangsbestimmung zur Änderung vom 16. September 2016
+###### Art. 10a[^10] Übergangsbestimmung zur Änderung vom 16. September 2016
 
 Für Obst der Ernten 2015 und 2016 gilt das bisherige Recht.
 
 ###### Art. 11 Aufhebung eines anderen Erlasses
 
-Die Obst- und Gemüseverordnung vom 7. Dezember 1998[^10] wird aufgehoben.
+Die Obst- und Gemüseverordnung vom 7. Dezember 1998[^11] wird aufgehoben.
 
 ###### Art. 12 Änderung eines anderen Erlasses
 
-…[^11]
+…[^12]
 
 ###### Art. 13 Inkrafttreten
 
@@ -143,7 +143,8 @@ Die Beiträge für folgendes Beeren-, Kern- und Steinobst betragen pro 100 kg:
 [^5]: Fassung gemäss Ziff. I der V vom 16. Sept. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3341).
 [^6]: Aufgehoben durch Ziff. I der V vom 16. Sept. 2016, mit Wirkung seit 1. Jan. 2017 (AS 2016 3341).
 [^7]: Fassung gemäss Ziff. I der V vom 16. Sept. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3341).
-[^8]: SR 431.012.1
-[^9]: Eingefügt durch Ziff. I der V vom 16. Sept. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3341).
-[^10]: [AS 1999 415, 2003 4909, 2004 4909, 2005 5267, 2007 4477 Ziff. IV 66, 2008 3575, 2009 6363]
-[^11]: Die Änd. kann unter AS 2013 3961 konsultiert werden.
+[^8]: Fassung gemäss Anhang 3 Ziff. 23 der Bundesstatistikverordnung vom 30. April 2025, in Kraft seit 1. Juni 2025 (AS 2025 318).
+[^9]: SR 431.011
+[^10]: Eingefügt durch Ziff. I der V vom 16. Sept. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3341).
+[^11]: [AS 1999 415; 2003 4909; 2004 4909; 2005 5267; 2007 4477 Ziff. IV 66; 2008 3575; 2009 6363]
+[^12]: Die Änd. kann unter AS 2013 3961 konsultiert werden.
