@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "150"
 title: "Gemeindegesetz"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/237005/de"
+version: "2025-06-01"
+source: "https://www.lexfind.ch/tolv/253127/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10760"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 150
 Gemeindegesetz
 (GG)
-vom 4. Mai 2004 (Stand 1. Januar 2018)
+vom 4. Mai 2004 (Stand 1. Juni 2025)
 
 Der Grosse Rat des Kantons Luzern,
 nach Einsicht in die Botschaft des Regierungsrates vom 14. Oktober 20031, *
@@ -114,16 +114,29 @@ Gemeindeordnung geht dem übrigen kommunalen Recht vor.
 
 Die Gemeinde regelt die Zuständigkeiten ihrer Organe und Verwaltungseinheiten in einem rechtsetzenden Erlass.
 
-§ 7*
 2
-
-…
 
 SRL Nr. 160. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
 Nr. 150
 
 3
+
+§ 6a *
+
+Zugang zu amtlichen Informationen gemäss Öffentlichkeitsprinzip
+Die Einwohnergemeinde regelt in einem rechtsetzenden Erlass den Zugang zu amtlichen Informationen, die sie bei der Erfüllung ihrer Aufgaben erstellt oder erhalten hat,
+und gewährt den Zugang, soweit nicht besondere Vorschriften und überwiegende öffentliche oder schützenswerte private Interessen entgegenstehen.
+1
+
+2
+
+Vorbehalten bleiben die Bestimmungen des Kantonalen Gesetzes über den Schutz von
+Personendaten (Kantonales Datenschutzgesetz) vom 2. Juli 19903.
+
+§ 7*
+
+…
 
 2.2 Stimmberechtigte
 2.2.1 Grundsätze
@@ -155,13 +168,22 @@ folgende Befugnisse:
 a. * Kenntnisnahme von der Gemeindestrategie,
 b. * Kenntnisnahme vom Legislaturprogramm,
 c. * Kenntnisnahme vom Aufgaben- und Finanzplan,
+1
+
+3
+
+SRL Nr. 38
+
+4
+
+Nr. 150
+
 d. * Anregung einer Planung und Kenntnisnahme von Planungsberichten.
 e. * …
 2
 Der Gemeinderat kann die Planungsbeschlüsse gemäss Absatz 1b–e einer Konsultativabstimmung unterstellen, sofern dies in einem rechtsetzenden Erlass der Gemeinde
 vorgesehen ist. Konsultativabstimmungen sind nach den Bestimmungen über die
-Sachgeschäfte des Stimmrechtsgesetzes vom 25. Oktober 19883 durchzuführen.
-1
+Sachgeschäfte des Stimmrechtsgesetzes vom 25. Oktober 19884 durchzuführen.
 
 § 10
 
@@ -172,30 +194,12 @@ a.
 Wahl
 1.
 des Gemeinderates,
-1
-
-3
-
-SRL Nr. 10. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-
-4
-
-Nr. 150
-2. *
-
-b.
-
-c.
-
-d.
-
-§ 11
-
-der Bildungskommission, soweit die Wahl nicht gemäss § 21 dem Gemeinderat übertragen ist,
+2. * der Bildungskommission, soweit die Wahl nicht gemäss § 21 dem Gemeinderat übertragen ist,
 3.
 des Rechnungsprüfungsorgans und der allfälligen Controlling-Kommission,
 4.
 des Urnenbüros.
+b.
 Rechtsetzung:
 1.
 Beschluss der Gemeindeordnung,
@@ -204,6 +208,7 @@ Beschluss von Reglementen,
 3.
 Genehmigung rechtsetzender Verträge sowie der Übertragung von hoheitlichen Befugnissen an Dritte, soweit nicht der Gemeinderat durch einen
 Rechtssatz als zuständig erklärt wird.
+c.
 Finanzgeschäfte:
 1. * Beschluss über das Budget mit dem Steuerfuss sowie über die Nachtragskredite,
 2. * Genehmigung des Jahresberichts mit der Jahresrechnung,
@@ -218,9 +223,21 @@ Finanzgeschäfte:
 einer Zehnteleinheit der Gemeindesteuern oder eine in einem rechtsetzenden Erlass der Gemeinde festgelegte andere Grösse übersteigt,
 7. * Beschluss über die Zweckänderung von Verwaltungsvermögen, sofern die
 Stimmberechtigten dessen Zweckbindung begründet haben.
+d.
 Veränderungen im Gemeindebestand und im Gemeindegebiet: Beschluss über
 Veränderungen im Gemeindebestand oder im Gemeindegebiet und Mitwirkung
 bei der Ausgestaltung der Nebenfolgen.
+1
+
+4
+
+SRL Nr. 10. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+Nr. 150
+
+5
+
+§ 11
 
 Kontrolle und Steuerung
 Die Stimmberechtigten haben mindestens folgende Kontroll- und Steuerungsbefugnisse über die Geschäftstätigkeit des Gemeinderates:
@@ -233,10 +250,6 @@ d. * Genehmigung der Abrechnung über Sonder- und Zusatzkredite.
 2
 …*
 1
-
-Nr. 150
-
-5
 
 2.2.3 Gemeinde mit Gemeindeparlament
 § 12
@@ -278,6 +291,10 @@ Personen oder einfachen Gesellschaften, sofern der Wert den Ertrag einer Zehntel
 Gemeinde festgelegte andere Grösse übersteigt.
 1
 
+6
+
+Nr. 150
+
 2.3 Gemeinderat
 § 14
 
@@ -292,10 +309,6 @@ Rechtssatz der Stimmberechtigten ermächtigt wurde.
 3
 
 Er erfüllt alle Aufgaben, die ihm entweder durch die Rechtsordnung zugewiesen werden oder keinem andern Organ der Gemeinde übertragen sind.
-
-6
-
-Nr. 150
 
 § 15
 1
@@ -337,6 +350,10 @@ Der Gemeinderat ermöglicht den Stimmberechtigten, bei der politischen Führung 
 Gemeinde in der von der Rechtsordnung vorgeschriebenen Form mitzuwirken.
 1
 
+Nr. 150
+
+7
+
 2
 
 Der Gemeinderat entwickelt die politische Planung und ist verantwortlich für die Vorbereitung der Wahlen und Sachgeschäfte der Stimmberechtigten, informiert diese periodisch in angemessener Weise über seine Tätigkeit und schlägt die erforderlichen Steuerungsmassnahmen vor. *
@@ -358,10 +375,6 @@ Gemeindestrategie
 Der Gemeinderat erstellt spätestens zwei Jahre nach Beginn der Amtsdauer eine
 Gemeindestrategie mit langfristigen Zielen für die Gemeinde.
 1
-
-Nr. 150
-
-7
 
 § 17b * Legislaturprogramm
 1
@@ -393,8 +406,16 @@ Gemeinde fest.
 Wahl, Aufgaben, Mitgliederzahl *
 Die Gemeinde bestimmt in einem rechtsetzenden Erlass die Wahl, die Mitgliederzahl
 und die Befugnisse der Bildungskommission gemäss den Bestimmungen des Gesetzes
-über die Volksschulbildung vom 22. März 19994. *
+über die Volksschulbildung vom 22. März 19995. *
 1
+
+5
+
+SRL Nr. 400a
+
+8
+
+Nr. 150
 
 2
 
@@ -408,15 +429,7 @@ Das für die Schule verantwortliche Mitglied des Gemeinderates gehört der Bildu
 
 § 22 *
 
-4
-
 …
-
-SRL Nr. 400a
-
-8
-
-Nr. 150
 
 2.5 … *
 2.5.1 … *
@@ -445,6 +458,10 @@ Nr. 150
 
 …
 
+Nr. 150
+
+9
+
 2.6 Gemeindeverwaltung
 2.6.1 Aufgaben
 § 29
@@ -460,10 +477,6 @@ aus.
 Aufgaben
 Der Gemeindeschreiber oder die Gemeindeschreiberin sorgt im Rahmen seiner oder ihrer Befugnisse für rechtsstaatlich und verwaltungstechnisch korrekte Verwaltungsabläufe.
 1
-
-Nr. 150
-
-9
 
 2
 
@@ -493,6 +506,10 @@ Gemeindeschreiber oder -schreiberin des Kantons Luzern erworben oder eine vergle
 Der Regierungsrat regelt das Nähere zur Ausbildung als Gemeindeschreiber oder
 -schreiberin und zur Erteilung des Fähigkeitszeugnisses.
 
+10
+
+Nr. 150
+
 2.6.3 Gemeindearchiv
 § 32
 
@@ -510,16 +527,8 @@ staatlichen Handelns sowie zur Bereitstellung von Grundlagen für die Forschung.
 
 Sicherung und Benutzung des Archivguts
 Für die Sicherung und Benutzung des Archivguts sowie für den dabei zu gewährenden
-Rechtsschutz und die Strafen gelten die Bestimmungen des Gesetzes über das Archivwesen vom 16. Juni 20035.
+Rechtsschutz und die Strafen gelten die Bestimmungen des Gesetzes über das Archivwesen vom 16. Juni 20036.
 1
-
-5
-
-SRL Nr. 585
-
-10
-
-Nr. 150
 
 2.7 Gemeinsame Bestimmungen
 § 33a *
@@ -543,13 +552,23 @@ c. * in der Bildungskommission mit einem Amt im Gemeinderat unter Vorbehalt von
 d.
 im Gemeindeparlament mit einem Amt im Gemeinderat.
 2
-Die Unvereinbarkeiten gemäss Staatsverfassung6 wegen Verwandtschaft und Schwägerschaft gelten auch im Verhältnis des Rechnungsprüfungsorgans und der ControllingKommission gegenüber dem Gemeinderat.
+Die Unvereinbarkeiten gemäss Staatsverfassung7 wegen Verwandtschaft und Schwägerschaft gelten auch im Verhältnis des Rechnungsprüfungsorgans und der ControllingKommission gegenüber dem Gemeinderat.
 1
 
 3
 
 Die Gemeinde kann in einem rechtsetzenden Erlass weitere Unvereinbarkeitsgründe
 vorsehen.
+6
+7
+
+SRL Nr. 585
+§ 17 der Staatsverfassung von 1875 (G VI 79 und Z I 41, SRL Nr. 1 alt) gilt übergangsrechtlich weiter
+(§ 84 Abs. 6 Kantonsverfassung vom 17. Juni 2007, SRL Nr. 1).
+
+Nr. 150
+
+11
 
 § 35 *
 
@@ -568,19 +587,7 @@ Die Gemeinden können das Nähere zur Vereidigung ihrer Behörden- und Kommissio
 
 Wer den Eid oder das Gelübde nicht leistet, verzichtet auf das Amt. Im Übrigen gelten
 die Bestimmungen von § 11 Absätze 1, 2 und 4 des Kantonsratsgesetzes vom 28. Juni
-19767 sinngemäss.
-
-6
-
-7
-
-§ 17 der Staatsverfassung von 1875 (G VI 79 und Z I 41, SRL Nr. 1 alt) gilt übergangsrechtlich weiter
-(§ 84 Abs. 6 Kantonsverfassung vom 17. Juni 2007, SRL Nr. 1).
-SRL Nr. 30
-
-Nr. 150
-
-11
+19768 sinngemäss.
 
 § 36
 1
@@ -597,7 +604,7 @@ sowie vom Gemeindeschreiber oder von der Gemeindeschreiberin beziehungsweise des
 
 Ausstand
 Bei Sachgeschäften, die bestimmte natürliche oder juristische Personen betreffen, gelten die Ausstandsgründe gemäss § 14 des Gesetzes über die Verwaltungsrechtspflege
-vom 3. Juli 19728 auch für
+vom 3. Juli 19729 auch für
 a.
 das Gemeindeparlament,
 b.
@@ -614,6 +621,16 @@ Bei Geschäften, welche die ganze Gemeinde oder Teile davon, andere öffentlich-
 Ist ein Gemeindeorgan wegen Ausstands oder aus andern Gründen beschlussunfähig,
 bestimmt die kantonale Aufsichtsbehörde das weitere Vorgehen. Sie kann anstelle des
 Organs handeln oder als Entscheidungsinstanz das Organ einer anderen Gemeinde einsetzen. *
+
+8
+9
+
+SRL Nr. 30
+SRL Nr. 40. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+12
+
+Nr. 150
 
 3 Gemeindeinitiative
 § 38
@@ -638,14 +655,6 @@ Gemeindeinitiativen können in der Form der Anregung (nicht-formulierte Initiati
 eingereicht werden. Für Gemeindeinitiativen, die den Erlass, die Änderung oder die
 Aufhebung von Reglementen oder die Änderung der Gemeindeordnung verlangen, ist
 auch die Form des Entwurfs (formulierte Initiative) zulässig.
-8
-
-SRL Nr. 40. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-
-12
-
-Nr. 150
-
 4
 
 Eine Gemeindeinitiative ist zustande gekommen, wenn sie die gültigen Unterschriften
@@ -683,6 +692,10 @@ der für den gleichen Gegenstand eine abweichende Regelung enthält.
 Wird ein Initiativbegehren von den Stimmberechtigten in der Form der Anregung
 angenommen, hat der Gemeinderat innert Jahresfrist die Abstimmung über den ausführenden Beschluss anzuordnen.
 
+Nr. 150
+
+13
+
 § 40
 
 Rückzug
@@ -704,10 +717,6 @@ Für die Einreichung und Erwahrung der Gemeindeinitiativen und die Abstimmungen
 der Stimmberechtigten gelten die Vorschriften des Stimmrechtsgesetzes.
 1
 
-Nr. 150
-
-13
-
 2
 
 Über Gemeindeinitiativen wird im gleichen Verfahren (Urnen- oder Versammlungsverfahren) abgestimmt wie über entsprechende Vorlagen des Gemeinderates.
@@ -718,7 +727,7 @@ Vorgehen in Gemeinden mit Gemeindeparlament
 In Gemeinden mit Gemeindeparlament ist das Parlament für die Behandlung der
 Gemeindeinitiativen (Ungültigerklärung, Annahme, Ablehnung und Gegenentwurf) sowie für Fristerstreckungen zuständig. Das Verfahren richtet sich sinngemäss nach den
 Vorschriften gemäss § 41 dieses Gesetzes und des Kantonsratsgesetzes vom 28. Juni
-19769.
+197610.
 1
 
 4 Übertragung von Aufgaben, Zusammenarbeit
@@ -734,6 +743,14 @@ oder sich daran beteiligen.
 2
 
 Die Gemeinde kann die Befugnisse der Stimmberechtigten und die politischen Führungsaufgaben des Gemeinderates nicht übertragen.
+10
+
+SRL Nr. 30. Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256),
+wurde die Bezeichnung «Grossratsgesetz» durch «Kantonsratsgesetz» ersetzt.
+
+14
+
+Nr. 150
 
 § 45
 
@@ -749,15 +766,6 @@ Die Befugnisse der Stimmberechtigten und die Pflichten des Gemeinderates bei der
 
 Erlässt das Organ eines externen Leistungserbringers Entscheide im Sinn des Gesetzes
 über die Verwaltungsrechtspflege anstelle der Gemeinde, ist dieses auch für die Behandlung allfälliger Einsprachen zuständig. Im Übrigen kann das Rechtsmittel ergriffen werden, das gegen einen entsprechenden Entscheid der Gemeinde zulässig wäre.
-
-9
-
-SRL Nr. 30. Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256),
-wurde die Bezeichnung «Grossratsgesetz» durch «Kantonsratsgesetz» ersetzt.
-
-14
-
-Nr. 150
 
 4.2 Verträge
 § 46
@@ -787,7 +795,15 @@ Verträge abschliessen.
 
 Sie kann durch öffentlich-rechtliche Verträge insbesondere einfache Gesellschaften des
 öffentlichen Rechts gründen und ihnen gemeinsam zu erfüllende öffentliche Aufgaben
-übertragen. Die Artikel 530 ff. des schweizerischen Obligationenrechts10 sind als kantonales öffentliches Recht anwendbar. *
+übertragen. Die Artikel 530 ff. des schweizerischen Obligationenrechts11 sind als kantonales öffentliches Recht anwendbar. *
+
+11
+
+SR 220
+
+Nr. 150
+
+15
 
 4.3 Gemeindeverband und Zweckverband
 4.3.1 Gemeindeverband
@@ -813,14 +829,6 @@ Gemeindeverband mit mehreren Aufgaben
 Die Statuten eines Gemeindeverbands mit mehreren Aufgaben können vorsehen, dass
 sich nicht alle Mitglieder an allen Aufgaben beteiligen müssen.
 1
-
-10
-
-SR 220
-
-Nr. 150
-
-15
 
 2
 
@@ -859,9 +867,15 @@ g.
 die Änderung der Statuten,
 h.
 den Austritt und dessen vermögensrechtliche Folgen,
+1
+
+16
+
+Nr. 150
+
 i.
+
 die Auflösung.
-2
 Die Statuten enthalten gegebenenfalls Bestimmungen über
 a.
 die Ermächtigung der Delegiertenversammlung oder der Verbandsleitung, Rechtssätze zu erlassen,
@@ -870,11 +884,11 @@ die Befugnis des Gemeindeverbands, Entscheide im Sinn des Gesetzes über die
 Verwaltungsrechtspflege zu erlassen.
 3
 Sofern die Stimmberechtigten Organ sind, ist in den Statuten das Initiativ- und Referendumsrecht gegen Beschlüsse der Delegiertenversammlung vorzusehen und zu regeln.
-1
+2
 
 4
 
-Enthalten die Statuten keine Regelung, sind die Artikel 60 ff. des Schweizerischen Zivilgesetzbuches11 über den Verein als kantonales öffentliches Recht subsidiär anwendbar.
+Enthalten die Statuten keine Regelung, sind die Artikel 60 ff. des Schweizerischen Zivilgesetzbuches12 über den Verein als kantonales öffentliches Recht subsidiär anwendbar.
 
 § 52
 
@@ -883,14 +897,6 @@ Die Gemeinden, die einen Gemeindeverband gründen wollen, genehmigen den Statute
 bezeichnen ihre Vertretung in der Delegiertenversammlung und erteilen ihr die für die
 Gründung erforderliche Ermächtigung.
 1
-
-11
-
-SR 210
-
-16
-
-Nr. 150
 
 2
 
@@ -921,6 +927,14 @@ einen Gemeindeverband zur Aufnahme einer Gemeinde verpflichten.
 Kommt der Beitritt innert der angesetzten Frist nicht zustande, wird die Beitrittserklärung oder der Aufnahmebeschluss von der im Spezialgesetz bezeichneten kantonalen
 Behörde nach den Regeln über die Ersatzvornahme verfügt.
 1
+
+12
+
+SR 210
+
+Nr. 150
+
+17
 
 § 54
 
@@ -953,10 +967,6 @@ gegenüber den Gläubigern solidarisch.
 Die Verbandsgemeinden haften unter sich anteilsmässig nach ihrer Stimmkraft im
 Gemeindeverband, sofern die Statuten nichts anderes bestimmen.
 
-Nr. 150
-
-17
-
 4.3.2 Zweckverband
 § 56
 
@@ -978,7 +988,13 @@ geltenden Regeln anwendbar.
 Wenn die Art der Aufgaben und die Interessenlage es erfordern, können mit Genehmigung des Regierungsrates
 a.
 Luzerner Gemeinden mit ausserkantonalen Gemeinden Verträge abschliessen,
+
+18
+
+Nr. 150
+
 b.
+
 Luzerner Gemeinden ausserkantonalen Gemeinde- oder Zweckverbänden beitreten,
 c.
 ausserkantonale Gemeinden Luzerner Gemeinde- oder Zweckverbänden beitreten.
@@ -1001,10 +1017,6 @@ Einleitung des Verfahrens
 Die Stimmberechtigten oder die Gemeinderäte der beteiligten Gemeinden können das
 Verfahren einleiten.
 1
-
-18
-
-Nr. 150
 
 § 60
 
@@ -1032,6 +1044,11 @@ und Teilungen von Gemeinden können nicht vor der Genehmigung durch den Kantonsr
 
 Der Kantonsrat erteilt die Genehmigung durch Kantonsratsbeschluss. Er verweigert die
 Genehmigung, wenn die Vereinigung oder die Teilung unzweckmässig ist. *
+
+Nr. 150
+
+19
+
 4
 
 Eine Gemeinde kann dem Kantonsrat einen Antrag auf Vereinigung oder Teilung nach
@@ -1065,11 +1082,6 @@ Die Stimmberechtigten können frühestens mit der Zustimmung zur Vereinigung ode
 Teilung der Gemeinden die Amtsdauer der von ihnen gewählten Organe bis zum Zeitpunkt der Vereinigung oder Teilung verlängern. Über eine Verlängerung der Amtsdauer
 des Gemeinderates und eines allfälligen Gemeindeparlaments ist bis spätestens 30. Juni
 des Vorwahljahres zu beschliessen. *
-
-Nr. 150
-
-19
-
 3
 
 Soweit der Gemeinderat für die Wahl von Organen zuständig ist, kann er deren Amtsdauer bis zum Zeitpunkt der Vereinigung oder Teilung verlängern.
@@ -1096,6 +1108,10 @@ mehrere Sitze garantiert werden.
 2
 
 Der Kantonsrat genehmigt die Regelung des Wahlverfahrens durch Kantonsratsbeschluss.
+
+20
+
+Nr. 150
 
 § 65
 
@@ -1129,17 +1145,13 @@ Einzelheiten von Verfahren, wenn dies zur geordneten Durchführung einer Vereini
 oder Teilung angezeigt ist.
 1
 
-20
-
-Nr. 150
-
 5.2 Veränderungen im Gemeindegebiet
 § 67
 
 Begriff
 Bei Veränderungen im Gemeindegebiet werden Gemeindegrenzen neu verlegt, ohne
 dass Gemeinden neu gegründet oder aufgelöst werden. Vorbehalten bleiben die Bestimmungen zur Grenzbereinigung gemäss Geoinformationsgesetz vom 8. September
-200312.
+200313.
 1
 
 § 68
@@ -1154,6 +1166,14 @@ Stimmberechtigten.
 
 Der Beschluss über die Veränderung im Gemeindegebiet unterliegt der Genehmigung
 des Regierungsrates. Der Regierungsrat genehmigt den Beschluss, sofern keine überwiegenden öffentlichen Interessen des Kantons oder der Nachbargemeinden entgegenstehen.
+
+13
+
+SRL Nr. 29
+
+Nr. 150
+
+21
 
 6… *
 6.1 … *
@@ -1174,14 +1194,6 @@ des Regierungsrates. Der Regierungsrat genehmigt den Beschluss, sofern keine üb
 § 72 *
 
 …
-
-12
-
-SRL Nr. 29
-
-Nr. 150
-
-21
 
 6.2.2 … *
 § 73 *
@@ -1213,6 +1225,10 @@ Nr. 150
 
 …
 
+22
+
+Nr. 150
+
 6.2.4 … *
 § 80 *
 
@@ -1237,10 +1253,6 @@ Nr. 150
 § 85 *
 
 …
-
-22
-
-Nr. 150
 
 6.2.5 … *
 § 86 *
@@ -1272,6 +1284,10 @@ Nr. 150
 
 …
 
+Nr. 150
+
+23
+
 6.3 … *
 6.3.1 … *
 § 93 *
@@ -1290,10 +1306,6 @@ Nr. 150
 § 96 *
 
 …
-
-Nr. 150
-
-23
 
 6.3.3 … *
 § 97 *
@@ -1315,6 +1327,11 @@ Jede Gemeinde stellt sicher, dass sie über ein Controlling-System verfügt, das
 2
 
 Die kantonale Aufsicht unterstützt die Gemeinde bei der eigenverantwortlichen Qualitätssicherung. Die Kontrollberichte der kantonalen Aufsichtsbehörde richten sich in erster Linie an die Gemeinde. Diese soll die erforderlichen Korrekturmassnahmen rechtzeitig und in eigener Verantwortung vornehmen. *
+
+24
+
+Nr. 150
+
 3
 
 Die kantonale Aufsicht ist ein Instrument zur Durchsetzung der Mindestanforderungen
@@ -1339,16 +1356,10 @@ Die Gemeinde reicht der kantonalen Aufsichtsbehörde jährlich folgende Unterlag
 ein: *
 a. * …
 b. * Planungsunterlagen: Gemeindestrategie, Legislaturprogramm, Aufgaben- und Finanzplan sowie Budget,
-1
-
-24
-
-Nr. 150
-
 c.
-
 Kontrollunterlagen: Rechnung samt Verhandlungsprotokoll und Jahresbericht, Berichte des Rechnungsprüfungsorgans mit den Revisionsunterlagen sowie Berichte
 der allfälligen Controlling-Kommission.
+1
 
 § 102 *
 
@@ -1380,11 +1391,16 @@ Mindestanforderungen nicht erfüllt.
 Aufsichtsrechtliche Massnahmen sind
 a.
 Weisungen an ein Gemeindeorgan, ausgenommen an die Stimmberechtigten,
+
+Nr. 150
 b.
-die ersatzweise Anordnung eines Beschlusses oder einer Handlung eines Gemeindeorgans,
 c.
-die Amtsenthebung,
 d.
+
+25
+
+die ersatzweise Anordnung eines Beschlusses oder einer Handlung eines Gemeindeorgans,
+die Amtsenthebung,
 der Entzug der Selbstverwaltung und die Einsetzung einer kantonalen Verwaltung, deren Aufgaben vom Regierungsrat umschrieben werden.
 
 § 104 *
@@ -1405,10 +1421,6 @@ Weisungen zuständig.
 
 Fachaufsicht
 Die in den Spezialgesetzen vorgesehene Fachaufsicht bleibt vorbehalten.
-
-Nr. 150
-
-25
 
 7.2 Verfahren
 § 106 *
@@ -1441,6 +1453,10 @@ Der Regierungsrat kann das Verfahren einstellen, an die von ihm bezeichnete Aufs
 oder eine aufsichtsrechtliche Massnahme verfügen. *
 1
 
+26
+
+Nr. 150
+
 2
 
 Der Regierungsrat kann das Justiz- und Sicherheitsdepartement mit der Klärung des
@@ -1464,14 +1480,10 @@ Bei der Amtsenthebung einer Person, die im Mehrheitswahlverfahren gewählt wurde
 setzt der Gemeinderat eine ausserordentliche Neuwahl für den Rest der Amtsdauer an.
 Für Personen, die im Verhältniswahlverfahren gewählt wurden, bestimmt er die Ersatzperson nach den Regeln für die Nationalratswahlen.
 
-26
-
-Nr. 150
-
 § 109
 
 Gemeindebeschwerde
-Sofern kein anderes Rechtsmittel gegeben ist, können die Beschlüsse der Gemeindeorgane und der Gemeindeverbände beim Regierungsrat und die Beschlüsse der Zweckverbände beim Kantonsgericht13 mit Gemeindebeschwerde angefochten werden.
+Sofern kein anderes Rechtsmittel gegeben ist, können die Beschlüsse der Gemeindeorgane und der Gemeindeverbände beim Regierungsrat und die Beschlüsse der Zweckverbände beim Kantonsgericht14 mit Gemeindebeschwerde angefochten werden.
 1
 
 2
@@ -1496,6 +1508,14 @@ Missbrauchs des Ermessens.
 6
 Im Übrigen ist das Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972 sinngemäss anwendbar. Die Verwaltungsgerichtsbeschwerde ist unzulässig.
 
+14
+
+Gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni 2013 (G 2012 189), wurde die Bezeichnung «Verwaltungsgericht» durch «Kantonsgericht» ersetzt.
+
+Nr. 150
+
+27
+
 8 Schlussbestimmungen
 § 110
 
@@ -1511,19 +1531,8 @@ Gemeinderat ist vor entsprechenden Anordnungen anzuhören. Die Verwaltungsgerich
 3
 
 Solange die Gemeindeordnung nicht in Kraft ist, gelten die Bestimmungen des
-Gemeindegesetzes vom 9. Oktober 196214. Die Bestimmungen über die Veränderungen
+Gemeindegesetzes vom 9. Oktober 196215. Die Bestimmungen über die Veränderungen
 im Gemeindebestand und im Gemeindegebiet sowie über den Finanzhaushalt treten sofort in Kraft. § 22 Absatz 3 sowie die Änderungen des Gesetzes über die Volksschulbildung gemäss § 116 Unterabsatz h treten im Hinblick auf die am 1. August 2008 beginnende Amtsperiode in Kraft.
-
-13
-
-14
-
-Gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni 2013 (G 2012 189), wurde die Bezeichnung «Verwaltungsgericht» durch «Kantonsgericht» ersetzt.
-G XVI 273 (SRL Nr. 150). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-
-Nr. 150
-
-27
 
 § 111
 
@@ -1558,79 +1567,65 @@ Einführung der Anlagebuchhaltung und des Kostenausweises
 Für die Einführung der Anlagebuchhaltung gemäss § 88 und des Kostenausweises gemäss § 77 gilt eine Übergangsfrist bis spätestens 1. Januar 2009.
 1
 
+15
+
+G XVI 273 (SRL Nr. 150). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+28
+
+Nr. 150
+
+§ 114a * Übergangsbestimmung zur Änderung vom 21. Oktober 2024
+1
+
+Erlässt die Gemeinde bis zum 1. Januar 2030 keine Regelungen nach § 6a, gelten die
+Bestimmungen des Organisationsgesetzes16 über den Zugang zu amtlichen Informationen gemäss Öffentlichkeitsprinzip sinngemäss.
+2
+
+Die kantonale Aufsichtsbehörde kann die Frist um maximal sechs Monate erstrecken.
+
 § 115
 
 Aufhebung eines Erlasses
-Das Gesetz über die Amtsdauer von Behörden und weiteren Organen bei der Vereinigung oder Teilung von Einwohnergemeinden vom 16. Juni 200315 wird aufgehoben.
+Das Gesetz über die Amtsdauer von Behörden und weiteren Organen bei der Vereinigung oder Teilung von Einwohnergemeinden vom 16. Juni 200317 wird aufgehoben.
 1
 
 § 116
 
 Änderung von Erlassen
 
-Folgende Erlasse werden gemäss Anhang 116 geändert:
+Folgende Erlasse werden gemäss Anhang 118 geändert:
 a.
-Bürgerrechtsgesetz vom 21. November 199417,
+Bürgerrechtsgesetz vom 21. November 199419,
 b.
-Stimmrechtsgesetz vom 25. Oktober 198818,
+Stimmrechtsgesetz vom 25. Oktober 198820,
 c.
-Gesetz über die Verwaltungsrechtspflege vom 3. Juli 197219,
+Gesetz über die Verwaltungsrechtspflege vom 3. Juli 197221,
+d.
+Gemeindegesetz vom 9. Oktober 196222,
+e.
+Gesetz über die Kirchenverfassung (Einführung und Organisation kirchlicher
+Synoden) vom 21. Dezember 196423,
+f.
+Beurkundungsgesetz vom 18. September 197324,
+g.
+Gesetz über die Gerichtsorganisation vom 28. Januar 191325,
+h.
+Gesetz über die Volksschulbildung vom 22. März 199926,
+i.
+Gesetz über die Schulzahnpflege vom 15. Mai 194627,
+j.
+Wassernutzungs- und Wasserversorgungsgesetz vom 20. Januar 200328,
+k.
+Gesetz über den öffentlichen Verkehr und den schienengebundenen Güterverkehr
+vom 21. Mai 199629,
 1
 
-15
 16
-
 17
 18
+
 19
-
-G 2003 265 (SRL Nr. 156)
-Die Erlassänderungen, die der Grosse Rat am 4. Mai 2004 zusammen mit dem Gemeindegesetz beschlossen hat, bilden gemäss § 116 einen Bestandteil dieses Gesetzes. Sie wurden in einem Anhang
-(Anhang 1) wiedergegeben, der am 4. September 2004 in der Gesetzessammlung veröffentlicht wurde (G 2004 416). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhangs mit den
-Erlassänderungen verzichtet.
-SRL Nr. 2
-SRL Nr. 10
-SRL Nr. 40
-
-28
-
-Nr. 150
-
-d.
-e.
-
-Gemeindegesetz vom 9. Oktober 196220,
-Gesetz über die Kirchenverfassung (Einführung und Organisation kirchlicher
-Synoden) vom 21. Dezember 196421,
-Beurkundungsgesetz vom 18. September 197322,
-Gesetz über die Gerichtsorganisation vom 28. Januar 191323,
-Gesetz über die Volksschulbildung vom 22. März 199924,
-Gesetz über die Schulzahnpflege vom 15. Mai 194625,
-Wassernutzungs- und Wasserversorgungsgesetz vom 20. Januar 200326,
-Gesetz über den öffentlichen Verkehr und den schienengebundenen Güterverkehr
-vom 21. Mai 199627,
-Sozialhilfegesetz vom 24. Oktober 198928.
-
-f.
-g.
-h.
-i.
-j.
-k.
-l.
-
-§ 117
-
-Inkrafttreten
-
-1
-
-Der Regierungsrat bestimmt das Inkrafttreten.29
-
-2
-
-Das Gesetz unterliegt dem fakultativen Referendum.30
-
 20
 21
 22
@@ -1642,8 +1637,14 @@ Das Gesetz unterliegt dem fakultativen Referendum.30
 28
 29
 
-30
-
+SRL Nr. 20
+G 2003 265 (SRL Nr. 156)
+Die Erlassänderungen, die der Grosse Rat am 4. Mai 2004 zusammen mit dem Gemeindegesetz beschlossen hat, bilden gemäss § 116 einen Bestandteil dieses Gesetzes. Sie wurden in einem Anhang
+(Anhang 1) wiedergegeben, der am 4. September 2004 in der Gesetzessammlung veröffentlicht wurde (G 2004 416). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhangs mit den
+Erlassänderungen verzichtet.
+SRL Nr. 2
+SRL Nr. 10
+SRL Nr. 40
 G XVI 273 (SRL Nr. 150)
 SRL Nr. 187
 SRL Nr. 255
@@ -1652,14 +1653,39 @@ SRL Nr. 400a
 SRL Nr. 546
 SRL Nr. 770
 SRL Nr. 775
+
+Nr. 150
+l.
+
+29
+
+Sozialhilfegesetz vom 24. Oktober 198930.
+
+§ 117
+
+Inkrafttreten
+
+1
+
+Der Regierungsrat bestimmt das Inkrafttreten.31
+
+2
+
+Das Gesetz unterliegt dem fakultativen Referendum.32
+
+30
+31
+
+32
+
 SRL Nr. 892
 Der Regierungsrat setzte das Gesetz am 24. August 2004 auf den 1. Januar 2005 in Kraft
 (K 2004 2202).
 Die Referendumsfrist lief am 7. Juli 2004 unbenützt ab (K 2004 1859).
 
-Nr. 150
+30
 
-29
+Nr. 150
 
 Änderungstabelle - nach Paragraf
 Element
@@ -1670,6 +1696,7 @@ Ingress
 § 2 Abs. 2
 § 3 Abs. 4
 § 5 Abs. 1
+§ 6a
 §7
 § 8 Abs. 2
 § 9 Abs. 1, a.
@@ -1722,7 +1749,6 @@ Titel 2.5.1
 § 24
 § 25
 Titel 2.5.2
-§ 26
 
 Beschlussdatum
 04.05.2004
@@ -1732,6 +1758,7 @@ Beschlussdatum
 20.06.2016
 28.04.2008
 20.06.2016
+21.10.2024
 20.06.2016
 20.06.2016
 20.06.2016
@@ -1784,7 +1811,6 @@ Beschlussdatum
 20.06.2016
 20.06.2016
 20.06.2016
-20.06.2016
 
 Inkrafttreten
 01.01.2005
@@ -1794,6 +1820,7 @@ Inkrafttreten
 01.01.2018
 08.02.2009
 01.01.2018
+01.06.2025
 01.01.2018
 01.01.2018
 01.01.2018
@@ -1846,7 +1873,6 @@ Inkrafttreten
 01.01.2018
 01.01.2018
 01.01.2018
-01.01.2018
 
 Änderung
 Erstfassung
@@ -1856,6 +1882,7 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
 aufgehoben
 geändert
 geändert
@@ -1908,7 +1935,6 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
-aufgehoben
 
 Fundstelle G
 K 2004 1205 | G 2004 381
@@ -1918,6 +1944,7 @@ G 2008 294
 G 2016 173
 G 2009 16
 G 2016 173
+G 2025-001
 G 2016 173
 G 2016 173
 G 2016 173
@@ -1970,10 +1997,10 @@ G 2016 173
 G 2016 173
 G 2016 173
 G 2016 173
-G 2016 173
 
-30
+Nr. 150
 Element
+§ 26
 § 27
 § 28
 § 33a
@@ -2038,10 +2065,10 @@ Titel 6.3.3
 § 98
 § 99
 § 99 Abs. 1
-§ 99 Abs. 2
 
-Nr. 150
+31
 Beschlussdatum
+20.06.2016
 20.06.2016
 20.06.2016
 28.04.2008
@@ -2106,9 +2133,9 @@ Beschlussdatum
 20.06.2016
 17.06.2013
 17.06.2013
-17.06.2013
 
 Inkrafttreten
+01.01.2018
 01.01.2018
 01.01.2018
 08.02.2009
@@ -2173,9 +2200,9 @@ Inkrafttreten
 01.01.2018
 01.07.2014
 01.07.2014
-01.07.2014
 
 Änderung
+aufgehoben
 aufgehoben
 aufgehoben
 eingefügt
@@ -2240,9 +2267,9 @@ aufgehoben
 aufgehoben
 Titel geändert
 geändert
-geändert
 
 Fundstelle G
+G 2016 173
 G 2016 173
 G 2016 173
 G 2009 16
@@ -2307,10 +2334,10 @@ G 2016 173
 G 2016 173
 G 2014 41
 G 2014 41
-G 2014 41
 
-Nr. 150
+32
 Element
+§ 99 Abs. 2
 § 101 Abs. 1
 § 101 Abs. 1, a.
 § 101 Abs. 1, b.
@@ -2323,9 +2350,11 @@ Element
 § 111 Abs. 1
 § 111 Abs. 2
 § 112
+§ 114a
 
-31
+Nr. 150
 Beschlussdatum
+17.06.2013
 17.06.2013
 17.06.2013
 20.06.2016
@@ -2338,8 +2367,10 @@ Beschlussdatum
 20.06.2016
 20.06.2016
 28.04.2008
+21.10.2024
 
 Inkrafttreten
+01.07.2014
 01.07.2014
 01.07.2014
 01.01.2018
@@ -2352,22 +2383,26 @@ Inkrafttreten
 01.01.2018
 01.01.2018
 01.08.2008
+01.06.2025
 
 Änderung
 geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 geändert
 aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
 
 Fundstelle G
+G 2014 41
 G 2014 41
 G 2014 41
 G 2016 173
@@ -2380,10 +2415,11 @@ G 2014 41
 G 2016 173
 G 2016 173
 G 2008 294
-
-32
+G 2025-001
 
 Nr. 150
+
+33
 
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
@@ -2696,7 +2732,7 @@ G 2016 173
 G 2016 173
 G 2016 173
 
-Nr. 150
+34
 Beschlussdatum
 20.06.2016
 20.06.2016
@@ -2764,7 +2800,7 @@ Beschlussdatum
 20.06.2016
 20.06.2016
 
-33
+Nr. 150
 Inkrafttreten
 01.01.2018
 01.01.2018
@@ -3033,7 +3069,7 @@ G 2016 173
 G 2016 173
 G 2016 173
 
-34
+Nr. 150
 Beschlussdatum
 20.06.2016
 20.06.2016
@@ -3047,8 +3083,10 @@ Beschlussdatum
 20.06.2016
 20.06.2016
 20.06.2016
+21.10.2024
+21.10.2024
 
-Nr. 150
+35
 Inkrafttreten
 01.01.2018
 01.01.2018
@@ -3062,6 +3100,8 @@ Inkrafttreten
 01.01.2018
 01.01.2018
 01.01.2018
+01.06.2025
+01.06.2025
 
 Element
 § 94
@@ -3076,6 +3116,8 @@ Titel 6.3.3
 § 102 Abs. 2
 § 111 Abs. 1
 § 111 Abs. 2
+§ 6a
+§ 114a
 
 Änderung
 aufgehoben
@@ -3090,6 +3132,8 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
+eingefügt
 
 Fundstelle G
 G 2016 173
@@ -3104,3 +3148,5 @@ G 2016 173
 G 2016 173
 G 2016 173
 G 2016 173
+G 2025-001
+G 2025-001
