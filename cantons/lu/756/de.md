@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "756"
 title: "Strassenverordnung"
 lang: "de"
-version: "2020-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/756/versions/3535/show_as_json"
+version: "2025-06-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/756/versions/4471/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11299"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Strassenverordnung \*
 
 (StrV)
 
-vom 19.01.1996 (Stand 01.01.2020)
+vom 19.01.1996 (Stand 01.06.2025)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf Artikel 61 Absätze 1 und 2 des Bundesgesetzes über die Nationalstrassen vom 8. März 1960[^1] sowie die §§ 2a, 7 Absatz 2, 8 Absatz 2, 25 Absätze 3 und 4, 26 Absätze 2 und 3, 52 Absatz 2, 56 Absatz 3, 60 Absatz 3, 65 Absatz 3, 66a Absatz 2b, 68 Absatz 2, 69 Absatz 1, 71b Absatz 2b, 72, 77 Absatz 3 und 91 Absatz 2 des Strassengesetzes vom 21. März 1995[^2],
+gestützt auf Artikel 61 Absätze 1 und 2 des Bundesgesetzes über die Nationalstrassen vom 8. März 1960[^1] sowie die §§ 2a, 7 Absatz 2, 8 Absatz 2, 25 Absätze 3 und 4, 26 Absätze 2 und 3, 52 Absatz 2, 56 Absatz 3, 60 Absatz 3, 65 Absatz 3, 66a Absatz 2b, 68 Absatz 2, 69 Absatz 1, 69 Absatz 1<sup>bis</sup>, 71b Absatz 2b, 72, 77 Absatz 3 und 91 Absatz 2 des Strassengesetzes vom 21. März 1995[^2],
 
 auf Antrag des Baudepartementes, \*
 
@@ -185,6 +185,11 @@ insgesamt jedoch höchstens 25 Prozent des Bezugswertes.
 
 <sup>3</sup> Bei Kantonsstrassen holt die Dienststelle Verkehr und Infrastruktur vor der öffentlichen Auflage des Strassenprojektes oder vor der Einleitung des vereinfachten Projektbewilligungsverfahrens gemäss § 72 des Strassengesetzes die Stellungnahmen der betroffenen Gemeinden und der interessierten kantonalen Dienststellen ein. \*
 
+<sup>4</sup> Auf die frühzeitige Unterbreitung des Entwurfs des Landerwerbsvertrags an die betroffenen Grundeigentümerschaften kann in der Regel verzichtet werden: \*
+
+- a. bei einem Erwerb von Flächen unter 20 m² oder
+- b. wenn die betroffenen Grundeigentümerschaften mit zumutbarem Aufwand nicht innert nützlicher Frist aufgefunden werden können.
+
 ###### § 10a \* Kantonale Leit- oder Entscheidsbehörde
 
 <sup>1</sup> Kantonale Behörde im Sinn der §§ 66a Absatz 2b und 71b Absatz 2b des Strassengesetzes ist
@@ -194,7 +199,7 @@ insgesamt jedoch höchstens 25 Prozent des Bezugswertes.
 
 ###### § 10b \* Koordination
 
-<sup>1</sup> Ist der Entscheid der Gemeinde nach § 66 Absatz 1 oder die Projektbewilligung nach § 71b Absatz 1 des Strassengesetzes mit weiteren Bewilligungen oder Verfügungen in der gleichen Sache zu koordinieren, finden die Vorschriften in § 65 der Planungs- und Bauverordnung vom 27. November 2001[^8] sinngemäss Anwendung.
+<sup>1</sup> Ist der Entscheid der Gemeinde nach § 66 Absatz 1 oder die Projektbewilligung nach § 71b Absatz 1 des Strassengesetzes mit weiteren Bewilligungen oder Verfügungen in der gleichen Sache zu koordinieren, finden die Vorschriften in § 61 der Planungs- und Bauverordnung vom 29. Oktober 2013[^8] sinngemäss Anwendung. \*
 
 ###### § 10c \* Einsprachen
 
@@ -307,6 +312,7 @@ K 1996 163 | G 1996 19
 | Erlasstitel | 23.03.2004 | 01.04.2004 | geändert | G 2004 219 |
 | Ingress | 30.11.2007 | 01.01.2008 | geändert | G 2007 415 |
 | Ingress | 15.10.2019 | 01.01.2020 | geändert | G 2019-045 |
+| Ingress | 15.04.2025 | 01.06.2025 | geändert | G 2025-042 |
 | Titel 1 | 23.03.2004 | 01.04.2004 | geändert | G 2004 219 |
 | § 1 | 23.03.2004 | 01.04.2004 | geändert | G 2004 219 |
 | § 1 Abs. 1, b. | 30.11.2007 | 01.01.2008 | geändert | G 2007 415 |
@@ -327,9 +333,11 @@ K 1996 163 | G 1996 19
 | § 9 Abs. 4 | 11.12.2007 | 01.01.2008 | geändert | G 2007 445 |
 | Titel 7 | 23.03.2004 | 01.04.2004 | geändert | G 2004 219 |
 | § 10 Abs. 3 | 23.03.2004 | 01.04.2004 | eingefügt | G 2004 219 |
+| § 10 Abs. 4 | 15.04.2025 | 01.06.2025 | eingefügt | G 2025-042 |
 | § 10a | 23.03.2004 | 01.04.2004 | eingefügt | G 2004 219 |
 | § 10a Abs. 1, a. | 11.12.2007 | 01.01.2008 | geändert | G 2007 445 |
 | § 10b | 11.12.2007 | 01.01.2008 | geändert | G 2007 445 |
+| § 10b Abs. 1 | 15.04.2025 | 01.06.2025 | geändert | G 2025-042 |
 | § 10c | 23.03.2004 | 01.04.2004 | eingefügt | G 2004 219 |
 | § 10d | 23.03.2004 | 01.04.2004 | eingefügt | G 2004 219 |
 | Titel 9 | 30.11.2007 | 01.01.2008 | geändert | G 2007 415 |
@@ -392,6 +400,9 @@ K 1996 163 | G 1996 19
 | 15.10.2019 | 01.01.2020 | Ingress | geändert | G 2019-045 |
 | 15.10.2019 | 01.01.2020 | § 8a | aufgehoben | G 2019-045 |
 | 15.10.2019 | 01.01.2020 | § 13b Abs. 1 | geändert | G 2019-044 |
+| 15.04.2025 | 01.06.2025 | Ingress | geändert | G 2025-042 |
+| 15.04.2025 | 01.06.2025 | § 10 Abs. 4 | eingefügt | G 2025-042 |
+| 15.04.2025 | 01.06.2025 | § 10b Abs. 1 | geändert | G 2025-042 |
 
 [^1]: SR 725.11
 [^2]: SRL Nr. 755
@@ -400,7 +411,7 @@ K 1996 163 | G 1996 19
 [^5]: Gemäss Änderung vom 29. Oktober 2013, in Kraft seit dem 1. Januar 2014 (G 2013 567), wurde in den §§ 1 und 10a die Bezeichnung «Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation» durch «Dienststelle Raum und Wirtschaft» ersetzt.
 [^6]: SRL Nr. 700
 [^7]: SRL Nr. 200
-[^8]: SRL Nr. 736
+[^8]: SRL Nr.736
 [^9]: SRL Nr. 735. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 [^10]: SRL Nr. 758a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 [^11]: SRL Nr. 760. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
