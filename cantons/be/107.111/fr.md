@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "107.111"
 title: "Verordnung über die Information und die Medienförderung"
 lang: "fr"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/242220/fr"
+version: "2025-06-01"
+source: "https://www.lexfind.ch/tolv/253347/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23074"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur l'information et l'aide aux médias (OIAM)
-du 15.11.2023 (état au 01.01.2024)
+du 15.11.2023 (état au 01.06.2025)
 
 Le Conseil-exécutif du canton de Berne,
 vu l'article 15b, alinéa 3, l'article 16a, alinéa 4, l'article 31a, alinéa 2, l'article
@@ -25,10 +25,8 @@ arrête:
 
 1 Information du public
 1.1 Principes
-Art. 1
-
-Intelligibilité de l'information et de la communication des autorités
-(art. 14 et 14a, al. 1 LIAM)
+Art. 1 Intelligibilité de l'information et de la communication des autorités (art.
+14 et 14a, al. 1 LIAM)
 1
 Les autorités informent et communiquent de façon intelligible pour le public.
 2
@@ -42,13 +40,17 @@ b
 c
 d
 
-1)
-
 s'adressent en premier lieu à ces personnes;
 sont essentielles pour leur sécurité ou leur santé;
 sont nécessaires pour l'exercice de leurs droits et l'accomplissement de
 leurs devoirs ou
 leur permettent d'exercer leur droit à la participation politique.
+
+Art. 2 Communication de données personnelles sur Internet (art. 15b LIAM)
+1
+Avant de communiquer des données personnelles sur Internet, l'autorité compétente vérifie s'il existe des risques particuliers pour les personnes concernées, qui l'emportent sur les intérêts publics à une telle publication. Si de tels
+risques subsistent, l'autorité renonce à la publication sur Internet.
+1)
 
 RSB 107.1
 * Tableaux des modifications à la fin du document
@@ -58,18 +60,10 @@ RSB 107.1
 
 2
 
-Art. 2
-
-Communication de données personnelles sur Internet (art. 15b
-LIAM)
-1
-Avant de communiquer des données personnelles sur Internet, l'autorité compétente vérifie s'il existe des risques particuliers pour les personnes concernées, qui l'emportent sur les intérêts publics à une telle publication. Si de tels
-risques subsistent, l'autorité renonce à la publication sur Internet.
 2
 
 La personne concernée peut demander le blocage de ses données à condition qu'elle prouve un intérêt digne de protection.
-Art. 3
-Retrait de données personnelles d'Internet (art. 15b LIAM)
+Art. 3 Retrait de données personnelles d'Internet (art. 15b LIAM)
 1
 L'autorité compétente pour l'information définit au moment de la publication
 quand les données personnelles devront être retirées d'Internet.
@@ -77,8 +71,7 @@ quand les données personnelles devront être retirées d'Internet.
 
 Les délais jusqu'au retrait au sens de l'alinéa 1 peuvent être fixés de façon
 générale par catégorie de publication dans une directive.
-Art. 4
-Compétences en matière d'information et de communication
+Art. 4 Compétences en matière d'information et de communication
 1
 L'Office de la communication de la Chancellerie d'Etat planifie et coordonne
 les activités d'information et de communication pour l'ensemble de l'administration cantonale en vertu de l'article 21, alinéa 1 LIAM.
@@ -97,26 +90,22 @@ se concertent dans la mesure du possible au préalable avec l'Office de la
 communication.
 
 1.2 Information d'office
-Art. 5
-Intérêt général (art. 16, al. 1, lit. a LIAM)
+Art. 5 Intérêt général (art. 16, al. 1, lit. a LIAM)
 1
 Il y a intérêt général au sens de l'article 16, alinéa 1, lettre a LIAM notamment
 lorsqu'une information touche à la garantie des droits démocratiques ou à la
 garantie du processus de formation de l'opinion sur l'actualité du canton ou de
 la commune concernée.
+Art. 6 Information et communication lors de catastrophes et de situations
+d'urgence
+1
+L'information et la communication lors de catastrophes et de situations d'urgence sont régies en premier lieu par la législation sur la protection de la population.
 
 3
 
 107.111
 
-Art. 6
-
-Information et communication lors de catastrophes et de situations d'urgence
-1
-L'information et la communication lors de catastrophes et de situations d'urgence sont régies en premier lieu par la législation sur la protection de la population.
-Art. 7
-
-Caractère bilingue des informations du Conseil-exécutif et de l'administration cantonale (art 16a, al. 4 LIAM et art. 20 LIAM)
+Art. 7 Caractère bilingue des informations du Conseil-exécutif et de l'administration cantonale (art 16a, al. 4 LIAM et art. 20 LIAM)
 1
 Le Conseil-exécutif et l'administration cantonale publient simultanément dans
 les deux langues officielles les informations qui concernent l'ensemble du canton, sous réserve de l'alinéa 2.
@@ -137,8 +126,7 @@ soit leur langue d'origine, un résumé rédigé dans les deux langues officiell
 
 1.3 Information sur demande
 1.3.1 Compétence
-Art. 8
-Principe (art. 31a LIAM)
+Art. 8 Principe (art. 31a LIAM)
 1
 L'autorité compétente pour répondre aux demandes informelles ou pour évaluer les demandes d'accès à des informations est celle, sous réserve des articles 9 à 12, qui
 a
@@ -157,30 +145,27 @@ b
 elle transmet immédiatement la demande informelle ou la demande d'accès à des informations à l'autorité compétente;
 se concerte si nécessaire avec les autres autorités impliquées.
 
+Art. 9 Compétence pour les informations détenues par plusieurs autorités
+(art. 31a, al. 2 LIAM)
+1
+La compétence pour les demandes informelles et les demandes d'accès à
+des informations qui sont détenues par plusieurs autorités appartient à l'autorité au sens de l'article 8, alinéa 1.
+
 107.111
 
 4
 
-Art. 9
-
-Compétence pour les informations détenues par plusieurs autorités (art. 31a, al. 2 LIAM)
-1
-La compétence pour les demandes informelles et les demandes d'accès à
-des informations qui sont détenues par plusieurs autorités appartient à l'autorité au sens de l'article 8, alinéa 1.
 2
 
 Si la compétence n'est pas claire ou si plusieurs autorités ont traité conjointement l'information, l'autorité ayant reçu la demande établit l'entente sur la compétence avec les autres autorités impliquées.
-Art. 10
-Compétence pour les informations des organes du Grand Conseil
+Art. 10 Compétence pour les informations des organes du Grand Conseil
 1
 La compétence pour les demandes informelles et les demandes d'accès à
 des affaires issues d'organes du Grand Conseil appartient à l'organe parlementaire en charge de l'affaire.
 2
 
 Si l'organe du Grand Conseil n'existe plus, la compétence appartient au Bureau du Grand Conseil.
-Art. 11
-
-Compétence pour les informations du Conseil-exécutif et de l'administration cantonale
+Art. 11 Compétence pour les informations du Conseil-exécutif et de l'administration cantonale
 1
 La compétence pour les demandes informelles et les demandes d'accès à
 des affaires du Conseil-exécutif appartient au secrétariat général de la Direction en charge du dossier ou à l'office compétent de la Chancellerie d'Etat.
@@ -191,26 +176,18 @@ La compétence pour les demandes d'accès à des documents relatifs aux affaires
 
 La compétence pour les demandes informelles et les demandes d'accès à
 des informations d'une Direction ou de la Chancellerie d'Etat appartient au secrétariat général ou à l'office responsable.
-Art. 12
-
-Compétence pour les informations détenues aux Archives de
-l'Etat
+Art. 12 Compétence pour les informations détenues aux Archives de l'Etat
 1
 Les demandes informelles et les demandes d'accès à des informations qui se
 trouvent aux Archives de l'Etat sont traitées par
 a
-b
 
 l'autorité compétente au sens de l'article 31a LIAM et des articles 8 à 11,
 durant un délai administratif de 30 ans,
+b
 les Archives de l'Etat après l'échéance du délai administratif.
-
-5
 2
-
-107.111
 Le délai administratif court
-
 a
 
 à partir de la date de la décision mettant fin à la procédure, pour les documents des autorités judiciaires et du Ministère public ainsi que des autorités de justice administrative,
@@ -219,22 +196,23 @@ b
 3
 La compétence est fixée en fonction de la date à laquelle la demande informelle ou la demande d'accès aux informations a été déposée.
 
+5
+
+107.111
+
 1.3.2 Demandes informelles
-Art. 13
-Forme de la réponse
+Art. 13 Forme de la réponse
 1
 En règle générale, il est répondu oralement aux demandes formulées par
 oral, et par écrit aux demandes écrites.
 2
 
 En outre, l'article 23 s'applique par analogie à l'octroi de l'accès à des informations.
-Art. 14
-Restrictions
+Art. 14 Restrictions
 1
 Les restrictions prévues aux articles 27 à 29 LIAM sont également applicables
 aux demandes informelles.
-Art. 15
-Délimitation par rapport à la demande d'accès à des informations
+Art. 15 Délimitation par rapport à la demande d'accès à des informations
 1
 Une demande ne peut être traitée comme une demande informelle au sens
 de l'article 31 LIAM
@@ -253,13 +231,8 @@ LIAM) ou des intérêts publics prépondérants (art. 29, al. 1 LIAM).
 En pareils cas, la personne qui a formulé la demande est renvoyée à la procédure applicable aux demandes d'accès à des informations (art. 30 LIAM);
 elle est en même temps informée des éventuels émoluments que peut entraîner une telle procédure.
 
-107.111
-
-6
-
 1.3.3 Demande d'accès à des informations
-Art. 16
-Dépôt de la demande
+Art. 16 Dépôt de la demande
 1
 La demande d'accès à des informations doit être déposée par écrit auprès de
 l'autorité compétente (art. 8 à 12).
@@ -271,27 +244,25 @@ sur les informations pour lesquelles l'accès est demandé.
 
 La requête ne doit être motivée que si la législation spéciale l'exige.
 
-Art. 17
-Information sur les émoluments
+107.111
+
+6
+
+Art. 17 Information sur les émoluments
 1
 Si la requête est susceptible d'entraîner des frais considérables (art. 30, al. 2
 LIAM), l'autorité en informe la personne requérante.
-Art. 18
-Caviardage des données dignes de protection
+Art. 18 Caviardage des données dignes de protection
 1
 La protection d'intérêts publics ou privés prépondérants est assurée dans la
 mesure du possible par le caviardage des informations dignes de protection.
-Art. 19
-
-Intérêt public prépondérant: travail disproportionné (art. 29, al. 1,
-lit. c LIAM)
+Art. 19 Intérêt public prépondérant: travail disproportionné (art. 29, al. 1, lit. c
+LIAM)
 1
 Le travail occasionné à l'autorité est réputé disproportionné au sens de l'article 29, alinéa 1, lettre c LIAM lorsque celle-ci n'est pas en mesure, avec le
 personnel et l'infrastructure dont elle dispose ordinairement, de satisfaire à la
 demande d'accès à des informations dans un délai utile sans négliger l'accomplissement de ses tâches.
-Art. 20
-
-Intérêt privé prépondérant: données personnelles particulièrement
+Art. 20 Intérêt privé prépondérant: données personnelles particulièrement
 dignes de protection (art. 28 LIAM)
 1
 Si des données personnelles particulièrement dignes de protection sont touchées et ne peuvent être caviardées, l'autorité demande l'accord de la personne concernée et l'informe qu'elle a le droit de le refuser.
@@ -307,13 +278,7 @@ lorsqu'il y a lieu de présumer que la personne concernée ne le donnera
 pas ou
 lorsque la consultation de celle-ci entraîne un travail administratif disproportionné.
 
-7
-
-107.111
-
-Art. 21
-
-Intérêt privé prépondérant: données personnelles qui ne sont pas
+Art. 21 Intérêt privé prépondérant: données personnelles qui ne sont pas
 particulièrement dignes de protection (art. 29, al. 2 LIAM)
 1
 Si des données personnelles qui ne sont pas particulièrement dignes de protection sont touchées et ne peuvent être caviardées, l'autorité examine si des
@@ -324,17 +289,20 @@ Les personnes mentionnées dans les informations demandées sont consultées si 
 a
 
 quant au caractère particulièrement digne de protection des données personnelles ou
+
+7
 b
-quant à l'existence d'intérêts privés prépondérants.
 3
+
+107.111
+quant à l'existence d'intérêts privés prépondérants.
 Dans les autres cas, l'autorité peut renoncer à consulter ces personnes.
-Art. 22
-Notification informelle
+
+Art. 22 Notification informelle
 1
 L'accès à l'information peut être communiqué de façon informelle à la personne ayant fait la demande si celle-ci est seule à participer à la procédure et
 que sa demande est acceptée dans son intégralité.
-Art. 23
-Octroi de l'accès à des informations
+Art. 23 Octroi de l'accès à des informations
 1
 En règle générale, l'accès à l'information est octroyé sous forme numérique.
 2
@@ -348,30 +316,27 @@ L'autorité veille à la sécurité des données personnelles et des information
 lors de l'octroi de l'accès à celles-ci.
 
 2 Publicité des séances
-Art. 24
-Assemblées communales (art. 10, al. 2 LIAM)
+Art. 24 Assemblées communales (art. 10, al. 2 LIAM)
 1
 La personne qui désire faire des prises de vue ou de son lors d'une assemblée communale ou les retransmettre s'annonce auprès de la présidente ou du
 président de l'assemblée avant le début de la séance.
 2
 
 Les propositions concernant les prises de vues ou de son ou leur retransmission sont soumises à la décision de l'assemblée au début de la séance. Si l'assemblée les accepte, la présidente ou le président informe les personnes présentes de leurs droits.
-
-107.111
-
-8
-
 3
 
 Si l'assemblée autorise les prises de vue ou de son ou leur retransmission,
 les personnes opposées à l'enregistrement de leurs interventions ou de leurs
 votes sont tenues de le faire savoir avant d'intervenir ou de voter.
 
+107.111
+
+8
+
 3 Mesures de soutien dans les domaines des médias et de la
 formation politique
 3.1 Mesures de soutien aux médias
-Art. 25
-Agences de presse (art. 34c, al. 1, lit. a LIAM)
+Art. 25 Agences de presse (art. 34c, al. 1, lit. a LIAM)
 1
 Le canton peut, dans un contrat de prestations, accorder des subventions à
 l'exploitation à des institutions qui fournissent des prestations d'informations
@@ -390,8 +355,7 @@ et n'excèdent pas 100'000 francs par année et par institution.
 
 L'article 13c de la loi du 16 septembre 1992 sur les subventions cantonales
 (LCSu)2) s'applique au contrat de prestations conclu entre le canton et les institutions soutenant les médias.
-Art. 26
-Soutien de projets (art. 34c, al. 1, lit. b et c LIAM)
+Art. 26 Soutien de projets (art. 34c, al. 1, lit. b et c LIAM)
 1
 L'encouragement d'institutions qui soutiennent des médias ou des journalistes
 par le financement d'offres journalistiques nouvelles ou liées à un projet (art.
@@ -420,13 +384,15 @@ RSB 641.1
 
 107.111
 
-3.2 Mesures de promotion de la formation politique
-Art. 27
-Mesures de promotion (art. 34l LIAM)
+3.2 Mesures de promotion de la formation politique (art. 34l LIAM) *
+Art. 27 *
 1
-Le canton peut soutenir l'association «Forum politique Berne» pour ses activités dans le domaine de la formation politique au moyen de subventions annuelles à l'exploitation s'élevant au maximum à 20 pour cent du besoin de financement avéré.
+Le canton peut *
+a * soutenir l'association «Forum politique Berne» pour ses activités dans le
+domaine de la formation politique au moyen de subventions annuelles à
+l'exploitation s'élevant au maximum à 20 pour cent du besoin de financement avéré;
+b * soutenir l'association «Jugendparlament Kanton Bern» sur les plans thématique et logistique ainsi que financier conformément à l'alinéa 2.
 2
-
 Le soutien à d'autres institutions proposant des offres dans le domaine de la
 formation politique, en particulier auprès des jeunes, prend la forme de subventions à l'exploitation ou à des projets. Les montants n'excèdent pas 20'000
 francs par an et par institution dans les deux cas, les bénéficiaires devant fournir des prestations propres adéquates.
@@ -435,8 +401,7 @@ francs par an et par institution dans les deux cas, les bénéficiaires devant f
 Pour les contrats de prestations et les décisions de subventionnement, les articles 25, alinéa 3 et 26, alinéa 3 s'appliquent par analogie.
 
 4 Dispositions finales
-Art. 28
-Modification d'actes législatifs
+Art. 28 Modification d'actes législatifs
 1
 Les actes législatifs suivants sont modifiés:
 a
@@ -444,14 +409,11 @@ b
 c
 d
 e
-f
-
 3)
 4)
 5)
 6)
 7)
-8)
 
 ordonnance du 14 décembre 2005 sur la communication de données personnelles (OCDP)3),
 ordonnance du 13 mars 2013 sur la classification, la publication et l'archivage des documents relatifs aux affaires du Conseil-exécutif (ordonnance
@@ -462,33 +424,33 @@ ordonnance du 30 juin 2021 sur l'organisation et les tâches de la Direction
 de la santé, des affaires sociales et de l'intégration (ordonnance d'organisation DSSI, OO DSSI)6),
 ordonnance du 22 février 1995 fixant les émoluments de l'administration
 cantonale (ordonnance sur les émoluments; OEmo)7),
-ordonnance du 16 décembre 1998 sur les communes (OCo)8).
-
 RSB 152.041.1
 RSB 152.17
 RSB 152.211
 RSB 152.221.121
 RSB 154.21
-RSB 170.111
 
 107.111
+f
 
 10
 
-Art. 29
-Abrogation d'un acte législatif
+ordonnance du 16 décembre 1998 sur les communes (OCo)8).
+
+Art. 29 Abrogation d'un acte législatif
 1
 L'ordonnance du 26 octobre 1994 sur l'information du public (ordonnance sur
 l'information; OIn)9) est abrogée.
-Art. 30
-Entrée en vigueur
+Art. 30 Entrée en vigueur
 1
 La présente ordonnance entre en vigueur le 1er janvier 2024.
 
 Berne, le 15 novembre 2023
 
+8)
 9)
 
+RSB 170.111
 RSB 107.111
 
 Au nom du Conseil-exécutif,
@@ -502,9 +464,19 @@ le chancelier: Auer
 Tableau des modifications par date de décision
 Décision
 15.11.2023
+30.04.2025
+30.04.2025
+30.04.2025
+30.04.2025
+30.04.2025
 
 Entrée en vigueur
 01.01.2024
+01.06.2025
+01.06.2025
+01.06.2025
+01.06.2025
+01.06.2025
 
 Elément
 
@@ -513,10 +485,25 @@ Modification
 Référence ROB
 
 Texte législatif
+Titre 3.2
+Art. 27
+Art. 27 al. 1
+Art. 27 al. 1, a
+Art. 27 al. 1, b
 
 première version
+modifié
+titre modifié
+modifié
+introduit
+introduit
 
 23-075
+25-052
+25-052
+25-052
+25-052
+25-052
 
 107.111
 
@@ -528,16 +515,41 @@ Elément
 Décision
 
 Texte législatif
+Titre 3.2
+Art. 27
+Art. 27 al. 1
+Art. 27 al. 1, a
+Art. 27 al. 1, b
 
 15.11.2023
+30.04.2025
+30.04.2025
+30.04.2025
+30.04.2025
+30.04.2025
 
 Entrée en vigueur
 01.01.2024
+01.06.2025
+01.06.2025
+01.06.2025
+01.06.2025
+01.06.2025
 
 Modification
 
 Référence ROB
 
 première version
+modifié
+titre modifié
+modifié
+introduit
+introduit
 
 23-075
+25-052
+25-052
+25-052
+25-052
+25-052
