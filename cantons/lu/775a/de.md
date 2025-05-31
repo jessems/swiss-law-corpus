@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "775a"
 title: "Verordnung über den öffentlichen Verkehr"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211739/de"
+version: "2025-06-01"
+source: "https://www.lexfind.ch/tolv/253130/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11245"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 775a
 Verordnung
 über den öffentlichen Verkehr
 (öVV)
-vom 20. Oktober 2009 (Stand 1. Januar 2022)
+vom 20. Oktober 2009 (Stand 1. Juni 2025)
 
 Der Regierungsrat des Kantons Luzern,
 auf Antrag des Bau-, Umwelt- und Wirtschaftsdepartementes, *
@@ -228,8 +228,7 @@ b.
 wenn andere wichtige Gründe vorliegen.
 2
 Soweit die Vorschriften des Bundes nichts anderes bestimmen, findet für das Vergabeverfahren sinngemäss das kantonale Beschaffungsrecht Anwendung. Insbesondere sind
-die Vergabegrundsätze gemäss § 4 des Gesetzes über die öffentlichen Beschaffungen
-vom 19. Oktober 19981 zu den öffentlich-rechtlichen Verpflichtungen der Transportunternehmen sowie zum Arbeitsschutz, zu den Arbeitsbedingungen und zur Gleichbehandlung des Personals zu beachten.
+die Vergabegrundsätze gemäss den Artikeln 12 und 26 der Interkantonalen Vereinbarung über das öffentliche Beschaffungswesen (IVöB) vom 15. November 20191 zu beachten. *
 1
 
 3
@@ -238,7 +237,7 @@ Nach Möglichkeit sind die Ausschreibung sowie die Erteilung, Erneuerung, Änder
 oder Übertragung einer Konzession oder Bewilligung für die regelmässige und gewerbsmässige Personenbeförderung zeitlich und inhaltlich aufeinander abzustimmen.
 1
 
-SRL Nr. 733
+SRL Nr. 733b
 
 Nr. 775a
 
@@ -498,6 +497,7 @@ Ingress
 "Angebotsstufe N"
 § 9 Abs. 2
 § 9 Abs. 2, a.
+§ 10 Abs. 2
 § 16
 § 17 Abs. 3
 Anhang 1
@@ -572,12 +572,14 @@ G 2021-071
 
 19.10.2021
 19.10.2021
+15.04.2025
 30.04.2013
 19.10.2021
 23.08.2021
 
 01.12.2021
 01.12.2021
+01.06.2025
 01.06.2013
 01.12.2021
 01.01.2022
@@ -585,11 +587,13 @@ G 2021-071
 geändert
 geändert
 geändert
+geändert
 eingefügt
 eingefügt
 
 G 2021-071
 G 2021-071
+G 2025-042
 G 2013 187
 G 2021-071
 G 2021-058
@@ -640,10 +644,12 @@ Inkrafttreten
 19.10.2021
 19.10.2021
 19.10.2021
+15.04.2025
 
 01.12.2021
 01.12.2021
 01.12.2021
+01.06.2025
 
 Element
 Erlass
@@ -667,6 +673,7 @@ Anhang 1
 § 9 Abs. 2
 § 9 Abs. 2, a.
 § 17 Abs. 3
+§ 10 Abs. 2
 
 Änderung
 Erstfassung
@@ -709,10 +716,12 @@ G 2021-071
 geändert
 geändert
 eingefügt
+geändert
 
 G 2021-071
 G 2021-071
 G 2021-071
+G 2025-042
 
 Nr. 775a-A1
 
