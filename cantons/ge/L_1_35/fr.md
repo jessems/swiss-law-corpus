@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 35"
 title: "Loi générale sur les zones de développement"
 lang: "fr"
-version: "2025-03-24"
-source: "https://www.lexfind.ch/tolv/251579/fr"
+version: "2025-06-01"
+source: "https://www.lexfind.ch/tolv/253210/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31521"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE L 1 35: Loi générale sur les zones de développement(8) (LGZD)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 24 mars 2025
+Dernières modifications au 1er juin 2025
 
 Loi générale sur les zones de
 développement
@@ -43,8 +43,8 @@ b) des conditions particulières applicables au projet, conformément aux articl
 demandes portant sur des objets à édifier dans les périmètres de développement de la 5e zone
 résidentielle. L’article 59, alinéas 4 et 5, de la loi sur les constructions et les installations diverses, du 14
 avril 1988, est toutefois réservé.(51)
-2 En dérogation à l'alinéa 1, lettre a, le Conseil d'Etat peut, après consultation du Conseil administratif ou du
-maire de la commune, renoncer à l'établissement d'un plan localisé de quartier :
+2 En dérogation à l’alinéa 1, lettre a, le Conseil d’Etat peut, après consultation du conseil administratif de la
+commune, renoncer à l’établissement d’un plan localisé de quartier :(53)
 a) dans les périmètres de développement de la 5e zone résidentielle;
 b) en zone de développement affectée à de l'équipement public;
 c) dans les quartiers de développement déjà fortement urbanisés;
@@ -54,7 +54,7 @@ e) pour des projets de constructions ou installations conformes au 1 er prix d�
 d’architecture réalisé en application de la norme SIA applicable, sur la base d’un cahier des charges
 accepté par le département du territoire(49) (ci-après : département).
 3 Les conditions fixées par les autorisations de construire délivrées en application de l'alinéa précédent peuvent
-notamment fixer tout ou partie des éléments visés à l'article 3, alinéas 1 et 3, de la présente loi.(40)
+notamment fixer tout ou partie des éléments visés à l'article 3, alinéas 1 et 3, de la présente loi. (40)
 4 Sont réservées les dispositions de la loi du 23 juin 2011 relative à l’aménagement du quartier « Praille-AcaciasVernets », modifiant les limites de zones sur le territoire des Villes de Genève, Carouge et Lancy, dans le
 secteur dit le quartier « Praille-Acacias-Vernets », selon le plan N° 29712A, visé à l'article 1 de celle-ci.(31)
 Art. 2A(35) Indices de densité et indices d’utilisation du sol
@@ -149,7 +149,7 @@ espaces libres jouxtant l’implantation des bâtiments et compris à l’intér
 7 Est réputée de peu d’importance et constitutive d'un motif d'intérêt général ou technique au sens de l'alinéa 5,
 justifiant que le projet de construction s'écarte d'un plan localisé de quartier, la diminution du nombre de places
 de parcage pour tenir compte d’écarts des projets de construction par rapport au plan ou d’éventuelles
-modifications du règlement relatif aux places de stationnement sur fonds privés, du 17 mai 2023(53), en particulier
+modifications du règlement relatif aux places de stationnement sur fonds privés, du 17 mai 2023(54), en particulier
 des ratios de stationnement en matière de logements d’utilité publique, survenues postérieurement à l’adoption
 de ce plan.(40)
 Déclaration d’utilité publique
@@ -334,12 +334,12 @@ périmètre dans le cadre d’un processus de concertation avec ces derniers, le
 du quartier ainsi que les associations et la commune concernées. (40)
 Elaboration du projet de plan localisé de quartier par la commune
 2 Les communes peuvent également solliciter en tout temps du Conseil d’Etat l’adoption, la modification ou
-l’abrogation d’un plan localisé de quartier concernant leur territoire. A cet effet, le Conseil administratif, le maire,
-élabore, en liaison avec le département(49) et la commission d’urbanisme, un projet de plan localisé de quartier,
-dans le cadre d'un processus de concertation avec les particuliers intéressés à développer le périmètre, les
-habitants, propriétaires et voisins du quartier ainsi que les associations concernés. Sur préavis du Conseil
-municipal exprimé sous forme de résolution, le projet est transmis au Conseil d’Etat, lequel, après s’être assuré
-qu’il répond sur le plan formel aux exigences légales, est alors tenu d’engager la procédure prévue à l’article 6.(40)
+l’abrogation d’un plan localisé de quartier concernant leur territoire. A cet effet, le conseil administratif élabore,
+en liaison avec le département et la commission d’urbanisme, un projet de plan localisé de quartier, dans le
+cadre d’un processus de concertation avec les particuliers intéressés à développer le périmètre, les habitants,
+propriétaires et voisins du quartier ainsi que les associations concernées. Sur préavis du conseil municipal
+exprimé sous forme de résolution, le projet est transmis au Conseil d’Etat, lequel, après s’être assuré qu’il
+répond sur le plan formel aux exigences légales, est alors tenu d’engager la procédure prévue à l’article 6. (53)
 Proposition du Grand Conseil
 3 Lorsque le Grand Conseil le demande par voie de motion, le département (49) met au point un projet de plan
 localisé de quartier, conformément à l’alinéa 1 et en liaison avec les propriétaires concernés. Dans un délai de
@@ -366,7 +366,7 @@ Observations
 3 Pendant la durée de l’enquête publique, chacun peut prendre connaissance du projet à la mairie ou au
 département(49) et adresser à ce dernier ses observations.(45)
 Préavis communal
-4 Simultanément à l’ouverture de l’enquête publique, le département (49) transmet à la commune le projet de plan
+4 Simultanément à l’ouverture de l’enquête publique, le département(49) transmet à la commune le projet de plan
 pour qu’il soit porté à l’ordre du jour du Conseil municipal. A l’issue de l’enquête, le département (49) transmet en
 principe dans un délai de 60 jours, à la commune les observations reçues. L’autorité municipale doit
 communiquer son préavis dans un délai de 45 jours à compter de la réception des observations. Son silence
@@ -415,7 +415,7 @@ Recours
 l’aménagement du territoire, du 4 juin 1987.(45)
 Concours avec une modification du régime des zones
 13 Lorsqu’une modification des limites de zones est mise à l’enquête publique en vertu de l’article 16 de la loi
-d’application de la loi fédérale sur l’aménagement du territoire, du 4 juin 1987, le département (49) peut mettre
+d’application de la loi fédérale sur l’aménagement du territoire, du 4 juin 1987, le département(49) peut mettre
 simultanément, ou sitôt après, à l’enquête publique un projet de plan localisé de quartier portant sur un périmètre
 situé à l’intérieur de la nouvelle zone à créer; il peut procéder de même pour solliciter le préavis de la commune
 et ouvrir la procédure d’opposition. Dans cette hypothèse, le Conseil d’Etat ne peut toutefois pas approuver le
@@ -428,8 +428,8 @@ réservé.(45)
 Effets généraux
 15 Le plan localisé de quartier ne comporte pour l’Etat et les communes aucune obligation d’exécuter les travaux
 prévus.(45)
-16 Le plan fait règle tant qu’il n’a pas été abrogé ou modifié par une décision subséquente du Conseil d’Etat. (45)
-Art. 6A(54) Déclaration d’utilité publique
+16 Le plan fait règle tant qu’il n’a pas été abrogé ou modifié par une décision subséquente du Conseil d’Etat.(45)
+Art. 6A(55) Déclaration d’utilité publique
 L’édification de logements au sens des articles 4A ou 4B de la présente loi ou en zone de développement 4B
 est déclarée d’utilité publique au sens de l’article 3, alinéa 1, lettre b, de la loi sur l’expropriation pour cause
 d’utilité publique, du 10 juin 1933. La déclaration d’utilité publique s’applique uniquement à la levée des
@@ -470,7 +470,7 @@ sur les constructions et les installations diverses, du 14 avril 1988, sont appl
 cette zone, dont les limites sont fixées par le plan ci-annexé, qui est déposé aux Archives d’Etat de Genève(34).
 Art. 12(20) Disposition transitoire(a)
 1 (40)
-2 L’article 3, alinéa 8, de la présente loi est applicable aux plans localisés de quartier adoptés après le 1er janvier
+2 L’article 3, alinéa 8, de la présente loi est applicable aux plans localisés de quartier adoptés après le 1 er janvier
 
 1980.(40)
 3 Dans les zones de développement 2 et 3, la surélévation d’immeubles en vue de permettre la construction de
@@ -496,11 +496,13 @@ Modification du 28 août 2020
 8 L'article 4A ne s'applique pas aux demandes en autorisation de construire déposées avant l'entrée en vigueur
 de la présente modification.(50)
 Modification du 1er octobre 2020
-9 L’article 2, alinéa 1, lettre b, dans sa teneur du 1 er octobre 2020 s’applique aux demandes d’autorisation
-déposées après son entrée en vigueur.(51)
+
 Source SILGENEVE PUBLIC, 8
 
 rsGE L 1 35: Loi générale sur les zones de développement(8) (LGZD)
+9 L’article 2, alinéa 1, lettre b, dans sa teneur du 1 er octobre 2020 s’applique aux demandes d’autorisation
+
+déposées après son entrée en vigueur.(51)
 
 RSG
 L 1 35
@@ -557,7 +559,6 @@ n.t. : 3/3, 3/11, 3/12
 5A/2, 5A/3, 6/2, 6/3, 6/4, 6/5, 6/12, 7)
 34. n.t. : rectification selon 7C/1, B 2 05
 (11/2)
-35. n. : 2A; n.t. : 3/3 phr. 1; a. : 3/5
 
 Date
 d'adoption
@@ -652,13 +653,10 @@ vigueur
 04.03.2013
 
 04.03.2013
-
-16.05.2013
-
-15.03.2014
 Source SILGENEVE PUBLIC, 9
 
 rsGE L 1 35: Loi générale sur les zones de développement(8) (LGZD)
+35. n. : 2A; n.t. : 3/3 phr. 1; a. : 3/5
 36. n.t. : rectification selon 7C/1, B 2 05
 (12/2)
 37. n. : 9/2, 9/3, 9/4, 12/4;
@@ -699,16 +697,19 @@ n.t. : 6/4, 6/5, 6/6, 6/11
 50. n. : 12/8; n.t. : 4A
 51. n. : 12/9; n.t. : 2/1b
 52. n.t. : 4A/2
-53. n.t. : rectification selon 7C/1, B 2 05 (3/7)
-54. n.t. : 6A
-55. n.t. : 5/1b phr. 1
+53. n.t. : 2/2 phr. 1, 5A/2
+54. n.t. : rectification selon 7C/1, B 2 05 (3/7)
+55. n.t. : 6A
+56. n.t. : 5/1b phr. 1
 b. annulation de la loi 13036
 (ad 5/1b phr. 1)
 (Arrêt de la chambre constitutionnelle
 de la Cour de justice ACST/16/2025)
 
+16.05.2013
 11.11.2013
 
+15.03.2014
 11.11.2013
 
 14.03.2014
@@ -758,6 +759,7 @@ de la Cour de justice ACST/16/2025)
 28.08.2020
 01.10.2020
 20.05.2022
+03.03.2023
 24.05.2023
 21.03.2024
 30.08.2024
@@ -766,6 +768,7 @@ de la Cour de justice ACST/16/2025)
 01.01.2021
 28.11.2020
 20.08.2022
+01.06.2025
 24.05.2023
 01.06.2024
 02.11.2024
