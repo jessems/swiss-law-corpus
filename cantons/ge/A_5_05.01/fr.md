@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 5 05.01"
 title: "Règlement d’application de la loi sur l’exercice des droits politiques"
 lang: "fr"
-version: "2025-02-19"
-source: "https://www.lexfind.ch/tolv/251040/fr"
+version: "2025-06-01"
+source: "https://www.lexfind.ch/tolv/253224/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31194"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE A 5 05.01: Règlement d’application de la loi sur l’exercice des droits
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 19 février 2025
+Dernières modifications au 1er juin 2025
 
 Règlement d’application de la loi
 sur l’exercice des droits
@@ -202,7 +202,7 @@ minimum :
 a) un bilan;
 b) un compte de fonctionnement;
 c) une liste exhaustive des donateurs;
-d) une attestation de conformité établie par le mandataire, sous réserve de l’alinéa 4, lettre c. (38)
+d) une attestation de conformité établie par le mandataire, sous réserve de l’alinéa 4, lettre c.(38)
 3 Le bilan comprend au minimum les rubriques figurant dans l’annexe 1. Le compte de fonctionnement
 comprend au minimum les rubriques figurant dans l’annexe 2. Les frais politiques comprennent toutes les
 charges directement imputables à une activité politique.
@@ -349,11 +349,12 @@ de fonctionner plus d’une fois par année, qu’ils aient été convoqués par
 Dispense sur demande
 3 Peuvent être dispensés de la fonction de juré, sur leur demande écrite, les électeurs qui justifient d’un
 empêchement majeur. Les dispenses sont accordées, selon les possibilités, par le président ou par le service.
-Exemption d’office
-4 Sont exemptés d’office de la fonction de juré les électeurs âgés de plus de 65 ans, les députés aux Chambres
-fédérales, les membres du Grand Conseil, les conseillers d’Etat, les magistrats du pouvoir judiciaire, à
-l’exception des juges prud’hommes, les membres des Conseils administratifs, les maires, les adjoints et les
-ecclésiastiques, ainsi que les électeurs en service public à la date des opérations électorales.
+Exemption d'office
+4 Sont exemptés d’office de la fonction de juré les électrices et électeurs âgés de plus de 65 ans, les députées
+et députés aux Chambres fédérales, les membres du Grand Conseil, les conseillères et conseillers d’Etat, les
+magistrates et magistrats du pouvoir judiciaire, à l’exception des juges prud’hommes, les membres des Conseils
+administratifs et les ecclésiastiques, ainsi que les électrices et électeurs en service public à la date des
+opérations électorales.(42)
 Art. 13
 Délégués désignés par le service(9)
 1 Le service peut, dans des cas exceptionnels, désigner des délégués chargés de procéder aux opérations de
@@ -388,12 +389,11 @@ il ne soit porté atteinte au secret du vote.
 certain nombre de votes de contrôle qui sont affectés à un arrondissement électoral supplémentaire appelé
 « urne de contrôle ».
 4 Il est possible de voter par voie électronique jusqu’au samedi midi précédant immédiatement le scrutin.
-Art. 14D(12) Dépouillement de l’urne électronique
 Source SILGENEVE PUBLIC, 6
 
 rsGE A 5 05.01: Règlement d’application de la loi sur l’exercice des droits politiques (REDP)
+Art. 14D(12) Dépouillement de l’urne électronique
 1 Le dépouillement de l’urne électronique ne peut avoir lieu que le dimanche, après l’expiration du délai pour
-
 voter par la voie électronique.
 2 Le dépouillement de l’urne électronique est rendu impossible sans les clés de chiffrement.
 3 Une délégation de la commission électorale centrale assiste au dépouillement de l’urne électronique.
@@ -451,12 +451,11 @@ Chapitre VIII
 Composition et impression des bulletins
 
 Art. 18(23)
-Art. 19(23) Bulletins électoraux
 Source SILGENEVE PUBLIC, 7
 
 rsGE A 5 05.01: Règlement d’application de la loi sur l’exercice des droits politiques (REDP)
+Art. 19(23) Bulletins électoraux
 1 Les bulletins électoraux des partis, associations ou groupements sont imprimés conformément aux directives
-
 relatives à l’impression des bulletins électoraux éditées par le service à chaque élection et figurant dans le
 dossier de dépôt des candidatures.
 2 Les bulletins doivent figurer sur un papier identique à celui du bulletin officiel, présenter la même composition
@@ -515,18 +514,18 @@ Art. 24
 Local de vote
 1 L’électeur se rend au local de vote de l’arrondissement de son domicile politique.
 Isoloirs
-2 Des isoloirs sont à disposition des électeurs.(23)
+2 Des isoloirs sont à disposition des électeurs. (23)
 Carte de vote
 3 L'électeur n'obtient l'accès à l'urne pour y déposer son ou ses enveloppes de vote contenant son ou ses
-bulletins que contre remise de sa carte de vote dûment signée ou de son duplicata. (20)
+bulletins que contre remise de sa carte de vote dûment signée ou de son duplicata.(20)
 Contrôle de l’urne
-4 Un juré électoral contrôle que l'électeur ne dépose qu'une enveloppe par élection ou votation dans l'urne.(20)
+4 Un juré électoral contrôle que l'électeur ne dépose qu'une enveloppe par élection ou votation dans l'urne. (20)
 Réclamations
 5 Les réclamations des électeurs sont consignées sur une formule spécialement réservée à cet usage.
-Dépôt d'un vote par un tiers
 Source SILGENEVE PUBLIC, 8
 
 rsGE A 5 05.01: Règlement d’application de la loi sur l’exercice des droits politiques (REDP)
+Dépôt d'un vote par un tiers
 6 Un électeur ne peut pas déposer le vote d'un tiers au local de vote. (20)
 
 Section 4(21)
@@ -695,11 +694,11 @@ a) élection du Grand Conseil
 10 000 francs
 b) élections des magistrats du pouvoir judiciaire
 1 000 francs
-c) élections des conseillers municipaux de la
-2 000 francs(26)
-Ville de Genève
-d) élections des conseillers municipaux dans les
-autres communes :
+c) élections des membres du Conseil municipal
+2 000 francs(42)
+de la Ville de Genève
+d) élections des membres du Conseil municipal
+dans les autres communes :(42)
 1° communes jusqu’à 500 électeurs
 100 francs
 2° communes de 501 à 1 000 électeurs
@@ -723,7 +722,7 @@ Expédition (art. 62, al. 2, de la loi)
 2 Pour les votations et élections communales ou spéciales, le service ou les prestataires désignés par ce dernier
 facturent les frais de mise sous pli pour un montant de 250 francs jusqu'à 500 électeurs, puis de 250 francs par
 tranche supplémentaire de 500 électeurs. Les frais relatifs à l’acheminement postal et au retour des votes ne
-sont pas compris dans ce montant et sont facturés au prix coûtant directement par la poste.(20)
+sont pas compris dans ce montant et sont facturés au prix coûtant directement par la poste. (20)
 Impression et matériel électoral (art. 62, al. 2, de la loi)
 3 Pour les votations et élections communales ou spéciales, les frais d’impression ou de fourniture de matériel
 électoral sont facturés par le service au prix coûtant.
@@ -801,8 +800,6 @@ Bardonnex
 Bellevue
 Bernex
 Carouge
-Cartigny
-Céligny
 
 Gy
 Hermance
@@ -812,11 +809,11 @@ Meinier
 Meyrin
 Onex
 Perly-Certoux
-Plan-les-Ouates
-Pregny-Chambésy
 Source SILGENEVE PUBLIC, 12
 
 rsGE A 5 05.01: Règlement d’application de la loi sur l’exercice des droits politiques (REDP)
+Cartigny
+Céligny
 Chêne-Bougeries
 Chêne-Bourg
 Choulex
@@ -832,6 +829,8 @@ Grand-Saconnex
 
 ANNEXE 5
 
+Plan-les-Ouates
+Pregny-Chambésy
 Presinge
 Puplinge
 Russin
@@ -908,39 +907,33 @@ l'aboutissement d'une initiative populaire communale ou d'un référendum commun
 
 Communes
 Aire-la-Ville
-Anières
-Avully
-Avusy
 
 Nombre
 d’électeurs
 891
-1 696
-1 277
-1 110
 
 Pourcentage
-10%
-10%
-10%
 10%
 
 Nombre de
 signatures
 89
-169
-127
-111
 Source SILGENEVE PUBLIC, 13
 
 rsGE A 5 05.01: Règlement d’application de la loi sur l’exercice des droits politiques (REDP)
 Communes
+Anières
+Avully
+Avusy
 Bardonnex
 Bellevue
 Bernex
 
 Nombre
 d’électeurs
+1 696
+1 277
+1 110
 1 824
 2 495
 7 989
@@ -1033,17 +1026,14 @@ Thônex
 
 Troinex
 Vandœuvres
-Vernier
 
 2 246
 1 978
-25 246
-
-Versoix
-
-8 502
 
 Pourcentage
+10%
+10%
+10%
 10%
 10%
 5%, mais au
@@ -1096,13 +1086,12 @@ minimum 300
 minimum 300
 10%
 10%
-5%, mais au
-minimum 300
-5%, mais au
-minimum 300
 
 Nombre de
 signatures
+169
+127
+111
 182
 249
 399
@@ -1142,28 +1131,41 @@ signatures
 574
 224
 197
-1 262
-425
 Source SILGENEVE PUBLIC, 14
 
 rsGE A 5 05.01: Règlement d’application de la loi sur l’exercice des droits politiques (REDP)
 Communes
-Veyrier
-
-ANNEXE 6
+Vernier
 
 Nombre
 d’électeurs
+25 246
+
+Versoix
+
+8 502
+
+Veyrier
+
 8 422
+
+ANNEXE 6
 
 Pourcentage
 
 Nombre de
 signatures
-421
+1 262
 
 5%, mais au
 minimum 300
+5%, mais au
+minimum 300
+5%, mais au
+minimum 300
+
+425
+421
 
 (13)
 
@@ -1213,9 +1215,6 @@ Meyrin
 Onex
 Perly-Certoux
 Plan-les-Ouates
-PregnyChambésy
-Presinge
-Puplinge
 
 Totaux
 
@@ -1304,7 +1303,6 @@ Totaux
 3 x 21
 1 x 21
 1 x 21
-1 x 21
 
 21
 21
@@ -1321,7 +1319,6 @@ Totaux
 21
 84
 63
-21
 21
 21
 
@@ -1342,7 +1339,6 @@ Totaux
 63
 0
 0
-0
 
 21
 21
@@ -1361,19 +1357,6 @@ Totaux
 126
 21
 21
-21
-
-1 x 21
-1 x 21
-
-21
-21
-
-0
-0
-
-21
-21
 Source SILGENEVE PUBLIC, 15
 
 rsGE A 5 05.01: Règlement d’application de la loi sur l’exercice des droits politiques (REDP)
@@ -1388,6 +1371,9 @@ temporaires en
 grappes
 
 Communes
+PregnyChambésy
+Presinge
+Puplinge
 Russin
 Satigny
 Soral
@@ -1400,6 +1386,18 @@ Veyrier
 
 RSG
 
+Totaux
+
+1 x 21
+
+21
+
+0
+
+21
+
+1 x 21
+1 x 21
 1 x 21
 1 x 21
 1 x 21
@@ -1413,6 +1411,8 @@ RSG
 21
 21
 21
+21
+21
 42
 21
 21
@@ -1421,47 +1421,8 @@ RSG
 21
 1 878
 
-Intitulé
-
-A 5 05.01 R d’application de la loi sur
-l’exercice des droits politiques
-Modifications et commentaire :
-1. n.t. : 8
-2. n.t. : 7/1, 20/3, 21/1
-3. n.t. : 7/2
-4. n. : 33/4
-5. n.t. : 3/1, 15/1, 17/2, 17/3, 22, 25/1
-6. n. : chap. IVA, 8A, 8B, 8C, 8D, 8E
-7. n.t. : rectification selon 7C/1, B 2 05 (1/1,
-4/1, 5/1, 9 phr. 1, 10 phr. 1, 11/1, 11/1b,
-13 (note), 13/2, 16/2, 33/1, 33/4)
-8. n. : (d. : 19/2 >> 19/3) 19/2;
-n.t. : 9/b, 10/b, 19/1
-9. n.t. : 2/1, 4/1, 4/2, 5/1, 7/1, 9 phr. 1,
-10 phr. 1, 11/1 phr. 1, 11/1b, 13 (note),
-16/2, 20/3, 33/4;
-a. : 1/2
-10. n.t. : rectification selon 7C/1, B 2 05 (1,
-13/2, 33/1)
-11. n. : 4A, 4B, 4C, 4D, 36, annexes;
-n.t. : chap. III
-12. n. : 3A, 3B, section 1 du chap. VI,
-section 2 du chap. VI, 14A, 14B, 14C,
-14D, section 4 du chap. IX, 24A, (d. : 25
->> 25A) 25, 26A, 26B, annexe 4;
-n.t. : 3, 7/1, 11/1, 16, 19/1, 32, 33;
-a. : 8
-13. n. : 3C, 10A, 10B, annexe 5, annexe 6;
-n.t. : 7/1, 10 (note);
-a. : 10/c, 10/d, 10/e, 10/f
-14. n.t. : 16, 17/3
-15. n.t. : rectification selon 7C/1, B 2 05
-(33/1 (sous-note))
-16. n.t. : annexe 4
-17. n.t. : annexe 5
-
-Totaux
-
+0
+0
 0
 0
 0
@@ -1473,6 +1434,8 @@ Totaux
 0
 1 161
 
+21
+21
 21
 21
 21
@@ -1535,19 +1498,51 @@ vigueur
 01.06.2013
 
 24.04.2013
-09.07.2013
 
 01.06.2013
-09.07.2013
 
-24.07.2013
-12.02.2014
+Intitulé
 
-01.09.2013
-15.02.2014
+A 5 05.01 R d’application de la loi sur
+l’exercice des droits politiques
+Modifications et commentaire :
+1. n.t. : 8
+2. n.t. : 7/1, 20/3, 21/1
+3. n.t. : 7/2
+4. n. : 33/4
+5. n.t. : 3/1, 15/1, 17/2, 17/3, 22, 25/1
+6. n. : chap. IVA, 8A, 8B, 8C, 8D, 8E
+7. n.t. : rectification selon 7C/1, B 2 05 (1/1,
+4/1, 5/1, 9 phr. 1, 10 phr. 1, 11/1, 11/1b,
+13 (note), 13/2, 16/2, 33/1, 33/4)
+8. n. : (d. : 19/2 >> 19/3) 19/2;
+n.t. : 9/b, 10/b, 19/1
+9. n.t. : 2/1, 4/1, 4/2, 5/1, 7/1, 9 phr. 1,
+10 phr. 1, 11/1 phr. 1, 11/1b, 13 (note),
+16/2, 20/3, 33/4;
+a. : 1/2
+10. n.t. : rectification selon 7C/1, B 2 05 (1,
+13/2, 33/1)
+11. n. : 4A, 4B, 4C, 4D, 36, annexes;
+n.t. : chap. III
+12. n. : 3A, 3B, section 1 du chap. VI,
+section 2 du chap. VI, 14A, 14B, 14C,
+14D, section 4 du chap. IX, 24A, (d. : 25
+>> 25A) 25, 26A, 26B, annexe 4;
+n.t. : 3, 7/1, 11/1, 16, 19/1, 32, 33;
+a. : 8
+13. n. : 3C, 10A, 10B, annexe 5, annexe 6;
+n.t. : 7/1, 10 (note);
+a. : 10/c, 10/d, 10/e, 10/f
+14. n.t. : 16, 17/3
+
 Source SILGENEVE PUBLIC, 16
 
 rsGE A 5 05.01: Règlement d’application de la loi sur l’exercice des droits politiques (REDP)
+15. n.t. : rectification selon 7C/1, B 2 05
+(33/1 (sous-note))
+16. n.t. : annexe 4
+17. n.t. : annexe 5
 18. n.t. : rectification selon 7C/1, B 2 05 (2/1)
 19. n.t. : annexe 4
 20. n. : 3D, 4/4, 4/5, (d. : 7/2 >> 7/3) 7/2,
@@ -1596,11 +1591,20 @@ phr. 1, annexe 2, annexe 3, annexe 5
 39. n.t. : annexe 5
 40. n.t. : annexe 5
 41. n.t. : annexe 5
+42. n.t. : 12/4, 32/1c, 32/1d phr. 1
 
+09.07.2013
+
+09.07.2013
+
+24.07.2013
+12.02.2014
 15.05.2014
 11.06.2014
 03.09.2014
 
+01.09.2013
+15.02.2014
 15.05.2014
 01.09.2014
 06.09.2014
@@ -1661,9 +1665,11 @@ phr. 1, annexe 2, annexe 3, annexe 5
 07.02.2024
 20.03.2024
 12.02.2025
+21.05.2025
 
 14.02.2024
 23.03.2024
 19.02.2025
+01.06.2025
 
 Source SILGENEVE PUBLIC, 17
