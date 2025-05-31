@@ -4,8 +4,8 @@ sr: "0.631.252.512"
 eli: "https://fedlex.data.admin.ch/eli/cc/1978/1281_1281_1281"
 title: "Zollabkommen vom 14. November 1975 über den internationalen Warentransport mit Carnets TIR (TIR-Abkommen) (mit Anlagen)"
 lang: "de"
-version: "2024-10-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/1281_1281_1281/20241018/de/xml/fedlex-data-admin-ch-eli-cc-1978-1281_1281_1281-20241018-de-xml-2.xml"
+version: "2025-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/1281_1281_1281/20250601/de/xml/fedlex-data-admin-ch-eli-cc-1978-1281_1281_1281-20250601-de-xml-7.xml"
 format: "akn"
 ---
 
@@ -21,7 +21,7 @@ Zollabkommen über den internationalen <br>Warentransport mit Carnets TIR
 
 Abgeschlossen in Genf am 14. November 1975 <br>Von der Bundesversammlung genehmigt am 27. September 1977[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 3. Februar 1978 <br>In Kraft getreten für die Schweiz am 3. August 1978
 
-(Stand am 18. Oktober 2024)
+(Stand am 1. Juni 2025)
 
 Die Vertragsparteien,
 
@@ -687,13 +687,13 @@ Schutzdecke aus mehreren Stücken zusammengenäht
 
 [Bild]
 
-*Zeichnung* 3
+*Zeichnung 3*
 
 Schutzdecke aus mehreren Stücken zusammengenäht
 
 [Bild]
 
-*Zeichnung* 4
+*Zeichnung* *4*
 
 Ausbesserung der Schutzdecke
 
@@ -701,13 +701,13 @@ Ausbesserung der Schutzdecke
 
 - *) Die von innen sichtbaren Nähfäden müssen sich farblich von den von aussen sichtbaren Nähfäden und von der Schutzdecke unterscheiden.
 
-*Zeichnung* 5
+*Zeichnung* *5*
 
 Muster einer Zwinge
 
 [Bild]
 
-*Zeichnung* 6
+*Zeichnung* *6*
 
 Beispiel eines Schutzdeckenverschlusssystem
 
@@ -770,7 +770,7 @@ Allgemeines
 
 3. Die Zulassungsbescheinigung (Verschlussanerkenntnis) ist im Strassenfahrzeug mitzuführen.
 
-4. Die Strassenfahrzeuge sind alle zwei Jahre den zuständigen Behörden des Landes, in dem das Fahrzeug zum Verkehr zugelassen ist, oder bei nicht zulassungspflichtigen Fahrzeugen – des Landes, in dem der Eigentümer oder der Benutzer seinen Sitz hat, zur Überprüfung und etwaigen Erneuerung der Zulassung vorzuführen.
+4. Die Strassenfahrzeuge sind alle drei Jahre den zuständigen Behörden des Landes, in dem das Fahrzeug zum Verkehr zugelassen ist, oder bei nicht zulassungspflichtigen Fahrzeugen – des Landes, in dem der Eigentümer oder der Benutzer seinen Sitz hat, zur Überprüfung und etwaigen Erneuerung der Zulassung vorzuführen.
 
 5. Entspricht ein Strassenfahrzeug nicht mehr den für seine Zulassung vorgeschriebenen technischen Bedingungen, so muss es, bevor es erneut zum Warentransport mit Carnets TIR verwendet werden kann, wieder in den Zustand versetzt werden, der für seine Zulassung massgebend war, damit es den technischen Bedingungen wieder entspricht.
 
@@ -790,7 +790,7 @@ Verfahren für die Zulassung nach dem Konstruktionstyp (Serienherstellung)
 
 11. Dem Antrag sind Zeichnungen und eine detaillierte Konstruktionsbeschreibung des zuzulassenden Strassenfahrzeugtyps beizufügen.
 
-12. Der Hersteller muss sich schriftlich verpflichten,
+12. Der Hersteller muss sich schriftlich verpflichten:
 
 - a) der zuständigen Behörde die Strassenfahrzeuge des betreffenden Typs, die sie prüfen möchte, vorzuführen;
 - b) der zuständigen Behörde während der Herstellung der Serie des betreffenden Typs jederzeit die Prüfung weiterer Einheiten zu gestatten;
@@ -806,7 +806,7 @@ Verfahren für die Zulassung nach dem Konstruktionstyp (Serienherstellung)
 
 16. Die zuständige Behörde trifft die erforderlichen Massnahmen, damit für jedes hergestellte Fahrzeug der zugelassenen Bauart eine von ihr ordnungsgemäss bestätigte Zulassungsbescheinigung (Verschlussanerkenntnis) ausgegeben wird.
 
-17. Der Inhaber der Zulassungsbescheinigung (Verschlussanerkenntnis) muss, ehe das Fahrzeug für den Warentransport mit Carnets TIR benutzt wird, die Zulassungsbescheinigung (Verschlussanerkenntnis) erforderlichenfalls ergänzen
+17. Der Inhaber der Zulassungsbescheinigung (Verschlussanerkenntnis) muss, ehe das Fahrzeug für den Warentransport mit Carnets TIR benutzt wird, die Zulassungsbescheinigung (Verschlussanerkenntnis) erforderlichenfalls ergänzen:
 
 - – durch Angabe des amtlichen Kennzeichens des Fahrzeugs (Nr. 1) oder
 - – bei nicht zulassungspflichtigen Fahrzeugen durch Angabe seines Namens und seiner Geschäftsadresse (Nr. 8).
@@ -880,7 +880,7 @@ Dieser Artikel schliesst nicht das Recht aus, die Waren stichprobenweise zu kont
 
 0.6.2 Nach diesem Absatz können die Zollbehörden einer Vertragspartei mehrere Verbände ermächtigen, wobei jeder Verband für die Verbindlichkeiten aus durchgeführten Transporten mit Carnets haftet, die er ausgegeben hat oder die die mit ihm in Verbindung stehenden Verbände ausgegeben haben.
 
-0.6.2<sup>bis-1</sup> Die Beziehungen zwischen einer internationalen Organisation und ihren Mitgliedsverbänden sind in schriftlichen Vereinbarungen über die Funktionsweise des internationalen Bürgschaftssystems festzulegen.
+0.6.2<sup>bis-1</sup> Die Beziehungen zwischen einer internationalen Organisation und ihren Mitgliedsverbänden sind in schriftlichen Vereinbarungen über die Funktionsweise des internationalen Bürgschaftssystems festzulegen. Die Vereinbarungen können ausser im Falle eines früheren Widerrufs einer der in Artikel 6 Absätze 1 und 2<sup>bis</sup> genannten Zulassungen von jeder Vertragspartei mit einer Frist von mindestens sechs (6) Monaten gekündigt werden.
 
 0.6.2<sup>bis-2</sup> Die Zulassung nach Artikel 6 Absatz 2<sup>bis</sup> wird in einer schriftlichen Vereinbarung zwischen der Wirtschaftskommission für Europa und der internationalen Organisation festgehalten. In der Vereinbarung wird festgelegt, dass die internationale Organisation die einschlägigen Bestimmungen des Übereinkommens erfüllt, die Zuständigkeiten der Vertragsparteien des Abkommens erfüllt, die Zuständigkeiten der Vertragsparteien des Abkommens achtet und die Beschlüsse des Verwaltungsausschusses und die Ersuchen der TIR-Kontrollkommission befolgt. Mit der Unterzeichnung der Vereinbarung bestätigt die internationale Organisation, dass sie die mit der Zulassung verbundenen Verantwortlichkeiten annimmt. Die Vereinbarung gilt auch für die in Anlage 8 Artikel 10 Buchstabe b) genannten Verantwortlichkeiten der internationalen Organisation, sofern die zentrale Durchführung des Drucks der Carnets TIR und ihrer Verteilung von der genannten internationalen Organisation wahrgenommen wird. Die Vereinbarung wird vom Verwaltungsausschuss verabschiedet.
 
@@ -1140,6 +1140,10 @@ Um nach zufrieden stellender Instandsetzung des Fahrzeugs einen Vermerk über fe
 8.9.2 Tritt ein Mitglied der TIR-Kontrollkommission vor Ablauf seiner Amtszeit zurück, kann der TIR-Verwaltungsausschuss ein Ersatzmitglied wählen. In diesem Fall bleibt das gewählte Mitglied lediglich für die noch verbleibende Amtszeit seines Vorgängers im Amt. Ist ein Mitglied der TIR-Kontrollkommission aus anderen, von einem Rücktritt unabhängigen Gründen nicht in der Lage, seine Amtszeit zu beenden, sollte die nationale Verwaltung des betreffenden Mitglieds dies der TIR-Kontrollkommission und dem TIR-Sekretariat schriftlich mitteilen. In diesem Fall kann der Verwaltungsausschuss für die noch verbleibende Amtszeit ein Ersatzmitglied wählen.
 
 8.10 b Die in der Erläuterung zu Artikel 6 Absatz 2<sup>bis</sup> genannte Vereinbarung gilt auch für die unter Buchstabe b) genannten Verantwortlichkeiten der internationalen Organisation, sofern die zentrale Durchführung des Drucks der Carnets TIR und ihrer Verteilung von der genannten internationalen Organisation wahrgenommen werden.
+
+8.10 e Im Falle von Streitigkeiten zwischen der internationalen Organisation, einem nationalen Verband, einer oder mehreren Zollverwaltungen oder zuständigen Behörden der betreffenden Vertragsparteien, die sich auf das Funktionieren der Bürgschaftskette auswirken und zur Beendigung einer der Vereinbarungen zwischen den betreffenden Vertragsparteien führen könnten, unterrichten diese einander unverzüglich. Die Vertragsparteien leiten Verhandlungen zur Beilegung der Streitigkeiten ein, um für eine ununterbrochene Bürgschaftskette im betreffenden Zollgebiet zu sorgen.
+
+Jede Vertragspartei kann die TIR-Kontrollkommission jederzeit offiziell mit den Streitigkeiten befassen und sie um Hilfe bei deren Beilegung ersuchen.
 
 8.13.1.1 Finanzielle Regelungen
 
@@ -2046,7 +2050,7 @@ Geltungsbereich am 18. Oktober 2024
 | Insel Man | 8. Oktober | 1982 | 8. April | 1983 |
 | Jersey | 8. Oktober | 1982 | 8. April | 1983 |
 | Zypern | 7. August | 1981 B | 7. Februar | 1982 |
-| * Vorbehalte und Erklärungen.** Einwendungen.Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht, mit Ausnahme der Vorbehalte und Erklärungen der Schweiz. <br>Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des <br>Nations Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, <br>3003 Bern, bezogen werden.<sup>a</sup> Das Übereinkommen gilt nicht für Hong Kong und Macao. |  |  |  |  |
+| * Vorbehalte und Erklärungen.** Einwendungen.Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht, mit Ausnahme der Vorbehalte und Erklärungen der Schweiz. <br>Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Das Übereinkommen gilt nicht für Hong Kong und Macao. |  |  |  |  |
 
 [^1]: AS 1978 1280
 [^2]: Ausdruck gemäss der vom BR am 8. März 2002 genehmigten Änd., in Kraft getreten für die Schweiz am 12. Mai 2002 (AS 2003 915).
@@ -2113,7 +2117,7 @@ Geltungsbereich am 18. Oktober 2024
 [^63]: Eingefügt durch Änd. vom 6. Febr. 2020, in Kraft getreten für die Schweiz am 25. Mai 2021 (AS 2021 328).
 [^64]: Fassung gemäss Änd. vom 6. Febr. 2020, in Kraft getreten für die Schweiz am 25. Mai 2021 (AS 2021 328).
 [^65]: In der SR nicht publiziert. Siehe für seine Fassung die in der vorangehenden Fussn. 46 erwähnten Publikationen in der AS. Das Muster kann bei der Oberzolldirektion, Sektion Zollbefreiung und Transite, 3003 Bern bezogen werden.
-[^66]: In der SR nicht veröffentlicht (siehe AS 1997 881). Das Muster kann bezogen werden bei der Oberzolldirektion, Sektion Zollbefreiung und Transite, 3003 Bern.
+[^66]: Der Inhalt dieser Anlage wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann bezogen werden beim Bundesamt für Zoll und Grenzsicherheit BAZG, Freihandels- und Zollabkommen, 3003 Bern.
 [^67]: Siehe Zeichnung 1 dieser Anlage.
 [^68]: Hier sind die Buchstaben und Ziffern einzusetzen, die auf der Zulassungstafel anzubringen sind (siehe Anlage 7 Teil II Abs. 5 Bst. b zum Zollabkommen über den internationalen Warentransport mit Carnets TIR von 1975).
 [^69]: Hier sind die Buchstaben und Ziffern einzusetzen, die auf der Zulassungstafel anzubringen sind (siehe Anlage 7 Teil II Abs. 5 Bst. b zum Zollabkommen über den internationalen Warentransport mit Carnets TIR von 1975).
