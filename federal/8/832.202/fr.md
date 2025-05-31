@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/38_38_38"
 title: "Ordonnance du 20 décembre 1982 sur l'assurance-accidents (OLAA)"
 short: "OLAA"
 lang: "fr"
-version: "2024-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/38_38_38/20240701/fr/xml/fedlex-data-admin-ch-eli-cc-1983-38_38_38-20240701-fr-xml-3.xml"
+version: "2025-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/38_38_38/20250601/fr/xml/fedlex-data-admin-ch-eli-cc-1983-38_38_38-20250601-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur l’assurance-accidents
 
 (OLAA)
 
-du 20 décembre 1982 (État le 1<sup>er</sup> juillet 2024)
+du 20 décembre 1982 (État le 1<sup>er</sup> juin 2025)
 
 Le Conseil fédéral suisse,
 
@@ -1004,7 +1004,7 @@ Les statistiques permettant d’établir les bases actuarielles doivent porter e
 
 <sup>4</sup> Aux fins de réunir les données nécessaires à la prévention des accidents et des maladies professionnelles, les assureurs doivent établir des statistiques sur les causes des accidents et maladies professionnels et sur celles des accidents non professionnels.
 
-<sup>5</sup> Les assureurs mettent à la disposition de l’Office fédéral de la statistique toutes les données qui sont disponibles auprès du Service de centralisation des statistiques de l’assurance-accidents, conformément à l’ordonnance du 15 août 1994 sur les statistiques de l’assurance-accidents[^177], et qui concernent les salaires et leurs modalités, la durée du travail et d’autres données importantes relatives aux victimes d’accidents. Les détails sont réglés dans l’annexe de l’ordonnance du 30 juin 1993 concernant l’exécution des relevés statistiques fédéraux[^178].[^179]
+<sup>5</sup> Les assureurs mettent à la disposition de l’Office fédéral de la statistique toutes les données qui sont disponibles auprès du Service de centralisation des statistiques de l’assurance-accidents, conformément à l’ordonnance du DFI du 15 août 1994 sur les statistiques de l’assurance-accidents[^177], et qui concernent les salaires et leurs modalités, la durée du travail et d’autres données importantes relatives aux victimes d’accidents. Les modalités sont réglées dans l’annexe 1 de l’ordonnance du 30 avril 2025 sur la statistique fédérale[^178].[^179]
 
 ### Section 2 Tâches des cantons
 
@@ -1971,8 +1971,8 @@ Barèmes des indemnités pour atteinte à l’intégrité
 [^175]: Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997, en vigueur depuis le 1er janv. 1998 (RO 1998 151).
 [^176]: Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997, en vigueur depuis le 1er janv. 1998 (RO 1998 151).
 [^177]: RS 431.835
-[^178]: RS 431.012.1
-[^179]: Nouvelle teneur selon le ch. I de l’O du 15 juin 2001, en vigueur depuis le 1er août 2001 (RO 2001 1740).
+[^178]: RS 431.011
+[^179]: Nouvelle teneur selon l’annexe 3 ch. 21 de l’O du 30 avr. 2025 sur la statistique fédérale, en vigueur depuis le 1er juin 2025 (RO 2025 318).
 [^180]: Nouvelle teneur selon le ch. I de l’O du 9 nov. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4393).
 [^181]: Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997, en vigueur depuis le 1er janv. 1998 (RO 1998 151).
 [^182]: Abrogé par le ch. I de l’O du 9 nov. 2016, avec effet au 1er janv. 2017 (RO 2016 4393).
