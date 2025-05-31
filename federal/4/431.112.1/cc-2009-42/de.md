@@ -4,8 +4,8 @@ sr: "431.112.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/42"
 title: "Verordnung vom 19. Dezember 2008 über die eidgenössische Volkszählung (Volkszählungsverordnung)"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/42/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2009-42-20220101-de-xml-5.xml"
+version: "2025-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/42/20250601/de/xml/fedlex-data-admin-ch-eli-cc-2009-42-20250601-de-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung <br>über die eidgenössische Volkszählung
 
 (Volkszählungsverordnung)
 
-vom 19. Dezember 2008 (Stand am 1. Januar 2022)
+vom 19. Dezember 2008 (Stand am 1. Juni 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -104,7 +104,7 @@ Die Strukturstatistiken liefern zusätzliche Informationen zu den Basisstatistik
 - g. Religionen;
 - h. Mobilität und Verkehr.
 
-<sup>2</sup> Sie werden auf der Basis der Registererhebungen und der Strukturerhebung erstellt.
+<sup>2</sup> Sie werden auf der Basis der Registererhebungen und der Befragung Strukturerhebung erstellt.[^4]
 
 ###### Art. 7 Thematische Statistiken
 
@@ -124,7 +124,7 @@ Thematische Statistiken liefern abwechslungsweise vertiefte Informationen zu den
 
 <sup>1</sup> Omnibus-Statistiken liefern zusätzliche Informationen zu aktuellen Fragestellungen in den Bereichen Gesellschaft, Politik, Wirtschaft und Wissenschaft.
 
-<sup>2</sup> Sie werden auf der Basis der Registererhebungen und der Omnibus-Erhebungen erstellt.
+<sup>2</sup> Sie werden auf der Basis der Registererhebungen und der Omnibus-Befragung erstellt.[^5]
 
 # 3. Abschnitt: Erhebungen
 
@@ -148,40 +148,40 @@ Die Übersicht über die Grundgesamtheiten und Erhebungsmerkmale (Erhebungsprogr
 
 <sup>2</sup> Die harmonisierten Schlüsselmerkmale sind diejenigen Merkmale, die in allen Erhebungen erhoben werden. Sie dienen der einheitlichen Abgrenzung und Identifikation von Bevölkerungsgruppen.
 
-<sup>3</sup> Als Personenidentifikator wird die AHV-Nummer[^4] verwendet. Er ermöglicht die eindeutige Identifikation einer Person in unterschiedlichen Datenbeständen.
+<sup>3</sup> Als Personenidentifikator wird die AHV-Nummer[^6] verwendet. Er ermöglicht die eindeutige Identifikation einer Person in unterschiedlichen Datenbeständen.
 
 <sup>4</sup>
 
-Der eidgenössische Gebäudeidentifikator und der eidgenössische Wohnungsidentifikator nach Artikel 6 Buchstaben c und d RHG[^5] ermöglichen:
+Der eidgenössische Gebäudeidentifikator und der eidgenössische Wohnungsidentifikator nach Artikel 6 Buchstaben c und d RHG[^7] ermöglichen:
 
 - a. die Identifikation der Gebäude, Wohnungen und Haushalte in der Schweiz;
 - b. die Zuordnung der Personen und der Haushalte zu den Gebäuden und Wohnungen.
 
-###### Art. 11 Strukturerhebung
+###### Art. 11 Befragung Strukturerhebung[^8]
 
-<sup>1</sup> Die Strukturerhebung erfolgt durch schriftliche Befragung in Papierform oder elektronischer Form.
+<sup>1</sup> Die Befragung Strukturerhebung erfolgt durch schriftliche Befragung in Papierform oder in elektronischer Form.[^9]
 
 <sup>2</sup> Es werden ein Personenfragebogen und ein Haushaltsfragebogen verwendet.
 
 <sup>3</sup> Die Personen werden an ihrem Hauptwohnsitz befragt.
 
-<sup>4</sup> Gegenstand und Modalitäten der Erhebung werden im Anhang der Statistikerhebungsverordnung vom 30. Juni 1993[^6] geregelt.
+<sup>4</sup> Der Gegenstand und die Modalitäten der Befragung werden in Anhang 1 der Bundesstatistikverordnung vom 30. April 2025[^10] geregelt.[^11]
 
 ###### Art. 12 Thematische Erhebungen
 
 <sup>1</sup> Die thematischen Erhebungen werden mittels computergestützter Telefonbefragung durchgeführt. Diese kann ergänzt werden mit einer computergestützten persönlichen Befragung oder einer schriftlichen Befragung in Papierform oder elektronischer Form.
 
-<sup>2</sup> Gegenstand und Modalitäten jeder Erhebung werden im Anhang der Statistikerhebungsverordnung vom 30. Juni 1993[^7] geregelt.
+<sup>2</sup> Der Gegenstand und die Modalitäten jeder Erhebung werden in Anhang 1 der Bundesstatistikverordnung vom 30. April 2025[^12] geregelt.[^13]
 
-###### Art. 13 Omnibus-Erhebungen
+###### Art. 13 Omnibus-Befragung[^14]
 
-<sup>1</sup> Die Omnibus-Erhebungen werden mittels computergestützter Telefonbefragung durchgeführt. Diese kann ergänzt werden mit einer schriftlichen Befragung in Papierform oder elektronischer Form.
+<sup>1</sup> Die Omnibus-Befragung wird mittels computergestützter Telefonbefragung durchgeführt. Diese kann ergänzt werden mit einer schriftlichen Befragung in Papierform oder in elektronischer Form.[^15]
 
-<sup>2</sup> Die Themen der Omnibus-Erhebungen werden durch das BFS festgelegt. Beantragen Verwaltungseinheiten des Bundes zusätzliche Themen und Fragen, so berücksichtigt das BFS diese, soweit ihm im Rahmen des Voranschlags für die Volkszählung die entsprechenden Mittel bewilligt wurden.
+<sup>2</sup> Die Themen der Omnibus-Befragung werden durch das BFS festgelegt. Beantragen Verwaltungseinheiten des Bundes zusätzliche Themen und Fragen, so berücksichtigt das BFS diese, soweit ihm im Rahmen des Voranschlags für die Volkszählung die entsprechenden Mittel bewilligt wurden.[^16]
 
 <sup>3</sup> Stellen aus Wissenschaft und Forschung können die Bearbeitung von Themen und Fragen in Zusammenarbeit mit dem BFS oder anderen Verwaltungseinheiten des Bundes beantragen, sofern sie die Kosten tragen.
 
-<sup>4</sup> Gegenstand und Modalitäten jeder Erhebung werden im Anhang der Statistikerhebungsverordnung vom 30. Juni 1993[^8] geregelt.
+<sup>4</sup> Der Gegenstand und die Modalitäten jeder Erhebung werden in Anhang 1 der Bundesstatistikverordnung vom 30. April 2025[^17] geregelt.[^18]
 
 ###### Art. 14 Kontrollerhebungen
 
@@ -191,9 +191,9 @@ Der eidgenössische Gebäudeidentifikator und der eidgenössische Wohnungsidenti
 
 ###### Art. 15 Auskunftspflicht
 
-<sup>1</sup> Die Auskunftspflicht bei den einzelnen Erhebungen wird im Anhang der Statistikerhebungsverordnung vom 30. Juni 1993[^9] festgelegt.
+<sup>1</sup> Die Auskunftspflicht bei den einzelnen Befragungen wird in Anhang 1 der Bundesstatistikverordnung vom 30. April 2025[^19] geregelt.[^20]
 
-<sup>2</sup> Von der Auskunftspflicht ausgenommen sind Personen, die im Sinne von Artikel 2 Absatz 2 des Gaststaatgesetzes vom 22. Juni 2007[^10] mit Vorrechten, Immunitäten und Erleichterungen begünstigt sind und eine Legitimationskarte des Eidgenössischen Departements für auswärtige Angelegenheiten besitzen.
+<sup>2</sup> Von der Auskunftspflicht ausgenommen sind Personen, die im Sinne von Artikel 2 Absatz 2 des Gaststaatgesetzes vom 22. Juni 2007[^21] mit Vorrechten, Immunitäten und Erleichterungen begünstigt sind und eine Legitimationskarte des Eidgenössischen Departements für auswärtige Angelegenheiten besitzen.
 
 <sup>3</sup> Bei den Kontrollerhebungen besteht eine Auskunftspflicht. Werden die Kontrollerhebungen mit einer anderen statistischen Erhebung des BFS kombiniert, so gilt für die Auskunftspflicht das Recht dieser anderen Erhebung.
 
@@ -215,15 +215,26 @@ Der eidgenössische Gebäudeidentifikator und der eidgenössische Wohnungsidenti
 
 <sup>3</sup> Die Befragungen per Internet sind in verschlüsselter und gesicherter Form durchzuführen.
 
+###### Art. 17a[^22] Posttaxen
+
+<sup>1</sup>
+
+Das BFS übernimmt im Zusammenhang mit eidgenössischen Zählungen die Posttaxen für folgende Sendungen:
+
+- a. Sendungen bis 20 kg im Verkehr zwischen Behörden und Amtsstellen des Bundes, der Kantone und der Gemeinden;
+- b. Sendungen bis 5 kg im Verkehr zwischen den Behörden und Amtsstellen der Gemeinden und den von ihnen ernannten Zählkommissionen sowie Zählerinnen und Zählern.
+
+<sup>2</sup> Die Kantone und Gemeinden können ihre Postauslagen für eidgenössische Zählungen dem BFS in Rechnung stellen.
+
 ###### Art. 18 Auswertung der Erhebungen und Veröffentlichung der Ergebnisse
 
 <sup>1</sup> Die Registererhebungen werden jährlich ausgewertet. Erste Ergebnisse werden spätestens am 31. August des Folgejahres veröffentlicht.
 
-<sup>2</sup> Die Strukturerhebung wird jährlich ausgewertet. Erste Ergebnisse werden innerhalb von zwölf Monaten nach dem Stichtag veröffentlicht.
+<sup>2</sup> Die Befragung Strukturerhebung wird jährlich ausgewertet. Erste Ergebnisse werden innerhalb von zwölf Monaten nach dem Stichtag veröffentlicht.[^23]
 
 <sup>3</sup> Die thematischen Erhebungen werden jährlich ausgewertet. Erste Ergebnisse werden innerhalb von zwölf Monaten nach Abschluss der Erhebung veröffentlicht.
 
-<sup>4</sup> Erste Ergebnisse der Omnibus-Erhebung werden innerhalb von sechs Monaten nach Abschluss der Erhebung veröffentlicht.
+<sup>4</sup> Erste Ergebnisse der Omnibus-Befragung werden innerhalb von sechs Monaten nach Abschluss der Befragung veröffentlicht*.*[^24]
 
 ###### Art. 19 Wohnbevölkerungszahlen
 
@@ -243,23 +254,23 @@ Das BFS veröffentlicht folgende Zahlen zur Wohnbevölkerung:
 
 <sup>2</sup> Das BFS unterstützt die Kantone in fachlicher Hinsicht. Es lädt die zuständigen Stellen der Kantone zu diesem Zweck mindestens einmal jährlich ein.
 
-###### Art. 21 Aufstockung der Strukturerhebung
+###### Art. 21 Aufstockung der Befragung Strukturerhebung[^25]
 
-<sup>1</sup> Die Kantone können beim BFS eine Aufstockung der Strukturerhebung für das eigene Gebiet oder Teile davon bestellen. Die Erhebung darf höchstens auf das Doppelte aufgestockt werden.
+<sup>1</sup> Die Kantone können beim BFS eine Aufstockung der Befragung Strukturerhebung für das eigene Gebiet oder Teile davon bestellen. Die Erhebung darf höchstens auf das Doppelte aufgestockt werden.[^26]
 
 <sup>2</sup> Die Bestellung ist spätestens ein Jahr vor dem Stichtag (31. Dezember) einzureichen.
 
 ###### Art. 22 Aufstockung bei den thematischen Erhebungen
 
-<sup>1</sup> Die Aufstockung wird für jede thematische Erhebung im Anhang der Statistikerhebungsverordnung vom 30. Juni 1993[^11] festgelegt.
+<sup>1</sup> Die Aufstockung wird für jede thematische Befragung nach Anhang 1 der Bundesstatistikverordnung vom 30. April 2025[^27] festgelegt.[^28]
 
-<sup>2</sup> Die thematischen Erhebungen werden grundsätzlich im ganzen Kantonsgebiet gleichmässig aufgestockt. Ausnahmen werden im Anhang der Statistikerhebungsverordnung vom 30. Juni 1993 festgehalten.
+<sup>2</sup> Die thematischen Erhebungen werden grundsätzlich im ganzen Kantonsgebiet gleichmässig aufgestockt. Ausnahmen werden in Anhang 1 der Bundesstatistikverordnung festgehalten.[^29]
 
 <sup>3</sup> Die Aufstockung ist beim BFS spätestens neun Monate vor dem Erhebungsbeginn zu bestellen.
 
-###### Art. 23 Aufstockung der Omnibus-Erhebung
+###### Art. 23[^30] Aufstockung der Omnibus-Befragung
 
-Die Omnibus-Erhebung kann nicht aufgestockt werden.
+Die Omnibus-Befragung kann nicht aufgestockt werden.
 
 ###### Art. 24 Kosten der Aufstockung
 
@@ -273,7 +284,7 @@ Die Omnibus-Erhebung kann nicht aufgestockt werden.
 
 <sup>1</sup> Wer mit Aufgaben der statistischen Erhebungen betraut ist, untersteht dem Amtsgeheimnis und ist verpflichtet, alle während der Erhebung erworbenen Informationen und die in den Erhebungsdokumenten und Datenträgern enthaltenen Angaben über einzelne Personen gegenüber Dritten geheim zu halten.
 
-<sup>2</sup> Die Geheimhaltungspflicht nach Artikel 14 Absatz 2 des Bundesstatistikgesetzes vom 9. Oktober 1992[^12] gilt auch gegenüber anderen Behörden.
+<sup>2</sup> Die Geheimhaltungspflicht nach Artikel 14 Absatz 2 des Bundesstatistikgesetzes vom 9. Oktober 1992[^31] gilt auch gegenüber anderen Behörden.
 
 <sup>3</sup> Die Verletzung der Geheimhaltungspflicht ist auch nach Beendigung des Dienst- oder Auftragsverhältnisses strafbar.
 
@@ -293,7 +304,7 @@ Die Omnibus-Erhebung kann nicht aufgestockt werden.
 
 <sup>5</sup> Der Personenidentifikator wird pseudonymisiert.
 
-<sup>6</sup> Artikel 16 Absatz 3 RHG[^13] bleibt vorbehalten.
+<sup>6</sup> Artikel 16 Absatz 3 RHG[^32] bleibt vorbehalten.
 
 ###### Art. 27 Vernichtung der Erhebungsdokumente und Datenträger
 
@@ -303,7 +314,7 @@ Das Erhebungsorgan vernichtet die Erhebungsdokumente und Datenträger, sobald Er
 
 ###### Art. 28 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 13. Januar 1999[^14] über die eidgenössische Volkszählung 2000 wird aufgehoben.
+Die Verordnung vom 13. Januar 1999[^33] über die eidgenössische Volkszählung 2000 wird aufgehoben.
 
 ###### Art. 29 Änderung bisherigen Rechts
 
@@ -321,7 +332,7 @@ Die Änderung bisherigen Rechts wird im Anhang geregelt.
 
 <sup>1</sup> Sind die Einwohnerregister bis am 31. Dezember 2010 nicht in der Lage, allen Personen ihres Gebiets den eidgenössischen Wohnungsidentifikator zuzuweisen, so nehmen sie die Haushaltsbildung mittels Vergabe einer Haushaltsnummer vor.
 
-<sup>2</sup> Die Vergabe der Haushaltsnummer richtet sich nach dem amtlichen Katalog der Merkmale nach Artikel 4 Absatz 4 RHG[^15].
+<sup>2</sup> Die Vergabe der Haushaltsnummer richtet sich nach dem amtlichen Katalog der Merkmale nach Artikel 4 Absatz 4 RHG[^34].
 
 <sup>3</sup> Die Haushaltsnummer ist dem BFS ab dem 31. Dezember 2010 quartalsweise mit den übrigen Daten zu liefern, bis das Einwohnerregister den eidgenössischen Wohnungsidentifikator allen Personen seines Gebiets zugewiesen hat.
 
@@ -337,21 +348,40 @@ Anhang
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-…[^16]
+…[^35]
 
 [^1]: SR 431.112
 [^2]: SR 431.02
 [^3]: SR 431.021
-[^4]: Ausdruck gemäss Anhang Ziff. II 15 der V vom 17. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 800).
-[^5]: SR 431.02
-[^6]: SR 431.012.1
-[^7]: SR 431.012.1
-[^8]: SR 431.012.1
-[^9]: SR 431.012.1
-[^10]: SR 192.12
-[^11]: SR 431.012.1
-[^12]: SR 431.01
-[^13]: SR 431.02
-[^14]: [AS 1999 921; 2003 3687 Anhang Ziff. II 3; 2006 1945 Anhang 3 Ziff. 9]
-[^15]: SR 431.02.Der amtliche Katalog der Merkmale ist publiziert unter: www.bfs.admin.ch/bfs/portal/de/index/news/00/00/publikationen.html auf der Internetseite des Bundesamtes für Statistik oder kann beim BFS, Espace de l’Europe 10, 2010 Neuenburg bestellt werden.
-[^16]: Die Änderungen können unter AS 2009 241 konsultiert werden.
+[^4]: Fassung gemäss Anhang 3 Ziff. 6 der Bundesstatistikverordnung vom 30. April 2025, in Kraft seit 1. Juni 2025 (AS 2025 318).
+[^5]: Fassung gemäss Anhang 3 Ziff. 6 der Bundesstatistikverordnung vom 30. April 2025, in Kraft seit 1. Juni 2025 (AS 2025 318).
+[^6]: Ausdruck gemäss Anhang Ziff. II 15 der V vom 17. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 800).
+[^7]: SR 431.02
+[^8]: Fassung gemäss Anhang 3 Ziff. 6 der Bundesstatistikverordnung vom 30. April 2025, in Kraft seit 1. Juni 2025 (AS 2025 318).
+[^9]: Fassung gemäss Anhang 3 Ziff. 6 der Bundesstatistikverordnung vom 30. April 2025, in Kraft seit 1. Juni 2025 (AS 2025 318).
+[^10]: SR 431.011
+[^11]: Fassung gemäss Anhang 3 Ziff. 6 der Bundesstatistikverordnung vom 30. April 2025, in Kraft seit 1. Juni 2025 (AS 2025 318).
+[^12]: SR 431.011
+[^13]: Fassung gemäss Anhang 3 Ziff. 6 der Bundesstatistikverordnung vom 30. April 2025, in Kraft seit 1. Juni 2025 (AS 2025 318).
+[^14]: Fassung gemäss Anhang 3 Ziff. 6 der Bundesstatistikverordnung vom 30. April 2025, in Kraft seit 1. Juni 2025 (AS 2025 318).
+[^15]: Fassung gemäss Anhang 3 Ziff. 6 der Bundesstatistikverordnung vom 30. April 2025, in Kraft seit 1. Juni 2025 (AS 2025 318).
+[^16]: Fassung gemäss Anhang 3 Ziff. 6 der Bundesstatistikverordnung vom 30. April 2025, in Kraft seit 1. Juni 2025 (AS 2025 318).
+[^17]: SR 431.011
+[^18]: Fassung gemäss Anhang 3 Ziff. 6 der Bundesstatistikverordnung vom 30. April 2025, in Kraft seit 1. Juni 2025 (AS 2025 318).
+[^19]: SR 431.011
+[^20]: Fassung gemäss Anhang 3 Ziff. 6 der Bundesstatistikverordnung vom 30. April 2025, in Kraft seit 1. Juni 2025 (AS 2025 318).
+[^21]: SR 192.12
+[^22]: Eingefügt durch Anhang 3 Ziff. 6 der Bundesstatistikverordnung vom 30. April 2025, in Kraft seit 1. Juni 2025 (AS 2025 318).
+[^23]: Fassung gemäss Anhang 3 Ziff. 6 der Bundesstatistikverordnung vom 30. April 2025, in Kraft seit 1. Juni 2025 (AS 2025 318).
+[^24]: Fassung gemäss Anhang 3 Ziff. 6 der Bundesstatistikverordnung vom 30. April 2025, in Kraft seit 1. Juni 2025 (AS 2025 318).
+[^25]: Fassung gemäss Anhang 3 Ziff. 6 der Bundesstatistikverordnung vom 30. April 2025, in Kraft seit 1. Juni 2025 (AS 2025 318).
+[^26]: Fassung gemäss Anhang 3 Ziff. 6 der Bundesstatistikverordnung vom 30. April 2025, in Kraft seit 1. Juni 2025 (AS 2025 318).
+[^27]: SR 431.011
+[^28]: Fassung gemäss Anhang 3 Ziff. 6 der Bundesstatistikverordnung vom 30. April 2025, in Kraft seit 1. Juni 2025 (AS 2025 318).
+[^29]: Fassung gemäss Anhang 3 Ziff. 6 der Bundesstatistikverordnung vom 30. April 2025, in Kraft seit 1. Juni 2025 (AS 2025 318).
+[^30]: Fassung gemäss Anhang 3 Ziff. 6 der Bundesstatistikverordnung vom 30. April 2025, in Kraft seit 1. Juni 2025 (AS 2025 318).
+[^31]: SR 431.01
+[^32]: SR 431.02
+[^33]: [AS 1999 921; 2003 3687 Anhang Ziff. II 3; 2006 1945 Anhang 3 Ziff. 9]
+[^34]: SR 431.02.Der amtliche Katalog der Merkmale ist publiziert unter: www.bfs.admin.ch/bfs/portal/de/index/news/00/00/publikationen.html auf der Internetseite des Bundesamtes für Statistik oder kann beim BFS, Espace de l’Europe 10, 2010 Neuenburg bestellt werden.
+[^35]: Die Änderungen können unter AS 2009 241 konsultiert werden.
