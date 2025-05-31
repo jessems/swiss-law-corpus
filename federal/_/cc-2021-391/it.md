@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/391"
 title: "Ordinanza del 23 giugno 2021 sulla determinazione di numeri massimi di medici nel settore ambulatoriale"
 lang: "it"
-version: "2021-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/391/20210701/it/xml/fedlex-data-admin-ch-eli-cc-2021-391-20210701-it-xml-5.xml"
+version: "2025-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/391/20250601/it/xml/fedlex-data-admin-ch-eli-cc-2021-391-20250601-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordinanza <br>sulla determinazione di numeri massimi di medici nel settore ambulatoriale
 
-del 23 giugno 2021 (Stato 1° luglio 2021)
+del 23 giugno 2021 (Stato 1° giugno 2025)
 
 Il Consiglio federale svizzero,
 
@@ -62,7 +62,7 @@ ordina:
 
 <sup>2</sup> Possono prevedere un fattore di ponderazione per tenere conto delle circostanze che non hanno potuto essere prese in considerazione nel calcolo del tasso di approvvigionamento. Per determinare il fattore di ponderazione, si basano in particolare su interviste di specialisti, sistemi di indicatori o valori di riferimento.
 
-<sup>2</sup> Riesaminano periodicamente i numeri massimi e li adattano se necessario.
+<sup>3</sup> Riesaminano periodicamente i numeri massimi e li adattano se necessario.
 
 ###### Art. 6 Determinazione del campo d’applicazione locale dei numeri massimi
 
@@ -84,8 +84,8 @@ Per il calcolo dell’offerta di medici ai sensi dell’articolo 2, per dedurre 
 - a. il volume dei punti della struttura tariffaria per le prestazioni mediche ambulatoriali;
 - b. le prestazioni lorde dell’assicurazione obbligatoria delle cure medico-sanitarie;
 - c. il numero di consultazioni;
-- d. le rilevazioni dell’Ufficio federale di statistica, in particolare i dati strutturali degli studi medici e dei centri ambulatoriali e i dati ambulatoriali degli ospedali e delle case per partorienti secondo l’allegato 1 numeri 193 e 194 dell’ordinanza del 30 giugno 1993[^3] sulle rilevazioni statistiche;
-- e. i dati relativi ai medici del registro delle professioni mediche secondo l’ordinanza del 5 aprile 2017[^4] sul registro LPMed.
+- d.[^3] le rilevazioni dell’Ufficio federale di statistica dei dati dei fornitori di prestazioni ai sensi dell’articolo 59*a* LAMal, segnatamente i dati strutturali degli studi medici e dei centri ambulatoriali e i dati dei pazienti ambulatoriali degli ospedali e delle case per partorienti secondo il regolamento per il trattamento di cui all’articolo 30*c* dell’ordinanza del 27 giugno 1995[^4] sull’assicurazione-malattie;
+- e. i dati relativi ai medici del registro delle professioni mediche secondo l’ordinanza del 5 aprile 2017[^5] sul registro LPMed.
 
 ###### Art. 9 Disposizione transitoria
 
@@ -97,5 +97,6 @@ La presente ordinanza entra in vigore il 1° luglio 2021.
 
 [^1]: RS 832.10
 [^2]: RS 811.112.0
-[^3]: RS 431.012.1
-[^4]: RS 811.117.3
+[^3]: Nuovo testo giusta l’all. 3 n. 20 dell’O del 30 apr. 2025 sulla statististica federale, in vigore dal 1° giu. 2025 (RU 2025 318).
+[^4]: RS 832.102
+[^5]: RS 811.117.3
