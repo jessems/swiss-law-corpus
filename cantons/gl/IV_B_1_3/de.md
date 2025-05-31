@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IV B/1/3"
 title: "Gesetz über Schule und Bildung"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/242988/de"
+version: "2025-06-01"
+source: "https://www.lexfind.ch/tolv/253927/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6994"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 IV B/1/3
 Gesetz über Schule und Bildung
 (Bildungsgesetz)
-Vom 6. Mai 2001 (Stand 1. Januar 2023)
+Vom 6. Mai 2001 (Stand 1. Juni 2025)
 
 Erlassen von der Landsgemeinde am 6. Mai 2001
 
@@ -1168,7 +1168,7 @@ Schulen kann beim Regierungsrat und gegen dessen Beschwerdeentscheide beim Verwa
 …*
 5
 Die Beschwerdefrist beträgt unter Vorbehalt der nachfolgenden Ausnahmen 30 Tage; in Promotions- und Prüfungsangelegenheiten sowie bei allen
-übrigen Entscheiden betreffend den Zugang zu oder den Verbleib in Bildungsgängen beträgt sie zehn Tage.
+übrigen Entscheiden betreffend den Zugang zu oder den Verbleib in Bildungsgängen beträgt sie zehn Tage. In solchen Fällen finden die Vorschriften zum Stillstand der Fristen keine Anwendung. *
 1
 
 14)
@@ -1214,6 +1214,10 @@ Art. 118 * Übergangsbestimmung zur Änderung vom 3. Mai 2009
 Die Verschiebung des Stichtags auf das Datum gemäss Artikel 43 Absatz 1
 erfolgt während drei Jahren gestaffelt um einen Monat pro Schuljahr. Der
 Regierungsrat legt den Beginn der Verschiebung fest, sobald das HarmosKonkordat zustande gekommen ist.17)
+1
+
+Art. 118a * Übergangsbestimmung zur Änderung vom 4. Mai 2025
+Mit Ausnahme dieses Artikels und von Artikel 114 Absatz 5 sind die Änderungen vom 4. Mai 2025 erst ab dem 1. August 2026 rechtswirksam.
 1
 
 Art. 119
@@ -2853,6 +2857,26 @@ aufgehoben
 
 SBE 2022 61
 
+04.05.2025
+
+01.06.2025
+
+Art. 114 Abs. 5
+
+geändert
+
+SBE 2025 14 / SBE 2025 16
+
+04.05.2025
+
+01.06.2025
+
+Art. 118a
+
+eingefügt
+
+SBE 2025 14 / SBE 2025 16
+
 24
 
 IV B/1/3
@@ -4447,6 +4471,16 @@ aufgehoben
 
 SBE X/7 515
 
+Art. 114 Abs. 5
+
+04.05.2025
+
+01.06.2025
+
+geändert
+
+SBE 2025 14 / SBE 2025 16
+
 Art. 115 Abs. 2
 
 03.05.2009
@@ -4476,5 +4510,15 @@ Art. 118
 totalrevidiert
 
 SBE XI/2 144
+
+Art. 118a
+
+04.05.2025
+
+01.06.2025
+
+eingefügt
+
+SBE 2025 14 / SBE 2025 16
 
 28
