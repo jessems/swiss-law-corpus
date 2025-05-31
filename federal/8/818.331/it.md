@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/290"
 title: "Ordinanza dell'11 aprile 2018 sulla registrazione delle malattie tumorali (ORMT)"
 short: "ORMT"
 lang: "it"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/290/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2018-290-20230101-it-xml-4.xml"
+version: "2025-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/290/20250601/it/xml/fedlex-data-admin-ch-eli-cc-2018-290-20250601-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulla registrazione delle malattie tumorali
 
 (ORMT)
 
-dell’11 aprile 2018 (Stato 1° gennaio 2023)
+dell’11 aprile 2018 (Stato 1° giugno 2025)
 
 Il Consiglio federale svizzero,
 
@@ -190,7 +190,7 @@ Sono comunicati i seguenti dati:
   - 7. diagnosi principale e secondaria secondo l’ICD;
 - b. denominazione dell’unità organizzativa dell’ospedale.
 
-<sup>4</sup> Per la comunicazione dei dati, gli ospedali utilizzano le stesse fonti di dati che hanno consultato per la statistica medica degli stabilimenti ospedalieri di cui al numero 62 dell’allegato dell’ordinanza del 30 giugno 1993[^5] sulle rilevazioni statistiche.
+<sup>4</sup> Per la comunicazione dei dati, gli ospedali utilizzano le stesse fonti di dati che hanno consultato per la statistica dell’assistenza sanitaria di cui al numero 05.03 dell’allegato 1 dell’ordinanza del 30 aprile 2025[^5] sulla statistica federale.[^6]
 
 ###### Art. 12 Dati da programmi di diagnosi precoce
 
@@ -288,7 +288,7 @@ In vista di un’analisi statistica, i registri cantonali dei tumori e il regist
 
 ###### Art. 17 Termine di attesa
 
-<sup>1</sup> I registri cantonali dei tumori e il registro dei tumori pediatrici possono registrare i dati di un paziente di cui finora non hanno registrato alcun dato, a condizione che il paziente non faccia opposizione entro tre mesi dalla ricezione della prima notifica relativa a una malattia tumorale. [^6]
+<sup>1</sup> I registri cantonali dei tumori e il registro dei tumori pediatrici possono registrare i dati di un paziente di cui finora non hanno registrato alcun dato, a condizione che il paziente non faccia opposizione entro tre mesi dalla ricezione della prima notifica relativa a una malattia tumorale. [^7]
 
 <sup>2</sup>
 
@@ -452,7 +452,7 @@ Il servizio nazionale di registrazione dei tumori assolve in particolare anche i
 
 <sup>2</sup> Devono essere resi irriconoscibili o cancellati in particolare il nome, l’indirizzo e numeri d’identificazione univoci. La data di nascita e di morte può contenere soltanto il mese e l’anno.
 
-<sup>3</sup> e <sup>4</sup> …[^7]
+<sup>3 e <sup>4</sup></sup> …[^8]
 
 # Sezione 9: Promozione della registrazione di altre malattie
 
@@ -596,7 +596,7 @@ Allegato 1
 
 # Malattie tumorali soggette all’obbligo di notifica
 
-Le seguenti malattie in conformità alla Classificazione internazionale delle malattie dell’OMS nella versione del 2010[^8] (ICD-10) devono essere notificate; fa stato la categoria della malattia definita con il codice a tre caratteri:
+Le seguenti malattie in conformità alla Classificazione internazionale delle malattie dell’OMS nella versione del 2010[^9] (ICD-10) devono essere notificate; fa stato la categoria della malattia definita con il codice a tre caratteri:
 
 | Codice | Denominazione | Dati di base sulla diagnosi / sul trattamento iniziale |  | Dati supplementari |  |
 |---|---|---|---|---|---|
@@ -643,14 +643,15 @@ Allegato 2
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-...[^9]
+...[^10]
 
 [^1]: RS 818.33
-[^2]: Nuovo testo giusta l’all. n. II 33 dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 800).
+[^2]: Nuovo testo giusta l’all. cifra II n. 33 dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 800).
 [^3]: Il testo della Classificazione può essere visionato gratuitamente presso l’Ufficio federale della sanità pubblica, 3003 Berna, o consultato sui siti Internet www.ufsp.admin.ch > Temi > Persone & salute > Malattie non trasmissibili > Cancro > Registrazione delle malattie tumorali, e www.who.int > Health topics > Classifications of diseases.
-[^4]: Nuovo espr. giusta l’all. n. II 33 dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 800). Di detta modifica è tenuto conto in tutto il presente testo.
-[^5]: RS 431.012.1
-[^6]: Nuovo teso giusta il n. I dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 722).
-[^7]: Abrogati dal n. I dell’O del 17 nov. 2021, con effetto dal 1° gen. 2022 (RU 2021 722).
-[^8]: Il testo della Classificazione può essere visionato gratuitamente presso l’Ufficio federale della sanità pubblica, 3003 Berna, o consultato sui siti Internet www.ufsp.admin.ch > Temi > Persone & salute > Malattie non trasmissibili > Cancro > Registrazione delle malattie tumorali, e www.who.int > Health topics > Classifications of diseases.
-[^9]: Le mod. possono essere consultate alla RU 2018 2019.
+[^4]: Nuovo espr. giusta l’all. cifra II n. 33 dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 800). Di detta modifica è tenuto conto in tutto il presente testo.
+[^5]: RS 431.011
+[^6]: Nuovo testo giusta l’all. 3 n. 15 dell’O del 30 apr. 2025 sulla statistica federale, in vigore dal 1° giu. 2025 (RU 2025 318).
+[^7]: Nuovo teso giusta la cifra I dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 722).
+[^8]: Abrogati dalla cifra I dell’O del 17 nov. 2021, con effetto dal 1° gen. 2022 (RU 2021 722).
+[^9]: Il testo della Classificazione può essere visionato gratuitamente presso l’Ufficio federale della sanità pubblica, 3003 Berna, o consultato sui siti Internet www.ufsp.admin.ch > Temi > Persone & salute > Malattie non trasmissibili > Cancro > Registrazione delle malattie tumorali, e www.who.int > Health topics > Classifications of diseases.
+[^10]: Le mod. possono essere consultate alla RU 2018 2019.
