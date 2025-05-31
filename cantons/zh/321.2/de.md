@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "321.2"
 title: "Kantonale Ordnungsbussenverordnung"
 lang: "de"
-version: "2024-01-01"
-source: "https://zh.odat.ch/cc/321.2-123.html"
+version: "2025-06-01"
+source: "https://zh.odat.ch/cc/321.2-131.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22325"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -50,7 +50,7 @@ Die weiteren Organe gemäss Anhang 2 sind für die Erhebung von bundes- und kant
 
 <sup>1</sup> Die Kantonspolizei, die Stadt- und Gemeindepolizeien sowie die dazu ermächtigten politischen Gemeinden können für die Erhebung von bundesrechtlichen Ordnungsbussen betreffend ruhenden Verkehr gemäss Anhang 1 Ziff. 2 OBV Hilfskräfte anstellen oder Dritte beauftragen.
 
-<sup>2</sup> Die Kantonspolizei und die Stadtpolizeien Zürich und Winterthur können für die Erhebung von bundesrechtlichen Ordnungsbussen für Übertretungen nach dem Strassenverkehrsgesetz vom 19. Dezember 1958[^7] und dem Bundesgesetz vom 3. Oktober 1951 über die Betäubungsmittel und die psychotropen Stoffe[^8] sowie von kantonalrechtlichen Ordnungsbussen Hilfskräfte anstellen.
+<sup>2</sup> Die Kantonspolizei und die Stadtpolizeien Zürich und Winterthur können für die Erhebung von bundesrechtlichen Ordnungsbussen für Übertretungen nach dem Strassenverkehrsgesetz vom 19. Dezember 1958 und dem Bundesgesetz vom 3. Oktober 1951 über die Betäubungsmittel und die psychotropen Stoffe[^7] sowie von kantonalrechtlichen Ordnungsbussen Hilfskräfte anstellen.
 
 ###### § 8 Anforderungen – a. Bewilligung
 
@@ -98,16 +98,18 @@ Die eingesetzten Personen zeigen bei der Erhebung von Ordnungsbussen ihren Diens
 
 # Anhang 1 Übertretungen von Vorschriften des kantonalen Rechts, die mit Ordnungsbussen bestraft werden (§ 2)
 
-# 1. Gesetz über das Meldewesen und die Einwohnerregister vom 11. Mai 2015[^9] :
+# 1. Gesetz über das Meldewesen und die Einwohnerregister vom 11. Mai 2015[^8] :
 
-Verletzung der persönlichen Meldepflicht (§ 3 Abs. 1 und 2 und § 4 in Verbindung mit § 10) Fr. 100
+Verletzung der persönlichen Meldepflicht (§ 3 Abs. 1 und 2 und § 4 in Verbindung mit § 10)
 
-# 2. Straf- und Justizvollzugsgesetz vom 19. Juni 2006[^10] :
+Fr. 100
+
+# 2. Straf- und Justizvollzugsgesetz vom 19. Juni 2006[^9] :
 
 - a. Ruhestörung (§ 7) Fr. 50
 - b. Beschädigung von Bekanntmachungen (§ 11) Fr. 80
 
-# 3. Hundegesetz vom 14. April 2008[^11] :
+# 3. Hundegesetz vom 14. April 2008[^10] :
 
 - a. Haltung des Hundes ausserhalb Sichtweite auf kurzer Distanz in Wäldern und an Waldrändern sowie bei Dunkelheit im Freien (§ 9 Abs. 2) Fr. 60
 - b. Mitführen oder Freilassen von Hunden in Friedhöfen, in Badeanstalten, auf Pausenplätzen von Schulhausanlagen, auf Spiel- oder Sportfeldern und an Orten, die von zuständigen Behörden entsprechend signalisiert wurden (§ 10) Fr. 60
@@ -116,40 +118,40 @@ Verletzung der persönlichen Meldepflicht (§ 3 Abs. 1 und 2 und § 4 in Verbind
 - e. Verschmutzung von Kulturland und Freizeitflächen durch Kot sowie unkorrektes Beseitigen von Kot in Siedlungs- und Landwirtschaftsgebieten, auf Strassen und Wegen (§ 13) Fr. 60
 - f. Nichteinschreiten bei Belästigung Dritter durch andauerndes Gebell oder Geheul (§ 14) Fr. 60
 - g. Missachten der Meldepflichten gegenüber den Gemeinden (§ 21) Fr. 100
-- h. [^12] Verstoss gegen die Leinenpflicht im Wald und am Waldrand vom 1. April bis 31. Juli (§ 11 Abs. 1 lit. e) Fr. 60
+- h. [^11] Verstoss gegen die Leinenpflicht im Wald und am Waldrand vom 1. April bis 31. Juli (§ 11 Abs. 1 lit. e) Fr. 60
 
-# 4. Hundeverordnung vom 25. November 2009[^13] :
+# 4. Hundeverordnung vom 25. November 2009[^12] :
 
 - a. Nichtvorweisen der verlangten Bestätigungen (§ 13 Abs. 4) Fr. 30
 - b. Missachten der Ausweispflicht beim Führen des Hundes im öffentlich zugänglichen Raum (§ 27 Abs. 2) Fr. 30
 
-# 5. Verordnung über den Baulärm vom 27. November 1969[^14] :
+# 5. Verordnung über den Baulärm vom 27. November 1969[^13] :
 
 Verursachen von störendem Lärm durch Bauarbeiten zwischen 19.00 und 7.00 Uhr (§ 4 a Abs. 1) Fr. 50
 
-# 6. Gesetz über die Fischerei vom 5. Dezember 1976[^15] :
+# 6. Gesetz über die Fischerei vom 5. Dezember 1976[^14] :
 
 - a. Nichtmitführen der Fischereiberechtigung (§ 5) Fr. 20
 - b. Nichtüberwachen der Angelgeräte (§ 24) Fr. 20
 
-# 7. Gastgewerbegesetz vom 1. Dezember 1996[^16] :
+# 7. Gastgewerbegesetz vom 1. Dezember 1996[^15] :
 
 - a. Vernachlässigen von Ordnung und guter Sitte im Gastwirtschaftsbetrieb (§ 17 Abs. 1) Fr. 80
 - b. Verstoss gegen das Rauchverbot in Innenräumen von Gastwirtschaftsbetrieben durch die Wirtin oder den Wirt (§ 22 Abs. 1) Fr. 80
 
-# 8. Verordnung zum Gastgewerbegesetz vom 16. Juli 1997[^17] :
+# 8. Verordnung zum Gastgewerbegesetz vom 16. Juli 1997[^16] :
 
 - a. Nichtbefolgen der Schliessungsvorschriften durch die Wirtin oder den Wirt (§ 8 Abs. 1) Fr. 80
 - b. Nichtbefolgen der Schliessungsvorschriften durch den Gast (§ 8 Abs. 2) Fr. 20
 
-# 9.[^12] Kantonale Jagdverordnung vom 5. Oktober 2022[^18]:
+# 9.[^11] Kantonale Jagdverordnung vom 5. Oktober 2022[^17]:
 
 - a. Jagen mit abgelaufenem Treffsicherheitsnachweis Fr. 100
 - b. Verwendung nicht zugelassener Jagdhunde Fr. 100
-- c. Verstoss gegen das Fütterungsverbot von § 18 des Kantonalen Jagdgesetzes vom 1. Februar 2021[^19] Fr. 200
+- c. Verstoss gegen das Fütterungsverbot von § 18 des Kantonalen Jagdgesetzes vom 1. Februar 2021[^18] Fr. 200
 - d. Verstoss gegen die kantonalrechtlichen Bestimmungen über die Verwendung von Waffen und Munition Fr. 100
 
-# 10.[^20] Gesetz über den Personentransport mit Taxis und Limousinen vom 25. März 2019[^21]:
+# 10.[^19] Gesetz über den Personentransport mit Taxis und Limousinen vom 25. März 2019[^20]:
 
 - a. Ausführen von Taxidiensten ohne, mit einem defekten oder mit einem vorschriftswidrigen Taxameter (§ 4 Abs. 1 lit. b) Fr. 100
 - b. Unterlassen der rechtzeitigen Überprüfung des Taxameters bei einer offiziellen Montagestelle (§ 6 Abs. 2) Fr. 80
@@ -162,7 +164,7 @@ Verursachen von störendem Lärm durch Bauarbeiten zwischen 19.00 und 7.00 Uhr (
 - i. Verletzung der Meldepflichten bei Limousinen-diensten (§ 15) Fr. 80
 - j. Nichtmitführen oder Nichtvorweisen der zur Berufsausübung notwendigen Bewilligungen (Taxiausweis, Taxifahrzeugbewilligung und Zusatzbewilligung) (§ 17) Fr. 40
 
-# 11.[^20] Verordnung über den Personentransport mit Taxis und Limousinen vom 24. Mai 2023[^22]:
+# 11.[^19] Verordnung über den Personentransport mit Taxis und Limousinen vom 24. Mai 2023[^21]:
 
 - a. Unterlassenes oder unvollständiges Angeben von Verfehlungen im Zusammenhang mit der Berufsausübung im Taxigewerbe (§ 4 Abs. 1 lit. f) Fr. 100
 - b. Verletzung der Meldepflichten (§ 11) Fr. 40
@@ -170,12 +172,12 @@ Verursachen von störendem Lärm durch Bauarbeiten zwischen 19.00 und 7.00 Uhr (
 - d. Ausführen von Taxidiensten zu einem anderen als dem vereinbarten oder am oder im Fahrzeug angeschriebenen Tarif (§ 13 Abs. 1 und 2 sowie § 14 Abs. 1) Fr. 100
 - e. Ungenügende Sicht- und Lesbarkeit des Taxameters (§ 14 Abs. 3) Fr. 100
 - f. Ausführen von Taxidiensten ohne Taxilampe (§ 16 Abs. 1) Fr. 80
-- g. [^23] Nichtausschalten der Taxilampe bei Privatfahrten oder beim Parkieren auf einem öffentlichen Parkplatz in Sichtweite eines Taxistandplatzes (§ 16 Abs. 2) Fr. 100
+- g. [^22] Nichtausschalten der Taxilampe bei Privatfahrten (§ 16 Abs. 2) Fr. 100
 - h. Anwerben von Fahrgästen für Taxi- oder Limousinendienste durch Zurufe, Winken oder auf ähnliche Weise (§ 17 Abs. 1 und § 20) Fr. 80
-- i. [^23] Abstellen von Taxis oder Limousinen auf öffentlichen Parkplätzen in Sichtweite von Taxistandplätzen, um auf Fahrgäste oder Fahrgastaufträge zu warten (§ 17 Abs. 2 und § 20) Fr. 80
+- i. 25
 - j. Nichtanbringen oder vorschriftswidriges Anbringen der Plakette (§ 19 Abs. 2) Fr. 80
 
-# Anhang 2[^24] Weitere Organe (§ 5)
+# Anhang 2[^23] Weitere Organe (§ 5)
 
 |  | Bundesgesetz vom 1. Juli 1966<br>über den Natur- und Heimatschutz | Bundesgesetz vom 4. Oktober 1991<br>über den Wald | Bundesgesetz vom 20. Juni 1986<br>über die Jagd und den Schutz wild lebender<br>Säugetiere und Vögel | Bundesgesetz vom 21. Juni 1991<br>über die Fischerei | Gesetz über die Fischerei<br>vom 5. Dezember 1976 | Gesetz über das Meldewesen und<br>die Einwohnerregister vom 11. Mai 2015 | Hundegesetz vom 14. April 2008,<br>§ 11 Abs. 1 lit. e | Verordnung zum Gastgewerbegesetz<br>vom 16. Juli 1997 | Kantonale Jagdverordnung<br>vom 5. Oktober 2022 | Gesetz über den Personentransport mit<br>Taxis und Limousinen vom 25. März 2019 | Verordnung über den Personentransport<br>mit Taxis und Limousinen vom 24. Mai 2023 |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -191,25 +193,26 @@ Verursachen von störendem Lärm durch Bauarbeiten zwischen 19.00 und 7.00 Uhr (
 [^1]: OS 74, 596; Begründung siehe ABl 2019-12-13.
 [^2]: Inkrafttreten: 1. Januar 2020.
 [^3]: LS 211.1.
-[^4]: SR 741.03.
+[^4]: SR 314.1.
 [^5]: LS 551.1.
-[^6]: SR 741.031.
-[^7]: SR 741.01.
-[^8]: SR 812.121.
-[^9]: LS 142.1.
-[^10]: LS 331.
-[^11]: LS 554.5.
-[^12]: Eingefügt durch RRB vom 5. Oktober 2022 (OS 77, 633; ABl 2022-11-04). In Kraft seit 1. Januar 2023.
-[^13]: LS 554.51.
-[^14]: LS 713.5.
-[^15]: LS 923.1.
-[^16]: LS 935.11.
-[^17]: LS 935.12.
-[^18]: LS 922.11.
-[^19]: LS 922.1.
-[^20]: Eingefügt durch RRB vom 24. Mai 2023 (OS 78, 528; ABl 2023-06-09). In Kraft seit 1. Januar 2024 (ABl 2023-09-29).
-[^21]: LS 935.51.
-[^22]: LS 935.511.
-[^23]: Noch nicht in Kraft.
-[^24]: Fassung gemäss RRB vom 24. Mai 2023 (OS 78, 528; ABl 2023-06-09). In Kraft seit 1. Januar 2024 (ABl 2023-09-29).
+[^6]: SR 314.11.
+[^7]: SR 812.121.
+[^8]: LS 142.1.
+[^9]: LS 331.
+[^10]: LS 554.5.
+[^11]: Eingefügt durch RRB vom 5. Oktober 2022 (OS 77, 633; ABl 2022-11-04). In Kraft seit 1. Januar 2023.
+[^12]: LS 554.51.
+[^13]: LS 713.5.
+[^14]: LS 923.1.
+[^15]: LS 935.11.
+[^16]: LS 935.12.
+[^17]: LS 922.11.
+[^18]: LS 922.1.
+[^19]: Eingefügt durch RRB vom 24. Mai 2023 (OS 78, 528; ABl 2023-06-09). In Kraft seit 1. Januar 2024 (ABl 2023-09-29).
+[^20]: LS 935.51.
+[^21]: LS 935.511.
+[^22]: Fassung gemäss RRB vom 5. März 2025 (OS 80, 128; ABl 2025-03-14). In Kraft seit 1. Juni 2025.
+[^23]: Fassung gemäss RRB vom 24. Mai 2023 (OS 78, 528; ABl 2023-06-09). In Kraft seit 1. Januar 2024 (ABl 2023-09-29).
+[^24]: Obsolet.
 [^25]: Fassung gemäss RRB vom 5. Oktober 2022 (OS 77, 633; ABl 2022-11-04). In Kraft seit 1. Januar 2023.
+[^26]: Aufgehoben durch Urteil des Verwaltungsgerichts vom 5. Dezember 2024 (AN.2023.00016).
