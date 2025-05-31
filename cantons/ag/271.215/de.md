@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "271.215"
 title: "Verordnung über die elektronische Übermittlung in Verfahren vor Verwaltungs- und Verwaltungsjustizbehörden"
 lang: "de"
-version: "2022-07-01"
-source: "https://www.lexfind.ch/tolv/244012/de"
+version: "2025-06-01"
+source: "https://www.lexfind.ch/tolv/253104/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1573"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Verordnung
 über die elektronische Übermittlung in Verfahren vor
 Verwaltungs- und Verwaltungsjustizbehörden *
 (Übermittlungsverordnung, ÜmV)
-Vom 9. Mai 2012 (Stand 1. Juli 2022)
+Vom 9. Mai 2012 (Stand 1. Juni 2025)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf § 7 Abs. 5 des Gesetzes über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007 1),
@@ -55,7 +55,9 @@ Behördenportal des Kantons Aargau oder andere gemäss § 2a Abs. 1 anerkannte u
 im Anhang 1 aufgeführte Behördenportale als qualifizierte elektronische Zugänge
 (Behördenportale ohne Zustellfunktion). *
 2bis
-Für erstinstanzliche, an gesetzliche Fristen gebundene Eingaben gelten das Behördenportal des Kantons Aargau oder andere gemäss § 2a Abs. 2 anerkannte Behördenportale als qualifizierte elektronische Zugänge (Behördenportale mit Zustellfunktion). *
+Für erstinstanzliche, an gesetzliche Fristen gebundene Eingaben gelten das Behördenportal des Kantons Aargau oder andere gemäss § 2a Abs. 2 anerkannte und
+im Anhang 2 aufgeführte Behördenportale als qualifizierte elektronische Zugänge
+(Behördenportale mit Zustellfunktion). *
 3
 Der Regierungsrat entscheidet nach Anhörung der Gemeindeammänner-Vereinigung über die Anerkennung kommunaler oder interkommunaler Behördenportale
 mit oder ohne Zustellfunktion gemäss den Absätzen 2 und 2 bis. Antragsberechtigt
@@ -421,6 +423,15 @@ Erlasstitel
 § 10a
 Anhang 1
 
+23.04.2025
+23.04.2025
+
+01.06.2025
+01.06.2025
+
+§ 2 Abs. 2bis
+Anhang 2
+
 Änderung
 Erstfassung
 geändert
@@ -477,6 +488,8 @@ geändert
 eingefügt
 eingefügt
 Name und Inhalt geändert
+geändert
+eingefügt
 
 AGS Fundstelle
 2012/3-13
@@ -534,6 +547,8 @@ AGS Fundstelle
 2022/12-08
 2022/12-08
 2022/12-08
+2025/03-01
+2025/03-01
 
 7
 
@@ -549,6 +564,7 @@ Erlasstitel
 § 2 Abs. 2
 § 2 Abs. 2
 § 2 Abs. 2
+§ 2 Abs. 2bis
 § 2 Abs. 2bis
 § 2 Abs. 3
 § 2 Abs. 3
@@ -597,8 +613,6 @@ Erlasstitel
 Anhang 1
 Anhang 1
 
-8
-
 Beschluss
 09.05.2012
 18.05.2022
@@ -609,6 +623,7 @@ Beschluss
 15.05.2019
 18.05.2022
 18.05.2022
+23.04.2025
 15.05.2019
 18.05.2022
 15.05.2019
@@ -666,6 +681,7 @@ Inkrafttreten
 01.07.2019
 01.07.2022
 01.07.2022
+01.06.2025
 01.07.2019
 01.07.2022
 01.07.2019
@@ -713,6 +729,14 @@ Inkrafttreten
 01.07.2019
 01.07.2022
 
+Anhang 2
+
+23.04.2025
+
+01.06.2025
+
+8
+
 Änderung
 Erstfassung
 geändert
@@ -723,6 +747,7 @@ eingefügt
 geändert
 geändert
 eingefügt
+geändert
 eingefügt
 geändert
 eingefügt
@@ -769,6 +794,7 @@ eingefügt
 eingefügt
 eingefügt
 Name und Inhalt geändert
+eingefügt
 
 AGS Fundstelle
 2012/3-13
@@ -780,6 +806,7 @@ AGS Fundstelle
 2019/3-13
 2022/12-08
 2022/12-08
+2025/03-01
 2019/3-13
 2022/12-08
 2019/3-13
@@ -826,6 +853,7 @@ AGS Fundstelle
 2022/12-08
 2019/3-13
 2022/12-08
+2025/03-01
 
 271.215
 Anhang 1 1 (Stand 1. Juli 2022)
@@ -866,6 +894,32 @@ Swisslos-Sportfonds Aargau
 1
 
 Anhang 1 zur Verordnung über die elektronische Übermittlung in Verfahren vor
+Verwaltungs- und Verwaltungsjustizbehörden (Übermittlungsverordnung, ÜmV) vom
+9. Mai 2012 (SAR 271.215)
+
+1
+
+271.215
+Anhang 2 1 (Stand 1. Juni 2025)
+
+Behördenportale mit Zustellfunktion gemäss § 2 Abs. 2bis
+Kantonale Bezeichnung
+Portale
+SVA Aargau myCockpit
+
+1
+
+Zweckbeschreibung
+Versichertenportal für digitale
+Abwicklung von Gesuchen um
+Prämienverbilligung im Verkehr
+der SVA Aargau mit Kundinnen
+und Kunden sowie versicherten
+Personen mit Zustellfunktion
+namentlich im Bereich
+Prämienverbilligung
+
+Anhang 2 zur Verordnung über die elektronische Übermittlung in Verfahren vor
 Verwaltungs- und Verwaltungsjustizbehörden (Übermittlungsverordnung, ÜmV) vom
 9. Mai 2012 (SAR 271.215)
 
