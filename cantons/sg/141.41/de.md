@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "141.41"
 title: "Delegationsverordnung"
 lang: "de"
-version: "2025-03-01"
-source: "https://www.lexfind.ch/tolv/251255/de"
+version: "2025-06-01"
+source: "https://www.lexfind.ch/tolv/253124/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15975"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 141.41
 
 Delegationsverordnung*
-vom 4. Januar 2011 (Stand 1. März 2025)
+vom 4. Januar 2011 (Stand 1. Juni 2025)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -422,6 +422,7 @@ Anhang 6
 Anhang 6
 Anhang 6
 Anhang 6
+Anhang 6
 Anhang 7
 Anhang 7
 Anhang 7
@@ -431,7 +432,6 @@ Anhang 7
 Anhang 7
 Anhang 7
 Anhang 7
-Anhang 8
 
 Änderungstyp
 Inhalt geändert
@@ -579,6 +579,7 @@ Vollzugsbeginn
 
 2021-084
 2023-072
+2025-016
 2013-016
 2016-055
 2017-008
@@ -588,10 +589,10 @@ Vollzugsbeginn
 2020-043
 2020-080
 2023-072
-2017-017
 
 09.11.2021
 21.11.2023
+29.04.2025
 08.10.2013
 17.05.2016
 22.11.2016
@@ -601,10 +602,10 @@ Vollzugsbeginn
 26.05.2020
 13.10.2020
 21.11.2023
-13.12.2016
 
 01.01.2022
 01.01.2024
+01.06.2025
 01.11.2013
 01.06.2016
 01.01.2017
@@ -614,12 +615,12 @@ Vollzugsbeginn
 01.07.2020
 01.01.2021
 01.01.2024
-01.06.2017
 
 5
 
 141.41
 Bestimmung
+Anhang 8
 Anhang 8
 Anhang 8
 Anhang 8
@@ -642,8 +643,10 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 
 nGS-Fundstelle
+2017-017
 2018-001
 2019-089
 2020-042
@@ -656,6 +659,7 @@ nGS-Fundstelle
 2024-068
 
 Erlassdatum
+13.12.2016
 05.12.2017
 03.12.2019
 19.05.2020
@@ -668,6 +672,7 @@ Erlassdatum
 10.12.2024
 
 Vollzugsbeginn
+01.06.2017
 01.01.2018
 01.01.2020
 01.06.2020
@@ -1014,8 +1019,8 @@ nGS-Fundstelle
 2018-001
 2018-001
 2018-001
-2018-017
 2018-001
+2018-017
 2018-001
 2018-001
 2018-001
@@ -1079,6 +1084,7 @@ Erlassdatum
 10.12.2024
 07.01.2025
 04.02.2025
+29.04.2025
 
 8
 
@@ -1105,6 +1111,7 @@ Vollzugsbeginn
 01.01.2025
 01.02.2025
 01.03.2025
+01.06.2025
 
 Bestimmung
 Anhang 6
@@ -1129,6 +1136,7 @@ Anhang 3
 Anhang 8
 Anhang 5
 Anhang 3
+Anhang 6
 
 Änderungstyp
 Inhalt geändert
@@ -1141,6 +1149,7 @@ Inhalt geändert
 geändert
 geändert
 geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -1177,6 +1186,7 @@ nGS-Fundstelle
 2024-068
 2025-001
 2025-007
+2025-016
 
 141.41
 Anhang
@@ -7766,6 +7776,20 @@ Dienststelle
 
 Nr.
 
+BUD.A.4127
+
+Bau- und
+Umwelt­
+departement
+
+BUD.A.41.0128 Bau- und
+Umwelt­
+departement
+
+27
+28
+29
+
 Angelegenheit
 
 Ermächtigte
@@ -7798,10 +7822,6 @@ sowie Leiterin oder
 Leiter des Rechtsdienstes des Amtes
 für Umwelt
 
-BUD.A.41.0128 Bau- und
-Umwelt­
-departement
-
 Herausgabe
 amtlicher Akten
 in Strafverfahren
@@ -7819,7 +7839,28 @@ Leiterin oder
 Leiter des Rechtsdienstes des Amtes
 für Umwelt
 
-BUD.B.01.0129 Amt für Raumentwicklung
+Geändert durch VII. Nachtrag vom 16. Mai 2017, nGS 2017-033.
+Eingefügt durch VII. Nachtrag vom 16. Mai 2017, nGS 2017-033.
+Geändert durch VIII. Nachtrag vom 27. Juni 2017, nGS 2017-046.
+
+141.41
+
+Nr.
+
+Zuständige
+Dienststelle
+
+Angelegenheit
+
+Ermächtigte
+Mitarbeiterinnen
+und Mitarbeiter
+
+Umschreibung
+
+Grundlage
+
+BUD.B.01.011 Amt für Raumentwicklung
 und Geoinformation
 
 Verfügungen über
@@ -7838,7 +7879,7 @@ Leiterin oder
 Leiter Abteilung
 Ortsplanung
 
-BUD.B.01.0229 Amt für Raumentwicklung
+BUD.B.01.021 Amt für Raumentwicklung
 und Geoinformation
 
 Verfügungen
@@ -7855,29 +7896,8 @@ Leiter Abteilung
 Bauen ausserhalb
 der Bauzonen
 
-BUD.A.4127
-
-27
-28
-29
-
-Bau- und
-Umwelt­
-departement
-
-Geändert durch VII. Nachtrag vom 16. Mai 2017, nGS 2017-033.
-Eingefügt durch VII. Nachtrag vom 16. Mai 2017, nGS 2017-033.
-Geändert durch VIII. Nachtrag vom 27. Juni 2017, nGS 2017-046.
-
-141.41
-
-Umschreibung
-
-Grundlage
-
-Ermächtigte
-Mitarbeiterinnen
-und Mitarbeiter
+BUD.B.
+01.02.011
 
 Verfügungen über
 Ausnahmebewilligungen betreffend
@@ -7895,29 +7915,19 @@ Leiter Abteilung
 Bauen ausserhalb
 der Bauzonen
 
-BUD.B.01.03 Amt für Raumentwicklung
-und Geoinformation
+BUD.B.01.032 Amt für Raum- Verfügungen nach
+entwicklung
+der Vermessungsund Geoverordnung
+information
 
-Verfügungen
-nach der Verordnung zum Gesetz
-über die amtliche
-Vermessung
-
-Verordnung
-zum Gesetz
-über die amtliche
-Vermessung
+Vermessungsverordnung
 
 Kantonsgeometerin
 oder
 Kantonsgeometer
 
-BUD.B.01.0431 Amt für Raumentwicklung
+BUD.B.01.043 Amt für Raumentwicklung
 und Geoinformation
-
-Stellungnahme und
-Kenntnisnahme
-betreffend kommunale Richtpläne
 
 Art. 3 Bst. a und b
 der Verordnung
@@ -7930,7 +7940,7 @@ für Raument­
 wicklung und
 Geoinforma­tion
 
-BUD.B.01.0531 Amt für Raum- Vorprüfung kommuent­wicklung
+BUD.B.01.053 Amt für Raum- Vorprüfung kommuent­wicklung
 naler Nutzungspläne
 und Geoinforma­tion
 
@@ -7942,7 +7952,7 @@ Baugesetz
 Kreisplanerin oder
 Kreisplaner
 
-BUD.B.01.0631 Amt für Raum- Genehmigung
+BUD.B.01.063 Amt für Raum- Genehmigung
 entwicklung
 kommunaler
 und GeoNutzungspläne
@@ -7959,8 +7969,43 @@ für Raument-­
 wicklung und
 Geoinformation
 
-BUD.B.01.0731 Amt für Raumentwicklung
+Amt für Raumentwicklung
+und Geo­information
+
+Stellungnahme und
+Kenntnisnahme
+betreffend kommunale Richtpläne
+
+1
+Geändert durch VIII. Nachtrag vom 27. Juni 2017, nGS 2017-046.
+2	Geändert durch Abschnitt II des Nachtrags zur Verordnung über die amtliche Vermessung
+vom 29. April 2025, nGS 2025-016 (sGS 760.12).
+3
+Eingefügt durch VIII. Nachtrag vom 27. Juni 2017, nGS 2017-046.
+
+141.41
+Zuständige
+Dienststelle
+
+Nr.
+
+Angelegenheit
+
+Ermächtigte
+Mitarbeiterinnen
+und Mitarbeiter
+
+Umschreibung
+
+Grundlage
+
+BUD.B.01.07 4 Amt für Raumentwicklung
 und Geoinformation
+
+Rekursvernehmlassungen in Rechtsmittelverfahren
+betreffend Genehmigungsverfahren
+von kommunalen
+Nutzungsplänen
 
 Art. 3 Bst. c der
 Verordnung zum
@@ -7973,48 +8018,7 @@ für Raument-­
 wicklung und
 Geoinformation
 
-Zuständige
-Dienststelle
-
-Nr.
-
-BUD.B.
-01.02.0130
-
-30
-31
-
-Amt für Raumentwicklung
-und Geo­information
-
-Angelegenheit
-
-Rekursvernehmlassungen in Rechtsmittelverfahren
-betreffend Genehmigungsverfahren
-von kommunalen
-Nutzungsplänen
-
-Geändert durch VIII. Nachtrag vom 27. Juni 2017, nGS 2017-046.
-Eingefügt durch VIII. Nachtrag vom 27. Juni 2017, nGS 2017-046.
-
-141.41
-
-Nr.
-
-Zuständige
-Dienststelle
-
-Angelegenheit
-
-Ermächtigte
-Mitarbeiterinnen
-und Mitarbeiter
-
-Umschreibung
-
-Grundlage
-
-BUD.B.01.0832 Amt für Raumentwicklung
+BUD.B.01.08 4 Amt für Raumentwicklung
 und Geoinformation
 
 Veranlagung und
@@ -8036,7 +8040,7 @@ für Raument-­
 wicklung und
 Geoinformation
 
-BUD.B.01.0932 Amt für Raumentwicklung
+BUD.B.01.09 4 Amt für Raumentwicklung
 und Geoinformation
 
 Zustimmungen zu
@@ -8056,7 +8060,7 @@ Leiterin oder Leiter
 der Abteilung
 Ortsplanung
 
-BUD.B.02.0133 …
+BUD.B.02.01 5 …
 
 …
 
@@ -8064,7 +8068,7 @@ BUD.B.02.0133 …
 
 …
 
-BUD.B.02.0233 …
+BUD.B.02.02 5
 
 …
 
@@ -8072,7 +8076,9 @@ BUD.B.02.0233 …
 
 …
 
-BUD.B.02.0333 …
+…
+
+BUD.B.02.03 5
 
 …
 
@@ -8080,7 +8086,9 @@ BUD.B.02.0333 …
 
 …
 
-BUD.B.02.0434 Tiefbauamt
+…
+
+BUD.B.02.046 Tiefbauamt
 
 Verfügungen nach
 dem Strassengesetz
@@ -8094,7 +8102,7 @@ Leiterin oder Leiter
 der Dienststelle
 Grundstückgeschäfte
 
-BUD.B.02.0535 …
+BUD.B.02.057 …
 
 …
 
@@ -8102,7 +8110,35 @@ BUD.B.02.0535 …
 
 …
 
-BUD.B.03.0136 Amt für
+4
+5
+6
+7
+
+Eingefügt durch VIII. Nachtrag vom 27. Juni 2017, nGS 2017-046.
+Aufgehoben durch VII. Nachtrag vom 16. Mai 2017, nGS 2017-033.
+Geändert durch XVI. Nachtrag vom 10. November 2020, nGS 2020-097.
+Aufgehoben durch XXIV. Nachtrag vom 21. November 2023, nGS 2023-072.
+
+141.41
+
+Nr.
+
+Zuständige
+Dienststelle
+
+Angelegenheit
+
+Ermächtigte
+Mitarbeiterinnen
+und Mitarbeiter
+
+Umschreibung
+
+Grundlage
+
+BUD.B.03.018 Amt für
+Umwelt
 
 Verfügungen sowie
 Kontroll- und
@@ -8122,38 +8158,7 @@ oder Sektionsleiter
 des Amtes für
 Umwelt
 
-Umwelt
-
-32
-33
-34
-35
-36
-
-Eingefügt durch VIII. Nachtrag vom 27. Juni 2017, nGS 2017-046.
-Aufgehoben durch VII. Nachtrag vom 16. Mai 2017, nGS 2017-033.
-Geändert durch XVI. Nachtrag vom 10. November 2020, nGS 2020-097.
-Aufgehoben durch XXIV. Nachtrag vom 21. November 2023, nGS 2023-072.
-Geändert durch VII. Nachtrag vom 16. Mai 2017, nGS 2017-033.
-
-141.41
-
-Nr.
-
-Zuständige
-Dienststelle
-
-Angelegenheit
-
-Ermächtigte
-Mitarbeiterinnen
-und Mitarbeiter
-
-Umschreibung
-
-Grundlage
-
-BUD.B.03.0237 Amt für
+BUD.B.03.028 Amt für
 Umwelt
 
 Stellungnahmen
@@ -8174,7 +8179,7 @@ sowie Leiterin oder
 Leiter der Sektion
 UVP und Planbeurteilung
 
-BUD.B.03.0338 Amt für
+BUD.B.03.039 Amt für
 Umwelt
 
 Entscheid über
@@ -8192,7 +8197,7 @@ Leiterin oder
 Leiter des Rechtsdienstes des Amtes
 für Umwelt
 
-BUD.B.03.0439 Amt für Umwelt Anordnung der
+BUD.B.03.0410 Amt für Umwelt Anordnung der
 Anmerkung im
 Grundbuch
 
@@ -8206,7 +8211,7 @@ der Abteilung
 Boden und
 Stoffkreislauf
 
-BUD.B.04.0140 Amt für Wasser Verfügungen sowie
+BUD.B.04.0111 Amt für Wasser Verfügungen sowie
 und Energie
 Kontroll- und
 Abnahmeberichte
@@ -8223,26 +8228,10 @@ Abteilungsleiterin
 oder
 Abteilungsleiter
 
-BUD.B.04.0238 Amt für Wasser Entscheid über
-und Energie
-Einsprachen
-
-Art. 131 ff. des
-Planungs- und
-Baugesetzes in
-Verbindung mit
-Anhang 2 Ziff. 1.3
-der Verordnung
-zum Planungsund Baugesetz
-
-Leiterin oder
-Leiter des Rechtsdienstes des Amtes
-für Umwelt
-
-37
-38
-39
-40
+8
+9
+10
+11
 
 Geändert durch VII. Nachtrag vom 16. Mai 2017, nGS 2017-033.
 Geändert durch XI. Nachtrag vom 10. Dezember 2019, nGS 2019-102.
@@ -8264,7 +8253,23 @@ Ermächtigte
 Mitarbeiterinnen
 und Mitarbeiter
 
-BUD.B.04.0341 Amt für Wasser Abschluss der
+BUD.B.04.0212 Amt für Wasser Entscheid über
+und Energie
+Einsprachen
+
+Art. 131 ff. des
+Planungs- und
+Baugesetzes in
+Verbindung mit
+Anhang 2 Ziff. 1.3
+der Verordnung
+zum Planungsund Baugesetz
+
+Leiterin oder
+Leiter des Rechtsdienstes des Amtes
+für Umwelt
+
+BUD.B.04.0313 Amt für Wasser Abschluss der
 und Energie
 Verträge für das
 Rheinunternehmen
@@ -8279,7 +8284,7 @@ Abteilung Rhein
 und Hydrometrie
 
 BUD.B.
-04.03.0142
+04.03.0114
 
 Art. 37b des
 Wasserbaugesetzes
@@ -8288,7 +8293,7 @@ Leiterin oder Leiter
 der Abteilung
 Wasserbau
 
-BUD.B.04.0443 Amt für Wasser Sondernutzungs­
+BUD.B.04.0415 Amt für Wasser Sondernutzungs­
 und Energie
 bewilligungen für
 Bauten und Anlagen
@@ -8309,7 +8314,7 @@ Leiter der
 Abteilung
 Wasserbau
 
-BUD.B.04.0543 Amt für Wasser Bewilligungen für
+BUD.B.04.0515 Amt für Wasser Bewilligungen für
 und Energie
 den Materialbezug
 aus Oberflächen­
@@ -8331,7 +8336,7 @@ Leiter der
 Abteilung
 Wasserbau
 
-BUD.B.04.0644 Amt für Wasser Zustimmungen im
+BUD.B.04.0616 Amt für Wasser Zustimmungen im
 und Energie
 Zusammenhang mit
 Naturgefahren
@@ -8344,15 +8349,17 @@ Leiterin oder Leiter
 der Abteilung
 Naturgefahren
 
-41
-42
-43
-44
+12
+13
+14
+15
+16
 
 Amt für Wasser Zustimmung zur
 und Energie
 Baubewilligung
 
+Geändert durch XI. Nachtrag vom 10. Dezember 2019, nGS 2019-102.
 Geändert durch XXIV. Nachtrag vom 21. November 2023, nGS 2023-072.
 Eingefügt durch XX. Nachtrag vom 9. November 2021, nGS 2021-084.
 Eingefügt durch VII. Nachtrag vom 16. Mai 2017, nGS 2017-033.
