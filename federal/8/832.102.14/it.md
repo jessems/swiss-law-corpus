@@ -4,8 +4,8 @@ sr: "832.102.14"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/867"
 title: "Ordinanza del DFI del 20 novembre 2012 sugli insiemi di dati per la trasmissione dei dati tra fornitori di prestazioni e assicuratori"
 lang: "it"
-version: "2023-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/867/20230701/it/xml/fedlex-data-admin-ch-eli-cc-2012-867-20230701-it-xml-4.xml"
+version: "2025-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/867/20250601/it/xml/fedlex-data-admin-ch-eli-cc-2012-867-20250601-it-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza del DFI<br>sugli insiemi di dati per la trasmissione dei dati tra fornitori di prestazioni e assicuratori
 
-del 20 novembre 2012 (Stato 1° luglio 2023)
+del 20 novembre 2012 (Stato 1° giugno 2025)
 
 Il Dipartimento federale dell’interno (DFI),
 
@@ -39,13 +39,10 @@ Allegato
 
 ### 1.1 Abbreviazioni e definizioni
 
-CHOP Classificazione svizzera degli interventi chirurgici
-
-GM German Modification
-
-Statistica medica Statistica medica degli stabilimenti ospedalieri di cui al numero 62 dell’allegato dell’ordinanza del 30 giugno 1993[^2] sull’esecuzione di rilevazioni statistiche federali
-
-ICD-10 Classificazione statistica internazionale delle malattie e dei problemi sanitari correlati
+- CHOP Classificazione svizzera degli interventi chirurgici
+- GM German Modification
+- SpiGes Rilevazione dei dati dei fornitori di prestazioni ai sensi dell’articolo 59*a* della legge federale del 18 marzo 1994[^2] sull’assicurazione malattie e dell’articolo 30 dell’ordinanza del 27 giugno 1995[^3] sull’assicurazione malattie nell’ambito dell’assistenza sanitaria in caso di degenza ospedaliera
+- ICD-10 Classificazione statistica internazionale delle malattie e dei problemi sanitari correlati
 
 ### 1.2 Insieme di dati medici
 
@@ -64,7 +61,7 @@ ICD-10 Classificazione statistica internazionale delle malattie e dei problemi s
 | Durata della respirazione artificiale | 4.4.V01 | Numero di ore |
 | Peso all’ammissione | 4.5.V01 | In grammi |
 | Chiarimento garante | 2.2.V06 | 0 = no 1 = sì 9 = sconosciuto |
-| Motivazione della degenza in ospedale | – | Secondo la colonna «N.» dell’allegato 1*a* cifra II dell’ordinanza del 29 settembre 1995[^3] sulle prestazioni |
+| Motivazione della degenza in ospedale | – | Secondo la colonna «N.» dell’allegato 1*a* cifra II dell’ordinanza del 29 settembre 1995[^4] sulle prestazioni |
 
 ### 1.3 Insieme di dati amministrativi
 
@@ -97,5 +94,6 @@ ICD-10 Classificazione statistica internazionale delle malattie e dei problemi s
 | Data di nascita della madre | 2.3.V01 | Indicazione della data (anno e mese) |
 
 [^1]: RS 832.102
-[^2]: RS 431.012.1
-[^3]: RS 832.112.31
+[^2]: RS 832.10
+[^3]: RS 832.102
+[^4]: RS 832.112.31

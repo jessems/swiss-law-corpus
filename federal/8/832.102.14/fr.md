@@ -4,8 +4,8 @@ sr: "832.102.14"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/867"
 title: "Ordonnance du DFI du 20 novembre 2012 sur les fichiers de données pour la transmission des données entre fournisseurs de prestations et assureurs"
 lang: "fr"
-version: "2023-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/867/20230701/fr/xml/fedlex-data-admin-ch-eli-cc-2012-867-20230701-fr-xml-4.xml"
+version: "2025-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/867/20250601/fr/xml/fedlex-data-admin-ch-eli-cc-2012-867-20250601-fr-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance du DFI<br>sur les fichiers de données pour la transmission <br>des données entre fournisseurs de prestations et assureurs
 
-du 20 novembre 2012 (État le 1<sup>er</sup> juillet 2023)
+du 20 novembre 2012 (État le 1<sup>er</sup> juin 2025)
 
 Le Département fédéral de l’intérieur (DFI),
 
@@ -41,7 +41,7 @@ Annexe
 
 - CHOP Classification suisse des interventions chirurgicales
 - GM German Modification
-- Statistique médicale Statistique médicale des hôpitaux visée au ch. 62 de l’annexe de l’ordonnance du 30 juin 1993 concernant l’exécution des relevés statistiques fédéraux[^2]
+- SpiGes Relevé des données des fournisseurs de prestations au sens de l’art. 59*a* de la loi fédérale du 18 mars 1994 sur l’assurance-maladie[^2] et de l’art. 30 de l’ordonnance du 27 juin 1995 sur l’assurance-maladie[^3] dans le domaine des services de santé en cas de séjour hospitalier
 - CIM-10 Classification statistique internationale des maladies et des problèmes de santé connexes
 
 ### 1.2 Fichier de données médicales
@@ -61,7 +61,7 @@ Annexe
 | Durée de la ventilation artificielle | 4.4.V01 | Nombre d’heures |
 | Poids à l’admission | 4.5.V01 | En grammes |
 | Prise en charge | 2.2.V06 | 0 = non 1 = oui 9 = inconnu |
-| Justification pour le séjour <br>à l’hôpital | – | Selon colonne «N<sup>o</sup>» de l’annexe 1*a*, ch. II, de l’ordonnance du 29 septembre 1995 sur les prestations de l’assurance des soins[^3] |
+| Justification pour le séjour <br>à l’hôpital | – | Selon colonne «N<sup>o</sup>» de l’annexe 1*a*, ch. II, de l’ordonnance du 29 septembre 1995 sur les prestations de l’assurance des soins[^4] |
 
 ### 1.3 Fichier de données administratives
 
@@ -94,5 +94,6 @@ Annexe
 | Date de naissance de la mère | 2.3.V01 | Date (année et mois) |
 
 [^1]: RS 832.102
-[^2]: RS 431.012.1
-[^3]: RS 832.112.31
+[^2]: RS 832.10
+[^3]: RS 832.102
+[^4]: RS 832.112.31
