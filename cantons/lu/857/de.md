@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "857"
 title: "Vollzugsverordnung zur Bundesgesetzgebung über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer"
 lang: "de"
-version: "2019-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/857/versions/3363/show_as_json"
+version: "2025-06-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/857/versions/4474/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11046"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Vollzugsverordnung<br>zur Bundesgesetzgebung über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer
 
-vom 25.05.2004 (Stand 01.01.2019)
+vom 25.05.2004 (Stand 01.06.2025)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -58,7 +58,7 @@ beschliesst:
 
 ###### § 6 Entschädigungen
 
-<sup>1</sup> Die Mitglieder der tripartiten Arbeitsmarktkommission und die von ihr beigezogenen Personen haben Anspruch auf Vergütungen gemäss Anhang 6 zur Besoldungsverordnung für das Staatspersonal vom 24. September 2002[^8].
+<sup>1</sup> Die Mitglieder der tripartiten Arbeitsmarktkommission und die von ihr beigezogenen Personen haben Anspruch auf Vergütungen gemäss Anhang 3 zur Besoldungsverordnung für das Staatspersonal vom 24. September 2002[^8]. \*
 
 ###### § 7 Meldestelle für entsandte Arbeitnehmerinnen und Arbeitnehmer
 
@@ -100,6 +100,7 @@ G 2004 321
 | § 1 Abs. 1 | 20.11.2018 | 01.01.2019 | geändert | G 2018-083 |
 | § 2 Abs. 1 | 20.11.2018 | 01.01.2019 | geändert | G 2018-083 |
 | § 3 Abs. 1 | 20.11.2018 | 01.01.2019 | geändert | G 2018-083 |
+| § 6 Abs. 1 | 15.04.2025 | 01.06.2025 | geändert | G 2025-042 |
 | § 7 Abs. 1 | 20.11.2018 | 01.01.2019 | geändert | G 2018-083 |
 | § 7 Abs. 2 | 20.11.2018 | 01.01.2019 | geändert | G 2018-083 |
 | § 7 Abs. 3 | 20.11.2018 | 01.01.2019 | geändert | G 2018-083 |
@@ -123,6 +124,7 @@ G 2004 321
 | 20.11.2018 | 01.01.2019 | § 9 Abs. 1 | geändert | G 2018-083 |
 | 20.11.2018 | 01.01.2019 | § 10 Abs. 1 | geändert | G 2018-083 |
 | 20.11.2018 | 01.01.2019 | § 11 Abs. 2 | geändert | G 2018-083 |
+| 15.04.2025 | 01.06.2025 | § 6 Abs. 1 | geändert | G 2025-042 |
 
 [^1]: SR 823.20
 [^2]: SR 220
