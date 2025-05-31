@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IV B/1/3"
 title: "Gesetz über Schule und Bildung"
 lang: "de"
-version: "2023-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20B/1/3/versions/2390/show_as_json"
+version: "2025-06-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20B/1/3/versions/2568/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6994"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über Schule und Bildung
 
 (Bildungsgesetz)
 
-Vom 06.05.2001 (Stand 01.01.2023)
+Vom 06.05.2001 (Stand 01.06.2025)
 
 Erlassen von der Landsgemeinde am 6. Mai 2001
 
@@ -634,7 +634,7 @@ Erlassen von der Landsgemeinde am 6. Mai 2001
 
 <sup>4</sup> … \*
 
-<sup>5</sup> Die Beschwerdefrist beträgt unter Vorbehalt der nachfolgenden Ausnahmen 30 Tage; in Promotions- und Prüfungsangelegenheiten sowie bei allen übrigen Entscheiden betreffend den Zugang zu oder den Verbleib in Bildungsgängen beträgt sie zehn Tage.
+<sup>5</sup> Die Beschwerdefrist beträgt unter Vorbehalt der nachfolgenden Ausnahmen 30 Tage; in Promotions- und Prüfungsangelegenheiten sowie bei allen übrigen Entscheiden betreffend den Zugang zu oder den Verbleib in Bildungsgängen beträgt sie zehn Tage. In solchen Fällen finden die Vorschriften zum Stillstand der Fristen keine Anwendung. \*
 
 ###### Art. 115 Privatschulen
 
@@ -655,6 +655,10 @@ Erlassen von der Landsgemeinde am 6. Mai 2001
 ###### Art. 118 \* Übergangsbestimmung zur Änderung vom 3. Mai 2009
 
 <sup>1</sup> Die Verschiebung des Stichtags auf das Datum gemäss Artikel 43 Absatz 1 erfolgt während drei Jahren gestaffelt um einen Monat pro Schuljahr. Der Regierungsrat legt den Beginn der Verschiebung fest, sobald das Harmos-Konkordat zustande gekommen ist.[^17]
+
+###### Art. 118a \* Übergangsbestimmung zur Änderung vom 4. Mai 2025
+
+<sup>1</sup> Mit Ausnahme dieses Artikels und von Artikel 114 Absatz 5 sind die Änderungen vom 4. Mai 2025 erst ab dem 1. August 2026 rechtswirksam.
 
 ###### Art. 119 Inkrafttreten
 
@@ -824,6 +828,8 @@ SBE VII/9 448
 | 01.05.2022 | 01.01.2023 | Art. 54 Abs. 4 | aufgehoben | SBE 2022 61 |
 | 01.05.2022 | 01.01.2023 | Art. 105 Abs. 3 | aufgehoben | SBE 2022 61 |
 | 01.05.2022 | 01.01.2023 | Art. 105a | aufgehoben | SBE 2022 61 |
+| 04.05.2025 | 01.06.2025 | Art. 114 Abs. 5 | geändert | SBE 2025 14 / SBE 2025 16 |
+| 04.05.2025 | 01.06.2025 | Art. 118a | eingefügt | SBE 2025 14 / SBE 2025 16 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -984,9 +990,11 @@ SBE VII/9 448
 | Art. 114 Abs. 2 | 03.05.2009 | 01.08.2011 | geändert | SBE XI/2 144 |
 | Art. 114 Abs. 3 | 04.05.2008 | 01.01.2009 | geändert | SBE X/7 515 |
 | Art. 114 Abs. 4 | 04.05.2008 | 01.01.2009 | aufgehoben | SBE X/7 515 |
+| Art. 114 Abs. 5 | 04.05.2025 | 01.06.2025 | geändert | SBE 2025 14 / SBE 2025 16 |
 | Art. 115 Abs. 2 | 03.05.2009 | 01.08.2011 | geändert | SBE XI/2 144 |
 | Art. 115 Abs. 3 | 03.05.2009 | 01.08.2011 | eingefügt | SBE XI/2 144 |
 | Art. 118 | 03.05.2009 | 01.08.2011 | totalrevidiert | SBE XI/2 144 |
+| Art. 118a | 04.05.2025 | 01.06.2025 | eingefügt | SBE 2025 14 / SBE 2025 16 |
 
 [^1]: GS II E/2
 [^2]: GS IV B/31/1
