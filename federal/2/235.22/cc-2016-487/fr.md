@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/487"
 title: "Ordonnance du 17 août 2016 sur le système d'information E-VERA (O E-VERA)"
 short: "O E-VERA"
 lang: "fr"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/487/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2016-487-20240101-fr-xml-4.xml"
+version: "2025-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/487/20250601/fr/xml/fedlex-data-admin-ch-eli-cc-2016-487-20250601-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur le système d’information E-VERA
 
 (O E-VERA)
 
-du 17 août 2016 (État le 1<sup>er</sup> janvier 2024)
+du 17 août 2016 (État le 1<sup>er</sup> juin 2025)
 
 Le Conseil fédéral suisse,
 
@@ -106,23 +106,23 @@ Les services énumérés ci-après peuvent consulter en ligne les données menti
 
 Les données mentionnées à l’annexe 1 sont transmises automatiquement et sous forme chiffrée aux services énumérés ci-après:
 
-- a. l’Office fédéral de la statistique: dans le cadre de l’ordonnance du 30 juin 1993 sur les relevés statistiques[^13] et de l’ordonnance du 21 novembre 2007 sur l’harmonisation des registres[^14];
+- a.[^13] l’Office fédéral de la statistique: dans le cadre de l’ordonnance du 30 avril 2025 sur la statistique fédérale[^14] et de l’ordonnance du 21 novembre 2007 sur l’harmonisation des registres[^15];
 - b. la CSC: pour la réalisation des mutations signalées par les représentations et qui concernent des dossiers gérés par la CSC;
 - c. la CdC: pour la vérification et l’attribution du numéro AVS.
 
 <sup>3</sup> Les représentations et la DC peuvent également communiquer des données saisies dans E-VERA à d’autres autorités, si ces dernières ont besoin de ces données pour accomplir leurs tâches.
 
-<sup>4</sup> Les annonces relatives aux changements concernant le droit de vote sont transmises de manière automatique et chiffrée aux autorités responsables du registre électoral, ou mises à leur disposition au moyen du guichet en ligne.[^15]
+<sup>4</sup> Les annonces relatives aux changements concernant le droit de vote sont transmises de manière automatique et chiffrée aux autorités responsables du registre électoral, ou mises à leur disposition au moyen du guichet en ligne.[^16]
 
-###### Art. 8a[^16] Traitement des documents
+###### Art. 8a[^17] Traitement des documents
 
 Les documents traités dans E-VERA sont classés dans le système de gestion des affaires pertinent. Une fois traités, ils sont effacés d’E-VERA.
 
-###### Art. 9 Destruction des données[^17]
+###### Art. 9 Destruction des données[^18]
 
 <sup>1</sup>
 
-Les données relatives à une personne sont détruites cinq ans après la saisie de l’une des indications énumérées ci-après, mais au plus tard après que la personne concernée a atteint l’âge de 115 ans:[^18]
+Les données relatives à une personne sont détruites cinq ans après la saisie de l’une des indications énumérées ci-après, mais au plus tard après que la personne concernée a atteint l’âge de 115 ans:[^19]
 
 - a. départ annoncé;
 - b. personne décédée;
@@ -148,13 +148,13 @@ Les données relatives à une personne sont détruites cinq ans après la saisie
 
 <sup>3</sup> La personne responsable de l’application sert d’interface entre l’administrateur système et les utilisateurs. Elle est rattachée à la DC.
 
-###### Art. 12[^19] Interfaces
+###### Art. 12[^20] Interfaces
 
 <sup>1</sup> E-VERA dispose d’une interface avec le système d’information EDAssist+.
 
 <sup>2</sup> L’annexe 2 indique les données qui sont transmises par E-VERA au système d’information EDAssist+ et précise à quelle périodicité elles doivent l’être.
 
-<sup>3</sup> Les documents visés à l’art. 7, al. 2, sont transmis à EDAssist+ au moyen d’une interface dans la mesure où le DFAE en a besoin pour effectuer les tâches décrites à l’art. 3 de l’ordonnance du 18 juin 2021 sur les systèmes d’information consulaires du Département fédéral des affaires étrangères[^20].
+<sup>3</sup> Les documents visés à l’art. 7, al. 2, sont transmis à EDAssist+ au moyen d’une interface dans la mesure où le DFAE en a besoin pour effectuer les tâches décrites à l’art. 3 de l’ordonnance du 18 juin 2021 sur les systèmes d’information consulaires du Département fédéral des affaires étrangères[^21].
 
 <sup>4</sup> Les données nécessaires à la création de dossiers personnels électroniques dans le système standardisé de gestion des affaires GEVER sont transmises au système au moyen d’une interface.
 
@@ -170,11 +170,11 @@ Les données relatives à une personne sont détruites cinq ans après la saisie
 
 <sup>1</sup>
 
-La sécurité des données et la sécurité de l’information sont régies par:[^21]
+La sécurité des données et la sécurité de l’information sont régies par:[^22]
 
-- a.[^22] l’ordonnance du 31 août 2022 sur la protection des données[^23];
-- b.[^24] l’ordonnance du 8 novembre 2023 sur la sécurité de l’information[^25];
-- c.[^26] …
+- a.[^23] l’ordonnance du 31 août 2022 sur la protection des données[^24];
+- b.[^25] l’ordonnance du 8 novembre 2023 sur la sécurité de l’information[^26];
+- c.[^27] …
 
 <sup>2</sup> La DC édicte un règlement relatif au traitement des données. Ce dernier définit les mesures techniques et organisationnelles requises pour assurer la sécurité des données ainsi que le contrôle du traitement des données.
 
@@ -182,19 +182,19 @@ La sécurité des données et la sécurité de l’information sont régies par:
 
 <sup>1</sup> Les accès à E-VERA et les modifications qui y sont effectuées sont journalisés en permanence.
 
-<sup>2</sup> Les procès-verbaux de journalisation sont conservés pendant un an, séparément du système dans lequel les données personnelles sont traitées.[^27]
+<sup>2</sup> Les procès-verbaux de journalisation sont conservés pendant un an, séparément du système dans lequel les données personnelles sont traitées.[^28]
 
 # Section 5 Dispositions finales
 
 ###### Art. 16 Abrogation d’un autre acte
 
-L’ordonnance VERA du 7 juin 2004[^28] est abrogée.
+L’ordonnance VERA du 7 juin 2004[^29] est abrogée.
 
 ###### Art. 17 Modification d’autres actes
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-…[^29]
+…[^30]
 
 ###### Art. 18 Entrée en vigueur
 
@@ -284,20 +284,21 @@ Annexe 2
 [^10]: Nouvelle teneur selon l’annexe ch. II 11 de l’O du 17 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 800).
 [^11]: Nouvelle teneur selon le ch. I de l’O du 25 oct. 2023, en vigueur depuis le 1er déc. 2023 (RO 2023 636).
 [^12]: Introduit par le ch. I de l’O du 25 oct. 2023, en vigueur depuis le 1er déc. 2023 (RO 2023 636).
-[^13]: RS 431.012.1
-[^14]: RS 431.021
-[^15]: Introduit par le ch. I de l’O du 25 oct. 2023, en vigueur depuis le 1er déc. 2023 (RO 2023 636).
+[^13]: Nouvelle teneur selon l’annexe 3 ch. 4 de l’O du 30 avr. 2025 sur la statistique fédérale, en vigueur depuis le 1er juin 2025 (RO 2025 318).
+[^14]: RS 431.011
+[^15]: RS 431.021
 [^16]: Introduit par le ch. I de l’O du 25 oct. 2023, en vigueur depuis le 1er déc. 2023 (RO 2023 636).
-[^17]: Nouvelle teneur selon l’annexe 2 ch. II 31 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^17]: Introduit par le ch. I de l’O du 25 oct. 2023, en vigueur depuis le 1er déc. 2023 (RO 2023 636).
 [^18]: Nouvelle teneur selon l’annexe 2 ch. II 31 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
-[^19]: Nouvelle teneur selon le ch. I de l’O du 25 oct. 2023, en vigueur depuis le 1er déc. 2023 (RO 2023 636).
-[^20]: RS 852.12
-[^21]: Nouvelle teneur selon l’annexe 2 ch. II 12 de l’O du 8 nov. 2023 sur la sécurité de l’information, en vigueur depuis le 1er janv. 2024 (RO 2023 735).
-[^22]: Nouvelle teneur selon l’annexe 2 ch. II 31 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
-[^23]: RS 235.11
-[^24]: Nouvelle teneur selon l’annexe 2 ch. II 12 de l’O du 8 nov. 2023 sur la sécurité de l’information, en vigueur depuis le 1er janv. 2024 (RO 2023 735).
-[^25]: RS 128.1
-[^26]: Abrogée par l’annexe ch. 12 de l’O du 24 fév. 2021, avec effet au 1er avr. 2021 (RO 2021 132).
-[^27]: Nouvelle teneur selon l’annexe 2 ch. II 31 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
-[^28]: [RO 2004 2997, 2007 6719 annexe ch. 4,2012 337 art. 19]
-[^29]: Les mod. peuvent être consultées au RO 2016 2933.
+[^19]: Nouvelle teneur selon l’annexe 2 ch. II 31 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^20]: Nouvelle teneur selon le ch. I de l’O du 25 oct. 2023, en vigueur depuis le 1er déc. 2023 (RO 2023 636).
+[^21]: RS 852.12
+[^22]: Nouvelle teneur selon l’annexe 2 ch. II 12 de l’O du 8 nov. 2023 sur la sécurité de l’information, en vigueur depuis le 1er janv. 2024 (RO 2023 735).
+[^23]: Nouvelle teneur selon l’annexe 2 ch. II 31 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^24]: RS 235.11
+[^25]: Nouvelle teneur selon l’annexe 2 ch. II 12 de l’O du 8 nov. 2023 sur la sécurité de l’information, en vigueur depuis le 1er janv. 2024 (RO 2023 735).
+[^26]: RS 128.1
+[^27]: Abrogée par l’annexe ch. 12 de l’O du 24 fév. 2021, avec effet au 1er avr. 2021 (RO 2021 132).
+[^28]: Nouvelle teneur selon l’annexe 2 ch. II 31 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^29]: [RO 2004 2997; 2007 6719 annexe ch. 4;2012 337 art. 19]
+[^30]: Les mod. peuvent être consultées au RO 2016 2933.
