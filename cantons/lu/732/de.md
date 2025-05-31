@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "732"
 title: "Verordnung über Grundeigentümer-Beiträge an öffentliche Werke"
 lang: "de"
-version: "2014-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/732/versions/2665/show_as_json"
+version: "2025-06-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/732/versions/4470/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11403"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über Grundeigentümer-Beiträge an öffentliche Werke
 
 (Perimeterverordnung, PV)
 
-vom 16.10.1969 (Stand 01.01.2014)
+vom 16.10.1969 (Stand 01.06.2025)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -187,7 +187,7 @@ des von der Gemeinde als beitragspflichtig erachteten Grundstücks oder Grundst�
 
 <sup>1</sup> Wo nicht nur an die Bau-, sondern auch an die Betriebs- und Unterhaltskosten Beiträge erhoben werden, bleibt die einmal ermittelte anteilmässige Beitragspflicht grundsätzlich unverändert. Sie darf von der Gemeinde nur bei wesentlicher Veränderung der gemäss den §§ 7–9 massgebenden Verhältnisse von Amtes wegen oder auf begründetes Gesuch eines beteiligten Grundeigentümers hin abgeändert werden. \*
 
-<sup>2</sup> Die Neufestsetzung der anteilmässigen Beitragspflicht ist den betreffenden Grundeigentümern mit eingeschriebenem Brief mitzuteilen. Im übrigen gelten für das Verfahren die §§ 20 ff.
+<sup>2</sup> Die Neufestsetzung der anteilmässigen Beitragspflicht ist den betreffenden Grundeigentümern schriftlich mitzuteilen. Im Übrigen gelten für das Verfahren die §§ 20 ff. \*
 
 ## 2.2 Verfahren
 
@@ -206,7 +206,7 @@ des von der Gemeinde als beitragspflichtig erachteten Grundstücks oder Grundst�
 
 ###### § 21 Mitteilung
 
-<sup>1</sup> Der Kostenverteiler ist den Eigentümern der beitragspflichtigen Grundstücke mit eingeschriebenem Brief vollumfänglich mitzuteilen.
+<sup>1</sup> Der Kostenverteiler ist den Eigentümern der beitragspflichtigen Grundstücke vollumfänglich schriftlich mitzuteilen. \*
 
 <sup>2</sup> Der Beitragsplan ist entweder dem Kostenverteiler beizulegen oder durch die Gemeinde während 30 Tagen zur Einsichtnahme bereitzuhalten. Zur Einsichtnahme ist jedermann berechtigt, der ein Interesse glaubhaft macht. \*
 
@@ -329,9 +329,11 @@ V XVII 776
 | § 16 | 11.12.2007 | 01.01.2008 | geändert | G 2007 445 |
 | § 17 | 25.09.2001 | 01.01.2002 | geändert | G 2001 469 |
 | § 19 Abs. 1 | 11.12.2007 | 01.01.2008 | geändert | G 2007 445 |
+| § 19 Abs. 2 | 15.04.2025 | 01.06.2025 | geändert | G 2025-042 |
 | § 20 Abs. 1 | 11.12.2007 | 01.01.2008 | geändert | G 2007 445 |
 | § 20 Abs. 1, 4. | 09.08.1994 | 01.09.1994 | geändert | G 1994 164 |
 | § 20 Abs. 2 | 11.12.2007 | 01.01.2008 | geändert | G 2007 445 |
+| § 21 Abs. 1 | 15.04.2025 | 01.06.2025 | geändert | G 2025-042 |
 | § 21 Abs. 2 | 11.12.2007 | 01.01.2008 | geändert | G 2007 445 |
 | § 22 | 11.12.2007 | 01.01.2008 | geändert | G 2007 445 |
 | § 23 | 11.05.1973 | 01.06.1973 | Titel geändert | V XVIII 657 |
@@ -404,6 +406,8 @@ V XVII 776
 | 30.04.2013 | 01.06.2013 | § 23 Abs. 3 | geändert | G 2013 187 |
 | 30.04.2013 | 01.06.2013 | § 32 Abs. 1 | geändert | G 2013 187 |
 | 29.10.2013 | 01.01.2014 | § 9 Abs. 2, a. | geändert | G 2013 523 |
+| 15.04.2025 | 01.06.2025 | § 19 Abs. 2 | geändert | G 2025-042 |
+| 15.04.2025 | 01.06.2025 | § 21 Abs. 1 | geändert | G 2025-042 |
 
 [^1]: SRL Nr. 735
 [^2]: SRL Nr. 921
