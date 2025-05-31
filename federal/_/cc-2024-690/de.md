@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2024/690"
 title: "Verordnung des UVEK vom 20. November 2024 über den Herkunftsnachweis für Brenn- und Treibstoffe (VHBT)"
 short: "VHBT"
 lang: "de"
-version: "2025-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/690/20250501/de/xml/fedlex-data-admin-ch-eli-cc-2024-690-20250501-de-xml.xml"
+version: "2025-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/690/20250601/de/xml/fedlex-data-admin-ch-eli-cc-2024-690-20250601-de-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung des UVEK <br>über den Herkunftsnachweis für Brenn- und Treibstoffe
 
 (VHBT)
 
-vom 20. November 2024 (Stand am 1. Mai 2025)
+vom 20. November 2024 (Stand am 1. Juni 2025)
 
 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK),
 
@@ -111,7 +111,7 @@ Produzenten von Brenn- oder Treibstoffen oder von ihnen beauftragte Dritte müss
 
 ###### Art. 7 Meldepflicht für die Gesamtenergiestatistik
 
-<sup>1</sup> Produzenten, die das von ihnen produzierte Biogas nicht vollumfänglich ins Gasnetz einspeisen oder nicht vollumfänglich an einer Tankstelle verkaufen, müssen der Vollzugsstelle für die Gesamtenergiestatistik nach Anhang Ziffer 167 der Statistikerhebungserhebungsverordnung vom 30. Juni 1993[^16] die Brennstoffleistung sowie die installierte elektrische und thermische Nennleistung unter Berücksichtigung allfälliger Erweiterungen melden.
+<sup>1</sup> Produzenten, die das von ihnen produzierte Biogas nicht vollumfänglich ins Gasnetz einspeisen oder nicht vollumfänglich an einer Tankstelle verkaufen, müssen der Vollzugsstelle für die Gesamtenergiestatistik nach Anhang 2 Ziffer 03.03 der Bundesstatistikverordnung vom 30. April 2025[^16] die Brennstoffleistung sowie die installierte elektrische und thermische Nennleistung unter Berücksichtigung allfälliger Erweiterungen melden.[^17]
 
 <sup>2</sup>
 
@@ -131,14 +131,14 @@ Produzenten von Biogas, die über einen Wärmezähler verfügen, müssen der Vol
 Um in der Datenbank nach Artikel 9 erfasst zu werden, muss ein ausländischer Herkunftsnachweis für erneuerbare Gase oder ein anderes ausländisches Zertifikat für erneuerbare Gase folgende Bedingungen erfüllen:
 
 - a. Das erneuerbare Gas wird nach dem Stand der Technik aus biogenen Abfällen oder Produktionsrückständen hergestellt.
-- b.[^17]
+- b.[^18]
   Für das erneuerbare Gas, das aus anderen erneuerbaren Energieträgern als Biomasse hergestellt wird, muss vorliegen:
-  - 1. ein gültiges Zertifikat, das durch ein anerkanntes System nach Artikel 30 Absatz 4 der Richtlinie (EU) 2018/2001[^18] ausgestellt worden ist;
+  - 1. ein gültiges Zertifikat, das durch ein anerkanntes System nach Artikel 30 Absatz 4 der Richtlinie (EU) 2018/2001[^19] ausgestellt worden ist;
   - 2. eine Begleitdokumentation, aus der hervorgeht, dass es sich um einen erneuerbaren Kraftstoff nicht biogenen Ursprungs nach Artikel 2 Nummer 36 der Richtlinie (EU) 2018/2001 handelt.
-- c. Das ausländische Zertifikat für erneuerbare Gase wurde von einem nationalen Register ausgegeben oder über das «European Renewable Gas Registry»[^19] gehandelt oder beruht auf dem europäischen Energiezertifikatsstandard[^20] der «Association of Issuing Bodies» [^21].
+- c. Das ausländische Zertifikat für erneuerbare Gase wurde von einem nationalen Register ausgegeben oder über das «European Renewable Gas Registry»[^20] gehandelt oder beruht auf dem europäischen Energiezertifikatsstandard[^21] der «Association of Issuing Bodies» [^22].
 - d. Das erneuerbare Gas wurde in das europäische Gasnetz eingespeist.
 
-<sup>2</sup> Das BFE veröffentlicht Richtlinien zu den Belegen, nach denen das erneuerbare Gas nach dem Stand der Technik aus biogenen Abfällen oder Produktionsrückständen hergestellt wurde.[^22]
+<sup>2</sup> Das BFE veröffentlicht Richtlinien zu den Belegen, nach denen das erneuerbare Gas nach dem Stand der Technik aus biogenen Abfällen oder Produktionsrückständen hergestellt wurde.[^23]
 
 <sup>3</sup> Wird ein ausländisches Zertifikat für erneuerbare Gase in der Datenbank nach Artikel 9 erfasst, so ist es im ursprünglichen Register zu löschen.
 
@@ -177,7 +177,7 @@ Die Vollzugsstelle plausibilisiert regelmässig:
 
 <sup>4</sup> Sie stellt dem BFE alle zur Aufsicht notwendigen Unterlagen und Informationen zur Verfügung.
 
-<sup>5</sup> Sie vertritt die Schweiz in der «Association of Issuing Bodies»[^23] und in weiteren internationalen Gremien.
+<sup>5</sup> Sie vertritt die Schweiz in der «Association of Issuing Bodies»[^24] und in weiteren internationalen Gremien.
 
 # 6. Abschnitt: Inkrafttreten
 
@@ -200,11 +200,12 @@ Diese Verordnung tritt am 1. Januar 2025 in Kraft.
 [^13]: SR 814.311.1
 [^14]: Fassung gemäss Ziff. I der V des UVEK vom 3. April 2025, in Kraft seit 1. Mai 2025 (AS 2025 249).
 [^15]: Richtlinie (EU) 2018/2001 des Europäischen Parlaments und des Rates vom 11. Dezember 2018 zur Förderung der Nutzung von Energie aus erneuerbaren Quellen (Neufassung), ABl. L 328 vom 21. Dezember 2018, S. 82, zuletzt geändert durch Richtlinie (EU) 2024/1711 des Europäischen Parlaments und des Rates, ABl. L, 2024/1711, 26.6. 2024.
-[^16]: SR 431.012.1
-[^17]: Fassung gemäss Ziff. I der V des UVEK vom 3. April 2025, in Kraft seit 1. Mai 2025 (AS 2025 249).
-[^18]: Richtlinie (EU) 2018/2001 des Europäischen Parlaments und des Rates vom 11. Dezember 2018 zur Förderung der Nutzung von Energie aus erneuerbaren Quellen (Neufassung), ABl. L 328 vom 21.12.2018, S. 82; zuletzt geändert durch Richtlinie (EU) 2024/1711, ABl. L 2024/1711, 26.6.2023.
-[^19]: www.ergar.org > ERGaR Schemes
-[^20]: www.aib-net.org > EECS > EECS Rules
-[^21]: www.aib-net.org > AIB
-[^22]: Fassung gemäss Ziff. I der V des UVEK vom 3. April 2025, in Kraft seit 1. Mai 2025 (AS 2025 249).
-[^23]: www.aib-net.org > AIB
+[^16]: SR 431.011
+[^17]: Fassung gemäss Ziff. I der V des UVEK vom 3. April 2025, in Kraft seit 1. Juni 2025 (AS 2025 249).
+[^18]: Fassung gemäss Ziff. I der V des UVEK vom 3. April 2025, in Kraft seit 1. Mai 2025 (AS 2025 249).
+[^19]: Richtlinie (EU) 2018/2001 des Europäischen Parlaments und des Rates vom 11. Dezember 2018 zur Förderung der Nutzung von Energie aus erneuerbaren Quellen (Neufassung), ABl. L 328 vom 21.12.2018, S. 82; zuletzt geändert durch Richtlinie (EU) 2024/1711, ABl. L 2024/1711, 26.6.2023.
+[^20]: www.ergar.org > ERGaR Schemes
+[^21]: www.aib-net.org > EECS > EECS Rules
+[^22]: www.aib-net.org > AIB
+[^23]: Fassung gemäss Ziff. I der V des UVEK vom 3. April 2025, in Kraft seit 1. Mai 2025 (AS 2025 249).
+[^24]: www.aib-net.org > AIB

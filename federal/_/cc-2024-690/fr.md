@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2024/690"
 title: "Ordonnance du DETEC du 20 novembre 2024 sur la garantie d’origine pour les combustibles et les carburants (OGOC)"
 short: "OGOC"
 lang: "fr"
-version: "2025-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/690/20250501/fr/xml/fedlex-data-admin-ch-eli-cc-2024-690-20250501-fr-xml.xml"
+version: "2025-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/690/20250601/fr/xml/fedlex-data-admin-ch-eli-cc-2024-690-20250601-fr-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance du DETEC<br>sur la garantie d’origine pour les combustibles et les 
 
 (OGOC)
 
-du 20 novembre 2024 (État le 1<sup>er</sup> mai 2025)
+du 20 novembre 2024 (État le 1<sup>er</sup> juin 2025)
 
 Le Département fédéral de l’environnement, des transports, de l’énergie et de la communication (DETEC),
 
@@ -111,7 +111,7 @@ Le producteur de combustibles ou de carburants, ou un tiers qu’il a mandaté, 
 
 ###### Art. 7 Obligation d’annonce pour la statistique globale de l’énergie
 
-<sup>1</sup> Le producteur qui n’injecte pas intégralement sa production de biogaz dans le réseau gazier ou qui ne la vend pas intégralement à une station-service annonce à l’organe d’exécution, pour la statistique globale de l’énergie visée à l’annexe, ch. 167, de l’ordonnance du 30 juin 1993 sur les relevés statistiques[^15], la puissance du combustible et la puissance électrique et thermique nominale installée, en tenant compte, le cas échéant, des agrandissements effectués.
+<sup>1</sup> Le producteur qui n’injecte pas intégralement sa production de biogaz dans le réseau gazier ou qui ne la vend pas intégralement à une station-service annonce à l’organe d’exécution, pour la statistique globale de l’énergie visée à l’annexe 2, ch. 03.03, de l’ordonnance du 30 avril 2025 sur la statistique fédérale[^15], la puissance du combustible et la puissance électrique et thermique nominale installée, en tenant compte, le cas échéant, des agrandissements effectués.[^16]
 
 <sup>2</sup>
 
@@ -128,17 +128,17 @@ Le producteur de biogaz qui dispose d’un compteur d’énergie thermique annon
 
 <sup>1</sup>
 
-Une garantie d’origine étrangère pour du gaz renouvelable ou un autre certificat étranger pour du gaz renouvelable doit remplir les conditions suivantes pour être enregistré dans la base de données visée à l’art. 9:[^16]
+Une garantie d’origine étrangère pour du gaz renouvelable ou un autre certificat étranger pour du gaz renouvelable doit remplir les conditions suivantes pour être enregistré dans la base de données visée à l’art. 9:[^17]
 
 - a. le gaz renouvelable est fabriqué conformément aux techniques les plus récentes et obtenu à partir de déchets ou de résidus de production biogènes;
-- b.[^17]
+- b.[^18]
   le gaz renouvelable qui est produit à partir d’agents énergétiques renouvelables autres que la biomasse est doté:
-  - 1. d’un certificat valable établi par un système reconnu au sens de l’art. 30, par. 4, de la directive (UE) 2018/2001[^18],
+  - 1. d’un certificat valable établi par un système reconnu au sens de l’art. 30, par. 4, de la directive (UE) 2018/2001[^19],
   - 2. d’une documentation d’accompagnement montrant qu’il s’agit d’un carburant renouvelable d’origine non biologique au sens de l’art. 2, point 36, de la directive (UE) 2018/2001;
-- c. le certificat étranger pour du gaz renouvelable a été délivré par un registre national, négocié via le Registre européen des gaz renouvelables (ERGaR)[^19] ou se fonde sur le système européen de certification de l’énergie (EECS)[^20] de l’Association des organismes émetteurs (*Association of Issuing Bodies*)[^21];
+- c. le certificat étranger pour du gaz renouvelable a été délivré par un registre national, négocié via le Registre européen des gaz renouvelables (ERGaR)[^20] ou se fonde sur le système européen de certification de l’énergie (EECS)[^21] de l’Association des organismes émetteurs (*Association of Issuing Bodies*)[^22];
 - d. le gaz renouvelable a été injecté dans le réseau de gaz européen.
 
-<sup>2</sup> L’OFEN publie les directives sur les justificatifs attestant que le gaz renouvelable a été fabriqué conformément aux techniques les plus récentes et obtenu à partir de déchets ou de résidus de production biogènes.[^22]
+<sup>2</sup> L’OFEN publie les directives sur les justificatifs attestant que le gaz renouvelable a été fabriqué conformément aux techniques les plus récentes et obtenu à partir de déchets ou de résidus de production biogènes.[^23]
 
 <sup>3</sup> Lorsqu’un certificat étranger pour du gaz renouvelable est saisi dans la base de données visée à l’art. 9, il doit être supprimé du registre initial.
 
@@ -177,7 +177,7 @@ L’organe d’exécution vérifie régulièrement la plausibilité:
 
 <sup>4</sup> Il met à la disposition de l’OFEN tous les documents et toutes les informations nécessaires à des fins de surveillance.
 
-<sup>5</sup> Il représente la Suisse au sein de l’Association des organismes émetteurs (*Association of Issuing Bodies*)[^23] et d’autres organismes internationaux.
+<sup>5</sup> Il représente la Suisse au sein de l’Association des organismes émetteurs (*Association of Issuing Bodies*)[^24] et d’autres organismes internationaux.
 
 # Section 6 Entrée en vigueur
 
@@ -199,12 +199,13 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2025.
 [^12]: RS 814.311.1
 [^13]: Nouvelle teneur selon le ch. I de l’O du DETEC du 3 avr. 2025, en vigueur depuis le 1er mai 2025 (RO 2025 249).
 [^14]: Directive (EU) 2018/2001 du Parlement européen et du Conseil du 11 décembre 2018 relative à la promotion de l’utilisation de l’énergie produite à partir de sources renouvelables (refonte), JO L 328 du 21. décembre 2018, p. 82; modifiée en dernier lieu par la directive (UE) 2024/1711, JO L, 2024/1711, 26.6.2024.
-[^15]: RS 431.012.1
-[^16]: Nouvelle teneur selon le ch. I de l’O du DETEC du 3 avr. 2025, en vigueur depuis le 1er mai 2025 (RO 2025 249).
+[^15]: RS 431.011
+[^16]: Nouvelle teneur selon le ch. I de l’O du DETEC du 3 avr. 2025, en vigueur depuis le 1er juin 2025 (RO 2025 249).
 [^17]: Nouvelle teneur selon le ch. I de l’O du DETEC du 3 avr. 2025, en vigueur depuis le 1er mai 2025 (RO 2025 249).
-[^18]: Directive (UE) 2018/2001 du Parlement européen et du Conseil du 11 décembre 2018 relative à la promotion de l’utilisation de l’énergie produite à partir de sources renouvelables (refonte), JO L 328 du 21.12.2018, p. 82; modifiée en dernier lieu par la directive (UE) 2024/1711, JO L, 2024/1711, 26.6.2023.
-[^19]: www.ergar.org > ERGaR Schemes
-[^20]: www.aib-net.org > EECS > EECS Rules
-[^21]: www.aib-net.org > AIB
-[^22]: Nouvelle teneur selon le ch. I de l’O du DETEC du 3 avr. 2025, en vigueur depuis le 1er mai 2025 (RO 2025 249).
-[^23]: www.aib-net.org > AIB
+[^18]: Nouvelle teneur selon le ch. I de l’O du DETEC du 3 avr. 2025, en vigueur depuis le 1er mai 2025 (RO 2025 249).
+[^19]: Directive (UE) 2018/2001 du Parlement européen et du Conseil du 11 décembre 2018 relative à la promotion de l’utilisation de l’énergie produite à partir de sources renouvelables (refonte), JO L 328 du 21.12.2018, p. 82; modifiée en dernier lieu par la directive (UE) 2024/1711, JO L, 2024/1711, 26.6.2023.
+[^20]: www.ergar.org > ERGaR Schemes
+[^21]: www.aib-net.org > EECS > EECS Rules
+[^22]: www.aib-net.org > AIB
+[^23]: Nouvelle teneur selon le ch. I de l’O du DETEC du 3 avr. 2025, en vigueur depuis le 1er mai 2025 (RO 2025 249).
+[^24]: www.aib-net.org > AIB

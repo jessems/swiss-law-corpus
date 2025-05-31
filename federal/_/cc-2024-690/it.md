@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2024/690"
 title: "Ordinanza del DATEC 20 novembre 2024 sulla garanzia di origine per combustibili e carburanti (OGOCC)"
 short: "OGOCC"
 lang: "it"
-version: "2025-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/690/20250501/it/xml/fedlex-data-admin-ch-eli-cc-2024-690-20250501-it-xml.xml"
+version: "2025-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/690/20250601/it/xml/fedlex-data-admin-ch-eli-cc-2024-690-20250601-it-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza del DATEC <br>sulla garanzia di origine per combustibili e carburanti
 
 (OGOCC)
 
-del 20 novembre 2024 (Stato 1° maggio 2025)
+del 20 novembre 2024 (Stato 1° giugno 2025)
 
 Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni (DATEC),
 
@@ -111,7 +111,7 @@ I produttori di combustibili o carburanti o terzi da loro incaricati rilevano i 
 
 ###### Art. 7 Obbligo di notifica per la statistica globale dell’energia
 
-<sup>1</sup> I produttori che non immettono tutto il biogas da loro prodotto nella rete o che non vendono tutto il gas da loro prodotto a una stazione di rifornimento, notificano all’organo d’esecuzione per la statistica globale dell’energia, di cui al numero 167 dell’allegato dell’ordinanza del 30 giugno 1993[^15] sulle rilevazioni statistiche, la potenza del combustibile e la potenza nominale elettrica e termica installata, inclusi eventuali ampliamenti.
+<sup>1</sup> I produttori che non immettono tutto il biogas da loro prodotto nella rete o che non vendono tutto il gas da loro prodotto a una stazione di rifornimento, notificano all’organo d’esecuzione per la statistica globale dell’energia, di cui all’allegato 2 numero 03.03 dell’ordinanza del 30 aprile 2025[^15] sulla statistica federale, la potenza del combustibile e la potenza nominale elettrica e termica installata, tenendo conto di eventuali ampliamenti.[^16]
 
 <sup>2</sup>
 
@@ -131,14 +131,14 @@ I produttori di biogas che dispongono di un contatore di calore notificano annua
 Per essere registrati nella banca dati di cui all’articolo 9, le garanzie di origine estere per gas rinnovabili o altri certificati esteri per gas rinnovabili devono soddisfare le seguenti condizioni:
 
 - a. il gas rinnovabile viene prodotto secondo lo stato della tecnica a partire da rifiuti o residui di produzione biogeni;
-- b.[^16]
+- b.[^17]
   per il gas rinnovabile prodotto a partire da vettori energetici rinnovabili diversi dalla biomassa devono essere disponibili:
-  - 1. un certificato valido emesso tramite un sistema riconosciuto di cui all’articolo 30 paragrafo 4 della direttiva (UE) 2018/2001[^17],
+  - 1. un certificato valido emesso tramite un sistema riconosciuto di cui all’articolo 30 paragrafo 4 della direttiva (UE) 2018/2001[^18],
   - 2. una documentazione di accompagnamento che dimostri che si tratta di un combustibile rinnovabile di origine non biologica secondo l’articolo 2 paragrafo 36 della direttiva (UE) 2018/2001.
-- c. il certificato estero per gas rinnovabile è stato emesso da un registro nazionale, negoziato attraverso lo «European Renewable Gas Registry»[^18] o si basa sullo Standard europeo di certificazione energetica[^19] della «Association of Issuing Bodies»[^20];
+- c. il certificato estero per gas rinnovabile è stato emesso da un registro nazionale, negoziato attraverso lo «European Renewable Gas Registry»[^19] o si basa sullo Standard europeo di certificazione energetica[^20] della «Association of Issuing Bodies»[^21];
 - d. il gas rinnovabile è stato immesso nella rete europea del gas.
 
-<sup>2</sup> L’UFE pubblica direttive sui giustificativi che consentono di dimostrare che il gas rinnovabile è prodotto secondo lo stato della tecnica a partire da rifiuti o residui di produzione biogeni.[^21]
+<sup>2</sup> L’UFE pubblica direttive sui giustificativi che consentono di dimostrare che il gas rinnovabile è prodotto secondo lo stato della tecnica a partire da rifiuti o residui di produzione biogeni.[^22]
 
 <sup>3</sup> Se un certificato estero per gas rinnovabile viene registrato nella banca dati di cui all’articolo 9, deve essere cancellato nel registro originale.
 
@@ -177,7 +177,7 @@ L’organo d’esecuzione verifica a cadenza regolare la plausibilità:
 
 <sup>4</sup> Mette a disposizione dell’UFE tutta la documentazione e tutte le informazioni necessarie ai fini della vigilanza.
 
-<sup>5</sup> Rappresenta la Svizzera in seno alla «Association of Issuing Bodies»[^22] e in altri organismi internazionali.
+<sup>5</sup> Rappresenta la Svizzera in seno alla «Association of Issuing Bodies»[^23] e in altri organismi internazionali.
 
 # Sezione 6: Entrata in vigore
 
@@ -199,11 +199,12 @@ La presente ordinanza entra in vigore il 1° gennaio 2025.
 [^12]: RS 814.311.1
 [^13]: Nuovo testo giusta la cifra I dell’O del DATEC del 3 apr. 2025, in vigore dal 1° mag. 2025 (RU 2025 249).
 [^14]: Direttiva (UE) 2018/2001 del Parlamento europeo e del Consiglio, dell’11 dicembre 2018, sulla promozione dell’uso dell’energia da fonti rinnovabili (rifusione), GU L 328 del 21.12.2018, pag. 82, modificata da ultimo dalla direttiva (UE) 2024/1711 del Parlamento europeo e del consiglio, GU L 2024/1711, 26.6.2024.
-[^15]: RS 431.012.1
-[^16]: Nuovo testo giusta la cifra I dell’O del DATEC del 3 apr. 2025, in vigore dal 1° mag. 2025 (RU 2025 249).
-[^17]: Direttiva (UE) 2018/2001 del Parlamento europeo e del Consiglio, dell’11 dicembre 2018, sulla promozione dell’uso dell’energia da fonti rinnovabili (rifusione), GU L 328 del 21 dic. 2018, pag. 82; modificata da ultimo dalla direttiva (UE) 2024/1711, GU L 2024/1711, 26.6.2023.
-[^18]: www.ergar.org > ERGaR Schemes
-[^19]: www.aib-net.org > EECS > EECS Rules
-[^20]: www.aib-net.org > AIB
-[^21]: Nuovo testo giusta la cifra I dell’O del DATEC del 3 apr. 2025, in vigore dal 1° mag. 2025 (RU 2025 249).
-[^22]: www.aib-net.org > AIB
+[^15]: RS 431.011
+[^16]: Nuovo testo giusta la cifra I dell’O del DATEC del 3 apr. 2025, in vigore dal 1° giu. 2025 (RU 2025 249).
+[^17]: Nuovo testo giusta la cifra I dell’O del DATEC del 3 apr. 2025, in vigore dal 1° mag. 2025 (RU 2025 249).
+[^18]: Direttiva (UE) 2018/2001 del Parlamento europeo e del Consiglio, dell’11 dicembre 2018, sulla promozione dell’uso dell’energia da fonti rinnovabili (rifusione), GU L 328 del 21 dic. 2018, pag. 82; modificata da ultimo dalla direttiva (UE) 2024/1711, GU L 2024/1711, 26.6.2023.
+[^19]: www.ergar.org > ERGaR Schemes
+[^20]: www.aib-net.org > EECS > EECS Rules
+[^21]: www.aib-net.org > AIB
+[^22]: Nuovo testo giusta la cifra I dell’O del DATEC del 3 apr. 2025, in vigore dal 1° mag. 2025 (RU 2025 249).
+[^23]: www.aib-net.org > AIB
