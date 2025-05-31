@@ -1,10 +1,10 @@
 ---
 jurisdiction: "SG"
 number: "760.12"
-title: "Verordnung über die amtliche Vermessung"
+title: "Vermessungsverordnung"
 lang: "de"
-version: "2021-10-01"
-source: "https://www.lexfind.ch/tolv/238320/de"
+version: "2025-06-01"
+source: "https://www.lexfind.ch/tolv/253121/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17344"
 format: "pdf"
 ---
@@ -13,9 +13,8 @@ Gesetzessammlung des Kantons St.Gallen
 
 760.12
 
-Verordnung
-über die amtliche Vermessung
-vom 14. Mai 2019 (Stand 1. Oktober 2021)
+Vermessungsverordnung*
+vom 14. Mai 2019 (Stand 1. Juni 2025)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -30,69 +29,99 @@ Art. 1
 Vermessungsaufsicht
 
 Die Abteilung Vermessung im Amt für Raumentwicklung und Geoinformation
-hat die Aufsicht über die amtliche Vermessung.
+hat die Aufsicht über die kantonale Vermessung.*
 1
 
 Sie:
-a) ist zuständig für die Leitung, Verifikation und Genehmigung der amtlichen
+a)* ist zuständig für die Leitung, Verifikation und Genehmigung der kantonalen
 Vermessung;
-b) erlässt die notwendigen technischen und administrativen Weisungen im Bereich der amtlichen Vermessung und koordiniert Vermessungsvorhaben mit
+b)* erlässt die notwendigen technischen und administrativen Weisungen im Bereich der kantonalen Vermessung und koordiniert Vermessungsvorhaben mit
 anderen Geodatenprojekten;
 c) ist die kantonale Koordinationsstelle für das Gebäude- und Wohnungsregister3;
-d) steht unter der Leitung der Kantonsgeometerin oder des Kantonsgeometers,
-die oder der im eidgenössischen Register als Ingenieur-Geometerin oder Ingenieur-Geometer eingetragen ist.
+d)* steht unter der weisungsfreien fachlichen Leitung4 der Kantonsgeometerin
+oder des Kantonsgeometers, die oder der im eidgenössischen Register als Ingenieur-Geometerin oder Ingenieur-Geometer eingetragen ist.
 2
+
+1
+2
+3
+4
+
+sGS 760.1.
+Abgekürzt VermV. In Vollzug ab 1. Juni 2019.
+Vgl. Art. 5 der eidgenössischen Verordnung über das eidgenössische Gebäude- und Wohnungsregister vom 9. Juni 2017, SR 431.841.
+Vgl. Art. 42 der eidgenössischen Verordnung über die amtliche Vermessung vom 18. November 1992, SR 211.432.2.
+
+nGS 2019-038
+
+760.12
+Art. 1a*
+
+Kantonale Vermessung
+
+Die kantonale Vermessung (VMSG) umfasst die amtliche Vermessung nach
+Bundesrecht und die ergänzenden kantonalen Geobasisdaten zur amtlichen Vermessung.
+1
+
+Daten der amtlichen Vermessung nach Bundesrecht sind die durch die Bundesgesetzgebung bezeichneten Geobasisdatensätze.
+2
+
+Die ergänzenden kantonalen Geobasisdaten zur amtlichen Vermessung werden
+als VMSG-Ergänzungen bezeichnet.
+3
 
 Art. 2
 
 Geltungsbereich
 
-Dieser Erlass ist anwendbar auf die Daten der amtlichen Vermessung sowie auf
-Auszüge und Auswertungen davon.
+Dieser Erlass ist anwendbar auf die Daten der kantonalen Vermessung sowie auf
+Auszüge und Auswertungen davon.*
 1
 
-1
 2
-3
 
-sGS 760.1.
-Abgekürzt VermV. In Vollzug ab 1. Juni 2019.
-Vgl. Art. 5 der eidgenössischen Verordnung über das eidgenössische Gebäude- und Wohnungsregister vom 9. Juni 2017, SR 431.841.
-
-nGS 2019-038
-
-760.12
-Daten der amtlichen Vermessung sind die durch die Bundesgesetzgebung bezeichneten Geobasisdatensätze einschliesslich der kantonalen Mehranforderungen.
-2
+…*
 
 Für Umfang, Inhalt und Beschreibung der Objekte und ihrer Attribute sind die
-Datenmodelle der amtlichen Vermessung im Kanton St.Gallen massgeblich.4
+Datenmodelle des Bundes und die ergänzenden Datenmodelle des Kantons
+St.Gallen massgeblich.5*
 3
 
-Auszüge und Auswertungen der amtlichen Vermessung sind insbesondere:
+Auszüge und Auswertungen sind insbesondere:*
 a) der Plan für das Grundbuch;
 b) die Mutationsurkunde;
 c) die Grundstückbeschreibung für den Austausch mit dem Grundbuch über
 eine anerkannte Schnittstelle;
-d) der Übersichtsplan: ein weitgehend aus den Daten der amtlichen Vermessung
-generierter Plan im Massstab 1:2'500 bis 1:10'000;
+d)* der Übersichtsplan: ein weitgehend aus den Daten der kantonalen Vermessung generierter Plan im Massstab 1:2'500 bis 1:10'000;
 e) der Perimeterplan für Gebiete mit dauernden Bodenverschiebungen.
 4
 
+Weitere Auszüge und Auswertungen können mit VMSG-Ergänzungen ausgestellt werden.*
+5
+
 Art. 3
 
-Kantonale Mehranforderungen
+VMSG-Ergänzungen*
 
-Der durch das Bundesrecht vorgeschriebene Inhalt der amtlichen Vermessung
-wird durch folgende Themen erweitert:5
+Die VMSG-Ergänzungen umfassen Folgendes:*
 a) Gemeindestrassenplan nach Art. 12 des Strassengesetzes vom 12. Juni 19886;
 b) Höhenkurven;
-c) Dienstbarkeiten;
-d) Übersichtsplan.
+c)* …
+d)* Übersichtsplan;
+e)* Modellergänzungen zur amtlichen Vermessung.
 1
 
+5
+6
+
+2
+
+In der Gesetzessammlung nicht veröffentlicht. Die Datenmodelle sind unter www.geoinformation.sg.ch zugänglich.
+sGS 732.1.
+
+760.12
 Die eidgenössischen Vorschriften über die amtliche Vermessung werden auf die
-Mehranforderungen sachgemäss angewendet.
+VMSG-Ergänzungen sachgemäss angewendet.*
 2
 
 Art. 4
@@ -100,7 +129,7 @@ Art. 4
 Verhältnis zum Geoinformationsrecht
 
 Soweit dieser Erlass keine besonderen Vorschriften enthält, gelten für die Daten
-der amtlichen Vermessung die Verordnungsvorschriften im Bereich Geoinformation.
+der kantonalen Vermessung die Verordnungsvorschriften im Bereich Geoinformation.*
 1
 
 Art. 5
@@ -111,17 +140,6 @@ Rahmen des Vermessungsprogramms
 Die Vermessungsaufsicht hört die politischen Gemeinden bei Projektumsetzungen im Rahmen des Vermessungsprogramms an.
 1
 
-4
-5
-6
-
-2
-
-In der Gesetzessammlung nicht veröffentlicht. Die Datenmodelle sind unter www.geoinformation.sg.ch zugänglich.
-Vgl. Art. 10 der eidgenössischen Verordnung über die amtliche Vermessung vom 18. November 1992, SR 211.432.2.
-sGS 732.1.
-
-760.12
 Art. 6
 
 Kantonsbeiträge
@@ -157,8 +175,15 @@ b) öffentlich-rechtliche Körperschaften und andere juristische Personen des ö
 c) private Geometerbüros.
 1
 
-Der Auftragnehmer steht unter der Leitung einer Ingenieur-Geometerin oder eines Ingenieur-Geometers, die oder der im eidgenössischen Register eingetragen
-ist.
+7
+
+Vgl. Art. 44 der eidgenössischen Verordnung über die amtliche Vermessung vom 18. November 1992, SR 211.432.2.
+
+3
+
+760.12
+Der Auftragnehmer steht unter der weisungsfreien Leitung einer Ingenieur-Geometerin oder eines Ingenieur-Geometers, die oder der im eidgenössischen Register
+eingetragen ist.*
 2
 
 Die Auftragserteilung an Dritte erfolgt durch Vertrag, im Fall der eigenen
@@ -172,15 +197,12 @@ Für besondere Anpassungen nach Art. 21 Bst. d des Geoinformationsgesetzes
 vom 20. November 20188 tritt die kantonale Vermessungsaufsicht als Auftraggeberin auf.
 5
 
-7
-8
+Art. 8a*
 
-Vgl. Art. 44 der eidgenössischen Verordnung über die amtliche Vermessung vom 18. November 1992, SR 211.432.2.
-sGS 760.1.
+Ermächtigung
 
-3
-
-760.12
+Der Kanton ermächtigt alle von den Gemeinden nach Art. 31 dieses Erlasses beauftragten Ingenieur-Geometerinnen und Ingenieur-Geometer sowie deren Stellvertretungen zur Unterzeichnung von Mutationsurkunden und beglaubigten Auszügen.9
+1
 
 II. Vermarkung
 1. Revisionsverfahren
@@ -214,6 +236,15 @@ durchschnitten werden.
 Bereinigungen werden vor einer Erneuerung der amtlichen Vermessung durchgeführt.
 2
 
+8
+9
+
+4
+
+sGS 760.1.
+Vgl. Art. 46a der eidgenössischen Verordnung über die amtliche Vermessung vom 18. November 1992, SR 211.432.2.
+
+760.12
 Art. 11
 
 Bekanntmachung
@@ -250,9 +281,6 @@ oder der Grundeigentümer ein berechtigtes Interesse nachweist.
 Die Grundeigentümerin oder der Grundeigentümer darf Grenz- und Vermessungszeichen nicht eigenmächtig verlegen oder entfernen.
 2
 
-4
-
-760.12
 Verlegt oder entfernt sie oder er Grenz- und Vermessungszeichen eigenmächtig,
 trägt sie oder er die Kosten der Wiederherstellung.
 3
@@ -268,6 +296,8 @@ und Entfernung der Vermessungszeichen.
 III. Erneuerung
 Art. 15
 
+(3.)
+
 Umsetzung von Erneuerungsprojekten
 
 1
@@ -282,9 +312,10 @@ Für die Umsetzung der Projekte ist die politische Gemeinde zuständig.
 
 Bei Verzug kann die Regierung die Projektumsetzung anordnen.
 
-Art. 16
+5
 
-(3.)
+760.12
+Art. 16
 
 Vorprojekt
 
@@ -303,7 +334,7 @@ Art. 17
 Öffentliche Beschaffung
 
 Die Vergabe von Erneuerungsarbeiten richtet sich nach den für den Kanton
-massgeblichen Vorschriften über das öffentliche Beschaffungswesen.9
+massgeblichen Vorschriften über das öffentliche Beschaffungswesen.10
 1
 
 Die politische Gemeinde führt das Vergabeverfahren durch und trägt die Kosten.
@@ -314,14 +345,6 @@ Die Vermessungsaufsicht unterstützt die politische Gemeinde bei der Bewertung
 der Offerten und stellt einen Vergabeantrag zu Handen der politischen Gemeinde.
 3
 
-9
-
-Vgl. Art. 45 Abs. 1 der eidgenössischen Verordnung über die amtliche Vermessung vom
-18. November 1992, SR 211.432.2.
-
-5
-
-760.12
 Art. 18
 1
 
@@ -335,15 +358,16 @@ b) stellt die Vermessungsaufsicht eine begleitende Verifikation während der
 Arbeitsausführung sicher.
 2
 
-Während der Erneuerung verbleibt die laufende Nachführung aller Informationsebenen bei der Nachführungsstelle. Über Ausnahmen entscheidet die Vermessungsaufsicht.
+Während der Erneuerung verbleibt die laufende Nachführung grundsätzlich bei
+der Nachführungsstelle. Über Ausnahmen entscheidet die Vermessungsaufsicht.*
 3
 
 Art. 19
 
 Verifikation
 
-Alle Bestandteile der amtlichen Vermessung unterliegen der Prüfung durch die
-Vermessungsaufsicht.
+Alle Bestandteile der kantonalen Vermessung unterliegen der Prüfung durch die
+Vermessungsaufsicht.*
 1
 
 Die Verifikation wird in der Regel innerhalb eines Jahres nach Abgabe abgeschlossen.
@@ -353,6 +377,14 @@ Die Verifikation wird in der Regel innerhalb eines Jahres nach Abgabe abgeschlos
 
 Festgestellte Mängel werden vor der Auflage behoben.
 
+10
+
+6
+
+Vgl. Art. 45 Abs. 1 der eidgenössischen Verordnung über die amtliche Vermessung vom
+18. November 1992, SR 211.432.2.
+
+760.12
 Art. 20
 
 Auflageverfahren
@@ -377,9 +409,6 @@ b) Unterlagen für Grundeigentümerinnen und Grundeigentümer
 Die politische Gemeinde stellt der Grundeigentümerin oder dem Grundeigentümer auf Verlangen eine Grundstückbeschreibung zu. Werden die Liegenschaftsdefinitionen verändert, wird eine Grundstückbeschreibung von Amtes wegen zugestellt.
 1
 
-6
-
-760.12
 Die politische Gemeinde stellt der Grundeigentümerin oder dem Grundeigentümer auf Verlangen und gegen Bezahlung der Bearbeitungskosten eine Ausschnittkopie des Plans für das Grundbuch über einzelne ihrer oder seiner Grundstücke
 zu.
 2
@@ -396,7 +425,7 @@ Die Einsprache wird schriftlich erhoben und bedarf einer Darstellung des Sachver
 2
 
 Soweit dieser Erlass und das eidgenössische Vermessungsrecht keine Vorschriften enthalten, gelten für das Einspracheverfahren sachgemäss die Bestimmungen
-des Gesetzes über die Verwaltungsrechtspflege vom 16. Mai 196510 über den Rekurs.
+des Gesetzes über die Verwaltungsrechtspflege vom 16. Mai 196511 über den Rekurs.
 3
 
 Art. 23
@@ -406,6 +435,13 @@ d) Rekurs
 Der Einspracheentscheid kann innert 14 Tagen mit Rekurs beim Bau- und Umweltdepartement angefochten werden.*
 1
 
+11
+
+sGS 951.1.
+
+7
+
+760.12
 Art. 24
 
 Genehmigung
@@ -425,25 +461,24 @@ Die Auflagepläne werden von der politischen Gemeinde sowie von der Vermessungsa
 
 Sie werden im Staatsarchiv aufbewahrt.
 
-10
-
-sGS 951.1.
-
-7
-
-760.12
-
 IV. Nachführung
 1. Allgemeine Bestimmungen
 Art. 26
+1
 
 (4.)
 (4.1.)
 
 Nachführungsobjekte
 
-Nachführungsobjekte sind sämtliche Objekte der anerkannten Informationsebenen gemäss Objektkatalog nach Bundesrecht zuzüglich kantonaler Mehranforderungen.
-1
+Nachführungsobjekte sind sämtliche Objekte der kantonalen Vermessung.*
+
+Die politischen Gemeinden:*
+a) führen Nachführungsobjekte in ihrer Zuständigkeit originär in den Daten
+nach;
+b) integrieren Nachführungsobjekte in Zuständigkeit von Bund und Kanton mit
+geeigneten technischen Mitteln in den Gesamtdatensatz.
+2
 
 Art. 27
 
@@ -460,6 +495,9 @@ Vermessung sowie Projektpläne, Orthofotos und andere geeignete Grundlagen
 festgestellt werden.
 2
 
+8
+
+760.12
 Art. 28
 
 b) Anbringen von Grenz- und Vermessungszeichen
@@ -472,7 +510,7 @@ Dabei werden die Vermarkung und die Fixpunkte der beteiligten Grundstücke
 Auf das Anbringen von Grenzzeichen kann verzichtet werden:
 a) in Alp- und Weidegebieten sowie in unproduktiven Gebieten;
 b) wenn sie durch die landwirtschaftliche Nutzung oder durch andere Einwirkungen dauernd gefährdet wären. Diese Ausnahme gilt nicht in Gebieten mit
-dauernden Bodenverschiebungen nach Art. 660a des Schweizerischen Zivilgesetzbuches vom 10. Dezember 190711;
+dauernden Bodenverschiebungen nach Art. 660a des Schweizerischen Zivilgesetzbuches vom 10. Dezember 190712;
 c) an Bauwerken, wenn eine Beschädigung zu befürchten ist;
 d) bei parzellierten Strassen ausserhalb des Siedlungsgebiets ohne baulichen
 Randabschluss. Diese Ausnahme gilt nicht für aufstossende Grenzen.
@@ -485,13 +523,6 @@ Das Grundbuchamt kann den Ersatz fehlender Grenz- und Vermessungszeichen
 veranlassen.
 4
 
-11
-
-8
-
-SR 210.
-
-760.12
 Art. 29
 
 c) Kostentragung
@@ -522,50 +553,74 @@ Als Nachführungsstelle beauftragt die politische Gemeinde einen Auftragnehmer
 nach Art. 8 dieses Erlasses.
 1
 
+12
+
+SR 210.
+
+9
+
+760.12
 Nimmt sie in Aussicht, ein privates Geometerbüro zu beauftragen, führt sie eine
-öffentliche Ausschreibung durch.12
+öffentliche Ausschreibung durch.13 Die Ausschreibung der laufenden Nachführung wird durch die politische Gemeinde wenigstens ein halbes Jahr vor Beginn
+der Vertragsdauer durch Publikation im Amtsblatt bekannt gemacht.*
 2
+
+Mit der Bekanntmachung wird eine Frist von wenigstens einem Monat zur Einreichung von Bewerbungen angesetzt und über den Ablauf des Vergabeverfahrens
+informiert.*
+2bis
+
+Der Zuschlag erfolgt nach schriftlicher Bewerbung und mündlicher Präsentation nach folgenden Kriterien:*
+a) Qualifikation der Ingenieur-Geometerinnen oder Ingenieur-Geometer: 50
+Prozent;
+b) Unternehmenskonzept: 50 Prozent.
+2ter
 
 Der Vertrag mit einem privaten Geometerbüro hat eine Laufzeit von höchstens
 sechs Jahren, mit der Möglichkeit zur Verlängerung um insgesamt höchstens sechs
 weitere Jahre.
 3
 
-Die Vermessungsaufsicht stellt einen Muster-Nachführungsvertrag bereit und
-steht den politischen Gemeinden für die fachliche Unterstützung zur Verfügung.
+Die Vermessungsaufsicht stellt einen Muster-Nachführungsvertrag sowie Hilfsmittel zu Inhalt und Ablauf des Bewerbungsverfahrens bereit und steht den politischen Gemeinden für die fachliche Unterstützung zur Verfügung.*
 4
 
 Art. 32
 
-Gebühren für die Nachführung
+Kostentragung
+a) Grundsatz*
 
-Wer die laufende Nachführung von Daten der amtlichen Vermessung verursacht, entrichtet der politischen Gemeinde eine Gebühr. Die Gebührenhöhe richtet sich nach Anhang 2 dieses Erlasses.
+Wer die laufende Nachführung von Daten der kantonalen Vermessung verursacht, trägt die Kosten.*
 1
 
-Die politische Gemeinde kann durch Reglement bestimmen, dass die Verursacherin oder der Verursacher anstelle der Gebühr die tatsächlichen Kosten der Vermessung trägt.
+Die Abgeltung der Kosten erfolgt gegenüber der politischen Gemeinde durch:*
+a)* eine Gebühr nach Anhang 2 dieses Erlasses oder
+b)* die Entschädigung der tatsächlichen Nachführungskosten.
 2
 
-12
+Die Art der Abgeltung wird im Vertrag oder in der Dienstanweisung nach Art. 8
+Abs. 3 dieses Erlasses festgelegt.*
+3
+
+Art. 33
+
+b) tatsächliche Nachführungskosten*
+
+Das Bau- und Umweltdepartement erlässt einen Leistungstarif für die Entschädigung der tatsächlichen Nachführungskosten.*
+1
+
+Die Nachführungsstelle fordert jeweils die Entschädigung der tatsächlichen
+Nachführungskosten bei der politischen Gemeinde ein.*
+2
+
+13
+
+10
 
 Art. 45 Abs. 2 der eidgenössischen Verordnung über die amtliche Vermessung vom 18. November 1992, SR 211.432.2.
 
-9
-
 760.12
-Art. 33
-
-Tatsächliche Nachführungskosten
-
-Das Bau- und Umweltdepartement erlässt einen Leistungstarif für die Entschädigung der laufenden Nachführung.*
-1
-
-Die Nachführungsstelle fordert die Entschädigung für die laufende Nachführung
-bei der politischen Gemeinde ein.
-2
-
 Die politische Gemeinde kann mit der Nachführungsstelle vertraglich regeln,
-dass diese die Entschädigung direkt bei der Verursacherin oder beim Verursacher
-einfordert.
+dass diese die Entschädigung der tatsächlichen Nachführungskosten direkt bei der
+Verursacherin oder beim Verursacher einfordert.*
 3
 
 Art. 34
@@ -578,11 +633,10 @@ Das Grundbuchamt meldet der Nachführungsstelle Veränderungen an Nachführungso
 Die politische Gemeinde regelt, welche weiteren kommunalen Stellen Veränderungen an Nachführungsobjekten direkt der Nachführungsstelle melden.
 2
 
-Folgende überkommunale Stellen melden weitere bauliche Veränderungen an
-Nachführungsobjekten:
+Insbesondere folgende überkommunale Stellen melden weitere bauliche Veränderungen an Nachführungsobjekten:*
 a) das Kantonsforstamt über forstliche Einrichtungen, Rodungsbewilligungen
 und Aufforstungen;
-b) der kantonale Rebbaukommissär über den Rebkataster;
+b)* das Landwirtschaftsamt über den Rebbaukataster;
 c) das Amt für Natur, Jagd und Fischerei über Hoch und Flachmoore;
 d) das Tiefbauamt über Kantonsstrassen erster und zweiter Klasse;
 e) das Amt für Wasser und Energie über kantonale Gewässerbauten;
@@ -604,12 +658,9 @@ Art. 35
 
 Bearbeitungsfrist
 
-Alle Bestandteile der amtlichen Vermessung, für deren Nachführung ein Meldewesen organisiert werden kann, werden innert drei bis sechs Monaten nach Eintreten der Veränderung nachgeführt.
+Alle Bestandteile der kantonalen Vermessung, für deren Nachführung ein Meldewesen organisiert werden kann, werden innert drei bis sechs Monaten nach Eintreten der Veränderung nachgeführt.*
 1
 
-10
-
-760.12
 Die Bearbeitungsfrist umfasst die Meldefrist der Meldestelle und die Nachführungsfrist der Nachführungsstelle.
 2
 
@@ -619,11 +670,14 @@ Meldefrist
 
 Die Meldung erfolgt in der Regel innert vierzehn Tagen nach Abschluss:
 a) des Bewilligungsverfahrens für projektierte Bauten;
+1
+
+11
+
+760.12
 b) der bewilligten Veränderung. Als Abschluss gilt die Bauabnahme durch die
 politische Gemeinde. In Absprache mit der Nachführungsstelle können Meldungen ausgerichtet auf die Nachführungszyklen nach Art. 39 dieses Erlasses
 gesammelt erfolgen.
-1
-
 Das Grundbuchamt meldet die grundbuchliche Erledigung von Grenzänderungen der Nachführungsstelle innert Wochenfrist ab Eintritt der Rechtskraft.
 2
 
@@ -633,7 +687,7 @@ Ergänzend kann die Vermessungsaufsicht ein Meldeverfahren vorsehen, in dessen R
 Art. 37
 
 Nachführungsfristen
-a) Informationsebene Liegenschaften
+a) Grundstücke*
 
 Das Grundbuchamt legt die Frist für die Ausfertigung des Mutationsplans und
 der Mutationstabelle in Absprache mit der Nachführungsstelle fest.
@@ -648,7 +702,7 @@ Nach der Vollzugsmeldung trägt die Nachführungsstelle die Gültigkeit der Muta
 
 Art. 38
 
-b) übrige Informationsebenen
+b) übrige Inhalte*
 
 Die Nachführungsstelle plant die Arbeiten so, dass die Nachführungen in der Regel innert der Bearbeitungsfrist abgeschlossen werden können. Sie werden auf die
 Nachführungszyklen nach Art. 39 dieses Erlasses ausgerichtet. Neubauten und
@@ -658,20 +712,15 @@ Nachführungen im Baugebiet werden priorisiert.
 Projektierte Bauten und Gebäudeadressen werden innert eines Monats ab Baubewilligung nachgeführt.
 2
 
-Die Nachführungsstelle führt die Informationsebene administrative Einteilungen
-innert angemessener Frist selbständig nach.
 3
 
-11
+Übrige Anpassungen erfolgen in Absprache mit der Vermessungsaufsicht.*
 
-760.12
 Art. 39
 
 Datenprüfung und Verifikation
 
-Nach jeder Veränderung der Ebene Liegenschaften prüft die Nachführungsstelle
-die Daten mittels eines Prüfdienstes auf die wichtigsten Anforderungen bezüglich
-technischer Qualität.
+Nach jeder Veränderung von Grundstücken prüft die Nachführungsstelle die Daten mittels eines Prüfdienstes auf die wichtigsten Anforderungen bezüglich technischer Qualität.*
 1
 
 Ergänzend legt die Vermessungsaufsicht Nachführungszyklen fest, bei denen die
@@ -683,6 +732,9 @@ werden, dass erfolgreich geprüfte Daten an die technische Geodateninfrastruktur
 weitergeleitet werden.
 3
 
+12
+
+760.12
 Bei der Verifikation richten sich weitergehende technische Prüfungen oder inhaltliche Kontrollen nach einem Konzept zur Nachführungsverifikation.
 4
 
@@ -704,26 +756,22 @@ Art. 41
 
 Berichtigungsmutation
 
-Zur Behebung von Widersprüchen in der amtlichen Vermessung beauftragt das
+Zur Behebung von Widersprüchen in der kantonalen Vermessung beauftragt das
 Grundbuchamt auf Antrag der Vermessungsaufsicht die Nachführungsstelle mit
-einer Berichtigungsmutation.
+einer Berichtigungsmutation.*
 1
 
 Art. 42
 
 Datenverwaltung
 
-Zum Nachführungsmandat der amtlichen Vermessung gehören insbesondere:
-a) die Verwaltung und Sicherung aller Daten, Akten und Pläne der amtlichen
-Vermessung;
+Zum Nachführungsmandat der kantonalen Vermessung gehören insbesondere:*
+a)* die Verwaltung und Sicherung aller Daten, Akten und Pläne;
 b) die Auskunftserteilung;
 c) die Jahresberichterstattung an die kantonale Vermessungsaufsicht;
 d) die regelmässige Datenprüfung und -lieferung.
 1
 
-12
-
-760.12
 3. Periodische Nachführung
 Art. 43
 
@@ -739,21 +787,23 @@ Art. 44
 
 (5.)
 
-Zugang zu den Daten der amtlichen Vermessung
+Zugang zu den Daten der kantonalen Vermessung*
 
-Die Daten der amtlichen Vermessung sind sowohl bei den Nachführungsstellen
-der amtlichen Vermessung als auch über die technische Geodateninfrastruktur zugänglich.
+Die Daten der kantonalen Vermessung sind sowohl bei den Nachführungsstellen
+als auch über die technische Geodateninfrastruktur zugänglich.*
 1
 
-Über die technische Geodateninfrastruktur können digitale Daten der amtlichen
-Vermessung kostenfrei bezogen werden.
+Über die technische Geodateninfrastruktur können digitale Daten der kantonalen Vermessung kostenfrei bezogen werden.*
 2
 
-Für den Bezug eines kundenspezifischen Ausschnitts digitaler Daten der amtlichen Vermessung bei der Nachführungsstelle wird eine Gebühr festgelegt.
+13
+
+760.12
+Für den Bezug eines kundenspezifischen Ausschnitts digitaler Daten der kantonalen Vermessung bei der Nachführungsstelle wird eine Gebühr festgelegt.*
 3
 
 Das Ausstellen beglaubigter Planauszüge sowie nachträgliche Beglaubigungen
-sind der eingetragenen Ingenieur-Geometerin oder dem eingetragenen IngenieurGeometer der Nachführungsstelle vorbehalten.
+richten sich nach Art. 8a dieses Erlasses.*
 4
 
 Bestätigungen für Situationspläne von Baueingaben können von Fachleuten der
@@ -787,9 +837,6 @@ Als Fachstelle für die geografischen Namen der amtlichen Vermessung besteht
 eine kantonale Namenkommission. Sie setzt sich aus drei Mitgliedern zusammen.
 1
 
-13
-
-760.12
 Die Regierung wählt die Mitglieder wie folgt:
 a) für das Präsidium die Kantonsgeometerin oder den Kantonsgeometer oder
 eine andere geeignete Fachperson aus dem Amt für Raumentwicklung und
@@ -814,6 +861,9 @@ Neuaufnahme von geografischen Namen der amtlichen Vermessung zuhanden
 der Namenkommission beantragen.
 2
 
+14
+
+760.12
 Die Namenkommission unterbreitet der politischen Gemeinde die Schreibweise
 von geografischen Namen der amtlichen Vermessung vor der Festsetzung zur Stellungnahme. Sie kann bei ihren Beratungen geeignete Auskunftspersonen der politischen Gemeinden beiziehen.
 3
@@ -854,20 +904,26 @@ Die Vermessungsaufsicht koordiniert die Änderungsanträge und unterbreitet sie
 dem Bundesamt für Landestopografie für das Vorprüfungs- und das Genehmigungsverfahren.
 2
 
-14
-
-760.12
 Art. 50
 
 Strassennamen
 
-Die politischen Gemeinden melden Festlegungen und Änderungen von Strassennamen nach Art. 57 des Strassengesetzes vom 12. Juni 198813 der Vermessungsaufsicht.
+Die politischen Gemeinden melden Festlegungen und Änderungen von Strassennamen nach Art. 57 des Strassengesetzes vom 12. Juni 198814 der Vermessungsaufsicht.
 1
 
 Die Vermessungsaufsicht koordiniert die Mitteilung der festgelegten Strassennamen an das Bundesamt für Statistik sowie an die registrierten Anbieter von Postdiensten im Sinn von Art. 4 des eidgenössischen Postgesetzes vom 17. Dezember
-201014.
+201015.
 2
 
+14
+15
+
+sGS 732.1.
+SR 783.0.
+
+15
+
+760.12
 Art. 51
 
 Gebäudeadressen
@@ -877,73 +933,412 @@ Nachführen der Gebäudeadressen. Sie erlässt Weisungen über die Gebäudeadres
 1
 
 Die Gebäudeadressen bestehen aus dem Ortschaftsnamen, der Postleitzahl, der
-Strassenbezeichnung und der Hausnummer. Sie bilden eine verbindliche Informationsebene der amtlichen Vermessung und werden mit dem Gebäude- und
-Wohnungsregister koordiniert.
+Strassenbezeichnung und der Hausnummer. Sie sind Bestandteil der amtlichen
+Vermessung und werden mit dem Gebäude- und Wohnungsregister koordiniert.*
 2
 
 VII. Schlussbestimmungen
-Art. 52
+Art. 52*
+
+…
+
+Art. 52a*
+
+Übergangsbestimmungen des Nachtrags vom 29. April 2025
+a) Nachführungsmandate
 
 (7.)
 
-Übergangsbestimmung
-
-Alle bestehenden Nachführungsverträge werden innert sechs Jahren nach
-Vollzugsbeginn dieses Erlasses an das neue Recht angepasst.
+Die politischen Gemeinden schreiben Nachführungsmandate, die vor dem
+1. Juni 2019 abgeschlossen wurden, bis spätestens zum 31. Mai 2026 im Sinn von
+Art. 31 dieses Erlasses in der Fassung gemäss Nachtrag aus.
 1
 
-13
-14
+Art. 52b*
 
-sGS 732.1.
-SR 783.0.
+b) Wechsel Geodatenmodell
 
-15
+Der Wechsel zum neuen Geodatenmodell der amtlichen Vermessung erfolgt für
+das ganze Kantonsgebiet auf den 31. Dezember 2027.16 Die politischen Gemeinden
+sind verpflichtet, bis zu diesem Zeitpunkt die erforderliche Umstellung vorzunehmen.
+1
+
+16
+
+16
+
+Vgl. Art. 32 Abs. 2 der Verordnung des VBS über die amtliche Vermessung vom 24. August
+2023, SR 211.432.21.
 
 760.12
 
 * Änderungstabelle - Nach Bestimmung
 Bestimmung
 Erlass
+Erlasstitel
+Art. 1, Abs. 1
+Art. 1, Abs. 2, a)
+Art. 1, Abs. 2, b)
+Art. 1, Abs. 2, d)
+Art. 1a
+Art. 2, Abs. 1
+Art. 2, Abs. 2
+Art. 2, Abs. 3
+Art. 2, Abs. 4
+Art. 2, Abs. 4, d)
+Art. 2, Abs. 5
+Art. 3
+Art. 3, Abs. 1
+Art. 3, Abs. 1, c)
+Art. 3, Abs. 1, d)
+Art. 3, Abs. 1, e)
+Art. 3, Abs. 2
+Art. 4, Abs. 1
+Art. 8, Abs. 2
+Art. 8a
+Art. 18, Abs. 3
+Art. 19, Abs. 1
 Art. 23, Abs. 1
-Art. 33, Abs. 1
-Art. 47, Abs. 5
+Art. 26, Abs. 1
+Art. 26, Abs. 2
+Art. 31, Abs. 2
+Art. 31, Abs. 2bis
+Art. 31, Abs. 2ter
+Art. 31, Abs. 4
+Art. 32
+Art. 32, Abs. 1
+Art. 32, Abs. 2
+Art. 32, Abs. 2, a)
+Art. 32, Abs. 2, b)
+Art. 32, Abs. 3
 
 Änderungstyp
 Grunderlass
 geändert
 geändert
 geändert
+geändert
+geändert
+eingefügt
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+Artikeltitel geändert
+geändert
+aufgehoben
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+Artikeltitel geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
 
 nGS-Fundstelle
 2019-038
-2021-066
-2021-066
-2021-066
+2025-016
+2025-016
+2025-016
+2025-016
+2025-016
+2025-016
+2025-016
+2025-016
+2025-016
+2025-016
+2025-016
+2025-016
+2025-016
 
 Erlassdatum
 14.05.2019
-29.06.2021
-29.06.2021
-29.06.2021
+29.04.2025
+29.04.2025
+29.04.2025
+29.04.2025
+29.04.2025
+29.04.2025
+29.04.2025
+29.04.2025
+29.04.2025
+29.04.2025
+29.04.2025
+29.04.2025
+29.04.2025
 
 Vollzugsbeginn
 01.06.2019
+01.06.2025
+01.06.2025
+01.06.2025
+01.06.2025
+01.06.2025
+01.06.2025
+01.06.2025
+01.06.2025
+01.06.2025
+01.06.2025
+01.06.2025
+01.06.2025
+01.06.2025
+
+2025-016
+2025-016
+2025-016
+2025-016
+2025-016
+2025-016
+2025-016
+2025-016
+2025-016
+2025-016
+2021-066
+2025-016
+2025-016
+2025-016
+2025-016
+2025-016
+2025-016
+2025-016
+
+29.04.2025
+29.04.2025
+29.04.2025
+29.04.2025
+29.04.2025
+29.04.2025
+29.04.2025
+29.04.2025
+29.04.2025
+29.04.2025
+29.06.2021
+29.04.2025
+29.04.2025
+29.04.2025
+29.04.2025
+29.04.2025
+29.04.2025
+29.04.2025
+
+01.06.2025
+01.06.2025
+01.06.2025
+01.06.2025
+01.06.2025
+01.06.2025
+01.06.2025
+01.06.2025
+01.06.2025
+01.06.2025
 01.10.2021
-01.10.2021
-01.10.2021
+01.06.2025
+01.06.2025
+01.06.2025
+01.06.2025
+01.06.2025
+01.06.2025
+01.06.2025
+
+2025-016
+2025-016
+2025-016
+2025-016
+2025-016
+
+29.04.2025
+29.04.2025
+29.04.2025
+29.04.2025
+29.04.2025
+
+01.06.2025
+01.06.2025
+01.06.2025
+01.06.2025
+01.06.2025
+
+17
+
+760.12
+Bestimmung
+Art. 33
+Art. 33, Abs. 1
+Art. 33, Abs. 1
+Art. 33, Abs. 2
+Art. 33, Abs. 3
+Art. 34, Abs. 3
+Art. 34, Abs. 3, b)
+Art. 35, Abs. 1
+Art. 37
+Art. 38
+Art. 38, Abs. 3
+Art. 39, Abs. 1
+Art. 41, Abs. 1
+Art. 42, Abs. 1
+Art. 42, Abs. 1, a)
+Art. 44
+Art. 44, Abs. 1
+Art. 44, Abs. 2
+Art. 44, Abs. 3
+Art. 44, Abs. 4
+Art. 47, Abs. 5
+Art. 51, Abs. 2
+Art. 52
+Art. 52a
+Art. 52b
+Anhang Anhang 1
+Anhang Anhang 2
+Anhang Anhang 3
 
 Änderungstyp
-Grunderlass
+Artikeltitel geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+Artikeltitel geändert
+Artikeltitel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Artikeltitel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+eingefügt
+Inhalt geändert
+Name und Inhalt geändert
+Inhalt geändert
 
 nGS-Fundstelle
-2019-038
+2025-016
+
+Erlassdatum Vollzugsbeginn
+29.04.2025
+01.06.2025
+
 2021-066
+2025-016
+2025-016
+2025-016
+2025-016
+2025-016
+2025-016
+2025-016
+
+29.06.2021
+29.04.2025
+29.04.2025
+29.04.2025
+29.04.2025
+29.04.2025
+29.04.2025
+29.04.2025
+
+01.10.2021
+01.06.2025
+01.06.2025
+01.06.2025
+01.06.2025
+01.06.2025
+01.06.2025
+01.06.2025
+
+2025-016
+
+29.04.2025
+
+01.06.2025
+
+2025-016
+2025-016
+2025-016
+2025-016
+2025-016
+2025-016
+
+29.04.2025
+29.04.2025
+29.04.2025
+29.04.2025
+29.04.2025
+29.04.2025
+
+01.06.2025
+01.06.2025
+01.06.2025
+01.06.2025
+01.06.2025
+01.06.2025
+
+2025-016
+2025-016
+2025-016
+2025-016
 2021-066
-2021-066
+2025-016
+2025-016
+2025-016
+2025-016
+2025-016
+2025-016
+
+29.04.2025
+29.04.2025
+29.04.2025
+29.04.2025
+29.06.2021
+29.04.2025
+29.04.2025
+29.04.2025
+29.04.2025
+29.04.2025
+29.04.2025
+
+01.06.2025
+01.06.2025
+01.06.2025
+01.06.2025
+01.10.2021
+01.06.2025
+01.06.2025
+01.06.2025
+01.06.2025
+01.06.2025
+01.06.2025
+
+2025-016
+
+29.04.2025
+
+01.06.2025
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -951,20 +1346,376 @@ Erlassdatum
 29.06.2021
 29.06.2021
 29.06.2021
+29.04.2025
+29.04.2025
+29.04.2025
 
-16
+18
 
 Vollzugsbeginn
 01.06.2019
 01.10.2021
 01.10.2021
 01.10.2021
+01.06.2025
+01.06.2025
+01.06.2025
 
 Bestimmung
 Erlass
 Art. 23, Abs. 1
 Art. 33, Abs. 1
 Art. 47, Abs. 5
+Erlasstitel
+Art. 1, Abs. 1
+Art. 1, Abs. 2, a)
+
+Änderungstyp
+Grunderlass
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+nGS-Fundstelle
+2019-038
+2021-066
+2021-066
+2021-066
+2025-016
+2025-016
+2025-016
+
+760.12
+Erlassdatum
+29.04.2025
+29.04.2025
+29.04.2025
+29.04.2025
+29.04.2025
+29.04.2025
+29.04.2025
+29.04.2025
+29.04.2025
+29.04.2025
+
+Vollzugsbeginn
+01.06.2025
+01.06.2025
+01.06.2025
+01.06.2025
+01.06.2025
+01.06.2025
+01.06.2025
+01.06.2025
+01.06.2025
+01.06.2025
+
+Bestimmung
+Art. 1, Abs. 2, b)
+Art. 1, Abs. 2, d)
+Art. 1a
+Art. 2, Abs. 1
+Art. 2, Abs. 2
+Art. 2, Abs. 3
+Art. 2, Abs. 4
+Art. 2, Abs. 4, d)
+Art. 2, Abs. 5
+Art. 3
+
+29.04.2025
+29.04.2025
+29.04.2025
+29.04.2025
+29.04.2025
+29.04.2025
+29.04.2025
+29.04.2025
+29.04.2025
+29.04.2025
+29.04.2025
+29.04.2025
+29.04.2025
+29.04.2025
+29.04.2025
+29.04.2025
+29.04.2025
+
+01.06.2025
+01.06.2025
+01.06.2025
+01.06.2025
+01.06.2025
+01.06.2025
+01.06.2025
+01.06.2025
+01.06.2025
+01.06.2025
+01.06.2025
+01.06.2025
+01.06.2025
+01.06.2025
+01.06.2025
+01.06.2025
+01.06.2025
+
+Art. 3, Abs. 1
+Art. 3, Abs. 1, c)
+Art. 3, Abs. 1, d)
+Art. 3, Abs. 1, e)
+Art. 3, Abs. 2
+Art. 4, Abs. 1
+Art. 8, Abs. 2
+Art. 8a
+Art. 18, Abs. 3
+Art. 19, Abs. 1
+Art. 26, Abs. 1
+Art. 26, Abs. 2
+Art. 31, Abs. 2
+Art. 31, Abs. 2bis
+Art. 31, Abs. 2ter
+Art. 31, Abs. 4
+Art. 32
+
+29.04.2025
+29.04.2025
+29.04.2025
+29.04.2025
+29.04.2025
+29.04.2025
+
+01.06.2025
+01.06.2025
+01.06.2025
+01.06.2025
+01.06.2025
+01.06.2025
+
+Art. 32, Abs. 1
+Art. 32, Abs. 2
+Art. 32, Abs. 2, a)
+Art. 32, Abs. 2, b)
+Art. 32, Abs. 3
+Art. 33
+
+29.04.2025
+29.04.2025
+29.04.2025
+29.04.2025
+29.04.2025
+29.04.2025
+29.04.2025
+
+01.06.2025
+01.06.2025
+01.06.2025
+01.06.2025
+01.06.2025
+01.06.2025
+01.06.2025
+
+Art. 33, Abs. 1
+Art. 33, Abs. 2
+Art. 33, Abs. 3
+Art. 34, Abs. 3
+Art. 34, Abs. 3, b)
+Art. 35, Abs. 1
+Art. 37
+
+Änderungstyp
+geändert
+geändert
+eingefügt
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+Artikeltitel geändert
+geändert
+aufgehoben
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+Artikeltitel geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+Artikeltitel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Artikeltitel geändert
+
+nGS-Fundstelle
+2025-016
+2025-016
+2025-016
+2025-016
+2025-016
+2025-016
+2025-016
+2025-016
+2025-016
+2025-016
+2025-016
+2025-016
+2025-016
+2025-016
+2025-016
+2025-016
+2025-016
+2025-016
+2025-016
+2025-016
+2025-016
+2025-016
+2025-016
+2025-016
+2025-016
+2025-016
+2025-016
+2025-016
+2025-016
+2025-016
+2025-016
+2025-016
+2025-016
+2025-016
+2025-016
+2025-016
+2025-016
+2025-016
+2025-016
+2025-016
+
+19
+
+760.12
+Erlassdatum Vollzugsbeginn Bestimmung
+29.04.2025
+01.06.2025
+Art. 38
+29.04.2025
+29.04.2025
+29.04.2025
+29.04.2025
+29.04.2025
+29.04.2025
+
+01.06.2025
+01.06.2025
+01.06.2025
+01.06.2025
+01.06.2025
+01.06.2025
+
+Art. 38, Abs. 3
+Art. 39, Abs. 1
+Art. 41, Abs. 1
+Art. 42, Abs. 1
+Art. 42, Abs. 1, a)
+Art. 44
+
+29.04.2025
+29.04.2025
+29.04.2025
+29.04.2025
+29.04.2025
+29.04.2025
+29.04.2025
+29.04.2025
+29.04.2025
+29.04.2025
+
+01.06.2025
+01.06.2025
+01.06.2025
+01.06.2025
+01.06.2025
+01.06.2025
+01.06.2025
+01.06.2025
+01.06.2025
+01.06.2025
+
+Art. 44, Abs. 1
+Art. 44, Abs. 2
+Art. 44, Abs. 3
+Art. 44, Abs. 4
+Art. 51, Abs. 2
+Art. 52
+Art. 52a
+Art. 52b
+Anhang Anhang 1
+Anhang Anhang 2
+
+29.04.2025
+
+01.06.2025
+
+Anhang Anhang 3
+
+20
+
+Änderungstyp
+Artikeltitel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Artikeltitel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+eingefügt
+Inhalt geändert
+Name und Inhalt geändert
+Inhalt geändert
+
+nGS-Fundstelle
+2025-016
+2025-016
+2025-016
+2025-016
+2025-016
+2025-016
+2025-016
+2025-016
+2025-016
+2025-016
+2025-016
+2025-016
+2025-016
+2025-016
+2025-016
+2025-016
+2025-016
+2025-016
 
 760.12
 Anhang 1
@@ -972,77 +1723,60 @@ Anhang 1
 Beitragssätze für Kantonsbeiträge an Vermessungsvorhaben (Art. 6)
 1. Die Kantonsbeiträge betragen in Prozenten der anrechenbaren Kosten:
 
+Zone I1
+
+Zone II Zone III
+
 a) Vermarkung im Berggebiet infolge Naturereignissen
+–
+–
+17
 b) Erneuerung:
 1. nach einer Güterzusammenlegung
+33
+40
+40
 2. in den übrigen Fällen
+28
+31
+40
 3.	besondere Anpassungen von aussergewöhnlich
 hohem nationalem Interesse
-4.	besondere Anpassungen von aussergewöhnlich
+40
+40
+40
+4.2	besondere Anpassungen von aussergewöhnlich
 hohem kantonalem Interesse
-c)		laufende Nachführung, soweit die Kosten
+50–100 50–100 50–100
+c)	laufende Nachführung, soweit die Kosten nicht
+einer Verursacherin oder einem Verursacher
+belastet werden können
+10
+10
+10
+d)	periodische Nachführung, soweit die Kosten
 nicht einer Verursacherin oder einem Verursacher
 belastet werden können
-d)		periodische Nachführung, soweit die Kosten
-nicht einer Verursacherin oder einem Verursacher
-belastet werden können
-
-Zone I19 Zone II Zone III
-
-–
-
-–
-
-17
-
-33
-28
-
-40
-31
-
-40
-40
-
-40
-
-40
-
-40
-
-100
-
-100
-
-100
-
-10
-
-10
-
-10
-
 29
-
 29
-
 29
+2. Der Kantonsbeitrag an die Kosten der Vermarkung im Berggebiet infolge Naturereignissen wird so bemessen, dass er mit dem Bundesbeitrag und den Versicherungsleistungen höchstens die anrechenbaren Kosten deckt.
 
-2. Der Kantonsbeitrag an die Kosten der Vermarkung im Berggebiet infolge Naturereignissen wird so bemessen, dass er mit dem Bundesbeitrag und den Versicherungsleistungen höchstens die anrechenbaren Kosten deckt.
-
-19 Vgl. Anhang zur eidgenössischen Verordnung der Bundesversammlung über die Finanzierung der amtlichen Vermessung vom 6. Oktober 2006, SR 211.432.27.
+1	Vgl. Anhang zur eidgenössischen Verordnung der Bundesversammlung über die Finanzierung der amtlichen Vermessung vom 6. Oktober 2006, SR 211.432.27.
+2
+Geändert durch Nachtrag vom 29. April 2025, nGS 2025-016.
 
 760.12
 Anhang 2
 
-Gebührentarif für die laufende Nachführung der amtlichen Vermessung (Art. 32)
+Gebührentarif für die laufende Nachführung der kantonalen
+Vermessung (Art. 32)1
 0
+
 Allgemein
+
 Die Mehrwertsteuer ist in die Gebührenansätze nach diesem Gebührentarif nicht
 eingerechnet.
-
-Fr.
-
 1
 
 Gebäude
@@ -1055,66 +1789,72 @@ Gebäude
 13
 
 Aufnahme eines Gebäudes:
-mit Neuwert bis Fr. 1 200 000.– . . . . . . . . . . . . . . . . 350.– bis 1200.–
+mit Neuwert bis Fr. 1 200 000.–  . . . . . . . . . . . . . . . .  350.– bis 1200.–
 mit Neuwert über Fr. 1 200 000.–:
-1 Promille des Neuwerts, im Rahmen von . . . . . . . . 1201.– bis 3500.–
-Aufnahme von An­und Umbauten  . . . . . . . . . . . . . 350.– bis 1000.–
-Löschung  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 100.– bis 300.–
+1 Promille des Neuwerts, im Rahmen von  . . . . . . .  1201.– bis 3500.–
+Aufnahme von An-­und Umbauten  . . . . . . . . . . . .  350.– bis 1000.–
+Löschung  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  100.– bis 300.–
 
 2
 
 Grenz- und Situationsänderungen
 
-
-
-
+Fr.
 
-20
+		
+Kosten der Nachführungsstelle zuzüglich Gebühr nach Nr. 10.07 des Gebührentarifs für die Kantons- und Gemeindeverwaltung vom 2. Mai 20002
 
-Kosten der Nachführungsstelle zuzüglich Gebühr nach
-Nr. 10.07 des Gebührentarifs für die Kantons-­
-und Gemeindeverwaltung vom 2. Mai 200020.
+1
+2
 
+Geändert durch Nachtrag vom 29. April 2025, nGS 2025-016.
 sGS 821.5.
 
 760.12
-Anhang 3
+Anhang 31
 
 Gebühren für Geodatenbezug (Art. 45)
 
 
-Administrationspauschale je Auftrag
+Betrag in Fr.
+
+Administrationspauschale je Auftrag
+(gilt für die Datenausgabe analoger und digitaler Daten) 
 Analoge Daten / pdf
 Plan für das Grundbuch oder Katasterplan amtliche Vermessung,
 Kopie oder pdf bis A3, je Ausschnitt, nicht beglaubigt
 Plan für das Grundbuch oder Katasterplan amtliche Vermessung,
 Kopie oder pdf grösser A3 bis A0, je Ausschnitt, nicht beglaubigt
 Plan für das Grundbuch oder Katasterplan amtliche Vermessung,
-Kopie oder pdf bis A3, je Ausschnitt, beglaubigt
+Kopie oder pdf bis A3, je Ausschnitt, beglaubigt (Bei grösserer Anzahl zu
+beglaubigender unterschiedlicher Ausschnitte im gleichen Auftrag wird
+die Entschädigung reduziert: auf Fr. 40.– für den 6. bis 10. Ausschnitt,
+auf Fr. 30.– ab dem 11. Ausschnitt.) 
 weitere Exemplare desselben Ausschnitts bei gleichzeitigem Bezug,
 pro Exemplar	
 
-Betrag in Fr.
+40.–
 
-40.00
+20.–
+40.–
 
-20.00
-40.00
-50.00
-5.00
+50.–
+5.–
 
 Digitale Daten (Übergangsfrist, Ausgabe Geometer)
-Amtliche Vermessung ohne nachträgliche Beglaubigung, pro Bezug 
-50.00
-Amtliche Vermessung mit einmaliger nachträglicher Beglaubigung, bis A3 80.00
-Beglaubigung (gemäss Vorgabe swisstopo, Art. 73a der Technischen Verordnung
-des VBS über die amtliche Vermessung [SR 211.432.21])
+Kantonale Vermessung ohne nachträgliche Beglaubigung, pro Bezug 50.–
+Kantonale Vermessung mit einmaliger nachträglicher Beglaubigung, bis A380.–
+Beglaubigung (ohne Administrationspauschale)
 nachträgliche Beglaubigung oder Bestätigung eines Planausschnitts,
 erstes Exemplar je Auszug
-50.00
+50.–
 weitere Exemplare desselben Ausschnitts bei gleichzeitigem Bezug,
 je Exemplar	
-5.00
+5.–
 Zusatzleistungen, Beratung usw.
 nach Aufwand
 Die Mehrwertsteuer wird zusätzlich erhoben.
+
+1
+
+Geändert durch Nachtrag vom 29. April 2025, nGS 2025-016.
