@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/290"
 title: "Verordnung vom 11. April 2018 über die Registrierung von Krebserkrankungen (Krebsregistrierungsverordnung, KRV)"
 short: "KRV"
 lang: "de"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/290/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2018-290-20230101-de-xml-4.xml"
+version: "2025-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/290/20250601/de/xml/fedlex-data-admin-ch-eli-cc-2018-290-20250601-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Registrierung von Krebserkrankungen
 
 (Krebsregistrierungsverordnung, KRV)
 
-vom 11. April 2018 (Stand am 1. Januar 2023)
+vom 11. April 2018 (Stand am 1. Juni 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -190,7 +190,7 @@ Bekanntgegeben werden die folgenden Daten:
   - 7. Angabe der Haupt- und Nebendiagnosen nach der ICD;
 - b. Bezeichnung der Organisationseinheit des Spitals.
 
-<sup>4</sup> Die Spitäler verwenden für die Bekanntgabe dieselben Datenquellen, die sie für die medizinische Statistik der Krankenhäuser nach Ziffer 62 des Anhangs der Statistikerhebungsverordnung vom 30. Juni 1993[^5] beigezogen haben.
+<sup>4</sup> Die Spitäler verwenden für die Bekanntgabe dieselben Datenquellen, die sie für die medizinische Statistik der Krankenhäuser nach Anhang 1 der Bundesstatistikverordnung vom 30. April 2025[^5] beigezogen haben.[^6]
 
 ###### Art. 12 Daten aus Früherkennungsprogrammen
 
@@ -288,7 +288,7 @@ Die kantonalen Krebsregister und das Kinderkrebsregister leiten zur statistische
 
 ###### Art. 17 Karenzfrist
 
-<sup>1</sup> Die kantonalen Krebsregister und das Kinderkrebsregister können die eingehenden Daten zu einer Patientin oder einem Patienten, von der oder dem sie bisher keine Daten registriert haben, registrieren, sofern die Patientin oder der Patient innerhalb von drei Monaten nach Eingang der ersten Meldung einer Krebserkrankung nicht Widerspruch erhoben hat.[^6]
+<sup>1</sup> Die kantonalen Krebsregister und das Kinderkrebsregister können die eingehenden Daten zu einer Patientin oder einem Patienten, von der oder dem sie bisher keine Daten registriert haben, registrieren, sofern die Patientin oder der Patient innerhalb von drei Monaten nach Eingang der ersten Meldung einer Krebserkrankung nicht Widerspruch erhoben hat.[^7]
 
 <sup>2</sup>
 
@@ -452,7 +452,7 @@ Die nationale Krebsregistrierungsstelle nimmt insbesondere folgende weitere Aufg
 
 <sup>2</sup> Insbesondere unkenntlich gemacht oder gelöscht werden müssen Name, Wohnadresse und eindeutig kennzeichnende Identifikationsnummern. Das Geburts- und das Todesdatum dürfen nur Monat und Jahr umfassen.
 
-<sup>3</sup> und <sup>4</sup> …[^7]
+<sup>3 und <sup>4</sup></sup> …[^8]
 
 # 9. Abschnitt: Förderung der Registrierung anderer Krankheiten
 
@@ -596,7 +596,7 @@ Anhang 1
 
 # Zu meldende Krebserkrankungen
 
-Folgende Erkrankungen gemäss der *International Classification of diseases*der WHO in der Fassung von 2010[^8] (ICD-10) müssen gemeldet werden; massgebend ist die mit dreistelligem Code definierte Krankheitsgruppe:
+Folgende Erkrankungen gemäss der *International Classification of diseases*der WHO in der Fassung von 2010[^9] (ICD-10) müssen gemeldet werden; massgebend ist die mit dreistelligem Code definierte Krankheitsgruppe:
 
 | Code | Bezeichnung | Basisdaten zur Diagnose / Basisdaten zur Erstbehandlung |  | Zusatzdaten |  |
 |---|---|---|---|---|---|
@@ -643,14 +643,15 @@ Anhang 2
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-…[^9]
+…[^10]
 
 [^1]: SR 818.33
 [^2]: Fassung gemäss Anhang Ziff. II 33 der V vom 17. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 800).
 [^3]: Der Text der Klassifizierung kann beim Bundesamt für Gesundheit, 3003 Bern kostenlos eingesehen oder abgerufen werden unter: www.bag.admin.ch > Themen > Mensch & Gesundheit > Nichtübertragbare Krankheiten > Krebs > Krebsregistrierung, sowie unter: www.who.int > Health topics > Classifications of disease.
 [^4]: Ausdruck gemäss Anhang Ziff. II 33 der V vom 17. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 800). Diese Anpassung wurde im ganzen Text vorgenommen.
-[^5]: SR 431.012.1
-[^6]: Fassung gemäss Ziff. I der V vom 17. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 722).
-[^7]: Aufgehoben durch Ziff. I der V vom 17. Nov. 2021, mit Wirkung seit 1. Jan. 2022 (AS 2021 722).
-[^8]: Der Text der Klassifizierung kann beim Bundesamt für Gesundheit, 3003 Bern kostenlos eingesehen oder abgerufen werden unter: www.bag.admin.ch > Themen > Mensch & Gesundheit > Nichtübertragbare Krankheiten > Krebs > Krebsregistrierung, sowie unter: www.who.int > Health topics > Classifications of disease.
-[^9]: Die Änderungen können unter AS 2018 2019 konsultiert werden.
+[^5]: SR 431.011
+[^6]: Fassung gemäss Anhang 3 Ziff. 15 der Bundesstatistikverordnung vom 30. April 2025, in Kraft seit 1. Juni 2025 (AS 2025 318).
+[^7]: Fassung gemäss Ziff. I der V vom 17. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 722).
+[^8]: Aufgehoben durch Ziff. I der V vom 17. Nov. 2021, mit Wirkung seit 1. Jan. 2022 (AS 2021 722).
+[^9]: Der Text der Klassifizierung kann beim Bundesamt für Gesundheit, 3003 Bern kostenlos eingesehen oder abgerufen werden unter: www.bag.admin.ch > Themen > Mensch & Gesundheit > Nichtübertragbare Krankheiten > Krebs > Krebsregistrierung, sowie unter: www.who.int > Health topics > Classifications of disease.
+[^10]: Die Änderungen können unter AS 2018 2019 konsultiert werden.
