@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "431.110"
 title: "Regolamento della legge sugli aiuti allo studio"
 lang: "it"
-version: "2024-06-01"
-source: "https://www.lexfind.ch/tolv/239674/it"
+version: "2025-06-01"
+source: "https://www.lexfind.ch/tolv/253099/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23220"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Regolamento
 della legge sugli aiuti allo studio
 (RLASt)
-del 15 aprile 2015 (stato 1° giugno 2024)
+del 15 aprile 2015 (stato 1° giugno 2025)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
 vista la legge sugli aiuti allo studio del 23 febbraio 2015 (LASt),
@@ -149,7 +149,7 @@ riferimento nelle quali almeno un membro esercita un’attività dipendente. Se 
 netti conseguiti con l’attività dipendente è inferiore all’importo forfettario, le spese professionali sono
 riconosciute unicamente fino all’ammontare di tale reddito.
 2Le spese per interessi passivi privati ed aziendali sono riconosciute per un importo annuo forfettario
-massimo di fr. 3’000.-.
+massimo di fr. 3’000.–.
 3...11
 4…12
 Calcolo provvisorio
@@ -324,22 +324,23 @@ medico-tecnica Lugano
 
 Specialista in attivazione dipl. SSS
 
-5 Scuola specializzata superiore
-
-Tecnico dipl. SSS in analisi biomediche
-
 Capitolo modificato dal R 10.4.2018; in vigore dal 1.7.2018 - BU 2018, 132.
 Capitolo introdotto dal R 10.4.2018; in vigore dal 1.7.2018 - BU 2018, 132.
-25 Allegato introdotto dal R 11.5.2022; in vigore dal 1.6.2022 - BU 2022, 128.
+25 Allegato modificato dal R 16.4.2025; in vigore dal 1.6.2025 - BU 2025, 86; precedente modifica: BU
+2022, 128.
 23
 24
 
 5
 
 431.110
-medico-tecnica Locarno
 
 6
+
+5 Scuola specializzata superiore
+medico-tecnica Locarno
+
+Tecnico dipl. SSS in analisi biomediche
 
 6 Scuola specializzata superiore
 medico-tecnica Locarno
@@ -365,3 +366,8 @@ Bachelor in fisioterapia
 Svizzera italiana
 
 Bachelor in ergoterapia
+
+11 Centro professionale sociosanitario
+Mendrisio
+
+Educatore/trice dell’infanzia SSS
