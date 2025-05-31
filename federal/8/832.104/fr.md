@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/418"
 title: "Ordonnance du 3 juillet 2002 sur le calcul des coûts et le classement des prestations par les hôpitaux, les maisons de naissance et les établissements médico-sociaux dans l'assurance-maladie (OCP)"
 short: "OCP"
 lang: "fr"
-version: "2024-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/418/20240701/fr/xml/fedlex-data-admin-ch-eli-cc-2002-418-20240701-fr-xml-2.xml"
+version: "2025-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/418/20250601/fr/xml/fedlex-data-admin-ch-eli-cc-2002-418-20250601-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance <br>sur le calcul des coûts et le classement des prestations par les
 
 (OCP)
 
-du 3 juillet 2002 (État le 1<sup>er</sup> juillet 2024)
+du 3 juillet 2002 (État le 1<sup>er</sup> juin 2025)
 
 Le Conseil fédéral suisse,
 
@@ -120,7 +120,7 @@ Sont réputés coûts de formation universitaire au sens de l’art. 49, al. 3, 
 
 <sup>1</sup> Les hôpitaux et les maisons de naissance doivent tenir une comptabilité financière.
 
-<sup>2</sup> Les hôpitaux doivent calculer les coûts des centres de coûts en suivant la nomenclature de la statistique des hôpitaux établie selon l’annexe à l’ordonnance du 30 juin 1993 sur les relevés statistiques[^21].
+<sup>2</sup> Les hôpitaux doivent calculer les coûts des centres de coûts en suivant la nomenclature fixée dans le règlement de traitement visé à l’art. 30*c*de l’ordonnance du 27 juin 1995 sur l’assurance-maladie[^21].[^22]
 
 <sup>3</sup> Les hôpitaux et les maisons de naissance doivent tenir une comptabilité des salaires.
 
@@ -128,7 +128,7 @@ Sont réputés coûts de formation universitaire au sens de l’art. 49, al. 3, 
 
 <sup>5</sup> Pour le calcul des coûts d’utilisation des immobilisations, les hôpitaux et les maisons de naissance doivent tenir une comptabilité des immobilisations. Sont réputés investissements au sens de l’art. 8 les objets d’une valeur d’achat de 10 000 francs ou plus.
 
-###### Art. 10a[^22] Données des hôpitaux et des maisons de naissance
+###### Art. 10a[^23] Données des hôpitaux et des maisons de naissance
 
 <sup>1</sup>
 
@@ -163,7 +163,7 @@ La comptabilité des immobilisations contient, pour chaque immobilisation, au mo
 
 ###### Art. 12 Exigences pour la statistique des prestations
 
-<sup>1</sup> Les hôpitaux, les maisons de naissance et les établissements médico-sociaux doivent tenir une statistique des prestations.[^23]
+<sup>1</sup> Les hôpitaux, les maisons de naissance et les établissements médico-sociaux doivent tenir une statistique des prestations.[^24]
 
 <sup>2</sup> La statistique des prestations doit permettre une justification appropriée des prestations fournies.
 
@@ -173,33 +173,33 @@ La comptabilité des immobilisations contient, pour chaque immobilisation, au mo
 
 <sup>5</sup> Le département peut édicter des dispositions plus détaillées pour la mise en place de la statistique des prestations du point de vue technique. Il consulte à ce sujet les cantons, les fournisseurs de prestations et les assureurs.
 
-###### Art. 13[^24] Hôpitaux et maisons de naissance
+###### Art. 13[^25] Hôpitaux et maisons de naissance
 
-<sup>1</sup> La statistique des prestations des hôpitaux doit être établie en coordination avec la statistique des hôpitaux et la statistique médicale des hôpitaux établies selon l’annexe à l’ordonnance du 30 juin 1993 sur les relevés statistiques[^25]. Cette disposition s’applique par analogie aux maisons de naissance.
+<sup>1</sup> La statistique des prestations des hôpitaux doit être établie en coordination avec le relevé pour la statistique des services de santé visé à l’annexe 1, au ch. 05.03, de l’ordonnance du 30 avril 2025 sur la statistique fédérale[^26]. Cette disposition s’applique par analogie aux maisons de naissance.[^27]
 
 <sup>2</sup> La statistique des prestations doit comprendre notamment la description des prestations, les mouvements de patients, les journées de soins, la durée du séjour et le nombre de points effectué.
 
 ###### Art. 14 Etablissements médico-sociaux
 
-<sup>1</sup> La statistique des prestations des établissements médico-sociaux doit être établie en coordination avec la statistique des établissements de santé non hospitaliers établie selon l’annexe à l’ordonnance du 30 juin 1993 concernant l’exécution des relevés statistiques fédéraux[^26].
+<sup>1</sup> La statistique des prestations des établissements médico-sociaux doit être établie en coordination avec le relevé pour la statistique des services de santé visé à l’annexe 1, ch. 05.03, de l’ordonnance du 30 avril 2025 sur la statistique fédérale[^28].[^29]
 
 <sup>2</sup> La statistique des prestations doit comprendre notamment la description des prestations, les journées de séjour et les journées de soins par niveau de soins requis.
 
 # Section 5 Consultation des pièces
 
-###### Art. 15[^27]
+###### Art. 15[^30]
 
 Les hôpitaux et les établissements médico-sociaux doivent tenir à disposition, pour consultation, les pièces d’une année, dès le 1<sup>er</sup> mai de l’année suivante. Sont légitimés à les consulter les autorités d’approbation, les autorités de la Confédération compétentes en la matière ainsi que les partenaires tarifaires.
 
 # Section 6 Dispositions finales
 
-###### Art. 16[^28]
+###### Art. 16[^31]
 
 ###### Art. 17 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2003.
 
-# Dispositions finales de la modification du 22 octobre 2008[^29]
+# Dispositions finales de la modification du 22 octobre 2008[^32]
 
 <sup>1</sup> Les investissements effectués avant le passage à la rémunération des hôpitaux au moyen de forfaits liés aux prestations peuvent être inclus dans le calcul des coûts si, lors de ce passage, une immobilisation a été saisie dans la comptabilité des immobilisations de l’hôpital ou de la maison de naissance avec sa valeur comptable actuelle.
 
@@ -227,12 +227,15 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2003.
 [^18]: Nouvelle teneur selon le ch. I de l’O du 22 oct. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 5105).
 [^19]: Nouvelle teneur selon le ch. I de l’O du 22 oct. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 5105).
 [^20]: Nouvelle teneur selon le ch. I de l’O du 22 oct. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 5105).
-[^21]: RS 431.012.1
-[^22]: Introduit par le ch. I de l’O du 22 oct. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 5105). Voir aussi les disp. fin. mod. à la fin du present texte.
-[^23]: Nouvelle teneur selon le ch. I de l’O du 22 oct. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 5105).
+[^21]: RS 832.102
+[^22]: Nouvelle teneur selon l’annexe 3 ch. 19 de l’O du 30 avr. 2025 sur la statistique fédérale, en vigueur depuis le 1er juin 2025 (RO 2025 318).
+[^23]: Introduit par le ch. I de l’O du 22 oct. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 5105). Voir aussi les disp. fin. mod. à la fin du present texte.
 [^24]: Nouvelle teneur selon le ch. I de l’O du 22 oct. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 5105).
-[^25]: RS 431.012.1
-[^26]: RS 431.012.1
-[^27]: Nouvelle teneur selon le ch. I de l’O du 22 oct. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 5105).
-[^28]: Abrogé par le ch. I de l’O du 22 oct. 2008, avec effet au 1er janv. 2009 (RO 2008 5105).
-[^29]: RO 2008 5105
+[^25]: Nouvelle teneur selon le ch. I de l’O du 22 oct. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 5105).
+[^26]: RS 431.011
+[^27]: Nouvelle teneur selon l’annexe 3 ch. 19 de l’O du 30 avr. 2025 sur la statistique fédérale, en vigueur depuis le 1er juin 2025 (RO 2025 318).
+[^28]: RS 431.011
+[^29]: Nouvelle teneur selon l’annexe 3 ch. 19 de l’O du 30 avr. 2025 sur la statistique fédérale, en vigueur depuis le 1er juin 2025 (RO 2025 318).
+[^30]: Nouvelle teneur selon le ch. I de l’O du 22 oct. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 5105).
+[^31]: Abrogé par le ch. I de l’O du 22 oct. 2008, avec effet au 1er janv. 2009 (RO 2008 5105).
+[^32]: RO 2008 5105

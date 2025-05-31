@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/418"
 title: "Verordnung vom 3. Juli 2002 über die Kostenermittlung und die Leistungserfassung durch Spitäler, Geburtshäuser und Pflegeheime in der Krankenversicherung (VKL)"
 short: "VKL"
 lang: "de"
-version: "2024-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/418/20240701/de/xml/fedlex-data-admin-ch-eli-cc-2002-418-20240701-de-xml-2.xml"
+version: "2025-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/418/20250601/de/xml/fedlex-data-admin-ch-eli-cc-2002-418-20250601-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über die Kostenermittlung und die Leistungserfassung durch Spit�
 
 (VKL)
 
-vom 3. Juli 2002 (Stand am 1. Juli 2024)
+vom 3. Juli 2002 (Stand am 1. Juni 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -120,7 +120,7 @@ Als Kosten für die universitäre Lehre nach Artikel 49 Absatz 3 Buchstabe b des
 
 <sup>1</sup> Die Spitäler und die Geburtshäuser müssen eine Finanzbuchhaltung führen.
 
-<sup>2</sup> Die Spitäler müssen die Kosten der Kostenstellen nach der Nomenklatur der nach dem Anhang zur Verordnung vom 30. Juni 1993[^21] über die Durchführung von statistischen Erhebungen des Bundes durchgeführten Krankenhausstatistik ermitteln.
+<sup>2</sup> Die Spitäler müssen die Kosten der Kostenstellen nach der Nomenklatur ermitteln, die im Bearbeitungsreglement nach Artikel 30*c* der Krankenversicherungsverordnung vom 27. Juni 1995[^21] festgelegt ist.[^22]
 
 <sup>3</sup> Die Spitäler und Geburtshäuser müssen eine Lohnbuchhaltung führen.
 
@@ -128,7 +128,7 @@ Als Kosten für die universitäre Lehre nach Artikel 49 Absatz 3 Buchstabe b des
 
 <sup>5</sup> Zur Ermittlung der Kosten für Anlagenutzung müssen die Spitäler und Geburtshäuser eine Anlagebuchhaltung führen. Objekte mit einem Anschaffungswert von 10 000 Franken und mehr gelten als Investitionen nach Artikel 8.
 
-###### Art. 10a[^22] Angaben der Spitäler und Geburtshäuser
+###### Art. 10a[^23] Angaben der Spitäler und Geburtshäuser
 
 <sup>1</sup>
 
@@ -163,7 +163,7 @@ Die Anlagebuchhaltung muss für jede Anlage mindestens die Angaben enthalten üb
 
 ###### Art. 12 Anforderungen an die Leistungsstatistik
 
-<sup>1</sup> Die Spitäler, Geburtshäuser und Pflegeheime müssen eine Leistungsstatistik führen.[^23]
+<sup>1</sup> Die Spitäler, Geburtshäuser und Pflegeheime müssen eine Leistungsstatistik führen.[^24]
 
 <sup>2</sup> Die Leistungsstatistik muss den sachgerechten Ausweis der erbrachten Leistungen erlauben.
 
@@ -173,33 +173,33 @@ Die Anlagebuchhaltung muss für jede Anlage mindestens die Angaben enthalten üb
 
 <sup>5</sup> Das Departement kann nähere Bestimmungen über die technische Ausgestaltung der Leistungsstatistik erlassen. Es hört dabei die Kantone, Leistungserbringer und Versicherer an.
 
-###### Art. 13[^24] Spitäler und Geburtshäuser
+###### Art. 13[^25] Spitäler und Geburtshäuser
 
-<sup>1</sup> Die Leistungsstatistik der Spitäler muss in Abstimmung mit der nach dem Anhang zur Verordnung vom 30. Juni 1993[^25] über die Durchführung von statistischen Erhebungen des Bundes erstellten Krankenhausstatistik und der Medizinischen Statistik der Krankenhäuser erstellt werden. Diese Bestimmung gilt sinngemäss für die Geburtshäuser.
+<sup>1</sup> Die Leistungsstatistik der Spitäler muss in Abstimmung mit der nach Anhang 1 Ziffer 05.03. der Bundesstatistikverordnung vom 30. April 2025[^26] erstellten Erhebung für die Statistik der Gesundheitsversorgung erstellt werden. Diese Bestimmung gilt sinngemäss für die Geburtshäuser.[^27]
 
 <sup>2</sup> Die Leistungsstatistik muss namentlich die Elemente Leistungsbezeichnung, Patientenbewegung, Pflegetage, Aufenthaltsdauer und geleistete Taxpunkte umfassen.
 
 ###### Art. 14 Pflegeheime
 
-<sup>1</sup> Die Leistungsstatistik der Pflegeheime muss in Abstimmung mit der nach dem Anhang zur Verordnung vom 30. Juni 1993[^26] über die Durchführung von statistischen Erhebungen des Bundes erstellten Statistik der sozialmedizinischen Institutionen erstellt werden.
+<sup>1</sup> Die Leistungsstatistik der Pflegeheime muss in Abstimmung mit der nach Anhang 1 Ziffer 05.03. der Bundesstatistikverordnung vom 30. April 2025[^28] erstellten Erhebung für die Statistik der Gesundheitsversorgung erstellt werden.[^29]
 
 <sup>2</sup> Die Leistungsstatistik muss namentlich die Elemente Leistungsbezeichnung, Aufenthaltstage und Pflegetage pro Pflegebedarfsstufe umfassen.
 
 # 5. Abschnitt: Einsichtnahme
 
-###### Art. 15[^27]
+###### Art. 15[^30]
 
 Spitäler, Geburtshäuser und Pflegeheime sind verpflichtet, die Unterlagen eines Jahres ab dem 1. Mai des Folgejahres zur Einsichtnahme bereitzuhalten. Zur Einsichtnahme berechtigt sind die Genehmigungsbehörden, die fachlich zuständigen Stellen des Bundes sowie die Tarifpartner.
 
 # 6. Abschnitt: Schlussbestimmungen
 
-###### Art. 16[^28]
+###### Art. 16[^31]
 
 ###### Art. 17 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2003 in Kraft.
 
-# Schlussbestimmungen der Änderung vom 22. Oktober 2008[^29]
+# Schlussbestimmungen der Änderung vom 22. Oktober 2008[^32]
 
 <sup>1</sup> Die vor dem Übergang zur Vergütung der Spitäler mittels leistungsbezogenen Pauschalen getätigten Investitionen können in die Kostenermittlung einbezogen werden, wenn im Zeitpunkt des Übergangs eine Anlage mit ihrem aktuellen Buchwert in der Anlagebuchhaltung des Spitals oder des Geburtshauses erfasst ist.
 
@@ -227,12 +227,15 @@ Diese Verordnung tritt am 1. Januar 2003 in Kraft.
 [^18]: Fassung gemäss Ziff. I der V vom 22. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5105).
 [^19]: Fassung gemäss Ziff. I der V vom 22. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5105).
 [^20]: Fassung gemäss Ziff. I der V vom 22. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5105).
-[^21]: SR 431.012.1
-[^22]: Eingefügt durch Ziff. I der V vom 22. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5105). Siehe auch die SchlB dieser Änd. am Ende dieses Textes.
-[^23]: Fassung gemäss Ziff. I der V vom 22. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5105).
+[^21]: SR 832.102
+[^22]: Fassung gemäss Anhang 3 Ziff. 19 der Bundesstatistikverordnung vom 30. April 2025, in Kraft seit 1. Juni 2025 (AS 2025 318).
+[^23]: Eingefügt durch Ziff. I der V vom 22. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5105). Siehe auch die SchlB dieser Änd. am Ende dieses Textes.
 [^24]: Fassung gemäss Ziff. I der V vom 22. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5105).
-[^25]: SR 431.012.1
-[^26]: SR 431.012.1
-[^27]: Fassung gemäss Ziff. I der V vom 22. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5105).
-[^28]: Aufgehoben durch Ziff. I der V vom 22. Okt. 2008, mit Wirkung seit 1. Jan. 2009 (AS 2008 5105).
-[^29]: AS 2008 5105
+[^25]: Fassung gemäss Ziff. I der V vom 22. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5105).
+[^26]: SR 431.011
+[^27]: Fassung gemäss Anhang 3 Ziff. 19 der Bundesstatistikverordnung vom 30. April 2025, in Kraft seit 1. Juni 2025 (AS 2025 318).
+[^28]: SR 431.011
+[^29]: Fassung gemäss Anhang 3 Ziff. 19 der Bundesstatistikverordnung vom 30. April 2025, in Kraft seit 1. Juni 2025 (AS 2025 318).
+[^30]: Fassung gemäss Ziff. I der V vom 22. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5105).
+[^31]: Aufgehoben durch Ziff. I der V vom 22. Okt. 2008, mit Wirkung seit 1. Jan. 2009 (AS 2008 5105).
+[^32]: AS 2008 5105

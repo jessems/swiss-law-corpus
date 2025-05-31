@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/418"
 title: "Ordinanza del 3 luglio 2002 sul calcolo dei costi e la registrazione delle prestazioni da parte degli ospedali, delle case per partorienti e delle case di cura nell'assicurazione malattie (OCPre)"
 short: "OCPre"
 lang: "it"
-version: "2024-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/418/20240701/it/xml/fedlex-data-admin-ch-eli-cc-2002-418-20240701-it-xml-2.xml"
+version: "2025-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/418/20250601/it/xml/fedlex-data-admin-ch-eli-cc-2002-418-20250601-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza <br>sul calcolo dei costi e la registrazione delle prestazioni da part
 
 (OCPre)
 
-del 3 luglio 2002 (Stato 1° luglio 2024)
+del 3 luglio 2002 (Stato 1° giugno 2025)
 
 Il Consiglio federale svizzero,
 
@@ -120,7 +120,7 @@ Sono considerati costi di formazione universitaria ai sensi dell’articolo 49 c
 
 <sup>1</sup> Gli ospedali e le case per partorienti devono tenere una contabilità finanziaria.
 
-<sup>2</sup> Gli ospedali devono calcolare i costi dei centri di costo secondo la nomenclatura della statistica ospedaliera attuata secondo l’allegato all’ordinanza del 30 giugno 1993[^21] sull’esecuzione di rilevazioni statistiche federali.
+<sup>2</sup> Gli ospedali devono calcolare i costi dei centri di costo secondo la nomenclatura fissata nel regolamento per il trattamento di cui all’articolo 30*c*dell’ordinanza del 27 giugno 1995[^21] sull’assicurazione malattie.[^22]
 
 <sup>3</sup> Gli ospedali e le case per partorienti devono tenere una contabilità dei salari.
 
@@ -128,7 +128,7 @@ Sono considerati costi di formazione universitaria ai sensi dell’articolo 49 c
 
 <sup>5</sup> Per il calcolo dei costi d’utilizzazione delle immobilizzazioni gli ospedali e le case per partorienti devono tenere una contabilità delle immobilizzazioni. Sono considerati investimenti ai sensi dell’articolo 8 gli oggetti con un valore di acquisto di 10 000 franchi o più.
 
-###### Art. 10a[^22] Dati degli ospedali e delle case per partorienti
+###### Art. 10a[^23] Dati degli ospedali e delle case per partorienti
 
 <sup>1</sup>
 
@@ -163,7 +163,7 @@ La contabilità delle immobilizzazioni deve contenere, per ogni immobilizzazione
 
 ###### Art. 12 Esigenze per la statistica delle prestazioni
 
-<sup>1</sup> Gli ospedali, le case per partorienti e le case di cura devono tenere una statistica delle prestazioni.[^23]
+<sup>1</sup> Gli ospedali, le case per partorienti e le case di cura devono tenere una statistica delle prestazioni.[^24]
 
 <sup>2</sup> La statistica delle prestazioni deve permettere una giustificazione appropriata delle prestazioni fornite.
 
@@ -173,33 +173,33 @@ La contabilità delle immobilizzazioni deve contenere, per ogni immobilizzazione
 
 <sup>5</sup> Il Dipartimento può emanare disposizioni più dettagliate riguardanti l’elaborazione tecnica della statistica delle prestazioni. In tal caso consulta i Cantoni, i fornitori di prestazioni e gli assicuratori.
 
-###### Art. 13[^24] Ospedali e case per partorienti
+###### Art. 13[^25] Ospedali e case per partorienti
 
-<sup>1</sup> La statistica delle prestazioni degli ospedali deve essere elaborata in coordinamento con la statistica ospedaliera e la statistica medica degli stabilimenti ospedalieri elaborate secondo l’allegato all’ordinanza del 30 giugno 1993[^25] sull’esecuzione di rilevazioni statistiche federali. Questa disposizione si applica per analogia alle case per partorienti.
+<sup>1</sup> La statistica delle prestazioni degli ospedali deve essere elaborata in coordinamento con la rilevazione per la statistica dell’assistenza sanitaria di cui al numero 05.03 dell’allegato 1 dell’ordinanza del 30 aprile 2025[^26] sulla statistica federale. Questa disposizione si applica per analogia alle case per partorienti.[^27]
 
 <sup>2</sup> La statistica delle prestazioni deve comprendere segnatamente gli elementi descrizione delle prestazioni, movimento dei pazienti, giornate di cura, durata di degenza e numero di punti effettuati.
 
 ###### Art. 14 Case di cura
 
-<sup>1</sup> La statistica delle prestazioni delle case di cura è elaborata in coordinamento con la statistica degli stabilimenti sanitari non ospedalieri elaborata secondo l’allegato all’ordinanza del 30 giugno 1993[^26] sull’esecuzione di rilevazioni statistiche federali.
+<sup>1</sup> La statistica delle prestazioni delle case di cura è elaborata in coordinamento con la rilevazione per la statistica dell’assistenza sanitaria di cui al numero 05.03 dell’allegato 1 dell’ordinanza del 30 aprile 2025[^28] sulla statistica federale.[^29]
 
 <sup>2</sup> La statistica delle prestazioni deve comprendere segnatamente gli elementi descrizione delle prestazioni, giornate di soggiorno e giornate di cura per livello dei bisogni di cure.
 
 # Sezione 5: Consultazione dei documenti
 
-###### Art. 15[^27]
+###### Art. 15[^30]
 
 Gli ospedali, le case per partorienti e le case di cura devono tenere a disposizione per consultazione i documenti di un anno, a partire dal 1° maggio dell’anno seguente. Sono autorizzati a consultarli le autorità che approvano, le autorità della Confederazione competenti in materia e i partner tariffali.
 
 # Sezione 6: Disposizioni finali
 
-###### Art. 16[^28]
+###### Art. 16[^31]
 
 ###### Art. 17 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2003.
 
-# Disposizioni finali della modifica del 22 ottobre 2008[^29]
+# Disposizioni finali della modifica del 22 ottobre 2008[^32]
 
 <sup>1</sup> Gli investimenti effettuati prima del passaggio alla remunerazione degli ospedali mediante importi forfettari riferiti alle prestazioni possono essere inclusi nel calcolo dei costi, se al momento del passaggio è stata registrata nella contabilità delle immobilizzazioni dell’ospedale o della casa per partorienti un’immobilizzazione con il suo valore contabile attuale.
 
@@ -207,32 +207,35 @@ La presente ordinanza entra in vigore il 1° gennaio 2003.
 
 <sup>3</sup> L’ammortamento si effettua a partire dal valore contabile con la durata d’utilizzazione residua prevista. Gli interessi calcolatori si calcolano mediante il metodo del valore medio, sostituendo il valore di acquisto con il valore contabile al momento del passaggio.
 
-[^1]: Nuovo testo giusta il n. I dell’O del 22 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5105).
+[^1]: Nuovo testo giusta la cifra I dell’O del 22 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5105).
 [^2]: RS 832.10
-[^3]: Nuovo testo giusta il n. I dell’O del 22 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5105).
-[^4]: Nuovo testo giusta il n. I dell’O del 22 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5105).
-[^5]: Nuovo testo giusta il n. I dell’O del 22 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5105).
-[^6]: Nuovo testo giusta il n. I dell’O del 22 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5105).
-[^7]: Abrogato dal n. I dell’O del 22 ott. 2008, con effetto dal 1° gen. 2009 (RU 2008 5105).
-[^8]: Nuovo testo giusta il n. I dell’O del 22 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5105).
-[^9]: Nuovo testo giusta il n. I dell’O del 22 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5105).
+[^3]: Nuovo testo giusta la cifra I dell’O del 22 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5105).
+[^4]: Nuovo testo giusta la cifra I dell’O del 22 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5105).
+[^5]: Nuovo testo giusta la cifra I dell’O del 22 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5105).
+[^6]: Nuovo testo giusta la cifra I dell’O del 22 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5105).
+[^7]: Abrogato dalla cifra I dell’O del 22 ott. 2008, con effetto dal 1° gen. 2009 (RU 2008 5105).
+[^8]: Nuovo testo giusta la cifra I dell’O del 22 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5105).
+[^9]: Nuovo testo giusta la cifra I dell’O del 22 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5105).
 [^10]: Introdotta dall’art. 17 dell’O dell’8 mag. 2024 sulla promozione della formazione in cure infermieristiche, in vigore dal 1° lug. 2024 al 30giugno 2032 (RU 2024 219).
 [^11]: RS 811.225
-[^12]: Nuovo testo giusta il n. I dell’O del 22 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5105).
-[^13]: Abrogato dal n. I dell’O del 22 ott. 2008, con effetto dal 1° gen. 2009 (RU 2008 5105).
-[^14]: Nuovo testo giusta il n. I dell’O del 22 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5105).
-[^15]: Nuovo testo giusta il n. I dell’O del 22 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5105).
-[^16]: Nuovo testo giusta il n. I dell’O del 22 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5105).
+[^12]: Nuovo testo giusta la cifra I dell’O del 22 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5105).
+[^13]: Abrogato dalla cifra I dell’O del 22 ott. 2008, con effetto dal 1° gen. 2009 (RU 2008 5105).
+[^14]: Nuovo testo giusta la cifra I dell’O del 22 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5105).
+[^15]: Nuovo testo giusta la cifra I dell’O del 22 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5105).
+[^16]: Nuovo testo giusta la cifra I dell’O del 22 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5105).
 [^17]: RS 811.11
-[^18]: Nuovo testo giusta il n. I dell’O del 22 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5105).
-[^19]: Nuovo testo giusta il n. I dell’O del 22 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5105).
-[^20]: Nuovo testo giusta il n. I dell’O del 22 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5105).
-[^21]: RS 431.012.1
-[^22]: Introdotto dal n. I dell’O del 22 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5105). Vedi anche le disp. fin. di detta mod. alla fine del presente testo.
-[^23]: Nuovo testo giusta il n. I dell’O del 22 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5105).
-[^24]: Nuovo testo giusta il n. I dell’O del 22 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5105).
-[^25]: RS 431.012.1
-[^26]: RS 431.012.1
-[^27]: Nuovo testo giusta il n. I dell’O del 22 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5105).
-[^28]: Abrogato dal n. I dell’O del 22 ott. 2008, con effetto dal 1° gen. 2009 (RU 2008 5105).
-[^29]: RU 2008 5105
+[^18]: Nuovo testo giusta la cifra I dell’O del 22 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5105).
+[^19]: Nuovo testo giusta la cifra I dell’O del 22 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5105).
+[^20]: Nuovo testo giusta la cifra I dell’O del 22 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5105).
+[^21]: RS 832.102
+[^22]: Nuovo testo giusta l’all. 3 n. 19 dell’O del 30 apr. 2025 sulla statististica federale, in vigore dal 1° giu. 2025 (RU 2025 318).
+[^23]: Introdotto dalla cifra I dell’O del 22 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5105). Vedi anche le disp. fin. di detta mod. alla fine del presente testo.
+[^24]: Nuovo testo giusta la cifra I dell’O del 22 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5105).
+[^25]: Nuovo testo giusta la cifra I dell’O del 22 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5105).
+[^26]: RS 431.011
+[^27]: Nuovo testo giusta l’all. 3 n. 19 dell’O del 30 apr. 2025 sulla statististica federale, in vigore dal 1° giu. 2025 (RU 2025 318).
+[^28]: RS 431.011
+[^29]: Nuovo testo giusta l’all. 3 n. 19 dell’O del 30 apr. 2025 sulla statististica federale, in vigore dal 1° giu. 2025 (RU 2025 318).
+[^30]: Nuovo testo giusta la cifra I dell’O del 22 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5105).
+[^31]: Abrogato dalla cifra I dell’O del 22 ott. 2008, con effetto dal 1° gen. 2009 (RU 2008 5105).
+[^32]: RU 2008 5105
