@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2021/337"
 title: "Ordonnance du 26 mai 2021 sur les systèmes d’information gérés par l’organe de compensation de l’assurance-chômage (Ordonnance sur les systèmes d’information AC, OSI-AC)"
 short: "OSI-AC"
 lang: "fr"
-version: "2024-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/337/20240801/fr/xml/fedlex-data-admin-ch-eli-cc-2021-337-20240801-fr-xml-2.xml"
+version: "2025-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/337/20250601/fr/xml/fedlex-data-admin-ch-eli-cc-2021-337-20250601-fr-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance<br>sur les systèmes d’information gérés par l’organe <br>de co
 
 (Ordonnance sur les systèmes d’information AC, OSI-AC)
 
-du 26 mai 2021 (État le 1<sup>er</sup> août 2024)
+du 26 mai 2021 (État le 1<sup>er</sup> juin 2025)
 
 Le Conseil fédéral suisse,
 
@@ -121,7 +121,7 @@ Les données contenues dans le système et les droits d’accès correspondants 
 
 Le système d’information servant à l’analyse des données du marché du travail au sens de l’art. 83, al. 1<sup>bis</sup>, let. c, LACI poursuit les buts suivants:
 
-- a. tenir une statistique actualisée en vue d’observer le marché du travail conformément à l’art. 36 LSE et aux ch. 17 et 150 de l’annexe de l’ordonnance du 30 juin 1993 sur les relevés statistiques[^11];
+- a.[^11] établir les statistiques permettant l’observation du marché du travail conformément à l’art. 36 LSE et fournir les données nécessaires aux autres statistiques conformément à l’annexe 1 de l’ordonnance du 30 avril 2025 sur la statistique fédérale[^12];
 - b. assurer la recherche en matière de marché du travail au sens de l’art. 73 LACI;
 - c. fournir des indicateurs de performance et de conduite aux organes participant aux systèmes.
 
@@ -214,9 +214,9 @@ Les opérations que permet la plateforme et les droits d’accès correspondants
 
 Sont abrogées:
 
-- 1. l’ordonnance du 26 octobre 2016 sur le système d’information pour le paiement de prestations de l’assurance-chômage[^12];
-- 2. l’ordonnance du 1<sup>er</sup> novembre 2006 sur le système d’information en matière de placement et de statistique du marché du travail[^13];
-- 3. l’ordonnance du 25 octobre 2017 sur le système d’information pour l’analyse des données du marché du travail[^14].
+- 1. l’ordonnance du 26 octobre 2016 sur le système d’information pour le paiement de prestations de l’assurance-chômage[^13];
+- 2. l’ordonnance du 1<sup>er</sup> novembre 2006 sur le système d’information en matière de placement et de statistique du marché du travail[^14];
+- 3. l’ordonnance du 25 octobre 2017 sur le système d’information pour l’analyse des données du marché du travail[^15].
 
 ###### Art. 27 Entrée en vigueur
 
@@ -295,7 +295,6 @@ Légendes
 | 3.1.13 Données de l’entreprise pour l’IC (n° REE, IDE, nom, forme juridique, adresse et données relatives <br>à l’activité, aux rapports de travail, aux rapports <br>de participation et aux droits de l’assuré) | T | V | V | T | T | T | – | T | T | T |
 | 3.1.14 Données de l’institution étrangère ou de <br>l’organisme de liaison étranger | V | V | V | T | T | T | – | T | T | T |
 | 3.1.15 Décomptes de l’organisme de liaison étranger | V | – | – | – | T | T | – | T | T | T |
-| [tab] |  |  |  |  |  |  |  |  |  |  |
 | **3.2****Indemnité en cas d’insolvabilité** |  |  |  |  |  |  |  |  |  |  |
 | 3.2.1 Données personnelles de l’assuré (cf. 3.1.1) | V | T | V | – | T | – | – | T | T | T |
 | 3.2.2 Coordonnées de l’assuré (cf. 3.1.2) | V | T | V | – | T | – | – | T | T | T |
@@ -309,14 +308,12 @@ Légendes
 | 3.2.10 Données de l’assuré relatives à l’impôt à la source | V | T | V | – | T | – | – | T | T | T |
 | 3.2.11 Décisions à l’intention de l’assuré | V | T | V | – | T | – | – | T | T | T |
 | 3.2.12 Données de l’entreprise pour l’ICI (n<sup>o</sup> REE, IDE, nom, forme juridique, adresse et données relatives <br>à l’activité, aux rapports de travail et aux droits <br>de l’assuré, données relatives au décompte en faveur des assurances sociales) | V | T | V |  | T | – | – | T | T | T |
-| [tab] |  |  |  |  |  |  |  |  |  |  |
 | **3.3****Indemnité en cas de réduction de l’horaire****<br>****de travail et en cas d’intempéries** |  |  |  |  |  |  |  |  |  |  |
 | 3.3.1 Données de l’entreprise pour la RHT/INTEMP <br>(n° REE, IDE, nom, forme juridique, adresse, interlocuteur; effectif, travailleurs concernés, durée de la réduction de l’horaire de travail, caisse de compensation, questionnaire [présentation de l’entreprise, situation des commandes et marche des affaires, justification de la réduction de l’horaire <br>de travail et perspectives]) | V | V | T | – | T | – | – | T | T | T |
 | 3.3.2 Données personnelles des travailleurs (numéro AVS, numéro personnel AC, nom, prénom, sexe, date de naissance) | V | V | T | – | T | – | – | T | T | T |
 | 3.3.3 Données relatives au droit de toucher des indemnités, y compris les indemnités devant être restituées par l’entreprise | V | V | T | – | T | – | – | T | T | T |
 | 3.3.4 Données de paiement, y compris demandes <br>de restitution, rappels et poursuites, demandes <br>de remise et remises en faveur de l’entreprise | V | V | T | – | T | – | T | T | T | T |
 | 3.3.5 Décisions à l’intention de l’entreprise | V | V | T | – | T | – | – | T | T | T |
-| [tab] |  |  |  |  |  |  |  |  |  |  |
 | **3.4****Coûts de projet pour les mesures relatives****<br>****aux MMT** |  |  |  |  |  |  |  |  |  |  |
 | 3.4.1 Données de paiement | – | – | – | – | T | – | T | T | T | T |
 
@@ -384,7 +381,7 @@ Légendes:
 | Groupe de professions employées | T | P | T | T | – |
 | Marche des affaires (période, postes, postes repourvus via l’ORP, indemnités en cas de RHT et INTEMP, nombre de demandeurs d’emploi occupés, subventions) | T | P | T | T | – |
 | Postes mis au concours, assignations, annonce et retrait de postes (motif, date), description des postes, conditions de travail (date d’entrée, durée, taux d’activité, salaire, lieu de travail), activité, <br>exigences des postes (qualifications, expérience, niveau de formation, diplôme), connaissances linguistiques requises, interlocuteur | T | P | T | T | – |
-| Confirmation de réception visée à l’art. 53*b*, al. 4, de l’ordonnance du 16 janvier 1991 sur le service de l’emploi[^15] (nom et adresse de l’entreprise) | – | – | – | – | T |
+| Confirmation de réception visée à l’art. 53*b*, al. 4, de l’ordonnance du 16 janvier 1991 sur le service de l’emploi[^16] (nom et adresse de l’entreprise) | – | – | – | – | T |
 | Résultats des mises en relation | T | – | T | T | – |
 | Début, durée et montant du droit aux prestations d’assurance, autorités et personnes compétentes, secteur d’exploitation, nombre de travailleurs concernés | T | – | – | – | – |
 
@@ -451,8 +448,9 @@ Légendes:
 [^8]: RS 837.02
 [^9]: RS 152.1
 [^10]: Nouvelle teneur selon l’annexe de l’O du 26 juin 2024, en vigueur depuis le 1er août 2024 (RO 2024 333).
-[^11]: RS 431.012.1
-[^12]: [RO 2016 4073]
-[^13]: [RO 2006 4547; 2011 533 annexe ch. 7; 2017 177; 2020 399, 815 annexe]
-[^14]: [RO 2017 5853]
-[^15]: RS 823.111
+[^11]: Nouvelle teneur selon l’annexe 3 ch. 22 de l’O du 30 avr. 2025 sur la statistique fédérale, en vigueur depuis le 1er juin 2025 (RO 2025 318).
+[^12]: RS 431.011
+[^13]: [RO 2016 4073]
+[^14]: [RO 2006 4547; 2011 533 annexe ch. 7; 2017 177; 2020 399, 815 annexe]
+[^15]: [RO 2017 5853]
+[^16]: RS 823.111

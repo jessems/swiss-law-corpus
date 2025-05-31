@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2021/337"
 title: "Verordnung vom 26. Mai 2021 für die von der Ausgleichsstelle der Arbeitslosenversicherung betriebenen Informationssysteme (ALV-Informationssystemeverordnung, ALV-IsV)"
 short: "ALV-IsV"
 lang: "de"
-version: "2024-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/337/20240801/de/xml/fedlex-data-admin-ch-eli-cc-2021-337-20240801-de-xml-2.xml"
+version: "2025-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/337/20250601/de/xml/fedlex-data-admin-ch-eli-cc-2021-337-20250601-de-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung<br>für die von der Ausgleichsstelle der Arbeitslosenversicherung bet
 
 (ALV-Informationssystemeverordnung, ALV-IsV)
 
-vom 26. Mai 2021 (Stand am 1. August 2024)
+vom 26. Mai 2021 (Stand am 1. Juni 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -121,7 +121,7 @@ Die im Informationssystem enthaltenen Daten sowie die entsprechenden Zugriffsrec
 
 Das Informationssystem für die Analyse von Arbeitsmarktdaten nach Artikel 83 Absatz 1<sup>bis</sup> Buchstabe c AVIG dient:
 
-- a. der Führung einer aktuellen Statistik für die Arbeitsmarktbeobachtung nach Artikel 36 AVG und den Ziffern 17 und 150 des Anhangs der Statistikerhebungsverordnung vom 30. Juni 1993[^11];
+- a.[^11] der Führung einer aktuellen Statistik für die Arbeitsmarktbeobachtung nach Artikel 36 AVG und der Übermittlung der erforderlichen Daten anderer Statistiken nach Anhang 1 der Bundesstatistikverordnung vom 30. April 2025[^12];
 - b. der Arbeitsmarktforschung nach Artikel 73 AVIG;
 - c. der Bereitstellung von Leistungs- und Führungskennzahlen für die beteiligten Stellen.
 
@@ -212,9 +212,9 @@ Die Funktionen der Plattform sowie die entsprechenden Zugriffsrechte sind in Anh
 
 Die folgenden Erlasse werden aufgehoben:
 
-- 1. die Verordnung vom 26. Oktober 2016[^12] über das Informationssystem für die Auszahlung von Leistungen der Arbeitslosenversicherung;
-- 2. die Verordnung vom 1. November 2006[^13] über das Informationssystem für die Arbeitsvermittlung und die Arbeitsmarktstatistik;
-- 3. die Verordnung vom 25. Oktober 2017[^14] über das Informationssystem für die Analyse von Arbeitsmarktdaten.
+- 1. die Verordnung vom 26. Oktober 2016[^13] über das Informationssystem für die Auszahlung von Leistungen der Arbeitslosenversicherung;
+- 2. die Verordnung vom 1. November 2006[^14] über das Informationssystem für die Arbeitsvermittlung und die Arbeitsmarktstatistik;
+- 3. die Verordnung vom 25. Oktober 2017[^15] über das Informationssystem für die Analyse von Arbeitsmarktdaten.
 
 ###### Art. 27 Inkrafttreten
 
@@ -224,7 +224,7 @@ Anhang 1
 
 (Art. 9)
 
-# Informationssystem für die Auszahlung von Leistungen der Arbeitslosenversicherung <br>(Art. 83 Abs. 1<sup>bis</sup> Bst. a AVIG): Daten und Zugriffsrechte
+Informationssystem für die Auszahlung von Leistungen der Arbeitslosenversicherung <br>(Art. 83 Abs. 1<sup>bis</sup> Bst. a AVIG): Daten und Zugriffsrechte
 
 # 1 Abkürzungen
 
@@ -265,7 +265,7 @@ Anhang 1
 |  | SB SUP | Sachbearbeitung Fach- und Applikationssupport ALV-Ausgleichsstelle sowie externe Partner <br>der ALV-Ausgleichsstelle |
 |  | SB FIN | Sachbearbeitung Finanzen |
 
-## 3. Daten und Zugriffsrechte
+# 3. Daten und Zugriffsrechte
 
 Legende
 
@@ -277,7 +277,7 @@ Legende
 |  | Arbeitslosenkassen |  | ALV-Ausgleichsstelle |  |  |  |  |  |  |  |
 |---|---|---|---|---|---|---|---|---|---|---|
 |  | SB ALE | SB IE | SB KS | SB INT | SB FIN | SB INT | SB FIN | SB REV | SB JD | SB SUP |
-| **3.1****Arbeitslosenentschädigung und Internationales** |  |  |  |  |  |  |  |  |  |  |
+| 3.1 Arbeitslosenentschädigung und Internationales |  |  |  |  |  |  |  |  |  |  |
 | 3.1.1 Personendaten der versicherten Person <br>(AHV-Nummer, ALV-Personen-Nummer, Name, Vorname, Geschlecht, Geburtsdatum, Sprache, Zivilstand, Nationalität, Aufenthaltsstatus, Heimatort, Bevollmächtigte/r) | B | A | A | B | B | B | – | B | B | B |
 | 3.1.2 Adressdaten der versicherten Person <br>(Strasse, Nummer, PLZ, Ort, Telefonnummer, <br>E-Mail-Adresse) | B | A | A | B | B | B | – | B | B | B |
 | 3.1.3 Daten zu den Kindern der versicherten Person <br>(Anzahl Kinder sowie AHV-Nummer, Name, Vorname, Geschlecht, Geburtsdatum der Kinder) | B | A | A | B | B | B | – | B | B | B |
@@ -293,8 +293,7 @@ Legende
 | 3.1.13 Betriebsdaten für ALE (BUR-Nummer, UID, Name, Rechtsform, Adresse sowie Daten zur Erwerbstätigkeit, zum Anstellungsverhältnis, zum Beteiligungsverhältnis sowie zu Ansprüchen der versicherten Person) | B | A | A | B | B | B | – | B | B | B |
 | 3.1.14 Angaben der ausländischen Träger und/oder Verbindungsstelle | A | A | A | B | B | B | – | B | B | B |
 | 3.1.15 Abrechnungen der ausländischen Verbindungsstelle | A | – | – | – | B | B | – | B | B | B |
-| [tab] |  |  |  |  |  |  |  |  |  |  |
-| **3.2****Insolvenzentschädigung** |  |  |  |  |  |  |  |  |  |  |
+| 3.2 Insolvenzentschädigung |  |  |  |  |  |  |  |  |  |  |
 | 3.2.1 Personendaten der versicherten Person (s. 3.1.1) | A | B | A | – | B | – | – | B | B | B |
 | 3.2.2 Adressdaten der versicherten Person (s. 3.1.2) | A | B | A | – | B | – | – | B | B | B |
 | 3.2.3 Zahlungsverbindung/IBAN der versicherten Person | A | B | A | – | B | – | – | B | B | B |
@@ -307,15 +306,13 @@ Legende
 | 3.2.10 Quellensteuerdaten der versicherten Person | A | B | A | – | B | – | – | B | B | B |
 | 3.2.11 Verfügungen für die versicherte Person | A | B | A | – | B | – | – | B | B | B |
 | 3.2.12 Betriebsdaten für IE (BUR-Nummer, UID, Name, Rechtsform, Adresse sowie Daten zur Erwerbstätigkeit, zum Anstellungsverhältnis sowie zu Ansprüchen der versicherten Person, Daten zur Abrechnung an die Sozialversicherungen) | A | B | A | – | B | – | – | B | B | B |
-| [tab] |  |  |  |  |  |  |  |  |  |  |
-| **3.3****Kurzarbeits-/Schlechtwetterentschädigung** |  |  |  |  |  |  |  |  |  |  |
+| 3.3 Kurzarbeits-/Schlechtwetterentschädigung |  |  |  |  |  |  |  |  |  |  |
 | 3.3.1 Betriebsdaten für KAE/SWE (BUR-Nummer, UID, <br>Name, Rechtsform, Adresse, Ansprechpartner, Personalbestand, betroffene Arbeitnehmerinnen und Arbeitnehmer, Umfang der Kurzarbeit, Ausgleichskasse, Fragebogen <br>[zu Vorstellung der Firma, Auftragslage und Geschäftsgang, Begründung der Kurzarbeit und Ausblick]) | A | A | B | – | B | – | – | B | B | B |
 | 3.3.2 Personendaten der Arbeitnehmerinnen und Arbeitnehmer (AHV-Nummer, ALV-Personen-Nummer, Name, Vorname, Geschlecht, Geburtsdatum) | A | A | B | – | B | – | – | B | B | B |
 | 3.3.3 Anspruchsdaten inklusive Rückforderungen <br>des Betriebs | A | A | B | – | B | – | – | B | B | B |
 | 3.3.4 Auszahlungsdaten inklusive Rückforderungen, <br>Mahnungen und Betreibungen, Erlassgesuchen und Erlassen des Betriebs | A | A | B | – | B | – | B | B | B | B |
 | 3.3.5 Verfügungen für den Betrieb | A | A | B | – | B | – | – | B | B | B |
-| [tab] |  |  |  |  |  |  |  |  |  |  |
-| **3.4****Projektkosten für AMM** |  |  |  |  |  |  |  |  |  |  |
+| 3.4 Projektkosten für AMM |  |  |  |  |  |  |  |  |  |  |
 | 3.4.1 Auszahlungsdaten | – | – | – | – | B | – | B | B | B | B |
 
 Anhang 2
@@ -384,7 +381,7 @@ Legende:
 | Beschäftigte Berufsgruppen | A | F | A | A | – |
 | Geschäftsgang (Zeitraum, Stellen, durch RAV besetzte Stellen, KAE, SWE, Anzahl beschäftigte Stellensuchende, Zuschüsse) | A | F | A | A | – |
 | Ausgeschriebene Stellen, Zuweisungen, Stellenmeldung, Stellenabmeldung (Grund, Datum), Stellenbezeichnung, Arbeitsbedingungen (Antritt, Dauer, Beschäftigungsgrad, Lohn, Örtlichkeit), Tätigkeit, Stellenanforderungen (Qualifikation, Erfahrung, Ausbildungsniveau, Abschluss), erforderliche Sprachkenntnisse, Kontaktperson | A | F | A | A | – |
-| Bestätigung des Eingangs der Meldungen nach Art. 53*b* Abs. 4 der Arbeitsvermittlungsverordnung vom 16. Januar 1991[^15] (Name und Adresse des Unternehmens) | – | – | – | – | A |
+| Bestätigung des Eingangs der Meldungen nach Art. 53*b* Abs. 4 der Arbeitsvermittlungsverordnung vom 16. Januar 1991[^16] (Name und Adresse des Unternehmens) | – | – | – | – | A |
 | Matchingresultate | A | – | A | A | – |
 | Beginn, Dauer und Höhe des Anspruchs auf Versicherungsleistungen, zuständige Amtsstellen und -personen, Betriebsabteilung, Anzahl der betroffenen Arbeitnehmerinnen und Arbeitnehmer | A | – | – | – | – |
 
@@ -451,8 +448,9 @@ Legende:
 [^8]: SR 837.02
 [^9]: SR 152.1
 [^10]: Fassung gemäss Anhang der V vom 26. Juni 2024, in Kraft seit 1. Aug. 2024 (AS 2024 333).
-[^11]: SR 431.012.1
-[^12]: [AS 2016 4073]
-[^13]: [AS 2006 4547; 2011 533 Anhang Ziff. 7; 2017 177; 2020 815 Anhang]
-[^14]: [AS 2017 5853]
-[^15]: SR 823.111
+[^11]: Fassung gemäss Anhang 3 Ziff. 22 der Bundesstatistikverordnung vom 30. April 2025, in Kraft seit 1. Juni 2025 (AS 2025 318).
+[^12]: SR 431.011
+[^13]: [AS 2016 4073]
+[^14]: [AS 2006 4547; 2011 533 Anhang Ziff. 7; 2017 177; 2020 815 Anhang]
+[^15]: [AS 2017 5853]
+[^16]: SR 823.111
