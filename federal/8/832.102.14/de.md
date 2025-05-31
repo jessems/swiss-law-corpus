@@ -4,8 +4,8 @@ sr: "832.102.14"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/867"
 title: "Verordnung des EDI vom 20. November 2012 über die Datensätze für die Datenweitergabe zwischen Leistungserbringern und Versicherern"
 lang: "de"
-version: "2023-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/867/20230701/de/xml/fedlex-data-admin-ch-eli-cc-2012-867-20230701-de-xml-4.xml"
+version: "2025-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/867/20250601/de/xml/fedlex-data-admin-ch-eli-cc-2012-867-20250601-de-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung des EDI<br>über die Datensätze für die Datenweitergabe zwischen <br>Leistungserbringern und Versicherern
 
-vom 20. November 2012 (Stand am 1. Juli 2023)
+vom 20. November 2012 (Stand am 1. Juni 2025)
 
 Das Eidgenössische Departement des Innern (EDI),
 
@@ -41,7 +41,7 @@ Anhang
 
 - CHOP Schweizerische Operationsklassifikation
 - GM German Modification
-- Medizinische Statistik Medizinische Statistik der Krankenhäuser nach Ziffer 62 des Anhangs der Verordnung vom 30. Juni 1993[^2] über die Durchführung von statistischen Erhebungen des Bundes
+- SpiGes Erhebung der Daten der Leistungserbringer nach Artikel 59*a* des Bundesgesetzes vom 18. März 1994[^2] über die Krankenversicherung und Artikel 30 der Verordnung vom 27. Juni 1995[^3] über die Krankenversicherung im Bereich der Gesundheitsversorgung bei einem Spitalaufenthalt
 - ICD-10 Internationale statistische Klassifikation der Krankheiten und verwandter Gesundheitsprobleme
 
 ### 1.2 Medizinischer Datensatz
@@ -61,7 +61,7 @@ Anhang
 | Dauer der künstlichen Beatmung | 4.4.V01 | Anzahl Stunden |
 | Aufnahmegewicht | 4.5.V01 | in Gramm |
 | Abklärung Garant | 2.2.V06 | 0 = nein 1 = ja 9 = unbekannt |
-| Begründung für stationären Aufenthalt | – | Gemäss Spalte «Nr.» in Anhang 1*a* Ziffer II der Krankenpflege-Leistungsverordnung vom 29. Sept. 1995[^3] |
+| Begründung für stationären Aufenthalt | – | Gemäss Spalte «Nr.» in Anhang 1*a* Ziffer II der Krankenpflege-Leistungsverordnung vom 29. Sept. 1995[^4] |
 
 ### 1.3 Administrativer Datensatz
 
@@ -89,11 +89,11 @@ Anhang
 | Aufenthaltsort nach dem 3. Zwischenaustritt | 4.8.V19 | 1 = zuhause2 = Krankenheim, Pflegeheim3 = Altersheim, andere sozialmedizinische Institution4 = psychiatrische Klinik, in einem anderen Betrieb44 = psychiatrische Abteilung/Klinik, im gleichen Betrieb5 = Rehabilitationsklinik, in einem anderen Betrieb55 = Rehabilitationsabteilung/-klinik, im gleichen Betrieb6 = anderes Krankenhaus (Akutspital) oder Geburtshaus66 = Akutabteilung/-klinik, im gleichen Betrieb7 = Strafvollzugsanstalt8 = andere9 = unbekannt0 = Todesfall |
 | Aufenthaltsort nach dem 4. Zwischenaustritt | 4.8.V20 | 1 = zuhause2 = Krankenheim, Pflegeheim3 = Altersheim, andere sozialmedizinische Institution 4 = psychiatrische Klinik, in einem anderen Betrieb44 = psychiatrische Abteilung/Klinik, im gleichen Betrieb5 = Rehabilitationsklinik, in einem anderen Betrieb55 = Rehabilitationsabteilung/<br>-klinik, im gleichen Betrieb6 = anderes Krankenhaus (Akutspital) oder Geburtshaus66 = Akutabteilung/-klinik, im gleichen Betrieb7 = Strafvollzugsanstalt8 = andere9 = unbekannt0 = Todesfall |
 | Einweisende Instanz | 1.2.V04 | 1 = selbst, Angehörige2 = Rettungsdienst (Ambulanz, Polizei)3 = Arzt4 = nichtmedizinische/r Therapeut/in8 = andere9 = unbekannt |
-|  |  | [tab] |
 | Behandlungsart | 1.3.V01 | 1 = ambulant3 = stationär9 = unbekannt |
 | Klasse | 1.3.V02 | 1 = allgemein2 = halbprivat3 = privat9 = unbekannt |
 | Geburtsdatum der Mutter | 2.3.V01 | Datumsangabe (Jahr und Monat) |
 
 [^1]: SR 832.102
-[^2]: SR 431.012.1
-[^3]: SR 832.112.31
+[^2]: SR 832.10
+[^3]: SR 832.102
+[^4]: SR 832.112.31
