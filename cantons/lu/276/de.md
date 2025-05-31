@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "276"
 title: "Kantonsratsbeschluss über die Zahl und den Beschäftigungsgrad der Staatsanwältinnen und -anwälte und der Jugendanwältinnen und -anwälte"
 lang: "de"
-version: "2020-07-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/276/versions/3589/show_as_json"
+version: "2025-06-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/276/versions/4452/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11800"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Kantonsratsbeschluss<br>über die Zahl und den Beschäftigungsgrad der Staatsanwältinnen und -anwälte und der Jugendanwältinnen und -anwälte
 
-vom 10.05.2010 (Stand 01.07.2020)
+vom 10.05.2010 (Stand 01.06.2025)
 
 Der Kantonsrat des Kantons Luzern,
 
@@ -25,8 +25,8 @@ beschliesst:
 
 <sup>1</sup> Die Zahl und der Beschäftigungsgrad der Staatsanwältinnen und -anwälte werden wie folgt festgelegt: \*
 
-- a. \* 35 vollamtliche Staatsanwältinnen oder -anwälte,
-- b. \* 4 hauptamtliche Staatsanwältinnen oder -anwälte mit einem Beschäftigungsgrad von 80 Prozent (1 Stelle) beziehungsweise 50 Prozent (3 Stellen).
+- a. \* 38 vollamtliche Staatsanwältinnen oder -anwälte,
+- b. \* 9 hauptamtliche Staatsanwältinnen oder -anwälte mit einem Beschäftigungsgrad von 80 Prozent (2 Stellen) beziehungsweise 50 Prozent (7 Stellen).
 
 ###### § 2 Jugendanwältinnen und -anwälte
 
@@ -55,7 +55,9 @@ K 2010 1471 | G 2010 186
 | § 1 Abs. 1, a. | 10.12.2012 | 01.01.2013 | geändert | G 2012 393 |
 | § 1 Abs. 1, a. | 14.09.2015 | 01.04.2016 | geändert | G 2015 231 |
 | § 1 Abs. 1, a. | 18.05.2020 | 01.07.2020 | geändert | G 2020-042 |
+| § 1 Abs. 1, a. | 12.05.2025 | 01.06.2025 | geändert | G 2025-044 |
 | § 1 Abs. 1, b. | 18.05.2020 | 01.07.2020 | geändert | G 2020-042 |
+| § 1 Abs. 1, b. | 12.05.2025 | 01.06.2025 | geändert | G 2025-044 |
 
 # Änderungstabelle - nach Beschlussdatum
 
@@ -68,6 +70,8 @@ K 2010 1471 | G 2010 186
 | 14.09.2015 | 01.04.2016 | § 1 Abs. 1, a. | geändert | G 2015 231 |
 | 18.05.2020 | 01.07.2020 | § 1 Abs. 1, a. | geändert | G 2020-042 |
 | 18.05.2020 | 01.07.2020 | § 1 Abs. 1, b. | geändert | G 2020-042 |
+| 12.05.2025 | 01.06.2025 | § 1 Abs. 1, a. | geändert | G 2025-044 |
+| 12.05.2025 | 01.06.2025 | § 1 Abs. 1, b. | geändert | G 2025-044 |
 
 [^1]: SRL Nr. 260
 [^2]: G 1997 37 (SRL Nr. 307)
