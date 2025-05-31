@@ -1,39 +1,39 @@
 ---
 jurisdiction: "TG"
 number: "935.523"
-title: "Verordnung des Regierungsrates über die Verwendung der Mittel aus dem Lotteriefonds"
+title: "Lotteriefondsverordnung"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/935.523/versions/2324/show_as_json"
+version: "2025-06-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/935.523/versions/2898/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17581"
 format: "lexwork"
 ---
 
 935.523
 
-Verordnung des Regierungsrates über die Verwendung der Mittel aus dem Lotteriefonds \*
+Lotteriefondsverordnung \*
 
-(LotteriefondsV)
+(LFV)
 
-vom 06.08.2002 (Stand 01.01.2021)
+vom 06.08.2002 (Stand 01.06.2025)
 
 ###### § 1 Verwendungszweck
 
 <sup>1</sup> Die Mittel aus dem Lotteriefonds werden insbesondere verwendet für: \*
 
-- 1. kulturelle Projekte;
-- 2. \* die Förderung von Kulturschaffenden;
-- 3. \* die Kulturvermittlung;
-- 4. \* Dachorganisationen im Kulturbereich;
-- 5. \* wissenschaftliche Projekte;
-- 6. \* gemeinnützige Projekte;
-- 7. \* Jugendaktivitäten;
-- 8. \* Infrastrukturen im Kulturbereich;
-- 9. \* Anschaffungen von Kulturgütern;
-- 10. \* die Kulturstiftung des Kantons Thurgau;
-- 11. \* den Natur- und Heimatschutz;
-- 12. \* humanitäre Hilfsaktionen;
-- 13. \* die Fondsverwaltung.
+- 1. kulturelle Projekte
+- 2. \* die Förderung von Kulturschaffenden
+- 3. \* die Kulturvermittlung
+- 4. \* Dachorganisationen im Kulturbereich
+- 5. \* wissenschaftliche Projekte
+- 6. \* gemeinnützige Projekte
+- 7. \* Jugendaktivitäten
+- 8. \* Infrastrukturen im Kulturbereich
+- 9. \* Anschaffungen von Kulturgütern
+- 10. \* die Kulturstiftung des Kantons Thurgau
+- 11. \* den Natur- und Heimatschutz
+- 12. \* humanitäre Hilfsaktionen
+- 13. \* die Fondsverwaltung
 
 <sup>2</sup> … \*
 
@@ -41,12 +41,12 @@ vom 06.08.2002 (Stand 01.01.2021)
 
 <sup>1</sup> Gesuche um Ausrichtung von Beiträgen sind beim Kulturamt einzureichen und müssen mindestens Folgendes enthalten: \*
 
-- 1. \* Name und Wohnsitz oder Sitz des Gesuchstellers oder der Gesuchstellerin;
-- 2. Name des Projektverfassers oder der Projektverfasserin mit Werdegang;
-- 3. \* Projektbeschrieb, der namentlich eine Umschreibung des Inhalts und Angaben zur Umsetzung sowie zu Mitwirkenden enthält;
-- 4. \* ein detailliertes Budget über die zu erwartenden Ausgaben und Einnahmen;
-- 5. \* einen Finanzierungsplan, der sich über die Deckung einer möglichen Finanzierungslücke ausspricht und insbesondere Angaben über Eigenmittel und zu erwartende Drittmittel enthält;
-- 6. \* Angaben zu den Beitragsvoraussetzungen nach § 4 Abs. 2 des Gesetzes über den Lotterie- und Sportfonds (LSG)[^1].
+- 1. \* Name und Wohnsitz oder Sitz des Gesuchstellers oder der Gesuchstellerin
+- 2. Name des Projektverfassers oder der Projektverfasserin mit Werdegang
+- 3. \* Projektbeschrieb, der namentlich eine Umschreibung des Inhalts und Angaben zur Umsetzung sowie zu Mitwirkenden enthält
+- 4. \* ein detailliertes Budget über die zu erwartenden Ausgaben und Einnahmen
+- 5. \* einen Finanzierungsplan, der sich über die Deckung einer möglichen Finanzierungslücke ausspricht und insbesondere Angaben über Eigenmittel und zu erwartende Drittmittel enthält
+- 6. \* Angaben zu den Beitragsvoraussetzungen nach § 4 Abs. 2 des Gesetzes über den Lotterie- und Sportfonds (LSG)[^1]
 
 <sup>2</sup> Das Kulturamt kann auf einzelne Angaben verzichten oder weitere Angaben und Unterlagen anfordern. \*
 
@@ -58,10 +58,10 @@ vom 06.08.2002 (Stand 01.01.2021)
 
 <sup>1</sup> … \*
 
-<sup>1<sup>bis</sup></sup> Beiträge können ausgerichtet werden für Vorhaben: \*
+<sup>1<sup>bis</sup></sup> Beiträge können ausgerichtet werden für Vorhaben, \*
 
-- 1. die qualitativ überzeugen;
-- 2. die öffentlich zugänglich und
+- 1. die qualitativ überzeugen,
+- 2. öffentlich zugänglich und
 - 3. nicht gewinnorientiert sind sowie
 - 4. für die angemessene Eigenleistungen erbracht und Bemühungen zur Erschliessung von Leistungen Dritter, insbesondere der Gemeinden, auf deren Gebiet ein Vorhaben umgesetzt wird, unternommen werden.
 
@@ -77,9 +77,9 @@ vom 06.08.2002 (Stand 01.01.2021)
 
 <sup>1</sup> Der Regierungsrat entscheidet über Beiträge gemäss § 6 Abs. 1 LSG. \*
 
-<sup>2</sup> Das Departement entscheidet über Beiträge bis zu einer Höhe von Fr. 20'000 und schliesst Leistungsvereinbarungen gemäss Kulturkonzept über beschlossene Beiträge ab. \*
+<sup>2</sup> Das Departement entscheidet über Beiträge bis zu einer Höhe von Fr. 40'000 und schliesst Leistungsvereinbarungen gemäss Kulturkonzept über beschlossene Beiträge ab. \*
 
-<sup>3</sup> Das Kulturamt entscheidet über Beiträge bis zu einer Höhe von Fr. 10'000. \*
+<sup>3</sup> Das Kulturamt entscheidet über Beiträge bis zu einer Höhe von Fr. 20'000. \*
 
 ###### § 9 Vollzug
 
@@ -109,6 +109,7 @@ keine Angabe
 |---|---|---|---|---|
 | Erlass | 06.08.2002 | 01.09.2002 | Erstfassung | keine Angabe |
 | Erlasstitel | 08.12.2020 | 01.01.2021 | geändert | 50/2020 |
+| Erlasstitel | 08.04.2025 | 01.06.2025 | geändert | 15/2025​ |
 | § 1 Abs. 1 | 08.12.2020 | 01.01.2021 | geändert | 50/2020 |
 | § 1 Abs. 1, 2. | 08.12.2020 | 01.01.2021 | geändert | 50/2020 |
 | § 1 Abs. 1, 3. | 08.12.2020 | 01.01.2021 | geändert | 50/2020 |
@@ -154,10 +155,12 @@ keine Angabe
 | § 8 Abs. 1 | 08.12.2020 | 01.01.2021 | geändert | 50/2020 |
 | § 8 Abs. 2 | 13.12.2016 | 01.01.2017 | geändert | 50/2016 |
 | § 8 Abs. 2 | 08.12.2020 | 01.01.2021 | geändert | 50/2020 |
+| § 8 Abs. 2 | 08.04.2025 | 01.06.2025 | geändert | 15/2025​ |
 | § 8 Abs. 2, 1. | 13.12.2016 | 01.01.2017 | aufgehoben | 50/2016 |
 | § 8 Abs. 2, 2. | 13.12.2016 | 01.01.2017 | aufgehoben | 50/2016 |
 | § 8 Abs. 3 | 13.12.2016 | 01.01.2017 | geändert | 50/2016 |
 | § 8 Abs. 3 | 08.12.2020 | 01.01.2021 | geändert | 50/2020 |
+| § 8 Abs. 3 | 08.04.2025 | 01.06.2025 | geändert | 15/2025​ |
 | § 9 Abs. 2 | 08.12.2020 | 01.01.2021 | eingefügt | 50/2020 |
 | § 9 Abs. 3 | 08.12.2020 | 01.01.2021 | eingefügt | 50/2020 |
 | § 9a | 08.12.2020 | 01.01.2021 | eingefügt | 50/2020 |
