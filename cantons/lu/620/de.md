@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "620"
 title: "Steuergesetz"
 lang: "de"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/250037/de"
+version: "2025-06-01"
+source: "https://www.lexfind.ch/tolv/253157/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9796"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 620
 Steuergesetz
 (StG)
-vom 22. November 1999 (Stand 1. Januar 2025)
+vom 22. November 1999 (Stand 1. Juni 2025)
 
 Der Grosse Rat des Kantons Luzern,
 nach Einsicht in die Botschaft des Regierungsrates vom 5. Februar 19991, *
@@ -3435,6 +3435,20 @@ zulässig, soweit sie im öffentlichen Interesse geboten ist.
 
 Über Auskunftsbegehren entscheidet das Finanzdepartement endgültig. Es kann für bestimmte Auskünfte generelle Ermächtigungen erteilen oder die Entscheidbefugnis der
 Dienststelle Steuern des Kantons übertragen.
+4
+
+Die Bestimmungen des Gesetzes über die Organisation von Regierung und Verwaltung
+(Organisationsgesetz, OG) vom 13. März 199535 über den Zugang zu amtlichen Informationen gemäss Öffentlichkeitsprinzip finden in Steuersachen keine Anwendung. *
+
+34
+35
+
+SRL Nr. 40
+SRL Nr. 20
+
+Nr. 620
+
+63
 
 § 135
 
@@ -3444,14 +3458,6 @@ den für den Vollzug ihrer Aufgaben erforderlichen Daten. Sie können Daten mit 
 Steuerbehörden und weiteren zum Zugriff auf Steuerdaten berechtigten Behörden im
 Abrufverfahren, in Listen- oder in anderer automatisierter Form austauschen.
 1
-
-34
-
-SRL Nr. 40
-
-Nr. 620
-
-63
 
 § 136
 
@@ -3499,17 +3505,16 @@ Bearbeiten, Verändern, Zerstören sowie vor Entwendung zu schützen. *
 Verweigert die andere Behörde die Amtshilfe, kann die Steuerbehörde innert 30 Tagen
 Beschwerde beim Kantonsgericht erheben.
 
+64
+
+Nr. 620
+
 1.5.2.3 Verfahrensrechtliche Stellung der Ehegatten
 
 § 138
 1
 
 Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe leben, üben die nach diesem Gesetz den Steuerpflichtigen zukommenden Verfahrensrechte und Verfahrenspflichten gemeinsam aus.
-
-64
-
-Nr. 620
-
 2
 
 Sie unterschreiben die Steuererklärung gemeinsam. Ist die Steuererklärung nur von einem der beiden Ehegatten unterzeichnet, wird dem nicht unterzeichnenden Ehegatten eine Frist eingeräumt. Nach deren unbenutztem Ablauf wird die vertragliche Vertretung
@@ -3554,16 +3559,16 @@ Verfügungen und Entscheide werden den Steuerpflichtigen schriftlich eröffnet u
 müssen eine Rechtsmittelbelehrung enthalten.
 1
 
+Nr. 620
+
+65
+
 2
 
 Ist der Aufenthalt einer steuerpflichtigen Person unbekannt oder befindet sie sich im
 Ausland, ohne in der Schweiz eine Vertretung zu haben, kann ihr die Eröffnung einer
 Verfügung oder eines Entscheids durch Publikation im Kantonsblatt rechtswirksam
 angezeigt werden.
-
-Nr. 620
-
-65
 
 1.5.2.5 Verjährung
 
@@ -4595,13 +4600,13 @@ eingeleitet werden.
 3
 
 Rechtskräftige Verfügungen und Entscheide der Steuerbehörden und des Kantonsgerichtes sind vollstreckbaren gerichtlichen Urteilen im Sinn von Artikel 80 Absatz 2 des
-Bundesgesetzes über Schuldbetreibung und Konkurs35 gleichgestellt.
+Bundesgesetzes über Schuldbetreibung und Konkurs36 gleichgestellt.
 4
 
 Eine Eingabe der Steuerforderung in öffentliche Inventare und auf Rechnungsrufe ist
 nicht erforderlich.
 
-35
+36
 
 SR 281.1
 
@@ -4642,7 +4647,7 @@ werden.
 3
 
 Soweit dieses Gesetz nichts Abweichendes regelt, sind für den Erlass die Artikel 167–
-167e des Bundesgesetzes über die direkte Bundessteuer36 sinngemäss anzuwenden. *
+167e des Bundesgesetzes über die direkte Bundessteuer37 sinngemäss anzuwenden. *
 
 § 201
 
@@ -4668,7 +4673,7 @@ wenn sie mutwillig ein unzulässiges oder offensichtlich unbegründetes Erlassge
 
 Gegen Erlassentscheide kann innert 30 Tagen seit Zustellung schriftlich bei der Behörde, die den Entscheid gefällt hat, Einsprache erhoben werden. *
 
-36
+37
 
 SR 642.11
 
@@ -4719,10 +4724,10 @@ Eine Beschwerde hemmt die Vollstreckung der Sicherstellungsverfügung nicht.
 § 204
 
 Arrest
-Die Sicherstellungsverfügung gilt als Arrestbefehl nach Artikel 274 des Bundesgesetzes über Schuldbetreibung und Konkurs37. Der Arrest wird durch das zuständige Betreibungsamt vollzogen.
+Die Sicherstellungsverfügung gilt als Arrestbefehl nach Artikel 274 des Bundesgesetzes über Schuldbetreibung und Konkurs38. Der Arrest wird durch das zuständige Betreibungsamt vollzogen.
 1
 
-37
+38
 
 SR 281.1
 
@@ -4739,7 +4744,7 @@ Schuldbetreibung und Konkurs ist nicht zulässig.
 
 Löschung im Handelsregister
 Eine juristische Person darf im Handelsregister erst dann gelöscht werden, wenn die
-Dienststelle Steuern des Kantons der Dienststelle Handelsregister und Staatsarchiv38 angezeigt hat, dass die geschuldeten Steuern bezahlt oder sichergestellt sind. *
+Dienststelle Steuern des Kantons der Dienststelle Handelsregister und Staatsarchiv39 angezeigt hat, dass die geschuldeten Steuern bezahlt oder sichergestellt sind. *
 1
 
 § 206
@@ -4769,7 +4774,7 @@ Vermittelt eine natürliche oder eine juristische Person, die in der Schweiz wed
 Wohnsitz noch Sitz, noch die tatsächliche Verwaltung hat, ein im Kanton gelegenes
 Grundstück, kann die Bezugsbehörde oder die Dienststelle Steuern des Kantons von einer der Parteien des Veräusserungsgeschäfts, welche die vermittelnde Person beigezogen hat, verlangen, drei Prozent der Kaufsumme als Sicherheit des für die Vermittlungstätigkeit geschuldeten Steuerbetrags zu hinterlegen.
 
-38
+39
 
 Gestützt auf § 23 Absatz 2 des Publikationsgesetzes vom 20. März 1984 wurde die Bezeichnung
 «Dienststelle Gemeinden, Handelsregister und Staatsarchiv» durch «Dienststelle Handelsregister und
@@ -5008,7 +5013,7 @@ Nr. 620
 b.
 
 nach einer Umwandlung nach den Artikeln 53–68 des Fusionsgesetzes vom
-3. Oktober 2003 (FusG)39 durch die neue juristische Person für die vor der Umwandlung begangenen Steuerhinterziehungen,
+3. Oktober 2003 (FusG)40 durch die neue juristische Person für die vor der Umwandlung begangenen Steuerhinterziehungen,
 c.
 nach einer Absorption (Art. 3 Abs. 1a FusG) oder Abspaltung (Art. 29 Unterabs. b
 FusG) durch die weiterbestehende juristische Person für die vor der Absorption
@@ -5056,7 +5061,7 @@ Die Einleitung eines Strafverfahrens wegen Steuerhinterziehung wird der betroffe
 Person schriftlich mitgeteilt. Es wird ihr Gelegenheit gegeben, sich zu der gegen sie erhobenen Anschuldigung zu äussern. Sie wird auf das Recht hingewiesen, die Aussage
 und ihre Mitwirkung zu verweigern. *
 
-39
+40
 
 SR 221.301
 
@@ -5200,7 +5205,7 @@ Die allgemeinen Bestimmungen des Schweizerischen Strafgesetzbuches sind anzuwend
 § 228
 
 Verfahren
-Das Verfahren richtet sich nach der Schweizerischen Strafprozessordnung vom 5. Oktober 200740. *
+Das Verfahren richtet sich nach der Schweizerischen Strafprozessordnung vom 5. Oktober 200741. *
 1
 
 2
@@ -5219,7 +5224,7 @@ Täter oder die Täterin die letzte strafbare Tätigkeit ausgeführt hat. *
 
 Die Verjährung tritt nicht mehr ein, wenn vor Ablauf der Verjährungsfrist ein erstinstanzliches Urteil ergangen ist. *
 
-40
+41
 
 SR 312.0
 
@@ -5411,13 +5416,13 @@ Der Regierungsrat erlässt eine Vollzugsverordnung.
 Aufhebung von Erlassen
 Folgende Erlasse werden aufgehoben:
 a.
-Steuergesetz vom 27. Mai 194641,
+Steuergesetz vom 27. Mai 194642,
 b.
-Gesetz betreffend die Besteuerung der Stifte und Klöster vom 16. Mai 192842.
+Gesetz betreffend die Besteuerung der Stifte und Klöster vom 16. Mai 192843.
 1
 
-41
 42
+43
 
 G XIII 243 (SRL Nr. 620)
 G XI 117 (SRL Nr. 186)
@@ -5430,38 +5435,37 @@ Nr. 620
 
 Änderung von Erlassen
 
-Folgende Erlasse werden gemäss Anhang43 geändert:
+Folgende Erlasse werden gemäss Anhang44 geändert:
 a.
 Gesetz betreffend die Einführung des schweizerischen Zivilgesetzbuches vom
-10. Dezember 1907 im Kanton Luzern, vom 21. März 191144,
+10. Dezember 1907 im Kanton Luzern, vom 21. März 191145,
 b.
-Übertretungsstrafgesetz vom 14. September 197645,
+Übertretungsstrafgesetz vom 14. September 197646,
 c.
-Gesetz betreffend die Erbschaftssteuern vom 27. Mai 190846,
+Gesetz betreffend die Erbschaftssteuern vom 27. Mai 190847,
 d.
-Gesetz über die Handänderungssteuer vom 28. Juni 198347,
+Gesetz über die Handänderungssteuer vom 28. Juni 198348,
 e.
-Gesetz über die Grundstückgewinnsteuer vom 31. Oktober 196148,
+Gesetz über die Grundstückgewinnsteuer vom 31. Oktober 196149,
 f.
-Gesetz über die steuerbegünstigten Arbeitsbeschaffungsreserven vom 13. September 198849,
+Gesetz über die steuerbegünstigten Arbeitsbeschaffungsreserven vom 13. September 198850,
 g.
-Gesetz über den direkten Finanzausgleich vom 22. Juni 198750,
+Gesetz über den direkten Finanzausgleich vom 22. Juni 198751,
 h.
-Gesetz über Abgaben und Beiträge im Tourismus (Tourismusgesetz) vom 30. Januar 199651,
+Gesetz über Abgaben und Beiträge im Tourismus (Tourismusgesetz) vom 30. Januar 199652,
 i.
-Gesetz über den Feuerschutz vom 5. November 195752,
+Gesetz über den Feuerschutz vom 5. November 195753,
 k.
-Energiegesetz vom 7. März 198953,
+Energiegesetz vom 7. März 198954,
 l.
-Gesetz über die Verbilligung von Prämien der Krankenversicherung (Prämienverbilligungsgesetz) vom 24. Januar 199554,
-m. Gesetz über die Familienzulagen vom 10. März 198155,
+Gesetz über die Verbilligung von Prämien der Krankenversicherung (Prämienverbilligungsgesetz) vom 24. Januar 199555,
+m. Gesetz über die Familienzulagen vom 10. März 198156,
 n.
-Gesetz über die amtliche Schatzung des unbeweglichen Vermögens (Schatzungsgesetz) vom 27. Juni 196156.
+Gesetz über die amtliche Schatzung des unbeweglichen Vermögens (Schatzungsgesetz) vom 27. Juni 196157.
 1
 
-43
-
 44
+
 45
 46
 47
@@ -5474,6 +5478,7 @@ Gesetz über die amtliche Schatzung des unbeweglichen Vermögens (Schatzungsgese
 54
 55
 56
+57
 
 Die Gesetzesänderungen, die der Grosse Rat am 22. November 1999 zusammen mit dem Steuergesetz beschlossen hat, bilden gemäss § 249 einen Bestandteil dieses Gesetzes. Sie wurden in einem
 Anhang wiedergegeben, der am 12. Februar 2000 in der Gesetzessammlung veröffentlicht wurde
@@ -5592,7 +5597,7 @@ Nachbesteuerung in Erbfällen und die Einführung der straflosen Selbstanzeige v
 
 § 258b * Anpassung des Steuerstrafrechts an die Allgemeinen Bestimmungen des
 StGB
-Für die Beurteilung von Straftaten, die in Steuerperioden vor Inkrafttreten des Bundesgesetzes über eine Anpassung des DBG und des StHG an die Allgemeinen Bestimmungen des StGB vom 26. September 201457 begangen wurden, ist das neue Recht anwendbar, sofern dieses milder ist als das in jenen Steuerperioden geltende Recht.
+Für die Beurteilung von Straftaten, die in Steuerperioden vor Inkrafttreten des Bundesgesetzes über eine Anpassung des DBG und des StHG an die Allgemeinen Bestimmungen des StGB vom 26. September 201458 begangen wurden, ist das neue Recht anwendbar, sofern dieses milder ist als das in jenen Steuerperioden geltende Recht.
 1
 
 4.3.7 Kapitalgewinne von Beteiligungsgesellschaften
@@ -5616,7 +5621,7 @@ steuerbaren Reingewinn gerechnet. In diesem Fall gehören die betreffenden Betei
 wird, wenn die Gesellschaft, deren Beteiligungsrechte übertragen wurden, ihre Aktiven
 und Passiven in wesentlichem Umfang veräussert oder wenn sie liquidiert wird. Die Kapitalgesellschaft oder Genossenschaft hat jeder Steuererklärung ein Verzeichnis der Beteiligungen beizulegen, für die eine unbesteuerte Reserve im Sinn dieser Bestimmung
 besteht. Am 31. Dezember 2006 wird die unbesteuerte Reserve steuerneutral aufgelöst.
-57
+58
 
 AS 2015 779
 
@@ -5634,7 +5639,7 @@ Gewinnsteuer für dieses Geschäftsjahr nach neuem Recht festgesetzt.
 1
 
 Für natürliche Personen, die im Zeitpunkt des Inkrafttretens des Bundesgesetzes über
-die Besteuerung nach dem Aufwand vom 28. September 201258 nach dem Aufwand besteuert wurden, gilt während fünf Jahren weiterhin § 21 Absätze 1, 2 und 6 des bisherigen Rechts.
+die Besteuerung nach dem Aufwand vom 28. September 201259 nach dem Aufwand besteuert wurden, gilt während fünf Jahren weiterhin § 21 Absätze 1, 2 und 6 des bisherigen Rechts.
 
 4.3.9 Besteuerung stiller Reserven bei Wechsel zur
 ordentlichen Steuerpflicht *
@@ -5659,7 +5664,7 @@ die bei Ende der Besteuerung nach den §§ 85 und 86 bisherigen Rechts aufgedeck
 
 In Abweichung von § 60 Absatz 1 beträgt die Steuer vom Vermögen in den Steuerjahren 2020–2023 0,875 Promille je Einheit.
 
-58
+59
 
 AS 2013 779
 
@@ -5748,7 +5753,7 @@ Ausfälle aus der Kapitalsteuer gemäss den §§ 93 Absätze 1 und 4 und 259g
 StG.
 4
 Für die Verteilung des Gemeindeanteils im Verhältnis der Einwohnerzahl sind die
-Einwohnerzahlen der ständigen Wohnbevölkerung gemäss Verordnung über die Bevölkerungsstatistik vom 22. November 201159 massgebend.
+Einwohnerzahlen der ständigen Wohnbevölkerung gemäss Verordnung über die Bevölkerungsstatistik vom 22. November 201160 massgebend.
 5
 
 Den Einwohnergemeinden wird ihr Anteil jeweils bis zum 30. April des Verteiljahres
@@ -5758,7 +5763,7 @@ ausbezahlt, erstmals im Jahr des Inkrafttretens der Änderung vom 18. März 2024
 Der Regierungsrat überprüft innert fünf Jahren nach dem Inkrafttreten der Änderung
 vom 18. März 2024 die Beteiligung der Einwohnergemeinden am Ertrag der Mindestbesteuerung grosser Unternehmensgruppen und unterbreitet dem Kantonsrat allenfalls eine
 Neufestsetzung des Gemeindeanteils und der Verteilung auf die Einwohnergemeinden.
-59
+60
 
 SRL Nr. 28d
 
@@ -5791,9 +5796,9 @@ Einkommen. Bereits rechtskräftige Veranlagungen werden zugunsten der steuerpfli
 § 263
 1
 
-Das Gesetz tritt am 1. Januar 2001 in Kraft. Es unterliegt dem fakultativen Referendum60.
+Das Gesetz tritt am 1. Januar 2001 in Kraft. Es unterliegt dem fakultativen Referendum61.
 
-60
+61
 
 Die Referendumsfrist lief am 2. Februar 2000 unbenützt ab (K 2000 287).
 
@@ -7822,6 +7827,7 @@ Element
 § 125
 § 126 Abs. 2
 § 132 Abs. 3
+§ 134 Abs. 4
 § 137 Abs. 5
 § 146 Abs. 2
 § 146 Abs. 2, a.
@@ -7863,7 +7869,6 @@ Titel 1.5.5.2
 § 211 Abs. 3
 § 211 Abs. 4
 § 211 Abs. 5
-§ 213 Abs. 3
 
 Nr. 620
 Beschlussdatum
@@ -7890,6 +7895,7 @@ Beschlussdatum
 25.01.2010
 17.06.2019
 16.06.2008
+21.10.2024
 10.05.2021
 12.12.2016
 12.12.2016
@@ -7931,7 +7937,6 @@ Beschlussdatum
 09.03.2009
 09.03.2009
 09.03.2009
-09.03.2009
 
 Inkrafttreten
 01.01.2021
@@ -7957,6 +7962,7 @@ Inkrafttreten
 01.01.2013
 01.01.2020
 01.01.2009
+01.06.2025
 01.09.2021
 01.01.2018
 01.01.2018
@@ -7998,7 +8004,6 @@ Inkrafttreten
 01.01.2010
 01.01.2010
 01.01.2010
-01.01.2010
 
 Änderung
 eingefügt
@@ -8024,6 +8029,7 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
 geändert
 geändert
 eingefügt
@@ -8064,7 +8070,6 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
 eingefügt
 
 Fundstelle G
@@ -8091,6 +8096,7 @@ G 2010 57
 G 2010 57
 G 2019-042
 G 2008 333
+G 2025-001
 G 2021-054
 G 2017-035
 G 2017-035
@@ -8132,10 +8138,10 @@ G 2017-035
 G 2009 321
 G 2009 321
 G 2009 321
-G 2009 321
 
 Nr. 620
 Element
+§ 213 Abs. 3
 § 214 Abs. 1
 § 214 Abs. 4
 § 215
@@ -8200,10 +8206,10 @@ Titel 4.3.13
 § 259f
 Titel 4.3.14
 § 259g
-Titel 4.3.15
 
 113
 Beschlussdatum
+09.03.2009
 09.03.2009
 09.03.2009
 11.09.2006
@@ -8268,9 +8274,9 @@ Beschlussdatum
 18.03.2024
 18.03.2024
 18.03.2024
-18.03.2024
 
 Inkrafttreten
+01.01.2010
 01.01.2010
 01.01.2010
 01.01.2007
@@ -8335,9 +8341,9 @@ Inkrafttreten
 01.01.2025
 01.01.2025
 01.01.2025
-01.01.2025
 
 Änderung
+eingefügt
 geändert
 eingefügt
 aufgehoben
@@ -8385,7 +8391,6 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
-eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -8405,6 +8410,7 @@ eingefügt
 eingefügt
 
 Fundstelle G
+G 2009 321
 G 2009 321
 G 2009 321
 G 2007 9
@@ -8469,10 +8475,10 @@ G 2024-074
 G 2024-074
 G 2024-074
 G 2024-074
-G 2024-074
 
 114
 Element
+Titel 4.3.15
 § 259h
 Titel 4.5
 § 261
@@ -8482,12 +8488,14 @@ Titel 4.6
 Nr. 620
 Beschlussdatum
 18.03.2024
+18.03.2024
 11.09.2006
 11.09.2006
 11.09.2006
 11.09.2006
 
 Inkrafttreten
+01.01.2025
 01.01.2025
 01.01.2007
 01.01.2007
@@ -8496,12 +8504,14 @@ Inkrafttreten
 
 Änderung
 eingefügt
+eingefügt
 aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
 
 Fundstelle G
+G 2024-074
 G 2024-074
 G 2007 9
 G 2007 9
@@ -11189,6 +11199,7 @@ Beschlussdatum
 15.10.2024
 15.10.2024
 15.10.2024
+21.10.2024
 
 123
 Inkrafttreten
@@ -11197,6 +11208,7 @@ Inkrafttreten
 01.01.2025
 01.01.2025
 01.01.2025
+01.06.2025
 
 Element
 § 57 Abs. 2, a.
@@ -11204,6 +11216,7 @@ Element
 § 57 Abs. 2, g.
 § 57 Abs. 2, h.
 § 57 Abs. 2, k.
+§ 134 Abs. 4
 
 Änderung
 geändert
@@ -11211,6 +11224,7 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
 
 Fundstelle G
 K 2024 3000
@@ -11218,3 +11232,4 @@ K 2024 3000
 K 2024 3000
 K 2024 3000
 K 2024 3000
+G 2025-001
