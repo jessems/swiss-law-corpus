@@ -4,8 +4,8 @@ sr: "235.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2019/209"
 title: "Verordnung vom 22. März 2019 über das Informationssystem Ordipro (Ordipro-Verordnung)"
 lang: "de"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/209/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2019-209-20230901-de-xml-3.xml"
+version: "2025-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/209/20250601/de/xml/fedlex-data-admin-ch-eli-cc-2019-209-20250601-de-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung<br>über das Informationssystem Ordipro
 
 (Ordipro-Verordnung)
 
-vom 22. März 2019 (Stand am 1. September 2023)
+vom 22. März 2019 (Stand am 1. Juni 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -113,7 +113,7 @@ Die folgenden Stellen können die Daten nach dem Anhang zur Erfüllung der nachs
 
 Den folgenden Stellen werden die Daten nach dem Anhang automatisch und verschlüsselt übermittelt:
 
-- a. dem Bundesamt für Statistik: im Rahmen der Statistikerhebungsverordnung vom 30. Juni 1993[^7] und der Registerharmonisierungsverordnung vom 21. November 2007[^8];
+- a.[^7] dem Bundesamt für Statistik: im Rahmen der Bundesstatistikverordnung vom 30. April 2025[^8] und der Registerharmonisierungsverordnung vom 21. November 2007[^9];
 - b. der ZAS: zur Verifizierung und Zuweisung der AHV-Nummer;
 - c. dem fedpol: für die Online-Abfrage nach Artikel 6 Buchstabe a;
 - d. dem SEM: für die Online-Abfrage nach Artikel 6 Buchstaben b und c;
@@ -121,7 +121,7 @@ Den folgenden Stellen werden die Daten nach dem Anhang automatisch und verschlü
 - f. den Erbringern von vergütungsfreien, mehrwertsteuerfreien und zollfreien Leistungen: zur Überprüfung der Bezugsberechtigungen;
 - g. den ausgewählten internationalen Organisationen und Vertretungen nach Artikel 5 Absatz 2: zur Bestätigung der von ihnen erfassten und übermittelten Daten über die von ihnen gemeldeten Personen;
 - h. den für die Führung der Einwohnerregister zuständigen Stellen: zur Kontrolle der Mutationen im Einwohnerregister;
-- i. der Erhebungsstelle nach Artikel 69*d* des Bundesgesetzes vom 24. März 2006[^9] über Radio und Fernsehen: zur Erhebung der Abgabe für Radio und Fernsehen;
+- i. der Erhebungsstelle nach Artikel 69*d* des Bundesgesetzes vom 24. März 2006[^10] über Radio und Fernsehen: zur Erhebung der Abgabe für Radio und Fernsehen;
 - j. dem Centre d’Accueil – Genève Internationale (CAGI): zur Erfüllung seiner Aufgaben, insbesondere zur Unterstützung der Betroffenen bei der Ankunft und Integration in der Schweiz;
 - k. der Steuerverwaltung des Kantons Genf: zur Prüfung der Steuerpflicht von Inhaberinnen und Inhabern einer Legitimationskarte, die keine Steuerfreiheit geniessen.
 
@@ -169,19 +169,19 @@ Das Protokoll EDA und die Mission Genf erlassen ein Bearbeitungsreglement. Diese
 
 <sup>1</sup> Die Zugriffe auf das System und die Bearbeitungen werden laufend protokolliert.
 
-<sup>2</sup> Die Protokolle werden während einem Jahr getrennt vom System, in welchem die Personendaten bearbeitet werden, aufbewahrt.[^10]
+<sup>2</sup> Die Protokolle werden während einem Jahr getrennt vom System, in welchem die Personendaten bearbeitet werden, aufbewahrt.[^11]
 
 # 5. Abschnitt: Schlussbestimmungen
 
 ###### Art. 16 Aufhebung eines anderen Erlasses
 
-Die Ordipro-Verordnung vom 7. Juni 2004[^11] wird aufgehoben.
+Die Ordipro-Verordnung vom 7. Juni 2004[^12] wird aufgehoben.
 
 ###### Art. 17 Änderung anderer Erlasse
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-…[^12]
+…[^13]
 
 ###### Art. 18 Inkrafttreten
 
@@ -571,9 +571,10 @@ Bearbeitungsrechte
 [^4]: Fassung gemäss Anhang Ziff. II 10 der V vom 17. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 800).
 [^5]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589). Diese Anpassung wurde im ganzen Text vorgenommen.
 [^6]: Ausdruck gemäss Anhang Ziff. II 10 der V vom 17. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 800). Diese Änd. wurde im ganzen Erlass berücksichtigt.
-[^7]: SR 431.012.1
-[^8]: SR 431.021
-[^9]: SR 784.40
-[^10]: Fassung gemäss Anhang 2 Ziff. II 30 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
-[^11]: [AS 2004 2951; 2007 6657 Anhang Ziff. 6, 6719 Anhang Ziff. 3; 2009 6937 Anhang 4 Ziff. II 11; 2016 2151 Ziff. III]
-[^12]: Die Änderungen können unter AS 2019 1089 konsultiert werden.
+[^7]: Fassung gemäss Anhang 3 Ziff. 3 der Bundesstatistikverordnung vom 30. April 2025, in Kraft seit 1. Juni 2025 (AS 2025 318).
+[^8]: SR 431.011
+[^9]: SR 431.021
+[^10]: SR 784.40
+[^11]: Fassung gemäss Anhang 2 Ziff. II 30 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^12]: [AS 2004 2951; 2007 6657 Anhang Ziff. 6, 6719 Anhang Ziff. 3; 2009 6937 Anhang 4 Ziff. II 11; 2016 2151 Ziff. III]
+[^13]: Die Änderungen können unter AS 2019 1089 konsultiert werden.
