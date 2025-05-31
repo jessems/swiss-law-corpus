@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.221"
 title: "Rahmenstudienordnung für Weiterbildungs-Masterstudiengänge"
 lang: "de"
-version: "2023-01-01"
-source: "https://zh.odat.ch/cc/414.221-120.html"
+version: "2025-06-01"
+source: "https://zh.odat.ch/cc/414.221-129.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24018"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -16,19 +16,7 @@ Rahmenstudienordnung für Weiterbildungs-Masterstudiengänge[^1]
 
 Der Fachhochschulrat beschliesst:[^1]
 
-# I. Geltung
-
-###### § 1 Geltung
-
-<sup>1</sup> Diese Rahmenstudienordnung gilt für die eingeschriebenen Studierenden von Weiterbildungs-Masterstudiengängen an den staatlichen Hochschulen gemäss § 3 Abs. 1 des Fachhochschulgesetzes vom 2. April 2007 (FaHG)[^3]. Sie regelt die Zulassung, den Verlauf, die Überprüfung des Studienerfolgs sowie den Erwerb eines Diploms.[^1]
-
-<sup>2</sup> Die Hochschulen erlassen studienspezifische Regelungen.
-
-# II. Zulassung
-
-###### § 2 Zulassung
-
-Die Zulassungsbedingungen zu Weiterbildungs-Masterstudiengängen werden in den studienspezifischen Regelungen der Hochschulen definiert.
+§§ 1 und 2.[^3]
 
 # III. Studium
 
@@ -100,8 +88,9 @@ Der Diplomzusatz enthält eine standardisierte Beschreibung von Art, Stufe, Kont
 
 ###### § 13 Leistungsnachweise
 
-Die Leistung in einem Modul wird aufgrund von Leistungsnachweisen beurteilt. Leistungsnachweise werden als Einzel- oder Gruppenarbeiten erbracht. Formen von Leistungsnachweisen können sein: – schriftliche oder mündliche Prüfungen,
+Die Leistung in einem Modul wird aufgrund von Leistungsnachweisen beurteilt. Leistungsnachweise werden als Einzel- oder Gruppenarbeiten erbracht. Formen von Leistungsnachweisen können sein:
 
+- schriftliche oder mündliche Prüfungen,
 - schriftliche Arbeiten, Übungen, Fallstudien und Berichte, Lernprotokolle, Reflexionen,
 - Projektarbeiten, praktische Arbeiten,
 - Referate, Präsentationen,
@@ -181,24 +170,11 @@ Ein Modul ist bestanden, wenn die erforderlichen Leistungsnachweise erbracht wur
 
 <sup>5</sup> Modulwiederholungen, Nachprüfungen und Nachbesserungen sind gebührenpflichtig.
 
-# V. Rekurse
-
-###### § 26 Anfechtbare Entscheide
-
-Verfügungen über die Nichtzulassung zu einem Weiterbildungs-Masterstudiengang sowie Nichterteilung eines Diploms können mit Rekurs angefochten werden.
-
-###### § 27 Rekursweg
-
-Gegen die in § 26 genannten Entscheide kann bei der Rekurskommission der Zürcher Hochschulen, Walcheplatz 2, 8090 Zürich, rekurriert werden. Der Rekurs hat schriftlich und begründet zu erfolgen. Die Rekursfrist beträgt 30 Tage seit Mitteilung des Entscheids. Im Übrigen richtet sich das Verfahren nach den Bestimmungen des Verwaltungsrechtspflegegesetzes[^4].
-
-# VI. Schlussbestimmung
-
-###### § 28 Inkrafttreten
-
-Diese Rahmenstudienordnung für Weiterbildungs-Masterstudiengänge der Zürcher Fachhochschule tritt am 1. Mai 2016 in Kraft.
+§§ 26–28.[^3]
 
 [^1]: Fassung gemäss B vom 13. Dezember 2022 (OS 78, 72; ABl 2022-12-23). In Kraft seit 1. Januar 2023.
 [^2]: OS 71, 226.
-[^3]: LS 414.10.
+[^3]: Aufgehoben durch B vom 11. März 2025 (OS 80, 97; ABl 2025-03-28). In Kraft seit 1. Juni 2025.
 [^4]: LS 175.2.
-[^5]: SR 414.20.
+[^5]: LS 414.10.
+[^6]: SR 414.20.
