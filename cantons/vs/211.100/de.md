@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "211.100"
 title: "Ausführungsverordnung zum Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 lang: "de"
-version: "2020-07-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/211.100/versions/2657/show_as_json"
+version: "2025-06-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/211.100/versions/3491/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19201"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ausführungsverordnung zum Einführungsgesetz zum Schweizerischen Zivilgesetzbuc
 
 (AVEGZGB)
 
-vom 04.10.2000 (Stand 01.07.2020)
+vom 04.10.2000 (Stand 01.06.2025)
 
 Der Staatsrat des Kantons Wallis
 
@@ -73,7 +73,7 @@ verordnet:
 - f) die Bewilligung zur Adoption (Art. 268 ZGB);
 - g) \* …
 - h) die Erteilung, den Entzug, die Aufhebung der Bewilligungen und alle anderen Entscheide betreffend eine über den nationalen Rahmen hinausgehenden Tätigkeit zur Ehe- oder zur Partnerschaftsvermittlung (Art. 406c OR);
-- i) die Ausübung der Aufsicht im Bereich des Handelsregisters (Art. 927 Abs. 3 OR).
+- i) \* die Ausübung der administrativen und disziplinarischen Aufsicht über die Handelsregisterämter gemäss Bundesrecht.
 
 <sup>2</sup> Das für die Finanzen zuständige Departement hat die Aufgabe, die Vollziehung von Auflagen, welche in unentgeltlichen Zuwendungen unter Lebenden oder von Todes wegen enthalten sind, wenn die Vollziehung dieser Auflagen im Interesse des Kantons oder mehrerer Bezirke liegt, durchzusetzen (Art. 482 ZGB, 246 Abs. 2 OR). \*
 
@@ -390,9 +390,9 @@ verordnet:
 
 ###### Art. 32 Kantonale Aufsichtsbehörde
 
-<sup>1</sup> Das für die Sicherheit zuständige Departement ist die für die Aufsicht über das Handelsregister im ganzen Kanton zuständige Behörde. \*
+<sup>1</sup> … \*
 
-<sup>2</sup> Es führt alle durch das Bundesgesetz der kantonalen Aufsichtsbehörde übertragenen Aufgaben aus. \*
+<sup>2</sup> Das für die Sicherheit zuständige Departement übt die Aufgaben aus, die der kantonalen Aufsichtsbehörde gemäss Artikel 4 Absatz 1 Buchstabe i zugewiesen sind. \*
 
 - a) \* …
 - b) \* …
@@ -406,7 +406,7 @@ verordnet:
 
 ###### Art. 33 Verfahren
 
-<sup>1</sup> Das Verfahren vor der kantonalen Aufsichtsbehörde wird durch das Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege geregelt; die Bestimmungen des summarischen Verfahrens im Verwaltungsstrafrecht sind auf Entscheide über Ordnungsbussen nicht anwendbar.
+<sup>1</sup> Das Verfahren vor der kantonalen Aufsichtsbehörde wird durch das Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege geregelt. \*
 
 <sup>2</sup> Die Entscheide der kantonalen Aufsichtsbehörde können bei einem Richter des Kantonsgerichtes angefochten werden. \*
 
@@ -578,6 +578,10 @@ CSW BO/Abl. 44/2000
 | 19.09.2012 | 01.01.2013 | Art. 41 | aufgehoben | BO/Abl. 39/2012 |
 | 20.05.2020 | 01.07.2020 | Art. 16 Abs. 2 | geändert | RO/AGS 2020-040 |
 | 20.05.2020 | 01.07.2020 | Art. 19 Abs. 3 | geändert | RO/AGS 2020-040 |
+| 26.03.2025 | 01.06.2025 | Art. 4 Abs. 1, i) | geändert | RO/AGS 2025-053 |
+| 26.03.2025 | 01.06.2025 | Art. 32 Abs. 1 | aufgehoben | RO/AGS 2025-053 |
+| 26.03.2025 | 01.06.2025 | Art. 32 Abs. 2 | geändert | RO/AGS 2025-053 |
+| 26.03.2025 | 01.06.2025 | Art. 33 Abs. 1 | geändert | RO/AGS 2025-053 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -600,6 +604,7 @@ CSW BO/Abl. 44/2000
 | Art. 4 Abs. 1, c) | 19.09.2012 | 01.01.2013 | geändert | BO/Abl. 39/2012 |
 | Art. 4 Abs. 1, d) | 13.04.2005 | 01.01.2006 | geändert | BO/Abl. 36/2005 |
 | Art. 4 Abs. 1, g) | 19.09.2012 | 01.01.2013 | aufgehoben | BO/Abl. 39/2012 |
+| Art. 4 Abs. 1, i) | 26.03.2025 | 01.06.2025 | geändert | RO/AGS 2025-053 |
 | Art. 4 Abs. 2 | 09.06.2010 | 01.01.2011 | geändert | BO/Abl. 26/2010 |
 | Art. 4 Abs. 2, a) | 09.06.2010 | 01.01.2011 | aufgehoben | BO/Abl. 26/2010 |
 | Art. 4 Abs. 2, b) | 09.06.2010 | 01.01.2011 | aufgehoben | BO/Abl. 26/2010 |
@@ -665,7 +670,9 @@ CSW BO/Abl. 44/2000
 | Art. 23 Abs. 3 | 09.06.2010 | 01.01.2011 | geändert | BO/Abl. 26/2010 |
 | Art. 27 Abs. 3 | 01.04.2009 | 10.04.2009 | geändert | BO/Abl. 15/2009 |
 | Art. 32 Abs. 1 | 24.10.2007 | 01.01.2008 | geändert | BO/Abl. 44/2007 |
+| Art. 32 Abs. 1 | 26.03.2025 | 01.06.2025 | aufgehoben | RO/AGS 2025-053 |
 | Art. 32 Abs. 2 | 24.10.2007 | 01.01.2008 | geändert | BO/Abl. 44/2007 |
+| Art. 32 Abs. 2 | 26.03.2025 | 01.06.2025 | geändert | RO/AGS 2025-053 |
 | Art. 32 Abs. 2, a) | 24.10.2007 | 01.01.2008 | aufgehoben | BO/Abl. 44/2007 |
 | Art. 32 Abs. 2, b) | 24.10.2007 | 01.01.2008 | aufgehoben | BO/Abl. 44/2007 |
 | Art. 32 Abs. 2, c) | 24.10.2007 | 01.01.2008 | aufgehoben | BO/Abl. 44/2007 |
@@ -674,6 +681,7 @@ CSW BO/Abl. 44/2000
 | Art. 32 Abs. 2, f) | 24.10.2007 | 01.01.2008 | aufgehoben | BO/Abl. 44/2007 |
 | Art. 32 Abs. 2, g) | 24.10.2008 | 01.01.2008 | aufgehoben | BO/Abl. 44/2007 |
 | Art. 32 Abs. 3 | 24.10.2007 | 01.01.2008 | aufgehoben | BO/Abl. 44/2007 |
+| Art. 33 Abs. 1 | 26.03.2025 | 01.06.2025 | geändert | RO/AGS 2025-053 |
 | Art. 33 Abs. 2 | 24.10.2007 | 01.01.2008 | geändert | BO/Abl. 44/2007 |
 | Art. 33a | 24.10.2007 | 01.01.2008 | eingefügt | BO/Abl. 44/2007 |
 | Art. 37 Abs. 3 | 09.06.2010 | 01.01.2011 | geändert | BO/Abl. 26/2010 |
