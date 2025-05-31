@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/792"
 title: "Ordonnance du 7 novembre 2007 sur la péréquation financière et la compensation des charges (OPFCC)"
 short: "OPFCC"
 lang: "fr"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/792/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-2007-792-20250101-fr-xml-2.xml"
+version: "2025-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/792/20250601/fr/xml/fedlex-data-admin-ch-eli-cc-2007-792-20250601-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur la péréquation financière et la compensation des charges
 
 (OPFCC)
 
-du 7 novembre 2007 (État le 1<sup>er</sup> janvier 2025)
+du 7 novembre 2007 (État le 1<sup>er</sup> juin 2025)
 
 Le Conseil fédéral,
 
@@ -75,7 +75,7 @@ Le potentiel de ressources par habitant figure à l’annexe 1. Il résulte de l
 
 Les recettes fiscales standardisées de la Suisse comprennent:[^7]
 
-- a.[^8] les recettes fiscales moyennes encaissées lors des années de calcul par l’ensemble des cantons et des communes selon la statistique financière des administrations publiques qui est régie par l’ordonnance du 30 juin 1993 sur les relevés statistiques[^9];
+- a.[^8] les recettes fiscales moyennes encaissées lors des années de calcul par l’ensemble des cantons et des communes selon la statistique financière des administrations publiques qui est régie par l’ordonnance du 30 avril 2025 sur la statistique fédérale[^9];
 - b. la part moyenne des cantons, touchée durant les années de calcul, aux recettes de l’impôt fédéral direct selon l’art. 196, al. 1, de la loi fédérale du 14 décembre 1990 sur l’impôt fédéral direct (LIFD)[^10].
 
 <sup>3</sup> Le taux fiscal standardisé est égal aux recettes fiscales standardisées divisées par le potentiel de ressources de la Suisse.
@@ -362,19 +362,19 @@ La compensation des charges socio-démographiques liées à la structure de la p
 
 <sup>2</sup>
 
-Sont réputées prestations d’aide sociale au sens large les prestations en espèces qui sont liées aux besoins et versées aux personnes ou aux ménages et qui sont mentionnées dans la statistique des bénéficiaires de l’aide sociale selon l’ordonnance du 30 juin 1993 concernant l’exécution des relevés statistiques fédéraux[^49]. Elles comprennent notamment:
+Sont réputées prestations d’aide sociale au sens large les prestations en espèces qui sont liées aux besoins et versées aux personnes ou aux ménages et qui sont mentionnées dans la statistique des bénéficiaires de l’aide sociale conformément à l’ordonnance du 30 avril 2025 sur la statistique fédérale[^49]. Elles comprennent notamment:[^50]
 
 - a. l’aide sociale liée à la situation économique selon les lois cantonales sur l’aide sociale;
 - b. les avances sur pensions alimentaires réglementées sur le plan cantonal;
-- c. les prestations complémentaires de la Confédération, pondérées en fonction de la participation cantonale au financement au sens de l’art. 13, al. 1 de la loi fédérale du 6 octobre 2006 sur les prestations complémentaires à l’AVS et à l’AI[^50];
+- c. les prestations complémentaires de la Confédération, pondérées en fonction de la participation cantonale au financement au sens de l’art. 13, al. 1 de la loi fédérale du 6 octobre 2006 sur les prestations complémentaires à l’AVS et à l’AI[^51];
 - d. les aides cantonales aux personnes âgées ou invalides;
 - e. les aides cantonales liées aux besoins en cas de chômage;
 - f. les allocations cantonales de maternité et les allocations d’entretien pour familles avec enfants;
-- g. les indemnités et allocations cantonales de logement.[^51]
+- g. les indemnités et allocations cantonales de logement.[^52]
 
-<sup>3</sup> Lorsqu’une prestation de l’aide sociale au sens large correspond à un montant annuel par bénéficiaire qui, en comparaison suisse, est bas, le nombre de ses bénéficiaires est pondéré. La statistique financière de l’aide sociale au sens large selon l’ordonnance sur les relevés statistiques constitue la base pour la pondération.[^52]
+<sup>3</sup> Lorsqu’une prestation de l’aide sociale au sens large correspond à un montant annuel par bénéficiaire qui, en comparaison suisse, est bas, le nombre de ses bénéficiaires est pondéré. La statistique financière de l’aide sociale au sens large selon l’ordonnance sur les relevés statistiques constitue la base pour la pondération.[^53]
 
-<sup>4</sup> Les personnes qui perçoivent plusieurs prestations sont comptées une fois.[^53]
+<sup>4</sup> Les personnes qui perçoivent plusieurs prestations sont comptées une fois.[^54]
 
 ###### Art. 35 Indice des charges et charges excessives déterminantes
 
@@ -386,7 +386,7 @@ Sont réputées prestations d’aide sociale au sens large les prestations en es
 
 <sup>4</sup> Les charges excessives déterminantes d’un canton sont égales à la différence, pondérée par la population résidante permanente, entre les charges par habitant de ce canton et la moyenne correspondante des charges par habitant de l’ensemble des cantons. Lorsqu’un canton présente des charges par habitant inférieures à la moyenne, ses charges excessives déterminantes sont nulles.
 
-<sup>5</sup> …[^54]
+<sup>5</sup> …[^55]
 
 ### Section 2 Charges excessives déterminantes des villes-centres
 
@@ -408,11 +408,11 @@ La compensation des charges des villes-centres est opérée sur la base des troi
 
 <sup>4</sup> Les charges excessives déterminantes des villes-centres supportées par un canton sont égales à la différence, pondérée par la population résidante permanente, entre les charges par habitant de ce canton et la moyenne correspondante des charges par habitant de l’ensemble des cantons. Lorsqu’un canton présente des charges par habitant inférieures à la moyenne, ses charges excessives déterminantes sont nulles.
 
-<sup>5</sup> …[^55]
+<sup>5</sup> …[^56]
 
 ### Section 3 Montants compensatoires
 
-###### Art. 38[^56] Détermination
+###### Art. 38[^57] Détermination
 
 <sup>1</sup> La contribution destinée à la compensation des charges dues à des facteurs socio-démographiques correspond au montant de la contribution de l’année précédente adaptée en fonction de l’évolution du taux de variation de l’indice national des prix à la consommation par rapport au mois de l’année précédente correspondant au moment du calcul.
 
@@ -454,9 +454,9 @@ Si les données relatives au potentiel de ressources sont erronées, manquantes 
 
 <sup>3</sup> Les constatations relatives à la qualité des données et les mesures prises sont communiquées au canton concerné et à la Conférence des directeurs cantonaux des finances. Le canton concerné dispose d’un bref délai pour se prononcer sur les corrections ou estimations faites.
 
-###### Art. 42a[^57] Correction rétroactive des paiements compensatoires
+###### Art. 42a[^58] Correction rétroactive des paiements compensatoires
 
-<sup>1</sup> Les paiements compensatoires sont corrigés rétroactivement si l’erreur constatée desdits paiements par habitant dans un canton représente au moins 0,17 % du potentiel de ressources moyen par habitant de la Suisse (montant minimal).[^58]
+<sup>1</sup> Les paiements compensatoires sont corrigés rétroactivement si l’erreur constatée desdits paiements par habitant dans un canton représente au moins 0,17 % du potentiel de ressources moyen par habitant de la Suisse (montant minimal).[^59]
 
 <sup>2</sup> Le calcul du montant minimal s’effectue sur la base du potentiel de ressources de l’année de référence concernée par l’erreur.
 
@@ -513,7 +513,7 @@ Le rapport sur l’évaluation contient les informations suivantes:
   - 1. l’exécution de la péréquation financière, notamment sur la collecte des données requises pour la péréquation des ressources et la compensation des charges,
   - 2. la volatilité annuelle des contributions des cantons à fort potentiel de ressources à la péréquation horizontale des ressources ainsi que celle des paiements compensatoires aux cantons à faible potentiel de ressources sur la période quadriennale écoulée;
 - b. il analyse le degré de réalisation des buts de la péréquation financière et de la compensation des charges sur la période quadriennale écoulée;
-- c.[^59]
+- c.[^60]
   il indique d’éventuelles mesures à prendre, notamment:
   - 1. la modification de la dotation minimale garantie de la péréquation des ressources (art. 3*a*, al. 2, let. a, PFCC),
   - 2. la modification de la dotation de la compensation des charges (art. 9 PFCC),
@@ -543,7 +543,7 @@ Le rapport sur l’évaluation contient les informations suivantes:
 
 <sup>4</sup> Le secrétariat du groupe technique est assuré par l’AFF.
 
-###### Art. 49[^60] Consultation
+###### Art. 49[^61] Consultation
 
 Le rapport sur l’évaluation de l’efficacité est soumis à la consultation des cantons.
 
@@ -557,9 +557,9 @@ Les contributions à la péréquation des ressources, à la compensation des cha
 
 ## Section 1 …
 
-###### Art. 51 à 53[^61]
+###### Art. 51 à 53[^62]
 
-###### Art. 54[^62]
+###### Art. 54[^63]
 
 ## Section 2 Compensation des cas de rigueur
 
@@ -571,8 +571,8 @@ Les contributions à la péréquation des ressources, à la compensation des cha
 
 Le bilan global de la RPT est égal à l’estimation de l’augmentation ou à la diminution des charges financières nettes de la Confédération et des cantons découlant, pour la moyenne des années 2004 et 2005:
 
-- a. de l’arrêté fédéral du 3 octobre 2003 concernant la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons[^63],
-- b. de la loi fédérale du 6 octobre 2006 concernant l’adoption et la modification d’actes dans le cadre de la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons[^64], et
+- a. de l’arrêté fédéral du 3 octobre 2003 concernant la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons[^64],
+- b. de la loi fédérale du 6 octobre 2006 concernant l’adoption et la modification d’actes dans le cadre de la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons[^65], et
 - c. des art. 3 à 9 et 23 PFCC.
 
 ###### Art. 56 Contributions versées aux cantons
@@ -587,7 +587,7 @@ Le bilan global de la RPT est égal à l’estimation de l’augmentation ou à 
 
 <sup>5</sup> Un canton perd son droit à la compensation des cas de rigueur dès l’année de référence où son indice de ressources dépasse 100 points. La somme totale consacrée à la compensation des cas de rigueur diminue en conséquence.
 
-## Section 2a[^65] Mesures d’atténuation temporaires
+## Section 2a[^66] Mesures d’atténuation temporaires
 
 ###### Art. 56a
 
@@ -597,15 +597,15 @@ Le bilan global de la RPT est égal à l’estimation de l’augmentation ou à 
 
 ## Section 3 Rapport sur l’évaluation de l’efficacité
 
-###### Art. 57[^66]
+###### Art. 57[^67]
 
-<sup>1</sup> Le rapport sur l’évaluation de l’efficacité concernant la période 2020 à 2025 comprend une représentation de la mise en œuvre de la loi fédérale du 28 septembre 2018 relative à la réforme fiscale et au financement de l’AVS[^67] dans les cantons, notamment en ce qui concerne la déduction des frais de recherche et de développement et la déduction pour autofinancement.
+<sup>1</sup> Le rapport sur l’évaluation de l’efficacité concernant la période 2020 à 2025 comprend une représentation de la mise en œuvre de la loi fédérale du 28 septembre 2018 relative à la réforme fiscale et au financement de l’AVS[^68] dans les cantons, notamment en ce qui concerne la déduction des frais de recherche et de développement et la déduction pour autofinancement.
 
 <sup>2</sup> Les cantons mettent les informations nécessaires à la disposition de la Confédération.
 
-## Section 3a[^68] Calcul des bénéfices déterminants des personnes morales
+## Section 3a[^69] Calcul des bénéfices déterminants des personnes morales
 
-###### Art. 57a[^69] Application aux années de calcul
+###### Art. 57a[^70] Application aux années de calcul
 
 <sup>1</sup> Pour les années de calcul précédant 2020, sont applicables les dispositions du titre 1, chap. 1, sections 5 et 6, et, pour les années de calcul à compter de 2020, les dispositions de la section 6*a*.
 
@@ -613,11 +613,11 @@ Le bilan global de la RPT est égal à l’estimation de l’augmentation ou à 
 
 ###### Art. 57b Maintien des facteurs bêta
 
-<sup>1</sup> Pour les années de calcul 2020 à 2024, les sociétés ayant perdu leur statut fiscal spécial au sens de l’art. 28, al. 2 à 4, LHID[^70] dans sa version en vigueur jusqu’au 31 décembre 2019 se voient appliquer les facteurs bêta définis à l’art. 23*a*, al. 1, PFCC en ce qui concerne la part des bénéfices au sens de l’art. 17, let. b, de la présente ordonnance dans sa version applicable jusqu’au 31 décembre 2025. Cela vaut également, en ce qui concerne les sociétés qui ont renoncé à leur statut fiscal spécial, pour les années de calcul 2017 à 2024. Les parts de bénéfice provenant des revenus réalisés en Suisse entrent à raison de 100 % dans la base de calcul.
+<sup>1</sup> Pour les années de calcul 2020 à 2024, les sociétés ayant perdu leur statut fiscal spécial au sens de l’art. 28, al. 2 à 4, LHID[^71] dans sa version en vigueur jusqu’au 31 décembre 2019 se voient appliquer les facteurs bêta définis à l’art. 23*a*, al. 1, PFCC en ce qui concerne la part des bénéfices au sens de l’art. 17, let. b, de la présente ordonnance dans sa version applicable jusqu’au 31 décembre 2025. Cela vaut également, en ce qui concerne les sociétés qui ont renoncé à leur statut fiscal spécial, pour les années de calcul 2017 à 2024. Les parts de bénéfice provenant des revenus réalisés en Suisse entrent à raison de 100 % dans la base de calcul.
 
-<sup>2</sup> Les bénéfices qui ne font plus l’objet de la pondération par les facteurs bêta en raison de la réduction du volume en vertu de l’art. 23*a*, al. 1, PFCC sont pondérés conformément aux dispositions de l’art. 20*a* de la présente ordonnance.[^71]
+<sup>2</sup> Les bénéfices qui ne font plus l’objet de la pondération par les facteurs bêta en raison de la réduction du volume en vertu de l’art. 23*a*, al. 1, PFCC sont pondérés conformément aux dispositions de l’art. 20*a* de la présente ordonnance.[^72]
 
-<sup>3</sup> Le calcul et les facteurs bêta pour l’année de référence 2020 figurent à l’annexe 6*a*.[^72]
+<sup>3</sup> Le calcul et les facteurs bêta pour l’année de référence 2020 figurent à l’annexe 6*a*.[^73]
 
 ###### Art. 57c Collecte des données nécessaires au maintien des facteurs bêta
 
@@ -625,11 +625,11 @@ Le bilan global de la RPT est égal à l’estimation de l’augmentation ou à 
 
 <sup>2</sup> En ce qui concerne le bénéfice de ces personnes morales, la part des bénéfices selon l’art. 57*b*, al. 1, qui sera multipliée par le facteur bêta correspondant est calculée sur la base de la moyenne pondérée des parts des bénéfices des trois dernières années en tant que personne morale jouissant d’un statut fiscal spécial.
 
-<sup>2bis</sup> Pour les sociétés qui n’ont pas fait l’objet d’une taxation définitive, la part des bénéfices calculée selon l’al. 2 est réputée, durant les années de calcul 2020 à 2024, de qualité équivalente à celle des données définitives après taxation visées à l’art. 19, al. 5 et 6, dans la version du 1<sup>er</sup> janvier 2016[^73].[^74]
+<sup>2bis</sup> Pour les sociétés qui n’ont pas fait l’objet d’une taxation définitive, la part des bénéfices calculée selon l’al. 2 est réputée, durant les années de calcul 2020 à 2024, de qualité équivalente à celle des données définitives après taxation visées à l’art. 19, al. 5 et 6, dans la version du 1<sup>er</sup> janvier 2016[^74].[^75]
 
 <sup>3</sup> Lorsqu’une personne morale au bénéfice d’un statut fiscal spécial fait l’objet d’une restructuration, la pondération selon l’art. 57*b*est prise en compte proportionnellement.
 
-###### Art. 57d[^75] Détermination des facteurs zêta-1 et zêta-2
+###### Art. 57d[^76] Détermination des facteurs zêta-1 et zêta-2
 
 <sup>1</sup> Si les données de six années de calcul ne sont pas disponibles pour calculer le facteur zêta-1 conformément à l’art. 20*b*, al. 1, le facteur zêta-1 est calculé sur la base des données des années de calcul disponibles.
 
@@ -640,7 +640,7 @@ Si les facteurs zêta-1 et zêta-2 se situent, pour les années de calcul 2020 �
 - a. pour le facteur zêta-1, entre 27,3 et 37,3 %;
 - b. pour le facteur zêta-2, entre 27,5 et 37,5 %.
 
-## Section 3b[^76] Contributions complémentaires
+## Section 3b[^77] Contributions complémentaires
 
 ###### Art. 57e Base de calcul
 
@@ -660,8 +660,8 @@ Si les facteurs zêta-1 et zêta-2 se situent, pour les années de calcul 2020 �
 
 Les ordonnances suivantes sont abrogées:
 
-- 1. ordonnance du 21 décembre 1973 réglant l’échelonnement des subventions fédérales d’après la capacité financière des cantons[^77];
-- 2. ordonnance du 27 novembre 1989 réglant la péréquation financière au moyen de la quote-part cantonale au produit de l’impôt fédéral direct[^78].
+- 1. ordonnance du 21 décembre 1973 réglant l’échelonnement des subventions fédérales d’après la capacité financière des cantons[^78];
+- 2. ordonnance du 27 novembre 1989 réglant la péréquation financière au moyen de la quote-part cantonale au produit de l’impôt fédéral direct[^79].
 
 ###### Art. 59 Entrée en vigueur
 
@@ -881,7 +881,7 @@ Annexe 4
 - <sub>[Bild]</sub> Fortune nette
 - <sub>[Bild]</sub> Recettes de l’impôt sur le revenu des cantons et des communes
 - <sub>[Bild]</sub> Recettes de l’impôt à la source des cantons et des communes
-- <sub>[Bild]</sub> Part cantonale à l’impôt fédéral direct en vertu de l’art. 196, al. 1, LIFD[^79]
+- <sub>[Bild]</sub> Part cantonale à l’impôt fédéral direct en vertu de l’art. 196, al. 1, LIFD[^80]
 - <sub>[Bild]</sub> Recettes de l’impôt fédéral direct sur le revenu
 - <sub>[Bild]</sub> Revenus déterminants des personnes physiques
 - <sub>[Bild]</sub> Revenus déterminants des personnes physiques imposées à la source
@@ -986,7 +986,7 @@ Annexe 6
 
 ## 1. Définition des variables et des paramètres
 
-- π Part cantonale à l’impôt fédéral direct selon l’art. 196, al. 1, LIFD[^80]
+- π Part cantonale à l’impôt fédéral direct selon l’art. 196, al. 1, LIFD[^81]
 - TDBG Taux de l’impôt fédéral direct prélevé sur le bénéfice selon l’art. 68 LIFD
 - β* Facteur de base selon l’art. 20, al. 1
 - ω Facteur de réduction (indemnisation des cantons chargés de percevoir l’impôt fédéral direct)
@@ -1080,7 +1080,7 @@ Les facteurs zêta servent à pondérer les bénéfices des personnes morales da
 | [Bild] | Recettes de l’impôt sur le bénéfice des personnes morales des cantons et des communes (y c. part des cantons à l’impôt fédéral direct) |
 | [Bild] | Recettes de l’impôt sur le bénéfice des personnes morales des cantons et des communes (sans part des cantons à l’impôt fédéral direct) |
 | [Bild] | Recettes des impôts sur le revenu, des impôts à la source et des impôts sur la fortune des cantons et des communes (y c. part des cantons à l’impôt fédéral direct) |
-| [Bild] | Réduction dans le cadre du calcul du bénéfice imposable en vertu de l’art. 24*b* LHID[^81] du canton k |
+| [Bild] | Réduction dans le cadre du calcul du bénéfice imposable en vertu de l’art. 24*b* LHID[^82] du canton k |
 | [Bild] | Recettes de l’impôt fédéral direct sur le bénéfice des personnes morales |
 | [Bild] | Part des cantons à l’impôt fédéral direct en vertu de l’art. 196, al. 1, LIFD |
 | [Bild] | Somme des dépenses de recherche et développement au sens de l’art. 24*b*, al. 3, LHID sans les éventuelles déductions en vertu de l’art. 25*a* LHID pour les entreprises dans le canton k |
@@ -1636,10 +1636,10 @@ Annexe 17
 - – Recettes, dépenses et dettes des cantons
 - – Différences en matière de charge fiscale
 - – Quote-part de l’État et quote-part fiscale des cantons et des communes, à l’échelle nationale et internationale
-- – Allégements fiscaux au sens de la loi fédérale du 6 octobre 1995 en faveur des zones économiques en redéploiement («Lex Bonny»)[^82]
+- – Allégements fiscaux au sens de la loi fédérale du 6 octobre 1995 en faveur des zones économiques en redéploiement («Lex Bonny»)[^83]
 - – Arrivées et départs de personnes assujetties à l’échelle nationale et internationale
 - – Charge fiscale marginale effective et charge fiscale moyenne effective des cantons, en comparaison nationale et internationale
-- – Nombre de sociétés soumises à l’imposition réduite des bénéfices générés par des brevets ou des droits analogues au sens de l’art. 24*b*, al. 1, LHID[^83]
+- – Nombre de sociétés soumises à l’imposition réduite des bénéfices générés par des brevets ou des droits analogues au sens de l’art. 24*b*, al. 1, LHID[^84]
 - – Interdépendance entre la charge fiscale d’un canton et son marché immobilier
 - – Effets de décisions importantes relatives à la politique fiscale sur d’autres cantons
 - – Effets de la compensation des cas de rigueur sur les recettes fiscales standardisées des cantons
@@ -1906,8 +1906,8 @@ Annexe 20
 [^5]: Abrogé par le ch. I de l’O du 30 oct. 2013, avec effet au 1er janv. 2014 (RO 2013 3809).
 [^6]: Nouvelle teneur selon le ch. I de l’O du 4 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4753).
 [^7]: Nouvelle teneur selon le ch. I de l’O du 4 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4753).
-[^8]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3823).
-[^9]: RS 431.012.1
+[^8]: Nouvelle teneur selon l’annexe 3 ch. 9 de l’O du 30 avr. 2025 sur la statistique fédérale, en vigueur depuis le 1er juin 2025 (RO 2025 318).
+[^9]: RS 431.011
 [^10]: RS 642.11
 [^11]: Introduit par le ch. I de l’O du 4 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4753).
 [^12]: RS 642.11
@@ -1947,38 +1947,39 @@ Annexe 20
 [^46]: Abrogé par le ch. I de l’O du 4 nov. 2015, avec effet au 1er janv. 2016 (RO 2015 4753).
 [^47]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3823).
 [^48]: Nouvelle teneur selon le ch. I de l’O du 4 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4753).
-[^49]: RS 431.012.1
-[^50]: RS 831.30
-[^51]: Nouvelle teneur selon le ch. I de l’O du 4 nov. 2015, en vigueur depuis le 1er janv. 2017 (RO 2015 4753).
-[^52]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3823).
-[^53]: Nouvelle teneur selon le ch. I de l’O du 4 nov. 2015, en vigueur depuis le 1er janv. 2017 (RO 2015 4753).
-[^54]: Abrogé par le ch. I de l’O du 4 nov. 2015, avec effet au 1er janv. 2016 (RO 2015 4753).
+[^49]: RS 431.011
+[^50]: Nouvelle teneur selon l’annexe 3 ch. 9 de l’O du 30 avr. 2025 sur la statistique fédérale, en vigueur depuis le 1er juin 2025 (RO 2025 318).
+[^51]: RS 831.30
+[^52]: Nouvelle teneur selon le ch. I de l’O du 4 nov. 2015, en vigueur depuis le 1er janv. 2017 (RO 2015 4753).
+[^53]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3823).
+[^54]: Nouvelle teneur selon le ch. I de l’O du 4 nov. 2015, en vigueur depuis le 1er janv. 2017 (RO 2015 4753).
 [^55]: Abrogé par le ch. I de l’O du 4 nov. 2015, avec effet au 1er janv. 2016 (RO 2015 4753).
-[^56]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3823).
-[^57]: Introduit par le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 5823).
-[^58]: Nouvelle teneur selon le ch. I de l’O du 7 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4653).
-[^59]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3823).
+[^56]: Abrogé par le ch. I de l’O du 4 nov. 2015, avec effet au 1er janv. 2016 (RO 2015 4753).
+[^57]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3823).
+[^58]: Introduit par le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 5823).
+[^59]: Nouvelle teneur selon le ch. I de l’O du 7 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4653).
 [^60]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3823).
-[^61]: Abrogés par le ch. I de l’O du 6 nov. 2019, avec effet au 1er janv. 2020 (RO 2019 3823).
-[^62]: Abrogé par le ch. I de l’O du 4 nov. 2015, avec effet au 1er janv. 2016 (RO 2015 4753).
-[^63]: RO 2007 5765
-[^64]: RO 2007 5779
-[^65]: Introduite par le ch. I de l’O du 6 nov. 2019, en vigueur depuis le 1er janv. 2021 (RO 2019 3823).
-[^66]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3823).
-[^67]: RO 2019 2395
-[^68]: Introduite par le ch. I de l’O du 6 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3823).
-[^69]: En vigueur depuis le 1er janv. 2024 (RO 2019 3823).
-[^70]: RS 642.14
-[^71]: En vigueur depuis le 1er janv. 2024 (RO 2019 3823).
+[^61]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3823).
+[^62]: Abrogés par le ch. I de l’O du 6 nov. 2019, avec effet au 1er janv. 2020 (RO 2019 3823).
+[^63]: Abrogé par le ch. I de l’O du 4 nov. 2015, avec effet au 1er janv. 2016 (RO 2015 4753).
+[^64]: RO 2007 5765
+[^65]: RO 2007 5779
+[^66]: Introduite par le ch. I de l’O du 6 nov. 2019, en vigueur depuis le 1er janv. 2021 (RO 2019 3823).
+[^67]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3823).
+[^68]: RO 2019 2395
+[^69]: Introduite par le ch. I de l’O du 6 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3823).
+[^70]: En vigueur depuis le 1er janv. 2024 (RO 2019 3823).
+[^71]: RS 642.14
 [^72]: En vigueur depuis le 1er janv. 2024 (RO 2019 3823).
-[^73]: RO 2015 4753
-[^74]: Introduit par le ch. I de l’O du 16 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 761).
-[^75]: En vigueur depuis le 1er janv. 2024 (RO 2019 3823).
-[^76]: Introduite par le ch. I de l’O du 6 nov. 2019, en vigueur depuis le 1er janv. 2024 (RO 2019 3823).
-[^77]: [RO 1974 146]
-[^78]: [RO 1989 2470, 2002 3069]
-[^79]: RS 642.11
+[^73]: En vigueur depuis le 1er janv. 2024 (RO 2019 3823).
+[^74]: RO 2015 4753
+[^75]: Introduit par le ch. I de l’O du 16 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 761).
+[^76]: En vigueur depuis le 1er janv. 2024 (RO 2019 3823).
+[^77]: Introduite par le ch. I de l’O du 6 nov. 2019, en vigueur depuis le 1er janv. 2024 (RO 2019 3823).
+[^78]: [RO 1974 146]
+[^79]: [RO 1989 2470, 2002 3069]
 [^80]: RS 642.11
-[^81]: RS 642.14
-[^82]: [RO 1996 1918, 2001 1911, 2006 2197 annexe ch. 144 4301, 2007 681 annexe ch. I 4]. Voir actuellement la LF du 6 oct. 2006 sur la politique régionale (RS 901.0).
-[^83]: RS 642.14
+[^81]: RS 642.11
+[^82]: RS 642.14
+[^83]: [RO 1996 1918, 2001 1911, 2006 2197 annexe ch. 144 4301, 2007 681 annexe ch. I 4]. Voir actuellement la LF du 6 oct. 2006 sur la politique régionale (RS 901.0).
+[^84]: RS 642.14
