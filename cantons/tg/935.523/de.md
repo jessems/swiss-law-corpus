@@ -1,441 +1,170 @@
 ---
 jurisdiction: "TG"
 number: "935.523"
-title: "Verordnung des Regierungsrates über die Verwendung der Mittel aus dem Lotteriefonds"
+title: "Lotteriefondsverordnung"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/214115/de"
+version: "2025-06-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/935.523/versions/2898/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17581"
-format: "pdf"
+format: "lexwork"
 ---
 
 935.523
 
-Verordnung des Regierungsrates über die Verwendung der
-Mittel aus dem Lotteriefonds * (LotteriefondsV)
-vom 6. August 2002 (Stand 1. Januar 2021)
+Lotteriefondsverordnung \*
 
-§ 1
-Verwendungszweck
-1 Die Mittel aus dem Lotteriefonds werden insbesondere verwendet für: *
-1.
-kulturelle Projekte;
-2. * die Förderung von Kulturschaffenden;
-3. * die Kulturvermittlung;
-4. * Dachorganisationen im Kulturbereich;
-5. * wissenschaftliche Projekte;
-6. * gemeinnützige Projekte;
-7. * Jugendaktivitäten;
-8. * Infrastrukturen im Kulturbereich;
-9. * Anschaffungen von Kulturgütern;
-10. * die Kulturstiftung des Kantons Thurgau;
-11. * den Natur- und Heimatschutz;
-12. * humanitäre Hilfsaktionen;
-13. * die Fondsverwaltung.
-2 … *
-§ 2
-Gesuche *
-1 Gesuche um Ausrichtung von Beiträgen sind beim Kulturamt einzureichen und
-müssen mindestens Folgendes enthalten: *
-1. * Name und Wohnsitz oder Sitz des Gesuchstellers oder der Gesuchstellerin;
-2.
-Name des Projektverfassers oder der Projektverfasserin mit Werdegang;
-3. * Projektbeschrieb, der namentlich eine Umschreibung des Inhalts und Angaben
-zur Umsetzung sowie zu Mitwirkenden enthält;
-4. * ein detailliertes Budget über die zu erwartenden Ausgaben und Einnahmen;
-5. * einen Finanzierungsplan, der sich über die Deckung einer möglichen Finanzierungslücke ausspricht und insbesondere Angaben über Eigenmittel und zu
-erwartende Drittmittel enthält;
-6. * Angaben zu den Beitragsvoraussetzungen nach § 4 Abs. 2 des Gesetzes über
-den Lotterie- und Sportfonds (LSG)1).
+(LFV)
 
-1)
+vom 06.08.2002 (Stand 01.06.2025)
 
-RB 935.1
+###### § 1 Verwendungszweck
 
-* Änderungstabelle am Schluss des Erlasses
+<sup>1</sup> Die Mittel aus dem Lotteriefonds werden insbesondere verwendet für: \*
 
-1
+- 1. kulturelle Projekte
+- 2. \* die Förderung von Kulturschaffenden
+- 3. \* die Kulturvermittlung
+- 4. \* Dachorganisationen im Kulturbereich
+- 5. \* wissenschaftliche Projekte
+- 6. \* gemeinnützige Projekte
+- 7. \* Jugendaktivitäten
+- 8. \* Infrastrukturen im Kulturbereich
+- 9. \* Anschaffungen von Kulturgütern
+- 10. \* die Kulturstiftung des Kantons Thurgau
+- 11. \* den Natur- und Heimatschutz
+- 12. \* humanitäre Hilfsaktionen
+- 13. \* die Fondsverwaltung
 
-935.523
+<sup>2</sup> … \*
 
-LotteriefondsV
+###### § 2 Gesuche \*
 
-Das Kulturamt kann auf einzelne Angaben verzichten oder weitere Angaben und
-Unterlagen anfordern. *
-3 Gesuche sind vollständig und vor Start des Vorhabens einzureichen. Das Kulturamt
-kann Einreichungsfristen und die Form der Einreichung festlegen. *
-4 Auf Gesuche, die verspätet eingereicht werden, wird in der Regel nicht eingetreten. *
-2
+<sup>1</sup> Gesuche um Ausrichtung von Beiträgen sind beim Kulturamt einzureichen und müssen mindestens Folgendes enthalten: \*
 
-§ 3
-Grundsätze für die Beitragsgewährung *
-1 … *
-1bis Beiträge können ausgerichtet werden für Vorhaben: *
-1.
-die qualitativ überzeugen;
-2.
-die öffentlich zugänglich und
-3.
-nicht gewinnorientiert sind sowie
-4.
-für die angemessene Eigenleistungen erbracht und Bemühungen zur Erschliessung von Leistungen Dritter, insbesondere der Gemeinden, auf deren Gebiet
-ein Vorhaben umgesetzt wird, unternommen werden.
-2 Beiträge können an die Bedingung der finanziellen Beteiligung Dritter geknüpft
-werden. *
-3 Startbeiträge an Institutionen oder Einrichtungen können nur gewährt werden,
-wenn für die Anschlussfinanzierung ein genügender Nachweis erbracht ist.
-4 … *
-§ 4–7 *
+- 1. \* Name und Wohnsitz oder Sitz des Gesuchstellers oder der Gesuchstellerin
+- 2. Name des Projektverfassers oder der Projektverfasserin mit Werdegang
+- 3. \* Projektbeschrieb, der namentlich eine Umschreibung des Inhalts und Angaben zur Umsetzung sowie zu Mitwirkenden enthält
+- 4. \* ein detailliertes Budget über die zu erwartenden Ausgaben und Einnahmen
+- 5. \* einen Finanzierungsplan, der sich über die Deckung einer möglichen Finanzierungslücke ausspricht und insbesondere Angaben über Eigenmittel und zu erwartende Drittmittel enthält
+- 6. \* Angaben zu den Beitragsvoraussetzungen nach § 4 Abs. 2 des Gesetzes über den Lotterie- und Sportfonds (LSG)[^1]
 
-…
+<sup>2</sup> Das Kulturamt kann auf einzelne Angaben verzichten oder weitere Angaben und Unterlagen anfordern. \*
 
-§ 8*
-Zuständigkeit *
-1 Der Regierungsrat entscheidet über Beiträge gemäss § 6 Abs. 1 LSG. *
-2 Das Departement entscheidet über Beiträge bis zu einer Höhe von Fr. 20'000 und
-schliesst Leistungsvereinbarungen gemäss Kulturkonzept über beschlossene Beiträge ab. *
-3 Das Kulturamt entscheidet über Beiträge bis zu einer Höhe von Fr. 10'000. *
-§ 9
-Vollzug
-1 Der Vollzug dieser Verordnung obliegt dem Departement für Erziehung und Kultur.
-2 Das Kulturamt bearbeitet die Geschäfte des Lotteriefonds. Es kann Experten und
-Expertinnen beiziehen. *
-3 Bei Beiträgen über Fr. 200'000 ist die Stellungnahme der Kulturkommission einzuholen, soweit ihr Sachbereich betroffen ist. *
+<sup>3</sup> Gesuche sind vollständig und vor Start des Vorhabens einzureichen. Das Kulturamt kann Einreichungsfristen und die Form der Einreichung festlegen. \*
 
-2
+<sup>4</sup> Auf Gesuche, die verspätet eingereicht werden, wird in der Regel nicht eingetreten. \*
 
-LotteriefondsV
+###### § 3 Grundsätze für die Beitragsgewährung \*
 
-§ 9a *
+<sup>1</sup> … \*
 
-935.523
+<sup>1<sup>bis</sup></sup> Beiträge können ausgerichtet werden für Vorhaben, \*
 
-Publikation
+- 1. die qualitativ überzeugen,
+- 2. öffentlich zugänglich und
+- 3. nicht gewinnorientiert sind sowie
+- 4. für die angemessene Eigenleistungen erbracht und Bemühungen zur Erschliessung von Leistungen Dritter, insbesondere der Gemeinden, auf deren Gebiet ein Vorhaben umgesetzt wird, unternommen werden.
 
-Das Kulturamt legt auf seiner Webseite mindestens vierteljährlich die gesprochenen Beiträge offen und nennt Empfänger und Empfängerinnen, Vorhaben und
-Beitragshöhe.
-2 Die Empfänger und Empfängerinnen haben auf die Herkunft der Mittel öffentlich
-hinzuweisen.
-1
+<sup>2</sup> Beiträge können an die Bedingung der finanziellen Beteiligung Dritter geknüpft werden. \*
 
-§ 9b *
-Kontrolle
-1 Auf Verlangen erteilen Empfänger und Empfängerinnen dem Departement Auskunft über sämtliche Belange im Zusammenhang mit der Ausrichtung und Verwendung der Beiträge und gewähren Einblick in die entsprechenden Geschäftsunterlagen.
-§ 10 *
+<sup>3</sup> Startbeiträge an Institutionen oder Einrichtungen können nur gewährt werden, wenn für die Anschlussfinanzierung ein genügender Nachweis erbracht ist.
 
-…
+<sup>4</sup> … \*
 
-3
+###### § 4–7 \* …
 
-935.523
+###### § 8 \* Zuständigkeit \*
 
-LotteriefondsV
+<sup>1</sup> Der Regierungsrat entscheidet über Beiträge gemäss § 6 Abs. 1 LSG. \*
 
-Änderungstabelle - Nach Paragraph
-Element
-Erlass
-Erlasstitel
-§ 1 Abs. 1
-§ 1 Abs. 1, 2.
-§ 1 Abs. 1, 3.
-§ 1 Abs. 1, 4.
-§ 1 Abs. 1, 5.
-§ 1 Abs. 1, 6.
-§ 1 Abs. 1, 7.
-§ 1 Abs. 1, 8.
-§ 1 Abs. 1, 9.
-§ 1 Abs. 1, 9.
-§ 1 Abs. 1, 10.
-§ 1 Abs. 1, 11.
-§ 1 Abs. 1, 12.
-§ 1 Abs. 1, 13.
-§ 1 Abs. 2
-§2
-§ 2 Abs. 1
-§ 2 Abs. 1, 1.
-§ 2 Abs. 1, 3.
-§ 2 Abs. 1, 4.
-§ 2 Abs. 1, 5.
-§ 2 Abs. 1, 6.
-§ 2 Abs. 2
-§ 2 Abs. 3
-§ 2 Abs. 3
-§ 2 Abs. 4
-§ 2 Abs. 4
-§3
-§ 3 Abs. 1
-§ 3 Abs. 1, 4.
-§ 3 Abs. 1bis
-§ 3 Abs. 2
-§ 3 Abs. 2
-§ 3 Abs. 4
-§4
-§ 4 Abs. 1
-§5
-§6
-§7
-§8
-§8
-§ 8 Abs. 1
+<sup>2</sup> Das Departement entscheidet über Beiträge bis zu einer Höhe von Fr. 40'000 und schliesst Leistungsvereinbarungen gemäss Kulturkonzept über beschlossene Beiträge ab. \*
 
-4
+<sup>3</sup> Das Kulturamt entscheidet über Beiträge bis zu einer Höhe von Fr. 20'000. \*
 
-Beschluss
-06.08.2002
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-22.12.2003
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-20.12.2005
-08.12.2020
-20.12.2005
-08.12.2020
-08.12.2020
-08.12.2020
-20.12.2005
-08.12.2020
-20.12.2005
-08.12.2020
-08.12.2020
-08.12.2020
-22.12.2003
-08.12.2020
-08.12.2020
-08.12.2020
-20.12.2005
-08.12.2020
-13.12.2016
+###### § 9 Vollzug
 
-Inkrafttreten
-01.09.2002
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2004
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2006
-01.01.2021
-01.01.2006
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2006
-01.01.2021
-01.01.2006
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2004
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2006
-01.01.2021
-01.01.2017
+<sup>1</sup> Der Vollzug dieser Verordnung obliegt dem Departement für Erziehung und Kultur.
 
-Änderung
-Erstfassung
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-aufgehoben
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-geändert
-Titel geändert
-aufgehoben
-aufgehoben
-eingefügt
-geändert
-geändert
-aufgehoben
-aufgehoben
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-Titel geändert
-geändert
+<sup>2</sup> Das Kulturamt bearbeitet die Geschäfte des Lotteriefonds. Es kann Experten und Expertinnen beiziehen. \*
 
-Amtsblatt
+<sup>3</sup> Bei Beiträgen über Fr. 200'000 ist die Stellungnahme der Kulturkommission einzuholen, soweit ihr Sachbereich betroffen ist. \*
+
+###### § 9a \* Publikation
+
+<sup>1</sup> Das Kulturamt legt auf seiner Webseite mindestens vierteljährlich die gesprochenen Beiträge offen und nennt Empfänger und Empfängerinnen, Vorhaben und Beitragshöhe.
+
+<sup>2</sup> Die Empfänger und Empfängerinnen haben auf die Herkunft der Mittel öffentlich hinzuweisen.
+
+###### § 9b \* Kontrolle
+
+<sup>1</sup> Auf Verlangen erteilen Empfänger und Empfängerinnen dem Departement Auskunft über sämtliche Belange im Zusammenhang mit der Ausrichtung und Verwendung der Beiträge und gewähren Einblick in die entsprechenden Geschäftsunterlagen.
+
+###### § 10 \* …
+
 keine Angabe
-50/2020
-50/2020
-50/2020
-50/2020
-50/2020
-50/2020
-50/2020
-50/2020
-50/2020
-51/2003
-50/2020
-50/2020
-50/2020
-50/2020
-50/2020
-50/2020
-50/2020
-50/2020
-50/2020
-50/2020
-50/2020
-50/2020
-50/2020
-50/2020
-51/2005
-50/2020
-51/2005
-50/2020
-50/2020
-50/2020
-51/2005
-50/2020
-51/2005
-50/2020
-50/2020
-50/2020
-51/2003
-50/2020
-50/2020
-50/2020
-51/2005
-50/2020
-50/2016
 
-935.523
+# Änderungstabelle - Nach Paragraph
 
-LotteriefondsV
+| Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
+|---|---|---|---|---|
+| Erlass | 06.08.2002 | 01.09.2002 | Erstfassung | keine Angabe |
+| Erlasstitel | 08.12.2020 | 01.01.2021 | geändert | 50/2020 |
+| Erlasstitel | 08.04.2025 | 01.06.2025 | geändert | 15/2025​ |
+| § 1 Abs. 1 | 08.12.2020 | 01.01.2021 | geändert | 50/2020 |
+| § 1 Abs. 1, 2. | 08.12.2020 | 01.01.2021 | geändert | 50/2020 |
+| § 1 Abs. 1, 3. | 08.12.2020 | 01.01.2021 | geändert | 50/2020 |
+| § 1 Abs. 1, 4. | 08.12.2020 | 01.01.2021 | geändert | 50/2020 |
+| § 1 Abs. 1, 5. | 08.12.2020 | 01.01.2021 | geändert | 50/2020 |
+| § 1 Abs. 1, 6. | 08.12.2020 | 01.01.2021 | geändert | 50/2020 |
+| § 1 Abs. 1, 7. | 08.12.2020 | 01.01.2021 | geändert | 50/2020 |
+| § 1 Abs. 1, 8. | 08.12.2020 | 01.01.2021 | geändert | 50/2020 |
+| § 1 Abs. 1, 9. | 22.12.2003 | 01.01.2004 | geändert | 51/2003 |
+| § 1 Abs. 1, 9. | 08.12.2020 | 01.01.2021 | geändert | 50/2020 |
+| § 1 Abs. 1, 10. | 08.12.2020 | 01.01.2021 | eingefügt | 50/2020 |
+| § 1 Abs. 1, 11. | 08.12.2020 | 01.01.2021 | eingefügt | 50/2020 |
+| § 1 Abs. 1, 12. | 08.12.2020 | 01.01.2021 | eingefügt | 50/2020 |
+| § 1 Abs. 1, 13. | 08.12.2020 | 01.01.2021 | eingefügt | 50/2020 |
+| § 1 Abs. 2 | 08.12.2020 | 01.01.2021 | aufgehoben | 50/2020 |
+| § 2 | 08.12.2020 | 01.01.2021 | Titel geändert | 50/2020 |
+| § 2 Abs. 1 | 08.12.2020 | 01.01.2021 | geändert | 50/2020 |
+| § 2 Abs. 1, 1. | 08.12.2020 | 01.01.2021 | geändert | 50/2020 |
+| § 2 Abs. 1, 3. | 08.12.2020 | 01.01.2021 | geändert | 50/2020 |
+| § 2 Abs. 1, 4. | 08.12.2020 | 01.01.2021 | geändert | 50/2020 |
+| § 2 Abs. 1, 5. | 08.12.2020 | 01.01.2021 | geändert | 50/2020 |
+| § 2 Abs. 1, 6. | 08.12.2020 | 01.01.2021 | geändert | 50/2020 |
+| § 2 Abs. 2 | 08.12.2020 | 01.01.2021 | geändert | 50/2020 |
+| § 2 Abs. 3 | 20.12.2005 | 01.01.2006 | eingefügt | 51/2005 |
+| § 2 Abs. 3 | 08.12.2020 | 01.01.2021 | geändert | 50/2020 |
+| § 2 Abs. 4 | 20.12.2005 | 01.01.2006 | eingefügt | 51/2005 |
+| § 2 Abs. 4 | 08.12.2020 | 01.01.2021 | geändert | 50/2020 |
+| § 3 | 08.12.2020 | 01.01.2021 | Titel geändert | 50/2020 |
+| § 3 Abs. 1 | 08.12.2020 | 01.01.2021 | aufgehoben | 50/2020 |
+| § 3 Abs. 1, 4. | 20.12.2005 | 01.01.2006 | aufgehoben | 51/2005 |
+| § 3 Abs. 1<sup>bis</sup> | 08.12.2020 | 01.01.2021 | eingefügt | 50/2020 |
+| § 3 Abs. 2 | 20.12.2005 | 01.01.2006 | geändert | 51/2005 |
+| § 3 Abs. 2 | 08.12.2020 | 01.01.2021 | geändert | 50/2020 |
+| § 3 Abs. 4 | 08.12.2020 | 01.01.2021 | aufgehoben | 50/2020 |
+| § 4 | 08.12.2020 | 01.01.2021 | aufgehoben | 50/2020 |
+| § 4 Abs. 1 | 22.12.2003 | 01.01.2004 | geändert | 51/2003 |
+| § 5 | 08.12.2020 | 01.01.2021 | aufgehoben | 50/2020 |
+| § 6 | 08.12.2020 | 01.01.2021 | aufgehoben | 50/2020 |
+| § 7 | 08.12.2020 | 01.01.2021 | aufgehoben | 50/2020 |
+| § 8 | 20.12.2005 | 01.01.2006 | geändert | 51/2005 |
+| § 8 | 08.12.2020 | 01.01.2021 | Titel geändert | 50/2020 |
+| § 8 Abs. 1 | 13.12.2016 | 01.01.2017 | geändert | 50/2016 |
+| § 8 Abs. 1 | 08.12.2020 | 01.01.2021 | geändert | 50/2020 |
+| § 8 Abs. 2 | 13.12.2016 | 01.01.2017 | geändert | 50/2016 |
+| § 8 Abs. 2 | 08.12.2020 | 01.01.2021 | geändert | 50/2020 |
+| § 8 Abs. 2 | 08.04.2025 | 01.06.2025 | geändert | 15/2025​ |
+| § 8 Abs. 2, 1. | 13.12.2016 | 01.01.2017 | aufgehoben | 50/2016 |
+| § 8 Abs. 2, 2. | 13.12.2016 | 01.01.2017 | aufgehoben | 50/2016 |
+| § 8 Abs. 3 | 13.12.2016 | 01.01.2017 | geändert | 50/2016 |
+| § 8 Abs. 3 | 08.12.2020 | 01.01.2021 | geändert | 50/2020 |
+| § 8 Abs. 3 | 08.04.2025 | 01.06.2025 | geändert | 15/2025​ |
+| § 9 Abs. 2 | 08.12.2020 | 01.01.2021 | eingefügt | 50/2020 |
+| § 9 Abs. 3 | 08.12.2020 | 01.01.2021 | eingefügt | 50/2020 |
+| § 9a | 08.12.2020 | 01.01.2021 | eingefügt | 50/2020 |
+| § 9b | 08.12.2020 | 01.01.2021 | eingefügt | 50/2020 |
+| § 10 | 08.12.2020 | 01.01.2021 | aufgehoben | 50/2020 |
 
-Element
-§ 8 Abs. 1
-§ 8 Abs. 2
-§ 8 Abs. 2
-§ 8 Abs. 2, 1.
-§ 8 Abs. 2, 2.
-§ 8 Abs. 3
-§ 8 Abs. 3
-§ 9 Abs. 2
-§ 9 Abs. 3
-§ 9a
-§ 9b
-§ 10
-
-Beschluss
-08.12.2020
-13.12.2016
-08.12.2020
-13.12.2016
-13.12.2016
-13.12.2016
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-
-Inkrafttreten
-01.01.2021
-01.01.2017
-01.01.2021
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-
-Änderung
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-aufgehoben
-
-Amtsblatt
-50/2020
-50/2016
-50/2020
-50/2016
-50/2016
-50/2016
-50/2020
-50/2020
-50/2020
-50/2020
-50/2020
-50/2020
-
-5
+[^1]: RB 935.1
