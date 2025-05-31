@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/3080_3080_3080"
 title: "Ordinanza del 10 novembre 1993 sull'assicurazione militare (OAM)"
 short: "OAM"
 lang: "it"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3080_3080_3080/20250101/it/xml/fedlex-data-admin-ch-eli-cc-1993-3080_3080_3080-20250101-it-xml-3.xml"
+version: "2025-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3080_3080_3080/20250601/it/xml/fedlex-data-admin-ch-eli-cc-1993-3080_3080_3080-20250601-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sull’assicurazione militare
 
 (OAM)
 
-del 10 novembre 1993 (Stato 1° gennaio 2025)
+del 10 novembre 1993 (Stato 1° giugno 2025)
 
 Il Consiglio federale svizzero,
 
@@ -28,39 +28,36 @@ ordina:
 
 ###### Art. 1 Servizio militare e servizio di protezione civile
 
-<sup>1</sup> Compie un servizio militare obbligatorio o volontario ai sensi dell’articolo 1*a* capoverso 1 lettera a della legge, chiunque adempie gli obblighi militari conformemente alla legge militare del 3 febbraio 1995[^4] e all’ordinanza del 22 novembre 2017[^5] concernente l’obbligo di prestare servizio militare.[^6]
+<sup>1</sup> Compie un servizio militare obbligatorio o volontario ai sensi dell’articolo 1*a* capoverso 1 lettera a della legge, chiunque adempie gli obblighi militari conformemente alla legge militare del 3 febbraio 1995[^4] (LM) e all’ordinanza del 22 novembre 2017[^5] concernente l’obbligo di prestare servizio militare[^6].[^7]
 
-<sup>2</sup> ...[^7]
+<sup>2</sup> ...[^8]
 
-<sup>3</sup> Compie un servizio di protezione civile obbligatorio o volontario ai sensi dell’articolo 1*a* capoverso 1 lettera a della legge, chiunque adempie gli obblighi di protezione civile conformemente alla legge federale del 20 dicembre 2019[^8] sulla protezione della popolazione e sulla protezione civile e all’ordinanza dell’11 novembre 2020[^9] sulla protezione civile.[^10]
+<sup>3</sup> Compie un servizio di protezione civile obbligatorio o volontario ai sensi dell’articolo 1*a* capoverso 1 lettera a della legge, chiunque adempie gli obblighi di protezione civile conformemente alla legge federale del 20 dicembre 2019[^9] sulla protezione della popolazione e sulla protezione civile e all’ordinanza dell’11 novembre 2020[^10] sulla protezione civile.[^11]
 
 <sup>4</sup> Non sono considerati servizio militare o servizio di protezione civile, segnatamente, l’adempimento degli obblighi fuori servizio per la manutenzione del vestiario, dell’equipaggiamento personale e dell’armamento nonché i lavori di preparazione in vista del servizio militare o di protezione civile.
 
-###### Art. 2[^11] Membri del corpo degli istruttori dell’esercito, istruttori della protezione civile e altri membri del personale insegnante dell’esercito
+###### Art. 2[^12] Militari di professione, militari a contratto temporaneo e istruttori dell’Ufficio federale della protezione della popolazione
 
 <sup>1</sup>
 
-Sono considerati membri del corpo degli istruttori dell’esercito ai sensi dell’articolo 1*a* capoverso 1 lettera b numero 1 della legge:
+Sono considerati militari di professione ai sensi dell’articolo 1*a* capoverso 1 lettera b numero 1 della legge:
 
-- a. gli ufficiali e i sottufficiali professionisti ai sensi dell’articolo 47 della legge militare del 3 febbraio 1995[^12];
-- b. gli allievi istruttori che seguono una formazione per ufficiali o sottufficiali professionisti;
+- a. gli ufficiali di professione, i sottufficiali di professione e i soldati di professione conformemente all’articolo 47 capoverso 2 LM[^13];
+- b. gli aspiranti ufficiali e sottufficiali di professione e i candidati ufficiali e sottufficiali di professione;
 - c. gli alti ufficiali superiori che esercitano la loro funzione o il loro comando a titolo principale e che sono considerati in servizio militare permanente.
 
-<sup>2</sup>
+<sup>2</sup> Sono considerati militari a contratto temporaneo ai sensi dell’articolo 1*a* capoverso 1 lettera b numero 2 della legge gli ufficiali a contratto temporaneo, i sottufficiali a contratto temporaneo e i soldati a contratto temporaneo conformemente all’articolo 47 capoverso 3 LM.
 
-Sono considerati istruttori della protezione civile ai sensi dell’articolo 1*a* capoverso 1 lettera b numero 7 della legge:
+<sup>3</sup>
 
-- a. il capo dell’aggruppamento dell’istruzione;
-- b. i capi delle sezioni dell’istruzione, eccetto il capo della sezione della pianificazione, dei centri d’istruzione e dei mezzi d’insegnamento;
-- c. i capi istruttori;
-- d. i monitori di corso;
-- e. gli istruttori;
-- f. gli allievi istruttori;
-- g. gli impiegati della Confederazione che sono contemporaneamente istruttori.
+Sono considerati istruttori dell’Ufficio federale della protezione della popolazione ai sensi dell’articolo 1*a* capoverso 1 lettera b numero 6 della legge:
 
-<sup>3</sup> È altresì considerato al servizio della Confederazione secondo l’articolo 1*a* capoverso 1 lettera b numero 1 della legge, chiunque partecipa come quadro a scuole e corsi dell’esercito o svolge altre attività per l’esercito e a tale riguardo è vincolato alla Confederazione da rapporti di servizio di diritto pubblico (militare a contratto temporaneo).
+- a. il responsabile della divisione Protezione civile e formazione;
+- b. i responsabili delle sezioni e dei gruppi di istruzione;
+- c. gli impiegati della Confederazione che in ragione della loro funzione svolgono compiti di istruttore;
+- d. gli aspiranti istruttori.
 
-###### Art. 3[^13] Istruzione premilitare
+###### Art. 3[^14] Istruzione premilitare
 
 È considerato partecipante all’istruzione premilitare ai sensi dell’articolo 1*a* capoverso 1 lettera g numero 1 della legge, chiunque è autorizzato a partecipare ai seguenti corsi d’istruzione o corsi per monitori o vi collabora come monitore, funzionario o personale ausiliario:
 
@@ -73,13 +70,13 @@ Sono considerati istruttori della protezione civile ai sensi dell’articolo 1*a
 - g. corsi per giovani autisti;
 - h. corsi veterinari e del treno;
 - i. corsi per maniscalchi;
-- j.[^14] corsi sanitari.
+- j.[^15] corsi sanitari.
 
-###### Art. 4[^15] Esercizi di tiro fuori servizio
+###### Art. 4[^16] Esercizi di tiro fuori servizio
 
 <sup>1</sup>
 
-È considerato partecipante agli esercizi di tiro fuori servizio ai sensi dell’articolo 1*a* capoverso 1 lettera g numero 2 della legge chiunque, in qualità di persona obbligata al tiro o di persona autorizzata secondo l’ordinanza del 5 dicembre 2003[^16] sul tiro fuori del servizio, è ammesso a partecipare:
+È considerato partecipante agli esercizi di tiro fuori servizio ai sensi dell’articolo 1*a* capoverso 1 lettera g numero 2 della legge chiunque, in qualità di persona obbligata al tiro o di persona autorizzata secondo l’ordinanza del 5 dicembre 2003[^17] sul tiro fuori del servizio, è ammesso a partecipare:
 
 - a. agli esercizi federali e ai relativi esercizi preliminari;
 - b. ai corsi per monitori di tiro e ai relativi corsi di ripetizione;
@@ -98,42 +95,42 @@ Sono considerati istruttori della protezione civile ai sensi dell’articolo 1*a
 
 <sup>1</sup>
 
-È considerato partecipante a un’attività militare volontaria o sportiva militare fuori servizio ai sensi dell’articolo 1*a* capoverso 1 lettera g numero 3 della legge, segnatamente, chiunque è autorizzato, conformemente alle prescrizioni, a partecipare o collabora come monitore, funzionario o personale ausiliario a:[^17]
+È considerato partecipante a un’attività militare volontaria o sportiva militare fuori servizio ai sensi dell’articolo 1*a* capoverso 1 lettera g numero 3 della legge, segnatamente, chiunque è autorizzato, conformemente alle prescrizioni, a partecipare o collabora come monitore, funzionario o personale ausiliario a:[^18]
 
 - a. corsi fuori servizio, gare ed esercizi della truppa;
 - b. corsi, esercizi, esami e gare nazionali, regionali, cantonali e locali delle associazioni, delle società e delle organizzazioni militari;
 - c. gare militari internazionali o sportive militari in Svizzera o all’estero;
 - d. interventi di società militari nel servizio in caso di catastrofi.
 
-<sup>2</sup> Nelle manifestazioni militari o sportive militari internazionali, sono considerati partecipanti ai sensi dell’articolo 1*a* capoverso 1 lettera g numero 3 della legge solo i membri della delegazione svizzera.[^18]
+<sup>2</sup> Nelle manifestazioni militari o sportive militari internazionali, sono considerati partecipanti ai sensi dell’articolo 1*a* capoverso 1 lettera g numero 3 della legge solo i membri della delegazione svizzera.[^19]
 
-###### Art. 6 Civili in servizio o in formazione per l’esercito o per la protezione civile[^19]
+###### Art. 6 Civili in servizio o in formazione per l’esercito o per la protezione civile[^20]
 
 <sup>1</sup>
 
-È considerato civile ai sensi dell’articolo 1*a* capoverso 1 lettera g numero 4 della legge, segnatamente, chiunque partecipa a esercizi militari e a servizi d’istruzione della protezione civile:[^20]
+È considerato civile ai sensi dell’articolo 1*a* capoverso 1 lettera g numero 4 della legge, segnatamente, chiunque partecipa a esercizi militari e a servizi d’istruzione della protezione civile:[^21]
 
 - a. come volontario al servizio dell’esercito o della protezione civile (cadetto, esploratore);
-- b.[^21] come figurante negli esercizi del servizio sanitario, del servizio di protezione AC, delle truppe di salvataggio, del servizio di assistenza o della protezione civile.
+- b.[^22] come figurante negli esercizi del servizio sanitario, del servizio di protezione AC, delle truppe di salvataggio, del servizio di assistenza o della protezione civile.
 
 <sup>2</sup>
 
 È pure considerato civile ai sensi dell’articolo 1*a* capoverso 1 lettera g numero 4 della legge chiunque:
 
 - a. è designato dalle autorità cantonali e comunali per l’esecuzione della mobilitazione e di esercitazioni corrispondenti;
-- b. partecipa all’istruzione ai sensi dell’articolo 40 capoverso 1 della legge federale del 4 ottobre 2002[^22] sulla protezione della popolazione e sulla protezione civile.[^23]
+- b. partecipa all’istruzione ai sensi dell’articolo 40 capoverso 1 della legge federale del 4 ottobre 2002[^23] sulla protezione della popolazione e sulla protezione civile.[^24]
 
-###### Art. 7[^24] Azioni di mantenimento della pace e buoni uffici
+###### Art. 7[^25] Azioni di mantenimento della pace e buoni uffici
 
-È pure considerato partecipante ad azioni di mantenimento della pace e di buoni uffici della Confederazione ai sensi dell’articolo 1*a* capoverso 1 lettera l della legge chi partecipa a missioni di cui alla legge federale del 19 dicembre 2003[^25] su misure di promozione civile della pace e di rafforzamento dei diritti dell’uomo.
+È pure considerato partecipante ad azioni di mantenimento della pace e di buoni uffici della Confederazione ai sensi dell’articolo 1*a* capoverso 1 lettera l della legge chi partecipa a missioni di cui alla legge federale del 19 dicembre 2003[^26] su misure di promozione civile della pace e di rafforzamento dei diritti dell’uomo.
 
-###### Art. 7a[^26] Servizio civile
+###### Art. 7a[^27] Servizio civile
 
-<sup>1</sup> Compie un servizio civile chi presta servizio civile conformemente alla legge del 6 ottobre 1995[^27] sul servizio civile e all’ordinanza dell’11 settembre 1996[^28] sul servizio civile.
+<sup>1</sup> Compie un servizio civile chi presta servizio civile conformemente alla legge del 6 ottobre 1995[^28] sul servizio civile e all’ordinanza dell’11 settembre 1996[^29] sul servizio civile.
 
-<sup>2</sup> L’assicurazione militare esplica i suoi effetti parimenti durante un congedo e durante l’interruzione di un periodo di impiego.[^29]
+<sup>2</sup> L’assicurazione militare esplica i suoi effetti parimenti durante un congedo e durante l’interruzione di un periodo di impiego.[^30]
 
-###### Art. 8[^30] Assicurazione di base facoltativa
+###### Art. 8[^31] Assicurazione di base facoltativa
 
 <sup>1</sup> Sono considerati pensionati ai sensi dell’articolo 2 della legge gli assicurati a titolo professionale che sono pensionati regolarmente o anticipatamente.
 
@@ -141,68 +138,68 @@ Sono considerati istruttori della protezione civile ai sensi dell’articolo 1*a
 
 <sup>3</sup> Il recesso dall’assicurazione di base facoltativa è possibile in ogni momento mediante dichiarazione scritta. Il recesso può avere effetto al più presto il mese successivo alla dichiarazione. È esclusa la riammissione.
 
-###### Art. 8a[^31]
+###### Art. 8a[^32]
 
 ###### Art. 9 Sospensione dell’assicurazione
 
-La sospensione dell’assicurazione secondo l’articolo 3 capoverso 2 della legge si limita agli infortuni professionali che sono assicurati obbligatoriamente secondo la legge federale del 20 marzo 1981[^32] sull’assicurazione contro gli infortuni. L’assicurazione militare copre il percorso di andata e ritorno dal lavoro.
+La sospensione dell’assicurazione secondo l’articolo 3 capoverso 2 della legge si limita agli infortuni professionali che sono assicurati obbligatoriamente secondo la legge federale del 20 marzo 1981[^33] sull’assicurazione contro gli infortuni. L’assicurazione militare copre il percorso di andata e ritorno dal lavoro.
 
 # Sezione 2: Prestazioni assicurative
 
-###### Art. 9a[^33] Principi delle cure
+###### Art. 9a[^34] Principi delle cure
 
 <sup>1</sup> L’assicurazione militare garantisce cure sufficienti, di qualità e appropriate degli assicurati a costi il più possibile convenienti.
 
 <sup>2</sup> Le cure mediche e i mezzi ausiliari sono appropriati se sono idonei e necessari a conseguire l’obiettivo legale ragionevolmente commisurato tra costi e benefici secondo le circostanze concrete del caso specifico.
 
-###### Art. 10 Coordinamento con le prestazioni della truppa, della Sanità militare della Base logistica dell’esercito (BLEs), della protezione civile, del servizio civile e dell’ordinamento delle indennità per perdita di guadagno[^34]
+###### Art. 10 Coordinamento con le prestazioni della truppa, della Sanità militare della Base logistica dell’esercito (BLEs), della protezione civile, del servizio civile e dell’ordinamento delle indennità per perdita di guadagno[^35]
 
 <sup>1</sup> Durante il servizio militare il diritto alla cura nei confronti del servizio medico della truppa prevale sul diritto alla cura nei confronti dell’assicurazione militare.
 
-<sup>2</sup> L’assicurazione militare risarcisce le spese per cura medica prestata da personale medico civile e in stabilimenti a cui è ricorso il servizio medico della truppa, il medico responsabile della protezione civile o l’organo competente per il servizio civile, oppure in quelli a cui è ricorso direttamente l’assicurato nei casi urgenti.[^35]
+<sup>2</sup> L’assicurazione militare risarcisce le spese per cura medica prestata da personale medico civile e in stabilimenti a cui è ricorso il servizio medico della truppa, il medico responsabile della protezione civile o l’organo competente per il servizio civile, oppure in quelli a cui è ricorso direttamente l’assicurato nei casi urgenti.[^36]
 
 <sup>3</sup> L’assicurazione militare risarcisce le spese per visite di accertamento nonché per misure profilattiche durante il servizio o per accertamenti medici effettuati su richiesta di organi delle commissioni per la visita sanitaria.
 
-<sup>4</sup> Finché un militare o una persona che presta servizio di protezione civile o servizio civile ha diritto al soldo, a un importo per le piccole spese personali e a indennità secondo la legge federale del 25 settembre 1952[^36] sulle indennità di perdita di guadagno in caso di servizio militare, servizio civile o servizio di protezione civile, il diritto all’indennità giornaliera dell’assicurazione militare è sospeso.[^37] La perdita d’indennità secondo la legge federale sulle indennità di perdita di guadagno non è risarcita in caso di licenziamento anticipato dal servizio.
+<sup>4</sup> Finché un militare o una persona che presta servizio di protezione civile o servizio civile ha diritto al soldo, a un importo per le piccole spese personali e a indennità secondo la legge federale del 25 settembre 1952[^37] sulle indennità di perdita di guadagno in caso di servizio militare, servizio civile o servizio di protezione civile, il diritto all’indennità giornaliera dell’assicurazione militare è sospeso.[^38] La perdita d’indennità secondo la legge federale sulle indennità di perdita di guadagno non è risarcita in caso di licenziamento anticipato dal servizio.
 
-###### Art. 11 Ospedali, case di cura e centri d’accertamento medico[^38]
+###### Art. 11 Ospedali, stabilimenti di cura e centri di accertamento medico[^39]
 
-<sup>1</sup> Sono considerati ospedali conformemente all’articolo 22 capoverso 3 della legge gli stabilimenti svizzeri e i reparti di quelli destinati alla cura ospedaliera di affezioni o all’esecuzione ospedaliera di misure di rieducazione medica, se sono posti sotto una direzione medica permanente, dispongono del necessario personale curante specializzato e delle installazioni mediche adeguate allo scopo.[^39]
+<sup>1</sup> Sono considerati ospedali ai sensi dell’articolo 22 capoverso 2 della legge gli stabilimenti svizzeri e i reparti di tali stabilimenti destinati alla cura ospedaliera di affezioni o all’esecuzione ospedaliera di misure di rieducazione medica, se sono posti sotto una direzione medica permanente, dispongono del necessario personale curante specializzato e delle installazioni mediche adeguate allo scopo.[^40]
 
-<sup>2</sup> Sono considerate case di cura conformemente all’articolo 22 capoverso 3 della legge gli istituti destinati alla terapia successiva o alla cura in ambito ospedaliero che, posti sotto direzione medica, dispongono del necessario personale specializzato e delle installazioni adeguate allo scopo.[^40]
+<sup>2</sup> Sono considerati stabilimenti di cura ai sensi dell’articolo 22 capoverso 2 della legge gli istituti destinati alla terapia successiva o alla cura che, posti sotto direzione medica, dispongono del necessario personale specializzato e delle installazioni adeguate allo scopo.[^41]
 
-<sup>3</sup> Sono considerati stabilimenti di ricovero gli istituti pubblici o riconosciuti di utilità pubblica non compresi nei capoversi 1 e 2, che offrono ricovero, cura e assistenza agli infermi e agli anziani.
+<sup>3</sup> Sono considerati stabilimenti di ricovero gli istituti che figurano nell’elenco cantonale delle case di cura ai sensi della legge federale del 18 marzo 1994[^42] sull’assicurazione malattie (LAMal).[^43]
 
 <sup>4</sup> Sono considerati centri di accertamento medico le istituzioni come quelle dell’assicurazione per l’invalidità e dell’assicurazione obbligatoria contro gli infortuni, che effettuano l’accertamento dei provvedimenti medici e professionali necessari per il miglioramento o il mantenimento della capacità lavorativa.
 
-###### Art. 12[^41] Chiropratici, levatrici, personale paramedico e laboratori
+###### Art. 12[^44] Chiropratici, levatrici, personale paramedico, organizzazioni che impiegano personale paramedico e laboratori
 
-I chiropratici, le levatrici, le persone che dispensano cure previa prescrizione medica (personale paramedico) e i laboratori autorizzati ad esercitare per conto proprio ai sensi degli articoli 44, 45, 47–50*a*, 53 e 54 dell’ordinanza del 27 giugno 1995[^42] sull’assicurazione malattie, possono praticare anche per l’assicurazione militare. Il Dipartimento federale dell’interno (DFI[^43]) può designare altre persone come personale paramedico, che possono esercitare per l’assicurazione militare nel quadro dell’autorizzazione cantonale.
+I chiropratici, le levatrici, le persone che dispensano cure previa prescrizione medica (personale paramedico), le organizzazioni che impiegano personale paramedico e i laboratori, autorizzati a esercitare ai sensi degli articoli 44, 44*a*, 45, 45*a*, 47–50*d*, 51–52*f*, 53 e 54 dell’ordinanza del 27 giugno 1995[^45] sull’assicurazione malattie (OAMal), possono praticare anche per l’assicurazione militare. Il Dipartimento federale dell’interno (DFI) può designare altre persone come personale paramedico, che possono praticare per l’assicurazione militare nel quadro dell’autorizzazione cantonale.
 
-###### Art. 13[^44] Tariffe
+###### Art. 13[^46] Tariffe
 
 <sup>1</sup>
 
 Per l’approntamento delle tariffe sono applicabili per analogia:
 
-- a. l’articolo 43 capoversi 2 e 3 della legge federale del 18 marzo 1994[^45] sull’assicurazione malattie (LAMal);
+- a.[^47] l’articolo 43 capoversi 2 e 3 LAMal[^48];
 - b. l’articolo 49 capoversi 1 e 3–6 LAMal.
 
 <sup>2</sup> Le tariffe devono essere calcolate secondo criteri economici e occorre considerare una struttura adeguata delle tariffe. La tariffa può coprire al massimo i costi della prestazione comprovati in modo trasparente e i costi necessari per la fornitura efficiente delle prestazioni.
 
-###### Art. 13a[^46] Calcolo dei costi e registrazione delle prestazioni
+###### Art. 13a[^49] Calcolo dei costi e registrazione delle prestazioni
 
-L’ordinanza del 3 luglio 2002[^47] sul calcolo dei costi e la registrazione delle prestazioni da parte degli ospedali, delle case per partorienti e delle case di cura nell’assicurazione malattie si applica per analogia agli ospedali e alle case di cura di cui all’articolo 22 capoversi 2 e 3 della legge. Sono autorizzati a consultare i documenti le autorità della Confederazione competenti in materia, l’associazione Commissione delle tariffe mediche LAINF e i partner tariffali.
+L’ordinanza del 3 luglio 2002[^50] sul calcolo dei costi e la registrazione delle prestazioni da parte degli ospedali, delle case per partorienti e delle case di cura nell’assicurazione malattie si applica per analogia agli ospedali e agli stabilimenti di cura di cui all’articolo 22 capoverso 2 della legge. Sono autorizzati a consultare i documenti le autorità della Confederazione competenti in materia, l’associazione Commissione delle tariffe mediche LAINF e i partner tariffali.
 
-###### Art. 13b[^48] Rimunerazione delle cure ambulatoriali
+###### Art. 13b[^51] Rimunerazione delle cure ambulatoriali
 
-<sup>1</sup> Per la rimunerazione delle cure ambulatoriali l’assicurazione militare stipula con le persone che esercitano una professione medica, il personale paramedico, gli ospedali e le case di cura nonché le imprese di trasporto e di salvataggio convenzioni tariffali e di collaborazione a livello nazionale. Le tariffe per singola prestazione si basano su strutture tariffali uniformi, stabilite a livello nazionale.
+<sup>1</sup> Per la rimunerazione delle cure ambulatoriali l’assicurazione militare stipula con le persone che esercitano una professione medica, il personale paramedico, gli ospedali e gli stabilimenti di cura nonché le imprese di trasporto e di salvataggio convenzioni tariffali e di collaborazione a livello nazionale. Le tariffe per singola prestazione si basano su strutture tariffali uniformi, stabilite a livello nazionale.[^52]
 
 <sup>2</sup> Il termine per la disdetta di convezioni tariffali e di collaborazione è di almeno sei mesi.
 
-<sup>3</sup> La comunicazione dei dati secondo l’articolo 26 capoverso 3<sup>bis</sup> della legge, la trasmissione dei dati, la sicurezza e la conservazione dei dati sono retti per analogia dagli articoli 59*f*, 59*g* e 59*i* dell’ordinanza del 27 giugno 1995[^49] sull’assicurazione malattie (OAMal).[^50]
+<sup>3</sup> La comunicazione dei dati secondo l’articolo 26 capoverso 3<sup>bis</sup> della legge, la trasmissione dei dati, la sicurezza e la conservazione dei dati sono retti per analogia dagli articoli 59*f*, 59*g* e 59*i* OAMal[^53].[^54]
 
-###### Art. 13c[^51] Rimunerazione delle cure ospedaliere
+###### Art. 13c[^55] Rimunerazione delle cure ospedaliere
 
 <sup>1</sup> Per la rimunerazione delle cure ospedaliere, del vitto e dell’alloggio in sala comune di un ospedale l’assicurazione militare stipula convenzioni tariffali e di collaborazione con gli ospedali e conviene importi forfettari. Tali importi sono in funzione delle prestazioni e si basano sulle strutture uniformi, stabilite a livello nazionale. Le tariffe ospedaliere si rifanno alla rimunerazione degli ospedali che forniscono le prestazioni nella qualità necessaria, in modo efficiente e vantaggioso.
 
@@ -214,19 +211,21 @@ L’ordinanza del 3 luglio 2002[^47] sul calcolo dei costi e la registrazione de
 
 ###### Art. 14 Coordinamento delle tariffe
 
-<sup>1</sup> ...[^52]
+<sup>1</sup> ...[^56]
 
-<sup>2</sup> L’assicurazione militare risarcisce i medicamenti, le specialità farmaceutiche e le analisi di laboratorio secondo gli elenchi redatti sulla base dell’articolo 52 capoverso 1 della legge federale del 18 marzo 1994[^53] sull’assicurazione malattie.[^54]
+<sup>2</sup> L’assicurazione militare risarcisce i medicamenti, le specialità farmaceutiche e le analisi di laboratorio secondo gli elenchi redatti sulla base dell’articolo 52 capoverso 1 LAMal.[^57]
 
 <sup>3</sup> Il DFI può fissare una tariffa per il risarcimento dei mezzi e degli apparecchi che servono alla guarigione.
 
-<sup>4</sup> Gli assicurati che si recano in un ospedale senza convenzione sulle tariffe ricevono rimborsi equivalenti a quelli che sarebbero versati per un ospedale equiparabile sottoposto a una convenzione tariffale. Sono fatti salvi i casi urgenti.[^55]
+<sup>4</sup> Se l’assicurato si reca per motivi di ordine medico in un ospedale non sottoposto a una convenzione tariffale e di collaborazione secondo l’articolo 13*c* capoverso 1, l’assicurazione militare assume le spese che avrebbe dovuto rimborsare per le cure nella sala comune di un ospedale equiparabile sottoposto a una convenzione tariffale e di collaborazione. L’ospedale ha diritto solo al rimborso di queste spese.[^58]
+
+<sup>5</sup> Sono considerati motivi di ordine medico secondo il capoverso 4 i casi urgenti e quelli in cui le prestazioni necessarie non sono dispensate in alcun ospedale convenzionato.[^59]
 
 ###### Art. 15 Importo massimo del guadagno annuo assicurato in caso di indennità giornaliera e in caso di rendita di invalidità
 
-<sup>1</sup> L’importo massimo del guadagno annuo assicurato secondo l’articolo 28 capoverso 4 della legge necessario per determinare l’indennità giornaliera e, secondo l’articolo 40 capoverso 3 della legge, per determinare la rendita d’invalidità ammonta a 163 722 franchi.[^56]
+<sup>1</sup> L’importo massimo del guadagno annuo assicurato secondo l’articolo 28 capoverso 4 della legge necessario per determinare l’indennità giornaliera e, secondo l’articolo 40 capoverso 3 della legge, per determinare la rendita d’invalidità ammonta a 163 722 franchi.[^60]
 
-<sup>2</sup> Il guadagno il cui importo supera il guadagno massimo assicurato non è preso in considerazione. È fatta salva la determinazione del grado dell’incapacità al lavoro secondo l’articolo 28 capoverso 3 della legge o del grado d’invalidità secondo l’articolo 16 LPGA.[^57]
+<sup>2</sup> Il guadagno il cui importo supera il guadagno massimo assicurato non è preso in considerazione. È fatta salva la determinazione del grado dell’incapacità al lavoro secondo l’articolo 28 capoverso 3 della legge o del grado d’invalidità secondo l’articolo 16 LPGA.[^61]
 
 ###### Art. 16 Guadagno assicurato in caso d’indennità giornaliera
 
@@ -236,7 +235,7 @@ L’ordinanza del 3 luglio 2002[^47] sul calcolo dei costi e la registrazione de
 
 <sup>3</sup> È considerato guadagno assicurato per gli indipendenti il reddito netto aziendale, che nella contabilità commerciale risulta dal bilancio di esercizio e negli altri casi dal reddito lordo detratti i costi di produzione e, se del caso, gli ammortamenti, le perdite e le riserve. Se il reddito netto, segnatamente nella fase di costituzione dell’impresa, è eccessivamente basso, è considerato guadagno assicurato il valore obiettivo della prestazione di lavoro prodotta per l’impresa dall’assicurato.
 
-<sup>4</sup> Fatta eccezione per gli assegni familiari secondo la legge del 24 marzo 2006[^58] sugli assegni familiari le indennità supplementari regolari come quelle per ore supplementari, lavoro domenicale, notturno o a turni, l’indennità supplementare di rischio e l’indennità di residenza sono considerate. I redditi in natura e i costi sono valutati secondo i prontuari valevoli in materia fiscale.[^59]
+<sup>4</sup> Fatta eccezione per gli assegni familiari secondo la legge del 24 marzo 2006[^62] sugli assegni familiari le indennità supplementari regolari come quelle per ore supplementari, lavoro domenicale, notturno o a turni, l’indennità supplementare di rischio e l’indennità di residenza sono considerate. I redditi in natura e i costi sono valutati secondo i prontuari valevoli in materia fiscale.[^63]
 
 <sup>5</sup> È considerato guadagno assicurato per le persone che sono a casa, i figli che collaborano all’economia domestica o nell’impresa familiare senza un salario normale, il salario che dovrebbe essere pagato a un lavoratore estraneo per la stessa attività in seno alla famiglia in questione.
 
@@ -252,37 +251,37 @@ L’indennità giornaliera è versata per tutti i giorni dell’anno, inclusi la
 
 ###### Art. 19 Contributi dei dipendenti alle assicurazioni sociali
 
-<sup>1</sup> Il datore di lavoro, se versa all’assicurato l’indennità giornaliera o la compensa nel salario, deve includerla nel conteggio per la competente Cassa di compensazione, come se fosse un elemento del salario determinante secondo l’AVS. L’assicurazione militare risarcisce al datore di lavoro, insieme all’indennità giornaliera, i contributi del datore di lavoro e del lavoratore inerenti a quest’ultima per l’AVS, l’assicurazione per l’invalidità, l’ordinamento delle indennità di perdita di guadagno e l’assicurazione contro la disoccupazione.[^60]
+<sup>1</sup> Il datore di lavoro, se versa all’assicurato l’indennità giornaliera o la compensa nel salario, deve includerla nel conteggio per la competente Cassa di compensazione, come se fosse un elemento del salario determinante secondo l’AVS. L’assicurazione militare risarcisce al datore di lavoro, insieme all’indennità giornaliera, i contributi del datore di lavoro e del lavoratore inerenti a quest’ultima per l’AVS, l’assicurazione per l’invalidità, l’ordinamento delle indennità di perdita di guadagno e l’assicurazione contro la disoccupazione.[^64]
 
-<sup>2</sup> Se, in via eccezionale, l’indennità giornaliera è versata direttamente all’assicurato, l’assicurazione militare versa i contributi del datore di lavoro e del lavoratore alla Cassa federale di compensazione e li conteggia con quest’ultima.[^61]
+<sup>2</sup> Se, in via eccezionale, l’indennità giornaliera è versata direttamente all’assicurato, l’assicurazione militare versa i contributi del datore di lavoro e del lavoratore alla Cassa federale di compensazione e li conteggia con quest’ultima.[^65]
 
-<sup>3</sup> L’articolo 6<sup>quater</sup> dell’ordinanza del 31 ottobre 1947[^62] sull’assicurazione per la vecchiaia e per i superstiti (OAVS) concernente i contributi dovuti dagli assicurati esercitanti un’attività lucrativa dopo il raggiungimento dell’età di riferimento secondo l’articolo 21 capoverso 1 della legge federale del 20 dicembre 1946[^63] sull’assicurazione per la vecchiaia e per i superstiti (LAVS) e l’articolo 34*d* OAVS concernente il salario di poco conto non sono applicabili.[^64]
+<sup>3</sup> L’articolo 6<sup>quater</sup> dell’ordinanza del 31 ottobre 1947[^66] sull’assicurazione per la vecchiaia e per i superstiti (OAVS) concernente i contributi dovuti dagli assicurati esercitanti un’attività lucrativa dopo il raggiungimento dell’età di riferimento secondo l’articolo 21 capoverso 1 della legge federale del 20 dicembre 1946[^67] sull’assicurazione per la vecchiaia e per i superstiti (LAVS) e l’articolo 34*d* OAVS concernente il salario di poco conto non sono applicabili.[^68]
 
 ###### Art. 20 Contributi alle assicurazioni sociali per gli indipendenti e le persone senza attività lucrativa
 
-<sup>1</sup> I contributi del datore di lavoro e del lavoratore dovuti all’AVS, all’assicurazione per l’invalidità e all’ordinamento dell’indennità di perdita di guadagno per un lavoratore indipendente o una persona che non esercita un’attività lucrativa sono calcolati al tasso valevole per i salariati. L’assicurazione militare versa tali contributi alla Cassa federale di compensazione e li conteggia con quest’ultima.[^65]
+<sup>1</sup> I contributi del datore di lavoro e del lavoratore dovuti all’AVS, all’assicurazione per l’invalidità e all’ordinamento dell’indennità di perdita di guadagno per un lavoratore indipendente o una persona che non esercita un’attività lucrativa sono calcolati al tasso valevole per i salariati. L’assicurazione militare versa tali contributi alla Cassa federale di compensazione e li conteggia con quest’ultima.[^69]
 
-<sup>2</sup> L’articolo 6<sup>quater</sup> OAVS[^66] concernente i contributi dovuti dagli assicurati esercitanti un’attività lucrativa dopo il raggiungimento dell’età di riferimento secondo l’articolo 21 capoverso 1 LAVS[^67] e l’articolo 19 OAVS concernente il reddito di poco conto proveniente da attività indipendenti esercitate a titolo accessorio non sono applicabili.[^68]
+<sup>2</sup> L’articolo 6<sup>quater</sup> OAVS[^70] concernente i contributi dovuti dagli assicurati esercitanti un’attività lucrativa dopo il raggiungimento dell’età di riferimento secondo l’articolo 21 capoverso 1 LAVS[^71] e l’articolo 19 OAVS concernente il reddito di poco conto proveniente da attività indipendenti esercitate a titolo accessorio non sono applicabili.[^72]
 
 ###### Art. 21 Deduzioni in caso di spese di vitto e alloggio a carico dell’assicurazione militare
 
 <sup>1</sup>
 
-La deduzione in caso di ricovero temporaneo in uno stabilimento ospedaliero, in un centro di accertamento medico o in centri di integrazione (esclusi il giorno d’entrata e d’uscita) ammonta, per giorno di soggiorno, al:
+La deduzione in caso di ricovero temporaneo in un ospedale, in un centro di accertamento medico o in istituzioni d’integrazione, esclusi il giorno d’entrata e d’uscita, ammonta, per giorno di soggiorno, al:[^73]
 
 - a. 20 per cento dell’indennità giornaliera o della rendita integrale d’invalidità, ma al massimo 20 franchi per persone sole senza obblighi di sostentamento o di assistenza;
 - b. 10 per cento dell’indennità giornaliera o della rendita integrale d’invalidità, ma al massimo 10 franchi per i coniugati e per le persone sole con obblighi di sostentamento o di assistenza.
 
 <sup>2</sup>
 
-La deduzione in caso di ricovero prolungato in uno stabilimento ospedaliero, in una clinica psichiatrica, in una casa per anziani e di cura o in un istituto analogo ammonta, per giorno di soggiorno, al:
+La deduzione in caso di ricovero prolungato in un ospedale, in una clinica psichiatrica, in una casa per anziani e di cura o in un istituto analogo ammonta, per giorno di soggiorno, al:[^74]
 
 - a. 40 per cento dell’indennità giornaliera o della rendita integrale d’invalidità, ma al massimo 40 franchi per le persone sole senza obblighi di sostentamento o di assistenza;
 - b. 30 per cento dell’indennità giornaliera o della rendita integrale d’invalidità, ma al massimo 30 franchi per i coniugati e le persone sole con obblighi di sostentamento o di assistenza.
 
 <sup>3</sup> Per i coniugati o le persone sole, che devono provvedere a ragazzi minorenni o in formazione, non viene effettuata nessuna deduzione.
 
-###### Art. 22[^69] Consultazione delle istituzioni d’integrazione dell’assicurazione per l’invalidità
+###### Art. 22[^75] Consultazione delle istituzioni d’integrazione dell’assicurazione per l’invalidità
 
 L’assicurazione militare è autorizzata a interpellare gli uffici cantonali e comuni dell’assicurazione per l’invalidità come pure i loro centri di accertamento medico e professionale per accertare la capacità d’integrazione nonché per eseguire e coordinare i provvedimenti d’integrazione professionale.
 
@@ -290,11 +289,11 @@ L’assicurazione militare è autorizzata a interpellare gli uffici cantonali e 
 
 <sup>1</sup> Le rendite d’invalidità sono assegnate per un tempo determinato qualora il grado dell’invalidità non possa essere valutato in modo attendibile e permanente a causa dell’instabilità dell’affezione o delle condizioni di lavoro.
 
-<sup>2</sup> Se la rendita insorge dopo che l’assicurato ha raggiunto l’età di riferimento secondo l’articolo 21 capoverso 1 LAVS[^70], l’assegnazione di una rendita a tempo indeterminato è esclusa.[^71]
+<sup>2</sup> Se la rendita insorge dopo che l’assicurato ha raggiunto l’età di riferimento secondo l’articolo 21 capoverso 1 LAVS[^76], l’assegnazione di una rendita a tempo indeterminato è esclusa.[^77]
 
 ###### Art. 24 Adeguamento delle rendite all’evoluzione dei prezzi e dei salari
 
-<sup>1</sup> L’anno in cui le rendite sono state assegnate per l’ultima volta con decisione scondo l’articolo 49 LPGA (anno determinante) è determinante per l’adeguamento delle rendite all’evoluzione dei prezzi e dei salari ai sensi dell’articolo 43 della legge.[^72]
+<sup>1</sup> L’anno in cui le rendite sono state assegnate per l’ultima volta con decisione scondo l’articolo 49 LPGA (anno determinante) è determinante per l’adeguamento delle rendite all’evoluzione dei prezzi e dei salari ai sensi dell’articolo 43 della legge.[^78]
 
 <sup>2</sup> Le rendite sono adeguate in funzione dell’evoluzione percentuale dell’indice dei salari nominali e dell’indice nazionale dei prezzi al consumo per i beneficiari di una rendita secondo l’anno determinante.
 
@@ -306,11 +305,11 @@ L’assicurazione militare è autorizzata a interpellare gli uffici cantonali e 
 
 <sup>6</sup> Il nuovo importo massimo del guadagno annuo assicurato va tutt’al più considerato per tutte le rendite.
 
-<sup>7</sup> La comunicazione dell’adeguamento delle rendite avviene con una procedura semplificata secondo l’articolo 51 LPGA.[^73]
+<sup>7</sup> La comunicazione dell’adeguamento delle rendite avviene con una procedura semplificata secondo l’articolo 51 LPGA.[^79]
 
 ###### Art. 25 Determinazione di rendite per menomazione dell’integrità
 
-<sup>1</sup> Vi è una rilevante menomazione dell’integrità fisica, psichica o mentale ai sensi dell’articolo 48 capoverso 1 della legge qualora essa corrisponda almeno a un ventesimo della perdita totale di una funzione vitale quale l’udito o la vista.[^74]
+<sup>1</sup> Vi è una rilevante menomazione dell’integrità fisica, psichica o mentale ai sensi dell’articolo 48 capoverso 1 della legge qualora essa corrisponda almeno a un ventesimo della perdita totale di una funzione vitale quale l’udito o la vista.[^80]
 
 <sup>2</sup> L’importo minimo per una rendita per menomazione dell’integrità ammonta al 2,5 per cento dell’importo annuo che serve da base per il calcolo delle rendite giusta l’articolo 49 capoverso 4 della legge. Le rendite per menomazione dell’integrità assegnate in caso di menomazioni di singole funzioni vitali sono fissate secondo la gravità della menomazione dell’integrità, in graduazioni di 2,5 per cento tra il 2,5 e il 50 per cento dell’importo annuo che serve da base per il calcolo delle rendite.
 
@@ -318,7 +317,7 @@ L’assicurazione militare è autorizzata a interpellare gli uffici cantonali e 
 
 ###### Art. 26 Importo annuo delle rendite e valore annuo della rendita
 
-<sup>1</sup> L’importo annuo che serve da base per il calcolo delle rendite per menomazione dell’integrità ammonta a 21 961 franchi. La rendita annua risulta dall’importo annuo che serve da base per il calcolo delle rendite, dalla percentuale della menomazione dell’integrità e dalla percentuale della responsabilità della Confederazione.[^75]
+<sup>1</sup> L’importo annuo che serve da base per il calcolo delle rendite per menomazione dell’integrità ammonta a 21 961 franchi. La rendita annua risulta dall’importo annuo che serve da base per il calcolo delle rendite, dalla percentuale della menomazione dell’integrità e dalla percentuale della responsabilità della Confederazione.[^81]
 
 <sup>2</sup> L’adeguamento dell’importo annuo che serve da base per il calcolo delle rendite per menomazione dell’integrità secondo l’articolo 49 capoverso 4 della legge avviene ogni volta simultaneamente all’adeguamento delle rendite secondo l’articolo 43 della legge.
 
@@ -328,17 +327,17 @@ Il valore attuale della rendita viene calcolato fondandosi sull’importo annuo 
 
 ###### Art. 28 Visita medica prima del reclutamento
 
-<sup>1</sup> Gli organi militari competenti rendono attenti i reclutandi al momento dell’informazione preliminare o alla giornata informativa che, prima delle giornate di reclutamento, possono sottoporsi a una visita medica a carico dell’assicurazione militare ai sensi dell’articolo 63 della legge.[^76]
+<sup>1</sup> Gli organi militari competenti rendono attenti i reclutandi al momento dell’informazione preliminare o alla giornata informativa che, prima delle giornate di reclutamento, possono sottoporsi a una visita medica a carico dell’assicurazione militare ai sensi dell’articolo 63 della legge.[^82]
 
-<sup>2</sup> Chiunque desidera sottoporsi a una tale visita deve inviare una domanda scritta alla Sanità militare della BLEs.[^77]
+<sup>2</sup> Chiunque desidera sottoporsi a una tale visita deve inviare una domanda scritta alla Sanità militare della BLEs.[^83]
 
-<sup>3</sup> La Sanità militare della BLEs decide in merito alla domanda e determina tipo ed entità della visita medica.[^78]
+<sup>3</sup> La Sanità militare della BLEs decide in merito alla domanda e determina tipo ed entità della visita medica.[^84]
 
-# Sezione 2a:[^79] Premi degli assicurati a titolo professionale e degli assicurati dell’assicurazione di base facoltativa
+# Sezione 2a:[^85] Premi degli assicurati a titolo professionale e degli assicurati dell’assicurazione di base facoltativa
 
 ###### Art. 28a Premio per prestazioni in caso di malattia
 
-<sup>1</sup> Il premio mensile per le prestazioni in caso di malattia ammonta a 450 franchi.[^80]
+<sup>1</sup> Il premio mensile per le prestazioni in caso di malattia ammonta a 450 franchi.[^86]
 
 <sup>2</sup>
 
@@ -348,11 +347,11 @@ Per gli assicurati a titolo professionale, il cui stipendio rientra in una delle
 - b. se il loro stipendio supera l’importo massimo secondo la lettera a ed è pari o inferiore all’importo massimo previsto nella classe di stipendio 13: del 27 per cento;
 - c. se il loro stipendio supera l’importo massimo secondo la lettera b ed è pari o inferiore all’importo massimo previsto nella classe di stipendio 16: del 12 per cento.
 
-<sup>3</sup> Determinante per la riduzione è lo stipendio di cui all’articolo 36 dell’ordinanza del 3 luglio 2001[^81] sul personale federale (OPers) comprese le indennità di funzione, le indennità speciali e le indennità in funzione del mercato del lavoro di cui agli articoli 46, 48 e 50 OPers.
+<sup>3</sup> Determinante per la riduzione è lo stipendio di cui all’articolo 36 dell’ordinanza del 3 luglio 2001[^87] sul personale federale (OPers) comprese le indennità di funzione, le indennità speciali e le indennità in funzione del mercato del lavoro di cui agli articoli 46, 48 e 50 OPers.
 
 <sup>4</sup> La parte dei premi relativa al rischio di malattia degli assicurati a titolo professionale impiegati a tempo parziale è uguale a quella dovuta con un impiego a tempo pieno.
 
-###### Art. 28b[^82] Premio per prestazioni in caso di infortunio per gli assicurati dell’assicurazione di base facoltativa
+###### Art. 28b[^88] Premio per prestazioni in caso di infortunio per gli assicurati dell’assicurazione di base facoltativa
 
 Per gli assicurati dell’assicurazione di base facoltativa (assicurati a titolo facoltativo), il supplemento al premio per le prestazioni in caso di malattia previsto per le prestazioni in caso di infortunio ammonta a 61 franchi al mese.
 
@@ -393,7 +392,7 @@ Il riepilogo commentato contiene anche una valutazione riguardante:
 
 # Sezione 3: Rapporti con terzi
 
-###### Art. 29[^83] Coordinamento in generale
+###### Art. 29[^89] Coordinamento in generale
 
 <sup>1</sup> Nel calcolo del sovraindennizzo secondo l’articolo 69 LPGA occorre tener conto delle spese supplementari provocate all’assicurato dall’evento assicurato e di eventuali diminuzioni di reddito subite dai suoi congiunti, nella misura in cui tali spese e perdite non siano coperte da altre prestazioni dell’assicurazione militare.
 
@@ -405,7 +404,7 @@ In caso di modificazione della composizione del concorso delle prestazioni in se
 
 ###### Art. 31 Coordinamento con l’assicurazione contro gli infortuni
 
-<sup>1</sup> È tenuto direttamente alle prestazioni, secondo l’articolo 76 della legge, l’assicuratore che deve accordare prestazioni a causa dell’effettivo aggravamento dell’affezione.[^84]
+<sup>1</sup> È tenuto direttamente alle prestazioni, secondo l’articolo 76 della legge, l’assicuratore che deve accordare prestazioni a causa dell’effettivo aggravamento dell’affezione.[^90]
 
 <sup>2</sup> Finché è tenuto a versare prestazioni per l’effettivo aggravamento dell’affezione, l’assicuratore deve pure accordare prestazioni per le conseguenze tardive e le ricadute di un infortunio anteriore. Le prestazioni saranno in seguito accordate dall’assicuratore tenuto alle prestazioni per l’infortunio anteriore.
 
@@ -415,15 +414,15 @@ In caso di modificazione della composizione del concorso delle prestazioni in se
 
 <sup>5</sup> Se il diritto alla rendita sussiste sia nei confronti dell’assicurazione contro gli infortuni sia dell’assicurazione militare, l’assicuratore contro gli infortuni comunica all’assicurazione militare l’ammontare della propria rendita o della rendita suppletiva. Ambedue gli assicuratori determinano la loro rendita secondo le rispettive disposizioni legali in vigore.
 
-<sup>6</sup> ...[^85]
+<sup>6</sup> ...[^91]
 
-###### Art. 32[^86] Computo di prestazioni dell’AVS, dell’AI e dell’assicurazione contro gli infortuni
+###### Art. 32[^92] Computo di prestazioni dell’AVS, dell’AI e dell’assicurazione contro gli infortuni
 
 <sup>1</sup>
 
-In caso di concorso di prestazioni dell’assicurazione militare con quelle dell’assicurazione per la vecchiaia e i superstiti, dell’assicurazione per l’invalidità e dell’assicurazione contro gli infortuni, fatti salvi i capoversi 2 e 3 sono computate integralmente:[^87]
+In caso di concorso di prestazioni dell’assicurazione militare con quelle dell’assicurazione per la vecchiaia e i superstiti, dell’assicurazione per l’invalidità e dell’assicurazione contro gli infortuni, fatti salvi i capoversi 2 e 3 sono computate integralmente:[^93]
 
-- a.[^88] le rendite dell’assicurazione per la vecchiaia e i superstiti e dell’assicurazione per l’invalidità e quelle dell’assicurazione contro gli infortuni che concorrono con le rendite dell’assicurazione militare; le rendite vedovili e per orfani sono cumulate;
+- a.[^94] le rendite dell’assicurazione per la vecchiaia e i superstiti e dell’assicurazione per l’invalidità e quelle dell’assicurazione contro gli infortuni che concorrono con le rendite dell’assicurazione militare; le rendite vedovili e per orfani sono cumulate;
 - b. le indennità di rincaro;
 - c. i redditi di un’attività lucrativa che il beneficiario di una rendita dell’assicurazione militare e dell’assicurazione per l’invalidità o dell’assicurazione contro gli infortuni riscuote o potrebbe ancora riscuotere in virtù della sua capacità parziale di guadagno.
 
@@ -431,9 +430,9 @@ In caso di concorso di prestazioni dell’assicurazione militare con quelle dell
 
 <sup>3</sup> Le disposizioni sulla riduzione delle rendite sono applicabili per analogia anche all’indennità giornaliera.
 
-# Sezione 4: Procedura amministrativa e contenzioso[^89]
+# Sezione 4: Procedura amministrativa e contenzioso[^95]
 
-###### Art. 32a[^90] Preavviso
+###### Art. 32a[^96] Preavviso
 
 L’assicurazione militare può comunicare per scritto il risultato dell’accertamento al richiedente prima della notificazione della decisione e impartirgli un termine per fare osservazioni, consultare gli atti o chiedere un chiarimento complementare.
 
@@ -441,65 +440,65 @@ L’assicurazione militare può comunicare per scritto il risultato dell’accer
 
 <sup>1</sup>
 
-Il diritto al patrocinio gratuito sussiste se sono adempiute le seguenti condizioni:[^91]
+Il diritto al patrocinio gratuito sussiste se sono adempiute le seguenti condizioni:[^97]
 
 - a. il richiedente deve essere nel bisogno e non cognito del diritto;
 - b. le richieste non devono sembrare temerarie e
 - c. l’evento assicurato deve avere una portata rilevante per il richiedente e concernere questioni di diritto o di fatto difficili.
 
-<sup>1bis</sup> Se l’assicurazione militare emana un preavviso ai sensi dell’articolo 32*a*, il diritto al patrocinio gratuito sussiste a partire dalla notificazione del preavviso.[^92]
+<sup>1bis</sup> Se l’assicurazione militare emana un preavviso ai sensi dell’articolo 32*a*, il diritto al patrocinio gratuito sussiste a partire dalla notificazione del preavviso.[^98]
 
 <sup>2</sup> L’assicurazione militare decide in merito alle domande di patrocinio gratuito mediante decisione incidentale.
 
 <sup>3</sup> Se la domanda è accolta, l’assicurato può scegliere liberamente il patrocinatore. Se non ne fa uso, l’assicurazione militare attribuisce il mandato a un avvocato di sua scelta.
 
-<sup>4</sup> ...[^93]
+<sup>4</sup> ...[^99]
 
-###### Art. 34[^94] Ricorso interposto dall’UFSP
+###### Art. 34[^100] Ricorso interposto dall’UFSP
 
-<sup>1</sup> I tribunali arbitrali cantonali di cui all’articolo 27 della legge e i tribunali cantonali delle assicurazioni di cui all’articolo 57 LPGA comunicano le loro decisioni all’UFSP.[^95]
+<sup>1</sup> I tribunali arbitrali cantonali di cui all’articolo 27 della legge e i tribunali cantonali delle assicurazioni di cui all’articolo 57 LPGA comunicano le loro decisioni all’UFSP.[^101]
 
 <sup>2</sup> L’UFSP è legittimato a impugnare tali decisioni davanti al Tribunale federale.
 
-# Sezione 4a:[^96] Comunicazione di dati
+# Sezione 4a:[^102] Comunicazione di dati
 
 ###### Art. 34a Spese di comunicazione e di pubblicazione dei dati
 
-<sup>1</sup> Nei casi di cui all’articolo 95*a* capoverso 6 della legge, è riscosso un emolumento se la comunicazione dei dati richiede numerose copie o altre riproduzioni o ricerche particolari. L’importo di questo emolumento corrisponde a quelli fissati negli articoli 14 e 16 dell’ordinanza del 10 settembre 1969[^97] sulle tasse e spese nella procedura amministrativa.
+<sup>1</sup> Nei casi di cui all’articolo 95*a* capoverso 6 della legge, è riscosso un emolumento se la comunicazione dei dati richiede numerose copie o altre riproduzioni o ricerche particolari. L’importo di questo emolumento corrisponde a quelli fissati negli articoli 14 e 16 dell’ordinanza del 10 settembre 1969[^103] sulle tasse e spese nella procedura amministrativa.
 
 <sup>2</sup> Per le pubblicazioni di cui all’articolo 95*a* capoverso 4 della legge è riscosso un emolumento a copertura delle spese.
 
 <sup>3</sup> L’emolumento può essere ridotto o condonato se l’assoggettato è indigente o per altri motivi giustificati.
 
-###### Art. 34b[^98]
+###### Art. 34b[^104]
 
-###### Art. 35[^99]
+###### Art. 35[^105]
 
-# Sezione 5:[^100] Gestione dell’assicurazione militare[^101]
+# Sezione 5:[^106] Gestione dell’assicurazione militare[^107]
 
-###### Art. 35a[^102]
+###### Art. 35a[^108]
 
 <sup>1</sup> L’Istituto nazionale svizzero di assicurazione contro gli infortuni (INSAI) gestisce l’assicurazione militare come assicurazione sociale specifica conformemente all’accordo concluso tra l’INSAI e la Confederazione.
 
 <sup>2</sup> Nell’ambito dell’accordo l’INSAI stabilisce l’organizzazione e lo statuto del personale.
 
-<sup>3</sup> In caso di richieste di risarcimento per affezioni di civili che, secondo la legge militare del 3 febbraio 1995[^103], sono a carico della Confederazione, l’assicurazione militare chiarisce i fatti per il Centro danni del Dipartimento federale della difesa, della protezione della popolazione e dello sport e, eventualmente, effettua una valutazione medica.
+<sup>3</sup> In caso di richieste di risarcimento per affezioni di civili che, secondo la legge militare del 3 febbraio 1995[^109], sono a carico della Confederazione, l’assicurazione militare chiarisce i fatti per il Centro danni del Dipartimento federale della difesa, della protezione della popolazione e dello sport e, eventualmente, effettua una valutazione medica.
 
-###### Art. 35b[^104]
+###### Art. 35b[^110]
 
-# Sezione 6:[^105] Disposizioni finali
+# Sezione 6:[^111] Disposizioni finali
 
 ###### Art. 36 Abrogazione del diritto vigente
 
-L’ordinanza del 20 marzo 1964[^106] sull’assicurazione militare e il decreto federale dell’8 maggio 1968[^107] che mette i civili al beneficio dell’assicurazione militare sono abrogati.
+L’ordinanza del 20 marzo 1964[^112] sull’assicurazione militare e il decreto federale dell’8 maggio 1968[^113] che mette i civili al beneficio dell’assicurazione militare sono abrogati.
 
-###### Art. 37[^108]
+###### Art. 37[^114]
 
-###### Art. 38[^109]
+###### Art. 38[^115]
 
-###### Art. 38a[^110] Disposizione transitoria della modifica del 30 agosto 2023
+###### Art. 38a[^116] Disposizione transitoria della modifica del 30 agosto 2023
 
-Se la rendita insorge dopo che l’assicurata ha raggiunto l’età di riferimento stabilita alla lettera a delle disposizioni transitorie della modifica del 17 dicembre 2021[^111] della LAVS[^112], l’assegnazione di una rendita a tempo indeterminato è esclusa.
+Se la rendita insorge dopo che l’assicurata ha raggiunto l’età di riferimento stabilita alla lettera a delle disposizioni transitorie della modifica del 17 dicembre 2021[^117] della LAVS[^118], l’assegnazione di una rendita a tempo indeterminato è esclusa.
 
 ###### Art. 39 Entrata in vigore
 
@@ -511,109 +510,115 @@ La presente ordinanza entra in vigore il 1° gennaio 1994.
 [^4]: RS 510.10
 [^5]: RS 512.21
 [^6]: Nuovo testo giusta l’all. 7 cifra II n. 8 dell’O del 22 nov. 2017 concernente l’obbligo di prestare servizio militare, in vigore dal 1° gen. 2018 (RU 2017 7405).
-[^7]: Abrogato dalla cifra I dell’O del 19 nov. 1997, con effetto dal 1° gen. 1998 (RU 1997 2751).
-[^8]: RS 520.1
-[^9]: RS 520.11
-[^10]: Nuovo testo giusta l’all. 6 cifra II n. 2 dell’O dell’11 nov. 2020 sulla protezione civile, in vigore dal 1° gen. 2021 (RU 2020 5031).
-[^11]: Nuovo testo giusta la cifra I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3937).
-[^12]: RS 510.10
-[^13]: Nuovo testo giusta l’art. 9 n. 2 dell’O del 26 nov. 2003 concernente l’istruzione premilitare, in vigore dal 1° gen. 2004 (RU 2003 4599).
-[^14]: Introdotta dalla cifra I dell’O del 30 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3861).
-[^15]: Nuovo testo giusta l’art. 57 dell’O del 5 dic. 2003 sul tiro, in vigore dal 1° gen. 2004 (RU 2003 5119).
-[^16]: RS 512.31
-[^17]: Nuovo testo giusta la cifra I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3937).
+[^7]: Nuovo testo giusta la cifra I dell’O del 30 apr. 2025, in vigore dal 1° giu. 2025 (RU 2025 273).
+[^8]: Abrogato dalla cifra I dell’O del 19 nov. 1997, con effetto dal 1° gen. 1998 (RU 1997 2751).
+[^9]: RS 520.1
+[^10]: RS 520.11
+[^11]: Nuovo testo giusta l’all. 6 cifra II n. 2 dell’O dell’11 nov. 2020 sulla protezione civile, in vigore dal 1° gen. 2021 (RU 2020 5031).
+[^12]: Nuovo testo giusta la cifra I dell’O del 30 apr. 2025, in vigore dal 1° giu. 2025 (RU 2025 273).
+[^13]: RS 510.10
+[^14]: Nuovo testo giusta l’art. 9 n. 2 dell’O del 26 nov. 2003 concernente l’istruzione premilitare, in vigore dal 1° gen. 2004 (RU 2003 4599).
+[^15]: Introdotta dalla cifra I dell’O del 30 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3861).
+[^16]: Nuovo testo giusta l’art. 57 dell’O del 5 dic. 2003 sul tiro, in vigore dal 1° gen. 2004 (RU 2003 5119).
+[^17]: RS 512.31
 [^18]: Nuovo testo giusta la cifra I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3937).
-[^19]: Nuovo testo giusta l’all. n. 4 dell’O del 17 dic. 2014, in vigore dal 1° feb. 2015 (RU 2015 195).
-[^20]: Nuovo testo giusta la cifra I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3937).
-[^21]: Nuovo testo giusta la cifra I dell’O del 19 nov. 1997, in vigore dal 1° gen. 1998 (RU 1997 2751).
-[^22]: [RU 2003 4187, 4327;2005 2881; 2006 2197 all. n. 47; 2009 6617 all. n. 3; 2010 6015 all. n. 4; 2011 5891; 2014 3545 art. 23; 2015 187; 2016 4277 all. n. 7; 2018 5343 all. n. 7. RU 2020 4995 all. cifra I]. Vedi ora la LF del 20 dic. 2019 sulla protezione della popolazione e sulla protezione civile (RS 520.1).
-[^23]: Nuovo testo giusta l’all. n. 4 dell’O del 17 dic. 2014, in vigore dal 1° feb. 2015 (RU 2015 195).
-[^24]: Nuovo testo giusta la cifra I dell’O del 27 apr. 2005, in vigore dal 1° lug. 2005 (RU 2005 2885).
-[^25]: RS 193.9
-[^26]: Introdotto dall’appendice 3 n. 8 dell’O dell’11 set. 1996 sul servizio civile (RU 1996 2685). Nuovo testo giusta la cifra I dell’O del 19 nov. 1997, in vigore dal 1° gen. 1998 (RU 1997 2751).
-[^27]: RS 824.0
-[^28]: RS 824.01
-[^29]: Introdotto dalla cifra I dell’O del 27 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 3092).
-[^30]: Nuovo testo giusta la cifra I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6345).
-[^31]: Introdotto dalla cifra I dell’O del 16 nov. 2005 (RU 2005 5645). Abrogato dalla cifra I dell’O del 1° nov. 2017, con effetto dal 1° gen. 2018 (RU 2017 6345).
-[^32]: RS 832.20
-[^33]: Introdotto dall’all. n. 3 dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393).
-[^34]: Nuovo testo giusta la cifra I dell’O del 27 apr. 2005, in vigore dal 1° lug. 2005 (RU 2005 2885).
-[^35]: Nuovo testo giusta l’appendice 3 n. 8 dell’O dell’11 set. 1996 sul servizio civile, in vigore dal 1° ott. 1996 (RU 1996 2685).
-[^36]: RS 834.1
-[^37]: Nuovo testo giusta l’appendice 3 n. 8 dell’O dell’11 set. 1996 sul servizio civile, in vigore dal 1° ott. 1996 (RU 1996 2685).
-[^38]: Nuovo testo giusta l’all. n. 3 dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393).
-[^39]: Nuovo testo giusta l’all. n. 3 dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393).
-[^40]: Nuovo testo giusta l’all. n. 3 dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393).
-[^41]: Nuovo testo giusta la cifra I dell’O del 3 dic. 2004, in vigore dal 1° gen. 2005 (RU 2004 5081).
-[^42]: RS 832.102
-[^43]: Nuova espr. giusta la cifra I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6345). Di detta mod. é tenuto conto in tutto il presente testo.
-[^44]: Nuovo testo giusta l’all. n. 3 dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393).
-[^45]: RS 832.10
-[^46]: Introdotto dall’all. n. 3 dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393).
-[^47]: RS 832.104
-[^48]: Introdotto dall’all. n. 3 dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393).
-[^49]: RS 832.102
-[^50]: Introdotto dall’all. n. 2 dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 814).
+[^19]: Nuovo testo giusta la cifra I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3937).
+[^20]: Nuovo testo giusta l’all. n. 4 dell’O del 17 dic. 2014, in vigore dal 1° feb. 2015 (RU 2015 195).
+[^21]: Nuovo testo giusta la cifra I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3937).
+[^22]: Nuovo testo giusta la cifra I dell’O del 19 nov. 1997, in vigore dal 1° gen. 1998 (RU 1997 2751).
+[^23]: [RU 2003 4187, 4327;2005 2881; 2006 2197 all. n. 47; 2009 6617 all. n. 3; 2010 6015 all. n. 4; 2011 5891; 2014 3545 art. 23; 2015 187; 2016 4277 all. n. 7; 2018 5343 all. n. 7. RU 2020 4995 all. cifra I]. Vedi ora la LF del 20 dic. 2019 sulla protezione della popolazione e sulla protezione civile (RS 520.1).
+[^24]: Nuovo testo giusta l’all. n. 4 dell’O del 17 dic. 2014, in vigore dal 1° feb. 2015 (RU 2015 195).
+[^25]: Nuovo testo giusta la cifra I dell’O del 27 apr. 2005, in vigore dal 1° lug. 2005 (RU 2005 2885).
+[^26]: RS 193.9
+[^27]: Introdotto dall’appendice 3 n. 8 dell’O dell’11 set. 1996 sul servizio civile (RU 1996 2685). Nuovo testo giusta la cifra I dell’O del 19 nov. 1997, in vigore dal 1° gen. 1998 (RU 1997 2751).
+[^28]: RS 824.0
+[^29]: RS 824.01
+[^30]: Introdotto dalla cifra I dell’O del 27 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 3092).
+[^31]: Nuovo testo giusta la cifra I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6345).
+[^32]: Introdotto dalla cifra I dell’O del 16 nov. 2005 (RU 2005 5645). Abrogato dalla cifra I dell’O del 1° nov. 2017, con effetto dal 1° gen. 2018 (RU 2017 6345).
+[^33]: RS 832.20
+[^34]: Introdotto dall’all. n. 3 dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393).
+[^35]: Nuovo testo giusta la cifra I dell’O del 27 apr. 2005, in vigore dal 1° lug. 2005 (RU 2005 2885).
+[^36]: Nuovo testo giusta l’appendice 3 n. 8 dell’O dell’11 set. 1996 sul servizio civile, in vigore dal 1° ott. 1996 (RU 1996 2685).
+[^37]: RS 834.1
+[^38]: Nuovo testo giusta l’appendice 3 n. 8 dell’O dell’11 set. 1996 sul servizio civile, in vigore dal 1° ott. 1996 (RU 1996 2685).
+[^39]: Nuovo testo giusta la cifra I dell’O del 30 apr. 2025, in vigore dal 1° giu. 2025 (RU 2025 273).
+[^40]: Nuovo testo giusta la cifra I dell’O del 30 apr. 2025, in vigore dal 1° giu. 2025 (RU 2025 273).
+[^41]: Nuovo testo giusta la cifra I dell’O del 30 apr. 2025, in vigore dal 1° giu. 2025 (RU 2025 273).
+[^42]: RS 832.10
+[^43]: Nuovo testo giusta la cifra I dell’O del 30 apr. 2025, in vigore dal 1° giu. 2025 (RU 2025 273).
+[^44]: Nuovo testo giusta la cifra I dell’O del 30 apr. 2025, in vigore dal 1° giu. 2025 (RU 2025 273).
+[^45]: RS 832.102
+[^46]: Nuovo testo giusta l’all. n. 3 dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393).
+[^47]: Nuovo testo giusta la cifra I dell’O del 30 apr. 2025, in vigore dal 1° giu. 2025 (RU 2025 273).
+[^48]: RS 832.10
+[^49]: Introdotto dall’all. n. 3 dell’O del 9 nov. 2016 (RU 2016 4393). Nuovo testo giusta la cifra I dell’O del 30 apr. 2025, in vigore dal 1° giu. 2025 (RU 2025 273).
+[^50]: RS 832.104
 [^51]: Introdotto dall’all. n. 3 dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393).
-[^52]: Abrogato dall’all. n. 3 dell’O del 9 nov. 2016, con effetto dal 1° gen. 2017 (RU 2016 4393).
-[^53]: RS 832.10
-[^54]: Nuovo testo giusta l’all. n. 5 dell’O del 27 giu. 1995 sull’assicurazione militare, in vigore dal 1° gen. 1996 (RU 1995 3867).
-[^55]: Nuovo testo giusta l’all. n. 3 dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393).
-[^56]: Nuovo testo giusta l’art. 5 cpv. 2 dell’O AM del 20 nov. 2024 concernente l’adeguamento, in vigore dal 1° gen. 2025 (RU 2024 698).
-[^57]: Nuovo testo giusta la cifra I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3937).
-[^58]: RS 836.2
-[^59]: Nuovo testo giusta l’all. n. 3 dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393).
-[^60]: Nuovo testo del per. giusta la cifra I dell’O del 16 nov. 2005, in vigore dal 1° gen. 2006 (RU 2005 5645).
-[^61]: Nuovo testo giusta la cifra I dell’O del 16 nov. 2005, in vigore dal 1° gen. 2006 (RU 2005 5645).
-[^62]: RS 831.101
-[^63]: RS 831.10
-[^64]: Nuovo testo giusta l’all. n. 10 dell’O del 30 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 506).
-[^65]: Nuovo testo giusta l’all. n. 3 dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393).
+[^52]: Nuovo testo giusta la cifra I dell’O del 30 apr. 2025, in vigore dal 1° giu. 2025 (RU 2025 273).
+[^53]: RS 832.102
+[^54]: Introdotto dall’all. n. 2 dell’O del 23 nov. 2022 (RU 2022 814). Nuovo testo giusta la cifra I dell’O del 30 apr. 2025, in vigore dal 1° giu. 2025 (RU 2025 273).
+[^55]: Introdotto dall’all. n. 3 dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393).
+[^56]: Abrogato dall’all. n. 3 dell’O del 9 nov. 2016, con effetto dal 1° gen. 2017 (RU 2016 4393).
+[^57]: Nuovo testo giusta la cifra I dell’O del 30 apr. 2025, in vigore dal 1° giu. 2025 (RU 2025 273).
+[^58]: Nuovo testo giusta la cifra I dell’O del 30 apr. 2025, in vigore dal 1° giu. 2025 (RU 2025 273).
+[^59]: Introdotto dalla cifra I dell’O del 30 apr. 2025, in vigore dal 1° giu. 2025 (RU 2025 273).
+[^60]: Nuovo testo giusta l’art. 5 cpv. 2 dell’O AM del 20 nov. 2024 concernente l’adeguamento, in vigore dal 1° gen. 2025 (RU 2024 698).
+[^61]: Nuovo testo giusta la cifra I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3937).
+[^62]: RS 836.2
+[^63]: Nuovo testo giusta l’all. n. 3 dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393).
+[^64]: Nuovo testo del per. giusta la cifra I dell’O del 16 nov. 2005, in vigore dal 1° gen. 2006 (RU 2005 5645).
+[^65]: Nuovo testo giusta la cifra I dell’O del 16 nov. 2005, in vigore dal 1° gen. 2006 (RU 2005 5645).
 [^66]: RS 831.101
 [^67]: RS 831.10
 [^68]: Nuovo testo giusta l’all. n. 10 dell’O del 30 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 506).
-[^69]: Nuovo testo giusta la cifra I dell’O del 18 set. 2000, in vigore dal 1° gen. 2001 (RU 2000 2637).
-[^70]: RS 831.10
-[^71]: Nuovo testo giusta l’all. n. 10 dell’O del 30 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 506).
-[^72]: Nuovo testo giusta la cifra I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3937).
-[^73]: Nuovo testo giusta la cifra I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3937).
-[^74]: Nuovo testo giusta la cifra I dell’O del 21 mag. 2003, in vigore dal 1° gen. 2004 (RU 2003 3883).
-[^75]: Nuovo testo giusta l’art. 5 cpv. 2 dell’O AM del 20 nov. 2024 concernente l’adeguamento, in vigore dal 1° gen. 2025 (RU 2024 698).
-[^76]: Nuovo testo giusta l’all. 2 n. 7 dell’O del 10 apr. 2002 sul reclutamento, in vigore dal 1° mag. 2002 (RU 2002 723).
-[^77]: Nuovo testo giusta la cifra I dell’O del 27 apr. 2005, in vigore dal 1° lug. 2005 (RU 2005 2885).
-[^78]: Nuovo testo giusta la cifra I dell’O del 27 apr. 2005, in vigore dal 1° lug. 2005 (RU 2005 2885).
-[^79]: Introdotta dalla cifra I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6345).
-[^80]: Nuovo testo giusta la cifra I dell’O del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 660).
-[^81]: RS 172.220.111.3
-[^82]: Nuovo testo giusta la cifra I dell’O del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 660).
-[^83]: Nuovo testo giusta la cifra I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3937).
-[^84]: Nuovo testo giusta l’all. n. 3 dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393).
-[^85]: Abrogato dalla cifra I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3937).
-[^86]: Nuovo testo giusta la cifra I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3937).
-[^87]: Nuovo testo giusta la cifra I dell’O del 21 mag. 2003, in vigore dal 1° gen. 2004 (RU 2003 3883).
-[^88]: Nuovo testo giusta la cifra I dell’O del 21 mag. 2003, in vigore dal 1° gen. 2004 (RU 2003 3883).
-[^89]: Originario avanti art. 33. Nuovo testo giusta la cifra I dell’O del 27 apr. 2005, in vigore dal 1° lug. 2005 (RU 2005 2885).
-[^90]: Introdotto dalla cifra I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3937).
-[^91]: Nuovo testo giusta la cifra I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3937).
-[^92]: Introdotto dalla cifra I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3937).
-[^93]: Abrogato dall’all. n. 3 dell’O del 9 nov. 2016, con effetto dal 1° gen. 2017 (RU 2016 4393).
-[^94]: Originario art. 35. Nuovo testo giusta la cifra II n. 99 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
-[^95]: Nuovo testo giusta la cifra I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6345).
-[^96]: Introdotta dalla cifra I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2919).
-[^97]: RS 172.041.0
-[^98]: Abrogato dalla cifra I dell’O del 27 apr. 2005, con effetto dal 1° lug. 2005 (RU 2005 2885).
-[^99]: Abrogato dalla cifra I dell’O del 22 nov. 2000, con effetto dal 1° gen. 2001 (RU 2000 2919).
-[^100]: Introdotto dalla cifra I dell’O del 6 giu. 1994, in vigore dal 1° lug. 1994 (RU 1994 1400).
-[^101]: Nuovo testo giusta la cifra I dell’O del 27 apr. 2005, in vigore dal 1° lug. 2005 (RU 2005 2885).
-[^102]: Nuovo testo giusta la cifra I dell’O del 27 apr. 2005, in vigore dal 1° lug. 2005 (RU 2005 2885).
-[^103]: RS 510.10
+[^69]: Nuovo testo giusta l’all. n. 3 dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393).
+[^70]: RS 831.101
+[^71]: RS 831.10
+[^72]: Nuovo testo giusta l’all. n. 10 dell’O del 30 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 506).
+[^73]: Nuovo testo giusta la cifra I dell’O del 30 apr. 2025, in vigore dal 1° giu. 2025 (RU 2025 273).
+[^74]: Nuovo testo giusta la cifra I dell’O del 30 apr. 2025, in vigore dal 1° giu. 2025 (RU 2025 273).
+[^75]: Nuovo testo giusta la cifra I dell’O del 18 set. 2000, in vigore dal 1° gen. 2001 (RU 2000 2637).
+[^76]: RS 831.10
+[^77]: Nuovo testo giusta l’all. n. 10 dell’O del 30 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 506).
+[^78]: Nuovo testo giusta la cifra I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3937).
+[^79]: Nuovo testo giusta la cifra I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3937).
+[^80]: Nuovo testo giusta la cifra I dell’O del 21 mag. 2003, in vigore dal 1° gen. 2004 (RU 2003 3883).
+[^81]: Nuovo testo giusta l’art. 5 cpv. 2 dell’O AM del 20 nov. 2024 concernente l’adeguamento, in vigore dal 1° gen. 2025 (RU 2024 698).
+[^82]: Nuovo testo giusta l’all. 2 n. 7 dell’O del 10 apr. 2002 sul reclutamento, in vigore dal 1° mag. 2002 (RU 2002 723).
+[^83]: Nuovo testo giusta la cifra I dell’O del 27 apr. 2005, in vigore dal 1° lug. 2005 (RU 2005 2885).
+[^84]: Nuovo testo giusta la cifra I dell’O del 27 apr. 2005, in vigore dal 1° lug. 2005 (RU 2005 2885).
+[^85]: Introdotta dalla cifra I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6345).
+[^86]: Nuovo testo giusta la cifra I dell’O del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 660).
+[^87]: RS 172.220.111.3
+[^88]: Nuovo testo giusta la cifra I dell’O del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 660).
+[^89]: Nuovo testo giusta la cifra I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3937).
+[^90]: Nuovo testo giusta l’all. n. 3 dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393).
+[^91]: Abrogato dalla cifra I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3937).
+[^92]: Nuovo testo giusta la cifra I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3937).
+[^93]: Nuovo testo giusta la cifra I dell’O del 21 mag. 2003, in vigore dal 1° gen. 2004 (RU 2003 3883).
+[^94]: Nuovo testo giusta la cifra I dell’O del 21 mag. 2003, in vigore dal 1° gen. 2004 (RU 2003 3883).
+[^95]: Originario avanti art. 33. Nuovo testo giusta la cifra I dell’O del 27 apr. 2005, in vigore dal 1° lug. 2005 (RU 2005 2885).
+[^96]: Introdotto dalla cifra I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3937).
+[^97]: Nuovo testo giusta la cifra I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3937).
+[^98]: Introdotto dalla cifra I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3937).
+[^99]: Abrogato dall’all. n. 3 dell’O del 9 nov. 2016, con effetto dal 1° gen. 2017 (RU 2016 4393).
+[^100]: Originario art. 35. Nuovo testo giusta la cifra II n. 99 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
+[^101]: Nuovo testo giusta la cifra I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6345).
+[^102]: Introdotta dalla cifra I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2919).
+[^103]: RS 172.041.0
 [^104]: Abrogato dalla cifra I dell’O del 27 apr. 2005, con effetto dal 1° lug. 2005 (RU 2005 2885).
-[^105]: Originaria Sez. 5.
-[^106]: [RU 1964 257, 1971 994, 1983 1826, 1992 2100]
-[^107]: [RU 1968 622, 1979 14]
-[^108]: Abrogato dalla cifra IV n. 54 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
-[^109]: Abrogato dalla cifra I dell’O del 19 nov. 1997, con effetto dal 1° gen. 1998 (RU 1997 2751).
-[^110]: Introdotto dall’all. n. 10 dell’O del 30 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 506).
-[^111]: RU 2023 92
-[^112]: RS 831.10
+[^105]: Abrogato dalla cifra I dell’O del 22 nov. 2000, con effetto dal 1° gen. 2001 (RU 2000 2919).
+[^106]: Introdotto dalla cifra I dell’O del 6 giu. 1994, in vigore dal 1° lug. 1994 (RU 1994 1400).
+[^107]: Nuovo testo giusta la cifra I dell’O del 27 apr. 2005, in vigore dal 1° lug. 2005 (RU 2005 2885).
+[^108]: Nuovo testo giusta la cifra I dell’O del 27 apr. 2005, in vigore dal 1° lug. 2005 (RU 2005 2885).
+[^109]: RS 510.10
+[^110]: Abrogato dalla cifra I dell’O del 27 apr. 2005, con effetto dal 1° lug. 2005 (RU 2005 2885).
+[^111]: Originaria Sez. 5.
+[^112]: [RU 1964 257, 1971 994, 1983 1826, 1992 2100]
+[^113]: [RU 1968 622, 1979 14]
+[^114]: Abrogato dalla cifra IV n. 54 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
+[^115]: Abrogato dalla cifra I dell’O del 19 nov. 1997, con effetto dal 1° gen. 1998 (RU 1997 2751).
+[^116]: Introdotto dall’all. n. 10 dell’O del 30 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 506).
+[^117]: RU 2023 92
+[^118]: RS 831.10
