@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 3 10"
 title: "Loi sur les gravières et exploitations assimilées"
 lang: "fr"
-version: "2015-12-19"
-source: "https://www.lexfind.ch/tolv/246967/fr"
+version: "2025-06-01"
+source: "https://www.lexfind.ch/tolv/253233/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31704"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE L 3 10: Loi sur les gravières et exploitations assimilées (LGEA)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 19 décembre 2015
+Dernières modifications au 1er juin 2025
 
 Loi sur les gravières et
 exploitations assimilées
@@ -295,9 +295,9 @@ Surveillance
 1 Le département veille à ce que le propriétaire et l’exploitant respectent les dispositions de la présente loi, de
 son règlement d’application, du plan d’extraction et des conditions de l’autorisation d’exploiter.
 2 Il dresse et tient à jour la liste des gravières soumises à sa surveillance.
-3 Ses agents, ainsi que les agents des départements chargés de l'agriculture, des eaux et de la nature et du
-paysage, ont libre accès, en tout temps, aux gravières et à leurs installations; le maire ou les conseillers
-administratifs de la commune sur le territoire de laquelle une gravière est ouverte ont le même droit. (8)
+3 Ses agents, ainsi que les agents des départements chargés de l’agriculture, des eaux et de la nature et du
+paysage, ont libre accès, en tout temps, aux gravières et à leurs installations; les membres du conseil
+administratif de la commune sur le territoire de laquelle une gravière est ouverte ont le même droit. (11)
 4 Sont soumis à autorisation préalable du département :
 a) le déplacement de matériaux terreux;(8)
 b) le déplacement ou la mise en place d’installations mobiles;
@@ -401,7 +401,7 @@ protection de la faune et de la flore locales.(8)
 5 Les garanties prévues ne sont restituées que lorsque ces diverses conditions sont remplies et ont été
 contrôlées par le département.(8)
 6 Au terme de ce contrôle, la zone de gravières créée par le plan d’affectation du sol au sens de l’article 6 ne
-déploie plus d’effets. Le Conseil d’Etat en prend acte par un arrêté publié dans la Feuille d’avis officielle. (8)
+déploie plus d’effets. Le Conseil d’Etat en prend acte par un arrêté publié dans la Feuille d’avis officielle.(8)
 
 Chapitre V
 
@@ -418,7 +418,7 @@ c) l'évacuation des matériaux minéraux stockés provisoirement qui ne peuvent
 la gravière sur laquelle ils sont entreposés;(8)
 d) le retrait de l’autorisation d’exploiter;(8)
 e) l’interdiction d’utiliser ou d’exploiter;(8)
-f) la remise en état des lieux ou la réparation d’un bien naturel ou environnemental lésé;(8)
+f) la remise en état des lieux ou la réparation d’un bien naturel ou environnemental lésé; (8)
 g) l’assainissement.(8)
 Art. 24
 Cas d’application
@@ -638,6 +638,7 @@ n.t. : 2/1b, 2/1d, 2/2b, 7/1 phr. 1, 7/1i,
 le 09.10.2012)
 9. n.t. : 6/2
 10. n.t. : 44/2
+11. n.t. : 16/3
 
 28.10.1999
 
@@ -665,8 +666,10 @@ le 09.10.2012)
 
 13.10.2011
 15.10.2015
+03.03.2023
 
 07.11.2012
 19.12.2015
+01.06.2025
 
 Source SILGENEVE PUBLIC, 10
