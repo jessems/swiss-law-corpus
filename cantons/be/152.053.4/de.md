@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.053.4"
 title: "Direktionsverordnung über die Berechtigungen der Gesundheits-, Sozial- und Integrationsdirektion für die zentralen Personendatensammlungen"
 lang: "de"
-version: "2024-07-01"
-source: "https://www.lexfind.ch/tolv/239999/de"
+version: "2025-06-01"
+source: "https://www.lexfind.ch/tolv/253890/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33853"
 format: "pdf"
 ---
@@ -17,13 +17,12 @@ Direktionsverordnung
 über die Berechtigungen der Gesundheits-, Sozial- und
 Integrationsdirektion für die zentralen Personendatensammlungen (PDS
 DV GSI)
-vom 26.01.2022 (Stand 01.07.2024)
+vom 26.01.2022 (Stand 01.06.2025)
 
 Die Gesundheits-, Sozial- und Integrationsdirektion des Kantons Bern,
 gestützt auf Artikel 8 des Gesetzes vom 10. März 2020 über die zentralen Personendatensammlungen (Personendatensammlungsgesetz, PDSG)1) und Artikel 18 Absatz 1 der Verordnung vom 20. Januar 2021 über die Gemeinderegistersysteme-Plattform (GERES V)2),
 beschliesst:
-Art. 1
-Gegenstand
+Art. 1 Gegenstand
 1
 Diese Direktionsverordnung regelt die Antrags- und Zugriffsrechte sowie den
 Zugriff über Systeme auf zentrale Personendatensammlungen nach Artikel 4
@@ -32,8 +31,7 @@ Absatz 1 Buchstabe b PDSG.
 
 Sie beinhaltet die Berechtigungsregeln der Gesundheits-, Sozial- und Integrationsdirektion für die Gemeinderegistersysteme-Plattform (GERES-Plattform)
 nach Artikel 18 GERES V.
-Art. 2
-Geltungsbereich
+Art. 2 Geltungsbereich
 1
 Diese Verordnung gilt für die folgenden Einheiten der Gesundheits-, Sozialund Integrationsdirektion:
 a
@@ -65,8 +63,7 @@ BSG 152.04
 
 Die Benutzerkonten der berechtigten Einheiten, Funktionen und Systeme
 werden anhand des Anhangs 1 erstellt.
-Art. 3
-Inkrafttreten
+Art. 3 Inkrafttreten
 1
 Diese Direktionsverordnung tritt am 1. März 2022 in Kraft.
 
@@ -96,10 +93,13 @@ Anhang 1
 
 24.11.2023
 06.06.2024
+23.04.2025
 
 01.01.2024
 01.07.2024
+01.06.2025
 
+Anhang 1
 Anhang 1
 Anhang 1
 
@@ -110,6 +110,7 @@ Name und Inhalt
 geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 
 BAG-Fundstelle
 22-007
@@ -117,6 +118,7 @@ BAG-Fundstelle
 23-032
 23-090
 24-032
+25-032
 
 152.053.4
 
@@ -140,18 +142,22 @@ Inkrafttreten
 
 Anhang 1
 Anhang 1
+Anhang 1
 
 24.11.2023
 06.06.2024
+23.04.2025
 
 01.01.2024
 01.07.2024
+01.06.2025
 
 Änderung
 Erstfassung
 Inhalt geändert
 Name und Inhalt
 geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 
@@ -161,6 +167,7 @@ BAG-Fundstelle
 23-032
 23-090
 24-032
+25-032
 
 1 Gesundheitsamt (GA)
 
@@ -256,7 +263,7 @@ Basisprofil
 Anhang 1 zu Artikel 2 Absätze 2 und 3
 152.053.4-A1
 
-(Stand 01.07.2024)
+(Stand 01.06.2025)
 
 Berechtigungsregeln der GSI für die GERES-Plattform
 
@@ -510,37 +517,66 @@ Assistenz
 Antragsrecht: Abteilungsleitung Soziale Einrichtungen und Assistenz
 Zweck: Prüfung der Voraussetzungen für individuelle behinderungsbedingte Unterstützungsleistungen sowie Abrechnung der Leistungen
 
+2.3 Beauftragte
+
+2.3.1 Glaux Soft AG
+Antragsrecht: Product Owner oder Product Ownerin NFFS (AIS)
+Zweck: Entwicklung, Wartung, Betrieb und Support des Fallführungssystems NFFS
+Berechtigte: Business Analyst, Software-Entwickler, First Level Support
 x
 x
 
-Standardprofil 4:
-Bevölkerungsbewegung
+x
+x
 
 x
 x
 
+x
+x
+
+Standardprofil 8:
+KS-Massnahmen
 Standardprofil 9:
 Eltern-/Kindbeziehungen
 
 x
 x
+x
 
-9. Meldeverhältnis (Niederlassung, Aufenthalt, anderer Wohnsitz)
+x
+x
+x
+
+alle
+
 alle
 
 10. Art. 14 KDSG2,
 gesperrte Personen einsehen
 
+9. Meldeverhältnis (Niederlassung, Aufenthalt, anderer Wohnsitz)
+
 8. Personenstatus
 (aktiv, weggezogen, verstorben)
-
-7. Staatsangehörigkeit
+alle
 
 6. Konfession
 
 5. Geschlecht
 
+alle
+
+alle
+
+alle
+
 4. Alter
+
+7. Staatsangehörigkeit
+
+Ab 17. Lebensjahr
+alle
 
 3. Datenraum
 
@@ -548,24 +584,21 @@ gesperrte Personen einsehen
 
 1. Mutationsrecht
 
+alle
+
+Kanton
+
+Kanton
+
+5 Jahre zurück
+
+x
+
 Standardprofil 12:
 Ausweis- und Schriftensperre
 
 Standardprofil 11:
 Haushalt
-
-alle
-
-alle
-
-Ab 17. Lebensjahr
-
-Kanton
-
-Standardprofil 8:
-KS-Massnahmen
-
-x
 
 Standardprofil 10:
 Konfession
@@ -573,11 +606,18 @@ Konfession
 Standardprofil 7:
 ES-Massnahmen
 
+x
+
 Standardprofil 6:
 ZEMIS-Nummer
 
 Standardprofil 5:
 Ausländerrecht
+
+Standardprofil 4:
+Bevölkerungsbewegung
+
+x
 
 Standardprofil 3:
 Zivilstandsangaben
@@ -842,7 +882,7 @@ Zweck: Durchführung Darmkrebs-ScreeningProgramm
 
 7.1 Mitarbeiterinnen und Mitarbeiter Patientenmanagement Rechnungsstellung
 Antragsrecht: Geschäftsleitung Listenspital oder
-Listengeburtshaus.
+Listengeburtshaus
 Zweck: Wohnsitzüberprüfung bei stationären
 Aufenthalten in einem Spital oder Geburtshaus
 zur korrekten Rechnungsstellung an den Wohnsitzkanton
@@ -953,7 +993,7 @@ Pflege, Ernährung, Gesundheit, Entwicklung
 und Erziehung
 
 Datum Version
-10.06.2024
+28.03.2025
 x
 x
 x
@@ -961,7 +1001,7 @@ x
 Stellungnahme der Datenschutzaufsichtsstelle:
 
 Datum Stellungnahme
-11.06.2024
+04.04.2025
 x
 
 5. Geschlecht
