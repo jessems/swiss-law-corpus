@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "20"
 title: "Gesetz über die Organisation von Regierung und Verwaltung"
 lang: "de"
-version: "2021-09-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/20/versions/3787/show_as_json"
+version: "2025-06-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/20/versions/4399/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10588"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Organisation von Regierung und Verwaltung
 
 (Organisationsgesetz, OG)
 
-vom 13.03.1995 (Stand 01.09.2021)
+vom 13.03.1995 (Stand 01.06.2025)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -532,11 +532,83 @@ beschliesst:
 
 ###### § 68 \* …
 
+# 5a Zugang zu amtlichen Informationen gemäss Öffentlichkeitsprinzip \*
+
+###### § 68a \* Grundsätze
+
+<sup>1</sup> Die Verwaltungsorgane gewähren auf Gesuch hin Zugang zu amtlichen Informationen, die sie bei der Erfüllung ihrer Aufgaben erstellt oder erhalten haben, und informieren auf Anfrage über ihre Tätigkeit, soweit nicht besondere Vorschriften und überwiegende öffentliche oder schützenswerte private Interessen entgegenstehen.
+
+<sup>2</sup> Ein überwiegendes öffentliches Interesse liegt insbesondere vor, wenn der Zugang zu amtlichen Informationen
+
+- a. die öffentliche Sicherheit und Ordnung gefährden kann,
+- b. die freie Meinungs- und Willensbildung der Verwaltungsorgane beeinträchtigen kann,
+- c. die Ausführung oder die Wirkung von Massnahmen gefährden kann,
+- d. die Beziehungen mit den Behörden inner- und ausserhalb des Kantons beeinträchtigen kann.
+
+<sup>3</sup> Ein schützenswertes privates Interesse liegt insbesondere vor, wenn die Privatsphäre und Berufs-, Geschäfts- oder Fabrikationsgeheimnisse zu wahren sind.
+
+<sup>4</sup> Der Schutz von Personendaten richtet sich nach dem Kantonalen Gesetz über den Schutz von Personendaten (Kantonales Datenschutzgesetz) vom 2. Juli 1990[^12].
+
+###### § 68b \* Besondere Vorschriften
+
+<sup>1</sup> Bei Verfahren der Zivil- und der Strafrechtspflege, bei Schlichtungs-, Schieds-, Amtshilfe- und Rechtshilfeverfahren sowie bei Verfahren mit Schul-, Berufs- und Fähigkeitsprüfungen ist ausschliesslich das massgebende Verfahrensrecht anzuwenden.
+
+<sup>2</sup> Der Zugang zu den Akten von Verwaltungsverfahren richtet sich nach dem massgeblichen Verfahrensrecht, insbesondere dem Gesetz über die Verwaltungsrechtspflege (VRG) vom 3. Juli 1972[^13].
+
+<sup>3</sup> Der Zugang zu Unterlagen, welche die Verwaltungsorgane dem Staatsarchiv abgeliefert haben, richtet sich ausschliesslich nach den Bestimmungen des Gesetzes über das Archivwesen (Archivgesetz) vom 16. Juni 2003[^14].
+
+<sup>4</sup> Weitere besondere gesetzliche Vorschriften, welche die Geheimhaltung von amtlichen Informationen vorschreiben oder den Informationszugang regeln, bleiben vorbehalten.
+
+###### § 68c \* Ausschluss des Zugangs
+
+<sup>1</sup> Kein Zugang besteht zu amtlichen Informationen,
+
+- a. deren Aufzeichnung noch nicht fertiggestellt ist,
+- b. die für gewerbliche Leistungen genutzt werden,
+- c. die Verhandlungspositionen in laufenden oder künftigen Verhandlungen betreffen,
+- d. die als Hilfsmittel bei der Aufgabenerfüllung dienen, namentlich Skizzen, Notizen und Agenden.
+
+<sup>2</sup> Amtliche Informationen sind erst zugänglich, wenn der Entscheid oder der Beschluss, für den sie die Grundlage bilden, getroffen oder gefasst ist. Zu Protokollen über den Verlauf nichtöffentlicher Sitzungen besteht kein Zugang.
+
+<sup>3</sup> Zu den Verhandlungsunterlagen des Regierungsrates besteht kein Zugang.
+
+###### § 68d \* Aufschub des Zugangs
+
+<sup>1</sup> Der Zugang zu amtlichen Informationen kann aufgeschoben werden, wenn zunächst die Öffentlichkeit informiert werden soll.
+
+###### § 68e \* Recht auf Zugang zu amtlichen Informationen
+
+<sup>1</sup> Anspruch auf Zugang zu amtlichen Informationen hat jede Person.
+
+<sup>2</sup> Das vom Regierungsrat in der Verordnung bezeichnete Verwaltungsorgan gewährt den Zugang, indem es die Informationen zustellt. Soweit erforderlich sind zuvor Informationen und Daten, die nicht zugänglich gemacht werden können, zu entfernen oder zu anonymisieren. Vorbehalten bleibt der ausnahmsweise Zugang zu Personendaten und Daten juristischer Personen sowie Daten der Personengesellschaften des Handelsrechts, wenn das öffentliche Interesse an den amtlichen Informationen das Interesse an der Geheimhaltung überwiegt.
+
+<sup>3</sup> Sind die Informationen veröffentlicht worden, kann das Organ lediglich die Fundstelle angeben.
+
+<sup>4</sup> Für erheblichen Aufwand können Gebühren erhoben werden. Das zuständige Verwaltungsorgan weist die gesuchstellende Person vorgängig auf die Gebührenpflicht hin.
+
+<sup>5</sup> Ist der Aufwand ausserordentlich hoch, namentlich wegen des Umfangs der nachgesuchten amtlichen Informationen, kann der Zugang von der Glaubhaftmachung eines schutzwürdigen Interesses abhängig gemacht werden.
+
+###### § 68f \* Verfahren
+
+<sup>1</sup> Wer Zugang zu amtlichen Informationen beansprucht, stellt ein Gesuch, das den Gegenstand hinreichend genau bezeichnet und sich auf eine bestimmbare Aufgabe bezieht. Eine Begründung ist nicht erforderlich.
+
+<sup>2</sup> Sind Interessen von Dritten betroffen, gibt das Verwaltungsorgan den betroffenen Dritten Gelegenheit zur Stellungnahme innert angemessener Frist.
+
+<sup>3</sup> Zieht das Organ die Abweisung des Gesuchs in Betracht, teilt es dies der gesuchstellenden Person kostenlos mit. Die gesuchstellende Person kann innert zehn Tagen seit Zustellung der Mitteilung einen beschwerdefähigen Entscheid verlangen.
+
+<sup>4</sup> Zieht das Organ in Betracht, dem Gesuch entgegen der eingeholten Stellungnahme zu entsprechen, teilt es dies den betroffenen Dritten mit. Das Recht, einen beschwerdefähigen Entscheid zu verlangen, steht auch diesen zu.
+
+<sup>5</sup> Im Übrigen richtet sich das Verfahren, unter Einschluss der Kosten, nach dem Gesetz über die Verwaltungsrechtspflege. Das Organ entscheidet in einem raschen Verfahren.
+
+###### § 68g \* Rechtsschutz
+
+<sup>1</sup> Entscheide über den Zugang zu amtlichen Informationen können mit Verwaltungsgerichtsbeschwerde beim Kantonsgericht angefochten werden.
+
 # 6 Übergangs- und Schlussbestimmungen
 
 ###### § 69 \* Organisationsverordnung
 
-<sup>1</sup> Der Regierungsrat regelt die Einzelheiten der Organisation, der Führung und der Kontrolle der Verwaltung sowie die Information der Öffentlichkeit und das Vernehmlassungsverfahren durch Verordnung. \*
+<sup>1</sup> Der Regierungsrat regelt die Einzelheiten der Organisation, der Führung und der Kontrolle der Verwaltung sowie der Information der Öffentlichkeit, den Informationszugang nach dem Öffentlichkeitsprinzip und das Vernehmlassungsverfahren durch Verordnung. \*
 
 ###### § 70 \* Neue Departementsbezeichnungen
 
@@ -548,13 +620,17 @@ beschliesst:
 - b. in den Erlassen über das Vermessungswesen die Bezeichnung Justiz-, Gemeinde- und Kulturdepartement durch Bau-, Umwelt- und Wirtschaftsdepartement,
 - c. in den Erlassen über die Niederlassung und den Aufenthalt sowie die Zwangsmassnahmen im Ausländerrecht, über das Handelsregisterwesen und das Gastgewerbewesen die Bezeichnung Wirtschaftsdepartement durch Justiz- und Sicherheitsdepartement.
 
+###### § 70a \* Einführung des Öffentlichkeitsprinzips durch Änderung vom 21. Oktober 2024
+
+<sup>1</sup> Die Bestimmungen des Teils 5a über den Zugang zu amtlichen Informationen gemäss Öffentlichkeitsprinzip gemäss der Änderung vom 21. Oktober 2024 werden auf die amtlichen Informationen angewendet, welche ab dem Inkrafttreten dieser Änderung angelegt werden.
+
 ###### § 71 Gesetzesänderungen
 
-<sup>1</sup> Das Grossratsgesetz[^12], das Behördengesetz[^13], das Personalgesetz[^14], das Gemeindegesetz[^15], das Gesetz über die Gerichtsorganisation[^16], das Gesetz über die Strafprozessordnung[^17] und das Finanzhaushaltgesetz[^18] werden gemäss Anhang[^19] geändert.
+<sup>1</sup> Das Grossratsgesetz[^15], das Behördengesetz[^16], das Personalgesetz[^17], das Gemeindegesetz[^18], das Gesetz über die Gerichtsorganisation[^19], das Gesetz über die Strafprozessordnung[^20] und das Finanzhaushaltgesetz[^21] werden gemäss Anhang[^22] geändert.
 
 ###### § 72 Aufhebung eines Erlasses
 
-<sup>1</sup> Das Organisations-Gesetz des Kantons Luzern vom 8. März 1899[^20] wird aufgehoben.
+<sup>1</sup> Das Organisations-Gesetz des Kantons Luzern vom 8. März 1899[^23] wird aufgehoben.
 
 ###### § 73 \* …
 
@@ -562,9 +638,9 @@ beschliesst:
 
 ###### § 74 Inkrafttreten
 
-<sup>1</sup> Das Gesetz tritt nach Annahme der Verfassungsänderungen im Zusammenhang mit der Neuorganisation des Regierungsrates und der kantonalen Verwaltung[^21], frühestens jedoch am 1. Juli 1995, in Kraft. Es unterliegt dem fakultativen Referendum[^22].
+<sup>1</sup> Das Gesetz tritt nach Annahme der Verfassungsänderungen im Zusammenhang mit der Neuorganisation des Regierungsrates und der kantonalen Verwaltung[^24], frühestens jedoch am 1. Juli 1995, in Kraft. Es unterliegt dem fakultativen Referendum[^25].
 
-<sup>2</sup> Der Regierungsrat bestimmt das Inkrafttreten[^23].
+<sup>2</sup> Der Regierungsrat bestimmt das Inkrafttreten[^26].
 
 K 1995 739 | G 1995 263
 
@@ -668,9 +744,19 @@ K 1995 739 | G 1995 263
 | § 66 | 10.05.2010 | 01.01.2011 | aufgehoben | G 2010 129 |
 | § 67 | 10.05.2010 | 01.01.2011 | aufgehoben | G 2010 129 |
 | § 68 | 10.05.2010 | 01.01.2011 | aufgehoben | G 2010 129 |
+| Titel 5a | 21.10.2024 | 01.06.2025 | eingefügt | G 2025-001 |
+| § 68a | 21.10.2024 | 01.06.2025 | eingefügt | G 2025-001 |
+| § 68b | 21.10.2024 | 01.06.2025 | eingefügt | G 2025-001 |
+| § 68c | 21.10.2024 | 01.06.2025 | eingefügt | G 2025-001 |
+| § 68d | 21.10.2024 | 01.06.2025 | eingefügt | G 2025-001 |
+| § 68e | 21.10.2024 | 01.06.2025 | eingefügt | G 2025-001 |
+| § 68f | 21.10.2024 | 01.06.2025 | eingefügt | G 2025-001 |
+| § 68g | 21.10.2024 | 01.06.2025 | eingefügt | G 2025-001 |
 | § 69 | 26.03.2001 | 01.01.2002 | geändert | G 2001 125 |
 | § 69 Abs. 1 | 15.05.2017 | 01.09.2017 | geändert | G 2017-085 |
+| § 69 Abs. 1 | 21.10.2024 | 01.06.2025 | geändert | G 2025-001 |
 | § 70 | 17.02.2003 | 01.07.2003 | geändert | G 2003 89 |
+| § 70a | 21.10.2024 | 01.06.2025 | eingefügt | G 2025-001 |
 | § 73 | 15.05.2017 | 01.09.2017 | aufgehoben | G 2017-085 |
 | § 73a | 16.03.2015 | 01.06.2015 | eingefügt | G 2015 159 |
 | § 73a | 15.05.2017 | 01.09.2017 | aufgehoben | G 2017-085 |
@@ -781,6 +867,16 @@ K 1995 739 | G 1995 263
 | 30.10.2017 | 01.02.2018 | § 54 Abs. 2 | eingefügt | G 2018-001 |
 | 30.10.2017 | 01.02.2018 | § 54 Abs. 3 | eingefügt | G 2018-001 |
 | 10.05.2021 | 01.09.2021 | § 21b | eingefügt | G 2021-054 |
+| 21.10.2024 | 01.06.2025 | Titel 5a | eingefügt | G 2025-001 |
+| 21.10.2024 | 01.06.2025 | § 68a | eingefügt | G 2025-001 |
+| 21.10.2024 | 01.06.2025 | § 68b | eingefügt | G 2025-001 |
+| 21.10.2024 | 01.06.2025 | § 68c | eingefügt | G 2025-001 |
+| 21.10.2024 | 01.06.2025 | § 68d | eingefügt | G 2025-001 |
+| 21.10.2024 | 01.06.2025 | § 68e | eingefügt | G 2025-001 |
+| 21.10.2024 | 01.06.2025 | § 68f | eingefügt | G 2025-001 |
+| 21.10.2024 | 01.06.2025 | § 68g | eingefügt | G 2025-001 |
+| 21.10.2024 | 01.06.2025 | § 69 Abs. 1 | geändert | G 2025-001 |
+| 21.10.2024 | 01.06.2025 | § 70a | eingefügt | G 2025-001 |
 
 [^1]: GR 1994 855
 [^2]: Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 252), wurde in den §§ 2, 8–10 und 15 die Bezeichnung «Schultheiss» durch «Regierungspräsident oder Regierungspräsidentin» ersetzt.
@@ -793,15 +889,18 @@ K 1995 739 | G 1995 263
 [^9]: SRL Nr. 30
 [^10]: SR 220
 [^11]: SRL Nr. 600. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^12]: SRL Nr. 30
-[^13]: SRL Nr. 50
-[^14]: SRL Nr. 51
-[^15]: SRL Nr. 150
-[^16]: SRL Nr. 260
-[^17]: SRL Nr. 305
-[^18]: SRL Nr. 600
-[^19]: Die Gesetzesänderungen, die der Grosse Rat am 13. März 1995 zusammen mit dem Gesetz über die Organisation von Regierung und Verwaltung (Organisationsgesetz) beschlossen hat, bilden gemäss § 71 einen Bestandteil dieses Gesetzes. Sie wurden in einem Anhang wiedergegeben, der am 18. März 1995 im Luzerner Kantonsblatt (S. 757–765) und in der Gesetzessammlung des Kantons Luzern 1995 (G 1995 281–289) veröffentlicht wurde. Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhangs mit den Gesetzesänderungen verzichtet.
-[^20]: G VIII 71 (SRL Nr. 20)
-[^21]: Die Verfassungsänderungen wurden in der Volksabstimmung vom 25. Juni 1995 angenommen (K 1995 1913).
-[^22]: Die Referendumsfrist lief am 19. Mai 1995 unbenützt ab (K 1995 1565).
-[^23]: Der Regierungsrat setzte das Gesetz über die Organisation von Regierung und Verwaltung (Organisationsgesetz) auf den 1. Juli 1995 in Kraft (K 1995 1895).
+[^12]: SRL Nr. 38
+[^13]: SRL Nr. 40
+[^14]: SRL Nr. 585
+[^15]: SRL Nr. 30
+[^16]: SRL Nr. 50
+[^17]: SRL Nr. 51
+[^18]: SRL Nr. 150
+[^19]: SRL Nr. 260
+[^20]: SRL Nr. 305
+[^21]: SRL Nr. 600
+[^22]: Die Gesetzesänderungen, die der Grosse Rat am 13. März 1995 zusammen mit dem Gesetz über die Organisation von Regierung und Verwaltung (Organisationsgesetz) beschlossen hat, bilden gemäss § 71 einen Bestandteil dieses Gesetzes. Sie wurden in einem Anhang wiedergegeben, der am 18. März 1995 im Luzerner Kantonsblatt (S. 757–765) und in der Gesetzessammlung des Kantons Luzern 1995 (G 1995 281–289) veröffentlicht wurde. Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhangs mit den Gesetzesänderungen verzichtet.
+[^23]: G VIII 71 (SRL Nr. 20)
+[^24]: Die Verfassungsänderungen wurden in der Volksabstimmung vom 25. Juni 1995 angenommen (K 1995 1913).
+[^25]: Die Referendumsfrist lief am 19. Mai 1995 unbenützt ab (K 1995 1565).
+[^26]: Der Regierungsrat setzte das Gesetz über die Organisation von Regierung und Verwaltung (Organisationsgesetz) auf den 1. Juli 1995 in Kraft (K 1995 1895).
