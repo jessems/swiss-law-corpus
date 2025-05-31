@@ -3,15 +3,15 @@ jurisdiction: "LU"
 number: "845"
 title: "Kantonale Tierseuchenverordnung"
 lang: "de"
-version: "2020-06-01"
-source: "https://www.lexfind.ch/tolv/237158/de"
+version: "2025-06-01"
+source: "https://www.lexfind.ch/tolv/253137/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11077"
 format: "pdf"
 ---
 
 Nr. 845
 Kantonale Tierseuchenverordnung
-vom 22. November 2011 (Stand 1. Juni 2020)
+vom 22. November 2011 (Stand 1. Juni 2025)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf Artikel 59 Absatz 1 des Tierseuchengesetzes vom 1. Juli 19661 und auf die
@@ -28,8 +28,7 @@ a.
 übt die Oberaufsicht über den Vollzug der Tierseuchengesetzgebung aus,
 b.
 wählt den Kantonstierarzt oder die Kantonstierärztin,
-c.
-erlässt Sömmerungs- und Winterungsvorschriften,
+c. * …
 d. * bezeichnet die Anlagen für die Entsorgung von tierischen Nebenprodukten gemäss Artikel 37 der Verordnung über tierische Nebenprodukte (VTNP) vom 25.
 Mai 20113,
 e. * …
@@ -87,6 +86,7 @@ e.
 trifft Massnahmen zur Beaufsichtigung der Tiertransporte,
 f. * entscheidet über die Entschädigungen bei Tierverlusten und Seuchenbekämpfungsmassnahmen,
 g. * erteilt bei Seuchengefahr oder bei Ausbruch einer Seuche Weisungen an die übrigen Personen und Organe gemäss den §§ 6–10 und koordiniert deren Zusammenarbeit.
+h. * erlässt seuchenpolizeiliche Vorschriften über die Sömmerung und Winterung.
 3
 Der Veterinärdienst koordiniert seine Tätigkeit im Bereich der Tierseuchengesetzgebung soweit erforderlich mit den anderen Kantonen. *
 
@@ -540,6 +540,7 @@ Nr. 845
 Element
 Erlass
 Ingress
+§ 1 Abs. 1, c.
 § 1 Abs. 1, d.
 § 1 Abs. 1, e.
 § 2 Abs. 1, c.
@@ -549,6 +550,7 @@ Ingress
 § 3 Abs. 2, d.
 § 3 Abs. 2, f.
 § 3 Abs. 2, g.
+§ 3 Abs. 2, h.
 § 3 Abs. 3
 § 6 Abs. 1
 § 6 Abs. 2
@@ -596,6 +598,7 @@ Ingress
 Beschlussdatum
 22.11.2011
 22.01.2019
+15.04.2025
 22.01.2019
 22.01.2019
 22.01.2019
@@ -605,6 +608,7 @@ Beschlussdatum
 22.01.2019
 22.01.2019
 22.01.2019
+15.04.2025
 22.01.2019
 22.01.2019
 22.01.2019
@@ -652,6 +656,7 @@ Beschlussdatum
 Inkrafttreten
 01.01.2012
 01.03.2019
+01.06.2025
 01.03.2019
 01.03.2019
 01.03.2019
@@ -661,6 +666,7 @@ Inkrafttreten
 01.03.2019
 01.03.2019
 01.03.2019
+01.06.2025
 01.03.2019
 01.03.2019
 01.03.2019
@@ -708,6 +714,7 @@ Inkrafttreten
 Änderung
 Erstfassung
 geändert
+aufgehoben
 geändert
 aufgehoben
 aufgehoben
@@ -716,6 +723,7 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
 eingefügt
 geändert
 geändert
@@ -764,6 +772,7 @@ geändert
 Fundstelle G
 G 2011 345
 G 2019-002
+G 2025-041
 G 2019-002
 G 2019-002
 G 2019-002
@@ -773,6 +782,7 @@ G 2019-002
 G 2019-002
 G 2019-002
 G 2019-002
+G 2025-041
 G 2019-002
 G 2019-002
 G 2019-002
@@ -877,6 +887,8 @@ Beschlussdatum
 28.04.2020
 28.04.2020
 12.03.2021
+15.04.2025
+15.04.2025
 
 Inkrafttreten
 01.01.2012
@@ -933,6 +945,8 @@ Inkrafttreten
 01.06.2020
 01.06.2020
 01.01.2020
+01.06.2025
+01.06.2025
 
 Element
 Erlass
@@ -989,6 +1003,8 @@ Ingress
 § 20 Abs. 1, h.
 § 20 Abs. 1, j.
 § 20 Abs. 1, k.
+§ 1 Abs. 1, c.
+§ 3 Abs. 2, h.
 
 Änderung
 Erstfassung
@@ -1045,6 +1061,8 @@ geändert
 geändert
 geändert
 geändert
+aufgehoben
+eingefügt
 
 Fundstelle G
 G 2011 345
@@ -1101,3 +1119,5 @@ G 2020-033
 G 2020-033
 G 2020-033
 G 2021-017
+G 2025-041
+G 2025-041
