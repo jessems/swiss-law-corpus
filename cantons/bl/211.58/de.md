@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "211.58"
 title: "Kantonale Verordnung über Geoinformation"
 lang: "de"
-version: "2024-07-01"
-source: "https://www.lexfind.ch/tolv/252948/de"
+version: "2025-06-01"
+source: "https://www.lexfind.ch/tolv/259031/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2883"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 211.58
 
 Kantonale Verordnung über Geoinformation * (KGeoIV)
-Vom 17. Juni 2008 (Stand 1. Juli 2024)
+Vom 17. Juni 2008 (Stand 1. Juni 2025)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
 17. Mai 19841) und § 176 Abs. 5 des Gesetzes vom 16. November 20062) über
@@ -596,386 +596,9 @@ GS 37.3
 
 01.04.2010
 
-§ 6 Abs. 1
-
-geändert
-
-GS 37.3
-
-12.01.2010
-
-01.04.2010
-
-§ 6 Abs. 1
-
-geändert
-
-GS 37.3
-
-12.01.2010
-
-01.04.2010
-
-§ 6 Abs. 1
-
-geändert
-
-GS 37.3
-
-12.01.2010
-
-01.04.2010
-
-§ 6 Abs. 1
-
-geändert
-
-GS 37.3
-
-12.01.2010
-
-01.04.2010
-
-§ 6 Abs. 1
-
-geändert
-
-GS 37.3
-
-12.01.2010
-
-01.04.2010
-
-§ 6 Abs. 1
-
-geändert
-
-GS 37.3
-
-12.01.2010
-
-01.04.2010
-
-§ 6 Abs. 1
-
-geändert
-
-GS 37.3
-
-12.01.2010
-
-01.04.2010
-
-§ 6 Abs. 1
-
-geändert
-
-GS 37.3
-
-12.01.2010
-
-01.04.2010
-
-§ 6 Abs. 1
-
-geändert
-
-GS 37.3
-
-12.01.2010
-
-01.04.2010
-
-§ 6 Abs. 1
-
-geändert
-
-GS 37.3
-
-12.01.2010
-
-01.04.2010
-
-§ 6 Abs. 1
-
-geändert
-
-GS 37.3
-
-12.01.2010
-
-01.04.2010
-
-§ 6 Abs. 1
-
-geändert
-
-GS 37.3
-
-12.01.2010
-
-01.04.2010
-
 § 19 Abs. 3
 
 eingefügt
-
-GS 37.3
-
-12.01.2010
-
-01.04.2010
-
-§ 19 Abs. 3
-
-eingefügt
-
-GS 37.3
-
-12.01.2010
-
-01.04.2010
-
-§ 19 Abs. 3
-
-eingefügt
-
-GS 37.3
-
-12.01.2010
-
-01.04.2010
-
-§ 19 Abs. 3
-
-eingefügt
-
-GS 37.3
-
-12.01.2010
-
-01.04.2010
-
-§ 19 Abs. 3
-
-eingefügt
-
-GS 37.3
-
-12.01.2010
-
-01.04.2010
-
-§ 19 Abs. 3
-
-eingefügt
-
-GS 37.3
-
-12.01.2010
-
-01.04.2010
-
-§ 19 Abs. 3
-
-eingefügt
-
-GS 37.3
-
-12.01.2010
-
-01.04.2010
-
-§ 19 Abs. 3
-
-eingefügt
-
-GS 37.3
-
-12.01.2010
-
-01.04.2010
-
-§ 19 Abs. 3
-
-eingefügt
-
-GS 37.3
-
-12.01.2010
-
-01.04.2010
-
-§ 19 Abs. 3
-
-eingefügt
-
-GS 37.3
-
-12.01.2010
-
-01.04.2010
-
-§ 19 Abs. 3
-
-eingefügt
-
-GS 37.3
-
-12.01.2010
-
-01.04.2010
-
-§ 19 Abs. 3
-
-eingefügt
-
-GS 37.3
-
-12.01.2010
-
-01.04.2010
-
-§ 19 Abs. 3
-
-eingefügt
-
-GS 37.3
-
-12.01.2010
-
-01.04.2010
-
-§ 27 Abs. 2
-
-geändert
-
-GS 37.3
-
-12.01.2010
-
-01.04.2010
-
-§ 27 Abs. 2
-
-geändert
-
-GS 37.3
-
-12.01.2010
-
-01.04.2010
-
-§ 27 Abs. 2
-
-geändert
-
-GS 37.3
-
-12.01.2010
-
-01.04.2010
-
-§ 27 Abs. 2
-
-geändert
-
-GS 37.3
-
-12.01.2010
-
-01.04.2010
-
-§ 27 Abs. 2
-
-geändert
-
-GS 37.3
-
-12.01.2010
-
-01.04.2010
-
-§ 27 Abs. 2
-
-geändert
-
-GS 37.3
-
-12.01.2010
-
-01.04.2010
-
-§ 27 Abs. 2
-
-geändert
-
-GS 37.3
-
-12.01.2010
-
-01.04.2010
-
-§ 27 Abs. 2
-
-geändert
-
-GS 37.3
-
-12.01.2010
-
-01.04.2010
-
-§ 27 Abs. 2
-
-geändert
-
-GS 37.3
-
-12.01.2010
-
-01.04.2010
-
-§ 27 Abs. 2
-
-geändert
-
-GS 37.3
-
-12.01.2010
-
-01.04.2010
-
-§ 27 Abs. 2
-
-geändert
-
-GS 37.3
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.0694
-
-211.58
-
-13
-Beschlussdatum
-
-Inkraft seit
-
-Element
-
-Wirkung
-
-Publiziert mit
-
-12.01.2010
-
-01.04.2010
-
-§ 27 Abs. 2
-
-geändert
 
 GS 37.3
 
@@ -1003,246 +626,6 @@ GS 37.3
 
 01.04.2010
 
-§ 28
-
-totalrevidiert
-
-GS 37.3
-
-12.01.2010
-
-01.04.2010
-
-§ 28
-
-totalrevidiert
-
-GS 37.3
-
-12.01.2010
-
-01.04.2010
-
-§ 28
-
-totalrevidiert
-
-GS 37.3
-
-12.01.2010
-
-01.04.2010
-
-§ 28
-
-totalrevidiert
-
-GS 37.3
-
-12.01.2010
-
-01.04.2010
-
-§ 28
-
-totalrevidiert
-
-GS 37.3
-
-12.01.2010
-
-01.04.2010
-
-§ 28
-
-totalrevidiert
-
-GS 37.3
-
-12.01.2010
-
-01.04.2010
-
-§ 28
-
-totalrevidiert
-
-GS 37.3
-
-12.01.2010
-
-01.04.2010
-
-§ 28
-
-totalrevidiert
-
-GS 37.3
-
-12.01.2010
-
-01.04.2010
-
-§ 28
-
-totalrevidiert
-
-GS 37.3
-
-12.01.2010
-
-01.04.2010
-
-§ 28
-
-totalrevidiert
-
-GS 37.3
-
-12.01.2010
-
-01.04.2010
-
-§ 28
-
-totalrevidiert
-
-GS 37.3
-
-12.01.2010
-
-01.04.2010
-
-§ 28
-
-totalrevidiert
-
-GS 37.3
-
-12.01.2010
-
-01.04.2010
-
-§ 32 Abs. 1
-
-geändert
-
-GS 37.3
-
-12.01.2010
-
-01.04.2010
-
-§ 32 Abs. 1
-
-geändert
-
-GS 37.3
-
-12.01.2010
-
-01.04.2010
-
-§ 32 Abs. 1
-
-geändert
-
-GS 37.3
-
-12.01.2010
-
-01.04.2010
-
-§ 32 Abs. 1
-
-geändert
-
-GS 37.3
-
-12.01.2010
-
-01.04.2010
-
-§ 32 Abs. 1
-
-geändert
-
-GS 37.3
-
-12.01.2010
-
-01.04.2010
-
-§ 32 Abs. 1
-
-geändert
-
-GS 37.3
-
-12.01.2010
-
-01.04.2010
-
-§ 32 Abs. 1
-
-geändert
-
-GS 37.3
-
-12.01.2010
-
-01.04.2010
-
-§ 32 Abs. 1
-
-geändert
-
-GS 37.3
-
-12.01.2010
-
-01.04.2010
-
-§ 32 Abs. 1
-
-geändert
-
-GS 37.3
-
-12.01.2010
-
-01.04.2010
-
-§ 32 Abs. 1
-
-geändert
-
-GS 37.3
-
-12.01.2010
-
-01.04.2010
-
-§ 32 Abs. 1
-
-geändert
-
-GS 37.3
-
-12.01.2010
-
-01.04.2010
-
-§ 32 Abs. 1
-
-geändert
-
-GS 37.3
-
-12.01.2010
-
-01.04.2010
-
 § 32 Abs. 1
 
 geändert
@@ -1254,263 +637,6 @@ GS 37.3
 01.04.2010
 
 § 32 Abs. 3
-
-geändert
-
-GS 37.3
-
-12.01.2010
-
-01.04.2010
-
-§ 32 Abs. 3
-
-geändert
-
-GS 37.3
-
-12.01.2010
-
-01.04.2010
-
-§ 32 Abs. 3
-
-geändert
-
-GS 37.3
-
-12.01.2010
-
-01.04.2010
-
-§ 32 Abs. 3
-
-geändert
-
-GS 37.3
-
-12.01.2010
-
-01.04.2010
-
-§ 32 Abs. 3
-
-geändert
-
-GS 37.3
-
-12.01.2010
-
-01.04.2010
-
-§ 32 Abs. 3
-
-geändert
-
-GS 37.3
-
-12.01.2010
-
-01.04.2010
-
-§ 32 Abs. 3
-
-geändert
-
-GS 37.3
-
-12.01.2010
-
-01.04.2010
-
-§ 32 Abs. 3
-
-geändert
-
-GS 37.3
-
-12.01.2010
-
-01.04.2010
-
-§ 32 Abs. 3
-
-geändert
-
-GS 37.3
-
-12.01.2010
-
-01.04.2010
-
-§ 32 Abs. 3
-
-geändert
-
-GS 37.3
-
-12.01.2010
-
-01.04.2010
-
-§ 32 Abs. 3
-
-geändert
-
-GS 37.3
-
-12.01.2010
-
-01.04.2010
-
-§ 32 Abs. 3
-
-geändert
-
-GS 37.3
-
-12.01.2010
-
-01.04.2010
-
-§ 32 Abs. 3
-
-geändert
-
-GS 37.3
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.0694
-
-211.58
-
-14
-Beschlussdatum
-
-Inkraft seit
-
-Element
-
-Wirkung
-
-Publiziert mit
-
-12.01.2010
-
-01.04.2010
-
-§ 33 Abs. 1
-
-geändert
-
-GS 37.3
-
-12.01.2010
-
-01.04.2010
-
-§ 33 Abs. 1
-
-geändert
-
-GS 37.3
-
-12.01.2010
-
-01.04.2010
-
-§ 33 Abs. 1
-
-geändert
-
-GS 37.3
-
-12.01.2010
-
-01.04.2010
-
-§ 33 Abs. 1
-
-geändert
-
-GS 37.3
-
-12.01.2010
-
-01.04.2010
-
-§ 33 Abs. 1
-
-geändert
-
-GS 37.3
-
-12.01.2010
-
-01.04.2010
-
-§ 33 Abs. 1
-
-geändert
-
-GS 37.3
-
-12.01.2010
-
-01.04.2010
-
-§ 33 Abs. 1
-
-geändert
-
-GS 37.3
-
-12.01.2010
-
-01.04.2010
-
-§ 33 Abs. 1
-
-geändert
-
-GS 37.3
-
-12.01.2010
-
-01.04.2010
-
-§ 33 Abs. 1
-
-geändert
-
-GS 37.3
-
-12.01.2010
-
-01.04.2010
-
-§ 33 Abs. 1
-
-geändert
-
-GS 37.3
-
-12.01.2010
-
-01.04.2010
-
-§ 33 Abs. 1
-
-geändert
-
-GS 37.3
-
-12.01.2010
-
-01.04.2010
-
-§ 33 Abs. 1
 
 geändert
 
@@ -1806,23 +932,6 @@ eingefügt
 
 GS 2023.052
 
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.0694
-
-211.58
-
-15
-Beschlussdatum
-
-Inkraft seit
-
-Element
-
-Wirkung
-
-Publiziert mit
-
 27.06.2023
 
 08.07.2023
@@ -1842,6 +951,23 @@ Anhang 1
 Inhalt geändert
 
 GS 2023.052
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0694
+
+211.58
+
+13
+Beschlussdatum
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
 
 27.06.2023
 
@@ -1863,13 +989,33 @@ Inhalt geändert
 
 GS 2024.021
 
+20.05.2025
+
+01.06.2025
+
+Anhang 1
+
+Name und Inhalt geändert
+
+GS 2025.020
+
+20.05.2025
+
+01.06.2025
+
+Anhang 2
+
+Name und Inhalt geändert
+
+GS 2025.020
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.0694
 
 211.58
 
-16
+14
 
 Änderungstabelle - Nach Paragraf
 Element
@@ -1962,126 +1108,6 @@ geändert
 
 GS 37.3
 
-§ 6 Abs. 1
-
-12.01.2010
-
-01.04.2010
-
-geändert
-
-GS 37.3
-
-§ 6 Abs. 1
-
-12.01.2010
-
-01.04.2010
-
-geändert
-
-GS 37.3
-
-§ 6 Abs. 1
-
-12.01.2010
-
-01.04.2010
-
-geändert
-
-GS 37.3
-
-§ 6 Abs. 1
-
-12.01.2010
-
-01.04.2010
-
-geändert
-
-GS 37.3
-
-§ 6 Abs. 1
-
-12.01.2010
-
-01.04.2010
-
-geändert
-
-GS 37.3
-
-§ 6 Abs. 1
-
-12.01.2010
-
-01.04.2010
-
-geändert
-
-GS 37.3
-
-§ 6 Abs. 1
-
-12.01.2010
-
-01.04.2010
-
-geändert
-
-GS 37.3
-
-§ 6 Abs. 1
-
-12.01.2010
-
-01.04.2010
-
-geändert
-
-GS 37.3
-
-§ 6 Abs. 1
-
-12.01.2010
-
-01.04.2010
-
-geändert
-
-GS 37.3
-
-§ 6 Abs. 1
-
-12.01.2010
-
-01.04.2010
-
-geändert
-
-GS 37.3
-
-§ 6 Abs. 1
-
-12.01.2010
-
-01.04.2010
-
-geändert
-
-GS 37.3
-
-§ 6 Abs. 1
-
-12.01.2010
-
-01.04.2010
-
-geändert
-
-GS 37.3
-
 § 6a
 
 06.06.2017
@@ -2152,143 +1178,6 @@ eingefügt
 
 GS 37.3
 
-§ 19 Abs. 3
-
-12.01.2010
-
-01.04.2010
-
-eingefügt
-
-GS 37.3
-
-§ 19 Abs. 3
-
-12.01.2010
-
-01.04.2010
-
-eingefügt
-
-GS 37.3
-
-§ 19 Abs. 3
-
-12.01.2010
-
-01.04.2010
-
-eingefügt
-
-GS 37.3
-
-§ 19 Abs. 3
-
-12.01.2010
-
-01.04.2010
-
-eingefügt
-
-GS 37.3
-
-§ 19 Abs. 3
-
-12.01.2010
-
-01.04.2010
-
-eingefügt
-
-GS 37.3
-
-§ 19 Abs. 3
-
-12.01.2010
-
-01.04.2010
-
-eingefügt
-
-GS 37.3
-
-§ 19 Abs. 3
-
-12.01.2010
-
-01.04.2010
-
-eingefügt
-
-GS 37.3
-
-§ 19 Abs. 3
-
-12.01.2010
-
-01.04.2010
-
-eingefügt
-
-GS 37.3
-
-§ 19 Abs. 3
-
-12.01.2010
-
-01.04.2010
-
-eingefügt
-
-GS 37.3
-
-§ 19 Abs. 3
-
-12.01.2010
-
-01.04.2010
-
-eingefügt
-
-GS 37.3
-
-§ 19 Abs. 3
-
-12.01.2010
-
-01.04.2010
-
-eingefügt
-
-GS 37.3
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.0694
-
-211.58
-
-17
-Element
-
-Beschlussdatum
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
-
-§ 19 Abs. 3
-
-12.01.2010
-
-01.04.2010
-
-eingefügt
-
-GS 37.3
-
 § 24 Abs. 2
 
 26.10.2021
@@ -2311,126 +1200,6 @@ GS 37.3
 
 § 27 Abs. 2
 
-12.01.2010
-
-01.04.2010
-
-geändert
-
-GS 37.3
-
-§ 27 Abs. 2
-
-12.01.2010
-
-01.04.2010
-
-geändert
-
-GS 37.3
-
-§ 27 Abs. 2
-
-12.01.2010
-
-01.04.2010
-
-geändert
-
-GS 37.3
-
-§ 27 Abs. 2
-
-12.01.2010
-
-01.04.2010
-
-geändert
-
-GS 37.3
-
-§ 27 Abs. 2
-
-12.01.2010
-
-01.04.2010
-
-geändert
-
-GS 37.3
-
-§ 27 Abs. 2
-
-12.01.2010
-
-01.04.2010
-
-geändert
-
-GS 37.3
-
-§ 27 Abs. 2
-
-12.01.2010
-
-01.04.2010
-
-geändert
-
-GS 37.3
-
-§ 27 Abs. 2
-
-12.01.2010
-
-01.04.2010
-
-geändert
-
-GS 37.3
-
-§ 27 Abs. 2
-
-12.01.2010
-
-01.04.2010
-
-geändert
-
-GS 37.3
-
-§ 27 Abs. 2
-
-12.01.2010
-
-01.04.2010
-
-geändert
-
-GS 37.3
-
-§ 27 Abs. 2
-
-12.01.2010
-
-01.04.2010
-
-geändert
-
-GS 37.3
-
-§ 27 Abs. 2
-
-12.01.2010
-
-01.04.2010
-
-geändert
-
-GS 37.3
-
-§ 27 Abs. 2
-
 27.06.2023
 
 08.07.2023
@@ -2438,126 +1207,6 @@ GS 37.3
 geändert
 
 GS 2023.052
-
-§ 28
-
-12.01.2010
-
-01.04.2010
-
-totalrevidiert
-
-GS 37.3
-
-§ 28
-
-12.01.2010
-
-01.04.2010
-
-totalrevidiert
-
-GS 37.3
-
-§ 28
-
-12.01.2010
-
-01.04.2010
-
-totalrevidiert
-
-GS 37.3
-
-§ 28
-
-12.01.2010
-
-01.04.2010
-
-totalrevidiert
-
-GS 37.3
-
-§ 28
-
-12.01.2010
-
-01.04.2010
-
-totalrevidiert
-
-GS 37.3
-
-§ 28
-
-12.01.2010
-
-01.04.2010
-
-totalrevidiert
-
-GS 37.3
-
-§ 28
-
-12.01.2010
-
-01.04.2010
-
-totalrevidiert
-
-GS 37.3
-
-§ 28
-
-12.01.2010
-
-01.04.2010
-
-totalrevidiert
-
-GS 37.3
-
-§ 28
-
-12.01.2010
-
-01.04.2010
-
-totalrevidiert
-
-GS 37.3
-
-§ 28
-
-12.01.2010
-
-01.04.2010
-
-totalrevidiert
-
-GS 37.3
-
-§ 28
-
-12.01.2010
-
-01.04.2010
-
-totalrevidiert
-
-GS 37.3
-
-§ 28
-
-12.01.2010
-
-01.04.2010
-
-totalrevidiert
-
-GS 37.3
 
 § 28
 
@@ -2629,143 +1278,6 @@ geändert
 
 GS 37.3
 
-§ 32 Abs. 1
-
-12.01.2010
-
-01.04.2010
-
-geändert
-
-GS 37.3
-
-§ 32 Abs. 1
-
-12.01.2010
-
-01.04.2010
-
-geändert
-
-GS 37.3
-
-§ 32 Abs. 1
-
-12.01.2010
-
-01.04.2010
-
-geändert
-
-GS 37.3
-
-§ 32 Abs. 1
-
-12.01.2010
-
-01.04.2010
-
-geändert
-
-GS 37.3
-
-§ 32 Abs. 1
-
-12.01.2010
-
-01.04.2010
-
-geändert
-
-GS 37.3
-
-§ 32 Abs. 1
-
-12.01.2010
-
-01.04.2010
-
-geändert
-
-GS 37.3
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.0694
-
-211.58
-
-18
-Element
-
-Beschlussdatum
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
-
-§ 32 Abs. 1
-
-12.01.2010
-
-01.04.2010
-
-geändert
-
-GS 37.3
-
-§ 32 Abs. 1
-
-12.01.2010
-
-01.04.2010
-
-geändert
-
-GS 37.3
-
-§ 32 Abs. 1
-
-12.01.2010
-
-01.04.2010
-
-geändert
-
-GS 37.3
-
-§ 32 Abs. 1
-
-12.01.2010
-
-01.04.2010
-
-geändert
-
-GS 37.3
-
-§ 32 Abs. 1
-
-12.01.2010
-
-01.04.2010
-
-geändert
-
-GS 37.3
-
-§ 32 Abs. 1
-
-12.01.2010
-
-01.04.2010
-
-geändert
-
-GS 37.3
-
 § 32 Abs. 2
 
 26.10.2021
@@ -2777,246 +1289,6 @@ geändert
 GS 2021.089
 
 § 32 Abs. 3
-
-12.01.2010
-
-01.04.2010
-
-geändert
-
-GS 37.3
-
-§ 32 Abs. 3
-
-12.01.2010
-
-01.04.2010
-
-geändert
-
-GS 37.3
-
-§ 32 Abs. 3
-
-12.01.2010
-
-01.04.2010
-
-geändert
-
-GS 37.3
-
-§ 32 Abs. 3
-
-12.01.2010
-
-01.04.2010
-
-geändert
-
-GS 37.3
-
-§ 32 Abs. 3
-
-12.01.2010
-
-01.04.2010
-
-geändert
-
-GS 37.3
-
-§ 32 Abs. 3
-
-12.01.2010
-
-01.04.2010
-
-geändert
-
-GS 37.3
-
-§ 32 Abs. 3
-
-12.01.2010
-
-01.04.2010
-
-geändert
-
-GS 37.3
-
-§ 32 Abs. 3
-
-12.01.2010
-
-01.04.2010
-
-geändert
-
-GS 37.3
-
-§ 32 Abs. 3
-
-12.01.2010
-
-01.04.2010
-
-geändert
-
-GS 37.3
-
-§ 32 Abs. 3
-
-12.01.2010
-
-01.04.2010
-
-geändert
-
-GS 37.3
-
-§ 32 Abs. 3
-
-12.01.2010
-
-01.04.2010
-
-geändert
-
-GS 37.3
-
-§ 32 Abs. 3
-
-12.01.2010
-
-01.04.2010
-
-geändert
-
-GS 37.3
-
-§ 32 Abs. 3
-
-12.01.2010
-
-01.04.2010
-
-geändert
-
-GS 37.3
-
-§ 33 Abs. 1
-
-12.01.2010
-
-01.04.2010
-
-geändert
-
-GS 37.3
-
-§ 33 Abs. 1
-
-12.01.2010
-
-01.04.2010
-
-geändert
-
-GS 37.3
-
-§ 33 Abs. 1
-
-12.01.2010
-
-01.04.2010
-
-geändert
-
-GS 37.3
-
-§ 33 Abs. 1
-
-12.01.2010
-
-01.04.2010
-
-geändert
-
-GS 37.3
-
-§ 33 Abs. 1
-
-12.01.2010
-
-01.04.2010
-
-geändert
-
-GS 37.3
-
-§ 33 Abs. 1
-
-12.01.2010
-
-01.04.2010
-
-geändert
-
-GS 37.3
-
-§ 33 Abs. 1
-
-12.01.2010
-
-01.04.2010
-
-geändert
-
-GS 37.3
-
-§ 33 Abs. 1
-
-12.01.2010
-
-01.04.2010
-
-geändert
-
-GS 37.3
-
-§ 33 Abs. 1
-
-12.01.2010
-
-01.04.2010
-
-geändert
-
-GS 37.3
-
-§ 33 Abs. 1
-
-12.01.2010
-
-01.04.2010
-
-geändert
-
-GS 37.3
-
-§ 33 Abs. 1
-
-12.01.2010
-
-01.04.2010
-
-geändert
-
-GS 37.3
-
-§ 33 Abs. 1
 
 12.01.2010
 
@@ -3096,6 +1368,16 @@ Inhalt geändert
 
 GS 2024.021
 
+Anhang 1
+
+20.05.2025
+
+01.06.2025
+
+Name und Inhalt geändert
+
+GS 2025.020
+
 Anhang 2
 
 03.05.2016
@@ -3116,23 +1398,6 @@ Inhalt geändert
 
 GS 2017.074
 
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.0694
-
-211.58
-
-19
-Element
-
-Beschlussdatum
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
-
 Anhang 2
 
 24.08.2021
@@ -3142,6 +1407,23 @@ Anhang 2
 Inhalt geändert
 
 GS 2021.071
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0694
+
+211.58
+
+15
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
 
 Anhang 2
 
@@ -3173,14 +1455,24 @@ Inhalt geändert
 
 GS 2023.052
 
+Anhang 2
+
+20.05.2025
+
+01.06.2025
+
+Name und Inhalt geändert
+
+GS 2025.020
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.0694
 
 SGS 211.58 - Anhang 1
-Stand 01.07.2024
+Stand 01.06.2025
 
-Anhang 1 - Katalog der Geobasisdaten nach Bundesrecht
+Anhang 1 - Katalog der Geobasisdaten BL nach Bundesrecht
 ID
 
 Bezeichnung
@@ -3220,6 +1512,12 @@ laufende Änderungen
 
 [4]
 
+[7]
+
+[BJ]
+
+Zivilrechtsverwaltung
+
 A
 
 [BJ]
@@ -3234,19 +1532,15 @@ TBA
 
 A
 
+X
+
 [ASTRA]
 
 ARP
 
 A
 
-SGS 790 §§ 4, 6, 12
-
-[BAFU]
-
-Ebenrain
-
-A
+X
 
 SGS 790 §§ 4, 6, 12
 
@@ -3279,42 +1573,60 @@ SGS 790 §§ 4, 6, 12
 Ebenrain
 
 A
+
+SGS 790 §§ 4, 6, 12
+
+[BAFU]
+
+Ebenrain
+
+A
+
+X
 
 [V+D]
 
 [AGI]
 
-SGS 211 §§ 154-158, 159
+Gemeinden
 
-[15]
+A
 
-[16]
+X
 
-Zivilrechtsverwaltung
+SGS 455.11 § 11 Abs. 3
 
-SGS 211.61
+[BAFU]
 
-[13]
+[AUE]
 
-[14]
+Gemeinden
 
-[BJ]
+SGS 430 § 20
 
-SR 211.432.1 Art. 26 Abs. 1 Bst. a, Art. 27
+[ASTRA]
 
-[12]
-
-Open
-Government
-Data
-
-[7]
+TBA
 
 SGS 211 §§ 154-157, 159
 
+SR 211.432.1 Art. 26 Abs. 1 Bst. a, Art. 27
+
+SGS 211.61
+SGS 211 §§ 154-158, 159
+
 [8]
 
-Zugangsberechtigung
+[12]
+
+[13]
+
+[15]
+
+Zugangs- Open
+berechti- Governgung
+ment
+Data
 
 [6]
 
@@ -3323,6 +1635,10 @@ SR 210 Art. 949a Abs. 3; Art. 970 Abs. 2
 SR 210 Art. 949a Abs. 3; Art. 970
 
 ÖREB-Kataster
+
+[14]
+
+[16]
 
 SR 211.432.1 Art. 26 Abs. 1 Bst. b, c, Art. 98, 101 ff.
 14
@@ -3358,6 +1674,8 @@ SR 172.217.1 Art. 10 Abs. 3 Bst. a
 
 51
 
+66
+
 Kantonales Inventar der Hoch- und
 Übergangsmoore von nationaler, regionaler und
 lokaler Bedeutung
@@ -3369,10 +1687,13 @@ nationaler, regionaler und lokaler Bedeutung
 
 Plan für das Grundbuch (amtliche Vermessung)
 
-Katalog der Geobasisdaten BL nach Bundesrecht
+Inventar Trinkwasserversorgung in Notlagen
 
 SR 451 Art. 18b
 SR 451 Art. 18a, 18b
+
+X
+
 SR 451.31 Art. 3
 SR 451 Art. 18a, 18b
 SR 451.32 Art. 3
@@ -3384,472 +1705,13 @@ SR 510.62 Art. 29 ff.
 
 SGS 211 § 171 Abs. 1 Bst. a
 
-SR 211.432.2 Art. 5
+SR 211.432.2 Art. 7
 
 SGS 211.53 § 1
-
-Gemeinden
-
-X
-
-A
-
-Seite 1
-
-SGS 211.58 - Anhang 1
-Stand 01.07.2024
-
-ID
-
-Bezeichnung
-(GeoIG Art. 3)
-
-Rechtsgrundlagen
-(GeoIG Art. 3)
-
-Zuständige Stellen
-[Fachstelle Bund/Kanton]
-(GeoIG Art. 8 Abs. 1)
-
-[3] Bund
-[4] Kanton
-[1]
-52
-
-[2]
-Basisplan-AV-CH (amtliche Vermessung)
-
-[4]
-SGS 211.53 § 44
-
-ÖREB-Kataster
-
-[13] Gegenstand
-[15] Geplante oder
-laufende Änderungen
-
-[6] Bund
-[7] Kanton
-[8] Gemeinde
-[3]
-
-SR 510.62 Art. 29 ff.
-
-Georeferenzdaten
-
-[8]
-
-[12]
-
-[13]
-
-[15]
-
-Zugangsberechtigung
-
-Open
-Government
-Data
-
-[14]
-
-[16]
-
-[6]
-
-[7]
-
-[V+D]
-
-AGI
-
-X
-
-A
-
-[V+D]
-
-AGI
-
-X
-
-A
-
-[V+D]
-
-[AGI]
-
-Gemeinden
-
-X
-
-A
-
-[V+D]
-
-[AGI]
-
-Gemeinden
-
-X
-
-A
-
-[V+D]
-
-[AGI]
-
-Gemeinden
-
-X
-
-A
-
-[V+D]
-
-[AGI]
-
-Gemeinden
-
-X
-
-A
-
-[V+D]
-
-[AGI]
-
-Gemeinden
-
-X
-
-A
-
-[V+D]
-
-[AGI]
-
-Gemeinden
-
-X
-
-A
-
-[V+D]
-
-[AGI]
-
-Gemeinden
-
-X
-
-A
-
-[V+D]
-
-[AGI]
-
-Gemeinden
-
-X
-
-A
-
-SR 211.432.2 Art. 5
-54A
-
-54B
-
-55
-
-56
-
-57
-
-58
-
-Fixpunkte LFP2, HFP2 (amtliche Vermessung)
-
-Fixpunkte LFP3, HFP3 (amtliche Vermessung)
-
-Bodenbedeckung (amtliche Vermessung)
-
-Einzelobjekte (amtliche Vermessung)
-
-Höhen (amtliche Vermessung)
-
-Nomenklatur (amtliche Vermessung)
-
-SR 510.62 Art. 29 ff.
-
-SGS 211 § 171 Abs. 1 Bst. b
-
-SR 211.432.2 Art. 6
-
-SGS 211.53 § 27 Abs. 1
-
-SR 510.62 Art. 29 ff.
-
-SGS 211 § 171 Abs. 1 Bst. a
-
-SR 211.432.2 Art. 6
-
-SGS 211.53 § 27 Abs. 2
-
-SR 510.62 Art. 29 ff.
-
-SGS 211 § 171 Abs. 1 Bst. a, c
-
-SR 211.432.2 Art. 6
-
-SGS 211.53 § 27 Abs. 2
-
-SR 510.62 Art. 29 ff.
-
-SGS 211 § 171 Abs. 1 Bst. a, c
-
-SR 211.432.2 Art. 6
-
-SGS 211.53 § 27 Abs. 2
-
-SR 510.62 Art. 29 ff.
-
-SGS 211 § 171 Abs. 1 Bst. a, c
-
-SR 211.432.2 Art. 6
-
-SGS 211.53 § 27 Abs. 2
-
-SR 510.62 Art. 29 ff.
-
-SGS 211 § 171 Abs. 1 Bst. a
-
-SR 211.432.2 Art. 6
-
-SGS 145.91 §§ 15-17
-SGS 211.53 § 1
-
-59
-
-60
-
-61
-
-Liegenschaften (amtliche Vermessung)
-
-Gebäudeadressen (amtliche Vermessung)
-
-Dauernde Bodenverschiebungen (amtliche
-Vermessung)
-
-Katalog der Geobasisdaten BL nach Bundesrecht
-
-SR 510.62 Art. 29 ff.
-
-SGS 211 § 171 Abs. 1 Bst. a
-
-SR 211.432.2 Art. 6
-
-SGS 211.53 § 27 Abs. 2
-
-SR 510.62 Art. 29 ff.
-
-SGS 211 § 171 Abs. 1 Bst. a
-
-SR 211.432.2 Art. 6
-
-SGS 145.91 §§ 8-14
-
-SR 510.62 Art. 29 ff.
-
-SGS 211 § 171 Abs. 1 Bst. a
-
-SR 211.432.2 Art. 6
-
-SGS 211.53 §§ 35-38
-
-Seite 2
-
-SGS 211.58 - Anhang 1
-Stand 01.07.2024
-
-ID
-
-Bezeichnung
-(GeoIG Art. 3)
-
-Rechtsgrundlagen
-(GeoIG Art. 3)
-
-Zuständige Stellen
-[Fachstelle Bund/Kanton]
-(GeoIG Art. 8 Abs. 1)
-
-[3] Bund
-[4] Kanton
-[1]
-62A
-
-62B
-
-63
-
-64
-
-[2]
-Kantonsgrenzen (amtliche Vermessung)
-
-Gemeindegrenzen (amtliche Vermessung)
-
-Administrative Einteilungen (amtliche Vermessung)
-
-Rohrleitungen (amtliche Vermessung)
-
-Georeferenzdaten
-
-[13] Gegenstand
-[15] Geplante oder
-laufende Änderungen
-
-[6] Bund
-[7] Kanton
-[8] Gemeinde
-[3]
-
-[4]
-
-SR 510.62 Art. 29 ff.
-
-SGS 211 § 171 Abs. 1 Bst. b
-
-SR 211.432.2 Art. 6
-
-SGS 211.53 § 27 Abs. 1
-
-SR 510.62 Art. 29 ff.
-
-SGS 211 § 171 Abs. 1 Bst. a
-
-SR 211.432.2 Art. 6
-
-SGS 211.53 § 27 Abs. 2
-
-SR 510.62 Art. 29 ff.
-
-SGS 211 § 171 Abs. 1 Bst. a
-
-SR 211.432.2 Art. 6
-
-SGS 211.53 § 1, § 27 Abs. 2
-
-SR 510.62 Art. 29 ff.
-
-SGS 211 § 171 Abs. 1 Bst. a, c
-
-SR 211.432.2 Art. 6
-
-[6]
-
-[7]
-
-[V+D]
-
-AGI
-
-[V+D]
-
-[AGI]
-
-[V+D]
-
-ÖREB-Kataster
-
-[8]
-
-[12]
-
-[13]
-
-[15]
-
-Zugangsberechtigung
-
-Open
-Government
-Data
-
-[14]
-
-[16]
-
-X
-
-A
-
-Gemeinden
-
-X
-
-A
-
-[AGI]
-
-Gemeinden
-
-X
-
-A
-
-[V+D]
-
-[AGI]
-
-Gemeinden
-
-X
-
-A
-
-SGS 455.11 § 11 Abs. 3
-
-[BAFU]
-
-[AUE]
-
-Gemeinden
-
-SGS 430 § 20
-
-[ASTRA]
-
-TBA
-
-SGS 430 § 34
-
-[ASTRA]
-
-[ARP]
-
-[ARE]
-
-ARP
-
-A
-
-[ARE]
-
-ARP
-
-A
-
-SGS 211.53 § 27 Abs. 2
-
-SR 746.1 Art. 1
-66
-
-Inventar Trinkwasserversorgung in Notlagen
 
 SR 531.32 Art. 8
+
+X
 
 B
 
@@ -3862,21 +1724,138 @@ SR 700 Art. 3 Abs. 3 Bst. c, Art. 6 Abs. 3
 
 A
 
+X
+
 SR 172.217.1 Art. 10 Abs. 3 Bst. a
+
+Katalog der Geobasisdaten BL nach Bundesrecht
+
+Seite 1
+
+SGS 211.58 - Anhang 1
+Stand 01.06.2025
+
+ID
+
+Bezeichnung
+(GeoIG Art. 3)
+
+Rechtsgrundlagen
+(GeoIG Art. 3)
+
+Zuständige Stellen
+[Fachstelle Bund/Kanton]
+(GeoIG Art. 8 Abs. 1)
+
+[3] Bund
+[4] Kanton
+[1]
 67B
 
+[2]
 Velowegnetze kommunal
+
+Georeferenzdaten
+
+[13] Gegenstand
+[15] Geplante oder
+laufende Änderungen
+
+[6] Bund
+[7] Kanton
+[8] Gemeinde
+[3]
 
 SR 700 Art. 3 Abs. 3 Bst. c, Art. 6 Abs. 3
 
+[4]
+SGS 430 § 34
+
+ÖREB-Kataster
+
+[14]
+
+[16]
+
 A
 
+X
+
+ARP
+
+A
+
+X
+
+ARP
+
+A
+
+X
+
+A
+
+X
+
+A
+
+X
+
+A
+
+X
+
+X
+
+A
+
+X
+
+X
+
+A
+
+X
+
+A
+
+X
+
+A
+
+X
+
+[6]
+
+[7]
+
+[8]
+
+[ASTRA]
+
+[ARP]
+
 Gemeinden
+
+[ARE]
+
+[ARE]
+
+[12]
+
+[13]
+
+[15]
+
+Zugangs- Open
+berechti- Governgung
+ment
+Data
 
 SR 172.217.1 Art. 10 Abs. 3 Bst. a
 68
 
-Fruchtfolgeflächen gemäss Sachplan FFF
+Fruchtfolgeflächen
 
 SR 700 Art. 6 Abs. 2 Bst. a
 SR 700.1 Art. 26 ff., Art. 28 Abs. 2
@@ -3905,20 +1884,107 @@ SGS 400.11 §§ 5-6
 ARP
 [ARE]
 
+X
+
 TBA
+HBA
+
+73B
+
+Nutzungsplanung kommunal
+
+SR 700 Art. 14, 26
+
+SGS 400 §§ 18-32
+
+[ARE]
+
+[ARP]
+
+Gemeinden
+
+[ARE]
+
+[ARP]
+
+Gemeinden
 
 X
 
-A
+X
+
+SGS 400.11 §§ 7-19
+74
+
+Stand der Erschliessung
+
+SR 700 Art. 19
+SR 700.1 Art. 31f
+
+ARP
+76A
+
+Planungszonen kantonal
+
+SR 700 Art. 27
+
+SGS 400 § 53
+
+[ARE]
+
+TBA
+
+76B
+
+Planungszonen kommunal
+
+SR 700 Art. 27
+
+SGS 400 § 53
+
+[ARE]
+
+[ARP]
+
+Gemeinden
+
+[ASTRA]
+
+[ARP]
+
+Gemeinden
+
+[ASTRA]
+
+ARP
 
 HBA
 
+SGS 400 § 34
+79A
+
+Fusswegnetze
+
+SR 704 Art. 4, 16
+
+SGS 430 § 6 Abs. 1, § 21
+SGS 406.12 § 3
+
+79B
+
+Wanderwegnetze
+
+SR 704 Art. 4, 16
+
+SGS 430 § 6 Abs. 2, § 21
+SGS 406.12 §§ 1-2
+
 Katalog der Geobasisdaten BL nach Bundesrecht
 
-Seite 3
+Seite 2
 
 SGS 211.58 - Anhang 1
-Stand 01.07.2024
+Stand 01.06.2025
 
 ID
 
@@ -3935,10 +2001,8 @@ Zuständige Stellen
 [3] Bund
 [4] Kanton
 [1]
-73B
 
 [2]
-Nutzungsplanung kommunal
 
 Georeferenzdaten
 
@@ -3951,116 +2015,30 @@ laufende Änderungen
 [8] Gemeinde
 [3]
 
-SR 700 Art. 14, 26
-
 [4]
-SGS 400 §§ 18-32
 
 ÖREB-Kataster
 
-[6]
-
-[7]
-
 [8]
 
-[ARE]
-
-[ARP]
-
-Gemeinden
-
-[ARE]
-
-[ARP]
-
-Gemeinden
-
 [12]
-
-Zugangsberechtigung
-
-Open
-Government
-Data
-
-[16]
 
 [13]
 
 [15]
 
+Zugangs- Open
+berechti- Governgung
+ment
+Data
+
 [14]
 
-X
+[16]
 
-X
+[6]
 
-A
-
-SGS 400.11 §§ 7-19
-74
-
-Stand der Erschliessung
-
-SR 700 Art. 19
-
-A
-
-SR 700.1 Art. 31f
-ARP
-76A
-
-Planungszonen kantonal
-
-SR 700 Art. 27
-
-SGS 400 § 53
-
-[ARE]
-
-TBA
-
-X
-
-A
-
-X
-
-A
-
-HBA
-76B
-
-Planungszonen kommunal
-
-SR 700 Art. 27
-
-79A
-
-Fusswegnetze
-
-SR 704 Art. 4, 16
-
-SGS 400 § 53
-
-[ARE]
-
-[ARP]
-
-Gemeinden
-
-[ASTRA]
-
-[ARP]
-
-Gemeinden
-
-[ASTRA]
-
-ARP
-
-A
+[7]
 
 SGS 445 §§ 10-11, § 13
 
@@ -4083,6 +2061,7 @@ A
 SR 814.01 Art. 10
 
 SGS 780 §§ 4-6
+SGS 780.11 §§ 2, 3
 
 [BAFU]
 
@@ -4091,12 +2070,10 @@ AUE
 B
 
 SR 814.012 Art. 13, 16, 17
-
-SGS 780.11 §§ 2, 3
-
 SR 814.01 Art. 31
 
 SGS 780 §§ 27-31
+SGS 780.11 §§ 21, 22
 
 [BAFU]
 
@@ -4104,24 +2081,111 @@ AUE
 
 A
 
+X
+
 SR 814.600 Art. 4, 6
+SR 814.01 Art. 32c
 
-SGS 780.11 §§ 21, 22
+SGS 780 § 39
+SGS 780.11 § 38
 
-SGS 400 § 34
-SGS 430 § 6 Abs. 1, § 21
+[BAFU]
+
+AUE
 
 A
 
-SGS 406.12 § 3
-79B
+X
 
-Wanderwegnetze
+SR 814.680 Art. 5
+SR 814.01 Art. 44
 
-SR 704 Art. 4, 16
+SGS 780 §§ 7-8
+SGS 780.11 §§ 4-6
 
-SGS 430 § 6 Abs. 2, § 21
-SGS 406.12 §§ 1-2
+[BAFU]
+
+LHA
+
+A
+
+X
+
+SR 814.318.142.1 Art. 27
+SR 814.12 Art. 4
+
+SGS 780 § 37
+SGS 780.11 §§ 25-28
+
+[BAFU]
+
+AUE
+
+A
+
+X
+
+SR 814.01 Art. 44
+SR 814.20 Art. 7
+
+SGS 782 § 3 Abs. 1
+SGS 782.11 §§ 2-3
+
+[BAFU]
+
+AUE
+
+A
+
+X
+
+SR 814.201 Art. 4
+SR 814.20 Art. 7
+
+SGS 782 § 3 Abs. 2-4
+SGS 782.11
+
+[BAFU]
+
+[AUE]
+
+A
+
+X
+
+SR 814.201 Art. 5
+
+[BAFU]
+
+AUE
+
+A
+
+X
+
+[BAFU]
+
+AUE
+
+X
+
+X
+
+A
+
+X
+
+[BAFU]
+
+AUE
+
+X
+
+X
+
+A
+
+X
 
 SR 721.100 Art. 14
 81
@@ -4143,30 +2207,6 @@ Risikokataster (Erhebungen der Kantone)
 
 114
 
-Abfallanlagen
-
-Katalog der Geobasisdaten BL nach Bundesrecht
-
-Seite 4
-
-SGS 211.58 - Anhang 1
-Stand 01.07.2024
-
-ID
-
-Bezeichnung
-(GeoIG Art. 3)
-
-Rechtsgrundlagen
-(GeoIG Art. 3)
-
-Zuständige Stellen
-[Fachstelle Bund/Kanton]
-(GeoIG Art. 8 Abs. 1)
-
-[3] Bund
-[4] Kanton
-[1]
 116
 
 122
@@ -4179,7 +2219,8 @@ Zuständige Stellen
 
 130
 
-[2]
+Abfallanlagen
+
 Kataster der belasteten Standorte
 
 Kantonale Erhebungen der Luftbelastung
@@ -4194,177 +2235,24 @@ Kommunale Entwässerungsplanung GEP
 
 Gewässerschutzbereiche
 
-Georeferenzdaten
-
-[13] Gegenstand
-[15] Geplante oder
-laufende Änderungen
-
-[6] Bund
-[7] Kanton
-[8] Gemeinde
-[3]
-
-[4]
-
-SR 814.01 Art. 32c
-
-SGS 780 § 39
-
-SR 814.680 Art. 5
-
-SGS 780.11 § 38
-
-SR 814.01 Art. 44
-
-SGS 780 §§ 7-8
-
-SR 814.318.142.1 Art. 27
-
-SGS 780.11 §§ 4-6
-
-SR 814.12 Art. 4
-
-SGS 780 § 37
-
-SR 814.01 Art. 44
-
-SGS 780.11 §§ 25-28
-
-SR 814.20 Art. 7
-
-SGS 782 § 3 Abs. 1
-
-SR 814.201 Art. 4
-
-SGS 782.11 §§ 2-3
-
-SR 814.20 Art. 7
-
-SGS 782 § 3 Abs. 2-4
-
-SR 814.201 Art. 5
-
-SGS 782.2
-
 SR 814.20 Art. 19
 
 SGS 455.11 § 18
 
-ÖREB-Kataster
-
-[8]
-
-[12]
-
-[13]
-
-[15]
-
-Zugangsberechtigung
-
-Open
-Government
-Data
-
-[14]
-
-[16]
-
-[6]
-
-[7]
-
-[BAFU]
-
-AUE
-
-[BAFU]
-
-LHA
-
-A
-
-[BAFU]
-
-AUE
-
-A
-
-[BAFU]
-
-AUE
-
-A
-
-[BAFU]
-
-[AUE]
-
-[BAFU]
-
-AUE
-
-[BAFU]
-
-AUE
-
 X
-
-X
-
-A
-
-[BAFU]
-
-AUE
-
-X
-
-X
-
-A
-
-[BAFU]
-
-AUE
-
-B
-
-[BAFU]
-
-AUE
-
-A
-
-[BAFU]
-
-AUE
-
-B
-
-X
-
-A
 
 Gemeinden
-
-A
-
-A
 
 SR 814.201 Art. 29, 30, Anhang 4
 131
 
-Grundwasserschutzzonen
-
 132
+
+Grundwasserschutzzonen
 
 Grundwasserschutzareale
 
-134
-
-Wasserqualität (weitere Erhebungen)
+Katalog der Geobasisdaten BL nach Bundesrecht
 
 SR 814.20 Art. 20
 
@@ -4382,11 +2270,162 @@ SR 814.201 Art. 29, 30, Anhang 4
 
 SGS 455.11 § 18 Abs.1 Bst. b, § 32 Abs.3-4
 
+Seite 3
+
+SGS 211.58 - Anhang 1
+Stand 01.06.2025
+
+ID
+
+Bezeichnung
+(GeoIG Art. 3)
+
+Rechtsgrundlagen
+(GeoIG Art. 3)
+
+Zuständige Stellen
+[Fachstelle Bund/Kanton]
+(GeoIG Art. 8 Abs. 1)
+
+[3] Bund
+[4] Kanton
+[1]
+134
+
+[2]
+Wasserqualität (weitere Erhebungen)
+
+Georeferenzdaten
+
+[13] Gegenstand
+[15] Geplante oder
+laufende Änderungen
+
+[6] Bund
+[7] Kanton
+[8] Gemeinde
+[3]
+
 SR 814.20 Art. 58
 
-SGS 455 § 2 Abs. 2 Bst. a
-SGS 455.11 § 18
+[4]
 
+ÖREB-Kataster
+
+[12]
+
+[13]
+
+[15]
+
+[14]
+
+[16]
+
+[6]
+
+[7]
+
+[BAFU]
+
+AUE
+
+B
+
+[BAFU]
+
+AUE
+
+A
+
+[BAFU]
+
+AUE
+
+B
+
+[BAFU]
+
+AUE
+
+A
+
+X
+
+[BAFU]
+
+AUE
+
+A
+
+X
+
+[BAFU]
+
+AUE
+
+A
+
+X
+
+[BAFU]
+
+ARP
+
+A
+
+X
+
+SGS 780 § 12
+
+[BAFU]
+
+[ARP]
+
+A
+
+X
+
+SGS 516.31 § 8
+
+[BLW]
+
+Ebenrain
+
+A
+
+X
+
+[BLW]
+
+Ebenrain
+
+A
+
+X
+
+[BAFU]
+
+AfWW
+
+[BAFU]
+
+[ARP]
+
+[BAFU]
+
+Ebenrain
+
+SGS 455 § 2 Abs. 2 Bst. a
+
+[8]
+
+Zugangs- Open
+berechti- Governgung
+ment
+Data
+
+SGS 455.11 § 18
 136
 
 138
@@ -4406,155 +2445,46 @@ SGS 455.11 § 18
 SR 814.20 Art. 58
 
 SGS 455 § 2 Abs. 1
+
+X
+
 SGS 455.11 § 18
-
-Katalog der Geobasisdaten BL nach Bundesrecht
-
-Seite 5
-
-SGS 211.58 - Anhang 1
-Stand 01.07.2024
-
-ID
-
-Bezeichnung
-(GeoIG Art. 3)
-
-Rechtsgrundlagen
-(GeoIG Art. 3)
-
-Zuständige Stellen
-[Fachstelle Bund/Kanton]
-(GeoIG Art. 8 Abs. 1)
-
-[3] Bund
-[4] Kanton
-[1]
 139
 
 140
 
-[2]
-Inventar über Grundwasservorkommen und
-Wasserversorgungsanlagen
+Grundwasservorkommen
 
 Inventar der bestehenden Wasserentnahmen
 
-Georeferenzdaten
-
-[13] Gegenstand
-[15] Geplante oder
-laufende Änderungen
-
-[6] Bund
-[7] Kanton
-[8] Gemeinde
-[3]
-
-[4]
-
-[BAFU]
-
-AUE
-
-A
-
-[BAFU]
-
-AUE
-
-A
-
-[BAFU]
-
-ARP
-
-A
-
-SGS 780 § 12
-
-[BAFU]
-
-[ARP]
-
-SGS 516.31 § 8
-
-[BLW]
-
-Ebenrain
-
-A
-
-[BLW]
-
-Ebenrain
-
-A
-
-[BLW]
-
-Ebenrain
-
-A
-
-[BAFU]
-
-AfW
-
-SGS 454 § 39
-
-[15]
-
-[16]
-
-A
-
-SGS 445 §§ 9, 29
-
-[13]
-
-[14]
-
-[7]
-AUE
-
-SR 721.80 Art. 29a
-
-[12]
-
-Open
-Government
-Data
-
-[6]
+SR 814.20 Art. 58
 
 SGS 455.11 § 7
 
-[8]
+SR 721.80 Art. 29a
 
-Zugangsberechtigung
-
-[BAFU]
-
-SR 814.20 Art. 58
+SGS 445 §§ 9, 29
 
 SR 814.20 Art. 82
 
-ÖREB-Kataster
+SGS 454 § 39
 
 SR 814.201 Art. 36, 40
 141
 
 144
 
-145
-151
-
 Grundwasseraustritte, -fassungen und anreicherungsanlagen (Wasserkataster)
 
 Lärmbelastungskataster für Haupt- und übrige
 Strassen
+
+145
+
 Lärmempfindlichkeitsstufen (in Nutzungszonen)
+
+151
+
 Rebbaukataster
 
 SR 814.201 Art. 30
@@ -4573,8 +2503,6 @@ X
 
 X
 
-A
-
 SR 916.140 Art. 4
 SR 910.1 Art. 178 Abs. 5
 153
@@ -4584,10 +2512,8 @@ Landwirtschaftliche Kulturflächen
 SR 910.13 Art. 38, 45, 55, 56, 58-60, 63, 64, 113, Anhang 1-4
 SR 910.91 Art. 6, 9, 13, 14, 16, 24
 
-154
 157
 
-Gebietsüberwachung Schadorganismen
 Statische Waldgrenzen
 
 159
@@ -4598,9 +2524,7 @@ Waldabstandslinien
 
 Waldreservate
 
-SR 916.20 Art. 41
-
-SGS 516.31 § 2
+Katalog der Geobasisdaten BL nach Bundesrecht
 
 SR 921.0 Art. 10 Abs. 2, 13
 
@@ -4614,21 +2538,13 @@ SR 921.0 Art. 17
 
 SGS 400 §§ 95-97
 
-[BAFU]
-
-[ARP]
+SR 921.0 Art. 20 Abs. 4
 
 SGS 570 § 21
 
-[BAFU]
+SR 921.01 Art. 41
 
-Ebenrain
-
-[BAFU]
-
-AfW
-
-SR 921.0 Art. 20 Abs. 4
+SGS 790 §§ 12, 17-18
 
 Gemeinden
 
@@ -4642,34 +2558,22 @@ X
 
 X
 
+X
+
 A
 
 X
 
 A
 
-SR 921.01 Art. 41
-161
+X
 
-Forstliche Planung (Standortverhältnisse,
-Waldfunktionen)
+X
 
-Katalog der Geobasisdaten BL nach Bundesrecht
-
-SR 921.0 Art. 20
-
-SGS 570 §§ 15-20
-
-SR 921.01 Art. 18 Abs. 2
-
-SGS 570.11 §§ 24-29
-
-A
-
-Seite 6
+Seite 4
 
 SGS 211.58 - Anhang 1
-Stand 01.07.2024
+Stand 01.06.2025
 
 ID
 
@@ -4686,14 +2590,79 @@ Zuständige Stellen
 [3] Bund
 [4] Kanton
 [1]
+161
+
+166
 
 [2]
-
-[3]
+Forstliche Planung (Standortverhältnisse,
+Waldfunktionen)
 
 Gefahrenkarten
 
+Georeferenzdaten
+
+[13] Gegenstand
+[15] Geplante oder
+laufende Änderungen
+
+[6] Bund
+[7] Kanton
+[8] Gemeinde
+[3]
+
 [4]
+
+SR 921.0 Art. 20
+
+SGS 570 §§ 15-20
+
+SR 921.01 Art. 18 Abs. 2
+
+SGS 570.11 §§ 24-29
+
+SR 921.0 Art. 36
+
+SGS 570 § 13 Abs. 3
+
+SR 721.100 Art. 6
+SR 921.01 Art. 15 Abs. 1 Bst. b
+
+SGS 570.11 § 20 Abs. 2
+
+ÖREB-Kataster
+
+[14]
+
+[16]
+
+AfWW
+
+A
+
+X
+
+[BAFU]
+
+AfWW
+
+A
+
+X
+
+[BAFU]
+
+AfWW
+
+A
+
+X
+
+[6]
+
+[7]
+
+[BAFU]
 
 [8]
 
@@ -4703,53 +2672,10 @@ Gefahrenkarten
 
 [15]
 
-Zugangsberechtigung
-
-Open
-Government
+Zugangs- Open
+berechti- Governgung
+ment
 Data
-
-[14]
-
-[16]
-
-[6]
-
-[7]
-
-[BAFU]
-
-AfW
-
-A
-
-[BAFU]
-
-AfW
-
-A
-
-SGS 570 § 13 Abs. 3
-
-SR 721.100 Art. 6
-SR 921.01 Art. 15 Abs. 1 Bst. b
-
-ÖREB-Kataster
-
-[13] Gegenstand
-[15] Geplante oder
-laufende Änderungen
-
-[6] Bund
-[7] Kanton
-[8] Gemeinde
-
-SR 921.0 Art. 36
-166
-
-Georeferenzdaten
-
-SGS 570.11 § 20 Abs. 2
 
 SR 721.100.1 Art. 21, 27 Abs. 1 Bst. b
 SR 921.0 Art. 36
@@ -4773,7 +2699,7 @@ SGS 520 § 3
 
 [BAFU]
 
-[AfW]
+[AfWW]
 
 168B Jagdbanngebiete kantonal
 
@@ -4783,7 +2709,7 @@ SGS 520 § 31 Abs. 1
 
 [BAFU]
 
-AfW
+AfWW
 
 168C Jagdbanngebiete kommunal
 
@@ -4793,7 +2719,7 @@ SGS 520 § 31 Abs. 2
 
 [BAFU]
 
-[AfW]
+[AfWW]
 
 172
 
@@ -4819,9 +2745,11 @@ SGS 530.11 § 17 Abs. 1
 
 [BAFU]
 
-AfW
+AfWW
 
 A
+
+X
 
 SGS 972.11 § 2
 
@@ -4831,33 +2759,37 @@ ALV
 
 A
 
+X
+
 [BAG]
 
 [ALV]
 
-Gemeinden
-
-A
-A
-
-Gemeinden
-
-A
+182A Radondatenbank: kantonales Eigentum
 
 SR 814.501 Art. 162
-182A Radondatenbank: kantonales Eigentum
+
+Gemeinden
+
+A
+A
+
+Gemeinden
+
+A
+
 SR 510.620 Art. 23 Abs. 2
-SGS 972.11 § 2
 182B Radondatenbank: kommunales Eigentum
 
 SR 814.501 Art. 162
+
+SGS 972.11 § 2
 
 Gemeinden
 
 B
 
 SGS 211.58 § 20 Abs. 2
-
 182C Radondatenbank: privates Eigentum
 
 SR 814.501 Art. 162
@@ -4876,7 +2808,7 @@ Stromversorgungssicherheit: Netzgebiete
 
 SR 734.7 Art. 5 Abs. 1
 
-SGS 490 §§ 12a-12f
+SGS 490 § 30
 
 [ElCom]
 
@@ -4888,40 +2820,54 @@ A
 
 Kantonale Ausnahmetransportrouten
 
-SR 741.11 Art. 78 ff.
-
-SGS 435
-
 [ASTRA]
 
 TBA
 
 A
 
+[BAFU]
+
+AfWW
+
+A
+
+[BAFU]
+
+ARP
+
+A
+
 185
 
+187
+
 Rodungen und Rodungsersatz
+
+Pärke von nationaler Bedeutung
+
+Katalog der Geobasisdaten BL nach Bundesrecht
+
+SR 741.11 Art. 78 ff.
+
+SGS 435
 
 SR 921.0 Art. 5, 7
 
 SGS 570 § 3
 
-[BAFU]
-
-AfW
-
-A
-
 SR 921.01 Art. 7, 8
 
 SGS 570.11 §§ 3-7
 
-Katalog der Geobasisdaten BL nach Bundesrecht
+SR 451 Art. 23e-23h
 
-Seite 7
+X
+
+Seite 5
 
 SGS 211.58 - Anhang 1
-Stand 01.07.2024
+Stand 01.06.2025
 
 ID
 
@@ -4938,29 +2884,21 @@ Zuständige Stellen
 [3] Bund
 [4] Kanton
 [1]
+188
+189
 
 [2]
-
-[3]
-
-Pärke von nationaler Bedeutung
-
-188
-
 Kantonales Inventar der Kulturgüter von regionaler
 SR 520.31 Art. 2
 und lokaler Bedeutung
-
-189
-
 Kantonales Inventar der Trockenwiesen und weiden von nationaler, regionaler und lokaler
 Bedeutung
 
-Katalog der Geobasisdaten BL nach Bundesrecht
-
-[4]
+[3]
 
 SR 451 Art. 18a, 18b
+
+[4]
 
 ÖREB-Kataster
 
@@ -4979,10 +2917,9 @@ laufende Änderungen
 
 [15]
 
-Zugangsberechtigung
-
-Open
-Government
+Zugangs- Open
+berechti- Governgung
+ment
 Data
 
 [14]
@@ -4992,12 +2929,6 @@ Data
 [6]
 
 [7]
-
-[BAFU]
-
-Ebenrain
-
-A
 
 SGS 731.11 §§ 33-34
 
@@ -5015,96 +2946,40 @@ Ebenrain
 
 A
 
-SR 451 Art. 23e-23h
+X
 
-187
+A
 
-Georeferenzdaten
+X
+
+A
+
+X
+
+X
 
 SR 451.37 Art. 4
-
-Seite 8
-
-SGS 211.58 - Anhang 1
-Stand 01.07.2024
-
-ID
-
-Bezeichnung
-(GeoIG Art. 3)
-
-Rechtsgrundlagen
-(GeoIG Art. 3)
-
-Zuständige Stellen
-[Fachstelle Bund/Kanton]
-(GeoIG Art. 8 Abs. 1)
-
-[3] Bund
-[4] Kanton
-[1]
-
-[2]
-
-[3]
-
-[4]
-
-[6]
-
-[BAFU]
-
-SR 814.201 Art. 41a, 41b
 SR 814.20 Art. 36a
-
-[8]
-
-[12]
-
-[13]
-
-[15]
-
-Zugangsberechtigung
-
-Open
-Government
-Data
-
-[14]
-
-[16]
 
 ARP
 SGS 400 § 12a
 
 190A Gewässerraum kantonal
 
-[7]
+[BAFU]
 
-ÖREB-Kataster
-
-[13] Gegenstand
-[15] Geplante oder
-laufende Änderungen
-
-[6] Bund
-[7] Kanton
-[8] Gemeinde
-
-SR 814.20 Art. 36a
-
+SR 814.201 Art. 41a, 41b
 190B Gewässerraum kommunal
 
 Georeferenzdaten
 
+SR 814.20 Art. 36a
+
 X
 
 HBA
-
-A
-
 TBA
+
 SGS 400 § 12a
 
 [BAFU]
@@ -5133,7 +3008,7 @@ A
 
 [BAFU]
 
-AfW
+AfWW
 
 A
 
@@ -5146,6 +3021,10 @@ A
 [BAFU]
 
 AUE
+
+A
+
+Ebenrain
 
 A
 
@@ -5154,8 +3033,6 @@ Gemeinden
 X
 
 X
-
-A
 
 SR 814.201 Art. 41a, 41b
 191
@@ -5186,19 +3063,24 @@ Ruhezonen für Wildtiere (inkl. Routennetz)
 
 SR 922.01 Art. 4bis
 
-SGS 520 §§ 1 Abs. 2 Bst. c, 32
-SGS 520.11 § 23
-
 199
-
-210
 
 Nutzungseinschränkungen bei belasteten Böden
 
+210
+
+227
+228
+
 Lage und angrenzende Bereiche gemäss
-Störfallverordnung (Erhebung der Kantone)
+Störfallverordnung (Erhebungen der Kantone)
+Landwirtschaftliche Infrastrukturanlagen
+Amtliche Vermessung
 
 Katalog der Geobasisdaten BL nach Bundesrecht
+
+SGS 520 §§ 1 Abs. 2 Bst. c, 32
+SGS 520.11 § 23
 
 SR 814.01 Art. 34 Abs. 2
 
@@ -5215,13 +3097,32 @@ SGS 780 §§ 5
 SR 814.012 Art. 13
 
 SGS 780.11 §§ 2-3
+BLW
 
-Seite 9
+SR 913.1 Art. 59
+SR 211.432.2 Art. 6
+
+SGS 211 § 171 Abs. 1 Bst. a
+SGS 211.53
+SGS 145.91 §§ 6, 9-13
+SGS 111.12 §2
+
+[V+D]
+
+AGI
+
+X
+
+A
+
+X
+
+Seite 6
 
 SGS 211.58 - Anhang 2
-Stand 08.07.2023
+Stand 01.06.2025
 
-Anhang 2 - Katalog der Geobasisdaten nach kantonalem Recht
+Anhang 2 - Katalog der Geobasisdaten BL nach kantonalem Recht
 ID
 
 Bezeichnung
@@ -5229,25 +3130,24 @@ Bezeichnung
 
 Rechtsgrundlagen
 (GeoIG Art. 3)
-[4] Kanton
-
-[1]
-
-[2]
 
 Zuständige Stellen
 (GeoIG Art. 8 Abs. 1)
 
 Georeferenzdaten
 
+ÖREB-Kataster
+[13] Gegenstand
+
+[4] Kanton
+
+[1]
+
+[2]
+
 [7]
 
-Zugangs-
-
 Open
-
-berechtigung
-
 Government
 Data
 
@@ -5255,17 +3155,15 @@ Data
 
 [16]
 
-[13] Gegenstand
+[15] Geplante oder
+laufende Änderungen
 
 [7] Kanton
 [8] Gemeinde
 
 [4]
 
-ÖREB-Kataster
-
-[15] Geplante oder
-laufende Änderungen
+Zugangsberechtigung
 
 [8]
 
@@ -5315,10 +3213,20 @@ SGS 197 § Art.1 Abs. 3, 4
 
 11-BL
 
+12-BL
+
+13-BL
+
 Plan für das Grundbuch (amtliche Vermessung), Erweiterungen und
 Mehranforderungen gemäss DM.01-AV-BL
 
 Fixpunkte LFP3, HFP3 (amtliche Vermessung), Erweiterungen und
+Mehranforderungen gemäss DM.01-AV-BL
+
+Bodenbedeckung (amtliche Vermessung), Erweiterungen und
+Mehranforderungen gemäss DM.01-AV-BL
+
+Einzelobjekte (amtliche Vermessung), Erweiterungen und
 Mehranforderungen gemäss DM.01-AV-BL
 
 Katalog der Geobasisdaten BL nach Kantonsrecht
@@ -5332,6 +3240,8 @@ X
 
 A
 
+X
+
 [AGI]
 
 Gemeinden
@@ -5340,19 +3250,59 @@ X
 
 A
 
+X
+
+[AGI]
+
+Gemeinden
+
+X
+
+A
+
+X
+
+[AGI]
+
+Gemeinden
+
+X
+
+A
+
+X
+
 SGS 211.53 § 1
 SGS 211 § 171 Abs. 1 Bst. a
+SGS 211.53 § 6, § 27 Abs. 2
+SGS 211 § 171 Abs. 1 Bst. a, c
+SGS 211.53 § 6, § 27 Abs. 2
+SGS 211 § 171 Abs. 1 Bst. a, c
 SGS 211.53 § 6, § 27 Abs. 2
 
 Seite 1
 
 SGS 211.58 - Anhang 2
-Stand 08.07.2023
+Stand 01.06.2025
+ID
 
-12-BL
+Bezeichnung
+(GeoIG Art. 3)
 
-13-BL
+Rechtsgrundlagen
+(GeoIG Art. 3)
 
+Zuständige Stellen
+(GeoIG Art. 8 Abs. 1)
+
+Georeferenzdaten
+
+ÖREB-Kataster
+[13] Gegenstand
+
+[4] Kanton
+
+[1]
 14-BL
 
 15-BL
@@ -5363,12 +3313,7 @@ Stand 08.07.2023
 
 18-BL
 
-Bodenbedeckung (amtliche Vermessung), Erweiterungen und
-Mehranforderungen gemäss DM.01-AV-BL
-
-Einzelobjekte (amtliche Vermessung), Erweiterungen und
-Mehranforderungen gemäss DM.01-AV-BL
-
+[2]
 Nomenklatur (amtliche Vermessung), Erweiterungen und
 Mehranforderungen gemäss DM.01-AV-BL
 
@@ -5384,40 +3329,35 @@ Mehranforderungen gemäss DM.01-AV-BL
 Wegrechte (amtliche Vermessung), Erweiterungen und
 Mehranforderungen gemäss DM.01-AV-BL
 
-Katalog der Geobasisdaten BL nach Kantonsrecht
+19-BL Bergbau-Regale
 
-SGS 211 § 171 Abs. 1 Bst. a, c
-[AGI]
+Open
+Government
+Data
 
-Gemeinden
+[14]
 
-X
+[16]
 
-A
+[15] Geplante oder
+laufende Änderungen
 
-[AGI]
+[7] Kanton
+[8] Gemeinde
 
-Gemeinden
+[4]
 
-X
+Zugangsberechtigung
 
-A
+[7]
 
-[AGI]
+[8]
 
-Gemeinden
+[12]
 
-X
+[13]
 
-A
-
-[AGI]
-
-Gemeinden
-
-X
-
-A
+[15]
 
 [AGI]
 
@@ -5427,6 +3367,8 @@ X
 
 A
 
+X
+
 [AGI]
 
 Gemeinden
@@ -5435,13 +3377,36 @@ X
 
 A
 
+X
+
 [AGI]
 
 Gemeinden
 
-SGS 211.53 § 6, § 27 Abs. 2
-SGS 211 § 171 Abs. 1 Bst. a, c
-SGS 211.53 § 6, § 27 Abs. 2
+X
+
+A
+
+X
+
+[AGI]
+
+Gemeinden
+
+X
+
+A
+
+X
+
+[AGI]
+
+Gemeinden
+
+A
+
+X
+
 SGS 211 § 171 Abs. 1 Bst. a
 SGS 145.91 §§ 15-17
 SGS 211 § 171 Abs. 1 Bst. a
@@ -5451,17 +3416,7 @@ SGS 145.91 §§ 8-14
 SGS 211 § 171 Abs. 1 Bst. a
 SGS 211.53 § 6, § 27 Abs. 2
 SGS 211 §§ 161, 171 Abs. 1 Bst. a
-A
-
 SGS 211.53 § 6 Abs. 1 Bst. a, § 27 Abs. 2
-
-Seite 2
-
-SGS 211.58 - Anhang 2
-Stand 08.07.2023
-
-19-BL Bergbau-Regale
-
 SGS 381 § 3 Abs. 1
 
 FKD
@@ -5474,6 +3429,12 @@ A
 
 A
 
+X
+
+A
+
+X
+
 SGS 381.2 § 2
 20-BL Konzessionsgebiet Salzlager und Solen
 SGS 381.4
@@ -5483,7 +3444,7 @@ SGS 400 § 10
 
 ARP
 
-22-BL Kantonale Baulinien
+22-BL Kantonale Bau- und Strassenlinien
 
 SGS 400 § 12 Abs. 2 Bst. b-d
 
@@ -5509,7 +3470,67 @@ Gemeinden
 
 A
 
-25-BL Kommunale Baulinien
+Katalog der Geobasisdaten BL nach Kantonsrecht
+
+X
+
+X
+
+Seite 2
+
+SGS 211.58 - Anhang 2
+Stand 01.06.2025
+ID
+
+Bezeichnung
+(GeoIG Art. 3)
+
+Rechtsgrundlagen
+(GeoIG Art. 3)
+
+Zuständige Stellen
+(GeoIG Art. 8 Abs. 1)
+
+Georeferenzdaten
+
+ÖREB-Kataster
+[13] Gegenstand
+
+[4] Kanton
+
+[1]
+
+[2]
+
+Open
+Government
+Data
+
+[15] Geplante oder
+laufende Änderungen
+
+[7] Kanton
+[8] Gemeinde
+
+[4]
+
+Zugangsberechtigung
+
+[7]
+
+[8]
+
+[12]
+
+[13]
+
+[15]
+
+[14]
+
+[16]
+
+25-BL Kommunale Bau- und Strassenlinien
 
 SGS 400 §§ 35, 49
 
@@ -5522,6 +3543,8 @@ X
 X
 
 A
+
+X
 
 26-BL Sondernutzungspläne (Quartierpläne)
 
@@ -5539,15 +3562,14 @@ A
 
 X
 
-A
-
-SGS 400 § 124, 126
-27-BL Baugesuche
-
 BIT
 
 A
 
+X
+
+SGS 400 § 124, 126
+27-BL Baugesuche
 SGS 400.11 § 87 Abs. 2-6
 34-BL Hafengebiete Basel-Landschaft
 
@@ -5565,24 +3587,16 @@ TBA
 
 A
 
-Katalog der Geobasisdaten BL nach Kantonsrecht
-
-Seite 3
-
-SGS 211.58 - Anhang 2
-Stand 08.07.2023
-SGS 430 § 18
-36-BL Versorgungsrouten
+X
 
 TBA
 
 A
 
-TBA
+X
 
-A
+X
 
-SGS 435
 SGS 430 § 27
 37-BL Strassenkreise
 SGS 144.12 § 27 Abs. 3 Bst. c
@@ -5610,6 +3624,8 @@ AUE
 
 A
 
+X
+
 41-BL OeV-Netz und Haltestellen
 
 SGS 483.1 §§ 6-9
@@ -5617,6 +3633,8 @@ SGS 483.1 §§ 6-9
 BUD
 
 A
+
+X
 
 42-BL Nicht eidgenössisch konzessionierte Seilbahnen und Skilifte
 
@@ -5637,47 +3655,101 @@ SGS 489.11
 Festlegung der Weinbauproduktionsgebiete hinsichtlich der
 Ursprungsbezeichnung
 
-46-BL Fischpachtreviere
+Katalog der Geobasisdaten BL nach Kantonsrecht
 
 SGS 516.31 §§ 12-13
-SGS 530 § 7
-
-Gemeinden
 
 Ebenrain
-[AfW]
+
+Gemeinden
 
 B
 A
 
+X
+
+Seite 3
+
+SGS 211.58 - Anhang 2
+Stand 01.06.2025
+ID
+
+Bezeichnung
+(GeoIG Art. 3)
+
+Rechtsgrundlagen
+(GeoIG Art. 3)
+
+Zuständige Stellen
+(GeoIG Art. 8 Abs. 1)
+
+Georeferenzdaten
+
+ÖREB-Kataster
+[13] Gegenstand
+
+[4] Kanton
+
+[1]
+
+[2]
+
+46-BL Fischpachtreviere
+
+SGS 530 § 7
+
+Open
+Government
+Data
+
+[14]
+
+[16]
+
+[15] Geplante oder
+laufende Änderungen
+
+[7] Kanton
+[8] Gemeinde
+
+[4]
+
+Zugangsberechtigung
+
+[7]
+
+[8]
+
+[AfWW]
+
 Gemeinden
+
+[12]
+
+[13]
+
+[15]
 
 A
 
 SGS 570 § 31, 32
-AfW
-
 47-BL Forstreviere und Forstkreise
+
+AfWW
 
 A
 
-SGS 570.11 § 56
-
-Katalog der Geobasisdaten BL nach Kantonsrecht
-
-Seite 4
-
-SGS 211.58 - Anhang 2
-Stand 08.07.2023
-SGS 570 §§ 15, 18
-48-BL Betriebsplanung (Forstliche Planung)
-
-AfW
+AfWW
 
 B
 
 A
 
+X
+
+SGS 570.11 § 56
+SGS 570 §§ 15, 18
+48-BL Betriebsplanung (Forstliche Planung)
 SGS 570.11 §§ 30-34
 51-BL Bodenkarte und Auswertungskarten zu Böden
 
@@ -5707,6 +3779,8 @@ AIB
 
 A
 
+X
+
 55-BL Inventar der geschützten Naturobjekte kantonal
 
 SGS 790 § 12
@@ -5715,6 +3789,8 @@ Ebenrain
 
 A
 
+X
+
 56-BL Ornithologisches Inventar beider Basel
 
 SGS 790.11 §§ 2, 4 Abs. 1
@@ -5722,6 +3798,8 @@ SGS 790.11 §§ 2, 4 Abs. 1
 Ebenrain
 
 A
+
+X
 
 57-BL Reptilieninventar beider Basel
 
@@ -5737,13 +3815,21 @@ SGS 791 § 4
 
 ARP
 
-B
+A
+
+X
 
 ARP
 
 A
 
+X
+
+X
+
 Gemeinden
+
+X
 
 A
 
@@ -5768,10 +3854,59 @@ B
 
 Katalog der Geobasisdaten BL nach Kantonsrecht
 
-Seite 5
+Seite 4
 
 SGS 211.58 - Anhang 2
-Stand 08.07.2023
+Stand 01.06.2025
+ID
+
+Bezeichnung
+(GeoIG Art. 3)
+
+Rechtsgrundlagen
+(GeoIG Art. 3)
+
+Zuständige Stellen
+(GeoIG Art. 8 Abs. 1)
+
+Georeferenzdaten
+
+ÖREB-Kataster
+[13] Gegenstand
+
+[4] Kanton
+
+[1]
+
+[2]
+
+Zugangsberechtigung
+
+Open
+Government
+Data
+
+[14]
+
+[16]
+
+[15] Geplante oder
+laufende Änderungen
+
+[7] Kanton
+[8] Gemeinde
+
+[4]
+
+[7]
+
+[8]
+
+[12]
+
+[13]
+
+[15]
 
 62-BL Gebiet Römerstadt Augusta Raurica
 
@@ -5781,13 +3916,7 @@ AFK
 
 A
 
-63-BL Solarkataster
-
-SGS 490.11 § 8
-
-AUE
-
-A
+X
 
 64-BL Klimafunktionskarten (Planungshinweiskarten)
 
@@ -5796,6 +3925,8 @@ SGS 780 § 43
 LHA
 
 A
+
+X
 
 AUE
 
@@ -5812,6 +3943,8 @@ ARP
 
 A
 
+X
+
 67-BL Gewässerzustand
 
 SGS 445 § 9
@@ -5820,9 +3953,11 @@ AUE
 
 A
 
+X
+
 68-BL Fahrbahnzustand Kantonsstrassen mit Fotodokumentation
 
-SGS 144.12 § 28 Abs. 2 Bst. d
+SGS 144.12 § 25 Abs. 2 Bst. d
 
 TBA
 
@@ -5836,11 +3971,11 @@ AVS
 
 A
 
-STA
+AfDS
 
 A
 
-STA
+AfDS
 
 B
 
@@ -5850,6 +3985,7 @@ Kantonales Gebäude- und Wohnungsregister. Daten nach dem Anhang III
 der Verordnung über das kantonale Gebäude- und Wohnungsregister
 
 SGS 111 § 17f Abs. 1
+X
 
 SGS 111.12 Anhang III
 
@@ -5864,7 +4000,199 @@ AMB
 SGS 731.11 § 27a
 
 B
-STA
+AfDS
+
+73-BL Mehrwertabgaben
+74-BL Einschränkungen für Drohnen
+
+Katalog der Geobasisdaten BL nach Kantonsrecht
+
+SGS 404
+
+ARP
+
+SGS 520.11 §3
+
+AfWW
+
+GS 2024.057
+
+Ebenrain
+
+A
+A
+
+X
+
+Seite 5
+
+SGS 211.58 - Anhang 2
+Stand 01.06.2025
+ID
+
+Bezeichnung
+(GeoIG Art. 3)
+
+Rechtsgrundlagen
+(GeoIG Art. 3)
+
+Zuständige Stellen
+(GeoIG Art. 8 Abs. 1)
+
+Georeferenzdaten
+
+ÖREB-Kataster
+[13] Gegenstand
+
+[4] Kanton
+
+[1]
+
+[2]
+
+[7]
+
+Open
+Government
+Data
+
+[14]
+
+[16]
+
+[15] Geplante oder
+laufende Änderungen
+
+[7] Kanton
+[8] Gemeinde
+
+[4]
+
+Zugangsberechtigung
+
+[8]
+
+[12]
+
+[13]
+
+[15]
+
+75-BL Invasive Neobiota
+
+SGS 790.11 §3 Abs. 4
+
+AUE
+
+A
+
+X
+
+76-BL Bewilligungspflicht Solaranlagen
+
+SGS 400.11 § 94
+
+ARP
+
+A
+
+X
+
+77-BL Geschützte Arten
+
+SGS 790.11
+SGS 530.11
+
+AfWW
+Ebenrain
+
+B
+
+78-BL Vernehmlassung Ortsplanung
+
+SGS 400 §§ 14-52
+
+ARP
+
+B
+
+79-BL Weiherinventar
+
+SGS 790.31 § 10
+
+Ebenrain
+
+A
+
+80-BL Messpunkte ABC-Wehr
+
+SGS 731.11 §5d
+
+AMB
+
+B
+
+81-BL Abwasserbewilligungen SEL
+
+SGS 782.11 § 6
+
+AUE
+
+B
+
+82-BL Kleinkläranlagen
+
+SGS 782 § 15 Abs. 3 lit a
+SGS 782.11 § 27 Abs. 3 lit b
+
+AUE
+
+A
+
+X
+
+83-BL Alterswohnen
+
+SGS 941 §4, §14 Abs. 4
+
+AfG
+
+A
+
+X
+
+84-BL Standorte und Perimeter Mobilfunk- und Rundfunkantennen
+
+SGS 400 §§ 52a, 104a, 121a
+
+LHA
+
+A
+
+X
+
+85-BL Nichtionisierende Strahlung (NIS)
+
+SGS 144.61 §4 Abs. 4 lit g
+SGS 780 §40 Abs. 1
+
+LHA
+
+A
+
+X
+
+86-BL Zivilschutzorganisationen
+
+SGS 731
+SGS 732
+SGS 732.11
+
+AMB
+
+A
+
+X
 
 Katalog der Geobasisdaten BL nach Kantonsrecht
 
