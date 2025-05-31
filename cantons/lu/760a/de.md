@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "760a"
 title: "Wasserbauverordnung"
 lang: "de"
-version: "2020-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/760a/versions/3481/show_as_json"
+version: "2025-06-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/760a/versions/4472/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11284"
 format: "lexwork"
 ---
@@ -15,13 +15,13 @@ Wasserbauverordnung
 
 (WBV)
 
-vom 15.10.2019 (Stand 01.01.2020)
+vom 15.10.2019 (Stand 01.06.2025)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 3 Absatz 3, 6 Absatz 3, 8 Absatz 6, 9 Absatz 2, 10 Absatz 2, 17 Absatz 1, 20 Absatz 1, 28 Absatz 2 und 36 Absatz 5 des Wasserbaugesetzes vom 17. Juni 2019[^1],
+gestützt auf die §§ 3 Absatz 3, 6 Absatz 3, 8 Absatz 6, 9 Absatz 2, 10 Absatz 2, 17 Absatz 1, 17 Absatz 1<sup>bis</sup>, 20 Absatz 1, 28 Absatz 2 und 36 Absatz 5 des Wasserbaugesetzes vom 17. Juni 2019[^1],
 
-auf Antrag des Bau-, Umwelt- und Wirtschaftsdepartementes,
+auf Antrag des Bau-, Umwelt- und Wirtschaftsdepartementes, \*
 
 beschliesst:
 
@@ -151,6 +151,11 @@ beschliesst:
 
 <sup>3</sup> Spätestens mit Beginn der öffentlichen Bekanntmachung und bis zur rechtskräftigen Erledigung des Bewilligungsverfahrens ist das Wasserbauprojekt auf gut erkennbare Weise auszustecken oder zu markieren. Die Instruktions- und, während des Beschwerdeverfahrens, die Beschwerdeinstanz können die vorzeitige Beseitigung der Aussteckung oder Markierung verfügen, wenn es der Stand des Verfahrens erlaubt.
 
+<sup>4</sup> Auf die frühzeitige Unterbreitung des Entwurfs des Landerwerbsvertrags an die betroffenen Grundeigentümerschaften kann in der Regel verzichtet werden: \*
+
+- a. bei einem Erwerb von Flächen unter 20 m² oder
+- b. wenn die betroffenen Grundeigentümerschaften mit zumutbarem Aufwand nicht innert nützlicher Frist aufgefunden werden können.
+
 ###### § 11 Einsprachen
 
 <sup>1</sup> Nach Ablauf der Einsprachefrist leitet die Gemeinde die Einsprachen mit ihrer Vernehmlassung an die Instruktionsinstanz weiter. Es können Einspracheverhandlungen durchgeführt werden.
@@ -244,12 +249,16 @@ G 2019-044
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 15.10.2019 | 01.01.2020 | Erstfassung | G 2019-044 |
+| Ingress | 15.04.2025 | 01.06.2025 | geändert | G 2025-042 |
+| § 10 Abs. 4 | 15.04.2025 | 01.06.2025 | eingefügt | G 2025-042 |
 
 # Änderungstabelle - nach Beschlussdatum
 
 | Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | 15.10.2019 | 01.01.2020 | Erlass | Erstfassung | G 2019-044 |
+| 15.04.2025 | 01.06.2025 | Ingress | geändert | G 2025-042 |
+| 15.04.2025 | 01.06.2025 | § 10 Abs. 4 | eingefügt | G 2025-042 |
 
 [^1]: SRL Nr. 760
 [^2]: SRL Nr. 760
