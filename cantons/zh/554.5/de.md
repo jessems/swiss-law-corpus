@@ -3,20 +3,20 @@ jurisdiction: "ZH"
 number: "554.5"
 title: "Hundegesetz"
 lang: "de"
-version: "2023-01-01"
-source: "https://zh.odat.ch/cc/554.5-119.html"
+version: "2025-06-01"
+source: "https://zh.odat.ch/cc/554.5-129.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22871"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Hundegesetz
+Hundegesetz (HuG)[^1]
 
-(vom 14. April 2008)[^1][^2]
+(vom 14. April 2008)[^2][^3]
 
 Der Kantonsrat,
 
-nach Einsichtnahme in die Anträge des Regierungsrates vom 18. April 2007[^3] und der Kommission für Justiz und öffentliche Sicherheit vom 8. November 2007[^4],
+nach Einsichtnahme in die Anträge des Regierungsrates vom 18. April 2007[^4] und der Kommission für Justiz und öffentliche Sicherheit vom 8. November 2007[^5],
 
 beschliesst:
 
@@ -26,7 +26,7 @@ beschliesst:
 
 Dieses Gesetz bezweckt den sicheren und verantwortungsbewussten Umgang mit Hunden.
 
-###### § 2 Zuständigkeiten – a. Der Gemeinden
+###### § 2 Zuständigkeiten – a. der Gemeinden
 
 <sup>1</sup> Die Gemeinden sind zuständig für den Vollzug dieses Gesetzes.
 
@@ -39,7 +39,7 @@ Dieses Gesetz bezweckt den sicheren und verantwortungsbewussten Umgang mit Hunde
 - e. Sie können hundefreundliche Zonen signalisieren.
 - f. Sie ordnen bei Verstössen gegen dieses Gesetz die erforderlichen Massnahmen an, sofern dafür nicht die Direktion zuständig ist.
 
-###### § 3 b. Des Kantons
+###### § 3 b. des Kantons
 
 <sup>1</sup> Direktion im Sinne dieses Gesetzes ist die für das Veterinärwesen zuständige Direktion.
 
@@ -48,9 +48,9 @@ Dieses Gesetz bezweckt den sicheren und verantwortungsbewussten Umgang mit Hunde
 - a. erteilt die nach diesem Gesetz notwendigen Bewilligungen,
 - b. nimmt Meldungen bei Verletzungen und auffälligem Verhalten entgegen,
 - c. kontrolliert aufgrund von Risikobeurteilungen die Hundehaltung,
-- d. nimmt die Ersatzvornahme vor, wenn sich die Halterin oder der Halter weigert, den Hund gemäss Tierseuchenverordnung[^5] kennzeichnen zu lassen,
+- d. nimmt die Ersatzvornahme vor, wenn sich die Halterin oder der Halter weigert, den Hund gemäss Tierseuchenverordnung[^6] kennzeichnen zu lassen,
 - e. trifft die notwendigen Anordnungen gemäss § 18, wenn keine Haftpflichtversicherung gemäss § 6 abgeschlossen werden kann,
-- f. trifft die notwendigen Anordnungen gemäss § 18, wenn sich die Halterin oder der Halter weigert, eine praktische Hundeausbildung gemäss § 7 zu absolvieren,
+- f. [^1] trifft die notwendigen Anordnungen gemäss § 18, wenn sich die Halterin oder der Halter weigert, eine Hundeausbildung gemäss § 7 zu absolvieren,
 - g. trifft weitere Massnahmen gemäss §§ 17–19.
 
 ###### § 4 c. Information
@@ -73,16 +73,18 @@ Die Gemeinden und die Direktion informieren einander über die in ihrem Zuständ
 
 <sup>2</sup> Auf Verlangen ist der entsprechende Nachweis zu erbringen.
 
-###### § 7 Praktische Hundeausbildung
+###### § 7[^1] Hundeausbildung
 
-<sup>1</sup> Wer einen Hund hält oder erwirbt, der einem grossen oder massigen Rassetyp angehört oder dessen Haltung eine Bewilligung voraussetzt, muss nachweisen, dass sie oder er eine anerkannte praktische Hundeausbildung absolviert hat.
+<sup>1</sup> Wer einen Hund hält, muss mit ihm eine anerkannte praktische Hundeausbildung besuchen.
 
-<sup>2</sup> Der Regierungsrat
+<sup>2</sup> Wer erstmals einen Hund hält, muss zudem eine anerkannte theoretische Hundeausbildung absolvieren.
 
-- a. bezeichnet die grossen oder massigen Rassetypen (Rassetypenliste I),
-- b. regelt die Anerkennung von praktischen Hundeausbildungen,
-- c. legt Art und Umfang der zu absolvierenden praktischen Hundeausbildung fest,
-- d. legt fest, ab welchem Zeitpunkt die erforderliche praktische Hundeausbildung nachzuweisen ist,
+<sup>3</sup> Der Regierungsrat
+
+- a. legt die Anforderungen an die erstmalige Hundehaltung fest,
+- b. kann Ausnahmen von der Ausbildungspflicht vorsehen,
+- c. legt Zeitpunkt, Inhalt und Umfang der Hundeausbildung fest,
+- d. regelt die Anerkennung von Personen, die solche Ausbildungen durchführen.
 - e. regelt das weitere Verfahren.
 
 ###### § 8 Hunderassen mit erhöhtem Gefahrenpotenzial
@@ -132,7 +134,7 @@ Es ist verboten, Hunde mitzuführen oder freizulassen:
 - b. an verkehrsreichen Strassen,
 - c. in öffentlichen Verkehrsmitteln, an Bahnhöfen und an Haltestellen,
 - d. an Orten, die von den zuständigen Behörden entsprechend signalisiert wurden,
-- e. [^6] im Wald und am Waldrand vom 1. April bis 31. Juli, ausgenommen Jagd-, Rettungs- und Diensthunde beim Einsatz und bei der Ausbildung.
+- e. [^7] im Wald und am Waldrand vom 1. April bis 31. Juli, ausgenommen Jagd-, Rettungs- und Diensthunde beim Einsatz und bei der Ausbildung.
 
 <sup>2</sup> Hunde sind im öffentlich zugänglichen Raum anzuleinen, wenn
 
@@ -160,13 +162,13 @@ Hunde sind so zu beaufsichtigen, dass Dritte nicht durch andauerndes Gebell oder
 
 ###### § 15 Streunende Hunde
 
-Die Polizei fängt streunende Hunde ein und meldet sie der Meldestelle für gefundene Tiere nach Art. 720a Abs. 2 ZGB[^7].
+Die Polizei fängt streunende Hunde ein und meldet sie der Meldestelle für gefundene Tiere nach Art. 720a Abs. 2 ZGB[^8].
 
 # D. Meldungen, Abklärungen und Massnahmen
 
 ###### § 16 Meldungen bei Verletzungen und auffälligem Verhalten
 
-<sup>1</sup> Die gemäss eidgenössischer Tierschutzverordnung[^8] bestehende Meldepflicht bei erheblichen Verletzungen und Anzeichen eines übermässigen Aggressionsverhaltens gilt über die dort genannten Personenkreise hinaus für Gemeinden, Strafuntersuchungsbehörden, Gerichte, Polizei und für Tierheime, die Verzichts- und Findelhunde weitervermitteln.
+<sup>1</sup> Die gemäss eidgenössischer Tierschutzverordnung[^9] bestehende Meldepflicht bei erheblichen Verletzungen und Anzeichen eines übermässigen Aggressionsverhaltens gilt über die dort genannten Personenkreise hinaus für Gemeinden, Strafuntersuchungsbehörden, Gerichte, Polizei und für Tierheime, die Verzichts- und Findelhunde weitervermitteln.
 
 <sup>2</sup> Die zuständige Stelle nimmt ebenfalls Meldungen von geschädigten Personen und aus der Bevölkerung entgegen.
 
@@ -215,15 +217,15 @@ Die Polizei fängt streunende Hunde ein und meldet sie der Meldestelle für gefu
 
 # E. Registrierung
 
-###### § 20 Zentrale Registrierung
+###### § 20[^1] Zentrale Registrierung
 
-<sup>1</sup> Registrierungsstelle im Sinne der Tierseuchenverordnung für im Kanton Zürich gehaltene Hunde ist die Animal Identity Service AG, Bern (ANIS AG).
+<sup>1</sup> Der Regierungsrat bezeichnet in der Verordnung die Stelle nach Art. 30 Abs. 2 des Tierseuchengesetzes vom 1. Juli 1966[^9], welche die zentrale Datenbank zur Registrierung der Hunde führt.
 
 <sup>2</sup> Die Direktion hat kostenlosen Zugang zu den registrierten Daten über Hundehaltungen im Kanton Zürich. Sie kann diese mit weiteren Daten ergänzen, die sie für den Vollzug dieses Gesetzes benötigt.
 
 <sup>3</sup> Die Gemeinden haben kostenlosen Zugang zu den registrierten Daten über Hundehaltungen in ihrer Gemeinde. Sie können diese mit weiteren Daten ergänzen, die sie für den Vollzug dieses Gesetzes benötigen.
 
-<sup>4</sup> Die Gemeinden können mit der ANIS AG vereinbaren, dass diese Leistungen erbringt, die über Abs. 3 hinausgehen.
+<sup>4</sup> Die Gemeinden können mit der Registrierungsstelle vereinbaren, dass diese Leistungen erbringt, die über Abs. 3 hinausgehen.
 
 ###### § 21 Meldungen an die Gemeinde
 
@@ -323,11 +325,18 @@ Das Gesetz über das Halten von Hunden vom 14. März 1971 wird aufgehoben.
 
 <sup>6</sup> Halterinnen und Halter, die gestützt auf bisheriges Recht über keine Bewilligung für die Befreiung ihres Hundes vom Leinen- oder Maulkorbzwang verfügen, unterstehen bis zur Erteilung der Haltebewilligung den Bestimmungen des bisherigen Rechts.
 
-[^1]: OS 64, 665.
-[^2]: Inkrafttreten: 1. Januar 2010.
-[^3]: ABl 2007, 732.
-[^4]: ABl 2007, 2177.
-[^5]: LS 916.22.
-[^6]: Eingefügt durch Jagdgesetz vom 1. Februar 2021 (OS 77, 600; ABl 2018-04-20). In Kraft seit 1. Januar 2023.
-[^7]: SR 210.
-[^8]: SR 455.1.
+# Übergangsbestimmung zur Änderung vom 18. Januar 2021
+
+(OS 80, 115)
+
+Der Regierungsrat regelt die Anerkennung von Hundekursen, die gemäss bisherigem Recht besucht worden sind, und die Verpflichtung zum Besuch von Hundekursen bei Hunden, für die bisher keine Ausbildungsverpflichtung bestand.
+
+[^1]: Fassung gemäss G vom 18. Januar 2021 (OS 80, 115; ABl 2019-04-26). In Kraft seit 1. Juni 2025.
+[^2]: OS 64, 665.
+[^3]: Inkrafttreten: 1. Januar 2010.
+[^4]: ABl 2007, 732.
+[^5]: ABl 2007, 2177.
+[^6]: LS 916.22.
+[^7]: Eingefügt durch Jagdgesetz vom 1. Februar 2021 (OS 77, 600; ABl 2018-04-20). In Kraft seit 1. Januar 2023.
+[^8]: SR 210.
+[^9]: SR 455.1.
