@@ -1,270 +1,417 @@
 ---
 jurisdiction: "ZH"
 number: "414.422.2"
-title: "Reglement zum Joint Degree Masterstudiengang Fachdidaktik Schulsprache Deutsch an der Pädagogischen Hochschule Zürich und an der Philosophischen Fakultät der Universität Zürich"
+title: "Reglement über den Joint Degree Masterstudiengang Fachdidaktik Schulsprache Deutsch an der Pädagogischen Hochschule Zürich und an der Universität Züric"
 lang: "de"
-version: "2012-08-01"
-source: "https://zh.odat.ch/cc/414.422.2-078.html"
+version: "2025-06-01"
+source: "https://zh.odat.ch/cc/414.422.2-129.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23884"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Reglement zum Joint Degree Masterstudiengang Fachdidaktik Schulsprache Deutsch an der Pädagogischen Hochschule Zürich und an der Philosophischen Fakultät der Universität Zürich
+Reglement über den Joint Degree Masterstudiengang Fachdidaktik Schulsprache Deutsch an der Pädagogischen Hochschule Zürich und an der Universität Zürich
 
-(vom 22. Mai 2012)[^1][^2]
+(vom 12. November 2024)[^1][^2]
 
 Der Fachhochschulrat,
 
-gestützt auf § 10 Abs. 3 lit. c des Fachhochschulgesetzes vom 2. April 2007[^3],
+gestützt auf § 10 Abs. 4 lit. c des Fachhochschulgesetzes vom 2. April 2007[^3],
 
 beschliesst:
 
 # A. Allgemeine Bestimmungen
 
-###### § 1 Geltungsbereich
+###### § 1 Gegenstand und Geltungsbereich
 
-Dieses Reglement regelt den spezialisierten Joint Degree Masterstudiengang Fachdidaktik Schulsprache Deutsch an der Pädagogischen Hochschule Zürich (PHZH) und an der Philosophischen Fakultät (PhF) der Universität Zürich (UZH).
+<sup>1</sup> Dieses Reglement regelt den spezialisierten Joint Degree Masterstudiengang Fachdidaktik Schulsprache Deutsch an der Pädagogischen Hochschule Zürich (PHZH) und an der Philosophischen Fakultät der Universität Zürich (PhF UZH).
+
+<sup>2</sup> Dieses Reglement gilt für
+
+- a. Bewerberinnen und Bewerber zu diesem Studiengang,
+- b. Studierende dieses Studiengangs.
 
 ###### § 2 Trägerschaft
 
-<sup>1</sup> Die PHZH und die PhF sind gemeinsam Träger des Studiengangs, wobei der Studiengang administrativ der Abteilung Sekundarstufe II / Berufsbildung des Prorektorats Ausbildung der PHZH angegliedert ist. Leading House ist die PHZH.
+<sup>1</sup> Die PHZH und die PhF UZH sind gemeinsam Trägerinnen des Studiengangs, wobei der Studiengang administrativ dem Prorektorat Ausbildung der PHZH angegliedert ist. Leading House ist die PHZH.
 
-<sup>2</sup> Einzelheiten zu Trägerschaft und Gremien sind in einer gemeinsamen Vereinbarung geregelt.
+<sup>2</sup> Die Organisation des Studiengangs, insbesondere Einzelheiten zu Trägerschaft und Gremien, sind in einer gemeinsamen Kooperationsvereinbarung geregelt.
 
-###### § 3 Zielsetzung
+###### § 3 Akademischer Titel
 
-Der Studiengang hat das Ziel, die Studierenden für den Unterricht an Pädagogischen Hochschulen oder an anderen Institutionen, die im Bereich Fachdidaktik lehren und forschen, zu qualifizieren.
+Die PHZH und die PhF UZH verleihen für einen erfolgreich absolvierten Studiengang gemeinsam den akademischen Titel «Master of Arts PHZH UZH in Fachdidaktik Schulsprache Deutsch». Die englische Übersetzung lautet «Master of Arts PHZH UZH in Teaching German».
 
-###### § 4 Akademischer Titel
+###### § 4 Anwendbares Recht
 
-Die PHZH und die UZH verleihen für einen erfolgreich absolvierten Studiengang gemeinsam den akademischen Titel: «Master of Arts PHZH UZH in Fachdidaktik Schulsprache Deutsch». Die englische Übersetzung lautet «Master of Arts PHZH UZH in Teaching German».
+<sup>1</sup> Ergänzend zu diesem Reglement gelten die Bestimmungen der PHZH. Vorbehalten bleibt Abs. 2.
 
-###### § 5 Studienplan
+<sup>2</sup> Das Recht der UZH ist anwendbar:
 
-Die PHZH und die PhF erlassen je einen identischen Studienplan (UZH: Studienordnung) für den Studiengang, worin die vorliegenden Regelungen zu den Zulassungsbedingungen, zum Zulassungsverfahren, zu den Anforderungen für den Masterabschluss, den Modalitäten der Prüfungen und Leistungsnachweise sowie zur Vergabe von Kreditpunkten nach dem Europäischen Kreditpunktetransfer- und Akkumulierungssystem (European Credit Transfer and Accumulation System, ECTS) ausgeführt werden.
+- a. für das Erbringen von Studienleistungen im Rahmen von Modulen an der UZH,
+- b. für die An- und Abmeldemodalitäten zu Modulen der UZH,
+- c. bei Aufenthalten in Räumlichkeiten und der Nutzung von Infrastruktur der UZH,
+- d. bei unredlichem Verhalten und Disziplinarverstössen, sofern diese an der UZH begangen wurden und die PHZH nicht die Disziplinarhoheit beansprucht.
 
-###### § 6 Lenkungsausschuss
+<sup>3</sup> Die Zuständigkeit für Mitteilungen und den Erlass von Verfügungen richtet sich nach den Vorgaben von Abs. 1 und 2.
 
-<sup>1</sup> Der Lenkungsausschuss setzt sich aus insgesamt fünf Vertreterinnen oder Vertretern der PHZH und der UZH zusammen.
+<sup>4</sup> Über Fragen, die durch die rechtlichen Grundlagen gemäss Abs. 1 und 2 nicht geregelt sind, entscheiden die Prorektorin oder der Prorektor Ausbildung der PHZH und die Studiendekanin oder der Studiendekan der PhF UZH gemeinsam.
 
-<sup>2</sup> Er ist für alle Bereiche zuständig, soweit diese nicht in die Zuständigkeit anderer Organe fallen.
+###### § 5 Datenbearbeitung
 
-<sup>3</sup> Seine Aufgaben sind namentlich:
+<sup>1</sup> Die PHZH und die UZH bearbeiten Personendaten von Personen, die unter den Geltungsbereich dieses Reglements fallen, soweit dies für die Umsetzung dieses Reglements erforderlich ist.
 
-- a. strategische Ausrichtung und Weiterentwicklung des Studiengangs,
-- b. Festlegung des Curriculums,
-- c. Regelung und Organisation des Zulassungsverfahrens,
-- d. Entscheid über Anträge im Zusammenhang mit der Erbringung und Anrechnung von Studienleistungen,
-- e. Entscheid über die Zulassung von Studieninteressierten,
-- f. Festlegung der individuellen Studienprogramme,
-- g. Erwahrung der Noten.
+<sup>2</sup> Daten gemäss Abs. 1 sind insbesondere Informationen über Eignung, Leistung und Verhalten.
 
-<sup>4</sup> Der Lenkungsausschuss kann Aufgaben an die Studiengangsleitung oder die Abteilungsleitung Sekundarstufe II / Berufsbildung des Prorektorats Ausbildung der PHZH delegieren.
+<sup>3</sup> Hinsichtlich der Personen, die unter den Geltungsbereich dieses Reglements fallen, arbeiten die PHZH und die UZH zusammen und geben einander von sich aus oder auf Anfrage Informationen einschliesslich Personendaten bekannt, sofern dies für die Erfüllung ihrer Aufgaben erforderlich ist.
 
-###### § 7 Studiengangsleitung
+###### § 6 Informationspflicht
 
-<sup>1</sup> Die Prorektorin oder der Prorektor des Prorektorats Ausbildung der PHZH bestimmt in Absprache mit der PhF eine Studiengangsleitung.
+<sup>1</sup> Alle studienrelevanten Informationen werden in geeigneter Weise bekannt gegeben und sind verbindlich.
 
-<sup>2</sup> Die Studiengangsleitung ist verantwortlich für die operative Führung des Studiengangs und vertritt ihn nach aussen.
+<sup>2</sup> Die Studierenden sind verpflichtet, sich über sämtliche studienrelevante Belange, insbesondere über die für sie geltenden Erlasse und Fristen, selbstständig zu informieren.
 
-<sup>3</sup> Die Aufgaben der Studiengangsleitung sind namentlich:
+###### § 7 Rechtsschutz
 
-- a. Umsetzung des vom Lenkungsausschuss beschlossenen Curriculums,
-- b. Bearbeitung von Anträgen im Zusammenhang mit der Erbringung und Anrechnung von Studienleistungen zuhanden des Lenkungsausschusses,
-- c. Antrag an den Lenkungsausschuss über die Zulassung von Studieninteressierten,
-- d. Antrag an den Lenkungsausschuss über die Festlegung der individuellen Studienprogramme,
-- e. Bearbeitung von Wiedererwägungsgesuchen betreffend Leistungsbewertungen zuhanden des Prorektorats Ausbildung der PHZH,
-- f. Förderung der Zusammenarbeit zwischen den am Studiengang beteiligten Dozentinnen und Dozenten.
-
-###### § 8 Gebühren
-
-Die Studiengebühren richten sich nach der Verordnung über die Studiengebühren an der Zürcher Fachhochschule[^4] und der Weisung zu den Gebühren an der Pädagogischen Hochschule Zürich.
+Der Rechtsweg gegen Verfügungen und Entscheide richtet sich nach dem Recht der verfügenden Hochschule.
 
 # B. Zulassung
+
+###### § 8 Bewerbung
+
+<sup>1</sup> Die Bewerbung zur Zulassung zum Studium erfolgt bei der PHZH.
+
+<sup>2</sup> Die PHZH veröffentlicht die Fristen und Anmeldeformalitäten und legt fest, welche Dokumente der Bewerbung beizulegen sind.
+
+<sup>3</sup> Die Bewerberinnen und Bewerber sind verpflichtet, alle bisher erbrachten und für das Studium relevanten Studienleistungen bei der Bewerbung auszuweisen.
+
+<sup>4</sup> Auf nicht frist- oder formgerecht eingereichte Bewerbungen wird nicht eingetreten.
 
 ###### § 9 Fachliche Voraussetzungen
 
 <sup>1</sup> Die Zulassung zum Studium setzt einen der folgenden schweizerischen Abschlüsse voraus:
 
-- a. einen universitären Bachelor- oder Masterabschluss in Germanistik,
-- b. einen Bachelor- oder Masterabschluss einer Pädagogischen Hochschule,
-- c. einen universitären Masterabschluss in Erziehungswissenschaft.
+- a. einen Bachelor- oder Masterabschluss einer Pädagogischen Hochschule,
+- b. einen universitären Bachelor- oder Masterabschluss in Germanistik.
 
-<sup>2</sup> Eine Zulassung ist auch mit einem den oben genannten Abschlüssen gleichwertigen schweizerischen oder ausländischen Abschluss möglich.
+<sup>2</sup> Eine Zulassung «sur dossier» ist auch mit einem den in Abs. 1 genannten Abschlüssen gleichwertigen schweizerischen oder ausländischen Abschluss möglich.
 
-<sup>3</sup> Über die Zulassung aufgrund gleichwertiger Abschlüsse entscheidet der Lenkungsausschuss.
+###### § 10 Zulassungshindernisse
 
-<sup>4</sup> Die Zulassung erfolgt auf Bewerbung bei der PHZH.
+Wer an der PHZH, der UZH oder einer anderen Hochschule in einem gleichen oder gleichartigen Studiengang endgültig abgewiesen worden ist, wird nicht zugelassen.
 
-###### § 10 Auflagen
+###### § 11 Zulassungsentscheid
 
-<sup>1</sup> Es ist ein Studium in Deutscher Sprach- und Literaturwissenschaft im Umfang von je 30 Kreditpunkten nachzuweisen.
+<sup>1</sup> Auf Antrag der Studiengangsleitung entscheidet der Lenkungsausschuss über Zulassung bzw. Nichtzulassung von Bewerberinnen und Bewerbern.
 
-<sup>2</sup> Je nach Vorbildung erfordert dieser Nachweis Ergänzungsleistungen. Diese werden als Auflagen im individuellen Studienprogramm festgelegt.
+<sup>2</sup> Die Abteilung Master Fachdidaktik des Prorektorats Ausbildung der PHZH informiert die Bewerberinnen und Bewerber schriftlich über den Entscheid des Lenkungsausschusses.
 
-###### § 11 Zulassungshindernisse
+<sup>3</sup> Ein Nichtzulassungsentscheid enthält eine Rechtsmittelbelehrung und unterliegt dem Rekurs an die Rekurskommission der Zürcher Hochschulen.
 
-Wer an der PHZH, der UZH oder an einer anderen Hochschule in einem gleichen oder gleichartigen Studiengang endgültig abgewiesen worden ist, wird nicht zugelassen.
+###### § 12 Widerruf der Zulassung
 
-# C. Studium
+<sup>1</sup> Eine aufgrund unredlichen Verhaltens erwirkte Zulassung wird durch den Lenkungsausschuss widerrufen. Es erfolgt eine Exmatrikulation.
 
-###### § 12 Immatrikulation
+<sup>2</sup> Bereits erworbene Kreditpunkte werden storniert.
 
-<sup>1</sup> Studierende, die nach diesem Reglement studieren, müssen an der PHZH immatrikuliert sein.
+<sup>3</sup> Bereits ausgestellte Urkunden müssen zurückgegeben werden bzw. werden eingezogen.
 
-<sup>2</sup> Die PHZH publiziert die Anmeldeformalitäten und legt fest, welche Dokumente der Bewerbung beizulegen sind.
+###### § 13 Fachwissenschaftliche Kompetenzen und Auflagen
 
-###### § 13 Ausrichtung und Dauer des Studiums
+<sup>1</sup> Für das Studium werden fachwissenschaftliche Kompetenzen in Germanistik gemäss Anhang A vorausgesetzt. Diese umfassen mindestens 45 Kreditpunkte (ECTS Credits), wobei im Bereich Literaturwissenschaft mindestens 24 Kreditpunkte und im Bereich Linguistik mindestens 21 Kreditpunkte nachzuweisen sind.
+
+<sup>2</sup> Sofern die fachwissenschaftlichen Kompetenzen nicht bereits im Rahmen der Vorbildung erworben worden sind, werden Auflagen bis zu einem Umfang von 24 Kreditpunkten im Bereich Literaturwissenschaft und 21 Kreditpunkten im Bereich Linguistik auferlegt. Diese Auflagen werden im Anschluss an den Zulassungsentscheid auf Antrag der Studiengangsleitung vom Lenkungsausschuss verfügt.
+
+<sup>3</sup> Die Auflagen sind zu Beginn des Studiums zu erfüllen.
+
+# C. Immatrikulation
+
+###### § 14 Immatrikulation und Administration
+
+<sup>1</sup> Die Studierenden werden an der PHZH immatrikuliert und vom Sekretariat der Abteilung Master Fachdidaktik des Prorektorats Ausbildung der PHZH administriert.
+
+<sup>2</sup> Die Studierenden, die zum Studiengang zugelassen sind, erhalten den mit der Immatrikulation üblichen Zugang zur Infrastruktur und zu den für den Studiengang erforderlichen Leistungen der PHZH und der UZH.
+
+<sup>3</sup> Die Studierenden müssen während der Semester, in denen sie Leistungen in Anspruch nehmen, an der PHZH immatrikuliert sein.
+
+###### § 15 Gebühren
+
+Die Studiengebühren richten sich nach der Gebührenverordnung der Zürcher Fachhochschulen[^4] und der Weisung zu den Gebühren der Pädagogischen Hochschule Zürich[^5].
+
+###### § 16 Änderung persönlicher Daten
+
+<sup>1</sup> Die Studierenden sind verpflichtet, Änderungen von Namen, Bürgerrecht und Bürgerort der Kanzlei unter Vorlage der Legitimationskarte und der entsprechenden amtlichen Dokumente persönlich zu melden.
+
+<sup>2</sup> Adressänderungen sind innert zehn Tagen bekannt zu geben. Postzustellungen an die bisherige Adresse gelten als rechtmässig erfolgt, wenn die Adressänderung nicht fristgerecht angezeigt wurde.
+
+###### § 17 Exmatrikulation
+
+<sup>1</sup> Eine Exmatrikulation erfolgt nach einer schriftlichen Austrittserklärung des oder der Studierenden oder einem rechtskräftigen Abweisungsentscheid der Prorektoratsleitung Ausbildung der PHZH.
+
+<sup>2</sup> Ein Abweisungsentscheid kann insbesondere aus den folgenden Gründen erfolgen:
+
+- a. Nichtbezahlung der Semestergebühr trotz Mahnung,
+- b. Studienverzicht trotz Immatrikulation.
+
+# D. Studium
+
+###### § 18 Umfang des Studiengangs
 
 <sup>1</sup> Der Studiengang umfasst 90 Kreditpunkte.
 
-<sup>2</sup> Voraussetzung für den Erwerb von Kreditpunkten ist das Erbringen von als genügend bewerteten Leistungen. Ein Punkt entspricht einer studentischen Arbeitsleistung von rund 30 Stunden.
+<sup>2</sup> Voraussetzung für den Erwerb von Kreditpunkten ist das Erbringen von als genügend bewerteten Leistungen. Ein Kreditpunkt entspricht einer studentischen Arbeitsleistung von rund 30 Stunden.
 
-###### § 14 Ausbildungsbereiche
+###### § 19 Individuelles Studienprogramm
 
-<sup>1</sup> Die Ausbildung besteht aus den Bereichen Fachdidaktik, Erziehungswissenschaft, Spezialisierte Fachwissenschaft und Berufspraxis.
+<sup>1</sup> Alle Studierenden erhalten ein verbindliches, individuelles Studienprogramm, mit dem ihre Bestehensvoraussetzungen festgelegt werden.
 
-<sup>2</sup> Im Rahmen der Berufspraxis sind drei Unterrichtspraktika zu absolvieren.
+<sup>2</sup> Das individuelle Studienprogramm wird vom Lenkungsausschuss auf Antrag der Studiengangsleitung verfügt. Es enthält eine Auflistung
 
-###### § 15 Masterarbeit
+- a. der für den Abschluss des Studienprogramms erforderlichen Pflicht- und Wahlpflichtmodule aus dem Curriculum gemäss Anhang B,
+- b. der für den Nachweis der fachwissenschaftlichen Kenntnisse angerechneten Vorleistungen,
+- c. der (fachwissenschaftlichen) Auflagen.
 
-<sup>1</sup> Der Studiengang umfasst eine Masterarbeit im Umfang von 30 Kreditpunkten. Sie ist eine wissenschaftliche, durch die Studentin oder den Studenten selbstständig abzufassende schriftliche Arbeit, die ein deutschdidaktisches Thema behandelt.
+<sup>3</sup> Nach sechs Jahren ab Immatrikulation oder falls Module nicht mehr angeboten werden können, sind Anpassungen des individuellen Studienprogramms zulässig.
 
-<sup>2</sup> Die Masterarbeit wird durch eine am Studiengang Fachdidaktik Schulsprache Deutsch beteiligte Dozentin oder einen Dozenten der PHZH oder der PhF betreut.
+###### § 20 Ausbildungsbereiche
 
-<sup>3</sup> Die Frist für das Verfassen der Masterarbeit beträgt zwölf Monate. In begründeten Fällen kann der Lenkungsausschuss die Frist verlängern.
+<sup>1</sup> Der Studiengang besteht aus den Ausbildungsbereichen Fachdidaktik, Forschungsmethoden, Berufspraxis, Fachwissenschaftliche Spezialisierung und Fachliche Vertiefung.
 
-<sup>4</sup> Die Masterarbeit kann einmal überarbeitet werden. Ist sie auch nach der Überarbeitung ungenügend, kann sie einmal wiederholt werden. Bei der Wiederholung ist ein neues Thema zu bearbeiten. Eine weitere Überarbeitung ist ausgeschlossen.
+<sup>2</sup> In jedem dieser Ausbildungsbereiche ist die im individuellen Studienprogramm festgehaltene Anzahl von Pflicht- und Wahlpflichtmodulen zu absolvieren.
 
-###### § 16 Erwahrung von Noten
+<sup>3</sup> Für den Masterabschluss sind in diesen Ausbildungsbereichen folgende Leistungen zu erbringen:
 
-Noten werden einmal im Semester erwahrt.
+- a. Fachdidaktik: 28 Kreditpunkte,
+- b. Forschungsmethoden: <sup>9</sup> Kreditpunkte,
+- c. Berufspraxis: 8 Kreditpunkte,
+- d. Fachwissenschaftliche Spezialisierung: 4 Kreditpunkte,
+- e. Fachliche Vertiefung: 11 Kreditpunkte.
 
-###### § 17 Endgültige Abweisung
+<sup>4</sup> Der Ausbildungsbereich Fachliche Vertiefung umfasst folgende zwei Vertiefungen, die den Studierenden abhängig von der Vorbildung zugeteilt werden:
 
-<sup>1</sup> Wird die Masterarbeit auch im Wiederholungsfall als ungenügend bewertet, ist ein Pflichtmodul definitiv nicht bestanden oder konnte ein Wahlpflichtmodul nicht erfolgreich ersetzt werden, hat die betreffende Studentin oder der betreffende Student die geforderten Studienleistungen endgültig nicht erbracht und wird vom Studiengang ausgeschlossen.
+- a. Studierende, die zum Zeitpunkt der Zulassung zum Studium über eine EDK-anerkannte Lehrbefähigung verfügen, absolvieren die fachliche Vertiefung im Bereich Fachwissenschaft.
+- b. Studierende, die zum Zeitpunkt der Zulassung zum Studium nicht über eine EDK-anerkannte Lehrbefähigung verfügen, absolvieren die fachliche Vertiefung im Bereich Erziehungswissenschaft und Pädagogik.
 
-<sup>2</sup> Zum Ausschluss vom Studiengang kann auch die Nichtbeachtung von Terminen und Fristen führen.
+###### § 21 Fachdidaktik
 
-###### § 18 Unredliches Verhalten
+<sup>1</sup> Der Ausbildungsbereich Fachdidaktik gliedert sich in die drei Modulgruppen «Deutschdidaktik und Gesellschaft (Makroebene)», «Sprachlernprozesse (Mikroebene)» und «Sprachlernen und das System Schule (Mesoebene)».
 
-<sup>1</sup> Unredlich sind insbesondere das Mitbringen unerlaubter Hilfsmittel, deren Verwendung, unzulässiges Kommunizieren während der Durchführung eines Leistungsnachweises, Einreichung eines Plagiats, unselbstständiges Verfassen der Masterarbeit oder das Erwirken der Zulassung aufgrund unrichtiger oder unvollständiger Angaben.
+<sup>2</sup> Das vollständige Absolvieren der Auflagen gemäss § 13 ist Voraussetzung für die Buchung der Module des Ausbildungsbereichs Fachdidaktik.
 
-<sup>2</sup> Eine aufgrund unredlichen Verhaltens erwirkte Zulassung wird durch den Lenkungsausschuss widerrufen. Er entscheidet über die Folgen für die erworbenen Kreditpunkte.
+###### § 22 Forschungsmethoden
 
-<sup>3</sup> Bei unredlichem Verhalten während des Studiums erklärt die Rektorin oder der Rektor der PHZH den betroffenen Leistungsnachweis oder die Masterarbeit für ungültig. Damit gilt der entsprechende Leistungsnachweis oder die Masterarbeit als nicht bestanden. Gleichzeitig entscheidet die Rektorin oder der Rektor aufgrund der Angaben des Lenkungsausschusses über die Einleitung eines Disziplinarverfahrens. Dieses richtet sich nach der Verordnung zum Fachhochschulgesetz[^5].
+Der Ausbildungsbereich Forschungsmethoden besteht aus dem Wahlpflichtbereich «Methoden der empirischen Sozialforschung».
 
-<sup>4</sup> Wurde ein Mastertitel, dem unredliches Verhalten zugrunde liegt, bereits erteilt, wird dieser durch den Lenkungsausschuss für ungültig erklärt. Bereits ausgestellte Urkunden werden eingezogen.
+###### § 23 Berufspraxis
 
-###### § 19 Rechtsschutz
+Der Ausbildungsbereich Berufspraxis umfasst Hospitationen, ein Praktikum auf der Tertiärstufe und ein begleitendes Seminar mit Ausrichtung auf die Praktika.
 
-<sup>1</sup> Verfügungen und Beschlüsse im Zusammenhang mit dem Studiengang ergehen durch die Rektorin oder den Rektor der PHZH, die Prorektorin oder den Prorektor Ausbildung der PHZH, die Studiengangsleitung und den Lenkungsausschuss.
+###### § 24 Fachwissenschaftliche Spezialisierung
 
-<sup>2</sup> Sie können nach Massgabe des Verwaltungsrechtspflegegesetzes[^6] bei der Rekurskommission der Zürcher Hochschulen angefochten werden.
+Der Ausbildungsbereich Fachwissenschaftliche Spezialisierung besteht aus einem Modul zum Thema Fachwissenschaft Kinder- und Jugendmedien.
 
-# D. Module (Lerneinheiten), Leistungsnachweise und Kreditpunkte
+###### § 25 Fachliche Vertiefung im Bereich Fachwissenschaft
 
-###### § 20 Modultypen
+Die fachliche Vertiefung im Bereich Fachwissenschaft besteht aus den Thermenbereichen «germanistische Linguistik» und «Kinder- und Jugendliteratur».
 
-Das Studienprogramm setzt sich aus Pflichtmodulen und Wahlpflichtmodulen zusammen.
+###### § 26 Fachliche Vertiefung im Bereich Erziehungswissenschaft und Pädagogik
 
-###### § 21 Modulstruktur
+Die fachliche Vertiefung im Bereich Erziehungswissenschaft und Pädagogik besteht aus dem Wahlpflichtbereich Erziehungswissenschaft und einem schulischen Praktikum.
 
-Die Lerninhalte werden in inhaltlich und zeitlich zusammenhängende Einheiten (Module) gegliedert. Die Module umfassen einen Leistungsnachweis und erstrecken sich in der Regel über ein Semester. Die Vergabe von Kreditpunkten auf der Basis blosser Anwesenheit ist ausgeschlossen.
+###### § 27 Masterarbeit
 
-###### § 22 Formen von Leistungsnachweisen
+<sup>1</sup> Das Pflichtmodul Masterarbeit wird an der PHZH erbracht und umfasst 30 Kreditpunkte.
+
+<sup>2</sup> Die Masterarbeit ist eine wissenschaftliche, selbstständig zu verfassende Arbeit, die ein Thema der Fachdidaktik Schulsprache Deutsch behandelt.
+
+<sup>3</sup> Die Masterarbeit wird durch eine am Studiengang Fachdidaktik Schulsprache Deutsch beteiligte Dozentin oder einen beteiligten Dozenten der PHZH oder der UZH betreut.
+
+<sup>4</sup> Studierende können eigene Themen für die Masterarbeit sowie eine Betreuungsperson vorschlagen. Die von den Studierenden vorgeschlagenen Masterarbeitsthemen und Betreuungspersonen müssen vom Lenkungsausschuss genehmigt werden.
+
+<sup>5</sup> Die Frist für das Verfassen der Masterarbeit beträgt zwölf Monate. In begründeten Fällen kann der Lenkungsausschuss auf Antrag der Studierenden die Frist verlängern.
+
+<sup>6</sup> Die Masterarbeit wird benotet.
+
+###### § 28 Endgültige Abweisung
+
+Ist ein Pflichtmodul definitiv nicht bestanden oder kann ein Wahlpflichtmodul definitiv nicht mehr substituiert werden, sind die geforderten Studienleistungen endgültig nicht erbracht und erfolgt die endgültige Abweisung vom Studiengang durch die Prorektoratsleitung Ausbildung der PHZH.
+
+# E. Module, Leistungsnachweise und Kreditpunkte
+
+###### § 29 Modulstruktur
+
+<sup>1</sup> Die Lerninhalte werden in inhaltlich und zeitlich zusammenhängende Einheiten (Module) gegliedert.
+
+<sup>2</sup> Die Module erstrecken sich über längstens zwei Semester und umfassen mindestens einen Leistungsnachweis. Die Vergabe von Kreditpunkten auf der Grundlage blosser Anwesenheit ist ausgeschlossen.
+
+###### § 30 An- und Abmeldung
+
+Für jedes Modul ist eine fristgerechte Buchung bzw. Anmeldung bei der das Modul durchführenden Hochschule erforderlich. Die Modulbuchung bzw. -anmeldung ist gleichzeitig die Anmeldung zum Leistungsnachweis.
+
+###### § 31 Formen von Leistungsnachweisen
 
 Leistungsnachweise bestehen insbesondere aus schriftlichen oder mündlichen Prüfungen, Referaten, Unterrichtseinheiten in der berufspraktischen Ausbildung, schriftlichen Übungen oder schriftlichen Arbeiten.
 
-###### § 23 Anrechnung von Kreditpunkten
+###### § 32 Bestehen
 
-<sup>1</sup> Studienleistungen, die im Rahmen der Mobilität oder vorgängig erbracht wurden, können für den Masterabschluss im Umfang von maximal 30 Kreditpunkten vollständig oder teilweise angerechnet werden, sofern sie äquivalent sind. Über die Äquivalenz entscheidet der Lenkungsausschuss.
+<sup>1</sup> Ein Modul gilt als bestanden, wenn der dazugehörige Leistungsnachweis auf der Notenskala 1 bis 6 mit einer genügenden Note oder mit «bestanden» bewertet worden ist. Noten unter 4 sind ungenügend. Halbe und Viertelnoten sind zulässig. Kreditpunkte werden vollständig oder nicht vergeben.
 
-<sup>2</sup> Zwischen dem letzten Tag des Semesters, in dem die anzurechnenden Kreditpunkte erworben wurden, und dem Tag der Anmeldung zum Masterabschluss dürfen nicht mehr als sechs Jahre liegen. In begründeten Fällen kann der Lenkungsausschuss die Frist der Anrechenbarkeit verlängern.
+<sup>2</sup> Wurde ein Modul erfolgreich absolviert, werden für das gleiche oder ein inhaltlich ähnliches Modul keine weiteren Kreditpunkte angerechnet. In Zweifelsfällen entscheidet der Lenkungsausschuss.
 
-<sup>3</sup> Die Anrechnung einer andernorts erbrachten Masterarbeit ist ausgeschlossen.
+###### § 33 Wiederholung eines Moduls
 
-<sup>4</sup> Die Studierenden sind verpflichtet, alle bisher erbrachten bestandenen und nicht bestandenen Studienleistungen bei der Anmeldung zum Studiengang auszuweisen.
+<sup>1</sup> Ein nicht bestandenes Pflicht- oder Wahlpflichtmodul kann einmal wiederholt werden.
 
-###### § 24 Zuständigkeit
+<sup>2</sup> Ist ein Wahlpflichtmodul des individuellen Studienprogramms definitiv nicht bestanden, kann es durch ein anderes Wahlpflichtmodul substituiert werden.
 
-Die Institution, die ein Modul anbietet, regelt die Form und den Inhalt von Modulen und Leistungsnachweisen sowie die Anforderungen für deren Bestehen.
+###### § 34 Wiederholung der Masterarbeit
 
-###### § 25 An- und Abmeldung
+<sup>1</sup> Eine ungenügende Masterarbeit kann einmal wiederholt werden.
 
-<sup>1</sup> Für jedes Modul ist eine Anmeldung erforderlich.
+<sup>2</sup> Die Wiederholung besteht entweder aus einer Überarbeitung der als ungenügend benoteten Masterarbeit oder aus dem Verfassen einer neuen Masterarbeit zu einem neuen Thema gemäss § 27. Über die Form der Wiederholung entscheidet der Lenkungsausschuss auf Antrag der Betreuungsperson.
 
-<sup>2</sup> Die An- und Abmeldemodalitäten richten sich nach den Bestimmungen derjenigen Hochschule, die das Modul anbietet.
+<sup>3</sup> Der Lenkungsausschuss legt auf Antrag der Betreuungsperson die Frist für die Überarbeitung fest.
 
-###### § 26 Zulassung zu Modulen
+###### § 35 Unverschuldeter Verhinderungsgrund
 
-<sup>1</sup> Die Studierenden werden zu einem Modul zugelassen, sofern sie für das betreffende Modul die Voraussetzungen erfüllen, die im Studienplan genannt sind.
+<sup>1</sup> Tritt vor Beginn einer Prüfung oder Teilprüfung an der PHZH ein unverschuldeter Verhinderungsgrund ein, ist ein schriftliches Abmeldegesuch einzureichen. Entsprechende Gesuche sind an die Abteilungsleitung Master Fachdidaktik zu richten. Verhinderungsgründe sind zu belegen. Werden medizinische Gründe geltend gemacht, ist ein ärztliches Zeugnis beizulegen.
 
-<sup>2</sup> Die Fachdidaktikmodule können erst besucht werden, wenn mindestens 45 Kreditpunkte für die fachwissenschaftlichen Leistungen (25 Kreditpunkte in Sprachwissenschaft und 20 Kreditpunkte in Literaturwissenschaft) nachgewiesen werden können.
+<sup>2</sup> Tritt ein Verhinderungsfall unmittelbar vor oder während einer Prüfung bzw. Teilprüfung ein, ist dies unverzüglich der Prüfungsaufsicht zu melden. Innerhalb einer Woche nach der Prüfung ist die Meldung mit Begründung und Beleg des Verhinderungsgrunds bei der Abteilungsleitung Master Fachdidaktik nachzureichen. Werden medizinische Gründe geltend gemacht, ist der Meldung ein ärztliches Zeugnis beizulegen.
 
-###### § 27 Bestehen und Wiederholung
+<sup>3</sup> Die Abteilungsleitung Master Fachdidaktik entscheidet über die Anerkennung des Verhinderungsgrunds als unverschuldeter Verhinderungsgrund.
 
-<sup>1</sup> Ein Modul gilt als bestanden, wenn der dazugehörige Leistungsnachweis auf der Notenskala 1 bis 6 mit einer genügenden Note oder mit «bestanden» bewertet worden ist. Noten unter 4 sind ungenügend. Halbe Noten sind zulässig. Kreditpunkte werden vollständig oder nicht vergeben.
+<sup>4</sup> Die Geltendmachung von Verhinderungsgründen, die sich auf einen bereits abgelegten Leistungsnachweis beziehen, ist ausgeschlossen.
 
-<sup>2</sup> Nicht bestandene Module können einmal wiederholt werden. Ist ein Wahlpflichtmodul nach der Wiederholung nicht bestanden, kann es mit Wiederholungsmöglichkeit einmal durch ein anderes Modul ersetzt werden.
+###### § 36 Nichterscheinen oder Nichteinreichen
 
-<sup>3</sup> Wurde ein Modul erfolgreich absolviert, werden für das gleiche oder ein inhaltlich ähnliches Modul keine weiteren Kreditpunkte angerechnet. In Zweifelsfällen entscheidet der Lenkungsausschuss.
+<sup>1</sup> Bei Abmeldungen ohne anerkannte unverschuldete Verhinderungsgründe sowie bei Nichterscheinen an einer Prüfung oder Teilprüfung an der PHZH gilt diese als absolviert und wird mit «nicht bestanden» bewertet.
 
-###### § 28 Einsichtnahme in Prüfungsarbeiten
+<sup>2</sup> Besteht die Prüfung oder Teilprüfung aus einer schriftlichen Arbeit und wird diese nicht fristgerecht eingereicht, wird diese mit «nicht bestanden» bewertet.
 
-Zur Sicherstellung der Geheimhaltung von Prüfungsfragen können die Herausgabe der Prüfungsunterlagen und die Herstellung von Kopien oder Abschriften von Arbeiten verweigert sowie die Dauer der Einsichtnahme beschränkt werden. Es gelten die Bestimmungen der das Modul durchführenden Hochschule.
+###### § 37 Leistungsübersicht
 
-###### § 29 Verhinderung und Fernbleiben
+<sup>1</sup> Die Studierenden können jederzeit über eine Web-Applikation der PHZH einen Leistungsüberblick einsehen, der eine Aufstellung über die bis zu diesem Zeitpunkt erworbenen Kreditpunkte und die Leistungsbewertungen enthält. Es werden sowohl die bestandenen als auch die nicht bestandenen Leistungen ausgewiesen.
 
-<sup>1</sup> Tritt vor oder während der Erbringung eines Leistungsnachweises ein zwingender, unvorhersehbarer und unabwendbarer Verhinderungsgrund ein, ist der Abteilung Sekundarstufe II / Berufsbildung der PHZH unverzüglich ein schriftlich begründetes Abmeldungsgesuch einzureichen. Verhinderungsgründe sind zu belegen, insbesondere ist bei Krankheit oder Unfall innert zwei Tagen ein ärztliches Zeugnis einzureichen. In Zweifelsfällen kann die Studiengangsleitung eine Ärztin oder einen Arzt ihres Vertrauens beiziehen.
+<sup>2</sup> Allfällige Unstimmigkeiten bezüglich der semesterweise neu ausgewiesenen Leistungen sind dem Prorektorat Ausbildung der PHZH innerhalb von 30 Tagen ab Kenntnisnahme schriftlich anzuzeigen.
 
-<sup>2</sup> Die Geltendmachung von Abmeldungsgründen, die sich auf einen bereits abgelegten Leistungsnachweis beziehen, ist ausgeschlossen.
+###### § 38 Informationszugang und Akteneinsicht
 
-<sup>3</sup> Über die Genehmigung einer Abmeldung oder eines Abbruchs des Leistungsnachweises entscheidet die Studiengangsleitung. Wird das Abmeldegesuch nicht bewilligt, gilt der Leistungsnachweis als nicht bestanden.
+<sup>1</sup> Informationszugangs- und Akteneinsichtsgesuche zu Studienleistungen sind an diejenige Hochschule zu richten, die das betreffende Modul durchgeführt hat.
 
-<sup>4</sup> Bleibt eine Studentin oder ein Student einem Leistungsnachweis unabgemeldet fern, gilt dieser als nicht bestanden.
+<sup>2</sup> Alle übrigen Informationszugangsgesuche sind an die PHZH zu richten.
 
-# E. Masterabschluss
+<sup>3</sup> Zur Sicherstellung der Geheimhaltung von Prüfungsfragen können die Herausgabe der Prüfungsunterlagen und die Herstellung von Kopien oder Abschriften von Arbeiten verweigert sowie die Dauer der Einsichtnahme beschränkt werden. Es gelten die Bestimmungen der das Modul durchführenden Hochschule.
 
-###### § 30 Titelvergabe
+###### § 39 Anrechnung von Kreditpunkten
 
-Der Titel «Master of Arts PHZH UZH in Fachdidaktik Schulsprache Deutsch» wird verliehen, wenn alle reglementarischen Bedingungen erfüllt sind.
+<sup>1</sup> Vorgängig oder im Rahmen der Mobilität erbrachte Studienleistungen im Umfang von höchstens 30 Kreditpunkten können für den Masterabschluss angerechnet werden, falls
 
-###### § 31 Gesamtnote
+- a. die Studienleistungen äquivalent sind zu Inhalten des individuellen Studienprogramms,
+- b. die vorgängig erbrachten Studienleistungen bei der Anmeldung zum Studiengang ausgewiesen wurden,
+- c. es sich nicht um die Masterarbeit handelt.
 
-<sup>1</sup> Die Gesamtnote ergibt sich aus dem nach Kreditpunkten gewichteten Mittel aller für den Masterabschluss erforderlichen, benoteten Module. Sie wird auf Viertelnoten gerundet.
+<sup>2</sup> Über die Anrechnung entscheidet der Lenkungsausschuss auf schriftlichen Antrag der Studierenden. Die Studierenden sind verpflichtet, den Antrag mit den erforderlichen Unterlagen bei der Studiengangsleitung einzureichen.
 
-<sup>2</sup> Noten für angerechnete oder im Rahmen der Mobilität erbrachte Leistungen werden in der Gesamtnote nicht berücksichtigt.
+<sup>3</sup> Bei Bedarf erfolgt eine Anpassung des individuellen Studienprogramms.
 
-###### § 32 Notenausweis
+###### § 40 Gültigkeit von Kreditpunkten
 
-<sup>1</sup> Der Notenausweis («Academic Record») gilt als Ausweis über den bestandenen Masterabschluss. Die Aushändigung erfolgt nach der Erwahrung der Gesamtnote.
+<sup>1</sup> Die in diesem Studiengang erworbenen Kreditpunkte sind bis sechs Jahre nach Erwerb für das Masterdiplom gültig und damit anrechenbar.
 
-<sup>2</sup> Der Notenausweis enthält die Ergebnisse sämtlicher für den Masterabschluss angerechneten Module sowie die dabei erzielte Gesamtnote. Ferner werden mit entsprechender Kennzeichnung alle an der PHZH und an der UZH bestandenen, aber nicht für den Masterabschluss angerechneten Module ausgewiesen.
+<sup>2</sup> In begründeten Fällen kann die Gültigkeit der Kreditpunkte durch den Lenkungsausschuss verlängert werden.
 
-<sup>3</sup> Der Notenausweis wird in deutscher Sprache ausgestellt.
+###### § 41 Urheberrechte
 
-###### § 33 Diplomurkunde
+<sup>1</sup> Für alle urheberrechtlich geschützten Werke, die von den Studierenden im Rahmen des Masterstudiengangs geschaffen werden, liegen die ausschliesslichen Verwendungsbefugnisse bei der PHZH.
+
+<sup>2</sup> In besonderen Fällen sind abweichende Vereinbarungen möglich.
+
+# F. Masterabschluss
+
+###### § 42 Titelvergabe und Entzug
+
+<sup>1</sup> Der Titel «Master of Arts PHZH UZH in Fachdidaktik Schulsprache Deutsch» wird verliehen, wenn alle erforderlichen Voraussetzungen erfüllt sind.
+
+<sup>2</sup> Wurde ein Mastertitel aufgrund unredlichen Verhaltens erteilt, wird dieser durch die PHZH und die PhF UZH entzogen. Bereits ausgestellte Urkunden werden eingezogen.
+
+###### § 43 Notenausweis
+
+<sup>1</sup> Der Notenausweis (Datenabschrift) gilt als Ausweis über den bestandenen Masterabschluss.
+
+<sup>2</sup> Im Notenausweis werden die Ergebnisse sämtlicher für den Masterabschluss angerechneten Module sowie die Lehranteile der beteiligten Hochschulen inhaltlich und umfangmässig in Kreditpunkten aufgeführt.
+
+<sup>3</sup> Der Notenausweis wird in deutscher und englischer Sprache ausgestellt.
+
+###### § 44 Diplomurkunde
 
 <sup>1</sup> Die Diplomurkunde enthält:
 
 - a. die Personalien der Absolventin oder des Absolventen,
-- b. den akademischen Titel Master of Arts PHZH UZH in Fachdidaktik Schulsprache Deutsch,
+- b. den akademischen Titel «Master of Arts PHZH UZH in Fachdidaktik Schulsprache Deutsch»,
 - c. die Namen der beiden beteiligten Hochschulen mit Logo,
-- d. die Unterschriften der Rektorin oder des Rektors sowie der Prorektorin oder des Prorektors Ausbildung der PHZH, die Unterschriften der Rektorin oder des Rektors der UZH sowie der Dekanin oder des Dekans der PhF.
+- d. die Unterschrift der Rektorin oder des Rektors der PHZH,
+- e. die Unterschrift der Rektorin oder des Rektors der UZH.
 
 <sup>2</sup> Die Diplomurkunde wird in deutscher Sprache ausgestellt, auf Gesuch wird mit der Urkunde eine englische Übersetzung ausgehändigt.
 
-###### § 34 Diplomzusatz
+###### § 45 Diplomzusatz
 
-<sup>1</sup> Zu jedem Diplom wird ein Diplomzusatz («Diploma Supplement») ausgestellt. Der Diplomzusatz ist eine standardisierte Erläuterung des Masterabschlusses.
+<sup>1</sup> Zu jedem Diplom wird ein Diplomzusatz (Diploma Supplement) ausgestellt. Der Diplomzusatz ist eine standardisierte Erläuterung des Masterabschlusses.
 
 <sup>2</sup> Der Diplomzusatz wird in deutscher und englischer Sprache ausgestellt.
 
-[^1]: OS 67, 271; Begründung siehe ABl 2012, 1176.
-[^2]: Inkrafttreten: 1. August 2012.
+# G. Übergangsbestimmung
+
+###### § 46
+
+Für Studierende, die vor Herbstsemester 2025/2026 mit den Pflicht- und Wahlpflichtmodulen des Masterstudiengangs begonnen haben, gilt das Reglement zum Joint Degree Masterstudiengang Fachdidaktik Schulsprache Deutsch an der Pädagogischen Hochschule Zürich und an der Philosophischen Fakultät der Universität Zürich vom 22. Mai 2012.
+
+# Anhang A: Fachwissenschaftliche Kompetenzen
+
+Für das Studium werden fachwissenschaftliche Kompetenzen in Germanistik im Umfang von mindestens 45 Kreditpunkten (ECTS Credits) vorausgesetzt, wobei im Bereich Literaturwissenschaft mindestens 24 Kreditpunkte und im Bereich Linguistik mindestens 21 Kreditpunkte nachzuweisen sind.
+
+# A. Bereich Literaturwissenschaft
+
+Vorausgesetzte fachwissenschaftliche Kompetenzen im Bereich Literaturwissenschaft sind Grundkenntnisse in der germanistischen Literaturwissenschaft im Umfang von mindestens 24 Kreditpunkten, die z.B. in den folgenden Modulen aus dem Bachelorstudienprogramm Deutsche Sprach- und Literaturwissenschaft des Deutschen Seminars der UZH erworben werden können:
+
+- Einführung in die Neuere deutsche Literaturwissenschaft (9 Kreditpunkte)
+- Neuere deutsche Literatur – systematisch (9 Kreditpunkte)
+- Ältere deutsche Literatur – Grundlagen und Methoden (6 Kreditpunkte)
+
+# B. Bereich Linguistik
+
+Vorausgesetzte fachwissenschaftliche Kompetenzen im Bereich Linguistik sind Grundkenntnisse in der germanistischen Linguistik im Umfang von mindestens 21 Kreditpunkten, die z.B. in den folgenden Modulen aus dem Bachelorstudienprogramm Deutsche Sprach- und Literaturwissenschaft des Deutschen Seminars der UZH erworben werden können:
+
+- Empirische Sprachanalysen – Gegenwartssprache (6 Kreditpunkte)
+- Empirische Sprachanalysen – historisch (6 Kreditpunkte)
+- Sprachliche Strukturen und Funktionen (9 Kreditpunkte)
+
+# Anhang B: Curriculum (90 Kreditpunkte)
+
+| Ausbildungsbereich | Modulbezeichnung | ECTS |
+|---|---|---|
+| Fachdidaktik | Modulgruppe 1 – Makroperspektive, Teil 1/3: Steuerung und Schulsprachdidaktik | 2 |
+| Modulgruppe 1 – Makroperspektive, Teil 2/3: Die Entwicklung der Schulsprachdidaktik | 2 |  |
+| Modulgruppe 1 – Makroperspektive, Teil 3/3: Schulsprachdidaktik in aktuellen Bildungsdiskursen | 3 |  |
+| Modulgruppe 2 – Mikroperspektive: Sprachlernprozesse | 4 |  |
+| Modulgruppe 3 – Mesoperspektive, Teil 1/3: Literatur im Fokus, Sprache im Fokus | 4 |  |
+| Modulgruppe 3 – Mesoperspektive, Teil 2/3: Lesen und Schreiben | 4 |  |
+| Modulgruppe 3 – Mesoperspektive, Teil 3/3: Mündlichkeit | 3 |  |
+| Leistungsnachweis zu Modulgruppe 2 – Mikroperspektive: Sprachlernprozesse | 2 |  |
+| Mentorierte Forschungsarbeit | 4 |  |
+| Forschungsmethoden | Methoden der empirischen Sozialforschung | 9 |
+| Berufspraxis | Hospitationen | 2 |
+| Praktikum auf tertiärer Stufe | 4 |  |
+| Begleitendes Seminar mit Ausrichtung auf die Praktika | 2 |  |
+| Fachwissenschaftliche Spezialisierung | Fachwissenschaft Kinder- und Jugendmedien | 4 |
+| Fachliche Vertiefung im Bereich Fachwissenschaft | Angemessenheit und Richtigkeit – Norm(en) im Sprachgebrauch | 3 |
+| Einführung in die Germanistische Linguistik | 6 |  |
+| Kinder- und Jugendliteratur | 2 |  |
+| Fachliche Vertiefung im Bereich Erziehungswissenschaft und Pädagogik | Wahlpflichtbereich Erziehungswissenschaft | 9 |
+| Schulisches Praktikum | 2 |  |
+| Masterarbeit | Masterarbeit | 30 |
+
+[^1]: OS 80, 19; Begründung siehe ABl 2024-11-29.
+[^2]: Inkrafttreten: 1. Juni 2025.
 [^3]: LS 414.10.
 [^4]: LS 414.20.
-[^5]: LS 414.101.
-[^6]: LS 175.2.
+[^5]: LS 414.410.5.
