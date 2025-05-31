@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "845"
 title: "Kantonale Tierseuchenverordnung"
 lang: "de"
-version: "2020-06-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/845/versions/3723/show_as_json"
+version: "2025-06-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/845/versions/4469/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11077"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Kantonale Tierseuchenverordnung
 
-vom 22.11.2011 (Stand 01.06.2020)
+vom 22.11.2011 (Stand 01.06.2025)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -31,7 +31,7 @@ beschliesst:
 
 - a. übt die Oberaufsicht über den Vollzug der Tierseuchengesetzgebung aus,
 - b. wählt den Kantonstierarzt oder die Kantonstierärztin,
-- c. erlässt Sömmerungs- und Winterungsvorschriften,
+- c. \* …
 - d. \* bezeichnet die Anlagen für die Entsorgung von tierischen Nebenprodukten gemäss Artikel 37 der Verordnung über tierische Nebenprodukte (VTNP) vom 25. Mai 2011[^3],
 - e. \* …
 
@@ -56,6 +56,7 @@ beschliesst:
 - e. trifft Massnahmen zur Beaufsichtigung der Tiertransporte,
 - f. \* entscheidet über die Entschädigungen bei Tierverlusten und Seuchenbekämpfungsmassnahmen,
 - g. \* erteilt bei Seuchengefahr oder bei Ausbruch einer Seuche Weisungen an die übrigen Personen und Organe gemäss den §§ 6–10 und koordiniert deren Zusammenarbeit.
+- h. \* erlässt seuchenpolizeiliche Vorschriften über die Sömmerung und Winterung.
 
 <sup>3</sup> Der Veterinärdienst koordiniert seine Tätigkeit im Bereich der Tierseuchengesetzgebung soweit erforderlich mit den anderen Kantonen. \*
 
@@ -268,6 +269,7 @@ G 2011 345
 |---|---|---|---|---|
 | Erlass | 22.11.2011 | 01.01.2012 | Erstfassung | G 2011 345 |
 | Ingress | 22.01.2019 | 01.03.2019 | geändert | G 2019-002 |
+| § 1 Abs. 1, c. | 15.04.2025 | 01.06.2025 | aufgehoben | G 2025-041 |
 | § 1 Abs. 1, d. | 22.01.2019 | 01.03.2019 | geändert | G 2019-002 |
 | § 1 Abs. 1, e. | 22.01.2019 | 01.03.2019 | aufgehoben | G 2019-002 |
 | § 2 Abs. 1, c. | 22.01.2019 | 01.03.2019 | aufgehoben | G 2019-002 |
@@ -277,6 +279,7 @@ G 2011 345
 | § 3 Abs. 2, d. | 22.01.2019 | 01.03.2019 | geändert | G 2019-002 |
 | § 3 Abs. 2, f. | 22.01.2019 | 01.03.2019 | geändert | G 2019-002 |
 | § 3 Abs. 2, g. | 22.01.2019 | 01.03.2019 | eingefügt | G 2019-002 |
+| § 3 Abs. 2, h. | 15.04.2025 | 01.06.2025 | eingefügt | G 2025-041 |
 | § 3 Abs. 3 | 22.01.2019 | 01.03.2019 | geändert | G 2019-002 |
 | § 6 Abs. 1 | 22.01.2019 | 01.03.2019 | geändert | G 2019-002 |
 | § 6 Abs. 2 | 22.01.2019 | 01.03.2019 | geändert | G 2019-002 |
@@ -379,6 +382,8 @@ G 2011 345
 | 28.04.2020 | 01.06.2020 | § 20 Abs. 1, h. | geändert | G 2020-033 |
 | 28.04.2020 | 01.06.2020 | § 20 Abs. 1, j. | geändert | G 2020-033 |
 | 12.03.2021 | 01.01.2020 | § 20 Abs. 1, k. | geändert | G 2021-017 |
+| 15.04.2025 | 01.06.2025 | § 1 Abs. 1, c. | aufgehoben | G 2025-041 |
+| 15.04.2025 | 01.06.2025 | § 3 Abs. 2, h. | eingefügt | G 2025-041 |
 
 [^1]: SR 916.40
 [^2]: SRL Nr. 847
