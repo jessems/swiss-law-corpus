@@ -4,8 +4,8 @@ sr: "0.631.252.512"
 eli: "https://fedlex.data.admin.ch/eli/cc/1978/1281_1281_1281"
 title: "Convention douanière du 14 novembre 1975 relative au transport international de marchandises sous le couvert de carnets TIR (Convention TIR) (avec annexes)"
 lang: "fr"
-version: "2024-10-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/1281_1281_1281/20241018/fr/xml/fedlex-data-admin-ch-eli-cc-1978-1281_1281_1281-20241018-fr-xml-2.xml"
+version: "2025-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/1281_1281_1281/20250601/fr/xml/fedlex-data-admin-ch-eli-cc-1978-1281_1281_1281-20250601-fr-xml-7.xml"
 format: "akn"
 ---
 
@@ -21,7 +21,7 @@ Convention douanière<br>relative au transport international de marchandises sou
 
 Conclue à Genève le 14 novembre 1975<br>Approuvée par l’Assemblée fédérale le 27 septembre 1977[^1]<br>Instrument de ratification déposé par la Suisse le 3 février 1978<br>Entrée en vigueur pour la Suisse le 3 août 1978
 
-(État le 18 octobre 2024)
+(État le 1<sup>er</sup> juin 2025)
 
 Les Parties contractantes,
 
@@ -56,8 +56,7 @@ Aux fins de la présente Convention, on entend
   - iii) spécialement conçu pour faciliter le transport de marchandises, sans rupture de charge, par un ou plusieurs modes de transport;
   - iv) conçu de manière à être aisément manipulé, notamment lors de son transbordement d’un mode de transport à un autre;
   - v) conçu de façon à être facile à remplir et à vider, et
-  - vi) d’un volume intérieur d’au moins un mètre cube;
-- Les «carrosseries amovibles» sont assimilées aux conteneurs;
+  - vi) d’un volume intérieur d’au moins un mètre cube; les «carrosseries amovibles» sont assimilées aux conteneurs;
 - k)[^12] par «bureau de douane de départ», tout bureau de douane d’une Partie contractante où commence, pour tout ou partie du chargement, le transport TIR;
 - l)[^13] par «bureau de douane de destination», tout bureau de douane d’une Partie contractante où s’achève, pour tout ou partie du chargement, le transport TIR;
 - m)[^14] par «bureau de douane de passage», tout bureau de douane d’une Partie contractante par lequel un véhicule routier, un ensemble de véhicules ou un conteneur entre dans cette Partie contractante ou la quitte au cours d’un transport TIR;.
@@ -66,7 +65,7 @@ Aux fins de la présente Convention, on entend
 - p)[^17] par «marchandises pondéreuses ou volumineuses», tout produit pondéreux ou volumineux qui, en raison de son poids, de ses dimensions ou de sa nature, n’est en général transporté ni dans un véhicule routier clos ni dans un conteneur clos;
 - q)[^18] par «association garante», une association habilitée par les autorités douanières ou d’autres autorités compétentes[^19] d’une Partie contractante à se porter garantie des personnes qui utilisent le régime TIR;
 - r)[^20] par «organisation internationale», une organisation autorisée par le comité de gestion à assumer la responsabilité de l’organisation et du fonctionnement efficaces d’un système de garantie international.
-- [tab] s)[^21] par «procédure eTIR», le régime TIR mis en œuvre au moyen d’un échange électronique de données qui constitue l’équivalent fonctionnel du carnet TIR. Étant entendu que les dispositions de la Convention TIR s’appliquent, les dispositions propres à la procédure eTIR sont énoncées à l’annexe 11.
+- s)[^21] par «procédure eTIR», le régime TIR mis en œuvre au moyen d’un échange électronique de données qui constitue l’équivalent fonctionnel du carnet TIR. Étant entendu que les dispositions de la Convention TIR s’appliquent, les dispositions propres à la procédure eTIR sont énoncées à l’annexe 11.
 
 ## b) Champ d’application
 
@@ -815,7 +814,7 @@ Annexe 3
 
 # Procédure d’agrément des véhicules routiers répondant aux conditions techniques prévues dans le règlement de l’annexe 2
 
-## Généralités
+Généralités
 
 1. Les véhicules routiers peuvent être agréés selon l’une des procédures suivantes:
 
@@ -826,7 +825,7 @@ Annexe 3
 
 3. Le certificat devra se trouver à bord du véhicule routier.
 
-4. Les véhicules routiers seront présentés tous les deux ans, aux fins de vérification et de reconduction éventuelle de l’agrément, aux autorités compétentes du pays d’immatriculation du véhicule, ou, en cas de véhicules non immatriculés, du pays dans lequel le propriétaire ou l’usager est domicilié.
+4. Les véhicules routiers seront présentés tous les trois ans, aux fins de vérification et de reconduction éventuelle de l’agrément, aux autorités compétentes du pays d’immatriculation du véhicule, ou, en cas de véhicules non immatriculés, du pays dans lequel le propriétaire ou l’usager est domicilié.
 
 5. Si un véhicule routier ne satisfait plus aux conditions techniques prescrites pour son agrément, il devra, avant de pouvoir être utilisé à nouveau pour le transport de marchandises sous le couvert de carnets TIR, être remis dans l’état qui lui avait valu l’agrément, de manière à satisfaire à nouveau à ces conditions techniques.
 
@@ -834,11 +833,11 @@ Annexe 3
 
 7. Les autorités compétentes du pays d’immatriculation du véhicule, ou dans le cas de véhicules ne nécessitant pas d’immatriculation, les autorités compétentes du pays où le propriétaire ou l’utilisateur du véhicule est établi, peuvent, le cas échéant, retirer ou renouveler le certificat d’agrément ou délivrer un nouveau certificat d’agrément dans les circonstances énumérées à l’art. 14 de la présente Convention et aux par. 4, 5 et 6 de la présente annexe.
 
-## Procédure d’agrément individuel
+Procédure d’agrément individuel
 
 8. L’agrément individuel est demandé à l’autorité compétente par le propriétaire, l’exploitant ou le représentant de l’un ou de l’autre. L’autorité compétente procède au contrôle du véhicule routier présenté en application des règles générales prévues aux par. 1 à 7 ci‑dessus, s’assure qu’il satisfait aux conditions techniques prescrites à l’annexe 2 et délivre, après agrément, un certificat conforme au modèle de l’annexe 4.
 
-## Procédure d’agrément par type de construction (séries de véhicules routiers)
+Procédure d’agrément par type de construction (séries de véhicules routiers)
 
 9. Lorsque les véhicules routiers sont fabriqués en série selon un même type de construction, le constructeur pourra demander l’agrément par type de construction à l’autorité compétente du pays de fabrication.
 
@@ -869,7 +868,7 @@ Annexe 3
 
 18. Lorsqu’un véhicule ayant fait l’objet d’un agrément par type de construction est exporté vers un autre pays, Partie contractante à la présente Convention, aucune nouvelle procédure d’agrément ne sera exigée dans ce pays du fait de l’importation.
 
-## Procédure d’annotation du certificat d’agrément
+Procédure d’annotation du certificat d’agrément
 
 19. Lorsqu’un véhicule agréé, transportant des marchandises sous le couvert d’un carnet TIR, présente des défauts d’importance majeure, les autorités compétentes des Parties contractantes pourront, soit refuser au véhicule l’autorisation de poursuivre son voyage sous le couvert d’un carnet TIR, soit permettre au véhicule de continuer son voyage sous le couvert d’un carnet TIR sur leur propre territoire en prenant les mesures de contrôle appropriées. Le véhicule agréé devra être remis en état dans les moindres délais et, au plus tard, avant toute nouvelle utilisation Pour le transport sous le couvert d’un carnet TIR.
 
@@ -932,7 +931,7 @@ Annexe 6
 ### 0.6 Art. 6
 
 - 0.6.2 D’après les dispositions de ce paragraphe, les autorités douanières d’une Parties contractantes peuvent habiliter plusieurs associations, chacune d’elles assumant la responsabilité découlant d’opérations effectuées sous le couvert des carnets qu’elle a émis ou qu’ont émis les associations dont elle est la correspondante.
-- 0.6.2<sup>bis</sup><sup>-1</sup> Les relations entre une organisation internationale et ses associations membres seront définies dans des accords écrits traitant du fonctionnement du système de garantie international.
+- 0.6.2<sup>bis</sup><sup>-1</sup> Les relations entre une organisation internationale et ses associations membres seront définies dans des accords écrits traitant du fonctionnement du système de garantie international. Ces accords peuvent être résiliés par l’une ou l’autre des parties avec un préavis d’au moins six (6) mois, sauf en cas de révocation antérieure de l’une ou l’autre autorisation mentionnée aux paragraphes 1 et 2<sup>bis</sup> de l’art. 6.
 - 0.6.2<sup>bis-2</sup> L’autorisation accordée en application de l’art. 6.2<sup>bis</sup> doit prendre la forme d’un accord écrit entre la CEE-ONU et l’organisation internationale. Il sera indiqué dans l’accord que l’organisation internationale observera les dispositions pertinentes de la Convention, respectera les compétences des Parties contractantes à la Convention, se conformera aux décisions du Comité de gestion TIR et fera droit aux demandes présentées par la Commission de contrôle TIR. En signant l’accord, l’organisation internationale confirme qu’elle accepte les responsabilités que lui impose l’autorisation. L’accord régira aussi les responsabilités de l’organisation internationale énoncées à l’art. 10 b) de l’annexe 8, au cas où l’impression et la délivrance centralisées de carnets TIR seraient assurées par l’organisation internationale susmentionnée. L’accord sera adopté par le Comité de gestion.
 
 ### 0.8 Art. 8
@@ -1136,6 +1135,9 @@ Annexe 6
 - 8.9.2 Au cas où l’un des membres de la Commission de contrôle TIR démissionnerait avant le terme de son mandat, le Comité de gestion de la Convention TIR peut élire un membre de remplacement. Dans ce cas, le membre qui sera élu ne restera en fonctions que pour la période de temps restante du mandat de son prédécesseur. Lorsqu’un membre de la Commission de contrôle TIR n’est pas en mesure, pour des raisons autres qu’une démission, d’honorer son mandat jusqu’à son terme, l’administration nationale du membre concerné devrait en aviser, par écrit, la Commission de contrôle TIR et le secrétariat TIR. Dans ce cas, le Comité de gestion peut élire un remplaçant pour la période de temps restante du mandat.
 - 8.10 b) *Art. 10 let. b*
 - L’accord mentionné dans la note explicative à l’art. 6.2<sup>bis</sup> régira également les responsabilités de l’organisation internationale énoncées à l’al. b) du présent article, au cas où l’impression et la délivrance centralisées des carnets TIR seraient assurées par l’organisation internationale susmentionnée.
+- 8.10 e) *Art. 10 let. e*
+- En cas de différend susceptible d’avoir une incidence sur le fonctionnement de la chaîne de garantie entre l’organisation internationale et une association nationale, l’administration douanière (les administrations douanières) ou les autorités compétentes de la Partie contractante concernée (des Parties contractantes concernées) et pouvant conduire à la résiliation de l’un des accords entre les parties concernées, ces dernières s’en informent mutuellement sans délai. Les parties entament des négociations en vue de régler le différend de manière à assurer la couverture continue de la garantie sur le territoire douanier concerné.
+- À tout moment, l’une des parties peut saisir officiellement la Commission de contrôle TIR du différend et solliciter son aide pour en faciliter le règlement.
 - 8.13.1–1 *Dispositions financières*
 - Au terme d’une période initiale de deux ans, les Parties contractantes à la Convention envisagent le financement de la Commission de contrôle TIR et du secrétariat TIR par le budget ordinaire de l’Organisation des Nations Unies. Cela n’exclut pas une prorogation des dispositions financières initiales si un financement de l’Organisation des Nations Unies ou d’autres sources venait à faire défaut.
 - 8.13.1–2 *Fonctionnement de la Commission de contrôle TIR*
@@ -1150,7 +1152,8 @@ Annexe 6
 - II est recommandé d’établir des comités nationaux d’habilitation comprenant des représentants des autorités compétentes, des associations nationales et des autres organisations concernées.
 - 9.II.4 Les données mentionnées au par. 4 doivent être transmises en utilisant de manière conforme les applications électroniques établies à cette fin par le secrétariat de la Convention TIR sous la supervision de la Commission de contrôle TIR.
 - 9.II.5 La note explicative 9.II.4 s’applique mutatis mutandis au par. 5.
-- [tab] *Croquis n**<sup>o</sup>**1*
+
+*Croquis n**<sup>o</sup>**1*
 
 Exemple de charnière et de dispositif de scellement douanier pour les portes de véhicules munis de compartiments de chargements calorifugés
 
@@ -2005,7 +2008,7 @@ Réponse du bureau de douane de destination
 
 Champ d’application le 18 octobre 2024
 
-| États parties | Ratification Adhésion (A) Déclaration de succession (S) Signature sans réserve de ratification (Si) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A)<br>Déclaration de succession (S)<br>Signature sans réserve de ratification (Si) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Afghanistan* | 23 septembre | 1982 A | 23 mars | 1983 |
 | Albanie* | 4 janvier | 1985 A | 4 juillet | 1985 |
@@ -2090,7 +2093,7 @@ Champ d’application le 18 octobre 2024
 | Ukraine | 11 octobre | 1994 S | 12 septembre | 1991 |
 | Union européenne<br> (CE/UE/CEE)** | 20 décembre | 1982 | 20 juin | 1983 |
 | Uruguay | 24 décembre | 1980 A | 24 juin | 1981 |
-| * Réserves et déclarations.** ObjectionsLes réserves, déclarations et objections, à l’exception des réserves et déclarations de la Suisse, ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> La Convention ne s’applique pas à Hong Kong et Macao.<sup>b</sup> Pour le Royaume en Europe. |  |  |  |  |
+| * Réserves et déclarations.** ObjectionsLes réserves, déclarations et objections, à l’exception des réserves et déclarations de la Suisse, ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> La Convention ne s’applique pas à Hong Kong et Macao.<sup>b</sup> Pour le Royaume en Europe. |  |  |  |  |
 
 [^1]: RO 1978 1280
 [^2]: Nouvelle expression selon la mod. approuvée par le CF le 8 mars 2002, en vigueur depuis le 12 mai 2002 (RO 2003 915). Il a été tenu compte de cette mod. dans tout le texte.
@@ -2160,7 +2163,7 @@ Champ d’application le 18 octobre 2024
 [^66]: Introduit par la mod. du 6 fév. 2020, en vigueur pour la Suisse depuis le 25 mai 2021 (RO 2021 328).
 [^67]: Nouvelle teneur selon la mod. du 6 fév. 2020, en vigueur pour la Suisse depuis le 25 mai 2021 (RO 2021 328).
 [^68]: Non publié au RS. Pour sa teneur, voir les publications du RO mentionnées à la note ci‑dessus. Le modèle peut être obtenu auprès de la Direction générale des douanes, Section Franchises douanières et transits, 3003 Berne.
-[^69]: Ce modèle, publié au RO 1997 881, n’est pas reproduit dans le présent recueil. Il peut être obtenu auprès de la Direction générale des douanes, Section Franchises douanières et transits, 3003 Berne.
+[^69]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être obtenu auprès de la Direction générale des douanes, Accords de libre-échange et Accords douaniers, 3003 Berne.
 [^70]: Voir croquis no 1 a joint à cette annexe.
 [^71]: Indiquer les lettres et les chiffres qui seront apposés sur la plaque d’agrément (voir alinéa b) du paragraphe 5 de la deuxième partie de l’annexe 7 à la Convention douanière relative au transport international de marchandises sous le couvert de carnets TIR, 1975).
 [^72]: Indiquer les lettres et les chiffres qui seront apposés sur la plaque d’agrément (voir alinéa b) du paragraphe 5 de la deuxième partie de l’annexe 7 à la Convention douanière relative au transport international de marchandises sous le couvert de carnets TIR, 1975).
