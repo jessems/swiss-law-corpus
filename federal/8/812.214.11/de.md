@@ -4,8 +4,8 @@ sr: "812.214.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/443"
 title: "Verordnung des Schweizerischen Heilmittelinstituts vom 9. November 2001 über den Erlass der Pharmakopöe und die Anerkennung von Arzneibüchern"
 lang: "de"
-version: "2025-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/443/20250401/de/xml/fedlex-data-admin-ch-eli-cc-2001-443-20250401-de-xml-1.xml"
+version: "2025-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/443/20250601/de/xml/fedlex-data-admin-ch-eli-cc-2001-443-20250601-de-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung<br>des Schweizerischen Heilmittelinstituts <br>über den Erlass der Pharmakopöe und die Anerkennung von Arzneibüchern<sup>[^1]</sup>
 
-vom 9. November 2001 (Stand am 1. April 2025)
+vom 9. November 2001 (Stand am 1. Juni 2025)
 
 Der Institutsrat des Schweizerischen Heilmittelinstituts (Institutsrat),
 
@@ -26,9 +26,9 @@ verordnet:
 Als Pharmakopöe gelten:
 
 - a. *Pharmacopoea Europaea*, 11. Ausgabe[^7] (Ph. Eur. 11), vom November 2021, Nachtrag 11.1 zur *Pharmacopoea Europaea*vom März 2022, Nachtrag 11.2 zur *Pharmacopoea Europaea*vom Juni 2022, Nachtrag 11.3 zur *Pharmacopoea Europaea*vom November 2022, Nachtrag 11.4 zur *Pharmacopoea**Europaea* vom März 2023, Nachtrag 11.5 zur *Pharmacopoea Europaea*vom Juni 2023, Nachtrag 11.6 zur *Pharmacopoea Europaea*vom November 2023 und Nachtrag 11.7 zur *Pharmacopoea Europaea*vom März 2024;
-- b. *Pharmacopoea Helvetica*, 12. Ausgabe[^8] (Ph. Helv. 12), vom August 2022.
+- b.[^8] *Pharmacopoea Helvetica*, 12. Ausgabe[^9] (Ph. Helv. 12) vom August 2022 und die dringliche Änderung der Kapitel 20.1.A.2, 20.1.B, 20.2.A.2, 20.2.B, 20.3.A.2, 20.3.B, 21.1.A.2 und 21.1.B der *Pharmacopoea Helvetica*vom April 2025.
 
-###### Art. 1a[^9] Anerkannte Arzneibücher
+###### Art. 1a[^10] Anerkannte Arzneibücher
 
 Die im Anhang zu dieser Verordnung bezeichneten Arzneibücher oder die speziell bezeichneten Teile davon sind vom Institut anerkannt.
 
@@ -44,9 +44,9 @@ Anhang
 
 Als Arzneibücher oder speziell gekennzeichnete Teile davon sind anerkannt:
 
-- a. *aus Deutschland:* Homöopathisches Arzneibuch 2017 (HAB 2017), amtliche Ausgabe, bekannt gemacht vom Bundesinstitut für Arzneimittel und Medizinprodukte[^10];
-- b. *aus Frankreich:* Pharmacopée Française, 11e édition (Ph.F.) in der Fassung vom Juli 2017, herausgegeben von der Agence nationale de sécurité du médicament et des produits de santé (ansm), Teil «Préparations homeopathiques»[^11];
-- c. *aus Grossbritannien:* British Homoeopathic Pharmacopoeia 1999 (B.Hom.P), published by the British Association of Homoeopathic Manufacturers (BAHM) and produced by the Association’s Scientific Committee; Herstellungsvorschrift Br. 11[^12].
+- a. *aus Deutschland:* Homöopathisches Arzneibuch 2017 (HAB 2017), amtliche Ausgabe, bekannt gemacht vom Bundesinstitut für Arzneimittel und Medizinprodukte[^11];
+- b. *aus Frankreich:* Pharmacopée Française, 11e édition (Ph.F.) in der Fassung vom Juli 2017, herausgegeben von der Agence nationale de sécurité du médicament et des produits de santé (ansm), Teil «Préparations homeopathiques»[^12];
+- c. *aus Grossbritannien:* British Homoeopathic Pharmacopoeia 1999 (B.Hom.P), published by the British Association of Homoeopathic Manufacturers (BAHM) and produced by the Association’s Scientific Committee; Herstellungsvorschrift Br. 11[^13].
 
 [^1]: Fassung gemäss Anhang 7 Ziff. I der Komplementär- und Phytoarzneimittelverordnung vom 22. Juni 2006, in Kraft seit 1. Okt. 2006 (AS 2006 3641).
 [^2]: SR 812.21
@@ -54,9 +54,10 @@ Als Arzneibücher oder speziell gekennzeichnete Teile davon sind anerkannt:
 [^4]: [AS 2001 3025. AS 2018 3577 Anhang 6 Ziff. I 3]
 [^5]: Fassung gemäss Anhang 7 Ziff. I der Komplementär- und Phytoarzneimittelverordnung vom 22. Juni 2006, in Kraft seit 1. Okt. 2006 (AS 2006 3641).
 [^6]: Fassung gemäss Ziff. I der V des Institutsrats vom 22. Nov. 2024, in Kraft seit 1. April 2025 (AS 2024 753).
-[^7]: Die Pharmacopoea Europaea wird im Original vom Europarat herausgegeben. Die französische Originalausgabe kann beim Bundesamt für Bauten und Logistik (BBL), Verkauf Bundespublikationen, 3003 Bern, www.bundespublikationen.admin.ch, zu den in der Gebührenverordnung Publikationen vom 19. Nov. 2014 (GebV-Publ; SR 172.041.11) vorgesehenen Bedingungen bezogen werden. Bis zur Herausgabe der deutschen Fassung können einzelne Texte in deutscher Sprache als Druckfahne bei der Abteilung Pharmakopöe des Schweizerischen Heilmittelinstituts (Swissmedic) bezogen werden.
-[^8]: Die Pharmacopoea Helvetica wird von der Swissmedic herausgegeben und kann unter www.phhelv.ch abgerufen oder beim BBL, Verkauf Bundespublikationen, 3003 Bern, www.bundespublikationen.admin.ch, zu den in der GebV-Publ vorgesehenen Bedingungen bezogen werden.
-[^9]: Eingefügt durch Anhang 7 Ziff. I der Komplementär- und Phytoarzneimittelverordnung vom 22. Juni 2006, in Kraft seit 1. Okt. 2006 (AS 2006 3641).
-[^10]: Dieses Arzneibuch kann beim Deutschen Apotheker Verlag Stuttgart unter der Internetadresse www.dav-buchhandlung.de oder beim Govi-Verlag - Pharmazeutischer Verlag GmbH Eschborn unter der Internetadresse: www.govi.de bezogen werden.
-[^11]: Dieses Arzneibuch kann kostenlos bei der ansm unter der Internetadresse: http://ansm.sante.fr/Mediatheque/Publications/Pharmacopee-francaise-Plan-Preambule-index heruntergeladen werden.
-[^12]: Dieses Arzneibuch kann bei British Association of Homoeopathic Manufacturers, The Old Vicarage, 65 Church Street, Langham, Rutland LEI57JE, Grossbritannien unter: ISBN 0-9521708-1-7 bezogen werden.
+[^7]: Die Pharmacopoea Europaea wird im Original vom Europarat herausgegeben. Die französische Originalausgabe kann beim Bundesamt für Bauten und Logistik (BBL), Verkauf Bundespublikationen, 3003 Bern, www.bundespublikationen.admin.ch , zu den in der Gebührenverordnung Publikationen vom 19. Nov. 2014 (GebV-Publ; SR 172.041.11) vorgesehenen Bedingungen bezogen werden. Bis zur Herausgabe der deutschen Fassung können einzelne Texte in deutscher Sprache als Druckfahne bei der Abteilung Pharmakopöe des Schweizerischen Heilmittelinstituts (Swissmedic) bezogen werden.
+[^8]: Fassung gemäss Ziff. I der V des Instituts vom 30. April 2025, in Kraft seit 1. Juni 2025 (AS 2025 301).
+[^9]: Die Pharmacopoea Helvetica wird von der Swissmedic herausgegeben. Sie kann unter www.phhelv.ch abgerufen oder beim BBL, Verkauf Bundespublikationen, 3003 Bern, www.bundespublikationen.admin.ch, zu den in der GebV-Publ vorgesehenen Bedingungen bezogen werden.
+[^10]: Eingefügt durch Anhang 7 Ziff. I der Komplementär- und Phytoarzneimittelverordnung vom 22. Juni 2006, in Kraft seit 1. Okt. 2006 (AS 2006 3641).
+[^11]: Dieses Arzneibuch kann beim Deutschen Apotheker Verlag Stuttgart unter der Internetadresse www.dav-buchhandlung.de oder beim Govi-Verlag - Pharmazeutischer Verlag GmbH Eschborn unter der Internetadresse: www.govi.de bezogen werden.
+[^12]: Dieses Arzneibuch kann kostenlos bei der ansm unter der Internetadresse: http://ansm.sante.fr/Mediatheque/Publications/Pharmacopee-francaise-Plan-Preambule-index heruntergeladen werden.
+[^13]: Dieses Arzneibuch kann bei British Association of Homoeopathic Manufacturers, The Old Vicarage, 65 Church Street, Langham, Rutland LEI57JE, Grossbritannien unter: ISBN 0-9521708-1-7 bezogen werden.
