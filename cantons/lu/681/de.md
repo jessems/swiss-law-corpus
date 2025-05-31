@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "681"
 title: "Gebührentarif und Kostenverordnung für die Staatsverwaltung"
 lang: "de"
-version: "2025-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/681/versions/4322/show_as_json"
+version: "2025-06-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/681/versions/4455/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11591"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gebührentarif und Kostenverordnung<br>für die Staatsverwaltung \*
 
-vom 28.05.1982 (Stand 01.01.2025)
+vom 28.05.1982 (Stand 01.06.2025)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -27,9 +27,9 @@ beschliesst:
 
 ###### § 1 \* Gebührenansätze
 
-<sup>1</sup> Die Gebühren für Entscheide des Regierungsrates sowie für Verrichtungen der Staatskanzlei betragen:
+<sup>1</sup> Die Gebühren für Entscheide des Regierungsrates sowie für Entscheide und Verrichtungen der Staatskanzlei betragen: \*
 
-- 1. \* Spruchgebühr für einen Entscheid des Regierungsrates: Fr. 300.– bis Fr. 25 000.–. Bei grossen wirtschaftlichen Interessen der Parteien kann die Spruchgebühr angemessen erhöht werden, jedoch höchstens auf Fr. 50 000.–.
+- 1. \* Spruchgebühr für einen Entscheid des Regierungsrates oder der Staatskanzlei: Fr. 300.– bis Fr. 25 000.–. Bei grossen wirtschaftlichen Interessen der Parteien kann die Spruchgebühr angemessen erhöht werden, jedoch höchstens auf Fr. 50 000.–.
 - 2. \* …
 - 3. Erstellen einer Kopie
   -  für das erstmalige Kopieren des Originals, je Seite: Fr. 2.50
@@ -39,6 +39,7 @@ beschliesst:
 - 6. \* …
 - 7. \* …
 - 8. \* Schriftliche Auskunftserteilung und Stellungnahmen mit erheblichem Aufwand, wenn die anfragende Person ein wirtschaftliches Interesse an der Auskunft hat, nach Zeitaufwand, pro Stunde: Fr. 85.– bis Fr. 275.–
+- 8<sup>bis</sup>. \* Zugang zu amtlichen Informationen gemäss Öffentlichkeitsprinzip, nach Zeitaufwand von mehr als einer Stunde, pro Stunde: Fr. 85.– bis Fr. 275.–
 - 9. \* …
 
 # 2 Departemente und Dienststellen
@@ -56,6 +57,7 @@ beschliesst:
 - 5. \* …
 - 6. \* Schriftliche Auskunftserteilung und Stellungnahmen mit erheblichem Aufwand, wenn die anfragende Person ein wirtschaftliches Interesse an der Auskunft hat, nach Zeitaufwand, pro Stunde: Fr. 85.– bis Fr. 275.–
 - 6<sup>bis</sup>. \* Vorprüfung von kommunalen Reglementen und Statuten von öffentlich-rechtlichen Genossenschaften des kantonalen Rechts, nach Zeitaufwand, pro Stunde: Fr. 85.– bis Fr. 275.–
+- 6<sup>ter</sup>. \* Zugang zu amtlichen Informationen gemäss Öffentlichkeitsprinzip, nach Zeitaufwand von mehr als einer Stunde, pro Stunde: Fr. 85.– bis Fr. 275.–
 - 7. \* …
 - 8. \* Apostillen und Legalisationen: Fr. 30.–
 
@@ -165,7 +167,9 @@ G 1982 158
 | Ingress | 17.06.1994 | 01.07.1994 | geändert | G 1994 117 |
 | Titel 1 | 16.12.2003 | 01.01.2004 | geändert | G 2003 421 |
 | § 1 | 27.11.2009 | 01.01.2010 | geändert | G 2009 444 |
+| § 1 Abs. 1 | 08.04.2025 | 01.06.2025 | geändert | G 2025-035 |
 | § 1 Abs. 1, 1. | 10.12.2024 | 01.01.2025 | geändert | G 2024-100 |
+| § 1 Abs. 1, 1. | 08.04.2025 | 01.06.2025 | geändert | G 2025-035 |
 | § 1 Abs. 1, 2. | 10.12.2024 | 01.01.2025 | aufgehoben | G 2024-100 |
 | § 1 Abs. 1, 3., a. | 10.12.2024 | 01.01.2025 | geändert | G 2024-100 |
 | § 1 Abs. 1, 3., b. | 10.12.2024 | 01.01.2025 | geändert | G 2024-100 |
@@ -174,6 +178,7 @@ G 1982 158
 | § 1 Abs. 1, 6. | 10.12.2024 | 01.01.2025 | aufgehoben | G 2024-100 |
 | § 1 Abs. 1, 7. | 10.12.2024 | 01.01.2025 | aufgehoben | G 2024-100 |
 | § 1 Abs. 1, 8. | 10.12.2024 | 01.01.2025 | geändert | G 2024-100 |
+| § 1 Abs. 1, 8<sup>bis</sup>. | 08.04.2025 | 01.06.2025 | eingefügt | G 2025-035 |
 | § 1 Abs. 1, 9. | 10.12.2024 | 01.01.2025 | aufgehoben | G 2024-100 |
 | § 2 | 27.11.2009 | 01.01.2010 | geändert | G 2009 444 |
 | § 2 Abs. 1, 1. | 10.12.2024 | 01.01.2025 | geändert | G 2024-100 |
@@ -186,6 +191,7 @@ G 1982 158
 | § 2 Abs. 1, 6. | 10.12.2024 | 01.01.2025 | geändert | G 2024-100 |
 | § 2 Abs. 1, 6<sup>bis</sup>. | 09.01.2018 | 01.02.2018 | eingefügt | G 2018-006 |
 | § 2 Abs. 1, 6<sup>bis</sup>. | 10.12.2024 | 01.01.2025 | geändert | G 2024-100 |
+| § 2 Abs. 1, 6<sup>ter</sup>. | 08.04.2025 | 01.06.2025 | eingefügt | G 2025-035 |
 | § 2 Abs. 1, 7. | 10.12.2024 | 01.01.2025 | aufgehoben | G 2024-100 |
 | § 2 Abs. 1, 8. | 10.12.2024 | 01.01.2025 | eingefügt | G 2024-100 |
 | § 3 | 27.11.2009 | 01.01.2010 | geändert | G 2009 444 |
@@ -309,6 +315,10 @@ G 1982 158
 | 10.12.2024 | 01.01.2025 | § 5b Abs. 1, 2. | geändert | G 2024-100 |
 | 10.12.2024 | 01.01.2025 | § 5b Abs. 1, 3. | geändert | G 2024-100 |
 | 10.12.2024 | 01.01.2025 | § 6 Abs. 3 | geändert | G 2024-100 |
+| 08.04.2025 | 01.06.2025 | § 1 Abs. 1 | geändert | G 2025-035 |
+| 08.04.2025 | 01.06.2025 | § 1 Abs. 1, 1. | geändert | G 2025-035 |
+| 08.04.2025 | 01.06.2025 | § 1 Abs. 1, 8<sup>bis</sup>. | eingefügt | G 2025-035 |
+| 08.04.2025 | 01.06.2025 | § 2 Abs. 1, 6<sup>ter</sup>. | eingefügt | G 2025-035 |
 
 [^1]: SRL Nr. 680
 [^2]: SRL Nr. 40
