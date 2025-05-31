@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/38_38_38"
 title: "Ordinanza del 20 dicembre 1982 sull'assicurazione contro gli infortuni (OAINF)"
 short: "OAINF"
 lang: "it"
-version: "2024-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/38_38_38/20240701/it/xml/fedlex-data-admin-ch-eli-cc-1983-38_38_38-20240701-it-xml-3.xml"
+version: "2025-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/38_38_38/20250601/it/xml/fedlex-data-admin-ch-eli-cc-1983-38_38_38-20250601-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza <br>sull’assicurazione contro gli infortuni
 
 (OAINF)
 
-del 20 dicembre 1982 (Stato 1° luglio 2024)
+del 20 dicembre 1982 (Stato 1° giugno 2025)
 
 Il Consiglio federale svizzero,
 
@@ -1000,7 +1000,7 @@ Le statistiche per le basi attuariali devono segnatamente concernere:
 
 <sup>4</sup> Per ottenere i dati inerenti la prevenzione degli infortuni e delle malattia professionali, gli assicuratori devono allestire statistiche sulle cause degli infortuni professionali, delle malattie professionali come pure degli infortuni non professionali.
 
-<sup>5</sup> Gli assicuratori mettono a disposizione dell’UFSP di statistica tutti i dati disponibili presso il servizio centrale delle statistiche dell’assicurazione contro gli infortuni in base all’ordinanza del 15 agosto 1994[^196] sulle statistiche dell’assicurazione contro gli infortuni, provenienti dai documenti relativi agli infortuni e concernenti i salari e loro modalità, la durata del lavoro e altri indici importanti circa gli infortunati. I dettagli sono regolati nell’allegato all’ordinanza del 30 giugno 1993[^197] sull’esecuzione di rilevazioni statistiche federali.[^198]
+<sup>5</sup> Gli assicuratori mettono a disposizione dell’Ufficio federale di statistica tutti i dati disponibili presso il servizio centrale delle statistiche dell’assicurazione contro gli infortuni in base all’ordinanza del DFI del 15 agosto 1994[^196] sulle statistiche dell’assicurazione contro gli infortuni e concernenti i salari e loro modalità, la durata del lavoro e altri indici importanti circa gli infortunati. Le modalità sono regolate nell’allegato 1 all’ordinanza del 30 aprile 2025[^197] sulla statistica federale.[^198]
 
 ### Sezione 2: Compiti dei Cantoni
 
@@ -1728,8 +1728,8 @@ Esempi
 | b) Salario orario |  |
 | [tab]Salario di base orario fr. 18.25 |  |
 | [tab]Assegni familiari mensili fr. 365.— |  |
-| [tab]Tredicesima mensilità 8,33 % | [tab] |
-| [tab]Orario di lavoro: 45 ore la settimana | [tab] |
+| [tab]Tredicesima mensilità 8,33 % |  |
+| [tab]Orario di lavoro: 45 ore la settimana |  |
 | [tab]Salario annuale: fr. 18,25 × 45 × 52 | 42 705.— |
 | [tab]Tredicesima | 3 557.30 |
 | [tab]Assegni familiari: fr. 365.– ×12 | 4 380.— |
@@ -1772,253 +1772,253 @@ Tabella delle menomazioni dell’integrità
 
 [^1]: RS 830.1
 [^2]: RS 832.20
-[^3]: [RU 1978 1836; 1988 414; 1992 288all. n. 66,733 disp. fin. art. 7 n. 3, 2363 all. n. 2; 1993 3204; 1995 1328 all. n. 2, 3517 I 12, 5679; 2000 2355 all. n. 28; 2003 232; 2004 1677 all. n. 4, 2617 all. n. 12. RU 2005 5269 all. n. I 3]. Vedi ora la L del 17 dic. 2004 (RS 961.01).
-[^4]: Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3914).
-[^5]: Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3914).
-[^6]: Introdotto dal n. I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
-[^7]: Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3914).
+[^3]: [RU 1978 1836; 1988 414; 1992 288all. n. 66,733 disp. fin. art. 7 n. 3, 2363 all. n. 2; 1993 3204; 1995 1328 all. n. 2, 3517 I 12, 5679; 2000 2355 all. n. 28; 2003 232; 2004 1677 all. n. 4, 2617 all. n. 12. RU 2005 5269 all. cifra I n. 3]. Vedi ora la L del 17 dic. 2004 (RS 961.01).
+[^4]: Nuovo testo giusta la cifra I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3914).
+[^5]: Nuovo testo giusta la cifra I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3914).
+[^6]: Introdotto dalla cifra I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
+[^7]: Nuovo testo giusta la cifra I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3914).
 [^8]: RS 836.1
-[^9]: Abrogate dal n. I dell’O del 15 dic. 1997, con effetto dal 1° gen. 1998 (RU 1998 151).
-[^10]: Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3914).
+[^9]: Abrogate dalla cifra I dell’O del 15 dic. 1997, con effetto dal 1° gen. 1998 (RU 1998 151).
+[^10]: Nuovo testo giusta la cifra I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3914).
 [^11]: RS 833.1
-[^12]: Introdotta dal n. I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
-[^13]: Introdotta dal n. I dell’O del 15 dic. 1997 (RU 1998 151). Abrogata dal n. I dell’O del 9 nov. 2016, con effetto dal 1° gen. 2017 (RU 2016 4393).
-[^14]: Introdotta dal n. I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
-[^15]: Introdotta dal n. I dell’O del 7 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6227).
-[^16]: Introdotta dal n. I dell’O del 22 nov. 2023, in vigore dal 1° lug. 2024 (RU 2023 752).
+[^12]: Introdotta dalla cifra I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
+[^13]: Introdotta dalla cifra I dell’O del 15 dic. 1997 (RU 1998 151). Abrogata dalla cifra I dell’O del 9 nov. 2016, con effetto dal 1° gen. 2017 (RU 2016 4393).
+[^14]: Introdotta dalla cifra I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
+[^15]: Introdotta dalla cifra I dell’O del 7 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6227).
+[^16]: Introdotta dalla cifra I dell’O del 22 nov. 2023, in vigore dal 1° lug. 2024 (RU 2023 752).
 [^17]: RS 831.10
-[^18]: Introdotto dal n. I dell’O del 15 dic. 1997 (RU 1998 151). Abrogato dall’all. n. 3 dell’O del 6 set. 2006 contro il lavoro nero, con effetto dal 1° gen. 2008 (RU 2007 373).
+[^18]: Introdotto dalla cifra I dell’O del 15 dic. 1997 (RU 1998 151). Abrogato dall’all. n. 3 dell’O del 6 set. 2006 contro il lavoro nero, con effetto dal 1° gen. 2008 (RU 2007 373).
 [^19]: Nuovo testo giusta l’all. n. 16 dell’O del 7 dic. 2007 sullo Stato ospite, in vigore dal 1° gen. 2008 (RU 2007 6657).
-[^20]: Nuova espr. giusta il n. I dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393). Di detta mod. è tenuto conto in tutto il presente testo.
+[^20]: Nuova espr. giusta la cifra I dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393). Di detta mod. è tenuto conto in tutto il presente testo.
 [^21]: Nuovo testo giusta l’all. n. 16 dell’O del 7 dic. 2007 sullo Stato ospite, in vigore dal 1° gen. 2008 (RU 2007 6657).
 [^22]: RS 192.12
 [^23]: Nuovo testo giusta l’all. n. 16 dell’O del 7 dic. 2007 sullo Stato ospite, in vigore dal 1° gen. 2008 (RU 2007 6657).
-[^24]: Nuovo testo del per. giusta il n. I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
-[^25]: Nuovo testo giusta il n. I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
-[^26]: Nuovo testo giusta il n. I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
+[^24]: Nuovo testo del per. giusta la cifra I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
+[^25]: Nuovo testo giusta la cifra I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
+[^26]: Nuovo testo giusta la cifra I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
 [^27]: Nuovo testo giusta l’art. 45 n. 2 dell’O del 24 nov. 2004 sulle indennità di perdita di guadagno, in vigore dal 1° lug. 2005 (RU 2005 1251).
 [^28]: RS 834.1
-[^29]: Nuovo testo giusta il n. I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
-[^30]: Nuovo testo giusta il n. I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
-[^31]: Nuovo testo giusta il n. I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
-[^32]: Nuovo testo giusta il n. I dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393).
+[^29]: Nuovo testo giusta la cifra I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
+[^30]: Nuovo testo giusta la cifra I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
+[^31]: Nuovo testo giusta la cifra I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
+[^32]: Nuovo testo giusta la cifra I dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393).
 [^33]: RU 1983 1160
 [^34]: RU 1983 1160
-[^35]: Nuovo testo giusta il n. I dell’O del 20 set. 1999, in vigore dal 1° gen. 2000 (RU 1999 2879).
-[^36]: Nuovo testo giusta il n. I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
-[^37]: Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3914).
-[^38]: Nuovo testo giusta il n. I dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393). Correzione del 24 gen. 2017 (RU 2017 237).
-[^39]: Nuovo testo giusta il n. III dell’O del 23 giu. 2021, in vigore dal 1° gen. 2022 (RU 2021 439).
-[^40]: Introdotto dal n. III dell’O del 23 giu. 2021, in vigore dal 1° gen. 2022 (RU 2021 439).
-[^41]: Nuova espr. giusta il n. I dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393). Di detta mod. è tenuto conto in tutto il presente testo.
-[^42]: Nuovo testo giusta il n. I dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393).
+[^35]: Nuovo testo giusta la cifra I dell’O del 20 set. 1999, in vigore dal 1° gen. 2000 (RU 1999 2879).
+[^36]: Nuovo testo giusta la cifra I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
+[^37]: Nuovo testo giusta la cifra I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3914).
+[^38]: Nuovo testo giusta la cifra I dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393). Correzione del 24 gen. 2017 (RU 2017 237).
+[^39]: Nuovo testo giusta la cifra III dell’O del 23 giu. 2021, in vigore dal 1° gen. 2022 (RU 2021 439).
+[^40]: Introdotto dalla cifra III dell’O del 23 giu. 2021, in vigore dal 1° gen. 2022 (RU 2021 439).
+[^41]: Nuova espr. giusta la cifra I dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393). Di detta mod. è tenuto conto in tutto il presente testo.
+[^42]: Nuovo testo giusta la cifra I dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393).
 [^43]: RS 832.102
-[^44]: Nuova espr. giusta il n. I dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393). Di detta mod. è tenuto conto in tutto il presente testo.
-[^45]: Introdotto dal n. I dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393).
-[^46]: Nuovo testo giusta il n. I dell’O del 12 nov. 2014, in vigore dal 1° gen. 2016 (RU 2014 4213).
-[^47]: Abrogata dal n. I dell’O del 21 ott. 1987, con effetto dal 1° gen. 1988 (RU 1987 1498).
-[^48]: Nuovo testo giusta il n. I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
+[^44]: Nuova espr. giusta la cifra I dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393). Di detta mod. è tenuto conto in tutto il presente testo.
+[^45]: Introdotto dalla cifra I dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393).
+[^46]: Nuovo testo giusta la cifra I dell’O del 12 nov. 2014, in vigore dal 1° gen. 2016 (RU 2014 4213).
+[^47]: Abrogata dalla cifra I dell’O del 21 ott. 1987, con effetto dal 1° gen. 1988 (RU 1987 1498).
+[^48]: Nuovo testo giusta la cifra I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
 [^49]: RS 831.20
-[^50]: Introdotto dal n. I dell’O del 15 dic. 1997 (RU 1998 151). Nuovo testo giusta l’all. n. 5 dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
-[^51]: Nuovo testo giusta il n. I dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393).
+[^50]: Introdotto dalla cifra I dell’O del 15 dic. 1997 (RU 1998 151). Nuovo testo giusta l’all. n. 5 dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^51]: Nuovo testo giusta la cifra I dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393).
 [^52]: Nuovo testo giusta l’appendice 3 n. 7 dell’O dell’11 set. 1996 sul servizio civile, in vigore dal 1° ott. 1996 (RU 1996 2685).
 [^53]: Abrogato dall’art. 11 dell’O del 24 gen. 1996 sull’assicurazione contro gli infortuni dei disoccupati, con effetto dal 1° gen. 1996 (RU 1996 698).
-[^54]: Introdotto dal n. I dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393).
-[^55]: Nuovo testo giusta il n. I dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393).
-[^56]: Nuovo testo giusta il n. I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
-[^57]: Nuovo testo giusta il n. I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
-[^58]: Introdotto dal n. I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
+[^54]: Introdotto dalla cifra I dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393).
+[^55]: Nuovo testo giusta la cifra I dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393).
+[^56]: Nuovo testo giusta la cifra I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
+[^57]: Nuovo testo giusta la cifra I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
+[^58]: Introdotto dalla cifra I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
 [^59]: Nuovo testo giusta l’appendice 3 n. 7 dell’O dell’11 set. 1996 sul servizio civile, in vigore dal 1° ott. 1996 (RU 1996 2685).
-[^60]: Nuovo testo giusta il n. I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
-[^61]: Abrogato dal n. I dell’O del 15 dic. 1997, con effetto dal 1° gen. 1998 (RU 1998 151).
-[^62]: Nuovo testo giusta il n. I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
+[^60]: Nuovo testo giusta la cifra I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
+[^61]: Abrogato dalla cifra I dell’O del 15 dic. 1997, con effetto dal 1° gen. 1998 (RU 1998 151).
+[^62]: Nuovo testo giusta la cifra I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
 [^63]: Abrogato dall’art. 11 dell’O del 24 gen. 1996 sull’assicurazione contro gli infortuni dei disoccupati, con effetto dal 1° gen. 1996 (RU 1996 698).
-[^64]: Abrogato dall’art. 11 dell’O del 24 gen. 1996 sull’assicurazione contro gli infortuni dei disoccupati (RU 1996 698). Nuovo testo giusta il n. I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
+[^64]: Abrogato dall’art. 11 dell’O del 24 gen. 1996 sull’assicurazione contro gli infortuni dei disoccupati (RU 1996 698). Nuovo testo giusta la cifra I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
 [^65]: RU 1983 1160
 [^66]: RU 1983 1160
-[^67]: Nuovo testo giusta il n. I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
-[^68]: Nuovo testo giusta il n. I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
-[^69]: Nuovo testo giusta il n. I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
-[^70]: Nuovo testo del per. giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3914).
-[^71]: Nuovo testo giusta il n. I dell’O del 9 dic. 1996, in vigore dal 1° gen. 1997 (RU 1996 3456).
-[^72]: Nuovo testo giusta il n. I dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393).
-[^73]: Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3914).
-[^74]: Nuovo testo giusta il n. I dell’O del 9 dic. 1996, in vigore dal 1° gen. 1997 (RU 1996 3456).
-[^75]: Nuovo testo giusta il n. I dell’O del 9 dic. 1996, in vigore dal 1° gen. 1997 (RU 1996 3456).
-[^76]: Nuovo testo giusta il n. I dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393).
-[^77]: Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3914).
+[^67]: Nuovo testo giusta la cifra I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
+[^68]: Nuovo testo giusta la cifra I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
+[^69]: Nuovo testo giusta la cifra I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
+[^70]: Nuovo testo del per. giusta la cifra I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3914).
+[^71]: Nuovo testo giusta la cifra I dell’O del 9 dic. 1996, in vigore dal 1° gen. 1997 (RU 1996 3456).
+[^72]: Nuovo testo giusta la cifra I dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393).
+[^73]: Nuovo testo giusta la cifra I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3914).
+[^74]: Nuovo testo giusta la cifra I dell’O del 9 dic. 1996, in vigore dal 1° gen. 1997 (RU 1996 3456).
+[^75]: Nuovo testo giusta la cifra I dell’O del 9 dic. 1996, in vigore dal 1° gen. 1997 (RU 1996 3456).
+[^76]: Nuovo testo giusta la cifra I dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393).
+[^77]: Nuovo testo giusta la cifra I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3914).
 [^78]: Introdotta dall’all. n. 9 dell’O del 30 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 506).
 [^79]: RS 831.10
-[^80]: Introdotto dal n. I dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393).
+[^80]: Introdotto dalla cifra I dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393).
 [^81]: Nuovo testo giusta l’all. n. 9 dell’O del 30 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 506).
-[^82]: Introdotto dal n. I dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393).
+[^82]: Introdotto dalla cifra I dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393).
 [^83]: Nuovo testo giusta l’all. n. 9 dell’O del 30 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 506).
 [^84]: Nuovo testo giusta l’all. n. 9 dell’O del 30 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 506).
 [^85]: RS 831.10
 [^86]: Nuovo testo giusta l’all. n. 9 dell’O del 30 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 506).
 [^87]: Nuovo testo giusta l’all. n. 9 dell’O del 30 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 506).
-[^88]: Introdotto dal n. I dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393).
+[^88]: Introdotto dalla cifra I dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393).
 [^89]: Nuovo testo giusta l’all. n. 9 dell’O del 30 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 506).
-[^90]: Nuovo testo giusta il n. I dell’O del 21 mag. 2003, in vigore dal 1° gen. 2004 (RU 2003 3881).
-[^91]: Nuovo testo giusta il n. I dell’O del 21 mag. 2003, in vigore dal 1° gen. 2004 (RU 2003 3881).
-[^92]: Introdotto dal n. I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
-[^93]: Introdotto dal n. I dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393).
-[^94]: Nuovo testo giusta il n. I dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393).
-[^95]: Nuovo testo giusta il n. I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
-[^96]: Nuovo testo giusta il n. I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
-[^97]: Nuovo testo giusta il n. I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
-[^98]: Nuovo testo giusta il n. I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
-[^99]: Nuovo testo giusta il n. I dell’O del 9 dic. 1996, in vigore dal 1° gen. 1997 (RU 1996 3456).
-[^100]: Nuovo testo giusta il n. I dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393).
-[^101]: Nuovo testo giusta il n. I dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393).
-[^102]: Nuovo testo giusta il n. I dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393).
-[^103]: Nuovo testo giusta il n. I dell’O del 24 giu. 1992, in vigore dal 1° gen. 1992 (RU 1992 1290).
+[^90]: Nuovo testo giusta la cifra I dell’O del 21 mag. 2003, in vigore dal 1° gen. 2004 (RU 2003 3881).
+[^91]: Nuovo testo giusta la cifra I dell’O del 21 mag. 2003, in vigore dal 1° gen. 2004 (RU 2003 3881).
+[^92]: Introdotto dalla cifra I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
+[^93]: Introdotto dalla cifra I dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393).
+[^94]: Nuovo testo giusta la cifra I dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393).
+[^95]: Nuovo testo giusta la cifra I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
+[^96]: Nuovo testo giusta la cifra I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
+[^97]: Nuovo testo giusta la cifra I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
+[^98]: Nuovo testo giusta la cifra I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
+[^99]: Nuovo testo giusta la cifra I dell’O del 9 dic. 1996, in vigore dal 1° gen. 1997 (RU 1996 3456).
+[^100]: Nuovo testo giusta la cifra I dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393).
+[^101]: Nuovo testo giusta la cifra I dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393).
+[^102]: Nuovo testo giusta la cifra I dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393).
+[^103]: Nuovo testo giusta la cifra I dell’O del 24 giu. 1992, in vigore dal 1° gen. 1992 (RU 1992 1290).
 [^104]: RS 831.10
 [^105]: Nuovo testo giusta l’all. n. 9 dell’O del 30 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 506).
-[^106]: Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3914).
-[^107]: Nuovo testo giusta il n. I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
-[^108]: Nuovo testo giusta il n. I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
-[^109]: Nuovo testo giusta il n. I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
-[^110]: Nuovo testo giusta il n. I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
-[^111]: Abrogato dal n. I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3914).
+[^106]: Nuovo testo giusta la cifra I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3914).
+[^107]: Nuovo testo giusta la cifra I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
+[^108]: Nuovo testo giusta la cifra I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
+[^109]: Nuovo testo giusta la cifra I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
+[^110]: Nuovo testo giusta la cifra I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
+[^111]: Abrogato dalla cifra I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3914).
 [^112]: Originario capitolo 5.
-[^113]: Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3914).
+[^113]: Nuovo testo giusta la cifra I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3914).
 [^114]: Nuovo testo giusta l’all. n. 5 dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
-[^115]: Nuovo testo giusta il n. I dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393).
+[^115]: Nuovo testo giusta la cifra I dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393).
 [^116]: Nuovo testo giusta l’all. n. 5 dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
 [^117]: Nuovo testo giusta l’all. n. 5 dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
 [^118]: RS 837.02
-[^119]: Introdotto dal n. I dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393).
+[^119]: Introdotto dalla cifra I dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393).
 [^120]: RU 1983 1160
-[^121]: Nuovo testo giusta il n. I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
-[^122]: Nuovo testo giusta il n. I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
+[^121]: Nuovo testo giusta la cifra I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
+[^122]: Nuovo testo giusta la cifra I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
 [^123]: Nuovo testo giusta l’all. n. 5 dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
 [^124]: RS 831.20
-[^125]: Abrogato dal n. I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3914).
-[^126]: Nuovo testo giusta il n. I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
-[^127]: Abrogato dal n. I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3914).
-[^128]: Abrogato dal n. I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3914).
-[^129]: Nuovo testo giusta il n. I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
-[^130]: Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3914).
-[^131]: Nuovo testo giusta il n. I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
-[^132]: Abrogato dal n. I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3914).
-[^133]: Abrogato dal n. I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3914).
-[^134]: Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3914).
+[^125]: Abrogato dalla cifra I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3914).
+[^126]: Nuovo testo giusta la cifra I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
+[^127]: Abrogato dalla cifra I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3914).
+[^128]: Abrogato dalla cifra I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3914).
+[^129]: Nuovo testo giusta la cifra I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
+[^130]: Nuovo testo giusta la cifra I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3914).
+[^131]: Nuovo testo giusta la cifra I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
+[^132]: Abrogato dalla cifra I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3914).
+[^133]: Abrogato dalla cifra I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3914).
+[^134]: Nuovo testo giusta la cifra I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3914).
 [^135]: Originario avanti art. 68.
-[^136]: Nuovo testo giusta il n. I dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393).
-[^137]: Introdotto dal n. I dell’O del 22 nov. 2000 (RU 2000 2913). Nuovo testo giusta il n. I dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393).
-[^138]: Nuovo testo giusta il n. I dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393).
+[^136]: Nuovo testo giusta la cifra I dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393).
+[^137]: Introdotto dalla cifra I dell’O del 22 nov. 2000 (RU 2000 2913). Nuovo testo giusta la cifra I dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393).
+[^138]: Nuovo testo giusta la cifra I dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393).
 [^139]: Nuovo testo giusta l’all. n. 4 dell’O del 27 giu. 1995 sull’assicurazione malattie, in vigore dal 1° gen. 1996 (RU 1995 3867).
 [^140]: RS 832.102
-[^141]: Nuovo testo giusta il n. I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
-[^142]: Introdotto dal n. I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2913).
-[^143]: Nuovo testo giusta il n. I dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393).
-[^144]: Introdotto dal n. I dell’O del 6 giu. 2003, in vigore dal 1° gen. 2004 (RU 2003 3255).
-[^145]: Nuovo testo giusta il n. I dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393).
+[^141]: Nuovo testo giusta la cifra I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
+[^142]: Introdotto dalla cifra I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2913).
+[^143]: Nuovo testo giusta la cifra I dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393).
+[^144]: Introdotto dalla cifra I dell’O del 6 giu. 2003, in vigore dal 1° gen. 2004 (RU 2003 3255).
+[^145]: Nuovo testo giusta la cifra I dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393).
 [^146]: RS 832.10
-[^147]: Introdotto dal n. I dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393).
+[^147]: Introdotto dalla cifra I dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393).
 [^148]: RS 832.104
-[^149]: Introdotto dal n. I dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393).
+[^149]: Introdotto dalla cifra I dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393).
 [^150]: RS 832.102
 [^151]: Introdotto dall’all. n. 3 dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 814).
-[^152]: Introdotto dal n. I dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393).
-[^153]: Abrogato dal n. I dell’O del 9 nov. 2016, con effetto dal 1° gen. 2017 (RU 2016 4393).
+[^152]: Introdotto dalla cifra I dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393).
+[^153]: Abrogato dalla cifra I dell’O del 9 nov. 2016, con effetto dal 1° gen. 2017 (RU 2016 4393).
 [^154]: RS 832.10
 [^155]: Nuovo testo giusta l’all. n. 4 dell’O del 27 giu. 1995 sull’assicurazione malattie, in vigore dal 1° gen. 1996 (RU 1995 3867).
 [^156]: Nuovo testo giusta l’all. n. 5 dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
 [^157]: RS 831.20
-[^158]: Introdotto dal n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3914).
+[^158]: Introdotto dalla cifra I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3914).
 [^159]: RS 172.041.0
 [^160]: RS 235.11
-[^161]: Nuovo testo del per. giusta l’all. 2 n. II 120 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^162]: Introdotto dal n. I dell’O del 25 giu. 2003 (RU 2003 2184). Abrogato dal n. I dell’O del 9 nov. 2016, con effetto dal 1° gen. 2017 (RU 2016 4393).
-[^163]: Nuovo testo giusta il n. I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
-[^164]: Nuovo testo giusta il n. I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
-[^165]: Nuovo testo giusta il n. I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
-[^166]: Nuovo testo giusta il n. I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
-[^167]: Nuovo testo giusta il n. I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
-[^168]: Nuovo testo giusta il n. I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
-[^169]: Nuovo testo giusta il n. I dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393).
-[^170]: Nuovo testo giusta il n. I dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393).
+[^161]: Nuovo testo del per. giusta l’all. 2 cifra II n. 120 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^162]: Introdotto dalla cifra I dell’O del 25 giu. 2003 (RU 2003 2184). Abrogato dalla cifra I dell’O del 9 nov. 2016, con effetto dal 1° gen. 2017 (RU 2016 4393).
+[^163]: Nuovo testo giusta la cifra I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
+[^164]: Nuovo testo giusta la cifra I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
+[^165]: Nuovo testo giusta la cifra I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
+[^166]: Nuovo testo giusta la cifra I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
+[^167]: Nuovo testo giusta la cifra I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
+[^168]: Nuovo testo giusta la cifra I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
+[^169]: Nuovo testo giusta la cifra I dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393).
+[^170]: Nuovo testo giusta la cifra I dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393).
 [^171]: Nuovo testo giusta l’all. n. 3 dell’O del 29 nov. 2013 sull’organizzazione del Consiglio federale, in vigore dal 1° gen. 2014 (RU 2013 4561).
-[^172]: Nuovo testo giusta il n. I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
-[^173]: Nuovo testo giusta il n. I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
+[^172]: Nuovo testo giusta la cifra I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
+[^173]: Nuovo testo giusta la cifra I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
 [^174]: RS 832.10
-[^175]: Nuovo testo giusta il n. I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
-[^176]: Nuovo testo giusta il n. I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
+[^175]: Nuovo testo giusta la cifra I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
+[^176]: Nuovo testo giusta la cifra I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
 [^177]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937). Di detta mod. è tenuto conto in tutto il presente testo.
-[^178]: Abrogato dal n. I dell’O del 9 nov. 2016, con effetto dal 1° gen. 2017 (RU 2016 4393).
+[^178]: Abrogato dalla cifra I dell’O del 9 nov. 2016, con effetto dal 1° gen. 2017 (RU 2016 4393).
 [^179]: RS 172.021
-[^180]: Nuovo testo del per. giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3914).
-[^181]: Nuovo testo giusta il n. I dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393).
-[^182]: Introdotto dal n. I dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393).
-[^183]: Nuovo testo giusta il n. I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
-[^184]: Nuovo testo giusta il n. I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
-[^185]: Nuovo testo giusta il n. I dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393).
-[^186]: Nuovo testo giusta il n. I dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393).
-[^187]: Nuovo testo giusta il n. I dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393).
-[^188]: Introdotto dal n. I dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393).
-[^189]: Nuovo testo giusta il n. I dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393).
-[^190]: Introdotto dal n. I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
+[^180]: Nuovo testo del per. giusta la cifra I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3914).
+[^181]: Nuovo testo giusta la cifra I dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393).
+[^182]: Introdotto dalla cifra I dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393).
+[^183]: Nuovo testo giusta la cifra I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
+[^184]: Nuovo testo giusta la cifra I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
+[^185]: Nuovo testo giusta la cifra I dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393).
+[^186]: Nuovo testo giusta la cifra I dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393).
+[^187]: Nuovo testo giusta la cifra I dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393).
+[^188]: Introdotto dalla cifra I dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393).
+[^189]: Nuovo testo giusta la cifra I dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393).
+[^190]: Introdotto dalla cifra I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
 [^191]: Per. abrogato dall’all. n. 4 dell’O del 27 giu. 1995 sull’assicurazione malattie, con effetto dal 1° ott. 1996 (RU 1995 3867).
-[^192]: [RU 1978 1836; 1988 414; 1992 288all. n. 66,733 disp. fin. art. 7 n. 3, 2363 all. n. 2; 1993 3204; 1995 1328 all. n. 2, 3517 I 12, 5679; 2000 2355 all. n. 28; 2003 232; 2004 1677 all. n. 4, 2617 all. n. 12. RU 2005 5269 all. n. I 3]. Vedi ora la L del 17 dic. 2004 (RS 961.01).
-[^193]: Nuovo testo giusta il n. I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
-[^194]: Nuovo testo giusta il n. I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
-[^195]: Nuovo testo giusta il n. I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
+[^192]: [RU 1978 1836; 1988 414; 1992 288all. n. 66,733 disp. fin. art. 7 n. 3, 2363 all. n. 2; 1993 3204; 1995 1328 all. n. 2, 3517 I 12, 5679; 2000 2355 all. n. 28; 2003 232; 2004 1677 all. n. 4, 2617 all. n. 12. RU 2005 5269 all. cifra I n. 3]. Vedi ora la L del 17 dic. 2004 (RS 961.01).
+[^193]: Nuovo testo giusta la cifra I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
+[^194]: Nuovo testo giusta la cifra I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
+[^195]: Nuovo testo giusta la cifra I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
 [^196]: RS 431.835
-[^197]: RS 431.012.1
-[^198]: Nuovo testo giusta il n. I dell’O del 15 giu. 2001, in vigore dal 1° ago. 2001 (RU 2001 1740).
-[^199]: Nuovo testo giusta il n. I dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393).
-[^200]: Nuovo testo giusta il n. I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
-[^201]: Abrogato dal n. I dell’O del 9 nov. 2016, con effetto dal 1° gen. 2017 (RU 2016 4393).
-[^202]: Nuovo testo giusta il n. I dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393).
+[^197]: RS 431.011
+[^198]: Nuovo testo giusta l’all. 3 n. 21 dell’O del 30 apr. 2025 sulla statistica federale, in vigore dal 1° giu. 2025 (RU 2025 318).
+[^199]: Nuovo testo giusta la cifra I dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393).
+[^200]: Nuovo testo giusta la cifra I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
+[^201]: Abrogato dalla cifra I dell’O del 9 nov. 2016, con effetto dal 1° gen. 2017 (RU 2016 4393).
+[^202]: Nuovo testo giusta la cifra I dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393).
 [^203]: RS 961.01
 [^204]: RS 832.121
-[^205]: Nuovo testo giusta il n. I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
-[^206]: Introdotto dal n. I dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393).
-[^207]: Nuovo testo giusta il n. I dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393).
-[^208]: Nuovo testo del per. giusta il n. I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
-[^209]: Nuovo testo giusta il n. I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
-[^210]: Introdotto dal n. I dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393).
-[^211]: Nuovo testo giusta il n. I dell’O del 16 nov. 2005, in vigore dal 1° gen. 2006 (RU 2005 5261).
-[^212]: Nuovo testo giusta il n. I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
-[^213]: Introdotta dal n. I dell’O del 21 ott. 1987 (RU 1987 1498). Nuovo testo giusta il n. I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
-[^214]: Introdotta dal n. I dell’O del 15 dic. 1997 (RU 1998 151). Nuovo testo giusta l’art. 45 n. 2 dell’O del 24 nov. 2004 sulle indennità di perdita di guadagno, in vigore dal 1° lug. 2005 (RU 2005 1251).
+[^205]: Nuovo testo giusta la cifra I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
+[^206]: Introdotto dalla cifra I dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393).
+[^207]: Nuovo testo giusta la cifra I dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393).
+[^208]: Nuovo testo del per. giusta la cifra I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
+[^209]: Nuovo testo giusta la cifra I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
+[^210]: Introdotto dalla cifra I dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393).
+[^211]: Nuovo testo giusta la cifra I dell’O del 16 nov. 2005, in vigore dal 1° gen. 2006 (RU 2005 5261).
+[^212]: Nuovo testo giusta la cifra I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
+[^213]: Introdotta dalla cifra I dell’O del 21 ott. 1987 (RU 1987 1498). Nuovo testo giusta la cifra I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
+[^214]: Introdotta dalla cifra I dell’O del 15 dic. 1997 (RU 1998 151). Nuovo testo giusta l’art. 45 n. 2 dell’O del 24 nov. 2004 sulle indennità di perdita di guadagno, in vigore dal 1° lug. 2005 (RU 2005 1251).
 [^215]: RS 834.1
-[^216]: Nuovo testo giusta il n. I dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393).
-[^217]: Introdotto dal n. I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
-[^218]: Introdotto dal n. I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
-[^219]: Nuovo testo giusta il n. I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
-[^220]: Nuovo testo giusta il n. I dell’O del 22 giu. 2022, in vigore dal 1° gen. 2023 (RU 2022 380).
-[^221]: Introdotto dal n. I dell’O del 22 giu. 2022, in vigore dal 1° gen. 2023 (RU 2022 380).
-[^222]: Introdotto dal n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3914).
+[^216]: Nuovo testo giusta la cifra I dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393).
+[^217]: Introdotto dalla cifra I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
+[^218]: Introdotto dalla cifra I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
+[^219]: Nuovo testo giusta la cifra I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
+[^220]: Nuovo testo giusta la cifra I dell’O del 22 giu. 2022, in vigore dal 1° gen. 2023 (RU 2022 380).
+[^221]: Introdotto dalla cifra I dell’O del 22 giu. 2022, in vigore dal 1° gen. 2023 (RU 2022 380).
+[^222]: Introdotto dalla cifra I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3914).
 [^223]: Nuovo testo giusta l’all. n. 3 dell’O del 6 set. 2006 contro il lavoro nero, in vigore dal 1° gen. 2008 (RU 2007 373).
 [^224]: RS 822.41
 [^225]: Nuovo testo giusta l’all. n. 3 dell’O del 6 set. 2006 contro il lavoro nero, in vigore dal 1° gen. 2008 (RU 2007 373).
-[^226]: Nuovo testo giusta il n. I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
-[^227]: Nuovo testo giusta il n. I dell’O del 16 nov. 2005, in vigore dal 1° gen. 2006 (RU 2005 5261).
-[^228]: Nuovo testo giusta il n. I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
-[^229]: Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3914).
-[^230]: Abrogato dal n. I dell’O del 22 nov. 2000, con effetto dal 1° gen. 2001 (RU 2000 2913).
-[^231]: Abrogato dal n. I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3914).
-[^232]: Introdotto dal n. I dell’O del 15 dic. 1997 (RU 1998 151). Abrogato dal n. I dell’O del 9 nov. 2016, con effetto dal 1° gen. 2017 (RU 2016 4393).
-[^233]: Nuovo testo giusta il n. I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
-[^234]: Nuovo testo giusta il n. I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2913).
-[^235]: Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3914).
+[^226]: Nuovo testo giusta la cifra I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
+[^227]: Nuovo testo giusta la cifra I dell’O del 16 nov. 2005, in vigore dal 1° gen. 2006 (RU 2005 5261).
+[^228]: Nuovo testo giusta la cifra I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
+[^229]: Nuovo testo giusta la cifra I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3914).
+[^230]: Abrogato dalla cifra I dell’O del 22 nov. 2000, con effetto dal 1° gen. 2001 (RU 2000 2913).
+[^231]: Abrogato dalla cifra I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3914).
+[^232]: Introdotto dalla cifra I dell’O del 15 dic. 1997 (RU 1998 151). Abrogato dalla cifra I dell’O del 9 nov. 2016, con effetto dal 1° gen. 2017 (RU 2016 4393).
+[^233]: Nuovo testo giusta la cifra I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
+[^234]: Nuovo testo giusta la cifra I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2913).
+[^235]: Nuovo testo giusta la cifra I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3914).
 [^236]: RS 172.041.0
-[^237]: Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3914).
-[^238]: Nuovo testo giusta il n. I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
+[^237]: Nuovo testo giusta la cifra I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3914).
+[^238]: Nuovo testo giusta la cifra I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
 [^239]: RS 833.1
-[^240]: Nuovo testo giusta il n. I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
-[^241]: Abrogato dal n. I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3914).
-[^242]: Abrogato dal n. I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3914).
-[^243]: Nuovo testo giusta il n. I dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393).
-[^244]: Originario avanti art. 130. Nuovo testo giusta il n. I dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393).
-[^245]: Nuovo testo giusta il n. I dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393).
+[^240]: Nuovo testo giusta la cifra I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
+[^241]: Abrogato dalla cifra I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3914).
+[^242]: Abrogato dalla cifra I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3914).
+[^243]: Nuovo testo giusta la cifra I dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393).
+[^244]: Originario avanti art. 130. Nuovo testo giusta la cifra I dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393).
+[^245]: Nuovo testo giusta la cifra I dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393).
 [^246]: RS 837.0
-[^247]: Nuovo testo giusta il n. I dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393).
+[^247]: Nuovo testo giusta la cifra I dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393).
 [^248]: RS 837.0
-[^249]: Nuovo testo giusta il n. I dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393).
+[^249]: Nuovo testo giusta la cifra I dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393).
 [^250]: Introdotto dall’all. n. 5 dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
 [^251]: Nuovo testo giusta l’all. n. 5 dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
 [^252]: Introdotto dall’all. n. 5 dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
@@ -2030,15 +2030,15 @@ Tabella delle menomazioni dell’integrità
 [^258]: RS 831.10
 [^259]: Nuovo testo giusta l’all. n. 9 dell’O del 30 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 506).
 [^260]: RS 832.30
-[^261]: Introdotto dal n. I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
+[^261]: Introdotto dalla cifra I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
 [^262]: RU 1985 606
-[^263]: Nuovo testo giusta il n. I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
-[^264]: Nuovo testo giusta il n. I dell’O del 18 set. 2015, in vigore dal 1° gen. 2016 (RU 2015 3815).
-[^265]: Nuovo testo giusta il n. I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
-[^266]: Introdotto dal n. I dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393).
+[^263]: Nuovo testo giusta la cifra I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
+[^264]: Nuovo testo giusta la cifra I dell’O del 18 set. 2015, in vigore dal 1° gen. 2016 (RU 2015 3815).
+[^265]: Nuovo testo giusta la cifra I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
+[^266]: Introdotto dalla cifra I dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393).
 [^267]: RS 830.1
-[^268]: Nuovo testo giusta il n. I dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393).
-[^269]: Nuovo testo giusta il n. I dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393).
+[^268]: Nuovo testo giusta la cifra I dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393).
+[^269]: Nuovo testo giusta la cifra I dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393).
 [^270]: [CS 8 341; RU 1952 916 art. 3, 1953 1389, 1957 1037, 1960 1720 art. 29 cpv. 1]
 [^271]: [CS 8 356; RU 1972 623 art. 36 cpv. 2, 1974 273, 1975 1456]
 [^272]: [RU 1974 47]
@@ -2048,9 +2048,9 @@ Tabella delle menomazioni dell’integrità
 [^276]: La mod. può essere consultata alla RU 1983 38.
 [^277]: La mod. può essere consultata alla RU 1983 38.
 [^278]: [RU 1974 47]
-[^279]: Nuovo testo giusta il n. I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
-[^280]: Introdotto dal n. I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
-[^281]: Introdotto dal n. I dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393).
+[^279]: Nuovo testo giusta la cifra I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
+[^280]: Introdotto dalla cifra I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
+[^281]: Introdotto dalla cifra I dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393).
 [^282]: RU 2016 4375
 [^283]: Introdotto dall’all. n. 9 dell’O del 30 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 506).
 [^284]: RU 2023 92
