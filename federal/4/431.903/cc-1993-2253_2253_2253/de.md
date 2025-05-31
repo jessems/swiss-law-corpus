@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/2253_2253_2253"
 title: "Verordnung vom 30. Juni 1993 über das Betriebs- und Unternehmensregister (BURV)"
 short: "BURV"
 lang: "de"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2253_2253_2253/20240101/de/xml/fedlex-data-admin-ch-eli-cc-1993-2253_2253_2253-20240101-de-xml-7.xml"
+version: "2025-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2253_2253_2253/20250601/de/xml/fedlex-data-admin-ch-eli-cc-1993-2253_2253_2253-20250601-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über das Betriebs- und Unternehmensregister
 
 (BURV)<sup>[^1]</sup>
 
-vom 30. Juni 1993 (Stand am 1. Januar 2024)
+vom 30. Juni 1993 (Stand am 1. Juni 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -126,7 +126,7 @@ Soweit es für die Registerführung erforderlich ist, kann das BUR insbesondere 
 
 Die im BUR gespeicherten Daten stammen aus folgenden Quellen:
 
-- a.[^31] Aktualisierungserhebungen des BUR nach der Verordnung vom 30. Juni 1993[^32] über die Durchführung von statistischen Erhebungen des Bundes;
+- a.[^31] Aktualisierungserhebungen des BUR nach der Bundesstatistikverordnung vom 30. April 2025[^32];
 - b. weitere statistische Erhebungen bei Unternehmen und Betrieben;
 - c. Handelsregister;
 - d. Register von Bund, Kantonen und Gemeinden (RBKB);
@@ -181,7 +181,7 @@ Der Zugriff des BFS auf die Datenquellen nach Artikel 4 erfolgt über eine Schni
 
 <sup>3</sup> Für das Format, die Vertraulichkeit, die Sicherheit und die Übermittlung der Daten, die das BFS Eurostat bekannt gibt, gelten die Artikel 11 Absatz 3, 12 und 13 der Verordnung (EG) Nr. 177/2008 sowie die Verordnungen (EG) Nr.192/2009[^50] und (EU) Nr. 1097/2010[^51].
 
-<sup>4</sup> und <sup>5</sup> …[^52]
+<sup>4 und <sup>5</sup></sup> …[^52]
 
 ###### Art. 9a[^53] Weitergabe von Unternehmensstammdaten zu administrativen Zwecken
 
@@ -282,8 +282,8 @@ Anhang
 [^28]: Eingefügt durch Ziff. I der V vom 18. Aug. 2010, in Kraft seit 1. Okt. 2010 (AS 2010 3945).
 [^29]: Ausdruck gemäss Anhang Ziff. II 16 der V vom 17. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 800). Diese Änd. wurde im ganzen Erlass berücksichtigt.
 [^30]: Eingefügt durch Ziff. II 2 der V vom 8. März 2019, in Kraft seit 1. April 2019 (AS 2019 911).
-[^31]: Fassung gemäss Ziff. I der V vom 28. Juni 2006, in Kraft seit 1. Aug. 2006 (AS 2006 2851).
-[^32]: SR 431.012.1
+[^31]: Fassung gemäss Anhang 3 Ziff. 8 der Bundesstatistikverordnung vom 30. April 2025, in Kraft seit 1. Juni 2025 (AS 2025 318).
+[^32]: SR 431.011
 [^33]: Fassung gemäss Ziff. II 25 der V vom 1. Dez. 1997, in Kraft seit 1. Jan. 1998 (AS 1997 2779).
 [^34]: Eingefügt durch Ziff. I der V vom 13. Juni 2000, in Kraft seit 1. Aug. 2000 (AS 2000 1735).
 [^35]: Eingefügt durch Ziff. I der V vom 13. Juni 2000, in Kraft seit 1. Aug. 2000 (AS 2000 1735).
