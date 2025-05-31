@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "615"
 title: "Finanzkontrollgesetz"
 lang: "de"
-version: "2013-06-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/615/versions/2545/show_as_json"
+version: "2025-06-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/615/versions/4404/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9808"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Finanzkontrollgesetz
 
-vom 08.03.2004 (Stand 01.06.2013)
+vom 08.03.2004 (Stand 01.06.2025)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -147,11 +147,19 @@ beschliesst:
 
 <sup>1</sup> Wird der festgestellte Mangel durch die geprüfte Stelle nicht behoben, werden keine Massnahmen zu seiner Behebung eingeleitet oder wird bei wesentlichen Mängeln innert der gesetzten Frist kein Bericht erstattet, entscheidet der Regierungsrat oder das Kantonsgericht auf Antrag der Finanzkontrolle über die anzuordnenden Massnahmen.
 
-###### § 17 Tätigkeitsbericht
+###### § 17 Berichte \*
 
-<sup>1</sup> Die Finanzkontrolle legt den für die Finanzaufsicht zuständigen Kommissionen des Kantonsrates, dem Regierungsrat und, soweit dessen Aufsichtsbereich betroffen ist, dem Kantonsgericht jährlich Ende Mai einen Tätigkeitsbericht vor, in dem sie über den Umfang und die Schwerpunkte ihrer Revisionstätigkeit und über wichtige Feststellungen und Beurteilungen informiert. Anfang Jahr legt sie ihnen einen Zwischenbericht über ihre Prüftätigkeit vor. Bei wichtigen Vorkommnissen wird zusätzlich Bericht erstattet.
+<sup>1</sup> Die Finanzkontrolle legt den für die Finanzaufsicht zuständigen Kommissionen des Kantonsrates, dem Regierungsrat und, soweit dessen Aufsichtsbereich betroffen ist, dem Kantonsgericht anfangs Jahr einen Zwischenbericht und jeweils im Mai einen Gesamtbericht über die Prüftätigkeit vor. Bei wichtigen Vorkommnissen wird zusätzlich Bericht erstattet. \*
+
+<sup>1<sup>bis</sup></sup> Die Finanzkontrolle informiert die Öffentlichkeit in einem jährlichen Tätigkeitsbericht über den Umfang und die Schwerpunkte ihrer Prüftätigkeit sowie über wichtige Feststellungen und Beurteilungen. \*
 
 <sup>2</sup> In der Regel wird nur über abgeschlossene Verfahren berichtet. Wichtige Vorkommnisse und andere besondere Fälle bleiben vorbehalten.
+
+###### § 17a \* Zugang zu den Berichten
+
+<sup>1</sup> Die Prüfberichte gemäss § 14, der Zwischen- und der Gesamtbericht sowie die damit zusammenhängenden weiteren Unterlagen sind ausschliesslich zur Verwendung durch die zuständigen Stellen vorgesehen. Öffentlich sind die Berichte zur Jahresrechnung und zur konsolidierten Rechnung des Kantons.
+
+<sup>2</sup> Der Tätigkeitsbericht ist im Internet zu veröffentlichen.
 
 # 5 Weitere Verfahrensvorschriften
 
@@ -199,6 +207,10 @@ K 2004 716 | G 2004 308
 | § 2 Abs. 1, b. | 10.05.2010 | 01.01.2011 | geändert | G 2010 129 |
 | § 3 Abs. 2 | 09.03.2009 | 18.05.2009 | geändert | G 2009 129 |
 | § 12 Abs. 1, a. | 13.09.2010 | 01.01.2011 | geändert | G 2010 252 |
+| § 17 | 21.10.2024 | 01.06.2025 | Titel geändert | G 2025-001 |
+| § 17 Abs. 1 | 21.10.2024 | 01.06.2025 | geändert | G 2025-001 |
+| § 17 Abs. 1<sup>bis</sup> | 21.10.2024 | 01.06.2025 | eingefügt | G 2025-001 |
+| § 17a | 21.10.2024 | 01.06.2025 | eingefügt | G 2025-001 |
 
 # Änderungstabelle - nach Beschlussdatum
 
@@ -208,6 +220,10 @@ K 2004 716 | G 2004 308
 | 09.03.2009 | 18.05.2009 | § 3 Abs. 2 | geändert | G 2009 129 |
 | 10.05.2010 | 01.01.2011 | § 2 Abs. 1, b. | geändert | G 2010 129 |
 | 13.09.2010 | 01.01.2011 | § 12 Abs. 1, a. | geändert | G 2010 252 |
+| 21.10.2024 | 01.06.2025 | § 17 | Titel geändert | G 2025-001 |
+| 21.10.2024 | 01.06.2025 | § 17 Abs. 1 | geändert | G 2025-001 |
+| 21.10.2024 | 01.06.2025 | § 17 Abs. 1<sup>bis</sup> | eingefügt | G 2025-001 |
+| 21.10.2024 | 01.06.2025 | § 17a | eingefügt | G 2025-001 |
 
 [^1]: GR 2004 93
 [^2]: Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde in den §§ 1, 3, 6, 8, 9, 13, 17 und 20 die Bezeichnung «Grosser Rat» durch «Kantonsrat» ersetzt.
