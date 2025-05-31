@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordinanza del DFF del 4 aprile 2007 sulle agevolazioni doganali per le merci in base allo scopo d'impiego (Ordinanza sulle agevolazioni doganali, OADo)"
 short: "OADo"
 lang: "it"
-version: "2025-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20250501/it/xml/fedlex-data-admin-ch-eli-cc-2007-252-20250501-it-xml.xml"
+version: "2025-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20250601/it/xml/fedlex-data-admin-ch-eli-cc-2007-252-20250601-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza del DFF<br>sulle agevolazioni doganali per le merci in base allo scopo
 
 (Ordinanza sulle agevolazioni doganali, OADo)
 
-del 4 aprile 2007 (Stato 1° maggio 2025)
+del 4 aprile 2007 (Stato 1° giugno 2025)
 
 Il Dipartimento federale delle finanze (DFF),
 
@@ -379,10 +379,10 @@ Allegato 1
 | 1008. 10 29 | Grano saraceno | per la fabbricazione di derrate alimentari, con residui per il foraggiamento | esente |
 | 1008. 29 29 | Miglio | per la fabbricazione di derrate alimentari, con residui per il foraggiamento | esente |
 | 1008. 30 20 | Scagliola | per la fabbricazione di derrate alimentari, con residui per il foraggiamento | esente |
-| 1008. 40 29 | Fonio *(Digitaria spp.)* | per la fabbricazione di derrate alimentari, con residui per il foraggiamento | 5.00 |
-| 1008. 50 29 | Quinoa *(Chenopodium quinoa)* | per la fabbricazione di derrate alimentari, con residui per il foraggiamento | 5.00 |
+| 1008. 40 29 | Fonio (*Digitaria spp.*) | per la fabbricazione di derrate alimentari, con residui per il foraggiamento | 6.50 |
+| 1008. 50 29 | Quinoa (*Chenopodium quinoa*) | per la fabbricazione di derrate alimentari, con residui per il foraggiamento | 6.50 |
 | 1008. 60 39 | Triticale | per la fabbricazione di derrate alimentari, con residui per il foraggiamento | 7.00 |
-| 1008. 90 27 | Altri cereali | per la fabbricazione di derrate alimentari, con residui per il foraggiamento | 5.00 |
+| 1008. 90 27 | Altri cereali | per la fabbricazione di derrate alimentari, con residui per il foraggiamento | 6.50 |
 | 1101. 00 43 | Farina di spelta | per la fabbricazione industriale di amido, glutine e glucosio | —.75 |
 | 1101. 00 48 | Farina di frumento | per la fabbricazione industriale di amido, glutine e glucosio | —.75 |
 | 1102. 20 10 | Farina di granturco | per l’alimentazione umana, senza residui per il foraggiamento | 20.— |
@@ -403,7 +403,7 @@ Allegato 1
 | 1104. 19 29 | Cereali schiacciati o in fiocchi di orzo | per l’alimentazione umana, senza residui per il foraggiamento | 10.— |
 | 1104. 19 99 | Cereali schiacciati o in fiocchi di altri cereali | per l’alimentazione umana, senza residui per il foraggiamento | 10.— |
 | 1104. 22 20 | Altri cereali lavorati di avena | per l’alimentazione umana, senza residui per il foraggiamento | 10.— |
-| 1104. 22 20 | Altri cereali lavorati, di avena | per la fabbricazione di derrate alimentari, con residui per il foraggiamento | 9.60 |
+| 1104. 22 20 | Altri cereali lavorati di avena | per la fabbricazione di derrate alimentari, con residui per il foraggiamento | 11.40 |
 | 1104. 22 20 | Avena per farina, mondata, contenente ancora circa 10 per cento di grani non mondati | per la fabbricazione di prodotti finiti di avena per l’alimentazione umana | —.60 |
 | 1104. 23 90 | Altri cereali lavorati di granoturco | per l’alimentazione umana, senza residui per il foraggiamento | 10.— |
 | 1104. 23 90 | Cosiddetto tritello di granoturco, cioè chicchi di granoturco spezzati grossolanamente, degerminati e mondati | per la fabbricazione di corn flakes | —.20 |
@@ -412,7 +412,7 @@ Allegato 1
 | 1104. 29 18 | Altri cereali lavorati di frumento (grano), di segala, di frumento segalato o di triticale, mondati o perlati | per usi tecnici | 40.— |
 | 1104. 29 22 | Altri cereali lavorati, di miglio | per la fabbricazione di derrate alimentari, con residui per il foraggiamento | ––.50 |
 | 1104. 29 22 | Altri cereali lavorati di miglio | per l’alimentazione umana, senza residui per il foraggiamento | 10.— |
-| 1104. 29 32 | Altri cereali lavorati, di orzo | per la fabbricazione di derrate alimentari, con residui per il foraggiamento | 10.80 |
+| 1104. 29 32 | Altri cereali lavorati di orzo | per la fabbricazione di derrate alimentari, con residui per il foraggiamento | 12.60 |
 | 1104. 29 32 | Altri cereali lavorati, di orzo | per la fabbricazione di derrate alimentari, senza residui per il foraggiamento | 10.— |
 | 1104. 29 99 | Altri cereali lavorati di altri cereali | per l’alimentazione umana, senza residui per il foraggiamento | 10.— |
 | 1104. 30 89 | Germi di frumento | per la sgrassatura parziale, per l’alimentazione umana | 28.80 |
@@ -485,7 +485,7 @@ Allegato 1
 | 1516. 10 9120 93 | Grassi e oli animali o vegetali e loro frazioni, diversi dagli oli di cocco o di salmisti, parzialmente o totalmente idrogenati, interesterificati, riesterificati o elaidinizzati, raffinati, ma non altrimenti preparati, raffinati Osservazione: L’agevolazione doganale è accordata solo se le frazioni subiscono un procedimento di fabbricazione per effetto della loro miscelazione con altre materie prime e sostanze. Un semplice travaso – dopo la rifusione – in recipienti più piccoli o in determinate forme per la vendita al minuto non basta. | per la fabbricazione di grassi o di oli commestibili | 137.65 |
 | 1516. 10 9920 98 | Grassi e oli animali o vegetali e loro frazioni, diversi dagli oli di cocco o di salmisti, parzialmente o totalmente idrogenati, interesterificati, riesterificati o elaidinizzati, anche raffinati, ma non altrimenti preparati | per raffinazione successiva e poi fabbricazione di grassi ed oli commestibili (La raffinazione successiva comprende una o più delle seguenti fasi della raffinazione: desacidificazione, decolorazione, deodorizzazione) | 133.30 |
 | 1516. 10 9920 98 | Grassi e oli animali o vegetali e loro frazioni, diversi dagli oli di cocco o di salmisti, parzialmente o totalmente idrogenati, interesterificati, riesterificati o elaidinizzati, raffinati, ma non altrimenti preparati, raffinati Osservazione: L’agevolazione doganale è accordata solo se le frazioni subiscono un procedimento di fabbricazione per effetto della loro miscelazione con altre materie prime e sostanze. Un semplice travaso – dopo la rifusione – in recipienti più piccoli o in determinate forme per la vendita al minuto non basta. | per la fabbricazione di grassi o di oli commestibili | 138.30 |
-| 1517.90 6290 6390 6790 6890 7190 7990 8190 8990 9190 99 [tab] | Miscele liquide o preparazioni alimentari liquide di grassi o di oli di origine animale, vegetale o microbica o di <br>frazioni di differenti grassi o oli di <br>questo capitolo | per usi tecnici | 1.— |
+| 1517.90 6290 6390 6790 6890 7190 7990 8190 8990 9190 99 | Miscele liquide o preparazioni alimentari liquide di grassi o di oli di origine animale, vegetale o microbica o di <br>frazioni di differenti grassi o oli di <br>questo capitolo | per usi tecnici | 1.— |
 | 1517. 90 6290 6390 6790 6890 7190 7990 8190 8990 9190 99 |  |  |  |
 | 1518. 00 19 | Miscele non alimentari di oli vegetali | per usi tecnici | 1.— |
 | 1518. 00 97 | Miscele non alimentari di grassi animali | per usi tecnici | 1.— |
