@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "611"
 title: "Verordnung über den Finanzausgleich"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/51960/de"
+version: "2025-06-01"
+source: "https://www.lexfind.ch/tolv/253977/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9809"
 format: "pdf"
 ---
@@ -13,11 +13,12 @@ Nr. 611
 Verordnung
 über den Finanzausgleich
 (FAV)
-vom 3. Dezember 2002 (Stand 1. Januar 2020)
+vom 3. Dezember 2002 (Stand 1. Juni 2025)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 1 Absatz 2, 4, 5 Absätze 3 und 4, 9 Absatz 3, 10 Absatz 4, 11 Absatz
-1, 12 Absatz 2, 12a, 13, 13f Absatz 2, 16 Absatz 3, 17a Absatz 2, 23 Absatz 6 und 27 Absatz 2 des Gesetzes über den Finanzausgleich vom 5. März 2002 1,
+1, 12 Absatz 2, 12a, 13, 13f Absatz 2, 16 Absatz 3, 17a Absatz 2, 23 Absatz 6 und 27
+Absatz 2 des Gesetzes über den Finanzausgleich vom 5. März 20021,
 auf Antrag des Finanzdepartementes, *
 beschliesst:
 
@@ -89,6 +90,14 @@ Mindestausstattung
 Für die Festlegung der Mindestausstattung der Gemeinden wird die mittlere Wohnbevölkerung in der Dreijahresperiode nach Absatz 2 berücksichtigt.
 1
 
+1bis
+
+Die Mindestausstattung ist auf eine Hundertstelstelle genau zu bestimmen. *
+
+1ter
+
+Zur Bestimmung des Wachstums des Ressourcenausgleichs wird der Besitzstand
+nicht mitberücksichtigt. *
 2
 
 Als massgebende Jahre im Sinn von § 5 Absatz 3 des Gesetzes gelten die Werte des
@@ -205,9 +214,8 @@ Anspruchsberechtigt sind Gemeinden, deren Index der Schüler-Intensität 110 Pro
 
 Lasten aus der Bevölkerungszusammensetzung
 Der für höhere Lasten aus der Bevölkerungszusammensetzung zur Verfügung gestellte
-Betrag wird zu einem Drittel an jene Gemeinden entrichtet, deren Anteil der Wohnbevölkerung, die durch Sozialhilfe unterstützt wird und das 65. Altersjahr noch nicht erreicht
-hat, das kantonale Mittel übersteigt, und zu zwei Dritteln an jene Gemeinden, deren Anteil der Wohnbevölkerung, die das 80. Altersjahr überschritten hat, das kantonale Mittel
-übersteigt.
+Betrag wird zu einem Drittel an jene Gemeinden entrichtet, deren Anteil der Wohnbevölkerung, die durch Sozialhilfe unterstützt wird und das 65. Altersjahr noch nicht erreicht hat, das kantonale Mittel übersteigt, und zu zwei Dritteln an jene Gemeinden, deren Anteil der Wohnbevölkerung, die das 80. Altersjahr überschritten hat, das kantonale
+Mittel übersteigt.
 1
 
 Nr. 611
@@ -246,8 +254,10 @@ die mittlere Wohnbevölkerung gemäss Verordnung über die Bevölkerungsstatisti
 Es wird für die beiden Teilbereiche je ein entsprechender Index berechnet. Der kantonale Mittelwert wird als Basis verwendet und gleich 100 gesetzt. *
 4
 
-Anspruchsberechtigt sind Gemeinden, deren jeweilige Indizes die Werte von 100 Punkten übersteigen. Die Anteile der einzelnen Gemeinden nach Absatz 1 bemessen sich
-nach der positiven Differenz zwischen der mit dem jeweiligen Index gewichteten Bevölkerungszahl und der ungewichteten Bevölkerungszahl. *
+Anspruchsberechtigt sind Gemeinden, deren jeweilige Indizes die Werte von 100
+Punkten übersteigen. Die Anteile der einzelnen Gemeinden nach Absatz 1 bemessen
+sich nach der positiven Differenz zwischen der mit dem jeweiligen Index gewichteten
+Bevölkerungszahl und der ungewichteten Bevölkerungszahl. *
 
 3.3 Finanzierung des Lastenausgleichs
 § 9
@@ -458,6 +468,8 @@ Ingress
 § 3 Abs. 3
 § 3 Abs. 3
 §4
+§ 4 Abs. 1bis
+§ 4 Abs. 1ter
 §5
 § 5 Abs. 1
 § 5 Abs. 2, a.
@@ -499,8 +511,6 @@ Titel 6
 § 18
 § 18 Abs. 1
 § 18 Abs. 2
-§ 18 Abs. 3
-§ 18 Abs. 4
 
 Beschlussdatum
 03.12.2002
@@ -520,6 +530,8 @@ Beschlussdatum
 06.12.2011
 24.11.2015
 07.02.2012
+20.05.2025
+20.05.2025
 07.02.2012
 28.05.2019
 28.05.2019
@@ -561,8 +573,6 @@ Beschlussdatum
 07.02.2012
 06.11.2018
 06.11.2018
-06.11.2018
-06.11.2018
 
 Inkrafttreten
 01.01.2003
@@ -582,6 +592,8 @@ Inkrafttreten
 01.01.2012
 01.01.2016
 01.01.2013
+01.06.2025
+01.06.2025
 01.01.2013
 01.01.2020
 01.01.2020
@@ -623,8 +635,6 @@ Inkrafttreten
 01.01.2013
 01.12.2018
 01.12.2018
-01.12.2018
-01.12.2018
 
 Änderung
 Erstfassung
@@ -644,6 +654,8 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
+eingefügt
 geändert
 geändert
 geändert
@@ -685,8 +697,6 @@ geändert
 geändert
 geändert
 geändert
-aufgehoben
-aufgehoben
 
 Fundstelle G
 G 2002 558
@@ -706,6 +716,8 @@ G 2019-019
 G 2011 380
 G 2015 341
 G 2012 17
+G 2025-047
+G 2025-047
 G 2012 17
 G 2019-019
 G 2019-019
@@ -747,13 +759,14 @@ G 2012 17
 G 2012 17
 G 2018-068
 G 2018-068
-G 2018-068
-G 2018-068
 
 Nr. 611
 Element
+§ 18 Abs. 3
+§ 18 Abs. 4
 § 18 Abs. 5
 § 18 Abs. 6
+Anhang 1
 Anhang 1
 Anhang 2
 Anhang 2
@@ -774,7 +787,10 @@ Anhang 6
 Beschlussdatum
 06.11.2018
 06.11.2018
+06.11.2018
+06.11.2018
 07.02.2012
+20.05.2025
 07.02.2012
 06.11.2018
 28.05.2019
@@ -793,7 +809,10 @@ Beschlussdatum
 Inkrafttreten
 01.12.2018
 01.12.2018
+01.12.2018
+01.12.2018
 01.01.2013
+01.06.2025
 01.01.2013
 01.12.2018
 01.01.2020
@@ -812,6 +831,9 @@ Inkrafttreten
 Änderung
 aufgehoben
 aufgehoben
+aufgehoben
+aufgehoben
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -831,7 +853,10 @@ Inhalt geändert
 Fundstelle G
 G 2018-068
 G 2018-068
+G 2018-068
+G 2018-068
 G 2012 17
+G 2025-047
 G 2012 17
 G 2018-068
 G 2019-019
@@ -1181,6 +1206,9 @@ Beschlussdatum
 28.05.2019
 28.05.2019
 28.05.2019
+20.05.2025
+20.05.2025
+20.05.2025
 
 13
 Inkrafttreten
@@ -1201,6 +1229,9 @@ Inkrafttreten
 01.01.2020
 01.01.2020
 01.01.2020
+01.06.2025
+01.06.2025
+01.06.2025
 
 Element
 § 2 Abs. 1
@@ -1220,6 +1251,9 @@ Anhang 2
 Anhang 3
 Anhang 5
 Anhang 6
+§ 4 Abs. 1bis
+§ 4 Abs. 1ter
+Anhang 1
 
 Änderung
 geändert
@@ -1238,6 +1272,9 @@ eingefügt
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
+eingefügt
+eingefügt
 Inhalt geändert
 
 Fundstelle G
@@ -1258,33 +1295,29 @@ G 2019-019
 G 2019-019
 G 2019-019
 G 2019-019
+G 2025-047
+G 2025-047
+G 2025-047
 
 Nr. 611-A1
 
 1
+
 Anhang 1
-(Stand 01.01.2013)
+(Stand 01.06.2025)
 
 Mindestausstattung (§ 4 Abs. 1)
-
-MWBi
+5
 
 =
 
-1
-MWBiBJ–j
-⌺
+𝑀𝑊𝐵𝑖
+
+1
+𝐵𝐽−𝑗
+× (∑ 𝑀𝑊𝐵𝑖
+)
 3
-j=3
-
-mittlere Wohnbevölkerung
-der Gemeinde i gemäss Verordnung über die kantonale
-= Bevölkerungsstatistik im
-Durchschnitt der Werte des
-fünften bis dritten Jahres vor
-dem Bezugsjahr BJ
-
-MAi
 
 =
 
@@ -1292,14 +1325,154 @@ MAi
 
 =
 
-共
+𝑗=3
 
-5
+𝑀𝐴2025
 
-兲
+=
 
-Mindestausstattung der
-Gemeinde i in Prozent
+𝑅𝐴𝑜𝐵𝑖𝐵𝐽−1
+
+=
+
+𝑅𝐴𝑜𝐵𝑖𝐵𝐽
+
+=
+𝑛
+
+𝑅𝐴
+
+𝐵𝐽−1
+
+=
+
+∑ 𝑅𝐴𝑜𝐵𝑖𝐵𝐽−1
+
+=
+
+𝑖=1
+𝑛
+
+𝑅𝐴𝐵𝐽
+
+=
+
+∑ 𝑅𝐴𝑜𝐵𝑖𝐵𝐽
+
+=
+
+𝑖=1
+
+𝑅𝐴𝑊𝐵𝐽
+
+=
+
+𝑅𝐴𝑜𝐵𝑖𝑀𝐴
+
+(
+
+𝑅𝐴𝐵𝐽
+− 1 ) ∗ 100
+𝑅𝐴𝐵𝐽−1
+
+=
+
+𝐵𝐽
+
+=
+𝑛
+
+𝑅𝐴𝑀𝐴
+
+𝐵𝐽
+
+=
+
+∑ 𝑅𝐴𝑜𝐵𝑖𝑀𝐴
+
+𝐵𝐽
+
+𝑅𝐴𝑊
+
+𝑀𝐴𝐵𝐽
+
+=
+
+Ressourcenausgleich ohne Besitzstand des dem
+Bezugsjahr 𝐵𝐽 vorangehenden Jahres
+Ressourcenausgleich ohne Besitzstand im Bezugsjahr 𝐵𝐽,
+beruhend auf der dem Bezugsjahr vorangehenden
+Mindestausstattung 𝑀𝐴𝐵𝐽−1
+Wachstumsrate des gesamten Ressourcenausgleichs des
+Bezugsjahres 𝐵𝐽, beruhend auf der dem Bezugsjahr
+vorangehenden Mindestausstattung 𝑀𝐴𝐵𝐽−1 gegenüber
+dem dem Bezugsjahr vorangehenden gesamten
+Ressourcenausgleich in Prozent
+Ressourcenausgleich ohne Besitzstand der Gemeinde 𝑖 im
+Bezugsjahr 𝐵𝐽 bei gegebener Mindestausstattung 𝑀𝐴𝐵𝐽
+Ressourcenausgleich ohne Besitzstand im Bezugsjahr 𝐵𝐽
+bei gegebener Mindestausstattung 𝑀𝐴𝐵𝐽
+
+=
+
+Wachstumsrate des gesamten Ressourcenausgleichs im
+Bezugsjahr 𝐵𝐽, beruhend auf der Mindestausstattung
+𝑀𝐴𝐵𝐽 gegenüber dem dem Bezugsjahr vorangehenden
+gesamten Ressourcenausgleich in Prozent
+
+𝐵𝐽
+
+𝑅𝐴𝑀𝐴
+( 𝐵𝐽−1 − 1 ) ∗ 100
+𝑅𝐴
+
+Mindestausstattung in Prozent im Jahr 2025
+Ressourcenausgleich ohne Besitzstand der Gemeinde 𝑖
+des dem Bezugsjahr 𝐵𝐽 vorangehenden Jahres
+Ressourcenausgleich ohne Besitzstand der Gemeinde 𝑖 im
+Bezugsjahr 𝐵𝐽, beruhend auf der dem Bezugsjahr
+vorangehenden Mindestausstattung 𝑀𝐴𝐵𝐽−1
+
+=
+
+𝑖=1
+𝑀𝐴
+
+mittlere Wohnbevölkerung der Gemeinde 𝑖 gemäss
+Verordnung über die kantonale Bevölkerungsstatistik im
+Durchschnitt der Werte des fünften bis dritten Jahres vor
+dem Bezugsjahr 𝐵𝐽
+
+=
+
+Mindestausstattung in Prozent im Bezugsjahr 𝐵𝐽
+
+=
+
+𝑀𝐴𝐵𝐽−1
+𝐵𝐽
+𝑀𝐴
+{ max(𝑀𝐴 so dass 𝑅𝐴𝑊 ≈ 10 ; 80,0)
+min(𝑀𝐴𝐵𝐽 so dass 𝑅𝐴𝑀𝐴
+
+𝐵𝐽
+
+,
+,
+
+≈ 𝑅𝐴𝐵𝐽−1 ; 86,4),
+
+wenn: 0 ≤ 𝑅𝐴𝑊𝐵𝐽 ≤ 10 (§ 5 Abs. 2a FAG)
+wenn: 10 < 𝑅𝐴𝑊𝐵𝐽
+(§ 5 Abs. 2b FAG)
+wenn:
+
+𝑅𝐴𝑊𝐵𝐽 < 0 (§ 5 Abs. 2c FAG)
+
+𝑀𝐴𝐵𝐽 wird auf zwei Nachkommastellen gerundet, so dass im Fall vom § 5 Absatz 2b FAG das
+𝐵𝐽
+Wachstum 𝑅𝐴𝑊 𝑀𝐴 knapp unter 10 Prozent und im Fall vom § 5 Absatz 2c FAG 𝑅𝐴𝑀𝐴
+möglichst nahe bei 𝑅𝐴𝐵𝐽−1 liegt
 
 Anhang 2
 (Stand 01.01.2020)
