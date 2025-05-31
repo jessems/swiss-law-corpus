@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.025"
 title: "Verordnung über das Vernehmlassungs- und das Mitberichtsverfahren"
 lang: "fr"
-version: "2023-02-01"
-source: "https://www.lexfind.ch/tolv/242235/fr"
+version: "2025-06-01"
+source: "https://www.lexfind.ch/tolv/253360/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22869"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur les procédures de consultation et de corapport (OPC)
-du 21.12.2022 (état au 01.02.2023)
+du 21.12.2022 (état au 01.06.2025)
 
 Le Conseil-exécutif du canton de Berne,
 vu l'article 79, alinéa 1, lettre c et l'article 90, alinéa 1, lettre e de la Constitution
@@ -43,8 +43,7 @@ Les dispositions de la législation sur le Grand Conseil concernant la procédur
 
 2 Procédure de consultation
 2.1 Généralités
-Art. 2
-But
+Art. 2 But
 1
 La procédure de consultation sert à requérir l'avis des autorités cantonales,
 des communes, des Églises nationales, des partis politiques, des organisations
@@ -66,8 +65,7 @@ RSB 152.01
 
 Elle permet de déterminer si un projet du canton est matériellement correct,
 exécutable et susceptible d’être bien accepté.
-Art. 3
-Objet
+Art. 3 Objet
 1
 La procédure de consultation est organisée
 a
@@ -100,8 +98,7 @@ décrets,
 ordonnances,
 arrêtés du Grand Conseil.
 
-Art. 4
-Participation
+Art. 4 * Participation
 1
 Toute autorité, organisation ou personne physique peut participer à la procédure de consultation et soumettre un avis.
 2
@@ -138,17 +135,19 @@ l
 
 les partis politiques représentés au Grand Conseil ainsi que leur jeunesse
 de parti au niveau cantonal,
-m les associations faîtières patronales et syndicales du canton de Berne ainsi que les associations syndicales du secteur public,
+m l'association «Jugendparlament Kanton Bern»,
 n
-les associations faîtières des organisations féminines et masculines bernoises,
+les associations faîtières patronales et syndicales du canton de Berne ainsi que les associations syndicales du secteur public,
 o
-la Commission de l'égalité,
+les associations faîtières des organisations féminines et masculines bernoises,
 p
-le Contrôle des finances,
+la Commission de l'égalité,
 q
+le Contrôle des finances,
+r
 le Bureau cantonal pour la surveillance de la protection des données
 (BPD),
-r
+s
 le Service de législation, des affaires jurassiennes et du bilinguisme de la
 Chancellerie d’État (LJB).
 3
@@ -160,13 +159,12 @@ et organisations à consulter dans leurs domaines;
 b
 soumettre leur propre avis à la Direction en charge du projet ou à la
 Chancellerie d'État; un tel avis n'est pas public.
-5
+4
 Lorsque le Grand Conseil ou l'un de ses organes ouvre une procédure de
 consultation, le Conseil-exécutif figure également parmi les destinataires.
 
 2.2 Déroulement
-Art. 5
-Ouverture
+Art. 5 Ouverture
 1
 Le Conseil-exécutif décide de l'ouverture de la procédure de consultation sur
 proposition de la Direction compétente ou de la Chancellerie d'État.
@@ -178,23 +176,20 @@ les documents soumis à la consultation, avec indication du délai de réponse.
 
 La Direction compétente ou la Chancellerie d'État informe les destinataires de
 l'ouverture de la procédure de consultation et leur fournit la documentation correspondante, avec indication du délai de réponse.
-Art. 6
-Délai
+Art. 6 Délai
 1
 Le délai de consultation est en principe de trois mois. Il est notamment fonction de la nature et de l'ampleur du projet.
 2
 
 Des délais plus courts peuvent être fixés en cas d'urgence.
 
-Art. 7
-Forme
-1
-L’avis est formulé par écrit.
-
 152.025
 
 4
 
+Art. 7 Forme
+1
+L’avis est formulé par écrit.
 2
 
 Les autorités et les personnes suivantes sont tenues de soumettre leur avis
@@ -214,8 +209,7 @@ par écrit; celle-ci fait l'objet d'un procès-verbal.
 
 Le dépôt d'un avis écrit reste possible dans les cas de consultation par voie
 de conférence.
-Art. 8
-Évaluation, publication sur Internet et rapport
+Art. 8 Évaluation, publication sur Internet et rapport
 1
 La Direction compétente ou la Chancellerie d’État évalue les avis et les procès-verbaux des consultations par voie de conférence et met le projet au net,
 en procédant toutefois à une évaluation séparée des éventuels avis des Directions et de la Chancellerie d’État.
@@ -239,15 +233,14 @@ Le rapport présente sous une forme appropriée le résultat de la procédure de
 consultation et indique les points principaux sur lesquels le projet est contesté,
 sans toutefois mentionner les éventuels avis des Directions et de la Chancellerie d'État.
 
-3 Consultation
-Art. 9
-1
-Le Conseil-exécutif, les Directions, la Chancellerie d'État et, selon le règlement interne de ces dernières, leurs offices peuvent consulter les milieux intéressés.
-
 5
 
 152.025
 
+3 Consultation
+Art. 9
+1
+Le Conseil-exécutif, les Directions, la Chancellerie d'État et, selon le règlement interne de ces dernières, leurs offices peuvent consulter les milieux intéressés.
 2
 
 Le rapport présente sous une forme appropriée le résultat de la consultation
@@ -255,8 +248,7 @@ et indique les points principaux sur lesquels le projet est contesté.
 
 4 Procédure de corapport
 4.1 Généralités
-Art. 10
-But
+Art. 10 But
 1
 La procédure de corapport sert à la formation de l'opinion et à l'élimination
 des divergences à l'échelon du Conseil-exécutif.
@@ -264,8 +256,7 @@ des divergences à l'échelon du Conseil-exécutif.
 
 Elle n'est pas publique.
 
-Art. 11
-Objet
+Art. 11 Objet
 1
 La procédure de corapport est menée
 a
@@ -288,39 +279,35 @@ Il est possible de renoncer à la procédure de corapport
 a
 
 3)
-4)
 
 sur les actes législatifs
 1. en cas de rectifications au sens des articles 25 ss de la loi du 18 janvier 1993 sur les publications officielles (LPO)3),
-2. en cas d'adaptation de la législation suite à la suppression ou à la
-modification du territoire de communes au sens de l'article 4a de la
-loi du 16 mars 1998 sur les communes (LCo)4),
-
 RSB 103.1
-RSB 170.11
 
 152.025
-b
 
 6
 
+2.
+b
+
+en cas d'adaptation de la législation suite à la suppression ou à la
+modification du territoire de communes au sens de l'article 4a de la
+loi du 16 mars 1998 sur les communes (LCo)4),
 sur les affaires du Conseil-exécutif, en cas de situation de crise; toutefois,
 les Directions concernées au premier chef ou la Chancellerie d'État, lorsqu'elle est concernée au premier chef, doivent être consultées de manière
 appropriée.
 
-Art. 12
-Calendrier
+Art. 12 Calendrier
 1
 La procédure de corapport a lieu en règle générale juste avant que la Direction ou la Chancellerie d'État soumette le projet au Conseil-exécutif pour décision.
-Art. 13
-Forme
+Art. 13 Forme
 1
 La procédure de corapport se déroule sous forme numérique.
 2
 
 Les procédures de corapport concernant les affaires du Conseil-exécutif classées secrètes peuvent se dérouler sur support papier.
-Art. 14
-Délai
+Art. 14 Délai
 1
 Le délai de réponse est d’au moins trois semaines.
 2
@@ -336,33 +323,31 @@ Il est possible de fixer un délai plus court
 dans les cas d'urgence,
 lorsque les Directions et la Chancellerie d'État ont déjà été consultées.
 
-Art. 15
-Résultat
+Art. 15 Résultat
 1
 Le résultat de la procédure de corapport doit être porté à la connaissance du
 Conseil-exécutif conformément à l'article 8 de l'ordonnance du 18 octobre 1995
 sur l'organisation du Conseil-exécutif (ordonnance d'organisation CE; OO
 CE5)).
 
-4.2 Participation d'autres autorités
-Art. 16
-
-Conseil du Jura bernois (CJB) et Conseil des affaires francophones de l'arrondissement de Biel/Bienne (CAF)
-1
-Le CJB et le CAF doivent être impliqués dans la procédure de corapport
-conformément aux dispositions relatives à la participation politique de la législation sur le statut particulier du Jura bernois et de la minorité francophone de
-l'arrondissement administratif de Biel/Bienne.
+4)
 5)
 
+RSB 170.11
 RSB 152.11
 
 7
 
 152.025
 
-Art. 17
-
-Service de législation, des affaires jurassiennes et du bilinguisme
+4.2 Participation d'autres autorités
+Art. 16 Conseil du Jura bernois (CJB) et Conseil des affaires francophones
+de l'arrondissement de Biel/Bienne (CAF)
+1
+Le CJB et le CAF doivent être impliqués dans la procédure de corapport
+conformément aux dispositions relatives à la participation politique de la législation sur le statut particulier du Jura bernois et de la minorité francophone de
+l'arrondissement administratif de Biel/Bienne.
+Art. 17 Service de législation, des affaires jurassiennes et du bilinguisme
 (LJB)
 1
 Tous les projets d’actes législatifs qui sont envoyés aux Directions et à la
@@ -378,26 +363,29 @@ contrôle.
 
 Les questions particulières concernant l’entrée en vigueur et la publication officielle doivent être réglées avec le LJB au plus tard pendant la procédure de
 corapport.
-Art. 18
-
-Bureau cantonal pour la surveillance de la protection des données
+Art. 18 Bureau cantonal pour la surveillance de la protection des données
 (BPD)
 1
 Les projets d'actes législatifs et les autres mesures au sens de l'article 34, alinéa 1, lettre k de la loi du 19 février 1986 sur la protection des données
 (LCPD)6) concernant le traitement de données personnelles ainsi que la protection des données sont soumises au BPD pour avis.
-Art. 19
-
-Contrôle des finances, Bureau du Grand Conseil, Services parlementaires et Direction administrative de la magistrature
+Art. 19 Contrôle des finances, Bureau du Grand Conseil, Services parlementaires et Direction administrative de la magistrature
 1
 Les projets d'actes législatifs et d'autres affaires sont soumis pour avis
 a
 b
 c
-d
+6)
 
 au Contrôle de finances, lorsqu'il est concerné;
 au Bureau du Grand Conseil, lorsque le Grand Conseil ou l'un de ses organes est concerné;
 aux Services parlementaires, lorsqu'ils sont concernés;
+RSB 152.04
+
+152.025
+d
+
+8
+
 à la Direction administrative de la magistrature, lorsque les autorités judiciaires ou le Ministère public sont concernés.
 
 5 Projets de la Confédération
@@ -406,14 +394,6 @@ Art. 20
 Sous réserve des droits de participation de la population et du Grand Conseil,
 le Conseil-exécutif est compétent pour se prononcer sur les projets qui lui sont
 soumis par la Confédération.
-6)
-
-RSB 152.04
-
-152.025
-
-8
-
 2
 
 Il peut coordonner l'avis qu'il émet avec d'autres cantons.
@@ -423,12 +403,10 @@ Il peut coordonner l'avis qu'il émet avec d'autres cantons.
 Les avis relatifs aux projets de la Confédération sont publiés sur Internet.
 
 6 Dispositions finales
-Art. 21
-Abrogation d'un acte législatif
+Art. 21 Abrogation d'un acte législatif
 1
 L'ordonnance du 26 juin 1996 sur les procédures de consultation et de corapport (OPC)7) est abrogée.
-Art. 22
-Entrée en vigueur
+Art. 22 Entrée en vigueur
 1
 La présente ordonnance entre en vigueur le 1er février 2023.
 
@@ -449,9 +427,11 @@ le chancelier: Auer
 Tableau des modifications par date de décision
 Décision
 21.12.2022
+30.04.2025
 
 Entrée en vigueur
 01.02.2023
+01.06.2025
 
 Elément
 
@@ -460,10 +440,13 @@ Modification
 Référence ROB
 
 Texte législatif
+Art. 4
 
 première version
+modifié
 
 23-002
+25-052
 
 152.025
 
@@ -475,16 +458,21 @@ Elément
 Décision
 
 Texte législatif
+Art. 4
 
 21.12.2022
+30.04.2025
 
 Entrée en vigueur
 01.02.2023
+01.06.2025
 
 Modification
 
 Référence ROB
 
 première version
+modifié
 
 23-002
+25-052
