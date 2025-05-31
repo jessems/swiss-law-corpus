@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "10"
 title: "Stimmrechtsgesetz"
 lang: "de"
-version: "2023-03-01"
-source: "https://www.lexfind.ch/tolv/236985/de"
+version: "2025-06-01"
+source: "https://www.lexfind.ch/tolv/253143/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10788"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 10
 Stimmrechtsgesetz
 (StRG)
-vom 25. Oktober 1988 (Stand 1. März 2023)
+vom 25. Oktober 1988 (Stand 1. Juni 2025)
 
 Der Grosse Rat des Kantons Luzern,
 nach Einsicht in die Botschaft des Regierungsrates vom 16. April 19851, *
@@ -2145,8 +2145,7 @@ Der Protokollführer gibt die Auflage des Protokolls durch Anschlag bekannt.
 Die Protokollführung kann innert 10 Tagen seit diesem Anschlag durch Stimmrechtsbeschwerde beim Regierungsrat angefochten werden.
 3
 
-Die Stimmberechtigten können die Protokolle der Gemeindeversammlung jederzeit bei
-der Gemeinde einsehen. *
+Die Protokolle der Gemeindeversammlung können jederzeit bei der Gemeinde eingesehen werden. *
 
 5.4 Sachgeschäfte
 § 116
@@ -4298,6 +4297,7 @@ Nr. 10
 Element
 § 112
 § 115 Abs. 3
+§ 115 Abs. 3
 § 118 Abs. 1
 § 122
 § 122 Abs. 3
@@ -4360,12 +4360,12 @@ Titel 7
 § 167
 § 167 Abs. 1
 § 167 Abs. 1
-Titel 9
 
 57
 Beschlussdatum
 21.03.1994
 19.03.2007
+21.10.2024
 20.06.2016
 21.03.1994
 27.05.2002
@@ -4428,11 +4428,11 @@ Beschlussdatum
 27.05.2002
 27.05.2002
 27.05.2002
-27.05.2002
 
 Inkrafttreten
 01.10.1994
 01.01.2008
+01.06.2025
 01.01.2018
 01.10.1994
 01.10.2002
@@ -4495,7 +4495,6 @@ Inkrafttreten
 01.10.2002
 01.10.2002
 01.10.2002
-01.10.2002
 
 Änderung
 geändert
@@ -4507,55 +4506,13 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-Titel geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 geändert
 eingefügt
 eingefügt
-eingefügt
-eingefügt
-eingefügt
-Titel geändert
-geändert
-eingefügt
 geändert
 geändert
 geändert
 geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
 geändert
 geändert
 eingefügt
@@ -4563,10 +4520,53 @@ Titel geändert
 geändert
 geändert
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+Titel geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+Titel geändert
+geändert
+geändert
 
 Fundstelle G
 G 1994 189
 G 2007 108
+G 2025-001
 G 2016 173
 G 1994 189
 G 2002 193
@@ -4629,10 +4629,10 @@ G 2008 333
 G 2002 193
 G 2002 193
 G 2002 193
-G 2002 193
 
 58
 Element
+Titel 9
 § 167a
 § 169
 § 169a
@@ -4646,12 +4646,14 @@ Beschlussdatum
 27.05.2002
 27.05.2002
 27.05.2002
+27.05.2002
 18.06.2012
 18.06.2019
 22.06.2020
 22.06.2020
 
 Inkrafttreten
+01.10.2002
 01.10.2002
 01.10.2002
 01.10.2002
@@ -4662,6 +4664,7 @@ Inkrafttreten
 
 Änderung
 eingefügt
+eingefügt
 aufgehoben
 aufgehoben
 Inhalt geändert
@@ -4670,6 +4673,7 @@ Inhalt geändert
 Inhalt geändert
 
 Fundstelle G
+G 2002 193
 G 2002 193
 G 2002 193
 G 2002 193
@@ -6013,6 +6017,7 @@ Beschlussdatum
 28.11.2022
 28.11.2022
 28.11.2022
+21.10.2024
 
 63
 Inkrafttreten
@@ -6023,6 +6028,7 @@ Inkrafttreten
 01.03.2023
 01.03.2023
 01.03.2023
+01.06.2025
 
 Element
 Anhang 1
@@ -6032,6 +6038,7 @@ Anhang 1
 § 44 Abs. 6
 § 149
 § 149a
+§ 115 Abs. 3
 
 Änderung
 Inhalt geändert
@@ -6041,6 +6048,7 @@ eingefügt
 eingefügt
 Titel geändert
 eingefügt
+geändert
 
 Fundstelle G
 K 2019 2018
@@ -6050,6 +6058,7 @@ G 2023-019
 G 2023-019
 G 2023-019
 G 2023-019
+G 2025-001
 
 Nr. 10-A1
 
