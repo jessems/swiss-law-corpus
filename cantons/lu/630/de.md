@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "630"
 title: "Gesetz betreffend die Erbschaftssteuern"
 lang: "de"
-version: "2025-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/630/versions/4342/show_as_json"
+version: "2025-06-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/630/versions/4406/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9774"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>betreffend die Erbschaftssteuern
 
 (EStG)
 
-vom 27.05.1908 (Stand 01.01.2025)
+vom 27.05.1908 (Stand 01.06.2025)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -148,11 +148,15 @@ beschliesst:
 
 <sup>6</sup> Die Rechtsmittelfristen betragen 30 Tage.
 
+###### § 15a \*
+
+<sup>1</sup> Für die Geheimhaltungspflicht, die Amtshilfe und die Mitwirkungspflichten der steuerpflichtigen Person sowie für die Bescheinigungs-, Auskunfts- und Meldepflicht Dritter gelten zusätzlich die Bestimmungen des Steuergesetzes vom 22. November 1999[^5] sinngemäss.
+
 ###### § 16
 
 <sup>1</sup> Der Regierungsrat erlässt die zur Vollziehung dieses Gesetzes dienenden Verordnungen.
 
-<sup>2</sup> Die Dienststelle Steuern des Kantons[^5] leitet den Vollzug dieses Gesetzes und übt die unmittelbare Aufsicht über das Erbschaftssteuerwesen aus. \*
+<sup>2</sup> Die Dienststelle Steuern des Kantons[^6] leitet den Vollzug dieses Gesetzes und übt die unmittelbare Aufsicht über das Erbschaftssteuerwesen aus. \*
 
 <sup>3</sup> Sie erlässt die für dessen richtige und einheitliche Anwendung erforderlichen Weisungen und Anordnungen. Sie regelt insbesondere die elektronische Erfassung und Verarbeitung von Daten sowie deren Austausch mit den Gemeinden und den Steuerpflichtigen und bestimmt die Steuerformulare. \*
 
@@ -160,13 +164,13 @@ beschliesst:
 
 ###### § 17
 
-<sup>1</sup> Durch dieses Gesetz werden die §§ 51–53 des Finanzgesetzes vom 9. März 1859[^6], § 179 Ziff. 2–3 des Erziehungsgesetzes vom 26. September 1879[^7] und § 99 des Erziehungsgesetzes vom 29. November 1898[^8] sowie die einschlägigen Bestimmungen des § 26 Ziff. 2 und des § 32 Ziff. 2 des Armengesetzes vom 21. November 1889[^9] aufgehoben.
+<sup>1</sup> Durch dieses Gesetz werden die §§ 51–53 des Finanzgesetzes vom 9. März 1859[^7], § 179 Ziff. 2–3 des Erziehungsgesetzes vom 26. September 1879[^8] und § 99 des Erziehungsgesetzes vom 29. November 1898[^9] sowie die einschlägigen Bestimmungen des § 26 Ziff. 2 und des § 32 Ziff. 2 des Armengesetzes vom 21. November 1889[^10] aufgehoben.
 
 ###### § 18
 
-<sup>1</sup> Dieses Gesetz ist urschriftlich ins Staatsarchiv niederzulegen und – vorbehältlich einer allfälligen Volksabstimmung – dem Regierungsrate zur Bekanntmachung[^10] und Vollziehung mitzuteilen.
+<sup>1</sup> Dieses Gesetz ist urschriftlich ins Staatsarchiv niederzulegen und – vorbehältlich einer allfälligen Volksabstimmung – dem Regierungsrate zur Bekanntmachung[^11] und Vollziehung mitzuteilen.
 
-<sup>2</sup> Der Zeitpunkt des Inkrafttretens des Gesetzes wird vom Regierungsrate festgesetzt.[^11]
+<sup>2</sup> Der Zeitpunkt des Inkrafttretens des Gesetzes wird vom Regierungsrate festgesetzt.[^12]
 
 G IX 50
 
@@ -194,6 +198,7 @@ G IX 50
 | § 15 Abs. 1, b. | 12.12.2016 | 01.01.2018 | geändert | G 2017-035 |
 | § 15 Abs. 1, c. | 12.12.2016 | 01.01.2018 | geändert | G 2017-035 |
 | § 15 Abs. 5 | 17.06.2013 | 01.07.2014 | geändert | G 2014 41 |
+| § 15a | 21.10.2024 | 01.06.2025 | eingefügt | G 2025-001 |
 | § 16 Abs. 2 | 22.11.1999 | 01.01.2001 | eingefügt | G 2000 1 |
 | § 16 Abs. 3 | 22.11.1999 | 01.01.2001 | eingefügt | G 2000 1 |
 | § 16 Abs. 4 | 22.11.1999 | 01.01.2001 | eingefügt | G 2000 1 |
@@ -225,15 +230,17 @@ G IX 50
 | 18.02.2019 | 01.01.2020 | § 12 Abs. 1 | geändert | G 2019-017 |
 | 18.03.2024 | 01.01.2025 | § 12 Abs. 2 | geändert | G 2024-074 |
 | 18.03.2024 | 01.01.2025 | § 12 Abs. 3 | eingefügt | G 2024-074 |
+| 21.10.2024 | 01.06.2025 | § 15a | eingefügt | G 2025-001 |
 
 [^1]: G III 231 und Z II 341
 [^2]: G VII 102
 [^3]: G VI 314. Änderung: G VIII 26.
 [^4]: Gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni 2013 (G 2012 189), wurde die Bezeichnung «Verwaltungsgericht» durch «Kantonsgericht» ersetzt.
-[^5]: Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde die Bezeichnung «kantonale Steuerverwaltung» durch «Dienststelle Steuern des Kantons» ersetzt.
-[^6]: G III 231 und Z II 341
-[^7]: G VI 314
-[^8]: G VIII 26
-[^9]: G VII 102
-[^10]: Dieses Gesetz wurde am 4. Juni 1908 im Kantonsblatt veröffentlicht (K 1908 557). Die Referendumsfrist lief am 14. Juli 1908 unbenützt ab (K 1908 715).
-[^11]: Das Gesetz wurde auf den 1. Oktober 1908 in Kraft erklärt (K 1908 715).
+[^5]: SRL Nr. 620
+[^6]: Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde die Bezeichnung «kantonale Steuerverwaltung» durch «Dienststelle Steuern des Kantons» ersetzt.
+[^7]: G III 231 und Z II 341
+[^8]: G VI 314
+[^9]: G VIII 26
+[^10]: G VII 102
+[^11]: Dieses Gesetz wurde am 4. Juni 1908 im Kantonsblatt veröffentlicht (K 1908 557). Die Referendumsfrist lief am 14. Juli 1908 unbenützt ab (K 1908 715).
+[^12]: Das Gesetz wurde auf den 1. Oktober 1908 in Kraft erklärt (K 1908 715).
