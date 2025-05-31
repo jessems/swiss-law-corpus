@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "935.511"
 title: "Verordnung über den Personentransport mit Taxis und Limousinen"
 lang: "de"
-version: "2024-01-01"
-source: "https://zh.odat.ch/cc/935.511-123.html"
+version: "2025-06-01"
+source: "https://zh.odat.ch/cc/935.511-129.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34511"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -152,13 +152,13 @@ Mit dem Gesuch sind folgende Angaben bekannt zu geben und Unterlagen einzureiche
 
 <sup>1</sup> Werden Taxifahrten angeboten oder ausgeführt, ist die Taxilampe am Fahrzeug anzubringen.
 
-<sup>2</sup> Wird das Fahrzeug auf einem öffentlichen Parkplatz in Sichtweite eines Taxistandplatzes abgestellt oder für Privatfahrten verwendet, ist die Taxilampe auszuschalten.[^5]
+<sup>2</sup> Wird das Fahrzeug für Privatfahrten verwendet, ist die Taxilampe auszuschalten.[^5]
 
 ###### § 17 Anwerbeverbot
 
 <sup>1</sup> Taxifahrerinnen und Taxifahrer dürfen Fahrgäste nicht durch Zurufe, Winken oder auf ähnliche Weise anwerben.
 
-<sup>2</sup> Sie dürfen öffentliche Parkplätze in Sichtweite von Taxistandplätzen nicht nutzen, um auf Fahrgäste oder Fahraufträge zu warten.[^5]
+<sup>2</sup> ….[^6]
 
 # D. Limousinen
 
@@ -180,7 +180,7 @@ Mit dem Gesuch sind folgende Angaben bekannt zu geben und Unterlagen einzureiche
 
 <sup>2</sup> Die Plakette ist gut sicht- und lesbar an der Frontscheibe des Fahrzeugs anzubringen, bevor Limousinendienste ausgeführt oder angeboten werden. Sie darf die Sicht nicht beeinträchtigen.
 
-###### § 20[^5] Anwerbeverbot
+###### § 20[^7] Anwerbeverbot
 
 Für Limousinenfahrerinnen und Limousinenfahrer gilt das Anwerbeverbot gemäss § 17 sinngemäss.
 
@@ -190,11 +190,14 @@ Für Limousinenfahrerinnen und Limousinenfahrer gilt das Anwerbeverbot gemäss �
 
 <sup>1</sup> Für die Bewilligungen und Verwaltungshandlungen gemäss § 22 Abs. 1 PTLG werden folgende Gebühren erhoben:
 
-| a. Prüfung der Gesuche um Erteilung und Erneuerung des Taxiausweises | Fr. 80–200 |
-|---|---|
-| b. Prüfung der Gesuche um Erteilung der Taxifahrzeugbewilligung | Fr. 40–80 |
-| c. Ausstellung der Plakette | Fr. 40 |
-| d. Registereinträge e. Ausstellung eines neuen Taxiausweises, einer neuen Taxifahrzeugbewilligung oder einer neuen Plakette bei Verlust, Diebstahl, Zerstörung oder Änderung während laufender Gültigkeitsdauer <sup>2</sup>Die Gebührenordnung für die Verwaltungsbehörden vom 30. 1966<sup>[^6]</sup> ist ergänzend anwendbar. | Fr. 30 Fr. 20 Juni |
+| a. Prüfung der Gesuche um Erteilung und Erneuerung des Taxiausweises | Fr. 80–200 |  |
+|---|---|---|
+| b. Prüfung der Gesuche um Erteilung der Taxifahrzeugbewilligung | Fr. | 40–80 |
+| c. Ausstellung der Plakette | Fr. | 40 |
+| d. Registereinträge | Fr. | 30 |
+| e. Ausstellung eines neuen Taxiausweises, einer neuen Taxifahrzeugbewilligung oder einer neuen Plakette bei Verlust, Diebstahl, Zerstörung oder Änderung während laufender Gültigkeitsdauer | Fr. | 20 |
+
+<sup>2</sup> Die Gebührenordnung für die Verwaltungsbehörden vom 30. Juni 1966[^8] ist ergänzend anwendbar.
 
 # F. Übergangsbestimmungen
 
@@ -210,5 +213,7 @@ Für Limousinenfahrerinnen und Limousinenfahrer gilt das Anwerbeverbot gemäss �
 [^2]: Inkrafttreten: 1. Januar 2024 (ABl 2023-09-29).
 [^3]: LS 935.51.
 [^4]: SR 941.210.6.
-[^5]: Noch nicht in Kraft.
-[^6]: LS 682.
+[^5]: Fassung gemäss RRB vom 5. März 2025 (OS 80, 128; ABl 2025-03-14). In Kraft seit 1. Juni 2025.
+[^6]: Aufgehoben durch Urteil des Verwaltungsgerichts vom 5. Dezember 2024 (AN.2023.00016).
+[^7]: Inkrafttreten: 1. Juni 2025 (OS 80, 156).
+[^8]: LS 682.
