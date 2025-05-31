@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2023/711"
 title: "Ordinanza del 1° novembre 2023 sulla messa in commercio di concimi (Ordinanza sui concimi, OCon)"
 short: "OCon"
 lang: "it"
-version: "2025-02-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/711/20250207/it/xml/fedlex-data-admin-ch-eli-cc-2023-711-20250207-it-xml.xml"
+version: "2025-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/711/20250601/it/xml/fedlex-data-admin-ch-eli-cc-2023-711-20250601-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza <br>sulla messa in commercio di concimi
 
 (Ordinanza sui concimi, OCon)
 
-del 1° novembre 2023 (Stato 7 febbraio 2025)
+del 1° novembre 2023 (Stato 1° giugno 2025)
 
 Il Consiglio federale svizzero,
 
@@ -490,7 +490,7 @@ Tutte le affermazioni contenute nella pubblicità devono essere tecnicamente giu
 
 <sup>1</sup> Le aziende e le persone che fabbricano o mettono in commercio concimi sono tenute a fornire all’UFAG, su richiesta, informazioni concernenti i prodotti da loro messi in commercio e le relative quantità.
 
-<sup>2</sup> Le statistiche di vendita sottostanno alle disposizioni dell’ordinanza del 30 giugno 1993[^34] sulle rilevazioni statistiche.
+<sup>2</sup> Le statistiche di vendita sottostanno alle disposizioni dell’ordinanza del 30 aprile 2025[^34] sulla statistica federale.[^35]
 
 # Capitolo 6: Esecuzione e controllo
 
@@ -516,18 +516,18 @@ L’UFAG può:
 - b. determinare a quale PFC appartengono i concimi;
 - c. elaborare e pubblicare metodi per il prelievo, la preparazione e l’analisi dei campioni nonché per il calcolo e la valutazione dei risultati;
 - d. riconoscere i laboratori che analizzano i concimi e offrire loro consulenza;
-- e. mettere a disposizione degli uffici di consulenza tecnica secondo l’articolo 20 ORRPChim[^35] la documentazione necessaria sull’utilizzazione dei concimi;
+- e. mettere a disposizione degli uffici di consulenza tecnica secondo l’articolo 20 ORRPChim[^36] la documentazione necessaria sull’utilizzazione dei concimi;
 - f. pubblicare informazioni sui concimi registrati e autorizzati.
 
 <sup>2</sup> L’UFAG e i laboratori riconosciuti ai sensi del capoverso 1 lettera d possono in ogni momento prelevare campioni presso i fabbricanti di concimi, segnatamente negli impianti di compostaggio o di fermentazione, nonché sui luoghi di spandimento.
 
 ###### Art. 38 Collaborazione tra le autorità
 
-<sup>1</sup> L’UFAG consulta le autorità federali i cui ambiti di competenza sono interessati. Tale collaborazione è retta dagli articoli 62*a* e 62*b* della legge del 21 marzo 1997[^36] sull’organizzazione del Governo e dell’Amministrazione.
+<sup>1</sup> L’UFAG consulta le autorità federali i cui ambiti di competenza sono interessati. Tale collaborazione è retta dagli articoli 62*a* e 62*b* della legge del 21 marzo 1997[^37] sull’organizzazione del Governo e dell’Amministrazione.
 
-<sup>2</sup> L’UFAG, l’organo di notifica, i servizi di valutazione e le autorità cantonali di esecuzione ai sensi dell’OPChim[^37] mettono a reciproca disposizione i dati rilevati nel quadro della presente ordinanza, dell’OPChim o di altri atti normativi che disciplinano la protezione dell’uomo o dell’ambiente da sostanze, preparati e oggetti, nella misura necessaria all’adempimento dei loro compiti. A tal fine possono istituire procedure di richiamo automatizzate.
+<sup>2</sup> L’UFAG, l’organo di notifica, i servizi di valutazione e le autorità cantonali di esecuzione ai sensi dell’OPChim[^38] mettono a reciproca disposizione i dati rilevati nel quadro della presente ordinanza, dell’OPChim o di altri atti normativi che disciplinano la protezione dell’uomo o dell’ambiente da sostanze, preparati e oggetti, nella misura necessaria all’adempimento dei loro compiti. A tal fine possono istituire procedure di richiamo automatizzate.
 
-<sup>3</sup> Trattandosi di concimi composti da organismi geneticamente modificati o patogeni o che contengono questo tipo di organismi, l’UFAG dirige e coordina la procedura tenendo conto dell’OEDA[^38].
+<sup>3</sup> Trattandosi di concimi composti da organismi geneticamente modificati o patogeni o che contengono questo tipo di organismi, l’UFAG dirige e coordina la procedura tenendo conto dell’OEDA[^39].
 
 ###### Art. 39 Controlli dell’Ufficio federale della dogana e della sicurezza dei confini
 
@@ -541,7 +541,7 @@ L’UFAG può:
 
 ###### Art. 40 Tasse
 
-Le tasse riscosse per atti amministrativi secondo la presente ordinanza e le modalità di calcolo sono rette dall’ordinanza del 16 giugno 2006[^39] concernente le tasse dell’Ufficio federale dell’agricoltura.
+Le tasse riscosse per atti amministrativi secondo la presente ordinanza e le modalità di calcolo sono rette dall’ordinanza del 16 giugno 2006[^40] concernente le tasse dell’Ufficio federale dell’agricoltura.
 
 ## Sezione 2: Prelievo di campioni e analisi
 
@@ -549,7 +549,7 @@ Le tasse riscosse per atti amministrativi secondo la presente ordinanza e le mod
 
 <sup>1</sup> Le prescrizioni relative al prelievo di campioni e alle analisi per la PFC 100 concimi aziendali e la PFC 101 concimi ottenuti dal riciclaggio si basano sui metodi di riferimento di Agroscope. Possono essere applicate anche altre prescrizioni relative al prelievo di campioni e alle analisi purché diano risultati equivalenti.
 
-<sup>2</sup> Per tutti gli altri concimi, le prescrizioni relative al prelievo di campioni e alle analisi si basano sul regolamento (UE) 2019/1009[^40]. È possibile applicare anche i metodi di riferimento di Agroscope. Possono essere applicate altre prescrizioni relative al prelievo di campioni e alle analisi purché diano risultati equivalenti.
+<sup>2</sup> Per tutti gli altri concimi, le prescrizioni relative al prelievo di campioni e alle analisi si basano sul regolamento (UE) 2019/1009[^41]. È possibile applicare anche i metodi di riferimento di Agroscope. Possono essere applicate altre prescrizioni relative al prelievo di campioni e alle analisi purché diano risultati equivalenti.
 
 ## Sezione 3: Tolleranze e restrizioni
 
@@ -575,7 +575,7 @@ L’abrogazione e la modifica di altri atti normativi sono disciplinate all’al
 
 <sup>4</sup>
 
-L’identificatore unico di formula (UFI) secondo l’articolo 15*a* OPChim[^41] deve essere trasmesso all’UFAG entro il 31 dicembre 2025 per i seguenti concimi che non disponevano di un UFI prima del 1° gennaio 2022:
+L’identificatore unico di formula (UFI) secondo l’articolo 15*a* OPChim[^42] deve essere trasmesso all’UFAG entro il 31 dicembre 2025 per i seguenti concimi che non disponevano di un UFI prima del 1° gennaio 2022:
 
 - a. i concimi destinati a utilizzatori professionali;
 - b. i concimi destinati a utilizzatori privati e messi in commercio prima del 1° gennaio 2022.
@@ -590,7 +590,7 @@ Allegato 1
 
 # Categorie funzionali del prodotto (PFC)
 
-Le PFC da 1 a 7 corrispondono a quelle definite nell’allegato I del regolamento (UE) 2019/1009[^42]. Le PFC a partire dal numero 100 sono specifiche della legislazione svizzera sui concimi.
+Le PFC da 1 a 7 corrispondono a quelle definite nell’allegato I del regolamento (UE) 2019/1009[^43]. Le PFC a partire dal numero 100 sono specifiche della legislazione svizzera sui concimi.
 
 ## 1 Designazione delle PFC
 
@@ -1251,7 +1251,7 @@ M = valore massimo del numero di batteri, espresso in UFC
 - d. carbonio organico (C<sub>org</sub>); e
 - e. sostanza secca (SS).
 
-<sup>3</sup> La fornitura di concimi aziendali è disciplinata all’articolo 29. A meno che siano forniti in sacchi, non devono essere registrati nel registro dei prodotti, ma in conformità dell’OSIAgr[^43].
+<sup>3</sup> La fornitura di concimi aziendali è disciplinata all’articolo 29. A meno che siano forniti in sacchi, non devono essere registrati nel registro dei prodotti, ma in conformità dell’OSIAgr[^44].
 
 ### PFC 101: Concime ottenuto dal riciclaggio
 
@@ -1321,9 +1321,9 @@ Allegato 2
 
 # Categorie di materiali costituenti (CMC)
 
-<sup>1</sup> Le CMC da 1 a 15 corrispondono a quelle definite nell’allegato II del regolamento (UE) 2019/1009[^44]. La CMC 100 è specifica della legislazione svizzera sui concimi.
+<sup>1</sup> Le CMC da 1 a 15 corrispondono a quelle definite nell’allegato II del regolamento (UE) 2019/1009[^45]. La CMC 100 è specifica della legislazione svizzera sui concimi.
 
-<sup>2</sup> I materiali costituenti e i materiali in entrata utilizzati per fabbricarli non devono contenere alcuna delle sostanze per le quali, nell’allegato 2.6 ORRPChim[^45], sono indicati valori limite massimi in quantità tali da compromettere la conformità del concime ai requisiti di qualità.
+<sup>2</sup> I materiali costituenti e i materiali in entrata utilizzati per fabbricarli non devono contenere alcuna delle sostanze per le quali, nell’allegato 2.6 ORRPChim[^46], sono indicati valori limite massimi in quantità tali da compromettere la conformità del concime ai requisiti di qualità.
 
 ## 1 Designazione delle CMC
 
@@ -1347,7 +1347,7 @@ CMC 9: Polimeri diversi dai polimeri nutrienti
 
 CMC 10: Prodotti derivati da sottoprodotti di origine animale
 
-CMC 11: Sottoprodotti ai sensi della direttiva 2008/98/CE[^46]
+CMC 11: Sottoprodotti ai sensi della direttiva 2008/98/CE[^47]
 
 CMC 12: Precipitati di sali di fosfato e loro derivati
 
@@ -1365,7 +1365,7 @@ CMC 100: Concime aziendale
 
 <sup>1</sup> Le sostanze e miscele a base di materiale grezzo contenute in un concime devono adempiere le prescrizioni definite per la CMC 1 ai sensi della parte II dell’allegato II del regolamento (UE) 2019/1009.
 
-<sup>2</sup> Le sostanze che non adempiono le esigenze relative alla CMC 1 di cui al punto 2 della parte II dell’allegato II del regolamento (UE) 2019/1009 devono essere notificate conformemente all’articolo 24 OPChim[^47].
+<sup>2</sup> Le sostanze che non adempiono le esigenze relative alla CMC 1 di cui al punto 2 della parte II dell’allegato II del regolamento (UE) 2019/1009 devono essere notificate conformemente all’articolo 24 OPChim[^48].
 
 ### CMC 2: Piante, parti di piante o estratti di piante
 
@@ -1378,7 +1378,7 @@ CMC 100: Concime aziendale
 Un concime può contenere compost che adempie le prescrizioni definite per la CMC 3 ai sensi della parte II dell’allegato II del regolamento (UE) 2019/1009 e le seguenti condizioni:
 
 - a. il compost è stato ottenuto a partire da materiali che si prestano al processo di compostaggio e non pregiudicano il prodotto finito;
-- b. per i sottoprodotti di origine animale che vengono trasformati devono essere adempiute le prescrizioni dell’ordinanza del 25 maggio 2011[^48] concernente i sottoprodotti di origine animale (OSOAn). Se il sottoprodotto di origine animale trasformato non ha raggiunto il punto finale della catena di fabbricazione, il concime è sottoposto all’obbligo di autorizzazione;
+- b. per i sottoprodotti di origine animale che vengono trasformati devono essere adempiute le prescrizioni dell’ordinanza del 25 maggio 2011[^49] concernente i sottoprodotti di origine animale (OSOAn). Se il sottoprodotto di origine animale trasformato non ha raggiunto il punto finale della catena di fabbricazione, il concime è sottoposto all’obbligo di autorizzazione;
 - c. il compost soddisfa i requisiti di qualità definiti per i concimi ottenuti dal riciclaggio ai sensi dell’allegato 2.6 ORRPChim;
 - d. il processo di compostaggio è stato attuato in modo da garantire l’innocuità sul piano igienico di tutte le sue parti;
 - e. nessuno dei materiali in entrata è riconoscibile a occhio nudo o percettibile tramite l’odore, ad eccezione del legno e dei gusci di noci;
@@ -1429,7 +1429,7 @@ Un concime può contenere microrganismi se è messo in commercio come biostimola
 
 ### CMC 10: Prodotti derivati da sottoprodotti di origine animale
 
-<sup>1</sup> Un concime costituito o in parte costituito da prodotti derivati da sottoprodotti di origine animale che hanno raggiunto il punto finale nella catena di fabbricazione ai sensi dell’OSOAn o del regolamento (CE) n. 1069/2009[^49] è soggetto a registrazione.
+<sup>1</sup> Un concime costituito o in parte costituito da prodotti derivati da sottoprodotti di origine animale che hanno raggiunto il punto finale nella catena di fabbricazione ai sensi dell’OSOAn o del regolamento (CE) n. 1069/2009[^50] è soggetto a registrazione.
 
 <sup>2</sup>Un concime costituito o in parte costituito da un sottoprodotto di origine animale che non ha raggiunto il punto finale nella catena di fabbricazione ai sensi dell’OSOAn o del regolamento (CE) n. 1069/2009 è soggetto ad autorizzazione. Si applicano le prescrizioni dell’OSOAn.
 
@@ -1502,7 +1502,7 @@ Allegato 3
 - e. per i prodotti contenenti un polimero appartenente alla CMC 9 di cui all’allegato 2 numero 2, il periodo di tempo che segue l’applicazione durante il quale il rilascio di sostanze nutritive è controllato o la capacità di ritenzione idrica è aumentata («periodo di funzionalità»), che non sarà più lungo del periodo che intercorre tra due applicazioni in conformità delle istruzioni concernenti l’utilizzazione prevista;
 - f. le condizioni di stoccaggio raccomandate;
 - g. qualsiasi informazione pertinente sulle misure raccomandate per gestire i rischi per la salute dell’uomo, degli animali o delle piante, la sicurezza o l’ambiente; e
-- h. un elenco di tutti gli ingredienti che rappresentano oltre il 5 per cento del peso o del volume del prodotto o, nel caso di prodotti in forma liquida, in ordine decrescente di peso secco, comprese le designazioni delle corrispondenti CMC di cui all’allegato 2 numero 1. Quando l’ingrediente è una sostanza o una miscela, essa deve essere identificata conformemente all’articolo 18 del regolamento (CE) n. 1272/2008[^50]. Le sostanze presenti in natura possono essere identificate con il loro nome minerale.
+- h. un elenco di tutti gli ingredienti che rappresentano oltre il 5 per cento del peso o del volume del prodotto o, nel caso di prodotti in forma liquida, in ordine decrescente di peso secco, comprese le designazioni delle corrispondenti CMC di cui all’allegato 2 numero 1. Quando l’ingrediente è una sostanza o una miscela, essa deve essere identificata conformemente all’articolo 18 del regolamento (CE) n. 1272/2008[^51]. Le sostanze presenti in natura possono essere identificate con il loro nome minerale.
 
 <sup>2</sup> Le indicazioni:
 
@@ -1938,7 +1938,7 @@ Devono essere fornite le seguenti informazioni:
 - c. conducibilità elettrica;
 - d. quantità.
 
-<sup>3</sup> Le prescrizioni di etichettatura di cui ai capoversi 1 e 2 non si applicano al concime aziendale proveniente da un’azienda di allevamento di animali fornito direttamente agli utilizzatori finali professionali secondo l’OSIAgr[^51]. I Principi di concimazione di Agroscope fungono da istruzioni concernenti l’utilizzazione.
+<sup>3</sup> Le prescrizioni di etichettatura di cui ai capoversi 1 e 2 non si applicano al concime aziendale proveniente da un’azienda di allevamento di animali fornito direttamente agli utilizzatori finali professionali secondo l’OSIAgr[^52]. I Principi di concimazione di Agroscope fungono da istruzioni concernenti l’utilizzazione.
 
 <sup>4</sup> In caso di fornitura in sacchi di concime aziendale, le istruzioni concernenti l’utilizzazione devono tener conto delle raccomandazioni in materia di concimazione applicabili per il rispettivo acquirente.
 
@@ -1953,7 +1953,7 @@ Devono essere fornite le seguenti informazioni:
 
 <sup>2</sup> Se il compost o il digestato è fornito in sacchi, su questi devono figurare il peso e le informazioni di cui al capoverso 1. La dicitura sui sacchi è considerata come bollettino di consegna.
 
-<sup>3</sup> In caso di fornitura di compost o digestato, le istruzioni concernenti l’utilizzazione prevista devono rispettare il dosaggio autorizzato conformemente all’ORRPChim[^52].
+<sup>3</sup> In caso di fornitura di compost o digestato, le istruzioni concernenti l’utilizzazione prevista devono rispettare il dosaggio autorizzato conformemente all’ORRPChim[^53].
 
 ### PFC 103: Altro concime
 
@@ -1975,7 +1975,7 @@ Allegato 4
 
 ## PFC 1: Concime
 
-Ai concimi contenenti composti inibitori della nitrificazione, della denitrificazione o dell’ureasi giusta l’allegato II parte II CMC 1 del regolamento (UE) 2019/1009[^53] si applicano le tolleranze di seguito indicate:
+Ai concimi contenenti composti inibitori della nitrificazione, della denitrificazione o dell’ureasi giusta l’allegato II parte II CMC 1 del regolamento (UE) 2019/1009[^54] si applicano le tolleranze di seguito indicate:
 
 | Composti inibitori | Tolleranze ammissibili per il tenore dichiarato di composti inibitori |
 |---|---|
@@ -2119,13 +2119,13 @@ Allegato 5
 
 <sup>I</sup>
 
-L’ordinanza del 10 gennaio 2001[^54] sui concimi è abrogata.
+L’ordinanza del 10 gennaio 2001[^55] sui concimi è abrogata.
 
 II
 
 I seguenti atti normativi sono modificati come segue:
 
-...[^55]
+...[^56]
 
 [^1]: RS 910.1
 [^2]: RS 814.01
@@ -2154,31 +2154,32 @@ I seguenti atti normativi sono modificati come segue:
 [^25]: RS 919.117.71
 [^26]: Introdotto dall’all n. 2 dell’O del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 655).
 [^27]: RS 910.13
-[^28]: La direttiva è disponibile sul sito Internet www.blw.admin.ch/it/concimi.
+[^28]: La direttiva è disponibile sul sito Internet www.blw.admin.ch/it/concimi .
 [^29]: Cfr. nota a piè di pagina relativa all’art. 2 cpv. 2.
 [^30]: Regolamento (CE) n. 765/2008 del Parlamento europeo e del Consiglio del 9 luglio 2008 che pone norme in materia di accreditamento e vigilanza del mercato per quanto riguarda la commercializzazione dei prodotti e che abroga il regolamento (CEE) n. 339/93 del Consiglio, versione della GU L 218 del 13.8.2008, pag. 30.
 [^31]: Cfr. nota a piè di pagina relativa all’art. 2 cpv. 2.
 [^32]: RS 813.11
 [^33]: RS 813.11
-[^34]: RS 431.012.1
-[^35]: RS 814.81
-[^36]: RS 172.010
-[^37]: RS 813.11
-[^38]: RS 814.911
-[^39]: RS 910.11
-[^40]: Cfr. nota a piè di pagina relativa all’art. 2 cpv. 2.
-[^41]: RS 813.11
-[^42]: Cfr. nota a piè di pagina relativa all’art. 2 cpv. 2.
-[^43]: RS 919.117.71
-[^44]: Cfr. nota a piè di pagina relativa all’art. 2 cpv. 2.
-[^45]: RS 814.81
-[^46]: Cfr. nota a piè di pagina relativa all’art. 20 cpv. 1 lett. c n. 2.
-[^47]: RS 813.11
-[^48]: RS 916.441.22
-[^49]: Regolamento (CE) n. 1069/2009 del Parlamento europeo e del Consiglio del 21 ottobre 2009 recante norme sanitarie relative ai sottoprodotti di origine animale e ai prodotti derivati non destinati al consumo umano e che abroga il regolamento (CE) n. 1774/2002 (regolamento sui sottoprodotti di origine animale), GU L 300 del 14.11.2009, pag. 1; modificato da ultimo dal regolamento (UE) 2019/1009 del 5.6.2019, GU L 170 del 25.6.2019, pag. 1.
-[^50]: Regolamento (CE) n. 1272/2008 del Parlamento europeo e del Consiglio del 16 dicembre 2008 relativo alla classificazione, all’etichettatura e all’imballaggio delle sostanze e delle miscele che modifica e abroga le direttive 67/548/CEE e 1999/45/CE e che reca modifica al regolamento (CE) n. 1907/2006, versione della GU L 353 del 31.12.2008, pag. 1, modificata da ultimo dal regolamento delegato (UE) 2022/692, GU L 129 del 3.5.2022, p. 1.
-[^51]: RS 919.117.71
-[^52]: RS 814.81
-[^53]: Cfr. nota a piè di pagina relativa all’art. 2 cpv. 2.
-[^54]: [RU 2001 522; 2003 940 all. n. 3, 4793 cifra I n. 7, 4923; 2005 2695 cifra II n. 18; 2007 6295; 2008 4377 all. 5 n. 12; 2010 2631 all. n. 3; 2011 2403, 2699 all. 8 cifra II n. 3; 2013 3971; 2015 1903 all. 6 n. 7; 2016 277 all. n. 8; 2018 4205; 2020 5125 all. n. 4; 2021 686; 2022 265 all. n. 2]
-[^55]: Le mod. possono essere consultate alla RU 2023 711.
+[^34]: RS 431.011
+[^35]: Nuovo testo giusta l’all. 3 n. 25 dell’O del 30 apr. 2025 sulla statististica federale, in vigore dal 1° giu. 2025 (RU 2025 318).
+[^36]: RS 814.81
+[^37]: RS 172.010
+[^38]: RS 813.11
+[^39]: RS 814.911
+[^40]: RS 910.11
+[^41]: Cfr. nota a piè di pagina relativa all’art. 2 cpv. 2.
+[^42]: RS 813.11
+[^43]: Cfr. nota a piè di pagina relativa all’art. 2 cpv. 2.
+[^44]: RS 919.117.71
+[^45]: Cfr. nota a piè di pagina relativa all’art. 2 cpv. 2.
+[^46]: RS 814.81
+[^47]: Cfr. nota a piè di pagina relativa all’art. 20 cpv. 1 lett. c n. 2.
+[^48]: RS 813.11
+[^49]: RS 916.441.22
+[^50]: Regolamento (CE) n. 1069/2009 del Parlamento europeo e del Consiglio del 21 ottobre 2009 recante norme sanitarie relative ai sottoprodotti di origine animale e ai prodotti derivati non destinati al consumo umano e che abroga il regolamento (CE) n. 1774/2002 (regolamento sui sottoprodotti di origine animale), GU L 300 del 14.11.2009, pag. 1; modificato da ultimo dal regolamento (UE) 2019/1009 del 5.6.2019, GU L 170 del 25.6.2019, pag. 1.
+[^51]: Regolamento (CE) n. 1272/2008 del Parlamento europeo e del Consiglio del 16 dicembre 2008 relativo alla classificazione, all’etichettatura e all’imballaggio delle sostanze e delle miscele che modifica e abroga le direttive 67/548/CEE e 1999/45/CE e che reca modifica al regolamento (CE) n. 1907/2006, versione della GU L 353 del 31.12.2008, pag. 1, modificata da ultimo dal regolamento delegato (UE) 2022/692, GU L 129 del 3.5.2022, p. 1.
+[^52]: RS 919.117.71
+[^53]: RS 814.81
+[^54]: Cfr. nota a piè di pagina relativa all’art. 2 cpv. 2.
+[^55]: [RU 2001 522; 2003 940 all. n. 3, 4793 cifra I n. 7, 4923; 2005 2695 cifra II n. 18; 2007 6295; 2008 4377 all. 5 n. 12; 2010 2631 all. n. 3; 2011 2403, 2699 all. 8 cifra II n. 3; 2013 3971; 2015 1903 all. 6 n. 7; 2016 277 all. n. 8; 2018 4205; 2020 5125 all. n. 4; 2021 686; 2022 265 all. n. 2]
+[^56]: Le mod. possono essere consultate alla RU 2023 711.

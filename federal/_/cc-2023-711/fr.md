@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2023/711"
 title: "Ordonnance du 1er novembre 2023 sur la mise en circulation des engrais (Ordonnance sur les engrais, OEng)"
 short: "OEng"
 lang: "fr"
-version: "2025-02-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/711/20250207/fr/xml/fedlex-data-admin-ch-eli-cc-2023-711-20250207-fr-xml.xml"
+version: "2025-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/711/20250601/fr/xml/fedlex-data-admin-ch-eli-cc-2023-711-20250601-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance <br>sur la mise en circulation des engrais
 
 (Ordonnance sur les engrais, OEng)
 
-du 1<sup>er</sup> novembre 2023 (État le 7 février 2025)
+du 1<sup>er</sup> novembre 2023 (État le 1<sup>er</sup> juin 2025)
 
 Le Conseil fédéral suisse,
 
@@ -490,7 +490,7 @@ Toutes les allégations publicitaires doivent se justifier sur le plan technique
 
 <sup>1</sup> Les entreprises et les personnes qui fabriquent ou mettent en circulation des engrais sont tenues de fournir sur demande à l’OFAG des renseignements sur les produits et les quantités commercialisés.
 
-<sup>2</sup> La statistique de commercialisation est régie par les dispositions de l’ordonnance du 30 juin 1993 sur les relevés statistiques[^35].
+<sup>2</sup> La statistique de commercialisation est régie par les dispositions de l’ordonnance du 30 avril 2025 sur la statistique fédérale[^35].[^36]
 
 # Chapitre 6 Exécution et contrôle
 
@@ -516,18 +516,18 @@ L’OFAG peut:
 - b. déterminer la PFC à laquelle appartiennent les engrais;
 - c. établir et publier des méthodes pour le prélèvement, la préparation et l’analyse des échantillons, ainsi que pour le calcul et l’évaluation des résultats;
 - d. reconnaître et conseiller les laboratoires qui analysent les engrais;
-- e. fournir la documentation nécessaire aux conseils techniques au sens de l’art. 20 ORRChim[^36] concernant l’utilisation des engrais;
+- e. fournir la documentation nécessaire aux conseils techniques au sens de l’art. 20 ORRChim[^37] concernant l’utilisation des engrais;
 - f. publier des informations sur les engrais enregistrés et autorisés.
 
 <sup>2</sup> L’OFAG et les laboratoires reconnus au sens de l’al. 1, let. d, peuvent prélever à tout moment des échantillons auprès des fabricants d’engrais, notamment dans les installations de compostage ou de méthanisation, et sur les lieux d’épandage.
 
 ###### Art. 38 Collaboration entre autorités
 
-<sup>1</sup> L’OFAG consulte les autorités fédérales dont les domaines de compétence sont touchés. Cette collaboration est régie par les art. 62*a* et 62*b* de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration[^37].
+<sup>1</sup> L’OFAG consulte les autorités fédérales dont les domaines de compétence sont touchés. Cette collaboration est régie par les art. 62*a* et 62*b* de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration[^38].
 
-<sup>2</sup> L’OFAG ainsi que l’organe de réception des notifications, les organes d’évaluation et les autorités cantonales d’exécution au sens de l’OChim[^38] se mettent mutuellement à disposition, dans la mesure où cela est nécessaire à l’accomplissement de leurs tâches, les données qu’ils ont recueillies dans le cadre de la présente ordonnance, de l’OChim ou d’autres actes législatifs régissant la protection de l’être humain ou de l’environnement contre des substances, des préparations et des objets. Pour ce faire, des systèmes automatisés d’appel de données peuvent être mis en place.
+<sup>2</sup> L’OFAG ainsi que l’organe de réception des notifications, les organes d’évaluation et les autorités cantonales d’exécution au sens de l’OChim[^39] se mettent mutuellement à disposition, dans la mesure où cela est nécessaire à l’accomplissement de leurs tâches, les données qu’ils ont recueillies dans le cadre de la présente ordonnance, de l’OChim ou d’autres actes législatifs régissant la protection de l’être humain ou de l’environnement contre des substances, des préparations et des objets. Pour ce faire, des systèmes automatisés d’appel de données peuvent être mis en place.
 
-<sup>3</sup> S’agissant des engrais qui consistent en des organismes génétiquement modifiés ou pathogènes ou qui contiennent de tels organismes, l’OFAG dirige et coordonne la procédure, en tenant compte de l’ODE[^39].
+<sup>3</sup> S’agissant des engrais qui consistent en des organismes génétiquement modifiés ou pathogènes ou qui contiennent de tels organismes, l’OFAG dirige et coordonne la procédure, en tenant compte de l’ODE[^40].
 
 ###### Art. 39 Contrôles par l’Office fédéral de la douane et de la sécurité des frontières
 
@@ -541,7 +541,7 @@ L’OFAG peut:
 
 ###### Art. 40 Émoluments
 
-Les émoluments perçus pour les actes administratifs relevant de la présente ordonnance et le mode de calcul sont régis par l’ordonnance du 16 juin 2006 relative aux émoluments perçus par l’Office fédéral de l’agriculture[^40].
+Les émoluments perçus pour les actes administratifs relevant de la présente ordonnance et le mode de calcul sont régis par l’ordonnance du 16 juin 2006 relative aux émoluments perçus par l’Office fédéral de l’agriculture[^41].
 
 ## Section 2 Prélèvement d’échantillons et analyses
 
@@ -549,7 +549,7 @@ Les émoluments perçus pour les actes administratifs relevant de la présente o
 
 <sup>1</sup> Les prescriptions relatives au prélèvement d’échantillons et aux analyses pour les engrais de ferme PFC 100 et les engrais de recyclage PFC 101 se fondent sur les méthodes de référence d’Agroscope. D’autres prescriptions relatives au prélèvement d’échantillons et aux analyses peuvent également être appliquées, si elles donnent des résultats équivalents.
 
-<sup>2</sup> Pour tous les autres engrais, les prescriptions relatives au prélèvement d’échantillons et aux analyses s’alignent sur le règlement (UE) 2019/1009[^41]. Les méthodes de référence d’Agroscope peuvent aussi être utilisées. D’autres prescriptions relatives au prélèvement d’échantillons et aux analyses peuvent également être appliquées, si elles donnent des résultats équivalents.
+<sup>2</sup> Pour tous les autres engrais, les prescriptions relatives au prélèvement d’échantillons et aux analyses s’alignent sur le règlement (UE) 2019/1009[^42]. Les méthodes de référence d’Agroscope peuvent aussi être utilisées. D’autres prescriptions relatives au prélèvement d’échantillons et aux analyses peuvent également être appliquées, si elles donnent des résultats équivalents.
 
 ## Section 3 Tolérances et restrictions
 
@@ -575,7 +575,7 @@ L’abrogation et la modification d’autres actes sont réglées dans l’annex
 
 <sup>4</sup>
 
-L’identifiant unique de formulation (UFI) au sens de l’art. 15*a* OChim[^42] doit être transmis à l’OFAG le 31 décembre 2025 au plus tard pour les engrais ci-après qui ne disposaient pas d’un UFI avant le 1<sup>er</sup> janvier 2022:
+L’identifiant unique de formulation (UFI) au sens de l’art. 15*a* OChim[^43] doit être transmis à l’OFAG le 31 décembre 2025 au plus tard pour les engrais ci-après qui ne disposaient pas d’un UFI avant le 1<sup>er</sup> janvier 2022:
 
 - a. les engrais destinés aux utilisateurs professionnels;
 - b. les engrais destinés aux utilisateurs privés et mis sur le marché avant le 1<sup>er</sup> janvier 2022.
@@ -590,7 +590,7 @@ Annexe 1
 
 # Catégories fonctionnelles de produits (PFC)
 
-Les PFC 1 à 7 correspondent à celles définies dans l’annexe I du règlement (UE) 2019/1009[^43]. Les PFC à partir du ch. 100 sont propres à la législation suisse sur les engrais.
+Les PFC 1 à 7 correspondent à celles définies dans l’annexe I du règlement (UE) 2019/1009[^44]. Les PFC à partir du ch. 100 sont propres à la législation suisse sur les engrais.
 
 ## 1 Désignation des PFC
 
@@ -1251,7 +1251,7 @@ M = la valeur maximale du nombre de bactéries, exprimée en UFC
 - d. Carbone organique (C<sub>org</sub>), et
 - e. Matière sèche (MS).
 
-<sup>3</sup> Les livraisons des engrais de ferme sont régies par l’art. 29. Sauf s’ils sont remis en sac, ils ne doivent pas être enregistré dans le registre des produits, mais conformément à l’OSIAgr[^44].
+<sup>3</sup> Les livraisons des engrais de ferme sont régies par l’art. 29. Sauf s’ils sont remis en sac, ils ne doivent pas être enregistré dans le registre des produits, mais conformément à l’OSIAgr[^45].
 
 ### PFC 101: Engrais de recyclage
 
@@ -1321,9 +1321,9 @@ Annexe 2
 
 # Catégories de matières constitutives (CMC)
 
-<sup>1</sup> Les CMC 1 à 15 correspondent à celles définies dans l’annexe II du règlement (UE) 2019/1009[^45]. La CMC 100 est propre à la législation suisse sur les engrais.
+<sup>1</sup> Les CMC 1 à 15 correspondent à celles définies dans l’annexe II du règlement (UE) 2019/1009[^46]. La CMC 100 est propre à la législation suisse sur les engrais.
 
-<sup>2</sup> Les matières constitutives, et les intrants utilisés pour les produire, ne contiennent aucune des substances pour lesquelles des valeurs maximales sont indiquées à l’annexe 2.6 ORRChim[^46] en quantité susceptible de compromettre la conformité de l’engrais avec les exigences concernant la qualité.
+<sup>2</sup> Les matières constitutives, et les intrants utilisés pour les produire, ne contiennent aucune des substances pour lesquelles des valeurs maximales sont indiquées à l’annexe 2.6 ORRChim[^47] en quantité susceptible de compromettre la conformité de l’engrais avec les exigences concernant la qualité.
 
 ## 1 Désignation des CMC
 
@@ -1347,7 +1347,7 @@ CMC 9: Polymères autres que des polymères nutritifs
 
 CMC 10: Produits dérivés provenant de sous-produits animaux
 
-CMC 11: Sous-produit au sens de la directive 2008/98/CE[^47]
+CMC 11: Sous-produit au sens de la directive 2008/98/CE[^48]
 
 CMC 12: Sels de phosphate précipités et leurs dérivés
 
@@ -1365,7 +1365,7 @@ CMC 100: Engrais de ferme
 
 <sup>1</sup> Les substances et mélanges à base de matières vierges contenus dans un engrais doivent respecter les prescriptions définies à l’annexe II, partie II, CMC 1, du règlement (UE) 2019/1009.
 
-<sup>2</sup> La substance ne remplissant pas les exigences visées à l’annexe II, partie II, CMC 1, point 2, du règlement (UE) n° 2019/1009 doit être notifiée conformément à l’art. 24 OChim[^48].
+<sup>2</sup> La substance ne remplissant pas les exigences visées à l’annexe II, partie II, CMC 1, point 2, du règlement (UE) n° 2019/1009 doit être notifiée conformément à l’art. 24 OChim[^49].
 
 ### CMC 2: Végétaux, parties de végétaux ou extraits de végétaux
 
@@ -1378,7 +1378,7 @@ CMC 100: Engrais de ferme
 Un engrais peut contenir du compost qui respecte les prescriptions définies à l’annexe II, partie II, CMC 3, du règlement (UE) 2019/1009, ainsi que les conditions ci-dessous:
 
 - a. le compost a été produit à partir de matières qui se prêtent au processus de compostage n’influant pas négativement sur le produit final;
-- b. lorsque des sous-produits animaux sont transformés, les prescriptions de l’ordonnance du 25 mai 2011 concernant les sous-produits animaux (OSPA)[^49] sont respectées. Si le sous-produits animal transformé n’a pas atteint le point final de la chaîne de production, l’engrais est soumis au régime de l’autorisation;
+- b. lorsque des sous-produits animaux sont transformés, les prescriptions de l’ordonnance du 25 mai 2011 concernant les sous-produits animaux (OSPA)[^50] sont respectées. Si le sous-produits animal transformé n’a pas atteint le point final de la chaîne de production, l’engrais est soumis au régime de l’autorisation;
 - c. le compost respecte les normes de qualité définies pour les engrais de recyclage à l’annexe 2.6 ORRChim;
 - d. le processus de compostage a été mené de façon à garantir l’innocuité hygiénique de toutes ses parties;
 - e. aucun des intrants n’est reconnaissable à l’œil nu ou perceptible à l’odeur, à l’exception du bois et des coquilles de noix;
@@ -1429,7 +1429,7 @@ Un engrais peut contenir des microorganismes s’il est mis en circulation en ta
 
 ### CMC 10: Produits dérivés provenant de sous-produits animaux
 
-<sup>1</sup> Un engrais constitué en tout ou en partie de produits dérivés provenant de sous-produits animaux ayant atteint le point final de la chaîne de fabrication au sens de l’OSPA ou du règlement (CE) n<sup>o</sup> 1069/2009[^50] est soumis à enregistrement.
+<sup>1</sup> Un engrais constitué en tout ou en partie de produits dérivés provenant de sous-produits animaux ayant atteint le point final de la chaîne de fabrication au sens de l’OSPA ou du règlement (CE) n<sup>o</sup> 1069/2009[^51] est soumis à enregistrement.
 
 <sup>2</sup> Un engrais constitué en tout ou en partie d’un produit dérivé provenant de sous-produits animaux n’ayant pas atteint le point final de la chaîne de fabrication au sens de l’OSPA ou du règlement (CE) n<sup>o</sup> 1069/2009 est soumis à autorisation. Les prescriptions de l’OSPA s’appliquent.
 
@@ -1502,7 +1502,7 @@ Annexe 3
 - e. pour les produits contenant un polymère selon l’annexe 2, ch. 2, CMC 9, la période suivant l’application pendant laquelle la libération d’éléments nutritifs est contrôlée ou la capacité de rétention d’eau augmentée («durée d’action»), qui ne doit pas être supérieure à la période entre deux applications, conformément aux instructions relatives à l’usage prévu visées à la let. d;
 - f. les conditions de stockage recommandées;
 - g. toutes les informations pertinentes concernant les mesures recommandées pour maîtriser les risques pour la santé de l’être humain, des animaux et des plantes, la sécurité ou l’environnement, et
-- h. une liste de tous les matériaux de base qui constituent plus de 5 % du poids, du volume ou – dans le cas de produits sous forme liquide – de la matière sèche du produit, par ordre de grandeur décroissant, y compris la dénomination des CMC concernées, conformément à l’annexe 2, ch. 1. Si le composant est une substance ou une préparation, celle-ci doit être identifiée selon l’art. 18 du règlement (CE) n<sup>o</sup> 1272/2008[^51]. Les substances présentes à l’état naturel peuvent être indiquées par leur désignation minérale.
+- h. une liste de tous les matériaux de base qui constituent plus de 5 % du poids, du volume ou – dans le cas de produits sous forme liquide – de la matière sèche du produit, par ordre de grandeur décroissant, y compris la dénomination des CMC concernées, conformément à l’annexe 2, ch. 1. Si le composant est une substance ou une préparation, celle-ci doit être identifiée selon l’art. 18 du règlement (CE) n<sup>o</sup> 1272/2008[^52]. Les substances présentes à l’état naturel peuvent être indiquées par leur désignation minérale.
 
 <sup>2</sup> Les indications doivent satisfaire aux conditions suivantes:
 
@@ -1519,7 +1519,7 @@ Annexe 3
 
 <sup>6</sup> Si les informations prescrites selon la présente annexe se réfèrent au carbone organique (C<sub>org</sub>), les informations peuvent se rapporter à la matière organique au lieu du carbone organique (C<sub>org</sub>) ou en plus de celui-ci, en appliquant le facteur de conversion suivant: carbone organique C<sub>org</sub> = matière organique × 0,56.
 
-<sup>7</sup> Si l’engrais est un support de culture tel que défini à l’annexe I, partie II, PFC 4, ch. 2bis, du règlement (UE) 2019/1009[^52] ou s’il contient un polymère utilisé pour incorporer des matières dans le produit, tel que défini à l’annexe II, partie II, CMC 9, ch. 1, let. c, du règlement (UE) 2019/1009, il convient d’informer l’utilisateur qu’il doit éviter que le produit entre en contact avec le sol au moment de l’utilisation et veiller, en coopération avec le fabricant, à ce que le produit soit éliminé de manière appropriée lorsque son utilisation est terminée.
+<sup>7</sup> Si l’engrais est un support de culture tel que défini à l’annexe I, partie II, PFC 4, ch. 2bis, du règlement (UE) 2019/1009[^53] ou s’il contient un polymère utilisé pour incorporer des matières dans le produit, tel que défini à l’annexe II, partie II, CMC 9, ch. 1, let. c, du règlement (UE) 2019/1009, il convient d’informer l’utilisateur qu’il doit éviter que le produit entre en contact avec le sol au moment de l’utilisation et veiller, en coopération avec le fabricant, à ce que le produit soit éliminé de manière appropriée lorsque son utilisation est terminée.
 
 <sup>8</sup> Si un engrais contient des coques de cacao, la mention suivante doit figurer sur l’étiquette: «Toxique pour les chiens et les chats».
 
@@ -1939,7 +1939,7 @@ Les informations suivantes doivent être fournies:
 - c. conductivité électrique;
 - d. quantité.
 
-<sup>3</sup>Les prescriptions en matière d’étiquetage des al. 1 et 2 ne s’appliquent pas aux engrais de ferme provenant d’une exploitation pratiquant l’élevage d’animaux et qui sont remis directement aux utilisateurs finaux professionnels selon l’OSIAgr[^53]. Les données de base pour la fumure éditées par Agroscope font office de mode d’emploi.
+<sup>3</sup>Les prescriptions en matière d’étiquetage des al. 1 et 2 ne s’appliquent pas aux engrais de ferme provenant d’une exploitation pratiquant l’élevage d’animaux et qui sont remis directement aux utilisateurs finaux professionnels selon l’OSIAgr[^54]. Les données de base pour la fumure éditées par Agroscope font office de mode d’emploi.
 
 <sup>4</sup> Lors de la remise d’engrais de ferme en sacs, le mode d’emploi doit prendre en considération les recommandations de fumure applicables aux acheteurs concernés.
 
@@ -1954,7 +1954,7 @@ Les informations suivantes doivent être fournies:
 
 <sup>2</sup> Si le compost ou les digestats sont remis en sacs, le poids et les indications requises à l’al. 1 doivent figurer sur les sacs. L’inscription sur les sacs est considérée comme le bulletin de livraison.
 
-<sup>3</sup> Lors de la remise de compost et de digestats, les instructions concernant l’usage prévu doivent respecter la quantité autorisée conformément à l’ORRChim[^54].
+<sup>3</sup> Lors de la remise de compost et de digestats, les instructions concernant l’usage prévu doivent respecter la quantité autorisée conformément à l’ORRChim[^55].
 
 ### PFC 103: Autres engrais
 
@@ -1976,7 +1976,7 @@ Annexe 4
 
 ## PFC 1: Engrais
 
-Les tolérances ci-après s’appliquent aux engrais contenant des inhibiteurs de nitrification, des inhibiteurs de dénitrification ou des inhibiteurs d’uréase tels qu’ils sont décrits à l’annexe II, partie II, CMC 1, du règlement (UE) 2019/1009[^55]:
+Les tolérances ci-après s’appliquent aux engrais contenant des inhibiteurs de nitrification, des inhibiteurs de dénitrification ou des inhibiteurs d’uréase tels qu’ils sont décrits à l’annexe II, partie II, CMC 1, du règlement (UE) 2019/1009[^56]:
 
 | Inhibiteurs | Tolérances admissibles pour la teneur déclarée en inhibiteurs |
 |---|---|
@@ -2120,13 +2120,13 @@ Annexe 5
 
 I
 
-L’ordonnance du 10 janvier 2001 sur les engrais[^56] est abrogée.
+L’ordonnance du 10 janvier 2001 sur les engrais[^57] est abrogée.
 
 II
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-…[^57]
+…[^58]
 
 [^1]: RS 910.1
 [^2]: RS 814.01
@@ -2156,32 +2156,33 @@ Les actes mentionnés ci-après sont modifiés comme suit:
 [^26]: RS 919.117.71
 [^27]: Introduit par l’annexe ch. 2 de l’O du 6 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 655).
 [^28]: RS 910.13
-[^29]: La directive peut être consultée à l’adresse suivante sous www.blw.admin.ch/fr/engrais.
+[^29]: La directive peut être consultée à l’adresse suivante sous www.blw.admin.ch/fr/engrais .
 [^30]: Cf. note de bas de page relative à l’art. 2, al. 2.
 [^31]: Règlement (CE) no 765/2008 du Parlement européen et du Conseil du 9 juillet 2008 fixant les prescriptions relatives à l’accréditation et à la surveillance du marché pour la commercialisation des produits et abrogeant le règlement (CEE) no 339/93 du Conseil, version du JO L 218 du 13.8.2008 p. 30.
 [^32]: Cf. note de bas de page relative à l’art. 2, al. 2.
 [^33]: RS 813.11
 [^34]: RS 813.11
-[^35]: RS 431.012.1
-[^36]: RS 814.81
-[^37]: RS 172.010
-[^38]: RS 813.11
-[^39]: RS 814.911
-[^40]: RS 910.11
-[^41]: Cf. note de bas de page relative à l’art. 2, al. 2.
-[^42]: RS 813.11
-[^43]: Cf. note de bas de page relative à l’art. 2, al. 2.
-[^44]: RS 919.117.71
-[^45]: Cf, note de bas de page relative à l’art. 2, al. 2.
-[^46]: RS 814.81
-[^47]: Cf. note de bas de page relative à l’art. 20, al. 1, let. c, ch. 2.
-[^48]: RS 813.11
-[^49]: RS 916.441.22
-[^50]: Règlement (CE) no 1069/2009 du Parlement européen et du Conseil du 21 octobre 2009 établissant des règles sanitaires applicables aux sous-produits animaux et produits dérivés non destinés à la consommation humaine et abrogeant le règlement (CE) no 1774/2002 (règlement relatif aux sous-produits animaux), JO L 300 du 14.11.2009, p. 1; modifié en dernier lieu par le règlement (UE) 2019/1009 JO L 170 du 25.6.2019, p. 1.
-[^51]: Règlement (CE) n° 1272/2008 du Parlement européen et du Conseil du 16 décembre 2008 relatif à la classification, à l’étiquetage et à l’emballage des substances et des mélanges, modifiant et abrogeant les directives 67/548/CEE et 1999/45/CE et modifiant le règlement (CE) n° 1907/2006, version du JO L 353 du 31.12.2008, p. 1; modifié en dernier lieu par le règlement délégué (UE) n° 2022/692, JO L 129 du 3.5.2022, p. 1.
-[^52]: Cf. note de bas de page relative à l’art. 2, al. 2.
-[^53]: RS 919.117.71
-[^54]: RS 814.81
-[^55]: Cf. note de bas de page relative à l’art. 2, al. 2.
-[^56]: [RO 2001 522; 2003 940 annexe ch. 3, 4793 ch. I 7, 4923; 2005 2695 ch. II 18; 2007 6295; 2008 4377 annexe 5 ch. 12; 2010 2631 annexe ch. 3; 2011 2403, 2699 annexe 8 ch. II 3; 2013 3971; 2015 1903 annexe 6 ch. 7; 2016 277 annexe ch. 8; 2018 4205; 2020 5125 annexe ch. 4; 2021 686; 2022 265 annexe ch. 2]
-[^57]: Les mod. peuvent être consultées au RO 2023 711.
+[^35]: RS 431.011
+[^36]: Nouvelle teneur selon l’annexe 3 ch. 25 de l’O du 30 avr. 2025 sur la statistique fédérale, en vigueur depuis le 1er juin 2025 (RO 2025 318).
+[^37]: RS 814.81
+[^38]: RS 172.010
+[^39]: RS 813.11
+[^40]: RS 814.911
+[^41]: RS 910.11
+[^42]: Cf. note de bas de page relative à l’art. 2, al. 2.
+[^43]: RS 813.11
+[^44]: Cf. note de bas de page relative à l’art. 2, al. 2.
+[^45]: RS 919.117.71
+[^46]: Cf, note de bas de page relative à l’art. 2, al. 2.
+[^47]: RS 814.81
+[^48]: Cf. note de bas de page relative à l’art. 20, al. 1, let. c, ch. 2.
+[^49]: RS 813.11
+[^50]: RS 916.441.22
+[^51]: Règlement (CE) no 1069/2009 du Parlement européen et du Conseil du 21 octobre 2009 établissant des règles sanitaires applicables aux sous-produits animaux et produits dérivés non destinés à la consommation humaine et abrogeant le règlement (CE) no 1774/2002 (règlement relatif aux sous-produits animaux), JO L 300 du 14.11.2009, p. 1; modifié en dernier lieu par le règlement (UE) 2019/1009 JO L 170 du 25.6.2019, p. 1.
+[^52]: Règlement (CE) n° 1272/2008 du Parlement européen et du Conseil du 16 décembre 2008 relatif à la classification, à l’étiquetage et à l’emballage des substances et des mélanges, modifiant et abrogeant les directives 67/548/CEE et 1999/45/CE et modifiant le règlement (CE) n° 1907/2006, version du JO L 353 du 31.12.2008, p. 1; modifié en dernier lieu par le règlement délégué (UE) n° 2022/692, JO L 129 du 3.5.2022, p. 1.
+[^53]: Cf. note de bas de page relative à l’art. 2, al. 2.
+[^54]: RS 919.117.71
+[^55]: RS 814.81
+[^56]: Cf. note de bas de page relative à l’art. 2, al. 2.
+[^57]: [RO 2001 522; 2003 940 annexe ch. 3, 4793 ch. I 7, 4923; 2005 2695 ch. II 18; 2007 6295; 2008 4377 annexe 5 ch. 12; 2010 2631 annexe ch. 3; 2011 2403, 2699 annexe 8 ch. II 3; 2013 3971; 2015 1903 annexe 6 ch. 7; 2016 277 annexe ch. 8; 2018 4205; 2020 5125 annexe ch. 4; 2021 686; 2022 265 annexe ch. 2]
+[^58]: Les mod. peuvent être consultées au RO 2023 711.
