@@ -4,8 +4,8 @@ sr: "919.118"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/58"
 title: "Ordonnance du 7 décembre 1998 sur l'évaluation de la durabilité de l'agriculture"
 lang: "fr"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/58/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-1999-58-20250101-fr-xml-2.xml"
+version: "2025-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/58/20250601/fr/xml/fedlex-data-admin-ch-eli-cc-1999-58-20250601-fr-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance<br>sur l’évaluation de la durabilité de l’agriculture
 
-du 7 décembre 1998 (État le 1<sup>er</sup> janvier 2025)
+du 7 décembre 1998 (État le 1<sup>er</sup> juin 2025)
 
 Le Conseil fédéral suisse,
 
@@ -72,7 +72,7 @@ L’OFAG[^8] analyse l’évolution économique du secteur agricole en se basant
 
 ###### Art. 4[^9] Examen de la situation économique à l’échelon de l’exploitation
 
-<sup>1</sup> L’OFAG utilise les données du dépouillement centralisé des données comptables pour examiner la situation économique à l’échelon de l’exploitation.
+<sup>1</sup> L’OFAG analyse les résultats des exploitations de référence sur la base des données collectées dans le cadre du dépouillement centralisé de données comptables visé à l’annexe 2, ch. 09.41, de l’ordonnance du 30 avril 2025 sur la statistique fédérale[^10].[^11]
 
 <sup>2</sup> À cet effet, il compare le revenu du travail paysan au salaire comparable et examine l’évolution et la dispersion des indicateurs de productivité et de viabilité des exploitations agricoles.
 
@@ -94,9 +94,9 @@ L’OFAG[^8] analyse l’évolution économique du secteur agricole en se basant
 
 <sup>1</sup> L’OFAG évalue la situation économique de l’agriculture selon les régions.
 
-<sup>2</sup> Les régions retenues correspondent aux zones définies dans l’ordonnance du 7 décembre 1998 sur les zones agricoles[^10] ou à un groupement de ces dernières.
+<sup>2</sup> Les régions retenues correspondent aux zones définies dans l’ordonnance du 7 décembre 1998 sur les zones agricoles[^12] ou à un groupement de ces dernières.
 
-###### Art. 7a[^11] Données pour le dépouillement centralisé des données comptables
+###### Art. 7a[^13] Données pour le dépouillement centralisé des données comptables
 
 <sup>1</sup> En vue du monitoring de la situation du revenu dans l’agriculture à l’échelon de l’exploitation, Agroscope sélectionne chaque année de manière aléatoire un échantillon représentatif d’exploitations agricoles (échantillon Situation du revenu).
 
@@ -104,7 +104,7 @@ L’OFAG[^8] analyse l’évolution économique du secteur agricole en se basant
 
 <sup>3</sup> En vue de l’évaluation de la rentabilité des différentes branches de production, Agroscope sélectionne chaque année un échantillon d’exploitations agricoles (échantillon Gestion de l’exploitation).
 
-###### Art. 7b[^12] Appariement et transmission des données comptables des exploitations individuelles
+###### Art. 7b[^14] Appariement et transmission des données comptables des exploitations individuelles
 
 <sup>1</sup> Agroscope informe les exploitants que leur exploitation a été sélectionnée pour la livraison de données. Si l’exploitant consent à la livraison des données, celles-ci sont transmises à Agroscope sous forme pseudonymisée en vue du dépouillement.
 
@@ -142,7 +142,7 @@ L’OFAG se base pour l’évaluation écologique notamment sur les indicateurs 
 
 <sup>2</sup> Il élabore les indicateurs avec le concours des autres organes fédéraux, des milieux intéressés et d’autres institutions.
 
-###### Art. 9a[^13] Données pour le monitoring agro-environnemental à l’échelon de la région et de l’exploitation
+###### Art. 9a[^15] Données pour le monitoring agro-environnemental à l’échelon de la région et de l’exploitation
 
 <sup>1</sup> Agroscope réalise un monitoring agro-environnemental à l’échelon de la région et de l’exploitation. Il utilise à cet effet les données disponibles, ainsi que des données tirées d’enquêtes et de systèmes d’information de gestion agricole.
 
@@ -173,18 +173,18 @@ Les livraisons de données sont indemnisées comme suit:
 
 <sup>2</sup> Il observe et analyse l’évolution d’indicateurs relatifs aux critères sociaux.
 
-# Section 3a[^14] Pertes d’éléments fertilisants dans l’agriculture et risques liés à l’utilisation de produits phytosanitaires
+# Section 3a[^16] Pertes d’éléments fertilisants dans l’agriculture et risques liés à l’utilisation de produits phytosanitaires
 
 ###### Art. 10a Objectif de réduction des pertes d’azote et de phosphore
 
 D’ici à 2030, les pertes doivent être réduites comme suit par rapport à la valeur moyenne des années 2014 à 2016:
 
-- a.[^15] au moins 15 % pour l’azote;
+- a.[^17] au moins 15 % pour l’azote;
 - b. au moins 20 % pour le phosphore.
 
 ###### Art. 10b Méthode de calcul des pertes d’azote et de phosphore
 
-Les pertes d’azote et de phosphore visées à l’art. 10*a* sont calculées à l’aide d’une méthode nationale basée sur le bilan des intrants et des extrants pour l’agriculture suisse. La méthode déterminante est décrite dans la publication «Bilan de fumure de l’agriculture suisse pour les années 1975 à 2018»[^16].
+Les pertes d’azote et de phosphore visées à l’art. 10*a* sont calculées à l’aide d’une méthode nationale basée sur le bilan des intrants et des extrants pour l’agriculture suisse. La méthode déterminante est décrite dans la publication «Bilan de fumure de l’agriculture suisse pour les années 1975 à 2018»[^18].
 
 ###### Art. 10c Méthode de calcul des risques liés à l’utilisation de produits phytosanitaires
 
@@ -228,10 +228,12 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 1999.
 [^7]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 663).
 [^8]: Nouvelle expression selon le ch. I de l’O du 6 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 663). Il a été tenu compte de cette mod. dans tout le texte.
 [^9]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 663).
-[^10]: RS 912.1
-[^11]: Introduit par le ch. I de l’O du 6 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 663).
-[^12]: Introduit par le ch. I de l’O du 6 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 663).
+[^10]: RS 431.011
+[^11]: Nouvelle teneur selon l’annexe 3 ch. 26 de l’O du 30 avr. 2025 sur la statistique fédérale, en vigueur depuis le 1er juin 2025 (RO 2025 318).
+[^12]: RS 912.1
 [^13]: Introduit par le ch. I de l’O du 6 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 663).
-[^14]: Introduite par le ch. I de l’O du 13 avr. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 266).
-[^15]: Nouvelle teneur selon le ch. I de l’O du 1er nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 707).
-[^16]: Agroscope (2020): Bilan de fumure de l’agriculture suisse pour les années 1975 à 2018, chap. 2 (Matériel et méthodes). Agroscope Science no 100 / 2020, disponible sous www.agroscope.admin.ch > Publications > Agroscope Science.
+[^14]: Introduit par le ch. I de l’O du 6 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 663).
+[^15]: Introduit par le ch. I de l’O du 6 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 663).
+[^16]: Introduite par le ch. I de l’O du 13 avr. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 266).
+[^17]: Nouvelle teneur selon le ch. I de l’O du 1er nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 707).
+[^18]: Agroscope (2020): Bilan de fumure de l’agriculture suisse pour les années 1975 à 2018, chap. 2 (Matériel et méthodes). Agroscope Science no 100 / 2020, disponible sous www.agroscope.admin.ch > Publications > Agroscope Science.
