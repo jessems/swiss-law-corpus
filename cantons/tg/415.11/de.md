@@ -1,21 +1,21 @@
 ---
 jurisdiction: "TG"
 number: "415.11"
-title: "Verordnung des Regierungsrates zum Gesetz über die Förderung von Sport und Bewegung und über die Verwendung der Mittel aus dem Sportfonds"
+title: "Sportförderungs- und Sportfondsverordnung"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/415.11/versions/2137/show_as_json"
+version: "2025-06-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/415.11/versions/2896/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17675"
 format: "lexwork"
 ---
 
 415.11
 
-Verordnung des Regierungsrates zum Gesetz über die Förderung von Sport und Bewegung und über die Verwendung der Mittel aus dem Sportfonds \*
+Sportförderungs- und Sportfondsverordnung \*
 
-(Sportförderungs- und Sportfondsverordnung)
+(SSV)
 
-vom 15.05.2012 (Stand 01.01.2021)
+vom 15.05.2012 (Stand 01.06.2025)
 
 # 1. Grundsätze
 
@@ -39,12 +39,12 @@ vom 15.05.2012 (Stand 01.01.2021)
 
 <sup>1</sup> Beiträge aus dem Sportfonds an sport- und bewegungsfördernde Vorhaben werden insbesondere ausgerichtet als: \*
 
-- 1. \* Erfolgsbeiträge für die Teilnahme an einer internationalen Meisterschaft und im Elitemannschaftssport für Meistertitel, Cupsiege sowie Aufstiege in die beiden höchsten Ligen;
-- 2. \* Projektbeiträge zur Förderung von Leistungssportlerinnen und Leistungssportlern nach Massgabe der Bedeutung des Projekts, der Qualifikation der Trainerinnen und Trainer sowie der Anzahl Swiss Olympic Cards;
-- 3. \* Beiträge für Grossanlässe nach Massgabe ihrer Bedeutung, Grösse und Dauer sowie ihres Aufwandes;
-- 4. \* Beiträge an grössere Materialanschaffungen;
-- 5. \* Beiträge an Bauten und Anlagen nach Massgabe ihrer überregionalen Bedeutung gemäss kantonalem Richtplan und kantonalem Sportanlagenkonzept (KASAK);
-- 6. \* zusätzliche Förderung von Vereinen mit nationalen Kaderathletinnen und Kaderathleten sowie mit Mannschaften aus den beiden höchsten Ligen.
+- 1. \* Erfolgsbeiträge für die Teilnahme an einer internationalen Meisterschaft und im Elitemannschaftssport für Meistertitel, Cupsiege sowie Aufstiege in die beiden höchsten Ligen
+- 2. \* Projektbeiträge zur Förderung von Leistungssportlerinnen und Leistungssportlern nach Massgabe der Bedeutung des Projekts, der Qualifikation der Trainerinnen und Trainer sowie der Anzahl Swiss Olympic Cards
+- 3. \* Beiträge für Grossanlässe nach Massgabe ihrer Bedeutung, Grösse und Dauer sowie ihres Aufwandes
+- 4. \* Beiträge an grössere Materialanschaffungen
+- 5. \* Beiträge an Bauten und Anlagen nach Massgabe ihrer überregionalen Bedeutung gemäss kantonalem Richtplan und kantonalem Sportanlagenkonzept (KASAK)
+- 6. \* zusätzliche Förderung von Vereinen mit nationalen Kaderathletinnen und Kaderathleten sowie mit Mannschaften aus den beiden höchsten Ligen
 - 7. \* …
 
 <sup>2</sup> … \*
@@ -59,10 +59,10 @@ vom 15.05.2012 (Stand 01.01.2021)
 
 <sup>4</sup> Sie werden jährlich festgesetzt. Massgebend sind folgende Kriterien: \*
 
-- 1. Bedeutung der Sportart für den Kanton;
-- 2. Einstufung der Sportart bei Swiss Olympic;
-- 3. Anzahl der zugehörigen Vereine;
-- 4. Höhe der Auszahlungen von Jugend und Sport (J+S).
+- 1. Bedeutung der Sportart für den Kanton
+- 2. Einstufung der Sportart bei Swiss Olympic
+- 3. Anzahl der zugehörigen Vereine
+- 4. Höhe der Auszahlungen von Jugend und Sport (J+S)
 
 ###### § 5a \* Finanzierungsgrundsätze
 
@@ -82,9 +82,9 @@ vom 15.05.2012 (Stand 01.01.2021)
 
 <sup>1</sup> Der Regierungsrat entscheidet über Beiträge gemäss § 6 Abs. 1 des Gesetzes über den Lotterie- und Sportfonds (LSG)[^1]. \*
 
-<sup>2</sup> Das Departement für Erziehung und Kultur entscheidet über Beiträge bis zu einer Höhe von Fr. 20'000. \*
+<sup>2</sup> Das Departement für Erziehung und Kultur entscheidet über Beiträge bis zu einer Höhe von Fr. 40'000. \*
 
-<sup>3</sup> Das Sportamt entscheidet über Beiträge bis zu einer Höhe von Fr. 10'000 und spricht die jährlichen Verbandsbeiträge gemäss § 5 zu. \*
+<sup>3</sup> Das Sportamt entscheidet über Beiträge bis zu einer Höhe von Fr. 20'000 und spricht die jährlichen Verbandsbeiträge gemäss § 5 zu. \*
 
 ###### § 6a \* Auszahlung
 
@@ -124,13 +124,13 @@ vom 15.05.2012 (Stand 01.01.2021)
 
 <sup>1</sup> Das Sportamt koordiniert die Massnahmen zur Förderung von Sport und Bewegung. Es erfüllt namentlich folgende Aufgaben:
 
-- 1. \* Umsetzung des J+S-Programms;
-- 2. \* Betreuung und Beratung der Verbände, Vereine und Schulen;
-- 3. Sicherstellung der Zusammenarbeit mit den Gemeinden, den Sportverbänden und anderen Institutionen;
-- 4. \* Sicherstellung der Aus- und Weiterbildung der Lehrpersonen;
-- 5. Durchführung von Sportanlässen und Jugendsportlagern;
-- 6. Beratung bei der Errichtung und Erneuerung von Sportanlagen;
-- 7. \* Zusammenarbeit mit den kantonalen Bildungsämtern.
+- 1. \* Umsetzung des J+S-Programms
+- 2. \* Betreuung und Beratung der Verbände, Vereine und Schulen
+- 3. Sicherstellung der Zusammenarbeit mit den Gemeinden, den Sportverbänden und anderen Institutionen
+- 4. \* Sicherstellung der Aus- und Weiterbildung der Lehrpersonen
+- 5. Durchführung von Sportanlässen und Jugendsportlagern
+- 6. Beratung bei der Errichtung und Erneuerung von Sportanlagen
+- 7. \* Zusammenarbeit mit den kantonalen Bildungsämtern
 
 <sup>2</sup> Das Sportamt bearbeitet die Geschäfte des Sportfonds. Es erlässt eine Wegleitung über die Gewährung von Beiträgen aus dem Sportfonds. \*
 
@@ -146,6 +146,7 @@ vom 15.05.2012 (Stand 01.01.2021)
 |---|---|---|---|---|
 | Erlass | 15.05.2012 | 01.06.2012 | Erstfassung | 21/2012 |
 | Erlasstitel | 08.12.2020 | 01.01.2021 | geändert | 50/2020 |
+| Erlasstitel | 08.04.2025 | 01.06.2025 | geändert | 15/2025 |
 | § 1 Abs. 1 | 08.12.2020 | 01.01.2021 | geändert | 50/2020 |
 | § 1 Abs. 3 | 08.12.2020 | 01.01.2021 | geändert | 50/2020 |
 | § 3 | 21.08.2018 | 01.01.2019 | aufgehoben | 34/2018 |
@@ -170,8 +171,10 @@ vom 15.05.2012 (Stand 01.01.2021)
 | § 6 Abs. 1 | 13.12.2016 | 01.01.2017 | geändert | 50/2016 |
 | § 6 Abs. 1 | 08.12.2020 | 01.01.2021 | geändert | 50/2020 |
 | § 6 Abs. 2 | 08.12.2020 | 01.01.2021 | geändert | 50/2020 |
+| § 6 Abs. 2 | 08.04.2025 | 01.06.2025 | geändert | 15/2025 |
 | § 6 Abs. 3 | 13.12.2016 | 01.01.2017 | geändert | 50/2016 |
 | § 6 Abs. 3 | 08.12.2020 | 01.01.2021 | geändert | 50/2020 |
+| § 6 Abs. 3 | 08.04.2025 | 01.06.2025 | geändert | 15/2025 |
 | § 6a | 08.12.2020 | 01.01.2021 | eingefügt | 50/2020 |
 | § 6b | 08.12.2020 | 01.01.2021 | eingefügt | 50/2020 |
 | § 6c | 08.12.2020 | 01.01.2021 | eingefügt | 50/2020 |
