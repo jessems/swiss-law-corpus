@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/792"
 title: "Ordinanza del 7 novembre 2007 concernente la perequazione finanziaria e la compensazione degli oneri (OPFC)"
 short: "OPFC"
 lang: "it"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/792/20250101/it/xml/fedlex-data-admin-ch-eli-cc-2007-792-20250101-it-xml-2.xml"
+version: "2025-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/792/20250601/it/xml/fedlex-data-admin-ch-eli-cc-2007-792-20250601-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente la perequazione finanziaria <br>e la compensazione degl
 
 (OPFC)
 
-del 7 novembre 2007 (Stato 1° gennaio 2025)
+del 7 novembre 2007 (Stato 1° giugno 2025)
 
 Il Consiglio federale svizzero,
 
@@ -75,7 +75,7 @@ Il potenziale di risorse pro capite degli abitanti è fissato nell’allegato 1.
 
 Il gettito fiscale standardizzato della Svizzera comprende:[^7]
 
-- a.[^8] la somma delle entrate fiscali realizzate da tutti i Cantoni e i Comuni nella media degli anni di calcolo secondo la statistica finanziaria degli enti pubblici ai sensi dell’ordinanza del 30 giugno 1993[^9] sulle rilevazioni statistiche;
+- a.[^8] la somma delle entrate fiscali realizzate da tutti i Cantoni e i Comuni nella media degli anni di calcolo secondo la statistica finanziaria degli enti pubblici ai sensi dell’ordinanza del 30 aprile 2025[^9] sulla statistica federale;
 - b. la quota dei Cantoni alle entrate dell’imposta federale diretta conformemente all’articolo 196 capoverso 1 della legge federale del 14 dicembre 1990[^10] sull’imposta federale diretta (LIFD) nella media degli anni di calcolo.
 
 <sup>3</sup> L’aliquota d’imposta standardizzata corrisponde al rapporto tra il gettito fiscale standardizzato e il potenziale di risorse della Svizzera.
@@ -362,19 +362,19 @@ La compensazione degli oneri speciali sociodemografici in base alla struttura de
 
 <sup>2</sup>
 
-Si considerano prestazioni di aiuto sociale in senso lato le prestazioni in denaro orientate al bisogno, per quanto concesse a persone o economie domestiche e considerate nella statistica dei beneficiari dell’aiuto sociale conformemente all’ordinanza del 30 giugno 1993[^47] sull’esecuzione di rilevazioni statistiche federali. In particolare:
+Si considerano prestazioni di aiuto sociale in senso lato le prestazioni in denaro orientate al bisogno, per quanto concesse a persone o economie domestiche e considerate nella statistica dei beneficiari dell’aiuto sociale conformemente all’ordinanza del 30 aprile 2025[^47] sulla statistica federale. In particolare:[^48]
 
 - a. l’aiuto sociale economico in virtù della legislazione cantonale sull’aiuto sociale;
 - b. l’anticipo di alimenti disciplinato a livello cantonale;
-- c. le prestazioni complementari della Confederazione, ponderate in funzione della quota cantonale di finanziamento secondo l’articolo 13 capoverso 1 della legge federale del 6 ottobre 2006[^48] sulle prestazioni complementari all’assicurazione per la vecchiaia, i superstiti e l’invalidità;
+- c. le prestazioni complementari della Confederazione, ponderate in funzione della quota cantonale di finanziamento secondo l’articolo 13 capoverso 1 della legge federale del 6 ottobre 2006[^49] sulle prestazioni complementari all’assicurazione per la vecchiaia, i superstiti e l’invalidità;
 - d. gli assegni cantonali di vecchiaia e di invalidità;
 - e. le prestazioni cantonali in caso di bisogno nel contesto della disoccupazione;
 - f. gli aiuti cantonali alla maternità, nonché i contributi di sostentamento alle famiglie con figli;
-- g. le indennità di alloggio o gli anticipi cantonali di spese di alloggio.[^49]
+- g. le indennità di alloggio o gli anticipi cantonali di spese di alloggio.[^50]
 
-<sup>3</sup> Se una prestazione di aiuto sociale in senso lato presenta un contributo di sostegno annuo per beneficiario più basso nel confronto nazionale, si pondera il numero di beneficiari di questa prestazione. La statistica finanziaria dell’aiuto sociale in senso lato secondo l’ordinanza sulle rilevazioni statistiche costituisce la base dei dati per la ponderazione.[^50]
+<sup>3</sup> Se una prestazione di aiuto sociale in senso lato presenta un contributo di sostegno annuo per beneficiario più basso nel confronto nazionale, si pondera il numero di beneficiari di questa prestazione. La statistica finanziaria dell’aiuto sociale in senso lato secondo l’ordinanza sulle rilevazioni statistiche costituisce la base dei dati per la ponderazione.[^51]
 
-<sup>4</sup> Le prestazioni multiple sono contate una sola volta.[^51]
+<sup>4</sup> Le prestazioni multiple sono contate una sola volta.[^52]
 
 ###### Art. 35 Indice di aggravio e oneri speciali determinanti
 
@@ -386,7 +386,7 @@ Si considerano prestazioni di aiuto sociale in senso lato le prestazioni in dena
 
 <sup>4</sup> Gli oneri speciali determinanti di un Cantone corrispondono alla differenza ponderata in funzione della popolazione residente permanente tra gli oneri per abitante del Cantone e il corrispondente valore medio degli oneri per abitante di tutti i Cantoni. Se gli oneri per abitante di detto Cantone sono inferiori a tale valore medio, i suoi oneri speciali determinanti sono uguali a zero.
 
-<sup>5</sup> ...[^52]
+<sup>5</sup> ...[^53]
 
 ### Sezione 2: Oneri speciali determinanti delle città polo
 
@@ -408,11 +408,11 @@ La compensazione degli oneri speciali delle città polo si basa sui seguenti tre
 
 <sup>4</sup> Gli oneri speciali determinanti delle città polo di un Cantone corrispondono alla differenza ponderata in funzione della popolazione residente permanente tra gli oneri per abitante del Cantone e il corrispondente valore medio degli oneri per abitante di tutti i Cantoni. Se gli oneri per abitante di detto Cantone sono inferiori a tale valore medio, i suoi oneri speciali determinanti sono uguali a zero
 
-<sup>5</sup> ...[^53]
+<sup>5</sup> ...[^54]
 
 ### Sezione 3: Versamenti di compensazione
 
-###### Art. 38[^54] Determinazione
+###### Art. 38[^55] Determinazione
 
 <sup>1</sup> L’importo di compensazione dell’aggravio sociodemografico corrisponde all’importo di compensazione dell’anno precedente, adeguato in funzione del tasso di variazione dell’indice nazionale dei prezzi al consumo rispetto al mese dell’anno precedente al momento del calcolo.
 
@@ -454,9 +454,9 @@ In caso di dati errati, mancanti o non ulteriormente sfruttabili relativi al pot
 
 <sup>3</sup> I risultati concernenti la qualità dei dati e i provvedimenti presi sono comunicati al Cantone interessato e alla Conferenza dei direttori cantonali delle finanze (CDCF). Il Cantone interessato ha la possibilità di esprimersi entro breve termine sulle correzioni e le stime effettuate.
 
-###### Art. 42a[^55] Correzione a posteriori dei versamenti di compensazione
+###### Art. 42a[^56] Correzione a posteriori dei versamenti di compensazione
 
-<sup>1</sup> I versamenti di compensazione sono corretti a posteriori se l’errore rilevato per tali versamenti in un Cantone corrisponde per abitante almeno allo 0,17 per cento del potenziale di risorse pro capite medio della Svizzera (soglia di rilevanza).[^56]
+<sup>1</sup> I versamenti di compensazione sono corretti a posteriori se l’errore rilevato per tali versamenti in un Cantone corrisponde per abitante almeno allo 0,17 per cento del potenziale di risorse pro capite medio della Svizzera (soglia di rilevanza).[^57]
 
 <sup>2</sup> Per il calcolo della soglia di rilevanza è determinante il potenziale delle risorse dell’anno di riferimento interessato dall’errore.
 
@@ -513,7 +513,7 @@ Il rapporto sull’efficacia ha il contenuto seguente:
   - 1. sull’esecuzione della perequazione finanziaria, in particolare sull’acquisizione dei dati per la perequazione delle risorse e la compensazione degli oneri,
   - 2. sulla volatilità annuale dei contributi dei Cantoni finanziariamente forti nella perequazione orizzontale delle risorse e dei versamenti di compensazione ai Cantoni finanziariamente deboli nel periodo in rassegna;
 - b. analizza in che misura gli obiettivi della perequazione finanziaria e della compensazione degli oneri sono stati raggiunti nel periodo in rassegna;
-- c.[^57]
+- c.[^58]
   presenta possibili provvedimenti, segnatamente:
   - 1. l’adeguamento della dotazione minima garantita della perequazione delle risorse (art. 3*a* cpv. 2 lett. a LPFC),
   - 2. l’adeguamento della dotazione della compensazione degli oneri (art. 9 LPFC),
@@ -543,7 +543,7 @@ Il rapporto sull’efficacia ha il contenuto seguente:
 
 <sup>4</sup> L’AFF ne assume il segretariato.
 
-###### Art. 49[^58] Consultazione
+###### Art. 49[^59] Consultazione
 
 Il rapporto sull’efficacia è sottoposto ai Cantoni per consultazione.
 
@@ -557,9 +557,9 @@ I contributi per la perequazione delle risorse e la compensazione degli oneri e 
 
 ## Sezione 1: ...
 
-###### Art. 51 a 53[^59]
+###### Art. 51 a 53[^60]
 
-###### Art. 54[^60]
+###### Art. 54[^61]
 
 ## Sezione 2: Compensazione dei casi di rigore
 
@@ -571,8 +571,8 @@ I contributi per la perequazione delle risorse e la compensazione degli oneri e 
 
 Il bilancio globale della NPC illustra l’aggravio o lo sgravio finanziario netto stimato della Confederazione e dei Cantoni che risulta in media negli anni 2004 e 2005 conformemente:
 
-- a. al decreto federale del 3 ottobre 2003[^61] concernente la nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni;
-- b. alla legge federale del 6 ottobre 2006[^62] che emana e modifica atti legislativi per la nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni (NPC); e
+- a. al decreto federale del 3 ottobre 2003[^62] concernente la nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni;
+- b. alla legge federale del 6 ottobre 2006[^63] che emana e modifica atti legislativi per la nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni (NPC); e
 - c. agli articoli 3–9 e 23 LPFC.
 
 ###### Art. 56 Contributi ai Cantoni
@@ -587,7 +587,7 @@ Il bilancio globale della NPC illustra l’aggravio o lo sgravio finanziario net
 
 <sup>5</sup> I Cantoni perdono il diritto alla compensazione dei casi di rigore a contare dall’anno di riferimento in cui il loro indice delle risorse supera 100 punti. L’importo totale della compensazione dei casi di rigore è diminuito in modo corrispondente.
 
-## Sezione 2a:[^63] Misure temporanee di attenuazione
+## Sezione 2a:[^64] Misure temporanee di attenuazione
 
 ###### Art. 56a
 
@@ -597,15 +597,15 @@ Il bilancio globale della NPC illustra l’aggravio o lo sgravio finanziario net
 
 ## Sezione 3: Rapporto sull’efficacia
 
-###### Art. 57[^64]
+###### Art. 57[^65]
 
-<sup>1</sup> Il rapporto sull’efficacia per il periodo 2020–2025 illustra anche l’attuazione della legge federale del 28 settembre 2018[^65] concernente la riforma fiscale e il finanziamento dell’AVS nei Cantoni, segnatamente per quanto riguarda la deduzione delle spese di ricerca e sviluppo e la deduzione per l’autofinanziamento.
+<sup>1</sup> Il rapporto sull’efficacia per il periodo 2020–2025 illustra anche l’attuazione della legge federale del 28 settembre 2018[^66] concernente la riforma fiscale e il finanziamento dell’AVS nei Cantoni, segnatamente per quanto riguarda la deduzione delle spese di ricerca e sviluppo e la deduzione per l’autofinanziamento.
 
 <sup>2</sup> I Cantoni mettono a disposizione della Confederazione le informazioni necessarie.
 
-## Sezione 3a:[^66] Calcolo degli utili determinanti delle persone giuridiche
+## Sezione 3a:[^67] Calcolo degli utili determinanti delle persone giuridiche
 
-###### Art. 57a[^67] Applicazione agli anni di calcolo
+###### Art. 57a[^68] Applicazione agli anni di calcolo
 
 <sup>1</sup> Agli anni di calcolo fino al 2019 si applicano le disposizioni del titolo 1 capitolo 1 sezioni 5 e 6, agli anni di calcolo dal 2020 le disposizioni della sezione 6*a*.
 
@@ -613,11 +613,11 @@ Il bilancio globale della NPC illustra l’aggravio o lo sgravio finanziario net
 
 ###### Art. 57b Continuazione dell’applicazione dei fattori beta
 
-<sup>1</sup> Per le società che hanno perduto lo statuto fiscale speciale secondo l’articolo 28 capoversi 2–4 LAID[^68], nella versione valida fino al 31 dicembre 2019, negli anni di calcolo 2020–2024 alla quota di utili di cui all’articolo 17 lettera b della presente ordinanza, nella versione valida fino al 31 dicembre 2025, si applicano i fattori beta definiti nell’articolo 23*a* capoverso 1 LPFC. Questa regola vale anche per le società che hanno rinunciato al loro statuto fiscale, per gli anni di calcolo 2017–2024. Le quote di utili da proventi realizzati in Svizzera sono considerate nella base di calcolo nella misura del 100 per cento.
+<sup>1</sup> Per le società che hanno perduto lo statuto fiscale speciale secondo l’articolo 28 capoversi 2–4 LAID[^69], nella versione valida fino al 31 dicembre 2019, negli anni di calcolo 2020–2024 alla quota di utili di cui all’articolo 17 lettera b della presente ordinanza, nella versione valida fino al 31 dicembre 2025, si applicano i fattori beta definiti nell’articolo 23*a* capoverso 1 LPFC. Questa regola vale anche per le società che hanno rinunciato al loro statuto fiscale, per gli anni di calcolo 2017–2024. Le quote di utili da proventi realizzati in Svizzera sono considerate nella base di calcolo nella misura del 100 per cento.
 
-<sup>2</sup> Gli utili, ai quali non si applica più la ponderazione con i fattori beta a seguito della riduzione dell’entità secondo l’articolo 23*a* capoverso 1 LPFC, sono ponderati secondo l’articolo 20*a* della presente ordinanza.[^69]
+<sup>2</sup> Gli utili, ai quali non si applica più la ponderazione con i fattori beta a seguito della riduzione dell’entità secondo l’articolo 23*a* capoverso 1 LPFC, sono ponderati secondo l’articolo 20*a* della presente ordinanza.[^70]
 
-<sup>3</sup> Il calcolo e i fattori beta per l’anno di riferimento 2020 sono fissati nell’allegato 6*a*.[^70]
+<sup>3</sup> Il calcolo e i fattori beta per l’anno di riferimento 2020 sono fissati nell’allegato 6*a*.[^71]
 
 ###### Art. 57c Rilevamento dei dati per la continuazione dell’applicazione dei fattori beta
 
@@ -625,11 +625,11 @@ Il bilancio globale della NPC illustra l’aggravio o lo sgravio finanziario net
 
 <sup>2</sup> Per quanto riguarda l’utile di queste persone giuridiche, il calcolo della quota di utili di cui all’articolo 57*b* capoverso 1 moltiplicato per il relativo fattore beta si basa sulla media ponderata degli ultimi tre anni in cui la persona giuridica aveva uno statuto fiscale speciale.
 
-<sup>2bis</sup> Per le società non tassate definitivamente negli anni di calcolo 2020–2024, la quota di utili calcolata secondo il capoverso 2 è considerata di qualità equivalente a quella dei dati tassati definitivamente secondo l’articolo 19 capoversi 5 e 6 nella versione del 1° gennaio 2016[^71].[^72]
+<sup>2bis</sup> Per le società non tassate definitivamente negli anni di calcolo 2020–2024, la quota di utili calcolata secondo il capoverso 2 è considerata di qualità equivalente a quella dei dati tassati definitivamente secondo l’articolo 19 capoversi 5 e 6 nella versione del 1° gennaio 2016[^72].[^73]
 
 <sup>3</sup> Se una persona giuridica con statuto fiscale speciale è oggetto di una ristrutturazione, la ponderazione di cui all’articolo 57*b* è considerata in misura proporzionale.
 
-###### Art. 57d[^73] Determinazione dei fattori zeta 1 e zeta 2
+###### Art. 57d[^74] Determinazione dei fattori zeta 1 e zeta 2
 
 <sup>1</sup> Se per il calcolo del fattore zeta 1 di cui all’articolo 20*b* capoverso 1 non sono disponibili i dati di sei anni di calcolo, sono utilizzati i dati degli anni di calcolo disponibili.
 
@@ -640,7 +640,7 @@ Se negli anni di calcolo 2020–2026 i fattori zeta 1 e zeta 2 si situano al di 
 - a. per il fattore zeta 1: tra il 27,3 e il 37,3 per cento;
 - b. per il fattore zeta 2: tra il 27,5 e il 37,5 per cento.
 
-## Sezione 3b:[^74] Contributi complementari
+## Sezione 3b:[^75] Contributi complementari
 
 ###### Art. 57e Base di calcolo
 
@@ -660,8 +660,8 @@ Se negli anni di calcolo 2020–2026 i fattori zeta 1 e zeta 2 si situano al di 
 
 Le seguenti ordinanze sono abrogate:
 
-- 1. ordinanza del 21 dicembre 1973[^75] che disciplina la graduazione dei contributi federali secondo la capacità finanziaria dei Cantoni;
-- 2. ordinanza del 27 novembre 1989[^76] sulla perequazione finanziaria mediante la quota cantonale dell’imposta federale diretta.
+- 1. ordinanza del 21 dicembre 1973[^76] che disciplina la graduazione dei contributi federali secondo la capacità finanziaria dei Cantoni;
+- 2. ordinanza del 27 novembre 1989[^77] sulla perequazione finanziaria mediante la quota cantonale dell’imposta federale diretta.
 
 ###### Art. 59 Entrata in vigore
 
@@ -881,7 +881,7 @@ Allegato 4
 - <sub>[Bild]</sub> Sostanza netta
 - <sub>[Bild]</sub> Entrate dell’imposta sul reddito dei Cantoni e dei Comuni
 - <sub>[Bild]</sub> Entrate dell’imposta alla fonte dei Cantoni e dei Comuni
-- <sub>[Bild]</sub> Quota cantonale delle entrate dell’imposta federale diretta secondo l’articolo 196 capoverso 1 LIFD[^77]
+- <sub>[Bild]</sub> Quota cantonale delle entrate dell’imposta federale diretta secondo l’articolo 196 capoverso 1 LIFD[^78]
 - <sub>[Bild]</sub> Entrate dell’imposta federale diretta sul reddito
 - <sub>[Bild]</sub> Redditi determinanti delle persone fisiche
 - <sub>[Bild]</sub> Redditi determinanti tassati alla fonte delle persone fisiche
@@ -986,7 +986,7 @@ Allegato 6
 
 ## 1. Definizione delle variabili e dei parametri
 
-- π Quota cantonale delle entrate dell’imposta federale diretta secondo l’articolo 196 capoverso 1 LIFD[^78]
+- π Quota cantonale delle entrate dell’imposta federale diretta secondo l’articolo 196 capoverso 1 LIFD[^79]
 - TDBG Aliquota dell’imposta federale diretta sull’utile secondo l’articolo 68 LIFD
 - β* Fattore di base secondo l’articolo 20 capoverso 1
 - ω Fattore di riduzione (retribuzione ai Cantoni per la riscossione dell’imposta federale diretta)
@@ -1080,7 +1080,7 @@ I fattori zeta servono a ponderare gli utili delle persone giuridiche nel potenz
 | [Bild] | Entrate dell’imposta sull’utile delle persone giuridiche dei Cantoni e dei Comuni (comprese le quote cantonali delle entrate dell’imposta federale diretta) |
 | [Bild] | Entrate dell’imposta sull’utile delle persone giuridiche dei Cantoni e dei Comuni (senza le quote cantonali delle entrate dell’imposta federale diretta) |
 | [Bild] | Entrate dell’imposta sul reddito, alla fonte e sulla sostanza dei Cantoni e dei Comuni (comprese le quote cantonali delle entrate dell’imposta federale diretta) |
-| [Bild] | Riduzione nel calcolo dell’utile imponibile secondo l’articolo 24*b* LAID[^79] del Cantone k |
+| [Bild] | Riduzione nel calcolo dell’utile imponibile secondo l’articolo 24*b* LAID[^80] del Cantone k |
 | [Bild] | Entrate dell’imposta federale diretta sull’utile delle persone giuridiche |
 | [Bild] | Quota cantonale delle entrate dell’imposta federale diretta secondo l’articolo 196 capoverso 1 LIFD |
 | [Bild] | Somma delle spese di ricerca e sviluppo secondo l’articolo 24*b* capoverso 3, ma senza un’eventuale deduzione secondo l’articolo 25*a* LAID per le imprese nel Cantone k |
@@ -1636,10 +1636,10 @@ Allegato 17
 - – Entrate, uscite e debiti dei Cantoni
 - – Differenze di onere fiscale
 - – Quota d’incidenza della spesa pubblica e aliquote fiscali dei Cantoni e dei Comuni nel raffronto nazionale e internazionale
-- – Agevolazioni fiscali in virtù della legge federale del 6 ottobre 1995[^80] in favore delle zone di rilancio economico («Lex Bonny»)
+- – Agevolazioni fiscali in virtù della legge federale del 6 ottobre 1995[^81] in favore delle zone di rilancio economico («Lex Bonny»)
 - – Immigrazione ed emigrazione di contribuenti nel raffronto nazionale e internazionale
 - – Onere fiscale effettivo limite e medio dei Cantoni nel raffronto nazionale e internazionale
-- – Numero di società con imposizione ad aliquota ridotta degli utili da brevetti e diritti analoghi secondo l’articolo 24*b* capoverso 1 LAID[^81]
+- – Numero di società con imposizione ad aliquota ridotta degli utili da brevetti e diritti analoghi secondo l’articolo 24*b* capoverso 1 LAID[^82]
 - – Interdipendenza tra onere fiscale di un Cantone e mercato immobiliare del medesimo Cantone
 - – Ripercussioni di importanti decisioni di politica fiscale su altri Cantoni
 - – Ripercussioni della compensazione dei casi di rigore sul gettito fiscale standardizzato dei Cantoni
@@ -1906,8 +1906,8 @@ Allegato 20
 [^5]: Abrogato dalla cifra I dell’O del 30 ott. 2013, con effetto dal 1° gen. 2014 (RU 2013 3809).
 [^6]: Nuovo testo giusta la cifra I dell’O del 4 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4753).
 [^7]: Nuovo testo giusta la cifra I dell’O del 4 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4753).
-[^8]: Nuovo testo giusta la cifra I dell’O del 6 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 3823).
-[^9]: RS 431.012.1
+[^8]: Nuovo testo giusta l’all. 3 n. 9 dell’O del 30 apr. 2025 sulla statistica federale, in vigore dal 1° giu. 2025 (RU 2025 318).
+[^9]: RS 431.011
 [^10]: RS 642.11
 [^11]: Introdotto dalla cifra I dell’O del 4 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4753).
 [^12]: RS 642.11
@@ -1945,38 +1945,39 @@ Allegato 20
 [^44]: Abrogato dalla cifra I dell’O del 4 nov. 2015, con effetto dal 1° gen. 2016 (RU 2015 4753).
 [^45]: Nuovo testo giusta la cifra I dell’O del 6 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 3823).
 [^46]: Nuovo testo giusta la cifra I dell’O del 4 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4753).
-[^47]: RS 431.012.1
-[^48]: RS 831.30
-[^49]: Nuovo testo giusta la cifra I dell’O del 4 nov. 2015, in vigore dal 1° gen. 2017 (RU 2015 4753).
-[^50]: Nuovo testo giusta la cifra I dell’O del 6 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 3823).
-[^51]: Nuovo testo giusta la cifra I dell’O del 4 nov. 2015, in vigore dal 1° gen. 2017 (RU 2015 4753).
-[^52]: Abrogato dalla cifra I dell’O del 4 nov. 2015, con effetto dal 1° gen. 2016 (RU 2015 4753).
+[^47]: RS 431.011
+[^48]: Nuovo testo giusta l’all. 3 n. 9 dell’O del 30 apr. 2025 sulla statistica federale, in vigore dal 1° giu. 2025 (RU 2025 318).
+[^49]: RS 831.30
+[^50]: Nuovo testo giusta la cifra I dell’O del 4 nov. 2015, in vigore dal 1° gen. 2017 (RU 2015 4753).
+[^51]: Nuovo testo giusta la cifra I dell’O del 6 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 3823).
+[^52]: Nuovo testo giusta la cifra I dell’O del 4 nov. 2015, in vigore dal 1° gen. 2017 (RU 2015 4753).
 [^53]: Abrogato dalla cifra I dell’O del 4 nov. 2015, con effetto dal 1° gen. 2016 (RU 2015 4753).
-[^54]: Nuovo testo giusta la cifra I dell’O del 6 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 3823).
-[^55]: Introdotto dalla cifra I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5823).
-[^56]: Nuovo testo giusta la cifra I dell’O del 7 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4653).
-[^57]: Nuovo testo giusta la cifra I dell’O del 6 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 3823).
+[^54]: Abrogato dalla cifra I dell’O del 4 nov. 2015, con effetto dal 1° gen. 2016 (RU 2015 4753).
+[^55]: Nuovo testo giusta la cifra I dell’O del 6 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 3823).
+[^56]: Introdotto dalla cifra I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5823).
+[^57]: Nuovo testo giusta la cifra I dell’O del 7 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4653).
 [^58]: Nuovo testo giusta la cifra I dell’O del 6 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 3823).
-[^59]: Abrogati dalla cifra I dell’O del 6 nov. 2019, con effetto dal 1° gen. 2020 (RU 2019 3823).
-[^60]: Abrogato dalla cifra I dell’O del 4 nov. 2015, con effetto dal 1° gen. 2016 (RU 2015 4753).
-[^61]: RU 2007 5765
-[^62]: RU 2007 5779
-[^63]: Introdotta dalla cifra I dell’O del 6 nov. 2019, in vigore dal 1° gen. 2021 (RU 2019 3823).
-[^64]: Nuovo testo giusta la cifra I dell’O del 6 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 3823).
-[^65]: RU 2019 2395
-[^66]: Introdotta dalla cifra I dell’O del 6 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 3823).
-[^67]: In vigore dal 1° gen. 2024 (RU 2019 3823).
-[^68]: RS 642.14
-[^69]: In vigore dal 1° gen. 2024 (RU 2019 3823).
+[^59]: Nuovo testo giusta la cifra I dell’O del 6 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 3823).
+[^60]: Abrogati dalla cifra I dell’O del 6 nov. 2019, con effetto dal 1° gen. 2020 (RU 2019 3823).
+[^61]: Abrogato dalla cifra I dell’O del 4 nov. 2015, con effetto dal 1° gen. 2016 (RU 2015 4753).
+[^62]: RU 2007 5765
+[^63]: RU 2007 5779
+[^64]: Introdotta dalla cifra I dell’O del 6 nov. 2019, in vigore dal 1° gen. 2021 (RU 2019 3823).
+[^65]: Nuovo testo giusta la cifra I dell’O del 6 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 3823).
+[^66]: RU 2019 2395
+[^67]: Introdotta dalla cifra I dell’O del 6 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 3823).
+[^68]: In vigore dal 1° gen. 2024 (RU 2019 3823).
+[^69]: RS 642.14
 [^70]: In vigore dal 1° gen. 2024 (RU 2019 3823).
-[^71]: RU 2015 4753
-[^72]: Introdotto dalla cifra I dell’O del 16 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 761).
-[^73]: In vigore dal 1° gen. 2024 (RU 2019 3823).
-[^74]: Introdotta dalla cifra I dell’O del 6 nov. 2019, in vigore dal 1° gen. 2024 (RU 2019 3823).
-[^75]: [RU 1974 146]
-[^76]: [RU 1989 2470, 2002 3069]
-[^77]: RS 642.11
+[^71]: In vigore dal 1° gen. 2024 (RU 2019 3823).
+[^72]: RU 2015 4753
+[^73]: Introdotto dalla cifra I dell’O del 16 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 761).
+[^74]: In vigore dal 1° gen. 2024 (RU 2019 3823).
+[^75]: Introdotta dalla cifra I dell’O del 6 nov. 2019, in vigore dal 1° gen. 2024 (RU 2019 3823).
+[^76]: [RU 1974 146]
+[^77]: [RU 1989 2470, 2002 3069]
 [^78]: RS 642.11
-[^79]: RS 642.14
-[^80]: [RU 1996 1918, 2001 1911, 2006 2197 all. n. 144 4301. RU 2007 681 all. cifra I n. 4]. Vedi ora la LF del 6 ott. 2006 sulla politica regionale (RS 901.0).
-[^81]: RS 642.14
+[^79]: RS 642.11
+[^80]: RS 642.14
+[^81]: [RU 1996 1918, 2001 1911, 2006 2197 all. n. 144 4301. RU 2007 681 all. cifra I n. 4]. Vedi ora la LF del 6 ott. 2006 sulla politica regionale (RS 901.0).
+[^82]: RS 642.14

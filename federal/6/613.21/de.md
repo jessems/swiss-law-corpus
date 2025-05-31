@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/792"
 title: "Verordnung vom 7. November 2007 über den Finanz- und Lastenausgleich (FiLaV)"
 short: "FiLaV"
 lang: "de"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/792/20250101/de/xml/fedlex-data-admin-ch-eli-cc-2007-792-20250101-de-xml-2.xml"
+version: "2025-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/792/20250601/de/xml/fedlex-data-admin-ch-eli-cc-2007-792-20250601-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über den Finanz- und Lastenausgleich
 
 (FiLaV)
 
-vom 7. November 2007 (Stand am 1. Januar 2025)
+vom 7. November 2007 (Stand am 1. Juni 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -75,7 +75,7 @@ Das Ressourcenpotenzial pro Kopf der Einwohnerinnen und Einwohner ist in Anhang 
 
 Der standardisierte Steuerertrag der Schweiz umfasst:[^7]
 
-- a.[^8] die Steuereinnahmen, die alle Kantone und Gemeinden im Durchschnitt der Bemessungsjahre laut Finanzstatistik der öffentlichen Haushalte nach Statistikerhebungsverordnung vom 30. Juni 1993[^9] erzielt haben;
+- a.[^8] die Steuereinnahmen, die alle Kantone und Gemeinden im Durchschnitt der Bemessungsjahre laut Finanzstatistik der öffentlichen Haushalte nach der Bundesstatistikverordnung vom 30. April 2025[^9] erzielt haben;
 - b. die Anteile der Kantone an den Einnahmen der direkten Bundessteuer gemäss Artikel 196 Absatz 1 des Bundesgesetzes vom 14. Dezember 1990[^10] über die direkte Bundessteuer (DBG) im Durchschnitt der Bemessungsjahre.
 
 <sup>3</sup> Der standardisierte Steuersatz entspricht dem Verhältnis zwischen dem standardisierten Steuerertrag und dem Ressourcenpotenzial der Schweiz.
@@ -362,19 +362,19 @@ Der Ausgleich von soziodemografischen Sonderlasten aufgrund der Bevölkerungsstr
 
 <sup>2</sup>
 
-Als Leistungen der Sozialhilfe im weiteren Sinn gelten bedarfsorientierte Geldleistungen, sofern sie personen- beziehungsweise haushaltsbezogen gewährt werden und soweit sie in der Statistik der Sozialhilfeempfängerinnen und Sozialhilfeempfänger gemäss Statistikerhebungsverordnung vom 30. Juni 1993[^47] aufgeführt sind. Dazu gehören insbesondere:
+Als Leistungen der Sozialhilfe im weiteren Sinn gelten bedarfsorientierte Geldleistungen, sofern sie personen-beziehungsweise haushaltsbezogen gewährt werden und soweit sie in der Statistik der Sozialhilfeempfängerinnen und Sozialhilfeempfänger nach der Bundesstatistikverordnung vom 30. April 2025[^47] aufgeführt sind. Dazu gehören insbesondere:[^48]
 
 - a. wirtschaftliche Sozialhilfe gemäss den kantonalen Sozialhilfegesetzen;
 - b. kantonal geregelte Bevorschussung von Alimenten;
-- c. Ergänzungsleistungen des Bundes, gewichtet mit dem kantonalen Finanzierungsanteil gemäss Artikel 13 Absatz 1 des Bundesgesetzes vom 6. Oktober 2006[^48] über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung;
+- c. Ergänzungsleistungen des Bundes, gewichtet mit dem kantonalen Finanzierungsanteil gemäss Artikel 13 Absatz 1 des Bundesgesetzes vom 6. Oktober 2006[^49] über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung;
 - d. kantonale Alters- und Invaliditätsbeihilfen;
 - e. kantonale Bedarfsleistungen im Zusammenhang mit Arbeitslosigkeit;
 - f. kantonale Mutterschaftsbeihilfen sowie Unterhaltszuschüsse an Familien mit Kindern;
-- g. kantonale Wohngelder beziehungsweise Wohnkostenzuschüsse.[^49]
+- g. kantonale Wohngelder beziehungsweise Wohnkostenzuschüsse.[^50]
 
-<sup>3</sup> Weist eine Leistung der Sozialhilfe im weiteren Sinn einen im gesamtschweizerischen Vergleich tiefen jährlichen Unterstützungsbeitrag pro Kopf der Empfängerinnen und Empfänger auf, so wird die Anzahl der Empfängerinnen und Empfänger dieser Leistung gewichtet. Die Finanzstatistik der Sozialhilfe im weiteren Sinn nach Statistikerhebungsverordnung bildet die Datengrundlage für die Gewichtung.[^50]
+<sup>3</sup> Weist eine Leistung der Sozialhilfe im weiteren Sinn einen im gesamtschweizerischen Vergleich tiefen jährlichen Unterstützungsbeitrag pro Kopf der Empfängerinnen und Empfänger auf, so wird die Anzahl der Empfängerinnen und Empfänger dieser Leistung gewichtet. Die Finanzstatistik der Sozialhilfe im weiteren Sinn nach Statistikerhebungsverordnung bildet die Datengrundlage für die Gewichtung.[^51]
 
-<sup>4</sup> Mehrfachbezüge werden einfach gezählt.[^51]
+<sup>4</sup> Mehrfachbezüge werden einfach gezählt.[^52]
 
 ###### Art. 35 Lastenindex und massgebende Sonderlasten
 
@@ -386,7 +386,7 @@ Als Leistungen der Sozialhilfe im weiteren Sinn gelten bedarfsorientierte Geldle
 
 <sup>4</sup> Die massgebenden Sonderlasten eines Kantons entsprechen der mit der ständigen Wohnbevölkerung gewichteten Differenz zwischen den Lasten pro Einwohnerin und Einwohner des Kantons und dem entsprechenden Mittelwert der Lasten pro Einwohnerin und Einwohner aller Kantone. Sind die Lasten pro Einwohnerin und Einwohner des Kantons kleiner als der Mittelwert, so sind die massgebenden Sonderlasten des Kantons Null.
 
-<sup>5</sup> …[^52]
+<sup>5</sup> …[^53]
 
 ### 2. Abschnitt: Massgebende Sonderlasten der Kernstädte
 
@@ -408,11 +408,11 @@ Die Sonderlasten der Kernstädte werden aufgrund folgender drei Teilindikatoren 
 
 <sup>4</sup> Die für einen Kanton massgebenden Sonderlasten der Kernstädte entsprechen der mit der ständigen Wohnbevölkerung gewichteten Differenz zwischen den Lasten pro Einwohnerin und Einwohner des Kantons und dem Mittelwert der Lasten pro Einwohnerin und Einwohner aller Kantone. Sind die Lasten pro Einwohnerin und Einwohner des Kantons kleiner als der Mittelwert der Kantone, so sind die massgebenden Sonderlasten des Kantons Null.
 
-<sup>5</sup> …[^53]
+<sup>5</sup> …[^54]
 
 ### 3. Abschnitt: Ausgleichszahlungen
 
-###### Art. 38[^54] Festlegung
+###### Art. 38[^55] Festlegung
 
 <sup>1</sup> Der Ausgleichsbetrag für den soziodemografischen Lastenausgleich entspricht dem Ausgleichsbetrag des Vorjahres angepasst gemäss der Veränderungsrate des Landesindexes der Konsumentenpreise gegenüber dem Vorjahresmonat zum Zeitpunkt der Berechnung.
 
@@ -454,9 +454,9 @@ Bei fehlerhaften, fehlenden oder nicht weiter verwertbaren Daten zum Ressourcenp
 
 <sup>3</sup> Die Erkenntnisse zur Datenqualität und die getroffenen Massnahmen werden dem betroffenen Kanton und der Konferenz der kantonalen Finanzdirektorinnen und ‑direktoren (FDK) mitgeteilt. Der betroffene Kanton hat Gelegenheit, sich innerhalb einer kurzen Frist zu den vorgenommenen Korrekturen und Schätzungen zu äussern.
 
-###### Art. 42a[^55] Nachträgliche Berichtigung von Ausgleichszahlungen
+###### Art. 42a[^56] Nachträgliche Berichtigung von Ausgleichszahlungen
 
-<sup>1</sup> Die Ausgleichszahlungen werden nachträglich berichtigt, wenn der Fehler der Ausgleichszahlungen bei einem Kanton pro Einwohnerin oder Einwohner mindestens 0,17 Prozent des durchschnittlichen Pro-Kopf-Ressourcenpotenzials der Schweiz entspricht (Erheblichkeitsgrenze).[^56]
+<sup>1</sup> Die Ausgleichszahlungen werden nachträglich berichtigt, wenn der Fehler der Ausgleichszahlungen bei einem Kanton pro Einwohnerin oder Einwohner mindestens 0,17 Prozent des durchschnittlichen Pro-Kopf-Ressourcenpotenzials der Schweiz entspricht (Erheblichkeitsgrenze).[^57]
 
 <sup>2</sup> Für die Berechnung der Erheblichkeitsgrenze ist das Ressourcenpotenzial des vom Fehler betroffenen Referenzjahres massgebend.
 
@@ -513,7 +513,7 @@ Der Wirksamkeitsbericht hat folgenden Inhalt:
   - 1. den Vollzug des Finanzausgleichs, insbesondere die Beschaffung der Daten für den Ressourcen- und Lastenausgleich,
   - 2. die jährliche Volatilität der Beiträge der ressourcenstarken Kantone an den horizontalen Ressourcenausgleich und der Ausgleichszahlungen an die ressourcenschwachen Kantone innerhalb der Berichtsperiode.
 - b. Er analysiert, inwieweit die Ziele des Finanz- und Lastenausgleichs in der Berichtsperiode erreicht wurden.
-- c.[^57]
+- c.[^58]
   Er erörtert mögliche Massnahmen, namentlich:
   - 1. die Anpassung der garantierten Mindestausstattung des Ressourcenausgleichs (Art. 3*a* Abs. 2 Bst. a FiLaG),
   - 2. die Anpassung der Dotation des Lastenausgleichs (Art. 9 FiLaG),
@@ -543,7 +543,7 @@ Der Wirksamkeitsbericht hat folgenden Inhalt:
 
 <sup>4</sup> Das Sekretariat der Fachgruppe wird durch die EFV wahrgenommen.
 
-###### Art. 49[^58] Vernehmlassung
+###### Art. 49[^59] Vernehmlassung
 
 Der Wirksamkeitsbericht wird den Kantonen in die Vernehmlassung gegeben.
 
@@ -557,9 +557,9 @@ Die Beiträge des Ressourcen-, Lasten- und Härteausgleichs sind halbjährlich j
 
 ## 1. Abschnitt: …
 
-###### Art. 51–53[^59]
+###### Art. 51–53[^60]
 
-###### Art. 54[^60]
+###### Art. 54[^61]
 
 ## 2. Abschnitt: Härteausgleich
 
@@ -571,8 +571,8 @@ Die Beiträge des Ressourcen-, Lasten- und Härteausgleichs sind halbjährlich j
 
 Die Globalbilanz der NFA zeigt die geschätzte finanzielle Nettobelastung oder Nettoentlastung des Bundes und der Kantone, die sich im Durchschnitt der Jahre 2004 und 2005 ergibt gemäss:
 
-- a. dem Bundesbeschluss vom 3. Oktober 2003[^61] zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen;
-- b. dem Bundesgesetz vom 6. Oktober 2006[^62] über die Schaffung und die Änderungen von Erlassen zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen;
+- a. dem Bundesbeschluss vom 3. Oktober 2003[^62] zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen;
+- b. dem Bundesgesetz vom 6. Oktober 2006[^63] über die Schaffung und die Änderungen von Erlassen zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen;
 - c. den Artikeln 3–9 und 23 FiLaG.
 
 ###### Art. 56 Beiträge an die Kantone
@@ -587,7 +587,7 @@ Die Globalbilanz der NFA zeigt die geschätzte finanzielle Nettobelastung oder N
 
 <sup>5</sup> Ein Kanton verliert seinen Anspruch auf den Härteausgleich ab dem Referenzjahr, in welchem sein Ressourcenindex auf über 100 Punkte steigt. Die Gesamtsumme des Härteausgleichs reduziert sich entsprechend.
 
-## 2a. Abschnitt:[^63] Temporäre Abfederungsmassnahmen
+## 2a. Abschnitt:[^64] Temporäre Abfederungsmassnahmen
 
 ###### Art. 56a
 
@@ -597,15 +597,15 @@ Die Globalbilanz der NFA zeigt die geschätzte finanzielle Nettobelastung oder N
 
 ## 3. Abschnitt: Wirksamkeitsbericht
 
-###### Art. 57[^64]
+###### Art. 57[^65]
 
-<sup>1</sup> Der Wirksamkeitsbericht für die Periode 2020–2025 umfasst eine zusätzliche Darstellung zur Umsetzung des Bundesgesetzes vom 28. September 2018[^65] über die Steuerreform und die AHV-Finanzierung in den Kantonen, namentlich der Instrumente des Abzugs von Forschungs- und Entwicklungsaufwand und des Abzugs für Eigenfinanzierung.
+<sup>1</sup> Der Wirksamkeitsbericht für die Periode 2020–2025 umfasst eine zusätzliche Darstellung zur Umsetzung des Bundesgesetzes vom 28. September 2018[^66] über die Steuerreform und die AHV-Finanzierung in den Kantonen, namentlich der Instrumente des Abzugs von Forschungs- und Entwicklungsaufwand und des Abzugs für Eigenfinanzierung.
 
 <sup>2</sup> Die Kantone stellen dem Bund die notwendigen Informationen zur Verfügung.
 
-## 3a. Abschnitt:[^66] Berechnung der massgebenden Gewinne der juristischen Personen
+## 3a. Abschnitt:[^67] Berechnung der massgebenden Gewinne der juristischen Personen
 
-###### Art. 57a[^67] Anwendung auf die Bemessungsjahre
+###### Art. 57a[^68] Anwendung auf die Bemessungsjahre
 
 <sup>1</sup> Für Bemessungsjahre bis 2019 gelten die Bestimmungen des 1. Titels 1. Kapitel 5. und 6. Abschnitt, für Bemessungsjahre ab 2020 die Bestimmungen des 6*a*. Abschnitts.
 
@@ -613,11 +613,11 @@ Die Globalbilanz der NFA zeigt die geschätzte finanzielle Nettobelastung oder N
 
 ###### Art. 57b Weiteranwendung der Faktoren Beta
 
-<sup>1</sup> Bei Gesellschaften, die ihren besonderen Steuerstatus nach Artikel 28 Absätze 2–4 StHG[^68] in der bis 31. Dezember 2019 geltenden Fassung verloren haben, werden in den Bemessungsjahren 2020–2024 die Faktoren Beta nach Artikel 23*a* Absatz 1 FiLaG auf den Gewinnanteil nach Artikel 17 Buchstabe b dieser Verordnung in der bis 31. Dezember 2025 geltenden Fassung angewendet. Dies gilt ebenso für Gesellschaften, die auf ihren Steuerstatus verzichtet haben, für die Bemessungsjahre 2017–2024. Die Gewinnanteile aus den Einkünften aus der Schweiz fliessen zu 100 Prozent in die Bemessungsgrundlage ein.
+<sup>1</sup> Bei Gesellschaften, die ihren besonderen Steuerstatus nach Artikel 28 Absätze 2–4 StHG[^69] in der bis 31. Dezember 2019 geltenden Fassung verloren haben, werden in den Bemessungsjahren 2020–2024 die Faktoren Beta nach Artikel 23*a* Absatz 1 FiLaG auf den Gewinnanteil nach Artikel 17 Buchstabe b dieser Verordnung in der bis 31. Dezember 2025 geltenden Fassung angewendet. Dies gilt ebenso für Gesellschaften, die auf ihren Steuerstatus verzichtet haben, für die Bemessungsjahre 2017–2024. Die Gewinnanteile aus den Einkünften aus der Schweiz fliessen zu 100 Prozent in die Bemessungsgrundlage ein.
 
-<sup>2</sup> Die Gewinne, die aufgrund der Reduktion des Volumens nach Artikel 23*a* Absatz 1 FiLaG nicht mehr der Gewichtung mit den Faktoren Beta unterstehen, werden nach Artikel 20*a* dieser Verordnung gewichtet.[^69]
+<sup>2</sup> Die Gewinne, die aufgrund der Reduktion des Volumens nach Artikel 23*a* Absatz 1 FiLaG nicht mehr der Gewichtung mit den Faktoren Beta unterstehen, werden nach Artikel 20*a* dieser Verordnung gewichtet.[^70]
 
-<sup>3</sup> Die Berechnung und die Faktoren Beta für das Referenzjahr 2020 sind in Anhang 6*a* festgelegt.[^70]
+<sup>3</sup> Die Berechnung und die Faktoren Beta für das Referenzjahr 2020 sind in Anhang 6*a* festgelegt.[^71]
 
 ###### Art. 57c Datenerhebung zur Weiteranwendung der Faktoren Beta
 
@@ -625,11 +625,11 @@ Die Globalbilanz der NFA zeigt die geschätzte finanzielle Nettobelastung oder N
 
 <sup>2</sup> Für den Gewinn dieser juristischen Personen richtet sich die Berechnung des mit dem entsprechenden Faktor Beta multiplizierten Gewinnanteils nach Artikel 57*b* Absatz 1 nach dem gewichteten Durchschnitt der letzten drei Jahre als juristische Person mit besonderem Steuerstatus.
 
-<sup>2bis</sup> Der nach Absatz 2 berechnete Gewinnanteil gilt für nicht definitiv veranlagte Gesellschaften in den Bemessungsjahren 2020–2024 als von gleichwertiger Qualität wie definitiv veranlagte Angaben nach Artikel 19 Absätze 5 und 6 in der Fassung vom 1. Januar 2016[^71].[^72]
+<sup>2bis</sup> Der nach Absatz 2 berechnete Gewinnanteil gilt für nicht definitiv veranlagte Gesellschaften in den Bemessungsjahren 2020–2024 als von gleichwertiger Qualität wie definitiv veranlagte Angaben nach Artikel 19 Absätze 5 und 6 in der Fassung vom 1. Januar 2016[^72].[^73]
 
 <sup>3</sup> Ist eine juristische Person mit besonderem Steuerstatus Gegenstand einer Umstrukturierung, so wird die Gewichtung nach Artikel 57*b* anteilsmässig berücksichtigt.
 
-###### Art. 57d[^73] Festlegung der Faktoren Zeta-1 und Zeta-2
+###### Art. 57d[^74] Festlegung der Faktoren Zeta-1 und Zeta-2
 
 <sup>1</sup> Sind für die Berechnung des Faktors Zeta-1 nach Artikel 20*b* Absatz 1 nicht Daten von sechs Bemessungsjahren verfügbar, so wird der Faktor Zeta-1 mit den Daten der verfügbaren Bemessungsjahre berechnet.
 
@@ -640,7 +640,7 @@ Liegen die Faktoren Zeta-1 und Zeta-2 in den Bemessungsjahren 2020–2026 ausser
 - a. für den Faktor Zeta-1: zwischen 27,3 und 37,3 Prozent;
 - b. für den Faktor Zeta-2: zwischen 27,5 und 37,5 Prozent.
 
-## 3b. Abschnitt:[^74] Ergänzungsbeiträge
+## 3b. Abschnitt:[^75] Ergänzungsbeiträge
 
 ###### Art. 57e Berechnungsgrundlage
 
@@ -660,8 +660,8 @@ Liegen die Faktoren Zeta-1 und Zeta-2 in den Bemessungsjahren 2020–2026 ausser
 
 Folgende Verordnungen werden aufgehoben:
 
-- 1. Verordnung vom 21. Dezember 1973[^75] über die Abstufung der Bundesbeiträge nach der Finanzkraft der Kantone.
-- 2. Verordnung vom 27. November 1989[^76] über den Finanzausgleich mit dem Kantonsanteil an der direkten Bundessteuer.
+- 1. Verordnung vom 21. Dezember 1973[^76] über die Abstufung der Bundesbeiträge nach der Finanzkraft der Kantone.
+- 2. Verordnung vom 27. November 1989[^77] über den Finanzausgleich mit dem Kantonsanteil an der direkten Bundessteuer.
 
 ###### Art. 59 Inkrafttreten
 
@@ -881,7 +881,7 @@ Anhang 4
 - <sub>[Bild]</sub> Reinvermögen
 - <sub>[Bild]</sub> Einkommenssteuereinnahmen der Kantone und Gemeinden
 - <sub>[Bild]</sub> Quellensteuereinnahmen der Kantone und Gemeinden
-- <sub>[Bild]</sub> Kantonsanteil an der direkten Bundessteuer nach Artikel 196 Absatz 1 DBG[^77]
+- <sub>[Bild]</sub> Kantonsanteil an der direkten Bundessteuer nach Artikel 196 Absatz 1 DBG[^78]
 - <sub>[Bild]</sub> Einkommenssteuereinnahmen der direkten Bundessteuer
 - <sub>[Bild]</sub> Massgebende Einkommen der natürlichen Personen
 - <sub>[Bild]</sub> Massgebende quellenbesteuerte Einkommen der natürlichen Personen
@@ -986,7 +986,7 @@ Anhang 6
 
 ## 1. Definition der Variablen und Parameter
 
-- π Kantonsanteil an der direkten Bundessteuer gemäss Artikel 196 Absatz 1 DBG[^78]
+- π Kantonsanteil an der direkten Bundessteuer gemäss Artikel 196 Absatz 1 DBG[^79]
 - TDBG Gewinnsteuersatz der direkten Bundessteuer gemäss Artikel 68 DBG
 - β* Basisfaktor gemäss Artikel 20 Absatz 1
 - ω Reduktionsfaktor (Entgelt an die Kantone für die Erhebung der direkten Bundessteuer)
@@ -1080,7 +1080,7 @@ Die Zeta-Faktoren gewichten die Gewinne der juristischen Personen im Ressourcenp
 | [Bild] | Gewinnsteuereinnahmen juristischer Personen der Kantone und Gemeinden (inklusive Kantonsanteile an der direkten Bundessteuer) |
 | [Bild] | Gewinnsteuereinnahmen juristischer Personen der Kantone und Gemeinden ohne Kantonsanteil an der direkten Bundessteuer |
 | [Bild] | Einkommens-, Quellen- und Vermögenssteuereinnahmen der Kantone und Gemeinden (inklusive Kantonsanteile an der direkten Bundessteuer) |
-| [Bild] | Ermässigung bei der Berechnung des steuerbaren Gewinns nach Art. 24*b* StHG[^79] des Kantons k |
+| [Bild] | Ermässigung bei der Berechnung des steuerbaren Gewinns nach Art. 24*b* StHG[^80] des Kantons k |
 | [Bild] | Gewinnsteuereinnahmen juristischer Personen der direkten Bundessteuer |
 | [Bild] | Kantonsanteil an der direkten Bundessteuer nach Artikel 196 Absatz 1 DBG |
 | [Bild] | Summe der Forschungs- und Entwicklungsaufwände nach Artikel 24*b* Absatz 3, jedoch ohne allfällige Abzüge nach Artikel 25*a* StHG der Unternehmen im Kanton k |
@@ -1651,10 +1651,10 @@ Anhang 17
 - – Einnahmen, Ausgaben und Schulden der Kantone
 - – Unterschiede in der Steuerbelastung
 - – Staats- und Fiskalquoten der Kantone und Gemeinden im nationalen und internationalen Vergleich
-- – Steuererleichterungen aufgrund des Bundesgesetzes vom 6. Oktober 1995[^80] zugunsten wirtschaftlicher Erneuerungsgebiete («Lex Bonny»)
+- – Steuererleichterungen aufgrund des Bundesgesetzes vom 6. Oktober 1995[^81] zugunsten wirtschaftlicher Erneuerungsgebiete («Lex Bonny»)
 - – Zu- und Abwanderungen von Steuerpflichtigen im nationalen und internationalen Verhältnis
 - – Effektive Grenz- und Durchschnittssteuerbelastungen der Kantone im nationalen und internationalen Vergleich
-- – Anzahl Gesellschaften mit ermässigter Besteuerung von Gewinnen aus Patenten und vergleichbaren Rechten nach Artikel 24*b* Absatz 1 StHG[^81]
+- – Anzahl Gesellschaften mit ermässigter Besteuerung von Gewinnen aus Patenten und vergleichbaren Rechten nach Artikel 24*b* Absatz 1 StHG[^82]
 - – Interdependenz zwischen Steuerbelastung in einem Kanton und dem Immobilienmarkt in diesem Kanton
 - – Auswirkungen wichtiger fiskalpolitischer Entscheide auf andere Kantone
 - – Auswirkungen des Härteausgleichs auf die standardisierten Steuererträge der Kantone
@@ -1921,8 +1921,8 @@ Anhang 20
 [^5]: Aufgehoben durch Ziff. I der V vom 30. Okt. 2013, mit Wirkung seit 1. Jan. 2014 (AS 2013 3809).
 [^6]: Fassung gemäss Ziff. I der V vom 4. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4753).
 [^7]: Fassung gemäss Ziff. I der V vom 4. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4753).
-[^8]: Fassung gemäss Ziff. I der V vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3823).
-[^9]: SR 431.012.1
+[^8]: Fassung gemäss Anhang 3 Ziff. 9 der Bundesstatistikverordnung vom 30. April 2025, in Kraft seit 1. Juni 2025 (AS 2025 318).
+[^9]: SR 431.011
 [^10]: SR 642.11
 [^11]: Eingefügt durch Ziff. I der V vom 4. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4753).
 [^12]: SR 642.11
@@ -1960,38 +1960,39 @@ Anhang 20
 [^44]: Aufgehoben durch Ziff. I der V vom 4. Nov. 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 4753).
 [^45]: Fassung gemäss Ziff. I der V vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3823).
 [^46]: Fassung gemäss Ziff. I der V vom 4. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4753).
-[^47]: SR 431.012.1
-[^48]: SR 831.30
-[^49]: Fassung gemäss Ziff. I der V vom 4. Nov. 2015, in Kraft seit 1. Jan. 2017 (AS 2015 4753).
-[^50]: Fassung gemäss Ziff. I der V vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3823).
-[^51]: Fassung gemäss Ziff. I der V vom 4. Nov. 2015, in Kraft seit 1. Jan. 2017 (AS 2015 4753).
-[^52]: Aufgehoben durch Ziff. I der V vom 4. Nov. 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 4753).
+[^47]: SR 431.011
+[^48]: Fassung gemäss Anhang 3 Ziff. 9 der Bundesstatistikverordnung vom 30. April 2025, in Kraft seit 1. Juni 2025 (AS 2025 318).
+[^49]: SR 831.30
+[^50]: Fassung gemäss Ziff. I der V vom 4. Nov. 2015, in Kraft seit 1. Jan. 2017 (AS 2015 4753).
+[^51]: Fassung gemäss Ziff. I der V vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3823).
+[^52]: Fassung gemäss Ziff. I der V vom 4. Nov. 2015, in Kraft seit 1. Jan. 2017 (AS 2015 4753).
 [^53]: Aufgehoben durch Ziff. I der V vom 4. Nov. 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 4753).
-[^54]: Fassung gemäss Ziff. I der V vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3823).
-[^55]: Eingefügt durch Ziff. I der V vom 16. Nov. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 5823).
-[^56]: Fassung gemäss Ziff. I der V vom 7. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4653).
-[^57]: Fassung gemäss Ziff. I der V vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3823).
+[^54]: Aufgehoben durch Ziff. I der V vom 4. Nov. 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 4753).
+[^55]: Fassung gemäss Ziff. I der V vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3823).
+[^56]: Eingefügt durch Ziff. I der V vom 16. Nov. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 5823).
+[^57]: Fassung gemäss Ziff. I der V vom 7. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4653).
 [^58]: Fassung gemäss Ziff. I der V vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3823).
-[^59]: Aufgehoben durch Ziff. I der V vom 6. Nov. 2019, mit Wirkung seit 1. Jan. 2020 (AS 2019 3823).
-[^60]: Aufgehoben durch Ziff. I der V vom 4. Nov. 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 4753).
-[^61]: AS 2007 5765
-[^62]: AS 2007 5779
-[^63]: Eingefügt durch Ziff. I der V vom 6. Nov. 2019, in Kraft seit 1. Jan. 2021 (AS 2019 3823).
-[^64]: Fassung gemäss Ziff. I der V vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3823).
-[^65]: AS 2019 2395
-[^66]: Eingefügt durch Ziff. I der V vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3823).
-[^67]: In Kraft seit 1. Jan. 2024 (AS 2019 3823).
-[^68]: SR 642.14
-[^69]: In Kraft seit 1. Jan. 2024 (AS 2019 3823).
+[^59]: Fassung gemäss Ziff. I der V vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3823).
+[^60]: Aufgehoben durch Ziff. I der V vom 6. Nov. 2019, mit Wirkung seit 1. Jan. 2020 (AS 2019 3823).
+[^61]: Aufgehoben durch Ziff. I der V vom 4. Nov. 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 4753).
+[^62]: AS 2007 5765
+[^63]: AS 2007 5779
+[^64]: Eingefügt durch Ziff. I der V vom 6. Nov. 2019, in Kraft seit 1. Jan. 2021 (AS 2019 3823).
+[^65]: Fassung gemäss Ziff. I der V vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3823).
+[^66]: AS 2019 2395
+[^67]: Eingefügt durch Ziff. I der V vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3823).
+[^68]: In Kraft seit 1. Jan. 2024 (AS 2019 3823).
+[^69]: SR 642.14
 [^70]: In Kraft seit 1. Jan. 2024 (AS 2019 3823).
-[^71]: AS 2015 4753
-[^72]: Eingefügt durch Ziff. I der V vom 16. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 761).
-[^73]: In Kraft seit 1. Jan. 2024 (AS 2019 3823).
-[^74]: Eingefügt durch Ziff. I der V vom 6. Nov. 2019, in Kraft seit 1. Jan. 2024 (AS 2019 3823).
-[^75]: [AS 1974 146]
-[^76]: [AS 1989 2470; 2002 3069]
-[^77]: SR 642.11
+[^71]: In Kraft seit 1. Jan. 2024 (AS 2019 3823).
+[^72]: AS 2015 4753
+[^73]: Eingefügt durch Ziff. I der V vom 16. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 761).
+[^74]: In Kraft seit 1. Jan. 2024 (AS 2019 3823).
+[^75]: Eingefügt durch Ziff. I der V vom 6. Nov. 2019, in Kraft seit 1. Jan. 2024 (AS 2019 3823).
+[^76]: [AS 1974 146]
+[^77]: [AS 1989 2470; 2002 3069]
 [^78]: SR 642.11
-[^79]: SR 642.14
-[^80]: [AS 1996 1918, 2001 1911, 2006 2197 Anhang Ziff. 144 4301. AS 2007 681 Anhang Ziff. I 4]. Siehe heute: das BG vom 6. Okt. 2006 über die Regionalpolitik (SR 901.0).
-[^81]: SR 642.14
+[^79]: SR 642.11
+[^80]: SR 642.14
+[^81]: [AS 1996 1918, 2001 1911, 2006 2197 Anhang Ziff. 144 4301. AS 2007 681 Anhang Ziff. I 4]. Siehe heute: das BG vom 6. Okt. 2006 über die Regionalpolitik (SR 901.0).
+[^82]: SR 642.14
