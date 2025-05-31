@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/14"
 title: "Ordinanza del 21 dicembre 2006 sugli impianti a fune adibiti al trasporto di persone (Ordinanza sugli impianti a fune; OIFT)"
 short: "OIFT"
 lang: "it"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/14/20250101/it/xml/fedlex-data-admin-ch-eli-cc-2007-14-20250101-it-xml-1.xml"
+version: "2025-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/14/20250601/it/xml/fedlex-data-admin-ch-eli-cc-2007-14-20250601-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sugli impianti a fune adibiti al trasporto di persone
 
 (Ordinanza sugli impianti a fune; OIFT)
 
-del 21 dicembre 2006 (Stato 1° gennaio 2025)
+del 21 dicembre 2006 (Stato 1° giugno 2025)
 
 Il Consiglio federale svizzero,
 
@@ -166,24 +166,24 @@ Chi intende mettere in esercizio impianti a fune o mettere a disposizione sul me
 
 ###### Art. 10 Statistica e pubblicazione dei dati
 
-<sup>1</sup> I dati destinati alla statistica dei trasporti pubblici sono raccolti conformemente all’ordinanza del 30 giugno 1993[^40] sull’esecuzione di rilevazioni statistiche federali.
+<sup>1</sup> I dati destinati all’indagine per la statistica dei trasporti pubblici sono raccolti conformemente all’ordinanza del 30 aprile 2025[^40] sulla statistica federale.[^41]
 
 <sup>2</sup> Le prestazioni d’esercizio, le prestazioni di trasporto e l’effettivo del personale delle imprese di trasporto a fune possono essere resi pubblici.
 
-# Capitolo 2: Costruzione e modifica di impianti a fune soggetti a concessione federale[^41]
+# Capitolo 2: Costruzione e modifica di impianti a fune soggetti a concessione federale[^42]
 
-## Sezione 1: Procedura d’approvazione dei piani[^42]
+## Sezione 1: Procedura d’approvazione dei piani[^43]
 
 ###### Art. 11 Domanda
 
 <sup>1</sup>
 
-Assieme alla domanda di approvazione dei piani, occorre presentare all’Ufficio federale dei trasporti (UFT):[^43]
+Assieme alla domanda di approvazione dei piani, occorre presentare all’Ufficio federale dei trasporti (UFT):[^44]
 
-- a.[^44] in merito alla sicurezza, i documenti di cui all’allegato 1;
+- a.[^45] in merito alla sicurezza, i documenti di cui all’allegato 1;
 - b. per impianti a fune con più di 8 posti a sedere per unità di trasporto, i documenti concernenti i diritti dei disabili;
-- c.[^45] per impianti di nuova costruzione, impianti sostitutivi e modifiche di cui all’articolo 2 dell’ordinanza del 19 ottobre 1988[^46] concernente l’esame dell’impatto sull’ambiente, un rapporto sull’impatto ambientale secondo l’articolo 10*b* della legge del 7 ottobre 1983[^47] sulla protezione dell’ambiente;
-- d.[^48] un rapporto concernente il rispetto della pianificazione del territorio, attento in particolare alla conformità con i piani direttori e i piani d’utilizzazione;
+- c.[^46] per impianti di nuova costruzione, impianti sostitutivi e modifiche di cui all’articolo 2 dell’ordinanza del 19 ottobre 1988[^47] concernente l’esame dell’impatto sull’ambiente, un rapporto sull’impatto ambientale secondo l’articolo 10*b* della legge del 7 ottobre 1983[^48] sulla protezione dell’ambiente;
+- d.[^49] un rapporto concernente il rispetto della pianificazione del territorio, attento in particolare alla conformità con i piani direttori e i piani d’utilizzazione;
 - e. le prove che sono stati acquisiti o assicurati i diritti necessari alla costruzione e all’esercizio dell’impianto;
 - f. i documenti necessari per valutare il rispetto delle altre prescrizioni determinanti; e
 - g. la domanda di concessione.
@@ -196,21 +196,21 @@ Assieme alla domanda di approvazione dei piani, occorre presentare all’Ufficio
 
 <sup>5</sup> Se i documenti sono incompleti o imprecisi, l’UFT accorda al richiedente la possibilità di completarli o riformularli in modo più accurato.
 
-###### Art. 12 Analisi di sicurezza e rapporto di sicurezza[^49]
+###### Art. 12 Analisi di sicurezza e rapporto di sicurezza[^50]
 
-<sup>1</sup> L’analisi di sicurezza e il rapporto di sicurezza sono disciplinati dall’articolo 8 del regolamento UE sugli impianti a fune[^50].[^51]
+<sup>1</sup> L’analisi di sicurezza e il rapporto di sicurezza sono disciplinati dall’articolo 8 del regolamento UE sugli impianti a fune[^51].[^52]
 
 <sup>2</sup> Il rapporto di sicurezza illustra le misure in grado di ovviare ai rischi e di garantire che l’impianto a fune previsto rispetti le disposizioni di sicurezza e ottenga il relativo attestato (art. 26).
 
 <sup>3</sup> Il rapporto di sicurezza elenca tutti i componenti di sicurezza e i sottosistemi dell’impianto a fune e tutti i componenti dell’infrastruttura rilevanti ai fini della sicurezza.
 
-###### Art. 13[^52] Picchettamento
+###### Art. 13[^53] Picchettamento
 
 <sup>1</sup>
 
 Per il picchettamento si applicano le seguenti disposizioni:
 
-- a. le aree destinate a misure compensatrici secondo l’articolo 18 della legge federale del 1° luglio 1966[^53] sulla protezione della natura e del paesaggio sono segnalate;
+- a. le aree destinate a misure compensatrici secondo l’articolo 18 della legge federale del 1° luglio 1966[^54] sulla protezione della natura e del paesaggio sono segnalate;
 - b. i bordi esterni dei fabbricati e delle costruzioni di genio civile appartenenti all’impianto sono segnalati da profili; nel caso dei sostegni, al di fuori delle zone residenziali sono segnalate solo le ubicazioni e gli angoli delle fondazioni.
 
 <sup>2</sup> L’UFT può esigere che l’altezza dei sostegni sia segnalata anche al di fuori delle zone residenziali.
@@ -244,13 +244,13 @@ L’UFT può vincolare l’approvazione dei piani alla condizione di provare, al
 
 ###### Art. 18 Inizio della costruzione
 
-<sup>1</sup> ...[^54]
+<sup>1</sup> ...[^55]
 
 <sup>2</sup>
 
-Una volta approvati i piani, l’UFT può autorizzare l’inizio immediato della costruzione dell’impianto o di parti dell’impianto, purché:[^55]
+Una volta approvati i piani, l’UFT può autorizzare l’inizio immediato della costruzione dell’impianto o di parti dell’impianto, purché:[^56]
 
-- a.[^56] non vi siano opposizioni inevase;
+- a.[^57] non vi siano opposizioni inevase;
 - b. il Cantone interessato e i servizi competenti della Confederazione non abbiano sollevato obiezioni; e
 - c. l’inizio dei lavori non comporti alcuna modifica irreversibile.
 
@@ -260,7 +260,7 @@ A condizione che esista un interesse legittimo, il richiedente può domandare ch
 
 ## Sezione 2: Concessione
 
-###### Art. 19a[^57] Condizioni per il rilascio
+###### Art. 19a[^58] Condizioni per il rilascio
 
 <sup>1</sup> La concessione può essere rilasciata solo se l’impresa adempie le condizioni per il suo rilascio.
 
@@ -286,7 +286,7 @@ Per la valutazione dei punti elencati il richiedente deve fornire le seguenti in
 
 <sup>4</sup> Il richiedente deve garantire il rispetto delle disposizioni di legge.
 
-###### Art. 20[^58] Domanda
+###### Art. 20[^59] Domanda
 
 <sup>1</sup> Assieme alla domanda di concessione il richiedente deve presentare all’UFT la domanda di approvazione dei piani.
 
@@ -305,11 +305,11 @@ Con la domanda per il primo rilascio della concessione occorre presentare:
 
 <sup>5</sup> Sono applicabili le disposizioni dell’articolo 11 capoversi 3 e 5.
 
-###### Art. 20a[^59] Consultazione
+###### Art. 20a[^60] Consultazione
 
 I Cantoni e le cerchie interessate vengono consultati nell’ambito della procedura di approvazione dei piani.
 
-###### Art. 20b[^60] Durata
+###### Art. 20b[^61] Durata
 
 <sup>1</sup> La concessione è rilasciata o rinnovata per 40 anni.
 
@@ -320,7 +320,7 @@ Può essere rilasciata o rinnovata per una durata inferiore se ciò è giustific
 - a. il richiedente lo richiede;
 - b. è prevedibile che le condizioni di rilascio saranno adempiute per un periodo inferiore a 40 anni.
 
-###### Art. 21[^61] Rinnovo
+###### Art. 21[^62] Rinnovo
 
 <sup>1</sup> La domanda di rinnovo della concessione deve essere inoltrata all’UFT al più tardi tre mesi prima della scadenza della concessione.
 
@@ -340,13 +340,13 @@ Può essere rilasciata o rinnovata per una durata inferiore se ciò è giustific
 
 <sup>3</sup> Un aumento della capacità oraria inferiore al 30 per cento e alle 300 persone non è considerato come una modifica.
 
-<sup>4</sup> Non è necessaria una modifica della concessione se, per al massimo un anno, la prestazione di trasporto è fornita del tutto o in parte con un mezzo di trasporto diverso da quello previsto nella concessione. Su richiesta, l’UFT può prorogare il termine.[^62]
+<sup>4</sup> Non è necessaria una modifica della concessione se, per al massimo un anno, la prestazione di trasporto è fornita del tutto o in parte con un mezzo di trasporto diverso da quello previsto nella concessione. Su richiesta, l’UFT può prorogare il termine.[^63]
 
 ###### Art. 23 Trasferimento
 
 Su domanda, l’UFT può trasferire la concessione a un’altra persona, previo accordo del titolare, purché questa soddisfi le condizioni previste per il rilascio.
 
-###### Art. 23a[^63] Contratto d’esercizio
+###### Art. 23a[^64] Contratto d’esercizio
 
 <sup>1</sup> Il titolare della concessione può trasferire a terzi singoli diritti e obblighi, in particolare quelli relativi all’esecuzione delle corse, mediante un contratto d’esercizio.
 
@@ -356,7 +356,7 @@ Su domanda, l’UFT può trasferire la concessione a un’altra persona, previo 
 
 <sup>4</sup> Su richiesta, i contratti d’esercizio sono inviati all’UFT per informazione.
 
-###### Art. 24[^64] Fine della concessione
+###### Art. 24[^65] Fine della concessione
 
 <sup>1</sup> La concessione può essere soppressa su richiesta del suo titolare. Gli obblighi di trasporto, quelli relativi all’orario e all’esercizio valgono fino alla soppressione della concessione.
 
@@ -372,13 +372,13 @@ L’autorizzazione si estingue:
 - d. alla sua revoca;
 - e. tre anni dopo l’estinzione dell’autorizzazione d’esercizio.
 
-###### Art. 25[^65] Consultazione dei Cantoni
+###### Art. 25[^66] Consultazione dei Cantoni
 
 <sup>1</sup> Prima del rinnovo, della modifica, del trasferimento, del ritiro o della revoca di una concessione i Cantoni coinvolti devono essere consultati.
 
 <sup>2</sup> La consultazione dei Comuni compete ai Cantoni.
 
-###### Art. 25a[^66] Designazione ufficiale
+###### Art. 25a[^67] Designazione ufficiale
 
 <sup>1</sup> L’UFT stabilisce la designazione ufficiale e le iniziali dell’impresa d’intesa con quest’ultima.
 
@@ -397,14 +397,14 @@ L’autorizzazione si estingue:
 A tal fine:
 
 - a. presenta gli attestati di conformità (art. 28) e i rapporti di periti (art. 29) necessari;
-- b.[^67] prova che l’impianto a fune è stato costruito, trasformato o modificato conformemente alle disposizioni (art. 30);
+- b.[^68] prova che l’impianto a fune è stato costruito, trasformato o modificato conformemente alle disposizioni (art. 30);
 - c. presenta gli ulteriori documenti di cui all’allegato 3.
 
 ###### Art. 27 Controlli svolti da organismi indipendenti
 
-I componenti rilevanti ai fini della sicurezza devono essere controllati da un organismo indipendente; esso verifica che tali componenti soddisfino i requisiti essenziali. Fornisce un attestato di conformità o un rapporto di perizia[^68].
+I componenti rilevanti ai fini della sicurezza devono essere controllati da un organismo indipendente; esso verifica che tali componenti soddisfino i requisiti essenziali. Fornisce un attestato di conformità o un rapporto di perizia[^69].
 
-###### Art. 28[^69] Attestato di conformità
+###### Art. 28[^70] Attestato di conformità
 
 <sup>1</sup>
 
@@ -422,7 +422,7 @@ All’attestato di conformità per un sottosistema devono essere allegati i segu
 - c. un elenco delle caratteristiche che definiscono il campo di impiego del sottosistema;
 - d. le istruzioni di funzionamento e di manutenzione, oppure le indicazioni per la loro redazione.
 
-<sup>3</sup> Se necessario, l’autorità competente per il rilascio dell’autorizzazione può richiedere altri documenti, in conformità con l’articolo 11 paragrafo 2 e l’allegato VIII del regolamento UE sugli impianti a fune[^70].
+<sup>3</sup> Se necessario, l’autorità competente per il rilascio dell’autorizzazione può richiedere altri documenti, in conformità con l’articolo 11 paragrafo 2 e l’allegato VIII del regolamento UE sugli impianti a fune[^71].
 
 <sup>4</sup> I documenti presentati devono essere redatti in una lingua ufficiale della Confederazione oppure in inglese.
 
@@ -432,20 +432,20 @@ All’attestato di conformità per un sottosistema devono essere allegati i segu
 
 Occorre un rapporto di perizia per verificare:
 
-- a. la convenzione d’utilizzazione[^71] e la base del progetto;
+- a. la convenzione d’utilizzazione[^72] e la base del progetto;
 - b. i punti di contatto tra i sottosistemi e tra i sottosistemi e l’infrastruttura;
 - c. le prove della solidità, della resistenza alla fatica e dell’idoneità dei componenti rilevanti ai fini della sicurezza.
 
-<sup>2</sup> Nel redigere il rapporto di perizia secondo il capoverso 1 lettera a devono essere considerate le conclusioni delle perizie sui fattori ambientali.[^72]
+<sup>2</sup> Nel redigere il rapporto di perizia secondo il capoverso 1 lettera a devono essere considerate le conclusioni delle perizie sui fattori ambientali.[^73]
 
 <sup>3</sup>
 
 Nel caso di trasformazioni e modifiche il rapporto di perizia è necessario unicamente:
 
 - a. per la parte dell’impianto trasformata o modificata;
-- b. se la trasformazione o la modifica può ripercuotersi sul resto dell’impianto o sull’esercizio.[^73]
+- b. se la trasformazione o la modifica può ripercuotersi sul resto dell’impianto o sull’esercizio.[^74]
 
-###### Art. 30[^74] Prova della realizzazione conforme alle prescrizioni e dell’idoneità all’esercizio
+###### Art. 30[^75] Prova della realizzazione conforme alle prescrizioni e dell’idoneità all’esercizio
 
 <sup>1</sup>
 
@@ -458,12 +458,12 @@ Il richiedente è tenuto a provare all’autorità competente per il rilascio de
 
 <sup>3</sup>
 
-Il richiedente deve provare, fornendo all’autorità competente per il rilascio dell’autorizzazione le dichiarazioni di conformità del fabbricante di cui all’articolo 19 e all’allegato IX del regolamento UE sugli impianti a fune[^75], che le parti seguenti sono state realizzate conformemente ai requisiti essenziali di cui all’allegato II del regolamento UE sugli impianti a fune:
+Il richiedente deve provare, fornendo all’autorità competente per il rilascio dell’autorizzazione le dichiarazioni di conformità del fabbricante di cui all’articolo 19 e all’allegato IX del regolamento UE sugli impianti a fune[^76], che le parti seguenti sono state realizzate conformemente ai requisiti essenziali di cui all’allegato II del regolamento UE sugli impianti a fune:
 
 - a. i componenti di sicurezza;
-- b. i sottosistemi di cui all’allegato I del regolamento UE sugli impianti a fune.[^76]
+- b. i sottosistemi di cui all’allegato I del regolamento UE sugli impianti a fune.[^77]
 
-###### Art. 31[^77]
+###### Art. 31[^78]
 
 ###### Art. 32 Modifiche di progetto prima dell’autorizzazione d’esercizio
 
@@ -473,7 +473,7 @@ Il richiedente deve provare, fornendo all’autorità competente per il rilascio
 
 ###### Art. 33 Controllo da parte dell’autorità competente per il rilascio dell’autorizzazione
 
-<sup>1</sup> L’autorità competente per il rilascio dell’autorizzazione controlla che siano stati presentati tutti i documenti necessari per l’attestato di sicurezza.[^78]
+<sup>1</sup> L’autorità competente per il rilascio dell’autorizzazione controlla che siano stati presentati tutti i documenti necessari per l’attestato di sicurezza.[^79]
 
 <sup>2</sup>
 
@@ -493,7 +493,7 @@ Prima del rilascio dell’autorizzazione d’esercizio possono essere trasportat
 
 <sup>2</sup> L’autorità competente per il rilascio dell’autorizzazione non è vincolata da tale annuncio.
 
-###### Art. 35a[^79] Rilascio dell’autorizzazione d’esercizio
+###### Art. 35a[^80] Rilascio dell’autorizzazione d’esercizio
 
 <sup>1</sup> Le autorizzazioni d’esercizio vengono rilasciate previa domanda.
 
@@ -501,15 +501,15 @@ Prima del rilascio dell’autorizzazione d’esercizio possono essere trasportat
 
 <sup>3</sup> Le autorizzazioni d’esercizio cantonali possono essere rilasciate a tempo determinato.
 
-###### Art. 36[^80] Trasformazioni e modifiche dopo il rilascio dell’autorizzazione d’esercizio
+###### Art. 36[^81] Trasformazioni e modifiche dopo il rilascio dell’autorizzazione d’esercizio
 
-<sup>1</sup> Se l’impresa di trasporto a fune prevede di modificare l’impianto a fune o l’esercizio, è tenuta a presentare previamente una domanda all’autorità competente per il rilascio dell’autorizzazione; fanno eccezione le modifiche di cui all’articolo 36*a*.[^81]
+<sup>1</sup> Se l’impresa di trasporto a fune prevede di modificare l’impianto a fune o l’esercizio, è tenuta a presentare previamente una domanda all’autorità competente per il rilascio dell’autorizzazione; fanno eccezione le modifiche di cui all’articolo 36*a*.[^82]
 
 <sup>2</sup> L’autorità competente per il rilascio dell’autorizzazione comunica al richiedente la procedura da seguire e la documentazione da presentare.
 
-<sup>3</sup> Se l’approvazione dei piani o l’autorizzazione d’esercizio esistente non contempla modifiche dell’impianto a fune o dell’esercizio, occorre chiedere l’adeguamento della rispettiva autorizzazione oppure il rilascio di una nuova approvazione dei piani e dell’autorizzazione d’esercizio.[^82]
+<sup>3</sup> Se l’approvazione dei piani o l’autorizzazione d’esercizio esistente non contempla modifiche dell’impianto a fune o dell’esercizio, occorre chiedere l’adeguamento della rispettiva autorizzazione oppure il rilascio di una nuova approvazione dei piani e dell’autorizzazione d’esercizio.[^83]
 
-###### Art. 36a[^83] Modifiche non soggette ad approvazione e ad autorizzazione
+###### Art. 36a[^84] Modifiche non soggette ad approvazione e ad autorizzazione
 
 <sup>1</sup> Le modifiche dell’impianto a fune o dell’esercizio non sono soggette ad approvazione e ad autorizzazione se soddisfano le condizioni di cui all’articolo 15*a* capoverso 1 LIFT e se non sono sostanziali.
 
@@ -529,11 +529,11 @@ Non sono sostanziali le modifiche tecniche che non incidono sui punti di contatt
 
 <sup>1</sup> Se un componente rilevante ai fini della sicurezza è sostituito con un componente dello stesso tipo, il gestore è tenuto a provare che esso è stato costruito conformemente alle disposizioni.
 
-<sup>2</sup> A titolo di prova deve essere presentata una dichiarazione di conformità del fabbricante e, se necessario, un attestato di conformità valido oppure un rapporto di perizia valido e documenti che attestano in modo verificabile che si tratta di un componente dello stesso tipo.[^84]
+<sup>2</sup> A titolo di prova deve essere presentata una dichiarazione di conformità del fabbricante e, se necessario, un attestato di conformità valido oppure un rapporto di perizia valido e documenti che attestano in modo verificabile che si tratta di un componente dello stesso tipo.[^85]
 
-###### Art. 38[^85]
+###### Art. 38[^86]
 
-###### Art. 39[^86] Trasferimento dell’autorizzazione d’esercizio
+###### Art. 39[^87] Trasferimento dell’autorizzazione d’esercizio
 
 <sup>1</sup> L’autorità competente per il rilascio dell’autorizzazione d’esercizio può trasferirla a un’altra persona. Questa deve farne domanda.
 
@@ -549,7 +549,7 @@ La domanda, inoltre, deve:
 
 <sup>4</sup> Il titolare dell’autorizzazione d’esercizio non ha il diritto di affidare la gestione a terzi.
 
-###### Art. 40 Fine dell’autorizzazione[^87]
+###### Art. 40 Fine dell’autorizzazione[^88]
 
 <sup>1</sup> Su richiesta del suo titolare, l’autorizzazione d’esercizio può essere soppressa.
 
@@ -562,23 +562,23 @@ L’autorizzazione si estingue:
 - a. alla sua scadenza;
 - b. alla sua soppressione;
 - c. alla sua revoca;
-- d. tre anni dopo la sospensione dell’esercizio regolare e professionale.[^88]
+- d. tre anni dopo la sospensione dell’esercizio regolare e professionale.[^89]
 
 ## Sezione 2: Organizzazione dell’esercizio
 
-###### Art. 41[^89] Requisiti generali
+###### Art. 41[^90] Requisiti generali
 
 <sup>1</sup> L’impresa di trasporto a fune è responsabile degli aspetti dell’esercizio e della manutenzione dell’impianto a fune rilevanti per la sicurezza.
 
 <sup>2</sup> L’organizzazione dell’esercizio e della manutenzione dell’impianto a fune (organizzazione dell’esercizio) è adeguata alle dimensioni, alle particolarità tecniche dell’impianto e ai rischi legati alla sua ubicazione; garantisce inoltre uno svolgimento impeccabile dei compiti.
 
-###### Art. 42 e43[^90]
+###### Art. 42 e43[^91]
 
 ###### Art. 44 Organizzazione di recupero in linea
 
 <sup>1</sup> L’impresa di trasporto a fune è tenuta a dimostrare che il recupero in linea è realizzabile in qualsiasi momento, in tutti i regimi d’esercizio ammissibili, rapidamente e in modo sicuro.
 
-<sup>2</sup> A tale scopo effettua apposite esercitazioni almeno una volta all’anno nella misura necessaria.[^91]
+<sup>2</sup> A tale scopo effettua apposite esercitazioni almeno una volta all’anno nella misura necessaria.[^92]
 
 ## Sezione 3: Personale e direzione tecnica
 
@@ -590,9 +590,9 @@ L’autorizzazione si estingue:
 
 <sup>3</sup> L’effettivo del personale deve essere in grado di garantire un esercizio sicuro e una manutenzione conforme alle prescrizioni.
 
-<sup>4</sup> ...[^92]
+<sup>4</sup> ...[^93]
 
-###### Art. 46[^93] Direzione tecnica
+###### Art. 46[^94] Direzione tecnica
 
 <sup>1</sup> Il capotecnico deve possedere le conoscenze e l’esperienza necessarie all’esercizio e alla manutenzione di costruzioni, impianti e veicoli.
 
@@ -608,7 +608,7 @@ L’autorizzazione si estingue:
 
 <sup>7</sup> In caso di guasti o incidenti, il capotecnico o il suo sostituto prendono le necessarie disposizioni.
 
-###### Art. 46a[^94] Capitecnici
+###### Art. 46a[^95] Capitecnici
 
 <sup>1</sup>
 
@@ -617,9 +617,9 @@ I capitecnici di impianti soggetti a concessione federale devono:
 - a. possedere un attestato professionale federale di specialista degli impianti di trasporto a fune; e
 - b. disporre di due anni di esperienza d’esercizio nel settore degli impianti di trasporto a fune.
 
-<sup>2</sup> La Segreteria di Stato per la formazione, la ricerca e l’innovazione può riconoscere attestati equivalenti conseguiti all’estero[^95].
+<sup>2</sup> La Segreteria di Stato per la formazione, la ricerca e l’innovazione può riconoscere attestati equivalenti conseguiti all’estero[^96].
 
-###### Art. 46b[^96] Sostituti dei capitecnici
+###### Art. 46b[^97] Sostituti dei capitecnici
 
 I sostituti dei capitecnici di impianti soggetti a concessione federale devono:
 
@@ -627,17 +627,17 @@ I sostituti dei capitecnici di impianti soggetti a concessione federale devono:
 - b. aver svolto una formazione professionale di base nell’industria metalmeccanica, dei macchinari o elettrica, o essere in possesso di un diploma di laurea triennale in ingegneria in ambito tecnico, e disporre di due anni di esperienza d’esercizio nel settore degli impianti di trasporto a fune; oppure
 - c. disporre di quattro anni di esperienza d’esercizio nel settore degli impianti di trasporto a fune.
 
-###### Art. 46c[^97] Capitecnici di impianti a fune soggetti ad autorizzazione cantonale
+###### Art. 46c[^98] Capitecnici di impianti a fune soggetti ad autorizzazione cantonale
 
 Per gli impianti a fune soggetti ad autorizzazione cantonale di costruzione e d’esercizio, i Cantoni emanano prescrizioni concernenti la formazione e l’esperienza d’esercizio dei capitecnici e dei loro sostituti. A tale scopo, consultano preventivamente il servizio tecnico di controllo del CITS e l’associazione Funivie Svizzere.
 
-###### Art. 47[^98] Doveri delle imprese di trasporto a fune
+###### Art. 47[^99] Doveri delle imprese di trasporto a fune
 
 <sup>1</sup> L’impresa di trasporto a fune nomina un capotecnico e almeno un suo sostituto e ne comunica i nominativi all’autorità di vigilanza.
 
 <sup>2</sup> Assicura che il capotecnico e il suo sostituto dispongano durevolmente delle conoscenze necessarie nel loro settore di attività; in particolare assicura che siano sempre informati sulle regole riconosciute della tecnica come pure sulle prescrizioni e norme applicabili.
 
-###### Art. 47a[^99] Divieto di esercitare l’attività
+###### Art. 47a[^100] Divieto di esercitare l’attività
 
 L’autorità di vigilanza vieta a una persona, a tempo indeterminato, di esercitare l’attività di capotecnico, ovvero di sostituto del capotecnico, se:
 
@@ -645,7 +645,7 @@ L’autorità di vigilanza vieta a una persona, a tempo indeterminato, di eserci
 - b. la persona in questione soffre di una forma di dipendenza che potrebbe compromettere l’idoneità a svolgere l’attività rilevante per la sicurezza;
 - c. per il suo precedente comportamento, non dà garanzie che in futuro rispetterà le prescrizioni nello svolgimento dell’attività rilevante per la sicurezza.
 
-## Sezione 3a:[^100] Capacità di prestare servizio
+## Sezione 3a:[^101] Capacità di prestare servizio
 
 ###### Art. 47b Autodisciplina e notifica di capacità compromesse
 
@@ -669,7 +669,7 @@ Una persona che svolge attività rilevanti per la sicurezza è considerata incap
 - a. presenta una concentrazione di alcol nel sangue pari o superiore allo 0,50 per mille; oppure
 - b. ha nell’organismo una quantità di alcol che determina una concentrazione di alcol nel sangue pari o superiore allo 0,50 per mille.
 
-<sup>2</sup> È considerata qualificata ai sensi dell’articolo 87 capoverso 1 della legge federale del 20 dicembre 1957[^101] sulle ferrovie (Lferr) una concentrazione di alcol nel sangue pari o superiore allo 0,80 per mille.
+<sup>2</sup> È considerata qualificata ai sensi dell’articolo 87 capoverso 1 della legge federale del 20 dicembre 1957[^102] sulle ferrovie (Lferr) una concentrazione di alcol nel sangue pari o superiore allo 0,80 per mille.
 
 <sup>3</sup>
 
@@ -683,7 +683,7 @@ Una persona è considerata incapace di prestare servizio per influsso di stupefa
 - f. MDEA (metilendiossietilamfetamina) 15µg/L
 - g. MDMA (metilendiossimetilamfetamina) 15µg/L
 
-<sup>4</sup> L’UFT emana una direttiva concernente la prova della presenza di alcol e altre sostanze che diminuiscono l’idoneità a prestare servizio.[^102]
+<sup>4</sup> L’UFT emana una direttiva concernente la prova della presenza di alcol e altre sostanze che diminuiscono l’idoneità a prestare servizio.[^103]
 
 <sup>5</sup> La presenza attestata di una o più delle sostanze di cui al capoverso 3 non è sufficiente per stabilire l’incapacità di prestare servizio se la persona è in grado di provare che assume tali sostanze su prescrizione medica.
 
@@ -691,7 +691,7 @@ Una persona è considerata incapace di prestare servizio per influsso di stupefa
 
 ###### Art. 47e Servizio competente per il controllo
 
-<sup>1</sup> Per il controllo della capacità di prestare servizio sono competenti i servizi di cui all’articolo 18*a* LIFT in combinato disposto con l’articolo 84 Lferr[^103].
+<sup>1</sup> Per il controllo della capacità di prestare servizio sono competenti i servizi di cui all’articolo 18*a* LIFT in combinato disposto con l’articolo 84 Lferr[^104].
 
 <sup>2</sup>
 
@@ -700,13 +700,13 @@ I collaboratori di questi servizi devono soddisfare i seguenti requisiti:
 - a. devono essere stati istruiti per l’attività in questione;
 - b. devono far parte della medesima impresa di trasporto a fune della persona da controllare;
 - c. almeno una di queste persone deve essere raggiungibile durante le ore di esercizio;
-- d. nei loro confronti non deve esistere un motivo di ricusazione previsto dall’articolo 10 della legge federale del 20 dicembre 1968[^104] sulla procedura amministrativa.
+- d. nei loro confronti non deve esistere un motivo di ricusazione previsto dall’articolo 10 della legge federale del 20 dicembre 1968[^105] sulla procedura amministrativa.
 
 <sup>3</sup> I collaboratori di questi servizi devono poter attestare con un documento le competenze loro attribuite.
 
 ###### Art. 47f Disposizioni complementari
 
-Oltre che dalle disposizioni di cui agli articoli 47*b*–47*e*, il controllo della capacità di prestare servizio è disciplinato per analogia dagli articoli 17–25 dell’ordinanza del 4 novembre 2009[^105] sulle attività rilevanti per la sicurezza nel settore ferroviario.
+Oltre che dalle disposizioni di cui agli articoli 47*b*–47*e*, il controllo della capacità di prestare servizio è disciplinato per analogia dagli articoli 17–25 dell’ordinanza del 4 novembre 2009[^106] sulle attività rilevanti per la sicurezza nel settore ferroviario.
 
 ## Sezione 4: Esercizio e manutenzione
 
@@ -722,16 +722,16 @@ L’impianto a fune può essere messo in funzione solo se:
 
 <sup>2</sup> Se la sicurezza non è più garantita il servizio è sospeso.
 
-<sup>3</sup> Le persone che a causa del loro stato o del loro comportamento possono mettere in pericolo l’esercizio dell’impianto o altre persone non sono trasportate.[^106]
+<sup>3</sup> Le persone che a causa del loro stato o del loro comportamento possono mettere in pericolo l’esercizio dell’impianto o altre persone non sono trasportate.[^107]
 
-###### Art. 49[^107] Trasporto di merci pericolose
+###### Art. 49[^108] Trasporto di merci pericolose
 
 Per il trasporto di merci pericolose si applicano le disposizioni:
 
-- a. dell’ordinanza del 31 ottobre 2012[^108] sui mezzi di contenimento per merci pericolose; e
-- b. dell’ordinanza del 31 ottobre 2012[^109] concernente il trasporto di merci pericolose per ferrovia e tramite impianti di trasporto a fune.
+- a. dell’ordinanza del 31 ottobre 2012[^109] sui mezzi di contenimento per merci pericolose; e
+- b. dell’ordinanza del 31 ottobre 2012[^110] concernente il trasporto di merci pericolose per ferrovia e tramite impianti di trasporto a fune.
 
-###### Art. 50[^110] Obbligo di registrare
+###### Art. 50[^111] Obbligo di registrare
 
 L’impresa di trasporto a fune conserva la documentazione concernente:
 
@@ -742,7 +742,7 @@ L’impresa di trasporto a fune conserva la documentazione concernente:
 
 ###### Art. 51 Principi di manutenzione
 
-<sup>1</sup> Un impianto a fune deve essere mantenuto in uno stato tale da garantirne la sicurezza, componenti compresi, in qualsiasi momento.[^111]
+<sup>1</sup> Un impianto a fune deve essere mantenuto in uno stato tale da garantirne la sicurezza, componenti compresi, in qualsiasi momento.[^112]
 
 <sup>2</sup>
 
@@ -751,7 +751,7 @@ L’impresa di trasporto a fune pianifica e organizza la manutenzione in modo da
 - a. soddisfare le prescrizioni di legge e le prescrizioni interne all’impresa;
 - b. garantire costantemente ai responsabili una visione globale dello stato delle costruzioni, degli impianti e dei veicoli.
 
-###### Art. 52[^112] Pianificazione della manutenzione e rinnovo
+###### Art. 52[^113] Pianificazione della manutenzione e rinnovo
 
 <sup>1</sup> L’impresa di trasporto a fune pianifica gli interventi di manutenzione e di rinnovo in modo da garantire la sicurezza dell’impianto e delle sue parti per la durata d’utilizzazione prevista.
 
@@ -761,7 +761,7 @@ L’impresa di trasporto a fune pianifica e organizza la manutenzione in modo da
 
 <sup>4</sup> I risultati della pianificazione devono confluire nelle prescrizioni d’esercizio e di manutenzione.
 
-###### Art. 52a[^113] Prescrizioni d’esercizio e di manutenzione
+###### Art. 52a[^114] Prescrizioni d’esercizio e di manutenzione
 
 <sup>1</sup> L’impresa di trasporto a fune emana le prescrizioni d’esercizio e le prescrizioni di manutenzione tenendo conto del programma d’esercizio.
 
@@ -774,7 +774,7 @@ Le prescrizioni d’esercizio e le prescrizioni di manutenzione:
 - c. descrivono la funzione dell’impianto a fune e delle sue parti;
 - d. forniscono indicazioni per la manovra e la manutenzione corrette dell’impianto a fune, complete di procedimenti e istruzioni di lavoro.
 
-###### Art. 53[^114] Controlli
+###### Art. 53[^115] Controlli
 
 L’impresa di trasporto a fune fa sì che i controlli previsti nelle prescrizioni d’esercizio e di manutenzione siano svolti puntualmente e in modo professionale.
 
@@ -786,7 +786,7 @@ L’impresa di trasporto a fune fa sì che i controlli previsti nelle prescrizio
 
 <sup>3</sup> Se la sorveglianza della manutenzione effettuata internamente all’impresa non è sufficiente, l’autorità di vigilanza può ordinare di ricorrere a terzi.
 
-<sup>4</sup> L’autorità di vigilanza può ordinare che un organo di controllo accreditato esegua un controllo non distruttivo delle funi.[^115]
+<sup>4</sup> L’autorità di vigilanza può ordinare che un organo di controllo accreditato esegua un controllo non distruttivo delle funi.[^116]
 
 ## Sezione 5: Smantellamento dell’impianto a fune
 
@@ -812,21 +812,21 @@ Notifica immediatamente all’autorità di vigilanza:
 
 - a. la fusione, la scissione o lo scioglimento;
 - b. l’apertura di una procedura fallimentare o l’inoltro di un’istanza di sovraindebitamento;
-- c. l’arresto dell’impianto, non appena constata che si protrarrà per oltre un anno.[^116]
+- c. l’arresto dell’impianto, non appena constata che si protrarrà per oltre un anno.[^117]
 
-<sup>3</sup> L’impresa di trasporto a fune, il fabbricante e il responsabile dell’immissione in commercio segnalano entro 30 giorni all’autorità di vigilanza le nuove conoscenze che possono influire sulla sicurezza di un impianto.[^117]
+<sup>3</sup> L’impresa di trasporto a fune, il fabbricante e il responsabile dell’immissione in commercio segnalano entro 30 giorni all’autorità di vigilanza le nuove conoscenze che possono influire sulla sicurezza di un impianto.[^118]
 
-<sup>4</sup> In caso di eventi o di nuove conoscenze che possono influire sulla sicurezza di un impianto, il fabbricante e il responsabile dell’immissione in commercio devono segnalare all’autorità di vigilanza eventuali altri impianti interessati a causa dei componenti ivi impiegati.[^118]
+<sup>4</sup> In caso di eventi o di nuove conoscenze che possono influire sulla sicurezza di un impianto, il fabbricante e il responsabile dell’immissione in commercio devono segnalare all’autorità di vigilanza eventuali altri impianti interessati a causa dei componenti ivi impiegati.[^119]
 
-<sup>5</sup> In caso di eventi, gli impianti a fune che necessitano di una concessione federale sono soggetti all’ordinanza del 17 dicembre 2014[^119] concernente le inchieste sulla sicurezza in caso di eventi imprevisti nei trasporti.[^120]
+<sup>5</sup> In caso di eventi, gli impianti a fune che necessitano di una concessione federale sono soggetti all’ordinanza del 17 dicembre 2014[^120] concernente le inchieste sulla sicurezza in caso di eventi imprevisti nei trasporti.[^121]
 
-###### Art. 56a[^121] Notifiche al servizio cantonale di vigilanza sulle misurazioni
+###### Art. 56a[^122] Notifiche al servizio cantonale di vigilanza sulle misurazioni
 
 <sup>1</sup> L’UFT informa il servizio cantonale di vigilanza sulle misurazioni in merito all’apertura di una procedura d’approvazione dei piani.
 
 <sup>2</sup> L’impresa di trasporto a fune è tenuta a informare tale servizio entro un termine di 20 giorni in merito alle modifiche di sue costruzioni e suoi impianti che rendono necessaria una tenuta a giorno della misurazione ufficiale.
 
-###### Art. 57[^122] Obbligo di conservare
+###### Art. 57[^123] Obbligo di conservare
 
 <sup>1</sup>
 
@@ -845,14 +845,14 @@ Nel corso della durata di vita dell’impianto a fune, l’impresa che lo gestis
 
 Il fabbricante è tenuto a conservare durante almeno 30 anni:
 
-- a. i documenti di cui agli allegati III–VIII del regolamento UE sugli impianti a fune[^123];
+- a. i documenti di cui agli allegati III–VIII del regolamento UE sugli impianti a fune[^124];
 - b. i certificati concernenti i materiali e i protocolli dei controlli effettuati nell’ambito della produzione dei componenti rilevanti per la sicurezza.
 
 <sup>4</sup> Se il fabbricante non ha sede in Svizzera, l’obbligo di cui al capoverso 3 incombe all’importatore.
 
 <sup>5</sup> La documentazione deve essere concepita in modo tale che i riferimenti ai relativi componenti siano inequivocabili.
 
-###### Art. 58[^124] Contabilità
+###### Art. 58[^125] Contabilità
 
 <sup>1</sup>
 
@@ -867,12 +867,12 @@ Su richiesta, l’impresa di trasporto a fune presenta all’autorità di vigila
 
 <sup>3</sup>
 
-Le imprese di trasporto a fune che ricevono indennità conformemente all’articolo 49 Lferr[^125] o hanno ricevuto contributi conformemente all’articolo 56 della stessa legge tengono i libri contabili:[^126]
+Le imprese di trasporto a fune che ricevono indennità conformemente all’articolo 49 Lferr[^126] o hanno ricevuto contributi conformemente all’articolo 56 della stessa legge tengono i libri contabili:[^127]
 
 - a. conformemente alle disposizioni della sezione 7 LTV; e
-- b.[^127] conformemente alle disposizioni emanate dal Consiglio federale secondo l’articolo 35 capoverso 3 LTV e dall’UFT secondo l’articolo 35 capoverso 4 LTV.
+- b.[^128] conformemente alle disposizioni emanate dal Consiglio federale secondo l’articolo 35 capoverso 3 LTV e dall’UFT secondo l’articolo 35 capoverso 4 LTV.
 
-###### Art. 59[^128] Vigilanza sulla costruzione, l’esercizio e la manutenzione
+###### Art. 59[^129] Vigilanza sulla costruzione, l’esercizio e la manutenzione
 
 <sup>1</sup>
 
@@ -880,27 +880,27 @@ L’autorità di vigilanza sorveglia il rispetto delle esigenze in materia di si
 
 - a. la valutazione delle notifiche di cui all’articolo 56 e di altre informazioni rilevanti per la sicurezza;
 - b. lo svolgimento di controlli concernenti la costruzione, l’esercizio e la protezione dell’ambiente;
-- c. l’esecuzione di audit.[^129]
+- c. l’esecuzione di audit.[^130]
 
-<sup>2</sup> In casi fondati, può richiedere prove e perizie, nonché eseguire direttamente controlli per campionatura.[^130]
+<sup>2</sup> In casi fondati, può richiedere prove e perizie, nonché eseguire direttamente controlli per campionatura.[^131]
 
 <sup>3</sup> In caso di indizi concreti, può verificare in qualsiasi momento il rispetto delle esigenze in materia di sicurezza per quanto concerne i componenti rilevanti ai fini della sicurezza e i sottosistemi.
 
 <sup>4</sup> Sorveglia il rispetto delle esigenze in materia ambientale in collaborazione con le autorità specializzate.
 
-###### Art. 60[^131] Misure
+###### Art. 60[^132] Misure
 
-<sup>1</sup> Se constata che un impianto a fune può mettere in pericolo la sicurezza di persone o di beni o che vi sono infrazioni alle prescrizioni oppure indizi concreti in merito, l’autorità di vigilanza esige che l’impresa di trasporto a fune proponga o adotti misure atte a ristabilire la sicurezza e la conformità alle prescrizioni. Se la sicurezza lo impone, può vietare l’esercizio con effetto immediato.[^132]
+<sup>1</sup> Se constata che un impianto a fune può mettere in pericolo la sicurezza di persone o di beni o che vi sono infrazioni alle prescrizioni oppure indizi concreti in merito, l’autorità di vigilanza esige che l’impresa di trasporto a fune proponga o adotti misure atte a ristabilire la sicurezza e la conformità alle prescrizioni. Se la sicurezza lo impone, può vietare l’esercizio con effetto immediato.[^133]
 
 <sup>2</sup> Se le misure proposte dall’impresa di trasporto a fune non sono sufficienti a ristabilire la sicurezza e la conformità alle prescrizioni, l’autorità può esigere che l’impresa proponga misure di più ampia portata oppure può prendere direttamente i provvedimenti adeguati.
 
-<sup>3</sup> Se non è possibile ristabilire la sicurezza e la conformità alle prescrizioni, l’autorità ritira l’autorizzazione d’esercizio.[^133]
+<sup>3</sup> Se non è possibile ristabilire la sicurezza e la conformità alle prescrizioni, l’autorità ritira l’autorizzazione d’esercizio.[^134]
 
-<sup>4</sup> Se l’autorità di vigilanza constata che un componente infrastrutturale rilevante per la sicurezza, seppur utilizzato in modo conforme, può mettere in pericolo la sicurezza dell’impianto a fune, comunica immediatamente le misure adottate alle altre autorità di vigilanza.[^134]
+<sup>4</sup> Se l’autorità di vigilanza constata che un componente infrastrutturale rilevante per la sicurezza, seppur utilizzato in modo conforme, può mettere in pericolo la sicurezza dell’impianto a fune, comunica immediatamente le misure adottate alle altre autorità di vigilanza.[^135]
 
 <sup>5</sup> Le autorità di vigilanza possono gestire una banca dati che riporta le misure adottate e i motivi, e informare l’opinione pubblica.
 
-###### Art. 61[^135] Sorveglianza del mercato
+###### Art. 61[^136] Sorveglianza del mercato
 
 <sup>1</sup> Le autorità di vigilanza possono controllare i componenti di sicurezza e i sottosistemi immessi sul mercato e, se necessario, prelevare campioni.
 
@@ -910,7 +910,7 @@ L’autorità di vigilanza sorveglia il rispetto delle esigenze in materia di si
 
 <sup>4</sup> Se le misure proposte non sono sufficienti a ristabilire la sicurezza e la conformità alle prescrizioni, l’autorità di vigilanza può esigere che il fabbricante, l’importatore o il distributore proponga misure di più ampia portata, oppure può prendere direttamente i provvedimenti adeguati.
 
-<sup>5</sup> Le competenze dell’autorità di vigilanza sono inoltre disciplinate dall’articolo 10 capoversi 2–6 e dagli articoli 12–14 della legge federale del 12 giugno 2009[^136] sulla sicurezza dei prodotti (LSPro).
+<sup>5</sup> Le competenze dell’autorità di vigilanza sono inoltre disciplinate dall’articolo 10 capoversi 2–6 e dagli articoli 12–14 della legge federale del 12 giugno 2009[^137] sulla sicurezza dei prodotti (LSPro).
 
 <sup>6</sup> Le autorità di vigilanza si tengono costantemente e reciprocamente informate e informano tempestivamente l’organismo di valutazione della conformità interessato nonché la Segreteria di Stato dell’economia.
 
@@ -920,7 +920,7 @@ L’autorità di vigilanza sorveglia il rispetto delle esigenze in materia di si
 
 ###### Art. 62
 
-Gli emolumenti sono disciplinati dall’ordinanza del 25 novembre 1998[^137] sugli emolumenti relativi ai compiti dell’Ufficio federale dei trasporti e dalle disposizioni cantonali in merito.
+Gli emolumenti sono disciplinati dall’ordinanza del 25 novembre 1998[^138] sugli emolumenti relativi ai compiti dell’Ufficio federale dei trasporti e dalle disposizioni cantonali in merito.
 
 # Capitolo 5: Organismi di valutazione della conformità, procedura di valutazione della conformità e periti
 
@@ -932,24 +932,24 @@ Gli emolumenti sono disciplinati dall’ordinanza del 25 novembre 1998[^137] sug
 
 Per i relativi settori di specializzazione gli organismi di valutazione della conformità devono:
 
-- a. essere titolari di un accreditamento ai sensi dell’ordinanza sull’accreditamento e sulla designazione del 17 giugno 1996[^138] e di un’assicurazione di responsabilità civile che garantisca loro una copertura in caso di sinistro di almeno 5 milioni di franchi; oppure
+- a. essere titolari di un accreditamento ai sensi dell’ordinanza sull’accreditamento e sulla designazione del 17 giugno 1996[^139] e di un’assicurazione di responsabilità civile che garantisca loro una copertura in caso di sinistro di almeno 5 milioni di franchi; oppure
 - b. essere riconosciuti dalla Svizzera nell’ambito di un accordo internazionale ed essere titolari di un’assicurazione di responsabilità civile valida anche in Svizzera.
 
 <sup>2</sup> Chi si fonda sui documenti forniti da un organismo che non figura tra quelli di cui al capoverso 1, deve dimostrare in modo credibile che le procedure applicate da questo organismo e le sue qualifiche rispettano le esigenze svizzere (art. 18 cpv. 2 della LF del 6 ott. 1995 sugli ostacoli tecnici al commercio).
 
-###### Art. 64[^139] Diritti e doveri
+###### Art. 64[^140] Diritti e doveri
 
-Gli organismi di valutazione della conformità sono soggetti, per analogia, ai diritti e ai doveri stabiliti dagli allegati III‒VII del regolamento UE sugli impianti a fune[^140].
+Gli organismi di valutazione della conformità sono soggetti, per analogia, ai diritti e ai doveri stabiliti dagli allegati III‒VII del regolamento UE sugli impianti a fune[^141].
 
 ## Sezione 2: Procedura di valutazione della conformità
 
-###### Art. 65[^141] Sottosistemi e componenti di sicurezza
+###### Art. 65[^142] Sottosistemi e componenti di sicurezza
 
 <sup>1</sup> Sottosistemi e componenti di sicurezza possono essere immessi sul mercato solo dopo che ne è stata valutata e certificata la conformità.
 
 <sup>2</sup>
 
-A scelta del fabbricante, la valutazione della conformità di sottosistemi e componenti di sicurezza è eseguita secondo una delle procedure di cui all’articolo 18 paragrafo 2 del regolamento UE sugli impianti a fune[^142], ossia:
+A scelta del fabbricante, la valutazione della conformità di sottosistemi e componenti di sicurezza è eseguita secondo una delle procedure di cui all’articolo 18 paragrafo 2 del regolamento UE sugli impianti a fune[^143], ossia:
 
 - a.
   esame UE del tipo (modulo B) di cui all’allegato III del regolamento UE sugli impianti a fune, in combinazione con una delle seguenti procedure:
@@ -958,11 +958,11 @@ A scelta del fabbricante, la valutazione della conformità di sottosistemi e com
 - b. conformità basata sulla verifica di un unico prodotto (modulo G) di cui all’allegato VI del regolamento UE sugli impianti a fune;
 - c. conformità basata sulla garanzia di qualità totale e sull’esame del progetto (modulo H 1) di cui all’allegato VII del regolamento UE sugli impianti a fune.
 
-###### Art. 66[^143] Lingua dell’organismo di valutazione della conformità
+###### Art. 66[^144] Lingua dell’organismo di valutazione della conformità
 
 I documenti e la corrispondenza relativi alle procedure di valutazione della conformità sono redatti in una lingua ufficiale del Paese in cui è stabilito l’organismo di valutazione della conformità che esegue le procedure di cui all’articolo 65, oppure in una lingua utilizzata da tale organismo.
 
-## Sezione 3:[^144] Periti
+## Sezione 3:[^145] Periti
 
 ###### Art. 67 Requisiti specialistici
 
@@ -985,7 +985,7 @@ Le persone giuridiche possono esercitare l’attività di periti se hanno alle l
 
 D’intesa per quanto possibile con il servizio tecnico di controllo del CITS, l’UFT emana direttive sul reclutamento, sui requisiti e sui rapporti dei periti.
 
-###### Art. 68c[^145] Responsabilità e assicurazione
+###### Art. 68c[^146] Responsabilità e assicurazione
 
 <sup>1</sup> Ai periti non è consentito limitare in modo sproporzionato la responsabilità per i loro rapporti.
 
@@ -993,7 +993,7 @@ D’intesa per quanto possibile con il servizio tecnico di controllo del CITS, l
 
 # Capitolo 6: Disposizioni penali
 
-###### Art. 69[^146]
+###### Art. 69[^147]
 
 A querela di parte, conformemente all’articolo 25*a* capoverso 2 LIFT è punito chi intenzionalmente o per negligenza infrange:
 
@@ -1011,21 +1011,21 @@ A querela di parte, conformemente all’articolo 25*a* capoverso 2 LIFT è punit
 
 Sono abrogate le seguenti ordinanze:
 
-- a. ordinanza del 10 marzo 1986[^147] sulla costruzione e sull’esercizio di funivie e funicolari con concessione federale;
-- b. ordinanza dell’8 novembre 1978[^148] sul rilascio della concessione agli impianti a fune;
-- c. ordinanza del 22 marzo 1972[^149] sulle funivie esenti dalla concessione federale e le sciovie;
-- d. ordinanza del 24 ottobre 1961[^150] sulle funivie sussidiate esenti dalla concessione federale;
-- e. ordinanza del 15 febbraio 1957[^151] concernente la prevenzione degli infortuni nella costruzione e nell’esercizio di teleferiche e di funicolari che servono al trasporto di persone sui cantieri e nelle imprese commerciali e industriali.
+- a. ordinanza del 10 marzo 1986[^148] sulla costruzione e sull’esercizio di funivie e funicolari con concessione federale;
+- b. ordinanza dell’8 novembre 1978[^149] sul rilascio della concessione agli impianti a fune;
+- c. ordinanza del 22 marzo 1972[^150] sulle funivie esenti dalla concessione federale e le sciovie;
+- d. ordinanza del 24 ottobre 1961[^151] sulle funivie sussidiate esenti dalla concessione federale;
+- e. ordinanza del 15 febbraio 1957[^152] concernente la prevenzione degli infortuni nella costruzione e nell’esercizio di teleferiche e di funicolari che servono al trasporto di persone sui cantieri e nelle imprese commerciali e industriali.
 
 ###### Art. 71 Modifica di altre ordinanze
 
 Le seguenti ordinanze sono modificate come segue:
 
-...[^152]
+...[^153]
 
 ## Sezione 2: Disposizioni transitorie
 
-###### Art. 72[^153] Impianti esistenti
+###### Art. 72[^154] Impianti esistenti
 
 <sup>1</sup> Le concessioni e le autorizzazioni d’esercizio federali rilasciate conformemente al diritto anteriore e le autorizzazioni d’esercizio cantonali rimangono valide.
 
@@ -1035,20 +1035,20 @@ Le seguenti ordinanze sono modificate come segue:
 
 <sup>1</sup>
 
-Per gli impianti e le parti di impianti realizzati prima del 1° gennaio 2007 rimangono applicabili le disposizioni concernenti i controlli periodici di cui ai numeri 94 e 104 e all’allegato 2 delle seguenti ordinanze:[^154]
+Per gli impianti e le parti di impianti realizzati prima del 1° gennaio 2007 rimangono applicabili le disposizioni concernenti i controlli periodici di cui ai numeri 94 e 104 e all’allegato 2 delle seguenti ordinanze:[^155]
 
-- a. ordinanza dell’11 aprile 1986[^155] sulle teleferiche a movimento continuo;
-- b. ordinanza del 12 gennaio 1987[^156] sulle seggiovie;
-- c. ordinanza del 18 febbraio 1988[^157] sulle funivie a va e vieni;
-- d. ordinanza del 17 giugno 1991[^158] sulle funivie.
+- a. ordinanza dell’11 aprile 1986[^156] sulle teleferiche a movimento continuo;
+- b. ordinanza del 12 gennaio 1987[^157] sulle seggiovie;
+- c. ordinanza del 18 febbraio 1988[^158] sulle funivie a va e vieni;
+- d. ordinanza del 17 giugno 1991[^159] sulle funivie.
 
 <sup>2</sup> Per gli impianti titolari di un’autorizzazione cantonale rimangono applicabili le direttive cantonali.
 
-###### Art. 74[^159] Disposizioni transitorie concernenti la modifica dell’11 ottobre 2017
+###### Art. 74[^160] Disposizioni transitorie concernenti la modifica dell’11 ottobre 2017
 
 <sup>1</sup> Fino al 20 aprile 2018 le domande di approvazione dei piani, debitamente documentate, possono essere presentate conformemente alle disposizioni applicabili fino all’entrata in vigore della modifica dell’11 ottobre 2017. Nel quadro della procedura di approvazione dei piani e di rilascio dell’autorizzazione d’esercizio, esse saranno valutate conformemente al diritto previgente.
 
-<sup>2</sup> Gli attestati di conformità di componenti di sicurezza rilasciati fino al 20 aprile 2018 secondo la direttiva 2000/9/CE[^160] restano validi.
+<sup>2</sup> Gli attestati di conformità di componenti di sicurezza rilasciati fino al 20 aprile 2018 secondo la direttiva 2000/9/CE[^161] restano validi.
 
 <sup>3</sup> Su domanda, le autorizzazioni d’esercizio rilasciate o rinnovate per una durata inferiore a quella della concessione vengono rinnovate a tempo indeterminato. Restano salve le misure di cui all’articolo 60.
 
@@ -1148,160 +1148,161 @@ Per ottenere l’autorizzazione d’esercizio, l’impresa di trasporto a fune p
 [^1]: RS 743.01
 [^2]: RS 745.1
 [^3]: RS 946.51
-[^4]: Nuovo testo giusta il n. I dell’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3167).
-[^5]: Introdotto dal n. I dell’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3167).
-[^6]: Nuovo testo giusta il n. I dell’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3167).
-[^7]: Nuovo testo giusta il n. I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5831).
-[^8]: Introdotta dal n. I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5831).
-[^9]: Introdotta dal n. I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5831).
-[^10]: Nuovo testo giusta il n. I dell’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3167).
-[^11]: Nuovo testo giusta il n. I dell’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3167).
+[^4]: Nuovo testo giusta la cifra I dell’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3167).
+[^5]: Introdotto dalla cifra I dell’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3167).
+[^6]: Nuovo testo giusta la cifra I dell’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3167).
+[^7]: Nuovo testo giusta la cifra I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5831).
+[^8]: Introdotta dalla cifra I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5831).
+[^9]: Introdotta dalla cifra I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5831).
+[^10]: Nuovo testo giusta la cifra I dell’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3167).
+[^11]: Nuovo testo giusta la cifra I dell’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3167).
 [^12]: Regolamento (UE) 2016/424 del Parlamento europeo e del Consiglio, del 9 marzo 2016, relativo agli impianti a fune e che abroga la direttiva 2000/9/CE, versione della GU L 81 del 31.3.2016, pag. 1.
-[^13]: Nuovo testo giusta il n. I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5831).
-[^14]: Nuovo testo giusta il n. I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5831).
-[^15]: Nuovo testo giusta il n. I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5831).
-[^16]: Nuovo testo giusta il n. I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5831).
-[^17]: Nuovo testo giusta il n. I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5831).
-[^18]: Nuovo testo giusta il n. I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5831).
-[^19]: Introdotto dal n. I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5831).
-[^20]: Introdotto dal n. I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5831).
-[^21]: Introdotto dal n. I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5831).
+[^13]: Nuovo testo giusta la cifra I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5831).
+[^14]: Nuovo testo giusta la cifra I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5831).
+[^15]: Nuovo testo giusta la cifra I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5831).
+[^16]: Nuovo testo giusta la cifra I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5831).
+[^17]: Nuovo testo giusta la cifra I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5831).
+[^18]: Nuovo testo giusta la cifra I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5831).
+[^19]: Introdotto dalla cifra I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5831).
+[^20]: Introdotto dalla cifra I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5831).
+[^21]: Introdotto dalla cifra I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5831).
 [^22]: Cfr. nota a piè di pagina relativa all’art. 3 cpv. 4.
-[^23]: Introdotto dal n. I dell’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3167).
-[^24]: Nuovo testo giusta il n. I dell’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3167).
+[^23]: Introdotto dalla cifra I dell’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3167).
+[^24]: Nuovo testo giusta la cifra I dell’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3167).
 [^25]: Cfr. nota a piè di pagina relativa all’art. 3 cpv. 4.
-[^26]: Nuovo testo giusta il n. I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5831).
-[^27]: Introdotto dal n. I dell’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3167).
+[^26]: Nuovo testo giusta la cifra I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5831).
+[^27]: Introdotto dalla cifra I dell’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3167).
 [^28]: RS 745.11
-[^29]: Introdotto dal n. I dell’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3167).
+[^29]: Introdotto dalla cifra I dell’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3167).
 [^30]: Cfr. nota a piè di pagina relativa all’art. 3 cpv. 4.
-[^31]: Nuovo testo giusta il n. I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5831).
-[^32]: Nuovo testo giusta il n. I dell’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3167).
-[^33]: Nuovo testo giusta il n. I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5831).
-[^34]: Introdotto dal n. I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5831).
-[^35]: Abrogato dal n. I dell’O dell’11 ott. 2017, con effetto dal 1° gen. 2018 (RU 2017 5831).
-[^36]: Introdotto dal n. I dell’O del 2 set. 2015 (RU 2015 3167). Nuovo testo giusta il n. I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5831).
-[^37]: Introdotto dal n. I dell’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3167).
-[^38]: Nuovo testo giusta il n. I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5831).
-[^39]: Abrogato dal n. I dell’O del 2 set. 2015, con effetto dal 1° ott. 2015 (RU 2015 3167).
-[^40]: RS 431.012.1
-[^41]: Nuovo testo giusta il n. I dell’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3167).
-[^42]: Nuovo testo giusta il n. I dell’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3167).
-[^43]: Nuovo testo giusta il n. I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5831).
-[^44]: Nuovo testo giusta il n. I dell’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3167).
-[^45]: Nuovo testo giusta il n. I dell’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3167).
-[^46]: RS 814.011
-[^47]: RS 814.01
-[^48]: Nuovo testo giusta il n. I dell’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3167).
-[^49]: Nuovo testo giusta il n. I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5831).
-[^50]: Cfr. nota a piè di pagina relativa all’art. 3 cpv. 4.
-[^51]: Nuovo testo giusta il n. I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5831).
-[^52]: Nuovo testo giusta il n. I dell’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3167).
-[^53]: RS 451
-[^54]: Abrogato dal n. I dell’O del 2 set. 2015, con effetto dal 1° ott. 2015 (RU 2015 3167).
-[^55]: Nuovo testo giusta il n. I dell’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3167).
-[^56]: Nuovo testo giusta il n. I dell’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3167).
-[^57]: Introdotto dal n. I dell’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3167).
-[^58]: Nuovo testo giusta il n. I dell’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3167).
-[^59]: Introdotto dal n. I dell’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3167).
-[^60]: Introdotto dal n. I dell’O del 2 set. 2015 (RU 2015 3167). Nuovo testo giusta il n. I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5831).
-[^61]: Nuovo testo giusta il n. I dell’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3167).
-[^62]: Introdotto dal n. I dell’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3167).
-[^63]: Introdotto dal n. I dell’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3167).
-[^64]: Nuovo testo giusta il n. I dell’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3167).
-[^65]: Nuovo testo giusta il n. I dell’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3167).
-[^66]: Introdotto dal n. I dell’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3167).
-[^67]: Nuovo testo giusta il n. I dell’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3167).
-[^68]: Nuova espressione giusta il n. I dell’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3167). Di detta mod. è tenuto conto in tutto il presente testo.
-[^69]: Nuovo testo giusta il n. I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5831).
-[^70]: Cfr. nota a piè di pagina relativa all’art. 3 cpv. 4.
-[^71]: Nuova espressione giusta il n. I dell’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3167). Di detta mod. è tenuto conto in tutto il presente testo.
-[^72]: Nuovo testo giusta il n. I dell’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3167).
-[^73]: Introdotto dal n. I dell’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3167).
-[^74]: Nuovo testo giusta il n. I dell’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3167).
-[^75]: Cfr. nota a piè di pagina relativa all’art. 3 cpv. 4.
-[^76]: Nuovo testo giusta il n. I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5831).
-[^77]: Abrogato dal n. I dell’O del 2 set. 2015, con effetto dal 1° ott. 2015 (RU 2015 3167).
-[^78]: RU 2010 4011
-[^79]: Introdotto dal n. I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5831).
-[^80]: Nuovo testo giusta il n. I dell’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3167).
-[^81]: Nuovo testo giusta il n. I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5831).
-[^82]: Nuovo testo giusta il n. I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5831).
-[^83]: Introdotto dal n. I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5831).
-[^84]: Nuovo testo giusta il n. I dell’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3167).
-[^85]: Abrogato dal n. I dell’O dell’11 ott. 2017, con effetto dal 1° gen. 2018 (RU 2017 5831).
-[^86]: Nuovo testo giusta il n. I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5831).
-[^87]: Nuovo testo giusta il n. I dell’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3167).
-[^88]: Introdotto dal n. I dell’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3167).
-[^89]: Nuovo testo giusta il n. I dell’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3167).
-[^90]: Abrogati dal n. I dell’O del 2 set. 2015, con effetto dal 1° ott. 2015 (RU 2015 3167).
-[^91]: Nuovo testo giusta il n. I dell’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3167).
-[^92]: Abrogato dal n. I dell’O del 2 set. 2015, con effetto dal 1° ott. 2015 (RU 2015 3167).
-[^93]: Nuovo testo giusta il n. I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5831).
-[^94]: Introdotto dal n. I dell’O del 2 set. 2015 (RU 2015 3167). Nuovo testo giusta il n. I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5831).
-[^95]: I fornitori di servizi che possono avvalersi dell’Accordo del 21 giugno 1999 tra la Confederazione Svizzera, da una parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera circolazione delle persone (RS 0.142.112.681) oppure della Convenzione del 4 gennaio 1960 istitutiva dell’Associazione europea di libero scambio (AELS; RS 0.632.31) devono dichiararsi all’autorità competente in conformità con la procedura stabilita nella legge federale del 14 dicembre 2012 sull’obbligo di dichiarazione e sulla verifica delle qualifiche professionali dei prestatori di servizi in professioni regolamentate (RS 935.01).
-[^96]: Introdotto dal n. I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5831).
-[^97]: Introdotto dal n. I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5831).
-[^98]: Nuovo testo giusta il n. I dell’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3167).
-[^99]: Introdotto dal n. I dell’O del 2 set. 2015 (RU 2015 3167). Nuovo testo giusta il n. I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5831).
-[^100]: Introdotta dal n. I dell’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3167).
-[^101]: RS 742.101
-[^102]: Nuovo testo giusta il n. I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5831).
-[^103]: RS 742.101
-[^104]: RS 172.021
-[^105]: RS 742.141.2
-[^106]: Nuovo testo giusta il n. I dell’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3167).
-[^107]: Nuovo testo giusta l’all. 3 n. II 2 dell’O del 31 ott. 2012 concernente il trasporto di merci pericolose per ferrovia e tramite impianti di trasporto a fune, in vigore dal 1° gen. 2013 (RU 2012 6541).
-[^108]: RS 930.111.4
-[^109]: RS 742.412
-[^110]: Nuovo testo giusta il n. I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5831).
-[^111]: Nuovo testo giusta il n. I dell’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3167).
-[^112]: Nuovo testo giusta il n. I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5831).
-[^113]: Introdotto dal n. I dell’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3167).
-[^114]: Nuovo testo giusta il n. I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5831).
-[^115]: Nuovo testo giusta il n. I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5831).
-[^116]: Nuovo testo giusta il n. I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5831).
-[^117]: Nuovo testo giusta il n. I dell’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3167).
-[^118]: Nuovo testo giusta il n. I dell’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3167).
-[^119]: RS 742.161
-[^120]: Introdotto dal n. I dell’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3167).
-[^121]: Introdotto dall’all. n. 13 dell’O del 23 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 529).
-[^122]: Nuovo testo giusta il n. I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5831).
-[^123]: Cfr. nota a piè di pagina relativa all’art. 3 cpv. 4.
-[^124]: Nuovo testo giusta il n. I dell’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3167).
-[^125]: RS 742.101
-[^126]: Nuovo testo giusta dall’all.4 n. II 1 dell’O del 16 ott. 2024 sulle indennità e la presentazione dei conti nel traffico regionale viaggiatori, con effetto dal 1° gen. 2025 (RU 2024 609).
+[^31]: Nuovo testo giusta la cifra I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5831).
+[^32]: Nuovo testo giusta la cifra I dell’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3167).
+[^33]: Nuovo testo giusta la cifra I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5831).
+[^34]: Introdotto dalla cifra I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5831).
+[^35]: Abrogato dalla cifra I dell’O dell’11 ott. 2017, con effetto dal 1° gen. 2018 (RU 2017 5831).
+[^36]: Introdotto dalla cifra I dell’O del 2 set. 2015 (RU 2015 3167). Nuovo testo giusta la cifra I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5831).
+[^37]: Introdotto dalla cifra I dell’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3167).
+[^38]: Nuovo testo giusta la cifra I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5831).
+[^39]: Abrogato dalla cifra I dell’O del 2 set. 2015, con effetto dal 1° ott. 2015 (RU 2015 3167).
+[^40]: RS 431.011
+[^41]: Nuovo testo giusta l’all. 3 n. 12 dell’O del 30 apr. 2025 sulla statistica federale, in vigore dal 1° giu. 2025 (RU 2025 318).
+[^42]: Nuovo testo giusta la cifra I dell’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3167).
+[^43]: Nuovo testo giusta la cifra I dell’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3167).
+[^44]: Nuovo testo giusta la cifra I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5831).
+[^45]: Nuovo testo giusta la cifra I dell’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3167).
+[^46]: Nuovo testo giusta la cifra I dell’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3167).
+[^47]: RS 814.011
+[^48]: RS 814.01
+[^49]: Nuovo testo giusta la cifra I dell’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3167).
+[^50]: Nuovo testo giusta la cifra I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5831).
+[^51]: Cfr. nota a piè di pagina relativa all’art. 3 cpv. 4.
+[^52]: Nuovo testo giusta la cifra I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5831).
+[^53]: Nuovo testo giusta la cifra I dell’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3167).
+[^54]: RS 451
+[^55]: Abrogato dalla cifra I dell’O del 2 set. 2015, con effetto dal 1° ott. 2015 (RU 2015 3167).
+[^56]: Nuovo testo giusta la cifra I dell’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3167).
+[^57]: Nuovo testo giusta la cifra I dell’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3167).
+[^58]: Introdotto dalla cifra I dell’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3167).
+[^59]: Nuovo testo giusta la cifra I dell’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3167).
+[^60]: Introdotto dalla cifra I dell’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3167).
+[^61]: Introdotto dalla cifra I dell’O del 2 set. 2015 (RU 2015 3167). Nuovo testo giusta la cifra I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5831).
+[^62]: Nuovo testo giusta la cifra I dell’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3167).
+[^63]: Introdotto dalla cifra I dell’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3167).
+[^64]: Introdotto dalla cifra I dell’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3167).
+[^65]: Nuovo testo giusta la cifra I dell’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3167).
+[^66]: Nuovo testo giusta la cifra I dell’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3167).
+[^67]: Introdotto dalla cifra I dell’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3167).
+[^68]: Nuovo testo giusta la cifra I dell’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3167).
+[^69]: Nuova espressione giusta la cifra I dell’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3167). Di detta mod. è tenuto conto in tutto il presente testo.
+[^70]: Nuovo testo giusta la cifra I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5831).
+[^71]: Cfr. nota a piè di pagina relativa all’art. 3 cpv. 4.
+[^72]: Nuova espressione giusta la cifra I dell’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3167). Di detta mod. è tenuto conto in tutto il presente testo.
+[^73]: Nuovo testo giusta la cifra I dell’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3167).
+[^74]: Introdotto dalla cifra I dell’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3167).
+[^75]: Nuovo testo giusta la cifra I dell’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3167).
+[^76]: Cfr. nota a piè di pagina relativa all’art. 3 cpv. 4.
+[^77]: Nuovo testo giusta la cifra I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5831).
+[^78]: Abrogato dalla cifra I dell’O del 2 set. 2015, con effetto dal 1° ott. 2015 (RU 2015 3167).
+[^79]: RU 2010 4011
+[^80]: Introdotto dalla cifra I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5831).
+[^81]: Nuovo testo giusta la cifra I dell’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3167).
+[^82]: Nuovo testo giusta la cifra I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5831).
+[^83]: Nuovo testo giusta la cifra I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5831).
+[^84]: Introdotto dalla cifra I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5831).
+[^85]: Nuovo testo giusta la cifra I dell’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3167).
+[^86]: Abrogato dalla cifra I dell’O dell’11 ott. 2017, con effetto dal 1° gen. 2018 (RU 2017 5831).
+[^87]: Nuovo testo giusta la cifra I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5831).
+[^88]: Nuovo testo giusta la cifra I dell’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3167).
+[^89]: Introdotto dalla cifra I dell’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3167).
+[^90]: Nuovo testo giusta la cifra I dell’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3167).
+[^91]: Abrogati dalla cifra I dell’O del 2 set. 2015, con effetto dal 1° ott. 2015 (RU 2015 3167).
+[^92]: Nuovo testo giusta la cifra I dell’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3167).
+[^93]: Abrogato dalla cifra I dell’O del 2 set. 2015, con effetto dal 1° ott. 2015 (RU 2015 3167).
+[^94]: Nuovo testo giusta la cifra I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5831).
+[^95]: Introdotto dalla cifra I dell’O del 2 set. 2015 (RU 2015 3167). Nuovo testo giusta la cifra I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5831).
+[^96]: I fornitori di servizi che possono avvalersi dell’Accordo del 21 giugno 1999 tra la Confederazione Svizzera, da una parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera circolazione delle persone (RS 0.142.112.681) oppure della Convenzione del 4 gennaio 1960 istitutiva dell’Associazione europea di libero scambio (AELS; RS 0.632.31) devono dichiararsi all’autorità competente in conformità con la procedura stabilita nella legge federale del 14 dicembre 2012 sull’obbligo di dichiarazione e sulla verifica delle qualifiche professionali dei prestatori di servizi in professioni regolamentate (RS 935.01).
+[^97]: Introdotto dalla cifra I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5831).
+[^98]: Introdotto dalla cifra I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5831).
+[^99]: Nuovo testo giusta la cifra I dell’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3167).
+[^100]: Introdotto dalla cifra I dell’O del 2 set. 2015 (RU 2015 3167). Nuovo testo giusta la cifra I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5831).
+[^101]: Introdotta dalla cifra I dell’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3167).
+[^102]: RS 742.101
+[^103]: Nuovo testo giusta la cifra I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5831).
+[^104]: RS 742.101
+[^105]: RS 172.021
+[^106]: RS 742.141.2
+[^107]: Nuovo testo giusta la cifra I dell’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3167).
+[^108]: Nuovo testo giusta l’all. 3 cifra II n. 2 dell’O del 31 ott. 2012 concernente il trasporto di merci pericolose per ferrovia e tramite impianti di trasporto a fune, in vigore dal 1° gen. 2013 (RU 2012 6541).
+[^109]: RS 930.111.4
+[^110]: RS 742.412
+[^111]: Nuovo testo giusta la cifra I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5831).
+[^112]: Nuovo testo giusta la cifra I dell’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3167).
+[^113]: Nuovo testo giusta la cifra I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5831).
+[^114]: Introdotto dalla cifra I dell’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3167).
+[^115]: Nuovo testo giusta la cifra I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5831).
+[^116]: Nuovo testo giusta la cifra I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5831).
+[^117]: Nuovo testo giusta la cifra I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5831).
+[^118]: Nuovo testo giusta la cifra I dell’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3167).
+[^119]: Nuovo testo giusta la cifra I dell’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3167).
+[^120]: RS 742.161
+[^121]: Introdotto dalla cifra I dell’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3167).
+[^122]: Introdotto dall’all. n. 13 dell’O del 23 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 529).
+[^123]: Nuovo testo giusta la cifra I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5831).
+[^124]: Cfr. nota a piè di pagina relativa all’art. 3 cpv. 4.
+[^125]: Nuovo testo giusta la cifra I dell’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3167).
+[^126]: RS 742.101
 [^127]: Nuovo testo giusta dall’all.4 n. II 1 dell’O del 16 ott. 2024 sulle indennità e la presentazione dei conti nel traffico regionale viaggiatori, con effetto dal 1° gen. 2025 (RU 2024 609).
-[^128]: Nuovo testo giusta il n. I dell’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3167).
-[^129]: Nuovo testo giusta il n. I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5831).
-[^130]: Nuovo testo giusta il n. I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5831).
-[^131]: Nuovo testo giusta il n. I dell’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3167).
-[^132]: Nuovo testo giusta il n. I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5831).
-[^133]: Nuovo testo giusta il n. I 7 dell’O del 13 mag. 2020 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° lug. 2020 (RU 2020 1915).
-[^134]: Nuovo testo giusta il n. I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5831).
-[^135]: Nuovo testo giusta il n. I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5831).
-[^136]: RS 930.11
-[^137]: RS 742.102
-[^138]: RS 946.512
-[^139]: Nuovo testo giusta il n. I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5831).
-[^140]: Cfr. nota a piè di pagina relativa all’art. 3 cpv. 4.
-[^141]: Nuovo testo giusta il n. I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5831).
-[^142]: Cfr. nota a piè di pagina relativa all’art. 3 cpv. 4.
-[^143]: Nuovo testo giusta il n. I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5831).
-[^144]: Nuovo testo giusta il n. I dell’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3167).
-[^145]: Nuovo testo giusta il n. I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5831).
-[^146]: Nuovo testo giusta il n. I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5831).
-[^147]: [RU 1986 632; 1991 1476 art. 34 n. 4; 1994 1233 art. 145; 1997 1008 all. n. 6; 1999 754 all. n. 5; 2000 2103 all. II 3, 2538, 2777; 2005 4957]
-[^148]: [RU 1978 1806; 1987 1052 art. 52 lett. e;1989 342; 1996 146 I 7; 1997 2779 II 50; 1999 704 II 25, 754 all n. 4]
-[^149]: [RU 1972 596, 1974 1973, 1991 370 all. n. 5, 1999 704 II 27]
-[^150]: [RU 1961 958, 1972 2489]
-[^151]: [RU 1957 153, 2002 3933]
-[^152]: Le mod. possono essere consultate alla RU 2007 39.
-[^153]: Nuovo testo giusta il n. I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5831).
-[^154]: Nuovo testo giusta il n. I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5831).
-[^155]: RS 743.121.1
-[^156]: RS 743.121.2
-[^157]: RS 743.121.3
-[^158]: RS 743.121.6
-[^159]: Nuovo testo giusta il n. I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5831).
-[^160]: Direttiva 2000/9/CE del Parlamento europeo e del Consiglio, del 20 marzo 2000, relativa agli impianti a fune adibiti al trasporto di persone; GU L 106 del 3.5.2000, pag. 21.
+[^128]: Nuovo testo giusta dall’all.4 n. II 1 dell’O del 16 ott. 2024 sulle indennità e la presentazione dei conti nel traffico regionale viaggiatori, con effetto dal 1° gen. 2025 (RU 2024 609).
+[^129]: Nuovo testo giusta la cifra I dell’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3167).
+[^130]: Nuovo testo giusta la cifra I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5831).
+[^131]: Nuovo testo giusta la cifra I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5831).
+[^132]: Nuovo testo giusta la cifra I dell’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3167).
+[^133]: Nuovo testo giusta la cifra I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5831).
+[^134]: Nuovo testo giusta la cifra I n. 7 dell’O del 13 mag. 2020 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° lug. 2020 (RU 2020 1915).
+[^135]: Nuovo testo giusta la cifra I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5831).
+[^136]: Nuovo testo giusta la cifra I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5831).
+[^137]: RS 930.11
+[^138]: RS 742.102
+[^139]: RS 946.512
+[^140]: Nuovo testo giusta la cifra I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5831).
+[^141]: Cfr. nota a piè di pagina relativa all’art. 3 cpv. 4.
+[^142]: Nuovo testo giusta la cifra I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5831).
+[^143]: Cfr. nota a piè di pagina relativa all’art. 3 cpv. 4.
+[^144]: Nuovo testo giusta la cifra I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5831).
+[^145]: Nuovo testo giusta la cifra I dell’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3167).
+[^146]: Nuovo testo giusta la cifra I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5831).
+[^147]: Nuovo testo giusta la cifra I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5831).
+[^148]: [RU 1986 632; 1991 1476 art. 34 n. 4; 1994 1233 art. 145; 1997 1008 all. n. 6; 1999 754 all. n. 5; 2000 2103 all. II 3, 2538, 2777; 2005 4957]
+[^149]: [RU 1978 1806; 1987 1052 art. 52 lett. e;1989 342; 1996 146 I 7; 1997 2779 II 50; 1999 704 II 25, 754 all n. 4]
+[^150]: [RU 1972 596, 1974 1973, 1991 370 all. n. 5, 1999 704 II 27]
+[^151]: [RU 1961 958, 1972 2489]
+[^152]: [RU 1957 153, 2002 3933]
+[^153]: Le mod. possono essere consultate alla RU 2007 39.
+[^154]: Nuovo testo giusta la cifra I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5831).
+[^155]: Nuovo testo giusta la cifra I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5831).
+[^156]: RS 743.121.1
+[^157]: RS 743.121.2
+[^158]: RS 743.121.3
+[^159]: RS 743.121.6
+[^160]: Nuovo testo giusta la cifra I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5831).
+[^161]: Direttiva 2000/9/CE del Parlamento europeo e del Consiglio, del 20 marzo 2000, relativa agli impianti a fune adibiti al trasporto di persone; GU L 106 del 3.5.2000, pag. 21.
