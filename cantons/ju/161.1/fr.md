@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "161.1"
 title: "Loi sur les droits politiques"
 lang: "fr"
-version: "2020-12-16"
-source: "https://www.lexfind.ch/tolv/206543/fr"
+version: "2025-06-01"
+source: "https://www.lexfind.ch/tolv/253972/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8856"
 format: "pdf"
 ---
@@ -72,8 +72,8 @@ exercent leur droit de vote.5)
 Les Suisses de l'étranger sont électeurs en matière cantonale s'ils
 s'inscrivent dans le registre des électeurs de leur commune d'origine ou de
 domicile antérieur; l'exercice de leur droit de vote est régi par les dispositions
-de la loi fédérale sur les droits politiques des Suisses de l'étranger 6) et par la
-présente loi.7)
+de la loi fédérale sur les personnes et les institutions suisses à l'étranger6) et
+par la présente loi.47)
 5
 
 Les personnes qui, en raison d'une incapacité durable de discernement,
@@ -137,16 +137,16 @@ de portée générale ou par un mandat pour cause d'inaptitude.36)
 
 commissions communales.8)
 3 …9)
-4 Les étrangers ayant
+4 Les étrangers ayant l'exercice des droits civils et politiques
 
-l'exercice des droits civils et politiques sont éligibles
+sont éligibles
 dans les commissions communales et aux postes de fonctionnaires
 communaux.10)
 5 Les étrangers ayant l’exercice des droits civils et politiques sont éligibles :
 
- dans les conseils de ville et dans les conseils généraux;
- à la présidence et à la vice-présidence des assemblées communales;
- et dans les conseils communaux, à l’exception de la mairie.11)37)
+− dans les conseils de ville et dans les conseils généraux;
+− à la présidence et à la vice-présidence des assemblées communales;
+− et dans les conseils communaux, à l’exception de la mairie.11)37)
 Art. 7 à 1012)
 
 3
@@ -247,7 +247,7 @@ correspondance
 Art. 18 1 L’électeur peut voter par correspondance dès qu’il a reçu sa carte et
 le matériel nécessaire. Le matériel de vote permet l’identification de l’électeur
 ayant voté par correspondance tout en garantissant le secret du vote. 15)
-2 Le vote peut être exercé de n’importe quel endroit.15)
+2 Le vote peut être exercé de n’importe quel endroit. 15)
 2bis
 
 L'enveloppe de vote peut également être remise directement à
@@ -346,6 +346,14 @@ l'exercice du droit de vote.
 a) le recours à des observateurs;
 b) des contrôles pendant l'exercice du droit de vote, pendant le dépouillement
 et a posteriori.
+Dépouillement
+par système
+informatique
+
+Art. 24b46) Le dépouillement des scrutins fédéraux et cantonaux est
+obligatoirement réalisé au moyen du système informatique déterminé par le
+Canton.
+
 Publication des
 résultats des
 scrutins
@@ -355,6 +363,11 @@ Art. 258) 1 La Chancellerie d'Etat vérifie et publie le résultat des scrutins.
 2 Le conseil communal procède à la publication des résultats selon l'usage
 
 local.
+
+7
+
+161.1
+
 Art. 2617)
 Constatation du
 résultat des
@@ -362,11 +375,6 @@ scrutins
 
 Art. 27 1 Le Parlement constate, dans sa séance constitutive, le résultat de
 son élection, ainsi que celui de l'élection des suppléants.
-
-7
-
-161.1
-
 2
 
 Le Gouvernement constate le résultat des autres élections du Canton et
@@ -401,6 +409,10 @@ Circonscriptions
 
 Art. 30 L'élection a lieu par district.
 
+8
+
+161.1
+
 Répartition des
 sièges entre les
 circonscriptions
@@ -409,9 +421,7 @@ Art. 31 Les sièges du Parlement sont répartis entre les districts selon les
 règles suivantes :
 a)
 trois sièges sont attribués à chaque district;
-33)41)
-b)
-la population résidante au 31 décembre de la deuxième année
+b)33)41) la population résidante au 31 décembre de la deuxième année
 précédant l'élection est divisée par le nombre des sièges qui n'ont pas
 été attribués dans la première répartition; le résultat, arrondi au nombre
 entier immédiatement supérieur, est le quotient; chaque district reçoit
@@ -420,10 +430,6 @@ de fois le quotient;
 c)
 les sièges qui n'ont pas été attribués lors de la deuxième répartition
 sont attribués aux districts qui ont obtenu les restes les plus forts.
-
-8
-
-161.1
 
 Système
 électoral
@@ -455,6 +461,11 @@ Art. 34 1 Le député est domicilié dans sa circonscription électorale.
 
 à un autre district, le député exerce son mandat jusqu'à la fin de la législature
 pour laquelle il a été élu.31)
+
+9
+
+161.1
+
 Candidatures
 multiples
 
@@ -474,11 +485,6 @@ tard le lundi de la septième semaine qui précède l'élection, à 12 heures.7)
 3 Les candidatures déclinées ou contraires à la loi sont considérées comme
 
 non écrites.
-
-9
-
-161.1
-
 Bulletins officiels
 
 Art. 3741) Les communes font parvenir à tous les électeurs de leur ressort, au
@@ -509,6 +515,10 @@ clairement;
 e) il dépose un bulletin officiel blanc où il désigne la liste de son choix ainsi
 que le nom d'un ou de plusieurs candidats.10)
 3 Aucun candidat ne peut recevoir plus de deux suffrages par bulletin.
+
+10
+
+161.1
 4 Les candidats en surnombre sont annulés comme suit :
 
 a) sur les bulletins imprimés, les derniers noms imprimés;
@@ -527,9 +537,6 @@ d) le nombre des suffrages non nominatifs qui sont attribués à chaque liste
 (suffrages complémentaires);
 e) le nombre des suffrages de chaque liste (suffrages nominatifs et suffrages
 complémentaires);
-10
-
-161.1
 f) le nombre des suffrages inutilisés.
 2
 
@@ -563,6 +570,11 @@ suffrages nominatifs.
 
 Les candidats non élus sont rangés selon le nombre des suffrages
 nominatifs obtenus par eux.
+
+11
+
+161.1
+
 3 En cas d'égalité des suffrages, est élu le candidat qui a obtenu le plus de
 
 suffrages sur la liste où son nom figurait. En cas de nouvelle égalité, le sort
@@ -587,10 +599,6 @@ la législature
 Art. 44 1 En cas de vacance durant la législature, le député qui quitte le
 Parlement est remplacé par le premier suppléant figurant sur la même liste. Si
 celui-ci refuse de siéger, le suivant prend sa place.
-11
-
-161.1
-
 2 S'il ne reste aucun candidat, la majorité des électeurs qui ont signé la liste
 
 peuvent désigner un candidat supplémentaire, qui est élu sans vote; faute de
@@ -619,6 +627,10 @@ membres du Parlement.
 
 Les suppléants remplacent les membres du Parlement lors des séances
 plénières.
+
+12
+
+161.1
 3
 
 Pour le surplus, la loi d'organisation du Parlement de la République et
@@ -641,11 +653,6 @@ quatre suppléants.
 3 En cas de vacance concernant les suppléants, sont applicables les mêmes
 
 règles que pour les députés.
-
-12
-
-161.1
-
 Renvoi
 
 Art. 50 Pour le surplus, sont applicables les règles qui régissent l'élection du
@@ -680,6 +687,10 @@ au plus tard le lundi de la huitième semaine qui précède l'élection, à
 2 L'acte de candidature indique le nom, le prénom, l'année de naissance, la
 
 profession, le domicile (adresse exacte) et le lieu d'origine du candidat.
+
+13
+
+161.1
 3
 
 Il doit porter la signature manuscrite du candidat et celle d'au moins
@@ -708,10 +719,6 @@ complément peut être apporté jusqu'au lundi qui précède l'élection, à
 
 La candidature, une fois signée, ne peut plus être déclinée.
 
-13
-
-161.1
-
 Report de
 l’élection
 
@@ -738,6 +745,11 @@ Art. 59 1 Chaque électeur dispose de cinq suffrages.
 
 a) sur les bulletins imprimés, les derniers noms imprimés;
 b) sur les bulletins blancs, les derniers noms inscrits.
+
+14
+
+161.1
+
 Détermination du
 résultat
 
@@ -765,10 +777,6 @@ Ballottage
 
 Art. 62 1 Si moins de cinq candidats ont obtenu la majorité absolue (ballottage),
 il est procédé à un second tour de scrutin pour les sièges qui restent à pourvoir.
-
-14
-
-161.1
 2
 
 Le second tour du scrutin a lieu le troisième dimanche après le premier
@@ -786,8 +794,8 @@ officiel.15)41)
 3
 
 Ne peuvent faire acte de candidature que les personnes qui s'étaient
-présentées au premier tour et qui ont obtenu au moins cinq pour cent des
-suffrages exprimés.41)
+présentées au premier tour et qui ont obtenu un nombre de suffrages
+équivalant à cinq pour cent au moins du nombre de bulletins valables.47)
 Matériel de vote
 
 Art. 6415) Les communes font parvenir les cartes d’électeur et les bulletins
@@ -797,6 +805,10 @@ Manière de voter
 
 Art. 65 Chaque électeur dispose d'autant de suffrages qu'il y a de sièges à
 pourvoir.
+
+15
+
+161.1
 
 Désignation des
 élus au second
@@ -825,10 +837,6 @@ législature
 Art. 6933) 1 En cas de vacance pendant la législature, il est procédé à une
 élection complémentaire selon le système de la majoritaire à deux tours.
 2 Les personnes élues le sont pour la fin de la législature.
-
-15
-
-161.1
 
 Défaut de listes
 
@@ -860,6 +868,10 @@ Renvoi
 Art. 74 Les dispositions qui régissent l'élection du Parlement sont applicables
 par analogie, sous réserve de celles qui suivent.
 
+16
+
+161.1
+
 Listes
 
 Art. 75 1 Les listes de candidats doivent parvenir à la Chancellerie d'Etat au
@@ -885,10 +897,6 @@ semaine qui précède l'élection et la clôture du scrutin, l'élection est ann
 reportée au deuxième dimanche suivant; le Gouvernement prend les mesures
 nécessaires et fixe les délais.
 
-16
-
-161.1
-
 Manière de voter
 
 Art. 77 1 L'électeur dispose de deux suffrages. Il vote pour un ou pour deux
@@ -911,6 +919,10 @@ remplaçants, on procède à une élection complémentaire selon le système de
 la représentation proportionnelle.8)
 3 Les députés élus en cours de période le sont pour la fin de la période.
 
+17
+
+161.1
+
 TITRE Vbis : Election des députés au Conseil national11)
 Listes
 
@@ -930,11 +942,6 @@ Art. 818) 1 La commune forme en principe une seule circonscription électorale.
 peuvent être maintenues pour l'élection au conseil communal et au conseil
 général jusqu'à la fin de la législature au cours de laquelle la fusion prend
 effet. La convention de fusion règle la répartition des sièges.38)
-
-17
-
-161.1
-
 2
 
 La législature de toutes les autorités communales est de cinq ans, sauf
@@ -959,6 +966,10 @@ cinq électeurs domiciliés dans la circonscription.38)
 
 Les élus sont domiciliés dans la commune; demeurent réservées les
 dispositions contraires des règlements des communes bourgeoises.
+18
+
+161.1
+
 Système de la
 représentation
 proportionnelle
@@ -987,10 +998,6 @@ compléments
 Art. 82a14)41) 1 Les listes des candidats doivent parvenir au conseil communal
 au plus tard le lundi de la huitième semaine qui précède l'élection, à
 12 heures.33)
-
-18
-
-161.1
 2
 
 Les personnes qui déclinent leur candidature le font savoir au conseil
@@ -1016,13 +1023,17 @@ le système majoritaire.
 
 Sous réserve de l'article 83a, les dispositions qui régissent l'élection du
 Gouvernement sont applicables par analogie.7)
+
+19
+
+161.1
 3 Si le nombre des actes de candidature, dans l'un des cas mentionnés ci-
 
 dessus, est supérieur à trois, le conseil communal peut ne distribuer qu'un
 bulletin officiel blanc et la liste des candidatures déposées.
 4
 
-Les dispositions du décret sur la protection des minorités21) demeurent
+Les dispositions du décret sur la protection des minorités 21) demeurent
 réservées.
 Actes de
 candidature,
@@ -1041,12 +1052,8 @@ d’organisation
 Art. 848) Dans les cas non visés aux articles 82 et 83, le règlement
 d'organisation peut prévoir que l'élection des autorités et des fonctionnaires a
 lieu en assemblée, selon les dispositions dudit règlement.
-
-19
-
-161.1
-
 TITRE XI : Initiative populaire cantonale
+
 Listes de
 signatures
 
@@ -1078,6 +1085,10 @@ satisfait aux exigences des alinéas 1 et 1bis.8)28)
 3 Si tel est le cas, elle publie le titre éventuel et le texte de l'initiative dans le
 
 Journal officiel.10)
+
+20
+
+161.1
 4
 
 Les auteurs de l'initiative déposent des listes dans les secrétariats
@@ -1097,11 +1108,6 @@ Art. 87 1 Les signatures doivent être attestées par l'administration communale
 
 ou lorsqu'il n'est pas inscrit dans le registre des électeurs de la commune
 politique qui est indiquée sur la liste de signatures.
-
-20
-
-161.1
-
 Signatures nulles
 
 Art. 88 Sont nulles :
@@ -1134,6 +1140,10 @@ l'a déclarée valide.28)
 4 …30)
 5 …30)
 
+21
+
+161.1
+
 b) Initiative
 conçue en
 termes généraux
@@ -1163,9 +1173,6 @@ valable :
 Le Parlement traite une initiative rédigée de toutes pièces
 
 a) en acceptant l'initiative;
-21
-
-161.1
 b) en opposant à l'initiative un contre-projet rédigé de toutes pièces;
 c) ou encore en décidant de ne pas donner suite à l'initiative.
 2 Les textes de l'initiative et du contre-projet sont adoptés selon la procédure
@@ -1194,6 +1201,11 @@ aux articles 90a, alinéa 1, et 90b, alinéa 1, n'est pas suffisante.
 2 Passé ce délai, le Parlement ne peut plus traiter l'objet visé par l'initiative
 
 avant de connaître le résultat du vote populaire.
+
+22
+
+161.1
+
 Initiative conçue
 en termes
 généraux ou
@@ -1228,9 +1240,6 @@ traitée.
 2 Au surplus, elle ne peut être retirée que dans les trente jours qui suivent :
 
 a) l'adoption par le Parlement d'un contre-projet à l'initiative;
-22
-
-161.1
 b) la décision du Parlement de ne pas donner suite à l'initiative;
 c) l'échéance du délai de deux ans qui suit le jour où l'initiative a été déclarée
 valide par le Parlement, si celui-ci ne l'a pas traitée dans ce délai.
@@ -1254,6 +1263,11 @@ acceptés, celui qui a obtenu le plus grand nombre de voix est adopté.
 3 En cas d'égalité, la proposition qui recueille le moins de voix négatives est
 
 acceptée.
+
+23
+
+161.1
+
 TITRE XII : Référendum cantonal
 Délai pour le
 référendum
@@ -1283,10 +1297,6 @@ signature, l'attestation, les causes de nullité ainsi que le contenu du message
 sont applicables à la demande de référendum.
 2 La demande de référendum ne peut pas être retirée.
 
-23
-
-161.1
-
 Validation de la
 demande de
 référendum
@@ -1314,6 +1324,10 @@ compétente
 Art. 100 1 Dans les cas où des communes déposent une initiative, la décision
 dans chaque commune est prise, sauf disposition contraire du règlement
 communal, par l'assemblée communale ou par le conseil général.
+
+24
+
+161.1
 2 En cas de demande de référendum, la décision de la commune est prise par
 
 l'assemblée communale ou par le conseil général.
@@ -1344,11 +1358,6 @@ communal, après avoir constaté que l'initiative est valable en la forme, la so
 
 L'initiative doit contenir un texte formulé. L'assemblée communale se
 prononce également sur d'éventuels contre-projets.
-
-24
-
-161.1
-
 Communes à
 conseil général
 
@@ -1368,6 +1377,11 @@ Si l'initiative ne contient qu'une proposition générale, les dispositions sur
 l'initiative populaire cantonale sont applicables par analogie. Le conseil
 général a un an pour se déterminer et, dans le cas où les électeurs acceptent
 l'initiative ou un contre-projet, un an pour y satisfaire.
+
+25
+
+161.1
+
 TITRE XV : Référendum dans les communes
 Principe
 
@@ -1391,12 +1405,8 @@ Renvoi
 
 Art. 1078) Les dispositions relatives au référendum cantonal sont applicables
 par analogie.
-
-25
-
-161.1
-
 TITRE XVI : Voies de recours
+
 Recours
 à la Cour
 constitutionnelle
@@ -1414,6 +1424,11 @@ communale.
 2 Le droit de recourir appartient à chaque électeur. En matière communale, il
 
 appartient à chaque électeur de la commune.41)
+
+26
+
+161.1
+
 3 Le recours doit être déposé dans les dix jours qui suivent la découverte du
 
 motif du recours; s'il est dirigé contre le scrutin même, il peut encore être
@@ -1446,9 +1461,6 @@ juge administratif
 Art. 1128) 1 Les décisions du juge administratif en matière d'élection ou de vote
 populaire (référendum) peuvent être portées, dans les dix jours qui suivent la
 décision attaquée, devant la Cour constitutionnelle.
-26
-
-161.1
 2
 
 Le droit de recourir appartient aux personnes et aux autorités qui ont
@@ -1466,6 +1478,11 @@ Art. 113 1 Sont applicables les articles 279 à 283 du Code pénal suisse24).
 
 plus à une autorité communale ou aux membres d'un bureau électoral en cas
 de violation des dispositions légales régissant l'exercice des droits politiques.
+
+27
+
+161.1
+
 3
 
 Le conseil communal peut infliger une amende de 20 à 200 francs aux
@@ -1496,10 +1513,6 @@ des candidats. Le retrait des candidatures est exclu;
 3. l'Assemblée constituante peut, par décret, réduire le nombre des électeurs
 devant apposer leur signature sur les listes de candidats et les actes de
 candidature;
-
-27
-
-161.1
 4. lors des scrutins de ballottage, les électeurs ne recevront qu'un bulletin
 officiel blanc. Les bulletins officiels imprimés portant le nom des candidats
 sont mis en temps utile à disposition des électeurs dans les secrétariats
@@ -1515,6 +1528,10 @@ députés au Conseil des Etats. Ses décisions sont définitives;
 7. le renouvellement de la députation au Conseil des Etats aura lieu en
 octobre 1979. Celui des autorités cantonales et des juges de district aura
 lieu en octobre 1982;
+
+28
+
+161.1
 8. l'article 2, alinéas 3 et 4, l'article 3 et l'article 6, alinéas 2 et 3, ne sont
 applicables qu'une année après l'entrée en vigueur de la présente loi.
 Adaptation des
@@ -1544,10 +1561,6 @@ DE LA REPUBLIQUE ET CANTON DU JURA
 Le président : François Lachat
 Le secrétaire général : Joseph Boinay
 
-28
-
-161.1
-
 Loi approuvée par le Conseil fédéral le 16 février 1979 et le 28 septembre 1979
 Modification du 8 juin 1994 approuvée par la Chancellerie fédérale le 19 septembre
 1995
@@ -1557,6 +1570,12 @@ Modification du 1er septembre 2010 approuvée par la Chancellerie fédérale le
 29 novembre 2010
 Modification du 19 décembre 2018 approuvée par la Chancellerie fédérale le 8 avril
 2019
+Modification du 19 mars 2025 (introduction art. 24b) approuvée par la Chancellerie
+fédérale le 8 avril 2025
+
+29
+
+161.1
 
 1)
 
@@ -1569,7 +1588,7 @@ Nouvelle teneur selon le ch. I de l’annexe à la loi d’organisation judiciai
 5) Abrogé par le ch. l de la loi du 5 juillet 1984, en vigueur depuis le 1 er octobre 1984;
 nouvelle teneur selon le ch. I de la loi du 9 décembre 1998, en vigueur depuis le 1 er mai
 1999
-6) RS 161.5
+6) RS 195.1
 7) Nouvelle teneur selon le ch. I de la loi du 8 juin 1994, en vigueur depuis le 1 er septembre
 1994
 8) Nouvelle teneur selon le ch. I de la loi du 5 juillet 1984, en vigueur depuis le 1 er octobre
@@ -1582,27 +1601,19 @@ vigueur depuis le 1er janvier 2001
 janvier 1983 (RSJU 170.31)
 13) Introduit par le ch. I de la loi du 5 juillet 1984, en vigueur depuis le 1 er octobre 1984;
 abrogé par le ch. I de la loi du 9 décembre 1998, en vigueur depuis le 1 er mai 1999
-14) Introduit par le ch. I de la loi du 8 juin 1994, en vigueur depuis le 1er septembre 1994
+14) Introduit par le ch. I de la loi du 8 juin 1994, en vigueur depuis le 1 er septembre 1994
 15) Nouvelle teneur selon le ch. I de la loi du 9 décembre 1998, en vigueur depuis le 1 er mai
 1999
 16) Abrogé(e) par le ch. I de la loi du 9 décembre 1998, en vigueur depuis le 1 er mai 1999
 17) Abrogé par le ch. I de la loi du 5 juillet 1984, en vigueur depuis le 1 er octobre 1984
 18) Introduit par le ch. I de la loi du 15 février 1990, en vigueur depuis le 1 er mai 1990
-19) Nouvelle teneur du titre selon le ch. I de la loi du 5 juillet 1984, en vigueur depuis le 1er
+19) Nouvelle teneur du titre selon le ch. I de la loi du 5 juillet 1984, en vigueur depuis le 1 er
 octobre 1984. Les titres VIII à X sont supprimés.
 20) Nouvelle teneur selon le ch. I de la loi du 13 septembre 2000, en vigueur depuis le 1 er
 octobre 2000
 21) RSJU 192.222
 22) RSJU 190.11
-2)
-
-29
-
-161.1
-
-23) Nouvelle
-
-teneur du titre selon le ch. I de la loi du 5 juillet 1984, en vigueur depuis le
+23) Nouvelle teneur du titre selon le ch. I de la loi du 5 juillet 1984, en vigueur depuis le
 1er octobre 1984
 24) RS 311.0
 25) RSJU 325.1
@@ -1613,19 +1624,26 @@ Entrée en vigueur le 1er janvier 1979 : les autres dispositions.
 28) Nouvelle teneur selon le ch. l de la loi du 24 mai 2006, en vigueur depuis le 1 er septembre
 2006
 29) Introduit(e) par le ch. l de la loi du 24 mai 2006, en vigueur depuis le 1 er septembre 2006
-30) Abrogé par le ch. l de la loi du 24 mai 2006, en vigueur depuis le 1er septembre 2006
+30) Abrogé par le ch. l de la loi du 24 mai 2006, en vigueur depuis le 1 er septembre 2006
 31) Introduit par le ch. l de la loi du 17 septembre 2008, en vigueur depuis le 1 er janvier 2009
 32) Introduit par le ch. l de la loi du 1 er septembre 2010, en vigueur depuis le 1 er décembre
 2010
-33) Nouvelle teneur selon le ch. l de la loi du 1er septembre 2010, en vigueur depuis le
+33) Nouvelle teneur selon le ch. l de la loi du 1 er septembre 2010, en vigueur depuis le
 1er décembre 2010
 34) Abrogé(e) par le ch. l de la loi du 1 er septembre 2010, en vigueur depuis le 1 er décembre
 2010
-35) Titre introduit par le ch. l de la loi du 1 er septembre 2010, en vigueur depuis le
+2)
+
+30
+
+161.1
+35) Titre
+
+introduit par le ch. l de la loi du 1er septembre 2010, en vigueur depuis le
 1er décembre 2010
 36) Nouvelle teneur selon le ch. IV de la loi du 23 mai 2012 portant modification des actes
 législatifs liés à l'adaptation du droit cantonal au nouveau droit fédéral de la protection de
-l'enfant et de l'adulte, en vigueur depuis le 1er janvier 2013
+l'enfant et de l'adulte, en vigueur depuis le 1 er janvier 2013
 37) Nouvelle teneur selon le ch. l de la loi du 23 avril 2014, en vigueur depuis le 1 er novembre
 2014
 38) Introduit par le ch. l de la loi du 9 décembre 2015, en vigueur depuis le 1 er mars 2016
@@ -1642,5 +1660,11 @@ République et Canton du Jura du 30 septembre 2020 (RSJU 171.21), en vigueur dep
 Canton du Jura du 30 septembre 2020 (RSJU 171.21), en vigueur depuis le 16 décembre
 2020
 45) RSJU 171.21
+46) Introduit par le ch. I de la loi du 19 mars 2025, en vigueur depuis le 1 er juin 2025
+47) Nouvelle teneur selon le ch. I de la loi du 19 mars 2025, en vigueur depuis le 1 er juin 2025
 
-30
+31
+
+161.1
+
+32
