@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/362"
 title: "Ordinanza del 28 aprile 2004 sullo stato civile (OSC)"
 short: "OSC"
 lang: "it"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/362/20250101/it/xml/fedlex-data-admin-ch-eli-cc-2004-362-20250101-it-xml-3.xml"
+version: "2025-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/362/20250601/it/xml/fedlex-data-admin-ch-eli-cc-2004-362-20250601-it-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sullo stato civile
 
 (OSC)
 
-del 28 aprile 2004 (Stato 1° gennaio 2025)
+del 28 aprile 2004 (Stato 1° giugno 2025)
 
 Il Consiglio federale svizzero,
 
@@ -232,7 +232,7 @@ Nel registro dello stato civile sono tenuti ulteriori informazioni e dati che no
   protezione degli adulti:
   - 1. costituzione di un mandato precauzionale e luogo in cui lo stesso è depositato (art. 361 cpv. 3 CC),
   - 2. curatela generale o effetto di un mandato precauzionale a causa di durevole incapacità di discernimento (art. 449*c* CC);
-- i. dati statistici secondo l’ordinanza del 30 giugno 1993[^40] sulle rilevazioni statistiche;
+- i.[^40] dati statistici conformemente all’ordinanza del 30 aprile 2025[^41] sulla statistica federale;
 - j. se noti, i dati relativi alla filiazione genetica e biologica di un bambino concepito all’estero nell’ambito di una maternità surrogata o dono di ovuli o spermatozoi e non registrati nei dati di filiazione (art. 8 lett. g);
 - k. ulteriori osservazioni sulle particolarità di una determinata fattispecie.
 
@@ -240,11 +240,11 @@ Nel registro dello stato civile sono tenuti ulteriori informazioni e dati che no
 
 <sup>1</sup> È documentata la nascita degli infanti nati vivi e nati morti.
 
-<sup>2</sup> Un infante nato morto è un infante che alla nascita non presenta segni di vita e ha un peso di almeno 500 grammi o un’età di gestazione di almeno 22 settimane completate.[^41]
+<sup>2</sup> Un infante nato morto è un infante che alla nascita non presenta segni di vita e ha un peso di almeno 500 grammi o un’età di gestazione di almeno 22 settimane completate.[^42]
 
-<sup>3</sup> Nel caso di infanti nati morti, cognome e nomi possono essere iscritti se le persone autorizzate a dare il nome (art. 37*c* cpv. 1) lo auspicano.[^42]
+<sup>3</sup> Nel caso di infanti nati morti, cognome e nomi possono essere iscritti se le persone autorizzate a dare il nome (art. 37*c* cpv. 1) lo auspicano.[^43]
 
-###### Art. 9a[^43] Venuta al mondo di un infante privo di vita
+###### Art. 9a[^44] Venuta al mondo di un infante privo di vita
 
 <sup>1</sup> Un infante venuto al mondo privo di vita è un infante che alla nascita non presenta segni di vita e non ha un peso di almeno 500 grammi o un’età di gestazione di almeno 22 settimane completate.
 
@@ -252,9 +252,9 @@ Nel registro dello stato civile sono tenuti ulteriori informazioni e dati che no
 
 <sup>3</sup> La venuta al mondo di un infante privo di vita non è documentata nel registro dello stato civile né comunicata all’Ufficio federale di statistica. Su domanda può essere documentata se avviene in concomitanza con una nascita ai sensi dell’articolo 9.
 
-###### Art. 9b[^44] Forma della comunicazione, autorità competenti e conservazione della documentazione
+###### Art. 9b[^45] Forma della comunicazione, autorità competenti e conservazione della documentazione
 
-<sup>1</sup> La venuta al mondo di un infante privo di vita deve essere comunicata mediante un modulo reperibile sul sito dell’UFSC[^45]. Il modulo deve essere firmato dall’autore della comunicazione.
+<sup>1</sup> La venuta al mondo di un infante privo di vita deve essere comunicata mediante un modulo reperibile sul sito dell’UFSC[^46]. Il modulo deve essere firmato dall’autore della comunicazione.
 
 <sup>2</sup>
 
@@ -267,7 +267,7 @@ Alla comunicazione devono essere allegati i seguenti documenti:
 
 <sup>4</sup> L’ufficio dello stato civile conserva la comunicazione e i documenti allegati. Gli articoli 31–33 si applicano per analogia.
 
-###### Art. 9c[^46] Conferma della venuta al mondo di un infante privo di vita
+###### Art. 9c[^47] Conferma della venuta al mondo di un infante privo di vita
 
 <sup>1</sup> L’ufficio dello stato civile conferma la venuta al mondo di un infante privo di vita mediante un modulo messo a disposizione dall’UFSC.
 
@@ -287,79 +287,79 @@ Per trovatello si intende un infante esposto di filiazione ignota.
 
 <sup>3</sup> Non è ammessa la documentazione del riconoscimento di un figlio adottivo.
 
-<sup>4</sup> Nei casi di cui all’articolo 260 capoverso 2 CC è necessario il consenso scritto del rappresentante legale. I poteri di rappresentanza vanno comprovati e le firme autenticate.[^47]
+<sup>4</sup> Nei casi di cui all’articolo 260 capoverso 2 CC è necessario il consenso scritto del rappresentante legale. I poteri di rappresentanza vanno comprovati e le firme autenticate.[^48]
 
-<sup>5</sup> Fatto salvo l’articolo 71 capoverso 1 LDIP[^48], è competente a ricevere la dichiarazione concernente il riconoscimento e il consenso del rappresentante legale ogni ufficiale dello stato civile.[^49]
+<sup>5</sup> Fatto salvo l’articolo 71 capoverso 1 LDIP[^49], è competente a ricevere la dichiarazione concernente il riconoscimento e il consenso del rappresentante legale ogni ufficiale dello stato civile.[^50]
 
-<sup>6</sup> Se l’autore del riconoscimento o il rappresentante legale dimostra che non è manifestamente esigibile che egli si rechi all’ufficio dello stato civile, la dichiarazione o il consenso possono essere ricevuti in un altro luogo, segnatamente in un ospedale, una casa di riposo, un penitenziario o per il tramite della competente rappresentanza svizzera all’estero.[^50]
+<sup>6</sup> Se l’autore del riconoscimento o il rappresentante legale dimostra che non è manifestamente esigibile che egli si rechi all’ufficio dello stato civile, la dichiarazione o il consenso possono essere ricevuti in un altro luogo, segnatamente in un ospedale, una casa di riposo, un penitenziario o per il tramite della competente rappresentanza svizzera all’estero.[^51]
 
 <sup>7</sup> Il riconoscimento va comunicato alla madre e al figlio, rispettivamente, dopo la sua morte, ai discendenti, con la menzione delle disposizioni degli articoli 260*a*–260*c*CC.
 
-###### Art. 11a[^51] Effetti del riconoscimento sul cognome del figlio
+###### Art. 11a[^52] Effetti del riconoscimento sul cognome del figlio
 
 Se non è il primo figlio in comune di genitori non uniti in matrimonio, il figlio riconosciuto dal padre riceve, indipendentemente dall’attribuzione dell’autorità parentale, il cognome da celibe o nubile del genitore che portano gli altri figli in comune della coppia secondo l’articolo 270*a* CC.
 
-###### Art. 11b[^52] Riconoscimento e dichiarazione concernente l’autorità parentale congiunta
+###### Art. 11b[^53] Riconoscimento e dichiarazione concernente l’autorità parentale congiunta
 
-<sup>1</sup> I genitori fanno, per scritto e congiuntamente, la dichiarazione concernente l’autorità parentale congiunta di cui all’articolo 298*a* capoverso 4 primo periodo CC all’ufficiale dello stato civile che riceve la dichiarazione concernente il riconoscimento.[^53]
+<sup>1</sup> I genitori fanno, per scritto e congiuntamente, la dichiarazione concernente l’autorità parentale congiunta di cui all’articolo 298*a* capoverso 4 primo periodo CC all’ufficiale dello stato civile che riceve la dichiarazione concernente il riconoscimento.[^54]
 
-<sup>2</sup> Nel contempo i genitori stipulano una convenzione sull’assegnazione degli accrediti per compiti educativi secondo l’articolo 52*f*<sup>bis</sup> capoverso 3 dell’ordinanza del 31 ottobre 1947[^54] sull’assicurazione per la vecchiaia e per i superstiti oppure consegnano tale convenzione alla competente autorità di protezione dei minori entro tre mesi.[^55]
+<sup>2</sup> Nel contempo i genitori stipulano una convenzione sull’assegnazione degli accrediti per compiti educativi secondo l’articolo 52*f*<sup>bis</sup> capoverso 3 dell’ordinanza del 31 ottobre 1947[^55] sull’assicurazione per la vecchiaia e per i superstiti oppure consegnano tale convenzione alla competente autorità di protezione dei minori entro tre mesi.[^56]
 
-###### Art. 12[^56] Dichiarazione concernente il cognome prima della celebrazione del matrimonio
+###### Art. 12[^57] Dichiarazione concernente il cognome prima della celebrazione del matrimonio
 
-<sup>1</sup> I fidanzati fanno all’ufficiale dello stato civile che istruisce la procedura preparatoria del matrimonio o celebra il matrimonio la dichiarazione di cui all’articolo 160 capoverso 2 o 3 CC.[^57]
+<sup>1</sup> I fidanzati fanno all’ufficiale dello stato civile che istruisce la procedura preparatoria del matrimonio o celebra il matrimonio la dichiarazione di cui all’articolo 160 capoverso 2 o 3 CC.[^58]
 
-<sup>2</sup> Se il matrimonio è celebrato all’estero, la dichiarazione può essere fatta presso la rappresentanza svizzera oppure all’ufficio dello stato civile del luogo di attinenza o a quello del luogo di domicilio svizzero di uno dei fidanzati. Questa disposizione si applica per analogia alle unioni domestiche registrate costituite all’estero.[^58]
+<sup>2</sup> Se il matrimonio è celebrato all’estero, la dichiarazione può essere fatta presso la rappresentanza svizzera oppure all’ufficio dello stato civile del luogo di attinenza o a quello del luogo di domicilio svizzero di uno dei fidanzati. Questa disposizione si applica per analogia alle unioni domestiche registrate costituite all’estero.[^59]
 
-<sup>3</sup> Le firme sono autenticate.[^59]
+<sup>3</sup> Le firme sono autenticate.[^60]
 
-###### Art. 12a[^60]
+###### Art. 12a[^61]
 
-###### Art. 13[^61] Dichiarazione concernente il cognome dopo lo scioglimento del matrimonio
+###### Art. 13[^62] Dichiarazione concernente il cognome dopo lo scioglimento del matrimonio
 
 <sup>1</sup> Dopo lo scioglimento del matrimonio il coniuge può fare la dichiarazione di cui all’articolo 30*a* o 119 CC a qualsiasi ufficiale dello stato civile in Svizzera o presso la rappresentanza svizzera all’estero.
 
 <sup>2</sup> La firma è autenticata.
 
-###### Art. 13a[^62] Dichiarazione concernente il cognome dopo lo scioglimento dell’unione domestica registrata
+###### Art. 13a[^63] Dichiarazione concernente il cognome dopo lo scioglimento dell’unione domestica registrata
 
 <sup>1</sup> Dopo lo scioglimento dell’unione domestica registrata il partner può fare la dichiarazione di cui all’articolo 30*a* LUD a qualsiasi ufficiale dello stato civile in Svizzera o presso la rappresentanza svizzera all’estero.
 
 <sup>2</sup> La firma è autenticata.
 
-###### Art. 14 Dichiarazione di assoggettamento al diritto nazionale[^63]
+###### Art. 14 Dichiarazione di assoggettamento al diritto nazionale[^64]
 
-<sup>1</sup> Nel caso di un fatto di stato civile che lo concerne personalmente, il cittadino svizzero domiciliato all’estero o il cittadino straniero può dichiarare per scritto all’ufficiale dello stato civile di volere che il suo nome sia regolato dal diritto nazionale (art. 37 cpv. 2 LDIP[^64]).
+<sup>1</sup> Nel caso di un fatto di stato civile che lo concerne personalmente, il cittadino svizzero domiciliato all’estero o il cittadino straniero può dichiarare per scritto all’ufficiale dello stato civile di volere che il suo nome sia regolato dal diritto nazionale (art. 37 cpv. 2 LDIP[^65]).
 
 <sup>2</sup> In rapporto a un fatto di stato civile avvenuto all’estero, siffatta dichiarazione può essere consegnata all’autorità di vigilanza direttamente o per il tramite di una rappresentanza svizzera.
 
-<sup>3</sup> Nel caso in cui un cittadino svizzero faccia la dichiarazione concernente il cognome prevista dagli articoli 12, 13, 13*a*, 14*a*, 37 capoverso 2 o 3 oppure 37*a* capoverso 3 o 4, questa vale quale dichiarazione di voler sottoporre il nome al diritto nazionale.[^65]
+<sup>3</sup> Nel caso in cui un cittadino svizzero faccia la dichiarazione concernente il cognome prevista dagli articoli 12, 13, 13*a*, 14*a*, 37 capoverso 2 o 3 oppure 37*a* capoverso 3 o 4, questa vale quale dichiarazione di voler sottoporre il nome al diritto nazionale.[^66]
 
-<sup>4</sup> Nel caso di un fatto di stato civile che lo concerne personalmente, il cittadino svizzero domiciliato all’estero o lo straniero può dichiarare per scritto dinanzi all’ufficiale dello stato civile di volere che l’iscrizione nel registro dello stato civile del suo sesso e, se del caso, dei suoi prenomi siano regolati dal suo diritto nazionale (art. 40*a* LDIP).[^66]
+<sup>4</sup> Nel caso di un fatto di stato civile che lo concerne personalmente, il cittadino svizzero domiciliato all’estero o lo straniero può dichiarare per scritto dinanzi all’ufficiale dello stato civile di volere che l’iscrizione nel registro dello stato civile del suo sesso e, se del caso, dei suoi prenomi siano regolati dal suo diritto nazionale (art. 40*a* LDIP).[^67]
 
-<sup>5</sup> Nel caso in cui un cittadino svizzero formuli una dichiarazione concernente il cambiamento del sesso iscritto nel registro dello stato civile secondo l’articolo 14*b*, questa vale quale dichiarazione di assoggettamento del sesso al diritto svizzero.[^67]
+<sup>5</sup> Nel caso in cui un cittadino svizzero formuli una dichiarazione concernente il cambiamento del sesso iscritto nel registro dello stato civile secondo l’articolo 14*b*, questa vale quale dichiarazione di assoggettamento del sesso al diritto svizzero.[^68]
 
-###### Art. 14a[^68] Dichiarazione concernente il cognome secondo l’articolo 8a titolo finale CC
+###### Art. 14a[^69] Dichiarazione concernente il cognome secondo l’articolo 8a titolo finale CC
 
 <sup>1</sup> La dichiarazione secondo l’articolo 8*a* titolo finale CC può essere fatta, in Svizzera, a qualsiasi ufficiale dello stato civile e, all’estero, presso la rappresentanza svizzera.
 
 <sup>2</sup> La firma è autenticata.
 
-###### Art. 14b[^69] Dichiarazione concernente il cambiamento del sesso iscritto nel registro dello stato civile
+###### Art. 14b[^70] Dichiarazione concernente il cambiamento del sesso iscritto nel registro dello stato civile
 
 <sup>1</sup> La dichiarazione concernente il cambiamento del sesso e, se del caso, dei prenomi iscritti nel registro dello stato civile può essere consegnata a qualsiasi ufficiale dello stato civile in Svizzera e alla rappresentanza svizzera competente all’estero. La dichiarazione non è soggetta a condizioni diverse da quelle previste dall’articolo 30*b* CC.
 
 <sup>2</sup> Nei casi di cui all’articolo 30*b* capoverso 4 CC è necessario il consenso scritto del rappresentante legale. I poteri di rappresentanza vanno comprovati e le firme autenticate.
 
-<sup>3</sup> Se il dichiarante o il rappresentante legale dimostra che non è manifestamente esigibile che egli si rechi all’ufficio dello stato civile, la dichiarazione o il consenso possono essere ricevuti in un altro luogo, segnatamente in un ospedale, una casa di riposo o un penitenziario.[^70]
+<sup>3</sup> Se il dichiarante o il rappresentante legale dimostra che non è manifestamente esigibile che egli si rechi all’ufficio dello stato civile, la dichiarazione o il consenso possono essere ricevuti in un altro luogo, segnatamente in un ospedale, una casa di riposo o un penitenziario.[^71]
 
 # Capitolo 3: Procedura di documentazione
 
 ## Sezione 1: In generale
 
-###### Art. 15[^71] Principi
+###### Art. 15[^72] Principi
 
-<sup>1</sup> Ogni persona è rilevata soltanto una volta nel registro dello stato civile. È fatto salvo l’articolo 15*b*.[^72]
+<sup>1</sup> Ogni persona è rilevata soltanto una volta nel registro dello stato civile. È fatto salvo l’articolo 15*b*.[^73]
 
 <sup>2</sup> Un fatto di stato civile può essere documentato nel registro dello stato civile soltanto se i dati che vi figurano sull’interessato sono aggiornati; sono fatte salve la documentazione della nascita di un trovatello (art. 10) e la documentazione della morte di una persona sconosciuta.
 
@@ -369,7 +369,7 @@ Se non è il primo figlio in comune di genitori non uniti in matrimonio, il figl
 
 <sup>5</sup> In occasione di una documentazione sono aggiornati i dati di tutti gli interessati.
 
-###### Art. 15a[^73] Rilevamento nel registro dello stato civile
+###### Art. 15a[^74] Rilevamento nel registro dello stato civile
 
 <sup>1</sup> Ogni persona è rilevata nel registro dello stato civile alla notificazione della nascita.
 
@@ -379,39 +379,39 @@ Uno straniero i cui dati non sono disponibili è rilevato nel registro dello sta
 
 - a. è interessato da un fatto o da una dichiarazione di stato civile da documentare in Svizzera;
 - b. presenta una domanda di acquisizione della cittadinanza svizzera;
-- c. presenta una domanda per l’iscrizione della costituzione di un mandato precauzionale (art. 8 lett. k n. 1).[^74]
+- c. presenta una domanda per l’iscrizione della costituzione di un mandato precauzionale (art. 8 lett. k n. 1).[^75]
 
-<sup>2bis</sup> ...[^75]
+<sup>2bis</sup> ...[^76]
 
 <sup>3</sup> Se è impossibile o non può ragionevolmente essere preteso che uno straniero presenti i documenti necessari al suo rilevamento nel registro dello stato civile, l’ufficiale dello stato civile verifica se sia possibile raccogliere una dichiarazione conformemente all’articolo 41 capoverso 1 CC.
 
-<sup>4</sup> Se il rilevamento avviene in occasione di una nascita o di un riconoscimento e non è possibile provare i dati sui genitori in tempo utile e in modo giuridicamente soddisfacente, in casi eccezionali motivati l’ufficiale dello stato civile può rinunciare a rilevare alcuni dati dello stato civile dei genitori.[^76]
+<sup>4</sup> Se il rilevamento avviene in occasione di una nascita o di un riconoscimento e non è possibile provare i dati sui genitori in tempo utile e in modo giuridicamente soddisfacente, in casi eccezionali motivati l’ufficiale dello stato civile può rinunciare a rilevare alcuni dati dello stato civile dei genitori.[^77]
 
-<sup>4bis</sup> Tale rinuncia non è possibile per quanto riguarda il nome, il cognome, il sesso e la data di nascita. Se non è possibile provare questi dati in tempo utile e in modo giuridicamente soddisfacente, in casi eccezionali motivati i genitori vengono rilevati nel registro dello stato civile con nomi, cognomi, sesso e data di nascita e con la menzione «dati non verificati».[^77]
+<sup>4bis</sup> Tale rinuncia non è possibile per quanto riguarda il nome, il cognome, il sesso e la data di nascita. Se non è possibile provare questi dati in tempo utile e in modo giuridicamente soddisfacente, in casi eccezionali motivati i genitori vengono rilevati nel registro dello stato civile con nomi, cognomi, sesso e data di nascita e con la menzione «dati non verificati».[^78]
 
 <sup>5</sup> Se il rilevamento secondo il capoverso 2 risulta dalla documentazione di una morte, in casi eccezionali motivati l’ufficiale dello stato civile può rinunciare a rilevare immediatamente alcuni dati dati dello stato civile del morto.
 
 <sup>6</sup> Il set di dati può essere completato presentando successivamente i documenti mancanti.
 
-###### Art. 15b[^78] Rilevamento d’identità supplementari nel registro dello stato civile
+###### Art. 15b[^79] Rilevamento d’identità supplementari nel registro dello stato civile
 
 <sup>1</sup>
 
 Possono essere rilevate nel registro dello stato civile con una o più identità supplementari:
 
-- a. le persone da proteggere secondo l’articolo 5 lettera e della legge federale del 23 dicembre 2011[^79] sulla protezione extraprocessuale dei testimoni (LPTes);
+- a. le persone da proteggere secondo l’articolo 5 lettera e della legge federale del 23 dicembre 2011[^80] sulla protezione extraprocessuale dei testimoni (LPTes);
 - b. i collaboratori del Servizio di protezione dei testimoni secondo l’articolo 19 capoverso 4 LPTes;
-- c. le persone che operano come agenti infiltrati secondo l’articolo 285*a* del Codice di procedura penale[^80], l’articolo 73 della Procedura penale militare del 23 marzo 1979[^81] o secondo il diritto cantonale;
-- d. le persone alle quali è fornita un’identità fittizia in virtù dell’articolo 14*c* della legge federale del 21 marzo 1997[^82] sulle misure per la salvaguardia della sicurezza interna;
-- e. le persone che raccolgono informazioni concernenti l’estero rilevanti sotto il profilo della politica di sicurezza in virtù dell’articolo 1 lettera a della legge federale del 3 ottobre 2008[^83] sul servizio informazioni civile e alle quali sono a tal fine forniti documenti fittizi e identità fittizie secondo l’articolo 16 capoverso 1 dell’ordinanza del 4 dicembre 2009[^84] sul Servizio delle attività informative della Confederazione.
+- c. le persone che operano come agenti infiltrati secondo l’articolo 285*a* del Codice di procedura penale[^81], l’articolo 73 della Procedura penale militare del 23 marzo 1979[^82] o secondo il diritto cantonale;
+- d. le persone alle quali è fornita un’identità fittizia in virtù dell’articolo 14*c* della legge federale del 21 marzo 1997[^83] sulle misure per la salvaguardia della sicurezza interna;
+- e. le persone che raccolgono informazioni concernenti l’estero rilevanti sotto il profilo della politica di sicurezza in virtù dell’articolo 1 lettera a della legge federale del 3 ottobre 2008[^84] sul servizio informazioni civile e alle quali sono a tal fine forniti documenti fittizi e identità fittizie secondo l’articolo 16 capoverso 1 dell’ordinanza del 4 dicembre 2009[^85] sul Servizio delle attività informative della Confederazione.
 
 <sup>2</sup> Le richieste volte a rilevare nel registro dello stato civile una o più identità supplementari devono contenere i dati da iscrivere e le pertinenti basi legali. Devono essere presentate per scritto, firmate e in originale.
 
-<sup>3</sup> Le autorità federali presentano le loro richieste al Settore Infostar (SIS) dell’Ufficio federale di giustizia (UFG).[^85]
+<sup>3</sup> Le autorità federali presentano le loro richieste al Settore Infostar (SIS) dell’Ufficio federale di giustizia (UFG).[^86]
 
-<sup>4</sup> Le autorità cantonali presentano le loro richieste all’Ufficio federale di polizia. Quest’ultimo verifica l’autenticità dell’autorità richiedente e trasmette la richiesta al SIS.[^86]
+<sup>4</sup> Le autorità cantonali presentano le loro richieste all’Ufficio federale di polizia. Quest’ultimo verifica l’autenticità dell’autorità richiedente e trasmette la richiesta al SIS.[^87]
 
-<sup>5</sup> La registrazione, le comunicazioni, le comunicazioni ufficiali e la divulgazione dei dati sono eseguiti nel singolo caso secondo le istruzioni del SIS.[^87]
+<sup>5</sup> La registrazione, le comunicazioni, le comunicazioni ufficiali e la divulgazione dei dati sono eseguiti nel singolo caso secondo le istruzioni del SIS.[^88]
 
 ###### Art. 16 Esame
 
@@ -421,23 +421,23 @@ L’autorità dello stato civile esamina se:
 
 - a. è data la sua competenza;
 - b. è comprovata l’identità ed è dato l’esercizio dei diritti civili delle persone interessate;
-- c.[^88] i dati disponibili ...[^89] e i dati da documentare sono corretti, completi e aggiornati.
+- c.[^89] i dati disponibili ...[^90] e i dati da documentare sono corretti, completi e aggiornati.
 
 <sup>2</sup> Le persone interessate devono presentare i documenti necessari. Essi non devono essere rilasciati da più di sei mesi. Se procurarsi siffatti documenti è impossibile o palesemente inesigibile, in casi motivati sono ammissibili documenti che risalgono a una data anteriore.
 
-<sup>3</sup> ...[^90]
+<sup>3</sup> ...[^91]
 
-<sup>4</sup> Non è necessario comprovare con documenti i dati dello stato civile disponibili.[^91]
+<sup>4</sup> Non è necessario comprovare con documenti i dati dello stato civile disponibili.[^92]
 
 <sup>5</sup> L’autorità dello stato civile informa e consiglia le persone interessate, se necessario dispone accertamenti supplementari e può esigere che gli interessati vi collaborino.
 
-<sup>6</sup> Se uno straniero è rilevato nel registro dello stato civile secondo l’articolo 15*a* capoverso 2, i Cantoni possono prevedere che gli atti siano sottoposti all’esame dell’autorità di vigilanza.[^92]
+<sup>6</sup> Se uno straniero è rilevato nel registro dello stato civile secondo l’articolo 15*a* capoverso 2, i Cantoni possono prevedere che gli atti siano sottoposti all’esame dell’autorità di vigilanza.[^93]
 
-<sup>7</sup> L’autorità dello stato civile denuncia alle competenti autorità cantonali di perseguimento penale i reati che constata nell’ambito della sua attività ufficiale (art. 43*a* cpv. 3<sup>bis</sup> CC); ritira e sottopone loro i documenti per i quali vi è il fondato sospetto che siano stati contraffatti o impiegati illecitamente. Le autorità competenti adottano senza indugio le misure di protezione necessarie.[^93]
+<sup>7</sup> L’autorità dello stato civile denuncia alle competenti autorità cantonali di perseguimento penale i reati che constata nell’ambito della sua attività ufficiale (art. 43*a* cpv. 3<sup>bis</sup> CC); ritira e sottopone loro i documenti per i quali vi è il fondato sospetto che siano stati contraffatti o impiegati illecitamente. Le autorità competenti adottano senza indugio le misure di protezione necessarie.[^94]
 
-<sup>8</sup> L’autorità dello stato civile che ha motivo di ritenere nullo un matrimonio o un’unione domestica registrata ne informa l’autorità competente per promuovere l’azione di nullità (art. 106 cpv. 1 secondo periodo CC e art. 9 cpv. 2 secondo periodo LUD) e avverte l’autorità di vigilanza. [^94]
+<sup>8</sup> L’autorità dello stato civile che ha motivo di ritenere nullo un matrimonio o un’unione domestica registrata ne informa l’autorità competente per promuovere l’azione di nullità (art. 106 cpv. 1 secondo periodo CC e art. 9 cpv. 2 secondo periodo LUD) e avverte l’autorità di vigilanza. [^95]
 
-###### Art. 16a[^95] Conferma della correttezza
+###### Art. 16a[^96] Conferma della correttezza
 
 <sup>1</sup>
 
@@ -446,7 +446,7 @@ Agli interessati può essere chiesta una conferma scritta della correttezza dei 
 - a. del rilevamento di uno straniero nel registro dello stato civile;
 - b. dell’esame dello stato dei dati disponibili.
 
-<sup>2</sup> Prima di ricevere la conferma della correttezza dei dati, l’ufficiale dello stato civile indica le conseguenze penali del conseguimento fraudolento di una falsa attestazione (art. 253 Codice penale, CP[^96]). L’allestimento e la ricezione della conferma sono gratuiti.
+<sup>2</sup> Prima di ricevere la conferma della correttezza dei dati, l’ufficiale dello stato civile indica le conseguenze penali del conseguimento fraudolento di una falsa attestazione (art. 253 Codice penale, CP[^97]). L’allestimento e la ricezione della conferma sono gratuiti.
 
 <sup>3</sup> L’interessato o il suo rappresentante legale firma la conferma della correttezza dei dati. Salvo in casi eccezionali particolarmente fondati, la firma va apposta in presenza di un ufficiale dello stato civile.
 
@@ -463,9 +463,9 @@ L’autorità di vigilanza può autorizzare nel caso singolo la prova di dati su
 
 <sup>2</sup> L’ufficiale dello stato civile rende attento il dichiarante sul suo obbligo di dire la verità, lo avverte delle conseguenze penali di una falsa dichiarazione e autentica la sua firma.
 
-<sup>3</sup> L’autorità di vigilanza che non si considera competente emana una decisione formale e invita la persona interessata ad adire i tribunali competenti per accertare lo stato civile.[^97]
+<sup>3</sup> L’autorità di vigilanza che non si considera competente emana una decisione formale e invita la persona interessata ad adire i tribunali competenti per accertare lo stato civile.[^98]
 
-###### Art. 18[^98] Firma
+###### Art. 18[^99] Firma
 
 <sup>1</sup>
 
@@ -473,26 +473,26 @@ La firma autografa va apposta in presenza della persona competente per la ricezi
 
 - a. il consenso al riconoscimento (art. 11 cpv. 4);
 - b. la dichiarazione concernente il riconoscimento (art. 11 cpv. 5 e 6);
-- b<sup>bis</sup>.[^99] la dichiarazione concernente l’autorità parentale congiunta (art. 11*b* cpv. 1);
-- c.[^100] la dichiarazione concernente il cognome prima della celebrazione del matrimonio o dopo la registrazione dell’unione domestica costituita all’estero (art. 12 cpv. 3);
-- d.[^101] *...*
+- b<sup>bis</sup>.[^100] la dichiarazione concernente l’autorità parentale congiunta (art. 11*b* cpv. 1);
+- c.[^101] la dichiarazione concernente il cognome prima della celebrazione del matrimonio o dopo la registrazione dell’unione domestica costituita all’estero (art. 12 cpv. 3);
+- d.[^102] *...*
 - e. la dichiarazione concernente il cognome dopo lo scioglimento del matrimonio (art. 13 cpv. 2);
 - f. la dichiarazione concernente il cognome dopo lo scioglimento dell’unione domestica registrata (art. 13*a* cpv. 2);
 - g. la dichiarazione concernente il cognome di cui all’articolo 8*a* titolo finale CC (art. 14*a* cpv. 2);
-- h.[^102] la dichiarazione concernente il cambiamento del sesso e, se del caso, dei prenomi iscritti nel registro dello stato civile (art. 14*b* cpv. 1);
-- h<sup>bis</sup>.[^103] il consenso alla dichiarazione concernente il cambiamento del sesso iscritto nel registro dello stato civile (art. 14*b* cpv. 2);
+- h.[^103] la dichiarazione concernente il cambiamento del sesso e, se del caso, dei prenomi iscritti nel registro dello stato civile (art. 14*b* cpv. 1);
+- h<sup>bis</sup>.[^104] il consenso alla dichiarazione concernente il cambiamento del sesso iscritto nel registro dello stato civile (art. 14*b* cpv. 2);
 - i. la conferma della correttezza dei dati (art. 16*a*);
 - j. la dichiarazione a comprova di dati non controversi (art. 17);
-- k.[^104] la dichiarazione concernente il cognome del figlio (art. 37 cpv. 5 e 37*a* cpv. 6);
+- k.[^105] la dichiarazione concernente il cognome del figlio (art. 37 cpv. 5 e 37*a* cpv. 6);
 - l. il consenso del figlio al cambiamento del cognome (art. 37*b* cpv. 2);
-- m.[^105] la dichiarazione concernente le condizioni per la celebrazione del matrimonio (art. 65 cpv. 1 e 2);
+- m.[^106] la dichiarazione concernente le condizioni per la celebrazione del matrimonio (art. 65 cpv. 1 e 2);
 - n. la conferma della celebrazione del matrimonio (art. 71 cpv. 4);
-- o.[^106] la dichiarazione di conversione dell’unione domestica registrata in matrimonio (art. 75*n* cpv. 4 e 75*o* cpv. 1 lett. c);
-- p.[^107] *...*
+- o.[^107] la dichiarazione di conversione dell’unione domestica registrata in matrimonio (art. 75*n* cpv. 4 e 75*o* cpv. 1 lett. c);
+- p.[^108] *...*
 
 <sup>2</sup> Se una persona disposta ad apporre la propria firma non è in grado di firmare, il funzionario competente secondo l’articolo 4 o 5 annota tale circostanza per scritto e ne indica il motivo.
 
-###### Art. 18a[^108] Autenticazione
+###### Art. 18a[^109] Autenticazione
 
 <sup>1</sup> Il funzionario competente secondo l’articolo 4 o 5 autentica la firma di una persona nei casi previsti dalla presente ordinanza. Poco prima verifica la sua identità.
 
@@ -500,11 +500,11 @@ La firma autografa va apposta in presenza della persona competente per la ricezi
 
 <sup>3</sup> Il funzionario che dubita dell’autenticità di una firma o non è certo che il documento sia stato allestito dall’autorità competente può chiederne l’autenticazione da parte del servizio competente in Svizzera o all’estero.
 
-###### Art. 19[^109] Termine per la documentazione dei dati dello stato civile
+###### Art. 19[^110] Termine per la documentazione dei dati dello stato civile
 
 I dati dello stato civile comprovati vanno documentati senza indugio.
 
-###### Art. 19a[^110] Errori
+###### Art. 19a[^111] Errori
 
 <sup>1</sup> Le autorità, segnatamente gli uffici dello stato civile, sono tenute a segnalare gli errori all’autorità di vigilanza.
 
@@ -514,7 +514,7 @@ I dati dello stato civile comprovati vanno documentati senza indugio.
 
 ## Sezione 2: Competenza
 
-###### Art. 20[^111] Nascita
+###### Art. 20[^112] Nascita
 
 <sup>1</sup> La nascita è documentata nel circondario dello stato civile in cui è avvenuta.
 
@@ -524,7 +524,7 @@ I dati dello stato civile comprovati vanno documentati senza indugio.
 
 <sup>4</sup> Qualora in un secondo tempo vengano accertati la filiazione, il luogo o l’ora di nascita, la documentazione effettuata in virtù del capoverso 3 è radiata su decisione dell’autorità di vigilanza e la nascita è nuovamente documentata.
 
-###### Art. 20a[^112] Morte
+###### Art. 20a[^113] Morte
 
 <sup>1</sup> La morte è documentata nel circondario dello stato civile in cui è avvenuta.
 
@@ -538,19 +538,19 @@ I dati dello stato civile comprovati vanno documentati senza indugio.
 
 <sup>6</sup> Qualora sia successivamente accertata l’identità della persona deceduta, l’ufficio dello stato civile competente, su decisione dell’autorità di vigilanza, la indica a complemento della documentazione effettuata in virtù del capoverso 5 e documenta nuovamente la morte.
 
-###### Art. 20b[^113] Casi particolari di nascita e di morte
+###### Art. 20b[^114] Casi particolari di nascita e di morte
 
-<sup>1</sup> La competenza per documentare le nascite e le morti che avvengono a bordo di un aeromobile o di una nave sono rette dagli articoli 18 e 19 dell’ordinanza del 22 gennaio 1960[^114] su i diritti e i doveri del comandante d’aeromobile e dall’articolo 56 della legge federale del 23 settembre 1953[^115] sulla navigazione marittima sotto bandiera svizzera.
+<sup>1</sup> La competenza per documentare le nascite e le morti che avvengono a bordo di un aeromobile o di una nave sono rette dagli articoli 18 e 19 dell’ordinanza del 22 gennaio 1960[^115] su i diritti e i doveri del comandante d’aeromobile e dall’articolo 56 della legge federale del 23 settembre 1953[^116] sulla navigazione marittima sotto bandiera svizzera.
 
 <sup>2</sup> Se è considerata certa, la morte di una persona il cui cadavere non è stato rinvenuto è documentata sulla base di una decisione giudiziaria nel circondario dello stato civile in cui è verosimilmente avvenuta (art. 34 e 42 CC).
 
 <sup>3</sup> Se non possono essere presentati documenti di stato civile, le nascite e le morti avvenute all’estero sono documentate sulla base di una decisione giudiziaria dall’ufficio dello stato civile della sede dell’autorità giudiziaria competente secondo il diritto cantonale (art. 40 cpv. 1 lett. a).
 
-###### Art. 21[^116] Celebrazioni di matrimoni e dichiarazioni[^117]
+###### Art. 21[^117] Celebrazioni di matrimoni e dichiarazioni[^118]
 
-<sup>1</sup> Le celebrazioni di matrimoni, nonché le dichiarazioni concernenti la volontà di convertire l’unione domestica registrata in matrimonio, il riconoscimento di un figlio, il cognome e il cambiamento del sesso nel registro dello stato civile sono documentate dall’ufficio dello stato civile che ha effettuato l’atto ufficiale.[^118]
+<sup>1</sup> Le celebrazioni di matrimoni, nonché le dichiarazioni concernenti la volontà di convertire l’unione domestica registrata in matrimonio, il riconoscimento di un figlio, il cognome e il cambiamento del sesso nel registro dello stato civile sono documentate dall’ufficio dello stato civile che ha effettuato l’atto ufficiale.[^119]
 
-<sup>2</sup> La competenza di documentare le dichiarazioni fatte a una rappresentanza svizzera all’estero è retta per analogia dall’articolo 23.[^119]
+<sup>2</sup> La competenza di documentare le dichiarazioni fatte a una rappresentanza svizzera all’estero è retta per analogia dall’articolo 23.[^120]
 
 <sup>3</sup> Il riconoscimento di un figlio dinanzi al giudice o per disposizione a causa di morte è documentato dall’ufficio dello stato civile della sede dell’autorità giudiziaria o del luogo in cui avviene l’apertura del testamento. È fatta salva la competenza di un ufficio dello stato civile speciale in virtù dell’articolo 2 capoverso 2 lettera b.
 
@@ -566,7 +566,7 @@ I dati dello stato civile comprovati vanno documentati senza indugio.
 
 <sup>4</sup> Il diritto cantonale disciplina le competenze interne.
 
-###### Art. 23[^120] Decisioni e documenti esteri concernenti lo stato civile
+###### Art. 23[^121] Decisioni e documenti esteri concernenti lo stato civile
 
 <sup>1</sup> Le decisioni e i documenti esteri concernenti lo stato civile sono documentati dal competente ufficio dello stato civile sulla base di una decisione dell’autorità di vigilanza del Cantone d’origine dell’interessato. Se la persona è originaria di più Cantoni, decide l’autorità di vigilanza a cui è stato presentato il documento o la decisione estera concernente lo stato civile.
 
@@ -578,13 +578,13 @@ Le decisioni e i documenti esteri concernenti lo stato civile di stranieri sono 
 - b. del Cantone di domicilio o del Cantone in cui va effettuato successivamente un ulteriore atto amministrativo, se i dati della persona sono disponibili e non è data la competenza di cui alla lettera a;
 - c. del Cantone di nascita, se non è data la competenza di cui alle lettere a o b.
 
-<sup>3</sup> L’autorità di vigilanza che decide del riconoscimento o del rifiuto di un’iscrizione conformemente all’articolo 32 capoverso 1 LDIP[^121] comunica all’autorità cantonale competente in materia di migrazione del luogo di soggiorno dell’interessato i fatti indicanti che, all’estero, è stato celebrato un matrimonio o è stata conclusa un’unione domestica registrata per eludere le disposizioni in materia di ammissione e soggiorno di stranieri (art. 82*a* OASA[^122]). Comunica inoltre il risultato di eventuali accertamenti e il rifiuto o il riconoscimento dell’iscrizione.[^123]
+<sup>3</sup> L’autorità di vigilanza che decide del riconoscimento o del rifiuto di un’iscrizione conformemente all’articolo 32 capoverso 1 LDIP[^122] comunica all’autorità cantonale competente in materia di migrazione del luogo di soggiorno dell’interessato i fatti indicanti che, all’estero, è stato celebrato un matrimonio o è stata conclusa un’unione domestica registrata per eludere le disposizioni in materia di ammissione e soggiorno di stranieri (art. 82*a* OASA[^123]). Comunica inoltre il risultato di eventuali accertamenti e il rifiuto o il riconoscimento dell’iscrizione.[^124]
 
 <sup>4</sup> Il diritto cantonale stabilisce quale ufficio sia competente per le documentazioni previste nell’articolo 2 capoverso 2 lettera a o capoverso 3.
 
-<sup>5</sup> La denuncia dei reati constatati e le misure di protezione sono rette dall’articolo 16 capoverso 7. L’obbligo d’informare l’autorità competente per promuovere l’azione di nullità dei matrimoni o delle unioni domestiche registrate viziati da una causa di nullità è retto dall’articolo 16 capoverso 8.[^124]
+<sup>5</sup> La denuncia dei reati constatati e le misure di protezione sono rette dall’articolo 16 capoverso 7. L’obbligo d’informare l’autorità competente per promuovere l’azione di nullità dei matrimoni o delle unioni domestiche registrate viziati da una causa di nullità è retto dall’articolo 16 capoverso 8.[^125]
 
-###### Art. 23a[^125] Mandato precauzionale
+###### Art. 23a[^126] Mandato precauzionale
 
 Su richiesta, qualsiasi ufficio dello stato civile è competente per:
 
@@ -596,14 +596,14 @@ Su richiesta, qualsiasi ufficio dello stato civile è competente per:
 
 ###### Art. 24 Nomi
 
-<sup>1</sup> I nomi, se consentito dal set di caratteri standard (art. 80), vengono iscritti come sono registrati negli atti dello stato civile o, in mancanza di questi, in altri validi documenti probatori.[^126]
+<sup>1</sup> I nomi, se consentito dal set di caratteri standard (art. 80), vengono iscritti come sono registrati negli atti dello stato civile o, in mancanza di questi, in altri validi documenti probatori.[^127]
 
 <sup>2</sup>
 
 Come cognome da celibe o nubile di una persona è registrato il cognome che questa:
 
 - a. aveva immediatamente prima della celebrazione del primo matrimonio o della costituzione della prima unione domestica registrata; oppure
-- b. ha acquisito come nuovo cognome da celibe o nubile in seguito alla decisione concernente il cambiamento del cognome.[^127]
+- b. ha acquisito come nuovo cognome da celibe o nubile in seguito alla decisione concernente il cambiamento del cognome.[^128]
 
 <sup>3</sup> I nomi ufficiali che non sono né cognomi né nomi sono registrati come «altri nomi ufficiali».
 
@@ -613,7 +613,7 @@ Come cognome da celibe o nubile di una persona è registrato il cognome che ques
 
 Titoli e gradi non sono registrati.
 
-###### Art. 26[^128] Nomi di località
+###### Art. 26[^129] Nomi di località
 
 <sup>1</sup>
 
@@ -622,13 +622,13 @@ Titoli e gradi non sono registrati.
 - a. il nome del Comune svizzero giusta l’elenco ufficiale dei Comuni della Svizzera;
 - b. il nome dello Stato estero o della regione d’importanza internazionale geograficamente delimitata; i nomi di città, quartieri, località e divisioni territoriali sono registrati a titolo complementare come sono registrati nei documenti probatori, se consentito dal set di caratteri standard (art. 80).
 
-<sup>2</sup> Il nome dello Stato estero è documentato con la denominazione abbreviata conformemente alla «Lista delle denominazioni degli Stati»[^129] gestita dalla Cancelleria federale.[^130]
+<sup>2</sup> Il nome dello Stato estero è documentato con la denominazione abbreviata conformemente alla «Lista delle denominazioni degli Stati»[^130] gestita dalla Cancelleria federale.[^131]
 
-<sup>3</sup> Se il luogo dell’evento si trova in una regione la cui appartenenza a uno Stato è controversa, il nome dello Stato è documentato conformemente alla lista dei Codici degli Stati e dei territori gestita dall’Ufficio federale della statistica e utilizzata nelle statistiche della Confederazione[^131].[^132]
+<sup>3</sup> Se il luogo dell’evento si trova in una regione la cui appartenenza a uno Stato è controversa, il nome dello Stato è documentato conformemente alla lista dei Codici degli Stati e dei territori gestita dall’Ufficio federale della statistica e utilizzata nelle statistiche della Confederazione[^132].[^133]
 
-###### Art. 27[^133]
+###### Art. 27[^134]
 
-## Sezione 4:[^134] Documentazione
+## Sezione 4:[^135] Documentazione
 
 ###### Art. 28
 
@@ -640,24 +640,24 @@ Titoli e gradi non sono registrati.
 
 ###### Art. 29 Da parte delle autorità dello stato civile
 
-<sup>1</sup> La modifica amministrativa della documentazione dei dati dello stato civile conformemente all’articolo 43 CC è effettuata per ordine dell’autorità di vigilanza; tuttavia, le inesattezze constatate prima di documentare un nuovo fatto di stato civile possono essere rettificate dall’ufficio dello stato civile che ha commesso l’errore, sotto la sua esclusiva responsabilità.[^135]
+<sup>1</sup> La modifica amministrativa della documentazione dei dati dello stato civile conformemente all’articolo 43 CC è effettuata per ordine dell’autorità di vigilanza; tuttavia, le inesattezze constatate prima di documentare un nuovo fatto di stato civile possono essere rettificate dall’ufficio dello stato civile che ha commesso l’errore, sotto la sua esclusiva responsabilità.[^136]
 
 <sup>2</sup>
 
 Se concerne più autorità di vigilanza, la modifica spetta all’autorità di vigilanza competente per:
 
 - a. la prima documentazione dei dati dello stato civile da modificare; o
-- b. i fatti di stato civile che hanno avuto luogo prima dell’ultima documentazione e devono successivamente essere documentati.[^136]
+- b. i fatti di stato civile che hanno avuto luogo prima dell’ultima documentazione e devono successivamente essere documentati.[^137]
 
-<sup>3</sup> Se le competenze non sono chiare, la modifica è effettuata conformemente alle direttive dell’UFSC.[^137]
+<sup>3</sup> Se le competenze non sono chiare, la modifica è effettuata conformemente alle direttive dell’UFSC.[^138]
 
-<sup>4</sup> …[^138]
+<sup>4</sup> …[^139]
 
-###### Art. 29a[^139] Da parte di un’autorità dello stato civile di un altro Cantone
+###### Art. 29a[^140] Da parte di un’autorità dello stato civile di un altro Cantone
 
 Se un Cantone, a causa di una temporanea carenza, non dispone di personale idoneo per modificare i dati dello stato civile, le modifiche possono essere eseguite, per un periodo di tempo limitato e d’intesa con l’UFSC, da un’autorità dello stato civile di un altro Cantone.
 
-###### Art. 30[^140] Da parte di un’autorità giudiziaria
+###### Art. 30[^141] Da parte di un’autorità giudiziaria
 
 <sup>1</sup> La modifica ordinata da un’autorità giudiziaria è eseguita dall’autorità di vigilanza del luogo in cui ha sede l’autorità giudiziaria.
 
@@ -665,7 +665,7 @@ Se un Cantone, a causa di una temporanea carenza, non dispone di personale idone
 
 ## Sezione 6: Documenti giustificativi
 
-###### Art. 31[^141] Archiviazione
+###### Art. 31[^142] Archiviazione
 
 <sup>1</sup> I Cantoni sono responsabili dell’archiviazione adeguata e sicura dei documenti giustificativi relativi alla documentazione dei dati dello stato civile (art. 7) e dei documenti relativi ad altri dati del registro dello stato civile (art. 8).
 
@@ -673,15 +673,15 @@ Se un Cantone, a causa di una temporanea carenza, non dispone di personale idone
 
 <sup>3</sup> Gli uffici dello stato civile devono archiviare i documenti giustificativi in forma elettronica se la modifica di dati dello stato civile concerne più autorità di vigilanza e la competenza è retta dall’articolo 29 capoverso 2.
 
-<sup>4</sup> I documenti giustificativi relativi alla documentazione di dati dello stato civile, inoltrati alla Segreteria di Stato della migrazione (SEM) secondo l’articolo 2*b* dell’ordinanza 1 dell’11 agosto 1999[^142] sull’asilo, sono conservati da quest’ultima. La SEM li tiene a disposizione delle autorità dello stato civile.
+<sup>4</sup> I documenti giustificativi relativi alla documentazione di dati dello stato civile, inoltrati alla Segreteria di Stato della migrazione (SEM) secondo l’articolo 2*b* dell’ordinanza 1 dell’11 agosto 1999[^143] sull’asilo, sono conservati da quest’ultima. La SEM li tiene a disposizione delle autorità dello stato civile.
 
 ###### Art. 32 Termine di conservazione
 
 <sup>1</sup> I documenti giustificativi vanno conservati per 50 anni.
 
-<sup>2</sup> Se sono digitalizzati e archiviati in forma elettronica nel sistema centrale (art. 31 cpv. 2), i documenti giustificativi cartacei possono essere distrutti tre mesi dopo l’archiviazione, sempre che ne sia stata proposta la restituzione alle persone interessate e queste vi abbiano espressamente rinunciato.[^143]
+<sup>2</sup> Se sono digitalizzati e archiviati in forma elettronica nel sistema centrale (art. 31 cpv. 2), i documenti giustificativi cartacei possono essere distrutti tre mesi dopo l’archiviazione, sempre che ne sia stata proposta la restituzione alle persone interessate e queste vi abbiano espressamente rinunciato.[^144]
 
-<sup>3</sup> Agli atti di stato civile stranieri nonché alle decisioni giudiziarie e amministrative straniere che non possono essere restituiti si applica il capoverso 1.[^144]
+<sup>3</sup> Agli atti di stato civile stranieri nonché alle decisioni giudiziarie e amministrative straniere che non possono essere restituiti si applica il capoverso 1.[^145]
 
 ###### Art. 33 Divulgazione di dati tratti dai documenti giustificativi
 
@@ -693,17 +693,17 @@ Se un Cantone, a causa di una temporanea carenza, non dispone di personale idone
 
 ## Sezione 1: Nascita e morte
 
-###### Art. 34[^145] Nascita
+###### Art. 34[^146] Nascita
 
 La nascita è notificata:
 
 - a. dalla direzione dell’ospedale, della casa per partorienti o di un istituto analogo in cui è avvenuta; la direzione può delegare la notificazione ai propri collaboratori, a condizione di assumersene la responsabilità;
-- b.[^146] se le condizioni di cui alla lettera a non sono adempiute, nell’ordine seguente: dal medico, dalla levatrice o dall’ostetrico;
-- b<sup>bis</sup>.[^147] se le condizioni di cui alle lettere a e b non sono adempiute, nell’ordine seguente: dagli aiutanti del medico, dagli aiutanti della levatrice o dell’ostetrico, da ogni altra persona presente al parto, dalla madre;
+- b.[^147] se le condizioni di cui alla lettera a non sono adempiute, nell’ordine seguente: dal medico, dalla levatrice o dall’ostetrico;
+- b<sup>bis</sup>.[^148] se le condizioni di cui alle lettere a e b non sono adempiute, nell’ordine seguente: dagli aiutanti del medico, dagli aiutanti della levatrice o dell’ostetrico, da ogni altra persona presente al parto, dalla madre;
 - c. dall’autorità competente conformemente al diritto cantonale se si tratta di un trovatello (art. 38);
 - d. da qualsiasi autorità ne venga a conoscenza se non è stata notificata.
 
-###### Art. 34a[^148] Morte
+###### Art. 34a[^149] Morte
 
 <sup>1</sup>
 
@@ -715,29 +715,29 @@ La morte è notificata:
 
 <sup>2</sup> Le persone tenute alla notificazione secondo il capoverso 1 lettera b possono incaricare per scritto un terzo della notificazione.
 
-<sup>3</sup> La persona che ha assistito alla morte o ha rinvenuto il cadavere di uno sconosciuto è tenuta a informare senza indugio l’autorità di polizia. Quest’ultima notifica la morte all’ufficio dello stato civile.[^149]
+<sup>3</sup> La persona che ha assistito alla morte o ha rinvenuto il cadavere di uno sconosciuto è tenuta a informare senza indugio l’autorità di polizia. Quest’ultima notifica la morte all’ufficio dello stato civile.[^150]
 
 ###### Art. 35 Autorità competente, forma e termine per la notificazione
 
-<sup>1</sup> Le persone tenute alla notificazione devono annunciare allo stato civile, per scritto, in forma elettronica o presentandosi di persona, le morti entro due giorni e le nascite entro tre giorni.[^150] La notificazione della morte o del rinvenimento del cadavere di uno sconosciuto deve essere fatta entro dieci giorni.[^151]
+<sup>1</sup> Le persone tenute alla notificazione devono annunciare allo stato civile, per scritto, in forma elettronica o presentandosi di persona, le morti entro due giorni e le nascite entro tre giorni.[^151] La notificazione della morte o del rinvenimento del cadavere di uno sconosciuto deve essere fatta entro dieci giorni.[^152]
 
 <sup>2</sup> L’ufficio dello stato civile riceve anche una notificazione tardiva. Se tra la nascita o la morte da un lato e la notificazione dall’altro sono trascorsi più di trenta giorni, esso chiede una decisione all’autorità di vigilanza.
 
 <sup>3</sup> Esso denuncia all’autorità di vigilanza le persone che non hanno adempiuto per tempo il loro obbligo di notificazione (art. 91 cpv. 2).
 
-<sup>4</sup> Il diritto cantonale può autorizzare le persone tenute alla notificazione conformemente all’articolo 34*a* capoverso 1 lettera b a notificare la morte a un servizio amministrativo del Comune di ultimo domicilio del morto.[^152] Tale servizio invia senza indugio la notificazione della morte per scritto, in forma cartacea o elettronica, all’ufficio dello stato civile competente.[^153]
+<sup>4</sup> Il diritto cantonale può autorizzare le persone tenute alla notificazione conformemente all’articolo 34*a* capoverso 1 lettera b a notificare la morte a un servizio amministrativo del Comune di ultimo domicilio del morto.[^153] Tale servizio invia senza indugio la notificazione della morte per scritto, in forma cartacea o elettronica, all’ufficio dello stato civile competente.[^154]
 
 <sup>5</sup> Se è notificata la morte o un infante nato morto, va presentato un certificato medico.
 
-<sup>6</sup> Se la nascita è notificata da una delle persone di cui all’articolo 34 lettera b<sup>bis</sup>, l’ufficio dello stato civile può chiedere una conferma del parto da parte del medico.[^154]
+<sup>6</sup> Se la nascita è notificata da una delle persone di cui all’articolo 34 lettera b<sup>bis</sup>, l’ufficio dello stato civile può chiedere una conferma del parto da parte del medico.[^155]
 
-<sup>6bis</sup> Un certificato scritto del medico curante tenuto a notificare la nascita conformemente all’articolo 25 della legge del 18 dicembre 1998[^155] sulla medicina della procreazione (LPAM) deve attestare all’ufficio dello stato civile che al momento della nascita la madre è sposata con una donna e che il figlio è stato concepito mediante dono di spermatozoi secondo le disposizioni della LPAM. Il certificato può essere presentato, insieme alla notifica della nascita o successivamente, all’ufficio dello stato civile in cui è stata documentata la nascita.[^156]
+<sup>6bis</sup> Un certificato scritto del medico curante tenuto a notificare la nascita conformemente all’articolo 25 della legge del 18 dicembre 1998[^156] sulla medicina della procreazione (LPAM) deve attestare all’ufficio dello stato civile che al momento della nascita la madre è sposata con una donna e che il figlio è stato concepito mediante dono di spermatozoi secondo le disposizioni della LPAM. Il certificato può essere presentato, insieme alla notifica della nascita o successivamente, all’ufficio dello stato civile in cui è stata documentata la nascita.[^157]
 
-<sup>7</sup> Se è fatta in forma cartacea, la notificazione deve essere firmata dalla persona tenuta a notificare la morte.[^157]
+<sup>7</sup> Se è fatta in forma cartacea, la notificazione deve essere firmata dalla persona tenuta a notificare la morte.[^158]
 
-<sup>8</sup> La trasmissione di notificazioni e certificati medici in forma elettronica è retta dall’articolo 89 capoverso 4.[^158]
+<sup>8</sup> La trasmissione di notificazioni e certificati medici in forma elettronica è retta dall’articolo 89 capoverso 4.[^159]
 
-###### Art. 35a[^159] Nascita di un bambino con una variante dello sviluppo sessuale
+###### Art. 35a[^160] Nascita di un bambino con una variante dello sviluppo sessuale
 
 <sup>1</sup> Se il sesso del neonato non può essere stabilito in modo univoco e ciò è attestato da un certificato medico, in un primo momento la nascita può essere notificata e documentata senza indicare il sesso.
 
@@ -753,11 +753,11 @@ La morte è notificata:
 
 <sup>3</sup> Se la sepoltura, la cremazione o il rilascio della carta di passo per il cadavere sono avvenuti senza il permesso dell’autorità competente prima della notificazione allo stato civile, l’iscrizione può essere fatta soltanto per ordine dell’autorità di vigilanza.
 
-###### Art. 37[^160] Cognome del figlio di genitori coniugati
+###### Art. 37[^161] Cognome del figlio di genitori coniugati
 
 <sup>1</sup> Il cognome del figlio di genitori uniti in matrimonio è retto dall’articolo 270 CC.
 
-<sup>2</sup> Se portano cognomi diversi e in occasione del matrimonio non hanno determinato il cognome dei figli, al momento della notificazione della nascita del primo figlio i genitori dichiarano per scritto all’ufficiale dello stato civile quale cognome da celibe o nubile porteranno i propri figli.[^161]
+<sup>2</sup> Se portano cognomi diversi e in occasione del matrimonio non hanno determinato il cognome dei figli, al momento della notificazione della nascita del primo figlio i genitori dichiarano per scritto all’ufficiale dello stato civile quale cognome da celibe o nubile porteranno i propri figli.[^162]
 
 <sup>3</sup> Se in occasione del matrimonio hanno determinato quale cognome da celibe o nubile porteranno i propri figli, i genitori possono, al momento della notificazione della nascita del primo figlio o entro un anno dalla nascita, dichiarare per scritto e congiuntamente che il figlio porterà il cognome da celibe o nubile dell’altro genitore (art. 270 cpv. 2 CC).
 
@@ -765,7 +765,7 @@ La morte è notificata:
 
 <sup>5</sup> Le firme sono autenticate se la dichiarazione di cui al capoverso 3 non è fatta al momento della notificazione della nascita.
 
-###### Art. 37a[^162] Cognome del figlio di genitori non coniugati
+###### Art. 37a[^163] Cognome del figlio di genitori non coniugati
 
 <sup>1</sup> Il cognome del figlio di genitori non uniti in matrimonio è retto dall’articolo 270*a* CC.
 
@@ -779,13 +779,13 @@ La morte è notificata:
 
 <sup>6</sup> Le firme sono autenticate se la dichiarazione non è fatta al momento della notificazione della nascita.
 
-###### Art. 37b[^163] Consenso del figlio
+###### Art. 37b[^164] Consenso del figlio
 
 <sup>1</sup> Il cognome del figlio che ha compiuto il dodicesimo anno di età può essere cambiato soltanto con il suo consenso (art. 270*b* CC).
 
 <sup>2</sup> Il figlio deve dare il suo consenso personalmente. In Svizzera può darlo a qualsiasi ufficiale dello stato civile. All’estero può darlo alla rappresentanza svizzera.
 
-###### Art. 37c[^164] Nomi del figlio
+###### Art. 37c[^165] Nomi del figlio
 
 <sup>1</sup> I genitori uniti in matrimonio scelgono i nomi da dare al figlio. Se non sono uniti in matrimonio, la scelta dei nomi spetta alla madre, salvo che i genitori non esercitino insieme l’autorità parentale.
 
@@ -818,28 +818,28 @@ L’autorità giudiziaria comunica:
 - a. la sentenza constatante la nascita o la morte;
 - b. la sentenza constatante il matrimonio;
 - c. la sentenza constatante la scomparsa e la sua revoca;
-- d.[^165] la sentenza di divorzio (art. 111 segg. CC) e di nullità del matrimonio (art. 104 segg. CC), se del caso indicando che la dichiarazione di nullità è avvenuta sulla base dell’articolo 105 n. 4 CC e che il rapporto di filiazione sorto con eventuali figli nati durante il matrimonio decade (art. 109 cpv. 3 CC);
+- d.[^166] la sentenza di divorzio (art. 111 segg. CC) e di nullità del matrimonio (art. 104 segg. CC), se del caso indicando che la dichiarazione di nullità è avvenuta sulla base dell’articolo 105 n. 4 CC e che il rapporto di filiazione sorto con eventuali figli nati durante il matrimonio decade (art. 109 cpv. 3 CC);
 - e. le decisioni in materia di nome (art. 29 e 30 CC);
 - f. la sentenza di accertamento della paternità (art. 261 CC);
 - g. la sentenza di annullamento del rapporto di filiazione con il marito della madre (art. 256 CC);
 - h. la sentenza di annullamento del riconoscimento (art. 259 cpv. 2 e 260*a* CC);
 - i. la sentenza di scioglimento dell’adozione (art. 269 segg. CC);
-- j.[^166] la sentenza di cambiamento di sesso e la relativa sentenza di cambiamento del nome;
-- k.[^167] la sentenza constatante lo stato civile, come pure la sentenza di rettificazione e di radiazione di dati dello stato civile (art. 42 CC);
-- l.[^168] la sentenza constatante l’unione domestica;
-- m.[^169] la sentenza di scioglimento (art. 29 segg. LUD) e la sentenza di annullamento (art. 9 segg. LUD) dell’unione domestica registrata.
+- j.[^167] la sentenza di cambiamento di sesso e la relativa sentenza di cambiamento del nome;
+- k.[^168] la sentenza constatante lo stato civile, come pure la sentenza di rettificazione e di radiazione di dati dello stato civile (art. 42 CC);
+- l.[^169] la sentenza constatante l’unione domestica;
+- m.[^170] la sentenza di scioglimento (art. 29 segg. LUD) e la sentenza di annullamento (art. 9 segg. LUD) dell’unione domestica registrata.
 
 <sup>2</sup> L’obbligo ufficiale di comunicazione include anche il riconoscimento di un figlio effettuato dinanzi al tribunale (art. 260 cpv. 3 CC).
 
 ###### Art. 41 Autorità amministrative
 
-Le autorità amministrative comunicano le decisioni seguenti:[^170]
+Le autorità amministrative comunicano le decisioni seguenti:[^171]
 
 - a. l’acquisto e la perdita delle attinenze comunali o cantonali;
 - b. l’acquisto e la perdita della cittadinanza svizzera;
-- c.[^171] il cambiamento del nome (art. 30 cpv. 1 CC);
-- d. [^172] il cambiamento del cognome con cambiamento del diritto di cittadinanza e di attinenza (art. 271 cpv. 2 CC);
-- e.[^173] l’accertamento della cittadinanza (art. 43 cpv. 1 della L del 20 giu. 2014[^174] sulla cittadinanza).
+- c.[^172] il cambiamento del nome (art. 30 cpv. 1 CC);
+- d. [^173] il cambiamento del cognome con cambiamento del diritto di cittadinanza e di attinenza (art. 271 cpv. 2 CC);
+- e.[^174] l’accertamento della cittadinanza (art. 43 cpv. 1 della L del 20 giu. 2014[^175] sulla cittadinanza).
 
 ###### Art. 42 Altri casi
 
@@ -849,14 +849,14 @@ I tribunali e le autorità amministrative competenti conformemente al diritto ca
 
 - a. l’adozione (art. 264 segg. CC);
 - b. il riconoscimento di un figlio per disposizione a causa di morte (art. 260 cpv. 3 CC);
-- c.[^175] l’istituzione di una curatela generale o l’accertamento dell’efficacia di un mandato precauzionale per una persona durevolmente incapace di discernimento (art. 449*c* CC) e la revoca della curatela (art. 399 cpv. 2 CC);
-- d.[^176] il blocco della divulgazione dei dati e la revoca del blocco (art. 46).
+- c.[^176] l’istituzione di una curatela generale o l’accertamento dell’efficacia di un mandato precauzionale per una persona durevolmente incapace di discernimento (art. 449*c* CC) e la revoca della curatela (art. 399 cpv. 2 CC);
+- d.[^177] il blocco della divulgazione dei dati e la revoca del blocco (art. 46).
 
 <sup>2</sup> La comunicazione di cui al capoverso 1 lettera b è fatta dall’autorità competente per la pubblicazione (art. 557 cpv. 1 CC) in forma di estratto del testamento.
 
 ###### Art. 43 Autorità competente, forma e termine per la comunicazione
 
-<sup>1</sup> La comunicazione è indirizzata all’autorità di vigilanza del luogo in cui ha sede l’autorità giudiziaria o amministrativa. L’autorità di vigilanza trasmette tale comunicazione all’ufficio dello stato civile competente per la documentazione.[^177]
+<sup>1</sup> La comunicazione è indirizzata all’autorità di vigilanza del luogo in cui ha sede l’autorità giudiziaria o amministrativa. L’autorità di vigilanza trasmette tale comunicazione all’ufficio dello stato civile competente per la documentazione.[^178]
 
 <sup>2</sup> Le sentenze del Tribunale federale vanno comunicate all’autorità di vigilanza del luogo in cui ha sede la prima istanza, le decisioni amministrative della Confederazione all’autorità di vigilanza del Cantone di attinenza della persona interessata.
 
@@ -867,13 +867,13 @@ I tribunali e le autorità amministrative competenti conformemente al diritto ca
 Le autorità giudiziarie comunicano inoltre le sentenze e i riconoscimenti alle autorità seguenti:
 
 - a. all’autorità di protezione dei minori del domicilio dei figli minorenni (art. 40 cpv. 1 lett. c, nel caso di una persona sposata, nonché lett. d, g, h e i);
-- b. all’autorità di protezione dei minori del domicilio della madre al momento della nascita del figlio (art. 40 cpv. 1 lett. f e 2).[^178]
+- b. all’autorità di protezione dei minori del domicilio della madre al momento della nascita del figlio (art. 40 cpv. 1 lett. f e 2).[^179]
 
-<sup>5</sup> La comunicazione è fatta immediatamente dopo che la sentenza è passata in giudicato. Essa è in forma di estratto che deve contenere i dati personali completi in base ai documenti di stato civile, il dispositivo della sentenza e la data alla quale questa è passata in giudicato.[^179]
+<sup>5</sup> La comunicazione è fatta immediatamente dopo che la sentenza è passata in giudicato. Essa è in forma di estratto che deve contenere i dati personali completi in base ai documenti di stato civile, il dispositivo della sentenza e la data alla quale questa è passata in giudicato.[^180]
 
-<sup>6</sup> L’autorità che comunica la copia di un documento deve certificarne la conformità con l’originale.[^180]
+<sup>6</sup> L’autorità che comunica la copia di un documento deve certificarne la conformità con l’originale.[^181]
 
-<sup>7</sup> Alle comunicazioni in forma elettronica si applica l’articolo 89 capoverso 4.[^181]
+<sup>7</sup> Alle comunicazioni in forma elettronica si applica l’articolo 89 capoverso 4.[^182]
 
 # Capitolo 6: Divulgazione dei dati
 
@@ -885,7 +885,7 @@ Le autorità giudiziarie comunicano inoltre le sentenze e i riconoscimenti alle 
 
 <sup>2</sup> È fatta salva la divulgazione di dati dello stato civile in virtù di particolari prescrizioni.
 
-###### Art. 44a[^182] Competenza per la divulgazione
+###### Art. 44a[^183] Competenza per la divulgazione
 
 <sup>1</sup> La divulgazione d’ufficio è di competenza dell’ufficio dello stato civile che ha effettuato la documentazione.
 
@@ -896,17 +896,17 @@ L’allestimento su richiesta degli atti dello stato civile è disciplinato come
 - a. i documenti relativi a fatti di stato civile sono rilasciati dall’ufficio dello stato civile che ha documentato i fatti;
 - b. i certificati relativi allo stato civile o allo stato di famiglia sono rilasciati dall’ufficio di stato civile del luogo d’origine o, se la persona non possiede la cittadinanza svizzera, del luogo di domicilio o di soggiorno oppure del luogo di ultimo domicilio;
 - c. i certificati di famiglia e i certificati relativi all’unione domestica possono inoltre essere rilasciati, rinnovati o sostituiti dall’ufficio dello stato civile che ha documentato l’ultimo evento concernente l’interessato;
-- d. gli estratti di un registro dello stato civile cartacei sono rilasciati dall’ufficio dello stato civile che conserva il registro (art. 92*a* cpv. 1).[^183]
+- d. gli estratti di un registro dello stato civile cartacei sono rilasciati dall’ufficio dello stato civile che conserva il registro (art. 92*a* cpv. 1).[^184]
 
-<sup>3</sup> Se al richiedente non è chiaro quale sia l’ufficio dello stato civile competente per la divulgazione dei dati, l’UFSC, se dispone delle informazioni necessarie, lo indirizza su richiesta all’ufficio competente.[^184]
+<sup>3</sup> Se al richiedente non è chiaro quale sia l’ufficio dello stato civile competente per la divulgazione dei dati, l’UFSC, se dispone delle informazioni necessarie, lo indirizza su richiesta all’ufficio competente.[^185]
 
-<sup>4</sup> Se più uffici dello stato civile sono competenti e se dal trattamento della domanda da parte di più uffici risulterebbe un onere relativamente importante, l’UFSC può stabilire quale ufficio è competente per la divulgazione dei dati o divulgare i dati esso stesso.[^185]
+<sup>4</sup> Se più uffici dello stato civile sono competenti e se dal trattamento della domanda da parte di più uffici risulterebbe un onere relativamente importante, l’UFSC può stabilire quale ufficio è competente per la divulgazione dei dati o divulgare i dati esso stesso.[^186]
 
 ###### Art. 45 Condizioni per la divulgazione
 
-<sup>1</sup> …[^186]
+<sup>1</sup> …[^187]
 
-<sup>2</sup> I dati dello stato civile non aggiornati (art. 16 cpv. 1 lett. c) o non ancora documentati in modo giuridicamente soddisfacente (art. 28), da modificare (art. 29 e 30) o bloccati (art. 46) possono essere divulgati soltanto previa autorizzazione dell’autorità di vigilanza.[^187]
+<sup>2</sup> I dati dello stato civile non aggiornati (art. 16 cpv. 1 lett. c) o non ancora documentati in modo giuridicamente soddisfacente (art. 28), da modificare (art. 29 e 30) o bloccati (art. 46) possono essere divulgati soltanto previa autorizzazione dell’autorità di vigilanza.[^188]
 
 ###### Art. 46 Blocco della divulgazione
 
@@ -915,23 +915,23 @@ L’allestimento su richiesta degli atti dello stato civile è disciplinato come
 L’autorità di vigilanza dispone il blocco della divulgazione di dati dello stato civile:
 
 - a. su richiesta o d’ufficio, se ciò è necessario per la protezione della persona interessata o previsto dalla legge;
-- b.[^188] sulla base di una decisione giudiziaria;
-- c.[^189] a titolo di provvedimento superprovvisionale in attesa di una decisione giudiziaria; il ricorso non ha effetto sospensivo;
-- d.[^190] se i dati non sono attuali e un aggiornamento è possibile in un futuro prossimo.
+- b.[^189] sulla base di una decisione giudiziaria;
+- c.[^190] a titolo di provvedimento superprovvisionale in attesa di una decisione giudiziaria; il ricorso non ha effetto sospensivo;
+- d.[^191] se i dati non sono attuali e un aggiornamento è possibile in un futuro prossimo.
 
-<sup>1bis</sup> A titolo di provvedimento superprovvisonale ai sensi del capoverso 1 lettera c, l’autorità di vigilanza dispone in particolare il blocco se è in corso una procedura di annullamento del matrimonio o dell’unione domestica registrata.[^191]
+<sup>1bis</sup> A titolo di provvedimento superprovvisonale ai sensi del capoverso 1 lettera c, l’autorità di vigilanza dispone in particolare il blocco se è in corso una procedura di annullamento del matrimonio o dell’unione domestica registrata.[^192]
 
 <sup>2</sup> Se vengono a cadere le condizioni per il blocco, l’autorità di vigilanza dispone la revoca del blocco.
 
 <sup>3</sup> È fatto salvo il diritto del figlio adottivo all’informazione circa l’identità dei genitori del sangue (art. 268*c* CC).
 
-###### Art. 46a[^192] Blocco dell’uso
+###### Art. 46a[^193] Blocco dell’uso
 
 <sup>1</sup> L’autorità di vigilanza blocca l’uso dei dati dello stato civile disponibili on line, se presume che una falsa attestazione possa essere conseguita in modo fraudolento.
 
 <sup>2</sup> Essa revoca il blocco non appena può escludere l’eventualità di un uso abusivo dei dati.
 
-###### Art. 47[^193] Forma della divulgazione
+###### Art. 47[^194] Forma della divulgazione
 
 <sup>1</sup> I fatti di stato civile e i dati dello stato civile sono divulgati mediante gli appositi moduli (art. 6) sotto forma di atto pubblico.
 
@@ -946,17 +946,17 @@ Se non è previsto alcun modulo o non è opportuno usarlo, la divulgazione è ef
 - e. oralmente agli uffici dello stato civile e alle autorità di vigilanza, se il richiedente può essere identificato con certezza.
 - f. mediante una copia non autenticata dei registri dello stato civile considerati archivi secondo l’articolo 6*a* capoverso 3.
 
-<sup>3</sup> L’accesso mediante procedura di richiamo ai dati del registro dello stato civile da parte delle autorità esterne allo stato civile è retto dall’articolo 43*a* capoversi 4 e 5 CC.[^194]
+<sup>3</sup> L’accesso mediante procedura di richiamo ai dati del registro dello stato civile da parte delle autorità esterne allo stato civile è retto dall’articolo 43*a* capoversi 4 e 5 CC.[^195]
 
-###### Art. 47a[^195] Atti pubblici su carta e autenticazione di documenti su carta
+###### Art. 47a[^196] Atti pubblici su carta e autenticazione di documenti su carta
 
 <sup>1</sup> Gli atti pubblici e le autenticazioni su carta devono recare la data ed essere muniti della firma dell’ufficiale dello stato civile attestante la conformità e del bollo dell’ufficio.
 
 <sup>2</sup> L’UFSC emana istruzioni sulla qualità della carta e sulle modalità di scrittura dei documenti dello stato civile. I fatti dello stato civile e i dati dello stato civile sono divulgati sulla carta di sicurezza definita dall’UFSC.
 
-<sup>3</sup> All’autenticazione ai sensi dell’articolo 18*a* capoverso 2 dei documenti di partenza si applica l’ordinanza del 8 dicembre 2017[^196] sulla realizzazione di atti pubblici e autenticazioni in forma elettronica (OAPuE), in particolare l’articolo 17 OAPuE.
+<sup>3</sup> All’autenticazione ai sensi dell’articolo 18*a* capoverso 2 dei documenti di partenza si applica l’ordinanza del 8 dicembre 2017[^197] sulla realizzazione di atti pubblici e autenticazioni in forma elettronica (OAPuE), in particolare l’articolo 17 OAPuE.
 
-###### Art. 47b[^197] Atti pubblici e autenticazioni in forma elettronica
+###### Art. 47b[^198] Atti pubblici e autenticazioni in forma elettronica
 
 <sup>1</sup> La persona nominata o eletta ufficiale dello stato civile è autorizzata a realizzare documenti dello stato civile in forma elettronica, compresi atti pubblici e autenticazioni.
 
@@ -964,36 +964,36 @@ Se non è previsto alcun modulo o non è opportuno usarlo, la divulgazione è ef
 
 <sup>3</sup> L’UFSC può autorizzare i propri collaboratori a realizzare documenti dello stato civile in forma elettronica, compresi gli atti pubblici e le autenticazioni nell’ambito dell’articolo 92*b* capoverso 1bis.
 
-<sup>4</sup> È applicabile l’OAPuE[^198].
+<sup>4</sup> È applicabile l’OAPuE[^199].
 
-<sup>5</sup> Alla trasmissione di documenti di stato civile si applica l’articolo 89 capoverso 4.[^199]
+<sup>5</sup> Alla trasmissione di documenti di stato civile si applica l’articolo 89 capoverso 4.[^200]
 
 ###### Art. 48 Forza probatoria
 
 I documenti giusta l’articolo 47 hanno la stessa forza probatoria dei supporti di dati (registro dello stato civile e documenti giustificativi) a partire dai quali sono divulgati dati dello stato civile.
 
-## Sezione 2: Divulgazione d’ufficio[^200]
+## Sezione 2: Divulgazione d’ufficio[^201]
 
-###### Art. 48a[^201] Momento della divulgazione
+###### Art. 48a[^202] Momento della divulgazione
 
 La divulgazione d’ufficio è effettuata senza indugio.
 
-###### Art. 49[^202] All’amministrazione comunale del luogo di domicilio o di soggiorno
+###### Art. 49[^203] All’amministrazione comunale del luogo di domicilio o di soggiorno
 
 <sup>1</sup>
 
 Per permettere la tenuta del registro del controllo degli abitanti, l’ufficio dello stato civile competente per la documentazione comunica all’amministrazione comunale dell’attuale o ultimo luogo di domicilio o di soggiorno dell’interessato in particolare:
 
-- a.[^203] la nascita, la morte, la dichiarazione di scomparsa e l’annullamento di tale dichiarazione;
-- b.[^204] ogni modifica del cognome, dello stato civile, della cittadinanza, della filiazione o del sesso;
+- a.[^204] la nascita, la morte, la dichiarazione di scomparsa e l’annullamento di tale dichiarazione;
+- b.[^205] ogni modifica del cognome, dello stato civile, della cittadinanza, della filiazione o del sesso;
 - c. ogni modifica di dati dello stato civile, se ha effetto sui dati attuali della persona;
-- d.[^205] ...
+- d.[^206] ...
 
-<sup>2</sup> Nella comunicazione è indicato il numero AVS[^206] dell’interessato, se l’UCC glielo ha attribuito (art. 8*a*).
+<sup>2</sup> Nella comunicazione è indicato il numero AVS[^207] dell’interessato, se l’UCC glielo ha attribuito (art. 8*a*).
 
-<sup>3</sup> L’invio dei dati avviene automaticamente in forma elettronica.[^207]
+<sup>3</sup> L’invio dei dati avviene automaticamente in forma elettronica.[^208]
 
-###### Art. 49a[^208] All’ufficio dello stato civile del luogo d’origine
+###### Art. 49a[^209] All’ufficio dello stato civile del luogo d’origine
 
 <sup>1</sup> L’ufficio dello stato civile competente per la documentazione comunica agli uffici dello stato civile di eventuali altri luoghi d’origine l’acquisizione volontaria della cittadinanza comunale.
 
@@ -1005,50 +1005,50 @@ Se l’interessato è titolare di un diritto di patriziato o di corporazione nel
 - b. ogni modifica del cognome, dello stato civile o della cittadinanza;
 - c. ogni modifica dei dati dello stato civile.
 
-###### Art. 50 All’autorità di protezione dei minori[^209]
+###### Art. 50 All’autorità di protezione dei minori[^210]
 
 <sup>1</sup>
 
-L’ufficio dello stato civile competente per la documentazione comunica all’autorità di protezione dei minori del luogo di domicilio del figlio:[^210]
+L’ufficio dello stato civile competente per la documentazione comunica all’autorità di protezione dei minori del luogo di domicilio del figlio:[^211]
 
-- a.[^211] la nascita di un figlio, se al momento della nascita sussiste un rapporto di filiazione con un solo genitore;
+- a.[^212] la nascita di un figlio, se al momento della nascita sussiste un rapporto di filiazione con un solo genitore;
 - b. la nascita di un figlio entro 300 giorni dalla morte o dalla dichiarazione di scomparsa del marito della madre;
 - c. il riconoscimento di un figlio minorenne;
-- c<sup>bis</sup>.[^212] la dichiarazione concernente l’autorità parentale congiunta fatta insieme all’atto del riconoscimento e la convenzione sull’assegnazione degli accrediti per compiti educativi;
-- c<sup>ter</sup>.[^213] l’iscrizione successiva di una seconda madre secondo l’articolo 35 capoverso 6<sup>bis</sup>;
+- c<sup>bis</sup>.[^213] la dichiarazione concernente l’autorità parentale congiunta fatta insieme all’atto del riconoscimento e la convenzione sull’assegnazione degli accrediti per compiti educativi;
+- c<sup>ter</sup>.[^214] l’iscrizione successiva di una seconda madre secondo l’articolo 35 capoverso 6<sup>bis</sup>;
 - d. la morte di un genitore esercitante l’autorità parentale;
-- d<sup>bis</sup>.[^214] la morte nel corso del primo anno di vita di un figlio, se non sussiste alcun rapporto di filiazione con un secondo genitore;
+- d<sup>bis</sup>.[^215] la morte nel corso del primo anno di vita di un figlio, se non sussiste alcun rapporto di filiazione con un secondo genitore;
 - e. il ritrovamento di un trovatello;
-- f.[^215] l’adozione di un figlio avvenuta all’estero.
+- f.[^216] l’adozione di un figlio avvenuta all’estero.
 
-<sup>2</sup> ...[^216]
+<sup>2</sup> ...[^217]
 
-<sup>3</sup> L’autorità di vigilanza che riceve una domanda di riconoscimento di un matrimonio celebrato all’estero con un minorenne lo comunica all’autorità di protezione dei minori del luogo di domicilio di quest’ultimo.[^217]
+<sup>3</sup> L’autorità di vigilanza che riceve una domanda di riconoscimento di un matrimonio celebrato all’estero con un minorenne lo comunica all’autorità di protezione dei minori del luogo di domicilio di quest’ultimo.[^218]
 
-###### Art. 51[^218] Alla Segreteria di Stato della migrazione[^219]
+###### Art. 51[^219] Alla Segreteria di Stato della migrazione[^220]
 
 <sup>1</sup>
 
-L’ufficio dello stato civile competente per la documentazione comunica alla Segreteria di Stato della migrazione i seguenti fatti di stato civile e cambiamenti di dati personali concernenti una persona bisognosa di protezione, una persona richiedente l’asilo la cui domanda è stata respinta o che è stata ammessa provvisoriamente, oppure un rifugiato ammesso provvisoriamente o in possesso di un permesso di dimora o di domicilio:[^220]
+L’ufficio dello stato civile competente per la documentazione comunica alla Segreteria di Stato della migrazione i seguenti fatti di stato civile e cambiamenti di dati personali concernenti una persona bisognosa di protezione, una persona richiedente l’asilo la cui domanda è stata respinta o che è stata ammessa provvisoriamente, oppure un rifugiato ammesso provvisoriamente o in possesso di un permesso di dimora o di domicilio:[^221]
 
 - a. le nascite;
-- b.[^221] il sorgere e l’annullamento del legame di filiazione;
-- c.[^222] i matrimoni, le unioni domestiche registrate e la loro conversione in matrimonio nonché lo scioglimento di matrimoni e unioni domestiche registrate;
+- b.[^222] il sorgere e l’annullamento del legame di filiazione;
+- c.[^223] i matrimoni, le unioni domestiche registrate e la loro conversione in matrimonio nonché lo scioglimento di matrimoni e unioni domestiche registrate;
 - d. le morti.
 
-<sup>2</sup> L’ufficio dello stato civile competente per la preparazione del matrimonio procede inoltre alle comunicazioni previste agli articoli 67 capoverso 5 e 74*a* capoverso 6 lettere b e c nonché capoverso 7.[^223]
+<sup>2</sup> L’ufficio dello stato civile competente per la preparazione del matrimonio procede inoltre alle comunicazioni previste agli articoli 67 capoverso 5 e 74*a* capoverso 6 lettere b e c nonché capoverso 7.[^224]
 
 ###### Art. 52 All’Ufficio federale di statistica
 
-<sup>1</sup> LUfficio federale di statistica riceve i dati statistici conformemente all’ordinanza del 30 giugno 1993[^224] sull’esecuzione di rilevazioni statistiche federali.
+<sup>1</sup> L’Ufficio federale di statistica riceve i dati statistici conformemente all’ordinanza del 30 aprile 2025[^225] sulla statistica federale.[^226]
 
-<sup>2</sup> Gli invii dei dati avvengono in maniera automatizzata e in forma elettronica.[^225]
+<sup>2</sup> Gli invii dei dati avvengono in maniera automatizzata e in forma elettronica.[^227]
 
-###### Art. 52a[^226] All’Ufficio federale di polizia
+###### Art. 52a[^228] All’Ufficio federale di polizia
 
-Il registro dello stato civile trasmette automaticamente una corrispondente informazione elettronica alla banca dati RIPOL di cui all’articolo 15 della legge federale del 13 giugno 2008[^227] sui sistemi d’informazione di polizia della Confederazione in caso di modifica dei dati d’identità RIPOL, a cui l’Ufficio federale di polizia ha accesso secondo la tabella che figura nell’allegato.
+Il registro dello stato civile trasmette automaticamente una corrispondente informazione elettronica alla banca dati RIPOL di cui all’articolo 15 della legge federale del 13 giugno 2008[^229] sui sistemi d’informazione di polizia della Confederazione in caso di modifica dei dati d’identità RIPOL, a cui l’Ufficio federale di polizia ha accesso secondo la tabella che figura nell’allegato.
 
-###### Art. 53[^228] Agli organi dell’AVS
+###### Art. 53[^230] Agli organi dell’AVS
 
 <sup>1</sup>
 
@@ -1066,11 +1066,11 @@ L’ufficio dello stato civile competente per la documentazione comunica all’U
 
 <sup>2</sup> Mancando una tale convenzione, i fatti di stato civile possono essere di principio comunicati soltanto su richiesta degli aventi diritto (art. 59). Sono fatti salvi i casi eccezionali di trasmissione d’ufficio di estratti su richiesta delle autorità estere (art. 61).
 
-<sup>3</sup> Le comunicazioni di cui al capoverso 1 sono trasmesse dall’ufficio dello stato civile direttamente al SIS all’attenzione della rappresentanza estera, sempre che la convenzione internazionale non preveda un disciplinamento divergente.[^229]
+<sup>3</sup> Le comunicazioni di cui al capoverso 1 sono trasmesse dall’ufficio dello stato civile direttamente al SIS all’attenzione della rappresentanza estera, sempre che la convenzione internazionale non preveda un disciplinamento divergente.[^231]
 
 ###### Art. 55 Avvisi di morte alle rappresentanze estere
 
-<sup>1</sup> L’ufficio dello stato civile del luogo di morte notifica tutte le morti di cittadini stranieri che deve registrare alla rappresentanza dello Stato d’origine nella cui circoscrizione consolare è avvenuta la morte (art. 37 lett. a della Conv. di Vienna del 24 aprile 1963[^230] sulle relazioni consolari).
+<sup>1</sup> L’ufficio dello stato civile del luogo di morte notifica tutte le morti di cittadini stranieri che deve registrare alla rappresentanza dello Stato d’origine nella cui circoscrizione consolare è avvenuta la morte (art. 37 lett. a della Conv. di Vienna del 24 aprile 1963[^232] sulle relazioni consolari).
 
 <sup>2</sup>
 
@@ -1086,11 +1086,11 @@ L’avviso avviene senza indugio e contiene, nella misura in cui siano disponibi
 
 <sup>1</sup> Sono fatti salvi gli altri obblighi degli uffici dello stato civile di comunicare e notificare in virtù del diritto federale o cantonale.
 
-<sup>2</sup> Le persone titolari di un diritto di patriziato o di corporazione sono designate in quanto tali nel registro, sulla base delle indicazioni fornite dai competenti uffici cantonali.[^231]
+<sup>2</sup> Le persone titolari di un diritto di patriziato o di corporazione sono designate in quanto tali nel registro, sulla base delle indicazioni fornite dai competenti uffici cantonali.[^233]
 
-<sup>3</sup> I principi concernenti il segreto d’ufficio (art. 44) si applicano anche all’autorità che riceve le comunicazioni o le notificazioni.[^232]
+<sup>3</sup> I principi concernenti il segreto d’ufficio (art. 44) si applicano anche all’autorità che riceve le comunicazioni o le notificazioni.[^234]
 
-###### Art. 57[^233]
+###### Art. 57[^235]
 
 ## Sezione 3: Divulgazione su richiesta
 
@@ -1098,13 +1098,13 @@ L’avviso avviene senza indugio e contiene, nella misura in cui siano disponibi
 
 <sup>1</sup> Le autorità dello stato civile sono obbligate a divulgare ai tribunali e alle autorità amministrative svizzere su richiesta i dati dello stato civile che sono indispensabili all’esercizio dei loro compiti legali.
 
-<sup>2</sup> Le richieste della Croce Rossa Svizzera nell’ambito dell’adempimento dei suoi compiti, segnatamente per quanto riguarda la ricerca di origini e di persone scomparse, sono equiparate alle richieste di tribunali e autorità amministrative svizzere.[^234]
+<sup>2</sup> Le richieste della Croce Rossa Svizzera nell’ambito dell’adempimento dei suoi compiti, segnatamente per quanto riguarda la ricerca di origini e di persone scomparse, sono equiparate alle richieste di tribunali e autorità amministrative svizzere.[^236]
 
 ###### Art. 59 A privati
 
 La divulgazione di dati dello stato civile a privati si effettua se è accertato un interesse diretto e degno di protezione e se non è possibile ottenere i dati presso la persona interessata o non si può ragionevolmente pretenderlo.
 
-###### Art. 60[^235] Ai ricercatori
+###### Art. 60[^237] Ai ricercatori
 
 <sup>1</sup> I dati dello stato civile sono divulgati ai ricercatori se non è possibile o non è manifestamente esigibile che li ottengano presso gli interessati. La divulgazione deve essere autorizzata dall’autorità di vigilanza.
 
@@ -1133,7 +1133,7 @@ La rappresentanza estera deve provare che:
 - c. si applicano nei suoi confronti prescrizioni in materia di protezione dei dati comparabili a quelle della Svizzera;
 - d. rispetta il principio della reciprocità.
 
-<sup>4</sup> L’UFSC richiede l’estratto direttamente all’ufficio dello stato civile competente se le prove richieste sono state fornite o se si tratta di un atto di morte sollecitato da un’autorità dello Stato d’origine del defunto e che questo Stato sia Parte contraente della Convenzione di Vienna del 24 aprile 1963[^236] sulle relazioni consolari. L’ufficio dello stato civile trasmette il documento direttamente all’Ufficio federale all’attenzione della rappresentanza estera.
+<sup>4</sup> L’UFSC richiede l’estratto direttamente all’ufficio dello stato civile competente se le prove richieste sono state fornite o se si tratta di un atto di morte sollecitato da un’autorità dello Stato d’origine del defunto e che questo Stato sia Parte contraente della Convenzione di Vienna del 24 aprile 1963[^238] sulle relazioni consolari. L’ufficio dello stato civile trasmette il documento direttamente all’Ufficio federale all’attenzione della rappresentanza estera.
 
 <sup>5</sup> Non sono percepiti emolumenti.
 
@@ -1147,27 +1147,27 @@ La rappresentanza estera deve provare che:
 
 L’esecuzione della procedura preparatoria spetta:
 
-- a.[^237] all’ufficio dello stato civile del luogo di domicilio svizzero di uno dei fidanzati;
+- a.[^239] all’ufficio dello stato civile del luogo di domicilio svizzero di uno dei fidanzati;
 - b. all’ufficio dello stato civile che effettua la celebrazione del matrimonio, se i due fidanzati sono domiciliati all’estero.
 
 <sup>2</sup> Un cambiamento ulteriore di domicilio non modifica la competenza.
 
-<sup>3</sup> Quando uno dei fidanzati è in pericolo di morte, l’ufficiale dello stato civile del luogo di soggiorno di tale fidanzato può, dietro presentazione di un attestato medico, espletare la procedura preparatoria e celebrare il matrimonio.[^238]
+<sup>3</sup> Quando uno dei fidanzati è in pericolo di morte, l’ufficiale dello stato civile del luogo di soggiorno di tale fidanzato può, dietro presentazione di un attestato medico, espletare la procedura preparatoria e celebrare il matrimonio.[^240]
 
 ###### Art. 63 Inoltro della domanda
 
 <sup>1</sup> I fidanzati inoltrano la domanda di esecuzione della procedura preparatoria all’ufficio dello stato civile competente.
 
-<sup>2</sup> I fidanzati dimoranti all’estero possono inoltrare la domanda per il tramite della rappresentanza svizzera competente.[^239]
+<sup>2</sup> I fidanzati dimoranti all’estero possono inoltrare la domanda per il tramite della rappresentanza svizzera competente.[^241]
 
-###### Art. 64[^240] Documenti
+###### Art. 64[^242] Documenti
 
 <sup>1</sup>
 
 Alla domanda d’esecuzione della procedura preparatoria i fidanzati allegano i documenti seguenti:
 
 - a. i certificati del loro attuale domicilio;
-- b.[^241] i documenti concernenti la nascita, il sesso, i nomi, la filiazione, lo stato civile (persone che sono state sposate o che hanno vissuto in unione domestica registrata con una terza persona: data dello scioglimento del matrimonio o dello scioglimento dell’unione domestica registrata) nonché i luoghi di attinenza e la cittadinanza se i dati dei fidanzati non sono ancora stati documentati oppure se i dati disponibili non sono corretti, completi o aggiornati;
+- b.[^243] i documenti concernenti la nascita, il sesso, i nomi, la filiazione, lo stato civile (persone che sono state sposate o che hanno vissuto in unione domestica registrata con una terza persona: data dello scioglimento del matrimonio o dello scioglimento dell’unione domestica registrata) nonché i luoghi di attinenza e la cittadinanza se i dati dei fidanzati non sono ancora stati documentati oppure se i dati disponibili non sono corretti, completi o aggiornati;
 - c. i documenti concernenti la nascita, il sesso, i nomi e la discendenza dei figli in comune se il rapporto di filiazione non è ancora stato documentato oppure se i dati disponibili non sono corretti, completi o aggiornati.
 
 <sup>2</sup> I fidanzati che non hanno la cittadinanza svizzera allegano inoltre un documento che provi la legalità del loro soggiorno in Svizzera fino al giorno in cui è prevista la celebrazione del matrimonio.
@@ -1179,25 +1179,25 @@ Alla domanda d’esecuzione della procedura preparatoria i fidanzati allegano i 
 I fidanzati dichiarano davanti all’ufficiale dello stato civile che:
 
 - a. i dati nella domanda e i documenti presentati sono attuali, esatti e completi;
-- b.[^242] ...
-- c.[^243] non sono parenti in linea retta, per discendenza o per adozione, né fratelli o sorelle germani, consanguinei o uterini;
-- d.[^244] non hanno omesso di dichiarare un matrimonio o un’unione domestica registrata ancora esistente con una terza persona.
+- b.[^244] ...
+- c.[^245] non sono parenti in linea retta, per discendenza o per adozione, né fratelli o sorelle germani, consanguinei o uterini;
+- d.[^246] non hanno omesso di dichiarare un matrimonio o un’unione domestica registrata ancora esistente con una terza persona.
 
-<sup>1bis</sup> L’ufficiale dello stato civile rammenta ai fidanzati che non può celebrare il matrimonio se non vi consentono con libera volontà.[^245]
+<sup>1bis</sup> L’ufficiale dello stato civile rammenta ai fidanzati che non può celebrare il matrimonio se non vi consentono con libera volontà.[^247]
 
 <sup>2</sup>
 
 L’ufficiale dello stato civile rende attenti i fidanzati del loro obbligo di dire la verità e li avverte delle conseguenze penali in caso di:
 
-- a. matrimonio forzato (art. 181*a* CP[^246]);
+- a. matrimonio forzato (art. 181*a* CP[^248]);
 - b. reati contro l’integrità sessuale (art. 187–200 CP);
 - c. crimini o delitti contro la famiglia (art. 213–220 CP);
 - d. falsità in atti (art. 251–257 CP);
-- e. violazione agli articoli 115–122 della legge federale del 16 dicembre 2005[^247] sugli stranieri e la loro integrazione (LStrI)[^248].[^249]
+- e. violazione agli articoli 115–122 della legge federale del 16 dicembre 2005[^249] sugli stranieri e la loro integrazione (LStrI)[^250].[^251]
 
-<sup>2bis</sup> L’ufficiale dello stato civile autentica le firme.[^250]
+<sup>2bis</sup> L’ufficiale dello stato civile autentica le firme.[^252]
 
-<sup>3</sup> In casi motivati la dichiarazione conformemente al capoverso 1 può essere raccolta al di fuori dei locali ufficiali.[^251]
+<sup>3</sup> In casi motivati la dichiarazione conformemente al capoverso 1 può essere raccolta al di fuori dei locali ufficiali.[^253]
 
 ###### Art. 66 Esame della domanda
 
@@ -1210,31 +1210,31 @@ Inoltre, esso esamina se:
 - a. la domanda è stata depositata nella forma richiesta;
 - b. esistono i documenti e le dichiarazioni necessari;
 - c. è data la capacità al matrimonio per entrambi i fidanzati (art. 94 CC);
-- d.[^252] non vi sono impedimenti al matrimonio (art. 95 e 96 CC);
-- e.[^253] i fidanzati che non hanno la cittadinanza svizzera hanno provato la legalità del loro soggiorno in Svizzera (art. 98 cpv. 4 CC);
-- f.[^254] sussistono circostanze secondo cui la domanda manifestamente non corrisponde alla libera volontà dei fidanzati (art. 99 cpv. 1 n. 3 CC).
+- d.[^254] non vi sono impedimenti al matrimonio (art. 95 e 96 CC);
+- e.[^255] i fidanzati che non hanno la cittadinanza svizzera hanno provato la legalità del loro soggiorno in Svizzera (art. 98 cpv. 4 CC);
+- f.[^256] sussistono circostanze secondo cui la domanda manifestamente non corrisponde alla libera volontà dei fidanzati (art. 99 cpv. 1 n. 3 CC).
 
-<sup>3</sup> L’ufficio dello stato civile può verificare la legalità del soggiorno nel Sistema d’informazione centrale sulla migrazione. In caso di dubbi, può incaricare di tale verifica l’autorità cantonale competente in materia di migrazione del luogo di domicilio o di soggiorno di uno dei fidanzati. Questa autorità deve informare l’ufficio senza indugio e gratuitamente.[^255]
+<sup>3</sup> L’ufficio dello stato civile può verificare la legalità del soggiorno nel Sistema d’informazione centrale sulla migrazione. In caso di dubbi, può incaricare di tale verifica l’autorità cantonale competente in materia di migrazione del luogo di domicilio o di soggiorno di uno dei fidanzati. Questa autorità deve informare l’ufficio senza indugio e gratuitamente.[^257]
 
-###### Art. 67[^256] Chiusura della procedura preparatoria
+###### Art. 67[^258] Chiusura della procedura preparatoria
 
 <sup>1</sup> L’ufficiale dello stato civile constata il risultato della procedura preparatoria.
 
-<sup>2</sup> Se sono soddisfatti i requisiti secondo l’articolo 66 capoverso 2, l’ufficio dello stato civile comunica per scritto ai fidanzati che il matrimonio può essere celebrato. Concorda con loro i dettagli della celebrazione oppure li indirizza all’ufficio dello stato civile che hanno scelto per il matrimonio. Se il matrimonio è celebrato subito dopo la chiusura della procedura preparatoria, la comunicazione avviene oralmente.[^257]
+<sup>2</sup> Se sono soddisfatti i requisiti secondo l’articolo 66 capoverso 2, l’ufficio dello stato civile comunica per scritto ai fidanzati che il matrimonio può essere celebrato. Concorda con loro i dettagli della celebrazione oppure li indirizza all’ufficio dello stato civile che hanno scelto per il matrimonio. Se il matrimonio è celebrato subito dopo la chiusura della procedura preparatoria, la comunicazione avviene oralmente.[^259]
 
-<sup>3</sup> Se i requisiti non sono soddisfatti o se permangono seri dubbi, l’ufficio dello stato civile rifiuta di celebrare il matrimonio.[^258]
+<sup>3</sup> Se i requisiti non sono soddisfatti o se permangono seri dubbi, l’ufficio dello stato civile rifiuta di celebrare il matrimonio.[^260]
 
 <sup>4</sup> L’ufficiale dello stato civile notifica per scritto ai fidanzati il rifiuto di celebrare il matrimonio indicando i rimedi giuridici.
 
 <sup>5</sup> L’ufficiale dello stato civile comunica l’identità dei fidanzati che non hanno provato la legalità del loro soggiorno in Svizzera all’autorità cantonale competente in materia di migrazione del luogo di soggiorno dell’interessato.
 
-<sup>6</sup> La denuncia dei reati constatati e le misure di protezione sono rette dall’articolo 16 capoverso 7.[^259]
+<sup>6</sup> La denuncia dei reati constatati e le misure di protezione sono rette dall’articolo 16 capoverso 7.[^261]
 
-###### Art. 68[^260] Termine
+###### Art. 68[^262] Termine
 
 Il matrimonio può essere celebrato entro tre mesi dalla comunicazione della decisione relativa al risultato positivo della procedura preparatoria.
 
-###### Art. 69[^261] Collaborazione con altre autorità
+###### Art. 69[^263] Collaborazione con altre autorità
 
 <sup>1</sup> Se non è manifestamente esigibile che uno dei fidanzati assista di persona alla procedura preparatoria presso l’ufficio dello stato civile competente, l’ufficio dello stato civile del luogo di soggiorno può essere chiamato a collaborare, segnatamente per ricevere la dichiarazione di cui all’articolo 65 capoverso 1.
 
@@ -1248,7 +1248,7 @@ Il matrimonio può essere celebrato entro tre mesi dalla comunicazione della dec
 
 <sup>2</sup> L’ufficiale dello stato civile può celebrare il matrimonio in un altro luogo se i fidanzati dimostrano che manifestamente non si può esigere da loro che si rechino nel locale dei matrimoni.
 
-<sup>3</sup> Se la procedura preparatoria è stata espletata in un altro circondario dello stato civile, i fidanzati producono l’autorizzazione per la celebrazione del matrimonio.[^262]
+<sup>3</sup> Se la procedura preparatoria è stata espletata in un altro circondario dello stato civile, i fidanzati producono l’autorizzazione per la celebrazione del matrimonio.[^264]
 
 ###### Art. 71 Forma della celebrazione
 
@@ -1258,7 +1258,7 @@ Il matrimonio può essere celebrato entro tre mesi dalla comunicazione della dec
 
 «N. N. dichiara lei di voler prendere M. M. per moglie?»
 
-«M. M. dichiara lei di voler prendere N. N. per marito?»[^263]
+«M. M. dichiara lei di voler prendere N. N. per marito?»[^265]
 
 <sup>3</sup> Dopo che ambedue gli sposi hanno risposto affermativamente, l’ufficiale dello stato civile dichiara:
 
@@ -1266,7 +1266,7 @@ Il matrimonio può essere celebrato entro tre mesi dalla comunicazione della dec
 
 <sup>4</sup> Subito dopo la celebrazione il documento giustificativo preparato per la registrazione della celebrazione è firmato dagli sposi, dai testimoni e dall’ufficiale dello stato civile.
 
-<sup>5</sup> Se sussistono circostanze secondo cui la domanda di matrimonio manifestamente non corrisponde alla libera volontà dei fidanzati, l’ufficiale dello stato civile rifiuta di celebrare il matrimonio e annulla l’autorizzazione della celebrazione mediante una decisione scritta notificata ai fidanzati e all’ufficiale dello stato civile che ha svolto la procedura preparatoria. Denuncia i fatti alle autorità di perseguimento penale (art. 16 cpv. 7).[^264]
+<sup>5</sup> Se sussistono circostanze secondo cui la domanda di matrimonio manifestamente non corrisponde alla libera volontà dei fidanzati, l’ufficiale dello stato civile rifiuta di celebrare il matrimonio e annulla l’autorizzazione della celebrazione mediante una decisione scritta notificata ai fidanzati e all’ufficiale dello stato civile che ha svolto la procedura preparatoria. Denuncia i fatti alle autorità di perseguimento penale (art. 16 cpv. 7).[^266]
 
 ###### Art. 72 Prescrizioni organizzative particolari
 
@@ -1280,20 +1280,20 @@ Il matrimonio può essere celebrato entro tre mesi dalla comunicazione della dec
 
 ###### Art. 73 Domicilio all’estero
 
-<sup>1</sup> L’autorità di vigilanza decide sulla domanda di autorizzazione alla celebrazione del matrimonio di fidanzati stranieri, entrambi non domiciliati in Svizzera (art. 43 cpv. 2 LDIP[^265]).
+<sup>1</sup> L’autorità di vigilanza decide sulla domanda di autorizzazione alla celebrazione del matrimonio di fidanzati stranieri, entrambi non domiciliati in Svizzera (art. 43 cpv. 2 LDIP[^267]).
 
 <sup>2</sup>
 
 La domanda deve essere presentata all’ufficio dello stato civile che celebra il matrimonio. Occorre allegare:
 
 - a. la dichiarazione di riconoscimento del matrimonio dello Stato di domicilio o di origine di entrambi i fidanzati (art. 43 cpv. 2 LDIP);
-- b.[^266] i documenti di cui all’articolo 64.
+- b.[^268] i documenti di cui all’articolo 64.
 
-<sup>3</sup> Simultaneamente con la decisione sulla domanda di autorizzazione l’autorità di vigilanza decide sull’esecuzione nella forma scritta della procedura preparatoria del matrimonio (art. 69).[^267]
+<sup>3</sup> Simultaneamente con la decisione sulla domanda di autorizzazione l’autorità di vigilanza decide sull’esecuzione nella forma scritta della procedura preparatoria del matrimonio (art. 69).[^269]
 
-###### Art. 74[^268]
+###### Art. 74[^270]
 
-###### Art. 74a[^269] Elusione del diritto degli stranieri
+###### Art. 74a[^271] Elusione del diritto degli stranieri
 
 <sup>1</sup> L’ufficiale dello stato civile competente per l’esecuzione della procedura preparatoria o la celebrazione del matrimonio si rifiuta di procedere se il fidanzato o la fidanzata non intende manifestamente creare l’unione coniugale bensì eludere le disposizioni in materia di entrata e soggiorno di stranieri (art. 97*a* CC).
 
@@ -1311,11 +1311,11 @@ L’ufficiale dello stato civile comunica per scritto il rifiuto di eseguire la 
 
 - a. i fidanzati, con l’indicazione dei rimedi giuridici;
 - b. l’autorità di vigilanza del Cantone d’origine se uno dei fidanzati ha la cittadinanza svizzera;
-- c. l’autorità di vigilanza dei Cantoni di domicilio dei fidanzati.[^270]
+- c. l’autorità di vigilanza dei Cantoni di domicilio dei fidanzati.[^272]
 
-<sup>7</sup> L’ufficio dello stato civile comunica all’autorità cantonale competente in materia di migrazione del luogo di soggiorno dell’interessato i fatti indicanti che il matrimonio è previsto o è stato contratto al fine di eludere le disposizioni in materia di ammissione e soggiorno di stranieri (art. 82*a* OASA[^271]). Comunica inoltre il risultato di eventuali accertamenti, la sua decisione e, se del caso, il ritiro della domanda.[^272]
+<sup>7</sup> L’ufficio dello stato civile comunica all’autorità cantonale competente in materia di migrazione del luogo di soggiorno dell’interessato i fatti indicanti che il matrimonio è previsto o è stato contratto al fine di eludere le disposizioni in materia di ammissione e soggiorno di stranieri (art. 82*a* OASA[^273]). Comunica inoltre il risultato di eventuali accertamenti, la sua decisione e, se del caso, il ritiro della domanda.[^274]
 
-<sup>8</sup> La denuncia dei reati constatati e le misure di protezione sono rette dall’articolo 16 capoverso 7.[^273]
+<sup>8</sup> La denuncia dei reati constatati e le misure di protezione sono rette dall’articolo 16 capoverso 7.[^275]
 
 ## Sezione 4: Certificato di capacità al matrimonio
 
@@ -1323,9 +1323,9 @@ L’ufficiale dello stato civile comunica per scritto il rifiuto di eseguire la 
 
 <sup>1</sup> Se un cittadino svizzero ha bisogno di un certificato di capacità per la celebrazione del suo matrimonio all’estero, questo è rilasciato su domanda di entrambi i fidanzati.
 
-<sup>2</sup> La competenza e la procedura sono rette per analogia dalle disposizioni sulla procedura preparatoria del matrimonio in Svizzera (art. 62–67, 69 e 74*a*). Se non vi è domicilio in Svizzera, è competente l’ufficio dello stato civile del luogo di attinenza di uno dei fidanzati.[^274]
+<sup>2</sup> La competenza e la procedura sono rette per analogia dalle disposizioni sulla procedura preparatoria del matrimonio in Svizzera (art. 62–67, 69 e 74*a*). Se non vi è domicilio in Svizzera, è competente l’ufficio dello stato civile del luogo di attinenza di uno dei fidanzati.[^276]
 
-# Capitolo 7a:[^275] Conversione dell’unione domestica registrata in matrimonio
+# Capitolo 7a:[^277] Conversione dell’unione domestica registrata in matrimonio
 
 ###### Art. 75a a 75m
 
@@ -1353,9 +1353,9 @@ Se, su domanda congiunta dei partner registrati, la dichiarazione di conversione
 
 <sup>2</sup> Per il resto, sono applicabili per analogia gli articoli 72 e 75*n*.
 
-# Capitolo 8: Sistema centrale d’informazione sulle persone[^276]
+# Capitolo 8: Sistema centrale d’informazione sulle persone[^278]
 
-###### Art. 76[^277] Organi responsabili
+###### Art. 76[^279] Organi responsabili
 
 <sup>1</sup> L’UFG è responsabile della gestione nonché delle nuove versioni e degli aggiornamenti (sviluppo) del sistema centrale d’informazione sulle persone (sistema).
 
@@ -1363,7 +1363,7 @@ Se, su domanda congiunta dei partner registrati, la dichiarazione di conversione
 
 <sup>3</sup> I servizi che usano il sistema sono responsabili nel loro campo della protezione e della sicurezza dei dati.
 
-###### Art. 77[^278] Finanziamento, prestazioni ed emolumenti
+###### Art. 77[^280] Finanziamento, prestazioni ed emolumenti
 
 <sup>1</sup> La Confederazione finanzia la gestione e lo sviluppo del sistema. Assicura il funzionamento dell’applicazione e l’assistenza tecnica ai Cantoni.
 
@@ -1371,13 +1371,13 @@ Se, su domanda congiunta dei partner registrati, la dichiarazione di conversione
 
 <sup>3</sup> I Cantoni forniscono le loro prestazioni di cui agli articoli 78–78*b* senza essere indennizzati dalla Confederazione.
 
-###### Art. 78[^279] Partecipazione dei Cantoni allo sviluppo
+###### Art. 78[^281] Partecipazione dei Cantoni allo sviluppo
 
 <sup>1</sup> I Cantoni partecipano allo sviluppo del sistema nel settore dello stato civile.
 
 <sup>2</sup> Sono rappresentati in una commissione tecnica e mettono a disposizione specialisti.
 
-###### Art. 78a[^280] Commissione tecnica
+###### Art. 78a[^282] Commissione tecnica
 
 <sup>1</sup> Al fine di garantire la partecipazione dei Cantoni allo sviluppo del sistema è istituita una commissione tecnica.
 
@@ -1392,7 +1392,7 @@ La commissione tecnica ha in particolare i seguenti compiti:
 
 <sup>4</sup> L’UFG può disciplinare i dettagli dell’organizzazione della commissione tecnica in un regolamento.
 
-###### Art. 78b[^281] Specialisti
+###### Art. 78b[^283] Specialisti
 
 <sup>1</sup> I Cantoni mettono gratuitamente a disposizione dell’UFG specialisti per lo sviluppo del sistema.
 
@@ -1407,21 +1407,21 @@ Gli specialisti collaborano in particolare:
 
 ###### Art. 79 Diritti d’accesso
 
-<sup>1</sup> I diritti di accesso delle autorità partecipanti dipendono dai loro diritti e obblighi disciplinati nella presente ordinanza.[^282]
+<sup>1</sup> I diritti di accesso delle autorità partecipanti dipendono dai loro diritti e obblighi disciplinati nella presente ordinanza.[^284]
 
 <sup>2</sup> Essi sono illustrati nella tabella in allegato.
 
-<sup>3</sup> L’accesso è accordato, modificato e soppresso dal SIS.[^283]
+<sup>3</sup> L’accesso è accordato, modificato e soppresso dal SIS.[^285]
 
-<sup>4</sup> Le domande di accesso ai dati mediante procedura di richiamo secondo l’articolo 43*a* capoverso 4 CC sono presentate all’UFG.[^284]
+<sup>4</sup> Le domande di accesso ai dati mediante procedura di richiamo secondo l’articolo 43*a* capoverso 4 CC sono presentate all’UFG.[^286]
 
-###### Art. 79a[^285] Salvaguardia dei dati
+###### Art. 79a[^287] Salvaguardia dei dati
 
 L’UFG è responsabile della salvaguardia dei dati del sistema.
 
-###### Art. 80[^286] Set di caratteri
+###### Art. 80[^288] Set di caratteri
 
-I dati sono registrati con il set di caratteri ISO-Norm 8859-1 + Latin Extended-A[^287].
+I dati sono registrati con il set di caratteri ISO-Norm 8859-1 + Latin Extended-A[^289].
 
 # Capitolo 9: Protezione e sicurezza dei dati
 
@@ -1429,7 +1429,7 @@ I dati sono registrati con il set di caratteri ISO-Norm 8859-1 + Latin Extended-
 
 <sup>1</sup> Ogni persona può domandare all’ufficio dello stato civile del luogo dell’evento o d’attinenza se sono tenuti dati che la concernono.
 
-<sup>2</sup> L’informazione è rilasciata conformemente all’articolo 47. Le spese sono rette dall’ordinanza del 27 ottobre 1999[^288] sugli emolumenti in materia di stato civile.[^289]
+<sup>2</sup> L’informazione è rilasciata conformemente all’articolo 47. Le spese sono rette dall’ordinanza del 27 ottobre 1999[^290] sugli emolumenti in materia di stato civile.[^291]
 
 ###### Art. 82 Sicurezza dei dati
 
@@ -1443,17 +1443,17 @@ I dati sono registrati con il set di caratteri ISO-Norm 8859-1 + Latin Extended-
 
 <sup>1</sup> Il controllo del rispetto delle prescrizioni sulla protezione dei dati e della garanzia della sicurezza dei dati compete alle autorità di vigilanza e all’UFSC nell’ambito della loro attività di vigilanza e ispezione (art. 84 e 85). Essi provvedono affinché le lacune nella protezione e nella sicurezza dei dati siano eliminate il più rapidamente possibile.
 
-<sup>2</sup> L’UFSC consulta l’Incaricato federale della protezione dei dati e della trasparenza così come l’Ufficio federale della cibersicurezza.[^290]
+<sup>2</sup> L’UFSC consulta l’Incaricato federale della protezione dei dati e della trasparenza così come l’Ufficio federale della cibersicurezza.[^292]
 
-<sup>3</sup> Consulta il Centro nazionale per la cibersicurezza.[^291]
+<sup>3</sup> Consulta il Centro nazionale per la cibersicurezza.[^293]
 
-<sup>4</sup> L’IFPDT, nell’ambito della sua vigilanza, si coordina con l’UFSC e se necessario con le autorità cantonali della protezione dei dati.[^292]
+<sup>4</sup> L’IFPDT, nell’ambito della sua vigilanza, si coordina con l’UFSC e se necessario con le autorità cantonali della protezione dei dati.[^294]
 
-# Capitolo 10: Vigilanza e competenze delle autorità federali[^293]
+# Capitolo 10: Vigilanza e competenze delle autorità federali[^295]
 
 ###### Art. 84 Autorità
 
-<sup>1</sup> L’UFSC esercita l’alta vigilanza sul servizio dello stato civile e provvede all’applicazione corretta e uniforme del diritto federale.[^294]
+<sup>1</sup> L’UFSC esercita l’alta vigilanza sul servizio dello stato civile e provvede all’applicazione corretta e uniforme del diritto federale.[^296]
 
 <sup>2</sup> Le autorità di vigilanza si occupano dell’esecuzione tecnicamente corretta dei compiti dello stato civile nel loro Cantone. Più Cantoni possono prevedere una ripartizione dei compiti o unire le loro autorità di vigilanza. Prendono gli accordi necessari d’intesa con l’UFSC.
 
@@ -1471,11 +1471,11 @@ L’UFSC esercita l’alta vigilanza segnatamente attraverso i seguenti strument
 - h. formazione del personale consolare in materia di stato civile;
 - i. garanzia della conformità del registro dello stato civile con le disposizioni del diritto federale;
 - j. salvaguardia degli interessi della Svizzera nella Commissione internazionale dello stato civile (CISC);
-- k. esame delle domande di divulgazione dei dati dello stato civile ad autorità estere (art. 61).[^295]
+- k. esame delle domande di divulgazione dei dati dello stato civile ad autorità estere (art. 61).[^297]
 
 <sup>4</sup> Ai fini dello scambio e dell’ottenimento degli atti di stato civile, esso è autorizzato a corrispondere direttamente con le rappresentanze svizzere all’estero.
 
-<sup>5</sup> L’UFG[^296] può concludere in modo autonomo trattati internazionali di portata limitata in materia di scambio e acquisizione di dati dello stato civile.[^297]
+<sup>5</sup> L’UFG[^298] può concludere in modo autonomo trattati internazionali di portata limitata in materia di scambio e acquisizione di dati dello stato civile.[^299]
 
 <sup>6</sup>
 
@@ -1485,7 +1485,7 @@ Il SIS è responsabile degli aspetti tecnici della gestione, dello sviluppo e de
 - b. svolgimento di ispezioni tecniche;
 - c. gestione dei registri dei Comuni e dei luoghi d’origine;
 - d. scambio e acquisizione di atti dello stato civile;
-- e. armonizzazione dei registri con il numero AVS.[^298]
+- e. armonizzazione dei registri con il numero AVS.[^300]
 
 ###### Art. 85 Ispezioni e rapporti
 
@@ -1493,22 +1493,22 @@ Il SIS è responsabile degli aspetti tecnici della gestione, dello sviluppo e de
 
 <sup>2</sup>
 
-Le autorità di vigilanza fanno rapporto ogni anno all’UFSC su:[^299]
+Le autorità di vigilanza fanno rapporto ogni anno all’UFSC su:[^301]
 
 - a. l’adempimento delle loro incombenze (art. 45 cpv. 2 CC);
 - b. l’emanazione e la modifica di prescrizioni e istruzioni cantonali;
 - c. la gestione degli uffici dello stato civile, in particolare i risultati delle ispezioni e le misure adottate;
 - d. la giurisprudenza di base in materia di stato civile;
-- e. l’adempimento di compiti, per i quali esiste un obbligo particolare di rapporto, come il rispetto della protezione dei dati, la garanzia della sicurezza dei dati nonché i provvedimenti volti all’integrazione dei disabili (art. 18 della LF del 13 dicembre 2002[^300] sui disabili);
+- e. l’adempimento di compiti, per i quali esiste un obbligo particolare di rapporto, come il rispetto della protezione dei dati, la garanzia della sicurezza dei dati nonché i provvedimenti volti all’integrazione dei disabili (art. 18 della LF del 13 dicembre 2002[^302] sui disabili);
 - f. gli elementi per migliorare il disbrigo dei compiti.
 
-<sup>3</sup> ...[^301]
+<sup>3</sup> ...[^303]
 
 ###### Art. 86 Intervento d’ufficio
 
 <sup>1</sup> Le autorità di vigilanza intervengono d’ufficio contro la gestione irregolare degli organi ad esse subordinati e prendono i provvedimenti che le circostanze esigono, all’occorrenza a spese dei Comuni, dei distretti o del Cantone.
 
-<sup>2</sup> Lo stesso diritto spetta all’UFSC, qualora l’autorità cantonale di vigilanza, invitata a prendere provvedimenti, non agisca o prenda provvedimenti insufficienti.[^302]
+<sup>2</sup> Lo stesso diritto spetta all’UFSC, qualora l’autorità cantonale di vigilanza, invitata a prendere provvedimenti, non agisca o prenda provvedimenti insufficienti.[^304]
 
 <sup>3</sup> La procedura e i rimedi giuridici sono retti dagli articoli 89 e 90.
 
@@ -1518,7 +1518,7 @@ Le autorità di vigilanza fanno rapporto ogni anno all’UFSC su:[^299]
 
 <sup>2</sup> La procedura e i rimedi giuridici sono retti dagli articoli 89 e 90.
 
-###### Art. 88[^303] Adeguamento tecnico di gruppi di dati dello stato civile
+###### Art. 88[^305] Adeguamento tecnico di gruppi di dati dello stato civile
 
 Se per un gruppo di dati dello stato civile che sono oggetto di documentazioni è necessario eseguire uno stesso adeguamento di natura puramente tecnica, l’UFSC può incaricare il Servizio Infostar mediante decisione scritta di adeguare tali dati nel registro dello stato civile.
 
@@ -1528,39 +1528,39 @@ Se per un gruppo di dati dello stato civile che sono oggetto di documentazioni �
 
 <sup>1</sup> Sempreché la Confederazione non preveda un disciplinamento esaustivo, la procedura davanti agli uffici dello stato civile e alle autorità cantonali di vigilanza è retta dal diritto cantonale.
 
-<sup>2</sup> La procedura davanti alle autorità federali è retta dalle disposizioni generali concernenti l’organizzazione giudiziaria.[^304]
+<sup>2</sup> La procedura davanti alle autorità federali è retta dalle disposizioni generali concernenti l’organizzazione giudiziaria.[^306]
 
 <sup>3</sup>
 
 I collaboratori degli uffici dello stato civile e i loro ausiliari, in particolare i mediatori linguistici che partecipano a operazioni delle autorità dello stato civile o traducono documenti da presentare (art. 3 cpv. 2–6), o i medici che rilasciano un certificato di morte o attestante il parto di un infante nato morto (art. 35 cpv. 5), devono ricusarsi se le operazioni:
 
 - a. li concernono personalmente;
-- b.[^305] concernono il loro coniuge, il loro partner registrato o una persona con cui convivono di fatto;
+- b.[^307] concernono il loro coniuge, il loro partner registrato o una persona con cui convivono di fatto;
 - c. concernono parenti o affini in linea retta, o in linea collaterale fino al terzo grado;
 - d. concernono una persona che hanno rappresentato o assistito nel quadro di un mandato legale o privato;
-- e. se, per altri motivi, non possono fornire tutte le garanzie di indipendenza e imparzialità, segnatamente a causa di rapporti di stretta amicizia o di personale inimicizia.[^306]
+- e. se, per altri motivi, non possono fornire tutte le garanzie di indipendenza e imparzialità, segnatamente a causa di rapporti di stretta amicizia o di personale inimicizia.[^308]
 
 <sup>4</sup>
 
 Le procedure tra privati e autorità dello stato civile possono essere eseguite in forma elettronica alle seguenti condizioni:
 
 - a. l’identità dell’autore deve essere inequivocabilmente comprovata;
-- b. le firme devono soddisfare i requisiti della firma elettronica qualificata ai sensi della legge del 18 marzo 2016[^307] sulla firma elettronica;
-- c. l’integrità e la confidenzialità della trasmissione devono essere garantite.[^308]
+- b. le firme devono soddisfare i requisiti della firma elettronica qualificata ai sensi della legge del 18 marzo 2016[^309] sulla firma elettronica;
+- c. l’integrità e la confidenzialità della trasmissione devono essere garantite.[^310]
 
-<sup>5</sup> Le decisioni possono essere notificate per via elettronica alle parti che hanno acconsentito a questa modalità di trasmissione.[^309]
+<sup>5</sup> Le decisioni possono essere notificate per via elettronica alle parti che hanno acconsentito a questa modalità di trasmissione.[^311]
 
 ###### Art. 90 Rimedi giuridici
 
 <sup>1</sup> Contro le decisioni degli ufficiali dello stato civile è ammesso il ricorso all’autorità di vigilanza.
 
-<sup>2</sup> Contro le decisioni e le decisioni su ricorso dell’autorità di vigilanza è ammesso il ricorso alle autorità cantonali competenti.[^310]
+<sup>2</sup> Contro le decisioni e le decisioni su ricorso dell’autorità di vigilanza è ammesso il ricorso alle autorità cantonali competenti.[^312]
 
 <sup>3</sup> Il ricorso contro le decisioni e le decisioni su ricorso delle autorità federali o delle ultime istanze cantonali è retto dalle disposizioni generali dell’organizzazione giudiziaria.
 
-<sup>4</sup> L’UFG può presentare ricorso contro le decisioni in materia di stato civile alle autorità di ricorso cantonali e contro le decisioni cantonali di ultima istanza al Tribunale federale.[^311]
+<sup>4</sup> L’UFG può presentare ricorso contro le decisioni in materia di stato civile alle autorità di ricorso cantonali e contro le decisioni cantonali di ultima istanza al Tribunale federale.[^313]
 
-<sup>5</sup> Le decisioni su ricorso cantonali devono essere notificate all’UFSC all’indirizzo dell’UFG. Su richiesta di queste autorità devono essere notificate anche decisioni di prima istanza.[^312]
+<sup>5</sup> Le decisioni su ricorso cantonali devono essere notificate all’UFSC all’indirizzo dell’UFG. Su richiesta di queste autorità devono essere notificate anche decisioni di prima istanza.[^314]
 
 # Capitolo 12: Disposizione penale
 
@@ -1574,32 +1574,32 @@ Le procedure tra privati e autorità dello stato civile possono essere eseguite 
 
 # Capitolo 13: Disposizioni finali
 
-###### Art. 92[^313] Uso dei mezzi informatici attuali
+###### Art. 92[^315] Uso dei mezzi informatici attuali
 
 Dopo l’introduzione del sistema di documentazione Infostar, non devono più essere compiute documentazioni con altri mezzi informatici. L’UFSC disciplina la transizione.
 
-###### Art. 92a[^314] Accesso ai registri dello stato civile cartacei
+###### Art. 92a[^316] Accesso ai registri dello stato civile cartacei
 
 <sup>1</sup>
 
 L’ufficio dello stato civile competente in virtù del diritto cantonale deve poter accedere agli originali dei registri dello stato civile tenuti nel suo circondario almeno per i periodi seguenti:
 
-- a.[^315] registro delle nascite, per 110 anni;
-- b.[^316] registro dei matrimoni, per 80 anni;
-- c.[^317] registro delle morti, per 50 anni;
+- a.[^317] registro delle nascite, per 110 anni;
+- b.[^318] registro dei matrimoni, per 80 anni;
+- c.[^319] registro delle morti, per 50 anni;
 - d. registro delle famiglie e registro dei riconoscimenti, a partire dalla loro introduzione.
 
-<sup>1bis</sup> L’UFSC deve poter accedere agli originali dei registri dello stato civile tenuti dalle rappresentanze svizzere all’estero a cui il DFGP ha affidato funzioni di stato civile per i periodi di cui al capoverso 1.[^318]
+<sup>1bis</sup> L’UFSC deve poter accedere agli originali dei registri dello stato civile tenuti dalle rappresentanze svizzere all’estero a cui il DFGP ha affidato funzioni di stato civile per i periodi di cui al capoverso 1.[^320]
 
 <sup>2</sup> Gli originali possono essere sostituiti da supporti elettronici di dati oppure da copie leggibili su microfilm.
 
 <sup>3</sup> Se è possibile divulgare i dati accedendo a un supporto elettronico, le indicazioni secondo l’articolo 93 capoverso 1 e le modifiche secondo l’articolo 98 vanno aggiornate soltanto nella versione elettronica dei registri.
 
-###### Art. 92b[^319] Divulgazione dei dati tratti dai registri dello stato civile cartacei
+###### Art. 92b[^321] Divulgazione dei dati tratti dai registri dello stato civile cartacei
 
-<sup>1</sup> I dati dello stato civile tratti dai registri dello stato civile cartacei e dai documenti giustificativi sono divulgati nella forma prevista negli articoli 47−47*b.*[^320]
+<sup>1</sup> I dati dello stato civile tratti dai registri dello stato civile cartacei e dai documenti giustificativi sono divulgati nella forma prevista negli articoli 47−47*b.*[^322]
 
-<sup>1bis</sup> I dati tratti dai registri menzionati nell’articolo 92*a* capoverso 1<sup>bis</sup> sono divulgati dall’UFSC nella forma prevista dagli articoli 47−47*b.*[^321]
+<sup>1bis</sup> I dati tratti dai registri menzionati nell’articolo 92*a* capoverso 1<sup>bis</sup> sono divulgati dall’UFSC nella forma prevista dagli articoli 47−47*b.*[^323]
 
 <sup>2</sup> Prima della firma i documenti dello stato civile allestiti in base ai dati registrati su un supporto elettronico vanno verificati per accertarne la conformità con i dati figuranti nei registri cartacei. Sono fatte salve le indicazioni e le modifiche menzionate nell’articolo 92*a* capoverso 3.
 
@@ -1607,11 +1607,11 @@ L’ufficio dello stato civile competente in virtù del diritto cantonale deve p
 
 <sup>4</sup> Gli interessati possono consultare i propri dati personali nei registri cartacei e nei documenti giustificativi, se la divulgazione non è manifestamente esigibile in un’altra forma.
 
-###### Art. 92c[^322] Salvaguardia dei registri cartacei
+###### Art. 92c[^324] Salvaguardia dei registri cartacei
 
-<sup>1</sup> Al più tardi entro il 31 dicembre 2020, i Cantoni provvedono alla salvaguardia definitiva sotto forma di copie leggibili su microfilm dei dati attestati nei registri delle famiglie a partire dal 1° gennaio 1929.[^323]
+<sup>1</sup> Al più tardi entro il 31 dicembre 2020, i Cantoni provvedono alla salvaguardia definitiva sotto forma di copie leggibili su microfilm dei dati attestati nei registri delle famiglie a partire dal 1° gennaio 1929.[^325]
 
-<sup>1bis</sup> I Cantoni possono sostituire i microfilm con tecniche digitali di archiviazione. In tale caso garantiscono la leggibilità a lungo termine dei dati digitalizzati fino alla loro consegna agli archivi cantonali.[^324]
+<sup>1bis</sup> I Cantoni possono sostituire i microfilm con tecniche digitali di archiviazione. In tale caso garantiscono la leggibilità a lungo termine dei dati digitalizzati fino alla loro consegna agli archivi cantonali.[^326]
 
 <sup>2</sup> Essi si accertano che i registri dello stato civile non più in possesso degli uffici dello stato civile siano conservati in un luogo adeguato e che non sia possibile accedere ai dati, modificarli o distruggerli senza autorizzazione, né trafugarli.
 
@@ -1619,36 +1619,36 @@ L’ufficio dello stato civile competente in virtù del diritto cantonale deve p
 
 ###### Art. 93 Rilevamento retroattivo dei dati dello stato civile
 
-<sup>1</sup> I dati dello stato civile tratti dal registro delle famiglie sono trasferiti nella banca dati centrale Infostar.[^325]
+<sup>1</sup> I dati dello stato civile tratti dal registro delle famiglie sono trasferiti nella banca dati centrale Infostar.[^327]
 
 <sup>2</sup> L’UFSC emana le istruzioni necessarie.
 
-###### Art. 94[^326]
+###### Art. 94[^328]
 
-###### Art. 95 Attestato professionale federale[^327]
+###### Art. 95 Attestato professionale federale[^329]
 
-<sup>1</sup> Gli ufficiali dello stato civile nominati o eletti prima dell’entrata in vigore della presente ordinanza devono conseguire l’attestato professionale (art. 4 cpv. 3 lett. c) soltanto se hanno assunto il loro incarico dopo il 30 giugno 2001.[^328]
+<sup>1</sup> Gli ufficiali dello stato civile nominati o eletti prima dell’entrata in vigore della presente ordinanza devono conseguire l’attestato professionale (art. 4 cpv. 3 lett. c) soltanto se hanno assunto il loro incarico dopo il 30 giugno 2001.[^330]
 
 <sup>2</sup> Il termine per conseguire l’attestato è di tre anni a partire dall’entrata in vigore della presente ordinanza.
 
 <sup>3</sup> In casi eccezionali motivati l’autorità di vigilanza può prorogare il termine di cui al capoverso 2 se è garantita un’esecuzione tecnicamente corretta dei compiti.
 
-###### Art. 96 Celebrazione del matrimonio da parte di membri di un esecutivo comunale [^329]
+###### Art. 96 Celebrazione del matrimonio da parte di membri di un esecutivo comunale [^331]
 
 <sup>1</sup>
 
-Il diritto cantonale può prevedere che determinati membri di un esecutivo comunale siano nominati ufficiali dello stato civile straordinari con l’esclusiva competenza di celebrare matrimoni e ricevere le dichiarazioni di conversione dell’unione domestica registrata in matrimonio, se:[^330]
+Il diritto cantonale può prevedere che determinati membri di un esecutivo comunale siano nominati ufficiali dello stato civile straordinari con l’esclusiva competenza di celebrare matrimoni e ricevere le dichiarazioni di conversione dell’unione domestica registrata in matrimonio, se:[^332]
 
 - a. la celebrazione del matrimonio da parte di queste persone corrisponde a una tradizione che è profondamente radicata nella popolazione; e
 - b. la formazione e il perfezionamento sono garantiti.
 
-<sup>1bis</sup> ...[^331]
+<sup>1bis</sup> ...[^333]
 
-<sup>2</sup> L’autorità di vigilanza fa rapporto all’UFSC in merito alle persone nominate nel quadro del suo pertinente obbligo (art. 85 cpv. 2).[^332]
+<sup>2</sup> L’autorità di vigilanza fa rapporto all’UFSC in merito alle persone nominate nel quadro del suo pertinente obbligo (art. 85 cpv. 2).[^334]
 
-###### Art. 97[^333]
+###### Art. 97[^335]
 
-###### Art. 98[^334] Annotazioni a margine e radiazioni
+###### Art. 98[^336] Annotazioni a margine e radiazioni
 
 <sup>1</sup>
 
@@ -1660,7 +1660,7 @@ Nel registro delle nascite vanno iscritte d’ufficio le seguenti annotazioni a 
 - d. il matrimonio successivo dei genitori;
 - e. l’annullamento del rapporto di filiazione con il marito della madre;
 - f. il cambiamento del cognome;
-- f<sup>bis</sup>.[^335] adeguamenti della grafia dei nomi in seguito alle richieste secondo l’articolo 99*f*;
+- f<sup>bis</sup>.[^337] adeguamenti della grafia dei nomi in seguito alle richieste secondo l’articolo 99*f*;
 - g. il cambiamento del nome;
 - h. il cambiamento di sesso.
 
@@ -1691,7 +1691,7 @@ Vanno radiate dal registro delle famiglie le iscrizioni concernenti:
 
 <sup>6</sup> L’ufficio dello stato civile competente per la documentazione comunica i fatti di stato civile menzionati nei capoversi 1–4 all’ufficio dello stato civile competente per aggiornare i registri dello stato civile cartacei.
 
-<sup>7</sup> I registri dello stato civile considerati archivi (art. 6*a* cpv. 3) non sono aggiornati.[^336]
+<sup>7</sup> I registri dello stato civile considerati archivi (art. 6*a* cpv. 3) non sono aggiornati.[^338]
 
 ###### Art. 99 Abrogazione e modifica del diritto vigente
 
@@ -1699,32 +1699,32 @@ Vanno radiate dal registro delle famiglie le iscrizioni concernenti:
 
 I seguenti atti sono abrogati:
 
-- 1. ordinanza del 22 dicembre 1980[^337] concernente l’atto d’origine;
-- 2. ordinanza del 1° giugno 1953[^338] sullo stato civile eccettuati gli articoli 130–132 (art. 100 cpv. 3). Gli articoli 130–132 dell’ordinanza del 1° giugno 1953 sullo stato civile sono abrogati con la messa in vigore degli articoli 22 e 43 capoversi 1–3 della nuova ordinanza del 28 aprile 2004 sullo stato civile da parte del DFGP (art. 100 cpv. 3).
+- 1. ordinanza del 22 dicembre 1980[^339] concernente l’atto d’origine;
+- 2. ordinanza del 1° giugno 1953[^340] sullo stato civile eccettuati gli articoli 130–132 (art. 100 cpv. 3). Gli articoli 130–132 dell’ordinanza del 1° giugno 1953 sullo stato civile sono abrogati con la messa in vigore degli articoli 22 e 43 capoversi 1–3 della nuova ordinanza del 28 aprile 2004 sullo stato civile da parte del DFGP (art. 100 cpv. 3).
 
-<sup>2</sup> ...[^339]
+<sup>2</sup> ...[^341]
 
-###### Art. 99a[^340] Disposizioni transitorie concernenti la modifica <br>del 21 novembre 2007
+###### Art. 99a[^342] Disposizioni transitorie concernenti la modifica <br>del 21 novembre 2007
 
 <sup>1</sup> Al momento della prima attribuzione completa e della comunicazione del numero AVS (art. 8*a*), le persone rilevate nel registro dello stato civile sono annunciate all’UCC.
 
 <sup>2</sup> Dopo tale annuncio, ogni persona i cui dati sono trasferiti ai sensi dell’articolo 93 capoverso 1 o 2 è annunciata all’UCC.
 
-<sup>3</sup> La procedura concernente l’attribuzione, la verifica e la divulgazione del numero AVS è retta dagli articoli 133<sup>bis</sup> e 134<sup>quater</sup> dell’ordinanza del 31 ottobre 1947[^341] sull’assicurazione per la vecchiaia e per i superstiti.
+<sup>3</sup> La procedura concernente l’attribuzione, la verifica e la divulgazione del numero AVS è retta dagli articoli 133<sup>bis</sup> e 134<sup>quater</sup> dell’ordinanza del 31 ottobre 1947[^343] sull’assicurazione per la vecchiaia e per i superstiti.
 
-###### Art. 99b[^342] Disposizione transitoria relativa alla modifica del 7 novembre 2012
+###### Art. 99b[^344] Disposizione transitoria relativa alla modifica del 7 novembre 2012
 
 Se l’amministrazione comunale del luogo di domicilio o di soggiorno della persona interessata non soddisfa le condizioni per l’invio dei dati secondo l’articolo 49 capoverso 3, i dati sono comunicati in forma cartacea fino al 31 dicembre 2014.
 
-###### Art. 99c[^343]
+###### Art. 99c[^345]
 
-###### Art. 99d[^344] Disposizione transitoria della modifica del 31 ottobre 2018
+###### Art. 99d[^346] Disposizione transitoria della modifica del 31 ottobre 2018
 
 Entro cinque anni dall’entrata in vigore della modifica, la persona che ha messo al mondo un infante privo di vita o che si dichiara per scritto procreatore può comunicare all’ufficio dello stato civile la venuta al mondo di un infante privo di vita avvenuta prima dell’entrata in vigore della modifica e farsi rilasciare una conferma.
 
-###### Art. 99e[^345]
+###### Art. 99e[^347]
 
-###### Art. 99f[^346] Disposizioni transitorie della modifica del 26 giugno 2024
+###### Art. 99f[^348] Disposizioni transitorie della modifica del 26 giugno 2024
 
 <sup>1</sup> Una persona i cui dati sono stati iscritti nel registro dello stato civile prima dell’entrata in vigore della presente modifica può chiedere a ogni ufficio dello stato civile in Svizzera e alla rappresentanza svizzera competente all’estero che i propri nomi siano scritto con il set di caratteri di cui all’articolo 80 della presente modifica.
 
@@ -1747,7 +1747,7 @@ La domanda può essere presentata:
 
 <sup>2</sup> L’articolo 9 capoverso 2 entra in vigore il 1° gennaio 2005.
 
-<sup>3</sup> Il DFGP stabilisce la data dell’entrata in vigore degli articoli 22 e 43 <br>capoversi 1–3.[^347]
+<sup>3</sup> Il DFGP stabilisce la data dell’entrata in vigore degli articoli 22 e 43 <br>capoversi 1–3.[^349]
 
 Allegato
 
@@ -1774,7 +1774,7 @@ Diritti d’accesso
 | 1.1 | Numeri del sistema | R | R | R | R |
 | 1.2 | Tipo di iscrizione | D | RE | R | R |
 | 1.3 | Stato dell’iscrizione | D | RE | R | R |
-| 1.4 | Elenchi (Comuni, circondari dello stato civile, Stati, indirizzi) | R[^348] | R[^349] | R[^350] | D |
+| 1.4 | Elenchi (Comuni, circondari dello stato civile, Stati, indirizzi) | R[^350] | R[^351] | R[^352] | D |
 | 2. | Numero d’identificazione personale | R | R | R | R |
 | 3. | Nomi |  |  |  |  |
 | 3.1 | Cognome | D | RE | R | R |
@@ -1864,314 +1864,316 @@ Diritti d’accesso
 [^37]: Nuovo testo giusta la cifra I dell’O del 26 giu. 2024, in vigore dall’11 nov. 2024 (RU 2024 335).
 [^38]: Introdotto dall’all. n. 2 dell’O del 21 nov. 2007 sull’armonizzazione dei registri (RU 2007 6719). Nuovo testo giusta la cifra I dell’O del 26 giu. 2024, in vigore dall’11 nov. 2024 (RU 2024 335).
 [^39]: RS 831.10
-[^40]: RS 431.012.1
-[^41]: Nuovo testo giusta la cifra I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4309).
+[^40]: Nuovo testo giusta l’all. 3 n. 2 dell’O del 30 apr. 2025 sulla statistica federale, in vigore dal 1° giu. 2025 (RU 2025 318).
+[^41]: RS 431.011
 [^42]: Nuovo testo giusta la cifra I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4309).
-[^43]: Introdotto dalla cifra I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4309).
+[^43]: Nuovo testo giusta la cifra I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4309).
 [^44]: Introdotto dalla cifra I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4309).
-[^45]: Disponibile gratuitamente sul sito www.ufsc.admin.ch
-[^46]: Introdotto dalla cifra I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4309).
-[^47]: Nuovo testo giusta la cifra I dell’O del 27 ott. 2021, in vigore dal 1° gen. 2022 (RU 2021 666).
-[^48]: RS 291
-[^49]: Nuovo testo giusta la cifra I dell’O del 27 ott. 2021, in vigore dal 1° gen. 2022 (RU 2021 666).
+[^45]: Introdotto dalla cifra I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4309).
+[^46]: Disponibile gratuitamente sul sito www.bj.admin.ch > Società > Stato civile > Formulari.
+[^47]: Introdotto dalla cifra I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4309).
+[^48]: Nuovo testo giusta la cifra I dell’O del 27 ott. 2021, in vigore dal 1° gen. 2022 (RU 2021 666).
+[^49]: RS 291
 [^50]: Nuovo testo giusta la cifra I dell’O del 27 ott. 2021, in vigore dal 1° gen. 2022 (RU 2021 666).
-[^51]: Introdotto dalla cifra I dell’O del 14 mag. 2014, in vigore dal 1° lug. 2014 (RU 2014 1327).
+[^51]: Nuovo testo giusta la cifra I dell’O del 27 ott. 2021, in vigore dal 1° gen. 2022 (RU 2021 666).
 [^52]: Introdotto dalla cifra I dell’O del 14 mag. 2014, in vigore dal 1° lug. 2014 (RU 2014 1327).
-[^53]: La correzione del 1° lug. 2014 concerne soltanto il testo francese (RU 2014 2049).
-[^54]: RS 831.101
-[^55]: Entrata in vigore il 1° gen. 2015.
-[^56]: Nuovo testo giusta la cifra I dell’O del 7 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6463).
-[^57]: Nuovo testo giusta la cifra I dell’O del 30 mar. 2022, in vigore dal 1° lug. 2022 (RU 2022 243).
+[^53]: Introdotto dalla cifra I dell’O del 14 mag. 2014, in vigore dal 1° lug. 2014 (RU 2014 1327).
+[^54]: La correzione del 1° lug. 2014 concerne soltanto il testo francese (RU 2014 2049).
+[^55]: RS 831.101
+[^56]: Entrata in vigore il 1° gen. 2015.
+[^57]: Nuovo testo giusta la cifra I dell’O del 7 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6463).
 [^58]: Nuovo testo giusta la cifra I dell’O del 30 mar. 2022, in vigore dal 1° lug. 2022 (RU 2022 243).
 [^59]: Nuovo testo giusta la cifra I dell’O del 30 mar. 2022, in vigore dal 1° lug. 2022 (RU 2022 243).
-[^60]: Introdotto dalla cifra I dell’O del 7 nov. 2012 (RU 2012 6463). Abrogato dalla cifra I dell’O del 30 mar. 2022, con effetto dal 1° lug. 2022 (RU 2022 243).
-[^61]: Nuovo testo giusta la cifra I dell’O del 7 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6463).
-[^62]: Introdotto dalla cifra I dell’O del 7 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6463).
-[^63]: Nuovo testo giusta la cifra I dell’O del 27 ott. 2021, in vigore dal 1° gen. 2022 (RU 2021 666).
-[^64]: RS 291
-[^65]: Nuovo testo giusta la cifra I dell’O del 30 mar. 2022, in vigore dal 1° lug. 2022 (RU 2022 243).
-[^66]: Introdotto dalla cifra I dell’O del 27 ott. 2021, in vigore dal 1° gen. 2022 (RU 2021 666).
+[^60]: Nuovo testo giusta la cifra I dell’O del 30 mar. 2022, in vigore dal 1° lug. 2022 (RU 2022 243).
+[^61]: Introdotto dalla cifra I dell’O del 7 nov. 2012 (RU 2012 6463). Abrogato dalla cifra I dell’O del 30 mar. 2022, con effetto dal 1° lug. 2022 (RU 2022 243).
+[^62]: Nuovo testo giusta la cifra I dell’O del 7 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6463).
+[^63]: Introdotto dalla cifra I dell’O del 7 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6463).
+[^64]: Nuovo testo giusta la cifra I dell’O del 27 ott. 2021, in vigore dal 1° gen. 2022 (RU 2021 666).
+[^65]: RS 291
+[^66]: Nuovo testo giusta la cifra I dell’O del 30 mar. 2022, in vigore dal 1° lug. 2022 (RU 2022 243).
 [^67]: Introdotto dalla cifra I dell’O del 27 ott. 2021, in vigore dal 1° gen. 2022 (RU 2021 666).
-[^68]: Introdotto dalla cifra I dell’O del 7 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6463).
-[^69]: Introdotto dalla cifra I dell’O del 7 nov. 2012 (RU 2012 6463). Nuovo testo giusta la cifra I dell’O del 27 ott. 2021, in vigore dal 1° gen. 2022 (RU 2021 666).
-[^70]: Correzione del 18 nov. 2024 (RU 2024 651).
-[^71]: Nuovo testo giusta la cifra I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
-[^72]: Per. introdotto dalla cifra I dell’O del 26 ott. 2016, in vigore dal 1° lug. 2017 (RU 2016 3925).
-[^73]: Introdotto dalla cifra I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
-[^74]: Nuovo testo giusta la cifra I dell’O del 27 ott. 2021, in vigore dal 1° gen. 2022 (RU 2021 666).
-[^75]: Introdotto dalla cifra I dell’O del 7 nov. 2012 (RU 2012 6463). Abrogato dalla cifra I dell’O del 27 ott. 2021, con effetto dal 1° gen. 2022 (RU 2021 666).
-[^76]: Nuovo testo giusta la cifra I dell’O del 26 giu. 2024, in vigore dall’11 nov. 2024 (RU 2024 335).
-[^77]: Introdotto dalla cifra I dell’O del 26 giu. 2024, in vigore dall’11 nov. 2024 (RU 2024 335).
-[^78]: Introdotto dalla cifra I dell’O del 26 ott. 2016, in vigore dal 1° lug. 2017 (RU 2016 3925).
-[^79]: RS 312.2
-[^80]: RS 312.0
-[^81]: RS 322.1
-[^82]: RS 120
-[^83]: RS 121
-[^84]: RS 121.1
-[^85]: Nuovo testo giusta la cifra I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4309).
+[^68]: Introdotto dalla cifra I dell’O del 27 ott. 2021, in vigore dal 1° gen. 2022 (RU 2021 666).
+[^69]: Introdotto dalla cifra I dell’O del 7 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6463).
+[^70]: Introdotto dalla cifra I dell’O del 7 nov. 2012 (RU 2012 6463). Nuovo testo giusta la cifra I dell’O del 27 ott. 2021, in vigore dal 1° gen. 2022 (RU 2021 666).
+[^71]: Correzione del 18 nov. 2024 (RU 2024 651).
+[^72]: Nuovo testo giusta la cifra I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
+[^73]: Per. introdotto dalla cifra I dell’O del 26 ott. 2016, in vigore dal 1° lug. 2017 (RU 2016 3925).
+[^74]: Introdotto dalla cifra I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
+[^75]: Nuovo testo giusta la cifra I dell’O del 27 ott. 2021, in vigore dal 1° gen. 2022 (RU 2021 666).
+[^76]: Introdotto dalla cifra I dell’O del 7 nov. 2012 (RU 2012 6463). Abrogato dalla cifra I dell’O del 27 ott. 2021, con effetto dal 1° gen. 2022 (RU 2021 666).
+[^77]: Nuovo testo giusta la cifra I dell’O del 26 giu. 2024, in vigore dall’11 nov. 2024 (RU 2024 335).
+[^78]: Introdotto dalla cifra I dell’O del 26 giu. 2024, in vigore dall’11 nov. 2024 (RU 2024 335).
+[^79]: Introdotto dalla cifra I dell’O del 26 ott. 2016, in vigore dal 1° lug. 2017 (RU 2016 3925).
+[^80]: RS 312.2
+[^81]: RS 312.0
+[^82]: RS 322.1
+[^83]: RS 120
+[^84]: RS 121
+[^85]: RS 121.1
 [^86]: Nuovo testo giusta la cifra I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4309).
 [^87]: Nuovo testo giusta la cifra I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4309).
-[^88]: Nuovo testo giusta la cifra I dell’O del 28 giu. 2006, in vigore dal 1° gen. 2007 (RU 2006 2923).
-[^89]: Espr. stralciata giusta la cifra I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4309). Di detta mod. é tenuto conto unicamente nelle disp. menzionate nella RU.
-[^90]: Abrogato dalla cifra I dell’O del 28 giu. 2006, con effetto dal 1° gen. 2007 (RU 2006 2923).
-[^91]: Nuovo testo giusta la cifra I dell’O del 28 giu. 2006, in vigore dal 1° gen. 2007 (RU 2006 2923).
-[^92]: Nuovo testo giusta la cifra I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
-[^93]: Nuovo testo giusta la cifra I dell’O del 27 mar. 2013, in vigore dal 1° lug. 2013 (RU 2013 1045).
-[^94]: Introdotto dalla cifra I dell’O del 27 mar. 2013, in vigore dal 1° lug. 2013 (RU 2013 1045).
-[^95]: Introdotto dalla cifra I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
-[^96]: RS 311.0
-[^97]: Nuovo testo giusta la cifra I dell’O del 28 giu. 2006, in vigore dal 1° gen. 2007 (RU 2006 2923).
-[^98]: Nuovo testo giusta la cifra I dell’O del 7 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6463).
-[^99]: Introdotta dalla cifra I dell’O del 14 mag. 2014, in vigore dal 1° lug. 2014 (RU 2014 1327).
-[^100]: Nuovo testo giusta la cifra I dell’O del 30 mar. 2022, in vigore dal 1° lug. 2022 (RU 2022 243).
-[^101]: Abrogata dalla cifra I dell’O del 30 mar. 2022, con effetto dal 1° lug. 2022 (RU 2022 243).
-[^102]: Nuovo testo giusta la cifra I dell’O del 27 ott. 2021, in vigore dal 1° gen. 2022 (RU 2021 666).
-[^103]: Introdotta dalla cifra I dell’O del 27 ott. 2021, in vigore dal 1° gen. 2022 (RU 2021 666).
-[^104]: Nuovo testo giusta la cifra I dell’O del 14 mag. 2014, in vigore dal 1° lug. 2014 (RU 2014 1327).
-[^105]: Nuovo testo giusta la cifra I dell’O del 27 mar. 2013, in vigore dal 1° lug. 2013 (RU 2013 1045).
-[^106]: Nuovo testo giusta la cifra I dell’O del 30 mar. 2022, in vigore dal 1° lug. 2022 (RU 2022 243).
-[^107]: Abrogata dalla cifra I dell’O del 30 mar. 2022, con effetto dal 1° lug. 2022 (RU 2022 243).
-[^108]: Introdotto dalla cifra I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
-[^109]: Nuovo testo giusta la cifra I dell’O del 28 giu. 2006, in vigore dal 1° gen. 2007 (RU 2006 2923).
-[^110]: Introdotto dalla cifra I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
-[^111]: Nuovo testo giusta la cifra I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
-[^112]: Introdotto dalla cifra I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
+[^88]: Nuovo testo giusta la cifra I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4309).
+[^89]: Nuovo testo giusta la cifra I dell’O del 28 giu. 2006, in vigore dal 1° gen. 2007 (RU 2006 2923).
+[^90]: Espr. stralciata giusta la cifra I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4309). Di detta mod. é tenuto conto unicamente nelle disp. menzionate nella RU.
+[^91]: Abrogato dalla cifra I dell’O del 28 giu. 2006, con effetto dal 1° gen. 2007 (RU 2006 2923).
+[^92]: Nuovo testo giusta la cifra I dell’O del 28 giu. 2006, in vigore dal 1° gen. 2007 (RU 2006 2923).
+[^93]: Nuovo testo giusta la cifra I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
+[^94]: Nuovo testo giusta la cifra I dell’O del 27 mar. 2013, in vigore dal 1° lug. 2013 (RU 2013 1045).
+[^95]: Introdotto dalla cifra I dell’O del 27 mar. 2013, in vigore dal 1° lug. 2013 (RU 2013 1045).
+[^96]: Introdotto dalla cifra I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
+[^97]: RS 311.0
+[^98]: Nuovo testo giusta la cifra I dell’O del 28 giu. 2006, in vigore dal 1° gen. 2007 (RU 2006 2923).
+[^99]: Nuovo testo giusta la cifra I dell’O del 7 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6463).
+[^100]: Introdotta dalla cifra I dell’O del 14 mag. 2014, in vigore dal 1° lug. 2014 (RU 2014 1327).
+[^101]: Nuovo testo giusta la cifra I dell’O del 30 mar. 2022, in vigore dal 1° lug. 2022 (RU 2022 243).
+[^102]: Abrogata dalla cifra I dell’O del 30 mar. 2022, con effetto dal 1° lug. 2022 (RU 2022 243).
+[^103]: Nuovo testo giusta la cifra I dell’O del 27 ott. 2021, in vigore dal 1° gen. 2022 (RU 2021 666).
+[^104]: Introdotta dalla cifra I dell’O del 27 ott. 2021, in vigore dal 1° gen. 2022 (RU 2021 666).
+[^105]: Nuovo testo giusta la cifra I dell’O del 14 mag. 2014, in vigore dal 1° lug. 2014 (RU 2014 1327).
+[^106]: Nuovo testo giusta la cifra I dell’O del 27 mar. 2013, in vigore dal 1° lug. 2013 (RU 2013 1045).
+[^107]: Nuovo testo giusta la cifra I dell’O del 30 mar. 2022, in vigore dal 1° lug. 2022 (RU 2022 243).
+[^108]: Abrogata dalla cifra I dell’O del 30 mar. 2022, con effetto dal 1° lug. 2022 (RU 2022 243).
+[^109]: Introdotto dalla cifra I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
+[^110]: Nuovo testo giusta la cifra I dell’O del 28 giu. 2006, in vigore dal 1° gen. 2007 (RU 2006 2923).
+[^111]: Introdotto dalla cifra I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
+[^112]: Nuovo testo giusta la cifra I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
 [^113]: Introdotto dalla cifra I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
-[^114]: RS 748.225.1
-[^115]: RS 747.30
-[^116]: Nuovo testo giusta la cifra I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
-[^117]: Nuovo testo giusta la cifra I dell’O del 7 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6463).
-[^118]: Nuovo testo giusta la cifra I dell’O del 30 mar. 2022, in vigore dal 1° lug. 2022 (RU 2022 243).
+[^114]: Introdotto dalla cifra I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
+[^115]: RS 748.225.1
+[^116]: RS 747.30
+[^117]: Nuovo testo giusta la cifra I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
+[^118]: Nuovo testo giusta la cifra I dell’O del 7 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6463).
 [^119]: Nuovo testo giusta la cifra I dell’O del 30 mar. 2022, in vigore dal 1° lug. 2022 (RU 2022 243).
-[^120]: Nuovo testo giusta la cifra I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
-[^121]: RS 291
-[^122]: RS 142.201
-[^123]: Nuovo testo giusta la cifra I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4309).
-[^124]: Introdotto dalla cifra I dell’O del 27 mar. 2013, in vigore dal 1° lug. 2013 (RU 2013 1045).
-[^125]: Introdotto dalla cifra I dell’O del 7 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6463).
-[^126]: Nuovo testo giusta la cifra I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
-[^127]: Nuovo testo giusta la cifra I dell’O del 7 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6463).
-[^128]: Nuovo testo giusta la cifra I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
-[^129]: La lista della denominazione degli Stati è consultabile sul sito www.bk.admin.ch > Sostegno al Governo > Lingue > Terminologia > Elenco degli Stati.
-[^130]: Introdotto dalla cifra I dell’O del 26 giu. 2024, in vigore dall’11 nov. 2024 (RU 2024 335).
-[^131]: La lista Codici degli Stati e dei territori utilizzata nelle statistiche della Confederazione è consultabile sul sito www.bfs.admin.ch > Basi statistiche e rilevazioni > Stati e territori.
-[^132]: Introdotto dalla cifra I dell’O del 26 giu. 2024, in vigore dall’11 nov. 2024 (RU 2024 335).
-[^133]: Abrogato dalla cifra I dell’O del 26 giu. 2024, con effetto dall’11 nov. 2024 (RU 2024 335).
-[^134]: Nuovo testo giusta la cifra I dell’O del 26 giu. 2024, in vigore dall’11 nov. 2024 (RU 2024 335).
-[^135]: Nuovo testo giusta la cifra I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
-[^136]: Nuovo testo giusta la cifra I dell’O del 26 giu. 2024, in vigore dall’11 nov. 2024 (RU 2024 335).
+[^120]: Nuovo testo giusta la cifra I dell’O del 30 mar. 2022, in vigore dal 1° lug. 2022 (RU 2022 243).
+[^121]: Nuovo testo giusta la cifra I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
+[^122]: RS 291
+[^123]: RS 142.201
+[^124]: Nuovo testo giusta la cifra I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4309).
+[^125]: Introdotto dalla cifra I dell’O del 27 mar. 2013, in vigore dal 1° lug. 2013 (RU 2013 1045).
+[^126]: Introdotto dalla cifra I dell’O del 7 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6463).
+[^127]: Nuovo testo giusta la cifra I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
+[^128]: Nuovo testo giusta la cifra I dell’O del 7 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6463).
+[^129]: Nuovo testo giusta la cifra I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
+[^130]: La lista della denominazione degli Stati è consultabile sul sito www.bk.admin.ch > Sostegno al Governo > Lingue > Terminologia > Elenco degli Stati.
+[^131]: Introdotto dalla cifra I dell’O del 26 giu. 2024, in vigore dall’11 nov. 2024 (RU 2024 335).
+[^132]: La lista Codici degli Stati e dei territori utilizzata nelle statistiche della Confederazione è consultabile sul sito www.bfs.admin.ch > Basi statistiche e rilevazioni > Stati e territori.
+[^133]: Introdotto dalla cifra I dell’O del 26 giu. 2024, in vigore dall’11 nov. 2024 (RU 2024 335).
+[^134]: Abrogato dalla cifra I dell’O del 26 giu. 2024, con effetto dall’11 nov. 2024 (RU 2024 335).
+[^135]: Nuovo testo giusta la cifra I dell’O del 26 giu. 2024, in vigore dall’11 nov. 2024 (RU 2024 335).
+[^136]: Nuovo testo giusta la cifra I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
 [^137]: Nuovo testo giusta la cifra I dell’O del 26 giu. 2024, in vigore dall’11 nov. 2024 (RU 2024 335).
-[^138]: Abrogato dalla cifra I dell’O del 4 giu. 2010, con effetto dal 1° gen. 2011 (RU 2010 3061).
-[^139]: Introdotto dalla cifra I dell’O del 26 giu. 2024, in vigore dall’11 nov. 2024 (RU 2024 335).
-[^140]: Nuovo testo giusta la cifra I dell’O del 26 giu. 2024, in vigore dall’11 nov. 2024 (RU 2024 335).
+[^138]: Nuovo testo giusta la cifra I dell’O del 26 giu. 2024, in vigore dall’11 nov. 2024 (RU 2024 335).
+[^139]: Abrogato dalla cifra I dell’O del 4 giu. 2010, con effetto dal 1° gen. 2011 (RU 2010 3061).
+[^140]: Introdotto dalla cifra I dell’O del 26 giu. 2024, in vigore dall’11 nov. 2024 (RU 2024 335).
 [^141]: Nuovo testo giusta la cifra I dell’O del 26 giu. 2024, in vigore dall’11 nov. 2024 (RU 2024 335).
-[^142]: RS 142.311
-[^143]: Nuovo testo giusta la cifra I dell’O del 26 giu. 2024, in vigore dall’11 nov. 2024 (RU 2024 335).
-[^144]: Introdotto dalla cifra I dell’O del 26 giu. 2024, in vigore dall’11 nov. 2024 (RU 2024 335).
-[^145]: Nuovo testo giusta la cifra I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
-[^146]: Nuovo testo giusta la cifra I dell’O del 26 ott. 2016, in vigore dal 1° lug. 2017 (RU 2016 3925).
-[^147]: Introdotta dalla cifra I dell’O del 26 ott. 2016, in vigore dal 1° lug. 2017 (RU 2016 3925).
-[^148]: Introdotto dalla cifra I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
-[^149]: Nuovo testo giusta la cifra I dell’O del 7 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6463).
-[^150]: Nuovo testo giusta la cifra I dell’O del 27 ott. 2021, in vigore dal 1° gen. 2022 (RU 2021 666).
-[^151]: Nuovo testo giusta la cifra I dell’O del 7 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6463).
-[^152]: Nuovo testo giusta la cifra I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
-[^153]: Nuovo testo giusta del per. giusta la cifra I dell’O del 27 ott. 2021, in vigore dal 1° gen. 2022 (RU 2021 666).
-[^154]: Introdotto dalla cifra I dell’O del 26 ott. 2016 (RU 2016 3925). Nuovo testo giusta la cifra I dell’O del 26 giu. 2024, in vigore dall’11 nov. 2024 (RU 2024 335).
-[^155]: RS 810.11
-[^156]: Introdotto dalla cifra I dell’O del 26 giu. 2024, in vigore dall’11 nov. 2024 (RU 2024 335).
-[^157]: Introdotto dalla cifra I dell’O del 27 ott. 2021, in vigore dal 1° gen. 2022 (RU 2021 666).
+[^142]: Nuovo testo giusta la cifra I dell’O del 26 giu. 2024, in vigore dall’11 nov. 2024 (RU 2024 335).
+[^143]: RS 142.311
+[^144]: Nuovo testo giusta la cifra I dell’O del 26 giu. 2024, in vigore dall’11 nov. 2024 (RU 2024 335).
+[^145]: Introdotto dalla cifra I dell’O del 26 giu. 2024, in vigore dall’11 nov. 2024 (RU 2024 335).
+[^146]: Nuovo testo giusta la cifra I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
+[^147]: Nuovo testo giusta la cifra I dell’O del 26 ott. 2016, in vigore dal 1° lug. 2017 (RU 2016 3925).
+[^148]: Introdotta dalla cifra I dell’O del 26 ott. 2016, in vigore dal 1° lug. 2017 (RU 2016 3925).
+[^149]: Introdotto dalla cifra I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
+[^150]: Nuovo testo giusta la cifra I dell’O del 7 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6463).
+[^151]: Nuovo testo giusta la cifra I dell’O del 27 ott. 2021, in vigore dal 1° gen. 2022 (RU 2021 666).
+[^152]: Nuovo testo giusta la cifra I dell’O del 7 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6463).
+[^153]: Nuovo testo giusta la cifra I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
+[^154]: Nuovo testo giusta del per. giusta la cifra I dell’O del 27 ott. 2021, in vigore dal 1° gen. 2022 (RU 2021 666).
+[^155]: Introdotto dalla cifra I dell’O del 26 ott. 2016 (RU 2016 3925). Nuovo testo giusta la cifra I dell’O del 26 giu. 2024, in vigore dall’11 nov. 2024 (RU 2024 335).
+[^156]: RS 810.11
+[^157]: Introdotto dalla cifra I dell’O del 26 giu. 2024, in vigore dall’11 nov. 2024 (RU 2024 335).
 [^158]: Introdotto dalla cifra I dell’O del 27 ott. 2021, in vigore dal 1° gen. 2022 (RU 2021 666).
-[^159]: Introdotto dalla cifra I dell’O del 26 giu. 2024, in vigore dall’11 nov. 2024 (RU 2024 335).
-[^160]: Introdotto dalla cifra I dell’O del 7 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6463).
-[^161]: Nuovo testo giusta la cifra I dell’O del 14 mag. 2014, in vigore dal 1° lug. 2014 (RU 2014 1327).
-[^162]: Introdotto dalla cifra I dell’O del 7 nov. 2012 (RU 2012 6463). Nuovo testo giusta la cifra I dell’O del 14 mag. 2014, in vigore dal 1° lug. 2014 (RU 2014 1327).
-[^163]: Introdotto dalla cifra I dell’O del 7 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6463).
-[^164]: Originario art. 37.
-[^165]: Nuovo testo giusta la cifra I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5625).
-[^166]: Nuovo testo giusta la cifra I dell’O del 7 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6463).
-[^167]: Nuovo testo giusta la cifra I dell’O del 28 giu. 2006, in vigore dal 1° gen. 2007 (RU 2006 2923).
-[^168]: Introdotta dalla cifra I dell’O del 28 giu. 2006, in vigore dal 1° gen. 2007 (RU 2006 2923).
+[^159]: Introdotto dalla cifra I dell’O del 27 ott. 2021, in vigore dal 1° gen. 2022 (RU 2021 666).
+[^160]: Introdotto dalla cifra I dell’O del 26 giu. 2024, in vigore dall’11 nov. 2024 (RU 2024 335).
+[^161]: Introdotto dalla cifra I dell’O del 7 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6463).
+[^162]: Nuovo testo giusta la cifra I dell’O del 14 mag. 2014, in vigore dal 1° lug. 2014 (RU 2014 1327).
+[^163]: Introdotto dalla cifra I dell’O del 7 nov. 2012 (RU 2012 6463). Nuovo testo giusta la cifra I dell’O del 14 mag. 2014, in vigore dal 1° lug. 2014 (RU 2014 1327).
+[^164]: Introdotto dalla cifra I dell’O del 7 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6463).
+[^165]: Originario art. 37.
+[^166]: Nuovo testo giusta la cifra I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5625).
+[^167]: Nuovo testo giusta la cifra I dell’O del 7 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6463).
+[^168]: Nuovo testo giusta la cifra I dell’O del 28 giu. 2006, in vigore dal 1° gen. 2007 (RU 2006 2923).
 [^169]: Introdotta dalla cifra I dell’O del 28 giu. 2006, in vigore dal 1° gen. 2007 (RU 2006 2923).
-[^170]: Nuovo testo giusta la cifra I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
-[^171]: Nuovo testo giusta la cifra I dell’O del 7 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6463).
+[^170]: Introdotta dalla cifra I dell’O del 28 giu. 2006, in vigore dal 1° gen. 2007 (RU 2006 2923).
+[^171]: Nuovo testo giusta la cifra I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
 [^172]: Nuovo testo giusta la cifra I dell’O del 7 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6463).
-[^173]: Introdotta dalla cifra I dell’O del 4 giu. 2010 (RU 2010 3061). Nuovo testo giusta l’all. cifra II n. 4 dell’O del 17 giu. 2016 sulla cittadinanza, in vigore dal 1° gen. 2018 (RU 2016 2577).
-[^174]: RS 141.0
-[^175]: Nuovo testo giusta la cifra I dell’O del 7 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6463).
-[^176]: Introdotta dalla cifra I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
-[^177]: Nuovo testo giusta la cifra I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
-[^178]: Nuovo testo giusta la cifra I dell’O del 7 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6463).
-[^179]: Nuovo testo giusta la cifra I dell’O del 28 giu. 2006, in vigore dal 1° gen. 2007 (RU 2006 2923).
-[^180]: Nuovo testo giusta la cifra I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
-[^181]: Introdotto dalla cifra I dell’O del 27 ott. 2021, in vigore dal 1° gen. 2022 (RU 2021 666).
-[^182]: Introdotto dalla cifra I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
-[^183]: Nuovo testo giusta la cifra I dell’O del 7 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6463).
-[^184]: Introdotto dalla cifra I dell’O del 26 giu. 2024, in vigore dall’11 nov. 2024 (RU 2024 335).
+[^173]: Nuovo testo giusta la cifra I dell’O del 7 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6463).
+[^174]: Introdotta dalla cifra I dell’O del 4 giu. 2010 (RU 2010 3061). Nuovo testo giusta l’all. cifra II n. 4 dell’O del 17 giu. 2016 sulla cittadinanza, in vigore dal 1° gen. 2018 (RU 2016 2577).
+[^175]: RS 141.0
+[^176]: Nuovo testo giusta la cifra I dell’O del 7 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6463).
+[^177]: Introdotta dalla cifra I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
+[^178]: Nuovo testo giusta la cifra I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
+[^179]: Nuovo testo giusta la cifra I dell’O del 7 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6463).
+[^180]: Nuovo testo giusta la cifra I dell’O del 28 giu. 2006, in vigore dal 1° gen. 2007 (RU 2006 2923).
+[^181]: Nuovo testo giusta la cifra I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
+[^182]: Introdotto dalla cifra I dell’O del 27 ott. 2021, in vigore dal 1° gen. 2022 (RU 2021 666).
+[^183]: Introdotto dalla cifra I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
+[^184]: Nuovo testo giusta la cifra I dell’O del 7 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6463).
 [^185]: Introdotto dalla cifra I dell’O del 26 giu. 2024, in vigore dall’11 nov. 2024 (RU 2024 335).
-[^186]: Abrogato dalla cifra I dell’O del 4 giu. 2010, con effetto dal 1° gen. 2011 (RU 2010 3061).
-[^187]: Nuovo testo giusta la cifra I dell’O del 26 giu. 2024, in vigore dall’11 nov. 2024 (RU 2024 335).
-[^188]: Nuovo testo giusta la cifra I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
-[^189]: Introdotto dalla cifra I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
-[^190]: Introdotta dalla cifra I dell’O del 26 giu. 2024, in vigore dall’11 nov. 2024 (RU 2024 335).
-[^191]: Introdotto dalla cifra I dell’O del 27 mar. 2013, in vigore dal 1° lug. 2013 (RU 2013 1045).
-[^192]: Introdotto dalla cifra I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
-[^193]: Nuovo testo giusta l’all. cifra II n. 2 dell’O dell’8 dic. 2017 sulla realizzazione di atti pubblici e autenticazioni in forma elettronica, in vigore dal 1° feb. 2018 (RU 2018 89).
-[^194]: Nuovo testo giusta l’all. n. 1 dell’O del 20 nov. 2024 (Digitalizzazione nell’ordinamento delle indennità di perdita di guadagno: fase d’introduzione del sistema d’informazione), in vigore dal 1° gen. 2025 (RU 2024 719).
-[^195]: Introdotto dall’all. cifra II n. 2 dell’O dell’8 dic. 2017 sulla realizzazione di atti pubblici e autenticazioni in forma elettronica, in vigore dal 1° feb. 2018 (RU 2018 89).
-[^196]: RS 211.435.1
-[^197]: Introdotto dall’all. cifra II n. 2 dell’O dell’8 dic. 2017 sulla realizzazione di atti pubblici e autenticazioni in forma elettronica, in vigore dal 1° feb. 2018 (RU 2018 89).
-[^198]: RS 943.033
-[^199]: Introdotto dalla cifra I dell’O del 27 ott. 2021, in vigore dal 1° gen. 2022 (RU 2021 666).
-[^200]: Originario avanti l’art. 49.
-[^201]: Introdotto dalla cifra I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
-[^202]: Nuovo testo giusta la cifra I dell’O del 7 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6463).
-[^203]: Nuovo testo giusta la cifra I dell’O del 26 ott. 2016, in vigore dal 1° lug. 2017 (RU 2016 3925).
+[^186]: Introdotto dalla cifra I dell’O del 26 giu. 2024, in vigore dall’11 nov. 2024 (RU 2024 335).
+[^187]: Abrogato dalla cifra I dell’O del 4 giu. 2010, con effetto dal 1° gen. 2011 (RU 2010 3061).
+[^188]: Nuovo testo giusta la cifra I dell’O del 26 giu. 2024, in vigore dall’11 nov. 2024 (RU 2024 335).
+[^189]: Nuovo testo giusta la cifra I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
+[^190]: Introdotto dalla cifra I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
+[^191]: Introdotta dalla cifra I dell’O del 26 giu. 2024, in vigore dall’11 nov. 2024 (RU 2024 335).
+[^192]: Introdotto dalla cifra I dell’O del 27 mar. 2013, in vigore dal 1° lug. 2013 (RU 2013 1045).
+[^193]: Introdotto dalla cifra I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
+[^194]: Nuovo testo giusta l’all. cifra II n. 2 dell’O dell’8 dic. 2017 sulla realizzazione di atti pubblici e autenticazioni in forma elettronica, in vigore dal 1° feb. 2018 (RU 2018 89).
+[^195]: Nuovo testo giusta l’all. n. 1 dell’O del 20 nov. 2024 (Digitalizzazione nell’ordinamento delle indennità di perdita di guadagno: fase d’introduzione del sistema d’informazione), in vigore dal 1° gen. 2025 (RU 2024 719).
+[^196]: Introdotto dall’all. cifra II n. 2 dell’O dell’8 dic. 2017 sulla realizzazione di atti pubblici e autenticazioni in forma elettronica, in vigore dal 1° feb. 2018 (RU 2018 89).
+[^197]: RS 211.435.1
+[^198]: Introdotto dall’all. cifra II n. 2 dell’O dell’8 dic. 2017 sulla realizzazione di atti pubblici e autenticazioni in forma elettronica, in vigore dal 1° feb. 2018 (RU 2018 89).
+[^199]: RS 943.033
+[^200]: Introdotto dalla cifra I dell’O del 27 ott. 2021, in vigore dal 1° gen. 2022 (RU 2021 666).
+[^201]: Originario avanti l’art. 49.
+[^202]: Introdotto dalla cifra I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
+[^203]: Nuovo testo giusta la cifra I dell’O del 7 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6463).
 [^204]: Nuovo testo giusta la cifra I dell’O del 26 ott. 2016, in vigore dal 1° lug. 2017 (RU 2016 3925).
-[^205]: Abrogata dalla cifra I dell’O del 26 giu. 2024, con effetto dall’11 nov. 2024 (RU 2024 335).
-[^206]: Nuova espressione giusta l’all. cifra II n. 8 dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 800). Di detta mod. è tenuto conto in tutto il testo.
-[^207]: Vedi anche l’art. 99b.
-[^208]: Introdotto dalla cifra I dell’O del 9 dic. 2005 (RU 2005 5679). Nuovo testo giusta la cifra I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
-[^209]: Nuovo testo giusta la cifra I dell’O del 7 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6463).
-[^210]: Nuovo testo giusta la cifra I dell’O del 27 ott. 2021, in vigore dal 1° gen. 2022 (RU 2021 666).
-[^211]: Nuovo testo giusta la cifra I dell’O del 26 giu. 2024, in vigore dall’11 nov. 2024 (RU 2024 335).
-[^212]: Introdotta dalla cifra I dell’O del 14 mag. 2014, in vigore dal 1° lug. 2014 (RU 2014 1327). Seconda parte del per. in vigore dal 1° gen. 2015 (RU 2014 1327).
-[^213]: Introdotta dalla cifra I dell’O del 26 giu. 2024, in vigore dall’11 nov. 2024 (RU 2024 335).
+[^205]: Nuovo testo giusta la cifra I dell’O del 26 ott. 2016, in vigore dal 1° lug. 2017 (RU 2016 3925).
+[^206]: Abrogata dalla cifra I dell’O del 26 giu. 2024, con effetto dall’11 nov. 2024 (RU 2024 335).
+[^207]: Nuova espressione giusta l’all. cifra II n. 8 dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 800). Di detta mod. è tenuto conto in tutto il testo.
+[^208]: Vedi anche l’art. 99b.
+[^209]: Introdotto dalla cifra I dell’O del 9 dic. 2005 (RU 2005 5679). Nuovo testo giusta la cifra I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
+[^210]: Nuovo testo giusta la cifra I dell’O del 7 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6463).
+[^211]: Nuovo testo giusta la cifra I dell’O del 27 ott. 2021, in vigore dal 1° gen. 2022 (RU 2021 666).
+[^212]: Nuovo testo giusta la cifra I dell’O del 26 giu. 2024, in vigore dall’11 nov. 2024 (RU 2024 335).
+[^213]: Introdotta dalla cifra I dell’O del 14 mag. 2014, in vigore dal 1° lug. 2014 (RU 2014 1327). Seconda parte del per. in vigore dal 1° gen. 2015 (RU 2014 1327).
 [^214]: Introdotta dalla cifra I dell’O del 26 giu. 2024, in vigore dall’11 nov. 2024 (RU 2024 335).
-[^215]: Introdotta dalla cifra I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
-[^216]: Abrogato dalla cifra I dell’O del 27 ott. 2021, con effetto dal 1° gen. 2022 (RU 2021 666).
-[^217]: Introdotto dalla cifra I dell’O del 27 mar. 2013, in vigore dal 1° lug. 2013 (RU 2013 1045).
-[^218]: Nuovo testo giusta la cifra I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
-[^219]: La designatzione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1°gen. 2015. Di detta mod. è tenuto conto in tutto il presente testo.
-[^220]: Nuovo testo giusta la cifra I dell’O del 27 ott. 2021, in vigore dal 1° gen. 2022 (RU 2021 666).
+[^215]: Introdotta dalla cifra I dell’O del 26 giu. 2024, in vigore dall’11 nov. 2024 (RU 2024 335).
+[^216]: Introdotta dalla cifra I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
+[^217]: Abrogato dalla cifra I dell’O del 27 ott. 2021, con effetto dal 1° gen. 2022 (RU 2021 666).
+[^218]: Introdotto dalla cifra I dell’O del 27 mar. 2013, in vigore dal 1° lug. 2013 (RU 2013 1045).
+[^219]: Nuovo testo giusta la cifra I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
+[^220]: La designatzione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1°gen. 2015. Di detta mod. è tenuto conto in tutto il presente testo.
 [^221]: Nuovo testo giusta la cifra I dell’O del 27 ott. 2021, in vigore dal 1° gen. 2022 (RU 2021 666).
-[^222]: Nuovo testo giusta la cifra I dell’O del 30 mar. 2022, in vigore dal 1° lug. 2022 (RU 2022 243).
+[^222]: Nuovo testo giusta la cifra I dell’O del 27 ott. 2021, in vigore dal 1° gen. 2022 (RU 2021 666).
 [^223]: Nuovo testo giusta la cifra I dell’O del 30 mar. 2022, in vigore dal 1° lug. 2022 (RU 2022 243).
-[^224]: RS 431.012.1
-[^225]: Introdotto dall’all. n. 2 dell’O del 21 nov. 2007 sull’armonizzazione dei registri, in vigore dal 1° gen. 2008 (RU 2007 6719).
-[^226]: Introdotto dalla cifra I dell’O del 26 ott. 2016 (RU 2016 3925 5111). Nuovo testo giusta la cifra I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4309).
-[^227]: RS 361
-[^228]: Nuovo testo giusta la cifra I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
-[^229]: Nuovo testo giusta la cifra I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4309).
-[^230]: RS 0.191.02
-[^231]: Nuovo testo giusta la cifra I dell’O del 9 dic. 2005, in vigore dal 1° gen. 2006 (RU 2005 5679).
-[^232]: Introdotto dalla cifra I dell’O del 9 dic. 2005, in vigore dal 1° gen. 2006 (RU 2005 5679).
-[^233]: Abrogato dalla cifra I dell’O del 26 ott. 2016, con effetto dal 1° lug. 2017 (RU 2016 3925).
-[^234]: Introdotto dalla cifra I dell’O del 26 giu. 2024, in vigore dall’11 nov. 2024 (RU 2024 335).
-[^235]: Nuovo testo giusta la cifra I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
-[^236]: RS 0.191.02
-[^237]: Nuovo testo giusta la cifra I dell’O del 30 mar. 2022, in vigore dal 1° lug. 2022 (RU 2022 243).
-[^238]: Introdotto dalla cifra I dell’O del 28 giu. 2006, in vigore dal 1° gen. 2007 (RU 2006 2923).
-[^239]: Nuovo testo giusta la cifra I dell’O del 28 giu. 2006, in vigore dal 1° gen. 2007 (RU 2006 2923).
-[^240]: Nuovo testo giusta la cifra I dell’O del 27 mar. 2013, in vigore dal 1° lug. 2013 (RU 2013 1045).
-[^241]: Nuovo testo giusta la cifra I dell’O del 30 mar. 2022, in vigore dal 1° lug. 2022 (RU 2022 243).
-[^242]: Abrogata dalla cifra I dell’O del 7 nov. 2012, con effetto dal 1° gen. 2013 (RU 2012 6463).
-[^243]: Nuovo testo giusta la cifra I dell’O del 9 dic. 2005, in vigore dal 1° gen. 2006 (RU 2005 5679).
-[^244]: Nuovo testo giusta la cifra I dell’O del 30 mar. 2022, in vigore dal 1° lug. 2022 (RU 2022 243).
-[^245]: Introdotto dalla cifra I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
-[^246]: RS 311.0
-[^247]: RS 142.20
-[^248]: Il titolo è stato adattato in applicazione dell’art. 12 cpv. 2 della LF del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2019. Di detta mod. è tenuto conto in tutto il testo.
-[^249]: Nuovo testo giusta la cifra I dell’O del 27 mar. 2013, in vigore dal 1° lug. 2013 (RU 2013 1045).
-[^250]: Introdotto dalla cifra I dell’O del 27 mar. 2013, in vigore dal 1° lug. 2013 (RU 2013 1045).
-[^251]: Introdotto dalla cifra I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
-[^252]: Nuovo testo giusta la cifra I dell’O del 30 mar. 2022, in vigore dal 1° lug. 2022 (RU 2022 243).
-[^253]: Introdotta dalla cifra I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
-[^254]: Introdotta dalla cifra I dell’O del 27 mar. 2013, in vigore dal 1° lug. 2013 (RU 2013 1045).
-[^255]: Introdotto dalla cifra I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
-[^256]: Nuovo testo giusta la cifra I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
-[^257]: Nuovo testo giusta la cifra I dell’O del 30 mar. 2022, in vigore dal 1° lug. 2022 (RU 2022 243).
-[^258]: Nuovo testo giusta la cifra I dell’O del 27 mar. 2013, in vigore dal 1° lug. 2013 (RU 2013 1045).
-[^259]: Introdotto dalla cifra I dell’O del 27 mar. 2013, in vigore dal 1° lug. 2013 (RU 2013 1045).
-[^260]: Nuovo testo giusta la cifra I dell’O del 20 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 3815).
-[^261]: Nuovo testo giusta la cifra I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
-[^262]: Introdotto dalla cifra I dell’O del 28 giu. 2006, in vigore dal 1° gen. 2007 (RU 2006 2923).
-[^263]: Nuovo testo giusta la cifra I dell’O del 30 mar. 2022, in vigore dal 1° lug. 2022 (RU 2022 243).
-[^264]: Introdotto dalla cifra I dell’O del 27 mar. 2013, in vigore dal 1° lug. 2013 (RU 2013 1045).
-[^265]: RS 291
-[^266]: Nuovo testo giusta la cifra I dell’O del 27 mar. 2013, in vigore dal 1° lug. 2013 (RU 2013 1045).
-[^267]: Nuovo testo giusta la cifra I dell’O del 27 mar. 2013, in vigore dal 1° lug. 2013 (RU 2013 1045).
-[^268]: Abrogato dalla cifra I dell’O del 27 mar. 2013, con effetto dal 1° lug. 2013 (RU 2013 1045).
-[^269]: Introdotto dalla cifra I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5625).
-[^270]: Nuovo testo giusta la cifra I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
-[^271]: RS 142.201
-[^272]: Introdotto dalla cifra I dell’O del 4 giu. 2010 (RU 2010 3061). Nuovo testo giusta la cifra I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4309).
-[^273]: Introdotto dalla cifra I dell’O del 27 mar. 2013, in vigore dal 1° lug. 2013 (RU 2013 1045).
-[^274]: Nuovo testo giusta la cifra I dell’O del 30 mar. 2022, in vigore dal 1° lug. 2022 (RU 2022 243).
-[^275]: Introdotto dalla cifra I dell’O del 28 giu. 2006 (RU 2006 2923). Nuovo testo giusta la cifra I dell’O del 30 mar. 2022, in vigore dal 1° lug. 2022 (RU 2022 243).
-[^276]: Nuovo testo giusta la cifra I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4309).
-[^277]: Nuovo testo giusta la cifra I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4309).
+[^224]: Nuovo testo giusta la cifra I dell’O del 30 mar. 2022, in vigore dal 1° lug. 2022 (RU 2022 243).
+[^225]: RS 431.011
+[^226]: Nuovo testo giusta l’all. 3 n. 2 dell’O del 30 apr. 2025 sulla statistica federale, in vigore dal 1° giu. 2025 (RU 2025 318).
+[^227]: Introdotto dall’all. n. 2 dell’O del 21 nov. 2007 sull’armonizzazione dei registri, in vigore dal 1° gen. 2008 (RU 2007 6719).
+[^228]: Introdotto dalla cifra I dell’O del 26 ott. 2016 (RU 2016 3925 5111). Nuovo testo giusta la cifra I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4309).
+[^229]: RS 361
+[^230]: Nuovo testo giusta la cifra I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
+[^231]: Nuovo testo giusta la cifra I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4309).
+[^232]: RS 0.191.02
+[^233]: Nuovo testo giusta la cifra I dell’O del 9 dic. 2005, in vigore dal 1° gen. 2006 (RU 2005 5679).
+[^234]: Introdotto dalla cifra I dell’O del 9 dic. 2005, in vigore dal 1° gen. 2006 (RU 2005 5679).
+[^235]: Abrogato dalla cifra I dell’O del 26 ott. 2016, con effetto dal 1° lug. 2017 (RU 2016 3925).
+[^236]: Introdotto dalla cifra I dell’O del 26 giu. 2024, in vigore dall’11 nov. 2024 (RU 2024 335).
+[^237]: Nuovo testo giusta la cifra I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
+[^238]: RS 0.191.02
+[^239]: Nuovo testo giusta la cifra I dell’O del 30 mar. 2022, in vigore dal 1° lug. 2022 (RU 2022 243).
+[^240]: Introdotto dalla cifra I dell’O del 28 giu. 2006, in vigore dal 1° gen. 2007 (RU 2006 2923).
+[^241]: Nuovo testo giusta la cifra I dell’O del 28 giu. 2006, in vigore dal 1° gen. 2007 (RU 2006 2923).
+[^242]: Nuovo testo giusta la cifra I dell’O del 27 mar. 2013, in vigore dal 1° lug. 2013 (RU 2013 1045).
+[^243]: Nuovo testo giusta la cifra I dell’O del 30 mar. 2022, in vigore dal 1° lug. 2022 (RU 2022 243).
+[^244]: Abrogata dalla cifra I dell’O del 7 nov. 2012, con effetto dal 1° gen. 2013 (RU 2012 6463).
+[^245]: Nuovo testo giusta la cifra I dell’O del 9 dic. 2005, in vigore dal 1° gen. 2006 (RU 2005 5679).
+[^246]: Nuovo testo giusta la cifra I dell’O del 30 mar. 2022, in vigore dal 1° lug. 2022 (RU 2022 243).
+[^247]: Introdotto dalla cifra I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
+[^248]: RS 311.0
+[^249]: RS 142.20
+[^250]: Il titolo è stato adattato in applicazione dell’art. 12 cpv. 2 della LF del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2019. Di detta mod. è tenuto conto in tutto il testo.
+[^251]: Nuovo testo giusta la cifra I dell’O del 27 mar. 2013, in vigore dal 1° lug. 2013 (RU 2013 1045).
+[^252]: Introdotto dalla cifra I dell’O del 27 mar. 2013, in vigore dal 1° lug. 2013 (RU 2013 1045).
+[^253]: Introdotto dalla cifra I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
+[^254]: Nuovo testo giusta la cifra I dell’O del 30 mar. 2022, in vigore dal 1° lug. 2022 (RU 2022 243).
+[^255]: Introdotta dalla cifra I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
+[^256]: Introdotta dalla cifra I dell’O del 27 mar. 2013, in vigore dal 1° lug. 2013 (RU 2013 1045).
+[^257]: Introdotto dalla cifra I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
+[^258]: Nuovo testo giusta la cifra I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
+[^259]: Nuovo testo giusta la cifra I dell’O del 30 mar. 2022, in vigore dal 1° lug. 2022 (RU 2022 243).
+[^260]: Nuovo testo giusta la cifra I dell’O del 27 mar. 2013, in vigore dal 1° lug. 2013 (RU 2013 1045).
+[^261]: Introdotto dalla cifra I dell’O del 27 mar. 2013, in vigore dal 1° lug. 2013 (RU 2013 1045).
+[^262]: Nuovo testo giusta la cifra I dell’O del 20 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 3815).
+[^263]: Nuovo testo giusta la cifra I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
+[^264]: Introdotto dalla cifra I dell’O del 28 giu. 2006, in vigore dal 1° gen. 2007 (RU 2006 2923).
+[^265]: Nuovo testo giusta la cifra I dell’O del 30 mar. 2022, in vigore dal 1° lug. 2022 (RU 2022 243).
+[^266]: Introdotto dalla cifra I dell’O del 27 mar. 2013, in vigore dal 1° lug. 2013 (RU 2013 1045).
+[^267]: RS 291
+[^268]: Nuovo testo giusta la cifra I dell’O del 27 mar. 2013, in vigore dal 1° lug. 2013 (RU 2013 1045).
+[^269]: Nuovo testo giusta la cifra I dell’O del 27 mar. 2013, in vigore dal 1° lug. 2013 (RU 2013 1045).
+[^270]: Abrogato dalla cifra I dell’O del 27 mar. 2013, con effetto dal 1° lug. 2013 (RU 2013 1045).
+[^271]: Introdotto dalla cifra I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5625).
+[^272]: Nuovo testo giusta la cifra I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
+[^273]: RS 142.201
+[^274]: Introdotto dalla cifra I dell’O del 4 giu. 2010 (RU 2010 3061). Nuovo testo giusta la cifra I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4309).
+[^275]: Introdotto dalla cifra I dell’O del 27 mar. 2013, in vigore dal 1° lug. 2013 (RU 2013 1045).
+[^276]: Nuovo testo giusta la cifra I dell’O del 30 mar. 2022, in vigore dal 1° lug. 2022 (RU 2022 243).
+[^277]: Introdotto dalla cifra I dell’O del 28 giu. 2006 (RU 2006 2923). Nuovo testo giusta la cifra I dell’O del 30 mar. 2022, in vigore dal 1° lug. 2022 (RU 2022 243).
 [^278]: Nuovo testo giusta la cifra I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4309).
 [^279]: Nuovo testo giusta la cifra I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4309).
-[^280]: Introdotto dalla cifra I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4309).
-[^281]: Introdotto dalla cifra I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4309).
-[^282]: Nuovo testo giusta la cifra I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4309).
-[^283]: Nuovo testo giusta la cifra I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4309).
-[^284]: Introdotto dalla cifra I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4309).
-[^285]: Introdotto dalla cifra I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4309).
-[^286]: Nuovo testo giusta la cifra I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
-[^287]: La norma può essere ottenuta a pagamento presso l’Associazione svizzera normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch. Può inoltre essere consultata gratuitamente sul sito Internet dell’Organizzazione nazionale per la normalizzazione, www.iso.org.
-[^288]: RS 172.042.110
-[^289]: Nuovo testo giusta l’all. cifra II n. 2 dell’O dell’8 dic. 2017 sulla realizzazione di atti pubblici e autenticazioni in forma elettronica, in vigore dal 1° feb. 2018 (RU 2018 89).
-[^290]: Nuovo testo giusta la cifra II n. 6 dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 746).
-[^291]: Introdotto dall’all. 2 cifra II n. 27 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^292]: Introdotto dall’all. 2 cifra II n. 27 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^293]: Nuovo testo giusta la cifra I dell’O del 26 ott. 2016, in vigore dal 1° lug. 2017 (RU 2016 3925).
-[^294]: Nuovo testo giusta la cifra I dell’O del 26 giu. 2024, in vigore dall’11 nov. 2024 (RU 2024 335).
-[^295]: Nuovo testo giusta la cifra I dell’O del 26 giu. 2024, in vigore dall’11 nov. 2024 (RU 2024 335).
-[^296]: Nuova espr. giusta la cifra I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4309). Di detta mod. è tenuto conto in tutto il testo.
-[^297]: Introdotto dalla cifra I dell’O del 26 ott. 2016, in vigore dal 1° lug. 2017 (RU 2016 3925).
-[^298]: Introdotto dalla cifra I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4309).
-[^299]: Nuovo testo giusta la cifra I dell’O del 26 ott. 2016, in vigore dal 1° lug. 2017 (RU 2016 3925).
-[^300]: RS 151.3
-[^301]: Abrogato dalla cifra I dell’O del 26 ott. 2016, con effetto dal 1° lug. 2017 (RU 2016 3925).
-[^302]: Nuovo testo giusta la cifra I dell’O del 26 ott. 2016, in vigore dal 1° lug. 2017 (RU 2016 3925).
-[^303]: Nuovo testo giusta la cifra I dell’O del 26 giu. 2024, in vigore dall’11 nov. 2024 (RU 2024 335).
-[^304]: Nuovo testo giusta la cifra II n. 17 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
-[^305]: Nuovo testo giusta la cifra I dell’O del 28 giu. 2006, in vigore dal 1° gen. 2007 (RU 2006 2923).
-[^306]: Nuovo testo giusta la cifra I dell’O del 9 dic. 2005, in vigore dal 1° gen. 2006 (RU 2005 5679).
-[^307]: RS 943.03
-[^308]: Introdotto dalla cifra I dell’O del 27 ott. 2021, in vigore dal 1° gen. 2022 (RU 2021 666).
-[^309]: Introdotto dalla cifra I dell’O del 27 ott. 2021, in vigore dal 1° gen. 2022 (RU 2021 666).
-[^310]: Nuovo testo giusta la cifra II n. 17 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
-[^311]: Nuovo testo giusta la cifra II n. 17 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
+[^280]: Nuovo testo giusta la cifra I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4309).
+[^281]: Nuovo testo giusta la cifra I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4309).
+[^282]: Introdotto dalla cifra I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4309).
+[^283]: Introdotto dalla cifra I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4309).
+[^284]: Nuovo testo giusta la cifra I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4309).
+[^285]: Nuovo testo giusta la cifra I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4309).
+[^286]: Introdotto dalla cifra I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4309).
+[^287]: Introdotto dalla cifra I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4309).
+[^288]: Nuovo testo giusta la cifra I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
+[^289]: La norma può essere ottenuta a pagamento presso l’Associazione svizzera normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch. Può inoltre essere consultata gratuitamente sul sito Internet dell’Organizzazione nazionale per la normalizzazione, www.iso.org.
+[^290]: RS 172.042.110
+[^291]: Nuovo testo giusta l’all. cifra II n. 2 dell’O dell’8 dic. 2017 sulla realizzazione di atti pubblici e autenticazioni in forma elettronica, in vigore dal 1° feb. 2018 (RU 2018 89).
+[^292]: Nuovo testo giusta la cifra II n. 6 dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 746).
+[^293]: Introdotto dall’all. 2 cifra II n. 27 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^294]: Introdotto dall’all. 2 cifra II n. 27 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^295]: Nuovo testo giusta la cifra I dell’O del 26 ott. 2016, in vigore dal 1° lug. 2017 (RU 2016 3925).
+[^296]: Nuovo testo giusta la cifra I dell’O del 26 giu. 2024, in vigore dall’11 nov. 2024 (RU 2024 335).
+[^297]: Nuovo testo giusta la cifra I dell’O del 26 giu. 2024, in vigore dall’11 nov. 2024 (RU 2024 335).
+[^298]: Nuova espr. giusta la cifra I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4309). Di detta mod. è tenuto conto in tutto il testo.
+[^299]: Introdotto dalla cifra I dell’O del 26 ott. 2016, in vigore dal 1° lug. 2017 (RU 2016 3925).
+[^300]: Introdotto dalla cifra I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4309).
+[^301]: Nuovo testo giusta la cifra I dell’O del 26 ott. 2016, in vigore dal 1° lug. 2017 (RU 2016 3925).
+[^302]: RS 151.3
+[^303]: Abrogato dalla cifra I dell’O del 26 ott. 2016, con effetto dal 1° lug. 2017 (RU 2016 3925).
+[^304]: Nuovo testo giusta la cifra I dell’O del 26 ott. 2016, in vigore dal 1° lug. 2017 (RU 2016 3925).
+[^305]: Nuovo testo giusta la cifra I dell’O del 26 giu. 2024, in vigore dall’11 nov. 2024 (RU 2024 335).
+[^306]: Nuovo testo giusta la cifra II n. 17 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
+[^307]: Nuovo testo giusta la cifra I dell’O del 28 giu. 2006, in vigore dal 1° gen. 2007 (RU 2006 2923).
+[^308]: Nuovo testo giusta la cifra I dell’O del 9 dic. 2005, in vigore dal 1° gen. 2006 (RU 2005 5679).
+[^309]: RS 943.03
+[^310]: Introdotto dalla cifra I dell’O del 27 ott. 2021, in vigore dal 1° gen. 2022 (RU 2021 666).
+[^311]: Introdotto dalla cifra I dell’O del 27 ott. 2021, in vigore dal 1° gen. 2022 (RU 2021 666).
 [^312]: Nuovo testo giusta la cifra II n. 17 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
-[^313]: Nuovo testo giusta la cifra I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
-[^314]: Introdotto dalla cifra I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
-[^315]: Nuovo testo giusta la cifra I dell’O del 26 giu. 2024, in vigore dall’11 nov. 2024 (RU 2024 335).
-[^316]: Nuovo testo giusta la cifra I dell’O del 26 giu. 2024, in vigore dall’11 nov. 2024 (RU 2024 335).
+[^313]: Nuovo testo giusta la cifra II n. 17 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
+[^314]: Nuovo testo giusta la cifra II n. 17 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
+[^315]: Nuovo testo giusta la cifra I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
+[^316]: Introdotto dalla cifra I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
 [^317]: Nuovo testo giusta la cifra I dell’O del 26 giu. 2024, in vigore dall’11 nov. 2024 (RU 2024 335).
-[^318]: Introdotto dalla cifra I dell’O del 26 ott. 2016, in vigore dal 1° lug. 2017 (RU 2016 3925).
-[^319]: Introdotto dalla cifra I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
-[^320]: Nuovo testo giusta dell’all. cifra II n. 2 dell’O dell’8 dic. 2017 sulla realizzazione di atti pubblici e autenticazioni in forma elettronica, in vigore dal 1° feb. 2018 (RU 2018 89).
-[^321]: Introdotto dalla cifra I dell’O del 26 ott. 2016 (RU 2016 3925). Nuovo testo giusta l’all. cifra II n. 2 dell’O dell’8 dic. 2017 sulla realizzazione di atti pubblici e autenticazioni in forma elettronica, in vigore dal 1° feb. 2018 (RU 2018 89).
-[^322]: Introdotto dalla cifra I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
-[^323]: Nuovo testo giusta la cifra I dell’O del 26 ott. 2016, in vigore dal 1° lug. 2017 (RU 2016 3925).
-[^324]: Introdotto dalla cifra I dell’O del 26 ott. 2016, in vigore dal 1° lug. 2017 (RU 2016 3925).
+[^318]: Nuovo testo giusta la cifra I dell’O del 26 giu. 2024, in vigore dall’11 nov. 2024 (RU 2024 335).
+[^319]: Nuovo testo giusta la cifra I dell’O del 26 giu. 2024, in vigore dall’11 nov. 2024 (RU 2024 335).
+[^320]: Introdotto dalla cifra I dell’O del 26 ott. 2016, in vigore dal 1° lug. 2017 (RU 2016 3925).
+[^321]: Introdotto dalla cifra I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
+[^322]: Nuovo testo giusta dell’all. cifra II n. 2 dell’O dell’8 dic. 2017 sulla realizzazione di atti pubblici e autenticazioni in forma elettronica, in vigore dal 1° feb. 2018 (RU 2018 89).
+[^323]: Introdotto dalla cifra I dell’O del 26 ott. 2016 (RU 2016 3925). Nuovo testo giusta l’all. cifra II n. 2 dell’O dell’8 dic. 2017 sulla realizzazione di atti pubblici e autenticazioni in forma elettronica, in vigore dal 1° feb. 2018 (RU 2018 89).
+[^324]: Introdotto dalla cifra I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
 [^325]: Nuovo testo giusta la cifra I dell’O del 26 ott. 2016, in vigore dal 1° lug. 2017 (RU 2016 3925).
-[^326]: Abrogato dalla cifra I dell’O del 4 giu. 2010, con effetto dal 1° gen. 2011 (RU 2010 3061).
-[^327]: Nuovo testo giusta la cifra I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
-[^328]: Nuovo testo giusta la cifra I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
-[^329]: Nuovo testo giusta la cifra I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4309).
-[^330]: Nuovo testo giusta la cifra I dell’O del 30 mar. 2022, in vigore dal 1° lug. 2022 (RU 2022 243).
-[^331]: Introdotto dalla cifra I dell’O del 31 ott. 2018 (RU 2018 4309). Abrogato dalla cifra I dell’O del 30 mar. 2022, con effetto dal 1° lug. 2022 (RU 2022 243).
-[^332]: Nuovo testo giusta la cifra I dell’O del 26 ott. 2016, in vigore dal 1° lug. 2017 (RU 2016 3925).
-[^333]: Abrogato dalla cifra I dell’O del 4 giu. 2010, con effetto dal 1° gen. 2011 (RU 2010 3061).
-[^334]: Nuovo testo giusta la cifra I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
-[^335]: Introdotta dalla cifra I dell’O del 26 giu. 2024, in vigore dall’11 nov. 2024 (RU 2024 335).
-[^336]: Introdotto dalla cifra I dell’O del 26 ott. 2016, in vigore dal 1° lug. 2017 (RU 2016 3925).
-[^337]: [RU 1981 34, 2000 2028]
-[^338]: [RU 1953 645; 1977 265; 1987 285; 1988 2030; 1991 1594; 1994 1384; 1997 2006; 1999 3028, 3480 art. 17 n. 3; 2001 3068; 2004 2915 art. 99 cpv. 1 n. 2. RU 2005 1823]
-[^339]: Le mod. possono essere consultate alla RU 2004 2915.
-[^340]: Introdotto dall’all. n. 2 dell’O del 21 nov. 2007 sull’armonizzazione dei registri (RU 2007 6719). Nuovo testo giusta la cifra I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
-[^341]: RS 831.101
-[^342]: Introdotto dalla cifra I dell’O del 7 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6463).
-[^343]: Introdotto dall’all. cifra II n. 2 dell’O dell’8 dic. 2017 sulla realizzazione di atti pubblici e autenticazioni in forma elettronica (RU 2018 89). Abrogato dalla cifra I dell’O del 27 ott. 2021, con effetto dal 1° gen. 2022 (RU 2021 666).
-[^344]: Introdotto dalla cifra I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4309 5447).
-[^345]: Introdotto dalla cifra I dell’O del 27 ott. 2021 (RU 2021 666). Abrogato dalla cifra I dell’O del 26 giu. 2024, con effetto dall’11 nov. 2024 (RU 2024 335).
-[^346]: Introdotto dalla cifra I dell’O del 26 giu. 2024, in vigore dall’11 nov. 2024 (RU 2024 335).
-[^347]: Gli art. 22 e 43 cpv. 1 a 3 sono entrati in vigore il 1° lug. 2005 (O del DFGP dell’11 apr. 2005 – RU 2005 1823).
-[^348]: D per gli indirizzi documentati dagli SC
-[^349]: D per gli indirizzi documentati dagli SC
-[^350]: D per gli indirizzi documentati dalle AV
+[^326]: Introdotto dalla cifra I dell’O del 26 ott. 2016, in vigore dal 1° lug. 2017 (RU 2016 3925).
+[^327]: Nuovo testo giusta la cifra I dell’O del 26 ott. 2016, in vigore dal 1° lug. 2017 (RU 2016 3925).
+[^328]: Abrogato dalla cifra I dell’O del 4 giu. 2010, con effetto dal 1° gen. 2011 (RU 2010 3061).
+[^329]: Nuovo testo giusta la cifra I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
+[^330]: Nuovo testo giusta la cifra I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
+[^331]: Nuovo testo giusta la cifra I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4309).
+[^332]: Nuovo testo giusta la cifra I dell’O del 30 mar. 2022, in vigore dal 1° lug. 2022 (RU 2022 243).
+[^333]: Introdotto dalla cifra I dell’O del 31 ott. 2018 (RU 2018 4309). Abrogato dalla cifra I dell’O del 30 mar. 2022, con effetto dal 1° lug. 2022 (RU 2022 243).
+[^334]: Nuovo testo giusta la cifra I dell’O del 26 ott. 2016, in vigore dal 1° lug. 2017 (RU 2016 3925).
+[^335]: Abrogato dalla cifra I dell’O del 4 giu. 2010, con effetto dal 1° gen. 2011 (RU 2010 3061).
+[^336]: Nuovo testo giusta la cifra I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
+[^337]: Introdotta dalla cifra I dell’O del 26 giu. 2024, in vigore dall’11 nov. 2024 (RU 2024 335).
+[^338]: Introdotto dalla cifra I dell’O del 26 ott. 2016, in vigore dal 1° lug. 2017 (RU 2016 3925).
+[^339]: [RU 1981 34, 2000 2028]
+[^340]: [RU 1953 645; 1977 265; 1987 285; 1988 2030; 1991 1594; 1994 1384; 1997 2006; 1999 3028, 3480 art. 17 n. 3; 2001 3068; 2004 2915 art. 99 cpv. 1 n. 2. RU 2005 1823]
+[^341]: Le mod. possono essere consultate alla RU 2004 2915.
+[^342]: Introdotto dall’all. n. 2 dell’O del 21 nov. 2007 sull’armonizzazione dei registri (RU 2007 6719). Nuovo testo giusta la cifra I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
+[^343]: RS 831.101
+[^344]: Introdotto dalla cifra I dell’O del 7 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6463).
+[^345]: Introdotto dall’all. cifra II n. 2 dell’O dell’8 dic. 2017 sulla realizzazione di atti pubblici e autenticazioni in forma elettronica (RU 2018 89). Abrogato dalla cifra I dell’O del 27 ott. 2021, con effetto dal 1° gen. 2022 (RU 2021 666).
+[^346]: Introdotto dalla cifra I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4309 5447).
+[^347]: Introdotto dalla cifra I dell’O del 27 ott. 2021 (RU 2021 666). Abrogato dalla cifra I dell’O del 26 giu. 2024, con effetto dall’11 nov. 2024 (RU 2024 335).
+[^348]: Introdotto dalla cifra I dell’O del 26 giu. 2024, in vigore dall’11 nov. 2024 (RU 2024 335).
+[^349]: Gli art. 22 e 43 cpv. 1 a 3 sono entrati in vigore il 1° lug. 2005 (O del DFGP dell’11 apr. 2005 – RU 2005 1823).
+[^350]: D per gli indirizzi documentati dagli SC
+[^351]: D per gli indirizzi documentati dagli SC
+[^352]: D per gli indirizzi documentati dalle AV
