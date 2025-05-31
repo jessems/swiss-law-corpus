@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "107.111"
 title: "Verordnung über die Information und die Medienförderung"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/242220/de"
+version: "2025-06-01"
+source: "https://www.lexfind.ch/tolv/253347/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23074"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Information und die Medienförderung (IMV)
-vom 15.11.2023 (Stand 01.01.2024)
+vom 15.11.2023 (Stand 01.06.2025)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 15b Absatz 3, Artikel 16a Absatz 4, Artikel 31a Absatz 2, Artikel 34e Absatz 1, Artikel 34l Absatz 1 und Artikel 36 Absatz 1 des Gesetzes
@@ -25,9 +25,7 @@ beschliesst:
 
 1 Information der Öffentlichkeit
 1.1 Grundsätze
-Art. 1
-
-Verständlichkeit der behördlichen Information und Kommunikation
+Art. 1 Verständlichkeit der behördlichen Information und Kommunikation
 (Art. 14 und 14a Abs. 1 IMG)
 1
 Die Behörden informieren und kommunizieren in einer für die Öffentlichkeit
@@ -46,8 +44,7 @@ wesentlich sind für ihre Sicherheit oder Gesundheit,
 erforderlich sind für die Wahrnehmung ihrer Rechte und Pflichten oder
 ihnen ermöglichen, ihr Recht auf politische Teilhabe auszuüben.
 
-Art. 2
-Bekanntgabe von Personendaten im Internet (Art. 15b IMG)
+Art. 2 Bekanntgabe von Personendaten im Internet (Art. 15b IMG)
 1
 Vor der Bekanntgabe von Personendaten im Internet prüft die verantwortliche
 Behörde, ob für die betroffenen Personen besondere Risiken bestehen, welche
@@ -66,16 +63,14 @@ BSG 107.1
 
 Die betroffene Person kann die Bekanntgabe ihrer Daten sperren lassen,
 wenn sie ein schützenswertes Interesse nachweist.
-Art. 3
-Entfernung von Personendaten vom Internet (Art. 15b IMG)
+Art. 3 Entfernung von Personendaten vom Internet (Art. 15b IMG)
 1
 Die für die Information zuständige Behörde legt zum Zeitpunkt der Publikation
 fest, wann die Personendaten zu entfernen sind.
 2
 
 Die Fristen bis zur Entfernung gemäss Absatz 1 können durch Weisung schematisch festgelegt werden und sich nach Publikationskategorien richten.
-Art. 4
-Zuständigkeiten zur Information und Kommunikation
+Art. 4 Zuständigkeiten zur Information und Kommunikation
 1
 Das Amt für Kommunikation der Staatskanzlei plant und koordiniert die gesamtkantonale Informations- und Kommunikationstätigkeit gemäss Artikel 21
 Absatz 1 IMG.
@@ -93,19 +88,15 @@ zuständig,
 sprechen sich nach Möglichkeit vorgängig mit dem Amt für Kommunikation ab.
 
 1.2 Information von Amtes wegen
-Art. 5
-Allgemeines Interesse (Art. 16 Abs. 1 Bst. a IMG)
+Art. 5 Allgemeines Interesse (Art. 16 Abs. 1 Bst. a IMG)
 1
 Ein allgemeines Interesse im Sinne von Artikel 16 Absatz 1 Buchstabe a IMG
 liegt namentlich dann vor, wenn eine Information zur Wahrung der demokratischen Rechte und zur Sicherstellung der Meinungsbildung über das Geschehen im Kanton oder in der betreffenden Gemeinde von Bedeutung ist.
-Art. 6
-Information und Kommunikation bei Katastrophen und in Notlagen
+Art. 6 Information und Kommunikation bei Katastrophen und in Notlagen
 1
 Für die Information und Kommunikation bei Katastrophen und in Notlagen gilt
 primär die Gesetzgebung über den Bevölkerungsschutz.
-Art. 7
-
-Zweisprachigkeit der Informationen des Regierungsrates und der
+Art. 7 Zweisprachigkeit der Informationen des Regierungsrates und der
 Kantonsverwaltung (Art. 16a Abs. 4 IMG und Art. 20 IMG)
 1
 Der Regierungsrat und die Kantonsverwaltung veröffentlichen Informationen,
@@ -130,8 +121,7 @@ Berichte, Studien und Gutachten von allgemeinem Interesse weisen ungeachtet ihre
 
 1.3 Information auf Anfrage
 1.3.1 Zuständigkeit
-Art. 8
-Grundsatz (Art. 31a IMG)
+Art. 8 Grundsatz (Art. 31a IMG)
 1
 Für die Beantwortung einer formlosen Anfrage oder die Beurteilung eines Gesuchs um Zugang zu Informationen ist unter Vorbehalt der Artikel 9 bis 12 jene
 Behörde zuständig, welche die Information
@@ -151,9 +141,7 @@ b
 leitet sie die formlose Anfrage oder das Gesuch unverzüglich an die zuständige Behörde weiter,
 spricht sie sich nötigenfalls mit den übrigen beteiligten Behörden ab.
 
-Art. 9
-
-Zuständigkeit bei Informationen von mehreren Behörden (Art. 31a
+Art. 9 Zuständigkeit bei Informationen von mehreren Behörden (Art. 31a
 Abs. 2 IMG)
 1
 Für formlose Anfragen und Gesuche um Zugang zu Informationen, die bei
@@ -169,17 +157,14 @@ Zuständigkeit mit den übrigen beteiligten Behörden her.
 
 4
 
-Art. 10
-Zuständigkeit bei Informationen der Organe des Grossen Rates
+Art. 10 Zuständigkeit bei Informationen der Organe des Grossen Rates
 1
 Für formlose Anfragen und Gesuche um Zugang zu Geschäften von Organen
 des Grossen Rates ist das jeweils mit der Sache befasste Ratsorgan zuständig.
 2
 
 Besteht das Ratsorgan nicht mehr, ist das Büro des Grossen Rates zuständig.
-Art. 11
-
-Zuständigkeit bei Informationen des Regierungsrates und der
+Art. 11 Zuständigkeit bei Informationen des Regierungsrates und der
 Kantonsverwaltung
 1
 Für formlose Anfragen und Gesuche um Zugang zu Regierungsratsgeschäften ist das jeweilige Generalsekretariat der federführenden Direktion bzw. das
@@ -191,8 +176,7 @@ als «Geheim» klassifiziert sind, ist das zuständige Mitglied des Regierungsra
 3
 
 Für formlose Anfragen und Gesuche um Zugang zu Informationen der Direktion und der Staatskanzlei ist das jeweilige Generalsekretariat oder das federführende Amt zuständig.
-Art. 12
-Zuständigkeit bei Informationen im Staatsarchiv
+Art. 12 Zuständigkeit bei Informationen im Staatsarchiv
 1
 Formlose Anfragen und Gesuche um Zugang zu Informationen, die sich im
 Staatsarchiv befinden, behandelt
@@ -219,20 +203,17 @@ die formlose Anfrage oder das Gesuch eingereicht wird.
 107.111
 
 1.3.2 Formlose Anfrage
-Art. 13
-Form der Antwort
+Art. 13 Form der Antwort
 1
 Mündliche Anfragen werden in der Regel mündlich, schriftliche Anfragen in
 der Regel schriftlich beantwortet.
 2
 
 Für die Gewährung des Zugangs zu Informationen gilt zudem sinngemäss Artikel 23.
-Art. 14
-Einschränkungen
+Art. 14 Einschränkungen
 1
 Die Einschränkungen von Artikel 27 bis 29 IMG gelten auch für formlose Anfragen.
-Art. 15
-Abgrenzung zum Gesuchsverfahren um Zugang zu Informationen
+Art. 15 Abgrenzung zum Gesuchsverfahren um Zugang zu Informationen
 1
 Eine Anfrage kann nicht als formlose Anfrage im Sinne von Artikel 31 IMG behandelt werden, wenn
 a
@@ -250,8 +231,7 @@ muss.
 In diesen Fällen wird die anfragende Person in das Gesuchsverfahren um Zugang zu Informationen (Art. 30 IMG) verwiesen und gleichzeitig auf die mögliche Gebührenpflicht hingewiesen.
 
 1.3.3 Gesuch um Zugang zu Informationen
-Art. 16
-Einreichen des Gesuchs
+Art. 16 Einreichen des Gesuchs
 1
 Das Gesuch um Zugang zu Informationen ist schriftlich bei der zuständigen
 Behörde (Art. 8 bis 12) einzureichen.
@@ -267,25 +247,18 @@ Das Gesuch muss nur begründet werden, wenn es die besondere Gesetzgebung vorsie
 
 6
 
-Art. 17
-Information zur Gebührenpflicht
+Art. 17 Information zur Gebührenpflicht
 1
 Die Behörde informiert die gesuchstellende Person, wenn diese mit erheblichen Kostenfolgen rechnen muss (Art. 30 Abs. 2 IMG).
-Art. 18
-Abdecken der schützenswerten Informationen
+Art. 18 Abdecken der schützenswerten Informationen
 1
 Der Schutz überwiegender öffentlicher oder privater Interessen wird soweit
 möglich durch Abdecken der schützenswerten Informationen gewährleistet.
-Art. 19
-
-Überwiegendes öffentliches Interesse: Unverhältnismässiger Aufwand (Art. 29 Abs. 1 Bst. c IMG)
+Art. 19 Überwiegendes öffentliches Interesse: Unverhältnismässiger Aufwand (Art. 29 Abs. 1 Bst. c IMG)
 1
 Ein unverhältnismässiger Aufwand gemäss Artikel 29 Absatz 1 Buchstabe c
 IMG liegt dann vor, wenn die Behörde mit ihren ordentlichen personellen Mitteln und ihrer Infrastruktur nicht in der Lage ist, das Gesuch um Zugang zu Informationen innert nützlicher Frist zu erledigen, ohne ihre Aufgaben zu vernachlässigen.
-Art. 20
-
-Überwiegendes privates Interesse: Besonders schützenswerte
-Personendaten (Art. 28 IMG)
+Art. 20 Überwiegendes privates Interesse: Besonders schützenswerte Personendaten (Art. 28 IMG)
 1
 Sind besonders schützenswerte Personendaten betroffen und können diese
 nicht abgedeckt werden, so holt die Behörde die Zustimmung der betroffenen
@@ -301,9 +274,8 @@ die Zustimmung verweigert wird,
 die Verweigerung der Zustimmung vermutet werden muss oder
 das Einholen der Zustimmung mit unverhältnismässigem Aufwand verbunden ist.
 
-Art. 21
-
-Überwiegendes privates Interesse: Nicht besonders schützenswerte Personendaten (Art. 29 Abs. 2 IMG)
+Art. 21 Überwiegendes privates Interesse: Nicht besonders schützenswerte
+Personendaten (Art. 29 Abs. 2 IMG)
 1
 Sind nicht besonders schützenswerte Personendaten betroffen und können
 diese nicht abgedeckt werden, so prüft die Behörde, ob der Gewährung des
@@ -324,14 +296,12 @@ In den übrigen Fällen kann die Behörde auf eine Anhörung verzichten.
 
 107.111
 
-Art. 22
-Formlose Eröffnung
+Art. 22 Formlose Eröffnung
 1
 Ist einzig die gesuchstellende Person am Verfahren beteiligt und wird dem
 Gesuch vollumfänglich stattgegeben, kann der Zugang zur Information formlos
 gewährt werden.
-Art. 23
-Gewährung des Zugangs zu Informationen
+Art. 23 Gewährung des Zugangs zu Informationen
 1
 Der Zugang zur Information wird in der Regel in digitaler Form gewährt.
 2
@@ -345,8 +315,7 @@ Die Behörde sorgt für die Sicherheit der Personendaten und Informationen
 bei der Gewährung des Zugangs.
 
 2 Öffentlichkeit der Sitzungen
-Art. 24
-Gemeindeversammlungen (Art. 10 Abs. 2 IMG)
+Art. 24 Gemeindeversammlungen (Art. 10 Abs. 2 IMG)
 1
 Wer Bild- und Tonaufnahmen oder -übertragungen von Gemeindeversammlungen machen will, hat dies der Versammlungsleitung bis zum Beginn der
 Versammlung anzumelden.
@@ -365,8 +334,7 @@ Stimmabgabe bekanntzugeben.
 3 Förderungsmassnahmen in den Bereichen Medien und politische
 Bildung
 3.1 Massnahmen zur Medienförderung
-Art. 25
-Nachrichtenagenturen (Art. 34c Abs. 1 Bst. a IMG)
+Art. 25 Nachrichtenagenturen (Art. 34c Abs. 1 Bst. a IMG)
 1
 Der Kanton kann Institutionen, die publizistische Nachrichtendienste für Medien erbringen, durch Leistungsvertrag Betriebsbeiträge gewähren, sofern das
 Angebot
@@ -390,8 +358,7 @@ betragen höchstens 100’000 Franken pro Jahr und Institution.
 
 Für den Leistungsvertrag des Kantons mit Institutionen, die Medien fördern,
 gilt Artikel 13c des Staatsbeitragsgesetzes vom 16. September 1992 (StBG)2).
-Art. 26
-Unterstützung von Projekten (Art. 34c Abs. 1 Bst. b und c IMG)
+Art. 26 Unterstützung von Projekten (Art. 34c Abs. 1 Bst. b und c IMG)
 1
 Die Förderung von Institutionen, die Medien oder Medienschaffende durch die
 Finanzierung von projektbezogenen oder neuen Medienangeboten unterstützen (Art. 34c Abs. 1 Bst. c IMG), erfolgt in Form von befristeten Beiträgen.
@@ -411,18 +378,16 @@ Die Durchsetzung der Vorgaben des IMG ist durch Auflagen in der Beitragsverfügu
 Für die Unterstützung von Trägerschaften digitaler Infrastrukturen (Art. 34c
 Abs. 1 Bst. b IMG) gelten die Absätze 1 bis 3 sinngemäss.
 
-3.2 Massnahmen zur Förderung der politischen Bildung
-Art. 27
-Förderungsmassnahmen (Art. 34l IMG)
+3.2 Massnahmen zur Förderung der politischen Bildung (Art. 34l IMG) *
+Art. 27 *
 1
-Der Kanton kann den Verein «Polit-Forum Bern» für das Wirken im Bereich
-der politischen Bildung mit jährlichen Betriebsbeiträgen von höchstens 20 Prozent des ausgewiesenen Finanzbedarfs unterstützen.
-2
+Der Kanton kann *
+a * den Verein «Polit-Forum Bern» für das Wirken im Bereich der politischen
+Bildung mit jährlichen Betriebsbeiträgen von höchstens 20 Prozent des
+ausgewiesenen Finanzbedarfs unterstützen,
+b * den Verein «Jugendparlament Kanton Bern» thematisch und logistisch
+sowie gemäss Absatz 2 finanziell unterstützen.
 
-Die Unterstützung weiterer Institutionen mit Angeboten auf dem Gebiet der
-politischen Bildung, insbesondere zur Förderung der politischen Bildung von
-Jugendlichen, erfolgt durch die Gewährung von Betriebs- oder Projektbeiträgen. Die Beiträge belaufen sich in beiden Fällen auf höchstens 20'000 Franken
-pro Jahr und Institution, wobei die Beitragsempfängerin oder der Beitragsempfänger angemessene Eigenleistungen erbringen muss.
 2)
 
 BSG 641.1
@@ -431,14 +396,19 @@ BSG 641.1
 
 107.111
 
+2
+
+Die Unterstützung weiterer Institutionen mit Angeboten auf dem Gebiet der
+politischen Bildung, insbesondere zur Förderung der politischen Bildung von
+Jugendlichen, erfolgt durch die Gewährung von Betriebs- oder Projektbeiträgen. Die Beiträge belaufen sich in beiden Fällen auf höchstens 20'000 Franken
+pro Jahr und Institution, wobei die Beitragsempfängerin oder der Beitragsempfänger angemessene Eigenleistungen erbringen muss.
 3
 
 Für Leistungsverträge und Beitragsverfügungen gelten die Artikel 25 Absatz 3
 und 26 Absatz 3 sinngemäss.
 
 4 Schlussbestimmungen
-Art. 28
-Änderung von Erlassen
+Art. 28 Änderung von Erlassen
 1
 Folgende Erlasse werden geändert:
 a
@@ -456,18 +426,13 @@ der Gesundheits-, Sozial- und Integrationsdirektion (Organisationsverordnung GSI
 Verordnung vom 22. Februar 1995 über die Gebühren der Kantonsverwaltung (Gebührenverordnung; GebV)7),
 Gemeindeverordnung vom 16. Dezember 1998 (GV)8).
 
-Art. 29
-Aufhebung eines Erlasses
+Art. 29 Aufhebung eines Erlasses
 1
 Die Verordnung vom 26. Oktober 1994 über die Information der Bevölkerung
 (Informationsverordnung; IV)9) wird aufgehoben.
-Art. 30
-Inkrafttreten
+Art. 30 Inkrafttreten
 1
 Diese Verordnung tritt am 1. Januar 2024 in Kraft.
-
-Bern, 15. November 2023
-
 3)
 4)
 5)
@@ -484,46 +449,100 @@ BSG 154.21
 BSG 170.111
 BSG 107.111
 
+107.111
+Bern, 15. November 2023
+
+10
 Im Namen des Regierungsrates
 Der Präsident: Müller
 Der Staatsschreiber: Auer
-
-107.111
-
-10
-
-Änderungstabelle - nach Beschluss
-Beschluss
-15.11.2023
-
-Inkrafttreten
-01.01.2024
-
-Element
-Erlass
-
-Änderung
-Erstfassung
-
-BAG-Fundstelle
-23-075
 
 11
 
 107.111
 
-Änderungstabelle - nach Artikel
-Element
-Erlass
-
+Änderungstabelle - nach Beschluss
 Beschluss
 15.11.2023
+30.04.2025
+30.04.2025
+30.04.2025
+30.04.2025
+30.04.2025
 
 Inkrafttreten
 01.01.2024
+01.06.2025
+01.06.2025
+01.06.2025
+01.06.2025
+01.06.2025
+
+Element
+Erlass
+Titel 3.2
+Art. 27
+Art. 27 Abs. 1
+Art. 27 Abs. 1, a
+Art. 27 Abs. 1, b
 
 Änderung
 Erstfassung
+geändert
+Titel geändert
+geändert
+eingefügt
+eingefügt
 
 BAG-Fundstelle
 23-075
+25-052
+25-052
+25-052
+25-052
+25-052
+
+107.111
+
+12
+
+Änderungstabelle - nach Artikel
+Element
+Erlass
+Titel 3.2
+Art. 27
+Art. 27 Abs. 1
+Art. 27 Abs. 1, a
+Art. 27 Abs. 1, b
+
+Beschluss
+15.11.2023
+30.04.2025
+30.04.2025
+30.04.2025
+30.04.2025
+30.04.2025
+
+Inkrafttreten
+01.01.2024
+01.06.2025
+01.06.2025
+01.06.2025
+01.06.2025
+01.06.2025
+
+Änderung
+Erstfassung
+geändert
+Titel geändert
+geändert
+eingefügt
+eingefügt
+
+BAG-Fundstelle
+23-075
+25-052
+25-052
+25-052
+25-052
+25-052
