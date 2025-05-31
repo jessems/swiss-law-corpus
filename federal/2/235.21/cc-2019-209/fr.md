@@ -4,8 +4,8 @@ sr: "235.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2019/209"
 title: "Ordonnance du 22 mars 2019 sur le système d'information Ordipro (Ordonnance Ordipro)"
 lang: "fr"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/209/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2019-209-20230901-fr-xml-3.xml"
+version: "2025-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/209/20250601/fr/xml/fedlex-data-admin-ch-eli-cc-2019-209-20250601-fr-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance<br>sur le système d’information Ordipro
 
 (Ordonnance Ordipro)
 
-du 22 mars 2019 (État le 1<sup>er</sup> septembre 2023)
+du 22 mars 2019 (État le 1<sup>er</sup> juin 2025)
 
 Le Conseil fédéral suisse,
 
@@ -113,7 +113,7 @@ Les services énumérés ci-après peuvent traiter les données mentionnées en 
 
 Les données mentionnées dans l’annexe sont transmises automatiquement et sous forme chiffrée aux services énumérés ci-après:
 
-- a. l’Office fédéral de la statistique: dans le cadre de l’ordonnance du 30 juin 1993 sur les relevés statistiques[^6] et de l’ordonnance du 21 novembre 2007 sur l’harmonisation de registres[^7];
+- a.[^6] l’Office fédéral de la statistique: dans le cadre de l’ordonnance du 30 avril 2025 sur la statistique fédérale[^7] et de l’ordonnance du 21 novembre 2007 sur l’harmonisation de registres[^8];
 - b. la CdC: pour vérifier et attribuer le numéro AVS;
 - c. fedpol: pour effectuer des consultations en ligne conformément à l’art. 6, let. a;
 - d. le SEM: pour effectuer des consultations en ligne conformément à l’art. 6, let. b et c;
@@ -121,7 +121,7 @@ Les données mentionnées dans l’annexe sont transmises automatiquement et sou
 - f. les personnes fournissant des prestations qui ne sont soumises ni à rémunération, ni à la TVA, ni aux droits de douane: pour vérifier leurs droits à exonération;
 - g. les organisations internationales et les représentations visées à l’art. 5, al. 2: pour confirmer les données qu’elles ont saisies et communiquées au sujet des personnes qu’elles ont annoncées;
 - h. les services chargés de tenir les registres des habitants: pour contrôler les mutations effectuées dans les registres des habitants;
-- i. l’organe de perception mentionné à l’art. 69*d* de la loi fédérale du 24 mars 2006 sur la radio et la télévision[^8]: pour percevoir la redevance de radio-télévision;
+- i. l’organe de perception mentionné à l’art. 69*d* de la loi fédérale du 24 mars 2006 sur la radio et la télévision[^9]: pour percevoir la redevance de radio-télévision;
 - j. le Centre d’accueil – Genève Internationale (CAGI): pour remplir ses tâches, en particulier pour soutenir les personnes concernées lors de leur arrivée et de leur intégration en Suisse;
 - k. l’Administration fiscale du canton de Genève: pour vérifier l’assujettissement à l’impôt de titulaires d’une carte de légitimation qui ne bénéficient pas de l’exonération fiscale.
 
@@ -169,19 +169,19 @@ Le Protocole du DFAE et la Mission de Genève édictent un règlement sur le tra
 
 <sup>1</sup> Les accès au système et les traitements qui y sont effectués sont journalisés en permanence.
 
-<sup>2</sup> Les procès-verbaux de journalisation sont conservés pendant un an, séparément du système dans lequel les données personnelles sont traitées.[^9]
+<sup>2</sup> Les procès-verbaux de journalisation sont conservés pendant un an, séparément du système dans lequel les données personnelles sont traitées.[^10]
 
 # Section 5 Dispositions finales
 
 ###### Art. 16 Abrogation d’un autre acte
 
-L’ordonnance Ordipro du 7 juin 2004[^10] est abrogée.
+L’ordonnance Ordipro du 7 juin 2004[^11] est abrogée.
 
 ###### Art. 17 Modification d’autres actes
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-…[^11]
+…[^12]
 
 ###### Art. 18 Entrée en vigueur
 
@@ -571,9 +571,10 @@ Droits de traitement
 [^3]: RS 831.101
 [^4]: Nouvelle teneur selon l’annexe ch. II 10 de l’O du 17 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 800).
 [^5]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589). Il a été tenu compte de cette mod. dans tout le texte.
-[^6]: RS 431.012.1
-[^7]: RS 431.021
-[^8]: RS 784.40
-[^9]: Nouvelle teneur selon l’annexe 2 ch. II 30 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
-[^10]: [RO 2004 2951, 2007 6657 annexe ch. 6 6719 annexe ch. 3, 2009 6937 annexe 4 ch. II 11, 2016 2151 ch. III]
-[^11]: Les mod. peuvent être consultées au RO 2019 1089.
+[^6]: Nouvelle teneur selon l’annexe 3 ch. 3 de l’O du 30 avr. 2025 sur la statistique fédérale, en vigueur depuis le 1er juin 2025 (RO 2025 318).
+[^7]: RS 431.011
+[^8]: RS 431.021
+[^9]: RS 784.40
+[^10]: Nouvelle teneur selon l’annexe 2 ch. II 30 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^11]: [RO 2004 2951, 2007 6657 annexe ch. 6 6719 annexe ch. 3, 2009 6937 annexe 4 ch. II 11, 2016 2151 ch. III]
+[^12]: Les mod. peuvent être consultées au RO 2019 1089.
