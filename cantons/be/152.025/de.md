@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.025"
 title: "Verordnung über das Vernehmlassungs- und das Mitberichtsverfahren"
 lang: "de"
-version: "2023-02-01"
-source: "https://www.lexfind.ch/tolv/242235/de"
+version: "2025-06-01"
+source: "https://www.lexfind.ch/tolv/253360/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22869"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über das Vernehmlassungs- und das Mitberichtsverfahren (VMV)
-vom 21.12.2022 (Stand 01.02.2023)
+vom 21.12.2022 (Stand 01.06.2025)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 79 Absatz 1 Buchstabe c und Artikel 90 Absatz 1 Buchstabe
@@ -42,8 +42,7 @@ bleiben vorbehalten.
 
 2 Vernehmlassungsverfahren
 2.1 Grundsätzliches
-Art. 2
-Zweck
+Art. 2 Zweck
 1
 Das Vernehmlassungsverfahren bezweckt die Anhörung der kantonalen Behörden, der Gemeinden, der Landeskirchen, der politischen Parteien, der
 Arbeitgeber- und Arbeitnehmerorganisationen sowie weiterer interessierter
@@ -63,8 +62,7 @@ BSG 152.01
 2
 
 Es soll Aufschluss geben über die sachliche Richtigkeit, die Vollzugstauglichkeit und die Akzeptanz eines Vorhabens des Kantons.
-Art. 3
-Gegenstand
+Art. 3 Gegenstand
 1
 Ein Vernehmlassungsverfahren wird durchgeführt
 a
@@ -96,8 +94,7 @@ Dekreten,
 Verordnungen,
 Beschlüssen des Grossen Rates.
 
-Art. 4
-Teilnahme
+Art. 4 * Teilnahme
 1
 Jede Behörde, Organisation und natürliche Person kann sich an einem Vernehmlassungsverfahren beteiligen und eine Stellungnahme einreichen.
 2
@@ -134,16 +131,18 @@ l
 die Interessengemeinschaft der jüdischen Gemeinden des Kantons Bern,
 die im Grossen Rat vertretenen politischen Parteien sowie ihre kantonalen
 Jungparteien,
-m die Dachverbände der bernischen Arbeitgeber- und Arbeitnehmerorganisationen sowie die Arbeitnehmerorganisationen des öffentlichen Sektors,
+m der Verein «Jugendparlament Kanton Bern»,
 n
-die Dachverbände bernischer Frauen- und Männerorganisationen,
+die Dachverbände der bernischen Arbeitgeber- und Arbeitnehmerorganisationen sowie die Arbeitnehmerorganisationen des öffentlichen Sektors,
 o
-die Fachkommission für Gleichstellungsfragen,
+die Dachverbände der bernischen Frauen- und Männerorganisationen,
 p
-die Finanzkontrolle,
+die Fachkommission für Gleichstellungsfragen,
 q
-die kantonale Datenschutzaufsichtsstelle (DSA),
+die Finanzkontrolle,
 r
+die kantonale Datenschutzaufsichtsstelle (DSA),
+s
 der Dienst für begleitende Rechtsetzung, jurassische Angelegenheiten
 und Zweisprachigkeit der Staatskanzlei (RJZ).
 3
@@ -154,12 +153,11 @@ die Liste gemäss Absatz 2 mit den in ihren Fachgebieten zusätzlich anzuhörend
 b
 ihrerseits eine Stellungnahme zuhanden der federführenden Direktion
 oder Staatskanzlei einreichen, die nicht öffentlich ist.
-5
+4
 Eröffnet der Grosse Rat oder ein Ratsorgan eine Vernehmlassung, wird zusätzlich der Regierungsrat begrüsst.
 
 2.2 Vorgehen
-Art. 5
-Einleitung
+Art. 5 Einleitung
 1
 Der Regierungsrat beschliesst über die Einleitung eines Vernehmlassungsverfahrens auf Antrag der zuständigen Direktion oder Staatskanzlei.
 2
@@ -170,8 +168,7 @@ Amtssprachen unter Angabe der Frist für die Stellungnahme im Internet.
 
 Die zuständige Direktion oder Staatskanzlei informiert die Adressatinnen und
 Adressaten über die Einleitung eines Vernehmlassungsverfahrens und stellt ihnen die entsprechenden Unterlagen unter Angabe der Frist für die Stellungnahme zur Verfügung.
-Art. 6
-Frist
+Art. 6 Frist
 1
 Die Vernehmlassungsfrist beträgt grundsätzlich drei Monate. Sie bemisst sich
 insbesondere nach Art und Umfang des Geschäfts.
@@ -179,15 +176,13 @@ insbesondere nach Art und Umfang des Geschäfts.
 
 Bei Dringlichkeit können kürzere Fristen angesetzt werden.
 
-Art. 7
-Form
-1
-Die Stellungnahme erfolgt schriftlich.
-
 152.025
 
 4
 
+Art. 7 Form
+1
+Die Stellungnahme erfolgt schriftlich.
 2
 
 Folgende Behörden und Personen müssen ihre Stellungnahme in jener digitalen Form einreichen, welche die Einladung zur Vernehmlassung vorsieht:
@@ -204,8 +199,7 @@ Aus wichtigen Gründen, namentlich bei dringlichen Vorlagen, kann der Regierungs
 
 Das Einreichen einer schriftlichen Stellungnahme bleibt auch im Falle einer
 konferenziellen Anhörung möglich.
-Art. 8
-Auswertung, Veröffentlichung im Internet und Vortrag
+Art. 8 Auswertung, Veröffentlichung im Internet und Vortrag
 1
 Die zuständige Direktion oder Staatskanzlei wertet die Stellungnahmen und
 die Protokolle konferenzieller Anhörungen aus und bereinigt die Vorlage, wobei
@@ -243,16 +237,14 @@ Form und zeigt die Hauptpunkte auf, die bestritten werden.
 
 4 Mitberichtsverfahren
 4.1 Grundsätzliches
-Art. 10
-Zweck
+Art. 10 Zweck
 1
 Das Mitberichtsverfahren dient der Meinungsbildung und der Differenzbereinigung auf Stufe Regierungsrat.
 2
 
 Es ist nicht öffentlich.
 
-Art. 11
-Gegenstand
+Art. 11 Gegenstand
 1
 Ein Mitberichtsverfahren wird durchgeführt:
 a
@@ -289,20 +281,17 @@ beim gesetzestechnischen Nachvollzug von Bestandes- und Gebietsveränderungen ge
 16. März 1998 (GG)4),
 zu Regierungsratsgeschäften in Krisensituationen, wobei die hauptsächlich betroffenen Direktionen oder die hauptsächlich betroffene Staatskanzlei angemessen zu konsultieren sind.
 
-Art. 12
-Zeitpunkt
+Art. 12 Zeitpunkt
 1
 Die Durchführung des Mitberichtsverfahrens erfolgt in der Regel unmittelbar
 vor der Antragstellung der Direktion oder der Staatskanzlei an den Regierungsrat.
-Art. 13
-Form
+Art. 13 Form
 1
 Das Mitberichtsverfahren wird digital durchgeführt.
 2
 
 Bei als «Geheim» klassifizierten Regierungsratsgeschäften kann das Mitberichtsverfahren in Papierform durchgeführt werden.
-Art. 14
-Frist
+Art. 14 Frist
 1
 Die Frist zur Stellungnahme beträgt mindestens drei Wochen.
 2
@@ -318,8 +307,7 @@ Kürzere Fristen sind möglich, wenn
 Dringlichkeit besteht,
 die Direktionen und die Staatskanzlei bereits begrüsst worden sind.
 
-Art. 15
-Ergebnis
+Art. 15 Ergebnis
 1
 Das Ergebnis des Mitberichtsverfahrens ist dem Regierungsrat gemäss Artikel 8 der Verordnung vom 18. Oktober 1995 über die Organisation des Regierungsrates (Organisationsverordnung RR; OrV RR)5) zur Kenntnis zu bringen.
 
@@ -334,16 +322,12 @@ BSG 152.11
 152.025
 
 4.2 Einbezug weiterer Behörden
-Art. 16
-
-Bernjurassischer Rat (BJR) und Rat für französischsprachige
-Angelegenheiten des Verwaltungskreises Biel/Bienne (RFB)
+Art. 16 Bernjurassischer Rat (BJR) und Rat für französischsprachige Angelegenheiten des Verwaltungskreises Biel/Bienne (RFB)
 1
 Der BJR und der RFB sind gemäss den Bestimmungen zur politischen Mitwirkung der Gesetzgebung über das Sonderstatut des Berner Juras und über die
 französischsprachige Minderheit des Verwaltungskreises Biel/Bienne einzubeziehen.
-Art. 17
-
-Dienst für begleitende Rechtsetzung, jurassische Angelegenheiten und Zweisprachigkeit der Staatskanzlei (RJZ)
+Art. 17 Dienst für begleitende Rechtsetzung, jurassische Angelegenheiten
+und Zweisprachigkeit der Staatskanzlei (RJZ)
 1
 Alle Erlassentwürfe, die den Direktionen und der Staatskanzlei zur Stellungnahme unterbreitet werden, werden gleichzeitig dem RJZ zugestellt.
 2
@@ -357,15 +341,12 @@ Ist dies nicht möglich, wird die übersetzte Fassung so rasch als möglich zur
 4
 
 Besondere Fragen der Inkraftsetzung und der amtlichen Veröffentlichung werden spätestens während des Mitberichtsverfahrens mit dem RJZ abgesprochen.
-Art. 18
-Kantonale Datenschutzaufsichtsstelle (DSA)
+Art. 18 Kantonale Datenschutzaufsichtsstelle (DSA)
 1
 Erlassentwürfe und andere Massnahmen gemäss Artikel 34 Absatz 1 Buchstabe k des Datenschutzgesetzes vom 19. Februar 1986 (KDSG) 6), welche die
 Bearbeitung von Personendaten und den Datenschutz betreffen, werden der
 DSA zur Stellungnahme vorgelegt.
-Art. 19
-
-Finanzkontrolle, Büro des Grossen Rates, Parlamentsdienste und
+Art. 19 Finanzkontrolle, Büro des Grossen Rates, Parlamentsdienste und
 Justizverwaltungsleitung
 1
 Erlassentwürfe und andere Geschäfte werden wie folgt zur Stellungnahme
@@ -403,12 +384,10 @@ Er kann diese Stellungnahmen mit anderen Kantonen koordinieren.
 Die Stellungnahmen zu Vorlagen des Bundes werden im Internet veröffentlicht.
 
 6 Schlussbestimmungen
-Art. 21
-Aufhebung eines Erlasses
+Art. 21 Aufhebung eines Erlasses
 1
 Die Verordnung vom 26. Juni 1996 über das Vernehmlassungs- und das Mitberichtsverfahren (VMV)7) wird aufgehoben.
-Art. 22
-Inkrafttreten
+Art. 22 Inkrafttreten
 1
 Diese Verordnung tritt am 1. Februar 2023 in Kraft.
 
@@ -429,18 +408,23 @@ Der Staatsschreiber: Auer
 Änderungstabelle - nach Beschluss
 Beschluss
 21.12.2022
+30.04.2025
 
 Inkrafttreten
 01.02.2023
+01.06.2025
 
 Element
 Erlass
+Art. 4
 
 Änderung
 Erstfassung
+geändert
 
 BAG-Fundstelle
 23-002
+25-052
 
 152.025
 
@@ -449,15 +433,20 @@ BAG-Fundstelle
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Art. 4
 
 Beschluss
 21.12.2022
+30.04.2025
 
 Inkrafttreten
 01.02.2023
+01.06.2025
 
 Änderung
 Erstfassung
+geändert
 
 BAG-Fundstelle
 23-002
+25-052
