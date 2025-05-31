@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "917"
 title: "Verordnung über die kontrollierte Ursprungsbezeichnung für Weine"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/251990/de"
+version: "2025-06-01"
+source: "https://www.lexfind.ch/tolv/253316/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10854"
 format: "pdf"
 ---
@@ -13,14 +13,14 @@ Nr. 917
 Verordnung
 über die kontrollierte Ursprungsbezeichnung
 für Weine
-vom 7. Juli 2009 (Stand 1. Januar 2015)
+vom 7. Juli 2009 (Stand 1. Juni 2025)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf Artikel 178 Absatz 2 des Bundesgesetzes über die Landwirtschaft vom
 29. April 19811, Artikel 21 der Verordnung über den Rebbau und die Einfuhr von Wein
-vom 14. November 20072, Artikel 8 Absatz 5 und Anhang 2 der Verordnung des EDI
-über alkoholische Getränke vom 29. November 20133 sowie auf § 133 der Kantonalen
-Landwirtschaftsverordnung vom 3. November 19984,
+vom 14. November 20072, Anhang 9 der Verordnung des EDI über Getränke vom
+16. Dezember 20163 sowie auf § 133 der Kantonalen Landwirtschaftsverordnung vom
+3. November 19984,
 auf Antrag des Bau-, Umwelt- und Wirtschaftsdepartementes, *
 beschliesst:
 
@@ -51,7 +51,7 @@ Rebflächen, aus denen Weine mit kontrollierter Ursprungsbezeichnung (KUB-/AOCWe
 
 SR 910.1
 SR 916.140
-SR 817.022.110
+SR 817.022.12
 SRL Nr. 903
 Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses.
 
@@ -88,7 +88,7 @@ KUB-/AOC-Weine dürfen nur aus den Rebsorten, die im Anhang 1 aufgeführt sind, 
 
 2
 
-Die verarbeiteten Rebsorten sind auf der Flasche anzugeben.
+Auf dem Flaschenetikett sind die Rebsorten anzugeben, aus denen der Wein zu mindestens 85 Prozent zusammengesetzt ist. Die Rebsorten sind in absteigender Reihenfolge ihres Mengenanteils aufzuführen. Ausgenommen davon sind Schaumweine. *
 
 § 5
 
@@ -126,10 +126,9 @@ Nr. 917
 § 8*
 
 Methoden der Weinbereitung
-KUB-/AOC-Weine müssen nach den im Anhang 3 aufgeführten anerkannten Methoden der guten önologischen Herstellungspraxis bereitet sein, und es müssen dabei mit
-Ausnahme der Anhebung des Gesamtalkoholgehalts die dafür geltenden Grenzen und
-Bedingungen gemäss Anhang 2 zur Verordnung des EDI über alkoholische Getränke
-vom 29. November 20135 eingehalten werden.
+KUB-/AOC-Weine müssen nach den anerkannten Methoden der guten önologischen
+Herstellungspraxis gemäss der Verordnung des EDI über Getränke vom 16. Dezember
+20165 bereitet sein. *
 1
 
 2
@@ -174,12 +173,15 @@ Weinspezifische Begriffe
 Es gelten die folgenden Begriffsbestimmungen:
 a.
 Auslese/Sélection/Selezione: KUB-/AOC-Wein, der aus Trauben überdurchschnittlicher Qualität stammt oder einem speziellen Kelterungsverfahren unterzogen wurde.
+b.
+Schloss/Château/Castello: repräsentatives Gebäude im Anbaugebiet, das traditionsgemäss als Schloss bezeichnet wird, mit Reben und Verarbeitungsräumen.
+c. * …
 1
 
 5
 6
 
-SR 817.022.110
+SR 817.022.12
 Gemäss Änderung vom 22. Oktober 2013, in Kraft seit dem 1. Januar 2014 (G 2013 563), wurde in
 § 9 die Bezeichnung «Dienststelle Lebensmittelkontrolle und Veterinärwesen» durch «Dienststelle
 Lebensmittelkontrolle und Verbraucherschutz» ersetzt.
@@ -188,10 +190,13 @@ Lebensmittelkontrolle und Verbraucherschutz» ersetzt.
 
 Nr. 917
 
-b.
+d. *
+e. *
 
-Schloss/Château/Castello: repräsentatives Gebäude im Anbaugebiet, das traditionsgemäss als Schloss bezeichnet wird, mit Reben und Verarbeitungsräumen.
-…
+f. *
+g. *
+h. *
+
 Roséwein: darf höchstens 10 Prozent Weisswein enthalten.
 Reserve/Riserva: KUB-/AOC-Rotwein, der nach einem Reifungsprozess von mindestens 18 Monaten ab dem 1. Oktober des Erntejahrs auf den Markt gelangt.
 KUB-/ AOC-Weisswein, der nach einem Reifungsprozess von mindestens 12 Monaten ab dem 1. Oktober des Erntejahrs auf den Markt gelangt.
@@ -200,14 +205,6 @@ Beerenauslese: KUB-/AOC-Wein aus Trauben mit Edelfäulebefall und einem natürli
 Konzentration.
 Strohwein: KUB-/AOC-Wein aus weissen oder roten, auf Stroh, Horden, Lattenkisten oder nach einer anderen geeigneten Methode getrockneten Trauben, ohne
 Anreicherung bzw. Konzentration.
-
-c. *
-d. *
-e. *
-
-f. *
-g. *
-h. *
 
 § 12
 
@@ -241,9 +238,12 @@ Nr. 917
 Element
 Erlass
 Ingress
+Ingress
+§ 4 Abs. 2
 §6
 §7
 §8
+§ 8 Abs. 1
 § 9 Abs. 4
 § 9 Abs. 5
 § 11 Abs. 1, c.
@@ -254,13 +254,17 @@ Ingress
 § 11 Abs. 1, h.
 Anhang 1
 Anhang 3
+Anhang 3
 
 Beschlussdatum
 07.07.2009
 28.11.2014
+15.04.2025
+15.04.2025
 21.09.2010
 21.09.2010
 28.11.2014
+15.04.2025
 21.09.2010
 21.09.2010
 21.09.2010
@@ -271,13 +275,17 @@ Beschlussdatum
 28.11.2014
 28.11.2014
 28.11.2014
+15.04.2025
 
 Inkrafttreten
 01.08.2009
 01.01.2015
+01.06.2025
+01.06.2025
 01.10.2010
 01.10.2010
 01.01.2015
+01.06.2025
 01.10.2010
 01.10.2010
 01.10.2010
@@ -288,9 +296,13 @@ Inkrafttreten
 01.01.2015
 01.01.2015
 01.01.2015
+01.06.2025
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -305,13 +317,17 @@ eingefügt
 eingefügt
 Inhalt geändert
 Inhalt geändert
+aufgehoben
 
 Fundstelle G
 G 2009 241
 G 2014 408
+G 2025-042
+G 2025-042
 G 2010 230
 G 2010 230
 G 2014 408
+G 2025-042
 G 2010 230
 G 2010 230
 G 2010 230
@@ -322,6 +338,7 @@ G 2014 408
 G 2014 408
 G 2014 408
 G 2014 408
+G 2025-042
 
 6
 
@@ -344,6 +361,10 @@ Beschlussdatum
 28.11.2014
 28.11.2014
 28.11.2014
+15.04.2025
+15.04.2025
+15.04.2025
+15.04.2025
 
 Inkrafttreten
 01.08.2009
@@ -361,6 +382,10 @@ Inkrafttreten
 01.01.2015
 01.01.2015
 01.01.2015
+01.06.2025
+01.06.2025
+01.06.2025
+01.06.2025
 
 Element
 Erlass
@@ -377,6 +402,10 @@ Ingress
 § 11 Abs. 1, g.
 § 11 Abs. 1, h.
 Anhang 1
+Anhang 3
+Ingress
+§ 4 Abs. 2
+§ 8 Abs. 1
 Anhang 3
 
 Änderung
@@ -395,6 +424,10 @@ eingefügt
 eingefügt
 Inhalt geändert
 Inhalt geändert
+geändert
+geändert
+geändert
+aufgehoben
 
 Fundstelle G
 G 2009 241
@@ -412,6 +445,10 @@ G 2014 408
 G 2014 408
 G 2014 408
 G 2014 408
+G 2025-042
+G 2025-042
+G 2025-042
+G 2025-042
 
 Nr. 917-A1
 
@@ -543,111 +580,3 @@ sind folgende Anbaumethoden zugelassen:
 1. Stickelbau
 2. Drahtbau im Direktzug
 3. Drahtbau in Querterrassenlagen
-
-Nr. 917-A3
-
-1
-Anhang 3
-(Stand 01.01.2015)
-
-Verzeichnis der zugelassenen Methoden der
-Weinbereitung (§ 8)
-Für die Produktion von Weinen mit kontrollierter Ursprungsbezeichnung (KUB/AOC)
-sind die folgenden önologischen Verfahren und Behandlungen zugelassen:
-1. Belüftung oder Sauerstoffanreicherung mit gasförmigem Sauerstoff
-2. thermische Behandlung
-3. Zentrifugierung und Filtrierung, mit oder ohne inerte Filterhilfsstoffe
-4. Verwendung von Kohlendioxid, Argon oder Stickstoff, auch gemischt, damit eine
-inerte Atmosphäre hergestellt wird und das Erzeugnis vor Luft geschützt behandelt
-werden kann
-5. Verwendung von Weinhefen, trocken oder in Weinsuspension
-6. Verwendung eines oder mehrerer der folgenden Stoffe zur Förderung der Hefebildung, eventuell ergänzt durch einen inerten Träger aus mikrokristalliner Cellulose:
-– Zusatz von Diammoniumphosphat oder Ammoniumsulfat
-– Zusatz von Ammoniumbisulfit
-– Zusatz von Thiaminium-Dichlorhydrat
-7. Verwendung von Schwefeldioxid (SO2), Kaliumbisulfit oder Kaliummetabisulfit
-(Kaliumdisulfit oder Kaliumpyrosulfit), von Kalziumbisulfit, Kalziumsulfit, Natriumdisulfit, Natriumbisulfit, Natriumsulfit
-8. Entschwefelung durch physikalische Verfahren
-9. Behandlung mit önologischer Holzkohle (Aktivkohle)
-10. Klärung durch einen oder mehrere der folgenden önologischen Stoffe:
-1. Speisegelatine
-2. Proteine pflanzlichen Ursprungs aus Weizen oder Erbsen
-3. Hausenblase
-4. Kasein und Kaliumkaseinate
-5. Eieralbumin
-6. Bentonit
-7. Siliziumdioxid in Form von Gel oder kolloidaler Lösung
-8. Kaolinerde
-9. Tannin
-10. Chitosan aus Pilzen
-11. Chitin-Glucan aus Pilzen
-11. Verwendung von Sorbinsäure, von Kaliumsorbat oder Kalziumsorbat
-12. Verwendung von L(+)-Weinsäure, L(-)-Apfelsäure, DL(-)-Apfelsäure oder Milchsäure für die Säuerung
-
-2
-
-Nr. XXX-A1
-
-13. Verwendung eines oder mehrerer der folgenden Stoffe für die Entsäuerung:
-– neutrales Kaliumtartrat
-– Kaliumbikarbonat
-– Kalziumkarbonat, gegebenenfalls mit geringen Mengen von Doppelkalziumsalz
-der L(+)-Weinsäure und der L(-)-Apfelsäure
-– Kalziumtartrat
-– L(+)-Weinsäure
-– eine homogene Zubereitung von Weinsäure und Kalziumkarbonat zu gleichen
-Teilen, fein gemahlen
-14. Verwendung von Heferindenzubereitungen
-15. Verwendung von Polyvinylpolypyrrolidon
-16. Verwendung von Milchsäurebakterien
-17. Zusatz von Lysozym
-18. Zusatz von L-Ascorbinsäure
-19. Verwendung von Ionenaustauschharzen
-20. in trockenen Weinen Verwendung von frischen, gesunden und nicht verdünnten
-Weinhefen, die Hefen aus der jüngsten Bereitung trockener Weine enthalten
-21. Einleitung von Argon oder Stickstoff
-22. Zusatz von Kohlendioxid
-23. Zusatz von Zitronensäure für den Ausbau des Weins
-24. Zusatz von Tannin
-25. Behandlung:
-– von Weissweinen und Roséweinen mit Kaliumhexacyanoferrat
-– von Rotweinen mit Kaliumhexacyanoferrat oder mit Kalziumphytat
-26. Zusatz von Metaweinsäure
-27. Verwendung von Gummi arabicum
-28. Verwendung von DL-Weinsäure (Traubensäure), oder ihres neutralen Kaliumsalzes,
-um das überschüssige Kalzium niederzuschlagen
-29. Verwendung zur Förderung der Ausfällung des Weinsteins:
-– von Kaliumbitartrat oder Kaliumhydrogentartrat
-– von Kalziumtartrat
-30. Verwendung von Kupfersulfat oder Kupfercitrat zur Beseitigung eines geschmacklichen oder geruchlichen Mangels des Weines
-31. Zusatz von Caramel im Sinne von Anhang 1 Buchstabe a der Zusatzstoffverordnung
-vom 25. November 20131 zur Verstärkung der Farbe
-32. Zusatz von Dimethyldicarbonat (DMDC) zu Wein, um seine mikrobiologische Stabilisierung zu gewährleisten
-33. Zusatz von Hefe-Mannoproteinen zur Weinstein- und Eiweissstabilisierung
-34. Behandlung durch Elektrodialyse zur Weinsteinstabilisierung
-35. Anwendung von Urease zur Verringerung des Harnstoffgehalts im Wein
-
-1
-
-SR 817.022.31
-
-Nr. 917-A3
-36. Verwendung von Eichenholzstücken für die Weinbereitung und den Weinausbau,
-einschliesslich für die Gärung von frischen Weintrauben und Traubenmost
-37. Verwendung:
-– von Kalziumalginat
-– von Kaliumalginat
-38. teilweise Entalkoholisierung von Wein
-39. Verwendung von Polyvinylimidazol- und Polyvinylpolypyrrolidon-Copolymeren
-(PVI/PVP) zur Senkung des Kupfer-, Eisen- und Schwermetallgehalts
-40. Zusatz von Carboxymethylcellulose (Cellulosegummi) zur Weinsteinstabilisierung
-41. Behandlung mit Kationenaustauschern zur Weinsteinstabilisierung
-42. Behandlung mit Chitosan aus Pilzen
-43. Behandlung mit Chitin-Glucan aus Pilzen
-44. Verwendung von önologischen enzymatischen Zubereitungen für die Mazeration,
-die Klärung, die Stabilisierung, die Filtration und die Feststellung von im Traubenmost und im Wein vorhandenen aromatischen Vorgängern der Traube
-45. Süssung von Wein
-46. Anreicherung der frischen Weintrauben, des Traubenmostes, des teilweise vergorenen Traubenmostes, des Jungweins und des Weins
-47. Anwendung von Gold und/oder Silber
-
-3
