@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "450.11"
 title: "LOI sur la protection du patrimoine naturel et paysager"
 lang: "fr"
-version: "2024-07-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/73d84615-8e4c-4161-b3d9-81859d5c3a75/html"
+version: "2025-06-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/450.11?id=4a786a8c-4557-4af3-8af3-8f3e90811acf"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23025"
 format: "portal-html"
 ---
@@ -457,6 +457,40 @@ décrète
 
 <sup>2</sup> La subvention est calculée conformément à la loi du 3 décembre 1957 sur la police des eaux dépendant du domaine public[^10] (LPDP).
 
+### Section IV Mesures spécifiques pour le Mormont[^11]
+
+###### Art. 33a Principes[^12]
+
+<sup>1</sup> La colline du Mormont et ses milieux naturels et historiques attenants sont protégés, notamment pour leur rôle clé dans l'infrastructure écologique cantonale et la conservation du patrimoine archéologique et historique.
+
+<sup>2</sup> La protection est assurée par un plan d'affectation cantonal (PAC) qui en précise l'étendue.
+
+<sup>3</sup> Le PAC et son règlement ont notamment les objectifs suivants :
+
+- a. assurer la protection des valeurs paysagères et naturelles emblématiques du Mormont ;
+- b. assurer, pendant et après l'extraction complète des ressources incluses dans les périmètres de Mormont 6 et de La Birette, l'absence de nouvelle extension ;
+- c. permettre un comblement en cours d'exploitation aussi rapide que possible en vue d'atténuer les atteintes paysagères de l'exploitation ;
+- d. favoriser le transit de la faune par une restauration et la protection des corridors faunistiques qui le traversent ou le bordent ;
+- e. encourager la mise en réseau des milieux naturels (au sein du périmètre, mais aussi avec les milieux naturels environnants), notamment avec ceux du PAC Venoge et de la plaine de l'Orbe, via le canal d'Entreroches ;
+- f. préserver la mosaïque des milieux thermophiles et améliorer si besoin leur étendue et leur qualité pour favoriser les espèces rares et emblématiques ;
+- g. prendre en considération la protection du patrimoine archéologique et historique, notamment les fours à chaux, ainsi que les traces de l'ancien canal d'Entreroches, tant pour sa substance que pour son caractère paysager ;
+- h. encourager une gestion agricole et forestière qui soit favorable à la biodiversité et qui puisse contribuer à renforcer l'infrastructure écologique ;
+- i. éviter la réalisation ou l'exploitation de tout ouvrage ou installation qui pourrait contrecarrer les objectifs énoncés sous les lettres a, et c à h, hormis ceux nécessaires dans le cadre de la lettre b.
+
+###### Art. 33b Etablissement et adoption du plan[^13]
+
+<sup>1</sup> L'élaboration du PAC est conduite par le service en charge de l'aménagement du territoire, en collaboration avec le service en charge des carrières et de la protection de l'environnement.
+
+<sup>2</sup> Les articles 12 à 14 LATC s'appliquent à la procédure d'établissement et de modification du PAC.
+
+<sup>3</sup> Le Conseil d'Etat statue sur le PAC et sur les oppositions par une décision motivée.
+
+<sup>4</sup> La décision du Conseil d'Etat est susceptible d'un recours auprès du Tribunal cantonal avec libre pouvoir d'examen.
+
+###### Art. 33c Financement[^14]
+
+<sup>1</sup> Le financement des mesures d'entretien et de mise en réseau des milieux naturels peut faire l'objet d'un subventionnement conformément aux dispositions de l'article 56 et du règlement d'application.
+
 ## Chapitre V Prévention, réduction et réparation des atteintes
 
 ### Section I Prévention des atteintes
@@ -471,13 +505,13 @@ décrète
 
 ###### Art. 35 Interventions et aménagements portant atteinte au patrimoine naturel et paysager
 
-<sup>1</sup> L'usage de produits phytosanitaires et d'engrais est soumis aux restrictions de l'Ordonnance du 18 mai 2005 sur la réduction des risques liés aux produits chimiques[^11] (ORRChim).
+<sup>1</sup> L'usage de produits phytosanitaires et d'engrais est soumis aux restrictions de l'Ordonnance du 18 mai 2005 sur la réduction des risques liés aux produits chimiques[^15] (ORRChim).
 
 <sup>2</sup> Les opérations mécaniques lourdes susceptibles d'entraîner une modification de la nature et de la structure du sol ou de porter atteinte au système racinaire sont interdites dans:
 
 - a. les objets mentionnés aux articles 19, alinéas 2 et 3, et 20, alinéa 1, lettres a, b, e et f;
-- b. les prairies extensives et peu intensives constituant des surfaces de promotion de la biodiversité au sens de l'ordonnance du 23 octobre 2013 sur les paiements directs versés dans l'agriculture[^12] (OPD), quel que soit leur niveau de qualité, dans la surface agricole utile et dans la zone d'estivage;
-- c. les pâturages constituant des surfaces de promotion de la biodiversité au sens de l'OPD[^12], quel que soit leur niveau de qualité;
+- b. les prairies extensives et peu intensives constituant des surfaces de promotion de la biodiversité au sens de l'ordonnance du 23 octobre 2013 sur les paiements directs versés dans l'agriculture[^16] (OPD), quel que soit leur niveau de qualité, dans la surface agricole utile et dans la zone d'estivage;
+- c. les pâturages constituant des surfaces de promotion de la biodiversité au sens de l'OPD[^16], quel que soit leur niveau de qualité;
 - d. les zones d'estivage, à moins que celles-ci soient au bénéfice d'une dérogation accordée après une pesée complète des intérêts.
 
 <sup>3</sup> Des dérogations peuvent être accordées par le service pour le réensemencement des surfaces mentionnées à l'alinéa 2, lettres b, c et d, après préavis du service en charge de l'agriculture
@@ -646,13 +680,13 @@ décrète
 
 <sup>2</sup> Le service veille à ce que les propriétaires fonciers ou les exploitants qui, par souci de garantir la protection visée, prennent des mesures allant au-delà des exigences légales ou assurent une prestation sans avantage lucratif correspondant aient droit à une juste indemnité.
 
-<sup>3</sup> La gestion et le suivi des subventions sont assurés conformément aux dispositions de la législation sur les subventions[^13][^14].
+<sup>3</sup> La gestion et le suivi des subventions sont assurés conformément aux dispositions de la législation sur les subventions[^17][^18].
 
 ###### Art. 55 Conditions d'octroi
 
 <sup>1</sup> L'octroi d'une subvention peut être assorti de charges ou de conditions.
 
-<sup>2</sup> Le bénéficiaire de subventions cantonales dont le montant est égal ou supérieur à cent mille francs soumet ses comptes au contrôle d'un organe de révision selon les prescriptions du code des obligations[^15] (CO).
+<sup>2</sup> Le bénéficiaire de subventions cantonales dont le montant est égal ou supérieur à cent mille francs soumet ses comptes au contrôle d'un organe de révision selon les prescriptions du code des obligations[^19] (CO).
 
 ###### Art. 56 Mesures subventionnées
 
@@ -709,9 +743,9 @@ décrète
 
 <sup>1</sup> La surveillance par le canton au sens de l'article 60, alinéa 1 de la présente loi est assurée par les agents de la police faune-nature.
 
-<sup>2</sup> Ces agents sont soumis à la législation sur le personnel de l'Etat de Vaud[^16][^17].
+<sup>2</sup> Ces agents sont soumis à la législation sur le personnel de l'Etat de Vaud[^20][^21].
 
-<sup>3</sup> Ils sont dotés de compétences de police et peuvent délivrer des amendes d'ordre de droit fédéral et de droit cantonal. Pour le surplus, les articles 68 à 74 et 76 LFaune[^18] leur sont applicables par analogie.
+<sup>3</sup> Ils sont dotés de compétences de police et peuvent délivrer des amendes d'ordre de droit fédéral et de droit cantonal. Pour le surplus, les articles 68 à 74 et 76 LFaune[^22] leur sont applicables par analogie.
 
 ### Section II Dispositions pénales
 
@@ -721,7 +755,7 @@ décrète
 
 <sup>2</sup> La tentative et la complicité sont punissables.
 
-<sup>3</sup> La poursuite s'exerce conformément à la loi du 19 mai 2009 sur les contraventions[^19] (LContr), sous réserve de la procédure d'amendes d'ordre prévue par la présente loi.
+<sup>3</sup> La poursuite s'exerce conformément à la loi du 19 mai 2009 sur les contraventions[^23] (LContr), sous réserve de la procédure d'amendes d'ordre prévue par la présente loi.
 
 <sup>4</sup> Lors de l'adoption de dispositions d'application et de mesures de protection, l'autorité compétente veille à ce que la violation des dispositions mentionnées à l'article 24a, alinéa 1, lettre b LPN[^2] soit déclarée punissable.
 
@@ -733,13 +767,13 @@ décrète
 
 <sup>1</sup> Le règlement d'application énumère les infractions à la présente loi et aux dispositions d'exécution qui peuvent être sanctionnées par une amende d'ordre.
 
-<sup>2</sup> La procédure d'amendes d'ordre prévue par la loi fédérale du 18 mars 2016 sur les amendes d'ordre[^20] (LAO ; RS 314.1) est directement applicable aux contraventions au droit cantonal.
+<sup>2</sup> La procédure d'amendes d'ordre prévue par la loi fédérale du 18 mars 2016 sur les amendes d'ordre[^24] (LAO ; RS 314.1) est directement applicable aux contraventions au droit cantonal.
 
 ### Section III Voies de droit
 
 ###### Art. 65 Principe
 
-<sup>1</sup> Les décisions prises en application de la présente loi sont sujettes à recours conformément à la loi du 28 octobre 2008 sur la procédure administrative[^21] (LPA-VD).
+<sup>1</sup> Les décisions prises en application de la présente loi sont sujettes à recours conformément à la loi du 28 octobre 2008 sur la procédure administrative[^25] (LPA-VD).
 
 <sup>2</sup> L'autorité publie ses décisions dans la Feuille des avis officiels du canton de Vaud. Elle les notifie au surplus aux communes concernées et aux organisations visées à l'article 66 alinéa 2 de la présente loi.
 
@@ -770,7 +804,7 @@ décrète
 
 ###### Art. 68 Hypothèque légale
 
-<sup>1</sup> Les créances résultant de la présente loi ainsi que le remboursement des frais assumés par le canton pour l'exécution des décisions par substitution sont garantis par une hypothèque légale privilégiée, conformément au code de droit privé judiciaire vaudois du 12 janvier 2010[^22] (CDPJ).
+<sup>1</sup> Les créances résultant de la présente loi ainsi que le remboursement des frais assumés par le canton pour l'exécution des décisions par substitution sont garantis par une hypothèque légale privilégiée, conformément au code de droit privé judiciaire vaudois du 12 janvier 2010[^26] (CDPJ).
 
 <sup>2</sup> L'hypothèque d'un montant supérieur à mille francs est inscrite au registre foncier sur réquisition du service indiquant le nom du débiteur, les immeubles grevés et la durée de l'hypothèque.
 
@@ -778,7 +812,7 @@ décrète
 
 ###### Art. 69 Géodonnées de base relevant du droit cantonal
 
-<sup>1</sup> Sont des géodonnées de base au sens de la loi cantonale du 8 mai 2012 sur la géoinformation[^23] (LGéo-VD):
+<sup>1</sup> Sont des géodonnées de base au sens de la loi cantonale du 8 mai 2012 sur la géoinformation[^27] (LGéo-VD):
 
 - a. L'inventaire des éléments de mise en réseau des biotopes d'importance nationale, régionale ou locale;
 - b. L'inventaire des arbres remarquables;
@@ -803,7 +837,7 @@ décrète
 
 <sup>2</sup> Les objets du patrimoine naturel et paysager inscrits dans un inventaire cantonal avant l'entrée en vigueur de la présente loi sont repris d'office dans les inventaires cantonaux visés aux articles 19 et suivants. Ils sont inscrits au CRDPPF, au plus tard dans un délai de quatre ans suivant l'entrée en vigueur de la présente loi.
 
-<sup>3</sup> Sont et demeurent protégés en vertu de la présente loi les objets du patrimoine naturel et paysager classés selon la loi du 10 décembre 1969 sur la protection de la nature, des monuments et des sites[^24] (LPNMS). Les contrats ou autres mesures de protection ou de gestion prises en application de ladite loi subsistent également.
+<sup>3</sup> Sont et demeurent protégés en vertu de la présente loi les objets du patrimoine naturel et paysager classés selon la loi du 10 décembre 1969 sur la protection de la nature, des monuments et des sites[^28] (LPNMS). Les contrats ou autres mesures de protection ou de gestion prises en application de ladite loi subsistent également.
 
 <sup>4</sup> Jusqu'à l'adoption des inventaires prévus aux articles 19 et suivants, toute intervention susceptible de porter atteinte à un biotope digne de protection au sens de l'article 14, alinéa 3 de l'ordonnance fédérale du 16 janvier 1991 sur la protection de la nature et du paysage[^3] (OPN) ou à une espèce protégée au sens de l'article 20 OPN est soumise à une autorisation spéciale du service.
 
@@ -811,7 +845,7 @@ décrète
 
 ###### Art. 72 Abrogation
 
-<sup>1</sup> La loi du 10 décembre 1969 sur la protection de la nature et des sites[^25] (LPNS) est abrogée.
+<sup>1</sup> La loi du 10 décembre 1969 sur la protection de la nature et des sites[^29] (LPNS) est abrogée.
 
 ###### Art. 73 Exécution
 
@@ -827,18 +861,22 @@ décrète
 [^8]: Loi forestière du 08.05.2012 (BLV 921.01)
 [^9]: Loi du 07.09.2010 sur l'agriculture vaudoise (BLV 910.03)
 [^10]: Loi du 03.12.1957 sur la police des eaux dépendant du domaine public (BLV 721.01)
-[^11]: Ordonnance du 18.05.2005 sur la réduction des risques liés à l’utilisation de substances, de préparations et d’objets particulièrement dangereux, RS 814.81
-[^12]: Ordonnance du 23.10.2013 sur les paiements directs versés dans l'agriculture, RS 910.13
-[^13]: Loi du 22.02.2005 sur les subventions (BLV 610.15)
-[^14]: Règlement du 22.11.2006 d'application de la loi du 22.02.2005 sur les subventions ( BLV 610.15.1)
-[^15]: Code des obligations du 30 mars 1911, RS 220
-[^16]: Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
-[^17]: Règlement du 09.12.2002 d'application de la loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31.1)
-[^18]: Loi du 28.02.1989 sur la faune (BLV 922.03)
-[^19]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
-[^20]: Loi fédérale du 18.03.2016 sur les amendes d’ordre, RS 314.1
-[^21]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
-[^22]: Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
-[^23]: Loi du 08.05.2012 sur la géoinformation (BLV 510.62)
-[^24]: Loi du 10.12.1969 sur la protection de la nature, des monuments et des sites (BLV 450.11)
-[^25]: Loi du 10.12.1969 sur la protection de la nature et des sites (BLV 450.11)
+[^11]: Historique: Modif. 2 du 25.02.2025 (Introduction ; entrée en vigueur au 01.06.2025)
+[^12]: Historique: Modif. 2 du 25.02.2025 (Introduction Art. 33a; entrée en vigueur au 01.06.2025)
+[^13]: Historique: Modif. 2 du 25.02.2025 (Introduction Art. 33b; entrée en vigueur au 01.06.2025)
+[^14]: Historique: Modif. 2 du 25.02.2025 (Introduction tArt; entrée en vigueur au 01.06.2025; Introduction Al. 1; entrée en vigueur au 01.06.2025; Introduction Art. 33c; entrée en vigueur au 01.06.2025)
+[^15]: Ordonnance du 18.05.2005 sur la réduction des risques liés à l’utilisation de substances, de préparations et d’objets particulièrement dangereux, RS 814.81
+[^16]: Ordonnance du 23.10.2013 sur les paiements directs versés dans l'agriculture, RS 910.13
+[^17]: Loi du 22.02.2005 sur les subventions (BLV 610.15)
+[^18]: Règlement du 22.11.2006 d'application de la loi du 22.02.2005 sur les subventions ( BLV 610.15.1)
+[^19]: Code des obligations du 30 mars 1911, RS 220
+[^20]: Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
+[^21]: Règlement du 09.12.2002 d'application de la loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31.1)
+[^22]: Loi du 28.02.1989 sur la faune (BLV 922.03)
+[^23]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
+[^24]: Loi fédérale du 18.03.2016 sur les amendes d’ordre, RS 314.1
+[^25]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+[^26]: Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
+[^27]: Loi du 08.05.2012 sur la géoinformation (BLV 510.62)
+[^28]: Loi du 10.12.1969 sur la protection de la nature, des monuments et des sites (BLV 450.11)
+[^29]: Loi du 10.12.1969 sur la protection de la nature et des sites (BLV 450.11)
