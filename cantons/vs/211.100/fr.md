@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "211.100"
 title: "Ausführungsverordnung zum Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 lang: "fr"
-version: "2020-07-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/211.100/versions/2657/show_as_json"
+version: "2025-06-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/211.100/versions/3491/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19201"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance<br>générale d'exécution de la loi d'application du code civil suis
 
 (OELACC)
 
-du 04.10.2000 (état 01.07.2020)
+du 04.10.2000 (état 01.06.2025)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -73,7 +73,7 @@ ordonne:
 - f) autoriser l'adoption (art. 268 CC);
 - g) \* …
 - h) délivrer, retirer, révoquer les autorisations et prendre toute autre décision relative à l'activité de courtage transnationale visant à la conclusion d'un mariage ou à l'établissement d'un partenariat (art. 406c CO);
-- i) exercer la surveillance en matière de registre du commerce (art. 927 al. 3 CO).
+- i) \* exercer la surveillance administrative et disciplinaire sur les offices du registre du commerce conformément au droit fédéral.
 
 <sup>2</sup> Le département dont relève les finances est compétent pour poursuivre l'exécution de charges contenues dans des libéralités entre vifs ou à cause de mort, lorsque l'exécution de ces charges intéresse le canton ou plusieurs districts (art. 482 CC, 246 al. 2 CO). \*
 
@@ -390,9 +390,9 @@ ordonne:
 
 ###### Art. 32 Autorité cantonale de surveillance
 
-<sup>1</sup> Le département dont relève la sécurité est l'autorité chargée de la surveillance du registre du commerce dans l'ensemble du canton. \*
+<sup>1</sup> … \*
 
-<sup>2</sup> Il exerce toutes les tâches assignées par le droit fédéral à l'autorité cantonale de surveillance. \*
+<sup>2</sup> Le département dont relève la sécurité exerce les tâches assignées à l'autorité cantonale de surveillance selon l'article 4 alinéa 1 lettre i. \*
 
 - a) \* …
 - b) \* …
@@ -406,7 +406,7 @@ ordonne:
 
 ###### Art. 33 Procédure
 
-<sup>1</sup> La procédure devant l'autorité cantonale de surveillance est régie par la loi sur la procédure et la juridiction administratives; toutefois, les dispositions de la procédure sommaire en droit pénal administratif ne s'appliquent pas au prononcé des amendes d'ordre.
+<sup>1</sup> La procédure devant l'autorité cantonale de surveillance est régie par la loi sur la procédure et la juridiction administratives. \*
 
 <sup>2</sup> Les décisions de l'autorité cantonale de surveillance sont susceptibles de recours à un juge du Tribunal cantonal. \*
 
@@ -578,6 +578,10 @@ RCV BO/Abl. 44/2000
 | 19.09.2012 | 01.01.2013 | Art. 41 | abrogé | BO/Abl. 39/2012 |
 | 20.05.2020 | 01.07.2020 | Art. 16 al. 2 | modifié | RO/AGS 2020-040 |
 | 20.05.2020 | 01.07.2020 | Art. 19 al. 3 | modifié | RO/AGS 2020-040 |
+| 26.03.2025 | 01.06.2025 | Art. 4 al. 1, i) | modifié | RO/AGS 2025-053 |
+| 26.03.2025 | 01.06.2025 | Art. 32 al. 1 | abrogé | RO/AGS 2025-053 |
+| 26.03.2025 | 01.06.2025 | Art. 32 al. 2 | modifié | RO/AGS 2025-053 |
+| 26.03.2025 | 01.06.2025 | Art. 33 al. 1 | modifié | RO/AGS 2025-053 |
 
 # Tableau des modifications par disposition
 
@@ -600,6 +604,7 @@ RCV BO/Abl. 44/2000
 | Art. 4 al. 1, c) | 19.09.2012 | 01.01.2013 | modifié | BO/Abl. 39/2012 |
 | Art. 4 al. 1, d) | 13.04.2005 | 01.01.2006 | modifié | BO/Abl. 36/2005 |
 | Art. 4 al. 1, g) | 19.09.2012 | 01.01.2013 | abrogé | BO/Abl. 39/2012 |
+| Art. 4 al. 1, i) | 26.03.2025 | 01.06.2025 | modifié | RO/AGS 2025-053 |
 | Art. 4 al. 2 | 09.06.2010 | 01.01.2011 | modifié | BO/Abl. 26/2010 |
 | Art. 4 al. 2, a) | 09.06.2010 | 01.01.2011 | abrogé | BO/Abl. 26/2010 |
 | Art. 4 al. 2, b) | 09.06.2010 | 01.01.2011 | abrogé | BO/Abl. 26/2010 |
@@ -665,7 +670,9 @@ RCV BO/Abl. 44/2000
 | Art. 23 al. 3 | 09.06.2010 | 01.01.2011 | modifié | BO/Abl. 26/2010 |
 | Art. 27 al. 3 | 01.04.2009 | 10.04.2009 | modifié | BO/Abl. 15/2009 |
 | Art. 32 al. 1 | 24.10.2007 | 01.01.2008 | modifié | BO/Abl. 44/2007 |
+| Art. 32 al. 1 | 26.03.2025 | 01.06.2025 | abrogé | RO/AGS 2025-053 |
 | Art. 32 al. 2 | 24.10.2007 | 01.01.2008 | modifié | BO/Abl. 44/2007 |
+| Art. 32 al. 2 | 26.03.2025 | 01.06.2025 | modifié | RO/AGS 2025-053 |
 | Art. 32 al. 2, a) | 24.10.2007 | 01.01.2008 | abrogé | BO/Abl. 44/2007 |
 | Art. 32 al. 2, b) | 24.10.2007 | 01.01.2008 | abrogé | BO/Abl. 44/2007 |
 | Art. 32 al. 2, c) | 24.10.2007 | 01.01.2008 | abrogé | BO/Abl. 44/2007 |
@@ -674,6 +681,7 @@ RCV BO/Abl. 44/2000
 | Art. 32 al. 2, f) | 24.10.2007 | 01.01.2008 | abrogé | BO/Abl. 44/2007 |
 | Art. 32 al. 2, g) | 24.10.2008 | 01.01.2008 | abrogé | BO/Abl. 44/2007 |
 | Art. 32 al. 3 | 24.10.2007 | 01.01.2008 | abrogé | BO/Abl. 44/2007 |
+| Art. 33 al. 1 | 26.03.2025 | 01.06.2025 | modifié | RO/AGS 2025-053 |
 | Art. 33 al. 2 | 24.10.2007 | 01.01.2008 | modifié | BO/Abl. 44/2007 |
 | Art. 33a | 24.10.2007 | 01.01.2008 | introduit | BO/Abl. 44/2007 |
 | Art. 37 al. 3 | 09.06.2010 | 01.01.2011 | modifié | BO/Abl. 26/2010 |
