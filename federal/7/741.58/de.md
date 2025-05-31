@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/783"
 title: "Verordnung vom 30. November 2018 über das Informationssystem Verkehrszulassung (IVZV)"
 short: "IVZV"
 lang: "de"
-version: "2023-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/783/20231001/de/xml/fedlex-data-admin-ch-eli-cc-2018-783-20231001-de-xml-5.xml"
+version: "2025-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/783/20250601/de/xml/fedlex-data-admin-ch-eli-cc-2018-783-20250601-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über das Informationssystem Verkehrszulassung
 
 (IVZV)
 
-vom 30. November 2018 (Stand am 1. Oktober 2023)
+vom 30. November 2018 (Stand am 1. Juni 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -189,13 +189,13 @@ Das ASTRA veröffentlicht jährlich:
 
 <sup>4</sup> Das ASTRA kann anonymisierte Daten oder Sachdaten auch der Öffentlichkeit zugänglich machen.
 
-<sup>5</sup> Die Bekanntgabe von Daten zu Statistik- oder Forschungszwecken richtet sich nach dem DSG und der Datenschutzverordnung vom 31. August 2022[^13] sowie nach dem BStatG und der Statistikerhebungsverordnung vom 30. Juni 1993[^14].[^15]
+<sup>5</sup> Die Bekanntgabe von Daten zu Statistik- oder Forschungszwecken richtet sich nach dem DSG und der Datenschutzverordnung vom 31. August 2022[^13] sowie nach dem BStatG[^14] und der Bundesstatistikverordnung vom 30. April 2025[^15].[^16]
 
 ###### Art. 19 Datenaustausch mit ausländischen Behörden
 
 <sup>1</sup> An ausländische Behörden dürfen Daten aus dem IVZ bekannt gegeben werden, soweit ein völkerrechtlicher Vertrag dies vorsieht.
 
-<sup>2</sup> Zur Prüfung der Einmaligkeit der Fahrerkarte nach Artikel 13*b*Absatz 4 ARV 1[^16] ist der Datenaustausch mit den entsprechenden ausländischen Behörden zulässig.
+<sup>2</sup> Zur Prüfung der Einmaligkeit der Fahrerkarte nach Artikel 13*b*Absatz 4 ARV 1[^17] ist der Datenaustausch mit den entsprechenden ausländischen Behörden zulässig.
 
 ###### Art. 20 Datensicherheit
 
@@ -278,7 +278,7 @@ Anhang 1
 ### 16 Weitere zweckgebundene Daten (Art. 89b SVG)
 
 - – Sperrdaten
-- – Daten zur Kontrolle der Verzollung und Versteuerung nach dem AstG[^17]
+- – Daten zur Kontrolle der Verzollung und Versteuerung nach dem AstG[^18]
 - – Daten zur Erhebung der leistungsabhängigen Schwerverkehrsabgabe
 - – Daten zur Treibstoffrationierung sowie zur Belegung oder Einmietung von Fahrzeugen für Armee, Zivilschutz und wirtschaftliche Landesversorgung
 
@@ -534,16 +534,16 @@ I
 
 Die folgenden Erlasse werden aufgehoben:
 
-- 1. Verordnung vom 23. August 2000[^18] über das Fahrberechtigungsregister;
-- 2. ADMAS-Register-Verordnung vom 18. Oktober 2000[^19];
-- 3. MOFIS-Register-Verordnung vom 3. September 2003[^20];
-- 4. Verordnung vom 29. März 2006[^21] über das Fahrtschreiberkartenregister.
+- 1. Verordnung vom 23. August 2000[^19] über das Fahrberechtigungsregister;
+- 2. ADMAS-Register-Verordnung vom 18. Oktober 2000[^20];
+- 3. MOFIS-Register-Verordnung vom 3. September 2003[^21];
+- 4. Verordnung vom 29. März 2006[^22] über das Fahrtschreiberkartenregister.
 
 II
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-…[^22]
+…[^23]
 
 [^1]: SR 741.01
 [^2]: SR 235.1
@@ -558,12 +558,13 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^11]: SR 741.41
 [^12]: SR 741.51
 [^13]: SR 235.11
-[^14]: SR 431.012.1
-[^15]: Fassung gemäss Anhang 2 Ziff. II 79 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
-[^16]: SR 822.221
-[^17]: SR 641.51
-[^18]: [AS 2000 2300; 2002 3316; 2003 3375; 2004 5071; 2006 1685; 2007 105; 2010 1653; 2011 3903]
-[^19]: [AS 2000 2800; 2002 3320; 2004 2871, 5073; 2007 107, 5043; 2010 1655]
-[^20]: [AS 2003 3376; 2007 109; 2008 4943 Ziff. I 18; 2010 1657]
-[^21]: [AS 2006 1703; 2011 3911]
-[^22]: Die Änderungen können unter AS 2018 4997 konsultiert werden.
+[^14]: SR 431.01
+[^15]: SR 431.011
+[^16]: Fassung gemäss Anhang 3 Ziff. 11 der Bundesstatistikverordnung vom 30. April 2025, in Kraft seit 1. Juni 2025 (AS 2025 318).
+[^17]: SR 822.221
+[^18]: SR 641.51
+[^19]: [AS 2000 2300; 2002 3316; 2003 3375; 2004 5071; 2006 1685; 2007 105; 2010 1653; 2011 3903]
+[^20]: [AS 2000 2800; 2002 3320; 2004 2871, 5073; 2007 107, 5043; 2010 1655]
+[^21]: [AS 2003 3376; 2007 109; 2008 4943 Ziff. I 18; 2010 1657]
+[^22]: [AS 2006 1703; 2011 3911]
+[^23]: Die Änderungen können unter AS 2018 4997 konsultiert werden.

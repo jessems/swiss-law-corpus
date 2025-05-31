@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/783"
 title: "Ordinanza del 30 novembre 2018 concernente il sistema d'informazione sull'ammissione alla circolazione (OSIAC)"
 short: "OSIAC"
 lang: "it"
-version: "2023-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/783/20231001/it/xml/fedlex-data-admin-ch-eli-cc-2018-783-20231001-it-xml-5.xml"
+version: "2025-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/783/20250601/it/xml/fedlex-data-admin-ch-eli-cc-2018-783-20250601-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente il sistema d’informazione sull’ammissione<br>alla c
 
 (OSIAC)
 
-del 30 novembre 2018 (Stato 1° ottobre 2023)
+del 30 novembre 2018 (Stato 1° giugno 2025)
 
 Il Consiglio federale svizzero,
 
@@ -186,13 +186,13 @@ L’USTRA pubblica annualmente:
 
 <sup>4</sup> L’USTRA può rendere accessibili anche al pubblico informazioni anonimizzate o dati tecnici.
 
-<sup>5</sup> La comunicazione dei dati a fini statistici o di ricerca è retta dalla LPD e dall’ordinanza del 31 agosto 2022[^13] sulla protezione dei dati, nonché dalla LStat e dall’ordinanza del 30 giugno 1993[^14] sulle rilevazioni statistiche.[^15]
+<sup>5</sup> La comunicazione dei dati a fini statistici o di ricerca è retta dalla LPD, dall’ordinanza del 31 agosto 2022[^13] relativa alla legge federale sulla protezione dei dati nonché dalla LStat[^14] e dall’ordinanza del 30 aprile 2025[^15] sulla statistica federale.[^16]
 
 ###### Art. 19 Scambio di dati con autorità estere
 
 <sup>1</sup> I dati del SIAC possono essere comunicati ad autorità estere se un trattato internazionale lo prevede.
 
-<sup>2</sup> Per verificare l’unicità della carta del conducente secondo l’articolo 13*b* capoverso 4 OLR 1[^16] è consentito lo scambio di dati con le competenti autorità estere.
+<sup>2</sup> Per verificare l’unicità della carta del conducente secondo l’articolo 13*b* capoverso 4 OLR 1[^17] è consentito lo scambio di dati con le competenti autorità estere.
 
 ###### Art. 20 Sicurezza dei dati
 
@@ -275,7 +275,7 @@ Allegato 1
 ### 16 Altri dati destinati a uno scopo specifico (art. 89b LCStr)
 
 - – blocco
-- – controllo di sdoganamento e imposizione secondo la LIAut[^17]
+- – controllo di sdoganamento e imposizione secondo la LIAut[^18]
 - – riscossione della tassa sul traffico pesante commisurata alle prestazioni
 - – razionamento di carburante nonché requisizione e locazione di veicoli a favore dell’esercito, della protezione civile e dell’approvvigionamento economico del Paese.
 
@@ -531,36 +531,37 @@ I
 
 Sono abrogate:
 
-- 1. l’ordinanza del 23 agosto 2000[^18] concernente il registro delle autorizzazioni a condurre;
-- 2. l’ordinanza del 18 ottobre 2000[^19] sul registro ADMAS;
-- 3. l’ordinanza del 3 settembre 2003[^20] sul registro MOFIS;
-- 4. l’ordinanza del 29 marzo 2006[^21] sul registro delle carte per l’odocronografo.
+- 1. l’ordinanza del 23 agosto 2000[^19] concernente il registro delle autorizzazioni a condurre;
+- 2. l’ordinanza del 18 ottobre 2000[^20] sul registro ADMAS;
+- 3. l’ordinanza del 3 settembre 2003[^21] sul registro MOFIS;
+- 4. l’ordinanza del 29 marzo 2006[^22] sul registro delle carte per l’odocronografo.
 
 II
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-...[^22]
+...[^23]
 
 [^1]: RS 741.01
 [^2]: RS 235.1
-[^3]: Nuovo testo giusta l’all. 2 n. II 79 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^3]: Nuovo testo giusta l’all. 2 cifra II n. 79 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
 [^4]: RS 361.0
 [^5]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589). Di detta mod. è tenuto conto in tutto il presente testo.
 [^6]: RS 641.51
 [^7]: RS 741.31
 [^8]: RS 822.221
 [^9]: RS 431.01
-[^10]: Abrogato dal n. I dell’O del 16 ago. 2023, con effetto dal 1° ott. 2023 (RU 2023 474).
+[^10]: Abrogato dalla cifra I dell’O del 16 ago. 2023, con effetto dal 1° ott. 2023 (RU 2023 474).
 [^11]: RS 741.41
 [^12]: RS 741.51
 [^13]: RS 235.11
-[^14]: RS 431.012.1
-[^15]: Nuovo testo giusta l’all. 2 n. II 79 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^16]: RS 822.221
-[^17]: RS 641.51
-[^18]: [RU 2000 2300; 2002 3316; 2003 3375; 2004 5071; 2006 1685; 2007 105; 2010 1653; 2011 3903]
-[^19]: [RU 2000 2800; 2002 3320; 2004 2871, 5073; 2007 107, 5043; 2010 1655]
-[^20]: [RU 2003 3376; 2007 109; 2008 4943 I 18; 2010 1657]
-[^21]: [RU 2006 1703; 2011 3911]
-[^22]: Le mod. possono essere consultate alla RU 2018 4997.
+[^14]: RS 431.01
+[^15]: RS 431.011
+[^16]: Nuovo testo giusta l’all. 3 n. 11 dell’O del 30 apr. 2025 sulla statistica federale, in vigore dal 1° giu. 2025 (RU 2025 318).
+[^17]: RS 822.221
+[^18]: RS 641.51
+[^19]: [RU 2000 2300; 2002 3316; 2003 3375; 2004 5071; 2006 1685; 2007 105; 2010 1653; 2011 3903]
+[^20]: [RU 2000 2800; 2002 3320; 2004 2871, 5073; 2007 107, 5043; 2010 1655]
+[^21]: [RU 2003 3376; 2007 109; 2008 4943 I 18; 2010 1657]
+[^22]: [RU 2006 1703; 2011 3911]
+[^23]: Le mod. possono essere consultate alla RU 2018 4997.
