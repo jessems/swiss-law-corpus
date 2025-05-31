@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2021/337"
 title: "Ordinanza del 26 maggio 2021 sui sistemi d’informazione gestiti dall’ufficio di compensazione dell’assicurazione contro la disoccupazione (Ordinanza sui sistemi d’informazione AD, OSI-AC)"
 short: "OSI-AC"
 lang: "it"
-version: "2024-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/337/20240801/it/xml/fedlex-data-admin-ch-eli-cc-2021-337-20240801-it-xml-2.xml"
+version: "2025-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/337/20250601/it/xml/fedlex-data-admin-ch-eli-cc-2021-337-20250601-it-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza<br>sui sistemi d’informazione <br>gestiti dall’ufficio di compensa
 
 (Ordinanza sui sistemi d’informazione AD, OSI-AD)
 
-del 26 maggio 202 (Stato 1° agosto 2024)
+del 26 maggio 2021 (Stato 1° giugno 2025)
 
 Il Consiglio federale svizzero,
 
@@ -33,7 +33,7 @@ La presente ordinanza disciplina la gestione e l’utilizzo dei sistemi d’info
 
 <sup>1</sup> L’ufficio di compensazione dell’assicurazione contro la disoccupazione è responsabile dell’organizzazione, dello sviluppo e della gestione dei sistemi d’informazione di cui all’articolo 83 capoverso 1<sup>bis</sup> LADI.
 
-<sup>2</sup> L’ufficio di compensazione dell’assicurazione contro la disoccupazione vigila sull’osservanza delle prescrizioni della legge federale del 25 settembre 2020<sup>315</sup> sulla protezione dei dati e può effettuare o far effettuare regolarmente controlli a tal fine.[^6]
+<sup>2</sup> L’ufficio di compensazione dell’assicurazione contro la disoccupazione vigila sull’osservanza delle prescrizioni della legge federale del 25 settembre 2020 <sup>315</sup> sulla protezione dei dati e può effettuare o far effettuare regolarmente controlli a tal fine.[^6]
 
 <sup>3</sup> I responsabili degli uffici e degli organi di cui agli articoli 96*c* LADI e 35 LC provvedono affinché agli utenti dei sistemi d’informazione siano assegnati unicamente i diritti di cui hanno bisogno.
 
@@ -121,7 +121,7 @@ I dati contenuti nel sistema d’informazione e i corrispondenti diritti d’acc
 
 Il sistema d’informazione per l’analisi dei dati del mercato del lavoro di cui all’articolo 83 capoverso 1<sup>bis</sup> lettera c LADI serve a:
 
-- a. tenere una statistica aggiornata per l’osservazione del mercato del lavoro secondo l’articolo 36 LC e i numeri 17 e 150 dell’allegato all’ordinanza del 30 giugno 1993[^10] sulle rilevazioni statistiche;
+- a.[^10] stabilire le statistiche per l’osservazione del mercato del lavoro conformemente all’articolo 36 LC e a fornire i dati necessari alle altre statistiche conformemente all’allegato 1 dell’ordinanza del 30 aprile 2025[^11] sulla statistica federale;
 - b. garantire la ricerca sul mercato del lavoro secondo l’articolo 73 LADI;
 - c. fornire ai servizi coinvolti indicatori relativi alle prestazioni e alla gestione.
 
@@ -212,9 +212,9 @@ Le funzioni della piattaforma e i corrispondenti diritti di accesso sono indicat
 
 Sono abrogate:
 
-- 1. l’ordinanza SIPAD del 26 ottobre 2016[^11];
-- 2. l’ordinanza O-COLSTA del 1° novembre 2006[^12];
-- 3. l’ordinanza LAMDA del 25 ottobre 2017[^13].
+- 1. l’ordinanza SIPAD del 26 ottobre 2016[^12];
+- 2. l’ordinanza O-COLSTA del 1° novembre 2006[^13];
+- 3. l’ordinanza LAMDA del 25 ottobre 2017[^14].
 
 ###### Art. 27 Entrata in vigore
 
@@ -380,7 +380,7 @@ Legenda:
 | Categorie professionali impiegate | T | C | T | T | – |
 | Andamento degli affari (periodo, posti, posti occupati dall’URC, ILR, IPI, numero di persone in cerca d’impiego occupate, assegni) | T | C | T | T | – |
 | Posti a concorso, assegnazioni, offerte d’impiego, ritiro delle offerte (motivo, data), descrizione dei posti, condizioni di lavoro (data di inizio, durata, tasso di occupazione, salario, luogo), attività, requisiti (qualifiche, esperienza, livello formativo, titolo di studio), conoscenze linguistiche richieste, persona di contatto | T | C | T | T | – |
-| Conferma di ricezione di cui all’articolo 53*b* capoverso 4 dell’ordinanza del 16 gennaio 1991[^14] sul collocamento (nome e indirizzo dell’impresa) | – | – | – | – | T |
+| Conferma di ricezione di cui all’articolo 53*b* capoverso 4 dell’ordinanza del 16 gennaio 1991[^15] sul collocamento (nome e indirizzo dell’impresa) | – | – | – | – | T |
 | Risultati del *matching* | T | – | T | T | – |
 | Diritto alle prestazioni dell’assicurazione (inizio, durata e ammontare), servizie persone competenti, settore d’esercizio, numero di lavoratori interessati | T | – | – | – | – |
 
@@ -442,12 +442,13 @@ Legenda:
 [^3]: RS 431.01
 [^4]: RS 142.20
 [^5]: Nuovo testo giusta l’all. dell’O del 26 giu. 2024, in vigore dal 1° ago. 2024 (RU 2024 333).
-[^6]: Nuovo testo giusta l’all. 2 n. II 123 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^6]: Nuovo testo giusta l’all. 2 cifra II n. 123 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
 [^7]: RS 837.02
 [^8]: RS 152.1
 [^9]: Nuovo testo giusta l’all. dell’O del 26 giu. 2024, in vigore dal 1° ago. 2024 (RU 2024 333).
-[^10]: RS 431.012.1
-[^11]: [RU 2016 4073]
-[^12]: [RU 2006 4547; 2011 533 all. n. 7; 2017 177; 2020 815 all.]
-[^13]: [RU 2017 5853]
-[^14]: RS 823.111
+[^10]: Nuovo testo giusta l’all. 3 n. 22 dell’O del 30 apr. 2025 sulla statistica federale, in vigore dal 1° giu. 2025 (RU 2025 318).
+[^11]: RS 431.011
+[^12]: [RU 2016 4073]
+[^13]: [RU 2006 4547; 2011 533 all. n. 7; 2017 177; 2020 815 all.]
+[^14]: [RU 2017 5853]
+[^15]: RS 823.111
