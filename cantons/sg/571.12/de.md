@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "571.12"
 title: "Regierungsbeschluss über die Festlegung des Zinssatzes für ergänzende Kredite infolge des Coronavirus"
 lang: "de"
-version: "2023-06-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/571.12/versions/3492/show_as_json"
+version: "2025-06-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/571.12/versions/3769/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32614"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Regierungsbeschluss<br>über die Festlegung des Zinssatzes für ergänzende Kredite infolge des Coronavirus
 
-vom 16.05.2023 (Stand 01.06.2023)
+vom 13.05.2025 (Stand 01.06.2025)
 
 Die Regierung des Kantons St.Gallen
 
@@ -25,25 +25,25 @@ als Beschluss:[^2]
 
 ###### Ziff. 1
 
-<sup>1</sup> Der Zinssatz für denjenigen Teil der Kredite nach dem Gesetz über die Gewährung von ergänzenden Krediten und Solidarbürgschaften infolge des Coronavirus vom 20. Mai 2020[^3], der vom Kanton verbürgt wird, beträgt 1,5 Prozent.
+<sup>1</sup> Der Zinssatz für denjenigen Teil der Kredite nach dem Gesetz über die Gewährung von ergänzenden Krediten und Solidarbürgschaften infolge des Coronavirus vom 20. Mai 2020[^3], der vom Kanton verbürgt wird, beträgt 0,25 Prozent.
 
 <sup>2</sup> Abs. 1 dieser Bestimmung wird sachgemäss angewendet auf Kredite nach der Verordnung über die Gewährung von ergänzenden Krediten und Solidarbürgschaften in Folge des Coronavirus vom 4. April 2020[^4].
 
-nGS 2023-033
+nGS 2025-017
 
 # \* Änderungstabelle - Nach Bestimmung
 
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
-| Erlass | Grunderlass | 2023-033 | 16.05.2023 | 01.06.2023 |
+| Erlass | Grunderlass | 2025-017 | 13.05.2025 | 01.06.2025 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
 | Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
 |---|---|---|---|---|
-| 16.05.2023 | 01.06.2023 | Erlass | Grunderlass | 2023-033 |
+| 13.05.2025 | 01.06.2025 | Erlass | Grunderlass | 2025-017 |
 
 [^1]: sGS 571.1.
-[^2]: In Vollzug ab 1. Juni 2023.
+[^2]: In Vollzug ab 1. Juni 2025.
 [^3]: sGS 571.1.
 [^4]: sGS 571.101.
