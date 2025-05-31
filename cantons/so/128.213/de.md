@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "128.213"
 title: "Juristische Prüfungsverordnung"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/78932/de"
+version: "2025-06-01"
+source: "https://www.lexfind.ch/tolv/253961/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15865"
 format: "pdf"
 ---
 
 128.213
 Juristische Prüfungsverordnung (JPV)
-Vom 4. Juli 2000 (Stand 1. Januar 2011)
+Vom 4. Juli 2000 (Stand 1. Juni 2025)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf §§ 7 Absatz 4, 8 Absatz 3 und 22 Absatz 2 des Gesetzes über
@@ -27,9 +27,11 @@ Bestand und Wahl
 Die Anwalts-, die Gerichtsschreiber- und die Notariatsprüfung werden
 von der Juristischen Prüfungskommission abgenommen.
 2
-Die Juristische Prüfungskommission besteht aus 5 Mitgliedern und 5 Ersatzmitgliedern, darunter je mindestens zwei im solothurnischen Anwaltsregister eingetragene Rechtsanwälte oder Rechtsanwältinnen.
+Die Juristische Prüfungskommission besteht aus 5 Mitgliedern und 5
+Ersatzmitgliedern, darunter je mindestens zwei im solothurnischen Anwaltsregister eingetragene Rechtsanwälte oder Rechtsanwältinnen.
 3
-Der Regierungsrat wählt den Präsidenten oder die Präsidentin den Vizepräsidenten oder die Vizepräsidentin, die übrigen Mitglieder und die Ersatzmitglieder.
+Der Regierungsrat wählt den Präsidenten oder die Präsidentin den Vizepräsidenten oder die Vizepräsidentin, die übrigen Mitglieder und die
+Ersatzmitglieder.
 4
 Die Staatskanzlei (im folgenden: das Departement) bezeichnet ausserordentliche Stellvertretungen. Sie besorgt das Sekretariat.*
 
@@ -65,10 +67,9 @@ Zur Gerichtsschreiberprüfung wird zugelassen, wer sich ausweist über:
 a)
 Arbeit von 3 Jahren auf solothurnischen Gerichten, davon mindestens je ein Jahr bei einem Zivil- und einem Strafgericht und in der
 Regel 6 Monate beim Obergericht;
-b)*
-den erfolgreichen Abschluss der juristischen Grundausbildung oder
+b)* den erfolgreichen Abschluss der juristischen Grundausbildung oder
 einer gleichwertigen Ausbildung in allen Rechtsgebieten, die in § 2
-der Verordnung über die juristische Grundausbildung1) aufgezählt
+der Verordnung über die juristische Grundausbildung 1) aufgezählt
 sind;
 c)*
 die Empfehlungen in fachlicher Hinsicht durch die Gerichte, bei welchen die Arbeit im Sinne von Buchstabe a geleistet wurde.
@@ -83,8 +84,7 @@ Wohnsitz im Kanton Solothurn während mindestens zwei Jahren
 seit Vollendung des 18. Altersjahres;
 c)
 Arbeit von 3 Jahren auf einer solothurnischen Amtschreiberei (Notariat, Grundbuchamt, Erbschaftsamt, Handelsregister, Betreibungsund Konkursamt);
-d)*
-den lückenlosen Besuch der Ausbildung gemäss der Verordnung
+d)* den lückenlosen Besuch der Ausbildung gemäss der Verordnung
 über Seminarkurse für Angestellte der Amtschreibereien zur Vorbereitung auf die solothurnische Notariatsprüfung vom 7. Juni 20052);
 e)*
 die Empfehlung in fachlicher Hinsicht durch die Konferenz der Fachlehrkräfte.
@@ -129,7 +129,7 @@ des Rechtspraktikums abzulegen, die mündliche Notariatsprüfung nach §
 18 Absatz 3 dieser Verordnung und die mündliche Gerichtsschreiberprüfung innert drei Jahren seit Zulassung zur Prüfung. Wer sich nicht rechtzeitig zur Prüfung stellt, ist ausgeschlossen.*
 3
 Das Departement kann die Fristen nach Absatz 2 aus wichtigen Gründen
-erstrecken; das Gesuch ist vor Ablauf der Frist zu stellen.
+erstrecken, wobei diese Fristen insgesamt nicht um mehr als die Hälfte erstreckt werden dürfen.*
 
 3. Das Rechtspraktikum
 § 6
@@ -150,8 +150,11 @@ Wer um Zulassung zum Rechtspraktikum ersucht, muss überdies voll
 handlungsfähig und verlustscheinslos sein und darf nicht wegen Verhaltensweisen, die mit dem Beruf als Anwalt oder Notar nicht vereinbar sind,
 strafrechtlich verfolgt oder verurteilt sein.*
 2
-Dem schriftlichen Zulassungsgesuch sind eine kurze Beschreibung des Lebenslaufs und ein Auszug aus dem Zentralstrafregister beizulegen. Das Departement kann im Einzelfall weitere Unterlagen einverlangen, insbesondere zum Nachweis der Handlungsfähigkeit und der Verlustscheinslosigkeit. Ebenso kann es von der gesuchstellenden Person die bedingungslose
-Zustimmung zur Einsichtnahme des Departements in sie betreffende Strafurteile und Akten von abgeschlossenen oder hängigen Strafverfahren einverlangen. Das Departement verweigert die Zulassung, wenn die einverlangten Unterlagen nicht eingereicht werden oder wenn die Voraussetzungen nicht erfüllt sind.*
+Dem schriftlichen Zulassungsgesuch sind eine kurze Beschreibung des
+Lebenslaufs und ein Auszug aus dem Zentralstrafregister beizulegen. Das
+Departement kann im Einzelfall weitere Unterlagen einverlangen, insbesondere zum Nachweis der Handlungsfähigkeit und der Verlustscheinslosigkeit. Ebenso kann es von der gesuchstellenden Person die bedingungslose Zustimmung zur Einsichtnahme des Departements in sie betreffende
+Strafurteile und Akten von abgeschlossenen oder hängigen Strafverfahren
+einverlangen. Das Departement verweigert die Zulassung, wenn die einverlangten Unterlagen nicht eingereicht werden oder wenn die Voraussetzungen nicht erfüllt sind.*
 3
 Die Zulassung wird vom Departement verfügt. Mit der Verfügung werden
 die Praktikumsstellen festgelegt. Das Departement verfügt die Zulassung
@@ -163,7 +166,7 @@ von Personen mit Bachelor-Diplom nur, wenn die betreffenden Praktikumsstellen (�
 § 7
 Dauer und Praktikumsstellen
 1
-Das Rechtspraktikum dauert 12 Monate. Es ist innert längstens 24 Monaten ab Beginn des Praktikums zu beenden. Für Personen mit Bachelor-Diplom kann das Departement diese Frist ausnahmsweise verlängern, aber
+Das Rechtspraktikum dauert 12 Monate. Es ist innert längstens 24 Monaten ab Beginn des Praktikums zu beenden. Für Personen mit BachelorDiplom kann das Departement diese Frist ausnahmsweise verlängern, aber
 insgesamt höchstens um 12 Monate.*
 2
 Davon müssen mindestens 6 Monate bei einem Rechtsanwalt oder einer
@@ -202,10 +205,8 @@ Rechtspraktikanten und Rechtspraktikantinnen verantwortlich.
 
 4
 
-4. Die Prüfung
-
 128.213
-
+4. Die Prüfung
 4.1. Allgemeine Bestimmungen
 § 10
 Gliederung und Durchführung
@@ -242,9 +243,17 @@ Die mündliche Prüfung ist bestanden, wenn in jedem Fach mindestens
 das Prädikat "genügend" erteilt werden kann. Sie kann als Ganzes ein Mal
 wiederholt werden.
 3
-Der Rücktritt nach begonnener Prüfung ohne zwingende Gründe wird
-dem Nichtbestehen gleichgestellt. Die Juristische Prüfungskommission trifft
-den Entscheid.
+Das Fernbleiben nach Erhalt der Einladung zur Prüfung, der Nichtbeginn
+der Prüfung oder der Abbruch der begonnenen Prüfung ohne zwingende
+Gründe werden dem Nichtbestehen gleichgestellt. Zwingende Gründe stellen namentlich eine Krankheit oder ein Unfall von einer gewissen Schwere
+sowie der Todesfall einer nahestehenden Person dar. Sie müssen unverzüglich gemeldet und durch ein ärztliches Zeugnis, das die Prüfungsunfähigkeit ausdrücklich bestätigt, oder andere sachdienliche Unterlagen belegt
+werden. Die Juristische Prüfungskommission trifft den Entscheid. Sie kann
+weitere Unterlagen oder Angaben, insbesondere eine einlässliche ärztliche
+Begründung, verlangen. § 6 Absatz 2 ist sinngemäss anwendbar.*
+
+5
+
+128.213
 § 14
 Verwendung unerlaubter Hilfsmittel
 1
@@ -253,9 +262,6 @@ nicht erlaubter Hilfsmittel beeinflusst oder zu beeinflussen versucht, hat
 die Prüfung nicht bestanden und wird für mindestens ein Jahr von weiteren Prüfungen ausgeschlossen. Die Juristische Prüfungskommission trifft
 den Entscheid.
 
-5
-
-128.213
 4.2. Prüfungsfächer
 4.2.1. Anwaltsprüfung
 § 15
@@ -287,7 +293,8 @@ Die Juristische Prüfungskommission legt im Einzelfall im Rahmen des Bundesrecht
 4.2.2. Gerichtsschreiberprüfung
 § 17
 1
-Die schriftliche Gerichtsschreiberprüfung umfasst die Abfassung eines Urteils:
+Die schriftliche Gerichtsschreiberprüfung umfasst die Abfassung eines
+Urteils:
 a)
 in einem Zivilprozess;
 b)
@@ -302,6 +309,10 @@ b)
 Strafprozessrecht und Grundzüge des Strafrechts;
 c)
 Grundzüge des eidgenössischen und kantonalen Staats- und Verwaltungsrechts.
+
+6
+
+128.213
 4.2.3. Notariatsprüfung
 § 18
 Im allgemeinen
@@ -310,11 +321,7 @@ Die schriftliche Notariatsprüfung umfasst:
 a)
 die Errichtung einer Urkunde oder die Abfassung eines praxisbezogenen Schriftsatzes im Sachenrecht, insbesondere Grundbuchrecht
 mit Einschluss der Rechtsgrundausweise, oder im Schuldbetreibungsund Konkursrecht;
-6
-
-128.213
 b)
-
 die Errichtung einer Urkunde oder die Abfassung eines praxisbezogenen Schriftsatzes im ehelichen Güterrecht, im Erb- oder im Gesellschaftsrecht oder aus der übrigen Notariatspraxis;
 c)
 eine Arbeit über theoretische Fragen aus dem Zivilrecht.
@@ -362,16 +369,15 @@ die mündliche Notariatsprüfung nur Notariatsrecht und Notariatspraxis.
 Der Regierungsrat erteilt auf Antrag der Juristischen Prüfungskommission
 das Patent. Dieses wird in Form einer Urkunde ausgestellt. Die Patentierung wird im Amtsblatt veröffentlicht.
 
+7
+
+128.213
 6. Schluss- und Übergangsbestimmungen
 § 21
 Rechtspflege
 1
 Gegen Entscheide der Juristischen Prüfungskommission und gegen Verfügungen des Departementes kann beim Verwaltungsgericht Beschwerde
 geführt werden.
-
-7
-
-128.213
 § 22
 Übergangsbestimmung: Prüfungen
 1
@@ -406,6 +412,26 @@ Die Absätze 1bis und 2 von § 6 sind auf alle Personen anwendbar, die am
 2
 § 4bis und § 5 Absatz 1 sind auf alle Personen anwendbar, die am 1. Mai
 2009 noch nicht rechtskräftig zur Prüfung zugelassen sind.
+§ 23quater* Übergangsbestimmung zu den Änderungen vom 25. März
+2025
+1
+Die geänderten Bestimmungen sind sofort anwendbar. Absatz 2 bleibt
+vorbehalten.
+1)
+2)
+
+8
+
+BGS 126.375.32.
+BGS 128.212.
+
+128.213
+Eine Prüfungsfrist, die nicht letztmalig erstreckt und bei Inkrafttreten der
+geänderten Bestimmungen noch nicht abgelaufen ist, kann aus wichtigen
+Gründen noch einmal längstens bis Ende 2025 erstreckt werden, auch
+wenn dadurch die nach § 5 Absatz 3 maximal zulässige Dauer überschritten wird.
+2
+
 § 24
 Aufhebung bisherigen Rechts
 1
@@ -413,26 +439,13 @@ Es sind, unter Vorbehalt von § 22, aufgehoben:
 a)
 die Verordnung über die Aufnahme von Fürsprecherpraktikanten in
 staatlichen Amtsstellen (Fürsprecherpraktikantenverordnung) vom
-19. Februar 19753);
+19. Februar 19751);
 b)
-das Prüfungsreglement für Fürsprecher, Notare und Gerichtsschreiber vom 19. Februar 19754).
+das Prüfungsreglement für Fürsprecher, Notare und Gerichtsschreiber vom 19. Februar 19752).
 § 25
 Änderung bisherigen Rechts
 1
 Die Änderungen wurden im entsprechenden Erlass nachgeführt.
-1)
-2)
-3)
-4)
-
-8
-
-BGS 126.375.32.
-BGS 128.212.
-GS 86, 574 (BGS 126.375.32).
-GS 86, 577 (BGS 128.212).
-
-128.213
 § 26
 Inkrafttreten
 1
@@ -441,10 +454,16 @@ Diese Verordnung tritt zusammen mit dem Anwaltsgesetz am 1. Januar
 Die Einspruchsfrist ist am 15. September 2000 unbenutzt abgelaufen.
 Publiziert im Amtsblatt vom 22. September 2000.
 
+1)
+2)
+
+GS 86, 574 (BGS 126.375.32).
+GS 86, 577 (BGS 128.212).
+
 9
 
 128.213
-Änderungstabelle - Nach Beschluss
+* Änderungstabelle - Nach Beschluss
 Beschluss
 26.08.2003
 26.09.2006
@@ -467,6 +486,9 @@ Beschluss
 24.02.2009
 24.02.2009
 28.09.2010
+25.03.2025
+25.03.2025
+25.03.2025
 
 10
 
@@ -492,6 +514,9 @@ Inkrafttreten
 01.05.2009
 01.05.2009
 01.01.2011
+01.06.2025
+01.06.2025
+01.06.2025
 
 Element
 § 7 Abs. 6
@@ -515,6 +540,9 @@ Element
 § 6 Abs. 2
 § 23ter
 § 1 Abs. 4
+§ 5 Abs. 3
+§ 13 Abs. 3
+§ 23quater
 
 Änderung
 eingefügt
@@ -538,12 +566,17 @@ eingefügt
 geändert
 eingefügt
 geändert
+geändert
+geändert
+eingefügt
 
 GS Fundstelle
--
+GS 2025, 9
+GS 2025, 9
+GS 2025, 9
 
 128.213
-Änderungstabelle - Nach Artikel
+* Änderungstabelle - Nach Artikel
 Element
 § 1 Abs. 4
 §2
@@ -555,6 +588,7 @@ Element
 § 4bis
 § 5 Abs. 1
 § 5 Abs. 2
+§ 5 Abs. 3
 § 6 Abs. 1, a)
 § 6 Abs. 1bis
 § 6 Abs. 2
@@ -564,8 +598,10 @@ Element
 § 7 Abs. 3
 § 7 Abs. 6
 §8
+§ 13 Abs. 3
 § 23bis
 § 23ter
+§ 23quater
 
 Beschluss
 28.09.2010
@@ -578,6 +614,7 @@ Beschluss
 24.02.2009
 24.02.2009
 22.04.2008
+25.03.2025
 26.09.2006
 24.02.2009
 24.02.2009
@@ -587,8 +624,10 @@ Beschluss
 26.09.2006
 26.08.2003
 25.06.2007
+25.03.2025
 26.09.2006
 24.02.2009
+25.03.2025
 
 Inkrafttreten
 01.01.2011
@@ -601,6 +640,7 @@ Inkrafttreten
 01.05.2009
 01.05.2009
 01.07.2008
+01.06.2025
 01.01.2007
 01.05.2009
 01.05.2009
@@ -610,8 +650,10 @@ Inkrafttreten
 01.01.2007
 01.01.2004
 01.09.2007
+01.06.2025
 01.01.2007
 01.05.2009
+01.06.2025
 
 Änderung
 geändert
@@ -625,6 +667,7 @@ eingefügt
 geändert
 geändert
 geändert
+geändert
 eingefügt
 geändert
 geändert
@@ -633,10 +676,14 @@ geändert
 geändert
 eingefügt
 aufgehoben
+geändert
+eingefügt
 eingefügt
 eingefügt
 
 GS Fundstelle
--
+GS 2025, 9
+GS 2025, 9
+GS 2025, 9
 
 11
