@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/868"
 title: "Ordonnance du 21 novembre 2007 sur l'harmonisation de registres (OHR)"
 short: "OHR"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/868/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2007-868-20220101-fr-xml-7.xml"
+version: "2025-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/868/20250601/fr/xml/fedlex-data-admin-ch-eli-cc-2007-868-20250601-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance <br>sur l’harmonisation de registres
 
 (OHR)
 
-du 21 novembre 2007 (État le 1<sup>er</sup> janvier 2022)
+du 21 novembre 2007 (État le 1<sup>er</sup> juin 2025)
 
 Le Conseil fédéral suisse,
 
@@ -96,7 +96,7 @@ Les services qui tiennent les registres visés à l’art. 2 LHR sont personnell
 
 <sup>2</sup> L’OFS peut contrôler la qualité des données livrées. S’il constate que celles-ci sont incomplètes ou erronées, il peut ordonner une nouvelle livraison pour le même jour de référence; il précise alors quelles données doivent lui être livrées encore une fois et la date de leur livraison.
 
-<sup>3</sup> Le contenu et la périodicité des livraisons de données sont réglés par l’ordonnance du 30 juin 1993 concernant l’exécution des relevés statistiques fédéraux[^5].
+<sup>3</sup> Le contenu et la périodicité des livraisons de données sont réglés par l’ordonnance du 30 avril 2025 sur la statistique fédérale[^5].[^6]
 
 ###### Art. 8 Livraison de données des registres cantonaux à l’OFS
 
@@ -178,7 +178,7 @@ Ce service de validation contrôle que:
 
 <sup>1</sup> Toute transmission de données via sedex effectuée à d’autres fins officielles doit se faire conformément aux directives de l’OFS.
 
-<sup>2</sup> La perception d’émoluments par l’OFS est réglée par l’ordonnance du 25 juin 2003 sur les émoluments et indemnités perçus pour les prestations de services statistiques des unités administratives de la Confédération[^6].
+<sup>2</sup> La perception d’émoluments par l’OFS est réglée par l’ordonnance du 25 juin 2003 sur les émoluments et indemnités perçus pour les prestations de services statistiques des unités administratives de la Confédération[^7].
 
 ###### Art. 16 Protection des données
 
@@ -196,21 +196,21 @@ L’Office fédéral de l’informatique et de la télécommunication délivre �
 
 - a. à vérifier leur signature électronique;
 - b. à les authentifier;
-- c. à crypter les données électroniques qui leur sont destinées.[^7]
+- c. à crypter les données électroniques qui leur sont destinées.[^8]
 
-<sup>4</sup> …[^8]
+<sup>4</sup> …[^9]
 
 # Section 5 Numéro AVS
 
 ###### Art. 18 Annonce d’utilisation systématique du numéro AVS à la Centrale de compensation (CdC)
 
-Le service compétent au sens de l’art. 9 LHR annonce collectivement, pour tous les services du canton qui tiennent les registres visés à l’art. 2, al. 2, LHR, l’utilisation systématique du numéro AVS, conformément à l’art. 134<sup>ter</sup> du règlement du 31 octobre 1947 sur l’assurance-vieillesse et survivants (RAVS)[^9], à la Centrale de compensation (CdC).
+Le service compétent au sens de l’art. 9 LHR annonce collectivement, pour tous les services du canton qui tiennent les registres visés à l’art. 2, al. 2, LHR, l’utilisation systématique du numéro AVS, conformément à l’art. 134<sup>ter</sup> du règlement du 31 octobre 1947 sur l’assurance-vieillesse et survivants (RAVS)[^10], à la Centrale de compensation (CdC).
 
 ###### Art. 19 Première mise à jour complète des registres au sein du canton
 
 <sup>1</sup> Le service compétent au sens de l’art. 9 LHR s’assure que tous les services au sein du canton qui tiennent les registres visés à l’art. 2, al. 2, LHR demandent la première attribution globale et la communication du numéro AVS.
 
-<sup>2</sup> La procédure pour l’attribution et la communication du numéro est faite selon les art. 133<sup>bis</sup> et 134<sup>quater</sup> du RAVS[^10].
+<sup>2</sup> La procédure pour l’attribution et la communication du numéro est faite selon les art. 133<sup>bis</sup> et 134<sup>quater</sup> du RAVS[^11].
 
 <sup>3</sup> L’OFS coordonne l’attribution et la communication d’entente avec la CdC et les services compétents au sens de l’art. 9 LHR.
 
@@ -226,7 +226,7 @@ Le service compétent au sens de l’art. 9 LHR annonce collectivement, pour tou
 
 ###### Art. 21 Mise à jour des registres fédéraux
 
-<sup>1</sup> La première attribution globale et la communication du numéro AVS aux registres visés à l’art. 2, al. 1, LHR sont réglées par les art. 133<sup>bis</sup> et 134<sup>quater</sup> du RAVS[^11].
+<sup>1</sup> La première attribution globale et la communication du numéro AVS aux registres visés à l’art. 2, al. 1, LHR sont réglées par les art. 133<sup>bis</sup> et 134<sup>quater</sup> du RAVS[^12].
 
 <sup>2</sup> L’OFS coordonne la communication d’entente avec la CdC et les services chargés de tenir ces registres.
 
@@ -302,17 +302,18 @@ Annexe
 
 # Modification du droit en vigueur
 
-…[^12]
+…[^13]
 
 [^1]: RS 431.02
 [^2]: Nouvelle expression selon l’annexe ch. II 14 de l’O du 17 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 800). Il a été tenu compte de cette mod. dans tout le texte.
 [^3]: Nouvelle teneur selon l’annexe ch. 3 de l’O du 19 déc. 2008 sur le recensement, en vigueur depuis le 1er fév. 2009 (RO 2009 241).
 [^4]: Introduit par l’annexe ch. 3 de l’O du 19 déc. 2008 sur le recensement, en vigueur depuis le 1er fév. 2009 (RO 2009 241).
-[^5]: RS 431.012.1
-[^6]: RS 431.09
-[^7]: Nouvelle teneur selon l’annexe ch. II 7 de l’O du 23 nov. 2016 sur la signature électronique, en vigueur depuis le 1er janv. 2017 (RO 2016 4667).
-[^8]: Abrogé par l’annexe ch. II 7 de l’O du 23 nov. 2016 sur la signature électronique, avec effet au 1er janv. 2017 (RO 2016 4667).
-[^9]: RS 831.101
+[^5]: RS 431.011
+[^6]: Nouvelle teneur selon l’annexe 3 ch. 5 de l’O du 30 avr. 2025 sur la statistique fédérale, en vigueur depuis le 1er juin 2025 (RO 2025 318).
+[^7]: RS 431.09
+[^8]: Nouvelle teneur selon l’annexe ch. II 7 de l’O du 23 nov. 2016 sur la signature électronique, en vigueur depuis le 1er janv. 2017 (RO 2016 4667).
+[^9]: Abrogé par l’annexe ch. II 7 de l’O du 23 nov. 2016 sur la signature électronique, avec effet au 1er janv. 2017 (RO 2016 4667).
 [^10]: RS 831.101
 [^11]: RS 831.101
-[^12]: Les mod. peuvent être consultées au RO 2007 6719.
+[^12]: RS 831.101
+[^13]: Les mod. peuvent être consultées au RO 2007 6719.
