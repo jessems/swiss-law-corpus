@@ -1,21 +1,18 @@
 ---
 jurisdiction: "TG"
 number: "415.11"
-title: "Verordnung des Regierungsrates zum Gesetz über die Förderung von Sport und Bewegung und über die Verwendung der Mittel aus dem Sportfonds"
+title: "Sportförderungs- und Sportfondsverordnung"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/214316/de"
+version: "2025-06-01"
+source: "https://www.lexfind.ch/tolv/253118/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17675"
 format: "pdf"
 ---
 
 415.11
 
-Verordnung des Regierungsrates zum Gesetz über die
-Förderung von Sport und Bewegung und über die
-Verwendung der Mittel aus dem Sportfonds *
-(Sportförderungs- und Sportfondsverordnung)
-vom 15. Mai 2012 (Stand 1. Januar 2021)
+Sportförderungs- und Sportfondsverordnung * (SSV)
+vom 15. Mai 2012 (Stand 1. Juni 2025)
 
 1. Grundsätze
 § 1
@@ -42,30 +39,28 @@ Förderbeiträge *
 insbesondere ausgerichtet als: *
 1. * Erfolgsbeiträge für die Teilnahme an einer internationalen Meisterschaft und
 im Elitemannschaftssport für Meistertitel, Cupsiege sowie Aufstiege in die
-beiden höchsten Ligen;
+beiden höchsten Ligen
+2. * Projektbeiträge zur Förderung von Leistungssportlerinnen und Leistungssportlern nach Massgabe der Bedeutung des Projekts, der Qualifikation der Trainerinnen und Trainer sowie der Anzahl Swiss Olympic Cards
+3. * Beiträge für Grossanlässe nach Massgabe ihrer Bedeutung, Grösse und Dauer
+sowie ihres Aufwandes
 
 * Änderungstabelle am Schluss des Erlasses
 
 1
 
 415.11
-2. *
-3. *
 4. *
 5. *
 6. *
 7. *
 2 … *
 
-Sportförderungs- und Sportfondsverordnung
+SSV
 
-Projektbeiträge zur Förderung von Leistungssportlerinnen und Leistungssportlern nach Massgabe der Bedeutung des Projekts, der Qualifikation der Trainerinnen und Trainer sowie der Anzahl Swiss Olympic Cards;
-Beiträge für Grossanlässe nach Massgabe ihrer Bedeutung, Grösse und Dauer
-sowie ihres Aufwandes;
-Beiträge an grössere Materialanschaffungen;
+Beiträge an grössere Materialanschaffungen
 Beiträge an Bauten und Anlagen nach Massgabe ihrer überregionalen Bedeutung gemäss kantonalem Richtplan und kantonalem Sportanlagenkonzept
-(KASAK);
-zusätzliche Förderung von Vereinen mit nationalen Kaderathletinnen und Kaderathleten sowie mit Mannschaften aus den beiden höchsten Ligen.
+(KASAK)
+zusätzliche Förderung von Vereinen mit nationalen Kaderathletinnen und Kaderathleten sowie mit Mannschaften aus den beiden höchsten Ligen
 …
 
 § 5
@@ -76,13 +71,13 @@ Verbandsbeiträge
 Weiterbildungen und Materialanschaffungen zu verwenden. *
 4 Sie werden jährlich festgesetzt. Massgebend sind folgende Kriterien: *
 1.
-Bedeutung der Sportart für den Kanton;
+Bedeutung der Sportart für den Kanton
 2.
-Einstufung der Sportart bei Swiss Olympic;
+Einstufung der Sportart bei Swiss Olympic
 3.
-Anzahl der zugehörigen Vereine;
+Anzahl der zugehörigen Vereine
 4.
-Höhe der Auszahlungen von Jugend und Sport (J+S).
+Höhe der Auszahlungen von Jugend und Sport (J+S)
 § 5a *
 Finanzierungsgrundsätze
 1 Für die Gewährung von Beiträgen müssen angemessene Eigenleistungen erbracht
@@ -96,23 +91,21 @@ sind vorab auszuschöpfen.
 Gesuche
 1 Das Sportamt legt fest, in welchen Fällen ein Gesuch um Ausrichtung von Beiträgen erforderlich ist.
 2 Gesuche sind frühzeitig vor Start des Vorhabens beim Sportamt einzureichen.
+3 Das Sportamt regelt die Form der Gesuche, die einzureichenden Angaben und Unterlagen sowie die Einreichungsfristen.
 
 2
 
-Sportförderungs- und Sportfondsverordnung
+SSV
 
 415.11
-
-Das Sportamt regelt die Form der Gesuche, die einzureichenden Angaben und Unterlagen sowie die Einreichungsfristen.
-3
 
 § 6
 Zuständigkeit *
 1 Der Regierungsrat entscheidet über Beiträge gemäss § 6 Abs. 1 des Gesetzes über
 den Lotterie- und Sportfonds (LSG)1). *
 2 Das Departement für Erziehung und Kultur entscheidet über Beiträge bis zu einer
-Höhe von Fr. 20'000. *
-3 Das Sportamt entscheidet über Beiträge bis zu einer Höhe von Fr. 10'000 und
+Höhe von Fr. 40'000. *
+3 Das Sportamt entscheidet über Beiträge bis zu einer Höhe von Fr. 20'000 und
 spricht die jährlichen Verbandsbeiträge gemäss § 5 zu. *
 § 6a *
 Auszahlung
@@ -130,6 +123,12 @@ Kontrolle
 1 Auf Verlangen erteilen die Empfängerinnen und Empfänger dem Departement
 Auskunft über sämtliche Belange im Zusammenhang mit der Ausrichtung und Verwendung der Beiträge und gewähren Einblick in die entsprechenden Geschäftsunterlagen.
 
+3. Organisation
+§ 7
+Sportkommission
+1 Die Sportkommission besteht aus höchstens 13 Mitgliedern. Ihr gehören namentlich an: die Chefin oder der Chef des Departementes für Erziehung und Kultur, je eine Vertretung des Verbandes Thurgauer Gemeinden, des Verbandes Thurgauer
+Schulgemeinden, der Vereinigung Thurgauer Sportverbände, des Vereins sportunterrichtender Lehrpersonen und der Sportstiftung Thurgau sowie die Vertreterinnen
+oder Vertreter der Sportverbände. *
 1)
 
 RB 935.1
@@ -138,18 +137,13 @@ RB 935.1
 
 415.11
 
-Sportförderungs- und Sportfondsverordnung
+SSV
 
-3. Organisation
-§ 7
-Sportkommission
-1 Die Sportkommission besteht aus höchstens 13 Mitgliedern. Ihr gehören namentlich an: die Chefin oder der Chef des Departementes für Erziehung und Kultur, je
-eine Vertretung des Verbandes Thurgauer Gemeinden, des Verbandes Thurgauer
-Schulgemeinden, der Vereinigung Thurgauer Sportverbände, des Vereins sportunterrichtender Lehrpersonen und der Sportstiftung Thurgau sowie die Vertreterinnen
-oder Vertreter der Sportverbände. *
-2 Den Vorsitz hat die Chefin oder der Chef des Departementes für Erziehung und
+Den Vorsitz hat die Chefin oder der Chef des Departementes für Erziehung und
 Kultur.
 3 Das Sportamt führt das Sekretariat.
+2
+
 § 8
 Aufgaben der Sportkommission
 1 Die Sportkommission berät das Departement in Fragen der Sport- und Bewegungsförderung und nimmt Stellung zu Beiträgen aus dem Sportfonds von mehr als
@@ -161,17 +155,17 @@ Festlegung der Vergabekriterien angehört. *
 § 9
 Sportamt
 1 Das Sportamt koordiniert die Massnahmen zur Förderung von Sport und Bewegung. Es erfüllt namentlich folgende Aufgaben:
-1. * Umsetzung des J+S-Programms;
-2. * Betreuung und Beratung der Verbände, Vereine und Schulen;
+1. * Umsetzung des J+S-Programms
+2. * Betreuung und Beratung der Verbände, Vereine und Schulen
 3.
 Sicherstellung der Zusammenarbeit mit den Gemeinden, den Sportverbänden
-und anderen Institutionen;
-4. * Sicherstellung der Aus- und Weiterbildung der Lehrpersonen;
+und anderen Institutionen
+4. * Sicherstellung der Aus- und Weiterbildung der Lehrpersonen
 5.
-Durchführung von Sportanlässen und Jugendsportlagern;
+Durchführung von Sportanlässen und Jugendsportlagern
 6.
-Beratung bei der Errichtung und Erneuerung von Sportanlagen;
-7. * Zusammenarbeit mit den kantonalen Bildungsämtern.
+Beratung bei der Errichtung und Erneuerung von Sportanlagen
+7. * Zusammenarbeit mit den kantonalen Bildungsämtern
 2 Das Sportamt bearbeitet die Geschäfte des Sportfonds. Es erlässt eine Wegleitung
 über die Gewährung von Beiträgen aus dem Sportfonds. *
 
@@ -182,11 +176,12 @@ Beratung bei der Errichtung und Erneuerung von Sportanlagen;
 
 415.11
 
-Sportförderungs- und Sportfondsverordnung
+SSV
 
 Änderungstabelle - Nach Paragraph
 Element
 Erlass
+Erlasstitel
 Erlasstitel
 § 1 Abs. 1
 § 1 Abs. 3
@@ -212,6 +207,8 @@ Erlasstitel
 § 6 Abs. 1
 § 6 Abs. 1
 § 6 Abs. 2
+§ 6 Abs. 2
+§ 6 Abs. 3
 § 6 Abs. 3
 § 6 Abs. 3
 § 6a
@@ -227,11 +224,11 @@ Erlasstitel
 § 9 Abs. 1, 7.
 § 9 Abs. 2
 § 10
-§ 11
 
 Beschluss
 15.05.2012
 08.12.2020
+08.04.2025
 08.12.2020
 08.12.2020
 21.08.2018
@@ -256,14 +253,15 @@ Beschluss
 13.12.2016
 08.12.2020
 08.12.2020
+08.04.2025
 13.12.2016
 08.12.2020
+08.04.2025
 08.12.2020
 08.12.2020
 08.12.2020
 08.12.2020
 13.12.2016
-08.12.2020
 08.12.2020
 08.12.2020
 08.12.2020
@@ -276,6 +274,7 @@ Beschluss
 Inkrafttreten
 01.06.2012
 01.01.2021
+01.06.2025
 01.01.2021
 01.01.2021
 01.01.2019
@@ -300,14 +299,15 @@ Inkrafttreten
 01.01.2017
 01.01.2021
 01.01.2021
+01.06.2025
 01.01.2017
 01.01.2021
+01.06.2025
 01.01.2021
 01.01.2021
 01.01.2021
 01.01.2021
 01.01.2017
-01.01.2021
 01.01.2021
 01.01.2021
 01.01.2021
@@ -322,6 +322,7 @@ Erstfassung
 geändert
 geändert
 geändert
+geändert
 aufgehoben
 Titel geändert
 geändert
@@ -346,6 +347,8 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -358,12 +361,12 @@ geändert
 geändert
 geändert
 geändert
-aufgehoben
 aufgehoben
 
 Amtsblatt
 21/2012
 50/2020
+15/2025
 50/2020
 50/2020
 34/2018
@@ -388,14 +391,15 @@ Amtsblatt
 50/2016
 50/2020
 50/2020
+15/2025
 50/2016
 50/2020
+15/2025
 50/2020
 50/2020
 50/2020
 50/2020
 50/2016
-50/2020
 50/2020
 50/2020
 50/2020
@@ -406,3 +410,23 @@ Amtsblatt
 50/2020
 
 5
+
+415.11
+Element
+§ 11
+
+6
+
+SSV
+
+Beschluss
+08.12.2020
+
+Inkrafttreten
+01.01.2021
+
+Änderung
+aufgehoben
+
+Amtsblatt
+50/2020
