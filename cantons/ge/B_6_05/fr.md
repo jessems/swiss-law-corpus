@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 6 05"
 title: "Loi sur l’administration des communes"
 lang: "fr"
-version: "2024-01-20"
-source: "https://www.lexfind.ch/tolv/234800/fr"
+version: "2025-06-01"
+source: "https://www.lexfind.ch/tolv/253216/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31471"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE B 6 05: Loi sur l’administration des communes (LAC)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 20 janvier 2024
+Dernières modifications au 1er juin 2025
 
 Loi sur l’administration des
 communes
@@ -95,7 +95,7 @@ Art. 3
 Organes
 La commune a pour organes :
 a) un conseil municipal;
-b) un conseil administratif ou un maire et deux adjoints.
+b) un conseil administratif.(65)
 
 Titre II
 
@@ -180,22 +180,22 @@ de
 30 000
 
 16. 80 membres pour la Ville de Genève.
-Art. 6(42) Nombre des conseillers municipaux
-Le Conseil d'Etat arrête avant toute élection générale le nombre des conseillers municipaux à élire dans chaque
-commune en se fondant sur l'état de la population au 30 juin de l'année précédant l'élection.
-Art. 7(64) Conseillers municipaux suppléants
-1 Le règlement mentionné à l’article 17 peut admettre des conseillers municipaux suppléants.
-2 Il détermine le nombre de suppléants auquel a droit chaque liste ayant obtenu des sièges aux dernières
-élections municipales.
+Art. 6(65) Nombre de membres du conseil municipal
+Le Conseil d’Etat arrête avant toute élection générale le nombre des membres du conseil municipal à élire dans
+chaque commune en se fondant sur l’état de la population au 30 juin de l’année précédant l’élection.
+Art. 7(65) Membres suppléants du conseil municipal
+1 Le règlement mentionné à l’article 17 peut admettre des membres suppléants du conseil municipal.
+2 Il détermine le nombre de membres suppléants auquel a droit chaque liste ayant obtenu des sièges aux
+dernières élections municipales.
 3 Il détermine leurs droits et devoirs.
-4 Les conseillers municipaux suppléants sont les candidats ayant obtenu le plus de suffrages après le dernier
-élu sur sa liste.
+4 Les membres suppléants sont les candidates ou les candidats ayant obtenu le plus de suffrages après la
+dernière personne élue sur sa liste.
 Art. 8
 Serment
-1 Avant d’entrer en fonctions, les conseillers municipaux et conseillers municipaux suppléants, en séance du
+1 Avant d’entrer en fonctions, les membres et les membres suppléants du conseil municipal, en séance du
 conseil municipal, prêtent serment :
-a) entre les mains du doyen d’âge;
-b) en cours de législature, entre les mains du président du conseil municipal.(64)
+a) entre les mains de la doyenne ou du doyen d’âge;
+b) en cours de législature, entre les mains de la présidente ou du président du conseil municipal. (65)
 2 La formule du serment est la suivante :
 « Je jure ou je promets solennellement :
 d’être fidèle à la République et canton de Genève;
@@ -206,12 +206,12 @@ Chapitre II
 
 Organisation
 
-Art. 9(60) Présidence et bureau
-1 Le conseil municipal élit chaque année les membres de son bureau choisis parmi les conseillers municipaux.
-Le président de l’assemblée porte le titre de président du conseil municipal.
-2 Les fonctions de secrétaire du conseil municipal peuvent être remplies par un secrétaire du conseil
-administratif ou de la mairie ne faisant pas partie du conseil municipal. Dans ce cas, il assiste aux séances du
-conseil avec voix consultative.
+Art. 9(65) Présidence et bureau
+1 Le conseil municipal élit chaque année les membres de son bureau choisis au sein du conseil municipal. La
+présidente ou le président de l’assemblée porte le titre de présidente ou de président du conseil municipal.
+2 Les fonctions de secrétaire du conseil municipal peuvent être remplies par un membre du personnel de la
+mairie ne faisant pas partie du conseil municipal. Dans ce cas, cette personne assiste aux séances du conseil
+avec voix consultative.
 Source SILGENEVE PUBLIC, 2
 
 rsGE B 6 05: Loi sur l’administration des communes (LAC)
@@ -224,7 +224,7 @@ Commissions
 3 Les commissions font rapport au conseil municipal sur l’objet de leurs travaux.
 4 Le conseil municipal peut, par règlement, prévoir que les commissions sont habilitées à modifier et amender
 les propositions qui leur sont soumises, y compris le projet de budget. Les propositions amendées,
-accompagnées du projet initial, sont soumises au conseil municipal, qui peut les amender.(50)
+accompagnées du projet initial, sont soumises au conseil municipal, qui peut les amender. (50)
 5 Sauf disposition contraire, les séances des commissions ne sont pas publiques. Elles ont lieu à huis clos pour
 l’examen des objets à traiter à huis clos devant le conseil municipal. (50)
 6 Les procès-verbaux des séances de commissions ne sont pas publics. (50)
@@ -240,18 +240,19 @@ Séances ordinaires
 1 Le conseil municipal tient ses séances ordinaires pendant les périodes suivantes :
 a) du 15 janvier au 30 juin;
 b) du 1er septembre au 23 décembre.
-2 Au commencement de chaque période, le conseil municipal fixe la date de ses séances.
+2 Au plus tard au commencement de chaque période, le conseil municipal fixe la date de ses séances, d'entente
+avec le conseil administratif.(65)
 Art. 14
 Séance extraordinaire
 1 Le conseil municipal tient une séance extraordinaire :
 a) à la demande du Conseil d’Etat chaque fois que celui-ci l’estime nécessaire;
-b) à la demande du conseil administratif ou du maire chaque fois que ceux-ci l’estiment nécessaire;
-c) à la demande écrite d’au moins un quart des conseillers municipaux.
+b) à la demande du conseil administratif chaque fois que celui-ci l’estime nécessaire;(65)
+c) à la demande écrite d’au moins un quart des membres du conseil municipal.
 Dans ce dernier cas, si la date de la séance n’est pas fixée, elle doit avoir lieu dans un délai de 15 jours
-dès le dépôt de la demande.
-2 La séance extraordinaire est convoquée par le président du conseil municipal. Elle peut l’être en tout temps à
-l’exception des dimanches et des jours fériés. Sous réserve de l’alinéa 1, lettre c, le délai de convocation est
-celui de l’article 15.
+dès le dépôt de la demande.(65)
+2 La séance extraordinaire est convoquée par la présidente ou le président du conseil municipal. Elle peut l’être
+en tout temps à l’exception des dimanches et des jours fériés. Sous réserve de l’alinéa 1, lettre c, le délai de
+convocation est celui de l’article 15.(65)
 3 Dans les cas prévus à l’alinéa 1, lettres b et c, le Conseil d’Etat doit être prévenu de la convocation et de
 l’ordre du jour 5 jours au moins avant la date fixée pour la séance.
 
@@ -265,9 +266,9 @@ Convocation
 
 Art. 15
 Délai
-1 Les conseillers municipaux sont convoqués par écrit par les soins du président, d’entente avec le conseil
-administratif ou le maire, au moins 5 jours ouvrables avant le jour fixé pour la séance, sauf cas d’urgence
-motivée.
+1 Les membres du conseil municipal sont convoqués par écrit par les soins de la présidente ou du président,
+d’entente avec le conseil administratif, au moins 5 jours ouvrables avant le jour fixé pour la séance, sauf cas
+d’urgence motivée.(65)
 Contenu
 2 La convocation doit indiquer l’ordre du jour.
 Délibération budget compte rendu
@@ -282,13 +283,13 @@ publiés dans la Feuille d’avis officielle.
 Source SILGENEVE PUBLIC, 3
 
 rsGE B 6 05: Loi sur l’administration des communes (LAC)
+
 Art. 16
 Ordre du jour
 1 L’ordre du jour doit indiquer chaque sujet mis en discussion et devant faire l’objet d’une délibération.
 2 Lors d’une séance extraordinaire le conseil municipal ne peut traiter que les objets figurant à l’ordre du jour et
 pour lesquels il est convoqué.
-3 Les objets proposés par le conseil administratif ou le maire doivent figurer à l’ordre du jour de la plus prochaine
-séance.
+3 Les objets proposés par le conseil administratif doivent figurer à l’ordre du jour de la plus prochaine séance. (65)
 
 Section 2
 
@@ -301,10 +302,10 @@ par le Conseil d’Etat.
 Art. 18(23) Publicité des séances
 1 Les séances sont publiques.
 2 Le conseil municipal siège à huis clos :
-a) pour délibérer sur les demandes de naturalisation d’étrangers de plus de 25 ans;
+a) pour préaviser les demandes de naturalisation d’étrangers de plus de 25 ans;
 b) pour délibérer sur les demandes de levée du secret dans les cas où la loi impose une obligation de secret
-aux conseillers municipaux;
-c) lorsqu’il en décide ainsi en raison d’un intérêt prépondérant.
+aux membres du conseil municipal;
+c) lorsqu’il en décide ainsi en raison d’un intérêt prépondérant.(65)
 Art. 19
 Quorum de présence
 1 Sauf dispositions contraires de la présente loi, le conseil municipal délibère valablement quel que soit le
@@ -323,69 +324,64 @@ la constitution de servitudes ou d’autres droits réels, ainsi que les emprunt
 ne peuvent être prises qu’à la majorité absolue des membres présents. L’article 32 est réservé.(45)
 Ville de Genève
 3 La disposition de l’alinéa 2 ne s’applique pas à la Ville de Genève.
-Art. 21
-
-Vote du président
-Majorité simple
-1 A moins que le règlement du conseil municipal n’en dispose autrement, le président du conseil municipal ne
-prend part au vote que pour départager en cas d’égalité des voix.
+Art. 21(65) Vote de la présidente ou du président
+1 A moins que le règlement du conseil municipal n’en dispose autrement, la présidente ou le président du conseil
+municipal ne prend part au vote que pour départager en cas d’égalité des voix.
 Majorité qualifiée
-2 Il vote lors d’une délibération qui requiert la majorité qualifiée.
+2 Elle ou il vote lors d’une délibération qui requiert la majorité qualifiée.
 Elections
-3 Il participe aux élections.
+3 Elle ou il participe aux élections.
 Art. 22
 Droit d’assister aux séances
-1 Les conseillers administratifs, les maires et les adjoints qui ne font pas partie du conseil municipal assistent à
-ses séances.
+1 Les membres du conseil administratif assistent aux séances du conseil municipal. (65)
 2 Ils peuvent assister aux séances des commissions.
 Voix consultative
 3 Ils possèdent le droit d’initiative et ont voix consultative.
-Art. 23(28) Obligation de s’abstenir
-Dans les séances du conseil municipal et des commissions, les conseillers administratifs, les maires, les
-adjoints et les conseillers municipaux qui, pour eux-mêmes, leurs ascendants, descendants, frères, sœurs,
-conjoint, partenaire enregistré, ou alliés au même degré, ont un intérêt personnel direct à l’objet soumis à la
-délibération, ne peuvent intervenir dans la discussion ni voter.
+Art. 23(65) Obligation de s’abstenir
+Dans les séances du conseil municipal et des commissions, les membres du conseil administratif et les
+membres du conseil municipal qui, pour eux-mêmes, leur parenté ascendante ou descendante, frères, sœurs,
+conjoint, partenaire enregistré, ou personnes alliées au même degré, ont un intérêt personnel direct à l’objet
+soumis à la délibération, ne peuvent intervenir dans la discussion ni voter.
+Art. 24(65) Droit d’initiative des membres du conseil municipal
 Source SILGENEVE PUBLIC, 4
 
 rsGE B 6 05: Loi sur l’administration des communes (LAC)
+1 Chaque
 
-Art. 24
-Droit d’initiative des conseillers municipaux
-1 Un conseiller municipal, seul ou avec d’autres conseillers, exerce son droit d’initiative conformément aux
-procédures prévues dans le règlement du conseil municipal.
+membre du conseil municipal, seul ou avec d’autres membres, exerce son droit d’initiative
+conformément aux procédures prévues dans le règlement du conseil municipal.
 2 Il exerce notamment ce droit sous les formes suivantes :
 a) projet de délibération;
 b) question écrite ou orale.
 3 D’autres modes d’intervention peuvent être définis dans le règlement du conseil municipal.
-4 Si la proposition est envoyée pour examen à une commission, le conseil administratif, le maire ou un adjoint
-doit être entendu.
+4 Si la proposition est envoyée pour examen à une commission ou traitée sans examen préalable en séance du
+conseil municipal, le conseil administratif doit être entendu.
 Art. 25
 Procès-verbal des séances du conseil municipal(24)
 1 Les séances du conseil municipal font l’objet d’un procès-verbal qui doit être conservé dans un registre.
 2 Le procès-verbal mentionne au moins le nom des membres présents, les propositions faites et les décisions
 prises, avec indication des voix émises.
-3 Il peut être envoyé à chaque conseiller municipal avec la convocation d’une prochaine séance. Il peut, en
-outre, être consulté à la mairie par les membres du conseil municipal dans le délai fixé par le règlement du
-conseil municipal. Il est soumis à l’approbation du conseil municipal. S’il n’a pas été distribué, lecture doit en
-être donnée au début de la prochaine séance.
-4 Après approbation, le procès-verbal est signé par le président et le secrétaire du conseil municipal. Si ce
-dernier ne fait pas partie du conseil, le procès-verbal doit être également signé par un conseiller municipal.
+3 Il peut être envoyé à chaque membre du conseil municipal avec la convocation d’une prochaine séance. Il
+peut en outre être consulté à la mairie par les membres du conseil municipal dans le délai fixé par le règlement
+du conseil municipal. Il est soumis à l’approbation du conseil municipal. S’il n’a pas été mis à disposition, lecture
+doit en être donnée au début de la prochaine séance.(65)
+4 Après approbation, le procès-verbal est signé par la présidente ou le président et la ou le secrétaire du conseil
+municipal. Si cette fonction est occupée par une personne ne faisant pas partie du conseil, le procès-verbal doit
+être également signé par un membre du conseil municipal.(65)
 5 Seuls des procès-verbaux approuvés sont le cas échéant communiqués au public en application de la loi sur
 l'information du public, l'accès aux documents et la protection des données personnelles (34), du 5 octobre 2001.(24)
-Art. 26
-Enregistrement
-L’enregistrement des débats sur bande magnétique ou selon un autre procédé peut être effectué par le
-secrétaire du conseil ou le mémorialiste, sauf si le conseil siège à huis clos.
+Art. 26(65) Enregistrement
+L’enregistrement des débats sur bande magnétique ou selon un autre procédé peut être effectué par la
+personne assurant la fonction de secrétaire du conseil ou de mémorialiste, sauf si le conseil siège à huis clos.
 Art. 27(23)
 Art. 28
 Affichage
-1 Le dispositif complet des délibérations, à l’exception de celles relatives aux naturalisations, doit être affiché
-au pilier public, à partir du 6e et au plus tard du 8e jour ouvrable qui suit la date de la séance où la délibération
-a été adoptée. Si la délibération porte sur un plan d’affectation du sol, celui-ci doit pouvoir être consulté par les
-électeurs dans le même délai.(14)
-2 L’affichage indique le dernier jour du délai pour la demande de référendum et rappelle aux électeurs le droit
-qu’ils ont de prendre connaissance du texte complet des délibérations, des plans d’affectation du sol, ainsi que
-les horaires et le lieu où ils peuvent être consultés.(14)
+1 Le dispositif complet des délibérations doit être affiché au pilier public, à partir du 6e et au plus tard du 8e jour
+ouvrable qui suit la date de la séance où la délibération a été adoptée. Si la délibération porte sur un plan
+d’affectation du sol, celui-ci doit pouvoir être consulté par les membres du corps électoral dans le même délai.(65)
+2 L’affichage indique le dernier jour du délai pour la demande de référendum et rappelle aux membres du corps
+électoral le droit qu’ils ont de prendre connaissance du texte complet des délibérations, des plans d’affectation
+du sol, ainsi que les horaires et le lieu où ils peuvent être consultés. (65)
 3 En ce qui concerne le budget, l’affiche indique que le référendum ne peut s’exercer qu’en conformité des
 dispositions constitutionnelles.
 
@@ -398,8 +394,8 @@ Fonctions délibératives et consultatives
 1 Le conseil municipal exerce des fonctions délibératives et consultatives.
 2 Les fonctions délibératives s’exercent par l’adoption de délibérations soumises à référendum conformément
 aux articles 77 à 79 de la constitution de la République et canton de Genève, du 14 octobre 2012, à l’exception
-des délibérations sur les naturalisations (art. 30, al. 1, lettre x), et sur les demandes de levée du secret dans
-les cas où la loi impose une obligation de secret aux conseillers municipaux (art. 30, al. 3). (40)
+des délibérations sur les demandes de levée du secret dans les cas où la loi impose une obligation de secret
+aux membres du conseil municipal (art. 30, al. 3).(65)
 3 Les fonctions consultatives s’exercent sous la forme de résolutions, d’avis ou de propositions non soumis à
 référendum.(7)
 Art. 30
@@ -407,16 +403,15 @@ Fonctions délibératives
 1 Le conseil municipal délibère sur les objets suivants :
 a) le budget de fonctionnement annuel de la commune;(9)
 b) le nombre des centimes additionnels communaux à percevoir;
-c)(65)
+c)(66)
 d) les crédits budgétaires supplémentaires et les moyens de les couvrir;
-
-Source SILGENEVE PUBLIC, 5
-
-rsGE B 6 05: Loi sur l’administration des communes (LAC)
 e) les crédits d’engagement et complémentaires relatifs aux dépenses d’investissement du patrimoine
 administratif et les moyens de les couvrir, ainsi que les crédits relatifs aux placements du patrimoine
 financier sous réserve de l’article 48, lettre j;(9)
 f) les comptes annuels de la commune dans leur intégralité;(49)
+Source SILGENEVE PUBLIC, 5
+
+rsGE B 6 05: Loi sur l’administration des communes (LAC)
 g) les emprunts et les cautionnements communaux, les mises en gage de biens communaux ainsi que les
 prêts en espèces qui n’ont pas un but social sous réserve de l’article 48, lettre j;
 h) la garantie financière accordée à des entreprises privées ou à des personnes morales de droit public;
@@ -424,26 +419,19 @@ i) les comptes annuels des institutions dont l’administration ou la surveillan
 j) l’acceptation des donations et les legs à la commune avec ou sans destination mais avec charges et
 conditions sous réserve de l’article 48, lettre i;
 k) les achats ou ventes d’immeubles, les échanges ou partages de biens communaux, l’exercice d’un droit
-de préemption, la constitution de servitudes ou d’autres droits réels; toutefois, le conseil municipal peut,
-par délégation révocable en tout temps, charger le conseil administratif ou le maire de passer tous les
-actes authentiques concernant :
+de préemption, la constitution de servitudes ou d’autres droits réels, la cession de parcelles au domaine
+public communal ou leur désaffectation; toutefois, le conseil municipal peut, par délégation révocable en
+tout temps, charger le conseil administratif de passer tous les actes authentiques concernant :
 1° les cessions au domaine public des terrains et hors-ligne provenant des propriétés voisines,
 2° les échanges et aliénations de parcelles nécessités par des corrections d’alignement,
 3° les constitutions de servitudes et autres droits réels au profit de la commune ainsi que les radiations de
-charges grevant les immeubles de celle-ci,(21)
+charges grevant les immeubles de celle-ci,
 4° les constitutions de servitudes et autres droits réels à la charge de la commune et au profit de l’Etat de
-Genève, d’une autre commune et des régies publiques cantonales,(41)
-5°
-les
-changements
-d’assiettes
-de
-voies
-publiques
-communales,
+Genève, d’une autre commune et des régies publiques cantonales,
+5° les changements d’assiettes de voies publiques communales,
 à condition que les opérations visées sous chiffres 1, 2, 3, 4 et 5 résultent de plans adoptés par les
 autorités compétentes et n’impliquent comme prestations, à la charge de la commune, que des
-dépenses prélevées sur les crédits budgétaires ou d’engagement;(41)
+dépenses prélevées sur les crédits budgétaires ou d’engagement;(65)
 l) les baux relatifs aux biens communaux, sous réserve de l’article 48, lettre l;
 m) les projets de construction, de transformation ou de démolition d’immeubles communaux, d’ouverture ou
 de suppression de voies publiques communales, de travaux publics, à l’exception des changements
@@ -458,17 +446,15 @@ s) l’accord à donner lors d’une autorisation pour un projet de construction
 d’habitat groupé en cinquième zone dont la surface de plancher habitable excède 48% de la surface du
 terrain, en application de l’article 59, alinéa 4, lettre b, de la loi sur les constructions et les installations
 diverses, du 14 avril 1988;(39)
-t) la création de fondations d’intérêt public communal, de fondations de droit privé ou de sociétés au capital
-desquelles la commune veut participer;
-u) la création et la dissolution de groupements intercommunaux, l’adhésion de la commune et son retrait,
-ainsi que ses statuts et leur modification;(46)
-v) les traitements, les indemnités et les indemnités de fin de fonction alloués aux conseillers administratifs,
-maires et adjoints, dans le respect des dispositions adoptées par le Conseil d’Etat, ainsi que les jetons de
-présence et indemnités alloués aux conseillers municipaux;(67)
+t) la création et la dissolution de fondations communales de droit public, de fondations de droit privé ou de
+sociétés au capital desquelles la commune participe;(65)
+u) la création et la dissolution de groupements intercommunaux, l'adhésion de la commune et son retrait,
+ainsi que l'adoption et la modification de leurs statuts;(65)
+v) les traitements, les indemnités et les indemnités de fin de fonction alloués aux membres du conseil
+administratif, dans le respect des dispositions adoptées par le Conseil d’Etat, ainsi que les jetons de
+présence et indemnités alloués aux membres du conseil municipal;(65)
 w) le statut du personnel communal et l’échelle des traitements et des salaires;
-x) les demandes de naturalisation d’étrangers âgés de plus de 25 ans; toutefois le conseil municipal peut, par
-délégation révocable en tout temps, charger le conseil administratif ou le maire de préaviser sur ces
-demandes;(10)
+x) (65)
 y) le préavis à donner sur les plans localisés de chemin pédestre;(46)
 z) la création et la dissolution d'une communauté de communes, l'adhésion de la commune et son retrait,
 ainsi que ses statuts et leur modification;(46)
@@ -476,21 +462,20 @@ aa) l’approbation du principe de fusion et de la convention de fusion. (51)
 2 Le conseil municipal peut également adopter, sous forme de délibération, des règlements ou des arrêtés de
 portée générale régissant les domaines relevant de la compétence des communes. (18)
 3 Le conseil municipal se prononce à huis clos sur les demandes de levée du secret dans les cas où la loi
-impose une obligation de secret aux conseillers municipaux.(23)
+impose une obligation de secret à ses membres.(65)
 Forme de la délibération
-4 Chaque délibération est munie d’un titre qui reprend les éléments principaux de son contenu.(52)
+4 Chaque délibération est munie d’un titre qui reprend les éléments principaux de son contenu. (52)
 5 Le Conseil d’Etat fixe par règlement les dispositions relatives à la forme des délibérations. (52)
 Art. 30A(7) Fonctions consultatives
-Source SILGENEVE PUBLIC, 6
-
-rsGE B 6 05: Loi sur l’administration des communes (LAC)
 1 Le conseil municipal préavise sous forme de résolution :
-
 a) l’avant-projet de loi sollicitant la modification des limites de zones élaboré par la commune en vertu de
 l’article 15A, alinéas 3 et 4, de la loi d’application de la loi fédérale sur l’aménagement du territoire, du
 4 juin 1987;
 b) le projet de plan localisé de quartier élaboré par la commune en vertu de l’article 1, alinéas 2 et 3, de la loi
 sur l’extension des voies de communication et l’aménagement des quartiers ou localités, du 9 mars 1929;
+Source SILGENEVE PUBLIC, 6
+
+rsGE B 6 05: Loi sur l’administration des communes (LAC)
 c) le projet de plan localisé de quartier élaboré par la commune en vertu de l’article 5A, alinéas 1 et 2, de la
 loi générale sur les zones de développement, du 29 juin 1957;
 d) le projet de règlement spécial élaboré par la commune en vertu de l’article 10, alinéa 4, de la loi sur les
@@ -499,12 +484,12 @@ e) le projet de plan de site élaboré par la commune en vertu de l’article 39
 protection des monuments, de la nature et des sites, du 4 juin 1976;
 f) les projets de plans directeurs des chemins pour piétons et de randonnée pédestre en vertu des articles
 8, alinéa 2, et 9, alinéa 1, de la loi d’application de la loi fédérale sur les chemins pour piétons et les
-chemins de randonnée pédestre, du 4 décembre 1998. (13)
+chemins de randonnée pédestre, du 4 décembre 1998; (13)
+g) les demandes de naturalisation d’étrangers âgés de plus de 25 ans; toutefois le conseil municipal peut,
+par délégation révocable en tout temps, charger le conseil administratif ou le maire de préaviser ces
+demandes.(65)
 2 Le conseil municipal statue, sous forme de résolution, sur le projet de concept de l’aménagement cantonal, le
 projet de schéma directeur cantonal ainsi que sur les plans directeurs localisés. (30)
-3 Il se prononce, sauf en Ville de Genève, en vote consultatif, notamment pour :
-a) les nominations des chefs de corps de sapeurs-pompiers volontaires;(55)
-b) la nomination des inspecteurs de bétail.(25)
 Art. 31
 Ouverture de crédits extraordinaires
 Lorsque le conseil municipal prend des décisions qui impliquent des charges financières et que ces dernières
@@ -525,8 +510,8 @@ Intitulé
 sur le bulletin de vote reprennent le même intitulé que celui de la délibération mentionnée à l’article 30, alinéa 4,
 de la présente loi.(52)
 Art. 34
-Droit de préemption en faveur de l’Etat
-1 L’Etat a un droit de préemption sur tout immeuble propriété d’une commune.
+Droit de préemption en faveur du canton (65)
+1 Le canton a un droit de préemption sur tout immeuble propriété d’une commune. (65)
 2 Il l’exerce dans un délai de 40 jours dès l’acceptation de la délibération par le conseil municipal.
 3 Les cas d’échange d’immeubles sont toutefois réservés.
 Art. 35
@@ -549,22 +534,24 @@ Objets soumis au droit d’initiative
 a) la construction, la démolition et l’acquisition d’immeubles communaux;
 b) l’ouverture ou la suppression de rues ou de chemins communaux;
 c) les travaux d’utilité publique communaux;
-Source SILGENEVE PUBLIC, 7
-
-rsGE B 6 05: Loi sur l’administration des communes (LAC)
 d) les études d’aménagement du territoire communal;
 e) la constitution de fondations d’intérêt communal de droit public ou privé;
 f) les activités sociales, culturelles, sportives et récréatives, ainsi que leurs aménagements et installations.
 Procédure
+
+Source SILGENEVE PUBLIC, 7
+
+rsGE B 6 05: Loi sur l’administration des communes (LAC)
 2 L’initiative populaire communale s’exerce conformément aux articles 58, 59 et 71 à 76 de la constitution de la
+
 République et canton de Genève, du 14 octobre 2012, et à la loi sur l’exercice des droits politiques, du 15
 octobre 1982.(40)
 [Art. 36A, 36B](40)
 Art. 36C(5) Décision sur la prise en considération
 1 Au plus tard avant l’échéance d’un délai de 3 mois suivant la publication dans la Feuille d’avis officielle de la
 décision du Conseil d’Etat sur la validité de l’initiative, celle-ci est portée à l’ordre du jour du conseil municipal
-avec un rapport du maire ou du conseil administratif sur sa prise en considération. Ce délai est suspendu en
-cas de recours contre la décision sur la validité de l’initiative. (44)
+avec un rapport du conseil administratif sur sa prise en considération. Ce délai est suspendu en cas de recours
+contre la décision sur la validité de l’initiative.(65)
 2 Le conseil municipal se prononce sur la prise en considération de l’initiative au plus tard 12 mois après la
 constatation de son aboutissement; ce délai est suspendu en cas de recours contre la décision sur la validité
 de l’initiative.(40)
@@ -573,30 +560,30 @@ décide immédiatement de préparer ou non un contreprojet qui peut, le cas éch
 même séance.(40)
 4 L’absence de décision du conseil municipal dans le délai prescrit à l’alinéa 2 vaut décision de refus de
 l’initiative sans contreprojet.(40)
-5 La décision du conseil municipal est affichée et ne peut être modifiée ultérieurement. (40)
+5 La décision du conseil municipal est affichée et ne peut être modifiée ultérieurement.(40)
 Art. 36D(5) Acceptation
-1 Le maire ou le conseil administratif présente un projet de délibération conforme à l’initiative au plus tard 3 mois
-après la décision sur la prise en considération. Le conseil municipal se prononce au plus tard 24 mois après la
-constatation de l’aboutissement de l’initiative.
+1 Le conseil administratif présente un projet de délibération conforme à l’initiative au plus tard 3 mois après la
+décision sur la prise en considération. Le conseil municipal se prononce au plus tard 24 mois après la
+constatation de l’aboutissement de l’initiative.(65)
 2 Le refus du projet de délibération ou l’absence de décision du conseil municipal dans le délai prescrit à l’alinéa
 1 a pour effet que l’initiative est soumise à la votation populaire sans contreprojet.
 Art. 36E(5) Refus
 Sans contreprojet
 L’initiative refusée par le conseil municipal sans contreprojet est soumise à la votation populaire.
 Art. 36F(5) Avec contreprojet
-1 Le maire ou le conseil administratif présente un contreprojet au plus tard 3 mois après la décision sur la prise
-en considération. Le conseil municipal se prononce au plus tard 24 mois après la constatation de
-l’aboutissement de l’initiative.
+1 Le conseil administratif présente un contreprojet au plus tard 3 mois après la décision sur la prise en
+considération. Le conseil municipal se prononce au plus tard 24 mois après la constatation de l’aboutissement
+de l’initiative.(65)
 2 Le refus du contreprojet ou l’absence de décision du conseil municipal dans le délai prescrit à l’alinéa 1 a pour
 effet que l’initiative est soumise à la votation populaire sans contreprojet.
-Art. 36G(5) Initiative ou contreprojet approuvé par les électeurs
-Le maire ou le conseil administratif présente au plus tard 6 mois après la votation un projet de délibération
-conforme. Le conseil municipal l’approuve au plus tard 12 mois après la votation.
+Art. 36G(65) Initiative ou contreprojet approuvé par les membres du corps électoral
+Le conseil administratif présente au plus tard 6 mois après la votation un projet de délibération conforme. Le
+conseil municipal l’approuve au plus tard 12 mois après la votation.
 Art. 37
 Couverture financière
 1 Tout projet de délibération élaboré à la suite d’une initiative impliquant une incidence financière doit prévoir
 son coût ainsi qu’une proposition du mode de couverture.
-2 L’étude financière peut être demandée au maire ou au conseil administratif.
+2 L’étude financière peut être demandée au conseil administratif.(65)
 
 Chapitre VI
 
@@ -610,97 +597,79 @@ Pétition
 Titre III
 
 Conseil administratif
-Source SILGENEVE PUBLIC, 8
 
-rsGE B 6 05: Loi sur l’administration des communes (LAC)
-
-Maire et adjoints
 Chapitre I
 
 Organisation
 
+(65)
+
 Art. 39(40) Composition
+Source SILGENEVE PUBLIC, 8
+
+rsGE B 6 05: Loi sur l’administration des communes (LAC)
 1 L’exécutif municipal est organisé et composé selon l’article 141 de la constitution de la République et canton
+
 de Genève, du 14 octobre 2012.
-2 Le Conseil d'Etat arrête avant toute élection générale le nombre de magistrats communaux à élire dans
-chaque commune en se fondant sur l'état de la population au 30 juin de l'année précédant l'élection. (42)
-Art. 40(40) Elections
-Les conseillers administratifs, maires et adjoints sont élus tous les 5 ans, selon le mode et la procédure prévus
-par les articles 55 et 141 de la constitution de la République et canton de Genève, du 14 octobre 2012, et par
-la loi sur l’exercice des droits politiques, du 15 octobre 1982.
-Art. 41
-Serment
-Avant d’entrer en fonctions, les conseillers administratifs, maires et adjoints prêtent, devant le Conseil d’Etat, le
-serment suivant :
+2 Le Conseil d’Etat arrête avant toute élection générale le nombre de membres du conseil administratif à élire
+dans chaque commune en se fondant sur l’état de la population au 30 juin de l’année précédant l’élection. (65)
+Art. 40(65) Elections
+Les membres du conseil administratif sont élus tous les 5 ans, selon le mode et la procédure prévus par les
+articles 55 et 141 de la constitution de la République et canton de Genève, du 14 octobre 2012, et par la loi sur
+l’exercice des droits politiques, du 15 octobre 1982.
+Art. 41(65) Serment
+Avant d’entrer en fonction, les membres du conseil administratif prêtent, devant le Conseil d’Etat, le serment
+suivant :
 « Je jure ou je promets solennellement :
 d’être fidèle à la République et canton de Genève;
 d’obéir à la constitution et aux lois et de remplir consciencieusement les devoirs de ma charge. »
 Art. 42
 Répartition des fonctions
-1 Le conseil administratif répartit ses fonctions entre ses membres. Il nomme chaque année son président et
-son vice-président.
-2 Le président du conseil administratif prend le titre de maire. En ville de Genève, il n’est pas immédiatement
-rééligible.
+1 Le conseil administratif répartit ses fonctions entre ses membres. Il nomme chaque année sa présidence et
+sa vice-présidence.(65)
+2 La présidente ou le président du conseil administratif prend le titre de maire. En ville de Genève, elle ou il n’est
+pas immédiatement rééligible.(65)
 3 La présidence s’exerce du 1er juin au 31 mai de l’année suivante.
 Art. 43
 Décisions
 1 Le conseil administratif prend ses décisions à la majorité des membres présents.
 2 Il est tenu un procès-verbal des séances mentionnant, en particulier, les décisions prises.
 3 Ce procès-verbal n’est pas public.
-Art. 44
-Délégation
-1 Dans les communes jusqu’à 3 000 habitants, le maire délègue une partie de ses fonctions à ses adjoints.
-Répartition
-2 La répartition des fonctions doit figurer au procès-verbal de la première séance de la législature.
-3 Les adjoints rendent compte au maire de leurs activités déléguées.
-4 Dans le cadre de ses fonctions déléguées, l’adjoint agit au nom du maire, à moins qu’il n’en soit stipulé
-autrement.
-5 Le Conseil d’Etat est informé de la répartition des fonctions entre le maire et ses adjoints, ainsi que des
-délégations de compétences du maire à ceux-ci.
-Art. 45
-Remplacement
-1 En cas d’absence ou d’empêchement momentané, le maire doit déléguer ses fonctions à l’un de ses adjoints.
-2 Cette délégation doit être approuvée par le Conseil d’Etat.
-Art. 46
-Révocation pour des raisons de santé
-Le Conseil d’Etat révoque, par décision motivée, les conseillers administratifs, les maires ou les adjoints qui,
-en raison d’incapacité due à leur état de santé, ne sont plus en mesure d’exercer leurs fonctions.
+[Art. 44, 45](65)
+Art. 46(65) Révocation pour des raisons de santé
+Le Conseil d’Etat révoque, par décision motivée, les membres du conseil administratif qui, en raison d’incapacité
+due à leur état de santé, ne sont plus en mesure d’exercer leurs fonctions.
 Art. 47
 Incompatibilités
 1 Les incompatibilités sont régies par l’article 142 de la constitution de la République et canton de Genève, du
 14 octobre 2012.(40)
-2 Les conseillers administratifs, maires et adjoints ne doivent être, notamment par l’entreprise dont ils sont
-propriétaires ou dans laquelle ils exercent une influence sensible, ni fournisseurs de la commune ou chargés
-de travaux ou de mandats pour le compte de cette dernière et des institutions qui en dépendent.(40)
-Source SILGENEVE PUBLIC, 9
-
-rsGE B 6 05: Loi sur l’administration des communes (LAC)
-3 Un employé de l’administration communale ne peut revêtir la charge de conseiller administratif, de maire ou
-
-d’adjoint, sauf si le statut du personnel n’en dispose autrement.
-Art. 47A(53) Traitement et indemnités alloués aux magistrats communaux
+2 Les membres du conseil administratif ne doivent être, notamment par l’entreprise dont ils sont propriétaires
+ou dans laquelle ils exercent une influence sensible, ni fournisseurs de la commune ou chargés de travaux ou
+de mandats pour le compte de cette dernière et des institutions qui en dépendent. (65)
+3 Un membre du personnel de l’administration communale ne peut revêtir la charge de conseillère ou de
+conseiller administratif sauf si le statut du personnel n’en dispose autrement. (65)
+Art. 47A(65) Traitement et indemnités alloués aux membres des conseils administratifs
 1 Le Conseil d’Etat fixe par voie réglementaire les bases de calcul du montant minimal impératif du traitement
-et des indemnités alloués aux magistrats communaux en distinguant :
-a) les maires des communes de moins de 3 000 habitants;
-b) les adjoints;
-c) les conseillers administratifs;
-d) les conseillers administratifs des communes de plus de 50 000 habitants;
-e) les conseillers administratifs de la Ville de Genève.
+et des indemnités alloués aux membres des conseils administratifs en distinguant :
+a) les membres des conseils administratifs des communes de plus de 50 000 habitants;
+b) les membres des conseils administratifs de la Ville de Genève;
+c) les membres des conseils administratifs des autres communes.
 2 Il édicte les règles impératives minimales relatives à :
-a) l’affiliation à un système de prévoyance professionnelle;
-b) les indemnités journalières consécutives à une incapacité de travail pour cause de maladie, de grossesse
-ou d’accident;
+a) l'affiliation à un système de prévoyance professionnelle;
+b) les indemnités journalières consécutives à une incapacité de travail pour cause de maladie ou d'accident;
 c) les indemnités de fin de fonction, tenant compte de la durée du mandat ainsi que du traitement et des
-indemnités visés à l’alinéa 1.(67)
+indemnités visés à l’alinéa 1.
 
 Chapitre II
 
 Attributions
 
 Art. 48
-Compétences du conseil administratif, du maire et des adjoints
-Le conseil administratif, le maire, après consultation de ses adjoints ou un adjoint dans le cadre de ses fonctions
-déléguées au sens de l’article 44, sont chargés, dans les limites de la constitution et des lois :
+Compétences du conseil administratif(65)
+Le conseil administratif est chargé, dans les limites de la constitution et des lois :(65)
+Source SILGENEVE PUBLIC, 9
+
+rsGE B 6 05: Loi sur l’administration des communes (LAC)
 a) d’administrer la commune, de gérer les fonds spéciaux, de conserver les biens communaux;
 b) de soumettre au conseil municipal les projets de délibération;
 c) de présenter au conseil municipal le budget annuel 2 semaines au moins avant la délibération;
@@ -725,8 +694,8 @@ p) d’accomplir toutes les autres fonctions qui lui sont attribuées par la lé
 q) d’afficher dans la commune les lois adoptées par le Grand Conseil, en mentionnant simplement leur date,
 leur intitulé et la date de leur publication dans la Feuille d’avis officielle, ainsi que l’expiration du délai
 référendaire;
-r) d’engager et de nommer le personnel de l’administration municipale, de fixer son salaire, de le contrôler
-et de le révoquer conformément au statut du personnel;
+r) d’engager et de nommer le personnel de l’administration municipale, de fixer son salaire, de le contrôler et
+de le révoquer conformément au statut du personnel;
 s) d’assermenter les agents municipaux ainsi que les autres personnes qui sont tenus au secret par une
 disposition légale expresse;
 t) de présenter à la nomination du Conseil d’Etat les officiers d’état civil et leurs suppléants;
@@ -734,31 +703,24 @@ u) de fournir au Conseil d’Etat ou à ses départements les renseignements qui
 v) d’édicter les règlements municipaux dans les domaines où le Conseil municipal n’a pas fait usage de la
 prérogative que lui accorde l’article 30, alinéa 2, à l’exclusion des domaines où les lois donnent cette
 compétence au Conseil municipal;(18)
-w) d’édicter les dispositions d’application des règlements municipaux adoptés par le Conseil municipal; (18)
+w) d’édicter les dispositions d’application des règlements municipaux adoptés par le Conseil municipal;(18)
 x) de former opposition dans le cadre de la procédure d’adoption des plans de zones, des plans localisés de
 quartier, des plans de site et leurs règlements, des plans d’extraction, des règlements spéciaux, en
-particulier lorsque le conseil municipal a formulé un préavis négatif.(18)
-y) de se prononcer sur les demandes de levée du secret de fonction des conseillers administratifs ou du
-maire et de ses adjoints, ainsi que des membres du personnel de l’administration municipale. (23)
-Source SILGENEVE PUBLIC, 10
-
-rsGE B 6 05: Loi sur l’administration des communes (LAC)
-Art. 49
-Compétences de police
-Le conseil administratif, le maire ou les adjoints sont chargés, sous la surveillance du Conseil d’Etat, des
-services de police municipale et rurale ainsi que de l’exécution des mesures de police administratives prises
-par le Conseil d’Etat ou le département des institutions et du numérique(66).
-Art. 50
-Représentation
-1 Le conseil administratif ou le maire représente la commune envers les tiers.
-2 Le conseil administratif est engagé par la signature du maire ou par celle d’un conseiller administratif délégué,
-à l’exception des cas figurant à l’alinéa 3 pour lesquels il est lié par les signatures du maire et d’un conseiller
-administratif délégué.
+particulier lorsque le conseil municipal a formulé un préavis négatif;(18)
+y) de se prononcer sur les demandes de levée du secret de fonction des membres du conseil administratif,
+ainsi que des membres du personnel de l’administration municipale.(65)
+Art. 49(65) Compétences de police
+Le conseil administratif est chargé, sous la surveillance du Conseil d’Etat, des services de police municipale et
+rurale ainsi que de l’exécution des mesures de police administratives prises par le Conseil d’Etat ou le
+département des institutions et du numérique.
+Art. 50(65) Représentation
+1 Le conseil administratif représente la commune envers les tiers.
+2 Le conseil administratif est engagé par la signature du maire ou par celle d’un membre délégué du conseil
+administratif, à l’exception des cas figurant à l’alinéa 3 pour lesquels il est lié par les signatures du maire et d’un
+membre délégué du conseil administratif.
 3 Le conseil administratif délègue ceux de ses membres qui sont chargés de représenter la commune dans la
 passation des actes prévus à l’article 30, alinéa 1, lettre k.
-4 Dans les communes jusqu’à 3 000 habitants, le conseil municipal peut déléguer un ou deux de ses membres
-pour assister le maire dans la passation des actes prévus à l’article 30, alinéa 1, lettre k.
-5 Le conseil administratif peut, pour des cas précis, déléguer ses compétences de représentation. Cette
+4 Le conseil administratif peut, pour des cas précis, déléguer ses compétences de représentation. Cette
 délégation est en tout temps révocable.
 
 Titre IV
@@ -768,13 +730,17 @@ Intercommunalité
 (35)
 
 Chapitre I
+Art. 51
 
 (35)
 
 Groupements intercommunaux
 
-Art. 51
 Définition
+
+Source SILGENEVE PUBLIC, 10
+
+rsGE B 6 05: Loi sur l’administration des communes (LAC)
 Sous la dénomination de groupement intercommunal (ci-après : groupement), deux ou plusieurs communes
 peuvent unir leurs efforts en vue d’assurer en commun des tâches déterminées relevant de leurs compétences.
 Art. 52
@@ -812,11 +778,7 @@ Art. 57
 Financement
 1 Les dépenses du groupement, y compris celles qui se rapportent au service des emprunts, doivent être
 couvertes par des contributions financières correspondantes des communes membres.
-Source SILGENEVE PUBLIC, 11
-
-rsGE B 6 05: Loi sur l’administration des communes (LAC)
 2 Le recours à l’emprunt doit faire l’objet d’une délibération prise par chacune des communes membres. Lorsque
-
 le groupement compte 30 communes ou plus, le recours à l’emprunt doit être approuvé par au moins deux tiers
 des communes membres.(56)
 3 Le groupement peut percevoir des taxes pour ses prestations.
@@ -837,7 +799,11 @@ approuvées par le Conseil d’Etat.
 Art. 60A(61) Groupements imposés par une loi
 1 Lorsque l’exécution de tâches communales s’impose à une échelle régionale, l’adhésion à un groupement
 peut être déclarée obligatoire par une loi spéciale.
+Source SILGENEVE PUBLIC, 11
+
+rsGE B 6 05: Loi sur l’administration des communes (LAC)
 2 Les projets de loi prévoyant une telle adhésion obligatoire doivent être présentés par le Conseil d’Etat, sur
+
 proposition de l’assemblée générale de l’Association des communes genevoises.
 3 Si un tel groupement regroupe plus de 30 communes, l’adoption initiale de ses statuts est du ressort de
 l’assemblée générale de l’Association des communes genevoises. Seules les communes concernées par
@@ -857,7 +823,7 @@ de la République et canton de Genève, du 14 octobre 2012, appliqué par analog
 République et canton de Genève, du 14 octobre 2012, et des articles 85 à 94 de la loi sur l’exercice des droits
 politiques, du 15 octobre 1982. Les prérogatives des conseils municipaux sont assumées par l’organe délibératif
 du groupement, celles des exécutifs municipaux par son organe exécutif et celles qui relèvent des maires par
-son président.
+sa présidente ou son président.(65)
 10 Les coûts liés à l’exercice des droits politiques qui sont mis à la charge des communes dans la législation sur
 les droits politiques relèvent de celles-ci.
 
@@ -878,9 +844,6 @@ bien délimitée et limitrophes.
 communes la plus proche.
 5 Une commune ne peut être membre que d'une seule communauté de communes, sa participation à d'autres
 formes de collaboration restant possible.
-Source SILGENEVE PUBLIC, 12
-
-rsGE B 6 05: Loi sur l’administration des communes (LAC)
 Art. 62(46) Constitution et adhésion
 1 La communauté est constituée de communes qui adhèrent volontairement à cet organisme.
 2 L'adhésion d'une commune doit faire préalablement l'objet d'une délibération du conseil municipal, soumise à
@@ -900,6 +863,9 @@ Art. 64(46) Statuts
 a) l'énumération des communes membres;
 b) le nom de la communauté et son siège;
 c) les buts précis de la communauté;
+Source SILGENEVE PUBLIC, 12
+
+rsGE B 6 05: Loi sur l’administration des communes (LAC)
 d) les organes, leur composition, leurs compétences respectives, la périodicité des séances et les règles de
 majorité applicables aux prises de décisions des organes;
 e) le mode d'établissement du budget et des comptes de fonctionnement et d'investissement;
@@ -917,15 +883,15 @@ b) le bureau;
 c) l'organe de révision.
 Art. 66(46) Conseil de communauté
 1 Le conseil de communauté (ci-après : conseil) constitue l'assemblée délibérante de la communauté.
-2 Il est composé de conseillers municipaux élus, au début de chaque législature municipale, par les conseillers
-municipaux de chacune des communes membres, en veillant, dans la mesure du possible, à une représentation
-complète et proportionnelle des divers groupes qui le composent.
-3 Chaque commune est représentée par un délégué au moins, disposant chacun d'une voix. Le nombre total
-des membres du conseil ne peut dépasser 39. Aucune commune ne peut être majoritaire au sein du conseil,
-sauf dans le cas où la communauté est composée de seulement deux communes.
-4 Le nombre initial des délégués par commune est fixé, en principe, en proportion du nombre d'habitants au 31
-décembre de l'année précédant la création de la communauté; il est revu à chaque début de législature
-municipale. D'autres clés de répartition peuvent être prévues par les statuts.
+2 Il est composé de membres des conseils municipaux élus, au début de chaque législature municipale, par les
+conseils municipaux de chacune des communes membres, en veillant, dans la mesure du possible, à une
+représentation complète et proportionnelle des divers groupes qui le composent. (65)
+3 Chaque commune est représentée par une déléguée ou un délégué au moins, disposant chacun d’une voix.
+Le nombre total des membres du conseil ne peut dépasser 39. Aucune commune ne peut être majoritaire au
+sein du conseil, sauf dans le cas où la communauté est composée de seulement deux communes.(65)
+4 Le nombre initial des déléguées et des délégués par commune est fixé, en principe, en proportion du nombre
+d’habitants au 31 décembre de l’année précédant la création de la communauté; il est revu à chaque début de
+législature municipale. D’autres clés de répartition peuvent être prévues par les statuts. (65)
 5 Les compétences, la périodicité des séances et la procédure de décision du conseil sont fixées par les statuts
 ou par le règlement du conseil.
 6 Le conseil édicte un règlement fixant les modalités de son fonctionnement.
@@ -935,15 +901,12 @@ dispositions des chapitres III et IV du titre II sont applicables par analogie a
 Art. 67(46) Fonctions délibérative et consultative
 Le conseil dispose des fonctions délibératives et consultatives prévues au chapitre IV du titre II dans les
 domaines qui sont de la compétence de la communauté.
-Source SILGENEVE PUBLIC, 13
-
-rsGE B 6 05: Loi sur l’administration des communes (LAC)
 Art. 68(46) Bureau
 1 Le bureau constitue l'exécutif de la communauté.
-2 Il est composé d’un représentant au moins de chacune des communes membres, en la personne d'un membre
-de l'exécutif communal.
-3 Le bureau nomme chaque année, parmi ses membres, son président et son vice-président. Le président n'est
-rééligible qu'après un an d'intervalle.
+2 Il est composé d’une représentante ou d’un représentant au moins de chacune des communes membres, en
+la personne d’un membre de l’exécutif communal.(65)
+3 Le bureau nomme chaque année, parmi ses membres, sa présidence et sa vice-présidence. La présidente ou
+le président n’est rééligible qu’après un an d’intervalle.(65)
 4 Le bureau édicte un règlement fixant notamment le mode de délibération, les compétences des membres et
 la périodicité des séances.
 Art. 69(46) Organe de révision
@@ -956,6 +919,9 @@ ainsi que de dons et legs.
 2 Les dépenses de la communauté, y compris celles relatives au service des emprunts, doivent être couvertes
 par les ressources de la communauté. Les contributions financières des communes membres sont calculées
 annuellement selon le budget de la communauté et conformément aux principes de répartition entre communes
+Source SILGENEVE PUBLIC, 13
+
+rsGE B 6 05: Loi sur l’administration des communes (LAC)
 membres prévus par les statuts. Les communes membres sont tenues d’inscrire à leur propre budget les
 contributions ainsi définies.
 3 Au surplus, la communauté a la compétence de prélever des taxes en contrepartie des prestations qu’elle
@@ -964,8 +930,8 @@ dispense. Le conseil adopte les règlements y relatifs.
 mesure de payer.
 Art. 71(46) Référendum
 1 Les délibérations du conseil sont soumises à l’approbation du corps électoral réuni des communes membres,
-si la demande en est faite, dans l’une ou l’autre commune, par le nombre d’électeurs requis dans cette commune
-pour demander un référendum municipal.
+si la demande en est faite, dans l’une ou l’autre commune, par le nombre d’électrices et d’électeurs requis dans
+cette commune pour demander un référendum municipal.(65)
 2 La délibération soumise au référendum est acceptée lorsqu’elle réunit la majorité des suffrages exprimés par
 le corps électoral réuni.
 3 Les dispositions générales et les articles 85 et suivants de la loi sur l’exercice des droits politiques, du 15
@@ -982,19 +948,14 @@ conseil municipal, prise à la majorité absolue des membres présents.
 3 Elle reste responsable de sa part aux engagements pris par la communauté, dans la mesure prévue par les
 statuts.
 Art. 75(46) Dissolution de la communauté
-1 La dissolution de la communauté s'opère par délibérations des conseils municipaux des communes membres,
-prises à la majorité absolue des conseillers municipaux présents. Ces délibérations, soumises au référendum,
-doivent également être approuvées par le Conseil d'Etat.
+1 La dissolution de la communauté s’opère par délibérations des conseils municipaux des communes membres,
+prises à la majorité absolue des membres présents des conseils municipaux. Ces délibérations, soumises au
+référendum, doivent également être approuvées par le Conseil d’Etat. (65)
 2 La dissolution peut être prononcée d'autorité par le Conseil d'Etat, notamment si la communauté ne remplit
 plus les buts ou les conditions prévus par la loi et les statuts.
 3 La liquidation est réalisée par les organes de la communauté; ceux-ci doivent se conformer aux modalités
 prévues à cet effet dans les statuts.
-Art. 76(46)
-
-Responsabilité civile
-Source SILGENEVE PUBLIC, 14
-
-rsGE B 6 05: Loi sur l’administration des communes (LAC)
+Art. 76(46) Responsabilité civile
 La loi sur la responsabilité de l'Etat et des communes, du 24 février 1989, est applicable à la communauté.
 
 Chapitre III
@@ -1017,14 +978,19 @@ laquelle son personnel est affilié.
 Art. 78(46) Statuts
 1 L’organisation et le fonctionnement de l’Association des communes genevoises sont définis par les statuts du
 9 juin 2010, annexés à la présente loi.
-2 Les statuts peuvent être modifiés sur décision de l’assemblée générale de l’Association des communes
+Source SILGENEVE PUBLIC, 14
+
+rsGE B 6 05: Loi sur l’administration des communes (LAC)
+2 Les
+
+statuts peuvent être modifiés sur décision de l’assemblée générale de l’Association des communes
 genevoises, moyennant approbation par le Grand Conseil.
 Art. 79(46) Décisions de l’Association des communes genevoises sujettes à opposition des conseils
 municipaux
 1 Les conseils municipaux des communes peuvent s’opposer aux décisions de l’Association des communes
 genevoises portant sur :
 a) la modification de ses statuts;
-b) la modification du montant des contributions annuelles des communes en sa faveur; (49)
+b) la modification du montant des contributions annuelles des communes en sa faveur;(49)
 c) les domaines de subventionnement du Fonds intercommunal, prises au titre de l’article 27, alinéa 2, de la
 loi sur le renforcement de la péréquation financière intercommunale et le développement de
 l’intercommunalité, du 3 avril 2009.
@@ -1061,11 +1027,7 @@ communes peuvent conclure entre elles des contrats de droit administratif.
 manière porter atteinte aux compétences de ces conseils.
 4 Un exemplaire de ces contrats est remis au département chargé des affaires communales (58) (ci-après :
 département) pour information.(49)
-Source SILGENEVE PUBLIC, 15
-
-rsGE B 6 05: Loi sur l’administration des communes (LAC)
 5 Les contrats de droit administratif sont soumis par analogie aux dispositions du code des obligations, dans la
-
 mesure compatible avec la législation afférente aux tâches administratives concernées.
 
 Titre V
@@ -1085,6 +1047,9 @@ Art. 84(46) Information aux communes
 1 Les départements doivent informer les communes des problèmes de portée générale concernant ces
 dernières, notamment avant de prendre toute décision d’exécution.
 2 A leur demande, les autorités communales doivent être entendues.
+Source SILGENEVE PUBLIC, 15
+
+rsGE B 6 05: Loi sur l’administration des communes (LAC)
 Art. 85(46) Préavis
 Lorsque le préavis qu’une commune est appelée à donner conformément à la législation en vigueur ne peut
 pas être suivi, le département concerné est tenu de l’en informer par écrit, avec motifs à l’appui.
@@ -1100,7 +1065,7 @@ Contrôle des délibérations
 
 Art. 88(46) Transmission des délibérations
 1 Toutes les délibérations du conseil municipal sont transmises au département.
-2 Sous réserve des dispositions concernant le référendum facultatif et des articles 89, 90, 91, 92 et 93(47) ainsi
+2 Sous réserve des dispositions concernant le référendum facultatif et des articles 89, 90, 91, 92 et 93 (47) ainsi
 que de toute loi spéciale, elles sont exécutoires de plein droit.
 Art. 89(46) Annulation de délibération
 Le Conseil d’Etat annule toute délibération du conseil municipal prise :
@@ -1125,15 +1090,12 @@ i) les crédits supplémentaires et les crédits d’engagement et complémentai
 2° 300 000 francs dans les communes de plus de 3 000 habitants,
 3° 1 000 000 de francs en Ville de Genève;
 j) la création de fonds;
-Source SILGENEVE PUBLIC, 16
-
-rsGE B 6 05: Loi sur l’administration des communes (LAC)
 k) les baux d’une durée qui excède 12 ans;
 l) les donations ou legs faits à la commune avec ou sans destination, mais avec charge ou condition.
 2 Le département doit statuer dans le plus bref délai.
 3 Lorsqu'une délibération du conseil municipal visée ci-dessus ne reçoit pas l'approbation du département, ce
 dernier la communique au Conseil d'Etat qui statue par voie d'arrêté.
-4 Le conseil administratif ou le maire doit en informer le conseil municipal dans un délai de 10 jours ouvrables.
+4 Le conseil administratif doit en informer le conseil municipal dans un délai de 10 jours ouvrables.(65)
 Art. 91(46) Approbation du Conseil d’Etat
 1 Ne sont exécutoires qu’après avoir été approuvées par le Conseil d’Etat les délibérations du conseil municipal
 concernant :
@@ -1145,6 +1107,9 @@ e) la clause d’urgence;
 f) le règlement du conseil municipal fixant la procédure des délibérations;
 g) la création ou la dissolution d’un groupement intercommunal, ses statuts, ainsi que l’adhésion et le retrait
 d’une commune;(46)
+Source SILGENEVE PUBLIC, 16
+
+rsGE B 6 05: Loi sur l’administration des communes (LAC)
 h) la création ou la dissolution d'une communauté de communes, ses statuts, ainsi que l'adhésion et le retrait
 d'une commune;(46)
 i) l’approbation du principe de fusion et de la convention de fusion.(51)
@@ -1153,12 +1118,11 @@ i) l’approbation du principe de fusion et de la convention de fusion.(51)
 département.
 4 Le Conseil d’Etat doit statuer dans le plus bref délai. Il peut, dans tous les cas précités, accorder une
 autorisation partielle lorsqu’il le juge opportun.
-5 Lorsqu'une délibération du conseil municipal est annulée totalement ou partiellement par le Conseil d'Etat, ce
-dernier communique sa décision au conseil administratif ou au maire de la commune, qui peut recourir à la
-chambre administrative de la Cour de justice(36) dans un délai de 30 jours.
-6 Le conseil administratif ou le maire doit en informer le conseil municipal dans un délai de 10 jours ouvrables.
-Art. 92(46) Naturalisations
-Les délibérations relatives aux naturalisations sont approuvées par le Conseil d’Etat.
+5 Lorsqu’une délibération du conseil municipal est annulée totalement ou partiellement par le Conseil d’Etat, ce
+dernier communique sa décision au conseil administratif de la commune, qui peut recourir à la chambre
+administrative de la Cour de justice dans un délai de 30 jours.(65)
+6 Le conseil administratif doit en informer le conseil municipal dans un délai de 10 jours ouvrables.(65)
+Art. 92(65)
 Art. 93(46) Approbation en vertu d’une loi
 La création de fondations d’intérêt public communal ne peut être autorisée qu’en vertu d’une loi.
 
@@ -1179,24 +1143,21 @@ Dissolution
 3 Si le Grand Conseil approuve ces motifs, le Conseil d’Etat prononce la dissolution du conseil municipal.
 4 Il est, dès lors, procédé à une nouvelle élection dans les 6 mois.
 5 Pendant l’intervalle entre la dissolution du conseil municipal et la nomination d’un nouveau conseil, le conseil
-administratif ou le maire reste chargé de l’administration provisoire de la commune.
-Art. 96(49) Administration provisoire
+administratif reste chargé de l’administration provisoire de la commune. (65)
+Art. 96(65) Administration provisoire
 Si les autorités d’une commune ne peuvent pas être régulièrement constituées, ou sont momentanément
-empêchées d’exercer leurs fonctions, le Conseil d’Etat désigne un ou plusieurs administrateurs jusqu’à ce que
-la situation normale soit rétablie et fixe leurs attributions.
+empêchées d’exercer leurs fonctions, le Conseil d’Etat désigne une ou un ou plusieurs administratrices ou
+administrateurs jusqu’à ce que la situation normale soit rétablie et fixe leurs attributions.
 
 Chapitre IV
 
 (49)
 
 Sanctions disciplinaires
-Source SILGENEVE PUBLIC, 17
 
-rsGE B 6 05: Loi sur l’administration des communes (LAC)
 Art. 97(49) Principe
-1 Les conseillers administratifs, maires et adjoints qui enfreignent leurs devoirs de fonction imposés par la
-législation, soit intentionnellement, soit par négligence ou imprudence graves, sont passibles de sanctions
-disciplinaires.
+1 Les membres des conseils administratifs qui enfreignent leurs devoirs de fonction imposés par la législation,
+soit intentionnellement, soit par négligence ou imprudence graves, sont passibles de sanctions disciplinaires. (65)
 2 L’action disciplinaire est sans effet sur l’action civile et sur les poursuites pénales.
 Art. 98(49) Sanctions disciplinaires
 1 Le Conseil d’Etat est compétent pour prendre les sanctions disciplinaires suivantes :
@@ -1205,16 +1166,19 @@ b) l’amende, proportionnée au traitement, jusqu’à 10 000 francs;
 c) la suspension des fonctions de 1 à 6 mois assortie de la suppression du traitement;
 d) la révocation dans les cas prévus à l’article 99.(49)
 2 Avant de prendre sa décision, le Conseil d’Etat doit entendre les intéressés.
-Art. 99(49) Révocation
-1 Le Conseil d’Etat révoque, par décision motivée, les conseillers administratifs, maires et adjoints :
+Art. 99(65) Révocation
+1 Le Conseil d’Etat révoque, par décision motivée, les membres des conseils administratifs :
 a) pour refus d’obéir aux ordres qui leur ont été adressés par le Conseil d’Etat, dans les limites
 constitutionnelles et légales;
 b) pour malversation constatée;
 c) pour refus de remplir leurs fonctions;
+Source SILGENEVE PUBLIC, 17
+
+rsGE B 6 05: Loi sur l’administration des communes (LAC)
 d) pour négligence grave dans l’exercice de leurs fonctions;
 e) pour absence non justifiée au-delà de 3 mois;
 f) pour infraction grave aux lois et règlements.
-2 Les conseillers administratifs, les maires et les adjoints révoqués ne sont pas immédiatement rééligibles.
+2 Les membres des conseils administratifs révoqués ne sont pas immédiatement rééligibles.
 
 Titre VI
 
@@ -1224,11 +1188,11 @@ Art. 100(49) Délibérations
 1 Lorsqu’une délibération d’un conseil municipal fait l’objet d’un recours à la chambre administrative de la Cour
 de justice(36), ce recours est communiqué au Conseil d’Etat, qui a accès au dossier de la cause.
 2 La chambre administrative de la Cour de justice (36) peut impartir un délai convenable au Conseil d’Etat pour
-décider s’il entend annuler la délibération attaquée en application de l’article 89 (47) de la présente loi.
+décider s’il entend annuler la délibération attaquée en application de l’article 89(47) de la présente loi.
 Art. 101(49) (a) Personnel communal
 1 En cas de recours contre une résiliation des rapports de service, le statut du personnel peut prévoir une
 réglementation analogue à celle de l’article 31 de la loi générale relative au personnel de l’administration
-cantonale, du pouvoir judiciaire et des établissements publics médicaux (34), du 4 décembre 1997.(29)
+cantonale, du pouvoir judiciaire et des établissements publics médicaux(34), du 4 décembre 1997.(29)
 2 Le statut du personnel peut également instituer une instance de recours spéciale pour connaître des litiges
 relatifs à son application.(29)
 
@@ -1257,11 +1221,7 @@ propres à ces entités.
 2 Les comptes des entités autonomes de droit public rattachées aux communes ne sont pas consolidés dans
 les comptes des communes.
 Art. 104(49) Principes de gestion financière
-Source SILGENEVE PUBLIC, 18
-
-rsGE B 6 05: Loi sur l’administration des communes (LAC)
 1 La gestion financière des communes est régie par les principes de l'équilibre du budget, de l'efficacité et
-
 l'efficience de l'action publique, de la légalité et de la non-affectation des impôts généraux.
 2 Les communes accomplissent leurs tâches avec diligence, efficacité et transparence.
 Equilibre du budget
@@ -1278,7 +1238,12 @@ Non-affectation des impôts généraux
 7 L'affectation d'une part fixe des impôts généraux pour couvrir directement le financement de dépenses
 déterminées n'est pas autorisée.
 Art. 105(49) Référentiel comptable
+
+Source SILGENEVE PUBLIC, 18
+
+rsGE B 6 05: Loi sur l’administration des communes (LAC)
 1 Les principes et méthodes comptables applicables en matière de présentation du budget et des comptes
+
 annuels sont définis par le modèle comptable harmonisé pour les cantons et les communes MCH2 publié par
 la Conférence des directeurs cantonaux des finances.
 2 Demeurent réservées une interprétation spécifique ou une exception résultant de la présente loi et de son
@@ -1322,9 +1287,7 @@ Chapitre II
 (49)
 
 Comptes annuels
-Source SILGENEVE PUBLIC, 19
 
-rsGE B 6 05: Loi sur l’administration des communes (LAC)
 Art. 107(49) Approbation des comptes annuels
 1 Les comptes annuels doivent être approuvés par le conseil municipal le 15 mai au plus tard.
 2 Ce délai est fixé au 30 septembre pour les communes de plus de 50 000 habitants.
@@ -1335,14 +1298,18 @@ des finances et des revenus.
 règles sur la tenue des comptes, les règles d'amortissement et d'évaluation des biens et les indicateurs
 financiers.
 Art. 109(49) Informations des départements
-Le département des finances, des ressources humaines et des affaires extérieures (66), de même que les autres
+Le département des finances, des ressources humaines et des affaires extérieures (67), de même que les autres
 départements concernés, transmettent aux communes les informations de nature fiscale et financière
 nécessaires au bouclement des comptes.
 Art. 110(49) Comptes tenus par le département des finances, des ressources humaines et des affaires
-extérieures(66)
-1 Le département des finances, des ressources humaines et des affaires extérieures (66) tient les comptes relatifs
+extérieures(67)
+1 Le département des finances, des ressources humaines et des affaires extérieures (67) tient les comptes relatifs
 aux opérations financières de nature fiscale que les communes effectuent avec le canton de Genève.
+Source SILGENEVE PUBLIC, 19
+
+rsGE B 6 05: Loi sur l’administration des communes (LAC)
 2 En fin d'exercice, un relevé des comptes communaux et des avances consenties par le canton est remis aux
+
 communes.
 Art. 111(49) Transmission au département
 1 Les comptes annuels sont transmis dans leur intégralité au département pour approbation.
@@ -1356,9 +1323,8 @@ Chapitre III
 Budget, crédits budgétaires et plan d'investissement
 
 Art. 112(49) Présentation du budget
-1 Le département fixe par voie de circulaire les règles de présentation et de contenu du budget.
-2 Le département fixe par voie réglementaire les règles de présentation et de contenu du budget, des crédits
-budgétaires et du plan d’investissement.
+Le département fixe par voie de circulaire les règles de présentation et de contenu du budget, des crédits
+budgétaires et du plan d’investissement.(65)
 Art. 113(59) Approbation du budget
 1 Le budget de fonctionnement doit être approuvé par le conseil municipal le 31 décembre au plus tard. Il est
 approuvé conformément aux articles 90 et 91 le 20 février au plus tard. Dans l’intervalle, le budget tel
@@ -1382,33 +1348,32 @@ Art. 115(49) Equilibre du budget
 1 Le budget de fonctionnement de la commune doit être équilibré.
 2 Toutefois, la commune peut présenter un budget de fonctionnement comportant un excédent de charges à
 concurrence maximale de ses amortissements, pour autant que cet excédent soit couvert par son capital propre.
-Source SILGENEVE PUBLIC, 20
-
-rsGE B 6 05: Loi sur l’administration des communes (LAC)
 3 Le règlement fixe les conditions d’application.
-4 Lorsqu’une commune refuse, sans
-
-raison valable, d’équilibrer son budget de fonctionnement, le Conseil
+4 Lorsqu’une commune refuse, sans raison valable, d’équilibrer son budget de fonctionnement, le Conseil
 d’Etat, par arrêté, prévoit la couverture, soit en réduisant lui-même les charges qui lui paraissent susceptibles
 de réduction, soit en proposant au Grand Conseil d’augmenter les centimes additionnels communaux.
 Art. 116(49) Recours au Grand Conseil
 1 La commune qui s’estime lésée par les décisions prises par le Conseil d’Etat en vertu des articles 114 et 115
 peut recourir au Grand Conseil. Le recours doit être adressé dans les 30 jours qui suivent la notification de
 l’arrêté et doit être porté à l’ordre du jour d’une des prochaines séances.
-2 Si le recours est renvoyé à une commission, celle-ci doit entendre 2 délégués désignés par la commune
-intéressée.
+2 Si le recours est renvoyé à une commission, celle-ci doit entendre 2 personnes déléguées désignées par la
+commune intéressée.(65)
 3 Le recours a un effet suspensif.
 Art. 117(49) Informations aux communes
-1 Le département des finances, des ressources humaines et des affaires extérieures(66) transmet au conseil
-administratif, au maire et à ses adjoints les informations de nature fiscale nécessaires à l’établissement du
-budget. Le conseil administratif, le maire et ses adjoints peuvent transmettre ces informations aux conseils
-municipaux.
-2 Le département et le département des finances, des ressources humaines et des affaires extérieures (66)
+1 Le département des finances, des ressources humaines et des affaires extérieures transmet au conseil
+administratif les informations de nature fiscale nécessaires à l’établissement du budget. Le conseil administratif
+peut transmettre ces informations aux conseils municipaux.(65)
+2 Le département et le département des finances, des ressources humaines et des affaires extérieures (67)
 coordonnent leurs actions d'information aux communes dans le cadre d'un centre de compétences.
 Art. 118(49) Evaluation des recettes fiscales
+Source SILGENEVE PUBLIC, 20
+
+rsGE B 6 05: Loi sur l’administration des communes (LAC)
 1 Les communes demeurent responsables de leurs évaluations budgétaires en matière fiscale.
-2 Aux fins de l’élaboration du budget, l’évaluation des recettes fiscales est du ressort exclusif du conseil
-administratif ou du maire et de ses adjoints.
+2 Aux
+
+fins de l’élaboration du budget, l’évaluation des recettes fiscales est du ressort exclusif du conseil
+administratif.(65)
 Art. 119(49) Transmission au département
 1 Le budget est soumis au département pour approbation, avec un tableau détaillé des amortissements prévus
 sur les crédits en cours et terminés.
@@ -1433,9 +1398,8 @@ Chapitre V
 Planification
 
 Art. 121(49) Plan financier quadriennal
-1 Le conseil administratif ou le maire, après consultation de ses adjoints ou son adjoint dans le cadre de ses
-fonctions déléguées au sens de l'article 44, doit élaborer chaque année un plan financier quadriennal pour les
-3 ans suivant le budget.
+1 Le conseil administratif doit élaborer chaque année un plan financier quadriennal pour les 3 ans suivant le
+budget.(65)
 2 Le plan financier contient notamment :
 a) une vue d’ensemble sur les charges et les revenus du compte de résultats;
 b) une récapitulation des investissements;
@@ -1454,9 +1418,6 @@ Chapitre VI
 (49)
 
 Financements spéciaux et fonds spéciaux
-Source SILGENEVE PUBLIC, 21
-
-rsGE B 6 05: Loi sur l’administration des communes (LAC)
 
 Art. 123(49) Financements spéciaux
 1 Les financements spéciaux consistent en l'affectation obligatoire de moyens à l'accomplissement d'une tâche
@@ -1483,6 +1444,9 @@ Chapitre VII
 (49)
 
 Disposition sur le contrôle et système de contrôle interne
+Source SILGENEVE PUBLIC, 21
+
+rsGE B 6 05: Loi sur l’administration des communes (LAC)
 
 Art. 125(49) Définition
 1 Dans le but d’appliquer les principes de gestion mentionnés dans la présente loi, les entités assujetties doivent
@@ -1521,12 +1485,8 @@ Art. 128(49) Clause abrogatoire
 La loi sur l’administration des communes, du 3 juillet 1954, est abrogée, à l’exception des articles 6 et 10 qui
 demeurent en vigueur jusqu’à la fin de la législature 1983-1987.
 Art. 129(49) Entrée en vigueur
-Source SILGENEVE PUBLIC, 22
-
-rsGE B 6 05: Loi sur l’administration des communes (LAC)
 1 Le Conseil d’Etat fixe l’entrée en vigueur de la présente loi sous réserve des articles 5, 7 et 9, alinéa 2.
 2 L’article 5 entre en vigueur par arrêté du Conseil d’Etat pour l’organisation des élections municipales prévues
-
 en 1987.
 3 Les articles 7 et 9, alinéa 2, entrent en vigueur après les élections municipales prévues en 1987.
 Art. 130(49) Dispositions transitoires
@@ -1546,7 +1506,11 @@ c) les fonds et les financements spéciaux sont retraités afin de correspondre 
 modèle MCH2. Tous les fonds doivent disposer d'un règlement établi par le conseil administratif, le maire
 et ses adjoints. Les dissolutions de fonds doivent être validées par le conseil municipal.(49)
 5 Les résultats de retraitement sont portés aux passifs dans les réserves liées aux retraitements. (49)
-6 Les biens du patrimoine administratif ne sont pas retraités. (49)
+Source SILGENEVE PUBLIC, 22
+
+rsGE B 6 05: Loi sur l’administration des communes (LAC)
+6 Les biens du patrimoine administratif ne sont pas retraités.(49)
+
 Art. 131(57) Dispositions transitoires relatives à la mise en œuvre de la troisième réforme de
 l’imposition des entreprises (RFFA)
 1 En dérogation aux articles 104, alinéa 3, 115 et 122, les communes peuvent présenter un budget comportant
@@ -1583,6 +1547,27 @@ n.t. : 29/2
 6. n. : (d. : 77/2 >> 77/4) 77/2, 77/3;
 n.t. : 73/1
 7. n. : 30A, 48/w; n.t. : 29/3; a. : 30/2
+8. n.t. : dénomination du département
+(48/d, 49/1)
+9. n.t. : 30/1a, 30/1e, 30/1f, 30/1k, 30/1m,
+31, 48/d, 68/1a phr. 1, 70/1a, 70/1g, 74/1,
+74/3, 74/4, 75/1, 76, 77/1, 77/2, 77/4
+10. n.t. : 30/1x
+11. n. : 74/6
+12. n.t. : 48/f
+13. n. : 30/1z, 30A/1f
+14. n.t. : 28/1, 28/2
+15. n. : 86A; n.t. : 85, 86
+16. n.t. : 30/1r, 48/w
+17. n. : 65A; n.t. : 65
+18. n. : 30/2, (d. : 48/w >> 48/x) 48/w;
+n.t. : 48/v
+19. n.t. : 47/1
+20. n.t. : 10/2
+21. n.t. : 30/1k 3°
+22. n. : 30/3, chap. VA, 37A
+23. n. : 10/4, 25/5, (d. : 30/3 >> 30/4) 30/3,
+48/y;
 
 Date
 d'adoption
@@ -1611,70 +1596,9 @@ vigueur
 22.05.1993
 
 29.04.1993
-
-26.06.1993
-Source SILGENEVE PUBLIC, 23
-
-rsGE B 6 05: Loi sur l’administration des communes (LAC)
-8. n.t. : dénomination du département
-(48/d, 49/1)
-9. n.t. : 30/1a, 30/1e, 30/1f, 30/1k, 30/1m,
-31, 48/d, 68/1a phr. 1, 70/1a, 70/1g, 74/1,
-74/3, 74/4, 75/1, 76, 77/1, 77/2, 77/4
-10. n.t. : 30/1x
-11. n. : 74/6
-12. n.t. : 48/f
-13. n. : 30/1z, 30A/1f
-14. n.t. : 28/1, 28/2
-15. n. : 86A; n.t. : 85, 86
-16. n.t. : 30/1r, 48/w
-17. n. : 65A; n.t. : 65
-18. n. : 30/2, (d. : 48/w >> 48/x) 48/w;
-n.t. : 48/v
-19. n.t. : 47/1
-20. n.t. : 10/2
-21. n.t. : 30/1k 3°
-22. n. : 30/3, chap. VA, 37A
-23. n. : 10/4, 25/5, (d. : 30/3 >> 30/4) 30/3,
-48/y;
-n.t. : 8/2, 18, 29/2;
-a. : 27
-24. n. : 10/5; n.t. : 25 (note), 25/5
-25. n. : (d. : 30A/2 >> 30A/3) 30A/2
-26. a. : 30/4, chap. VA du titre II, 37A
-27. n.t. : rectification selon 7C/1, B 2 05 (49)
-28. n.t. : 23
-29. n. : (d. : 86A/2 >> 86A/1) 86A/2;
-a. : 86A/1, 86A/3, 86A/4
-30. n.t. : 30A/2
-a. rectification selon 7B/3, B 2 05 (ad 86A,
-erreur de publication dans la FAO du
-03.10.2008 et du 24.11.2008)
-31. a. : 49/2
-32. n.t. : rectification selon 7C/1, B 2 05
-(49/1)
-33. n.t. : 68, 70, 74/2, 74/4; a. : 69
-34. n.t. : rectification selon 7C/1, B 2 05
-(25/5, 86A/1)
-35. n. : 2/2, chap. I du titre IV, chap. II du
-titre IV, 60A, 60B, 60C, 60D, 89/2;
-n.t. : titre IV
-36. n.t. : rectification selon 7C/1, B 2 05
-(70/5, 86/1, 86/2)
-37. a. : 85
-38. n.t. : rectification selon 7C/1, B 2 05 (49)
-39. n.t. : 30/1s
-40. n. : 36C/5;
-n.t. : 4, 29/2, 32, 33/1, chap. V du titre II,
-36/2, 36C/1, 36C/2, 36C/3, 36C/4, 39,
-40, 47/1, 47/2;
-a. : 30/1y, 36A, 36B
-41. n. : (d. : 30/1k 4° >> 30/1k 5°) 30/1k 4°;
-n.t. : 30/1k 5°, 83/1
-42. n.t. : 6, 39/2
-
 28.04.1994
 
+26.06.1993
 25.06.1994
 
 14.05.1998
@@ -1712,6 +1636,67 @@ n.t. : 30/1k 5°, 83/1
 02.06.2001
 15.11.2001
 01.03.2002
+
+Source SILGENEVE PUBLIC, 23
+
+rsGE B 6 05: Loi sur l’administration des communes (LAC)
+n.t. : 8/2, 18, 29/2;
+a. : 27
+24. n. : 10/5; n.t. : 25 (note), 25/5
+25. n. : (d. : 30A/2 >> 30A/3) 30A/2
+26. a. : 30/4, chap. VA du titre II, 37A
+27. n.t. : rectification selon 7C/1, B 2 05 (49)
+28. n.t. : 23
+29. n. : (d. : 86A/2 >> 86A/1) 86A/2;
+a. : 86A/1, 86A/3, 86A/4
+30. n.t. : 30A/2
+a. rectification selon 7B/3, B 2 05 (ad 86A,
+erreur de publication dans la FAO du
+03.10.2008 et du 24.11.2008)
+31. a. : 49/2
+32. n.t. : rectification selon 7C/1, B 2 05
+(49/1)
+33. n.t. : 68, 70, 74/2, 74/4; a. : 69
+34. n.t. : rectification selon 7C/1, B 2 05
+(25/5, 86A/1)
+35. n. : 2/2, chap. I du titre IV, chap. II du
+titre IV, 60A, 60B, 60C, 60D, 89/2;
+n.t. : titre IV
+36. n.t. : rectification selon 7C/1, B 2 05
+(70/5, 86/1, 86/2)
+37. a. : 85
+38. n.t. : rectification selon 7C/1, B 2 05 (49)
+39. n.t. : 30/1s
+40. n. : 36C/5;
+n.t. : 4, 29/2, 32, 33/1, chap. V du titre II,
+36/2, 36C/1, 36C/2, 36C/3, 36C/4, 39,
+40, 47/1, 47/2;
+a. : 30/1y, 36A, 36B
+41. n. : (d. : 30/1k 4° >> 30/1k 5°) 30/1k 4°;
+n.t. : 30/1k 5°, 83/1
+42. n.t. : 6, 39/2
+43. n.t. : rectification selon 7C/1, B 2 05 (49)
+44. n.t. : 36C/1
+45. n.t. : 20/2
+46. n. : (d. : 30/1z >> 30/1y) 30/1z,
+(d. : chap. II du titre IV >> chap. III du
+titre IV) chap. II du titre IV, (d. : 60A-60D
+>> 77-80) (d. : 61-89 >> 82-110) 61, 62,
+63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73,
+74, 75, 76, chap. IV du titre IV, 81, 91/1h;
+n.t. : 30/1u, 91/1g;
+a. : 7
+47. n.t. : rectification selon 7C/1, B 2 05
+(88/2, 99/1, 104/1d, 106/2, 110/2)
+48. n. : 2/3; n.t. : 2/2
+49. n.t. : 79/1b;
+n. : (d. : titre VII >> titre VIII) titre VII,
+chap. I du titre VII, 102, 103, 104, 105,
+106, chap. II du titre VII, 107, (d. : 108110 >> 128-130) 108, 109, 110, 111,
+chap. III du titre VII, 112, 113, 114, 115,
+116, 117, 118, 119, chap. IV du titre VII,
+120, chap. V du titre VII, 121, 122,
+chap. VI du titre VII, 123, 124, chap. VII
 
 26.04.2002
 29.11.2002
@@ -1768,33 +1753,31 @@ n.t. : 30/1k 5°, 83/1
 26.04.2014
 
 11.04.2014
+15.05.2014
+14.11.2014
+23.01.2015
+24.09.2015
 
 14.06.2014
+15.05.2014
+17.01.2015
+21.03.2015
+21.11.2015
+
+27.11.2015
+
+27.11.2015
+
+22.04.2016
+03.06.2016
+
+18.06.2016
+01.10.2016
+01.01.2018
+
 Source SILGENEVE PUBLIC, 24
 
 rsGE B 6 05: Loi sur l’administration des communes (LAC)
-43. n.t. : rectification selon 7C/1, B 2 05 (49)
-44. n.t. : 36C/1
-45. n.t. : 20/2
-46. n. : (d. : 30/1z >> 30/1y) 30/1z,
-(d. : chap. II du titre IV >> chap. III du
-titre IV) chap. II du titre IV, (d. : 60A-60D
->> 77-80) (d. : 61-89 >> 82-110) 61, 62,
-63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73,
-74, 75, 76, chap. IV du titre IV, 81, 91/1h;
-n.t. : 30/1u, 91/1g;
-a. : 7
-47. n.t. : rectification selon 7C/1, B 2 05
-(88/2, 99/1, 104/1d, 106/2, 110/2)
-48. n. : 2/3; n.t. : 2/2
-49. n.t. : 79/1b;
-n. : (d. : titre VII >> titre VIII) titre VII,
-chap. I du titre VII, 102, 103, 104, 105,
-106, chap. II du titre VII, 107, (d. : 108110 >> 128-130) 108, 109, 110, 111,
-chap. III du titre VII, 112, 113, 114, 115,
-116, 117, 118, 119, chap. IV du titre VII,
-120, chap. V du titre VII, 121, 122,
-chap. VI du titre VII, 123, 124, chap. VII
 du titre VII, 125, 126, 127, 130/4, 130/5,
 130/6;
 n.t. : 30/1f, 48/d, 81/4, 90/1a, 91/1a,
@@ -1819,31 +1802,22 @@ titre V >> chap. III-IV du titre V), 94, 95,
 62. n.t. : 131/1
 63. n.t. : rectification selon 7C/1, B 2 05 (49)
 64. n. : 7; n.t. : 8/1
-65. a. : 30/1c
-66. n.t. : rectification selon 7C/1, B 2 05 (49,
+65. n. : 30A/1g;
+n.t. : 3/b, 6, 7, 8/1, 9, 13/2, 14/1b, 14/1c,
+14/2, 15/1, 16/3, 18/2, 21, 22/1, 23, 24,
+25/3, 25/4, 26, 28/1, 28/2, 29/2, 30/1k,
+30/1t, 30/1u, 30/1v, 30/3, 34 (note), 34/1,
+36C/1, 36D/1, 36F/1, 36G, 37/2, titre III,
+39/2, 40, 41, 42/1, 42/2, 46, 47/2, 47/3,
+47A, 48 (note), 48 phr. 1, 48/y, 49, 50,
+60A/9, 66/2, 66/3, 66/4, 68/2, 68/3, 71/1,
+75/1, 90/4, 91/5, 91/6, 95/5, 96, 97/1, 99,
+112/1, 116/2, 117/1, 118/2, 121/1;
+a. : 30/1x, 30A/3, 44, 45, 92, 112/2
+66. a. : 30/1c
+67. n.t. : rectification selon 7C/1, B 2 05 (49,
 109, 110 (note), 110/1, 117/1, 117/2)
-67. n. : 47A/2c; n.t. : 30/1v
-
-15.05.2014
-14.11.2014
-23.01.2015
-24.09.2015
-
-15.05.2014
-17.01.2015
-21.03.2015
-21.11.2015
-
-27.11.2015
-
-27.11.2015
-
-22.04.2016
-03.06.2016
-
-18.06.2016
-01.10.2016
-01.01.2018
+68. n. : 47A/2c; n.t. : 30/1v
 
 01.09.2016
 23.09.2016
@@ -1873,8 +1847,7 @@ titre V >> chap. III-IV du titre V), 94, 95,
 29.01.2021
 31.08.2021
 03.09.2021
-11.05.2023
-29.08.2023
+03.03.2023
 
 01.01.2020
 01.06.2020
@@ -1882,6 +1855,11 @@ titre V >> chap. III-IV du titre V), 94, 95,
 27.03.2021
 31.08.2021
 06.11.2021
+01.06.2025
+
+11.05.2023
+29.08.2023
+
 01.01.2024
 29.08.2023
 
