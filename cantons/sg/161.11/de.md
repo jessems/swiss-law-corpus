@@ -1,19 +1,19 @@
 ---
 jurisdiction: "SG"
 number: "161.11"
-title: "Verordnung über die Sicherheitsleistung von Behördemitgliedern, Beamten und Angestellten"
+title: "Verordnung über die Sicherheitsleistung von Behördemitgliedern und Angestellten"
 lang: "de"
-version: "1997-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/161.11/versions/652/show_as_json"
+version: "2025-06-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/161.11/versions/3766/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16329"
 format: "lexwork"
 ---
 
 161.11
 
-Verordnung<br>über die Sicherheitsleistung von Behördemitgliedern, Beamten und Angestellten
+Verordnung<br>über die Sicherheitsleistung von Behördemitgliedern und Angestellten\*
 
-vom 19.05.1981 (Stand 19.11.1996)
+vom 19.05.1981 (Stand 01.06.2025)
 
 Landammann und Regierungsrat des Kantons St.Gallen
 
@@ -30,23 +30,23 @@ als Verordnung:[^2]
 - a) Verpfändung von Wertpapieren und Wertsachen oder Hinterlegung von Bargeld (Realkaution);
 - b) Bürgschaft nach den Vorschriften des Obligationenrechts (Personalkaution);
 - c) Mitgliedschaft bei einer anerkannten Selbsthilfeorganisation;
-- d) Abschluss einer Haftpflichtversicherung.
+- d)\* Abschluss einer Versicherung.
 
 <sup>2</sup> Art und Umfang der Sicherheitsleistung bestimmen:
 
 - 1. für Behördemitglieder die Behörde, der sie angehören;
-- 2. für die von der Bürgerschaft einer Gemeinde oder einer anderen öffentlich-rechtlichen Körperschaft gewählten Beamten der Rat;
-- 3. für die vom Volk oder vom Grossen Rat gewählten Beamten des Staates der Regierungsrat;
-- 4. für die übrigen Beamten und Angestellten die Wahlbehörde.
-- 5.\* für die ausseramtlichen Konkursverwaltungen, Sachwalter und Liquidatoren die richterliche Instanz, die zur Festsetzung des Honorars zuständig ist.
+- 2.\* …
+- 3.\* für die von den Stimmberechtigten oder vom Kantonsrat gewählten Angestellten des Staates die Regierung;
+- 4.\* für die übrigen Angestellten die Wahlbehörde;
+- 5.\* für die ausseramtlichen Konkursverwaltungen, Sachwalterinnen oder Sachwalter und Liquidatorinnen oder Liquidatoren die richterliche Instanz, die zur Festsetzung des Honorars zuständig ist.
 
 ###### Art. 2 Realkaution
 
 <sup>1</sup> Die Körperschaft oder Anstalt haftet für sichere Aufbewahrung verpfändeter Wertpapiere und Wertsachen.
 
-<sup>2</sup> Die Behörde legt Bargeld auf ein auf den Namen des Kautionspflichtigen lautendes Sparheft an und sorgt für sichere Aufbewahrung.
+<sup>2</sup> Die Behörde legt Bargeld auf ein auf den Namen der oder des Kautionspflichtigen lautendes Sparheft an und sorgt für sichere Aufbewahrung.\*
 
-<sup>3</sup> Der Kautionspflichtige hat Anspruch auf Auszahlung anfallender Zinsen.
+<sup>3</sup> Die oder der Kautionspflichtige hat Anspruch auf Auszahlung anfallender Zinsen.\*
 
 ###### Art. 3\* Selbsthilfeorganisationen a) Anerkennung
 
@@ -69,7 +69,7 @@ als Verordnung:[^2]
 
 <sup>1</sup> Das Departement des Innern:
 
-- a) überwacht das Erbringen der Sicherheitsleistung;
+- a)\* …
 - b) beaufsichtigt die Selbsthilfeorganisationen.
 
 ###### Art. 7 Vollzugsbeginn
@@ -83,10 +83,19 @@ nGS 16–38
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 16–38 | 19.05.1981 | 01.07.1981 |
+| Erlasstitel | geändert | 2025-014 | 01.04.2025 | 01.06.2025 |
+| Art. 1, Abs. 1, d) | geändert | 2025-014 | 01.04.2025 | 01.06.2025 |
+| Art. 1, Abs. 2, 2. | aufgehoben | 2025-014 | 01.04.2025 | 01.06.2025 |
+| Art. 1, Abs. 2, 3. | geändert | 2025-014 | 01.04.2025 | 01.06.2025 |
+| Art. 1, Abs. 2, 4. | geändert | 2025-014 | 01.04.2025 | 01.06.2025 |
 | Art. 1, Abs. 2, 5. | eingefügt | 31–139 | 19.11.1996 | *keine Angabe* |
+| Art. 1, Abs. 2, 5. | geändert | 2025-014 | 01.04.2025 | 01.06.2025 |
+| Art. 2, Abs. 2 | geändert | 2025-014 | 01.04.2025 | 01.06.2025 |
+| Art. 2, Abs. 3 | geändert | 2025-014 | 01.04.2025 | 01.06.2025 |
 | Art. 3 | geändert | 31–31 | 15.01.1996 | *keine Angabe* |
 | Art. 4, Abs. 1, b) | geändert | 31–31 | 15.01.1996 | *keine Angabe* |
 | Art. 5 | geändert | 31–31 | 15.01.1996 | *keine Angabe* |
+| Art. 6, Abs. 1, a) | aufgehoben | 2025-014 | 01.04.2025 | 01.06.2025 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
@@ -97,6 +106,15 @@ nGS 16–38
 | 15.01.1996 | *keine Angabe* | Art. 4, Abs. 1, b) | geändert | 31–31 |
 | 15.01.1996 | *keine Angabe* | Art. 5 | geändert | 31–31 |
 | 19.11.1996 | *keine Angabe* | Art. 1, Abs. 2, 5. | eingefügt | 31–139 |
+| 01.04.2025 | 01.06.2025 | Erlasstitel | geändert | 2025-014 |
+| 01.04.2025 | 01.06.2025 | Art. 1, Abs. 1, d) | geändert | 2025-014 |
+| 01.04.2025 | 01.06.2025 | Art. 1, Abs. 2, 2. | aufgehoben | 2025-014 |
+| 01.04.2025 | 01.06.2025 | Art. 1, Abs. 2, 3. | geändert | 2025-014 |
+| 01.04.2025 | 01.06.2025 | Art. 1, Abs. 2, 4. | geändert | 2025-014 |
+| 01.04.2025 | 01.06.2025 | Art. 1, Abs. 2, 5. | geändert | 2025-014 |
+| 01.04.2025 | 01.06.2025 | Art. 2, Abs. 2 | geändert | 2025-014 |
+| 01.04.2025 | 01.06.2025 | Art. 2, Abs. 3 | geändert | 2025-014 |
+| 01.04.2025 | 01.06.2025 | Art. 6, Abs. 1, a) | aufgehoben | 2025-014 |
 
 [^1]: sGS 161.1.
 [^2]: nGS 16–38. In Vollzug ab 1. Juli 1981.
