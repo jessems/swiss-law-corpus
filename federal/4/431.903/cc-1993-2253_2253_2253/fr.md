@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/2253_2253_2253"
 title: "Ordonnance du 30 juin 1993 sur le Registre des entreprises et des établissements (OREE)"
 short: "OREE"
 lang: "fr"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2253_2253_2253/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-1993-2253_2253_2253-20240101-fr-xml-7.xml"
+version: "2025-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2253_2253_2253/20250601/fr/xml/fedlex-data-admin-ch-eli-cc-1993-2253_2253_2253-20250601-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur le Registre des entreprises et des établissements
 
 (OREE[^1])
 
-du 30 juin 1993 (État le 1<sup>er</sup> janvier 2024)
+du 30 juin 1993 (État le 1<sup>er</sup> juin 2025)
 
 Le Conseil fédéral suisse,
 
@@ -126,7 +126,7 @@ Si la tenue du registre le requiert, le REE peut utiliser en particulier les don
 
 Les informations enregistrées dans le REE proviennent des sources suivantes:
 
-- a.[^32] les enquêtes de mise à jour du REE, selon l’ordonnance du 30 juin 1993 concernant l’exécution des relevés statistiques fédéraux[^33];
+- a.[^32] les enquêtes de mise à jour du REE, conformément à l’ordonnance du 30 avril 2025 sur la statistique fédérale[^33];
 - b. d’autres relevés statistiques effectués auprès des entreprises et des établissements;
 - c. le registre du commerce;
 - d. les registres de la Confédération, des cantons et des communes (RCCC);
@@ -181,7 +181,7 @@ L’OFS accède aux sources de données visées à l’art. 4 via une interface 
 
 <sup>3</sup> Le format, la confidentialité, la sécurité et la transmission des données que l’OFS communique à Eurostat sont régis par les art. 11, al. 3, 12 et 13 du règlement (CE) n<sup>o</sup> 177/2008 et par les règlements (CE) n<sup>o</sup> 192/2009[^51] et (UE) n<sup>o</sup> 1097/2010[^52].
 
-<sup>4</sup> et <sup>5</sup> …[^53]
+<sup>4 et <sup>5</sup></sup> …[^53]
 
 ###### Art. 9a[^54] Communication de données de référence des entreprises à des fins administratives
 
@@ -283,8 +283,8 @@ Annexe
 [^29]: Introduit par le ch. I de l’O du 18 août 2010, en vigueur depuis le 1er oct. 2010 (RO 2010 3945).
 [^30]: Nouvelle expression selon l’annexe ch. II 16 de l’O du 17 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 800). Il a été tenu compte de cette mod. dans tout le texte.
 [^31]: Introduit par le ch. II 2 de l’O du 8 mars 2019, en vigueur depuis le 1er avr. 2019 (RO 2019 911).
-[^32]: Nouvelle teneur selon le ch. I de l’O du 28 juin 2006, en vigueur depuis le 1er août 2006 (RO 2006 2851).
-[^33]: RS 431.012.1
+[^32]: Nouvelle teneur selon l’annexe 3 ch. 8 de l’O du 30 avr. 2025 sur la statistique fédérale, en vigueur depuis le 1er juin 2025 (RO 2025 318).
+[^33]: RS 431.011
 [^34]: Nouvelle teneur selon le ch. II 25 de l’O du 1er déc. 1997, en vigueur depuis le 1er janv. 1998 (RO 1997 2779).
 [^35]: Introduite par le ch. I de l’O du 13 juin 2000, en vigueur depuis le 1er août 2000 (RO 2000 1735).
 [^36]: Introduite par le ch. I de l’O du 13 juin 2000, en vigueur depuis le 1er août 2000 (RO 2000 1735).

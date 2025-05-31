@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/2253_2253_2253"
 title: "Ordinanza del 30 giugno 1993 sul Registro delle imprese e degli stabilimenti (ORIS)"
 short: "ORIS"
 lang: "it"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2253_2253_2253/20240101/it/xml/fedlex-data-admin-ch-eli-cc-1993-2253_2253_2253-20240101-it-xml-7.xml"
+version: "2025-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2253_2253_2253/20250601/it/xml/fedlex-data-admin-ch-eli-cc-1993-2253_2253_2253-20250601-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sul Registro delle imprese e degli stabilimenti
 
 (ORIS)[^1]
 
-del 30 giugno 1993 (Stato 1° gennaio 2024)
+del 30 giugno 1993 (Stato 1° giugno 2025)
 
 Il Consiglio federale svizzero,
 
@@ -126,7 +126,7 @@ Sempre che ciò sia necessario per la tenuta del registro, il RIS può utilizzar
 
 I dati registrati nel RIS provengono dalle seguenti fonti:
 
-- a.[^34] rilevazioni per l’aggiornamento del RIS giusta l’ordinanza del 30 giugno 1993[^35] sull’esecuzione di rilevazioni statistiche federali;
+- a.[^34] le indagini di aggiornamento del RIS, conformemente all’ordinanza del 30 aprile 2025[^35] sulla statistica federale;
 - b. ulteriori rilevazioni statistiche presso le imprese e gli stabilimenti;
 - c. Registro di commercio;
 - d. Registri della Confederazione, dei Cantoni e dei Comuni (RCCC);
@@ -181,7 +181,7 @@ L’accesso dell’UST alle fonti dei dati di cui all’articolo 4 avviene attra
 
 <sup>3</sup> Per quanto concerne il formato, la riservatezza, la sicurezza e la trasmissione dei dati che l’UST comunica a Eurostat si applicano gli articoli 11 capoverso 3, 12 e 13 del regolamento (CE) n. 177/2008 nonché i regolamenti (CE) n. 192/2009[^56] e (UE) n. 1097/2010[^57].
 
-<sup>4</sup> e <sup>5</sup> ...[^58]
+<sup>4 e <sup>5</sup></sup> ...[^58]
 
 ###### Art. 9a[^59] Comunicazione dei dati di base delle imprese <br>a scopi amministrativi
 
@@ -252,80 +252,80 @@ La presente ordinanza entra in vigore il 1° agosto 1993.
 
 Allegato
 
-[^1]: Introdotta dal n. I dell’O del 18 ago. 2010, in vigore dal 1° ott. 2010 (RU 2010 3945).
+[^1]: Introdotta dalla cifra I dell’O del 18 ago. 2010, in vigore dal 1° ott. 2010 (RU 2010 3945).
 [^2]: RS 431.01
-[^3]: Nuovo testo giusta il n. I dell’O del 4 mar. 2022, in vigore dal 1° apr. 2022 (RU 2022 176).
-[^4]: Nuovo testo giusta il n. I dell’O del 18 ago. 2010, in vigore dal 1° ott. 2010 (RU 2010 3945).
-[^5]: Introdotta dal n. I dell’O del 4 apr. 2012, in vigore dal 1° mag. 2012 (RU 2012 1779).
-[^6]: Introdotto dal n. I dell’O del 4 mar. 2022, in vigore dal 1° apr. 2022 (RU 2022 176).
-[^7]: Nuovo testo giusta il n. I dell’O del 4 mar. 2022, in vigore dal 1° apr. 2022 (RU 2022 176).
-[^8]: Nuovo testo giusta il n. I dell’O del 4 mar. 2022, in vigore dal 1° apr. 2022 (RU 2022 176).
-[^9]: Nuovo testo giusta il n. I dell’O del 4 mar. 2022, in vigore dal 1° apr. 2022 (RU 2022 176).
-[^10]: Nuovo testo giusta il n. I dell’O del 18 ago. 2010, in vigore dal 1° ott. 2010 (RU 2010 3945).
-[^11]: Nuovo testo giusta il n. I dell’O del 18 ago. 2010, in vigore dal 1° ott. 2010 (RU 2010 3945).
-[^12]: Nuovo testo giusta il n. I dell’O del 18 ago. 2010, in vigore dal 1° ott. 2010 (RU 2010 3945).
+[^3]: Nuovo testo giusta la cifra I dell’O del 4 mar. 2022, in vigore dal 1° apr. 2022 (RU 2022 176).
+[^4]: Nuovo testo giusta la cifra I dell’O del 18 ago. 2010, in vigore dal 1° ott. 2010 (RU 2010 3945).
+[^5]: Introdotta dalla cifra I dell’O del 4 apr. 2012, in vigore dal 1° mag. 2012 (RU 2012 1779).
+[^6]: Introdotto dalla cifra I dell’O del 4 mar. 2022, in vigore dal 1° apr. 2022 (RU 2022 176).
+[^7]: Nuovo testo giusta la cifra I dell’O del 4 mar. 2022, in vigore dal 1° apr. 2022 (RU 2022 176).
+[^8]: Nuovo testo giusta la cifra I dell’O del 4 mar. 2022, in vigore dal 1° apr. 2022 (RU 2022 176).
+[^9]: Nuovo testo giusta la cifra I dell’O del 4 mar. 2022, in vigore dal 1° apr. 2022 (RU 2022 176).
+[^10]: Nuovo testo giusta la cifra I dell’O del 18 ago. 2010, in vigore dal 1° ott. 2010 (RU 2010 3945).
+[^11]: Nuovo testo giusta la cifra I dell’O del 18 ago. 2010, in vigore dal 1° ott. 2010 (RU 2010 3945).
+[^12]: Nuovo testo giusta la cifra I dell’O del 18 ago. 2010, in vigore dal 1° ott. 2010 (RU 2010 3945).
 [^13]: RS 910.1
 [^14]: RS 916.40
 [^15]: RS 455
-[^16]: [RU 1995 1469; 1996 1725 all. n. 3; 1998 3033 all. n. 5; 2001 2790 all. n. 5; 2002 775; 2003 4803 all. n. 6; 2004 3553; 2005 971; 2006 2197 all. n. 94, 2363 n. II; 2008 785; 2011 5227 n. I 2.8; 2013 3095 all. 1 n. 3. RU 2017 249 all. n. I.]. Vedi ora la L del 20 giu. 2014 (RS 817.0).
-[^17]: Nuovo testo giusta il n. I dell’O del 7 nov. 2018, in vigore dal 1° dic. 2018 (RU 2018 4137).
-[^18]: Abrogata dal n. I dell’O del 7 nov. 2018, con effetto dal 1° dic. 2018 (RU 2018 4137).
+[^16]: [RU 1995 1469; 1996 1725 all. n. 3; 1998 3033 all. n. 5; 2001 2790 all. n. 5; 2002 775; 2003 4803 all. n. 6; 2004 3553; 2005 971; 2006 2197 all. n. 94, 2363 cifra II; 2008 785; 2011 5227 cifra I n. 2.8; 2013 3095 all. 1 n. 3. RU 2017 249 all. cifra I]. Vedi ora la L del 20 giu. 2014 (RS 817.0).
+[^17]: Nuovo testo giusta la cifra I dell’O del 7 nov. 2018, in vigore dal 1° dic. 2018 (RU 2018 4137).
+[^18]: Abrogata dalla cifra I dell’O del 7 nov. 2018, con effetto dal 1° dic. 2018 (RU 2018 4137).
 [^19]: Introdotta dall’all. n. 5 dell’O del 26 gen. 2011 sul numero d’identificazione delle imprese, in vigore dal 1° apr. 2011 (RU 2011 533).
-[^20]: Nuovo testo giusta il n. I dell’O del 19 ago. 2009, in vigore dal 1° set. 2009 (RU 2009 4145).
-[^21]: Nuovo testo giusta il n. I dell’O del 18 ago. 2010, in vigore dal 1° ott. 2010 (RU 2010 3945).
-[^22]: Nuovo testo giusta il n. I dell’O del 15 giu. 2001, in vigore dal 1° ago. 2001 (RU 2001 1703).
-[^23]: Nuovo testo giusta il n. I dell’O del 18 ago. 2010, in vigore dal 1° ott. 2010 (RU 2010 3945).
-[^24]: Nuovo testo giusta il n. I dell’O del 4 mar. 2022, in vigore dal 1° apr. 2022 (RU 2022 176).
-[^25]: Originaria lett. e. Nuovo testo giusta il n. I dell’O del 18 ago. 2010, in vigore dal 1° ott. 2010 (RU 2010 3945).
-[^26]: Introdotta dal n. I dell’O del 13 giu. 2000 (RU 2000 1735). Nuovo testo giusta il n. I dell’O del 4 mar. 2022, in vigore dal 1° apr. 2022 (RU 2022 176).
-[^27]: Introdotta dal n. I dell’O del 19 ago. 2009, in vigore dal 1° set. 2009 (RU 2009 4145).
-[^28]: Introdotta dal n. I dell’O del 19 ago. 2009, in vigore dal 1° set. 2009 (RU 2009 4145).
-[^29]: Nuovo testo giusta il n. I dell’O del 15 giu. 2001, in vigore dal 1° ago. 2001 (RU 2001 1703).
-[^30]: Introdotto dal n. I dell’O del 4 mar. 2022, in vigore dal 1° apr. 2022 (RU 2022 176).
-[^31]: Introdotto dal n. I dell’O del 18 ago. 2010, in vigore dal 1° ott. 2010 (RU 2010 3945).
-[^32]: Nuova espr. giusta l’all. n. II 16 dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 800). Di detta mod. é tenuto conto unicamente nelle disp. menzionate nella RU.
-[^33]: Introdotto dal n. II 2 dell’O dell’8 mar. 2019, in vigore dal 1° apr. 2019 (RU 2019 911).
-[^34]: Nuovo testo giusta il n. I dell’O del 28 giu. 2006, in vigore dal 1° ago. 2006 (RU 2006 2851).
-[^35]: RS 431.012.1
-[^36]: Nuovo testo giusta il n. II 25 dell’O del 1° dic. 1997, in vigore dal 1° gen. 1998 (RU 1997 2779).
-[^37]: Nuovo testo giusta il n. II 25 dell’O del 1° dic. 1997, in vigore dal 1° gen. 1998 (RU 1997 2779).
-[^38]: Nuovo testo giusta il n. II 25 dell’O del 1° dic. 1997, in vigore dal 1° gen. 1998 (RU 1997 2779).
-[^39]: Nuovo testo giusta il n. II 25 dell’O del 1° dic. 1997, in vigore dal 1° gen. 1998 (RU 1997 2779).
-[^40]: Introdotta dal n. I dell’O del 13 giu. 2000, in vigore dal 1° ago. 2000 (RU 2000 1735).
-[^41]: Introdotta dal n. I dell’O del 13 giu. 2000, in vigore dal 1° ago. 2000 (RU 2000 1735).
-[^42]: Introdotta dal n. I dell’O del 13 giu. 2000, in vigore dal 1° ago. 2000 (RU 2000 1735).
-[^43]: Introdotta dal n. I dell’O del 13 giu. 2000 (RU 2000 1735). Nuovo testo giusta il n. I dell’O del 4 mar. 2022, in vigore dal 1° apr. 2022 (RU 2022 176).
-[^44]: Introdotta dal n. I dell’O del 13 giu. 2000 (RU 2000 1735). Nuovo testo giusta il n. I dell’O del 4 mar. 2022, in vigore dal 1° apr. 2022 (RU 2022 176).
-[^45]: Introdotta dal n. I dell’O del 23 giu. 2004 (RU 2004 3373). Nuovo testo giusta il n. I dell’O del 29 ott. 2014, in vigore dal 15 dic. 2014 (RU 2014 3677).
+[^20]: Nuovo testo giusta la cifra I dell’O del 19 ago. 2009, in vigore dal 1° set. 2009 (RU 2009 4145).
+[^21]: Nuovo testo giusta la cifra I dell’O del 18 ago. 2010, in vigore dal 1° ott. 2010 (RU 2010 3945).
+[^22]: Nuovo testo giusta la cifra I dell’O del 15 giu. 2001, in vigore dal 1° ago. 2001 (RU 2001 1703).
+[^23]: Nuovo testo giusta la cifra I dell’O del 18 ago. 2010, in vigore dal 1° ott. 2010 (RU 2010 3945).
+[^24]: Nuovo testo giusta la cifra I dell’O del 4 mar. 2022, in vigore dal 1° apr. 2022 (RU 2022 176).
+[^25]: Originaria lett. e. Nuovo testo giusta la cifra I dell’O del 18 ago. 2010, in vigore dal 1° ott. 2010 (RU 2010 3945).
+[^26]: Introdotta dalla cifra I dell’O del 13 giu. 2000 (RU 2000 1735). Nuovo testo giusta la cifra I dell’O del 4 mar. 2022, in vigore dal 1° apr. 2022 (RU 2022 176).
+[^27]: Introdotta dalla cifra I dell’O del 19 ago. 2009, in vigore dal 1° set. 2009 (RU 2009 4145).
+[^28]: Introdotta dalla cifra I dell’O del 19 ago. 2009, in vigore dal 1° set. 2009 (RU 2009 4145).
+[^29]: Nuovo testo giusta la cifra I dell’O del 15 giu. 2001, in vigore dal 1° ago. 2001 (RU 2001 1703).
+[^30]: Introdotto dalla cifra I dell’O del 4 mar. 2022, in vigore dal 1° apr. 2022 (RU 2022 176).
+[^31]: Introdotto dalla cifra I dell’O del 18 ago. 2010, in vigore dal 1° ott. 2010 (RU 2010 3945).
+[^32]: Nuova espr. giusta l’all. cifra II n. 16 dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 800). Di detta mod. é tenuto conto unicamente nelle disp. menzionate nella RU.
+[^33]: Introdotto dalla cifra II n. 2 dell’O dell’8 mar. 2019, in vigore dal 1° apr. 2019 (RU 2019 911).
+[^34]: Nuovo testo giusta l’all. 3 n. 8 dell’O del 30 apr. 2025 sulla statistica federale, in vigore dal 1° giu. 2025 (RU 2025 318).
+[^35]: RS 431.011
+[^36]: Nuovo testo giusta la cifra II n. 25 dell’O del 1° dic. 1997, in vigore dal 1° gen. 1998 (RU 1997 2779).
+[^37]: Nuovo testo giusta la cifra II n. 25 dell’O del 1° dic. 1997, in vigore dal 1° gen. 1998 (RU 1997 2779).
+[^38]: Nuovo testo giusta la cifra II n. 25 dell’O del 1° dic. 1997, in vigore dal 1° gen. 1998 (RU 1997 2779).
+[^39]: Nuovo testo giusta la cifra II n. 25 dell’O del 1° dic. 1997, in vigore dal 1° gen. 1998 (RU 1997 2779).
+[^40]: Introdotta dalla cifra I dell’O del 13 giu. 2000, in vigore dal 1° ago. 2000 (RU 2000 1735).
+[^41]: Introdotta dalla cifra I dell’O del 13 giu. 2000, in vigore dal 1° ago. 2000 (RU 2000 1735).
+[^42]: Introdotta dalla cifra I dell’O del 13 giu. 2000, in vigore dal 1° ago. 2000 (RU 2000 1735).
+[^43]: Introdotta dalla cifra I dell’O del 13 giu. 2000 (RU 2000 1735). Nuovo testo giusta la cifra I dell’O del 4 mar. 2022, in vigore dal 1° apr. 2022 (RU 2022 176).
+[^44]: Introdotta dalla cifra I dell’O del 13 giu. 2000 (RU 2000 1735). Nuovo testo giusta la cifra I dell’O del 4 mar. 2022, in vigore dal 1° apr. 2022 (RU 2022 176).
+[^45]: Introdotta dalla cifra I dell’O del 23 giu. 2004 (RU 2004 3373). Nuovo testo giusta la cifra I dell’O del 29 ott. 2014, in vigore dal 15 dic. 2014 (RU 2014 3677).
 [^46]: Introdotta dal n. 5 dell’all. all’O del 26 gen. 2011 sul numero d’identificazione delle imprese, in vigore dal 1° apr. 2011 (RU 2011 533).
-[^47]: Introdotta dal n. I dell’O del 4 mar. 2022, in vigore dal 1° apr. 2022 (RU 2022 176).
-[^48]: Nuovo testo giusta il n. I dell’O del 4 mar. 2022, in vigore dal 1° apr. 2022 (RU 2022 176).
-[^49]: Nuova espr. giusta il n. I dell’O del 18 ago. 2010, in vigore dal 1° ott. 2010 (RU 2010 3945). Di detta mod. è tenuto conto in tutto il presente testo.
-[^50]: Nuovo testo giusta il n. I dell’O del 19 ago. 2009, in vigore dal 1° set. 2009 (RU 2009 4145).
-[^51]: Abrogato dal n. I dell’O del 29 giu. 1994, con effetto dal 1° ago. 1994 (RU 1994 1585).
-[^52]: Nuovo testo giusta il n. I dell’O del 4 apr. 2012, in vigore dal 1° mag. 2012 (RU 2012 1779).
-[^53]: Nuovo testo giusta il n. I dell’O del 4 apr. 2012, in vigore dal 1° mag. 2012 (RU 2012 1779).
-[^54]: Nuovo testo giusta il n. I dell’O del 4 mar. 2022, in vigore dal 1° apr. 2022 (RU 2022 176).
+[^47]: Introdotta dalla cifra I dell’O del 4 mar. 2022, in vigore dal 1° apr. 2022 (RU 2022 176).
+[^48]: Nuovo testo giusta la cifra I dell’O del 4 mar. 2022, in vigore dal 1° apr. 2022 (RU 2022 176).
+[^49]: Nuova espr. giusta la cifra I dell’O del 18 ago. 2010, in vigore dal 1° ott. 2010 (RU 2010 3945). Di detta mod. è tenuto conto in tutto il presente testo.
+[^50]: Nuovo testo giusta la cifra I dell’O del 19 ago. 2009, in vigore dal 1° set. 2009 (RU 2009 4145).
+[^51]: Abrogato dalla cifra I dell’O del 29 giu. 1994, con effetto dal 1° ago. 1994 (RU 1994 1585).
+[^52]: Nuovo testo giusta la cifra I dell’O del 4 apr. 2012, in vigore dal 1° mag. 2012 (RU 2012 1779).
+[^53]: Nuovo testo giusta la cifra I dell’O del 4 apr. 2012, in vigore dal 1° mag. 2012 (RU 2012 1779).
+[^54]: Nuovo testo giusta la cifra I dell’O del 4 mar. 2022, in vigore dal 1° apr. 2022 (RU 2022 176).
 [^55]: Regolamento (CE) n. 177/2008 del Parlamento europeo e del Consiglio, del 20 febbraio 2008, che istituisce un quadro comune per i registri di imprese utilizzati a fini statistici e abroga il regolamento (CEE) n. 2186/93 del Consiglio, versione della GU L 61 del 5.3.2008, pag. 6.
 [^56]: Regolamento (CE) n. 192/2009 della Commissione, dell’11 marzo 2009, recante attuazione, per quanto riguarda gli scambi di dati riservati tra la Commissione (Eurostat) e gli Stati membri, del regolamento (CE) n. 177/2008 del Parlamento europeo e del Consiglio che istituisce un quadro comune per i registri di imprese utilizzati a fini statistici, versione della GU L 67 del 12.3.2009, pag. 14.
 [^57]: Regolamento (UE) n. 1097/2010 della Commissione, del 26 novembre 2010, recante attuazione, per quanto riguarda gli scambi di dati riservati tra la Commissione (Eurostat) e le banche centrali, del regolamento (CE) n. 177/2008 del Parlamento europeo e del Consiglio che istituisce un quadro comune per i registri di imprese utilizzati a fini statistici, versione della GU L 312 del 27.11.2010, pag. 1.
-[^58]: Abrogati dal n. I dell’O del 4 mar. 2022, con effetto dal 1° apr. 2022 (RU 2022 176).
-[^59]: Introdotto dal n. I dell’O del 4 mar. 2022, in vigore dal 1° apr. 2022 (RU 2022 176).
+[^58]: Abrogati dalla cifra I dell’O del 4 mar. 2022, con effetto dal 1° apr. 2022 (RU 2022 176).
+[^59]: Introdotto dalla cifra I dell’O del 4 mar. 2022, in vigore dal 1° apr. 2022 (RU 2022 176).
 [^60]: RS 235.1
-[^61]: Nuovo testo giusta l’all. 2 n. II 56 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^62]: Nuovo testo giusta il n. I dell’O del 4 mar. 2022, in vigore dal 1° apr. 2022 (RU 2022 176).
+[^61]: Nuovo testo giusta l’all. 2 cifra II n. 56 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^62]: Nuovo testo giusta la cifra I dell’O del 4 mar. 2022, in vigore dal 1° apr. 2022 (RU 2022 176).
 [^63]: RS 235.1
-[^64]: Nuovo testo giusta l’all. 2 n. II 56 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^65]: Nuovo testo giusta il n. I dell’O del 4 mar. 2022, in vigore dal 1° apr. 2022 (RU 2022 176).
-[^66]: Nuovo testo giusta il n. I dell’O del 13 giu. 2000, in vigore dal 1° ago. 2000 (RU 2000 1735).
+[^64]: Nuovo testo giusta l’all. 2 cifra II n. 56 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^65]: Nuovo testo giusta la cifra I dell’O del 4 mar. 2022, in vigore dal 1° apr. 2022 (RU 2022 176).
+[^66]: Nuovo testo giusta la cifra I dell’O del 13 giu. 2000, in vigore dal 1° ago. 2000 (RU 2000 1735).
 [^67]: [RU 1993 2243; 1995 153 all. 1 n. 3; 2000 667, 1555 art. 18. RU 2003 2197 art. 23]. Ora: O del 25 giu. 2003 sugli emolumenti e le indennità per le prestazioni di servizi statistici delle unità amministrative della Confederazione (RS 431.09).
 [^68]: RS 235.1
-[^69]: Nuovo testo giusta l’all. 2 n. II 56 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^69]: Nuovo testo giusta l’all. 2 cifra II n. 56 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
 [^70]: Nuovo testo giusta l’all. n. 26 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
-[^71]: Nuovo testo giusta l’all. 2 n. II 56 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^72]: Nuovo testo giusta l’all. 2 n. II 56 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^71]: Nuovo testo giusta l’all. 2 cifra II n. 56 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^72]: Nuovo testo giusta l’all. 2 cifra II n. 56 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
 [^73]: RS 235.11
-[^74]: Nuovo testo giusta l’all. 2 n. II 27 dell’O dell’8 nov. 2023 sulla sicurezza delle informazioni, in vigore dal 1° gen. 2024 (RU 2023 735).
+[^74]: Nuovo testo giusta l’all. 2 cifra II n. 27 dell’O dell’8 nov. 2023 sulla sicurezza delle informazioni, in vigore dal 1° gen. 2024 (RU 2023 735).
 [^75]: RS 128.1
-[^76]: Introdotto dall’all. 2 n. II 56 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^76]: Introdotto dall’all. 2 cifra II n. 56 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
 [^77]: [RU 1988 2187, 1990 521]
