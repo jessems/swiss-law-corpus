@@ -4,8 +4,8 @@ sr: "916.131.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/722"
 title: "Ordonnance du 23 octobre 2013 sur les mesures visant à transformer des fruits (Ordonnance sur les fruits)"
 lang: "fr"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/722/20170101/fr/xml/fedlex-data-admin-ch-eli-cc-2013-722-20170101-fr-xml-2.xml"
+version: "2025-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/722/20250601/fr/xml/fedlex-data-admin-ch-eli-cc-2013-722-20250601-fr-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance<br>sur les mesures visant à transformer des fruits
 
 (Ordonnance sur les fruits)
 
-du 23 octobre 2013 (Etat le 1<sup>er</sup> janvier 2017)
+du 23 octobre 2013 (État le 1<sup>er</sup> juin 2025)
 
 Le Conseil fédéral suisse,
 
@@ -92,25 +92,25 @@ S’agissant des petits fruits, des fruits à noyau et des fruits à pépins, ai
 
 L’OFAG peut relever et évaluer des données spécifiques aux exploitations en vue de l’octroi des contributions visées aux art. 1 et 2.
 
-###### Art. 9 Contributions pour les relevés statistiques dans le domaine des fruits
+###### Art. 9[^8] Contributions pour les enquêtes statistiques dans le domaine des fruits
 
-L’OFAG alloue des contributions pour les relevés statistiques réalisés dans le domaine des fruits au sens de l’ordonnance du 30 juin 1993 sur les relevés statistiques[^8].
+L’OFAG alloue des contributions pour les enquêtes statistiques réalisées dans le domaine des fruits au sens de l’ordonnance du 30 avril 2025 sur la statistique fédérale[^9].
 
 ###### Art. 10 Exécution
 
 L’OFAG exécute la présente ordonnance.
 
-###### Art. 10a[^9] Disposition transitoire relative à la modification du 16 septembre 2016
+###### Art. 10a[^10] Disposition transitoire relative à la modification du 16 septembre 2016
 
 Les fruits des récoltes 2015 et 2016 sont régis par l’ancien droit.
 
 ###### Art. 11 Abrogation d’un autre acte
 
-L’ordonnance du 7 décembre 1998 sur les fruits et les légumes[^10] est abrogée.
+L’ordonnance du 7 décembre 1998 sur les fruits et les légumes[^11] est abrogée.
 
 ###### Art. 12 Modification d’un autre acte
 
-…[^11]
+…[^12]
 
 ###### Art. 13 Entrée en vigueur
 
@@ -143,7 +143,8 @@ Pour les petits fruits, fruits à pépins et fruits à noyau ci-après, les cont
 [^5]: Nouvelle teneur selon le ch. I de l’O du 16 sept. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3407).
 [^6]: Abrogé par le ch. I de l’O du 16 sept. 2016, avec effet au 1er janv. 2017 (RO 2016 3407).
 [^7]: Nouvelle teneur selon le ch. I de l’O du 16 sept. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3407).
-[^8]: RS 431.012.1
-[^9]: Introduit par le ch. I de l’O du 16 sept. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3407).
-[^10]: [RO 1999 415, 2003 4909, 2004 4909, 2005 5267, 2007 4477 ch IV 66, 2008 3575, 2009 6363]
-[^11]: La mod. peut être consultée au RO 2013 3961.
+[^8]: Nouvelle teneur selon l’annexe 3 ch. 23 de l’O du 30 avr. 2025 sur la statistique fédérale, en vigueur depuis le 1er juin 2025 (RO 2025 318).
+[^9]: RS 431.011
+[^10]: Introduit par le ch. I de l’O du 16 sept. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3407).
+[^11]: [RO 1999 415; 2003 4909; 2004 4909; 2005 5267; 2007 4477 ch IV 66; 2008 3575; 2009 6363]
+[^12]: La mod. peut être consultée au RO 2013 3961.
