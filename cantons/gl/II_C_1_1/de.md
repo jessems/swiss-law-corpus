@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "II C/1/1"
 title: "Verordnung über die Entlöhnung der Behördenmitglieder sowie des Staats- und Lehrpersonals"
 lang: "de"
-version: "2024-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/II%20C/1/1/versions/2457/show_as_json"
+version: "2025-06-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/II%20C/1/1/versions/2557/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7350"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Entlöhnung der Behördenmitglieder sowie des Staats- und L
 
 (Lohnverordnung, LohnV)
 
-Vom 28.06.2017 (Stand 01.01.2024)
+Vom 28.06.2017 (Stand 01.06.2025)
 
 Der Landrat,
 
@@ -298,7 +298,7 @@ erlässt:
 
 ###### Art. 25 Sitzungsgeld
 
-<sup>1</sup> Die Ratsmitglieder haben Anspruch auf ein Sitzungsgeld von 250 Franken. \*
+<sup>1</sup> Die Ratsmitglieder haben Anspruch auf ein Sitzungsgeld von 200 Franken. \*
 
 <sup>1a</sup> Pro Halbtag wird maximal ein Sitzungsgeld ausbezahlt. Vorbehalten bleibt Absatz 3. \*
 
@@ -504,6 +504,7 @@ SBE 2018 14
 | 22.11.2023 | 01.01.2024 | Art. 31 | Sachüberschrift geänd. | SBE 2023 41 |
 | 22.11.2023 | 01.01.2024 | Art. 31 Abs. 1 | geändert | SBE 2023 41 |
 | 22.11.2023 | 01.01.2024 | Art. 32 Abs. 1 | geändert | SBE 2023 41 |
+| 23.04.2025 | 01.06.2025 | Art. 25 Abs. 1 | geändert | SBE 2025 13 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -525,6 +526,7 @@ SBE 2018 14
 | Art. 23 Abs. 4 | 29.06.2022 | 01.07.2022 | aufgehoben | SBE 2022 34 |
 | Art. 23a | 29.06.2022 | 01.07.2022 | eingefügt | SBE 2022 34 |
 | Art. 25 Abs. 1 | 22.11.2023 | 01.01.2024 | geändert | SBE 2023 41 |
+| Art. 25 Abs. 1 | 23.04.2025 | 01.06.2025 | geändert | SBE 2025 13 |
 | Art. 25 Abs. 1a | 22.11.2023 | 01.01.2024 | eingefügt | SBE 2023 41 |
 | Art. 25 Abs. 2, b. | 22.11.2023 | 01.01.2024 | geändert | SBE 2023 41 |
 | Art. 26 Abs. 2, a. | 23.11.2022 | 01.01.2023 | geändert | SBE 2022 51 |
