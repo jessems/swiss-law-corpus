@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/391"
 title: "Verordnung vom 23. Juni 2021 über die Festlegung der Höchstzahlen für Ärztinnen und Ärzte im ambulanten Bereich"
 lang: "de"
-version: "2021-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/391/20210701/de/xml/fedlex-data-admin-ch-eli-cc-2021-391-20210701-de-xml-5.xml"
+version: "2025-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/391/20250601/de/xml/fedlex-data-admin-ch-eli-cc-2021-391-20250601-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Verordnung <br>über die Festlegung der Höchstzahlen für Ärztinnen und Ärzte im ambulanten Bereich
 
-vom 23. Juni 2021 (Stand am 1. Juli 2021)
+vom 23. Juni 2021 (Stand am 1. Juni 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -79,13 +79,13 @@ Im Rahmen der Verpflichtung zur interkantonalen Koordination nach Artikel 55*a* 
 
 ###### Art. 8 Grundlagen
 
-Für die Ermittlung des Angebots an Ärztinnen und Ärzten nach Artikel 2, für die Herleitung des Bedarfs an ärztlichen Leistungen nach Artikel 3, für Ein- und Zuteilung der medizinischen Fachgebiete nach Artikel 4 und für die Festlegung des Gewichtungsfaktors nach Artikel 5 Absatz 2 werden namentlich folgende Grundlagen beigezogen:
+Für die Ermittlung des Angebots an Ärztinnen und Ärzten nach Artikel 2, für die Herleitung des Bedarfs an ärztlichen Leistungen nach Artikel 3, für die Ein- und die Zuteilung der medizinischen Fachgebiete nach Artikel 4 und für die Festlegung des Gewichtungsfaktors nach Artikel 5 Absatz 2 werden namentlich folgende Grundlagen beigezogen:[^3]
 
 - a. Taxpunktvolumen der Tarifstruktur für ambulante ärztliche Behandlungen;
 - b. Bruttoleistungen der obligatorischen Krankenpflegeversicherung;
 - c. Anzahl Konsultationen;
-- d. Erhebungen des Bundesamtes für Statistik, namentlich die Strukturdaten von Arztpraxen und ambulanten Zentren und die ambulanten Patientendaten von Spitälern und Geburtshäusern nach Anhang 1 Ziffern 193 und 194 der Statistikerhebungsverordnung vom 30. Juni 1993[^3];
-- e. Daten aus dem Medizinalberuferegister nach der Registerverordnung MedBG vom 5. April 2017[^4] zu Ärztinnen und Ärzten.
+- d.[^4] Erhebungen durch das Bundesamt für Statistik der Daten der Leistungserbringer nach Artikel 59*a* KVG, namentlich die Strukturdaten von Arztpraxen und ambulanten Zentren und die ambulanten Patientendaten von Spitälern und Geburtshäusern nach dem Bearbeitungsreglement nach Artikel 30*c* der Krankenversicherungsverordnung vom 27. Juni 1995[^5];
+- e. Daten aus dem Medizinalberuferegister nach der Registerverordnung MedBG vom 5. April 2017[^6] zu Ärztinnen und Ärzten.
 
 ###### Art. 9 Übergangsbestimmung
 
@@ -97,5 +97,7 @@ Diese Verordnung tritt am 1. Juli 2021 in Kraft.
 
 [^1]: SR 832.10
 [^2]: SR 811.112.0
-[^3]: SR 431.012.1
-[^4]: SR 811.117.3
+[^3]: Fassung gemäss Anhang 3 Ziff. 20 der Bundesstatistikverordnung vom 30. April 2025, in Kraft seit 1. Juni 2025 (AS 2025 318).
+[^4]: Fassung gemäss Anhang 3 Ziff. 20 der Bundesstatistikverordnung vom 30. April 2025, in Kraft seit 1. Juni 2025 (AS 2025 318).
+[^5]: SR 832.102
+[^6]: SR 811.117.3

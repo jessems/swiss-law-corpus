@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/391"
 title: "Ordonnance du 23 juin 2021 sur la fixation de nombres maximaux de médecins qui fournissent des prestations ambulatoires"
 lang: "fr"
-version: "2021-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/391/20210701/fr/xml/fedlex-data-admin-ch-eli-cc-2021-391-20210701-fr-xml-5.xml"
+version: "2025-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/391/20250601/fr/xml/fedlex-data-admin-ch-eli-cc-2021-391-20250601-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordonnance <br>sur la fixation de nombres maximaux de médecins qui fournissent des prestations ambulatoires
 
-du 23 juin 2021 (État le 1<sup>er</sup> juillet 2021)
+du 23 juin 2021 (État le 1<sup>er</sup> juin 2025)
 
 Le Conseil fédéral suisse,
 
@@ -84,8 +84,8 @@ L’offre de médecins au sens de l’art. 2, le besoin en prestations médicale
 - a. le volume de points selon la structure tarifaire pour les prestations médicales obligatoires;
 - b. les prestations brutes à la charge de l’assurance obligatoire des soins;
 - c. le nombre de consultations;
-- d. les relevés de l’Office fédéral de la statistique, notamment les données structurelles des cabinets médicaux et des centres ambulatoires et les données des patients ambulatoires des hôpitaux et des maisons de naissance au sens de l’annexe 1, ch. 193 et 194, de l’ordonnance du 30 juin 1993 sur les relevés statistiques[^3];
-- e. les données relatives aux médecins du registre des professions médicales au sens de l’ordonnance du 5 avril 2017 concernant le registre LPMéd[^4].
+- d.[^3] les relevés par l’Office fédéral de la statistique des données des fournisseurs de prestations au sens de l’art. 59*a* LAMal, notamment les données structurelles des cabinets médicaux et des centres ambulatoires et les données des patients ambulatoires des hôpitaux et des maisons de naissance telles que précisées dans le règlement de traitement visé à l’art. 30*c* de l’ordonnance du 27 juin 1995 sur l’assurance-maladie[^4];
+- e. les données relatives aux médecins du registre des professions médicales au sens de l’ordonnance du 5 avril 2017 concernant le registre LPMéd[^5].
 
 ###### Art. 9 Disposition transitoire
 
@@ -97,5 +97,6 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> juillet 2021.
 
 [^1]: RS 832.10
 [^2]: RS 811.112.0
-[^3]: RS 431.012.1
-[^4]: RS 811.117.3
+[^3]: Nouvelle teneur selon l’annexe 3 ch. 20 de l’O du 30 avr. 2025 sur la statistique fédérale, en vigueur depuis le 1er juin 2025 (RO 2025 318).
+[^4]: RS 832.102
+[^5]: RS 811.117.3
