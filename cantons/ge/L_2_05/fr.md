@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 2 05"
 title: "Loi sur les eaux"
 lang: "fr"
-version: "2025-02-01"
-source: "https://www.lexfind.ch/tolv/250528/fr"
+version: "2025-06-01"
+source: "https://www.lexfind.ch/tolv/253230/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31663"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE L 2 05: Loi sur les eaux (LEaux-GE)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er février 2025
+Dernières modifications au 1er juin 2025
 
 Loi sur les eaux
 (LEaux-GE)
@@ -41,9 +41,9 @@ a) de fixer des objectifs de qualité des eaux;
 b) de régler la gestion quantitative des cours d'eau;
 c) de définir et de gérer l'espace nécessaire aux cours d'eau;
 d) de veiller à une utilisation parcimonieuse de l'eau;
-e) d’assurer l’accès aux secteurs de baignade des rives du lac, propriété des collectivités publiques; (43)
-f) d'assurer la protection des cours d'eau et favoriser leur amélioration;(43)
-g) de gérer les systèmes d'évacuation et de traitement des eaux.(43)
+e) d’assurer l’accès aux secteurs de baignade des rives du lac, propriété des collectivités publiques; (44)
+f) d'assurer la protection des cours d'eau et favoriser leur amélioration;(44)
+g) de gérer les systèmes d'évacuation et de traitement des eaux.(44)
 2 Elle constitue la loi d'application de la législation sur les eaux, plus particulièrement la loi fédérale sur la
 protection des eaux, du 24 janvier 1991, de la loi fédérale sur l'aménagement des cours d'eau, du 21 juin 1991,
 et de la loi fédérale sur l’utilisation des forces hydrauliques, du 22 décembre 1916.
@@ -217,16 +217,16 @@ b) des constructions ou installations en relation avec le cours d'eau;
 c) la construction de piscines au bord du lac, pour autant que celles-ci ne dépassent pas le niveau moyen du
 terrain naturel.
 4 Ces dérogations doivent être approuvées par le département et faire l’objet d’une consultation de la
-commune.(42)
-5 Ces dérogations peuvent être assorties de charges ou conditions. (42)
+commune.(43)
+5 Ces dérogations peuvent être assorties de charges ou conditions. (43)
 6 Les constructions et installations existantes dûment autorisées, qui peuvent être utilisées conformément à leur
 destination mais qui ne sont pas conformes à l'affectation de la zone, bénéficient en principe de la garantie de
 la situation acquise. Le département(41) peut autoriser la rénovation de telles constructions et installations, leur
-transformation partielle, leur agrandissement mesuré ou leur reconstruction.(42)
+transformation partielle, leur agrandissement mesuré ou leur reconstruction.(43)
 7 Les surfaces inconstructibles prévues par les plans d'affectation du sol visés aux alinéas 1 et 2 entrent dans
 le calcul de l'indice d'utilisation du sol pour autant qu'elles se superposent à des zones à bâtir adoptées
 conformément aux buts, principes et procédures prévues par la loi fédérale sur l'aménagement du territoire, du
-22 juin 1979, ou à des secteurs déjà largement bâtis.(42)
+22 juin 1979, ou à des secteurs déjà largement bâtis.(43)
 
 Chapitre II
 
@@ -318,7 +318,7 @@ Les travaux d’entretien sont réalisés de façon à garantir les fonctions é
 
 Titre III
 
-(43)
+(44)
 
 Utilisation de l’eau et accès aux secteurs de baignade des rives du lac,
 propriété des collectivités publiques
@@ -332,7 +332,7 @@ Source SILGENEVE PUBLIC, 5
 
 rsGE L 2 05: Loi sur les eaux (LEaux-GE)
 
-Art. 27A(43) Accès aux secteurs de baignade des rives du lac, propriété des collectivités publiques
+Art. 27A(44) Accès aux secteurs de baignade des rives du lac, propriété des collectivités publiques
 1 Les secteurs de baignade des rives du lac, propriété des collectivités publiques, sont accessibles au public en
 principe gratuitement. Un accès différencié en fonction du domicile est prohibé.
 2 Demeure réservé l’accès aux secteurs de baignade disposant d’infrastructures ou offrant des prestations
@@ -710,14 +710,15 @@ Chapitre III
 Installations privées et obligations des particuliers
 
 Art. 64(19) Gestion des eaux pluviales(35)
-1 Le département(33) peut imposer aux particuliers des mesures contraignantes de gestion des eaux pluviales à
-la parcelle (infiltration, rétention, etc.) lorsque les circonstances l’exigent. Les zones concernées et la nature
-des mesures figurent au plan général d’évacuation des eaux.
+
 Source SILGENEVE PUBLIC, 11
 
 rsGE L 2 05: Loi sur les eaux (LEaux-GE)
-2 Le financement des installations de gestion des eaux à la parcelle est à la charge des propriétaires. Toutefois,
+1 Le département(33) peut imposer aux particuliers des mesures contraignantes de gestion des eaux pluviales à
 
+la parcelle (infiltration, rétention, etc.) lorsque les circonstances l’exigent. Les zones concernées et la nature
+des mesures figurent au plan général d’évacuation des eaux.
+2 Le financement des installations de gestion des eaux à la parcelle est à la charge des propriétaires. Toutefois,
 afin d’encourager la réalisation d’installations de gestion des eaux à la parcelle respectueuses du cycle de l’eau
 et valorisant les eaux pluviales, des abattements de la taxe de raccordement sont possibles conformément à
 l’article 92.(35)
@@ -765,14 +766,16 @@ Art. 71(19) Installations individuelles d’assainissement
 1 Le département(33) fixe, par voie réglementaire, les conditions que doivent respecter les installations
 individuelles d’assainissement.
 2 Le département(33) peut fixer des conditions particulières.
-Art. 72(19) Installations collectives privées d’assainissement
-1 Les projets d’installations collectives privées d’assainissement doivent s’intégrer dans les plans régionaux et
-généraux d’évacuation des eaux.
+Art. 72(19)
+
+Installations collectives privées d’assainissement
 Source SILGENEVE PUBLIC, 12
 
 rsGE L 2 05: Loi sur les eaux (LEaux-GE)
-2 Le département(33) fixe, dans chaque cas, les conditions que doivent remplir ces installations par analogie avec
+1 Les projets d’installations collectives privées d’assainissement doivent s’intégrer dans les plans régionaux et
 
+généraux d’évacuation des eaux.
+2 Le département(33) fixe, dans chaque cas, les conditions que doivent remplir ces installations par analogie avec
 les conditions prévues pour les installations publiques similaires.
 3 Les nouvelles installations collectives privées doivent être reportées au cadastre des installations d’évacuation
 et de traitements des eaux aux frais des propriétaires.
@@ -828,13 +831,12 @@ Art. 85(35) Catégories de taxes
 1 Les propriétaires d’immeubles sont tenus de participer au financement du réseau primaire par le paiement
 d’une taxe annuelle d’épuration.
 2 Les propriétaires d’immeubles sont tenus de participer au financement du réseau secondaire par le paiement :
-a) d’une taxe unique de raccordement;
-b) d’une taxe annuelle d’utilisation du réseau.
 Source SILGENEVE PUBLIC, 13
 
 rsGE L 2 05: Loi sur les eaux (LEaux-GE)
+a) d’une taxe unique de raccordement;
+b) d’une taxe annuelle d’utilisation du réseau.
 3 Toute personne qui déverse des eaux polluées dans le réseau public d’assainissement est soumise à la taxe
-
 d’épuration et à la taxe d’utilisation du réseau même si son immeuble n’est pas raccordé au réseau de
 distribution d’eau potable.
 4 Les voiries publiques sont soumises à la taxe de raccordement ainsi qu’à la taxe annuelle d’utilisation.
@@ -907,13 +909,13 @@ supplémentaire
 public d’assainissement.
 3 Pour les entreprises artisanales et industrielles, la taxe peut être majorée selon la nature et le degré de
 pollution des eaux à évacuer. Les modalités détaillées de cette majoration sont fixées par voie réglementaire.
+Source SILGENEVE PUBLIC, 14
+
+rsGE L 2 05: Loi sur les eaux (LEaux-GE)
 
 Section 3(35)
 
 Financement du réseau secondaire
-Source SILGENEVE PUBLIC, 14
-
-rsGE L 2 05: Loi sur les eaux (LEaux-GE)
 
 Sous-section 1(35)
 
@@ -924,7 +926,7 @@ Art. 89(35) Perception de la taxe de raccordement
 existante, y compris toute voirie publique, lors de son raccordement au réseau secondaire.
 2 La taxe unique de raccordement est fixée par décision du département lors de la délivrance de l’autorisation
 de construire ou lors du raccordement d’une construction existante au réseau secondaire. Elle est perçue
-directement par le fonds intercommunal d’assainissement.(44)
+directement par le fonds intercommunal d’assainissement.(45)
 3 En cas de changement des conditions ayant prévalu au moment du calcul initial de la taxe, une taxe
 complémentaire est perçue proportionnellement à l’augmentation des surfaces et/ou des unités de
 raccordement et/ou du débit maximal rejeté.
@@ -942,7 +944,7 @@ plancher.
 3 Pour les autres bâtiments sans eaux usées issues d’activités industrielles, le montant maximum de la taxe est
 de 125 francs par unité de raccordement.
 4 Pour les eaux usées issues d’activités industrielles, la taxe est fixée en fonction du débit maximal rejeté à
-raison d’un maximum de 10 000 francs par m 3/h.
+raison d’un maximum de 10 000 francs par m3/h.
 5 Les modalités détaillées du calcul de la taxe sont fixées par voie réglementaire.
 Art. 92(35) Calcul de la composante eaux pluviales
 1 Pour les eaux pluviales, le montant de la taxe est fixé en fonction de la surface imperméabilisée raccordée à
@@ -958,8 +960,8 @@ Art. 93(35) Perception de la taxe d’utilisation
 1 La taxe annuelle d’utilisation est exigible pour toute construction nouvelle ou existante, y compris toute voirie
 publique, dès qu’elle est raccordée au réseau public d’évacuation des eaux.
 2 La taxe d’utilisation du réseau est perçue par les services et entreprises de distribution d’eau au nom et pour
-le compte du fonds intercommunal d’assainissement, auquel elle est versée.(44)
-3 Pour les voiries publiques, la taxe est perçue par le fonds intercommunal d’assainissement.(44)
+le compte du fonds intercommunal d’assainissement, auquel elle est versée.(45)
+3 Pour les voiries publiques, la taxe est perçue par le fonds intercommunal d’assainissement. (45)
 Art. 94(35) Calcul de la taxe d’utilisation
 1 La taxe annuelle d’utilisation, perçue auprès des propriétaires d’immeubles, est fixée en fonction de la
 consommation d’eau potable fournie au m 3 par les services et entreprises de distribution d’eau. Elle est calculée
@@ -971,16 +973,12 @@ potable
 0 à 100
 100 à 500
 500 à 5 000
-5 000 à 20 000
-> 20 000
 
 Taxe annuelle
 [fr./an]
 128
 128
 756
-6 111
-21 411
 
 Prix au m3
 supplémentaire
@@ -988,11 +986,17 @@ supplémentaire
 –
 1,57
 1,19
-1,02
-0,90
 Source SILGENEVE PUBLIC, 15
 
 rsGE L 2 05: Loi sur les eaux (LEaux-GE)
+5 000 à 20 000
+> 20 000
+
+6 111
+21 411
+
+1,02
+0,90
 
 2 Pour les voiries publiques, la taxe annuelle d’utilisation perçue auprès des communes et du canton, est fixée
 
@@ -1055,11 +1059,11 @@ Les diverses mesures qui peuvent être ordonnées par l’autorité compétente 
 a) l’exécution de travaux;
 b) la suspension des travaux;
 c) un mode particulier d’utilisation ou l’interdiction d’utiliser une installation ou une chose;
-d) la remise en état, la réparation et la modification d’une installation ou d’une chose;
-e) la suppression et la démolition d’une installation ou d’une chose.
 Source SILGENEVE PUBLIC, 16
 
 rsGE L 2 05: Loi sur les eaux (LEaux-GE)
+d) la remise en état, la réparation et la modification d’une installation ou d’une chose;
+e) la suppression et la démolition d’une installation ou d’une chose.
 Art. 116 Communes
 Seul le Conseil d’Etat peut ordonner des mesures administratives aux communes.
 Art. 117 Procédure
@@ -1116,13 +1120,14 @@ g) modifier, sans autorisation préalable, la topographie des cours d’eau ou d
 atteinte à l’habitat de leur faune et de leur flore, notamment en pratiquant des barrages, des dérivations
 d’eau, des rigoles ou des excavations, en asséchant ou en créant des bras secondaires, ou en diminuant
 leur débit.
+Source SILGENEVE PUBLIC, 17
+
+rsGE L 2 05: Loi sur les eaux (LEaux-GE)
 
 Chapitre II
 
 Sanctions
-Source SILGENEVE PUBLIC, 17
 
-rsGE L 2 05: Loi sur les eaux (LEaux-GE)
 Art. 122 Amendes
 1 Est passible d’une amende administrative de 100 francs à 60 000 francs tout contrevenant :(10)
 a) à la présente loi;
@@ -1165,27 +1170,26 @@ administratifs, aux frais des travaux d’office ou exécutés directement par l
 contributions des particuliers sont assimilés à des jugements exécutoires au sens de l’article 80 de la loi fédérale
 sur la poursuite pour dettes et la faillite, du 11 avril 1889.
 2 (31)
-3 Le recouvrement est poursuivi à la requête du conseiller d’Etat chargé du département (33), pour les créances
+3 Le recouvrement est poursuivi à la requête de la conseillère ou du conseiller d’Etat chargé du département,
 
-de l’Etat, et à la requête du maire pour les communes, conformément aux dispositions de la loi fédérale sur la
-poursuite pour dettes et la faillite, du 11 avril 1889.
+pour les créances de l’Etat, et à la requête du conseil administratif pour les communes, conformément aux
+dispositions de la loi fédérale sur la poursuite pour dettes et la faillite, du 11 avril 1889. (42)
 4 Les poursuites sont exercées dans le canton, quel que soit le domicile du débiteur.
 Art. 129 Hypothèque légale
 1 Le paiement des amendes, des émoluments administratifs, des frais des travaux d’office ou exécutés
 directement par l’autorité compétente, des participations aux travaux et des contributions des particuliers est
 garanti par une hypothèque légale (art. 836 du code civil).
 2 L’hypothèque légale prend naissance dès son inscription au registre foncier. Elle est en premier rang, en
-concours avec les autres hypothèques légales de droit public et prime tout autre gage immobilier. (35)
-3 Les intérêts, les frais de réalisation et autres légitimes accessoires de la créance sont garantis au même rang
-que le capital.
-4 Si les créances visées à l’alinéa 1 intéressent plusieurs immeubles, chacun d’eux n’est grevé par l’hypothèque
-que pour la part qui le concerne.
+concours avec les autres hypothèques légales de droit public et prime tout autre gage immobilier.(35)
 Source SILGENEVE PUBLIC, 18
 
 rsGE L 2 05: Loi sur les eaux (LEaux-GE)
-5 L’hypothèque
+3 Les intérêts, les frais de réalisation et autres légitimes accessoires de la créance sont garantis au même rang
 
-est inscrite au registre foncier à titre déclaratif sur la seule réquisition du département (33),
+que le capital.
+4 Si les créances visées à l’alinéa 1 intéressent plusieurs immeubles, chacun d’eux n’est grevé par l’hypothèque
+que pour la part qui le concerne.
+5 L’hypothèque est inscrite au registre foncier à titre déclaratif sur la seule réquisition du département (33),
 accompagnée de la décision ou du bordereau de l’autorité compétente dûment visé par le conseiller d’Etat
 chargé du département(33).
 6 Pour les participations aux travaux, l’inscription d’une hypothèque légale peut être requise dès l’approbation
@@ -1202,7 +1206,7 @@ Recours au Tribunal administratif de première instance(30)
 Art. 130(27) Recours
 A l'exception des cas où la loi prévoit une procédure d'opposition, toute décision ou sanction prise par le
 département(33) ou une commune en application de la présente loi ou de ses règlements d'exécution peut faire
-l'objet d'un recours au Tribunal administratif de première instance(30), dans sa composition prévue par l'article
+l'objet d'un recours au Tribunal administratif de première instance (30), dans sa composition prévue par l'article
 143 de la loi sur les constructions et les installations diverses, du 14 avril 1988.
 [Art. 131, 132](2)
 Art. 133(18)
@@ -1236,15 +1240,16 @@ Art. 152 Taxe provisoire
 Les immeubles qui ont été soumis au paiement des taxes prévues par le règlement du 18 novembre 1958
 autorisant le département des travaux publics à percevoir une taxe provisoire d’épuration des eaux restent
 soumis à ce même règlement et sont, par conséquent, exonérés du paiement de la contribution d’épuration.
-Art. 153 Parts communales
+Art. 153
+
+Parts communales
+Source SILGENEVE PUBLIC, 19
+
+rsGE L 2 05: Loi sur les eaux (LEaux-GE)
 La part de la taxe provisoire d’épuration attribuée aux communes par le règlement du 18 novembre 1958 reste
 à leur disposition pour l’exécution des obligations leur incombant en application du titre IV.
 Art. 154 Autorisations et concessions
 Toutes les autorisations et concessions accordées antérieurement à la présente loi restent en vigueur.
-Source SILGENEVE PUBLIC, 19
-
-rsGE L 2 05: Loi sur les eaux (LEaux-GE)
-
 Art. 154A(21) Constructions en zones de danger dû aux crues
 Pour les constructions et installations existantes dûment autorisées, situées en zones de danger élevé ou
 moyen au sens de l’article 14 de la présente loi et présentant un déficit flagrant de protection, le département (33)
@@ -1297,15 +1302,15 @@ Les restrictions du droit de propriété résultant de l’application de la pr�
 mention au registre foncier.
 Art. 157 Clause abrogatoire
 Sont abrogés :
+Source SILGENEVE PUBLIC, 20
+
+rsGE L 2 05: Loi sur les eaux (LEaux-GE)
 a) les articles 25, 45 à 58 et 129 à 180 de la loi générale sur les routes, la voirie et les cours d’eau, du 15 juin
 1895;
 b) la loi d’application, du 5 octobre 1918, de la loi fédérale sur les forces hydrauliques;
 c) la loi décrétant du domaine public les cours d’eau souterrains et nappes d’eau souterraines, du 13
 septembre 1939;
 d) les articles 78 et 79 de la loi d’application du code civil, du 3 mai 1911;
-Source SILGENEVE PUBLIC, 20
-
-rsGE L 2 05: Loi sur les eaux (LEaux-GE)
 e) la loi pour l'entretien des cours d'eau, du 26 novembre 1949.(21)
 RSG
 
@@ -1360,12 +1365,6 @@ a. : 107, 108, 109, 110, 111, 112, 113,
 titre IVA (107, 108, 109, 110, 111, 112,
 113)
 18. n.t. : 130, 137; a. : 133, 136
-19. n. : chap. IV du titre IV;
-n.t. : 3, 31/1, titre IV, chap. I du titre IV,
-53, 54, 55, 56, chap. II du titre IV, 57, 58,
-59, 60, 61, 62, 63, chap. III du titre IV, 64,
-65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75,
-76, 77, 78, 84;
 
 Date
 d'adoption
@@ -1430,14 +1429,17 @@ vigueur
 21.06.1997
 
 11.06.1999
-23.03.2001
 
 01.01.2000
-19.05.2001
-
 Source SILGENEVE PUBLIC, 21
 
 rsGE L 2 05: Loi sur les eaux (LEaux-GE)
+19. n. : chap. IV du titre IV;
+n.t. : 3, 31/1, titre IV, chap. I du titre IV,
+53, 54, 55, 56, chap. II du titre IV, 57, 58,
+59, 60, 61, 62, 63, chap. III du titre IV, 64,
+65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75,
+76, 77, 78, 84;
 a. : 79, 80, 81, 82, 83, section 4 du
 chap. II du titre IV, 93, 94, 95, 96, 97, 98,
 99, 100, 101, 102, 103, 104, 105, 106
@@ -1492,12 +1494,10 @@ a. : rectification selon 7C/1, B 2 05
 33. n.t. : rectification selon 7C/1, B 2 05 (7/1,
 7/2, 7/4, 8/1, 9/1, 13/1, 13/5, 15/3, 15/4,
 15/6, 19/1a, 33/5, 38, 39/1, 39/3, 40, 41,
-55/1, 55/6, 56/1, 58/2, 58/3, 59/3, 64/1,
-64/3, 66/1, 66/2, 67/1 phr. 1, 67/1a,
-67/1b, 67/2, 68/1, 69/1, 71/1, 71/2, 72/2,
-73, 75/1, 75/2, 75/3, 76/1, 76/2, 90/1,
-91/9, 95/5, 121A/1, 126/1, 128/3, 129/5,
-130, 154A)
+
+23.03.2001
+
+19.05.2001
 
 04.10.2001
 
@@ -1546,6 +1546,12 @@ a. : rectification selon 7C/1, B 2 05
 Source SILGENEVE PUBLIC, 22
 
 rsGE L 2 05: Loi sur les eaux (LEaux-GE)
+55/1, 55/6, 56/1, 58/2, 58/3, 59/3, 64/1,
+64/3, 66/1, 66/2, 67/1 phr. 1, 67/1a,
+67/1b, 67/2, 68/1, 69/1, 71/1, 71/2, 72/2,
+73, 75/1, 75/2, 75/3, 76/1, 76/2, 90/1,
+91/9, 95/5, 121A/1, 126/1, 128/3, 129/5,
+130, 154A)
 34. n.t. : 46, 47/a; a. : 48
 35. n. : chap. I du titre IV, chap. II du titre IV,
 chap. IIA du titre V, 63A, 63B, 63C,
@@ -1575,11 +1581,12 @@ chap. V du titre V
 n.t. : 15/4
 41. n.t. : rectification selon 7C/1, B 2 05
 (15/3 phr. 1, 15/7)
-42. n.t. : 15/4;
+42. n.t. : 128/3
+43. n.t. : 15/4;
 a. : 15/5 (d. : 15/6-8 >> 15/5-7)
-43. n. : (d. : 1/1e-f >> 1/1f-g) 1/1e, 27A;
+44. n. : (d. : 1/1e-f >> 1/1f-g) 1/1e, 27A;
 n.t. : titre III
-44. n.t. : 89/2, 93/2, 93/3
+45. n.t. : 89/2, 93/2, 93/3
 
 04.10.2013
 29.11.2013
@@ -1607,8 +1614,10 @@ n.t. : titre III
 
 04.09.2018
 
+03.03.2023
 01.09.2023
 
+01.06.2025
 04.11.2023
 
 30.08.2024
