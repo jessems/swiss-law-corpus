@@ -4,8 +4,8 @@ sr: "431.112.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/42"
 title: "Ordinanza del 19 dicembre 2008 sul censimento federale della popolazione (Ordinanza sul censimento)"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/42/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2009-42-20220101-it-xml-5.xml"
+version: "2025-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/42/20250601/it/xml/fedlex-data-admin-ch-eli-cc-2009-42-20250601-it-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza <br>sul censimento federale della popolazione
 
 (Ordinanza sul censimento)
 
-del 19 dicembre 2008 (Stato 1° gennaio 2022)
+del 19 dicembre 2008 (Stato 1° giugno 2025)
 
 Il Consiglio federale svizzero,
 
@@ -107,7 +107,7 @@ Le statistiche strutturali forniscono informazioni supplementari relativamente a
 - g. religioni;
 - h. mobilità e trasporti.
 
-<sup>2</sup> Esse sono elaborate in base alle rilevazioni basate sui registri e alla rilevazione strutturale.
+<sup>2</sup> Esse sono elaborate in base alle rilevazioni basate sui registri e all’indagine strutturale.[^4]
 
 ###### Art. 7 Statistiche tematiche
 
@@ -127,7 +127,7 @@ Le statistiche tematiche forniscono informazioni di approfondimento relativament
 
 <sup>1</sup> Le statistiche omnibus forniscono informazioni supplementari su problematiche di attualità in materia di società, politica, economia e scienza.
 
-<sup>2</sup> Esse sono elaborate in base alle rilevazioni basate sui registri e alle rilevazioni omnibus.
+<sup>2</sup> Esse sono elaborate in base alle rilevazioni basate sui registri e all’indagine strutturale.[^5]
 
 # Sezione 3: Rilevazioni
 
@@ -151,40 +151,40 @@ Il quadro degli universi di base e delle caratteristiche da rilevare (programma 
 
 <sup>2</sup> Le caratteristiche chiave armonizzate sono le caratteristiche rilevate in tutte le rilevazioni. Esse servono a delimitare e identificare gruppi di popolazione in modo unitario.
 
-<sup>3</sup> Quale identificatore personale è utilizzato il numero AVS[^4]. Esso permette di identificare inequivocabilmente le persone in raccolte di dati differenti.
+<sup>3</sup> Quale identificatore personale è utilizzato il numero AVS[^6]. Esso permette di identificare inequivocabilmente le persone in raccolte di dati differenti.
 
 <sup>4</sup>
 
-L’identificatore federale dell’edificio e l’identificatore federale dell’abitazione di cui all’articolo 6 lettere c e d LArRa[^5] consentono di:
+L’identificatore federale dell’edificio e l’identificatore federale dell’abitazione di cui all’articolo 6 lettere c e d LArRa[^7] consentono di:
 
 - a. identificare gli edifici, le abitazioni e le economie domestiche in Svizzera;
 - b. attribuire le persone e le economie domestiche agli edifici e alle abitazioni che esse occupano.
 
-###### Art. 11 Rilevazione strutturale
+###### Art. 11 Indagine strutturale[^8]
 
-<sup>1</sup> La rilevazione strutturale è realizzata mediante indagine scritta in forma cartacea o elettronica.
+<sup>1</sup> L’indagine strutturale è realizzata mediante indagine scritta in forma cartacea o elettronica.[^9]
 
 <sup>2</sup> Sono utilizzati un questionario per le persone e un questionario per le economie domestiche.
 
 <sup>3</sup> Le persone sono interrogate al loro domicilio principale.
 
-<sup>4</sup> L’oggetto e le modalità di esecuzione della rilevazione sono disciplinati nell’allegato dell’ordinanza del 30 giugno 1993[^6] sulle rilevazioni statistiche.
+<sup>4</sup> L’oggetto e le modalità di esecuzione dell’indagine sono disciplinati nell’allegato 1 dell’ordinanza del 30 aprile 2025[^10] sulla statistica federale.[^11]
 
 ###### Art. 12 Rilevazioni tematiche
 
 <sup>1</sup> Le rilevazioni tematiche sono realizzate mediante intervista telefonica assistita da computer. Essa può essere completata con un’intervista personale assistita da computer oppure con un’indagine scritta in forma cartacea o elettronica.
 
-<sup>2</sup> L’oggetto e le modalità di esecuzione di ciascuna rilevazione sono disciplinati nell’allegato dell’ordinanza del 30 giugno 1993[^7] sulle rilevazioni statistiche.
+<sup>2</sup> L’oggetto e le modalità di esecuzione di ciascuna indagine sono disciplinati nell’allegato 1 dell’ordinanza del 30 aprile 2025[^12] sulla statistica federale.[^13]
 
-###### Art. 13 Rilevazioni omnibus
+###### Art. 13 Indagini omnibus[^14]
 
-<sup>1</sup> Le rilevazioni omnibus sono realizzate mediante intervista telefonica assistita da computer. Essa può essere completata con un’indagine scritta in forma cartacea o elettronica.
+<sup>1</sup> Le indagini omnibus sono realizzate mediante intervista telefonica assistita da computer. Possono essere completate con un’indagine scritta in forma cartacea o elettronica.[^15]
 
-<sup>2</sup> I temi delle rilevazioni omnibus sono stabiliti dall’UST. Se unità amministrative della Confederazione richiedono l’introduzione di temi o domande supplementari l’UST ne tiene conto nella misura in cui gli siano stati accordati i mezzi finanziari corrispondenti nel quadro del preventivo per il censimento.
+<sup>2</sup> I temi delle indagini omnibus sono stabiliti dall’UST. Se unità amministrative della Confederazione richiedono l’introduzione di temi o domande supplementari l’UST ne tiene conto nella misura in cui gli siano stati accordati i mezzi finanziari corrispondenti nel quadro del preventivo per il censimento.[^16]
 
 <sup>3</sup> Istituti scientifici e di ricerca possono definire temi o domande supplementari in collaborazione con l’UST o altre unità amministrative della Confederazione, a condizione di assumersi i relativi costi.
 
-<sup>4</sup> L’oggetto e le modalità di esecuzione di ogni rilevazione sono disciplinati nell’allegato dell’ordinanza del 30 giugno 1993[^8] sulle rilevazioni statistiche.
+<sup>4</sup> L’oggetto e le modalità di esecuzione di ciascuna indagine sono disciplinati nell’allegato 2 dell’ordinanza del 30 aprile 2025[^17] sulla statistica federale.[^18]
 
 ###### Art. 14 Rilevazioni di controllo
 
@@ -194,9 +194,9 @@ L’identificatore federale dell’edificio e l’identificatore federale dell�
 
 ###### Art. 15 Obbligo d’informare
 
-<sup>1</sup> L’obbligo d’informare nelle singole rilevazioni è stabilito nell’allegato dell’ordinanza del 30 giugno 1993[^9] sulle rilevazioni statistiche.
+<sup>1</sup> L’obbligo d’informare nelle singole indagini è stabilito nell’allegato 2 dell’ordinanza del 30 parile 2025[^19] sulla statistica federale.[^20]
 
-<sup>2</sup> Sono esonerate dall’obbligo d’informare le persone in possesso di una carta di legittimazione del Dipartimento federale degli affari esteri a cui sono accordati privilegi, immunità e facilitazioni ai sensi dell’articolo 2 capoverso 2 della legge del 22 giugno 2007[^10] sullo Stato ospite.
+<sup>2</sup> Sono esonerate dall’obbligo d’informare le persone in possesso di una carta di legittimazione del Dipartimento federale degli affari esteri a cui sono accordati privilegi, immunità e facilitazioni ai sensi dell’articolo 2 capoverso 2 della legge del 22 giugno 2007[^21] sullo Stato ospite.
 
 <sup>3</sup> Nelle rilevazioni di controllo vige l’obbligo d’informare. Se le rilevazioni di controllo sono combinate con un’altra rilevazione statistica dell’UST, sono applicate le disposizioni relative all’obbligo d’informare di quest’altra rilevazione.
 
@@ -218,15 +218,26 @@ L’identificatore federale dell’edificio e l’identificatore federale dell�
 
 <sup>3</sup> Le indagini elettroniche vanno realizzate in forma codificata e protetta.
 
+###### Art. 17a[^22] Presa a carico delle tasse postali
+
+<sup>1</sup>
+
+L’UST si assume le tasse postali per i seguenti invii concernenti i censimenti federali:
+
+- a. invii fino a 20 kg nel traffico tra autorità e servizi federali, cantonali e comunali;
+- b. invii fino a 5 kg nel traffico tra autorità, servizi comunali e tra le commissioni e gli incaricati del censimento, da essi designati.
+
+<sup>2</sup> I Cantoni e i Comuni possono fatturare all’UST le tasse postali sostenute per i censimenti federali.
+
 ###### Art. 18 Elaborazione delle rilevazioni e pubblicazione dei risultati
 
 <sup>1</sup> Le rilevazioni basate sui registri sono elaborate annualmente. I primi risultati sono pubblicati entro il 31 agosto dell’anno successivo.
 
-<sup>2</sup> La rilevazione strutturale è elaborata annualmente. I primi risultati sono pubblicati entro 12 mesi dal giorno di riferimento.
+<sup>2</sup> L’indagine strutturale è elaborata annualmente. I primi risultati sono pubblicati entro 12 mesi dal giorno di riferimento.[^23]
 
 <sup>3</sup> Le rilevazioni tematiche sono elaborate annualmente. I primi risultati sono pubblicati entro 12 mesi dal termine della rilevazione.
 
-<sup>4</sup> I primi risultati della rilevazione omnibus sono pubblicati entro sei mesi dal termine della rilevazione.
+<sup>4</sup> I primi risultati dell’indagine omnibus sono pubblicati entro sei mesi dal termine della rilevazione.[^24]
 
 ###### Art. 19 Cifre sulla popolazione residente
 
@@ -246,23 +257,23 @@ L’UST pubblica le seguenti cifre sulla popolazione residente:
 
 <sup>2</sup> L’UST sostiene i Cantoni dal profilo tecnico. A tal fine invita i servizi designati dai Cantoni almeno una volta all’anno.
 
-###### Art. 21 Ampliamento della rilevazione strutturale
+###### Art. 21 Ampliamento dell’indagine strutturale[^25]
 
-<sup>1</sup> I Cantoni possono richiedere all’UST un ampliamento della rilevazione strutturale per l’insieme o parti del loro territorio. L’ampliamento non può superare il raddoppiamento del campione.
+<sup>1</sup> I Cantoni possono richiedere all’UST un ampliamento dell’indagine strutturale per l’insieme o parti del loro territorio. L’ampliamento non può superare il raddoppiamento del campione.[^26]
 
 <sup>2</sup> La richiesta va inoltrata almeno un anno prima del giorno di riferimento (31 dicembre).
 
 ###### Art. 22 Ampliamento delle rilevazioni tematiche
 
-<sup>1</sup> L’ampliamento è disciplinato nell’allegato dell’ordinanza del 30 giugno 1993[^11] sulle rilevazioni statistiche per ciascuna rilevazione tematica.
+<sup>1</sup> L’ampliamento è disciplinato nell’allegato 1 dell’ordinanza del 30 aprile 2025[^27] sulla statistica federale per ciascuna indagine tematica.[^28]
 
-<sup>2</sup> Per principio, le rilevazioni tematiche sono ampliate in modo uniforme sull’intero territorio cantonale. Le deroghe sono stabilite nell’allegato dell’ordinanza 30 giugno 1993 sulle rilevazioni statistiche.
+<sup>2</sup> Per principio, le rilevazioni tematiche sono ampliate in modo uniforme sull’intero territorio cantonale. Le deroghe sono stabilite nell’allegato 2 dell’ordinanza sulla statistica federale.[^29]
 
 <sup>3</sup> L’ampliamento va richiesto all’UST almeno nove mesi prima dell’inizio della rilevazione.
 
-###### Art. 23 Ampliamento della rilevazione omnibus
+###### Art. 23[^30] Ampliamento dell’indagine omnibus
 
-La rilevazione omnibus non può essere ampliata.
+L’indagine omnibus non può essere ampliata.
 
 ###### Art. 24 Costi dell’ampliamento
 
@@ -276,7 +287,7 @@ La rilevazione omnibus non può essere ampliata.
 
 <sup>1</sup> Le persone incaricate di compiti nell’ambito delle rilevazioni statistiche sottostanno al segreto d’ufficio e devono mantenere il segreto nei confronti di terzi su tutte le informazioni ottenute durante la rilevazione e sui dati contenuti nei documenti di rilevazione e nei supporti di dati concernenti singole persone.
 
-<sup>2</sup> L’obbligo di mantenere il segreto ai sensi dell’articolo 14 capoverso 2 della legge del 9 ottobre 1992[^12] sulla statistica federale vale anche nei confronti di altre autorità.
+<sup>2</sup> L’obbligo di mantenere il segreto ai sensi dell’articolo 14 capoverso 2 della legge del 9 ottobre 1992[^31] sulla statistica federale vale anche nei confronti di altre autorità.
 
 <sup>3</sup> La violazione dell’obbligo di mantenere il segreto è punibile anche dopo la conclusione del rapporto di servizio o del rapporto di mandato.
 
@@ -296,7 +307,7 @@ La rilevazione omnibus non può essere ampliata.
 
 <sup>5</sup> L’identificatore personale è pseudonimizzato.
 
-<sup>6</sup> È fatto salvo l’articolo 16 capoverso 3 LArRa[^13].
+<sup>6</sup> È fatto salvo l’articolo 16 capoverso 3 LArRa[^32].
 
 ###### Art. 27 Distruzione dei documenti di rilevazione e dei supporti di dati
 
@@ -306,7 +317,7 @@ L’organo di rilevazione distrugge i documenti di rilevazione e i supporti di d
 
 ###### Art. 28 Diritto previgente: abrogazione
 
-L’ordinanza del 13 gennaio 1999[^14] sul censimento federale della popolazione del 2000 è abrogata.
+L’ordinanza del 13 gennaio 1999[^33] sul censimento federale della popolazione del 2000 è abrogata.
 
 ###### Art. 29 Modifica del diritto vigente
 
@@ -324,7 +335,7 @@ Il diritto vigente è modificato conformemente all’allegato.
 
 <sup>1</sup> Se i registri degli abitanti non sono in grado di attribuire l’identificatore federale dell’abitazione a tutte le persone del loro territorio entro il 31 dicembre 2010, procedono alla formazione delle economie domestiche mediante l’attribuzione di un numero dell’economia domestica.
 
-<sup>2</sup> L’attribuzione del numero dell’economia domestica è disciplinata dal Catalogo ufficiale delle caratteristiche di cui all’articolo 4 capoverso 4 LArRa[^15].
+<sup>2</sup> L’attribuzione del numero dell’economia domestica è disciplinata dal Catalogo ufficiale delle caratteristiche di cui all’articolo 4 capoverso 4 LArRa[^34].
 
 <sup>3</sup> Il numero dell’economia domestica va inviato all’UST trimestralmente assieme agli altri dati a partire dal 31 dicembre 2010, fino a quando il registro degli abitanti non ha attribuito l’identificatore federale dell’abitazione a tutte le persone del proprio territorio.
 
@@ -340,21 +351,40 @@ Allegato
 
 Le ordinanze qui appresso sono modificate come segue:
 
-…[^16]
+…[^35]
 
 [^1]: RS 431.112
 [^2]: RS 431.02
 [^3]: RS 431.021
-[^4]: Nuova espr. giusta l’all. n. II 15 dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 800).
-[^5]: RS 431.02
-[^6]: RS 431.012.1
-[^7]: RS 431.012.1
-[^8]: RS 431.012.1
-[^9]: RS 431.012.1
-[^10]: RS 192.12
-[^11]: RS 431.012.1
-[^12]: RS 431.01
-[^13]: RS 431.02
-[^14]: [RU 1999 921, 2003 3687 all. n. II 3, 2006 1945 all. n. 3 n. 9]
-[^15]: RS 431.02.Il Catalogo ufficiale delle caratteristiche può essere consultato sul sito Internet dell’UST: www.bfs.admin.ch/bfs/portal/it/index/news/00/00/publikationen.html, oppure richiesto presso l’Ufficio federale di statistica, Espace de l’Europe 10, 2010 Neuchâtel.
-[^16]: Le mod. possono essere consultate alla RU 2009 241.
+[^4]: Nuovo testo giusta l’all. 3 n. 6 dell’O del 30 apr. 2025 sulla statistica federale, in vigore dal 1° giu. 2025 (RU 2025 318).
+[^5]: Nuovo testo giusta l’all. 3 n. 6 dell’O del 30 apr. 2025 sulla statistica federale, in vigore dal 1° giu. 2025 (RU 2025 318).
+[^6]: Nuova espr. giusta l’all. n. II 15 dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 800).
+[^7]: RS 431.02
+[^8]: Nuovo testo giusta l’all. 3 n. 6 dell’O del 30 apr. 2025 sulla statistica federale, in vigore dal 1° giu. 2025 (RU 2025 318).
+[^9]: Nuovo testo giusta l’all. 3 n. 6 dell’O del 30 apr. 2025 sulla statistica federale, in vigore dal 1° giu. 2025 (RU 2025 318).
+[^10]: RS 431.011
+[^11]: Nuovo testo giusta l’all. 3 n. 6 dell’O del 30 apr. 2025 sulla statistica federale, in vigore dal 1° giu. 2025 (RU 2025 318).
+[^12]: RS 431.011
+[^13]: Nuovo testo giusta l’all. 3 n. 6 dell’O del 30 apr. 2025 sulla statistica federale, in vigore dal 1° giu. 2025 (RU 2025 318).
+[^14]: Nuovo testo giusta l’all. 3 n. 6 dell’O del 30 apr. 2025 sulla statistica federale, in vigore dal 1° giu. 2025 (RU 2025 318).
+[^15]: Nuovo testo giusta l’all. 3 n. 6 dell’O del 30 apr. 2025 sulla statistica federale, in vigore dal 1° giu. 2025 (RU 2025 318).
+[^16]: Nuovo testo giusta l’all. 3 n. 6 dell’O del 30 apr. 2025 sulla statistica federale, in vigore dal 1° giu. 2025 (RU 2025 318).
+[^17]: RS 431.011
+[^18]: Nuovo testo giusta l’all. 3 n. 6 dell’O del 30 apr. 2025 sulla statistica federale, in vigore dal 1° giu. 2025 (RU 2025 318).
+[^19]: RS 431.011
+[^20]: Nuovo testo giusta l’all. 3 n. 6 dell’O del 30 apr. 2025 sulla statistica federale, in vigore dal 1° giu. 2025 (RU 2025 318).
+[^21]: RS 192.12
+[^22]: Introdotto dal’all. 3 n. 6 dell’O del 30 apr. 2025 sulla statistica federale, in vigore dal 1° giu. 2025 (RU 2025 318).
+[^23]: Nuovo testo giusta l’all. 3 n. 6 dell’O del 30 apr. 2025 sulla statistica federale, in vigore dal 1° giu. 2025 (RU 2025 318).
+[^24]: Nuovo testo giusta l’all. 3 n. 6 dell’O del 30 apr. 2025 sulla statistica federale, in vigore dal 1° giu. 2025 (RU 2025 318).
+[^25]: Nuovo testo giusta l’all. 3 n. 6 dell’O del 30 apr. 2025 sulla statistica federale, in vigore dal 1° giu. 2025 (RU 2025 318).
+[^26]: Nuovo testo giusta l’all. 3 n. 6 dell’O del 30 apr. 2025 sulla statistica federale, in vigore dal 1° giu. 2025 (RU 2025 318).
+[^27]: RS 431.011
+[^28]: Nuovo testo giusta l’all. 3 n. 6 dell’O del 30 apr. 2025 sulla statistica federale, in vigore dal 1° giu. 2025 (RU 2025 318).
+[^29]: Nuovo testo giusta l’all. 3 n. 6 dell’O del 30 apr. 2025 sulla statistica federale, in vigore dal 1° giu. 2025 (RU 2025 318).
+[^30]: Nuovo testo giusta l’all. 3 n. 6 dell’O del 30 apr. 2025 sulla statistica federale, in vigore dal 1° giu. 2025 (RU 2025 318).
+[^31]: RS 431.01
+[^32]: RS 431.02
+[^33]: [RU 1999 921, 2003 3687 all. cifra II n. 3, 2006 1945 all. n. 3 n. 9]
+[^34]: RS 431.02.Il Catalogo ufficiale delle caratteristiche può essere consultato sul sito Internet dell’UST: www.bfs.admin.ch/bfs/portal/it/index/news/00/00/publikationen.html , oppure richiesto presso l’Ufficio federale di statistica, Espace de l’Europe 10, 2010 Neuchâtel.
+[^35]: Le mod. possono essere consultate alla RU 2009 241.
