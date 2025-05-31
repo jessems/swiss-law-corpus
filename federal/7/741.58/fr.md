@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/783"
 title: "Ordonnance du 30 novembre 2018 sur le système d'information relatif à l'admission à la circulation (OSIAC)"
 short: "OSIAC"
 lang: "fr"
-version: "2023-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/783/20231001/fr/xml/fedlex-data-admin-ch-eli-cc-2018-783-20231001-fr-xml-5.xml"
+version: "2025-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/783/20250601/fr/xml/fedlex-data-admin-ch-eli-cc-2018-783-20250601-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance <br>sur le système d’information relatif à l’admission <br>à l
 
 (OSIAC)
 
-du 30 novembre 2018 (État le 1<sup>er</sup> octobre 2023)
+du 30 novembre 2018 (État le 1<sup>er</sup> juin 2025)
 
 Le Conseil fédéral suisse,
 
@@ -189,13 +189,13 @@ L’OFROU publie chaque année:
 
 <sup>4</sup> L’OFROU peut également mettre à la disposition du public des données anonymisées ou des données techniques.
 
-<sup>5</sup> La communication de données à des fins de statistique ou de recherche est régie par la LPD, l’ordonnance du 31 août 2022 sur la protection des données[^13], la LSF et l’ordonnance du 30 juin 1993 sur les relevés statistiques[^14].[^15]
+<sup>5</sup> La communication de données à des fins de statistique ou de recherche est régie par la LPD, l’ordonnance du 31 août 2022 relative à la loi fédérale sur la protection des données[^13], la LSF[^14] et l’ordonnance du 30 avril 2025 sur la statistique fédérale[^15].[^16]
 
 ###### Art. 19 Échange de données avec des autorités étrangères
 
 <sup>1</sup> Des données du SIAC peuvent être communiquées à des autorités étrangères pour autant qu’un traité international le prévoie.
 
-<sup>2</sup> L’échange de données avec les autorités étrangères compétentes est autorisé pour vérifier le caractère unique de la carte de conducteur selon l’art. 13*b*, al. 4, OTR 1[^16].
+<sup>2</sup> L’échange de données avec les autorités étrangères compétentes est autorisé pour vérifier le caractère unique de la carte de conducteur selon l’art. 13*b*, al. 4, OTR 1[^17].
 
 ###### Art. 20 Sécurité des données
 
@@ -278,7 +278,7 @@ Annexe 1
 ### 16 Autres données destinées à un usage précis (art. 89b LCR)
 
 - – Données relatives au blocage
-- – Données relatives au contrôle du dédouanement et de l’imposition selon la Limpauto[^17]
+- – Données relatives au contrôle du dédouanement et de l’imposition selon la Limpauto[^18]
 - – Données relatives à la perception de la redevance sur le trafic des poids lourds liée aux prestations
 - – Données relatives au rationnement des carburants, à la réquisition et à la location de véhicules pour l’armée, la protection civile et l’approvisionnement économique du pays
 
@@ -534,16 +534,16 @@ I
 
 Sont abrogées:
 
-- 1. l’ordonnance du 23 août 2000 sur le registre des autorisations de conduire[^18];
-- 2. l’ordonnance du 18 octobre 2000 sur le registre ADMAS[^19];
-- 3. l’ordonnance du 3 septembre 2003 sur le registre MOFIS[^20];
-- 4. l’ordonnance du 29 mars 2006 sur le registre des cartes de tachygraphe[^21].
+- 1. l’ordonnance du 23 août 2000 sur le registre des autorisations de conduire[^19];
+- 2. l’ordonnance du 18 octobre 2000 sur le registre ADMAS[^20];
+- 3. l’ordonnance du 3 septembre 2003 sur le registre MOFIS[^21];
+- 4. l’ordonnance du 29 mars 2006 sur le registre des cartes de tachygraphe[^22].
 
 II
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-…[^22]
+…[^23]
 
 [^1]: RS 741.01
 [^2]: RS 235.1
@@ -558,12 +558,13 @@ Les actes mentionnés ci-après sont modifiés comme suit:
 [^11]: RS 741.41
 [^12]: RS 741.51
 [^13]: RS 235.11
-[^14]: RS 431.012.1
-[^15]: Nouvelle teneur selon l’annexe 2 ch. II 79 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
-[^16]: RS 822.221
-[^17]: RS 641.51
-[^18]: [RO 2000 2300; 2002 3316; 2003 3375; 2004 5071; 2006 1685; 2007 105; 2010 1653; 2011 3903]
-[^19]: [RO 2000 2800; 2002 3320; 2004 2871, 5073, 2007 107, 5043; 2010 1655]
-[^20]: [RO 2003 3376; 2007 109; 2008 4943 ch. I 18; 2010 1657]
-[^21]: [RO 2006 1703; 2011 3911]
-[^22]: Les mod. peuvent être consultées au RO 2018 4997.
+[^14]: RS 431.01
+[^15]: RS 431.011
+[^16]: Nouvelle teneur selon l’annexe 3 ch. 11 de l’O du 30 avr. 2025 sur la statistique fédérale, en vigueur depuis le 1er juin 2025 (RO 2025 318).
+[^17]: RS 822.221
+[^18]: RS 641.51
+[^19]: [RO 2000 2300; 2002 3316; 2003 3375; 2004 5071; 2006 1685; 2007 105; 2010 1653; 2011 3903]
+[^20]: [RO 2000 2800; 2002 3320; 2004 2871, 5073, 2007 107, 5043; 2010 1655]
+[^21]: [RO 2003 3376; 2007 109; 2008 4943 ch. I 18; 2010 1657]
+[^22]: [RO 2006 1703; 2011 3911]
+[^23]: Les mod. peuvent être consultées au RO 2018 4997.
