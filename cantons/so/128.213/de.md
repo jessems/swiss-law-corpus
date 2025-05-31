@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "128.213"
 title: "Juristische Prüfungsverordnung"
 lang: "de"
-version: "2011-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/128.213/versions/3619/show_as_json"
+version: "2025-06-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/128.213/versions/5544/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15865"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Juristische Prüfungsverordnung
 
 (JPV)
 
-Vom 04.07.2000 (Stand 01.01.2011)
+Vom 04.07.2000 (Stand 01.06.2025)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -76,7 +76,7 @@ beschliesst:
 
 <sup>2</sup> Die mündliche Anwaltsprüfung und die mündliche Notariatsprüfung nach § 19 Absatz 3 dieser Verordnung sind innert vier Jahren seit Beendigung des Rechtspraktikums abzulegen, die mündliche Notariatsprüfung nach § 18 Absatz 3 dieser Verordnung und die mündliche Gerichtsschreiberprüfung innert drei Jahren seit Zulassung zur Prüfung. Wer sich nicht rechtzeitig zur Prüfung stellt, ist ausgeschlossen.\*
 
-<sup>3</sup> Das Departement kann die Fristen nach Absatz 2 aus wichtigen Gründen erstrecken; das Gesuch ist vor Ablauf der Frist zu stellen.
+<sup>3</sup> Das Departement kann die Fristen nach Absatz 2 aus wichtigen Gründen erstrecken, wobei diese Fristen insgesamt nicht um mehr als die Hälfte erstreckt werden dürfen.\*
 
 # 3. Das Rechtspraktikum
 
@@ -145,7 +145,7 @@ beschliesst:
 
 <sup>2</sup> Die mündliche Prüfung ist bestanden, wenn in jedem Fach mindestens das Prädikat "genügend" erteilt werden kann. Sie kann als Ganzes ein Mal wiederholt werden.
 
-<sup>3</sup> Der Rücktritt nach begonnener Prüfung ohne zwingende Gründe wird dem Nichtbestehen gleichgestellt. Die Juristische Prüfungskommission trifft den Entscheid.
+<sup>3</sup> Das Fernbleiben nach Erhalt der Einladung zur Prüfung, der Nichtbeginn der Prüfung oder der Abbruch der begonnenen Prüfung ohne zwingende Gründe werden dem Nichtbestehen gleichgestellt. Zwingende Gründe stellen namentlich eine Krankheit oder ein Unfall von einer gewissen Schwere sowie der Todesfall einer nahestehenden Person dar. Sie müssen unverzüglich gemeldet und durch ein ärztliches Zeugnis, das die Prüfungsunfähigkeit ausdrücklich bestätigt, oder andere sachdienliche Unterlagen belegt werden. Die Juristische Prüfungskommission trifft den Entscheid. Sie kann weitere Unterlagen oder Angaben, insbesondere eine einlässliche ärztliche Begründung, verlangen. § 6 Absatz 2 ist sinngemäss anwendbar.\*
 
 ###### § 14 Verwendung unerlaubter Hilfsmittel
 
@@ -264,6 +264,12 @@ beschliesst:
 
 <sup>2</sup> § 4<sup>bis</sup> und § 5 Absatz 1 sind auf alle Personen anwendbar, die am 1. Mai 2009 noch nicht rechtskräftig zur Prüfung zugelassen sind.
 
+###### § 23<sup>quater</sup>\* Übergangsbestimmung zu den Änderungen vom 25. März 2025
+
+<sup>1</sup> Die geänderten Bestimmungen sind sofort anwendbar. Absatz 2 bleibt vorbehalten.
+
+<sup>2</sup> Eine Prüfungsfrist, die nicht letztmalig erstreckt und bei Inkrafttreten der geänderten Bestimmungen noch nicht abgelaufen ist, kann aus wichtigen Gründen noch einmal längstens bis Ende 2025 erstreckt werden, auch wenn dadurch die nach § 5 Absatz 3 maximal zulässige Dauer überschritten wird.
+
 ###### § 24 Aufhebung bisherigen Rechts
 
 <sup>1</sup> Es sind, unter Vorbehalt von § 22, aufgehoben:
@@ -311,6 +317,9 @@ GS 95, 178
 | 24.02.2009 | 01.05.2009 | § 6 Abs. 2 | geändert | - |
 | 24.02.2009 | 01.05.2009 | § 23<sup>ter</sup> | eingefügt | - |
 | 28.09.2010 | 01.01.2011 | § 1 Abs. 4 | geändert | - |
+| 25.03.2025 | 01.06.2025 | § 5 Abs. 3 | geändert | GS 2025, 9 |
+| 25.03.2025 | 01.06.2025 | § 13 Abs. 3 | geändert | GS 2025, 9 |
+| 25.03.2025 | 01.06.2025 | § 23<sup>quater</sup> | eingefügt | GS 2025, 9 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -327,6 +336,7 @@ GS 95, 178
 | § 4<sup>bis</sup> | 24.02.2009 | 01.05.2009 | eingefügt | - |
 | § 5 Abs. 1 | 24.02.2009 | 01.05.2009 | geändert | - |
 | § 5 Abs. 2 | 22.04.2008 | 01.07.2008 | geändert | - |
+| § 5 Abs. 3 | 25.03.2025 | 01.06.2025 | geändert | GS 2025, 9 |
 | § 6 Abs. 1, a) | 26.09.2006 | 01.01.2007 | geändert | - |
 | § 6 Abs. 1<sup>bis</sup> | 24.02.2009 | 01.05.2009 | eingefügt | - |
 | § 6 Abs. 2 | 24.02.2009 | 01.05.2009 | geändert | - |
@@ -336,8 +346,10 @@ GS 95, 178
 | § 7 Abs. 3 | 26.09.2006 | 01.01.2007 | geändert | - |
 | § 7 Abs. 6 | 26.08.2003 | 01.01.2004 | eingefügt | - |
 | § 8 | 25.06.2007 | 01.09.2007 | aufgehoben | - |
+| § 13 Abs. 3 | 25.03.2025 | 01.06.2025 | geändert | GS 2025, 9 |
 | § 23<sup>bis</sup> | 26.09.2006 | 01.01.2007 | eingefügt | - |
 | § 23<sup>ter</sup> | 24.02.2009 | 01.05.2009 | eingefügt | - |
+| § 23<sup>quater</sup> | 25.03.2025 | 01.06.2025 | eingefügt | GS 2025, 9 |
 
 [^1]: BGS 127.10.
 [^2]: BGS 125.12; § 91 Abs. 3 eingefügt durch § 20 AnwG, Amtsblatt Nr. 21 vom 26. Mai 2000, Seite 989.
