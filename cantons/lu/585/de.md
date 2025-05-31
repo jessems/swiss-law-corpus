@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "585"
 title: "Gesetz über das Archivwesen"
 lang: "de"
-version: "2021-09-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/585/versions/3797/show_as_json"
+version: "2025-06-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/585/versions/4403/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9839"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über das Archivwesen
 
 (Archivgesetz)
 
-vom 16.06.2003 (Stand 01.09.2021)
+vom 16.06.2003 (Stand 01.06.2025)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -143,7 +143,7 @@ beschliesst:
 
 <sup>1</sup> Die öffentlichen Organe können auch während der Schutzfristen in die von ihnen abgelieferten Unterlagen Einsicht nehmen, sofern dies zur Aufgabenerfüllung erforderlich ist.
 
-###### § 15 Einsichtnahme durch Dritte
+###### § 15 Einsichtnahme durch Dritte in Unterlagen mit Schutzfristen \*
 
 <sup>1</sup> Das Staatsarchiv kann Dritten vor Ablauf der Schutzfristen Einsicht in das Archivgut gewähren, wenn keine überwiegenden schutzwürdigen öffentlichen oder privaten Interessen entgegenstehen oder wenn die betroffene Person in die Einsichtnahme einwilligt.
 
@@ -216,6 +216,7 @@ K 2003 1636 | G 2003 275
 | § 11 Abs. 2, a. | 03.12.2018 | 01.07.2019 | eingefügt | G 2019-004 |
 | § 11 Abs. 2, b. | 03.12.2018 | 01.07.2019 | eingefügt | G 2019-004 |
 | § 11 Abs. 2<sup>bis</sup> | 03.12.2018 | 01.07.2019 | eingefügt | G 2019-004 |
+| § 15 | 21.10.2024 | 01.06.2025 | Titel geändert | G 2025-001 |
 | § 15 Abs. 4 | 03.12.2018 | 01.07.2019 | eingefügt | G 2019-004 |
 | § 16a | 03.12.2018 | 01.07.2019 | eingefügt | G 2019-004 |
 
@@ -233,6 +234,7 @@ K 2003 1636 | G 2003 275
 | 03.12.2018 | 01.07.2019 | § 16a | eingefügt | G 2019-004 |
 | 10.05.2021 | 01.09.2021 | § 3 Abs. 5 | geändert | G 2021-054 |
 | 10.05.2021 | 01.09.2021 | § 6 Abs. 2 | eingefügt | G 2021-054 |
+| 21.10.2024 | 01.06.2025 | § 15 | Titel geändert | G 2025-001 |
 
 [^1]: GR 2003 516
 [^2]: Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde die Bezeichnung «Grosser Rat» durch «Kantonsrat» ersetzt.
