@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 15"
 title: "Loi sur la prestation des serments"
 lang: "fr"
-version: "2016-05-01"
-source: "https://www.lexfind.ch/tolv/246862/fr"
+version: "2025-06-01"
+source: "https://www.lexfind.ch/tolv/253222/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31292"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE A 2 15: Loi sur la prestation des serments (LSer)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er mai 2016
+Dernières modifications au 1er juin 2025
 
 Loi sur la prestation des
 serments
@@ -33,17 +33,23 @@ Dispositions générales
 
 Art. 1
 Formule
-1 Dans tous les cas où un serment est requis par les lois ou les règlements, sans que les termes en soient
+1
+Dans tous les cas où un serment est requis par les lois ou les règlements, sans que les termes en soient
 précisés, il commence par les mots : « Je jure ou je promets solennellement ».
-2 Le serment est prêté lorsque l’intéressé répond par les mots « je le jure » ou « je le promets ».
+2
+Le serment est prêté lorsque l’intéressé répond par les mots « je le jure » ou « je le promets ».
 Art. 2
 Autorité
-1 Lorsque la loi n’en dispose pas autrement, le serment est prêté devant le Conseil d’Etat.
-2 Toutefois, lorsque la loi ne désigne pas expressément le Conseil d’Etat, le serment peut être reçu, par
+1
+Lorsque la loi n’en dispose pas autrement, le serment est prêté devant le Conseil d’Etat.
+2
+Toutefois, lorsque la loi ne désigne pas expressément le Conseil d’Etat, le serment peut être reçu, par
 délégation, par le chef du département dont relève la personne appelée à prêter serment.
-3 Le conseiller d’Etat délégué est assisté du chancelier d’Etat.
-4 Le serment des fonctionnaires et employés des administrations municipales est prêté devant le maire de la
-commune.
+3
+Le conseiller d’Etat délégué est assisté du chancelier d’Etat.
+4
+Le serment des fonctionnaires et des membres du personnel des administrations municipales est prêté devant
+le conseil administratif de la commune.(3)
 Art. 3
 Serment des fonctionnaires
 Doivent être assermentés les fonctionnaires et employés de l’Etat et des communes :
@@ -57,7 +63,8 @@ Teneur des serments
 
 Art. 4(1)
 Fonctionnaires et employés des administrations cantonale et municipales
-1 Les fonctionnaires et employés des administrations cantonale et municipales qui doivent être assermentés
+1
+Les fonctionnaires et employés des administrations cantonale et municipales qui doivent être assermentés
 prêtent le serment suivant :
 « Je jure ou je promets solennellement :
 d’être fidèle à la République et canton de Genève;
@@ -67,7 +74,8 @@ de dire, dans les rapports de service, toute la vérité sans faveur ni animosit
 et, en général, d’apporter à l’exécution des travaux qui me seront confiés, fidélité, discrétion, zèle et
 exactitude. »
 Fonctionnaires fiscaux
-2 Le serment prêté par les fonctionnaires et employés tenus au secret fiscal comporte la phrase suivante, en
+2
+Le serment prêté par les fonctionnaires et employés tenus au secret fiscal comporte la phrase suivante, en
 lieu et place des mots « de garder le secret de fonction sur toutes les informations que la loi ne me permet pas
 de divulguer » :
 « de garder le secret le plus absolu sur toutes les déclarations, documents, opérations et communications
@@ -103,6 +111,7 @@ A 2 15 L sur la prestation des serments
 Modifications :
 1. n.t. : 4, 5
 2. a. : 4/3
+3. n.t. : 2/4
 
 Date
 d'adoption
@@ -116,8 +125,10 @@ vigueur
 
 05.10.2001
 09.09.2014
+03.03.2023
 
 01.03.2002
 01.05.2016
+01.06.2025
 
 Source SILGENEVE PUBLIC, 2
