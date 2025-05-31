@@ -4,8 +4,8 @@ sr: "0.654.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/785"
 title: "Accordo multilaterale del 27 gennaio 2016 tra autorità competenti concernente lo scambio di rendicontazioni Paese per Paese"
 lang: "it"
-version: "2025-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/785/20250401/it/xml/fedlex-data-admin-ch-eli-cc-2017-785-20250401-it-xml.xml"
+version: "2025-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/785/20250601/it/xml/fedlex-data-admin-ch-eli-cc-2017-785-20250601-it-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Accordo multilaterale <br>tra autorità competenti concernente lo scambio <br>di
 
 Concluso il 27 gennaio 2016<br>Approvato dall’Assemblea federale il 16 giugno 2017[^1]<br>Entrato in vigore il 1° dicembre 2017
 
-(Stato 1° aprile 2025)
+(Stato 1° giugno 2025)
 
 Considerato che le Giurisdizioni dei firmatari dell’Accordo multilaterale tra autorità competenti concernente lo scambio di rendicontazioni Paese per Paese («Accordo») sono le Parti della Convenzione sulla reciproca assistenza amministrativa in materia fiscale o della stessa Convenzione sulla reciproca assistenza amministrativa in materia fiscale così come emendata dal Protocollo («Convenzione»)[^2] oppure i territori compresi da questa Convenzione o che hanno firmato o espresso la loro intenzione di firmare la Convenzione e riconosciuto che la Convenzione deve essere in vigore ed effettiva nei loro confronti prima che vi sia il primo scambio automatico delle rendicontazioni Paese per Paese;
 
@@ -173,6 +173,7 @@ La Svizzera è vincolata dalle disposizioni dell’Accordo multilaterale tra aut
 | Bermuda | 1° gennaio 2018* |
 | Brasile | 1° gennaio 2018** |
 | Bulgaria | 1° gennaio 2018** |
+| Camerun | 1° gennaio 2024* |
 | Canada | 1° gennaio 2018 |
 | Cayman, Isole | 1° gennaio 2018* |
 | Cechia | 1° gennaio 2018** |
@@ -187,7 +188,7 @@ La Svizzera è vincolata dalle disposizioni dell’Accordo multilaterale tra aut
 | Danimarca | 1° gennaio 2018** |
 | Emirati Arabi Uniti | 1° gennaio 2019* |
 | Estonia | 1° gennaio 2018** |
-| Fær Øer | 1° gennaio 2024 |
+| FærØer | 1° gennaio 2024 |
 | Finlandia | 1° gennaio 2018** |
 | Francia | 1° gennaio 2018** |
 | Georgia | 1° gennaio 2025 |
@@ -220,6 +221,7 @@ La Svizzera è vincolata dalle disposizioni dell’Accordo multilaterale tra aut
 | Maurizio | 1° gennaio 2018 |
 | Messico | 1° gennaio 2018** |
 | Monaco | 1° gennaio 2018 |
+| Mongolia | 1° gennaio 2024 |
 | Montenegro | 1° gennaio 2024 |
 | Montserrat | 1° gennaio 2024* |
 | Nigeria | 1° gennaio 2018* |
@@ -255,7 +257,7 @@ La Svizzera è vincolata dalle disposizioni dell’Accordo multilaterale tra aut
 | Uruguay | 1° gennaio 2018** |
 | Vergini Britanniche, Isole | 1° gennaio 2018* |
 | Vietnam | 1° gennaio 2024* |
-| * Questi Stati e territori applicano sistematicamente lo scambio automatico di informazioni senza che vi sia reciprocità sulla base di una notifica secondo il paragrafo 1 b) della sezione 8 dell’Accordo multilaterale. Questo significa che essi non ri-cevono rendicontazioni Paese per Paese da parte della Svizze-ra, ma gliele trasmettono.** Incluse le rendicontazioni Paese per Paese fornite su base volontaria in Svizzera per i periodi fiscali 2016 e 2017 in conformità alla Dichiarazione relativa alla data effettiva per lo scambio di informazioni previsto dall’Accordo multilaterale tra autorità competenti concernente lo scambio di rendicontazioni Paese per Paese[^3]. |  |
+| * Questi Stati e territori applicano sistematicamente lo scambio automatico di informazioni senza che vi sia reciprocità sulla base di una notifica secondo il paragrafo 1 lettera b) della sezione 8 dell’Accordo multilaterale. Questo significa che essi non ricevono rendicontazioni Paese per Paese da parte della Svizzera, ma gliele trasmettono.** Incluse le rendicontazioni Paese per Paese fornite su base volontaria in Svizzera per i periodi fiscali 2016 e 2017 in conformità alla Dichiarazione relativa alla data effettiva per lo scambio di informazioni previsto dall’Accordo multilaterale tra autorità competenti concernente lo scambio di rendicontazioni Paese per Paese[^3]. |  |
 
 [^1]: RU 2017 7243
 [^2]: RS 0.652.1
