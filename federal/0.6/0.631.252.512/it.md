@@ -4,8 +4,8 @@ sr: "0.631.252.512"
 eli: "https://fedlex.data.admin.ch/eli/cc/1978/1281_1281_1281"
 title: "Convenzione doganale del 14 novembre 1975 concernente il trasporto internazionale di merci con libretti TIR (Convenzione TIR) (con allegati)"
 lang: "it"
-version: "2024-10-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/1281_1281_1281/20241018/it/xml/fedlex-data-admin-ch-eli-cc-1978-1281_1281_1281-20241018-it-xml-2.xml"
+version: "2025-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/1281_1281_1281/20250601/it/xml/fedlex-data-admin-ch-eli-cc-1978-1281_1281_1281-20250601-it-xml-7.xml"
 format: "akn"
 ---
 
@@ -21,7 +21,7 @@ Convenzione doganale<br>concernente il trasporto internazionale di merci con lib
 
 Conchiusa a Ginevra il 14 novembre 1975<br>Approvata dall’Assemblea federale il 27 settembre 1977[^1]<br>Istrumento di ratificazione depositato dalla Svizzera il 3 febbraio 1978<br>Entrata in vigore per la Svizzera il 3 agosto 1978
 
-(Stato 18 ottobre 2024)
+(Stato 1° giugno 2025)
 
 Le Parti Contraenti,
 
@@ -464,7 +464,11 @@ Se, dopo l’entrata in vigore della presente Convenzione, il numero degli Stati
 
 Il Comitato di gestione istituisce una Commissione di controllo TIR che fungerà da organo sussidiario e adempirà in suo nome i compiti che le sono trasmessi nell’ambito della Convenzione. La sua composizione, le sue funzioni e il suo regolamento interno sono definiti nell’Allegato 8.
 
-###### Art. 59[^59] Procedura d’emendamento della presente Convenzione
+###### Art. 58c[^59] Organo di attuazione tecnica
+
+È istituito un Organo di attuazione tecnica. La sua composizione, le sue funzioni e il suo regolamento interno sono definiti nell’Allegato 11.
+
+###### Art. 59[^60] Procedura d’emendamento della presente Convenzione
 
 <sup>1.</sup> La presente Convenzione, compresi i suoi Allegati, potrà essere modificata su proposta di una Parte contraente, conformemente alla procedura prevista nel presente articolo.
 
@@ -474,13 +478,13 @@ Il Comitato di gestione istituisce una Commissione di controllo TIR che fungerà
 
 <sup>4.</sup> Se un’obiezione all’emendamento proposto è stata notificata conformemente alle disposizioni del paragrafo 3 del presente articolo, l’emendamento è reputato non accettato e non avrà alcun effetto.
 
-###### Art. 60 Procedura speciale d’emendamento degli Allegati 1, 2, 3, 4, 5, 6, 7, 8, 9 e 10[^60]
+###### Art. 60 Procedura speciale d’emendamento degli Allegati 1, 2, 3, 4, 5, 6, 7, 8, 9 e 10[^61]
 
-<sup>1.</sup> Ogni proposta di emendamento degli Allegati 1, 2, 3, 4, 5, 6, 7, 8, 9 e 10 esaminata conformemente[^61] alle disposizioni dei paragrafi 1 e 2 dell’articolo 59, entrerà in vigore ad una data che sarà fissata dal Comitato di gestione all’atto della sua accettazione, tranne se a una data anteriore, che il Comitato di gestione fisserà simultaneamente, un quinto degli Stati che sono Parti contraenti o cinque Stati che sono Parti contraenti, qualora detto numero sia inferiore, avranno notificato al Segretario generale dell’Organizzazione delle Nazioni Unite che essi sollevano obiezioni contro l’emendamento[^62]. Le date menzionate nel presente paragrafo saranno fissate dal Comitato di gestione alla maggioranza di due terzi dei suoi membri presenti e votanti.
+<sup>1.</sup> Ogni proposta di emendamento degli Allegati 1, 2, 3, 4, 5, 6, 7, 8, 9 e 10 esaminata conformemente[^62] alle disposizioni dei paragrafi 1 e 2 dell’articolo 59, entrerà in vigore ad una data che sarà fissata dal Comitato di gestione all’atto della sua accettazione, tranne se a una data anteriore, che il Comitato di gestione fisserà simultaneamente, un quinto degli Stati che sono Parti contraenti o cinque Stati che sono Parti contraenti, qualora detto numero sia inferiore, avranno notificato al Segretario generale dell’Organizzazione delle Nazioni Unite che essi sollevano obiezioni contro l’emendamento[^63]. Le date menzionate nel presente paragrafo saranno fissate dal Comitato di gestione alla maggioranza di due terzi dei suoi membri presenti e votanti.
 
 <sup>2.</sup> All’atto della sua entrata in vigore, un emendamento adottato conformemente alla procedura prevista al paragrafo 1 che precede sostituirà, per tutte le Parti contraenti, qualsiasi disposizione anteriore cui esso si riferisce.
 
-###### Art. 60a[^63] Procedura speciale per l’entrata in vigore dell’Allegato 11 e dei relativi emendamenti
+###### Art. 60a[^64] Procedura speciale per l’entrata in vigore dell’Allegato 11 e dei relativi emendamenti
 
 <sup>1.</sup> L’Allegato 11, esaminato conformemente all’articolo 59, paragrafi 1 e 2, entra in vigore per tutte le Parti contraenti tre mesi dopo la scadenza di un periodo di dodici mesi a contare dalla data alla quale è stato comunicato dal Segretario generale dell’Organizzazione delle Nazioni Unite alle Parti contraenti, ad eccezione delle Parti contraenti che hanno notificato per iscritto al Segretario generale, entro il suddetto termine di tre mesi, la loro non accettazione dell’Allegato 11. L’Allegato 11 entra in vigore per le Parti contraenti che ritirano la loro notifica di non accettazione sei mesi dopo la data in cui il depositario ha ricevuto comunicazione del ritiro di tale notifica.
 
@@ -494,7 +498,7 @@ Il Comitato di gestione istituisce una Commissione di controllo TIR che fungerà
 
 <sup>6.</sup> All’atto della sua entrata in vigore, un emendamento adottato conformemente alle procedure previste ai paragrafi da 2 a 5 del presente articolo annulla e sostituisce, per tutte le Parti contraenti vincolate dall’Allegato 11, qualsiasi disposizione anteriore cui esso si riferisce.
 
-###### Art. 61[^64] Domande, comunicazioni e obiezioni
+###### Art. 61[^65] Domande, comunicazioni e obiezioni
 
 Il Segretario generale dell’Organizzazione delle Nazioni Unite notificherà a tutte le Parti contraenti e a tutti gli Stati menzionati al paragrafo 1 dell’articolo 52 della presente Convenzione ogni domanda, comunicazione o obiezione presentata in virtù dei succitati articoli 59, 60 e 60*a*, nonché la data dell’entrata in vigore di un emendamento.
 
@@ -530,7 +534,7 @@ Fatto a Ginevra, il quattordici novembre millenovecentosettantacinque in un solo
 
 Allegato 1
 
-# Modello del libretto TIR<sup>[^65]</sup>
+# Modello del libretto TIR<sup>[^66]</sup>
 
 ## Versione 1
 
@@ -664,7 +668,7 @@ Il tetto scorrevole telonato è conforme ai requisiti di cui alle lettere a–c 
 
 Un esempio di un possibile sistema di costruzione è mostrato nell’illustrazione n. 10 in appendice al presente regolamento.
 
-Illustrazione n. 1
+*Illustrazione n. 1*
 
 Copertone costituito da diversi pezzi connessi mediante cucitura
 
@@ -676,31 +680,31 @@ Copertone costituito da diversi pezzi connessi mediante cucitura
 
 [Bild]
 
-Illustrazione n. 2a)
+*Illustrazione n. 2a)*
 
 Copertone costituito da diversi pezzi connessi mediante cucitura
 
 [Bild]
 
-Illustrazione n. 3
+*Illustrazione n. 3*
 
 Copertone costituito da diversi pezzi connessi mediante saldatura
 
 [Bild]
 
-Illustrazione n. 4
+*Illustrazione n. 4*
 
 Raccomodatura del copertone
 
 [Bild]
 
-Illustrazione n. 5
+*Illustrazione n. 5*
 
 Modello di una ghiera
 
 [Bild]
 
-Illustrazione n. 6
+*Illustrazione n. 6*
 
 Esempio di un dispositivo di chiusura a catenaccio per copertoni
 
@@ -710,7 +714,7 @@ Esempio di un dispositivo di chiusura a catenaccio per copertoni
 
 Il presente dispositivo di chiusura a catenaccio del copertone può essere autorizzato a condizione che lo stesso sia munito di almeno un anello metallico a ciascuna estremità delle sponde. Le aperture adibite all’introduzione dell’anello sono di forma ovale e di dimensione appena sufficiente per permettere il passaggio dell’anello. La parte visibile dell’anello metallico non supera il doppio del diametro massimo del cavo di chiusura allorquando il dispositivo è chiuso.
 
-Illustrazione n. 7
+*Illustrazione n. 7*
 
 Esempio di copertone fissato ad un’armatura specialmente concepita
 
@@ -720,7 +724,7 @@ Esempio di copertone fissato ad un’armatura specialmente concepita
 
 È ammessa la fissazione del copertone ai veicoli sempre che gli anelli siano incastrati nel profilo e la parte esterna non superi la profondità massima del profilo. La larghezza del profilo deve essere il più possibile ridotta.
 
-Illustrazione n. 8
+*Illustrazione n. 8*
 
 Copertone costituito da diversi pezzi connessi mediante cucitura
 
@@ -740,7 +744,7 @@ Esempio della struttura di un veicolo dotato di copertoni scorrevoli
 
 [Bild]
 
-Illustrazione n. 10
+*Illustrazione n. 10*
 
 [Bild]
 
@@ -763,7 +767,7 @@ In generale
 
 3. Il certificato dovrà trovarsi a bordo del veicolo stradale.
 
-4. I veicoli stradali saranno presentati, ogni due anni, per la verificazione e, se occorre, per il rinnovo dell’ammissione, alle autorità competenti del Paese d’immatricolazione del veicolo, o, se trattasi di veicoli non immatricolati, del Paese nel quale il proprietario o l’utente è domiciliato.
+4. I veicoli stradali saranno presentati, ogni tre anni, per la verificazione e, se occorre, per il rinnovo dell’ammissione, alle autorità competenti del Paese d’immatricolazione del veicolo, o, se trattasi di veicoli non immatricolati, del Paese nel quale il proprietario o l’utente è domiciliato.
 
 5. Se un veicolo stradale non adempie più le condizioni tecniche prescritte per la sua ammissione, prima di riutilizzarlo per il trasporto di merci con libretto TIR dovrà essere rimesso nello stato che aveva giustificato la sua ammissione, affinché adempia nuovamente le condizioni tecniche.
 
@@ -819,7 +823,7 @@ Procedura per l’apposizione di annotazioni nel certificato d’ammissione
 
 Allegato 4
 
-# Modello del certificato d’ammissione d’un veicolo stradale[^66]
+# Modello del certificato d’ammissione d’un veicolo stradale[^67]
 
 Allegato 5
 
@@ -875,7 +879,7 @@ Tale articolo non esclude il diritto di eseguire dei controlli saltuari delle me
 
 0.6.2 Secondo le disposizioni di tale paragrafo, le autorità doganali di una Parte contraente possono ammettere più associazioni, ciascuna delle quali assume la responsabilità derivante da operazioni effettuate con libretti che essa ha rilasciato o che sono stati rilasciati dalle associazioni con cui essa è in relazione.
 
-0.6.2<sup>bis-1</sup>Le relazioni tra un’organizzazione internazionale e le sue associazioni membro sono definite in accordi scritti che trattano del funzionamento del sistema di garanzia internazionale.
+0.6.2<sup>bis-1</sup>Le relazioni tra un’organizzazione internazionale e le sue associazioni membro sono definite in accordi scritti che trattano del funzionamento del sistema di garanzia internazionale. Tali accordi possono essere disdetti da ciascuna delle parti con un preavviso di almeno sei (6) mesi, salvo in caso di revoca precedente di una delle autorizzazioni di cui all’articolo 6 paragrafi 1 e 2<sup>bis</sup>.
 
 0.6.2<sup>bis-2</sup> L’autorizzazione di cui all’articolo 6.2<sup>bis</sup> deve essere stabilita in un accordo scritto concluso tra la CEE-ONU e l’organizzazione internazionale. Nell’accordo occorre indicare che l’organizzazione internazionale soddisfa le disposizioni pertinenti della Convenzione, rispetta le competenze delle Parti contraenti della Convenzione, ottempera alle decisioni del Comitato di gestione TIR e osserva le domande presentate dalla Commissione di controllo TIR. Con la firma dell’accordo, l’organizzazione internazionale conferma di accettare le responsabilità connesse con l’autorizzazione. L’accordo è parimenti applicabile alle responsabilità dell’organizzazione internazionale menzionate nell’articolo 10 lettera b) dell’Allegato 8, sempre che l’attività di stampa e di rilascio centralizzato dei libretti TIR venga espletata dalla citata organizzazione internazionale summenzionata. L’accordo viene approvato dal Comitato di gestione.
 
@@ -1138,6 +1142,10 @@ Per annullare un’annotazione concernente dei difetti dopo che il veicolo è st
 
 8.10 b) L’accordo menzionato nella nota esplicativa di cui all’articolo 6.2<sup>bis</sup> si applica parimenti alle responsabilità dell’organizzazione internazionale menzionate alla lettera b) del presente articolo, sempre che l’attività di stampa e di rilascio centralizzato dei libretti TIR venga espletata dalla citata organizzazione internazionale.
 
+8.10 e) In caso di controversia che potrebbe incidere sul funzionamento della catena di garanzia tra l’organizzazione internazionale e un’associazione nazionale, l’amministrazione doganale (le amministrazioni doganali) o le autorità competenti della Parte contraente interessata (delle Parti contraenti interessate) e che potrebbe portare alla risoluzione di uno degli accordi tra le parti interessate, queste ultime si informano reciprocamente senza indugio. Le Parti contraenti avviano negoziazioni per regolare le controversie, in modo da assicurare la copertura continua della garanzia nel territorio doganale interessato.
+
+Ciascuna delle Parti contraenti può, in qualsiasi momento, sottoporre formalmente la controversia alla Commissione di controllo TIR e chiedere la sua assistenza per facilitarne la composizione.
+
 8.13.1.1 Disposizioni finanziarie
 
 Al termine di un periodo iniziale di due anni, le Parti contraenti prevedono di finanziare la Commissione di controllo TIR e il Segretariato TIR tramite il bilancio ordinario dell’Organizzazione delle Nazioni Unite. Ciò non esclude una proroga delle disposizioni finanziarie originali qualora venisse meno un finanziamento da parte dell’Organizzazione delle Nazioni Unite o di altre fonti.
@@ -1152,7 +1160,7 @@ L’importo di cui al paragrafo 1 è basato (a) sul bilancio e sul piano dei cos
 
 8.13.2 Dopo consultazione dell’organizzazione internazionale di cui all’articolo 6, le modalità di cui al paragrafo 2 devono essere riprodotte nell’accordo tra la CEE-ONU, che agisce su mandato e a nome delle Parti contraenti, e l’organizzazione internazionale di cui all’articolo 6. L’accordo deve essere approvato dal Comitato di gestione.
 
-## 9 Annesso
+## 9 Annesso 9
 
 9.II.3 Comitato d’autorizzazione
 
@@ -1502,7 +1510,7 @@ Modello n. II
 
 | Certificato d’ammissione secondo il tipo di costruzione |  |  |
 |---|---|---|
-| 1. | Numero del certificato[^67] |  |
+| 1. | Numero del certificato[^68] |  |
 | 2. | Si attesta che il tipo di contenitore descritto qui appresso è stato ammesso e che i contenitori costruiti secondo detto tipo possono essere ammessi per il trasporto di merci sotto chiusura doganale. |  |
 | 3. | Genere del contenitore |  |
 | 4. | Numero o lettere di riconoscimento del tipo di costruzione |  |
@@ -1537,7 +1545,7 @@ Modello n. III
 
 | Certificato d’ammissione rilasciato ad uno stadio successivo a quello della fabbricazione |  |  |
 |---|---|---|
-| 1. | Numero del certificato[^68] |  |
+| 1. | Numero del certificato[^69] |  |
 | 2. | Si attesta che il (i) contenitore (i) designato (i) qui appresso è (sono) stato (i) ammesso (i) per il trasporto di merci sotto chiusura doganale. |  |
 | 3. | Genere del (dei) contenitore (i) |  |
 | 4. | Numero progressivo di fabbricazione del (dei) contenitore (i) |  |
@@ -1959,7 +1967,7 @@ Risposta dell’ufficio doganale di destinazione
 
 Campo d’applicazione il 18 ottobre 2024
 
-| Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) Firmato senza riserva di ratifica (F) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di successione (S)<br>Firmato senza riserva di ratifica (F) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Afghanistan* | 23 settembre | 1982 A | 23 marzo | 1983 |
 | Albania* | 4 gennaio | 1985 A | 4 luglio | 1985 |
@@ -2045,8 +2053,7 @@ Campo d’applicazione il 18 ottobre 2024
 | Unione europea** | 20 dicembre | 1982 | 20 giugno | 1983 |
 | Uruguay | 24 dicembre | 1980 A | 24 giugno | 1981 |
 | [tab]Uzbekistan | 28 settembre | 1995 A | 28 marzo | 1996 |
-| * Riserve e dichiarazioni.** Obiezioni.Le riserve, le dichiarazioni e le obiezioni non sono pubblicate nel RU. Il testo, francese ed inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
-| <sup>a</sup> La Conv. non si applica a Hong Kong e Macao. |  |  |  |  |
+| * Riserve e dichiarazioni.** Obiezioni.Le riserve, le dichiarazioni e le obiezioni non sono pubblicate nel RU. Il testo, francese ed inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> La Conv. non si applica a Hong Kong e Macao. |  |  |  |  |
 
 [^1]: RU 1978 1280
 [^2]: Nuovo testo giusta la mod. approvata dal CF l’8 mar. 2002, in vigore dal 12 mag. 2002 (RU 2003 915).
@@ -2106,13 +2113,14 @@ Campo d’applicazione il 18 ottobre 2024
 [^56]: RS 0.631.252.511
 [^57]: Introdotto dalla mod. del 27 giu. 1997, approvata dall’AF il 24 set. 1998, in vigore dal 17 feb. 1999 (RU 2003 664 663; FF 1998 3293).
 [^58]: Introdotto dalla mod. del 27 giu. 1997, approvata dall’AF il 24 set. 1998, in vigore dal 17 feb. 1999 (RU 2003 664 663; FF 1998 3293).
-[^59]: Nuovo testo giusta la mod. del 6 feb. 2020, in vigore per la Svizzera dal 25 mag. 2021 (RU 2021 328).
-[^60]: Nuovo testo giusta la mod. approvata dal CF il 3 mag. 2006, in vigore dal 12 ago. 2006 (RU 2007 1187).
-[^61]: Nuovo testo di parte del per. giusta la mod. approvata dal CF il 3 mag. 2006, in vigore dal 12 ago. 2006 (RU 2007 1187).
-[^62]: Nuovo testo giusta la mod. del 27 giu. 1997, approvata dall’AF il 24 set. 1998, in vigore dal 17 feb. 1999 (RU 2003 664 663; FF 1998 3293).
-[^63]: Introdotto dalla mod. del 6 feb. 2020, in vigore per la Svizzera dal 25 mag. 2021 (RU 2021 328).
-[^64]: Nuovo testo giusta la mod. del 6 feb. 2020, in vigore per la Svizzera dal 25 mag. 2021 (RU 2021 328).
-[^65]: Il modello non è pubblicato nella RS, per lo stato attuale vedi le modifiche qui avanti. Può essere ottenuto presso la Direzione generale delle dogane, Sezione Franchigia doganale e transiti, 3003 Berna.
-[^66]: Il modello non è pubblicato nella RS, vedi RU 1997 881. Può essere ottenuto presso la Direzione generale delle dogane, Sezione Franchigia doganale e transiti, 3003 Berna.
-[^67]: Iscrivere qui le lettere e le cifre che dovranno essere apposte sulla targa d’ammissione (v. lettera b) del para. 5 della Parte II dell’all. 7 alla Convenzione doganale concernente il trasporto internazionale di merci con libretti TIR, 1975).
-[^68]: Iscrivere qui le lettere e le cifre che dovranno essere apposte sulla targa d’ammissione (v. lettera b) del par. 5 della Parte II dell’all. 7 alla Convenzione doganale concernente il trasporto internazionale di merci con libretti TIR, 1975).
+[^59]: Introdotto dalla mod. del 6 feb. 2020, in vigore per la Svizzera dal 25 mag. 2021 (RU 2021 328).
+[^60]: Nuovo testo giusta la mod. del 6 feb. 2020, in vigore per la Svizzera dal 25 mag. 2021 (RU 2021 328).
+[^61]: Nuovo testo giusta la mod. approvata dal CF il 3 mag. 2006, in vigore dal 12 ago. 2006 (RU 2007 1187).
+[^62]: Nuovo testo di parte del per. giusta la mod. approvata dal CF il 3 mag. 2006, in vigore dal 12 ago. 2006 (RU 2007 1187).
+[^63]: Nuovo testo giusta la mod. del 27 giu. 1997, approvata dall’AF il 24 set. 1998, in vigore dal 17 feb. 1999 (RU 2003 664 663; FF 1998 3293).
+[^64]: Introdotto dalla mod. del 6 feb. 2020, in vigore per la Svizzera dal 25 mag. 2021 (RU 2021 328).
+[^65]: Nuovo testo giusta la mod. del 6 feb. 2020, in vigore per la Svizzera dal 25 mag. 2021 (RU 2021 328).
+[^66]: Il modello non è pubblicato nella RS, per lo stato attuale vedi le modifiche qui avanti. Può essere ottenuto presso la Direzione generale delle dogane, Sezione Franchigia doganale e transiti, 3003 Berna.
+[^67]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere ottenuto presso l’Ufficio federale della dogana e della sicurezza dei confini UDSC, Accordi di libero scambio e Accordi doganali, 3003 Berna
+[^68]: Iscrivere qui le lettere e le cifre che dovranno essere apposte sulla targa d’ammissione (v. lettera b) del para. 5 della Parte II dell’all. 7 alla Convenzione doganale concernente il trasporto internazionale di merci con libretti TIR, 1975).
+[^69]: Iscrivere qui le lettere e le cifre che dovranno essere apposte sulla targa d’ammissione (v. lettera b) del par. 5 della Parte II dell’all. 7 alla Convenzione doganale concernente il trasporto internazionale di merci con libretti TIR, 1975).
