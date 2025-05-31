@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 45"
 title: "Loi générale sur les zones de développement industriel ou d’activités mixtes"
 lang: "fr"
-version: "2019-09-03"
-source: "https://www.lexfind.ch/tolv/247034/fr"
+version: "2025-06-01"
+source: "https://www.lexfind.ch/tolv/253214/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31675"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE L 1 45: Loi générale sur les zones de développement industriel ou d’ac
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 3 septembre 2019
+Dernières modifications au 1er juin 2025
 
 Loi générale sur les zones de
 développement industriel ou
@@ -114,9 +114,9 @@ Constructions et installations de peu d’importance
 2 Si la demande porte sur une construction ou une installation de peu d’importance ou provisoire, le département
 du territoire(17) (ci-après : département) peut délivrer d’emblée l’autorisation de construire après en avoir, si
 nécessaire, fixé les conditions particulières.(6)
-3 En dérogation à l'alinéa 1, lettre a, le Conseil d'Etat peut, après consultation du Conseil administratif ou du
-maire de la commune, renoncer à l'établissement d'un plan et règlement directeur ou d’un plan localisé de
-quartier au sens de l’alinéa 1, lettre a :
+3 En dérogation à l’alinéa 1, lettre a, le Conseil d’Etat peut, après consultation du conseil administratif de la
+commune, renoncer à l’établissement d’un plan et règlement directeur ou d’un plan localisé de quartier au sens
+de l’alinéa 1, lettre a :(19)
 a) dans les secteurs de développement déjà fortement bâtis;
 b) pour des projets de constructions ou installations conformes à des plans directeurs de quartier indiquant
 l’aménagement souhaité;
@@ -124,7 +124,7 @@ c) pour des projets de constructions ou installations conformes au 1 er prix d�
 d’architecture réalisé en application de la norme SIA applicable, sur la base d’un cahier des charges
 accepté par le département(17).
 4 Les conditions fixées par les autorisations de construire délivrées en application de l’alinéa précédent peuvent
-notamment fixer les emprises qui doivent être cédées gratuitement au domaine public.(9)
+notamment fixer les emprises qui doivent être cédées gratuitement au domaine public. (9)
 Art. 5(1)
 Elaboration et approbation des plans et règlements
 1 Le département(10) établit ou fait établir les projets de plan et règlement directeurs, ou les plans localisés de
@@ -134,12 +134,11 @@ le mandat d’élaborer les avant-projets de plans et de règlements directeurs.
 3 L’adoption, la modification et l’abrogation des plans et règlement visés à l’alinéa 1 sont soumises à la
 procédure définie à l’article 6 de la loi générale sur les zones de développement, du 29 juin 1957, qui leur est
 applicable par analogie.(16)
-Art. 5A(16) Réalisation de l’équipement public
 Source SILGENEVE PUBLIC, 2
 
 rsGE L 1 45: Loi générale sur les zones de développement industriel ou d’activités mixtes(12) ...
+Art. 5A(16) Réalisation de l’équipement public
 1 Sous réserve de compétences légales, réglementaires ou conventionnelles d’autres entités, la fondation est
-
 chargée de la réalisation des équipements publics selon les programmes fixés par les plans directeurs et dans
 les limites de la convention d’objectifs conclue au début de chaque législature entre la fondation et le canton de
 Genève.
@@ -193,7 +192,6 @@ et les entreprises, ainsi que de l’étude de tous les projets touchant à l’
 développement industriel ou d’activités mixtes (ci-après : commissions). Le Conseil d’Etat peut conférer aux
 commissions la compétence de rendre des préavis à l’attention des autorités décisionnelles compétentes,
 notamment en matière d’autorisations de construire.
-
 Source SILGENEVE PUBLIC, 3
 
 rsGE L 1 45: Loi générale sur les zones de développement industriel ou d’activités mixtes(12) ...
@@ -228,7 +226,7 @@ Principe
 Est déclarée d’utilité publique, au sens de la loi sur l’expropriation pour cause d’utilité publique, du 10 juin 1933,
 l’acquisition :(12)
 a) de tous les immeubles ou droits nécessaires à la réalisation des équipements et de l’infrastructure prévus
-aux plans et aux règlements directeurs ou aux plans localisés de quartier;(1)
+aux plans et aux règlements directeurs ou aux plans localisés de quartier; (1)
 b) de tous les immeubles compris dans la zone de développement industriel, respectivement dans la zone
 de développement d’activités mixtes, au fur et à mesure de sa mise en valeur. (12)
 Art. 9
@@ -266,7 +264,7 @@ les règles prévues à l’alinéa 3.
 Droit d’être entendu
 3 Lorsque le Conseil d’Etat envisage d’exercer son droit de préemption pour son propre compte ou celui de la
 fondation, il doit interpeller préalablement le propriétaire et le tiers-acquéreur en leur faisant part de ses
-intentions et leur offrir la possibilité de faire valoir leurs moyens. (16)
+intentions et leur offrir la possibilité de faire valoir leurs moyens.(16)
 Délai
 Source SILGENEVE PUBLIC, 4
 
@@ -458,6 +456,7 @@ a. : 4/1b 1°
 4/3c, 5A/2)
 18. n.t. : rectification selon 7C/1, B 2 05
 (12/1, 12/4 phr. 1, 12/4d, 12/5)
+19. n.t. : 4/3 phr. 1
 
 03.09.2012
 29.11.2013
@@ -476,5 +475,9 @@ a. : 4/1b 1°
 03.09.2019
 
 03.09.2019
+
+03.03.2023
+
+01.06.2025
 
 Source SILGENEVE PUBLIC, 7
