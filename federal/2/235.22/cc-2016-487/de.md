@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/487"
 title: "Verordnung vom 17. August 2016 über das Informationssystem E-VERA (Verordnung E-VERA, VEVERA)"
 short: "VEVERA"
 lang: "de"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/487/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2016-487-20240101-de-xml-4.xml"
+version: "2025-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/487/20250601/de/xml/fedlex-data-admin-ch-eli-cc-2016-487-20250601-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über das Informationssystem E-VERA
 
 (Verordnung E-VERA, VEVERA)
 
-vom 17. August 2016 (Stand am 1. Januar 2024)
+vom 17. August 2016 (Stand am 1. Juni 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -106,23 +106,23 @@ Die folgenden Stellen können für die nachstehenden Zwecke die Daten nach Anhan
 
 Den folgenden Stellen werden die Daten nach Anhang 1 automatisch und verschlüsselt übermittelt:
 
-- a. dem Bundesamt für Statistik: im Rahmen der Statistikerhebungsverordnung vom 30. Juni 1993[^14] und der Registerharmonisierungsverordnung vom 21. November 2007[^15];
+- a.[^14] dem Bundesamt für Statistik: im Rahmen der Bundesstatistikverordnung vom 30. April 2025[^15] und der Registerharmonisierungsverordnung vom 21. November 2007[^16];
 - b. der SAK: zur Vornahme der den Vertretungen gemeldeten Mutationen, die Dossiers betreffen, die von der SAK verwaltet werden;
 - c. der ZAS: zur Verifizierung und Zuweisung der AHV-Nummer.
 
 <sup>3</sup> Die Vertretungen und die KD können im E-VERA erfasste Daten anderen Behörden bekannt geben, sofern diese die Daten zur Erfüllung ihrer Aufgaben benötigen.
 
-<sup>4</sup> Den für das Stimmregister zuständigen Behörden werden Meldungen zu Änderungen betreffend das Stimmrecht automatisch und verschlüsselt übermittelt oder über den Online-Schalter bereitgestellt.[^16]
+<sup>4</sup> Den für das Stimmregister zuständigen Behörden werden Meldungen zu Änderungen betreffend das Stimmrecht automatisch und verschlüsselt übermittelt oder über den Online-Schalter bereitgestellt.[^17]
 
-###### Art. 8a[^17] Bearbeitung von Dokumenten
+###### Art. 8a[^18] Bearbeitung von Dokumenten
 
 Die Ablage von Dokumenten, die im E-VERA bearbeitet werden, erfolgt im jeweiligen Geschäftsverwaltungssystem. Im E-VERA werden sie im Anschluss an die Bearbeitung gelöscht.
 
-###### Art. 9 Vernichtung von Daten[^18]
+###### Art. 9 Vernichtung von Daten[^19]
 
 <sup>1</sup>
 
-Fünf Jahre nach der Erfassung einer der folgenden Angaben, spätestens aber nach Vollendung des 115. Altersjahrs, werden die Daten der betreffenden Person vernichtet:[^19]
+Fünf Jahre nach der Erfassung einer der folgenden Angaben, spätestens aber nach Vollendung des 115. Altersjahrs, werden die Daten der betreffenden Person vernichtet:[^20]
 
 - a. abgemeldet;
 - b. gestorben;
@@ -148,13 +148,13 @@ Fünf Jahre nach der Erfassung einer der folgenden Angaben, spätestens aber nac
 
 <sup>3</sup> Die oder der Anwendungsverantwortliche bildet die Schnittstelle zwischen der Systemadministratorin oder dem Systemadministrator und den Benutzerinnen und Benutzern. Sie oder er gehört der KD an.
 
-###### Art. 12[^20] Schnittstellen
+###### Art. 12[^21] Schnittstellen
 
 <sup>1</sup> Das E-VERA verfügt über eine Schnittstelle zum Informationssystem EDAssist+.
 
 <sup>2</sup> Anhang 2 enthält die Angabe der Daten, die vom E-VERA an das Informationssystem EDAssist+ übermittelt werden, und legt die Periodizität der Übermittlung fest.
 
-<sup>3</sup> Dokumente nach Artikel 7 Absatz 2 werden über eine Schnittstelle an das EDAssist+ übermittelt, sofern dies zur Erfüllung der Aufgaben nach Artikel 3 der Verordnung vom 18. Juni 2021[^21] über die konsularischen Informationssysteme des Eidgenössischen Departements für auswärtige Angelegenheiten erforderlich ist.
+<sup>3</sup> Dokumente nach Artikel 7 Absatz 2 werden über eine Schnittstelle an das EDAssist+ übermittelt, sofern dies zur Erfüllung der Aufgaben nach Artikel 3 der Verordnung vom 18. Juni 2021[^22] über die konsularischen Informationssysteme des Eidgenössischen Departements für auswärtige Angelegenheiten erforderlich ist.
 
 <sup>4</sup> Zur Erstellung elektronischer Personendossiers im standardisierten Geschäftsverwaltungssystem GEVER werden die erforderlichen Daten über eine Schnittstelle an GEVER übermittelt.
 
@@ -170,11 +170,11 @@ Fünf Jahre nach der Erfassung einer der folgenden Angaben, spätestens aber nac
 
 <sup>1</sup>
 
-Die Informationssicherheit richtet sich nach:[^22]
+Die Informationssicherheit richtet sich nach:[^23]
 
-- a.[^23] der Datenschutzverordnung vom 31. August 2022[^24];
-- b.[^25] der Informationssicherheitsverordnung vom 8. November 2023[^26];
-- c.[^27] …
+- a.[^24] der Datenschutzverordnung vom 31. August 2022[^25];
+- b.[^26] der Informationssicherheitsverordnung vom 8. November 2023[^27];
+- c.[^28] …
 
 <sup>2</sup> Die KD erlässt ein Bearbeitungsreglement. Dieses enthält die organisatorischen und technischen Massnahmen zur Gewährleistung der Datensicherheit sowie zur Kontrolle der Datenbearbeitung.
 
@@ -182,19 +182,19 @@ Die Informationssicherheit richtet sich nach:[^22]
 
 <sup>1</sup> Die Zugriffe auf das E-VERA und die Bearbeitungen im E-VERA werden laufend protokolliert.
 
-<sup>2</sup> Die Protokolle werden während einem Jahr getrennt vom System, in welchem die Personendaten bearbeitet werden, aufbewahrt.[^28]
+<sup>2</sup> Die Protokolle werden während einem Jahr getrennt vom System, in welchem die Personendaten bearbeitet werden, aufbewahrt.[^29]
 
 # 5. Abschnitt: Schlussbestimmungen
 
 ###### Art. 16 Aufhebung eines anderen Erlasses
 
-Die VERA-Verordnung vom 7. Juni 2004[^29] wird aufgehoben.
+Die VERA-Verordnung vom 7. Juni 2004[^30] wird aufgehoben.
 
 ###### Art. 17 Änderung anderer Erlasse
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-…[^30]
+…[^31]
 
 ###### Art. 18 Inkrafttreten
 
@@ -285,20 +285,21 @@ Anhang 2
 [^11]: Fassung gemäss Ziff. I der V vom 25. Okt. 2023, in Kraft seit 1. Dez. 2023 (AS 2023 636).
 [^12]: Ausdruck gemäss Anhang Ziff. II 11 der V vom 17. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 800). Diese Änd. wurde in den in der AS genannten Bestimmungen vorgenommen.
 [^13]: Eingefügt durch Ziff. I der V vom 25. Okt. 2023, in Kraft seit 1. Dez. 2023 (AS 2023 636).
-[^14]: SR 431.012.1
-[^15]: SR 431.021
-[^16]: Eingefügt durch Ziff. I der V vom 25. Okt. 2023, in Kraft seit 1. Dez. 2023 (AS 2023 636).
+[^14]: Fassung gemäss Anhang 3 Ziff. 4 der Bundesstatistikverordnung vom 30. April 2025, in Kraft seit 1. Juni 2025 (AS 2025 318).
+[^15]: SR 431.011
+[^16]: SR 431.021
 [^17]: Eingefügt durch Ziff. I der V vom 25. Okt. 2023, in Kraft seit 1. Dez. 2023 (AS 2023 636).
-[^18]: Fassung gemäss Anhang 2 Ziff. II 31 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^18]: Eingefügt durch Ziff. I der V vom 25. Okt. 2023, in Kraft seit 1. Dez. 2023 (AS 2023 636).
 [^19]: Fassung gemäss Anhang 2 Ziff. II 31 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
-[^20]: Fassung gemäss Ziff. I der V vom 25. Okt. 2023, in Kraft seit 1. Dez. 2023 (AS 2023 636).
-[^21]: SR 852.12
-[^22]: Fassung gemäss Anhang 2 Ziff. II 12 der Informationssicherheitsverordnung vom 8. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 735).
-[^23]: Fassung gemäss Anhang 2 Ziff. II 31 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
-[^24]: SR 235.11
-[^25]: Fassung gemäss Anhang 2 Ziff. II 12 der Informationssicherheitsverordnung vom 8. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 735).
-[^26]: SR 128.1
-[^27]: Aufgehoben durch Anhang Ziff. 12 der V vom 24. Febr. 2021, mit Wirkung seit 1. April 2021 (AS 2021 132).
-[^28]: Fassung gemäss Anhang 2 Ziff. II 31 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
-[^29]: [AS 2004 2997; 2007 6719 Anhang Ziff. 4; 2012 337 Art. 19]
-[^30]: Die Änderungen können unter AS 2016 2933 konsultiert werden.
+[^20]: Fassung gemäss Anhang 2 Ziff. II 31 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^21]: Fassung gemäss Ziff. I der V vom 25. Okt. 2023, in Kraft seit 1. Dez. 2023 (AS 2023 636).
+[^22]: SR 852.12
+[^23]: Fassung gemäss Anhang 2 Ziff. II 12 der Informationssicherheitsverordnung vom 8. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 735).
+[^24]: Fassung gemäss Anhang 2 Ziff. II 31 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^25]: SR 235.11
+[^26]: Fassung gemäss Anhang 2 Ziff. II 12 der Informationssicherheitsverordnung vom 8. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 735).
+[^27]: SR 128.1
+[^28]: Aufgehoben durch Anhang Ziff. 12 der V vom 24. Febr. 2021, mit Wirkung seit 1. April 2021 (AS 2021 132).
+[^29]: Fassung gemäss Anhang 2 Ziff. II 31 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^30]: [AS 2004 2997; 2007 6719 Anhang Ziff. 4; 2012 337 Art. 19]
+[^31]: Die Änderungen können unter AS 2016 2933 konsultiert werden.

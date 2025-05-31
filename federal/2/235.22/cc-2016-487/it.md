@@ -4,8 +4,8 @@ sr: "235.22"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/487"
 title: "Ordinanza del 17 agosto 2016 concernente il sistema d'informazione E-VERA (Ordinanza E-VERA)"
 lang: "it"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/487/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2016-487-20240101-it-xml-4.xml"
+version: "2025-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/487/20250601/it/xml/fedlex-data-admin-ch-eli-cc-2016-487-20250601-it-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza<br>concernente il sistema d’informazione E-VERA
 
 (Ordinanza E-VERA)
 
-del 17 agosto 2016 (Stato 1° gennaio 2024)
+del 17 agosto 2016 (Stato 1° giugno 2025)
 
 Il Consiglio federale svizzero,
 
@@ -105,23 +105,23 @@ I seguenti servizi possono consultare mediante procedura di richiamo tutti i dat
 
 I dati di cui all’allegato 1 vengono trasmessi automaticamente e in forma cifrata ai seguenti servizi:
 
-- a. all’Ufficio federale di statistica: nell’ambito dell’ordinanza del 30 giugno 1993[^14] sulle rilevazioni statistiche e dell’ordinanza del 21 novembre 2007[^15] sull’armonizzazione dei registri;
+- a.[^14] all’Ufficio federale di statistica: nell’ambito dell’ordinanza del 30 aprile[^15] sulla statistica federale e dell’ordinanza del 21 novembre 2007[^16] sull’armonizzazione dei registri;
 - b. alla CSC: per l’esecuzione delle mutazioni notificate alle rappresentanze che riguardano dossier gestiti dalla CSC;
 - c. all’UCC: per la verifica e l’assegnazione del numero AVS.
 
 <sup>3</sup> Se altre autorità hanno bisogno dei dati registrati in E-VERA per l’adempimento dei loro compiti, le rappresentanze e la DC possono comunicarglieli.
 
-<sup>4</sup> Le notifiche concernenti cambiamenti relativi al diritto di voto vengono trasmesse alle autorità competenti per il catalogo elettorale automaticamente e in forma cifrata oppure mediante lo sportello online.[^16]
+<sup>4</sup> Le notifiche concernenti cambiamenti relativi al diritto di voto vengono trasmesse alle autorità competenti per il catalogo elettorale automaticamente e in forma cifrata oppure mediante lo sportello online.[^17]
 
-###### Art. 8a[^17] Elaborazione di documenti
+###### Art. 8a[^18] Elaborazione di documenti
 
 I documenti elaborati in E-VERA sono archiviati nel pertinente sistema di gestione degli affari. In E-VERA sono eliminati dopo l’elaborazione.
 
-###### Art. 9 Distruzione di dati[^18]
+###### Art. 9 Distruzione di dati[^19]
 
 <sup>1</sup>
 
-I dati relativi a una persona vengono distrutti dopo cinque anni dalla registrazione di una delle informazioni elencate di seguito, o al più tardi al compimento del 115° anno di età:[^19]
+I dati relativi a una persona vengono distrutti dopo cinque anni dalla registrazione di una delle informazioni elencate di seguito, o al più tardi al compimento del 115° anno di età:[^20]
 
 - a. partito;
 - b. deceduto;
@@ -147,13 +147,13 @@ I dati relativi a una persona vengono distrutti dopo cinque anni dalla registraz
 
 <sup>3</sup> Il responsabile delle applicazioni funge da interfaccia tra l’amministratore di sistema e gli utenti. Fa parte della DC.
 
-###### Art. 12[^20] Interfacce
+###### Art. 12[^21] Interfacce
 
 <sup>1</sup> E-VERA dispone di un’interfaccia con il sistema d’informazione EDAssist+.
 
 <sup>2</sup> L’allegato 2 contiene le informazioni sui dati che sono trasmessi da E‑VERA a EDAssist+ e definisce la periodicità della trasmissione.
 
-<sup>3</sup> I documenti di cui all’articolo 7 capoverso 2 sono trasmessi a EDAssist+ mediante un’interfaccia nella misura in cui sono necessari all’adempimento dei compiti di cui all’articolo 3 dell’ordinanza del 18 giugno 2021[^21] sui sistemi d’informazione consolare del Dipartimento federale degli affari esteri.
+<sup>3</sup> I documenti di cui all’articolo 7 capoverso 2 sono trasmessi a EDAssist+ mediante un’interfaccia nella misura in cui sono necessari all’adempimento dei compiti di cui all’articolo 3 dell’ordinanza del 18 giugno 2021[^22] sui sistemi d’informazione consolare del Dipartimento federale degli affari esteri.
 
 <sup>4</sup> I dati necessari per creare dossier personali elettronici nel sistema di gestione degli affari standardizzato GEVER sono trasmessi a GEVER mediante un’interfaccia.
 
@@ -169,11 +169,11 @@ I dati relativi a una persona vengono distrutti dopo cinque anni dalla registraz
 
 <sup>1</sup>
 
-La sicurezza dei dati e delle informazioni è retta:[^22]
+La sicurezza dei dati e delle informazioni è retta:[^23]
 
-- a.[^23] dall’ordinanza del 31 agosto 2022<sup>[^24]</sup> sulla protezione dei dati;
-- b.[^25] dall’ordinanza dell’8 novembre 2023[^26] sulla sicurezza delle informazioni;
-- c.[^27] ...
+- a.[^24] dall’ordinanza del 31 agosto 2022<sup>[^25]</sup> sulla protezione dei dati;
+- b.[^26] dall’ordinanza dell’8 novembre 2023[^27] sulla sicurezza delle informazioni;
+- c.[^28] ...
 
 <sup>2</sup> La DC emana un regolamento per il trattamento dei dati. Il regolamento contiene le misure organizzative e tecniche volte a garantire la sicurezza dei dati e il controllo del trattamento dei dati.
 
@@ -181,19 +181,19 @@ La sicurezza dei dati e delle informazioni è retta:[^22]
 
 <sup>1</sup> Gli accessi a E-VERA e il trattamento dei dati in E-VERA sono costantemente verbalizzati.
 
-<sup>2</sup> I verbali sono conservati per un anno separatamente dal sistema in cui sono trattati i dati personali.[^28]
+<sup>2</sup> I verbali sono conservati per un anno separatamente dal sistema in cui sono trattati i dati personali.[^29]
 
 # Sezione 5: Disposizioni finali
 
 ###### Art. 16 Abrogazione di un altro atto normativo
 
-L’ordinanza VERA del 7 giugno 2004[^29] è abrogata.
+L’ordinanza VERA del 7 giugno 2004[^30] è abrogata.
 
 ###### Art. 17 Modifica di altri atti normativi
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-...[^30]
+...[^31]
 
 ###### Art. 18 Entrata in vigore
 
@@ -272,31 +272,32 @@ Allegato 2
 
 [^1]: RS 235.2
 [^2]: RS 195.1
-[^3]: Nuovo testo giusta il n. I dell’O del 25 ott. 2023, in vigore dal 1° dic. 2023 (RU 2023 636).
+[^3]: Nuovo testo giusta la cifra I dell’O del 25 ott. 2023, in vigore dal 1° dic. 2023 (RU 2023 636).
 [^4]: RS 831.10
 [^5]: RS 831.111
-[^6]: Introdotto dal n. I dell’O del 25 ott. 2023, in vigore dal 1° dic. 2023 (RU 2023 636).
+[^6]: Introdotto dalla cifra I dell’O del 25 ott. 2023, in vigore dal 1° dic. 2023 (RU 2023 636).
 [^7]: RS 210
-[^8]: Introdotto dal n. I dell’O del 25 ott. 2023, in vigore dal 1° dic. 2023 (RU 2023 636).
+[^8]: Introdotto dalla cifra I dell’O del 25 ott. 2023, in vigore dal 1° dic. 2023 (RU 2023 636).
 [^9]: RS 831.101
-[^10]: Nuovo testo giusta l’all. n. II 11 dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 800).
-[^11]: Nuovo testo giusta il n. I dell’O del 25 ott. 2023, in vigore dal 1° dic. 2023 (RU 2023 636).
-[^12]: Nuova espr. giusta l’all. n. II 11 dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 800). Di detta mod. é tenuto conto unicamente nelle disp. menzionate nella RU.
-[^13]: Introdotto dal n. I dell’O del 25 ott. 2023, in vigore dal 1° dic. 2023 (RU 2023 636).
-[^14]: RS 431.012.1
-[^15]: RS 431.021
-[^16]: Introdotto dal n. I dell’O del 25 ott. 2023, in vigore dal 1° dic. 2023 (RU 2023 636).
-[^17]: Introdotto dal n. I dell’O del 25 ott. 2023, in vigore dal 1° dic. 2023 (RU 2023 636).
-[^18]: Nuovo testo giusta l’all. 2 n. II 31 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^19]: Nuovo testo giusta l’all. 2 n. II 31 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^20]: Nuovo testo giusta il n. I dell’O del 25 ott. 2023, in vigore dal 1° dic. 2023 (RU 2023 636).
-[^21]: RS 852.12
-[^22]: Nuovo testo giusta l’all. 2 n. II 12 dell’O dell’8 nov. 2023 sulla sicurezza delle informazioni, in vigore dal 1° gen. 2024 (RU 2023 735).
-[^23]: Nuovo testo giusta l’all. 2 n. II 31 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^24]: RS 235.11
-[^25]: Nuovo testo giusta l’all. 2 n. II 12 dell’O dell’8 nov. 2023 sulla sicurezza delle informazioni, in vigore dal 1° gen. 2024 (RU 2023 735).
-[^26]: RS 128.1
-[^27]: Abrogata dall’all. n. 12 dell’O del 24 feb. 2021, con effetto dal 1° apr. 2021 (RU 2021 132).
-[^28]: Nuovo testo giusta l’all. 2 n. II 31 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^29]: [RU 2004 2997, 2007 6719 all. n. 4,2012 337 art. 19]
-[^30]: Le mod. possono essere consultate alla RU 2016 2933.
+[^10]: Nuovo testo giusta l’all. cifra II n. 11 dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 800).
+[^11]: Nuovo testo giusta la cifra I dell’O del 25 ott. 2023, in vigore dal 1° dic. 2023 (RU 2023 636).
+[^12]: Nuova espr. giusta l’all. cifra II n. 11 dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 800). Di detta mod. é tenuto conto unicamente nelle disp. menzionate nella RU.
+[^13]: Introdotto dalla cifra I dell’O del 25 ott. 2023, in vigore dal 1° dic. 2023 (RU 2023 636).
+[^14]: Nuovo testo giusta l’all. 3 n. 4 dell’O del 30 apr. 2025 sulla statistica federale, in vigore dal 1° giu. 2025 (RU 2025 318).
+[^15]: RS 431.011
+[^16]: RS 431.021
+[^17]: Introdotto dalla cifra I dell’O del 25 ott. 2023, in vigore dal 1° dic. 2023 (RU 2023 636).
+[^18]: Introdotto dalla cifra I dell’O del 25 ott. 2023, in vigore dal 1° dic. 2023 (RU 2023 636).
+[^19]: Nuovo testo giusta l’all. 2 cifra II n. 31 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^20]: Nuovo testo giusta l’all. 2 cifra II n. 31 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^21]: Nuovo testo giusta la cifra I dell’O del 25 ott. 2023, in vigore dal 1° dic. 2023 (RU 2023 636).
+[^22]: RS 852.12
+[^23]: Nuovo testo giusta l’all. 2 cifra II n. 12 dell’O dell’8 nov. 2023 sulla sicurezza delle informazioni, in vigore dal 1° gen. 2024 (RU 2023 735).
+[^24]: Nuovo testo giusta l’all. 2 cifra II n. 31 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^25]: RS 235.11
+[^26]: Nuovo testo giusta l’all. 2 cifra II n. 12 dell’O dell’8 nov. 2023 sulla sicurezza delle informazioni, in vigore dal 1° gen. 2024 (RU 2023 735).
+[^27]: RS 128.1
+[^28]: Abrogata dall’all. n. 12 dell’O del 24 feb. 2021, con effetto dal 1° apr. 2021 (RU 2021 132).
+[^29]: Nuovo testo giusta l’all. 2 cifra II n. 31 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^30]: [RU 2004 2997, 2007 6719 all. n. 4,2012 337 art. 19]
+[^31]: Le mod. possono essere consultate alla RU 2016 2933.
