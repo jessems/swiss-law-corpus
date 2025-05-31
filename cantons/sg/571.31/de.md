@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "571.31"
 title: "Regierungsbeschluss über die Festlegung des Zinssatzes für Kredite nach dem Gesetz über die wirtschaftliche Unterstützung von Unternehmen sowie von durch die öffentliche Hand geführten Institutionen der familienergänzenden Kinderbetreuung in Zusammenhang mit der Covid-19-Epidemie"
 lang: "de"
-version: "2023-06-01"
-source: "https://www.lexfind.ch/tolv/230511/de"
+version: "2025-06-01"
+source: "https://www.lexfind.ch/tolv/253123/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33355"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ Regierungsbeschluss
 von durch die öffentliche Hand geführten Institutionen der
 familienergänzenden Kinderbetreuung in Zusammenhang mit
 der Covid-19-Epidemie
-vom 16. Mai 2023 (Stand 1. Juni 2023)
+vom 13. Mai 2025 (Stand 1. Juni 2025)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -30,8 +30,8 @@ als Beschluss:2
 Ziff. 1
 Der Zinssatz für Kredite, die durch Solidarbürgschaften nach dem Gesetz über
 die wirtschaftliche Unterstützung von Unternehmen sowie von durch die öffentliche Hand geführten Institutionen der familienergänzenden Kinderbetreuung in
-Zusammenhang mit der Covid-19-Epidemie vom 18. Februar 2021 3 besichert sind,
-beträgt 1,5 Prozent.
+Zusammenhang mit der Covid-19-Epidemie vom 18. Februar 20213 besichert sind,
+beträgt 0,25 Prozent.
 1
 
 Abs. 1 dieser Bestimmung wird sachgemäss angewendet auf Kredite nach der
@@ -45,11 +45,11 @@ in Zusammenhang mit der Covid-19-Epidemie vom 15. Dezember 20204.
 4
 
 sGS 571.3.
-In Vollzug ab 1. Juni 2023.
+In Vollzug ab 1. Juni 2025.
 sGS 571.3.
 sGS 571.301.
 
-nGS 2023-034
+nGS 2025-018
 
 571.31
 
@@ -61,16 +61,16 @@ Erlass
 Grunderlass
 
 nGS-Fundstelle
-2023-034
+2025-018
 
 Erlassdatum Vollzugsbeginn
-16.05.2023
-01.06.2023
+13.05.2025
+01.06.2025
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum Vollzugsbeginn Bestimmung
-16.05.2023
-01.06.2023
+13.05.2025
+01.06.2025
 Erlass
 
 2
@@ -79,4 +79,4 @@ Erlass
 Grunderlass
 
 nGS-Fundstelle
-2023-034
+2025-018
