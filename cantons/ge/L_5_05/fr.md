@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 5 05"
 title: "Loi sur les constructions et les installations diverses"
 lang: "fr"
-version: "2025-03-22"
-source: "https://www.lexfind.ch/tolv/251920/fr"
+version: "2025-06-01"
+source: "https://www.lexfind.ch/tolv/253213/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31020"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE L 5 05: Loi sur les constructions et les installations diverses (LCI)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 22 mars 2025
+Dernières modifications au 1er juin 2025
 
 Loi sur les constructions et les
 installations diverses
@@ -68,10 +68,10 @@ d) en cinquième zone, la création de jours inclinés en toiture d’une surfac
 6 Dès que les conditions légales sont réunies, le département du territoire (71) (ci-après : département) est tenu
 de délivrer l'autorisation de construire.(61)
 7 Aucun travail ne doit être entrepris avant que l’autorisation ait été délivrée. Si les travaux portent sur une
-démolition, ils ne peuvent commencer avant l’entrée en force de l’autorisation s’y rapportant.(61)
+démolition, ils ne peuvent commencer avant l’entrée en force de l’autorisation s’y rapportant. (61)
 Pompes à chaleur
 8 La mise en place d’une pompe à chaleur, à l’intérieur d’un bâtiment existant situé en zone à bâtir, est
-dispensée d’autorisation de construire.(82)
+dispensée d’autorisation de construire.(83)
 Source SILGENEVE PUBLIC, 1
 
 rsGE L 5 05: Loi sur les constructions et les installations diverses (LCI)
@@ -87,11 +87,11 @@ d) elle est installée par des professionnels certifiés;
 e) elle respecte les prescriptions fédérales et cantonales en matière de protection contre le bruit, notamment
 la loi fédérale sur la protection de l’environnement, du 7 octobre 1983, et l’ordonnance fédérale sur la
 protection contre le bruit, du 15 décembre 1986;
-f) les coûts des travaux et de l’installation ne sont pas répercutés sur les loyers des logements existants. (82)
-10 Le département précise les conditions énumérées à l’alinéa 9.(82)
+f) les coûts des travaux et de l’installation ne sont pas répercutés sur les loyers des logements existants. (83)
+10 Le département précise les conditions énumérées à l’alinéa 9. (83)
 11 Les installations visées aux alinéas 8 et 9 doivent être annoncées avant le début des travaux à l’autorité
 cantonale chargée de l’énergie, au moyen du formulaire de déclaration de conformité aux prescriptions légales
-et réglementaires, en y joignant le plan de situation et la fiche technique. (82)
+et réglementaires, en y joignant le plan de situation et la fiche technique. (83)
 Art. 2
 Demande d’autorisation
 1 Les demandes d’autorisation sont adressées au département (37).
@@ -107,7 +107,7 @@ réglementaire.
 l’installation projetée et, dans certains cas, la pose de gabarits.
 5 La modélisation des informations du bâtiment (BIM – Building Information Modeling) ne peut être imposée ni
 pour le dépôt des demandes d’autorisation de construire ni pour l’attestation globale de conformité ou pour le
-permis d’occuper.(78)
+permis d’occuper.(79)
 Art. 3
 
 Procédure d’autorisation
@@ -158,7 +158,7 @@ réserve.(57)
 10 Les demandes de pièces complémentaires ou de projet modifié sont motivées et formulées dans les 5 jours
 dès réception du dossier par les entités consultées. Le requérant dispose d’un délai de 10 jours pour y répondre.
 Passé ce délai et à défaut de justes motifs, le département renvoie la requête au requérant, le cas échéant, la
-refuse. Le refus doit être motivé.(80)
+refuse. Le refus doit être motivé.(81)
 Procédure par annonce de travaux
 11 Lorsque des travaux décrits à l’alinéa 7(72) ne nécessitent pas le préavis d’autres départements ou organismes
 intéressés, le département peut se borner à en publier l’annonce dans la Feuille d’avis officielle et ce dans un
@@ -191,7 +191,7 @@ le département peut prolonger le délai et en fixer l’échéance. Le requéra
 3 Lorsque le département demande de manière motivée des pièces ou renseignements complémentaires
 nécessaires, le délai est suspendu jusqu’à réception des documents. Le requérant en est avisé par écrit. Dans
 le cadre de travaux améliorant la performance énergétique d’un bâtiment existant, la demande de pièces ou
-renseignements complémentaires motivée par le département ne suspend pas le délai. (80)
+renseignements complémentaires motivée par le département ne suspend pas le délai. (81)
 4 Si le requérant n’a pas reçu de réponse dans le délai, il peut aviser le département, par lettre recommandée,
 qu’il va procéder à l’exécution de ses plans. A défaut de notification de la décision dans un nouveau délai de
 10 jours à compter de la réception de cet avis, le requérant est en droit de commencer les travaux.
@@ -285,8 +285,8 @@ constructions, les installations et les dépôts en tout genre.
 de la loi, notamment en cas d’urgence, sur plainte relative à leur état de sécurité ou de salubrité ou si des
 travaux y sont ou y ont été exécutés.
 3 Si les intéressés ou les personnes qui les représentent sont absents ou refusent de laisser visiter les lieux, le
-département doit requérir l’assistance d’un commissaire(65) de police ou du maire de la commune pour faire
-ouvrir les locaux.
+département doit requérir l’assistance d’un commissaire de police ou d’un membre du conseil administratif de
+la commune pour faire ouvrir les locaux.(78)
 4 Les propriétaires ou leurs mandataires, les architectes et les entrepreneurs sont tenus de faciliter l’exercice
 de leur mandat aux agents chargés de l’application de la loi et de ses règlements et de répondre dans un délai
 convenable à toute demande de renseignements qui leur est adressée.
@@ -354,7 +354,7 @@ b) n'excèdent pas l'indice d'utilisation du sol qui résulterait de la stricte 
 c) ne nuisent pas à l'harmonie de la silhouette de l'agglomération ni à la perception de sa topographie;
 d) se justifient par leur aspect esthétique et leur destination et sont compatibles avec le caractère, l'harmonie
 et l'aménagement du quartier.
-L'article 4, alinéa 1, de la loi sur les commissions d'urbanisme et d'architecture, du 24 février 1961, est réservé. (36)
+L'article 4, alinéa 1, de la loi sur les commissions d'urbanisme et d'architecture, du 24 février 1961, est réservé.(36)
 5 Lorsque, dans les 3 premières zones, les locaux en rez-de-chaussée sont habitables, le département autorise
 des constructions dépassant la hauteur maximum du gabarit à condition :
 a) que ce supplément de hauteur n’excède pas 1 m;
@@ -563,7 +563,7 @@ ne peut dépasser nulle part 30 m (H ≤ 30).(41)
 7 Les dispositions relatives à la protection du patrimoine, notamment les articles 89 et suivants de la présente
 loi, restent applicables, de même que celles des articles 10 et 11, des plans localisés de quartier au sens de la
 loi sur l'extension des voies de communication et l'aménagement des quartiers ou localités, du 9 mars 1929, et
-de la loi générale sur les zones de développement, du 29 juin 1957.(41)
+de la loi générale sur les zones de développement, du 29 juin 1957. (41)
 
 Section 2
 
@@ -594,7 +594,7 @@ H6
 partir du point où la toiture de ces constructions rejoint la façade. (41)
 4 Sous réserve des dispositions des articles 24, 42 et 43, la distance entre une construction et une limite de
 propriété ne peut en aucun cas être inférieure à 4 m (D ≥ 4).(41)
-5 Les alinéas 4 et 5 de l’article 21 sont applicables pour le surplus. (41)
+5 Les alinéas 4 et 5 de l’article 21 sont applicables pour le surplus.(41)
 
 Chapitre III
 
@@ -656,7 +656,7 @@ ne peut dépasser nulle part 27 m (H ≤ 27).(41)
 7 Les dispositions relatives à la protection du patrimoine, notamment les articles 89 et suivants de la présente
 loi, restent applicables, de même que celles des articles 10 et 11, des plans localisés de quartier au sens de la
 loi sur l'extension des voies de communication et l'aménagement des quartiers ou localités, du 9 mars 1929, et
-de la loi générale sur les zones de développement, du 29 juin 1957. (41)
+de la loi générale sur les zones de développement, du 29 juin 1957.(41)
 
 Section 2
 
@@ -747,7 +747,7 @@ maximum de 10 ans.
 4 Lorsque d'anciennes constructions sont rebâties dans des bourgs et villages déjà formés, le département
 peut, après consultation de la commission d'architecture, déroger aux dispositions du présent article, pourvu
 qu'il n'en résulte pas d'inconvénient quant à la salubrité des habitations et à l'aspect des localités. L'article 4,
-alinéa 1, de la loi sur les commissions d'urbanisme et d'architecture, du 24 février 1961, est réservé.(36)
+alinéa 1, de la loi sur les commissions d'urbanisme et d'architecture, du 24 février 1961, est réservé. (36)
 Art. 34
 Distances aux limites de propriétés
 1 Lorsqu’une construction n’est pas édifiée à la limite de propriétés privées, la distance entre cette construction
@@ -901,7 +901,7 @@ au moins au-dessus du niveau général du sol adjacent. Dans ce cas, le vide par
 adjacent peuvent cependant être accordées pour des constructions situées à une certaine distance de la voie
 publique.(3)
 4 En cas de réalisation simultanée d’un ensemble, le vide d’étage du rez-de-chaussée peut être inférieur à
-2,60 m, s’il ne comporte aucun local destiné au travail ou à l’habitation. (3)
+2,60 m, s’il ne comporte aucun local destiné au travail ou à l’habitation.(3)
 5 Toutefois, lorsqu’il en résulte un avantage prépondérant pour la construction et que le caractère architectural
 d’une rue n’en est pas affecté, notamment par une rupture de l’harmonie d’une série de bâtiments contigus, le
 département peut réduire le vide d’étage jusqu’à 2,40 m aux fins de construction de logements. Cette disposition
@@ -974,7 +974,7 @@ Rapport des surfaces
 parcelle. Cette surface peut être portée à 27,5% lorsque la construction est conforme à un standard de haute
 performance énergétique, respectivement à 30% lorsque la construction est conforme à un standard de très
 haute performance énergétique, reconnue comme telle par le service compétent. Ces pourcentages sont
-également applicables aux constructions rénovées ou agrandies qui respectent l’un de ces standards.(74)
+également applicables aux constructions rénovées ou agrandies qui respectent l’un de ces standards. (74)
 2 Par surface de plancher prise en considération dans le calcul du rapport des surfaces, il faut entendre la
 surface brute de plancher de la totalité de la construction hors sol. (3)
 3 Lorsque les circonstances le justifient et que cette mesure est compatible avec le caractère, l’harmonie et
@@ -1029,9 +1029,9 @@ est conforme à un standard de très haute performance énergétique, reconnue c
 compétent.(60)
 10 Le département peut, toutefois, admettre une surface de sous-sol non comprise dans le calcul du rapport des
 surfaces, tel que défini aux alinéas 8 et 9 du présent article, si la construction de garages au sous-sol permet
-de renoncer à l’édification de constructions de peu d’importance à destination de garages en surface. (3)
+de renoncer à l’édification de constructions de peu d’importance à destination de garages en surface.(3)
 11 Les dispositions du présent article ne sont pas applicables aux constructions agricoles, ainsi qu’aux bâtiments
-ou installations d’intérêt général dont l’emplacement est imposé par leur destination. (3)
+ou installations d’intérêt général dont l’emplacement est imposé par leur destination.(3)
 
 Section 2
 
@@ -1164,7 +1164,7 @@ Dispositions intérieures des constructions
 Art. 75
 Nombre de logements
 1 Chaque construction ne peut pas comporter en principe plus de 4 logements.(15)
-2 Toutefois, lorsqu’une construction autorisée avant le 1er mai 1940 est transformée, le département peut, après
+2 Toutefois, lorsqu’une construction autorisée avant le 1 er mai 1940 est transformée, le département peut, après
 consultation de la commission d’architecture, autoriser la création d’un plus grand nombre d’appartements si :
 a) cette transformation n’entraîne pas une augmentation du volume extérieur de la construction;
 b) la conservation de cette construction présente un intérêt esthétique ou historique suffisant;
@@ -1234,8 +1234,8 @@ fédérale sur l’aménagement du territoire, du 4 juin 1987, sont soumises à 
 à la 5e zone de la présente loi.
 2 En cas d’application des articles 34 à 38 et 40 de l’ordonnance fédérale sur l’aménagement du territoire, du
 28 juin 2000, le département ne peut délivrer une autorisation qu’avec l’accord, exprimé sous forme d’un
-préavis, de l’office cantonal de l’agriculture et de la nature(71); de même, sur préavis dudit office(71), la caducité
-d’une autorisation, au sens de l’article 40, alinéa 5, de cette ordonnance, pourra être constatée.(32)
+préavis, de l’office cantonal de l’agriculture et de la nature (71); de même, sur préavis dudit office(71), la caducité
+d’une autorisation, au sens de l’article 40, alinéa 5, de cette ordonnance, pourra être constatée. (32)
 
 Chapitre IX
 
@@ -1315,9 +1315,9 @@ ou de transformation, les structures porteuses, de même que les autres élémen
 protection doivent, en règle générale, être sauvegardés. L’article 12 est en outre applicable.
 2 En cas de transformation ou de rénovation, des mesures de rationalisation énergétique doivent être
 entreprises. Des dérogations sont accordées lorsque le maintien d’éléments patrimoniaux de valeur l’exige. Des
-panneaux solaires thermiques ou photovoltaïques peuvent être autorisés en toiture. (53)
+panneaux solaires thermiques ou photovoltaïques peuvent être autorisés en toiture.(53)
 3 Le département peut aussi ouvrir la procédure d’adoption d’un plan de site des ensembles considérés comme
-dignes de protection en application de la loi sur la protection des monuments, de la nature et des sites. (53)
+dignes de protection en application de la loi sur la protection des monuments, de la nature et des sites.(53)
 4 Le département établit et publie sans tarder une liste indicative des ensembles visés à l’alinéa 1. (53)
 Art. 91
 Dispositions applicables
@@ -1375,7 +1375,7 @@ Vieux Carouge
 Art. 94
 Principes et buts
 1 L’aménagement et le caractère architectural historique du centre de la ville de Carouge (vieux Carouge)
-doivent être préservés. Les dispositions de la loi sur l’énergie, du 18 septembre 1986, demeurent réservées.(53)
+doivent être préservés. Les dispositions de la loi sur l’énergie, du 18 septembre 1986, demeurent réservées. (53)
 2 L’architecture, notamment le volume, l’échelle, les matériaux et la couleur des constructions doivent
 s’harmoniser avec le caractère du vieux Carouge.
 3 Il en est de même des enseignes, attributs de commerce, panneaux, réclames, vitrines mobiles et autres
@@ -1569,7 +1569,7 @@ Art. 113 Principes(40)
 1 Les constructions doivent être conçues et maintenues de manière que l’énergie nécessaire à leur fonction soit
 utilisée économiquement et rationnellement.
 2 Les constructions de bâtiments publics doivent être conçues et maintenues de manière à satisfaire à un
-standard de haute performance énergétique arrêté par le Conseil d’Etat. (40)
+standard de haute performance énergétique arrêté par le Conseil d’Etat.(40)
 Réduction des déperditions d’énergie
 3 Lors de nouvelles constructions, des mesures sont prises afin de limiter les déperditions d’énergie. (40)
 Isolation thermique
@@ -1636,7 +1636,7 @@ Les propriétaires sont responsables, dans l’application de la présente loi e
 sécurité et de la salubrité des constructions et installations.
 Art. 123 Eau de puits
 L’eau de puits ne peut être utilisée pour la consommation que si elle est reconnue potable par le département
-de la santé et des mobilités(79).
+de la santé et des mobilités(80).
 Art. 124 Contrôle
 Le département compétent contrôle la propreté des réservoirs d’eau, la qualité de l’eau des puits et des
 fontaines alimentées par des sources.
@@ -2295,17 +2295,18 @@ ACST/11/2021)
 76. n.t. : rectification selon 7C/1, B 2 05
 (123)
 77. n. : 106/5; n.t. : 106/4
-78. n. : 2/5
-79. n.t. : rectification selon 7C/1, B 2 05
+78. n.t. : 8/3
+79. n. : 2/5
+80. n.t. : rectification selon 7C/1, B 2 05
 (123)
-80. n.t. : 3/10, 4/3
-81. n. : section 8 du chap. V du titre II, 57A,
+81. n.t. : 3/10, 4/3
+82. n. : section 8 du chap. V du titre II, 57A,
 57B, 57C
 [Décision de la chambre constitutionnelle
 de la Cour de justice du 23 janvier 2025
 sur effet suspensif (ad 57A, 57B, 57C)
 ACST/3/2025]
-82. n. : 1/8, 1/9, 1/10, 1/11
+83. n. : 1/8, 1/9, 1/10, 1/11
 
 19.11.2019
 
@@ -2328,10 +2329,12 @@ ACST/3/2025]
 31.08.2021
 
 25.11.2022
+03.03.2023
 12.05.2023
 29.08.2023
 
 28.01.2023
+01.06.2025
 08.07.2023
 29.08.2023
 
