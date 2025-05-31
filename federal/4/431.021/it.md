@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/868"
 title: "Ordinanza del 21 novembre 2007 sull'armonizzazione dei registri (OArRa)"
 short: "OArRa"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/868/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2007-868-20220101-it-xml-7.xml"
+version: "2025-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/868/20250601/it/xml/fedlex-data-admin-ch-eli-cc-2007-868-20250601-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza <br>sull’armonizzazione dei registri
 
 (OArRa)
 
-del 21 novembre 2007 (Stato 1° gennaio 2022)
+del 21 novembre 2007 (Stato 1° giugno 2025)
 
 Il Consiglio federale svizzero,
 
@@ -96,7 +96,7 @@ I servizi competenti per i registri di cui all’articolo 2 LArRa (organi che te
 
 <sup>2</sup> L’UST può controllare la qualità dei dati inviati. In caso di invio di dati incompleto o errato, esso può richiedere un nuovo invio per lo stesso giorno di riferimento, determinando i dati da inviare nuovamente e il termine per l’invio.
 
-<sup>3</sup> Il contenuto e la periodicità degli invii dei dati sono disciplinati dall’ordinanza del 30 giugno 1993[^5] sull’esecuzione di rilevazioni statistiche federali.
+<sup>3</sup> Il contenuto e la periodicità degli invii dei dati sono disciplinati dall’ordinanza del 30 aprile 2025[^5] sulla statistica federale.[^6]
 
 ###### Art. 8 Invio dei dati dei registri cantonali all’UST
 
@@ -178,7 +178,7 @@ Il servizio di convalida controlla:
 
 <sup>1</sup> Se attraverso Sedex sono trasmessi dati per altri scopi delle autorità, la trasmissione dei dati avviene secondo le direttive dell’UST.
 
-<sup>2</sup> La riscossione di emolumenti da parte dell’UST è disciplinata dall’ordinanza del 25 giugno 2003[^6] sugli emolumenti e le indennità per le prestazioni di servizi statistici delle unità amministrative della Confederazione.
+<sup>2</sup> La riscossione di emolumenti da parte dell’UST è disciplinata dall’ordinanza del 25 giugno 2003[^7] sugli emolumenti e le indennità per le prestazioni di servizi statistici delle unità amministrative della Confederazione.
 
 ###### Art. 16 Protezione dei dati
 
@@ -196,21 +196,21 @@ L’Ufficio federale dell’informatica e della telecomunicazione rilascia a cia
 
 - a. verificare la loro firma elettronica;
 - b. autenticarli;
-- c. codificare i dati elettronici loro destinati.[^7]
+- c. codificare i dati elettronici loro destinati.[^8]
 
-<sup>4</sup> *...*[^8]
+<sup>4</sup> *...*[^9]
 
 # Sezione 5: Numero AVS
 
 ###### Art. 18 Notifica all’UCC dell’utilizzazione sistematica del numero AVS
 
-Il servizio ufficiale di cui all’articolo 9 LArRa notifica all’Ufficio centrale di compensazione dell’AVS (UCC) l’utilizzazione sistematica del numero AVS di cui all’articolo 134<sup>ter</sup> dell’ordinanza del 31 ottobre 1947[^9] sull’assicurazione per la vecchiaia e per i superstiti (OAVS) collettivamente per tutti gli organi del Cantone che tengono i registri di cui all’articolo 2 capoverso 2 LArRa.
+Il servizio ufficiale di cui all’articolo 9 LArRa notifica all’Ufficio centrale di compensazione dell’AVS (UCC) l’utilizzazione sistematica del numero AVS di cui all’articolo 134<sup>ter</sup> dell’ordinanza del 31 ottobre 1947[^10] sull’assicurazione per la vecchiaia e per i superstiti (OAVS) collettivamente per tutti gli organi del Cantone che tengono i registri di cui all’articolo 2 capoverso 2 LArRa.
 
 ###### Art. 19 Primo aggiornamento completo dei registri cantonali
 
 <sup>1</sup> Il servizio ufficiale di cui all’articolo 9 LArRa si assicura che tutti gli organi del Cantone che tengono i registri di cui all’articolo 2 capoverso 2 LArRa chiedano la prima attribuzione e comunicazione completa del numero AVS.
 
-<sup>2</sup> La procedura per l’attribuzione e la comunicazione del numero è disciplinata dagli articoli 133<sup>bis</sup> e 134<sup>quater</sup> OAVS[^10].
+<sup>2</sup> La procedura per l’attribuzione e la comunicazione del numero è disciplinata dagli articoli 133<sup>bis</sup> e 134<sup>quater</sup> OAVS[^11].
 
 <sup>3</sup> L’UST coordina l’attribuzione e la comunicazione d’intesa con l’UCC e i servizi ufficiali di cui all’articolo 9 LArRa.
 
@@ -226,7 +226,7 @@ Il servizio ufficiale di cui all’articolo 9 LArRa notifica all’Ufficio centr
 
 ###### Art. 21 Aggiornamento dei registri federali
 
-<sup>1</sup> La prima attribuzione e comunicazione completa del numero AVS ai registri federali di cui all’articolo 2 capoverso 1 è disciplinata dagli articoli 133<sup>bis</sup> e 134<sup>quater</sup> OAVS[^11].
+<sup>1</sup> La prima attribuzione e comunicazione completa del numero AVS ai registri federali di cui all’articolo 2 capoverso 1 è disciplinata dagli articoli 133<sup>bis</sup> e 134<sup>quater</sup> OAVS[^12].
 
 <sup>2</sup> L’UST coordina la comunicazione d’intesa con l’UCC e gli organi che tengono i registri.
 
@@ -302,17 +302,20 @@ Allegato
 
 # Modifica del diritto vigente
 
-....[^12]
+Le seguenti ordinanze sono modificate come segue:
+
+....[^13]
 
 [^1]: RS 431.02
-[^2]: Nuova espr. giusta l’all. n. II 14 dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 800). Di detta mod. è tenuto conto in tutto il presente testo.
+[^2]: Nuova espr. giusta l’all. cifra II n. 14 dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 800). Di detta mod. è tenuto conto in tutto il presente testo.
 [^3]: Nuovo testo giusta il n. 3 dell’all. all’O del 19 dic. 2008 sul censimento federale della popolazione, in vigore dal 1° feb. 2009 (RU 2009 241).
 [^4]: Introdotta dal n. 3 dell’all. all’O del 19 dic. 2008 sul censimento federale della popolazione, in vigore dal 1° feb. 2009 (RU 2009 241).
-[^5]: RS 431.012.1
-[^6]: RS 431.09
-[^7]: Nuovo testo giusta il n. II 7 dell’all. all’O del 23 nov. 2016 sulla firma elettronica, in vigore dal 1° gen. 2017 (RU 2016 4667).
-[^8]: Abrogato dal n. II 7 dell’all. all’O del 23 nov. 2016 sulla firma elettronica, con effetto dal 1° gen. 2017 (RU 2016 4667).
-[^9]: RS 831.101
+[^5]: RS 431.011
+[^6]: Nuovo testo giusta l’all. 3 n. 5 dell’O del 30 apr. 2025 sulla statistica federale, in vigore dal 1° giu. 2025 (RU 2025 318).
+[^7]: RS 431.09
+[^8]: Nuovo testo giusta la cifra II n. 7 dell’all. all’O del 23 nov. 2016 sulla firma elettronica, in vigore dal 1° gen. 2017 (RU 2016 4667).
+[^9]: Abrogato dalla cifra II n. 7 dell’all. all’O del 23 nov. 2016 sulla firma elettronica, con effetto dal 1° gen. 2017 (RU 2016 4667).
 [^10]: RS 831.101
 [^11]: RS 831.101
-[^12]: Le mod. possono essere consultate alla RU 2007 6719.
+[^12]: RS 831.101
+[^13]: Le mod. possono essere consultate alla RU 2007 6719.
