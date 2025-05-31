@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "172.5"
 title: "Verordnung über die strategische Führung und den Einsatz der kantonalen Führungsorganisation"
 lang: "de"
-version: "2024-01-01"
-source: "https://zh.odat.ch/cc/172.5-123.html"
+version: "2025-06-01"
+source: "https://zh.odat.ch/cc/172.5-129.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21703"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -154,15 +154,33 @@ Ist rechtzeitiges Handeln des Regierungsrates nicht möglich, trifft an dessen S
 
 Besteht bei einer ausserordentlichen Lage in den Städten Zürich oder Winterthur ein über deren Gebiet hinausreichendes Schadensrisiko, entscheidet der Regierungsrat, ob die Gesamtleitung der Einsätze auch in den Städten beim Kanton liegt.
 
-# D. Andere Lagen
+# D. ABC-Schutz[^7]
 
-###### § 16
+###### § 16[^7] Vorsorgeleistungen
+
+<sup>1</sup> Der Fachstab prüft periodisch, ob die Vorsorgeleistungen der Partnerorganisationen gemäss § 3 der Verordnung über den ABC-Schutz vom 26. Februar 2025[^8], insbesondere im Hinblick auf eskalierende A-, B- und C-Ereignisse, den Vorgaben des Regierungsrates entsprechen.
+
+<sup>2</sup> Er sorgt dafür, dass erkannte Defizite rasch behoben werden.
+
+###### § 17[^9] Unterstützung bei der Ereignisbewältigung
+
+<sup>1</sup> Die Partnerorganisationen stellen im Rahmen ihrer Möglichkeiten zusätzliche Einsatzkräfte und zusätzliches Einsatzmaterial zur Verfügung, wenn ein A-, B- oder C-Ereignis nicht durch die ABC-Wehr bewältigt werden kann.
+
+<sup>2</sup> Auf Antrag einer Partnerorganisation an die Kommandantin oder den Kommandanten der Kantonspolizei kann der Fachstab den Einsatz dieser Mittel leiten.
+
+###### § 18[^9] Zusammenarbeit mit Bund, Kantonen und Gemeinden
+
+<sup>1</sup> Der Fachstab koordiniert im Ereignisfall die Zusammenarbeit mit Bund, Kantonen und Gemeinden. Er kann hierzu Vereinbarungen mit den zuständigen Stellen abschliessen.
+
+<sup>2</sup> Ist Gefahr im Verzug, trifft die Kommandantin oder der Kommandant der Kantonspolizei die nötigen Vorkehren.
+
+# E. Andere Lagen[^9]
+
+###### § 19[^10]
 
 <sup>1</sup> Die Gemeinden melden der Kantonspolizei ihre Führungsorgane.
 
 <sup>2</sup> Schliessen sich mehrere Gemeinden zu einem Sicherheitsverbund zusammen, bilden sie eine gemeinsame Führungsorganisation.
-
-<sup>3</sup> Unterstützt die Kantonspolizei eine Gemeinde bei der Bewältigung eines Ereignisses, übernimmt sie die Gesamtleitung.
 
 [^1]: OS 66, 249; Begründung siehe ABl 2011, 93.
 [^2]: Inkrafttreten: 1. April 2011.
@@ -170,3 +188,7 @@ Besteht bei einer ausserordentlichen Lage in den Städten Zürich oder Winterthu
 [^4]: Eingefügt durch RRB vom 17. März 2021 (OS 76, 116; ABl 2021-03-26). In Kraft seit 1. Mai 2021.
 [^5]: Fassung gemäss RRB vom 17. März 2021 (OS 76, 116; ABl 2021-03-26). In Kraft seit 1. Mai 2021.
 [^6]: Fassung gemäss RRB vom 12. Dezember 2023 (OS 78, 547; ABl 2023-12-15). In Kraft seit 1. Januar 2024.
+[^7]: Fassung gemäss RRB vom 26. Februar 2025 (OS 80, 113; ABl 2025-03-28). In Kraft seit 1. Juni 2025.
+[^8]: LS 528.1.
+[^9]: Eingefügt durch RRB vom 26. Februar 2025 (OS 80, 113; ABl 2025-03-28). In Kraft seit 1. Juni 2025.
+[^10]: Nummerierung gemäss RRB vom 26. Februar 2025 (OS 80, 113; ABl 2025-03-28). In Kraft seit 1. Juni 2025.
