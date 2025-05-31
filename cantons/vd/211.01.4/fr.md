@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "211.01.4"
 title: "RÈGLEMENT sur les médiateurs civils agréés"
 lang: "fr"
-version: "2024-07-15"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/0757b431-b9f9-4fb9-be63-3a28d5a204f9/html"
+version: "2025-06-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/158f37d4-4cbb-40f5-b35b-145ca30d1b8b/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24259"
 format: "portal-html"
 ---
@@ -148,13 +148,13 @@ arrête
 
 ###### Art. 14 Rémunération du médiateur[^13]
 
-<sup>1</sup> Lorsque l'assistance judiciaire a été octroyée en application de l'article 39c CDPJ[^1] ou que les parties ont droit à la gratuité de la médiation en application de l'art. 218 al. 2 CPC, la rémunération du médiateur est fixée selon le tarif horaire suivant:
+<sup>1</sup> Lorsque l'assistance judiciaire a été octroyée en application de l'article 39c CDPJ ou que les parties ont droit à la gratuité de la médiation en application de l'art. 218 al. 2 CPC, la rémunération du médiateur est fixée à un tarif horaire de 180 francs.
 
-- a. Séances de médiation avec les parties: 180 fr.
-- b. Entretiens séparés avec les parties: 180 fr.
-- c. Autres opérations: 80 fr.
+- a. ...
+- b. ...
+- c. ...
 
-<sup>2</sup> Les débours sont forfaitairement compris dans le tarif horaire. L'éventuel déplacement est défrayé à hauteur de 70 centimes par kilomètre.
+<sup>2</sup> Les débours du médiateur sont fixés conformément à l'art. 3bis al. 1 RAJ. L'éventuel déplacement est défrayé à hauteur de 70 centimes par kilomètre.
 
 <sup>3</sup> La décision fixant l'indemnité est une décision distincte du jugement au fond, prise par le juge délégué de l'autorité compétente au fond, à l'issue de la médiation.
 
