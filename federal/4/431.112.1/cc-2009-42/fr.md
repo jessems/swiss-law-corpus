@@ -4,8 +4,8 @@ sr: "431.112.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/42"
 title: "Ordonnance du 19 décembre 2008 sur le recensement fédéral de la population (Ordonnance sur le recensement)"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/42/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2009-42-20220101-fr-xml-5.xml"
+version: "2025-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/42/20250601/fr/xml/fedlex-data-admin-ch-eli-cc-2009-42-20250601-fr-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance<br>sur le recensement fédéral de la population
 
 (Ordonnance sur le recensement)
 
-du 19 décembre 2008 (État le 1<sup>er</sup> janvier 2022)
+du 19 décembre 2008 (État le 1<sup>er</sup> juin 2025)
 
 Le Conseil fédéral suisse,
 
@@ -162,13 +162,13 @@ L’identificateur fédéral de bâtiment et l’identificateur fédéral de log
 
 <sup>3</sup> Les personnes sont interrogées à leur domicile principal.
 
-<sup>4</sup> L’objet et les modalités de réalisation de l’enquête sont réglés dans l’annexe de l’ordonnance du 30 juin 1993 sur les relevés statistiques[^6].
+<sup>4</sup> L’objet et les modalités de réalisation de l’enquête sont réglés dans l’annexe 1 de l’ordonnance du 30 avril 2025 sur la statistique fédérale[^6].[^7]
 
 ###### Art. 12 Enquêtes thématiques
 
 <sup>1</sup> Les enquêtes thématiques sont réalisées sous forme d’enquête téléphonique assistée par ordinateur. Celle-ci peut être complétée par une enquête en face à face assistée par ordinateur ou par une enquête écrite réalisée à l’aide d’un questionnaire imprimé ou électronique.
 
-<sup>2</sup> L’objet et les modalités de réalisation de chaque enquête sont réglés dans l’annexe de l’ordonnance du 30 juin 1993 sur les relevés statistiques[^7].
+<sup>2</sup> L’objet et les modalités de réalisation de chaque enquête sont réglés dans l’annexe 1 de l’ordonnance du 30 avril 2025 sur la statistique fédérale[^8].[^9]
 
 ###### Art. 13 Enquêtes Omnibus
 
@@ -178,7 +178,7 @@ L’identificateur fédéral de bâtiment et l’identificateur fédéral de log
 
 <sup>3</sup> Les instituts de science et de recherche peuvent, en collaboration avec l’OFS ou avec d’autres unités administratives de la Confédération, demander que des thèmes ou des questions soient traités, à condition d’en supporter les coûts.
 
-<sup>4</sup> L’objet et les modalités de réalisation de chaque enquête sont réglés dans l’annexe de l’ordonnance du 30 juin 1993 sur les relevés statistiques[^8].
+<sup>4</sup> L’objet et les modalités de réalisation de chaque enquête sont réglés dans l’annexe 1 de l’ordonnance du 30 avril 2025 sur la statistique fédérale[^10].[^11]
 
 ###### Art. 14 Enquêtes de contrôle
 
@@ -188,9 +188,9 @@ L’identificateur fédéral de bâtiment et l’identificateur fédéral de log
 
 ###### Art. 15 Obligation de renseigner
 
-<sup>1</sup> L’obligation de renseigner est réglée, pour chaque type d’enquête, dans l’annexe de l’ordonnance du 30 juin 1993 sur les relevés statistiques[^9].
+<sup>1</sup> L’obligation de renseigner est réglée, pour chaque type d’enquête, dans l’annexe 1 de l’ordonnance du 30 avril 2025 sur la statistique fédérale[^12].[^13]
 
-<sup>2</sup> Ne sont pas tenues à l’obligation de renseigner les personnes qui bénéficient de privilèges, d’immunités et de facilités en vertu de l’art. 2, al. 2, de la loi du 22 juin 2007 sur l’État hôte[^10] et qui sont en possession d’une carte de légitimation du Département fédéral des affaires étrangères.
+<sup>2</sup> Ne sont pas tenues à l’obligation de renseigner les personnes qui bénéficient de privilèges, d’immunités et de facilités en vertu de l’art. 2, al. 2, de la loi du 22 juin 2007 sur l’État hôte[^14] et qui sont en possession d’une carte de légitimation du Département fédéral des affaires étrangères.
 
 <sup>3</sup> L’obligation de renseigner vaut également pour les enquêtes de contrôle. Si l’enquête de contrôle est combinée avec une autre enquête statistique de l’OFS, l’obligation de renseigner est régie par les dispositions applicables à cette dernière enquête.
 
@@ -211,6 +211,17 @@ L’identificateur fédéral de bâtiment et l’identificateur fédéral de log
 <sup>2</sup> Les enquêtes électroniques sont réalisées via Internet. Les questionnaires utilisés pour ces enquêtes ont la même structure que les questionnaires imprimés correspondants.
 
 <sup>3</sup> Les enquêtes électroniques sont réalisées sous forme cryptée et sécurisée.
+
+###### Art. 17a[^15] Prise en charge des taxes postales
+
+<sup>1</sup>
+
+L’OFS prend à sa charge les taxes postales dues pour les envois ci-après effectués lors des recensements fédéraux:
+
+- a. les envois jusqu’à concurrence de 20 kilos échangés entre les autorités et les services de la Confédération, des cantons et des communes;
+- b. les envois jusqu’à concurrence de 5 kilos échangés entre les autorités et les services communaux d’une part et les commissions de recensement et les agents recenseurs nommés par eux d’autre part.
+
+<sup>2</sup> Les cantons et les communes peuvent facturer à l’OFS les taxes postales que les recensements fédéraux leur occasionnent.
 
 ###### Art. 18 Exploitation des enquêtes et publication des résultats
 
@@ -248,9 +259,9 @@ L’OFS publie les chiffres suivants de la population résidante:
 
 ###### Art. 22 Densification des enquêtes thématiques
 
-<sup>1</sup> La densification de chaque enquête thématique est réglée dans l’annexe de l’ordonnance du 30 juin 1993 sur les relevés statistiques[^11].
+<sup>1</sup> La densification de chaque enquête thématique est réglée dans l’annexe 1 de l’ordonnance du 30 avril 2025 sur la statistique fédérale[^16].[^17]
 
-<sup>2</sup> Elle est en principe homogène sur l’ensemble du territoire cantonal. Les exceptions sont fixées dans l’annexe de l’ordonnance du 30 juin 1993 sur les relevés statistiques.
+<sup>2</sup> Elle est en principe homogène sur l’ensemble du territoire cantonal. Les exceptions sont fixées dans l’annexe 1 de l’ordonnance sur la statistique fédérale.[^18]
 
 <sup>3</sup> La demande de densification doit être adressée à l’OFS au plus tard 9 mois avant le début de l’enquête.
 
@@ -270,7 +281,7 @@ L’enquête Omnibus ne peut être densifiée.
 
 <sup>1</sup> Les personnes qui exécutent des tâches en rapport avec les enquêtes statistiques sont soumises au secret de fonction; elles sont tenues de garder secrètes toutes les informations dont elles ont connaissance pendant l’enquête et toutes les données personnelles figurant dans les documents d’enquête et sur les supports de données.
 
-<sup>2</sup> L’obligation au secret en vertu de l’art. 14, al. 2, de la loi du 9 octobre 1992 sur la statistique fédérale[^12] s’applique également aux rapports avec les autorités.
+<sup>2</sup> L’obligation au secret en vertu de l’art. 14, al. 2, de la loi du 9 octobre 1992 sur la statistique fédérale[^19] s’applique également aux rapports avec les autorités.
 
 <sup>3</sup> La violation du secret de fonction reste punissable après la fin des rapports de service ou des rapports contractuels.
 
@@ -290,7 +301,7 @@ L’enquête Omnibus ne peut être densifiée.
 
 <sup>5</sup> L’identificateur de personne est pseudonymisé.
 
-<sup>6</sup> L’art. 16, al. 3, LHR[^13] est réservé.
+<sup>6</sup> L’art. 16, al. 3, LHR[^20] est réservé.
 
 ###### Art. 27 Destruction des documents d’enquête et des supports de données
 
@@ -300,7 +311,7 @@ L’organe responsable de l’enquête détruit les documents d’enquête et le
 
 ###### Art. 28 Abrogation du droit en vigueur
 
-L’ordonnance du 13 janvier 1999 sur le recensement fédéral de la population de l’an 2000[^14] est abrogée.
+L’ordonnance du 13 janvier 1999 sur le recensement fédéral de la population de l’an 2000[^21] est abrogée.
 
 ###### Art. 29 Modification du droit en vigueur
 
@@ -318,7 +329,7 @@ La modification du droit en vigueur est réglée dans l’annexe.
 
 <sup>1</sup> Si les registres des habitants ne sont pas en mesure d’attribuer à toutes les personnes de leur ressort un identificateur fédéral de logement d’ici au 31 décembre 2010, ils procèdent à la formation des ménages par l’attribution d’un numéro de ménage.
 
-<sup>2</sup> Les numéros de ménage sont attribués conformément au catalogue officiel des caractères au sens de l’art. 4, al. 4, LHR[^15].
+<sup>2</sup> Les numéros de ménage sont attribués conformément au catalogue officiel des caractères au sens de l’art. 4, al. 4, LHR[^22].
 
 <sup>3</sup> Dès le 31 décembre 2010, les numéros de ménage sont livrés trimestriellement à l’OFS, avec les autres données, jusqu’à ce que le registre des habitants ait attribué un identificateur fédéral de logement à toutes les personnes de son ressort.
 
@@ -334,21 +345,28 @@ Annexe
 
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
 
-…[^16]
+…[^23]
 
 [^1]: RS 431.112
 [^2]: RS 431.02
 [^3]: RS 431.021
 [^4]: Nouvelle expression selon l’annexe ch. II 15 de l’O du 17 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 800).
 [^5]: RS 431.02
-[^6]: RS 431.012.1
-[^7]: RS 431.012.1
-[^8]: RS 431.012.1
-[^9]: RS 431.012.1
-[^10]: RS 192.12
-[^11]: RS 431.012.1
-[^12]: RS 431.01
-[^13]: RS 431.02
-[^14]: [RO 1999 921, 2003 3687 annexe ch. II 3, 2006 1945 annexe 3 ch. 9]
-[^15]: RS 431.02.Le catalogue officiel des caractères est accessible en ligne sur le portail de l’OFS à l’adresse www.bfs.admin.ch/bfs/portal/fr/index/news/00/00/publikationen.html et peut être commandé à l’OFS, Espace de l’Europe 10, 2010 Neuchâtel.
-[^16]: Les mod. peuvent être consultées au RO 2009 241.
+[^6]: RS 431.011
+[^7]: Nouvelle teneur selon l’annexe 3 ch. 6 de l’O du 30 avr. 2025 sur la statistique fédérale, en vigueur depuis le 1er juin 2025 (RO 2025 318).
+[^8]: RS 431.011
+[^9]: Nouvelle teneur selon l’annexe 3 ch. 6 de l’O du 30 avr. 2025 sur la statistique fédérale, en vigueur depuis le 1er juin 2025 (RO 2025 318).
+[^10]: RS 431.011
+[^11]: Nouvelle teneur selon l’annexe 3 ch. 6 de l’O du 30 avr. 2025 sur la statistique fédérale, en vigueur depuis le 1er juin 2025 (RO 2025 318).
+[^12]: RS 431.011
+[^13]: Nouvelle teneur selon l’annexe 3 ch. 6 de l’O du 30 avr. 2025 sur la statistique fédérale, en vigueur depuis le 1er juin 2025 (RO 2025 318).
+[^14]: RS 192.12
+[^15]: Introduit par l’annexe 3 ch. 6 de l’O du 30 avr. 2025 sur la statistique fédérale, en vigueur depuis le 1er juin 2025 (RO 2025 318).
+[^16]: RS 431.011
+[^17]: Nouvelle teneur selon l’annexe 3 ch. 6 de l’O du 30 avr. 2025 sur la statistique fédérale, en vigueur depuis le 1er juin 2025 (RO 2025 318).
+[^18]: Nouvelle teneur selon l’annexe 3 ch. 6 de l’O du 30 avr. 2025 sur la statistique fédérale, en vigueur depuis le 1er juin 2025 (RO 2025 318).
+[^19]: RS 431.01
+[^20]: RS 431.02
+[^21]: [RO 1999 921; 2003 3687 annexe ch. II 3; 2006 1945 annexe 3 ch. 9]
+[^22]: RS 431.02.Le catalogue officiel des caractères est accessible en ligne sur le portail de l’OFS à l’adresse www.bfs.admin.ch/bfs/portal/fr/index/news/00/00/publikationen.html et peut être commandé à l’OFS, Espace de l’Europe 10, 2010 Neuchâtel.
+[^23]: Les mod. peuvent être consultées au RO 2009 241.
