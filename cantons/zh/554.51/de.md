@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "554.51"
 title: "Hundeverordnung"
 lang: "de"
-version: "2025-01-01"
-source: "https://zh.odat.ch/cc/554.51-127.html"
+version: "2025-06-01"
+source: "https://zh.odat.ch/cc/554.51-129.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22888"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -41,18 +41,13 @@ Das Veterinäramt trifft Abklärungen und Massnahmen nach §§ 17–19 HuG
 - a. bei Meldungen nach § 16 HuG,
 - b. bei einer bestehenden oder zu erwartenden Gefährdung der Sicherheit von Mensch und Tier durch einen Hund.
 
+###### § 3a[^3] Zentrale Hundedatenbank
+
+Zentrale Datenbank zur Registrierung der Hunde ist die nationale Datenbank AMICUS für Hunde (zentrale Hundedatenbank).
+
 # B. Rassetypen
 
-###### § 4 Hunde der Rassetypenliste I
-
-<sup>1</sup> Zur Rassetypenliste I im Sinne von § 7 Abs. 2 lit. a HuG zählen Hunde, die
-
-- a. nicht der Rassetypenliste II zuzuordnen sind und
-- b. nicht von Elterntieren abstammen, die beide zu einer der im Anhang zu dieser Verordnung genannten oder ähnlich kleinwüchsigen Rassen gehören.
-
-<sup>2</sup> Verfügt die Halterin oder der Halter über Abstammungsnachweise, hat sie oder er diese vorzuweisen.
-
-<sup>3</sup> Werden keine Abstammungsnachweise vorgelegt oder ist die Zuordnung des Hundes aus anderen Gründen zweifelhaft, entscheidet darüber das Veterinäramt.
+###### § 4[^4]
 
 ###### § 5 Hunde der Rassetypenliste II – a. Zuordnung
 
@@ -62,7 +57,7 @@ Das Veterinäramt trifft Abklärungen und Massnahmen nach §§ 17–19 HuG
 - b. Bull Terrier und American Bull Terrier,
 - c. Staffordshire Bull Terrier,
 - d. American Pit Bull Terrier, Pit Bull Terrier, Bandog und Basicdog,
-- e. [^3] Rottweiler.
+- e. [^5] Rottweiler.
 
 <sup>2</sup> Verfügt die Halterin oder der Halter über Abstammungsnachweise, hat sie oder er diese vorzuweisen.
 
@@ -72,7 +67,7 @@ Das Veterinäramt trifft Abklärungen und Massnahmen nach §§ 17–19 HuG
 
 <sup>1</sup> Als Erwerb von oder Zuzug mit Hunden im Sinne von § 8 Abs. 1 HuG gilt die Haltung eines Hundes der Rassetypenliste II im Kanton Zürich.
 
-<sup>2</sup> Als Zucht im Sinne von § 8 Abs. 1 HuG gelten die unter dem Begriff Züchten gefassten Handlungen nach Art. 2 Abs. 3 lit. i der Tierschutzverordnung vom 23. April 2008 (TSchV)[^4], sofern die Hündin oder der Rüde der Rassetypenliste II angehört.
+<sup>2</sup> Als Zucht im Sinne von § 8 Abs. 1 HuG gelten die unter dem Begriff Züchten gefassten Handlungen nach Art. 2 Abs. 3 lit. i der Tierschutzverordnung vom 23. April 2008 (TSchV)[^6], sofern die Hündin oder der Rüde der Rassetypenliste II angehört.
 
 <sup>3</sup> Die Haltung und die Zucht von Hunden der Rassetypenliste II sind verboten. Ausgenommen sind
 
@@ -84,151 +79,196 @@ Das Veterinäramt trifft Abklärungen und Massnahmen nach §§ 17–19 HuG
 - a. ein Fall von Abs. 3 lit. a vorliegt,
 - b. im Rahmen der Haltebewilligung nach § 30 HuG eine entsprechende Auflage verfügt worden ist.
 
-# C. Praktische Hundeausbildung
+# C. Ausbildungsverpflichtung[^7]
 
-###### § 7 Allgemein
+###### § 7[^7] Grundsatz
 
-<sup>1</sup> Die praktische Hundeausbildung im Sinne von § 7 Abs. 1 HuG ist mit Hunden der Rassetypenliste I zu besuchen.
+<sup>1</sup> Zum Besuch der theoretischen und praktischen Hundeausbildung ist verpflichtet, wer in einer Zürcher Gemeinde niedergelassen ist und einen Hund für mindestens drei Monate hält.
 
-<sup>2</sup> Die Ausbildung besteht aus der Welpenförderung, dem Junghundekurs und unter den Voraussetzungen von § 10 Abs. 1 dem Erziehungskurs. Mit Hunden, die in gemeldeten Tierheimen nach Art. 101 Abs. 1 lit. a TSchV gehalten werden, muss nur die Welpenförderung besucht werden.
+<sup>2</sup> Die Ausbildung muss bei einer Ausbildnerin oder einem Ausbildner erfolgen, die oder der über eine entsprechende Bewilligung des Veterinäramtes verfügt.
 
-<sup>3</sup> Die Kurse umfassen praktische Übungslektionen und die Aufklärung der Halterinnen und Halter über ihre Pflichten. Die Gesundheitsdirektion bestimmt den Inhalt der Kurse in einem Reglement.
+###### § 8[^7] Ausnahmen von der theoretischen Ausbildung
 
-<sup>4</sup> Die Kurse sind bei Hundeausbilderinnen oder -ausbildern zu besuchen, die über eine Bewilligung nach § 15 verfügen.
+<sup>1</sup> Keine Pflicht zur theoretischen Ausbildung besteht für
 
-###### § 8 Welpenförderung
+- a. Personen, die in den letzten zehn Jahren einen Hund für mindestens sechs Monate in Folge gehalten haben,
+- b. Personen, die den Hund von ihrer Ehepartnerin oder ihrem Ehepartner oder ihrer Lebenspartnerin oder ihrem Lebenspartner übernehmen, wenn der Hund seit mindestens sechs Monaten im gemeinsamen Haushalt lebt,
+- c. sehbehinderte Personen, die einen Blindenführhund einer von der Invalidenversicherung anerkannten Blindenführhundeschule übernehmen.
 
-<sup>1</sup> Die Halterin oder der Halter eines Welpen hat mit diesem zwischen dessen 8. und 16. Lebenswoche die Welpenförderung zu besuchen.
+<sup>2</sup> Massgebend sind die Daten der zentralen Hundedatenbank. Liegen keine entsprechenden Daten vor, sind andere Nachweise zulässig.
 
-<sup>2</sup> Die Lernziele der Welpenförderung sind
+###### § 9[^7] Ausnahmen von der praktischen Hundeausbildung
 
-- a. der Aufbau der Bindung des Hundes zur Halterin oder zum Halter,
-- b. die Förderung von erwünschtem Verhalten des Welpen,
-- c. die Sozialisation mit Menschen und Artgenossen sowie die Gewöhnung an die Umwelt,
-- d. die Anwendung tiergerechter Erziehungsmethoden,
-- e. das Wahrnehmen und Umsetzen der Pflichten als Halterin oder als Halter.
+<sup>1</sup> Keine Pflicht zur praktischen Hundeausbildung besteht
 
-<sup>3</sup> Die Welpenförderung umfasst mindestens vier praktische Übungslektionen zu mindestens 50 Minuten. Die Lektionen sind an verschiedenen Tagen zu besuchen.
+- a. für Personen, die einen Hund halten, der bei seinem Erwerb oder beim Zuzug der Person in den Kanton älter als zehn Jahre ist,
+- b. für Personen, die in den Kanton zuziehen, wenn sie eine praktische Hundeausbildung absolviert haben, die gemäss Bestätigung des Veterinäramtes gleichwertig ist,
+- c. für Personen, die den Hund von ihrer Ehepartnerin oder ihrem Ehepartner oder ihrer Lebenspartnerin oder ihrem Lebenspartner übernehmen, wenn der Hund seit mindestens sechs Monaten im gemeinsamen Haushalt lebt,
+- d. für Personen, die gemäss § 16 d Abs. 1 eine Bewilligung als Hundeausbildnerin oder Hundeausbildner haben,
+- e. bei Hunden, die in der zentralen Hundedatenbank auf ein Tierheim registriert sind, ausgenommen jene, die ein Tierheim aus dem Ausland eingeführt hat, um sie in der Schweiz zu platzieren,
+- f. für Personen, die einen Assistenzhund von einer von der Invalidenversicherung anerkannten Schule oder Ausbildungsvereinigung halten,
+- g. für Personen, die als Milizhundeführerin oder -führer während der Rekrutenschule oder als Instruktorin oder Instruktor einen Hund der Armee übernehmen, wenn der Hund in der Armee eingesetzt wird oder für einen solchen Einsatz vorgesehen ist,
+- h. bei Hunden, die für den Sicherheitsdienst der Polizei oder einer Strafvollzugsanstalt oder beim Grenzwachtkorps eingesetzt werden oder für einen solchen Einsatz vorgesehen sind,
+- i. bei vom Bundesamt für Umwelt anerkannten Herdenschutzhunden.
 
-###### § 9 Junghundekurs
+<sup>2</sup> Das Veterinäramt kann eine Person auf Gesuch von der praktischen Hundeausbildung befreien, wenn sie
 
-<sup>1</sup> Die Halterin oder der Halter eines Junghundes hat mit diesem bis zu dessen 18. Lebensmonat den Junghundekurs zu besuchen.
+- a. aus gesundheitlichen Gründen die Ausbildung nicht absolvieren kann,
+- b. einen kranken oder verhaltensauffälligen Hund hält, mit dem keine praktische Hundeausbildung durchgeführt werden kann.
 
-<sup>2</sup> Die Lernziele des Junghundekurses sind
+# D. Ausbildung[^3]
 
-- a. das Erreichen eines Grundgehorsams des Hundes,
-- b. das korrekte Anbinden und Führen des Hundes an der Leine,
-- c. das tiergerechte und sichere Führen des Hundes in der Umwelt sowie bei der Begegnung mit Menschen, Artgenossen und anderen Tieren, insbesondere Wildtieren,
-- d. eine dem Entwicklungsstand des Hundes angemessene Weiterführung und Vertiefung der Lernziele der Welpenförderung,
-- e. die Umsetzung der für ein sicheres Führen des Hundes bedeutsamen Grundsätze im Zusammenleben mit dem Hund.
+###### § 10[^7] Theoretische Ausbildung – a. Ziel und Inhalt
 
-<sup>3</sup> Der Junghundekurs umfasst mindestens zehn praktische Übungslektionen zu mindestens 50 Minuten. Die Lektionen sind an mindestens zehn verschiedenen Tagen zu besuchen. Sie sind teilweise innerhalb und teilweise ausserhalb des Übungsgeländes abzuhalten.
+<sup>1</sup> Die theoretische Ausbildung vermittelt Grundwissen in folgenden Bereichen:
 
-###### § 10 Erziehungskurs
+- a. rechtliche Vorgaben für die Hundehaltung,
+- b. Bedürfnisse, Sozialverhalten und Lernweise eines Hundes,
+- c. Einsatz von Hilfsmitteln der Hundehaltung und Hundeerziehung,
+- d. zeitlicher und finanzieller Aufwand der Hundehaltung.
 
-<sup>1</sup> Die Halterin oder der Halter eines Hundes muss mit diesem in folgenden Fällen einen Erziehungskurs besuchen:
+<sup>2</sup> Das Veterinäramt bestimmt die Lernziele und die Ausbildungsinhalte.
 
-- a. Sie oder er hat den Hund übernommen, als dieser zwischen 16 Wochen und 18 Monate alt war, wobei der Hund die Welpenförderung nicht oder nicht vollständig besucht hat. Der Erziehungskurs ist innert eines Jahres nach Abschluss des Junghundekurses zu besuchen.
-- b. Sie oder er hat den Hund übernommen oder ist mit diesem zugezogen, als dieser zwischen 18 Monate und acht Jahre alt war. Der Erziehungskurs ist innert eines Jahres nach der Übernahme oder dem Zuzug zu besuchen.
-- c. Sie oder er hat mit dem Hund die Welpenförderung oder den Junghundekurs nicht besucht, obwohl sie oder er den Hund im fraglichen Alter im Kanton gehalten hat.
+###### § 11[^7] b. Zeitpunkt und Umfang
 
-<sup>2</sup> Lernziel des Erziehungskurses ist die der Reife und dem Ausbildungsstand des Hundes angemessene Vertiefung der Inhalte des Junghundekurses.
+<sup>1</sup> Die theoretische Ausbildung ist frühestens ein Jahr vor und spätestens zwei Monate nach Beginn der Hundehaltung bzw. dem Zuzug in den Kanton zu besuchen.
 
-<sup>3</sup> Der Erziehungskurs umfasst
+<sup>2</sup> Die theoretische Ausbildung umfasst einen durchschnittlichen Lernaufwand von zwei Stunden und den Zeitaufwand für die Prüfung.
 
-- a. in den Fällen von Abs. 1 lit. a und b mindestens zehn praktische Übungslektionen zu mindestens 50 Minuten, wobei die Lektionen an mindestens fünf verschiedenen Tagen zu besuchen sind,
-- b. im Fall von Abs. 1 lit. c mindestens 20 praktische Übungslektionen zu mindestens 50 Minuten, wobei die Lektionen an mindestens zehn verschiedenen Tagen zu besuchen sind.
+###### § 12[^7] c. Abschluss
 
-<sup>4</sup> Die Lektionen sind teilweise innerhalb und teilweise ausserhalb des Übungsgeländes abzuhalten.
+<sup>1</sup> Die theoretische Ausbildung wird mit einer Prüfung abgeschlossen.
 
-###### § 11 Lernziele für Nutzhunde
+<sup>2</sup> Das Veterinäramt gibt die Prüfungsfragen vor.
 
-Für Nutzhunde nach Art. 69 Abs. 2 TSchV können die Lernziele der Welpenförderung, des Junghunde- und des Erziehungskurses dem Einsatzzweck angepasst werden.
+<sup>3</sup> Die Ausbildnerin oder der Ausbildner trägt das erfolgreiche Absolvieren der Ausbildung innert zehn Tagen in der zentralen Hundedatenbank ein, sofern die Kursabsolventin oder der Kursabsolvent dort bereits erfasst ist.
 
-###### § 12 Anrechnung anderer Ausbildungen
+<sup>4</sup> Sie oder er stellt der Absolventin oder dem Absolventen innert dieser Frist eine schriftliche Prüfungsbestätigung zu. Die Kursabsolventin oder der Kursabsolvent reicht die Bestätigung mit der Anmeldung des Hundes, aber spätestens innerhalb von drei Monaten nach Beginn der Hundehaltung der Gemeinde ein.
 
-<sup>1</sup> Die zur Erlangung des praktischen Sachkundenachweises nach Art. 68 Abs. 2 TSchV besuchten Lektionen werden dem Junghundekurs beziehungsweise dem Erziehungskurs vollumfänglich angerechnet.
+###### § 13[^7] Praktische Hundeausbildung – a. Ziel
 
-<sup>2</sup> Andere von der Halterin oder vom Halter besuchte Ausbildungen werden angerechnet, soweit sie Inhalte der praktischen Hundeausbildung nach dieser Verordnung abdecken und durch Hundeausbilderinnen oder -ausbilder mit Bewilligung nach § 15 erteilt wurden.
+<sup>1</sup> Die praktische Hundeausbildung bezweckt:
 
-###### § 13 Bestätigung
+- a. Förderung der Bindung und Beziehung des Hundes zur Hundehalterin oder zum Hundehalter,
+- b. Erkennen und Verstehen der Körpersprache des Hundes,
+- c. Befähigung der Hundehalterin oder des Hundehalters zur Grunderziehung des Hundes,
+- d. tiergerechtes und sicheres Führen des Hundes auch in anspruchsvollen Alltagssituationen,
+- e. Vermittlung der Methoden zur Maulkorbgewöhnung.
 
-<sup>1</sup> Nach erfolgreichem Abschluss eines Kurses stellt die Hundeausbilderin oder der Hundeausbilder der Halterin oder dem Halter eine Bestätigung aus:
+<sup>2</sup> Das Veterinäramt legt die Lernziele fest.
 
-- a. über den Besuch der Welpenförderung, des Junghundekurses oder des Erziehungskurses,
-- b. über den Bestand der praktischen Sachkunde nach Art. 68 Abs. 2 TSchV, sofern die Voraussetzungen hierfür erfüllt sind.
+<sup>3</sup> Alle Lektionen sind von der in der zentralen Hundedatenbank eingetragenen Hundehalterin oder dem Hundehalter mit dem dort registrierten Hund zu besuchen.
 
-<sup>2</sup> Die Gesundheitsdirektion regelt das Nähere in einem Reglement.
+<sup>4</sup> Die Ausbildnerin oder der Ausbildner prüft die Identität der Hundehalterin oder des Hundehalters anhand eines amtlichen Ausweises und kontrolliert, ob die Personalien der Hundehalterin oder des Hundehalters und die beim Hund abgelesene Mikrochipnummer mit den Angaben auf dem Hundeausweis oder auf der Registrierungsbestätigung der Hundedatenbank übereinstimmen.
 
-<sup>3</sup> Ist die Erteilung der Bestätigung umstritten, entscheidet das Veterinäramt darüber mittels Verfügung.
+<sup>5</sup> Die Lektionen finden innerhalb und ausserhalb eines Übungsgeländes statt.
 
-<sup>4</sup> Die Hundehalterinnen und -halter weisen dem Veterinäramt und anderen für den Vollzug der Hundegesetzgebung zuständigen Behörden Bestätigungen auf Verlangen vor.
+###### § 14[^7] b. Zeitpunkt und Umfang
 
-###### § 14 Nachweis und Kontrolle
+<sup>1</sup> Die praktische Hundeausbildung beginnt frühestens nach Vollendung des sechsten Lebensmonats des Hundes.
 
-<sup>1</sup> Die Halterin oder der Halter reicht der Gemeinde die Bestätigung innert eines Monats seit Erhalt ein.
+<sup>2</sup> Sie muss zwölf Monate nach Beginn der Hundehaltung oder nach dem Zuzug in den Kanton abgeschlossen sein.
 
-<sup>2</sup> Die Gemeinden prüfen mindestens jährlich, ob die Hundehalterinnen und -halter die praktische Hundeausbildung gemäss dieser Verordnung besucht haben. Sie können prüfen, ob die Ausbildungsanforderungen nach Art. 68 TSchV erfüllt sind.
+<sup>3</sup> Die praktische Hundeausbildung umfasst sechs Lektionen zu je 60 Minuten.
 
-<sup>3</sup> Die Gemeinde prüft den praktischen Sachkundenachweis nach Art. 68 Abs. 2 TSchV, wenn die Halterin oder der Halter
+<sup>4</sup> Die Lektionen sind mit einem Abstand von mindestens einer Woche zu besuchen.
 
-- a. einen Hund übernommen hat, der älter als acht Jahre ist,
-- b. mit einem solchen Hund in den Kanton zuzieht.
+###### § 15[^7] c. Absolvierung
 
-# D. Hundeausbilderinnen und Hundeausbilder
+<sup>1</sup> Die Ausbildnerin oder der Ausbildner führt auf einer vom Veterinäramt vorgegebenen Checkliste fortlaufend nach, welche Lernziele der Hund erreicht hat (Lernerfolgskontrolle).
 
-###### § 15 Erteilung der Bewilligung
+<sup>2</sup> Die Ausbildung ist erfolgreich absolviert, wenn die Hundehalterin oder der Hundehalter alle Lernziele erreicht hat. Konnten diese nach sechs Lektionen nicht erreicht werden, sind weitere Lektionen zu besuchen.
 
-<sup>1</sup> Das Veterinäramt erteilt einer Person auf schriftliches Gesuch hin die Bewilligung zur Durchführung von Junghunde- und Erziehungskursen, wenn sie
+<sup>3</sup> Die Ausbildnerin oder der Ausbildner trägt das erfolgreiche Absolvieren der Ausbildung innert zehn Tagen in der zentralen Hundedatenbank ein.
 
-- a. die Anforderungen nach Art. 203 Abs. 1 TSchV erfüllt oder
-- b. über vergleichbare Kenntnisse und Fähigkeiten oder über einen Beruf mit vergleichbaren Voraussetzungen nach Art. 199 Abs. 3 TSchV verfügt.
+<sup>4</sup> Sie oder er händigt der Hundehalterin oder dem Hundehalter innert dieser Frist die Lernerfolgskontrolle aus und bestätigt darauf das Erreichen der Lernziele.
 
-<sup>2</sup> Die Bewilligung zur Durchführung der Welpenförderung setzt voraus, dass die Person zusätzlich vertiefte Kenntnisse über die Welpenentwicklung und über die Durchführung praktischer Übungslektionen mit Welpen nachweist. Die Gesundheitsdirektion regelt das Nähere in einem Reglement.
+###### § 16[^7] Kostentragung
 
-<sup>3</sup> Das Veterinäramt führt eine Liste der Namen der Bewilligungsinhaberinnen und -inhaber sowie der Dauer der Bewilligungen. Es veröffentlicht die Liste.
+Die Hundehalterin oder der Hundehalter trägt die Kosten der theoretischen und praktischen Ausbildung.
 
-###### § 16 Befristung und Fortbildung
+###### § 16a[^3] Dokumentation
 
-<sup>1</sup> Die Bewilligungen sind auf vier Jahre befristet.
+Die Ausbildnerin oder der Ausbildner führt eine Liste der Hundehalterinnen und Hundehalter, die eine Ausbildung absolviert haben. Sie oder er bewahrt die Liste, die Prüfungsergebnisse der theoretischen Ausbildung und die Lernerfolgskontrolle der praktischen Hundeausbildung während dreier Jahre auf. Sie oder er legt die Unterlagen dem Veterinäramt auf Ersuchen vor.
 
-<sup>2</sup> Sie werden um vier Jahre verlängert, wenn die Bewilligungsinhaberinnen und -inhaber folgende, innerhalb der letzten vier Jahre erworbene Fortbildung nachweisen:
+###### § 16b[^3] Entscheid des Veterinäramtes
 
-- a. Ausbilderinnen und Ausbilder nach § 15 Abs. 1 lit. a: Fortbildungsbestätigung ihrer Ausbildungsstätte nach Art. 205 TSchV,
-- b. Ausbilderinnen und Ausbilder nach § 15 Abs. 1 lit. b: Nachweis von mindestens vier Tagen besuchter Fortbildung innerhalb der Ziele von § 9 Abs. 2 oder zur Erwachsenenbildung,
-- c. Ausbilderinnen und Ausbilder nach § 15 Abs. 2: zusätzlich einen Tag Fortbildung im Bereich der Welpenentwicklung oder Durchführung praktischer Übungslektionen mit Welpen.
+<sup>1</sup> Entscheidet eine Ausbildnerin oder ein Ausbildner, dass die theoretische oder praktische Hundeausbildung nicht erfolgreich absolviert wurde, kann die Hundehalterin oder der Hundehalter die Überprüfung durch das Veterinäramt verlangen.
 
-# E. Gebühren und Abgaben
+<sup>2</sup> Bestätigt das Veterinäramt den Entscheid, erlässt es eine anfechtbare Verfügung und erhebt eine Gebühr.
 
-###### § 17 Gebühren – a. Der Gemeinden
+# E. Ausbildnerinnen und Ausbildner[^7]
 
-<sup>1</sup> Die Gemeinden können in ihrem Zuständigkeitsbereich eine Gebührenordnung erlassen.
+###### § 16c[^3] Allgemeines
 
-<sup>2</sup> Für die Bearbeitung von Meldungen nach § 2 Abs. 2 lit. a HuG können die Gemeinden von den Hundehalterinnen oder den Hundehaltern folgende Gebühren erheben:
+<sup>1</sup> Personen, welche die theoretische oder praktische Hundeausbildung anbieten wollen, benötigen eine Bewilligung des Veterinäramtes.
+
+<sup>2</sup> Das Veterinäramt veröffentlicht eine Liste mit den Bewilligungsinhaberinnen und -inhabern.
+
+###### § 16d[^3] Bewilligung – a. Voraussetzungen
+
+<sup>1</sup> Das Veterinäramt erteilt einer natürlichen Person unter folgenden Voraussetzungen die Bewilligung zur Erteilung der theoretischen und praktischen Hundeausbildung:
+
+- a. Die Person ist volljährig.
+- b. Die Person hat innerhalb der letzten drei Jahre vor Einreichung des Gesuchs mindestens 150 Stunden praktische Hundeausbildung geleitet oder bei ihrer Durchführung mitgewirkt.
+- c. Die Person hat längstens ein Jahr vor Einreichung des Gesuchs die Theorie- und Praxisprüfung als Hundeausbildnerin oder Hundeausbildner bestanden.
+- d. Die Person legt einen höchstens drei Monate alten Privatauszug aus dem Strafregister vor, aus dem sich keine Verurteilung ergibt, welche die Eignung der Person als Hundeausbildnerin oder Hundeausbildner infrage stellt.
+- e. Gegen die Person liegt kein Tierhalteverbot vor. Hat die Person Wohnsitz in einem anderen Kanton, legt sie eine entsprechende, höchstens drei Monate alte Bestätigung der Veterinärbehörde des Wohnkan tons vor.
+
+<sup>2</sup> Das Veterinäramt erteilt natürlichen oder juristischen Personen die Bewilligung zur Erteilung der theoretischen Ausbildung in Form des webbasierten Lernens, sofern der Ausbildungsgang geeignet ist, die Lernziele und Ausbildungsinhalte gemäss § 10 Abs. 2 zu vermitteln.
+
+###### § 16e[^3] b. Prüfung
+
+<sup>1</sup> Mit der Theorieprüfung gemäss § 16 d Abs. 1 lit. c weist die Person vertieftes Wissens in den Bereichen der theoretischen Ausbildung gemäss § 10 Abs. 1 und in folgenden Bereichen nach:
+
+- a. Biologie und Verhaltenskunde des Hundes,
+- b. körperliche Beeinträchtigungen des Hundes und erste Hilfe,
+- c. tiergerechte Erziehungsmethoden,
+- d. Lektionenplanung samt Festlegung von Lernzielen, Methodik und Didaktik.
+
+<sup>2</sup> Die Theorieprüfung erfolgt schriftlich und dauert 60 Minuten.
+
+<sup>3</sup> Mit der praktischen Prüfung gemäss § 16 d Abs. 1 lit. c weist die Person vertiefte Kenntnisse in den Bereichen der praktischen Hundeausbildung gemäss § 13 Abs. 1 sowie in folgenden Bereichen nach:
+
+- a. Erkennen von und korrekter Umgang mit auffälligem Verhalten eines Hundes,
+- b. korrekter Umgang mit Konflikten zwischen Mensch und Hund und unter Hunden,
+- c. zweckmässige Anleitung der Hundehalterinnen und Hundehalter sowie sinnvolle Gestaltung der praktischen Ausbildungslektionen.
+
+<sup>4</sup> Die praktische Prüfung erfolgt in der Form einer Lektion praktischer Hundeausbildung.
+
+<sup>5</sup> Das Veterinäramt kann Dritte mit der Durchführung der Theorie- und Praxisprüfung beauftragen.
+
+# F. Gebühren und Abgaben[^3]
+
+###### § 17[^7] Gebühren – a. der Gemeinden
+
+<sup>1</sup> Für die Bearbeitung von Meldungen nach § 2 Abs. 2 lit. a HuG[^2] können die Gemeinden von den Hundehalterinnen oder Hundehaltern folgende Gebühren erheben:
 
 - a. bis Fr. 20 für ordentliche Meldungen,
-- b. bis Fr. 40 für verspätete Meldungen,
-- c. den tatsächlich entstandenen Aufwand, aber höchstens Fr. 150, wenn die Gemeinde anstatt der Halterin oder des Halters die Meldung bei der ANIS AG (§ 20 Abs. 1 HuG) vornehmen muss.
+- b. bis Fr. 40 für verspätete Meldungen.
+- c. den tatsächlich entstandenen Aufwand, aber höchstens Fr. 150, wenn die Gemeinde anstatt der Hundehalterin oder des Hundehalters die Meldung bei der zentralen Hundedatenbank vornehmen muss.
 
-###### § 18 b. Des Kantons
+<sup>2</sup> Für besonders aufwendige Abklärungen anlässlich der Prüfung der Ausbildungsverpflichtung nach § 7 Abs. 1 oder des Vorliegens einer Ausnahme nach §§ 8 Abs. 1 oder 9 Abs. 1 kann die Gemeinde eine Gebühr bis Fr. 150 erheben.
 
-<sup>1</sup> Das Veterinäramt erhebt höchstens folgende Gebühren:
+<sup>3</sup> Für Verfügungen gegenüber säumigen Hundehalterinnen und Hundehaltern gemäss § 22 a Abs. 2 kann die Gemeinde eine Gebühr bis Fr. 150 zuzüglich Schreibgebühren erheben.
 
-- a. von Hundeausbilderinnen und -ausbildern:
-  - 1. für die Bewilligung nach § 15: Fr. 600,
-  - 2. für die Verlängerung der Bewilligung: Fr. 180;
-- b. von Halterinnen und Haltern:
-  - 1. für die Erteilung oder Ablehnung einer Haltebewilligung nach § 30 HuG: Fr. 1200,
-  - 2. für Änderungen und Ergänzungen der Haltebewilligung: Fr. 500.
+*b. des Veterinäramtes*
 
-<sup>2</sup> Sofern Massnahmen nach §§ 18 und 19 HuG verfügt werden oder die Halterin oder der Halter Mitwirkungspflichten verletzt hat, verrechnet das Veterinäramt höchstens:
+| § 18.<sup>[^7]</sup> <sup>1</sup>Das Veterinäramt erhebt höchstens folgende Gebühren: von Hundeausbildnerinnen und Hundeausbildnern: 1. für die Bewilligung zur Erteilung der theoretischen und praktischen Ausbildung nach § 16 c Fr. 1500 |  |
+|---|---|
+| von Hundehalterinnen und Hundehaltern: |  |
+| 1. für den Entscheid über Gesuche um Befreiung von der Pflicht zur praktischen Ausbildung nach § 9 Abs. 1 lit. b oder Abs. 2 | Fr. 400 |
+| 2. für die Bestätigung des Entscheids einer Ausbildnerin oder eines Ausbildners, wonach die theoretische oder praktische Ausbildung nicht erfolgreich absolviert worden ist (§ 16 b Abs. 2) | Fr. 600 |
+| 3. für die Erteilung oder Ablehnung einer Haltebewilligung nach § 30 HuG | Fr. 1200 |
+| 4. für die Änderung oder Ergänzung einer Haltebewilligung nach § 30 HuG | Fr. 500 |
 
-- a. für eine Wesensbeurteilung: Fr. 1000,
-- b. für die weiteren Aufwendungen des Veterinäramtes: Fr. 180 pro Stunde.
+a.
 
-<sup>3</sup> Die Gebühren werden nach dem personellen Aufwand, dem Zeitaufwand und nach der Bedeutung der Sache festgesetzt. Die Gesundheitsdirektion regelt das Nähere in einer Gebührenordnung.
+b.
 
-<sup>4</sup> Zusätzlich sind die tatsächlich entstandenen Auslagen zu ersetzen.
+<sup>2</sup> Für weitere Amtshandlungen erhebt das Veterinäramt Gebühren nach Aufwand. Der Stundenansatz beträgt Fr. 180.
+
+<sup>3</sup> Auslagen, ausgenommen Schreibgebühren, werden zusätzlich verrechnet.
 
 ###### § 19 Hundeabgabe – a. Bezug
 
@@ -242,25 +282,31 @@ Die jährliche Abgabe nach § 23 Abs. 1 HuG ist bis spätestens Ende März zu en
 
 ###### § 21 c. Befreiung
 
-Die Halterinnen und Halter von Hunden nach § 25 HuG reichen der Gemeinde die für die Befreiung von der Abgabe erforderlichen Unterlagen ein. Im Einzelnen sind dies[^5]
+Die Hundehalterinnen und Hundehalter gemäss § 25 HuG reichen der Gemeinde die für die Befreiung von der Abgabe erforderlichen Unterlagen ein. Im Einzelnen sind dies[^7]
 
 - a. für Dienst- und Militärhunde: Bescheinigung der vorgesetzten Amtsstelle,
 - b. für Sanitäts-, Lawinen- und Katastrophenhunde: Leistungsheft der Schweizerischen Kynologischen Gesellschaft sowie Nachweis der Einsatzverpflichtung,
 - c. für Schweisshunde: von der Fischerei- und Jagdverwaltung der Baudirektion ausgestellter Prüfungsnachweis sowie Nachweis der Einsatzverpflichtung,
-- d. für Begleit-, Hilfs- und Therapiehunde: Nachweis der Ausbildungsstätte und Bestätigung der Institution, der Therapeutin oder des Therapeuten oder der motorisch Behinderten, aus der Art und Umfang des Einsatzes hervorgehen,
-- e. für Blindenführhunde: Nachweis der anerkannten Blindenführhundeschule,
+- d. für Blindenführhunde: Nachweis der anerkannten Blindenführhundeschule,
+- e. für Begleit-, weitere Assistenz- und Therapiehunde: Nachweis der Ausbildungsstätte und Bestätigung der Institution, der Therapeutin oder des Therapeuten oder der motorisch behinderten Person, aus der Art und Umfang des Einsatzes hervorgehen,
 - f. für Hunde nach § 25 lit. f und g HuG: Nachweis der bereits geleisteten Abgabe,
 - g. für Hunde nach § 25 lit. h HuG: Bestätigung über den Aufenthalt.
 
-# F. Einsichtsrecht
+# G. Weitere Bestimmungen[^7]
 
-###### § 22
+###### § 22 Einsichtsrecht
 
 Halterinnen oder Halter, deren Hunde einer Wesensbeurteilung nach §§ 17 und 30 HuG sowie nach § 25 Abs. 2 unterzogen wurden, können beim Veterinäramt die elektronischen Bild- und Tonaufzeichnungen einsehen.
 
-# G. Strafbestimmungen
+###### § 22a[^3] Kontrolle durch die Gemeinden
 
-###### § 23 Busse
+<sup>1</sup> Die Gemeinden prüfen mindestens jährlich, ob die niedergelassenen Personen, die neu einen Hund halten oder mit einem Hund zugezogen sind, die Ausbildungsverpflichtung erfüllen.
+
+<sup>2</sup> Sie setzen säumigen Hundehalterinnen und Hundehaltern mit Verfügung Frist an, die Ausbildung zu absolvieren.
+
+<sup>3</sup> Lässt eine Hundehalterin oder ein Hundehalter die Frist unbenutzt verstreichen, erstattet die Gemeinde dem Veterinäramt Meldung.
+
+###### § 23[^7] Strafbestimmungen
 
 <sup>1</sup> Wer vorsätzlich
 
@@ -270,14 +316,16 @@ Halterinnen oder Halter, deren Hunde einer Wesensbeurteilung nach §§ 17 und 30
 - d. im Sinne von § 30 Abs. 6 HuG gegen den Leinen- oder Maulkorbzwang verstösst, wird mit Busse bis Fr. 3000 bestraft,
 - e. gegen die allgemeinen Pflichten nach § 9 Abs. 1 HuG verstösst, wird mit Busse bis Fr. 2000 bestraft,
 - f. gegen die Bewilligungspflicht nach § 30 Abs. 1 HuG verstösst oder die erteilten Auflagen missachtet, wird mit Busse bis Fr. 2000 bestraft,
-- g. die praktische Hundeausbildung nach § 7 Abs. 1 HuG nicht absolviert, wird mit Busse bis Fr. 2000 bestraft,
+- g. die Hundeausbildung nach § 7 Abs. 1 oder 2 HuG nicht absolviert, wird mit Busse bis Fr. 2000 bestraft,
 - h. die Haftpflichtversicherung nach § 6 Abs. 1 HuG nicht abschliesst, wird mit Busse bis Fr. 1000 bestraft,
 - i. die Abgabe nach § 23 Abs. 1 HuG nicht leistet, wird mit Busse bis Fr. 1000 bestraft,
-- j. die Meldepflicht nach § 28 dieser Verordnung missachtet, wird mit Busse bis Fr. 1000 bestraft.
+- j. die Meldepflicht nach § 28 dieser Verordnung missachtet, wird mit Busse bis Fr. 1000 bestraft,
+- k. die theoretische oder praktische Ausbildung gemäss §§ 10 und 13 anbietet oder durchführt, ohne über die erforderliche Bewilligung zu verfügen, wird mit Busse bis Fr. 2000 bestraft,
+- l. den rechtlichen Pflichten als Ausbildnerin oder Ausbildner gemäss §§ 12 Abs. 3 und 4, 15 Abs. 3 und 4 sowie 16 a nicht nachkommt, wird mit Busse bis Fr. 1000 bestraft.
 
-<sup>2</sup> Wer fahrlässig handelt, wird mit Busse bis zur Hälfte der für die vorsätzliche Tatbegehung vorgesehenen maximalen Bussenhöhen bestraft.[^6]
+<sup>2</sup> Wer fahrlässig handelt, wird mit Busse bis zur Hälfte der für die vorsätzliche Tatbegehung vorgesehenen maximalen Bussenhöhen bestraft.[^8]
 
-<sup>3</sup> Versuch und Gehilfenschaft sind strafbar.[^6]
+<sup>3</sup> Versuch und Gehilfenschaft sind strafbar.[^8]
 
 # H. Übergangsbestimmungen
 
@@ -346,33 +394,22 @@ Diese Verordnung tritt am 1. Januar 2010 in Kraft.
 
 <sup>2</sup> Das Veterinäramt kann bei diesen Hunden im Einzelfall von der Wesensbeurteilung gemäss § 25 Abs. 2 dieser Verordnung absehen, insbesondere unter Berücksichtigung des Alters des Hundes und der Dauer seiner Haltung.
 
-# Anhang
+# Übergangsbestimmungen zur Änderung vom 15. Dezember 2021
 
-Liste der kleinwüchsigen Hunderassen (§ 4)
+(OS 80, 117)
 
-| Typ | Rasse | Typ | Rasse |
-|---|---|---|---|
-| Terrier | Yorkshire Terrier West Highland White Terrier Welsh Terrier Cairn Terrier Australian Terrier Bedlington Terrier Border Terrier Foxterrier, Glatthaar Foxterrier, Drahthaar Dandie Dinmont Terrier English Toy Terrier Lakeland Terrier Manchester Terrier Norwich Terrier Scottish Terrier Sealyham Terrier Skye Terrier Australian Silky Terrier Cesky Terrier Deutscher Jagdterrier Parson Russell Terrier Brasilianischer Terrier Jack Russell Terrier Japanischer Terrier Norfolk Terrier Irish Glen of Imaal Terrier Westfalenterrier Patterdale Terrier Biewer Yorkshire Terrier Rat Terrier Ratonero Bodeguero Andaluz Ratier Bullartige Miniature Bull Terrier | Stöber- und Wasser-hunde | English Cocker Spaniel American Cocker Spaniel Kooikerhondje |
-| Nordische Hunde | Schwedischer Vallhund; Västgötaspets Norwegischer Buhund Norwegischer Lundehund Islandhund Norrbottenspets |  |  |
-| Lauf- und Schweisshunde | Berner Niederlaufhund Jura Niederlaufhund Luzerner Niederlaufhund Schwyzer Niederlaufhund Schwedische Dachsbracke Alpenländische Dachsbracke Westfälische Dachsbracke Basset artésien normand Basset bleu de Gascogne Basset fauve de Bretagne Basset griffon vendéen petit Beagle |  |  |
-| Schäfer-hunde | Sheltie Welsh Corgi Cardigan Welsh Corgi Pembroke Puli Schipperke Mudi |  |  |
-| Urtyp-Hunde | Mexikanischer Nackthund, klein Peruanischer Nackthund, klein Basenji Podengo Português Pequeno – pelo cerdoso (Rauhhaar) Podengo Português pequeno – pelo liso (Kurzhaar) |  |  |
-| Terrier |  |  |  |
+<sup>1</sup> Personen, die ihren Hund bereits am 31. Mai 2025 gehalten haben, sind nicht zur theoretischen und praktischen Ausbildung verpflichtet.
 
-Liste der kleinwüchsigen Hunderassen (§ 4)
+<sup>2</sup> Wer über eine Bewilligung zur Durchführung von Junghunde- und Erziehungs- oder Welpenförderungskursen gemäss § 15 der Hundeverordnung in der bis zum 31. Mai 2025 geltenden Fassung verfügt, darf die Hundeausbildung gemäss §§ 10 ff. durchführen. Diese Berechtigung gilt während der Geltungsdauer der altrechtlichen Bewilligung, mindestens aber bis 31. Mai 2026.
 
-| Typ | Rasse |
-|---|---|
-| Gesell-schafts-hunde | Papillon, Epagneul nain continental Phalène, Epagneul nain continental Zwerggriffon, Griffon bruxellois Zwerggriffon, Griffon belge Zwerggriffon, Petit Brabançon Malteser Französische Bulldogge King Charles Spaniel Cavalier King Charles Spaniel Boston Terrier Bologneser Kleinpudel Toypudel Zwergpudel Japanischer Spaniel |
-| Pekingese Shih Tzu Tibetan Terrier Bichon frisé Chihuahua Lhasa Apso Tibetan Spaniel Löwchen Chinese Crested Dog Coton de Tuléar Havaneser Mops Svensk-Gardhund Dansk-Gardhund Prager Rattler Lancashire Heeler Bolonka Zwetna Kyi Leo Russkiy Toy |  |
-| Spitze | Mittelspitz Kleinspitz Zwergspitz Volpino Italiano Shiba Inu Japanischer Spitz Elo, klein |
-| Dachshunde | Dachshund Kaninchen-Dachshund Zwerg-Dachshund |
-| Pinscher und Schnauzer | Zwergpinscher Zwergschnauzer Affenpinscher Hollandse Smoushond |
-| Windhunde | Italienisches Windspiel |
+# Anhang[^4]
 
 [^1]: OS 64, 675; Begründung siehe ABl 2009, 2339.
 [^2]: LS 554.5.
-[^3]: Eingefügt durch RRB vom 18. Dezember 2024 (OS 79, 477; ABl 2024-12-20). In Kraft seit 1. Januar 2025.
-[^4]: SR 455.1.
-[^5]: Fassung gemäss RRB vom 10. Juli 2013 (OS 68, 337; ABl 2013-07-19). In Kraft seit 1. November 2013.
-[^6]: Eingefügt durch RRB vom 10. Juli 2013 (OS 68, 337; ABl 2013-07-19). In Kraft seit 1. November 2013.
+[^3]: Eingefügt durch RRB vom 15. Dezember 2021 (OS 80, 117; ABl 2022-01-07, ABl 2025-03-21). In Kraft seit 1. Juni 2025.
+[^4]: Aufgehoben durch RRB vom 15. Dezember 2021 (OS 80, 117; ABl 2022-01-07, ABl 2025-03-21). In Kraft seit 1. Juni 2025.
+[^5]: Eingefügt durch RRB vom 18. Dezember 2024 (OS 79, 477; ABl 2024-12-20). In Kraft seit 1. Januar 2025.
+[^6]: SR 455.1.
+[^7]: Fassung gemäss RRB vom 15. Dezember 2021 (OS 80, 117; ABl 2022-01-07, ABl 2025-03-21). In Kraft seit 1. Juni 2025.
+[^8]: Eingefügt durch RRB vom 10. Juli 2013 (OS 68, 337; ABl 2013-07-19). In Kraft seit 1. November 2013.
+[^9]: Fassung gemäss RRB vom 10. Juli 2013 (OS 68, 337; ABl 2013-07-19). In Kraft seit 1. November 2013.
