@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2014/691"
 title: "Federal Act of 30 September 2011 on Funding and Coordination of the Swiss Higher Education Sector (Higher Education Act, HEdA)"
 short: "HEdA"
 lang: "en"
-version: "2021-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/691/20210301/en/xml/fedlex-data-admin-ch-eli-cc-2014-691-20210301-en-xml-9.xml"
+version: "2025-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/691/20250601/en/xml/fedlex-data-admin-ch-eli-cc-2014-691-20250601-en-xml-1.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Federal Act<br>on Funding and Coordination of the Swiss<br>Higher Education Sect
 
 (Higher Education Act, HEdA)
 
-of 30 September 2011 (Status as of 1 March 2021)
+of 30 September 2011 (Status as of 1 June 2025)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -291,7 +291,7 @@ The Swiss Conference of Rectors of Higher Education Institutions has the tasks a
 
 ###### Art. 21 Swiss Accreditation Council
 
-<sup>1</sup> The Swiss Accreditation Council comprises 15–20 independent members; these members represent in particular higher education institutions, professional organisations, students, mid-level faculty as well as professors and lecturers. Teaching and research fields at higher education institutions as well as gender must be adequately represented. A minority of at least five members must be mainly involved in activities abroad.
+<sup>1</sup> The Swiss Accreditation Council comprises 15–20 independent members; these members represent in particular higher education institutions, professional organisations, students, mid-level faculty as well as professors and lecturers. Teaching and research fields at higher education institutions as well as gender must be adequately represented. Three to five members must be mainly involved in activities abroad.[^10]
 
 <sup>2</sup> On the basis of the Cooperation Agreement, the Higher Education Council elects Accreditation Council members for a four-year term of office. Each member may only be re-elected once.
 
@@ -396,7 +396,7 @@ For institutional accreditation, the following requirements must be met:
 - b. Cantonal universities, federal institutes of technology and universities of applied sciences shall provide teaching, research and services in several disciplines or fields of study.
 - c. Higher education institutions and other institutions within the higher education sector and their responsible bodies shall take steps to ensure that the institution can be sustainably managed.
 
-<sup>2</sup> The Swiss Higher Education Council shall establish the requirements in an ordinance.[^10] When doing so, it shall consider the specific characteristics and autonomy of cantonal universities, federal institutes of technology, universities of applied sciences, universities of teacher education and other institutions within the higher education sector.
+<sup>2</sup> The Swiss Higher Education Council shall establish the requirements in an ordinance.[^11] When doing so, it shall consider the specific characteristics and autonomy of cantonal universities, federal institutes of technology, universities of applied sciences, universities of teacher education and other institutions within the higher education sector.
 
 ###### Art. 31 Requirements for programme accreditation
 
@@ -781,13 +781,13 @@ The following administrative measures shall be considered:
 - b. imposition of conditions;
 - c. revocation of accreditation.
 
-<sup>3</sup> The administrative measures taken by federal subsidising authorities are based on the Federal Act of 5 October 1990[^11] on Financial Assistance and Subsidies, those taken by the Cantons are based on the Intercantonal Agreement on Cooperation in Higher Education.
+<sup>3</sup> The administrative measures taken by federal subsidising authorities are based on the Federal Act of 5 October 1990[^12] on Financial Assistance and Subsidies, those taken by the Cantons are based on the Intercantonal Agreement on Cooperation in Higher Education.
 
 ###### Art. 65 Legal safeguards
 
 <sup>1</sup> Decisions reached on the basis of this Act, its implementing provisions or the Cooperation Agreement may be contested by appeal to the Federal Administrative Court.
 
-<sup>2</sup> Decisions of the Federal Council on funding entitlements are not appealable.[^12]
+<sup>2</sup> Decisions of the Federal Council on funding entitlements are not appealable.[^13]
 
 <sup>3</sup> Furthermore, the general provisions on the administration of federal justice apply.
 
@@ -825,7 +825,7 @@ The Federal Council shall issue implementing provisions if implementation of thi
 
 ###### Art. 68 Declaration on the generally binding nature of intercantonal agreements relating to the higher education sector
 
-The declaration on the generally binding nature of intercantonal agreements relating to the higher education sector is based on Article 14 of the Federal Act of 3 October 2003[^13]. on Fiscal Equalisation and Cost Compensation
+The declaration on the generally binding nature of intercantonal agreements relating to the higher education sector is based on Article 14 of the Federal Act of 3 October 2003[^14]. on Fiscal Equalisation and Cost Compensation
 
 ###### Art. 69 Evaluation
 
@@ -840,7 +840,7 @@ Every four years, the Federal Council shall provide the Federal Assembly with a 
 
 <sup>2</sup> It shall first hear the Higher Education Council.
 
-###### Art. 70[^14] Recognition of foreign qualifications
+###### Art. 70[^15] Recognition of foreign qualifications
 
 <sup>1</sup> On request, the competent Federal Office shall decide whether to recognise a foreign higher education qualification as being valid for work in a regulated profession.
 
@@ -877,7 +877,7 @@ Examination-free admission to Bachelor’s degree programmes in the fields of en
 
 <sup>3</sup>
 
-The following relevant decrees adopted on 31 August 2004[^15] apply for admission to Bachelor’s degree programmes in the fields of health, social work, music, theatre and other arts, applied psychology and applied linguistics at universities of applied sciences:
+The following relevant decrees adopted on 31 August 2004[^16] apply for admission to Bachelor’s degree programmes in the fields of health, social work, music, theatre and other arts, applied psychology and applied linguistics at universities of applied sciences:
 
 - a. Resolutions adopted by the Plenary Assembly of the Swiss Conference of Cantonal Ministers of Health in relation to study programmes in health care at universities of applied sciences;
 - b. Resolutions adopted by the Plenary Assembly of the Swiss Conference of Cantonal Ministers of Education in relation to study programmes in social work at universities of applied sciences;
@@ -901,9 +901,9 @@ The corresponding Department shall decide:
 
 <sup>1</sup> Higher education institutions and other institutions within the higher education sector must seek institutional accreditation no later than eight years following commencement of this Act.
 
-<sup>1bis</sup> The application for entitlement to contributions must be submitted within a month after institutional accreditation is granted.[^16]
+<sup>1bis</sup> The application for entitlement to contributions must be submitted within a month after institutional accreditation is granted.[^17]
 
-<sup>2</sup> The entitlement to contributions by virtue of the Federal Act of 8 October 1999[^17] on University Funding and Cooperation in the Field of University Education (University Funding Act, UFundA) and the Federal Act of 6 October 1995[^18] on the Universities of Applied Sciences (Universities of Applied Sciences Act, UASA) remains in effect until the Federal Council decides on the entitlement to contributions under the present Federal Act.[^19] Universities of teacher education, federal institutes of technology and other federal higher education institutions shall retain their entitlement to project contributions until the institutional accreditation decision is made by the Swiss Accreditation Council, no later than eight years following commencement of this Act.
+<sup>2</sup> The entitlement to contributions by virtue of the Federal Act of 8 October 1999[^18] on University Funding and Cooperation in the Field of University Education (University Funding Act, UFundA) and the Federal Act of 6 October 1995[^19] on the Universities of Applied Sciences (Universities of Applied Sciences Act, UASA) remains in effect until the Federal Council decides on the entitlement to contributions under the present Federal Act.[^20] Universities of teacher education, federal institutes of technology and other federal higher education institutions shall retain their entitlement to project contributions until the institutional accreditation decision is made by the Swiss Accreditation Council, no later than eight years following commencement of this Act.
 
 <sup>3</sup> Higher education institutions and other institutions within the higher education sector that were accredited after 1 January 2011 under previous legislation remain institutionally accredited for a period of up to eight years following commencement of this Act.
 
@@ -921,9 +921,9 @@ For higher education institutions and other institutions within the higher educa
 
 <sup>1</sup> The titles of federally recognised UAS degrees, Bachelor's degrees, Master's degrees or Master of Applied Sciences (MAS) degrees under previous legislation remain protected.
 
-<sup>2</sup> The Federal Council shall establish the procedure for the transfer of recognised professional education institutions to universities of applied sciences as well as the titles that may be used by alumni of these professional education institutions.[^20]
+<sup>2</sup> The Federal Council shall establish the procedure for the transfer of recognised professional education institutions to universities of applied sciences as well as the titles that may be used by alumni of these professional education institutions.[^21]
 
-<sup>3</sup> The competent Federal Office shall see to it that titles awarded under previous legislation are converted accordingly. It may delegate this task to third parties. These parties may charge fees for the services provided.[^21]
+<sup>3</sup> The competent Federal Office shall see to it that titles awarded under previous legislation are converted accordingly. It may delegate this task to third parties. These parties may charge fees for the services provided.[^22]
 
 ###### Art. 79 Previous cantonal agreements relating to universities of applied sciences
 
@@ -933,8 +933,8 @@ For a period of five years following commencement of this Act, cantonal governme
 
 In the event of commencement under Article 81 paragraph 3, the Federal Council may decide that the following provisions shall remain applicable for no more than five years:
 
-- a. University Funding Act of 8 October 1999[^22]: the provisions on federal contributions (Art. 13–21) and Article 23;
-- b. UAS Act of 6 October 1995[^23]: the provisions on federal contributions (Art. 18–21) and Article 23.
+- a. University Funding Act of 8 October 1999[^23]: the provisions on federal contributions (Art. 13–21) and Article 23;
+- b. UAS Act of 6 October 1995[^24]: the provisions on federal contributions (Art. 18–21) and Article 23.
 
 ## Section 4 Referendum and Commencement
 
@@ -946,7 +946,7 @@ In the event of commencement under Article 81 paragraph 3, the Federal Council m
 
 <sup>3</sup> It shall establish the provisions on coordination of the entire Swiss higher education sector and the allocation of tasks (Chap. 6; Art. 36–40), on funding (Chap. 7; Art. 41–44) and on federal contributions (Chap. 8; Art. 45–61) no later than five years after the remaining provisions go into effect.
 
-Commencement Date:[^24]<br>Articles 1–35, 45, 46 and 62–81 on 1 January 2015;<br>Articles 36–44 and 47–49, 51–61 on 1 January 2017;<br>Article 50 on 1 January 2020[^25].
+Commencement Date:[^25]<br>Articles 1–35, 45, 46 and 62–81 on 1 January 2015;<br>Articles 36–44 and 47–49, 51–61 on 1 January 2017;<br>Article 50 on 1 January 2020[^26].
 
 Annex
 
@@ -958,14 +958,14 @@ I
 
 The following Federal Acts shall be repealed:
 
-- 1. University Funding Act of 8 October 1999[^26];
-- 2. UAS Act of 6 October 1995[^27].
+- 1. University Funding Act of 8 October 1999[^27];
+- 2. UAS Act of 6 October 1995[^28].
 
 II
 
 The following Federal Acts shall be amended as follows:
 
-...[^28]
+...[^29]
 
 [^1]: SR 101
 [^2]: BBl 2009 4561
@@ -976,22 +976,23 @@ The following Federal Acts shall be amended as follows:
 [^7]: Amended by Annex No 1 of the Innosuisse Act of 17 June 2016, in force since 1 Jan. 2018 (AS 2016 4259; BBl 2015 9487).
 [^8]: Amended by Art. 57 para. 3 of the FA of 14 Dec. 2012 on the Promotion of Research and Innovation, in force since 1 Jan. 2014 (AS 2013 4425; BBl 2011 8827).
 [^9]: The name of the Council was modified in application of Art. 20 para. 2 of of the Publications Ordinance of 7 Oct. 2015 (AS 2015 3989) on 1 Jan. 2018.
-[^10]: Amended by No I of the FA of 25 Sept. 2020, in force since 1 March 2021 (AS 2021 68; BBl 2020 3681).
-[^11]: SR 616.1
-[^12]: Amended by No I of the FA of 25 Sept. 2020, in force since 1 March 2021 (AS 2021 68; BBl 2020 3681).
-[^13]: SR 613.2
-[^14]: Amended by No I of the FA of 30 Sept. 2016, in force since 1 Feb. 2017 (AS 2017 159; BBl 2016 3089).
-[^15]: Not published in the Official Compilation of Federal Legislation. The text of these decrees may be consulted at the State Secretariat for Education, Research and Innovation (SERI), Einsteinstrasse 2, 3003 Bern or viewed online at www.sbfi.admin.ch.
-[^16]: Inserted by No I of the FA of 30 Sept. 2016, in force since 1 Feb. 2017 (AS 2017 159; BBl 2016 3089).
-[^17]: [AS 2000 948, 2003 187 Annex No II 3, 2004 2013, 2007 5779 No II 5, 2008 307 3437 No II 18, 2012 3655 No I 10]
-[^18]: [AS 1996 2588, 2002 953, 2005 4635, 2006 2197 Annex No 37, 2012 3655 No I 11]
-[^19]: Amended by No I of the FA of 30 Sept. 2016, in force since 1 Feb. 2017 (AS 2017 159; BBl 2016 3089).
+[^10]: Third sentence amended by No I of the FA of 27 Sept. 2024, in force since 1 June 2025 (AS 2025 475; BBl 2024 900).
+[^11]: Amended by No I of the FA of 25 Sept. 2020, in force since 1 March 2021 (AS 2021 68; BBl 2020 3681).
+[^12]: SR 616.1
+[^13]: Amended by No I of the FA of 25 Sept. 2020, in force since 1 March 2021 (AS 2021 68; BBl 2020 3681).
+[^14]: SR 613.2
+[^15]: Amended by No I of the FA of 30 Sept. 2016, in force since 1 Feb. 2017 (AS 2017 159; BBl 2016 3089).
+[^16]: Not published in the Official Compilation of Federal Legislation. The text of these decrees may be consulted at the State Secretariat for Education, Research and Innovation (SERI), Einsteinstrasse 2, 3003 Bern or viewed online at www.sbfi.admin.ch .
+[^17]: Inserted by No I of the FA of 30 Sept. 2016, in force since 1 Feb. 2017 (AS 2017 159; BBl 2016 3089).
+[^18]: [AS 2000 948, 2003 187 Annex No II 3, 2004 2013, 2007 5779 No II 5, 2008 307 3437 No II 18, 2012 3655 No I 10]
+[^19]: [AS 1996 2588, 2002 953, 2005 4635, 2006 2197 Annex No 37, 2012 3655 No I 11]
 [^20]: Amended by No I of the FA of 30 Sept. 2016, in force since 1 Feb. 2017 (AS 2017 159; BBl 2016 3089).
-[^21]: Inserted by No I of the FA of 30 Sept. 2016, in force since 1 Feb. 2017 (AS 2017 159; BBl 2016 3089).
-[^22]: AS 2000 948, 2003 187 Annex No II 3, 2007 5779, 2012 3655
-[^23]: AS 1996 2588, 2005 4635
-[^24]: FCD of 12 Nov. 2014.
-[^25]: FCD of 23 Nov. 2016 (AS 2016 4855).
-[^26]: [AS 2000 948, 2003 187 Annex No II 3, 2004 2013, 2007 5779 No II 5, 2008 307 3437 No II 18, 2012 3655 No I 10]
-[^27]: [AS 1996 2588, 2002 953, 2005 4635, 2006 2197 Annex No 37, 2012 3655 No I 11]
-[^28]: The amendments may be consulted under AS 2014 4103.
+[^21]: Amended by No I of the FA of 30 Sept. 2016, in force since 1 Feb. 2017 (AS 2017 159; BBl 2016 3089).
+[^22]: Inserted by No I of the FA of 30 Sept. 2016, in force since 1 Feb. 2017 (AS 2017 159; BBl 2016 3089).
+[^23]: AS 2000 948, 2003 187 Annex No II 3, 2007 5779, 2012 3655
+[^24]: AS 1996 2588, 2005 4635
+[^25]: FCD of 12 Nov. 2014.
+[^26]: FCD of 23 Nov. 2016 (AS 2016 4855).
+[^27]: [AS 2000 948, 2003 187 Annex No II 3, 2004 2013, 2007 5779 No II 5, 2008 307 3437 No II 18, 2012 3655 No I 10]
+[^28]: [AS 1996 2588, 2002 953, 2005 4635, 2006 2197 Annex No 37, 2012 3655 No I 11]
+[^29]: The amendments may be consulted under AS 2014 4103.
