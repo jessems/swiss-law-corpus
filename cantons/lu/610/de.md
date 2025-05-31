@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "610"
 title: "Gesetz über den Finanzausgleich"
 lang: "de"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/253959/de"
+version: "2025-06-01"
+source: "https://www.lexfind.ch/tolv/253962/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9812"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 610
 Gesetz
 über den Finanzausgleich
 (FAG)
-vom 5. März 2002 (Stand 1. Januar 2025)
+vom 5. März 2002 (Stand 1. Juni 2025)
 
 Der Grosse Rat des Kantons Luzern,
 nach Einsicht in die Botschaft des Regierungsrates vom 25. September 20011,
@@ -503,9 +503,9 @@ werden.
 Festsetzung, Auszahlung und Inkasso der Beiträge
 Das zuständige Departement setzt den Gemeinden bis 30. Juni des dem Bezugsjahr
 vorangehenden Jahres mit Verfügung fest:
-a. * die Finanzausgleichsbeiträge im Sinn der §§ 5 und 9–11,
-b.
-die Beiträge an den horizontalen Finanzausgleich im Sinn von § 7.
+a. * die Finanzausgleichsbeiträge im Sinn der §§ 5 und 9–11, in der im Bezugsjahr
+geltenden Fassung,
+b. * die Beiträge an den horizontalen Finanzausgleich im Sinn von § 7, in der im Bezugsjahr geltenden Fassung.
 2
 Die Finanzausgleichsbeiträge werden den Gemeinden bis 30. April des Bezugsjahres
 ausbezahlt.
@@ -825,6 +825,8 @@ Titel 4.4
 Titel 6
 § 16
 § 17 Abs. 1, a.
+§ 17 Abs. 1, a.
+§ 17 Abs. 1, b.
 § 17a
 Titel 7
 § 18 Abs. 1
@@ -833,8 +835,6 @@ Titel 7
 § 20b
 § 20c
 § 21
-§ 22
-§ 23
 
 Beschlussdatum
 05.03.2002
@@ -887,6 +887,8 @@ Beschlussdatum
 18.06.2012
 07.11.2011
 07.11.2011
+02.12.2024
+02.12.2024
 28.01.2019
 18.06.2012
 28.01.2019
@@ -894,8 +896,6 @@ Beschlussdatum
 28.01.2019
 18.02.2019
 18.02.2019
-07.11.2011
-07.11.2011
 07.11.2011
 
 Inkrafttreten
@@ -949,6 +949,8 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2013
+01.06.2025
+01.06.2025
 01.01.2020
 01.01.2013
 01.01.2020
@@ -956,8 +958,6 @@ Inkrafttreten
 01.01.2020
 01.01.2020
 01.01.2020
-01.01.2013
-01.01.2013
 01.01.2013
 
 Änderung
@@ -1011,6 +1011,8 @@ eingefügt
 geändert
 geändert
 geändert
+geändert
+geändert
 eingefügt
 eingefügt
 geändert
@@ -1019,8 +1021,6 @@ eingefügt
 eingefügt
 eingefügt
 aufgehoben
-aufgehoben
-geändert
 
 Fundstelle G
 K 2002 549 | G 2002 257
@@ -1073,6 +1073,8 @@ G 2012 307
 G 2012 307
 G 2012 13
 G 2012 13
+G 2025-046
+G 2025-046
 G 2019-012
 G 2012 307
 G 2019-012
@@ -1080,12 +1082,12 @@ G 2012 307
 G 2019-012
 G 2019-017
 G 2019-017
-G 2012 13
-G 2012 13
 G 2012 13
 
 Nr. 610
 Element
+§ 22
+§ 23
 § 23a
 § 24
 § 25
@@ -1097,8 +1099,12 @@ Beschlussdatum
 07.11.2011
 07.11.2011
 07.11.2011
+07.11.2011
+07.11.2011
 
 Inkrafttreten
+01.01.2013
+01.01.2013
 01.01.2013
 01.01.2013
 01.01.2013
@@ -1106,11 +1112,15 @@ Inkrafttreten
 
 Änderung
 aufgehoben
+geändert
+aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
 
 Fundstelle G
+G 2012 13
+G 2012 13
 G 2012 13
 G 2012 13
 G 2012 13
@@ -1437,6 +1447,8 @@ Beschlussdatum
 18.02.2019
 18.03.2024
 18.03.2024
+02.12.2024
+02.12.2024
 
 17
 Inkrafttreten
@@ -1444,21 +1456,29 @@ Inkrafttreten
 01.01.2020
 01.01.2025
 01.01.2025
+01.06.2025
+01.06.2025
 
 Element
 § 20b
 § 20c
 § 4 Abs. 2, i.
 § 4 Abs. 2, j.
+§ 17 Abs. 1, a.
+§ 17 Abs. 1, b.
 
 Änderung
 eingefügt
 eingefügt
 geändert
 eingefügt
+geändert
+geändert
 
 Fundstelle G
 G 2019-017
 G 2019-017
 G 2024-074
 G 2024-074
+G 2025-046
+G 2025-046
