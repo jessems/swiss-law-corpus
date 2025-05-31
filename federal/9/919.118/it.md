@@ -4,8 +4,8 @@ sr: "919.118"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/58"
 title: "Ordinanza del 7 dicembre 1998 concernente l'analisi della sostenibilità in agricoltura"
 lang: "it"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/58/20250101/it/xml/fedlex-data-admin-ch-eli-cc-1999-58-20250101-it-xml-2.xml"
+version: "2025-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/58/20250601/it/xml/fedlex-data-admin-ch-eli-cc-1999-58-20250601-it-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza<br>concernente l’analisi della sostenibilità <br>in agricoltura
 
-del 7 dicembre 1998 (Stato 1° gennaio 2025)
+del 7 dicembre 1998 (Stato 1° giugno 2025)
 
 Il Consiglio federale svizzero,
 
@@ -72,7 +72,7 @@ Per analizzare la situazione economica del settore agricolo, l’UFAG si basa pr
 
 ###### Art. 4[^11] Valutazione della situazione economica delle singole aziende
 
-<sup>1</sup> Per valutare la situazione economica delle singole aziende l’UFAG utilizza i dati dell’analisi centralizzata dei dati contabili.
+<sup>1</sup> Per analizzare i risultati delle aziende di riferimento, l’UFAG utilizza i dati dell’analisi centralizzata dei dati contabili di cui al numero 09.41 dell’allegato 2 dell’ordinanza del 30 aprile 2025[^12] sulla statistica federale.[^13]
 
 <sup>2</sup> A tal fine paragona il reddito del lavoro agricolo al salario comparabile e analizza lo sviluppo e la dispersione degli indicatori di produttività e di redditività delle aziende agricole.
 
@@ -94,9 +94,9 @@ Per analizzare la situazione economica del settore agricolo, l’UFAG si basa pr
 
 <sup>1</sup> La situazione economica dell’agricoltura è analizzata anche regionalmente.
 
-<sup>2</sup> Le regioni considerate corrispondono alle zone o ai gruppi di zone definiti nell’ordinanza del 7 dicembre 1998[^12] sulle zone agricole.
+<sup>2</sup> Le regioni considerate corrispondono alle zone o ai gruppi di zone definiti nell’ordinanza del 7 dicembre 1998[^14] sulle zone agricole.
 
-###### Art. 7a[^13] Dati per l’analisi centralizzata dei dati contabili
+###### Art. 7a[^15] Dati per l’analisi centralizzata dei dati contabili
 
 <sup>1</sup> Per monitorare la situazione reddituale delle singole aziende nell’agricoltura ogni anno Agroscope seleziona in modo causale un campione rappresentativo di aziende agricole (campione Situazione reddituale).
 
@@ -104,7 +104,7 @@ Per analizzare la situazione economica del settore agricolo, l’UFAG si basa pr
 
 <sup>3</sup> Per valutare la redditività dei singoli rami aziendali ogni anno Agroscope seleziona un campione di aziende agricole (campione Conduzione aziendale).
 
-###### Art. 7b[^14] Collegamento e trasmissione dei dati contabili delle singole aziende
+###### Art. 7b[^16] Collegamento e trasmissione dei dati contabili delle singole aziende
 
 <sup>1</sup> Agroscope comunica ai gestori che la loro azienda è stata selezionata per la fornitura di dati. Se il gestore acconsente alla fornitura di dati, questi vengono trasmessi ad Agroscope in forma pseudonimizzata per valutazione.
 
@@ -142,7 +142,7 @@ Per l’analisi ecologica l’UFAG si fonda sui seguenti indicatori:
 
 <sup>2</sup> L’UFAG elabora gli indicatori in collaborazione con altri uffici federali, con le cerchie interessate e con altre istituzioni.
 
-###### Art. 9a[^15] Dati per il monitoraggio agroambientale regionale e aziendale
+###### Art. 9a[^17] Dati per il monitoraggio agroambientale regionale e aziendale
 
 <sup>1</sup> Agroscope effettua un monitoraggio agroambientale regionale e aziendale. Per tale monitoraggio si fonda sui dati disponibili e quelli provenienti da inchieste e da sistemi d’informazione sulla gestione agricola.
 
@@ -173,18 +173,18 @@ Le forniture di dati sono indennizzate come segue:
 
 <sup>2</sup> Osserva e analizza l’evoluzione dei relativi indicatori.
 
-# Sezione 3a:[^16] Perdite di sostanze nutritive nell’agricoltura e rischi associati all’uso di prodotti fitosanitari
+# Sezione 3a:[^18] Perdite di sostanze nutritive nell’agricoltura e rischi associati all’uso di prodotti fitosanitari
 
 ###### Art. 10a Obiettivo di riduzione per le perdite di azoto e di fosforo
 
 Rispetto al valore medio degli anni 2014–2016, entro il 2030 le perdite sono ridotte come segue:
 
-- a.[^17] azoto: di almeno il 15 per cento;
+- a.[^19] azoto: di almeno il 15 per cento;
 - b. fosforo: di almeno il 20 per cento.
 
 ###### Art. 10b Metodo per il calcolo delle perdite di azoto e di fosforo
 
-Per calcolare le perdite di azoto e di fosforo di cui all’articolo 10*a* si utilizza un metodo di bilancio nazionale input-output per l’agricoltura svizzera. È determinante il metodo di calcolo descritto nella pubblicazione «Bilancio delle sostanze nutritive dell’agricoltura svizzera per gli anni 1975–2018»[^18].
+Per calcolare le perdite di azoto e di fosforo di cui all’articolo 10*a* si utilizza un metodo di bilancio nazionale input-output per l’agricoltura svizzera. È determinante il metodo di calcolo descritto nella pubblicazione «Bilancio delle sostanze nutritive dell’agricoltura svizzera per gli anni 1975–2018»[^20].
 
 ###### Art. 10c Metodo per il calcolo dei rischi associati all’uso di prodotti fitosanitari
 
@@ -230,10 +230,12 @@ La presente ordinanza entra in vigore il 1° gennaio 1999.
 [^9]: Nuovo testo giusta la cifra I dell’O del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 663).
 [^10]: Nuova espr. giusta la cifra I dell’O del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 663). Di detta mod. é tenuto conto in tutto il presente testo.
 [^11]: Nuovo testo giusta la cifra I dell’O del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 663).
-[^12]: RS 912.1
-[^13]: Introdotto dalla cifra I dell’O del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 663).
-[^14]: Introdotto dalla cifra I dell’O del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 663).
+[^12]: RS 431.011
+[^13]: Nuovo testo giusta l’all. 3 n. 26 dell’O del 30 apr. 2025 sulla statististica federale, in vigore dal 1° giugno 2025 (RU 2025 318).
+[^14]: RS 912.1
 [^15]: Introdotto dalla cifra I dell’O del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 663).
-[^16]: Introdotta dalla cifra I dell’O del 13 apr. 2022, in vigore dal 1° gen. 2023 (RU 2022 266).
-[^17]: Nuovo testo giusta la cifra I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 707).
-[^18]: Agroscope (2020): Bilancio delle sostanze nutritive dell’agricoltura svizzera per gli anni 1975–2018, capitolo 2 (Materiale e metodi). Agroscope Science N. 100 / 2020, consultabile sotto www.agroscope.admin.ch > Pubblicazioni > Agroscope Science.
+[^16]: Introdotto dalla cifra I dell’O del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 663).
+[^17]: Introdotto dalla cifra I dell’O del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 663).
+[^18]: Introdotta dalla cifra I dell’O del 13 apr. 2022, in vigore dal 1° gen. 2023 (RU 2022 266).
+[^19]: Nuovo testo giusta la cifra I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 707).
+[^20]: Agroscope (2020): Bilancio delle sostanze nutritive dell’agricoltura svizzera per gli anni 1975–2018, capitolo 2 (Materiale e metodi). Agroscope Science N. 100 / 2020, consultabile sotto www.agroscope.admin.ch > Pubblicazioni > Agroscope Science.

@@ -4,8 +4,8 @@ sr: "919.118"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/58"
 title: "Verordnung vom 7. Dezember 1998 über die Beurteilung der Nachhaltigkeit in der Landwirtschaft"
 lang: "de"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/58/20250101/de/xml/fedlex-data-admin-ch-eli-cc-1999-58-20250101-de-xml-2.xml"
+version: "2025-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/58/20250601/de/xml/fedlex-data-admin-ch-eli-cc-1999-58-20250601-de-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung<br>über die Beurteilung der Nachhaltigkeit <br>in der Landwirtschaft
 
-vom 7. Dezember 1998 (Stand am 1. Januar 2025)
+vom 7. Dezember 1998 (Stand am 1. Juni 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -72,7 +72,7 @@ Das BLW[^8] stützt sich für die wirtschaftliche Beurteilung des Agrarsektors h
 
 ###### Art. 4[^9] Einzelbetriebliche Beurteilung der wirtschaftlichen Lage
 
-<sup>1</sup> Das BLW verwendet für die einzelbetriebliche Beurteilung der wirtschaftlichen Lage die Daten aus der zentralen Auswertung von Buchhaltungsdaten.
+<sup>1</sup> Das BLW verwendet für die einzelbetriebliche Beurteilung der wirtschaftlichen Lage die Daten aus der zentralen Auswertung von Buchhaltungsdaten nach Anhang 2 Ziffer 09.41. der Bundesstatistikverordnung vom 30. April 2025[^10].[^11]
 
 <sup>2</sup> Dazu nimmt es eine Gegenüberstellung des bäuerlichen Arbeitsverdienstes und des Vergleichseinkommens vor und analysiert die Entwicklung und die Streuung der Produktivitäts- und Rentabilitätsindikatoren der landwirtschaftlichen Betriebe.
 
@@ -94,9 +94,9 @@ Das BLW[^8] stützt sich für die wirtschaftliche Beurteilung des Agrarsektors h
 
 <sup>1</sup> Die wirtschaftliche Beurteilung der Landwirtschaft erfolgt auch regionsweise.
 
-<sup>2</sup> Die zu Grunde gelegten Regionen entsprechen den in der landwirtschaftlichen Zonen-Verordnung vom 7. Dezember 1998[^10] definierten Zonen oder Zonengruppen.
+<sup>2</sup> Die zu Grunde gelegten Regionen entsprechen den in der landwirtschaftlichen Zonen-Verordnung vom 7. Dezember 1998[^12] definierten Zonen oder Zonengruppen.
 
-###### Art. 7a[^11] Daten für die zentrale Auswertung von Buchhaltungsdaten
+###### Art. 7a[^13] Daten für die zentrale Auswertung von Buchhaltungsdaten
 
 <sup>1</sup> Für das einzelbetriebliche Monitoring der Einkommenssituation in der Landwirtschaft bestimmt Agroscope jährlich eine repräsentative Stichprobe von zufällig ausgewählten Landwirtschaftsbetrieben (Stichprobe Einkommenssituation).
 
@@ -104,7 +104,7 @@ Das BLW[^8] stützt sich für die wirtschaftliche Beurteilung des Agrarsektors h
 
 <sup>3</sup> Für die Beurteilung der Wirtschaftlichkeit einzelner Betriebszweige bestimmt Agroscope jährlich eine Stichprobe von ausgewählten Landwirtschaftsbetrieben (Stichprobe Betriebsführung).
 
-###### Art. 7b[^12] Verknüpfung und Weitergabe der einzelbetrieblichen Buchhaltungsdaten
+###### Art. 7b[^14] Verknüpfung und Weitergabe der einzelbetrieblichen Buchhaltungsdaten
 
 <sup>1</sup> Agroscope teilt den Bewirtschafterinnen und Bewirtschaftern mit, dass ihr Betrieb für die Datenlieferung ausgewählt wurde. Stimmt die Bewirtschafterin oder der Bewirtschafter der Datenlieferung zu, so werden die Daten in pseudonymisierter Form zur Auswertung an Agroscope weitergegeben.
 
@@ -142,7 +142,7 @@ Das BLW stützt sich für die ökologische Beurteilung auf folgende Indikatoren:
 
 <sup>2</sup> Das BLW erarbeitet die Indikatoren zusammen mit anderen Bundesstellen, den interessierten Kreisen und anderen Institutionen.
 
-###### Art. 9a[^13] Daten für das regionale und betriebsbezogene Agrarumweltmonitoring
+###### Art. 9a[^15] Daten für das regionale und betriebsbezogene Agrarumweltmonitoring
 
 <sup>1</sup> Agroscope führt ein regionales und betriebsbezogenes Agrarumweltmonitoring durch. Für das Agrarumweltmonitoring verwendet es verfügbare Daten und Daten aus Umfragen und aus landwirtschaftlichen Farm-Management-Informationssystemen (FMIS).
 
@@ -173,18 +173,18 @@ Die Datenlieferungen werden wie folgt entschädigt:
 
 <sup>2</sup> Es verfolgt und beurteilt die Entwicklung entsprechender Indikatoren.
 
-# 3a. Abschnitt:[^14] Nährstoffverluste in der Landwirtschaft und Risiken durch den Einsatz von Pflanzenschutzmitteln
+# 3a. Abschnitt:[^16] Nährstoffverluste in der Landwirtschaft und Risiken durch den Einsatz von Pflanzenschutzmitteln
 
 ###### Art. 10a Reduktionsziel für Stickstoff- und Phosphorverluste
 
 Im Vergleich zum Mittelwert der Jahre 2014–2016 werden bis zum Jahr 2030 die Verluste wie folgt reduziert:
 
-- a.[^15] Stickstoff: um mindestens 15 Prozent;
+- a.[^17] Stickstoff: um mindestens 15 Prozent;
 - b. Phosphor: um mindestens 20 Prozent.
 
 ###### Art. 10b Methode zur Berechnung der Stickstoff- und Phosphorverluste
 
-Zur Berechnung der Stickstoff- und Phosphorverluste nach Artikel 10*a* wird eine nationale Input-Output-Bilanz-Methode für die Schweizer Landwirtschaft verwendet. Massgebend ist die in der Publikation «Nährstoffbilanz der schweizerischen Landwirtschaft für die Jahre 1975 bis 2018»[^16] beschriebene Berechnungsmethode.
+Zur Berechnung der Stickstoff- und Phosphorverluste nach Artikel 10*a* wird eine nationale Input-Output-Bilanz-Methode für die Schweizer Landwirtschaft verwendet. Massgebend ist die in der Publikation «Nährstoffbilanz der schweizerischen Landwirtschaft für die Jahre 1975 bis 2018»[^18] beschriebene Berechnungsmethode.
 
 ###### Art. 10c Methode zur Berechnung der Risiken durch den Einsatz von Pflanzenschutzmitteln
 
@@ -228,10 +228,12 @@ Diese Verordnung tritt am 1. Januar 1999 in Kraft.
 [^7]: Fassung gemäss Ziff. I der V vom 6. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 663).
 [^8]: Ausdruck gemäss Ziff. I der V vom 6. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 663). Diese Änd. wurde im ganzen Erlass berücksichtigt.
 [^9]: Fassung gemäss Ziff. I der V vom 6. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 663).
-[^10]: SR 912.1
-[^11]: Eingefügt durch Ziff. I der V vom 6. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 663).
-[^12]: Eingefügt durch Ziff. I der V vom 6. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 663).
+[^10]: SR 431.011
+[^11]: Fassung gemäss Anhang 3 Ziff. 26 der Bundesstatistikverordnung vom 30. April 2025, in Kraft seit 1. Juni 2025 (AS 2025 318).
+[^12]: SR 912.1
 [^13]: Eingefügt durch Ziff. I der V vom 6. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 663).
-[^14]: Eingefügt durch Ziff. I der V vom 13. April 2022, in Kraft seit 1. Jan. 2023 (AS 2022 266).
-[^15]: Fassung gemäss Ziff. I der V vom 1. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 707).
-[^16]: Agroscope (2020): Nährstoffbilanz der schweizerischen Landwirtschaft für die Jahre 1975 bis 2018, Kapitel 2 (Material und Methoden). Agroscope Science Nr. 100 / 2020, abrufbar unter: www.agroscope.admin.ch> Publikationen > Agroscope Science.
+[^14]: Eingefügt durch Ziff. I der V vom 6. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 663).
+[^15]: Eingefügt durch Ziff. I der V vom 6. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 663).
+[^16]: Eingefügt durch Ziff. I der V vom 13. April 2022, in Kraft seit 1. Jan. 2023 (AS 2022 266).
+[^17]: Fassung gemäss Ziff. I der V vom 1. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 707).
+[^18]: Agroscope (2020): Nährstoffbilanz der schweizerischen Landwirtschaft für die Jahre 1975 bis 2018, Kapitel 2 (Material und Methoden). Agroscope Science Nr. 100 / 2020, abrufbar unter: www.agroscope.admin.ch > Publikationen > Agroscope Science.
