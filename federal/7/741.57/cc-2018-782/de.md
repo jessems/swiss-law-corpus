@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/782"
 title: "Verordnung vom 30. November 2018 über das Informationssystem Strassenverkehrsunfälle (ISUV)"
 short: "ISUV"
 lang: "de"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/782/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2018-782-20230901-de-xml-3.xml"
+version: "2025-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/782/20250601/de/xml/fedlex-data-admin-ch-eli-cc-2018-782-20250601-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über das Informationssystem Strassenverkehrsunfälle
 
 (ISUV)
 
-vom 30. November 2018 (Stand am 1. September 2023)
+vom 30. November 2018 (Stand am 1. Juni 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -236,7 +236,7 @@ Das ASTRA erstellt halbjährlich eine standardisierte Strassenverkehrsunfall-Sta
 
 <sup>3</sup> Dritten werden anonymisierte Jahresdaten erst zur Verfügung gestellt, nachdem sie in der Strassenverkehrsunfall-Statistik publiziert worden sind.
 
-<sup>4</sup> Die Bekanntgabe von Daten zu Statistik- oder Forschungszwecken richtet sich nach dem DSG und der Datenschutzverordnung vom 31. August 2022[^10] sowie nach dem BStatG und der Statistikerhebungsverordnung vom 30. Juni 1993[^11].[^12]
+<sup>4</sup> Die Bekanntgabe von Daten zu Statistik- oder Forschungszwecken richtet sich nach dem DSG und der Datenschutzverordnung vom 31. August 2022[^10] sowie nach dem BStatG und der Bundesstatistikverordnung vom 30. April 2025[^11].[^12]
 
 ###### Art. 18 Datensicherheit
 
@@ -356,6 +356,6 @@ Anhang
 [^8]: SR 725.111
 [^9]: SR 832.202
 [^10]: SR 235.11
-[^11]: SR 431.012.1
-[^12]: Fassung gemäss Anhang 2 Ziff. II 78 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^11]: SR 431.011
+[^12]: Fassung gemäss Anhang 3 Ziff. 10 der Bundesstatistikverordnung vom 30. April 2025, in Kraft seit 1. Juni 2025 (AS 2025 318).
 [^13]: [AS 2010 1659; 2011 4945; 2012 7153]
