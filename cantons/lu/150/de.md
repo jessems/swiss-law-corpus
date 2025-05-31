@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "150"
 title: "Gemeindegesetz"
 lang: "de"
-version: "2018-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/150/versions/3157/show_as_json"
+version: "2025-06-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/150/versions/4398/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10760"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gemeindegesetz
 
 (GG)
 
-vom 04.05.2004 (Stand 01.01.2018)
+vom 04.05.2004 (Stand 01.06.2025)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -73,6 +73,12 @@ beschliesst:
 
 <sup>2</sup> Die Gemeinde regelt die Zuständigkeiten ihrer Organe und Verwaltungseinheiten in einem rechtsetzenden Erlass.
 
+###### § 6a \* Zugang zu amtlichen Informationen gemäss Öffentlichkeitsprinzip
+
+<sup>1</sup> Die Einwohnergemeinde regelt in einem rechtsetzenden Erlass den Zugang zu amtlichen Informationen, die sie bei der Erfüllung ihrer Aufgaben erstellt oder erhalten hat, und gewährt den Zugang, soweit nicht besondere Vorschriften und überwiegende öffentliche oder schützenswerte private Interessen entgegenstehen.
+
+<sup>2</sup> Vorbehalten bleiben die Bestimmungen des Kantonalen Gesetzes über den Schutz von Personendaten (Kantonales Datenschutzgesetz) vom 2. Juli 1990[^3].
+
 ###### § 7 \* …
 
 ## 2.2 Stimmberechtigte
@@ -101,7 +107,7 @@ beschliesst:
 - d. \* Anregung einer Planung und Kenntnisnahme von Planungsberichten.
 - e. \* …
 
-<sup>2</sup> Der Gemeinderat kann die Planungsbeschlüsse gemäss Absatz 1b–e einer Konsultativabstimmung unterstellen, sofern dies in einem rechtsetzenden Erlass der Gemeinde vorgesehen ist. Konsultativabstimmungen sind nach den Bestimmungen über die Sachgeschäfte des Stimmrechtsgesetzes vom 25. Oktober 1988[^3] durchzuführen.
+<sup>2</sup> Der Gemeinderat kann die Planungsbeschlüsse gemäss Absatz 1b–e einer Konsultativabstimmung unterstellen, sofern dies in einem rechtsetzenden Erlass der Gemeinde vorgesehen ist. Konsultativabstimmungen sind nach den Bestimmungen über die Sachgeschäfte des Stimmrechtsgesetzes vom 25. Oktober 1988[^4] durchzuführen.
 
 ###### § 10 Wahlen und Sachgeschäfte
 
@@ -232,7 +238,7 @@ beschliesst:
 
 ###### § 21 Wahl, Aufgaben, Mitgliederzahl \*
 
-<sup>1</sup> Die Gemeinde bestimmt in einem rechtsetzenden Erlass die Wahl, die Mitgliederzahl und die Befugnisse der Bildungskommission gemäss den Bestimmungen des Gesetzes über die Volksschulbildung vom 22. März 1999[^4]. \*
+<sup>1</sup> Die Gemeinde bestimmt in einem rechtsetzenden Erlass die Wahl, die Mitgliederzahl und die Befugnisse der Bildungskommission gemäss den Bestimmungen des Gesetzes über die Volksschulbildung vom 22. März 1999[^5]. \*
 
 <sup>2</sup> Wählen die Stimmberechtigten die Bildungskommission, erfolgt diese Wahl nach den Bestimmungen des Stimmrechtsgesetzes alle vier Jahre im gleichen Jahr wie die Wahl des Gemeinderates. Die neu gewählte Bildungskommission tritt ihr Amt am 1. August nach der Wahl an. \*
 
@@ -296,7 +302,7 @@ beschliesst:
 
 ###### § 33 Sicherung und Benutzung des Archivguts
 
-<sup>1</sup> Für die Sicherung und Benutzung des Archivguts sowie für den dabei zu gewährenden Rechtsschutz und die Strafen gelten die Bestimmungen des Gesetzes über das Archivwesen vom 16. Juni 2003[^5].
+<sup>1</sup> Für die Sicherung und Benutzung des Archivguts sowie für den dabei zu gewährenden Rechtsschutz und die Strafen gelten die Bestimmungen des Gesetzes über das Archivwesen vom 16. Juni 2003[^6].
 
 ## 2.7 Gemeinsame Bestimmungen
 
@@ -313,7 +319,7 @@ beschliesst:
 - c. \* in der Bildungskommission mit einem Amt im Gemeinderat unter Vorbehalt von § 21 Absatz 3,
 - d. im Gemeindeparlament mit einem Amt im Gemeinderat.
 
-<sup>2</sup> Die Unvereinbarkeiten gemäss Staatsverfassung[^6] wegen Verwandtschaft und Schwägerschaft gelten auch im Verhältnis des Rechnungsprüfungsorgans und der Controlling-Kommission gegenüber dem Gemeinderat.
+<sup>2</sup> Die Unvereinbarkeiten gemäss Staatsverfassung[^7] wegen Verwandtschaft und Schwägerschaft gelten auch im Verhältnis des Rechnungsprüfungsorgans und der Controlling-Kommission gegenüber dem Gemeinderat.
 
 <sup>3</sup> Die Gemeinde kann in einem rechtsetzenden Erlass weitere Unvereinbarkeitsgründe vorsehen.
 
@@ -325,7 +331,7 @@ beschliesst:
 
 <sup>3</sup> Die Gemeinden können das Nähere zur Vereidigung ihrer Behörden- und Kommissionsmitglieder regeln. Sie können insbesondere die Vereidigung der Mitglieder der Controlling-Kommission und der Bildungskommission vorsehen. \*
 
-<sup>4</sup> Wer den Eid oder das Gelübde nicht leistet, verzichtet auf das Amt. Im Übrigen gelten die Bestimmungen von § 11 Absätze 1, 2 und 4 des Kantonsratsgesetzes vom 28. Juni 1976[^7] sinngemäss.
+<sup>4</sup> Wer den Eid oder das Gelübde nicht leistet, verzichtet auf das Amt. Im Übrigen gelten die Bestimmungen von § 11 Absätze 1, 2 und 4 des Kantonsratsgesetzes vom 28. Juni 1976[^8] sinngemäss.
 
 ###### § 36 Zeichnungsbefugnis
 
@@ -335,7 +341,7 @@ beschliesst:
 
 ###### § 37 Ausstand
 
-<sup>1</sup> Bei Sachgeschäften, die bestimmte natürliche oder juristische Personen betreffen, gelten die Ausstandsgründe gemäss § 14 des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^8] auch für
+<sup>1</sup> Bei Sachgeschäften, die bestimmte natürliche oder juristische Personen betreffen, gelten die Ausstandsgründe gemäss § 14 des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^9] auch für
 
 - a. das Gemeindeparlament,
 - b. das Rechnungsprüfungsorgan, die Controlling-Kommission und weitere Kommissionen,
@@ -395,7 +401,7 @@ beschliesst:
 
 ###### § 43 Vorgehen in Gemeinden mit Gemeindeparlament
 
-<sup>1</sup> In Gemeinden mit Gemeindeparlament ist das Parlament für die Behandlung der Gemeindeinitiativen (Ungültigerklärung, Annahme, Ablehnung und Gegenentwurf) sowie für Fristerstreckungen zuständig. Das Verfahren richtet sich sinngemäss nach den Vorschriften gemäss § 41 dieses Gesetzes und des Kantonsratsgesetzes vom 28. Juni 1976[^9].
+<sup>1</sup> In Gemeinden mit Gemeindeparlament ist das Parlament für die Behandlung der Gemeindeinitiativen (Ungültigerklärung, Annahme, Ablehnung und Gegenentwurf) sowie für Fristerstreckungen zuständig. Das Verfahren richtet sich sinngemäss nach den Vorschriften gemäss § 41 dieses Gesetzes und des Kantonsratsgesetzes vom 28. Juni 1976[^10].
 
 # 4 Übertragung von Aufgaben, Zusammenarbeit
 
@@ -430,7 +436,7 @@ beschliesst:
 
 <sup>1</sup> Die Gemeinde kann mit andern Gemeinwesen oder mit Privaten öffentlich-rechtliche Verträge abschliessen.
 
-<sup>2</sup> Sie kann durch öffentlich-rechtliche Verträge insbesondere einfache Gesellschaften des öffentlichen Rechts gründen und ihnen gemeinsam zu erfüllende öffentliche Aufgaben übertragen. Die Artikel 530 ff. des schweizerischen Obligationenrechts[^10] sind als kantonales öffentliches Recht anwendbar. \*
+<sup>2</sup> Sie kann durch öffentlich-rechtliche Verträge insbesondere einfache Gesellschaften des öffentlichen Rechts gründen und ihnen gemeinsam zu erfüllende öffentliche Aufgaben übertragen. Die Artikel 530 ff. des schweizerischen Obligationenrechts[^11] sind als kantonales öffentliches Recht anwendbar. \*
 
 ## 4.3 Gemeindeverband und Zweckverband
 
@@ -479,7 +485,7 @@ beschliesst:
 
 <sup>3</sup> Sofern die Stimmberechtigten Organ sind, ist in den Statuten das Initiativ- und Referendumsrecht gegen Beschlüsse der Delegiertenversammlung vorzusehen und zu regeln.
 
-<sup>4</sup> Enthalten die Statuten keine Regelung, sind die Artikel 60 ff. des Schweizerischen Zivilgesetzbuches[^11] über den Verein als kantonales öffentliches Recht subsidiär anwendbar.
+<sup>4</sup> Enthalten die Statuten keine Regelung, sind die Artikel 60 ff. des Schweizerischen Zivilgesetzbuches[^12] über den Verein als kantonales öffentliches Recht subsidiär anwendbar.
 
 ###### § 52 Gründung und nachträglicher Beitritt
 
@@ -613,7 +619,7 @@ beschliesst:
 
 ###### § 67 Begriff
 
-<sup>1</sup> Bei Veränderungen im Gemeindegebiet werden Gemeindegrenzen neu verlegt, ohne dass Gemeinden neu gegründet oder aufgelöst werden. Vorbehalten bleiben die Bestimmungen zur Grenzbereinigung gemäss Geoinformationsgesetz vom 8. September 2003[^12].
+<sup>1</sup> Bei Veränderungen im Gemeindegebiet werden Gemeindegrenzen neu verlegt, ohne dass Gemeinden neu gegründet oder aufgelöst werden. Vorbehalten bleiben die Bestimmungen zur Grenzbereinigung gemäss Geoinformationsgesetz vom 8. September 2003[^13].
 
 ###### § 68 Verfahren
 
@@ -794,7 +800,7 @@ beschliesst:
 
 ###### § 109 Gemeindebeschwerde
 
-<sup>1</sup> Sofern kein anderes Rechtsmittel gegeben ist, können die Beschlüsse der Gemeindeorgane und der Gemeindeverbände beim Regierungsrat und die Beschlüsse der Zweckverbände beim Kantonsgericht[^13] mit Gemeindebeschwerde angefochten werden.
+<sup>1</sup> Sofern kein anderes Rechtsmittel gegeben ist, können die Beschlüsse der Gemeindeorgane und der Gemeindeverbände beim Regierungsrat und die Beschlüsse der Zweckverbände beim Kantonsgericht[^14] mit Gemeindebeschwerde angefochten werden.
 
 <sup>2</sup> Zur Einreichung der Gemeindebeschwerde gegen einen Beschluss ist befugt, wer ein schutzwürdiges Interesse an dessen Aufhebung oder Änderung hat.
 
@@ -817,7 +823,7 @@ beschliesst:
 
 <sup>2</sup> Kommt eine Gemeinde dieser Verpflichtung nicht nach, trifft der Regierungsrat an ihrer Stelle und auf ihre Kosten die erforderlichen Massnahmen und Regelungen. Der Gemeinderat ist vor entsprechenden Anordnungen anzuhören. Die Verwaltungsgerichtsbeschwerde gegen die Anordnungen des Regierungsrates ist unzulässig.
 
-<sup>3</sup> Solange die Gemeindeordnung nicht in Kraft ist, gelten die Bestimmungen des Gemeindegesetzes vom 9. Oktober 1962[^14]. Die Bestimmungen über die Veränderungen im Gemeindebestand und im Gemeindegebiet sowie über den Finanzhaushalt treten sofort in Kraft. § 22 Absatz 3 sowie die Änderungen des Gesetzes über die Volksschulbildung gemäss § 116 Unterabsatz h treten im Hinblick auf die am 1. August 2008 beginnende Amtsperiode in Kraft.
+<sup>3</sup> Solange die Gemeindeordnung nicht in Kraft ist, gelten die Bestimmungen des Gemeindegesetzes vom 9. Oktober 1962[^15]. Die Bestimmungen über die Veränderungen im Gemeindebestand und im Gemeindegebiet sowie über den Finanzhaushalt treten sofort in Kraft. § 22 Absatz 3 sowie die Änderungen des Gesetzes über die Volksschulbildung gemäss § 116 Unterabsatz h treten im Hinblick auf die am 1. August 2008 beginnende Amtsperiode in Kraft.
 
 ###### § 111 Landeskirchen
 
@@ -837,32 +843,38 @@ beschliesst:
 
 <sup>1</sup> Für die Einführung der Anlagebuchhaltung gemäss § 88 und des Kostenausweises gemäss § 77 gilt eine Übergangsfrist bis spätestens 1. Januar 2009.
 
+###### § 114a \* Übergangsbestimmung zur Änderung vom 21. Oktober 2024
+
+<sup>1</sup> Erlässt die Gemeinde bis zum 1. Januar 2030 keine Regelungen nach § 6a, gelten die Bestimmungen des Organisationsgesetzes[^16] über den Zugang zu amtlichen Informationen gemäss Öffentlichkeitsprinzip sinngemäss.
+
+<sup>2</sup> Die kantonale Aufsichtsbehörde kann die Frist um maximal sechs Monate erstrecken.
+
 ###### § 115 Aufhebung eines Erlasses
 
-<sup>1</sup> Das Gesetz über die Amtsdauer von Behörden und weiteren Organen bei der Vereinigung oder Teilung von Einwohnergemeinden vom 16. Juni 2003[^15] wird aufgehoben.
+<sup>1</sup> Das Gesetz über die Amtsdauer von Behörden und weiteren Organen bei der Vereinigung oder Teilung von Einwohnergemeinden vom 16. Juni 2003[^17] wird aufgehoben.
 
 ###### § 116 Änderung von Erlassen
 
-<sup>1</sup> Folgende Erlasse werden gemäss Anhang 1[^16] geändert:
+<sup>1</sup> Folgende Erlasse werden gemäss Anhang 1[^18] geändert:
 
-- a. Bürgerrechtsgesetz vom 21. November 1994[^17],
-- b. Stimmrechtsgesetz vom 25. Oktober 1988[^18],
-- c. Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972[^19],
-- d. Gemeindegesetz vom 9. Oktober 1962[^20],
-- e. Gesetz über die Kirchenverfassung (Einführung und Organisation kirchlicher Synoden) vom 21. Dezember 1964[^21],
-- f. Beurkundungsgesetz vom 18. September 1973[^22],
-- g. Gesetz über die Gerichtsorganisation vom 28. Januar 1913[^23],
-- h. Gesetz über die Volksschulbildung vom 22. März 1999[^24],
-- i. Gesetz über die Schulzahnpflege vom 15. Mai 1946[^25],
-- j. Wassernutzungs- und Wasserversorgungsgesetz vom 20. Januar 2003[^26],
-- k. Gesetz über den öffentlichen Verkehr und den schienengebundenen Güterverkehr vom 21. Mai 1996[^27],
-- l. Sozialhilfegesetz vom 24. Oktober 1989[^28].
+- a. Bürgerrechtsgesetz vom 21. November 1994[^19],
+- b. Stimmrechtsgesetz vom 25. Oktober 1988[^20],
+- c. Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972[^21],
+- d. Gemeindegesetz vom 9. Oktober 1962[^22],
+- e. Gesetz über die Kirchenverfassung (Einführung und Organisation kirchlicher Synoden) vom 21. Dezember 1964[^23],
+- f. Beurkundungsgesetz vom 18. September 1973[^24],
+- g. Gesetz über die Gerichtsorganisation vom 28. Januar 1913[^25],
+- h. Gesetz über die Volksschulbildung vom 22. März 1999[^26],
+- i. Gesetz über die Schulzahnpflege vom 15. Mai 1946[^27],
+- j. Wassernutzungs- und Wasserversorgungsgesetz vom 20. Januar 2003[^28],
+- k. Gesetz über den öffentlichen Verkehr und den schienengebundenen Güterverkehr vom 21. Mai 1996[^29],
+- l. Sozialhilfegesetz vom 24. Oktober 1989[^30].
 
 ###### § 117 Inkrafttreten
 
-<sup>1</sup> Der Regierungsrat bestimmt das Inkrafttreten.[^29]
+<sup>1</sup> Der Regierungsrat bestimmt das Inkrafttreten.[^31]
 
-<sup>2</sup> Das Gesetz unterliegt dem fakultativen Referendum.[^30]
+<sup>2</sup> Das Gesetz unterliegt dem fakultativen Referendum.[^32]
 
 K 2004 1205 | G 2004 381
 
@@ -877,6 +889,7 @@ K 2004 1205 | G 2004 381
 | § 2 Abs. 2 | 20.06.2016 | 01.01.2018 | geändert | G 2016 173 |
 | § 3 Abs. 4 | 28.04.2008 | 08.02.2009 | geändert | G 2009 16 |
 | § 5 Abs. 1 | 20.06.2016 | 01.01.2018 | geändert | G 2016 173 |
+| § 6a | 21.10.2024 | 01.06.2025 | eingefügt | G 2025-001 |
 | § 7 | 20.06.2016 | 01.01.2018 | aufgehoben | G 2016 173 |
 | § 8 Abs. 2 | 20.06.2016 | 01.01.2018 | geändert | G 2016 173 |
 | § 9 Abs. 1, a. | 20.06.2016 | 01.01.2018 | geändert | G 2016 173 |
@@ -1007,6 +1020,7 @@ K 2004 1205 | G 2004 381
 | § 111 Abs. 1 | 20.06.2016 | 01.01.2018 | geändert | G 2016 173 |
 | § 111 Abs. 2 | 20.06.2016 | 01.01.2018 | geändert | G 2016 173 |
 | § 112 | 28.04.2008 | 01.08.2008 | aufgehoben | G 2008 294 |
+| § 114a | 21.10.2024 | 01.06.2025 | eingefügt | G 2025-001 |
 
 # Änderungstabelle - nach Beschlussdatum
 
@@ -1149,34 +1163,38 @@ K 2004 1205 | G 2004 381
 | 20.06.2016 | 01.01.2018 | § 102 Abs. 2 | geändert | G 2016 173 |
 | 20.06.2016 | 01.01.2018 | § 111 Abs. 1 | geändert | G 2016 173 |
 | 20.06.2016 | 01.01.2018 | § 111 Abs. 2 | geändert | G 2016 173 |
+| 21.10.2024 | 01.06.2025 | § 6a | eingefügt | G 2025-001 |
+| 21.10.2024 | 01.06.2025 | § 114a | eingefügt | G 2025-001 |
 
 [^1]: GR 2004 403
 [^2]: SRL Nr. 160. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^3]: SRL Nr. 10. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^4]: SRL Nr. 400a
-[^5]: SRL Nr. 585
-[^6]: § 17 der Staatsverfassung von 1875 (G VI 79 und Z I 41, SRL Nr. 1 alt) gilt übergangsrechtlich weiter (§ 84 Abs. 6 Kantonsverfassung vom 17. Juni 2007, SRL Nr. 1).
-[^7]: SRL Nr. 30
-[^8]: SRL Nr. 40. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^9]: SRL Nr. 30. Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde die Bezeichnung «Grossratsgesetz» durch «Kantonsratsgesetz» ersetzt.
-[^10]: SR 220
-[^11]: SR 210
-[^12]: SRL Nr. 29
-[^13]: Gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni 2013 (G 2012 189), wurde die Bezeichnung «Verwaltungsgericht» durch «Kantonsgericht» ersetzt.
-[^14]: G XVI 273 (SRL Nr. 150). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^15]: G 2003 265 (SRL Nr. 156)
-[^16]: Die Erlassänderungen, die der Grosse Rat am 4. Mai 2004 zusammen mit dem Gemeindegesetz beschlossen hat, bilden gemäss § 116 einen Bestandteil dieses Gesetzes. Sie wurden in einem Anhang (Anhang 1) wiedergegeben, der am 4. September 2004 in der Gesetzessammlung veröffentlicht wurde (G 2004 416). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhangs mit den Erlassänderungen verzichtet.
-[^17]: SRL Nr. 2
-[^18]: SRL Nr. 10
-[^19]: SRL Nr. 40
-[^20]: G XVI 273 (SRL Nr. 150)
-[^21]: SRL Nr. 187
-[^22]: SRL Nr. 255
-[^23]: SRL Nr. 260
-[^24]: SRL Nr. 400a
-[^25]: SRL Nr. 546
-[^26]: SRL Nr. 770
-[^27]: SRL Nr. 775
-[^28]: SRL Nr. 892
-[^29]: Der Regierungsrat setzte das Gesetz am 24. August 2004 auf den 1. Januar 2005 in Kraft (K 2004 2202).
-[^30]: Die Referendumsfrist lief am 7. Juli 2004 unbenützt ab (K 2004 1859).
+[^3]: SRL Nr. 38
+[^4]: SRL Nr. 10. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^5]: SRL Nr. 400a
+[^6]: SRL Nr. 585
+[^7]: § 17 der Staatsverfassung von 1875 (G VI 79 und Z I 41, SRL Nr. 1 alt) gilt übergangsrechtlich weiter (§ 84 Abs. 6 Kantonsverfassung vom 17. Juni 2007, SRL Nr. 1).
+[^8]: SRL Nr. 30
+[^9]: SRL Nr. 40. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^10]: SRL Nr. 30. Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde die Bezeichnung «Grossratsgesetz» durch «Kantonsratsgesetz» ersetzt.
+[^11]: SR 220
+[^12]: SR 210
+[^13]: SRL Nr. 29
+[^14]: Gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni 2013 (G 2012 189), wurde die Bezeichnung «Verwaltungsgericht» durch «Kantonsgericht» ersetzt.
+[^15]: G XVI 273 (SRL Nr. 150). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^16]: SRL Nr. 20
+[^17]: G 2003 265 (SRL Nr. 156)
+[^18]: Die Erlassänderungen, die der Grosse Rat am 4. Mai 2004 zusammen mit dem Gemeindegesetz beschlossen hat, bilden gemäss § 116 einen Bestandteil dieses Gesetzes. Sie wurden in einem Anhang (Anhang 1) wiedergegeben, der am 4. September 2004 in der Gesetzessammlung veröffentlicht wurde (G 2004 416). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhangs mit den Erlassänderungen verzichtet.
+[^19]: SRL Nr. 2
+[^20]: SRL Nr. 10
+[^21]: SRL Nr. 40
+[^22]: G XVI 273 (SRL Nr. 150)
+[^23]: SRL Nr. 187
+[^24]: SRL Nr. 255
+[^25]: SRL Nr. 260
+[^26]: SRL Nr. 400a
+[^27]: SRL Nr. 546
+[^28]: SRL Nr. 770
+[^29]: SRL Nr. 775
+[^30]: SRL Nr. 892
+[^31]: Der Regierungsrat setzte das Gesetz am 24. August 2004 auf den 1. Januar 2005 in Kraft (K 2004 2202).
+[^32]: Die Referendumsfrist lief am 7. Juli 2004 unbenützt ab (K 2004 1859).
