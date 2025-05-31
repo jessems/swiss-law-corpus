@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/38_38_38"
 title: "Verordnung vom 20. Dezember 1982 über die Unfallversicherung (UVV)"
 short: "UVV"
 lang: "de"
-version: "2024-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/38_38_38/20240701/de/xml/fedlex-data-admin-ch-eli-cc-1983-38_38_38-20240701-de-xml-3.xml"
+version: "2025-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/38_38_38/20250601/de/xml/fedlex-data-admin-ch-eli-cc-1983-38_38_38-20250601-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über die Unfallversicherung
 
 (UVV)
 
-vom 20. Dezember 1982 (Stand am 1. Juli 2024)
+vom 20. Dezember 1982 (Stand am 1. Juni 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -1002,7 +1002,7 @@ Zur Beschaffung versicherungstechnischer Grundlagen sind insbesondere Statistike
 
 <sup>4</sup> Zur Beschaffung von Unterlagen für die Verhütung von Unfällen und Berufskrankheiten sind Statistiken über die Ursachen von Berufsunfällen und Berufskrankheiten sowie von Nichtberufsunfällen zu führen.
 
-<sup>5</sup> Die Versicherer stellen dem Bundesamt für Statistik alle bei der Sammelstelle für Statistik der Unfallversicherung nach der Verordnung vom 15. August 1994[^165] über die Statistiken der Unfallversicherung vorhandenen Angaben aus den Unfallakten über Löhne, Lohnformen, Arbeitszeit und weitere wichtige Merkmale der Verunfallten zur Verfügung. Einzelheiten sind im Anhang der Verordnung vom 30. Juni 1993[^166] über die Durchführung von statistischen Erhebungen des Bundes geregelt.[^167]
+<sup>5</sup> Die Versicherer stellen dem Bundesamt für Statistik alle bei der Sammelstelle für Statistik der Unfallversicherung nach der Verordnung des EDI vom 15. August 1994[^165], über die Statistiken der Unfallversicherung vorhandenen Angaben aus den Unfallakten über Löhne, Lohnformen, Arbeitszeit und weitere wichtige Merkmale der Verunfallten zur Verfügung. Die Einzelheiten werden in Anhang 1 der Bundesstatistikverordnung vom 30. April 2025[^166] festgehalten.[^167]
 
 ### 2. Abschnitt: Aufgaben der Kantone
 
@@ -1709,8 +1709,8 @@ Skala der Integritätsentschädigung
 [^163]: Fassung gemäss Ziff. I der V vom 15. Dez. 1997, in Kraft seit 1. Jan. 1998 (AS 1998 151).
 [^164]: Fassung gemäss Ziff. I der V vom 15. Dez. 1997, in Kraft seit 1. Jan. 1998 (AS 1998 151).
 [^165]: SR 431.835
-[^166]: SR 431.012.1
-[^167]: Fassung gemäss Ziff. I der V vom 15. Juni 2001, in Kraft seit 1. Aug. 2001 (AS 2001 1740).
+[^166]: SR 431.011
+[^167]: Fassung gemäss Anhang 3 Ziff. 21 der Bundesstatistikverordnung vom 30. April 2025, in Kraft seit 1. Juni 2025 (AS 2025 318).
 [^168]: Fassung gemäss Ziff. I der V vom 9. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4393).
 [^169]: Aufgehoben durch Ziff. I der V vom 9. Nov. 2016, mit Wirkung seit 1. Jan. 2017 (AS 2016 4393).
 [^170]: Fassung gemäss Ziff. I der V vom 9. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4393).
