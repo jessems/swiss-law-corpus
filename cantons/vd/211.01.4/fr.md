@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "211.01.4"
 title: "RÈGLEMENT sur les médiateurs civils agréés"
 lang: "fr"
-version: "2024-07-15"
-source: "https://www.lexfind.ch/tolv/252115/fr"
+version: "2025-06-01"
+source: "https://www.lexfind.ch/tolv/253200/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24259"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 15.07.2024 jusqu'au 31.05.2025 (Actuelle)
-Document généré le : 13.05.2025
+Entrée en vigueur dès le 01.06.2025 (Actuelle)
+Document généré le : 01.06.2025
 
 RÈGLEMENT
 sur les médiateurs civils agréés
@@ -294,33 +294,27 @@ Art. 14
 Tarif des médiations gratuites ou à charge de l'assistance
 judiciaire 2
 
-Rémunération du médiateur 2
+Rémunération du médiateur 2, 3
 
-1 Lorsque l'assistance judiciaire a été octroyée en application de l'article 39c CDPJ[A] ou que les parties
+1 Lorsque l'assistance judiciaire a été octroyée en application de l'article 39c CDPJ ou que les parties
 
 ont droit à la gratuité de la médiation en application de l'art. 218 al. 2 CPC, la rémunération du
-médiateur est fixée selon le tarif horaire suivant:
+médiateur est fixée à un tarif horaire de 180 francs.
 a.
 
-Séances de médiation avec les parties:
-
-180 fr.
+...
 
 b.
 
-Entretiens séparés avec les parties:
-
-180 fr.
+...
 
 c.
 
-Autres opérations:
+...
 
-80 fr.
+2 Les débours du médiateur sont fixés conformément à l'art. 3bis al. 1 RAJ. L'éventuel déplacement est
 
-2 Les débours sont forfaitairement compris dans le tarif horaire. L'éventuel déplacement est défrayé à
-
-hauteur de 70 centimes par kilomètre.
+défrayé à hauteur de 70 centimes par kilomètre.
 
 3 La décision fixant l'indemnité est une décision distincte du jugement au fond, prise par le juge délégué
 
@@ -333,8 +327,6 @@ indemnité soit soumise à l'impôt et que la TVA n'ait pas déjà été prise e
 5 Le médiateur peut recourir contre le montant de son indemnité selon les voies ouvertes aux conseils
 
 d'office en matière d'assistance judiciaire.
-
-[A] Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
 
 Chapitre VII
 Art. 15
@@ -355,7 +347,9 @@ Entrée en vigueur
 1 Le présent règlement entre en vigueur le 1er janvier 2011.
 
 2
+3
 
 Modifié par le règlement du 25.06.2024 entré en vigueur le 15.07.2024
+Modifié par le règlement du 29.04.2025 entré en vigueur le 01.06.2025
 
 5
