@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/782"
 title: "Ordonnance du 30 novembre 2018 sur le système d'information relatif aux accidents de la route (OSAR)"
 short: "OSAR"
 lang: "fr"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/782/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2018-782-20230901-fr-xml-3.xml"
+version: "2025-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/782/20250601/fr/xml/fedlex-data-admin-ch-eli-cc-2018-782-20250601-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur le système d’information relatif<br>aux accidents de la rou
 
 (OSAR)
 
-du 30 novembre 2018 (État le 1<sup>er</sup> septembre 2023)
+du 30 novembre 2018 (État le 1<sup>er</sup> juin 2025)
 
 Le Conseil fédéral suisse,
 
@@ -236,7 +236,7 @@ L’OFROU établit chaque semestre une statistique normalisée des accidents de 
 
 <sup>3</sup> Les données de l’année rendues anonymes ne sont mises à la disposition de tiers qu’après leur publication dans la statistique des accidents de la route.
 
-<sup>4</sup> La communication de données à des fins de statistique ou de recherche est régie par la LPD, l’ordonnance du 31 août 2022 sur la protection des données[^10], la LSF et l’ordonnance du 30 juin 1993 sur les relevés statistiques[^11].[^12]
+<sup>4</sup> La communication de données à des fins de statistique ou de recherche est régie par la LPD, l’ordonnance du 31 août 2022 sur la protection des données[^10], la LSF et l’ordonnance du 30 avril 2025 sur la statistique fédérale[^11].[^12]
 
 ###### Art. 18 Sécurité des données
 
@@ -356,6 +356,6 @@ Annexe
 [^8]: RS 725.111
 [^9]: RS 832.202
 [^10]: RS 235.11
-[^11]: RS 431.012.1
-[^12]: Nouvelle teneur selon l’annexe 2 ch. II 78 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^11]: RS 431.011
+[^12]: Nouvelle teneur selon l’annexe 3 ch. 10 de l’O du 30 avr. 2025 sur la statistique fédérale, en vigueur depuis le 1er juin 2025 (RO 2025 318).
 [^13]: [RO 2010 1659; 2011 4945; 2012 7153]

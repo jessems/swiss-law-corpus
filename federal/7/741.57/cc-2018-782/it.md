@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/782"
 title: "Ordinanza del 30 novembre 2018 concernente il sistema d'informazione sugli incidenti stradali (OSIStr)"
 short: "OSIStr"
 lang: "it"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/782/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2018-782-20230901-it-xml-3.xml"
+version: "2025-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/782/20250601/it/xml/fedlex-data-admin-ch-eli-cc-2018-782-20250601-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente il sistema d’informazione<br>sugli incidenti stradali
 
 (OSIStr)
 
-del 30 novembre 2018 (Stato 1° settembre 2023)
+del 30 novembre 2018 (Stato 1° giugno 2025)
 
 Il Consiglio federale svizzero,
 
@@ -236,7 +236,7 @@ L’USTRA compila semestralmente una statistica standardizzata degli incidenti s
 
 <sup>3</sup> I dati annuali anonimizzati sono messi a disposizione di terzi soltanto dopo la pubblicazione nella statistica degli incidenti stradali.
 
-<sup>4</sup> La comunicazione dei dati a fini statistici o di ricerca è retta dalla LPD e dall’ordinanza del 31 agosto 2022[^10] sulla protezione dei dati, nonché dalla LStat nonché dall’ordinanza del 30 giugno 1993<sup>[^11]</sup> sulle rilevazioni statistiche.[^12]
+<sup>4</sup> La comunicazione dei dati a fini statistici o di ricerca è retta dalla LPD, dall’ordinanza del 31 agosto 2022[^10] sulla protezione dei dati nonché dalla LStat e dall’ordinanza del 30 aprile 2025[^11] sulla statistica federale.[^12]
 
 ###### Art. 18 Sicurezza dei dati
 
@@ -349,13 +349,13 @@ Allegato
 [^1]: RS 741.01
 [^2]: RS 431.01
 [^3]: RS 235.1
-[^4]: Nuovo testo giusta l’all. 2 n. II 78 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^4]: Nuovo testo giusta l’all. 2 cifra II n. 78 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
 [^5]: RS 510.62
 [^6]: RS 510.620
 [^7]: RS 725.11
 [^8]: RS 725.111
 [^9]: RS 832.202
 [^10]: RS 235.11
-[^11]: RS 431.012.1
-[^12]: Nuovo testo giusta l’all. 2 n. II 78 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^11]: RS 431.011
+[^12]: Nuovo testo giusta l’all. 3 n. 10 dell’O del 30 apr. 2025 sulla statistica federale, in vigore dal 1° giu. 2025 (RU 2025 318).
 [^13]: [RU 2010 1659, 6415; 2011 4945; 2012 7153]
