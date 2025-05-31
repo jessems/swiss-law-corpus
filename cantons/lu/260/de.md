@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "260"
 title: "Gesetz über die Organisation der Gerichte und Behörden in Zivil-, Straf- und verwaltungsgerichtlichen Verfahren"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/237022/de"
+version: "2025-06-01"
+source: "https://www.lexfind.ch/tolv/253133/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10480"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetz
 in Zivil-, Straf- und verwaltungsgerichtlichen
 Verfahren *
 (Justizgesetz, JusG)
-vom 10. Mai 2010 (Stand 1. Januar 2019)
+vom 10. Mai 2010 (Stand 1. Juni 2025)
 
 Der Kantonsrat des Kantons Luzern,
 nach Einsicht in die Botschaft des Regierungsrates vom 15. Dezember 20091,
@@ -507,6 +507,11 @@ Es kann zentrale Dienste, namentlich im Informatik- und im Finanzbereich, für d
 4
 
 Es vertritt die Gerichte und Behörden gegenüber dem Kantonsrat und dem Regierungsrat.
+5
+
+Es sorgt für die Information der Öffentlichkeit über die Tätigkeit und die Organisation
+der Gerichte und Behörden. Die Bestimmungen der §§ 68a–68g und 70a des Organisationsgesetzes11 über den Zugang zu amtlichen Informationen gemäss Öffentlichkeitsprinzip gelten sinngemäss für die Belange der Gerichtsverwaltung sowie für die dem
+Kantonsgericht unterstellten Dienststellen. *
 
 2.2.3 Organisation *
 § 22a *
@@ -538,6 +543,14 @@ Gesamtgericht
 Das Gesamtgericht setzt sich aus allen Richterinnen und Richtern ohne die Ersatzrichterinnen und -richter und die Fachrichterinnen und -richter zusammen.
 1
 
+11
+
+SRL Nr. 20
+
+10
+
+Nr. 260
+
 2
 
 Es ist zuständig für
@@ -554,10 +567,6 @@ e.
 die Konstituierung des Kantonsgerichtes,
 f.
 weitere, in der Geschäftsordnung bezeichnete Aufgaben.
-
-10
-
-Nr. 260
 
 § 22d * Generalsekretär oder Generalsekretärin
 1
@@ -606,6 +615,10 @@ Das Jugendgericht ist dem Bezirksgericht Luzern angegliedert, dessen Richterinne
 und Richter auch als Richterinnen und Richter des Jugendgerichtes gewählt sind.
 1
 
+Nr. 260
+
+11
+
 2
 
 Das Zwangsmassnahmengericht ist dem Bezirksgericht Kriens angegliedert. Ausser
@@ -614,10 +627,6 @@ auch die Richterinnen und Richter des Bezirksgerichtes an das Zwangsmassnahmenge
 3
 
 Die jeweiligen Bezirksgerichte bestimmen die Richterinnen und Richter, die am Jugendgericht und am Zwangsmassnahmengericht tätig sind.
-
-Nr. 260
-
-11
 
 § 26
 1
@@ -670,6 +679,10 @@ Die Gruppe kann die an ein Gericht gewählten Richterinnen und Richter ausnahmsw
 Die Gerichte können Richterinnen und Richter vorübergehend in Abweichung vom
 Konstituierungsbeschluss gemäss § 30 einsetzen.
 
+12
+
+Nr. 260
+
 § 29
 
 Beschäftigungsgrad
@@ -679,16 +692,10 @@ a.
 für Abteilungspräsidentinnen und -präsidenten mindestens 80 Stellenprozente,
 b.
 für Richterinnen und Richter mindestens 50, ausnahmsweise 40 Stellenprozente.
-1
-
-12
-
-Nr. 260
-
 2
-
 Die einzelnen Gerichte können den Beschäftigungsgrad ihrer Richterinnen und Richter
 mit deren Zustimmung ändern. Die Gruppe erstinstanzliche Gerichte kann den Beschäftigungsgrad für die frei einsetzbaren Richterinnen und Richter ändern. Solche Änderungen gelten bis zum Ende der laufenden Amtsperiode.
+1
 
 § 30
 
@@ -714,7 +721,7 @@ Arbeitsgericht
 Das Arbeitsgericht ist zuständig
 a.
 für Streitigkeiten aus dem privatrechtlichen Arbeitsverhältnis, insbesondere gemäss Artikel 319 ff. des Schweizerischen Obligationenrechts vom 30. März
-191111 (OR),
+191112 (OR),
 b.
 als einzige Instanz in Schiedsgerichtssachen (Art. 356 Abs. 2 ZPO).
 1
@@ -722,17 +729,16 @@ als einzige Instanz in Schiedsgerichtssachen (Art. 356 Abs. 2 ZPO).
 § 33
 
 Kriminalgericht
-Das Kriminalgericht ist zuständig für die Beurteilung von Verbrechen im Sinn der Artikel 10 und 11 des Schweizerischen Strafgesetzbuches vom 21. Dezember 193712
+Das Kriminalgericht ist zuständig für die Beurteilung von Verbrechen im Sinn der Artikel 10 und 11 des Schweizerischen Strafgesetzbuches vom 21. Dezember 193713
 (StGB), soweit die folgenden Absätze nichts anderes vorsehen.
 1
 
 2
 
-11
 12
+13
 
 Es beurteilt folgende Straftaten:
-
 SR 220. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 SR 311.0. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
@@ -800,7 +806,7 @@ oder die Einzelrichterin vorsieht.
 
 Einzelrichter und -richterin
 Der Einzelrichter oder die Einzelrichterin ist in Zivilverfahren und in Verfahren nach
-dem Bundesgesetz über Schuldbetreibung und Konkurs vom 11. April 188913 (SchKG)
+dem Bundesgesetz über Schuldbetreibung und Konkurs vom 11. April 188914 (SchKG)
 zuständig
 a.
 für ordentliche Verfahren: Abschreibungsentscheide (Art. 241 f. ZPO), Nichteintreten (Art. 59 Abs. 2f ZPO) und bei fehlender Klagebewilligung (Art. 209 Abs. 3
@@ -838,7 +844,7 @@ StGB oder, bei gleichzeitig zu widerrufenden bedingten Sanktionen, einen
 Freiheitsentzug von mehr als einem Jahr beantragt,
 1
 
-13
+14
 
 SR 281.1. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
@@ -1099,7 +1105,7 @@ Schlichtungsbehörde von Amtes wegen an.
 Leistungsauftrag
 Das Kantonsgericht gibt sich jährlich einen Leistungsauftrag. Dieser beruht auf der
 mehrjährigen Leistungsplanung gemäss § 19 Absatz 1 des Gesetzes über die Steuerung
-der Finanzen und Leistungen vom 13. September 201014. *
+der Finanzen und Leistungen vom 13. September 201015. *
 1
 
 2
@@ -1128,7 +1134,7 @@ Globalbudget
 Das Kantonsgericht beschliesst jährlich in Koordination mit dem Regierungsrat zuhanden des Kantonsrates ein oder mehrere Globalbudgets für sich und für die Gruppe erstinstanzliche Gerichte sowie die ihm unterstellten Dienststellen. Der Regierungsrat übernimmt die Globalbudgets in den Entwurf des Voranschlags des Kantons.
 1
 
-14
+15
 
 SRL Nr. 600 (G 2010 252)
 
@@ -1611,7 +1617,7 @@ Nr. 260
 2bis
 
 Sind Personen betroffen, die gestützt auf die §§ 60 und 61 des Sozialhilfegesetzes
-vom 24. Oktober 198915 betreut werden, informieren sie das Gesundheits- und Sozialdepartement im Sinn von Absatz 2. *
+vom 24. Oktober 198916 betreut werden, informieren sie das Gesundheits- und Sozialdepartement im Sinn von Absatz 2. *
 3
 
 Hat eine Behörde, die dazu berechtigt ist, Strafanzeige eingereicht, ist ihr mitzuteilen,
@@ -1662,7 +1668,7 @@ nach den Bestimmungen des SchKG sofort verwertet werden können.
 
 Bei komplexen Verhältnissen kann das Konkursamt auch mit der Bewertung und Verwertung von Vermögenswerten sowie der Verteilung des Erlöses beauftragt werden.
 
-15
+16
 
 SRL Nr. 892
 
@@ -1888,22 +1894,22 @@ Mietverträge abzuschliessen.
 Aufhebung von Erlassen
 Folgende Erlasse werden aufgehoben:
 a.
-Gesetz über die Gerichtsorganisation vom 28. Januar 191316,
+Gesetz über die Gerichtsorganisation vom 28. Januar 191317,
 b.
-Gesetz über die Zivilprozessordnung vom 27. Juni 199417,
+Gesetz über die Zivilprozessordnung vom 27. Juni 199418,
 c.
-Gesetz über die Schlichtungsbehörde für Miete und Pacht vom 27. Juni 199418,
+Gesetz über die Schlichtungsbehörde für Miete und Pacht vom 27. Juni 199419,
 d.
-Gesetz über die Kosten im Verfahren vor Gerichtsbehörden (Gerichtskostengesetz) vom 8. März 196619,
+Gesetz über die Kosten im Verfahren vor Gerichtsbehörden (Gerichtskostengesetz) vom 8. März 196620,
 e.
-Gesetz über das Arbeitsgericht vom 8. März 197720,
+Gesetz über das Arbeitsgericht vom 8. März 197721,
 1
 
-16
 17
 18
 19
 20
+21
 
 G IX 315 (SRL Nr. 260)
 G 1994 229 (SRL Nr. 260a)
@@ -1927,7 +1933,6 @@ q.
 r.
 s.
 
-21
 22
 23
 24
@@ -1941,32 +1946,33 @@ s.
 32
 33
 34
+35
 
 33
 
-Gesetz über die Schlichtungsstelle nach dem eidgenössischen Gleichstellungsgesetz vom 29. Juni 199821,
-Grossratsbeschluss über die Anwendung des summarischen Verfahrens bei bundesrechtlichen Zivilstreitigkeiten vom 27. Juni 199422,
+Gesetz über die Schlichtungsstelle nach dem eidgenössischen Gleichstellungsgesetz vom 29. Juni 199822,
+Grossratsbeschluss über die Anwendung des summarischen Verfahrens bei bundesrechtlichen Zivilstreitigkeiten vom 27. Juni 199423,
 Grossratsbeschluss über die Zahl der Kriminalrichterinnen und -richter sowie der
-Ersatzmitglieder des Kriminalgerichts vom 12. September 200523,
+Ersatzmitglieder des Kriminalgerichts vom 12. September 200524,
 Grossratsbeschluss über die Organisation des Amtsgerichts Luzern-Stadt vom
-22. November 199924,
-Grossratsbeschluss über die Organisation des Amtsgerichts Luzern-Land vom
 22. November 199925,
-Grossratsbeschluss über die Organisation des Amtsgerichts Hochdorf vom 28. Januar 200226,
-Grossratsbeschluss über die Organisation des Amtsgerichts Sursee vom 22. November 199927,
-Grossratsbeschluss über die Organisation des Amtsgerichts Willisau vom 22. November 199928,
+Grossratsbeschluss über die Organisation des Amtsgerichts Luzern-Land vom
+22. November 199926,
+Grossratsbeschluss über die Organisation des Amtsgerichts Hochdorf vom 28. Januar 200227,
+Grossratsbeschluss über die Organisation des Amtsgerichts Sursee vom 22. November 199928,
+Grossratsbeschluss über die Organisation des Amtsgerichts Willisau vom 22. November 199929,
 Grossratsbeschluss über die Organisation des Amtsgerichts Entlebuch vom 22.
-November 199929,
+November 199930,
 Grossratsbeschluss über den Beginn der Amtsdauer an den Amtsgerichten vom
-2. Dezember 199630,
+2. Dezember 199631,
 Grossratsbeschluss über die Vereinigung der Friedensrichterkreise Escholzmatt
-und Marbach zu einem Friedensrichterkreis vom 22. November 199931,
+und Marbach zu einem Friedensrichterkreis vom 22. November 199932,
 Grossratsbeschluss über die Vereinigung der Friedensrichterkreise Pfaffnau und
-Roggliswil zu einem Friedensrichterkreis vom 9. Mai 200032,
+Roggliswil zu einem Friedensrichterkreis vom 9. Mai 200033,
 Grossratsbeschluss über die Vereinigung der Friedensrichterkreise Rickenbach
-und Pfeffikon zu einem Friedensrichterkreis vom 19. Januar 200433,
+und Pfeffikon zu einem Friedensrichterkreis vom 19. Januar 200434,
 Kantonsratsbeschluss über die Aufteilung der Friedensrichterkreise Aesch und
-Römerswil und über die Vereinigung der Gemeinden Altwis, Ermensee, Gelfingen, Hämikon, Hitzkirch, Mosen, Müswangen, Retschwil und Sulz zum Friedensrichterkreis Hitzkirch vom 4. März 200834,
+Römerswil und über die Vereinigung der Gemeinden Altwis, Ermensee, Gelfingen, Hämikon, Hitzkirch, Mosen, Müswangen, Retschwil und Sulz zum Friedensrichterkreis Hitzkirch vom 4. März 200835,
 G 1998 293 (SRL Nr. 278)
 G 1994 157 (SRL Nr. 260c)
 G 2005 291 (SRL Nr. 267a)
@@ -1990,11 +1996,11 @@ t.
 
 Kantonsratsbeschluss über die Zahl und die Zusammensetzung der Berufsgruppen
 des Arbeitsgerichtes zur Bestellung der Fachrichterinnen und -richter vom 9. März
-200935,
+200936,
 Grossratsbeschluss über die Zahl der Amtsstatthalter und Amtsstatthalterinnen
-vom 8. Mai 200136,
-Grossratsbeschluss über die Errichtung eines kantonalen Untersuchungsrichteramtes vom 23. Juni 199837,
-Grossratsbeschluss über die Zahl der kantonalen Untersuchungsrichterinnen und richter vom 29. November 200438.
+vom 8. Mai 200137,
+Grossratsbeschluss über die Errichtung eines kantonalen Untersuchungsrichteramtes vom 23. Juni 199838,
+Grossratsbeschluss über die Zahl der kantonalen Untersuchungsrichterinnen und richter vom 29. November 200439.
 
 u.
 v.
@@ -2004,38 +2010,37 @@ w.
 
 Änderung von Erlassen
 
-Folgende Erlasse werden gemäss Anhang39 geändert:
+Folgende Erlasse werden gemäss Anhang40 geändert:
 a.
 Einführungsgesetz zum Bundesgesetz über die Ausländerinnen und Ausländer
-vom 14. September 200940,
+vom 14. September 200941,
 b.
-Stimmrechtsgesetz vom 25. Oktober 198841,
+Stimmrechtsgesetz vom 25. Oktober 198842,
 c.
-Organisationsgesetz vom 13. März 199542,
+Organisationsgesetz vom 13. März 199543,
 d.
-Kantonsratsgesetz vom 28. Juni 197643,
+Kantonsratsgesetz vom 28. Juni 197644,
 e.
-Gesetz über die Verwaltungsrechtspflege vom 3. Juli 197244,
+Gesetz über die Verwaltungsrechtspflege vom 3. Juli 197245,
 f.
-Gesetz über die Organisation des Verwaltungsgerichts vom 3. Juli 197245,
+Gesetz über die Organisation des Verwaltungsgerichts vom 3. Juli 197246,
 g.
-Behördengesetz vom 17. November 197046,
+Behördengesetz vom 17. November 197047,
 h.
-Personalgesetz vom 26. Juni 200147,
+Personalgesetz vom 26. Juni 200148,
 i.
-Gemeindegesetz vom 4. Mai 200448,
+Gemeindegesetz vom 4. Mai 200449,
 j.
 Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 20. November
-200049,
+200050,
 1
 
-35
 36
 37
 38
 39
-
 40
+
 41
 42
 43
@@ -2045,6 +2050,7 @@ Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 20. November
 47
 48
 49
+50
 
 G 2009 75 (SRL Nr. 277)
 G 2001 121 (SRL Nr. 309)
@@ -2083,32 +2089,31 @@ x.
 y.
 z.
 
-Grundbuch-Gesetz vom 14. Juli 193050,
-Beurkundungsgesetz vom 18. September 197351,
-Anwaltsgesetz vom 4. März 200252,
+Grundbuch-Gesetz vom 14. Juli 193051,
+Beurkundungsgesetz vom 18. September 197352,
+Anwaltsgesetz vom 4. März 200253,
 Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs vom
-22. Oktober 199653,
-Gesetz über die Strafprozessordnung vom 3. Juni 195754,
-Gesetz über die Luzerner Polizei vom 27. Januar 199855,
-Finanzhaushaltgesetz vom 13. September 197756,
-Finanzkontrollgesetz vom 8. März 200457,
-Steuergesetz vom 22. November 199958,
-Fischereigesetz vom 30. Juni 199759,
-Kantonales Jagdgesetz vom 5. Dezember 198960,
-Gesetz betreffend die Einführung des eidgenössischen Fabrikgesetzes vom 18. Juni 1914 (Verfahren für Zivilstreitigkeiten aus dem Dienstverhältnis und kantonales Einigungsamt) vom 29. November 192661,
+22. Oktober 199654,
+Gesetz über die Strafprozessordnung vom 3. Juni 195755,
+Gesetz über die Luzerner Polizei vom 27. Januar 199856,
+Finanzhaushaltgesetz vom 13. September 197757,
+Finanzkontrollgesetz vom 8. März 200458,
+Steuergesetz vom 22. November 199959,
+Fischereigesetz vom 30. Juni 199760,
+Kantonales Jagdgesetz vom 5. Dezember 198961,
+Gesetz betreffend die Einführung des eidgenössischen Fabrikgesetzes vom 18. Juni 1914 (Verfahren für Zivilstreitigkeiten aus dem Dienstverhältnis und kantonales Einigungsamt) vom 29. November 192662,
 Einführungsgesetz zum Bundesgesetz über die Krankenversicherung vom
-23. März 199862,
-Sozialhilfegesetz vom 24. Oktober 198963,
-Kantonales Waldgesetz vom 1. Februar 199964,
-Gewerbepolizeigesetz vom 23. Januar 199565.
+23. März 199863,
+Sozialhilfegesetz vom 24. Oktober 198964,
+Kantonales Waldgesetz vom 1. Februar 199965,
+Gewerbepolizeigesetz vom 23. Januar 199566.
 
 § 108
 
 Inkrafttreten
-Das Gesetz tritt am 1. Januar 2011 in Kraft. Es unterliegt dem fakultativen Referendum66.
+Das Gesetz tritt am 1. Januar 2011 in Kraft. Es unterliegt dem fakultativen Referendum67.
 1
 
-50
 51
 52
 53
@@ -2125,6 +2130,7 @@ Das Gesetz tritt am 1. Januar 2011 in Kraft. Es unterliegt dem fakultativen Refe
 64
 65
 66
+67
 
 35
 
@@ -2180,6 +2186,7 @@ Titel 2.2.2
 § 21 Abs. 2
 § 22 Abs. 1
 § 22 Abs. 3
+§ 22 Abs. 5
 Titel 2.2.3
 § 22a
 § 22b
@@ -2211,7 +2218,6 @@ Titel 4
 § 94 Abs. 2, b.
 § 94 Abs. 2, c.
 § 97
-§ 98 Abs. 1bis
 
 Beschlussdatum
 10.05.2010
@@ -2242,6 +2248,7 @@ Beschlussdatum
 15.05.2017
 14.05.2012
 14.05.2012
+21.10.2024
 14.05.2012
 14.05.2012
 14.05.2012
@@ -2273,7 +2280,6 @@ Beschlussdatum
 14.05.2012
 14.05.2012
 14.05.2012
-01.12.2014
 
 Inkrafttreten
 01.01.2011
@@ -2304,6 +2310,7 @@ Inkrafttreten
 01.09.2017
 01.06.2013
 01.06.2013
+01.06.2025
 01.06.2013
 01.06.2013
 01.06.2013
@@ -2335,7 +2342,6 @@ Inkrafttreten
 01.06.2013
 01.06.2013
 01.06.2013
-01.07.2015
 
 Änderung
 Erstfassung
@@ -2371,6 +2377,7 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+eingefügt
 geändert
 geändert
 geändert
@@ -2397,7 +2404,6 @@ aufgehoben
 geändert
 geändert
 geändert
-eingefügt
 
 Fundstelle G
 K 2010 1415 | G 2010 129
@@ -2428,6 +2434,7 @@ G 2012 189
 G 2017-085
 G 2012 189
 G 2012 189
+G 2025-001
 G 2012 189
 G 2012 189
 G 2012 189
@@ -2459,27 +2466,31 @@ G 2012 189
 G 2012 207
 G 2012 207
 G 2012 189
-G 2015 54
 
 Nr. 260
 Element
+§ 98 Abs. 1bis
 § 99 Abs. 1
 § 100bis
 
 37
 Beschlussdatum
+01.12.2014
 14.05.2012
 12.12.2016
 
 Inkrafttreten
+01.07.2015
 01.06.2013
 01.04.2017
 
 Änderung
+eingefügt
 geändert
 eingefügt
 
 Fundstelle G
+G 2015 54
 G 2012 207
 G 2017-036
 
@@ -2802,20 +2813,25 @@ Nr. 260
 Beschlussdatum
 10.09.2018
 10.09.2018
+21.10.2024
 
 39
 Inkrafttreten
 01.01.2019
 01.01.2019
+01.06.2025
 
 Element
 § 79 Abs. 1, d.
 § 82
+§ 22 Abs. 5
 
 Änderung
 geändert
 aufgehoben
+eingefügt
 
 Fundstelle G
 G 2018-063
 G 2018-063
+G 2025-001
