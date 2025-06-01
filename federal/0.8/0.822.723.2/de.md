@@ -4,8 +4,8 @@ sr: "0.822.723.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1749_1749_1749"
 title: "Übereinkommen Nr. 132 vom 24. Juni 1970 über den bezahlten Jahresurlaub (Neufassung vom Jahre 1970)"
 lang: "de"
-version: "2019-04-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1749_1749_1749/20190424/de/xml/fedlex-data-admin-ch-eli-cc-1993-1749_1749_1749-20190424-de-xml-2.xml"
+version: "2025-06-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1749_1749_1749/20250602/de/xml/fedlex-data-admin-ch-eli-cc-1993-1749_1749_1749-20250602-de-xml.xml"
 format: "akn"
 ---
 
@@ -21,7 +21,7 @@ AS**1993** 1749; BBl **1991** III 869
 
 Abgeschlossen in Genf am 24. Juni 1970 <br>Von der Bundesversammlung genehmigt am 28. Januar 1992[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 9. Juli 1992 <br>In Kraft getreten für die Schweiz am 9. Juli 1993
 
-(Stand am 24. April 2019)
+(Stand am 2. Juni 2025)
 
 Die Allgemeine Konferenz der Internationalen Arbeitsorganisation,
 
@@ -185,66 +185,66 @@ Nimmt die Konferenz ein neues Übereinkommen an, welches das vorliegende Überei
 
 Der französische und der englische Wortlaut dieses Übereinkommens sind in gleicher Weise massgebend.
 
-Geltungsbereich am 24. April 2019
+Geltungsbereich am 2. Juni 2025
 
 | Vertragsstaaten | Ratifikation Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Armenien <sup>a</sup> | 27. Januar | 2006 | 27. Januar | 2007 |
 | Aserbaidschan <sup>b</sup> | 20. Mai | 2016 | 20. Mai | 2016 |
-| Belgien <sup>c</sup> | 2. Juni | 2003 | 2. Juni | 2004 |
-| Bosnien und Herzegowina <sup>d</sup> | 2. Juni | 1993 N | 2. Juni | 1993 |
-| Brasilien <sup>e</sup> | 23. September | 1998 | 23. September | 1999 |
-| Burkina Faso <sup>f</sup> | 12. Juli | 1974 | 12. Juli | 1975 |
-| Deutschland <sup>d</sup> | 1. Oktober | 1975 | 1. Oktober | 1976 |
+| Belarus <sup>c</sup> | 13. Februar | 2020 | 13. Februar | 2021 |
+| Belgien <sup>d</sup> | 2. Juni | 2003 | 2. Juni | 2004 |
+| Bosnien und Herzegowina <sup>e</sup> | 2. Juni | 1993 N | 2. Juni | 1993 |
+| Brasilien <sup>f</sup> | 23. September | 1998 | 23. September | 1999 |
+| Burkina Faso <sup>b</sup> | 12. Juli | 1974 | 12. Juli | 1975 |
+| Deutschland <sup>e</sup> | 1. Oktober | 1975 | 1. Oktober | 1976 |
 | Finnland <sup>g</sup> | 15. Januar | 1990 | 15. Januar | 1991 |
-| Guinea <sup>f</sup> | 2. Juni | 1977 | 2. Juni | 1978 |
+| Guinea <sup>b</sup> | 2. Juni | 1977 | 2. Juni | 1978 |
 | Irak <sup>h</sup> | 19. Februar | 1974 | 19. Februar | 1975 |
 | Irland <sup>i</sup> | 20. Juni | 1974 | 20. Juni | 1975 |
 | Italien <sup>h</sup> | 28. Juli | 1981 | 28. Juli | 1982 |
 | Jemen <sup>j</sup> | 1. November | 1976 | 1. November | 1977 |
 | Kamerun <sup>h</sup> | 7. August | 1973 | 7. August | 1974 |
 | Kenia <sup>b</sup> | 9. April | 1979 | 9. April | 1980 |
-| Kroatien <sup>d</sup> | 8. Oktober | 1991 N | 8. Oktober | 1991 |
+| Kroatien <sup>e</sup> | 8. Oktober | 1991 N | 8. Oktober | 1991 |
 | Lettland <sup>k</sup> | 10. Juni | 1994 | 10. Juni | 1995 |
 | Luxemburg <sup>l</sup> | 1. Oktober | 1979 | 1. Oktober | 1980 |
 | Madagaskar <sup>h</sup> | 8. Februar | 1972 | 30. Juni | 1973 |
 | Malta <sup>b</sup> | 9. Juni | 1988 | 9. Juni | 1989 |
 | Moldau <sup>g</sup> | 27. Januar | 1998 | 27. Januar | 1999 |
-| Montenegro <sup>d</sup> | 3. Juni | 2006 N | 3. Juni | 2006 |
-| Nordmazedonien <sup>d</sup> | 17. November | 1991 N | 17. November | 1991 |
+| Montenegro <sup>e</sup> | 3. Juni | 2006 N | 3. Juni | 2006 |
+| Nordmazedonien <sup>e</sup> | 17. November | 1991 N | 17. November | 1991 |
 | Norwegen <sup>g</sup> | 22. Juni | 1973 | 22. Juni | 1974 |
 | Portugal <sup>m</sup> | 17. März | 1981 | 17. März | 1982 |
 | Ruanda <sup>n</sup> | 13. Mai | 1991 | 13. Mai | 1992 |
 | Russland <sup>a</sup> | 6. September | 2010 | 6. September | 2011 |
 | Schweden <sup>o</sup> | 7. Juni | 1978 | 7. Juni | 1979 |
 | Schweiz <sup>p</sup> | 9. Juli | 1992 | 9. Juli | 1993 |
-| Serbien <sup>d</sup> | 24. November | 2000 N | 12. Mai | 1976 |
-| Slowenien <sup>d</sup> | 29. Mai | 1992 N | 29. Mai | 1992 |
+| Serbien <sup>e</sup> | 24. November | 2000 N | 12. Mai | 1976 |
+| Slowenien <sup>e</sup> | 29. Mai | 1992 N | 29. Mai | 1992 |
 | Spanien <sup>i</sup> | 30. Juni | 1972 | 30. Juni | 1973 |
 | Tschad <sup>g</sup> | 15. Dezember | 2000 | 15. Dezember | 2001 |
 | Tschechische Republik <sup>h</sup> | 23. August | 1996 | 23. August | 1997 |
 | Ukraine <sup>g</sup> | 25. Oktober | 2001 | 25. Oktober | 2002 |
 | Ungarn <sup>q</sup> | 19. August | 1998 | 19. August | 1999 |
 | Uruguay <sup>q</sup> | 2. Juni | 1977 | 2. Juni | 1978 |
-
-| <sup>a</sup> | Angegebene Urlaubsdauer: 28 Tage. Hat die Bestimmungen von Art. 15 Abs. 1 <br>Bst. a) und b) angenommen. |
-|---|---|
-| <sup>b</sup> | Angegebene Urlaubsdauer: 21 Werktage. Hat die Bestimmungen von Art. 15 Abs. 1 <br>Bst. a und b angenommen. |
-| <sup>c</sup> | Minimale Urlaubsdauer: 24 Tage. Hat die Bestimmungen von Art. 15 Abs. 1 Bst. a und b angenommen. |
-| <sup>d</sup> | Angegebene Urlaubsdauer: 18 Werktage. Hat die Bestimmungen von Art. 15 Abs. 1 <br>Bst. a und b angenommen. |
-| <sup>e</sup> | Angegebene Urlaubsdauer: 30 Kalendertage. Hat die Bestimmungen von Art. 15 Abs. 1 Bst. a und b angenommen. |
-| <sup>f</sup> | Angegebene Urlaubsdauer: 1 Kalendermonat. Hat die Bestimmungen von Art. 15 Abs. 1 Bst. a und b angenommen. |
-| <sup>g</sup> | Angegebene Urlaubsdauer: 24 Werktage. Hat die Bestimmungen von Art. 15 Abs. 1 <br>Bst. a und b angenommen. |
-| <sup>h</sup> | Angegebene Urlaubsdauer: 3 Wochen. Hat die Bestimmungen von Art. 15 Abs. 1 <br>Bst. a und b angenommen. |
-| <sup>i</sup> | Angegebene Urlaubsdauer: 3 Wochen. Hat die Bestimmungen von Art. 15 Abs. 1 Bst. a angenommen. |
-| <sup>j</sup> | Angegebene Urlaubsdauer: 21 Tage für die Arbeiter und 30 Tage für die Angestellten. <br>Hat die Bestimmungen von Art. 15 Abs. 1 Bst. a angenommen. |
-| <sup>k</sup> | Angegebene Urlaubsdauer: 4 Wochen. Hat die Bestimmungen von Art. 15 Abs. 1 <br>Bst. a und b angenommen. |
-| <sup>l</sup> | Angegebene Urlaubsdauer: 25 Werktage. Hat die Bestimmungen von Art. 15 Abs. 1 <br>Bst. a und b angenommen. |
-| <sup>m</sup> | Angegebene Urlaubsdauer: 21 Tage. Hat die Bestimmungen von Art. 15 Abs. 1 <br>Bst. a und b angenommen. |
-| <sup>n</sup> | Angegebene Urlaubsdauer: 18 Werktage. Hat die Bestimmungen von Art. 15 Abs. 1 Bst. a angenommen. |
-| <sup>o</sup> | Angegebene Urlaubsdauer: 5 Wochen. Hat die Bestimmungen von Art. 15 Abs. 1 <br>Bst. a und b angenommen. |
-| <sup>p</sup> | Angegebene Urlaubsdauer: 4 Wochen für die Arbeitnehmer und 5 Wochen für die noch nicht 20 Jährigen. Hat die Bestimmungen von Art. 15 Abs. 1 Bst. a und b angenommen. |
-| <sup>q</sup> | Angegebene Urlaubsdauer: 20 Werktage. Hat die Bestimmungen von Art. 15 Abs. 1 <br>Bst. a und b angenommen. |
+| Usbekistan <sup>b</sup> | 6. Januar | 2025 | 6. Januar | 2026 |
+| <sup>a</sup> | Angegebene Urlaubsdauer: 28 Tage. Hat die Bestimmungen von Art. 15 Abs. 1 <br>Bst. a und b angenommen. |  |  |  |
+| <sup>b</sup> | Angegebene Urlaubsdauer: 21 Werktage. Hat die Bestimmungen von Art. 15 Abs. 1 <br>Bst. a und b angenommen. |  |  |  |
+| <sup>c</sup> | Angegebene Urlaubsdauer: 1 Kalendermonat. Hat die Bestimmungen von Art. 15 Abs. 1 Bst. a und b angenommen. |  |  |  |
+| <sup>d</sup> | Minimale Urlaubsdauer: 24 Tage. Hat die Bestimmungen von Art. 15 Abs. 1 Bst. a und b angenommen. |  |  |  |
+| <sup>e</sup> | Angegebene Urlaubsdauer: 18 Werktage. Hat die Bestimmungen von Art. 15 Abs. 1 <br>Bst. a und b angenommen. |  |  |  |
+| <sup>f</sup> | Angegebene Urlaubsdauer: 30 Kalendertage. Hat die Bestimmungen von Art. 15 Abs. 1 Bst. a und b angenommen. |  |  |  |
+| <sup>g</sup> | Angegebene Urlaubsdauer: 24 Werktage. Hat die Bestimmungen von Art. 15 Abs. 1 <br>Bst. a und b angenommen. |  |  |  |
+| <sup>h</sup> | Angegebene Urlaubsdauer: 3 Wochen. Hat die Bestimmungen von Art. 15 Abs. 1 <br>Bst. a und b angenommen. |  |  |  |
+| <sup>i</sup> | Angegebene Urlaubsdauer: 3 Wochen. Hat die Bestimmungen von Art. 15 Abs. 1 Bst. a angenommen. |  |  |  |
+| <sup>j</sup> | Angegebene Urlaubsdauer: 21 Tage für die Arbeiter und 30 Tage für die Angestellten. <br>Hat die Bestimmungen von Art. 15 Abs. 1 Bst. a angenommen. |  |  |  |
+| <sup>k</sup> | Angegebene Urlaubsdauer: 4 Wochen. Hat die Bestimmungen von Art. 15 Abs. 1 <br>Bst. a und b angenommen. |  |  |  |
+| <sup>l</sup> | Angegebene Urlaubsdauer: 25 Werktage. Hat die Bestimmungen von Art. 15 Abs. 1 <br>Bst. a und b angenommen. |  |  |  |
+| <sup>m</sup> | Angegebene Urlaubsdauer: 21 Tage. Hat die Bestimmungen von Art. 15 Abs. 1 <br>Bst. a und b angenommen. |  |  |  |
+| <sup>n</sup> | Angegebene Urlaubsdauer: 18 Werktage. Hat die Bestimmungen von Art. 15 Abs. 1 Bst. a angenommen. |  |  |  |
+| <sup>o</sup> | Angegebene Urlaubsdauer: 5 Wochen. Hat die Bestimmungen von Art. 15 Abs. 1 <br>Bst. a und b angenommen. |  |  |  |
+| <sup>p</sup> | Angegebene Urlaubsdauer: 4 Wochen für die Arbeitnehmer und 5 Wochen für die noch nicht 20 Jährigen. Hat die Bestimmungen von Art. 15 Abs. 1 Bst. a und b angenommen. |  |  |  |
+| <sup>q</sup> | Angegebene Urlaubsdauer: 20 Werktage. Hat die Bestimmungen von Art. 15 Abs. 1 <br>Bst. a und b angenommen. |  |  |  |
 
 [^1]: Art. 1 Abs. 1 Bst. b des BB vom 28. Jan. 1992 (AS 1993 1737).
 [^2]: SR 0.820.1
