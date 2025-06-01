@@ -4,14 +4,14 @@ sr: "0.910.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/298"
 title: "Trattato internazionale del 3 novembre 2001 sulle risorse fitogenetiche per l'alimentazione e l'agricoltura (con allegati)"
 lang: "it"
-version: "2019-07-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/298/20190705/it/xml/fedlex-data-admin-ch-eli-cc-2005-298-20190705-it-xml-2.xml"
+version: "2025-06-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/298/20250602/it/xml/fedlex-data-admin-ch-eli-cc-2005-298-20250602-it-xml-1.xml"
 format: "akn"
 ---
 
 0.910.6
 
-RU **2005** 1789; FF **2003** 6351
+<sup></sup>RU **2005** 1789; FF **2003** 6351
 
 Traduzione
 
@@ -19,7 +19,7 @@ Trattato internazionale<br>sulle risorse fitogenetiche per l’alimentazione e l
 
 Concluso a Roma il 3 novembre 2001<br>Approvato dall’Assemblea federale il 18 giugno 2004[^1]<br>Ratificato con strumenti depositati dalla Svizzera il 22 novembre 2004<br>Entrato in vigore per la Svizzera il 20 febbraio 2005
 
-(Stato 5 luglio 2019)
+(Stato 2 giugno 2025)
 
 *Preambolo*
 
@@ -211,7 +211,7 @@ Le Parti contraenti convengono di promuovere la concessione di assistenza tecnic
   - i) all’elaborazione e/o al rafforzamento dei programmi di insegnamento e di formazione scientifici e tecnici in materia di conservazione ed uso sostenibile delle risorse fitogenetiche per l’alimentazione e l’agricoltura,
   - ii) allo sviluppo e al rafforzamento di impianti destinati alla conservazione e all’uso sostenibile delle risorse fitogenetiche per l’alimentazione e l’agricoltura, in particolare nei paesi in via di sviluppo e nei paesi in transizione e
   - iii) alla ricerca scientifica condotta preferibilmente e, se possibile, nei paesi in via di sviluppo e nei paesi in transizione, in collaborazione con le istituzioni di tali paesi, nonché allo sviluppo della capacità di condurre simili ricerche nei settori in cui sono necessarie.
-- d) *Ripartizione dei vantaggi monetari e di altri vantaggi derivanti dalla co**m**mercializzazione*
+- d) *Ripartizione dei vantaggi monetari e di altri vantaggi derivanti dalla commercializzazione*
   - i) Nell’ambito del sistema multilaterale, le Parti contraenti convengono di adottare misure atte ad assicurare la ripartizione dei vantaggi commerciali mediante il coinvolgimento dei settori privato e pubblico nelle attività descritte nel presente articolo e tramite partenariati e collaborazioni, soprattutto col settore privato dei paesi in via di sviluppo e dei paesi in transizione, per la ricerca e lo sviluppo di tecnologie;
   - ii) Le Parti contraenti convengono che l’accordo tipo di trasferimento di materiale (ATM) di cui all’articolo 12.4 debba contenere una disposizione in virtù della quale il beneficiario che commercializzi un prodotto che sia una risorsa fitogenetica per l’alimentazione e l’agricoltura e che vi integri del materiale al quale lo stesso beneficiario abbia avuto accesso grazie al sistema multilaterale è tenuto a versare al meccanismo finanziario di cui all’articolo 19.3 f) una parte equa dei vantaggi derivanti dalla commercializzazione di tale prodotto, a meno che il prodotto stesso non sia disponibile senza restrizioni per altri beneficiari a fini di ricerca e di selezione, nel qual caso il beneficiario che commercializza il prodotto è incoraggiato ad effettuare tale pagamento.
   - Nella sua prima riunione, l’organo direttivo determina l’importo, la forma e le modalità del pagamento conformemente alle prassi commerciali. L’organo direttivo ha la facoltà di stabilire importi diversi per le singole categorie di beneficiari che commercializzano detti prodotti; esso può anche decidere di esonerare da tali pagamenti i piccoli agricoltori dei paesi in via di sviluppo e dei paesi in transizione. L’organo direttivo può, di tanto in tanto, rivedere l’importo del pagamento per garantire una ripartizione giusta ed equa dei vantaggi e inoltre, nel corso di un periodo di cinque anni a decorrere dall’entrata in vigore del presente Trattato, può valutare l’opportunità di applicare la disposizione dell’ATM che prevede un pagamento obbligatorio anche ai casi in cui tali prodotti commercializzati siano, senza restrizioni, a disposizione di altri beneficiari a fini di ricerca e selezione.
@@ -629,9 +629,9 @@ La commissione di conciliazione decide a maggioranza dei membri. A meno che le p
 
 In caso di disaccordo sulla competenza della commissione di conciliazione, è la stessa commissione a decidere se è competente o meno.
 
-Campo d’applicazione il 5 luglio 2019
+Campo d’applicazione il 2 giugno 2025
 
-| Stati partecipanti | Ratifica Adesione (A) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Afghanistan | 9 novembre | 2006 A | 7 febbraio | 2007 |
 | Albania | 12 maggio | 2010 A | 10 agosto | 2010 |
@@ -643,6 +643,7 @@ Campo d’applicazione il 5 luglio 2019
 | Armenia | 20 marzo | 2007 A | 18 giugno | 2007 |
 | Australia | 12 dicembre | 2005 | 14 marzo | 2006 |
 | Austria* | 4 novembre | 2005 | 2 febbraio | 2006 |
+| Bahrein | 17 aprile | 2024 A | 16 luglio | 2024 |
 | Bangladesh | 14 novembre | 2003 | 29 giugno | 2004 |
 | Belgio* | 2 ottobre | 2007 | 30 gennaio | 2008 |
 | Benin | 24 febbraio | 2006 A | 25 maggio | 2006 |
@@ -659,6 +660,7 @@ Campo d’applicazione il 5 luglio 2019
 | Ciad | 14 marzo | 2006 | 12 giugno | 2006 |
 | Cile | 14 gennaio | 2016 | 13 aprile | 2016 |
 | Cipro | 15 settembre | 2003 | 29 giugno | 2004 |
+| Colombia | 7 gennaio | 2025 | 8 aprile | 2025 |
 | Congo (Brazzaville) | 14 settembre | 2004 A | 13 dicembre | 2004 |
 | Congo (Kinshasa) | 5 giugno | 2003 A | 29 giugno | 2004 |
 | Corea (Nord) | 16 luglio | 2003 A | 29 giugno | 2004 |
@@ -745,6 +747,7 @@ Campo d’applicazione il 5 luglio 2019
 | Qatar | 1° luglio | 2008 A | 28 settembre | 2008 |
 | Regno Unito* | 31 marzo | 2004 | 29 giugno | 2004 |
 | Rep. Centrafricana | 4 agosto | 2003 | 29 giugno | 2004 |
+| Repubblica Dominicana | 1°febbraio | 2022 | 2 maggio | 2022 |
 | Romania | 31 maggio | 2005 A | 29 agosto | 2005 |
 | Saint Lucia | 16 luglio | 2003 A | 29 giugno | 2004 |
 | Samoa | 9 marzo | 2006 A | 7 giugno | 2006 |
@@ -777,7 +780,7 @@ Campo d’applicazione il 5 luglio 2019
 | Yemen | 1° marzo | 2006 A | 30 maggio | 2006 |
 | Zambia | 13 marzo | 2006 | 11 giugno | 2006 |
 | Zimbabwe | 5 luglio | 2005 | 3 ottobre | 2005 |
-| * Riserve e dichiarazioni.Le riserve e dichiarazioni non sono pubblicate nella RU. I testi, francese ed inglese, possono essere consultati sul sito Internet dell’Organizzazione delle Nazioni Unite per l’alimentazione e l’agricoltura: www.fao.org > Français > Bureau des affaires juridiques et de l’Ethique > Traités, oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e dichiarazioni non sono pubblicate nella RU. I testi, francese ed inglese, possono essere consultati sul sito Internet dell’Organizzazione delle Nazioni Unite per l’alimentazione e l’agricoltura: www.fao.org/treaties/fr , oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
 
 [^1]: RU 2005 1787
 [^2]: RS 0.910.5

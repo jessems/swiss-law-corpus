@@ -4,8 +4,8 @@ sr: "0.910.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/298"
 title: "Traité international du 3 novembre 2001 sur les ressources phytogénétiques pour l'alimentation et l'agriculture (avec appendices)"
 lang: "fr"
-version: "2019-07-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/298/20190705/fr/xml/fedlex-data-admin-ch-eli-cc-2005-298-20190705-fr-xml-2.xml"
+version: "2025-06-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/298/20250602/fr/xml/fedlex-data-admin-ch-eli-cc-2005-298-20250602-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 22 novembre 2004
 
 Entré en vigueur pour la Suisse le 20 février 2005
 
-(Etat le 5 juillet 2019)
+(État le 2 juin 2025)
 
 *Préambule*
 
@@ -218,7 +218,7 @@ Les Parties contractantes conviennent de promouvoir l’octroi d’assistance te
   - i) à l’établissement et/ou au renforcement des programmes d’enseignement et de formation scientifiques et techniques en matière de conservation et d’utilisation durable des ressources phytogénétiques pour l’alimentation et l’agriculture;
   - ii) au développement et au renforcement d’installations destinées à la conservation et à l’utilisation durables des ressources phytogénétiques pour l’alimentation et l’agriculture, en particulier dans les pays en développement et les pays en transition, et
   - iii) à la recherche scientifique menée de préférence et, si possible, dans les pays en développement et les pays en transition, en coopération avec les institutions de ces pays, ainsi qu’au développement de la capacité à mener de telles recherches dans les domaines où elles sont nécessaires.
-- d) *Partage des avantages monétaires et autres découlant de la commercialis**a**tion*
+- d) *Partage des avantages monétaires et autres découlant de la commercialisation*
   - i) Les Parties contractantes conviennent, dans le cadre du Système multilatéral, de prendre des mesures pour assurer le partage des avantages commerciaux, grâce à l’association des secteurs privé et public aux activités identifiées dans le présent article, par le biais de partenariats et de collaborations, notamment avec le secteur privé des pays en développement et des pays en transition pour la recherche et la mise au point de technologies.
   - ii) Les Parties contractantes conviennent que l’accord type de transfert de matériel (ATM) visé à l’art. 12.4 doit contenir une disposition au titre de laquelle un bénéficiaire commercialisant un produit qui est une ressource phytogénétique pour l’alimentation et l’agriculture et qui incorpore du matériel auquel ledit bénéficiaire a eu accès grâce au Système multilatéral est requis de verser au mécanisme visé à l’art. 19.3 f) une part équitable des avantages découlant de la commercialisation de ce produit, sauf lorsque ce produit est disponible sans restriction pour d’autres bénéficiaires à des fins de recherche et de sélection, auquel cas le bénéficiaire qui commercialise le produit est encouragé à effectuer ce paiement.
   - A sa première réunion, l’Organe directeur détermine le montant, la forme et les modalités du paiement, conformément aux pratiques commerciales. L’Organe directeur peut décider d’établir différents montants de paiement pour les diverses catégories de bénéficiaires qui commercialisent de tels produits; il peut également décider qu’il est nécessaire d’exonérer de ces paiements les petits agriculteurs des pays en développement et des pays en transition. L’Organe directeur peut, de temps à autre, examiner les montants du paiement afin de parvenir à un partage juste et équitable des avantages et il peut également évaluer, pendant une période de cinq ans à compter de l’entrée en vigueur du présent Traité, si la disposition de l’ATM prévoyant un paiement obligatoire s’applique aussi aux cas dans lesquels ces produits commercialisés sont, sans restriction, à la disposition d’autres bénéficiaires à des fins de recherche et sélection.
@@ -636,7 +636,7 @@ La Commission de conciliation prend ses décisions à la majorité des voix de s
 
 En cas de désaccord au sujet de la compétence de la Commission de conciliation, celle-ci décide si elle est ou non compétente.
 
-Champ d’application le 5 juillet 2019
+Champ d’application le 2 juin 2025
 
 | États parties | Ratification Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -651,6 +651,7 @@ Champ d’application le 5 juillet 2019
 | Arménie | 20 mars | 2007 A | 18 juin | 2007 |
 | Australie | 12 décembre | 2005 | 14 mars | 2006 |
 | Autriche* | 4 novembre | 2005 | 2 février | 2006 |
+| Bahreïn | 17 avril | 2024 A | 16 juillet | 2024 |
 | Bangladesh | 14 novembre | 2003 | 29 juin | 2004 |
 | Belgique* | 2 octobre | 2007 | 30 janvier | 2008 |
 | Bénin | 24 février | 2006 A | 25 mai | 2006 |
@@ -665,6 +666,7 @@ Champ d’application le 5 juillet 2019
 | Canada | 10 juin | 2002 | 29 juin | 2004 |
 | Chili | 14 janvier | 2016 | 13 avril | 2016 |
 | Chypre | 15 septembre | 2003 | 29 juin | 2004 |
+| Colombie | 7 janvier | 2025 | 8 avril | 2025 |
 | Congo (Brazzaville) | 14 septembre | 2004 A | 13 décembre | 2004 |
 | Congo (Kinshasa) | 5 juin | 2003 A | 29 juin | 2004 |
 | Corée (Nord) | 16 juillet | 2003 A | 29 juin | 2004 |
@@ -753,6 +755,7 @@ Champ d’application le 5 juillet 2019
 | Portugal | 7 novembre | 2006 | 5 février | 2007 |
 | Qatar | 1<sup>er</sup> juillet | 2008 A | 28 septembre | 2008 |
 | République centrafricaine | 4 août | 2003 | 29 juin | 2004 |
+| République dominicaine | 1<sup>er</sup> février | 2022 | 2 mai | 2022 |
 | République tchèque | 31 mars | 2004 A | 29 juin | 2004 |
 | Roumanie | 31 mai | 2005 A | 29 août | 2005 |
 | Royaume-Uni* | 31 mars | 2004 | 29 juin | 2004 |
@@ -784,7 +787,7 @@ Champ d’application le 5 juillet 2019
 | Yémen | 1<sup>er</sup> mars | 2006 A | 30 mai | 2006 |
 | Zambie | 13 mars | 2006 | 11 juin | 2006 |
 | Zimbabwe | 5 juillet | 2005 | 3 octobre | 2005 |
-| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation des Nations Unies pour l’Alimentation et l’Agriculture: www.fao.org > Français > Bureau des affaires juridiques et de l’Ethique > Traités, ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
+| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation des Nations Unies pour l’Alimentation et l’Agriculture: www.fao.org/treaties/fr/ ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
 
 [^1]: RO 2005 1787
 [^2]: RS 0.910.5
