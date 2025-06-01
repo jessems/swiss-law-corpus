@@ -4,8 +4,8 @@ sr: "0.822.723.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1749_1749_1749"
 title: "Convention n<sup>o</sup> 132 du 24 juin 1970 concernant les congés annuels payés (révisée en 1970)"
 lang: "fr"
-version: "2019-04-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1749_1749_1749/20190424/fr/xml/fedlex-data-admin-ch-eli-cc-1993-1749_1749_1749-20190424-fr-xml-2.xml"
+version: "2025-06-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1749_1749_1749/20250602/fr/xml/fedlex-data-admin-ch-eli-cc-1993-1749_1749_1749-20250602-fr-xml.xml"
 format: "akn"
 ---
 
@@ -21,7 +21,7 @@ Convention n<sup>o</sup> 132<br>concernant les congés annuels payés
 
 Conclue à Genève le 24 juin 1970<br>Approuvée par l’Assemblée fédérale le 28 janvier 1992[^1]<br>Instrument de ratification déposé par la Suisse le 9 juillet 1992<br>Entrée en vigueur pour la Suisse le 9 juillet 1993
 
-(Etat le 24 avril 2019)
+(État le 2 juin 2025)
 
 La Conférence générale de l’Organisation internationale du Travail,
 
@@ -87,7 +87,7 @@ Pour autant qu’elles ne seront pas mises en application, soit par voie de conv
 
 <sup>1.</sup> Le fractionnement du congé annuel payé pourra être autorisé par l’autorité compétente ou par l’organisme approprié dans chaque pays,
 
-<sup>2.</sup> A moins qu’il n’en soit convenu autrement par un accord liant l’employeur et la personne employée intéressée, et à condition que la durée du service de cette personne lui donne droit à une telle période de congé, l’une des fractions de congé devra correspondre au moins à deux semaines de travail ininterrompues.
+<sup>2.</sup> À moins qu’il n’en soit convenu autrement par un accord liant l’employeur et la personne employée intéressée, et à condition que la durée du service de cette personne lui donne droit à une telle période de congé, l’une des fractions de congé devra correspondre au moins à deux semaines de travail ininterrompues.
 
 ###### Art. 9
 
@@ -187,13 +187,14 @@ Au cas où la Conférence adopterait une nouvelle convention portant révision t
 
 Les versions française et anglaise du texte de la présente convention font également foi.
 
-Champ d’application le 24 avril 2019
+Champ d’application le 2 juin 2025
 
-| Etats parties | Ratification<br>Déclaration de succession (S) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Allemagne <sup>a</sup> | 1<sup>er</sup> octobre | 1975 | 1<sup>er</sup> octobre | 1976 |
 | Arménie <sup>b</sup> | 27 janvier | 2006 | 27 janvier | 2007 |
 | Azerbaïdjan <sup>c</sup> | 20 mai | 2016 | 20 mai | 2016 |
+| Bélarus <sup>f</sup> | 13 février | 2020 | 13 février | 2021 |
 | Belgique <sup>d</sup> | 2 juin | 2003 | 2 juin | 2004 |
 | Bosnie et Herzégovine <sup>a</sup> | 2 juin | 1993 S | 2 juin | 1993 |
 | Brésil <sup>e</sup> | 23 septembre | 1998 | 23 septembre | 1999 |
@@ -216,6 +217,7 @@ Champ d’application le 24 avril 2019
 | Moldova <sup>i</sup> | 27 janvier | 1998 | 27 janvier | 1999 |
 | Monténégro <sup>a</sup> | 3 juin | 2006 S | 3 juin | 2006 |
 | Norvège <sup>i</sup> | 22 juin | 1973 | 22 juin | 1974 |
+| Ouzbékistan <sup>b</sup> | 6 janvier | 2025 | 6 janvier | 2026 |
 | Portugal <sup>m</sup> | 17 mars | 1981 | 17 mars | 1982 |
 | République tchèque <sup>g</sup> | 23 août | 1996 | 23 août | 1997 |
 | Russie <sup>b</sup> | 6 septembre | 2010 | 6 septembre | 2011 |
