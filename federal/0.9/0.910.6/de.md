@@ -4,8 +4,8 @@ sr: "0.910.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/298"
 title: "Internationaler Vertrag vom 3. November 2001 über pflanzengenetische Ressourcen für Ernährung und Landwirtschaft (mit Anlagen)"
 lang: "de"
-version: "2019-07-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/298/20190705/de/xml/fedlex-data-admin-ch-eli-cc-2005-298-20190705-de-xml-2.xml"
+version: "2025-06-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/298/20250602/de/xml/fedlex-data-admin-ch-eli-cc-2005-298-20250602-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -21,7 +21,7 @@ Abgeschlossen in Rom am 3. November 2001
 
 Von der Bundesversammlung genehmigt am 18. Juni 2004[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 22. November 2004 <br>In Kraft getreten für die Schweiz am 20. Februar 2005
 
-(Stand am 5. Juli 2019)
+(Stand am 2. Juni 2025)
 
 *Präambel*
 
@@ -99,7 +99,7 @@ Jede Vertragspartei stellt sicher, dass ihre Gesetze, Vorschriften und Verfahren
 
 ###### Art. 5 Erhaltung, Erforschung, Sammlung, Charakterisierung, Evaluierung und Dokumentation pflanzengenetischer Ressourcen für Ernährung und Landwirtschaft
 
-5.1 Nach Massgabe der innerstaatlichen Rechtsvorschriften und gegebenenfalls in Zusammenarbeit mit anderen Vertragsparteien fördert jede Vertragspartei einen integrierten Ansatz zur Erforschung, Erhaltung und nachhaltigen Nutzung pflanzengenetischer Ressourcen für Ernährung und Landwirtschaft und wird insbesondere, sofern angebracht,
+5.1 Nach Massgabe der innerstaatlichen Rechtsvorschriften und gegebenenfalls in Zusammenarbeit mit anderen Vertragsparteien fördert jede Vertragspartei einen integrierten Ansatz zur Erforschung, Erhaltung und nachhaltigen Nutzung pflanzengenetischer Ressourcen für Ernährung und Landwirtschaft und wird insbesondere, sofern angebracht:
 
 - a) pflanzengenetische Ressourcen für Ernährung und Landwirtschaft erfassen und inventarisieren, wobei Art und Ausmass der genetischen Variation bestehender Populationen – einschliesslich solcher mit potentiellem Nutzen – zu berücksichtigen sind und, soweit möglich, alle sie bedrohenden Gefahren bewerten;
 - b) das Sammeln pflanzengenetischer Ressourcen für Ernährung und Landwirtschaft und damit verbundener einschlägiger Informationen über bedrohte oder potentiell nutzbare pflanzengenetische Ressourcen fördern;
@@ -128,7 +128,7 @@ Jede Vertragspartei stellt sicher, dass ihre Gesetze, Vorschriften und Verfahren
 
 7.1 Jede Vertragspartei nimmt, sofern angebracht, die in den Artikeln 5 und 6 genannten Tätigkeiten in ihre Politiken und Programme für die Landwirtschaft und die ländliche Entwicklung auf und arbeitet unmittelbar oder über die FAO und andere einschlägige internationale Organisationen mit anderen Vertragsparteien bei der Erhaltung und nachhaltigen Nutzung pflanzengenetischer Ressourcen für Ernährung und Landwirtschaft zusammen.
 
-7.2 Die internationale Zusammenarbeit ist insbesondere ausgerichtet auf
+7.2 Die internationale Zusammenarbeit ist insbesondere ausgerichtet auf:
 
 - a) die Schaffung oder den Ausbau der Kapazitäten von Entwicklungsländern und Ländern mit im Übergang befindlichen Wirtschaftssystemen in Bezug auf die Erhaltung und nachhaltige Nutzung pflanzengenetischer Ressourcen für Ernährung und Landwirtschaft;
 - b) die Verstärkung internationaler Tätigkeiten zur Förderung der Erhaltung, Evaluierung, Dokumentation, genetischen Verbesserung, Pflanzenzüchtung und Saatgutvermehrung sowie nach Teil IV die Teilhabe an, die Gewährung von Zugang zu und den Austausch von pflanzengenetischen Ressourcen für Ernährung und Landwirtschaft und geeigneten Informationen und Technologien;
@@ -145,7 +145,7 @@ Die Vertragsparteien kommen überein, die Bereitstellung technischer Unterstütz
 
 9.1 Die Vertragsparteien erkennen den ausserordentlich grossen Beitrag an, den die ortsansässigen und eingeborenen Gemeinschaften und Bauern aller Regionen der Welt, insbesondere in den Ursprungszentren und Zentren der Nutzpflanzenvielfalt, zur Erhaltung und Entwicklung pflanzengenetischer Ressourcen, welche die Grundlage der Nahrungsmittel- und Agrarproduktion in der ganzen Welt darstellen, geleistet haben und weiterhin leisten.
 
-9.2 Die Vertragsparteien vereinbaren, dass die nationalen Regierungen für die Verwirklichung der Rechte der Bauern im Zusammenhang mit pflanzengenetischen Ressourcen für Ernährung und Landwirtschaft verantwortlich sind. Entsprechend ihren Bedürfnissen und Prioritäten soll jede Vertragspartei, sofern angebracht und nach Massgabe ihrer innerstaatlichen Rechtsvorschriften, Massnahmen zum Schutz und zur Förderung der Rechte der Bauern ergreifen; hierzu gehören
+9.2 Die Vertragsparteien vereinbaren, dass die nationalen Regierungen für die Verwirklichung der Rechte der Bauern im Zusammenhang mit pflanzengenetischen Ressourcen für Ernährung und Landwirtschaft verantwortlich sind. Entsprechend ihren Bedürfnissen und Prioritäten soll jede Vertragspartei, sofern angebracht und nach Massgabe ihrer innerstaatlichen Rechtsvorschriften, Massnahmen zum Schutz und zur Förderung der Rechte der Bauern ergreifen; hierzu gehören:
 
 - a) der Schutz des traditionellen Wissens, das für pflanzengenetische Ressourcen für Ernährung und Landwirtschaft von Belang ist;
 - b) das Recht auf gerechte Teilhabe an den Vorteilen, die sich aus der Nutzung pflanzengenetischer Ressourcen für Ernährung und Landwirtschaft ergeben;
@@ -282,7 +282,7 @@ In Anerkennung der Tatsache, dass der fortzuschreibende Globale Aktionsplan für
 
 18.3 Um finanzielle Mittel für vorrangige Massnahmen, Pläne und Programme insbesondere in Entwicklungsländern und Ländern mit im Übergang befindlichen Wirtschaftssystemen verfügbar zu machen und unter Berücksichtigung des Globalen Aktionsplans setzt das Lenkungsorgan in regelmässigen Abständen ein Ziel für diese Finanzierung fest.
 
-18.4 Nach dieser Finanzierungsstrategie
+18.4 Nach dieser Finanzierungsstrategie:
 
 - a) ergreifen die Vertragsparteien die notwendigen und geeigneten Massnahmen in den Lenkungsorganen der einschlägigen internationalen Mechanismen, Fonds und Gremien, um der wirksamen Zuweisung von vorhersehbaren und vereinbarten Mitteln zur Durchführung von Plänen und Programmen im Rahmen dieses Vertrags die gebührende Priorität und Aufmerksamkeit zu sichern;
 - b) wird das Ausmass, in dem die Vertragsparteien, die Entwicklungsländer und Länder mit im Übergang befindlichen Wirtschaftssystemen sind, ihre Pflichten im Rahmen dieses Vertrags wirksam erfüllen werden, von der wirksamen Zuweisung der in diesem Artikel genannten finanziellen Mittel, insbesondere durch entwickelte Länder, die Vertragsparteien sind, abhängen. Vertragsparteien, die Entwicklungsländer und Länder mit im Übergang befindlichen Wirtschaftssystemen sind, werden dem Kapazitätsaufbau im Bereich pflanzengenetischer Ressourcen für Ernährung und Landwirtschaft in ihren eigenen Plänen und Programmen gebührenden Vorrang einräumen;
@@ -301,7 +301,7 @@ In Anerkennung der Tatsache, dass der fortzuschreibende Globale Aktionsplan für
 
 19.2 Alle Entscheidungen des Lenkungsorgans werden durch Konsens getroffen, sofern nicht durch Konsens ein anderes Verfahren der Entscheidungsfindung über bestimmte Massnahmen vereinbart wird; hiervon ausgenommen sind die Artikel 23 und 24, bei denen stets eine Entscheidung durch Konsens erforderlich ist.
 
-19.3 Die Aufgaben des Lenkungsorgans bestehen darin, die vollständige Durchführung dieses Vertrags unter Berücksichtigung seiner Ziele zu fördern und insbesondere
+19.3 Die Aufgaben des Lenkungsorgans bestehen darin, die vollständige Durchführung dieses Vertrags unter Berücksichtigung seiner Ziele zu fördern und insbesondere:
 
 - a) politische Leitlinien und Orientierungshilfen zur Überwachung zu geben und die für die Durchführung dieses Vertrags notwendigen Empfehlungen anzunehmen, insbesondere für das Funktionieren des multilateralen Systems;
 - b) Pläne und Programme für die Durchführung dieses Vertrags zu beschliessen;
@@ -344,7 +344,7 @@ In Anerkennung der Tatsache, dass der fortzuschreibende Globale Aktionsplan für
 - b) er unterstützt das Lenkungsorgan bei der Erfüllung seiner Aufgaben, einschliesslich der Wahrnehmung von Sonderaufgaben, die ihm das Lenkungsorgan gegebenenfalls überträgt;
 - c) er berichtet dem Lenkungsorgan über seine Tätigkeiten.
 
-20.3 Der Sekretär übermittelt allen Vertragsparteien und dem Generaldirektor
+20.3 Der Sekretär übermittelt allen Vertragsparteien und dem Generaldirektor:
 
 - a) Beschlüsse des Lenkungsorgans innerhalb von sechzig Tagen nach ihrer Annahme;
 - b) von den Vertragsparteien erhaltene Informationen in Übereinstimmung mit diesem Vertrag.
@@ -561,7 +561,7 @@ Das Schiedsgericht kann auf Ersuchen einer der Streitparteien unerlässliche ein
 
 ###### Art. 7
 
-Die Streitparteien erleichtern die Arbeit des Schiedsgerichts und werden insbesondere mit allen ihnen zur Verfügung stehenden Mitteln
+Die Streitparteien erleichtern die Arbeit des Schiedsgerichts und werden insbesondere mit allen ihnen zur Verfügung stehenden Mitteln:
 
 - a) ihm alle sachdienlichen Schriftstücke vorlegen, Erleichterungen einräumen und Auskünfte erteilen und
 - b) ihm die Möglichkeit geben, soweit nötig Zeugen und Sachverständige zu laden und ihre Aussagen einzuholen.
@@ -632,7 +632,7 @@ Die Vergleichskommission entscheidet mit der Mehrheit ihrer Mitglieder. Sofern d
 
 Bei Uneinigkeit darüber, ob die Vergleichskommission zuständig ist, entscheidet die Kommission.
 
-Geltungsbereich am 5. Juli 2019
+Geltungsbereich am 2. Juni 2025
 
 | Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -646,6 +646,7 @@ Geltungsbereich am 5. Juli 2019
 | Armenien | 20. März | 2007 B | 18. Juni | 2007 |
 | Äthiopien | 18. Juni | 2003 | 29. Juni | 2004 |
 | Australien | 12. Dezember | 2005 | 14. März | 2006 |
+| Bahrain | 17. April | 2024 B | 16. Juli | 2024 |
 | Bangladesch | 14. November | 2003 | 29. Juni | 2004 |
 | Belgien* | 2. Oktober | 2007 | 30. Januar | 2008 |
 | Benin | 24. Februar | 2006 B | 25. Mai | 2006 |
@@ -661,6 +662,7 @@ Geltungsbereich am 5. Juli 2019
 | Côte d’Ivoire | 25. Juni | 2003 | 29. Juni | 2004 |
 | Dänemark* | 31. März | 2004 | 29. Juni | 2004 |
 | Deutschland* | 31. März | 2004 | 29. Juni | 2004 |
+| Dominikanische Republik | 1. Februar | 2022 | 2. Mai | 2022 |
 | Dschibuti | 8. Mai | 2006 B | 6. August | 2006 |
 | Ecuador | 7. Mai | 2004 B | 29. Juni | 2004 |
 | El Salvador | 9. Juli | 2003 | 29. Juni | 2004 |
@@ -698,6 +700,7 @@ Geltungsbereich am 5. Juli 2019
 | Kenia | 27. Mai | 2003 B | 29. Juni | 2004 |
 | Kirgisistan | 30. August | 2009 B | 27. November | 2009 |
 | Kiribati | 13. Dezember | 2005 B | 13. März | 2006 |
+| Kolumbien | 7. Januar | 2025 | 8. April | 2025 |
 | Kongo (Brazzaville) | 14. September | 2004 B | 13. Dezember | 2004 |
 | Kongo (Kinshasa) | 5. Juni | 2003 B | 29. Juni | 2004 |
 | Korea (Nord-) | 16. Juli | 2003 B | 29. Juni | 2004 |
@@ -780,7 +783,7 @@ Geltungsbereich am 5. Juli 2019
 | Vereinigte Staaten* | 13. Dezember | 2016 | 13. März | 2017 |
 | Zentralafrikanische Republik | 4. August | 2003 | 29. Juni | 2004 |
 | Zypern | 15. September | 2003 | 29. Juni | 2004 |
-| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der UNO Organisation für Ernährung und Landwirtschaft www.fao.org/legal/traites/traites-en-vertu-de-larticle-xiv/fr/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge 3003 Bern, bezogen werden. |  |  |  |  |
+| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der UNO Organisation für Ernährung und Landwirtschaft www.fao.org/treaties/fr/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge 3003 Bern, bezogen werden. |  |  |  |  |
 
 [^1]: AS 2005 1787
 [^2]: SR 0.910.5
