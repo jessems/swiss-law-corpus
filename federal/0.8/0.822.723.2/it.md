@@ -4,14 +4,14 @@ sr: "0.822.723.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1749_1749_1749"
 title: "Convenzione n. 132 del 24 giugno 1970 concernente i congedi annui pagati (riveduta nel 1970)"
 lang: "it"
-version: "2019-04-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1749_1749_1749/20190424/it/xml/fedlex-data-admin-ch-eli-cc-1993-1749_1749_1749-20190424-it-xml-2.xml"
+version: "2025-06-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1749_1749_1749/20250602/it/xml/fedlex-data-admin-ch-eli-cc-1993-1749_1749_1749-20250602-it-xml.xml"
 format: "akn"
 ---
 
 0.822.723.2
 
-RU **1993** II 1749; FF **1991** III 689
+<sup></sup> RU **1993** II 1749; FF **1991** III 689
 
 Traduzione
 
@@ -19,15 +19,9 @@ Convenzione n.132<br>concernente i congedi annuali pagati
 
 (riveduta nel 1970)
 
-Conclusa a Ginevra il 24 giugno 1970
+Conclusa a Ginevra il 24 giugno 1970<br>Approvata dall’Assemblea federale il 28 gennaio 1992[^1]<br>Ratificata dalla Svizzera con strumento depositato il 9 luglio 1992<br>Entrata in vigore per la Svizzera il 9 luglio 1993
 
-Approvata dall’Assemblea federale il 28 gennaio 1992[^1]
-
-Ratificata dalla Svizzera con strumento depositato il 9 luglio 1992
-
-Entrata in vigore per la Svizzera il 9 luglio 1993
-
-(Stato 24 aprile 2019)
+(Stato 2 giugno 2025)
 
 La Conferenza generale dell’Organizzazione internazionale del Lavoro,
 
@@ -193,65 +187,66 @@ Qualora la Conferenza adottasse una nuova Convenzione avente per oggetto una rev
 
 I testi in lingua francese e inglese della presente Convenzione fanno ugualmente fede.
 
-Campo d’applicazione il 24 aprile 2019
+Campo d’applicazione il 2 giugno 2025
 
-| Stati partecipanti | Ratifica Dichiarazione di successione (S) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Dichiarazione di <br>successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Armenia <sup>a</sup> | 27 gennaio | 2006 | 27 gennaio | 2007 |
 | Azerbaigian <sup>b</sup> | 20 maggio | 2016 | 20 maggio | 2016 |
 | Belgio <sup>c</sup> | 2 giugno | 2003 | 2 giugno | 2004 |
-| Bosnia e Erzegovina <sup>d</sup> | 2 giugno | 1993 S | 2 giugno | 1993 |
-| Brasile <sup>e</sup> | 23 settembre | 1998 | 23 settembre | 1999 |
-| Burkina Faso <sup>f</sup> | 12 luglio | 1974 | 12 luglio | 1975 |
+| Bielorussia <sup>d</sup> | 13 febbraio | 2020 | 13 febbraio | 2021 |
+| Bosnia e Erzegovina <sup>e</sup> | 2 giugno | 1993 S | 2 giugno | 1993 |
+| Brasile <sup>f</sup> | 23 settembre | 1998 | 23 settembre | 1999 |
+| Burkina Faso <sup>d</sup> | 12 luglio | 1974 | 12 luglio | 1975 |
 | Camerun<sup>g</sup> | 7 agosto | 1973 | 7 agosto | 1974 |
 | Ceca, Repubblica<sup>g</sup> | 23 agosto | 1996 | 23 agosto | 1997 |
-| Ciad <sup>f</sup> | 15 dicembre | 2000 | 15 dicembre | 2001 |
-| Croazia <sup>d</sup> | 8 ottobre | 1991 S | 8 ottobre | 1991 |
+| Ciad <sup>h</sup> | 15 dicembre | 2000 | 15 dicembre | 2001 |
+| Croazia <sup>e</sup> | 8 ottobre | 1991 S | 8 ottobre | 1991 |
 | Finlandia <sup>h</sup> | 15 gennaio | 1990 | 15 gennaio | 1991 |
-| Germania <sup>d</sup> | 1° ottobre | 1975 | 1° ottobre | 1976 |
-| Guinea <sup>f</sup> | 2 giugno | 1977 | 2 giugno | 1978 |
+| Germania <sup>e</sup> | 1° ottobre | 1975 | 1° ottobre | 1976 |
+| Guinea <sup>d</sup> | 2 giugno | 1977 | 2 giugno | 1978 |
 | Iraq <sup>g</sup> | 19 febbraio | 1974 | 19 febbraio | 1975 |
 | Irlanda <sup>i</sup> | 20 giugno | 1974 | 20 giugno | 1975 |
 | Italia <sup>g</sup> | 28 luglio | 1981 | 28 luglio | 1982 |
 | Kenya <sup>b</sup> | 9 aprile | 1979 | 9 aprile | 1980 |
 | Lettonia <sup>j</sup> | 10 giugno | 1994 | 10 giugno | 1995 |
 | Lussemburgo <sup>j</sup> | 1° ottobre | 1979 | 1° ottobre | 1980 |
-| Macedonia del Nord <sup>d</sup> | 17 novembre | 1991 S | 17 novembre | 1991 |
+| Macedonia del Nord <sup>e</sup> | 17 novembre | 1991 S | 17 novembre | 1991 |
 | Madagascar <sup>g</sup> | 8 febbraio | 1972 | 30 giugno | 1973 |
-| Malta <sup>j</sup> | 9 giugno | 1988 | 9 giugno | 1989 |
+| Malta <sup>b</sup> | 9 giugno | 1988 | 9 giugno | 1989 |
 | Moldova <sup>h</sup> | 27 gennaio | 1998 | 27 gennaio | 1999 |
-| Montenegro <sup>d</sup> | 3 giugno | 2006 S | 3 giugno | 2006 |
+| Montenegro <sup>e</sup> | 3 giugno | 2006 S | 3 giugno | 2006 |
 | Norvegia <sup>h</sup> | 22 giugno | 1973 | 22 giugno | 1974 |
 | Portogallo <sup>k</sup> | 17 marzo | 1981 | 17 marzo | 1982 |
 | Ruanda <sup>l</sup> | 13 maggio | 1991 | 13 maggio | 1992 |
 | Russia <sup>a</sup> | 6 settembre | 2010 | 6 settembre | 2011 |
-| Serbia <sup>d</sup> | 24 novembre | 2000 S | 12 maggio | 1976 |
-| Slovenia <sup>d</sup> | 29 maggio | 1992 S | 29 maggio | 1992 |
+| Serbia <sup>e</sup> | 24 novembre | 2000 S | 12 maggio | 1976 |
+| Slovenia <sup>e</sup> | 29 maggio | 1992 S | 29 maggio | 1992 |
 | Spagna <sup>i</sup> | 30 giugno | 1972 | 30 giugno | 1973 |
 | Svezia <sup>m</sup> | 7 giugno | 1978 | 7 giugno | 1979 |
 | Svizzera <sup>n</sup> | 9 luglio | 1992 | 9 luglio | 1993 |
 | Ucraina <sup>h</sup> | 25 ottobre | 2001 | 25 ottobre | 2002 |
 | Ungheria <sup>o</sup> | 19 agosto | 1998 | 19 agosto | 1999 |
 | Uruguay <sup>o</sup> | 2 giugno | 1977 | 2 giugno | 1978 |
+| Uzbekistan <sup>b</sup> | 6 gennaio | 2025 | 6 gennaio | 2026 |
 | Yemen <sup>q</sup> | 1° novembre | 1976 | 1° novembre | 1977 |
 | * Riserve e dichiarazioni vedi qui appresso. |  |  |  |  |
-| <sup>a</sup>Durata di congedo specificata: 28 giorni. Ha accettato le disposizioni dell’art. 15 par. 1 cap. a) e b). |  |  |  |  |
+| <sup>a</sup> Durata di congedo specificata: 28 giorni. Ha accettato le disposizioni dell’art. 15 par. 1 cap. a) e b). |  |  |  |  |
 | <sup>b</sup> Durata di congedo specificata: 21 giorni feriali. Ha accettato le disposizioni dell’art. 15 par. 1 cap. a) e b). |  |  |  |  |
-| <sup>c</sup>Durata di congedo specificata: 24 giorni. Ha accettato le disposizioni dell’art. 15 par. 1 cap. a) e b). |  |  |  |  |
-| <sup>d</sup>Durata di congedo specificata: 18 giorni feriali. Ha accettato le disposizioni dell’art. 15 par. 1 cap. a) e b). |  |  |  |  |
-| <sup>e</sup>Durata di congedo specificata: 30 giorni civili. Ha accettato le disposizioni dell’art. 15 par. 1 cap. a) e b). |  |  |  |  |
-| <sup>f</sup>Durata di congedo specificata: 1 mese civile. Ha accettato le disposizioni dell’art. 15 par. 1 cap. a) e b). |  |  |  |  |
-| <sup>g</sup>Durata di congedo specificata: 3 settimane. Ha accettato le disposizioni dell’art. 15 par. 1 cap. a) e b). |  |  |  |  |
-| <sup>h</sup>Durata di congedo specificata: 24 giorni feriali. Ha accettato le disposizioni dell’art. 15 par. 1 cap. a) e b). |  |  |  |  |
-| <sup>i</sup>Durata di congedo specificata: 3 settimane. Ha accettato le disposizioni dell’art. 15 par. 1 cap. a). |  |  |  |  |
-| <sup>j</sup>Durata di congedo specificata: 4 settimane. Ha accettato le disposizioni dell’art. 15 par. 1 cap. a) e b). |  |  |  |  |
-| <sup>k</sup>Durata di congedo specificata: 25 giorni feriali. Ha accettato le disposizioni dell’art. 15 par. 1 cap. a) e b). |  |  |  |  |
-| <sup>l</sup>Durata di congedo specificata: 21 giorni. Ha accettato le disposizioni dell’art. 15 par. 1 cap. a) e b). |  |  |  |  |
-| <sup>m</sup>Durata di congedo specificata: 18 giorni feriali. Ha accettato le disposizioni dell’art. 15 par. 1 cap. a). |  |  |  |  |
-| <sup>n</sup>Durata di congedo specificata: 5 settimane. Ha accettato le disposizioni dell’art. 15 par. 1 cap. a) e b). |  |  |  |  |
-| <sup>o</sup>Durata di congedo specificata: 4 settimane per i lavoratori e 5 settimane peri minori di venti anni. Ha accettato le disposizioni dell’art. 15 par. 1 cap. a) e b). |  |  |  |  |
-| <sup>p</sup>Durata di congedo specificata: 20 giorni feriali. Ha accettato le disposizioni dell’art. 15 par. 1 cap. a) e b). |  |  |  |  |
-| <sup>q</sup>Durata di congedo specificata: 21 giorni per gli operai e 30 giorni per gli impiegati. Ha accettato le disposizioni dell’art. 15 par. 1 cap. a). |  |  |  |  |
+| <sup>c</sup> Durata di congedo specificata: 24 giorni. Ha accettato le disposizioni dell’art. 15 par. 1 cap. a) e b). |  |  |  |  |
+| <sup>d</sup> Durata di congedo specificata: 1 mese civile. Ha accettato le disposizioni dell’art. 15 par. 1 cap. a) e b). |  |  |  |  |
+| <sup>e</sup> Durata di congedo specificata: 18 giorni feriali. Ha accettato le disposizioni dell’art. 15 par. 1 cap. a) e b). |  |  |  |  |
+| <sup>f</sup> Durata di congedo specificata: 30 giorni civili. Ha accettato le disposizioni dell’art. 15 par. 1 cap. a) e b). |  |  |  |  |
+| <sup>g</sup> Durata di congedo specificata: 3 settimane. Ha accettato le disposizioni dell’art. 15 par. 1 cap. a) e b). |  |  |  |  |
+| <sup>h</sup> Durata di congedo specificata: 24 giorni feriali. Ha accettato le disposizioni dell’art. 15 par. 1 cap. a) e b). |  |  |  |  |
+| <sup>i</sup> Durata di congedo specificata: 3 settimane. Ha accettato le disposizioni dell’art. 15 par. 1 cap. a). |  |  |  |  |
+| <sup>j</sup> Durata di congedo specificata: 4 settimane. Ha accettato le disposizioni dell’art. 15 par. 1 cap. a) e b). |  |  |  |  |
+| <sup>k</sup> Durata di congedo specificata: 21 giorni. Ha accettato le disposizioni dell’art. 15 par. 1 cap. a) e b). |  |  |  |  |
+| <sup>l</sup> Durata di congedo specificata: 18 giorni feriali. Ha accettato le disposizioni dell’art. 15 par. 1 cap. a). |  |  |  |  |
+| <sup>m</sup> Durata di congedo specificata: 5 settimane. Ha accettato le disposizioni dell’art. 15 par. 1 cap. a) e b). |  |  |  |  |
+| <sup>n</sup> Durata di congedo specificata: 4 settimane per i lavoratori e 5 settimane peri minori di venti anni. Ha accettato le disposizioni dell’art. 15 par. 1 cap. a) e b). |  |  |  |  |
+| <sup>o</sup> Durata di congedo specificata: 20 giorni feriali. Ha accettato le disposizioni dell’art. 15 par. 1 cap. a) e b). |  |  |  |  |
+| <sup>q</sup> Durata di congedo specificata: 21 giorni per gli operai e 30 giorni per gli impiegati. Ha accettato le disposizioni dell’art. 15 par. 1 cap. a). |  |  |  |  |
 
 [^1]: Art. 1 cpv. 1 lett. b dal DF dal 28 gen. 1992 (RU 1993 1737).
 [^2]: RS 0.820.1
