@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/478"
 title: "Ordinanza del 18 maggio 2005 concernente la riduzione dei rischi nell'utilizzazione di determinate sostanze, preparati e oggetti particolarmente pericolosi (Ordinanza sulla riduzione dei rischi inerenti ai prodotti chimici, ORRPChim)"
 short: "ORRPChim"
 lang: "it"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20250101/it/xml/fedlex-data-admin-ch-eli-cc-2005-478-20250101-it-xml-6.xml"
+version: "2025-06-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20250602/it/xml/fedlex-data-admin-ch-eli-cc-2005-478-20250602-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente la riduzione dei rischi nell'utilizzazione di determina
 
 (Ordinanza sulla riduzione dei rischi inerenti ai prodotti chimici, ORRPChim)
 
-del 18 maggio 2005 (Stato 1° gennaio 2025)
+del 18 maggio 2005 (Stato 2 giugno 2025)
 
 Il Consiglio federale svizzero,
 
@@ -1611,12 +1611,6 @@ Allegato 1.10
 - c. carburanti per motori;
 - d. prodotti derivati da oli minerali utilizzati come combustibili in impianti di combustione mobili o fissi e come combustibili in sistemi chiusi;
 - e. sostanze di cui all’allegato XVII appendice 11 colonna 1 del regolamento (CE) n. 1907/2006[^76] con le applicazioni ivi elencate alla colonna 2 ed eventuali limitazioni.
-
-<sup>1bis</sup> Il divieto di cui al numero 1 capoverso 3 non si applica alla carta termica utilizzata per applicazioni speciali che richiedono specifiche tecniche aggiuntive. Tra queste rientrano in particolare le applicazioni:
-
-- a. applicazioni nel settore medico e dei laboratori;
-- b. etichette autoadesive;
-- c. biglietti d’entrata e titoli di trasporto con funzionalità aggiuntive.
 
 <sup>2</sup> L’UFSP, d’intesa con l’UFAM e con la SECO, adegua il capoverso 1 lettera e alle modifiche dell’allegato XVII appendice 11 del regolamento (CE) n. 1907/2006.
 
@@ -5055,7 +5049,7 @@ Per le pile incorporate nelle apparecchiature elettriche ed elettroniche si appl
 [^32]: Nuovo testo giusta la cifra I dell’O del 1° lug. 2015, in vigore dal 1° set. 2015 (RU 2015 2367).
 [^33]: RS 813.11
 [^34]: RS 813.153.1
-[^35]: [RU 1986 1254; 1988 911; 1989 270, 2420; 1991 1981, 2653; 1992 364, 1749; 1994 678; 1995 1491 art. 440 n. 2, 4425 all. 1 cifra II n. 14, 5505; 1997 697; 1998 2009, 2863 all. 5 n. 3;1999 39, 1362, 2045 all. 2 n. 3; 2000 703 cifra II n. 9, 1949 art. 22 cpv. 2; 2001 522 all. n. 2, 1758 3294 cifra II n. 6; 2003 940, 1345, 5421 cifra II 2; 2004 3209, 4037 n I 7. RU 2005 2695 cifra I n.1]
+[^35]: [RU 1986 1254; 1988 911; 1989 270, 2420; 1991 1981, 2653; 1992 364, 1749; 1994 678; 1995 1491 art. 440 n. 2, 4425 all. 1 cifra II n. 14, 5505; 1997 697; 1998 2009, 2863 all. 5 n. 3;1999 39, 1362, 2045 all. 2 n. 3; 2000 703 cifra II n. 9, 1949 art. 22 cpv. 2; 2001 522 all. n. 2, 1758 3294 cifra II n. 6; 2003 940, 1345, 5421 cifra II n. 2; 2004 3209, 4037 n I 7. RU 2005 2695 cifra I n.1]
 [^36]: Introdotto dall’all. n. 2 dell’O dell’11 mar. 2022, in vigore dal 1° mag. 2022 (RU 2022 220).
 [^37]: RS 817.02
 [^38]: RS 0.814.021
