@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/478"
 title: "Ordonnance du 18 mai 2005 sur la réduction des risques liés à l'utilisation de substances, de préparations et d'objets particulièrement dangereux (Ordonnance sur la réduction des risques liés aux produits chimiques, ORRChim)"
 short: "ORRChim"
 lang: "fr"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-2005-478-20250101-fr-xml-6.xml"
+version: "2025-06-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20250602/fr/xml/fedlex-data-admin-ch-eli-cc-2005-478-20250602-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur la réduction des risques liés à l’utilisation <br>de subs
 
 (Ordonnance sur la réduction des risques liés aux produits chimiques, ORRChim)
 
-du 18 mai 2005 (État le 1<sup>er</sup> janvier 2025)
+du 18 mai 2005 (État le 2 juin 2025)
 
 Le Conseil fédéral suisse,
 
@@ -476,7 +476,7 @@ Annexe 1.2
 - c. *Quintozène*(n<sup>o</sup> CAS 82-68-8);
 - d. *Phénols polychlorés et leurs dérivés*
   - – composés de pentachlorophénoxy,
-  - – tétrachlorophénols (TeCP) et leurs sels, ainsi que les composés de tétra- chlorophénoxy;
+  - tétrachlorophénols (TeCP) et leurs sels, ainsi que les composés de tétra- chlorophénoxy;
 - e. *Biphényles, terphényles et naphtalènes halogénés*
   - – biphényles halogénés du type C<sub>12</sub>H<sub>n</sub>X<sub>10-n</sub>,
   - X = halogène, 0 ≤ n ≤ 9,
@@ -1607,12 +1607,6 @@ Annexe 1.10
 - c. aux carburants à moteur;
 - d aux produits dérivés d’huiles minérales, aux combustibles dans des installations de combustion mobiles ou fixes, et aux combustibles dans des systèmes fermés;
 - e. aux substances énumérées à l’annexe XVII, appendice 11, première colonne, du règlement (CE) n<sup>o</sup> 1907/2006[^75], pour les applications mentionnées dans la deuxième colonne, jusqu’à la date qui y figure.
-
-<sup>1bis</sup> L’interdiction au sens du ch. 1, al. 3, ne s’applique pas au papier thermique destiné à des applications spéciales nécessitant des spécifications techniques supplémentaires. Sont en particulier concernées les applications suivantes:
-
-- a. applications dans le domaine médical et des laboratoires;
-- b. étiquettes autocollantes;
-- c. tickets d’entrée et titres de transport avec fonction supplémentaire.
 
 <sup>2</sup> Après entente avec l’OFEV et le SECO, l’OFSP adapte l’al. 1, let. e, aux modifications de l’annexe XVII, appendice 11, du règlement (CE) n<sup>o</sup> 1907/2006.
 
@@ -5066,8 +5060,8 @@ Les piles des équipements électriques et électroniques sont régies par l’a
 [^47]: Règlement (UE) no 517/2014 du Parlement européen et du Conseil du 16 avril 2014 relatif aux gaz à effet de serre fluorés et abrogeant le règlement (CE) no 842/2006, version du JO L 150 du 20.5.2014, p. 195.
 [^48]: RS 632.10
 [^49]: RS 631.0
-[^50]: Cette norme peut être consultée gratuitement ou obtenue contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
-[^51]: Cette norme peut être consultée gratuitement ou obtenue contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
+[^50]: Cette norme peut être consultée gratuitement ou obtenue contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch .
+[^51]: Cette norme peut être consultée gratuitement ou obtenue contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch .
 [^52]: Règlement (UE) no 517/2014 du Parlement européen et du Conseil du 16 avril 2014 relatif aux gaz à effet de serre fluorés et abrogeant le règlement (CE) no 842/2006, version du JO L 150 du 20.5.2014, p. 195.
 [^53]: RO 2011 113
 [^54]: RS 0.814.011
@@ -5088,7 +5082,7 @@ Les piles des équipements électriques et électroniques sont régies par l’a
 [^69]: La liste des pays concernés peut être consultée sur le site Internet de l’OACI: www.icao.int > Au sujet de l’OACI > Liste – États membres de l’OACI.
 [^70]: Directive 2007/46/CE du Parlement européen et du Conseil du 5 septembre 2007 établissant un cadre pour la réception des véhicules à moteur, de leurs remorques et des systèmes, des composants et des entités techniques destinés à ces véhicules (directive-cadre), JO L 263 du 9.10.2007, p. 1; modifiée en dernier lieu par le règlement (UE) 2017/1347, JO L 192 du 24.7.2017, p. 1.
 [^71]: En vigueur depuis le 1er juin 2021 (RO 2019 1495).
-[^72]: Cette norme peut être consultée gratuitement ou obtenue contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
+[^72]: Cette norme peut être consultée gratuitement ou obtenue contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch .
 [^73]: Règlement (CE) no 1907/2006 du Parlement européen et du Conseil du 18 décembre 2006 concernant l’enregistrement, l’évaluation et l’autorisation des substances chimiques, ainsi que les restrictions applicables à ces substances (REACH), instituant une agence européenne des produits chimiques, modifiant la directive 1999/45/CE et abrogeant le règlement (CEE) no 793/93 du Conseil et le règlement (CE) no 1488/94 de la Commission ainsi que la directive 76/769/CEE du Conseil et les directives 91/155/CEE, 93/67/CEE, 93/105/CE et 2000/21/CE de la Commission, JO L 396 du 30.12.2006, p. 1; modifié en dernier lieu par le règlement (UE) no 2023/1132, JO L 149 du 9.6.2023, p. 49.
 [^74]: Règlement (CE) no 1272/2008 du Parlement européen et du Conseil du 16 décembre 2008 relatif à la classification, à l’étiquetage et à l’emballage des substances et des mélanges, modifiant et abrogeant les directives 67/548/CEE et 1999/45/CE et modifiant le règlement (CE) no 1907/2006, JO L 353 du 31.12.2008, p. 1; modifié en dernier lieu par le règlement délégué (UE) no 2023/1435, JO L 176 du 11.7.2023, p. 6.
 [^75]: Voir la note relative au ch. 1, al. 1.
@@ -5098,7 +5092,7 @@ Les piles des équipements électriques et électroniques sont régies par l’a
 [^79]: R (CE) no 1272/2008 du Parlement européen et du Conseil du 16 déc. 2008 relatif à la classification, à l’étiquetage et à l’emballage des substances et des mélanges, modifiant et abrogeant les directives 67/548/CEE et 1999/45/CE et modifiant le R (CE) no 1907/2006 (JO L 353 du 31.12.2008, p. 1; modifié en dernier lieu par le R (UE) no 618/2012, JO L 179 du 11.7.2012, p. 3.
 [^80]: Directive 67/548/CEE du Conseil, du 27 juin 1967, concernant le rapprochement des dispositions législatives, réglementaires et administratives relatives à la classification, l’emballage et l’étiquetage des substances dangereuses, JO L 196 du 16.8.1967, p. 1, modifiée en dernier lieu par la directive 2009/2/CE, JO L 11 du 16.1.2009 p. 6.
 [^81]: Voir la note du ch. 1.
-[^82]: Cette norme peut être consultée gratuitement ou obtenue contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
+[^82]: Cette norme peut être consultée gratuitement ou obtenue contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch .
 [^83]: RS 814.318.142.1
 [^84]: En vigueur depuis le 1er sept. 2008 (RO 2007 111).
 [^85]: RS 817.02
@@ -5106,7 +5100,7 @@ Les piles des équipements électriques et électroniques sont régies par l’a
 [^87]: RS 813.12
 [^88]: Valeur limite totale pour les HAP suivants: naphtalène (no CAS 91‑20‑3), acénaphtylène (208‑96‑8), acénaphtène (83‑32‑9), fluorène (86‑73‑7), phénanthrène (85‑01‑8), anthracène (120‑12‑7), fluoranthène (206‑44‑0), pyrène (129‑00‑0), benzo[a]anthracène (56‑55‑3), chrysène (218‑01‑9), benzo[b]fluoranthène (205‑99‑2), benzo[k]fluoranthène (207‑08‑9), benzo[a]pyrène (50‑32‑8), indéno[1,2,3‑cd]pyrène (193‑39‑5), dibenzo[a,h]anthracène (53‑70‑3) et benzo[g,h,i]pérylène (191‑24‑2).
 [^89]: Valeur limite totale pour les HAP suivants: naphtalène (no CAS 91‑20‑3), acénaphtylène (208‑96‑8), acénaphtène (83‑32‑9), fluorène (86‑73‑7), phénanthrène (85‑01‑8), anthracène (120‑12‑7), fluoranthène (206‑44‑0), pyrène (129‑00‑0), benzo[a]anthracène (56‑55‑3), chrysène (218‑01‑9), benzo[b]fluoranthène (205‑99‑2), benzo[k]fluoranthène (207‑08‑9), benzo[a]pyrène (50‑32‑8), indéno[1,2,3‑cd]pyrène (193‑39‑5), dibenzo[a,h]anthracène (53‑70‑3) et benzo[g,h,i]pérylène (191‑24‑2).
-[^90]: R (CE) no 1907/2006 du Parlement européen et du Conseil du 18 déc. 2006 concernant l’enregistrement, l’évaluation et l’autorisation des substances chimiques, ainsi que les restrictions applicables à ces substances (REACH), instituant une agence européenne des produits chimiques, modifiant la Directive 1999/45/CE et abrogeant le R (CEE) no 793/93 du Conseil et le R (CE) no 1488/94 de la Commission ainsi que la Directive 76/769/CEE du Conseil et les directives 91/155/CEE, 93/67/CEE, 93/105/CE et 2000/21/CE de la Commission, JOCE L 396 du 30.12.2006, p. 1; modifié en dernier lieu par le R (CE) no 453/2010 de la Commission du 20 mai 2010, JOCE L 133 du 31 mai 2010, p.1. Les textes des actes de l’UE mentionnés dans la présente annexe peuvent être téléchargés à l’adresse www.cheminfo.ch.
+[^90]: R (CE) no 1907/2006 du Parlement européen et du Conseil du 18 déc. 2006 concernant l’enregistrement, l’évaluation et l’autorisation des substances chimiques, ainsi que les restrictions applicables à ces substances (REACH), instituant une agence européenne des produits chimiques, modifiant la Directive 1999/45/CE et abrogeant le R (CEE) no 793/93 du Conseil et le R (CE) no 1488/94 de la Commission ainsi que la Directive 76/769/CEE du Conseil et les directives 91/155/CEE, 93/67/CEE, 93/105/CE et 2000/21/CE de la Commission, JOCE L 396 du 30.12.2006, p. 1; modifié en dernier lieu par le R (CE) no 453/2010 de la Commission du 20 mai 2010, JOCE L 133 du 31 mai 2010, p.1. Les textes des actes de l’UE mentionnés dans la présente annexe peuvent être téléchargés à l’adresse www.cheminfo.ch .
 [^91]: Règlement (CE) no 1907/2006 du Parlement européen et du Conseil du 18 décembre 2006 concernant l’enregistrement, l’évaluation et l’autorisation des substances chimiques, ainsi que les restrictions applicables à ces substances (REACH), instituant une agence européenne des produits chimiques, modifiant la directive 1999/45/CE et abrogeant le règlement (CEE) no 793/93 du Conseil et le règlement (CE) no 1488/94 de la Commission ainsi que la directive 76/769/CEE du Conseil et les directives 91/155/CEE, 93/67/CEE, 93/105/CE et 2000/21/CE de la Commission, JO L 396 du 30.12.2006, p. 1; modifié en dernier lieu par le règlement (UE) 2022/586, JO L 112 du 11.4.2022, p. 6.
 [^92]: RS 813.11
 [^93]: Voir la note relative au titre de la présente annexe.
@@ -5125,14 +5119,14 @@ Les piles des équipements électriques et électroniques sont régies par l’a
 [^106]: RS 812.213
 [^107]: RS 812.21
 [^108]: RS 817.02
-[^109]: JOCE L 104 du 8.4.2004, p. 1, modifiée en dernier lieu par le R (CE) no 907/2006 de la Commission, du 20 juin 2006 (JOCE L 168 du 21.6.2006, p. 5). Les textes des actes de l’UE mentionnés dans la présente annexe peuvent être retirés contre acquittement des frais ou consultés gratuitement auprès de l’organe de réception des notifications, 3003 Berne; ils peuvent également être téléchargés à l’adresse www.cheminfo.ch.
+[^109]: JOCE L 104 du 8.4.2004, p. 1, modifiée en dernier lieu par le R (CE) no 907/2006 de la Commission, du 20 juin 2006 (JOCE L 168 du 21.6.2006, p. 5). Les textes des actes de l’UE mentionnés dans la présente annexe peuvent être retirés contre acquittement des frais ou consultés gratuitement auprès de l’organe de réception des notifications, 3003 Berne; ils peuvent également être téléchargés à l’adresse www.cheminfo.ch .
 [^110]: Union internationale de chimie pure et appliquée.
 [^111]: International Nomenclature of Cosmetic Ingredients
 [^112]: Règlement (CE) no 1223/2009 du Parlement européen et du Conseil du 30 novembre 2009 relatif aux produits cosmétiques, JO L 342 du 22.12.2009, p. 59; modifié en dernier lieu par le règlement (UE) no 358/2014, JO L 107 du 10.4.2014, p. 5.
 [^113]: RS 813.11
 [^114]: Nomenclature internationale des ingrédients des produits de beauté (International Nomenclature of Cosmetic Ingredients).
 [^115]: RS 813.12
-[^116]: JOCE L 104 du 8.4.2004, p. 1, modifiée en dernier lieu par le Règlement (CE) no 551/2009 de la Commission, du 25 juin 2009 (JOCE L 164 du 26.6.2009, p. 3). Les textes des actes de l’UE mentionnés dans la présente annexe peuvent être retirés contre acquittement des frais ou consultés gratuitement auprès de l’organe de réception des notifications, 3003 Berne; ils peuvent également être téléchargés à l’adresse www.cheminfo.ch.
+[^116]: JOCE L 104 du 8.4.2004, p. 1, modifiée en dernier lieu par le Règlement (CE) no 551/2009 de la Commission, du 25 juin 2009 (JOCE L 164 du 26.6.2009, p. 3). Les textes des actes de l’UE mentionnés dans la présente annexe peuvent être retirés contre acquittement des frais ou consultés gratuitement auprès de l’organe de réception des notifications, 3003 Berne; ils peuvent également être téléchargés à l’adresse www.cheminfo.ch .
 [^117]: Union internationale de chimie pure et appliquée.
 [^118]: International Nomenclature of Cosmetic Ingredients
 [^119]: Règlement (CE) no 1223/2009 du Parlement européen et du Conseil du 30 novembre 2009 relatif aux produits cosmétiques, JO L 342 du 22.12.2009, p. 59; modifié en dernier lieu par le règlement (UE) no 358/2014, JO L 107 du 10.4.2014, p. 5.
@@ -5164,7 +5158,7 @@ Les piles des équipements électriques et électroniques sont régies par l’a
 [^145]: Règlement (CE) no 1907/2006 du Parlement européen et du Conseil du 18 décembre 2006 concernant l’enregistrement, l’évaluation et l’autorisation des substances chimiques, ainsi que les restrictions applicables à ces substances (REACH), instituant une agence européenne des produits chimiques, modifiant la directive 1999/45/CE et abrogeant le règlement (CEE) no 793/93 du Conseil et le règlement (CE) no 1488/94 de la Commission ainsi que la directive 76/769/CEE du Conseil et les directives 91/155/CEE, 93/67/CEE, 93/105/CE et 2000/21/CE de la Commission, JO L 396 du 30.12.2006, p. 1; modifié en dernier lieu par le règlement (UE) no 2015/326, JO L 58 du 3.3.2015, p. 43.
 [^146]: RS 817.02
 [^147]: RS 930.111
-[^148]: Ces normes peuvent être consultées gratuitement ou obtenues contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
+[^148]: Ces normes peuvent être consultées gratuitement ou obtenues contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch .
 [^149]: Le renvoi a été adapté au 1er juin 2019 en application de l’art. 12 al. 2 de la L du 18 juin 2004 sur les publications officielles (RS 170.512).
 [^150]: Règlement (UE) no 517/2014 du Parlement européen et du Conseil du 16 avril 2014 relatif aux gaz à effet de serre fluorés et abrogeant le règlement (CE) no 842/2006, version du JO L 150 du 20.5.2014, p. 195.
 [^151]: RO 2015 2367
@@ -5187,7 +5181,7 @@ Les piles des équipements électriques et électroniques sont régies par l’a
 [^168]: JO L 147 du 9.6.1975, p. 40; modifiée en dernier lieu par le R (CE) no 219/2009, JO L 87 du 31.3.2009, p. 109.
 [^169]: RS 814.318.142.1
 [^170]: RS 734.27
-[^171]: Directive 2012/19/UE du Parlement européen et du Conseil du 4 juillet 2012 relative aux déchets d’équipements électriques et électroniques, JO L 197 du 24.7.2012, p. 38. Les textes des actes de l’UE mentionnés dans la présente annexe peuvent être téléchargés à l’adresse www.cheminfo.ch.
+[^171]: Directive 2012/19/UE du Parlement européen et du Conseil du 4 juillet 2012 relative aux déchets d’équipements électriques et électroniques, JO L 197 du 24.7.2012, p. 38. Les textes des actes de l’UE mentionnés dans la présente annexe peuvent être téléchargés à l’adresse www.cheminfo.ch .
 [^172]: Directive 2006/66/CE du Parlement européen et du Conseil du 6 sept. 2006 relative aux piles et accumulateurs ainsi qu’aux déchets de piles et d’accumulateurs et abrogeant la directive 91/157/CEE, JOCE L 266 du 26.9.2006, p. 1; modifiée en dernier lieu par la Directive 2008/103/CE, JOCE L 327 du 5.12.2008, p. 7.
 [^173]: R (UE) no 1103/2010 de la Commission du 29 nov. 2010 établissant, conformément à la directive 2006/66/CE du Parlement européen et du Conseil, des règles relatives au marquage de la capacité des piles secondaires (rechargeables) et accumulateurs portables et des piles et accumulateurs automobiles, JO L 313 du 30.11.2010, p. 3.
 [^174]: RS 814.610
@@ -5196,7 +5190,7 @@ Les piles des équipements électriques et électroniques sont régies par l’a
 [^177]: Directive 67/548/CEE du Conseil du 27 juin 1967 concernant le rapprochement des dispositions législatives, réglementaires et administratives relatives à la classification, l’emballage et l’étiquetage des substances dangereuses, JO L 196 du 16.8.1967, p. 1, modifiée en dernier lieu par la directive 2009/2/CE, JO L 11 du 16.1.2009, p. 6.
 [^178]: RS 817.02
 [^179]: Directive 69/493/CEE du Conseil du 15 décembre 1969 concernant le rapprochement des législations des États membres relatives au verre cristal, JO L 326 du 29.12.1969, p. 36; modifiée en dernier lieu par la directive 2006/96/CE, JO L 363 du 20.12.2006, p. 81.
-[^180]: JOCE L 365 du 31.12.1994, p. 10. Les textes des actes de l’UE mentionnés dans la présente annexe peuvent être téléchargés à l’adresse www.cheminfo.ch.
+[^180]: JOCE L 365 du 31.12.1994, p. 10. Les textes des actes de l’UE mentionnés dans la présente annexe peuvent être téléchargés à l’adresse www.cheminfo.ch .
 [^181]: Directive 2000/53/CE du Parlement européen et du Conseil du 18 septembre 2000 relative aux véhicules hors d’usage, version du JO L 269 du 21.10.2000, p. 34.
 [^182]: Directive 2007/46/CE du Parlement européen et du Conseil, du 5 septembre 2007 établissant un cadre pour la réception des véhicules à moteur, de leurs remorques et des systèmes, des composants et des entités techniques destinés à ces véhicules, JO L 263 du 9.10.2007, p. 1; modifiée en dernier lieu par le règlement (UE) 2015/45, JO L 9 du 15.1.2015, p. 1.
 [^183]: Directive 2000/53/CE du Parlement européen et du Conseil du 18 septembre 2000 relative aux véhicules hors d’usage, JO L 269 du 21.10.2000, p. 34; modifiée en dernier lieu par la directive déléguée (UE) 2023/544, JO L 73 du 10.3.2023, p. 5.
