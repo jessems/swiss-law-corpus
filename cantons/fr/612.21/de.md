@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "612.21"
 title: "Verordnung über die massgebenden Beträge gemäss der letzten Staatsrechnung"
 lang: "de"
-version: "2024-06-04"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/612.21/versions/8022/show_as_json"
+version: "2025-06-03"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/612.21/versions/8196/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6218"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die massgebenden Beträge gemäss der letzten Staatsrechnung
 
-vom 04.06.2024 (Fassung in Kraft getreten am 04.06.2024)
+vom 03.06.2025 (Fassung in Kraft getreten am 03.06.2025)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -25,7 +25,7 @@ gestützt auf Artikel 134b des Gesetzes vom 6. April 2001 über die Ausübung de
 
 gestützt auf die Artikel 30, 43 und 44 des Gesetzes vom 25. November 1994 über den Finanzhaushalt des Staates (FHG);
 
-gestützt auf das Dekret vom 22. Mai 2024 zur Staatsrechnung des Kantons Freiburg für das Jahr 2023;
+gestützt auf das Dekret vom 21. Mai 2025 zur Staatsrechnung des Kantons Freiburg für das Jahr 2024;
 
 in Erwägung:
 
@@ -43,42 +43,42 @@ beschliesst:
 
 ###### Art. 2
 
-<sup>1</sup> Auf der Grundlage der Staatsrechnung 2023 des Kantons Freiburg, die vom Grossen Rat am 22. Mai 2024 genehmigt worden ist, gelten die folgenden massgebenden Beträge:
+<sup>1</sup> Auf der Grundlage der Staatsrechnung 2024 des Kantons Freiburg, die vom Grossen Rat am 21. Mai 2025 genehmigt worden ist, gelten die folgenden massgebenden Beträge:
 
 | Verfassungs- und Rechtsgrundlagen | Satz | Bezugsgrundlage | Beträge |
 |---|---|---|---|
 | ♦ Verfassung des Kantons Freiburg vom 16. Mai 2004 (Art. 45 und 46) |  |  |  |
-| – obligatorisches Finanzreferendum | > 1 % | Gesamtausgaben \* | > Fr. 44'683'182 |
-| – fakultatives Finanzreferendum | > ¼ % | Gesamtausgaben \* | > Fr. 11'170'796 |
+| – obligatorisches Finanzreferendum | > 1 % | Gesamtausgaben \* | > Fr. 45'940'183 |
+| – fakultatives Finanzreferendum | > ¼ % | Gesamtausgaben \* | > Fr. 11'485'046 |
 | ♦ Grossratsgesetz vom 6. September 2006 (Art. 141) |  |  |  |
-| – einmalige Ausgaben | > ⅛ % | Gesamtausgaben \* | > Fr. 5'585'398 |
-| – wiederkehrende Ausgaben | > 1/40 % | Gesamtausgaben \* | > Fr. 1'117'080 |
-| – Einnahmenreduktionen | > ⅛ % | Gesamtausgaben \* | > Fr. 5'585'398 |
+| – einmalige Ausgaben | > ⅛ % | Gesamtausgaben \* | > Fr. 5'742'523 |
+| – wiederkehrende Ausgaben | > 1/40 % | Gesamtausgaben \* | > Fr. 1'148'505 |
+| – Einnahmenreduktionen | > ⅛ % | Gesamtausgaben \* | > Fr. 5'742'523 |
 | ♦ Gesetz vom 6. April 2001 über die Ausübung der politischen Rechte (Art. 134b) |  |  |  |
-| – Studienkredite | > ½ ‰ | Gesamtausgaben \* | > Fr. 2'234'159 |
+| – Studienkredite | > ½ ‰ | Gesamtausgaben \* | > Fr. 2'297'009 |
 | ♦ Gesetz vom 25. November 1994 über den Finanzhaushalt des Staates |  |  |  |
-| – Art. 30: Verpflichtungskredit für Investitionsausgaben, Ausgaben für Umbau und Renovierung sowie für Investitionsbeiträge | > ⅛ % | Gesamtausgaben \* | > Fr. 5'585'398 |
+| – Art. 30: Verpflichtungskredit für Investitionsausgaben, Ausgaben für Umbau und Renovierung sowie für Investitionsbeiträge | > ⅛ % | Gesamtausgaben \* | > Fr. 5'742'523 |
 | – Art. 43: Befugnisse des Grossen Rates |  |  |  |
-| • Erwerb und Veräusserung von Vermögenswerten des Finanzvermögens | > ½ % | Gesamtaufwand \*\* | > Fr. 21'110'944 |
-| • weitere finanzielle Befugnisse | > 0,2 ‰ | Gesamtaufwand \*\* | > Fr. 844'438 |
+| • Erwerb und Veräusserung von Vermögenswerten des Finanzvermögens | > ½ % | Gesamtaufwand \*\* | > Fr. 21'701'020 |
+| • weitere finanzielle Befugnisse | > 0,2 ‰ | Gesamtaufwand \*\* | > Fr. 868'041 |
 | – Art. 44: Befugnisse des Staatsrats |  |  |  |
-| • Erwerb und Veräusserung von Vermögenswerten des Finanzvermögens | ≤ ½ % | Gesamtaufwand \*\* | ≤ Fr. 21'110'944 |
-| • weitere finanzielle Befugnisse | ≤ 0,2 ‰ | Gesamtaufwand \*\* | ≤ Fr. 844'438 |
+| • Erwerb und Veräusserung von Vermögenswerten des Finanzvermögens | ≤ ½ % | Gesamtaufwand \*\* | ≤ Fr. 21'701'020 |
+| • weitere finanzielle Befugnisse | ≤ 0,2 ‰ | Gesamtaufwand \*\* | ≤ Fr. 868'041 |
 
-\* Gesamtaufwand und -ausgaben 2023: Seite 3 der Sonderpublikation zur Staatsrechnung 2023 des Kantons Freiburg.
+\* Gesamtaufwand und -ausgaben 2024: Seite 3 der Sonderpublikation zur Staatsrechnung 2024 des Kantons Freiburg.
 
-\*\* Gesamtaufwand der Erfolgsrechnung 2023: Seite 3 der Sonderpublikation zur Staatsrechnung 2023 des Kantons Freiburg.
+\*\* Gesamtaufwand der Erfolgsrechnung 2024: Seite 3 der Sonderpublikation zur Staatsrechnung 2024 des Kantons Freiburg.
 
-2024_042
+2025_035
 
 # Änderungstabelle – Nach Beschlussdatum
 
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
-| 04.06.2024 | Erlass | Grunderlass | 04.06.2024 | 2024_042 |
+| 03.06.2025 | Erlass | Grunderlass | 03.06.2025 | 2025_035 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
-| Erlass | Grunderlass | 04.06.2024 | 04.06.2024 | 2024_042 |
+| Erlass | Grunderlass | 03.06.2025 | 03.06.2025 | 2025_035 |
