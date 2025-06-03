@@ -4,8 +4,8 @@ sr: "0.172.030.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2019/533"
 title: "Europäisches Übereinkommen vom 24. November 1977 über die Zustellung von Schriftstücken in Verwaltungssachen im Ausland"
 lang: "de"
-version: "2019-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/533/20191001/de/xml/fedlex-data-admin-ch-eli-cc-2019-533-20191001-de-xml-2.xml"
+version: "2025-06-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/533/20250604/de/xml/fedlex-data-admin-ch-eli-cc-2019-533-20250604-de-xml.xml"
 format: "akn"
 ---
 
@@ -23,7 +23,7 @@ Von der Bundesversammlung genehmigt am 28. September 2018[^1] <br>Schweizerische
 
 In Kraft getreten für die Schweiz am 1. Oktober 2019
 
-(Stand am 1. Oktober 2019)
+(Stand am 4. Juni 2025)
 
 *Präambel*
 
@@ -214,7 +214,7 @@ Geschehen zu Strassburg am 24. November 1977 in englischer und französischer Sp
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 29. August 2019
+Geltungsbereich am 4. Juni 2025
 
 | Vertragsstaaten | Ratifikation |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -223,11 +223,12 @@ Geltungsbereich am 29. August 2019
 | Estland* | 25. April | 2001 | 1. August | 2001 |
 | Frankreich | 21. Dezember | 1979 | 1. November | 1982 |
 | Italien* | 16. Oktober | 1984 | 1. Februar | 1985 |
+| Liechtenstein* | 27. Februar | 2025 | 1. Juni | 2025 |
 | Luxemburg* | 8. Dezember | 1980 | 1. November | 1982 |
 | Österreich* | 24. November | 1982 | 1. März | 1983 |
 | Schweiz* | 4. Juni | 2019 | 1. Oktober | 2019 |
 | Spanien* | 16. Juli | 1987 | 1. November | 1987 |
-| * Vorbehalte und Erklärungen (die Erklärungen aller Vertragsstaaten über die zentralen Behörden, gemäss Art. 2, sind im oben erwähnten Geltungsbereich nicht mit * aufgeführt).<br>Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme <br>jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite des Europarates: www.coe.int > Deutsch > Mehr > Vertragsbüro > Gesamtverzeichnis eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, <br>bezogen werden. |  |  |  |  |
+| * Vorbehalte und Erklärungen.<br>Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite des Europarats: http://conventions.coe.int eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
 
 Erlärungen der Schweiz
 

@@ -4,8 +4,8 @@ sr: "0.172.030.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2019/533"
 title: "Convention européenne du 24 novembre 1977 sur la notification à l'étranger des documents en matière administrative"
 lang: "fr"
-version: "2019-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/533/20191001/fr/xml/fedlex-data-admin-ch-eli-cc-2019-533-20191001-fr-xml-2.xml"
+version: "2025-06-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/533/20250604/fr/xml/fedlex-data-admin-ch-eli-cc-2019-533-20250604-fr-xml.xml"
 format: "akn"
 ---
 
@@ -23,7 +23,7 @@ Approuvée par l’Assemblée fédérale le 28 septembre 2018[^1]<br>Instrument 
 
 Entrée en vigueur pour la Suisse le 1<sup>er</sup> octobre 2019
 
-(Etat le 1<sup>er</sup> octobre 2019)
+(État le 4 juin 2025)
 
 *Préambule*
 
@@ -214,7 +214,7 @@ Fait à Strasbourg, le 24 novembre 1977, en français et en anglais, les deux te
 
 (Suivent les signatures)
 
-Champ d’application le 29 août 2019
+Champ d’application le 4 juin 2025
 
 | États parties | Ratification |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -225,9 +225,10 @@ Champ d’application le 29 août 2019
 | Estonie<sup>*</sup> | 25 avril | 2001 | 1<sup>er</sup> août | 2001 |
 | France | 21 décembre | 1979 | 1<sup>er</sup> novembre | 1982 |
 | Italie<sup>*</sup> | 16 octobre | 1984 | 1<sup>er</sup> février | 1985 |
+| Liechtenstein* | 27 février | 2025 | 1<sup>er</sup> juin | 2025 |
 | Luxembourg<sup>*</sup> | 8 décembre | 1980 | 1<sup>er</sup> novembre | 1982 |
 | Suisse<sup>*</sup> | 4 juin | 2019 | 1<sup>er</sup> octobre | 2019 |
-| * Réserves et déclarations (les * du champ d’application ci-dessus ne comprennent pas les déclarations de tous les États parties concernant les autorités centrales, selon art. 2).<br>Les réserves et déclarations ne sont pas publiées au RO, à l’exception de celles de la Suisse. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet du Conseil de l’Europe: www.coe.int > Explorer > Bureau des Traités > Liste complète, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
+| * Réserves et déclarations (les * du champ d’application ci-dessus ne comprennent pas les déclarations de tous les États parties concernant les autorités centrales, selon art. 2).<br>Les réserves et déclarations ne sont pas publiées au RO, à l’exception de celles de la Suisse. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet du Conseil de l’Europe: http://conventions.coe.int ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
 
 Déclarations de la Suisse
 
