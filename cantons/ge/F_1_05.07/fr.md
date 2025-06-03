@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 05.07"
 title: "Règlement général sur le personnel de la police"
 lang: "fr"
-version: "2024-07-03"
-source: "https://www.lexfind.ch/tolv/241491/fr"
+version: "2025-06-04"
+source: "https://www.lexfind.ch/tolv/253263/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32000"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE F 1 05.07: Règlement général sur le personnel de la police (RGPPol)
 
 Source SILGENEVE PUBLIC
 
-Refonte
+Dernières modifications au 4 juin 2025
 
 Règlement général sur le
 personnel de la police
@@ -239,8 +239,8 @@ a) disposent des prérogatives des policières ou policiers pour leurs missions,
 b) portent l’équipement personnel nécessaire à la pratique des mesures de contrainte et peuvent en faire
 usage au même titre que les policières ou policiers;
 c) portent l'arme à feu et, pour son usage, sont considérés comme des autres membres armés du personnel
-de la police en application de l'article 18, alinéa 2, du règlement sur l'organisation de la police, du 21
-décembre 2022.
+de la police en application de l'article 18, alinéa 2, du règlement sur l'organisation de la police, du
+21 décembre 2022.
 2 Les aspirantes ou aspirants de police ne peuvent exercer aucun acte en matière de police judiciaire. En
 revanche, elles ou ils peuvent être associés à des actes de police judiciaire entrepris par des policières ou des
 policiers.
@@ -473,7 +473,8 @@ faits commis dans l'exercice de son activité professionnelle, sont pris en char
 cumulativement :
 a) la policière ou le policier concerné ait obtenu, au préalable et par instance saisie, l'accord de la conseillère
 ou du conseiller d’Etat chargé du département ou de la personne déléguée par elle ou lui quant à ladite
-prise en charge;
+prise en charge, qui peut notamment lui être refusé lorsque les chances de succès ne sont pas
+suffisantes;(1)
 b) elle ou il n'ait pas commis de faute grave et intentionnelle;
 c) la procédure ne soit pas initiée par l'Etat lui-même.
 2 Les frais de procédure et honoraires d'avocate ou d'avocat liés à une procédure initiée par une policière ou un
@@ -481,23 +482,23 @@ policier pour des faits commis dans l'exercice de l’activité professionnelle 
 cumulativement :
 a) la policière ou le policier concerné ait obtenu, au préalable et par instance saisie, l'accord de la conseillère
 ou du conseiller d’Etat chargé du département ou de la personne déléguée par elle ou lui quant à la
-procédure à intenter;
+procédure à intenter, qui peut notamment lui être refusé lorsque les chances de succès ne sont pas
+suffisantes;(1)
 b) elle ou il n'ait pas commis de faute grave et intentionnelle;
 c) la procédure ne soit pas dirigée contre l'Etat.
-Art. 42
-Exceptions
-Ne sont pas pris en charge les frais de procédure et honoraires d'avocate ou d'avocat liés à une procédure :
-a) initiée par une policière ou un policier contre un autre membre du personnel de l’administration cantonale;
-b) initiée par un membre du personnel de l’administration cantonale contre une policière ou un policier.
+3 Les frais de procédure et honoraires d'avocate ou avocat effectifs, à la charge d'une policière ou d’un policier
+en raison d'une procédure initiée contre elle ou lui par un autre membre du personnel de l’administration
+cantonale, ne sont pas pris en charge, sous réserve de l'article 48A. (1)
+Art. 42(1)
 Art. 43
 Etendue
 1 La prise en charge intervient par instance en principe sous forme d'avances en cours de procédure, sur la
 base d'une décision du département.
 2 La prise en charge s'élève au maximum à 100 000 francs par cas et comprend :
-a) les frais de procédure;
 Source SILGENEVE PUBLIC, 7
 
 rsGE F 1 05.07: Règlement général sur le personnel de la police (RGPPol)
+a) les frais de procédure;
 b) les honoraires d'avocate ou d'avocat jusqu'à un tarif horaire de maximum 300 francs et un montant maximal
 de 25 000 francs par instance.
 3 Dans des cas exceptionnels, un montant supérieur à 100 000 francs par cas peut être alloué après accord de
@@ -505,12 +506,13 @@ la conseillère ou du conseiller d’Etat chargé du département.
 4 La prise en charge s'effectue sur la base de justificatifs détaillés. Le département revoit en particulier
 l'exactitude, la pertinence et la quotité des demandes d'avance et des factures produites. Il peut demander à la
 policière ou au policier de les faire taxer.
-5 La personne bénéficiaire de la prise en charge verse à l'Etat les indemnités ou les dépens qui lui ont été
-alloués. Au-delà de ceux-ci, aucune prise en charge n'est due. L'Etat procède par compensation sur le
-traitement, selon l'article 40 du règlement d’application de la loi générale relative au personnel de
-l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux, du 24 février 1999.
-L'Etat rembourse à la personne bénéficiaire les indemnités ou les dépens auxquels cette dernière a été
-condamnée.
+5 La personne bénéficiaire de la prise en charge cède à l'Etat les dépens, indemnités ou indemnités de
+procédure qui lui ont été alloués. Dans le cadre d’une procédure pénale, au-delà des indemnités octroyées
+selon les articles 429 et 433 du code de procédure pénale suisse, du 5 octobre 2007, aucune prise en charge
+n’est due. L'Etat procède par compensation sur le traitement, selon l'article 40 du règlement d’application de la
+loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements
+publics médicaux, du 24 février 1999. L'Etat rembourse à la personne bénéficiaire les dépens, indemnités ou
+indemnités de procédure auxquels cette dernière a été condamnée.(1)
 Art. 44
 Requête
 La policière ou le policier adresse sa requête de prise en charge au département, au moyen du formulaire de
@@ -544,6 +546,29 @@ Refus ou suppression de l'extension
 L'extension de la prise en charge est refusée ou supprimée par la conseillère ou le conseiller d’Etat chargé du
 département ou la personne déléguée par elle ou lui, lorsque les chances de succès ne sont pas favorables ou
 que la policière ou le policier ne respecte pas les obligations du présent chapitre.
+Art. 48A(1) Frais de procédure pénale et honoraires d’avocate ou avocat – Procédures entre une
+policière ou un policier et un autre membre du personnel de l’administration cantonale
+1 Les frais de procédure et honoraires d’avocate ou avocat d’une policière ou d’un policier, en raison d’une
+procédure pénale initiée par un autre membre du personnel de l’administration cantonale à son encontre pour
+des faits en relation avec son activité professionnelle, sont pris en charge par l’Etat, pour autant que la
+procédure aboutisse à une non-entrée en matière, à une ordonnance de classement (excepté en cas de
+prescription) ou à un acquittement définitifs de la policière ou du policier mis en cause et que cette dernière ou
+ce dernier ne soit pas condamné au paiement des frais de la procédure pénale.
+2 Lorsque l’Etat a également initié une procédure pénale contre la policière ou le policier visé à l’alinéa 1, les
+frais de procédure et honoraires d’avocate ou avocat ne sont pas pris en charge.
+3 La prise en charge s'élève au maximum à 25 000 francs par cas pour l’ensemble de la procédure,
+comprenant :
+Source SILGENEVE PUBLIC, 8
+
+rsGE F 1 05.07: Règlement général sur le personnel de la police (RGPPol)
+a) les frais de procédure;
+b) les honoraires d’avocate ou avocat, jusqu’à un tarif horaire de maximum 300 francs.
+4 La personne bénéficiaire de la prise en charge cède à l'Etat les indemnités qui lui ont été allouées. Au-delà
+des indemnités octroyées selon les articles 429 et 433 du code de procédure pénale suisse, du 5 octobre 2007,
+aucune prise en charge n’est due.
+5 Aucune avance n’est effectuée en cours de procédure.
+6 La policière ou le policier adresse sa requête de prise en charge au département au moyen du formulaire de
+demande ad hoc.
 
 Chapitre VI
 
@@ -561,9 +586,6 @@ b) les conditions salariales adaptées correspondent au traitement de la nouvell
 2, du règlement d’application de la loi concernant le traitement et les diverses prestations alloués aux
 membres du personnel de l’Etat, du pouvoir judiciaire et des établissements hospitaliers, du 17 octobre
 1979, est applicable pour déterminer le nouveau traitement.
-Source SILGENEVE PUBLIC, 8
-
-rsGE F 1 05.07: Règlement général sur le personnel de la police (RGPPol)
 
 Titre IV
 
@@ -606,7 +628,12 @@ Période probatoire
 1 Les agentes ou agents de sécurité publique sont engagés par la conseillère ou le conseiller d’Etat chargé du
 département pour une période probatoire de 2 ans, prolongeable d'une année au maximum. Durant cette période,
 elles ou ils doivent réussir leur formation et obtenir des évaluations correspondant au niveau d'exigence.
-2 Si la nomination en tant que fonctionnaire n’est pas demandée au terme de la période probatoire,
+Source SILGENEVE PUBLIC, 9
+
+rsGE F 1 05.07: Règlement général sur le personnel de la police (RGPPol)
+2 Si
+
+la nomination en tant que fonctionnaire n’est pas demandée au terme de la période probatoire,
 l’engagement prend fin d’office. L'article 31, alinéa 2, de la loi est applicable par analogie.
 Art. 55
 Autonomie
@@ -629,9 +656,6 @@ Evaluation de compétences spécifique
 compétences spécifique, décrite dans une directive de service.
 4 Une commission de sélection détermine les personnes qui intègrent l'effectif prévisionnel de relève en fonction
 des résultats de l’évaluation de compétences spécifique mentionnée à l’alinéa 3.
-Source SILGENEVE PUBLIC, 9
-
-rsGE F 1 05.07: Règlement général sur le personnel de la police (RGPPol)
 Art. 58
 Mobilité professionnelle
 1 Les agentes ou agents de sécurité publique peuvent bénéficier d’une mobilité professionnelle avec l’office
@@ -675,7 +699,12 @@ Section 1
 Généralités
 
 Art. 62
+
 Légitimation
+
+Source SILGENEVE PUBLIC, 10
+
+rsGE F 1 05.07: Règlement général sur le personnel de la police (RGPPol)
 Les agentes ou agents de sécurité publique armés disposent d'une carte de police sur laquelle elles ou ils sont
 identifiés ès qualité.
 Art. 63
@@ -701,11 +730,7 @@ Flagrant crime ou délit
 sécurité publique armés interceptent la personne prévenue et en informent la centrale d'engagement, qui leur
 indique si la personne prévenue doit être amenée au poste ou si une patrouille de policières ou policiers est
 disponible pour se rendre sur le lieu de l’interception.
-Source SILGENEVE PUBLIC, 10
-
-rsGE F 1 05.07: Règlement général sur le personnel de la police (RGPPol)
 2 Les agentes ou agents de sécurité publique armés prennent les premières mesures, afin de préserver et de
-
 sécuriser les lieux et de fixer la situation jusqu'à ce que la patrouille de policières ou policiers arrive.
 Art. 67
 Usage de l'arme à feu
@@ -744,6 +769,9 @@ Les agentes ou agents de sécurité publique armés sont habilités à effectuer
 a) dans le cadre de leurs missions de sécurité diplomatique, pour autant que la situation l'exige;
 b) en cas de flagrantes infractions graves mettant en danger la vie d'autrui; ou
 c) sur réquisition de la centrale d'engagement.
+Source SILGENEVE PUBLIC, 11
+
+rsGE F 1 05.07: Règlement général sur le personnel de la police (RGPPol)
 
 Section 3
 
@@ -773,9 +801,7 @@ Section 4
 
 Activités en matière d'armes, de sécurité privée, de pyrotechnie et
 d'explosifs
-Source SILGENEVE PUBLIC, 11
 
-rsGE F 1 05.07: Règlement général sur le personnel de la police (RGPPol)
 Art. 75
 Domaine d'activité
 1 Les agentes ou agents de sécurité publique armés traitent les dossiers en matière d'armes, de sécurité privée,
@@ -822,7 +848,12 @@ policières ou policiers et les policières ou policiers en formation perçoiven
 à la fonction dont le montant représente 15% du traitement mensuel de la classe 14, annuité 0, de l'échelle des
 traitements selon la loi concernant le traitement et les diverses prestations alloués aux membres du personnel
 de l’Etat, du pouvoir judiciaire et des établissements hospitaliers, du 21 décembre 1973.
-2 Jusqu’à l’entrée en vigueur de la nouvelle grille salariale mentionnée à l’article 67, alinéa 1, de la loi, les
+Source SILGENEVE PUBLIC, 12
+
+rsGE F 1 05.07: Règlement général sur le personnel de la police (RGPPol)
+2 Jusqu’à l’entrée en vigueur de la nouvelle grille salariale mentionnée à l’article 67, alinéa 1, de
+
+la loi, les
 agentes ou agents de sécurité publique armés perçoivent une indemnité pour risques inhérents à la fonction
 dont le montant représente le 15% du traitement mensuel de la classe 12, annuité 0, de l'échelle des traitements
 selon la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat, du
@@ -847,7 +878,10 @@ Intitulé
 
 F 1 05.07 R général sur le personnel de la
 police
-Modification : néant
+Modifications :
+1. n. : 41/3, 48A;
+n.t. : 41/1a, 41/2a, 43/5;
+a. : 42
 
 Date
 d'adoption
@@ -859,8 +893,8 @@ vigueur
 
 03.07.2024
 
-Source SILGENEVE PUBLIC, 12
+28.05.2025
 
-rsGE F 1 05.07: Règlement général sur le personnel de la police (RGPPol)
+04.06.2025
 
 Source SILGENEVE PUBLIC, 13
