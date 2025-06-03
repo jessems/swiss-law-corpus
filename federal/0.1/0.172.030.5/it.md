@@ -4,8 +4,8 @@ sr: "0.172.030.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2019/533"
 title: "Convenzione europea del 24 novembre 1977 sulla notificazione all'estero dei documenti in materia amministrativa"
 lang: "it"
-version: "2019-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/533/20191001/it/xml/fedlex-data-admin-ch-eli-cc-2019-533-20191001-it-xml-2.xml"
+version: "2025-06-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/533/20250604/it/xml/fedlex-data-admin-ch-eli-cc-2019-533-20250604-it-xml.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Strumento di ratifica depositato dalla Svizzera il 4 giugno 2019
 
 Entrata in vigore per la Svizzera il 1° ottobre 2019
 
-(Stato 1° ottobre 2019)
+(Stato 4 giugno 2025)
 
 *Preambolo*
 
@@ -216,7 +216,7 @@ Fatto a Strasburgo il 24 novembre 1977 in francese e inglese, i due testi facent
 
 (Seguono le firme)
 
-Campo d’applicazione il 29 agosto 2019
+Campo d’applicazione il 4 giugno 2025
 
 | Stati partecipanti | Ratifica |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -226,10 +226,11 @@ Campo d’applicazione il 29 agosto 2019
 | Francia | 21 dicembre | 1979 | 1° novembre | 1982 |
 | Germania<sup>*</sup> | 24 settembre | 1982 | 1° novembre | 1982 |
 | Italia<sup>*</sup> | 16 ottobre | 1984 | 1° febbraio | 1985 |
+| Liechtenstein* | 27 febbraio | 2025 | 1° giugno | 2025 |
 | Lussemburgo<sup>*</sup> | 8 dicembre | 1980 | 1° novembre | 1982 |
 | Spagna<sup>*</sup> | 16 luglio | 1987 | 1° novembre | 1987 |
 | Svizzera<sup>*</sup> | 4 giugno | 2019 | 1° ottobre | 2019 |
-| * Riserve e dichiarazioni (nel campo d’applicazione qui sopra le notifiche degli Stati Parte trasmesse attraverso le autorità centrali conformemente all'art. 2, non sono contrassegnate con *).<br>Le riserve e dichiarazione non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in inglese, può essere consultato sul sito Internet del Consiglio d’Europa: www.coe.int > Explorer > Bureau des Traités > Liste complète, oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna |  |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet del Consiglio d’Europa: http://conventions.coe.int oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
 
 Dichiarazioni
 
