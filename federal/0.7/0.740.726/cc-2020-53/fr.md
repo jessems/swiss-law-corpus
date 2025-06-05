@@ -4,8 +4,8 @@ sr: "0.740.726"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/53"
 title: "Décision n<sup>o</sup> 2/2019 du Comité des transports terrestres Communauté/Suisse du 13 décembre 2019 sur les mesures transitoires pour maintenir une circulation ferroviaire fluide entre la Suisse et l'Union européenne"
 lang: "fr"
-version: "2024-12-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/53/20241213/fr/xml/fedlex-data-admin-ch-eli-cc-2020-53-20241213-fr-xml-1.xml"
+version: "2025-06-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/53/20250606/fr/xml/fedlex-data-admin-ch-eli-cc-2020-53-20250606-fr-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Adoptée le 13 décembre 2019
 
 Entrée en vigueur pour la Suisse le 13 décembre 2019
 
-(État le 13 décembre 2024)
+(État le 6 juin 2025)
 
 Texte original
 
@@ -168,7 +168,7 @@ Annexe 1
 [^8]: Règlement d’exécution (UE) 2018/763 de la Commission du 9 avril 2018 établissant les modalités pratiques de la délivrance des certificats de sécurité uniques aux entreprises ferroviaires en application de la directive (UE) 2016/798 du Parlement européen et du Conseil, et abrogeant le règlement (CE) no 653/2007 de la Commission (JO L 129 du 25.5.2018, p. 49).
 [^9]: Règlement d’exécution (UE) 2018/545 de la Commission du 4 avril 2018 établissant les modalités pratiques du processus d’autorisation des véhicules ferroviaires et d’autorisation par type de véhicule ferroviaire conformément à la directive (UE) 2016/797 du Parlement européen et du Conseil (JO L 90 du 6.4.2018, p. 66).
 [^10]: Nouvelle teneur selon l’art. 2 de la D no 2/2020 du Comité sur les mesures transitoires pour maintenir une circulation ferroviaire fluide entre la Suisse et l’Union européenne du 11 déc. 2020, en vigueur pour la Suisse depuis le 11 déc. 2020 (RO 2021 14).
-[^11]: Nouvelle teneur selon l’art. 4 par. 1 de la D no 1/2024 du Comité des transports terrestres Communauté/Suisse du 13 déc. 2024, en vigueur pour la Suisse depuis le 13 déc. 2024 (RO 2025 36).
+[^11]: Nouvelle teneur selon l’art. 4 par. 1 de la D no 1/2024 du Comité des transports terrestres Communauté/Suisse du 13 déc. 2024, en vigueur pour la Suisse depuis le 13 déc. 2024 (RO 2025 36). Erratum du 6 juin 2025, ne concerne que le texte allemand (RO 2025 366).
 [^12]: [RO 2014 225]
 [^13]: Introduit par la D du Comité des transports terrestres Communauté/Suisse du 19 juin 2020, en vigueur pour la Suisse depuis le 19 juin 2020 (RO 2020 2899).
 [^14]: Nouvelle teneur selon l’art. 4 par. 2 de la D no 1/2024 du Comité des transports terrestres Communauté/Suisse du 13 déc. 2024, en vigueur pour la Suisse depuis le 13 déc. 2024 (RO 2025 36).

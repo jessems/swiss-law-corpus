@@ -4,8 +4,8 @@ sr: "0.740.726"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/53"
 title: "Decisione n. 2/2019 del Comitato dei trasporti terrestri Comunità/Svizzera del 13 dicembre 2019 relativa alle misure transitorie per la salvaguardia della fluidità del traffico ferroviario tra la Svizzera e l'Unione europea"
 lang: "it"
-version: "2024-12-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/53/20241213/it/xml/fedlex-data-admin-ch-eli-cc-2020-53-20241213-it-xml-1.xml"
+version: "2025-06-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/53/20250606/it/xml/fedlex-data-admin-ch-eli-cc-2020-53-20250606-it-xml.xml"
 format: "akn"
 ---
 
@@ -17,7 +17,7 @@ Decisione n. 2/2019<br>del Comitato dei trasporti terrestri Comunità/Svizzera <
 
 Adottata il 13 dicembre 2019<br>Entrata in vigore per la Svizzera il 13 dicembre 2019
 
-(Stato 13 dicembre 2024)
+(Stato 6 giugno 2025)
 
 Testo originale
 
@@ -166,8 +166,8 @@ Allegato 1
 [^8]: Regolamento di esecuzione (UE) 2018/763 della Commissione, del 9 aprile 2018, che stabilisce le modalità pratiche per il rilascio dei certificati di sicurezza unici alle imprese ferroviarie a norma della direttiva (UE) 2016/798 del Parlamento europeo e del Consiglio e che abroga il regolamento (CE) n. 653/2007 della Commissione (GU L 129 del 25.5.2018, pag. 49).
 [^9]: Regolamento di esecuzione (UE) 2018/545 della Commissione, del 4 aprile 2018, che stabilisce modalità pratiche per la procedura di autorizzazione dei veicoli ferroviari e la procedura di autorizzazione dei tipi di veicoli ferroviari a norma della direttiva (UE) 2016/797 del Parlamento europeo e del Consiglio (GU L 90 del 6.4.2018, pag. 66).
 [^10]: Nuovo testo giusta l’art. 2 par. 1 della Dec. n. 2/2020 del Comitato dei trasporti terrestri Comunità/Svizzera dell’11 dic. 2020 relativa alle misure transitorie per la salvaguardia della fluidità del traffico ferroviario tra la Svizzera e l’Unione europea, in vigore per la Svizzera dall’11 dic. 2020 (RU 2021 14).
-[^11]: Nuovo testo giusta l’art. 4 della Dec. n. 1/2024 del Comitato dei trasporti terrestri Comunità/Svizzera del 13 dic. 2024, in vigore per la Svizzera dal 13 dic. 2024 (RU 2024 36).
+[^11]: Nuovo testo giusta l’art. 4 della Dec. n. 1/2024 del Comitato dei trasporti terrestri Comunità/Svizzera del 13 dic. 2024, in vigore per la Svizzera dal 13 dic. 2024 (RU 2024 36). La correzione del 6 giu. 2025 concerne soltanto il testo tedesco (RU 2025 366).
 [^12]: [RU 2014 225]
 [^13]: Introdotto dall’art. 1 della Dec. del Comitato dei trasporti terrestri Comunità/Svizzera del 19 giu. 2020, in vigore per la Svizzera dal 19 giu. 2020 (RU 2020 2899).
 [^14]: Nuovo testo giusta l’art. 4 par 2 della Dec. n. 1/2024 del Comitato dei trasporti terrestri Comunità/Svizzera del 13 dic. 2024, in vigore per la Svizzera dal 13 dic. 2024 (RU 2024 36).
-[^15]: Il contenuto dell’all. è stato introdotto nella RS 0.740.72 e può essere consultato anche alla RU 2020 287.
+[^15]: Il contenuto dell’all. è stato introdotto nella RS 0.740.72 e può essere consultato alla RU 2020 287.
