@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/316"
 title: "Ordinanza del 25 aprile 2018 sugli aiuti finanziari per la custodia di bambini complementare alla famiglia (OACust)"
 short: "OACust"
 lang: "it"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/316/20250101/it/xml/fedlex-data-admin-ch-eli-cc-2018-316-20250101-it-xml.xml"
+version: "2025-06-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/316/20250606/it/xml/fedlex-data-admin-ch-eli-cc-2018-316-20250606-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sugli aiuti finanziari per la custodia di bambini complementare all
 
 (OACust)
 
-del 25 aprile 2018 (Stato 1° gennaio 2025)
+del 25 aprile 2018 (Stato 6 giugno 2025)
 
 Il Consiglio federale svizzero,
 
@@ -186,7 +186,7 @@ L’UFAS sottopone per parere la domanda di aiuti finanziari all’autorità com
 - b. se, dal punto di vista del Cantone, il progetto risponde a un bisogno;
 - c. se, dal punto di vista del Cantone, il progetto adempie i requisiti di qualità;
 - d. se è probabile il rilascio di un’autorizzazione eventualmente necessaria in virtù dell’ordinanza del 19 ottobre 1977[^8] sull’affiliazione;
-- e. come il Cantone valuta il piano di finanziamento per quanto riguarda l’esistenza a lungo termine della struttura di cui all’articolo 4 o 7.
+- e.[^9] come il Cantone valuta il piano di finanziamento per quanto riguarda l’esistenza a lungo termine della struttura di cui all’articolo 5 o 8.
 
 <sup>2</sup> L’UFAS mette a disposizione del Cantone appositi moduli ai fini del parere.
 
@@ -207,7 +207,7 @@ L’UFAS fissa l’importo degli aiuti finanziari:
 
 <sup>3</sup> I documenti corrispondenti devono essere presentati all’UFAS entro tre mesi dalla scadenza dell’anno per il quale sono concessi aiuti finanziari (anno di contribuzione) o dalla conclusione del progetto. Se vi sono motivi sufficienti, prima della sua scadenza il termine può essere prorogato, su domanda scritta, di un mese al massimo. Se il termine ordinario o prorogato non è rispettato senza un motivo plausibile, gli aiuti finanziari sono ridotti di un quinto in caso di ritardo fino a un mese e di un altro quinto per ogni ulteriore mese di ritardo.
 
-<sup>4</sup> Su domanda scritta, l’UFAS può accordare anticipi. Gli anticipi possono essere versati alle strutture di custodia collettiva diurna e alle strutture di custodia parascolastiche solo dopo che i richiedenti hanno presentato all’UFAS una copia dell’autorizzazione eventualmente necessaria in virtù dell’ordinanza del 19 ottobre 1977[^9] sull’affiliazione e hanno comunicato per scritto l’inizio dell’attività o l’aumento dell’offerta.
+<sup>4</sup> Su domanda scritta, l’UFAS può accordare anticipi. Gli anticipi possono essere versati alle strutture di custodia collettiva diurna e alle strutture di custodia parascolastiche solo dopo che i richiedenti hanno presentato all’UFAS una copia dell’autorizzazione eventualmente necessaria in virtù dell’ordinanza del 19 ottobre 1977[^10] sull’affiliazione e hanno comunicato per scritto l’inizio dell’attività o l’aumento dell’offerta.
 
 <sup>5</sup> I beneficiari degli aiuti finanziari sono tenuti a informare tempestivamente l’UFAS sulle modifiche importanti.
 
@@ -364,14 +364,14 @@ Possono beneficiare degli aiuti finanziari i progetti di cui al capoverso 1, che
 Nel quadro dell’offerta di servizi per la custodia di bambini in età prescolastica sono considerati:
 
 - a. orari di apertura usuali: almeno undici ore al giorno tra le ore 6 e le 19, per almeno cinque giorni alla settimana e almeno 48 settimane all’anno;
-- b.[^10] orari di apertura ampliati in misura significativa: almeno dieci ore supplementari alla settimana o almeno due settimane supplementari all’anno, oltre agli orari di apertura di cui alla lettera a o agli orari di apertura precedenti l’ampliamento, se questi erano più lunghi degli orari di apertura di cui alla lettera a.
+- b.[^11] orari di apertura ampliati in misura significativa: almeno dieci ore supplementari alla settimana o almeno due settimane supplementari all’anno, oltre agli orari di apertura di cui alla lettera a o agli orari di apertura precedenti l’ampliamento, se questi erano più lunghi degli orari di apertura di cui alla lettera a.
 
 <sup>3</sup>
 
 Nel quadro dell’offerta di servizi per la custodia parascolastica sono considerati:
 
 - a. orari di apertura usuali: i periodi senza lezioni compresi tra le ore 7 e le 18, per cinque giorni alla settimana durante tutte le settimane scolastiche;
-- b.[^11] orari di apertura ampliati in misura significativa: almeno dieci ore supplementari alla settimana o almeno otto settimane supplementari all’anno durante le vacanze scolastiche, oltre agli orari di apertura di cui alla lettera a o agli orari di apertura precedenti l’ampliamento, se questi erano più lunghi degli orari di apertura di cui alla lettera a.
+- b.[^12] orari di apertura ampliati in misura significativa: almeno dieci ore supplementari alla settimana o almeno otto settimane supplementari all’anno durante le vacanze scolastiche, oltre agli orari di apertura di cui alla lettera a o agli orari di apertura precedenti l’ampliamento, se questi erano più lunghi degli orari di apertura di cui alla lettera a.
 
 ###### Art. 30 Costi del progetto computabili e calcolo degli aiuti finanziari
 
@@ -477,11 +477,11 @@ L’UFAS provvede alla valutazione degli effetti degli aiuti finanziari.
 
 ###### Art. 39
 
-L’ordinanza del 9 dicembre 2002[^12] sugli aiuti finanziari per la custodia di bambini complementare alla famiglia è abrogata.
+L’ordinanza del 9 dicembre 2002[^13] sugli aiuti finanziari per la custodia di bambini complementare alla famiglia è abrogata.
 
 ## Sezione 2: Disposizioni transitorie
 
-###### Art. 40[^13] Aiuti finanziari di cui ai capitoli 2 e 3
+###### Art. 40[^14] Aiuti finanziari di cui ai capitoli 2 e 3
 
 <sup>1</sup>
 
@@ -497,7 +497,7 @@ Fino al 30 dicembre 2026 possono essere presentate:
 - a. domande di aiuti finanziari per strutture (cap. 2) che iniziano l’attività, aumentano l’offerta in modo significativo o avviano l’esecuzione di un provvedimento al più tardi il 31 dicembre 2026;
 - b. domande di aiuti finanziari per progetti a carattere innovativo (cap. 3) che iniziano al più tardi il 31 dicembre 2026.
 
-###### Art. 41[^14] Aiuti finanziari di cui ai capitoli 4 e 5
+###### Art. 41[^15] Aiuti finanziari di cui ai capitoli 4 e 5
 
 <sup>1</sup>
 
@@ -515,7 +515,7 @@ Fino al 30 dicembre 2026 possono essere presentate:
 
 ## Sezione 3: Entrata in vigore e durata di validità
 
-###### Art. 42[^15]
+###### Art. 42[^16]
 
 <sup>1</sup> La presente ordinanza entra in vigore il 1° luglio 2018 e, fatti salvi i capoversi 2 e 3, ha effetto sino al 30 giugno 2023.
 
@@ -523,9 +523,9 @@ Fino al 30 dicembre 2026 possono essere presentate:
 
 <sup>3</sup> La durata di validità di cui al capoverso 2 è prorogata fino al 31 gennaio 2023.
 
-<sup>4</sup> La durata di validità della presente ordinanza è prorogata sino al 31 dicembre 2024.[^16]
+<sup>4</sup> La durata di validità della presente ordinanza è prorogata sino al 31 dicembre 2024.[^17]
 
-<sup>5</sup> La durata di validità della presente ordinanza è prorogata fino al 31 dicembre 2026.[^17]
+<sup>5</sup> La durata di validità della presente ordinanza è prorogata fino al 31 dicembre 2026.[^18]
 
 Allegato 1
 
@@ -606,12 +606,13 @@ Legenda:
 [^6]: Per. introdotto dalla cifra I dell’O del 7 dic. 2018, in vigore dal 1° feb. 2019 (RU 2019 339).
 [^7]: Nuovo testo giusta la cifra I dell’O del 7 dic. 2018, in vigore dal 1° feb. 2019 (RU 2019 339).
 [^8]: RS 211.222.338
-[^9]: RS 211.222.338
-[^10]: Nuovo testo giusta la cifra I dell’O del 7 dic. 2018, in vigore dal 1° feb. 2019 (RU 2019 339).
+[^9]: Correzione del 6 giu. 2025 (RU 2025 363).
+[^10]: RS 211.222.338
 [^11]: Nuovo testo giusta la cifra I dell’O del 7 dic. 2018, in vigore dal 1° feb. 2019 (RU 2019 339).
-[^12]: [RU 2003 258, 2011 189, 2015 25]
-[^13]: Nuovo testo giusta la cifra I dell’O del 29 gen. 2025, in vigore dal 1° gen. 2025 (RU 2025 101).
+[^12]: Nuovo testo giusta la cifra I dell’O del 7 dic. 2018, in vigore dal 1° feb. 2019 (RU 2019 339).
+[^13]: [RU 2003 258, 2011 189, 2015 25]
 [^14]: Nuovo testo giusta la cifra I dell’O del 29 gen. 2025, in vigore dal 1° gen. 2025 (RU 2025 101).
-[^15]: Nuovo testo giusta la cifra I dell’O del 7 dic. 2018, in vigore dal 1° feb. 2019 (RU 2019 339).
-[^16]: Introdotto dalla cifra I dell’O del 16 dic. 2022, in vigore dal 1° feb. 2023 (RU 2022 868).
-[^17]: Introdotto dalla cifra I dell’O del 29 gen. 2025, in vigore dal 1° gen. 2025 (RU 2025 101).
+[^15]: Nuovo testo giusta la cifra I dell’O del 29 gen. 2025, in vigore dal 1° gen. 2025 (RU 2025 101).
+[^16]: Nuovo testo giusta la cifra I dell’O del 7 dic. 2018, in vigore dal 1° feb. 2019 (RU 2019 339).
+[^17]: Introdotto dalla cifra I dell’O del 16 dic. 2022, in vigore dal 1° feb. 2023 (RU 2022 868).
+[^18]: Introdotto dalla cifra I dell’O del 29 gen. 2025, in vigore dal 1° gen. 2025 (RU 2025 101).
