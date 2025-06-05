@@ -4,8 +4,8 @@ sr: "0.740.726"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/53"
 title: "Beschluss Nr. 2/2019 vom 13. Dezember 2019 des Gemischten Landverkehrsausschusses Gemeinschaft/Schweiz zu den Übergangsmassnahmen zur Aufrechterhaltung eines reibungslosen Eisenbahnverkehrs zwischen der Schweiz und der Europäischen Union"
 lang: "de"
-version: "2024-12-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/53/20241213/de/xml/fedlex-data-admin-ch-eli-cc-2020-53-20241213-de-xml-1.xml"
+version: "2025-06-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/53/20250606/de/xml/fedlex-data-admin-ch-eli-cc-2020-53-20250606-de-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Angenommen am 13. Dezember 2019
 
 In Kraft getreten für die Schweiz am 13. Dezember 2019
 
-(Stand am 13. Dezember 2024)
+(Stand am 6. Juni 2025)
 
 Originaltext
 
@@ -168,7 +168,7 @@ Anhang 1
 [^8]: Durchführungsverordnung (EU) 2018/763 der Kommission vom 9. April 2018 über die praktischen Festlegungen für die Erteilung von einheitlichen Sicherheits-bescheinigungen an Eisenbahnunternehmen gemäss der Richtlinie (EU) 2016/798 des Europäischen Parlaments und des Rates und zur Aufhebung der Verordnung (EG) Nr. 653/2007 der Kommission, ABl. L 129 vom 25.5.2018, S. 49.
 [^9]: Durchführungsverordnung (EU) 2018/545 der Kommission vom 4. April 2018 über die praktischen Modalitäten für die Genehmigung für das Inverkehrbringen von Schienenfahrzeugen und die Genehmigung von Schienenfahrzeugtypen gemäss der Richtlinie (EU) 2016/797 des Europäischen Parlaments und des Rates, ABl. L 90 vom 6.4.2018, S. 66.
 [^10]: Fassung gemäss Art. 2 des Beschlusses 2/2020 des Gemischten Landverkehrsausschusses Gemeinschaft/Schweiz vom 11. Dez. 2020, in Kraft für die Schweiz seit 11. Dez. 2020 (AS 2021 14).
-[^11]: Fassung gemäss Art. 4 Ziff. 1 des Beschlusses 1/2024 des Gemischten Landverkehrsausschusses Gemeinschaft/Schweiz vom 13. Dez. 2024, in Kraft für die Schweiz seit 13. Dez. 2024 (AS 2025 36).
+[^11]: Fassung gemäss Art. 4 Ziff. 1 des Beschlusses 1/2024 des Gemischten Landverkehrsausschusses Gemeinschaft/Schweiz vom 13. Dez. 2024, in Kraft für die Schweiz seit 13. Dez. 2024 (AS 2025 36). Berichtigung vom 6. Juni 2025 (AS 2025 366).
 [^12]: [AS 2014 225]
 [^13]: Eingefügt durch Beschluss des Gemischten Landverkehrsausschusses Gemeinschaft/Schweiz vom 19. Juni 2020, in Kraft für die Schweiz seit 19. Juni 2020 (AS 2020 2899).
 [^14]: Fassung gemäss Art. 4 Ziff. 2 des Beschlusses 1/2024 des Gemischten Landverkehrsausschusses Gemeinschaft/Schweiz vom 13. Dez. 2024, in Kraft für die Schweiz seit 13. Dez. 2024 (AS 2025 36).
