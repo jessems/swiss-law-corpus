@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "440.110"
 title: "Statut der Universität Basel"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/440.110/versions/5838/show_as_json"
+version: "2025-06-09"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/440.110/versions/6595/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4034"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Statut der Universität Basel
 
 (Universitätsstatut)
 
-Vom 3. Mai 2012 (Stand 1. Januar 2023)
+Vom 3. Mai 2012 (Stand 9. Juni 2025)
 
 Der Universitätsrat der Universität Basel,
 
@@ -164,6 +164,8 @@ beschliesst:
 
 <sup>3</sup> Der Universitätsrat entscheidet über die Wahl der Vorsorgeinstitution für die berufliche Vorsorge des Personals der Universität im Einverständnis mit dem Universitätspersonal oder der allfälligen Arbeitnehmervertretung.
 
+<sup>4</sup> Der Universitätsrat entscheidet als kollegiales Organ. Vorbehältlich anderslautender Bestimmungen des Staatsvertrags[^2] sind seine Sitzungen nicht öffentlich. \*
+
 ###### § 10 Rektorat
 
 <sup>1</sup> Das Rektorat setzt sich zusammen aus der Rektorin bzw. dem Rektor, den zwei oder drei Vizerektorinnen bzw. Vizerektoren sowie der Direktorin bzw. dem Direktor Finanzen sowie der Direktorin bzw. dem Direktor Infrastruktur und Betrieb. \*
@@ -175,6 +177,8 @@ beschliesst:
 <sup>4</sup> Rektoratsmitglieder werden mit besonderen Anstellungsverträgen angestellt. In Einzelfällen sind Ausnahmen möglich. Bei der Wahl von internen Kandidatinnen und Kandidaten werden zusammen mit den Departementen und Fakultäten adäquate Lösungen für die Stellvertretung gesucht.
 
 <sup>5</sup> Die Generalsekretärin bzw. der Generalsekretär der Universität koordiniert die Geschäfte des Rektorats und nimmt mit beratender Stimme an den Sitzungen des Rektorats teil.
+
+<sup>6</sup> Das Rektorat entscheidet als kollegiales Organ. Vorbehältlich anderslautender Bestimmungen des Staatsvertrags[^3] sind seine Sitzungen nicht öffentlich. \*
 
 ###### § 11 Aufgaben des Rektorats
 
@@ -288,7 +292,7 @@ beschliesst:
 - a) verleiht akademische Grade;
 - b) stellt der Regenz Antrag auf Erteilung und Entzug der Venia docendi und auf Verleihung des Titels Professorin bzw. Professor aufgrund spezifischer Qualifikationsverfahren;
 - c) erteilt Lehraufträge;
-- d) erlässt Studienordnungen, die vom Universitätsrat genehmigt werden;[^2]
+- d) erlässt Studienordnungen, die vom Universitätsrat genehmigt werden;[^4]
 - e) wird angehört bei der Schaffung und Aufhebung von Studienangeboten sowie von strukturellen Professuren in ihrem Bereich;
 - f) erarbeitet unter Beizug ihrer Gliederungseinheiten einen fakultären Entwicklungs- und Strukturplan. Sie formuliert zuhanden des Rektorates den Ausschreibungstext für die Berufung auf eine Professur aufgrund der vom Universitätsrat bewilligten Stellenfreigabe;
 - g) evaluiert die Bewerbungen und erstellt unter Berücksichtigung der Vorgaben des Rektorats bezüglich der akademischen Ausrichtung und des finanziellen Rahmens eine Liste ausgewählter Bewerberinnen und Bewerber zuhanden des Rektorats;
@@ -393,7 +397,7 @@ beschliesst:
 
 <sup>1</sup> Die Verfahren zur Berufung von Professorinnen und Professoren werden von der Fakultät in Absprache mit dem Rektorat und auf der Basis von Freigabebeschlüsse des Universitätsrates aus der Behandlung der Entwicklungs- und Strukturplänen ausgelöst. Verantwortlich für die Durchführung der Berufungsverfahren sind die Fakultäten. Die Wahl der Inhaberinnen bzw. Inhaber von strukturellen Professuren erfolgt durch den Universitätsrat.
 
-<sup>2</sup> Der Ablauf des Berufungsverfahrens ist in einer Ordnung[^3] geregelt, die vom Universitätsrat erlassen wird.
+<sup>2</sup> Der Ablauf des Berufungsverfahrens ist in einer Ordnung[^5] geregelt, die vom Universitätsrat erlassen wird.
 
 <sup>3</sup> Für die klinischen Professuren in der Medizinischen Fakultät werden Berufungsabläufe mit den anstellenden Spitälern koordiniert.
 
@@ -498,6 +502,8 @@ KB 20.06.2012
 | 19.12.2022 | 01.01.2023 | § 9 Abs. 2, lit. m<sup>ter</sup>) | eingefügt | KB 18.02.2023 |
 | 19.12.2022 | 01.01.2023 | § 11 Abs. 1, lit. f) | geändert | KB 18.02.2023 |
 | 19.12.2022 | 01.01.2023 | § 11 Abs. 1, lit. g<sup>bis</sup>) | eingefügt | KB 18.02.2023 |
+| 26.05.2025 | 09.06.2025 | § 9 Abs. 4 | eingefügt | KB 04.06.2025 |
+| 26.05.2025 | 09.06.2025 | § 10 Abs. 6 | eingefügt | KB 04.06.2025 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -513,7 +519,9 @@ KB 20.06.2012
 | § 9 Abs. 2, lit. m) | 19.12.2022 | 01.01.2023 | aufgehoben | KB 18.02.2023 |
 | § 9 Abs. 2, lit. m<sup>bis</sup>) | 19.12.2022 | 01.01.2023 | eingefügt | KB 18.02.2023 |
 | § 9 Abs. 2, lit. m<sup>ter</sup>) | 19.12.2022 | 01.01.2023 | eingefügt | KB 18.02.2023 |
+| § 9 Abs. 4 | 26.05.2025 | 09.06.2025 | eingefügt | KB 04.06.2025 |
 | § 10 Abs. 1 | 17.12.2020 | 01.08.2021 | geändert | KB 05.06.2021 |
+| § 10 Abs. 6 | 26.05.2025 | 09.06.2025 | eingefügt | KB 04.06.2025 |
 | § 11 Abs. 1, lit. f) | 19.12.2022 | 01.01.2023 | geändert | KB 18.02.2023 |
 | § 11 Abs. 1, lit. g<sup>bis</sup>) | 19.12.2022 | 01.01.2023 | eingefügt | KB 18.02.2023 |
 | § 11 Abs. 1, lit. p) | 17.12.2020 | 01.08.2021 | geändert | KB 05.06.2021 |
@@ -546,5 +554,7 @@ KB 20.06.2012
 | § 27 Abs. 2, lit. b), bb) | 25.04.2013 | 16.05.2013 | geändert | - |
 
 [^1]: SG 442.400.
-[^2]: § 16 lit. d: Sämtliche Studien- und Prüfungsordnungen können beim Rechtsdienst der Universität Basel oder unter www.unibas.ch eingesehen werden.
-[^3]: § 25 Abs. 2: Berufungsordnung der Universität Basel vom 25. 4. 2013, einzusehen unter http://www.unibs.ch, "Dokumente", "Rechtserlasse".
+[^2]: SG 442.400
+[^3]: SG 442.400
+[^4]: § 16 lit. d: Sämtliche Studien- und Prüfungsordnungen können beim Rechtsdienst der Universität Basel oder unter www.unibas.ch eingesehen werden.
+[^5]: § 25 Abs. 2: Berufungsordnung der Universität Basel vom 25. 4. 2013, einzusehen unter http://www.unibs.ch, "Dokumente", "Rechtserlasse".
