@@ -4,8 +4,8 @@ sr: "0.440.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/2402_2402_2402"
 title: "Übereinkommen vom 3. Oktober 1985 zum Schutz des baugeschichtlichen Erbes in Europa"
 lang: "de"
-version: "2013-02-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2402_2402_2402/20130208/de/xml/fedlex-data-admin-ch-eli-cc-1996-2402_2402_2402-20130208-de-xml-2.xml"
+version: "2025-06-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2402_2402_2402/20250611/de/xml/fedlex-data-admin-ch-eli-cc-1996-2402_2402_2402-20250611-de-xml.xml"
 format: "akn"
 ---
 
@@ -13,13 +13,13 @@ format: "akn"
 
 AS **1996** 2402; BB1 **1995** III 445
 
-Übersetzung*[^1]*
+Übersetzung
 
 Übereinkommen <br>zum Schutz des baugeschichtlichen Erbes <br>in Europa
 
-Abgeschlossen in Granada am 3. Oktober 1985 <br>Von der Bundesversammlung genehmigt am 6. Dezember 1995[^2] <br>Schweizerische Ratifikationsurkunde hinterlegt am 27. März 1996 <br>In Kraft getreten für die Schweiz am 1. Juli 1996
+Abgeschlossen in Granada am 3. Oktober 1985 <br>Von der Bundesversammlung genehmigt am 6. Dezember 1995[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 27. März 1996 <br>In Kraft getreten für die Schweiz am 1. Juli 1996
 
-(Stand am 8. Februar 2013)
+(Stand am 11. Juni 2025)
 
 Die unterzeichnenden Mitgliedstaaten des Europarates,
 
@@ -27,7 +27,7 @@ In der Erwägung, dass es das Ziel des Europarates ist, eine engere Verbindung z
 
 In der Erkenntnis, dass das baugeschichtliche Erbe einen unersetzlichen Ausdruck des Reichtums und der Vielfalt des europäischen Kulturerbes darstellt, ein unschätzbares Zeugnis unserer Vergangenheit in sich birgt und ein gemeinsames Vermächtnis aller Europäer ist;
 
-Im Hinblick auf das Europäische Kulturabkommen, das am 19. Dezember 1954[^3] in Paris unterzeichnet wurde, insbesondere mit Bezug auf den Artikel 1;
+Im Hinblick auf das Europäische Kulturabkommen, das am 19. Dezember 1954[^2] in Paris unterzeichnet wurde, insbesondere mit Bezug auf den Artikel 1;
 
 Im Hinblick auf die Europäische Charta über das baugeschichtliche Erbe, die am 26. September 1975 vom Ministerkomitee des Europarates genehmigt wurde, und auf die Resolution (76) 28, die am 14. April 1976 angenommen wurde und die Anpassung der nationalen Gesetze und Bestimmungen an die Erfordernisse eines integrierten Schutzes des baugeschichtlichen Erbes betrifft;
 
@@ -186,7 +186,7 @@ Die Vertragsparteien verpflichten sich, im Rahmen ihrer einschlägigen nationale
 
 ###### Art. 20
 
-Im Sinne dieses Übereinkommens soll ein durch das Ministerkomitee des Europarates nach Artikel 17 des Statuts des Europarates[^4] eingesetzter Expertenausschuss seine Anwendung überwachen und insbesondere:
+Im Sinne dieses Übereinkommens soll ein durch das Ministerkomitee des Europarates nach Artikel 17 des Statuts des Europarates[^3] eingesetzter Expertenausschuss seine Anwendung überwachen und insbesondere:
 
 <sup>1.</sup> regelmässig dem Ministerkomitee des Europarates Bericht erstatten über die Politik der Erhaltung des baugeschichtlichen Erbes in den Staaten, die diesem Übereinkommen beigetreten sind, über den Vollzug der in dem Übereinkommen niedergelegten Grundsätze und über seine eigene Tätigkeit,
 
@@ -198,8 +198,8 @@ Im Sinne dieses Übereinkommens soll ein durch das Ministerkomitee des Europarat
 
 Die Bestimmungen dieses Übereinkommens sollen nicht die Anwendung spezieller und allenfalls günstigerer Bestimmungen betreffend den Schutz der in Artikel 1 beschriebenen Kulturgüter behindern, wie sie enthalten sind
 
-- – im Übereinkommen zum Schutze des Kultur‑ und Naturgutes der Welt vom 23. November 1972[^5];
-- – im Europäischen Übereinkommen über den Schutz des archäologischen Kulturgutes vom 6. Mai 1969[^6].
+- – im Übereinkommen zum Schutze des Kultur‑ und Naturgutes der Welt vom 23. November 1972[^4];
+- – im Europäischen Übereinkommen über den Schutz des archäologischen Kulturgutes vom 6. Mai 1969[^5].
 
 # Schlussbestimmungen
 
@@ -215,7 +215,7 @@ Das Übereinkommen ist zu ratifizieren, anzunehmen oder zu genehmigen. Die Urkun
 
 ###### Art. 23
 
-1. Nach dem Inkrafttreten dieses Übereinkommens kann das Ministerkomitee des Europarates durch Mehrheitsbeschluss gemäss Artikel 20d des Statuts des Europarates[^7] Sowie in Übereinstimmung mit den im Komitee vertretenen Unterzeichnerstaaten jeden Nichtmitgliedstaat des Europarates sowie die Europäische Wirtschaftsgemeinschaft einladen, diesem Übereinkommen beizutreten.
+1. Nach dem Inkrafttreten dieses Übereinkommens kann das Ministerkomitee des Europarates durch Mehrheitsbeschluss gemäss Artikel 20d des Statuts des Europarates[^6] Sowie in Übereinstimmung mit den im Komitee vertretenen Unterzeichnerstaaten jeden Nichtmitgliedstaat des Europarates sowie die Europäische Wirtschaftsgemeinschaft einladen, diesem Übereinkommen beizutreten.
 
 2. Für jeden Staat, der dem Übereinkommen beitritt, wie auch für die Europäische Gemeinschaft soll das Übereinkommen am ersten Tag des Monats in Kraft treten, der dem Ablauf einer Zeitspanne von drei Monaten nach Hinterlegung der Beitrittsurkunde beim Generalsekretär des Europarates folgt.
 
@@ -256,7 +256,7 @@ Geschehen zu Granada am 3. Oktober 1985 in englischer und französischer Sprache
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 8. Februar 2013
+Geltungsbereich am 11. Juni 2025
 
 | Vertragsstaaten | Ratifikation <br>Beitritt (B) <br>Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -279,12 +279,13 @@ Geltungsbereich am 8. Februar 2013
 | Lettland | 29. Juli | 2003 | 1. November | 2003 |
 | Liechtenstein | 11. Mai | 1988 | 1. September | 1988 |
 | Litauen | 7. Dezember | 1999 | 1. April | 2000 |
+| Luxemburg | 14. Juni | 2016 | 1. Oktober | 2016 |
 | Malta | 20. Juni | 1990 | 1. Oktober | 1990 |
-| Mazedonien | 30. März | 1994 B | 1. Juli | 1994 |
 | Moldau | 21. Dezember | 2001 | 1. April | 2002 |
 | Montenegro | 6. Juni | 2006 N | 6. Juni | 2006 |
 | Niederlande<sup>b</sup> | 15. Februar | 1994 | 1. Juni | 1994 |
-| Karibische Gebiete (Bonaire, Sint Eustatius und Saba)* | 10. Oktober | 2010 | 10. Oktober | 2010 |
+| Karibische Gebiete (Bonaire, <br> Sint Eustatius und Saba)* | 10. Oktober | 2010 | 10. Oktober | 2010 |
+| Nordmazedonien | 30. März | 1994 B | 1. Juli | 1994 |
 | Norwegen | 6. September | 1996 | 1. Januar | 1997 |
 | Polen | 22. November | 2011 | 1. März | 2012 |
 | Portugal | 27. März | 1991 | 1. Juli | 1991 |
@@ -306,15 +307,14 @@ Geltungsbereich am 8. Februar 2013
 | Insel Man | 13. November | 1987 | 1. März | 1988 |
 | Jersey | 13. November | 1987 | 1. März | 1988 |
 | Zypern | 6. Januar | 1989 | 1. Mai | 1989 |
-| * | Vorbehalte und Erklärungen. |  |  |  |
-|  | Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite des Europarates: http://conventions.coe.int eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |
-| <sup>a</sup> | Das Übereinkommen gilt nicht für die Färöer-Inseln und Grönland. |  |  |  |
-| <sup>b</sup> | Das Übereinkommen gilt für das Königreich in Europa. |  |  |  |
+| * Vorbehalte und Erklärungen. |  |  |  |  |
+| Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite des Europarates: www.coe.int > Deutsch > Mehr > Vertragsbüro > Gesamtverzeichnis eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
+| <sup>a</sup> Das Übereinkommen gilt nicht für die Färöer-Inseln und Grönland. |  |  |  |  |
+| <sup>b</sup> Das Übereinkommen gilt für das Königreich in Europa. |  |  |  |  |
 
-[^1]: Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
-[^2]: AS 1996 2401
-[^3]: SR 0.440.1
-[^4]: SR 0.192.030
-[^5]: SR 0.451.41
-[^6]: AS 1970 1227, 1996 2785
-[^7]: SR 0.192.030
+[^1]: AS 1996 2401
+[^2]: SR 0.440.1
+[^3]: SR 0.192.030
+[^4]: SR 0.451.41
+[^5]: AS 1970 1227; 1996 2785
+[^6]: SR 0.192.030

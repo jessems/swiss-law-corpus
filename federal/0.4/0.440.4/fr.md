@@ -4,8 +4,8 @@ sr: "0.440.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/2402_2402_2402"
 title: "Convention du 3 octobre 1985 pour la sauvegarde du patrimoine architectural de l'Europe"
 lang: "fr"
-version: "2013-02-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2402_2402_2402/20130208/fr/xml/fedlex-data-admin-ch-eli-cc-1996-2402_2402_2402-20130208-fr-xml-2.xml"
+version: "2025-06-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2402_2402_2402/20250611/fr/xml/fedlex-data-admin-ch-eli-cc-1996-2402_2402_2402-20250611-fr-xml.xml"
 format: "akn"
 ---
 
@@ -19,9 +19,9 @@ Convention <br>pour la sauvegarde du patrimoine architectural <br>de l’Europe
 
 Conclue à Grenade le 3 octobre 1985 <br>Approuvée par l’Assemblée fédérale le 6 décembre 1995[^1]<br>Instrument de ratification déposé par la Suisse le 27 mars 1996 <br>Entrée en vigueur pour la Suisse le 1<sup>er</sup> juillet 1996
 
-(Etat le 8 février 2013)
+(État le 11 juin 2025)
 
-Les Etats membres du Conseil de l’Europe, signataires de la présente Convention,
+Les États membres du Conseil de l’Europe, signataires de la présente Convention,
 
 Considérant que le but du Conseil de l’Europe est de réaliser une union plus étroite entre ses membres, afin notamment de sauvegarder et de promouvoir les idéaux et les principes qui sont leur patrimoine commun;
 
@@ -33,9 +33,9 @@ Vu la Charte Européenne du Patrimoine Architectural adoptée par le Comité des
 
 Vu la Recommandation 880 (1979) de l’Assemblée Parlementaire du Conseil de l’Europe relative à la conservation du patrimoine architectural;
 
-Compte tenu de la Recommandation n<sup>o</sup> R (80) 16 du Comité des Ministres aux Etats membres concernant la formation spécialisée des architectes, urbanistes, ingénieurs du génie civil et paysagistes ainsi que la Recommandation n<sup>o</sup> R (81) 13 du Comité des Ministres adoptée le 1<sup>er</sup> juillet 1981 concernant les actions à entreprendre en faveur de certains métiers menacés de disparition dans le cadre de l’activité artisanale;
+Compte tenu de la Recommandation n<sup>o</sup> R (80) 16 du Comité des Ministres aux États membres concernant la formation spécialisée des architectes, urbanistes, ingénieurs du génie civil et paysagistes ainsi que la Recommandation n<sup>o</sup> R (81) 13 du Comité des Ministres adoptée le 1<sup>er</sup> juillet 1981 concernant les actions à entreprendre en faveur de certains métiers menacés de disparition dans le cadre de l’activité artisanale;
 
-Rappelant qu’il importe de transmettre un système de références culturelles aux générations futures, d’améliorer le cadre de vie urbain et rural et de favoriser par la même occasion le développement économique, social et culturel des Etats et des régions;
+Rappelant qu’il importe de transmettre un système de références culturelles aux générations futures, d’améliorer le cadre de vie urbain et rural et de favoriser par la même occasion le développement économique, social et culturel des États et des régions;
 
 Affirmant qu’il importe de s’accorder sur les orientations essentielles d’une politique commune qui garantisse la sauvegarde et la mise en valeur du patrimoine architectural,
 
@@ -64,7 +64,7 @@ Afin d’identifier avec précision les monuments, ensembles architecturaux et s
 Chaque Partie s’engage:
 
 - 1. à mettre en œuvre un régime légal de protection du patrimoine architectural;
-- 2. à assurer, dans le cadre de ce régime et selon des modalités propres à chaque Etat ou région, la protection des monuments, des ensembles architecturaux et des sites.
+- 2. à assurer, dans le cadre de ce régime et selon des modalités propres à chaque État ou région, la protection des monuments, des ensembles architecturaux et des sites.
 
 ###### Art. 4
 
@@ -145,7 +145,7 @@ Afin de faciliter la mise en œuvre de ces politiques, chaque Partie s’engage 
 
 En vue de seconder l’action des pouvoirs publics en faveur de la connaissance, la protection, la restauration, l’entretien, la gestion et l’animation du patrimoine architectural, chaque Partie s’engage:
 
-- 1. à mettre en place, aux divers stades des processus de décision, des structures d’information, de consultation et de collaboration entre l’Etat, les collectivités locales, les institutions et associations culturelles et le public;
+- 1. à mettre en place, aux divers stades des processus de décision, des structures d’information, de consultation et de collaboration entre l’État, les collectivités locales, les institutions et associations culturelles et le public;
 - 2. à favoriser le développement du mécénat et des associations à but non lucratif œuvrant en la matière.
 
 # Information et formation
@@ -187,9 +187,9 @@ Les Parties s’engagent à favoriser, dans le cadre des législations nationale
 
 Aux fins de la présente Convention, un Comité d’experts institué par le Comité des Ministres du Conseil de l’Europe en vertu de l’art. 17 du Statut du Conseil de l’Europe[^3] est chargé de suivre l’application de la Convention et en particulier:
 
-- 1. de soumettre périodiquement au Comité des Ministres du Conseil de l’Europe un rapport sur la situation des politiques de conservation du patrimoine architectural dans les Etats parties à la Convention, sur l’application des principes qu’elle a énoncés et sur ses propres activités;
+- 1. de soumettre périodiquement au Comité des Ministres du Conseil de l’Europe un rapport sur la situation des politiques de conservation du patrimoine architectural dans les États parties à la Convention, sur l’application des principes qu’elle a énoncés et sur ses propres activités;
 - 2. de proposer au Comité des Ministres du Conseil de l’Europe toute mesure tendant à la mise en œuvre des dispositions de la Convention, y compris dans le domaine des activités multilatérales et en matière de révision ou d’amendement de la Convention ainsi que d’information du public sur les objectifs de la Convention;
-- 3. de faire des recommandations au Comité des Ministres du Conseil de l’Europe relatives à l’invitation d’Etats non membres du Conseil de l’Europe à adhérer à la Convention.
+- 3. de faire des recommandations au Comité des Ministres du Conseil de l’Europe relatives à l’invitation d’États non membres du Conseil de l’Europe à adhérer à la Convention.
 
 ###### Art. 21
 
@@ -202,33 +202,33 @@ Les dispositions de la présente Convention ne portent pas atteinte à l’appli
 
 ###### Art. 22
 
-<sup>1.</sup> La présente Convention est ouverte à la signature des Etats membres du Conseil de l’Europe.
+<sup>1.</sup> La présente Convention est ouverte à la signature des États membres du Conseil de l’Europe.
 
 Elle sera soumise à ratification, acceptation ou approbation. Les instruments de ratification, d’acceptation ou d’approbation seront déposés près le Secrétaire Général du Conseil de l’Europe.
 
-<sup>2.</sup> La présente Convention entrera en vigueur le premier jour du mois qui suit l’expiration d’une période de trois mois après la date à laquelle trois Etats membres du Conseil de l’Europe auront exprimé leur consentement à être liés par la Convention conformément aux dispositions du paragraphe précédent.
+<sup>2.</sup> La présente Convention entrera en vigueur le premier jour du mois qui suit l’expiration d’une période de trois mois après la date à laquelle trois États membres du Conseil de l’Europe auront exprimé leur consentement à être liés par la Convention conformément aux dispositions du paragraphe précédent.
 
-<sup>3.</sup> Elle entrera en vigueur à l’égard de tout Etat membre qui exprimerait ultérieurement son consentement à être lié par elle, le premier jour du mois qui suit l’expiration d’une période de trois mois après la date du dépôt de l’instrument de ratification, d’acceptation ou d’approbation.
+<sup>3.</sup> Elle entrera en vigueur à l’égard de tout État membre qui exprimerait ultérieurement son consentement à être lié par elle, le premier jour du mois qui suit l’expiration d’une période de trois mois après la date du dépôt de l’instrument de ratification, d’acceptation ou d’approbation.
 
 ###### Art. 23
 
-<sup>1.</sup> Après l’entrée en vigueur de la présente Convention, le Comité des Ministres du Conseil de l’Europe pourra inviter tout Etat non membre du Conseil ainsi que la Communauté Economique Européenne à adhérer à la présente Convention, par une décision prise à la majorité prévue à l’art. 20.d du Statut du Conseil de l’Europe[^6], et à l’unanimité des représentants des Etats contractants ayant le droit de siéger au Comité.
+<sup>1.</sup> Après l’entrée en vigueur de la présente Convention, le Comité des Ministres du Conseil de l’Europe pourra inviter tout État non membre du Conseil ainsi que la Communauté Économique Européenne à adhérer à la présente Convention, par une décision prise à la majorité prévue à l’art. 20.d du Statut du Conseil de l’Europe[^6], et à l’unanimité des représentants des États contractants ayant le droit de siéger au Comité.
 
-<sup>2.</sup> Pour tout Etat adhérent ou pour la Communauté Economique Européenne en cas d’adhésion, la Convention entrera en vigueur le premier jour du mois qui suit l’expiration d’une période de trois mois après la date de dépôt de l’instrument d’adhésion près le Secrétaire Général du Conseil de l’Europe.
+<sup>2.</sup> Pour tout État adhérent ou pour la Communauté Économique Européenne en cas d’adhésion, la Convention entrera en vigueur le premier jour du mois qui suit l’expiration d’une période de trois mois après la date de dépôt de l’instrument d’adhésion près le Secrétaire Général du Conseil de l’Europe.
 
 ###### Art. 24
 
-<sup>1.</sup> Tout Etat peut, au moment de la signature ou au moment du dépôt de son instrument de ratification, d’acceptation, d’approbation ou d’adhésion, désigner le ou les territoires auxquels s’appliquera la présente Convention.
+<sup>1.</sup> Tout État peut, au moment de la signature ou au moment du dépôt de son instrument de ratification, d’acceptation, d’approbation ou d’adhésion, désigner le ou les territoires auxquels s’appliquera la présente Convention.
 
-<sup>2.</sup> Tout Etat peut, à tout autre moment par la suite, par une déclaration adressé au Secrétaire Général du Conseil de l’Europe, étendre l’application de la présente Convention à tout autre territoire désigné dans la déclaration. La Convention entrera en vigueur à l’égard de ce territoire le premier jour du mois qui suit l’expiration d’une période de trois mois après la date de réception de la déclaration par le Secrétaire Général.
+<sup>2.</sup> Tout État peut, à tout autre moment par la suite, par une déclaration adressé au Secrétaire Général du Conseil de l’Europe, étendre l’application de la présente Convention à tout autre territoire désigné dans la déclaration. La Convention entrera en vigueur à l’égard de ce territoire le premier jour du mois qui suit l’expiration d’une période de trois mois après la date de réception de la déclaration par le Secrétaire Général.
 
 <sup>3.</sup> Toute déclaration faite en vertu des deux paragraphes précédents pourra être retirée, en ce qui concerne tout territoire désigné dans cette déclaration, par notification adressée au Secrétaire Général. Le retrait prendra effet le premier jour du mois qui suit l’expiration d’une période de six mois après la date de réception de la notification par le Secrétaire Général.
 
 ###### Art. 25
 
-<sup>1.</sup> Tout Etat peut, au moment de la signature ou au moment du dépôt de son instrument de ratification, d’acceptation, d’approbation ou d’adhésion, déclarer qu’il se réserve le droit de ne pas se conformer en tout ou en partie aux dispositions de l’art. 4, par. 2, let. *c* et *d*. Aucune autre réserve n’est admise.
+<sup>1.</sup> Tout État peut, au moment de la signature ou au moment du dépôt de son instrument de ratification, d’acceptation, d’approbation ou d’adhésion, déclarer qu’il se réserve le droit de ne pas se conformer en tout ou en partie aux dispositions de l’art. 4, par. 2, let. *c* et *d*. Aucune autre réserve n’est admise.
 
-<sup>2.</sup> Tout Etat contractant qui a formulé une réserve en vertu du paragraphe précédent peut la retirer en tout ou en partie en adressant une notification au Secrétaire Général du Conseil de l’Europe. Le retrait prendra effet à la date de réception de la notification par le Secrétaire Général.
+<sup>2.</sup> Tout État contractant qui a formulé une réserve en vertu du paragraphe précédent peut la retirer en tout ou en partie en adressant une notification au Secrétaire Général du Conseil de l’Europe. Le retrait prendra effet à la date de réception de la notification par le Secrétaire Général.
 
 <sup>3.</sup> La Partie qui a formulé la réserve au sujet de la disposition mentionnée au premier paragraphe ci‑dessus ne peut prétendre à l’application de cette disposition par une autre Partie; toutefois, elle peut, si la réserve est partielle ou conditionnelle, prétendre à l’application de cette disposition dans la mesure où elle l’a acceptée.
 
@@ -240,7 +240,7 @@ Elle sera soumise à ratification, acceptation ou approbation. Les instruments d
 
 ###### Art. 27
 
-Le Secrétaire Général du Conseil de l’Europe notifiera aux Etats membres du Conseil de l’Europe, à tout Etat ayant adhéré à la présente Convention et à la Communauté Economique Européenne adhérente:
+Le Secrétaire Général du Conseil de l’Europe notifiera aux États membres du Conseil de l’Europe, à tout État ayant adhéré à la présente Convention et à la Communauté Économique Européenne adhérente:
 
 - a. toute signature;
 - b. le dépôt de tout instrument de ratification, d’acceptation, d’approbation ou d’adhésion;
@@ -249,13 +249,13 @@ Le Secrétaire Général du Conseil de l’Europe notifiera aux Etats membres du
 
 *En foi de quoi,* les soussignés, dûment autorisés à cet effet, ont signé la présente Convention.
 
-Fait à Grenade, le 3 octobre 1985, en français et en anglais, les deux textes faisant également foi, en un seul exemplaire qui sera déposé dans les archives du Conseil de l’Europe. Le Secrétaire Général du Conseil de l’Europe en communiquera copie certifiée conforme à chacun des Etats membres du Conseil de l’Europe, ainsi qu’à tout Etat ou à la Communauté Economique Européenne invités à adhérer à la présente Convention.
+Fait à Grenade, le 3 octobre 1985, en français et en anglais, les deux textes faisant également foi, en un seul exemplaire qui sera déposé dans les archives du Conseil de l’Europe. Le Secrétaire Général du Conseil de l’Europe en communiquera copie certifiée conforme à chacun des États membres du Conseil de l’Europe, ainsi qu’à tout État ou à la Communauté Économique Européenne invités à adhérer à la présente Convention.
 
 (Suivent les signatures)
 
-Champ d’application le 8 février 2013
+Champ d’application le 11 juin 2025
 
-| Etats parties | Ratification<br>Adhésion (A) Déclaration de succession (S) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A)<br>Déclaration de<br>succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Allemagne | 17 août | 1987 | 1<sup>er</sup> décembre | 1987 |
 | Andorre | 28 juillet | 1999 | 1<sup>er</sup> novembre | 1999 |
@@ -279,12 +279,13 @@ Champ d’application le 8 février 2013
 | Lettonie | 29 juillet | 2003 | 1<sup>er</sup> novembre | 2003 |
 | Liechtenstein | 11 mai | 1988 | 1<sup>er</sup> septembre | 1988 |
 | Lituanie | 7 décembre | 1999 | 1<sup>er</sup> avril | 2000 |
-| Macédoine | 30 mars | 1994 A | 1<sup>er</sup> juillet | 1994 |
+| Luxembourg | 14 juin | 2016 | 1<sup>er</sup> octobre | 2016 |
+| Macédoine du Nord | 30 mars | 1994 A | 1<sup>er</sup> juillet | 1994 |
 | Malte | 20 juin | 1990 | 1<sup>er</sup> octobre | 1990 |
 | Moldova | 21 décembre | 2001 | 1<sup>er</sup> avril | 2002 |
 | Monténégro | 6 juin | 2006 S | 6 juin | 2006 |
 | Norvège | 6 septembre | 1996 | 1<sup>er</sup> janvier | 1997 |
-| Pays-Bas <sup>b</sup> | 15 février | 1994 | 1<sup>er</sup> juin | 1994 |
+| Pays-Bas <sup>b</sup><sup>*</sup> | 15 février | 1994 | 1<sup>er</sup> juin | 1994 |
 | Partie caraïbe (Bonaire, <br> Sint Eustatius et Saba)<sup>*</sup> | 10 octobre | 2010 | 10 octobre | 2010 |
 | Pologne | 22 novembre | 2011 | 1<sup>er</sup> mars | 2012 |
 | Portugal | 27 mars | 1991 | 1<sup>er</sup> juillet | 1991 |
@@ -293,7 +294,7 @@ Champ d’application le 8 février 2013
 | Royaume-Uni* | 13 novembre | 1987 | 1<sup>er</sup> mars | 1988 |
 | [tab]Gibraltar | 31 octobre | 1991 | 1<sup>er</sup> février | 1992 |
 | [tab]Guernesey | 13 novembre | 1987 | 1<sup>er</sup> mars | 1988 |
-| [tab]Ile de Man | 13 novembre | 1987 | 1<sup>er</sup> mars | 1988 |
+| [tab]Île de Man | 13 novembre | 1987 | 1<sup>er</sup> mars | 1988 |
 | [tab]Jersey | 13 novembre | 1987 | 1<sup>er</sup> mars | 1988 |
 | Russie | 13 novembre | 1990 A | 1<sup>er</sup> mars | 1991 |
 | Serbie | 28 février | 2001 A | 1<sup>er</sup> juin | 2001 |
@@ -303,38 +304,7 @@ Champ d’application le 8 février 2013
 | Suisse | 27 mars | 1996 | 1<sup>er</sup> juillet | 1996 |
 | Turquie | 11 octobre | 1989 | 1<sup>er</sup> février | 1990 |
 | Ukraine | 21 décembre | 2006 | 1<sup>er</sup> avril | 2007 |
-| * | Réserves et déclarations, voir ci-après. |  |  |  |
-|  | Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet du Conseil de l’Europe: http://conventions.coe.int ou obtenus à la Direction du droit<br>international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |
-| <sup>a</sup> | La convention ne s’applique ni aux Iles Féroé ni au Groenland. |  |  |  |
-| <sup>b</sup> | La convention s’applique au Royaume en Europe. |  |  |  |
-
-# Réserves et déclarations
-
-Danemark
-
-La convention ne s’applique pas aux Iles Féroé ni au Groenland.
-
-France
-
-La convention s’applique aux Départements européens et aux Départements d’outre‑mer de la République.
-
-Irlande
-
-Conformément à l’art. 25, l’Irlande déclare se réserver le droit de ne pas se conformer aux dispositions du par. 2 let. c) de l’art. 4 de la convention.
-
-Pays‑Bas
-
-Conformément à l’art. 25, par. 1, de la convention, le Royaume des Pays‑Bas déclare qu’il se réserve le droit de ne pas se conformer, en tout, aux dispositions de l’art. 4, par. 2, let. c) et d).
-
-La convention s’applique au Royaume en Europe.
-
-Royaume‑Uni
-
-Conformément aux dispositions de l’art. 25, par. 1, de la convention, le Royaume‑Uni déclare que l’art. 4, let. c), de la convention ne peut pas s’appliquer actuellement à l’Irlande du Nord.
-
-Slovaquie
-
-La République slovaque, conformément à l’art. 25, par. 1, déclare qu’elle se réserve le droit de ne pas se conformer aux dispositions de l’art. 4, al. 2. let d)
+| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet du Conseil de l’Europe: http://conventions.coe.int ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> La convention ne s’applique ni aux Îles Féroé ni au Groenland.<sup>b</sup> La convention s’applique au Royaume en Europe. |  |  |  |  |
 
 [^1]: RO 1996 2401
 [^2]: RS 0.440.1
