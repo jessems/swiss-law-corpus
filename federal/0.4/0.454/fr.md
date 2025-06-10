@@ -4,8 +4,8 @@ sr: "0.454"
 eli: "https://fedlex.data.admin.ch/eli/cc/1981/218_218_218"
 title: "Convention européenne du 10 mars 1976 sur la protection des animaux dans les élevages"
 lang: "fr"
-version: "2008-04-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/218_218_218/20080416/fr/xml/fedlex-data-admin-ch-eli-cc-1981-218_218_218-20080416-fr-xml-2.xml"
+version: "2025-06-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/218_218_218/20250611/fr/xml/fedlex-data-admin-ch-eli-cc-1981-218_218_218-20250611-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -19,9 +19,9 @@ Convention européenne<br>sur la protection des animaux dans les élevages
 
 Conclue à Strasbourg le 10 mars 1976<br>Approuvée par l’Assemblée fédérale le 26 novembre 1979[^1]<br>Instrument de ratification déposé par la Suisse le 24 septembre 1980<br>Entrée en vigueur pour la Suisse le 25 mars 1981
 
-(Etat le 16 avril 2008)
+(État le 11 juin 2025)
 
-Les Etats membres du Conseil de l’Europe, <br>signataires de la présente Convention,
+Les États membres du Conseil de l’Europe, <br>signataires de la présente Convention,
 
 considérant qu’il est souhaitable d’adopter des dispositions communes pour protéger les animaux dans les élevages, en particulier dans les systèmes modernes d’élevage intensif,
 
@@ -67,9 +67,9 @@ Aucun animal ne doit être alimenté de telle sorte qu’il en résulte des souf
 
 <sup>1.</sup> Il est constitué, dans l’année qui suit la date d’entrée en vigueur de la présente Convention, un Comité Permanent.
 
-<sup>2.</sup> Toute Partie Contractante a le droit de désigner un représentant au Comité Permanent. Tout Etat membre du Conseil de l’Europe qui n’est pas Partie Contractante à la Convention a le droit de se faire représenter au Comité par un observateur.
+<sup>2.</sup> Toute Partie Contractante a le droit de désigner un représentant au Comité Permanent. Tout État membre du Conseil de l’Europe qui n’est pas Partie Contractante à la Convention a le droit de se faire représenter au Comité par un observateur.
 
-<sup>3.</sup> Le Secrétaire Général du Conseil de l’Europe convoque le Comité Permanent chaque fois qu’il l’estime nécessaire et, en tout cas, si la majorité des représentants des Parties Contractantes ou le représentant de la Communauté Economique Européenne, elle‑même Partie Contractante, en formulent la demande.
+<sup>3.</sup> Le Secrétaire Général du Conseil de l’Europe convoque le Comité Permanent chaque fois qu’il l’estime nécessaire et, en tout cas, si la majorité des représentants des Parties Contractantes ou le représentant de la Communauté Économique Européenne, elle‑même Partie Contractante, en formulent la demande.
 
 <sup>4.</sup> La majorité des représentants des Parties Contractantes constitue le quorum nécessaire pour tenir une réunion du Comité Permanent.
 
@@ -89,9 +89,9 @@ Le Comité Permanent prend ses décisions à la majorité des voix exprimées; t
 
 <sup>2.</sup> Aux fins de l’accomplissement de ses tâches telles que visées au par. 1 du présent article, le Comité Permanent suit l’évolution de la recherche scientifique et des nouvelles méthodes en matière d’élevage.
 
-<sup>3.</sup> Sauf si un délai plus long est fixé par le Comité Permanent, toute recommandation prend effet en tant que telle six mois après la date de son adoption par le Comité. A partir de la date à laquelle une recommandation prend effet, toute Partie Contractante doit, soit la mettre en œuvre, soit informer le Comité Permanent par notification adressée au Secrétaire Général du Conseil de l’Europe des raisons pour lesquelles elle a décidé qu’elle n’est pas ou n’est plus en mesure de la mettre en œuvre.
+<sup>3.</sup> Sauf si un délai plus long est fixé par le Comité Permanent, toute recommandation prend effet en tant que telle six mois après la date de son adoption par le Comité. À partir de la date à laquelle une recommandation prend effet, toute Partie Contractante doit, soit la mettre en œuvre, soit informer le Comité Permanent par notification adressée au Secrétaire Général du Conseil de l’Europe des raisons pour lesquelles elle a décidé qu’elle n’est pas ou n’est plus en mesure de la mettre en œuvre.
 
-<sup>4.</sup> Si deux ou plusieurs Parties Contractantes ou la Communauté Economique Européenne, elle‑même Partie Contractante, ont notifié conformément au par. 3 du présent article, leur décision de ne pas mettre ou de ne plus mettre en œuvre une recommandation, cette recommandation cesse d’avoir effet.
+<sup>4.</sup> Si deux ou plusieurs Parties Contractantes ou la Communauté Économique Européenne, elle‑même Partie Contractante, ont notifié conformément au par. 3 du présent article, leur décision de ne pas mettre ou de ne plus mettre en œuvre une recommandation, cette recommandation cesse d’avoir effet.
 
 ###### Art. 10
 
@@ -113,15 +113,15 @@ Le Comité Permanent soumet au Comité des Ministres du Conseil de l’Europe, �
 
 ###### Art. 14
 
-<sup>1.</sup> La présente Convention est ouverte à la signature des Etats membres du Conseil de l’Europe ainsi qu’à celle de la Communauté Economique Européenne. Elle sera ratifiée, acceptée ou approuvée. Les instruments de ratification, d’acceptation ou d’approbation seront déposés près le Secrétaire Général du Conseil de l’Europe.
+<sup>1.</sup> La présente Convention est ouverte à la signature des États membres du Conseil de l’Europe ainsi qu’à celle de la Communauté Économique Européenne. Elle sera ratifiée, acceptée ou approuvée. Les instruments de ratification, d’acceptation ou d’approbation seront déposés près le Secrétaire Général du Conseil de l’Europe.
 
-<sup>2.</sup> La présente Convention entrera en vigueur six mois après la date du dépôt du quatrième instrument de ratification, d’acceptation ou d’approbation d’un Etat membre du Conseil de l’Europe.
+<sup>2.</sup> La présente Convention entrera en vigueur six mois après la date du dépôt du quatrième instrument de ratification, d’acceptation ou d’approbation d’un État membre du Conseil de l’Europe.
 
 <sup>3.</sup> Elle entrera en vigueur à l’égard de toute Partie signataire qui la ratifiera, l’acceptera ou l’approuvera après la date visée au par. 2 du présent article, six mois après la date du dépôt de son instrument de ratification, d’acceptation ou d’approbation.
 
 ###### Art. 15
 
-<sup>1.</sup> Après l’entrée en vigueur de la présente Convention, le Comité des Ministres du Conseil de l’Europe pourra inviter, selon les modalités qu’il jugera opportunes, tout Etat non membre du Conseil à adhérer à la présente Convention.
+<sup>1.</sup> Après l’entrée en vigueur de la présente Convention, le Comité des Ministres du Conseil de l’Europe pourra inviter, selon les modalités qu’il jugera opportunes, tout État non membre du Conseil à adhérer à la présente Convention.
 
 <sup>2.</sup> L’adhésion s’effectuera par le dépôt, près le Secrétaire Général du Conseil de l’Europe, d’un instrument d’adhésion qui prendra effet six mois après la date de son dépôt.
 
@@ -141,7 +141,7 @@ Le Comité Permanent soumet au Comité des Ministres du Conseil de l’Europe, �
 
 ###### Art. 18
 
-Le Secrétaire Général du Conseil de l’Europe notifiera aux Etats membres du Conseil et à toute Partie Contractante non membre du Conseil:
+Le Secrétaire Général du Conseil de l’Europe notifiera aux États membres du Conseil et à toute Partie Contractante non membre du Conseil:
 
 - a) toute signature;
 - b) le dépôt de tout instrument de ratification, d’acceptation, d’approbation ou d’adhésion;
@@ -158,9 +158,9 @@ Fait à Strasbourg, le 10 mars 1976, en français et en anglais, les deux textes
 
 (Suivent les signatures)
 
-Champ d’application le 21 août 2008
+Champ d’application le 11 juin 2025
 
-| Etats parties | Ratification<br>Adhésion (A)<br>Déclaration de succession (S) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A)<br>Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Allemagne | 9 mars | 1978 | 10 septembre | 1978 |
 | Autriche | 22 décembre | 1992 | 23 juin | 1993 |
@@ -182,7 +182,7 @@ Champ d’application le 21 août 2008
 | Lettonie | 5 juin | 2007 | 6 décembre | 2007 |
 | Lituanie | 2 mars | 2004 | 3 septembre | 2004 |
 | Luxembourg | 19 janvier | 1979 | 20 juillet | 1979 |
-| Macédoine | 30 mars | 1994 A | 1<sup>er</sup> octobre | 1994 |
+| Macédoine du Nord | 30 mars | 1994 A | 1<sup>er</sup> octobre | 1994 |
 | Malte | 26 mars | 1991 | 27 septembre | 1991 |
 | Monténégro | 6 juin | 2006 S | 6 juin | 2006 |
 | Norvège | 25 février | 1980 | 26 août | 1980 |
@@ -192,11 +192,12 @@ Champ d’application le 21 août 2008
 | République tchèque | 23 septembre | 1998 | 24 mars | 1999 |
 | Royaume-Uni* | 8 janvier | 1979 | 9 juillet | 1979 |
 | [tab]Guernesey | 8 janvier | 1979 | 9 juillet | 1979 |
-| [tab]Ile de Man | 13 décembre | 2001 | 13 décembre | 2001 |
+| [tab]Île de Man | 13 décembre | 2001 | 13 décembre | 2001 |
 | Serbie | 28 février | 2001 A | 29 août | 2001 |
 | Slovénie | 20 octobre | 1992 A | 21 avril | 1993 |
 | Suède | 7 décembre | 1977 | 10 septembre | 1978 |
 | Suisse | 24 septembre | 1980 | 25 mars | 1981 |
-| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet du Conseil de l’Europe: http://conventions.coe.int/treaty/FR/cadreprincipal.htm ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
+| Turquie | 14 mai | 2018 | 15 novembre | 2018 |
+| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet du Conseil de l’Europe: http://conventions.coe.int ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
 
 [^1]: Art. 1 al. 1 let. b de l’AF du 26 nov. 1979 (RO 1981 217).
