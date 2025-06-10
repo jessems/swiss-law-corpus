@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "910.21.1"
 title: "RÈGLEMENT sur l'agroécologie"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/209517/fr"
+version: "2025-06-11"
+source: "https://www.lexfind.ch/tolv/253933/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21753"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.01.2011 (Actuelle)
-Document généré le : 05.10.2021
+Entrée en vigueur dès le 11.06.2025 (Actuelle)
+Document généré le : 17.06.2025
 
 RÈGLEMENT
 sur l'agroécologie
@@ -388,6 +388,24 @@ et en zone de montagne I.
 
 3 Le montant de l'aide est de 250 francs par hectare au maximum.
 
+Art. 19a
+
+Dommages causés aux cultures 1
+
+1 Le service peut octroyer des aides individuelles forfaitaires à l'hectare à raison d'un semis pour des
+
+parcelles qui seraient nues ou partiellement nues à la suite de dégâts causés aux cultures et à la
+condition que ce semis soit effectué avec une culture non sujette aux dégâts des corvidés.
+
+2 Ces aides complètent celles octroyées par le service en charge de la chasse et de la protection de la
+
+faune.
+
+3 Le département en charge de l'agriculture établit une directive concernant le montant des aides.
+4 Le service fixe les modalités d'annonce. Il en informe le cercle des bénéficiaires concernés au sens de
+
+l'article 2.
+
 Chapitre V
 Art. 20
 
@@ -415,7 +433,13 @@ Aide à la reconversion
 
 a.
 
+1
+
 800 francs par hectare de cultures spéciales ;
+
+Modifié par le règlement du 11.06.2025 entré en vigueur le 11.06.2025
+
+6
 
 b.
 
@@ -444,9 +468,6 @@ engendrées par les maladies ou les ravageurs difficiles à combattre définis e
 
 et avoir été évaluées, immédiatement après la constatation des dommages, par un expert agréé par le
 service.
-
-6
-
 3 L'aide compensatoire n'est versée que si l'exploitant peut prouver qu'il a pris les mesures de
 
 prévention indispensables et mis en œuvre les moyens de lutte directs et indirects recommandés et
@@ -494,6 +515,8 @@ a.
 
 la préparation des conventions d'exploitation ;
 
+7
+
 b.
 
 l'établissement de préavis au service pour le paiement des contributions ;
@@ -519,8 +542,6 @@ charge de l'agriculture[L] , en accord avec le département en charge de la prot
 3 Les modalités et le financement de l'exécution des tâches déléguées sont réglés par convention entre
 
 les chefs des départements concernés et l'organe d'exécution.
-
-7
 
 4 Le service s'assure que toutes les données nécessaires, en particulier les inventaires des objets
 
@@ -561,6 +582,8 @@ Confédération.
 
 surfaces de compensation écologique dans l’agriculture (RS 910.14)
 
+8
+
 Art. 27
 
 Objectif et nature du réseau
@@ -579,8 +602,6 @@ d'eau.
 plans directeurs publiés, et respecter d'autres projets de préservation des écosystèmes existants dans
 le périmètre.
 [J] Ordonnance du 23.10.2013 sur les paiements directs versés dans l’agriculture (RS 910.13)
-
-8
 
 Art. 28
 
@@ -642,6 +663,8 @@ projet lorsque les objectifs en matière de biodiversité et de liaisons biologi
 la complémentarité est nécessaire avec un autre projet.
 [L] Voir l'organigramme de l'Etat de Vaud
 
+9
+
 Art. 30
 
 Examen préalable et approbation du projet
@@ -659,8 +682,6 @@ cours.
 nature.
 
 [L] Voir l'organigramme de l'Etat de Vaud
-
-9
 
 Art. 31
 
@@ -711,6 +732,8 @@ les bas-marais, les sites de reproduction des batraciens, les prairies et les p�
 d'importance nationale au sens de la loi fédérale sur la protection de la nature[E], lorsqu'ils sont
 annoncés comme surface de compensation écologique ;
 
+10
+
 b.
 
 les surfaces agricoles qui abritent des biotopes ou des espèces dignes de protection au sens de la
@@ -727,8 +750,6 @@ Modes d'exploitation autorisés
 
 de la protection de la nature[L] , d'entente avec le service.
 [L] Voir l'organigramme de l'Etat de Vaud
-
-10
 
 Art. 36
 
@@ -786,6 +807,8 @@ aides individuelles aux exploitants agricoles.
 
 [B] Loi du 10.12.1969 sur la protection de la nature, des monuments et des sites (BLV 450.11)
 
+11
+
 Art. 39
 
 Décision de versement
@@ -803,8 +826,6 @@ Contrôles
 1 Le service effectue le contrôle du respect des conditions liées à la convention d'exploitation qui
 
 relèvent de l'ordonnance sur les paiements directs [J] dans le cadre des contrôles usuels d'exploitation.
-11
-
 2 Le service en charge de la protection de la nature[L] effectue les contrôles des conditions particulières
 
 qu'il a fixées dans la convention.
@@ -856,6 +877,8 @@ la protection de la nature[L] .
 
 3 L'aide financière est de 10'000 francs au maximum.
 
+12
+
 [L] Voir l'organigramme de l'Etat de Vaud
 
 Art. 43
@@ -871,8 +894,6 @@ concernées.
 chapitre sont applicables par analogie.
 
 3 Le montant des aides individuelles correspond à 50% de celles versées selon l'OQE.
-
-12
 
 [L] Voir l'organigramme de l'Etat de Vaud
 
@@ -924,6 +945,8 @@ Procédure de demande et d'octroi
 2 Un contrôle de l'état du verger est effectué l'année suivante.
 3 Le versement de l'aide n'est effectué qu'après ce contrôle.
 
+13
+
 Chapitre VII
 Art. 48
 
@@ -942,8 +965,6 @@ Art. 49
 Abrogations
 
 1 Le présent règlement abroge les actes législatifs suivants :
-
-13
 
 a.
 
