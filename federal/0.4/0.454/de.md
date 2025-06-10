@@ -4,8 +4,8 @@ sr: "0.454"
 eli: "https://fedlex.data.admin.ch/eli/cc/1981/218_218_218"
 title: "Europäisches Übereinkommen vom 10. März 1976 zum Schutze von Tieren in landwirtschaftlichen Tierhaltungen"
 lang: "de"
-version: "2008-04-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/218_218_218/20080416/de/xml/fedlex-data-admin-ch-eli-cc-1981-218_218_218-20080416-de-xml-2.xml"
+version: "2025-06-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/218_218_218/20250611/de/xml/fedlex-data-admin-ch-eli-cc-1981-218_218_218-20250611-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,13 +13,13 @@ format: "akn"
 
 AS **1981**218; BBl **1979** II 109
 
-*Übersetzung*[^1]
+*Übersetzung*
 
-Europäisches Übereinkommen<br>zum Schutz von Tieren<br>in landwirtschaftlichen Tierhaltungen
+Europäisches Übereinkommen <br>zum Schutz von Tieren <br>in landwirtschaftlichen Tierhaltungen
 
-Abgeschlossen in Strassburg am 10. März 1976<br>Von der Bundesversammlung genehmigt am 26. November 1979[^2]<br>Schweizerische Ratifikationsurkunde hinterlegt am 24. September 1980<br>In Kraft getreten für die Schweiz am 25. März 1981
+Abgeschlossen in Strassburg am 10. März 1976 <br>Von der Bundesversammlung genehmigt am 26. November 1979[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 24. September 1980 <br>In Kraft getreten für die Schweiz am 25. März 1981
 
-(Stand am 16. April 2008)
+(Stand am 11. Juni 2025)
 
 Die Mitgliedstaaten des Europarats, die dieses Übereinkommen unterzeichnen,
 
@@ -73,7 +73,9 @@ Ein Tier darf nicht so ernährt werden, dass ihm vermeidbare Leiden oder Schäde
 
 <sup>4.</sup> Der Ständige Ausschuss ist beschlussfähig, wenn die Mehrheit der Vertreter der Vertragsparteien auf einer Sitzung anwesend ist.
 
-<sup>5.</sup> Der Ständige Ausschuss fasst seine Beschlüsse mit der Mehrheit der abgegebenen Stimmen; dagegen ist Einstimmigkeit der abgegebenen Stimmen erforderlich für
+<sup>5.</sup>
+
+Der Ständige Ausschuss fasst seine Beschlüsse mit der Mehrheit der abgegebenen Stimmen; dagegen ist Einstimmigkeit der abgegebenen Stimmen erforderlich für:
 
 - a) die Annahme von Empfehlungen nach Artikel 9 Absatz 1;
 - b) Beschlüsse über die Zulassung von Beobachtern mit Ausnahme der in Absatz 2 genannten;
@@ -139,7 +141,7 @@ Der Ständige Ausschuss unterbreitet dem Ministerkomitee des Europarates drei Ja
 
 ###### Art. 18
 
-Der Generalsekretär des Europarates notifiziert den Mitgliedstaaten des Rates und jeder Vertragspartei, die nicht Mitglied des Rates ist,
+Der Generalsekretär des Europarates notifiziert den Mitgliedstaaten des Rates und jeder Vertragspartei, die nicht Mitglied des Rates ist:
 
 - a) jede Unterzeichnung,
 - b) jede Hinterlegung einer Ratifikations‑, Annahme‑, Genehmigungs‑ oder Beitrittsurkunde;
@@ -156,16 +158,16 @@ Geschehen zu Strassburg am 10. März 1976 in englischer und französischer Sprac
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich des Übereinkommens am 21. August 2008
+Geltungsbereich am 11. Juni 2025
 
-| Vertragsstaaten | Ratifikation<br>Beitritt (B) |  | Inkrafttreten |  |
+| Vertragsstaaten | Ratifikation <br>Beitritt (B) <br>Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Belgien | 13. September | 1979 | 14. März | 1980 |
 | Bosnien und Herzegowina | 29. Dezember | 1994 B | 30. Juni | 1995 |
 | Bulgarien | 20. Juli | 2004 | 21. Januar | 2005 |
 | Dänemark* | 28. Januar | 1980 | 29. Juli | 1980 |
 | Deutschland | 9. März | 1978 | 10. September | 1978 |
-| [tab]Europäische Gemeinschaft<br>(EG/EU/EWG) | 18. Oktober | 1988 | 19. April | 1989 |
+| [tab]Europäische Gemeinschaft <br>(EG/EU/EWG) | 18. Oktober | 1988 | 19. April | 1989 |
 | Finnland* | 2. Dezember | 1991 | 3. Juni | 1992 |
 | Frankreich | 10. Januar | 1978 | 10. September | 1978 |
 | Griechenland* | 12. November | 1984 | 13. Mai | 1985 |
@@ -177,9 +179,9 @@ Geltungsbereich des Übereinkommens am 21. August 2008
 | Litauen | 2. März | 2004 | 3. September | 2004 |
 | Luxemburg | 19. Januar | 1979 | 20. Juli | 1979 |
 | Malta | 26. März | 1991 | 27. September | 1991 |
-| Mazedonien | 30. März | 1994 B | 1. Oktober | 1994 |
 | Montenegro | 6. Juni | 2006 N | 6. Juni | 2006 |
 | Niederlande* | 21. April | 1981 | 22. Oktober | 1981 |
+| Nordmazedonien | 30. März | 1994 B | 1. Oktober | 1994 |
 | Norwegen | 25. Februar | 1980 | 26. August | 1980 |
 | Österreich | 22. Dezember | 1992 | 23. Juni | 1993 |
 | Polen | 20. Februar | 2008 | 21. August | 2008 |
@@ -190,12 +192,12 @@ Geltungsbereich des Übereinkommens am 21. August 2008
 | Slowenien | 20. Oktober | 1992 B | 21. April | 1993 |
 | Spanien | 5. Mai | 1988 | 6. November | 1988 |
 | Tschechische Republik | 23. September | 1998 | 24. März | 1999 |
+| Türkei | 14. Mai | 2018 | 15. November | 2018 |
 | Ungarn | 30. März | 2004 | 1. Oktober | 2004 |
 | Vereinigtes Königreich* | 8. Januar | 1979 | 9. Juli | 1979 |
 | [tab]Guernsey | 8. Januar | 1979 | 9. Juli | 1979 |
 | [tab]Insel Man | 13. Dezember | 2001 | 13. Dezember | 2001 |
 | Zypern | 15. April | 1977 | 10. September | 1978 |
-| * Vorbehalte und Erklärungen siehe hiernach.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht.<br>Die französischen und englischen Texte können auf der Internet-Seite des Europarates: http://conventions.coe.int/Treaty/FR/v3DefaultFRE.asp eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden. |  |  |  |  |
+| * Vorbehalte und Erklärungen siehe hiernach.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite des Europarates: www.coe.int > Deutsch > Mehr > Vertragsbüro > Gesamtverzeichnis eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
 
-[^1]: Gemeinsame deutsche Übersetzung des französischen Originaltextes, der sich unter der gleichen Nummer in der französischen Ausgabe dieser Sammlung befindet.
-[^2]: Art. 1 Abs. 1 Bst. b des BB vom 26. Nov. 1979 (AS 1981 217)
+[^1]: Art. 1 Abs. 1 Bst. b des BB vom 26. Nov. 1979 (AS 1981 217)
