@@ -4,22 +4,22 @@ sr: "0.440.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/2402_2402_2402"
 title: "Convenzione europea del 3 ottobre 1985 per la salvaguardia del patrimonio architettonico"
 lang: "it"
-version: "2013-02-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2402_2402_2402/20130208/it/xml/fedlex-data-admin-ch-eli-cc-1996-2402_2402_2402-20130208-it-xml-2.xml"
+version: "2025-06-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2402_2402_2402/20250611/it/xml/fedlex-data-admin-ch-eli-cc-1996-2402_2402_2402-20250611-it-xml.xml"
 format: "akn"
 ---
 
 0.440.4
 
-RU **1996** 2402; FF **1995** III 429
+<sup></sup>RU **1996** 2402; FF **1995** III 429
 
-Traduzione*[^1]*
+Traduzione
 
 Convenzione europea<br>per la salvaguardia del patrimonio architettonico
 
-Conclusa a Granada il 3 ottobre 1985<br>Approvata dall’Assemblea federale il 6 dicembre 1995[^2]<br>Ratificata dalla Svizzera con strumento depositato il 27 marzo 1996<br>Entrata in vigore per la Svizzera il 1° luglio 1996
+Conclusa a Granada il 3 ottobre 1985<br>Approvata dall’Assemblea federale il 6 dicembre 1995[^1]<br>Ratificata dalla Svizzera con strumento depositato il 27 marzo 1996<br>Entrata in vigore per la Svizzera il 1° luglio 1996
 
-(Stato 8 febbraio 2013)
+(Stato 11 giugno 2025)
 
 Preambolo
 
@@ -29,7 +29,7 @@ Considerato che lo scopo del Consiglio d’Europa è di realizzare un’unione p
 
 Riconoscendo che il patrimonio architettonico costituisce un’espressione insostituibile della ricchezza e della diversità del patrimonio culturale dell’Europa, una testimonianza preziosa della memoria collettiva e un bene comune a tutti gli Europei;
 
-Vista la Convenzione culturale europea sottoscritta a Parigi il 19 dicembre 1954[^3] ed in particolare il suo articolo l;
+Vista la Convenzione culturale europea sottoscritta a Parigi il 19 dicembre 1954[^2] ed in particolare il suo articolo l;
 
 Vista la Carta Europea del Patrimonio architettonico adottata dal Comitato dei Ministri del Consiglio d’Europa il 26 settembre 1975 e la Risoluzione (76) 28, adottata il 14 aprile 1976 relativa all’adeguamento dei sistemi legislativi e regolamentari nazionali alle esigenze della conservazione integrale del patrimonio architettonico;
 
@@ -188,7 +188,7 @@ Le Parti contraenti s’impegnano a favorire, nell’ambito delle relative legis
 
 ###### Art. 20
 
-Ai fini della presente Convenzione, un Comitato di esperti istituito dal Comitato dei Ministri del Consiglio d’Europa è incaricato, in virtù dell’articolo 17 dello Statuto del Consiglio d’Europa[^4], di seguire l’applicazione della Convenzione e in particolare:
+Ai fini della presente Convenzione, un Comitato di esperti istituito dal Comitato dei Ministri del Consiglio d’Europa è incaricato, in virtù dell’articolo 17 dello Statuto del Consiglio d’Europa[^3], di seguire l’applicazione della Convenzione e in particolare:
 
 - 1. di sottoporre periodicamente al Comitato dei Ministri del Consiglio d’Europa un rapporto sulla situazione delle politiche di conservazione del patrimonio architettonico negli Stati parti contraenti della Convenzione, sull’applicazione dei principi che essa ha enunciato e sulle loro attività;
 - 2. di proporre al Comitato dei Ministri del Consiglio d’Europa tutte le misure tendenti all’applicazione delle disposizioni della Convenzione, ivi comprese quelle nel campo delle attività multilaterali e in materia di revisione o di miglioramento della Convenzione nonché d’informazione del pubblico sugli obiettivi della Convenzione;
@@ -198,8 +198,8 @@ Ai fini della presente Convenzione, un Comitato di esperti istituito dal Comitat
 
 Le disposizioni della presente Convenzione non incidono sull’applicazione delle disposizioni specifiche più favorevoli alla protezione dei beni indicati nell’articolo 1 contenute nella:
 
-- – Convenzione concernente la protezione del Patrimonio mondiale, culturale e naturale del 23 novembre 1972[^5];
-- – Convenzione europea per la protezione del patrimonio archeologico del 6 maggio 1969[^6].
+- – Convenzione concernente la protezione del Patrimonio mondiale, culturale e naturale del 23 novembre 1972[^4];
+- – Convenzione europea per la protezione del patrimonio archeologico del 6 maggio 1969[^5].
 
 # Clausole finali
 
@@ -213,7 +213,7 @@ Le disposizioni della presente Convenzione non incidono sull’applicazione dell
 
 ###### Art. 23
 
-<sup>1.</sup> Dopo l’entrata in vigore, il Comitato dei Ministri del Consiglio d’Europa potrà invitare ogni Stato non membro del Consiglio, così come la Comunità economica europea ad aderire alla presente Convenzione, con una decisione presa con la maggioranza prevista all’articolo 20.d dello Statuto del Consiglio d’Europa[^7] e all’unanimità dei rappresentanti degli Stati contraenti che fanno parte del Comitato.
+<sup>1.</sup> Dopo l’entrata in vigore, il Comitato dei Ministri del Consiglio d’Europa potrà invitare ogni Stato non membro del Consiglio, così come la Comunità economica europea ad aderire alla presente Convenzione, con una decisione presa con la maggioranza prevista all’articolo 20.d dello Statuto del Consiglio d’Europa[^6] e all’unanimità dei rappresentanti degli Stati contraenti che fanno parte del Comitato.
 
 <sup>2.</sup> Per ciascuno Stato aderente, così come per la Comunità economica europea, la Convenzione entrerà in vigore il primo giorno del mese successivo alla scadenza di un periodo di tre mesi dopo la data del deposito dello strumento di adesione presso il Segretario Generale del Consiglio d’Europa.
 
@@ -254,20 +254,20 @@ Fatto a Granada il 3 ottobre 1985 nelle lingue francese e inglese, i due testi f
 
 (Seguono le firme)
 
-Campo d’applicazione l’8 febbraio 2013
+Campo d’applicazione l’11 giugno 2025
 
 | Stati partecipanti | Ratifica<br>Adesione (A)<br>Successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Andorra | 28 luglio | 1999 | 1° novembre | 1999 |
 | Armenia | 17 febbraio | 2009 | 1° giugno | 2009 |
-| Azerbaigian<sup>*</sup> | 15 febbraio | 2010 | 1° giugno | 2010 |
+| Azerbaigian* | 15 febbraio | 2010 | 1° giugno | 2010 |
 | Belgio | 17 settembre | 1992 | 1° gennaio | 1993 |
 | Bosnia e Erzegovina | 29 dicembre | 1994 A | 1° aprile | 1995 |
 | Bulgaria | 31 gennaio | 1991 A | 1° maggio | 1991 |
 | Ceca, Repubblica | 6 aprile | 2000 | 1° agosto | 2000 |
 | Cipro | 6 gennaio | 1989 | 1° maggio | 1989 |
 | Croazia | 27 gennaio | 1993 A | 1° maggio | 1993 |
-| Danimarca*<sup>a</sup> | 23 luglio | 1987 | 1° dicembre | 1987 |
+| Danimarca<sup>a</sup> * | 23 luglio | 1987 | 1° dicembre | 1987 |
 | Estonia | 15 novembre | 1996 | 1° marzo | 1997 |
 | Finlandia | 17 ottobre | 1991 | 1° febbraio | 1992 |
 | Francia | 17 marzo | 1987 | 1° dicembre | 1987 |
@@ -281,13 +281,14 @@ Campo d’applicazione l’8 febbraio 2013
 | Lettonia | 29 luglio | 2003 | 1° novembre | 2003 |
 | Liechtenstein | 11 maggio | 1988 | 1° settembre | 1988 |
 | Lituania | 7 dicembre | 1999 | 1° aprile | 2000 |
-| Macedonia | 30 marzo | 1994 A | 1° luglio | 1994 |
+| Lussemburgo | 14 giugno | 2016 | 1° ottobre | 2016 |
+| Macedonia del Nord | 30 marzo | 1994 A | 1° luglio | 1994 |
 | Malta | 20 giugno | 1990 | 1° ottobre | 1990 |
 | Moldova | 21 dicembre | 2001 | 1° aprile | 2002 |
 | Montenegro | 6 giugno | 2006 S | 6 giugno | 2006 |
 | Norvegia | 6 settembre | 1996 | 1° gennaio | 1997 |
-| Paesi Bassi*<sup>b</sup> | 15 febbraio | 1994 | 1° giugno | 1994 |
-| Parte caraibica (Bonaire, Sant’Eustachio e Saba)<sup>*</sup> | 10 ottobre | 2010 | 10 ottobre | 2010 |
+| Paesi Bassi<sup>b</sup> * | 15 febbraio | 1994 | 1° giugno | 1994 |
+| Parte caraibica (Bonaire, <br> Sant’Eustachio e Saba)* | 10 ottobre | 2010 | 10 ottobre | 2010 |
 | Polonia | 22 novembre | 2011 | 1° marzo | 2012 |
 | Portogallo | 27 marzo | 1991 | 1° luglio | 1991 |
 | Regno Unito* | 13 novembre | 1987 | 1° marzo | 1988 |
@@ -306,15 +307,11 @@ Campo d’applicazione l’8 febbraio 2013
 | Turchia | 11 ottobre | 1989 | 1° febbraio | 1990 |
 | Ucraina | 21 dicembre | 2006 | 1° aprile | 2007 |
 | Ungheria | 18 aprile | 1990 A | 1° agosto | 1990 |
-| * | Riserve e dichiarazioni. |  |  |  |
-|  | Le riserve e le dichiarazioni non sono pubblicate nella RU.<br>Il testo, in francese e inglese, può essere consultato sul sito Internet del Consiglio d’Europa: http://conventions.coe.int oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna |  |  |  |
-| <sup>a</sup> | La Conv. non si applica alle Isole Feröe né alla Groenlandia. |  |  |  |
-| <sup>b</sup> | La Conv. si applica al Regno in Europa. |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese, può essere consultato sul sito Internet del Consiglio d’Europa: http://conventions.coe.int oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna<sup>a</sup> La Conv. non si applica alle Isole Feröe né alla Groenlandia.<sup>b</sup> La Conv. si applica al Regno in Europa. |  |  |  |  |
 
-[^1]: Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della presente Raccolta.
-[^2]: RU 1996 2401
-[^3]: RS 0.440.1
-[^4]: RS 0.192.030
-[^5]: RS 0.451.41
-[^6]: RU 1970 1223, 1996 2785
-[^7]: RS 0.192.030
+[^1]: RU 1996 2401
+[^2]: RS 0.440.1
+[^3]: RS 0.192.030
+[^4]: RS 0.451.41
+[^5]: RU 1970 1223, 1996 2785
+[^6]: RS 0.192.030
