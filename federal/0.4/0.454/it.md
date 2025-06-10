@@ -4,22 +4,22 @@ sr: "0.454"
 eli: "https://fedlex.data.admin.ch/eli/cc/1981/218_218_218"
 title: "Convenzione europea del 10 marzo 1976 sulla protezione degli animali negli allevamenti"
 lang: "it"
-version: "2008-04-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/218_218_218/20080416/it/xml/fedlex-data-admin-ch-eli-cc-1981-218_218_218-20080416-it-xml-2.xml"
+version: "2025-06-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/218_218_218/20250611/it/xml/fedlex-data-admin-ch-eli-cc-1981-218_218_218-20250611-it-xml-1.xml"
 format: "akn"
 ---
 
 0.454
 
-RU **1981** 218, FF **1979** II 113
+<sup></sup>RU **1981** 218, FF **1979** II 113
 
-*Traduzione*[^1]
+*Traduzione*
 
 Convenzione europea<br>sulla protezione degli animali negli allevamenti
 
-Conchiusa a Strasburgo il 10 marzo 1976<br>Approvata dall’Assemblea federale il 26 novembre 1979[^2]<br>Istrumento di ratificazione depositato dalla Svizzera il 24 settembre 1980<br>Entrata in vigore per la Svizzera il 25 marzo 1981
+Conchiusa a Strasburgo il 10 marzo 1976<br>Approvata dall’Assemblea federale il 26 novembre 1979[^1]<br>Istrumento di ratificazione depositato dalla Svizzera il 24 settembre 1980<br>Entrata in vigore per la Svizzera il 25 marzo 1981
 
-(Stato 16 aprile 2008)
+(Stato 11 giugno 2025)
 
 Gli Stati membri del Consiglio d’Europa, firmatari della presente Convenzione,
 
@@ -158,7 +158,7 @@ Fatto a Strasburgo, il 10 marzo 1976, in francese e in inglese, i due testi face
 
 (Seguono le firme)
 
-Campo d’applicazione il 21 agosto 2008
+Campo d’applicazione l’11 giugno 2025
 
 | Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -181,7 +181,7 @@ Campo d’applicazione il 21 agosto 2008
 | Lettonia | 5 giugno | 2007 | 6 dicembre | 2007 |
 | Lituania | 2 marzo | 2004 | 3 settembre | 2004 |
 | Lussemburgo | 19 gennaio | 1979 | 20 luglio | 1979 |
-| Macedonia | 30 marzo | 1994 A | 1° ottobre | 1994 |
+| Macedonia del Nord | 30 marzo | 1994 A | 1° ottobre | 1994 |
 | Malta | 26 marzo | 1991 | 27 settembre | 1991 |
 | Montenegro | 6 giugno | 2006 S | 6 giugno | 2006 |
 | Norvegia | 25 febbraio | 1980 | 26 agosto | 1980 |
@@ -189,15 +189,15 @@ Campo d’applicazione il 21 agosto 2008
 | Polonia | 20 febbraio | 2008 | 21 agosto | 2008 |
 | Portogallo | 20 aprile | 1982 | 21 ottobre | 1982 |
 | Regno Unito* | 8 gennaio | 1979 | 9 luglio | 1979 |
-| [tab]Guernesey | 8 gennaio | 1979 | 9 luglio | 1979 |
-| [tab]Isola di Man | 13 dicembre | 2001 | 13 dicembre | 2001 |
+| Guernesey | 8 gennaio | 1979 | 9 luglio | 1979 |
+| Isola di Man | 13 dicembre | 2001 | 13 dicembre | 2001 |
 | Serbia | 28 febbraio | 2001 A | 29 agosto | 2001 |
 | Slovenia | 20 ottobre | 1992 A | 21 aprile | 1993 |
 | Spagna | 5 maggio | 1988 | 6 novembre | 1988 |
 | Svezia | 7 dicembre | 1977 | 10 settembre | 1978 |
 | Svizzera | 24 settembre | 1980 | 25 marzo | 1981 |
+| Turchia | 14 maggio | 2018 | 15 novembre | 2018 |
 | Ungheria | 30 marzo | 2004 | 1° ottobre | 2004 |
 | * Riserve e dichiarazioni.Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francesi e inglesi si possono consultare sul Sito Internet del Consiglio d’Europa: http://conventions.coe.int/treaty/FR/cadreprincipal.htm od ottenere presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna. |  |  |  |  |
 
-[^1]: Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della presente Raccolta.
-[^2]: Art. 1 cpv. 1 lett. b del DF del 26 nov. 1979 (RU 1981 217).
+[^1]: Art. 1 cpv. 1 lett. b del DF del 26 nov. 1979 (RU 1981 217).
