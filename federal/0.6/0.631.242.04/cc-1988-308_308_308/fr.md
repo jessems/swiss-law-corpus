@@ -4,8 +4,8 @@ sr: "0.631.242.04"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/308_308_308"
 title: "Convention du 20 mai 1987 relative à un régime de transit commun (avec appendices et prot. add.)"
 lang: "fr"
-version: "2025-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/308_308_308/20250201/fr/xml/fedlex-data-admin-ch-eli-cc-1988-308_308_308-20250201-fr-xml.xml"
+version: "2025-06-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/308_308_308/20250612/fr/xml/fedlex-data-admin-ch-eli-cc-1988-308_308_308-20250612-fr-xml.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 28 octobre 1987
 
 Entrée en vigueur le 1<sup>er</sup> janvier 1988
 
-(État le 1<sup>er</sup> février 2025)
+(État le 12 juin 2025)
 
 La République d’Autriche, la République de Finlande, la République d’Islande, le Royaume de Norvège, le Royaume de Suède, la Confédération suisse <br>(ci-après dénommés «pays de l’AELE»)<br>et<br>la Communauté économique européenne <br>(ci-après dénommée «Communauté»),
 
@@ -4017,11 +4017,11 @@ La liste des codes applicables est la suivante:
 | En cas de dispense de garantie (art. 53 de l’appendice I) | 0 | – numéro de certificat de dispense de garantie |
 | En cas de garantie globale | 1 | – numéro de certificat de garantie globale– bureau de douane de garantie |
 | En cas de garantie isolée par caution | 2 | – référence de l’acte de cautionnement– bureau de douane de garantie |
-| En cas de garantie isolée en espèces | 3 | [tab] |
+| En cas de garantie isolée en espèces | 3 |  |
 | En cas de garantie isolée par titres | 4 | – numéro du titre de garantie isolée |
-| En cas de dispense de garantie (art. 11 de l’appendice I) | 6 | [tab] |
-| En cas de dispense de garantie sur la base d’un agrément (art. 10(2)(a) de la Convention) | A. | [tab] |
-| En cas de dispense de garantie pour le parcours entre le bureau de douane de départ et le bureau de douane de passage (art. 10(2)(b) de la Convention) | 7 | [tab] |
+| En cas de dispense de garantie (art. 11 de l’appendice I) | 6 |  |
+| En cas de dispense de garantie sur la base d’un agrément (art. 10(2)(a) de la Convention) | A. |  |
+| En cas de dispense de garantie pour le parcours entre le bureau de douane de départ et le bureau de douane de passage (art. 10(2)(b) de la Convention) | 7 |  |
 | En cas de garantie isolée du type repris sous le point 3 de l’annexe I de l’appendice I | 9 | – référence à l’acte de cautionnement– bureau de de douane de garantie |
 
 Indication des pays
@@ -8336,7 +8336,7 @@ requérante désignée ci-dessus, demande par la présente l’obtention des ren
 | Informations relatives à la personne concernée<sup>1</sup> | Informations relatives à la ou aux <br>créances | Renseignements demandés |  |  |  |
 |---|---|---|---|---|---|
 | a) | Nom et adresse | { | connus<sup>*</sup><br>présumés<sup>1</sup> | – Montant de la ou des créances (y compris éventuellement les intérêts et frais) |  |
-| b) | Informations utiles concernant la personne désignée ci-dessus<br>– débiteur principal<br>– codébiteur<br>– tiers débiteur | – Nature exacte de la ou des créances[tab]– Autres indications |  |  |  |
+| b) | Informations utiles concernant la personne désignée ci-dessus<br>– débiteur principal<br>– codébiteur<br>– tiers débiteur | – Nature exacte de la ou des créances– Autres indications |  |  |  |
 |  |  |  |  | Autres autorités requises |  |
 |  |  |  |  |  | (Signature) |
 |  |  |  |  |  | (Cachet officiel) |
@@ -8369,7 +8369,7 @@ requérante désignée ci-dessus, demande par la présente la notification, conf
 | Informations relatives à la personne concernée<sup>1</sup> | Informations relatives à la ou aux <br>créances | Renseignements demandés |  |  |  |
 |---|---|---|---|---|---|
 | a) | Nom et adresse | { | connus<sup>*</sup><br>présumés<sup>*</sup> | – Montant de la ou des créances (y compris éventuellement les intérêts et frais) |  |
-| b) | Informations utiles concernant la personne désignée ci-dessus<br>– débiteur principal<br>– codébiteur<br>– tiers débiteur | – Nature exacte de la ou des créances[tab]– Autres indications |  |  |  |
+| b) | Informations utiles concernant la personne désignée ci-dessus<br>– débiteur principal<br>– codébiteur<br>– tiers débiteur | – Nature exacte de la ou des créances– Autres indications |  |  |  |
 |  |  |  |  | Autres autorités requises |  |
 |  |  |  |  |  | (Signature) |
 |  |  |  |  |  | (Cachet officiel) |
@@ -8430,10 +8430,11 @@ requérante désignée ci-dessus, demande par la présente:
 | <sup>1</sup> | Personne physique ou morale |  |  |  |  |  |  |  |
 | <sup>2</sup> | En cas de titre exécutoire global, indiquer le montant des créances de nature différente. |  |  |  |  |  |  |  |
 
-Champ d’application le 25 février 2021
+Champ d’application le 12 juin 2025
 
 | États parties | Ratification<br>Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
+| Géorgie | 19 décembre | 2024 A | 1<sup>er</sup> février | 2025 |
 | Islande <sup>a</sup> | 28 octobre | 1987 | 1<sup>er</sup> janvier | 1988 |
 | Macédoine du Nord | 28 mai | 2015 A | 1<sup>er</sup> juillet | 2015 |
 | Norvège <sup>a</sup> | 31 juillet | 1987 | 1<sup>er</sup> janvier | 1988 |
@@ -8441,8 +8442,9 @@ Champ d’application le 25 février 2021
 | Serbie | 9 décembre | 2015 A | 1<sup>er</sup> février | 2016 |
 | Suisse <sup>a</sup> | 28 octobre | 1987 | 1<sup>er</sup> janvier | 1988 |
 | Turquie | 1<sup>er</sup> décembre | 2012 A | 1<sup>er</sup> décembre | 2012 |
+| Ukraine* | 31 août | 2022 A | 1<sup>er</sup> octobre | 2022 |
 | Union européenne (UE)<sup>b</sup> | 15 juin | 1987 | 1<sup>er</sup> janvier | 1988 |
-| <sup>a</sup> Membre de l’AELE.<sup>b</sup> Membres de l’Union européenne: Allemagne, Autriche, Belgique, Bulgarie, Chypre, Croatie, Danemark, Espagne, Estonie, Finlande, France, Grèce, Hongrie, Irlande, Italie, Lettonie, Lituanie, Luxembourg, Malte, Pays-Bas, Pologne, Portugal, République tchèque, Roumanie, Slovaquie, Slovénie, Suède. |  |  |  |  |
+| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en anglais pourront être consultés à l’adresse du site Internet du Conseil de l’Union européenne: www.consilium.europa.eu/de/documents/treaties-agreements/agreement/?id=1987015 ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Membre de l’AELE.<sup>b</sup> Membres de l’Union européenne: Allemagne, Autriche, Belgique, Bulgarie, Chypre, Croatie, Danemark, Espagne, Estonie, Finlande, France, Grèce, Hongrie, Irlande, Italie, Lettonie, Lituanie, Luxembourg, Malte, Pays-Bas, Pologne, Portugal, République tchèque, Roumanie, Slovaquie, Slovénie, Suède. |  |  |  |  |
 
 [^1]: Cette Conv. comprenait primitivement les parties contractantes suivantes: la CEE, la République d’Autriche, la République de Finlande, la République d’Islande, le Royaume de Norvège, le Royaume de Suède et la Confédération suisse. La République d’Autriche, la République de Finlande et le Royaume de Suède ont adhéré aux Communautés européennes le 1er janv. 1995 et, depuis cette date, ne sont plus des parties contractantes autonomes à la Conv. La Pologne, la Slovaquie, la Tchéquie et la Hongrie ont adhéré à la Conv. le 1er juil. 1996 (RO 1996 2508). Suite à leur adhésion à l’UE, ces 4 pays ne sont plus des parties contractantes autonomes à la Conv. depuis le 1er mai 2004. Sont également parties contractantes la République de Croatie depuis le 1er juil. 2012 (RO 2013 81), la République de Turquie depuis le 1er déc. 2012 (RO 2013 827), la Macédoine depuis le 1er juil 2015 (RO 2015 5967) et la Serbie depuis le 1er fév. 2016 (RO 2016 535).
 [^2]: Art. 1 al. 1 let. b de l’AF du 8 oct. 1987 (RO 1988 300).
