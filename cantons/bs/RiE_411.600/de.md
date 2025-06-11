@@ -3,2252 +3,697 @@ jurisdiction: "BS"
 number: "RiE 411.600"
 title: "Ordnung für die Schulen der Gemeinden Bettingen und Riehen"
 lang: "de"
-version: "2024-06-06"
-source: "https://www.lexfind.ch/tolv/240920/de"
+version: "2025-06-12"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20411.600/versions/6597/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4921"
-format: "pdf"
+format: "lexwork"
 ---
 
 RiE 411.600
 
-Schulordnung
-
 Ordnung für die Schulen der Gemeinden Bettingen und Riehen
+
 (Schulordnung)
-Vom 25. März 2009 (Stand 6. Juni 2024)
+
+Vom 25. März 2009 (Stand 12. Juni 2025)
+
 Der Einwohnerrat Riehen
-erlässt, auf Antrag des Gemeinderats und der Sachkommission für Bildung, Soziales und Sport
-(BSS) sowie gestützt auf §§ 2, 4, 16, 23 und 64 des Schulgesetzes des Kantons Basel-Stadt vom 4.
-April 1929 1) und in Umsetzung des Vertrags betreffend die Zusammenarbeit der Gemeinden Bettingen
-und Riehen für den Betrieb und die Finanzierung ihrer Schulen (Schulvertrag) vom 6. Januar 2009 2)
-folgende Ordnung:
-
-I. Allgemeines
-§ 1
-
-Zweck und Geltungsbereich
-
-Diese Ordnung regelt die Führung und Organisation der öffentlichen Schulen der Gemeinden Bettingen und Riehen.
-2
-Sie regelt ausserdem die kommunalen Arbeitsverträge der Lehrpersonen, der Fachpersonen und der
-Mitarbeiterinnen und Mitarbeiter der Schulverwaltung, sofern abweichende Regelungen vom kommunalen Personal- und Lohnrecht erforderlich sind. *
-1
 
-§ 2
-
-Begriffe
-
-Als Gemeindeschulen gelten die von den Gemeinden Bettingen und Riehen geführten öffentlichen
-Kindergärten und Primarschulen.
-2
-Als Schülerinnen und Schüler gelten Kinder, welche den Kindergarten oder die Primarschule besuchen.
-3
-Als Eltern gelten die Erziehungsberechtigten.
-4
-Als Lehrpersonen gelten alle Personen, welche für den Regel- und Förderunterricht oder für die
-Heilpädagogik in den Gemeindeschulen zuständig sind. *
-4bis
-Als Fachpersonen gelten alle Personen, die für Logopädie, Psychomotorik, Sozialpädagogik oder
-Betreuung zuständig sind. *
-5
-Als Mitarbeiterinnen und Mitarbeiter der Schulverwaltung gelten alle übrigen Personen.
-6
-Als Konferenzen gelten insbesondere die Schulkonferenzen, die Schulstufenkonferenzen sowie die
-Fachkonferenzen.
-7
-Der Schulausschuss ist ein gemäss Schulvertrag eingesetzter Ausschuss der Gemeinden Bettingen
-und Riehen.
-8
-Die Schulrekurskommission ist eine gemäss Schulvertrag eingesetzte Rekursinstanz, welche anstelle
-der Gemeinderäte über Schulrekurse entscheidet.
-1
-
-§ 3
-
-Qualitätssicherung
-
-Das kantonale Rahmenkonzept für Qualitätsmanagement an den Schulen des Kantons Basel-Stadt ist
-auch für die Gemeindeschulen verbindlich.
-2
-Die Gemeinden Bettingen und Riehen sorgen für die Unterstützung und fachliche Beratung der Lehr personen und Fachpersonen. *
-3
-Die Gemeindeschulen vernetzen sich untereinander.
-1
-
-1)
-2)
+erlässt, auf Antrag des Gemeinderats und der Sachkommission für Bildung, Soziales und Sport (BSS) sowie gestützt auf §§ 2, 4, 16, 23 und 64 des Schulgesetzes des Kantons Basel-Stadt vom 4. April 1929[^1] und in Umsetzung des Vertrags betreffend die Zusammenarbeit der Gemeinden Bettingen und Riehen für den Betrieb und die Finanzierung ihrer Schulen (Schulvertrag) vom 6. Januar 2009[^2] folgende Ordnung: \*
 
-SG 410.100; massgeblich sind namentlich die Änderungen des Schulgesetzes vom 6. 6. 2007 und 20. 2. 2008, mit Wirksamkeit per 1. 8. 2009.
-RiE 411.500 / BeE 411.500.
+# I. Allgemeines
 
-1
-
-RiE 411.600
-
-Schulordnung
-
-II. Organisation der Gemeindeschulen
-§ 4
-1
-2
-
-Die Gemeinden Bettingen und Riehen tragen die Gemeindeschulen gemeinsam.
-Die Aufgaben der beiden Gemeinderäte sind im Schulvertrag geregelt.
-
-§ 5
-1
-
-Trägerschaft der Gemeindeschulen
-
-Zuständige Gemeindeverwaltung
-
-Gemeindeschulen sind gemäss Schulvertrag in die Gemeindeverwaltung Riehen eingegliedert.
-
-§ 6
-
-Zuständige Verwaltungsabteilung
-
-Die Leitung der zuständigen Verwaltungsabteilung der Gemeinde Riehen trägt die operative Gesamtverantwortung für die Gemeindeschulen und führt das Sekretariat des Schulausschusses Bettingen /
-Riehen.
-1
-
-§ 7
-
-Aufgaben *
-
-Die Gemeindeschulen unterstehen der zuständigen Abteilungsleitung. *
-Sie ist im Rahmen der verwaltungsinternen Bestimmungen verantwortlich für den Betrieb der
-Gemeindeschulen und die Personalführung sowie Personalentwicklung der direkt unterstellten Mitarbeiterinnen und Mitarbeiter.
-3
-…*
-4
-…*
-5
-…*
-1
-2
-
-§ 8
-
-Schulleitung
-
-Die Schulleitungen unterstehen der zuständigen Abteilungsleitung. *
-Die Aufgaben richten sich nach dem kantonalen Recht.
-3
-Sie sind als direkte Vorgesetzte federführend bei der Begründung, Änderung und Beendigung des
-Arbeitsverhältnisses der Lehrpersonen und der ihnen direkt unterstellten Fachpersonen und Mitarbeiterinnen und Mitarbeiter der Schulverwaltung. Ihre Anträge sind der zuständigen Abteilungsleitung zur
-Genehmigung vorzulegen. *
-4
-Sie sind zudem für die Personalführung und Personalentwicklung verantwortlich und beraten und unterstützen die Lehrpersonen und Fachpersonen bei der Erfüllung des Berufsauftrags. Vorbehalten
-bleibt § 19. *
-5
-Der Gemeinderat regelt das Weitere in einem Reglement.
-1
-2
-
-§ 9
-
-Schulleitungssitzung
-
-Die Leitungen der einzelnen Schulen kommen regelmässig zu Schulleitungssitzungen zusammen.
-In den Schulleitungssitzungen werden allgemeine Fragen des Schulbetriebs und mögliche Massnahmen zur Qualitätssicherung und Weiterentwicklung der Gemeindeschulen behandelt. Die Schulleitungssitzung gibt sich eine Geschäftsordnung, welche von der zuständigen Verwaltungsabteilung zu
-genehmigen ist.
-3
-Die Schulleitungssitzung steht unter dem Vorsitz der zuständigen Abteilungsleitung. *
-1
-2
-
-§ 10
-
-Schulsitzungen
-
-Die Lehrpersonen, die Fachpersonen und die übrigen Mitarbeiterinnen und Mitarbeiter der Schulstandorte kommen in Schulsitzungen zusammen, um pädagogische und betriebliche Themen zu behandeln. *
-2
-Die Schulsitzungen werden von der Schulleitung einberufen und stehen unter ihrem Vorsitz.
-1
-
-2
-
-RiE 411.600
-
-Schulordnung
-
-§ 11
-
-Mitglieder der Schulräte
-
-Jeder Schulrat besteht aus einer externen Präsidentin oder einem externen Präsidenten, fünf bis sieben externen Mitgliedern und drei internen Mitgliedern. *
-2
-Der Gemeinderat regelt die Zusammensetzung in einem Reglement.
-2bis
-Die Präsidentin oder der Präsident sowie die vom Gemeinderat gewählten schulexternen Mitglieder
-dürfen weder eigene Kinder in der Schule noch verwandtschaftliche oder partnerschaftliche Beziehungen zu Schulleitungsmitgliedern der Schule haben. *
-3
-Der Gemeinderat achtet bei der Wahl der von ihm gewählten externen Schulratsmitglieder auf eine
-angemessene Berücksichtigung der im Einwohnerrat vertretenen Parteien, des Alters der Kandidierenden sowie der freien Sitze und sorgt für eine Vertretung beider Geschlechter. *
-4
-Der Gemeinderat weist den von der zuständigen Sachkommission des Einwohnerrats delegierten
-Mitgliedern einen Schulstandort unter Berücksichtigung der Kriterien gemäss Abs. 3 zu. *
-5
-Die Entschädigung der schulexternen Mitglieder der Schulräte richtet sich nach dem kantonalen
-Recht. *
-1
-
-§ 12
-
-Aufgaben und Befugnisse der Schulräte
-
-Die Schulräte begleiten und beraten als externe Gremien die Schule.
-Sie pflegen den Dialog zwischen den internen und externen Anspruchsgruppen bzw. zwischen der
-Schule und der Gesellschaft. Sie haben keine Aufsichtsfunktion. *
-3
-Die Schulratspräsidien vermitteln in Konfliktfällen aus dem Schulbetrieb zwischen den Betroffenen,
-wenn im direkten Schulumfeld zuvor keine Klärung gefunden werden konnte und alle Betroffenen und
-die Schulleitung einverstanden sind. Sie geben eine Empfehlung zur Lösung ab. *
-4
-Die Schulratspräsidien stellen die Vernetzung zwischen den Schulräten sicher und verfassen jährlich
-einen gemeinsamen Bericht zu Handen der Gemeinden Bettingen und Riehen. *
-5
-Die schulexternen Mitglieder haben zusätzlich folgende Aufgaben und Befugnisse:
-a) *
-Sie besuchen regelmässig die Schule, insbesondere den Unterricht und die Betreuungsangebote, die Elternabende, die Schulsitzungen und die Schulanlässe, und verschaffen sich
-dadurch einen Einblick in die Arbeit der Schule. Davon ausgenommen sind Therapiestunden. Sie geben Rückmeldungen zu ihren Eindrücken und 3) richten sie an die Lehrpersonen und an die Schulleitung.
-b)
-Sie genehmigen das Schulleitbild.
-c) *
-Sie können Anfragen und Anträge an die Schulleitung oder an die zuständige Abteilungsleitung richten.
-d)
-Sie können eine Schulsitzung beantragen und die Behandlung eines Geschäfts verlangen.
-e)
-Sie werden von den zuständigen Behörden der Gemeinde zur Vernehmlassung eingeladen, auch bei Vernehmlassungen des Kantons.
-f)
-Die Präsidentin oder der Präsident gibt vor der Anstellung eines Schulleitungsmitglieds
-ihre oder seine Stellungnahme ab.
-1
-2
-
-6
-7
-
-Die schulinternen Mitglieder haben bei Aufgaben gemäss Abs. 5 beratende Stimme.
-Der Gemeinderat regelt das Weitere in einem Reglement.
+###### § 1 Zweck und Geltungsbereich
 
-§ 12a *
+<sup>1</sup> Diese Ordnung regelt die Führung und Organisation der öffentlichen Schulen der Gemeinden Bettingen und Riehen.
 
-Berichterstattung und Verschwiegenheit
+<sup>2</sup> Sie regelt ausserdem die kommunalen Arbeitsverträge der Lehrpersonen, der Fachpersonen und der Mitarbeiterinnen und Mitarbeiter der Schulverwaltung, sofern abweichende Regelungen vom kommunalen Personal- und Lohnrecht erforderlich sind. \*
 
-Die Delegierten im Schulrat informieren ihre eigenen Gruppierungen in angemessener Weise. Der
-Schulrat beschliesst die Art und Weise der Information.
-2
-Die Weitergabe von Informationen oder Personendaten über Schülerinnen und Schüler, Mitarbeitende der Gemeindeschulen sowie Erziehungsberechtigte ist nur zulässig, wenn dies für die Aufgabenerfüllung des Schulrats notwendig ist und kein Gesetz oder überwiegende öffentliche bzw. private Interessen entgegenstehen.
-3
-Die Protokolle des Schulrats sind nicht öffentlich zugänglich.
-1
+###### § 2 Begriffe
 
-3)
+<sup>1</sup> Als Gemeindeschulen gelten die von den Gemeinden Bettingen und Riehen geführten öffentlichen Kindergärten und Primarschulen.
 
-Die Konjunktion «und» wurde auf Anweisung der Gemeinde Riehen redaktionell ergänzt.
+<sup>2</sup> Als Schülerinnen und Schüler gelten Kinder, welche den Kindergarten oder die Primarschule besuchen.
 
-3
+<sup>3</sup> Als Eltern gelten die Erziehungsberechtigten.
 
-RiE 411.600
+<sup>4</sup> Als Lehrpersonen gelten alle Personen, welche für den Regel- und Förderunterricht oder für die Heilpädagogik in den Gemeindeschulen zuständig sind. \*
 
-Schulordnung
+<sup>4<sup>bis</sup></sup> Als Fachpersonen gelten alle Personen, die für Logopädie, Psychomotorik, Sozialpädagogik oder Betreuung zuständig sind. \*
 
-Bei Konflikten in der Schule sind die Präsidien und die Schulratsmitglieder zur Verschwiegenheit
-verpflichtet.
-5
-Nach Beendigung des Amts übergeben alle Mitglieder und Delegierten Dokumente, die sie im Zusammenhang mit ihrem Amt erhalten haben, der zuständigen Abteilungsleitung. Sie sind weiterhin zur
-Verschwiegenheit verpflichtet.
-4
+<sup>5</sup> Als Mitarbeiterinnen und Mitarbeiter der Schulverwaltung gelten alle übrigen Personen.
 
-§ 12b *
+<sup>6</sup> Als Konferenzen gelten insbesondere die Schulkonferenzen, die Schulstufenkonferenzen sowie die Fachkonferenzen.
 
-Ausstand
+<sup>7</sup> Der Schulausschuss ist ein gemäss Schulvertrag eingesetzter Ausschuss der Gemeinden Bettingen und Riehen.
 
-Bei persönlicher Betroffenheit oder bei Befangenheit aus anderen Gründen treten die Schulratsmitglieder in den Ausstand und nehmen an der Beratung nicht teil.
-1
+<sup>8</sup> Die Schulrekurskommission ist eine gemäss Schulvertrag eingesetzte Rekursinstanz, welche anstelle der Gemeinderäte über Schulrekurse entscheidet.
 
-III. Betrieb der Gemeindeschulen
-§ 13
+###### § 3 Qualitätssicherung
 
-Schulpflicht, Schulbetrieb, Rechte und Pflichten
+<sup>1</sup> Das kantonale Rahmenkonzept für Qualitätsmanagement an den Schulen des Kantons Basel-Stadt ist auch für die Gemeindeschulen verbindlich.
 
-Für die Schulpflicht, den Schulbetrieb sowie die Rechte und Pflichten der Schülerinnen und Schüler
-und deren Eltern kommt kantonales Recht zur Anwendung, sofern die Schulordnung nichts Abweichendes regelt.
-2
-Der Gemeinderat regelt die Zuständigkeit für Entscheide, welche Schülerinnen und Schüler betreffen,
-in einem Reglement.
-1
+<sup>2</sup> Die Gemeinden Bettingen und Riehen sorgen für die Unterstützung und fachliche Beratung der Lehrpersonen und Fachpersonen. \*
 
-§ 14
+<sup>3</sup> Die Gemeindeschulen vernetzen sich untereinander.
 
-Aufnahme in die Gemeindeschulen
+# II. Organisation der Gemeindeschulen
 
-Die Gemeindeschulen stehen den in den Gemeinden Bettingen und Riehen wohnhaften Kindern offen.
-1
+###### § 4 Trägerschaft der Gemeindeschulen
 
-§ 15
+<sup>1</sup> Die Gemeinden Bettingen und Riehen tragen die Gemeindeschulen gemeinsam.
 
-Kinder mit auswärtigem Wohnsitz
+<sup>2</sup> Die Aufgaben der beiden Gemeinderäte sind im Schulvertrag geregelt.
 
-In Ausnahmefällen können Kinder mit Wohnsitz ausserhalb von Bettingen und Riehen aufgenommen
-werden.
-2
-Der Gemeinderat regelt das zu entrichtende Schulgeld in einem Reglement.
-1
+###### § 5 Zuständige Gemeindeverwaltung
 
-§ 16
-1
-2
+<sup>1</sup> Gemeindeschulen sind gemäss Schulvertrag in die Gemeindeverwaltung Riehen eingegliedert.
 
-Unterrichts- und Öffnungszeiten
+###### § 6 Zuständige Verwaltungsabteilung
 
-Die wöchentliche Unterrichtszeit richtet sich nach den kantonalen Bestimmungen.
-Der Gemeinderat regelt die Öffnungszeiten der Primarschulen und Kindergärten in einem Reglement.
+<sup>1</sup> Die Leitung der zuständigen Verwaltungsabteilung der Gemeinde Riehen trägt die operative Gesamtverantwortung für die Gemeindeschulen und führt das Sekretariat des Schulausschusses Bettingen / Riehen.
 
-§ 17
+###### § 7 Aufgaben \*
 
-Zuteilungen
+<sup>1</sup> Die Gemeindeschulen unterstehen der zuständigen Abteilungsleitung. \*
 
-Die Zuständigkeit für die Zuteilungen der Kinder in die einzelnen Kindergärten und Primarschulen
-regelt der Gemeinderat in einem Reglement.
-1
+<sup>2</sup> Sie ist im Rahmen der verwaltungsinternen Bestimmungen verantwortlich für den Betrieb der Gemeindeschulen und die Personalführung sowie Personalentwicklung der direkt unterstellten Mitarbeiterinnen und Mitarbeiter.
 
-IV. Besondere Bestimmungen für die Arbeitsverhältnisse im Schulbereich
-(IV.)1. Anstellungsinstanzen im Schulbereich 4)
-§ 18
-1
+<sup>3</sup> … \*
 
-Der Gemeinderat legt die Anstellungsinstanzen in einem Reglement fest.
+<sup>4</sup> … \*
 
-(IV.)2. Besondere personalrechtliche Regelungen für die Lehrpersonen
-§ 19
+<sup>5</sup> … \*
 
-Anstellungsvoraussetzung
+###### § 8 Schulleitung
 
-Die beruflichen Voraussetzungen für die Anstellung von Lehrpersonen richten sich nach dem kantonalen Recht.
-1
+<sup>1</sup> Die Schulleitungen unterstehen der zuständigen Abteilungsleitung. \*
 
-4)
+<sup>2</sup> Die Aufgaben richten sich nach dem kantonalen Recht.
 
-Softwarebedingte, redaktionelle Einfügung von Gliederungsbuchstaben oder -ziffern.
+<sup>3</sup> Sie sind als direkte Vorgesetzte federführend bei der Begründung, Änderung und Beendigung des Arbeitsverhältnisses der Lehrpersonen und der ihnen direkt unterstellten Fachpersonen und Mitarbeiterinnen und Mitarbeiter der Schulverwaltung. Ihre Anträge sind der zuständigen Abteilungsleitung zur Genehmigung vorzulegen. \*
 
-4
+<sup>4</sup> Sie sind zudem für die Personalführung und Personalentwicklung verantwortlich und beraten und unterstützen die Lehrpersonen und Fachpersonen bei der Erfüllung des Berufsauftrags. Vorbehalten bleibt § 19. \*
 
-RiE 411.600
+<sup>5</sup> Der Gemeinderat regelt das Weitere in einem Reglement.
 
-Schulordnung
+###### § 9 Schulleitungssitzung
 
-§ 20
-1
-2
+<sup>1</sup> Die Leitungen der einzelnen Schulen kommen regelmässig zu Schulleitungssitzungen zusammen.
 
-Berufsauftrag
+<sup>2</sup> In den Schulleitungssitzungen werden allgemeine Fragen des Schulbetriebs und mögliche Massnahmen zur Qualitätssicherung und Weiterentwicklung der Gemeindeschulen behandelt. Die Schulleitungssitzung gibt sich eine Geschäftsordnung, welche von der zuständigen Verwaltungsabteilung zu genehmigen ist.
 
-Der Berufsauftrag und die Gestaltung der Arbeitszeit richten sich nach dem kantonalen Recht.
-Vorbehalten bleiben die §§ 21 bis 23 dieser Ordnung.
+<sup>3</sup> Die Schulleitungssitzung steht unter dem Vorsitz der zuständigen Abteilungsleitung. \*
 
-§ 21
+###### § 10 Schulsitzungen
 
-Jährliche Gesamtarbeitszeit
+<sup>1</sup> Die Lehrpersonen, die Fachpersonen und die übrigen Mitarbeiterinnen und Mitarbeiter der Schulstandorte kommen in Schulsitzungen zusammen, um pädagogische und betriebliche Themen zu behandeln. \*
 
-Die jährliche Gesamtarbeitszeit der Lehrpersonen entspricht jener der vom Kanton angestellten Lehrpersonen. *
-2
-Der Gemeinderat regelt die Einzelheiten der Arbeitszeit der Lehrpersonen in einem Reglement.
-1
+<sup>2</sup> Die Schulsitzungen werden von der Schulleitung einberufen und stehen unter ihrem Vorsitz.
 
-§ 22 *
-1
+###### § 11 Mitglieder der Schulräte
 
-Ferien
+<sup>1</sup> Jeder Schulrat besteht aus einer externen Präsidentin oder einem externen Präsidenten, fünf bis sieben externen Mitgliedern und drei internen Mitgliedern. \*
 
-Lehrpersonen haben folgende Ferienansprüche:
-a)
-bis zum 49. Altersjahr: 25 Tage;
-b)
-vom 50. bis 59. Altersjahr: 28 Tage;
-c)
-ab dem 60. Altersjahr: 32 Tage.
+<sup>2</sup> Der Gemeinderat regelt die Zusammensetzung in einem Reglement.
 
-Darin enthalten ist jeweils der Bezug eines Ferientags für den schulfreien Freitag nach Auffahrt.
-Vom Ferienanspruch sind jeweils 4 Wochen in den Schulferien zu beziehen. Der Gemeinderat regelt
-den Bezug der restlichen Ferientage sowie weitere Ausnahmen in einem Reglement.
-2
-3
+<sup>2<sup>bis</sup></sup> Die Präsidentin oder der Präsident sowie die vom Gemeinderat gewählten schulexternen Mitglieder dürfen weder eigene Kinder in der Schule noch verwandtschaftliche oder partnerschaftliche Beziehungen zu Schulleitungsmitgliedern der Schule haben. \*
 
-§ 23
+<sup>3</sup> Der Gemeinderat achtet bei der Wahl der von ihm gewählten externen Schulratsmitglieder auf eine angemessene Berücksichtigung der im Einwohnerrat vertretenen Parteien, des Alters der Kandidierenden sowie der freien Sitze und sorgt für eine Vertretung beider Geschlechter. \*
 
-Altersentlastung
+<sup>4</sup> Der Gemeinderat weist den von der zuständigen Sachkommission des Einwohnerrats delegierten Mitgliedern einen Schulstandort unter Berücksichtigung der Kriterien gemäss Abs. 3 zu. \*
 
-Ab dem Schuljahr, welches der Vollendung des 57. Altersjahres folgt, reduziert sich die Anzahl Lektionen à 45 Minuten bei einem 100%-igen Pensum wie folgt: *
-a) *
-bei Kindergartenlehrpersonen von 32 auf 30 Lektionen;
-b) *
-bei Lehrpersonen der Primarschule von 28 auf 26 Lektionen.
-1
+<sup>5</sup> Die Entschädigung der schulexternen Mitglieder der Schulräte richtet sich nach dem kantonalen Recht. \*
 
-Teilzeitmitarbeitende haben Anrecht auf eine anteilmässige Pensenreduktion. Sie wird auf ganze
-Lektionen auf- oder abgerundet.
-2
+###### § 12 Aufgaben und Befugnisse der Schulräte
 
-(IV.)3. Besondere lohnrechtliche Regelungen für die Lehrpersonen
-§ 24
+<sup>1</sup> Die Schulräte begleiten und beraten als externe Gremien die Schule.
 
-Mitarbeiterförderungssystem
+<sup>2</sup> Sie pflegen den Dialog zwischen den internen und externen Anspruchsgruppen bzw. zwischen der Schule und der Gesellschaft. Sie haben keine Aufsichtsfunktion. \*
 
-Die Lehrpersonen nehmen teil am Mitarbeiterförderungssystem. Der individuelle Leistungsbeitrag
-hat indessen keinen Einfluss auf die Lohnentwicklung.
-1
+<sup>3</sup> Die Schulratspräsidien vermitteln in Konfliktfällen aus dem Schulbetrieb zwischen den Betroffenen, wenn im direkten Schulumfeld zuvor keine Klärung gefunden werden konnte und alle Betroffenen und die Schulleitung einverstanden sind. Sie geben eine Empfehlung zur Lösung ab. \*
 
-§ 25
-1
+<sup>4</sup> Die Schulratspräsidien stellen die Vernetzung zwischen den Schulräten sicher und verfassen jährlich einen gemeinsamen Bericht zu Handen der Gemeinden Bettingen und Riehen. \*
 
-Das individuelle Gehalt von Lehrpersonen entwickelt sich gemäss § 9 Abs. 2 der Lohnordnung. *
+<sup>5</sup> Die schulexternen Mitglieder haben zusätzlich folgende Aufgaben und Befugnisse:
 
-§ 26
-1
+- a) \* Sie besuchen regelmässig die Schule, insbesondere den Unterricht und die Betreuungsangebote, die Elternabende, die Schulsitzungen und die Schulanlässe, und verschaffen sich dadurch einen Einblick in die Arbeit der Schule. Davon ausgenommen sind Therapiestunden. Sie geben Rückmeldungen zu ihren Eindrücken und[^3] richten sie an die Lehrpersonen und an die Schulleitung.
+- b) Sie genehmigen das Schulleitbild.
+- c) \* Sie können Anfragen und Anträge an die Schulleitung oder an die zuständige Abteilungsleitung richten.
+- d) Sie können eine Schulsitzung beantragen und die Behandlung eines Geschäfts verlangen.
+- e) Sie werden von den zuständigen Behörden der Gemeinde zur Vernehmlassung eingeladen, auch bei Vernehmlassungen des Kantons.
+- f) Die Präsidentin oder der Präsident gibt vor der Anstellung eines Schulleitungsmitglieds ihre oder seine Stellungnahme ab.
 
-Lohnentwicklung
+<sup>6</sup> Die schulinternen Mitglieder haben bei Aufgaben gemäss Abs. 5 beratende Stimme.
 
-Zuschläge und Vergütungen
+<sup>7</sup> Der Gemeinderat regelt das Weitere in einem Reglement.
 
-Die §§ 15 und 16 der Lohnordnung sind nicht anwendbar.
+###### § 12a \* Berichterstattung und Verschwiegenheit
 
-§ 27
+<sup>1</sup> Die Delegierten im Schulrat informieren ihre eigenen Gruppierungen in angemessener Weise. Der Schulrat beschliesst die Art und Weise der Information.
 
-Stellvertretungen von Lehrpersonen und Aushilfen
+<sup>2</sup> Die Weitergabe von Informationen oder Personendaten über Schülerinnen und Schüler, Mitarbeitende der Gemeindeschulen sowie Erziehungsberechtigte ist nur zulässig, wenn dies für die Aufgabenerfüllung des Schulrats notwendig ist und kein Gesetz oder überwiegende öffentliche bzw. private Interessen entgegenstehen.
 
-Bei Stellvertretungen von beurlaubten oder entlasteten Lehrpersonen kommt § 19 der Lohnordnung
-nicht zur Anwendung.
-2
-Die Stellvertretung von Lehrpersonen ist nach Möglichkeit Lehrpersonen mit entsprechendem Fähigkeitsausweis zu übertragen, die bereits in den Gemeindeschulen tätig sind. Ist dies nicht möglich, soll
-die Stellvertretung durch eine externe Lehrperson wahrgenommen werden.
-2bis
-Nur in Ausnahmefällen wird eine Fachperson Logopädie oder Psychomotorik für eine Stellvertretung eingesetzt. *
-3
-Externe Lehrpersonen als Stellvertretungen werden privatrechtlich angestellt. Dauert die Stellvertretung mehr als zwei Monate, wird ein öffentlichrechtliches Arbeitsverhältnis vereinbart.
-1
+<sup>3</sup> Die Protokolle des Schulrats sind nicht öffentlich zugänglich.
 
-5
+<sup>4</sup> Bei Konflikten in der Schule sind die Präsidien und die Schulratsmitglieder zur Verschwiegenheit verpflichtet.
 
-RiE 411.600
+<sup>5</sup> Nach Beendigung des Amts übergeben alle Mitglieder und Delegierten Dokumente, die sie im Zusammenhang mit ihrem Amt erhalten haben, der zuständigen Abteilungsleitung. Sie sind weiterhin zur Verschwiegenheit verpflichtet.
 
-Schulordnung
+###### § 12b \* Ausstand
 
-In Ausnahmefällen kann eine Aushilfe ohne entsprechenden Abschluss die Stellvertretung einer
-Lehrperson übernehmen. Diese Stellvertretung wird privatrechtlich vereinbart, sofern die Aushilfe
-nicht schon in den Gemeindeschulen tätig ist. *
-5
-Der Gemeinderat regelt die Lohnansätze für Stellvertretungen und Aushilfen in einem Reglement. *
-4
+<sup>1</sup> Bei persönlicher Betroffenheit oder bei Befangenheit aus anderen Gründen treten die Schulratsmitglieder in den Ausstand und nehmen an der Beratung nicht teil.
 
-§ 28
+# III. Betrieb der Gemeindeschulen
 
-Entschädigung für Arbeit in Arbeitsgruppen
+###### § 13 Schulpflicht, Schulbetrieb, Rechte und Pflichten
 
-Die Mitwirkung von Lehrpersonen in Arbeitsgruppen der eigenen Schule ist im Rahmen des Berufsauftrags abgegolten und wird nicht zusätzlich entschädigt.
-2
-Die Mitarbeit in Arbeitsgruppen auf übergeordneter Ebene wird entschädigt, wenn sie in der unterrichtsfreien Zeit geleistet wird.
-3
-Der Gemeinderat regelt das Weitere in einem Reglement.
-1
+<sup>1</sup> Für die Schulpflicht, den Schulbetrieb sowie die Rechte und Pflichten der Schülerinnen und Schüler und deren Eltern kommt kantonales Recht zur Anwendung, sofern die Schulordnung nichts Abweichendes regelt.
 
-(IV.)4. Besondere personal- und lohnrechtliche Regelungen für Fachpersonen Logopädie und
-Psychomotorik *
-§ 28a *
-Die §§ 20 Abs. 1, 21 und 22 sowie die §§ 24 bis 26 und 28 gelten auch für die Fachpersonen Logopädie und Psychomotorik. *
-1
+<sup>2</sup> Der Gemeinderat regelt die Zuständigkeit für Entscheide, welche Schülerinnen und Schüler betreffen, in einem Reglement.
 
-V. Verschiedene Bestimmungen
-§ 29
+###### § 14 Aufnahme in die Gemeindeschulen
 
-Versicherungen
+<sup>1</sup> Die Gemeindeschulen stehen den in den Gemeinden Bettingen und Riehen wohnhaften Kindern offen.
 
-Die Gemeinde Riehen ist, in Ergänzung zu den Leistungen einer Krankenversicherung, für eine angemessene Versicherung der Schülerinnen und Schüler gegen Unfälle in den Gemeindeschulen sowie
-auf dem Schulweg besorgt.
-2
-Der Abschluss einer Haftpflichtversicherung zur Deckung allfälliger von den Schülerinnen und Schülern in den Gemeindeschulen sowie auf dem Schulweg verursachter Schäden ist Sache der Eltern.
-1
+###### § 15 Kinder mit auswärtigem Wohnsitz
 
-VI. Ausführungsbestimmungen
-§ 30
-1
-2
+<sup>1</sup> In Ausnahmefällen können Kinder mit Wohnsitz ausserhalb von Bettingen und Riehen aufgenommen werden.
 
-Der Gemeinderat erlässt weitere erforderliche Ausführungsbestimmungen.
-Er regelt insbesondere
-a)
-den Betrieb;
-b)
-die Arbeitszeit von Lehrpersonen mit einem besonderen Auftrag;
-c)
-die ausserordentliche Entlastung;
-d) *
-die Weiterbildung der Lehrpersonen und Fachpersonen;
-e) *
-das Bearbeiten von Personendaten von Lehrpersonen, Fachpersonen, Mitarbeiterinnen
-und Mitarbeitern der Schulverwaltung sowie Schülerinnen und Schülern.
+<sup>2</sup> Der Gemeinderat regelt das zu entrichtende Schulgeld in einem Reglement.
 
-VII. Rechtsmittel
-§ 31
+###### § 16 Unterrichts- und Öffnungszeiten
 
-Rekursmöglichkeiten
+<sup>1</sup> Die wöchentliche Unterrichtszeit richtet sich nach den kantonalen Bestimmungen.
 
-Gegen Verfügungen der zuständigen Stelle der Gemeindeverwaltung Riehen betreffend Schülerinnen
-und Schüler der Gemeindeschulen oder betreffend Kinder, die in die Gemeindeschulen aufzunehmen
-sind, kann Rekurs an die Schulrekurskommission ergriffen werden.
-2
-Schulrekurse sind innert 10 Tagen seit Eröffnung der Verfügung bei der Schulrekurskommission anzumelden und schriftlich zu begründen. In begründeten Fällen ist eine Fristerstreckung möglich.
-3
-Die Rekurseingabe hat die Anträge der Rekurrentin oder des Rekurrenten zu enthalten, gegebenenfalls unter Angabe der Beweismittel.
-1
+<sup>2</sup> Der Gemeinderat regelt die Öffnungszeiten der Primarschulen und Kindergärten in einem Reglement.
 
-6
+###### § 17 Zuteilungen
 
-RiE 411.600
+<sup>1</sup> Die Zuständigkeit für die Zuteilungen der Kinder in die einzelnen Kindergärten und Primarschulen regelt der Gemeinderat in einem Reglement.
 
-Schulordnung
+# IV. Besondere Bestimmungen für die Arbeitsverhältnisse im Schulbereich
 
-Gegen die Entscheide der Schulrekurskommission kann gemäss kantonalen Bestimmungen Rekurs
-an den Regierungsrat ergriffen werden.
-4
+## (IV.)1. Anstellungsinstanzen im Schulbereich[^4]
 
-§ 32
+###### § 18
 
-Rekursverfahren vor der Schulrekurskommission
+<sup>1</sup> Der Gemeinderat legt die Anstellungsinstanzen in einem Reglement fest.
 
-Der Rekurs hat aufschiebende Wirkung. Die Präsidentin oder der Präsident der Schulrekurskommission kann ausnahmsweise eine solche entziehen.
-2
-Auf Antrag der Rekurrentin oder des Rekurrenten oder eines Mitglieds der Schulrekurskommission
-ordnet die Präsidentin oder der Präsident die Anhörung vor der Schulrekurskommission an.
-3
-Das juristische Sekretariat besorgt der Rechtsdienst der Gemeinde Riehen.
-4
-Der Gemeinderat regelt das Weitere in einem Reglement.
-1
+## (IV.)2. Besondere personalrechtliche Regelungen für die Lehrpersonen
 
-VIII. Übergangsbestimmungen
-(VIII.)1. Organisation
-§ 33
+###### § 19 Anstellungsvoraussetzung
 
-Kindergartengremien
+<sup>1</sup> Die beruflichen Voraussetzungen für die Anstellung von Lehrpersonen richten sich nach dem kantonalen Recht.
 
-Für die Zeit vom 1. August 2009 bis 31. Juli 2011 gelten als Kindergartengremien die Quartiersitzungen und die Kindergartenkommission.
-1
+###### § 19a \* Anstellung, Probezeit, Kündigungsfrist
 
-§ 34
+<sup>1</sup> Die Anstellung erfolgt in der Regel unbefristet. Der Gemeinderat regelt, in welchen Fällen die Anstellung befristet erfolgt.
 
-Quartierleitungen Kindergarten
+<sup>2</sup> Die ersten sechs Monate der unbefristeten Neuanstellung oder des unbefristeten Wiedereintritts gelten als Probezeit. Die Schulleitung kann die Probezeit auf zwölf Monate verlängern. Die Verlängerung muss der Lehrperson schriftlich mitgeteilt werden.
 
-Für die Zeit vom 1. August 2009 bis 31. Juli 2011 werden die Kindergärten von Bettingen und Riehen in zwei Quartiere aufgeteilt. Für die beiden Quartiere werden Quartierleitungen eingesetzt.
-2
-Die Quartierleitungen der Kindergärten haben die gleichen Aufgaben und Funktionen wie die Schulleitungen der Primarschule. Sie sind auch Mitglied der Schulleitungssitzung.
-3
-Per 1. August 2011 werden die Kindergärten den einzelnen Schulstandorten zugeordnet und stehen
-danach unter deren Leitung. Die Quartierleitungen der Kindergärten werden nach Möglichkeit in die
-Schulleitungen integriert.
-1
+<sup>3</sup> Bei einem Standortwechsel innerhalb der Gemeindeschulen erfolgt die Anstellung ohne Probezeit. Bei einem Funktionswechsel kann auf das Ansetzen einer Probezeit verzichtet werden.
 
-§ 35
+<sup>4</sup> Die Kündigung in der Probezeit erfolgt gemäss § 29 der Personalordnung vom 24. April 2002[^5] .
 
-Quartiersitzungen
+<sup>5</sup> Nach der Probezeit beträgt die Kündigungsfrist für beide Parteien drei Monate. Die Kündigung kann jeweils auf Ende des Semesters erfolgen.
 
-Für die Zeit vom 1. August 2009 bis 31. Juli 2011 kommen die Kindergartenlehrpersonen regelmässig zu Quartiersitzungen zusammen.
-2
-Die Quartiersitzungen haben die gleichen Funktionen wie die Schulsitzungen. Sie werden von den
-Quartierleitungen geleitet.
-3
-Ab 1. August 2011 nehmen die Kindergartenlehrpersonen in der Regel an den Schulsitzungen des
-Schulstandorts teil, welchem sie zugeordnet sind.
-1
+###### § 20 Berufsauftrag
 
-§ 36
+<sup>1</sup> Der Berufsauftrag und die Gestaltung der Arbeitszeit richten sich nach dem kantonalen Recht.
 
-Kindergartenkommission
+<sup>2</sup> Vorbehalten bleiben die §§ 21 bis 23 dieser Ordnung.
 
-Die Kindergartenkommission bleibt bis zum 31. Juli 2011 gemäss Reglement des Kindergartenwesens der Gemeinde Riehen (Kindergartenreglement) vom 25. Juni 2002 bestehen.
-2
-Per 1. August 2011 übernehmen die Schulräte diese Funktion für die ihrem Schulstandort zugeordneten Kindergärten.
-1
+###### § 21 Jährliche Gesamtarbeitszeit
 
-§ 37
+<sup>1</sup> Die jährliche Gesamtarbeitszeit der Lehrpersonen entspricht jener der vom Kanton angestellten Lehrpersonen. \*
 
-Ordnungsbussen
+<sup>2</sup> Der Gemeinderat regelt die Einzelheiten der Arbeitszeit der Lehrpersonen in einem Reglement.
 
-Die zuständige Verwaltungsabteilung erlässt auf Antrag der Leitung Gemeindeschulen die Ordnungsbussen gemäss kantonalem Recht, sobald der Kanton eine Ordnungsbussenregelung für Eltern einführt.
-1
+###### § 22 \* Ferien
 
-7
+<sup>1</sup> Lehrpersonen haben folgende Ferienansprüche:
 
-RiE 411.600
+- a) bis zum 49. Altersjahr: 25 Tage;
+- b) vom 50. bis 59. Altersjahr: 28 Tage;
+- c) ab dem 60. Altersjahr: 32 Tage.
 
-Schulordnung
+<sup>2</sup> Darin enthalten ist jeweils der Bezug eines Ferientags für den schulfreien Freitag nach Auffahrt.
 
-(VIII.)2. Einreihung des Personals der Gemeindeschulen im Rahmen der Kommunalisierung der
-Primarschulen *
-§ 38
+<sup>3</sup> Vom Ferienanspruch sind jeweils 4 Wochen in den Schulferien zu beziehen. Der Gemeinderat regelt den Bezug der restlichen Ferientage sowie weitere Ausnahmen in einem Reglement.
 
-Erstmalige Einreihung und Lohnentwicklung der Mitarbeiterinnen und Mitarbeiter
-der Schulverwaltung
+###### § 23 Altersentlastung
 
-Die erstmalige Einreihung und die Lohnentwicklung der Mitarbeiterinnen und Mitarbeiter der Schulverwaltung richten sich nach den §§ 36 bis 39 der Lohnordnung.
-2
-Dabei gelten die im Zeitpunkt der Übernahme massgeblichen individuellen Lohnstufen gemäss
-kantonalem Recht, zuzüglich der sistierten Stufensprünge der Jahre 1995/1996 und 1997/1998, als
-nutzbare Erfahrung im Sinne von § 36 Abs. 1 der Lohnordnung.
-1
+<sup>1</sup> Ab dem Schuljahr, welches der Vollendung des 57. Altersjahres folgt, reduziert sich die Anzahl Lektionen à 45 Minuten bei einem 100%-igen Pensum wie folgt: \*
 
-§ 39
+- a) \* bei Kindergartenlehrpersonen von 32 auf 30 Lektionen;
+- b) \* bei Lehrpersonen der Primarschule von 28 auf 26 Lektionen.
 
-Erstmalige Einreihung von Lehrpersonen
+<sup>2</sup> Teilzeitmitarbeitende haben Anrecht auf eine anteilmässige Pensenreduktion. Sie wird auf ganze Lektionen auf- oder abgerundet.
 
-Die Stellen der bislang nach kantonalem Recht entlöhnten Lehrpersonen sowie die Stellen der nach
-kommunalem Recht entlöhnten Kindergartenlehrpersonen werden in die zutreffenden Anforderungsniveaus gemäss Lohnordnung eingereiht.
-2
-Die Stellen der bislang nach kantonalem Recht entlöhnten Lehrpersonen sowie die Stellen der nach
-kommunalem Recht entlöhnten Kindergartenlehrpersonen werden in die zutreffenden Anforderungsniveaus gemäss Lohnordnung eingereiht.
-3
-Bei den bislang nach kantonalem Recht entlöhnten Lehrpersonen gelten die im Zeitpunkt der Übernahme massgeblichen individuellen Lohnstufen, zuzüglich der sistierten Stufensprünge der Jahre
-1995/1996 und 1997/1998, als nutzbare Erfahrung im Sinne von § 36 Abs. 1 der Lohnordnung.
-4
-Die jährliche Entlöhnung entspricht mindestens der zum Zeitpunkt des Wirksamwerdens dieser Ordnung vergüteten bisherigen individuellen Entlöhnung.
-1
+## (IV.)3. Besondere lohnrechtliche Regelungen für die Lehrpersonen
 
-§ 40
+###### § 24 Mitarbeiterförderungssystem
 
-Besitzstand bei Lehrpersonen
+<sup>1</sup> Die Lehrpersonen nehmen teil am Mitarbeiterförderungssystem. Der individuelle Leistungsbeitrag hat indessen keinen Einfluss auf die Lohnentwicklung.
 
-Führt die erstmalige Zuordnung einer Lehrperson gemäss § 39 zur Positionierung über der Lohnkurve C des zutreffenden Anforderungsniveaus, ergibt sich eine Besitzstandssituation.
-2
-In diesem Falle haben die Lehrpersonen Anspruch auf eine Lohnzahlung gemäss § 39 Abs. 4 bis zum
-Zeitpunkt, in welchem die Entlöhnung der Lohnkurve C des zutreffenden Anforderungsniveaus entspricht.
-3
-Der Teuerungsausgleich für Lehrpersonen im Besitzstand richtet sich nach § 37 Abs. 2 der Lohnordnung.
-1
+###### § 25 Lohnentwicklung
 
-§ 41
+<sup>1</sup> Das individuelle Gehalt von Lehrpersonen entwickelt sich gemäss § 9 Abs. 2 der Lohnordnung. \*
 
-Lohnentwicklung bei einer Positionierung von Lehrpersonen unter der Lohnkurve C
+###### § 26 Zuschläge und Vergütungen
 
-Erfolgt bei der erstmaligen Zuordnung eine Positionierung unterhalb der Lohnkurve C, so wird auf
-die nächst höhere Lohnkurve aufgerundet.
-2
-Erfolgt bei der erstmaligen Einreihung eine Positionierung auf oder unter der Lohnkurve D, so wird
-die Lehrperson der Lohnkurve D zugeordnet.
-3
-Bei einer Positionierung gemäss Abs. 1 oder 2 wird die Lehrperson nach Ablauf von jeweils zwei
-Jahren in die nächst höhere Lohnkurve eingewiesen, bis sie die Lohnkurve C erreicht.
-1
+<sup>1</sup> Die §§ 15 und 16 der Lohnordnung sind nicht anwendbar.
 
-§ 42
+###### § 27 Stellvertretungen von Lehrpersonen und Aushilfen
 
-Entschädigte Nebenämter
+<sup>1</sup> Bei Stellvertretungen von beurlaubten oder entlasteten Lehrpersonen kommt § 19 der Lohnordnung nicht zur Anwendung.
 
-Die im Zeitpunkt der Übernahme der Primarschulen geltenden Ansätze des Kantons für entschädigte
-Nebenämter gelten bis zum 31. Juli 2011.
-2
-Die Leitung Gemeindeschulen erarbeitet gemeinsam mit den Schulleitungen eine Neuregelung ab
-dem Schuljahr 2011/2012.
-1
+<sup>2</sup> Die Stellvertretung von Lehrpersonen ist nach Möglichkeit Lehrpersonen mit entsprechendem Fähigkeitsausweis zu übertragen, die bereits in den Gemeindeschulen tätig sind. Ist dies nicht möglich, soll die Stellvertretung durch eine externe Lehrperson wahrgenommen werden.
 
-8
+<sup>2<sup>bis</sup></sup> Nur in Ausnahmefällen wird eine Fachperson Logopädie oder Psychomotorik für eine Stellvertretung eingesetzt. \*
 
-RiE 411.600
+<sup>3</sup> Externe Lehrpersonen als Stellvertretungen werden privatrechtlich angestellt. Dauert die Stellvertretung mehr als zwei Monate, wird ein öffentlichrechtliches Arbeitsverhältnis vereinbart.
 
-Schulordnung
+<sup>4</sup> In Ausnahmefällen kann eine Aushilfe ohne entsprechenden Abschluss die Stellvertretung einer Lehrperson übernehmen. Diese Stellvertretung wird privatrechtlich vereinbart, sofern die Aushilfe nicht schon in den Gemeindeschulen tätig ist. \*
 
-§ 43
+<sup>5</sup> Der Gemeinderat regelt die Lohnansätze für Stellvertretungen und Aushilfen in einem Reglement. \*
 
-Lektionenkonto, Guthaben von Mehrleistungen und Ferien
+###### § 28 Entschädigung für Arbeit in Arbeitsgruppen
 
-Die individuellen Guthaben betreffend Lektionenkonto, Mehrleistungen und Ferien der von der
-Übernahme betroffenen Lehrpersonen und Mitarbeiterinnen und Mitarbeiter der Schulverwaltung werden ins neue Arbeitsverhältnis übernommen.
-1
+<sup>1</sup> Die Mitwirkung von Lehrpersonen in Arbeitsgruppen der eigenen Schule ist im Rahmen des Berufsauftrags abgegolten und wird nicht zusätzlich entschädigt.
 
-§ 44
+<sup>2</sup> Die Mitarbeit in Arbeitsgruppen auf übergeordneter Ebene wird entschädigt, wenn sie in der unterrichtsfreien Zeit geleistet wird.
 
-Besitzstand Dienstaltersjahre
+<sup>3</sup> Der Gemeinderat regelt das Weitere in einem Reglement.
 
-Lehrpersonen und Mitarbeiterinnen und Mitarbeitern, welche bis zum Zeitpunkt der Übernahme der
-Primarschulen beim Kanton Basel-Stadt oder der Gemeinde Bettingen angestellt waren, werden die
-Dienstaltersjahre gemäss kantonalem Lohngesetz vom 18. Januar 1985 5) oder der Personalordnung der
-Gemeinde Bettingen vom 19. November 1985 6) für die Berechnung der Treueprämie gemäss Lohnordnung voll angerechnet.
-2
-Diese Regelung gilt rückwirkend auch für die Kindergartenlehrpersonen, welche die Gemeinde Riehen im Zusammenhang mit der Übernahme der Kindergärten im Jahr 1996 vom Kanton übernommen
-hat und welche im Zeitpunkt der Wirksamkeit dieser Ordnung bei der Gemeinde angestellt sind.
-1
+## (IV.)4. Besondere personal- und lohnrechtliche Regelungen für Fachpersonen Logopädie und Psychomotorik \*
 
-§ 45
+###### § 28a \*
 
-Besitzstand altrechtliches Dienstaltersgeschenk des Kantons Basel-Stadt
+<sup>1</sup> Die §§ 19a, 20 Abs. 1, 21 und 22 sowie die §§ 24 bis 26 und 28 gelten auch für die Fachpersonen Logopädie und Psychomotorik. \*
 
-Der Besitzstand für das Dienstaltersgeschenk gemäss § 31 des kantonalen Lohngesetzes bleibt gewahrt.
-1
+# V. Verschiedene Bestimmungen
 
-(VIII.)3. Übernahme von Lehrpersonen im Rahmen der Schulharmonisierung *
-A. Beim Kanton unbefristet angestellte Lehrpersonen *
-§ 45a *
+###### § 29 Versicherungen
 
-Grundsatz Besitzstand
+<sup>1</sup> Die Gemeinde Riehen ist, in Ergänzung zu den Leistungen einer Krankenversicherung, für eine angemessene Versicherung der Schülerinnen und Schüler gegen Unfälle in den Gemeindeschulen sowie auf dem Schulweg besorgt.
 
-Beim Kanton unbefristet angestellten Lehrpersonen, die in den Schuljahren 2011/12 bis 2020/21 aufgrund der Schulharmonisierung (Aufhebung der Orientierungs- und Weiterbildungsschule) von den
-Gemeindeschulen übernommen werden, wird Besitzstand gemäss den §§ 45b bis 45h und §§ 45l und
-45m gewährt.
-2
-Für den Besitzstand bedarf es eines unbefristeten Arbeitsvertrags der Gemeindeschulen per Schuljahr
-2013/2014.
-3
-Der Besitzstand wird zudem gewährt, wenn
-a)
-Lehrpersonen per Schuljahr 2013/2014 zunächst einen unbefristeten Arbeitsvertrag der
-vom Kanton geführten Primarschulen erhalten und zu einem späteren Zeitpunkt, spätestens aber für das Schuljahr 2020/2021 von den Gemeindeschulen angestellt werden.
-b)
-Lehrpersonen per Schuljahr 2013/2014 zunächst einen unbefristeten Arbeitsvertrag der
-vom Kanton geführten Sekundarstufe I erhalten und zu einem späteren Zeitpunkt, spätestens aber für das Schuljahr 2020/2021 von den Gemeindeschulen angestellt werden.
-1
+<sup>2</sup> Der Abschluss einer Haftpflichtversicherung zur Deckung allfälliger von den Schülerinnen und Schülern in den Gemeindeschulen sowie auf dem Schulweg verursachter Schäden ist Sache der Eltern.
 
-§ 45b *
+# VI. Ausführungsbestimmungen
 
-Besitzstand Entlöhnung
+###### § 30
 
-Wird Lehrpersonen gemäss § 45a Besitzstand gewährt, so werden sie für die Schuljahre 2011/2012
-bis 2020/2021 gemäss § 4a der Verordnung betreffend Mischpensen 7) bzw. gemäss der Lohnklasse
-und Stufe des Kantons entlöhnt, in welcher sie im Zeitpunkt der Übernahme durch die Gemeindeschulen eingereiht waren.
-2
-Der individuelle Lohn entwickelt sich für die Schuljahre 2011/2012 bis 2020/2021 gemäss dem im
-kantonalen Lohnrecht festgelegten Lohnsystem weiter.
-1
+<sup>1</sup> Der Gemeinderat erlässt weitere erforderliche Ausführungsbestimmungen.
 
-5)
-6)
-7)
+<sup>2</sup> Er regelt insbesondere
 
-SG 164.100.
-BeE 162.100.
-Verordnung betreffend die Mischpensen vom 27. 5. 1997 (Mischpensenverordnung, SG 164.540).
+- a) den Betrieb;
+- b) die Arbeitszeit von Lehrpersonen mit einem besonderen Auftrag;
+- c) die ausserordentliche Entlastung;
+- d) \* die Weiterbildung der Lehrpersonen und Fachpersonen;
+- e) \* das Bearbeiten von Personendaten von Lehrpersonen, Fachpersonen, Mitarbeiterinnen und Mitarbeitern der Schulverwaltung sowie Schülerinnen und Schülern.
 
-9
+# VII. Rechtsmittel
 
-RiE 411.600
+###### § 31 Rekursmöglichkeiten
 
-Schulordnung
+<sup>1</sup> Gegen Verfügungen der zuständigen Stelle der Gemeindeverwaltung Riehen betreffend Schülerinnen und Schüler der Gemeindeschulen oder betreffend Kinder, die in die Gemeindeschulen aufzunehmen sind, kann Rekurs an die Schulrekurskommission ergriffen werden.
 
-Ab Beginn des Schuljahres 2021/2022 wird ihnen der frankenmässige Besitzstand weiter gewährt. Er
-gilt bis zum Zeitpunkt, in welchem die Entlöhnung der Lohnkurve C des zutreffenden Anforderungsniveaus gemäss Lohnordnung der Gemeinde Riehen entspricht.
-3
+<sup>2</sup> Schulrekurse sind innert 10 Tagen seit Eröffnung der Verfügung bei der Schulrekurskommission anzumelden und schriftlich zu begründen. In begründeten Fällen ist eine Fristerstreckung möglich.
 
-§ 45c *
+<sup>3</sup> Die Rekurseingabe hat die Anträge der Rekurrentin oder des Rekurrenten zu enthalten, gegebenenfalls unter Angabe der Beweismittel.
 
-Teuerungsausgleich
+<sup>4</sup> Gegen die Entscheide der Schulrekurskommission kann gemäss kantonalen Bestimmungen Rekurs an den Regierungsrat ergriffen werden.
 
-Für die Schuljahre 2011/2012 bis 2020/2021 erhalten Lehrpersonen, denen Besitzstand gemäss § 45a
-gewährt wird, den gleichen Teuerungsausgleich wie beim Kanton angestellte Lehrpersonen.
-2
-Ab dem Schuljahr 2021/2022 richtet sich der Teuerungsausgleich nach § 37 Abs. 2 der Lohnordnung.
-1
+###### § 32 Rekursverfahren vor der Schulrekurskommission
 
-§ 45d *
+<sup>1</sup> Der Rekurs hat aufschiebende Wirkung. Die Präsidentin oder der Präsident der Schulrekurskommission kann ausnahmsweise eine solche entziehen.
 
-Arbeitsverhältnis
+<sup>2</sup> Auf Antrag der Rekurrentin oder des Rekurrenten oder eines Mitglieds der Schulrekurskommission ordnet die Präsidentin oder der Präsident die Anhörung vor der Schulrekurskommission an.
 
-Beim Kanton unbefristet angestellte Lehrpersonen, die gemäss § 45a von den Gemeindeschulen übernommen werden, erhalten bei der Übernahme einen unbefristeten Arbeitsvertrag.
-1
+<sup>3</sup> Das juristische Sekretariat besorgt der Rechtsdienst der Gemeinde Riehen.
 
-§ 45e *
+<sup>4</sup> Der Gemeinderat regelt das Weitere in einem Reglement.
 
-Beschäftigungsgrad
+# VIII. Übergangsbestimmungen
 
-Der Beschäftigungsgrad, welcher gemäss Arbeitsvertrag beim Kanton vor der Übernahme vereinbart
-war, wird im Rahmen der betrieblichen Möglichkeiten weiter gewährt.
-2
-Kann der Beschäftigungsgrad gemäss Abs. 1 in Ausnahmefällen im Zeitpunkt der Übernahme nicht
-gewährt werden, so wird ein Arbeitsvertrag mit einem geringeren Beschäftigungsgrad vereinbart.
-3
-Kann der betroffenen Lehrperson zu einem späteren Zeitpunkt eine Pensenerhöhung angeboten werden, so wird ihr für diese Pensenerhöhung bis zur Höhe des ursprünglichen Beschäftigungsgrads
-Besitzstand gemäss § 45b gewährt.
-4
-Für Lehrpersonen, die beim Wechsel zu den Gemeindeschulen den bisherigen Beschäftigungsgrad
-behalten, kommen bei Pensenerhöhungen die Besitzstandsregelungen gemäss § 45b nicht zur Anwendung.
-1
+## (VIII.)1. Organisation
 
-§ 45f *
+###### § 33 Kindergartengremien
 
-Besitzstand Dienstaltersgeschenk
+<sup>1</sup> Für die Zeit vom 1. August 2009 bis 31. Juli 2011 gelten als Kindergartengremien die Quartiersitzungen und die Kindergartenkommission.
 
-Die Dienstjahre, welche die Lehrpersonen im Zeitpunkt der Übernahme gemäss kantonalem Lohngesetz erfüllt haben, werden für die Berechnung der Treueprämie gemäss Lohnordnung voll angerechnet.
-2
-Für die Berechnung und den Bezug gilt § 52 des Schulreglements sinngemäss.
-1
+###### § 34 Quartierleitungen Kindergarten
 
-§ 45g *
-1
+<sup>1</sup> Für die Zeit vom 1. August 2009 bis 31. Juli 2011 werden die Kindergärten von Bettingen und Riehen in zwei Quartiere aufgeteilt. Für die beiden Quartiere werden Quartierleitungen eingesetzt.
 
-Besitzstand altrechtliches Dienstaltersgeschenk des Kantons Basel-Stadt
+<sup>2</sup> Die Quartierleitungen der Kindergärten haben die gleichen Aufgaben und Funktionen wie die Schulleitungen der Primarschule. Sie sind auch Mitglied der Schulleitungssitzung.
 
-Es gilt die Regelung von § 45 sinngemäss.
+<sup>3</sup> Per 1. August 2011 werden die Kindergärten den einzelnen Schulstandorten zugeordnet und stehen danach unter deren Leitung. Die Quartierleitungen der Kindergärten werden nach Möglichkeit in die Schulleitungen integriert.
 
-§ 45h *
+###### § 35 Quartiersitzungen
 
-Besitzstand Altersentlastung
+<sup>1</sup> Für die Zeit vom 1. August 2009 bis 31. Juli 2011 kommen die Kindergartenlehrpersonen regelmässig zu Quartiersitzungen zusammen.
 
-Lehrpersonen, die im Zeitpunkt der Übernahme eine Altersentlastung hatten, erhalten in Abweichung
-von § 23 weiterhin die Altersentlastung gemäss der bisherigen kantonalen Regelung.
-1
+<sup>2</sup> Die Quartiersitzungen haben die gleichen Funktionen wie die Schulsitzungen. Sie werden von den Quartierleitungen geleitet.
 
-B. Beim Kanton befristet angestellte Lehrpersonen *
-§ 45i *
+<sup>3</sup> Ab 1. August 2011 nehmen die Kindergartenlehrpersonen in der Regel an den Schulsitzungen des Schulstandorts teil, welchem sie zugeordnet sind.
 
-Entlöhnung
+###### § 36 Kindergartenkommission
 
-Lehrpersonen, die per Schuljahr 2013/2014 beim Kanton befristet angestellt wären und die aufgrund
-der Schulharmonisierung (Aufhebung der Orientierungs- und Weiterbildungsschule) von den Gemeindeschulen übernommen werden, wird kein Besitzstand gewährt.
-2
-Ihre Entlöhnung richtet sich nach den §§ 3 bis 8 der Lohnordnung sowie nach § 25 der Schulordnung.
-1
+<sup>1</sup> Die Kindergartenkommission bleibt bis zum 31. Juli 2011 gemäss Reglement des Kindergartenwesens der Gemeinde Riehen (Kindergartenreglement) vom 25. Juni 2002 bestehen.
 
-§ 45j *
+<sup>2</sup> Per 1. August 2011 übernehmen die Schulräte diese Funktion für die ihrem Schulstandort zugeordneten Kindergärten.
 
-Anstellungsverhältnis
+###### § 37 Ordnungsbussen
 
-Der Gemeinderat regelt für Lehrpersonen, die gemäss § 45i bei den Gemeindeschulen angestellt werden, die Art des Arbeitsverhältnisses.
-1
+<sup>1</sup> Die zuständige Verwaltungsabteilung erlässt auf Antrag der Leitung Gemeindeschulen die Ordnungsbussen gemäss kantonalem Recht, sobald der Kanton eine Ordnungsbussenregelung für Eltern einführt.
 
-10
+## (VIII.)2. Einreihung des Personals der Gemeindeschulen im Rahmen der Kommunalisierung der Primarschulen \*
 
-RiE 411.600
+###### § 38 Erstmalige Einreihung und Lohnentwicklung der Mitarbeiterinnen und Mitarbeiter der Schulverwaltung
 
-Schulordnung
+<sup>1</sup> Die erstmalige Einreihung und die Lohnentwicklung der Mitarbeiterinnen und Mitarbeiter der Schulverwaltung richten sich nach den §§ 36 bis 39 der Lohnordnung.
 
-§ 45k *
-1
+<sup>2</sup> Dabei gelten die im Zeitpunkt der Übernahme massgeblichen individuellen Lohnstufen gemäss kantonalem Recht, zuzüglich der sistierten Stufensprünge der Jahre 1995/1996 und 1997/1998, als nutzbare Erfahrung im Sinne von § 36 Abs. 1 der Lohnordnung.
 
-Beschäftigungsgrad
+###### § 39 Erstmalige Einreihung von Lehrpersonen
 
-Die Regelung gemäss § 45e kommt nicht zur Anwendung.
+<sup>1</sup> Die Stellen der bislang nach kantonalem Recht entlöhnten Lehrpersonen sowie die Stellen der nach kommunalem Recht entlöhnten Kindergartenlehrpersonen werden in die zutreffenden Anforderungsniveaus gemäss Lohnordnung eingereiht.
 
-C. Weitere Bestimmungen für alle Lehrpersonen *
-§ 45l *
-1
-2
+<sup>2</sup> Die Stellen der bislang nach kantonalem Recht entlöhnten Lehrpersonen sowie die Stellen der nach kommunalem Recht entlöhnten Kindergartenlehrpersonen werden in die zutreffenden Anforderungsniveaus gemäss Lohnordnung eingereiht.
 
-Lektionenkonto, Guthaben von Mehrleistungen und Ferien
+<sup>3</sup> Bei den bislang nach kantonalem Recht entlöhnten Lehrpersonen gelten die im Zeitpunkt der Übernahme massgeblichen individuellen Lohnstufen, zuzüglich der sistierten Stufensprünge der Jahre 1995/1996 und 1997/1998, als nutzbare Erfahrung im Sinne von § 36 Abs. 1 der Lohnordnung.
 
-Für die Ansprüche gilt § 43 sinngemäss.
-Der Gemeinderat regelt den Umgang mit den Guthaben.
+<sup>4</sup> Die jährliche Entlöhnung entspricht mindestens der zum Zeitpunkt des Wirksamwerdens dieser Ordnung vergüteten bisherigen individuellen Entlöhnung.
 
-§ 45m *
+###### § 40 Besitzstand bei Lehrpersonen
 
-Pensionskassenansprüche
+<sup>1</sup> Führt die erstmalige Zuordnung einer Lehrperson gemäss § 39 zur Positionierung über der Lohnkurve C des zutreffenden Anforderungsniveaus, ergibt sich eine Besitzstandssituation.
 
-Die Lehrpersonen, die im Rahmen der Schulharmonisierung von den Gemeindeschulen übernommen
-werden, werden in den Anschlussvertrag der Gemeinde Riehen mit der Pensionskasse Basel- Stadt
-aufgenommen.
-1
+<sup>2</sup> In diesem Falle haben die Lehrpersonen Anspruch auf eine Lohnzahlung gemäss § 39 Abs. 4 bis zum Zeitpunkt, in welchem die Entlöhnung der Lohnkurve C des zutreffenden Anforderungsniveaus entspricht.
 
-(VIII.)3bis. Übernahme von weiteren Mitarbeiterinnen und Mitarbeitern im Rahmen der
-Schulharmonisierung und des Sonderpädagogik-Konkordats *
-§ 45n *
-Übernehmen die Gemeindeschulen weitere Mitarbeiterinnen und Mitarbeiter, Fachpersonen oder
-Lehrpersonen, richten sich in der Regel die Anstellungsbedingungen sinngemäss nach den §§ 38 bis
-45.
-2
-Der Gemeinderat regelt die Einzelheiten in einem Reglement.
-1
+<sup>3</sup> Der Teuerungsausgleich für Lehrpersonen im Besitzstand richtet sich nach § 37 Abs. 2 der Lohnordnung.
 
-(VIII.)4. Streitigkeiten *
-§ 46
-Für Personal- und Lohnstreitigkeiten, welche vor Beginn des Arbeitsverhältnisses mit der Gemeinde
-Riehen entstanden sind, kommt das bisherige Personal- und Lohnrecht des Kantons Basel-Stadt oder
-der Gemeinde Bettingen zur Anwendung.
-1
+###### § 41 Lohnentwicklung bei einer Positionierung von Lehrpersonen unter der Lohnkurve C
 
-IX. Schlussbestimmungen
-§ 47
+<sup>1</sup> Erfolgt bei der erstmaligen Zuordnung eine Positionierung unterhalb der Lohnkurve C, so wird auf die nächst höhere Lohnkurve aufgerundet.
 
-Änderungen bisherigen Rechts
+<sup>2</sup> Erfolgt bei der erstmaligen Einreihung eine Positionierung auf oder unter der Lohnkurve D, so wird die Lehrperson der Lohnkurve D zugeordnet.
 
-Die Ordnung des Kindergartenwesens der Gemeinde Riehen (Kindergartenordnung) vom 24. April
-2002 8) wird wie folgt geändert: 9)
-2
-Die Ordnung über das Gehalt der Mitarbeiterinnen und Mitarbeiter der Gemeinde Riehen (Lohnord nung) vom 24. September 2008 10) wird wie folgt geändert:
-1
+<sup>3</sup> Bei einer Positionierung gemäss Abs. 1 oder 2 wird die Lehrperson nach Ablauf von jeweils zwei Jahren in die nächst höhere Lohnkurve eingewiesen, bis sie die Lohnkurve C erreicht.
 
-§ 48
+###### § 42 Entschädigte Nebenämter
 
-Wirksamkeit
+<sup>1</sup> Die im Zeitpunkt der Übernahme der Primarschulen geltenden Ansätze des Kantons für entschädigte Nebenämter gelten bis zum 31. Juli 2011.
 
-Diese Ordnung wird publiziert; sie unterliegt dem Referendum und wird nach Eintritt der Rechtskraft
-am 1. August 2009 wirksam.
-2
-Für die Lehrpersonen der Kindergärten der Gemeinde Riehen werden die §§ 24 bis 28 und die §§ 39
-bis 45 per 1. Juli 2009 wirksam.
-3
-Der Gemeinderat stellt zu gegebener Zeit die Integration der Quartierleitungen in die zuständigen
-Schulleitungen sowie die Übernahme der Aufgaben der Kindergartenkommission durch die Schulräte
-fest; der Feststellungsbeschluss ist zu publizieren.
-1
+<sup>2</sup> Die Leitung Gemeindeschulen erarbeitet gemeinsam mit den Schulleitungen eine Neuregelung ab dem Schuljahr 2011/2012.
 
-8)
-9)
-10)
+###### § 43 Lektionenkonto, Guthaben von Mehrleistungen und Ferien
 
-RiE 412.200.
-§ 47 Abs. 1: Die Änderung wird hier nicht abgedruckt.
-RiE 164.100.
+<sup>1</sup> Die individuellen Guthaben betreffend Lektionenkonto, Mehrleistungen und Ferien der von der Übernahme betroffenen Lehrpersonen und Mitarbeiterinnen und Mitarbeiter der Schulverwaltung werden ins neue Arbeitsverhältnis übernommen.
 
-11
+###### § 44 Besitzstand Dienstaltersjahre
 
-RiE 411.600
+<sup>1</sup> Lehrpersonen und Mitarbeiterinnen und Mitarbeitern, welche bis zum Zeitpunkt der Übernahme der Primarschulen beim Kanton Basel-Stadt oder der Gemeinde Bettingen angestellt waren, werden die Dienstaltersjahre gemäss kantonalem Lohngesetz vom 18. Januar 1985[^6] oder der Personalordnung der Gemeinde Bettingen vom 19. November 1985[^7] für die Berechnung der Treueprämie gemäss Lohnordnung voll angerechnet.
 
-Schulordnung
+<sup>2</sup> Diese Regelung gilt rückwirkend auch für die Kindergartenlehrpersonen, welche die Gemeinde Riehen im Zusammenhang mit der Übernahme der Kindergärten im Jahr 1996 vom Kanton übernommen hat und welche im Zeitpunkt der Wirksamkeit dieser Ordnung bei der Gemeinde angestellt sind.
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+###### § 45 Besitzstand altrechtliches Dienstaltersgeschenk des Kantons Basel-Stadt
 
-Inkrafttreten
+<sup>1</sup> Der Besitzstand für das Dienstaltersgeschenk gemäss § 31 des kantonalen Lohngesetzes bleibt gewahrt.
 
-Element
+## (VIII.)3. Übernahme von Lehrpersonen im Rahmen der Schulharmonisierung \*
 
-Änderung
+### A. Beim Kanton unbefristet angestellte Lehrpersonen \*
 
-Fundstelle
+###### § 45a \* Grundsatz Besitzstand
 
-25.03.2009
+<sup>1</sup> Beim Kanton unbefristet angestellten Lehrpersonen, die in den Schuljahren 2011/12 bis 2020/21 aufgrund der Schulharmonisierung (Aufhebung der Orientierungs- und Weiterbildungsschule) von den Gemeindeschulen übernommen werden, wird Besitzstand gemäss den §§ 45b bis 45h und §§ 45l und 45m gewährt.
 
-01.08.2009
+<sup>2</sup> Für den Besitzstand bedarf es eines unbefristeten Arbeitsvertrags der Gemeindeschulen per Schuljahr 2013/2014.
 
-Erlass
+<sup>3</sup> Der Besitzstand wird zudem gewährt, wenn
 
-Erstfassung
+- a) Lehrpersonen per Schuljahr 2013/2014 zunächst einen unbefristeten Arbeitsvertrag der vom Kanton geführten Primarschulen erhalten und zu einem späteren Zeitpunkt, spätestens aber für das Schuljahr 2020/2021 von den Gemeindeschulen angestellt werden.
+- b) Lehrpersonen per Schuljahr 2013/2014 zunächst einen unbefristeten Arbeitsvertrag der vom Kanton geführten Sekundarstufe I erhalten und zu einem späteren Zeitpunkt, spätestens aber für das Schuljahr 2020/2021 von den Gemeindeschulen angestellt werden.
+
+###### § 45b \* Besitzstand Entlöhnung
+
+<sup>1</sup> Wird Lehrpersonen gemäss § 45a Besitzstand gewährt, so werden sie für die Schuljahre 2011/2012 bis 2020/2021 gemäss § 4a der Verordnung betreffend Mischpensen[^8] bzw. gemäss der Lohnklasse und Stufe des Kantons entlöhnt, in welcher sie im Zeitpunkt der Übernahme durch die Gemeindeschulen eingereiht waren.
+
+<sup>2</sup> Der individuelle Lohn entwickelt sich für die Schuljahre 2011/2012 bis 2020/2021 gemäss dem im kantonalen Lohnrecht festgelegten Lohnsystem weiter.
+
+<sup>3</sup> Ab Beginn des Schuljahres 2021/2022 wird ihnen der frankenmässige Besitzstand weiter gewährt. Er gilt bis zum Zeitpunkt, in welchem die Entlöhnung der Lohnkurve C des zutreffenden Anforderungsniveaus gemäss Lohnordnung der Gemeinde Riehen entspricht.
+
+###### § 45c \* Teuerungsausgleich
+
+<sup>1</sup> Für die Schuljahre 2011/2012 bis 2020/2021 erhalten Lehrpersonen, denen Besitzstand gemäss § 45a gewährt wird, den gleichen Teuerungsausgleich wie beim Kanton angestellte Lehrpersonen.
+
+<sup>2</sup> Ab dem Schuljahr 2021/2022 richtet sich der Teuerungsausgleich nach § 37 Abs. 2 der Lohnordnung.
+
+###### § 45d \* Arbeitsverhältnis
+
+<sup>1</sup> Beim Kanton unbefristet angestellte Lehrpersonen, die gemäss § 45a von den Gemeindeschulen übernommen werden, erhalten bei der Übernahme einen unbefristeten Arbeitsvertrag.
+
+###### § 45e \* Beschäftigungsgrad
+
+<sup>1</sup> Der Beschäftigungsgrad, welcher gemäss Arbeitsvertrag beim Kanton vor der Übernahme vereinbart war, wird im Rahmen der betrieblichen Möglichkeiten weiter gewährt.
+
+<sup>2</sup> Kann der Beschäftigungsgrad gemäss Abs. 1 in Ausnahmefällen im Zeitpunkt der Übernahme nicht gewährt werden, so wird ein Arbeitsvertrag mit einem geringeren Beschäftigungsgrad vereinbart.
+
+<sup>3</sup> Kann der betroffenen Lehrperson zu einem späteren Zeitpunkt eine Pensenerhöhung angeboten werden, so wird ihr für diese Pensenerhöhung bis zur Höhe des ursprünglichen Beschäftigungsgrads Besitzstand gemäss § 45b gewährt.
+
+<sup>4</sup> Für Lehrpersonen, die beim Wechsel zu den Gemeindeschulen den bisherigen Beschäftigungsgrad behalten, kommen bei Pensenerhöhungen die Besitzstandsregelungen gemäss § 45b nicht zur Anwendung.
+
+###### § 45f \* Besitzstand Dienstaltersgeschenk
+
+<sup>1</sup> Die Dienstjahre, welche die Lehrpersonen im Zeitpunkt der Übernahme gemäss kantonalem Lohngesetz erfüllt haben, werden für die Berechnung der Treueprämie gemäss Lohnordnung voll angerechnet.
+
+<sup>2</sup> Für die Berechnung und den Bezug gilt § 52 des Schulreglements sinngemäss.
+
+###### § 45g \* Besitzstand altrechtliches Dienstaltersgeschenk des Kantons Basel-Stadt
+
+<sup>1</sup> Es gilt die Regelung von § 45 sinngemäss.
+
+###### § 45h \* Besitzstand Altersentlastung
+
+<sup>1</sup> Lehrpersonen, die im Zeitpunkt der Übernahme eine Altersentlastung hatten, erhalten in Abweichung von § 23 weiterhin die Altersentlastung gemäss der bisherigen kantonalen Regelung.
+
+### B. Beim Kanton befristet angestellte Lehrpersonen \*
+
+###### § 45i \* Entlöhnung
+
+<sup>1</sup> Lehrpersonen, die per Schuljahr 2013/2014 beim Kanton befristet angestellt wären und die aufgrund der Schulharmonisierung (Aufhebung der Orientierungs- und Weiterbildungsschule) von den Gemeindeschulen übernommen werden, wird kein Besitzstand gewährt.
+
+<sup>2</sup> Ihre Entlöhnung richtet sich nach den §§ 3 bis 8 der Lohnordnung sowie nach § 25 der Schulordnung.
+
+###### § 45j \* Anstellungsverhältnis
+
+<sup>1</sup> Der Gemeinderat regelt für Lehrpersonen, die gemäss § 45i bei den Gemeindeschulen angestellt werden, die Art des Arbeitsverhältnisses.
+
+###### § 45k \* Beschäftigungsgrad
+
+<sup>1</sup> Die Regelung gemäss § 45e kommt nicht zur Anwendung.
+
+### C. Weitere Bestimmungen für alle Lehrpersonen \*
+
+###### § 45l \* Lektionenkonto, Guthaben von Mehrleistungen und Ferien
+
+<sup>1</sup> Für die Ansprüche gilt § 43 sinngemäss.
+
+<sup>2</sup> Der Gemeinderat regelt den Umgang mit den Guthaben.
+
+###### § 45m \* Pensionskassenansprüche
+
+<sup>1</sup> Die Lehrpersonen, die im Rahmen der Schulharmonisierung von den Gemeindeschulen übernommen werden, werden in den Anschlussvertrag der Gemeinde Riehen mit der Pensionskasse Basel- Stadt aufgenommen.
+
+## (VIII.)3<sup>bis</sup>. Übernahme von weiteren Mitarbeiterinnen und Mitarbeitern im Rahmen der Schulharmonisierung und des Sonderpädagogik-Konkordats \*
+
+###### § 45n \*
+
+<sup>1</sup> Übernehmen die Gemeindeschulen weitere Mitarbeiterinnen und Mitarbeiter, Fachpersonen oder Lehrpersonen, richten sich in der Regel die Anstellungsbedingungen sinngemäss nach den §§ 38 bis 45.
+
+<sup>2</sup> Der Gemeinderat regelt die Einzelheiten in einem Reglement.
+
+## (VIII.)4. Streitigkeiten \*
+
+###### § 46
+
+<sup>1</sup> Für Personal- und Lohnstreitigkeiten, welche vor Beginn des Arbeitsverhältnisses mit der Gemeinde Riehen entstanden sind, kommt das bisherige Personal- und Lohnrecht des Kantons Basel-Stadt oder der Gemeinde Bettingen zur Anwendung.
+
+# IX. Schlussbestimmungen
+
+###### § 47 Änderungen bisherigen Rechts
+
+<sup>1</sup> Die Ordnung des Kindergartenwesens der Gemeinde Riehen (Kindergartenordnung) vom 24. April 2002[^9] wird wie folgt geändert:[^10]
+
+<sup>2</sup> Die Ordnung über das Gehalt der Mitarbeiterinnen und Mitarbeiter der Gemeinde Riehen (Lohnordnung) vom 24. September 2008[^11] wird wie folgt geändert:
+
+###### § 48 Wirksamkeit
+
+<sup>1</sup> Diese Ordnung wird publiziert; sie unterliegt dem Referendum und wird nach Eintritt der Rechtskraft am 1. August 2009 wirksam.
+
+<sup>2</sup> Für die Lehrpersonen der Kindergärten der Gemeinde Riehen werden die §§ 24 bis 28 und die §§ 39 bis 45 per 1. Juli 2009 wirksam.
+
+<sup>3</sup> Der Gemeinderat stellt zu gegebener Zeit die Integration der Quartierleitungen in die zuständigen Schulleitungen sowie die Übernahme der Aufgaben der Kindergartenkommission durch die Schulräte fest; der Feststellungsbeschluss ist zu publizieren.
 
 KB 01.04.2009
 
-24.08.2011
-
-30.09.2011
-
-Titel (VIII.)2.
-
-geändert
-
--
-
-24.08.2011
-
-30.09.2011
-
-Titel (VIII.)3.
-
-eingefügt
-
--
-
-24.08.2011
-
-30.09.2011
-
-Titel A.
-
-eingefügt
-
--
-
-24.08.2011
-
-30.09.2011
-
-§ 45a
-
-eingefügt
-
--
-
-24.08.2011
-
-30.09.2011
-
-§ 45b
-
-eingefügt
-
--
-
-24.08.2011
-
-30.09.2011
-
-§ 45c
-
-eingefügt
-
--
-
-24.08.2011
-
-30.09.2011
-
-§ 45d
-
-eingefügt
-
--
-
-24.08.2011
-
-30.09.2011
-
-§ 45e
-
-eingefügt
-
--
-
-24.08.2011
-
-30.09.2011
-
-§ 45f
-
-eingefügt
-
--
-
-24.08.2011
-
-30.09.2011
-
-§ 45g
-
-eingefügt
-
--
-
-24.08.2011
-
-30.09.2011
-
-§ 45h
-
-eingefügt
-
--
-
-24.08.2011
-
-30.09.2011
-
-Titel B.
-
-eingefügt
-
--
-
-24.08.2011
-
-30.09.2011
-
-§ 45i
-
-eingefügt
-
--
-
-24.08.2011
-
-30.09.2011
-
-§ 45j
-
-eingefügt
-
--
-
-24.08.2011
-
-30.09.2011
-
-§ 45k
-
-eingefügt
-
--
-
-24.08.2011
-
-30.09.2011
-
-Titel C.
-
-eingefügt
-
--
-
-24.08.2011
-
-30.09.2011
-
-§ 45l
-
-eingefügt
-
--
-
-24.08.2011
-
-30.09.2011
-
-§ 45m
-
-eingefügt
-
--
-
-24.08.2011
-
-30.09.2011
-
-Titel (VIII.)4.
-
-geändert
-
--
-
-30.05.2012
-
-09.07.2012
-
-§ 1 Abs. 2
-
-geändert
-
--
-
-30.05.2012
-
-09.07.2012
-
-§ 2 Abs. 4
-
-geändert
-
--
-
-30.05.2012
-
-09.07.2012
-
-§ 2 Abs. 4
-
-eingefügt
-
--
-
-30.05.2012
-
-09.07.2012
-
-§ 3 Abs. 2
-
-geändert
-
--
-
-30.05.2012
-
-09.07.2012
-
-§ 8 Abs. 4
-
-geändert
-
--
-
-30.05.2012
-
-09.07.2012
-
-§ 10 Abs. 1
-
-geändert
-
--
-
-30.05.2012
-
-09.07.2012
-
-§ 27 Abs. 2
-
-eingefügt
-
--
-
-30.05.2012
-
-09.07.2012
-
-§ 27 Abs. 4
-
-geändert
-
--
-
-30.05.2012
-
-09.07.2012
-
-§ 27 Abs. 5
-
-geändert
-
--
-
-30.05.2012
-
-09.07.2012
-
-Titel (IV.)4.
-
-eingefügt
-
--
-
-30.05.2012
-
-09.07.2012
-
-§ 28a
-
-eingefügt
-
--
-
-30.05.2012
-
-09.07.2012
-
-§ 30 Abs. 2, lit. d)
-
-geändert
-
--
-
-30.05.2012
-
-09.07.2012
-
-§ 30 Abs. 2, lit. e)
-
-geändert
-
--
-
-30.05.2012
-
-09.07.2012
-
-Titel (VIII.)3 .
-
-eingefügt
-
--
-
-30.05.2012
-
-09.07.2012
-
-§ 45n
-
-eingefügt
-
--
-
-25.09.2013
-
-01.01.2014
-
-§ 21 Abs. 1
-
-geändert
-
--
-
-25.09.2013
-
-01.01.2014
-
-§ 22
-
-totalrevidiert
-
--
-
-25.09.2013
-
-01.01.2014
-
-§ 23 Abs. 1, lit. a)
-
-geändert
-
--
-
-25.09.2013
-
-01.01.2014
-
-§ 23 Abs. 1, lit. b)
-
-geändert
-
--
-
-29.04.2015
-
-01.08.2015
-
-§ 25 Abs. 1
-
-geändert
-
-KB 09.05.2015
-
-26.10.2016
-
-01.01.2017
-
-§ 23 Abs. 1
-
-geändert
-
-KB 02.11.2016
-
-19.06.2019
-
-01.08.2019
-
-§7
-
-Titel geändert
-
-KB 22.06.2019
-
-19.06.2019
-
-01.08.2019
-
-§ 7 Abs. 1
-
-geändert
-
-KB 22.06.2019
-
-19.06.2019
-
-01.08.2019
-
-§ 7 Abs. 3
-
-aufgehoben
-
-KB 22.06.2019
-
-19.06.2019
-
-01.08.2019
-
-§ 7 Abs. 4
-
-aufgehoben
-
-KB 22.06.2019
-
-19.06.2019
-
-01.08.2019
-
-§ 7 Abs. 5
-
-aufgehoben
-
-KB 22.06.2019
-
-19.06.2019
-
-01.08.2019
-
-§ 8 Abs. 1
-
-geändert
-
-KB 22.06.2019
-
-bis
-
-bis
-
-bis
-
-12
-
-RiE 411.600
-
-Schulordnung
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-Fundstelle
-
-19.06.2019
-
-01.08.2019
-
-§ 8 Abs. 3
-
-geändert
-
-KB 22.06.2019
-
-19.06.2019
-
-01.08.2019
-
-§ 9 Abs. 3
-
-geändert
-
-KB 22.06.2019
-
-19.06.2019
-
-01.08.2019
-
-§ 12 Abs. 5, lit. c)
-
-geändert
-
-KB 22.06.2019
-
-17.06.2020
-
-01.08.2020
-
-§ 28a Abs. 1
-
-geändert
-
-KB 20.06.2020
-
-24.11.2021
-
-01.01.2022
-
-§ 11 Abs. 1
-
-geändert
-
-KB 27.11.2021
-
-24.11.2021
-
-01.01.2022
-
-§ 11 Abs. 2bis
-
-eingefügt
-
-KB 27.11.2021
-
-24.11.2021
-
-01.01.2022
-
-§ 11 Abs. 3
-
-geändert
-
-KB 27.11.2021
-
-24.11.2021
-
-01.01.2022
-
-§ 11 Abs. 4
-
-eingefügt
-
-KB 27.11.2021
-
-24.11.2021
-
-01.01.2022
-
-§ 11 Abs. 5
-
-eingefügt
-
-KB 27.11.2021
-
-24.11.2021
-
-01.01.2022
-
-§ 12 Abs. 2
-
-geändert
-
-KB 27.11.2021
-
-24.11.2021
-
-01.01.2022
-
-§ 12 Abs. 3
-
-geändert
-
-KB 27.11.2021
-
-24.11.2021
-
-01.01.2022
-
-§ 12 Abs. 4
-
-geändert
-
-KB 27.11.2021
-
-24.11.2021
-
-01.01.2022
-
-§ 12 Abs. 5, lit. a)
-
-geändert
-
-KB 27.11.2021
-
-24.11.2021
-
-01.01.2022
-
-§ 12 Abs. 5, lit. a)
-
-geändert
-
-KB 27.11.2021
-
-24.11.2021
-
-01.01.2022
-
-§ 12a
-
-eingefügt
-
-KB 27.11.2021
-
-24.11.2021
-
-01.01.2022
-
-§ 12b
-
-eingefügt
-
-KB 27.11.2021
-
-24.04.2024
-
-06.06.2024
-
-§ 11 Abs. 1
-
-geändert
-
-KB 27.04.2024
-
-13
-
-RiE 411.600
-
-Schulordnung
-
-Änderungstabelle - Nach Artikel
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
-
-Erlass
-
-25.03.2009
-
-01.08.2009
-
-Erstfassung
-
-KB 01.04.2009
-
-§ 1 Abs. 2
-
-30.05.2012
-
-09.07.2012
-
-geändert
-
--
-
-§ 2 Abs. 4
-
-30.05.2012
-
-09.07.2012
-
-geändert
-
--
-
-§ 2 Abs. 4bis
-
-30.05.2012
-
-09.07.2012
-
-eingefügt
-
--
-
-§ 3 Abs. 2
-
-30.05.2012
-
-09.07.2012
-
-geändert
-
--
-
-§7
-
-19.06.2019
-
-01.08.2019
-
-Titel geändert
-
-KB 22.06.2019
-
-§ 7 Abs. 1
-
-19.06.2019
-
-01.08.2019
-
-geändert
-
-KB 22.06.2019
-
-§ 7 Abs. 3
-
-19.06.2019
-
-01.08.2019
-
-aufgehoben
-
-KB 22.06.2019
-
-§ 7 Abs. 4
-
-19.06.2019
-
-01.08.2019
-
-aufgehoben
-
-KB 22.06.2019
-
-§ 7 Abs. 5
-
-19.06.2019
-
-01.08.2019
-
-aufgehoben
-
-KB 22.06.2019
-
-§ 8 Abs. 1
-
-19.06.2019
-
-01.08.2019
-
-geändert
-
-KB 22.06.2019
-
-§ 8 Abs. 3
-
-19.06.2019
-
-01.08.2019
-
-geändert
-
-KB 22.06.2019
-
-§ 8 Abs. 4
-
-30.05.2012
-
-09.07.2012
-
-geändert
-
--
-
-§ 9 Abs. 3
-
-19.06.2019
-
-01.08.2019
-
-geändert
-
-KB 22.06.2019
-
-§ 10 Abs. 1
-
-30.05.2012
-
-09.07.2012
-
-geändert
-
--
-
-§ 11 Abs. 1
-
-24.11.2021
-
-01.01.2022
-
-geändert
-
-KB 27.11.2021
-
-§ 11 Abs. 1
-
-24.04.2024
-
-06.06.2024
-
-geändert
-
-KB 27.04.2024
-
-§ 11 Abs. 2bis
-
-24.11.2021
-
-01.01.2022
-
-eingefügt
-
-KB 27.11.2021
-
-§ 11 Abs. 3
-
-24.11.2021
-
-01.01.2022
-
-geändert
-
-KB 27.11.2021
-
-§ 11 Abs. 4
-
-24.11.2021
-
-01.01.2022
-
-eingefügt
-
-KB 27.11.2021
-
-§ 11 Abs. 5
-
-24.11.2021
-
-01.01.2022
-
-eingefügt
-
-KB 27.11.2021
-
-§ 12 Abs. 2
-
-24.11.2021
-
-01.01.2022
-
-geändert
-
-KB 27.11.2021
-
-§ 12 Abs. 3
-
-24.11.2021
-
-01.01.2022
-
-geändert
-
-KB 27.11.2021
-
-§ 12 Abs. 4
-
-24.11.2021
-
-01.01.2022
-
-geändert
-
-KB 27.11.2021
-
-§ 12 Abs. 5, lit. a)
-
-24.11.2021
-
-01.01.2022
-
-geändert
-
-KB 27.11.2021
-
-§ 12 Abs. 5, lit. a)
-
-24.11.2021
-
-01.01.2022
-
-geändert
-
-KB 27.11.2021
-
-§ 12 Abs. 5, lit. c)
-
-19.06.2019
-
-01.08.2019
-
-geändert
-
-KB 22.06.2019
-
-§ 12a
-
-24.11.2021
-
-01.01.2022
-
-eingefügt
-
-KB 27.11.2021
-
-§ 12b
-
-24.11.2021
-
-01.01.2022
-
-eingefügt
-
-KB 27.11.2021
-
-§ 21 Abs. 1
-
-25.09.2013
-
-01.01.2014
-
-geändert
-
--
-
-§ 22
-
-25.09.2013
-
-01.01.2014
-
-totalrevidiert
-
--
-
-§ 23 Abs. 1
-
-26.10.2016
-
-01.01.2017
-
-geändert
-
-KB 02.11.2016
-
-§ 23 Abs. 1, lit. a)
-
-25.09.2013
-
-01.01.2014
-
-geändert
-
--
-
-§ 23 Abs. 1, lit. b)
-
-25.09.2013
-
-01.01.2014
-
-geändert
-
--
-
-§ 25 Abs. 1
-
-29.04.2015
-
-01.08.2015
-
-geändert
-
-KB 09.05.2015
-
-§ 27 Abs. 2
-
-30.05.2012
-
-09.07.2012
-
-eingefügt
-
--
-
-§ 27 Abs. 4
-
-30.05.2012
-
-09.07.2012
-
-geändert
-
--
-
-§ 27 Abs. 5
-
-30.05.2012
-
-09.07.2012
-
-geändert
-
--
-
-Titel (IV.)4.
-
-30.05.2012
-
-09.07.2012
-
-eingefügt
-
--
-
-§ 28a
-
-30.05.2012
-
-09.07.2012
-
-eingefügt
-
--
-
-§ 28a Abs. 1
-
-17.06.2020
-
-01.08.2020
-
-geändert
-
-KB 20.06.2020
-
-§ 30 Abs. 2, lit. d)
-
-30.05.2012
-
-09.07.2012
-
-geändert
-
--
-
-§ 30 Abs. 2, lit. e)
-
-30.05.2012
-
-09.07.2012
-
-geändert
-
--
-
-Titel (VIII.)2.
-
-24.08.2011
-
-30.09.2011
-
-geändert
-
--
-
-Titel (VIII.)3.
-
-24.08.2011
-
-30.09.2011
-
-eingefügt
-
--
-
-Titel A.
-
-24.08.2011
-
-30.09.2011
-
-eingefügt
-
--
-
-§ 45a
-
-24.08.2011
-
-30.09.2011
-
-eingefügt
-
--
-
-bis
-
-14
-
-RiE 411.600
-
-Schulordnung
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
-
-§ 45b
-
-24.08.2011
-
-30.09.2011
-
-eingefügt
-
--
-
-§ 45c
-
-24.08.2011
-
-30.09.2011
-
-eingefügt
-
--
-
-§ 45d
-
-24.08.2011
-
-30.09.2011
-
-eingefügt
-
--
-
-§ 45e
-
-24.08.2011
-
-30.09.2011
-
-eingefügt
-
--
-
-§ 45f
-
-24.08.2011
-
-30.09.2011
-
-eingefügt
-
--
-
-§ 45g
-
-24.08.2011
-
-30.09.2011
-
-eingefügt
-
--
-
-§ 45h
-
-24.08.2011
-
-30.09.2011
-
-eingefügt
-
--
-
-Titel B.
-
-24.08.2011
-
-30.09.2011
-
-eingefügt
-
--
-
-§ 45i
-
-24.08.2011
-
-30.09.2011
-
-eingefügt
-
--
-
-§ 45j
-
-24.08.2011
-
-30.09.2011
-
-eingefügt
-
--
-
-§ 45k
-
-24.08.2011
-
-30.09.2011
-
-eingefügt
-
--
-
-Titel C.
-
-24.08.2011
-
-30.09.2011
-
-eingefügt
-
--
-
-§ 45l
-
-24.08.2011
-
-30.09.2011
-
-eingefügt
-
--
-
-§ 45m
-
-24.08.2011
-
-30.09.2011
-
-eingefügt
-
--
-
-Titel (VIII.)3 .
-
-30.05.2012
-
-09.07.2012
-
-eingefügt
-
--
-
-§ 45n
-
-30.05.2012
-
-09.07.2012
-
-eingefügt
-
--
-
-Titel (VIII.)4.
-
-24.08.2011
-
-30.09.2011
-
-geändert
-
--
-
-bis
-
-15
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 25.03.2009 | 01.08.2009 | Erlass | Erstfassung | KB 01.04.2009 |
+| 24.08.2011 | 30.09.2011 | Titel (VIII.)2. | geändert | - |
+| 24.08.2011 | 30.09.2011 | Titel (VIII.)3. | eingefügt | - |
+| 24.08.2011 | 30.09.2011 | Titel A. | eingefügt | - |
+| 24.08.2011 | 30.09.2011 | § 45a | eingefügt | - |
+| 24.08.2011 | 30.09.2011 | § 45b | eingefügt | - |
+| 24.08.2011 | 30.09.2011 | § 45c | eingefügt | - |
+| 24.08.2011 | 30.09.2011 | § 45d | eingefügt | - |
+| 24.08.2011 | 30.09.2011 | § 45e | eingefügt | - |
+| 24.08.2011 | 30.09.2011 | § 45f | eingefügt | - |
+| 24.08.2011 | 30.09.2011 | § 45g | eingefügt | - |
+| 24.08.2011 | 30.09.2011 | § 45h | eingefügt | - |
+| 24.08.2011 | 30.09.2011 | Titel B. | eingefügt | - |
+| 24.08.2011 | 30.09.2011 | § 45i | eingefügt | - |
+| 24.08.2011 | 30.09.2011 | § 45j | eingefügt | - |
+| 24.08.2011 | 30.09.2011 | § 45k | eingefügt | - |
+| 24.08.2011 | 30.09.2011 | Titel C. | eingefügt | - |
+| 24.08.2011 | 30.09.2011 | § 45l | eingefügt | - |
+| 24.08.2011 | 30.09.2011 | § 45m | eingefügt | - |
+| 24.08.2011 | 30.09.2011 | Titel (VIII.)4. | geändert | - |
+| 30.05.2012 | 09.07.2012 | § 1 Abs. 2 | geändert | - |
+| 30.05.2012 | 09.07.2012 | § 2 Abs. 4 | geändert | - |
+| 30.05.2012 | 09.07.2012 | § 2 Abs. 4<sup>bis</sup> | eingefügt | - |
+| 30.05.2012 | 09.07.2012 | § 3 Abs. 2 | geändert | - |
+| 30.05.2012 | 09.07.2012 | § 8 Abs. 4 | geändert | - |
+| 30.05.2012 | 09.07.2012 | § 10 Abs. 1 | geändert | - |
+| 30.05.2012 | 09.07.2012 | § 27 Abs. 2<sup>bis</sup> | eingefügt | - |
+| 30.05.2012 | 09.07.2012 | § 27 Abs. 4 | geändert | - |
+| 30.05.2012 | 09.07.2012 | § 27 Abs. 5 | geändert | - |
+| 30.05.2012 | 09.07.2012 | Titel (IV.)4. | eingefügt | - |
+| 30.05.2012 | 09.07.2012 | § 28a | eingefügt | - |
+| 30.05.2012 | 09.07.2012 | § 30 Abs. 2, lit. d) | geändert | - |
+| 30.05.2012 | 09.07.2012 | § 30 Abs. 2, lit. e) | geändert | - |
+| 30.05.2012 | 09.07.2012 | Titel (VIII.)3<sup>bis</sup>. | eingefügt | - |
+| 30.05.2012 | 09.07.2012 | § 45n | eingefügt | - |
+| 25.09.2013 | 01.01.2014 | § 21 Abs. 1 | geändert | - |
+| 25.09.2013 | 01.01.2014 | § 22 | totalrevidiert | - |
+| 25.09.2013 | 01.01.2014 | § 23 Abs. 1, lit. a) | geändert | - |
+| 25.09.2013 | 01.01.2014 | § 23 Abs. 1, lit. b) | geändert | - |
+| 29.04.2015 | 01.08.2015 | § 25 Abs. 1 | geändert | KB 09.05.2015 |
+| 26.10.2016 | 01.01.2017 | § 23 Abs. 1 | geändert | KB 02.11.2016 |
+| 19.06.2019 | 01.08.2019 | § 7 | Titel geändert | KB 22.06.2019 |
+| 19.06.2019 | 01.08.2019 | § 7 Abs. 1 | geändert | KB 22.06.2019 |
+| 19.06.2019 | 01.08.2019 | § 7 Abs. 3 | aufgehoben | KB 22.06.2019 |
+| 19.06.2019 | 01.08.2019 | § 7 Abs. 4 | aufgehoben | KB 22.06.2019 |
+| 19.06.2019 | 01.08.2019 | § 7 Abs. 5 | aufgehoben | KB 22.06.2019 |
+| 19.06.2019 | 01.08.2019 | § 8 Abs. 1 | geändert | KB 22.06.2019 |
+| 19.06.2019 | 01.08.2019 | § 8 Abs. 3 | geändert | KB 22.06.2019 |
+| 19.06.2019 | 01.08.2019 | § 9 Abs. 3 | geändert | KB 22.06.2019 |
+| 19.06.2019 | 01.08.2019 | § 12 Abs. 5, lit. c) | geändert | KB 22.06.2019 |
+| 17.06.2020 | 01.08.2020 | § 28a Abs. 1 | geändert | KB 20.06.2020 |
+| 24.11.2021 | 01.01.2022 | § 11 Abs. 1 | geändert | KB 27.11.2021 |
+| 24.11.2021 | 01.01.2022 | § 11 Abs. 2<sup>bis</sup> | eingefügt | KB 27.11.2021 |
+| 24.11.2021 | 01.01.2022 | § 11 Abs. 3 | geändert | KB 27.11.2021 |
+| 24.11.2021 | 01.01.2022 | § 11 Abs. 4 | eingefügt | KB 27.11.2021 |
+| 24.11.2021 | 01.01.2022 | § 11 Abs. 5 | eingefügt | KB 27.11.2021 |
+| 24.11.2021 | 01.01.2022 | § 12 Abs. 2 | geändert | KB 27.11.2021 |
+| 24.11.2021 | 01.01.2022 | § 12 Abs. 3 | geändert | KB 27.11.2021 |
+| 24.11.2021 | 01.01.2022 | § 12 Abs. 4 | geändert | KB 27.11.2021 |
+| 24.11.2021 | 01.01.2022 | § 12 Abs. 5, lit. a) | geändert | KB 27.11.2021 |
+| 24.11.2021 | 01.01.2022 | § 12 Abs. 5, lit. a) | geändert | KB 27.11.2021 |
+| 24.11.2021 | 01.01.2022 | § 12a | eingefügt | KB 27.11.2021 |
+| 24.11.2021 | 01.01.2022 | § 12b | eingefügt | KB 27.11.2021 |
+| 24.04.2024 | 06.06.2024 | § 11 Abs. 1 | geändert | KB 27.04.2024 |
+| 26.02.2025 | 12.06.2025 | Ingress | geändert | KB 01.03.2025 |
+| 26.02.2025 | 12.06.2025 | § 19a | eingefügt | KB 01.03.2025 |
+| 26.02.2025 | 12.06.2025 | § 28a Abs. 1 | geändert | KB 01.03.2025 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 25.03.2009 | 01.08.2009 | Erstfassung | KB 01.04.2009 |
+| Ingress | 26.02.2025 | 12.06.2025 | geändert | KB 01.03.2025 |
+| § 1 Abs. 2 | 30.05.2012 | 09.07.2012 | geändert | - |
+| § 2 Abs. 4 | 30.05.2012 | 09.07.2012 | geändert | - |
+| § 2 Abs. 4<sup>bis</sup> | 30.05.2012 | 09.07.2012 | eingefügt | - |
+| § 3 Abs. 2 | 30.05.2012 | 09.07.2012 | geändert | - |
+| § 7 | 19.06.2019 | 01.08.2019 | Titel geändert | KB 22.06.2019 |
+| § 7 Abs. 1 | 19.06.2019 | 01.08.2019 | geändert | KB 22.06.2019 |
+| § 7 Abs. 3 | 19.06.2019 | 01.08.2019 | aufgehoben | KB 22.06.2019 |
+| § 7 Abs. 4 | 19.06.2019 | 01.08.2019 | aufgehoben | KB 22.06.2019 |
+| § 7 Abs. 5 | 19.06.2019 | 01.08.2019 | aufgehoben | KB 22.06.2019 |
+| § 8 Abs. 1 | 19.06.2019 | 01.08.2019 | geändert | KB 22.06.2019 |
+| § 8 Abs. 3 | 19.06.2019 | 01.08.2019 | geändert | KB 22.06.2019 |
+| § 8 Abs. 4 | 30.05.2012 | 09.07.2012 | geändert | - |
+| § 9 Abs. 3 | 19.06.2019 | 01.08.2019 | geändert | KB 22.06.2019 |
+| § 10 Abs. 1 | 30.05.2012 | 09.07.2012 | geändert | - |
+| § 11 Abs. 1 | 24.11.2021 | 01.01.2022 | geändert | KB 27.11.2021 |
+| § 11 Abs. 1 | 24.04.2024 | 06.06.2024 | geändert | KB 27.04.2024 |
+| § 11 Abs. 2<sup>bis</sup> | 24.11.2021 | 01.01.2022 | eingefügt | KB 27.11.2021 |
+| § 11 Abs. 3 | 24.11.2021 | 01.01.2022 | geändert | KB 27.11.2021 |
+| § 11 Abs. 4 | 24.11.2021 | 01.01.2022 | eingefügt | KB 27.11.2021 |
+| § 11 Abs. 5 | 24.11.2021 | 01.01.2022 | eingefügt | KB 27.11.2021 |
+| § 12 Abs. 2 | 24.11.2021 | 01.01.2022 | geändert | KB 27.11.2021 |
+| § 12 Abs. 3 | 24.11.2021 | 01.01.2022 | geändert | KB 27.11.2021 |
+| § 12 Abs. 4 | 24.11.2021 | 01.01.2022 | geändert | KB 27.11.2021 |
+| § 12 Abs. 5, lit. a) | 24.11.2021 | 01.01.2022 | geändert | KB 27.11.2021 |
+| § 12 Abs. 5, lit. a) | 24.11.2021 | 01.01.2022 | geändert | KB 27.11.2021 |
+| § 12 Abs. 5, lit. c) | 19.06.2019 | 01.08.2019 | geändert | KB 22.06.2019 |
+| § 12a | 24.11.2021 | 01.01.2022 | eingefügt | KB 27.11.2021 |
+| § 12b | 24.11.2021 | 01.01.2022 | eingefügt | KB 27.11.2021 |
+| § 19a | 26.02.2025 | 12.06.2025 | eingefügt | KB 01.03.2025 |
+| § 21 Abs. 1 | 25.09.2013 | 01.01.2014 | geändert | - |
+| § 22 | 25.09.2013 | 01.01.2014 | totalrevidiert | - |
+| § 23 Abs. 1 | 26.10.2016 | 01.01.2017 | geändert | KB 02.11.2016 |
+| § 23 Abs. 1, lit. a) | 25.09.2013 | 01.01.2014 | geändert | - |
+| § 23 Abs. 1, lit. b) | 25.09.2013 | 01.01.2014 | geändert | - |
+| § 25 Abs. 1 | 29.04.2015 | 01.08.2015 | geändert | KB 09.05.2015 |
+| § 27 Abs. 2<sup>bis</sup> | 30.05.2012 | 09.07.2012 | eingefügt | - |
+| § 27 Abs. 4 | 30.05.2012 | 09.07.2012 | geändert | - |
+| § 27 Abs. 5 | 30.05.2012 | 09.07.2012 | geändert | - |
+| Titel (IV.)4. | 30.05.2012 | 09.07.2012 | eingefügt | - |
+| § 28a | 30.05.2012 | 09.07.2012 | eingefügt | - |
+| § 28a Abs. 1 | 17.06.2020 | 01.08.2020 | geändert | KB 20.06.2020 |
+| § 28a Abs. 1 | 26.02.2025 | 12.06.2025 | geändert | KB 01.03.2025 |
+| § 30 Abs. 2, lit. d) | 30.05.2012 | 09.07.2012 | geändert | - |
+| § 30 Abs. 2, lit. e) | 30.05.2012 | 09.07.2012 | geändert | - |
+| Titel (VIII.)2. | 24.08.2011 | 30.09.2011 | geändert | - |
+| Titel (VIII.)3. | 24.08.2011 | 30.09.2011 | eingefügt | - |
+| Titel A. | 24.08.2011 | 30.09.2011 | eingefügt | - |
+| § 45a | 24.08.2011 | 30.09.2011 | eingefügt | - |
+| § 45b | 24.08.2011 | 30.09.2011 | eingefügt | - |
+| § 45c | 24.08.2011 | 30.09.2011 | eingefügt | - |
+| § 45d | 24.08.2011 | 30.09.2011 | eingefügt | - |
+| § 45e | 24.08.2011 | 30.09.2011 | eingefügt | - |
+| § 45f | 24.08.2011 | 30.09.2011 | eingefügt | - |
+| § 45g | 24.08.2011 | 30.09.2011 | eingefügt | - |
+| § 45h | 24.08.2011 | 30.09.2011 | eingefügt | - |
+| Titel B. | 24.08.2011 | 30.09.2011 | eingefügt | - |
+| § 45i | 24.08.2011 | 30.09.2011 | eingefügt | - |
+| § 45j | 24.08.2011 | 30.09.2011 | eingefügt | - |
+| § 45k | 24.08.2011 | 30.09.2011 | eingefügt | - |
+| Titel C. | 24.08.2011 | 30.09.2011 | eingefügt | - |
+| § 45l | 24.08.2011 | 30.09.2011 | eingefügt | - |
+| § 45m | 24.08.2011 | 30.09.2011 | eingefügt | - |
+| Titel (VIII.)3<sup>bis</sup>. | 30.05.2012 | 09.07.2012 | eingefügt | - |
+| § 45n | 30.05.2012 | 09.07.2012 | eingefügt | - |
+| Titel (VIII.)4. | 24.08.2011 | 30.09.2011 | geändert | - |
+
+[^1]: SG RiE 410.600; massgeblich sind namentlich die Änderungen des Schulgesetzes vom 6. 6. 2007 und 20. 2. 2008, mit Wirksamkeit per 1. 8. 2009.
+[^2]: RiE 411.500 / BeE 411.500.
+[^3]: Die Konjunktion «und» wurde auf Anweisung der Gemeinde Riehen redaktionell ergänzt.
+[^4]: Softwarebedingte, redaktionelle Einfügung von Gliederungsbuchstaben oder -ziffern.
+[^5]: SG RiE 162.100
+[^6]: SG 164.100.
+[^7]: BeE 162.100.
+[^8]: Verordnung betreffend die Mischpensen vom 27. 5. 1997 (Mischpensenverordnung, SG 164.540).
+[^9]: RiE 412.200.
+[^10]: § 47 Abs. 1: Die Änderung wird hier nicht abgedruckt.
+[^11]: RiE 164.100.
