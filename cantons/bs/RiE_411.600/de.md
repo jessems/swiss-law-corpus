@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "RiE 411.600"
 title: "Ordnung für die Schulen der Gemeinden Bettingen und Riehen"
 lang: "de"
-version: "2024-06-06"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20411.600/versions/6279/show_as_json"
+version: "2025-06-12"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20411.600/versions/6597/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4921"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Ordnung für die Schulen der Gemeinden Bettingen und Riehen
 
 (Schulordnung)
 
-Vom 25. März 2009 (Stand 6. Juni 2024)
+Vom 25. März 2009 (Stand 12. Juni 2025)
 
 Der Einwohnerrat Riehen
 
-erlässt, auf Antrag des Gemeinderats und der Sachkommission für Bildung, Soziales und Sport (BSS) sowie gestützt auf §§ 2, 4, 16, 23 und 64 des Schulgesetzes des Kantons Basel-Stadt vom 4. April 1929[^1] und in Umsetzung des Vertrags betreffend die Zusammenarbeit der Gemeinden Bettingen und Riehen für den Betrieb und die Finanzierung ihrer Schulen (Schulvertrag) vom 6. Januar 2009[^2] folgende Ordnung:
+erlässt, auf Antrag des Gemeinderats und der Sachkommission für Bildung, Soziales und Sport (BSS) sowie gestützt auf §§ 2, 4, 16, 23 und 64 des Schulgesetzes des Kantons Basel-Stadt vom 4. April 1929[^1] und in Umsetzung des Vertrags betreffend die Zusammenarbeit der Gemeinden Bettingen und Riehen für den Betrieb und die Finanzierung ihrer Schulen (Schulvertrag) vom 6. Januar 2009[^2] folgende Ordnung: \*
 
 # I. Allgemeines
 
@@ -206,6 +206,18 @@ erlässt, auf Antrag des Gemeinderats und der Sachkommission für Bildung, Sozia
 
 <sup>1</sup> Die beruflichen Voraussetzungen für die Anstellung von Lehrpersonen richten sich nach dem kantonalen Recht.
 
+###### § 19a \* Anstellung, Probezeit, Kündigungsfrist
+
+<sup>1</sup> Die Anstellung erfolgt in der Regel unbefristet. Der Gemeinderat regelt, in welchen Fällen die Anstellung befristet erfolgt.
+
+<sup>2</sup> Die ersten sechs Monate der unbefristeten Neuanstellung oder des unbefristeten Wiedereintritts gelten als Probezeit. Die Schulleitung kann die Probezeit auf zwölf Monate verlängern. Die Verlängerung muss der Lehrperson schriftlich mitgeteilt werden.
+
+<sup>3</sup> Bei einem Standortwechsel innerhalb der Gemeindeschulen erfolgt die Anstellung ohne Probezeit. Bei einem Funktionswechsel kann auf das Ansetzen einer Probezeit verzichtet werden.
+
+<sup>4</sup> Die Kündigung in der Probezeit erfolgt gemäss § 29 der Personalordnung vom 24. April 2002[^5] .
+
+<sup>5</sup> Nach der Probezeit beträgt die Kündigungsfrist für beide Parteien drei Monate. Die Kündigung kann jeweils auf Ende des Semesters erfolgen.
+
 ###### § 20 Berufsauftrag
 
 <sup>1</sup> Der Berufsauftrag und die Gestaltung der Arbeitszeit richten sich nach dem kantonalen Recht.
@@ -279,7 +291,7 @@ erlässt, auf Antrag des Gemeinderats und der Sachkommission für Bildung, Sozia
 
 ###### § 28a \*
 
-<sup>1</sup> Die §§ 20 Abs. 1, 21 und 22 sowie die §§ 24 bis 26 und 28 gelten auch für die Fachpersonen Logopädie und Psychomotorik. \*
+<sup>1</sup> Die §§ 19a, 20 Abs. 1, 21 und 22 sowie die §§ 24 bis 26 und 28 gelten auch für die Fachpersonen Logopädie und Psychomotorik. \*
 
 # V. Verschiedene Bestimmungen
 
@@ -405,7 +417,7 @@ erlässt, auf Antrag des Gemeinderats und der Sachkommission für Bildung, Sozia
 
 ###### § 44 Besitzstand Dienstaltersjahre
 
-<sup>1</sup> Lehrpersonen und Mitarbeiterinnen und Mitarbeitern, welche bis zum Zeitpunkt der Übernahme der Primarschulen beim Kanton Basel-Stadt oder der Gemeinde Bettingen angestellt waren, werden die Dienstaltersjahre gemäss kantonalem Lohngesetz vom 18. Januar 1985[^5] oder der Personalordnung der Gemeinde Bettingen vom 19. November 1985[^6] für die Berechnung der Treueprämie gemäss Lohnordnung voll angerechnet.
+<sup>1</sup> Lehrpersonen und Mitarbeiterinnen und Mitarbeitern, welche bis zum Zeitpunkt der Übernahme der Primarschulen beim Kanton Basel-Stadt oder der Gemeinde Bettingen angestellt waren, werden die Dienstaltersjahre gemäss kantonalem Lohngesetz vom 18. Januar 1985[^6] oder der Personalordnung der Gemeinde Bettingen vom 19. November 1985[^7] für die Berechnung der Treueprämie gemäss Lohnordnung voll angerechnet.
 
 <sup>2</sup> Diese Regelung gilt rückwirkend auch für die Kindergartenlehrpersonen, welche die Gemeinde Riehen im Zusammenhang mit der Übernahme der Kindergärten im Jahr 1996 vom Kanton übernommen hat und welche im Zeitpunkt der Wirksamkeit dieser Ordnung bei der Gemeinde angestellt sind.
 
@@ -430,7 +442,7 @@ erlässt, auf Antrag des Gemeinderats und der Sachkommission für Bildung, Sozia
 
 ###### § 45b \* Besitzstand Entlöhnung
 
-<sup>1</sup> Wird Lehrpersonen gemäss § 45a Besitzstand gewährt, so werden sie für die Schuljahre 2011/2012 bis 2020/2021 gemäss § 4a der Verordnung betreffend Mischpensen[^7] bzw. gemäss der Lohnklasse und Stufe des Kantons entlöhnt, in welcher sie im Zeitpunkt der Übernahme durch die Gemeindeschulen eingereiht waren.
+<sup>1</sup> Wird Lehrpersonen gemäss § 45a Besitzstand gewährt, so werden sie für die Schuljahre 2011/2012 bis 2020/2021 gemäss § 4a der Verordnung betreffend Mischpensen[^8] bzw. gemäss der Lohnklasse und Stufe des Kantons entlöhnt, in welcher sie im Zeitpunkt der Übernahme durch die Gemeindeschulen eingereiht waren.
 
 <sup>2</sup> Der individuelle Lohn entwickelt sich für die Schuljahre 2011/2012 bis 2020/2021 gemäss dem im kantonalen Lohnrecht festgelegten Lohnsystem weiter.
 
@@ -516,9 +528,9 @@ erlässt, auf Antrag des Gemeinderats und der Sachkommission für Bildung, Sozia
 
 ###### § 47 Änderungen bisherigen Rechts
 
-<sup>1</sup> Die Ordnung des Kindergartenwesens der Gemeinde Riehen (Kindergartenordnung) vom 24. April 2002[^8] wird wie folgt geändert:[^9]
+<sup>1</sup> Die Ordnung des Kindergartenwesens der Gemeinde Riehen (Kindergartenordnung) vom 24. April 2002[^9] wird wie folgt geändert:[^10]
 
-<sup>2</sup> Die Ordnung über das Gehalt der Mitarbeiterinnen und Mitarbeiter der Gemeinde Riehen (Lohnordnung) vom 24. September 2008[^10] wird wie folgt geändert:
+<sup>2</sup> Die Ordnung über das Gehalt der Mitarbeiterinnen und Mitarbeiter der Gemeinde Riehen (Lohnordnung) vom 24. September 2008[^11] wird wie folgt geändert:
 
 ###### § 48 Wirksamkeit
 
@@ -598,12 +610,16 @@ KB 01.04.2009
 | 24.11.2021 | 01.01.2022 | § 12a | eingefügt | KB 27.11.2021 |
 | 24.11.2021 | 01.01.2022 | § 12b | eingefügt | KB 27.11.2021 |
 | 24.04.2024 | 06.06.2024 | § 11 Abs. 1 | geändert | KB 27.04.2024 |
+| 26.02.2025 | 12.06.2025 | Ingress | geändert | KB 01.03.2025 |
+| 26.02.2025 | 12.06.2025 | § 19a | eingefügt | KB 01.03.2025 |
+| 26.02.2025 | 12.06.2025 | § 28a Abs. 1 | geändert | KB 01.03.2025 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 25.03.2009 | 01.08.2009 | Erstfassung | KB 01.04.2009 |
+| Ingress | 26.02.2025 | 12.06.2025 | geändert | KB 01.03.2025 |
 | § 1 Abs. 2 | 30.05.2012 | 09.07.2012 | geändert | - |
 | § 2 Abs. 4 | 30.05.2012 | 09.07.2012 | geändert | - |
 | § 2 Abs. 4<sup>bis</sup> | 30.05.2012 | 09.07.2012 | eingefügt | - |
@@ -632,6 +648,7 @@ KB 01.04.2009
 | § 12 Abs. 5, lit. c) | 19.06.2019 | 01.08.2019 | geändert | KB 22.06.2019 |
 | § 12a | 24.11.2021 | 01.01.2022 | eingefügt | KB 27.11.2021 |
 | § 12b | 24.11.2021 | 01.01.2022 | eingefügt | KB 27.11.2021 |
+| § 19a | 26.02.2025 | 12.06.2025 | eingefügt | KB 01.03.2025 |
 | § 21 Abs. 1 | 25.09.2013 | 01.01.2014 | geändert | - |
 | § 22 | 25.09.2013 | 01.01.2014 | totalrevidiert | - |
 | § 23 Abs. 1 | 26.10.2016 | 01.01.2017 | geändert | KB 02.11.2016 |
@@ -644,6 +661,7 @@ KB 01.04.2009
 | Titel (IV.)4. | 30.05.2012 | 09.07.2012 | eingefügt | - |
 | § 28a | 30.05.2012 | 09.07.2012 | eingefügt | - |
 | § 28a Abs. 1 | 17.06.2020 | 01.08.2020 | geändert | KB 20.06.2020 |
+| § 28a Abs. 1 | 26.02.2025 | 12.06.2025 | geändert | KB 01.03.2025 |
 | § 30 Abs. 2, lit. d) | 30.05.2012 | 09.07.2012 | geändert | - |
 | § 30 Abs. 2, lit. e) | 30.05.2012 | 09.07.2012 | geändert | - |
 | Titel (VIII.)2. | 24.08.2011 | 30.09.2011 | geändert | - |
@@ -668,13 +686,14 @@ KB 01.04.2009
 | § 45n | 30.05.2012 | 09.07.2012 | eingefügt | - |
 | Titel (VIII.)4. | 24.08.2011 | 30.09.2011 | geändert | - |
 
-[^1]: SG 410.100; massgeblich sind namentlich die Änderungen des Schulgesetzes vom 6. 6. 2007 und 20. 2. 2008, mit Wirksamkeit per 1. 8. 2009.
+[^1]: SG RiE 410.600; massgeblich sind namentlich die Änderungen des Schulgesetzes vom 6. 6. 2007 und 20. 2. 2008, mit Wirksamkeit per 1. 8. 2009.
 [^2]: RiE 411.500 / BeE 411.500.
 [^3]: Die Konjunktion «und» wurde auf Anweisung der Gemeinde Riehen redaktionell ergänzt.
 [^4]: Softwarebedingte, redaktionelle Einfügung von Gliederungsbuchstaben oder -ziffern.
-[^5]: SG 164.100.
-[^6]: BeE 162.100.
-[^7]: Verordnung betreffend die Mischpensen vom 27. 5. 1997 (Mischpensenverordnung, SG 164.540).
-[^8]: RiE 412.200.
-[^9]: § 47 Abs. 1: Die Änderung wird hier nicht abgedruckt.
-[^10]: RiE 164.100.
+[^5]: SG RiE 162.100
+[^6]: SG 164.100.
+[^7]: BeE 162.100.
+[^8]: Verordnung betreffend die Mischpensen vom 27. 5. 1997 (Mischpensenverordnung, SG 164.540).
+[^9]: RiE 412.200.
+[^10]: § 47 Abs. 1: Die Änderung wird hier nicht abgedruckt.
+[^11]: RiE 164.100.
