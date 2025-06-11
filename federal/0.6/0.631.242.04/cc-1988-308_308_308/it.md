@@ -4,8 +4,8 @@ sr: "0.631.242.04"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/308_308_308"
 title: "Convenzione del 20 maggio 1987 relativa ad un regime comune di transito (con appendici e Protocollo addizionale)"
 lang: "it"
-version: "2025-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/308_308_308/20250201/it/xml/fedlex-data-admin-ch-eli-cc-1988-308_308_308-20250201-it-xml.xml"
+version: "2025-06-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/308_308_308/20250612/it/xml/fedlex-data-admin-ch-eli-cc-1988-308_308_308-20250612-it-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convenzione<br>relativa ad un regime comune di transito[^1]
 
 Conclusa il 20 maggio 1987<br>Approvata dall’Assemblea federale l’8 ottobre 1987[^2]<br>Strumento di ratificazione depositato dalla Svizzera il 28 ottobre 1987<br>Entrata in vigore il 1° gennaio 1988
 
-(Stato 1° febbraio 2025)
+(Stato 12 giugno 2025)
 
 La Repubblica d’Austria, la Repubblica di Finlandia, la Repubblica d’Islanda,<br>il Regno di Norvegia, il Regno di Svezia, la Confederazione Svizzera (in seguito <br>denominati «Paesi AELS») e la Comunità economica europea (in seguito denominata «Comunità»),
 
@@ -4053,11 +4053,11 @@ L’elenco dei codici da utilizzare è il seguente:
 | In caso di esonero dalla garanzia<br>(articolo 53 dell’appendice I) | 0 | – numero del certificato di esonero dalla garanzia |
 | In caso di garanzia globale | 1 | – numero del certificato di garanzia globale– ufficio doganale di garanzia |
 | In caso di garanzia isolata mediante fideiussione | 2 | – riferimento dell’atto costitutivo della garanzia– ufficio doganale di garanzia |
-| In caso di garanzia isolata in contanti | 3 | [tab] |
+| In caso di garanzia isolata in contanti | 3 |  |
 | In caso di garanzia isolata a mezzo di certificati | 4 | – numero del certificato di garanzia isolata |
-| In caso di esonero dalla garanzia<br>(articolo 11 dell’appendice I) | 6 | [tab] |
-| In caso di esonero dalla garanzia sulla base di un accordo (articolo 10, paragrafo 2, lettera a) della Convenzione) | A. | [tab] |
-| In caso di esonero dalla garanzia per il percorso compreso fra l’ufficio doganale di partenza e l’ufficio doganale di passaggio (ar. 10, par. 2, lett. b) della Conv.) | 7 | [tab] |
+| In caso di esonero dalla garanzia<br>(articolo 11 dell’appendice I) | 6 |  |
+| In caso di esonero dalla garanzia sulla base di un accordo (articolo 10, paragrafo 2, lettera a) della Convenzione) | A. |  |
+| In caso di esonero dalla garanzia per il percorso compreso fra l’ufficio doganale di partenza e l’ufficio doganale di passaggio (ar. 10, par. 2, lett. b) della Conv.) | 7 |  |
 | In caso di garanzia isolata del tipo di cui all’allegato I, punto 3, dell’appendice I | 9 | – riferimento dell’atto costitutivo della garanzia– ufficio doganale di garanzia |
 
 Indicazione dei Paesi
@@ -8314,7 +8314,7 @@ richiedente designata qui sopra, richiede con la presente informazioni a norma d
 | Informazioni relative <br>alla persona interessata<sup>1</sup> | Informazioni relative al credito <br>o ai crediti | Informazioni richieste |  |  |  |
 |---|---|---|---|---|---|
 | a) | Nome e indirizzo | { | noto<sup>*</sup> presunto<sup>*</sup> | – Importo del credito o dei crediti (compresi eventuali interessi e spese |  |
-| b) | Altre informazioni utili riguardanti la persona di cui sopra<br>– debitore principale<br>– co-debitore<br>– terzo detentore | – Natura esatta del credito o dei crediti[tab]– Altre indicazioni |  |  |  |
+| b) | Altre informazioni utili riguardanti la persona di cui sopra<br>– debitore principale<br>– co-debitore<br>– terzo detentore | – Natura esatta del credito o dei crediti– Altre indicazioni |  |  |  |
 |  |  |  |  | Altre autorità adite |  |
 |  |  |  |  |  | (Firma) |
 |  |  |  |  |  | (Timbro ufficiale) |
@@ -8346,12 +8346,12 @@ richiedente designata qui sopra, richiede con la presente notifica, a norma dell
 
 | Informazioni relative alla persona interessata<sup>1</sup> | Natura e oggetto dell’atto o della decisione da notificare | Informazioni relative al credito o ai crediti | Altre informazioni |  |  |  |
 |---|---|---|---|---|---|---|
-| a) | Nome e indirizzo | { | noto<sup>*</sup><br>presunto<sup>*</sup> | [tab] | – Importo del credito o dei crediti (compresi eventuali interessi e spese) | [tab] |
-| b) | Nome e indirizzo del debitore principale se diverso da quello del destinatario | [tab] | – Natura esatta del credito o dei crediti |  |  |  |
+| a) | Nome e indirizzo | { | noto<sup>*</sup><br>presunto<sup>*</sup> |  | – Importo del credito o dei crediti (compresi eventuali interessi e spese) |  |
+| b) | Nome e indirizzo del debitore principale se diverso da quello del destinatario |  | – Natura esatta del credito o dei crediti |  |  |  |
 | c) | Altre informazioni |  | – Altre indicazioni |  |  |  |
 |  |  |  |  |  | (Firma) |  |
 |  |  |  |  |  | (Timbro ufficiale) |  |
-| <sup>*</sup> Cancellare la menzione inutile. | [tab] |  |  |  |  |  |
+| <sup>*</sup> Cancellare la menzione inutile. |  |  |  |  |  |  |
 | <sup>1</sup> Persona fisica o giuridica. |  |  |  |  |  |  |
 
 (verso)
@@ -8399,23 +8399,23 @@ richiedente designata qui sopra, richiede con la presente:
 - – il recupero del credito o dei crediti oggetto del titolo esecutivo qui allegato a norma dell’articolo 7 dell’appendice IV della convenzione; le condizioni dell’articolo 7, paragrafo 2, lettere a) e b), sono soddisfatte (*);
 - – l’adozione di provvedimenti cautelari, a norma dell’articolo 13 dell’appendice IV della Convenzione nei confronti della persona qui sotto indicata intestataria del credito o dei crediti oggetto del titolo esecutivo qui allegato; allego alla presente una domanda motivata (*)
 
-| Informazioni relative alla persona interessata<sup><sup>1</sup></sup> |  |  |  | Informazioni relative al credito |  |  |  |  |  |  |  |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-|  |  |  |  | Natura esatta del credito | Importo espresso nella moneta del paese in cui ha sede l’autorità richiedente | Importo espresso nella moneta del paese in cui ha sede l’autorità adita | Tasso di cambio utilizzato | Altre informazioni |  |  |  |
-| a) | Nome e indirizzo | { | noto<sup><sup>*</sup></sup><br>presunto<sup><sup>*</sup></sup> |  | Importo somma capitale dovuto<sup><sup>1</sup></sup> |  | Data a decorrere dalla quale è possibile l’esecuzione |  |  |  |  |
-| b) | Altre informazioni utili |  |  |  | Importo degli interessi maturati fino al giorno della firma della presente<sup><sup>2</sup></sup> |  | Termine di prescrizione |  |  |  |  |
-|  | – debitore principale – co-debitore – terzo detentore |  | Importo delle spese sostenute fino al giorno della firma della presente<sup><sup>2</sup></sup> |  | Beni del debitore detenuti da una terza persona |  |  |  |  |  |  |
-|  |  |  |  |  | Totale |  |  |  |  | (Firma) |  |
-| Dettaglio dei documenti annessi |  |  |  |  |  | (Timbro<br>ufficiale) |  |  |  |  |  |
-| [tab] |  |  |  |  |  |  |  |  |  |  |  |
-| <sup>*</sup> Cancellare la menzione inutile. |  |  |  |  |  |  |  |  |  |  |  |
-| <sup>1</sup> Persona fisica o giuridica. |  |  |  |  |  |  |  |  |  |  |  |
-| <sup>2</sup> In caso di titolo esecutivo globale, indicare l’importo dei crediti di natura differente. |  |  |  |  |  |  |  |  |  |  |  |
+| Informazioni relative alla persona interessata<sup><sup>1</sup></sup> |  |  |  | Informazioni relative al credito |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|---|---|---|---|
+|  |  |  |  | Natura esatta del credito | Importo espresso nella moneta del paese in cui ha sede l’autorità richiedente | Importo espresso nella moneta del paese in cui ha sede l’autorità adita | Tasso di cambio utilizzato | Altre informazioni |  |  |
+| a) | Nome e indirizzo | { | noto<sup><sup>*</sup></sup><br>presunto<sup><sup>*</sup></sup> |  | Importo somma capitale dovuto<sup><sup>1</sup></sup> |  | Data a decorrere dalla quale è possibile l’esecuzione |  |  |  |
+| b) | Altre informazioni utili |  |  |  | Importo degli interessi maturati fino al giorno della firma della presente<sup><sup>2</sup></sup> |  | Termine di prescrizione |  |  |  |
+|  | – debitore principale – co-debitore – terzo detentore |  | Importo delle spese sostenute fino al giorno della firma della presente<sup><sup>2</sup></sup> |  | Beni del debitore detenuti da una terza persona |  |  |  |  |  |
+|  |  |  |  |  | Totale |  |  |  |  | (Firma) |
+| Dettaglio dei documenti annessi |  |  |  |  |  | (Timbro<br>ufficiale) |  |  |  |  |
+| <sup>*</sup> Cancellare la menzione inutile. |  |  |  |  |  |  |  |  |  |  |
+| <sup>1</sup> Persona fisica o giuridica. |  |  |  |  |  |  |  |  |  |  |
+| <sup>2</sup> In caso di titolo esecutivo globale, indicare l’importo dei crediti di natura differente. |  |  |  |  |  |  |  |  |  |  |
 
-Campo d’applicazione il 25 febbraio 2021
+Campo d’applicazione il 12 giugno 2025
 
-| Statipartecipanti | Ratifica Adesione (A) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
+| Georgia | 19 dicembre | 2024 A | 1° febbraio | 2025 |
 | Islanda <sup>a</sup> | 28 ottobre | 1987 | 1° gennaio | 1988 |
 | Macedonia del Nord | 28 maggio | 2015 A | 1° luglio | 2015 |
 | Norvegia <sup>a</sup> | 31 luglio | 1987 | 1° gennaio | 1988 |
@@ -8423,10 +8423,11 @@ Campo d’applicazione il 25 febbraio 2021
 | Serbia | 9 dicembre | 2015 A | 1° febbraio | 2016 |
 | Svizzera <sup>a</sup> | 28 ottobre | 1987 | 1° gennaio | 1988 |
 | Turchia | 1° dicembre | 2012 A | 1° dicembre | 2012 |
+| Ucraina* | 31 agosto | 2022 A | 1° ottobre | 2022 |
 | Unione europea <sup>b</sup> | 15 giugno | 1987 | 1° gennaio | 1988 |
-| <sup>a</sup> Stato partecipante dell’AELS.<sup>b</sup> Membri dell’Unione europea: Austria, Belgio, Bulgaria, Cipro, Croazia, Danimarca, Estonia, Finlandia, Francia, Germania, Grecia, Irlanda, Italia, Lettonia, Lituania, Lussemburgo, Malta, Paesi Bassi, Polonia, Portogallo, Repubblica ceca, Romania, <br>Slovacchia, Slovenia, Spagna, Svezia, Ungheria. |  |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in inglese, può essere consultato sul sito Internet del Consiglio dell’Unione europea: www.consilium.europa.eu/de/documents/treaties-agreements/agreement/?id=1987015&DocLanguage=en oppure ottenuto preso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> Stato partecipante dell’AELS.<sup>b</sup> Membri dell’Unione europea: Austria, Belgio, Bulgaria, Cipro, Croazia, Danimarca, Estonia, Finlandia, Francia, Germania, Grecia, Irlanda, Italia, Lettonia, Lituania, Lussemburgo, Malta, Paesi Bassi, Polonia, Portogallo, Repubblica ceca, Romania, <br>Slovacchia, Slovenia, Spagna, Svezia, Ungheria. |  |  |  |  |
 
-[^1]: La Conv. concerneva originariamente le seguenti Parti contraenti: Comunità economica europea, Repubblica d’Austria, Repubblica di Finlandia, Repubblica d’Islanda, Regno di Norvegia, Regno di Svezia e Confederazione Svizzera. Il 1° gen. 1995, la Repubblica d’Austria, la Repubblica di Finlandia e il Regno di Svezia hanno aderito alle Comunità europee e da tale data non sono più Parti contraenti autonome della Conv. Il 1° lug. 1996, la Repubblica di Polonia, la Repubblica slovacca, la Repubblica ceca e la Repubblica di Ungheria hanno aderito alla Conv. (RU 1996 2508). Con l’adesione all’Unione Europea, dal 1° mag. 2004 questi paesi non sono più Parti contraenti autonome della Conv. La Repubblica di Croazia ha aderito alla Conv. il 1° lug. 2012 (RU 2013 81), la Repubblica della Turchia il 1° dic. 2012 (RU 2013 827), l’ex Repubblica Jugoslava di Macedonia il 1° lug. 2015 (RU 2015 5967) e la Repubblica di Serbia il 1° feb. 2016 (RU 2016 535).
+[^1]: La Conv. concerneva originariamente le seguenti Parti contraenti: Comunità economica europea, Repubblica d’Austria, Repubblica di Finlandia, Repubblica d’Islanda, Regno di Norvegia, Regno di Svezia e Confederazione Svizzera. Il 1° gen. 1995, la Repubblica d’Austria, la Repubblica di Finlandia e il Regno di Svezia hanno aderito alle Comunità europee e da tale data non sono più Parti contraenti autonome della Conv. Il 1° lug. 1996, la Repubblica di Polonia, la Repubblica slovacca, la Repubblica ceca e la Repubblica di Ungheria hanno aderito alla Conv. (RU 1996 2508). Con l’adesione all’Unione Europea, dal 1° mag. 2004 questi paesi non sono più Parti contraenti autonome della Conv.La Repubblica di Croazia ha aderito alla Conv. il 1° lug. 2012 (RU 2013 81), la Repubblica della Turchia il 1° dic. 2012 (RU 2013 827), l’ex Repubblica Jugoslava di Macedonia il 1° lug. 2015 (RU 2015 5967) e la Repubblica di Serbia il 1° feb. 2016 (RU 2016 535).
 [^2]: Art. 1 n. 1 lett. b del DF dell’8 ott. 1987 (RU 1988 300).
 [^3]: RS 0.631.242.03
 [^4]: Aggiornato dall’art. 1 n. 1 della Dec. n. 1/2016 del Comitato congiunto UE-AELS del 28 apr. 2016, in vigore per la Svizzera dal 1° mag. 2016 (RU 2016 1951).
