@@ -4,8 +4,8 @@ sr: "0.631.242.04"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/308_308_308"
 title: "Übereinkommen vom 20. Mai 1987 über ein gemeinsames Versandverfahren (mit Anlagen und Zusatzprotokoll)"
 lang: "de"
-version: "2025-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/308_308_308/20250201/de/xml/fedlex-data-admin-ch-eli-cc-1988-308_308_308-20250201-de-xml.xml"
+version: "2025-06-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/308_308_308/20250612/de/xml/fedlex-data-admin-ch-eli-cc-1988-308_308_308-20250612-de-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Originaltext
 
 Abgeschlossen am 20. Mai 1987 <br>Von der Bundesversammlung genehmigt am 8. Oktober 1987[^2] <br>Schweizerische Ratifikationsurkunde hinterlegt am 28. Oktober 1987 <br>In Kraft getreten am 1. Januar 1988
 
-(Stand am 1. Februar 2025)
+(Stand am 12. Juni 2025)
 
 Die Republik Österreich, die Republik Finnland, die Republik Island, <br>das Königreich Norwegen, das Königreich Schweden und die Schweizerische <br>Eidgenossenschaft (nachstehend «EFTA-Länder» genannt) und die Europäische Wirtschaftsgemeinschaft (nachstehend «Gemeinschaft» genannt),
 
@@ -3998,11 +3998,11 @@ Folgende Codes sind zu verwenden:
 | Befreiung von der Sicherheitsleistung (Art. 53 Anlage I) | 0 | – Nummer der Bescheinigung über die Befreiung von der Sicherheitsleistung |
 | Gesamtbürgschaft | 1 | – Nummer der Bürgschaftsurkunde– Zollstelle der Bürgschaftsleistung |
 | Einzelsicherheit durch Bürgschaft | 2 | – Hinweis auf die Bürgschaftsurkunde– Zollstelle der Bürgschaftsleistung |
-| Einzelsicherheit in Form einer Barsicherheit | 3 | [tab] |
+| Einzelsicherheit in Form einer Barsicherheit | 3 |  |
 | Einzelsicherheit mit Sicherheitstiteln | 4 | – Nummer des Einzelsicherheitstitels |
-| Befreiung von der Sicherheitsleistung (Art. 11 Anlage I) | 6 | [tab] |
-| Befreiung von der Sicherheitsleistung ausgehend von einer Bewilligung (Art. 10 Abs. 2 Bst. a) des Übereinkommens) | A. | [tab] |
-| Befreiung von der Sicherheitsleistung für die Beförderung zwischen der Abgangszollstelle und der Durchgangszollstelle (Art. 10 Abs. 2 Bst. b) des Übereinkommens) | 7 | [tab] |
+| Befreiung von der Sicherheitsleistung (Art. 11 Anlage I) | 6 |  |
+| Befreiung von der Sicherheitsleistung ausgehend von einer Bewilligung (Art. 10 Abs. 2 Bst. a) des Übereinkommens) | A. |  |
+| Befreiung von der Sicherheitsleistung für die Beförderung zwischen der Abgangszollstelle und der Durchgangszollstelle (Art. 10 Abs. 2 Bst. b) des Übereinkommens) | 7 |  |
 | Einzelsicherheit gemäss Anhang I Nummer 3 der Anlage I | 9 | – Hinweis auf die Bürgschaftsurkunde– Zollstellen der Sicherheitsleistung |
 
 Angabe der Länder:
@@ -5245,7 +5245,6 @@ Anmerkungen:
 - (9) Sehen die Rechtsvorschriften eines dieser Länder ein Wahldomizil nicht vor, so hat der Bürge in dem betreffenden Land einen Zustellungsbevollmächtigten zu benennen; die unter Nummer 4 Absätze 2 und 4 vorgesehenen Anerkenntnisse bzw. Verpflichtungen sind entsprechend zu vereinbaren. Für Rechtsstreitigkeiten aus dieser Sicherheit sind die Gerichte zuständig, in deren Bezirk sich das Wahldomizil oder der Wohnsitz (Sitz) des Bürgen bzw. der Zustellungsbevollmächtigten befindet.
 - (10) Vor der Unterschrift muss der Unterzeichnete handschriftlich vermerken: «Für die Übernahme der Sicherheit in Höhe von …», wobei der Betrag in Worten anzugeben ist.
 - (11) Von der Zollstelle auszufüllen, bei der die Waren in das Verfahren oder die vorübergehende Verwahrung übergeführt wurden.
-- [tab]
 
 Anhang C2 zu Anlage III
 
@@ -5298,7 +5297,6 @@ Anmerkungen:
 - (4) Bezugnahmen auf das Fürstentum Andorra oder die Republik San Marino gelten nur für Unionsversandverfahren.
 - (5) Sehen die Rechtsvorschriften eines dieser Länder ein Wahldomizil nicht vor, so hat der Bürge in dem betreffenden Land einen Zustellungsbevollmächtigten zu benennen; die unter Nummer 4 Absätze 2 und 4 vorgesehenen Anerkenntnisse bzw. Verpflichtungen sind entsprechend zu vereinbaren. Für Rechtsstreitigkeiten aus dieser Sicherheit sind die Gerichte zuständig, in deren Bezirk sich das Wahldomizil oder der Wohnsitz (Sitz) des Bürgen bzw. der Zustellungsbevollmächtigten befindet.
 - (6) Vor der Unterschrift muss der Unterzeichnete handschriftlich vermerken: «Für die Übernahme der Sicherheitsleistung».
-- [tab]
 
 Anhang C3 zu Anlage III
 
@@ -5403,7 +5401,6 @@ Anmerkungen:
 - (10) Für Beträge, die in einer Zollanmeldung für die zur Endverwendung angemeldeten Waren angegeben wurden.
 - (11) Sehen die Rechtsvorschriften eines dieser Länder ein Wahldomizil nicht vor, so hat der Bürge in dem betreffenden Land einen Zustellungsbevollmächtigten zu benennen; die unter Nummer 4 Absätze 2 und 4 vorgesehenen Anerkenntnisse bzw. Verpflichtungen sind entsprechend zu vereinbaren. Für Rechtsstreitigkeiten aus dieser Sicherheit sind die Gerichte zuständig, in deren Bezirk sich das Wahldomizil oder der Wohnsitz (Sitz) des Bürgen bzw. der Zustellungsbevollmächtigten befindet.
 - (12) Vor der Unterschrift muss der Unterzeichnete handschriftlich vermerken: «Für die Übernahme der Sicherheit in Höhe von …», wobei der Betrag in Worten anzugeben ist.
-- [tab]
 
 Anhang C5 zu Anlage III
 
@@ -8288,7 +8285,7 @@ Anlage IV zu dem Übereinkommen als befugter Bediensteter der oben genannten ers
 | Angabe zur Person<sup>1</sup> | Angaben zu der (den) Forderung(en) | Beantragte Auskünfte |  |  |  |
 |---|---|---|---|---|---|
 | a) | Name und Anschrift | { | bekannte<sup>*</sup> vermutliche<sup>*</sup> | – Betrag der Forderung bzw.Forderungen (ggf. einschliesslich Zinsen und Kosten) |  |
-| b) | Sonstige sachdienliche Angaben – Hauptschuldner– Weitere Schuldner– Drittbesitzer | – Genaue Angaben der Artder Forderung(en)[tab]– Sonstige Angaben |  |  |  |
+| b) | Sonstige sachdienliche Angaben – Hauptschuldner– Weitere Schuldner– Drittbesitzer | – Genaue Angaben der Artder Forderung(en)– Sonstige Angaben |  |  |  |
 |  |  |  |  | Weitere ersuchte Behörden |  |
 |  |  |  |  |  | (Unterschrift) |
 |  |  |  |  |  | (Dienststempel) |
@@ -8320,8 +8317,8 @@ Anlage IV zum Übereinkommen als berechtigter Bediensteter der oben genannten er
 
 | Angabe zur Person<sup>1</sup> | Art und Gegenstand der zuzustellenden Verfügung (oder Entscheidung) | Angaben zu der (den) Forderung(en) | Sonstige Angaben |  |  |  |
 |---|---|---|---|---|---|---|
-| a) | Name und Anschrift | { | bekannte<sup>*</sup> vermutliche<sup>*</sup> | [tab] | – Betrag der Forderung(en) einschliesslich gegebenenfalls der Zinsen und Kosten | [tab] |
-| b) | Name und Anschrift des Hauptschuldners, sofern dieser nicht zugleich der Zustellungsempfänger ist | [tab] | – Genaue Angaben der Art der Forderung(en) |  |  |  |
+| a) | Name und Anschrift | { | bekannte<sup>*</sup> vermutliche<sup>*</sup> |  | – Betrag der Forderung(en) einschliesslich gegebenenfalls der Zinsen und Kosten |  |
+| b) | Name und Anschrift des Hauptschuldners, sofern dieser nicht zugleich der Zustellungsempfänger ist |  | – Genaue Angaben der Art der Forderung(en) |  |  |  |
 | c) | Sonstige Angaben |  | – Sonstige Angaben |  |  |  |
 |  |  |  |  |  |  | (Unterschrift) |
 |  |  |  |  |  |  | (Dienststempel) |
@@ -8382,19 +8379,21 @@ teter der oben genannten ersuchenden Behörde
 | <sup>1</sup> | Natürliche oder juristische Person |  |  |  |  |  |  |  |
 | <sup>2</sup> | Sofern es sich um einen globalen Vollstreckungstitel handelt, sind die Forderungsbeträge getrennt nach Forderungen aufzuführen. |  |  |  |  |  |  |  |
 
-Geltungsbereich am 25. Februar 2021
+Geltungsbereich am 12. Juni 2025
 
 | Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Europäische Union <sup>a</sup> | 15. Juni | 1987 | 1. Januar | 1988 |
+| Georgien | 19. Dezember | 2024 B | 1. Februar | 2025 |
 | Island <sup>b</sup> | 28. Oktober | 1987 | 1. Januar | 1988 |
 | Nordmazedonien | 28. Mai | 2015 B | 1. Juli | 2015 |
 | Norwegen <sup>b</sup> | 31. Juli | 1987 | 1. Januar | 1988 |
 | Schweiz <sup>b</sup> | 28. Oktober | 1987 | 1. Januar | 1988 |
 | Serbien | 9. Dezember | 2015 B | 1. Februar | 2016 |
 | Türkei | 1. Dezember | 2012 B | 1. Dezember | 2012 |
+| Ukraine* | 31. August | 2022 B | 1. Oktober | 2022 |
 | Vereinigtes Königreich | 1. Januar | 2021 B | 1. Januar | 2021 |
-| <sup>a</sup> Mitglieder der Europäischen Union: Belgien, Bulgarien, Dänemark, Deutschland, Estland, Finnland, Frankreich, Griechenland, Irland, Kroatien, Italien, Lettland, Litauen, Luxemburg, Malta, Niederlande, Österreich, Polen, Portugal, Rumänien, Schweden, Slowakei, Slowenien, Spanien, Tschechische Republik, Ungarn, Zypern.<sup>b</sup> Mitglied der EFTA. |  |  |  |  |
+| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die englischen Texte können auf der Internetseite des Rates der Europäischen Union: www.consilium.europa.eu/de/documents/treaties-agreements/agreement/?id=1987015 eingesehen oder bei der Direktion für Völkerrecht (DV), Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Mitglieder der Europäischen Union: Belgien, Bulgarien, Dänemark, Deutschland, Estland, Finnland, Frankreich, Griechenland, Irland, Kroatien, Italien, Lettland, Litauen, Luxemburg, Malta, Niederlande, Österreich, Polen, Portugal, Rumänien, Schweden, Slowakei, Slowenien, Spanien, Tschechische Republik, Ungarn, Zypern.<sup>b</sup> Mitglied der EFTA. |  |  |  |  |
 
 [^1]: Das Übereink. umfasste ursprünglich folgende Vertragsparteien: Europäische Wirtschaftsgemeinschaft, Republik Österreich, Republik Finnland, Republik Island, Königreich Norwegen, Königreich Schweden und Schweizerische Eidgenossenschaft. Die Republik Österreich, die Republik Finnland und das Königreich Schweden sind am 1. Jan. 1995 den Europäischen Gemeinschaften beigetreten und sind seither nicht mehr selbständige Vertragsparteien des Übereink. Die Republik Polen, die Slowakische Republik, die Tschechische Republik und die Republik Ungarn sind dem Übereink. am 1. Juli 1996 beigetreten (AS 1996 2508). Mit dem Beitritt zur Europäischen Union, sind diese vier Länder seit dem 1. Mai 2004 nicht mehr selbständige Vertragsparteien des Übereinkommens. Die Republik Kroatien ist dem Übereink. am 1. Juli 2012 beigetreten (AS 2013 81), die Republik Türkei am 1. Dez. 2012 (AS 2013 827), die ehemalige jugoslawische Republik Mazedonien (heute: Nordmazedonien) am 1. Juli 2015 (AS 2015 5967) und die Republik Serbien am 1. Febr. 2016 (AS 2016 535).
 [^2]: Art. 1 Abs. 1 Bst. b des BB vom 8. Okt. 1987 (AS 1988 300).
