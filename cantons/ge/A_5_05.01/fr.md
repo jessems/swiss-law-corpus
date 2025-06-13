@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 5 05.01"
 title: "Règlement d’application de la loi sur l’exercice des droits politiques"
 lang: "fr"
-version: "2025-06-01"
-source: "https://www.lexfind.ch/tolv/253224/fr"
+version: "2025-06-14"
+source: "https://www.lexfind.ch/tolv/253330/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31194"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE A 5 05.01: Règlement d’application de la loi sur l’exercice des droits
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er juin 2025
+Dernières modifications au 14 juin 2025
 
 Règlement d’application de la loi
 sur l’exercice des droits
@@ -202,7 +202,7 @@ minimum :
 a) un bilan;
 b) un compte de fonctionnement;
 c) une liste exhaustive des donateurs;
-d) une attestation de conformité établie par le mandataire, sous réserve de l’alinéa 4, lettre c.(38)
+d) une attestation de conformité établie par le mandataire, sous réserve de l’alinéa 4, lettre c. (38)
 3 Le bilan comprend au minimum les rubriques figurant dans l’annexe 1. Le compte de fonctionnement
 comprend au minimum les rubriques figurant dans l’annexe 2. Les frais politiques comprennent toutes les
 charges directement imputables à une activité politique.
@@ -428,7 +428,7 @@ Art. 17
 Urnes rouges et jaunes
 1 Les urnes rouges et jaunes doivent être scellées par la présidence du local de vote avant l’ouverture du scrutin.
 2 Seul le clapet supérieur de l’urne rouge et jaune doit être ouvert pendant le scrutin. (5)
-3 En cas d’interruption du scrutin, les urnes rouges et jaunes doivent impérativement être mises en lieu sûr.(14)
+3 En cas d’interruption du scrutin, les urnes rouges et jaunes doivent impérativement être mises en lieu sûr. (14)
 4 A l’issue du dépouillement, les urnes rouges et jaunes restent dans les locaux de vote.
 Art. 17A(35) Police des locaux de vote et de leurs abords
 1 Tout comportement propre à gêner ou rendre plus difficile l'accès aux locaux de vote, ou à troubler de toute
@@ -722,7 +722,7 @@ Expédition (art. 62, al. 2, de la loi)
 2 Pour les votations et élections communales ou spéciales, le service ou les prestataires désignés par ce dernier
 facturent les frais de mise sous pli pour un montant de 250 francs jusqu'à 500 électeurs, puis de 250 francs par
 tranche supplémentaire de 500 électeurs. Les frais relatifs à l’acheminement postal et au retour des votes ne
-sont pas compris dans ce montant et sont facturés au prix coûtant directement par la poste. (20)
+sont pas compris dans ce montant et sont facturés au prix coûtant directement par la poste.(20)
 Impression et matériel électoral (art. 62, al. 2, de la loi)
 3 Pour les votations et élections communales ou spéciales, les frais d’impression ou de fourniture de matériel
 électoral sont facturés par le service au prix coûtant.
@@ -775,18 +775,6 @@ exigences des articles 4A à 4C du présent règlement pour leurs comptes 2012, 
 4D du présent règlement à partir de la votation du 11 mars 2012.
 
 ANNEXES
-ANNEXE 1
-
-(31)
-
-ANNEXE 2
-
-(38)
-
-ANNEXE 3
-
-(38)
-
 ANNEXE 4
 
 (26)
@@ -800,6 +788,13 @@ Bardonnex
 Bellevue
 Bernex
 Carouge
+Cartigny
+Céligny
+Chêne-Bougeries
+Chêne-Bourg
+Choulex
+Collex-Bossy
+Collonge-Bellerive
 
 Gy
 Hermance
@@ -809,16 +804,16 @@ Meinier
 Meyrin
 Onex
 Perly-Certoux
+Plan-les-Ouates
+Pregny-Chambésy
+Presinge
+Puplinge
+Russin
+Satigny
+Soral
 Source SILGENEVE PUBLIC, 12
 
 rsGE A 5 05.01: Règlement d’application de la loi sur l’exercice des droits politiques (REDP)
-Cartigny
-Céligny
-Chêne-Bougeries
-Chêne-Bourg
-Choulex
-Collex-Bossy
-Collonge-Bellerive
 Cologny
 Confignon
 Corsier
@@ -829,13 +824,6 @@ Grand-Saconnex
 
 ANNEXE 5
 
-Plan-les-Ouates
-Pregny-Chambésy
-Presinge
-Puplinge
-Russin
-Satigny
-Soral
 Thônex
 Troinex
 Vandœuvres
@@ -843,7 +831,7 @@ Vernier
 Versoix
 Veyrier
 
-(41)
+(43)
 
 Nombre de signatures pour une initiative populaire ou un référendum (art. 3C)
 1.
@@ -907,21 +895,6 @@ l'aboutissement d'une initiative populaire communale ou d'un référendum commun
 
 Communes
 Aire-la-Ville
-
-Nombre
-d’électeurs
-891
-
-Pourcentage
-10%
-
-Nombre de
-signatures
-89
-Source SILGENEVE PUBLIC, 13
-
-rsGE A 5 05.01: Règlement d’application de la loi sur l’exercice des droits politiques (REDP)
-Communes
 Anières
 Avully
 Avusy
@@ -931,6 +904,7 @@ Bernex
 
 Nombre
 d’électeurs
+891
 1 696
 1 277
 1 110
@@ -938,8 +912,34 @@ d’électeurs
 2 495
 7 989
 
+Pourcentage
+10%
+10%
+10%
+10%
+10%
+10%
+5%, mais au
+minimum 500
+
+Nombre de
+signatures
+89
+169
+127
+111
+182
+249
+500
+
+Source SILGENEVE PUBLIC, 13
+
+rsGE A 5 05.01: Règlement d’application de la loi sur l’exercice des droits politiques (REDP)
+Communes
 Carouge
 
+Nombre
+d’électeurs
 15 644
 
 Cartigny
@@ -1026,119 +1026,10 @@ Thônex
 
 Troinex
 Vandœuvres
+Vernier
 
 2 246
 1 978
-
-Pourcentage
-10%
-10%
-10%
-10%
-10%
-5%, mais au
-minimum 300
-5%, mais au
-minimum 300
-10%
-10%
-10%
-5%, mais au
-minimum 300
-5%, mais au
-minimum 300
-10%
-10%
-5%, mais au
-minimum 300
-10%
-10%
-10%
-10%
-3%, mais au
-minimum 1 800
-et au maximum
-2 400
-10%
-5%, mais au
-minimum 300
-10%
-10%
-10%
-10%
-5%, mais au
-minimum 300
-10%
-5%, mais au
-minimum 300
-5%, mais au
-minimum 300
-10%
-5%, mais au
-minimum 300
-10%
-10%
-10%
-10%
-10%
-10%
-5%, mais au
-minimum 300
-10%
-10%
-
-Nombre de
-signatures
-169
-127
-111
-182
-249
-399
-782
-74
-57
-117
-468
-324
-90
-109
-300
-395
-341
-159
-132
-2 400
-
-183
-380
-40
-89
-88
-54
-1 279
-153
-856
-684
-243
-444
-220
-53
-185
-38
-314
-67
-574
-224
-197
-Source SILGENEVE PUBLIC, 14
-
-rsGE A 5 05.01: Règlement d’application de la loi sur l’exercice des droits politiques (REDP)
-Communes
-Vernier
-
-Nombre
-d’électeurs
 25 246
 
 Versoix
@@ -1152,23 +1043,108 @@ Veyrier
 ANNEXE 6
 
 Pourcentage
+5%, mais au
+minimum 500
+10%
+10%
+10%
+5%, mais au
+minimum 500
+5%, mais au
+minimum 500
+10%
+10%
+5%, mais au
+minimum 500
+10%
+10%
+10%
+10%
+3%, mais au
+minimum 1 500
+et au maximum
+2 400
+10%
+5%, mais au
+minimum 500
+10%
+10%
+10%
+10%
+5%, mais au
+minimum 500
+10%
+5%, mais au
+minimum 500
+5%, mais au
+minimum 500
+10%
+5%, mais au
+minimum 500
+10%
+10%
+10%
+10%
+10%
+10%
+5%, mais au
+minimum 500
+10%
+10%
+5%, mais au
+minimum 500
+5%, mais au
+minimum 500
+5%, mais au
+minimum 500
 
 Nombre de
 signatures
+782
+74
+57
+117
+500
+500
+90
+109
+500
+395
+341
+159
+132
+2 400
+
+183
+500
+40
+89
+88
+54
+1 279
+153
+856
+684
+243
+500
+220
+53
+185
+38
+314
+67
+574
+224
+197
 1 262
-
-5%, mais au
-minimum 300
-5%, mais au
-minimum 300
-5%, mais au
-minimum 300
-
-425
-421
+500
+500
 
 (13)
 
+Source SILGENEVE PUBLIC, 14
+
+rsGE A 5 05.01: Règlement d’application de la loi sur l’exercice des droits politiques (REDP)
 Nombre minimal d’emplacements d’affichage par commune (art. 10A)
 Le nombre minimal d’emplacements d’affichage par commune est le suivant :
 Affichages
@@ -1215,6 +1191,15 @@ Meyrin
 Onex
 Perly-Certoux
 Plan-les-Ouates
+PregnyChambésy
+Presinge
+Puplinge
+Russin
+Satigny
+Soral
+Thônex
+Troinex
+Vandœuvres
 
 Totaux
 
@@ -1303,6 +1288,7 @@ Totaux
 3 x 21
 1 x 21
 1 x 21
+1 x 21
 
 21
 21
@@ -1319,6 +1305,7 @@ Totaux
 21
 84
 63
+21
 21
 21
 
@@ -1339,6 +1326,7 @@ Totaux
 63
 0
 0
+0
 
 21
 21
@@ -1357,6 +1345,43 @@ Totaux
 126
 21
 21
+21
+
+1 x 21
+1 x 21
+1 x 21
+1 x 21
+1 x 21
+2 x 21
+1 x 21
+1 x 21
+
+21
+21
+21
+21
+21
+42
+21
+21
+
+0
+0
+0
+0
+0
+42
+0
+0
+
+21
+21
+21
+21
+21
+84
+21
+21
 Source SILGENEVE PUBLIC, 15
 
 rsGE A 5 05.01: Règlement d’application de la loi sur l’exercice des droits politiques (REDP)
@@ -1371,77 +1396,73 @@ temporaires en
 grappes
 
 Communes
-PregnyChambésy
-Presinge
-Puplinge
-Russin
-Satigny
-Soral
-Thônex
-Troinex
-Vandœuvres
 Vernier
 Versoix
 Veyrier
 
 RSG
 
-Totaux
-
-1 x 21
-
-21
-
-0
-
-21
-
-1 x 21
-1 x 21
-1 x 21
-1 x 21
-1 x 21
-2 x 21
-1 x 21
-1 x 21
 4 x 21
 1 x 21
 1 x 21
 
-21
-21
-21
-21
-21
-42
-21
-21
 84
 21
 21
 1 878
 
-0
-0
-0
-0
-0
-42
-0
-0
+Intitulé
+
+A 5 05.01 R d’application de la loi sur
+l’exercice des droits politiques
+Modifications et commentaire :
+1. n.t. : 8
+2. n.t. : 7/1, 20/3, 21/1
+3. n.t. : 7/2
+4. n. : 33/4
+5. n.t. : 3/1, 15/1, 17/2, 17/3, 22, 25/1
+6. n. : chap. IVA, 8A, 8B, 8C, 8D, 8E
+7. n.t. : rectification selon 7C/1, B 2 05 (1/1,
+4/1, 5/1, 9 phr. 1, 10 phr. 1, 11/1, 11/1b,
+13 (note), 13/2, 16/2, 33/1, 33/4)
+8. n. : (d. : 19/2 >> 19/3) 19/2;
+n.t. : 9/b, 10/b, 19/1
+9. n.t. : 2/1, 4/1, 4/2, 5/1, 7/1, 9 phr. 1,
+10 phr. 1, 11/1 phr. 1, 11/1b, 13 (note),
+16/2, 20/3, 33/4;
+a. : 1/2
+10. n.t. : rectification selon 7C/1, B 2 05 (1,
+13/2, 33/1)
+11. n. : 4A, 4B, 4C, 4D, 36, annexes;
+n.t. : chap. III
+12. n. : 3A, 3B, section 1 du chap. VI,
+section 2 du chap. VI, 14A, 14B, 14C,
+14D, section 4 du chap. IX, 24A, (d. : 25
+>> 25A) 25, 26A, 26B, annexe 4;
+n.t. : 3, 7/1, 11/1, 16, 19/1, 32, 33;
+a. : 8
+13. n. : 3C, 10A, 10B, annexe 5, annexe 6;
+n.t. : 7/1, 10 (note);
+a. : 10/c, 10/d, 10/e, 10/f
+14. n.t. : 16, 17/3
+15. n.t. : rectification selon 7C/1, B 2 05
+(33/1 (sous-note))
+16. n.t. : annexe 4
+17. n.t. : annexe 5
+18. n.t. : rectification selon 7C/1, B 2 05 (2/1)
+19. n.t. : annexe 4
+20. n. : 3D, 4/4, 4/5, (d. : 7/2 >> 7/3) 7/2,
+24/6, 26/3, 26A/3, (d. : 26B >> 26C) 26B,
+29/2;
+n.t. : 3B/1, 19/3, 21, 24/3, 24/4, 26/2,
+
+Totaux
+
 63
 0
 0
 1 161
 
-21
-21
-21
-21
-21
-84
-21
-21
 147
 21
 21
@@ -1498,57 +1519,26 @@ vigueur
 01.06.2013
 
 24.04.2013
+09.07.2013
 
 01.06.2013
+09.07.2013
 
-Intitulé
+24.07.2013
+12.02.2014
+15.05.2014
+11.06.2014
+03.09.2014
 
-A 5 05.01 R d’application de la loi sur
-l’exercice des droits politiques
-Modifications et commentaire :
-1. n.t. : 8
-2. n.t. : 7/1, 20/3, 21/1
-3. n.t. : 7/2
-4. n. : 33/4
-5. n.t. : 3/1, 15/1, 17/2, 17/3, 22, 25/1
-6. n. : chap. IVA, 8A, 8B, 8C, 8D, 8E
-7. n.t. : rectification selon 7C/1, B 2 05 (1/1,
-4/1, 5/1, 9 phr. 1, 10 phr. 1, 11/1, 11/1b,
-13 (note), 13/2, 16/2, 33/1, 33/4)
-8. n. : (d. : 19/2 >> 19/3) 19/2;
-n.t. : 9/b, 10/b, 19/1
-9. n.t. : 2/1, 4/1, 4/2, 5/1, 7/1, 9 phr. 1,
-10 phr. 1, 11/1 phr. 1, 11/1b, 13 (note),
-16/2, 20/3, 33/4;
-a. : 1/2
-10. n.t. : rectification selon 7C/1, B 2 05 (1,
-13/2, 33/1)
-11. n. : 4A, 4B, 4C, 4D, 36, annexes;
-n.t. : chap. III
-12. n. : 3A, 3B, section 1 du chap. VI,
-section 2 du chap. VI, 14A, 14B, 14C,
-14D, section 4 du chap. IX, 24A, (d. : 25
->> 25A) 25, 26A, 26B, annexe 4;
-n.t. : 3, 7/1, 11/1, 16, 19/1, 32, 33;
-a. : 8
-13. n. : 3C, 10A, 10B, annexe 5, annexe 6;
-n.t. : 7/1, 10 (note);
-a. : 10/c, 10/d, 10/e, 10/f
-14. n.t. : 16, 17/3
+01.09.2013
+15.02.2014
+15.05.2014
+01.09.2014
+06.09.2014
 
 Source SILGENEVE PUBLIC, 16
 
 rsGE A 5 05.01: Règlement d’application de la loi sur l’exercice des droits politiques (REDP)
-15. n.t. : rectification selon 7C/1, B 2 05
-(33/1 (sous-note))
-16. n.t. : annexe 4
-17. n.t. : annexe 5
-18. n.t. : rectification selon 7C/1, B 2 05 (2/1)
-19. n.t. : annexe 4
-20. n. : 3D, 4/4, 4/5, (d. : 7/2 >> 7/3) 7/2,
-24/6, 26/3, 26A/3, (d. : 26B >> 26C) 26B,
-29/2;
-n.t. : 3B/1, 19/3, 21, 24/3, 24/4, 26/2,
 26C, 32/1f, 32/1g, 32/2, 33/2, 33/6;
 a. : 30
 21. n.t. : section 2 du chap. VI, 14A, section
@@ -1592,22 +1582,7 @@ phr. 1, annexe 2, annexe 3, annexe 5
 40. n.t. : annexe 5
 41. n.t. : annexe 5
 42. n.t. : 12/4, 32/1c, 32/1d phr. 1
-
-09.07.2013
-
-09.07.2013
-
-24.07.2013
-12.02.2014
-15.05.2014
-11.06.2014
-03.09.2014
-
-01.09.2013
-15.02.2014
-15.05.2014
-01.09.2014
-06.09.2014
+43. n.t. : annexe 5
 
 17.12.2014
 
@@ -1666,10 +1641,12 @@ phr. 1, annexe 2, annexe 3, annexe 5
 20.03.2024
 12.02.2025
 21.05.2025
+11.06.2025
 
 14.02.2024
 23.03.2024
 19.02.2025
 01.06.2025
+14.06.2025
 
 Source SILGENEVE PUBLIC, 17
