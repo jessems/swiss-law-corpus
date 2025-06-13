@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 00"
 title: "Constitution de la République et canton de Genève"
 lang: "fr"
-version: "2025-06-01"
-source: "https://www.lexfind.ch/tolv/253223/fr"
+version: "2025-06-14"
+source: "https://www.lexfind.ch/tolv/253329/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31535"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE A 2 00: Constitution de la République et canton de Genève (Cst-GE)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er juin 2025
+Dernières modifications au 14 juin 2025
 
 Constitution de la République et
 canton de Genève
@@ -663,13 +663,13 @@ Principes
 Peuvent demander au conseil municipal de délibérer sur un objet déterminé :
 a) 10% des titulaires des droits politiques dans les communes de moins de 5 000 titulaires des droits
 politiques;
-b) 5% des titulaires des droits politiques, mais au moins 300 d’entre eux, dans les communes de 5 000 à
+b) 5% des titulaires des droits politiques, mais au moins 500 d’entre eux, dans les communes de 5 000 à
 30 000 titulaires des droits politiques;
 Source SILGENEVE PUBLIC, 8
 
 rsGE A 2 00: Constitution de la République et canton de Genève (Cst-GE)
-c) 3% des titulaires des droits politiques, mais au moins 1 800 et au plus 2 400 d’entre eux, dans les
-communes de plus de 30 000 titulaires des droits politiques.(20)
+c) 3% des titulaires des droits politiques, mais au moins 1 500 et au plus 2 400 d’entre eux, dans les
+communes de plus de 30 000 titulaires des droits politiques.(23)
 2
 La loi définit les matières dans lesquelles le droit d’initiative peut s’exercer.
 3
@@ -731,10 +731,10 @@ Les délibérations des conseils municipaux sont soumises au corps électoral co
 demandé par :
 a) 10% des titulaires des droits politiques dans les communes de moins de 5 000 titulaires des droits
 politiques;
-b) 5% des titulaires des droits politiques, mais au moins 300 d’entre eux, dans les communes de 5 000 à
+b) 5% des titulaires des droits politiques, mais au moins 500 d’entre eux, dans les communes de 5 000 à
 30 000 titulaires des droits politiques;
-c) 3% des titulaires des droits politiques, mais au moins 1 800 et au plus 2 400 d’entre eux, dans les
-communes de plus de 30 000 titulaires des droits politiques.(20)
+c) 3% des titulaires des droits politiques, mais au moins 1 500 et au plus 2 400 d’entre eux, dans les
+communes de plus de 30 000 titulaires des droits politiques.(23)
 2
 L’article 68 est applicable.
 Art. 78
@@ -2240,6 +2240,7 @@ n.t. : 168/3
 20. n.t. : 56/1, 57/1, 67/1, 71/1, 77/1
 21. n. : 7A
 22. n. : 210A
+23. n.t. : 71/1, 77/1
 
 28.02.2016
 05.06.2016
@@ -2284,6 +2285,7 @@ n.t. : 168/3
 03.03.2024
 03.03.2024
 09.06.2024
+18.05.2025
 
 08.07.2023
 08.07.2023
@@ -2292,5 +2294,6 @@ n.t. : 168/3
 23.03.2024
 23.03.2024
 06.07.2024
+14.06.2025
 
 Source SILGENEVE PUBLIC, 28
