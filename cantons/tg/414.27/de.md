@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "414.27"
 title: "Personalreglement der Pädagogischen Hochschule Thurgau"
 lang: "de"
-version: "2023-06-01"
-source: "https://www.lexfind.ch/tolv/237304/de"
+version: "2025-06-14"
+source: "https://www.lexfind.ch/tolv/253315/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32127"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 414.27
 
 Personalreglement der Pädagogischen Hochschule Thurgau
-vom 3. September 2018 (Stand 1. Juni 2023)
+vom 3. September 2018 (Stand 14. Juni 2025)
 
 Erlassen vom Hochschulrat der Pädagogischen Hochschule Thurgau gestützt auf
 § 13 Abs. 1 Ziff. 3 des Gesetzes über die tertiäre Bildung (Tertiärbildungsgesetz)1).
@@ -211,7 +211,8 @@ können sie während längstens sechs Jahren angestellt werden.
 
 § 17
 Probezeit
-1 Für Dozenten und Dozentinnen sowie für Lehrbeauftragte gilt keine Probezeit.
+1 Die Probezeit für Dozenten und Dozentinnen sowie für Lehrbeauftragte beträgt
+sechs Monate. Sie kann durch Vereinbarung verkürzt oder wegbedungen werden. *
 2 Die Probezeit für Wissenschaftliche Mitarbeiter und Mitarbeiterinnen sowie für
 Wissenschaftliche Assistenten und Assistentinnen beträgt drei Monate. Sie kann
 durch Vereinbarung verkürzt oder wegbedungen werden.
@@ -226,8 +227,8 @@ Pflichtenhefte oder Leistungsvorgaben können diesen teilweise oder ganz ersetze
 oder ergänzen.
 § 19
 Beendigung bei Dozenten und Dozentinnen sowie Lehrbeauftragten
-1 Unter Vorbehalt abweichender Vereinbarungen können Anstellungsverhältnisse
-von Dozenten und Dozentinnen sowie Lehrbeauftragten beidseitig nur auf Ende Januar oder Ende Juli aufgelöst werden. *
+1 Nach Ablauf der Probezeit und unter Vorbehalt abweichender Vereinbarungen
+können Anstellungsverhältnisse von Dozenten und Dozentinnen sowie Lehrbeauftragten beidseitig nur auf Ende Januar oder Ende Juli aufgelöst werden. *
 2 Unter Vorbehalt abweichender Vereinbarungen beträgt die Kündigungsfrist für Dozenten und Dozentinnen sechs Monate und für Lehrbeauftragte drei Monate.
 
 5
@@ -567,7 +568,9 @@ Erlass
 § 10 Abs. 2
 § 10 Abs. 2
 § 15 Abs. 1
+§ 17 Abs. 1
 § 17 Abs. 4
+§ 19 Abs. 1
 § 19 Abs. 1
 § 20 Abs. 1
 § 21 Abs. 1, 2.
@@ -611,8 +614,10 @@ Beschluss
 25.11.2021
 08.05.2023
 25.11.2021
+05.05.2025
 25.11.2021
 25.11.2021
+05.05.2025
 25.11.2021
 25.11.2021
 08.05.2023
@@ -653,8 +658,10 @@ Inkrafttreten
 01.01.2022
 01.06.2023
 01.01.2022
+14.06.2025
 01.01.2022
 01.01.2022
+14.06.2025
 01.01.2022
 01.01.2022
 01.06.2023
@@ -684,6 +691,8 @@ Inkrafttreten
 
 Änderung
 Erstfassung
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -737,8 +746,10 @@ Amtsblatt
 49/2021
 22/2023
 49/2021
+24/2025
 49/2021
 49/2021
+24/2025
 49/2021
 49/2021
 22/2023
