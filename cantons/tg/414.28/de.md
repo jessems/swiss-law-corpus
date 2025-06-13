@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "414.28"
 title: "Geschäftsreglement der Pädagogischen Hochschule Thurgau"
 lang: "de"
-version: "2023-05-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/414.28/versions/2650/show_as_json"
+version: "2025-06-14"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/414.28/versions/2906/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17409"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Geschäftsreglement der Pädagogischen Hochschule Thurgau
 
-vom 16.08.2004 (Stand 01.05.2023)
+vom 16.08.2004 (Stand 14.06.2025)
 
 Erlassen vom Hochschulrat der Pädagogischen Hochschule Thurgau gestützt auf § 13 Abs. 1 Ziff. 2 des Gesetzes über die tertiäre Bildung (Tertiärbildungsgesetz)[^1].
 
@@ -102,23 +102,23 @@ Erlassen vom Hochschulrat der Pädagogischen Hochschule Thurgau gestützt auf §
 
 ###### § 9 Konvent \*
 
-<sup>1</sup> Das gesamte Akademische Personal der PHTG (Dozenten und Dozentinnen, Lehrbeauftragte, Wissenschaftliche Mitarbeiter und Mitarbeiterinnen sowie Wissenschaftliche Assistenten und Assistentinnen) bildet den Konvent. \*
+<sup>1</sup> Die Gesamtheit der Mitarbeitenden bildet den Konvent. \*
 
-<sup>2</sup> Der Konvent kann sich zu grundlegenden Fragen des Hochschulbetriebs im Namen des Akademischen Personals vernehmen lassen und in diesen Belangen Anträge stellen. \*
+<sup>2</sup> Der Konvent dient der Information, dem Austausch und der Meinungsbildung zu Themen der Hochschulentwicklung. \*
 
-<sup>3</sup> Die Hochschulleitung unterbreitet dem Konvent vor Beschlussfassung von oder Antragstellung an Hochschulrat oder Hochschulleitung grundlegende Fragen des Hochschulbetriebs, die das Akademische Personal betreffen. \*
+<sup>3</sup> Der Konvent kann Empfehlungen zu den Traktanden der Sitzungen formulieren. Die Hochschulleitung bezieht zu den Empfehlungen in geeigneter Form Stellung. \*
 
-<sup>4</sup> Die Versammlung der Studenten und Studentinnen stellt eine Vertretung im Konvent. \*
+<sup>4</sup> Die Gesamtheit der immatrikulierten Studierenden stellt eine durch deren Vorsitz delegierte Vertretung im Konvent. \*
 
 ###### § 10 Organisation des Konvents \*
 
 <sup>1</sup> Die Leitung des Konvents obliegt einem Mitglied der Hochschulleitung. \*
 
-<sup>2</sup> Der Konvent versammelt sich auf Einladung der Leitung des Konvents oder auf Begehren eines Fünftels seiner Mitglieder. \*
+<sup>2</sup> Der Konvent trifft sich auf Einladung der Hochschulleitung zu seinen Sitzungen. \*
 
-<sup>3</sup> Mitarbeitende der PHTG, die nicht Mitglied des Konvents sind, können grundsätzlich als Gäste am Konvent teilnehmen. \*
+<sup>3</sup> … \*
 
-<sup>4</sup> Der Konvent gibt sich eine von der Hochschulleitung zu genehmigende Geschäftsordnung, die sich auch zu den Rechten und Pflichten der Vertretung der Studenten und Studentinnen äussert. \*
+<sup>4</sup> Der Konvent gibt sich eine von der Hochschulleitung zu genehmigende Geschäftsordnung. \*
 
 ###### § 11 Gesamtheit der immatrikulierten Studierenden \*
 
@@ -196,14 +196,21 @@ ABl. 38/2004
 | § 8 Abs. 5 | 24.02.2020 | 14.03.2020 | eingefügt | 11/2020 |
 | § 9 | 24.02.2020 | 14.03.2020 | Titel geändert | 11/2020 |
 | § 9 Abs. 1 | 24.02.2020 | 14.03.2020 | geändert | 11/2020 |
+| § 9 Abs. 1 | 05.05.2025 | 14.06.2025 | geändert | 24/2025​​ |
 | § 9 Abs. 2 | 24.02.2020 | 14.03.2020 | geändert | 11/2020 |
+| § 9 Abs. 2 | 05.05.2025 | 14.06.2025 | geändert | 24/2025​​ |
 | § 9 Abs. 3 | 24.02.2020 | 14.03.2020 | geändert | 11/2020 |
+| § 9 Abs. 3 | 05.05.2025 | 14.06.2025 | geändert | 24/2025​​ |
 | § 9 Abs. 4 | 24.02.2020 | 14.03.2020 | geändert | 11/2020 |
+| § 9 Abs. 4 | 05.05.2025 | 14.06.2025 | geändert | 24/2025​​ |
 | § 10 | 24.02.2020 | 14.03.2020 | Titel geändert | 11/2020 |
 | § 10 Abs. 1 | 24.02.2020 | 14.03.2020 | geändert | 11/2020 |
 | § 10 Abs. 2 | 24.02.2020 | 14.03.2020 | geändert | 11/2020 |
+| § 10 Abs. 2 | 05.05.2025 | 14.06.2025 | geändert | 24/2025​​ |
 | § 10 Abs. 3 | 24.02.2020 | 14.03.2020 | eingefügt | 11/2020 |
+| § 10 Abs. 3 | 05.05.2025 | 14.06.2025 | aufgehoben | 24/2025​​ |
 | § 10 Abs. 4 | 24.02.2020 | 14.03.2020 | eingefügt | 11/2020 |
+| § 10 Abs. 4 | 05.05.2025 | 14.06.2025 | geändert | 24/2025​​ |
 | § 11 | 24.02.2020 | 14.03.2020 | Titel geändert | 11/2020 |
 | § 11 Abs. 1 | 24.02.2020 | 14.03.2020 | eingefügt | 11/2020 |
 | § 11 Abs. 2 | 24.02.2020 | 14.03.2020 | eingefügt | 11/2020 |
