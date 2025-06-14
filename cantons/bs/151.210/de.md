@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "151.210"
 title: "Verordnung zum Gesetz über Publikationen im Kantonsblatt und über die Gesetzessammlung des Kantons Basel-Stadt"
 lang: "de"
-version: "2022-05-19"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/151.210/versions/5553/show_as_json"
+version: "2025-06-15"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/151.210/versions/6608/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5264"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung zum Gesetz über Publikationen im Kantonsblatt und über die Gesetzes
 
 (Publikationsverordnung, PublV)
 
-Vom 11. Dezember 2018 (Stand 19. Mai 2022)
+Vom 11. Dezember 2018 (Stand 15. Juni 2025)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -147,7 +147,7 @@ beschliesst:
 
 <sup>1</sup> Das Justiz- und Sicherheitsdepartement prüft zur Publikation bestimmte Erlassentwürfe vor der Beschlussfassung in redaktioneller und gesetzestechnischer Hinsicht. Es erlässt die hierfür erforderlichen Richtlinien. \*
 
-<sup>2</sup> Die Prüfung erfolgt in der Regel innert 14 Tagen. Gleichzeitig erfolgt bei kantonalen Erlassentwürfen eine Überprüfung gemäss § 2 Abs. 2 lit. b der Verordnung betreffend die Abteilung Gleichstellung von Frauen und Männern und die Gleichstellungskommission Basel-Stadt. Die Bestätigung erfolgt mit der Zustellung des publikationsfähigen Erlassentwurfs. \*
+<sup>2</sup> Die Prüfung erfolgt in der Regel innert 14 Tagen. Die Bestätigung erfolgt mit der Zustellung des publikationsfähigen Erlassentwurfs. \*
 
 <sup>3</sup> Bedarf es einer Beschlussfassung durch den Regierungsrat, ist die Prüfung vor der Traktandierung zu veranlassen.
 
@@ -174,6 +174,7 @@ KB 15.12.2018
 | 11.12.2018 | 01.01.2019 | Erlass | Erstfassung | KB 15.12.2018 |
 | 10.05.2022 | 19.05.2022 | § 15 Abs. 1 | geändert | KB 14.05.2022 |
 | 10.05.2022 | 19.05.2022 | § 15 Abs. 2 | geändert | KB 14.05.2022 |
+| 10.06.2025 | 15.06.2025 | § 15 Abs. 2 | geändert | KB 14.06.2025 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -182,5 +183,6 @@ KB 15.12.2018
 | Erlass | 11.12.2018 | 01.01.2019 | Erstfassung | KB 15.12.2018 |
 | § 15 Abs. 1 | 10.05.2022 | 19.05.2022 | geändert | KB 14.05.2022 |
 | § 15 Abs. 2 | 10.05.2022 | 19.05.2022 | geändert | KB 14.05.2022 |
+| § 15 Abs. 2 | 10.06.2025 | 15.06.2025 | geändert | KB 14.06.2025 |
 
 [^1]: SG 151.200
