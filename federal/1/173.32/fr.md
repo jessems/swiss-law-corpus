@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/352"
 title: "Loi du 17 juin 2005 sur le Tribunal administratif fédéral (LTAF)"
 short: "LTAF"
 lang: "fr"
-version: "2025-05-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/352/20250515/fr/xml/fedlex-data-admin-ch-eli-cc-2006-352-20250515-fr-xml.xml"
+version: "2025-06-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/352/20250615/fr/xml/fedlex-data-admin-ch-eli-cc-2006-352-20250615-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi<br>sur le Tribunal administratif fédéral<sup>[^1]∗</sup>
 
 (LTAF)
 
-du 17 juin 2005 (État le 15 mai 2025)
+du 17 juin 2005 (État le 15 juin 2025)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -250,9 +250,10 @@ Le juge instructeur statue en tant que juge unique sur:
 
 Les compétences particulières du juge unique fondées sur les dispositions suivantes sont réservées:
 
-- a. l’art. 111, al. 2, let. c, de la loi du 26 juin 1998 sur l’asile[^9];
-- b. les art. 29, 31 et 41 de la loi fédérale du 25 septembre 2015 sur le renseignement (LRens)[^10];
-- c. les lois fédérales d’assurances sociales.[^11]
+- a.[^9] l’art. 111 de la loi du 26 juin 1998 sur l’asile[^10];
+- b. les art. 29, 31 et 41 de la loi fédérale du 25 septembre 2015 sur le renseignement (LRens)[^11];
+- c. les lois fédérales d’assurances sociales;
+- d.[^12] l’art. 108*d*<sup>bis</sup>, al. 5, de la loi fédérale du 16 décembre 2005 sur les étrangers et l’intégration[^13].[^14]
 
 ###### Art. 24 Répartition des affaires
 
@@ -282,23 +283,23 @@ Le Tribunal administratif fédéral fixe dans un règlement la manière de répa
 
 <sup>3</sup> Il tient sa propre comptabilité.
 
-###### Art. 27a[^12] Infrastructure
+###### Art. 27a[^15] Infrastructure
 
 <sup>1</sup> Le Département fédéral des finances met à la disposition du Tribunal administratif fédéral les bâtiments utilisés par celui-ci, les gère et les entretient. Il prend en compte de manière appropriée les besoins du tribunal.
 
 <sup>2</sup> Le Tribunal administratif fédéral couvre de manière autonome ses besoins en biens et prestations dans le domaine de la logistique.
 
-<sup>3</sup> La convention entre le Tribunal fédéral et le Conseil fédéral visée à l’art. 25*a*, al. 3, de la loi du 17 juin 2005 sur le Tribunal fédéral[^13] s’applique par analogie aux modalités de la collaboration entre le Tribunal administratif fédéral et le Département fédéral des finances, sous réserve de la conclusion d’une convention différente entre le Tribunal administratif fédéral et le Conseil fédéral.
+<sup>3</sup> La convention entre le Tribunal fédéral et le Conseil fédéral visée à l’art. 25*a*, al. 3, de la loi du 17 juin 2005 sur le Tribunal fédéral[^16] s’applique par analogie aux modalités de la collaboration entre le Tribunal administratif fédéral et le Département fédéral des finances, sous réserve de la conclusion d’une convention différente entre le Tribunal administratif fédéral et le Conseil fédéral.
 
-###### Art. 27b[^14] Protection des données lors de l’utilisation de l’infrastructure électronique
+###### Art. 27b[^17] Protection des données lors de l’utilisation de l’infrastructure électronique
 
-<sup>1</sup> Les art. 57*i* à 57*q* de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration[^15] s’appliquent par analogie à l’utilisation de l’infrastructure électronique du Tribunal administratif fédéral dans le cadre de son activité administrative.
+<sup>1</sup> Les art. 57*i* à 57*q* de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration[^18] s’appliquent par analogie à l’utilisation de l’infrastructure électronique du Tribunal administratif fédéral dans le cadre de son activité administrative.
 
 <sup>2</sup> Le Tribunal administratif fédéral édicte les dispositions d’exécution.
 
 ###### Art. 28 Secrétaire général
 
-Le secrétaire général dirige l’administration, y compris les services scientifiques et les secrétariats permanents des commissions fédérales d’estimation.[^16] Il dirige le secrétariat de la cour plénière, de la Conférence des présidents et de la Commission administrative.
+Le secrétaire général dirige l’administration, y compris les services scientifiques et les secrétariats permanents des commissions fédérales d’estimation.[^19] Il dirige le secrétariat de la cour plénière, de la Conférence des présidents et de la Commission administrative.
 
 ###### Art. 29 Information
 
@@ -312,17 +313,17 @@ Le secrétaire général dirige l’administration, y compris les services scien
 
 ###### Art. 30 Principe de la transparence
 
-<sup>1</sup> La loi du 17 décembre 2004 sur la transparence[^17] s’applique par analogie au Tribunal administratif fédéral, dans la mesure où il exécute des tâches concernant son administration ou la surveillance sur les commissions fédérales d’estimation prévues par la loi du 20 juin 1930 sur l’expropriation[^18].
+<sup>1</sup> La loi du 17 décembre 2004 sur la transparence[^20] s’applique par analogie au Tribunal administratif fédéral, dans la mesure où il exécute des tâches concernant son administration ou la surveillance sur les commissions fédérales d’estimation prévues par la loi du 20 juin 1930 sur l’expropriation[^21].
 
 <sup>2</sup> Le Tribunal administratif fédéral peut exclure la procédure de médiation; dans ce cas, il rend sa prise de position sur la demande d’accès sous la forme d’une décision directement sujette à recours.
 
 # Chapitre 2 Compétences
 
-## Section 1 Recours[^19]
+## Section 1 Recours[^22]
 
 ###### Art. 31 Principe
 
-Le Tribunal administratif fédéral connaît des recours contre les décisions au sens de l’art. 5 de la loi fédérale du 20 décembre 1968 sur la procédure administrative (PA)[^20].
+Le Tribunal administratif fédéral connaît des recours contre les décisions au sens de l’art. 5 de la loi fédérale du 20 décembre 1968 sur la procédure administrative (PA)[^23].
 
 ###### Art. 32 Exceptions
 
@@ -333,18 +334,18 @@ Le recours est irrecevable contre:
 - a. les décisions concernant la sûreté intérieure ou extérieure du pays, la neutralité, la protection diplomatique et les autres affaires relevant des relations extérieures, à moins que le droit international ne confère un droit à ce que la cause soit jugée par un tribunal;
 - b. les décisions concernant le droit de vote des citoyens ainsi que les élections et les votations populaires;
 - c. les décisions relatives à la composante «prestation» du salaire du personnel de la Confédération, dans la mesure où elles ne concernent pas l’égalité des sexes;
-- d.[^21] ...
+- d.[^24] ...
 - e.
   les décisions dans le domaine de l’énergie nucléaire concernant:
   - 1. l’autorisation générale des installations nucléaires;
   - 2. l’approbation du programme de gestion des déchets;
   - 3. la fermeture de dépôts en profondeur;
   - 4. la preuve de l’évacuation des déchets.
-- f.[^22] les décisions relatives à l’octroi ou l’extension de concessions d’infrastructures ferroviaires;
+- f.[^25] les décisions relatives à l’octroi ou l’extension de concessions d’infrastructures ferroviaires;
 - g. les décisions rendues par l’Autorité indépendante d’examen des plaintes en matière de radio-télévision;
 - h. les décisions relatives à l’octroi de concessions pour des maisons de jeu;
-- i.[^23] les décisions relatives à l’octroi, à la modification ou au renouvellement de la concession octroyée à la Société suisse de radiodiffusion et télévision (SSR);
-- j.[^24] les décisions relatives au droit aux contributions d’une haute école ou d’une autre institution du domaine des hautes écoles.
+- i.[^26] les décisions relatives à l’octroi, à la modification ou au renouvellement de la concession octroyée à la Société suisse de radiodiffusion et télévision (SSR);
+- j.[^27] les décisions relatives au droit aux contributions d’une haute école ou d’une autre institution du domaine des hautes écoles.
 
 <sup>2</sup>
 
@@ -358,25 +359,25 @@ Le recours est également irrecevable contre:
 Le recours est recevable contre les décisions:
 
 - a. du Conseil fédéral et des organes de l’Assemblée fédérale, en matière de rapports de travail du personnel de la Confédération, y compris le refus d’autoriser la poursuite pénale;
-- b.[^25]
+- b.[^28]
   du Conseil fédéral concernant:
-  - 1. la révocation d’un membre du conseil de banque ou de la direction générale ou d’un suppléant sur la base de la loi du 3 octobre 2003 sur la Banque nationale[^26],
-  - 2. la révocation d’un membre du conseil d’administration de l’Autorité fédérale de surveillance des marchés financiers ou l’approbation de la résiliation des rapports de travail du directeur par le conseil d’administration selon la loi du 22 juin 2007 sur la surveillance des marchés financiers[^27],
-  - 3.[^28] le blocage de valeurs patrimoniales en vertu de la loi du 18 décembre 2015 sur les valeurs patrimoniales d’origine illicite[^29],
-  - 4.[^30] l’interdiction d’exercer des activités en vertu de la LRens[^31],
-  - 4<sup>bis</sup>.[^32] l’interdiction d’organisations en vertu de la LRens,
-  - 4<sup>ter</sup>.[^33] l’interdiction d’organisations et de groupements en vertu de l’art. 1, al. 2, de la loi fédérale du 20 décembre 2024 interdisant le Hamas et les organisations apparentées[^34],
-  - 5.[^35] la révocation du mandat d’un membre du Conseil de l’Institut fédéral de métrologie au sens de la loi du 17 juin 2011 sur l’Institut fédéral de métrologie[^36],
-  - 6.[^37] la révocation d’un membre du conseil d’administration de l’Autorité fédérale de surveillance en matière de révision ou l’approbation de la résiliation des rapports de travail du directeur par le conseil d’administration selon la loi du 16 décembre 2005 sur la surveillance de la révision[^38],
-  - 7.[^39] la révocation d’un membre du conseil de l’Institut suisse des produits thérapeutiques sur la base de la loi du 15 décembre 2000 sur les produits thérapeutiques[^40],
-  - 8.[^41] la révocation d’un membre du conseil d’administration de l’établissement au sens de la loi du 16 juin 2017 sur les fonds de compensation[^42],
-  - 9.[^43] la révocation d’un membre du conseil de l’Institut suisse de droit comparé selon la loi du 28 septembre 2018 sur l’Institut suisse de droit comparé[^44];
-  - 10.[^45] la révocation d’un membre du conseil d’administration du Service suisse d’attribution des sillons ou l’approbation de la résiliation des rapports de travail du directeur par le conseil d’administration, conformément à la loi fédérale du 20 décembre 1957 sur les chemins de fer[^46];
+  - 1. la révocation d’un membre du conseil de banque ou de la direction générale ou d’un suppléant sur la base de la loi du 3 octobre 2003 sur la Banque nationale[^29],
+  - 2. la révocation d’un membre du conseil d’administration de l’Autorité fédérale de surveillance des marchés financiers ou l’approbation de la résiliation des rapports de travail du directeur par le conseil d’administration selon la loi du 22 juin 2007 sur la surveillance des marchés financiers[^30],
+  - 3.[^31] le blocage de valeurs patrimoniales en vertu de la loi du 18 décembre 2015 sur les valeurs patrimoniales d’origine illicite[^32],
+  - 4.[^33] l’interdiction d’exercer des activités en vertu de la LRens[^34],
+  - 4<sup>bis</sup>.[^35] l’interdiction d’organisations en vertu de la LRens,
+  - 4<sup>ter</sup>.[^36] l’interdiction d’organisations et de groupements en vertu de l’art. 1, al. 2, de la loi fédérale du 20 décembre 2024 interdisant le Hamas et les organisations apparentées[^37],
+  - 5.[^38] la révocation du mandat d’un membre du Conseil de l’Institut fédéral de métrologie au sens de la loi du 17 juin 2011 sur l’Institut fédéral de métrologie[^39],
+  - 6.[^40] la révocation d’un membre du conseil d’administration de l’Autorité fédérale de surveillance en matière de révision ou l’approbation de la résiliation des rapports de travail du directeur par le conseil d’administration selon la loi du 16 décembre 2005 sur la surveillance de la révision[^41],
+  - 7.[^42] la révocation d’un membre du conseil de l’Institut suisse des produits thérapeutiques sur la base de la loi du 15 décembre 2000 sur les produits thérapeutiques[^43],
+  - 8.[^44] la révocation d’un membre du conseil d’administration de l’établissement au sens de la loi du 16 juin 2017 sur les fonds de compensation[^45],
+  - 9.[^46] la révocation d’un membre du conseil de l’Institut suisse de droit comparé selon la loi du 28 septembre 2018 sur l’Institut suisse de droit comparé[^47];
+  - 10.[^48] la révocation d’un membre du conseil d’administration du Service suisse d’attribution des sillons ou l’approbation de la résiliation des rapports de travail du directeur par le conseil d’administration, conformément à la loi fédérale du 20 décembre 1957 sur les chemins de fer[^49];
 - c. du Tribunal pénal fédéral en matière de rapports de travail de ses juges et de son personnel;
-- c<sup>bis</sup>.[^47] du Tribunal fédéral des brevets en matière de rapports de travail de ses juges et de son personnel;
-- c<sup>ter</sup>.[^48] de l’Autorité de surveillance du Ministère public de la Confédération, en matière de rapports de travail des membres du Ministère public de la Confédération élus par l’Assemblée fédérale (Chambres réunies);
-- c<sup>quater</sup>.[^49] du procureur général de la Confédération, en matière de rapports de travail des procureurs qu’il a nommés et du personnel du Ministère public de la Confédération;
-- c<sup>quinquies</sup>.[^50] de l’Autorité de surveillance du Ministère public de la Confédération, en matière de rapports de travail de son secrétariat;
+- c<sup>bis</sup>.[^50] du Tribunal fédéral des brevets en matière de rapports de travail de ses juges et de son personnel;
+- c<sup>ter</sup>.[^51] de l’Autorité de surveillance du Ministère public de la Confédération, en matière de rapports de travail des membres du Ministère public de la Confédération élus par l’Assemblée fédérale (Chambres réunies);
+- c<sup>quater</sup>.[^52] du procureur général de la Confédération, en matière de rapports de travail des procureurs qu’il a nommés et du personnel du Ministère public de la Confédération;
+- c<sup>quinquies</sup>.[^53] de l’Autorité de surveillance du Ministère public de la Confédération, en matière de rapports de travail de son secrétariat;
 - d. de la Chancellerie fédérale, des départements et des unités de l’administration fédérale qui leur sont subordonnées ou administrativement rattachées;
 - e. des établissements et des entreprises de la Confédération;
 - f. des commissions fédérales;
@@ -384,24 +385,24 @@ Le recours est recevable contre les décisions:
 - h. des autorités ou organisations extérieures à l’administration fédérale, pour autant qu’elles statuent dans l’accomplissement de tâches de droit public que la Confédération leur a confiées;
 - i. d’autorités cantonales, dans la mesure où d’autres lois fédérales prévoient un recours au Tribunal administratif fédéral.
 
-###### Art. 34[^51]
+###### Art. 34[^54]
 
-## Section 2 Plainte[^52]
+## Section 2 Plainte[^55]
 
 ###### Art. 35 Principe
 
 Le Tribunal administratif fédéral connaît par voie d’action en première instance:
 
 - a. des contestations qui reposent sur des contrats de droit public signés par la Confédération, ses établissements, ses entreprises ou par des organisations visées à l’art. 33, let. h;
-- b.[^53] …
+- b.[^56] …
 - c. des contestations opposant la Banque nationale et la Confédération au sujet des conventions sur les services bancaires et de la convention sur la répartition du bénéfice;
-- d.[^54] des demandes de confiscation de valeurs patrimoniales conformément à la loi du 18 décembre 2015 sur les valeurs patrimoniales d’origine illicite[^55].
+- d.[^57] des demandes de confiscation de valeurs patrimoniales conformément à la loi du 18 décembre 2015 sur les valeurs patrimoniales d’origine illicite[^58].
 
 ###### Art. 36 Exception
 
 L’action est irrecevable si une autorité précédente au sens de l’art. 33 est chargée par une autre loi de connaître de la contestation.
 
-## Section 3[^56] Divergences d’opinion en matière d’entraide judiciaire ou d’assistance administrative au niveau national
+## Section 3[^59] Divergences d’opinion en matière d’entraide judiciaire ou d’assistance administrative au niveau national
 
 ###### Art. 36a
 
@@ -409,11 +410,11 @@ L’action est irrecevable si une autorité précédente au sens de l’art. 33 
 
 <sup>2</sup> Les tiers ne peuvent pas prendre part à la procédure.
 
-## Section 4[^57] Autorisation de mesures de recherche du Service de renseignement
+## Section 4[^60] Autorisation de mesures de recherche du Service de renseignement
 
 ###### Art. 36b
 
-Le Tribunal administratif fédéral statue sur l’autorisation de mesures de recherche au sens de la LRens[^58].
+Le Tribunal administratif fédéral statue sur l’autorisation de mesures de recherche au sens de la LRens[^61].
 
 # Chapitre 3 Procédure
 
@@ -421,11 +422,11 @@ Le Tribunal administratif fédéral statue sur l’autorisation de mesures de re
 
 ###### Art. 37 Principe
 
-La procédure devant le Tribunal administratif fédéral est régie par la PA[^59], pour autant que la présente loi n’en dispose pas autrement.
+La procédure devant le Tribunal administratif fédéral est régie par la PA[^62], pour autant que la présente loi n’en dispose pas autrement.
 
 ###### Art. 38 Récusation
 
-Les dispositions de la loi du 17 juin 2005 sur le Tribunal fédéral[^60] relatives à la récusation s’appliquent par analogie à la procédure devant le Tribunal administratif fédéral.
+Les dispositions de la loi du 17 juin 2005 sur le Tribunal fédéral[^63] relatives à la récusation s’appliquent par analogie à la procédure devant le Tribunal administratif fédéral.
 
 ###### Art. 39 Juge instructeur
 
@@ -437,7 +438,7 @@ Les dispositions de la loi du 17 juin 2005 sur le Tribunal fédéral[^60] relati
 
 ###### Art. 40 Débats
 
-<sup>1</sup> Si l’affaire porte sur des prétentions à caractère civil ou sur une accusation en matière pénale au sens de l’art. 6, par. 1, de la Convention du 4 novembre 1950 de sauvegarde des droits de l’homme et des libertés fondamentales[^61], le juge instructeur ordonne des débats publics, pour autant qu’une partie le demande ou qu’un intérêt public important le justifie.[^62]
+<sup>1</sup> Si l’affaire porte sur des prétentions à caractère civil ou sur une accusation en matière pénale au sens de l’art. 6, par. 1, de la Convention du 4 novembre 1950 de sauvegarde des droits de l’homme et des libertés fondamentales[^64], le juge instructeur ordonne des débats publics, pour autant qu’une partie le demande ou qu’un intérêt public important le justifie.[^65]
 
 <sup>2</sup> Le président de la cour ou le juge unique peut ordonner des débats publics dans d’autres affaires.
 
@@ -468,11 +469,11 @@ En cas d’exécution défectueuse d’arrêts du Tribunal administratif fédér
 
 ###### Art. 44
 
-<sup>1</sup> Lorsque le Tribunal administratif fédéral statue en tant que première instance, la procédure est régie par les art. 3 à 73 et 79 à 85 de la loi fédérale du 4 décembre 1947 sur la procédure civile[^63].
+<sup>1</sup> Lorsque le Tribunal administratif fédéral statue en tant que première instance, la procédure est régie par les art. 3 à 73 et 79 à 85 de la loi fédérale du 4 décembre 1947 sur la procédure civile[^66].
 
 <sup>2</sup> Le Tribunal administratif fédéral établit les faits d’office.
 
-<sup>3</sup> Les émoluments judiciaires et les dépens sont régis par les art. 63 à 65 PA[^64].[^65]
+<sup>3</sup> Les émoluments judiciaires et les dépens sont régis par les art. 63 à 65 PA[^67].[^68]
 
 # Chapitre 4 Révision, interprétation et rectification
 
@@ -480,7 +481,7 @@ En cas d’exécution défectueuse d’arrêts du Tribunal administratif fédér
 
 ###### Art. 45 Principe
 
-Les art. 121 à 128 de la loi du 17 juin 2005 sur le Tribunal fédéral[^66] s’appliquent par analogie à la révision des arrêts du Tribunal administratif fédéral.
+Les art. 121 à 128 de la loi du 17 juin 2005 sur le Tribunal fédéral[^69] s’appliquent par analogie à la révision des arrêts du Tribunal administratif fédéral.
 
 ###### Art. 46 Rapport avec le recours
 
@@ -488,13 +489,13 @@ Les griefs qui auraient pu être soulevés dans un recours à l’encontre de l�
 
 ###### Art. 47 Demande de révision
 
-L’art. 67, al. 3, PA[^67] régit le contenu et la forme de la demande de révision ainsi que les conditions auxquelles celle-ci peut être améliorée ou complétée.
+L’art. 67, al. 3, PA[^70] régit le contenu et la forme de la demande de révision ainsi que les conditions auxquelles celle-ci peut être améliorée ou complétée.
 
 ## Section 2 Interprétation et rectification
 
 ###### Art. 48
 
-<sup>1</sup> L’art. 129 de la loi du 17 juin 2005 sur le Tribunal fédéral[^68] s’applique par analogie à l’interprétation et à la rectification des arrêts du Tribunal administratif fédéral.
+<sup>1</sup> L’art. 129 de la loi du 17 juin 2005 sur le Tribunal fédéral[^71] s’applique par analogie à l’interprétation et à la rectification des arrêts du Tribunal administratif fédéral.
 
 <sup>2</sup> Lorsque le Tribunal administratif fédéral interprète ou rectifie son arrêt, un nouveau délai de recours commence à courir.
 
@@ -506,17 +507,17 @@ L’art. 67, al. 3, PA[^67] régit le contenu et la forme de la demande de révi
 
 <sup>2</sup> L’Assemblée fédérale peut adapter par voie d’ordonnance les dispositions de lois fédérales qui, bien que contraires à la présente loi, n’ont pas été formellement modifiées par celle-ci.
 
-###### Art. 50 Coordination avec la loi du 18 mars 2005 sur les douanes[^69] (nouvelle loi sur les douanes)
-
-...[^70]
-
-###### Art. 51 Coordination avec l’arrêté fédéral du 17 décembre 2004 portant approbation et mise en œuvre des accords bilatéraux d’association à l’Espace Schengen et à l’Espace Dublin[^71], art. 3, ch. 7 (art. 182, al. 2, de la LF du 14 déc. 1990 sur l’impôt fédéral direct[^72], LIFD)
+###### Art. 50 Coordination avec la loi du 18 mars 2005 sur les douanes[^72] (nouvelle loi sur les douanes)
 
 ...[^73]
 
-###### Art. 52 Coordination avec la loi du 17 décembre 2004 sur la surveillance des assurances[^74] (nouvelle LSA)
+###### Art. 51 Coordination avec l’arrêté fédéral du 17 décembre 2004 portant approbation et mise en œuvre des accords bilatéraux d’association à l’Espace Schengen et à l’Espace Dublin[^74], art. 3, ch. 7 (art. 182, al. 2, de la LF du 14 déc. 1990 sur l’impôt fédéral direct[^75], LIFD)
 
-...[^75]
+...[^76]
+
+###### Art. 52 Coordination avec la loi du 17 décembre 2004 sur la surveillance des assurances[^77] (nouvelle LSA)
+
+...[^78]
 
 ###### Art. 53 Dispositions transitoires
 
@@ -530,7 +531,7 @@ L’art. 67, al. 3, PA[^67] régit le contenu et la forme de la demande de révi
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2007[^76]
+Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2007[^79]
 
 Annexe
 
@@ -540,7 +541,7 @@ Annexe
 
 Les textes législatifs suivants sont modifiés comme suit:
 
-...[^77]
+...[^80]
 
 [^1]: ∗ Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
 [^2]: RS 101
@@ -550,72 +551,75 @@ Les textes législatifs suivants sont modifiés comme suit:
 [^6]: Nouvelle teneur selon le ch. I 1 de la LF du 16 mars 2012 (Augmentation de l’âge maximal des juges), en vigueur depuis le 1er déc. 2012 (RO 2012 5647; FF 2011 8255 8273).
 [^7]: Abrogé par l’annexe ch. 4 de la LF du 17 juin 2011 (Examen des requêtes visant à lever l’immunité), avec effet au 5 déc. 2011 (RO 2011 4627; FF 2010 6719 6759).
 [^8]: La mod. selon la LF du 20 juin 2014 sur la formation continue, en vigueur depuis le 1er janv. 2017, ne concerne que les textes allemand et italien (RO 2016 689; FF 2013 3265).
-[^9]: RS 142.31
-[^10]: RS 121
-[^11]: Nouvelle teneur selon l’annexe ch. II 3 de la LF du 25 sept. 2015 sur le renseignement, en vigueur depuis le 1er sept. 2017 (RO 2017 4095; FF 2014 2029).
-[^12]: Introduit par le ch. I 3 de la LF du 23 juin 2006 concernant la mise à jour de la révision totale de l’organisation judiciaire fédérale, en vigueur depuis le 1er janv. 2007 (RO 2006 4213; FF 2006 2969).
-[^13]: RS 173.110
-[^14]: Introduit par le ch. II 2 de la LF du 1eroct. 2010 (Protection des données lors de l’utilisation de l’infrastructure électronique), en vigueur depuis le 1er avr. 2012 (RO 2012 941; FF 2009 7693).
-[^15]: RS 172.010
-[^16]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4085; FF 2018 4817).
-[^17]: RS 152.3
-[^18]: RS 711
-[^19]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 22 juin 2007 sur la surveillance des marchés financiers, en vigueur depuis le 1er fév. 2008 (RO 2008 5207; FF 2006 2741).
-[^20]: RS 172.021
-[^21]: Abrogée par l’annexe ch. II 1 de la L du 30 sept. 2011 sur l’encouragement et la coordination des hautes écoles, avec effet au 1er janv. 2015 (RO 2014 4103; FF 2009 4067).
-[^22]: Nouvelle teneur selon le ch. I 3 de la LF du 16 mars 2012 sur la deuxième partie de la réforme des chemins de fer 2, en vigueur depuis le 1er juil. 2013 (RO 2012 5619, 2013 1603; FF 2011 857).
-[^23]: Introduite par l’annexe ch. 2 de la LF du 26 sept. 2014, en vigueur depuis le 1er juil. 2016 (RO 2016 2131; FF 2013 4425).
-[^24]: Introduite par le ch. II de la LF du 25 sept. 2020, en vigueur depuis le 1er mars 2021 (RO 2021 68; FF 2020 3577).
-[^25]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 22 juin 2007 sur la surveillance des marchés financiers, en vigueur depuis le 1er fév. 2008 (RO 2008 5207; FF 2006 2741).
-[^26]: RS 951.11
-[^27]: RS 956.1
-[^28]: Introduit par l’annexe ch. 1 de la LF du 1er oct. 2010 sur la restitution des avoirs illicites (RO 2011 275; FF 2010 2995). Nouvelle teneur selon l’art. 31 al. 2 ch. 1 de la L du 18 déc. 2015 sur les valeurs patrimoniales d’origine illicite, en vigueur depuis le 1er juil. 2016 (RO 2016 1803; FF 2014 5121).
-[^29]: RS 196.1
-[^30]: Introduit par l’annexe ch. 2 de la LF du 23 déc. 2011 (RO 2012 3745; FF 2007 4473, 2010 7147). Nouvelle teneur selon l’annexe ch. II 3 de la LF du 25 sept. 2015 sur le renseignement, en vigueur depuis le 1er sept. 2017 (RO 2017 4095; FF 2014 2029).
-[^31]: RS 121
-[^32]: Introduit par l’annexe ch. II 3 de la LF du 25 sept. 2015 sur le renseignement, en vigueur depuis le 1er sept. 2017 (RO 2017 4095; FF 2014 2029).
-[^33]: Introduit par l’art. 3 de la LF du 20 déc. 2024 interdisant le Hamas et les organisations apparentées, en vigueur depuis le 15 mai 2025 (RO 2025 269; FF 2024 2250).
-[^34]: RS 122.1
-[^35]: Introduit par l’art. 26 ch. 2 de la LF du 17 juin 2011 sur l’Institut fédéral de métrologie, en vigueur depuis le 1er janv. 2013 (RO 2011 6515; FF 2010 7305).
-[^36]: RS 941.27
-[^37]: Introduit par l’annexe ch. 2 de la LF du 20 juin 2014 (Concentration de la surveillance des entreprises de révision et des sociétés d’audit), en vigueur depuis le 1er janv. 2015 (RO 2014 4073; FF 2013 6147).
-[^38]: RS 221.302
-[^39]: Introduit par l’annexe ch. 1 de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2019 (RO 2017 2745, 2018 3755; FF 2013 1).
-[^40]: RS 812.21
-[^41]: Introduit par l’annexe ch. II 3 de la L du 16 juin 2017 sur les fonds de compensation, en vigueur depuis le 1er janv. 2019 (RO 2017 7563; FF 2016 271).
-[^42]: RS 830.2
-[^43]: Introduit par l’art. 23 al. 2 de la LF du 28 sept. 2018 sur l’Institut suisse de droit comparé, en vigueur depuis le 1er janv. 2020 (RO 2019 3199; FF 2018 899).
-[^44]: RS 425.1
-[^45]: Introduit par le ch. I 2 de la LF du 28 sept. 2018 sur l’organisation de l’infrastructure ferroviaire, en vigueur depuis le 1er juil. 2020 (RO 2020 1889; FF 2016 8399).
-[^46]: RS 742.101
-[^47]: Introduite par l’annexe ch. 3 de la LF du 20 mars 2009 sur TFB, en vigueur depuis le 1er janv. 2012 (RO 2010 513, 2011 2241; FF 2008 373).
-[^48]: Introduite par l’annexe ch. II 6 de la LF du 19 mars 2010 sur l’organisation des autorités pénales (RO 2010 3267; FF 2008 7371). Nouvelle teneur selon le ch. I de la LF du 19 juin 2015, en vigueur depuis le 1er nov. 2015 (RO 2015 3847; FF 2015 2047 2069).
-[^49]: Introduite par l’annexe ch. II 6 de la LF du 19 mars 2010 sur l’organisation des autorités pénales, en vigueur depuis le 1er janv. 2011 (RO 2010 3267; FF 2008 7371).
-[^50]: Introduite par l’annexe ch. II 6 de la LF du 19 mars 2010 sur l’organisation des autorités pénales, en vigueur depuis le 1er janv. 2011 (RO 2010 3267; FF 2008 7371).
-[^51]: Abrogé par le ch. II de la LF du 21 déc. 2007 (Financement hospitalier), avec effet au 1er janv. 2009 (RO 2008 2049; FF 2004 5207).
-[^52]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 22 juin 2007 sur la surveillance des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
-[^53]: Abrogée par l’annexe 1 ch. II 15 de la LF du 25 sept. 2020 sur la protection des données, avec effet au 1er sept. 2023 (RO 2022 491; FF 2017 6565).
-[^54]: Introduite par l’annexe ch. 1 de la LF du 1er oct. 2010 sur la restitution des avoirs illicites (RO 2011 275; FF 2010 2995). Nouvelle teneur selon l’art. 31 al. 2 ch. 1 de la L du 18 déc. 2015 sur les valeurs patrimoniales d’origine illicite, en vigueur depuis le 1er juil. 2016 (RO 2016 1803; FF 2014 5121).
-[^55]: RS 196.1
-[^56]: Introduite par l’annexe ch. 4 de la LF du 22 juin 2007 sur la surveillance des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
-[^57]: Introduit par l’annexe ch. II 3 de la LF du 25 sept. 2015 sur le renseignement, en vigueur depuis le 1er sept. 2017 (RO 2017 4095; FF 2014 2029).
-[^58]: RS 121
-[^59]: RS 172.021
-[^60]: RS 173.110
-[^61]: RS 0.101
-[^62]: Dans les textes allemand et italien, cet al. est subdivisé en let. a et b.
-[^63]: RS 273
-[^64]: RS 172.021
-[^65]: Introduit par l’annexe ch. 1 de la LF du 1er oct. 2010 sur la restitution des avoirs illicites, en vigueur depuis le 1er fév. 2011 (RO 2011 275; FF 2010 2995).
-[^66]: RS 173.110
+[^9]: Nouvelle teneur selon l’annexe ch. 2 de l’AF du 16 déc. 2022 portant approbation et mise en œuvre des échanges de notes entre la Suisse et l’UE concernant la reprise des règlements (UE) 2021/1150 et (UE) 2021/1152 en ce qui concerne l’établissement des conditions d’accès aux autres systèmes d’information de l’UE aux fins du système européen d’information et d’autorisation concernant les voyages (ETIAS), en vigueur depuis le 15 juin 2025 (RO 2025 349; FF 2022 1449).
+[^10]: RS 142.31
+[^11]: RS 121
+[^12]: Introduite par l’annexe ch. 2 de l’AF du 16 déc. 2022 portant approbation et mise en œuvre des échanges de notes entre la Suisse et l’UE concernant la reprise des règlements (UE) 2021/1150 et (UE) 2021/1152 en ce qui concerne l’établissement des conditions d’accès aux autres systèmes d’information de l’UE aux fins du système européen d’information et d’autorisation concernant les voyages (ETIAS), en vigueur depuis le 15 juin 2025 (RO 2025 349; FF 2022 1449).
+[^13]: RS 142.20
+[^14]: Nouvelle teneur selon l’annexe ch. II 3 de la LF du 25 sept. 2015 sur le renseignement, en vigueur depuis le 1er sept. 2017 (RO 2017 4095; FF 2014 2029).
+[^15]: Introduit par le ch. I 3 de la LF du 23 juin 2006 concernant la mise à jour de la révision totale de l’organisation judiciaire fédérale, en vigueur depuis le 1er janv. 2007 (RO 2006 4213; FF 2006 2969).
+[^16]: RS 173.110
+[^17]: Introduit par le ch. II 2 de la LF du 1eroct. 2010 (Protection des données lors de l’utilisation de l’infrastructure électronique), en vigueur depuis le 1er avr. 2012 (RO 2012 941; FF 2009 7693).
+[^18]: RS 172.010
+[^19]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4085; FF 2018 4817).
+[^20]: RS 152.3
+[^21]: RS 711
+[^22]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 22 juin 2007 sur la surveillance des marchés financiers, en vigueur depuis le 1er fév. 2008 (RO 2008 5207; FF 2006 2741).
+[^23]: RS 172.021
+[^24]: Abrogée par l’annexe ch. II 1 de la L du 30 sept. 2011 sur l’encouragement et la coordination des hautes écoles, avec effet au 1er janv. 2015 (RO 2014 4103; FF 2009 4067).
+[^25]: Nouvelle teneur selon le ch. I 3 de la LF du 16 mars 2012 sur la deuxième partie de la réforme des chemins de fer 2, en vigueur depuis le 1er juil. 2013 (RO 2012 5619, 2013 1603; FF 2011 857).
+[^26]: Introduite par l’annexe ch. 2 de la LF du 26 sept. 2014, en vigueur depuis le 1er juil. 2016 (RO 2016 2131; FF 2013 4425).
+[^27]: Introduite par le ch. II de la LF du 25 sept. 2020, en vigueur depuis le 1er mars 2021 (RO 2021 68; FF 2020 3577).
+[^28]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 22 juin 2007 sur la surveillance des marchés financiers, en vigueur depuis le 1er fév. 2008 (RO 2008 5207; FF 2006 2741).
+[^29]: RS 951.11
+[^30]: RS 956.1
+[^31]: Introduit par l’annexe ch. 1 de la LF du 1er oct. 2010 sur la restitution des avoirs illicites (RO 2011 275; FF 2010 2995). Nouvelle teneur selon l’art. 31 al. 2 ch. 1 de la L du 18 déc. 2015 sur les valeurs patrimoniales d’origine illicite, en vigueur depuis le 1er juil. 2016 (RO 2016 1803; FF 2014 5121).
+[^32]: RS 196.1
+[^33]: Introduit par l’annexe ch. 2 de la LF du 23 déc. 2011 (RO 2012 3745; FF 2007 4473, 2010 7147). Nouvelle teneur selon l’annexe ch. II 3 de la LF du 25 sept. 2015 sur le renseignement, en vigueur depuis le 1er sept. 2017 (RO 2017 4095; FF 2014 2029).
+[^34]: RS 121
+[^35]: Introduit par l’annexe ch. II 3 de la LF du 25 sept. 2015 sur le renseignement, en vigueur depuis le 1er sept. 2017 (RO 2017 4095; FF 2014 2029).
+[^36]: Introduit par l’art. 3 de la LF du 20 déc. 2024 interdisant le Hamas et les organisations apparentées, en vigueur depuis le 15 mai 2025 (RO 2025 269; FF 2024 2250).
+[^37]: RS 122.1
+[^38]: Introduit par l’art. 26 ch. 2 de la LF du 17 juin 2011 sur l’Institut fédéral de métrologie, en vigueur depuis le 1er janv. 2013 (RO 2011 6515; FF 2010 7305).
+[^39]: RS 941.27
+[^40]: Introduit par l’annexe ch. 2 de la LF du 20 juin 2014 (Concentration de la surveillance des entreprises de révision et des sociétés d’audit), en vigueur depuis le 1er janv. 2015 (RO 2014 4073; FF 2013 6147).
+[^41]: RS 221.302
+[^42]: Introduit par l’annexe ch. 1 de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2019 (RO 2017 2745, 2018 3755; FF 2013 1).
+[^43]: RS 812.21
+[^44]: Introduit par l’annexe ch. II 3 de la L du 16 juin 2017 sur les fonds de compensation, en vigueur depuis le 1er janv. 2019 (RO 2017 7563; FF 2016 271).
+[^45]: RS 830.2
+[^46]: Introduit par l’art. 23 al. 2 de la LF du 28 sept. 2018 sur l’Institut suisse de droit comparé, en vigueur depuis le 1er janv. 2020 (RO 2019 3199; FF 2018 899).
+[^47]: RS 425.1
+[^48]: Introduit par le ch. I 2 de la LF du 28 sept. 2018 sur l’organisation de l’infrastructure ferroviaire, en vigueur depuis le 1er juil. 2020 (RO 2020 1889; FF 2016 8399).
+[^49]: RS 742.101
+[^50]: Introduite par l’annexe ch. 3 de la LF du 20 mars 2009 sur TFB, en vigueur depuis le 1er janv. 2012 (RO 2010 513, 2011 2241; FF 2008 373).
+[^51]: Introduite par l’annexe ch. II 6 de la LF du 19 mars 2010 sur l’organisation des autorités pénales (RO 2010 3267; FF 2008 7371). Nouvelle teneur selon le ch. I de la LF du 19 juin 2015, en vigueur depuis le 1er nov. 2015 (RO 2015 3847; FF 2015 2047 2069).
+[^52]: Introduite par l’annexe ch. II 6 de la LF du 19 mars 2010 sur l’organisation des autorités pénales, en vigueur depuis le 1er janv. 2011 (RO 2010 3267; FF 2008 7371).
+[^53]: Introduite par l’annexe ch. II 6 de la LF du 19 mars 2010 sur l’organisation des autorités pénales, en vigueur depuis le 1er janv. 2011 (RO 2010 3267; FF 2008 7371).
+[^54]: Abrogé par le ch. II de la LF du 21 déc. 2007 (Financement hospitalier), avec effet au 1er janv. 2009 (RO 2008 2049; FF 2004 5207).
+[^55]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 22 juin 2007 sur la surveillance des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
+[^56]: Abrogée par l’annexe 1 ch. II 15 de la LF du 25 sept. 2020 sur la protection des données, avec effet au 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^57]: Introduite par l’annexe ch. 1 de la LF du 1er oct. 2010 sur la restitution des avoirs illicites (RO 2011 275; FF 2010 2995). Nouvelle teneur selon l’art. 31 al. 2 ch. 1 de la L du 18 déc. 2015 sur les valeurs patrimoniales d’origine illicite, en vigueur depuis le 1er juil. 2016 (RO 2016 1803; FF 2014 5121).
+[^58]: RS 196.1
+[^59]: Introduite par l’annexe ch. 4 de la LF du 22 juin 2007 sur la surveillance des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
+[^60]: Introduit par l’annexe ch. II 3 de la LF du 25 sept. 2015 sur le renseignement, en vigueur depuis le 1er sept. 2017 (RO 2017 4095; FF 2014 2029).
+[^61]: RS 121
+[^62]: RS 172.021
+[^63]: RS 173.110
+[^64]: RS 0.101
+[^65]: Dans les textes allemand et italien, cet al. est subdivisé en let. a et b.
+[^66]: RS 273
 [^67]: RS 172.021
-[^68]: RS 173.110
-[^69]: RS 631.0
-[^70]: La mod. peut être consultée au RO 2006 2197.
-[^71]: RS 362
-[^72]: RS 642.11
+[^68]: Introduit par l’annexe ch. 1 de la LF du 1er oct. 2010 sur la restitution des avoirs illicites, en vigueur depuis le 1er fév. 2011 (RO 2011 275; FF 2010 2995).
+[^69]: RS 173.110
+[^70]: RS 172.021
+[^71]: RS 173.110
+[^72]: RS 631.0
 [^73]: La mod. peut être consultée au RO 2006 2197.
-[^74]: RS 961.01
-[^75]: La mod. peut être consultée au RO 2006 2197.
-[^76]: Art. 1 let. b de l’O du 1er mars 2006 (RO 2006 1069)
-[^77]: Les mod. peuvent être consultées au RO 2006 2197.
+[^74]: RS 362
+[^75]: RS 642.11
+[^76]: La mod. peut être consultée au RO 2006 2197.
+[^77]: RS 961.01
+[^78]: La mod. peut être consultée au RO 2006 2197.
+[^79]: Art. 1 let. b de l’O du 1er mars 2006 (RO 2006 1069)
+[^80]: Les mod. peuvent être consultées au RO 2006 2197.
