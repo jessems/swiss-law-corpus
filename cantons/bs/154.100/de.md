@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "154.100"
 title: "Gesetz betreffend die Organisation der Gerichte und der Staatsanwaltschaft"
 lang: "de"
-version: "2024-06-13"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/154.100/versions/6304/show_as_json"
+version: "2025-06-15"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/154.100/versions/6659/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3257"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz betreffend die Organisation der Gerichte und der Staatsanwaltschaft
 
 (Gerichtsorganisationsgesetz, GOG)
 
-Vom 3. Juni 2015 (Stand 13. Juni 2024)
+Vom 3. Juni 2015 (Stand 15. Juni 2025)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -75,7 +75,7 @@ beschliesst:
 
 ###### § 6
 
-<sup>1</sup> Es bestehen die Schlichtungsbehörden des Zivilgerichts, des Appellationsgerichts und als paritätische Schlichtungsbehörden (Art. 200, 201 Zivilprozessordnung [ZPO] vom 19. Dezember 2008) die Staatliche Schlichtungsstelle für Mietstreitigkeiten sowie die Kantonale Schlichtungsstelle für Diskriminierungsfragen; für die paritätischen Schlichtungsbehörden gelten die Vorschriften des Gesetzes über die Staatliche Schlichtungsstelle für Mietstreitigkeiten (Schlichtungsstellengesetz) vom 8. Februar 1995 sowie des Einführungsgesetzes zum Bundesgesetz über die Gleichstellung von Frau und Mann (EG GlG) vom 26. Juni 1996.
+<sup>1</sup> Es bestehen die Schlichtungsbehörden des Zivilgerichts, des Appellationsgerichts und als paritätische Schlichtungsbehörden (Art. 200, 201 Zivilprozessordnung [ZPO] vom 19. Dezember 2008[^2]) die Staatliche Schlichtungsstelle für Mietstreitigkeiten sowie die Kantonale Schlichtungsstelle für Diskriminierungsfragen; für die paritätischen Schlichtungsbehörden gelten die Vorschriften des Gesetzes über die Staatliche Schlichtungsstelle für Mietstreitigkeiten (Schlichtungsstellengesetz) vom 8. Februar 1995[^3] sowie des Kantonalen Gleichstellungsgesetzes zu Geschlecht und sexueller Orientierung (Kantonales Gleichstellungsgesetz, KGlG) vom 10. Januar 2024[^4]. \*
 
 <sup>2</sup> Als Schlichtungsbehörden des Zivilgerichts und des Appellationsgerichts amten die Gerichtspräsidentinnen und Gerichtspräsidenten sowie die dafür vom jeweiligen Gericht gewählten Gerichtsschreiberinnen und Gerichtsschreiber des entsprechenden Gerichts.
 
@@ -1090,7 +1090,7 @@ beschliesst:
 - 4. die Tätigkeit in einer Strafverfolgungsbehörde des Kantons Basel-Stadt gemäss Art. 12 StPO und Art. 6 JStPO;
 - 5. sowie wer regelmässig im Kanton Basel-Stadt als Parteivertretung in Strafverfahren tätig ist.
 
-<sup>4</sup> Die Mitglieder der Aufsichtskommission Staatsanwaltschaft unterliegen dem Amtsgeheimnis. Sie legen ihre Interessenbindungen in sinngemässer Anwendung von § 60[^2] offen. Die Offenlegungspflichten bestehen gegenüber dem Regierungsrat, der für die Publikation der Interessenbindungen besorgt ist.
+<sup>4</sup> Die Mitglieder der Aufsichtskommission Staatsanwaltschaft unterliegen dem Amtsgeheimnis. Sie legen ihre Interessenbindungen in sinngemässer Anwendung von § 60[^5] offen. Die Offenlegungspflichten bestehen gegenüber dem Regierungsrat, der für die Publikation der Interessenbindungen besorgt ist.
 
 <sup>5</sup> Sie werden vom Regierungsrat nach den entsprechenden Bestimmungen entschädigt.
 
@@ -1151,6 +1151,7 @@ KB 06.06.2015
 | 03.06.2015 | 01.07.2016 | Erlass | Erstfassung | KB 06.06.2015 |
 | 18.09.2019 | 01.01.2021 | § 3 Abs. 2 | eingefügt | KB 19.10.2019 |
 | 16.10.2019 | 23.12.2019 | § 87 Abs. 1 | geändert | KB 23.10.2019 |
+| 10.01.2024 | 15.06.2025 | § 6 Abs. 1 | geändert | KB 13.01.2024 |
 | 10.04.2024 | 13.06.2024 | § 75 Abs. 1 | geändert | KB 13.04.2024 |
 
 # Änderungstabelle - Nach Artikel
@@ -1159,8 +1160,12 @@ KB 06.06.2015
 |---|---|---|---|---|
 | Erlass | 03.06.2015 | 01.07.2016 | Erstfassung | KB 06.06.2015 |
 | § 3 Abs. 2 | 18.09.2019 | 01.01.2021 | eingefügt | KB 19.10.2019 |
+| § 6 Abs. 1 | 10.01.2024 | 15.06.2025 | geändert | KB 13.01.2024 |
 | § 75 Abs. 1 | 10.04.2024 | 13.06.2024 | geändert | KB 13.04.2024 |
 | § 87 Abs. 1 | 16.10.2019 | 23.12.2019 | geändert | KB 23.10.2019 |
 
 [^1]: SG 111.100.
-[^2]: § 97 Abs. 4: Verweis redaktionell berichtigt.
+[^2]: SR 272
+[^3]: SG 215.400
+[^4]: SG 140.100
+[^5]: § 97 Abs. 4: Verweis redaktionell berichtigt.
