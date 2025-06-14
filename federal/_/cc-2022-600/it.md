@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2022/600"
 title: "Legge federale del 17 giugno 2016 sul casellario giudiziale informatizzato VOSTRA (Legge sul casellario giudiziale, LCaGi)"
 short: "LCaGi"
 lang: "it"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/600/20250101/it/xml/fedlex-data-admin-ch-eli-cc-2022-600-20250101-it-xml-8.xml"
+version: "2025-06-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/600/20250615/it/xml/fedlex-data-admin-ch-eli-cc-2022-600-20250615-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Legge federale<br>sul casellario giudiziale informatizzato VOSTRA
 
 (Legge sul casellario giudiziale, LCaGi)
 
-del 17 giugno 2016 (Stato 1° gennaio 2025)
+del 17 giugno 2016 (Stato 15 giugno 2025)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -717,33 +717,33 @@ Le seguenti autorità collegate possono consultare mediante procedura di richiam
 | c. le autorità di cui all’art. 9 LAIn che collaborano con il SIC:[^52] |  | per individuare tempestivamente e sventare minacce per la sicurezza interna o esterna secondo l’art. 6 cpv. 1 LAIn, in particolare per:[^53]– corroborare o infirmare sospetti iniziali inerenti a possibili pericoli – evitare indagini parallele– esaminare l’attendibilità di persone interrogate– esaminare la reputazione di informatori; |
 | d. i servizi cantonali di polizia: |  | 1. per individuare o prevenire reati, in particolare per:– corroborare o infirmare sospetti iniziali inerenti a possibili pericoli– evitare indagini parallele– esaminare l’attendibilità di persone interrogate– esaminare la reputazione di informatori– proteggere gli agenti infiltrati e gli agenti in incognito controllando l’ambiente di rischio, 2. per interpretare i dati delle banche dati di polizia, 3.[^54] per accertare il rischio per la sicurezza nell’ambito di un controllo dei precedenti personali secondo l’articolo 108*b* della legge federale del 21 dicembre 1948[^55] sulla navigazione aerea; |
 | e.[^56] i servizi specializzati competenti per l’esecuzione dei controlli di sicurezza relativi alle persone secondo l’articolo 31 capoverso 2 della legge del 18 dicembre 2020[^57] sulla sicurezza delle informazioni (LSIn): |  | 1. per valutare il rischio nell’ambito dei controlli di sicurezza relativi alle persone secondo la LSIn, 2. per valutare il potenziale di pericolo o di abuso secondo la legge militare del 3 febbraio 1995[^58], 3. per valutare il rischio nell’ambito di altri controlli previsti nella legislazione speciale; |
-| f. la Segreteria di Stato della migrazione: |  | 1. per svolgere le procedure di naturalizzazione a livello federale, compreso l’annullamento di naturalizzazioni, 2. per prendere le decisioni secondo la LStrI per le quali sono necessari dati penali, 3. per prendere le decisioni secondo la legge del 26 giugno 1998<sup>[^59]</sup> sull’asilo (LAsi) per le quali sono necessari dati penali; |
+| f. la Segreteria di Stato della migrazione: |  | 1. per svolgere le procedure di naturalizzazione a livello federale, compreso l’annullamento di naturalizzazioni, 2. per prendere le decisioni secondo la LStrI per le quali sono necessari dati penali, 3. per prendere le decisioni secondo la legge del 26 giugno 1998<sup>[^59]</sup> sull’asilo (LAsi) per le quali sono necessari dati penali, 4.[^60] per esaminare le autorizzazioni ai viaggi ETIAS; |
 | g. le autorità cantonali competenti per il conferimento della cittadinanza cantonale: |  | per svolgere le procedure di naturalizzazione a livello cantonale, compreso l’annullamento di naturalizzazioni; |
 | h. le autorità cantonali competenti in materia di migrazione (polizia degli stranieri): |  | per prendere le decisioni secondo la LStrI per le quali sono necessari dati penali; |
-| i. l’Aggruppamento Difesa:[^60] |  | 1. per esaminare una decisione di non reclutamento, un’ammissione al reclutamento, un’esclusione dall’esercito, una riammissione nell’esercito, una degradazione o l’idoneità a una promozione o a una nomina secondo la legge militare del 3 febbraio 1995<sup>[^61]</sup> (LM), 2. per esaminare i motivi d’impedimento per la cessione dell’arma personale secondo la LM; |
+| i. l’Aggruppamento Difesa:[^61] |  | 1. per esaminare una decisione di non reclutamento, un’ammissione al reclutamento, un’esclusione dall’esercito, una riammissione nell’esercito, una degradazione o l’idoneità a una promozione o a una nomina secondo la legge militare del 3 febbraio 1995<sup>[^62]</sup> (LM), 2. per esaminare i motivi d’impedimento per la cessione dell’arma personale secondo la LM; |
 | j. i comandi di polizia competenti in virtù della legislazione cantonale per i controlli di sicurezza relativi agli agenti di polizia e agli aspiranti agenti di polizia: |  | per esaminare le condizioni per il reclutamento, la nomina, la promozione, la degradazione, l’esclusione e la riammissione di agenti di polizia e aspiranti agenti di polizia; |
 | k. i servizi cantonali competenti per autorizzare prestazioni di sicurezza private: |  | per rilasciare e revocare le autorizzazioni alle persone che forniscono prestazioni di sicurezza private e per autorizzare l’esercizio dell’attività di impresa di sicurezza; |
-| l. l’autorità federale competente per l’esecuzione della legge federale del 27 settembre 2013[^62] sulle prestazioni di sicurezza private fornite all’estero (LPSP): |  | per effettuare controlli riguardo alle persone responsabili di un’impresa ai sensi dell’art. 2 LPSP o alle persone che forniscono prestazioni di sicurezza private all’estero; |
-| m. l’Ufficio federale di statistica: |  | per trattare i dati conformemente alla legge del 9 ottobre 1992<sup>[^63]</sup> sulla statistica federale (LStat), in particolare per:– completare i dati concernenti una persona– garantire la qualità qualora sentenze siano comunicate più volte; |
+| l. l’autorità federale competente per l’esecuzione della legge federale del 27 settembre 2013[^63] sulle prestazioni di sicurezza private fornite all’estero (LPSP): |  | per effettuare controlli riguardo alle persone responsabili di un’impresa ai sensi dell’art. 2 LPSP o alle persone che forniscono prestazioni di sicurezza private all’estero; |
+| m. l’Ufficio federale di statistica: |  | per trattare i dati conformemente alla legge del 9 ottobre 1992<sup>[^64]</sup> sulla statistica federale (LStat), in particolare per:– completare i dati concernenti una persona– garantire la qualità qualora sentenze siano comunicate più volte; |
 | n. i servizi centrali cantonali cui competono le comunicazioni per la cancellazione dei profili del DNA e di altri dati segnaletici: |  | per esaminare se sono adempiute le condizioni per la cancellazione di profili del DNA secondo gli art. 16–19 della legge del 20 giugno 2003 sui profili del DNA e di dati segnaletici secondo l’art. 354 CP; |
-| o. l’organo d’esecuzione del servizio civile: |  | 1. per pronunciare l’esclusione dal servizio civile o da prestazioni di servizio civile secondo la legge del 6 ottobre 1995[^64] sul servizio civile (LSC), 2. per verificare la reputazione di una persona in vista di determinati impieghi secondo la LSC. |
+| o. l’organo d’esecuzione del servizio civile[^65]: |  | 1. per pronunciare l’esclusione dal servizio civile o da prestazioni di servizio civile secondo la legge del 6 ottobre 1995[^66] sul servizio civile (LSC), 2. per verificare la reputazione di una persona in vista di determinati impieghi secondo la LSC. |
 
 ###### Art. 47 Autorità con diritto di consultare in linea l’estratto 3 per autorità
 
 Le seguenti autorità collegate possono consultare mediante procedura di richiamo tutti i dati figuranti nell’estratto 3 per autorità (art. 39), nella misura necessaria per adempiere i compiti elencati qui appresso:
 
-| a. le autorità cantonali competenti in materia di circolazione stradale: |  | per rilasciare e revocare licenze di condurre o licenze per allievo conducente secondo la legge federale del 19 dicembre 1958<sup>[^65]</sup> sulla circolazione stradale; |
+| a. le autorità cantonali competenti in materia di circolazione stradale: |  | per rilasciare e revocare licenze di condurre o licenze per allievo conducente secondo la legge federale del 19 dicembre 1958<sup>[^67]</sup> sulla circolazione stradale; |
 |---|---|---|
-| b. gli organi cantonali competenti per le decisioni concernenti l’esclusione dal servizio di protezione civile: |  | per esaminare un’esclusione dal servizio di protezione civile secondo la legge federale del 4 ottobre 2002<sup>[^66]</sup> sulla protezione della popolazione e sulla protezione civile; |
+| b. gli organi cantonali competenti per le decisioni concernenti l’esclusione dal servizio di protezione civile: |  | per esaminare un’esclusione dal servizio di protezione civile secondo la legge federale del 4 ottobre 2002<sup>[^68]</sup> sulla protezione della popolazione e sulla protezione civile; |
 | c. l’Autorità federale di vigilanza sui mercati finanziari (FINMA): |  | per controllare se le persone che necessitano di un’autorizzazione, di un riconoscimento, di un’abilitazione o di una registrazione della FINMA in virtù delle leggi sui mercati finanziari offrono la garanzia di un’attività irreprensibile; |
 | d. l’Autorità federale di sorveglianza dei revisori: |  | per concedere e revocare abilitazioni e pronunciare ammonimenti e misure nei confronti di persone fisiche attive per conto di un’impresa di revisione sotto sorveglianza statale; |
-| e.[^67] l’autorità federale di alta vigilanza sul registro di commercio: |  | per effettuare l’esame di cui all’articolo 928*a* capoverso 2<sup>bis</sup> del Codice delle obbligazioni (CO)[^68]. |
+| e.[^69] l’autorità federale di alta vigilanza sul registro di commercio: |  | per effettuare l’esame di cui all’articolo 928*a* capoverso 2<sup>bis</sup> del Codice delle obbligazioni (CO)[^70]. |
 
 ###### Art. 48 Autorità con diritto di consultare in linea l’estratto 4 per autorità
 
 Le seguenti autorità collegate possono consultare mediante procedura di richiamo tutti i dati figuranti nell’estratto 4 per autorità (art. 40), nella misura necessaria per adempiere i compiti elencati qui appresso:
 
-| a. le autorità cantonali competenti per l’esecuzione della legge del 20 giugno 1997<sup>[^69]</sup> sulle armi (LArm): |  | per rilasciare e revocare autorizzazioni e per sequestrare e confiscare armi secondo la LArm; |
+| a. le autorità cantonali competenti per l’esecuzione della legge del 20 giugno 1997<sup>[^71]</sup> sulle armi (LArm): |  | per rilasciare e revocare autorizzazioni e per sequestrare e confiscare armi secondo la LArm; |
 |---|---|---|
 | b. il servizio competente dell’Ufficio federale di polizia: |  | per rilasciare e revocare autorizzazioni secondo la LArm. |
 
@@ -770,13 +770,13 @@ Le seguenti autorità non collegate possono consultare su richiesta scritta tutt
 
 | a. le autorità cantonali di protezione dei minori e degli adulti: |  | per ordinare e revocare misure di protezione dei minori e degli adulti; |
 |---|---|---|
-| b. i medici competenti secondo l’art. 429 del Codice civile (CC)[^70]: |  | per ordinare il ricovero a scopo di assistenza; |
+| b. i medici competenti secondo l’art. 429 del Codice civile (CC)[^72]: |  | per ordinare il ricovero a scopo di assistenza; |
 | c. le autorità cantonali cui competono il rilascio delle autorizzazioni e l’esercizio della vigilanza nell’ambito della vigilanza sugli affiliati ai sensi dell’art. 316 cpv. 2 CC: |  | per esaminare la reputazione degli istituti e persone che si occupano di minori e soggiacciono a un obbligo di autorizzazione e a una vigilanza in virtù del diritto federale o del diritto cantonale; |
 | d. le autorità cantonali competenti in materia di adozione ai sensi dell’art. 316 cpv. 1<sup>bis</sup> CC: |  | per esaminare l’idoneità all’adozione dei futuri genitori adottivi; |
 | e. l’Autorità centrale federale in materia di adozione internazionale dell’Ufficio federale di giustizia: |  | per raccogliere e scambiare informazioni sui futuri genitori adottivi nelle procedure di adozione internazionale; |
-| f.[^71] ... |  |  |
+| f.[^73] ... |  |  |
 | g. i giudici civili: |  | per assumere prove, in particolare al fine di ordinare o revocare misure di protezione dei minori; |
-| h. l’Ufficio federale dello sport: |  | per verificare la reputazione di una persona in vista del rilascio, della sospensione o della revoca di un riconoscimento di quadro Gioventù e Sport secondo l’art. 10 della legge del 17 giugno 2011<sup>[^72]</sup> sulla promozione dello sport; |
+| h. l’Ufficio federale dello sport: |  | per verificare la reputazione di una persona in vista del rilascio, della sospensione o della revoca di un riconoscimento di quadro Gioventù e Sport secondo l’art. 10 della legge del 17 giugno 2011<sup>[^74]</sup> sulla promozione dello sport; |
 | i. le autorità federali e cantonali competenti in materia di grazia: |  | per svolgere procedure di grazia; |
 | j. i servizi incaricati delle decisioni in materia di personale negli istituti di esecuzione delle pene e delle misure, di carcerazione preventiva e di carcerazione di sicurezza: |  | per procedere ai controlli di sicurezza relativi agli agenti di custodia e ai terzi cui si fa capo per l’esecuzione. |
 
@@ -788,7 +788,7 @@ Le seguenti autorità non collegate possono consultare su richiesta scritta tutt
 
 <sup>3</sup> La comunicazione di dati del casellario giudiziale ad autorità estere per mezzo dell’estratto 1 per autorità non comprende la trasmissione delle copie elettroniche delle sentenze originarie e delle decisioni successive (art. 22 cpv. 1).
 
-<sup>4</sup> Non sono comunicati dati all’estero se ciò potrebbe esporre l’interessato o i suoi congiunti a pregiudizi gravi per la vita, l’integrità fisica o la libertà ai sensi della Convenzione del 4 novembre 1950[^73] per la salvaguardia dei diritti dell’uomo e delle libertà fondamentali (CEDU) o di altri trattati internazionali ratificati dalla Svizzera, o al pericolo di una doppia punizione.
+<sup>4</sup> Non sono comunicati dati all’estero se ciò potrebbe esporre l’interessato o i suoi congiunti a pregiudizi gravi per la vita, l’integrità fisica o la libertà ai sensi della Convenzione del 4 novembre 1950[^75] per la salvaguardia dei diritti dell’uomo e delle libertà fondamentali (CEDU) o di altri trattati internazionali ratificati dalla Svizzera, o al pericolo di una doppia punizione.
 
 <sup>5</sup> Il Dipartimento federale di giustizia e polizia (DFGP) può emanare istruzioni concernenti il rilascio di estratti del casellario giudiziale alle autorità estere.
 
@@ -810,15 +810,15 @@ Le autorità di ricorso che statuiscono sulle decisioni delle autorità con diri
 
 ###### Art. 55 Estratto specifico per privati
 
-<sup>1</sup> Chiunque offre un’attività professionale o extraprofessionale organizzata implicante un contatto regolare con minori o altre persone particolarmente vulnerabili oppure inerente al settore sanitario e implicante un contatto diretto con i pazienti, o funge da intermediario per una siffatta attività, può esigere da chi vi si candida o la esercita la presentazione di un estratto specifico per privati al fine di esaminarne la reputazione.[^74]
+<sup>1</sup> Chiunque offre un’attività professionale o extraprofessionale organizzata implicante un contatto regolare con minori o altre persone particolarmente vulnerabili oppure inerente al settore sanitario e implicante un contatto diretto con i pazienti, o funge da intermediario per una siffatta attività, può esigere da chi vi si candida o la esercita la presentazione di un estratto specifico per privati al fine di esaminarne la reputazione.[^76]
 
-<sup>1bis</sup> Può esigere dall’interessato la presentazione di un estratto specifico per privati anche l’autorità cui compete il rilascio o la revoca di un’autorizzazione concernente un’attività ai sensi del capoverso 1.[^75]
+<sup>1bis</sup> Può esigere dall’interessato la presentazione di un estratto specifico per privati anche l’autorità cui compete il rilascio o la revoca di un’autorizzazione concernente un’attività ai sensi del capoverso 1.[^77]
 
-<sup>2</sup> L’estratto può essere utilizzato e trasmesso ad altri soltanto per lo scopo di cui ai capoversi 1 e 1<sup>bis</sup>.[^76]
+<sup>2</sup> L’estratto può essere utilizzato e trasmesso ad altri soltanto per lo scopo di cui ai capoversi 1 e 1<sup>bis</sup>.[^78]
 
 <sup>3</sup> Alla richiesta di estratti specifici per privati si applicano le condizioni di cui all’articolo 54.
 
-<sup>4</sup> Alla richiesta va inoltre allegato un modulo ufficiale nel quale l’offerente o intermediario ai sensi del capoverso 1 o l’autorità ai sensi del capoverso 1<sup>bis</sup> conferma che l’interessato si candida per un’attività secondo il capoverso 1 o la esercita oppure necessita di un’autorizzazione per tale attività e a tal fine deve presentare l’estratto specifico per privati.[^77]
+<sup>4</sup> Alla richiesta va inoltre allegato un modulo ufficiale nel quale l’offerente o intermediario ai sensi del capoverso 1 o l’autorità ai sensi del capoverso 1<sup>bis</sup> conferma che l’interessato si candida per un’attività secondo il capoverso 1 o la esercita oppure necessita di un’autorizzazione per tale attività e a tal fine deve presentare l’estratto specifico per privati.[^79]
 
 ###### Art. 56 Emolumenti
 
@@ -836,10 +836,10 @@ Le autorità di ricorso che statuiscono sulle decisioni delle autorità con diri
 
 Non sono fornite informazioni sulle consultazioni verbalizzate automaticamente (art. 25) effettuate:
 
-- a. dal Ministero pubblico della Confederazione, dai pubblici ministeri cantonali o dalle autorità penali minorili ai sensi dell’articolo 6 capoverso 1 lettere b e c PPMin[^78], per adempiere i compiti di cui all’articolo 45 capoverso 1 lettera a della presente legge;
+- a. dal Ministero pubblico della Confederazione, dai pubblici ministeri cantonali o dalle autorità penali minorili ai sensi dell’articolo 6 capoverso 1 lettere b e c PPMin[^80], per adempiere i compiti di cui all’articolo 45 capoverso 1 lettera a della presente legge;
 - b. dall’Ufficio federale di polizia, per adempiere i compiti di cui agli articoli 45 capoverso 1 lettera e nonché 46 lettera a;
 - c. dai servizi cantonali di polizia, per adempiere i compiti di cui agli articoli 45 capoverso 1 lettera f e 46 lettera d;
-- d.[^79] dal SIC o dalle autorità di cui all’articolo 9 LAIn[^80] che collaborano con il SIC, per adempiere i compiti di cui all’articolo 46 lettere b e c della presente legge;
+- d.[^81] dal SIC o dalle autorità di cui all’articolo 9 LAIn[^82] che collaborano con il SIC, per adempiere i compiti di cui all’articolo 46 lettere b e c della presente legge;
 - e. dal servizio dell’Ufficio federale di giustizia competente in materia di assistenza giudiziaria internazionale, per adempiere i compiti di cui all’articolo 45 capoverso 1 lettera c;
 - f. da un giudice dei provvedimenti coercitivi o da un’autorità di ricorso, sempre che la consultazione sia stata effettuata nell’ambito di una procedura di approvazione di misure di sorveglianza segrete;
 - g. dal Servizio del casellario giudiziale o da un SERCO, sempre che la consultazione sia stata effettuata al fine di allestire un estratto per un’autorità di cui alle lettere a–f o un’autorità estera con compiti analoghi;
@@ -849,15 +849,15 @@ Non sono fornite informazioni sulle consultazioni verbalizzate automaticamente (
 
 <sup>4</sup> Le informazioni sono fornite oralmente nei locali del Servizio del casellario giudiziale. Il richiedente non può consultare VOSTRA direttamente allo schermo. Se è registrato nel sistema, può prendere visione sul posto di tutti i dati che lo concernono. I documenti nei quali figurano tali dati non gli sono consegnati.
 
-<sup>5</sup> Se constata che i dati che lo concernono sono inesatti, il richiedente può far valere i propri diritti secondo l’articolo 41 della legge federale del 25 settembre 2020[^81] sulla protezione dei dati.[^82]
+<sup>5</sup> Se constata che i dati che lo concernono sono inesatti, il richiedente può far valere i propri diritti secondo l’articolo 41 della legge federale del 25 settembre 2020[^83] sulla protezione dei dati.[^84]
 
 ## Capitolo 4: Comunicazione automatica di dati di VOSTRA ad autorità
 
 ###### Art. 58 Comunicazioni all’Ufficio federale di statistica
 
-Il Servizio del casellario giudiziale comunica periodicamente all’Ufficio federale di statistica, in forma elettronica, i dati di VOSTRA necessari per l’elaborazione di statistiche ai sensi della LStat[^83].
+Il Servizio del casellario giudiziale comunica periodicamente all’Ufficio federale di statistica, in forma elettronica, i dati di VOSTRA necessari per l’elaborazione di statistiche ai sensi della LStat[^85].
 
-###### Art. 59[^84] Comunicazioni all’Aggruppamento Difesa
+###### Art. 59[^86] Comunicazioni all’Aggruppamento Difesa
 
 <sup>1</sup>
 
@@ -867,27 +867,27 @@ Il Servizio del casellario giudiziale comunica senza indugio all’Aggruppamento
 - b. le sentenze originarie straniere;
 - c. le misure privative della libertà;
 - d. le decisioni concernenti l’insuccesso del periodo di prova;
-- e.[^85] procedimenti penali pendenti.
+- e.[^87] procedimenti penali pendenti.
 
 <sup>2</sup>
 
 L’Aggruppamento Difesa può utilizzare i dati comunicati per esaminare:
 
-- a. una decisione di non reclutamento, un’ammissione al reclutamento, un’esclusione dall’esercito, una riammissione nell’esercito, una degradazione o l’idoneità a una promozione o a una nomina secondo la LM<sup>[^86]</sup>;
+- a. una decisione di non reclutamento, un’ammissione al reclutamento, un’esclusione dall’esercito, una riammissione nell’esercito, una degradazione o l’idoneità a una promozione o a una nomina secondo la LM<sup>[^88]</sup>;
 - b. i motivi d’impedimento per la cessione dell’arma personale secondo la LM;
-- c. un’esclusione dal servizio di protezione civile secondo la legge federale del 4 ottobre 2002[^87] sulla protezione della popolazione e sulla protezione civile.
+- c. un’esclusione dal servizio di protezione civile secondo la legge federale del 4 ottobre 2002[^89] sulla protezione della popolazione e sulla protezione civile.
 
 <sup>3</sup> La comunicazione è effettuata mediante un’interfaccia elettronica tra il Sistema di gestione del personale dell’esercito e della protezione civile (PISA) e VOSTRA. I dati di cui al capoverso 1 sono selezionati e trasmessi in modo automatizzato in base al numero AVS dell’interessato.
 
 ###### Art. 60 Comunicazioni alle autorità competenti in materia di circolazione stradale
 
-<sup>1</sup> Il Servizio del casellario giudiziale comunica all’autorità competente in materia di circolazione stradale del Cantone di domicilio o del Cantone in cui sono state pronunciate, per iscrizione nel sistema d’informazione sull’ammissione alla circolazione (SIAC)[^88], le nuove sentenze originarie svizzere iscritte in VOSTRA che prevedono un divieto di condurre ai sensi dell’articolo 67*e* CP[^89] o dell’articolo 50*e* CPM[^90].
+<sup>1</sup> Il Servizio del casellario giudiziale comunica all’autorità competente in materia di circolazione stradale del Cantone di domicilio o del Cantone in cui sono state pronunciate, per iscrizione nel sistema d’informazione sull’ammissione alla circolazione (SIAC)[^90], le nuove sentenze originarie svizzere iscritte in VOSTRA che prevedono un divieto di condurre ai sensi dell’articolo 67*e* CP[^91] o dell’articolo 50*e* CPM[^92].
 
 <sup>2</sup> La comunicazione può essere effettuata mediante un’interfaccia elettronica.
 
 ###### Art. 61 Comunicazioni al servizio dell’Ufficio federale di giustizia competente per la ripartizione dei valori patrimoniali confiscati
 
-Il Servizio del casellario giudiziale trasmette al servizio dell’Ufficio federale di giustizia competente per la ripartizione dei valori patrimoniali confiscati le copie elettroniche delle sentenze originarie svizzere (art. 22 cpv. 1) necessarie per lo svolgimento delle procedure di ripartizione secondo la legge federale del 19 marzo 2004<sup>[^91]</sup> sulla ripartizione dei valori patrimoniali confiscati, se è stata ordinata la confisca di valori patrimoniali il cui importo lordo è di almeno 100 000 franchi.
+Il Servizio del casellario giudiziale trasmette al servizio dell’Ufficio federale di giustizia competente per la ripartizione dei valori patrimoniali confiscati le copie elettroniche delle sentenze originarie svizzere (art. 22 cpv. 1) necessarie per lo svolgimento delle procedure di ripartizione secondo la legge federale del 19 marzo 2004<sup>[^93]</sup> sulla ripartizione dei valori patrimoniali confiscati, se è stata ordinata la confisca di valori patrimoniali il cui importo lordo è di almeno 100 000 franchi.
 
 ###### Art. 62 Comunicazioni alle autorità cantonali competenti in materia di stranieri e alla Segreteria di Stato della migrazione
 
@@ -896,7 +896,7 @@ Il Servizio del casellario giudiziale trasmette al servizio dell’Ufficio feder
 Il Servizio del casellario giudiziale comunica alle autorità cantonali competenti in materia di stranieri i seguenti nuovi dati iscritti in VOSTRA che concernono stranieri:
 
 - a. le sentenze originarie svizzere (art. 18 e 20);
-- b. i procedimenti penali pendenti (art. 24).[^92]
+- b. i procedimenti penali pendenti (art. 24).[^94]
 
 <sup>1bis</sup>
 
@@ -907,21 +907,21 @@ Il Servizio del casellario giudiziale comunica alla Segreteria di Stato della mi
 - c. la data di partenza effettiva o quella stabilita dall’autorità di esecuzione (art. 20 cpv. 3 lett. a) e il motivo della partenza: rinvio coatto, estradizione, trasferimento ai fini dell’esecuzione della sanzione all’estero, partenza volontaria;
 - d. la sospensione dell’esecuzione dell’espulsione;
 - e. la revoca della sospensione dell’esecuzione dell’espulsione;
-- f. le modifiche dei dati comunicati riguardanti l’espulsione.[^93]
+- f. le modifiche dei dati comunicati riguardanti l’espulsione.[^95]
 
-<sup>2</sup> I dati comunicati possono essere utilizzati soltanto nella misura in cui sono necessari per l’esecuzione della LStrI<sup>[^94]</sup>, della legge del 20 giugno 2014<sup>[^95]</sup> sulla cittadinanza o della LAsi<sup>[^96]</sup>.[^97]
+<sup>2</sup> I dati comunicati possono essere utilizzati soltanto nella misura in cui sono necessari per l’esecuzione della LStrI<sup>[^96]</sup>, della legge del 20 giugno 2014<sup>[^97]</sup> sulla cittadinanza o della LAsi<sup>[^98]</sup>.[^99]
 
 <sup>3</sup> La comunicazione è effettuata indicando il numero AVS.
 
 ###### Art. 63 Comunicazioni alle autorità cantonali competenti in materia di armi
 
-<sup>1</sup> Il Servizio del casellario giudiziale comunica alle autorità cantonali competenti per l’esecuzione della LArm[^98] le nuove sentenze originarie svizzere (art. 18 e 20) e i nuovi procedimenti penali pendenti (art. 24) iscritti in VOSTRA che concernono una persona registrata con il proprio numero AVS nel sistema d’informazione sull’acquisto e il possesso di armi da fuoco di cui all’articolo 32*a*capoverso 2 LArm.
+<sup>1</sup> Il Servizio del casellario giudiziale comunica alle autorità cantonali competenti per l’esecuzione della LArm[^100] le nuove sentenze originarie svizzere (art. 18 e 20) e i nuovi procedimenti penali pendenti (art. 24) iscritti in VOSTRA che concernono una persona registrata con il proprio numero AVS nel sistema d’informazione sull’acquisto e il possesso di armi da fuoco di cui all’articolo 32*a*capoverso 2 LArm.
 
 <sup>2</sup> I dati comunicati possono essere utilizzati soltanto nella misura in cui sono necessari per l’esecuzione della LArm.
 
 ###### Art. 64 Comunicazioni allo Stato di origine
 
-<sup>1</sup> Il Servizio del casellario giudiziale comunica allo Stato di origine, se noto, le sentenze originarie e decisioni successive contro stranieri iscritte in VOSTRA, in applicazione della Convenzione europea di assistenza giudiziaria in materia penale del 20 aprile 1959<sup>[^99]</sup> o di altri trattati internazionali.
+<sup>1</sup> Il Servizio del casellario giudiziale comunica allo Stato di origine, se noto, le sentenze originarie e decisioni successive contro stranieri iscritte in VOSTRA, in applicazione della Convenzione europea di assistenza giudiziaria in materia penale del 20 aprile 1959<sup>[^101]</sup> o di altri trattati internazionali.
 
 <sup>2</sup>
 
@@ -930,7 +930,7 @@ Non sono comunicate:
 - a. le sentenze concernenti reati punibili soltanto secondo il diritto penale militare;
 - b. le sentenze in materia fiscale.
 
-<sup>3</sup> La comunicazione all’estero non è effettuata se potrebbe esporre l’interessato o i suoi congiunti a pregiudizi gravi per la vita, l’integrità fisica o la libertà ai sensi della CEDU[^100] o di altri trattati internazionali ratificati dalla Svizzera, o al pericolo di una doppia punizione.
+<sup>3</sup> La comunicazione all’estero non è effettuata se potrebbe esporre l’interessato o i suoi congiunti a pregiudizi gravi per la vita, l’integrità fisica o la libertà ai sensi della CEDU[^102] o di altri trattati internazionali ratificati dalla Svizzera, o al pericolo di una doppia punizione.
 
 <sup>4</sup> Se una persona registrata in VOSTRA possiede più cittadinanze, ciascuno Stato di origine che vi abbia diritto in virtù di un trattato internazionale riceve una corrispondente comunicazione; se tale persona possiede anche la cittadinanza svizzera, non è effettuata nessuna comunicazione.
 
@@ -938,19 +938,19 @@ Non sono comunicate:
 
 <sup>6</sup> Il DFGP può emanare istruzioni concernenti le comunicazioni alle autorità estere.
 
-###### Art. 64a[^101] Comunicazione all’autorità federale di alta vigilanza sul registro di commercio
+###### Art. 64a[^103] Comunicazione all’autorità federale di alta vigilanza sul registro di commercio
 
-<sup>1</sup> Il Servizio del casellario giudiziale comunica periodicamente all’autorità federale di alta vigilanza sul registro di commercio un elenco di tutte le interdizioni di esercitare un’attività in vigore e iscritte in VOSTRA ordinate nei confronti di persone registrate nella banca dati centrale delle persone di cui all’articolo 928*b* CO[^102], se tali indicazioni sono rilevanti per l’esame di cui all’articolo 928*a* capoverso 2<sup>bis</sup> CO.
+<sup>1</sup> Il Servizio del casellario giudiziale comunica periodicamente all’autorità federale di alta vigilanza sul registro di commercio un elenco di tutte le interdizioni di esercitare un’attività in vigore e iscritte in VOSTRA ordinate nei confronti di persone registrate nella banca dati centrale delle persone di cui all’articolo 928*b* CO[^104], se tali indicazioni sono rilevanti per l’esame di cui all’articolo 928*a* capoverso 2<sup>bis</sup> CO.
 
 <sup>2</sup> La comunicazione dei dati di cui al capoverso 1 è effettuata mediante un’interfaccia elettronica tra la banca dati centrale delle persone e VOSTRA. I dati sono selezionati e trasmessi in modo automatizzato in base al numero AVS dell’interessato.
 
 # Titolo ottavo: Comunicazione automatica di dati a VOSTRA
 
-###### Art. 65[^103]
+###### Art. 65[^105]
 
 ###### Art. 66 Interfaccia con il registro dello stato civile
 
-<sup>1</sup> Il registro dello stato civile di cui all’articolo 45*a*CC[^104] comunica a VOSTRA i decessi delle persone registrate in entrambe le banche dati.
+<sup>1</sup> Il registro dello stato civile di cui all’articolo 45*a*CC[^106] comunica a VOSTRA i decessi delle persone registrate in entrambe le banche dati.
 
 <sup>2</sup> La comunicazione è effettuata mediante un’interfaccia elettronica tra il registro dello stato civile e VOSTRA. I dati sono selezionati e trasmessi in modo automatizzato in base al numero AVS dell’interessato.
 
@@ -958,7 +958,7 @@ Non sono comunicate:
 
 ###### Art. 67 Disposizioni penali
 
-<sup>1</sup> Chiunque, senza averne diritto secondo l’articolo 55 capoversi 1–2, chiede ad altri di presentare un estratto specifico per privati o intenzionalmente utilizza o trasmette ad altri un tale estratto è punito con la multa, sempre che non abbia commesso un reato più grave secondo un’altra legge.[^105]
+<sup>1</sup> Chiunque, senza averne diritto secondo l’articolo 55 capoversi 1–2, chiede ad altri di presentare un estratto specifico per privati o intenzionalmente utilizza o trasmette ad altri un tale estratto è punito con la multa, sempre che non abbia commesso un reato più grave secondo un’altra legge.[^107]
 
 <sup>2</sup> Chiunque fornisce scientemente informazioni false nel modulo ufficiale di cui all’articolo 55 capoverso 4 è punito con la multa, sempre che non abbia commesso un reato più grave secondo un’altra legge.
 
@@ -982,7 +982,7 @@ Non sono iscritte a posteriori:
 
 - a. le sentenze originarie e decisioni successive passate in giudicato più di dieci anni prima dell’entrata in vigore della presente legge, salvo che l’esecuzione della pena o della misura sia ancora in corso;
 - b. le sentenze originarie per un crimine o un delitto nelle quali si prescinde dalla punizione;
-- c. le sentenze originarie contro minori passate in giudicato prima del 1° gennaio 2013 nelle quali è ordinato un trattamento ambulatoriale secondo l’articolo 14 DPMin[^106] o un collocamento secondo l’articolo 15 capoverso 1 DPMin;
+- c. le sentenze originarie contro minori passate in giudicato prima del 1° gennaio 2013 nelle quali è ordinato un trattamento ambulatoriale secondo l’articolo 14 DPMin[^108] o un collocamento secondo l’articolo 15 capoverso 1 DPMin;
 - d. le sentenze originarie straniere per contravvenzioni.
 
 <sup>4</sup>
@@ -1006,7 +1006,7 @@ Il coordinamento di disposizioni di altri nuovi atti normativi con la presente l
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: [^107] 23 gennaio 2023 <br>Art. 65: in un secondo tempo.
+Data dell’entrata in vigore: [^109] 23 gennaio 2023 <br>Art. 65: in un secondo tempo.
 
 Allegato 1
 
@@ -1016,7 +1016,7 @@ Allegato 1
 
 Le leggi federali qui appresso sono modificate come segue:
 
-...[^108]
+...[^110]
 
 Allegato 2
 
@@ -1024,7 +1024,7 @@ Allegato 2
 
 # Disposizioni di coordinamento
 
-...[^109]
+...[^111]
 
 [^1]: RS 101
 [^2]: FF 2014 4929
@@ -1079,59 +1079,61 @@ Allegato 2
 [^51]: Testo giusta l’all. 2 n. 1, in vigore dal 23 gen. 2023 (RU 2022 600).
 [^52]: Testo giusta l’all. 2 n. 1, in vigore dal 23 gen. 2023 (RU 2022 600).
 [^53]: Testo giusta l’all. 2 n. 1, in vigore dal 23 gen. 2023 (RU 2022 600).
-[^54]: Introdotto dal n. I 12 della LF del 25 set. 2020 sulle misure di polizia per la lotta al terrorismo, in vigore dal 23 gen. 2023 (RU 2021 565; 2022 321, 681; FF 2019 3935).
+[^54]: Introdotto dalla cifra I n. 12 della LF del 25 set. 2020 sulle misure di polizia per la lotta al terrorismo, in vigore dal 23 gen. 2023 (RU 2021 565; 2022 321, 681; FF 2019 3935).
 [^55]: RS 748.0
 [^56]: Nuovo testo giusta l’all. 1 n. 16 della L del 18 dic. 2020 sulla sicurezza delle informazioni, in vigore dal 1° gen. 2024 (RU 2022 232; 2023 650; FF 2017 2563).
 [^57]: RS 128
 [^58]: RS 510.10
 [^59]: RS 142.31
-[^60]: Testo giusta l’all. 2 n. 3, in vigore dal 23 gen. 2023 (RU 2022 600).
-[^61]: RS 510.10
-[^62]: RS 935.41
-[^63]: RS 431.01
-[^64]: RS 824.0
-[^65]: RS 741.01
-[^66]: RS 520.1
-[^67]: Introdotta dal n. I 5 della LF del 18 mar. 2022 sulla lotta contro l’abuso del fallimento, in vigore dal 1° gen. 2025 (RU 2023 628; FF 2019 4321).
-[^68]: RS 220
-[^69]: RS 514.54
-[^70]: RS 210
-[^71]: Abrogata dall’all. 1 n. 16 della L del 18 dic. 2020 sulla sicurezza delle informazioni, con effetto dal 1° gen. 2024 (RU 2022 232; 2023 650; FF 2017 2563).
-[^72]: RS 415.0
-[^73]: RS 0.101
-[^74]: Nuovo testo giusta il n. I 3 della LF del 16 mar. 2018 (Attuazione dell’art. 123c Cost.), in vigore dal 23 gen. 2023 (RU 2018 3803; 2022 321, 682; FF 2016 5509).
-[^75]: Introdotto dal n. I 3 della LF del 16 mar. 2018 (Attuazione dell’art. 123c Cost.), in vigore dal 23 gen. 2023 (RU 2018 3803; 2022 321, 682; FF 2016 5509).
-[^76]: Nuovo testo giusta il n. I 3 della LF del 16 mar. 2018 (Attuazione dell’art. 123c Cost.), in vigore dal 23 gen. 2023 (RU 2018 3803; 2022 321, 682; FF 2016 5509).
-[^77]: Nuovo testo giusta il n. I 3 della LF del 16 mar. 2018 (Attuazione dell’art. 123c Cost.), in vigore dal 23 gen. 2023 (RU 2018 3803; 2022 321, 682; FF 2016 5509).
-[^78]: RS 312.1
-[^79]: Testo giusta l’all. 2 n. 1, in vigore dal 23 gen. 2023 (RU 2022 600).
-[^80]: RS 121
-[^81]: RS 235.1
-[^82]: Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl – RS 171.10). Nuovo testo giusta l’all. 2 n. 2 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
-[^83]: RS 431.01
-[^84]: Testo giusta l’all. 2 n. 3, in vigore dal 23 gen. 2023 (RU 2022 600).
-[^85]: Introdotta dall’all. n. 3 della LF del 18 mar. 2022, in vigore dal 23 gen. 2023 (RU 2022 725; FF 2021 2198).
-[^86]: RS 510.10
-[^87]: RS 520.1
-[^88]: La designazione del sistema d’informazione è stata adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2019.
-[^89]: RS 311.0
-[^90]: RS 321.0
-[^91]: RS 312.4
-[^92]: Nuovo testo guista l’all. della LF del 18 dic. 2020, in vigore dal 23 gen. 2023 (RU 2022 646, 683; FF 2020 3117).
-[^93]: Introdotto dall’all. della LF del 18 dic. 2020, in vigore dal 23 gen. 2023 (RU 2022 646, 683; FF 2020 3117).
-[^94]: RS 142.20
-[^95]: RS 141.0
-[^96]: RS 142.31
-[^97]: Testo giusta l’all. 2 n. 2, in vigore dal 23 gen. 2023 (RU 2022 600).
-[^98]: RS 514.54
-[^99]: RS 0.351.1
-[^100]: RS 0.101
-[^101]: Introdotto dal n. I 5 della LF del 18 mar. 2022 sulla lotta contro l’abuso del fallimento, in vigore dal 1° gen. 2025 (RU 2023 628; FF 2019 4321).
-[^102]: RS 220
-[^103]: Non ancora in vigore (RU 2022 600).
-[^104]: RS 210
-[^105]: Nuovo testo giusta il n. I 3 della LF del 16 mar. 2018 (Attuazione dell’art. 123c Cost.), in vigore dal 23 gen. 2023 (RU 2018 3803; 2022 321, 682; FF 2016 5509).
-[^106]: RS 311.1
-[^107]: DCF 19 ott. 2022.
-[^108]: Le mod. possono essere consultate alla RU2022 600.
-[^109]: Le disp. di coordinamento possono essere consultate alla RU2022 600.
+[^60]: Introdotto dall’all. n. 3 del DF del 16 dic. 2022 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento dei regolamenti (UE) 2021/1150 e (UE) 2021/1152 che definiscono le condizioni di accesso agli altri sistemi di informazione UE ai fini del sistema europeo di informazione e autorizzazione ai viaggi (ETIAS), in vigore dal 15 giu. 2025 (RU 2025 349; FF 2022 1449).
+[^61]: Testo giusta l’all. 2 n. 3, in vigore dal 23 gen. 2023 (RU 2022 600).
+[^62]: RS 510.10
+[^63]: RS 935.41
+[^64]: RS 431.01
+[^65]: Dal 1° gen. 2019: Ufficio federale del servizio civile.
+[^66]: RS 824.0
+[^67]: RS 741.01
+[^68]: RS 520.1
+[^69]: Introdotta dalla cifra I n. 5 della LF del 18 mar. 2022 sulla lotta contro l’abuso del fallimento, in vigore dal 1° gen. 2025 (RU 2023 628; FF 2019 4321).
+[^70]: RS 220
+[^71]: RS 514.54
+[^72]: RS 210
+[^73]: Abrogata dall’all. 1 n. 16 della L del 18 dic. 2020 sulla sicurezza delle informazioni, con effetto dal 1° gen. 2024 (RU 2022 232; 2023 650; FF 2017 2563).
+[^74]: RS 415.0
+[^75]: RS 0.101
+[^76]: Nuovo testo giusta la cifra I 3 della LF del 16 mar. 2018 (Attuazione dell’art. 123c Cost.), in vigore dal 23 gen. 2023 (RU 2018 3803; 2022 321, 682; FF 2016 5509).
+[^77]: Introdotto dalla cifra I 3 della LF del 16 mar. 2018 (Attuazione dell’art. 123c Cost.), in vigore dal 23 gen. 2023 (RU 2018 3803; 2022 321, 682; FF 2016 5509).
+[^78]: Nuovo testo giusta la cifra I 3 della LF del 16 mar. 2018 (Attuazione dell’art. 123c Cost.), in vigore dal 23 gen. 2023 (RU 2018 3803; 2022 321, 682; FF 2016 5509).
+[^79]: Nuovo testo giusta la cifra I 3 della LF del 16 mar. 2018 (Attuazione dell’art. 123c Cost.), in vigore dal 23 gen. 2023 (RU 2018 3803; 2022 321, 682; FF 2016 5509).
+[^80]: RS 312.1
+[^81]: Testo giusta l’all. 2 n. 1, in vigore dal 23 gen. 2023 (RU 2022 600).
+[^82]: RS 121
+[^83]: RS 235.1
+[^84]: Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl – RS 171.10). Nuovo testo giusta l’all. 2 n. 2 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^85]: RS 431.01
+[^86]: Testo giusta l’all. 2 n. 3, in vigore dal 23 gen. 2023 (RU 2022 600).
+[^87]: Introdotta dall’all. n. 3 della LF del 18 mar. 2022, in vigore dal 23 gen. 2023 (RU 2022 725; FF 2021 2198).
+[^88]: RS 510.10
+[^89]: RS 520.1
+[^90]: La designazione del sistema d’informazione è stata adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2019.
+[^91]: RS 311.0
+[^92]: RS 321.0
+[^93]: RS 312.4
+[^94]: Nuovo testo guista l’all. della LF del 18 dic. 2020, in vigore dal 23 gen. 2023 (RU 2022 646, 683; FF 2020 3117).
+[^95]: Introdotto dall’all. della LF del 18 dic. 2020, in vigore dal 23 gen. 2023 (RU 2022 646, 683; FF 2020 3117).
+[^96]: RS 142.20
+[^97]: RS 141.0
+[^98]: RS 142.31
+[^99]: Testo giusta l’all. 2 n. 2, in vigore dal 23 gen. 2023 (RU 2022 600).
+[^100]: RS 514.54
+[^101]: RS 0.351.1
+[^102]: RS 0.101
+[^103]: Introdotto dalla cifra I n. 5 della LF del 18 mar. 2022 sulla lotta contro l’abuso del fallimento, in vigore dal 1° gen. 2025 (RU 2023 628; FF 2019 4321).
+[^104]: RS 220
+[^105]: Non ancora in vigore (RU 2022 600).
+[^106]: RS 210
+[^107]: Nuovo testo giusta la cifra I 3 della LF del 16 mar. 2018 (Attuazione dell’art. 123c Cost.), in vigore dal 23 gen. 2023 (RU 2018 3803; 2022 321, 682; FF 2016 5509).
+[^108]: RS 311.1
+[^109]: DCF 19 ott. 2022.
+[^110]: Le mod. possono essere consultate alla RU2022 600.
+[^111]: Le disp. di coordinamento possono essere consultate alla RU2022 600.
