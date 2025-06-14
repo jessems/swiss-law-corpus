@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/357"
 title: "Verordnung vom 11. August 1999 über den Vollzug der Weg- und Ausweisung sowie der Landesverweisung von ausländischen Personen (VVWAL)"
 short: "VVWAL"
 lang: "de"
-version: "2025-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/357/20250401/de/xml/fedlex-data-admin-ch-eli-cc-1999-357-20250401-de-xml-6.xml"
+version: "2025-06-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/357/20250615/de/xml/fedlex-data-admin-ch-eli-cc-1999-357-20250615-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über den Vollzug der Weg- und Ausweisung sowie <br>der Landesverw
 
 (VVWAL)<sup>[^2]</sup>
 
-vom 11. August 1999 (Stand am 1. April 2025)
+vom 11. August 1999 (Stand am 15. Juni 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -630,13 +630,13 @@ Anhang 1
 
 ## Zeichenerklärung
 
-Zugriffsstufen:
+Zugriffsstufen
 
 - A Online-Abfragen
 - B Bearbeiten
 - Leer Kein Zugriff
 
-Organisationseinheiten:
+Organisationseinheiten
 
 - Air Externe Mitarbeitende, die vom SEM mit der Ausreiseorganisation beauftragt sind
 - GWK Grenzwachtkorps für Aufgaben der Ausreisekontrolle
@@ -836,6 +836,8 @@ Organisationseinheiten:
 | Ergänzende Angaben zur/zum Verwandten (Art der Beziehung, Wohnsitz und Telefonnummer) im Herkunftsstaat oder in einem Drittstaat | B | B |  | B |  |  | A | B | B |  |  |  |  | B |
 | 4. Technische Daten im Zusammenhang mit Aktivitäten zur Identifikation und Papierbeschaffung |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Ersuchtes Land | B | B | A | A |  |  | A | A | A | A |  | A |  | A |
+| eRCMS (ja / nein) | B | B | A | A |  |  | A | A | A | A |  | A |  | A |
+| Fallnummer eRCMS | B | B | A | A |  |  | A | A | A | A |  | A |  | A |
 | Datum Beginn der Massnahmen zur Identifikation oder Papierbeschaffung | B | B | A | A |  | A | A | A | A | A |  | A |  | A |
 | Datum der Erinnerungen | B | B |  |  |  |  |  | A |  |  |  |  |  |  |
 | Datum der Antwortfrist | B | B |  |  |  |  |  | A |  |  |  |  |  |  |
@@ -966,33 +968,37 @@ Organisationseinheiten:
 | Begleitung erforderlich | B | B | A | A |  |  |  | A |  | A | A | B | A |  |
 | Art der Begleitung | B | B | A | A |  |  |  | A |  | A | A | B | A |  |
 | Anzahl vorzusehender Begleitpersonen | B | B | A | A |  |  |  | A |  | A | A | B | A |  |
+| Begründung der Anzahl Begleitpersonen | B | B | A | A |  |  |  | B | B | B |  | B | B | B |
 | Weitere vorzusehende Massnahmen | B | B | A | A |  |  |  | A |  | A | A | B | A |  |
 | 8. Medizinische Daten zur Hauptperson und zu deren Familienangehörigen |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Liste, Anzahl und Fachgebiet der kontaktierten Ärztinnen und Ärzte | B | A | A | B |  |  |  | B |  | B |  |  | B |  |
+| Datum, Status und Ergebnis der Datenübermittlung | B | A | A | B |  |  |  | B |  | B |  |  | B |  |
+| Einheit und Kürzel der Empfängerin oder des Empfängers der medizinischen Unterlagen | B | A | A | B |  |  |  | B |  | B |  |  | A |  |
 | Gestellte Fragen zum Gesundheitszustand und durchgeführte ärztliche Untersuchungen | B | A | A | B |  |  |  | B | B | B |  | A | A | B |
 | Angaben zu gesundheitlichen Problemen | B | A | A | B |  |  |  | B | B | B |  | A | A | B |
 | Arztberichte vorhanden beim Antrag (ja/nein) | B | B | A | B |  |  |  | B | B | B |  | A | A | B |
 | Angaben zu erforderlichen Massnahmen und Hilfsmitteln | B | A | A | B |  |  |  | B | B | B |  | A | A | B |
 | Details zu erforderlichen Massnahmen und Hilfsmitteln | B | A | A | B |  |  |  | B | B | B |  | A | A | B |
 | 9. Überprüfung der medizinischen Daten zur Hauptperson und zu deren Familienangehörigen |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Erforderliche Beurteilung der Transportfähigkeit | B | B | A | A |  |  |  | A | A | A |  |  | A | A |
-| Nummer des Beurteilungsauftrags | B | B | A | A |  |  |  | A | A | A |  |  | A | A |
-| Priorität des Beurteilungsauftrags | B | B | A | A |  |  |  | A | A | A |  |  | A | A |
-| Einsatzart | B | B | A | A |  |  |  | A | A | A |  |  | A | A |
-| Zielort | B | B | A | A |  |  |  | A | A | A |  |  | A | A |
-| Rechtsbereich | B | B | A | A |  |  |  | A | A | A |  |  | A | A |
-| Personalien der zu beurteilenden Person | B | B | A | A |  |  |  | A | A | A |  |  | A | A |
-| Mitglied einer Familiengruppe, die gleichzeitig reist (ja/nein) | B | B | A | B |  |  |  | B | B | B |  |  | A | B |
-| Standort der zu beurteilenden Person | B | B | A | A |  |  |  | A | A | A |  |  | A | A |
-| Datum des Ersuchens um Fluganmeldung | B | B | A | A |  |  |  | A | A | A |  |  | A | A |
-| Für das Gesuch zuständiger Kanton | B | B | A | A |  |  |  | A | A | A |  |  | A | A |
-| Ersuchende Behörde | B | B | A | A |  |  |  | A | A | A |  |  | A | A |
-| Ansprechperson beim SEM und beim ersuchenden Kanton | B | B | A | A |  |  |  | A | A | A |  |  | A | A |
-| Kontaktdaten (Telefon, einschliesslich Hotline, E-Mail) | B | B | A | A |  |  |  | A | A | A |  |  | A | A |
-| Liste, Anzahl und Herkunft der zur Beurteilung übergebenen Dokumente | B | B |  |  |  |  |  | A |  |  |  |  | A |  |
-| Empfänger des Beurteilungsauftrags (Adresse, Kontaktdaten) | B | B | A |  |  |  |  | A |  |  |  |  | A |  |
-| Datum und Uhrzeit der Übermittlung des Beurteilungsauftrags | B | A | A |  |  |  |  | A |  |  |  |  | A |  |
-| Benutzername der Person, die den Auftrag übermittelt hat | B | A | A |  |  |  |  | A |  |  |  |  | A |  |
-| Ergänzende Unterlagen, die zur Beurteilung benötigt werden | B | B | A |  |  |  |  | A |  |  |  |  | B |  |
+| Erforderliche Beurteilung der Transportfähigkeit | B | B | A | B |  |  |  | B | A | B |  | A | B | A |
+| Nummer des Beurteilungsauftrags | B | B | A | A |  |  |  | A | A | A |  | A | A | A |
+| Priorität des Beurteilungsauftrags | B | B | A | B |  |  |  | B | A | B |  | A | A | A |
+| Einsatzart | B | B | A | A |  |  |  | A | A | A |  | A | A | A |
+| Zielort | B | B | A | A |  |  |  | A | A | A |  | A | A | A |
+| Rechtsbereich | B | B | A | B |  |  |  | B | A | B |  | A | A | A |
+| Personalien der zu beurteilenden Person | B | B | A | A |  |  |  | A | A | A |  | A | A | A |
+| Mitglied einer Familiengruppe, die gleichzeitig reist (ja/nein) | B | B | A | B |  |  |  | B | B | B |  | A | A | B |
+| Standort der zu beurteilenden Person | B | B | A | B |  |  |  | B | A | B |  | A | A | A |
+| Datum des Ersuchens um Fluganmeldung | B | B | A | A |  |  |  | A | A | A |  | A | A | A |
+| Für das Gesuch zuständiger Kanton | B | B | A | A |  |  |  | A | A | A |  | A | A | A |
+| Ersuchende Behörde | B | B | A | A |  |  |  | A | A | A |  | A | A | A |
+| Ansprechperson beim SEM und beim ersuchenden Kanton | B | B | A | A |  |  |  | A | A | A |  | A | A | A |
+| Kontaktdaten (Telefon, einschliesslich Hotline, E-Mail) | B | B | A | B |  |  |  | B | A | B |  | A | A | A |
+| Liste, Anzahl und Herkunft der zur Beurteilung übergebenen Dokumente | B | B | A | A |  |  |  | A |  | A |  | A | B |  |
+| Empfänger des Beurteilungsauftrags (Adresse, Kontaktdaten) | B | B | A | B |  |  |  | B |  | B |  | A | A |  |
+| Datum und Uhrzeit der Übermittlung des Beurteilungsauftrags | B | A | A | A |  |  |  | A |  | A |  | A | A |  |
+| Benutzername der Person, die den Auftrag übermittelt hat | B | A | A | A |  |  |  | A |  | A |  | A | A |  |
+| Ergänzende Unterlagen, die zur Beurteilung benötigt werden | B | B | A | A |  |  |  | A |  | A |  | A | B |  |
 | Datum und Uhrzeit des Erhalts der Beurteilung | B | A | A | A |  |  |  | A | A | A | A | A | B | A |
 | Ergebnis und Dauer der Gültigkeit der Beurteilung | B | B | A | A |  |  |  | A | A | A | A | A | B | A |
 | Medizinalfall (ja/nein) | B | B | A | A |  |  |  | A | A | A | A | A | B | A |
@@ -1005,12 +1011,12 @@ Organisationseinheiten:
 | Gefährdung anderer (ja/nein) | B | B | A | A |  |  |  | A | A | A | A | A | B | A |
 | Angaben, Massnahmen, Vorsichtsmassnahmen für die Bodenorganisation, Betreuung ab dem Abflug | B | B | A | A |  |  |  | A | A | A | A | A | B | A |
 | Kostenfaktor | B | B | A |  |  |  |  |  |  |  |  |  | B |  |
-| Benutzername der Person, die das Beurteilungsergebnis übermittelt hat | B | A | A | A |  |  |  | A | A | A | A |  | A | A |
-| Schwangerschaft (ja/nein) | B | B | A |  |  |  |  |  |  |  |  |  | B |  |
-| Vorraussichtliches Datum der Vollendung der 32. Schwangerschaftswoche | B | B | A |  |  |  |  |  |  |  |  |  | B |  |
+| Benutzername der Person, die das Beurteilungsergebnis übermittelt hat | B | A | A | A |  |  |  | A | A | A | A | A | A | A |
+| Schwangerschaft (ja/nein) | B | B | A | A |  |  |  | A |  | A |  | A | B |  |
+| Vorraussichtliches Datum der Vollendung der 32. Schwangerschaftswoche | B | B | A | A |  |  |  | A |  | A |  | A | B |  |
 | Controlling – Fallauswahl (ja/nein) | B | B | A |  |  |  |  |  |  |  |  |  |  |  |
 | Controlling der medizinischen Begleitung (ja/nein) | B | B | A |  |  |  |  |  |  |  |  |  |  |  |
-| Abrechnung der Kosten für die Beurteilung der Transportfähigkeit | B | B | B |  |  |  |  |  |  |  |  |  | B |  |
+| Abrechnung der Kosten für die Beurteilung der Transportfähigkeit | B | B | B | A |  |  |  | A |  | A |  |  | B |  |
 | 10. Ergänzende Daten zu den Identitätsausweisen |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Art des Dokuments | B | B | A | B |  |  |  | B | B | B | A | A |  | B |
 | Ausstellende Behörde | B | B | A | B |  |  |  | B | B | B | A | A |  | B |
@@ -1021,7 +1027,7 @@ Organisationseinheiten:
 | Datum der Übergabe des Dokuments an die betroffene Person | B | B | A | B |  |  |  | B | B | B | B | B |  | B |
 | Elektronische Unterschrift der Empfangsbestätigung für das Dokument | B | B | A | B |  |  |  | B | B | B | B | B |  | B |
 | Kopie der Empfangsbestätigung für das Dokument | B | B | A | B |  |  |  | B | B | B | B | B |  | B |
-| 11. Daten zu Auszahlungen am Flughafen |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 11. Daten zu Auszahlungen |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Reisegeld Bund (nach Art. 59*a* der Asylverordnung 2 vom 11. August 1999[^132] über Finanzierungsfragen, AsylV 2) | B | B | A | B |  |  |  | B | B | B | A | A |  | B |
 | Betrag des Reisegelds Bund in Franken | B | B | A | B |  |  |  | B | B | B | A | A |  | B |
 | Datum und Uhrzeit der Ausrichtung | B | A | A | A |  |  |  | A | A | B | A | A |  | A |
@@ -1042,7 +1048,8 @@ Organisationseinheiten:
 | Betrag der Rückkehrhilfe Kanton in Franken | B | B | A | B |  |  |  | B | B | A | A | A |  | B |
 | Datum und Uhrzeit der Ausrichtung | B | A | A | B |  |  |  | B | B | A | A | A |  | B |
 | Validierung der vorzunehmenden Auszahlung | B | B | A | B |  |  |  | B | B | A | A | A |  | B |
-| Von swissREPAT zu überweisender Gesamtbetrag in Franken | B | B | A | B |  |  |  | B | B | B | A | A |  | B |
+| Für die Auszahlung zuständige Stelle | B | B | A | B |  |  |  | B | B | A | A | A |  | B |
+| Auszurichtender Gesamtbetrag in Franken | B | B | A | B |  |  |  | B | B | B | A | A |  | B |
 | Währung der vorzunehmenden Auszahlungen (CHF/USD/EUR) | B | B | A | B |  |  |  | B | B | B | A | B |  | B |
 | 12. Daten zu erfolgten Auszahlungen (am Flughafen oder anderswo) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Daten der erfolgten Auszahlungen | B | B | A | A |  |  |  | A | A | B | B | B |  | A |
@@ -1057,6 +1064,7 @@ Organisationseinheiten:
 | Dauer der Begleitungen | B | B | A |  |  |  |  | B | B | B |  | B | B | B |
 | Name, Vorname der Begleitpersonen | B | B | A |  |  |  |  | B | B | B |  | B | B | B |
 | Geburtsdatum, Geschlecht und Nationalität der Begleitpersonen | B | B | A |  |  |  |  | B | B | B |  | B | B | B |
+| Sonderwünsche der Begleitpersonen | B | B | A |  |  |  |  | B | B | B |  | B | B | B |
 | Pikett-Telefonnummer der Begleitpersonen | B | B | A |  |  |  |  | B | B | B |  | B | B | B |
 | E-Mail-Adresse der Begleitpersonen | B | B | A |  |  |  |  | B | B | B |  | B | B | B |
 | Art der Ausreisedokumente der Begleitpersonen | B | B | A |  |  |  |  | B | B | B |  | B | B | B |
@@ -1101,7 +1109,7 @@ Organisationseinheiten:
 | Angaben zu den in das Gesuch eingeschlossenen minderjährigen Begünstigten | B | B |  | B |  |  |  | B | B |  |  |  |  | B |
 | Art des Gesuchs um Rückkehrhilfe eRetour | B | B | A | B |  |  |  | B | B |  |  |  |  | B |
 | ZEMIS-Code Gesuch um Rückkehrhilfe | B | B | A | B |  |  |  | A | A |  |  |  |  | A |
-| Rückkehrhilfe schon bezogen (ja/nein) | B | ~~A~~B | A | B |  |  |  | A | A |  |  |  |  | A |
+| Rückkehrhilfe schon bezogen (ja/nein) | B | AB | A | B |  |  |  | A | A |  |  |  |  | A |
 | Schutz vorhanden (ja/nein) | B | B | A | B |  |  |  | B | B |  |  |  |  | B |
 | Datum der Reaktivierung des Gesuchs | B | B | A | B |  |  |  | A | A |  |  |  |  | A |
 | 3. Daten zu Gesuchen um individuelle Rückkehrhilfe |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -1186,6 +1194,22 @@ Organisationseinheiten:
 | Datum Beendigung der Rückerstattung | B | B | B | A |  |  |  |  |  |  |  |  |  |  |
 | 9. Referenzdaten |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Referenzdaten | B | B | A | A |  |  |  |  |  |  |  |  |  |  |
+| VI. Ausreise- und Vollzugskosten der Hauptperson und ihrer Familienangehörigen |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 1. Stammdaten zum Ersuchen um Rückerstattung |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Kanton – ersuchende Stelle | B | A | B |  |  |  |  | B | B | B | B |  | B | B |
+| Ansprechperson beim ersuchenden Kanton | B | A | B |  |  |  |  | B | B | B | B |  | B | B |
+| Für das Ersuchen zuständige Ansprechperson beim SEM | B | A | B |  |  |  |  | B | B | B | B |  | B | B |
+| Datum des Ersuchens um Rückerstattung | B | A | B |  |  |  |  | B | B | B | B |  | B | B |
+| Daten der Zahlungsanweisungen der ersuchenden Stelle | B | A | B |  |  |  |  | B | B | B | B |  | B | B |
+| Kategorien der Ausreise- und Vollzugskosten | B | A | B |  |  |  |  | B | B | B | B |  | B | B |
+| Höhe der Pauschalen | B | A | B |  |  |  |  | A | A | A | A |  | A | A |
+| Einzelheiten zu Kosten und Beträgen | B | A | B |  |  |  |  | B | B | B | B |  | B | B |
+| Gesamtbeträge der einzelnen Kostenkategorien | B | A | B |  |  |  |  | B | B | B | B |  | B | B |
+| Bereits rückerstattete Beträge der einzelnen Kostenkategorien | B | A | B |  |  |  |  | B | B | B | B |  | B | B |
+| Kostenabrechnung für durchgeführte Begleitungen, inkl. Namen und Vornamen der Begleitpersonen | B | A | B |  |  |  |  | B | B | B | B |  | B | B |
+| Abrechnung Anzahl Vollzugstage der Administrativhaft | B | A | B |  |  |  |  | B |  | B |  |  |  |  |
+| Bemerkungen zum Ersuchen um Rückerstattung | B | A | B |  |  |  |  | B | B | B | B |  | B | B |
+| Dem Ersuchen beigefügte Belege | B | B | B |  |  |  |  | B | B | B | B |  | B | B |
 
 Anhang 2
 
