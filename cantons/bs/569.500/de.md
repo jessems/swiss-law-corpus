@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "569.500"
 title: "Plakatverordnung"
 lang: "de"
-version: "2020-02-20"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/569.500/versions/6174/show_as_json"
+version: "2025-06-15"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/569.500/versions/6610/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3141"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Plakatverordnung \*
 
-Vom 7. Februar 1933 (Stand 20. Februar 2020)
+Vom 7. Februar 1933 (Stand 15. Juni 2025)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -104,11 +104,11 @@ beschliesst:
 
 <sup>1</sup> Die für die Kontrolle der Plakatinhalte zuständige Behörde nimmt Rücksprache mit anderen Fachstellen. Insbesondere nimmt sie Rücksprache mit
 
-- a) der Stelle «Integration Basel»[^3] bei Plakaten mit möglicherweise rassistischem Inhalt;
-- b) dem Gleichstellungsbüro[^4] bei Plakaten mit möglicherweise Geschlechter diskriminierendem Inhalt;
+- a) \* der Fachstelle für Integration und Rassismus bei Plakaten mit möglicherweise rassistischem Inhalt;
+- b) \* der Fachstelle für Gleichstellung bei Plakaten mit möglicherweise Geschlechter diskriminierendem Inhalt;
 - c) der Abteilung Verkehr der Polizei bei Plakaten mit möglicherweise die öffentliche Sicherheit und Ordnung, insbesondere die Verkehrssicherheit gefährdendem Inhalt;
-- d) dem Bereich Gesundheitsschutz[^5] bei Plakaten mit möglicherweise der Gesetzgebung über Lebensmittel und Gebrauchsgegenstände widersprechendem Inhalt;
-- e) dem Bereich Gesundheitsdienste[^6] bei Plakaten mit möglicherweise der Gesetzgebung über Heilmittel widersprechendem Inhalt.
+- d) dem Bereich Gesundheitsschutz[^3] bei Plakaten mit möglicherweise der Gesetzgebung über Lebensmittel und Gebrauchsgegenstände widersprechendem Inhalt;
+- e) dem Bereich Gesundheitsdienste[^4] bei Plakaten mit möglicherweise der Gesetzgebung über Heilmittel widersprechendem Inhalt.
 
 ###### § 9 \*
 
@@ -152,6 +152,8 @@ KB 11.02.1933
 | 01.02.2011 | 06.02.2011 | § 7 Abs. 1, lit. e) | eingefügt | - |
 | 01.02.2011 | 06.02.2011 | § 7 Abs. 1, lit. f) | geändert | - |
 | 11.02.2020 | 20.02.2020 | § 7 Abs. 1, lit. d) | geändert | KB 15.02.2020 |
+| 10.06.2025 | 15.06.2025 | § 8 Abs. 1, lit. a) | geändert | KB 14.06.2025 |
+| 10.06.2025 | 15.06.2025 | § 8 Abs. 1, lit. b) | geändert | KB 14.06.2025 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -178,13 +180,13 @@ KB 11.02.1933
 | § 7 Abs. 3 | 04.03.2008 | 09.03.2008 | geändert | - |
 | § 7 Abs. 4 | 04.03.2008 | 09.03.2008 | geändert | - |
 | § 7 Abs. 5 | 21.09.2010 | 26.09.2010 | eingefügt | - |
+| § 8 Abs. 1, lit. a) | 10.06.2025 | 15.06.2025 | geändert | KB 14.06.2025 |
+| § 8 Abs. 1, lit. b) | 10.06.2025 | 15.06.2025 | geändert | KB 14.06.2025 |
 | § 9 | 04.03.2008 | 09.03.2008 | totalrevidiert | - |
 | § 10 | 28.01.1997 | 06.02.1997 | Titel geändert | - |
 | § 10 | 04.03.2008 | 09.03.2008 | eingefügt | - |
 
 [^1]: SG 724.100.
 [^2]: Dieses Gesetz ist aufgehoben. Massgebend ist jetzt das Gesetz über die Nutzung des öffentlichen Raumes (NöRG) vom 16. 10. 2013 (SG 724.100.)
-[^3]: Statt «Integration Basel» neu: Fachstelle Integration und Antirassismus (Entscheid des Präsidialdepartements vom März 2023).
-[^4]: § 8 lit. b: Die Bezeichnung lautet ab 1. April 2024 «Fachstelle Gleichstellung» (Entscheid des Präsidialdepartements vom März 2024).
-[^5]: § 8 Abs. 1 lit. d): Umbenennung «Bereich Gesundheitsschutz» in «Kantonales Laboratorium» gemäss RRB vom 22. 12. 2015.
-[^6]: § 8 Abs. 1 lit. e): Umbenennung «Bereich Gesundheitsdienste» in «Medizinische Dienste» gemäss RRB vom 22. 12. 2015.
+[^3]: § 8 Abs. 1 lit. d): Umbenennung «Bereich Gesundheitsschutz» in «Kantonales Laboratorium» gemäss RRB vom 22. 12. 2015.
+[^4]: § 8 Abs. 1 lit. e): Umbenennung «Bereich Gesundheitsdienste» in «Medizinische Dienste» gemäss RRB vom 22. 12. 2015.
