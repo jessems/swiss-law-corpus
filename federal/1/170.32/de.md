@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1958/1413_1483_1489"
 title: "Bundesgesetz vom 14. März 1958 über die Verantwortlichkeit des Bundes sowie seiner Behördemitglieder und Beamten (Verantwortlichkeitsgesetz, VG)"
 short: "VG"
 lang: "de"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/1413_1483_1489/20200101/de/xml/fedlex-data-admin-ch-eli-cc-1958-1413_1483_1489-20200101-de-xml-2.xml"
+version: "2025-06-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/1413_1483_1489/20250615/de/xml/fedlex-data-admin-ch-eli-cc-1958-1413_1483_1489-20250615-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz<br>über die Verantwortlichkeit des Bundes <br>sowie seiner Behörd
 
 (Verantwortlichkeitsgesetz, VG)<sup>[^1]</sup>
 
-vom 14. März 1958 (Stand am 1. Januar 2020)
+vom 14. März 1958 (Stand am 15. Juni 2025)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -132,7 +132,7 @@ Die Rechtmässigkeit formell rechtskräftiger Verfügungen, Entscheide und Urtei
 
 <sup>5</sup> Stimmen beide Kommissionen darin überein, dass die Ermächtigung zu erteilen ist, so können sie in gemeinsamer Sitzung als Kommission der Vereinigten Bundesversammlung dieser die vorläufige Einstellung im Amte beantragen. Die Zusammensetzung dieser Kommission richtet sich nach Artikel 39 Absatz 4 ParlG. Entspricht die Kommission eines Rates dieser Zusammensetzung nicht, so ergänzt oder reduziert das Büro dieses Rates die Mitgliederzahl entsprechend.
 
-###### Art. 14<sup>bis</sup>[^23]
+###### Art. 14<sup>bis</sup> [^23]
 
 <sup>1</sup> Eine Ermächtigung ist insbesondere erforderlich, wenn zur Verfolgung oder Verhinderung einer strafbaren Handlung das Post- oder das Fernmeldegeheimnis nach Artikel 321<sup>ter</sup> des Strafgesetzbuches[^24] gegenüber einer der in Artikel 14 genannten Personen aufgehoben werden soll.[^25] Die Ermächtigung ist stets erforderlich, wenn mit Massnahmen gegen eine dieser Personen ein Dritter überwacht werden soll, mit dem sie auf Grund ihres Amtes in Beziehung steht.
 
@@ -142,7 +142,7 @@ Die Rechtmässigkeit formell rechtskräftiger Verfügungen, Entscheide und Urtei
 
 <sup>4</sup> Die vorstehenden Bestimmungen sind ebenfalls anwendbar, wenn für eine erste Abklärung des Sachverhalts oder zur Beweissicherung andere Massnahmen der Ermittlung oder Strafuntersuchung gegen eine der in Artikel 14 genannten Personen notwendig sind. Sobald die von der Kommission bewilligten Massnahmen durchgeführt sind, ist nach Artikel 14 die Ermächtigung der zuständigen Kommissionen der eidgenössischen Räte zur Strafverfolgung einzuholen, es sei denn, das Verfahren werde eingestellt. Eine Verhaftung ohne diese Ermächtigung ist unzulässig.[^27]
 
-###### Art. 14<sup>ter</sup>[^28]
+###### Art. 14<sup>ter</sup> [^28]
 
 Ist streitig, ob die Ermächtigung erforderlich sei, so entscheiden die Kommissionen, die für die Ermächtigung zuständig sind.
 
@@ -204,20 +204,37 @@ Fügt ein Organ oder ein Angestellter einer mit öffentlichrechtlichen Aufgaben 
 
 <sup>3</sup> Über streitige Ansprüche von Dritten oder des Bundes gegen die Organisation sowie der Organisation gegen fehlbare Organe oder Angestellte erlässt die Organisation eine Verfügung. Das Beschwerdeverfahren richtet sich nach den allgemeinen Bestimmungen über die Bundesrechtspflege.[^38]
 
-# Va. Abschnitt:[^39] Haftung für Schäden im Zusammenhang mit dem Betrieb <br>des Schengener Informationssystems
+# Va. Abschnitt:[^39] Haftung für Schäden im Zusammenhang mit dem Betrieb oder der Nutzung der Schengen/Dublin-Informationssysteme oder deren Komponenten[^40]
 
 ###### Art. 19a
 
-<sup>1</sup> Für den Schaden, den eine Person, die im Dienste des Bundes oder eines Kantons steht, beim Betrieb des Schengener Informationssystems einer Drittperson widerrechtlich zufügt, haftet der Bund.
+<sup>1</sup> Für den Schaden, den eine Person, die im Dienste des Bundes oder eines Kantons steht, beim Betrieb oder bei der Nutzung eines der Schengen/Dublin-Informationssysteme oder einer ihrer Komponenten einer Drittperson widerrechtlich zufügt, haftet der Bund.[^41]
+
+<sup>1bis</sup>
+
+Als Schengen/Dublin-Informationssysteme oder ihre Komponenten gelten:
+
+- a. das Schengener Informationssystem;
+- b. das Einreise- und Ausreisesystem;
+- c. das europäisches Reiseinformations- und Genehmigungssystem;
+- d. das zentrale Visa-Informationssystem;
+- e. der gemeinsame Speicher für Identitätsdaten;
+- f. das Europäische Suchportal;
+- g. der Detektor für Mehrfachidentitäten;
+- h. Eurodac.[^42]
 
 <sup>2</sup> Hat der Bund Ersatz geleistet, so steht ihm der Rückgriff auf den Kanton zu, in dessen Dienst die Person steht, die den Schaden verursacht hat.
 
-###### Art. 19b
+###### Art. 19b[^43]
+
+<sup>1</sup>
 
 Der Bund haftet gegenüber geschädigten Drittpersonen ohne Nachweis einer Widerrechtlichkeit, wenn:
 
-- a. die Behörde eines anderen Staates, der durch eines der Schengen-Assoziierungsabkommen[^40] gebunden ist, beim Betrieb des Schengener Informationssystems Daten unrichtig eingegeben oder unrechtmässig gespeichert hat; und
-- b. auf Grund dieser Ausschreibung eine Person im Dienste des Bundes oder eines Kantons in Ausübung ihrer amtlichen Tätigkeit den Schaden verursacht hat.
+- a. die Behörde eines anderen Staates, der durch eines der Schengen- oder Dublin-Assoziierungsabkommen gebunden ist, beim Betrieb oder bei der Nutzung eines der Schengen/Dublin-Informationssysteme oder einer ihrer Komponenten Daten unrichtig oder unrechtmässig erfasst hat; und
+- b. auf Grund dieser Datenbearbeitung eine Person im Dienste des Bundes oder eines Kantons in Ausübung ihrer amtlichen Tätigkeit den Schaden verursacht hat.
+
+<sup>2</sup> Die Schengen- und die Dublin-Assoziierungsabkommen sind im Anhang aufgeführt.
 
 ###### Art. 19c
 
@@ -227,13 +244,13 @@ Der Bund haftet gegenüber geschädigten Drittpersonen ohne Nachweis einer Wider
 
 ###### Art. 20
 
-<sup>1</sup> Der Anspruch gegen den Bund (Art. 3 ff.) verjährt nach den Bestimmungen des Obligationenrechts[^41] über die unerlaubten Handlungen.[^42]
+<sup>1</sup> Der Anspruch gegen den Bund (Art. 3 ff.) verjährt nach den Bestimmungen des Obligationenrechts[^44] über die unerlaubten Handlungen.[^45]
 
-<sup>2</sup> Begehren auf Schadenersatz oder Genugtuung sind beim Eidgenössischen Finanzdepartement einzureichen. Die schriftliche Geltendmachung beim Eidgenössischen Finanzdepartement unterbricht die Verjährung. [^43]
+<sup>2</sup> Begehren auf Schadenersatz oder Genugtuung sind beim Eidgenössischen Finanzdepartement einzureichen. Die schriftliche Geltendmachung beim Eidgenössischen Finanzdepartement unterbricht die Verjährung. [^46]
 
-<sup>3</sup> Bestreitet in den Fällen nach Artikel 10 Absatz 2 der Bund den Anspruch oder erhält der Geschädigte innert dreier Monate keine Stellungnahme, so hat dieser innert weiterer sechs Monate bei Folge der Verwirkung Klage einzureichen.[^44]
+<sup>3</sup> Bestreitet in den Fällen nach Artikel 10 Absatz 2 der Bund den Anspruch oder erhält der Geschädigte innert dreier Monate keine Stellungnahme, so hat dieser innert weiterer sechs Monate bei Folge der Verwirkung Klage einzureichen.[^47]
 
-###### Art. 21[^45]
+###### Art. 21[^48]
 
 Der Rückgriffsanspruch des Bundes gegen einen Beamten verjährt innert drei Jahren seit der Anerkennung oder der rechtskräftigen Feststellung der Schadenersatzpflicht des Bundes, jedenfalls aber mit Ablauf von zehn Jahren, bei Tötung eines Menschen oder bei Körperverletzung mit Ablauf von zwanzig Jahren, vom Tage an gerechnet, an welchem das schädigende Verhalten erfolgte oder aufhörte.
 
@@ -245,7 +262,7 @@ Der Rückgriffsanspruch des Bundes gegen einen Beamten verjährt innert drei Jah
 
 <sup>3</sup> Die Verjährung ruht, solange wegen des nämlichen Tatbestandes ein Strafverfahren durchgeführt wird oder solange über Rechtsmittel noch nicht entschieden ist, die im Disziplinarverfahren ergriffen wurden.
 
-###### Art. 23[^46]
+###### Art. 23[^49]
 
 <sup>1</sup> Der Schadenersatzanspruch des Bundes gegenüber einem Beamten aus Amtspflichtverletzung (Art. 8 und 19) verjährt innert drei Jahren, nachdem die zur Geltendmachung des Anspruches zuständige Dienststelle oder Behörde vom Schaden und vom ersatzpflichtigen Beamten Kenntnis erhalten hat, jedenfalls aber mit Ablauf von zehn Jahren, vom Tage an gerechnet, an welchem das schädigende Verhalten erfolgte oder aufhörte.
 
@@ -279,11 +296,37 @@ Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes.
 
 Auf den Zeitpunkt des Inkrafttretens dieses Gesetzes werden alle widersprechenden Bestimmungen aufgehoben, so insbesondere:
 
-- a. das Bundesgesetz vom 9. Dezember 1850[^47] über die Verantwortlichkeit der eidgenössischen Behörden und Beamten;
-- b. Artikel 91 des Bundesgesetzes vom 5. April 1910[^48] betreffend das schweizerische Postwesen;
-- c. die Artikel 29, 35 und 36 des Bundesgesetzes vom 30. Juni 1927[^49] über das Dienstverhältnis der Bundesbeamten.
+- a. das Bundesgesetz vom 9. Dezember 1850[^50] über die Verantwortlichkeit der eidgenössischen Behörden und Beamten;
+- b. Artikel 91 des Bundesgesetzes vom 5. April 1910[^51] betreffend das schweizerische Postwesen;
+- c. die Artikel 29, 35 und 36 des Bundesgesetzes vom 30. Juni 1927[^52] über das Dienstverhältnis der Bundesbeamten.
 
-Datum des Inkrafttretens: 1. Januar 1959[^50]
+Datum des Inkrafttretens: 1. Januar 1959[^53]
+
+Anhang
+
+(Art. 19*b* Abs. 2)
+
+# Schengen- und Dublin-Assoziierungsabkommen
+
+## 1. Schengen-Assoziierungsabkommen
+
+Die Schengen-Assoziierungsabkommen umfassen:
+
+- a. Abkommen vom 26. Oktober 2004[^54] zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung dieses Staates bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands;
+- b. Abkommen vom 26. Oktober 2004[^55] in Form eines Briefwechsels zwischen dem Rat der Europäischen Union und der Schweizerischen Eidgenossenschaft über die Ausschüsse, die die Europäische Kommission bei der Ausübung ihrer Durchführungsbefugnisse unterstützen;
+- c. Vereinbarung vom 22. September 2011[^56] zwischen der Europäischen Union sowie der Republik Island, dem Fürstentum Liechtenstein, dem Königreich Norwegen und der Schweizerischen Eidgenossenschaft über die Beteiligung dieser Staaten an der Arbeit der Ausschüsse, die die Europäische Kommission bei der Ausübung ihrer Durchführungsbefugnisse in Bezug auf die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands unterstützen;
+- d. Übereinkommen vom 17. Dezember 2004[^57] zwischen der Schweizerischen Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in Island oder in Norwegen gestellten Asylantrags;
+- e. Abkommen vom 28. April 2005[^58] zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark über die Umsetzung, Anwendung und Entwicklung derjenigen Teile des Schengen-Besitzstands, die auf Bestimmungen des Titels IV des Vertrags zur Gründung der Europäischen Gemeinschaft basieren;
+- f. Protokoll vom 28. Februar 2008[^59] zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zu dem Abkommen zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung der Schweizerischen Eidgenossenschaft bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands.
+
+## 2. Dublin-Assoziierungsabkommen
+
+Die Dublin-Assoziierungsabkommen umfassen:
+
+- a. Abkommen vom 26. Oktober 2004[^60] zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in einem Mitgliedstaat oder in der Schweiz gestellten Asylantrags;
+- b. Übereinkommen vom 17. Dezember 2004[^61] zwischen der Schweizerischen Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in Island oder in Norwegen gestellten Asylantrags;
+- c. Protokoll vom 28. Februar 2008[^62] zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein zu dem Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in einem Mitgliedstaat oder in der Schweiz gestellten Asylantrags;
+- d. Protokoll vom 28. Februar 2008[^63] zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zu dem Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in einem Mitgliedstaat oder in der Schweiz gestellten Asylantrags.
 
 [^1]: Abk. eingefügt durch Anhang Ziff. II 1 des Strafbehördenorganisationsgesetzes vom 19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3267; BBl 2008 8125).
 [^2]: SR 101
@@ -324,14 +367,27 @@ Datum des Inkrafttretens: 1. Januar 1959[^50]
 [^37]: Fassung gemäss Ziff. II 1 des BG über die Bahnreform 2 vom 20. März 2009, in Kraft seit 1. Jan. 2010 (AS 2009 5597; BBl 2005 2415, 2007 2681).
 [^38]: Eingefügt durch Anhang Ziff. 1 des BG vom 4. Okt. 1991 (AS 1992 288; BBl 1991 II 465). Fassung gemäss Anhang Ziff. 8 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
 [^39]: Eingefügt durch Art. 3 Ziff. 3 des BB vom 17. Dez. 2004 über die Genehmigung und die Umsetzung der bilateralen Abkommen zwischen der Schweiz und der EU über die Assoziierung an Schengen und Dublin, in Kraft seit 12. Dez. 2008 (AS 2008 447 5405 Art. 1 Bst. b; BBl 2004 5965).
-[^40]: Abk. vom 26. Okt. 2004 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung dieses Staates bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands (SR 0.362.31); Abk. vom 28. April 2005 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark über die Begründung von Rechten und Pflichten zwischen diesen beiden Staaten hinsichtlich der Schengener Zusammenarbeit (SR 0.362.33); Übereink. vom 17. Dez. 2004 zwischen der Schweizerischen Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in Island oder in Norwegen gestellten Asylantrags (SR 0.362.32).
-[^41]: SR 220
-[^42]: Fassung gemäss Anhang Ziff. 2 des BG vom 15. Juni 2018 (Revision des Verjährungsrechts), in Kraft seit 1. Jan. 2020 (AS 2018 5343; BBl 2014 235).
-[^43]: Fassung gemäss Anhang Ziff. 2 des BG vom 15. Juni 2018 (Revision des Verjährungsrechts), in Kraft seit 1. Jan. 2020 (AS 2018 5343; BBl 2014 235).
-[^44]: Fassung gemäss Anhang Ziff. 1 des BG vom 4. Okt. 1991, in Kraft seit 1. Jan. 1994 (AS 1992 288 337 Art. 2 Abs. 1; BBl 1991 II 465).
+[^40]: Fassung gemäss Anhang 1 Ziff. 3 des BB vom 19. März 2021 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Verordnungen (EU) 2019/817 und (EU) 2019/818 zur Errichtung eines Rahmens für die Interoperabilität zwischen EU‑Informationssystemen, in Kraft seit 15. Juni 2025 (AS 2025 347; BBl 2020 7983).
+[^41]: Fassung gemäss Anhang 1 Ziff. 3 des BB vom 19. März 2021 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Verordnungen (EU) 2019/817 und (EU) 2019/818 zur Errichtung eines Rahmens für die Interoperabilität zwischen EU‑Informationssystemen, in Kraft seit 15. Juni 2025 (AS 2025 347; BBl 2020 7983).
+[^42]: Eingefügt durch Anhang 1 Ziff. 3 des BB vom 19. März 2021 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Verordnungen (EU) 2019/817 und (EU) 2019/818 zur Errichtung eines Rahmens für die Interoperabilität zwischen EU‑Informationssystemen, in Kraft seit 15. Juni 2025 (AS 2025 347; BBl 2020 7983).
+[^43]: Fassung gemäss Anhang 1 Ziff. 3 des BB vom 19. März 2021 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Verordnungen (EU) 2019/817 und (EU) 2019/818 zur Errichtung eines Rahmens für die Interoperabilität zwischen EU‑Informationssystemen, in Kraft seit 15. Juni 2025 (AS 2025 347; BBl 2020 7983).
+[^44]: SR 220
 [^45]: Fassung gemäss Anhang Ziff. 2 des BG vom 15. Juni 2018 (Revision des Verjährungsrechts), in Kraft seit 1. Jan. 2020 (AS 2018 5343; BBl 2014 235).
 [^46]: Fassung gemäss Anhang Ziff. 2 des BG vom 15. Juni 2018 (Revision des Verjährungsrechts), in Kraft seit 1. Jan. 2020 (AS 2018 5343; BBl 2014 235).
-[^47]: [BS 1 462]
-[^48]: [BS 7 745; 8 281 Art. 128 Ziff. 3; AS 1997 2452 Art. 69 Ziff. 1. AS 1961 17 Art. 19 Bst. b]
-[^49]: [BS 1 489; AS 1958 1413 Art. 27 Bst. c; 1997 2465 Anhang Ziff. 4; 2000 411 Ziff. II, 1853; 2001 894 Art. 39 Abs. 1, 2197 Art. 2, 3292 Art. 2. AS 2008 3437 Ziff. I 1]
-[^50]: BRB vom 18. Juli 1958
+[^47]: Fassung gemäss Anhang Ziff. 1 des BG vom 4. Okt. 1991, in Kraft seit 1. Jan. 1994 (AS 1992 288 337 Art. 2 Abs. 1; BBl 1991 II 465).
+[^48]: Fassung gemäss Anhang Ziff. 2 des BG vom 15. Juni 2018 (Revision des Verjährungsrechts), in Kraft seit 1. Jan. 2020 (AS 2018 5343; BBl 2014 235).
+[^49]: Fassung gemäss Anhang Ziff. 2 des BG vom 15. Juni 2018 (Revision des Verjährungsrechts), in Kraft seit 1. Jan. 2020 (AS 2018 5343; BBl 2014 235).
+[^50]: [BS 1 462]
+[^51]: [BS 7 745; 8 281 Art. 128 Ziff. 3; AS 1997 2452 Art. 69 Ziff. 1. AS 1961 17 Art. 19 Bst. b]
+[^52]: [BS 1 489; AS 1958 1413 Art. 27 Bst. c; 1997 2465 Anhang Ziff. 4; 2000 411 Ziff. II, 1853; 2001 894 Art. 39 Abs. 1, 2197 Art. 2, 3292 Art. 2. AS 2008 3437 Ziff. I 1]
+[^53]: BRB vom 18. Juli 1958
+[^54]: SR 0.362.31
+[^55]: SR 0.362.1
+[^56]: SR 0.362.11
+[^57]: SR 0.362.32
+[^58]: SR 0.362.33
+[^59]: SR 0.362.311
+[^60]: SR 0.142.392.68
+[^61]: SR 0.362.32
+[^62]: SR 0.142.393.141
+[^63]: SR 0.142.395.141
