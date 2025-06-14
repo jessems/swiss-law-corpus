@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "162.100"
 title: "Personalgesetz"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/162.100/versions/5726/show_as_json"
+version: "2025-06-15"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/162.100/versions/6600/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3603"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Personalgesetz
 
-Vom 17. November 1999 (Stand 1. Januar 2021)
+Vom 17. November 1999 (Stand 15. Juni 2025)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -141,7 +141,7 @@ beschliesst:
 
 <sup>3</sup> Die Entscheide über Beschwerden gemäss den Abs. 1 und 2 können von der Beschwerdeführerin und vom Beschwerdeführer sowie von der Person, gegen die sich die Beschwerde richtet, jeweils bei der nächsthöheren Behörde mit Rekurs angefochten werden. \*
 
-<sup>4</sup> Für Beschwerden, die Diskriminierungsstreitigkeiten im Sinne des Bundesgesetzes über die Gleichstellung von Frau und Mann betreffen, sind die Bestimmungen des kantonalen Einführungsgesetzes zum Bundesgesetz über die Gleichstellung von Frau und Mann anwendbar.
+<sup>4</sup> Für Streitigkeiten im Arbeitsverhältnis, die das Geschlecht oder die sexuelle Orientierung betreffen, sind die Bestimmungen des Kantonalen Gleichstellungsgesetzes zu Geschlecht und sexueller Orientierung (Kantonales Gleichstellungsgesetz, KGlG) vom 10. Januar 2024[^1] anwendbar. Es wird ein Schlichtungsverfahren durchgeführt. \*
 
 ###### § 16a \* Verjährung
 
@@ -287,7 +287,7 @@ beschliesst:
 
 ###### § 34 Beendigung des Arbeitsverhältnisses infolge Invalidität oder länger dauernder Arbeitsverhinderung \*
 
-<sup>1</sup> Mit Beginn von Rentenzahlungen der Eidg. IV, spätestens jedoch nach 16-monatiger ganzer oder teilweiser Arbeitsverhinderung wegen Krankheit oder Unfall endet das Arbeitsverhältnis im entsprechenden Umfang ohne Kündigung[^1]. \*
+<sup>1</sup> Mit Beginn von Rentenzahlungen der Eidg. IV, spätestens jedoch nach 16-monatiger ganzer oder teilweiser Arbeitsverhinderung wegen Krankheit oder Unfall endet das Arbeitsverhältnis im entsprechenden Umfang ohne Kündigung[^2]. \*
 
 <sup>2</sup> Bei der Zusprechung einer Teilinvalidenrente ist das Arbeitsverhältnis den neuen Umständen anzupassen. Ist dies nicht möglich, so ist eine Umschulung im Sinne des IV-Gesetzes anzustreben. Wird eine zumutbare Umschulung abgelehnt, so kann das Arbeitsverhältnis auch gänzlich aufgehoben werden.
 
@@ -382,7 +382,7 @@ beschliesst:
 
 ###### § 44 Aufhebung und Änderung bisherigen Rechts
 
-<sup>1</sup> [^2]
+<sup>1</sup> [^3]
 
 - a) Das Gesetz betreffend die Dienstverhältnisse der Beamten und Angestellten des Kantons Basel-Stadt sowie betreffend die Haftbarkeit von Behörden und Staat (Beamtengesetz) vom 25. April 1968 wird aufgehoben.
 
@@ -402,7 +402,7 @@ beschliesst:
 
 <sup>1</sup> Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum.
 
-<sup>2</sup> Der Regierungsrat bestimmt nach Eintritt der Rechtskraft den Zeitpunkt der Wirksamkeit.[^3]
+<sup>2</sup> Der Regierungsrat bestimmt nach Eintritt der Rechtskraft den Zeitpunkt der Wirksamkeit.[^4]
 
 KB 20.11.1999
 
@@ -436,6 +436,7 @@ KB 20.11.1999
 | 19.10.2016 | 01.01.2017 | § 16a | eingefügt | KB 22.10.2016 |
 | 18.09.2019 | 01.01.2021 | § 5 Abs. 2, lit. e) | geändert | KB 19.10.2019 |
 | 18.09.2019 | 01.01.2021 | § 5 Abs. 2, lit. g) | geändert | KB 19.10.2019 |
+| 10.01.2024 | 15.06.2025 | § 16 Abs. 4 | geändert | KB 13.01.2024 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -452,6 +453,7 @@ KB 20.11.1999
 | § 16 Abs. 1 | 03.06.2015 | 01.07.2016 | geändert | KB 06.06.2015 |
 | § 16 Abs. 3 | 14.10.2009 | 29.11.2009 | geändert | - |
 | § 16 Abs. 3 | 10.04.2013 | 01.10.2013 | geändert | KB 13.04.2013 |
+| § 16 Abs. 4 | 10.01.2024 | 15.06.2025 | geändert | KB 13.01.2024 |
 | § 16a | 19.10.2016 | 01.01.2017 | eingefügt | KB 22.10.2016 |
 | § 19 Abs. 1 | 09.06.2010 | 01.01.2012 | geändert | - |
 | § 19 Abs. 3 | 09.06.2010 | 01.01.2012 | aufgehoben | - |
@@ -468,6 +470,7 @@ KB 20.11.1999
 | § 42 | 14.10.2009 | 29.11.2009 | aufgehoben | - |
 | § 43 Abs. 1 | 14.10.2009 | 29.11.2009 | geändert | - |
 
-[^1]: § 34 Abs. 1: Mit Urteil vom 7. August 2017 hat das Bundesgericht festgestellt, dass die automatische Beendigung des Arbeitsverhältnisses ohne Kündigung ausschliesslich dann eintritt, wenn ein Anspruch auf Rentenzahlungen der Invalidenversicherung besteht. Damit entfällt die automatische Beendigung des Arbeitsverhältnisses nach blossem Ablauf von 16 Monaten (Urteil 8C_46/2017).
-[^2]: § 44 lit. b–p enthält hier nicht abgedruckte, sondern an Ort und Stelle berücksichtigte Änderungen und Ergänzungen anderer Erlasse.
-[^3]: Wirksam seit 1. 7. 2000.
+[^1]: SG 140.100
+[^2]: § 34 Abs. 1: Mit Urteil vom 7. August 2017 hat das Bundesgericht festgestellt, dass die automatische Beendigung des Arbeitsverhältnisses ohne Kündigung ausschliesslich dann eintritt, wenn ein Anspruch auf Rentenzahlungen der Invalidenversicherung besteht. Damit entfällt die automatische Beendigung des Arbeitsverhältnisses nach blossem Ablauf von 16 Monaten (Urteil 8C_46/2017).
+[^3]: § 44 lit. b–p enthält hier nicht abgedruckte, sondern an Ort und Stelle berücksichtigte Änderungen und Ergänzungen anderer Erlasse.
+[^4]: Wirksam seit 1. 7. 2000.
