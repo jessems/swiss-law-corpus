@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1958/1413_1483_1489"
 title: "Legge federale del 14 marzo 1958 su la responsabilità della Confederazione, dei membri delle autorità federali e dei funzionari federali (Legge sulla responsabilità, LResp)"
 short: "LResp"
 lang: "it"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/1413_1483_1489/20200101/it/xml/fedlex-data-admin-ch-eli-cc-1958-1413_1483_1489-20200101-it-xml-2.xml"
+version: "2025-06-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/1413_1483_1489/20250615/it/xml/fedlex-data-admin-ch-eli-cc-1958-1413_1483_1489-20250615-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale <br>su la responsabilità della Confederazione, dei membri <br>de
 
 (Legge sulla responsabilità, LResp[^1])
 
-del 14 marzo 1958 (Stato 1° gennaio 2020)
+del 14 marzo 1958 (Stato 15 giugno 2025)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -204,20 +204,37 @@ Se un organo o un impiegato di una organizzazione incaricata di compiti di dirit
 
 <sup>3</sup> L’organizzazione emana una decisione formale sulle pretese litigiose avanzate da terzi o dalla Confederazione contro di essa, come anche sulle proprie pretese contro gli organi o gli impiegati colpevoli. La procedura di ricorso è retta dalle disposizioni generali sull’amministrazione della giustizia federale.[^40]
 
-# Capo Va.[^41] Responsabilità per danni derivanti dall’utilizzazione del Sistema d’informazione Schengen
+# Capo Va.[^41] Responsabilità per danni derivanti dall’esercizio o dall’uso dei sistemi d’informazione Schengen/Dublino o delle loro componenti[^42]
 
 ###### Art. 19a
 
-<sup>1</sup> La Confederazione risponde del danno causato illecitamente a terzi da una persona al servizio della Confederazione o di un Cantone in seguito all’utilizzazione del Sistema d’informazione Schengen.
+<sup>1</sup> La Confederazione risponde del danno causato illecitamente a terzi da una persona al servizio della Confederazione o di un Cantone in seguito all’esercizio o all’uso di uno dei sistemi d’informazione Schengen/Dublino o di una delle sue componenti.[^43]
+
+<sup>1bis</sup>
+
+Per sistema d’informazione Schengen/Dublino e sue componenti si intendono:
+
+- a. il sistema d’informazione Schengen;
+- b. il sistema di ingressi e uscite;
+- c. il sistema europeo di informazione e autorizzazione ai viaggi;
+- d. il sistema centrale d’informazione visti;
+- e. l’archivio comune di dati di identità;
+- f. il portale di ricerca europeo;
+- g. il rilevatore di identità multiple;
+- h. l’Eurodac.[^44]
 
 <sup>2</sup> La Confederazione, ove abbia risarcito il danno, ha diritto di regresso contro il Cantone al cui servizio si trova la persona che ha causato il danno.
 
-###### Art. 19b
+###### Art. 19b[^45]
+
+<sup>1</sup>
 
 La Confederazione risponde del danno causato a terzi senza che sia necessario provare l’illiceità, se:
 
-- a. l’autorità di un altro Stato vincolato da un accordo di associazione alla normativa di Schengen[^42], nell’utilizzare il Sistema d’informazione Schengen, ha inserito dati errati o memorizzato dati indebitamente; e
-- b. sulla base di tale segnalazione, una persona al servizio della Confederazione o di un Cantone ha causato il danno nell’esercizio delle sue funzioni.
+- a. l’autorità di un altro Stato vincolato da un accordo di associazione alla normativa di Schengen o Dublino, nell’esercizio o nell’uso di uno dei sistemi d’informazione Schengen/Dublino o di una delle sue componenti, ha registrato dati in modo errato o indebito; e
+- b. sulla base di tale trattamento dei dati, una persona al servizio della Confederazione o di un Cantone ha causato il danno nell’esercizio delle sue funzioni.
+
+<sup>2</sup> Gli Accordi di associazione alla normativa di Schengen e Dublino sono elencati nell’allegato.
 
 ###### Art. 19c
 
@@ -227,13 +244,13 @@ L’autorità federale competente pronuncia con decisione formale sulle pretese 
 
 ###### Art. 20
 
-<sup>1</sup> Le pretese nei confronti della Confederazione (art. 3 segg.) si prescrivono secondo le disposizioni del Codice delle obbligazioni[^43] sugli atti illeciti.[^44]
+<sup>1</sup> Le pretese nei confronti della Confederazione (art. 3 segg.) si prescrivono secondo le disposizioni del Codice delle obbligazioni[^46] sugli atti illeciti.[^47]
 
-<sup>2</sup> Le domande di risarcimento del danno o di indennità a titolo di riparazione morale devono essere presentate al Dipartimento federale delle finanze. La presentazione di una domanda scritta al Dipartimento federale delle finanze interrompe la prescrizione.[^45]
+<sup>2</sup> Le domande di risarcimento del danno o di indennità a titolo di riparazione morale devono essere presentate al Dipartimento federale delle finanze. La presentazione di una domanda scritta al Dipartimento federale delle finanze interrompe la prescrizione.[^48]
 
-<sup>3</sup> Se, nei casi di cui all’articolo 10 capoverso 2, la Confederazione contesta la pretesa oppure non si pronuncia su di essa nel termine di tre mesi, la persona lesa deve proporre un’azione entro un nuovo termine di sei mesi, a pena di perenzione.[^46]
+<sup>3</sup> Se, nei casi di cui all’articolo 10 capoverso 2, la Confederazione contesta la pretesa oppure non si pronuncia su di essa nel termine di tre mesi, la persona lesa deve proporre un’azione entro un nuovo termine di sei mesi, a pena di perenzione.[^49]
 
-###### Art. 21[^47]
+###### Art. 21[^50]
 
 Il diritto di regresso della Confederazione contro un funzionario si prescrive in tre anni dal riconoscimento o dall’accertamento con forza di giudicato della responsabilità della Confederazione, ma comunque nel termine di dieci anni o, in caso di morte di una persona o di lesione corporale, nel termine di 20 anni dal giorno in cui il fatto dannoso è stato commesso o è cessato.
 
@@ -245,7 +262,7 @@ Il diritto di regresso della Confederazione contro un funzionario si prescrive i
 
 <sup>3</sup> La prescrizione è sospesa finché duri il provvedimento penale promosso per il medesimo fatto oppure non si sia pronunciato su rimedi di diritto esercitati in un procedimento disciplinare.
 
-###### Art. 23[^48]
+###### Art. 23[^51]
 
 <sup>1</sup> Il diritto della Confederazione al risarcimento del danno cagionato da un funzionario per la violazione di doveri di servizio (art. 8 e 19) si prescrive in tre anni dal giorno in cui il servizio o l’autorità competente ha avuto conoscenza del danno e del funzionario responsabile, ma comunque nel termine di dieci anni dal giorno in cui il fatto dannoso è stato commesso o è cessato.
 
@@ -279,61 +296,100 @@ Il Consiglio federale stabilisce la data in cui la presente legge entra in vigor
 
 A contare dall’entrata in vigore della presente legge, sono abrogate tutte le disposizioni a essa contrarie, in particolare:
 
-- a. la legge federale del 9 dicembre 1850[^49] sulla responsabilità delle autorità e dei funzionari federali;
-- b. l’articolo 91 della legge federale del 5 aprile 1910[^50] sulle poste svizzere;
-- c. gli articoli 29, 35 e 36 della legge federale del 30 giugno 1927[^51] sull’ordinamento dei funzionari federali.
+- a. la legge federale del 9 dicembre 1850[^52] sulla responsabilità delle autorità e dei funzionari federali;
+- b. l’articolo 91 della legge federale del 5 aprile 1910[^53] sulle poste svizzere;
+- c. gli articoli 29, 35 e 36 della legge federale del 30 giugno 1927[^54] sull’ordinamento dei funzionari federali.
 
-Data dell’entrata in vigore: 1° gennaio 1959[^52]
+Data dell’entrata in vigore: 1° gennaio 1959[^55]
 
-[^1]: Abbreviazione introdotta dal n. II 1 dell’all. alla L del 19 mar. 2010 sull’organizzazione delle autorità penali, in vigore dal 1° gen. 2011 (RU 2010 3267;FF 2008 7093).
+Allegato
+
+(art. 19*b* cpv. 2)
+
+# Accordi di associazione alla normativa di Schengen e di Dublino
+
+## 1. Accordi di associazione alla normativa di Schengen
+
+Gli Accordi di associazione alla normativa di Schengen comprendono:
+
+- a. l’Accordo del 26 ottobre 2004[^56] tra la Confederazione Svizzera, l’Unione europea e la Comunità europea, riguardante l’associazione della Svizzera all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen (AAS);
+- b. l’Accordo del 26 ottobre 2004[^57] sotto forma di scambio di lettere tra il Consiglio dell’Unione europea e la Confederazione Svizzera concernente i comitati che assistono la Commissione europea nell’esercizio dei suoi poteri esecutivi;
+- c. la Convenzione del 22 settembre 2011[^58] tra l’Unione europea e la Repubblica d’Islanda, il Principato del Liechtenstein, il Regno di Norvegia e la Confederazione Svizzera sulla partecipazione di tali Stati ai lavori dei comitati che assistono la Commissione europea nell’esercizio dei suoi poteri esecutivi per quanto riguarda l’attuazione, l’applicazione e lo sviluppo dell’acquis di Schengen;
+- d. l’Accordo del 17 dicembre 2004[^59] tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per determinare lo Stato competente per l’esame di una domanda di asilo presentata in Svizzera, in Islanda o in Norvegia;
+- e. l’Accordo del 28 aprile 2005[^60] tra la Confederazione Svizzera e il Regno di Danimarca sull’attuazione, l’applicazione e lo sviluppo delle parti dell’acquis di Schengen basate sulle disposizioni del titolo IV del Trattato che istituisce la Comunità europea;
+- f. il Protocollo del 28 febbraio 2008[^61] tra la Confederazione Svizzera, l’Unione europea, la Comunità europea e il Principato del Liechtenstein sull’adesione del Principato del Liechtenstein all’accordo tra la Confederazione Svizzera, l’Unione europea e la Comunità europea, riguardante l’associazione della Confederazione Svizzera all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen.
+
+## 2. Accordi di associazione alla normativa di Dublino
+
+Gli Accordi di associazione alla normativa di Dublino comprendono:
+
+- a. l’Accordo del 26 ottobre 2004[^62] tra la Confederazione Svizzera e la Comunità europea relativo ai criteri e ai meccanismi che permettono di determinare lo Stato competente per l’esame di una domanda di asilo introdotta in uno degli Stati membri o in Svizzera (AAD);
+- b. l’Accordo del 17 dicembre 2004[^63] tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per determinare lo Stato competente per l’esame di una domanda di asilo presentata in Svizzera, in Islanda o in Norvegia;
+- c. il Protocollo del 28 febbraio 2008[^64] tra la Confederazione Svizzera, la Comunità europea e il Principato del Liechtenstein dell’accordo tra la Confederazione Svizzera e la Comunità europea relativo ai criteri e ai meccanismi che permettono di determinare lo Stato competente per l’esame di una domanda di asilo introdotta in uno degli stati membri o in Svizzera;
+- d. il Protocollo del 28 febbraio 2008[^65] tra la Confederazione Svizzera, la Comunità europea e il Principato del Liechtenstein sull’adesione del Principato del Liechtenstein all’accordo tra la Confederazione Svizzera e la Comunità europea relativo ai criteri e ai meccanismi che permettono di determinare lo stato competente per l’esame di una domanda di asilo introdotta in uno degli stati membri o in Svizzera.
+
+[^1]: Abbreviazione introdotta dalla cifra II n. 1 dell’all. alla L del 19 mar. 2010 sull’organizzazione delle autorità penali, in vigore dal 1° gen. 2011 (RU 2010 3267;FF 2008 7093).
 [^2]: RS 101
-[^3]: Nuovo testo giusta il n. 1 dell’all. alla LF 17 giu. 2011 (Richieste di soppressione dell’immunità), in vigore dal 5 dic. 2011 (RU 2011 4627; FF 2010 6497 6537).
+[^3]: Nuovo testo giusta la cifra 1 dell’all. alla LF 17 giu. 2011 (Richieste di soppressione dell’immunità), in vigore dal 5 dic. 2011 (RU 2011 4627; FF 2010 6497 6537).
 [^4]: FF 1956 I 1420
 [^5]: Nuovo testo giusta in n. 2 dell’all. alla LF del 4 ott. 2002 sul Tribunale penale federale, in vigore dal 1° ago. 2003 (RU 2003 2133; FF FF 2001 3764).
-[^6]: Abrogata dal n. II 2 dell’all. alla L del 13 dic. 2002 sul Parlamento, con effetto dal 1° dic. 2003 (RU 2003 3543; FF 2001 3097 4867).
+[^6]: Abrogata dalla cifra II n. 2 dell’all. alla L del 13 dic. 2002 sul Parlamento, con effetto dal 1° dic. 2003 (RU 2003 3543; FF 2001 3097 4867).
 [^7]: Nuovo testo giusta il n. 8 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
-[^8]: Introdotta dal n. II 1 dell’all. alla L del 19 mar. 2010 sull’organizzazione delle autorità penali, in vigore dal 1° gen. 2011 (RU 2010 3267;FF 2008 7093).
-[^9]: Nuovo testo giusta il n. II 2 dell’all. alla L del 13 dic. 2002 sul Parlamento, in vigore dal 1° dic. 2003 (RU 2003 3543; FF 2001 3097 4867).
-[^10]: [CS 1 148; RU 1962 831 art. 60 cpv. 2, 1977 2249 I 121, 1987 226, 2000 273 all. n. 1 414, 2003 2133 all. n. 3. RU 2003 3543 all. n. I 1]
+[^8]: Introdotta dalla cifra II n. 1 dell’all. alla L del 19 mar. 2010 sull’organizzazione delle autorità penali, in vigore dal 1° gen. 2011 (RU 2010 3267;FF 2008 7093).
+[^9]: Nuovo testo giusta la cifra II n. 2 dell’all. alla L del 13 dic. 2002 sul Parlamento, in vigore dal 1° dic. 2003 (RU 2003 3543; FF 2001 3097 4867).
+[^10]: [CS 1 148; RU 1962 831 art. 60 cpv. 2, 1977 2249 I 121, 1987 226, 2000 273 all. n. 1 414, 2003 2133 all. n. 3. RU 2003 3543 all. cifra I n. 1]
 [^11]: Nuovo testo giusta il n. 1 dell’all. dell’O del 3 feb. 1993 sulle autorità le cui decisioni possono essere deferite al Tribunale federale e al Tribunale federale delle assicurazioni, in vigore dal 1° gen. 1994 (RU 1993 901).
 [^12]: Nuovo testo giusta il n. 1 dell’all. dell’O del 3 feb. 1993 sulle autorità le cui decisioni possono essere deferite al Tribunale federale e al Tribunale federale delle assicurazioni, in vigore dal 1° gen. 1994 (RU 1993 901).
 [^13]: Nuovo testo giusta il n. 1 dell’all. dell’O del 3 feb. 1993 sulle autorità le cui decisioni possono essere deferite al Tribunale federale e al Tribunale federale delle assicurazioni, in vigore dal 1° gen. 1994 (RU 1993 901).
-[^14]: Nuovo testo giusta il n. II 2 della LF del 16 dic. 1983, in vigore dal 1° lug. 1985 (RU 1984 778; FF 1982 II 628).
+[^14]: Nuovo testo giusta la cifra II n. 2 della LF del 16 dic. 1983, in vigore dal 1° lug. 1985 (RU 1984 778; FF 1982 II 628).
 [^15]: RS 220
 [^16]: Nuovo testo giusta il n. 1 dell’all. alla LF del 4 ott. 1991, in vigore dal 1° gen. 1994 (RU 1992 288 337 art. 2 cpv. 1; FF 1991 II 413).
 [^17]: Nuovo testo del per. giusta il n. 8 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
 [^18]: RS 173.110
-[^19]: Nuovo testo giusta il n. II 1 dell’all. alla L del 19 mar. 2010 sull’organizzazione delle autorità penali, in vigore dal 1° gen. 2011 (RU 2010 3267;FF 2008 7093).
+[^19]: Nuovo testo giusta la cifra II n. 1 dell’all. alla L del 19 mar. 2010 sull’organizzazione delle autorità penali, in vigore dal 1° gen. 2011 (RU 2010 3267;FF 2008 7093).
 [^20]: RS 321.0
-[^21]: [CS 3 433; RU 1951 435 n. II, 1968 228 n. III. RU 1979 1059 art. 219]. Ora: Procedura penale militare del 23 mar. 1979 (RS 322.1).
+[^21]: [CS 3 433; RU 1951 435 cifra II, 1968 228 cifra III. RU 1979 1059 art. 219]. Ora: Procedura penale militare del 23 mar. 1979 (RS 322.1).
 [^22]: Nuovo testo giusta il n. 1 dell’all. alla LF 17 giu. 2011 (Richieste di soppressione dell’immunità), in vigore dal 5 dic. 2011 (RU 2011 4627; FF 2010 6497 6537).
 [^23]: RS 171.10
-[^24]: Introdotto dal n. I della LF del 6 ott. 1972 che modifica disposizioni concernenti il segreto postale, telefonico e telegrafico, come anche l’immunità, in vigore dal 1° lug. 1973 (RU 1973 925; FF 1971 II 53 238).
+[^24]: Introdotto dalla cifra I della LF del 6 ott. 1972 che modifica disposizioni concernenti il segreto postale, telefonico e telegrafico, come anche l’immunità, in vigore dal 1° lug. 1973 (RU 1973 925; FF 1971 II 53 238).
 [^25]: RS 311.0
 [^26]: Nuovo testo giusta il n. 2 dell’all. della LF del 30 apr. 1997 sulle poste, in vigore dal 1° gen. 1998 (RU 1997 2452; FF 1996 III 1141).
 [^27]: Nuovo testo giusta il n. 1 dell’all. alla LF 17 giu. 2011 (Richieste di soppressione dell’immunità), in vigore dal 5 dic. 2011 (RU 2011 4627; FF 2010 6497 6537).
 [^28]: Nuovo testo del per. 2 e 3 giusta il n. 1 dell’all. alla LF 17 giu. 2011 (Richieste di soppressione dell’immunità), in vigore dal 5 dic. 2011 (RU 2011 4627; FF 2010 6497 6537).
-[^29]: Introdotto dal n. I della LF del 6 ott. 1972 che modifica disposizioni concernenti il segreto postale, telefonico e telegrafico, come anche l’immunità (RU 1973 925; FF 1971 II 53 238). Nuovo testo giusta il n. 1 dell’all. alla LF 17 giu. 2011 (Richieste di soppressione dell’immunità), in vigore dal 5 dic. 2011 (RU 2011 4627; FF 2010 6497 6537).
-[^30]: Introdotta dal n. II 1 dell’all. alla L del 19 mar. 2010 sull’organizzazione delle autorità penali, in vigore dal 1° gen. 2011 (RU 2010 3267;FF 2008 7093).
-[^31]: Introdotta dal n. II 1 dell’all. alla L del 19 mar. 2010 sull’organizzazione delle autorità penali, in vigore dal 1° gen. 2011 (RU 2010 3267;FF 2008 7093).
+[^29]: Introdotto dalla cifra I della LF del 6 ott. 1972 che modifica disposizioni concernenti il segreto postale, telefonico e telegrafico, come anche l’immunità (RU 1973 925; FF 1971 II 53 238). Nuovo testo giusta il n. 1 dell’all. alla LF 17 giu. 2011 (Richieste di soppressione dell’immunità), in vigore dal 5 dic. 2011 (RU 2011 4627; FF 2010 6497 6537).
+[^30]: Introdotta dalla cifra II n. 1 dell’all. alla L del 19 mar. 2010 sull’organizzazione delle autorità penali, in vigore dal 1° gen. 2011 (RU 2010 3267;FF 2008 7093).
+[^31]: Introdotta dalla cifra II n. 1 dell’all. alla L del 19 mar. 2010 sull’organizzazione delle autorità penali, in vigore dal 1° gen. 2011 (RU 2010 3267;FF 2008 7093).
 [^32]: Nuovo testo giusta il n. 8 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
 [^33]: Nuova espr. giusta l’appendice n. 1 della LF del 19 dic. 1986, in vigore dal 10 lug. 1987 (RU 1987 932; FF 1986 II 189). Di detta mod. è tenuto conto in tutto il presente testo.
 [^34]: Nuovo testo giusta il n. 8 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
-[^35]: Introdotto dal n. 2 dell’all. della LF dell’8 ott. 1999 (RU 2000 273; FF 1999 4178 4961). Nuovo testo giusta il n. II 1 dell’all. alla L del 19 mar. 2010 sull’organizzazione delle autorità penali, in vigore dal 1° gen. 2011 (RU 2010 3267;FF 2008 7093).
-[^36]: Abrogato dal n. II 2 dell’all. 1 del Codice di diritto processuale penale svizzero del 5 ott. 2007, con effetto dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
+[^35]: Introdotto dal n. 2 dell’all. della LF dell’8 ott. 1999 (RU 2000 273; FF 1999 4178 4961). Nuovo testo giusta la cifra II n. 1 dell’all. alla L del 19 mar. 2010 sull’organizzazione delle autorità penali, in vigore dal 1° gen. 2011 (RU 2010 3267;FF 2008 7093).
+[^36]: Abrogato dalla cifra II n. 2 dell’all. 1 del Codice di diritto processuale penale svizzero del 5 ott. 2007, con effetto dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
 [^37]: Vedi ora l’art. 7.
 [^38]: RS 311.0
-[^39]: Nuovo testo giusta il n. II 1 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
+[^39]: Nuovo testo giusta la cifra II n. 1 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
 [^40]: Introdotto dal n. 1 dell’all. alla LF del 4 ott. 1991 (RU 1992 288; FF 1991 II 413). Nuovo testo giusta il n. 8 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale n vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
 [^41]: Introdotto dall’art. 3 n. 3 del DF del 17 dic. 2004 che approva e traspone nel diritto svizzero gli Acc. bilaterali con l’UE per l’associazione della Svizzera alla normativa di Schengen e Dublino, in vigore dal 12 dic. 2008 (RU 2008 447 5405 art. 1 lett. b; FF 2004 5273).
-[^42]: Acc. del 26 ott. 2004 tra la Confederazione Svizzera, l’Unione europea e la Comunità europea riguardante l’associazione della Svizzera all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen (RS 0.362.31); Acc. del 20 apr. 2005 tra la Confederazione Svizzera e il Regno di Danimarca riguardante la costituzione di diritti e di doveri tra i due Stati in vista della cooperazione Schengen (RS 0.362.33); Acc. del 17 dic. 2004 tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per determinare lo Stato competente per l’esame di una domanda di asilo presentata in Svizzera, in Islanda o in Norvegia (RS 0.362.32).
-[^43]: RS 220
-[^44]: Nuovo testo giusta il n. 2 dell’all. alla LF del 15 giu. 2018 (Revisione della disciplina della prescrizione), in vigore dal 1° gen. 2020 (RU 2018 5343; FF 2014 211).
-[^45]: Nuovo testo giusta il n. 2 dell’all. alla LF del 15 giu. 2018 (Revisione della disciplina della prescrizione), in vigore dal 1° gen. 2020 (RU 2018 5343; FF 2014 211).
-[^46]: Nuovo testo giusta il n. 1 dell’all. alla LF del 4 ott. 1991, in vigore dal 1° gen. 1994 (RU 1992 288 337 art. 2 cpv. 1; FF 1991 II 413).
+[^42]: Nuovo testo giusta l’all. 1 n. 3 del DF del 19 mar. 2025 he approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento dei regolamenti (UE) 2019/817 e (UE) 2019/818 che istituiscono un quadro per l’interoperabilità tra i sistemi di informazione dell’UE, in vigore dal 15 giu. 2025 (RU 2025 347; FF 2020 7005).
+[^43]: Nuovo testo giusta l’all. 1 n. 3 del DF del 19 mar. 2025 he approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento dei regolamenti (UE) 2019/817 e (UE) 2019/818 che istituiscono un quadro per l’interoperabilità tra i sistemi di informazione dell’UE, in vigore dal 15 giu. 2025 (RU 2025 347; FF 2020 7005).
+[^44]: Introdotto dall’all. 1 n. 3 del DF del 19 mar. 2025 he approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento dei regolamenti (UE) 2019/817 e (UE) 2019/818 che istituiscono un quadro per l’interoperabilità tra i sistemi di informazione dell’UE, in vigore dal 15 giu. 2025 (RU 2025 347; FF 2020 7005).
+[^45]: Nuovo testo giusta l’all. 1 n. 3 del DF del 19 mar. 2025 (Sviluppi dell’acquis di Schengen), in vigore dal 15 giu. 2025 (RU 2025 347; FF 2020 7005).
+[^46]: RS 220
 [^47]: Nuovo testo giusta il n. 2 dell’all. alla LF del 15 giu. 2018 (Revisione della disciplina della prescrizione), in vigore dal 1° gen. 2020 (RU 2018 5343; FF 2014 211).
 [^48]: Nuovo testo giusta il n. 2 dell’all. alla LF del 15 giu. 2018 (Revisione della disciplina della prescrizione), in vigore dal 1° gen. 2020 (RU 2018 5343; FF 2014 211).
-[^49]: [CS 1 431]
-[^50]: [CS 7 689, 8 273 art. 128 n. 3, RU 1997 2452 art. 69 n. 1. RU 1961 17 art. 19 lett. b]
-[^51]: [CS 1 453; RU 1958 1489, 1997 2465, 2000 411 1853, 2001 8942197 3292. RU 2008 3437 n. I 1].
-[^52]: DCF del 18 lug. 1958.
+[^49]: Nuovo testo giusta il n. 1 dell’all. alla LF del 4 ott. 1991, in vigore dal 1° gen. 1994 (RU 1992 288 337 art. 2 cpv. 1; FF 1991 II 413).
+[^50]: Nuovo testo giusta il n. 2 dell’all. alla LF del 15 giu. 2018 (Revisione della disciplina della prescrizione), in vigore dal 1° gen. 2020 (RU 2018 5343; FF 2014 211).
+[^51]: Nuovo testo giusta il n. 2 dell’all. alla LF del 15 giu. 2018 (Revisione della disciplina della prescrizione), in vigore dal 1° gen. 2020 (RU 2018 5343; FF 2014 211).
+[^52]: [CS 1 431]
+[^53]: [CS 7 689, 8 273 art. 128 n. 3, RU 1997 2452 art. 69 n. 1. RU 1961 17 art. 19 lett. b]
+[^54]: [CS 1 453; RU 1958 1489, 1997 2465, 2000 411 1853, 2001 8942197 3292. RU 2008 3437 cifra I n. 1].
+[^55]: DCF del 18 lug. 1958.
+[^56]: RS 0.362.31
+[^57]: RS 0.362.1
+[^58]: RS 0.362.11
+[^59]: RS 0.362.32
+[^60]: RS 0.362.33
+[^61]: RS 0.362.311
+[^62]: RS 0.142.392.68
+[^63]: RS 0.362.32
+[^64]: RS 0.142.393.141
+[^65]: RS 0.142.395.141

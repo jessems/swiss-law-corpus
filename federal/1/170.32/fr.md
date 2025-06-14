@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1958/1413_1483_1489"
 title: "Loi fédérale du 14 mars 1958 sur la responsabilité de la Confédération, des membres de ses autorités et de ses fonctionnaires (Loi sur la responsabilité, LRCF)"
 short: "LRCF"
 lang: "fr"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/1413_1483_1489/20200101/fr/xml/fedlex-data-admin-ch-eli-cc-1958-1413_1483_1489-20200101-fr-xml-2.xml"
+version: "2025-06-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/1413_1483_1489/20250615/fr/xml/fedlex-data-admin-ch-eli-cc-1958-1413_1483_1489-20250615-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale <br>sur la responsabilité de la Confédération, des membres de 
 
 (Loi sur la responsabilité, LRCF[^1])
 
-du 14 mars 1958 (État le 1<sup>er</sup> janvier 2020)
+du 14 mars 1958 (État le 15 juin 2025)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -132,7 +132,7 @@ La légalité des décisions, d’arrêtés et de jugements ayant force de chose
 
 <sup>5</sup> Si les deux commissions décident d’autoriser la poursuite pénale, elles peuvent siéger ensemble en tant que commission de l’Assemblée fédérale (Chambres réunies) et proposer à cette dernière la suspension provisoire du prévenu. La composition de cette commission est régie par l’art. 39, al. 4, LParl. Si nécessaire, les bureaux relèvent ou réduisent chacun le nombre des membres de la commission afin que sa composition soit conforme.
 
-###### Art. 14<sup>bis</sup>[^24]
+###### Art. 14<sup>bis</sup> [^24]
 
 <sup>1</sup> Une autorisation est en particulier nécessaire pour lever le secret postal ou le secret des télécommunications au sens de l’art. 321<sup>ter</sup> du code pénal[^25], à l’égard de l’une des personnes mentionnées à l’art. 14, lorsqu’il s’agit de poursuivre ou de prévenir une infraction.[^26] L’autorisation sera toujours nécessaire lorsque de telles mesures sont prises à l’égard d’une de ces personnes aux fins de surveiller un tiers avec lequel elle est en relation à raison de ses fonctions officielles.
 
@@ -142,7 +142,7 @@ La légalité des décisions, d’arrêtés et de jugements ayant force de chose
 
 <sup>4</sup> Les dispositions précédentes sont également applicables lorsque, pour une première constatation des faits ou pour assurer les preuves, d’autres mesures d’enquête ou d’instruction se révèlent nécessaires à l’égard des personnes mentionnées à l’art. 14. Dès que les mesures autorisées par la commission sont exécutées, il y a lieu, conformément à l’art. 14, de requérir l’autorisation des commissions compétentes de l’Assemblée fédérale en vue d’une poursuite pénale, à moins que la procédure ne soit suspendue. Aucune arrestation ne peut avoir lieu sans cette autorisation.[^28]
 
-###### Art. 14<sup>ter</sup>[^29]
+###### Art. 14<sup>ter</sup> [^29]
 
 Lorsque la nécessité d’une autorisation est contestée, il appartient aux commissions compétentes en matière d’autorisation de trancher.
 
@@ -204,20 +204,37 @@ Si un organe ou un employé d’une institution indépendante de l’administrat
 
 <sup>3</sup> L’institution statue sur les réclamations contestées de tiers ou de la Confédération qui sont dirigées contre elle ainsi que sur les réclamations de l’institution dirigées contre les organes ou les employés fautifs. La procédure de recours est régie par les dispositions générales de la procédure fédérale.[^40]
 
-# Chapitre Va[^41] Responsabilité des dommages découlant de l’exploitation du Système d’information Schengen
+# Chapitre Va[^41] Responsabilité des dommages découlant de l’exploitation ou de l’utilisation des systèmes d’information Schengen/Dublin et de leurs composants[^42]
 
 ###### Art. 19a
 
-<sup>1</sup> La Confédération répond du dommage causé sans droit à un tiers lors de l’exploitation du Système d’information Schengen par une personne au service de la Confédération ou d’un canton.
+<sup>1</sup> La Confédération répond du dommage causé sans droit à un tiers lors de l’exploitation ou de l’utilisation d’un des systèmes d’information Schengen/Dublin ou d’un de leurs composants par une personne au service de la Confédération ou d’un canton.[^43]
+
+<sup>1bis</sup>
+
+Les systèmes d’information Schengen/Dublin et leurs composants sont les suivants:
+
+- a. le système d’information Schengen;
+- b. le système d’entrée et de sortie;
+- c. le système européen d’information et d’autorisation concernant les voyages;
+- d. le système central d’information sur les visas;
+- e. le répertoire commun de données d’identité;
+- f. le portail de recherche européen;
+- g. le détecteur d’identités multiples;
+- h. Eurodac.[^44]
 
 <sup>2</sup> Lorsque la Confédération répare le dommage, elle peut engager une action récursoire contre le canton au service duquel travaille la personne qui a causé le dommage.
 
-###### Art. 19b
+###### Art. 19b[^45]
 
-La Confédération répond du dommage causé à un tiers lésé sans qu’une action illicite soit prouvée, aux conditions suivantes:
+<sup>1</sup>
 
-- a. les autorités d’un autre état lié par un des accords d’association à Schengen[^42] ont, lors de l’utilisation du Système d’information Schengen, saisi des données inexactes ou enregistré sans droit un signalement;
-- b. le dommage causé par une personne dans l’exercice de ses fonctions au service de la Confédération ou d’un canton résulte d’un tel signalement.
+La Confédération répond dans les cas suivants du dommage causé à un tiers lésé sans qu’une action illicite soit prouvée:
+
+- a. les autorités d’un autre État lié par un des accords d’association à Schengen ou à Dublin ont, lors de l’exploitation ou de l’utilisation d’un des systèmes d’information Schengen/Dublin ou d’un de leurs composants, saisi des données de manière inexacte ou sans droit;
+- b. le dommage causé par une personne dans l’exercice de ses fonctions au service de la Confédération ou d’un canton résulte d’un tel traitement de données.
+
+<sup>2</sup> Les accords d’association à Schengen et Dublin sont mentionnés en annexe.
 
 ###### Art. 19c
 
@@ -227,13 +244,13 @@ L’autorité fédérale compétente statue sur les droits contestés que des ti
 
 ###### Art. 20
 
-<sup>1</sup> L’action contre la Confédération (art. 3 ss) se prescrit conformément aux dispositions du code des obligations[^43] sur les actes illicites.[^44]
+<sup>1</sup> L’action contre la Confédération (art. 3 ss) se prescrit conformément aux dispositions du code des obligations[^46] sur les actes illicites.[^47]
 
-<sup>2</sup> La demande de dommages-intérêts ou d’indemnité à titre de réparation morale doit être adressée au Département fédéral des finances. Le dépôt d’une demande écrite auprès de ce dernier interrompt la prescription.[^45]
+<sup>2</sup> La demande de dommages-intérêts ou d’indemnité à titre de réparation morale doit être adressée au Département fédéral des finances. Le dépôt d’une demande écrite auprès de ce dernier interrompt la prescription.[^48]
 
-<sup>3</sup> Si, dans les cas visés à l’art. 10, al. 2, la Confédération conteste la demande ou si elle ne prend pas position dans les trois mois, le lésé doit introduire action dans un nouveau délai de six mois sous peine de péremption.[^46]
+<sup>3</sup> Si, dans les cas visés à l’art. 10, al. 2, la Confédération conteste la demande ou si elle ne prend pas position dans les trois mois, le lésé doit introduire action dans un nouveau délai de six mois sous peine de péremption.[^49]
 
-###### Art. 21[^47]
+###### Art. 21[^50]
 
 Le droit de recours de la Confédération contre le fonctionnaire se prescrit par trois ans à compter de la reconnaissance ou de la constatation exécutoire de la responsabilité de la Confédération; dans tous les cas, il se prescrit par dix ans ou, en cas de mort d’homme ou de lésions corporelles, par vingt ans, à compter du jour où le fait dommageable s’est produit ou a cessé.
 
@@ -245,7 +262,7 @@ Le droit de recours de la Confédération contre le fonctionnaire se prescrit pa
 
 <sup>3</sup> La prescription est suspendue pendant la durée de la procédure pénale engagée en raison du même fait ou jusqu’à droit connu sur les recours exercés dans la procédure disciplinaire.
 
-###### Art. 23[^48]
+###### Art. 23[^51]
 
 <sup>1</sup> Le droit de la Confédération d’exiger d’un fonctionnaire réparation du dommage causé par une violation des devoirs de service (art. 8 et 19) se prescrit par trois ans à compter du jour où le service ou l’autorité compétente pour faire valoir ce droit a eu connaissance du dommage ainsi que du fonctionnaire tenu à réparation et, dans tous les cas, par dix ans à compter du jour où le fait dommageable s’est produit ou a cessé.
 
@@ -279,11 +296,37 @@ Le Conseil fédéral fixe la date de l’entrée en vigueur de la présente loi.
 
 Toutes les dispositions contraires à la présente loi sont abrogées au moment de son entrée en vigueur, notamment:
 
-- a. la loi fédérale du 9 décembre 1850 sur la responsabilité des autorités et des fonctionnaires de la Confédération[^49];
-- b. l’art. 91 de la loi fédérale du 5 avril 1910 sur les postes suisses[^50];
-- c. les art. 29, 35 et 36 de la loi fédérale du 30 juin 1927 sur le statut des fonctionnaires[^51].
+- a. la loi fédérale du 9 décembre 1850 sur la responsabilité des autorités et des fonctionnaires de la Confédération[^52];
+- b. l’art. 91 de la loi fédérale du 5 avril 1910 sur les postes suisses[^53];
+- c. les art. 29, 35 et 36 de la loi fédérale du 30 juin 1927 sur le statut des fonctionnaires[^54].
 
-Date de l’entrée en vigueur: 1<sup>er</sup> janvier 1959[^52]
+Date de l’entrée en vigueur: 1<sup>er</sup> janvier 1959[^55]
+
+Annexe
+
+(art. 19*b*, al. 2)
+
+# Accords d’association à Schengen et Dublin
+
+## 1. Accords d’association à Schengen
+
+Les accords d’association à Schengen comprennent les accords suivants:
+
+- a. Accord du 26 octobre 2004 entre la Confédération suisse, l’Union européenne et la Communauté européenne sur l’association de la Confédération suisse à la mise en œuvre, à l’application et au développement de l’acquis de Schengen[^56];
+- b. Accord du 26 octobre 2004 sous forme d’échange de lettres entre le Conseil de l’Union européenne et la Confédération suisse concernant les Comités qui assistent la Commission européenne dans l’exercice de ses pouvoirs exécutifs[^57];
+- c. Arrangement du 22 septembre 2011 entre l’Union européenne et la République d’Islande, la Principauté de Liechtenstein, le Royaume de Norvège et la Confédération suisse sur la participation de ces États aux travaux des comités qui assistent la Commission européenne dans l’exercice de ses pouvoirs exécutifs dans le domaine de la mise en œuvre, de l’application et du développement de l’acquis de Schengen[^58];
+- d. Accord du 17 décembre 2004 entre la Confédération suisse, la République d’Islande et le Royaume de Norvège sur la mise en œuvre, l’application et le développement de l’acquis de Schengen et sur les critères et les mécanismes permettant de déterminer l’État responsable de l’examen d’une demande d’asile introduite en Suisse, en Islande ou en Norvège[^59];
+- e. Accord du 28 avril 2005 entre la Confédération suisse et le Royaume du Danemark sur la mise en œuvre, l’application et le développement des parties de l’acquis de Schengen basées sur les dispositions du Titre IV du Traité instituant la Communauté européenne[^60];
+- f. Protocole du 28 février 2008 entre la Confédération suisse, l’Union européenne, la Communauté européenne et la Principauté de Liechtenstein sur l’adhésion de la Principauté de Liechtenstein à l’accord entre la Confédération suisse, l’Union européenne et la Communauté européenne sur l’association de la Confédération suisse à la mise en œuvre, à l’application et au développement de l’acquis de Schengen[^61].
+
+## 2. Accords d’association à Dublin
+
+Les accords d’association à Dublin comprennent les accords suivants:
+
+- a. Accord du 26 octobre 2004 entre la Confédération suisse et la Communauté européenne relatif aux critères et aux mécanismes permettant de déterminer l’État responsable de l’examen d’une demande d’asile introduite dans un État membre ou en Suisse[^62];
+- b. Accord du 17 décembre 2004 entre la Confédération suisse, la République d’Islande et le Royaume de Norvège sur la mise en œuvre, l’application et le développement de l’acquis de Schengen et sur les critères et les mécanismes permettant de déterminer l’État responsable de l’examen d’une demande d’asile introduite en Suisse, en Islande ou en Norvège[^63];
+- c. Protocole du 28 février 2008 entre la Confédération suisse, la Communauté européenne et la Principauté de Liechtenstein à l’accord entre la Confédération suisse et la Communauté européenne relatif aux critères et mécanismes de détermination de l’État responsable de l’examen d’une demande d’asile présentée dans un État membre ou en Suisse[^64];
+- d. Protocole du 28 février 2008 entre la Confédération suisse, la Communauté européenne et la Principauté de Liechtenstein relatif à l’adhésion de la Principauté de Liechtenstein à l’accord entre la Confédération suisse et la Communauté européenne relatif aux critères et mécanismes de détermination de l’État responsable de l’examen d’une demande d’asile présentée dans un État membre ou en Suisse[^65].
 
 [^1]: Abréviation introduite par l’annexe ch. II 1 de la L du 19 mars 2010 sur l’organisation des autorités pénales, en vigueur depuis le 1er janv. 2011 (RO 2010 3267;FF 2008 7371).
 [^2]: RS 101
@@ -326,14 +369,27 @@ Date de l’entrée en vigueur: 1<sup>er</sup> janvier 1959[^52]
 [^39]: Nouvelle teneur selon le ch. II 1 de la L du 20 mars 2009 sur la réforme des chemins de fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
 [^40]: Introduit par l’annexe ch. 1 de la LF du 4 oct. 1991 (RO 1992 288; FF 1991 II 461). Nouvelle teneur selon l’annexe ch. 8 de la L du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
 [^41]: Introduit par l’art. 3 ch. 3 de l’AF du 17 déc. 2004 portant approbation et mise en oeuvre des accords bilatéraux d’association à l’Espace Schengen et à l’Espace Dublin, en vigueur depuis le 12 déc. 2008 (RO 2008 447 5405 art. 1 let. b; FF 2004 5593).
-[^42]: Ac. du 26 oct. 2004 entre la Confédération suisse, l’Union européenne et la Communauté européenne sur l’association de la Confédération suisse à la mise en œuvre, à l’application et au développement de l’acquis de Schengen (RS 0.362.31); Ac. du 28 avr. 2005 entre la Confédération suisse et le Royaume du Danemark portant sur la création de droits et d’obligations entre ces états dans le domaine de la coopération Schengen (RS 0.362.33); Ac. du 17 déc. 2004 entre la Confédération suisse, la République d’Islande et le Royaume de Norvège sur la mise en œuvre, l’application et le développement de l’acquis de Schengen et sur les critères et les mécanismes permettant de déterminer l’état responsable de l’examen d’une demande d’asile introduite en Suisse, en Islande ou en Norvège (RS 0.362.32).
-[^43]: RS 220
-[^44]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 15 juin 2018 (Révision du droit de la prescription), en vigueur depuis le 1er janv. 2020 (RO 2018 5343; FF 2014 221).
-[^45]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 15 juin 2018 (Révision du droit de la prescription), en vigueur depuis le 1er janv. 2020 (RO 2018 5343; FF 2014 221).
-[^46]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 4 oct. 1991, en vigueur depuis le 1er janv. 1994 (RO 1992 288 337 art. 2 al. 1; FF 1991 II 461).
+[^42]: Nouvelle teneur selon l’annexe 1 ch. 3 de l’AF du 19 mars 2021 portant approbation et mise en œuvre des échanges de notes entre la Suisse et l’UE concernant la reprise des règlements (UE) 2019/817 et (UE) 2019/818 relatifs à l’établissement d’un cadre pour l’interopérabilité des systèmes d’information de l’UE, en vigueur depuis le 15 juin 2025 (RO 2025 347; FF 2020 7721).
+[^43]: Nouvelle teneur selon l’annexe 1 ch. 3 de l’AF du 19 mars 2021 portant approbation et mise en œuvre des échanges de notes entre la Suisse et l’UE concernant la reprise des règlements (UE) 2019/817 et (UE) 2019/818 relatifs à l’établissement d’un cadre pour l’interopérabilité des systèmes d’information de l’UE, en vigueur depuis le 15 juin 2025 (RO 2025 347; FF 2020 7721).
+[^44]: Introduit par l’annexe 1 ch. 3 de l’AF du 19 mars 2021 portant approbation et mise en œuvre des échanges de notes entre la Suisse et l’UE concernant la reprise des règlements (UE) 2019/817 et (UE) 2019/818 relatifs à l’établissement d’un cadre pour l’interopérabilité des systèmes d’information de l’UE, en vigueur depuis le 15 juin 2025 (RO 2025 347; FF 2020 7721).
+[^45]: Nouvelle teneur selon l’annexe 1 ch. 3 de l’AF du 19 mars 2021 portant approbation et mise en œuvre des échanges de notes entre la Suisse et l’UE concernant la reprise des règlements (UE) 2019/817 et (UE) 2019/818 relatifs à l’établissement d’un cadre pour l’interopérabilité des systèmes d’information de l’UE, en vigueur depuis le 15 juin 2025 (RO 2025 347; FF 2020 7721).
+[^46]: RS 220
 [^47]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 15 juin 2018 (Révision du droit de la prescription), en vigueur depuis le 1er janv. 2020 (RO 2018 5343; FF 2014 221).
 [^48]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 15 juin 2018 (Révision du droit de la prescription), en vigueur depuis le 1er janv. 2020 (RO 2018 5343; FF 2014 221).
-[^49]: [RS 1 434]
-[^50]: [RS 7 743, 8 283 art. 128 ch. 3; RO 1997 2452 art. 69 ch. 1. RO 1961 17 art. 19 let. b]
-[^51]: [RS 1 459; RO 1958 1483 art. 27 let. c, 1997 2465 app. ch. 4, 2000 411 ch. II 1853, 2001 894 art. 39 al. 1 2197 art. 2 3292 art. 2. RO 2008 3437 ch. I 1].
-[^52]: ACF du 18 juil. 1958
+[^49]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 4 oct. 1991, en vigueur depuis le 1er janv. 1994 (RO 1992 288 337 art. 2 al. 1; FF 1991 II 461).
+[^50]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 15 juin 2018 (Révision du droit de la prescription), en vigueur depuis le 1er janv. 2020 (RO 2018 5343; FF 2014 221).
+[^51]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 15 juin 2018 (Révision du droit de la prescription), en vigueur depuis le 1er janv. 2020 (RO 2018 5343; FF 2014 221).
+[^52]: [RS 1 434]
+[^53]: [RS 7 743, 8 283 art. 128 ch. 3; RO 1997 2452 art. 69 ch. 1. RO 1961 17 art. 19 let. b]
+[^54]: [RS 1 459; RO 1958 1483 art. 27 let. c, 1997 2465 app. ch. 4, 2000 411 ch. II 1853, 2001 894 art. 39 al. 1 2197 art. 2 3292 art. 2. RO 2008 3437 ch. I 1].
+[^55]: ACF du 18 juil. 1958
+[^56]: RS 0.362.31
+[^57]: RS 0.362.1
+[^58]: RS 0.362.11
+[^59]: RS 0.362.32
+[^60]: RS 0.362.33
+[^61]: RS 0.362.311
+[^62]: RS 0.142.392.68
+[^63]: RS 0.362.32
+[^64]: RS 0.142.393.141
+[^65]: RS 0.142.395.141
