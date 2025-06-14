@@ -1,856 +1,227 @@
 ---
 jurisdiction: "BS"
 number: "140.100"
-title: "Einführungsgesetz zum Bundesgesetz über die Gleichstellung von Frau und Mann"
+title: "Kantonales Gleichstellungsgesetz zu Geschlecht und sexueller Orientierung"
 lang: "de"
-version: "2016-07-01"
-source: "https://www.lexfind.ch/tolv/240205/de"
+version: "2025-06-15"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/140.100/versions/6598/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4068"
-format: "pdf"
+format: "lexwork"
 ---
 
-EG zum BG über die Gleichstellung
-
 140.100
 
-Einführungsgesetz zum Bundesgesetz über die Gleichstellung von Frau und
-Mann
-(EG GlG)
-Vom 26. Juni 1996 (Stand 1. Juli 2016)
+Kantonales Gleichstellungsgesetz zu Geschlecht und sexueller Orientierung
+
+(Kantonales Gleichstellungsgesetz, KGlG)
+
+Vom 10. Januar 2024 (Stand 15. Juni 2025)
+
 Der Grosse Rat des Kantons Basel-Stadt,
-gestützt auf das Bundesgesetz über die Gleichstellung von Frau und Mann (Gleichstellungsgesetz,
-GlG) vom 24. März 1995 1), auf Antrag des Regierungsrates,
+
+gestützt auf Art. 8 Abs. 1 – 3 und Art. 35 der Bundesverfassung der Schweizerischen Eidgenossenschaft vom 18. April 1999 [^1], § 8 Abs. 1 und 2 und § 9 der Verfassung des Kantons Basel-Stadt vom 23. März 2005[^2], das Bundesgesetz über die Gleichstellung von Frau und Mann (Gleichstellungsgesetz, GlG) vom 24. März 1995[^3], nach Einsichtnahme in den Ratschlag des Regierungsrates Nr. 21.0829.01 vom 24. Mai 2022 und in den Bericht der Justiz-, Sicherheits- und Sportkommission vom 21. November 2023,
+
 beschliesst:
 
-I. Allgemeines
-§ 1
-
-Zweck
-
-Das Einführungsgesetz bezweckt mit dem Verfahren vor der kantonalen Schlichtungsstelle die
-Gleichstellung von Frau und Mann im Erwerbsleben zu fördern und trägt zur Verwirklichung der
-Chancengleichheit in allen Lebensbereichen bei.
-1
-
-§ 2
-
-Geltungsbereich
-
-Das Gesetz gilt für privatrechtliche Arbeitsverhältnisse nach Obligationenrecht sowie für öffentlichrechtliche Arbeitsverhältnisse des Kantons und der Gemeinden.
-2
-Die besonderen Bestimmungen des Gleichstellungsgesetzes für Arbeitsverhältnisse nach Obligationenrecht betreffend Verfahren und Kündigungsschutz gelten im Kanton Basel-Stadt sinngemäss auch
-für öffentlich-rechtliche Arbeitsverhältnisse, soweit nicht das öffentliche Recht weitergehende Vorschriften zugunsten der Arbeitnehmerin oder des Arbeitnehmers vorsieht. *
-1
-
-II. Kantonale Schlichtungsstelle
-A. Zuständigkeit
-§ 3
-Als paritätische Schlichtungsbehörde und Rechtsberatungsstelle gemäss der ZPO (Art. 200 Abs. 2,
-201 Abs. 2 ZPO) wird die Kantonale Schlichtungsstelle für Diskriminierungsfragen eingesetzt. *
-1
-
-§ 4
-Diskriminierungsstreitigkeiten aus öffentlich-rechtlichen Arbeitsverhältnissen, die das Geschlecht
-betreffen, müssen vor Einleitung eines Verwaltungsrekursverfahrens der Schlichtungsstelle unterbreitet werden; wird die Diskriminierung nur als Nebenpunkt geltend gemacht, ist die Anrufung der
-Schlichtungsstelle fakultativ. *
-2
-Bei öffentlich-rechtlichen Arbeitsverhältnissen kann das Schlichtungsverfahren durchgeführt werden,
-sobald eine schriftliche Entscheidung der vorgesetzten Stelle zur geltend gemachten Diskriminierung
-vorliegt oder eine solche auf Verlangen nicht innert 30 Tagen erlassen wird.
-3
-In zivilrechtlichen Streitigkeiten nach dem Gleichstellungsgesetz kann die klagende Partei einseitig
-auf das Schlichtungsverfahren verzichten (Art. 199 Abs. 2 Bst. c ZPO). *
-1
-
-1)
-
-SR 151.1.
-
-1
-
-EG zum BG über die Gleichstellung
-
-140.100
-
-B. Aufgaben
-§ 5*
-In Diskriminierungsstreitigkeiten aus öffentlich-rechtlichen Arbeitsverhältnissen berät die Schlichtungsstelle die Parteien und führt nach Möglichkeit einen Vergleich herbei.
-2
-In zivilrechtlichen Streitigkeiten richten sich die Aufgaben der Schlichtungsstelle nach der ZPO.
-3
-Die Parteien können die Schlichtungsstelle als Schiedsgericht einsetzen.
-4
-Im Übrigen erfüllt die Schlichtungsstelle die ihr weiter durch Gesetz und Verordnung zugewiesenen
-Aufgaben.
-1
-
-C. Organisation
-§ 6
-Die Schlichtungsstelle besteht aus der Präsidentin oder dem Präsidenten, der Vizepräsidentin oder
-dem Vizepräsidenten sowie neun ordentlichen Mitgliedern und ist mindestens zur Hälfte mit Frauen
-besetzt. *
-2
-Die Organisationen der Arbeitnehmenden und der Arbeitgebenden sowie die kantonale Verwaltung
-nehmen mit je drei Mitgliedern in der Schlichtungsstelle Einsitz. In jeder Delegation sind jeweils bei de Geschlechter vertreten.
-3
-Das Präsidium und das Vizepräsidium der Schlichtungsstelle haben Personen inne, die die Wählbarkeitsvoraussetzungen für Gerichtspräsidien gemäss dem Gesetz betreffend die Organisation der Gerichte und der Staatsanwaltschaft (Gerichtsorganisationsgesetz, GOG) vom 3. Juni 2015 erfüllen. *
-1
-
-§ 7
-Die ordentlichen und ausserordentlichen Mitglieder der Schlichtungsstelle werden vom Regierungsrat auf Vorschlag der vertretenen Organisationen gewählt.
-2
-Vor der Wahl der Präsidentin oder des Präsidenten, der Vizepräsidentin oder des Vizepräsidenten
-hört der Regierungsrat das kantonale Gleichstellungsbüro 2) an. *
-1
-
-§ 8
-Der Regierungsrat ernennt eine Schreiberin oder einen Schreiber für die Verhandlungen der Schlichtungsstelle.
-2
-Bei Bedarf werden ausserordentliche Schreiberinnen oder Schreiber mit Zustimmung des zuständigen Departements von der Schlichtungsstelle ernannt.
-1
-
-§ 9
-Die Amtsdauer der Mitglieder der Schlichtungsstelle sowie der Schreiberinnen und Schreiber beträgt
-vier Jahre.
-1
-
-§ 10
-Die Schlichtungsstelle untersteht administrativ und disziplinarisch der Aufsicht des zuständigen Departements.
-2
-In ihrer rechtsprechenden und schlichtenden Tätigkeit ist die Schlichtungsstelle unabhängig. *
-1
-
-§ 11
-Die Kosten der Schlichtungsstelle inklusive der Entschädigung der ordentlichen und ausserordentlichen Mitglieder, der Schreiberinnen und Schreiber und der Kanzlei gehen zu Lasten des Staates.
-1
-
-2)
-
-§ 7 Abs. 2: Die heutige Bezeichnung lautet "Abteilung Gleichstellung von Frauen und Männern" (RRB vom 25. 9. 2012).
-
-2
-
-EG zum BG über die Gleichstellung
-
-140.100
-
-D. Stellung der Mitglieder der Schlichtungsstelle
-§ 12 *
-Die Mitglieder sowie die Schreiberinnen und Schreiber der Schlichtungsstelle dürfen in einem späteren Verwaltungsprozess über die vor der Schlichtungsstelle verhandelten Rechtsstreitigkeiten nicht als
-Zeuginnen oder Zeugen oder Auskunftspersonen auftreten.
-2
-In Zivilprozessen richtet sich die Vertraulichkeit des Verfahrens nach Art. 205 ZPO. *
-1
-
-E. Verfahren
-§ 13 *
-Das Schlichtungsverfahren ist bei der Kanzlei der Schlichtungsstelle unter Angabe des Rechtsbegehrens schriftlich zu beantragen; in zivilrechtlichen Streitigkeiten richtet sich das Verfahren nach der
-ZPO (Art. 202 ff.).
-2
-Die Präsidentin oder der Präsident instruiert das Verfahren, führt die notwendigen Sachverhaltserhebungen durch, beruft die Sitzungen ein und leitet das Verfahren.
-3
-Vor Einberufung der Schlichtungsstelle kann die Präsidentin oder der Präsident den Parteien Vergleichsvorschläge unterbreiten.
-4
-Die Schlichtungsstelle tagt als Dreierkammer.
-1
-
-F. Ergänzende Bestimmungen für öffentlich-rechtliche Streitigkeiten *
-§ 14 *
-Die Parteien haben persönlich zu den Verhandlungen zu erscheinen; sie können sich von einer
-Rechtsbeiständin, einem Rechtsbeistand oder einer Vertrauensperson begleiten lassen.
-2
-Die Arbeitgeberin oder der Arbeitgeber wird durch die kantonale Anstellungsbehörde oder den
-Gemeinderat vertreten.
-1
-
-§ 15 *
-1
-
-Das Verfahren vor der Schlichtungsstelle ist mündlich.
-
-§ 16 *
-Vergleichsverhandlungen mit den Parteien werden nicht protokolliert, jedoch wird das Ergebnis des
-Vergleichs oder das Nichtzustandekommen des Vergleichs protokollarisch festgehalten und den Parteien schriftlich zugestellt.
-2
-Der angenommene Vergleich hat die Wirkungen eines rechtskräftigen Urteils.
-3
-Wird der Vergleichsvorschlag abgelehnt und liegt noch keine anfechtbare Verfügung vor, so hat die
-vor der Schlichtungsstelle vertretene Behörde gleichzeitig mit der Ablehnung des Vergleichs oder unverzüglich nach Kenntnisnahme der Ablehnung durch die Gegenpartei eine solche zu erlassen.
-4
-Wird das Schlichtungsverfahren nach Vorliegen einer anfechtbaren Verfügung innert Rechtsmittelfrist anhängig gemacht und kommt kein Vergleich zustande, so beginnt der Lauf der Rechtsmittelfrist
-neu.
-1
-
-§ 17 *
-Das Verfahren vor der Schlichtungsstelle ist kostenlos. Parteientschädigungen werden nicht zugesprochen; vorbehalten bleibt ein anderer Entscheid aus Billigkeitsgründen.
-1
-
-3
-
-EG zum BG über die Gleichstellung
-
-140.100
-
-§ 18 *
-Wer einer Vorladung der Schlichtungsstelle ohne triftige Gründe nicht Folge leistet und sich nicht
-vertreten lässt, kann mit einer Ordnungsbusse bis zu CHF 500 bestraft werden.
-1
-
-G. Schlussbestimmungen *
-§ 19 *
-Für Verfahren, die bei Inkrafttreten der ZPO vor der Schlichtungsstelle rechtshängig sind, gilt bis
-zum Abschluss des Verfahrens vor dieser Instanz das bisherige Recht (Art. 404 Abs. 1 ZPO).
-2
-Endet das Verfahren ohne Einigung der Parteien (Art. 208 ZPO), ohne angenommenen Urteilsvorschlag (Art. 210 Abs. 1 Bst. a, 211 ZPO) oder ohne Entscheid, so stellt die Schlichtungsstelle die Klagebewilligung nach Massgabe der ZPO aus (Art. 209, 211 Abs. 2 ZPO).
-3
-Diese Bestimmungen gelten für öffentlich-rechtliche Arbeitsverhältnisse sinngemäss.
-1
+# 1. Allgemeines
 
-§ 20 *
-§ 21 *
+###### § 1 Zweck
 
-III. Verwirklichung der tatsächlichen Gleichstellung
-§ 22
-Das zuständige Departement setzt sich für die Verwirklichung der tatsächlichen Gleichstellung von
-Frau und Mann in allen Lebensbereichen ein. Es hat namentlich folgende Aufgaben:
-a)
-Erarbeitung von Vorschlägen zur Durchsetzung der Gleichstellung von Frau und Mann,
-b) *
-Überprüfung kantonaler Erlasse und Massnahmen auf ihre Vereinbarkeit mit Art. 8 Abs.
-3 BV.
-c)
-Beratung von Behörden und Privaten in gleichstellungsrelevanten Fragen,
-d)
-Erarbeitung von Programmen zur beruflichen Chancengleichheit von Frau und Mann,
-e)
-Sensibilisierung der Öffentlichkeit für Gleichstellungs- und Geschlechterfragen,
-f)
-Vermittlung in Gleichstellungsfragen,
-g)
-Erstellung von Gutachten und Expertisen.
-1
+<sup>1</sup> Dieses Gesetz hat zum Zweck, die Verwirklichung der rechtlichen und tatsächlichen Gleichstellung in Bezug auf Geschlecht und sexuelle Orientierung in allen Lebensbereichen zu fördern und Diskriminierungen aufgrund des Geschlechts, namentlich von Frauen und Männern sowie wegen Nichtbinarität, Transidentität oder Intergeschlechtlichkeit, und der sexuellen Orientierung zu bekämpfen.
 
-§ 23
-1
+###### § 2 Begriffe
 
-Der kantonale Frauenrat 3) unterstützt das zuständige Departement als Fachkommission.
+<sup>1</sup> Der Begriff Geschlecht umfasst nach diesem Gesetz die biologischen Geschlechtsmerkmale, die Geschlechtsidentität, den Geschlechtsausdruck und die gesellschaftlichen Zuschreibungen von Geschlecht.
 
-III.bis Ausgewogene Besetzung von Strategie- und Aufsichtsgremien *
-§ 24 *
-Der Kanton strebt eine ausgewogene Vertretung der Geschlechter in Strategie- und Aufsichtsorganen, namentlich Verwaltungsräten, von öffentlichrechtlichen Anstalten und öffentlichen Unternehmen
-an.
-2
-In Strategie- und Aufsichtsorganen, die vollumfänglich von öffentlichen Organen des Kantons bestellt werden, stellen diese im Rahmen ihrer Wahlbefugnis sicher, dass Frauen und Männer zu mindestens je einem Drittel vertreten sind.
-3
-Bestellen öffentliche Organe des Kantons ein Strategie- und Aufsichtsorgan nur teilweise, so kommen sie im Rahmen ihrer Wahlbefugnis der Drittelsquote gemäss Abs. 2 nach und setzen sich bzgl.
-der Übrigen zu Wählenden dafür ein, dass die Zusammensetzung des gesamten Gremiums den Erfor dernissen von Abs. 2 entspricht.
-1
+<sup>2</sup> Sexuelle Orientierung umschreibt, zu wem sich eine Person emotional oder sexuell hingezogen fühlt.
 
-3)
+<sup>3</sup> Eine Diskriminierung ist die ungerechtfertigte Benachteiligung oder Ungleichbehandlung von einzelnen Menschen oder Gruppen aufgrund des Geschlechts oder der sexuellen Orientierung und kann in direkter, indirekter oder intersektionaler Form vorliegen.
 
-§ 23: Die heutige Bezeichnung lautet "Gleichstellungskommission" (RRB vom 25. 9. 2012).
+###### § 3 Allgemeiner Gleichstellungsauftrag
 
-4
+<sup>1</sup> Der Kanton, die Gemeinden und die Trägerinnen und Träger von öffentlichen Aufgaben treffen angemessene Massnahmen zur Förderung der Verwirklichung der rechtlichen und tatsächlichen Gleichstellung von Menschen, die aufgrund ihres Geschlechts oder ihrer sexuellen Orientierung diskriminiert werden.
 
-EG zum BG über die Gleichstellung
+<sup>2</sup> Sie sorgen dafür, dass Menschen weder direkt noch indirekt diskriminiert werden.
 
-140.100
+<sup>3</sup> Sie berücksichtigen die besonderen Risiken der intersektionalen Diskriminierung von Menschen, die neben Geschlecht und sexueller Orientierung weitere Merkmale nach § 8 Abs. 2 der Verfassung des Kantons Basel-Stadt aufweisen.
 
-In Verhandlungen zu Vereinbarungen setzt sich der Regierungsrat dafür ein, dass Vorschriften zu
-Strategie- und Aufsichtsorganen auch den Erfordernissen von Abs. 2 entsprechen.
-5
-Die vorstehenden Absätze kommen auch bei Ersatzwahlen zur Anwendung.
-4
+# 2. Umsetzung
 
-§ 25 *
-Wer den Kanton von Amtes wegen in einem Strategie- und Aufsichtsorgan eines privat- oder gemischtwirtschaftlichen Unternehmens vertritt, setzt sich dafür ein, dass die Zusammensetzung des ge samten Gremiums den Erfordernissen von § 24 Abs. 2 entspricht.
-1
+###### § 4 Querschnittsaufgabe
 
-IV. Änderung bestehender Erlasse 4)
-V. Inkrafttreten
+<sup>1</sup> Die Verwirklichung der Gleichstellung ist eine Querschnittsaufgabe, für die jedes Departement in seinen Fachbereichen zuständig ist.
 
-Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum und wird auf den 1. Juli 1996 wirk sam.
+<sup>2</sup> Der Regierungsrat legt einmal pro Legislatur die Schwerpunkte zur Förderung der Verwirklichung der Gleichstellung fest.
 
-4)
+<sup>3</sup> Zur Umsetzung der Schwerpunkte erlässt der Regierungsrat jeweils einen Aktionsplan, zu dem jedes Departement Massnahmen beiträgt.
 
-Die Änderungen anderer Erlasse werden hier nicht abgedruckt.
+<sup>4</sup> Der Regierungsrat erstattet dem Grossen Rat einmal pro Legislatur Bericht zur Entwicklung der Gleichstellung im Kanton Basel-Stadt und zu den Massnahmenergebnissen.
 
-5
+###### § 5 Fachstelle
 
-140.100
+<sup>1</sup> Der Kanton führt eine Fachstelle für Gleichstellung. Diese setzt sich für die Gleichstellung von Frauen und Männern sowie für die Gleichstellung von Menschen ein, die aufgrund von Nichtbinarität, Transidentität, Intergeschlechtlichkeit oder der sexuellen Orientierung diskriminiert werden.
 
-EG zum BG über die Gleichstellung
+<sup>2</sup> Die Fachstelle hat namentlich folgende Aufgaben:
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+- a) Sie berät die in § 3 Abs. 1 aufgeführten Stellen, insbesondere bei der Festlegung der Schwerpunkte nach § 4 Abs. 2 sowie der Entwicklung und Umsetzung von entsprechenden Massnahmen im Rahmen des Aktionsplans nach § 4 Abs. 3.
+- b) Sie koordiniert die Festlegung der Schwerpunkte nach § 4 Abs. 2 sowie die Erarbeitung des Aktionsplans nach § 4 Abs. 3 und ist für deren Monitoring zuständig.
+- c) Sie überprüft kantonale Erlassentwürfe auf ihre Auswirkungen auf die Gleichstellung.
+- d) Sie entwickelt eigene Massnahmen und Projekte und setzt diese um.
+- e) Sie ist Kontaktstelle für Gleichstellungsfragen von Dritten.
+- f) Sie fördert externe Beratungs- und Unterstützungsangebote.
+- g) Sie sensibilisiert die Bevölkerung für gleichstellungsrelevante Themen.
+- h) Sie vernetzt sich mit zivilgesellschaftlichen Organisationen, kantonalen und nationalen Gleichstellungsstellen, der Wissenschaft sowie Privaten.
 
-Inkrafttreten
+<sup>3</sup> Sie kann Dritte damit beauftragen, Aufgaben insbesondere im Bereich Beratung, Information und Sensibilisierung wahrzunehmen.
 
-Element
+###### § 6 Gleichstellungskommission
 
-Änderung
+<sup>1</sup> Der Regierungsrat setzt eine Gleichstellungskommission ein, die alle Departemente beratend unterstützt.
 
-Fundstelle
+<sup>2</sup> Der Regierungsrat erlässt Ausführungsbestimmungen zu Wahlverfahren, Zusammensetzung und Aufgaben.
 
-26.06.1996
+# 3. Besondere Bestimmungen
 
-01.07.1996
+## 3.1 Datenerhebung und Datenauswertung
 
-Erlass
+###### § 7
 
-Erstfassung
+<sup>1</sup> Der Kanton, die Gemeinden und die Trägerinnen und Träger von öffentlichen Aufgaben stellen eine geschlechterdifferenzierte Datenerhebung und Datenauswertung sicher, sofern die Geschlechterperspektive für den Zweck der Datenerhebung und Datenauswertung relevant ist.
 
-KB 29.06.1996
+## 3.2 Ausgewogene Besetzung von Strategie- und Aufsichtsgremien
 
-15.09.1999
+###### § 8 Öffentlich-rechtliche Anstalten und Unternehmen
 
-31.10.1999
+<sup>1</sup> Der Kanton strebt eine ausgewogene Vertretung der Geschlechter in Strategie- und Aufsichtsgremien an, namentlich in Verwaltungsräten von öffentlich-rechtlichen Anstalten und Unternehmen.
 
-§ 6 Abs. 1
+<sup>2</sup> In Strategie- und Aufsichtsgremien, die vollumfänglich von öffentlichen Organen des Kantons bestellt werden, stellen diese im Rahmen ihrer Wahlbefugnis sicher, dass Frauen und Männer zu mindestens je einem Drittel vertreten sind.
 
-geändert
+<sup>3</sup> Bestellen öffentliche Organe des Kantons ein Strategie- und Aufsichtsgremium nur teilweise, so kommen sie im Rahmen ihrer Wahlbefugnis der Drittelsquote gemäss Abs. 2 nach und setzen sich bezüglich der Übrigen zu Wählenden dafür ein, dass die Zusammensetzung des gesamten Gremiums den Erfordernissen von Abs. 2 entspricht.
 
--
+<sup>4</sup> In Verhandlungen zu Vereinbarungen setzt sich der Regierungsrat dafür ein, dass Vorschriften zu Strategie- und Aufsichtsgremien auch den Erfordernissen von Abs. 2 entsprechen.
 
-15.09.1999
+<sup>5</sup> Die vorstehenden Absätze kommen auch bei Ersatzwahlen zur Anwendung.
 
-31.10.1999
+###### § 9 Privat- und gemischtwirtschaftliche Unternehmen
 
-§ 7 Abs. 2
+<sup>1</sup> Wer den Kanton von Amtes wegen in einem Strategie- und Aufsichtsgremium eines privat- oder gemischtwirtschaftlichen Unternehmens vertritt, setzt sich dafür ein, dass die Zusammensetzung des gesamten Gremiums den Erfordernissen von § 8 Abs. 1 und 2 entspricht.
 
-geändert
+## 3.3 Verfahren vor Kantonaler Schlichtungsstelle für Diskriminierungsfragen
 
--
+###### § 10 Geltungsbereich
 
-13.10.2010
+<sup>1</sup> Für Streitigkeiten im Arbeitsverhältnis, die das Geschlecht oder die sexuelle Orientierung betreffen, kommt das Verfahren vor der Kantonalen Schlichtungsstelle für Diskriminierungsfragen zur Anwendung.
 
-01.01.2011
+<sup>2</sup> Die Bestimmungen über die Schlichtungsstelle gelten sowohl für privatrechtliche Arbeitsverhältnisse nach Obligationenrecht wie auch für öffentlich-rechtliche Arbeitsverhältnisse nach kantonalem oder kommunalem Recht.
 
-§ 2 Abs. 2
+<sup>3</sup> Die besonderen Bestimmungen des eidgenössischen Gleichstellungsgesetzes für Arbeitsverhältnisse nach Obligationenrecht betreffend Verfahren und Kündigungsschutz gelten sinngemäss auch für öffentlich-rechtliche Arbeitsverhältnisse nach kantonalem oder kommunalem Recht, soweit nicht das öffentliche Recht weitergehende Vorschriften zugunsten der Arbeitnehmenden vorsieht.
 
-geändert
+###### § 11 Zuständigkeit
 
--
+<sup>1</sup> Als paritätische Schlichtungsbehörde gemäss Art. 200 Abs. 2 Schweizerische Zivilprozessordnung (Zivilprozessordnung, ZPO) vom 19. Dezember 2008[^4] wird die Kantonale Schlichtungsstelle für Diskriminierungsfragen eingesetzt.
 
-13.10.2010
+<sup>2</sup> Diskriminierungsstreitigkeiten aus öffentlich-rechtlichen Arbeitsverhältnissen, die das Geschlecht oder die sexuelle Orientierung betreffen, müssen vor Einleitung eines Verwaltungsrekursverfahrens der Schlichtungsstelle unterbreitet werden; wird die Diskriminierung nur als Nebenpunkt geltend gemacht, ist die Anrufung der Schlichtungsstelle fakultativ.
 
-01.01.2011
+<sup>3</sup> Bei öffentlich-rechtlichen Arbeitsverhältnissen kann das Schlichtungsverfahren durchgeführt werden, sobald eine schriftliche Entscheidung der vorgesetzten Stelle zur geltend gemachten Diskriminierung vorliegt oder eine solche auf Verlangen nicht innert 30 Tagen erlassen wird.
 
-§ 4 Abs. 1
+###### § 12 Aufgaben
 
-geändert
+<sup>1</sup> In Diskriminierungsstreitigkeiten aus öffentlich-rechtlichen Arbeitsverhältnissen berät die Schlichtungsstelle die Parteien und führt nach Möglichkeit einen Vergleich herbei.
 
--
+<sup>2</sup> In zivilrechtlichen Streitigkeiten richten sich die Aufgaben der Schlichtungsstelle nach der Zivilprozessordnung.
 
-13.10.2010
+<sup>3</sup> Die Parteien können die Schlichtungsstelle als Schiedsgericht einsetzen.
 
-01.01.2011
+<sup>4</sup> Im Übrigen erfüllt die Schlichtungsstelle die ihr weiter durch Gesetz und Verordnung zugewiesenen Aufgaben.
 
-§ 4 Abs. 3
+###### § 13 Zusammensetzung
 
-geändert
+<sup>1</sup> Die Schlichtungsstelle besteht aus dem Präsidium, dem Vizepräsidium sowie zwölf Mitgliedern und ist mindestens zur Hälfte mit Frauen besetzt.
 
--
+<sup>2</sup> Die Organisationen der Arbeitnehmenden und der Arbeitgebenden und die öffentlich-rechtlichen Arbeitgebenden nehmen mit einer Delegation von je vier Mitgliedern in der Schlichtungsstelle Einsitz.
 
-13.10.2010
+<sup>3</sup> Die einzelne Kammer für eine Schlichtungsverhandlung ist gemäss den Bestimmungen der Zivilprozessordnung zusammengesetzt.
 
-01.01.2011
+<sup>4</sup> Das Präsidium und das Vizepräsidium der Schlichtungsstelle hat je eine Person inne, die die Wählbarkeitsvoraussetzungen für Gerichtspräsidien gemäss dem Gesetz betreffend die Organisation der Gerichte und der Staatsanwaltschaft (Gerichtsorganisationsgesetz, GOG) vom 3. Juni 2015[^5] erfüllt.
 
-§5
+###### § 14 Wahl der Mitglieder, des Präsidiums und des Vizepräsidiums
 
-totalrevidiert
+<sup>1</sup> Die Mitglieder der Schlichtungsstelle sowie Präsidium und Vizepräsidium werden vom Regierungsrat auf Vorschlag der vertretenen Organisationen gewählt.
 
--
+<sup>2</sup> Vor der Wahl des Präsidiums oder des Vizepräsidiums hört der Regierungsrat die Fachstelle für Gleichstellung an.
 
-13.10.2010
+###### § 15 Ernennung der schriftführenden Personen
 
-01.01.2011
+<sup>1</sup> Der Regierungsrat ernennt eine schriftführende Person für die Verhandlungen der Schlichtungsstelle.
 
-§ 12
+<sup>2</sup> Bei Bedarf werden ausserordentliche schriftführende Personen mit Zustimmung des zuständigen Departements von der Schlichtungsstelle ernannt.
 
-totalrevidiert
+###### § 16 Amtsdauer
 
--
+<sup>1</sup> Die Amtsdauer des Präsidiums, des Vizepräsidiums, der Mitglieder der Schlichtungsstelle sowie der schriftführenden Personen beträgt vier Jahre.
 
-13.10.2010
+###### § 17 Aufsicht
 
-01.01.2011
+<sup>1</sup> Die Schlichtungsstelle untersteht administrativ und disziplinarisch der Aufsicht des zuständigen Departements.
 
-§ 13
+<sup>2</sup> In ihrer rechtsprechenden und schlichtenden Tätigkeit ist die Schlichtungsstelle unabhängig.
 
-totalrevidiert
+###### § 18 Kosten und Entschädigung
 
--
+<sup>1</sup> Die Kosten der Schlichtungsstelle inklusive der Entschädigung des Präsidiums, des Vizepräsidiums, der Mitglieder, der schriftführenden Personen und der Kanzlei trägt der Kanton.
 
-13.10.2010
+###### § 19 Stellung in Verwaltungsverfahren
 
-01.01.2011
+<sup>1</sup> Das Präsidium, das Vizepräsidium, die Mitglieder sowie die schriftführenden Personen der Schlichtungsstelle dürfen in einem späteren Verwaltungsprozess über die vor der Schlichtungsstelle verhandelten Rechtsstreitigkeiten nicht im Zeugenstand oder als Auskunftspersonen auftreten.
 
-Titel F.
+###### § 20 Verfahren
 
-eingefügt
+<sup>1</sup> Für zivilrechtliche Streitigkeiten gelten die Art. 202 ff. ZPO. Diese Bestimmungen gelten analog auch für Verfahren in öffentlich-rechtlichen Streitigkeiten.
 
--
+<sup>2</sup> Das Präsidium instruiert das Verfahren, führt die notwendigen Sachverhaltserhebungen durch, beruft die Sitzungen ein und leitet das Verfahren.
 
-13.10.2010
+<sup>3</sup> Vor Einberufung der Schlichtungsstelle kann das Präsidium den Parteien Vergleichsvorschläge unterbreiten.
 
-01.01.2011
+<sup>4</sup> Die Schlichtungsstelle tagt als Dreierkammer.
 
-§ 14
+###### § 21 Spezialbestimmungen zum Verfahren in öffentlich-rechtlichen Arbeitsverhältnissen
 
-totalrevidiert
+<sup>1</sup> Wer einer Vorladung der Schlichtungsstelle ohne triftigen Grund keine Folge leistet und sich nicht vertreten lässt, kann mit einer Ordnungsbusse bis zu Fr. 500 bestraft werden.
 
--
+<sup>2</sup> Wird der Vergleichsvorschlag abgelehnt und liegt noch keine anfechtbare Verfügung vor, so hat die vor der Schlichtungsstelle vertretene Behörde gleichzeitig mit der Ablehnung des Vergleichs oder unverzüglich nach Kenntnisnahme der Ablehnung durch die Gegenpartei eine solche zu erlassen.
 
-13.10.2010
+<sup>3</sup> Wird das Schlichtungsverfahren nach Vorliegen einer anfechtbaren Verfügung innert Rechtsmittelfrist anhängig gemacht und kommt kein Vergleich zustande, so beginnt der Lauf der Rechtsmittelfrist neu.
 
-01.01.2011
+###### § 22 Datenerhebung
 
-§ 15
+<sup>1</sup> Die Schlichtungsstelle informiert das zuständige Departement jährlich in anonymisierter Form über die geführten Verfahren.
 
-totalrevidiert
+# 4. Ausführungsbestimmungen
 
--
+###### § 23
 
-13.10.2010
+<sup>1</sup> Der Regierungsrat erlässt die erforderlichen Ausführungsbestimmungen.
 
-01.01.2011
+*Schlussbestimmung*
 
-§ 16
+Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum und der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens. Auf den gleichen Zeitpunkt wird das Einführungsgesetz zum Bundesgesetz über die Gleichstellung von Frau und Mann (EG GlG) vom 26. Juni 1996 aufgehoben.
 
-totalrevidiert
+KB 13.01.2024
 
--
+# Änderungstabelle - Nach Beschluss
 
-13.10.2010
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 10.01.2024 | 15.06.2025 | Erlass | Erstfassung | KB 13.01.2024 |
 
-01.01.2011
+# Änderungstabelle - Nach Artikel
 
-§ 17
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 10.01.2024 | 15.06.2025 | Erstfassung | KB 13.01.2024 |
 
-totalrevidiert
-
--
-
-13.10.2010
-
-01.01.2011
-
-§ 18
-
-totalrevidiert
-
--
-
-13.10.2010
-
-01.01.2011
-
-Titel G.
-
-geändert
-
--
-
-13.10.2010
-
-01.01.2011
-
-§ 19
-
-totalrevidiert
-
--
-
-13.10.2010
-
-01.01.2011
-
-§ 20
-
-aufgehoben
-
--
-
-13.10.2010
-
-01.01.2011
-
-§ 21
-
-aufgehoben
-
--
-
-13.10.2010
-
-01.01.2011
-
-§ 22 Abs. 1, lit. b)
-
-geändert
-
--
-
-09.02.2014
-
-10.02.2014
-
-Titel III.
-
-eingefügt
-
--
-
-09.02.2014
-
-10.02.2014
-
-§ 24
-
-eingefügt
-
--
-
-09.02.2014
-
-10.02.2014
-
-§ 25
-
-eingefügt
-
--
-
-03.06.2015
-
-01.07.2016
-
-§ 3 Abs. 1
-
-geändert
-
-KB 06.06.2015
-
-03.06.2015
-
-01.07.2016
-
-§ 6 Abs. 3
-
-geändert
-
-KB 06.06.2015
-
-03.06.2015
-
-01.07.2016
-
-§ 10 Abs. 2
-
-eingefügt
-
-KB 06.06.2015
-
-03.06.2015
-
-01.07.2016
-
-§ 12 Abs. 2
-
-geändert
-
-KB 06.06.2015
-
-bis
-
-6
-
-140.100
-
-EG zum BG über die Gleichstellung
-
-Änderungstabelle - Nach Artikel
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
-
-Erlass
-
-26.06.1996
-
-01.07.1996
-
-Erstfassung
-
-KB 29.06.1996
-
-§ 2 Abs. 2
-
-13.10.2010
-
-01.01.2011
-
-geändert
-
--
-
-§ 3 Abs. 1
-
-03.06.2015
-
-01.07.2016
-
-geändert
-
-KB 06.06.2015
-
-§ 4 Abs. 1
-
-13.10.2010
-
-01.01.2011
-
-geändert
-
--
-
-§ 4 Abs. 3
-
-13.10.2010
-
-01.01.2011
-
-geändert
-
--
-
-§5
-
-13.10.2010
-
-01.01.2011
-
-totalrevidiert
-
--
-
-§ 6 Abs. 1
-
-15.09.1999
-
-31.10.1999
-
-geändert
-
--
-
-§ 6 Abs. 3
-
-03.06.2015
-
-01.07.2016
-
-geändert
-
-KB 06.06.2015
-
-§ 7 Abs. 2
-
-15.09.1999
-
-31.10.1999
-
-geändert
-
--
-
-§ 10 Abs. 2
-
-03.06.2015
-
-01.07.2016
-
-eingefügt
-
-KB 06.06.2015
-
-§ 12
-
-13.10.2010
-
-01.01.2011
-
-totalrevidiert
-
--
-
-§ 12 Abs. 2
-
-03.06.2015
-
-01.07.2016
-
-geändert
-
-KB 06.06.2015
-
-§ 13
-
-13.10.2010
-
-01.01.2011
-
-totalrevidiert
-
--
-
-Titel F.
-
-13.10.2010
-
-01.01.2011
-
-eingefügt
-
--
-
-§ 14
-
-13.10.2010
-
-01.01.2011
-
-totalrevidiert
-
--
-
-§ 15
-
-13.10.2010
-
-01.01.2011
-
-totalrevidiert
-
--
-
-§ 16
-
-13.10.2010
-
-01.01.2011
-
-totalrevidiert
-
--
-
-§ 17
-
-13.10.2010
-
-01.01.2011
-
-totalrevidiert
-
--
-
-§ 18
-
-13.10.2010
-
-01.01.2011
-
-totalrevidiert
-
--
-
-Titel G.
-
-13.10.2010
-
-01.01.2011
-
-geändert
-
--
-
-§ 19
-
-13.10.2010
-
-01.01.2011
-
-totalrevidiert
-
--
-
-§ 20
-
-13.10.2010
-
-01.01.2011
-
-aufgehoben
-
--
-
-§ 21
-
-13.10.2010
-
-01.01.2011
-
-aufgehoben
-
--
-
-§ 22 Abs. 1, lit. b)
-
-13.10.2010
-
-01.01.2011
-
-geändert
-
--
-
-Titel III.
-
-09.02.2014
-
-10.02.2014
-
-eingefügt
-
--
-
-§ 24
-
-09.02.2014
-
-10.02.2014
-
-eingefügt
-
--
-
-§ 25
-
-09.02.2014
-
-10.02.2014
-
-eingefügt
-
--
-
-bis
-
-7
+[^1]: SR 101
+[^2]: SG 111.100
+[^3]: SR 151.1
+[^4]: SR 272
+[^5]: SG 154.100
