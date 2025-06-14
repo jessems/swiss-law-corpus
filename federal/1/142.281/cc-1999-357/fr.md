@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/357"
 title: "Ordonnance du 11 août 1999 sur l'exécution du renvoi et de l'expulsion d'étrangers (OERE)"
 short: "OERE"
 lang: "fr"
-version: "2025-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/357/20250401/fr/xml/fedlex-data-admin-ch-eli-cc-1999-357-20250401-fr-xml-6.xml"
+version: "2025-06-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/357/20250615/fr/xml/fedlex-data-admin-ch-eli-cc-1999-357-20250615-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur l’exécution du renvoi et de l’expulsion d’étrangers
 
 (OERE)
 
-du 11 août 1999 (État le 1<sup>er</sup> avril 2025)
+du 11 août 1999 (État le 15 juin 2025)
 
 Le Conseil fédéral suisse,
 
@@ -630,13 +630,13 @@ Annexe 1
 
 ## Légende
 
-Niveaux d’accès:
+Niveaux d’accès
 
 - A Consulter en ligne
 - B Traiter
 - Vide Pas d’accès
 
-Unités organisationnelles:
+Unités organisationnelles
 
 - Air Collaborateurs externes mandatés par le SEM dans le domaine de l’organisation des départs
 - AVR Collaborateurs d’organisations non gouvernementales mandatées par le SEM ou un canton pour des tâches dans le domaine de l’aide au retour
@@ -836,6 +836,8 @@ Unités organisationnelles:
 | Indications complémentaires relatives à la parenté (type de relation, domicile et numéro de téléphone) dans l’État d’origine ou un État tiers | B | B |  | B |  |  | A | B | B |  |  |  |  | B |
 | 4. Données techniques en lien avec les activités d’identification et d’obtention de documents |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Pays sollicité | B | B | A | A |  |  | A | A | A | A |  | A |  | A |
+| eRCMS (oui / non) | B | B | A | A |  |  | A | A | A | A |  | A |  | A |
+| Numéro de cas eRCMS | B | B | A | A |  |  | A | A | A | A |  | A |  | A |
 | Date de début de la démarche d’identification ou d’obtention de documents | B | B | A | A |  | A | A | A | A | A |  | A |  | A |
 | Date des rappels | B | B |  |  |  |  |  | A |  |  |  |  |  |  |
 | Date du délai de réponse | B | B |  |  |  |  |  | A |  |  |  |  |  |  |
@@ -966,33 +968,37 @@ Unités organisationnelles:
 | Accompagnement nécessaire | B | B | A | A |  |  |  | A |  | A | A | B | A |  |
 | Type d’accompagnement | B | B | A | A |  |  |  | A |  | A | A | B | A |  |
 | Nombre d’accompagnants à prévoir | B | B | A | A |  |  |  | A |  | A | A | B | A |  |
+| Justification du nombre d’accompagnants | B | B | A | A |  |  |  | B | B | B |  | B | B | B |
 | Autres mesures à prévoir | B | B | A | A |  |  |  | A |  | A | A | B | A |  |
 | 8. Données médicales concernant la personne principale et les membres de sa famille |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Liste, nombre et spécialisation des médecins contactés | B | A | A | B |  |  |  | B |  | B |  |  | B |  |
+| Date, statut et résultat de la transmission des données | B | A | A | B |  |  |  | B |  | B |  |  | B |  |
+| Unité et sigle du destinataire des documents médicaux | B | A | A | B |  |  |  | B |  | B |  |  | A |  |
 | Questions relatives à l’état de santé posées et examens médicaux nécessaires effectués | B | A | A | B |  |  |  | B | B | B |  | A | A | B |
 | Indications concernant des problèmes de santé | B | A | A | B |  |  |  | B | B | B |  | A | A | B |
 | Rapports médicaux disponibles lors de la demande (oui/non) | B | B | A | B |  |  |  | B | B | B |  | A | A | B |
 | Indications concernant des mesures et moyens auxiliaires nécessaires | B | A | A | B |  |  |  | B | B | B |  | A | A | B |
 | Détail des mesures et moyens auxiliaires nécessaires | B | A | A | B |  |  |  | B | B | B |  | A | A | B |
 | 9. Examen des données médicales concernant la personne principale et les membres de sa famille |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Évaluation de l’aptitude au transport nécessaire | B | B | A | A |  |  |  | A | A | A |  |  | A | A |
-| Numéro du mandat d’évaluation | B | B | A | A |  |  |  | A | A | A |  |  | A | A |
-| Priorité du mandat d’évaluation | B | B | A | A |  |  |  | A | A | A |  |  | A | A |
-| Type d’engagement | B | B | A | A |  |  |  | A | A | A |  |  | A | A |
-| Destination | B | B | A | A |  |  |  | A | A | A |  |  | A | A |
-| Domaine juridique | B | B | A | A |  |  |  | A | A | A |  |  | A | A |
-| Identité de la personne à évaluer | B | B | A | A |  |  |  | A | A | A |  |  | A | A |
-| Membre d’un groupe familial voyageant ensemble (oui/non) | B | B | A | B |  |  |  | B | B | B |  |  | A | B |
-| Emplacement de la personne à évaluer | B | B | A | A |  |  |  | A | A | A |  |  | A | A |
-| Date de la demande d’annonce de vol | B | B | A | A |  |  |  | A | A | A |  |  | A | A |
-| Canton en charge de la demande | B | B | A | A |  |  |  | A | A | A |  |  | A | A |
-| Autorité ayant présenté la demande | B | B | A | A |  |  |  | A | A | A |  |  | A | A |
-| Interlocuteurs au SEM et au canton qui présente la demande | B | B | A | A |  |  |  | A | A | A |  |  | A | A |
-| Coordonnées (téléphone, y compris permanence téléphonique, courriel) | B | B | A | A |  |  |  | A | A | A |  |  | A | A |
-| Liste, nombre et provenance des documents remis pour évaluation | B | B |  |  |  |  |  | A |  |  |  |  | A |  |
-| Destinataire du mandat d’évaluation (adresse, données de contact) | B | B | A |  |  |  |  | A |  |  |  |  | A |  |
-| Date et heure de transmission du mandat d’évaluation | B | A | A |  |  |  |  | A |  |  |  |  | A |  |
-| Identifiant de la personne ayant transmis le mandat | B | A | A |  |  |  |  | A |  |  |  |  | A |  |
-| Documents complémentaires nécessaires à l’évaluation | B | B | A |  |  |  |  | A |  |  |  |  | B |  |
+| Évaluation de l’aptitude au transport nécessaire | B | B | A | B |  |  |  | B | A | B |  | A | B | A |
+| Numéro du mandat d’évaluation | B | B | A | A |  |  |  | A | A | A |  | A | A | A |
+| Priorité du mandat d’évaluation | B | B | A | B |  |  |  | B | A | B |  | A | A | A |
+| Type d’engagement | B | B | A | A |  |  |  | A | A | A |  | A | A | A |
+| Destination | B | B | A | A |  |  |  | A | A | A |  | A | A | A |
+| Domaine juridique | B | B | A | B |  |  |  | B | A | B |  | A | A | A |
+| Identité de la personne à évaluer | B | B | A | A |  |  |  | A | A | A |  | A | A | A |
+| Membre d’un groupe familial voyageant ensemble (oui/non) | B | B | A | B |  |  |  | B | B | B |  | A | A | B |
+| Emplacement de la personne à évaluer | B | B | A | B |  |  |  | B | A | B |  | A | A | A |
+| Date de la demande d’annonce de vol | B | B | A | A |  |  |  | A | A | A |  | A | A | A |
+| Canton en charge de la demande | B | B | A | A |  |  |  | A | A | A |  | A | A | A |
+| Autorité ayant présenté la demande | B | B | A | A |  |  |  | A | A | A |  | A | A | A |
+| Interlocuteurs au SEM et au canton qui présente la demande | B | B | A | A |  |  |  | A | A | A |  | A | A | A |
+| Coordonnées (téléphone, y compris permanence téléphonique, courriel) | B | B | A | B |  |  |  | B | A | B |  | A | A | A |
+| Liste, nombre et provenance des documents remis pour évaluation | B | B | A | A |  |  |  | A |  | A |  | A | B |  |
+| Destinataire du mandat d’évaluation (adresse, données de contact) | B | B | A | B |  |  |  | B |  | B |  | A | A |  |
+| Date et heure de transmission du mandat d’évaluation | B | A | A | A |  |  |  | A |  | A |  | A | A |  |
+| Identifiant de la personne ayant transmis le mandat | B | A | A | A |  |  |  | A |  | A |  | A | A |  |
+| Documents complémentaires nécessaires à l’évaluation | B | B | A | A |  |  |  | A |  | A |  | A | B |  |
 | Date et heure de réception de l’évaluation | B | A | A | A |  |  |  | A | A | A | A | A | B | A |
 | Résultat et durée de validité de l’évaluation | B | B | A | A |  |  |  | A | A | A | A | A | B | A |
 | Cas médical (oui/non) | B | B | A | A |  |  |  | A | A | A | A | A | B | A |
@@ -1005,12 +1011,12 @@ Unités organisationnelles:
 | Danger pour les autres (oui/non) | B | B | A | A |  |  |  | A | A | A | A | A | B | A |
 | Indications, mesures, mesures de précaution pour l’organisation au sol, prise en charge au moment du départ | B | B | A | A |  |  |  | A | A | A | A | A | B | A |
 | Facteur de coût | B | B | A |  |  |  |  |  |  |  |  |  | B |  |
-| Identifiant de la personne ayant transmis le résultat de l’évaluation | B | A | A | A |  |  |  | A | A | A | A |  | A | A |
-| Grossesse (oui/non) | B | B | A |  |  |  |  |  |  |  |  |  | B |  |
-| Date prévue d’atteinte de la 32<sup>e</sup> semaine de grossesse | B | B | A |  |  |  |  |  |  |  |  |  | B |  |
+| Identifiant de la personne ayant transmis le résultat de l’évaluation | B | A | A | A |  |  |  | A | A | A | A | A | A | A |
+| Grossesse (oui/non) | B | B | A | A |  |  |  | A |  | A |  | A | B |  |
+| Date prévue d’atteinte de la 32<sup>e</sup> semaine de grossesse | B | B | A | A |  |  |  | A |  | A |  | A | B |  |
 | Controlling – cas sélectionné (oui/non) | B | B | A |  |  |  |  |  |  |  |  |  |  |  |
 | Controlling de l’accompagnement médical (oui/non) | B | B | A |  |  |  |  |  |  |  |  |  |  |  |
-| Décomptes des frais d’évaluation de l’aptitude au transport | B | B | B |  |  |  |  |  |  |  |  |  | B |  |
+| Décomptes des frais d’évaluation de l’aptitude au transport | B | B | B | A |  |  |  | A |  | A |  |  | B |  |
 | 10. Données complémentaires sur les documents d’identité |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Type de document | B | B | A | B |  |  |  | B | B | B | A | A |  | B |
 | Autorité établissant le document | B | B | A | B |  |  |  | B | B | B | A | A |  | B |
@@ -1021,7 +1027,7 @@ Unités organisationnelles:
 | Date de remise du document à la personne | B | B | A | B |  |  |  | B | B | B | B | B |  | B |
 | Signature électronique du reçu de réception du document | B | B | A | B |  |  |  | B | B | B | B | B |  | B |
 | Copie du reçu de réception du document | B | B | A | B |  |  |  | B | B | B | B | B |  | B |
-| 11. Données relatives aux versements à l’aéroport |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 11. Données relatives aux versements |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Indemnité de voyage Confédération (selon art. 59*a* de l’ordonnance 2 du 11 août 1999 sur l’asile relative au financement, OA 2[^137]) | B | B | A | B |  |  |  | B | B | B | A | A |  | B |
 | Montant de l’indemnité de voyage Confédération en francs | B | B | A | B |  |  |  | B | B | B | A | A |  | B |
 | Date et heure de l’octroi | B | A | A | A |  |  |  | A | A | B | A | A |  | A |
@@ -1042,7 +1048,8 @@ Unités organisationnelles:
 | Montant de l’aide au retour Canton en francs | B | B | A | B |  |  |  | B | B | A | A | A |  | B |
 | Date et heure de l’octroi | B | A | A | B |  |  |  | B | B | A | A | A |  | B |
 | Validation du versement à effectuer | B | B | A | B |  |  |  | B | B | A | A | A |  | B |
-| Montant total à verser par swissREPAT en francs | B | B | A | B |  |  |  | B | B | B | A | A |  | B |
+| Instance responsable du versement | B | B | A | B |  |  |  | B | B | A | A | A |  | B |
+| Montant total à verser en francs | B | B | A | B |  |  |  | B | B | B | A | A |  | B |
 | Monnaie des versements à effectuer (CHF/USD/EUR) | B | B | A | B |  |  |  | B | B | B | A | B |  | B |
 | 12. Données relatives aux versements effectués (à l’aéroport ou ailleurs) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Dates des versements effectués | B | B | A | A |  |  |  | A | A | B | B | B |  | A |
@@ -1057,6 +1064,7 @@ Unités organisationnelles:
 | Durée des accompagnements | B | B | A |  |  |  |  | B | B | B |  | B | B | B |
 | Nom, prénom des accompagnants | B | B | A |  |  |  |  | B | B | B |  | B | B | B |
 | Date de naissance, sexe et nationalité des accompagnants | B | B | A |  |  |  |  | B | B | B |  | B | B | B |
+| Souhaits particuliers des accompagnants | B | B | A |  |  |  |  | B | B | B |  | B | B | B |
 | Numéro de téléphone de piquet des accompagnants | B | B | A |  |  |  |  | B | B | B |  | B | B | B |
 | Courriel des accompagnants | B | B | A |  |  |  |  | B | B | B |  | B | B | B |
 | Type de document de voyage des accompagnants | B | B | A |  |  |  |  | B | B | B |  | B | B | B |
@@ -1186,6 +1194,22 @@ Unités organisationnelles:
 | Date de fin du remboursement | B | B | B | A |  |  |  |  |  |  |  |  |  |  |
 | 9. Données de référence |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Données de référence | B | B | A | A |  |  |  |  |  |  |  |  |  |  |
+| VI. Frais de départ et d’exécution du renvoi de la personne principale et des membres de sa famille |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 1. Données de base spécifiques à la demande de remboursement |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Canton - instance présentant la demande | B | A | B |  |  |  |  | B | B | B | B |  | B | B |
+| Interlocuteur au canton présentant la demande | B | A | B |  |  |  |  | B | B | B | B |  | B | B |
+| Interlocuteur au SEM en charge de la demande | B | A | B |  |  |  |  | B | B | B | B |  | B | B |
+| Date de la demande de remboursement | B | A | B |  |  |  |  | B | B | B | B |  | B | B |
+| Données des ordres de paiement de l’instance demandant le remboursement | B | A | B |  |  |  |  | B | B | B | B |  | B | B |
+| Catégories de frais de départ et d’exécution du renvoi | B | A | B |  |  |  |  | B | B | B | B |  | B | B |
+| Montants des forfaits | B | A | B |  |  |  |  | A | A | A | A |  | A | A |
+| Détails des frais et montants | B | A | B |  |  |  |  | B | B | B | B |  | B | B |
+| Totaux des différentes catégories de frais | B | A | B |  |  |  |  | B | B | B | B |  | B | B |
+| Montants des différentes catégories de frais déjà remboursés | B | A | B |  |  |  |  | B | B | B | B |  | B | B |
+| Décompte des frais relatifs aux accompagnements effectués, y compris les noms et prénoms des accompagnants | B | A | B |  |  |  |  | B | B | B | B |  | B | B |
+| Décompte du nombre de jours de détention administrative effectués | B | A | B |  |  |  |  | B |  | B |  |  |  |  |
+| Remarques en lien avec la demande de remboursement | B | A | B |  |  |  |  | B | B | B | B |  | B | B |
+| Pièces justificatives annexées à la demande | B | B | B |  |  |  |  | B | B | B | B |  | B | B |
 
 Annexe 2
 

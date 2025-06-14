@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/357"
 title: "Ordinanza dell' 11 agosto 1999 concernente l'esecuzione dell'allontanamento e dell'espulsione di stranieri (OEAE)"
 short: "OEAE"
 lang: "it"
-version: "2025-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/357/20250401/it/xml/fedlex-data-admin-ch-eli-cc-1999-357-20250401-it-xml-6.xml"
+version: "2025-06-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/357/20250615/it/xml/fedlex-data-admin-ch-eli-cc-1999-357-20250615-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente l’esecuzione dell’allontanamento <br>e dell’espul
 
 (OEAE)
 
-dell’11 agosto 1999 (Stato 1° aprile 2025)
+dell’11 agosto 1999 (Stato 15 giugno 2025)
 
 Il Consiglio federale svizzero,
 
@@ -630,13 +630,13 @@ Allegato 1
 
 ## Legenda
 
-Livelli d’accesso:
+Livelli d’accesso
 
 - A Consultazione in rete
 - B Trattamento
 - Vuoto: Nessun accesso
 
-Unità organizzative:
+Unità organizzative
 
 - Air Collaboratori esterni incaricati dalla SEM nel settore dell’organizzazione delle partenze
 - AVR Collaboratori di organizzazioni non governative incaricate dalla SEM o da un Cantone per assumere i compiti nel settore dell’aiuto al ritorno
@@ -644,7 +644,7 @@ Unità organizzative:
 - CP Autorità cantonali di polizia incaricate dell’esecuzione del ritorno (anche presso gli aeroporti)
 - CVR Servizi cantonali di consulenza al ritorno
 - MEDI Collaboratori esterni incaricati di valutare l’idoneità al trasporto e di eseguire l’accompagnamento medico
-- MIGRA Uffici cantonali e comunali preposti alla migrazione - Ritorno
+- MIGRA Uffici cantonali e comunali preposti alla migrazione – Ritorno
 - SEM Segreteria di Stato della migrazione
 - – I Pianificazione e risorse / Fornitori di prestazioni informatiche
 - – II Collaboratore specialista della Divisione Ritorno (compreso swissREPAT)
@@ -836,6 +836,8 @@ Unità organizzative:
 | Indicazioni complementari sul parente (tipo di relazione, domicilio e numero di telefono) nello Stato d’origine o nello Stato terzo | B | B |  | B |  |  | A | B | B |  |  |  |  | B |
 | 4. Dati tecnici relativi alle attività d’identificazione e di ottenimento di documenti |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Paese richiesto | B | B | A | A |  |  | A | A | A | A |  | A |  | A |
+| eRCMS (sì / no) | B | B | A | A |  |  | A | A | A | A |  | A |  | A |
+| Numero del caso eRCMS | B | B | A | A |  |  | A | A | A | A |  | A |  | A |
 | Data dell’inizio della procedura d’identificazione o di ottenimento di documenti | B | B | A | A |  | A | A | A | A | A |  | A |  | A |
 | Data dei richiami | B | B |  |  |  |  |  | A |  |  |  |  |  |  |
 | Termine di risposta | B | B |  |  |  |  |  | A |  |  |  |  |  |  |
@@ -966,33 +968,37 @@ Unità organizzative:
 | Accompagnamento necessario | B | B | A | A |  |  |  | A |  | A | A | B | A |  |
 | Tipo d’accompagnamento | B | B | A | A |  |  |  | A |  | A | A | B | A |  |
 | Numero di accompagnatori da prevedere | B | B | A | A |  |  |  | A |  | A | A | B | A |  |
+| Giustificazione del numero di accompagnatori | B | B | A | A |  |  |  | B | B | B |  | B | B | B |
 | Altre misure da prevedere | B | B | A | A |  |  |  | A |  | A | A | B | A |  |
 | 8. Dati medici concernenti la persona principale e i membri della sua famiglia |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Questioni relative allo stato di salute poste e esami medici necessari effettuati | B | A | A | B |  |  |  | B | B | B |  | A | A | B |
+| Elenco, numero e specializzazione dei medici contattati | B | A | A | B |  |  |  | B |  | B |  |  | B |  |
+| Data, statuto e risultato della comunicazione dei dati | B | A | A | B |  |  |  | B |  | B |  |  | B |  |
+| Unità e sigla del destinatario degli atti medici | B | A | A | B |  |  |  | B |  | B |  |  | A |  |
+| Domande poste relative allo stato di salute ed esami medici necessari effettuati | B | A | A | B |  |  |  | B | B | B |  | A | A | B |
 | Indicazioni concernenti problemi di salute | B | A | A | B |  |  |  | B | B | B |  | A | A | B |
 | Rapporti medici disponibili al momento della domanda (sì/no) | B | B | A | B |  |  |  | B | B | B |  | A | A | B |
 | Indicazioni concernenti misure e mezzi ausiliari necessari | B | A | A | B |  |  |  | B | B | B |  | A | A | B |
 | Dettagli delle misure e dei mezzi ausiliari necessari | B | A | A | B |  |  |  | B | B | B |  | A | A | B |
 | 9. Esame dei dati medici concernenti la persona principale e i membri della sua famiglia |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Valutazione dell’idoneità al trasporto necessaria | B | B | A | A |  |  |  | A | A | A |  |  | A | A |
-| Numero del mandato di valutazione | B | B | A | A |  |  |  | A | A | A |  |  | A | A |
-| Priorità del mandato di valutazione | B | B | A | A |  |  |  | A | A | A |  |  | A | A |
-| Tipo d’impiego | B | B | A | A |  |  |  | A | A | A |  |  | A | A |
-| Destinazione | B | B | A | A |  |  |  | A | A | A |  |  | A | A |
-| Ambito giuridico | B | B | A | A |  |  |  | A | A | A |  |  | A | A |
-| Identità della persona da valutare | B | B | A | A |  |  |  | A | A | A |  |  | A | A |
-| Membro di un gruppo familiare che viaggia contemporaneamente (sì/no) | B | B | A | B |  |  |  | B | B | B |  |  | A | B |
-| Ubicazione della persona da valutare | B | B | A | A |  |  |  | A | A | A |  |  | A | A |
-| Data della domanda di annuncio del volo | B | B | A | A |  |  |  | A | A | A |  |  | A | A |
-| Cantone competente per la domanda | B | B | A | A |  |  |  | A | A | A |  |  | A | A |
-| Autorità che ha presentato la domanda | B | B | A | A |  |  |  | A | A | A |  |  | A | A |
-| Interlocutore presso la SEM e presso il Cantone richiedente | B | B | A | A |  |  |  | A | A | A |  |  | A | A |
-| Coordinate (telefono, compreso il servizio di permanenza telefonica, indirizzo di posta elettronica) | B | B | A | A |  |  |  | A | A | A |  |  | A | A |
-| Elenco, numero e origine dei documenti consegnati per la valutazione | B | B |  |  |  |  |  | A |  |  |  |  | A |  |
-| Destinatario del mandato di valutazione (indirizzo, dati di contatto) | B | B | A |  |  |  |  | A |  |  |  |  | A |  |
-| Data e ora della trasmissione del mandato di valutazione | B | A | A |  |  |  |  | A |  |  |  |  | A |  |
-| Identificatore della persona che ha trasmesso il mandato | B | A | A |  |  |  |  | A |  |  |  |  | A |  |
-| Documenti complementari necessari per la valutazione | B | B | A |  |  |  |  | A |  |  |  |  | B |  |
+| Valutazione dell’idoneità al trasporto necessaria | B | B | A | B |  |  |  | B | A | B |  | A | B | A |
+| Numero del mandato di valutazione | B | B | A | A |  |  |  | A | A | A |  | A | A | A |
+| Priorità del mandato di valutazione | B | B | A | B |  |  |  | B | A | B |  | A | A | A |
+| Tipo d’impiego | B | B | A | A |  |  |  | A | A | A |  | A | A | A |
+| Destinazione | B | B | A | A |  |  |  | A | A | A |  | A | A | A |
+| Ambito giuridico | B | B | A | B |  |  |  | B | A | B |  | A | A | A |
+| Identità della persona da valutare | B | B | A | A |  |  |  | A | A | A |  | A | A | A |
+| Membro di un gruppo familiare che viaggia contemporaneamente (sì/no) | B | B | A | B |  |  |  | B | B | B |  | A | A | B |
+| Ubicazione della persona da valutare | B | B | A | B |  |  |  | B | A | B |  | A | A | A |
+| Data della domanda di annuncio del volo | B | B | A | A |  |  |  | A | A | A |  | A | A | A |
+| Cantone competente per la domanda | B | B | A | A |  |  |  | A | A | A |  | A | A | A |
+| Autorità che ha presentato la domanda | B | B | A | A |  |  |  | A | A | A |  | A | A | A |
+| Interlocutore presso la SEM e presso il Cantone richiedente | B | B | A | A |  |  |  | A | A | A |  | A | A | A |
+| Coordinate (telefono, compreso il servizio di permanenza telefonica, indirizzo di posta elettronica) | B | B | A | B |  |  |  | B | A | B |  | A | A | A |
+| Elenco, numero e origine dei documenti consegnati per la valutazione | B | B | A | A |  |  |  | A |  | A |  | A | B |  |
+| Destinatario del mandato di valutazione (indirizzo, dati di contatto) | B | B | A | B |  |  |  | B |  | B |  | A | A |  |
+| Data e ora della trasmissione del mandato di valutazione | B | A | A | A |  |  |  | A |  | A |  | A | A |  |
+| Identificatore della persona che ha trasmesso il mandato | B | A | A | A |  |  |  | A |  | A |  | A | A |  |
+| Documenti complementari necessari per la valutazione | B | B | A | A |  |  |  | A |  | A |  | A | B |  |
 | Data e ora della ricezione della valutazione | B | A | A | A |  |  |  | A | A | A | A | A | B | A |
 | Risultato e durata di validità della valutazione | B | B | A | A |  |  |  | A | A | A | A | A | B | A |
 | Caso medico (sì/no) | B | B | A | A |  |  |  | A | A | A | A | A | B | A |
@@ -1005,12 +1011,12 @@ Unità organizzative:
 | Pericoli per gli altri (sì/no) | B | B | A | A |  |  |  | A | A | A | A | A | B | A |
 | Indicazioni, misure, misure di precauzione per l’organizzazione al suolo, presa in carico al momento della partenza | B | B | A | A |  |  |  | A | A | A | A | A | B | A |
 | Fattore costi | B | B | A |  |  |  |  |  |  |  |  |  | B |  |
-| Identificatore della persona che ha trasmesso il risultato della valutazione | B | A | A | A |  |  |  | A | A | A | A |  | A | A |
-| Gravidanza (sì/no) | B | B | A |  |  |  |  |  |  |  |  |  | B |  |
-| Data prevista di raggiungimento della 32<sup>a</sup> settimana di gravidanza | B | B | A |  |  |  |  |  |  |  |  |  | B |  |
+| Identificatore della persona che ha trasmesso il risultato della valutazione | B | A | A | A |  |  |  | A | A | A | A | A | A | A |
+| Gravidanza (sì/no) | B | B | A | A |  |  |  | A |  | A |  | A | B |  |
+| Data prevista di raggiungimento della 32<sup>a</sup> settimana di gravidanza | B | B | A | A |  |  |  | A |  | A |  | A | B |  |
 | Controlling – caso selezionato (sì/no) | B | B | A |  |  |  |  |  |  |  |  |  |  |  |
 | Controlling dell’accompagnamento medico (sì/no) | B | B | A |  |  |  |  |  |  |  |  |  |  |  |
-| Conteggio delle spese per la valutazione dell’idoneità al trasporto | B | B | B |  |  |  |  |  |  |  |  |  | B |  |
+| Conteggio delle spese per la valutazione dell’idoneità al trasporto | B | B | B | A |  |  |  | A |  | A |  |  | B |  |
 | 10. Dati complementari sui documenti d’identità |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Tipo di documento | B | B | A | B |  |  |  | B | B | B | A | A |  | B |
 | Autorità che rilasciato del documento | B | B | A | B |  |  |  | B | B | B | A | A |  | B |
@@ -1021,7 +1027,7 @@ Unità organizzative:
 | Data della consegna del documento alla persona | B | B | A | B |  |  |  | B | B | B | B | B |  | B |
 | Firma elettronica della ricevuta del documento | B | B | A | B |  |  |  | B | B | B | B | B |  | B |
 | Copia della ricevuta del documento | B | B | A | B |  |  |  | B | B | B | B | B |  | B |
-| 11. Dati relativi ai versamenti all’aeroporto |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 11. Dati relativi ai versamenti |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Indennità di viaggio Confederazione (ai sensi dell’art. 59*a* dell’ordinanza 2 dell’11 agosto 1999[^130] sull’asilo relativa alle questioni finanziarie, OAsi 2) | B | B | A | B |  |  |  | B | B | B | A | A |  | B |
 | Importo dell’indennità di viaggio Confederazione in franchi | B | B | A | B |  |  |  | B | B | B | A | A |  | B |
 | Data e ora della concessione | B | A | A | A |  |  |  | A | A | B | A | A |  | A |
@@ -1042,7 +1048,8 @@ Unità organizzative:
 | Importo dell’aiuto al ritorno Cantone in franchi | B | B | A | B |  |  |  | B | B | A | A | A |  | B |
 | Data e ora della concessione | B | A | A | B |  |  |  | B | B | A | A | A |  | B |
 | Convalida del versamento da effettuare | B | B | A | B |  |  |  | B | B | A | A | A |  | B |
-| Importo totale da versare da parte di swissREPAT in franchi | B | B | A | B |  |  |  | B | B | B | A | A |  | B |
+| Ente responsabile del versamento | B | B | A | B |  |  |  | B | B | A | A | A |  | B |
+| Importo totale da versare in franchi | B | B | A | B |  |  |  | B | B | B | A | A |  | B |
 | Valuta dei versamenti da effettuare (CHF/USD/EUR) | B | B | A | B |  |  |  | B | B | B | A | B |  | B |
 | 12. Dati relativi ai versamenti effettuati (all’aeroporto o altrove) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Data dei versamenti effettuati | B | B | A | A |  |  |  | A | A | B | B | B |  | A |
@@ -1057,6 +1064,7 @@ Unità organizzative:
 | Durata degli accompagnamenti | B | B | A |  |  |  |  | B | B | B |  | B | B | B |
 | Cognome e nome degli accompagnatori | B | B | A |  |  |  |  | B | B | B |  | B | B | B |
 | Data di nascita, sesso e nazionalità degli accompagnatori | B | B | A |  |  |  |  | B | B | B |  | B | B | B |
+| Desideri particolari degli accompagnatori | B | B | A |  |  |  |  | B | B | B |  | B | B | B |
 | Numero telefonico di picchetto degli accompagnatori | B | B | A |  |  |  |  | B | B | B |  | B | B | B |
 | Indirizzo e-mail degli accompagnatori | B | B | A |  |  |  |  | B | B | B |  | B | B | B |
 | Tipo di documento di viaggio degli accompagnatori | B | B | A |  |  |  |  | B | B | B |  | B | B | B |
@@ -1101,7 +1109,7 @@ Unità organizzative:
 | Indicazioni relative ai beneficiari minorenni inclusi | B | B |  | B |  |  |  | B | B |  |  |  |  | B |
 | Genere di domanda di aiuto al ritorno eRetour | B | B | A | B |  |  |  | B | B |  |  |  |  | B |
 | Codice della domanda di aiuto al ritorno SIMIC | B | B | A | B |  |  |  | A | A |  |  |  |  | A |
-| Aiuto al ritorno già percepito (sì/no) | B | ~~A~~B | A | B |  |  |  | A | A |  |  |  |  | A |
+| Aiuto al ritorno già percepito (sì/no) | B | AB | A | B |  |  |  | A | A |  |  |  |  | A |
 | Protezione disponibile (sì/no) | B | B | A | B |  |  |  | B | B |  |  |  |  | B |
 | Data di riattivazione della domanda | B | B | A | B |  |  |  | A | A |  |  |  |  | A |
 | 3. Dati specifici alla domanda di aiuto al ritorno individuale |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -1186,6 +1194,22 @@ Unità organizzative:
 | Data della fine del rimborso | B | B | B | A |  |  |  |  |  |  |  |  |  |  |
 | 9. Dati di riferimento |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Dati di riferimento | B | B | A | A |  |  |  |  |  |  |  |  |  |  |
+| VI. Spese di partenza e di esecuzione dell’allontanamento della persona principale e dei suoi familiari |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 1. Dati di base specifici della domanda di rimborso |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Cantone – ente che presenta la domanda | B | A | B |  |  |  |  | B | B | B | B |  | B | B |
+| Interlocutore presso il Cantone che presenta la domanda | B | A | B |  |  |  |  | B | B | B | B |  | B | B |
+| Interlocutore presso la SEM incaricato della domanda | B | A | B |  |  |  |  | B | B | B | B |  | B | B |
+| Data della domanda di rimborso | B | A | B |  |  |  |  | B | B | B | B |  | B | B |
+| Dati degli ordini di pagamento dell’ente che chiede il rimborso | B | A | B |  |  |  |  | B | B | B | B |  | B | B |
+| Categorie delle spese di partenza e di esecuzione dell’allontanamento | B | A | B |  |  |  |  | B | B | B | B |  | B | B |
+| Importo delle somme forfettarie | B | A | B |  |  |  |  | A | A | A | A |  | A | A |
+| Dettagli delle spese e degli importi | B | A | B |  |  |  |  | B | B | B | B |  | B | B |
+| Totali delle varie categorie di spese | B | A | B |  |  |  |  | B | B | B | B |  | B | B |
+| Importi delle varie categorie di spese già rimborsati | B | A | B |  |  |  |  | B | B | B | B |  | B | B |
+| Conteggio dei costi relativi agli accompagnamenti effettuati, con indicazione del cognome e del nome degli accompagnatori | B | A | B |  |  |  |  | B | B | B | B |  | B | B |
+| Conteggio del numero di giorni di carcerazione amministrativa effettuati | B | A | B |  |  |  |  | B |  | B |  |  |  |  |
+| Osservazioni correlate alla domanda di rimborso | B | A | B |  |  |  |  | B | B | B | B |  | B | B |
+| Giustificativi allegati alla domanda | B | B | B |  |  |  |  | B | B | B | B |  | B | B |
 
 Allegato 2
 
@@ -1234,129 +1258,129 @@ Gli accordi di associazione a Schengen comprendono gli accordi seguenti:
 [^2]: Il titolo è stato adattato in applicazione dell’art. 12 cpv. 2 della LF del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2019. Di detta mod. è tenuto conto in tutto il presente testo.
 [^3]: RS 142.31
 [^4]: RS 172.010
-[^5]: Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5567).
-[^6]: Nuovo testo giusta il n. I dell’O del 1° mar. 2006, in vigore dal 1° apr. 2006 (RU 2006 927).
-[^7]: Nuovo testo giusta il n. I dell’O del 29 giu. 2022, in vigore dal 1° set. 2022 (RU 2022 458).
+[^5]: Nuovo testo giusta la cifra I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5567).
+[^6]: Nuovo testo giusta la cifra I dell’O del 1° mar. 2006, in vigore dal 1° apr. 2006 (RU 2006 927).
+[^7]: Nuovo testo giusta la cifra I dell’O del 29 giu. 2022, in vigore dal 1° set. 2022 (RU 2022 458).
 [^8]: RS 311.0
 [^9]: RS 321.0
-[^10]: Nuovo testo giusta il n. I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2849).
-[^11]: Introdotto dal n. I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2849).
-[^12]: Introdotto dal n. I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2849).
-[^13]: Nuovo testo giusta il n. I dell’O del 1° mar. 2006, in vigore dal 1° apr. 2006 (RU 2006 927).
-[^14]: Nuovo testo giusta il n. I 3 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
-[^15]: Nuovo testo giusta il n. I dell’O del 1° mag. 2024, in vigore dal 1° apr. 2025 (RU 2024 207).
+[^10]: Nuovo testo giusta la cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2849).
+[^11]: Introdotto dalla cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2849).
+[^12]: Introdotto dalla cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2849).
+[^13]: Nuovo testo giusta la cifra I dell’O del 1° mar. 2006, in vigore dal 1° apr. 2006 (RU 2006 927).
+[^14]: Nuovo testo giusta la cifra I 3 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
+[^15]: Nuovo testo giusta la cifra I dell’O del 1° mag. 2024, in vigore dal 1° apr. 2025 (RU 2024 207).
 [^16]: RS 142.314
-[^17]: Introdotto dal n. I dell’O del 1° mag. 2024, in vigore dal 1° apr. 2025 (RU 2024 207).
-[^18]: Introdotto dal n. I dell’O del 1° mag. 2024, in vigore dal 1° apr. 2025 (RU 2024 207).
-[^19]: Nuovo testo giusta il n. I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2849).
-[^20]: Introdotto dal n. I dell’O del 1° mar. 2006 (RU 2006 927). Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5567).
-[^21]: Nuova espr. giusta il n. I dell’O del 26 mar. 2014, in vigore dal 1° feb. 2014 (RU 2014 865). Di detta mod. é tenuto conto in tutto il presente testo.
-[^22]: Nuovo testo giusta il n. I dell’O del 1° mar. 2006, in vigore dal 1° apr. 2006 (RU 2006 927).
-[^23]: Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5567).
-[^24]: Nuovo testo giusta il n. I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2849).
-[^25]: Nuovo testo giusta il n. I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2849).
-[^26]: Nuovo testo giusta il n. I dell’O del 1° mar. 2006, in vigore dal 1° apr. 2006 (RU 2006 927).
-[^27]: Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5567).
-[^28]: Nuovo testo giusta il n. I 3 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
-[^29]: Nuovo testo giusta il n. I 3 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
-[^30]: Nuovo testo giusta il n. I 3 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
-[^31]: Nuovo testo giusta il n. I 3 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
-[^32]: Nuovo testo giusta il n. I 3 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
-[^33]: Nuovo testo giusta il n. I 3 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
-[^34]: Nuovo testo giusta il n. I dell’O del 1° mar. 2006, in vigore dal 1° apr. 2006 (RU 2006 927).
-[^35]: Nuovo testo giusta il n. I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2849).
+[^17]: Introdotto dalla cifra I dell’O del 1° mag. 2024, in vigore dal 1° apr. 2025 (RU 2024 207).
+[^18]: Introdotto dalla cifra I dell’O del 1° mag. 2024, in vigore dal 1° apr. 2025 (RU 2024 207).
+[^19]: Nuovo testo giusta la cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2849).
+[^20]: Introdotto dalla cifra I dell’O del 1° mar. 2006 (RU 2006 927). Nuovo testo giusta la cifra I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5567).
+[^21]: Nuova espr. giusta la cifra I dell’O del 26 mar. 2014, in vigore dal 1° feb. 2014 (RU 2014 865). Di detta mod. é tenuto conto in tutto il presente testo.
+[^22]: Nuovo testo giusta la cifra I dell’O del 1° mar. 2006, in vigore dal 1° apr. 2006 (RU 2006 927).
+[^23]: Nuovo testo giusta la cifra I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5567).
+[^24]: Nuovo testo giusta la cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2849).
+[^25]: Nuovo testo giusta la cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2849).
+[^26]: Nuovo testo giusta la cifra I dell’O del 1° mar. 2006, in vigore dal 1° apr. 2006 (RU 2006 927).
+[^27]: Nuovo testo giusta la cifra I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5567).
+[^28]: Nuovo testo giusta la cifra I 3 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
+[^29]: Nuovo testo giusta la cifra I 3 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
+[^30]: Nuovo testo giusta la cifra I 3 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
+[^31]: Nuovo testo giusta la cifra I 3 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
+[^32]: Nuovo testo giusta la cifra I 3 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
+[^33]: Nuovo testo giusta la cifra I 3 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
+[^34]: Nuovo testo giusta la cifra I dell’O del 1° mar. 2006, in vigore dal 1° apr. 2006 (RU 2006 927).
+[^35]: Nuovo testo giusta la cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2849).
 [^36]: RS 364.3
-[^37]: Introdotto dal n. I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2849).
-[^38]: Nuovo testo giusta il n. I dell’O del 14 giu. 2024, in vigore dal 15 lug. 2024 (RU 2024 284).
-[^39]: Nuovo testo giusta il n. I dell’O del 19 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 887).
-[^40]: Nuovo testo giusta il n. I 3 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
-[^41]: Nuovo testo giusta il n. I dell’O del 26 mar. 2014, in vigore dal 1° feb. 2014 (RU 2014 865).
-[^42]: Nuovo testo giusta il n. I dell’O del 1° mag. 2024, in vigore dal 1° giu. 2024 (RU 2024 222).
-[^43]: Abrogato dal n. I dell’O dell’8 giu. 2018, con effetto dal 1° mar. 2019 (RU 2018 2849).
-[^44]: Introdotto dal n. I dell’O del 1° mag. 2024, in vigore dal 1° giu. 2024 (RU 2024 222).
-[^45]: Introdotta dal n. I dell’O del 24 mar. 2004, in vigore dal 1° apr. 2004 (RU 2004 1649). Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5567).
+[^37]: Introdotto dalla cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2849).
+[^38]: Nuovo testo giusta la cifra I dell’O del 14 giu. 2024, in vigore dal 15 lug. 2024 (RU 2024 284).
+[^39]: Nuovo testo giusta la cifra I dell’O del 19 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 887).
+[^40]: Nuovo testo giusta la cifra I 3 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
+[^41]: Nuovo testo giusta la cifra I dell’O del 26 mar. 2014, in vigore dal 1° feb. 2014 (RU 2014 865).
+[^42]: Nuovo testo giusta la cifra I dell’O del 1° mag. 2024, in vigore dal 1° giu. 2024 (RU 2024 222).
+[^43]: Abrogato dalla cifra I dell’O dell’8 giu. 2018, con effetto dal 1° mar. 2019 (RU 2018 2849).
+[^44]: Introdotto dalla cifra I dell’O del 1° mag. 2024, in vigore dal 1° giu. 2024 ( RU 2024 222).
+[^45]: Introdotta dalla cifra I dell’O del 24 mar. 2004, in vigore dal 1° apr. 2004 (RU 2004 1649). Nuovo testo giusta la cifra I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5567).
 [^46]: Originario art. 15a.
-[^47]: Introdotto dal n. I dell’O dell’8 giu. 2018 (RU 2018 2849). Abrogato dal n. I dell’O del 1° mag. 2024, con effetto dal 1° giu. 2024 (RU 2024 222).
-[^48]: Nuovo testo giusta il n. I 3 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
-[^49]: Introdotta dal n. I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2849).
-[^50]: Introdotta dal n. I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2849).
-[^51]: Introdotto dal n. I dell’O del 7 dic. 2012, in vigore dal 1° gen. 2013 (RU 2012 6949).
-[^52]: Introdotto dal n. I dell’O del 15 ago. 2018, in vigore dal 15 set. 2018 (RU 2018 3119).
-[^53]: Introdotto dal n. I dell’O del 24 mar. 2004 (RU 2004 1649). Nuovo testo giusta il n. I dell’O del 29 giu. 2022, in vigore dal 1° set. 2022 (RU 2022 458).
-[^54]: Introdotto dal n. I dell’O del 15 ago. 2018 (RU 2018 3119). Nuovo testo giusta il n. I dell’O del 29 giu. 2022, in vigore dal 1° set. 2022 (RU 2022 458).
+[^47]: Introdotto dalla cifra I dell’O dell’8 giu. 2018 (RU 2018 2849). Abrogato dalla cifra I dell’O del 1° mag. 2024, con effetto dal 1° giu. 2024 (RU 2024 222).
+[^48]: Nuovo testo giusta la cifra I 3 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
+[^49]: Introdotta dalla cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2849).
+[^50]: Introdotta dalla cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2849).
+[^51]: Introdotto dalla cifra I dell’O del 7 dic. 2012, in vigore dal 1° gen. 2013 (RU 2012 6949).
+[^52]: Introdotto dalla cifra I dell’O del 15 ago. 2018, in vigore dal 15 set. 2018 (RU 2018 3119).
+[^53]: Introdotto dalla cifra I dell’O del 24 mar. 2004 (RU 2004 1649). Nuovo testo giusta la cifra I dell’O del 29 giu. 2022, in vigore dal 1° set. 2022 (RU 2022 458).
+[^54]: Introdotto dalla cifra I dell’O del 15 ago. 2018 (RU 2018 3119). Nuovo testo giusta la cifra I dell’O del 29 giu. 2022, in vigore dal 1° set. 2022 (RU 2022 458).
 [^55]: Regolamento (UE) 2019/1896 del Parlamento europeo e del Consiglio del 13 novembre 2019 relativo alla guardia di frontiera e costiera europea e che abroga i regolamenti (UE) n. 1052/2013 e (UE) 2016/1624, versione della GU L 295 del 14.11.2019, pag. 1.
-[^56]: Introdotto dal n. I dell’O del 24 mar. 2004 (RU 2004 1649). Nuovo testo giusta il n. I dell’O del 15 ago. 2018, in vigore dal 15 set. 2018 (RU 2018 3119).
+[^56]: Introdotto dalla cifra I dell’O del 24 mar. 2004 (RU 2004 1649). Nuovo testo giusta la cifra I dell’O del 15 ago. 2018, in vigore dal 15 set. 2018 (RU 2018 3119).
 [^57]: Cfr. nota a piè di pagina relativa all’art. 15bbis cpv. 3.
-[^58]: Nuovo testo giusta il n. I dell’O del 29 giu. 2022, in vigore dal 1° set. 2022 (RU 2022 458).
-[^59]: Introdotto dal n. I dell’O del 24 mar. 2004 (RU 2004 1649). Nuovo testo giusta il n. I dell’O del 29 giu. 2022, in vigore dal 1° set. 2022 (RU 2022 458).
+[^58]: Nuovo testo giusta la cifra I dell’O del 29 giu. 2022, in vigore dal 1° set. 2022 (RU 2022 458).
+[^59]: Introdotto dalla cifra I dell’O del 24 mar. 2004 (RU 2004 1649). Nuovo testo giusta la cifra I dell’O del 29 giu. 2022, in vigore dal 1° set. 2022 (RU 2022 458).
 [^60]: Cfr. nota a piè di pagina relativa all’art. 15bbis cpv. 3.
-[^61]: Introdotto dal n. I 2 dell’O dell’8 nov. 2006 concernente la modifica di ordinanze nel contesto della messa in vigore parziale delle modifiche del 16 dic. 2005 della L sull’asilo, della L sull’assicurazione malattie e della L sull’assicurazione per la vecchiaia e per i superstiti (RU 2006 4739). Nuovo testo giusta il n. I dell’O del 15 ago. 2018, in vigore dal 15 set. 2018 (RU 2018 3119).
-[^62]: Nuovo testo giusta il n. I dell’O del 29 giu. 2022, in vigore dal 1° set. 2022 (RU 2022 458).
+[^61]: Introdotto dalla cifra I 2 dell’O dell’8 nov. 2006 concernente la modifica di ordinanze nel contesto della messa in vigore parziale delle modifiche del 16 dic. 2005 della L sull’asilo, della L sull’assicurazione malattie e della L sull’assicurazione per la vecchiaia e per i superstiti (RU 2006 4739). Nuovo testo giusta la cifra I dell’O del 15 ago. 2018, in vigore dal 15 set. 2018 (RU 2018 3119).
+[^62]: Nuovo testo giusta la cifra I dell’O del 29 giu. 2022, in vigore dal 1° set. 2022 (RU 2022 458).
 [^63]: Cfr. nota a piè di pagina relativa all’art. 15bbis cpv. 3.
-[^64]: Nuovo testo giusta il n. I dell’O del 29 giu. 2022, in vigore dal 1° set. 2022 (RU 2022 458).
-[^65]: Introdotto dal n. I dell’O del 15 ago. 2018, in vigore dal 15 set. 2018 (RU 2018 3119).
+[^64]: Nuovo testo giusta la cifra I dell’O del 29 giu. 2022, in vigore dal 1° set. 2022 (RU 2022 458).
+[^65]: Introdotto dalla cifra I dell’O del 15 ago. 2018, in vigore dal 15 set. 2018 (RU 2018 3119).
 [^66]: RS 631.062
-[^67]: Nuovo testo giusta il n. I dell’O del 29 giu. 2022, in vigore dal 1° set. 2022 (RU 2022 458).
-[^68]: Introdotto dal n. I dell’O del 15 ago. 2018, in vigore dal 15 set. 2018 (RU 2018 3119).
-[^69]: Nuovo testo giusta il n. I dell’O del 29 giu. 2022, in vigore dal 1° set. 2022 (RU 2022 458).
-[^70]: Nuovo testo giusta il n. I dell’O del 29 giu. 2022, in vigore dal 1° set. 2022 (RU 2022 458).
-[^71]: Introdotto dal n. I dell’O del 29 giu. 2022, in vigore dal 1° set. 2022 (RU 2022 458).
+[^67]: Nuovo testo giusta la cifra I dell’O del 29 giu. 2022, in vigore dal 1° set. 2022 (RU 2022 458).
+[^68]: Introdotto dalla cifra I dell’O del 15 ago. 2018, in vigore dal 15 set. 2018 (RU 2018 3119).
+[^69]: Nuovo testo giusta la cifra I dell’O del 29 giu. 2022, in vigore dal 1° set. 2022 (RU 2022 458).
+[^70]: Nuovo testo giusta la cifra I dell’O del 29 giu. 2022, in vigore dal 1° set. 2022 (RU 2022 458).
+[^71]: Introdotto dalla cifra I dell’O del 29 giu. 2022, in vigore dal 1° set. 2022 (RU 2022 458).
 [^72]: RS 170.32
-[^73]: Nuovo testo giusta il n. I dell’O del 29 giu. 2022, in vigore dal 1° set. 2022 (RU 2022 458).
+[^73]: Nuovo testo giusta la cifra I dell’O del 29 giu. 2022, in vigore dal 1° set. 2022 (RU 2022 458).
 [^74]: RS 311.0
-[^75]: Introdotto dal n. I dell’O del 29 giu. 2022, in vigore dal 1° set. 2022 (RU 2022 458).
-[^76]: Introdotto dal n. I dell’O del 15 ago. 2018 (RU 2018 3119). Nuovo testo giusta il n. I dell’O del 29 giu. 2022, in vigore dal 1° set. 2022 (RU 2022 458).
-[^77]: Introdotto dal n. I dell’O del 29 giu. 2022, in vigore dal 1° set. 2022 (RU 2022 458).
+[^75]: Introdotto dalla cifra I dell’O del 29 giu. 2022, in vigore dal 1° set. 2022 (RU 2022 458).
+[^76]: Introdotto dalla cifra I dell’O del 15 ago. 2018 (RU 2018 3119). Nuovo testo giusta la cifra I dell’O del 29 giu. 2022, in vigore dal 1° set. 2022 (RU 2022 458).
+[^77]: Introdotto dalla cifra I dell’O del 29 giu. 2022, in vigore dal 1° set. 2022 (RU 2022 458).
 [^78]: RS 631.062
-[^79]: Introdotta dal n. I dell’O del 24 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5769).
-[^80]: Nuovo testo giusta il n. I dell’O del 15 ago. 2018, in vigore dal 15 set. 2018 (RU 2018 3119).
-[^81]: Nuovo testo giusta il n. I 3 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
-[^82]: Nuovo testo giusta il n. I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2849).
-[^83]: Nuovo testo giusta il n. I dell’O del 15 ago. 2018, in vigore dal 15 set. 2018 (RU 2018 3119).
-[^84]: Nuovo testo giusta il n. I 3 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
-[^85]: Nuovo testo giusta il n. I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2849).
-[^86]: Nuovo testo giusta il n. I dell’O del 15 ago. 2018, in vigore dal 15 set. 2018 (RU 2018 3119).
-[^87]: Nuovo testo giusta il n. I dell’O del 15 ago. 2018, in vigore dal 15 set. 2018 (RU 2018 3119).
-[^88]: Introdotta dal n. I dell’O del 26 mar. 2014, in vigore dal 1° feb. 2014 (RU 2014 865).
-[^89]: Nuovo testo giusta il n. I 3 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
-[^90]: Nuovo testo giusta il n. I 3 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
+[^79]: Introdotta dalla cifra I dell’O del 24 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5769).
+[^80]: Nuovo testo giusta la cifra I dell’O del 15 ago. 2018, in vigore dal 15 set. 2018 (RU 2018 3119).
+[^81]: Nuovo testo giusta la cifra I 3 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
+[^82]: Nuovo testo giusta la cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2849).
+[^83]: Nuovo testo giusta la cifra I dell’O del 15 ago. 2018, in vigore dal 15 set. 2018 (RU 2018 3119).
+[^84]: Nuovo testo giusta la cifra I 3 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
+[^85]: Nuovo testo giusta la cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2849).
+[^86]: Nuovo testo giusta la cifra I dell’O del 15 ago. 2018, in vigore dal 15 set. 2018 (RU 2018 3119).
+[^87]: Nuovo testo giusta la cifra I dell’O del 15 ago. 2018, in vigore dal 15 set. 2018 (RU 2018 3119).
+[^88]: Introdotta dalla cifra I dell’O del 26 mar. 2014, in vigore dal 1° feb. 2014 (RU 2014 865).
+[^89]: Nuovo testo giusta la cifra I 3 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
+[^90]: Nuovo testo giusta la cifra I 3 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
 [^91]: RS 341
-[^92]: Nuovo testo giusta il n. I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2849).
+[^92]: Nuovo testo giusta la cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2849).
 [^93]: RS 341
 [^94]: RS 341.1
 [^95]: RS 341
 [^96]: RS 341.1
-[^97]: Introdotta dal n. I dell’O del 25 ott. 2017 (RU 2017 6167). Nuovo testo giusta il n. I dell’O del 18 mar. 2022, in vigore dal 1° mag. 2022 (RU 2022 202).
-[^98]: Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5567).
-[^99]: Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5567).
-[^100]: Nuovo testo giusta il n. I dell’O del 25 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6167).
-[^101]: Abrogato dal n. I dell’O del 24 ott. 2007, con effetto dal 1° gen. 2008 (RU 2007 5567).
-[^102]: Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5567).
-[^103]: Nuovo testo giusta il n. I 4 dell’O del 15 ott. 2008 sugli adeguamenti alla legge federale sui sistemi d’informazione di polizia della Confederazione, in vigore dal 5 dic. 2008 (RU 2008 4943).
-[^104]: Abrogato dal n. I dell’O del 19 feb. 2020, con effetto dal 1° apr. 2020 (RU 2020 887).
-[^105]: Nuovo testo giusta il n. I dell’O del 1° mag. 2024, in vigore dal 1° giu. 2024 (RU 2024 191).
+[^97]: Introdotta dalla cifra I dell’O del 25 ott. 2017 (RU 2017 6167). Nuovo testo giusta la cifra I dell’O del 18 mar. 2022, in vigore dal 1° mag. 2022 (RU 2022 202).
+[^98]: Nuovo testo giusta la cifra I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5567).
+[^99]: Nuovo testo giusta la cifra I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5567).
+[^100]: Nuovo testo giusta la cifra I dell’O del 25 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6167).
+[^101]: Abrogato dalla cifra I dell’O del 24 ott. 2007, con effetto dal 1° gen. 2008 (RU 2007 5567).
+[^102]: Nuovo testo giusta la cifra I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5567).
+[^103]: Nuovo testo giusta la cifra I 4 dell’O del 15 ott. 2008 sugli adeguamenti alla legge federale sui sistemi d’informazione di polizia della Confederazione, in vigore dal 5 dic. 2008 (RU 2008 4943).
+[^104]: Abrogato dalla cifra I dell’O del 19 feb. 2020, con effetto dal 1° apr. 2020 (RU 2020 887).
+[^105]: Nuovo testo giusta la cifra I dell’O del 1° mag. 2024, in vigore dal 1° giu. 2024 (RU 2024 191).
 [^106]: RS 142.311
-[^107]: Abrogati dal n. I dell’O del 24 ott. 2007, con effetto dal 1° gen. 2008 (RU 2007 5567).
-[^108]: Abrogato dal n. I dell’O del 1° mag. 2024, con effetto dal 1° giu. 2024 (RU 2024 191).
-[^109]: Abrogato dal n. I dell’O del 24 ott. 2007, con effetto dal 1° gen. 2008 (RU 2007 5567).
-[^110]: Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5567).
-[^111]: Introdotto dal n. I dell’O del 24 ott. 2007 (RU 2007 5567). Nuovo testo giusta l’all. 4 n. 2 dell’O del 14 nov. 2012 concernente il rilascio di documenti di viaggio per stranieri, in vigore dal 1° dic. 2012 (RU 2012 6049).
-[^112]: Nuovo testo giusta il n. I 3 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
-[^113]: Nuovo testo giusta il n. I 3 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
-[^114]: Abrogata dal n. I dell’O del 26 mar. 2014, con effetto dal 1° feb. 2014 (RU 2014 865).
-[^115]: Nuovo testo giusta il n. I dell’O del 15 ago. 2018, in vigore dal 15 set. 2018 (RU 2018 3119).
+[^107]: Abrogati dalla cifra I dell’O del 24 ott. 2007, con effetto dal 1° gen. 2008 (RU 2007 5567).
+[^108]: Abrogato dalla cifra I dell’O del 1° mag. 2024, con effetto dal 1° giu. 2024 (RU 2024 191).
+[^109]: Abrogato dalla cifra I dell’O del 24 ott. 2007, con effetto dal 1° gen. 2008 (RU 2007 5567).
+[^110]: Nuovo testo giusta la cifra I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5567).
+[^111]: Introdotto dalla cifra I dell’O del 24 ott. 2007 (RU 2007 5567). Nuovo testo giusta l’all. 4 n. 2 dell’O del 14 nov. 2012 concernente il rilascio di documenti di viaggio per stranieri, in vigore dal 1° dic. 2012 (RU 2012 6049).
+[^112]: Nuovo testo giusta la cifra I 3 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
+[^113]: Nuovo testo giusta la cifra I 3 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
+[^114]: Abrogata dalla cifra I dell’O del 26 mar. 2014, con effetto dal 1° feb. 2014 (RU 2014 865).
+[^115]: Nuovo testo giusta la cifra I dell’O del 15 ago. 2018, in vigore dal 15 set. 2018 (RU 2018 3119).
 [^116]: RS 143.5
-[^117]: Nuovo testo giusta il n. I dell’O del 15 ago. 2018, in vigore dal 15 set. 2018 (RU 2018 3119).
-[^118]: Introdotta dal n. I dell’O del 24 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5769).
-[^119]: Nuovo testo giusta il n. I dell’O del 29 giu. 2022, in vigore dal 1° set. 2022 (RU 2022 458).
-[^120]: Nuovo testo giusta il n. I dell’O del 29 giu. 2022, in vigore dal 1° set. 2022 (RU 2022 458).
-[^121]: Introdotta dal n. I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2849).
-[^122]: Introdotta dal n. I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2849).
+[^117]: Nuovo testo giusta la cifra I dell’O del 15 ago. 2018, in vigore dal 15 set. 2018 (RU 2018 3119).
+[^118]: Introdotta dalla cifra I dell’O del 24 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5769).
+[^119]: Nuovo testo giusta la cifra I dell’O del 29 giu. 2022, in vigore dal 1° set. 2022 (RU 2022 458).
+[^120]: Nuovo testo giusta la cifra I dell’O del 29 giu. 2022, in vigore dal 1° set. 2022 (RU 2022 458).
+[^121]: Introdotta dalla cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2849).
+[^122]: Introdotta dalla cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2849).
 [^123]: RS 142.312
 [^124]: [RU 1987 1669, 1990 1579, 1991 1165, 1995 5041]
-[^125]: Introdotto dal n. I 2 dell’O dell’8 nov. 2006 concernente la modifica di ordinanze nel contesto della messa in vigore parziale delle modifiche del 16 dic. 2005 della L sull’asilo, della L sull’assicurazione malattie e della L sull’assicurazione per la vecchiaia e per i superstiti, in vigore dal 1° gen. 2007 (RU 2006 4739).
+[^125]: Introdotto dalla cifra I 2 dell’O dell’8 nov. 2006 concernente la modifica di ordinanze nel contesto della messa in vigore parziale delle modifiche del 16 dic. 2005 della L sull’asilo, della L sull’assicurazione malattie e della L sull’assicurazione per la vecchiaia e per i superstiti, in vigore dal 1° gen. 2007 (RU 2006 4739).
 [^126]: RU 2004 1649
-[^127]: [CS 1 117; RU 1949 225; 1987 1665; 1988 332; 1990 1587 art. 3 cpv. 2; 1991 362 n. II 11, 1034 n. III; 1995 146; 1999 1111, 2253, 2262 all. n. 1; 2000 1891 n. IV 2; 2002 685 n. I 1, 701 n. I 1, 3988 all. n. 3; 2003 4557 all. n. II 2; 2004 1633 n. I 1, 4655 n. I 1; 2005 5685 all. n. 2; 2006 979 art. 2 n. 1, 1931 art. 18 n. 1, 2197 all. n. 3, 3459 all. n. 1, 4745 all. n. 1; 2007 359 all. n. 1. RU 2007 5437 all. n. I]. Vedi ora: la LF del 16 dic. 2005 sugli stranieri e la loro integrazione (RS 142.20).
+[^127]: [CS 1 117; RU 1949 225; 1987 1665; 1988 332; 1990 1587 art. 3 cpv. 2; 1991 362 cifra II 11, 1034 cifra III; 1995 146; 1999 1111, 2253, 2262 all. n. 1; 2000 1891 cifra IV 2; 2002 685 cifra I 1, 701 cifra I 1, 3988 all. n. 3; 2003 4557 all. cifra II 2; 2004 1633 cifra I I 1, 4655 cifra I 1; 2005 5685 all. n. 2; 2006 979 art. 2 n. 1, 1931 art. 18 n. 1, 2197 all. n. 3, 3459 all. n. 1, 4745 all. n. 1; 2007 359 all. n. 1. RU 2007 5437 all. cifra I]. Vedi ora: la LF del 16 dic. 2005 sugli stranieri e la loro integrazione (RS 142.20).
 [^128]: RU 2006 927
 [^129]: RU 2004 1649
 [^130]: RS 142.312
