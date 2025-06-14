@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/815"
 title: "Legge federale del 12 giugno 2009 sullo scambio di informazioni tra le autorità di perseguimento penale della Confederazione e quelle degli altri Stati Schengen (Legge sullo scambio di informazioni con gli Stati Schengen, LSIS)"
 short: "LSIS"
 lang: "it"
-version: "2019-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/815/20190301/it/xml/fedlex-data-admin-ch-eli-cc-2009-815-20190301-it-xml-7.xml"
+version: "2025-06-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/815/20250615/it/xml/fedlex-data-admin-ch-eli-cc-2009-815-20250615-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale <br>sullo scambio di informazioni tra le autorità <br>di persegu
 
 (Legge sullo scambio di informazioni con gli Stati Schengen, LSIS)
 
-del 12 giugno 2009 (Stato 1° marzo 2019)
+del 12 giugno 2009 (Stato 15 giugno 2025)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -171,42 +171,42 @@ Allegato 1
 
 (art. 7 cpv. 1 e 11 cpv. 1)
 
-# Reati considerati dalla legislazione svizzera che corrispondono o sono equivalenti a quelli definiti dalla decisione quadro 2002/584/GAI[^9]
+# Reati considerati dalla legislazione svizzera che corrispondono o sono equivalenti a quelli definiti nella decisione quadro 2002/584/GAI[^9]
 
-| RB 2Decisione quadro 2002/584/JI |  | Reati considerati dal diritto svizzero |
-|---|---|---|
-| 1. Omicidio volontario, lesioni <br>personali gravi |  | Omicidio (omicidio intenzionale, assassinio, omicidio passionale, omicidio su richiesta della vittima, infanticidio), lesioni gravi (art. 111–114, 116 e<br>122 CP[^10]) |
-| 2. Furti organizzati o con l’uso di armi |  | Furto e rapina (art. 139 n. 3 e 140 CP) |
-| 3. Criminalità informatica |  | Acquisizione illecita di dati, accesso indebito a un sistema per l’elaborazione di dati, danneggiamento di dati, abuso di un impianto per l’elaborazione di dati, conseguimento fraudolento di una prestazione (art. 143, 143<sup>bis</sup>, 144<sup>bis</sup>, 147 cpv. 1 e 2, 150 CP) |
-| 4. Sabotaggio |  | Danneggiamento, incendio intenzionale, esplosione, uso delittuoso di materie esplosive o gas velenosi, fabbricazione, occultamento e trasporto di materie esplosive o gas velenosi, inondazione o franamento, danneggiamento d’impianti elettrici, di opere idrauliche e di opere di premunizione (art. 144, 221, 223, 224, 226, 227 e 228 CP) |
-| 5. Truffa |  | Truffa (art. 146 cpv. 1 e 2 CP) |
-| 6. Frode, compresa la frode che lede gli interessi finanziari delle Comunità europee ai sensi della convenzione del 26 luglio 1995[^11] elaborata in base all’articolo K3 del trattato sull’Unione europea relativa alla <br>tutela degli interessi finanziari delle Comunità europee |  | Abuso di un impianto per l’elaborazione di dati, abuso di carte-chèques o di credito, frode dello scotto, conseguimento fraudolento di una prestazione, danno patrimoniale procurato con astuzia, false indicazioni su attività <br>commerciali, false comunicazioni alle autorità del registro di commercio, contraffazione di merci, bancarotta fraudolenta e frode nel pignoramento, conseguimento fraudolento di un concordato giudiziale (art. 147–150, 151–155, 163 e 170 CP). Truffa in materia di prestazioni e di tasse secondo la legge federale sul diritto penale amministrativo (art. 14 cpv. 1 DPA[^12]) |
-| 7. Contraffazione e pirateria in <br>materia di prodotti |  | Contraffazione di merci (art. 155 CP). Violazione del diritto al marchio, uso fraudolento del marchio, uso di indicazioni di provenienza non pertinenti (art. 61 cpv. 3, 62 cpv. 1 e 2, 64 cpv. 2 LPM[^13]).<br>Violazione del diritto di design (art. 41 cpv. 2 LDes[^14]).<br>Violazione del diritto d’autore, lesione di diritti di protezione affini (art. 67 cpv. 2 e 69 cpv. 2 LDA[^15]) |
-| 8. Racket ed estorsioni |  | Estorsione (art. 156 CP) |
-| 9. Dirottamento di aereo/nave |  | Estorsione, coazione, sequestro di persona e rapimento, presa d’ostaggio (art. 156, 181 e 183–185 CP) |
-| 10. Traffico di veicoli rubati |  | Ricettazione (art. 160 CP) |
-| 11. Tratta di esseri umani |  | Tratta di esseri umani (art. 182 CP) |
-| 12. Rapimento, sequestro e presa di ostaggi |  | Sequestro di persona e rapimento, circostanze aggravanti, presa d’ostaggio (art. 183–185 CP)<br>Atti compiuti senza autorizzazione <br>per conto di uno Stato estero (art. 271 <br>n. 2 CP) |
-| 13. Sfruttamento sessuale dei bambini <br>e pornografia infantile |  | Esposizione a pericolo dello sviluppo di minorenni: atti sessuali con fanciulli, pornografia (art. 187 e 197 n. 3 CP) |
-| 14. Stupro |  | Violenza carnale (art. 190 CP) |
-| 15. Incendio volontario |  | Incendio intenzionale (art. 221 CP) |
-| 16. Traffico illecito di materie nucleari e radioattive |  | Pericolo dovuto all’energia nucleare, alla radioattività e a raggi ionizzanti, atti preparatori punibili (art. 226<sup>bis</sup> e 226<sup>ter</sup> CP)<br>Inosservanza di provvedimenti di <br>sicurezza interna ed esterna della legge sull’energia nucleare (art. 88 LENu[^16]) |
-| 17. Falsificazione di monete, compresa la contraffazione dell’euro |  | Contraffazione di monete, alterazione di monete (art. 240 e 241 CP) |
-| 18. Falsificazione di mezzi di <br>pagamento |  | Contraffazione di monete, alterazione di monete, messa in circolazione di monete false, imitazione di biglietti di banca, monete o valori di bollo ufficiali senza fine di falsificazione, importazione, acquisto e deposito di monete false <br>(art. 240–244 CP) |
-| 19. Falsificazione di atti amministrativi e traffico di documenti falsi |  | Falsità in documenti, falsità in <br>certificati, conseguimento fraudolento <br>di una falsa attestazione, falsità in atti formati da pubblici ufficiali o funzionari (art. 251–253 e 317 n. 1 CP) |
-| 20. Partecipazione a un’organizzazione criminale |  | Organizzazione criminale, associazioni illecite (art. 260<sup>ter</sup> e 275<sup>ter</sup> CP) |
-| 21. Traffico illecito di armi, munizioni<br>ed esplosivi |  | Messa in pericolo della sicurezza <br>pubblica con armi (art. 260<sup>quater</sup> CP)<br>Delitti secondo la legge sulle armi <br>(art. 33 cpv. 1 e 3 LArm[^17]) |
-| 22. Terrorismo |  | Finanziamento del terrorismo<br>(art. 260<sup>quinquies</sup> CP) |
-| 23. Razzismo e xenofobia |  | Discriminazione razziale (art. 261<sup>bis</sup> CP) |
-| 24. Reati che rientrano nella <br>competenza giurisdizionale della Corte penale internazionale |  | Genocidio (art. 264 CP) |
-| 25. Riciclaggio di proventi di reato |  | Riciclaggio di denaro (art. 305<sup>bis</sup> CP) |
-| 26. Corruzione |  | Corruzione di pubblici ufficiali svizzeri (corruzione attiva, corruzione passiva, concessione di vantaggi, accettazione di vantaggi), corruzione di pubblici ufficiali stranieri (art. 322<sup>ter</sup>–322<sup>septies</sup> CP)<br>Corruzione attiva e passiva e concorrenza sleale secondo la legge federale contro la concorrenza sleale (art. 4*a* in combinato disposto con l’art. 23 LCSl[^18]) |
-| 27. Favoreggiamento dell’ingresso e <br>del soggiorno illegali |  | Incitazione all’entrata, alla partenza o al soggiorno illegali (art. 116 cpv. 1 lett. a in combinato disposto con cpv. 3 LStrI[^19]) |
-| 28. Traffico illecito di sostanze <br>ormonali ed altri fattori di crescita |  | Disposizione penale della legge federale che promuove la ginnastica e lo sport[^20] (art. 11*f*)<br>Delitti secondo la legge sulle derrate alimentari (art. 47 cpv. 1 e 2 LDerr[^21])<br>Delitti secondo la legge sugli agenti terapeutici (art. 86 cpv. 1 e 2 LATer[^22]) |
-| 29. Traffico illecito di beni culturali, <br>compresi gli oggetti d’antiquariato <br>e le opere d’arte |  | Disposizioni penali secondo la legge <br>sul trasferimento dei beni culturali <br>(art. 24–29 LTBC[^23]) |
-| 30. Traffico illecito di organi e tessuti umani |  | Delitti secondo la legge sulle cellule staminali (art. 24 cpv. 1–3 LCel[^24])<br>Abuso di patrimonio germinale e applicazione senza consenso o autorizzazione secondo la legge sulla medicina della procreazione (art. 32 e 34 LPAM[^25])<br>Delitti secondo la legge sui trapianti[^26] (art. 69 cpv. 1 e 2) |
-| 31. Traffico illecito di stupefacenti <br>e sostanze psicotrope |  | Disposizioni penali secondo la legge sugli stupefacenti (art. 19 n. 1 e 2 LStup[^27]) |
-| 32. Criminalità ambientale, compreso il traffico illecito di specie animali protette e il traffico illecito di <br>specie e di essenze vegetali protette |  | Delitti secondo la legge sulla protezione dell’ambiente (art. 60 cpv. 1 LPAmb[^28])<br>Delitti secondo la legge sulla protezione delle acque (art. 70 cpv. 1 LPAc[^29])<br>Disposizioni penali della legge sulla radioprotezione (art. 43 e 43*a* cpv. 1 LRaP[^30])<br>Disposizioni penali della legge sull’ingegneria genetica (art. 35 cpv. 1<br>e 2 LIG<sup></sup>[^31]) |
+| Decisione quadro 2002/584/GAI | Reati considerati dal diritto svizzero |
+|---|---|
+| 1. Omicidio volontario, lesioni personali gravi | Omicidio (omicidio intenzionale, assassinio, omicidio passionale, omicidio su richiesta della vittima, infanticidio), lesioni gravi, mutilazione di organi genitali femminili (art. 111–114, 116, 122 e 124 CP[^10]) |
+| 2. Furti organizzati o con l’uso di armi | Furto e rapina (art. 139 n. 3 e 140 CP) |
+| 3. Criminalità informatica | Acquisizione illecita di dati, accesso indebito a un sistema per l’elaborazione di dati, danneggiamento di dati, abuso di un impianto per l’elaborazione di dati, conseguimento fraudolento di una prestazione (art. 143, 143<sup>bis</sup>, 144<sup>bis</sup>, 147 cpv. 1 e 2, 150 CP) |
+| 4. Sabotaggio | Danneggiamento, incendio intenzionale, esplosione, uso delittuoso di materie esplosive o gas velenosi, fabbricazione, occultamento e trasporto di materie esplosive o gas velenosi, inondazione o franamento, danneggiamento d’impianti elettrici, di opere idrauliche e di opere di premunizione (art. 144, 221, 223, 224, 226, 227 e 228 CP) |
+| 5. Truffa | Truffa (art. 146 cpv. 1 e 2 CP) |
+| 6. Frode, compresa la frode che lede gli interessi finanziari delle Comunità europee ai sensi della Convenzione del 26 luglio 1995[^11] elaborata in base all’articolo K3 del trattato sull’Unione europea relativa alla tutela degli interessi finanziari delle Comunità europee | Abuso di un impianto per l’elaborazione di dati, abuso di carte-chèques o di credito, frode dello scotto, conseguimento fraudolento di una prestazione, danno patrimoniale procurato con astuzia, false indicazioni su attività commerciali, false comunicazioni alle autorità del registro di commercio, contraffazione di merci, bancarotta fraudolenta e frode nel pignoramento, conseguimento fraudolento di un concordato giudiziale (art. 147–150, 151–155, 163 e 170 CP) Truffa in materia di prestazioni e di tasse, falsità in documenti, conseguimento fraudolento di una falsa attestazione, soppressione di documenti (art. 14 cpv. 1 e 4, 15, 16 cpv. 1 e 3 DPA[^12]) Frode fiscale, appropriazione indebita d’imposte alla fonte (art. 186 cpv. 1, 187 cpv. 1 LIFD[^13]) Frode fiscale (art. 59 cpv. 1 LAID[^14]) Crimini e delitti secondo la legge sugli investimenti collettivi (art. 148 cpv. 1 LICoI[^15]) Falsificazioni, false attestazioni, conseguimento fraudolento di una falsa attestazione, uso di certificati falsi o inesatti, documenti esteri, rilascio illegittimo di dichiarazioni di conformità, apposizione e uso non autorizzato di marchi di conformità (art. 23–28 LOTC[^16]) |
+| 7. Contraffazione e pirateria in materia di prodotti | Contraffazione di merci (art. 155 CP) Violazione del diritto al marchio, uso fraudolento, uso, contrario al regolamento, di un marchio di garanzia o di un marchio collettivo, uso di indicazioni di provenienza non pertinenti (art. 61 cpv. 3, 62 cpv. 2, 63 cpv. 4 e 64 cpv. 2 LPM[^17]) Violazione del diritto di design (art. 41 cpv. 2 LDes[^18]) Violazione del diritto d’autore, lesione di diritti di protezione affini (art. 67 cpv. 2 e 69 cpv. 2 LDA[^19]) Violazione del brevetto (art. 81 cpv. 3 LBI[^20]) |
+| 8. Racket ed estorsioni | Estorsione (art. 156 CP) |
+| 9. Dirottamento di aereo/nave | Estorsione, coazione, sequestro di persona e rapimento, presa d’ostaggio (art. 156, 181 e 183–185 CP) |
+| 10. Traffico di veicoli rubati | Ricettazione (art. 160 CP) |
+| 11. Tratta di esseri umani | Matrimonio forzato, unione domestica registrata forzata, tratta di esseri umani (art. 181*a*, 182 cpv. 1, 2 e 4 CP) |
+| 12. Rapimento, sequestro e presa di ostaggi | Sequestro di persona e rapimento, circostanze aggravanti, presa d’ostaggio (art. 183–185 CP) Atti compiuti senza autorizzazione per conto di uno Stato estero (art. 271 n. 2 CP) |
+| 13. Sfruttamento sessuale dei bambini e pornografia infantile | Atti sessuali con fanciulli, promovimento della prostituzione, atti sessuali con minorenni contro rimunerazione, pornografia (art. 187, 195 lett. a, 196 e 197 cpv. 1, 3, 4 e 5 CP) |
+| 14. Stupro | Violenza carnale (art. 190 CP) |
+| 15. Incendio volontario | Incendio intenzionale (art. 221 CP) |
+| 16. Traffico illecito di materie nucleari e radioattive | Pericolo dovuto all’energia nucleare, alla radioattività e a raggi ionizzanti, atti preparatori punibili (art. 226<sup>bis</sup> e 226<sup>ter</sup> CP) Inosservanza di provvedimenti di sicurezza interna ed esterna secondo la legge sull’energia nucleare (art. 88–91 LENu[^21]) |
+| 17. Falsificazione di monete, compresa la contraffazione dell’euro | Contraffazione di monete, alterazione di monete (art. 240 e 241 CP) |
+| 18. Falsificazione di mezzi di pagamento | Contraffazione di monete, alterazione di monete, messa in circolazione di monete false, imitazione di biglietti di banca, monete o valori di bollo ufficiali senza fine di falsificazione, importazione, acquisto e deposito di monete false (art. 240–244 CP) |
+| 19. Falsificazione di atti amministrativi e traffico di documenti falsi | Falsificazione di valori di bollo ufficiali, falsificazione di marche ufficiali, falsificazione dei pesi e delle misure, falsità in documenti, falsità in certificati, conseguimento fraudolento di una falsa attestazione, documenti esteri, falsità in atti formati da pubblici ufficiali o funzionari (art. 245, 246, 248, 251–253, 255 e 317 n. 1 CP) |
+| 20. Partecipazione a un’organizzazione criminale | Organizzazione criminale, associazioni illecite (art. 260<sup>ter</sup> e 275<sup>ter</sup> CP[^22]) |
+| 21. Traffico illecito di armi, munizioni ed esplosivi | Messa in pericolo della sicurezza pubblica con armi (art. 260<sup>quater</sup> CP) Delitti secondo la legge sulle armi (art. 33 cpv. 1 e 3 LArm[^23]) |
+| 22. Terrorismo | Pubblica intimidazione, pubblica istigazione a un crimine o alla violenza, sommossa, atti preparatori punibili, organizzazioni criminali e terroristiche, messa in pericolo della sicurezza pubblica con armi, finanziamento del terrorismo, reclutamento, addestramento e viaggi finalizzati alla commissione di un reato di terrorismo, associazioni illecite (art. 258–260<sup>sexies</sup>, 275<sup>ter</sup> CP[^24]) Divieto di organizzazioni (art. 74 LAIn[^25]) Disposizioni penali secondo la legge federale che vieta i gruppi «Al‑Qaïda» e «Stato islamico» nonché le organizzazioni associate[^26] (art. 2) |
+| 23. Razzismo e xenofobia | Discriminazione e incitamento all’odio (art. 261<sup>bis</sup> CP) |
+| 24. Reati che rientrano nella competenza giurisdizionale della Corte penale internazionale | Genocidio, crimini contro l’umanità, gravi violazioni delle Convenzioni di Ginevra, altri crimini di guerra, attacchi contro persone e beni di carattere civile, trattamento medico ingiustificato, lesione dell’autodeterminazione sessuale e della dignità umana, reclutamento e impiego di bambini-soldato, metodi di guerra vietati, impiego di armi vietate, rottura di un armistizio o della pace, reati contro un parlamentario, ritardo nel rimpatrio di prigionieri di guerra, altre violazioni del diritto internazionale umanitario (art. 264, 264*a*, 264*c*–264*j* CP) |
+| 25. Riciclaggio di proventi di reato | Riciclaggio di denaro (art. 305<sup>bis</sup> CP) |
+| 26. Corruzione | Corruzione di pubblici ufficiali svizzeri (corruzione attiva, corruzione passiva, concessione di vantaggi, accettazione di vantaggi), corruzione di pubblici ufficiali stranieri (art. 322<sup>ter</sup>–322<sup>septies</sup> CP) |
+| 27. Favoreggiamento dell’ingresso e del soggiorno illegali | Incitazione all’entrata, alla partenza o al soggiorno illegali (art. 116 cpv. 1 lett. a, a<sup>bis</sup> e c in combinato disposto con il cpv. 3 LStrI[^27]) |
+| 28. Traffico illecito di sostanze ormonali ed altri fattori di crescita | Disposizioni penali della legge sulla promozione dello sport (art. 22 LPSpo[^28]) Delitti e crimini secondo la legge sulle derrate alimentari (art. 63 LDerr[^29]) Delitti e crimini secondo la legge sugli agenti terapeutici (art. 86 cpv. 1, 2 e 3 LATer[^30]) |
+| 29. Traffico illecito di beni culturali, compresi gli oggetti d’antiquariato e le opere d’arte | Disposizioni penali secondo la legge sul trasferimento dei beni culturali (art. 24–29 LTBC[^31]) |
+| 30. Traffico illecito di organi e tessuti umani | Delitti secondo la legge sulle cellule staminali (art. 24 cpv. 1–3 LCel[^32]) Abuso di patrimonio germinale e applicazione senza consenso o autorizzazione secondo la legge sulla medicina della procreazione (art. 32 e 34 LPAM[^33]) Delitti secondo la legge sui trapianti[^34] (art. 69 cpv. 1 e 2) |
+| 31. Traffico illecito di stupefacenti e sostanze psicotrope | Disposizioni penali secondo la legge sugli stupefacenti (art. 19 cpv. 1 e 2, 19<sup>bis</sup>, 20 e 21 LStup[^35]) |
+| 32. Criminalità ambientale, compreso il traffico illecito di specie animali protette e il traffico illecito di specie e di essenze vegetali protette | Delitti secondo la legge sulla protezione dell’ambiente (art. 60 cpv. 1 LPAmb[^36]) Delitti secondo la legge sulla protezione delle acque (art. 70 cpv. 1 LPAc[^37]) Disposizioni penali secondo la legge sulla radioprotezione (art. 43 e 43*a* cpv. 1 LRaP[^38]) Disposizioni penali secondo la legge sull’ingegneria genetica (art. 35 cpv. 1 LIG[^39]) |
 
 Allegato 2
 
@@ -216,45 +216,53 @@ Allegato 2
 
 Gli Accordi di associazione a Schengen comprendono:
 
-- a. l’Accordo del 26 ottobre 2004[^32] tra la Confederazione Svizzera e l’Unione europea, la Comunità europea, riguardante l’associazione della Svizzera all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen;
-- b. l’Accordo del 26 ottobre 2004[^33] sotto forma di scambio di lettere tra il Consiglio dell’Unione europea e la Confederazione Svizzera concernente i comitati che assistono la Commissione europea nell’esercizio dei suoi poteri esecutivi;
-- c. l’Accordo del 17 dicembre 2004[^34] tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per determinare lo Stato competente per l’esame di una domanda di asilo presentata in Svizzera, in Islanda o in Norvegia;
-- d. l’Accordo del 28 aprile 2005[^35] tra la Confederazione Svizzera e il Regno di Danimarca sull’attuazione, l’applicazione e lo sviluppo delle parti dell’acquis di Schengen basate sulle disposizioni del titolo IV del Trattato che istituisce la Comunità europea;
-- e. il Protocollo del 28 febbraio 2008[^36] tra l’Unione europea, la Comunità europea, la Confederazione Svizzera e il Principato del Liechtenstein sull’adesione del Principato del Liechtenstein all’accordo tra l’Unione europea, la Comunità europea e la Confederazione Svizzera riguardante l’associazione della Confederazione Svizzera all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen.
+- a. l’Accordo del 26 ottobre 2004[^40] tra la Confederazione Svizzera e l’Unione europea, la Comunità europea, riguardante l’associazione della Svizzera all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen;
+- b. l’Accordo del 26 ottobre 2004[^41] sotto forma di scambio di lettere tra il Consiglio dell’Unione europea e la Confederazione Svizzera concernente i comitati che assistono la Commissione europea nell’esercizio dei suoi poteri esecutivi;
+- c. l’Accordo del 17 dicembre 2004[^42] tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per determinare lo Stato competente per l’esame di una domanda di asilo presentata in Svizzera, in Islanda o in Norvegia;
+- d. l’Accordo del 28 aprile 2005[^43] tra la Confederazione Svizzera e il Regno di Danimarca sull’attuazione, l’applicazione e lo sviluppo delle parti dell’acquis di Schengen basate sulle disposizioni del titolo IV del Trattato che istituisce la Comunità europea;
+- e. il Protocollo del 28 febbraio 2008[^44] tra l’Unione europea, la Comunità europea, la Confederazione Svizzera e il Principato del Liechtenstein sull’adesione del Principato del Liechtenstein all’accordo tra l’Unione europea, la Comunità europea e la Confederazione Svizzera riguardante l’associazione della Confederazione Svizzera all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen.
 
 [^1]: RS 101
 [^2]: GU L 386 del 29.12.2006, pag. 89
 [^3]: FF 2008 7809
 [^4]: RS 351.1
 [^5]: RS 311.0
-[^6]: Nuovo testo giusta il n. II 9 della LF del 28 set. 2018 che attua la direttiva (UE) 2016/680 relativa alla protezione delle persone fisiche con riguardo al trattamento dei dati personali a fini di prevenzione, indagine, accertamento e perseguimento di reati o esecuzione di sanzioni penali, in vigore dal 1° mar. 2019 (RU 2019 625; FF 2017 5939).
-[^7]: Introdotti dal n. 5 della LF del 19 mar. 2010 che traspone nel diritto svizzero la decisione quadro 2008/977/GAI sulla protezione dei dati personali trattati nell’ambito della cooperazione giudiziaria e di polizia in materia penale (RU 2010 3387; FF 2009 5873). Abrogati dal n. II 9 della LF del 28 set. 2018 che attua la direttiva (UE) 2016/680 relativa alla protezione delle persone fisiche con riguardo al trattamento dei dati personali a fini di prevenzione, indagine, accertamento e perseguimento di reati o esecuzione di sanzioni penali, con effetto dal 1° mar. 2019 (RU 2019 625; FF 2017 5939).
-[^8]: Decisione presidenziale del 25 nov. 2009 (RU 2009 6915).
+[^6]: Nuovo testo giusta il cifra II n. 9 della LF del 28 set. 2018 che attua la direttiva (UE) 2016/680 relativa alla protezione delle persone fisiche con riguardo al trattamento dei dati personali a fini di prevenzione, indagine, accertamento e perseguimento di reati o esecuzione di sanzioni penali, in vigore dal 1° mar. 2019 (RU 2019 625; FF 2017 5939).
+[^7]: Introdotti dal n. 5 della LF del 19 mar. 2010 che traspone nel diritto svizzero la decisione quadro 2008/977/GAI sulla protezione dei dati personali trattati nell’ambito della cooperazione giudiziaria e di polizia in materia penale (RU 2010 3387; FF 2009 5873). Abrogati dalla cifra II n. 9 della LF del 28 set. 2018 che attua la direttiva (UE) 2016/680 relativa alla protezione delle persone fisiche con riguardo al trattamento dei dati personali a fini di prevenzione, indagine, accertamento e perseguimento di reati o esecuzione di sanzioni penali, con effetto dal 1° mar. 2019 (RU 2019 625; FF 2017 5939).
+[^8]: Dec. presidenziale del 25 nov. 2009 (RU 2009 6915).
 [^9]: Decisione quadro del Consiglio, del 13 giu. 2002, relativa al mandato d’arresto europeo e alle procedure di consegna tra Stati membri, GU L 190 del 18.7.2002, pag. 1.
 [^10]: Codice penale, RS 311.0
 [^11]: GU C 316 del 27.11.1995, pag. 49
-[^12]: LF del 22 mar. 1974 sul diritto penale amministrativo, RS 313.0
-[^13]: L del 28 ago. 1992 sulla protezione dei marchi, RS 232.11
-[^14]: L del 5 ott. 2001 sul design, RS 232.12
-[^15]: L del 9 ott. 1992 sul diritto d’autore, RS 231.1
-[^16]: LF del 21 mar. 2003 sull’energia nucleare, RS 732.1
-[^17]: L del 20 giu. 1997 sulle armi, RS 514.54
-[^18]: LF del 19 dice. 1986 contro la concorrenza sleale, RS 241
-[^19]: LF del 16 dic. 2005 sugli stranieri e la loro integrazione, RS 142.20
-[^20]: [RU 1972 1069,1987 107,1994 1390, 1995 1458,2000 1891 n. V 2,2001 2790 all. n. 1, 2007 5779 n. II 6. RU 2012 3953 art. 33]. Vedi ora la LF del 17 giu. 2011 sulla promozione dello sport (RS 415.0).
-[^21]: [RU 1995 1469, 1996 1725 all. n. 3, 1998 3033 all. n. 5, 2001 2790 all. n. 5, 2002 775, 2003 4803 all. n. 6, 2004 3553, 2005 971, 2006 2197 all. n. 94 2363 n. II, 2008 785, 2011 5227 n. I 2.8, 2013 3095 all. 1 n. 3. RU 2017 249 all. n. I]. Vedi ora la LF del 14 giu. 2014 sulle derrate alimentari (RS 817.0).
-[^22]: L del 15 dic. 2000 sugli agenti terapeutici, RS 812.21
-[^23]: L del 20 giu. 2003 sul trasferimento dei beni culturali, RS 444.1
-[^24]: L del 19 dic. 2003 sulle cellule staminali, RS 810.31
-[^25]: L del 18 dic. 1998 sulla medicina della procreazione, RS 810.11
-[^26]: L dell’8 ott. 2004 sui trapianti, RS 810.21
-[^27]: L del 3 ott. 1951 sugli stupefacenti, RS 812.121
-[^28]: L del 7 ott. 1983 sulla protezione dell’ambiente, RS 814.01
-[^29]: LF del 24 gen. 1991 sulla protezione delle acque, RS 814.20
-[^30]: LF del 22 mar. 1991 sulla radioprotezione, RS 814.50
-[^31]: L del 21 mar. 2003 sull’ingegneria genetica, RS 814.91
-[^32]: RS 0.362.31
-[^33]: RS 0.362.1
-[^34]: RS 0.362.32
-[^35]: RS 0.362.33
-[^36]: RS 0.362.311
+[^12]: LF del 22 ma. 1974 sul diritto penale amministrativo, RS 313.0
+[^13]: LF del 14 dic. 1990 sull’imposta federale diretta, RS 642.11
+[^14]: LF del 14 dic. 1990 sull’armonizzazione delle imposte dirette dei Cantoni e dei Comuni, RS 642.14
+[^15]: L del 23 giu. 2006 sugli investimenti collettivi, RS 951.31
+[^16]: LF del 6 ott. 1995 sugli ostacoli tecnici al commercio, RS 946.51
+[^17]: L del 28 ago.1992 sulla protezione dei marchi, RS 232.11
+[^18]: L del 5 ott. 2001 sul design, RS 232.12
+[^19]: L del 9 ott. 1992 sul diritto d’autore, RS 231.1
+[^20]: L del 25 giu. 1954 sui brevetti, RS 232.14
+[^21]: LF del 21 mar. 2003 sull’energia nucleare, RS 732.1
+[^22]: L’art. 275ter CP è stato abrogato il 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^23]: L del 20 giu. 1997 sulle armi, RS 514.54
+[^24]: L’art. 275ter CP è stato abrogato il 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^25]: LF del 25 set. 2015 sulle attività informative, RS 121
+[^26]: LF del 12 dic. 2014 che vieta i gruppi «Al-Qaïda» e «Stato islamico» nonché le organizzazioni associate è stata abrogata il 1° dic. 2022 (RU 2014 4565; 2018 3345. RU 2021 360 all. cifra I; 2022 602).
+[^27]: LF del 16 dic. 2005 sugli stranieri e la loro integrazione, RS 142.20
+[^28]: L del 17 giu. 2011 sulla promozione dello sport, RS 415.0
+[^29]: L del 20 giu. 2014 sulle derrate alimentari, RS 817.0
+[^30]: L del 15 dic. 2000 sugli agenti terapeutici, RS 812.21
+[^31]: L del 20 giu. 2003 sul trasferimento dei beni culturali, RS 444.1
+[^32]: L del 19 dic. 2003 sulle cellule staminali, RS 810.31
+[^33]: L del 18 dic. 1998 sulla medicina della procreazione, RS 810.11
+[^34]: L dell’8 ott. 2004 sui trapianti, RS 810.21
+[^35]: L del 3 ott. 1951 sugli stupefacenti, RS 812.121
+[^36]: L del 7 ott. 1983 sulla protezione dell’ambiente, RS 814.01
+[^37]: LF del 24 gen. 1991 sulla protezione delle acque, RS 814.20
+[^38]: LF del 22 mar. 1991 sulla radioprotezione, RS 814.50
+[^39]: L del 21 mar. 2003 sull’ingegneria genetica, RS 814.91
+[^40]: RS 0.362.31
+[^41]: RS 0.362.1
+[^42]: RS 0.362.32
+[^43]: RS 0.362.33
+[^44]: RS 0.362.311

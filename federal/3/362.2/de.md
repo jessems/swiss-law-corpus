@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/815"
 title: "Bundesgesetz vom 12. Juni 2009 über den Informationsaustausch zwischen den Strafverfolgungsbehörden des Bundes und denjenigen der anderen Schengen-Staaten (Schengen-Informationsaustausch-Gesetz, SIaG)"
 short: "SIaG"
 lang: "de"
-version: "2019-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/815/20190301/de/xml/fedlex-data-admin-ch-eli-cc-2009-815-20190301-de-xml-7.xml"
+version: "2025-06-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/815/20250615/de/xml/fedlex-data-admin-ch-eli-cc-2009-815-20250615-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz <br>über den Informationsaustausch zwischen <br>den Strafverfolgun
 
 (Schengen-Informationsaustausch-Gesetz, SIaG)
 
-vom 12. Juni 2009 (Stand am 1. März 2019)
+vom 12. Juni 2009 (Stand am 15. Juni 2025)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -171,42 +171,42 @@ Anhang 1
 
 (Art. 7 Abs. 1 und 11 Abs. 1)
 
-# Straftaten nach schweizerischem Recht, die denjenigen des Rahmenbeschlusses 2002/584/JI<sup>[^9]</sup> entsprechen oder gleichwertig sind
+# Straftaten nach schweizerischem Recht, die denjenigen des Rahmenbeschlusses 2002/584/JI[^9] entsprechen oder gleichwertig sind
 
-|  | RB 2RB 2002/584/JI |  | Straftaten nach schweizerischem Recht |
-|---|---|---|---|
-| 1. | Vorsätzliche Tötung, schwere Körperverletzung |  | Tötung (vorsätzliche Tötung, Mord, Totschlag, Tötung auf Verlangen, Kindestötung), schwere Körperverletzung (Art. 111–114, 116 und 122 StGB[^10]) |
-| 2. | Diebstahl in organisierter Form oder mit Waffen |  | Diebstahl und Raub (Art. 139 Ziff. 3 und 140 StGB) |
-| 3. | Cyberkriminalität |  | Unbefugte Datenbeschaffung, unbefugtes Eindringen in ein Datenverarbeitungssystem, Datenbeschädigung, betrügerischer Missbrauch einer Datenverarbeitungsanlage, Erschleichen einer Leistung (Art. 143, 143<sup>bis</sup>, 144<sup>bis</sup>, 147 Abs. 1 und 2 sowie 150 StGB) |
-| 4. | Sabotage |  | Sachbeschädigung, Brandstiftung, Verursachung einer Explosion, Gefährdung durch Sprengstoffe und giftige Gase in verbrecherischer Absicht, <br>Herstellen, Verbergen, Weiterschaffen von Sprengstoffen und giftigen Gasen, Verursachen einer Überschwemmung oder eines Einsturzes, Beschädigung von elektrischen Anlagen, Wasserbauten und Schutzvorrichtungen (Art. 144, 221, 223, 224, 226, 227 und 228 StGB) |
-| 5. | Betrug |  | Betrug (Art. 146 Abs. 1 und 2 StGB) |
-| 6. | Betrugsdelikte, einschliesslich Betrug zum Nachteil der finanziellen Interessen der Europäischen Gemeinschaften im Sinne des Übereinkommens vom 26. Juli 1995[^11] aufgrund von Artikel K3 des Vertrags über die Europäische Union über den Schutz der finanziellen Interessen der Europäischen Gemeinschaften |  | Betrügerischer Missbrauch einer Datenverarbeitungsanlage, Check- und <br>Kreditkartenmissbrauch, Zechprellerei, Erschleichen einer Leistung, arglistige Vermögensschädigung, unwahre Angaben über kaufmännische Gewerbe, unwahre Angaben gegenüber Handelsregisterbehörden, Warenfälschung, betrügerischer Konkurs und Pfändungsbetrug, Erschleichung eines gerichtlichen Nachlassvertrages (Art. 147–150, 151–155, 163 und 170 StGB) <br>Leistungs- und Abgabebetrug gemäss Bundesgesetz über das Verwaltungsstrafrecht (Art. 14 Abs. 1 VStR[^12]) |
-| 7. | Nachahmung und Produktpiraterie |  | Warenfälschung (Art. 155 StGB) <br>Markenrechtsverletzung, betrügerischer Markengebrauch, Gebrauch unzutreffender Herkunftsangaben (Art. 61 Abs. 3, 62 Abs. 1 und 2 sowie 64 Abs. 2 MSchG[^13])<br>Designrechtsverletzung (Art. 41 Abs. 2 DesG[^14])<br>Urheberrechtsverletzung, Verletzung von verwandten Schutzrechten (Art. 67 Abs. 2 und 69 Abs. 2 URG[^15]) |
-| 8. | Erpressung und Schutzgelderpressung |  | Erpressung (Art. 156 StGB) |
-| 9. | Flugzeug- und Schiffsentführung |  | Erpressung, Nötigung, Freiheitsberaubung und Entführung, Geiselnahme (Art. 156, 181 und 183–185 StGB) |
-| 10. | Handel mit gestohlenen <br>Kraftfahrzeugen |  | Hehlerei (Art. 160 StGB) |
-| 11. | Menschenhandel |  | Menschenhandel (Art. 182 StGB) |
-| 12. | Entführung, Freiheitsberaubung und Geiselnahme |  | Freiheitsberaubung und Entführung, erschwerende Umstände, Geiselnahme (Art. 183–185 StGB) <br>Verbotene Handlungen für einen fremden Staat (Art. 271 Ziff. 2 StGB) |
-| 13. | Sexuelle Ausbeutung von Kindern und Kinderpornografie |  | Gefährdung der Entwicklung von Unmündigen: sexuelle Handlungen mit Kindern, Pornografie (Art. 187 und 197 Ziff. 3 StGB) |
-| 14. | Vergewaltigung |  | Vergewaltigung (Art. 190 StGB) |
-| 15. | Brandstiftung |  | Brandstiftung (Art. 221 StGB) |
-| 16. | Illegaler Handel mit nuklearen <br>und radioaktiven Substanzen |  | Gefährdung durch Kernenergie, Radioaktivität und ionisierende Strahlen, strafbare Vorbereitungshandlungen (Art. 226<sup>bis</sup> und 226<sup>ter</sup> StGB) <br>Missachtung von Sicherheits- und Sicherungsmassnahmen des Kernenergiegesetzes (Art. 88 KEG[^16]) |
-| 17. | Geldfälschung, einschliesslich <br>der Euro-Fälschung |  | Geldfälschung, Geldverfälschung (Art. 240 und 241 StGB) |
-| 18. | Fälschung von Zahlungsmitteln |  | Geldfälschung, Geldverfälschung, in Umlaufsetzen falschen Geldes, Nachmachen von Banknoten, Münzen oder <br>amtlichen Wertzeichen ohne <br>Fälschungsabsicht, Einführen, <br>Erwerben, Lagern falschen Geldes (Art. 240–244 StGB) |
-| 19. | Fälschung von amtlichen <br>Dokumenten und Handel damit |  | Urkundenfälschung, Fälschung von Ausweisen, Erschleichung einer falschen Beurkundung, Urkundenfälschung im Amt (Art. 251–253 und Art. 317 Ziff. 1 StGB) |
-| 20. | Beteiligung an einer kriminellen Vereinigung |  | Kriminelle Organisation, rechtswidrige Vereinigung (Art. 260<sup>ter</sup> und 275<sup>ter</sup> StGB) |
-| 21. | Illegaler Handel mit Waffen, <br>Munition und Sprengstoffen |  | Gefährdung der öffentlichen Sicherheit mit Waffen (Art. 260<sup>quater</sup> StGB) <br>Vergehen gemäss Waffengesetz <br>(Art. 33 Abs. 1 und 3 WG[^17]) |
-| 22. | Terrorismus |  | Finanzierung des Terrorismus (Art. 260<sup>quinquies</sup> StGB) |
-| 23. | Rassismus und Fremdenfeindlichkeit |  | Rassendiskriminierung (Art. 261<sup>bis</sup> StGB) |
-| 24. | Verbrechen, die in die Zuständigkeit des Internationalen Strafgerichtshofs fallen |  | Völkermord (Art. 264 StGB) |
-| 25. | Wäsche von Erträgen aus Straftaten |  | Geldwäscherei (Art. 305<sup>bis</sup> StGB) |
-| 26. | Korruption |  | Bestechung schweizerischer Amtsträger (Bestechen, sich bestechen lassen, <br>Vorteilsgewährung, Vorteilsannahme), Bestechung fremder Amtsträger (Art. 322<sup>ter</sup>–322<sup>septies</sup> StGB) <br>Bestechen und sich bestechen lassen und unlauterer Wettbewerb gemäss Bundesgesetz gegen den unlauteren Wettbewerb (Art. 4*a* in Verbindung mit Art. 23 UWG[^18]) |
-| 27. | Beihilfe zur illegalen Einreise <br>und zum illegalen Aufenthalt |  | Förderung der rechtswidrigen Ein- und Ausreise sowie des rechtswidrigen Aufenthalts (Art. 116 Abs. 1 Bst. a in Verbindung mit Abs. 3 AIG[^19]) |
-| 28. | Illegaler Handel mit Hormonen <br>und anderen Wachstumsförderern |  | Strafbestimmung des Bundesgesetzes über die Förderung von Turnen und Sport[^20] (Art. 11*f*) <br>Vergehen gemäss Lebensmittelgesetz (Art. 47 Abs. 1 und 2 LMG[^21]) <br>Vergehen gemäss Heilmittelgesetz (Art. 86 Abs. 1 und 2 HMG[^22]) |
-| 29. | Illegaler Handel mit Kulturgütern, einschliesslich Antiquitäten und Kunstgegenstände |  | Strafbestimmungen gemäss Kulturgütertransfergesetz (Art. 24–29 KGTG[^23]) |
-| 30. | Illegaler Handel mit Organen und <br>menschlichem Gewebe |  | Vergehen gemäss Stammzellenforschungsgesetz (Art. 24 Abs. 1–3 StFG[^24]) <br>Missbrauch von Keimgut und Handeln ohne Einwilligung oder Bewilligung gemäss Fortpflanzungsmedizingesetz (Art. 32 und 34, FMedG[^25]) <br>Vergehen gemäss Transplantationsgesetz[^26] (Art. 69 Abs. 1 und 2) |
-| 31. | Illegaler Handel mit Drogen und psychotropen Stoffen |  | Strafbestimmungen des Betäubungsmittelgesetzes (Art. 19 Ziff. 1 und 2 BetmG[^27]) |
-| 32. | Umweltkriminalität, einschliesslich des illegalen Handels mit bedrohten Tierarten oder mit bedrohten Pflanzen- und Baumarten |  | Vergehen gemäss Umweltschutzgesetz (Art. 60 Abs. 1 USG[^28]) <br>Vergehen gemäss Gewässerschutzgesetz (Art. 70 Abs. 1 GSchG[^29]) <br>Strafbestimmungen des Strahlenschutzgesetzes (Art. 43 und 43*a*Abs. 1 StSG[^30]) <br>Strafbestimmungen des Gentechnikgesetzes (Art. 35 Abs. 1 und 2 GTG[^31]) |
+| Rahmenbeschluss 2002/584/JAI | Straftaten nach schweizerischem Recht |
+|---|---|
+| 1. Vorsätzliche Tötung, schwere Körperverletzung | Tötung (vorsätzliche Tötung, Mord, Totschlag, Tötung auf Verlangen, Kindestötung), schwere Körperverletzung, Verstümmelung weiblicher Genitalien (Art. 111−114, 116, 122 und 124 StGB[^10]) |
+| 2. Diebstahl in organisierter Form oder mit Waffen | Diebstahl und Raub (Art. 139 Ziff. 3 und 140 StGB) |
+| 3. Cyberkriminalität | Unbefugte Datenbeschaffung, unbefugtes Eindringen in ein Datenverarbeitungssystem, Datenbeschädigung, betrügerischer Missbrauch einer Datenverarbeitungsanlage, Erschleichen einer Leistung (Art. 143, 143<sup>bis</sup>, 144<sup>bis</sup>, 147 Abs. 1 und 2 sowie 150 StGB) |
+| 4. Sabotage | Sachbeschädigung, Brandstiftung, Verursachung einer Explosion, Gefährdung durch Sprengstoffe und giftige Gase in verbrecherischer Absicht, Herstellen, Verbergen, Weiterschaffen von Sprengstoffen und giftigen Gasen, Verursachen einer Überschwemmung oder eines Einsturzes, Beschädigung von elektrischen Anlagen, Wasserbauten und Schutzvorrichtungen (Art. 144, 221, 223, 224, 226, 227 und 228 StGB) |
+| 5. Betrug | Betrug (Art. 146 Abs. 1 und 2 StGB) |
+| 6. Betrugsdelikte, einschliesslich Betrug zum Nachteil der finanziellen Interessen der Europäischen Gemeinschaften im Sinne des Übereinkommens vom 26. Juli 1995[^11] aufgrund von Artikel K3 des Vertrags über die Europäische Union über den Schutz der finanziellen Interessen der Europäischen Gemeinschaften | Betrügerischer Missbrauch einer Datenverarbeitungsanlage, Check- und Kreditkartenmissbrauch, Zechprellerei, Erschleichen einer Leistung, arglistige Vermögensschädigung, unwahre Angaben über kaufmännische Gewerbe, unwahre Angaben gegenüber Handelsregisterbehörden, Warenfälschung, betrügerischer Konkurs und Pfändungsbetrug, Erschleichung eines gerichtlichen Nachlassvertrages (Art. 147–150, 151–155, 163 und 170 StGB) Leistungs- und Abgabebetrug, Urkundenfälschung, Erschleichen einer falschen Beurkundung, Unterdrückung von Urkunden (Art. 14 Abs. 1 und 4, 15, 16 Abs. 1 und 3 VStR[^12]) Steuerbetrug, Veruntreuung von Quellensteuern (Art. 186 Abs. 1, 187 Abs. 1 DBG[^13]) Steuerbetrug (Art. 59 Abs. 1 StHG[^14]) Verbrechen und Vergehen gemäss Kollektivanlagengesetz (Art. 148 Abs. 1 KAG[^15]) Fälschung, Falschbeurkundungen, Erschleichen falscher Beurkundungen, Gebrauch von unechten oder unwahren Bescheinigungen, Ausländische Urkunden, Unberechtigtes Ausstellen von Konformitätserklärungen, unberechtigtes Anbringen und Verwenden von Konformitätszeichen (Art. 23−28 THG[^16]) |
+| 7. Nachahmung und Produktpiraterie | Warenfälschung (Art. 155 StGB) Markenrechtsverletzung, betrügerischer Markengebrauch, Reglementswidriger Gebrauch einer Garantie- oder Kollektivmarke, Gebrauch unzutreffender Herkunftsangaben (Art. 61 Abs. 3, 62 Abs. 2, 63 Abs. 4 und 64 Abs. 2 MSchG[^17]) Designrechtsverletzung (Art. 41 Abs. 2 DesG[^18]) Urheberrechtsverletzung, Verletzung von verwandten Schutzrechten (Art. 67 Abs. 2 und 69 Abs. 2 URG[^19]) Patentverletzung (Art. 81 Abs. 3 PatG[^20]) |
+| 8. Erpressung und Schutzgelderpressung | Erpressung (Art. 156 StGB) |
+| 9. Flugzeug- und Schiffsentführung | Erpressung, Nötigung, Freiheitsberaubung und Entführung, Geiselnahme (Art. 156, 181 und 183–185 StGB) |
+| 10. Handel mit gestohlenen Kraftfahrzeugen | Hehlerei (Art. 160 StGB) |
+| 11. Menschenhandel | Zwangsheirat, erzwungene eingetragene Partnerschaft, Menschenhandel (Art. 181*a* sowie 182 Abs. 1, 2 und 4 StGB) |
+| 12. Entführung, Freiheitsberaubung und Geiselnahme | Freiheitsberaubung und Entführung, erschwerende Umstände, Geiselnahme (Art. 183–185 StGB) Verbotene Handlungen für einen fremden Staat (Art. 271 Ziff. 2 StGB) |
+| 13. Sexuelle Ausbeutung von Kindern und Kinderpornografie | Sexuelle Handlungen mit Kindern, Förderung der Prostitution, sexuelle Handlungen mit Minderjährigen gegen Entgelt, Pornografie (Art. 187, 195 Bst. a, 196 sowie 197 Abs. 1, 3, 4 und 5 StGB) |
+| 14. Vergewaltigung | Vergewaltigung (Art. 190 StGB) |
+| 15. Brandstiftung | Brandstiftung (Art. 221 StGB) |
+| 16. Illegaler Handel mit nuklearen und radioaktiven Substanzen | Gefährdung durch Kernenergie, Radioaktivität und ionisierende Strahlen, strafbare Vorbereitungshandlungen (Art. 226<sup>bis</sup> und 226<sup>ter</sup> StGB) Missachtung von Sicherheits- und Sicherungsmassnahmen gemäss Kernenergiegesetz (Art. 88–91 KEG[^21]) |
+| 17. Geldfälschung, einschliesslich der Euro-Fälschung | Geldfälschung, Geldverfälschung (Art. 240 und 241 StGB) |
+| 18. Fälschung von Zahlungsmitteln | Geldfälschung, Geldverfälschung, in Umlaufsetzen falschen Geldes, Nachmachen von Banknoten, Münzen oder amtlichen Wertzeichen ohne Fälschungsabsicht, Einführen, Erwerben, Lagern falschen Geldes (Art. 240–244 StGB) |
+| 19. Fälschung von amtlichen Dokumenten und Handel damit | Fälschung amtlicher Wertzeichen, Fälschung amtlicher Zeichen, Fälschung von Mass und Gewicht, Urkundenfälschung, Fälschung von Ausweisen, Erschleichung einer falschen Beurkundung, Urkunden des Auslandes, Urkundenfälschung im Amt (Art. 245, 246, 248, 251–253, 255 und 317 Ziff. 1 StGB) |
+| 20. Beteiligung an einer kriminellen Vereinigung | Kriminelle Organisation, rechtswidrige Vereinigung (Art. 260<sup>ter</sup> und 275<sup>ter</sup> StGB[^22]) |
+| 21. Illegaler Handel mit Waffen, Munition und Sprengstoffen | Gefährdung der öffentlichen Sicherheit mit Waffen (Art. 260<sup>quater</sup> StGB) Vergehen gemäss Waffengesetz (Art. 33 Abs. 1 und 3 WG[^23]) |
+| 22. Terrorismus | Schreckung der Bevölkerung, Öffentliche Aufforderung zu Verbrechen oder zur Gewalttätigkeit, Landfriedensbruch, Strafbare Vorbereitungshandlungen, Kriminelle und terroristische Organisationen, Gefährdung der öffentlichen Sicherheit mit Waffen, Finanzierung des Terrorismus, Anwerbung, Ausbildung und Reisen im Hinblick auf eine terroristische Straftat, Rechtswidrige Vereinigung (Art. 258–260<sup>sexies</sup> und 275<sup>ter</sup> StGB[^24]) Organisationsverbot (Art. 74 NDG[^25]) Strafbestimmungen gemäss Bundesgesetz über das Verbot der Gruppierungen «Al‑Qaïda» und «Islamischer Staat» sowie verwandter Organisationen[^26] (Art. 2) |
+| 23. Rassismus und Fremdenfeindlichkeit | Diskriminierung und Aufruf zu Hass (Art. 261<sup>bis</sup> StGB) |
+| 24. Verbrechen, die in die Zuständigkeit des Internationalen Strafgerichtshofs fallen | Völkermord, Verbrechen gegen die Menschlichkeit, Schwere Verletzungen der Genfer Konventionen, Andere Kriegsverbrechen, Angriffe gegen zivile Personen und Objekte, Ungerechtfertigte medizinische Behandlung, Verletzung der sexuellen Selbstbestimmung und der Menschenwürde, Rekrutierung und Verwendung von Kindersoldaten, Verbotene Methoden der Kriegführung, Einsatz verbotener Waffen, Bruch eines Waffenstillstandes oder des Friedens, Vergehen gegen einen Parlamentär, Verzögerte Heimschaffung von Kriegsgefangenen, Andere Verstösse gegen das humanitäre Völkerrecht (Art. 264, 264*a* und 264*c*–264*j* StGB) |
+| 25. Wäsche von Erträgen aus Straftaten | Geldwäscherei (Art. 305<sup>bis</sup> StGB) |
+| 26. Korruption | Bestechung schweizerischer Amtsträger (Bestechen, sich bestechen lassen, Vorteilsgewährung, Vorteilsannahme), Bestechung fremder Amtsträger (Art. 322<sup>ter</sup>–322<sup>septies</sup> StGB) |
+| 27. Beihilfe zur illegalen Einreise und zum illegalen Aufenthalt | Förderung der rechtswidrigen Ein- und Ausreise sowie des rechtswidrigen Aufenthalts (Art. 116 Abs. 1 Bst. a, a<sup>bis</sup> und c in Verbindung mit Abs. 3 AIG[^27]) |
+| 28. Illegaler Handel mit Hormonen und anderen Wachstumsförderern | Strafbestimmungen gemäss Sportförderungsgesetz (Art. 22 SpoFöG[^28]) Vergehen und Verbrechen gemäss Lebensmittelgesetz (Art. 63 LMG[^29]) Vergehen und Verbrechen gemäss Heilmittelgesetz (Art. 86 Abs. 1, 2 und 3 HMG[^30]) |
+| 29. Illegaler Handel mit Kulturgütern, einschliesslich Antiquitäten und Kunstgegenstände | Strafbestimmungen gemäss Kulturgütertransfergesetz (Art. 24–29 KGTG[^31]) |
+| 30. Illegaler Handel mit Organen und menschlichem Gewebe | Vergehen gemäss Stammzellenforschungsgesetz (Art. 24 Abs. 1–3 StFG[^32]) Missbrauch von Keimgut und Handeln ohne Einwilligung oder Bewilligung gemäss Fortpflanzungsmedizingesetz (Art. 32 und 34 FMedG[^33]) Vergehen gemäss Transplantationsgesetz[^34] (Art. 69 Abs. 1 und 2) |
+| 31. Illegaler Handel mit Drogen und psychotropen Stoffen | Strafbestimmungen gemäss Betäubungsmittelgesetz (Art. 19 Abs. 1 und 2, 19<sup>bis</sup>, 20 und 21 BetmG[^35]) |
+| 32. Umweltkriminalität, einschliesslich des illegalen Handels mit bedrohten Tierarten oder mit bedrohten Pflanzen- und Baumarten | Vergehen gemäss Umweltschutzgesetz (Art. 60 Abs. 1 USG[^36]) Vergehen gemäss Gewässerschutzgesetz (Art. 70 Abs. 1 GSchG[^37]) Strafbestimmungen gemäss Strahlenschutzgesetz (Art. 43 und 43*a* Abs. 1 StSG[^38]) Strafbestimmungen gemäss Gentechnikgesetz (Art. 35 Abs. 1 GTG[^39]) |
 
 Anhang 2
 
@@ -216,11 +216,11 @@ Anhang 2
 
 Die Schengen-Assoziierungsabkommen umfassen:
 
-- a. Abkommen vom 26. Oktober 2004[^32] zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung dieses Staates bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands;
-- b. Abkommen vom 26. Oktober 2004[^33] in Form eines Briefwechsels zwischen dem Rat der Europäischen Union und der Schweizerischen Eidgenossenschaft über die Ausschüsse, die die Europäische Kommission bei der Ausübung ihrer Durchführungsbefugnisse unterstützen;
-- c. Übereinkommen vom 17. Dezember 2004[^34] zwischen der Schweizerischen Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in Island oder in Norwegen gestellten Asylantrags;
-- d. Abkommen vom 28. April 2005[^35] zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark über die Umsetzung, Anwendung und Entwicklung derjenigen Teile des Schengen-Besitzstands, die auf Bestimmungen des Titels IV des Vertrags zur Gründung der Europäischen Gemeinschaft basieren;
-- e. Protokoll vom 28. Februar 2008[^36] zwischen der Europäischen Union, der Europäischen Gemeinschaft, der Schweizerischen Eidgenossenschaft und dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zum Abkommen zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung der Schweizerischen Eidgenossenschaft bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands.
+- a. Abkommen vom 26. Oktober 2004[^40] zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung dieses Staates bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands;
+- b. Abkommen vom 26. Oktober 2004[^41] in Form eines Briefwechsels zwischen dem Rat der Europäischen Union und der Schweizerischen Eidgenossenschaft über die Ausschüsse, die die Europäische Kommission bei der Ausübung ihrer Durchführungsbefugnisse unterstützen;
+- c. Übereinkommen vom 17. Dezember 2004[^42] zwischen der Schweizerischen Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in Island oder in Norwegen gestellten Asylantrags;
+- d. Abkommen vom 28. April 2005[^43] zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark über die Umsetzung, Anwendung und Entwicklung derjenigen Teile des Schengen-Besitzstands, die auf Bestimmungen des Titels IV des Vertrags zur Gründung der Europäischen Gemeinschaft basieren;
+- e. Protokoll vom 28. Februar 2008[^44] zwischen der Europäischen Union, der Europäischen Gemeinschaft, der Schweizerischen Eidgenossenschaft und dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zum Abkommen zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung der Schweizerischen Eidgenossenschaft bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands.
 
 [^1]: SR 101
 [^2]: ABl. L 386 vom 29.12.2006, S. 89
@@ -232,29 +232,37 @@ Die Schengen-Assoziierungsabkommen umfassen:
 [^8]: Präsidialentscheid vom 25. Nov. 2009 (AS 2009 6915)
 [^9]: Rahmenbeschluss des Rates vom 13. Juni 2002 über den Europäischen Haftbefehl und die Übergabeverfahren zwischen den Mitgliedstaaten, ABl. L 190 vom 18.7.2002, S. 1.
 [^10]: Strafgesetzbuch, SR 311.0
-[^11]: ABl. C 316 vom 27.11.1995, S. 49.
+[^11]: ABl. C 316 vom 27.11.1995, S. 49
 [^12]: BG vom 22. März 1974 über das Verwaltungsstrafrecht, SR 313.0
-[^13]: Markenschutzgesetz vom 28. Aug. 1992, SR 232.11
-[^14]: Designgesetz vom 5. Okt. 2001, SR 232.12
-[^15]: Urheberrechtsgesetz vom 9. Okt. 1992, SR 231.1
-[^16]: Kernenergiegesetz vom 21. März 2003, SR 732.1
-[^17]: Waffengesetz vom 20. Juni 1997, SR 514.54
-[^18]: BG vom 19. Dez. 1986 gegen den unlauteren Wettbewerb, SR 241
-[^19]: BG vom 16. Dez. 2005 über die Ausländerinnen und Ausländer und über die Integration, SR 142.20
-[^20]: BG vom 17. März 1972 über die Förderung von Turnen und Sport, SR 415.0
-[^21]: Lebensmittelgesetz vom 9. Okt. 1992, [AS 1995 1469, 1996 1725 Anhang Ziff. 3, 1998 3033 Anhang Ziff. 5, 2001 2790 Anhang Ziff. 5, 2002 775, 2003 4803 Anhang Ziff. 6, 2005 971, 2006 2197 Anhang Ziff. 94 2363 Ziff. II, 2008 785, 2011 5227 Ziff. I 2.8, 2013 3095 Anhang 1 Ziff. 3. AS 2017 249 Anhang Ziff. I]. Siehe heute: das BG vom 20. Juni 2014 (SR 817.0).
-[^22]: Heilmittelgesetz vom 15. Dez. 2000, SR 812.21
-[^23]: Kulturgütertransfergesetz vom 20. Juni 2003, SR 444.1
-[^24]: Stammzellenforschungsgesetz vom 19. Dez. 2003, SR 810.31
-[^25]: Fortpflanzungsmedizingesetz vom 18. Dez. 1998, SR 810.11
-[^26]: Transplantationsgesetz vom 8. Okt. 2004, SR 810.21
-[^27]: Betäubungsmittelgesetz vom 3. Okt. 1951, SR 812.121
-[^28]: Umweltschutzgesetz vom 7. Okt. 1983, SR 814.01
-[^29]: Gewässerschutzgesetz vom 24. Jan. 1991, SR 814.20
-[^30]: Strahlenschutzgesetz vom 22. März 1991, SR 814.50
-[^31]: Gentechnikgesetz vom 21. März 2003, SR 814.91
-[^32]: SR 0.362.31
-[^33]: SR 0.362.1
-[^34]: SR 0.362.32
-[^35]: SR 0.362.33
-[^36]: SR 0.632.311
+[^13]: BG vom 14. Dezember 1990 über die direkte Bundessteuer, SR 642.11
+[^14]: Steuerharmonisierungsgesetz vom 14. Dezember 1990, SR 642.14
+[^15]: Kollektivanlagengesetz vom 23. Juni 2006, SR 951.31
+[^16]: BG vom 6. Oktober 1995 über die technischen Handelshemmnisse, SR 946.51
+[^17]: Markenschutzgesetz vom 28. August 1992, SR 232.11
+[^18]: Designgesetz vom 5. Oktober 2001, SR 232.12
+[^19]: Urheberrechtsgesetz vom 9. Oktober 1992, SR 231.1
+[^20]: Patentgesetz vom 25. Juni 1954, SR 232.14
+[^21]: Kernenergiegesetz vom 21. März 2003, SR 732.1
+[^22]: Art. 275ter StGB wurde auf den 1. Juli 2023 aufgehoben (AS 2023 259).
+[^23]: Waffengesetz vom 20. Juni 1997, SR 514.54
+[^24]: Art. 275ter StGB wurde auf den 1. Juli 2023 aufgehoben (AS 2023 259).
+[^25]: Nachrichtendienstgesetz vom 25. September 2015, SR 121
+[^26]: Das BG vom 12. Dezember 2014 über das Verbot der Gruppierungen «Al-Qaïda» und «Islamischer Staat» wurde auf den 1. Dezember 2022 aufgehoben (AS 2014 4565; 2018 3345. AS 2021 360 Anhang Ziffer I; 2022 602).
+[^27]: Ausländer- und Integrationsgesetz vom 16. Dezember 2005, SR 142.20
+[^28]: Sportförderungsgesetz vom 17. Juni 2011, SR 415.0
+[^29]: Lebensmittelgesetz vom 20. Juni 2014, SR 817.0
+[^30]: Heilmittelgesetz vom 15. Dezember 2000, SR 812.21
+[^31]: Kulturgütertransfergesetz vom 20. Juni 2003, SR 444.1
+[^32]: Stammzellenforschungsgesetz vom 19. Dezember 2003, SR 810.31
+[^33]: Fortpflanzungsmedizingesetz vom 18. Dezember 1998, SR 810.11
+[^34]: Transplantationsgesetz vom 8. Oktober 2004, SR 810.21
+[^35]: Betäubungsmittelgesetz vom 3. Oktober 1951, SR 812.121
+[^36]: Umweltschutzgesetz vom 7. Oktober 1983, SR 814.01
+[^37]: Gewässerschutzgesetz vom 24. Januar 1991, SR 814.20
+[^38]: Strahlenschutzgesetz vom 22. März 1991, SR 814.50
+[^39]: Gentechnikgesetz vom 21. März 2003, SR 814.91
+[^40]: SR 0.362.31
+[^41]: SR 0.362.1
+[^42]: SR 0.362.32
+[^43]: SR 0.362.33
+[^44]: SR 0.632.311
