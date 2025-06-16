@@ -3,530 +3,262 @@ jurisdiction: "AI"
 number: "172.113"
 title: "Geschäftsreglement der Standeskommission"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211405/de"
+version: "2025-06-17"
+source: "https://ai.clex.ch/api/de/texts_of_law/172.113/versions/2370/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33677"
-format: "pdf"
+format: "lexwork"
 ---
-
-Kanton Appenzell Innerrhoden
 
 172.113
 
 Geschäftsreglement der Standeskommission
+
 (GR StK)
-vom 21. Dezember 2021 (Stand 1. Januar 2022)
+
+vom 21.12.2021 (Stand 17.06.2025)
+
 Die Standeskommission des Kantons Appenzell I.Rh.,
+
 gestützt auf Art. 30 der Kantonsverfassung vom 24. Wintermonat 1872,
+
 beschliesst:
 
-I. Allgemeines
-Art. 1
+# I. Allgemeines
 
-Standeskommission
+###### Art. 1 Standeskommission
 
-Die Standeskommission besteht aus den von der Landsgemeinde gewählten Mitgliedern.
-1
+<sup>1</sup> Die Standeskommission besteht aus den von der Landsgemeinde gewählten Mitgliedern.
 
-2
+<sup>2</sup> Sie besorgt die ihr gesetzlich zugewiesenen Aufgaben.
 
-Sie besorgt die ihr gesetzlich zugewiesenen Aufgaben.
+<sup>3</sup> Sie nimmt für den Kanton und die Verwaltung die strategische Planung vor, leitet die Verwaltung und sorgt für einen rechtmässigen, sachgerechten und effizienten Vollzug der staatlichen Aufgaben.
 
-Sie nimmt für den Kanton und die Verwaltung die strategische Planung vor,
-leitet die Verwaltung und sorgt für einen rechtmässigen, sachgerechten und
-effizienten Vollzug der staatlichen Aufgaben.
-3
+###### Art. 2 Landammann
 
-Art. 2
+<sup>1</sup> Die regierende Frau Landammann oder der regierende Landammann steht der Standeskommission vor, leitet deren Sitzungen und vertritt diese nach aussen.
 
-Landammann
+<sup>2</sup> Wird keine andere Zuständigkeit festgelegt, führt sie oder er die Geschäfte, welche die Standeskommission als Gesamtregierung betreffen.
 
-Die regierende Frau Landammann oder der regierende Landammann steht
-der Standeskommission vor, leitet deren Sitzungen und vertritt diese nach
-aussen.
-1
+<sup>3</sup> In der Funktion als Landammann wird die regierende Frau Landammann oder der regierende Landammann im Verhinderungsfall durch die weiteren Standeskommissionsmitglieder in der verfassungsmässigen Reihenfolge vertreten.
 
-Wird keine andere Zuständigkeit festgelegt, führt sie oder er die Geschäfte,
-welche die Standeskommission als Gesamtregierung betreffen.
-2
+###### Art. 3 Schlichtung
 
-In der Funktion als Landammann wird die regierende Frau Landammann
-oder der regierende Landammann im Verhinderungsfall durch die weiteren
-Standeskommissionsmitglieder in der verfassungsmässigen Reihenfolge
-vertreten.
-3
+<sup>1</sup> Die regierende Frau Landammann oder der regierende Landammann versucht, bei Differenzen innerhalb der Standeskommission zu schlichten.
 
-1
-* vgl. Änderungstabelle am Schluss des Erlasses
+<sup>2</sup> Gleiches gilt, wenn sich jemand aus der Öffentlichkeit oder der Verwaltung mit Anständen gegenüber einem Departement oder einem Standeskommissionsmitglied an sie oder ihn wendet.
 
-172.113
-Art. 3
+<sup>3</sup> Bei erheblichen Anständen wird die Standeskommission informiert; diese kann das Erforderliche zum Vorgehen anordnen.
 
-Kanton Appenzell Innerrhoden
-Schlichtung
+###### Art. 4 Departemente
 
-Die regierende Frau Landammann oder der regierende Landammann versucht, bei Differenzen innerhalb der Standeskommission zu schlichten.
-1
+<sup>1</sup> Jedes Standeskommissionsmitglied steht einem Departement vor.
 
-Gleiches gilt, wenn sich jemand aus der Öffentlichkeit oder der Verwaltung
-mit Anständen gegenüber einem Departement oder einem Standeskommissionsmitglied an sie oder ihn wendet.
-2
+<sup>2</sup> Die Standeskommission legt für jedes Departement eine Vertretung fest.
 
-Bei erheblichen Anständen wird die Standeskommission informiert; diese
-kann das Erforderliche zum Vorgehen anordnen.
-3
+###### Art. 5 Verhaltensgrundsätze
 
-Art. 4
+<sup>1</sup> Die Standeskommissionsmitglieder sind dem Kollegialitätsprinzip verpflichtet.
 
-Departemente
+<sup>2</sup> Sie wahren in ihrem Tun und Lassen die Interessen des Kantons.
 
-1
+###### Art. 6 Stellungnahmen in Abstimmungen
 
-Jedes Standeskommissionsmitglied steht einem Departement vor.
+<sup>1</sup> Die Standeskommission kann als Gremium zu einer Bundesvorlage öffentlich Stellung nehmen, wenn der Kanton in besonderer Weise betroffen ist.
 
-2
+<sup>2</sup> Die Standeskommissionsmitglieder nehmen bei Bedarf öffentlich Stellung zu Abstimmungsgeschäften; sie achten darauf, dass in erster Linie das sachlich zuständige Mitglied Stellung nimmt.
 
-Die Standeskommission legt für jedes Departement eine Vertretung fest.
+<sup>3</sup> Hat die Standeskommission in einer Angelegenheit eine bestimmte Haltung eingenommen, vertreten die Standeskommissionsmitglieder diese.
 
-Art. 5
+<sup>4</sup> Für persönliche Stellungnahmen in einem Abstimmungs- oder Wahlkampf, die Einsitznahme in einem Initiativ- oder Abstimmungskomitee oder eine aktive Wahlunterstützung holt das Standeskommissionsmitglied vorgängig die Zustimmung der Standeskommission ein.
 
-Verhaltensgrundsätze
+###### Art. 7 Private Erwerbstätigkeiten und Mandate
 
-Die Standeskommissionsmitglieder sind dem Kollegialitätsprinzip verpflichtet.
-1
+<sup>1</sup> Die Standeskommissionsmitglieder melden der Ratskanzlei nach der Wahl ihre privaten Erwerbstätigkeiten und privaten Mandate sowie danach alle Änderungen.
 
-2
+<sup>2</sup> Neue Erwerbstätigkeiten oder Mandate sind vor der Übernahme zu melden.
 
-Sie wahren in ihrem Tun und Lassen die Interessen des Kantons.
+<sup>3</sup> Die Ratskanzlei informiert die Standeskommission über eingegangene Meldungen.
 
-Art. 6
+<sup>4</sup> Die Standeskommission bespricht die Liste der privaten Erwerbstätigkeiten und privaten Mandate mindestens einmal pro Jahr und bereinigt sie.
 
-Stellungnahmen in Abstimmungen
+###### Art. 8 Interessenskonflikte
 
-Die Standeskommission kann als Gremium zu einer Bundesvorlage öffentlich Stellung nehmen, wenn der Kanton in besonderer Weise betroffen ist.
-1
+<sup>1</sup> Stellt die Standeskommission Interessenskonflikte fest, versucht sie einvernehmliche Lösungen zu finden, namentlich indem
 
-Die Standeskommissionsmitglieder nehmen bei Bedarf öffentlich Stellung
-zu Abstimmungsgeschäften; sie achten darauf, dass in erster Linie das
-sachlich zuständige Mitglied Stellung nimmt.
-2
+a) die privaten Erwerbstätigkeiten zeitlich, sachlich oder örtlich beschränkt werden;
 
-Hat die Standeskommission in einer Angelegenheit eine bestimmte Haltung eingenommen, vertreten die Standeskommissionsmitglieder diese.
-3
-
-Für persönliche Stellungnahmen in einem Abstimmungs- oder Wahlkampf,
-die Einsitznahme in einem Initiativ- oder Abstimmungskomitee oder eine aktive Wahlunterstützung holt das Standeskommissionsmitglied vorgängig die
-Zustimmung der Standeskommission ein.
-4
-
-2
-
-Kanton Appenzell Innerrhoden
-Art. 7
-
-172.113
-
-Private Erwerbstätigkeiten und Mandate
-
-Die Standeskommissionsmitglieder melden der Ratskanzlei nach der Wahl
-ihre privaten Erwerbstätigkeiten und privaten Mandate sowie danach alle
-Änderungen.
-1
-
-Neue Erwerbstätigkeiten oder Mandate sind vor der Übernahme zu melden.
-2
-
-Die Ratskanzlei informiert die Standeskommission über eingegangene Meldungen.
-3
-
-Die Standeskommission bespricht die Liste der privaten Erwerbstätigkeiten
-und privaten Mandate mindestens einmal pro Jahr und bereinigt sie.
-4
-
-Art. 8
-
-Interessenskonflikte
-
-Stellt die Standeskommission Interessenskonflikte fest, versucht sie einvernehmliche Lösungen zu finden, namentlich indem
-1
-
-a) die privaten Erwerbstätigkeiten zeitlich, sachlich oder örtlich beschränkt
-werden;
 b) die Verwaltungsaufgaben angepasst werden.
-Lässt sich keine einvernehmliche Lösung finden, legt die Standeskommission im Rahmen der gesetzlichen Möglichkeiten das Erforderliche fest.
-2
 
-Art. 9
+<sup>2</sup> Lässt sich keine einvernehmliche Lösung finden, legt die Standeskommission im Rahmen der gesetzlichen Möglichkeiten das Erforderliche fest.
 
-Ausstand
+###### Art. 9 Ausstand
 
-Bestehen bezüglich eines Einzelgeschäfts Interessenskonflikte oder andere Ausstandsgründe im Sinne des Verwaltungsverfahrensgesetzes, teilt das
-betroffene Standeskommissionsmitglied dies von sich aus mit und begibt
-sich in den Ausstand.
-1
+<sup>1</sup> Bestehen bezüglich eines Einzelgeschäfts Interessenskonflikte oder andere Ausstandsgründe im Sinne des Verwaltungsverfahrensgesetzes, teilt das betroffene Standeskommissionsmitglied dies von sich aus mit und begibt sich in den Ausstand.
 
-2
+<sup>2</sup> Im Zweifelsfall entscheidet die Standeskommission über den Ausstand.
 
-Im Zweifelsfall entscheidet die Standeskommission über den Ausstand.
+###### Art. 10 Aufgabenerledigung
 
-Art. 10
+<sup>1</sup> Die Standeskommissionsmitglieder nehmen die ihnen obliegenden Aufgaben selbständig wahr.
 
-Aufgabenerledigung
+<sup>2</sup> Bei Geschäften, in denen andere Departemente betroffen sein können, beziehen sie diese frühzeitig ein.
 
-Die Standeskommissionsmitglieder nehmen die ihnen obliegenden Aufgaben selbständig wahr.
-1
+<sup>3</sup> Die Standeskommission kann ihren Mitgliedern und den Departementen sowie der Ratskanzlei im Rahmen der gesetzlichen Vorgaben Weisungen erteilen oder Aufgaben und Befugnisse zuweisen oder entziehen.
 
-Bei Geschäften, in denen andere Departemente betroffen sein können, beziehen sie diese frühzeitig ein.
-2
+<sup>4</sup> Sie kann für bestimmte Geschäfte Delegationen bestimmen und Ermächtigungen erteilen.
 
-3
+###### Art. 11 Ratskanzlei
 
-172.113
+<sup>1</sup> Die Ratskanzlei wird von der Ratschreiberin oder vom Ratschreiber geleitet und untersteht der Aufsicht sowie der allgemeinen Weisungsbefugnis der regierenden Frau Landammann oder des regierenden Landammanns.
 
-Kanton Appenzell Innerrhoden
+<sup>2</sup> Sie ist die Stabsstelle der Standeskommission und besorgt als solche das Standeskommissionssekretariat.
 
-Die Standeskommission kann ihren Mitgliedern und den Departementen
-sowie der Ratskanzlei im Rahmen der gesetzlichen Vorgaben Weisungen
-erteilen oder Aufgaben und Befugnisse zuweisen oder entziehen.
-3
+<sup>3</sup> Sie steht der Standeskommission und der regierenden Frau Landammann oder dem regierenden Landammann für organisatorische Belange zur Verfügung und führt die ihr zugewiesenen Geschäfte.
 
-Sie kann für bestimmte Geschäfte Delegationen bestimmen und Ermächtigungen erteilen.
-4
+# II. Sitzungen
 
-Art. 11
+###### Art. 12 Sitzungen
 
-Ratskanzlei
+<sup>1</sup> Die Standeskommission trifft sich in der Regel alle zwei Wochen zu einer Sitzung.
 
-Die Ratskanzlei wird von der Ratschreiberin oder vom Ratschreiber geleitet
-und untersteht der Aufsicht sowie der allgemeinen Weisungsbefugnis der regierenden Frau Landammann oder des regierenden Landammanns.
-1
+<sup>2</sup> Im Sommer, Herbst und über Weihnachten wird eine Sitzungspause eingelegt.
 
-Sie ist die Stabsstelle der Standeskommission und besorgt als solche das
-Standeskommissionssekretariat.
-2
+<sup>3</sup> Für die Bearbeitung strategischer Themen werden regelmässig separate Sitzungen abgehalten.
 
-Sie steht der Standeskommission und der regierenden Frau Landammann
-oder dem regierenden Landammann für organisatorische Belange zur Verfügung und führt die ihr zugewiesenen Geschäfte.
-3
+<sup>4</sup> Bei Bedarf werden ausserordentliche Sitzungen einberufen.
 
-II. Sitzungen
-Art. 12
+###### Art. 13 Durchführung der Sitzungen
 
-Sitzungen
+<sup>1</sup> Die Sitzungen finden in der Regel im Standeskommissionszimmer statt.
 
-Die Standeskommission trifft sich in der Regel alle zwei Wochen zu einer
-Sitzung.
-1
+<sup>2</sup> In besonderen Situationen können die Sitzungen telefonisch oder virtuell durchgeführt werden.
 
-Im Sommer, Herbst und über Weihnachten wird eine Sitzungspause eingelegt.
-2
+<sup>3</sup> Die Sitzungen sind nicht öffentlich.
 
-Für die Bearbeitung strategischer Themen werden regelmässig separate
-Sitzungen abgehalten.
-3
+###### Art. 14 Teilnahme
 
-4
+<sup>1</sup> Für die Standeskommissionsmitglieder und die Ratschreiberin oder den Ratschreiber besteht eine Sitzungspflicht.
 
-Bei Bedarf werden ausserordentliche Sitzungen einberufen.
+<sup>2</sup> In besonderen Fällen kann man an der Sitzung telefonisch oder virtuell teilnehmen.
 
-Art. 13
-1
+<sup>3</sup> Verhinderungen sind möglichst frühzeitig der regierenden Frau Landammann oder dem regierenden Landammann oder der Ratskanzlei zu melden.
 
-Durchführung der Sitzungen
+###### Art. 15 Weitere Teilnehmende
 
-Die Sitzungen finden in der Regel im Standeskommissionszimmer statt.
+<sup>1</sup> Die Standeskommission kann an ihren Sitzungen Dritte zu Besprechungen empfangen und fallbezogen Mitarbeitende der Verwaltung oder externe Fachpersonen zuziehen.
 
-In besonderen Situationen können die Sitzungen telefonisch oder virtuell
-durchgeführt werden.
-2
+# III. Geschäfte
 
-3
+###### Art. 16 Verantwortung
 
-4
+<sup>1</sup> Unter Vorbehalt abweichender Anordnungen sind die Departemente und die Ratskanzlei in ihren Bereichen für die Vorbereitung, Bearbeitung und den Vollzug der Standeskommissionsgeschäfte verantwortlich.
 
-Die Sitzungen sind nicht öffentlich.
+<sup>2</sup> Eingehende Geschäfte werden von der Ratskanzlei zugewiesen. Ergeben sich unterschiedliche Auffassungen, entscheidet die Standeskommission, in dringenden Fällen die regierende Frau Landammann oder der regierende Landammann.
 
-Kanton Appenzell Innerrhoden
-Art. 14
+###### Art. 17 Vorbereitung
 
-172.113
+<sup>1</sup> Die Geschäfte sind grundsätzlich in der Form vorzubereiten, wie sie verabschiedet werden.
 
-Teilnahme
+<sup>2</sup> Sie sind der Ratskanzlei spätestens am Mittag des fünften Tags vor der Sitzung einzureichen, umfangreiche Geschäfte spätestens am Mittag des achten Tags vor der Sitzung. Vorbehalten sind Verschiebungen wegen Feiertagen.
 
-Für die Standeskommissionsmitglieder und die Ratschreiberin oder den
-Ratschreiber besteht eine Sitzungspflicht.
-1
+<sup>3</sup> Dringliche Geschäfte, einfache Delegationsgeschäfte oder Mitteilungen können abweichend zum Normalverfahren eingegeben oder mündlich unterbreitet werden.
 
-In besonderen Fällen kann man an der Sitzung telefonisch oder virtuell teilnehmen.
-2
+<sup>4</sup> Rechtsetzungsgeschäfte sind der Ratskanzlei vorab zur formellen Prüfung zuzustellen.
 
-Verhinderungen sind möglichst frühzeitig der regierenden Frau Landammann oder dem regierenden Landammann oder der Ratskanzlei zu melden.
-3
+###### Art. 18 Einzel- und Blockgeschäfte
 
-Art. 15
+<sup>1</sup> Einfache Geschäfte, bei denen zu erwarten ist, dass keine Diskussion gewünscht wird, können als fertig ausformulierte Blockgeschäfte eingegeben werden.
 
-Weitere Teilnehmende
+<sup>2</sup> Andere Geschäfte werden als Einzelgeschäfte eingegeben.
 
-Die Standeskommission kann an ihren Sitzungen Dritte zu Besprechungen
-empfangen und fallbezogen Mitarbeitende der Verwaltung oder externe
-Fachpersonen zuziehen.
-1
+<sup>3</sup> Wird bei Blockgeschäften keine Diskussion gewünscht, gelten sie als genehmigt.
 
-III. Geschäfte
-Art. 16
+###### Art. 19 Rechtsverfahren
 
-Verantwortung
+<sup>1</sup> Die Ratskanzlei führt in Rechtsverfahren vor der Standeskommission die Instruktion und stellt Antrag.
 
-Unter Vorbehalt abweichender Anordnungen sind die Departemente und
-die Ratskanzlei in ihren Bereichen für die Vorbereitung, Bearbeitung und
-den Vollzug der Standeskommissionsgeschäfte verantwortlich.
-1
+<sup>2</sup> Die instruierende Stelle erlässt die notwendigen verfahrensleitenden Verfügungen und Anordnungen.
 
-Eingehende Geschäfte werden von der Ratskanzlei zugewiesen. Ergeben
-sich unterschiedliche Auffassungen, entscheidet die Standeskommission, in
-dringenden Fällen die regierende Frau Landammann oder der regierende
-Landammann.
-2
+<sup>3</sup> Die Departemente bereiten die Stellungnahmen der Standeskommission in ihren Bereichen vor, soweit sie nicht vorbefasst sind. In den übrigen Fällen bereitet die Ratskanzlei die Stellungnahmen vor.
 
-Art. 17
+<sup>4</sup> Für Rechtsverfahren vor Gerichten delegiert die Standeskommission oder das Departement im Bedarfsfall Fachpersonen als Vertretung.
 
-Vorbereitung
+# IV. Beschlüsse
 
-Die Geschäfte sind grundsätzlich in der Form vorzubereiten, wie sie verabschiedet werden.
-1
+###### Art. 20 Abstimmung
 
-Sie sind der Ratskanzlei spätestens am Mittag des fünften Tags vor der
-Sitzung einzureichen, umfangreiche Geschäfte spätestens am Mittag des
-achten Tags vor der Sitzung. Vorbehalten sind Verschiebungen wegen Feiertagen.
-2
+<sup>1</sup> Über Beschlüsse wird abgestimmt, wenn die Zustimmung oder Ablehnung nicht bereits anderweitig feststeht oder wenn jemand eine Abstimmung wünscht.
 
-Dringliche Geschäfte, einfache Delegationsgeschäfte oder Mitteilungen
-können abweichend zum Normalverfahren eingegeben oder mündlich unterbreitet werden.
-3
+<sup>2</sup> Die Stimmabgabe erfolgt offen.
 
-5
+<sup>3</sup> Es besteht kein Stimmzwang.
 
-172.113
+<sup>4</sup> Die regierende Frau Landammann oder der regierende Landammann stimmt mit; bei Stimmgleichheit gibt diese Stimme den Ausschlag.
 
-Kanton Appenzell Innerrhoden
+###### Art. 21 Verbindlichkeiten
 
-Rechtsetzungsgeschäfte sind der Ratskanzlei vorab zur formellen Prüfung
-zuzustellen.
-4
+<sup>1</sup> Die Standeskommission fasst ihre Beschlüsse als Kollegialbehörde.
 
-Art. 18
+<sup>2</sup> Die Standeskommissionsmitglieder tragen die Beschlüsse der Standeskommission mit.
 
-Einzel- und Blockgeschäfte
+<sup>3</sup> In besonderen Fällen kann diese ein Mitglied davon entbinden, einen Beschluss in der Öffentlichkeit zu vertreten.
 
-Einfache Geschäfte, bei denen zu erwarten ist, dass keine Diskussion
-gewünscht wird, können als fertig ausformulierte Blockgeschäfte eingegeben
-werden.
-1
+###### Art. 22 Zirkularbeschlüsse
 
-2
+<sup>1</sup> Kann mit einem Beschluss nicht bis zur nächsten Sitzung gewartet werden, kann ein Zirkularbeschluss gefasst werden.
 
-Andere Geschäfte werden als Einzelgeschäfte eingegeben.
+<sup>2</sup> Dem Zirkularbeschluss sind entsprechende Beschlüsse auf dem elektronischen Wege gleichgestellt.
 
-Wird bei Blockgeschäften keine Diskussion gewünscht, gelten sie als genehmigt.
-3
+<sup>3</sup> Der Antrag gilt als angenommen, wenn sich mindestens vier Standeskommissionsmitglieder zustimmend geäussert haben. Andernfalls gilt der Antrag als abgelehnt, es kann aber erneut Antrag gestellt werden.
 
-Art. 19
+<sup>4</sup> Über Zirkularbeschlüsse wird ein gesondertes Protokoll geführt.
 
-Rechtsverfahren
+###### Art. 23 Präsidialbeschlüsse
 
-Die Ratskanzlei führt in Rechtsverfahren vor der Standeskommission die
-Instruktion und stellt Antrag.
-1
+<sup>1</sup> In dringlichen Angelegenheiten trifft die regierende Frau Landammann oder der regierende Landammann die erforderlichen vorsorglichen Massnahmen.
 
-Die instruierende Stelle erlässt die notwendigen verfahrensleitenden Verfügungen und Anordnungen.
-2
+<sup>2</sup> Sind ordentliche oder Zirkularbeschlüsse nicht möglich, erlässt sie oder er in Vertretung der Standeskommission einen Beschluss.
 
-Die Departemente bereiten die Stellungnahmen der Standeskommission in
-ihren Bereichen vor, soweit sie nicht vorbefasst sind. In den übrigen Fällen
-bereitet die Ratskanzlei die Stellungnahmen vor.
-3
+<sup>3</sup> Die Standeskommission ist über Präsidialbeschlüsse spätestens an der nächsten Sitzung zu orientieren.
 
-Für Rechtsverfahren vor Gerichten delegiert die Standeskommission oder
-das Departement im Bedarfsfall Fachpersonen als Vertretung.
-4
+###### Art. 24 Rückkommen
 
-IV. Beschlüsse
-Art. 20
+<sup>1</sup> Auf einen Beschluss kann bis zum Versand, spätestens bis zur Protokollgenehmigung, zurückgekommen werden.
 
-Abstimmung
+###### Art. 25 Protokoll
 
-Über Beschlüsse wird abgestimmt, wenn die Zustimmung oder Ablehnung
-nicht bereits anderweitig feststeht oder wenn jemand eine Abstimmung
-wünscht.
-1
+<sup>1</sup> Über die Beschlüsse der Standeskommission ist ein Protokoll zu führen. Dieses enthält neben den Erwägungen und den wesentlichen Diskussionspunkten den Beschluss.
 
-2
+<sup>2</sup> Bei Geschäften, die an Adressatinnen und Adressaten ausserhalb der Verwaltung versandt werden, ist der Diskussionsteil separat zu protokollieren. Bei nachträglichen Versänden wird der Diskussionsteil im Regelfall nicht mitgesandt.
 
-Die Stimmabgabe erfolgt offen.
+<sup>3</sup> Über Geschäfte, die zur Kenntnis genommen werden, ist summarisch Protokoll zu führen.
 
-3
+<sup>4</sup> Die Protokolle der Vorsitzung werden zu Beginn der nächsten Sitzung genehmigt.
 
-Es besteht kein Stimmzwang.
+###### Art. 26 Unterzeichnung
 
-Die regierende Frau Landammann oder der regierende Landammann
-stimmt mit; bei Stimmgleichheit gibt diese Stimme den Ausschlag.
-4
+<sup>1</sup> Protokolle, die versandt werden, werden von der regierenden Frau Landammann oder dem regierenden Landammann und von der Ratschreiberin oder vom Ratschreiber unterzeichnet.
 
-6
+<sup>2</sup> Protokolle, die nach dem Beschluss rasch versandt werden müssen, und dringliche Schreiben, die sich aus Protokollen ergeben, insbesondere Verfügungen, werden von der Ratschreiberin oder vom Ratschreiber im Auftrag von Landammann und Standeskommission unterzeichnet. \*
 
-Kanton Appenzell Innerrhoden
-Art. 21
-1
+# V. Schlussbestimmungen
 
-172.113
+###### Art. 27 Inkrafttreten
 
-Verbindlichkeiten
+<sup>1</sup> Dieser Beschluss tritt am 1. Januar 2022 in Kraft.
 
-Die Standeskommission fasst ihre Beschlüsse als Kollegialbehörde.
+cGS 2021-46
 
-Die Standeskommissionsmitglieder tragen die Beschlüsse der Standeskommission mit.
-2
+# Änderungstabelle – Nach Beschluss
 
-In besonderen Fällen kann diese ein Mitglied davon entbinden, einen Beschluss in der Öffentlichkeit zu vertreten.
-3
+| Beschluss | Inkrafttreten | Element | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| 21.12.2021 | 01.01.2022 | Erlass | Erstfassung | 2021-46 |
+| 17.06.2025 | 17.06.2025 | Art. 26 Abs. 2 | geändert | 2025-22 |
 
-Art. 22
+# Änderungstabelle – Nach Artikel
 
-Zirkularbeschlüsse
-
-Kann mit einem Beschluss nicht bis zur nächsten Sitzung gewartet werden,
-kann ein Zirkularbeschluss gefasst werden.
-1
-
-Dem Zirkularbeschluss sind entsprechende Beschlüsse auf dem elektronischen Wege gleichgestellt.
-2
-
-Der Antrag gilt als angenommen, wenn sich mindestens vier Standeskommissionsmitglieder zustimmend geäussert haben. Andernfalls gilt der Antrag
-als abgelehnt, es kann aber erneut Antrag gestellt werden.
-3
-
-4
-
-Über Zirkularbeschlüsse wird ein gesondertes Protokoll geführt.
-
-Art. 23
-
-Präsidialbeschlüsse
-
-In dringlichen Angelegenheiten trifft die regierende Frau Landammann oder
-der regierende Landammann die erforderlichen vorsorglichen Massnahmen.
-1
-
-Sind ordentliche oder Zirkularbeschlüsse nicht möglich, erlässt sie oder er
-in Vertretung der Standeskommission einen Beschluss.
-2
-
-Die Standeskommission ist über Präsidialbeschlüsse spätestens an der
-nächsten Sitzung zu orientieren.
-3
-
-Art. 24
-
-Rückkommen
-
-Auf einen Beschluss kann bis zum Versand, spätestens bis zur Protokollgenehmigung, zurückgekommen werden.
-1
-
-Art. 25
-
-Protokoll
-
-Über die Beschlüsse der Standeskommission ist ein Protokoll zu führen.
-Dieses enthält neben den Erwägungen und den wesentlichen Diskussionspunkten den Beschluss.
-1
-
-7
-
-172.113
-
-Kanton Appenzell Innerrhoden
-
-Bei Geschäften, die an Adressatinnen und Adressaten ausserhalb der Verwaltung versandt werden, ist der Diskussionsteil separat zu protokollieren.
-Bei nachträglichen Versänden wird der Diskussionsteil im Regelfall nicht mitgesandt.
-2
-
-Über Geschäfte, die zur Kenntnis genommen werden, ist summarisch Protokoll zu führen.
-3
-
-Die Protokolle der Vorsitzung werden zu Beginn der nächsten Sitzung genehmigt.
-4
-
-Art. 26
-
-Unterzeichnung
-
-Protokolle, die versandt werden, werden von der regierenden Frau Landammann oder dem regierenden Landammann und von der Ratschreiberin
-oder vom Ratschreiber unterzeichnet.
-1
-
-Protokolle, die nach dem Beschluss rasch versandt werden müssen, werden von der Ratschreiberin oder vom Ratschreiber im Auftrag von Landammann und Standeskommission unterzeichnet; bei Verfügungen ist die Unterschrift der regierenden Frau Landammann oder des regierenden Landammanns oder der Stellvertretung erforderlich.
-2
-
-V. Schlussbestimmungen
-Art. 27
-1
-
-8
-
-Inkrafttreten
-
-Dieser Beschluss tritt am 1. Januar 2022 in Kraft.
-
-172.113
-
-Kanton Appenzell Innerrhoden
-
-Änderungstabelle – Nach Beschluss
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-cGS Publikation
-
-21.12.2021
-
-01.01.2022
-
-Erlass
-
-Erstfassung
-
-2021-46
-
-9
-
-172.113
-
-Kanton Appenzell Innerrhoden
-
-Änderungstabelle – Nach Artikel
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-cGS Publikation
-
-Erlass
-
-21.12.2021
-
-01.01.2022
-
-Erstfassung
-
-2021-46
-
-10
+| Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| Erlass | 21.12.2021 | 01.01.2022 | Erstfassung | 2021-46 |
+| Art. 26 Abs. 2 | 17.06.2025 | 17.06.2025 | geändert | 2025-22 |
