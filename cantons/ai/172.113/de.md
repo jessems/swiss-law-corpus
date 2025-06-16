@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "172.113"
 title: "Geschäftsreglement der Standeskommission"
 lang: "de"
-version: "2022-01-01"
-source: "https://ai.clex.ch/api/de/texts_of_law/172.113/versions/1979/show_as_json"
+version: "2025-06-17"
+source: "https://ai.clex.ch/api/de/texts_of_law/172.113/versions/2370/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33677"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Geschäftsreglement der Standeskommission
 
 (GR StK)
 
-vom 21.12.2021 (Stand 01.01.2022)
+vom 21.12.2021 (Stand 17.06.2025)
 
 Die Standeskommission des Kantons Appenzell I.Rh.,
 
@@ -239,7 +239,7 @@ b) die Verwaltungsaufgaben angepasst werden.
 
 <sup>1</sup> Protokolle, die versandt werden, werden von der regierenden Frau Landammann oder dem regierenden Landammann und von der Ratschreiberin oder vom Ratschreiber unterzeichnet.
 
-<sup>2</sup> Protokolle, die nach dem Beschluss rasch versandt werden müssen, werden von der Ratschreiberin oder vom Ratschreiber im Auftrag von Landammann und Standeskommission unterzeichnet; bei Verfügungen ist die Unterschrift der regierenden Frau Landammann oder des regierenden Landammanns oder der Stellvertretung erforderlich.
+<sup>2</sup> Protokolle, die nach dem Beschluss rasch versandt werden müssen, und dringliche Schreiben, die sich aus Protokollen ergeben, insbesondere Verfügungen, werden von der Ratschreiberin oder vom Ratschreiber im Auftrag von Landammann und Standeskommission unterzeichnet. \*
 
 # V. Schlussbestimmungen
 
@@ -254,9 +254,11 @@ cGS 2021-46
 | Beschluss | Inkrafttreten | Element | Änderung | cGS Publikation |
 |---|---|---|---|---|
 | 21.12.2021 | 01.01.2022 | Erlass | Erstfassung | 2021-46 |
+| 17.06.2025 | 17.06.2025 | Art. 26 Abs. 2 | geändert | 2025-22 |
 
 # Änderungstabelle – Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
 |---|---|---|---|---|
 | Erlass | 21.12.2021 | 01.01.2022 | Erstfassung | 2021-46 |
+| Art. 26 Abs. 2 | 17.06.2025 | 17.06.2025 | geändert | 2025-22 |
