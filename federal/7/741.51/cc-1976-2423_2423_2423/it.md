@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1976/2423_2423_2423"
 title: "Ordinanza del 27 ottobre 1976 sull'ammissione alla circolazione di persone e veicoli (Ordinanza sull'ammissione alla circolazione, OAC)"
 short: "OAC"
 lang: "it"
-version: "2025-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/2423_2423_2423/20250301/it/xml/fedlex-data-admin-ch-eli-cc-1976-2423_2423_2423-20250301-it-xml.xml"
+version: "2025-06-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/2423_2423_2423/20250618/it/xml/fedlex-data-admin-ch-eli-cc-1976-2423_2423_2423-20250618-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza <br>sull’ammissione alla circolazione di persone e veicoli
 
 (Ordinanza sull’ammissione alla circolazione, OAC)[^1]
 
-del 27 ottobre 1976 (Stato 1° marzo 2025)
+del 27 ottobre 1976 (Stato 18 giugno 2025)
 
 Il Consiglio federale svizzero,
 
@@ -744,7 +744,7 @@ Non devono superare l’esame pratico di conducente:
 
 <sup>3</sup> La licenza di condurre della categoria A con limitazione della potenza è rilasciata a chi possiede una licenza per allievo conducente con limitazione della potenza e ha superato l’esame pratico di conducente. La licenza di condurre della categoria A senza limitazione della potenza è rilasciata a chi possiede una licenza per allievo conducente senza limitazione della potenza e ha superato l’esame pratico di conducente.[^125]
 
-<sup>4</sup> e <sup>5</sup> ...[^126]
+<sup>4 e <sup>5</sup></sup> ...[^126]
 
 ###### Art. 24a[^127] Licenza di condurre in prova
 
@@ -2647,9 +2647,7 @@ Cognome: Nome: Data di nascita: NPA/Domicilio: Indirizzo:
 - 2 *Conclusioni*
 - 2.1 I requisiti medici minimi (allegato 1 OAC)
 
-| del 1° gruppo medico (A, A1, B, B1, F, G, M) sono: | del 2° gruppo medico (D, D1, C, C1, permesso per il trasporto professionale di persone, esperti della circolazione) sono: |
-|---|---|
-| soddisfatti soddisfatti soltanto alle condizioni sottostanti (n. 3) non soddisfatti Breve motivazione: | soddisfatti soddisfatti soltanto alle condizioni sottostanti (n. 3) non soddisfatti Breve motivazione: |
+del 1° gruppo medico (A, A1, B, B1, F, G, M) sono: del 2° gruppo medico (D, D1, C, C1, permesso per il trasporto professionale di persone, esperti della circolazione) sono: soddisfatti soddisfatti soltanto alle condizioni sottostanti (n. 3) non soddisfatti Breve motivazione: soddisfatti soddisfatti soltanto alle condizioni sottostanti (n. 3) non soddisfatti Breve motivazione:
 
 - 2.2 Risultato non chiaro: la valutazione definitiva dovrà essere effettuata da un medico riconosciuto di livello 3 o 4
 - Sussistono seri dubbi circa l’idoneità alla guida, per cui sarebbe bene evitare di guidare fino a ulteriore accertamento
@@ -2815,7 +2813,7 @@ Allegato 4
 - In caso di risposta affermativa a una delle domande da 5.1 a 5.3, si deve allegare alla presente un rapporto del medico curante (altrimenti la domanda va trasmessa imperativamente a un medico riconosciuto di al minimo livello 3).
 - 5.5 Esame della vista (valido 24 mesi): solo per i richiedenti di una licenza per allievo conducente delle categorie A o B, delle sottocategorie A1 o B1 o della categoria speciale F e i richiedenti di una licenza di condurre delle categorie speciali G o M che ancora non possiedono una licenza per allievo conducente o una licenza di condurre valida:
 
-5.51Acuità visiva:Da lontano:non corr.:corr.:A destra:A sinistra:A destra:A sinistra:5.52Campo visivo <br>orizzontale1° gruppo medico≥ 120< 120Difetti <br>campimetricinosìdestrasinistraverso l’altoverso il basso5.53Motilità oculareverificata verso l’alto a destra, a destra, in basso a destra, verso l’alto a sinistra, a sinistra, in basso a sinistraDiplopianosì,direzione:
+5.51 Acuità visiva: Da lontano: non corr.: corr.: A destra: A sinistra: A destra: A sinistra: 5.52 Campo visivo <br>orizzontale 1° gruppo medico ≥ 120 < 120 Difetti <br>campimetrici no sì destra sinistra verso l’alto verso il basso 5.53 Motilità oculare verificata verso l’alto a destra, a destra, in basso a destra, verso l’alto a sinistra, a sinistra, in basso a sinistra Diplopia no sì, direzione:
 
 - 5.54 Osservazioni
 
@@ -3286,182 +3284,6 @@ La parte d’esame di valutazione riservata alle manovre particolari può essere
 - 3.9 segnalazione: effettuare le necessarie segnalazioni, nei tempi e nei modi opportuni; corretto impiego degli indicatori di direzione; reazione corretta in risposta alle segnalazioni degli altri utenti della strada;
 - 3.10 frenata: tempestiva riduzione della velocità, frenate adeguate alle circostanze, anticipo, utilizzo dei diversi sistemi di frenatura (soltanto per le categorie C, D, CE e DE); utilizzo di altri sistemi di riduzione della velocità (soltanto per le categorie C, D, CE e DE).
 
-# Indice
-
-Introduzione
-
-1 Ammissione di persone
-
-11 Disposizioni generali
-
-11*a* Esami medici e psicologici di idoneità alla guida
-
-12 Esame di conducente
-
-121 Requisiti per l’ottenimento di una licenza per allievo conducente o una licenza di condurre
-
-122 Domanda di licenza per allievo conducente o di licenza per condurre
-
-*Abrogato* Art. 11*a*
-
-123 Disposizioni comuni agli esami teorici e all’esame pratico di conducente
-
-124 Esame teorico di base e prima registrazione dei dati nel SIAC Persone
-
-125 Licenza per allievo conducente
-
-126 Formazione di guida
-
-127 Esame teorico complementare per la guida di autocarri e autobus
-
-Art. 21
-
-128 Esame pratico di conducente
-
-129 Licenza di condurre
-
-129*a* Trasporto professionale di persone con veicoli leggeri adibiti al trasporto di persone e con automobili pesanti
-
-12*a* Obblighi di annunciare e visite di controllo di idoneità alla guida
-
-*Abrogato* Art. 26*a*
-
-*Abrogato* Art. 26*b*
-
-12*b* Formazione complementare per i titolari di una licenza di condurre in prova
-
-13 Provvedimenti
-
-131 Nuovo esame di conducente, corsa di controllo, esame di verifica dell’idoneità alla guida e revoca preventiva
-
-132 Revoca della licenza di condurre
-
-132*a* Misure nei confronti dei titolari della licenza di condurre in prova
-
-132*b* Divieto di circolare e ammonimento
-
-133 ...
-
-134 Corsi d’educazione stradale come formazione complementare
-
-14 Conducenti di veicoli a motore provenienti dall’estero
-
-15 ...
-
-15*a* Animatori di corsi di formazione complementare
-
-16 Esperti della circolazione incaricati degli esami di conducente e dei controlli dei veicoli
-
-17 Noleggiatori di autoveicoli
-
-Art. 70
-
-2 Veicoli
-
-21 Veicoli a motore e loro rimorchi
-
-211 Ammissione
-
-212 Licenza di circolazione
-
-213 Targhe
-
-22 Veicoli per gli esami
-
-*Abrogato* Art. 89
-
-23 Ciclomotori
-
-24 ...
-
-*Abrogato* Art. 105
-
-25 Provvedimenti amministrativi
-
-251 Revoca della licenza di circolazione
-
-252 Veicoli senza licenza
-
-*Abrogato* Art. 110
-
-253 ...
-
-26 Veicoli stranieri
-
-3 Notificazione, statistica, controlli della circolazione
-
-31 Notificazioni
-
-311 ...
-
-*Abrogato* Art. 118
-
-312 Notificazione del rilascio di nuove licenze
-
-*Abrogato* Art. 119
-
-*Abrogato* Art. 121
-
-313 Notificazione di infrazioni e di altri fatti
-
-*Abrogato* Art. 124
-
-314 ...
-
-32 Statistica
-
-*Abrogato* Art. 128
-
-*Abrogato* Art. 129
-
-4 Disposizioni penali
-
-5 Disposizioni finali
-
-Disposizioni finali della modifica del 15 aprile 1987
-
-Disposizioni finali della modifica del 13 febbraio 1991
-
-Disposizioni finali della modifica del 13 novembre 1991
-
-Disposizione finale della modifica del 7 marzo 1994
-
-Descrizione delle categorie, sottocategorie e categorie speciali di licenza di condurre
-
-Allegato 1<br>Requisiti medici minimi
-
-Allegato 1<sup>bis</sup><br>Requisiti per i medici di livello 1
-
-Allegato 2<br>Risultato dell’esame medico
-
-Allegato 2*a**<br>*Risultato dell’esame medico
-
-Allegato 3<br>Risultato dell’esame medico di idoneità alla guida
-
-Allegato 3*a*<br>Certificato oftalmologico
-
-Allegato 4<br>Domanda per il rilascio di una licenza per allievo conducente o di una licenza di condurre
-
-Allegato 4*a**<br>*Attestato di formazione complementare
-
-Allegati 5 e 6
-
-*Abrogati*
-
-Allegato 7<br>Gruppi di materie per gli esami di esperti della circolazione
-
-Allegati 8 e 9
-
-*Abrogati*
-
-Allegato 10
-
-*Abrogato*
-
-Allegato 11<br>Verifica delle conoscenze teoriche
-
-Allegato 12<br>Esame pratico di conducent
-
 [^1]: Introdotto dalla cifra I dell’O del 3 lug. 2002, in vigore dal 1° apr. 2003 (RU 2002 3259).
 [^2]: RS 741.01
 [^3]: Nuovo testo giusta la cifra I dell’O del 29 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4697).
@@ -3634,7 +3456,7 @@ Allegato 12<br>Esame pratico di conducent
 [^170]: Nuovo testo giusta la cifra I dell’O del 29 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4697).
 [^171]: Nuovo testo giusta la cifra I dell’O del 29 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4697).
 [^172]: Introdotto dalla cifra I dell’O del 29 nov. 2013 (RU 2013 4697). Nuovo testo giusta la cifra I dell’O del 1° lug. 2015, in vigore dal 1° lug. 2016 (RU 2015 2599).
-[^173]: Nuovo testo giusta la cifra I dell’O del 1° lug. 2015, in vigore dal 1° lug. 2016 (RU 2015 2599).
+[^173]: Nuovo testo giusta la cifra I dell’O del 1° lug. 2015, in vigore dal 1° lug. 2016 (RU 2015 2599). La correzione del 18 giu. 2025 concerne soltanto il testo francese (RU 2025 405).
 [^174]: Nuovo testo giusta la cifra I dell’O del 28 apr. 2004, in vigore dal 1° gen. 2005 (RU 2004 2853).
 [^175]: Nuovo testo giusta la cifra I dell’O del 22 giu. 222, in vigore dal 1° apr. 2023 (RU 2022 407).
 [^176]: Introdotto dalla cifra I dell’O del 29 nov. 2013 (RU 2013 4697). Nuovo testo giusta la cifra I dell’O del 22 giu. 222, in vigore dal 1° apr. 2023 (RU 2022 407).
