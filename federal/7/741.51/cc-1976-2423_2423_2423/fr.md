@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1976/2423_2423_2423"
 title: "Ordonnance du 27 octobre 1976 réglant l'admission des personnes et des véhicules à la circulation routière (Ordonnance réglant l'admission à la circulation routière, OAC)"
 short: "OAC"
 lang: "fr"
-version: "2025-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/2423_2423_2423/20250301/fr/xml/fedlex-data-admin-ch-eli-cc-1976-2423_2423_2423-20250301-fr-xml.xml"
+version: "2025-06-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/2423_2423_2423/20250618/fr/xml/fedlex-data-admin-ch-eli-cc-1976-2423_2423_2423-20250618-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>réglant l’admission des personnes <br>et des véhicules à la c
 
 (Ordonnance réglant l’admission à la circulation routière,[^1] OAC)
 
-du 27 octobre 1976 (État le 1<sup>er</sup> mars 2025)
+du 27 octobre 1976 (État le 18 juin 2025)
 
 Le Conseil fédéral suisse,
 
@@ -744,7 +744,7 @@ Ne sont pas soumis à l’examen pratique:
 
 <sup>3</sup> Le permis de conduire de la catégorie A avec limitation de puissance est délivré aux personnes qui possèdent un permis d’élève conducteur avec limitation de puissance et ont réussi l’examen pratique de conduite. Le permis de conduire de la catégorie A sans limitation de puissance est délivré aux personnes qui possèdent un permis d’élève conducteur sans limitation de puissance et ont réussi l’examen pratique de conduite.[^121]
 
-<sup>4</sup> et <sup>5</sup>…[^122]
+<sup>4 et <sup>5</sup></sup> …[^122]
 
 ###### Art. 24a[^123] Permis de conduire à l’essai
 
@@ -982,7 +982,7 @@ Le médecin qui procède à l’examen d’évaluation de l’aptitude à la con
 
 ###### Art. 29 Course de contrôle
 
-<sup>1</sup> En cas de doutes sur les qualifications nécessaires à la conduite, l’autorité cantonale peut ordonner une course de contrôle avec un expert de la circulation pour déterminer les mesures à prendre. Elle n’a le droit d’ordonner une course de contrôle supervisée par un médecin que dans les cas visés à l’art. 5*j*, al. 2.[^167]
+<sup>1</sup> En cas de doutes sur les qualifications nécessaires à la conduite, l’autorité cantonale peut ordonner une course de contrôle avec un expert de la circulation pour déterminer les mesures à prendre. Elle n’a le droit d’ordonner une course de contrôle supervisée par un médecin pour déterminer l’aptitude à la conduite que dans les cas visés à l’art. 5*j*, al. 2.[^167]
 
 <sup>2</sup>
 
@@ -2646,9 +2646,7 @@ Nom: Prénom: Date de naissance: NPA/Lieu: Adresse:
 - 2 *Conclusions*
 - 2.1 Les exigences médicales minimales (annexe 1 OAC)
 
-| du 1<sup>er</sup> groupe (A, A1, B, B1, F, G, M): | du 2<sup>e</sup> groupe (D, D1, C, C1, autorisation de transporter des personnes à titre professionnel, experts de la circulation): |
-|---|---|
-| □ sont satisfaites □ sont satisfaites uniquement aux conditions suivantes (ch. 3) □ ne sont pas satisfaites Brève justification: | □ sont satisfaites □ sont satisfaites uniquement aux conditions suivantes (ch. 3) □ ne sont pas satisfaites Brève justification: |
+du 1<sup>er</sup> groupe (A, A1, B, B1, F, G, M): du 2<sup>e</sup> groupe (D, D1, C, C1, autorisation de transporter des personnes à titre professionnel, experts de la circulation): □ sont satisfaites □ sont satisfaites uniquement aux conditions suivantes (ch. 3) □ ne sont pas satisfaites Brève justification: □ sont satisfaites □ sont satisfaites uniquement aux conditions suivantes (ch. 3) □ ne sont pas satisfaites Brève justification:
 
 - 2.2 □ Résultat équivoque: l’évaluation définitive doit être réalisée par un médecin reconnu de niveau 3 ou 4.
 - □ Étant donné que l’aptitude à la conduite du candidat soulève des doutes sérieux, il ne devrait conduire aucun véhicule avant des clarifications supplémentaires.
@@ -2827,7 +2825,7 @@ Demande de délivrance d’un permis d’élève conducteur ou d’un permis de 
 |---|---|---|---|---|---|---|---|---|---|
 |  |  |  |  |  |  |  | en haut |  | en bas |
 
-5.53Mobilité des yeuxles 6 directions ont été examinées:en haut à droite, à droite, en bas à droite, en haut à gauche, à gauche,<br>en bas à gaucheDiplopienonoui,direction:
+5.53 Mobilité des yeux les 6 directions ont été examinées: en haut à droite, à droite, en bas à droite, en haut à gauche, à gauche,<br>en bas à gauche Diplopie non oui, direction:
 
 - 5.54 Remarques
 
@@ -3470,7 +3468,7 @@ La partie de l’examen destinée à évaluer la maîtrise technique du véhicul
 [^164]: Nouvelle teneur selon le ch. I de l’O du 29 nov. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4697).
 [^165]: Nouvelle teneur selon le ch. I de l’O du 29 nov. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4697).
 [^166]: Introduit par le ch. I de l’O du 29 nov. 2013 (RO 2013 4697). Nouvelle teneur selon le ch. I de l’O du 1er juil. 2015, en vigueur depuis le 1er juil. 2016 (RO 2015 2599).
-[^167]: Nouvelle teneur selon le ch. I de l’O du 1er juil. 2015, en vigueur depuis le 1er juil. 2016 (RO 2015 2599).
+[^167]: Nouvelle teneur selon le ch. I de l’O du 1er juil. 2015, en vigueur depuis le 1er juil. 2016 (RO 2015 2599). Erratum du 18 juin 2025 (RO 2025 405).
 [^168]: Nouvelle teneur selon le ch. I de l’O du 28 avr. 2004, en vigueur depuis le 1er janv. 2005 (RO 2004 2853).
 [^169]: Nouvelle teneur selon le ch. I de l’O du 22 juin 2022, en vigueur depuis le 1er avr. 2023 (RO 2022 407).
 [^170]: Introduit par le ch. I de l’O du 29 nov. 2013, en vigueur depuis le 1er juil. 2014 (RO 2013 4697). Nouvelle teneur selon le ch. I de l’O du 22 juin 2022, en vigueur depuis le 1er avr. 2023 (RO 2022 407).

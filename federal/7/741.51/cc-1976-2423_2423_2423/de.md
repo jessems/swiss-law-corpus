@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1976/2423_2423_2423"
 title: "Verordnung vom 27. Oktober 1976 über die Zulassung von Personen und Fahrzeugen zum Strassenverkehr (Verkehrszulassungsverordnung, VZV)"
 short: "VZV"
 lang: "de"
-version: "2025-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/2423_2423_2423/20250301/de/xml/fedlex-data-admin-ch-eli-cc-1976-2423_2423_2423-20250301-de-xml.xml"
+version: "2025-06-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/2423_2423_2423/20250618/de/xml/fedlex-data-admin-ch-eli-cc-1976-2423_2423_2423-20250618-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über die Zulassung von Personen und Fahrzeugen <br>zum Strassenv
 
 (Verkehrszulassungsverordnung,<sup>[^1]</sup> VZV)
 
-vom 27. Oktober 1976 (Stand am 1. März 2025)
+vom 27. Oktober 1976 (Stand am 18. Juni 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -744,7 +744,7 @@ Keine praktische Führerprüfung haben abzulegen:
 
 <sup>3</sup> Der Führerausweis der Kategorie A mit Leistungsbeschränkung wird Personen erteilt, die einen Lernfahrausweis mit Leistungsbeschränkung besitzen und die praktische Führerprüfung bestanden haben. Der Führerausweis der Kategorie A ohne Leistungsbeschränkung wird Personen erteilt, die einen Lernfahrausweis ohne Leistungsbeschränkung besitzen und die praktische Führerprüfung bestanden haben.[^122]
 
-<sup>4</sup> und <sup>5</sup> …[^123]
+<sup>4 und <sup>5</sup></sup> …[^123]
 
 ###### Art. 24a[^124] Führerausweis auf Probe
 
@@ -2659,9 +2659,7 @@ Name: Vorname: Geburtsdatum: PLZ/Wohnort: Adresse:
 - 2 *Schlussfolgerungen*
 - 2.1 Die medizinischen Mindestanforderungen (Anhang 1 VZV)
 
-| der 1. medizinischen Gruppe <br>(A, A1, B, B1, F, G, M) sind: | der 2. medizinischen Gruppe <br>(D, D1, C, C1, Bewilligung zum berufsmässigen Personentransport, Verkehrsexpertinnen/-experten) sind: |
-|---|---|
-| erfüllt nur mit den nachstehenden<br> Auflagen erfüllt (Ziff. 3) nicht erfüllt <br> Kurze Begründung: | erfüllt nur mit den nachstehenden<br> Auflagen erfüllt (Ziff. 3) nicht erfüllt<br> Kurze Begründung: |
+der 1. medizinischen Gruppe <br>(A, A1, B, B1, F, G, M) sind: der 2. medizinischen Gruppe <br>(D, D1, C, C1, Bewilligung zum berufsmässigen Personentransport, Verkehrsexpertinnen/-experten) sind: erfüllt nur mit den nachstehenden<br>Auflagen erfüllt (Ziff. 3) nicht erfüllt <br>Kurze Begründung: erfüllt nur mit den nachstehenden<br>Auflagen erfüllt (Ziff. 3) nicht erfüllt<br>Kurze Begründung:
 
 - 2.2 Unklares Ergebnis: Die definitive Beurteilung soll von einer anerkannten Ärztin oder einem anerkannten Arzt der Stufe 3 oder 4 vorgenommen werden
 - Es bestehen ernsthafte Zweifel an der Fahreignung, weshalb bis zur weiteren Abklärung kein Fahrzeug geführt werden sollte
@@ -3478,7 +3476,7 @@ Der Prüfungsteil zur Beurteilung der technischen Beherrschung des Fahrzeugs dar
 [^166]: Fassung gemäss Ziff. I der V vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4697).
 [^167]: Fassung gemäss Ziff. I der V vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4697).
 [^168]: Eingefügt durch Ziff. I der V vom 29. Nov. 2013 (AS 2013 4697). Fassung gemäss Ziff. I der V vom 1. Juli 2015, in Kraft seit 1. Juli 2016 (AS 2015 2599).
-[^169]: Fassung gemäss Ziff. I der V vom 1. Juli 2015, in Kraft seit 1. Juli 2016 (AS 2015 2599).
+[^169]: Fassung gemäss Ziff. I der V vom 1. Juli 2015, in Kraft seit 1. Juli 2016 (AS 2015 2599). Die Berichtigung vom 18. Juni 2025 betrifft nur den französischen Text (AS 2025 405).
 [^170]: Fassung gemäss Ziff. I der V vom 28. April 2004, in Kraft seit 1. Jan. 2005 (AS 2004 2853).
 [^171]: Fassung gemäss Ziff. I der V vom 22. Juni 2022, in Kraft seit 1. April 2023 (AS 2022 407).
 [^172]: Eingefügt durch Ziff. I der V vom 29. Nov. 2013 (AS 2013 4697). Fassung gemäss Ziff. I der V vom 22. Juni 2022, in Kraft seit 1. April 2023 (AS 2022 407).
