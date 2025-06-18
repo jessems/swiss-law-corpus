@@ -3,23 +3,23 @@ jurisdiction: "BS"
 number: "510.110"
 title: "Verordnung betreffend die Kantonspolizei des Kantons Basel-Stadt"
 lang: "de"
-version: "2024-04-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/510.110/versions/6191/show_as_json"
+version: "2025-06-19"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/510.110/versions/6602/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32082"
 format: "lexwork"
 ---
 
 510.110
 
-Verordnung betreffend die Kantonspolizei des Kantons Basel-Stadt[^1]
+Verordnung betreffend die Kantonspolizei des Kantons Basel-Stadt[^1] \*
 
 (Polizeiverordnung, PolV)
 
-Vom 3. Juni 1997 (Stand 1. April 2024)
+Vom 3. Juni 1997 (Stand 19. Juni 2025)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
-gestützt auf die §§ 63 Abs. 4, 67 Abs. 2, 71 Abs. 4 und 72 Abs. 1 des Gesetzes betreffend die Kantonspolizei des Kantons Basel-Stadt (Polizeigesetz, PolG) vom 13. November 1996[^2],
+gestützt auf die §§ 63 Abs. 4, 67 Abs. 2, 71 Abs. 4 und 72 Abs. 1 des Gesetzes betreffend die Kantonspolizei des Kantons Basel-Stadt (Polizeigesetz, PolG) vom 13. November 1996[^2], \*
 
 beschliesst:
 
@@ -108,6 +108,12 @@ beschliesst:
 <sup>3</sup> Bei einem Abbruch der Ausbildung zur Sicherheitsassistentin und zum Sicherheitsassistenten mit Fachrichtung Verkehr sowie zur bewaffneten Sicherheitsassistentin bzw. zum bewaffneten Sicherheitsassistenten vor Abschluss der Grundausbildung ohne triftigen Grund sind die bis dahin entstandenen Ausbildungskosten, begrenzt auf den Maximalbetrag von 20'000 Franken, zurückzubezahlen. Vorbehalten bleiben allfällige interkantonale Vereinbarungen. \*
 
 ###### § 8 \* …
+
+# I<sup>bis</sup> Grenzüberschreitender Polizeieinsatz \*
+
+###### § 8b \*
+
+<sup>1</sup> Die Vorsteherin oder der Vorsteher des Justiz- und Sicherheitsdepartements kann selbstständig über die Entsendung von eigenen oder die Anforderung von ausserkantonalen Kräften nach § 16 PolG entscheiden, sofern die entsendete bzw. die angeforderte Personenzahl 70 Mitarbeitende nicht übersteigt.
 
 # II. Polizeiliche Massnahmen und polizeilicher Zwang
 
@@ -388,12 +394,18 @@ KB 11.06.1997
 | 20.12.2022 | 29.12.2022 | § 8 | aufgehoben | KB 24.12.2022 |
 | 20.12.2022 | 29.12.2022 | § 18b Abs. 3 | geändert | KB 24.12.2022 |
 | 12.03.2024 | 01.04.2024 | § 1 Abs. 2 | geändert | KB 16.03.2024 |
+| 10.06.2025 | 19.06.2025 | Erlasstitel | geändert | KB 14.06.2025 |
+| 10.06.2025 | 19.06.2025 | Ingress | geändert | KB 14.06.2025 |
+| 10.06.2025 | 19.06.2025 | Titel I<sup>bis</sup> | eingefügt | KB 14.06.2025 |
+| 10.06.2025 | 19.06.2025 | § 8b | eingefügt | KB 14.06.2025 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 03.06.1997 | 01.07.1997 | Erstfassung | KB 11.06.1997 |
+| Erlasstitel | 10.06.2025 | 19.06.2025 | geändert | KB 14.06.2025 |
+| Ingress | 10.06.2025 | 19.06.2025 | geändert | KB 14.06.2025 |
 | § 1 | 16.06.2020 | 01.07.2020 | Titel geändert | KB 01.07.2020 |
 | § 1 Abs. 1 | 16.06.2020 | 01.07.2020 | geändert | KB 01.07.2020 |
 | § 1 Abs. 2 | 12.03.2024 | 01.04.2024 | geändert | KB 16.03.2024 |
@@ -412,6 +424,8 @@ KB 11.06.1997
 | § 7 Abs. 2 | 20.12.2022 | 29.12.2022 | eingefügt | KB 24.12.2022 |
 | § 7 Abs. 3 | 20.12.2022 | 29.12.2022 | eingefügt | KB 24.12.2022 |
 | § 8 | 20.12.2022 | 29.12.2022 | aufgehoben | KB 24.12.2022 |
+| Titel I<sup>bis</sup> | 10.06.2025 | 19.06.2025 | eingefügt | KB 14.06.2025 |
+| § 8b | 10.06.2025 | 19.06.2025 | eingefügt | KB 14.06.2025 |
 | § 10a | 17.12.2019 | 01.01.2020 | eingefügt | KB 11.01.2020 |
 | § 10b | 16.06.2020 | 01.07.2020 | eingefügt | KB 01.07.2020 |
 | § 13a | 16.12.1997 | 01.01.1998 | eingefügt | - |
@@ -460,7 +474,7 @@ KB 11.06.1997
 | § 18d | 16.06.2020 | 01.07.2022 | eingefügt | KB 01.07.2020 |
 | § 18e | 16.06.2020 | 01.07.2022 | eingefügt | KB 01.07.2020 |
 
-[^1]: Infolge Regierungs- und Verwaltungsreform RV09 sind etliche Zuständigkeiten innerhalb der kantonalen Verwaltung geändert worden. Mit der Zuständigkeitsverordnung vom 9. 12. 2008, § 3 Ziff. 51 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110) ist die vorliegende V an die damals neuen Zuständigkeitsregelungen angepasst worden (betr. §§ 1 Abs. 2; 18 Abs. 1 Ziff. 3 Lemma 1 und 4 sowie Abs. 3).
-[^2]: SG 510.100.
+[^1]: Infolge Regierungs- und Verwaltungsreform RV09 sind Zuständigkeiten innerhalb der kantonalen Verwaltung geändert worden. Mit der Zuständigkeitsverordnung vom 9. 12. 2008, § 3 Ziff. 51 (in Kraft seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110) ist die vorliegende Verordnung an die damals neuen Zuständigkeitsregelungen angepasst worden (betr. §§ 1 Abs. 2; 18 Abs. 1 Ziff. 3 Lemma 1 und 4 sowie Abs. 3).
+[^2]: SG 510.100
 [^3]: Softwarebedingte, redaktionelle Einfügung von Gliederungsbuchstaben oder -ziffern.
 [^4]: § 20: § 9 infolge staatsrechtlicher Beschwerde gleichzeitig mit § 33 des Polizeigesetzes auf den 1. 7. 1999 wirksam erklärt.
