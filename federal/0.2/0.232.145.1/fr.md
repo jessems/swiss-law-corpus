@@ -4,8 +4,8 @@ sr: "0.232.145.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1981/1262_1262_1262"
 title: "Traité de Budapest du 28 avril 1977 sur la reconnaissance internationale du dépôt des micro-organismes aux fins de la procédure en matière de brevets"
 lang: "fr"
-version: "2022-08-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/1262_1262_1262/20220830/fr/xml/fedlex-data-admin-ch-eli-cc-1981-1262_1262_1262-20220830-fr-xml-3.xml"
+version: "2025-06-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/1262_1262_1262/20250619/fr/xml/fedlex-data-admin-ch-eli-cc-1981-1262_1262_1262-20250619-fr-xml-6.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 19 mai 1981
 
 Entré en vigueur pour la Suisse le 19 août 1981
 
-(État le 30 août 2022)
+(État le 19 juin 2025)
 
 # Dispositions introductives
 
@@ -290,9 +290,9 @@ Fait à Budapest, le vingt‑huit avril mil neuf cent soixante‑dix‑sept.
 
 (Suivent les signatures)
 
-Champ d’application le 30 août 2022
+Champ d’application le 19 juin 2025
 
-| États parties | Ratification Adhésion (A) Déclaration de succession (S) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A)<br>Déclaration de <br>succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Afrique du Sud | 14 avril | 1997 A | 14 juillet | 1997 |
 | Albanie | 19 juin | 2003 A | 19 septembre | 2003 |
@@ -303,6 +303,7 @@ Champ d’application le 30 août 2022
 | Australie | 7 avril | 1987 A | 7 juillet | 1987 |
 | Autriche | 26 janvier | 1984 | 26 avril | 1984 |
 | Azerbaïdjan | 14 juillet | 2003 A | 14 octobre | 2003 |
+| Bahamas | 3 juin | 2025 A | 3 septembre | 2025 |
 | Bahreïn | 20 août | 2012 A | 20 novembre | 2012 |
 | Bélarus | 19 juillet | 2001 A | 19 octobre | 2001 |
 | Belgique | 15 septembre | 1983 A | 15 décembre | 1983 |
@@ -356,16 +357,18 @@ Champ d’application le 30 août 2022
 | Norvège | 1<sup>er</sup> octobre | 1985 | 1<sup>er</sup> janvier | 1986 |
 | Nouvelle-Zélande* | 17 décembre | 2018 A | 17 mars | 2019 |
 | Oman | 16 juillet | 2007 A | 16 octobre | 2007 |
-| Organisation eurasienne des <br> brevets (OEAB)* | 5 janvier | 2000 | 5 avril | 2000 |
-| Organisation européenne des <br> brevets (OEB)* | 26 août | 1980 | 26 novembre | 1980 |
-| Organisation régionale africaine de la propriété industrielle (ARIPO)* | 10 août | 1998 | 10 novembre | 1998 |
+| Organisation africaine <br> de la propriété intellectuelle <br> (OAPI)* | 15 décembre | 2022 | 15 mars | 2023 |
+| Organisation eurasienne <br> des brevets (OEAB)* | 5 janvier | 2000 | 5 avril | 2000 |
+| Organisation européenne <br> des brevets (OEB)* | 26 août | 1980 | 26 novembre | 1980 |
+| Organisation régionale africaine <br> de la propriété industrielle <br> (ARIPO)* | 10 août | 1998 | 10 novembre | 1998 |
 | Ouzbékistan | 12 octobre | 2001 A | 12 janvier | 2002 |
 | Panama | 7 juin | 2012 A | 7 septembre | 2012 |
+| Paraguay | 5 mai | 2023 A | 5 août | 2023 |
 | Pays-Bas | 2 avril | 1987 | 2 juillet | 1987 |
-| [tab] Aruba | 2 avril | 1987 | 2 juillet | 1987 |
-| [tab] Curaçao | 2 avril | 1987 | 2 juillet | 1987 |
+| Aruba | 2 avril | 1987 | 2 juillet | 1987 |
+| Curaçao | 2 avril | 1987 | 2 juillet | 1987 |
 | Partie caraïbe (Bonaire, <br> Sint Eustatius et Saba) | 2 avril | 1987 | 2 juillet | 1987 |
-| [tab] Sint Maarten | 2 avril | 1987 | 2 juillet | 1987 |
+| Sint Maarten | 2 avril | 1987 | 2 juillet | 1987 |
 | Pérou | 20 octobre | 2008 A | 20 janvier | 2009 |
 | Philippines | 21 juillet | 1981 A | 21 octobre | 1981 |
 | Pologne | 22 juin | 1993 A | 22 septembre | 1993 |
@@ -379,6 +382,7 @@ Champ d’application le 30 août 2022
 | Guernesey | 1<sup>er</sup> janvier | 2021 | 1<sup>er</sup> janvier | 2021 |
 | Île de Man | 1<sup>er</sup> janvier | 2021 | 1<sup>er</sup> janvier | 2021 |
 | Russie | 22 janvier | 1981 | 22 avril | 1981 |
+| Rwanda | 4 septembre | 2023 A | 4 décembre | 2023 |
 | Serbie | 25 novembre | 1993 A | 25 février | 1994 |
 | Singapour | 23 novembre | 1994 A | 23 février | 1995 |
 | Slovaquie | 30 décembre | 1992 S | 1<sup>er</sup> janvier | 1993 |
@@ -390,8 +394,9 @@ Champ d’application le 30 août 2022
 | Tunisie | 23 février | 2004 A | 23 mai | 2004 |
 | Turquie | 31 août | 1998 A | 30 novembre | 1998 |
 | Ukraine | 2 avril | 1997 A | 2 juillet | 1997 |
+| Uruguay | 7 octobre | 2024 A | 7 janvier | 2025 |
 | Vietnam | 1<sup>er</sup> mars | 2021 A | 1<sup>er</sup> juin | 2021 |
-| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation mondiale de la propriété intellectuelle: www.wipo.int/ > Français > Savoirs > Traités administrés par l’OMPI, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
+| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet de l’Organisation mondiale de la propriété intellectuelle (OMPI): www.wipo.int > Français > Trouver et découvrir > Traités administrés par l’OMPI, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
 
 [^1]: RO 1981 1261
 [^2]: RS 0.232.145.11
