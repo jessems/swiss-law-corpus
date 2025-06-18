@@ -4,8 +4,8 @@ sr: "0.232.145.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1981/1262_1262_1262"
 title: "Trattato di Budapest del 28 aprile 1977 sul riconoscimento internazionale del deposito dei microrganismi ai fini della procedura in materia di brevetti"
 lang: "it"
-version: "2022-08-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/1262_1262_1262/20220830/it/xml/fedlex-data-admin-ch-eli-cc-1981-1262_1262_1262-20220830-it-xml-3.xml"
+version: "2025-06-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/1262_1262_1262/20250619/it/xml/fedlex-data-admin-ch-eli-cc-1981-1262_1262_1262-20250619-it-xml-6.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Trattato di Budapest <br>sul riconoscimento internazionale <br>del deposito dei 
 
 Conchiuso a Budapest il 28 aprile 1977<br>Approvato dall’Assemblea federale il 10 marzo 1981[^1]<br>Istrumento di ratificazione depositato dalla Svizzera il 19 maggio 1981<br>Entrato in vigore per la Svizzera il 19 agosto 1981
 
-(Stato 30 agosto 2022))
+(Stato 19 giugno 2025)
 
 # Disposizioni introduttive
 
@@ -282,9 +282,9 @@ Fatto a Budapest, il ventotto aprile millenovecentosettantasette.
 
 (Seguono le firme)
 
-Campo d’applicazione il 30 agosto 2022
+Campo d’applicazione il 19 giugno 2025
 
-| Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Albania | 19 giugno | 2003 A | 19 settembre | 2003 |
 | Antigua e Barbuda | 25 marzo | 2019 A | 25 giugno | 2019 |
@@ -293,6 +293,7 @@ Campo d’applicazione il 30 agosto 2022
 | Australia | 7 aprile | 1987 A | 7 luglio | 1987 |
 | Austria | 26 gennaio | 1984 | 26 aprile | 1984 |
 | Azerbaigian | 14 luglio | 2003 A | 14 ottobre | 2003 |
+| Bahamas | 3 giugno | 2025 A | 3 settembre | 2025 |
 | Bahrein | 20 agosto | 2012 A | 20 novembre | 2012 |
 | Belarus | 19 luglio | 2001 A | 19 ottobre | 2001 |
 | Belgio | 15 settembre | 1983 A | 15 dicembre | 1983 |
@@ -347,15 +348,17 @@ Campo d’applicazione il 30 agosto 2022
 | Norvegia | 1° ottobre | 1985 | 1° gennaio | 1986 |
 | Nuova Zelanda* | 17 dicembre | 2018 A | 17 marzo | 2019 |
 | Oman | 16 luglio | 2007 A | 16 ottobre | 2007 |
-| [tab]Organisation eurasienne des brevets (OEAB)* | 5 gennaio | 2000 | 5 aprile | 2000 |
-| [tab]Organisation européenne des brevets (OEB)* | 26 agosto | 1980 | 26 novembre | 1980 |
-| [tab]Organisation régionale africaine de la propriété intellectuelle (ARIPO)* | 10 agosto | 1998 | 10 novembre | 1998 |
+| Organisation eurasienne <br> des brevets (OEAB)* | 5 gennaio | 2000 | 5 aprile | 2000 |
+| Organisation européenne <br> des brevets (OEB)* | 26 agosto | 1980 | 26 novembre | 1980 |
+| Organisation régionale africaine <br> de la propriété intellectuelle <br> (ARIPO)* | 10 agosto | 1998 | 10 novembre | 1998 |
+| Organizzazione africana <br> della proprietà intellettuale <br> (OAPI)* | 15 dicembre | 2022 | 15 marzo | 2023 |
 | Paesi Bassi | 2 aprile | 1987 | 2 luglio | 1987 |
 | Aruba | 2 aprile | 1987 | 2 luglio | 1987 |
 | Curaçao | 2 aprile | 1987 | 2 luglio | 1987 |
-| Parte caraibica <br> (Bonaire, Sant’Eustachio e Saba) | 2 aprile | 1987 | 2 luglio | 1987 |
+| Parte caraibica (Bonaire, <br> Sant’Eustachio e Saba) | 2 aprile | 1987 | 2 luglio | 1987 |
 | Sint Maarten | 2 aprile | 1987 | 2 luglio | 1987 |
 | Panama | 7 giugno | 2012 A | 7 settembre | 2012 |
+| Paraguay | 5 maggio | 2023 A | 5 agosto | 2023 |
 | Perù | 20 ottobre | 2008 A | 20 gennaio | 2009 |
 | Polonia | 22 giugno | 1993 A | 22 settembre | 1993 |
 | Portogallo | 16 luglio | 1997 A | 16 ottobre | 1997 |
@@ -365,6 +368,7 @@ Campo d’applicazione il 30 agosto 2022
 | Guernesey | 1° gennaio | 2021 | 1° gennaio | 2021 |
 | Man, Isola di | 1° gennaio | 2021 | 1° gennaio | 2021 |
 | Romania | 25 giugno | 1999 A | 25 settembre | 1999 |
+| Ruanda | 4 settembre | 2023 A | 4 dicembre | 2023 |
 | Russia | 22 gennaio | 1981 | 22 aprile | 1981 |
 | Serbia | 25 novembre | 1993 A | 25 febbraio | 1994 |
 | Singapore | 23 novembre | 1994 A | 23 febbraio | 1995 |
@@ -373,7 +377,7 @@ Campo d’applicazione il 30 agosto 2022
 | Spagna | 19 dicembre | 1980 | 19 marzo | 1981 |
 | Stati Uniti | 24 settembre | 1979 | 19 agosto | 1980 |
 | Sudafrica | 14 aprile | 1997 A | 14 luglio | 1997 |
-| Svezia | 23 giugno | 1983 | 01 ottobre | 1983 |
+| Svezia | 23 giugno | 1983 | 1° ottobre | 1983 |
 | Svizzera | 19 maggio | 1981 | 19 agosto | 1981 |
 | Tagikistan | 14 febbraio | 1994 S | 25 dicembre | 1991 |
 | Trinidad e Tobago | 10 dicembre | 1993 A | 10 marzo | 1994 |
@@ -381,9 +385,10 @@ Campo d’applicazione il 30 agosto 2022
 | Turchia | 31 agosto | 1998 A | 30 novembre | 1998 |
 | Ucraina | 2 aprile | 1997 A | 2 luglio | 1997 |
 | Ungheria | 11 luglio | 1978 | 19 agosto | 1980 |
+| Uruguay | 7 ottobre | 2024 A | 7 gennaio | 2025 |
 | Uzbekistan | 12 ottobre | 2001 A | 12 gennaio | 2002 |
 | Vietnam | 1° marzo | 2021 A | 1° giugno | 2021 |
-| * Riserve e dichiarazioniLe riserve e le dichiarazioni non sono pubblicate nella RU. I testi, francese ed inglese, possono essere consultati sul sito Internet dell’Organizzazione mondiale della proprietà intellettuale: www.wipo.int/ > Français > Savoirs > Traités administrés par l’OMPI, oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna. |  |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione mondiale della proprietà intellettuale (OMPI): www.wipo.int > Français > Trouver et découvrir > Traités administrés par l’OMPI, oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
 
 [^1]: RU 1981 1261
 [^2]: RS 0.232.145.11
