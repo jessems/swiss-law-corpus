@@ -4,8 +4,8 @@ sr: "0.311.43"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/888"
 title: "Übereinkommen vom 23. November 2001 über die Cyberkriminalität"
 lang: "de"
-version: "2024-07-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/888/20240716/de/xml/fedlex-data-admin-ch-eli-cc-2011-888-20240716-de-xml-2.xml"
+version: "2025-06-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/888/20250619/de/xml/fedlex-data-admin-ch-eli-cc-2011-888-20250619-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 21. September 2011
 
 In Kraft getreten für die Schweiz am 1. Januar 2012
 
-(Stand am 16. Juli 2024)
+(Stand am 19. Juni 2025)
 
 *Präambel*
 
@@ -677,7 +677,7 @@ Geschehen zu Budapest am 23. November 2001 in englischer und französischer Spra
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 16. Juli 2024
+Geltungsbereich am 19. Juni 2025
 
 | Vertragsstaaten | Ratifikation<br>Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -694,9 +694,11 @@ Geltungsbereich am 16. Juli 2024
 | Bulgarien* | 7. April | 2005 | 1. August | 2005 |
 | Chile* | 20. April | 2017 | 1. August | 2017 |
 | Costa Rica* | 22. September | 2017 B | 1. Januar | 2018 |
+| Côte d’Ivoire* | 29. Juli | 2024 B | 1. November | 2024 |
 | Dänemark*<sup>a</sup> | 21. Juni | 2005 | 1. Oktober | 2005 |
 | Deutschland* | 9. März | 2009 | 1. Juli | 2009 |
 | Dominikanische Republik<sup>*</sup> | 7. Februar | 2013 B | 1. Juni | 2013 |
+| Ecuador | 12. Dezember | 2024 B | 1. April | 2025 |
 | Estland | 12. Mai | 2003 | 1. Juli | 2004 |
 | Fidschi* | 20. Juni | 2024 B | 1. Oktober | 2024 |
 | Finnland* | 24. Mai | 2007 | 1. September | 2007 |
@@ -727,6 +729,7 @@ Geltungsbereich am 16. Juli 2024
 | Monaco* | 17. März | 2017 | 1. Juli | 2017 |
 | Montenegro* | 3. März | 2010 | 1. Juli | 2010 |
 | Niederlande <sup>b</sup> | 16. November | 2006 | 1. März | 2007 |
+| Curaçao* | 1. Oktober | 2024 | 1. Oktober | 2024 |
 | Nigeria* | 6. Juni | 2022 B | 1. November | 2022 |
 | Norwegen* | 30. Juni | 2006 | 1. Oktober | 2006 |
 | Österreich<sup>*</sup> | 13. Juni | 2012 | 1. Oktober | 2012 |
@@ -734,8 +737,10 @@ Geltungsbereich am 16. Juli 2024
 | Peru<sup>*</sup> | 26. August | 2019 B | 1. Dezember | 2019 |
 | Polen<sup>*</sup> | 20. Februar | 2015 | 1. Juni | 2015 |
 | Portugal* | 24. März | 2010 | 1. Juli | 2010 |
+| Ruanda* | 10. Januar | 2025 B | 1. Mai | 2025 |
 | Rumänien | 12. Mai | 2004 | 1. September | 2004 |
 | San Marino<sup>*</sup> | 8. März | 2019 | 1. Juli | 2019 |
+| São Tomé und Príncipe* | 5. Juni | 2025 B | 1. Oktober | 2025 |
 | Schweden* | 28. April | 2021 | 1. August | 2021 |
 | Schweiz* | 21. September | 2011 | 1. Januar | 2012 |
 | Senegal* | 16. Dezember | 2016 | 1. April | 2017 |
@@ -751,10 +756,11 @@ Geltungsbereich am 16. Juli 2024
 | Türkei<sup>*</sup> | 29. September | 2014 | 1. Januar | 2015 |
 | Ukraine<sup>*</sup> | 10. März | 2006 | 1. Juli | 2006 |
 | Ungarn* | 4. Dezember | 2003 | 1. Juli | 2004 |
+| Vanuatu* | 5. Juni | 2025 B | 1. Oktober | 2025 |
 | Vereinigte Staaten* | 29. September | 2006 | 1. Januar | 2007 |
 | Vereinigtes Königreich* | 25. Mai | 2011 | 1. September | 2011 |
 | Zypern | 19. Januar | 2005 | 1. Mai | 2005 |
-| * Vorbehalte und Erklärungen.<br>Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite des Europarates: http://conventions.coe.int eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
+| * Vorbehalte und Erklärungen.<br>Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite des Europarats: https://conventions.coe.int eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
 | <sup>a</sup> Das Übereinkommen gilt nicht für Färöer-Inseln und Grönland. |  |  |  |  |
 | <sup>b</sup> Das Übereinkommen gilt nur für das Königreich in Europa. |  |  |  |  |
 
@@ -813,7 +819,7 @@ Der Bundesrat macht dem Generalsekretär des Europarates die folgenden Mitteilun
 [^7]: SR 0.822.728.2
 [^8]: SR 0.351.1
 [^9]: SR 0.231.15
-[^10]: SR 0.632.20 Anhang 1.C
+[^10]: SR 0.632.20 Anhang 1C
 [^11]: SR 0.231.151
 [^12]: SR 0.231.171
 [^13]: SR 0.231.171.1
