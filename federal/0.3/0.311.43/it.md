@@ -4,8 +4,8 @@ sr: "0.311.43"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/888"
 title: "Convenzione del 23 novembre 2001 sulla cibercriminalità"
 lang: "it"
-version: "2024-07-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/888/20240716/it/xml/fedlex-data-admin-ch-eli-cc-2011-888-20240716-it-xml-2.xml"
+version: "2025-06-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/888/20250619/it/xml/fedlex-data-admin-ch-eli-cc-2011-888-20250619-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convenzione<br>sulla cibercriminalità
 
 Conclusa a Budapest il 23 novembre 2001<br>Approvata dall’Assemblea federale il 18 marzo 2011[^1]<br>Strumento di ratifica depositato dalla Svizzera il 21 settembre 2011<br>Entrata in vigore per la Svizzera il 1° gennaio 2012
 
-(Stato 16 luglio 2024)
+(Stato 19 giugno 2025)
 
 Preambolo
 
@@ -669,7 +669,7 @@ Fatto a Budapest, il 23 novembre 2001, in francese e in inglese, entrambi i test
 
 (Seguono le firme)
 
-Campo d’applicazione il 16 luglio 2024
+Campo d’applicazione il 19 giugno 2025
 
 | Stati partecipanti | Ratifica<br>Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -692,10 +692,12 @@ Campo d’applicazione il 16 luglio 2024
 | Cile* | 20 aprile | 2017 | 1° agosto | 2017 |
 | Cipro | 19 gennaio | 2005 | 1° maggio | 2005 |
 | Colombia<sup>*</sup> | 16 marzo | 2020 A | 1° luglio | 2020 |
+| Costa d’Avorio* | 29 luglio | 2024 A | 1° novembre | 2024 |
 | Costa Rica* | 22 settembre | 2017 A | 1° gennaio | 2018 |
 | Croazia | 17 ottobre | 2002 | 1° luglio | 2004 |
 | Danimarca*<sup>a</sup> | 21 giugno | 2005 | 1° ottobre | 2005 |
 | Dominicana, Repubblica* | 7 febbraio | 2013 A | 1° giugno | 2013 |
+| Ecuador | 12 dicembre | 2024 A | 1° aprile | 2025 |
 | Estonia | 12 maggio | 2003 | 1° luglio | 2004 |
 | Figi* | 20 giugno | 2024 A | 1° ottobre | 2024 |
 | Finlandia* | 24 maggio | 2007 | 1° settembre | 2007 |
@@ -723,14 +725,17 @@ Campo d’applicazione il 16 luglio 2024
 | Montenegro* | 3 marzo | 2010 | 1° luglio | 2010 |
 | Nigeria* | 6 giugno | 2022 A | 1° novembre | 2022 |
 | Norvegia* | 30 giugno | 2006 | 1° ottobre | 2006 |
-| Paesi Bassi <sup>b</sup> | 16 novembre | 2006 | 1° marzo | 2007 |
+| Paesi Bassi | 16 novembre | 2006 | 1° marzo | 2007 |
+| Curaçao* | 1° ottobre | 2024 | 1° ottobre | 2024 |
 | Panama<sup>*</sup> | 5 marzo | 2014 A | 1° luglio | 2014 |
 | Perù<sup>*</sup> | 26 agosto | 2019 A | 1° dicembre | 2019 |
 | Polonia<sup>*</sup> | 20 febbraio | 2015 | 1° giugno | 2015 |
 | Portogallo* | 24 marzo | 2010 | 1° luglio | 2010 |
 | Regno Unito* | 25 maggio | 2011 | 1° settembre | 2011 |
 | Romania | 12 maggio | 2004 | 1° settembre | 2004 |
+| Ruanda* | 10 gennaio | 2025 A | 1° maggio | 2025 |
 | San Marino<sup>*</sup> | 8 marzo | 2019 | 1° luglio | 2019 |
+| São Tomé e Príncipe* | 5 giugno | 2025 A | 1° ottobre | 2025 |
 | Senegal* | 16 dicembre | 2016 | 1° aprile | 2017 |
 | Serbia | 14 aprile | 2009 | 1° agosto | 2009 |
 | Sierra Leone* | 19 aprile | 2024 A | 1° agosto | 2024 |
@@ -746,9 +751,8 @@ Campo d’applicazione il 16 luglio 2024
 | Turchia<sup>*</sup> | 29 settembre | 2014 | 1° gennaio | 2015 |
 | Ucraina<sup>*</sup> | 10 marzo | 2006 | 1° luglio | 2006 |
 | Ungheria* | 4 dicembre | 2003 | 1° luglio | 2004 |
-| * Riserve e dichiarazioni<br>Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet del Consiglio d’Europa: http://conventions.coe.int oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
-| <sup>a</sup> La Conv. non si applica alle Isole Feröe né alla Groenlandia. |  |  |  |  |
-| <sup>b</sup> La Conv. si applica unicamente al Regno in Europa. |  |  |  |  |
+| Vanuatu* | 5 giugno | 2025 A | 1° ottobre | 2025 |
+| * Riserve e dichiarazioni.<br>Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in francese e inglese può essere consultato sul sito Internet del Consiglio d’Europa: http://conventions.coe.int oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> La Conv. non si applica alle Isole Feröe né alla Groenlandia. |  |  |  |  |
 
 Riserve e dichiarazioni
 
@@ -804,7 +808,7 @@ Il Consiglio federale comunica al Segretario generale del Consiglio d’Europa q
 [^6]: RS 0.822.728
 [^7]: RS 0.351.1
 [^8]: RS 0.231.15
-[^9]: RS 0.632.20 all. 1.C
+[^9]: RS 0.632.20 Allegato 1C
 [^10]: RS 0.231.151
 [^11]: RS 0.231.171
 [^12]: RS 0.231.171.1
