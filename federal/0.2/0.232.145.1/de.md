@@ -4,8 +4,8 @@ sr: "0.232.145.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1981/1262_1262_1262"
 title: "Budapester Vertrag vom 28. April 1977 über die internationale Anerkennung der Hinterlegung von Mikroorganismen für die Zwecke von Patentverfahren"
 lang: "de"
-version: "2022-08-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/1262_1262_1262/20220830/de/xml/fedlex-data-admin-ch-eli-cc-1981-1262_1262_1262-20220830-de-xml-3.xml"
+version: "2025-06-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/1262_1262_1262/20250619/de/xml/fedlex-data-admin-ch-eli-cc-1981-1262_1262_1262-20250619-de-xml-6.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Budapester Vertrag <br>über die internationale Anerkennung <br>der Hinterlegung
 
 Abgeschlossen in Budapest am 28. April 1977 <br>Von der Bundesversammlung genehmigt am 10. März 1981[^2] <br>Schweizerische Ratifikationsurkunde hinterlegt am 19. Mai 1981 <br>In Kraft getreten für die Schweiz am 19. August 1981
 
-(Stand am 30. August 2022)
+(Stand am 19. Juni 2025)
 
 # Einleitende Bestimmungen
 
@@ -29,7 +29,7 @@ Die Staaten, die Vertragsparteien dieses Vertrags sind (im folgenden als «Vertr
 
 ###### Art. 2 Begriffsbestimmungen
 
-Im Sinne dieses Vertrags und der Ausführungsordnung
+Im Sinne dieses Vertrags und der Ausführungsordnung:
 
 - i) sind Bezugnahmen auf ein «Patent» zu verstehen als Bezugnahmen auf Erfindungspatente, auf Erfinderscheine, auf Gebrauchszertifikate, auf Gebrauchsmuster, auf Zusatzpatente oder ‑zertifikate, auf Zusatzerfinderscheine und auf Zusatzgebrauchszertifikate;
 - ii) bedeutet «Hinterlegung eines Mikroorganismus» je nach dem Zusammenhang, in dem diese Worte erscheinen, die folgenden im Einklang mit diesem Vertrag und der Ausführungsordnung vorgenommenen Handlungen: die Übermittlung eines Mikroorganismus an eine internationale Hinterlegungsstelle, die ihn empfängt und annimmt, oder die Aufbewahrung eines solchen Mikroorganismus durch die internationale Hinterlegungsstelle oder sowohl die genannte Übermittlung als auch die genannte Aufbewahrung;
@@ -282,16 +282,18 @@ Geschehen zu Budapest am achtundzwanzigsten April neunzehnhundertsiebenundsiebzi
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 30. August 2022
+Geltungsbereich am 19. Juni 2025
 
-| Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
+| Vertragsstaaten | Ratifikation <br>Beitritt (B) <br>Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
+| Afrikanische Organisation <br> für Geistiges Eigentum (OAPI)* | 15. Dezember | 2022 | 15. März | 2023 |
 | Afrikanische Regionale <br> Organisation für geistiges <br> Eigentum (ARIPO)* | 10. August | 1998 | 10. November | 1998 |
 | Albanien | 19. Juni | 2003 B | 19. September | 2003 |
 | Antigua und Barbuda | 25. März | 2019 B | 25. Juni | 2019 |
 | Armenien | 6. Dezember | 2004 B | 6. März | 2005 |
 | Aserbaidschan | 14. Juli | 2003 B | 14. Oktober | 2003 |
 | Australien | 7. April | 1987 B | 7. Juli | 1987 |
+| Bahamas | 3. Juni | 2025 B | 3. September | 2025 |
 | Bahrain | 20. August | 2012 B | 20. November | 2012 |
 | Belarus | 19. Juli | 2001 B | 19. Oktober | 2001 |
 | Belgien | 15. September | 1983 B | 15. Dezember | 1983 |
@@ -353,10 +355,12 @@ Geltungsbereich am 30. August 2022
 | Oman | 16. Juli | 2007 B | 16. Oktober | 2007 |
 | Österreich | 26. Januar | 1984 | 26. April | 1984 |
 | Panama | 7. Juni | 2012 B | 7. September | 2012 |
+| Paraguay | 5. Mai | 2023 B | 5. August | 2023 |
 | Peru | 20. Oktober | 2008 B | 20. Januar | 2009 |
 | Philippinen | 21. Juli | 1981 B | 21. Oktober | 1981 |
 | Polen | 22. Juni | 1993 B | 22. September | 1993 |
 | Portugal | 16. Juli | 1997 B | 16. Oktober | 1997 |
+| Ruanda | 4. September | 2023 B | 4. Dezember | 2023 |
 | Rumänien | 25. Juni | 1999 B | 25. September | 1999 |
 | Russland | 22. Januar | 1981 | 22. April | 1981 |
 | Saudi-Arabien | 16. Oktober | 2020 B | 16. Januar | 2021 |
@@ -375,6 +379,7 @@ Geltungsbereich am 30. August 2022
 | Türkei | 31. August | 1998 B | 30. November | 1998 |
 | Ukraine | 2. April | 1997 B | 2. Juli | 1997 |
 | Ungarn | 11. Juli | 1978 | 19. August | 1980 |
+| Uruguay | 7. Oktober | 2024 B | 7. Januar | 2025 |
 | Usbekistan | 12. Oktober | 2001 B | 12. Januar | 2002 |
 | Vereinigte Arabische Emirate | 17. Februar | 2021 B | 17. Mai | 2021 |
 | Vereinigte Staaten | 24. September | 1979 | 19. August | 1980 |
@@ -383,7 +388,7 @@ Geltungsbereich am 30. August 2022
 | Guernsey | 1. Januar | 2021 | 1. Januar | 2021 |
 | Insel Man | 1. Januar | 2021 | 1. Januar | 2021 |
 | Vietnam | 1. März | 2021 B | 1. Juni | 2021 |
-| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Weltorganisation für geistiges Eigentum: www.wipo.int/ > Français > Savoirs > Traités administrés par l’OMPI eingesehen <br>oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden. |  |  |  |  |
+| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Weltorganisation für geistiges Eigentum (WIPO): www.wipo.int/ > Français > Savoirs > Traités administrés par l’OMPI > Traité de Budapest , eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
 
 [^1]: Amtliche deutsche Übersetzung nach Art. 18 Abs. 1 Bst. c
 [^2]: AS 1981 1262
