@@ -4,8 +4,8 @@ sr: "946.231.172.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/394"
 title: "Ordinanza dell' 8 giugno 2012 che istituisce provvedimenti nei confronti della Siria"
 lang: "it"
-version: "2025-03-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20250307/it/xml/fedlex-data-admin-ch-eli-cc-2012-394-20250307-it-xml-1.xml"
+version: "2025-06-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20250620/it/xml/fedlex-data-admin-ch-eli-cc-2012-394-20250620-it-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza<br>che istituisce provvedimenti nei confronti della Siria
 
-dell’8 giugno 2012 (Stato 7 marzo 2025)
+dell’8 giugno 2012 (Stato 20 giugno 2025)
 
 Il Consiglio federale svizzero,
 
@@ -100,19 +100,7 @@ Sottostanno all’obbligo di autorizzazione:
 
 ###### Art. 7[^11]
 
-###### Art. 8 Divieti concernenti metalli preziosi e diamanti
-
-È vietato:
-
-- a. vendere, fornire, trasferire o esportare, direttamente o indirettamente, metalli preziosi e diamanti di cui all’allegato 6 al governo della Siria, ai suoi enti, imprese e agenzie pubbliche, alla Banca centrale della Siria e a qualsiasi persona, entità o organismo che agisca per loro conto o sotto la loro direzione, ovvero a qualsiasi entità o organismo da essi posseduti o controllati;
-- b. acquistare, importare o trasportare, direttamente o indirettamente, metalli preziosi e diamanti di cui all’allegato 6, indipendentemente che il prodotto in questione sia originario o meno della Siria, proveniente dal governo della Siria, dai suoi enti, imprese e agenzie pubbliche, dalla Banca centrale della Siria e da qualsiasi persona, entità o organismo che agisca per loro conto o sotto la loro direzione, ovvero da qualsiasi entità o organismo da essi posseduti o controllati;
-- c. mettere a disposizione servizi di intermediazione o mezzi finanziari alle attività di cui alle lettere a e b.
-
-###### Art. 9 Divieti concernenti la fornitura di beni di lusso
-
-<sup>1</sup> Sono vietati la vendita, la fornitura, l’esportazione e il transito di beni di lusso di cui all’allegato 8 verso la Siria.
-
-<sup>2</sup> Il divieto di cui al capoverso 1 non si applica ai beni destinati all’uso personale di persone fisiche che si spostano dalla Svizzera o dei familiari diretti che le accompagnano, purché tali beni siano di loro proprietà.[^12]
+###### Art. 8 e 9[^12]
 
 ###### Art. 9a[^13] Divieti in materia di beni culturali
 
@@ -138,7 +126,7 @@ Il divieto di cui al capoverso 1 non si applica se si può dimostrare che:
 
 <sup>1</sup> Sono bloccati gli averi e le risorse economiche di proprietà o sotto il controllo delle persone fisiche, delle imprese o delle organizzazioni menzionate nell’allegato 7.
 
-<sup>1bis</sup> Gli averi e le risorse economiche di proprietà o sotto il controllo delle imprese e delle organizzazioni menzionate nell’allegato 7*a* che si trovavano al di fuori della Siria in data 8 giugno 2012 sono bloccati.[^15]
+<sup>1bis</sup> ...[^15]
 
 <sup>2</sup> È vietato traferire averi alle persone fisiche, alle imprese e alle organizzazioni di cui al capoverso 1 oppure mettere altrimenti a disposizione, direttamente o indirettamente, averi e risorse economiche.[^16]
 
@@ -177,100 +165,30 @@ La SECO può eccezionalmente autorizzare prelievi da conti bloccati, trasferimen
 - g.[^22] distruggere armi chimiche o impianti destinati alla fabbricazione di armi chimiche;
 - h.[^23] adempiere agli scopi ufficiali di missioni diplomatiche o consolari siriane.
 
-<sup>4</sup> ...[^24]
+<sup>4</sup> La SECO può eccezionalmente autorizzare la liberazione di determinati averi o risorse economiche bloccati di proprietà delle organizzazioni menzionate nell’allegato 7 ai numeri SSID 200-12560 e 200-12565 oppure la messa a disposizione di determinati averi e risorse economiche a tali organizzazioni dopo aver stabilito che l’erogazione di tali averi o risorse è necessaria ai fini della cooperazione fra tali organizzazioni e organizzazioni o enti pubblici svizzeri nei settori della ricostruzione, dello sviluppo di capacità, della lotta al terrorismo o della migrazione.[^24]
 
-<sup>5</sup> La SECO autorizza le deroghe di cui ai capoversi 2<sup>ter</sup> e 3 d’intesa con gli uffici competenti del DFAE e del Dipartimento federale delle finanze.[^25]
+<sup>5</sup> La SECO autorizza le deroghe di cui ai capoversi 2<sup>ter</sup>, 3 e 4 d’intesa con gli uffici competenti del DFAE e del Dipartimento federale delle finanze.[^25]
 
-###### Art. 11 Divieti concernenti la Banca Europea d’Investimento
+###### Art. 11 e 12[^26]
 
-Sono vietati i pagamenti della Banca Europea d’Investimento relativi a contratti di mutuo esistenti con lo Stato siriano o un’autorità dello Stato siriano.
+###### Art. 12a[^27]
 
-###### Art. 12 Divieti concernenti le obbligazioni pubbliche o garantite dalle autorità pubbliche
+###### Art. 13[^28]
 
-<sup>1</sup>
+###### Art. 13a[^29]
 
-È vietato vendere o acquistare, direttamente o indirettamente, obbligazioni pubbliche siriane o garantite dalle autorità pubbliche siriane emesse dopo l’entrata in vigore della presente ordinanza:
-
-- a. alla Siria, al suo governo e ai suoi enti, imprese e agenzie pubblici;
-- b. alle banche siriane;
-- c. alle persone fisiche o giuridiche oppure a organizzazioni che agiscono per conto o sotto la direzione di una persona giuridica o di un’organizzazione di cui alla lettera a o b;
-- d. alle persone fisiche o giuridiche oppure a organizzazioni possedute o controllate da una persona o un’organizzazione di cui alla lettera a, b o c.
-
-<sup>2</sup> È vietato fornire servizi di intermediazione concernenti obbligazioni garantite da autorità pubbliche emesse dopo l’entrata in vigore della presente ordinanza a una persona o un’organizzazione di cui al capoverso 1.
-
-<sup>3</sup> È vietato assistere una persona o un’organizzazione di cui al capoverso 1 nell’emissione di obbligazioni pubbliche o garantite dalle autorità pubbliche prestando servizi di intermediazione, pubblicità o qualsiasi altro servizio relativo a dette obbligazioni.
-
-###### Art. 12a[^26] Restrizione al sostegno finanziario al commercio
-
-<sup>1</sup> L’Assicurazione svizzera contro i rischi delle esportazioni non contrae impegni a medio e lungo termine a copertura di operazioni con la Siria.
-
-<sup>2</sup> Pone limitazioni allorché assume impegni a breve termine a copertura di operazioni con la Siria.
-
-###### Art. 13 Relazioni bancarie vietate con la Siria
-
-<sup>1</sup>
-
-Alle banche è fatto divieto di:
-
-- a. aprire un conto presso una banca siriana;
-- b. aprire un nuovo conto di corrispondenza con una banca siriana;
-- c. aprire una rappresentanza, una succursale o una filiale in Siria;
-- d. costituire una joint venture con una banca siriana.
-
-<sup>2</sup>
-
-Alle banche siriane è fatto divieto di:
-
-- a. aprire una rappresentanza o costituire una succursale o una filiale;
-- b. acquisire una partecipazione o un qualsiasi altro diritto di proprietà in una banca.
-
-<sup>3</sup>
-
-I divieti di cui ai capoversi 1 e 2 non si applicano:
-
-- a. alle attività, comprese le attività accessorie, svolte allo scopo di assistere la popolazione siriana tramite l’inoltro tempestivo di assistenza umanitaria o il sostegno di altre attività a sostegno del soddisfacimento dei bisogni umani fondamentali, l’erogazione dei servizi di base o altri scopi civili;
-- b. alle attività, comprese le attività accessorie, svolte allo scopo di assistere la popolazione siriana tramite la ricostruzione, la stabilizzazione, il ripristino dell’attività economica, la creazione di istituzioni, l’erogazione dei servizi di base o altri scopi civili;
-- c.
-  alle attività svolte in relazione con:
-  - 1. l’importazione di petrolio greggio o di prodotti petroliferi dalla Siria, l’acquisto di petrolio greggio o di prodotti petroliferi dalla Siria o il trasporto di petrolio greggio o di prodotti petroliferi dalla Siria,
-  - 2. la partecipazione alla costruzione o all’installazione di nuove centrali per la produzione di energia elettrica in Siria,
-  - 3. la costituzione di una joint venture con persone, entità o organismi siriani attivi nella prospezione, produzione o raffinazione di petrolio greggio o nella costruzione o installazione di nuove centrali elettriche per la produzione di energia elettrica in Siria, la concessione di prestiti a tali persone, entità o organismi oppure l’acquisizione o l’aumento di una partecipazione in tali persone, entità o organismi,
-  - 4. la vendita, il trasferimento o l’esportazione di carburante per aviazione e additivi per tale carburante a persone in Siria o per un uso in Siria,
-  - 5. la fornitura di accesso agli aeroporti svizzeri per voli esclusivamente cargo effettuati da vettori siriani,
-  - 6. l’esportazione alla Banca centrale siriana di banconote e monete siriane di nuovo conio, e
-  - 7. qualsiasi forma di assistenza tecnica, servizi di intermediazione, finanziamenti e assistenza finanziaria associati alle attività di cui ai numeri 1–6.[^27]
-
-###### Art. 13a[^28] Deroghe a scopi umanitari
-
-La SECO può, d’intesa con i competenti uffici del DFAE, autorizzare deroghe a scopi umanitari ai divieti di cui agli articoli 12–13.
-
-###### Art. 14 Divieti concernenti assicurazioni e riassicurazioni
-
-<sup>1</sup>
-
-È vietato concludere, prorogare o rinnovare assicurazioni o riassicurazioni con:
-
-- a. la Siria o il suo governo e i suoi enti, imprese e agenzie pubblici;
-- b. persone fisiche o giuridiche od organizzazioni che agiscono per conto o sotto la direzione di una persona giuridica o di un’organizzazione di cui alla lettera a.
-
-<sup>2</sup> Il capoverso 1 non si applica alle assicurazioni obbligatorie e alle assicurazioni di responsabilità civile per le persone o le organizzazioni siriane in Svizzera e alla messa a disposizione di assicurazioni per le rappresentanze diplomatiche o consolari siriane in Svizzera.
-
-<sup>3</sup> Il capoverso 1 lettera b non si applica alle assicurazioni di privati e alle rispettive riassicurazioni.
-
-<sup>4</sup> Il capoverso 1 lettera b non si applica alle assicurazioni o alle riassicurazioni di proprietari di navi, aeromobili o veicoli noleggiati da una persona o da un’organizzazione di cui al capoverso 1 lettera a.
-
-<sup>5</sup> Gli accordi di assicurazione e riassicurazione conclusi prima dell’entrata in vigore della presente ordinanza possono essere rispettati.
+###### Art. 14[^30]
 
 # Sezione 4: Ulteriori restrizioni
 
-###### Art. 15[^29]
+###### Art. 15[^31]
 
-###### Art. 16[^30] Divieto di soddisfare determinati crediti
+###### Art. 16[^32] Divieto di soddisfare determinati crediti
 
 È vietato soddisfare crediti se sono riconducibili a un contratto o a un’attività la cui esecuzione viene impedita o pregiudicata direttamente o indirettamente da misure previste dalla presente ordinanza. Questo divieto si applica ai crediti:
 
 - a. del governo della Siria;
-- b.[^31] delle persone fisiche, imprese e organizzazioni elencate negli allegati 7 o 7*a*;
+- b.[^33] delle persone fisiche, imprese e organizzazioni elencate nell’allegato 7;
 - c. delle persone fisiche, imprese e organizzazioni in Siria;
 - d. delle persone fisiche, imprese e organizzazioni che agiscono per conto o a favore del governo siriano oppure per conto di persone, imprese e organizzazioni di cui alle lettere b e c.
 
@@ -280,7 +198,7 @@ La SECO può, d’intesa con i competenti uffici del DFAE, autorizzare deroghe a
 
 <sup>2</sup>
 
-La Segreteria di Stato della migrazione (SEM)[^32] può concedere deroghe:
+La Segreteria di Stato della migrazione (SEM)[^34] può concedere deroghe:
 
 - a. per motivi umanitari comprovati;
 - b. se la persona in questione si sposta per partecipare a conferenze internazionali o a un dialogo politico riguardanti la Siria; oppure
@@ -288,7 +206,7 @@ La Segreteria di Stato della migrazione (SEM)[^32] può concedere deroghe:
 
 # Sezione 5: Esecuzione e disposizioni penali
 
-###### Art. 18[^33] Controllo ed esecuzione
+###### Art. 18[^35] Controllo ed esecuzione
 
 <sup>1</sup> La SECO sorveglia l’esecuzione delle misure coercitive di cui agli articoli 2–9, 10–14 e 16.
 
@@ -298,33 +216,33 @@ La Segreteria di Stato della migrazione (SEM)[^32] può concedere deroghe:
 
 <sup>4</sup> L’Ufficio federale della cultura sorveglia l’esecuzione delle misure coercitive di cui all’articolo 9*a*.
 
-<sup>5</sup> Il controllo al confine è di competenza dell’Ufficio federale della dogana e della sicurezza dei confini[^34].
+<sup>5</sup> Il controllo al confine è di competenza dell’Ufficio federale della dogana e della sicurezza dei confini[^36].
 
 <sup>6</sup> Su indicazione della SECO, le autorità competenti adottano i provvedimenti necessari al blocco delle risorse economiche, ad esempio la menzione nel registro fondiario di un divieto di disporre dei beni, oppure il pignoramento o il suggellamento di beni di lusso.
 
 ###### Art. 19 Dichiarazioni obbligatorie
 
-<sup>1</sup> Le persone[^35] e le istituzioni che detengono o amministrano averi oppure sono a conoscenza di risorse economiche presumibilmente rientranti nel campo d’applicazione del blocco di cui all’articolo 10 capoverso 1, sono tenute a dichiararlo senza indugio alla SECO.
+<sup>1</sup> Le persone[^37] e le istituzioni che detengono o amministrano averi oppure sono a conoscenza di risorse economiche presumibilmente rientranti nel campo d’applicazione del blocco di cui all’articolo 10 capoverso 1, sono tenute a dichiararlo senza indugio alla SECO.
 
 <sup>2</sup> Le dichiarazioni devono indicare i nomi dei beneficiari, l’oggetto e il valore degli averi e delle risorse economiche bloccati.
 
 ###### Art. 20 Disposizioni penali
 
-<sup>1</sup> Chiunque viola gli articoli 2–17 è punito conformemente all’articolo 9 LEmb.
+<sup>1</sup> Chiunque viola gli articoli 2, 2*a*, 6, 9*a*, 10, 16 o 17 è punito conformemente all’articolo 9 LEmb.[^38]
 
 <sup>2</sup> Chiunque viola l’articolo 19 è punito conformemente all’articolo 10 LEmb.
 
 <sup>3</sup> Le infrazioni di cui ai capoversi 1 e 2 sono perseguite e giudicate dalla SECO; essa può ordinare sequestri o confische.
 
-# Sezione 6: Pubblicazione e disposizioni finali[^36]
+# Sezione 6: Pubblicazione e disposizioni finali[^39]
 
-###### Art. 20a[^37] Pubblicazione
+###### Art. 20a[^40] Pubblicazione
 
-Il contenuto degli allegati 7 e 7*a* è pubblicato nella Raccolta ufficiale delle leggi federali (RU) e nella Raccolta sistematica del diritto federale (RS) soltanto mediante rimando.
+Il contenuto dell’allegato 7 è pubblicato nella Raccolta ufficiale delle leggi federali (RU) e nella Raccolta sistematica del diritto federale (RS) soltanto mediante rimando.
 
 ###### Art. 21 Diritto previgente: abrogazione
 
-L’ordinanza del 18 maggio 2011[^38] che istituisce provvedimenti nei confronti della Siria è abrogata.
+L’ordinanza del 18 maggio 2011[^41] che istituisce provvedimenti nei confronti della Siria è abrogata.
 
 ###### Art. 22 Entrata in vigore
 
@@ -336,7 +254,7 @@ Allegato 1
 
 # Beni che possono essere utilizzati per la repressione interna
 
-- 1. Bombe e bombe a mano non menzionate nell’allegato 1 dell’ordinanza del 25 febbraio 1998[^39] sul materiale bellico (OMB) e nell’allegato 3 dell’ordinanza del 3 giugno 2016[^40] sul controllo dei beni a duplice impiego (OBDI)[^41].
+- 1. Bombe e bombe a mano non menzionate nell’allegato 1 dell’ordinanza del 25 febbraio 1998[^42] sul materiale bellico (OMB) e nell’allegato 3 dell’ordinanza del 3 giugno 2016[^43] sul controllo dei beni a duplice impiego (OBDI)[^44].
 - 2.
   I seguenti veicoli, fatta eccezione per i veicoli appositamente progettati per la lotta antincendio:
   - 2.1 veicoli dotati di cannone ad acqua appositamente progettati o modificati a fini antisommossa;
@@ -478,58 +396,15 @@ Sono esclusi dalle disposizioni dei numeri 1–3:
 
 Allegato 6
 
-(art. 8)
-
-# Metalli preziosi e diamanti
-
-| Voce di tariffa doganale | Designazione |
-|---|---|
-| 7102 | Diamanti, anche lavorati, ma non montati né incastonati: |
-| 7106 | Argento (compreso l’argento dorato e l’argento platinato) greggio o semilavorato, o in polvere. |
-| 7108 | Oro (compreso l’oro platinato), greggio o semilavorato, o in polvere. |
-| 7109 | Metalli comuni o argento, placcati o ricoperti di oro, greggi o semilavorati. |
-| 7110 | Platino, greggio o semilavorato, o in polvere. |
-| 7111 | Metalli comuni, argento o oro, placcati o ricoperti di platino, greggi o semilavorati. |
-| 7012 | Cascami ed avanzi di metalli preziosi o di metalli placcati o ricoperti di metalli preziosi; altri cascami ed avanzi contenenti metalli preziosi o composti di metalli preziosi dei tipi utilizzati principalmente per il recupero dei metalli preziosi. |
-
 Allegato 7
 
 (art. 10 cpv. 1 e 3 lett. e, 16 lett. b e 17 cpv. 1)
 
-# Persone fisiche, imprese e organizzazioni interessate dalle misure finanziarie di cui all’articolo 10 capoverso 1 e persone fisiche soggette al divieto di entrata e di transito<sup>[^42]</sup>
+# Persone fisiche, imprese e organizzazioni interessate dalle misure finanziarie di cui all’articolo 10 capoverso 1 e persone fisiche soggette al divieto di entrata e di transito<sup>[^45]</sup>
 
 Allegato 7a
 
-(art. 10 cpv. 1<sup>bis</sup> e 16 lett. b)
-
-# Imprese e organizzazioni interessate dalle sanzioni finanziarie di cui all’articolo 10 capoverso 1<sup>bis</sup><sup>[^43]</sup>
-
 Allegato 8
-
-(art. 9)
-
-# Beni di lusso
-
-| Voce di tariffa<br>doganale: | Designazione delle merci |
-|---|---|
-| 0101 21 | Cavalli di razza pura |
-| ex 1604 31 00, [tab]ex 1604 32 00 | Caviale e suoi succedanei; nel caso dei succedanei del caviale, se i<br>prezzi di vendita sono superiori a 25 CHF per 100 grammi |
-| 2003 90 10 | Tartufi |
-| ex 2204 21 bis [tab]ex 2204 29,[tab]ex 2208, ex 2205 | Vini, acquaviti ed altre bevande contenenti alcole di distillazione il cui<br>prezzo di vendita è superiore a 65 CHF per litro |
-| ex 2402 10 00 | Sigari e sigaretti il cui prezzo unitario di vendita è superiore a 15 CHF |
-| ex 3303 00 00, [tab]ex 3304,[tab]ex 3307,[tab]ex 3401 | Profumi e acque da toletta, il cui prezzo unitario di vendita è superiore a 90 CH per 50 ml, e cosmetici, compresi prodotti di bellezza e per il<br>trucco, il cui prezzo unitario di vendita è superiore a 90 CHF ciascuno |
-| ex 4201 00 00, [tab]ex. 4202,[tab]ex. 4205 00 99 | Pelletteria, selleria, articoli da viaggio, borsette e articoli simili, il cui<br>prezzo unitario di vendita è superiore a 250 CHF |
-| ex 4203, [tab]ex 4303,[tab]ex 61, ex 62,[tab]ex 6401, ex 6402,[tab]ex 6403, ex 6404,[tab]ex 6405, ex 6504,[tab]ex 6506 99,[tab]ex 6601 91 00[tab]ex 6601 99 00,[tab]ex 6602 00 00 | Indumenti, accessori di abbigliamento e calzature, il cui prezzo unitario di vendita è superiore a 750 CHF |
-| 7101, 7102, 7103, [tab]7104 20, 7104 90,[tab]7105, 7106, 7107,[tab]7108, 7109, 7110,[tab]7111, 7113, 7114,[tab]7115, 7116 | Perle, pietre preziose e semipreziose, articoli di perle, di gioielleria o di oreficeria |
-| ex 4907 00, [tab]7118 10,[tab]ex 7118 90 | Monete e banconote non aventi corso legale |
-| 7114, ex 7115, [tab]ex 8214, ex 8215,[tab]ex 9307 | Articoli di coltelleria di metalli preziosi o placcati/ricoperti di metalli<br> preziosi |
-| 6911 10, [tab]ex 6912 00 11,[tab]ex 6912 00 90 | Vasellame di porcellana, di gres, di maiolica o di terraglia, il cui prezzo unitario di vendita è superiore a 600 CHF |
-| ex 7009 91, [tab]ex 7009 92 00, [tab]ex 7010,[tab]ex 7013 22,[tab]ex 7013 33,[tab]ex 7013 41,[tab]ex 7013 91,[tab]ex 7018 10,[tab]ex 7018 90,[tab]ex 7020 00 80,[tab]ex 9405 10 00,[tab]ex 9405 20 00,[tab]ex 9405 50,[tab]ex 9405 91 | Articoli di cristallo al piombo il cui prezzo unitario di vendita è superiore a 250 CHF |
-| ex 8603, [tab]ex 8605 00 00,[tab]ex 8702,[tab]ex 8703, ex 8711,[tab]ex 8712 00,[tab]ex 8716 10,[tab]ex 8716 40 00,[tab]ex 8716 80,[tab]ex 8716 90,[tab]ex 8801,[tab]ex 8802 11 00,[tab]ex 8802 12 00,[tab]ex 8802 20 00,[tab]ex 8802 30 00,[tab]ex 8802 40 00,[tab]ex 8805 10,[tab]ex 8901 10,[tab]ex 8903 | Veicoli di lusso per il trasporto terrestre, aereo o marittimo di persone, e loro accessori; nel caso dei veicoli nuovi, se i prezzi di vendita sono superiori a 30 000 CHF; nel caso dei veicoli usati, se i prezzi di vendita sono superiori a 20 000 CHF |
-| ex 9101, ex 9102, [tab]ex 9103, ex 9104,[tab]ex 9105, ex 9108,[tab]ex 9109, ex 9110,[tab]ex 9111, ex 9112,[tab]ex 9113, ex 9114 | Orologi pregiati e loro parti se il prezzo unitario di vendita è superiore a 1000 CHF |
-| 97 | Oggetti d’arte, da collezione o di antichità |
-| ex 4015 19 00, [tab]ex 4015 90 00,[tab]ex 6112 20,[tab]ex 6112 31,[tab]ex 6112 39,[tab]ex 6112 41,[tab]ex 6112 49,[tab]ex 6113 00,[tab]ex 6114,[tab]ex 6210 20 00,[tab]ex 6210 30,[tab]ex 6210 40 00,[tab]ex 6210 50,[tab]ex 6211 11,[tab]ex 6211 12,[tab]ex 6211 20,[tab]ex 6211 32 00,[tab]ex 6211 33 00,[tab]ex 6211 39,[tab]ex 6211 42 90,[tab]ex 6211 43 00,[tab]ex 6211 49,[tab]ex 6402 12,[tab]ex 6403 12 00,[tab]ex 6404 11 00,[tab]ex 6404 19 00,[tab]ex 9004 90,[tab]ex 9020,[tab]ex 9506 11,[tab]ex 9506 12,[tab]ex 9506 19 00,[tab]ex 9506 21 00,[tab]ex 9506 29 00,[tab]ex 9506 31 00,[tab]ex 9506 32 00,[tab]ex 9506 39,[tab]ex 9507 | Articoli ed attrezzature per lo sci, il golf, gli sport subacquei ed acquatici, se il prezzo unitario di vendita è superiore a 600 CHF |
-| ex 9504 20, [tab]ex 9504 30,[tab]ex 9504 40 00,[tab]ex 9504 90 00 | Articoli ed attrezzature per il biliardo, il bowling automatico, i giochi per casinò ed i giochi azionati da monete o banconote, se il prezzo unitario di vendita è superiore a 600 CHF |
 
 Allegato 9
 
@@ -589,10 +464,10 @@ Allegato 10
 [^9]: Introdotto dalla cifra I dell’O dell’11 feb. 2015 (RU 2015 639). Abrogato dalla cifra I dell’O del 7 mar. 2025, con effetto il 7 mar. 2025 alle ore 18.00 (RU 2025 156).
 [^10]: Abrogato dalla cifra I dell’O del 7 mar. 2025, con effetto il 7 mar. 2025 alle ore 18.00 (RU 2025 156).
 [^11]: Abrogato dalla cifra I dell’O del 7 mar. 2025, con effetto il 7 mar. 2025 alle ore 18.00 (RU 2025 156).
-[^12]: Introdotto dalla cifra I dell’O del 7 mar. 2025, in vigore dal 7 mar. 2025 alle ore 18.00 (RU 2025 156).
+[^12]: Abrogati dalla cifra I dell’O del 20 giu. 2025, con effetto il 20 giu. 2025 alle ore 18.00 (RU 2025 410).
 [^13]: Introdotto dalla cifra I dell’O del 17 dic. 2014, in vigore dal 17 dic. 2014 (RU 2015 45).
 [^14]: Nuovo testo giusta la cifra I dell’O del 22 apr. 2015, in vigore dal 22 apr. 2015 (RU 2015 1219).
-[^15]: Introdotto dalla cifra I dell’O del 7 mar. 2025, in vigore dal 7 mar. 2025 alle ore 18.00 (RU 2025 156).
+[^15]: Introdotto dalla cifra I dell’O del 7 mar. 2025 (RU 2025 156). Abrogato dalla cifra I dell’O del 20 giu. 2025, con effetto il 20 giu. 2025 alle ore 18.00 (RU 2025 410).
 [^16]: Nuovo testo giusta la cifra I dell’O del 7 mar. 2025, in vigore dal 7 mar. 2025 alle ore 18.00 (RU 2025 156).
 [^17]: Introdotto dalla cifra I dell’O del 16 ott. 2019 (RU 2019 3429). Nuovo testo giusta la cifra I dell’O del 3 mar. 2023, in vigore dal 3 mar. 2023 alle 18.00 (RU 2023 109).
 [^18]: Introdotto dalla cifra I dell’O del 3 mar. 2023, in vigore dal 3 mar. 2023 alle 18.00 (RU 2023 109).
@@ -601,23 +476,25 @@ Allegato 10
 [^21]: Introdotta dalla cifra I dell’O del 17 dic. 2014, in vigore dal 17 dic. 2014 (RU 2015 45).
 [^22]: Introdotta dalla cifra I dell’O del 17 dic. 2014, in vigore dal 17 dic. 2014 (RU 2015 45).
 [^23]: Introdotta dalla cifra I dell’O del 17 dic. 2014, in vigore dal 17 dic. 2014 (RU 2015 45).
-[^24]: Abrogato dalla cifra I dell’O del 7 mar. 2025, con effetto il 7 mar. 2025 alle ore 18.00 (RU 2025 156).
-[^25]: Nuovo testo giusta la cifra I dell’O del 7 mar. 2025, in vigore dal 7 mar. 2025 alle ore 18.00 (RU 2025 156).
-[^26]: Introdotto dalla cifra I dell’O del 17 dic. 2014, in vigore dal 17 dic. 2014 (RU 2015 45).
-[^27]: Introdotto dalla cifra I dell’O del 7 mar. 2025, in vigore dal 7 mar. 2025 alle ore 18.00 (RU 2025 156).
-[^28]: Introdotto dalla cifra I dell’O del 17 dic. 2014, in vigore dal 17 dic. 2014 (RU 2015 45).
-[^29]: Abrogato dalla cifra I dell’O del 7 mar. 2025, con effetto il 7 mar. 2025 alle ore 18.00 (RU 2025 156).
-[^30]: Nuovo testo giusta la cifra I dell’O dell’11 feb. 2015, in vigore dall’11 feb. 2015 (RU 2015 639).
-[^31]: Nuovo testo giusta la cifra I dell’O del 7 mar. 2025, in vigore dal 7 mar. 2025 alle ore 18.00 (RU 2025 156).
-[^32]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2015. Di detta mod. é tenuto conto in tutto il presente testo.
-[^33]: Nuovo testo giusta la cifra I dell’O del 17 dic. 2014, in vigore dal 17 dic. 2014 (RU 2015 45).
-[^34]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589).
-[^35]: N. 12 della correzione del 15 mar. 2024 (RU 2024 107).
-[^36]: Nuovo testo giusta la cifra I n. 18 dell’O del 19 dic. 2012 sulla modifica della pubblicazione degli allegati alle ordinanze sugli embarghi, in vigore dal 1° feb. 2013 (RU 2013 255).
-[^37]: Introdotto dalla cifra I n. 18 dell’O del 19 dic. 2012 sulla modifica della pubblicazione degli allegati alle ordinanze sugli embarghi (RU 2013 255). Nuovo testo giusta la cifra I dell’O del 7 mar. 2025, in vigore dal 7 mar. 2025 alle ore 18.00 (RU 2025 156).
-[^38]: [RU 2011 2193, 4483, 4515, 6269; 2012 1209, 2339, 3257]
-[^39]: RS 514.511
-[^40]: RS 946.202.1.L’all. 3 può essere consultato sul sito Internet seguente (SECO): www.seco.admin.ch> Politica economica esterna e cooperazione economica > Controlli all’esportazione e sanzioni > Prodotti industriali e beni militari speciali > Legge e elenchi dei beni.
-[^41]: Il rimando è stato adattato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° lug. 2016.
-[^42]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2025/156 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
-[^43]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2025/156 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^24]: Nuovo testo giusta la cifra I dell’O del 20 giu. 2025, in vigore dal 20 giu. 2025 alle ore 18.00 (RU 2025 410).
+[^25]: Nuovo testo giusta la cifra I dell’O del 20 giu. 2025, in vigore dal 20 giu. 2025 alle ore 18.00 (RU 2025 410).
+[^26]: Abrogati dalla cifra I dell’O del 20 giu. 2025, con effetto il 20 giu. 2025 alle ore 18.00 (RU 2025 410).
+[^27]: Introdotto dalla cifra I dell’O del 17 dic. 2014 (RU 2015 45). Abrogato dalla cifra I dell’O del 20 giu. 2025, con effetto il 20 giu. 2025 alle ore 18.00 (RU 2025 410).
+[^28]: Abrogato dalla cifra I dell’O del 20 giu. 2025, con effetto il 20 giu. 2025 alle ore 18.00 (RU 2025 410).
+[^29]: Introdotto dalla cifra I dell’O del 17 dic. 2014 (RU 2015 45). Abrogato dalla cifra I dell’O del 20 giu. 2025, con effetto il 20 giu. 2025 alle ore 18.00 (RU 2025 410).
+[^30]: Abrogato dalla cifra I dell’O del 20 giu. 2025, con effetto il 20 giu. 2025 alle ore 18.00 (RU 2025 410).
+[^31]: Abrogato dalla cifra I dell’O del 7 mar. 2025, con effetto il 7 mar. 2025 alle ore 18.00 (RU 2025 156).
+[^32]: Nuovo testo giusta la cifra I dell’O dell’11 feb. 2015, in vigore dall’11 feb. 2015 (RU 2015 639).
+[^33]: Nuovo testo giusta la cifra I dell’O del 20 giu. 2025, in vigore dal 20 giu. 2025 alle ore 18.00 (RU 2025 410).
+[^34]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2015. Di detta mod. é tenuto conto in tutto il presente testo.
+[^35]: Nuovo testo giusta la cifra I dell’O del 17 dic. 2014, in vigore dal 17 dic. 2014 (RU 2015 45).
+[^36]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589).
+[^37]: N. 12 della correzione del 15 mar. 2024 (RU 2024 107).
+[^38]: Nuovo testo giusta la cifra I dell’O del 20 giu. 2025, in vigore dal 20 giu. 2025 alle ore 18.00 (RU 2025 410).
+[^39]: Nuovo testo giusta la cifra I n. 18 dell’O del 19 dic. 2012 sulla modifica della pubblicazione degli allegati alle ordinanze sugli embarghi, in vigore dal 1° feb. 2013 (RU 2013 255).
+[^40]: Introdotto dalla cifra I n. 18 dell’O del 19 dic. 2012 sulla modifica della pubblicazione degli allegati alle ordinanze sugli embarghi (RU 2013 255). Nuovo testo giusta la cifra I dell’O del 20 giu. 2025, in vigore dal 20 giu. 2025 alle ore 18.00 (RU 2025 410).
+[^41]: [RU 2011 2193, 4483, 4515, 6269; 2012 1209, 2339, 3257]
+[^42]: RS 514.511
+[^43]: RS 946.202.1.L’all. 3 può essere consultato sul sito Internet seguente (SECO): www.seco.admin.ch > Politica economica esterna e cooperazione economica > Controlli all’esportazione e sanzioni > Prodotti industriali e beni militari speciali > Legge e elenchi dei beni.
+[^44]: Il rimando è stato adattato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° lug. 2016.
+[^45]: Il contenuto del presente allegato è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2025/410 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.

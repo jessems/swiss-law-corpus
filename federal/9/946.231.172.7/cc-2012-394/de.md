@@ -4,8 +4,8 @@ sr: "946.231.172.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/394"
 title: "Verordnung vom 8. Juni 2012 über Massnahmen gegenüber Syrien"
 lang: "de"
-version: "2025-03-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20250307/de/xml/fedlex-data-admin-ch-eli-cc-2012-394-20250307-de-xml-1.xml"
+version: "2025-06-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20250620/de/xml/fedlex-data-admin-ch-eli-cc-2012-394-20250620-de-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung<br>über Massnahmen gegenüber Syrien
 
-vom 8. Juni 2012 (Stand am 7. März 2025)
+vom 8. Juni 2012 (Stand am 20. Juni 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -100,19 +100,7 @@ Der Bewilligungspflicht unterliegen:
 
 ###### Art. 7[^11]
 
-###### Art. 8 Verbote betreffend Edelmetalle und Diamanten
-
-Es ist verboten:
-
-- a. Edelmetalle und Diamanten nach Anhang 6 direkt oder indirekt an die syrische Regierung, öffentliche Einrichtungen, Unternehmen und Agenturen, die syrische Zentralbank sowie Personen oder Organisationen, die in deren Namen oder auf deren Anweisung handeln oder von ihnen kontrolliert werden, zu verkaufen, zu liefern, weiterzugeben oder auszuführen.
-- b. Edelmetalle und Diamanten nach Anhang 6 direkt oder indirekt von der syrischen Regierung, öffentlichen Einrichtungen, Unternehmen und Agenturen, der syrischen Zentralbank sowie von Personen oder Organisationen, die in deren Namen oder auf deren Anweisung handeln oder von ihnen kontrolliert werden, zu erwerben, einzuführen oder zu transportieren.
-- c. für Geschäfte nach den Buchstaben a und b Vermittlungsdienste oder Finanzmittel bereitzustellen.
-
-###### Art. 9 Verbote der Lieferung von Luxusgütern
-
-<sup>1</sup> Der Verkauf, die Lieferung, die Ausfuhr und die Durchfuhr von Luxusgütern nach Anhang 8 nach Syrien sind verboten.
-
-<sup>2</sup> Das Verbot nach Absatz 1 gilt nicht für Güter, die für den persönlichen Gebrauch von aus der Schweiz ausreisenden natürlichen Personen oder von mit ihnen reisenden unmittelbaren Familienangehörigen bestimmt sind, sofern die Güter sich im Eigentum der betreffenden Personen befinden.[^12]
+###### Art. 8 und 9[^12]
 
 ###### Art. 9a[^13] Verbote betreffend Kulturgüter
 
@@ -138,7 +126,7 @@ Das Verbot nach Absatz 1 gilt nicht, wenn nachgewiesen werden kann, dass:
 
 <sup>1</sup> Gelder und wirtschaftliche Ressourcen, die sich im Eigentum oder unter der Kontrolle der natürlichen Personen, Unternehmen oder Organisationen nach Anhang 7 befinden, sind gesperrt.
 
-<sup>1bis</sup> Gelder und wirtschaftliche Ressourcen, die sich am 8. Juni 2012 im Eigentum oder unter der Kontrolle der Unternehmen oder Organisationen nach Anhang 7*a* sowie ausserhalb Syriens befanden, sind gesperrt.[^15]
+<sup>1bis</sup> …[^15]
 
 <sup>2</sup> Es ist verboten, natürlichen Personen, Unternehmen und Organisationen nach Absatz 1 Gelder zu überweisen oder Gelder und wirtschaftliche Ressourcen sonst wie direkt oder indirekt zur Verfügung zu stellen.[^16]
 
@@ -177,100 +165,30 @@ Das SECO kann Zahlungen aus gesperrten Konten, Übertragungen gesperrter Vermög
 - g.[^22] Vernichtung chemischer Waffen oder Zerstörung von Anlagen zur Herstellung chemischer Waffen;
 - h.[^23] Erfüllung der amtlichen Tätigkeit syrischer diplomatischer oder konsularischer Vertretungen.
 
-<sup>4</sup> ... [^24]
+<sup>4</sup> Es kann die Freigabe bestimmter gesperrter Gelder oder wirtschaftlicher Ressourcen, die sich im Eigentum der in Anhang 7 unter den Nummern SSID 200-12560 und 200-12565 genannten Organisationen befinden, oder die Bereitstellung bestimmter Gelder oder wirtschaftlicher Ressourcen für diese Organisationen ausnahmsweise bewilligen, wenn es festgestellt hat, dass diese Gelder oder Ressourcen erforderlich sind für die Zusammenarbeit zwischen diesen Organisationen und einer öffentlichen Schweizer Organisation oder Einrichtung in den Bereichen Wiederaufbau, Kapazitätsaufbau, Terrorismusbekämpfung oder Migration.[^24]
 
-<sup>5</sup> Es bewilligt Ausnahmen nach den Absätzen 2<sup>ter</sup> und 3 nach Rücksprache mit den zuständigen Stellen des EDA und des Eidgenössischen Finanzdepartements.[^25]
+<sup>5</sup> Es bewilligt Ausnahmen nach den Absätzen 2<sup>ter</sup>, 3 und 4 nach Rücksprache mit den zuständigen Stellen des EDA und des Eidgenössischen Finanzdepartements.[^25]
 
-###### Art. 11 Verbote betreffend die Europäische Investitionsbank
+###### Art. 11 und 12[^26]
 
-Zahlungen der Europäischen Investitionsbank im Zusammenhang mit bestehenden Darlehensvereinbarungen mit dem syrischen Staat oder einer Behörde des syrischen Staates sind untersagt.
+###### Art. 12a[^27]
 
-###### Art. 12 Verbote betreffend staatliche oder staatlich garantierte Anleihen
+###### Art. 13[^28]
 
-<sup>1</sup>
+###### Art. 13a[^29]
 
-Es ist verboten, staatliche oder staatlich garantierte syrische Anleihen, die nach Inkrafttreten dieser Verordnung ausgegeben worden sind, unmittelbar oder mittelbar an die Folgenden zu verkaufen oder von ihnen zu kaufen:
-
-- a. Syrien oder seine Regierung und seine öffentlichen Einrichtungen, Unternehmen und Agenturen;
-- b. syrische Banken;
-- c. natürliche oder juristische Personen oder Organisationen, die im Namen oder auf Anweisung einer unter Buchstabe a oder b genannten juristischen Person oder Organisation handeln;
-- d. juristische Personen oder Organisationen, die im Eigentum oder unter der Kontrolle einer in Buchstabe a, b oder c genannten Person oder Organisation stehen.
-
-<sup>2</sup> Es ist verboten, für eine in Absatz 1 genannte Person oder Organisation Vermittlungsdienste im Zusammenhang mit staatlich garantierten Anleihen, die nach Inkrafttreten dieser Verordnung ausgegeben worden sind, zu erbringen.
-
-<sup>3</sup> Es ist verboten, eine in Absatz 1 genannte Person oder Organisation bei der Ausgabe von staatlichen oder staatlich garantierten Anleihen durch Vermittlungsdienste, Werbung oder sonstige Dienstleistungen im Zusammenhang mit diesen Anleihen zu unterstützen.
-
-###### Art. 12a[^26] Beschränkung der finanziellen Unterstützung des Handels
-
-<sup>1</sup> Die Schweizerische Exportrisikoversicherung geht keine mittel- und langfristigen Verpflichtungen zur Deckung von Geschäften mit Syrien ein.
-
-<sup>2</sup> Sie übt Zurückhaltung, wenn sie kurzfristige Verpflichtungen zur Deckung von Geschäften mit Syrien eingeht.
-
-###### Art. 13 Verbotene Bankbeziehungen mit Syrien
-
-<sup>1</sup>
-
-Banken ist es verboten:
-
-- a. ein Konto bei einer syrischen Bank zu eröffnen;
-- b. eine neue Korrespondenzbeziehung zu einer syrischen Bank aufzunehmen;
-- c. eine Vertretung, Zweigniederlassung oder Tochtergesellschaft in Syrien zu gründen;
-- d. ein Jointventure mit einer syrischen Bank zu gründen.
-
-<sup>2</sup>
-
-Syrischen Banken ist es verboten:
-
-- a. eine Vertretung zu eröffnen oder eine Zweigniederlassung oder Tochtergesellschaft zu gründen;
-- b. eine Beteiligung oder ein sonstiges Eigentumsrecht an einer Bank zu erwerben.
-
-<sup>3</sup>
-
-Die Verbote nach den Absätzen 1 und 2 gelten nicht:
-
-- a. für Tätigkeiten, einschliesslich Hilfstätigkeiten, die zum Zweck der Unterstützung der syrischen Bevölkerung im Hinblick auf die rasche Erbringung humanitärer Hilfe oder die Unterstützung anderer Tätigkeiten zur Deckung grundlegender menschlicher Bedürfnisse, die Bereitstellung grundlegender Dienstleistungen oder andere zivile Zwecke durchgeführt werden;
-- b. für Tätigkeiten, einschliesslich Hilfstätigkeiten, die zum Zweck der Unterstützung der syrischen Bevölkerung im Hinblick auf den Wiederaufbau, die Stabilisierung, die Wiederherstellung der Wirtschaftstätigkeit, den Aufbau von Institutionen, die Bereitstellung grundlegender Dienstleistungen oder andere zivile Zwecke durchgeführt werden;
-- c.
-  für Tätigkeiten, die in Verbindung mit Folgendem durchgeführt werden:
-  - 1. Einfuhr von Rohöl oder Erdölprodukten aus Syrien, Kauf von Rohöl oder Erdölprodukten aus Syrien oder Transport von Rohöl oder Erdölprodukten aus Syrien,
-  - 2. Beteiligung am Bau oder an der Einrichtung von neuen Kraftwerken zur Stromerzeugung in Syrien,
-  - 3. Gründung eines Joint Ventures mit syrischen Personen, Organisationen oder Einrichtungen, die an der Exploration, Förderung oder Raffination von Rohöl oder dem Bau oder der Einrichtung von neuen Kraftwerken zur Stromerzeugung in Syrien beteiligt sind, Gewährung von Darlehen an diese Personen, Organisationen oder Einrichtungen oder Erwerb oder Ausweitung von Beteiligungen an diesen Personen, Organisationen oder Einrichtungen,
-  - 4. Verkauf, Durchfuhr oder Ausfuhr von Flugturbinenkraftstoffen und Kraftstoffzusätzen an Personen in Syrien oder zur Verwendung in Syrien,
-  - 5. Gewährung des Zugangs zu Schweizer Flughäfen für reine Frachtflüge, die von syrischen Luftverkehrsunternehmen durchgeführt werden,
-  - 6. Ausfuhr von auf die syrische Landeswährung lautenden neuen Banknoten und Münzen an die syrische Zentralbank, und
-  - 7. jegliche technische Hilfe, Vermittlungsdienste, Finanzmittel und finanzielle Unterstützung im Zusammenhang mit den Tätigkeiten nach den Ziffern 1–6.[^27]
-
-###### Art. 13a[^28] Ausnahmen zu humanitären Zwecken
-
-Das SECO kann zur Erfüllung humanitärer Zwecke nach Rücksprache mit den zuständigen Stellen des EDA Ausnahmen von den Verboten nach den Artikeln <br>12–13 bewilligen.
-
-###### Art. 14 Verbote betreffend Versicherungen und Rückversicherungen
-
-<sup>1</sup>
-
-Es ist verboten, Versicherungen und Rückversicherungen abzuschliessen, zu verlängern oder zu erneuern mit:
-
-- a. Syrien oder seiner Regierung oder seinen öffentlichen Einrichtungen, Unternehmen und Agenturen;
-- b. natürlichen oder juristischen Personen oder Organisationen, wenn sie im Namen oder auf Anweisung einer unter Buchstabe a genannten juristischen Person oder Organisation handeln.
-
-<sup>2</sup> Absatz 1 gilt nicht für obligatorische Versicherungen und Haftpflichtversicherungen für syrische Personen oder Organisationen in der Schweiz und für die Bereitstellung von Versicherungen für syrische diplomatische oder konsularische Vertretungen in der Schweiz.
-
-<sup>3</sup> Absatz 1 Buchstabe b gilt nicht für Versicherungen für Privatpersonen und die entsprechenden Rückversicherungen.
-
-<sup>4</sup> Absatz 1 Buchstabe b gilt nicht für Versicherungen oder Rückversicherungen für Eigentümer von Schiffen, Luft- oder Kraftfahrzeugen, die von einer in Absatz 1 Buchstabe a genannten Person oder Organisation gechartert oder angemietet wurden.
-
-<sup>5</sup> Versicherungs- oder Rückversicherungsvereinbarungen, die vor Inkrafttreten dieser Verordnung geschlossen wurden, dürfen erfüllt werden.
+###### Art. 14[^30]
 
 # 4. Abschnitt: Weitere Beschränkungen
 
-###### Art. 15[^29]
+###### Art. 15[^31]
 
-###### Art. 16[^30] Verbot der Erfüllung bestimmter Forderungen
+###### Art. 16[^32] Verbot der Erfüllung bestimmter Forderungen
 
 Es ist verboten, Forderungen zu erfüllen, wenn sie auf einen Vertrag oder ein Geschäft zurückzuführen sind, dessen Durchführung durch Massnahmen nach dieser Verordnung direkt oder indirekt verhindert oder beeinträchtigt wurde; dieses Verbot gilt für Forderungen:
 
 - a. der Regierung Syriens;
-- b.[^31] von in den Anhängen 7 oder 7*a* aufgeführten natürlichen Personen, Unternehmen und Organisationen;
+- b.[^33] von in Anhang 7 aufgeführten natürlichen Personen, Unternehmen und Organisationen;
 - c. von natürlichen Personen, Unternehmen und Organisationen in Syrien;
 - d. von natürlichen Personen, Unternehmen und Organisationen, die im Auftrag oder zugunsten der syrischen Regierung oder von unter den Buchstaben b und c erwähnten Personen, Unternehmen und Organisationen handeln.
 
@@ -280,7 +198,7 @@ Es ist verboten, Forderungen zu erfüllen, wenn sie auf einen Vertrag oder ein G
 
 <sup>2</sup>
 
-Das Staatssekretariat für Migration (SEM)[^32] kann Ausnahmen gewähren:
+Das Staatssekretariat für Migration (SEM)[^34] kann Ausnahmen gewähren:
 
 - a. aus erwiesenen humanitären Gründen;
 - b. zwecks Teilnahme an internationalen Konferenzen oder an einem politischen Dialog betreffend Syrien; oder
@@ -288,7 +206,7 @@ Das Staatssekretariat für Migration (SEM)[^32] kann Ausnahmen gewähren:
 
 # 5. Abschnitt: Vollzug und Strafbestimmungen
 
-###### Art. 18[^33] Kontrolle und Vollzug
+###### Art. 18[^35] Kontrolle und Vollzug
 
 <sup>1</sup> Das SECO überwacht den Vollzug der Zwangsmassnahmen nach den Artikeln 2–9, 10–14 und 16.
 
@@ -298,33 +216,33 @@ Das Staatssekretariat für Migration (SEM)[^32] kann Ausnahmen gewähren:
 
 <sup>4</sup> Das Bundesamt für Kultur überwacht den Vollzug der Zwangsmassnahmen nach Artikel 9*a*.
 
-<sup>5</sup> Die Kontrolle an der Grenze obliegt dem Bundesamt für Zoll und Grenzsicherheit[^34].
+<sup>5</sup> Die Kontrolle an der Grenze obliegt dem Bundesamt für Zoll und Grenzsicherheit[^36].
 
 <sup>6</sup> Die zuständigen Behörden ergreifen auf Anweisung des SECO die für die Sperrung wirtschaftlicher Ressourcen notwendigen Massnahmen, zum Beispiel die Anmerkung einer Verfügungssperre im Grundbuch oder die Pfändung oder Versiegelung von Luxusgütern.
 
 ###### Art. 19 Meldepflichten
 
-<sup>1</sup> Personen und Institutionen, die Gelder halten oder verwalten oder von wirtschaftlichen Ressourcen wissen, von denen anzunehmen ist, dass sie unter die Sperrung nach Artikel 10 Absatz 1 fallen, müssen dies dem SECO unverzüglich melden.[^35]
+<sup>1</sup> Personen und Institutionen, die Gelder halten oder verwalten oder von wirtschaftlichen Ressourcen wissen, von denen anzunehmen ist, dass sie unter die Sperrung nach Artikel 10 Absatz 1 fallen, müssen dies dem SECO unverzüglich melden.[^37]
 
 <sup>2</sup> Die Meldungen müssen die Namen der Begünstigten sowie Angaben zur Art und zum Wert der betreffenden Gelder und wirtschaftlichen Ressourcen enthalten.
 
 ###### Art. 20 Strafbestimmungen
 
-<sup>1</sup> Wer gegen die Artikel 2–17 verstösst, wird nach Artikel 9 EmbG bestraft.
+<sup>1</sup> Wer gegen Artikel 2, 2*a*, 6, 9*a*, 10, 16 oder 17 verstösst, wird nach Artikel 9 EmbG bestraft.[^38]
 
 <sup>2</sup> Wer gegen Artikel 19 verstösst, wird nach Artikel 10 EmbG bestraft.
 
 <sup>3</sup> Verstösse nach den Absätzen 1 und 2 werden vom SECO verfolgt und beurteilt; dieses kann Beschlagnahmungen oder Einziehungen anordnen.
 
-# 6. Abschnitt: Veröffentlichung und Schlussbestimmungen[^36]
+# 6. Abschnitt: Veröffentlichung und Schlussbestimmungen[^39]
 
-###### Art. 20a[^37] Veröffentlichung
+###### Art. 20a[^40] Veröffentlichung
 
-Der Inhalt der Anhänge 7 und 7*a* wird in der Amtlichen Sammlung des Bundesrechts (AS) und in der Systematischen Sammlung des Bundesrechts (SR) nur durch Verweis veröffentlicht.
+Der Inhalt von Anhang 7 wird in der Amtlichen Sammlung des Bundesrechts (AS) und in der Systematischen Sammlung des Bundesrechts (SR) nur durch Verweis veröffentlicht.
 
 ###### Art. 21 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 18. Mai 2011[^38] über Massnahmen gegenüber Syrien wird aufgehoben.
+Die Verordnung vom 18. Mai 2011[^41] über Massnahmen gegenüber Syrien wird aufgehoben.
 
 ###### Art. 22 Inkrafttreten
 
@@ -336,7 +254,7 @@ Anhang 1
 
 # Güter, die zur internen Repression verwendet werden können
 
-- 1 Bomben und Granaten, die nicht von Anhang 1 der Kriegsmaterialverordnung vom 25. Februar 1998[^39] (KMV) und nicht von Anhang 3 der Güterkontrollverordnung vom 3. Juni 2016[^40] (GKV)[^41] erfasst werden.
+- 1 Bomben und Granaten, die nicht von Anhang 1 der Kriegsmaterialverordnung vom 25. Februar 1998[^42] (KMV) und nicht von Anhang 3 der Güterkontrollverordnung vom 3. Juni 2016[^43] (GKV)[^44] erfasst werden.
 - 2
   Fahrzeuge, ausgenommen für die Brandbekämpfung besonders konstruierte Fahrzeuge, wie folgt:
   - 2.1 mit einem Wasserwerfer ausgerüstete Fahrzeuge, besonders konstruiert oder geändert für die Bekämpfung von Ausschreitungen und Unruhen;
@@ -478,58 +396,15 @@ Ausgenommen von den Ziffern 1–3 ist:
 
 Anhang 6
 
-(Art. 8)
-
-# Edelmetalle und Diamanten
-
-| Zolltarifnummer | Beschreibung |
-|---|---|
-| 7102 | Diamanten, auch bearbeitet, jedoch weder montiert noch gefasst |
-| 7106 | Silber (einschliesslich vergoldetes oder platiniertes Silber), in Rohform oder in Form von Halbzeug oder Pulver |
-| 7108 | Gold (einschliesslich platiniertes Gold), in Rohform oder in Form von Halbzeug oder Pulver |
-| 7109 | Goldplattinierungen auf unedlen Metallen oder auf Silber, in Rohform oder in Form von Halbzeug |
-| 7110 | Platin, in Rohform oder in Form von Halbzeug oder Pulver |
-| 7111 | Platinplattierungen auf unedlen Metallen, auf Silber oder auf Gold, in Rohform oder in Form von Halbzeug |
-| 7012 | Abfälle und Schrott, von Edelmetallen oder Edelmetallplattierungen; andere Abfälle und Schrott, Edelmetalle oder Edelmetallverbindungen enthaltend, wie sie hauptsächlich zur Wiedergewinnung von Edelmetallen verwendet werden. |
-
 Anhang 7
 
 (Art. 10 Abs. 1 und 3 Bst. e, 16 Bst. b sowie 17 Abs. 1)
 
-# Natürliche Personen, Unternehmen und Organisationen, gegen die sich die Finanzsanktionen nach Artikel 10 Absatz 1 richten, sowie natürliche Personen mit Ein- und Durchreiseverbot<sup>[^42]</sup>
+# Natürliche Personen, Unternehmen und Organisationen, gegen die sich die Finanzsanktionen nach Artikel 10 Absatz 1 richten, sowie natürliche Personen mit Ein- und Durchreiseverbot<sup>[^45]</sup>
 
 Anhang 7a
 
-(Art. 10 Abs. 1<sup>bis</sup> und 16 Bst. b)
-
-# Unternehmen und Organisationen, gegen die sich die Finanzsanktionen nach Artikel 10 Absatz 1<sup>bis</sup> richten<sup>[^43]</sup>
-
 Anhang 8
-
-(Art. 9)
-
-# Luxusgüter
-
-| Zolltarif-Nr. | Bezeichnung |
-|---|---|
-| 0101 21 | Reinrassige Pferde |
-| ex 1604 31 00, [tab]ex 1604 32 00 | Kaviar und Kaviarersatz; im Falle von Kaviarersatz: mit einem Ver-<br>kaufspreis von mehr als Fr. 25.–/100 g |
-| 2003 90 10 | Trüffel |
-| ex 2204 21 bis [tab]ex 2204 29,[tab]ex 2208, ex 2205 | Wein, Branntwein und andere alkoholhaltige Getränke mit einem <br>Verkaufspreis von mehr als Fr. 65.–/l |
-| ex 2402 10 00 | Zigarren und Zigarillos mit einem Verkaufspreis von mehr als<br>Fr. 15.–/Stück |
-| ex 3303 00 00, [tab]ex 3304,[tab]ex 3307,[tab]ex 3401 | Parfum und Toilettenwasser mit einem Verkaufspreis von mehr als<br>Fr. 90.–/50 ml und Kosmetikartikel, inkl. Schönheits- und Schminkprodukte, mit einem Verkaufspreis von mehr als Fr. 90.–/Stück |
-| ex 4201 00 00, [tab]ex. 4202,[tab]ex. 4205 00 99 | Leder-, Sattler- und Reiseartikel, Handtaschen und ähnliche Artikelmit einem Verkaufspreis von mehr als Fr. 250.–/Stück |
-| ex 4203, [tab]ex 4303,[tab]ex 61, ex 62,[tab]ex 6401, ex 6402,[tab]ex 6403, ex 6404,[tab]ex 6405, ex 6504,[tab]ex 6506 99,[tab]ex 6601 91 00[tab]ex 6601 99 00,[tab]ex 6602 00 00 | Kleidungsstücke, Accessoires und Schuhe mit einem Verkaufspreis von mehr als Fr. 750.–/Stück bzw. Paar |
-| 7101, 7102, 7103, [tab]7104 20, 7104 90,[tab]7105, 7106, 7107,[tab]7108, 7109, 7110,[tab]7111, 7113, 7114,[tab]7115, 7116 | Perlen, Edel- und Schmucksteine, Artikel aus Perlen, Gold- und Silber- schmiedewaren |
-| ex 4907 00, [tab]7118 10,[tab]ex 7118 90 | Münzen und Banknoten, ausgenommen gesetzliche Zahlungsmittel |
-| 7114, ex 7115, [tab]ex 8214, ex 8215,[tab]ex 9307 | Bestecke aus Edelmetallen und mit Edelmetallen überzogene oder<br>plattierte Bestecke |
-| 6911 10, [tab]ex 6912 00 11,[tab]ex 6912 00 90 | Geschirr aus Porzellan, Steingut oder feinen Erden mit einem Ver-<br>kaufspreis von mehr als Fr. 600.–/Stück |
-| ex 7009 91, [tab]ex 7009 92 00,[tab]ex 7010,[tab]ex 7013 22,[tab]ex 7013 33,[tab]ex 7013 41,[tab]ex 7013 91,[tab]ex 7018 10,[tab]ex 7018 90,[tab]ex 7020 00 80,[tab]ex 9405 10 00,[tab]ex 9405 20 00,[tab]ex 9405 50,[tab]ex 9405 91 | Glaswaren aus Bleikristall mit einem Verkaufspreis von mehr als Fr. 250.–/Stück |
-| ex 8603, [tab]ex 8605 00 00,[tab]ex 8702,[tab]ex 8703, ex 8711,[tab]ex 8712 00,[tab]ex 8716 10,[tab]ex 8716 40 00,[tab]ex 8716 80,[tab]ex 8716 90,[tab]ex 8801,[tab]ex 8802 11 00,[tab]ex 8802 12 00,[tab]ex 8802 20 00,[tab]ex 8802 30 00,[tab]ex 8802 40 00,[tab]ex 8805 10,[tab]ex 8901 10,[tab]ex 8903 | Fahrzeuge für Luft-, Strassen- oder Wasserverkehr sowie Teile und Zubehör dazu; im Falle neuer Fahrzeuge: mit einem Verkaufspreis von mehr als Fr. 30 000.–; im Falle gebrauchter Fahrzeuge: mit einem Verkaufspreis von mehr als Fr. 20 000.– |
-| ex 9101, ex 9102, [tab]ex 9103, ex 9104,[tab]ex 9105, ex 9108,[tab]ex 9109, ex 9110,[tab]ex 9111, ex 9112,[tab]ex 9113, ex 9114 | Uhren und Teile davon mit einem Verkaufspreis von mehr als Fr. 1000.–/Stück |
-| 97 | Kunstgegenstände, Sammlungsstücke und Antiquitäten |
-| ex 4015 19 00, [tab]ex 4015 90 00,[tab]ex 6112 20,[tab]ex 6112 31,[tab]ex 6112 39,[tab]ex 6112 41,[tab]ex 6112 49,[tab]ex 6113 00,[tab]ex 6114,[tab]ex 6210 20 00,[tab]ex 6210 30,[tab]ex 6210 40 00,[tab]ex 6210 50,[tab]ex 6211 11,[tab]ex 6211 12,[tab]ex 6211 20,[tab]ex 6211 32 00,[tab]ex 6211 33 00,[tab]ex 6211 39,[tab]ex 6211 42 90,[tab]ex 6211 43 00,[tab]ex 6211 49,[tab]ex 6402 12,[tab]ex 6403 12 00,[tab]ex 6404 11 00,[tab]ex 6404 19 00,[tab]ex 9004 90,[tab]ex 9020,[tab]ex 9506 11,[tab]ex 9506 12,[tab]ex 9506 19 00,[tab]ex 9506 21 00,[tab]ex 9506 29 00,[tab]ex 9506 31 00,[tab]ex 9506 32 00,[tab]ex 9506 39,[tab]ex 9507 | Sportartikel und -ausrüstung für Ski-, Golf- und Wassersport mit einem Verkaufspreis von mehr als Fr. 600.–/Stück |
-| ex 9504 20, [tab]ex 9504 30,[tab]ex 9504 40 00,[tab]ex 9504 90 00 | Artikel und Ausrüstung für Billardspiele, automatische Kegelanlagen (z.B. Bowlingbahnen), Glücksspiele und mit Münzen oder Banknoten betriebene Spiele mit einem Verkaufspreis von mehr als Fr. 600.–/Stück |
 
 Anhang 9
 
@@ -588,10 +463,10 @@ Anhang 10
 [^9]: Eingefügt durch Ziff. I der V vom 11. Febr. 2015 (AS 2015 639). Aufgehoben durch Ziff. I der V vom 7. März 2025, mit Wirkung seit 7. März 2025 um 18.00 Uhr (AS 2025 156).
 [^10]: Aufgehoben durch Ziff. I der V vom 7. März 2025, mit Wirkung seit 7. März 2025 um 18.00 Uhr (AS 2025 156).
 [^11]: Aufgehoben durch Ziff. I der V vom 7. März 2025, mit Wirkung seit 7. März 2025 um 18.00 Uhr (AS 2025 156).
-[^12]: Eingefügt durch Ziff. I der V vom 7. März 2025, in Kraft seit 7. März 2025 um 18.00 Uhr (AS 2025 156).
+[^12]: Aufgehoben durch Ziff. I der V vom 20. Juni 2025, mit Wirkung seit 20. Juni 2025 um 18.00 Uhr (AS 2025 410).
 [^13]: Eingefügt durch Ziff. I der V vom 17. Dez. 2014, in Kraft seit 17. Dez. 2014 (AS 2015 45).
 [^14]: Fassung gemäss Ziff. I der V vom 22. April 2015, in Kraft seit 22. April 2015 (AS 2015 1219).
-[^15]: Eingefügt durch Ziff. I der V vom 7. März 2025, in Kraft seit 7. März 2025 um 18.00 Uhr (AS 2025 156).
+[^15]: Eingefügt durch Ziff. I der V vom 7. März 2025 (AS 2025 156). Aufgehoben durch Ziff. I der V vom 20. Juni 2025, mit Wirkung seit 20. Juni 2025 um 18.00 Uhr (AS 2025 410).
 [^16]: Fassung gemäss Ziff. I der V vom 7. März 2025, in Kraft seit 7. März 2025 um 18.00 Uhr (AS 2025 156).
 [^17]: Eingefügt durch Ziff. I der V vom 16. Okt. 2019 (AS 2019 3429). Fassung gemäss Ziff. I der V vom 3. März 2023, in Kraft seit 3. März 2023 um 18.00 Uhr (AS 2023 109).
 [^18]: Eingefügt durch Ziff. I der V vom 3. März 2023, in Kraft seit 3. März 2023 um 18.00 Uhr (AS 2023 109).
@@ -600,23 +475,25 @@ Anhang 10
 [^21]: Eingefügt durch Ziff. I der V vom 17. Dez. 2014, in Kraft seit 17. Dez. 2014 (AS 2015 45).
 [^22]: Eingefügt durch Ziff. I der V vom 17. Dez. 2014, in Kraft seit 17. Dez. 2014 (AS 2015 45).
 [^23]: Eingefügt durch Ziff. I der V vom 17. Dez. 2014, in Kraft seit 17. Dez. 2014 (AS 2015 45).
-[^24]: Aufgehoben durch Ziff. I der V vom 7. März 2025, mit Wirkung seit 7. März 2025 um 18.00 Uhr (AS 2025 156).
-[^25]: Fassung gemäss Ziff. I der V vom 7. März 2025, in Kraft seit 7. März 2025 um 18.00 Uhr (AS 2025 156).
-[^26]: Eingefügt durch Ziff. I der V vom 17. Dez. 2014, in Kraft seit 17. Dez. 2014 (AS 2015 45).
-[^27]: Eingefügt durch Ziff. I der V vom 7. März 2025, in Kraft seit 7. März 2025 um 18.00 Uhr (AS 2025 156).
-[^28]: Eingefügt durch Ziff. I der V vom 17. Dez. 2014, in Kraft seit 17. Dez. 2014 (AS 2015 45).
-[^29]: Aufgehoben durch Ziff. I der V vom 7. März 2025, mit Wirkung seit 7. März 2025 um 18.00 Uhr (AS 2025 156).
-[^30]: Fassung gemäss Ziff. I der v vom 11. Febr. 2015, in Kraft seit 11. Febr. 2015 (AS 2015 639).
-[^31]: Fassung gemäss Ziff. I der V vom 7. März 2025, in Kraft seit 7. März 2025 um 18.00 Uhr (AS 2025 156).
-[^32]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2015 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
-[^33]: Fassung gemäss Ziff. I der V vom 17. Dez. 2014, in Kraft seit 17. Dez. 2014 (AS 2015 45).
-[^34]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589).
-[^35]: Die Berichtigung vom 15. März 2024 betrifft nur den italienischen Text (AS 2024 107).
-[^36]: Fassung gemäss Ziff. I 18 der V vom 19. Dez. 2012 über die Änd. der Veröffentlichung der Anhänge von Embargoverordnungen, in Kraft seit 1. Febr. 2013 (AS 2013 255).
-[^37]: Eingefügt durch Ziff. I 18 der V vom 19. Dez. 2012 über die Änd. der Veröffentlichung der Anhänge von Embargoverordnungen (AS 2013 255). Fassung gemäss Ziff. I der V vom 7. März 2025, in Kraft seit 7. März 2025 um 18.00 Uhr (AS 2025 156).
-[^38]: [AS 2011 2193, 4483, 4515, 6269; 2012 1209, 2339, 3257]
-[^39]: SR 514.511
-[^40]: SR 946.202.1. Anhang 3 GKV ist abrufbar unter folgender Internetadresse: www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Industrieprodukte und besondere militärische Güter > Rechtliche Grundlagen und Güterlisten.
-[^41]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Juli 2016 angepasst.
-[^42]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2025/156 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
-[^43]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2025/156 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
+[^24]: Fassung gemäss Ziff. I der V vom 20. Juni 2025, in Kraft seit 20. Juni 2025 um 18.00 Uhr (AS 2025 410).
+[^25]: Fassung gemäss Ziff. I der V vom 20. Juni 2025, in Kraft seit 20. Juni 2025 um 18.00 Uhr (AS 2025 410).
+[^26]: Aufgehoben durch Ziff. I der V vom 20. Juni 2025, mit Wirkung seit 20. Juni 2025 um 18.00 Uhr (AS 2025 410).
+[^27]: Eingefügt durch Ziff. I der V vom 17. Dez. 2014 (AS 2015 45). Aufgehoben durch Ziff. I der V vom 20. Juni 2025, mit Wirkung seit 20. Juni 2025 um 18.00 Uhr (AS 2025 410).
+[^28]: Aufgehoben durch Ziff. I der V vom 20. Juni 2025, mit Wirkung seit 20. Juni 2025 um 18.00 Uhr (AS 2025 410).
+[^29]: Eingefügt durch Ziff. I der V vom 17. Dez. 2014 (AS 2015 45). Aufgehoben durch Ziff. I der V vom 20. Juni 2025, mit Wirkung seit 20. Juni 2025 um 18.00 Uhr (AS 2025 410).
+[^30]: Aufgehoben durch Ziff. I der V vom 20. Juni 2025, mit Wirkung seit 20. Juni 2025 um 18.00 Uhr (AS 2025 410).
+[^31]: Aufgehoben durch Ziff. I der V vom 7. März 2025, mit Wirkung seit 7. März 2025 um 18.00 Uhr (AS 2025 156).
+[^32]: Fassung gemäss Ziff. I der v vom 11. Febr. 2015, in Kraft seit 11. Febr. 2015 (AS 2015 639).
+[^33]: Fassung gemäss Ziff. I der V vom 20. Juni 2025, in Kraft seit 20. Juni 2025 um 18.00 Uhr (AS 2025 410).
+[^34]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2015 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+[^35]: Fassung gemäss Ziff. I der V vom 17. Dez. 2014, in Kraft seit 17. Dez. 2014 (AS 2015 45).
+[^36]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589).
+[^37]: Die Berichtigung vom 15. März 2024 betrifft nur den italienischen Text (AS 2024 107).
+[^38]: Fassung gemäss Ziff. I der V vom 20. Juni 2025, in Kraft seit 20. Juni 2025 um 18.00 Uhr (AS 2025 410).
+[^39]: Fassung gemäss Ziff. I 18 der V vom 19. Dez. 2012 über die Änd. der Veröffentlichung der Anhänge von Embargoverordnungen, in Kraft seit 1. Febr. 2013 (AS 2013 255).
+[^40]: Eingefügt durch Ziff. I 18 der V vom 19. Dez. 2012 über die Änd. der Veröffentlichung der Anhänge von Embargoverordnungen (AS 2013 255). Fassung gemäss Ziff. I der V vom 20. Juni 2025, in Kraft seit 20. Juni 2025 um 18.00 Uhr (AS 2025 410).
+[^41]: [AS 2011 2193, 4483, 4515, 6269; 2012 1209, 2339, 3257]
+[^42]: SR 514.511
+[^43]: SR 946.202.1. Anhang 3 GKV ist abrufbar unter folgender Internetadresse: www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Industrieprodukte und besondere militärische Güter > Rechtliche Grundlagen und Güterlisten.
+[^44]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Juli 2016 angepasst.
+[^45]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2025/410 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
