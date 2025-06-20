@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 24"
 title: "Loi sur l’organisation des institutions de droit public"
 lang: "fr"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/246863/fr"
+version: "2025-06-21"
+source: "https://www.lexfind.ch/tolv/253978/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32050"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE A 2 24: Loi sur l’organisation des institutions de droit public (LOIDP)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er janvier 2024
+Dernières modifications au 21 juin 2025
 
 Loi sur l’organisation des
 institutions de droit public
@@ -201,6 +201,16 @@ Cumul de mandats
 4 Le membre du conseil ne peut pas siéger dans plus d’un conseil d’une institution soumise à la présente loi.
 Limitation de la durée du mandat
 5 Il ne peut pas siéger plus de 15 ans dans le même conseil.
+Dérogations pour les membres des exécutifs communaux
+6 L’alinéa 4 n’est pas applicable aux membres des exécutifs communaux lorsqu’ils sont désignés par
+l’Association des communes genevoises ou par des exécutifs communaux, pour autant qu’ils ne siègent pas à
+un autre titre au sein d’un conseil. Toutefois, les membres des exécutifs communaux ne peuvent siéger dans
+plus de 3 conseils.(8)
+7 Les mandats visés à l’alinéa 6 peuvent être exercés au-delà de la limite fixée à l’alinéa 5, mais au maximum
+jusqu’à la fin du mandat communal en cours.(8)
+Source SILGENEVE PUBLIC, 3
+
+rsGE A 2 24: Loi sur l’organisation des institutions de droit public (LOIDP)
 Art. 15(6) Nomination
 1 Le Conseil d’Etat nomme par voie d’arrêté les membres des conseils.
 2 L’arrêté du Conseil d’Etat est rendu public ainsi que la composition du conseil.
@@ -208,10 +218,6 @@ Art. 15(6) Nomination
 non-respect des articles 14, alinéas 4 et 5, et 15C à 21, ainsi que par celles formulées par les communes, le
 personnel de l’institution et les autres entités disposant, de par la loi, d’un droit de proposition, sous réserve des
 articles 14, alinéas 4 et 5, ainsi que 15A à 21.
-Source SILGENEVE PUBLIC, 3
-
-rsGE A 2 24: Loi sur l’organisation des institutions de droit public (LOIDP)
-
 Art. 15A(6) Parité
 1 Le Conseil d’Etat s’assure que la parité des sexes soit atteinte au sein de chaque conseil, à raison de 40% au
 moins du sexe sous-représenté.
@@ -259,7 +265,13 @@ concernées;
 d) n’être l’objet d’aucune inscription au casier judiciaire relative à une condamnation à une peine privative de
 liberté ou à une peine pécuniaire de plus de 180 jours-amende fermes;
 e) ne pas faire l’objet d’un acte de défaut de biens pour non-paiement d’impôt.
-2 Les conditions ci-dessus doivent être remplies durant toute la durée du mandat; à défaut, la personne
+
+Source SILGENEVE PUBLIC, 4
+
+rsGE A 2 24: Loi sur l’organisation des institutions de droit public (LOIDP)
+2 Les
+
+conditions ci-dessus doivent être remplies durant toute la durée du mandat; à défaut, la personne
 concernée perd de plein droit la qualité de membre du conseil avec effet au jour de la disparition de l’une des
 conditions précitées.
 3 Les candidats fournissent tout document utile au Conseil d’Etat, respectivement au Grand Conseil, afin de
@@ -269,9 +281,6 @@ Art. 17
 Incompatibilités
 De par la loi
 1 La qualité de membre d’un conseil est incompatible avec celles :
-Source SILGENEVE PUBLIC, 4
-
-rsGE A 2 24: Loi sur l’organisation des institutions de droit public (LOIDP)
 a) de membre du Conseil d’Etat, de chancelier d’Etat ou de vice-chancelier d’Etat;
 b) de député au Grand Conseil. Cette restriction s’applique uniquement aux établissements de droit public
 principaux définis à l’article 3, alinéa 1, de la présente loi ainsi qu’à la fondation de droit public définie à
@@ -323,7 +332,11 @@ l’institution concernée que par leur comportement général.
 2 Ils se doivent de remplir tous les devoirs de leur fonction consciencieusement et avec diligence, en vue du
 bon accomplissement des tâches et missions de l’institution.
 3 Ils doivent éviter tout conflit d’intérêts dans cette activité.
+Source SILGENEVE PUBLIC, 5
+
+rsGE A 2 24: Loi sur l’organisation des institutions de droit public (LOIDP)
 4 Ainsi, les membres du conseil, quel que soit leur mode de nomination, ne doivent être, ni directement ni
+
 indirectement, fournisseurs de l’institution ou chargés de travaux pour le compte de celle-ci.
 Art. 20
 Récusation
@@ -332,11 +345,7 @@ s’appliquent aux membres des conseils.
 2 Si un motif de récusation est réalisé, le membre concerné doit en informer immédiatement le président du
 conseil. Dans ce cas, il ne participe pas aux délibérations et aux prises de décisions; il ne reçoit pas les
 documents y relatifs.
-Source SILGENEVE PUBLIC, 5
-
-rsGE A 2 24: Loi sur l’organisation des institutions de droit public (LOIDP)
 3 En cas de conflit d’intérêts durable, le membre doit démissionner.
-
 Art. 21
 Assiduité aux séances
 1 Les membres des conseils doivent assister assidûment aux travaux du conseil et demeurer disponibles pour
@@ -389,7 +398,11 @@ Séances
 une nouvelle séance est convoquée. Le conseil peut alors délibérer valablement, quel que soit le nombre des
 membres présents.
 5 Les décisions sont prises à la majorité des voix exprimées. En cas d'égalité, le président départage.
+Source SILGENEVE PUBLIC, 6
+
+rsGE A 2 24: Loi sur l’organisation des institutions de droit public (LOIDP)
 6 Les délibérations du conseil sont constatées par des procès-verbaux.
+
 Art. 26
 Représentant du Conseil d’Etat
 1 Un membre du Conseil d’Etat, ou un représentant désigné par ce dernier, peut participer aux séances du
@@ -397,14 +410,8 @@ conseil avec voix consultative.
 2 Il reçoit l'ensemble des documents remis au conseil.
 3 Il rapporte au Conseil d’Etat.
 Art. 27
-
 Publicité
-Source SILGENEVE PUBLIC, 6
-
-rsGE A 2 24: Loi sur l’organisation des institutions de droit public (LOIDP)
-1 Les
-
-séances des conseils entrant dans le champ d’application de la présente loi, ainsi que celles des
+1 Les séances des conseils entrant dans le champ d’application de la présente loi, ainsi que celles des
 commissions, sous-commissions ou groupes de travail en dépendant, ne sont pas publiques; elles se déroulent
 à huis clos si la loi le permet.
 2 Ni le conseil, ni les commissions, sous-commissions ou groupes de travail en dépendant, ni les personnes
@@ -461,8 +468,13 @@ compétences pour autoriser de telles opérations. Le Conseil d’Etat est autor
 l’institution; l’autorisation du Grand Conseil est nécessaire pour la garantie des emprunts dépassant 50 millions
 de francs.
 Art. 32
+
 Projet de budget
+Source SILGENEVE PUBLIC, 7
+
+rsGE A 2 24: Loi sur l’organisation des institutions de droit public (LOIDP)
 1 Le projet de budget des institutions est soumis à l’approbation du Conseil d’Etat sauf dans le cas où la loi
+
 spéciale prévoit une approbation par le Grand Conseil.(3)
 2 Le Conseil d’Etat peut fixer des exigences de forme relatives à l’élaboration du projet de budget. Ces
 exigences peuvent être différentes selon les institutions.
@@ -470,11 +482,7 @@ Art. 33
 Etats financiers
 1 Les états financiers sont établis conformément à la loi sur la gestion administrative et financière de l'Etat, du
 4 octobre 2013.
-Source SILGENEVE PUBLIC, 7
-
-rsGE A 2 24: Loi sur l’organisation des institutions de droit public (LOIDP)
 2 Les états financiers des entités faisant partie du périmètre de consolidation au sens de l’article 58, lettre h, de
-
 la loi sur la gestion administrative et financière de l’Etat, du 4 octobre 2013, sont approuvés par le Grand Conseil
 sous la forme de projets de loi présentés par le Conseil d’Etat.
 3 Les états financiers des autres entités sont soumis à l’approbation du Conseil d’Etat, qui en informe le Grand
@@ -533,6 +541,9 @@ Art. 39
 Représentant du personnel
 Le Conseil d’Etat fixe par voie réglementaire les modalités de l’élection du représentant du personnel. Ce
 représentant perd sa qualité de membre du conseil s’il cesse son activité au sein de l’institution concernée.
+Source SILGENEVE PUBLIC, 8
+
+rsGE A 2 24: Loi sur l’organisation des institutions de droit public (LOIDP)
 Art. 40
 Compétences
 1 Le conseil est le pouvoir supérieur de l’institution.
@@ -542,9 +553,6 @@ ainsi qu'à l'exercice de la surveillance de l'institution;
 b) il désigne son vice-président;
 c) il définit, par règlement, le pouvoir de signature et de représentation de ses membres;
 d) il organise le fonctionnement général de l’institution;
-Source SILGENEVE PUBLIC, 8
-
-rsGE A 2 24: Loi sur l’organisation des institutions de droit public (LOIDP)
 e) il fixe la politique immobilière, décide des opérations d’acquisition et d’aliénation d’immeubles, sous réserve
 des compétences dévolues au Grand Conseil et au Conseil d’Etat en application de l’article 98 de la
 constitution de la République et canton de Genève, du 14 octobre 2012;
@@ -609,6 +617,9 @@ Les organes des institutions sont :
 a) le conseil d’administration, le conseil de fondation ou la commission administrative;
 b) la direction ou le secrétariat;
 c) l’organe de révision.
+Source SILGENEVE PUBLIC, 9
+
+rsGE A 2 24: Loi sur l’organisation des institutions de droit public (LOIDP)
 
 Chapitre II
 
@@ -619,11 +630,7 @@ Art. 47
 Composition
 1 La composition du conseil d’administration est régie par la loi spéciale relative à chaque institution.
 2 Le Conseil d’Etat nomme les membres et désigne le président.
-Source SILGENEVE PUBLIC, 9
-
-rsGE A 2 24: Loi sur l’organisation des institutions de droit public (LOIDP)
 3 Le Conseil d’Etat fixe par voie réglementaire les modalités de l’élection du représentant du personnel. Ce
-
 représentant perd sa qualité de membre du conseil s’il cesse son activité au sein de l’institution concernée.
 Art. 48
 Compétences
@@ -682,7 +689,12 @@ registre du commerce effectuent les démarches nécessaires.
 service de la législation de la chancellerie d’Etat leurs statuts et autres prescriptions autonomes.
 3 Les articles 14, alinéa 4 (cumul de mandats), 16 (conditions de nomination) et 17 (incompatibilités) ne
 s’appliquent pas aux membres des conseils déjà nommés lors de l’entrée en vigueur de la présente loi.
+
+Source SILGENEVE PUBLIC, 10
+
+rsGE A 2 24: Loi sur l’organisation des institutions de droit public (LOIDP)
 4 Les membres d’un conseil, en fonction lors de l’entrée en vigueur de la présente loi, et qui ont atteint la limite
+
 prévue à l’article 14, alinéa 5, ou l’atteindront d’ici au renouvellement suivant peuvent poursuivre leur mandat
 jusqu’à ce prochain renouvellement. Ils ne peuvent plus être élus au sein du même conseil par la suite.
 5 Dans un délai de 6 mois après l'entrée en vigueur de la présente loi, les membres des conseils transmettent
@@ -691,14 +703,11 @@ jusqu’à ce prochain renouvellement. Ils ne peuvent plus être élus au sein d
 jusqu'au premier renouvellement intégral suivant l'entrée en vigueur de la présente loi.
 7 Pour les institutions au bénéfice d’un contrat de prestations, l’article 35, alinéa 1, ne prend effet qu’au 1er
 janvier de l’année suivant le renouvellement d’un éventuel contrat de prestations; pour les autres institutions, si
-Source SILGENEVE PUBLIC, 10
-
-rsGE A 2 24: Loi sur l’organisation des institutions de droit public (LOIDP)
 la présente loi n’entre pas en vigueur un 1er janvier, l’article 35, alinéa 2, prend effet au 1er janvier de l’année
 qui suit l’entrée en vigueur de la présente loi.(1)
 8 L’article 33 s’applique dès l’exercice comptable suivant l’année de l’entrée en vigueur de la présente loi.
 Modification du 24 novembre 2022
-9 Les mandats des personnes nommées à partir du 1 er décembre 2018 et encore en fonction lors de l’entrée en
+9 Les mandats des personnes nommées à partir du 1er décembre 2018 et encore en fonction lors de l’entrée en
 vigueur de la loi modifiant la loi sur les commissions officielles, du 24 novembre 2022, sont prolongés jusqu’au
 31 janvier 2024.(6)
 10 L’article 15C ne s’applique qu’après le renouvellement complet des mandats au sein des conseils suivant
@@ -723,6 +732,7 @@ n. : 15A, 15B, 15C, 15D, 55/10;
 n.t. : 15
 7. n.t. : 17/1b;
 a. : 3/1s (d. : 3/1t-w >> 3/1s-v)
+8. n. : 14/6, 14/7
 
 Date
 d'adoption
@@ -754,5 +764,9 @@ vigueur
 22.09.2023
 
 01.01.2024
+
+10.04.2025
+
+21.06.2025
 
 Source SILGENEVE PUBLIC, 11
