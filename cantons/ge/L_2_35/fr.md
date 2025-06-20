@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 2 35"
 title: "Loi sur l’organisation des Services industriels de Genève"
 lang: "fr"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/249949/fr"
+version: "2025-06-21"
+source: "https://www.lexfind.ch/tolv/253964/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31448"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE L 2 35: Loi sur l’organisation des Services industriels de Genève (LSIG)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er janvier 2025
+Dernières modifications au 21 juin 2025
 
 Loi sur l’organisation des
 Services industriels de Genève
@@ -61,7 +61,7 @@ de télécommunications, et passer toute convention destinée à faciliter et ga
 et en énergie et proposer au Conseil d’Etat tout contrat concernant le traitement des déchets ou des eaux
 polluées provenant de l’extérieur du canton de Genève ou devant être traitées à l’extérieur de celui-ci.(9)
 Zone de desserte
-7 La zone de desserte des Services industriels comprend l'ensemble du territoire du canton de Genève.(16)
+7 La zone de desserte des Services industriels comprend l'ensemble du territoire du canton de Genève. (16)
 Art. 1A(16) Rétribution de l'électricité provenant d'énergies renouvelables
 1 Les installations nouvelles et existantes, au sens de la législation fédérale sur l'énergie, situées dans la zone
 de desserte des Services industriels et utilisant l'énergie solaire, l'énergie géothermique, l'énergie éolienne,
@@ -149,12 +149,10 @@ rsGE L 2 35: Loi sur l’organisation des Services industriels de Genève (LSIG)
 a) 1 membre de chaque parti représenté au Grand Conseil, désigné par ce dernier;
 b) 4 membres par le Conseil d’Etat;(23)
 c) 4 membres par le Conseil municipal de la Ville de Genève;
-d) 1 membre choisi en son sein par le Conseil administratif de la Ville de Genève;
-e) 3 membres par les conseillers municipaux des autres communes, choisis au sein d’exécutifs communaux,
-dont un par ceux de la rive droite, un par ceux des communes entre Arve et lac et un par ceux des
-communes entre Arve et Rhône. Leur mode d’élection est déterminé par un règlement du Conseil d’Etat;
+d) 1 membre par l’exécutif de la Ville de Genève;(26)
+e) 3 membres par l’Association des communes genevoises, choisis au sein d’exécutifs communaux; (26)
 f) 4 membres faisant partie du personnel des Services industriels, élus par l’ensemble de ce personnel selon
-les dispositions prévues par la loi sur l’organisation des institutions de droit public, du 22 septembre 2017.(23)
+les dispositions prévues par la loi sur l’organisation des institutions de droit public, du 22 septembre 2017. (23)
 [Art. 7, 8, 9, 10, 11, 12, 13, 14, 15](23)
 Art. 16(23) Attributions
 En plus des attributions confiées par la loi sur l’organisation des institutions de droit public, du 22 septembre
@@ -196,7 +194,7 @@ Séances
 1 Le bureau se réunit aussi souvent qu’il est nécessaire pour la bonne marche des Services industriels et
 l’exécution des affaires dont il est chargé.(3)
 2 Il est convoqué par le président ou, à son défaut, par le vice-président.
-3 Il doit aussi être convoqué si deux de ses membres le demandent. (3)
+3 Il doit aussi être convoqué si deux de ses membres le demandent.(3)
 4 Il ne peut valablement délibérer que si 3 membres au moins sont présents.
 5 Les décisions sont prises à la majorité des administrateurs présents. En cas d’égalité, la voix du président est
 prépondérante.
@@ -211,12 +209,13 @@ Chapitre IIIA
 (23)
 
 Direction générale
+
+Art. 20A(3) Composition et mode de nomination
 Source SILGENEVE PUBLIC, 3
 
 rsGE L 2 35: Loi sur l’organisation des Services industriels de Genève (LSIG)
-
-Art. 20A(3) Composition et mode de nomination
 1 Sous l’autorité du conseil d’administration et de son bureau, les Services industriels sont dirigés par une
+
 direction générale, présidée par le directeur général et dont la composition est définie par le conseil
 d’administration.(23)
 2 Les membres de la direction générale sont nommés et révoqués par le conseil d’administration. (23)
@@ -266,7 +265,7 @@ Budgets
 1 Les budgets annuels d’exploitation et d’investissement des Services industriels doivent être établis et transmis
 par le conseil d’administration avant le 15 septembre au Conseil d’Etat. Ils sont accompagnés d’un rapport
 explicatif.
-2 La présentation de ces budgets au Grand Conseil fait l’objet d’un projet de la loi proposé par le Conseil d’Etat.(24)
+2 La présentation de ces budgets au Grand Conseil fait l’objet d’un projet de la loi proposé par le Conseil d’Etat. (24)
 3 Le Grand Conseil doit se prononcer sur ces budgets le 30 novembre au plus tard. (24)
 Art. 27
 Opérations hors budget
@@ -276,12 +275,12 @@ Art. 28
 Résultat annuel d’exploitation
 1 Des recettes d’exploitation et des autres revenus sont déduits :
 a) les dépenses d’exploitation;
-Source SILGENEVE PUBLIC, 4
-
-rsGE L 2 35: Loi sur l’organisation des Services industriels de Genève (LSIG)
 b) les dépenses d’administration générale;
 c) les dépenses de renouvellement;
 d) les charges financières;
+Source SILGENEVE PUBLIC, 4
+
+rsGE L 2 35: Loi sur l’organisation des Services industriels de Genève (LSIG)
 e) les redevances dues à l’Etat, à la Ville de Genève et autres communes genevoises pour l’utilisation du
 domaine public;
 f) les amortissements;(23)
@@ -337,12 +336,15 @@ Autorisation
 se conforment aux dispositions légales et réglementaires en vigueur. Ils doivent dans chaque cas obtenir la
 concession, la permission ou l’autorisation de l’autorité cantonale ou communale qui administre le domaine
 public.
+Art. 33
+
+Modification de l’état des choses
+
 Source SILGENEVE PUBLIC, 5
 
 rsGE L 2 35: Loi sur l’organisation des Services industriels de Genève (LSIG)
-Art. 33
-Modification de l’état des choses
 1 En cas d’établissement, de déplacement, de correction ou d’élargissement de routes ou d’autres ouvrages du
+
 domaine public, les Services industriels supportent les frais de transfert ou de modification de leurs
 constructions, installations et aménagements.
 2 Si ces derniers existent depuis moins de 10 ans et que leur transfert ou leur modification ne peuvent être
@@ -370,7 +372,7 @@ Art. 37
 Grand Conseil
 Sont soumis à l’approbation du Grand Conseil :
 a) les budgets annuels d’exploitation et d’investissement. Le référendum ne peut s’exercer contre la loi y
-relative, ni prise dans son ensemble, ni dans l’une ou l’autre de ses rubriques;(24)
+relative, ni prise dans son ensemble, ni dans l’une ou l’autre de ses rubriques; (24)
 b) les états financiers et le rapport annuel de gestion, conformément à la procédure prévue par l'article 66, lettre
 b, chiffre 4, de la loi portant règlement du Grand Conseil de la République et canton de Genève, du
 13 septembre 1985;(24)
@@ -381,7 +383,7 @@ Sont soumis à l’approbation du Conseil d’Etat :
 a) les tarifs pour l’utilisation du réseau, les droits de raccordement et la fourniture de l’électricité, du gaz
 naturel, de l’énergie thermique sur les réseaux thermiques structurants et de l’eau potable, les tarifs des
 taxes d’élimination des déchets, selon la loi sur la gestion des déchets, du 20 mai 1999, ainsi que les tarifs
-de la taxe annuelle d’épuration des eaux selon la loi sur les eaux, du 5 juillet 1961; (25)
+de la taxe annuelle d’épuration des eaux selon la loi sur les eaux, du 5 juillet 1961;(25)
 b) (5)
 c) les dépenses d’investissement hors budget ou les engagements ayant de tels effets prévus à l’article 27;
 d) les emprunts excédant en montant ou en durée les normes fixées à l’article 29, alinéa 2;
@@ -549,6 +551,7 @@ chap. VI du titre II), 34, 35, 36, 37/a
 24. n. : 26/2, 26/3, (d. : 37/a-b >> 37/b-c)
 37/a
 25. n.t. : 38/a
+26. n.t. : 6/d, 6/e
 
 01.01.2011
 
@@ -573,7 +576,9 @@ chap. VI du titre II), 34, 35, 36, 37/a
 26.01.2019
 
 03.09.2021
+10.04.2025
 
 01.01.2025
+21.06.2025
 
 Source SILGENEVE PUBLIC, 8
