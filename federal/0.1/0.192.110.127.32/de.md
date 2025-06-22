@@ -4,8 +4,8 @@ sr: "0.192.110.127.32"
 eli: "https://fedlex.data.admin.ch/eli/cc/1970/116_118_118"
 title: "Vereinbarung vom 1. Juli 1959 über die Privilegien und Immunitäten der Internationalen Atomenergie-Agentur"
 lang: "de"
-version: "2023-11-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/116_118_118/20231115/de/xml/fedlex-data-admin-ch-eli-cc-1970-116_118_118-20231115-de-xml-3.xml"
+version: "2025-06-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/116_118_118/20250623/de/xml/fedlex-data-admin-ch-eli-cc-1970-116_118_118-20250623-de-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Vereinbarung <br>über die Privilegien und Immunitäten der Internationalen <br>
 
 Vom Direktionskomitee genehmigt am 1. Juli 1959 <br>Von der Bundesversammlung genehmigt am 18. Juni 1969[^1] <br>Schweizerische Annahmeurkunde hinterlegt am 16. September 1969 <br>In Kraft getreten für die Schweiz am 16. September 1969
 
-(Stand am 15. November 2023)
+(Stand am 23. Juni 2025)
 
 In der Erwägung, dass Artikel XV.C. des Statuts der Internationalen Atomenergie‑Agentur[^2] bestimmt, dass die Rechtsfähigkeit und die Privilegien und Immunitäten, die in dem genannten Artikel erwähnt sind, gesondert in einer oder mehreren Vereinbarungen zwischen der Agentur, die zu diesem Zwecke von dem nach den Weisungen des Direktionskomitees handelnden Generaldirektor vertreten wird, und den Mitgliedern festgelegt werden;
 
@@ -275,7 +275,7 @@ Diese Vereinbarung bleibt zwischen der Agentur und jedem Mitglied, das eine Anna
 
 Auf Verlangen eines Drittels der Vertragsstaaten dieser Vereinbarung zieht das Direktionskomitee der Agentur die Genehmigung von Änderungen in Erwägung. Vom Komitee genehmigte Änderungen treten in Kraft, sobald sie nach dem in Abschnitt 38 vorgesehenen Verfahren angenommen worden sind.
 
-Geltungsbereich am 15. November 2023
+Geltungsbereich am 23. Juni 2025
 
 | Vertragsstaaten | Ratifikation Nachfolge-<br>erklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -290,6 +290,7 @@ Geltungsbereich am 15. November 2023
 | Bosnien und Herzegowina* | 11. Juni | 2009 | 11. Juni | 2009 |
 | Brasilien | 13. Juni | 1966 | 13. Juni | 1966 |
 | Bulgarien* | 17. Juni | 1968 | 17. Juni | 1968 |
+| Burkina Faso* | 28. März | 2025 | 28. März | 2025 |
 | Brunei* | 19. März | 2018 | 19. März | 2018 |
 | Chile* | 8. Dezember | 1987 | 8. Dezember | 1987 |
 | China* | 16. Juli | 1984 | 16. Juli | 1984 |
@@ -297,6 +298,7 @@ Geltungsbereich am 15. November 2023
 | Dänemark* | 14. März | 1962 | 14. März | 1962 |
 | Deutschland* | 4. August | 1960 | 4. August | 1960 |
 | Ecuador | 16. April | 1969 | 16. April | 1969 |
+| El Salvador* | 22. März | 2024 | 22. März | 2024 |
 | Eritrea* | 13. März | 2020 | 13. März | 2020 |
 | Estland | 12. Februar | 1992 | 12. Februar | 1992 |
 | Finnland | 29. Juli | 1960 | 29. Juli | 1960 |
@@ -327,6 +329,7 @@ Geltungsbereich am 15. November 2023
 | Lesotho | 16. September | 2019 | 16. September | 2019 |
 | Lettland | 5. Januar | 2000 | 5. Januar | 2000 |
 | Libanon | 13. April | 2022 | 13. April | 2022 |
+| Liberia | 18. September | 2024 | 18. September | 2024 |
 | Litauen | 28. Februar | 2001 | 28. Februar | 2001 |
 | Luxemburg* | 24. März | 1972 | 24. März | 1972 |
 | Marokko* | 30. März | 1977 | 30. März | 1977 |
@@ -355,6 +358,7 @@ Geltungsbereich am 15. November 2023
 | Portugal* | 27. November | 2006 | 27. November | 2006 |
 | Rumänien* | 7. Oktober | 1970 | 7. Oktober | 1970 |
 | Russland* | 1. Juli | 1966 | 1. Juli | 1966 |
+| Saudi-Arabien* | 7. August | 2024 | 7. August | 2024 |
 | Schweden | 8. September | 1961 | 8. September | 1961 |
 | Schweiz* | 16. September | 1969 | 16. September | 1969 |
 | Senegal | 15. Dezember | 2006 | 15. Dezember | 2006 |
@@ -364,6 +368,7 @@ Geltungsbereich am 15. November 2023
 | Slowakei | 10. Februar | 1993 N | 27. September | 1993 |
 | Slowenien | 7. Juli | 1992 N | 21. September | 1992 |
 | Spanien | 21. Mai | 1984 | 21. Mai | 1984 |
+| Sri Lanka* | 5. Juli | 2024 | 5. Juli | 2024 |
 | St. Kitts und Nevis | 12. Juni | 2023 | 12. Juni | 2023 |
 | Südafrika* | 13. September | 2002 | 13. September | 2002 |
 | Syrien | 18. Dezember | 1989 | 18. Dezember | 1989 |
@@ -378,8 +383,7 @@ Geltungsbereich am 15. November 2023
 | Vereinigtes Königreich | 19. September | 1961 | 19. September | 1961 |
 | Vietnam | 31. Juli | 1969 | 31. Juli | 1969 |
 | Zypern | 27. Juli | 1983 | 27. Juli | 1983 |
-| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die englischen Texte können auf der Internetseite der Internationalen Atomenergie-Organisation (IAEA): www.iaea.org/ > Resources > Treaties eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
-| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die englischen Texte können auf der Internetseite der Internationalen Atomenergie-Organisation (IAEA): www.iaea.org/ > Resources > Treaties eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
+| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Internationalen Atomenergie-Organisation (IAEA): www.iaea.org/publications/documents eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
 
 Vorbehalte und Erklärungen
 
