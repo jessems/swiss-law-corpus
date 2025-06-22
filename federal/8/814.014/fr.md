@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/449"
 title: "Ordonnance du 3 juin 2005 sur les émoluments de l'Office fédéral de l'environnement (Ordonnance sur les émoluments de l'OFEV, OEmol-OFEV)"
 short: "OEmol-OFEV"
 lang: "fr"
-version: "2025-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/449/20250501/fr/xml/fedlex-data-admin-ch-eli-cc-2005-449-20250501-fr-xml.xml"
+version: "2025-06-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/449/20250623/fr/xml/fedlex-data-admin-ch-eli-cc-2005-449-20250623-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les émoluments de l’Office fédéral de l’environnement
 
 (Ordonnance sur les émoluments de l’OFEV, OEmol-OFEV)[^1]
 
-du 3 juin 2005 (État le 1<sup>er</sup> mai 2025)
+du 3 juin 2005 (État le 23 juin 2025)
 
 Le Conseil fédéral suisse,
 
@@ -109,7 +109,7 @@ Annexe
 | b. prises de position nécessitant un investissement important | 2000 |
 | c. prises de position nécessitant un investissement très important | selon l’investissement, mais au maximum 20 000 |
 | – loi fédérale du 1<sup>er</sup> juillet 1966 sur la protection de la nature et du paysage[^15] <br>(art. 3, al. 4) |  |
-| – loi fédérale du 21 décembre 1948 sur l’aviation[^16]<br>(art. 42, al. 3) |  |
+| – loi fédérale du 21 décembre 1948 sur l’aviation[^16]<br>(art. 36*c* et 37) |  |
 | – ordonnance du 14 novembre 1973 sur l’aviation[^17]<br>(art. 86, al. 1) |  |
 | – loi fédérale du 7 octobre 1983 sur la protection de l’environnement <br>(art. 41, al. 2) |  |
 | – ordonnance du 19 octobre 1988 relative à l’étude de l’impact sur l’environnement[^18] <br>(art. 12, al. 2) |  |
