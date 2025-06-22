@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "832.33"
 title: "Arrêté fixant la liste des établissements médico-sociaux (EMS) du Canton de Neuchâtel admis à pratiquer à charge de l’assurance obligatoire des soins"
 lang: "fr"
-version: "2025-05-27"
-source: "https://www.lexfind.ch/tolv/254427/fr"
+version: "2025-06-23"
+source: "https://www.lexfind.ch/tolv/254573/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11586"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ du Canton de Neuchâtel admis à pratiquer à charge de
 l’assurance obligatoire des soins
 
 État au
-27 mai 2025
+23 juin 2025
 
 Le Conseil d’État de la République et Canton de Neuchâtel,
 vu la loi fédérale sur l'assurance-maladie (LAMal), du 18 mars 19941) ;
@@ -83,9 +83,9 @@ Art. 5 1Le nombre de lits ou de places fixé dans l’annexe pour chaque EMS ou
 foyer de jour devant être considéré comme une décision individuelle, chaque
 institution est habilitée à déposer un recours devant le Tribunal administratif
 fédéral au sens de l'article 53 LAMal, pour ce qui le concerne.
-2
-
 Le recours est dépourvu d’effet suspensif.
+
+2
 
 Émoluments
 
@@ -100,11 +100,11 @@ Art. 7
 
 Le présent arrêté prend effet au du 1er janvier 2023.
 
-2
-
 Il remplace l’arrêté fixant la liste des établissements médico-sociaux (EMS) du
 Canton de Neuchâtel admis à pratiquer à charge de l’assurance obligatoire des
 soins, du 21 décembre 20206), dont l’échéance est fixée au 31 décembre 2022 ;
+2
+
 3
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
@@ -118,15 +118,15 @@ FO 2020 N° 22
 
 832.33
 
-Annexe à l'arrêté modifiant l’arrêté fixant la liste des établissements médico-sociaux (EMS) du
-canton de Neuchâtel admis à pratiquer à charge de l'assurance obligatoire des soins7)
+Annexe à l'arrêté modifiant l’arrêté fixant la liste des établissements médico-sociaux (EMS) du canton de
+Neuchâtel admis à pratiquer à charge de l'assurance obligatoire des soins7)
 
-om de l’établissement
+Nom de l’établissement
 
 7)
 
-Nombre de
-lits d’EMS
+Nombre de lits
+d’EMS
 
 Clairval
 
@@ -138,7 +138,7 @@ Dubied-Piaget
 
 Foyer du Bonheur
 
-15
+16
 
 Home des Bayards
 
@@ -164,10 +164,9 @@ Fondation La Résidence
 64
 35
 
-Nombre de
-places
-d'accueil de
-jour LAMAL
+Nombre de places
+d'accueil de jour
+LAMAL
 
 Remarques
 
@@ -180,11 +179,11 @@ Remarques
 21
 13
 83
-22
+23
 39
 161
 
-Teneur selon A du 5 mars 2025 (FO 2025 N° 10) avec effet immédiat
+Teneur selon A du 5 mars 2025 (FO 2025 N° 10) avec effet immédiat et A du 23 juin 2025 (FO 2025 N° 26) avec effet immédiat
 
 3
 
@@ -204,12 +203,12 @@ Nom de l’établissement
 24
 9
 80
-118
+119
 36
-Nombre de
-lits d’EMS
+Nombre de lits
+d’EMS
 
-Foyer de jour Á la Belle Vie (Résidence)
+Foyer de jour À la Belle Vie (Résidence)
 Foyer de jour La Belle Escapade (Escale)
 Foyer de jour L'Esprit de Famille
 Foyer de jour Le Temps Présent
@@ -219,40 +218,37 @@ Bellevue
 
 22
 36
-37
+39
 
 Carpe Diem
 
 57
 
 Castel
-Cèdres
 Chantevent
 Charmettes
 Clos
 Clos-Brochet
-Colombe
 Ermitage
 Fontanette
 Foyer de la Côte
+Foyer de l'Armée du Salut
+Lorraine
 
 66
-0
 35
 114
 21
-78
-0
+80
 21
 39
 62
+31
+45
 
-Dès le 1.5.2025
-
-Nombre de
-places
-d'accueil de
-jour LAMAL
+Nombre de places
+d'accueil de jour
+LAMAL
 17
 10
 12
@@ -260,14 +256,8 @@ jour LAMAL
 
 Remarques
 
-Dès le 15.07.2024
-
-Dès le 31.08.2024
-
 832.33
 
-Foyer de l'Armée du Salut
-Lorraine
 Myosotis
 Perlaz
 Pommiers
@@ -280,14 +270,11 @@ Foyer de jour Au 10b (Charmettes)
 Foyer de jour La Fontanette
 Foyer de jour L'Air DuPeyrou (Ligue pulmonaire)
 Nom de l’établissement
-Foyer de jour Les Trois Portes
 Foyer de jour Les Cerisiers (Clos-Brochet)
 Foyer du Parc
 Foyer Handicap
 Foyer Vert-Bois
 
-31
-45
 23
 28
 10
@@ -295,24 +282,20 @@ Foyer Vert-Bois
 38
 60
 65
-49
-
-Nombre de
-lits d’EMS
-
+50
 17
 12
 13
-Nombre de
-places
-d'accueil de
-jour LAMAL
-0
-20
+Nombre de lits
+d’EMS
+
+Nombre de places
+d'accueil de jour
+LAMAL
 
 Remarques
-Fermeture le 01.04.2024
 
+20
 32
 61
 19
