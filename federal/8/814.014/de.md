@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/449"
 title: "Verordnung vom 3. Juni 2005 über die Gebühren des Bundesamtes für Umwelt (Gebührenverordnung BAFU, GebV-BAFU)"
 short: "GebV-BAFU"
 lang: "de"
-version: "2025-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/449/20250501/de/xml/fedlex-data-admin-ch-eli-cc-2005-449-20250501-de-xml.xml"
+version: "2025-06-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/449/20250623/de/xml/fedlex-data-admin-ch-eli-cc-2005-449-20250623-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Gebühren des Bundesamtes für Umwelt
 
 (Gebührenverordnung BAFU, GebV-BAFU)[^1]
 
-vom 3. Juni 2005 (Stand am 1. Mai 2025)
+vom 3. Juni 2005 (Stand am 23. Juni 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -109,7 +109,7 @@ Anhang
 | b. aufwändige Stellungnahmen | 2000 |
 | c. sehr aufwändige Stellungnahmen nach Aufwand, höchstens aber | 20 000 |
 | – Bundesgesetz vom 1. Juli 1966[^15] über den Natur- und Heimatschutz <br>(Art. 3 Abs. 4) |  |
-| – Luftfahrtgesetz vom 21. Dezember 1948[^16] <br>(Art. 42 Abs. 3) |  |
+| – Luftfahrtgesetz vom 21. Dezember 1948[^16] <br>(Art. 36*c* und 37) |  |
 | – Luftfahrtverordnung vom 14. November 1973[^17] <br>(Art. 86 Abs. 1) |  |
 | – Umweltschutzgesetz vom 7. Oktober 1983<br>(Art. 41 Abs. 2) |  |
 | – Verordnung vom 19. Oktober 1988[^18] über die Umweltverträglichkeitsprüfung <br>(Art. 12 Abs. 2) |  |

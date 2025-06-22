@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/449"
 title: "Ordinanza del 3 giugno 2005 sugli emolumenti dell'Ufficio federale dell'ambiente (Ordinanza sugli emolumenti dell'UFAM, OE-UFAM)"
 short: "OE-UFAM"
 lang: "it"
-version: "2025-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/449/20250501/it/xml/fedlex-data-admin-ch-eli-cc-2005-449-20250501-it-xml.xml"
+version: "2025-06-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/449/20250623/it/xml/fedlex-data-admin-ch-eli-cc-2005-449-20250623-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sugli emolumenti dell’Ufficio federale dell’ambiente
 
 (Ordinanza sugli emolumenti dell’UFAM; OE-UFAM)[^1]
 
-del 3 giugno 2005 (Stato 1° maggio 2025)
+del 3 giugno 2005 (Stato 23 giugno 2025)
 
 Il Consiglio federale svizzero,
 
@@ -111,7 +111,7 @@ Allegato
 | b. pareri che richiedono un certo dispendio | 2000 |
 | c. pareri che richiedono molto dispendio | secondo il dispendio, ma al massimo 20 000 |
 | – legge federale del 1° luglio 1966[^15] sulla protezione della natura e del paesaggio<br>(art. 3 cpv. 4) |  |
-| – legge federale del 21 dicembre 1948[^16] sulla navigazione aerea<br>(art. 42 cpv. 3) |  |
+| – legge federale del 21 dicembre 1948[^16] sulla <br>navigazione aerea<br>(art. 36*c* e 37) |  |
 | – ordinanza del 14 novembre 1973[^17] sulla navigazione aerea<br>(art. 86 cpv. 1) |  |
 | – legge federale del 7 ottobre 1983 sulla protezione dell’ambiente<br>(art. 41 cpv. 2) |  |
 | – ordinanza del 19 ottobre 1988[^18] concernente l’esame dell’impatto sull’ambiente<br>(art. 12 cpv. 2) |  |
