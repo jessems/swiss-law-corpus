@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/63"
 title: "Protocollo comune del 21 settembre 1988 relativo all’applicazione della Convenzione di Vienna e della Convenzione di Parigi"
 lang: "it"
-version: "2022-04-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/63/20220407/it/xml/fedlex-data-admin-ch-eli-cc-2022-63-20220407-it-xml-2.xml"
+version: "2025-06-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/63/20250623/it/xml/fedlex-data-admin-ch-eli-cc-2022-63-20250623-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Protocollo comune<br>relativo all’applicazione della Convenzione di Vienna<br>
 
 Concluso a Vienna il 21 settembre 1988[^1]<br>Approvato dall’Assemblea federale il 13 giugno 2008[^2]<br>Strumento di ratifica depositato dalla Svizzera il 7 gennaio 2022<br>Entrato in vigore per la Svizzera il 7 aprile 2022
 
-(Stato 7 aprile 2022)
+(Stato 23 giugno 2025)
 
 Traduzione
 
@@ -110,43 +110,47 @@ Fatto a Vienna, il ventuno settembre millenovecentoottantotto.
 
 (Seguono le firme)
 
-Campo d’applicazione il 25 gennaio 2022
+Campo d’applicazione il 23 giugno 2025
 
 | Stati partecipanti | Ratifica<br>Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
-| Benin <sup>a</sup> | 18 settembre | 2019 A | 18 dicembre | 2019 |
-| Bulgaria <sup>a</sup> | 24 agosto | 1994 A | 24 novembre | 1994 |
-| Camerun <sup>a</sup> | 28 ottobre | 1991 | 27 aprile | 1992 |
-| Cile <sup>a</sup> | 23 novembre | 1989 | 27 aprile | 1992 |
-| Croazia <sup>a</sup> | 10 maggio | 1994 A | 10 agosto | 1994 |
-| Danimarca <sup>b</sup> <sup>c</sup> | 26 maggio | 1989 | 27 aprile | 1992 |
-| Egitto <sup>a</sup> | 10 agosto | 1989 | 27 aprile | 1992 |
-| Emirati Arabi Uniti <sup>a</sup> | 29 agosto | 2012 A | 29 novembre | 2012 |
-| Estonia <sup>a</sup> | 9 maggio | 1994 A | 9 agosto | 1994 |
-| Finlandia <sup>b</sup> | 3 ottobre | 1994 | 3 gennaio | 1995 |
+| Belgio* <sup>a</sup> | 17 luglio | 2024 | 17 ottobre | 2024 |
+| Benin <sup>b</sup> | 18 settembre | 2019 A | 18 dicembre | 2019 |
+| Bulgaria <sup>b</sup> | 24 agosto | 1994 A | 24 novembre | 1994 |
+| Camerun <sup>b</sup> | 28 ottobre | 1991 | 27 aprile | 1992 |
+| Cile <sup>b</sup> | 23 novembre | 1989 | 27 aprile | 1992 |
+| Croazia <sup>b</sup> | 10 maggio | 1994 A | 10 agosto | 1994 |
+| Danimarca <sup>a</sup> <sup>c</sup> | 26 maggio | 1989 | 27 aprile | 1992 |
+| Egitto <sup>b</sup> | 10 agosto | 1989 | 27 aprile | 1992 |
+| Emirati Arabi Uniti <sup>b</sup> | 29 agosto | 2012 A | 29 novembre | 2012 |
+| Estonia <sup>b</sup> | 9 maggio | 1994 A | 9 agosto | 1994 |
+| Finlandia <sup>a</sup> | 3 ottobre | 1994 | 3 gennaio | 1995 |
 | Francia* <sup>b</sup> | 30 aprile | 2014 | 30 luglio | 2014 |
-| Germania <sup>b</sup> | 13 giugno | 2001 | 13 settembre | 2001 |
-| Ghana <sup>a</sup> | 30 luglio | 2020 A | 30 ottobre | 2020 |
-| Grecia <sup>b</sup> | 16 maggio | 2001 | 16 agosto | 2001 |
-| Italia <sup>b</sup> | 31 luglio | 1991 | 27 aprile | 1992 |
-| Lettonia <sup>a</sup> | 15 marzo | 1995 A | 15 giugno | 1995 |
-| Lituania <sup>a</sup> | 20 settembre | 1993 A | 20 dicembre | 1993 |
-| Montenegro <sup>a</sup> | 14 febbraio | 2019 A | 14 maggio | 2019 |
-| Norvegia <sup>b</sup> | 11 marzo | 1991 | 27 aprile | 1992 |
-| Paesi Bassi <sup>b</sup> <sup>d</sup> | 1° agosto | 1991 | 27 aprile | 1992 |
-| Polonia <sup>a</sup> | 23 gennaio | 1990 A | 27 aprile | 1992 |
-| Repubblica Ceca <sup>a</sup> | 24 marzo | 1994 A | 24 giugno | 1994 |
-| Romania <sup>a</sup> | 29 dicembre | 1992 A | 29 marzo | 1993 |
-| Saint Vincent e Grenadine <sup>a</sup> | 18 settembre | 2001 A | 18 dicembre | 2001 |
-| Slovacchia <sup>a</sup> | 7 marzo | 1995 A | 7 giugno | 1995 |
-| Slovenia <sup>b</sup> | 27 gennaio | 1995 A | 27 aprile | 1995 |
-| Svezia <sup>b</sup> | 27 gennaio | 1992 | 27 aprile | 1992 |
-| Svizzera* <sup>b</sup> | 7 gennaio | 2022 | 7 aprile | 2022 |
-| Turchia <sup>b</sup> | 26 marzo | 2007 | 26 giugno | 2007 |
-| Ucraina <sup>a</sup> | 24 marzo | 2000 A | 24 giugno | 2000 |
-| Ungheria <sup>a</sup> | 26 marzo | 1990 | 27 aprile | 1992 |
-| Uruguay <sup>a</sup> | 28 luglio | 2009 A | 28 ottobre | 2009 |
-| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU, ad eccezione di quelle della Svizzera. I testi in inglese si possono consultare sul sito internet dell’Agenzia internazionale per l’energia atomica (AIEA): www.iaea.org > Topics > Nuclear safety and security > Governmental, legal and regulatory framework > Conventions > Nuclear liability conventions o richiedere alla Direzione del diritto internazionale pubblico (DDIP), Sezione dei trattati internazionali, 3003 Berna.<sup>a</sup> Questo Stato è Parte contraente della Conv. di Vienna del 21 mag. 1963 relativa alla responsabilità civile in materia di danni nucleari.<sup>b</sup> Questo Stato è Parte contraente della Conv. del 29 lug. 1960 sulla responsabilità civile nel campo dell’energia nucleare, emendata dal Prot. addizionale del 28 gen. 1964, dal Prot. del 16 nov. 1982 e dal Prot. del 12 feb. 2004.<sup>c</sup> Il Prot. non si applica alle Isole Faeröer.<sup>d</sup> Al Regno in Europa.[tab] |  |  |  |  |
+| Germania <sup>a</sup> | 13 giugno | 2001 | 13 settembre | 2001 |
+| Ghana <sup>b</sup> | 30 luglio | 2020 A | 30 ottobre | 2020 |
+| Grecia <sup>a</sup> | 16 maggio | 2001 | 16 agosto | 2001 |
+| Italia <sup>a</sup> | 31 luglio | 1991 | 27 aprile | 1992 |
+| Lettonia <sup>b</sup> | 15 marzo | 1995 A | 15 giugno | 1995 |
+| Lituania <sup>b</sup> | 20 settembre | 1993 A | 20 dicembre | 1993 |
+| Marocco <sup>b</sup> | 6 maggio | 2022 | 6 agosto | 2022 |
+| Montenegro <sup>b</sup> | 14 febbraio | 2019 A | 14 maggio | 2019 |
+| Norvegia <sup>a</sup> | 11 marzo | 1991 | 27 aprile | 1992 |
+| Paesi Bassi <sup>a</sup> <sup>d</sup> | 1° agosto | 1991 | 27 aprile | 1992 |
+| Polonia <sup>b</sup> | 23 gennaio | 1990 A | 27 aprile | 1992 |
+| Repubblica Ceca <sup>b</sup> | 24 marzo | 1994 A | 24 giugno | 1994 |
+| Romania <sup>b</sup> | 29 dicembre | 1992 A | 29 marzo | 1993 |
+| Saint Vincent e Grenadine <sup>b</sup> | 18 settembre | 2001 A | 18 dicembre | 2001 |
+| Slovacchia <sup>b</sup> | 7 marzo | 1995 A | 7 giugno | 1995 |
+| Slovenia <sup>a</sup> | 27 gennaio | 1995 A | 27 aprile | 1995 |
+| Spagna <sup>a</sup> | 19 maggio | 2025 | 19 agosto | 2025 |
+| Svezia <sup>a</sup> | 27 gennaio | 1992 | 27 aprile | 1992 |
+| Svizzera* <sup>a</sup> | 7 gennaio | 2022 | 7 aprile | 2022 |
+| Turchia <sup>a</sup> | 26 marzo | 2007 | 26 giugno | 2007 |
+| Ucraina <sup>b</sup> | 24 marzo | 2000 A | 24 giugno | 2000 |
+| Ungheria <sup>b</sup> | 26 marzo | 1990 | 27 aprile | 1992 |
+| Uruguay <sup>b</sup> | 28 luglio | 2009 A | 28 ottobre | 2009 |
+| Zimbabwe <sup>b</sup> | 25 settembre | 2023 A | 25 dicembre | 2023 |
+| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU, ad eccezione di quelle della Svizzera. I testi in inglese si possono consultare sul sito internet dell’Agenzia internazionale per l’energia atomica (AIEA): www.iaea.org > Topics > Nuclear safety and security > Governmental, legal and regulatory framework > Conventions > Nuclear liability conventions o richiedere alla Direzione del diritto internazionale pubblico (DDIP), Sezione dei trattati internazionali, 3003 Berna.<sup>a</sup> Questo Stato è parte contraente della Conv. del 29 lug. 1960 sulla responsabilità civile nel campo dell’energia nucleare, emendata dal Prot. addizionale del 28 gen. 1964, dal Prot. del 16 nov. 1982 e dal Prot. del 12 fe. 2004.<sup>b</sup> Questo Stato è parte contraente della Conv. di Vienna del 21 mag. 1963 sulla responsabilità civile per danni nucleari.<sup>c</sup> Il Prot. non si applica alle Isole Faeröer.<sup>d</sup> Al Regno in Europa. |  |  |  |  |
 
 Svizzera
 
