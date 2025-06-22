@@ -4,8 +4,8 @@ sr: "0.748.710.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/42"
 title: "Protocole additionnel du 10 septembre 2010 à la Convention pour la répression de la capture illicite d'aéronefs"
 lang: "fr"
-version: "2024-08-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/42/20240808/fr/xml/fedlex-data-admin-ch-eli-cc-2018-42-20240808-fr-xml-2.xml"
+version: "2025-06-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/42/20250623/fr/xml/fedlex-data-admin-ch-eli-cc-2018-42-20250623-fr-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Protocole additionnel<br>à la Convention pour la répression de la capture illi
 
 Conclu à Pékin le 10 septembre 2010<br>Approuvé par l’Assemblée fédérale le 20 juin 2014[^1]<br>Instrument d’adhésion déposé par la Suisse le 11 décembre 2014<br>Entré en vigueur pour la Suisse le 1<sup>er</sup> janvier 2018
 
-(État le 8 août 2024)
+(État le 23 juin 2025)
 
 Les États parties au présent Protocole,
 
@@ -281,7 +281,7 @@ Fait à Pékin le 10 septembre 2010 en langues française, anglaise, arabe, chin
 
 (Suivent les signatures)
 
-Champ d’application le 8 août 2024
+Champ d’application le 23 juin 2025
 
 | États parties | Ratification<br>Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -298,12 +298,14 @@ Champ d’application le 8 août 2024
 | Congo (Brazzaville) | 1<sup>er</sup> octobre | 2014 A | 1<sup>er</sup> janvier | 2018 |
 | Côte d’Ivoire* | 20 mars | 2015 A | 1<sup>er</sup> janvier | 2018 |
 | Cuba* | 20 décembre | 2012 A | 1<sup>er</sup> janvier | 2018 |
+| Émirats arabes unis | 22 mai | 2025 A | 1<sup>er</sup> juillet | 2025 |
 | Eswatini | 23 novembre | 2016 A | 1<sup>er</sup> janvier | 2018 |
 | Finlande* | 28 juin | 2021 A | 1<sup>er</sup> août | 2021 |
 | France | 15 décembre | 2016 | 1<sup>er</sup> janvier | 2018 |
 | Gabon | 24 septembre | 2019 A | 1<sup>er</sup> novembre | 2019 |
 | Gambie | 30 novembre | 2015 | 1<sup>er</sup> janvier | 2018 |
 | Ghana | 4 juin | 2018 | 1<sup>er</sup> août | 2018 |
+| Guinée équatoriale | 13 novembre | 2024 | 1<sup>er</sup> janvier | 2025 |
 | Guyana | 26 février | 2013 A | 1<sup>er</sup> janvier | 2018 |
 | Honduras | 23 août | 2021 A | 1<sup>er</sup> octobre | 2021 |
 | Inde | 30 janvier | 2019 | 1<sup>er</sup> mars | 2019 |
@@ -315,6 +317,7 @@ Champ d’application le 8 août 2024
 | Mongolie | 3 juillet | 2024 | 1<sup>er</sup> septembre | 2024 |
 | Mozambique | 17 août | 2016 A | 1<sup>er</sup> janvier | 2018 |
 | Myanmar | 20 mars | 2013 A | 1<sup>er</sup> janvier | 2018 |
+| Namibie* | 17 juillet | 2024 A | 1<sup>er</sup> septembre | 2024 |
 | Oman | 15 août | 2023 A | 1<sup>er</sup> octobre | 2023 |
 | Ouganda | 28 novembre | 2017 | 1<sup>er</sup> janvier | 2018 |
 | Panama | 9 octobre | 2015 | 1<sup>er</sup> janvier | 2018 |
@@ -327,11 +330,13 @@ Champ d’application le 8 août 2024
 | Roumanie | 22 juin | 2018 | 1<sup>er</sup> août | 2018 |
 | Russie | 6 octobre | 2022 A | 1<sup>er</sup> décembre | 2022 |
 | Rwanda | 9 décembre | 2021 A | 1<sup>er</sup> février | 2022 |
+| Saint-Kitts-et-Nevis | 28 mars | 2025 A | 1<sup>er</sup> mai | 2025 |
 | Sainte-Lucie* | 12 septembre | 2012 | 1<sup>er</sup> janvier | 2018 |
 | Seychelles | 15 décembre | 2021 A | 1<sup>er</sup> février | 2022 |
 | Sierra Leone | 25 novembre | 2015 | 1<sup>er</sup> janvier | 2018 |
 | Singapour* | 20 juillet | 2022 A | 1<sup>er</sup> septembre | 2022 |
 | Slovaquie* | 30 novembre | 2023 A | 1<sup>er</sup> janvier | 2024 |
+| Somalie | 1<sup>er</sup> avril | 2025 A | 1<sup>er</sup> juin | 2025 |
 | Suède* | 12 juillet | 2018 A | 1<sup>er</sup> septembre | 2018 |
 | Suisse | 11 décembre | 2014 A | 1<sup>er</sup> janvier | 2018 |
 | Tunisie* | 2 avril | 2024 A | 1<sup>er</sup> juin | 2024 |
