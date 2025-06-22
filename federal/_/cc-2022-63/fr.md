@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/63"
 title: "Protocole commun du 21 septembre 1988 relatif à l’application de la Convention de Vienne et de la Convention de Paris"
 lang: "fr"
-version: "2022-04-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/63/20220407/fr/xml/fedlex-data-admin-ch-eli-cc-2022-63-20220407-fr-xml-2.xml"
+version: "2025-06-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/63/20250623/fr/xml/fedlex-data-admin-ch-eli-cc-2022-63-20250623-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Protocole commun<br>relatif à l’application de la Convention de Vienne et de 
 
 Conclu à Vienne le 21 septembre 1988[^1]<br>Approuvé par l’Assemblée fédérale le 13 juin 2008[^2]<br>Instrument de ratification déposé par la Suisse le 7 janvier 2022<br>Entré en vigueur pour la Suisse le 7 avril 2022
 
-(Etat le 7 avril 2022)
+(État le 23 juin 2025)
 
 Texte original
 
@@ -110,17 +110,21 @@ Fait à Vienne, le vingt et un septembre mil neuf cent quatre-vingt-huit.
 
 (Suivent les signatures)
 
-Champ d’application le 25 janvier 2022
+Champ d’application le 23 juin 2025
 
 | États parties | Ratification<br>Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Allemagne <sup>a</sup> | 13 juin | 2001 | 13 septembre | 2001 |
+| Belgique* <sup>a</sup> | 17 juillet | 2024 | 17 octobre | 2024 |
 | Bulgarie <sup>b</sup> | 24 août | 1994 A | 24 novembre | 1994 |
 | Bénin <sup>b</sup> | 18 septembre | 2019 A | 18 décembre | 2019 |
 | Cameroun <sup>b</sup> | 28 octobre | 1991 | 27 avril | 1992 |
 | Chili <sup>b</sup> | 23 novembre | 1989 | 27 avril | 1992 |
 | Croatie <sup>b</sup> | 10 mai | 1994 A | 10 août | 1994 |
 | Danemark <sup>a</sup> <sup>d</sup> | 26 mai | 1989 | 27 avril | 1992 |
+| Égypte <sup>b</sup> | 10 août | 1989 | 27 avril | 1992 |
+| Émirats arabes unis <sup>b</sup> | 29 août | 2012 A | 29 novembre | 2012 |
+| Espagne <sup>a</sup> | 19 mai | 2025 | 19 août | 2025 |
 | Estonie <sup>b</sup> | 9 mai | 1994 A | 9 août | 1994 |
 | Finlande <sup>a</sup> | 3 octobre | 1994 | 3 janvier | 1995 |
 | France* <sup>a</sup> | 30 avril | 2014 | 30 juillet | 2014 |
@@ -130,6 +134,7 @@ Champ d’application le 25 janvier 2022
 | Italie <sup>a</sup> | 31 juillet | 1991 | 27 avril | 1992 |
 | Lettonie <sup>b</sup> | 15 mars | 1995 A | 15 juin | 1995 |
 | Lituanie <sup>b</sup> | 20 septembre | 1993 A | 20 décembre | 1993 |
+| Maroc <sup>b</sup> | 6 mai | 2022 | 6 août | 2022 |
 | Monténégro <sup>b</sup> | 14 février | 2019 A | 14 mai | 2019 |
 | Norvège <sup>a</sup> | 11 mars | 1991 | 27 avril | 1992 |
 | Pays-Bas <sup>a</sup> <sup>c</sup> | 1<sup>er</sup> août | 1991 | 27 avril | 1992 |
@@ -144,8 +149,7 @@ Champ d’application le 25 janvier 2022
 | Turquie <sup>a</sup> | 26 mars | 2007 | 26 juin | 2007 |
 | Ukraine <sup>b</sup> | 24 mars | 2000 A | 24 juin | 2000 |
 | Uruguay <sup>b</sup> | 28 juillet | 2009 A | 28 octobre | 2009 |
-| Égypte <sup>b</sup> | 10 août | 1989 | 27 avril | 1992 |
-| Émirats arabes unis <sup>b</sup> | 29 août | 2012 A | 29 novembre | 2012 |
+| Zimbabwe <sup>b</sup> | 25 septembre | 2023 A | 25 décembre | 2023 |
 | * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO, à l’exception de celles de la Suisse. Les textes en anglais pourront être consultés à l’adresse du site Internet de l’Agence internationale de l’énergie atomique (AIEA): www.iaea.org > Thèmes > La sûreté et la sécurité nucléaires > Le cadre gouvernemental, juridique et réglementaire > Les conventions > Conventions sur la responsabilité nuclaire ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Cet État est partie contractante de la Convention du 29 juillet 1960 sur la responsabilité civile dans le domaine de l’énergie nucléaire, amendée par le protocole additionnel du 28 janvier 1964, par le protocole du 16 novembre 1982 et par le protocole du 12 février 2004.<sup>b</sup> Cet État est partie contractante de la Convention de Vienne du 21 mai 1963 relative à la responsabilité civile en matière de dommages nucléaires.<sup>c</sup> Pour le Royaume en Europe.<sup>d</sup> Le Protocole ne s’applique pas aux îles Féroé. |  |  |  |  |
 
 Suisse
