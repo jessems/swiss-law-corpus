@@ -4,8 +4,8 @@ sr: "0.192.110.127.32"
 eli: "https://fedlex.data.admin.ch/eli/cc/1970/116_118_118"
 title: "Accord du 1<sup>er</sup> juillet 1959 sur les privilèges et immunités de l'Agence internationale de l'énergie atomique"
 lang: "fr"
-version: "2023-11-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/116_118_118/20231115/fr/xml/fedlex-data-admin-ch-eli-cc-1970-116_118_118-20231115-fr-xml-3.xml"
+version: "2025-06-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/116_118_118/20250623/fr/xml/fedlex-data-admin-ch-eli-cc-1970-116_118_118-20250623-fr-xml.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument d’acceptation déposé par la Suisse le 16 septembre 1969
 
 Entré en vigueur pour la Suisse le 16 septembre 1969
 
-(État le 15 novembre 2023)
+(État le 23 juin 2025)
 
 Attendu que le par. C de l’Art. XV du Statut de l’Agence internationale de l’énergie atomique[^2] dispose que la capacité juridique et les privilèges et immunités mentionnés dans ledit Article doivent être définis dans un accord ou des accords distincts qui seront conclus entre l’Agence, représentée à cette fin par le Directeur général agissant conformément aux instructions du Conseil des gouverneurs, et ses Membres;
 
@@ -274,13 +274,14 @@ Le présent Accord reste en vigueur entre l’Agence et tout Membre qui a dépos
 
 A la demande d’un tiers des États parties au présent Accord, le Conseil des gouverneurs de l’Agence examine s’il y a lieu d’approuver des amendements audit Accord. Les amendements approuvés par le Conseil entrent en vigueur après leur acceptation conformément à la procédure prévue à la section 38.
 
-Champ d’application le 15 novembre 2023
+Champ d’application le 23 juin 2025
 
-| États parties | Ratification Déclaration de succession (S) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Afrique du Sud* | 13 septembre | 2009 | 13 septembre | 2002 |
 | Albanie | 10 avril | 2003 | 10 avril | 2003 |
 | Allemagne* | 4 août | 1960 | 4 août | 1960 |
+| Arabie Saoudite* | 7 août | 2024 | 7 août | 2024 |
 | Argentine | 15 octobre | 1963 | 15 octobre | 1963 |
 | Australie | 9 mai | 1986 | 9 mai | 1986 |
 | Bélarus* | 2 décembre | 1966 | 2 décembre | 1966 |
@@ -291,6 +292,7 @@ Champ d’application le 15 novembre 2023
 | Brésil | 13 juin | 1966 | 13 juin | 1966 |
 | Brunéi* | 19 mars | 2018 | 19 mars | 2018 |
 | Bulgarie* | 17 juin | 1968 | 17 juin | 1968 |
+| Burkina Faso* | 28 mars | 2025 | 28 mars | 2025 |
 | Cameroun | 22 septembre | 1988 | 22 septembre | 1988 |
 | Canada* | 15 juin | 1966 | 15 juin | 1966 |
 | Chili* | 8 décembre | 1987 | 8 décembre | 1987 |
@@ -305,6 +307,7 @@ Champ d’application le 15 novembre 2023
 | Cuba* | 24 août | 1982 | 24 août | 1982 |
 | Danemark* | 14 mars | 1962 | 14 mars | 1962 |
 | égypte | 12 février | 1963 | 12 février | 1963 |
+| El Salvador* | 22 mars | 2024 | 22 mars | 2024 |
 | équateur | 16 avril | 1969 | 16 avril | 1969 |
 | Érythrée* | 13 mars | 2020 | 13 mars | 2020 |
 | Espagne | 21 mai | 1984 | 21 mai | 1984 |
@@ -329,6 +332,7 @@ Champ d’application le 15 novembre 2023
 | Lesotho | 16 septembre | 2019 | 16 septembre | 2019 |
 | Lettonie | 5 janvier | 2000 | 5 janvier | 2000 |
 | Liban | 13 avril | 2022 | 13 avril | 2022 |
+| Libéria | 18 septembre | 2024 | 18 septembre | 2024 |
 | Lituanie | 28 février | 2001 | 28 février | 2001 |
 | Luxembourg* | 24 mars | 1972 | 24 mars | 1972 |
 | Maroc* | 30 mars | 1977 | 30 mars | 1977 |
@@ -366,6 +370,7 @@ Champ d’application le 15 novembre 2023
 | Singapour* | 19 juillet | 1973 | 19 juillet | 1973 |
 | Slovaquie | 10 février | 1993 S | 27 septembre | 1993 |
 | Slovénie | 7 juillet | 1992 S | 21 septembre | 1992 |
+| Sri Lanka* | 5 juillet | 2024 | 5 juillet | 2024 |
 | Suède | 8 septembre | 1961 | 8 septembre | 1961 |
 | Suisse* | 16 septembre | 1969 | 16 septembre | 1969 |
 | Syrie | 18 décembre | 1989 | 18 décembre | 1989 |
@@ -377,7 +382,7 @@ Champ d’application le 15 novembre 2023
 | Uruguay | 17 mars | 2023 | 17 mars | 2023 |
 | Vietnam | 31 juillet | 1969 | 31 juillet | 1969 |
 | Zimbabwe | 25 septembre | 2023 | 25 septembre | 2023 |
-| * Réserves et déclarations;Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au RO. Les textes en anglais peuvent être consultés à l’adresse du site Internet de l’Agence internationale de l’énergie atomique (AIEA): www.iaea.org > Resources > Treaties, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
+| * Réserves et déclarations;Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au RO. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet de l’Agence internationale de l’énergie atomique (AIEA) www.iaea.org/publications/documents ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
 
 Réserves et déclarations
 
