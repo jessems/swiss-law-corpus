@@ -4,8 +4,8 @@ sr: "0.748.710.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/42"
 title: "Protocollo addizionale del 10 settembre 2010 alla Convenzione per la repressione della cattura illecita di aeromobili"
 lang: "it"
-version: "2024-08-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/42/20240808/it/xml/fedlex-data-admin-ch-eli-cc-2018-42-20240808-it-xml-2.xml"
+version: "2025-06-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/42/20250623/it/xml/fedlex-data-admin-ch-eli-cc-2018-42-20250623-it-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Protocollo addizionale<br>alla Convenzione per la repressione<br>della cattura i
 
 Concluso a Pechino il 10 settembre 2010<br>Approvato dall’Assemblea federale il 20 giugno 2014[^1]<br>Strumento di adesione depositato dalla Svizzera l’11 dicembre 2014<br>Entrato in vigore per la Svizzera il 1° gennaio 2018
 
-(Stato 8 agosto 2024)
+(Stato 23 giugno 2025)
 
 Gli Stati Parte al presente Protocollo,
 
@@ -281,13 +281,13 @@ Fatto a Pechino il 10 settembre 2010, nelle lingue francese, inglese, araba, cin
 
 (Seguono le firme)
 
-Campo d’applicazione l’8 agosto 2024
+Campo d’applicazione il 23 giugno 2025
 
 | Stati partecipanti | Ratifica<br>Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
-| Bahrein | 26 ottobre | 2017 A | 1° gennaio | 2018 |
 | Angola | 11 dicembre | 2023 | 1° febbraio | 2024 |
 | Arabia Saudita* | 10 giugno | 2021 | 1° agosto | 2021 |
+| Bahrein | 26 ottobre | 2017 A | 1° gennaio | 2018 |
 | Benin | 27 ottobre | 2017 | 1° gennaio | 2018 |
 | Botswana | 30 aprile | 2021 A | 1° giugno | 2021 |
 | Burkina Faso | 24 settembre | 2019 | 1° novembre | 2019 |
@@ -299,6 +299,7 @@ Campo d’applicazione l’8 agosto 2024
 | Côte d’Ivoire* | 20 marzo | 2015 A | 1° gennaio | 2018 |
 | Cuba* | 20 dicembre | 2012 A | 1° gennaio | 2018 |
 | Dominicana, Repubblica | 22 marzo | 2013 | 1° gennaio | 2018 |
+| Emirati Arabi Uniti | 22 maggio | 2025 A | 1° luglio | 2025 |
 | Eswatini | 23 novembre | 2016 A | 1° gennaio | 2018 |
 | Finlandia* | 28 giugno | 2021 A | 1° agosto | 2021 |
 | Francia | 15 dicembre | 2016 | 1° gennaio | 2018 |
@@ -306,6 +307,7 @@ Campo d’applicazione l’8 agosto 2024
 | Gambia | 30 novembre | 2015 | 1° gennaio | 2018 |
 | Germania* | 21 marzo | 2022 | 1° maggio | 2022 |
 | Ghana | 4 giugno | 2018 A | 1° agosto | 2018 |
+| Guinea Equatoriale | 13 novembre | 2024 | 1° gennaio | 2025 |
 | Guyana | 26 febbraio | 2013 A | 1° gennaio | 2018 |
 | Honduras | 23 agosto | 2021 A | 1° ottobre | 2021 |
 | India | 30 gennaio | 2019 | 1° marzo | 2019 |
@@ -317,6 +319,7 @@ Campo d’applicazione l’8 agosto 2024
 | Mongolia | 3 luglio | 2024 | 1° settembre | 2024 |
 | Mozambico | 17 agosto | 2016 A | 1° gennaio | 2018 |
 | Myanmar | 20 marzo | 2013 A | 1° gennaio | 2018 |
+| Namibia* | 17 luglio | 2024 A | 1° settembre | 2024 |
 | Oman | 15 agosto | 2023 A | 1° ottobre | 2023 |
 | Paesi Bassi* | 17 marzo | 2016 | 1° gennaio | 2018 |
 | Parte caraibica (Bonaire,<br> Sant’Eustachio e Saba)* | 17 marzo | 2016 | 1° gennaio | 2018 |
@@ -326,11 +329,13 @@ Campo d’applicazione l’8 agosto 2024
 | Romania | 22 giugno | 2018 | 1° agosto | 2018 |
 | Ruanda | 9 dicembre | 2021 A | 1° febbraio | 2022 |
 | Russia | 6 ottobre | 2022 A | 1° dicembre | 2022 |
+| Saint Kitts e Nevis | 28 marzo | 2025 A | 1° maggio | 2025 |
 | Saint Lucia* | 12 settembre | 2012 | 1° gennaio | 2018 |
 | Seychelles | 15 dicembre | 2021 A | 1° febbraio | 2022 |
 | Sierra Leone | 25 novembre | 2015 | 1° gennaio | 2018 |
 | Singapore* | 20 luglio | 2022 A | 1° settembre | 2022 |
 | Slovacchia* | 30 novembre | 2023 A | 1° gennaio | 2024 |
+| Somalia | 1° aprile | 2025 A | 1° giugno | 2025 |
 | Svezia* | 12 luglio | 2018 A | 1° settembre | 2018 |
 | Svizzera | 11 dicembre | 2014 A | 1° gennaio | 2018 |
 | Tunisia* | 2 aprile | 2024 A | 1° giugno | 2024 |
@@ -338,7 +343,7 @@ Campo d’applicazione l’8 agosto 2024
 | Turkmenistan | 17 giugno | 2019 A | 1° agosto | 2019 |
 | Uganda | 28 novembre | 2017 | 1° gennaio | 2018 |
 | Uruguay* | 13 marzo | 2024 A | 1° maggio | 2024 |
-| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione dell’aviazione civile internazionale: www.icao.int > Français > Au sujet de l’OACI > Direction des affaires juridiques et des relations extérieures > Recueil des traités > Liste actualisée des parties aux traités de droit aérien oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> Non si applica alle Regioni amministrative speciali di Hong Kong e Macao.[tab] |  |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione dell’aviazione civile internazionale (OACI): www.icao.int > Français > Au sujet de l’OACI > Direction des affaires juridiques et des relations extérieures > Recueil des traités > Liste actualisée des parties aux traités de droit aérien oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> Non si applica alle Regioni amministrative speciali di Hong Kong e Macao. |  |  |  |  |
 
 [^1]: Art. 1 cpv. 1 lett. b del DF del 20 giu. 2014 (RU 2018 257).
 [^2]: RS 0.748.710.2
