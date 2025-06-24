@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/151"
 title: "Ordonnance du 4 mars 2022 instituant des mesures en lien avec la situation en Ukraine"
 lang: "fr"
-version: "2025-06-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/151/20250603/fr/xml/fedlex-data-admin-ch-eli-cc-2022-151-20250603-fr-xml.xml"
+version: "2025-06-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/151/20250625/fr/xml/fedlex-data-admin-ch-eli-cc-2022-151-20250625-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordonnance<br>instituant des mesures en lien avec la situation <br>en Ukraine
 
-du 4 mars 2022 (État le 3 juin 2025)
+du 4 mars 2022 (État le 25 juin 2025)
 
 Le Conseil fédéral suisse,
 
@@ -1185,40 +1185,33 @@ La fourniture de services spécialisés de messagerie financière, utilisés pou
 
 ###### Art. 27a[^270] Interdiction d’utiliser des services spécialisés de messagerie financière
 
-<sup>1</sup> La connexion directe au système de transfert de messages financiers de la Banque centrale de la Fédération de Russie ou à des services de messagerie financière spécialisés équivalents mis en place par la Banque centrale de la Fédération de Russie est interdite.
+Il est interdit de se connecter directement au système de transfert de messages financiers de la Banque centrale de Russie ou à des services spécialisés de messagerie financière équivalents mis en place par la Banque centrale de Russie.
 
-<sup>2</sup> La participation à toute transaction avec des banques, des entreprises ou des entités visées à l’annexe 14*a* est interdite.
+<sup>2</sup> La participation à des transactions avec des banques, des entreprises et des entités visées à l’annexe 14*a* est interdite.
 
-<sup>3</sup>
-
-L’interdiction prévue à l’al. 1 ne s’applique pas aux transactions nécessaires:
-
-- a. à l’achat, à l’importation, au transit ou au transport de gaz naturel, de titane, d’aluminium, de cuivre, de nickel, de palladium et de minerai de fer, depuis ou via la Fédération de Russie vers ou via la Suisse, un État membre de l’EEE, l’Albanie, la Bosnie et Herzégovine, le Kosovo, le Monténégro, la Macédoine du Nord ou la Serbie;
-- b. à l’achat, à l’importation ou au transport de pétrole, y compris les produits pétroliers raffinés, depuis ou via la Fédération de Russie;
-- c. à l’achat, à l’importation ou au transport de produits pharmaceutiques, médicaux, agricoles et alimentaires, y compris le blé et les engrais, vers la Suisse ou un État membre de l’EEE;
-- d. au remboursement d’une dette due à des ressortissants suisses, à des ressortissants d’un État membre de l’EEE ou à des personnes morales ou entités établies en Suisse ou dans un État membre de l’EEE;
-- e. au paiement d’une pension de retraite à une personne physique établie en Suisse ou dans un État membre de l’EEE;
-- f. à un paiement de la part ou en faveur de la Jewish Claims Conference.
+<sup>3</sup> Les interdictions prévues aux al. 1 et 2 ne s’appliquent pas à la réception de paiements dus par les banques, les entreprises ou les entités visées à l’annexe 14*a* en application de contrats exécutés avant le 24 mars 2024.
 
 <sup>4</sup>
 
+L’interdiction prévue à l’al. 1 ne s’applique pas aux transactions nécessaires:
+
+- a. à l’achat, à l’importation, au transit ou au transport de gaz naturel, de titane, d’aluminium, de cuivre, de nickel, de palladium et de minerai de fer depuis la Fédération de Russie et au transport par la Fédération de Russie vers ou par la Suisse ou un État membre de l’EEE, à destination de l’Albanie, de la Bosnie et Herzégovine, du Kosovo, du Monténégro, de la Macédoine du Nord ou de la Serbie;
+- b. à l’achat ou à l’importation de pétrole, y compris de produits pétroliers raffinés, depuis la Fédération de Russie et au transport de ce pétrole par la Fédération de Russie;
+- c. à l’achat ou à l’importation de produits pharmaceutiques, de dispositifs médicaux, de produits agricoles et de denrées alimentaires, y compris le blé et les engrais, et au transport de ces produits en Suisse ou dans un État membre de l’EEE;
+- d. au remboursement d’une dette due à un ressortissant suisse, à un ressortissant d’un État membre de l’EEE ou à une personne morale ou entité établie en Suisse ou dans un État membre de l’EEE;
+- e. aux paiements effectués au titre d’un régime de retraite en faveur d’une personne physique domiciliée en Suisse ou dans un État membre de l’EEE;
+- f. à un paiement de la part ou en faveur de la Jewish Claims Conference.
+
+<sup>5</sup>
+
 L’interdiction prévue à l’al. 2 ne s’applique pas:
 
-- a. aux transactions qui sont nécessaires à l’achat, à la vente, à la livraison, à l’exportation ou au transport de produits pharmaceutiques, de dispositifs médicaux, de produits agricoles et de denrées alimentaires, y compris le blé et les engrais;
-- b. aux transactions qui sont nécessaires pour garantir l’accès aux procédures judiciaires, administratives ou arbitrales en Suisse ou dans un État membre de l’EEE, ou pour la reconnaissance ou l’exécution d’un jugement ou d’une sentence arbitrale rendus en Suisse ou dans un État membre de l’EEE;
-- c. aux transactions qui sont nécessaires à des fins humanitaires ou d’évacuation;
-- d. aux transactions qui sont nécessaires au remboursement d’une dette due à des ressortissants suisses, à des ressortissants d’un État membre de l’EEE ou à des personnes morales ou entités établies en Suisse ou dans un État membre de l’EEE;
-- e. aux transactions qui dépendent de la fourniture de services de correspondant bancaire par des banques, entreprises ou entités visées à l’annexe 14*a*;
-- f. aux transactions qui sont nécessaires à l’exécution de paiements par des ressortissants suisses, des ressortissants d’un État membre de l’EEE ou par des personnes morales ou entités établies en Suisse ou dans un État membre de l’EEE au titre d’un accord de prêt conclu par la Suisse ou un État membre de l’EEE.
-
-<sup>5</sup> Les interdictions prévues aux al. 1 et 2 ne s’appliquent pas à la réception de paiements dus par des banques, des entreprises ou des entités visées à l’annexe 14*a* en application de contrats exécutés avant le 24 mars 2024.
-
-<sup>6</sup>
-
-Le SECO peut, après avoir consulté les services compétents du DFAE et du DFF, autoriser des dérogations à l’interdiction prévue à l’al. 2 si l’exécution de la transaction est nécessaire:
-
-- a. au remboursement de crédits à l’exportation garantis;
-- b. à l’exécution des contrats conclus avant le 15 mai 2025 jusqu’à leur date d’expiration, mais au plus tard jusqu’au 26 août 2025, pour autant que les bénéficiaires aient leur siège en Suisse ou dans un État membre de l’EEE.
+- a. aux transactions qui sont nécessaires à l’achat, à l’exportation, à la livraison, au transit ou au transport de produits pharmaceutiques, de dispositifs médicaux, de produits et agricoles et de denrées alimentaires, y compris le blé et les engrais;
+- b. aux transactions qui sont nécessaires pour garantir l’accès aux procédures judiciaires, administratives ou arbitrales en Suisse ou dans un État membre de l’EEE, ou à la reconnaissance ou à l’exécution d’un jugement ou d’une sentence arbitrale rendus en Suisse ou dans un État membre de l’EEE;
+- c. aux transactions qui sont nécessaires à des activités humanitaires ou à des fins d’évacuation;
+- d. aux transactions qui sont nécessaires au remboursement d’une dette due à un ressortissant suisse, à un ressortissant d’un État membre de l’EEE ou à une personne morale ou entité établie en Suisse ou dans un État membre de l’EEE;
+- e. aux transactions dépendantes de la fourniture de services de correspondant bancaire par une banque, une entreprise ou une entité visée à l’annexe 14*a*;
+- f. aux transactions qui sont nécessaires à l’exécution de paiements par un ressortissant suisse ou un ressortissant d’un État membre de l’EEE ou par une personne morale ou une entité établie en Suisse ou dans un État membre de l’EEE au titre d’un accord de prêt conclu par la Suisse ou un État membre de l’EEE.
 
 ###### Art. 28[^271] Interdiction relative aux billets de banque
 
@@ -3552,7 +3545,7 @@ Annexe 35
 [^267]: Introduit par le ch. I de l’O du 16 oct. 2024, en vigueur depuis le 17 oct. 2024 (RO 2024 564).
 [^268]: Introduit par le ch. I de l’O du 14 mai 2025, en vigueur depuis le 15 mai 2025 (RO 2025 310).
 [^269]: Nouvelle teneur selon le ch. I de l’O du 29 juin 2022, en vigueur depuis le 29 juin 2022 à 18 heures (RO 2022 381).
-[^270]: Introduit par le ch. I de l’O du 14 mai 2025, en vigueur depuis le 15 mai 2025 (RO 2025 310).
+[^270]: Introduit par le ch. I de l’O du 14 mai 2025 (RO 2025 310). Nouvelle teneur selon le ch. I de l’O du 16 oct. 2024, en vigueur depuis le 25 juin 2025 (RO 2024 564).
 [^271]: Nouvelle teneur selon le ch. I de l’O du 14 mai 2025, en vigueur depuis le 15 mai 2025 (RO 2025 310).
 [^272]: Introduit par le ch. I de l’O du 25 mars 2022, en vigueur depuis le 15 avril 2022 (RO 2022 198).
 [^273]: Nouvelle teneur selon le ch. I de l’O du 31 août 2022, en vigueur depuis le 31 août 2022 à 18 heures (RO 2022 477).
