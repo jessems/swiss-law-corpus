@@ -4,12 +4,14 @@ sr: "0.520.32"
 eli: "https://fedlex.data.admin.ch/eli/cc/1962/1033_1068_1071"
 title: "Protocollo dell'Aia del 14 maggio 1954 per la protezione dei beni culturali in caso di conflitto armato"
 lang: "it"
-version: "2020-04-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1962/1033_1068_1071/20200429/it/xml/fedlex-data-admin-ch-eli-cc-1962-1033_1068_1071-20200429-it-xml-2.xml"
+version: "2025-06-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1962/1033_1068_1071/20250625/it/xml/fedlex-data-admin-ch-eli-cc-1962-1033_1068_1071-20250625-it-xml.xml"
 format: "akn"
 ---
 
 0.520.32
+
+<sup></sup>RU**1962** 1071; FF**1961** II 1204 ediz. ted. 1197 ediz. franc.
 
 Traduzione
 
@@ -17,7 +19,7 @@ Protocollo dell’Aia<br>per la protezione dei beni culturali<br>in caso di conf
 
 Conchiuso all’Aia il 14 maggio 1954<br>Approvato dall’Assemblea federale il 15 marzo 1962[^1]<br>Istrumento di ratificazione depositato dalla Svizzera il 15 maggio 1962<br>Entrato in vigore per la Svizzera il 15 agosto 1962
 
-(Stato 29 aprile 2020)
+(Stato 25 giugno 2025)
 
 Le Alte Parti contraenti hanno convenuto quanto segue:
 
@@ -74,9 +76,9 @@ Fatto all’Aia, il 14 maggio 1954, in inglese, spagnolo, francese e russo, i cu
 
 (Seguono le firme)
 
-Campo d’applicazione il 29 aprile 2020
+Campo d’applicazione il 25 giugno 2025
 
-| Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A<br>Dichiarazione di <br>successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Afghanistan | 12 marzo | 2018 A | 12 giugno | 2018 |
 | Albania | 20 dicembre | 1960 A | 20 marzo | 1961 |
@@ -127,14 +129,17 @@ Campo d’applicazione il 29 aprile 2020
 | Grecia | 9 febbraio | 1981 | 9 maggio | 1981 |
 | Guatemala | 19 maggio | 1994 A | 19 agosto | 1994 |
 | Guinea | 11 dicembre | 1961 A | 11 marzo | 1962 |
+| Haiti | 19 maggio | 2025 A | 19 agosto | 2025 |
 | Honduras | 25 ottobre | 2002 A | 25 gennaio | 2003 |
 | India | 16 giugno | 1958 | 16 settembre | 1958 |
 | Indonesia | 26 luglio | 1967 | 26 ottobre | 1967 |
 | Iran | 22 giugno | 1959 | 22 settembre | 1959 |
 | Iraq | 21 dicembre | 1967 | 21 marzo | 1968 |
+| Islanda | 5 dicembre | 2022 A | 5 marzo | 2023 |
 | Israele | 1° aprile | 1958 A | 1° luglio | 1958 |
 | Italia | 9 maggio | 1958 | 9 agosto | 1958 |
 | Kazakstan | 14 marzo | 1997 S | 21 dicembre | 1991 |
+| Kirghizistan | 14 aprile | 2025 A | 14 luglio | 2025 |
 | Kuwait | 17 febbraio | 1970 A | 17 maggio | 1970 |
 | Lettonia | 19 dicembre | 2003 A | 19 marzo | 2004 |
 | Libano | 1° giugno | 1960 | 1° settembre | 1960 |
@@ -146,7 +151,9 @@ Campo d’applicazione il 29 aprile 2020
 | Madagascar | 3 novembre | 1961 A | 3 febbraio | 1962 |
 | Malaysia | 12 dicembre | 1960 A | 12 marzo | 1961 |
 | Mali | 18 maggio | 1961 A | 18 agosto | 1961 |
+| Malta | 12 febbraio | 2025 A | 12 maggio | 2025 |
 | Marocco | 30 agosto | 1968 A | 30 novembre | 1968 |
+| Mauritania | 7 luglio | 2023 A | 7 ottobre | 2023 |
 | Messico | 7 maggio | 1956 | 7 agosto | 1956 |
 | Moldova | 9 dicembre | 1999 A | 9 marzo | 2000 |
 | Monaco | 10 dicembre | 1957 | 10 marzo | 1958 |
@@ -191,7 +198,7 @@ Campo d’applicazione il 29 aprile 2020
 | <sup>*</sup> Riserve e dichiarazioni.<br>Le riserve e le dichiarazioni non sono pubblicate nella RU. I testi, francese ed inglese, possono essere consultati sul sito Internet dell’Organizzazione delle Nazioni Unite per l’educazione, la scienza e la cultura (UNESCO): www.unesco.org/ > Français > Ressources > Documents, oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
 | <sup>a</sup> Il Prot. non si applica a Tokelau. |  |  |  |  |
 
-[^1]: RU 1962 1071; FF 1961 II 1204 ediz. ted. 1197 ediz. franc. RU 1962 1043
+[^1]: RU 1962 1043
 [^2]: RS 0.520.3
 [^3]: RS 0.520.3
 [^4]: RS 0.120
