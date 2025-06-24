@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/151"
 title: "Verordnung vom 4. März 2022 über Massnahmen im Zusammenhang mit der Situation in der Ukraine"
 lang: "de"
-version: "2025-06-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/151/20250603/de/xml/fedlex-data-admin-ch-eli-cc-2022-151-20250603-de-xml.xml"
+version: "2025-06-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/151/20250625/de/xml/fedlex-data-admin-ch-eli-cc-2022-151-20250625-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Verordnung<br>über Massnahmen im Zusammenhang <br>mit der Situation in der Ukraine
 
-vom 4. März 2022 (Stand am 3. Juni 2025)
+vom 4. März 2022 (Stand am 25. Juni 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -499,7 +499,7 @@ Die Verbote nach den Absätzen 1–6 gelten nicht für:
 
 <sup>2</sup> Die Erbringung von Dienstleistungen aller Art, einschliesslich Finanzdienstleistungen, Vermittlung und technischer Hilfe, sowie die Gewährung von Finanzmitteln im Zusammenhang mit Flüssigerdgas nach Absatz 1 sind verboten.
 
-<sup>3</sup> Die Verbote nach den Absätzen 1 und 2 gelten nicht für die Lieferung von Flüssig-erdgas nach Absatz 1 vom Festland der Europäischen Union an ihre Gebiete in äusserster Randlage.
+<sup>3</sup> Die Verbote nach den Absätzen 1 und 2 gelten nicht für die Lieferung von Flüssigerdgas nach Absatz 1 vom Festland der Europäischen Union an ihre Gebiete in äusserster Randlage.
 
 <sup>4</sup>
 
@@ -1185,40 +1185,33 @@ Die Bereitstellung spezialisierter Nachrichtenübermittlungsdienste für den Zah
 
 ###### Art. 27a[^275] Verbot der Verwendung bestimmter spezialisierter Nachrichtenübermittlungsdienste für den Zahlungsverkehr
 
-<sup>1</sup> Direkte Verbindungen mit dem System zur Übermittlung von Finanzmitteilungen der Zentralbank der Russischen Föderation oder gleichwertigen von der Zentralbank der Russischen Föderation eingerichteten spezialisierten Nachrichtenübermittlungsdiensten für den Zahlungsverkehr sind verboten.
+<sup>1</sup> Es ist verboten, sich direkt mit dem System zur Übermittlung von Finanzmitteilungen der Zentralbank der Russischen Föderation oder gleichwertigen von der Zentralbank der Russischen Föderation eingerichteten spezialisierten Nachrichtenübermittlungsdiensten für den Zahlungsverkehr zu verbinden.
 
-<sup>2</sup> Die Beteiligung an Transaktionen mit Banken, Unternehmen und Organisationen gemäss Anhang 14*a*ist verboten.
+<sup>2</sup> Die Beteiligung an Transaktionen mit Banken, Unternehmen und Organisationen nach Anhang 14*a*ist verboten.
 
-<sup>3</sup>
-
-Das Verbot nach Absatz 1 gilt nicht für Transaktionen, die erforderlich sind für:
-
-- a. den Kauf, die Einfuhr, die Durchfuhr oder den Transport von Erdgas, Titan, Aluminium, Kupfer, Nickel, Palladium und Eisenerz aus und durch die Russische Föderation, in und durch die Schweiz oder einen EWR-Mitgliedstaat, nach Albanien, Bosnien und Herzegowina, in den Kosovo oder nach Montenegro, Nordmazedonien oder Serbien;
-- b. den Kauf, die Einfuhr und den Transport von Erdöl, einschliesslich raffinierter Erdölerzeugnisse, aus und durch die Russische Föderation;
-- c. den Kauf, die Einfuhr und den Transport von pharmazeutischen Erzeugnissen, Medizinprodukten sowie landwirtschaftlichen Erzeugnissen und Lebensmitteln, einschliesslich Weizen und Düngemitteln, in die Schweiz oder einen EWR-Mitgliedstaat;
-- d. die Rückzahlung einer fälligen Schuld an Schweizer Staatsangehörige, Staatsangehörige eines EWR-Mitgliedstaats oder in der Schweiz oder einem EWR-Mitgliedstaat niedergelassene juristische Personen oder Organisationen;
-- e. Zahlungen im Rahmen eines Altersversorgungssystems an eine natürliche Person mit Wohnsitz in der Schweiz oder einem EWR-Mitgliedstaat;
-- f. Zahlungen durch oder an die Jewish Claims Conference.
+<sup>3</sup> Die Verbote nach den Absätzen 1 und 2 gelten nicht für die Entgegennahme von Zahlungen, die von Banken, Unternehmen oder Organisationen nach Anhang 14*a*aufgrund von Verträgen geschuldet sind, die vor dem 24. März 2024 ausgeführt wurden.
 
 <sup>4</sup>
 
-Das Verbot nach Absatz 2 gilt nicht für Transaktionen, die:
+Das Verbot nach Absatz 1 gilt nicht für Transaktionen, die erforderlich sind:
 
-- a. erforderlich sind für den Kauf, den Verkauf, die Lieferung, die Ausfuhr oder den Transport von pharmazeutischen Erzeugnissen, Medizinprodukten sowie landwirtschaftlichen Erzeugnissen und Lebensmitteln, einschliesslich Weizen und Düngemitteln;
-- b. erforderlich sind für die Gewährleistung des Zugangs zu Gerichts-, Verwaltungs- oder Schiedsverfahren in der Schweiz oder in einem EWR-Mitgliedstaat oder für die Anerkennung oder Vollstreckung eines Gerichtsurteils oder eines Schiedsspruchs aus der Schweiz oder einem EWR‑Mitgliedstaat;
-- c. erforderlich sind für humanitäre Aktivitäten oder Evakuierungen;
-- d. erforderlich sind für die Rückzahlung einer fälligen Schuld an Schweizer Staatsangehörige, Staatsangehörige eines EWR-Mitgliedstaats oder in der Schweiz oder einem Mitgliedstaat des EWR niedergelassene juristische Personen oder Organisationen;
-- e. abhängig sind von der Erbringung von Korrespondenzbankdienstleistungen durch Banken, Unternehmen oder Organisationen nach Anhang 14*a*;
-- f. erforderlich sind für die Ausführung von Zahlungen durch Schweizer Staatsangehörige, Staatsangehörige eines EWR-Mitgliedstaats oder in der Schweiz oder einem Mitgliedstaat des EWR niedergelassene juristische Personen oder Organisationen im Rahmen eines von der Schweiz oder einem EWR-Mitgliedstaat geschlossenen Darlehensvertrags.
+- a. für den Kauf, die Einfuhr, die Durchfuhr und den Transport von Erdgas, Titan, Aluminium, Kupfer, Nickel, Palladium und Eisenerz aus der Russischen Föderation und für den Transport durch die Russische Föderation solcher Güter in und durch die Schweiz, in und durch einen EWR-Mitgliedstaat, nach Albanien, Bosnien und Herzegowina, in den Kosovo oder nach Montenegro, Nordmazedonien oder Serbien;
+- b. für den Kauf und die Einfuhr von Erdöl, einschliesslich raffinierter Erdölerzeugnisse, aus der Russischen Föderation und für den Transport solchen Erdöls durch die Russische Föderation;
+- c. für den Kauf und die Einfuhr von pharmazeutischen Erzeugnissen, Medizinprodukten sowie landwirtschaftlichen Erzeugnissen und Lebensmitteln, einschliesslich Weizen und Düngemitteln, und für den Transport solcher Erzeugnisse in die Schweiz oder einen EWR-Mitgliedstaat;
+- d. für die Rückzahlung einer fälligen Schuld an Schweizer Staatsangehörige, Staatsangehörige eines EWR-Mitgliedstaats oder in der Schweiz oder einem EWR-Mitgliedstaat niedergelassene juristische Personen oder Organisationen;
+- e. für Zahlungen im Rahmen eines Altersversorgungssystems an eine natürliche Person mit Wohnsitz in der Schweiz oder einem EWR-Mitgliedstaat;
+- f. für Zahlungen durch oder an die Jewish Claims Conference.
 
-<sup>5</sup> Die Verbote nach den Absätzen 1 und 2 gelten nicht für die Entgegennahme von Zahlungen, die von Banken, Unternehmen oder Organisationen gemäss Anhang 14*a*aufgrund von Verträgen geschuldet sind, die vor dem 24. März 2024 ausgeführt wurden.
+<sup>5</sup>
 
-<sup>6</sup>
+Das Verbot nach Absatz 2 gilt nicht für:
 
-Das SECO kann nach Rücksprache mit den zuständigen Stellen des EDA und des EFD Ausnahmen vom Verbot nach Absatz 2 bewilligen, sofern die Ausführung der Transaktionen erforderlich ist für:
-
-- a. die Rückzahlung von garantierten Exportkrediten;
-- b. die Erfüllung von vor dem 15. Mai 2025 abgeschlossenen Verträgen bis zu ihrem Ablaufdatum, längstens aber bis zum 26. August 2025, sofern die Begünstigten ihren Sitz in der Schweiz oder in einem EWR-Mitgliedstaat haben.
+- a. Transaktionen, die erforderlich sind für den Kauf, die Ausfuhr, die Lieferung, die Durchfuhr oder den Transport von pharmazeutischen Erzeugnissen, Medizinprodukten sowie landwirtschaftlichen Erzeugnissen und Lebensmitteln, einschliesslich Weizen und Düngemitteln;
+- b. Transaktionen, die erforderlich sind zur Gewährleistung des Zugangs zu Gerichts-, Verwaltungs- oder Schiedsverfahren in der Schweiz oder einem EWR-Mitgliedstaat oder für die Anerkennung oder Vollstreckung eines Gerichtsurteils oder eines Schiedsspruchs aus der Schweiz oder einem EWR‑Mitgliedstaat;
+- c. Transaktionen, die erforderlich sind für humanitäre Aktivitäten oder für Evakuierungen;
+- d. Transaktionen, die erforderlich sind für die Rückzahlung einer fälligen Schuld an Schweizer Staatsangehörige, Staatsangehörige eines EWR-Mitgliedstaats oder in der Schweiz oder einem Mitgliedstaat des EWR niedergelassene juristische Personen oder Organisationen;
+- e. Transaktionen, die von der Erbringung von Korrespondenzbankdienstleistungen durch Banken, Unternehmen oder Organisationen nach Anhang 14*a*abhängig sind;
+- f. Transaktionen, die erforderlich sind für die Ausführung von Zahlungen durch Schweizer Staatsangehörige, Staatsangehörige eines EWR-Mitgliedstaats oder in der Schweiz oder einem Mitgliedstaat des EWR niedergelassene juristische Personen oder Organisationen im Rahmen eines von der Schweiz oder einem EWR-Mitgliedstaat geschlossenen Darlehensvertrags.
 
 ###### Art. 28[^276] Verbot betreffend Banknoten
 
@@ -3550,7 +3543,7 @@ Anhang 35
 [^272]: Eingefügt durch Ziff. I der V vom 14. Mai 2025, in Kraft seit 15. Mai 2025 (AS 2025 310).
 [^273]: Fassung gemäss Ziff. I der V vom 27. April 2022, in Kraft seit 27. April 2022 um 18.00 Uhr (AS 2022 260).
 [^274]: Fassung gemäss Ziff. I der V vom 29. Juni 2022, in Kraft seit 29. Juni 2022 um 18.00 Uhr (AS 2022 381).
-[^275]: Eingefügt durch Ziff. I der V vom 14. Mai 2025, in Kraft seit 15. Mai 2025 (AS 2025 310).
+[^275]: Eingefügt durch Ziff. I der V vom 14. Mai 2025 (AS 2025 310). Fassung gemäss Ziff. I der V vom 16. Okt. 2024, in Kraft seit 25. Juni 2025 (AS 2024 564).
 [^276]: Fassung gemäss Ziff. I der V vom 14. Mai 2025, in Kraft seit 15. Mai 2025 (AS 2025 310).
 [^277]: Eingefügt durch Ziff. I der V vom 25. März 2022, in Kraft seit 15. April 2022 (AS 2022 198).
 [^278]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 31. Aug. 2022 um 18.00 Uhr (AS 2022 477).
