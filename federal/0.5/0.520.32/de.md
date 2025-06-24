@@ -4,8 +4,8 @@ sr: "0.520.32"
 eli: "https://fedlex.data.admin.ch/eli/cc/1962/1033_1068_1071"
 title: "Haager Protokoll vom 14. Mai 1954 über den Schutz von Kulturgut bei bewaffneten Konflikten"
 lang: "de"
-version: "2020-04-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1962/1033_1068_1071/20200429/de/xml/fedlex-data-admin-ch-eli-cc-1962-1033_1068_1071-20200429-de-xml-2.xml"
+version: "2025-06-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1962/1033_1068_1071/20250625/de/xml/fedlex-data-admin-ch-eli-cc-1962-1033_1068_1071-20250625-de-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Haager Protokoll <br>über den Schutz von Kulturgut <br>bei bewaffneten Konflikt
 
 Abgeschlossen in Den Haag am 14. Mai 1954 <br>Von der Bundesversammlung genehmigt am 15. März 1962[^1] <br>Schweizerische Beitrittsurkunde hinterlegt am 15. Mai 1962 <br>In Kraft getreten für die Schweiz am 15. August 1962
 
-(Stand am 29. April 2020)
+(Stand am 25. Juni 2025)
 
 Die Hohen Vertragsparteien haben folgendes vereinbart:
 
@@ -76,7 +76,7 @@ Geschehen zu Den Haag, am 14. Mai 1954, in englischer, spanischer, französische
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 29. April 2020
+Geltungsbereich am 25. Juni 2025
 
 | Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -116,12 +116,14 @@ Geltungsbereich am 29. April 2020
 | Griechenland | 9. Februar | 1981 | 9. Mai | 1981 |
 | Guatemala | 19. Mai | 1994 B | 19. August | 1994 |
 | Guinea | 11. Dezember | 1961 B | 11. März | 1962 |
+| Haiti | 19. Mai | 2025 B | 19. August | 2025 |
 | Heiliger Stuhl | 24. Februar | 1958 B | 24. Mai | 1958 |
 | Honduras | 25. Oktober | 2002 B | 25. Januar | 2003 |
 | Indien | 16. Juni | 1958 | 16. September | 1958 |
 | Indonesien | 26. Juli | 1967 | 26. Oktober | 1967 |
 | Irak | 21. Dezember | 1967 | 21. März | 1968 |
 | Iran | 22. Juni | 1959 | 22. September | 1959 |
+| Island | 5. Dezember | 2022 B | 5. März | 2023 |
 | Israel | 1. April | 1958 B | 1. Juli | 1958 |
 | Italien | 9. Mai | 1958 | 9. August | 1958 |
 | Japan* | 10. September | 2007 B | 10. Dezember | 2007 |
@@ -131,6 +133,7 @@ Geltungsbereich am 29. April 2020
 | Kamerun | 12. Oktober | 1961 B | 12. Januar | 1962 |
 | Kanada | 29. November | 2005 B | 28. Februar | 2006 |
 | Kasachstan | 14. März | 1997 N | 21. Dezember | 1991 |
+| Kirgisistan | 14. April | 2025 B | 14. Juli | 2025 |
 | Kolumbien | 18. Juni | 1998 B | 18. September | 1998 |
 | Kongo (Kinshasa) | 18. April | 1961 B | 18. Juli | 1961 |
 | Kroatien | 6. Juli | 1992 N | 8. Oktober | 1991 |
@@ -145,7 +148,9 @@ Geltungsbereich am 29. April 2020
 | Madagaskar | 3. November | 1961 B | 3. Februar | 1962 |
 | Malaysia | 12. Dezember | 1960 B | 12. März | 1961 |
 | Mali | 18. Mai | 1961 B | 18. August | 1961 |
+| Malta | 12. Februar | 2025 B | 12. Mai | 2025 |
 | Marokko | 30. August | 1968 B | 30. November | 1968 |
+| Mauretanien | 7. Juli | 2023 B | 7. Oktober | 2023 |
 | Mexiko | 7. Mai | 1956 | 7. August | 1956 |
 | Moldau | 9. Dezember | 1999 B | 9. März | 2000 |
 | Monaco | 10. Dezember | 1957 | 10. März | 1958 |
@@ -190,7 +195,7 @@ Geltungsbereich am 29. April 2020
 | Uruguay | 24. September | 1999 | 24. Dezember | 1999 |
 | Vereinigtes Königreich* | 12. September | 2017 B | 12. Dezember | 2017 |
 | [tab]Zypern | 9. September | 1964 B | 9. Dezember | 1964 |
-| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Organisation der Vereinten Nationen für Bildung, Wissenschaft und Kultur (UNESCO): www.unesco.org/ > Français > Ressources > Documents et publications eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup>Das Protokoll gilt nicht für Tokelau. |  |  |  |  |
+| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Organisation der Vereinten Nationen für Bildung, Wissenschaft und Kultur (UNESCO): www.u n esco.org eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Das Protokoll gilt nicht für Tokelau. |  |  |  |  |
 
 [^1]: AS 1962 1005
 [^2]: SR 0.520.3
