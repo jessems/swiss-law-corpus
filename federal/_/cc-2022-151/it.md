@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/151"
 title: "Ordinanza del 4 marzo 2022 che istituisce provvedimenti in relazione alla situazione in Ucraina"
 lang: "it"
-version: "2025-06-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/151/20250603/it/xml/fedlex-data-admin-ch-eli-cc-2022-151-20250603-it-xml.xml"
+version: "2025-06-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/151/20250625/it/xml/fedlex-data-admin-ch-eli-cc-2022-151-20250625-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordinanza <br>che istituisce provvedimenti in relazione <br>alla situazione in Ucraina
 
-del 4 marzo 2022 (Stato 3 giugno 2025)
+del 4 marzo 2022 (Stato 25 giugno 2025)
 
 Il Consiglio federale svizzero,
 
@@ -1185,40 +1185,33 @@ Il divieto di cui al capoverso 1 lettera b non si applica alle transazioni neces
 
 ###### Art. 27a[^276] Divieto di utilizzare determinati servizi specializzati di messaggistica finanziaria
 
-<sup>1</sup> È vietato collegarsi direttamente al sistema di trasmissione dei messaggi finanziari della Banca centrale della Federazione Russa o a equivalenti servizi specializzati di messaggistica finanziaria istituiti dalla Banca centrale della Federazione Russa.
+<sup>1</sup> È vietato collegarsi direttamente al sistema di trasmissione dei messaggi finanziari della Banca Centrale della Federazione Russa o a equivalenti servizi specializzati di messaggistica finanziaria istituiti dalla Banca Centrale della Federazione Russa.
 
-<sup>2</sup> È vietato partecipare a transazioni con banche, imprese e organizzazioni di cui all’allegato 14*a*.
+<sup>2</sup> È vietata la partecipazione a transazioni con banche, imprese e organizzazioni di cui all’allegato 14*a*.
 
-<sup>3</sup>
-
-Il divieto di cui al capoverso 1 non si applica alle transazioni necessarie per:
-
-- a. l’acquisto, l’importazione, il transito e il trasporto di gas, titanio, alluminio, rame, nichel, palladio e minerali di ferro dalla e attraverso la Federazione Russa, in e attraverso la Svizzera o un Paese membro dello SEE, in Albania, Bosnia ed Erzegovina, Kosovo, Macedonia del Nord, Montenegro o Serbia;
-- b. l’acquisto, l’importazione e il trasporto di petrolio, compresi i prodotti derivanti dalla raffinazione del petrolio, dalla Federazione Russa o attraverso la Federazione Russa;
-- c. l’acquisto, l’importazione e il trasporto di prodotti farmaceutici, dispositivi medici e prodotti agricoli e alimentari, compresi il frumento e i concimi, in Svizzera o in uno Stato membro dello SEE;
-- d. il rimborso di un debito nei confronti di cittadini svizzeri, di cittadini di uno Stato membro dello SEE o di persone giuridiche od organizzazioni stabilite in Svizzera o in uno Stato membro dello SEE;
-- e. pagamenti nell’ambito di un sistema di previdenza professionale a una persona fisica con domicilio in Svizzera o in uno Stato membro dello SEE;
-- f. pagamenti da parte o a favore della Jewish Claims Conference.
+<sup>3</sup> I divieti di cui ai capoversi 1 e 2 non si applicano al ricevimento di pagamenti dovuti dalle banche, dalle imprese o dalle organizzazioni di cui all’allegato 14*a* in virtù di contratti eseguiti prima del 24 marzo 2024.
 
 <sup>4</sup>
 
-Il divieto di cui al capoverso 2 non si applica alle transazioni che:
+Il divieto di cui al capoverso 1 non si applica alle transazioni che sono necessarie per:
 
-- a. sono necessarie per l’acquisto, la vendita, la fornitura, l’esportazione o il trasporto di prodotti farmaceutici, dispositivi medici, prodotti agricoli e alimentari, compresi il frumento e i concimi;
-- b. sono necessarie per garantire l’accesso a procedimenti giudiziari, amministrativi o arbitrali in Svizzera o in uno Stato membro dello SEE o per il riconoscimento o l’esecuzione di una sentenza o di un lodo arbitrale resi in Svizzera o in uno Stato membro dello SEE;
-- c. sono necessarie per attività umanitarie o evacuazioni;
-- d. sono necessarie per il rimborso di un debito esigibile a cittadini svizzeri, cittadini di uno Stato membro dello SEE o a persone giuridiche od organizzazioni stabilite in Svizzera o in uno Stato membro dello SEE;
-- e. dipendono dalla fornitura di servizi bancari di corrispondenza da parte di banche, imprese od organizzazioni di cui all’allegato 14*a*;
-- f. sono necessarie per effettuare pagamenti da parte di cittadini svizzeri, di cittadini di uno Stato membro dello SEE o di persone giuridiche od organizzazioni stabilite in Svizzera o in uno Stato membro dello SEE nell’ambito di un contratto di mutuo concluso dalla Svizzera o da uno Stato membro dello SEE.
+- a. l’acquisto, l’importazione, il transito o il trasporto di gas, titanio, alluminio, rame, nichel, palladio e minerali di ferro dalla Federazione Russa o per il trasporto, attraverso la Federazione Russa, di tali beni in e attraverso la Svizzera nonché in e attraverso uno Stato membro dello SEE verso Albania, Bosnia ed Erzegovina, Macedonia del Nord, Montenegro, Kosovo o Serbia;
+- b. l’acquisto e l’importazione di petrolio, compresi i prodotti petroliferi raffinati dalla Federazione Russa, e per il trasporto di tale petrolio attraverso la Federazione Russa;
+- c. l’acquisto e l’importazione di prodotti farmaceutici, dispositivi medici, prodotti agricoli e alimentari, compresi il frumento e i concimi, e per il trasporto di tali prodotti in Svizzera o in uno Stato membro dello SEE;
+- d. il rimborso di un debito esigibile nei confronti di cittadini svizzeri, di cittadini di uno Stato membro dello SEE o di persone giuridiche o organizzazioni stabilite in Svizzera o in uno Stato membro dello SEE;
+- e. i pagamenti del regime pensionistico a una persona fisica residente in Svizzera o in uno Stato membro dello SEE;
+- f. i pagamenti da parte o a favore della *Jewish Claims Conference*.
 
-<sup>5</sup> I divieti di cui ai capoversi 1 e 2 non si applicano all’accettazione dei pagamenti dovuti da banche, imprese o organizzazioni di cui all’allegato 14*a* nell’ambito di contratti eseguiti prima del 24 marzo 2024.
+<sup>5</sup>
 
-<sup>6</sup>
+Il divieto di cui al capoverso 2 non si applica:
 
-D’intesa con i servizi competenti del DFAE e del DFF, la SECO può autorizzare deroghe al divieto di cui al capoverso 2 se l’esecuzione delle transazioni è necessaria per:
-
-- a. il rimborso dei crediti all’esportazione garantiti;
-- b. l’esecuzione di contratti conclusi prima del 15 maggio 2025 fino alla loro data di scadenza, ma al massimo fino al 26 agosto 2025, purché i beneficiari abbiano sede in Svizzera o in uno Stato membro dello SEE.
+- a. alle transazioni necessarie per l’acquisto, l’esportazione, la fornitura, il transito o il trasporto di prodotti farmaceutici, dispositivi medici e prodotti agricoli e alimentari, compresi il frumento e i concimi;
+- b. alle transazioni necessarie per garantire l’accesso a procedimenti giudiziari, amministrativi o arbitrali in Svizzera o in uno Stato membro dello SEE o per il riconoscimento o l’esecuzione di una sentenza o di un lodo arbitrale resi in Svizzera o in uno Stato membro dello SEE.
+- c. alle transazioni necessarie per attività umanitarie o evacuazioni;
+- d. alle transazioni necessarie per il rimborso di un debito esigibile nei confronti di cittadini svizzeri, di cittadini di uno Stato membro dello SEE o di persone giuridiche o organizzazioni stabilite in Svizzera o in uno Stato membro dello SEE;
+- e. alle transazioni che dipendono dalla fornitura di servizi bancari di corrispondenza da parte di banche, imprese o organizzazioni di cui all’allegato 14*a*;
+- f. alle transazioni necessarie per l’esecuzione di pagamenti da parte di cittadini svizzeri, di cittadini uno Stato membro dello SEE o di persone giuridiche o organizzazioni stabilite in Svizzera o in uno Stato membro dello SEE in base a un contratto di prestito concluso dalla Svizzera o da uno Stato membro dello SEE.
 
 ###### Art. 28[^277] Divieto concernente le banconote
 
@@ -3537,7 +3530,7 @@ Allegato 35
 [^273]: Introdotto dalla cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
 [^274]: Introdotto dalla cifra I dell’O del 14 mag. 2025, in vigore dal 15 mag. 2025 (RU 2025 310).
 [^275]: Nuovo testo giusta la cifra I dell’O del 29 giu. 2022, in vigore dal 29 giu. 2022 alle ore 18.00 (RU 2022 381).
-[^276]: Introdotto dalla cifra I dell’O del 14 mag. 2025, in vigore dal 15 mag. 2025 (RU 2025 310).
+[^276]: Introdotto dalla cifra I dell’O del 14 mag. 2025 (RU 2025 310). Nuovo testo giusta la cifra I dell’O del 16 ott. 2024, in vigore dal 25 giu. 2025 (RU 2024 564).
 [^277]: Nuovo testo giusta la cifra I dell’O del 14 mag. 2025, in vigore dal 15 mag. 2025 (RU 2025 310).
 [^278]: Introdotto dalla cifra I dell’O del 25 mar. 2022, in vigore dal 15 apr. 2022 (RU 2022 198).
 [^279]: Nuovo testo giusta la cifra I dell’O del 31 ago. 2022, in vigore dal 31 ago. 2022 alle ore 18.00 (RU 2022 477).
@@ -3609,7 +3602,7 @@ Allegato 35
 [^345]: Il Concordato intercantonale può essere consultato all’indirizzo: www.lexfind.ch/fe/de/tol/33884/versions/219203/de
 [^346]: Nuovo testo giusta la cifra I dell’O del 14 mag. 2025, in vigore dal 15 mag. 2025 (RU 2025 310).
 [^347]: Introdotto dalla cifra I dell’O del 12 feb. 2025 (RU 2025 98). Nuovo testo giusta la cifra I dell’O del 14 mag. 2025, in vigore dal 15 mag. 2025 (RU 2025 310).
-[^348]: RU 2014 2803, 4059; 2015 809, 1015, 2311, 3821; 2016 995, 3435, 3881; 2017 1681, 4037, 5065, 7657; 2018 1177, 2139, 2535, 3025, 3259, 5341; 2019 613, 1085, 1953, 3089; 2020 449, 1153, 3889, 4157; 2021 175, 568, 626; 2022 8, 138, 143, 144
+[^348]: [RU 2014 2803, 4059; 2015 809, 1015, 2311, 3821; 2016 995, 3435, 3881; 2017 1681, 4037, 5065, 7657; 2018 1177, 2139, 2535, 3025, 3259, 5341; 2019 613, 1085, 1953, 3089; 2020 449, 1153, 3889, 4157; 2021 175, 568, 626; 2022 8, 138, 143, 144]
 [^349]: RU 2014 877, 1003, 1213, 2479
 [^350]: Nuovo testo giusta la cifra I dell’O del 27 apr. 2022, in vigore dal 27 apr. 2022 alle ore 18.00 (RU 2022 260).
 [^351]: Introdotta dalla cifra I dell’O del 27 apr. 2022, in vigore dal 27 apr. 2022 alle ore 18.00 (RU 2022 260).
@@ -3632,8 +3625,8 @@ Allegato 35
 [^368]: Introdotta dalla cifra I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
 [^369]: Introdotta dalla cifra I dell’O del 31 gen. 2024, in vigore dal 1° feb. 2024 (RU 2024 51).
 [^370]: Introdotta dalla cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
-[^371]: RU 2014 2803, 4059; 2015 809, 1015, 2311, 3821; 2016 995, 3435, 3881; 2017 1681, 4037, 5065, 7657; 2018 1177, 2139, 2535, 3025, 3259, 5341; 2019 613, 1085, 1953, 3089; 2020 449, 1153, 3889, 4157; 2021 175, 568, 626; 2022 8, 138, 143, 144
-[^372]: RU 2014 877, 1003, 1213, 2479
+[^371]: [RU 2014 2803, 4059; 2015 809, 1015, 2311, 3821; 2016 995, 3435, 3881; 2017 1681, 4037, 5065, 7657; 2018 1177, 2139, 2535, 3025, 3259, 5341; 2019 613, 1085, 1953, 3089; 2020 449, 1153, 3889, 4157; 2021 175, 568, 626; 2022 8, 138, 143, 144]
+[^372]: RU 2014 877, 1003, 1213, 2479.
 [^373]: Nuovo testo giusta la cifra I dell’O del 14 mag. 2025, in vigore dal 15 mag. 2025 (RU 2025 310).
 [^374]: RS 0.975.277.2
 [^375]: Nuovo testo giusta la cifra I dell’O del 14 mag. 2025, in vigore dal 15 mag. 2025 (RU 2025 310).
