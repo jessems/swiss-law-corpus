@@ -4,8 +4,8 @@ sr: "0.972.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1991/1525_1525_1525"
 title: "Accordo del 29 maggio 1990 istitutivo della Banca europea per la ricostruzione e lo sviluppo (con All. e lettera)"
 lang: "it"
-version: "2016-03-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/1525_1525_1525/20160302/it/xml/fedlex-data-admin-ch-eli-cc-1991-1525_1525_1525-20160302-it-xml-2.xml"
+version: "2025-06-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/1525_1525_1525/20250626/it/xml/fedlex-data-admin-ch-eli-cc-1991-1525_1525_1525-20250626-it-xml.xml"
 format: "akn"
 ---
 
@@ -13,19 +13,13 @@ format: "akn"
 
 RU **1991** 1525; FF **1990** III 633
 
-Traduzione*[^1]*
+Traduzione[^1]
 
 Accordo istitutivo<br>della Banca europea per la ricostruzione e lo sviluppo
 
-Concluso a Parigi il 29 maggio 1990
+Concluso a Parigi il 29 maggio 1990<br>Approvato dall’Assemblea federale il 14 dicembre 1990[^2]<br>Ratificato dalla Svizzera con strumento depositato il 29 marzo 1991<br>Entrato in vigore per la Svizzera il 29 marzo 1991
 
-Approvato dall’Assemblea federale il 14 dicembre 1990[^2]
-
-Ratificato dalla Svizzera con strumento depositato il 29 marzo 1991
-
-Entrato in vigore per la Svizzera il 29 marzo 1991
-
-(Stato 2 marzo 2016)
+(Stato 26 giugno 2025)
 
 Le Parti contraenti,
 
@@ -186,7 +180,7 @@ Ai fini del presente paragrafo, un’impresa statale non è considerata come ope
 
 ###### Art. 12 Limiti alle operazioni ordinarie
 
-<sup>(1)</sup> L’ammontare totale dei prestiti, degli investimenti azionari e delle garanzie effettuate dalla Banca nell’ambito delle sue operazioni ordinarie, ed ancora in essere, non può essere aumentato se viene in tal modo superato il totale del capitale sottoscritto, delle riserve e delle eccedenze incluse nelle risorse del capitale ordinario.
+<sup>(1)</sup> Il Consiglio di Amministrazione stabilisce e mantiene limiti appropriati per quanto riguarda gli indicatori di adeguatezza dei fondi propri, allo scopo di proteggere la solidità e la solvibilità finanziarie della Banca.[^4]
 
 <sup>(2)</sup> L’ammontare di ogni investimento azionario non può normalmente superare quella percentuale del capitale azionario dell’impresa interessata, ritenuta appropriata, in via generale, dal Consiglio di Amministrazione. La Banca, attraverso tale investimento, non deve cercare di ottenere una posizione di controllo nell’impresa interessata e non può esercitare tale controllo né assumere una responsabilità diretta nella gestione di una qualunque impresa nella quale ha investito tranne che nel caso di effettiva o temuta perdita di uno dei suoi investimenti, effettiva o temuta insolvenza dell’impresa nella quale tale investimento era stato effettuato, o in altra situazione che, a giudizio della Banca, possa mettere in pericolo tale investimento; in tale caso la Banca può prendere ogni iniziativa ed esercitare ogni diritto che appaia necessario per proteggere i propri interessi.
 
@@ -249,7 +243,7 @@ Le perdite, derivanti dalle operazioni ordinarie della Banca sono imputate:
 - v) quinto, al capitale versato; e
 - vi) infine, ad un ammontare adeguato di capitale sottoscritto non richiamato che deve essere richiamato conformemente ai paragrafi 4 e 5 dell’articolo 6 del presente Statuto.
 
-###### Art. 18[^4] Fondi speciali
+###### Art. 18[^5] Fondi speciali
 
 - (1) i) La Banca può accettare l’amministrazione di Fondi Speciali utili al raggiungimento del fine e che rientrano nelle sue funzioni nei Paesi beneficiari e nei Paesi potenzialmente beneficiari. Il costo totale dell’amministrazione di ognuno di tali Fondi Speciali è imputato a quel Fondo Speciale.
 - ii) Ai fini del sottoparagrafo i), il Consiglio dei Governatori, su richiesta di un membro non beneficiario, può conferire a detto membro lo status di Paese potenzialmente beneficiario per un periodo limitato e in base a condizioni da definire. Tale decisione verrà presa con voto favorevole di almeno due terzi dei Governatori che rappresentano almeno tre quarti del potere di voto totale dei membri.
@@ -680,7 +674,7 @@ Fatto a Parigi il 29 maggio 1990 in un unico originale, le cui versioni in lingu
 
 Allegato A
 
-# Sottoscrizioni iniziali al capitale autorizzato per i futuri membri<sup>[^5]</sup> che possono diventare tali in conformità con l’articolo 61
+# Sottoscrizioni iniziali al capitale autorizzato per i futuri membri<sup>[^6]</sup> che possono diventare tali in conformità con l’articolo 61
 
 |  | Azioni | Capitale sottoscritto (milioni di ECU) |
 |---|---|---|
@@ -711,7 +705,7 @@ Allegato A
 | [tab]Svezia | 22 800 | 228,00 |
 | [tab]Svizzera | 22 800 | 228,00 |
 | [tab]Turchia | 11 500 | 115,00 |
-| C – Paesi beneficiari | [tab] | [tab] |
+| C – Paesi beneficiari |  |  |
 | [tab]Bulgaria | 7 900 | 79,00 |
 | [tab]Cecoslovacchia | 12 800 | 128,00 |
 | [tab]Repubblica democratica tedesca | 15 500 | 155,00 |
@@ -945,5 +939,6 @@ In conformità con l’articolo 53 paragrafo 7 dell’accordo, la Svizzera si ri
 [^1]: Dai testi originali francese e tedesco.
 [^2]: RU 1991 1524
 [^3]: Nuovo testo giusta l’emendamento del 30 set. 2011, approvato dall’AF il 7 mar. 2012, in vigore per la Svizzera dal 12 set. 2013 (RU 2013 3539 3537; FF 2012 623).
-[^4]: Nuovo testo giusta l’emendamento del 30 set. 2011, approvato dall’AF il 7 mar. 2012, in vigore per la Svizzera dal 22 ago. 2012 (RU 2013 3539 3527; FF 2012 623).
-[^5]: I futuri membri sono elencati sotto le suddette categorie esclusivamente ai fini del presente Statuto. I Paesi beneficiari sono rimandati in altre parti del presente Statuto come Paesi dell’Europa Centrale e Orientale.
+[^4]: Nuovo testo giusta la Ris. n. 260 del 18 mag. 2023, in vigore per la Svizzera dal 26 giu. 2025 (RU 2025 442).
+[^5]: Nuovo testo giusta l’emendamento del 30 set. 2011, approvato dall’AF il 7 mar. 2012, in vigore per la Svizzera dal 22 ago. 2012 (RU 2013 3539 3527; FF 2012 623).
+[^6]: I futuri membri sono elencati sotto le suddette categorie esclusivamente ai fini del presente Statuto. I Paesi beneficiari sono rimandati in altre parti del presente Statuto come Paesi dell’Europa Centrale e Orientale.
