@@ -3,1004 +3,269 @@ jurisdiction: "BS"
 number: "164.420"
 title: "Verordnung über die Ausrichtung von Spesen und Entschädigungen an die Mitarbeitenden des Kantons Basel-Stadt"
 lang: "de"
-version: "2025-02-13"
-source: "https://www.lexfind.ch/tolv/254506/de"
+version: "2025-06-26"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/164.420/versions/6629/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3462"
-format: "pdf"
+format: "lexwork"
 ---
 
-Lohn und Entschädigungen
-
 164.420
 
-Verordnung über die Ausrichtung von Spesen und Entschädigungen an die
-Mitarbeitenden des Kantons Basel-Stadt *
+Verordnung über die Ausrichtung von Spesen und Entschädigungen an die Mitarbeitenden des Kantons Basel-Stadt \*
+
 (Spesenverordnung)
-Vom 27. Juni 1995 (Stand 13. Februar 2025)
+
+Vom 27. Juni 1995 (Stand 26. Juni 2025)
+
 Der Regierungsrat des Kantons Basel-Stadt
+
 beschliesst:
 
-I.
-§ 1
+# I.
 
-Allgemeines
+###### § 1 Allgemeines
 
-Mitarbeitende, die im Rahmen ihrer Tätigkeit funktionsbedingte Auslagen haben, erhalten diese im
-Sinne einer vollen oder teilweisen Spesen- bzw. Kostenvergütung nach Massgabe der nachstehenden
-Bestimmungen zurückerstattet. *
-2
-Die Departemente können für einzelne Bereiche von dieser Verordnung abweichende oder ergänzende Regelungen erlassen. Diese unterliegen der Genehmigung durch den Regierungsrat. *
-1
+<sup>1</sup> Mitarbeitende, die im Rahmen ihrer Tätigkeit funktionsbedingte Auslagen haben, erhalten diese im Sinne einer vollen oder teilweisen Spesen- bzw. Kostenvergütung nach Massgabe der nachstehenden Bestimmungen zurückerstattet. \*
 
-§ 2
+<sup>2</sup> Die Departemente können für einzelne Bereiche von dieser Verordnung abweichende oder ergänzende Regelungen erlassen. Diese unterliegen der Genehmigung durch den Regierungsrat. \*
 
-Handhabung (Bewilligung, Kontrolle, Visumspflicht)
+###### § 2 Handhabung (Bewilligung, Kontrolle, Visumspflicht)
 
-Die Departemente bestimmen jeweils für ihren Bereich die für die Erteilung von Bewilligungen zuständigen Stellen. Verantwortlich für die einheitliche Handhabung der Spesenverordnung ist der Personalchef bzw. die Personalchefin. Er bzw. sie regelt die interne Visumspflicht für die Spesenbelege.
-1
+<sup>1</sup> Die Departemente bestimmen jeweils für ihren Bereich die für die Erteilung von Bewilligungen zuständigen Stellen. Verantwortlich für die einheitliche Handhabung der Spesenverordnung ist der Personalchef bzw. die Personalchefin. Er bzw. sie regelt die interne Visumspflicht für die Spesenbelege.
 
-§ 3
-1
+###### § 3 Gliederung der Spesen
 
-Gliederung der Spesen
+<sup>1</sup> Die Spesen- und Kostenbeitragsarten gliedern sich wie folgt:[^1]
 
-Die Spesen- und Kostenbeitragsarten gliedern sich wie folgt: 1)
-a)
-Reise- und Transportspesen,
-b)
-Verpflegungsspesen,
-c)
-übrige Spesen und Kostenbeiträge.
+- a) Reise- und Transportspesen,
+- b) Verpflegungsspesen,
+- c) übrige Spesen und Kostenbeiträge.
 
-§ 3a *
+###### § 3a \* Reisespesen
 
-Reisespesen
+<sup>1</sup> Reisespesen werden für Auslagen von Mitarbeitenden auf Dienstreisen zur Erledigung von Dienstgeschäften ausserhalb des Dienstortes vergütet. \*
 
-Reisespesen werden für Auslagen von Mitarbeitenden auf Dienstreisen zur Erledigung von Dienstgeschäften ausserhalb des Dienstortes vergütet. *
-1
+## A. Reise- und Transportspesen
 
-A. Reise- und Transportspesen
-§ 4
+###### § 4 Verkehrsmittel \*
 
-Verkehrsmittel *
+<sup>1</sup> Grundsätzlich sind für Dienstreisen die Öffentlichen Verkehrsmittel zu benützen. \*
 
-Grundsätzlich sind für Dienstreisen die Öffentlichen Verkehrsmittel zu benützen. *
-Ist die Benützung öffentlicher Verkehrsmittel nicht möglich und stehen zudem keine Dienstfahrzeuge
-zur Verfügung, können Dienstfahrten mit Privatautos bewilligt werden. *
-3
-Die Nutzung des Flugzeugs ist für Dienstreisen nur dann erlaubt, wenn das Reiseziel ausserhalb eines
-Radius von 1‘000 Kilometern ab Basel-Stadt liegt. Ausnahmen davon sind restriktiv zu bewilligen. *
-1
-2
+<sup>2</sup> Ist die Benützung öffentlicher Verkehrsmittel nicht möglich und stehen zudem keine Dienstfahrzeuge zur Verfügung, können Dienstfahrten mit Privatautos bewilligt werden. \*
 
-1)
+<sup>3</sup> Die Nutzung des Flugzeugs ist für Dienstreisen nur dann erlaubt, wenn das Reiseziel ausserhalb eines Radius von 1‘000 Kilometern ab Basel-Stadt liegt. Ausnahmen davon sind restriktiv zu bewilligen. \*
 
-Softwarebedingte, redaktionelle Einfügungen von Gliederungsbuchstaben oder -ziffern.
+###### § 5 \* Autoentschädigung \*
 
-1
+<sup>1</sup> Es werden folgende Entschädigungen ausgerichtet:
 
-164.420
+Bei mehr als 4000 km bewilligten jährlichen Fahrleistung mit dem Privatfahrzeug wird anstelle einer Kilometerentschädigung eine Pauschale ausgerichtet:
 
-Lohn und Entschädigungen
-
-§ 5*
-
-Autoentschädigung *
-
-Es werden folgende Entschädigungen ausgerichtet:
-Bei mehr als 4000 km bewilligten jährlichen Fahrleistung mit dem Privatfahrzeug wird anstelle einer
-Kilometerentschädigung eine Pauschale ausgerichtet:
-1
-
-Fahrzeuge der Kat. A
-
-Fahrzeuge der Kat. B
-
-Jährlicher Grundbetrag
-
-CHF 1'200
-
-CHF 1'600
-
-plus Kilometerentschädigung
-
-CHF –.40
-
-CHF –.50
+|  | Fahrzeuge der Kat. A | Fahrzeuge der Kat. B |
+|---|---|---|
+| Jährlicher Grundbetrag | CHF 1'200 | CHF 1'600 |
+| plus Kilometerentschädigung | CHF –.40 | CHF –.50 |
 
 Fahrzeuge Kat. A: Fahrzeuge, die nicht unter die Kat. B fallen
+
 Fahrzeuge Kat. B: Solar- und Elektrofahrzeuge.
-2
-Bei weniger als 4'000 km bewilligter jährlicher Fahrleistung mit dem Privatfahrzeug wird aufgrund
-der Dienstfahrtenkontrolle eine Kilometerentschädigung von CHF –.70 ausgerichtet für Fahrzeuge der
-Kat. A und CHF –.90 für Fahrzeuge der Kat. B. Die Dienstfahrtenkontrolle ist obligatorisch und soll
-Auskunft geben über den Grund der Dienstfahrt, den Kilometerstand vor und nach der Fahrt sowie die
-Fahrtstrecke.
-§ 6*
-Das Betriebsrisiko des Privatfahrzeuges (Kosten, Versicherungen usw.) trägt vollumfänglich der Halter oder die Halterin selbst und kann der Verwaltung nicht überbunden werden; vorbehalten bleiben
-die Bestimmungen der Richtlinien von HR BS 2) betreffend Schäden an privaten Sachen von Mitarbeitenden des Kantons Basel-Stadt vom 14. Januar 2010.
-1
 
-§ 7*
-Dienstfahrzeuge dürfen nicht für Privatfahrten verwendet werden. Über Ausnahmen für die private
-Benützung von Nutzfahrzeugen entscheidet die zuständige Bewilligungsinstanz. Der Tarif beträgt für
-Nutzfahrzeuge CHF 1.40 und für Personenwagen CHF –.70 pro Kilometer.
-1
+<sup>2</sup> Bei weniger als 4'000 km bewilligter jährlicher Fahrleistung mit dem Privatfahrzeug wird aufgrund der Dienstfahrtenkontrolle eine Kilometerentschädigung von CHF –.70 ausgerichtet für Fahrzeuge der Kat. A und CHF –.90 für Fahrzeuge der Kat. B. Die Dienstfahrtenkontrolle ist obligatorisch und soll Auskunft geben über den Grund der Dienstfahrt, den Kilometerstand vor und nach der Fahrt sowie die Fahrtstrecke.
 
-§ 8
-Das Tragen von Sicherheitsgurten ist sowohl bei dienstlichen Fahrten mit Privatfahrzeugen als auch
-mit Dienstfahrzeugen obligatorisch.
-1
+###### § 6 \*
 
-§ 9
+<sup>1</sup> Das Betriebsrisiko des Privatfahrzeuges (Kosten, Versicherungen usw.) trägt vollumfänglich der Halter oder die Halterin selbst und kann der Verwaltung nicht überbunden werden; vorbehalten bleiben die Bestimmungen der Richtlinien von HR BS[^2] betreffend Schäden an privaten Sachen von Mitarbeitenden des Kantons Basel-Stadt vom 14. Januar 2010.
 
-Dienstfahrten mit Motorrad-, Moped- und Fahrrad *
+###### § 7 \*
 
-Bei durchschnittlich mindestens vier angeordneten Dienstfahrten pro Woche werden anstelle einer
-Spesenentschädigung gemäss § 13 Abs. 1 für die Verwendung privater Motorräder, Kleinmotorräder,
-Motorfahrräder und Fahrräder jährliche Pauschalentschädigungen von einheitlich CHF 300 ausgerichtet. *
-2
-Zusätzliche Kilometer-Entschädigungen (bzw. Tram-Entschädigungen) werden keine ausgerichtet.
-Dies gilt auch für sporadisch ausgeführte Dienstfahrten.
-1
+<sup>1</sup> Dienstfahrzeuge dürfen nicht für Privatfahrten verwendet werden. Über Ausnahmen für die private Benützung von Nutzfahrzeugen entscheidet die zuständige Bewilligungsinstanz. Der Tarif beträgt für Nutzfahrzeuge CHF 1.40 und für Personenwagen CHF –.70 pro Kilometer.
 
-§ 10 *
+###### § 8
 
-…
+<sup>1</sup> Das Tragen von Sicherheitsgurten ist sowohl bei dienstlichen Fahrten mit Privatfahrzeugen als auch mit Dienstfahrzeugen obligatorisch.
 
-§ 11 *
+###### § 9 Dienstfahrten mit Motorrad-, Moped- und Fahrrad \*
 
-Bahnspesen *
+<sup>1</sup> Bei durchschnittlich mindestens vier angeordneten Dienstfahrten pro Woche werden anstelle einer Spesenentschädigung gemäss § 13 Abs. 1 für die Verwendung privater Motorräder, Kleinmotorräder, Motorfahrräder und Fahrräder jährliche Pauschalentschädigungen von einheitlich CHF 300 ausgerichtet. \*
 
-Für Dienstreisen mit der Bahn werden die Kosten auf folgender Basis vergütet: *
+<sup>2</sup> Zusätzliche Kilometer-Entschädigungen (bzw. Tram-Entschädigungen) werden keine ausgerichtet. Dies gilt auch für sporadisch ausgeführte Dienstfahrten.
 
-1
+###### § 10 \* …
 
-a)
+###### § 11 \* Bahnspesen \*
 
-Mitarbeiterinnen und Mitarbeiter der LK 16-28:
+<sup>1</sup> Für Dienstreisen mit der Bahn werden die Kosten auf folgender Basis vergütet: \*
 
-1. Klasse
+| a) | Mitarbeiterinnen und Mitarbeiter der LK 16-28: | 1. Klasse |
+|---|---|---|
+| b) | Mitarbeiterinnen und Mitarbeiter der LK 01-15: | 2. Klasse |
+| c) | Mitarbeiterinnen und Mitarbeiter der LK 01-15 in Begleitung eines bzw. einer Vorgesetzen der Lohnklasse 16-28: | 1. Klasse |
 
-2)
+<sup>1<sup>bis</sup></sup> Dienstreisen mit der Bahn innerhalb der Schweiz werden bis zur Summe des doppelten Betrages des Jahres-Halbtax-Abonnements (dieses mit eingeschlossen) voll vergütet, hernach nur noch zum halben Tarif. \*
 
-Die Bezeichnung der Verwaltungseinheit wurde gemäss § 7 Abs. 3 des Publikationsgesetzes vom 19. Oktober 2016 angepasst; RRB vom 16. 10.
-2018.
+<sup>2</sup> Für Mitarbeiterinnen und Mitarbeiter, die privat über ein Generalabonnement (GA) verfügen, gilt dieselbe Entschädigungsregel wie in Abs. 1, jedoch bis höchstens zur Summe für die Kosten eines Jahres-GA (1. bzw. 2. Klasse gemäss LK).
 
-2
+<sup>3</sup> Für Mitarbeiterinnen und Mitarbeiter, die häufig Dienstreisen absolvieren, kann die Anschaffung eines Generalabonnements durch die Anstellungsbehörde bewilligt werden, wenn dieses im Vergleich zur Regelung gemäss Abs. 1 für die Dienststelle oder den Betrieb wirtschaftlicher ist.
 
-Lohn und Entschädigungen
+<sup>4</sup> … \*
 
-164.420
+<sup>5</sup> … \*
 
-b)
+###### § 11a \* Flugspesen
 
-Mitarbeiterinnen und Mitarbeiter der LK 01-15:
+<sup>1</sup> Bei bewilligten Flugreisen werden die Kosten für die Economy Class vergütet.
 
-2. Klasse
+<sup>2</sup> Ab einer Flugzeit von fünf Stunden werden den Dienstellenleitenden und deren Stellvertretungen sowie den Generalsekretärinnen bzw. -sekretären die Kosten für die Business Class vergütet.
 
-c)
+###### § 12 \*
 
-Mitarbeiterinnen und Mitarbeiter der LK 01-15 in Begleitung eines bzw. einer Vorgesetzen der Lohnklasse 16-28:
+<sup>1</sup> Für die Verpflegung auf Dienstreisen werden die effektiven Kosten entschädigt, wobei höchstens folgende Beträge ausgerichtet werden:
 
-1. Klasse
+- a) Mittagessen, Nachtessen
+- b) Notwendig gewordene, von der zuständigen Stelle bewilligte Übernachtung mit Frühstück
 
-Dienstreisen mit der Bahn innerhalb der Schweiz werden bis zur Summe des doppelten Betrages
-des Jahres-Halbtax-Abonnements (dieses mit eingeschlossen) voll vergütet, hernach nur noch zum halben Tarif. *
-2
-Für Mitarbeiterinnen und Mitarbeiter, die privat über ein Generalabonnement (GA) verfügen, gilt
-dieselbe Entschädigungsregel wie in Abs. 1, jedoch bis höchstens zur Summe für die Kosten eines
-Jahres-GA (1. bzw. 2. Klasse gemäss LK).
-3
-Für Mitarbeiterinnen und Mitarbeiter, die häufig Dienstreisen absolvieren, kann die Anschaffung eines Generalabonnements durch die Anstellungsbehörde bewilligt werden, wenn dieses im Vergleich
-zur Regelung gemäss Abs. 1 für die Dienststelle oder den Betrieb wirtschaftlicher ist.
-4
-…*
-5
-…*
-1bis
+<sup>2</sup> Reichen diese Ansätze nachgewiesenermassen aus dienstlichen Gründen zur Deckung der tatsächlichen Auslagen nicht aus, so können gegen Vorweisung der entsprechenden Quittungen bzw. Belege die effektiven Auslagen ersetzt werden.
 
-§ 11a *
+###### § 13 Dienstfahrten mit Tram und Bus \*
 
-Flugspesen
+<sup>1</sup> Bei durchschnittlich mindestens vier angeordneten Dienstfahrten pro Woche haben die Mitarbeitenden nach dem Erwerb eines Jobtickets des Tarifverbunds Nordwestschweiz (TNW) Anspruch auf eine Rückvergütung der Kosten bis zu einem Selbstbehalt von 20 %. \*
 
-Bei bewilligten Flugreisen werden die Kosten für die Economy Class vergütet.
-Ab einer Flugzeit von fünf Stunden werden den Dienstellenleitenden und deren Stellvertretungen sowie den Generalsekretärinnen bzw. -sekretären die Kosten für die Business Class vergütet.
-1
-2
+<sup>1<sup>bis</sup></sup> Für sporadische Dienstfahrten stehen auf den zuständigen Sekretariaten Mehrfahrtenkarten zur Verfügung. \*
 
-§ 12 *
-Für die Verpflegung auf Dienstreisen werden die effektiven Kosten entschädigt, wobei höchstens folgende Beträge ausgerichtet werden:
-a)
-Mittagessen, Nachtessen
-CHF 30
-b)
-Notwendig gewordene, von der zuständigen Stelle bewilligte Übernachtung
-mit Frühstück
-CHF 120
-1
+<sup>2</sup> Reinigungshilfen im Stundenlohn, die durchschnittlich für nicht mehr als drei Stunden pro Tag angestellt sind, erhalten einen Beitrag in der Höhe der effektiven Fahrtkosten für den Arbeitsweg, jedoch höchstens bis zu einem Betrag von CHF 27 pro Monat. \*
 
-Reichen diese Ansätze nachgewiesenermassen aus dienstlichen Gründen zur Deckung der tatsächlichen Auslagen nicht aus, so können gegen Vorweisung der entsprechenden Quittungen bzw. Belege
-die effektiven Auslagen ersetzt werden.
-2
+## B. Verpflegungsspesen
 
-§ 13
+###### § 14 \* Verpflegungsentschädigung
 
-Dienstfahrten mit Tram und Bus *
+## C. Übrige Spesen und Kostenbeiträge
 
-Bei durchschnittlich mindestens vier angeordneten Dienstfahrten pro Woche haben die Mitarbeitenden nach dem Erwerb eines Jobtickets des Tarifverbunds Nordwestschweiz (TNW) Anspruch auf eine
-Rückvergütung der Kosten bis zu einem Selbstbehalt von 20 %. *
-1bis
-Für sporadische Dienstfahrten stehen auf den zuständigen Sekretariaten Mehrfahrtenkarten zur Verfügung. *
-2
-Reinigungshilfen im Stundenlohn, die durchschnittlich für nicht mehr als drei Stunden pro Tag angestellt sind, erhalten einen Beitrag in der Höhe der effektiven Fahrtkosten für den Arbeitsweg, jedoch
-höchstens bis zu einem Betrag von CHF 27 pro Monat. *
-1
+###### § 15 \* …
 
-B. Verpflegungsspesen
-§ 14 *
+###### § 16 Funktionsspesen
 
-Verpflegungsentschädigung
+<sup>1</sup> Funktionsspesen sind Auslagen, die Mitarbeiterinnen und Mitarbeiter aufgrund ihrer Funktion tätigen müssen (dies betrifft zum Beispiel Funktionen mit Repräsentationsaufgaben, Detektivfunktionen bei der Kantonspolizei und bei der Staatsanwaltschaft u. ä.). Diese Auslagen werden grundsätzlich gegen Quittung vergütet. In begründeten Ausnahmefällen kann die Quittung ersetzt werden durch eine vom Vorgesetzten oder von der Vorgesetzten kontrollierte Selbstaufschreibung.
 
-C. Übrige Spesen und Kostenbeiträge
-§ 15 *
+###### § 17 \* Kostenbeiträge
 
-…
-3
+<sup>1</sup> Mitarbeiterinnen und Mitarbeiter können aufgrund der massgebenden Regierungsratsbeschlüsse und im Rahmen von HR BS[^3] erlassenen Richtlinien bei Sachschäden an ihrem Eigentum, die sie in Verrichtung ihrer Tätigkeit erleiden, Anträge auf Kostenbeiträge stellen.
 
-Lohn und Entschädigungen
+# II.
 
-§ 16
+###### § 18 Schlussbestimmungen
 
-164.420
+<sup>1</sup> Auf den Zeitpunkt der Wirksamkeit dieser Verordnung werden folgende Regierungsratsbeschlüsse, Richtlinien und Weisungen aufgehoben:
 
-Funktionsspesen
+– Ordnung betreffend Auslagenersatz für Dienstreisen der Mitarbeiter der öffentlichen Verwaltung des Kantons Basel-Stadt vom 28. Juni 1971,
 
-Funktionsspesen sind Auslagen, die Mitarbeiterinnen und Mitarbeiter aufgrund ihrer Funktion tätigen
-müssen (dies betrifft zum Beispiel Funktionen mit Repräsentationsaufgaben, Detektivfunktionen bei
-der Kantonspolizei und bei der Staatsanwaltschaft u. ä.). Diese Auslagen werden grundsätzlich gegen
-Quittung vergütet. In begründeten Ausnahmefällen kann die Quittung ersetzt werden durch eine vom
-Vorgesetzten oder von der Vorgesetzten kontrollierte Selbstaufschreibung.
-1
-
-§ 17 *
-
-Kostenbeiträge
-
-Mitarbeiterinnen und Mitarbeiter können aufgrund der massgebenden Regierungsratsbeschlüsse und
-im Rahmen von HR BS 3) erlassenen Richtlinien bei Sachschäden an ihrem Eigentum, die sie in Verrichtung ihrer Tätigkeit erleiden, Anträge auf Kostenbeiträge stellen.
-1
-
-II.
-§ 18
-
-Schlussbestimmungen
-
-Auf den Zeitpunkt der Wirksamkeit dieser Verordnung werden folgende Regierungsratsbeschlüsse,
-Richtlinien und Weisungen aufgehoben:
-– Ordnung betreffend Auslagenersatz für Dienstreisen der Mitarbeiter der öffentlichen Verwaltung des
-Kantons Basel-Stadt vom 28. Juni 1971,
 – RRB Nr. 4017 vom 21. Dezember 1971,
+
 – RRB Nr. 4018 vom 21. Dezember 1971,
+
 – RRB Nr. 4371 vom 19. Dezember 1972,
+
 – RRB Nr. 1251 vom 4. April 1973,
+
 – RRB Nr. 339 vom 24. Januar 1978,
+
 – RRB 45/15b vom 20. November 1984,
+
 – RRB 49/102 vom 18. Dezember 1984,
+
 – RRB 53/16 vom 23. Dezember 1986,
+
 – RRB 4/8 vom 26. Januar 1988,
+
 – RRB 1/19 vom 3. Januar 1990,
+
 – RRB 29/34 vom 13. Juli 1993,
-– Ausführungsvorschriften des Personalamtes vom 31. März 1981 zum RRB 4371 vom 19. Dezember
-1972,
-– Weisung des Personalamtes vom 11. Dezember 1987 betreffend den Fahrtkostenersatz für den
-Arbeitsweg der Putzhilfskräfte (LKl. 30 und 31).
-1
 
-§ 19
-1
+– Ausführungsvorschriften des Personalamtes vom 31. März 1981 zum RRB 4371 vom 19. Dezember 1972,
 
-3)
+– Weisung des Personalamtes vom 11. Dezember 1987 betreffend den Fahrtkostenersatz für den Arbeitsweg der Putzhilfskräfte (LKl. 30 und 31).
 
-Diese Verordnung ist zu publizieren; sie wird auf den 1. Juli 1995 wirksam.
+###### § 19
 
-Die Bezeichnung der Verwaltungseinheit wurde gemäss § 7 Abs. 3 des Publikationsgesetzes vom 19. Oktober 2016 angepasst; RRB vom 16. 10.
-2018.
-
-4
-
-164.420
-
-Lohn und Entschädigungen
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-Fundstelle
-
-27.06.1995
-
-01.07.1995
-
-Erlass
-
-Erstfassung
+<sup>1</sup> Diese Verordnung ist zu publizieren; sie wird auf den 1. Juli 1995 wirksam.
 
 KB 01.07.1995
 
-06.07.2004
-
-01.01.2005
-
-§ 14
-
-aufgehoben
-
--
-
-06.03.2012
-
-01.01.2012
-
-§5
-
-totalrevidiert
-
--
-
-06.03.2012
-
-01.01.2012
-
-§6
-
-totalrevidiert
-
--
-
-06.03.2012
-
-01.01.2012
-
-§7
-
-totalrevidiert
-
--
-
-06.03.2012
-
-01.01.2012
-
-§ 9 Abs. 1
-
-geändert
-
--
-
-06.03.2012
-
-01.01.2012
-
-§ 11
-
-totalrevidiert
-
--
-
-06.03.2012
-
-01.01.2012
-
-§ 12
-
-totalrevidiert
-
--
-
-06.03.2012
-
-01.01.2012
-
-§ 13 Abs. 2
-
-geändert
-
--
-
-06.03.2012
-
-01.01.2012
-
-§ 15
-
-aufgehoben
-
--
-
-06.03.2012
-
-01.01.2012
-
-§ 17
-
-totalrevidiert
-
--
-
-14.03.2017
-
-19.03.2017
-
-§ 1 Abs. 2
-
-eingefügt
-
-KB 18.03.2017
-
-02.06.2020
-
-01.07.2020
-
-§ 3a
-
-eingefügt
-
-KB 06.06.2020
-
-02.06.2020
-
-01.07.2020
-
-§4
-
-Titel geändert
-
-KB 06.06.2020
-
-02.06.2020
-
-01.07.2020
-
-§ 4 Abs. 1
-
-geändert
-
-KB 06.06.2020
-
-02.06.2020
-
-01.07.2020
-
-§ 4 Abs. 2
-
-eingefügt
-
-KB 06.06.2020
-
-02.06.2020
-
-01.07.2020
-
-§ 4 Abs. 3
-
-eingefügt
-
-KB 06.06.2020
-
-02.06.2020
-
-01.07.2020
-
-§5
-
-Titel geändert
-
-KB 06.06.2020
-
-02.06.2020
-
-01.07.2020
-
-§ 10
-
-aufgehoben
-
-KB 06.06.2020
-
-02.06.2020
-
-01.07.2020
-
-§ 11
-
-Titel geändert
-
-KB 06.06.2020
-
-02.06.2020
-
-01.07.2020
-
-§ 11 Abs. 1
-
-geändert
-
-KB 06.06.2020
-
-02.06.2020
-
-01.07.2020
-
-§ 11 Abs. 1bis
-
-eingefügt
-
-KB 06.06.2020
-
-02.06.2020
-
-01.07.2020
-
-§ 11 Abs. 4
-
-aufgehoben
-
-KB 06.06.2020
-
-02.06.2020
-
-01.07.2020
-
-§ 11 Abs. 5
-
-aufgehoben
-
-KB 06.06.2020
-
-02.06.2020
-
-01.07.2020
-
-§ 11a
-
-eingefügt
-
-KB 06.06.2020
-
-17.12.2024
-
-13.02.2025
-
-Erlasstitel
-
-geändert
-
-KB 05.07.2025
-
-17.12.2024
-
-13.02.2025
-
-§ 1 Abs. 1
-
-geändert
-
-KB 05.07.2025
-
-17.12.2024
-
-13.02.2025
-
-§ 3a Abs. 1
-
-geändert
-
-KB 05.07.2025
-
-17.12.2024
-
-13.02.2025
-
-§9
-
-Titel geändert
-
-KB 05.07.2025
-
-17.12.2024
-
-13.02.2025
-
-§ 9 Abs. 1
-
-geändert
-
-KB 05.07.2025
-
-17.12.2024
-
-13.02.2025
-
-§ 13
-
-Titel geändert
-
-KB 05.07.2025
-
-17.12.2024
-
-13.02.2025
-
-§ 13 Abs. 1
-
-geändert
-
-KB 05.07.2025
-
-17.12.2024
-
-13.02.2025
-
-§ 13 Abs. 1bis
-
-eingefügt
-
-KB 05.07.2025
-
-5
-
-164.420
-
-Lohn und Entschädigungen
-
-Änderungstabelle - Nach Artikel
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
-
-Erlass
-
-27.06.1995
-
-01.07.1995
-
-Erstfassung
-
-KB 01.07.1995
-
-Erlasstitel
-
-17.12.2024
-
-13.02.2025
-
-geändert
-
-KB 05.07.2025
-
-§ 1 Abs. 1
-
-17.12.2024
-
-13.02.2025
-
-geändert
-
-KB 05.07.2025
-
-§ 1 Abs. 2
-
-14.03.2017
-
-19.03.2017
-
-eingefügt
-
-KB 18.03.2017
-
-§ 3a
-
-02.06.2020
-
-01.07.2020
-
-eingefügt
-
-KB 06.06.2020
-
-§ 3a Abs. 1
-
-17.12.2024
-
-13.02.2025
-
-geändert
-
-KB 05.07.2025
-
-§4
-
-02.06.2020
-
-01.07.2020
-
-Titel geändert
-
-KB 06.06.2020
-
-§ 4 Abs. 1
-
-02.06.2020
-
-01.07.2020
-
-geändert
-
-KB 06.06.2020
-
-§ 4 Abs. 2
-
-02.06.2020
-
-01.07.2020
-
-eingefügt
-
-KB 06.06.2020
-
-§ 4 Abs. 3
-
-02.06.2020
-
-01.07.2020
-
-eingefügt
-
-KB 06.06.2020
-
-§5
-
-06.03.2012
-
-01.01.2012
-
-totalrevidiert
-
--
-
-§5
-
-02.06.2020
-
-01.07.2020
-
-Titel geändert
-
-KB 06.06.2020
-
-§6
-
-06.03.2012
-
-01.01.2012
-
-totalrevidiert
-
--
-
-§7
-
-06.03.2012
-
-01.01.2012
-
-totalrevidiert
-
--
-
-§9
-
-17.12.2024
-
-13.02.2025
-
-Titel geändert
-
-KB 05.07.2025
-
-§ 9 Abs. 1
-
-06.03.2012
-
-01.01.2012
-
-geändert
-
--
-
-§ 9 Abs. 1
-
-17.12.2024
-
-13.02.2025
-
-geändert
-
-KB 05.07.2025
-
-§ 10
-
-02.06.2020
-
-01.07.2020
-
-aufgehoben
-
-KB 06.06.2020
-
-§ 11
-
-06.03.2012
-
-01.01.2012
-
-totalrevidiert
-
--
-
-§ 11
-
-02.06.2020
-
-01.07.2020
-
-Titel geändert
-
-KB 06.06.2020
-
-§ 11 Abs. 1
-
-02.06.2020
-
-01.07.2020
-
-geändert
-
-KB 06.06.2020
-
-§ 11 Abs. 1bis
-
-02.06.2020
-
-01.07.2020
-
-eingefügt
-
-KB 06.06.2020
-
-§ 11 Abs. 4
-
-02.06.2020
-
-01.07.2020
-
-aufgehoben
-
-KB 06.06.2020
-
-§ 11 Abs. 5
-
-02.06.2020
-
-01.07.2020
-
-aufgehoben
-
-KB 06.06.2020
-
-§ 11a
-
-02.06.2020
-
-01.07.2020
-
-eingefügt
-
-KB 06.06.2020
-
-§ 12
-
-06.03.2012
-
-01.01.2012
-
-totalrevidiert
-
--
-
-§ 13
-
-17.12.2024
-
-13.02.2025
-
-Titel geändert
-
-KB 05.07.2025
-
-§ 13 Abs. 1
-
-17.12.2024
-
-13.02.2025
-
-geändert
-
-KB 05.07.2025
-
-§ 13 Abs. 1
-
-17.12.2024
-
-13.02.2025
-
-eingefügt
-
-KB 05.07.2025
-
-§ 13 Abs. 2
-
-06.03.2012
-
-01.01.2012
-
-geändert
-
--
-
-§ 14
-
-06.07.2004
-
-01.01.2005
-
-aufgehoben
-
--
-
-§ 15
-
-06.03.2012
-
-01.01.2012
-
-aufgehoben
-
--
-
-§ 17
-
-06.03.2012
-
-01.01.2012
-
-totalrevidiert
-
--
-
-bis
-
-6
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 27.06.1995 | 01.07.1995 | Erlass | Erstfassung | KB 01.07.1995 |
+| 06.07.2004 | 01.01.2005 | § 14 | aufgehoben | - |
+| 06.03.2012 | 01.01.2012 | § 5 | totalrevidiert | - |
+| 06.03.2012 | 01.01.2012 | § 6 | totalrevidiert | - |
+| 06.03.2012 | 01.01.2012 | § 7 | totalrevidiert | - |
+| 06.03.2012 | 01.01.2012 | § 9 Abs. 1 | geändert | - |
+| 06.03.2012 | 01.01.2012 | § 11 | totalrevidiert | - |
+| 06.03.2012 | 01.01.2012 | § 12 | totalrevidiert | - |
+| 06.03.2012 | 01.01.2012 | § 13 Abs. 2 | geändert | - |
+| 06.03.2012 | 01.01.2012 | § 15 | aufgehoben | - |
+| 06.03.2012 | 01.01.2012 | § 17 | totalrevidiert | - |
+| 14.03.2017 | 19.03.2017 | § 1 Abs. 2 | eingefügt | KB 18.03.2017 |
+| 02.06.2020 | 01.07.2020 | § 3a | eingefügt | KB 06.06.2020 |
+| 02.06.2020 | 01.07.2020 | § 4 | Titel geändert | KB 06.06.2020 |
+| 02.06.2020 | 01.07.2020 | § 4 Abs. 1 | geändert | KB 06.06.2020 |
+| 02.06.2020 | 01.07.2020 | § 4 Abs. 2 | eingefügt | KB 06.06.2020 |
+| 02.06.2020 | 01.07.2020 | § 4 Abs. 3 | eingefügt | KB 06.06.2020 |
+| 02.06.2020 | 01.07.2020 | § 5 | Titel geändert | KB 06.06.2020 |
+| 02.06.2020 | 01.07.2020 | § 10 | aufgehoben | KB 06.06.2020 |
+| 02.06.2020 | 01.07.2020 | § 11 | Titel geändert | KB 06.06.2020 |
+| 02.06.2020 | 01.07.2020 | § 11 Abs. 1 | geändert | KB 06.06.2020 |
+| 02.06.2020 | 01.07.2020 | § 11 Abs. 1<sup>bis</sup> | eingefügt | KB 06.06.2020 |
+| 02.06.2020 | 01.07.2020 | § 11 Abs. 4 | aufgehoben | KB 06.06.2020 |
+| 02.06.2020 | 01.07.2020 | § 11 Abs. 5 | aufgehoben | KB 06.06.2020 |
+| 02.06.2020 | 01.07.2020 | § 11a | eingefügt | KB 06.06.2020 |
+| 17.12.2024 | 26.06.2025 | Erlasstitel | geändert | KB 05.07.2025 |
+| 17.12.2024 | 26.06.2025 | § 1 Abs. 1 | geändert | KB 05.07.2025 |
+| 17.12.2024 | 26.06.2025 | § 3a Abs. 1 | geändert | KB 05.07.2025 |
+| 17.12.2024 | 26.06.2025 | § 9 | Titel geändert | KB 05.07.2025 |
+| 17.12.2024 | 26.06.2025 | § 9 Abs. 1 | geändert | KB 05.07.2025 |
+| 17.12.2024 | 26.06.2025 | § 13 | Titel geändert | KB 05.07.2025 |
+| 17.12.2024 | 26.06.2025 | § 13 Abs. 1 | geändert | KB 05.07.2025 |
+| 17.12.2024 | 26.06.2025 | § 13 Abs. 1<sup>bis</sup> | eingefügt | KB 05.07.2025 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 27.06.1995 | 01.07.1995 | Erstfassung | KB 01.07.1995 |
+| Erlasstitel | 17.12.2024 | 26.06.2025 | geändert | KB 05.07.2025 |
+| § 1 Abs. 1 | 17.12.2024 | 26.06.2025 | geändert | KB 05.07.2025 |
+| § 1 Abs. 2 | 14.03.2017 | 19.03.2017 | eingefügt | KB 18.03.2017 |
+| § 3a | 02.06.2020 | 01.07.2020 | eingefügt | KB 06.06.2020 |
+| § 3a Abs. 1 | 17.12.2024 | 26.06.2025 | geändert | KB 05.07.2025 |
+| § 4 | 02.06.2020 | 01.07.2020 | Titel geändert | KB 06.06.2020 |
+| § 4 Abs. 1 | 02.06.2020 | 01.07.2020 | geändert | KB 06.06.2020 |
+| § 4 Abs. 2 | 02.06.2020 | 01.07.2020 | eingefügt | KB 06.06.2020 |
+| § 4 Abs. 3 | 02.06.2020 | 01.07.2020 | eingefügt | KB 06.06.2020 |
+| § 5 | 06.03.2012 | 01.01.2012 | totalrevidiert | - |
+| § 5 | 02.06.2020 | 01.07.2020 | Titel geändert | KB 06.06.2020 |
+| § 6 | 06.03.2012 | 01.01.2012 | totalrevidiert | - |
+| § 7 | 06.03.2012 | 01.01.2012 | totalrevidiert | - |
+| § 9 | 17.12.2024 | 26.06.2025 | Titel geändert | KB 05.07.2025 |
+| § 9 Abs. 1 | 06.03.2012 | 01.01.2012 | geändert | - |
+| § 9 Abs. 1 | 17.12.2024 | 26.06.2025 | geändert | KB 05.07.2025 |
+| § 10 | 02.06.2020 | 01.07.2020 | aufgehoben | KB 06.06.2020 |
+| § 11 | 06.03.2012 | 01.01.2012 | totalrevidiert | - |
+| § 11 | 02.06.2020 | 01.07.2020 | Titel geändert | KB 06.06.2020 |
+| § 11 Abs. 1 | 02.06.2020 | 01.07.2020 | geändert | KB 06.06.2020 |
+| § 11 Abs. 1<sup>bis</sup> | 02.06.2020 | 01.07.2020 | eingefügt | KB 06.06.2020 |
+| § 11 Abs. 4 | 02.06.2020 | 01.07.2020 | aufgehoben | KB 06.06.2020 |
+| § 11 Abs. 5 | 02.06.2020 | 01.07.2020 | aufgehoben | KB 06.06.2020 |
+| § 11a | 02.06.2020 | 01.07.2020 | eingefügt | KB 06.06.2020 |
+| § 12 | 06.03.2012 | 01.01.2012 | totalrevidiert | - |
+| § 13 | 17.12.2024 | 26.06.2025 | Titel geändert | KB 05.07.2025 |
+| § 13 Abs. 1 | 17.12.2024 | 26.06.2025 | geändert | KB 05.07.2025 |
+| § 13 Abs. 1<sup>bis</sup> | 17.12.2024 | 26.06.2025 | eingefügt | KB 05.07.2025 |
+| § 13 Abs. 2 | 06.03.2012 | 01.01.2012 | geändert | - |
+| § 14 | 06.07.2004 | 01.01.2005 | aufgehoben | - |
+| § 15 | 06.03.2012 | 01.01.2012 | aufgehoben | - |
+| § 17 | 06.03.2012 | 01.01.2012 | totalrevidiert | - |
+
+[^1]: Softwarebedingte, redaktionelle Einfügungen von Gliederungsbuchstaben oder -ziffern.
+[^2]: Die Bezeichnung der Verwaltungseinheit wurde gemäss § 7 Abs. 3 des Publikationsgesetzes vom 19. Oktober 2016 angepasst; RRB vom 16. 10. 2018.
+[^3]: Die Bezeichnung der Verwaltungseinheit wurde gemäss § 7 Abs. 3 des Publikationsgesetzes vom 19. Oktober 2016 angepasst; RRB vom 16. 10. 2018.
