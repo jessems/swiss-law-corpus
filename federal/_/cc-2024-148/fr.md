@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2024/148"
 title: "Ordonnance du 10 avril 2024 instituant des mesures concernant le Guatemala"
 lang: "fr"
-version: "2024-04-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/148/20240410/fr/xml/fedlex-data-admin-ch-eli-cc-2024-148-20240410-fr-xml-4.xml"
+version: "2025-06-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/148/20250626/fr/xml/fedlex-data-admin-ch-eli-cc-2024-148-20250626-fr-xml.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordonnance <br>instituant des mesures concernant le Guatemala
 
-du 10 avril 2024 (État le 10 avril 2024)
+du 10 avril 2024 (État le 26 juin 2025)
 
 Le Conseil fédéral suisse,
 
@@ -144,4 +144,4 @@ Annexe
 
 [^1]: RS 946.231
 [^2]: RS 142.204
-[^3]: Le contenu de la présente annexe est publié au RO et au RS uniquement sous la forme d’un renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2024/148 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
+[^3]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2025/420 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
