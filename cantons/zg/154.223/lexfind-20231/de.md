@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "154.223"
 title: "Reglement über die Abgabe und Entschädigung von Arbeitskleidern und Sicherheitsausrüstung in der Direktion des Innern"
 lang: "de"
-version: "2023-12-08"
-source: "https://www.lexfind.ch/tolv/243701/de"
+version: "2025-06-27"
+source: "https://www.lexfind.ch/tolv/253987/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20231"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Zug
 Reglement
 über die Abgabe und Entschädigung von Arbeitskleidern
 und Sicherheitsausrüstung in der Direktion des Innern
-Vom 22. Dezember 2010 (Stand 8. Dezember 2023)
+Vom 22. Dezember 2010 (Stand 27. Juni 2025)
 
 Die Direktion des Innern des Kantons Zug,
 gestützt auf § 9 der Verordnung über besondere Entschädigung (Entschädigungsverordnung) vom 10. August 20101),
@@ -66,56 +66,77 @@ Arbeitskleidern im Amt für Wald und Wild *
 Für die Wildhüterinnen und Wildhüter sowie für die Fischereiaufseherinnen und Fischereiaufseher werden vom Amt für Wald und Wild je nach Bedarf die Bootsausrüstung bestehend aus Schwimmwesten und Schutzhelmen
 sowie die Schutzkleider für Helferinnen und Helfer bei der Elektrofischerei
 zur Verfügung gestellt. Wenn diese Ausrüstungsgegenstände defekt sind,
-werden sie vom Amt für Wald und Wild ersetzt. *
+werden sie vom Amt für Wald und Wild ersetzt. Nach Beendigung des
+Arbeitsverhältnisses sind diese Gegenstände dem Amt für Wald und Wild
+zurückzugeben. *
 2
-Spätestens nach Beendigung des Arbeitsverhältnisses sind diese Gegenstände dem Amt für Wald und Wild zurückzugeben. *
+Für die Arbeitskleidung und -schuhe sowie für weitere in Abs. 1 nicht aufgeführte Sicherheitsausrüstungsgegenstände und Arbeitskleidung, die von
+den Wildhüterinnen und Wildhütern sowie den Fischereiaufseherinnen und
+Fischereiaufsehern auf eigene Kosten angeschafft werden, wird eine Bekleidungs- und Schutzmittelpauschale von Fr. 960.– ausgerichtet. Bei Teilzeitarbeit wird diese Pauschale anteilig gekürzt. *
 3
-Für die Arbeitskleider und -schuhe sowie für weitere in Abs. 1 nicht aufgeführte Sicherheitsausrüstungsgegenstände und Arbeitskleider, welche die
-Wildhüterinnen und Wildhüter sowie die Fischereiaufseherinnen und Fischereiaufseher auf eigene Kosten anschaffen, reinigen, pflegen und nötigenfalls reparieren oder ersetzen müssen – um ihre Arbeit verrichten zu
-können – wird diesen – ausgehend von einem Arbeitspensum von 100 % –
-jährlich eine Pauschalentschädigung in der Höhe von Fr. 960.– ausgerichtet.
-Bei Teilzeitarbeit ist diese Pauschalentschädigung entsprechend zu kürzen. *
-4
-Die Forstwart-Lernenden erhalten vom Amt für Wald und Wild vor Lehrbeginn bis zum Ablauf der Probezeit einen Helm mit Gehör- und Gesichtsschutz, zwei Paar Arbeitsschuhe mit Stahlkappe, zwei Paar Arbeitshandschuhe sowie eine Regenbekleidung. Nach Ablauf der Probezeit erhalten
-die Forstwart-Lernenden vom Amt für Wald und Wild für das erste Lehrjahr zusätzlich ein Paar Sicherheitsstiefel, zwei Paar Arbeitshosen mit
-Schnittschutz, eine Arbeitsjacke, eine grüne Überhose, eine Arbeitshose mit
-Leuchtstreifen (Strasse 471), eine Arbeitsjacke mit Leuchtstreifen (Strasse
-471) sowie einen Witterungshut. *
-
+Forstwart-Lernende erhalten vom Amt für Wald und Wild vor Stellenantritt folgende Ausrüstungsgegenstände: *
+a) * Die obligatorische Schutzausrüstung für Holzereiarbeiten gemäss den
+geltenden Richtlinien der SUVA und EKAS 2134:
+1.
+einen Helm mit Gehör-, Gesichts- und Nackenschutz;
+2.
+ein signalfarbenes Oberteil;
+3.
+eine Arbeitshose mit Schnittschutz;
+4.
+zwei Paar Arbeitsschuhe mit rutschhemmender Sohle und hohem Schaft;
+5.
+zwei Paar Arbeitshandschuhe.
+b) * Hochsichtbare Arbeitskleider der Klasse 3 gemäss SN EN 20471 für
+Arbeiten im Bereich von Strassen:
+1.
+eine Arbeitsbluse;
 2
 
 154.223
+2.
+eine Arbeitshose mit Schnittschutz;
+3.
+eine Arbeitshose ohne Schnittschutz.
+c) * Weitere Ausrüstungsgegenstände:
+1.
+eine Arbeitshose ohne Schnittschutz;
+2.
+einen Kapselgehörschutz;
+3.
+eine signalfarbene Regenjacke, eine signalfarbene Regenhose
+und einen Regenhut.
+3a
+Ersatzmaterial für Helm, Gehör- und Gesichtsschutz wird nach Bedarf
+vom Arbeitsgeber zur Verfügung gestellt. *
+3b
+Ab dem zweiten Lehrjahr erhalten Lernende eine jährliche Bekleidungsund Schutzmittelpauschale von Fr. 1300.– für den Unterhalt oder Ersatz der
+oben genannten Schutzgegenstände. Die Lehrmeisterin oder der Lehrmeister ist dafür verantwortlich, dass die Forstwart-Lernenden die Sicherheitsausrüstung vorschriftsgemäss tragen. Die Ausrüstung muss stets in
+einwandfreiem Zustand und den Vorschriften entsprechend sein. *
+4
+Die Forstwarte sind selbst für den einwandfreien Zustand ihrer persönlichen Schutzausrüstung verantwortlich. Für Arbeitskleidung, -schuhe sowie
+weitere notwendige Ausrüstungsgegenstände, die sie auf eigene Kosten anschaffen müssen, wird ihnen jährlich eine Bekleidungs- und Schutzmittelpauschale in Höhe von Fr. 1660.– ausgerichtet. Bei Teilzeitarbeit wird diese
+Pauschale anteilig gekürzt. Die Qualität der Bekleidungs- und Schutzmittel
+muss den geltenden Vorgaben entsprechen. Die Kontrolle darüber obliegt
+dem Betriebsleiter. *
 5
-
-Das Amt für Wald und Wild übernimmt bei der in Abs. 4 genannten Sicherheitsausrüstung und Arbeitskleidung während des ersten Lehrjahres 100
-% der Kosten. *
+Für die Arbeitskleidung, -schuhe sowie weitere Ausrüstungsgegenstände,
+die Försterinnen und Förster für ihre Tätigkeit benötigen, wird eine jährliche Bekleidungs- und Schutzmittelpauschale in Höhe von Fr. 1100.– ausgerichtet. Bei Teilzeitarbeit wird diese Pauschale anteilig gekürzt. *
 6
-Die Lehrmeisterin oder der Lehrmeister sind verantwortlich für die Sicherheitsausrüstung der Forstwart-Lernenden gemäss Abs. 4. Die Lehrmeisterin
-oder der Lehrmeister stellen den von ihr oder ihm unterzeichneten Lieferschein zwecks Kostenübernahme durch den Kanton dem Amt für Wald und
-Wild zu. *
+Für die Arbeitskleidung, die Projektleiterinnen und Projektleiter sowie Abteilungsleiterinnen und Abteilungsleiter für ihre Tätigkeit benötigen, wird
+eine jährliche Bekleidungs- und Schutzmittelpauschale von Fr. 300.– ausgerichtet. Bei Teilzeitarbeit wird diese Pauschale anteilig gekürzt. *
 7
-Für die Arbeitskleider und -schuhe sowie für weitere Ausrüstungsgegenstände und Arbeitskleider, welche Forstwarte, Waldarbeitende und Forstwart-Lernende ab dem zweiten Lehrjahr auf eigene Kosten anschaffen müssen, um ihre Arbeit verrichten zu können, wird diesen – ausgehend von einem Arbeitspensum von 100 % – jährlich 100 % der Bekleidungs- und
-Schutzmittelpauschale2) ausgerichtet. Bei Teilzeitarbeit ist diese Pauschalentschädigung entsprechend zu kürzen. *
+Mitarbeitende, die im Rahmen ihrer Tätigkeit zur Tragung einheitlicher
+Berufskleidung verpflichtet sind, erhalten unabhängig vom Arbeitspensum
+eine zusätzliche Jahrespauschale von Fr. 200.–. Diese Pauschale wird
+gewährt, da sie für ihre Tätigkeit das gesamte Sortiment der Berufskleidung
+anschaffen müssen. *
 8
-Für die Arbeitskleider und -schuhe sowie für weitere Ausrüstungsgegenstände, welche Försterinnen und Förster auf eigene Kosten anschaffen, reinigen, pflegen und nötigenfalls reparieren oder ersetzen müssen – um ihre
-Arbeit verrichten zu können, wird diesen – ausgehend von einem Arbeitspensum von 100 % – jährlich eine Pauschale von Fr. 1'100.– ausgerichtet.
-Bei Teilzeitarbeit ist diese Pauschalentschädigung entsprechend zu kürzen. *
+…*
 9
-Für die Arbeitskleider, welche Projektleiterinnen und Projektleiter sowie
-Abteilungsleiterinnen und Abteilungsleiter des Amts für Wald und Wild auf
-eigene Kosten anschaffen, reinigen, pflegen und nötigenfalls reparieren oder
-ersetzen müssen, wird diesen – ausgehend von einem Arbeitspensum von
-100 % – jährlich eine Pauschale von Fr. 300.– ausgerichtet. Bei Teilzeitarbeit ist diese Pauschalentschädigung entsprechend zu kürzen. *
+…*
 10
-Für Tätigkeiten mit Aussenwirkung ist die offizielle Kleidung des Amts
-für Wald und Wild zu tragen. Diese ist bei Bedarf zu ersetzen. Die Kosten
-werden im Rahmen der Pauschalentschädigung von den Mitarbeitenden
-übernommen. *
-
-2)
-
-Gemäss der aktuellen SUVA-Richtlinie
-
+…*
 3
 
 154.223
@@ -228,6 +249,9 @@ Beschluss
 06.12.2023
 06.12.2023
 06.12.2023
+23.06.2025
+23.06.2025
+23.06.2025
 
 6
 
@@ -265,6 +289,9 @@ Inkrafttreten
 08.12.2023
 08.12.2023
 08.12.2023
+27.06.2025
+27.06.2025
+27.06.2025
 
 Element
 Erlass
@@ -300,6 +327,9 @@ Erlass
 § 4 Abs. 6
 §7
 §8
+§ 3 Abs. 1
+§ 3 Abs. 2
+§ 3 Abs. 3
 
 Änderung
 Erstfassung
@@ -335,6 +365,9 @@ eingefügt
 eingefügt
 aufgehoben
 aufgehoben
+geändert
+geändert
+geändert
 
 GS Fundstelle
 GS 30, 845
@@ -370,6 +403,82 @@ GS 2023/073
 GS 2023/073
 GS 2023/073
 GS 2023/073
+GS 2025/020
+GS 2025/020
+GS 2025/020
+
+154.223
+Beschluss
+23.06.2025
+23.06.2025
+23.06.2025
+23.06.2025
+23.06.2025
+23.06.2025
+23.06.2025
+23.06.2025
+23.06.2025
+23.06.2025
+23.06.2025
+23.06.2025
+
+Inkrafttreten
+27.06.2025
+27.06.2025
+27.06.2025
+27.06.2025
+27.06.2025
+27.06.2025
+27.06.2025
+27.06.2025
+27.06.2025
+27.06.2025
+27.06.2025
+27.06.2025
+
+Element
+§ 3 Abs. 3, a)
+§ 3 Abs. 3, b)
+§ 3 Abs. 3, c)
+§ 3 Abs. 3a
+§ 3 Abs. 3b
+§ 3 Abs. 4
+§ 3 Abs. 5
+§ 3 Abs. 6
+§ 3 Abs. 7
+§ 3 Abs. 8
+§ 3 Abs. 9
+§ 3 Abs. 10
+
+Änderung
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+
+GS Fundstelle
+GS 2025/020
+GS 2025/020
+GS 2025/020
+GS 2025/020
+GS 2025/020
+GS 2025/020
+GS 2025/020
+GS 2025/020
+GS 2025/020
+GS 2025/020
+GS 2025/020
+GS 2025/020
+
+7
 
 154.223
 
@@ -380,14 +489,29 @@ Erlass
 § 2 Abs. 3
 §3
 § 3 Abs. 1
+§ 3 Abs. 1
+§ 3 Abs. 2
 § 3 Abs. 2
 § 3 Abs. 3
+§ 3 Abs. 3
+§ 3 Abs. 3, a)
+§ 3 Abs. 3, b)
+§ 3 Abs. 3, c)
+§ 3 Abs. 3a
+§ 3 Abs. 3b
+§ 3 Abs. 4
 § 3 Abs. 4
 § 3 Abs. 5
+§ 3 Abs. 5
+§ 3 Abs. 6
 § 3 Abs. 6
 § 3 Abs. 7
+§ 3 Abs. 7
+§ 3 Abs. 8
 § 3 Abs. 8
 § 3 Abs. 9
+§ 3 Abs. 9
+§ 3 Abs. 10
 § 3 Abs. 10
 §4
 § 4 Abs. 1
@@ -396,6 +520,163 @@ Erlass
 § 4 Abs. 2, a)
 § 4 Abs. 2, b)
 § 4 Abs. 3
+
+8
+
+Beschluss
+22.12.2010
+23.11.2021
+23.11.2021
+23.11.2021
+23.11.2021
+23.06.2025
+23.11.2021
+23.06.2025
+23.11.2021
+23.06.2025
+23.06.2025
+23.06.2025
+23.06.2025
+23.06.2025
+23.06.2025
+23.11.2021
+23.06.2025
+23.11.2021
+23.06.2025
+23.11.2021
+23.06.2025
+23.11.2021
+23.06.2025
+23.11.2021
+23.06.2025
+23.11.2021
+23.06.2025
+23.11.2021
+23.06.2025
+02.10.2018
+02.10.2018
+06.12.2023
+06.12.2023
+06.12.2023
+06.12.2023
+06.12.2023
+
+Inkrafttreten
+01.01.2011
+04.12.2021
+04.12.2021
+04.12.2021
+04.12.2021
+27.06.2025
+04.12.2021
+27.06.2025
+04.12.2021
+27.06.2025
+27.06.2025
+27.06.2025
+27.06.2025
+27.06.2025
+27.06.2025
+04.12.2021
+27.06.2025
+04.12.2021
+27.06.2025
+04.12.2021
+27.06.2025
+04.12.2021
+27.06.2025
+04.12.2021
+27.06.2025
+04.12.2021
+27.06.2025
+04.12.2021
+27.06.2025
+01.01.2019
+01.01.2019
+08.12.2023
+08.12.2023
+08.12.2023
+08.12.2023
+08.12.2023
+
+Änderung
+Erstfassung
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+aufgehoben
+eingefügt
+aufgehoben
+eingefügt
+aufgehoben
+Titel geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+eingefügt
+
+GS Fundstelle
+GS 30, 845
+GS 2021/062
+GS 2021/062
+GS 2021/062
+GS 2021/062
+GS 2025/020
+GS 2021/062
+GS 2025/020
+GS 2021/062
+GS 2025/020
+GS 2025/020
+GS 2025/020
+GS 2025/020
+GS 2025/020
+GS 2025/020
+GS 2021/062
+GS 2025/020
+GS 2021/062
+GS 2025/020
+GS 2021/062
+GS 2025/020
+GS 2021/062
+GS 2025/020
+GS 2021/062
+GS 2025/020
+GS 2021/062
+GS 2025/020
+GS 2021/062
+GS 2025/020
+GS 2018/060
+GS 2018/060
+GS 2023/073
+GS 2023/073
+GS 2023/073
+GS 2023/073
+GS 2023/073
+
+154.223
+Element
 § 4 Abs. 4
 § 4 Abs. 5
 § 4 Abs. 6
@@ -410,27 +691,6 @@ Erlass
 §8
 
 Beschluss
-22.12.2010
-23.11.2021
-23.11.2021
-23.11.2021
-23.11.2021
-23.11.2021
-23.11.2021
-23.11.2021
-23.11.2021
-23.11.2021
-23.11.2021
-23.11.2021
-23.11.2021
-23.11.2021
-02.10.2018
-02.10.2018
-06.12.2023
-06.12.2023
-06.12.2023
-06.12.2023
-06.12.2023
 06.12.2023
 06.12.2023
 06.12.2023
@@ -445,27 +705,6 @@ Beschluss
 06.12.2023
 
 Inkrafttreten
-01.01.2011
-04.12.2021
-04.12.2021
-04.12.2021
-04.12.2021
-04.12.2021
-04.12.2021
-04.12.2021
-04.12.2021
-04.12.2021
-04.12.2021
-04.12.2021
-04.12.2021
-04.12.2021
-01.01.2019
-01.01.2019
-08.12.2023
-08.12.2023
-08.12.2023
-08.12.2023
-08.12.2023
 08.12.2023
 08.12.2023
 08.12.2023
@@ -480,27 +719,6 @@ Inkrafttreten
 08.12.2023
 
 Änderung
-Erstfassung
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-Titel geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -515,27 +733,6 @@ aufgehoben
 aufgehoben
 
 GS Fundstelle
-GS 30, 845
-GS 2021/062
-GS 2021/062
-GS 2021/062
-GS 2021/062
-GS 2021/062
-GS 2021/062
-GS 2021/062
-GS 2021/062
-GS 2021/062
-GS 2021/062
-GS 2021/062
-GS 2021/062
-GS 2021/062
-GS 2018/060
-GS 2018/060
-GS 2023/073
-GS 2023/073
-GS 2023/073
-GS 2023/073
-GS 2023/073
 GS 2023/073
 GS 2023/073
 GS 2023/073
@@ -549,4 +746,4 @@ GS 2021/062
 GS 2023/073
 GS 2023/073
 
-7
+9
