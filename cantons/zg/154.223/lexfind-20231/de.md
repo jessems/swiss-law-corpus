@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "154.223"
 title: "Reglement über die Abgabe und Entschädigung von Arbeitskleidern und Sicherheitsausrüstung in der Direktion des Innern"
 lang: "de"
-version: "2023-12-08"
-source: "https://bgs.zg.ch/api/de/texts_of_law/154.223/versions/2506/show_as_json"
+version: "2025-06-27"
+source: "https://bgs.zg.ch/api/de/texts_of_law/154.223/versions/2699/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20231"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement<br>über die Abgabe und Entschädigung von Arbeitskleidern und Sicherheitsausrüstung in der Direktion des Innern
 
-Vom 22. Dezember 2010 (Stand 8. Dezember 2023)
+Vom 22. Dezember 2010 (Stand 27. Juni 2025)
 
 Die Direktion des Innern des Kantons Zug,
 
@@ -39,25 +39,44 @@ verfügt:
 
 ###### § 3 Abgabe und Entschädigung von Sicherheitsausrüstung und Arbeitskleidern im Amt für Wald und Wild \*
 
-<sup>1</sup> Für die Wildhüterinnen und Wildhüter sowie für die Fischereiaufseherinnen und Fischereiaufseher werden vom Amt für Wald und Wild je nach Bedarf die Bootsausrüstung bestehend aus Schwimmwesten und Schutzhelmen sowie die Schutzkleider für Helferinnen und Helfer bei der Elektrofischerei zur Verfügung gestellt. Wenn diese Ausrüstungsgegenstände defekt sind, werden sie vom Amt für Wald und Wild ersetzt. \*
+<sup>1</sup> Für die Wildhüterinnen und Wildhüter sowie für die Fischereiaufseherinnen und Fischereiaufseher werden vom Amt für Wald und Wild je nach Bedarf die Bootsausrüstung bestehend aus Schwimmwesten und Schutzhelmen sowie die Schutzkleider für Helferinnen und Helfer bei der Elektrofischerei zur Verfügung gestellt. Wenn diese Ausrüstungsgegenstände defekt sind, werden sie vom Amt für Wald und Wild ersetzt. Nach Beendigung des Arbeitsverhältnisses sind diese Gegenstände dem Amt für Wald und Wild zurückzugeben. \*
 
-<sup>2</sup> Spätestens nach Beendigung des Arbeitsverhältnisses sind diese Gegenstände dem Amt für Wald und Wild zurückzugeben. \*
+<sup>2</sup> Für die Arbeitskleidung und -schuhe sowie für weitere in Abs. 1 nicht aufgeführte Sicherheitsausrüstungsgegenstände und Arbeitskleidung, die von den Wildhüterinnen und Wildhütern sowie den Fischereiaufseherinnen und Fischereiaufsehern auf eigene Kosten angeschafft werden, wird eine Bekleidungs- und Schutzmittelpauschale von Fr. 960.– ausgerichtet. Bei Teilzeitarbeit wird diese Pauschale anteilig gekürzt. \*
 
-<sup>3</sup> Für die Arbeitskleider und -schuhe sowie für weitere in Abs. 1 nicht aufgeführte Sicherheitsausrüstungsgegenstände und Arbeitskleider, welche die Wildhüterinnen und Wildhüter sowie die Fischereiaufseherinnen und Fischereiaufseher auf eigene Kosten anschaffen, reinigen, pflegen und nötigenfalls reparieren oder ersetzen müssen – um ihre Arbeit verrichten zu können – wird diesen – ausgehend von einem Arbeitspensum von 100 % – jährlich eine Pauschalentschädigung in der Höhe von Fr. 960.– ausgerichtet. Bei Teilzeitarbeit ist diese Pauschalentschädigung entsprechend zu kürzen. \*
+<sup>3</sup> Forstwart-Lernende erhalten vom Amt für Wald und Wild vor Stellenantritt folgende Ausrüstungsgegenstände: \*
 
-<sup>4</sup> Die Forstwart-Lernenden erhalten vom Amt für Wald und Wild vor Lehrbeginn bis zum Ablauf der Probezeit einen Helm mit Gehör- und Gesichtsschutz, zwei Paar Arbeitsschuhe mit Stahlkappe, zwei Paar Arbeitshandschuhe sowie eine Regenbekleidung. Nach Ablauf der Probezeit erhalten die Forstwart-Lernenden vom Amt für Wald und Wild für das erste Lehrjahr zusätzlich ein Paar Sicherheitsstiefel, zwei Paar Arbeitshosen mit Schnittschutz, eine Arbeitsjacke, eine grüne Überhose, eine Arbeitshose mit Leuchtstreifen (Strasse 471), eine Arbeitsjacke mit Leuchtstreifen (Strasse 471) sowie einen Witterungshut. \*
+- a) \* Die obligatorische Schutzausrüstung für Holzereiarbeiten gemäss den geltenden Richtlinien der SUVA und EKAS 2134:
+  -  einen Helm mit Gehör-, Gesichts- und Nackenschutz;
+  -  ein signalfarbenes Oberteil;
+  -  eine Arbeitshose mit Schnittschutz;
+  -  zwei Paar Arbeitsschuhe mit rutschhemmender Sohle und hohem Schaft;
+  -  zwei Paar Arbeitshandschuhe.
+- b) \* Hochsichtbare Arbeitskleider der Klasse 3 gemäss SN EN 20471 für Arbeiten im Bereich von Strassen:
+  -  eine Arbeitsbluse;
+  -  eine Arbeitshose mit Schnittschutz;
+  -  eine Arbeitshose ohne Schnittschutz.
+- c) \* Weitere Ausrüstungsgegenstände:
+  -  eine Arbeitshose ohne Schnittschutz;
+  -  einen Kapselgehörschutz;
+  -  eine signalfarbene Regenjacke, eine signalfarbene Regenhose und einen Regenhut.
 
-<sup>5</sup> Das Amt für Wald und Wild übernimmt bei der in Abs. 4 genannten Sicherheitsausrüstung und Arbeitskleidung während des ersten Lehrjahres 100 % der Kosten. \*
+<sup>3a</sup> Ersatzmaterial für Helm, Gehör- und Gesichtsschutz wird nach Bedarf vom Arbeitsgeber zur Verfügung gestellt. \*
 
-<sup>6</sup> Die Lehrmeisterin oder der Lehrmeister sind verantwortlich für die Sicherheitsausrüstung der Forstwart-Lernenden gemäss Abs. 4. Die Lehrmeisterin oder der Lehrmeister stellen den von ihr oder ihm unterzeichneten Lieferschein zwecks Kostenübernahme durch den Kanton dem Amt für Wald und Wild zu. \*
+<sup>3b</sup> Ab dem zweiten Lehrjahr erhalten Lernende eine jährliche Bekleidungs- und Schutzmittelpauschale von Fr. 1300.– für den Unterhalt oder Ersatz der oben genannten Schutzgegenstände. Die Lehrmeisterin oder der Lehrmeister ist dafür verantwortlich, dass die Forstwart-Lernenden die Sicherheitsausrüstung vorschriftsgemäss tragen. Die Ausrüstung muss stets in einwandfreiem Zustand und den Vorschriften entsprechend sein. \*
 
-<sup>7</sup> Für die Arbeitskleider und -schuhe sowie für weitere Ausrüstungsgegenstände und Arbeitskleider, welche Forstwarte, Waldarbeitende und Forstwart-Lernende ab dem zweiten Lehrjahr auf eigene Kosten anschaffen müssen, um ihre Arbeit verrichten zu können, wird diesen – ausgehend von einem Arbeitspensum von 100 % – jährlich 100 % der Bekleidungs- und Schutzmittelpauschale[^2] ausgerichtet. Bei Teilzeitarbeit ist diese Pauschalentschädigung entsprechend zu kürzen. \*
+<sup>4</sup> Die Forstwarte sind selbst für den einwandfreien Zustand ihrer persönlichen Schutzausrüstung verantwortlich. Für Arbeitskleidung, -schuhe sowie weitere notwendige Ausrüstungsgegenstände, die sie auf eigene Kosten anschaffen müssen, wird ihnen jährlich eine Bekleidungs- und Schutzmittelpauschale in Höhe von Fr. 1660.– ausgerichtet. Bei Teilzeitarbeit wird diese Pauschale anteilig gekürzt. Die Qualität der Bekleidungs- und Schutzmittel muss den geltenden Vorgaben entsprechen. Die Kontrolle darüber obliegt dem Betriebsleiter. \*
 
-<sup>8</sup> Für die Arbeitskleider und -schuhe sowie für weitere Ausrüstungsgegenstände, welche Försterinnen und Förster auf eigene Kosten anschaffen, reinigen, pflegen und nötigenfalls reparieren oder ersetzen müssen – um ihre Arbeit verrichten zu können, wird diesen – ausgehend von einem Arbeitspensum von 100 % – jährlich eine Pauschale von Fr. 1'100.– ausgerichtet. Bei Teilzeitarbeit ist diese Pauschalentschädigung entsprechend zu kürzen. \*
+<sup>5</sup> Für die Arbeitskleidung, -schuhe sowie weitere Ausrüstungsgegenstände, die Försterinnen und Förster für ihre Tätigkeit benötigen, wird eine jährliche Bekleidungs- und Schutzmittelpauschale in Höhe von Fr. 1100.– ausgerichtet. Bei Teilzeitarbeit wird diese Pauschale anteilig gekürzt. \*
 
-<sup>9</sup> Für die Arbeitskleider, welche Projektleiterinnen und Projektleiter sowie Abteilungsleiterinnen und Abteilungsleiter des Amts für Wald und Wild auf eigene Kosten anschaffen, reinigen, pflegen und nötigenfalls reparieren oder ersetzen müssen, wird diesen – ausgehend von einem Arbeitspensum von 100 % – jährlich eine Pauschale von Fr. 300.– ausgerichtet. Bei Teilzeitarbeit ist diese Pauschalentschädigung entsprechend zu kürzen. \*
+<sup>6</sup> Für die Arbeitskleidung, die Projektleiterinnen und Projektleiter sowie Abteilungsleiterinnen und Abteilungsleiter für ihre Tätigkeit benötigen, wird eine jährliche Bekleidungs- und Schutzmittelpauschale von Fr. 300.– ausgerichtet. Bei Teilzeitarbeit wird diese Pauschale anteilig gekürzt. \*
 
-<sup>10</sup> Für Tätigkeiten mit Aussenwirkung ist die offizielle Kleidung des Amts für Wald und Wild zu tragen. Diese ist bei Bedarf zu ersetzen. Die Kosten werden im Rahmen der Pauschalentschädigung von den Mitarbeitenden übernommen. \*
+<sup>7</sup> Mitarbeitende, die im Rahmen ihrer Tätigkeit zur Tragung einheitlicher Berufskleidung verpflichtet sind, erhalten unabhängig vom Arbeitspensum eine zusätzliche Jahrespauschale von Fr. 200.–. Diese Pauschale wird gewährt, da sie für ihre Tätigkeit das gesamte Sortiment der Berufskleidung anschaffen müssen. \*
+
+<sup>8</sup> … \*
+
+<sup>9</sup> … \*
+
+<sup>10</sup> … \*
 
 ###### § 4 Abgabe und Entschädigung von Sicherheitsausrüstung und Arbeitskleidern im Amt für Grundbuch und Geoinformation (AGG) \*
 
@@ -137,6 +156,21 @@ GS 30, 845
 | 06.12.2023 | 08.12.2023 | § 4 Abs. 6 | eingefügt | GS 2023/073 |
 | 06.12.2023 | 08.12.2023 | § 7 | aufgehoben | GS 2023/073 |
 | 06.12.2023 | 08.12.2023 | § 8 | aufgehoben | GS 2023/073 |
+| 23.06.2025 | 27.06.2025 | § 3 Abs. 1 | geändert | GS 2025/020 |
+| 23.06.2025 | 27.06.2025 | § 3 Abs. 2 | geändert | GS 2025/020 |
+| 23.06.2025 | 27.06.2025 | § 3 Abs. 3 | geändert | GS 2025/020 |
+| 23.06.2025 | 27.06.2025 | § 3 Abs. 3, a) | eingefügt | GS 2025/020 |
+| 23.06.2025 | 27.06.2025 | § 3 Abs. 3, b) | eingefügt | GS 2025/020 |
+| 23.06.2025 | 27.06.2025 | § 3 Abs. 3, c) | eingefügt | GS 2025/020 |
+| 23.06.2025 | 27.06.2025 | § 3 Abs. 3a | eingefügt | GS 2025/020 |
+| 23.06.2025 | 27.06.2025 | § 3 Abs. 3b | eingefügt | GS 2025/020 |
+| 23.06.2025 | 27.06.2025 | § 3 Abs. 4 | geändert | GS 2025/020 |
+| 23.06.2025 | 27.06.2025 | § 3 Abs. 5 | geändert | GS 2025/020 |
+| 23.06.2025 | 27.06.2025 | § 3 Abs. 6 | geändert | GS 2025/020 |
+| 23.06.2025 | 27.06.2025 | § 3 Abs. 7 | geändert | GS 2025/020 |
+| 23.06.2025 | 27.06.2025 | § 3 Abs. 8 | aufgehoben | GS 2025/020 |
+| 23.06.2025 | 27.06.2025 | § 3 Abs. 9 | aufgehoben | GS 2025/020 |
+| 23.06.2025 | 27.06.2025 | § 3 Abs. 10 | aufgehoben | GS 2025/020 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -147,15 +181,30 @@ GS 30, 845
 | § 2 Abs. 3 | 23.11.2021 | 04.12.2021 | geändert | GS 2021/062 |
 | § 3 | 23.11.2021 | 04.12.2021 | Titel geändert | GS 2021/062 |
 | § 3 Abs. 1 | 23.11.2021 | 04.12.2021 | geändert | GS 2021/062 |
+| § 3 Abs. 1 | 23.06.2025 | 27.06.2025 | geändert | GS 2025/020 |
 | § 3 Abs. 2 | 23.11.2021 | 04.12.2021 | geändert | GS 2021/062 |
+| § 3 Abs. 2 | 23.06.2025 | 27.06.2025 | geändert | GS 2025/020 |
 | § 3 Abs. 3 | 23.11.2021 | 04.12.2021 | geändert | GS 2021/062 |
+| § 3 Abs. 3 | 23.06.2025 | 27.06.2025 | geändert | GS 2025/020 |
+| § 3 Abs. 3, a) | 23.06.2025 | 27.06.2025 | eingefügt | GS 2025/020 |
+| § 3 Abs. 3, b) | 23.06.2025 | 27.06.2025 | eingefügt | GS 2025/020 |
+| § 3 Abs. 3, c) | 23.06.2025 | 27.06.2025 | eingefügt | GS 2025/020 |
+| § 3 Abs. 3a | 23.06.2025 | 27.06.2025 | eingefügt | GS 2025/020 |
+| § 3 Abs. 3b | 23.06.2025 | 27.06.2025 | eingefügt | GS 2025/020 |
 | § 3 Abs. 4 | 23.11.2021 | 04.12.2021 | eingefügt | GS 2021/062 |
+| § 3 Abs. 4 | 23.06.2025 | 27.06.2025 | geändert | GS 2025/020 |
 | § 3 Abs. 5 | 23.11.2021 | 04.12.2021 | eingefügt | GS 2021/062 |
+| § 3 Abs. 5 | 23.06.2025 | 27.06.2025 | geändert | GS 2025/020 |
 | § 3 Abs. 6 | 23.11.2021 | 04.12.2021 | eingefügt | GS 2021/062 |
+| § 3 Abs. 6 | 23.06.2025 | 27.06.2025 | geändert | GS 2025/020 |
 | § 3 Abs. 7 | 23.11.2021 | 04.12.2021 | eingefügt | GS 2021/062 |
+| § 3 Abs. 7 | 23.06.2025 | 27.06.2025 | geändert | GS 2025/020 |
 | § 3 Abs. 8 | 23.11.2021 | 04.12.2021 | eingefügt | GS 2021/062 |
+| § 3 Abs. 8 | 23.06.2025 | 27.06.2025 | aufgehoben | GS 2025/020 |
 | § 3 Abs. 9 | 23.11.2021 | 04.12.2021 | eingefügt | GS 2021/062 |
+| § 3 Abs. 9 | 23.06.2025 | 27.06.2025 | aufgehoben | GS 2025/020 |
 | § 3 Abs. 10 | 23.11.2021 | 04.12.2021 | eingefügt | GS 2021/062 |
+| § 3 Abs. 10 | 23.06.2025 | 27.06.2025 | aufgehoben | GS 2025/020 |
 | § 4 | 02.10.2018 | 01.01.2019 | Titel geändert | GS 2018/060 |
 | § 4 Abs. 1 | 02.10.2018 | 01.01.2019 | geändert | GS 2018/060 |
 | § 4 Abs. 1 | 06.12.2023 | 08.12.2023 | geändert | GS 2023/073 |
@@ -177,4 +226,3 @@ GS 30, 845
 | § 8 | 06.12.2023 | 08.12.2023 | aufgehoben | GS 2023/073 |
 
 [^1]: BGS 154.221
-[^2]: Gemäss der aktuellen SUVA-Richtlinie
