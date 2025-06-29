@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "957.11"
 title: "Ausführungsverordnung zum Bundesgesetz über das Bergführerwesen und Anbieten weiterer Risikoaktivitäten"
 lang: "de"
-version: "2014-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/957.11/versions/5743/show_as_json"
+version: "2025-06-30"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/957.11/versions/8172/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6546"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ausführungsverordnung zum Bundesgesetz über das Bergführerwesen und Anbieten weiterer Risikoaktivitäten
 
-vom 17.12.2013 (Fassung in Kraft getreten am 01.01.2014)
+vom 17.12.2013 (Fassung in Kraft getreten am 30.06.2025)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -47,7 +47,7 @@ beschliesst:
 
 ###### Art. 3 Bewilligung
 
-<sup>1</sup> Die Bewilligungen werden auf der Grundlage eines vollständigen Gesuchs, das die Bedingungen der Bundesgesetzgebung erfüllt, und aufgrund einer positiven Stellungnahme des Amts für Sport zu den Ausbildungs- und Zertifizierungsanforderungen erteilt.
+<sup>1</sup> Die Bewilligungen werden auf der Grundlage eines vollständigen Gesuchs, das die Bedingungen der Bundesgesetzgebung erfüllt, erteilt.
 
 ###### Art. 4 Zutrittsverbote oder -beschränkungen für bestimmte Gebiete
 
@@ -73,9 +73,11 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 17.12.2013 | Erlass | Grunderlass | 01.01.2014 | 2013_133 |
+| 15.04.2025 | Art. 3 Abs. 1 | geändert | 30.06.2025 | 2025_021 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 17.12.2013 | 01.01.2014 | 2013_133 |
+| Art. 3 Abs. 1 | geändert | 15.04.2025 | 30.06.2025 | 2025_021 |

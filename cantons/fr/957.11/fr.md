@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "957.11"
 title: "Ausführungsverordnung zum Bundesgesetz über das Bergführerwesen und Anbieten weiterer Risikoaktivitäten"
 lang: "fr"
-version: "2014-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/957.11/versions/5743/show_as_json"
+version: "2025-06-30"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/957.11/versions/8172/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6546"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance d'application de la loi fédérale sur les guides de montagne et les organisateurs d'autres activités à risque
 
-du 17.12.2013 (version entrée en vigueur le 01.01.2014)
+du 17.12.2013 (version entrée en vigueur le 30.06.2025)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -47,7 +47,7 @@ Arrête:
 
 ###### Art. 3 Autorisation
 
-<sup>1</sup> L'autorisation est accordée sur la base d'une demande complète, conforme aux conditions de la législation fédérale, ainsi que d'une position favorable du Service du sport relative aux exigences de formation ou de certification.
+<sup>1</sup> L'autorisation est accordée sur la base d'une demande complète, conforme aux conditions de la législation fédérale.
 
 ###### Art. 4 Restrictions ou interdictions d'accès à certaines zones
 
@@ -73,9 +73,11 @@ Arrête:
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 17.12.2013 | Acte | acte de base | 01.01.2014 | 2013_133 |
+| 15.04.2025 | Art. 3 al. 1 | modifié | 30.06.2025 | 2025_021 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 17.12.2013 | 01.01.2014 | 2013_133 |
+| Art. 3 al. 1 | modifié | 15.04.2025 | 30.06.2025 | 2025_021 |
