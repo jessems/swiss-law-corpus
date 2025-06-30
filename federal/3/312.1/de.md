@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/226"
 title: "Schweizerische Jugendstrafprozessordnung vom 20. März 2009 (Jugendstrafprozessordnung, JStPO)"
 short: "JStPO"
 lang: "de"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/226/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2010-226-20240101-de-xml-6.xml"
+version: "2025-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/226/20250701/de/xml/fedlex-data-admin-ch-eli-cc-2010-226-20250701-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,19 +16,19 @@ Schweizerische Jugendstrafprozessordnung
 
 (Jugendstrafprozessordnung, JStPO)
 
-vom 20. März 2009 (Stand am 1. Januar 2024)
+vom 20. März 2009 (Stand am 1. Juli 2025)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
-gestützt auf Artikel 123 Absatz 1 der Bundesverfassung[^1],<br>nach Einsicht in die Botschaft des Bundesrates vom 21. Dezember 2005[^2]<br>und in den Zusatzbericht des Bundesrates vom 22. August 2007[^3],
+gestützt auf Artikel 123 Absatz 1 der Bundesverfassung[^1], <br>nach Einsicht in die Botschaft des Bundesrates vom 21. Dezember 2005[^2] <br>und in den Zusatzbericht des Bundesrates vom 22. August 2007[^3],
 
 beschliesst:
 
 # 1. Kapitel: Gegenstand und Grundsätze
 
-###### Art. 1 Gegenstand
+###### Art. 1[^4] Gegenstand
 
-Dieses Gesetz regelt die Verfolgung und Beurteilung der Straftaten nach Bundesrecht, die von Jugendlichen im Sinne von Artikel 3 Absatz 1 des Jugendstrafgesetzes vom 20. Juni 2003[^4] (JStG) verübt worden sind, sowie den Vollzug der gegen sie verhängten Sanktionen.
+Dieses Gesetz regelt, unter Vorbehalt von Artikel 3 Absatz 2 des Jugendstrafgesetzes vom 20. Juni 2003[^5] (JStG), die Verfolgung und Beurteilung der Straftaten nach Bundesrecht, die von Jugendlichen im Sinne von Artikel 3 Absatz 1 JStG verübt worden sind, sowie den Vollzug der gegen sie verhängten Sanktionen.
 
 ###### Art. 2 Zuständigkeit
 
@@ -36,7 +36,7 @@ Für die Verfolgung und Beurteilung der Straftaten sowie den Vollzug der verhän
 
 ###### Art. 3 Anwendbarkeit der Strafprozessordnung
 
-<sup>1</sup> Enthält dieses Gesetz keine besondere Regelung, so sind die Bestimmungen der Strafprozessordnung vom 5. Oktober 2007[^5] (StPO) anwendbar.
+<sup>1</sup> Enthält dieses Gesetz keine besondere Regelung, so sind die Bestimmungen der Strafprozessordnung vom 5. Oktober 2007[^6] (StPO) anwendbar.
 
 <sup>2</sup>
 
@@ -67,10 +67,10 @@ Nicht anwendbar sind die Bestimmungen der StPO über:
 
 Die Untersuchungsbehörde, die Jugendstaatsanwaltschaft und das Gericht sehen von der Strafverfolgung ab, wenn:
 
-- a. die Voraussetzungen für eine Strafbefreiung nach Artikel 21 JStG[^6] gegeben und Schutzmassnahmen entweder nicht notwendig sind oder die Behörde des Zivilrechts bereits geeignete Massnahmen angeordnet hat; oder
+- a. die Voraussetzungen für eine Strafbefreiung nach Artikel 21 JStG[^7] gegeben und Schutzmassnahmen entweder nicht notwendig sind oder die Behörde des Zivilrechts bereits geeignete Massnahmen angeordnet hat; oder
 - b. ein Vergleich oder eine Mediation erfolgreich abgeschlossen werden konnte.
 
-<sup>2</sup> Im Übrigen ist Artikel 8 Absätze 2–4 StPO[^7] anwendbar.
+<sup>2</sup> Im Übrigen ist Artikel 8 Absätze 2–4 StPO[^8] anwendbar.
 
 # 2. Kapitel: Jugendstrafbehörden
 
@@ -91,7 +91,7 @@ Die Kantone bezeichnen als Untersuchungsbehörde:
 - a. eine oder mehrere Jugendrichterinnen oder einen oder mehrere Jugendrichter; oder
 - b. eine oder mehrere Jugendanwältinnen oder einen oder mehrere Jugendanwälte.
 
-<sup>3</sup> Die Jugendrichterinnen und Jugendrichter sind Mitglieder des Jugendgerichts. Im Übrigen bleiben die Bestimmungen über die Ablehnung (Art. 9) und den Ausstand (Art. 56–60 StPO[^8]) vorbehalten.
+<sup>3</sup> Die Jugendrichterinnen und Jugendrichter sind Mitglieder des Jugendgerichts. Im Übrigen bleiben die Bestimmungen über die Ablehnung (Art. 9) und den Ausstand (Art. 56–60 StPO[^9]) vorbehalten.
 
 <sup>4</sup> Die Jugendanwältinnen und Jugendanwälte vertreten vor dem Jugendgericht die Anklage.
 
@@ -128,16 +128,16 @@ Gerichtliche Befugnisse im Jugendstrafverfahren haben:
 
 ###### Art. 10 Gerichtsstand
 
-<sup>1</sup> Für die Strafverfolgung ist die Behörde des Ortes zuständig, an dem die oder der beschuldigte Jugendliche bei Eröffnung des Verfahrens den gewöhnlichen Aufenthalt hat. Für die Strafverfolgung im Bereich des Ordnungsbussenverfahrens ist die Behörde des Ortes zuständig, an dem die Straftat begangen worden ist.[^9]
+<sup>1</sup> Für die Strafverfolgung ist die Behörde des Ortes zuständig, an dem die oder der beschuldigte Jugendliche bei Eröffnung des Verfahrens den gewöhnlichen Aufenthalt hat. Für die Strafverfolgung im Bereich des Ordnungsbussenverfahrens ist die Behörde des Ortes zuständig, an dem die Straftat begangen worden ist.[^10]
 
 <sup>2</sup>
 
 Fehlt ein gewöhnlicher Aufenthalt in der Schweiz, so ist folgende Behörde zuständig:
 
-- a.[^10] bei Taten im Inland die Behörde des Ortes, an dem die Straftat begangen worden ist;
+- a.[^11] bei Taten im Inland die Behörde des Ortes, an dem die Straftat begangen worden ist;
 - b. bei Taten im Ausland die Behörde des Heimatortes oder, für die ausländische Jugendliche oder den ausländischen Jugendlichen, die Behörde des Ortes, wo sie oder er wegen der Tat erstmals angehalten wurde.
 
-<sup>3</sup> Die Behörde des Ortes, an dem die Straftat begangen worden ist, nimmt die dringend notwendigen Ermittlungshandlungen vor.[^11]
+<sup>3</sup> Die Behörde des Ortes, an dem die Straftat begangen worden ist, nimmt die dringend notwendigen Ermittlungshandlungen vor.[^12]
 
 <sup>4</sup>
 
@@ -145,7 +145,7 @@ Die zuständige schweizerische Behörde kann auf Ersuchen der ausländischen Beh
 
 - a. die oder der Jugendliche den gewöhnlichen Aufenthalt in der Schweiz hat oder das Schweizer Bürgerrecht besitzt;
 - b. die oder der Jugendliche im Ausland eine auch nach schweizerischem Recht strafbare Tat begangen hat; und
-- c. die Voraussetzungen für die Strafverfolgung nach den Artikeln 4–7 des Strafgesetzbuches[^12] (StGB) nicht erfüllt sind.
+- c. die Voraussetzungen für die Strafverfolgung nach den Artikeln 4–7 des Strafgesetzbuches[^13] (StGB) nicht erfüllt sind.
 
 <sup>5</sup> Die zuständige Behörde wendet bei der Strafverfolgung nach Absatz 4 sowie nach den Artikeln 4–7 StGB ausschliesslich schweizerisches Recht an.
 
@@ -198,7 +198,7 @@ Die Einsicht in Informationen über die persönlichen Verhältnisse der oder des
 Die Untersuchungsbehörde und das Jugendgericht können versuchen:
 
 - a. zwischen der geschädigten Person und der oder dem beschuldigten Jugendlichen einen Vergleich zu erreichen, soweit Antragsdelikte Gegenstand des Verfahrens sind; oder
-- b. eine Wiedergutmachung zu erzielen, sofern eine Strafbefreiung nach Artikel 21 Absatz 1 Buchstabe c JStG[^13] in Frage kommt.
+- b. eine Wiedergutmachung zu erzielen, sofern eine Strafbefreiung nach Artikel 21 Absatz 1 Buchstabe c JStG[^14] in Frage kommt.
 
 ###### Art. 17 Mediation
 
@@ -207,7 +207,7 @@ Die Untersuchungsbehörde und das Jugendgericht können versuchen:
 Die Untersuchungsbehörde und die Gerichte können das Verfahren jederzeit sistieren und eine auf dem Gebiet der Mediation geeignete Organisation oder Person mit der Durchführung eines Mediationsverfahrens beauftragen, wenn:
 
 - a. Schutzmassnahmen nicht notwendig sind oder die Behörde des Zivilrechts bereits geeignete Massnahmen angeordnet hat;
-- b. die Voraussetzungen von Artikel 21 Absatz 1 JStG[^14] nicht erfüllt sind.
+- b. die Voraussetzungen von Artikel 21 Absatz 1 JStG[^15] nicht erfüllt sind.
 
 <sup>2</sup> Gelingt die Mediation, so wird das Verfahren eingestellt.
 
@@ -250,7 +250,7 @@ Wird die Untersuchung durch eine Jugendrichterin oder einen Jugendrichter gefüh
 
 ###### Art. 22 Ober- oder Generaljugendanwaltschaft
 
-Sieht das kantonale Recht eine Ober- oder Generaljugendanwaltschaft vor, so sind die Artikel 322 Absatz 1, 354 Absatz 1 Buchstabe c und 381 Absatz 2 StPO[^15] sinngemäss anwendbar.
+Sieht das kantonale Recht eine Ober- oder Generaljugendanwaltschaft vor, so sind die Artikel 322 Absatz 1, 354 Absatz 1 Buchstabe c und 381 Absatz 2 StPO[^16] sinngemäss anwendbar.
 
 ## 2. Abschnitt: Verteidigung
 
@@ -278,7 +278,7 @@ Die zuständige Behörde ordnet eine amtliche Verteidigung an, wenn bei notwendi
 - b. der Wahlverteidigung das Mandat entzogen wurde oder sie es niedergelegt hat und die oder der beschuldigte Jugendliche oder die gesetzliche Vertretung nicht innert Frist eine neue Wahlverteidigung bestimmt; oder
 - c. die oder der beschuldigte Jugendliche und die gesetzliche Vertretung nicht über die erforderlichen Mittel verfügen.
 
-<sup>2</sup> Die Entschädigung der amtlichen Verteidigung richtet sich nach Artikel 135 StPO[^16]. Zur Rückerstattung im Sinne von Artikel 135 Absatz 4 StPO können im Rahmen ihrer Unterhaltspflicht auch die Eltern verpflichtet werden.
+<sup>2</sup> Die Entschädigung der amtlichen Verteidigung richtet sich nach Artikel 135 StPO[^17]. Zur Rückerstattung im Sinne von Artikel 135 Absatz 4 StPO können im Rahmen ihrer Unterhaltspflicht auch die Eltern verpflichtet werden.
 
 # 5. Kapitel: Zwangsmassnahmen, Schutzmassnahmen und Beobachtungen
 
@@ -288,9 +288,9 @@ Die zuständige Behörde ordnet eine amtliche Verteidigung an, wenn bei notwendi
 
 Die Untersuchungsbehörde ist zuständig zur Anordnung:
 
-- a. jener Zwangsmassnahmen, die gemäss den Bestimmungen der StPO[^17] durch die Staatsanwaltschaft angeordnet werden können;
+- a. jener Zwangsmassnahmen, die gemäss den Bestimmungen der StPO[^18] durch die Staatsanwaltschaft angeordnet werden können;
 - b. der Untersuchungshaft;
-- c.[^18] der vorsorglichen Schutzmassnahmen nach den Artikeln 12–15 und 16*a* JStG[^19];
+- c.[^19] der vorsorglichen Schutzmassnahmen nach den Artikeln 12–15 und 16*a* JStG[^20];
 - d. der Beobachtung im Sinne von Artikel 9 JStG.
 
 <sup>2</sup> Das Zwangsmassnahmengericht ist zuständig zur Anordnung oder Genehmigung der übrigen Zwangsmassnahmen.
@@ -301,7 +301,7 @@ Die Untersuchungsbehörde ist zuständig zur Anordnung:
 
 <sup>1</sup> Untersuchungs- und Sicherheitshaft werden nur in Ausnahmefällen und erst nach Prüfung sämtlicher Möglichkeiten von Ersatzmassnahmen angeordnet.
 
-<sup>2</sup> Soll die Untersuchungshaft länger als sieben Tage dauern, so stellt die Untersuchungsbehörde spätestens am siebten Tag ein Verlängerungsgesuch an das Zwangsmassnahmengericht. Dieses entscheidet unverzüglich, spätestens aber innert 48 Stunden nach Eingang des Gesuchs. Das Verfahren richtet sich nach den Artikeln 225 und 226 StPO[^20].
+<sup>2</sup> Soll die Untersuchungshaft länger als sieben Tage dauern, so stellt die Untersuchungsbehörde spätestens am siebten Tag ein Verlängerungsgesuch an das Zwangsmassnahmengericht. Dieses entscheidet unverzüglich, spätestens aber innert 48 Stunden nach Eingang des Gesuchs. Das Verfahren richtet sich nach den Artikeln 225 und 226 StPO[^21].
 
 <sup>3</sup> Das Zwangsmassnahmengericht kann die Untersuchungshaft mehrmals verlängern, jedoch jeweils um höchstens einen Monat. Das Verfahren richtet sich nach Artikel 227 StPO.
 
@@ -321,7 +321,7 @@ Die Untersuchungsbehörde ist zuständig zur Anordnung:
 
 <sup>1</sup> Die vorsorglichen Schutzmassnahmen und die Beobachtung werden schriftlich angeordnet und begründet.
 
-<sup>2</sup> Die stationäre Beobachtung ist angemessen auf die Strafe anzurechnen. Für den Vollzug ist Artikel 16 JStG[^21] sinngemäss anwendbar.
+<sup>2</sup> Die stationäre Beobachtung ist angemessen auf die Strafe anzurechnen. Für den Vollzug ist Artikel 16 JStG[^22] sinngemäss anwendbar.
 
 # 6. Kapitel: Verfahren
 
@@ -331,7 +331,7 @@ Die Untersuchungsbehörde ist zuständig zur Anordnung:
 
 <sup>1</sup> Die Untersuchungsbehörde leitet die Strafverfolgung und nimmt alle zur Wahrheitsfindung notwendigen Untersuchungshandlungen vor.
 
-<sup>2</sup> Während der Untersuchung hat sie die Befugnisse und Aufgaben, die nach der StPO[^22] in diesem Verfahrensstadium der Staatsanwaltschaft zukommen.
+<sup>2</sup> Während der Untersuchung hat sie die Befugnisse und Aufgaben, die nach der StPO[^23] in diesem Verfahrensstadium der Staatsanwaltschaft zukommen.
 
 ###### Art. 31 Zusammenarbeit
 
@@ -362,13 +362,13 @@ Der Strafbefehl wird eröffnet:
 Gegen den Strafbefehl können bei der Untersuchungsbehörde innert 10 Tagen schriftlich Einsprache erheben:
 
 - a. die oder der urteilsfähige beschuldigte Jugendliche und die gesetzliche Vertretung;
-- b.[^23] die Privatklägerschaft;
+- b.[^24] die Privatklägerschaft;
 - c. weitere Verfahrensbeteiligte, soweit sie in ihren Interessen betroffen sind;
 - d. die Jugendstaatsanwaltschaft, sofern das kantonale Recht dies vorsieht.
 
-<sup>5bis</sup> Die Privatklägerschaft kann einen Strafbefehl hinsichtlich der ausgesprochenen Sanktion nicht anfechten.[^24]
+<sup>5bis</sup> Die Privatklägerschaft kann einen Strafbefehl hinsichtlich der ausgesprochenen Sanktion nicht anfechten.[^25]
 
-<sup>6</sup> Im Übrigen richtet sich das Verfahren nach den Artikeln 352–356 StPO[^25].
+<sup>6</sup> Im Übrigen richtet sich das Verfahren nach den Artikeln 352–356 StPO[^26].
 
 ## 3. Abschnitt: Anklageerhebung
 
@@ -471,11 +471,11 @@ Zum Ergreifen von Rechtsmitteln sind legitimiert:
 
 <sup>2</sup> Das Recht zur Berufung steht jener Behörde zu, die vor dem Jugendgericht die Anklage vertreten hat.
 
-<sup>3</sup> Im Übrigen ist Artikel 382 StPO[^26] anwendbar.
+<sup>3</sup> Im Übrigen ist Artikel 382 StPO[^27] anwendbar.
 
 ###### Art. 39 Beschwerde
 
-<sup>1</sup> Die Zulässigkeit der Beschwerde und die Beschwerdegründe richten sich nach Artikel 393 StPO[^27].
+<sup>1</sup> Die Zulässigkeit der Beschwerde und die Beschwerdegründe richten sich nach Artikel 393 StPO[^28].
 
 <sup>2</sup>
 
@@ -527,7 +527,7 @@ Mittels Beschwerde können angefochten werden:
 
 <sup>1</sup> Die Verfahrenskosten werden vorerst von dem Kanton getragen, in dem das Urteil gefällt wurde.
 
-<sup>2</sup> Im Übrigen gelten die Artikel 422–428 StPO[^28] sinngemäss.
+<sup>2</sup> Im Übrigen gelten die Artikel 422–428 StPO[^29] sinngemäss.
 
 <sup>3</sup> Sind die Voraussetzungen für eine Kostenauflage zulasten der oder des beschuldigten Jugendlichen erfüllt (Art. 426 StPO), so können ihre oder seine Eltern für die Kosten solidarisch haftbar erklärt werden.
 
@@ -597,7 +597,7 @@ Der Urteilskanton trägt:
 
 <sup>2</sup> Steht gegen den Entscheid kein Rechtsmittel nach bisherigem Recht zur Verfügung, so richtet sich seine Anfechtbarkeit nach den Bestimmungen des neuen Rechts.
 
-<sup>3</sup> Im Übrigen ist Artikel 453 Absatz 2 StPO[^29] anwendbar.
+<sup>3</sup> Im Übrigen ist Artikel 453 Absatz 2 StPO[^30] anwendbar.
 
 ###### Art. 52 Vorbehalt der Verfahrensgrundsätze nach neuem Recht
 
@@ -624,7 +624,7 @@ In Fällen, in denen nach Inkrafttreten dieses Gesetzes altes Recht zur Anwendun
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 2011[^30]
+Datum des Inkrafttretens: 1. Januar 2011[^31]
 
 Anhang
 
@@ -634,36 +634,37 @@ Anhang
 
 Die nachstehenden Bundesgesetze werden wie folgt geändert:
 
-…[^31]
+…[^32]
 
 [^1]: SR 101
 [^2]: BBl 2006 1085
 [^3]: BBl 2008 3121
-[^4]: SR 311.1
-[^5]: SR 312.0
-[^6]: SR 311.1
-[^7]: SR 312.0
+[^4]: Fassung gemäss Anhang 1 Ziff. 6 des BG vom 17. Juni 2022, in Kraft seit 1. Juli 2025 (AS 2023 468, 2024 490; BBl 2019 6697).
+[^5]: SR 311.1
+[^6]: SR 312.0
+[^7]: SR 311.1
 [^8]: SR 312.0
-[^9]: Zweiter Satz eingefügt durch Anhang 1 Ziff. 6 des BG vom 17. Juni 2022, in Kraft seit 1. Jan. 2024 (AS 2023 468; BBl 2019 6697).
-[^10]: Fassung gemäss Anhang 1 Ziff. 6 des BG vom 17. Juni 2022, in Kraft seit 1. Jan. 2024 (AS 2023 468; BBl 2019 6697).
+[^9]: SR 312.0
+[^10]: Zweiter Satz eingefügt durch Anhang 1 Ziff. 6 des BG vom 17. Juni 2022, in Kraft seit 1. Jan. 2024 (AS 2023 468; BBl 2019 6697).
 [^11]: Fassung gemäss Anhang 1 Ziff. 6 des BG vom 17. Juni 2022, in Kraft seit 1. Jan. 2024 (AS 2023 468; BBl 2019 6697).
-[^12]: SR 311.0
-[^13]: SR 311.1
+[^12]: Fassung gemäss Anhang 1 Ziff. 6 des BG vom 17. Juni 2022, in Kraft seit 1. Jan. 2024 (AS 2023 468; BBl 2019 6697).
+[^13]: SR 311.0
 [^14]: SR 311.1
-[^15]: SR 312.0
+[^15]: SR 311.1
 [^16]: SR 312.0
 [^17]: SR 312.0
-[^18]: Fassung gemäss Anhang Ziff. 2 des BG vom 13. Dez. 2013 über das Tätigkeitsverbot und das Kontakt- und Rayonverbot, in Kraft seit 1. Jan. 2015 (AS 2014 2055; BBl 2012 8819).
-[^19]: SR 311.1
-[^20]: SR 312.0
-[^21]: SR 311.1
-[^22]: SR 312.0
-[^23]: Fassung gemäss Anhang 1 Ziff. 6 des BG vom 17. Juni 2022, in Kraft seit 1. Jan. 2024 (AS 2023 468; BBl 2019 6697).
-[^24]: Eingefügt durch Anhang 1 Ziff. 6 des BG vom 17. Juni 2022, in Kraft seit 1. Jan. 2024 (AS 2023 468; BBl 2019 6697).
-[^25]: SR 312.0
+[^18]: SR 312.0
+[^19]: Fassung gemäss Anhang Ziff. 2 des BG vom 13. Dez. 2013 über das Tätigkeitsverbot und das Kontakt- und Rayonverbot, in Kraft seit 1. Jan. 2015 (AS 2014 2055; BBl 2012 8819).
+[^20]: SR 311.1
+[^21]: SR 312.0
+[^22]: SR 311.1
+[^23]: SR 312.0
+[^24]: Fassung gemäss Anhang 1 Ziff. 6 des BG vom 17. Juni 2022, in Kraft seit 1. Jan. 2024 (AS 2023 468; BBl 2019 6697).
+[^25]: Eingefügt durch Anhang 1 Ziff. 6 des BG vom 17. Juni 2022, in Kraft seit 1. Jan. 2024 (AS 2023 468; BBl 2019 6697).
 [^26]: SR 312.0
 [^27]: SR 312.0
 [^28]: SR 312.0
 [^29]: SR 312.0
-[^30]: BRB vom 31. März 2010
-[^31]: Die Änderungen können unter AS 2010 1573 konsultiert werden.
+[^30]: SR 312.0
+[^31]: BRB vom 31. März 2010
+[^32]: Die Änderungen können unter AS 2010 1573 konsultiert werden.

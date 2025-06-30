@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/226"
 title: "Legge federale del 20 marzo 2009 di diritto processuale penale minorile (Procedura penale minorile, PPMin)"
 short: "PPMin"
 lang: "it"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/226/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2010-226-20240101-it-xml-6.xml"
+version: "2025-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/226/20250701/it/xml/fedlex-data-admin-ch-eli-cc-2010-226-20250701-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>di diritto processuale penale minorile
 
 (Procedura penale minorile, PPMin)
 
-del 20 marzo 2009 (Stato 1° gennaio 2024)
+del 20 marzo 2009 (Stato 1° luglio 2025)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -26,9 +26,9 @@ decreta:
 
 # Capitolo 1: Oggetto e principi
 
-###### Art. 1 Oggetto
+###### Art. 1[^4] Oggetto
 
-La presente legge disciplina il perseguimento e il giudizio dei reati previsti dal diritto federale commessi da minori ai sensi dell’articolo 3 capoverso 1 della legge del 20 giugno 2003[^4] sul diritto penale minorile (DPMin), nonché l’esecuzione delle relative sanzioni.
+La presente legge disciplina, fatto salvo l’articolo 3 capoverso 2 della legge del 20 giugno 2003[^5] sul diritto penale minorile (DPMin), il perseguimento e il giudizio dei reati previsti dal diritto federale commessi da minori ai sensi dell’articolo 3 capoverso 1 DPMin, nonché l’esecuzione delle relative sanzioni.
 
 ###### Art. 2 Competenza
 
@@ -36,7 +36,7 @@ I Cantoni hanno la competenza esclusiva per il perseguimento e il giudizio dei r
 
 ###### Art. 3 Applicabilità del Codice di procedura penale
 
-<sup>1</sup> In quanto la presente legge non contenga una regolamentazione specifica, sono applicabili le disposizioni del Codice di procedura penale del 5 ottobre 2007[^5] (CPP).
+<sup>1</sup> In quanto la presente legge non contenga una regolamentazione specifica, sono applicabili le disposizioni del Codice di procedura penale del 5 ottobre 2007[^6] (CPP).
 
 <sup>2</sup>
 
@@ -67,10 +67,10 @@ Non sono applicabili le disposizioni del CPP concernenti:
 
 L’autorità inquirente, il pubblico ministero minorile e l’autorità giudicante prescindono dal procedimento penale se:
 
-- a. sussistono le condizioni per l’impunità di cui all’articolo 21 DPMin[^6] e, inoltre, o non sono necessarie misure protettive o l’autorità civile ha già disposto provvedimenti adeguati; oppure
+- a. sussistono le condizioni per l’impunità di cui all’articolo 21 DPMin[^7] e, inoltre, o non sono necessarie misure protettive o l’autorità civile ha già disposto provvedimenti adeguati; oppure
 - b. si è svolta con successo una conciliazione o una mediazione.
 
-<sup>2</sup> Per il rimanente si applica l’articolo 8 capoversi 2–4 CPP[^7].
+<sup>2</sup> Per il rimanente si applica l’articolo 8 capoversi 2–4 CPP[^8].
 
 # Capitolo 2: Autorità penali minorili
 
@@ -91,7 +91,7 @@ I Cantoni designano come autorità inquirenti:
 - a. uno o più giudici dei minorenni; oppure
 - b. uno o più procuratori pubblici dei minorenni.
 
-<sup>3</sup> I giudici dei minorenni sono membri del tribunale dei minorenni. Per il rimanente sono fatte salve le disposizioni sulla ricusazione (art. 9 della presente legge e art. 56–60 CPP[^8]).
+<sup>3</sup> I giudici dei minorenni sono membri del tribunale dei minorenni. Per il rimanente sono fatte salve le disposizioni sulla ricusazione (art. 9 della presente legge e art. 56–60 CPP[^9]).
 
 <sup>4</sup> I procuratori pubblici dei minorenni sostengono l’accusa dinanzi al tribunale dei minorenni.
 
@@ -128,16 +128,16 @@ Fungono da autorità giudicanti nel procedimento penale minorile:
 
 ###### Art. 10 Foro
 
-<sup>1</sup> Per il perseguimento penale è competente l’autorità del luogo in cui il minore imputato dimora abitualmente al momento dell’apertura del procedimento. Per il perseguimento penale nella procedura in materia di multe disciplinari è competente l’autorità del luogo in cui è stato commesso il reato.[^9]
+<sup>1</sup> Per il perseguimento penale è competente l’autorità del luogo in cui il minore imputato dimora abitualmente al momento dell’apertura del procedimento. Per il perseguimento penale nella procedura in materia di multe disciplinari è competente l’autorità del luogo in cui è stato commesso il reato.[^10]
 
 <sup>2</sup>
 
 Se il minore imputato non dimora abitualmente in Svizzera, è competente:
 
-- a.[^10] per i fatti commessi in Svizzera, l’autorità del luogo in cui è stato commesso il reato;
+- a.[^11] per i fatti commessi in Svizzera, l’autorità del luogo in cui è stato commesso il reato;
 - b. per i fatti commessi all’estero, l’autorità del luogo d’origine oppure, se si tratta di un minore straniero, l’autorità del luogo in cui egli è stato fermato per la prima volta a causa del fatto contestatogli.
 
-<sup>3</sup> L’autorità del luogo in cui è stato commesso il reato compie gli atti d’indagine urgentemente necessari.[^11]
+<sup>3</sup> L’autorità del luogo in cui è stato commesso il reato compie gli atti d’indagine urgentemente necessari.[^12]
 
 <sup>4</sup>
 
@@ -145,7 +145,7 @@ L’autorità svizzera competente può assumersi il perseguimento penale su rich
 
 - a. il minore dimora abitualmente in Svizzera o è cittadino svizzero;
 - b. il minore ha commesso all’estero un fatto punibile anche secondo il diritto svizzero; e
-- c. i presupposti per il perseguimento penale secondo gli articoli 4–7 del Codice penale[^12] (CP) non sono adempiuti.
+- c. i presupposti per il perseguimento penale secondo gli articoli 4–7 del Codice penale[^13] (CP) non sono adempiuti.
 
 <sup>5</sup> Per il perseguimento penale conformemente al capoverso 4, nonché secondo gli articoli 4–7 CP, l’autorità competente applica esclusivamente il diritto svizzero.
 
@@ -198,7 +198,7 @@ L’accesso a informazioni riguardanti la situazione personale del minore imputa
 L’autorità inquirente e il tribunale dei minorenni possono tentare di:
 
 - a. addivenire a una conciliazione tra il danneggiato e il minore imputato se i reati oggetto del procedimento sono perseguiti a querela di parte; oppure
-- b. ottenere una riparazione se entra in considerazione l’impunità di cui all’articolo 21 capoverso 1 lettera c DPMin[^13].
+- b. ottenere una riparazione se entra in considerazione l’impunità di cui all’articolo 21 capoverso 1 lettera c DPMin[^14].
 
 ###### Art. 17 Mediazione
 
@@ -207,7 +207,7 @@ L’autorità inquirente e il tribunale dei minorenni possono tentare di:
 L’autorità inquirente e le autorità giudicanti possono sospendere in ogni tempo il procedimento e affidare l’incarico di svolgere una procedura di mediazione a un’organizzazione o persona idonea se:
 
 - a. non sono necessarie misure protettive o l’autorità civile ha già disposto provvedimenti adeguati;
-- b. non sussistono le condizioni di cui all’articolo 21 capoverso 1 DPMin[^14].
+- b. non sussistono le condizioni di cui all’articolo 21 capoverso 1 DPMin[^15].
 
 <sup>2</sup> Se la mediazione ha successo, il procedimento viene abbandonato.
 
@@ -250,7 +250,7 @@ Se l’istruzione è condotta da un giudice dei minorenni, il Cantone prevede un
 
 ###### Art. 22 Procuratore pubblico superiore o generale dei minorenni
 
-Se il diritto cantonale prevede un procuratore pubblico superiore o generale dei minorenni, gli articoli 322 capoverso 1, 354 capoverso 1 lettera c e 381 capoverso 2 CPP[^15] sono applicabili per analogia.
+Se il diritto cantonale prevede un procuratore pubblico superiore o generale dei minorenni, gli articoli 322 capoverso 1, 354 capoverso 1 lettera c e 381 capoverso 2 CPP[^16] sono applicabili per analogia.
 
 ## Sezione 2: Difesa
 
@@ -278,7 +278,7 @@ In caso di difesa obbligatoria, l’autorità competente dispone una difesa d’
 - b. il mandato è revocato al difensore di fiducia oppure questi lo rimette e il minore imputato o il suo rappresentante legale non designa un nuovo difensore entro il termine impartito; oppure
 - c. il minore imputato e il suo rappresentante legale sono sprovvisti dei mezzi necessari.
 
-<sup>2</sup> Il difensore d’ufficio è retribuito secondo l’articolo 135 CPP[^16]. Il rimborso ai sensi dell’articolo 135 capoverso 4 CPP può essere imposto anche ai genitori entro i limiti del loro obbligo di mantenimento.
+<sup>2</sup> Il difensore d’ufficio è retribuito secondo l’articolo 135 CPP[^17]. Il rimborso ai sensi dell’articolo 135 capoverso 4 CPP può essere imposto anche ai genitori entro i limiti del loro obbligo di mantenimento.
 
 # Capitolo 5: Provvedimenti coercitivi, misure protettive e misure d’osservazione
 
@@ -288,9 +288,9 @@ In caso di difesa obbligatoria, l’autorità competente dispone una difesa d’
 
 L’autorità inquirente è competente per ordinare:
 
-- a. i provvedimenti coercitivi che possono essere disposti dal pubblico ministero secondo le disposizioni del CPP[^17];
+- a. i provvedimenti coercitivi che possono essere disposti dal pubblico ministero secondo le disposizioni del CPP[^18];
 - b. la carcerazione preventiva;
-- c.[^18] le misure protettive cautelari di cui agli articoli 12–15 e 16*a* DPMin[^19];
+- c.[^19] le misure protettive cautelari di cui agli articoli 12–15 e 16*a* DPMin[^20];
 - d. le misure d’osservazione ai sensi dell’articolo 9 DPMin.
 
 <sup>2</sup> Il giudice dei provvedimenti coercitivi è competente per ordinare o approvare gli altri provvedimenti coercitivi.
@@ -301,7 +301,7 @@ L’autorità inquirente è competente per ordinare:
 
 <sup>1</sup> La carcerazione preventiva e la carcerazione di sicurezza sono disposte soltanto in casi eccezionali e unicamente dopo che sono state esaminate tutte le possibilità di misure sostitutive.
 
-<sup>2</sup> Se ritiene che la carcerazione preventiva debba durare più di sette giorni, entro il settimo giorno l’autorità inquirente presenta una domanda di proroga al giudice dei provvedimenti coercitivi. Quest’ultimo decide senza indugio, ma in ogni caso entro 48 ore dal ricevimento della domanda. La procedura è retta dagli articoli 225 e 226 CPP[^20].
+<sup>2</sup> Se ritiene che la carcerazione preventiva debba durare più di sette giorni, entro il settimo giorno l’autorità inquirente presenta una domanda di proroga al giudice dei provvedimenti coercitivi. Quest’ultimo decide senza indugio, ma in ogni caso entro 48 ore dal ricevimento della domanda. La procedura è retta dagli articoli 225 e 226 CPP[^21].
 
 <sup>3</sup> Il giudice dei provvedimenti coercitivi può prorogare la carcerazione preventiva più volte, ma al massimo di un mese per volta. La procedura è retta dall’articolo 227 CPP.
 
@@ -321,7 +321,7 @@ L’autorità inquirente è competente per ordinare:
 
 <sup>1</sup> Le misure protettive cautelari e le misure d’osservazione sono disposte per scritto e motivate.
 
-<sup>2</sup> L’osservazione in un istituto è adeguatamente computata nella pena. L’articolo 16 DPMin[^21] è applicabile per analogia all’esecuzione.
+<sup>2</sup> L’osservazione in un istituto è adeguatamente computata nella pena. L’articolo 16 DPMin[^22] è applicabile per analogia all’esecuzione.
 
 # Capitolo 6: Procedura
 
@@ -331,7 +331,7 @@ L’autorità inquirente è competente per ordinare:
 
 <sup>1</sup> L’autorità inquirente dirige il procedimento penale e procede a tutti gli atti istruttori necessari all’accertamento della verità.
 
-<sup>2</sup> Durante l’istruzione l’autorità inquirente ha i poteri e i compiti che in virtù del CPP[^22] spettano al pubblico ministero in questa fase del procedimento.
+<sup>2</sup> Durante l’istruzione l’autorità inquirente ha i poteri e i compiti che in virtù del CPP[^23] spettano al pubblico ministero in questa fase del procedimento.
 
 ###### Art. 31 Collaborazione
 
@@ -362,13 +362,13 @@ Il decreto d’accusa è notificato:
 Il decreto d’accusa può essere impugnato entro dieci giorni con opposizione scritta all’autorità inquirente da:
 
 - a. il minore imputato capace di discernimento e il suo rappresentante legale;
-- b.[^23] l’accusatore privato;
+- b.[^24] l’accusatore privato;
 - c. altri partecipanti al procedimento, se il decreto tocca i loro interessi;
 - d. il pubblico ministero minorile, se il diritto cantonale lo prevede.
 
-<sup>5bis</sup> L’accusatore privato non può impugnare un decreto d’accusa riguardo alla sanzione inflitta.[^24]
+<sup>5bis</sup> L’accusatore privato non può impugnare un decreto d’accusa riguardo alla sanzione inflitta.[^25]
 
-<sup>6</sup> Per il rimanente, la procedura è retta dagli articoli 352–356 CPP[^25].
+<sup>6</sup> Per il rimanente, la procedura è retta dagli articoli 352–356 CPP[^26].
 
 ## Sezione 3: Promozione dell’accusa
 
@@ -462,19 +462,20 @@ L’autorità giudicante notifica successivamente alle parti una sentenza motiva
 
 ###### Art. 38 Legittimazione
 
-<sup>1</sup> Sono legittimati a ricorrere:
+<sup>1</sup>
 
-a. il minore capace di discernimento; e
+Sono legittimati a ricorrere:
 
-b. il suo rappresentante legale o, in sua assenza, l’autorità civile.
+- a. il minore capace di discernimento; e
+- b. il suo rappresentante legale o, in sua assenza, l’autorità civile.
 
 <sup>2</sup> L’autorità che ha sostenuto l’accusa dinanzi al tribunale dei minorenni ha diritto di interporre appello.
 
-<sup>3</sup> Per il rimanente è applicabile l’articolo 382 CPP[^26].
+<sup>3</sup> Per il rimanente è applicabile l’articolo 382 CPP[^27].
 
 ###### Art. 39 Reclamo
 
-<sup>1</sup> L’ammissibilità del reclamo e i motivi di reclamo sono retti dall’articolo 393 CPP[^27].
+<sup>1</sup> L’ammissibilità del reclamo e i motivi di reclamo sono retti dall’articolo 393 CPP[^28].
 
 <sup>2</sup>
 
@@ -526,7 +527,7 @@ Sono impugnabili mediante reclamo:
 
 <sup>1</sup> Le spese procedurali sono primariamente a carico del Cantone nel quale la sentenza è stata pronunciata.
 
-<sup>2</sup> Per il rimanente si applicano per analogia gli articoli 422–428 CPP[^28].
+<sup>2</sup> Per il rimanente si applicano per analogia gli articoli 422–428 CPP[^29].
 
 <sup>3</sup> Se sono adempiute le condizioni per addossare le spese al minore imputato (art. 426 CPP), i suoi genitori possono essere dichiarati solidalmente responsabili.
 
@@ -596,7 +597,7 @@ Il Cantone nel quale è stata pronunciata la sentenza si assume:
 
 <sup>2</sup> Se il diritto anteriore non prevede possibilità di ricorso contro una decisione, l’impugnabilità della stessa è retta dalle disposizioni del nuovo diritto.
 
-<sup>3</sup> Per il rimanente si applica l’articolo 453 capoverso 2 CPP[^29].
+<sup>3</sup> Per il rimanente si applica l’articolo 453 capoverso 2 CPP[^30].
 
 ###### Art. 52 Riserva dei principi procedurali del nuovo diritto
 
@@ -623,7 +624,7 @@ Nei casi in cui dopo l’entrata in vigore della presente legge si applica il di
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell'entrata in vigore: 1° gennaio 2011[^30]
+Data dell'entrata in vigore: 1° gennaio 2011[^31]
 
 Allegato
 
@@ -633,36 +634,37 @@ Allegato
 
 Le leggi federali qui appresso sono modificate come segue:
 
-...[^31]
+...[^32]
 
 [^1]: RS 101
 [^2]: FF 2006 989
 [^3]: FF 2008 2607
-[^4]: RS 311.1
-[^5]: RS 312.0
-[^6]: RS 311.1
-[^7]: RS 312.0
+[^4]: Nuovo testo giusta l’all. 1 n. 6 della LF del 17 giu. 2022, in vigore dal 1° lug. 2025 (RU 2023 468, 2024 490; FF 2019 5523).
+[^5]: RS 311.1
+[^6]: RS 312.0
+[^7]: RS 311.1
 [^8]: RS 312.0
-[^9]: Secondo per. introdotto dall’all. 1 n. 6 della LF del 17 giu. 2022, in vigore dal 1° gen. 2024 (RU 2023 468; FF 2019 5523).
-[^10]: Nuovo testo giusta l’all. 1 n. 6 della LF del 17 giu. 2022, in vigore dal 1° gen. 2024 (RU 2023 468; FF 2019 5523).
+[^9]: RS 312.0
+[^10]: Secondo per. introdotto dall’all. 1 n. 6 della LF del 17 giu. 2022, in vigore dal 1° gen. 2024 (RU 2023 468; FF 2019 5523).
 [^11]: Nuovo testo giusta l’all. 1 n. 6 della LF del 17 giu. 2022, in vigore dal 1° gen. 2024 (RU 2023 468; FF 2019 5523).
-[^12]: RS 311.0
-[^13]: RS 311.1
+[^12]: Nuovo testo giusta l’all. 1 n. 6 della LF del 17 giu. 2022, in vigore dal 1° gen. 2024 (RU 2023 468; FF 2019 5523).
+[^13]: RS 311.0
 [^14]: RS 311.1
-[^15]: RS 312.0
+[^15]: RS 311.1
 [^16]: RS 312.0
 [^17]: RS 312.0
-[^18]: Nuovo testo giusta l’all. n. 2 della LF del 13 dic. 2013 sullʼinterdizione di esercitare unʼattività e sul divieto di avere contatti e di accedere ad aree determinate, in vigore dal 1° gen. 2015 (RU 2014 2055; FF 2012 7765).
-[^19]: RS 311.1
-[^20]: RS 312.0
-[^21]: RS 311.1
-[^22]: RS 312.0
-[^23]: Nuovo testo giusta l’all. 1 n. 6 della LF del 17 giu. 2022, in vigore dal 1° gen. 2024 (RU 2023 468; FF 2019 5523).
-[^24]: Introdotto dall’all. 1 n. 6 della LF del 17 giu. 2022, in vigore dal 1° gen. 2024 (RU 2023 468; FF 2019 5523).
-[^25]: RS 312.0
+[^18]: RS 312.0
+[^19]: Nuovo testo giusta l’all. n. 2 della LF del 13 dic. 2013 sullʼinterdizione di esercitare unʼattività e sul divieto di avere contatti e di accedere ad aree determinate, in vigore dal 1° gen. 2015 (RU 2014 2055; FF 2012 7765).
+[^20]: RS 311.1
+[^21]: RS 312.0
+[^22]: RS 311.1
+[^23]: RS 312.0
+[^24]: Nuovo testo giusta l’all. 1 n. 6 della LF del 17 giu. 2022, in vigore dal 1° gen. 2024 (RU 2023 468; FF 2019 5523).
+[^25]: Introdotto dall’all. 1 n. 6 della LF del 17 giu. 2022, in vigore dal 1° gen. 2024 (RU 2023 468; FF 2019 5523).
 [^26]: RS 312.0
 [^27]: RS 312.0
 [^28]: RS 312.0
 [^29]: RS 312.0
-[^30]: DCF del 31 mar. 2010.
-[^31]: Le mod. possono essere consultate alla RU 2010 1573.
+[^30]: RS 312.0
+[^31]: DCF del 31 mar. 2010.
+[^32]: Le mod. possono essere consultate alla RU 2010 1573.
