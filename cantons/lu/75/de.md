@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "75"
 title: "Besoldungsverordnung für die Lehrpersonen und die Fachpersonen der schulischen Dienste"
 lang: "de"
-version: "2021-08-01"
-source: "https://www.lexfind.ch/tolv/207826/de"
+version: "2025-07-01"
+source: "https://www.lexfind.ch/tolv/254060/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11322"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Besoldungsverordnung
 für die Lehrpersonen und die Fachpersonen der
 schulischen Dienste
 (BVOL)
-vom 17. Juni 2005 (Stand 1. August 2021)
+vom 17. Juni 2005 (Stand 1. Juli 2025)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 1, 31 Absatz 2, 32, 35, 38 und 81 Absatz 1 des Personalgesetzes vom
@@ -91,6 +91,9 @@ a.
 § 13a: über die Arbeitsmarktzulage,
 b.
 § 14: über die Leistungszulage.
+3
+Auf das öffentlich-rechtliche Arbeitsverhältnis der Lehrpersonen der kantonalen Schulen ist zusätzlich § 20a der Besoldungsverordnung für das Staatspersonal4 sinngemäss
+anzuwenden. *
 
 § 3*
 
@@ -119,6 +122,14 @@ Anhang 1 zu dieser Verordnung enthält auch eine Umschreibung der Funktionen.
 Die Besoldungen für berufliche Tätigkeiten, die weder einer Lohnklasse zugeordnet
 noch in Anhang 1 zu dieser Verordnung geregelt sind, werden in sinngemässer Anwendung von § 6 festgelegt. *
 
+4
+
+SRL Nr. 73a
+
+Nr. 75
+
+3
+
 § 5a *
 
 Lohnband
@@ -126,18 +137,12 @@ Für jede Lohnklasse besteht ein Lohnband, dessen obere Grenze sich aus folgende
 zwei Lohnanteilen ergibt:
 a.
 Der Funktionsanteil berücksichtigt die Grundanforderungen der Funktion. Er entspricht dem Minimalwert der Lohnklasse.
-1
-
-Nr. 75
-
-3
-
 b.
-
 Der Erfahrungsanteil berücksichtigt die Erfahrung. Er besteht aus 27 degressiv zunehmenden Lohnstufen. Der Wert der Lohnstufe 27 entspricht dem Maximalwert
 der Lohnklasse.
 2
 Die untere Grenze des Lohnbandes verläuft 10 Prozent unterhalb der oberen Grenze.
+1
 
 § 6*
 
@@ -173,16 +178,16 @@ eingereiht werden.
 Lehrpersonen, die in der in der Funktionsumschreibung festgelegten Lohnklasse eingereiht sind, können in eine höhere Lohnklasse eingereiht werden:
 a.
 bei Erfüllung von zusätzlichen Aufgaben mit Führungsverantwortung,
-b.
-in Ausnahmefällen bei erfolgreicher Wahrnehmung von zusätzlichen Aufgaben an
-der Schule nach Abschluss einer dem Schulbetrieb dienenden umfangreichen Zusatzausbildung .
 
 4
 
 Nr. 75
 
-7
+b.
 
+in Ausnahmefällen bei erfolgreicher Wahrnehmung von zusätzlichen Aufgaben an
+der Schule nach Abschluss einer dem Schulbetrieb dienenden umfangreichen Zusatzausbildung .
+7
 Lehrpersonen des Ober- und des Kurzzeitgymnasiums, Lehrpersonen an der Maturitätsschule für Erwachsene, Lehrpersonen der Berufsfachschulen, der Berufsmittelschulen und der Fachmittelschulen und Lehrpersonen I des Untergymnasiums, die in der in
 der Funktionsumschreibung festgelegten Lohnklasse eingereiht sind, können bei Erfüllung der folgenden Voraussetzungen in die nächsthöhere Lohnklasse eingereiht werden:
 a.
@@ -202,14 +207,14 @@ Volksschulbildung die zuständige Behörde. *
 
 Die Dienststelle Volksschulbildung erlässt für die Volksschule in Zusammenarbeit mit
 der Dienststelle Personal Richtlinien über die Handhabung der Regelungen in den Absätzen 1–2bis sowie 4–7. Für die kantonalen Schulen erlässt die Dienststelle Personal diese Richtlinien in Zusammenarbeit mit den zuständigen Dienststellen des Bildungs- und
-Kulturdepartementes. In den Richtlinien kann namentlich bei Vorhandensein eines altrechtlichen Abschlussdiploms die Voraussetzung gemäss Absatz 7a ausser Acht gelassen
-werden. *
+Kulturdepartementes. In den Richtlinien kann namentlich bei Vorhandensein eines altrechtlichen Abschlussdiploms die Voraussetzung gemäss Absatz 7a ausser Acht gelassen werden. *
 
 § 7
 
 Lohnanpassungen *
 Lohnstufenänderungen innerhalb der Lohnklasse erfolgen nach jährlichen Vorgaben
-des Regierungsrates. Jedes Jahr erfolgt in der Regel ein Anstieg um eine Lohnstufe. Vorbehalten bleibt § 8. *
+des Regierungsrates. Jedes Jahr erfolgt in der Regel ein Anstieg um eine Lohnstufe.
+Vorbehalten bleibt § 8. *
 1
 
 2
@@ -227,16 +232,15 @@ Lohnstufe aussetzen. *
 Der Lohnstufenanstieg und die Lohnanpassung innerhalb der Lohnstufe erfolgen auf
 Beginn des Schul- oder Studienjahres. *
 
+Nr. 75
+
 § 8
 1
 
-... *
-
+5
 Aussetzung des Besoldungsanstiegs *
 
-Nr. 75
-
-5
+... *
 
 2
 
@@ -290,7 +294,7 @@ Nr. 75
 
 Dienstjahre
 Ab 1. Januar 1990 gelten als Dienstjahre zwölf Monate öffentlich-rechtlichen Dienstes
-beim gleichen Gemeinwesen. Die Dienstjahre als Lehrperson im Sinn von § 1 der Personalverordnung4 gelten für die Berechnung des Dienstaltersgeschenkes als Dienstzeit
+beim gleichen Gemeinwesen. Die Dienstjahre als Lehrperson im Sinn von § 1 der Personalverordnung5 gelten für die Berechnung des Dienstaltersgeschenkes als Dienstzeit
 beim Kanton. Bei der Begründung eines Arbeitsverhältnisses einer Lehrperson werden
 die beim Kanton als Angestellte oder Angestellter geleisteten Dienstjahre angerechnet.
 Nicht angerechnet werden Stellvertretungsaufträge von maximal viermonatiger Dauer.
@@ -301,15 +305,15 @@ Nicht angerechnet werden Stellvertretungsaufträge von maximal viermonatiger Dau
 
 Entschädigung für private mobile Endgeräte
 Für die Verwendung eines privaten mobilen Endgerätes haben Lehrpersonen Anspruch
-auf eine pauschale Entschädigung von maximal 300 Franken pro Schuljahr, wenn sie das
-Gerät regelmässig für die Erfüllung ihrer Dienstpflicht benützen müssen und ihnen kein
-kantonales Gerät zur Verfügung gestellt wird.
+auf eine pauschale Entschädigung von maximal 300 Franken pro Schuljahr, wenn sie
+das Gerät regelmässig für die Erfüllung ihrer Dienstpflicht benützen müssen und ihnen
+kein kantonales Gerät zur Verfügung gestellt wird.
 1
 
 2
 
-Das Bildungs- und Kulturdepartement regelt das Nähere in einer Weisung. Es bestimmt
-insbesondere die Fälle, in denen kein kantonales Gerät zur Verfügung gestellt wird.
+Das Bildungs- und Kulturdepartement regelt das Nähere in einer Weisung. Es bestimmt insbesondere die Fälle, in denen kein kantonales Gerät zur Verfügung gestellt
+wird.
 
 3 Übergangs- und Schlussbestimmungen
 § 12
@@ -328,10 +332,10 @@ Luzern in einem unbefristeten Arbeitsverhältnis erhalten nach neuem Recht per 1
 
 Die Zuordnung zu einer Funktion und einer Lohnklasse gemäss dieser Verordnung und
 der Besoldungsordnung für die Lehrpersonen und die Fachpersonen der schulischen
-Dienste5 wird den Lehrpersonen und den Fachpersonen der schulischen Dienste bis spätestens zwei Monate nach Inkrafttreten dieser Erlasse schriftlich mitgeteilt.
+Dienste6 wird den Lehrpersonen und den Fachpersonen der schulischen Dienste bis spätestens zwei Monate nach Inkrafttreten dieser Erlasse schriftlich mitgeteilt.
 
-4
 5
+6
 
 SRL Nr. 52
 SRL Nr. 74. Auf diesen Erlass wird im Folgenden nicht mehr hingewiesen.
@@ -350,10 +354,7 @@ Beschäftigungsgrad mindestens den Lohn, der ihrer Besoldungseinreihung des Mona
 Juli 2012 entspricht.
 1
 
-§ 12b *
-
-…
-
+§ 12b * …
 § 12c *
 
 Festsetzung der Besoldung per 1. August 2016
@@ -388,17 +389,17 @@ der schulischen Dienste in das neue Besoldungsrecht sowie bei Neueinreihungen zu
 § 15
 
 Aufhebung eines Erlasses
-Die Besoldungsverordnung für die Lehrpersonen und die Fachpersonen der schulischen Dienste vom 27. April 19996 wird aufgehoben.
+Die Besoldungsverordnung für die Lehrpersonen und die Fachpersonen der schulischen Dienste vom 27. April 19997 wird aufgehoben.
 1
 
 § 16
 
 Inkrafttreten
-Die Verordnung tritt für die Lehrpersonen der höheren Fachschulen, der Fachhochschulen und der Universität Luzern auf den 1. Oktober 2006 und für die übrigen Lehrpersonen und Fachpersonen der schulischen Dienste auf den 1. August 2006 in Kraft. Sie ist
-zu veröffentlichen.
+Die Verordnung tritt für die Lehrpersonen der höheren Fachschulen, der Fachhochschulen und der Universität Luzern auf den 1. Oktober 2006 und für die übrigen Lehrpersonen und Fachpersonen der schulischen Dienste auf den 1. August 2006 in Kraft.
+Sie ist zu veröffentlichen.
 1
 
-6
+7
 
 G 1999 89 (SRL Nr. 75)
 
@@ -413,6 +414,7 @@ Ingress
 Ingress
 §2
 § 2 Abs. 1, h.
+§ 2 Abs. 3
 §3
 §4
 § 5 Abs. 3
@@ -455,6 +457,7 @@ Beschlussdatum
 05.06.2018
 31.03.2015
 20.11.2018
+18.02.2025
 22.11.2011
 22.11.2011
 10.06.2008
@@ -497,6 +500,7 @@ Inkrafttreten
 01.08.2018
 01.07.2015
 01.01.2019
+01.07.2025
 01.01.2012
 01.01.2012
 01.08.2008
@@ -539,6 +543,7 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
 geändert
 aufgehoben
 geändert
@@ -601,6 +606,7 @@ G 2011 329
 G 2018-036
 G 2015 118
 G 2018-073
+G 2025-025
 G 2011 329
 G 2011 329
 G 2008 229
@@ -827,12 +833,16 @@ Inhalt geändert
 Inhalt geändert
 
 20.10.2020
+18.02.2025
 
 01.01.2021
+01.07.2025
 
 Anhang 1
+§ 2 Abs. 3
 
 Inhalt geändert
+eingefügt
 
 Fundstelle G
 G 2005 153
@@ -879,6 +889,7 @@ G 2020-017
 G 2020-017
 G 2020-051 | G 2020051k
 G 2020-077
+G 2025-025
 
 Nr. 75-A1
 
