@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "212.81"
 title: "Gesetz über das Sozialversicherungsgericht"
 lang: "de"
-version: "2024-01-01"
-source: "https://zh.odat.ch/cc/212.81-123.html"
+version: "2025-07-01"
+source: "https://zh.odat.ch/cc/212.81-129.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22135"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -63,21 +63,21 @@ Der Kantonsrat kann den Zuständigkeitsbereich des Sozialversicherungsgerichts a
 
 <sup>1</sup> Das Gericht besteht aus vollamtlichen und teilamtlichen Mitgliedern und aus Ersatzmitgliedern. Der Kantonsrat legt die Zahl der Mitglieder und der Ersatzmitglieder fest.
 
-<sup>2</sup> Der Kantonsrat wählt die Mitglieder und Ersatzmitglieder. Bei den teilamtlichen Mitgliedern legt er deren Beschäftigungsgrad fest. Für die Wahl der Hälfte der Ersatzmitglieder steht dem Gericht ein Vorschlagsrecht zu.
+<sup>2</sup> Wählbar als Mitglied ist, wer ein juristisches Studium gemäss Art. 7 Abs. 1 Bst. a des Bundesgesetzes über die Freizügigkeit der Anwältinnen und Anwälte[^26] abgeschlossen hat.[^27]
 
-<sup>3</sup> Die voll- und teilamtlichen Mitglieder nehmen im Kanton Zürich Wohnsitz.[^26]
+<sup>3</sup> Der Kantonsrat wählt die Mitglieder und Ersatzmitglieder. Bei den teilamtlichen Mitgliedern legt er deren Beschäftigungsgrad fest. Für die Wahl der Hälfte der Ersatzmitglieder steht dem Gericht ein Vorschlagsrecht zu.
 
-<sup>4</sup> Die Amtsdauer der Mitglieder und der Ersatzmitglieder beträgt sechs Jahre.
+<sup>4</sup> ...[^28]
 
-<sup>5</sup> Das Plenum gemäss § 6 Abs. 1 kann den Beschäftigungsgrad einzelner Mitglieder mit deren Einverständnis im Rahmen der gesamten Stellenprozente verändern. Mit dem Ausscheiden eines betroffenen Mitglieds oder mit dem Ablauf der Amtsdauer erlischt die Veränderung.[^27]
+<sup>5</sup> Das Plenum gemäss § 6 Abs. 1 kann den Beschäftigungsgrad einzelner Mitglieder mit deren Einverständnis im Rahmen der gesamten Stellenprozente verändern. Mit dem Ausscheiden eines betroffenen Mitglieds oder mit dem Ablauf der Amtsdauer erlischt die Veränderung.[^29]
 
-<sup>6</sup> Der Kantonsrat regelt die Besoldung der Mitglieder und die Entschädigung der Ersatzmitglieder[^28].
+<sup>6</sup> Der Kantonsrat regelt die Besoldung der Mitglieder und die Entschädigung der Ersatzmitglieder[^30].
 
 ###### § 5a[^20] Offenlegung von Interessenbindungen
 
-Für die Offenlegung von Interessenbindungen gilt § 7 GOG[^29].
+Für die Offenlegung von Interessenbindungen gilt § 7 GOG[^31].
 
-###### § 5b[^30] Unvereinbarkeit
+###### § 5b[^32] Unvereinbarkeit
 
 <sup>1</sup> Das Amt eines vollamtlichen Mitglieds des Sozialversicherungsgerichts ist mit einer anderen hauptberuflichen Tätigkeit sowie der berufsmässigen Vertretung dritter Personen vor den Gerichten oder den Verwaltungsbehörden unvereinbar.
 
@@ -85,9 +85,9 @@ Für die Offenlegung von Interessenbindungen gilt § 7 GOG[^29].
 
 <sup>3</sup> Für die Zugehörigkeit zur Verwaltung oder Geschäftsführung einer Handelsgesellschaft oder einer Genossenschaft zu wirtschaftlichen Zwecken ist für die vollamtlichen und teilamtlichen Mitglieder die Bewilligung des Kantonsrates erforderlich.
 
-<sup>4</sup> Im Übrigen gelten die Unvereinbarkeitsbestimmungen des Gesetzes über die politischen Rechte[^31][^32].
+<sup>4</sup> Im Übrigen gelten die Unvereinbarkeitsbestimmungen des Gesetzes über die politischen Rechte[^33][^34].
 
-###### § 5c[^26] Behandlung von Ausstandsbegehren
+###### § 5c[^35] Behandlung von Ausstandsbegehren
 
 <sup>1</sup> Über Ausstandsbegehren entscheidet das Plenum, wenn sie gerichtet sind:
 
@@ -162,7 +162,7 @@ Für die Offenlegung von Interessenbindungen gilt § 7 GOG[^29].
 
 Ergänzend finden sinngemäss Anwendung:
 
-- a. § 5 a VRG[^33] zum Ausstand,
+- a. § 5 a VRG[^36] zum Ausstand,
 - b. [^15] Art. 194 und 196 ZPO zur Rechtshilfe.
 
 # C. Verfahren
@@ -171,7 +171,7 @@ Ergänzend finden sinngemäss Anwendung:
 
 <sup>1</sup> Die Einleitung des Verfahrens erfolgt nach den Spezialgesetzen und den nachstehenden Bestimmungen.
 
-<sup>2</sup> Die Anfechtbarkeit von Teil-, Vor- und Zwischenentscheiden richtet sich sinngemäss nach Art. 91–93 des Bundesgerichtsgesetzes vom 17. Juni 2005[^34].
+<sup>2</sup> Die Anfechtbarkeit von Teil-, Vor- und Zwischenentscheiden richtet sich sinngemäss nach Art. 91–93 des Bundesgerichtsgesetzes vom 17. Juni 2005[^37].
 
 <sup>3</sup> Die Berechnung, der Stillstand und die Einhaltung der Fristen sowie die Fristerstreckung, die Säumnisfolgen und die Wiederherstellung der Frist richten sich nach Art. 38–41 ATSG[^4].
 
@@ -213,7 +213,7 @@ Die Parteien können sich vertreten oder verbeiständen lassen.
 
 <sup>3</sup> Genügt die Eingabe den Anforderungen nicht, setzt das Gericht eine angemessene Frist zur Verbesserung an, mit der Androhung, dass sonst auf die Beschwerde oder die Klage nicht eingetreten werde.
 
-###### § 18a[^26] Beschwerde- und Klagegründe
+###### § 18a[^35] Beschwerde- und Klagegründe
 
 <sup>1</sup> Mit der Beschwerde können alle Mängel des Verfahrens und der angefochtenen Anordnung geltend gemacht werden.
 
@@ -271,7 +271,7 @@ Die Verhandlungen des Gerichts sind öffentlich. Das Gericht kann die Öffentlic
 
 <sup>1</sup> Das Gericht kann die Angelegenheit zu neuer Entscheidung an die Vorinstanz zurückweisen, besonders wenn mit dem angefochtenen Entscheid nicht auf die Sache eingetreten oder der Sachverhalt ungenügend festgestellt wurde.
 
-<sup>2</sup> Im Verwaltungsverfahren sind neue tatsächliche Behauptungen und die Bezeichnung neuer Beweismittel zulässig. Dem neuen Entscheid wird die rechtliche Beurteilung zugrunde gelegt, mit der die Rückweisung begründet wurde.[^26]
+<sup>2</sup> Im Verwaltungsverfahren sind neue tatsächliche Behauptungen und die Bezeichnung neuer Beweismittel zulässig. Dem neuen Entscheid wird die rechtliche Beurteilung zugrunde gelegt, mit der die Rückweisung begründet wurde.[^35]
 
 ###### § 27 Inhalt und Mitteilung der Entscheide
 
@@ -285,7 +285,7 @@ Ergänzend finden sinngemäss Anwendung:
 
 - a. die Zivilprozessordnung,
 - b. §§ 121f., 124
-- f. und 132–136 GOG[^29].
+- f. und 132–136 GOG[^31].
 
 # D. Revision
 
@@ -295,13 +295,13 @@ Gegen rechtskräftige Entscheide des Gerichts kann von den am Verfahren Beteilig
 
 - a. wenn sie neue erhebliche Tatsachen erfahren oder Beweismittel auffinden, die sie im früheren Verfahren nicht beibringen konnten,
 - b. wegen Einwirkung durch Verbrechen oder Vergehen,
-- c. wenn der Europäische Gerichtshof für Menschenrechte oder das Ministerkomitee des Europarates eine Individualbeschwerde wegen Verletzung der Konvention vom 4. November 1950 zum Schutze der Menschenrechte und Grundfreiheiten (EMRK)[^35] und deren Protokolle gutheisst und eine Wiedergutmachung nur durch eine Revision möglich ist.
+- c. wenn der Europäische Gerichtshof für Menschenrechte oder das Ministerkomitee des Europarates eine Individualbeschwerde wegen Verletzung der Konvention vom 4. November 1950 zum Schutze der Menschenrechte und Grundfreiheiten (EMRK)[^38] und deren Protokolle gutheisst und eine Wiedergutmachung nur durch eine Revision möglich ist.
 
 ###### § 30 Frist
 
 <sup>1</sup> Das Revisionsgesuch ist innert 90 Tagen, von der Entdeckung des Revisionsgrundes an gerechnet, beim Gericht schriftlich einzureichen.
 
-<sup>2</sup> Nach Ablauf von zehn Jahren seit der Mitteilung des Entscheids ist ein Revisionsgesuch nur noch aus den in § 29 lit. b und c genannten Gründen zulässig.[^26]
+<sup>2</sup> Nach Ablauf von zehn Jahren seit der Mitteilung des Entscheids ist ein Revisionsgesuch nur noch aus den in § 29 lit. b und c genannten Gründen zulässig.[^35]
 
 ###### § 31[^3] Gesuch
 
@@ -317,11 +317,11 @@ Das Revisionsverfahren richtet sich im Übrigen sinngemäss nach der Zivilprozes
 
 ###### § 33 Kosten
 
-<sup>1</sup> Das Verfahren ist kostenlos. Besondere gesetzliche Bestimmungen bleiben vorbehalten.[^36]
+<sup>1</sup> Das Verfahren ist kostenlos. Besondere gesetzliche Bestimmungen bleiben vorbehalten.[^39]
 
 <sup>2</sup> Einer Partei, die sich mutwillig oder leichtsinnig verhält, kann in kostenlosen Verfahren jedoch eine Gerichtskostenpauschale auferlegt werden.[^1]
 
-<sup>3</sup> Wenn die Umstände es rechtfertigen, werden in kostenpflichtigen Verfahren keine Kosten auferlegt.[^37]
+<sup>3</sup> Wenn die Umstände es rechtfertigen, werden in kostenpflichtigen Verfahren keine Kosten auferlegt.[^40]
 
 ###### § 33a[^15] Sicherstellung der Gerichtskosten
 
@@ -414,7 +414,7 @@ Die Parteien sind von der Pflicht zur Wahrung des Berufsgeheimnisses entbunden, 
 
 <sup>3</sup> Die Sühnverhandlung ist nicht öffentlich.
 
-###### § 46[^26] 2. Vertretung
+###### § 46[^35] 2. Vertretung
 
 <sup>1</sup> Natürliche Personen erscheinen zur Sühnverhandlung persönlich. Juristische Personen, Verwaltungsstellen und Behörden entsenden eine Person, die zu Vergleichsabschlüssen ermächtigt ist.
 
@@ -422,7 +422,7 @@ Die Parteien sind von der Pflicht zur Wahrung des Berufsgeheimnisses entbunden, 
 
 <sup>3</sup> In besonderen Fällen kann das leitende Mitglied die Stellvertretung gestatten. Wird sie einer Partei zugestanden, darf sich auch die andere vertreten lassen.
 
-###### § 47[^26] 3. Abschluss
+###### § 47[^35] 3. Abschluss
 
 <sup>1</sup> Besteht Aussicht, dass sich die Parteien nach der Sühnverhandlung aussergerichtlich einigen werden, kann das leitende Mitglied im Einvernehmen mit den Parteien das Verfahren sistieren.
 
@@ -430,13 +430,13 @@ Die Parteien sind von der Pflicht zur Wahrung des Berufsgeheimnisses entbunden, 
 
 <sup>3</sup> Wird der Prozess im Sühnverfahren erledigt, werden keine Entschädigungen zugesprochen. Abweichende Vereinbarungen der Parteien bleiben vorbehalten.[^1]
 
-###### § 48[^26] Instruktionsverfahren – 1. Schriftenwechsel; Beweisverfahren
+###### § 48[^35] Instruktionsverfahren – 1. Schriftenwechsel; Beweisverfahren
 
 <sup>1</sup> Findet keine Sühnverhandlung statt oder kann der Rechtsstreit im Sühnverfahren nicht erledigt werden, wird der klägerischen Partei Gelegenheit gegeben, die Klagebegründung zu ergänzen und weitere Beweismittel einzureichen.
 
 <sup>2</sup> Im Übrigen richten sich der Schriftenwechsel und die Durchführung eines Beweisverfahrens nach den Bestimmungen, wie sie vor dem Sozialversicherungsgericht gelten.
 
-###### § 49[^26] 2. Bezeichnung der weiteren Mitglieder
+###### § 49[^35] 2. Bezeichnung der weiteren Mitglieder
 
 <sup>1</sup> Sofern das Schiedsgericht nicht bereits für das Sühnverfahren entsprechend ergänzt worden ist, erhält jede Partei Gelegenheit, aus der ihre Seite betreffenden Gruppe der Versicherungsträger oder Leistungserbringer und dort aus der den Fall betreffenden Untergruppe eine Schiedsrichterin oder einen Schiedsrichter vorzuschlagen. Sie kann sich zum Vorschlag der Gegenpartei äussern.
 
@@ -444,7 +444,7 @@ Die Parteien sind von der Pflicht zur Wahrung des Berufsgeheimnisses entbunden, 
 
 <sup>3</sup> Stehen aus der betreffenden Untergruppe keine Schiedsrichterin und kein Schiedsrichter zur Verfügung, kann eine Schiedsrichterin oder ein Schiedsrichter einer andern Untergruppe der betreffenden Gruppe vorgeschlagen und bezeichnet werden.
 
-###### § 50[^26] Hauptverfahren
+###### § 50[^35] Hauptverfahren
 
 Das Schiedsgericht kann die Ergänzung des Instruktionsverfahrens anordnen, selbst weitere Schriftenwechsel oder, wenn es die Umstände rechtfertigen, eine mündliche Verhandlung durchführen sowie zusätzliche Beweise erheben.
 
@@ -460,7 +460,7 @@ Die Bestimmungen der Zivilprozessordnung[^18] über die Prozesskosten und die un
 
 # G. Änderung bisherigen Rechts
 
-###### § 53[^26]
+###### § 53[^35]
 
 Die nachstehenden Gesetze werden wie folgt geändert:
 
@@ -468,7 +468,11 @@ Die nachstehenden Gesetze werden wie folgt geändert:
 - b. Das Gesetz über Kinderzulagen für Arbeitnehmer vom 8. Juni 1958: . . .32
 - c. Das Landwirtschaftsgesetz vom 2. September 1979: . . .32
 - d. Das Gesetz über die Zusatzleistungen zur eidgenössischen Alters-, Hinterlassenen- und Invalidenversicherung vom 7. Februar 1971: . . .32
-- e. Das Gesetz über den Rechtsschutz in Verwaltungssachen vom 24. Mai 1959: . . . 32
+- e. Das
+
+# Gesetz über den Rechtsschutz in Verwaltungssachen
+
+vom 24. Mai 1959: . . .[^41]
 
 # Übergangsbestimmungen zur Änderung vom 30. August 2004
 
@@ -509,20 +513,22 @@ Die Zuständigkeit für die Beurteilung der im Zeitpunkt des Inkrafttretens hän
 [^23]: LS 831.3.
 [^24]: LS 910.1; heute: Landwirtschaftsgesetz.
 [^25]: Fassung gemäss Einführungsgesetz zum Krankenversicherungsgesetz vom 29. April 2019 (OS 75, 174; ABl 2016-10-07). In Kraft seit 1. April 2020.
-[^26]: Eingefügt durch G vom 30. August 2004 (OS 59, 398). In Kraft seit 1. Januar 2005 (OS 59, 410).
-[^27]: Eingefügt durch G vom 30. November 2020 (OS 76, 198; ABl 2020-02-28). In Kraft seit 1. Juli 2021.
-[^28]: LS 212.83.
-[^29]: LS 211.1.
-[^30]: Eingefügt durch G über die Wahl von teilamtlichen Mitgliedern der Gerichte vom 4. Januar 1999 (OS 56, 43). In Kraft seit 1. März 2000 (OS 56, 56).
-[^31]: LS 161.
-[^32]: Fassung gemäss Gesetz über die politischen Rechte vom 1. September 2003 (OS 58, 289). In Kraft seit 1. Januar 2005 (OS 59, 194).
-[^33]: LS 175.2.
-[^34]: SR 173.110.
-[^35]: SR 0.101.
-[^36]: Fassung gemäss G vom 20. März 2023 (OS 78, 465; ABl 2022-03-18). In Kraft seit 1. Januar 2024.
-[^37]: Eingefügt durch G vom 25. November 2019 (OS 75, 270; ABl 2018-06-01). In Kraft seit 1. Juni 2020.
-[^38]: LS 832.01.
-[^39]: LS 836.1.
-[^40]: Text siehe OS 59, 398.
-[^41]: Fassung gemäss G über die Anpassung des kantonalen Rechts an das Bundesgesetz über den Allgemeinen Teil des Sozialversicherungsrechts vom 8. Januar 2007 (OS 62, 350; ABl 2006, 836). In Kraft seit 1. Januar 2008.
-[^42]: Eingefügt durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
+[^26]: SR 935.61.
+[^27]: Eingefügt durch Gesetz über die Anpassung der Wählbarkeitsvoraussetzungen für die obersten kantonalen Gerichte vom 25. September 2023 (OS 79, 217). In Kraft seit 1. Juli 2025.
+[^28]: Aufgehoben durch Gesetz über die Anpassung der Wählbarkeitsvoraussetzungen für die obersten kantonalen Gerichte vom 25. September 2023 (OS 79, 217). In Kraft seit 1. Juli 2025.
+[^29]: Eingefügt durch G vom 30. November 2020 (OS 76, 198; ABl 2020-02-28). In Kraft seit 1. Juli 2021.
+[^30]: LS 212.83.
+[^31]: LS 211.1.
+[^32]: Eingefügt durch G über die Wahl von teilamtlichen Mitgliedern der Gerichte vom 4. Januar 1999 (OS 56, 43). In Kraft seit 1. März 2000 (OS 56, 56).
+[^33]: LS 161.
+[^34]: Fassung gemäss Gesetz über die politischen Rechte vom 1. September 2003 (OS 58, 289). In Kraft seit 1. Januar 2005 (OS 59, 194).
+[^35]: Eingefügt durch G vom 30. August 2004 (OS 59, 398). In Kraft seit 1. Januar 2005 (OS 59, 410).
+[^36]: LS 175.2.
+[^37]: SR 173.110.
+[^38]: SR 0.101.
+[^39]: Fassung gemäss G vom 20. März 2023 (OS 78, 465; ABl 2022-03-18). In Kraft seit 1. Januar 2024.
+[^40]: Eingefügt durch G vom 25. November 2019 (OS 75, 270; ABl 2018-06-01). In Kraft seit 1. Juni 2020.
+[^41]: Text siehe OS 59, 398.
+[^42]: LS 832.01.
+[^43]: Fassung gemäss G über die Anpassung des kantonalen Rechts an das Bundesgesetz über den Allgemeinen Teil des Sozialversicherungsrechts vom 8. Januar 2007 (OS 62, 350; ABl 2006, 836). In Kraft seit 1. Januar 2008.
+[^44]: Eingefügt durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
