@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/1821_1821_1821"
 title: "Ordinance of 26 April 1993 on Copyright and Related Rights (Copyright Ordinance, CopO)"
 short: "CopO"
 lang: "en"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1821_1821_1821/20220101/en/xml/fedlex-data-admin-ch-eli-cc-1993-1821_1821_1821-20220101-en-xml-10.xml"
+version: "2025-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1821_1821_1821/20250701/en/xml/fedlex-data-admin-ch-eli-cc-1993-1821_1821_1821-20250701-en-xml-5.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinance <br>on Copyright and Related Rights
 
 (Copyright Ordinance, CopO)
 
-of 26 April 1993 (Status as of 1 January 2022)
+of 26 April 1993 (Status as of 1 July 2025)
 
 The Swiss Federal Council,
 
@@ -175,13 +175,9 @@ In the absence of any specific provision in this Ordinance, the provisions of th
 
 # Chapter 1a.[^19] Monitoring Office for Technological Measures
 
-###### Art. 16e Organisation
+###### Art. 16e[^20] Organization
 
-<sup>1</sup> The Swiss Federal Institute of Intellectual Property shall carry out the tasks of the monitoring office under Article 39*b* paragraph 1 CopA.[^20]
-
-<sup>2</sup> and <sup>3</sup> ...[^21]
-
-<sup>4</sup> The monitoring office does not charge fees for its activities.
+The Swiss Federal Institute of Intellectual Property (IPI) shall perform the duties of the specialized agency referred to in Article 39*b*, paragraph 1, of the Copyright Act.
 
 ###### Art. 16f Execution of tasks
 
@@ -189,7 +185,7 @@ In the absence of any specific provision in this Ordinance, the provisions of th
 
 <sup>2</sup> If it discovers such indications, (Art. 39*b* para. 1 let. b CopA), it shall, as liaison body, seek an amicable agreement with the parties involved.
 
-<sup>3</sup> It does not have the power to make decisions or give instructions.[^22]
+<sup>3</sup> It does not have the power to make decisions or give instructions.[^21]
 
 <sup>4</sup> In exercising its powers, it may also call upon agents who do not form part of the Federal Administration; these persons are bound by a duty of confidentiality.
 
@@ -218,65 +214,98 @@ The permitted use of a computer program in accordance with Article 12 paragraph 
 
 # Chapter 2a …
 
-###### Art. 17a[^23]
+###### Art. 17a[^22]
 
-# Chapter 3 Assistance provided by the Federal Office for Customs and Border Security[^24]
+# Chapter 3[^23] Assistance in the Movement of Goods into or out of the Customs Territory
 
-###### Art. 18[^25] Scope
+###### Art. 18 Scope
 
-The assistance provided by the Federal Office for Customs and Border Security (FOCBS) shall extend to the movement of goods into or out of the customs territory if it is suspected that their distribution infringes applicable legislation in Switzerland on copyright and related rights.
+This chapter applies to assistance in the movement of goods into or out of the customs territory where there is a suspicion that their distribution violates the legislation in force in Switzerland regarding copyright or related rights.
 
-###### Art. 19 Application for assistance
+###### Art. 18a Small Consignment
 
-<sup>1</sup> The holders of the copyright or related rights or licensees entitled to initiate proceedings (applicants) must submit the application for assistance to the Directorate General of Customs.[^26]
+A small consignment is defined as a shipment containing no more than three items and having a gross weight of less than five kilograms.
 
-<sup>1bis</sup> <sup></sup>The Directorate General of Customs shall make a decision on the application no later than 40 days after receipt of the complete documentation.[^27]
+###### Art. 18b Request for Assistance
 
-<sup>2</sup> The application is valid for a period of two years unless a shorter period of validity is requested. It may be renewed.
+<sup>1</sup> Holders of copyright or related rights, or licensees entitled to bring legal action (applicants), must submit a request for assistance to the Federal Office of Customs and Border Security (FOCBS).
 
-###### Art. 20 Withholding of goods
+<sup>2</sup> The BAZG shall decide on the application no later than 40 days after receiving the documents, once these have been submitted to the BAZG in full.
 
-<sup>1</sup> If the customs office withholds goods, it shall retain the goods for a fee or shall place them in the custody of a third party at the cost of the applicant.[^28]
+<sup>3</sup> The approved application is valid for two years unless it is submitted for a shorter period of validity. It may be renewed.
 
-<sup>2</sup> It shall provide the applicant with the name and address of the declarant, holder or owner, a precise description, and details of the quantity and the sender of the goods withheld in Switzerland or abroad.[^29]
+###### Art. 19 Detention of Goods
 
-<sup>3</sup> If it is established prior to the expiry of the time limit under Article 77 paragraph 2 or paragraph 2<sup>bis</sup>[^30] CopA that the applicant will be unable to obtain preliminary measures, the goods shall be released immediately.[^31]
+<sup>1</sup> If the BAZG detains goods, it shall store them for a fee or, at the applicant’s expense, entrust them to a third party for safekeeping.
 
-###### Art. 20a[^32] Samples
+<sup>2</sup> It shall notify the applicant of the name and address of the declarant, holder, or owner, a detailed description, the quantity, and the sender of the detained goods.
 
-<sup>1</sup> The applicant may request that samples are handed over or delivered to them for examination or that the goods are inspected. Instead of samples, the FOCBS may provide the applicant with photographs of the goods withheld if this enables the applicant to assess the goods.
+<sup>3</sup> If the goods constitute a small consignment and were destroyed under the simplified procedure, the Office shall notify the applicant of the quantity and type of the destroyed goods, as well as the sender.
 
-<sup>2</sup> The request may be submitted with the application for assistance to the Directorate General of Customs or, while the goods are being withheld, directly to the customs office that is withholding the goods.
+<sup>4</sup> If it is already clear before the expiration of the time limit under Article 77(3) or (4) of the Copyright Act (URG) that the applicant cannot obtain precautionary measures, the goods shall be released immediately.
 
-###### Art. 20b[^33] Safeguarding of manufacturing and trade secrets
+###### Art. 20 Transfer of jurisdiction in the case of small consignments
 
-<sup>1</sup> The FOCBS shall inform the declarant, holder or owner of the goods of the possibility of submitting a reasoned request for refusal to take samples. It shall set a suitable time limit for him or her to submit the request.
+<sup>1</sup> If the goods being detained constitute a small consignment, the OFCM shall transfer jurisdiction for the conduct of the proceedings to the IPI and shall hand over the goods to the IPI or to a third party designated by the IPI for safekeeping.
 
-<sup>2</sup> If the FOCBS permits the applicant to inspect the withheld goods, it shall take appropriate consideration of the interests of the applicant and declarant, holder or owner when determining the date of inspection.
+<sup>2</sup> If the IPI is the applicant, the OFCM shall remain competent.
 
-###### Art. 20c[^34] Safekeeping of evidence in the event of destruction of goods
+###### Art. 20a Samples or specimens
 
-<sup>1</sup> The FOCBS shall keep the samples collected for a period of one year starting from the date of notification of the declarant, holder or owner in accordance with Article 77 paragraph 1 CopA. After this time limit expires, the FOCBS shall request the declarant, holder or owner to take possession of the samples or bear the costs of their continued safekeeping. If the declarant, holder or owner is not willing to do so or does not respond to this request within 30 days, the FOCBS shall destroy the samples.
+<sup>1</sup> The applicant may request the handover or mailing of samples or specimens for examination or the inspection of the goods.
 
-<sup>2</sup> Instead of collecting samples, the FOCBS may take photographs of the destroyed goods, provided this serves the purpose of preserving evidence.
+<sup>2</sup> The BAZG may also provide the applicant with photographs of the detained goods in lieu of samples or specimens, provided that these allow for an examination.
 
-###### Art. 21[^35] Fees
+<sup>3</sup> The request may be filed together with the request for assistance with the BAZG or, while the goods are being detained, with the competent authority.
 
-The fees for assistance provided by the FOCBS are governed by the Ordinance of 4 April 2007[^36] on Federal Customs Administration Charges.
+###### Art. 20b Protection of Trade and Business Secrets
+
+<sup>1</sup> The declarant, holder, or owner of the goods may request the BAZG to refuse the taking of samples or specimens. The request must be substantiated.
+
+<sup>2</sup> The BAZG shall inform the declarant, holder, or owner of the goods of the option under paragraph 1 and shall grant him or her a reasonable period of time.
+
+<sup>3</sup> If the BAZG permits the applicant to inspect the detained goods, it shall, when determining the time, take due account of the interests of the applicant as well as those of the declarant, holder, or owner.
+
+###### Art. 20c Preservation of Evidence in the Event of Destruction of the Goods
+
+<sup>1</sup> The BAZG shall retain the samples or specimens for one year from the date of notification to the applicant, holder, or owner that the goods are being retained. After this period has expired, it shall request the declarant, holder, or owner to take possession of the samples or specimens or to bear the costs of further storage. If the declarant, holder, or owner fails to comply with the request or does not respond within 30 days, the BAZG shall destroy the samples or specimens.
+
+<sup>2</sup> The BAZG may, instead of taking samples or specimens, take photographs of the destroyed goods, provided that this ensures the purpose of securing evidence.
+
+###### Art. 20d Processing, Disclosure, and Retention of Personal Data and Data of Legal Entities
+
+<sup>1</sup>
+
+The authorities responsible for the enforcement of mutual assistance are authorized to process the following personal data and data of legal entities concerning persons involved in the movement of goods into or out of the customs territory or in the provision of mutual assistance, for the purposes set forth in Articles 75–77hbis of the Copyright Act, in particular in connection with the processing of requests for assistance, the reporting of suspicious shipments, the detention or destruction of goods, and the removal or dispatch of samples and specimens:
+
+- a. Personal details of the applicant, sender, declarant, holder, or owner of the goods, including their first and last names or company name and address;
+- b. Information and documents relating to applications under Article 76 of the URG;
+- c. Information and documents regarding the goods detained pursuant to Article 77 of the Copyright Act;
+- d. Information and documents regarding assistance, including the detention and destruction of goods as well as the taking and dispatch of samples and specimens.
+
+<sup>2</sup> If the IPI is responsible for conducting the proceedings, the OFC shall provide it with the necessary data pursuant to paragraph 1.
+
+<sup>3</sup> The competent authorities may retain the data for as long as required for the purpose of processing, but for no longer than five years after the expiration of the validity of a request for assistance or after the assistance has been provided.
+
+###### Art. 21 Fees
+
+<sup>1</sup> The fees for assistance provided by the BAZG are governed by the Ordinance of 4 April 2007[^24] on the Fees of the Federal Office for Customs and Border Security.
+
+<sup>2</sup> If the IGE is responsible for conducting the proceedings, the fees are governed by the IGE Ordinance of 14 June 2016[^25] on Fees.
 
 # Chapter 4 …
 
-###### Art. 21a–21f[^37]
+###### Art. 21a –21f[^26]
 
-# Chapter 5[^38] Final Provisions
+# Chapter 5[^27] Final Provisions
 
 ###### Art. 22 Repeal of current law
 
 The following are repealed:
 
-- a. the Implementing Ordinance of 7 February 1941[^39] to the Federal Act on the Collection of Copyright Royalties;
-- b. the Ordinance of the FDJP of 8 April 1982[^40] on the Granting of Authorisations for the Exploitation of Copyrights;
-- c. the Regulations of 22 May 1958[^41] of the Federal Arbitration Commission on the Exploitation of Copyrights.
+- a. the Implementing Ordinance of 7 February 1941[^28] to the Federal Act on the Collection of Copyright Royalties;
+- b. the Ordinance of the FDJP of 8 April 1982[^29] on the Granting of Authorisations for the Exploitation of Copyrights;
+- c. the Regulations of 22 May 1958[^30] of the Federal Arbitration Commission on the Exploitation of Copyrights.
 
 ###### Art. 23 Commencement
 
@@ -301,25 +330,14 @@ This Ordinance comes into force on 1 July 1993.
 [^17]: SR 172.041.0
 [^18]: SR 172.041.1
 [^19]: Inserted by No I of the O of 21 May 2008, in force since 1 July 2008 (AS 2008 2427).
-[^20]: Amended by No I of the O of 29 Sept. 2017, in force since 1 Jan. 2018 (AS 2017 6213).
-[^21]: Repealed by No I of the O of 29 Sept. 2017, in effect since 1 Jan. 2018 (AS 2017 6213).
-[^22]: Amended by No I of the O of 29 Sept. 2017, in force since 1 Jan. 2018 (AS 2017 6213).
-[^23]: Inserted by Annex 2 No 3 of the Ordinance on Equality for People with Disabilities of 19 Nov. 2003 (AS 2003 4501). Repealed by No I of the O of 21 Mar. 2008, with effect from 1 July 2008 (AS 2008 2427).
-[^24]: The name of this administrative unit was amended on 1 Jan. 2022 in application of Art. 20 para. 2 of the Publications Ordinance of 7 Oct. 2015 (SR 170.512.1) (AS 2021 589). This amendment has been made throughout the text.
-[^25]: Amended by No I of the O of 21 May 2008, in force since 1 July 2008 (AS 2008 2541).
-[^26]: Amended by No I of the O of 21 May 2008, in force since 1 July 2008 (AS 2008 2541).
-[^27]: Inserted by No I 1 of the Ordinance of 6 June 2014 on Official Processing Times for Matters within the Jurisdiction of the Federal Customs Administration, in force since 1 Sept. 2014 (AS 2014 2051).
-[^28]: Amended by Annex 4 No 1 of the Customs Ordinance of 1 Nov. 2006, in force since 1 May 2007 (AS 2007 1469).
-[^29]: Amended by No I of the O of 21 May 2008, in force since 1 July 2008 (AS 2008 2541).
-[^30]: Now para. 2 and 3.
-[^31]: Amended by No I of the O of 17 May 1995, in force since 1 July 1995 (AS 1995 1778).
-[^32]: Inserted by No I of the O of 21 May 2008, in force since 1 July 2008 (AS 2008 2541).
-[^33]: Inserted by No I of the O of 21 May 2008, in force since 1 July 2008 (AS 2008 2541).
-[^34]: Inserted by No I of the O of 21 May 2008, in force since 1 July 2008 (AS 2008 2541).
-[^35]: Amended by No I of the O of 21 May 2008, in force since 1 July 2008 (AS 2008 2541).
-[^36]: SR 631.035
-[^37]: Inserted by No I of the O of 17 May 1995 (AS 1995 1778). Repealed by No I of the O of 21 May 2008, with effect from 1 July 2008 (AS 2008 2427).
-[^38]: Originally Chapter 4.
-[^39]: [BS 2 836; AS 1956 1692, 1978 1692, 1982 523]
-[^40]: [AS 1982 525]
-[^41]: [AS 1958 273]
+[^20]: Amended by No I 1 of the O of 14 May 2025 on the Introduction of a Simplified Procedure for the Destruction of Small Consignments in Intellectual Property Law, with effect from 1 July 2025 (AS 2025 376).
+[^21]: Amended by No I of the O of 29 Sept. 2017, in force since 1 Jan. 2018 (AS 2017 6213).
+[^22]: Inserted by Annex 2 No 3 of the Ordinance on Equality for People with Disabilities of 19 Nov. 2003 (AS 2003 4501). Repealed by No I of the O of 21 Mar. 2008, with effect from 1 July 2008 (AS 2008 2427).
+[^23]: Amended by No I 1 of the O of 14 May 2025 on the Introduction of a Simplified Procedure for the Destruction of Small Consignments in Intellectual Property Law, with effect from 1 July 2025 (AS 2025 376).
+[^24]: SR 631.035
+[^25]: SR 232.148
+[^26]: Inserted by No I of the O of 17 May 1995 (AS 1995 1778). Repealed by No I of the O of 21 May 2008, with effect from 1 July 2008 (AS 2008 2427).
+[^27]: Originally Chapter 4.
+[^28]: [BS 2 836; AS 1956 1692, 1978 1692, 1982 523]
+[^29]: [AS 1982 525]
+[^30]: [AS 1958 273]
