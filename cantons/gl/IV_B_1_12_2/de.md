@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IV B/1/12/2"
 title: "Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen"
 lang: "de"
-version: "2022-02-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20B/1/12/2/versions/2252/show_as_json"
+version: "2025-07-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20B/1/12/2/versions/2580/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7212"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ IV B/1/12/2
 
 Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen
 
-Vom 18.02.1993 (Stand 01.02.2022)
+Vom 18.02.1993 (Stand 01.07.2025)
 
 (Beschlossen von der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren)
 
@@ -191,25 +191,27 @@ können Gebühren in der Höhe von mindestens 100 Franken bis höchstens 3000 Fr
 
 <sup>1</sup>
 
-- a. Osteopathin und Osteopath mit interkantonalem Diplom GDK
+- a. \* …
 - b. Diplomierte Logopädin und diplomierter Logopäde (EDK)
 - c. \* …
 - d. \* Master of Science FH in Ergotherapie
+- d1. \* Master of Science FH in Ernährung und Diätetik
 - e. \* Master of Science FH in Hebamme
 - f. \* Master of Science FH in Physiotherapie
 - g. \* …
 - h. Aktivierungsfachfrau und Aktivierungsfachmann HF
 - i. Biomedizinische Analytikerin und biomedizinischer Analytiker HF
+- i1. \* Bachelor of Science in Biomedizinischer Labordiagnostik
 - j. Dentalhygienikerin und Deantalhygieniker HF
 - k. Drogistin und Drogist HF
 - l. \* Radiologiefachfrau und Radiologiefachmann HF
-- l1. \* Bachelor of Science HES-SO en technique en radiologie médicale
+- l1. \* Bachelor of Science in Medizinisch-technischer Radiologie
 - m. Fachfrau und Fachmann Operationstechnik HF
 - n. Orthoptistin und Orthoptist HF
 - o. Podologin und Podologe HF
 - p. Rettungssanitäterin und Rettungssanitäter HF
 - q. Medizinische Masseurin und medizinischer Masseur mit eidg. Fachausweis
-- r. \* Augenoptikerin und Augenoptiker HFP
+- r. \* …
 - s. \* Master of Science FH in Pflege / Master of Science in Nursing
 - t. \* …
 - u. \* Naturheilpraktikerin und Naturheilpraktiker mit eidgenössischem Diplom
@@ -285,6 +287,11 @@ SBE V/7 408
 | 21.10.2021 | 01.02.2022 | Art. A1-1a Abs. 1, u. | eingefügt | SBE 2021 27 |
 | 21.10.2021 | 01.02.2022 | Art. A1-1a Abs. 1, v. | eingefügt | SBE 2021 27 |
 | 21.10.2021 | 01.02.2022 | Art. A1-1a Abs. 1, w. | eingefügt | SBE 2021 27 |
+| 24.11.2022 | 01.12.2022 | Art. A1-1a Abs. 1, d1. | eingefügt | SBE 2025 26 |
+| 26.06.2025 | 01.07.2025 | Art. A1-1a Abs. 1, a. | aufgehoben | SBE 2025 27 |
+| 26.06.2025 | 01.07.2025 | Art. A1-1a Abs. 1, i1. | eingefügt | SBE 2025 27 |
+| 26.06.2025 | 01.07.2025 | Art. A1-1a Abs. 1, l1. | geändert | SBE 2025 27 |
+| 26.06.2025 | 01.07.2025 | Art. A1-1a Abs. 1, r. | aufgehoben | SBE 2025 27 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -330,20 +337,25 @@ SBE V/7 408
 | Art. 12b Abs. 11 | 05.03.2014 | 01.01.2017 | eingefügt | SBE 2018 33 |
 | Art. A1-1 Abs. 1 | 19.05.2005 | 01.01.2013 | aufgehoben | SBE 2013 47 |
 | Art. A1-1a | 19.05.2005 | 01.01.2013 | eingefügt | SBE 2013 47 |
+| Art. A1-1a Abs. 1, a. | 26.06.2025 | 01.07.2025 | aufgehoben | SBE 2025 27 |
 | Art. A1-1a Abs. 1, c. | 09.04.2005 | 01.05.2015 | geändert | SBE 2015 09 |
 | Art. A1-1a Abs. 1, c. | 21.10.2021 | 01.02.2022 | aufgehoben | SBE 2021 27 |
 | Art. A1-1a Abs. 1, d. | 09.04.2005 | 01.05.2015 | geändert | SBE 2015 09 |
 | Art. A1-1a Abs. 1, d. | 21.10.2021 | 01.02.2022 | geändert | SBE 2021 27 |
+| Art. A1-1a Abs. 1, d1. | 24.11.2022 | 01.12.2022 | eingefügt | SBE 2025 26 |
 | Art. A1-1a Abs. 1, e. | 09.04.2005 | 01.05.2015 | geändert | SBE 2015 09 |
 | Art. A1-1a Abs. 1, e. | 21.10.2021 | 01.02.2022 | geändert | SBE 2021 27 |
 | Art. A1-1a Abs. 1, f. | 09.04.2005 | 01.05.2015 | geändert | SBE 2015 09 |
 | Art. A1-1a Abs. 1, f. | 21.10.2021 | 01.02.2022 | geändert | SBE 2021 27 |
 | Art. A1-1a Abs. 1, g. | 09.04.2005 | 01.05.2015 | geändert | SBE 2015 09 |
 | Art. A1-1a Abs. 1, g. | 21.10.2021 | 01.02.2022 | aufgehoben | SBE 2021 27 |
+| Art. A1-1a Abs. 1, i1. | 26.06.2025 | 01.07.2025 | eingefügt | SBE 2025 27 |
 | Art. A1-1a Abs. 1, l. | 09.04.2005 | 01.05.2015 | geändert | SBE 2015 09 |
 | Art. A1-1a Abs. 1, l. | 21.10.2021 | 01.02.2022 | geändert | SBE 2021 27 |
 | Art. A1-1a Abs. 1, l1. | 21.10.2021 | 01.02.2022 | eingefügt | SBE 2021 27 |
+| Art. A1-1a Abs. 1, l1. | 26.06.2025 | 01.07.2025 | geändert | SBE 2025 27 |
 | Art. A1-1a Abs. 1, r. | 09.04.2005 | 01.05.2015 | geändert | SBE 2015 09 |
+| Art. A1-1a Abs. 1, r. | 26.06.2025 | 01.07.2025 | aufgehoben | SBE 2025 27 |
 | Art. A1-1a Abs. 1, s. | 09.04.2005 | 01.05.2015 | geändert | SBE 2015 09 |
 | Art. A1-1a Abs. 1, s. | 21.10.2021 | 01.02.2022 | geändert | SBE 2021 27 |
 | Art. A1-1a Abs. 1, t. | 09.04.2005 | 01.05.2015 | eingefügt | SBE 2015 09 |
