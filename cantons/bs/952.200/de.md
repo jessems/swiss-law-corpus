@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "952.200"
 title: "Verordnung über den Strassenverkehr"
 lang: "de"
-version: "2020-07-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/952.200/versions/4965/show_as_json"
+version: "2025-07-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/952.200/versions/6583/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3829"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über den Strassenverkehr
 
 (Strassenverkehrsverordnung, StVO)
 
-Vom 17. Mai 2011 (Stand 1. Juli 2020)
+Vom 17. Mai 2011 (Stand 1. Juli 2025)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -29,9 +29,9 @@ beschliesst:
 
 <sup>1</sup> Das Justiz- und Sicherheitsdepartement ist zuständig für die Aufsicht über den Strassenverkehr, die Verkehrssicherheit und für den Vollzug der entsprechenden Vorschriften, soweit im Folgenden nichts anderes bestimmt wird. \*
 
-###### § 2 Die Abteilung Verkehr der Kantonspolizei
+###### § 2 Kantonspolizei \*
 
-<sup>1</sup> Das Justiz- und Sicherheitsdepartement kann den Vollzug von Bestimmungen über den Strassenverkehr der Abteilung Verkehr der Kantonspolizei übertragen.
+<sup>1</sup> Das Justiz- und Sicherheitsdepartement kann den Vollzug von Bestimmungen über den Strassenverkehr der Kantonspolizei übertragen. \*
 
 <sup>2</sup> Die zuständige Behörde legt die Anforderungen für die Eingabe von Gesuchen um Bewilligungen, Bestätigungen, Bescheinigungen und dergleichen fest. Die Beschaffung der erforderlichen Unterlagen, wie beispielsweise amtliche Personenstandsnachweise, ärztliche, psychologische und andere Untersuchungen, geht zu Lasten der Gesuchstellerin oder des Gesuchstellers.
 
@@ -49,23 +49,23 @@ beschliesst:
 
 <sup>1</sup> Zu kurzfristigen polizeilichen Anordnungen im Strassenverkehr ist jede oder jeder Angehörige des Polizeikorps befugt. Als solche Anordnungen sind auch alle Weisungen zu betrachten, die diese durch sichtbare oder für die Strassenbenützerinnen und -benützer verständliche Zeichen geben.
 
-<sup>2</sup> Die Angehörigen des Polizeikorps sind befugt, in Ausnahmefällen von den Verkehrsregeln abweichende Anordnungen zu treffen, falls Verkehrsabwicklung oder Verkehrssicherheit dies erfordern (Art. 27 SVG, Art. 66 und 67 Signalisationsverordnung [SSV]).
+<sup>2</sup> Die Kantonspolizei ist befugt, in Ausnahmefällen von den Verkehrsregeln abweichende Anordnungen zu treffen, falls Verkehrsabwicklung oder Verkehrssicherheit dies erfordern (Art. 27 SVG, Art. 66 und 67 der Signalisationsverordnung [SSV] vom 5. September 1979[^4]). \*
 
 ###### § 6 Allmendbewilligungen
 
-<sup>1</sup> Die Bewilligungen zur Nutzung des öffentlichen Raumes gemäss § 10 des Gesetzes über die Nutzung des öffentlichen Raumes (NöRG) vom 16. Oktober 2013 werden vom Bau- und Verkehrsdepartement erteilt, soweit nicht Vorschriften über die Märkte und Messen das Präsidialdepartement als zuständig bezeichnen. Die Organe des Bau- und Verkehrsdepartements haben, bevor sie Bewilligungen erteilen, welche eine Beeinträchtigung des Strassenverkehrs bewirken können, die Zustimmung der Abteilung Verkehr der Kantonspolizei einzuholen. Die Zustimmung kann für gewisse Fälle allgemein erteilt werden. \*
+<sup>1</sup> Die Bewilligungen zur Nutzung des öffentlichen Raumes gemäss § 10 des Gesetzes über die Nutzung des öffentlichen Raumes (NöRG) vom 16. Oktober 2013[^5] werden vom Bau- und Verkehrsdepartement erteilt, soweit nicht Vorschriften über die Märkte und Messen das Präsidialdepartement als zuständig bezeichnen. Die Organe des Bau- und Verkehrsdepartements haben, bevor sie Bewilligungen erteilen, welche eine Beeinträchtigung des Strassenverkehrs bewirken können, die Zustimmung der Kantonspolizei einzuholen. Die Zustimmung kann für gewisse Fälle allgemein erteilt werden. \*
 
 ###### § 7 Zuständigkeit für die Anordnung von Verkehrseinrichtungen
 
 <sup>1</sup> Für die permanente Anordnung und Bewilligung von Signalen, Markierungen, Schranken und Leiteinrichtungen (Art. 5 SVG; SSV) im Bereiche öffentlicher Strassen sowie für die Planung und den Betrieb von Lichtsignalanlagen ist das Amt für Mobilität des Bau- und Verkehrsdepartements zuständig.
 
-<sup>2</sup> Für die temporäre Anordnung und Bewilligung von Signalen, Markierungen, Schranken und Leiteinrichtungen (Art. 5 SVG; SSV) im Zusammenhang mit Baustellen oder Veranstaltungen im Bereiche öffentlicher Strassen ist die Abteilung Verkehr der Kantonspolizei zuständig.
+<sup>2</sup> Für die temporäre Anordnung und Bewilligung von Signalen, Markierungen, Schranken und Leiteinrichtungen (Art. 5 SVG; SSV) im Zusammenhang mit Baustellen oder Veranstaltungen im Bereiche öffentlicher Strassen ist die Kantonspolizei zuständig. \*
 
-<sup>3</sup> Durch Private aufgestellte mobile Einrichtungen zur Signalisation und Abschrankung dürfen im Bereiche öffentlicher Strassen nur mit behördlicher Bewilligung der Abteilung Verkehr der Kantonspolizei verwendet werden und sind mit der Anschrift der Eigentümerin oder des Eigentümers zu versehen.
+<sup>3</sup> Durch Private aufgestellte mobile Einrichtungen zur Signalisation und Abschrankung dürfen im Bereich öffentlicher Strassen nur mit behördlicher Bewilligung der Kantonspolizei verwendet werden und sind mit der Anschrift der Eigentümerin oder des Eigentümers zu versehen. \*
 
-<sup>4</sup> Das Amt für Mobilität des Bau- und Verkehrsdepartements hat unter Mitwirkung der Abteilung Verkehr der Kantonspolizei die Aufsicht über die Verkehrseinrichtungen (Art. 104 und 105 SSV).
+<sup>4</sup> Das Amt für Mobilität des Bau- und Verkehrsdepartements hat unter Mitwirkung der Kantonspolizei die Aufsicht über die Verkehrseinrichtungen (Art. 104 und 105 SSV). \*
 
-<sup>5</sup> Bei der Planung für den Neubau oder Ausbau von Strassen, die Verkehrsmassnahmen nach sich ziehen, ist die Abteilung Verkehr der Kantonspolizei und das Amt für Mobilität des Bau- und Verkehrsdepartements anzuhören (Art. 107 Abs. 6 SSV).
+<sup>5</sup> Bei der Planung für den Neubau oder Ausbau von Strassen, die Verkehrsmassnahmen nach sich ziehen, ist die Kantonspolizei und das Amt für Mobilität des Bau- und Verkehrsdepartements anzuhören (Art. 107 Abs. 6 SSV). \*
 
 ###### § 7a \* Sicherheit der Infrastruktur
 
@@ -85,7 +85,7 @@ beschliesst:
 
 ###### § 8 Rekurs an den Regierungsrat
 
-<sup>1</sup> Gegen Entscheide der Abteilung Verkehr der Kantonspolizei kann an das Justiz- und Sicherheitsdepartement rekurriert werden. Rekurse gegen Entscheide des Amts für Mobilität sind ans Bau- und Verkehrsdepartement zu richten. Im Übrigen gelten die Bestimmungen von § 41 ff. des Gesetzes betreffend die Organisation des Regierungsrates und der Verwaltung des Kantons Basel-Stadt (Organisationsgesetz) vom 22. April 1976.
+<sup>1</sup> Gegen Entscheide der Kantonspolizei kann an das Justiz- und Sicherheitsdepartement rekurriert werden. Rekurse gegen Entscheide des Amts für Mobilität sind ans Bau- und Verkehrsdepartement zu richten. Im Übrigen gelten die Bestimmungen von § 41 ff. des Gesetzes betreffend die Organisation des Regierungsrates und der Verwaltung des Kantons Basel-Stadt (Organisationsgesetz) vom 22. April 1976[^6]. \*
 
 # II. Strassenverkehrsvorschriften
 
@@ -95,11 +95,11 @@ beschliesst:
 
 ###### § 10 Parkieren in besonderen Fällen
 
-<sup>1</sup> Die Bewilligung, Motorfahrzeuge und Anhänger ohne Kontrollschilder auf öffentlichen Strassen und Parkplätzen kurzfristig abzustellen (Art. 20 Verkehrsregelverordnung [VRV]), kann durch die Abteilung Verkehr der Kantonspolizei erteilt werden. Das Abstellen für länger als drei Tage bedarf einer Bewilligung des Bau- und Verkehrsdepartements.
+<sup>1</sup> Die Bewilligung, Motorfahrzeuge und Anhänger ohne Kontrollschilder auf öffentlichen Strassen und Parkplätzen kurzfristig abzustellen (Art. 20 Verkehrsregelnverordnung [VRV] vom 13. November 1962[^7]), kann durch die Kantonspolizei erteilt werden. Das Abstellen für länger als drei Tage bedarf einer Bewilligung des Bau- und Verkehrsdepartements. \*
 
-<sup>2</sup> Das vorübergehende Reservieren von Parkraum ist nur mit Bewilligung der Abteilung Verkehr der Kantonspolizei gestattet. Mit dem Aufstellen der erforderlichen Signale kann die Bewilligungsinhaberin oder der Bewilligungsinhaber beauftragt werden. Das erforderliche Signalisationsmaterial für kurzfristige Anordnungen wird von der Abteilung Verkehr der Kantonspolizei gegen Gebühr leihweise zur Verfügung gestellt.
+<sup>2</sup> Das vorübergehende Reservieren von Parkraum ist nur mit Bewilligung der Kantonspolizei gestattet. Mit dem Aufstellen der erforderlichen Signale kann die Bewilligungsinhaberin oder der Bewilligungsinhaber beauftragt werden. Das erforderliche Signalisationsmaterial für kurzfristige Anordnungen wird von der Kantonspolizei gegen Gebühr leihweise zur Verfügung gestellt. \*
 
-<sup>3</sup> Das Parkieren von Motorfahrzeugen mit mehr als 1'200 kg Nutzlast sowie von Anhängern aller Art über Nacht auf der Allmend ist ausserhalb von dafür besonders gekennzeichneten Parkplätzen verboten. In begründeten Fällen kann die Abteilung Verkehr der Kantonspolizei im Einvernehmen mit dem Bau- und Verkehrsdepartement Ausnahmen gestatten.
+<sup>3</sup> … \*
 
 <sup>4</sup> Das Parkieren von Motorfahrzeugen zum Transport von gefährlichen Ladungen ist an allgemein zugänglichen Orten verboten.
 
@@ -109,23 +109,25 @@ beschliesst:
 
 <sup>2</sup> Reparaturen an Fahrzeugen dürfen auf der Allmend nur in Notfällen vorgenommen werden; bei Defekten, die nicht sofort behoben werden können, ist das Fahrzeug wegzuschleppen.
 
-###### § 12 Polizeiliches Wegschaffen und Blockieren von Fahrzeugen \*
+###### § 12 Polizeiliches Wegschaffen und Blockieren von Fahrzeugen, fahrzeugähnlichen Geräten und Gegenständen \*
 
-<sup>1</sup> Vorschriftswidrig, behindernd, gefährdend oder nichtbetriebssichere bzw. defekte auf öffentlichem Grund abgestellte Fahrzeuge (Motorfahrzeuge, Wohnwagen/-mobile, Fahrräder, Anhänger etc.) können durch die Polizeiorgane blockiert oder weggeschafft und untergebracht werden, sofern ihre Halterin oder ihr Halter bzw. ihre Besitzerin oder ihr Besitzer nicht innert nützlicher Frist erreicht werden kann oder der polizeilichen Aufforderung nicht Folge leistet. \*
+<sup>1</sup> Vorschriftswidrig, behindernd, gefährdend oder nichtbetriebssichere bzw. defekte auf öffentlichem Grund abgestellte Fahrzeuge (Motorfahrzeuge, Wohnwagen/-mobile, Fahrräder, Anhänger), fahrzeugähnliche Geräte und Gegenstände können durch die Kantonspolizei blockiert oder weggeschafft und untergebracht werden, sofern ihre Halterin oder ihr Halter bzw. ihre Besitzerin oder ihr Besitzer nicht innert nützlicher Frist erreicht werden kann oder der polizeilichen Aufforderung nicht Folge leistet. \*
 
-<sup>2</sup> Fahrzeuge oder Gegenstände, welche die Allmend über Gebühr beanspruchen oder eine rechtmässige Benützung des öffentlichen Grundes behindern, können nach zehn Tagen weggeschafft werden, sofern nicht eine frühere Wegschaffung notwendig ist, namentlich wegen öffentlicher Arbeiten oder wenn andere öffentliche oder private Interessen vorgehen. \*
+<sup>1<sup>bis</sup></sup> Die Kantonspolizei kann über die Anwendungsfälle von Abs. 1 hinaus Fahrzeuge zwecks Halterermittlung blockieren, sofern die bisherigen Bemühungen zur Ermittlung der Halterin bzw. des Halters erfolglos geblieben sind oder aufgrund der Gesamtumstände aussichtslos erscheinen. \*
 
-<sup>2<sup>bis</sup></sup> Die Polizei kann das Tiefbauamt im Rahmen deren öffentlichen Arbeiten im Einzelfall bevollmächtigen, Fahrräder und Motorfahrräder wegzuschaffen und der Polizei zuzuführen, sofern die Polizei nicht innert nützlicher Frist die Wegschaffung selbst vornehmen kann. \*
+<sup>2</sup> Fahrzeuge, fahrzeugähnliche Geräte oder Gegenstände, welche die Allmend über Gebühr beanspruchen oder eine rechtmässige Benützung des öffentlichen Grundes behindern, können nach zehn Tagen weggeschafft werden, sofern nicht eine frühere Wegschaffung notwendig ist, namentlich wegen öffentlicher Arbeiten oder wenn andere öffentliche oder private Interessen vor gehen. \*
 
-<sup>3</sup> Die weggeschafften Fahrzeuge werden bei der Polizei registriert. Für die Blockierung, Wegschaffung und Unterbringung ist eine Gebühr zu erheben. \*
+<sup>2<sup>bis</sup></sup> Die Kantonspolizei kann das Tiefbauamt im Rahmen seiner öffentlichen Arbeiten im Einzelfall bevollmächtigen, Fahrräder und Motorfahrräder wegzuschaffen und ihr zuzuführen, sofern sie nicht innert nützlicher Frist die Wegschaffung selbst vornehmen kann. \*
 
-<sup>4</sup> Die Aufbewahrung, Herausgabe, Verwertung und Vernichtung der Fahrzeuge richtet sich sinngemäss nach den §§ 54 bis 56 des Gesetzes betreffend die Kantonspolizei des Kantons Basel-Stadt (Polizeigesetz, PolG), sofern nicht die besonderen Bestimmungen gemäss § 12a dieser Verordnung anzuwenden sind. \*
+<sup>3</sup> Die weggeschafften Fahrzeuge, fahrzeugähnlichen Geräte oder Gegenstände werden bei der Kantonspolizei registriert. Für die Blockierung, Wegschaffung und Unterbringung ist eine Gebühr zu erheben. \*
 
-###### § 12a \* Aufbewahrung, Herausgabe, Verwertung und Vernichtung weggeschaffter Fahrräder, Motorfahrräder und Motorräder bis 125 ccm
+<sup>4</sup> Die Aufbewahrung, Herausgabe, Verwertung und Vernichtung der Fahrzeuge, fahrzeugähnlichen Geräte oder Gegenstände richtet sich sinngemäss nach den §§ 54 bis 56 des Gesetzes betreffend die Kantonspolizei des Kantons Basel-Stadt (Polizeigesetz, PolG) vom 13. November 1996[^8], sofern nicht die besonderen Bestimmungen gemäss § 12a dieser Verordnung anzuwenden sind. \*
 
-<sup>1</sup> Die Zuständigkeit zur Aufbewahrung, Herausgabe, Verwertung und Vernichtung von weggeschafften Fahrrädern, Motorfahrrädern und Motorrädern bis 125 ccm obliegt der Abteilung Verkehr der Kantonspolizei Basel-Stadt.
+###### § 12a \* Aufbewahrung, Herausgabe, Verwertung und Vernichtung weggeschaffter Fahrräder, Fahrradanhänger, Motorfahrräder, Motorräder, Motorradanhänger und Handwagen \*
 
-<sup>2</sup> Verwertbare Fahrräder, Motorfahrräder und Motorräder bis 125 ccm werden nach Ablauf einer 30-tägigen Aufbewahrungsfrist verwertet, sofern sich die Eigentümerin oder der Eigentümer bzw. die Halterin oder der Halter nicht innert genannter Frist meldet oder trotz Aufforderung das Fahrzeug nicht abholt.
+<sup>1</sup> Die Zuständigkeit zur Aufbewahrung, Herausgabe, Verwertung und Vernichtung von weggeschafften Fahrrädern, Fahrradanhängern, Motorfahrrädern, Motorrädern, Motorradanhängern und Handwagen obliegt der Kantonspolizei. \*
+
+<sup>2</sup> Verwertbare Fahrräder, Fahrradanhänger, Motorfahrräder, Motorräder, Motorradanhänger und Handwagen werden nach Ablauf einer 30-tägigen Aufbewahrungsfrist verwertet, sofern sich die Eigentümerin oder der Eigentümer bzw. die Halterin oder der Halter nicht innert genannter Frist meldet oder trotz Aufforderung das Fahrzeug nicht abholt. \*
 
 <sup>3</sup> Verwertungsarten sind:
 
@@ -133,21 +135,21 @@ beschliesst:
 - b) die öffentliche Versteigerung;
 - c) die kostenlose Abgabe an gemeinnützige Institutionen, Projekte und dergleichen.
 
-<sup>4</sup> Offensichtlich wertlose oder defekte Fahrräder, Motorfahrräder und Motorräder bis 125 ccm können direkt sach- und umweltgerecht entsorgt werden.
+<sup>4</sup> Offensichtlich wertlose oder defekte Fahrräder, Fahrradanhänger, Motorfahrräder, Motorräder, Motorradanhänger und Handwagen können direkt sach- und umweltgerecht entsorgt werden. \*
 
-<sup>5</sup> Das Fahrrad, Motorfahrrad oder Motorrad bis 125 ccm wird nach Bezahlung der Gebühren an die Eigentümerin oder den Eigentümer bzw. die Halterin oder den Halter herausgegeben, wenn der Anspruch an der Sache glaubhaft gemacht wurde. Nach Verwertung des Fahrzeugs ist der Erlös, nach Abzug der Gebühren, herauszugeben. Für rechtmässig vernichtete Sachen besteht kein Anspruch auf Ersatz.
+<sup>5</sup> Fahrräder, Fahrradanhänger, Motorfahrräder, Motorräder, Motorradanhänger und Handwagen werden nach Bezahlung der Gebühren an die Eigentümerin oder den Eigentümer bzw. die Halterin oder den Halter herausgegeben, wenn der Anspruch an der Sache glaubhaft gemacht wurde. Nach Verwertung der Sache ist der Erlös, nach Abzug der Gebühren, herauszugeben. Für rechtmässig vernichtete Sachen besteht kein Anspruch auf Ersatz. \*
 
 ###### § 13 Halterpflichten
 
-<sup>1</sup> Die Halterin oder der Halter eines Motorfahrzeuges oder Fahrrades ist verpflichtet, der Polizei Auskunft zu geben, wer das Fahrzeug geführt oder wem sie oder er es überlassen hat. Vorbehalten bleibt das Recht, der Polizei in sinngemässer Anwendung der Bestimmungen der Strafprozessordnung über das Zeugnisverweigerungsrecht die Auskunft zu verweigern.
+<sup>1</sup> Die Halterin oder der Halter eines Motorfahrzeuges oder Fahrrades ist verpflichtet, der Kantonspolizei Auskunft zu geben, wer das Fahrzeug geführt oder wem sie oder er es überlassen hat. Vorbehalten bleibt das Recht, der Kantonspolizei in sinngemässer Anwendung der Bestimmungen der Schweizerischen Strafprozessordnung (Strafprozessordnung, StPO) vom 5. Oktober 2007[^9] über das Zeugnisverweigerungsrecht die Auskunft zu verweigern. \*
 
-<sup>2</sup> Die gewerbsmässige Vermieterin oder der gewerbsmässige Vermieter von Motorfahrzeugen hat ausserdem ein Verzeichnis der Mieterinnen und Mieter zu führen, in das die Polizei jederzeit Einsicht nehmen kann.
+<sup>2</sup> Die gewerbsmässige Vermieterin oder der gewerbsmässige Vermieter von Motorfahrzeugen hat ausserdem ein Verzeichnis der Mieterinnen und Mieter zu führen, in das die Kantonspolizei jederzeit Einsicht nehmen kann. \*
 
 ###### § 14 Umzüge, Demonstrationen und Kundgebungen \*
 
-<sup>1</sup> Zur Durchführung von öffentlichen Umzügen sowie Versammlungen und zur Abhaltung von Demonstrationen und Kundgebungen auf öffentlichen Strassen und Plätzen bedarf es einer Bewilligung des Justiz- und Sicherheitsdepartements. Bewilligungen für Umzüge (Veranstaltungen) werden im Rahmen des Verfahrens auf Nutzung des öffentlichen Raumes, welches das Tiefbauamt koordiniert, erteilt. \*
+<sup>1</sup> Zur Durchführung von öffentlichen Umzügen sowie Versammlungen und zur Abhaltung von Demonstrationen und Kundgebungen auf öffentlichen Strassen und Plätzen bedarf es einer Bewilligung der Kantonspolizei. Bewilligungen für Umzüge (Veranstaltungen) werden im Rahmen des Verfahrens auf Nutzung des öffentlichen Raumes, welches das Tiefbauamt koordiniert, erteilt. \*
 
-<sup>2</sup> Gesuche für Demonstrationen und Kundgebungen sind in der Regel mindestens drei Wochen vor der Durchführung mit folgenden Angaben einzureichen: Datum, Zeit, Ort, zu benützende Strassen sowie die oder der Verantwortliche; bei Umzügen überdies Angaben über die Zusammensetzung des Zuges und der mitgeführten Fahrzeuge. \*
+<sup>2</sup> Gesuche für Demonstrationen und Kundgebungen sind in der Regel mindestens zwei Wochen vor der Durchführung mit folgenden Angaben einzureichen: Datum, Zeit, Ort, zu benützende Strassen sowie verantwortliche Person; bei Umzügen überdies Angaben über die Zusammensetzung des Zuges und der mitgeführten Fahrzeuge. \*
 
 <sup>3</sup> Die Bewilligung kann aus verkehrspolizeilichen Gründen oder aus Gründen der öffentlichen Ordnung und Sicherheit verweigert werden.
 
@@ -155,7 +157,7 @@ beschliesst:
 
 ###### § 15 Sportliche Veranstaltungen
 
-<sup>1</sup> Werden zur Durchführung von sportlichen Veranstaltungen öffentliche Strassen und Plätze beansprucht, so erfolgt das Bewilligungsverfahren der Abteilung Verkehr der Kantonspolizei (Art. 52 SVG, Art. 94 und 95 VRV) im Rahmen des Verfahrens auf Nutzung des öffentlichen Raumes. \*
+<sup>1</sup> Werden zur Durchführung von sportlichen Veranstaltungen öffentliche Strassen und Plätze beansprucht, so erfolgt das Bewilligungsverfahren der Kantonspolizei (Art. 52 SVG, Art. 94 und 95 VRV) im Rahmen des Verfahrens auf Nutzung des öffentlichen Raumes. \*
 
 <sup>2</sup> … \*
 
@@ -167,7 +169,7 @@ beschliesst:
 
 ###### § 17 Störung des Verkehrs durch Fussgängerinnen und Fussgänger
 
-<sup>1</sup> Verkehrshemmende Ansammlungen von Personen sind auf Allmend verboten. Die Polizeiorgane können Veranstaltungen und Ankündigungen, welche Ansammlungen hervorrufen, verbieten.
+<sup>1</sup> Verkehrshemmende Ansammlungen von Personen sind auf Allmend verboten. Die Kantonspolizei kann Veranstaltungen und Ankündigungen, welche Ansammlungen hervorrufen, verbieten. \*
 
 ###### § 18 \* …
 
@@ -210,7 +212,7 @@ Bewilligungen, Bestätigungen und Bescheinigungen im Zusammenhang mit der Zulass
 <sup>4</sup> *D. Lernfahrausweise*
 
 - 1. Alle Kategorien
-- 2. Verlängerungen
+- 2. \* …
 - 3. Duplikate, Ersatzausweise, Umschreibungen
 - 4. Nachträge und Ergänzungen
 
@@ -220,6 +222,7 @@ Bewilligungen, Bestätigungen und Bescheinigungen im Zusammenhang mit der Zulass
 - 2. Ausbildungsbewilligung für Lastwagenführer-Lehrlinge
 - 3. Fahrberechtigung für Weiterbildungskurse pro Kurstag
 - 4. \* Erteilung der Kollektivfahrzeugausweise (Händlerschilder)
+- 5. \* Fähigkeitsausweis / Ausweis 95
 
 <sup>6</sup> *F. Motorfahrräder* \*
 
@@ -327,7 +330,7 @@ Bewilligungen, Bestätigungen und Bescheinigungen im Zusammenhang mit der Zulass
 | b) Bezüglich Verzugszins und Mahngebühren gelten die Bestimmungen in § 14b der Verordnung zum Verwaltungsgebührengesetz. |  |
 | 2. a) Anordnung der polizeilichen Zustellung einer Verfügung oder des Kontrollschildereinzuges |  |
 | aa) ohne besonderen Aufwand | 200 |
-| ab) mit besonderem Aufwand gemäss den Tarifen in der PolV. |  |
+| ab) mit besonderem Aufwand gemäss den Tarifen in der PolV.[^10] \* |  |
 | b) Einleitung des Fahrzeugausweis- und Schilderentzugsverfahrens wegen Versicherungskündigung (Art. 68 Abs. 2 SVG) | 50 |
 | c) Einleitung der Ausschreibung im polizeilichen Fahndungsregister wegen Versicherungskündigung, Nichtvorführung, Nichtbezahlung der Motorfahrzeugsteuer | 50 |
 | d) Einleitung eines Betreibungsverfahrens | 50 |
@@ -355,30 +358,33 @@ Bewilligungen, Bestätigungen und Bescheinigungen im Zusammenhang mit der Zulass
 | b) bei mehr als 20 Seiten wird die Gebühr nach den Tarifen in der PolV erhoben. |  |
 | 8. Überführen, Abschleppen und Sicherstellen von Fahrzeugen: |  |
 | a) Überführen von Fahrzeugen: |  |
-| aa) Fahrräder | 35 |
-| ab) Motorfahrräder | 80 |
-| ac) Kleinmotorräder und Motorräder | 150 |
+| aa) Einspurige Fahrräder \* | 35 |
+| ab) Handwagen, Fahrradanhänger, Leicht-Motorfahrräder, Motorfahrräder und mehrspurige Fahrräder \* | 80 |
+| ac) Kleinmotorräder, Motorräder und Motorradanhänger \* | 150 |
 | ad) Motorwagen | 150 |
-| b) Abschleppen und Sicherstellen von Motorwagen und Anhängern: effektive Kosten der Abschleppfirma nach Aufwand gemäss Rechnungsstellung |  |
+| b) Abschleppen von Motorfahrzeugen, Fahrrädern, Anhängern und Handwagen: effektive Kosten der Abschleppfirma nach Aufwand gemäss Rechnungsstellung \* |  |
 | c) Ausrücken des Abschleppwagens effektive Kosten der Abschleppfirma nach Aufwand gemäss Rechnungsstellung |  |
-| d) Sicherstellen eines Fahrzeugs mit Sheriff-Klammer | 150 |
-| e) Polizeilicher Verwaltungsaufwand beim Überführen von Kleinmotorrädern, Motorrädern und Motorwagen sowie beim Abschleppen und Sicherstellen nach lit. b. \* | 190 |
+| d) Sicherstellen eines Fahrzeugs mit Sheriff-Klammer oder Schliesskette \* | 150 |
+| e) Polizeilicher Verwaltungsaufwand beim Überführen von Kleinmotorrädern, Motorrädern, Motorwagen und Anhängern sowie beim Abschleppen dieser Fahrzeuge nach lit. b. \* | \* |
+| ea) Grundgebühr \* | 190 |
+| eb) ausserordentlicher Aufwand; gemäss den Tarifen der PolV \* |  |
+| ebis) Polizeilicher Verwaltungsaufwand beim Überführen von Fahrrädern, Handwagen, Fahrradanhängern, Leicht-Motorfahrrädern und Motorfahrrädern sowie beim Abschleppen dieser Fahrzeuge nach lit. b \* | 25 |
 | f) Polizeilicher Verwaltungsaufwand im Rahmen einer Fahrzeugsicherstellung nach lit. d sowie in Fällen, in denen das Fahrzeug weggefahren wurde, bevor das Abschleppfahrzeug angefordert oder das angeforderte Abschleppfahrzeug eingesetzt wird. \* | 130 |
 | 9. Standgebühr für polizeilich weggeschaffte Fahrzeuge pro Tag: \* |  |
-| a) Fahrräder und Motorfahrräder | 3 |
-| b) Motorräder bis und mit 125 ccm | 6 |
-| c) Motorräder mit mehr als 125 ccm | 15 |
-| d) Motorwagen, Lieferwagen und Anhänger | 25 |
+| a) Fahrräder, Handwagen, Fahrradanhänger, Leicht-Motorfahrräder und Motorfahrräder \* | 5 \* |
+| b) ... \* | ... \* |
+| c) Kleinmotorräder, Motorräder und Motorradanhänger \* | 15 |
+| d) Leichte Motorwagen und Anhänger \* | 25 |
 | e) ... \* | ... |
 | f) übrige Motorwagen | nach Aufwand |
 | 10. Polizeiliche Prüfungs- und Verwertungsgebühren: |  |
-| a) Prüfung von Motorfahrrädern, pro Stunde \* | 130 |
-| b) Prüfung von Motorrädern, Motorwagen und Anhängern, pro Stunde | 150 |
+| a) Prüfung von Fahrzeugen; gemäss den Tarifen in der PolV \* | \* |
+| b) ... \* | ... \* |
 | c) Verwertungsgebühr (Verwaltungsaufwand) für: |  |
-| ca) Fahrräder | 25 |
-| cb) Motorfahrräder | 35 |
-| cc) Motorräder bis und mit 125 ccm | 50 |
-| cd) Motorräder mit mehr als 125 ccm | 100 |
+| ca) Einspurige Fahrräder \* | 25 |
+| cb) Handwagen, Fahrradanhänger, Leicht-Motorfahrräder, Motorfahrräder und mehrspurige Fahrräder \* | 50 \* |
+| cc) Kleinmotorräder, Motorräder und Motorradanhänger \* | 100 \* |
+| cd) ... \* | \* |
 | ce) Motorwagen und Anhänger | 200 |
 | zuzüglich die effektiven Kosten der Verschrottungsfirma gemäss Rechnungsstellung. |  |
 | 11. Kurzfristige Signalisation: |  |
@@ -417,19 +423,19 @@ Bewilligungen, Bestätigungen und Bescheinigungen im Zusammenhang mit der Zulass
 | a) massstäblicher Unfallplan | 100 |
 | b) Plan mit fotogrammetrischer Auswertung | nach Aufwand |
 | 4. Fotos: |  |
-| a)[^4] unbearbeitete Bilder | 20 |
-| b) bearbeitete Bilder | 40 |
-| c) Pauschale ab 5 Bilder (unbearbeitet) | 100 |
+| a)[^11] pro Bild \* | 20 |
+| b)... \* | \* |
+| c) Pauschale ab 5 Bilder \* | 100 |
 | 5. Kopien ab technischen Datenträgern | 20 |
 | 6. Expertisen über Verkehrsregelungsanlagen: |  |
 | a) einfache Fälle | 200 |
-| b) komplizierte Fälle | 300 |
+| b) komplizierte Fälle | nach Aufwand \* |
 | 7. Alkohol- und Drogentest \* |  |
 | a) Atemluft- und Drogenvortest \* | 60 |
 | b) Beweissichere Atemalkoholprobe \* | 340 |
 | 8. Weitergehende Ermittlungsmassnahmen (Expertisen, Auswertung von Datenträgern, Kollektiv und Radiomeldungen, Fahndungsmassnahmen, besondere Erhebungen usw.) nach Aufwand gemäss den Tarifen in der PolV. |  |
 | 9. Rapportkopien: |  |
-| a) Verkehrsunfall | 80 |
+| a) Verkehrsunfall | 100 \* |
 | b) von Versicherungsgesellschaften können gemäss dem Ansatz nach lit. a approximativ entsprechende Jahrespauschalen erhoben werden. |  |
 
 <sup>4</sup> D. Gebühren für Auswertungen der Verkehrsunfallstatistiken
@@ -478,7 +484,7 @@ Bewilligungen, Bestätigungen und Bescheinigungen im Zusammenhang mit der Zulass
 - a) die Verordnung über den Strassenverkehr vom 7. Dezember 1964 sowie
 - b) die Polizeilichen Vorschriften betreffend Hausierwagen vom 16. November 1967.
 
-Diese Verordnung ist zu publizieren; sie wird sofort wirksam.[^5]
+Diese Verordnung ist zu publizieren; sie wird sofort wirksam.[^12]
 
 KB 25.05.2011
 
@@ -526,11 +532,11 @@ KB 25.05.2011
 | 25.10.2016 | 30.10.2016 | § 23 Abs. 1, Tabelle, "a) des Administrativmassnahmenrechts" | umbenannt | KB 29.10.2016 |
 | 25.10.2016 | 30.10.2016 | § 23 Abs. 1, Tabelle, "c) von Verkehrszulassungs- und Entzugsverfahren gestützt auf das kantonale und eidgenössische Strassenverkehrsrecht" | eingefügt | KB 29.10.2016 |
 | 25.10.2016 | 30.10.2016 | § 23 Abs. 1, Tabelle, "d) bei Verfügungen auf Verlangen im Zusammenhang mit kantonalem und eidgenössischem Recht" | eingefügt | KB 29.10.2016 |
-| 25.10.2016 | 30.10.2016 | § 23 Abs. 1, Tabelle, "e) Polizeilicher Verwaltungsaufwand beim Überführen von Kleinmotorrädern, Motorrädern und Motorwagen sowie beim Abschleppen und Sicherstellen nach lit. b." | umbenannt | KB 29.10.2016 |
+| 25.10.2016 | 30.10.2016 | § 23 Abs. 1, Tabelle, "e) Polizeilicher Verwaltungsaufwand beim Überführen von Kleinmotorrädern, Motorrädern, Motorwagen und Anhängern sowie beim Abschleppen dieser Fahrzeuge nach lit. b." | umbenannt | KB 29.10.2016 |
 | 25.10.2016 | 30.10.2016 | § 23 Abs. 1, Tabelle, "f) Polizeilicher Verwaltungsaufwand im Rahmen einer Fahrzeugsicherstellung nach lit. d sowie in Fällen, in denen das Fahrzeug weggefahren wurde, bevor das Abschleppfahrzeug angefordert oder das angeforderte Abschleppfahrzeug eingesetzt wird." | eingefügt | KB 29.10.2016 |
 | 25.10.2016 | 30.10.2016 | § 23 Abs. 1, Tabelle, "9. Standgebühr für polizeilich weggeschaffte Fahrzeuge pro Tag:" | umbenannt | - |
 | 25.10.2016 | 30.10.2016 | § 23 Abs. 1, Tabelle, "e) ..." | aufgehoben | KB 29.10.2016 |
-| 25.10.2016 | 30.10.2016 | § 23 Abs. 1, Tabelle, "a) Prüfung von Motorfahrrädern, pro Stunde" | umbenannt | KB 29.10.2016 |
+| 25.10.2016 | 30.10.2016 | § 23 Abs. 1, Tabelle, "a) Prüfung von Fahrzeugen; gemäss den Tarifen in der PolV" | umbenannt | KB 29.10.2016 |
 | 25.10.2016 | 30.10.2016 | § 23 Abs. 3, Tabelle, "7. Alkohol- und Drogentest" | umbenannt | - |
 | 25.10.2016 | 30.10.2016 | § 23 Abs. 3, Tabelle, "a) Atemluft- und Drogenvortest" | eingefügt | KB 29.10.2016 |
 | 25.10.2016 | 30.10.2016 | § 23 Abs. 3, Tabelle, "b) Beweissichere Atemalkoholprobe" | eingefügt | KB 29.10.2016 |
@@ -551,6 +557,72 @@ KB 25.05.2011
 | 05.05.2020 | 01.07.2020 | Ingress | geändert | KB 09.05.2020 |
 | 05.05.2020 | 01.07.2020 | § 6 Abs. 1 | geändert | KB 09.05.2020 |
 | 05.05.2020 | 01.07.2020 | § 25 Abs. 1 | geändert | KB 09.05.2020 |
+| 01.04.2025 | 01.07.2025 | § 2 | Titel geändert | KB 05.04.2025 |
+| 01.04.2025 | 01.07.2025 | § 2 Abs. 1 | geändert | KB 05.04.2025 |
+| 01.04.2025 | 01.07.2025 | § 5 Abs. 2 | geändert | KB 05.04.2025 |
+| 01.04.2025 | 01.07.2025 | § 6 Abs. 1 | geändert | KB 05.04.2025 |
+| 01.04.2025 | 01.07.2025 | § 7 Abs. 2 | geändert | KB 05.04.2025 |
+| 01.04.2025 | 01.07.2025 | § 7 Abs. 3 | geändert | KB 05.04.2025 |
+| 01.04.2025 | 01.07.2025 | § 7 Abs. 4 | geändert | KB 05.04.2025 |
+| 01.04.2025 | 01.07.2025 | § 7 Abs. 5 | geändert | KB 05.04.2025 |
+| 01.04.2025 | 01.07.2025 | § 8 Abs. 1 | geändert | KB 05.04.2025 |
+| 01.04.2025 | 01.07.2025 | § 10 Abs. 1 | geändert | KB 05.04.2025 |
+| 01.04.2025 | 01.07.2025 | § 10 Abs. 2 | geändert | KB 05.04.2025 |
+| 01.04.2025 | 01.07.2025 | § 10 Abs. 3 | aufgehoben | KB 05.04.2025 |
+| 01.04.2025 | 01.07.2025 | § 12 | Titel geändert | KB 05.04.2025 |
+| 01.04.2025 | 01.07.2025 | § 12 Abs. 1 | geändert | KB 05.04.2025 |
+| 01.04.2025 | 01.07.2025 | § 12 Abs. 1<sup>bis</sup> | eingefügt | KB 05.04.2025 |
+| 01.04.2025 | 01.07.2025 | § 12 Abs. 2 | geändert | KB 05.04.2025 |
+| 01.04.2025 | 01.07.2025 | § 12 Abs. 2<sup>bis</sup> | geändert | KB 05.04.2025 |
+| 01.04.2025 | 01.07.2025 | § 12 Abs. 3 | geändert | KB 05.04.2025 |
+| 01.04.2025 | 01.07.2025 | § 12 Abs. 4 | geändert | KB 05.04.2025 |
+| 01.04.2025 | 01.07.2025 | § 12a | Titel geändert | KB 05.04.2025 |
+| 01.04.2025 | 01.07.2025 | § 12a Abs. 1 | geändert | KB 05.04.2025 |
+| 01.04.2025 | 01.07.2025 | § 12a Abs. 2 | geändert | KB 05.04.2025 |
+| 01.04.2025 | 01.07.2025 | § 12a Abs. 4 | geändert | KB 05.04.2025 |
+| 01.04.2025 | 01.07.2025 | § 12a Abs. 5 | geändert | KB 05.04.2025 |
+| 01.04.2025 | 01.07.2025 | § 13 Abs. 1 | geändert | KB 05.04.2025 |
+| 01.04.2025 | 01.07.2025 | § 13 Abs. 2 | geändert | KB 05.04.2025 |
+| 01.04.2025 | 01.07.2025 | § 14 Abs. 1 | geändert | KB 05.04.2025 |
+| 01.04.2025 | 01.07.2025 | § 14 Abs. 2 | geändert | KB 05.04.2025 |
+| 01.04.2025 | 01.07.2025 | § 15 Abs. 1 | geändert | KB 05.04.2025 |
+| 01.04.2025 | 01.07.2025 | § 17 Abs. 1 | geändert | KB 05.04.2025 |
+| 01.04.2025 | 01.07.2025 | § 21 Abs. 4, lit. 2. | aufgehoben | KB 05.04.2025 |
+| 01.04.2025 | 01.07.2025 | § 21 Abs. 5, lit. 5. | eingefügt | KB 05.04.2025 |
+| 01.04.2025 | 01.07.2025 | § 23 Abs. 1, Tabelle, "ab) mit besonderem Aufwand gemäss den Tarifen in der PolV." | umbenannt | KB 05.04.2025 |
+| 01.04.2025 | 01.07.2025 | § 23 Abs. 1, Tabelle, "aa) Einspurige Fahrräder" | umbenannt | KB 05.04.2025 |
+| 01.04.2025 | 01.07.2025 | § 23 Abs. 1, Tabelle, "ab) Handwagen, Fahrradanhänger, Leicht-Motorfahrräder, Motorfahrräder und mehrspurige Fahrräder" | umbenannt | KB 05.04.2025 |
+| 01.04.2025 | 01.07.2025 | § 23 Abs. 1, Tabelle, "ac) Kleinmotorräder, Motorräder und Motorradanhänger" | umbenannt | KB 05.04.2025 |
+| 01.04.2025 | 01.07.2025 | § 23 Abs. 1, Tabelle, "b) Abschleppen von Motorfahrzeugen, Fahrrädern, Anhängern und Handwagen: effektive Kosten der Abschleppfirma nach Aufwand gemäss Rechnungsstellung" | umbenannt | KB 05.04.2025 |
+| 01.04.2025 | 01.07.2025 | § 23 Abs. 1, Tabelle, "d) Sicherstellen eines Fahrzeugs mit Sheriff-Klammer oder Schliesskette" | umbenannt | KB 05.04.2025 |
+| 01.04.2025 | 01.07.2025 | § 23 Abs. 1, Tabelle, "e) Polizeilicher Verwaltungsaufwand beim Überführen von Kleinmotorrädern, Motorrädern, Motorwagen und Anhängern sowie beim Abschleppen dieser Fahrzeuge nach lit. b." | umbenannt | KB 05.04.2025 |
+| 01.04.2025 | 01.07.2025 | § 23 Abs. 1, Tabelle, "e) Polizeilicher Verwaltungsaufwand beim Überführen von Kleinmotorrädern, Motorrädern, Motorwagen und Anhängern sowie beim Abschleppen dieser Fahrzeuge nach lit. b." / "CHF" | geändert | KB 05.04.2025 |
+| 01.04.2025 | 01.07.2025 | § 23 Abs. 1, Tabelle, "ea) Grundgebühr" | eingefügt | KB 05.04.2025 |
+| 01.04.2025 | 01.07.2025 | § 23 Abs. 1, Tabelle, "eb) ausserordentlicher Aufwand; gemäss den Tarifen der PolV" | eingefügt | KB 05.04.2025 |
+| 01.04.2025 | 01.07.2025 | § 23 Abs. 1, Tabelle, "ebis) Polizeilicher Verwaltungsaufwand beim Überführen von Fahrrädern, Handwagen, Fahrradanhängern, Leicht-Motorfahrrädern und Motorfahrrädern sowie beim Abschleppen dieser Fahrzeuge nach lit. b" | eingefügt | KB 05.04.2025 |
+| 01.04.2025 | 01.07.2025 | § 23 Abs. 1, Tabelle, "a) Fahrräder, Handwagen, Fahrradanhänger, Leicht-Motorfahrräder und Motorfahrräder" | umbenannt | KB 05.04.2025 |
+| 01.04.2025 | 01.07.2025 | § 23 Abs. 1, Tabelle, "a) Fahrräder, Handwagen, Fahrradanhänger, Leicht-Motorfahrräder und Motorfahrräder" / "CHF" | geändert | KB 05.04.2025 |
+| 01.04.2025 | 01.07.2025 | § 23 Abs. 1, Tabelle, "b) ..." | umbenannt | KB 05.04.2025 |
+| 01.04.2025 | 01.07.2025 | § 23 Abs. 1, Tabelle, "b) ..." / "CHF" | geändert | KB 05.04.2025 |
+| 01.04.2025 | 01.07.2025 | § 23 Abs. 1, Tabelle, "c) Kleinmotorräder, Motorräder und Motorradanhänger" | umbenannt | KB 05.04.2025 |
+| 01.04.2025 | 01.07.2025 | § 23 Abs. 1, Tabelle, "d) Leichte Motorwagen und Anhänger" | umbenannt | KB 05.04.2025 |
+| 01.04.2025 | 01.07.2025 | § 23 Abs. 1, Tabelle, "a) Prüfung von Fahrzeugen; gemäss den Tarifen in der PolV" | umbenannt | KB 05.04.2025 |
+| 01.04.2025 | 01.07.2025 | § 23 Abs. 1, Tabelle, "a) Prüfung von Fahrzeugen; gemäss den Tarifen in der PolV" / "CHF" | geändert | KB 05.04.2025 |
+| 01.04.2025 | 01.07.2025 | § 23 Abs. 1, Tabelle, "b) ..." | umbenannt | KB 05.04.2025 |
+| 01.04.2025 | 01.07.2025 | § 23 Abs. 1, Tabelle, "b) ..." / "CHF" | geändert | KB 05.04.2025 |
+| 01.04.2025 | 01.07.2025 | § 23 Abs. 1, Tabelle, "ca) Einspurige Fahrräder" | umbenannt | KB 05.04.2025 |
+| 01.04.2025 | 01.07.2025 | § 23 Abs. 1, Tabelle, "cb) Handwagen, Fahrradanhänger, Leicht-Motorfahrräder, Motorfahrräder und mehrspurige Fahrräder" | umbenannt | KB 05.04.2025 |
+| 01.04.2025 | 01.07.2025 | § 23 Abs. 1, Tabelle, "cb) Handwagen, Fahrradanhänger, Leicht-Motorfahrräder, Motorfahrräder und mehrspurige Fahrräder" / "CHF" | geändert | KB 05.04.2025 |
+| 01.04.2025 | 01.07.2025 | § 23 Abs. 1, Tabelle, "cc) Kleinmotorräder, Motorräder und Motorradanhänger" | umbenannt | KB 05.04.2025 |
+| 01.04.2025 | 01.07.2025 | § 23 Abs. 1, Tabelle, "cc) Kleinmotorräder, Motorräder und Motorradanhänger" / "CHF" | geändert | KB 05.04.2025 |
+| 01.04.2025 | 01.07.2025 | § 23 Abs. 1, Tabelle, "cd) ..." | umbenannt | KB 05.04.2025 |
+| 01.04.2025 | 01.07.2025 | § 23 Abs. 1, Tabelle, "cd) ..." / "CHF" | geändert | KB 05.04.2025 |
+| 01.04.2025 | 01.07.2025 | § 23 Abs. 3, Tabelle, "a) pro Bild" | umbenannt | KB 05.04.2025 |
+| 01.04.2025 | 01.07.2025 | § 23 Abs. 3, Tabelle, "b)..." | umbenannt | KB 05.04.2025 |
+| 01.04.2025 | 01.07.2025 | § 23 Abs. 3, Tabelle, "b)..." / "CHF" | geändert | KB 05.04.2025 |
+| 01.04.2025 | 01.07.2025 | § 23 Abs. 3, Tabelle, "c) Pauschale ab 5 Bilder" | umbenannt | KB 05.04.2025 |
+| 01.04.2025 | 01.07.2025 | § 23 Abs. 3, Tabelle, "b) komplizierte Fälle" / "CHF" | geändert | KB 05.04.2025 |
+| 01.04.2025 | 01.07.2025 | § 23 Abs. 3, Tabelle, "a) Verkehrsunfall" / "CHF" | geändert | KB 05.04.2025 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -559,22 +631,52 @@ KB 25.05.2011
 | Erlass | 17.05.2011 | 26.05.2011 | Erstfassung | KB 25.05.2011 |
 | Ingress | 05.05.2020 | 01.07.2020 | geändert | KB 09.05.2020 |
 | § 1 Abs. 1 | 25.10.2016 | 30.10.2016 | geändert | KB 29.10.2016 |
+| § 2 | 01.04.2025 | 01.07.2025 | Titel geändert | KB 05.04.2025 |
+| § 2 Abs. 1 | 01.04.2025 | 01.07.2025 | geändert | KB 05.04.2025 |
+| § 5 Abs. 2 | 01.04.2025 | 01.07.2025 | geändert | KB 05.04.2025 |
 | § 6 Abs. 1 | 05.05.2020 | 01.07.2020 | geändert | KB 09.05.2020 |
+| § 6 Abs. 1 | 01.04.2025 | 01.07.2025 | geändert | KB 05.04.2025 |
+| § 7 Abs. 2 | 01.04.2025 | 01.07.2025 | geändert | KB 05.04.2025 |
+| § 7 Abs. 3 | 01.04.2025 | 01.07.2025 | geändert | KB 05.04.2025 |
+| § 7 Abs. 4 | 01.04.2025 | 01.07.2025 | geändert | KB 05.04.2025 |
+| § 7 Abs. 5 | 01.04.2025 | 01.07.2025 | geändert | KB 05.04.2025 |
 | § 7a | 25.10.2016 | 30.10.2016 | eingefügt | KB 29.10.2016 |
 | § 7b | 25.10.2016 | 30.10.2016 | eingefügt | KB 29.10.2016 |
+| § 8 Abs. 1 | 01.04.2025 | 01.07.2025 | geändert | KB 05.04.2025 |
+| § 10 Abs. 1 | 01.04.2025 | 01.07.2025 | geändert | KB 05.04.2025 |
+| § 10 Abs. 2 | 01.04.2025 | 01.07.2025 | geändert | KB 05.04.2025 |
+| § 10 Abs. 3 | 01.04.2025 | 01.07.2025 | aufgehoben | KB 05.04.2025 |
 | § 12 | 25.10.2016 | 30.10.2016 | Titel geändert | KB 29.10.2016 |
+| § 12 | 01.04.2025 | 01.07.2025 | Titel geändert | KB 05.04.2025 |
 | § 12 Abs. 1 | 25.10.2016 | 30.10.2016 | geändert | KB 29.10.2016 |
+| § 12 Abs. 1 | 01.04.2025 | 01.07.2025 | geändert | KB 05.04.2025 |
+| § 12 Abs. 1<sup>bis</sup> | 01.04.2025 | 01.07.2025 | eingefügt | KB 05.04.2025 |
 | § 12 Abs. 2 | 25.10.2016 | 30.10.2016 | geändert | KB 29.10.2016 |
+| § 12 Abs. 2 | 01.04.2025 | 01.07.2025 | geändert | KB 05.04.2025 |
 | § 12 Abs. 2<sup>bis</sup> | 25.10.2016 | 30.10.2016 | eingefügt | KB 29.10.2016 |
+| § 12 Abs. 2<sup>bis</sup> | 01.04.2025 | 01.07.2025 | geändert | KB 05.04.2025 |
 | § 12 Abs. 3 | 25.10.2016 | 30.10.2016 | geändert | KB 29.10.2016 |
+| § 12 Abs. 3 | 01.04.2025 | 01.07.2025 | geändert | KB 05.04.2025 |
 | § 12 Abs. 4 | 25.10.2016 | 30.10.2016 | eingefügt | KB 29.10.2016 |
+| § 12 Abs. 4 | 01.04.2025 | 01.07.2025 | geändert | KB 05.04.2025 |
 | § 12a | 25.10.2016 | 30.10.2016 | eingefügt | KB 29.10.2016 |
+| § 12a | 01.04.2025 | 01.07.2025 | Titel geändert | KB 05.04.2025 |
+| § 12a Abs. 1 | 01.04.2025 | 01.07.2025 | geändert | KB 05.04.2025 |
+| § 12a Abs. 2 | 01.04.2025 | 01.07.2025 | geändert | KB 05.04.2025 |
+| § 12a Abs. 4 | 01.04.2025 | 01.07.2025 | geändert | KB 05.04.2025 |
+| § 12a Abs. 5 | 01.04.2025 | 01.07.2025 | geändert | KB 05.04.2025 |
+| § 13 Abs. 1 | 01.04.2025 | 01.07.2025 | geändert | KB 05.04.2025 |
+| § 13 Abs. 2 | 01.04.2025 | 01.07.2025 | geändert | KB 05.04.2025 |
 | § 14 | 14.02.2017 | 26.02.2017 | Titel geändert | KB 25.02.2017 |
 | § 14 Abs. 1 | 14.02.2017 | 26.02.2017 | geändert | KB 25.02.2017 |
+| § 14 Abs. 1 | 01.04.2025 | 01.07.2025 | geändert | KB 05.04.2025 |
 | § 14 Abs. 2 | 14.02.2017 | 26.02.2017 | geändert | KB 25.02.2017 |
+| § 14 Abs. 2 | 01.04.2025 | 01.07.2025 | geändert | KB 05.04.2025 |
 | § 15 Abs. 1 | 14.02.2017 | 26.02.2017 | geändert | KB 25.02.2017 |
+| § 15 Abs. 1 | 01.04.2025 | 01.07.2025 | geändert | KB 05.04.2025 |
 | § 15 Abs. 2 | 14.02.2017 | 26.02.2017 | aufgehoben | KB 25.02.2017 |
 | § 16 | 14.02.2017 | 26.02.2017 | aufgehoben | KB 25.02.2017 |
+| § 17 Abs. 1 | 01.04.2025 | 01.07.2025 | geändert | KB 05.04.2025 |
 | § 18 | 14.02.2017 | 26.02.2017 | aufgehoben | KB 25.02.2017 |
 | Titel III. | 25.10.2016 | 30.10.2016 | aufgehoben | KB 29.10.2016 |
 | § 19 | 25.10.2016 | 30.10.2016 | aufgehoben | KB 29.10.2016 |
@@ -583,7 +685,9 @@ KB 25.05.2011
 | § 21 Abs. 2, lit. 2. a) | 28.11.2017 | 01.01.2018 | geändert | KB 13.12.2017 |
 | § 21 Abs. 2, lit. 3. | 28.11.2017 | 01.01.2018 | geändert | KB 13.12.2017 |
 | § 21 Abs. 2, lit. 11. | 25.10.2016 | 30.10.2016 | eingefügt | KB 29.10.2016 |
+| § 21 Abs. 4, lit. 2. | 01.04.2025 | 01.07.2025 | aufgehoben | KB 05.04.2025 |
 | § 21 Abs. 5, lit. 4. | 25.04.2017 | 01.05.2017 | geändert | KB 29.04.2017 |
+| § 21 Abs. 5, lit. 5. | 01.04.2025 | 01.07.2025 | eingefügt | KB 05.04.2025 |
 | § 21 Abs. 6 | 25.10.2016 | 30.10.2016 | geändert | KB 29.10.2016 |
 | § 21 Abs. 6, lit. 1., a) | 25.10.2016 | 30.10.2016 | aufgehoben | KB 29.10.2016 |
 | § 22 Abs. 1, Tabelle, "1. a) Grundgebühr für Ausnahmefahrzeuge und Ausnahmetransporte (Art. 78 und 79 VRV)" / "Einzelbewilligung CHF" | 25.10.2016 | 30.10.2016 | geändert | KB 29.10.2016 |
@@ -602,19 +706,53 @@ KB 25.05.2011
 | § 22 Abs. 1, Tabelle, "11. Ausnahmebewilligungen gemäss SDR:" | 25.10.2016 | 30.10.2016 | umbenannt | KB 29.10.2016 |
 | § 22 Abs. 1, Tabelle, "11. Ausnahmebewilligungen gemäss SDR:" | 25.10.2016 | 30.10.2016 | umbenannt | KB 29.10.2016 |
 | § 22 Abs. 1, Tabelle, "d) ..." | 25.10.2016 | 30.10.2016 | umbenannt | KB 29.10.2016 |
+| § 23 Abs. 1, Tabelle, "ab) mit besonderem Aufwand gemäss den Tarifen in der PolV." | 01.04.2025 | 01.07.2025 | umbenannt | KB 05.04.2025 |
 | § 23 Abs. 1, Tabelle, "a) um Erteilung der Kollektivfahrzeugausweise (Händlerschilder)" | 25.04.2017 | 01.05.2017 | umbenannt | KB 29.04.2017 |
 | § 23 Abs. 1, Tabelle, "a) des Administrativmassnahmenrechts" | 25.10.2016 | 30.10.2016 | umbenannt | KB 29.10.2016 |
 | § 23 Abs. 1, Tabelle, "b) ..." | 25.04.2017 | 01.05.2017 | aufgehoben | KB 29.04.2017 |
 | § 23 Abs. 1, Tabelle, "c) von Verkehrszulassungs- und Entzugsverfahren gestützt auf das kantonale und eidgenössische Strassenverkehrsrecht" | 25.10.2016 | 30.10.2016 | eingefügt | KB 29.10.2016 |
 | § 23 Abs. 1, Tabelle, "d) bei Verfügungen auf Verlangen im Zusammenhang mit kantonalem und eidgenössischem Recht" | 25.10.2016 | 30.10.2016 | eingefügt | KB 29.10.2016 |
-| § 23 Abs. 1, Tabelle, "e) Polizeilicher Verwaltungsaufwand beim Überführen von Kleinmotorrädern, Motorrädern und Motorwagen sowie beim Abschleppen und Sicherstellen nach lit. b." | 25.10.2016 | 30.10.2016 | umbenannt | KB 29.10.2016 |
+| § 23 Abs. 1, Tabelle, "aa) Einspurige Fahrräder" | 01.04.2025 | 01.07.2025 | umbenannt | KB 05.04.2025 |
+| § 23 Abs. 1, Tabelle, "ab) Handwagen, Fahrradanhänger, Leicht-Motorfahrräder, Motorfahrräder und mehrspurige Fahrräder" | 01.04.2025 | 01.07.2025 | umbenannt | KB 05.04.2025 |
+| § 23 Abs. 1, Tabelle, "ac) Kleinmotorräder, Motorräder und Motorradanhänger" | 01.04.2025 | 01.07.2025 | umbenannt | KB 05.04.2025 |
+| § 23 Abs. 1, Tabelle, "b) Abschleppen von Motorfahrzeugen, Fahrrädern, Anhängern und Handwagen: effektive Kosten der Abschleppfirma nach Aufwand gemäss Rechnungsstellung" | 01.04.2025 | 01.07.2025 | umbenannt | KB 05.04.2025 |
+| § 23 Abs. 1, Tabelle, "d) Sicherstellen eines Fahrzeugs mit Sheriff-Klammer oder Schliesskette" | 01.04.2025 | 01.07.2025 | umbenannt | KB 05.04.2025 |
+| § 23 Abs. 1, Tabelle, "e) Polizeilicher Verwaltungsaufwand beim Überführen von Kleinmotorrädern, Motorrädern, Motorwagen und Anhängern sowie beim Abschleppen dieser Fahrzeuge nach lit. b." | 25.10.2016 | 30.10.2016 | umbenannt | KB 29.10.2016 |
+| § 23 Abs. 1, Tabelle, "e) Polizeilicher Verwaltungsaufwand beim Überführen von Kleinmotorrädern, Motorrädern, Motorwagen und Anhängern sowie beim Abschleppen dieser Fahrzeuge nach lit. b." | 01.04.2025 | 01.07.2025 | umbenannt | KB 05.04.2025 |
+| § 23 Abs. 1, Tabelle, "e) Polizeilicher Verwaltungsaufwand beim Überführen von Kleinmotorrädern, Motorrädern, Motorwagen und Anhängern sowie beim Abschleppen dieser Fahrzeuge nach lit. b." / "CHF" | 01.04.2025 | 01.07.2025 | geändert | KB 05.04.2025 |
+| § 23 Abs. 1, Tabelle, "ea) Grundgebühr" | 01.04.2025 | 01.07.2025 | eingefügt | KB 05.04.2025 |
+| § 23 Abs. 1, Tabelle, "eb) ausserordentlicher Aufwand; gemäss den Tarifen der PolV" | 01.04.2025 | 01.07.2025 | eingefügt | KB 05.04.2025 |
+| § 23 Abs. 1, Tabelle, "ebis) Polizeilicher Verwaltungsaufwand beim Überführen von Fahrrädern, Handwagen, Fahrradanhängern, Leicht-Motorfahrrädern und Motorfahrrädern sowie beim Abschleppen dieser Fahrzeuge nach lit. b" | 01.04.2025 | 01.07.2025 | eingefügt | KB 05.04.2025 |
 | § 23 Abs. 1, Tabelle, "f) Polizeilicher Verwaltungsaufwand im Rahmen einer Fahrzeugsicherstellung nach lit. d sowie in Fällen, in denen das Fahrzeug weggefahren wurde, bevor das Abschleppfahrzeug angefordert oder das angeforderte Abschleppfahrzeug eingesetzt wird." | 25.10.2016 | 30.10.2016 | eingefügt | KB 29.10.2016 |
 | § 23 Abs. 1, Tabelle, "9. Standgebühr für polizeilich weggeschaffte Fahrzeuge pro Tag:" | 25.10.2016 | 30.10.2016 | umbenannt | - |
+| § 23 Abs. 1, Tabelle, "a) Fahrräder, Handwagen, Fahrradanhänger, Leicht-Motorfahrräder und Motorfahrräder" | 01.04.2025 | 01.07.2025 | umbenannt | KB 05.04.2025 |
+| § 23 Abs. 1, Tabelle, "a) Fahrräder, Handwagen, Fahrradanhänger, Leicht-Motorfahrräder und Motorfahrräder" / "CHF" | 01.04.2025 | 01.07.2025 | geändert | KB 05.04.2025 |
+| § 23 Abs. 1, Tabelle, "b) ..." | 01.04.2025 | 01.07.2025 | umbenannt | KB 05.04.2025 |
+| § 23 Abs. 1, Tabelle, "b) ..." / "CHF" | 01.04.2025 | 01.07.2025 | geändert | KB 05.04.2025 |
+| § 23 Abs. 1, Tabelle, "c) Kleinmotorräder, Motorräder und Motorradanhänger" | 01.04.2025 | 01.07.2025 | umbenannt | KB 05.04.2025 |
+| § 23 Abs. 1, Tabelle, "d) Leichte Motorwagen und Anhänger" | 01.04.2025 | 01.07.2025 | umbenannt | KB 05.04.2025 |
 | § 23 Abs. 1, Tabelle, "e) ..." | 25.10.2016 | 30.10.2016 | aufgehoben | KB 29.10.2016 |
-| § 23 Abs. 1, Tabelle, "a) Prüfung von Motorfahrrädern, pro Stunde" | 25.10.2016 | 30.10.2016 | umbenannt | KB 29.10.2016 |
+| § 23 Abs. 1, Tabelle, "a) Prüfung von Fahrzeugen; gemäss den Tarifen in der PolV" | 25.10.2016 | 30.10.2016 | umbenannt | KB 29.10.2016 |
+| § 23 Abs. 1, Tabelle, "a) Prüfung von Fahrzeugen; gemäss den Tarifen in der PolV" | 01.04.2025 | 01.07.2025 | umbenannt | KB 05.04.2025 |
+| § 23 Abs. 1, Tabelle, "a) Prüfung von Fahrzeugen; gemäss den Tarifen in der PolV" / "CHF" | 01.04.2025 | 01.07.2025 | geändert | KB 05.04.2025 |
+| § 23 Abs. 1, Tabelle, "b) ..." | 01.04.2025 | 01.07.2025 | umbenannt | KB 05.04.2025 |
+| § 23 Abs. 1, Tabelle, "b) ..." / "CHF" | 01.04.2025 | 01.07.2025 | geändert | KB 05.04.2025 |
+| § 23 Abs. 1, Tabelle, "ca) Einspurige Fahrräder" | 01.04.2025 | 01.07.2025 | umbenannt | KB 05.04.2025 |
+| § 23 Abs. 1, Tabelle, "cb) Handwagen, Fahrradanhänger, Leicht-Motorfahrräder, Motorfahrräder und mehrspurige Fahrräder" | 01.04.2025 | 01.07.2025 | umbenannt | KB 05.04.2025 |
+| § 23 Abs. 1, Tabelle, "cb) Handwagen, Fahrradanhänger, Leicht-Motorfahrräder, Motorfahrräder und mehrspurige Fahrräder" / "CHF" | 01.04.2025 | 01.07.2025 | geändert | KB 05.04.2025 |
+| § 23 Abs. 1, Tabelle, "cc) Kleinmotorräder, Motorräder und Motorradanhänger" | 01.04.2025 | 01.07.2025 | umbenannt | KB 05.04.2025 |
+| § 23 Abs. 1, Tabelle, "cc) Kleinmotorräder, Motorräder und Motorradanhänger" / "CHF" | 01.04.2025 | 01.07.2025 | geändert | KB 05.04.2025 |
+| § 23 Abs. 1, Tabelle, "cd) ..." | 01.04.2025 | 01.07.2025 | umbenannt | KB 05.04.2025 |
+| § 23 Abs. 1, Tabelle, "cd) ..." / "CHF" | 01.04.2025 | 01.07.2025 | geändert | KB 05.04.2025 |
+| § 23 Abs. 3, Tabelle, "a) pro Bild" | 01.04.2025 | 01.07.2025 | umbenannt | KB 05.04.2025 |
+| § 23 Abs. 3, Tabelle, "b)..." | 01.04.2025 | 01.07.2025 | umbenannt | KB 05.04.2025 |
+| § 23 Abs. 3, Tabelle, "b)..." / "CHF" | 01.04.2025 | 01.07.2025 | geändert | KB 05.04.2025 |
+| § 23 Abs. 3, Tabelle, "c) Pauschale ab 5 Bilder" | 01.04.2025 | 01.07.2025 | umbenannt | KB 05.04.2025 |
+| § 23 Abs. 3, Tabelle, "b) komplizierte Fälle" / "CHF" | 01.04.2025 | 01.07.2025 | geändert | KB 05.04.2025 |
 | § 23 Abs. 3, Tabelle, "7. Alkohol- und Drogentest" | 25.10.2016 | 30.10.2016 | umbenannt | - |
 | § 23 Abs. 3, Tabelle, "a) Atemluft- und Drogenvortest" | 25.10.2016 | 30.10.2016 | eingefügt | KB 29.10.2016 |
 | § 23 Abs. 3, Tabelle, "b) Beweissichere Atemalkoholprobe" | 25.10.2016 | 30.10.2016 | eingefügt | KB 29.10.2016 |
+| § 23 Abs. 3, Tabelle, "a) Verkehrsunfall" / "CHF" | 01.04.2025 | 01.07.2025 | geändert | KB 05.04.2025 |
 | § 23 Abs. 5 | 25.10.2016 | 30.10.2016 | eingefügt | KB 29.10.2016 |
 | § 24 Abs. 1, lit. 1. | 12.06.2012 | 01.08.2012 | geändert | - |
 | § 24 Abs. 1, lit. 2. | 12.06.2012 | 01.08.2012 | aufgehoben | - |
@@ -625,5 +763,12 @@ KB 25.05.2011
 [^1]: SR 741.01
 [^2]: SG 253.100
 [^3]: SG 153.800
-[^4]: § 23 Bst. C Ziff. 4 lit. a: Redaktionell berichtigt.
-[^5]: Wirksam seit 26. 5. 2011.
+[^4]: SR 741.21
+[^5]: SG 724.100
+[^6]: SG 153.100
+[^7]: SR 741.11
+[^8]: SG 510.100
+[^9]: SR 312.0
+[^10]: SG 510.110 Verordnung betreffend die Kantonspolizei des Kantons Basel-Stadt (Polizeiverordnung, PolV)
+[^11]: § 23 Bst. C Ziff. 4 lit. a: Redaktionell berichtigt.
+[^12]: Wirksam seit 26. 5. 2011.
