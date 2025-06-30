@@ -5,22 +5,22 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/822"
 title: "Verordnung vom 16. November 2016 über die Anerkennung von EU-Genehmigungen und über technische Anforderungen an Motorräder, Leicht-, Klein- und dreirädrige Motorfahrzeuge sowie Motorfahrräder (TAFV 3)"
 short: "TAFV 3"
 lang: "de"
-version: "2017-01-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/822/20170115/de/xml/fedlex-data-admin-ch-eli-cc-2016-822-20170115-de-xml-5.xml"
+version: "2025-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/822/20250701/de/xml/fedlex-data-admin-ch-eli-cc-2016-822-20250701-de-xml.xml"
 format: "akn"
 ---
 
 741.414
 
-Verordnung<br>über die Anerkennung von EU-Genehmigungen und über technische Anforderungen an Motorräder, Leicht-, Klein- und dreirädrige Motorfahrzeuge sowie Motorfahrräder
+Verordnung<br>über die Anerkennung von EU-Genehmigungen und <br>über technische Anforderungen an Motorräder, Leicht-, Klein- und dreirädrige Motorfahrzeuge sowie Motorfahrräder
 
 (TAFV 3)
 
-vom 16. November 2016 (Stand am 15. Januar 2017)
+vom 16. November 2016 (Stand am 1. Juli 2025)
 
 Der Schweizerische Bundesrat,
 
-gestützt auf die Artikel 8 Absatz 1, 9 Absätze 1<sup>bis</sup> und 3 sowie 106 Absätze 1, 6 und 10 des Strassenverkehrsgesetzes vom 19. Dezember 1958[^1] (SVG),
+gestützt auf die Artikel 8 Absatz 1, 9 Absätze 1<sup>bis</sup> und 3 sowie 106 Absätze 1, <br>6 und 10 des Strassenverkehrsgesetzes vom 19. Dezember 1958[^1] (SVG),
 
 verordnet:
 
@@ -99,8 +99,8 @@ Anhang 1
 
 | EU | Schweiz |
 |---|---|
-| zweirädriges Kraftrad (L3e) | Motorrad (Art. 14 Bst. a VTS[^10]) |
-| zweirädriges Kraftrad mit Beiwagen (L4e) | Motorrad mit Seitenwagen (Art. 14 Bst. a VTS) |
+| zweirädriges Kraftrad (L3e) | Motorrad nach Artikel 14 Buchstabe a VTS[^10] ohne Seitenwagen |
+| zweirädriges Kraftrad mit Beiwagen (L4e) | Motorrad nach Artikel 14 Buchstabe a VTS mit Seitenwagen |
 | leichtes zweirädriges Kraftfahrzeug (L1e) | Kleinmotorrad (Art. 14 Bst. b VTS) |
 | zweirädriges Kleinkraftrad (L1e-B) | Kleinmotorrad |
 | dreirädriges Kleinkraftrad (L2e) | Kleinmotorrad |
@@ -115,8 +115,7 @@ Anhang 1
 | Gelände-Quad (L7e-B1) | Kleinmotorfahrzeug |
 | Side-by-Side-Buggy (L7e-B2) | Kleinmotorfahrzeug |
 | schweres Vierradmobil (L7e-C) | Kleinmotorfahrzeug |
-| Fahrrad mit Antriebssystem (L1e-A), Gesamtgewicht von höchstens 200 kg | Leicht-Motorfahrrad (Art. 18 Bst. b VTS) oder Motorfahrrad (Art. 18 Bst. a VTS) oder Elektro-Rikscha (Art. 14 Bst. b Ziff. 3 VTS) |
-| Fahrrad mit Antriebssystem (L1e-A), Gesamtgewicht über 200 kg | Elektro-Rikscha (Art. 14 Bst. b Ziff. 3 VTS) |
+| Fahrrad mit Antriebssystem (L1e-A), | Leicht-Motorfahrrad (Art. 18 Bst. b VTS) oder schnelles Motorfahrrad (Art. 18 Bst. a VTS) oder schweres Motorfahrrad (Art. 18 Bst. e VTS) |
 
 Anhang 2
 
