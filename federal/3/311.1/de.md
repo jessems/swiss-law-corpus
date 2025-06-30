@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/551"
 title: "Bundesgesetz vom 20. Juni 2003 über das Jugendstrafrecht (Jugendstrafgesetz, JStG)"
 short: "JStG"
 lang: "de"
-version: "2024-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/551/20240701/de/xml/fedlex-data-admin-ch-eli-cc-2006-551-20240701-de-xml-3.xml"
+version: "2025-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/551/20250701/de/xml/fedlex-data-admin-ch-eli-cc-2006-551-20250701-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz <br>über das Jugendstrafrecht
 
 (Jugendstrafgesetz, JStG)
 
-vom 20. Juni 2003 (Stand am 1. Juli 2024)
+vom 20. Juni 2003 (Stand am 1. Juli 2025)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -68,11 +68,11 @@ Ergänzend zu diesem Gesetz sind die folgenden Bestimmungen des StGB sinngemäss
 
 <sup>1</sup> Dieses Gesetz gilt für Personen, die zwischen dem vollendeten 10. und dem vollendeten 18. Altersjahr eine mit Strafe bedrohte Tat begangen haben.
 
-<sup>2</sup> Sind gleichzeitig eine vor und eine nach Vollendung des 18. Altersjahres begangene Tat zu beurteilen, so ist hinsichtlich der Strafen nur das StGB[^10] anwendbar. Dies gilt auch für die Zusatzstrafe (Art. 49 Abs. 2 StGB), die für eine Tat auszusprechen ist, welche vor Vollendung des 18. Altersjahres begangen wurde. Bedarf der Täter einer Massnahme, so ist diejenige Massnahme nach dem StGB oder nach diesem Gesetz anzuordnen, die nach den Umständen erforderlich ist. Wurde ein Verfahren gegen Jugendliche eingeleitet, bevor die nach Vollendung des 18. Altersjahres begangene Tat bekannt wurde, so bleibt dieses Verfahren anwendbar. Andernfalls ist das Verfahren gegen Erwachsene anwendbar.
+<sup>2</sup> Sind gleichzeitig eine vor und eine nach Vollendung des 18. Altersjahres begangene Tat zu beurteilen und wurde die vor Vollendung des 18. Altersjahres begangene Tat erst bekannt, nachdem das Verfahren wegen einer nach Vollendung des 18. Altersjahres begangenen Tat eingeleitet wurde, so ist hinsichtlich der Strafen und Massnahmen nur das StGB[^10] anwendbar; das Verfahren richtet sich nach der Strafprozessordnung[^11].[^12]
 
 ###### Art. 4 Taten vor dem 10. Altersjahr
 
-Stellt die zuständige Behörde im Laufe eines Verfahrens fest, dass eine Tat von einem Kind unter zehn Jahren begangen worden ist, so benachrichtigt sie die gesetzlichen Vertreter des Kindes. Liegen Anzeichen dafür vor, dass das Kind besondere Hilfe benötigt, so ist auch die Vormundschaftsbehörde[^11] oder die durch das kantonale Recht bezeichnete Fachstelle für Jugendhilfe zu benachrichtigen.
+Stellt die zuständige Behörde im Laufe eines Verfahrens fest, dass eine Tat von einem Kind unter zehn Jahren begangen worden ist, so benachrichtigt sie die gesetzlichen Vertreter des Kindes. Liegen Anzeichen dafür vor, dass das Kind besondere Hilfe benötigt, so ist auch die Kindesschutzbehörde oder die durch das kantonale Recht bezeichnete Fachstelle für Jugendhilfe zu benachrichtigen.[^13]
 
 # 2. Kapitel: Untersuchung
 
@@ -80,7 +80,7 @@ Stellt die zuständige Behörde im Laufe eines Verfahrens fest, dass eine Tat vo
 
 Während der Untersuchung kann die zuständige Behörde vorsorglich die Schutzmassnahmen nach den Artikeln 12–15 anordnen.
 
-###### Art. 6–8[^12]
+###### Art. 6–8[^14]
 
 ###### Art. 9 Abklärung der persönlichen Verhältnisse, Beobachtung und <br>Begutachtung
 
@@ -90,13 +90,15 @@ Während der Untersuchung kann die zuständige Behörde vorsorglich die Schutzma
 
 <sup>3</sup> Besteht ernsthafter Anlass, an der physischen oder psychischen Gesundheit des Jugendlichen zu zweifeln, oder erscheint die Unterbringung zur Behandlung einer psychischen Störung in einer offenen Einrichtung oder die Unterbringung in einer geschlossenen Einrichtung angezeigt, so ordnet die zuständige Behörde eine medizinische oder psychologische Begutachtung an.
 
+<sup>4</sup> Sind die Voraussetzungen nach Artikel 25*a* Absatz 1 Buchstaben a–c erfüllt, so ordnet die zuständige Behörde eine sachverständige Begutachtung der Gefahr an, die vom Jugendlichen für Dritte ausgeht.[^15]
+
 # 3. Kapitel: Schutzmassnahmen und Strafen
 
 ## 1. Abschnitt: Allgemeine Voraussetzungen
 
 ###### Art. 10 Anordnung der Schutzmassnahmen
 
-<sup>1</sup> Hat der Jugendliche eine mit Strafe bedrohte Tat begangen und ergibt die Abklärung, dass er einer besonderen erzieherischen Betreuung oder therapeutischen Behandlung bedarf, so ordnet die urteilende Behörde die nach den Umständen erforderlichen Schutzmassnahmen an, unabhängig davon, ob er schuldhaft gehandelt hat.
+<sup>1</sup> Hat der Jugendliche eine mit Strafe bedrohte Tat begangen und ergibt die Abklärung, dass er einer besonderen erzieherischen Betreuung oder therapeutischen Behandlung bedarf, so ordnet die urteilende Behörde die nach den Umständen erforderlichen Schutzmassnahmen an, unabhängig davon, ob er schuldhaft gehandelt hat. Sind mehrere Schutzmassnahmen erforderlich, so kann die urteilende Behörde diese zusammen anordnen.[^16]
 
 <sup>2</sup> Hat der Jugendliche keinen gewöhnlichen Aufenthalt in der Schweiz, so kann die urteilende Behörde von der Anordnung einer Schutzmassnahme absehen.
 
@@ -112,25 +114,25 @@ Während der Untersuchung kann die zuständige Behörde vorsorglich die Schutzma
 
 <sup>1</sup> Besteht Aussicht darauf, dass die Inhaber der elterlichen Sorge oder die Pflegeeltern die erforderlichen Vorkehrungen treffen, um eine geeignete erzieherische Betreuung oder therapeutische Behandlung des Jugendlichen sicherzustellen, so bestimmt die urteilende Behörde eine geeignete Person oder Stelle, der Einblick und Auskunft zu geben ist. Die urteilende Behörde kann den Eltern Weisungen erteilen.
 
-<sup>2</sup> Ist der Jugendliche bevormundet, so darf keine Aufsicht angeordnet werden.
+<sup>2</sup> Steht der Jugendliche unter Vormundschaft oder der junge Erwachsene unter Beistandschaft, so darf keine Aufsicht angeordnet werden.[^17]
 
-<sup>3</sup> Die Aufsicht kann nach Erreichen des Mündigkeitsalters[^13] nur mit Einverständnis des Betroffenen angeordnet werden.
+<sup>3</sup> Die Aufsicht kann nach Erreichen der Volljährigkeit nur mit Einverständnis des jungen Erwachsenen angeordnet werden.[^18]
 
 ###### Art. 13 Persönliche Betreuung
 
 <sup>1</sup> Genügt eine Aufsicht nach Artikel 12 nicht, so bestimmt die urteilende Behörde eine geeignete Person, welche die Eltern in ihrer Erziehungsaufgabe unterstützt und den Jugendlichen persönlich betreut.
 
-<sup>2</sup> Die urteilende Behörde kann der mit der Betreuung betrauten Person bestimmte Befugnisse bezüglich der Erziehung, Behandlung und Ausbildung des Jugendlichen übertragen und die elterliche Sorge entsprechend beschränken. Sie kann sie in Abweichung von Artikel 323 Absatz 1 des Zivilgesetzbuches (ZGB)[^14] auch mit der Verwaltung des Erwerbseinkommens des Jugendlichen beauftragen.
+<sup>2</sup> Die urteilende Behörde kann der mit der Betreuung betrauten Person bestimmte Befugnisse bezüglich der Erziehung, Behandlung und Ausbildung des Jugendlichen übertragen und die elterliche Sorge entsprechend beschränken. Sie kann sie in Abweichung von Artikel 323 Absatz 1 des Zivilgesetzbuches (ZGB)[^19] auch mit der Verwaltung des Erwerbseinkommens des Jugendlichen beauftragen.
 
-<sup>3</sup> Ist der Jugendliche bevormundet, so darf keine persönliche Betreuung angeordnet werden.
+<sup>3</sup> Steht der Jugendliche unter Vormundschaft oder der junge Erwachsene unter Beistandschaft, so darf keine persönliche Betreuung angeordnet werden.[^20]
 
-<sup>4</sup> Die persönliche Betreuung kann nach Erreichen des Mündigkeitsalters[^15] nur mit Einverständnis des Betroffenen angeordnet werden.
+<sup>4</sup> Die persönliche Betreuung kann nach Erreichen der Volljährigkeit nur mit Einverständnis des jungen Erwachsenen angeordnet werden.[^21]
 
 ###### Art. 14 Ambulante Behandlung
 
 <sup>1</sup> Leidet der Jugendliche unter psychischen Störungen, ist er in seiner Persönlichkeitsentwicklung beeinträchtigt oder ist er von Suchtstoffen oder in anderer Weise abhängig, so kann die urteilende Behörde anordnen, dass er ambulant behandelt wird.
 
-<sup>2</sup> Die ambulante Behandlung kann mit der Aufsicht (Art. 12) oder der persönlichen Betreuung (Art. 13) oder der Unterbringung in einer Erziehungseinrichtung (Art. 15 Abs. 1) verbunden werden.
+<sup>2</sup> …[^22]
 
 ###### Art. 15 Unterbringung <br>a. Inhalt und Voraussetzungen
 
@@ -145,19 +147,21 @@ Die urteilende Behörde darf die Unterbringung in einer geschlossenen Einrichtun
 
 <sup>3</sup> Vor der Unterbringung zur Behandlung einer psychischen Störung in einer offenen Einrichtung oder vor der Unterbringung in einer geschlossenen Einrichtung ordnet die urteilende Behörde eine medizinische oder psychologische Begutachtung an, falls diese nicht bereits auf Grund von Artikel 9 Absatz 3 erstellt wurde.
 
-<sup>4</sup> Ist der Jugendliche bevormundet, so teilt die urteilende Behörde der Vormundschaftsbehörde[^16] die Anordnung der Unterbringung mit.
+<sup>4</sup> Steht der Jugendliche unter Vormundschaft oder der junge Erwachsene unter Beistandschaft, so teilt die urteilende Behörde der Kindes- oder Erwachsenenschutzbehörde die Anordnung der Unterbringung mit.[^23]
+
+<sup>5</sup> Wurde die Unterbringung in einer geschlossenen Einrichtung aufgrund eines Mordes (Art. 112 StGB[^24]) und zum Schutz Dritter vor schwerwiegender Gefährdung durch den Jugendlichen angeordnet, so kann sie unter den Voraussetzungen nach Artikel 19*c* in Form der Verwahrung nach Artikel 64 Absatz 1 StGB weitergeführt werden.[^25]
 
 ###### Art. 16 b. Vollzug
 
-<sup>1</sup> Die Vollzugsbehörde regelt für die Dauer der Unterbringung die Ausübung des Rechts der Eltern oder Dritter auf persönlichen Verkehr mit dem Jugendlichen nach den Artikeln 273 ff. ZGB[^17].
+<sup>1</sup> Die Vollzugsbehörde regelt für die Dauer der Unterbringung die Ausübung des Rechts der Eltern oder Dritter auf persönlichen Verkehr mit dem Jugendlichen nach den Artikeln 273 ff. ZGB[^26].
 
 <sup>2</sup> Im Vollzug einer disziplinarischen Massnahme darf der Jugendliche ausnahmsweise und nicht länger als sieben Tage ununterbrochen von den andern Jugendlichen getrennt werden.
 
-<sup>3</sup> Hat der Jugendliche das 17. Altersjahr vollendet, so kann die Massnahme in einer Einrichtung für junge Erwachsene (Art. 61 StGB[^18]) vollzogen oder weitergeführt werden.
+<sup>3</sup> Hat der Jugendliche das 17. Altersjahr vollendet, so kann die Massnahme in einer Einrichtung für junge Erwachsene (Art. 61 StGB[^27]) vollzogen oder weitergeführt werden.
 
-<sup>4</sup> Für den Vollzug von Massnahmen können private Einrichtungen beigezogen werden.[^19]
+<sup>4</sup> Für den Vollzug von Massnahmen können private Einrichtungen beigezogen werden.[^28]
 
-###### Art. 16a[^20] Tätigkeitsverbot, Kontakt- und Rayonverbot
+###### Art. 16a[^29] Tätigkeitsverbot, Kontakt- und Rayonverbot
 
 <sup>1</sup> Die urteilende Behörde kann dem Jugendlichen verbieten, bestimmte berufliche Tätigkeiten oder bestimmte organisierte ausserberufliche Tätigkeiten auszuüben, wenn die Gefahr besteht, dass er diese zur Begehung von Sexualstraftaten an Minderjährigen oder anderen besonders schutzbedürftigen Personen missbraucht.
 
@@ -185,11 +189,49 @@ Die urteilende Behörde darf die Unterbringung in einer geschlossenen Einrichtun
 
 <sup>1</sup> Die Vollzugsbehörde prüft jährlich, ob und wann die Massnahme aufgehoben werden kann. Sie hebt sie auf, wenn ihr Zweck erreicht ist oder feststeht, dass sie keine erzieherischen oder therapeutischen Wirkungen mehr entfaltet.
 
-<sup>2</sup> Alle Massnahmen enden mit Vollendung des 25. Altersjahres.[^21]
+<sup>1bis</sup> Wurde eine Unterbringung in einer geschlossenen Einrichtung aufgrund eines Mordes (Art. 112 StGB[^30]) und zum Schutz Dritter vor schwerwiegender Gefährdung durch den Jugendlichen angeordnet, so entscheidet die Vollzugsbehörde gestützt auf die Beurteilung der Fachkommission nach Artikel 91*a* StGB[^31].[^32]
 
-<sup>3</sup> Ist der Wegfall einer Schutzmassnahme für den Betroffenen selber oder für die Sicherheit Dritter mit schwer wiegenden Nachteilen verbunden und kann diesen nicht auf andere Weise begegnet werden, so beantragt die Vollzugsbehörde rechtzeitig die Anordnung geeigneter vormundschaftlicher Massnahmen[^22].
+<sup>2</sup> Alle Massnahmen enden mit Vollendung des 25. Altersjahres.[^33]
 
-<sup>4</sup> Ist der Wegfall eines Verbots nach Artikel 16*a* für die Sicherheit Dritter mit schwerwiegenden Nachteilen verbunden, so beantragt die Vollzugsbehörde rechtzeitig dem Gericht am Wohnsitz des Jugendlichen zu prüfen, ob die Voraussetzungen für ein Verbot nach Artikel 67 oder 67*b* StGB[^23] gegeben sind. Sind die Voraussetzungen gegeben, so wird das Verbot nach Erwachsenenstrafrecht angeordnet. Sind die Voraussetzungen für ein Verbot nach Artikel 67 Absatz 3 oder 4 StGB gegeben, so legt das Gericht eine Frist zwischen einem Jahr und zehn Jahren fest.[^24]
+<sup>3</sup> …[^34]
+
+<sup>4</sup> …[^35]
+
+###### Art. 19a[^36] Anschlussmassnahmen <br>a. Grundsätze
+
+<sup>1</sup> Ist der Wegfall einer Schutzmassnahme für den Jugendlichen oder den jungen Erwachsenen selber oder für die Sicherheit Dritter mit schwerwiegenden Nachteilen verbunden und kann diesen nicht auf andere Weise begegnet werden, so beantragt die Vollzugsbehörde rechtzeitig die Anordnung geeigneter Kindes- oder Erwachsenenschutzmassnahmen.
+
+<sup>2</sup> Die Vollzugsbehörde kann gestützt auf die Artikel 19*b* und 19*c* eine Massnahme nach dem StGB[^37] nur beantragen, wenn die Voraussetzungen für die Anordnung von Erwachsenenschutzmassnahmen nicht gegeben sind oder solche Massnahmen nicht genügen, um schwerwiegende Nachteile für die Sicherheit Dritter abzuwenden.
+
+###### Art. 19b[^38] b. Tätigkeitsverbot und Kontakt- und Rayonverbot nach dem StGB
+
+<sup>1</sup> Ist der Wegfall eines Verbots nach Artikel 16*a* für die Sicherheit Dritter mit schwerwiegenden Nachteilen verbunden, so beantragt die Vollzugsbehörde dem Erwachsenengericht am Wohnsitz des jungen Erwachsenen die Anordnung eines Verbots nach Artikel 67 Absatz 2 oder 67*b* Absatz 1 StGB[^39].
+
+<sup>2</sup> Das Erwachsenengericht kann gestützt auf die Artikel 67 Absatz 2<sup>bis</sup> und 67*b*Absatz 5 StGB die Verbote auf Antrag der Vollzugsbehörde verlängern.
+
+<sup>3</sup> Es kann gestützt auf Artikel 67*d* Absatz 1 StGB die Verbote auf Antrag der Vollzugsbehörde erweitern oder ein zusätzliches Verbot anordnen.
+
+###### Art. 19c[^40] c. Verwahrung gemäss Artikel 64 Absatz 1 StGB nach geschlossener Unterbringung
+
+<sup>1</sup>
+
+Die Vollzugsbehörde beantragt dem Erwachsenengericht am Wohnsitz des jungen Erwachsenen vor dem Ende der Unterbringung in einer geschlossenen Einrichtung oder eines Freiheitsentzugs, der im Anschluss an diese Massnahme vollzogen wird, die Anordnung einer Verwahrung nach Artikel 64 Absatz 1 StGB[^41], wenn:
+
+- a. der junge Erwachsene nach Vollendung des 16. Altersjahres einen Mord (Art. 112 StGB) begangen hat;
+- b. aufgrund der Tat eine Unterbringung angeordnet wurde, die zum Schutz Dritter vor schwerwiegender Gefährdung in einer geschlossenen Einrichtung vollzogen wurde;
+- c. bei Wegfall der Unterbringung in einer geschlossenen Einrichtung oder am Ende des im Anschluss an diese Massnahme vollzogenen Freiheitsentzugs ernsthaft zu erwarten ist, dass er erneut einen Mord (Art. 112 StGB) begeht; und
+- d. er volljährig ist.
+
+<sup>2</sup>
+
+Die Vollzugsbehörde stützt ihren Antrag auf:
+
+- a. den Bericht der Leitung der Vollzugseinrichtung;
+- b. eine unabhängige sachverständige Begutachtung nach Artikel 56 Absätze 3 und 4 StGB;
+- c. die Beurteilung der Fachkommission nach Artikel 91*a* StGB[^42]; und
+- d. die Anhörung des jungen Erwachsenen.
+
+<sup>3</sup> Ordnet das Erwachsenengericht eine Verwahrung nach Artikel 64 Absatz 1 StGB an, so hebt es die noch bestehende geschlossene Unterbringung auf.
 
 ###### Art. 20 Zusammenarbeit zwischen Behörden des Zivilrechts und <br>des Jugendstrafrechts
 
@@ -222,7 +264,7 @@ Die urteilende Behörde sieht von einer Bestrafung ab, wenn:
 
 - a. die Bestrafung das Ziel einer früher angeordneten oder im laufenden Verfahren anzuordnenden Schutzmassnahme gefährden würde;
 - b. die Schuld des Jugendlichen und die Tatfolgen gering sind;
-- c.[^25]
+- c.[^43]
   der Jugendliche den Schaden so weit als möglich durch eigene Leistung wieder gutgemacht oder eine besondere Anstrengung unternommen hat, um das von ihm begangene Unrecht auszugleichen, und wenn:
   - 1. als Strafe nur ein Verweis nach Artikel 22 in Betracht kommt,
   - 2. die Strafverfolgung für die Öffentlichkeit und den Geschädigten nur von geringem Interesse ist, und
@@ -233,7 +275,7 @@ Die urteilende Behörde sieht von einer Bestrafung ab, wenn:
 
 <sup>2</sup> Von einer Bestrafung kann ferner abgesehen werden, wenn der ausländische Staat, in dem der Jugendliche seinen gewöhnlichen Aufenthalt hat, wegen der Tat des Jugendlichen bereits ein Verfahren eingeleitet oder sich bereit erklärt hat, ein solches einzuleiten.
 
-<sup>3</sup> …[^26]
+<sup>3</sup> …[^44]
 
 ###### Art. 22 Verweis
 
@@ -281,7 +323,30 @@ Bleibt die Mahnung ohne Erfolg und hat der Jugendliche zur Zeit der Tat das 15. 
 Der Jugendliche, der zur Zeit der Tat das 16. Altersjahr vollendet hat, wird mit Freiheitsentzug bis zu vier Jahren bestraft, wenn er:
 
 - a. ein Verbrechen begangen hat, das nach dem für Erwachsene anwendbaren Recht mit Freiheitsstrafe nicht unter drei Jahren bedroht ist;
-- b. eine Tat nach den Artikeln 122, 140 Ziffer 3 oder Artikel 184 StGB[^27] begangen und dabei besonders skrupellos gehandelt hat, namentlich wenn der Beweggrund des Jugendlichen, der Zweck der Tat oder die Art ihrer Ausführung eine besonders verwerfliche Gesinnung offenbaren.
+- b. eine Tat nach den Artikeln 122, 140 Ziffer 3 oder Artikel 184 StGB[^45] begangen und dabei besonders skrupellos gehandelt hat, namentlich wenn der Beweggrund des Jugendlichen, der Zweck der Tat oder die Art ihrer Ausführung eine besonders verwerfliche Gesinnung offenbaren.
+
+###### Art. 25a[^46] a<sup>bis</sup>. Verwahrungsvorbehalt
+
+<sup>1</sup>
+
+Die urteilende Behörde behält im Grundurteil die Anordnung einer Verwahrung nach Artikel 64 Absatz 1 StGB[^47] für die Zeit nach dem 18. Altersjahr des Jugendlichen vor, wenn:
+
+- a. dieser einen Mord (Art. 112 StGB) begangen hat;
+- b. er wegen dieser Tat zu einem Freiheitsentzug von mindestens drei Jahren verurteilt wird;
+- c. keine Unterbringung nach Artikel 15 angeordnet wird; und
+- d. aufgrund der Tatumstände und der Persönlichkeit des Jugendlichen zum Zeitpunkt des Grundurteils davon ausgegangen werden muss, dass der Jugendliche eine schwerwiegende Gefahr für Dritte darstellt.
+
+<sup>2</sup> Wird der Jugendliche im selben Verfahren wegen mehrerer Straftaten zu einem Freiheitsentzug verurteilt, so legt die urteilende Behörde fest, welcher Anteil der Strafe auf Mord entfällt. Dieser Strafanteil ist massgebend dafür, ob die Voraussetzung nach Absatz 1 Buchstabe b erfüllt ist.
+
+<sup>3</sup> Der Vorbehalt gilt bis zur endgültigen Entlassung aus dem Freiheitsentzug. Wird während des Vollzugs eines Urteils mit einem Vorbehalt für denselben Jugendlichen aufgrund einer Straftat ein neues Urteil nach diesem Gesetz gefällt, so gilt der Vorbehalt bis zur Beendigung des Vollzugs des neuen Urteils.
+
+<sup>4</sup>
+
+Die Vollzugsbehörde hebt den Vorbehalt auf, wenn der Jugendliche keine schwerwiegende Gefahr für Dritte darstellt. Sie prüft jährlich, ob der Vorbehalt aufgehoben werden kann; dabei stützt sie sich auf:
+
+- a. den Bericht der Leitung der Vollzugseinrichtung sowie der Person, die den Jugendlichen begleitet;
+- b. eine sachverständige Begutachtung;
+- c. die Anhörung des Jugendlichen, wenn der Vorbehalt beibehalten werden soll.
 
 ###### Art. 26 b. Umwandlung in persönliche Leistung
 
@@ -289,7 +354,7 @@ Auf Gesuch des Jugendlichen kann die urteilende Behörde einen Freiheitsentzug b
 
 ###### Art. 27 c. Vollzug
 
-<sup>1</sup> Der Freiheitsentzug bis zu einem Jahr kann in Form der Halbgefangenschaft (Art. 77*b* StGB[^28]) vollzogen werden. Der Freiheitsentzug bis zu einem Monat kann auch tageweise vollzogen werden. Dabei wird die Strafe in mehrere Vollzugsabschnitte aufgeteilt, die auf Ruhe- oder Ferientage des Jugendlichen fallen.[^29]
+<sup>1</sup> Der Freiheitsentzug bis zu einem Jahr kann in Form der Halbgefangenschaft (Art. 77*b* StGB[^48]) vollzogen werden. Der Freiheitsentzug bis zu einem Monat kann auch tageweise vollzogen werden. Dabei wird die Strafe in mehrere Vollzugsabschnitte aufgeteilt, die auf Ruhe- oder Ferientage des Jugendlichen fallen.[^49]
 
 <sup>2</sup> Der Freiheitsentzug ist in einer Einrichtung für Jugendliche zu vollziehen, in der jeder Jugendliche entsprechend seiner Persönlichkeit erzieherisch betreut und insbesondere auf die soziale Eingliederung nach der Entlassung vorbereitet wird.
 
@@ -299,7 +364,27 @@ Auf Gesuch des Jugendlichen kann die urteilende Behörde einen Freiheitsentzug b
 
 <sup>5</sup> Dauert der Freiheitsentzug länger als ein Monat, so begleitet eine geeignete, von der Einrichtung unabhängige Person den Jugendlichen und hilft ihm, seine Interessen wahrzunehmen.
 
-<sup>6</sup> Für den Vollzug von Strafen können private Einrichtungen beigezogen werden.[^30]
+<sup>6</sup> Für den Vollzug von Strafen können private Einrichtungen beigezogen werden.[^50]
+
+###### Art. 27a[^51] c<sup>bis</sup>. Anordnung der vorbehaltenen Verwahrung
+
+<sup>1</sup>
+
+Die Vollzugsbehörde beantragt dem Erwachsenengericht am Wohnsitz des verurteilten Jugendlichen vor dem Ende des Freiheitsentzugs die Anordnung einer Verwahrung nach Artikel 64 Absatz 1 StGB[^52], wenn:
+
+- a. die Verwahrung gestützt auf Artikel 25*a* vorbehalten wurde;
+- b. bei Beendigung des Freiheitsentzugs ernsthaft zu erwarten ist, dass der verurteilte Jugendliche erneut einen Mord (Art. 112 StGB) begeht;
+- c. die Voraussetzungen für eine geeignete Erwachsenenschutzmassnahme des Zivilrechts nicht gegeben sind; und
+- d. der verurteilte Jugendliche bei seiner Entlassung volljährig ist.
+
+<sup>2</sup>
+
+Die Vollzugsbehörde stützt ihren Antrag auf:
+
+- a. den Bericht der Leitung der Vollzugseinrichtung;
+- b. das Gutachten eines unabhängigen Sachverständigen nach Artikel 56 Absätze 3 und 4 StGB;
+- c. die Beurteilung der Fachkommission nach Artikel 91*a* StGB[^53]; und
+- d. die Anhörung des jungen Erwachsenen.
 
 ###### Art. 28 Bedingte Entlassung aus dem Freiheitsentzug <br>a. Gewährung
 
@@ -307,7 +392,7 @@ Auf Gesuch des Jugendlichen kann die urteilende Behörde einen Freiheitsentzug b
 
 <sup>2</sup> Die Vollzugsbehörde prüft von Amtes wegen, ob der Jugendliche bedingt entlassen werden kann. Sie holt je einen Bericht der Leitung der Einrichtung sowie der Person ein, welche den Jugendlichen begleitet. Der Jugendliche ist anzuhören, wenn die Vollzugsbehörde beabsichtigt, die bedingte Entlassung zu verweigern.
 
-<sup>3</sup> Ist der Freiheitsentzug nach Artikel 25 Absatz 2 verhängt worden, so entscheidet die Vollzugsbehörde nach Anhörung einer Kommission nach Artikel 62*d* Absatz 2 StGB[^31].
+<sup>3</sup> Ist der Freiheitsentzug nach Artikel 25 Absatz 2 verhängt worden, so entscheidet die Vollzugsbehörde gestützt auf die Beurteilung der Fachkommission nach Artikel 91*a* StGB[^54].[^55]
 
 <sup>4</sup> Wird die bedingte Entlassung verweigert, so hat die zuständige Behörde mindestens einmal halbjährlich neu zu prüfen, ob sie gewährt werden kann.
 
@@ -333,7 +418,7 @@ Hat sich der bedingt entlassene Jugendliche bis zum Ablauf der Probezeit bewähr
 
 <sup>4</sup> Die Rückversetzung darf nicht mehr angeordnet werden, wenn seit dem Ablauf der Probezeit zwei Jahre vergangen sind.
 
-<sup>5</sup> Ist für die Beurteilung der neuen Tat das StGB[^32] anwendbar, so wendet die urteilende Behörde bezüglich des Widerrufs Artikel 89 StGB an.
+<sup>5</sup> Ist für die Beurteilung der neuen Tat das StGB[^56] anwendbar, so wendet die urteilende Behörde bezüglich des Widerrufs Artikel 89 StGB an.
 
 ###### Art. 32 Zusammentreffen von Schutzmassnahmen und Freiheitsentzug
 
@@ -341,7 +426,7 @@ Hat sich der bedingt entlassene Jugendliche bis zum Ablauf der Probezeit bewähr
 
 <sup>2</sup> Wird die Unterbringung aufgehoben, weil sie ihren Zweck erreicht hat, so wird der Freiheitsentzug nicht mehr vollzogen.
 
-<sup>3</sup> Wird die Unterbringung aus einem anderen Grund aufgehoben, so entscheidet die urteilende Behörde, ob und wieweit der Freiheitsentzug noch zu vollziehen ist. Dabei ist die mit der Unterbringung verbundene Freiheitsbeschränkung anzurechnen.
+<sup>3</sup> Wird die Unterbringung aus einem anderen Grund aufgehoben, so entscheidet die urteilende Behörde, ob und wieweit der Freiheitsentzug noch zu vollziehen ist. Dabei ist die mit der Unterbringung verbundene Freiheitsbeschränkung anzurechnen. Wird eine Unterbringung in einer geschlossenen Einrichtung, die aufgrund eines Mordes (Art. 112 StGB[^57]) und zum Schutz Dritter vor schwerwiegender Gefährdung durch den Jugendlichen angeordnet wurde, aus einem anderen Grund aufgehoben, so ordnet die Vollzugsbehörde den Vollzug der Reststrafe an.[^58]
 
 <sup>4</sup> Die urteilende Behörde kann den Vollzug eines gleichzeitig ausgesprochenen und eines wegen Widerrufs oder Rückversetzung vollziehbaren Freiheitsentzugs zu Gunsten der ambulanten Behandlung, der persönlichen Betreuung oder der Aufsicht aufschieben. Im Falle der Aufhebung dieser Schutzmassnahmen gelten die Absätze 2 und 3 sinngemäss.
 
@@ -375,11 +460,11 @@ Die Strafverfolgung verjährt in:
 - b. drei Jahren, wenn die Tat nach dem für Erwachsene anwendbaren Recht mit einer Freiheitsstrafe bis zu drei Jahren bedroht ist;
 - c. einem Jahr, wenn die Tat nach dem für Erwachsene anwendbaren Recht mit einer andern Strafe bedroht ist.
 
-<sup>1bis</sup> Ist vor Ablauf der Verjährungsfrist ein erstinstanzliches Urteil ergangen, so tritt die Verjährung nicht mehr ein.[^33]
+<sup>1bis</sup> Ist vor Ablauf der Verjährungsfrist ein erstinstanzliches Urteil ergangen, so tritt die Verjährung nicht mehr ein.[^59]
 
-<sup>2</sup> Bei Straftaten nach den Artikeln 111–113, 122, 124, 182, 189–191, 193, 193*a*, 195 und 197 Absatz 3 StGB[^34], die sich gegen ein Kind unter 16 Jahren richten, dauert die Verfolgungsverjährung in jedem Fall mindestens bis zum vollendeten 25. Lebensjahr des Opfers.[^35]
+<sup>2</sup> Bei Straftaten nach den Artikeln 111–113, 122, 124, 182, 189–191, 193, 193*a*, 195 und 197 Absatz 3 StGB[^60], die sich gegen ein Kind unter 16 Jahren richten, dauert die Verfolgungsverjährung in jedem Fall mindestens bis zum vollendeten 25. Lebensjahr des Opfers.[^61]
 
-<sup>3</sup> Die Verjährung der Strafverfolgung von Straftaten nach den Artikeln 111–113, 122, 182, 189–191 und 195 StGB, die sich gegen ein Kind unter 16 Jahren richten, bemisst sich nach Absatz 2, wenn die Straftat vor dem Inkrafttreten dieses Gesetzes begangen worden ist und die Verfolgungsverjährung zu diesem Zeitpunkt noch nicht eingetreten ist.[^36]
+<sup>3</sup> Die Verjährung der Strafverfolgung von Straftaten nach den Artikeln 111–113, 122, 182, 189–191 und 195 StGB, die sich gegen ein Kind unter 16 Jahren richten, bemisst sich nach Absatz 2, wenn die Straftat vor dem Inkrafttreten dieses Gesetzes begangen worden ist und die Verfolgungsverjährung zu diesem Zeitpunkt noch nicht eingetreten ist.[^62]
 
 ###### Art. 37 Vollstreckungsverjährung
 
@@ -392,9 +477,16 @@ Die Strafen verjähren in:
 
 <sup>2</sup> Der Vollzug jeder nach diesem Gesetz ausgesprochenen Strafe endet spätestens, wenn der verurteilte Jugendliche das 25. Altersjahr vollendet.
 
-# 5. Kapitel: …
+# 5. Kapitel: Ergänzende Bestimmungen des Bundesrates[^63]
 
-###### Art. 38–43[^37]
+###### Art. 38[^64]
+
+Der Bundesrat ist befugt, nach Anhörung der Kantone Bestimmungen zu erlassen über:
+
+- a. den Vollzug von Gesamtstrafen, Zusatzstrafen und mehreren gleichzeitig vollziehbaren Einzelstrafen und Massnahmen;
+- b. die Übernahme des Vollzugs von Strafen und Massnahmen durch einen anderen Kanton.
+
+###### Art. 39–43[^65]
 
 # 6. Kapitel: Schlussbestimmungen
 
@@ -402,40 +494,40 @@ Die Strafen verjähren in:
 
 ###### Art. 44
 
-…[^38]
+…[^66]
 
 ## 2. Abschnitt: Übergangsbestimmungen
 
 ###### Art. 45 Kinder im Alter zwischen sieben und zehn Jahren
 
-<sup>1</sup> Erziehungsmassnahmen, besondere Behandlungen und Disziplinarstrafen, die nach den bisherigen Artikeln 84, 85 oder 87 StGB[^39] gegenüber Kindern, die zur Tatzeit das 10. Altersjahr noch nicht vollendet hatten, angeordnet und nicht oder nur teilweise vollzogen wurden, werden nach dem Inkrafttreten dieses Gesetzes nicht mehr vollzogen.
+<sup>1</sup> Erziehungsmassnahmen, besondere Behandlungen und Disziplinarstrafen, die nach den bisherigen Artikeln 84, 85 oder 87 StGB[^67] gegenüber Kindern, die zur Tatzeit das 10. Altersjahr noch nicht vollendet hatten, angeordnet und nicht oder nur teilweise vollzogen wurden, werden nach dem Inkrafttreten dieses Gesetzes nicht mehr vollzogen.
 
-<sup>2</sup> Liegen Anzeichen dafür vor, dass das Kind besondere Hilfe benötigt, so benachrichtigt die vollziehende Behörde die Vormundschaftsbehörde[^40] oder die durch das kantonale Recht bezeichnete Fachstelle für Jugendhilfe.
+<sup>2</sup> Liegen Anzeichen dafür vor, dass das Kind besondere Hilfe benötigt, so benachrichtigt die Vollzugsbehörde die Kindesschutzbehörde oder die durch das kantonale Recht bezeichnete Fachstelle für Jugendhilfe.[^68]
 
 ###### Art. 46 Vollzug des Freiheitsentzugs
 
 <sup>1</sup>
 
-Auf Jugendliche, die nach dem bisherigen Artikel 95 Ziffer 1 Absatz 1 StGB[^41] zu einer Einschliessung verurteilt wurden, sind die folgenden Bestimmungen dieses Gesetzes anwendbar:
+Auf Jugendliche, die nach dem bisherigen Artikel 95 Ziffer 1 Absatz 1 StGB[^69] zu einer Einschliessung verurteilt wurden, sind die folgenden Bestimmungen dieses Gesetzes anwendbar:
 
 - a. Artikel 26 über den Vollzug des Freiheitsentzugs in Form der persönlichen Leistung;
 - b. Artikel 27 Absatz 1 über den Vollzug des Freiheitsentzugs in Form des tageweisen Vollzugs oder der Halbgefangenschaft;
 - c. Artikel 27 Absatz 5 über die Ernennung einer geeigneten Begleitperson;
 - d. die Artikel 28–31 über die bedingte Entlassung.
 
-<sup>2</sup> Bis die Kantone die notwendigen Einrichtungen zum Vollzug des Freiheitsentzuges nach Artikel 27 dieses Gesetzes errichtet haben (Art. 48), bleibt der bisherige Artikel 95 Ziffer 3 Absatz 1 StGB[^42] anwendbar. Der Freiheitsentzug ist soweit als möglich nach Artikel 27 Absätze 2–4 dieses Gesetzes durchzuführen.
+<sup>2</sup> Bis die Kantone die notwendigen Einrichtungen zum Vollzug des Freiheitsentzuges nach Artikel 27 dieses Gesetzes errichtet haben (Art. 48), bleibt der bisherige Artikel 95 Ziffer 3 Absatz 1 StGB[^70] anwendbar. Der Freiheitsentzug ist soweit als möglich nach Artikel 27 Absätze 2–4 dieses Gesetzes durchzuführen.
 
 ###### Art. 47 Anordnung und Vollzug von Schutzmassnahmen
 
 <sup>1</sup> Die Bestimmungen über die Schutzmassnahmen (Art. 10 und 12–20) finden auch Anwendung, wenn eine Tat vor Inkrafttreten dieses Gesetzes begangen oder beurteilt wurde. Schutzmassnahmen enden spätestens mit Vollendung des 20. Altersjahres des Jugendlichen, wenn sie wegen Taten angeordnet wurden, die der Jugendliche vor Vollendung seines 15. Altersjahres und vor Inkrafttreten dieses Gesetzes begangen hat.
 
-<sup>2</sup> Besondere Behandlungen im Sinne der bisherigen Artikel 85 und 92 StGB[^43] werden als ambulante Behandlung (Art. 14) oder als Unterbringung (Art. 15) fortgesetzt. Sind die Voraussetzungen für diese Schutzmassnahmen nicht erfüllt, so benachrichtigt die Vollzugsbehörde die zuständige zivilrechtliche Behörde des Kantons.
+<sup>2</sup> Besondere Behandlungen im Sinne der bisherigen Artikel 85 und 92 StGB[^71] werden als ambulante Behandlung (Art. 14) oder als Unterbringung (Art. 15) fortgesetzt. Sind die Voraussetzungen für diese Schutzmassnahmen nicht erfüllt, so benachrichtigt die Vollzugsbehörde die zuständige zivilrechtliche Behörde des Kantons.
 
 ###### Art. 48 Einrichtungen für den Vollzug der Unterbringung und <br>des Freiheitsentzuges
 
 Die Kantone errichten bis spätestens zehn Jahre nach Inkrafttreten dieses Gesetzes die notwendigen Einrichtungen für den Vollzug der Unterbringung (Art. 15) und des Freiheitsentzugs (Art. 27).
 
-## 2a. Abschnitt:[^44] Übergangsbestimmung zur Änderung vom 19. Juni 2015
+## 2a. Abschnitt:[^72] Übergangsbestimmung zur Änderung vom 19. Juni 2015
 
 ###### Art. 48a
 
@@ -447,11 +539,11 @@ Auf Jugendliche, gegenüber denen vor Inkrafttreten der Änderung vom 19. Juni 2
 
 <sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.
 
-<sup>2</sup> Es tritt gleichzeitig mit den Änderungen vom 13. Dezember 2002[^45] des Strafgesetzbuches und denjenigen vom 21. März 2003[^46] des Militärstrafgesetzes in Kraft.
+<sup>2</sup> Es tritt gleichzeitig mit den Änderungen vom 13. Dezember 2002[^73] des Strafgesetzbuches und denjenigen vom 21. März 2003[^74] des Militärstrafgesetzes in Kraft.
 
 <sup>3</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 2007[^47]
+Datum des Inkrafttretens: 1. Januar 2007[^75]
 
 [^1]: SR 101
 [^2]: BBl 1999 1979
@@ -463,40 +555,68 @@ Datum des Inkrafttretens: 1. Januar 2007[^47]
 [^8]: Fassung gemäss Anhang Ziff. 1 der Jugendstrafprozessordnung vom 20. März 2009, in Kraft seit 1. Jan. 2011 (AS 2010 1573; BBl 2006 1085, 2008 3121).
 [^9]: Aufgehoben durch Anhang 1 Ziff. 4 des Strafregistergesetzes vom 17. Juni 2016, mit Wirkung seit 23. Jan. 2023 (AS 2022 600; BBl 2014 5713).
 [^10]: SR 311.0
-[^11]: Seit Inkrafttreten des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht; AS 2011 725) am 1. Jan. 2013: Kindesschutzbehörde.
-[^12]: Aufgehoben durch Anhang Ziff. 1 der Jugendstrafprozessordnung vom 20. März 2009, mit Wirkung seit 1. Jan. 2011 (AS 2010 1573; BBl 2006 1085, 2008 3121).
-[^13]: Seit Inkrafttreten des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht; AS 2011 725) am 1. Jan. 2013: des Volljährigkeitsalters.
-[^14]: SR 210
-[^15]: Seit Inkrafttreten des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht; AS 2011 725) am 1. Jan. 2013: des Volljährigkeitsalters.
-[^16]: Seit Inkrafttreten des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht; AS 2011 725) am 1. Jan. 2013: Kindesschutzbehörde.
-[^17]: SR 210
-[^18]: SR 311.0
-[^19]: Eingefügt durch Anhang Ziff. 1 der Jugendstrafprozessordnung vom 20. März 2009, in Kraft seit 1. Jan. 2011 (AS 2010 1573; BBl 2006 1085, 2008 3121).
-[^20]: Eingefügt durch Ziff. I 3 des BG vom 13. Dez. 2013 über das Tätigkeitsverbot und das Kontakt- und Rayonverbot, in Kraft seit 1. Jan. 2015 (AS 2014 2055; BBl 2012 8819).
-[^21]: Fassung gemäss Anhang Ziff. 2 des BG vom 19. Juni 2015 (Änderungen des Sanktionenrechts), in Kraft seit 1. Juli 2016 (AS 2016 1249; BBl 2012 4721).
-[^22]: Seit Inkrafttreten des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht; AS 2011 725) am 1. Jan. 2013: Kindesschutzmassnahmen.
-[^23]: SR 311.0
-[^24]: Eingefügt durch Ziff. I 3 des BG vom 13. Dez. 2013 über das Tätigkeitsverbot und das Kontakt- und Rayonverbot, in Kraft seit 1. Jan. 2015 (AS 2014 2055; BBl 2012 8819).
-[^25]: Fassung gemäss Ziff. I 2 des BG vom 14. Dez. 2018 über die Änderung der Wiedergutmachungsregelung, in Kraft seit 1. Juli 2019 (AS 2019 1809; BBl 2018 3757 4925).
-[^26]: Aufgehoben durch Anhang Ziff. 1 der Jugendstrafprozessordnung vom 20. März 2009, mit Wirkung seit 1. Jan. 2011 (AS 2010 1573; BBl 2006 1085, 2008 3121).
+[^11]: SR 312.0
+[^12]: Fassung gemäss Anhang 1 Ziff. 5 des BG vom 17. Juni 2022, in Kraft seit 1. Juli 2025 (AS 2023 468, 2024 490; BBl 2019 6697).
+[^13]: Fassung des zweiten Satzes gemäss Ziff. I des BG vom 14. Juni 2024 (Massnahmenpaket Sanktionenvollzug), in Kraft seit 1. Juli 2025 (AS 2025 224; BBl 2022 2991).
+[^14]: Aufgehoben durch Anhang Ziff. 1 der Jugendstrafprozessordnung vom 20. März 2009, mit Wirkung seit 1. Jan. 2011 (AS 2010 1573; BBl 2006 1085, 2008 3121).
+[^15]: Eingefügt durch Ziff. I des BG vom 14. Juni 2024 (Massnahmenpaket Sanktionenvollzug), in Kraft seit 1. Juli 2025 (AS 2025 224; BBl 2022 2991).
+[^16]: Zweiter Satz eingefügt durch Ziff. I des BG vom 14. Juni 2024 (Massnahmenpaket Sanktionenvollzug), in Kraft seit 1. Juli 2025 (AS 2025 224; BBl 2022 2991).
+[^17]: Fassung gemäss Ziff. I des BG vom 14. Juni 2024 (Massnahmenpaket Sanktionenvollzug), in Kraft seit 1. Juli 2025 (AS 2025 224; BBl 2022 2991).
+[^18]: Fassung gemäss Ziff. I des BG vom 14. Juni 2024 (Massnahmenpaket Sanktionenvollzug), in Kraft seit 1. Juli 2025 (AS 2025 224; BBl 2022 2991).
+[^19]: SR 210
+[^20]: Fassung gemäss Ziff. I des BG vom 14. Juni 2024 (Massnahmenpaket Sanktionenvollzug), in Kraft seit 1. Juli 2025 (AS 2025 224; BBl 2022 2991).
+[^21]: Fassung gemäss Ziff. I des BG vom 14. Juni 2024 (Massnahmenpaket Sanktionenvollzug), in Kraft seit 1. Juli 2025 (AS 2025 224; BBl 2022 2991).
+[^22]: Aufgehoben durch Ziff. I des BG vom 14. Juni 2024 (Massnahmenpaket Sanktionenvollzug), mit Wirkung seit 1. Juli 2025 (AS 2025 224; BBl 2022 2991).
+[^23]: Fassung gemäss Ziff. I des BG vom 14. Juni 2024 (Massnahmenpaket Sanktionenvollzug), in Kraft seit 1. Juli 2025 (AS 2025 224; BBl 2022 2991).
+[^24]: SR 311.0
+[^25]: Eingefügt durch Ziff. I des BG vom 14. Juni 2024 (Massnahmenpaket Sanktionenvollzug), in Kraft seit 1. Juli 2025 (AS 2025 224; BBl 2022 2991).
+[^26]: SR 210
 [^27]: SR 311.0
-[^28]: SR 311.0
-[^29]: Fassung gemäss Anhang Ziff. 2 des BG vom 19. Juni 2015 (Änderungen des Sanktionenrechts), in Kraft seit 1. Jan. 2018 (AS 2016 1249; BBl 2012 4721).
-[^30]: Eingefügt durch Anhang Ziff. 1 der Jugendstrafprozessordnung vom 20. März 2009, in Kraft seit 1. Jan. 2011 (AS 2010 1573; BBl 2006 1085, 2008 3121).
-[^31]: SR 311.0
-[^32]: SR 311.0
-[^33]: Eingefügt durch Anhang 1 Ziff. 5 des BG vom 17. Juni 2022, in Kraft seit 1. Jan. 2024 (AS 2023 468; BBl 2019 6697).
-[^34]: SR 311.0
-[^35]: Fassung gemäss Anhang Ziff. 1 des BG vom 16. Juni 2023 über eine Revision des Sexualstrafrechts, in Kraft seit 1. Juli 2024 (AS 2024 27; BBl 2018 2827; 2022 687, 1011).
-[^36]: Eingefügt durch Ziff. I 2 des BG vom 16. Juni 2023 über eine Revision des Sexualstrafrechts, in Kraft seit 1. Juli 2024 (AS 2024 27; BBl 2018 2827; 2022 687, 1011).
-[^37]: Aufgehoben durch Anhang Ziff. 1 der Jugendstrafprozessordnung vom 20. März 2009, mit Wirkung seit 1. Jan. 2011 (AS 2010 1573; BBl 2006 1085, 2008 3121).
-[^38]: Die Änderungen können unter AS 2006 3545 konsultiert werden.
-[^39]: AS 1971 777
-[^40]: Seit Inkrafttreten des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht; AS 2011 725) am 1. Jan. 2013: Kindesschutzbehörde.
-[^41]: AS 1971 777
-[^42]: AS 1971 777
-[^43]: AS 1971 777
-[^44]: Eingefügt durch Anhang Ziff. 2 des BG vom 19. Juni 2015 (Änderungen des Sanktionenrechts), in Kraft seit 1. Juli 2016 (AS 2016 1249; BBl 2012 4721).
-[^45]: AS 2006 3459
-[^46]: AS 2006 3389
-[^47]: BRB vom 5. Juli 2006
+[^28]: Eingefügt durch Anhang Ziff. 1 der Jugendstrafprozessordnung vom 20. März 2009, in Kraft seit 1. Jan. 2011 (AS 2010 1573; BBl 2006 1085, 2008 3121).
+[^29]: Eingefügt durch Ziff. I 3 des BG vom 13. Dez. 2013 über das Tätigkeitsverbot und das Kontakt- und Rayonverbot, in Kraft seit 1. Jan. 2015 (AS 2014 2055; BBl 2012 8819).
+[^30]: SR 311.0
+[^31]: Infolge Ablehnung der Vorlage 1 des Massnahmenpakets Sanktionenvollzug (BBl 2022 2992) am 14. Juni 2024 (AB 2024 N 1347) stimmt der Verweis nicht. Siehe bis auf Weiteres Art. 62d Abs. 2 StGB.
+[^32]: Eingefügt durch Ziff. I des BG vom 14. Juni 2024 (Massnahmenpaket Sanktionenvollzug), in Kraft seit 1. Juli 2025 (AS 2025 224; BBl 2022 2991).
+[^33]: Fassung gemäss Anhang Ziff. 2 des BG vom 19. Juni 2015 (Änderungen des Sanktionenrechts), in Kraft seit 1. Juli 2016 (AS 2016 1249; BBl 2012 4721).
+[^34]: Aufgehoben durch Ziff. I des BG vom 14. Juni 2024 (Massnahmenpaket Sanktionenvollzug), mit Wirkung seit 1. Juli 2025 (AS 2025 224; BBl 2022 2991).
+[^35]: Eingefügt durch Ziff. I 3 des BG vom 13. Dez. 2013 über das Tätigkeitsverbot und das Kontakt- und Rayonverbot (AS 2014 2055; BBl 2012 8819). Aufgehoben durch Ziff. I des BG vom 14. Juni 2024 (Massnahmenpaket Sanktionenvollzug), mit Wirkung seit 1. Juli 2025 (AS 2025 224; BBl 2022 2991).
+[^36]: Eingefügt durch Ziff. I des BG vom 14. Juni 2024 (Massnahmenpaket Sanktionenvollzug), in Kraft seit 1. Juli 2025 (AS 2025 224; BBl 2022 2991).
+[^37]: SR 311.0
+[^38]: Eingefügt durch Ziff. I des BG vom 14. Juni 2024 (Massnahmenpaket Sanktionenvollzug), in Kraft seit 1. Juli 2025 (AS 2025 224; BBl 2022 2991).
+[^39]: SR 311.0
+[^40]: Eingefügt durch Ziff. I des BG vom 14. Juni 2024 (Massnahmenpaket Sanktionenvollzug), in Kraft seit 1. Juli 2025 (AS 2025 224; BBl 2022 2991).
+[^41]: SR 311.0
+[^42]: Infolge Ablehnung der Vorlage 1 des Massnahmenpakets Sanktionenvollzug (BBl 2022 2992) am 14. Juni 2024 (AB 2024 N 1347) stimmt der Verweis nicht. Siehe bis auf Weiteres Art. 62d Abs. 2 StGB.
+[^43]: Fassung gemäss Ziff. I 2 des BG vom 14. Dez. 2018 über die Änderung der Wiedergutmachungsregelung, in Kraft seit 1. Juli 2019 (AS 2019 1809; BBl 2018 3757 4925).
+[^44]: Aufgehoben durch Anhang Ziff. 1 der Jugendstrafprozessordnung vom 20. März 2009, mit Wirkung seit 1. Jan. 2011 (AS 2010 1573; BBl 2006 1085, 2008 3121).
+[^45]: SR 311.0
+[^46]: Eingefügt durch Ziff. I des BG vom 14. Juni 2024 (Massnahmenpaket Sanktionenvollzug), in Kraft seit 1. Juli 2025 (AS 2025 224; BBl 2022 2991).
+[^47]: SR 311.0
+[^48]: SR 311.0
+[^49]: Fassung gemäss Anhang Ziff. 2 des BG vom 19. Juni 2015 (Änderungen des Sanktionenrechts), in Kraft seit 1. Jan. 2018 (AS 2016 1249; BBl 2012 4721).
+[^50]: Eingefügt durch Anhang Ziff. 1 der Jugendstrafprozessordnung vom 20. März 2009, in Kraft seit 1. Jan. 2011 (AS 2010 1573; BBl 2006 1085, 2008 3121).
+[^51]: Eingefügt durch Ziff. I des BG vom 14. Juni 2024 (Massnahmenpaket Sanktionenvollzug), in Kraft seit 1. Juli 2025 (AS 2025 224; BBl 2022 2991).
+[^52]: SR 311.0
+[^53]: Infolge Ablehnung der Vorlage 1 des Massnahmenpakets Sanktionenvollzug (BBl 2022 2992) am 14. Juni 2024 (AB 2024 N 1347) stimmt der Verweis nicht. Siehe bis auf Weiteres Art. 62d Abs. 2 StGB.
+[^54]: Infolge Ablehnung der Vorlage 1 des Massnahmenpakets Sanktionenvollzug (BBl 2022 2992) am 14. Juni 2024 (AB 2024 N 1347) stimmt der Verweis nicht. Siehe bis auf Weiteres Art. 62d Abs. 2 StGB.
+[^55]: Fassung gemäss Ziff. I des BG vom 14. Juni 2024 (Massnahmenpaket Sanktionenvollzug), in Kraft seit 1. Juli 2025 (AS 2025 224; BBl 2022 2991).
+[^56]: SR 311.0
+[^57]: SR 311.0
+[^58]: Dritter Satz eingefügt durch Ziff. I des BG vom 14. Juni 2024 (Massnahmenpaket Sanktionenvollzug), in Kraft seit 1. Juli 2025 (AS 2025 224; BBl 2022 2991).
+[^59]: Eingefügt durch Anhang 1 Ziff. 5 des BG vom 17. Juni 2022, in Kraft seit 1. Jan. 2024 (AS 2023 468; BBl 2019 6697).
+[^60]: SR 311.0
+[^61]: Fassung gemäss Anhang Ziff. 1 des BG vom 16. Juni 2023 über eine Revision des Sexualstrafrechts, in Kraft seit 1. Juli 2024 (AS 2024 27; BBl 2018 2827; 2022 687, 1011).
+[^62]: Eingefügt durch Ziff. I 2 des BG vom 16. Juni 2023 über eine Revision des Sexualstrafrechts, in Kraft seit 1. Juli 2024 (AS 2024 27; BBl 2018 2827; 2022 687, 1011).
+[^63]: Fassung gemäss Anhang 1 Ziff. 5 des BG vom 17. Juni 2022, in Kraft seit 1. Juli 2025 (AS 2023 468, 2024 490; BBl 2019 6697).
+[^64]: Fassung gemäss Anhang 1 Ziff. 5 des BG vom 17. Juni 2022, in Kraft seit 1. Juli 2025 (AS 2023 468, 2024 490; BBl 2019 6697).
+[^65]: Aufgehoben durch Anhang Ziff. 1 der Jugendstrafprozessordnung vom 20. März 2009, mit Wirkung seit 1. Jan. 2011 (AS 2010 1573; BBl 2006 1085, 2008 3121).
+[^66]: Die Änderungen können unter AS 2006 3545 konsultiert werden.
+[^67]: AS 1971 777
+[^68]: Fassung gemäss Ziff. I des BG vom 14. Juni 2024 (Massnahmenpaket Sanktionenvollzug), in Kraft seit 1. Juli 2025 (AS 2025 224; BBl 2022 2991).
+[^69]: AS 1971 777
+[^70]: AS 1971 777
+[^71]: AS 1971 777
+[^72]: Eingefügt durch Anhang Ziff. 2 des BG vom 19. Juni 2015 (Änderungen des Sanktionenrechts), in Kraft seit 1. Juli 2016 (AS 2016 1249; BBl 2012 4721).
+[^73]: AS 2006 3459
+[^74]: AS 2006 3389
+[^75]: BRB vom 5. Juli 2006
