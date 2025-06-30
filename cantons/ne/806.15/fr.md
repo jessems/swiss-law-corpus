@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "806.15"
 title: "Arrêté fixant les émoluments perçus par le service de la consommation et des affaires vétérinaires (SCAV)"
 lang: "fr"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/235045/fr"
+version: "2025-07-01"
+source: "https://www.lexfind.ch/tolv/254584/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10426"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ fixant les émoluments perçus par le service de la
 consommation et des affaires vétérinaires (SCAV)
 
 Etat au
-1er janvier 2024
+1er juillet 2025
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur les denrées alimentaires (LDAl), du 9 octobre 19921);
@@ -169,9 +169,9 @@ Fr.
 Teneur selon A du 18 décembre 2013 (FO 2013 N° 51) avec effet au 1er janvier 2014, A du 15
 février 2017 (FO 2017 N° 7) avec effet rétroactif au 1er janvier 2017 et A du 14 septembre 2022
 (FO 2022 N° 37) avec effet au 1er octobre 2022
-17) Teneur selon A du 6 décembre 2021 (FO 2021 N° 49) avec effet immédiat, A du 5 décembre
-2022 (FO 2022 N° 49) avec effet au 1 er janvier 2023 et A du 20 décembre 2023 (FO 2023 N°
-51) avec effet au 1er janvier 2024
+17) Teneur selon A du 5 décembre 2022 (FO 2022 N° 49) avec effet au 1 er janvier 2023, A du 20
+décembre 2023 (FO 2023 N° 51) avec effet au 1er janvier 2024 et A du 23 juin 2025 (FO 2025
+N°26) avec effet au 1er juillet 2025
 
 2
 
@@ -908,11 +908,29 @@ parahôtellerie d’une capacité inférieure ou
 égale à 6 personnes
 – Tenir un établissement public, préparant des
 denrées alimentaires
+– Permis d’exploitation (art. 11 LEP), à
+l’exception des structures d’accueil de la petite
+enfance, pour lesquelles il n’est pas perçu
+d’émolument
+– Permis d’exploitation (art. 11 LEP) pour
+établissement d’hôtellerie ou de parahôtellerie
+d’une capacité inférieure ou égale à 6
+personnes
+– Exploiter une cuisine ambulante
+– Exploiter un service traiteur
+– Exercer la préparation des denrées
+alimentaires chez des tiers
+– Ouvrir un commerce d’alimentation au-delà des
+horaires habituels
 – Tenir une manifestation publique taille A
-– Tenir une manifestation publique taille B
-– Tenir une manifestation publique taille C
-– Tenir une manifestation publique taille D et
-supérieure
+– Tenir une manifestation publique tailles B et C
+– Tenir une manifestation publique taille D
+– Tenir une manifestation publique taille E
+– Exercer durablement le commerce de détail
+de boissons alcooliques
+– Exercer temporairement le commerce de
+détail de boissons alcooliques
+– Remettre des produits du tabac
 – Exploiter un automate délivrant des produits
 du tabac
 – Organiser une petite loterie
@@ -920,27 +938,9 @@ du tabac
 occasionnel
 – Organiser des petits tournois de poker
 réguliers (autorisation semestrielle)
-– Exercer durablement le commerce de détail
-de boissons alcooliques
-– Exercer temporairement le commerce de
-détail de boissons alcooliques
-– Exercer une activité de détective ou d'agent
-d'investigation privé
-– Exercer le tatouage, le maquillage permanent
-et le perçage
-– Exercer l’octroi de crédits à la consommation
-et le courtage en crédit
-– Exercer le commerce itinérant pour une durée
-inférieure à une année
-– Exercer le courtage matrimonial (art. 406c
-CO)
-– Organiser des activités sportives à risque
-– Organiser des activités sportives à risque,
-renouvellement
-– Vendre des engins pyrotechniques au public
-de manière permanente
-– Vendre des engins pyrotechniques au public
-de manière temporaire
+– Organiser un loto ou une tombola
+– Organiser un loto ou une tombola sous le
+régime de petites loteries
 
 Fr.
 
@@ -959,17 +959,45 @@ Fr.
 150.–
 
 Fr.
+
+750.–
+
+Fr.
+
+300.–
+
 Fr.
 Fr.
 Fr.
 
-750.–
+150.–
+500.–
+500.–
+
+Fr.
+
+350.–
+
+Fr.
+Fr.
+Fr.
+Fr.
+Fr.
+
+250.–
 50.–
 80.–
 130.–
+400.–
 
 Fr.
 
+350.–
+
+Fr.
+Fr.
+
+100.–
 350.–
 
 Fr.
@@ -983,18 +1011,76 @@ Fr.
 150.–
 
 Fr.
-
-1'000.–
-
 Fr.
 
-350.–
+1'000.–
+50.–
 
 Fr.
 
 100.–
 
+806.15
+
+11.4
+
+11.5
+
+11.6
+11.7
+
+– Exploiter une entreprise de pompes funèbres
+– Exploiter une piscine publique
+– Exercer une activité de détective ou d'agent
+d'investigation privé
+– Exercer le tatouage, le maquillage permanent
+et le perçage
+– Exercer l’octroi de crédits à la consommation
+et le courtage en crédit
+– Exercer le commerce itinérant pour une durée
+inférieure à une année
+– Exercer le courtage matrimonial (art. 406c
+CO)
+– Organiser des activités sportives à risque
+– Organiser des activités sportives à risque,
+renouvellement
+– Vendre des engins pyrotechniques au public
+de manière permanente
+– Vendre des engins pyrotechniques au public
+de manière temporaire
+– Etablissement d'un duplicata en cas de perte
+de l'autorisation
+– Autres autorisations
+Modification d’autorisations:
+– Nom de l’enseigne, réduction du domaine
+d’activité, ajout de domaine d’activité sans
+impact sur la sécurité alimentaire, cessation
+d’activité sans demande de chiffre d’affaires
+– Personne responsable
+– Modification ou suppression de demande
+d’autorisation pour manifestation publique
+– Pompes funèbres : ajout ou suppression de
+succursales
+– Cessation d’activité avec demande de chiffre
+d’affaires
+– Ajout de domaine d’activité avec impact sur la
+sécurité alimentaire, ajout de la sonorisation
+dans le domaine d’activité
+– Nombre de places intérieures ou extérieures,
+validité, heures de fermeture
+– Autres modifications
+Etablissement d'une autorisation demandée hors
+délai (dans la mesure où les disponibilités du
+service le permettent): entre 50 et 200 francs
+en fonction de l'importance du retard et de
+l'activité soumise à autorisation.
+Retrait d’autorisations
+Examen et validation du concept d'autocontrôle:
+– Remise de boissons
+
 Fr.
+500.–
+Fr. 500.- à 1’000.Fr.
 
 300.–
 
@@ -1028,89 +1114,25 @@ Fr.
 
 100.–
 
-806.15
-– Permis d’exploitation (art. 11 LEP) à
-l’exception des structures d’accueil de la petite
-enfance, pour lesquelles il n’est pas perçu
-d’émolument
-– Permis d’exploitation (art. 11 LEP) pour
-établissement d’hôtellerie ou de parahôtellerie
-d’une capacité inférieure ou égale à 6
-personnes
-– Etablissement d'un duplicata en cas de perte
-de l'autorisation
-– Autres autorisations
-– Utiliser une installation de sonorisation
-– Organiser un loto ou une tombola
-– Organiser un loto ou une tombola sous le
-régime de petites loteries
-– Exploiter une piscine publique
-11.4
-
-11.5
-
-11.6
-11.7
-
-Modification d’autorisations:
-– Nom de l’enseigne, personne responsable,
-réduction du domaine d’activité, ajout de
-domaine d’activité sans impact sur la sécurité
-alimentaire, cessation d’activité sans demande
-de chiffre d’affaires
-– Modification ou suppression de demande
-d’autorisation pour manifestation publique
-– Cessation d’activité avec demande de chiffre
-d’affaires
-– Ajout de domaine d’activité avec impact sur la
-sécurité alimentaire, ajout de la sonorisation
-dans le domaine d’activité
-– Nombre de places intérieures ou extérieures,
-validité, heures de fermeture
-– Autres modifications
-Etablissement d'une autorisation demandée hors
-délai (dans la mesure où les disponibilités du
-service le permettent): entre 50 et 200 francs en
-fonction de l'importance du retard et de l'activité
-soumise à autorisation.
-Retrait d’autorisations
-Examen et validation du concept d'autocontrôle:
-– Remise de boissons
-– Remise de denrées alimentaires préemballées
-acquises de tiers
-– Préparation et remise de denrées alimentaires
-– Tatouage, maquillage permanent et perçage
-– Etablissement d’hôtellerie ou de parahôtellerie
-d’une capacité inférieure ou égale à 6
-personnes
-
-Fr.
-
-300.–
-
-Fr.
-
-150.–
-
-Fr.
-Fr.
 Fr.
 Fr.
 
 50.–
 100.–
-100.50.-
 
 Fr.
-100.Fr. 500.- à 1’000.-
-
 Fr.
 
 75.–
+100.–
 
 Fr.
 
 30.-
+
+Fr.
+
+150.-
 
 Fr.
 
@@ -1134,25 +1156,10 @@ Fr.
 
 100.–
 
-Fr.
-Fr.
-Fr.
-
-250.–
-500.–
-250.–
-
-Fr.
-
-50.–
-
 9
 
 806.15
-– Nouvel examen suite à demandes de
-correction:
-selon tarif horaire fixé à l’article premier
-– Exploitation d’une piscine publique
+
 11.8
 
 11.9
@@ -1167,6 +1174,22 @@ selon tarif horaire fixé à l’article premier
 12.4
 
 Exceptions
+
+Fr.
+Fr.
+
+250.–
+500.–
+
+Fr.
+
+250.–
+
+Fr.
+Fr.
+
+50.–
+250.–
 
 Fr.
 
@@ -1200,26 +1223,6 @@ d’autorisation déposée hors délai
 
 50.–
 
-Encaissement de redevances redistribuées à des
-tiers:
-– Par entité taxée et par année, à charge du
-tiers bénéficiaire
-Dérogations
-– Dérogation d'horaire pour expositions
-commerciales, pour une année
-Encaissement des taxes de séjour:
-– Par entité taxée et par année, à charge du
-tiers bénéficiaire
-Manifestations sportives
-Demande d’autorisation
-numérique/autre variante
-
-déposée
-
-par
-
-voie
-
 demande
 
 Emolument complémentaire dans le cas de
@@ -1239,6 +1242,44 @@ globale est communiquée, sans le détail des résultats d'analyse.
 – Une réduction de 50% des émoluments peut être octroyée lors de prestations
 effectuées pour des associations de consommateurs, des institutions
 reconnues d'utilité publique ou dans d'autres situations particulières.
+
+18)
+
+10
+
+– Remise de denrées alimentaires préemballées
+acquises de tiers
+– Préparation et remise de denrées alimentaires
+– Préparation et remise de denrées alimentaires
+chez les tiers
+– Etablissement d’hôtellerie ou de parahôtellerie
+d’une capacité inférieure ou égale à 6
+personnes
+– Tatouage, maquillage permanent et perçage
+– Nouvel examen suite à demandes de
+correction:
+selon tarif horaire fixé à l’article premier
+–
+Exploitation d’une piscine publique
+Encaissement de redevances redistribuées à des
+tiers:
+–
+Par entité taxée et par année, à charge du
+tiers bénéficiaire
+Dérogations
+–
+Dérogation d'horaire pour expositions
+commerciales, pour une année
+Encaissement des taxes de séjour:
+– Par entité taxée et par année, à charge du
+tiers bénéficiaire
+Manifestations sportives
+Demande d’autorisation déposée par voie
+numérique/autre variante
+
+Teneur selon A du 21 décembre 2011 (FO 2011 N° 51) avec effet au 1 er janvier 2012
+
+806.15
 2
 
 Les tarifs pour frais d'analyse mentionnés aux articles premier et 2 peuvent être
@@ -1255,16 +1296,6 @@ Art. 3a19) Les structures d'accueil des enfants qui disposent au 31 décembre
 septembre 201020), sont exonérées des émoluments prévus à l'article 2, chiffres
 11.3 et 11.7, pour l'établissement de leur première autorisation.
 
-18)
-
-Teneur selon A du 21 décembre 2011 (FO 2011 N° 51) avec effet au 1 er janvier 2012
-Introduit par A du 17 décembre 2014 (FO 2015 N° 4) avec effet au 1er janvier 2015
-20) RSN 400.1
-19)
-
-10
-
-806.15
 Disposition
 transitoire relative
 à la modification
@@ -1279,17 +1310,25 @@ demandés ou si le concept d’autocontrôle est refusé parce que jugé notoire
 insuffisant, des émoluments fixés en fonction de l’article premier sont facturés
 pour le travail supplémentaire induit.
 
+Disposition
+transitoire relative
+à la modification
+du 23 juin 2025
+
+Art. 3c22) Les cuisines ambulantes et les services de traiteur en activité au 30
+juin 2025 sont exonérés des émoluments prévus à l’article 2, chiffre 11.3
+
 Abrogation du droit Art. 4
 en vigueur
 
 Sont abrogées les dispositions légales suivantes:
 
 - l'arrêté fixant les émoluments et les contributions perçus par le laboratoire
-cantonal, du 22 janvier 200322);
+cantonal, du 22 janvier 200323);
 - l'arrêté concernant les émoluments perçus par le service vétérinaire cantonal,
-du 12 novembre 200323);
+du 12 novembre 200324);
 - le règlement concernant l'office de vérification en métrologie, du 23 décembre
-199824).
+199825).
 Entrée en vigueur
 
 Art. 5
@@ -1303,12 +1342,15 @@ Le présent arrêté entre en vigueur le 1er janvier 2007.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-21)
+19)
 
-Introduit par A du 15 février 2017 (FO 2017 N° 7) avec effet rétroactif au 1er janvier 2017
-FO 2003 N° 8
-23) FO 2003 N° 88
-24) FO 1999 N° 1
-22)
+Introduit par A du 17 décembre 2014 (FO 2015 N° 4) avec effet au 1er janvier 2015
+RSN 400.1
+21) Introduit par A du 15 février 2017 (FO 2017 N° 7) avec effet rétroactif au 1er janvier 2017
+22) Introduit par A du 23 juin 2025 (FO 2025 N° 26) avec effet au 1er juillet 2025
+23) FO 2003 N° 8
+24) FO 2003 N° 88
+25) FO 1999 N° 1
+20)
 
 11
