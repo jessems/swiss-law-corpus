@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "620.110.1"
 title: "Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/83922/de"
+version: "2025-07-01"
+source: "https://www.lexfind.ch/tolv/260333/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16994"
 format: "pdf-layout"
 ---
@@ -45,9 +45,9 @@ Die Vereinbarung gilt für alle Ausbildungen und Berufe, deren Regelung in die Z
 
 ###### Art. 4[^5] Anerkennungsbehörde
 
-<sup>1</sup> Anerkennungsbehörde ist die EDK. Die GDK anerkennt Ausbildungsabschlüsse in ihrem Zuständigkeitsbereich, sofern nicht der Bund zuständig ist.
+<sup>1</sup> Anerkennungsbehörde ist die EDK. Die GDK anerkennt Aus bil dungsabschlüsse in ihrem Zuständigkeitsbereich, sofern nicht der Bund zuständig ist.
 
-<sup>2</sup> Jeder Kanton, der der Vereinbarung beitritt, hat eine Stimme. Die übrigen Kantone haben beratende Stimme.
+<sup>2</sup> Jeder Kanton, der der Vereinbarung beitritt, hat eine Stimme. Die üb rigen Kantone haben beratende Stimme.
 
 ###### Art. 5[^6] Vollzug der Vereinbarung
 
@@ -64,7 +64,7 @@ Die Vereinbarung gilt für alle Ausbildungen und Berufe, deren Regelung in die Z
 - a) die Voraussetzungen der Anerkennung (Art. 7),
 - b) das Anerkennungsverfahren und
 - c) die Voraussetzungen für die Anerkennung ausländischer Ausbildungsabschlüsse
-- d) das Verfahren betreffend die Meldepflicht und die Nachprüfung der Berufsqualifikationen von Dienstleistungserbringerinnen und –erbringern.
+- d) das Verfahren betreffend die Meldepflicht und die Nachprüfung der Berufsqualifikationen von Dienstleistungserbringerinnen und -erbringern.
 
 <sup>2</sup> Die Anerkennungsbehörde erlässt nach Anhören der unmittelbar beteiligten Berufsorganisationen und Berufsverbände das Anerkennungsreglement. Im Fall einer Delegation des Vollzugs gemäss Art. 5 Abs. 3 obliegt ihr die Genehmigung des Anerkennungsreglements.
 
@@ -116,9 +116,9 @@ Wer einen im Sinne von Art. 8 Abs. 4 geschützten Titel führt, ohne über einen
 
 ###### Art. 12[^9] Kosten und Gebühren
 
-<sup>1</sup> Die Kosten, die sich aus dieser Vereinbarung ergeben, werden unter Vorbehalt von Abs. 2, 3 und 4 von den Vereinbarungskantonen nach Massgabe der Einwohnerzahl getragen.
+<sup>1</sup> Die Kosten, die sich aus dieser Vereinbarung ergeben, werden un ter Vorbehalt von Abs. 2, 3 und 4 von den Vereinbarungskantonen nach Massgabe der Einwohnerzahl getragen.
 
-<sup>2</sup> Für das Ausstellen von Bescheinigungen über die nachträgliche gesamtschweizerische Anerkennung eines kantonalen Diploms und von Bescheinigungen im Zusammenhang mit der Meldepflicht der Dienstleistungserbringerinnen und - erbringer sowie für die Erfassung der gemäss Artikel 12ter Absatz 5 notwendigen Daten und für die Erteilung von Auskünften aus dem Register der Gesundheitsfachpersonen gemäss Artikel 12ter Absatz 8 können Gebühren in der Höhe von mindestens Fr. 100.-- bis höchstens Fr. 1000.-- erhoben werden.
+<sup>2</sup> Für das Ausstellen von Bescheinigungen über die nachträgliche gesamtschweizerische Anerkennung eines kantonalen Diploms und von Bescheinigungen im Zusammenhang mit der Meldepflicht der Dienstleistungserbringerinnen und -erbringer sowie für die Erfassung der gemäss Artikel 12ter Absatz 5 notwendigen Daten und für die Erteilung von Auskünften aus dem Register der Gesundheitsfachpersonen gemäss Artikel 12ter Absatz 8 können Gebühren in der Höhe von mindestens Fr. 100.-- bis höchstens Fr. 1000.-- erhoben werden.
 
 <sup>3</sup> Für Entscheide und Beschwerdeentscheide betreffend
 
@@ -135,11 +135,11 @@ können Gebühren in der Höhe von mindestens Fr. 100.-- bis höchstens Fr. 3000
 
 <sup>1</sup> Die EDK führt eine Liste über Lehrpersonen, denen im Rahmen eines kantonalen Entscheides die Unterrichtsberechtigung oder die Berufsausübungsbewilligung entzogen wurde. Die Kantone sind verpflichtet, die Personendaten gemäss Abs. 2 dem Generalsekretariat der EDK nach Rechtskraft des entsprechenden Entscheides mitzuteilen.
 
-<sup>2</sup> Die Liste enthält den Namen der Lehrperson, das Datum des Diploms oder der Berufsausübungsbewilligung, das Datum der Entzugsverfügung, die Entzugsbehörde und die Dauer des Entzugs gegebenenfalls das Datum des Entzugs des Lehrdiploms. Kantonale und kommunale Behörden im Bildungsbereich erhalten auf schriftliche Anfrage hin Auskunft über eine allfällige Eintragung, wenn sie ein berechtigtes Interesse nachweisen und sich die Anfrage auf eine bestimmte Person bezieht.
+<sup>2</sup> Die Liste enthält den Namen der Lehrperson, das Datum des Diploms oder der Berufsausübungsbewilligung, das Datum der Entzugsverfügung, die Entzugsbehörde und die Dauer des Entzugs gegebenenfalls das Datum des Entzugs des Lehrdiploms. Kantonale und kommunale Behörden im Bildungsbereich er hal ten auf schriftliche Anfrage hin Auskunft über eine allfällige Eintragung, wenn sie ein berechtigtes Interesse nachweisen und sich die Anfrage auf eine bestimmte Person bezieht.
 
 <sup>3</sup> Den betroffenen Lehrpersonen wird vom Eintrag und von der Löschung des Eintrags Kenntnis gegeben. Das Einsichtsrecht der betroffenen Lehrperson ist jederzeit gewährleistet.
 
-<sup>4</sup> Nach Ablauf der Entzugsdauer, bei Wiedererteilung der Unterrichtsberechtigung oder nach Vollendung des 70. Altersjahrs wird der Eintrag gelöscht.
+<sup>4</sup> Nach Ablauf der Entzugsdauer, bei Wiedererteilung der Un ter richtsberechtigung oder nach Vollendung des 70. Altersjahrs wird der Eintrag gelöscht.
 
 <sup>5</sup> Betroffene Lehrpersonen können sich gegen den Listeneintrag innert 30 Tagen seit Zustellung des Eintragungsbescheides bei der Rekurskommission gemäss Art. 10 Abs. 2 schriftlich und begründet beschweren.
 
@@ -147,7 +147,7 @@ können Gebühren in der Höhe von mindestens Fr. 100.-- bis höchstens Fr. 3000
 
 ###### Art. 12<sup>ter</sup>[^11] Register über Gesundheitsfachpersonen
 
-<sup>1</sup> Die GDK führt ein Register über die Inhaberinnen und Inhaber von inländischen, im Anhang zu dieser Vereinbarung aufgeführten nichtuniversitären Ausbildungsabschlüssen in Gesundheitsberufen sowie die Inhaberinnen und Inhaber entsprechender als gleichwertig anerkannter ausländischer Ausbildungsabschlüsse. Das Register erfasst ausserdem Personen, die sich nach dem BGMD[^12] gemeldet haben und über den Abschluss in einem Beruf gemäss Anhang verfügen.
+<sup>1</sup> Die GDK führt ein Register über die Inhaberinnen und Inhaber von inländischen, im Anhang zu dieser Vereinbarung aufgeführten nichtuniversitären Ausbildungsabschlüssen in Gesundheitsberufen sowie die Inhaberinnen und Inhaberentsprechender als gleichwertig anerkannter ausländischer Ausbildungsabschlüsse. Das Register erfasst ausserdem Personen, die sich nach dem BGMD[^12] gemeldet haben und über den Abschluss in einem Beruf gemäss Anhang verfügen.
 
 <sup>2</sup> Die GDK kann die Führung des Registers an Dritte delegieren.
 
@@ -163,7 +163,7 @@ können Gebühren in der Höhe von mindestens Fr. 100.-- bis höchstens Fr. 3000
 
 <sup>8</sup> Für die Erfassung der nach Abs. 5 notwendigen Daten werden bei den in Abs. 1 genannten Personen, für die Erteilung von Auskünften an Private und ausserkantonale Stellen von den Auskunftsersuchenden Gebühren gemäss Artikel 12 erhoben.
 
-<sup>9</sup> Alle Einträge zu einer Person werden aus dem Register entfernt, sobald eine Behörde deren Ableben meldet. Die Daten können danach in anonymisierter Form für statistische Zwecke verwendet werden. Der Eintrag von Verwarnungen, Verweisen und Bussen wird fünf Jahre nach ihrer Anordnung, der Eintrag von Einschränkungen der Bewilligung fünf Jahre nach deren Aufhebung entfernt. Beim Eintrag eines befristeten Berufsausübungsverbotes wird zehn Jahre nach seiner Aufhebung im Register der Vermerk „gelöscht“ angebracht.
+<sup>9</sup> Alle Einträge zu einer Person werden aus dem Register entfernt, sobald eine Behörde deren Ableben meldet. Die Daten können danach in anonymisierter Form für statistische Zwecke verwendet werden. Der Eintrag von Verwarnungen, Verweisen und Bussen wird fünf Jahre nach ihrer Anordnung, der Eintrag von Einschränkungen der Bewilligung fünf Jahre nach deren Aufhebung entfernt. Beim Eintrag eines befristeten Berufsausübungsverbotes wird zehn Jahre nach seiner Aufhebung im Register der Vermerk «gelöscht» angebracht.
 
 <sup>10</sup> Das Einsichtsrecht der betroffenen Gesundheitsfachpersonen ist jederzeit gewährleistet.
 
@@ -171,21 +171,21 @@ können Gebühren in der Höhe von mindestens Fr. 100.-- bis höchstens Fr. 3000
 
 ###### Art. 13 Beitritt/Kündigung
 
-<sup>1</sup> Der Beitritt zu dieser Vereinbarung wird dem Vorstand der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren gegenüber erklärt. Dieser teilt die Beitrittserklärung dem Bundesrat mit.
+<sup>1</sup> Der Beitritt zu dieser Vereinbarung wird dem Vorstand der Schwei ze rischen Konferenz der kantonalen Er zie hungs di rek to ren ge genüber erklärt. Dieser teilt die Beitritts er klä rung dem Bundesrat mit.
 
-<sup>2</sup> Die Vereinbarung kann je auf Ende eines Kalenderjahres, unter Beachtung einer Frist von drei Jahren, gekündigt werden.
+<sup>2</sup> Die Vereinbarung kann je auf Ende eines Kalenderjahres, unter Be ach tung ei ner Frist von drei Jahren, gekündigt werden.
 
 ###### Art. 14 Inkrafttreten
 
-Der Vorstand der Erziehungsdirektorenkonferenz setzt die Vereinbarung in Kraft,[^14] wenn ihr mindestens 17 Kantone beigetreten sind und wenn sie vom Bund genehmigt worden ist.
+Der Vorstand der Erziehungsdirektorenkonferenz setzt die Ver ein ba rung in Kraft,[^14] wenn ihr mindestens 17 Kantone beige tre ten sind und wenn sie vom Bund ge nehmigt worden ist.
 
-Änderungen vom 16. Juni 2005[^15]
+## Änderungen vom 16. Juni 2005[^15]
 
 Die Änderungen wurden von der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren und der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren im Einvernehmen mit der Konferenz der kantonalen Sozialdirektoren beschlossen.
 
 Der Vorstand der Erziehungsdirektorenkonferenz setzt die Änderung der Vereinbarung in Kraft[^16], wenn ihr sämtliche Vereinbarungskantone beigetreten sind. Sie ist dem Bund zur Kenntnis zu geben.
 
-Änderungen vom 24. Oktober/21. November 2013[^17]
+## Änderungen vom 24. Oktober/21. November 2013[^17]
 
 Die Änderungen wurden von der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (24. Oktober 2013) und der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren (21. November 2013) beschlossen.
 
@@ -193,9 +193,31 @@ Der Vorstand der EDK setzt die Änderung der Vereinbarung in Kraft[^18], wenn ih
 
 # Anhang[^19]
 
-Anhang gemäss Art. 12<sup>ter</sup> Abs. 1
+Anhang gemäss Artikel 12ter Absatz 1 der Interkantonalen Vereinbarung über die Anerkennung von Ausbildungsabschlüssen
 
-Osteopathin und Osteopath mit interkantonalem Diplom GDK Diplomierte Logopädin und diplomierter Logopäde (EDK) Bachelor of Science FH in Ernährung und Diätetik Bachelor/Master of Science FH in Ergotherapie Bachelor of Science FH in Hebamme Bachelor/Master of Science FH in Physiotherapie Bachelor/Master of Science FH in Pflege/Master of Science in Nursing[^20] Bachelor of Science FH in Optometrie Augenoptikerin und Augenoptiker HFP Naturheilpraktikerin und Naturheilpraktiker mit eidgenössischem Diplom Aktivierungsfachfrau und Aktivierungsfachmann HF Biomedizinische Analytikerin und biomedizinischer Analytiker HF Dentalhygienikerin und Deantalhygieniker HF Drogistin und Drogist HF Fachfrau und Fachmann für medizinisch-technische Radiologie HF/Bachelor of Science HES-SO en technique en radiologie médicale[^21] Fachfrau und Fachmann Operationstechnik HF Orthoptistin und Orthoptist HF Pflegefachfrau und Pflegefachmann HF Podologin und Podologe HF Rettungssanitäterin und Rettungssanitäter HF Augenoptikerin und Augenoptiker EFZ mit kantonaler Berufsausübungsbewilligung Podologin und Podologe EFZ mit kantonaler Berufsausübungsbewilligung Medizinische Masseurin und medizinischer Masseur mit eidg. Fachausweis
+- – Dipl. Logopäde und Logopädin (EDK)
+- – Master of Science FH in Ergotherapie
+- – Master of Science FH in Ernährung und Diätetik
+- – Master of Science FH in Hebamme
+- – Master of Science FH in Physiotherapie
+- – Master of Science FH in Pflege / Master of Science in Nursing
+- – Naturheilpraktikerin und Naturheilpraktiker mit eidgenössischem Diplom
+- – Aktivierungsfachfrau und Aktivierungsfachmann HF
+- – Biomedizinische Analytikerin und biomedizinischer Analytiker HF
+- – Bachelor of Science in Biomedizinischer Labordiagnostik
+- – Dentalhygienikerin und Dentalhygieniker HF
+- – Drogistin und Drogist HF
+- – Radiologiefachfrau und Radiologiefachmann HF
+- – Bachelor of Science in Medizinisch-technischer Radiologie
+- – Fachfrau und Fachmann Operationstechnik HF
+- – Orthoptistin und Orthoptist HF
+- – Podologin und Podologe HF
+- – Rettungssanitäterin und Rettungssanitäter HF
+- – Augenoptikerin und Augenoptiker EFZ mit kantonaler Berufsausübungsbewilligung
+- – Podologin und Podologe EFZ mit kantonaler Berufsausübungsbewilligung
+- – Medizinische Masseurin und medizinischer Masseur mit eidg. Fachausweis
+
+Das Register über Gesundheitsfachpersonen gemäss Artikel 12ter der Interkantonalen Vereinbarung über die Anerkennung von Ausbildungsabschlüssen umfasst zudem Angaben zu Personen mit Ausbildungsabschlüssen gemäss Artikel 8 bis 14 der Gesundheitsberufeanerkennungsverordnung (SR 811.214), die über keine Berufsausübungsbewilligung verfügen.
 
 [^1]: GS 18-493 mit Änderungen vom 16. Juni 2005 und vom 24. Oktober 2013/21. November 2013 (GS 24-39a).
 [^2]: Ingress in der Fassung vom 16. Juni 2005.
@@ -215,6 +237,4 @@ Osteopathin und Osteopath mit interkantonalem Diplom GDK Diplomierte Logopädin 
 [^16]: Änderungen vom 16. Juni 2005 sind durch die EDK-Organe auf den 1. Januar 2008 in Kraft gesetzt worden.
 [^17]: Neu eingefügt am 24. Oktober 2013/21. November 2013.
 [^18]: Änderungen vom 24. Oktober 2013/21. November 2013 sind durch die EDK-Organe auf den 1. Januar 2017 in Kraft gesetzt worden.
-[^19]: Beschluss der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und - direktoren vom 22. Oktober 2015; Inkrafttreten per 1. November 2015.
-[^20]: Institut für Pflegewissenschaft, Medizinische Fakultät der Universität Basel.
-[^21]: Bis zum Beginn des Wintersemesters 2014/15 befristet bewilligter, z.Zt. ausschliesslich an der Fachhochschule Westschweiz (HES-SO) angebotener Studiengang.
+[^19]: Beschluss der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren vom 26. Juni 2025; Inkrafttreten per 1. Juli 2025.
