@@ -4,8 +4,8 @@ sr: "817.022.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/182"
 title: "Ordinanza del DFI del 16 dicembre 2016 sugli aromi e gli ingredienti alimentari con proprietà aromatizzanti nelle e sulle derrate alimentari (Ordinanza sugli aromi)"
 lang: "it"
-version: "2024-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/182/20240201/it/xml/fedlex-data-admin-ch-eli-cc-2017-182-20240201-it-xml-2.xml"
+version: "2025-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/182/20250701/it/xml/fedlex-data-admin-ch-eli-cc-2017-182-20250701-it-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza del DFI<br>sugli aromi e gli ingredienti alimentari con proprietà aro
 
 (Ordinanza sugli aromi)
 
-del 16 dicembre 2016 (Stato 1° febbraio 2024)
+del 16 dicembre 2016 (Stato 1° luglio 2025)
 
 Il Dipartimento federale dell’interno (DFI),
 
@@ -225,6 +225,10 @@ Le derrate alimentari non conformi alla modifica del 27 maggio 2020 possono esse
 
 Le derrate alimentari non conformi alla modifica dell’8 dicembre 2023 possono essere importate, fabbricate e caratterizzate secondo il diritto anteriore sino al 31 gennaio 2025 e consegnate ai consumatori fino a esaurimento delle scorte.
 
+###### Art. 11d[^14] Disposizione transitoria relativa alla modifica del 2 giugno 2025
+
+Le derrate alimentari non conformi alla modifica del 2 giugno 2025 possono ancora essere importate, fabbricate e caratterizzate secondo il diritto anteriore sino al 30 giugno 2026 e consegnate ai consumatori fino a esaurimento delle scorte.
+
 ###### Art. 12 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° maggio 2017.
@@ -244,7 +248,7 @@ Allegato 1
 - 7. Essiccazione
 - 8. Emulsionatura
 - 9. Evaporazione
-- 10. Estrazione, compresa l’estrazione mediante solventi secondo l’ordinanza del DFI del 16 dicembre 2016<sup>[^14]</sup> sui procedimenti tecnologici e i coadiuvanti tecnologici nelle derrate alimentari
+- 10. Estrazione, compresa l’estrazione mediante solventi secondo l’ordinanza del DFI del 16 dicembre 2016<sup>[^15]</sup> sui procedimenti tecnologici e i coadiuvanti tecnologici nelle derrate alimentari
 - 11. Fermentazione
 - 12. Filtraggio
 - 13. Macinazione
@@ -285,7 +289,7 @@ Allegato 3
 
 (art. 4 cpv. 2 e 3 lett. b, 5 cpv. 2 e 6 cpv. 1)
 
-# Elenco delle sostanze aromatizzanti ammesse<sup>[^15]</sup>
+# Elenco delle sostanze aromatizzanti ammesse[^16]
 
 Allegato 4
 
@@ -318,7 +322,7 @@ Allegato 4
 | Numero | Denominazione della sostanza | Derrata alimentare composta in cui la presenza della sostanza è limitata | Quantità massima mg/kg |
 |---|---|---|---|
 | 2.1 | Beta-azarone | Bevande alcoliche | 1.0 |
-| 2.2 | 1-allil-4-metossibenzene Estragolo[^16] | Latte e derivati | 50 |
+| 2.2 | 1-allil-4-metossibenzene Estragolo[^17] | Latte e derivati | 50 |
 |  |  | Ortofrutticoli trasformati, inclusi funghi, legumi, noci e semi | 50 |
 |  |  | Pesce e derivati | 50 |
 |  |  | Bevande analcoliche | 10 |
@@ -332,7 +336,7 @@ Allegato 4
 |  |  | Microconfetteria per rinfrescare lʼalito | 3000 |
 |  |  | Gomme da masticare (chewing-gum) | 1000 |
 |  |  | Alcolici contenenti menta/menta piperita | 200 |
-| 2.7 | 4-allyl-1,2-dimethoxybenzene, metileugenolo[^17] | Latte e derivati | 20 |
+| 2.7 | 4-allyl-1,2-dimethoxybenzene, metileugenolo[^18] | Latte e derivati | 20 |
 |  |  | Preparati e derivati a base di carne, compresi pollame e selvaggina | 15 |
 |  |  | Preparati e derivati a base di pesce | 10 |
 |  |  | Minestre e salse | 60 |
@@ -346,12 +350,12 @@ Allegato 4
 | 2.9 | Quassina | Bevande analcoliche | 0.5 |
 |  |  | Prodotti di panetteria | 1 |
 |  |  | Bevande alcoliche | 1.5 |
-| 2.10 | 1-allil-3,4-metilendiossibenzene, safrolo[^18] | Preparati e derivati a base di carne, compresi pollame e selvaggina | 15 |
+| 2.10 | 1-allil-3,4-metilendiossibenzene, safrolo[^19] | Preparati e derivati a base di carne, compresi pollame e selvaggina | 15 |
 |  |  | Preparati e derivati a base di pesce | 15 |
 |  |  | Minestre e salse | 25 |
 |  |  | Bevande analcoliche | 1 |
-| 2.11 | Teucrina A | Bevande spiritose di sapore amaro o bitter[^19] | 5 |
-|  |  | Liquori[^20] di gusto amaro | 5 |
+| 2.11 | Teucrina A | Bevande spiritose di sapore amaro o bitter[^20] | 5 |
+|  |  | Liquori[^21] di gusto amaro | 5 |
 |  |  | Altre bevande alcoliche | 2 |
 | 2.12 | Tuione (alfa- e beta-) | Bevande alcoliche, eccetto quelle prodotte dal genere Artemisia | 10 |
 |  |  | Bevande alcoliche prodotte dal genere Artemisia | 35 |
@@ -398,21 +402,22 @@ Allegato 6
 
 [^1]: RS 817.02
 [^2]: Regolamento (CE) n. 2065/2003 del Parlamento europeo e del Consiglio, del 10 novembre 2003, relativo agli aromatizzanti di affumicatura utilizzati o destinati ad essere utilizzati nei o sui prodotti alimentari, versione della GU L 309 del 26.11.2003, pag. 1.
-[^3]: Abrogata dal n. I dell’O del DFI del 27 mag. 2020, con effetto dal 1° lug. 2020 (RU 2020 2403).
+[^3]: Abrogata dalla cifra I dell’O del DFI del 27 mag. 2020, con effetto dal 1° lug. 2020 (RU 2020 2403).
 [^4]: RS 817.022.31
 [^5]: Regolamento (CE) n. 2065/2003 del Parlamento europeo e del Consiglio, del 10 novembre 2003, relativo agli aromatizzanti di affumicatura utilizzati o destinati ad essere utilizzati nei o sui prodotti alimentari, GU L 309 del 26.11.2003, pag. 1.
-[^6]: Introdotto dal n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2403).
+[^6]: Introdotto dalla cifra I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2403).
 [^7]: RS 817.022.15
 [^8]: RS 817.022.16
 [^9]: RS 817.022.16
 [^10]: RS 817.022.16
-[^11]: Introdotto dal n. I dell’O dell’USAV del 12 mar. 2018, in vigore dal 1° mag. 2018 (RU 2018 1549).
-[^12]: Introdotto dal n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2403).
-[^13]: Introdotto dal n. I dell’O dell’USAV dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 828).
-[^14]: RS 817.022.42
-[^15]: Il contenuto del presente allegato è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2023/828 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando
-[^16]: Le quantità massime non si applicano alle derrate alimentari composte che non presentano aggiunta di aromi ma solamente di ingredienti con proprietà aromatizzanti che costituiscono spezie o erbe aromatiche fresche, essiccate o surgelate.
+[^11]: Introdotto dalla cifra I dell’O dell’USAV del 12 mar. 2018, in vigore dal 1° mag. 2018 (RU 2018 1549).
+[^12]: Introdotto dalla cifra I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2403).
+[^13]: Introdotto dalla cifra I dell’O dell’USAV dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 828).
+[^14]: Introdotto dalla cifra I dell’O dell’USAV del 2 giu. 2025, in vigore dal 1° lug. 2025 (RU 2025 393).
+[^15]: RS 817.022.42
+[^16]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2025/393 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
 [^17]: Le quantità massime non si applicano alle derrate alimentari composte che non presentano aggiunta di aromi ma solamente di ingredienti con proprietà aromatizzanti che costituiscono spezie o erbe aromatiche fresche, essiccate o surgelate.
 [^18]: Le quantità massime non si applicano alle derrate alimentari composte che non presentano aggiunta di aromi ma solamente di ingredienti con proprietà aromatizzanti che costituiscono spezie o erbe aromatiche fresche, essiccate o surgelate.
-[^19]: Secondo l’art. 148 dell’O del DFI del 16 dic. 2016 sulle bevande (RS 817.022.12).
+[^19]: Le quantità massime non si applicano alle derrate alimentari composte che non presentano aggiunta di aromi ma solamente di ingredienti con proprietà aromatizzanti che costituiscono spezie o erbe aromatiche fresche, essiccate o surgelate.
 [^20]: Secondo l’art. 148 dell’O del DFI del 16 dic. 2016 sulle bevande (RS 817.022.12).
+[^21]: Secondo l’art. 148 dell’O del DFI del 16 dic. 2016 sulle bevande (RS 817.022.12).
