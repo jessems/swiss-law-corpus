@@ -4,8 +4,8 @@ sr: "0.916.111.311"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/2642_2642_2642"
 title: "Internationales Getreideabkommen von 1995"
 lang: "de"
-version: "2023-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2642_2642_2642/20230701/de/xml/fedlex-data-admin-ch-eli-cc-1996-2642_2642_2642-20230701-de-xml-2.xml"
+version: "2025-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2642_2642_2642/20250701/de/xml/fedlex-data-admin-ch-eli-cc-1996-2642_2642_2642-20250701-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -17,7 +17,7 @@ AS **1996** 2642; BBl **1995** IV 1732
 
 Internationales Getreide-Abkommen <br>von 1995
 
-(Stand am 1. Juli 2023)
+(Stand am 1. Juli 2025)
 
 *Präambel*
 
@@ -29,7 +29,7 @@ in der Erwägung, dass das Internationale Weizen-Abkommen von 1986, bestehend au
 
 sind übereingekommen, dass das Internationale Weizen-Abkommen von 1986 auf den neuesten Stand gebracht und in Internationales Getreide-Abkommen von 1995 umbenannt wird, bestehend aus zwei getrennten Rechtsinstrumenten, nämlich:
 
-- a) dem Getreidehandels-Übereinkommen von 1995 und
+- a) dem Getreidehandels-Übereinkommen von 1995, und
 - b) dem Nahrungsmittelhilfe-Übereinkommen von 1995,
 
 und dass jedes dieser beiden Übereinkommen oder gegebenenfalls eines von ihnen den beteiligten Regierungen zur Unterzeichnung und Ratifikation, Annahme oder Genehmigung nach Massgabe ihrer verfassungsrechtlichen oder institutionellen Verfahren vorgelegt wird.
@@ -48,11 +48,11 @@ Vorläufig in Kraft getreten für die Schweiz am 1. Juli 1995
 
 ###### Art. 1 Zweck
 
-Zweck dieses Übereinkommens ist es,
+Zweck dieses Übereinkommens ist es:
 
 - a) die Internationale Zusammenarbeit in allen Aspekten des Handels mit Getreide zu fördern, insbesondere soweit diese die Lage des Nahrungsgetreides berühren;
 - b) im Interesse aller Mitglieder, insbesondere der Entwicklungsländer, die Ausweitung des internationalen Getreidehandels zu fördern und hierbei einen möglichst freien Handelsverkehr zu sichern, einschliesslich der Beseitigung von Handelshemmnissen sowie unlauteren und diskriminierenden Praktiken;
-- c) im Interesse aller Mitglieder möglichst weitgehend zur Stabilität der internationalen Getreidemärkte beizutragen, die Sicherheit der Weltversorgung mit Nahrungsmitteln zu erhöhen und zur Entwicklung der Länder beizutragen, deren Wirtschaft in hohem Mass von kommerziellen Getreideverkäufen abhängt, und
+- c) im Interesse aller Mitglieder möglichst weitgehend zur Stabilität der internationalen Getreidemärkte beizutragen, die Sicherheit der Weltversorgung mit Nahrungsmitteln zu erhöhen und zur Entwicklung der Länder beizutragen, deren Wirtschaft in hohem Mass von kommerziellen Getreideverkäufen abhängt; und
 - d) ein Forum für den Informationsaustausch und die Beratung über Besorgnisse der Mitglieder bezüglich des Getreidehandels zu schaffen.
 
 ###### Art. 2 Begriffsbestimmungen
@@ -107,8 +107,9 @@ Im Sinne dieses Übereinkommens ist ein Sondergeschäft ein Geschäft, das Bedin
 - b) Verkäufe, bei denen die Regierung des Ausfuhrmitglieds die Mittel für den Kauf von Getreide in Form eines zweckgebundenen Darlehens gewährt;
 - c) Verkäufe gegen Zahlungsmittel des Einfuhrmitglieds, die nicht transferierbar und weder in Zahlungsmittel noch in Waren zur Verwendung im Ausfuhrland konvertierbar oder austauschbar sind;
 - d) Verkäufe aufgrund von Handelsabkommen mit besonderen Zahlungsvereinbarungen, die Verrechnungskonten zum gegenseitigen Ausgleich von Guthaben durch Warenaustausch vorsehen, sofern nicht das beteiligte Ausfuhrmitglied und das beteiligte Einfuhrmitglied vereinbaren, dass der Verkauf als kommerzieller Verkauf gilt;
-- e) Tauschgeschäfte
-  - i) die das Ergebnis staatlicher Einflussnahme sind und bei denen Getreide zu anderen als zu üblichen Weltmarktpreisen ausgetauscht wird oder
+- e)
+  Tauschgeschäfte:
+  - i) die das Ergebnis staatlicher Einflussnahme sind und bei denen Getreide zu anderen als zu üblichen Weltmarktpreisen ausgetauscht wird, oder
   - ii) die im Rahmen eines staatlichen Kaufprogramms gefördert werden, sofern sich der Getreidekauf nicht aus einem Tauschgeschäft ergibt, bei dem das letzte Bestimmungsland nicht im ursprünglichen Tauschvertrag genannt war;
 - f) Getreideschenkungen oder Getreidekäufe, die mit Hilfe zweckgebundener Geldzuwendungen des Ausfuhrmitglieds erfolgen;
 - g) alle übrigen vom Rat bezeichneten Arten von Geschäften, die den Handelsusanzen nicht entsprechen, die von der Regierung eines beteiligten Mitglieds geschaffene Merkmale aufweisen.
@@ -131,10 +132,13 @@ Im Sinne dieses Übereinkommens ist ein Sondergeschäft ein Geschäft, das Bedin
 
 <sup>(2)</sup> Die Mitglieder stellen, soweit möglich, alle vom Rat benötigten Angaben über Angebot und Nachfrage auf dem Getreidesektor zur Verfügung und melden umgehend alle Änderungen in ihrer jeweiligen Getreidepolitik.
 
-<sup>(3)</sup> Für die Zwecke dieses Artikels
+<sup>(3)</sup>
 
-- a) übermitteln die Mitglieder dem Exekutivdirektor über die in kommerziellen Verkäufen und Käufen sowie in Sondergeschäften verwendeten Getreidemengen alle Angaben, die der Rat im Rahmen seiner Zuständigkeit benötigt; dazu gehören
-  - i) in Verbindung mit Sondergeschäften alle betreffenden Einzelheiten, die eine Klassifizierung nach Artikel 5 ermöglichen;
+Für die Zwecke dieses Artikels:
+
+- a)
+  übermitteln die Mitglieder dem Exekutivdirektor über die in kommerziellen Verkäufen und Käufen sowie in Sondergeschäften verwendeten Getreidemengen alle Angaben, die der Rat im Rahmen seiner Zuständigkeit benötigt; dazu gehören:
+  - i) in Verbindung mit Sondergeschäften alle betreffenden Einzelheiten, die eine Klassifizierung nach Artikel 5 ermöglichen,
   - ii) alle verfügbaren Angaben über Art, Klasse, Gradierung und Qualität des betreffenden Getreides;
 - b) übermitteln die Mitglieder, wenn sie Getreide ausführen, dem Exekutivdirektor alle Angaben über ihre Ausfuhrpreise, die der Rat benötigt;
 - c) erhält der Rat regelmässig Angaben über die jeweils üblichen Transportkosten für Getreide und melden die Mitglieder alle vom Rat benötigten zusätzlichen Angaben.
@@ -291,7 +295,9 @@ Der Rat kann jeden Nichtmitgliedstaat und jede zwischenstaatliche Organisation e
 
 <sup>(2)</sup> Die Rechtsstellung, Vorrechte und Immunitäten des Rates im Hoheitsgebiet des Vereinigten Königreichs bestimmen sich weiterhin nach dem am 28. November 1968 in London unterzeichneten Abkommen über den Sitz zwischen der Regierung des Vereinigten Königreichs Grossbritannien und Nordirland und dem Internationalen Weizenrat.
 
-<sup>(3)</sup> Das in Absatz 2 genannte Abkommen ist von diesem Übereinkommen unabhängig. Es endet jedoch
+<sup>(3)</sup>
+
+Das in Absatz 2 genannte Abkommen ist von diesem Übereinkommen unabhängig. Es endet jedoch:
 
 - a) durch Vereinbarung zwischen der Regierung des Vereinigten Königreichs Grossbritannien und Nordirland und dem Rat,
 - b) wenn der Sitz des Rates aus dem Vereinigten Königreich verlegt wird oder
@@ -551,4 +557,4 @@ Nahrungsmittelhilfe-Übereinkommen von 1999
 [^5]: AS 1996 2641
 [^6]: Organisation der Vereinten Nationen für Ernährung und Landwirtschaft.
 [^7]: Konferenz der Vereinten Nationen für Handel und Entwicklung.
-[^8]: Verlängert durch den Beschluss des Internationalen Getreiderats vom 13./14. Juni 2005 (AS 2005 2597) bis zum 30. Juni 2007, durch den Beschluss vom 11. Juni 2007 (AS 2007 3349) bis zum 30. Juni 2009, durch den Beschluss vom 8. Juni 2009 (AS 2009 5385) bis zum 30. Juni 2011, durch den Beschluss vom 6. Juni 2011 (AS 2011 3313) bis zum 30. Juni 2013, durch den Beschluss vom 10./11. Juni 2013 (AS 2013 2313) bis zum 30. Juni 2015, durch den Beschluss vom 8. Juni 2015 (AS 2015 2577) bis zum 30. Juni 2017, durch den Beschluss vom 5. Juni 2017 (AS 2017 3965) bis zum 30. Juni 2019, durch den Beschluss vom 10. Juni 2019 (AS 2019 3525) bis zum 30. Juni 2021, durch den Beschluss vom 7. Juni 2021 (AS 2021 557) bis zum 30. Juni 2023 und durch den Beschluss vom 14. Juni 2023 (AS 2023 540) bis zum 30. Juni 2025.
+[^8]: Verlängert durch den Beschluss des Internationalen Getreiderats vom 13./14. Juni 2005 (AS 2005 2597) bis zum 30. Juni 2007, durch den Beschluss vom 11. Juni 2007 (AS 2007 3349) bis zum 30. Juni 2009, durch den Beschluss vom 8. Juni 2009 (AS 2009 5385) bis zum 30. Juni 2011, durch den Beschluss vom 6. Juni 2011 (AS 2011 3313) bis zum 30. Juni 2013, durch den Beschluss vom 10./11. Juni 2013 (AS 2013 2313) bis zum 30. Juni 2015, durch den Beschluss vom 8. Juni 2015 (AS 2015 2577) bis zum 30. Juni 2017, durch den Beschluss vom 5. Juni 2017 (AS 2017 3965) bis zum 30. Juni 2019, durch den Beschluss vom 10. Juni 2019 (AS 2019 3525) bis zum 30. Juni 2021, durch den Beschluss vom 7. Juni 2021 (AS 2021 557) bis zum 30. Juni 2023, durch den Beschluss vom 14. Juni 2023 (AS 2023 540) bis zum 30. Juni 2025 und durch den Beschluss vom 12. Juni 2025 (AS 2025 543) bis zum 30. Juni 2027.
