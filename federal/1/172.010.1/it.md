@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/170"
 title: "Ordinanza del 25 novembre 1998 sull'organizzazione del Governo e dell'Amministrazione (OLOGA)"
 short: "OLOGA"
 lang: "it"
-version: "2025-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20250501/it/xml/fedlex-data-admin-ch-eli-cc-1999-170-20250501-it-xml-1.xml"
+version: "2025-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20250701/it/xml/fedlex-data-admin-ch-eli-cc-1999-170-20250701-it-xml-8.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sull’organizzazione del Governo e dell’Amministrazione
 
 (OLOGA)
 
-del 25 novembre 1998 (Stato 1° maggio 2025)
+del 25 novembre 1998 (Stato 1° luglio 2025)
 
 Il Consiglio federale svizzero,
 
@@ -1101,7 +1101,7 @@ L’Amministrazione federale consta delle seguenti unità amministrative:
 |  |  |  | 1.8 | Bundesamt für Cybersicherheit (BACS) Office fédéral de la cybersécurité (OFCS) Ufficio federale della cibersicurezza (UFCS) Uffizi federal da la cybersegirezza (UFCS) |  |
 |  |  | **2.** | **Unità amministrative dell’Amministrazione federale**<br>decentralizzata**:** |  |  |
 |  |  |  | 2.1 | Unità amministrative senza personalità giuridica autonome sul piano organizzativo: |  |
-|  |  |  |  | 2.1.1 | Unabhängige Aufsichtsbehörde über die nachrichtendienstlichen Tätigkeiten Autorité de surveillance indépendante des activités de renseignement Autorità di vigilanza indipendente sulle attività informative. |
+|  |  |  |  | 2.1.1 | Unabhängige Aufsichtsbehörde über die nachrichtendienstlichen Tätigkeiten (AB-ND) Autorité de surveillance indépendante des activités de renseignement (AS-Rens) Autorità di vigilanza indipendente sulle attività informative (AVI-AIn) Autoridad da surveglianza independenta davart las activitads d’informaziun (AS-AIn) |
 
 |  | V. | Eidgenössisches Finanzdepartement (EFD)<br>Département fédéral des finances (DFF)<br>Dipartimento federale delle finanze (DFF) <br>Departament federal da finanzas (DFF) |  |  |  |
 |---|---|---|---|---|---|
@@ -1172,8 +1172,8 @@ L’Amministrazione federale consta delle seguenti unità amministrative:
 |  |  |  |  | Nessuna |  |
 |  |  |  | **2.2** | **Enti, istituti e fondazioni autonomi sul piano giuridico:** |  |
 |  |  |  |  | 2.2.1 | Eidgenössisches Nuklearsicherheitsinspektorat (ENSI) Inspection fédérale de la sécurité nucléaire (IFSN) Ispettorato federale della sicurezza nucleare (IFSN) Inspecturat federal per la segirezza nucleara (IFSN) |
-|  |  |  |  | 2.2.2 | Stilllegungs- und Entsorgungsfonds für Kernanlagen Fonds de désaffectation et Fonds de gestion pour les installations nucléaires Fondo di disattivazione e Fondo di smaltimento per gli impianti nucleari Fond da serrada e fond da dismessa per ils implants nuclears |
-|  |  |  |  | 2.2.3 | Schweizerische Trassenvergabestelle <br>(Trassenvergabestelle) Service suisse d’attribution des sillons (Service d’attribution des sillons) Servizio svizzero di assegnazione delle tracce (Servizio di assegnazione delle tracce) Servetsch svizzer d’attribuziun dals trassés (Servetsch d’attribuziun dals trassés) |
+|  |  |  |  | 2.2.2 | Stilllegungs- und Entsorgungsfonds für Kernanlagen (STENFO) Fonds de désaffectation et Fonds de gestion pour les installations nucléaires (STENFO) Fondo di disattivazione e Fondo di smaltimento per gli impianti nucleari (STENFO) Fond da serrada e fond da dismessa per ils implants nuclears (STENFO) |
+|  |  |  |  | 2.2.3 | Schweizerische Trassenvergabestelle <br>(TVS) Service suisse d’attribution des sillons (SAS) Servizio svizzero di assegnazione delle tracce (SAT) Servetsch svizzer d’attribuziun dals trassés (SAT) |
 |  |  |  | **2.3** | **Società anonime con una partecipazione maggioritaria della Confederazione:** |  |
 |  |  |  |  | Nessuna |  |
 
@@ -1238,7 +1238,7 @@ Allegato 3
 
 # Attribuzione delle unità rese autonome al dipartimento con il più stretto legame ed esercizio congiunto con l’AFF dei diritti del proprietario
 
-| Unità resa autonoma | Dipartimento con il più stretto legame con l’unità resa autonoma e unità amministrativa competente | Esercizio congiunto dei diritti del proprietario |
+| Unità resa autonoma | Dipartimento con il più stretto legame <br>con l’unità resa autonoma <br>e unità amministrativa competente | Esercizio congiunto <br>dei diritti del proprietario |
 |---|---|---|
 | MNS | DFI (SG) |  |
 | Pro Helvetia | DFI (SG) |  |
@@ -1255,7 +1255,7 @@ Allegato 3
 | Identitas AG | DFI (SG) / DEFR (SG) |  |
 | Innosuisse | DEFR (SG) |  |
 | RUAG MRO Holding SA | DDPS (SG) | DFF (AFF) |
-| RUAG International Holding SA | DFF (AFF) |  |
+| RUAG International Holding SA | DDPS (SG) | DFF (AFF) |
 | Swisscom SA | DATEC (SG) | DFF (AFF) |
 | La Posta Svizzera SA | DATEC (SG) | DFF (AFF) |
 | FFS SA | DATEC (SG) | DFF (AFF) |

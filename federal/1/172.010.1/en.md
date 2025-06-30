@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/170"
 title: "Government and Administration Organisation Ordinance of 25 November 1998 (GAOO)"
 short: "GAOO"
 lang: "en"
-version: "2025-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20250501/en/xml/fedlex-data-admin-ch-eli-cc-1999-170-20250501-en-xml.xml"
+version: "2025-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20250701/en/xml/fedlex-data-admin-ch-eli-cc-1999-170-20250701-en-xml-7.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Government and<br>Administration Organisation Ordinance
 
 (GAOO)
 
-of 25 November 1998 (Status as of 1 May 2025)
+of 25 November 1998 (Status as of 1 July 2025)
 
 The Swiss Federal Council,
 
@@ -136,7 +136,7 @@ The Federal Chancellery shall maintain a continuously updated list of:
 
 <sup>2</sup> Public or private entities that have been created by statute and predominantly provide services of a monopolistic nature or perform economic or security supervisory tasks fall within the scope of the decentralised federal administration.
 
-<sup>3</sup> External providers of administrative tasks within the meaning of Article 2 paragraph 4 GAOA that predominantly provide services on the market are not part of the Federal Administration's. This also applies to private law entities which the Confederation supports with financial assistance or contributions under Article 3 of the Subsidies Act of 5 October 1990[^17] or in which it holds a minority interest.
+<sup>3</sup> External providers of administrative tasks within the meaning of Article 2 paragraph 4 GAOA that predominantly provide services on the market are not part of the Federal Administration’s. This also applies to private law entities which the Confederation supports with financial assistance or contributions under Article 3 of the Subsidies Act of 5 October 1990[^17] or in which it holds a minority interest.
 
 ###### Art. 7 Central Federal Administration (Art. 2 par. 1 and 2 as well as Art. 43 and 44 GAOA)
 
@@ -246,7 +246,7 @@ The establishment order shall have the following in particular as content:
 - i. If necessary, it regulates the relations of the commission with cantons, parties and other organisations.
 - j.[^27] It assigns the commission to the competent authority (a department or the Federal Chancellery) and designates the administrative office that provides the secretariat for the commission.
 - k.[^28] It names the body responsible for financing the extra-parliamentary commission.
-- l.[^29] It regulates the Commission's right to information in dealings with the Administration.
+- l.[^29] It regulates the Commission’s right to information in dealings with the Administration.
 - [tab] m.[^30] For extra-parliamentary commissions entrusted with supervisory or regulatory tasks, it contains the profile of requirements for their members.
 
 ###### Art. 8e<sup>bis</sup>[^31] Election of members
@@ -397,8 +397,8 @@ The extra-parliamentary administrative and executive commissions are subdivided 
 The social policy commissions shall be allocated to the following remuneration categories with regard to the remuneration of their members in accordance with the requirements for the members and with the tasks of the commission:
 
 - a. Category G3, if the commission’s activities require a high level of specific expertise from its members, namely if the members must be technical authorities in the commission’s field and possess knowledge that cannot be acquired at short notice;
-- b. Category G2, if the commission's activities require a high level of general expertise from its members and the commission has sovereign decision-making powers;
-- c. Category G1, if the commission's activities require a high level of general expertise from its members and the commission has advisory tasks.
+- b. Category G2, if the commission’s activities require a high level of general expertise from its members and the commission has sovereign decision-making powers;
+- c. Category G1, if the commission’s activities require a high level of general expertise from its members and the commission has advisory tasks.
 
 <sup>2</sup> The allocation of the social policy commissions to the compensation categories is regulated in Annex 2 number 1.[^55]
 
@@ -412,7 +412,7 @@ The social policy commissions shall be allocated to the following remuneration c
 
 <sup>3bis</sup>
 
-If the specific legislation or the establishment order requires a member of a commission to be independent of the industry whose activities fall within the commission's remit, and if this restricts the member in the exercise of his or her professional activities, the competent authority may:
+If the specific legislation or the establishment order requires a member of a commission to be independent of the industry whose activities fall within the commission’s remit, and if this restricts the member in the exercise of his or her professional activities, the competent authority may:
 
 - a. increase his or her daily allowance by a maximum of 50 per cent; in the case of the President, a daily allowance that has been increased in accordance with paragraph 3 shall be taken into account; and
 - b. pay the member a lump sum of no more than CHF 30,000 per year in addition to his or her daily allowance; the lump sums paid shall be shown and justified in the report on the general elections in accordance with Article *8h* paragraph 3.[^57]
@@ -431,10 +431,10 @@ If the specific legislation or the establishment order requires a member of a co
 
 The market policy commissions shall be allocated to the following compensation categories with regard to the compensation of their members depending on the impact of the results of their work:
 
-- a. Category M3, if the results of the commission's work have an impact on the national economy as a whole;
-- b. Category M2/A, if the results of the commission's work have an influence on an entire industry;
-- c. Category M2/B, if the results of the commission's work have an influence on an entire industry, but the commission only supports the functioning of a market and does not supervise it;
-- d. Category M1, if the results of the commission's work have an influence on an industrial sector or if the commission performs tasks involving arbitration.
+- a. Category M3, if the results of the commission’s work have an impact on the national economy as a whole;
+- b. Category M2/A, if the results of the commission’s work have an influence on an entire industry;
+- c. Category M2/B, if the results of the commission’s work have an influence on an entire industry, but the commission only supports the functioning of a market and does not supervise it;
+- d. Category M1, if the results of the commission’s work have an influence on an industrial sector or if the commission performs tasks involving arbitration.
 
 <sup>2</sup> The allocation of the market policy commissions to the remuneration categories is regulated in Annex 2 paragraph 2.[^59]
 
@@ -555,7 +555,7 @@ Essential interests in accordance with paragraph 1 are affected in particular if
 
 <sup>2</sup>
 
-The Federal Council's plans comprise:
+The Federal Council’s plans comprise:
 
 - a. general plans that encompass all federal policy fields; these include government policy guidelines pursuant to Article 18 and the annual objectives of the Federal Council pursuant to Article 19 as sectoral plans and financial plans pursuant to the Financial Budget Act of 6 October 1989[^69] and the Financial Budget Ordinance of 11 June 1990[^70];
 - b. specific plans for individual federal policy fields or parts thereof;
@@ -577,15 +577,15 @@ The Federal Council's plans comprise:
 
 ###### Art. 19 Annual objectives of the Federal Council (Art. 51 GAOA)
 
-<sup>1</sup> The annual objectives of the Federal Council shall set out the main features of the government's activities for the coming year, specify aims and measures and designate the business to be approved for submission to the Federal Assembly.
+<sup>1</sup> The annual objectives of the Federal Council shall set out the main features of the government’s activities for the coming year, specify aims and measures and designate the business to be approved for submission to the Federal Assembly.
 
-<sup>2</sup> The annual objectives form a basis for the Federal Council's business planning in accordance with Article 2, for controlling in accordance with Article 21, for supervision in accordance with Section 5 and for annual business reporting in accordance with Article 45 of the Parliamentary Procedure Act of 23 March 1962[^73] (ParlPA).
+<sup>2</sup> The annual objectives form a basis for the Federal Council’s business planning in accordance with Article 2, for controlling in accordance with Article 21, for supervision in accordance with Section 5 and for annual business reporting in accordance with Article 45 of the Parliamentary Procedure Act of 23 March 1962[^73] (ParlPA).
 
 ###### Art. 20 Annual objectives of the departments and the Federal Chancellery (Art. 51 GAOA)
 
 <sup>1</sup> The departments and the Federal Chancellery shall coordinate their annual objectives with the Federal Council’s plans and submit them to the Federal Council for approval.
 
-<sup>2</sup> They shall report on their activities as part of the Federal Council's annual business report in accordance with Article 45 ParlPA[^74].
+<sup>2</sup> They shall report on their activities as part of the Federal Council’s annual business report in accordance with Article 45 ParlPA[^74].
 
 ###### Art. 21 Controlling
 
@@ -593,7 +593,7 @@ The Federal Council's plans comprise:
 
 <sup>2</sup> The Federal Council shall be supported in its controlling by the Federal Chancellery and the Federal Department of Finance. They shall work with the departments.
 
-<sup>3</sup> The departments are responsible for controlling in their area. They shall coordinate their controlling with the Federal Council's controlling.
+<sup>3</sup> The departments are responsible for controlling in their area. They shall coordinate their controlling with the Federal Council’s controlling.
 
 ###### Art. 22[^75] Records of administrative activities
 
@@ -642,9 +642,9 @@ The requirement for two signatures does not apply to:
 
 ###### Art. 23 Responsibilities[^83]
 
-<sup>1</sup> The Federal Chancellery, in cooperation with the departments, shall be responsible for informing the Federal Assembly, the cantons and the public about the Federal Council’s decisions, intentions and measures. It shall attend to the required planning and draw up principles for the Federal Council's communication policy.
+<sup>1</sup> The Federal Chancellery, in cooperation with the departments, shall be responsible for informing the Federal Assembly, the cantons and the public about the Federal Council’s decisions, intentions and measures. It shall attend to the required planning and draw up principles for the Federal Council’s communication policy.
 
-<sup>2</sup> The departments and the Federal Chancellery shall be responsible for internal and external information and communication on their business. They shall place these in the overall context of the Federal Council's communication policy. They shall regulate the information tasks of the units subordinate to them.
+<sup>2</sup> The departments and the Federal Chancellery shall be responsible for internal and external information and communication on their business. They shall place these in the overall context of the Federal Council’s communication policy. They shall regulate the information tasks of the units subordinate to them.
 
 <sup>3</sup> The Federal Chancellery, in cooperation with the Conference of Information Services, shall be responsible for the coordination of information and communication and may issue directives for this purpose.
 
@@ -714,13 +714,13 @@ Administrative units may suppress contributions in their profiles provided:
 
 <sup>1</sup> The Federal Council shall act as the owner and carry out the associated supervision and control in relation to the autonomous units in accordance with Article 8 paragraph 5 GAOA as a whole.
 
-<sup>2</sup> The department with the closest relevance to the field in question shall exercise supervision on behalf of the Federal Council, exercise the owner's rights and serve as the contact for the management bodies of the autonomous units. In the case of autonomous units of major importance for the federal budget, it shall exercise the ownership rights jointly with the FFA. The departments to which the autonomous units are allocated and the units for which joint exercise of ownership rights with the FFA applies are listed in Annex 3.
+<sup>2</sup> The department with the closest relevance to the field in question shall exercise supervision on behalf of the Federal Council, exercise the owner’s rights and serve as the contact for the management bodies of the autonomous units. In the case of autonomous units of major importance for the federal budget, it shall exercise the ownership rights jointly with the FFA. The departments to which the autonomous units are allocated and the units for which joint exercise of ownership rights with the FFA applies are listed in Annex 3.
 
 <sup>3</sup> If other departments and administrative units have a connection with the field for which an autonomous unit is responsible, they shall be consulted in relation to fulfilling the tasks in accordance with paragraph 2.
 
 <sup>4</sup> The General Secretariat of the Department shall be responsible for fulfilling the tasks in accordance with paragraph 2. The Department may delegate responsibility in writing to a state secretariat or a federal office provided there are no conflicts of interest, in particular with regard to regulation, technical supervision, appointment and subsidisation.
 
-<sup>5</sup> The FFA shall draw up the principles for the supervision and management of the federal government's autonomous units (public corporate governance) and shall ensure the coordination of reporting. In doing so, it shall work with the departments and administrative units concerned.
+<sup>5</sup> The FFA shall draw up the principles for the supervision and management of the federal government’s autonomous units (public corporate governance) and shall ensure the coordination of reporting. In doing so, it shall work with the departments and administrative units concerned.
 
 ###### Art. 25 Control (Art. 8 paras. 3 and 4 GAOA)
 
@@ -865,7 +865,7 @@ In non-contentious cases, the Department shall grant approval within two months 
 
 <sup>1</sup> If the Department comes to the conclusion that approval may not be granted because the enactment is contrary to federal law or may only be granted with reservations, it shall take an interim decision within two months of submission. It shall submit the decision to the canton with a brief statement of the reasons and set a deadline for the canton to comment.
 
-<sup>2</sup> If the Department concludes on the basis of the canton's opinion that there is no violation of federal law, it shall grant approval within two months of receipt of the canton's opinion.
+<sup>2</sup> If the Department concludes on the basis of the canton’s opinion that there is no violation of federal law, it shall grant approval within two months of receipt of the canton’s opinion.
 
 <sup>3</sup> Otherwise, the Department shall submit the item of business to the Federal Council within two months with a request for approval with reservation or for refusal of approval.
 
@@ -943,7 +943,7 @@ The departments and the Federal Chancellery shall issue rules of procedure for t
 
 ###### Art. 30 Directives and working aids
 
-<sup>1</sup> The Federal Council, the General Secretaries' Conference, the departments and the Federal Chancellery shall ensure the proper functioning of the administration by issuing directives and working aids.
+<sup>1</sup> The Federal Council, the General Secretaries’ Conference, the departments and the Federal Chancellery shall ensure the proper functioning of the administration by issuing directives and working aids.
 
 <sup>2</sup>
 
@@ -1035,10 +1035,10 @@ The Federal Administration consists of the following administrative units:
 
 | B. | Departemente <br>Départements <br>Dipartimenti <br>Departaments<br>Departments |  |  |  |
 |---|---|---|---|---|
-|  | I. | Eidgenössisches Departement für auswärtige Angelegenheiten (EDA) <br>Département fédéral des affaires étrangères (DFAE) <br>Dipartimento federale degli affari esteri (DFAE) <br>Departament federal d'affars exteriurs (DFAE)<br>Federal Department of Foreign Affairs (FDFA) |  |  |
+|  | I. | Eidgenössisches Departement für auswärtige Angelegenheiten (EDA) <br>Département fédéral des affaires étrangères (DFAE) <br>Dipartimento federale degli affari esteri (DFAE) <br>Departament federal d’affars exteriurs (DFAE)<br>Federal Department of Foreign Affairs (FDFA) |  |  |
 |  |  | **1.** | **Administrative units of the**central**Federal Administration:** |  |
 |  |  |  | 1.1 | Generalsekretariat (GS-EDA) Secrétariat général (SG-DFAE) Segreteria generale (SG-DFAE) Secretariat general (SG-DFAE) General Secretariat (GS-FDFA) |
-|  |  |  | 1.2 | Staatssekretariat EDA (STS-EDA) Secrétariat d’Etat du DFAE (SEE-DFAE) Segreteria di Stato del DFAE (SES-DFAE) Secretariat da stadi dal DFAE (SES-DFAE) FDFA State Secretariat (FDFA STS) |
+|  |  |  | 1.2 | Staatssekretariat EDA (STS-EDA) Secrétariat d’Etat du DFAE (SEE-DFAE) Segreteria di Stato del DFAE (SES-DFAE) Secretariat da stadi dal DFAE (SES-DFAE) FDFA State Secretariat (FDFA-STS) |
 |  |  |  | 1.3 | *Repealed* |
 |  |  |  | 1.4 | Direktion für Völkerrecht (DV) Direction du droit international public (DDIP) Direzione del diritto internazionale pubblico (DDIP) Direcziun da dretg internaziunal public (DDIP) Directorate of International Law (DIL) |
 |  |  |  | 1.5 | Direktion für Entwicklung und Zusammenarbeit (DEZA) Direction du développement et de la coopération (DDC) Direzione dello sviluppo e della cooperazione (DSC) Direcziun da svilup e da cooperaziun (DSC) Swiss Agency for Development and Cooperation (SDC) |
@@ -1048,17 +1048,17 @@ The Federal Administration consists of the following administrative units:
 |  |  | **2.** | **Administrative units of the**decentralised**Federal Administration:** |  |
 |  |  |  |  | None |
 
-|  | II. | Eidgenössisches Departement des Innern (EDI) <br>Département fédéral de l’intérieur (DFI) <br>Dipartimento federale dell'interno (DFI) <br>Departament federal da l'intern (DFI)<br>Federal Department of Home Affairs (FDHA) |  |  |  |
+|  | II. | Eidgenössisches Departement des Innern (EDI) <br>Département fédéral de l’intérieur (DFI) <br>Dipartimento federale dell’interno (DFI) <br>Departament federal da l’intern (DFI)<br>Federal Department of Home Affairs (FDHA) |  |  |  |
 |---|---|---|---|---|---|
 |  |  | **1.** | **Administrative units of the**central**Federal Administration:** |  |  |
 |  |  |  | 1.1 | Generalsekretariat (GS-EDI) Secrétariat général (SG-DFI) Segreteria generale (SG-DFI) Secretariat general (SG-DFI) General Secretariat (GS-FDHA) |  |
-|  |  |  | 1.2 | Eidgenössisches Büro für die Gleichstellung von Frau und Mann (EBG) Bureau fédéral de l'égalité entre femmes et hommes (BFEG) Ufficio federale per l'uguaglianza fra donna e uomo (UFU) Uffizi federal per l'egualitad tranter dunna ed um (UFEG) Federal Office for Gender Equality (FOGE) |  |
+|  |  |  | 1.2 | Eidgenössisches Büro für die Gleichstellung von Frau und Mann (EBG) Bureau fédéral de l’égalité entre femmes et hommes (BFEG) Ufficio federale per l’uguaglianza fra donna e uomo (UFU) Uffizi federal per l’egualitad tranter dunna ed um (UFEG) Federal Office for Gender Equality (FOGE) |  |
 |  |  |  | 1.3 | Bundesamt für Kultur (BAK) Office fédéral de la culture (OFC) Ufficio federale della cultura (UFC) Uffizi federal da cultura (UFC) Federal Office of Culture (FOC) |  |
 |  |  |  | 1.4 | Schweizerisches Bundesarchiv (BAR) Archives fédérales suisses (AFS) Archivio federale svizzero (AFS) Archiv federal svizzer (AFS) Swiss Federal Archives (SFA) |  |
 |  |  |  | 1.5 | Bundesamt für Meteorologie und Klimatologie (MeteoSchweiz) Office fédéral de météorologie et de climatologie (MétéoSuisse) Ufficio federale di meteorologia e climatologia (MeteoSvizzera) Uffizi federal per meteorologia e climatologia (MeteoSvizra) Federal Office of Meteorology and Climatology (MeteoSwiss) |  |
 |  |  |  | 1.6 | Bundesamt für Gesundheit (BAG) Office fédéral de la santé publique (OFSP) Ufficio federale della sanità pubblica (UFSP) Uffizi federal da sanadad publica (UFSP) Federal Office of Public Health (FOPH) |  |
-|  |  |  | 1.7 | Bundesamt für Statistik (BFS) Office fédéral de la statistique (OFS) Ufficio federale di statistica (UST) Uffizi federal da statistica (UST) Federal Statistical Office (SO) |  |
-|  |  |  | 1.8 | Bundesamt für Sozialversicherungen (BSV) Office fédéral des assurances sociales (OFAS) Ufficio federale delle assicurazioni sociali (UFAS) Uffizi federal d'assicuranzas socialas (UFAS) Federal Social Insurance Office (FSIO) |  |
+|  |  |  | 1.7 | Bundesamt für Statistik (BFS) Office fédéral de la statistique (OFS) Ufficio federale di statistica (UST) Uffizi federal da statistica (UST) Federal Statistical Office (FSO) |  |
+|  |  |  | 1.8 | Bundesamt für Sozialversicherungen (BSV) Office fédéral des assurances sociales (OFAS) Ufficio federale delle assicurazioni sociali (UFAS) Uffizi federal d’assicuranzas socialas (UFAS) Federal Social Insurance Office (FSIO) |  |
 |  |  |  | 1.9 | Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV) Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV) Ufficio federale della sicurezza alimentare e di veterinaria (USAV) Uffizi federal da segirezza alimentara e fatgs veterinars (USAV) Federal Food Safety and Veterinary Office (FSVO) |  |
 |  |  | **2.** | **Administrative units of the**decentralised**Federal Administration:** |  |  |
 |  |  |  | **2.1** | **Organisationally independent administrative units without legal personality:** |  |
@@ -1067,7 +1067,7 @@ The Federal Administration consists of the following administrative units:
 |  |  |  |  | 2.2.1 | Schweizerisches Nationalmuseum (SNM) Musée national suisse (MNS) Museo nazionale svizzero (MNS) Museum naziunal svizzer (MNS) Swiss National Museum (SNM) |
 |  |  |  |  | 2.2.2 | Pro Helvetia Pro Helvetia Pro Helvetia Pro Helvetia Pro Helvetia |
 |  |  |  |  | 2.2.3 | Schweizerisches Heilmittelinstitut (Swissmedic) Institut suisse des produits thérapeutiques (Swissmedic) Istituto svizzero per gli agenti terapeutici (Swissmedic) Institut svizzer per products terapeutics (Swissmedic) Swiss Agency for Therapeutic Products (Swissmedic) |
-|  |  |  |  | 2.2.4 | Ausgleichfonds AHV/IV/EO (Compenswiss) Fonds de compensation AVS/AI/APG (compenswiss) Fondi die compensazione AVS/AI/IPG (compenswiss) Fonds da cumpensaziun AVS/AI/UCG (compenswiss) Social Security Funds AHV/IV/EO (Compenswiss) |
+|  |  |  |  | 2.2.4 | Ausgleichfonds AHV/IV/EO (Compenswiss) Fonds de compensation AVS/AI/APG (compenswiss) Fondi die compensazione AVS/AI/IPG (compenswiss) Fonds da cumpensaziun AVS/AI/UCG (compenswiss) Social Security Funds AHV/IV/EO (compenswiss) |
 |  |  |  | **2.3** | **Companies limited by shares in which the Confederation holds a majority stake:** |  |
 |  |  |  |  |  | None |
 
@@ -1077,7 +1077,7 @@ The Federal Administration consists of the following administrative units:
 |  |  |  | 1.1 | Generalsekretariat (GS-EJPD) Secrétariat général (SG-DFJP) Segreteria generale (SG-DFGP) Secretariat general (SG-DFGP) General Secretariat (GS-FDJP) |  |
 |  |  |  | 1.2 | Bundesamt für Justiz (BJ) Office fédéral de la justice (OFJ) Ufficio federale di giustizia (UFG) Uffizi federal da giustia (UFG) Federal Office of Justice (FOJ) |  |
 |  |  |  | 1.3 | Bundesamt für Polizei (fedpol) Office fédéral de la police (fedpol) Ufficio federale di polizia (fedpol) Uffizi federal da polizia (fedpol) Federal Office of Police (fedpol) |  |
-|  |  |  | 1.4 | Staatssekretariat für Migration (SEM) Secrétariat d'Etat aux migrations (SEM) Segreteria di Stato della migrazione (SEM) Secretariat da stadi per migraziun (SEM) State Secretariat for Migration (SEM) |  |
+|  |  |  | 1.4 | Staatssekretariat für Migration (SEM) Secrétariat d’Etat aux migrations (SEM) Segreteria di Stato della migrazione (SEM) Secretariat da stadi per migraziun (SEM) State Secretariat for Migration (SEM) |  |
 |  |  | **2.** | **Administrative units of the**decentralised**Federal Administration:** |  |  |
 |  |  |  | **2.1** | **Organisationally independent administrative units without legal personality:** |  |
 |  |  |  |  | 2.1.1 | *Repealed* |
@@ -1096,93 +1096,92 @@ The Federal Administration consists of the following administrative units:
 |  |  | **1.** | **Administrative units of the**central**Federal Administration:** |  |  |
 |  |  |  | 1.1 | Generalsekretariat (GS-VBS) Secrétariat général (SG-DDPS) Segreteria generale (SG-DDPS) Secretariat general (SG-DDPS) General Secretariat (GS-DDPS) |  |
 |  |  |  | 1.1*a* | Staatssekretariat für Sicherheitspolitik (SEPOS) Secrétariat d’État à la politique de sécurité (SEPOS) Segreteria di Stato della politica di sicurezza (SEPOS) Secretariat da stadi per la politica da segirezza (SEPOS) State Secretariat for Security Policy (SEPOS) |  |
-|  |  |  | 1.2 | Nachrichtendienst des Bundes (NDB) Service de renseignement de la Confédération (SRC) Servizio delle attività informative della Confederazione (SIC) Servetsch d'infurmaziun da la Confederaziun (SIC) Federal Intelligence Service (FIS) |  |
-|  |  |  | 1.3 | Oberauditorat (OA) Office de l'auditeur en chef (OAC) Ufficio dell'uditore in capo (UUC) Auditorat superiur (AS) Office of the Armed Force Attorney General (OAFAG) |  |
+|  |  |  | 1.2 | Nachrichtendienst des Bundes (NDB) Service de renseignement de la Confédération (SRC) Servizio delle attività informative della Confederazione (SIC) Servetsch d’infurmaziun da la Confederaziun (SIC) Federal Intelligence Service (FIS) |  |
+|  |  |  | 1.3 | Oberauditorat (OA) Office de l’auditeur en chef (OAC) Ufficio dell’uditore in capo (UUC) Auditorat superiur (AS) Office of the Armed Force Attorney General (OAFAG) |  |
 |  |  |  | 1.4 | Gruppe Verteidigung Groupement Défense Aggruppamento Difesa Gruppa da defensiun Defence Group |  |
-|  |  |  |  | 1.4.1 | Armeestab (A Stab) État-major de l'armée (EM A) Stato maggiore dell'esercito (SM Es) Stab da l'armada (StA) Armed Forces Staff (AFS) |
-|  |  |  |  | 1.4.2 | Kommando Operationen (Kdo Op) Commandement des opérations (Cdmt Op) Comando Operazioni (Cdo Op) Commando d'operaziuns (Cdo Op) Joint Operations Command (JOC) |
-|  |  |  |  | 1.4.3 | Logistikbasis der Armee (LBA) Base logistique de l'armée (BLA) Base logistica dell'esercito (BLEs) Basa da logistica da l'armada (BLA) Armed Forces Logistics Organisation (AFLO) |
+|  |  |  |  | 1.4.1 | Armeestab (A Stab) État-major de l’armée (EM A) Stato maggiore dell’esercito (SM Es) Stab da l’armada (StA) Armed Forces Staff (AFS) |
+|  |  |  |  | 1.4.2 | Kommando Operationen (Kdo Op) Commandement des opérations (Cdmt Op) Comando Operazioni (Cdo Op) Commando d’operaziuns (Cdo Op) Joint Operations Command (JOC) |
+|  |  |  |  | 1.4.3 | Logistikbasis der Armee (LBA) Base logistique de l’armée (BLA) Base logistica dell’esercito (BLEs) Basa da logistica da l’armada (BLA) Armed Forces Logistics Organisation (AFLO) |
 |  |  |  |  | 1.4.4 | Kommando Cyber (Kdo Cy) Commandement Cyber (cdmt Cyber) Comando Ciber (Cdo Ci) Commando Cyber (Cdo Cy) Armed Forces Cyber Command (AFCC) |
-|  |  |  |  | 1.4.5 | Kommando Ausbildung (Kdo Ausb) Commandement de l'instruction (Cdmt Instr) Comando Istruzione (Cdo Istr) Commando d'instrucziun (Cdo Instr) Training and Education Command (TEC) |
-|  |  |  | 1.5 | Bundesamt für Rüstung (armasuisse) Office fédéral de l'armement (armasuisse) Ufficio federale dell'armamento (armasuisse) Uffizi federal da l'armament (armasuisse) Federal Office for Defence Procurement (armasuisse) |  |
+|  |  |  |  | 1.4.5 | Kommando Ausbildung (Kdo Ausb) Commandement de l’instruction (Cdmt Instr) Comando Istruzione (Cdo Istr) Commando d’instrucziun (Cdo Instr) Training and Education Command (TEC) |
+|  |  |  | 1.5 | Bundesamt für Rüstung (armasuisse) Office fédéral de l’armement (armasuisse) Ufficio federale dell’armamento (armasuisse) Uffizi federal da l’armament (armasuisse) Federal Office for Defence Procurement (armasuisse) |  |
 |  |  |  | 1.5*a* | Bundesamt für Landestopografie (swisstopo) Office fédéral de topographie (swisstopo) Ufficio federale di topografia (swisstopo) Uffizi federal da topografia (swisstopo) Federal Office of Topography (swisstopo) |  |
 |  |  |  | 1.6 | Bundesamt für Bevölkerungsschutz (BABS) Office fédéral de la protection de la population (OFPP) Ufficio federale della protezione della popolazione (UFPP) Uffizi federal da protecziun da la populaziun (UFPP) Federal Office for Civil Protection (FOCP) |  |
 |  |  |  | 1.7 | Bundesamt für Sport (BASPO) Office fédéral du sport (OFSPO) Ufficio federale dello sport (UFSPO) Uffizi federal da sport (UFSPO) Federal Office of Sport (FOSPO) |  |
 |  |  |  | 1.8 | Bundesamt für Cybersicherheit (BACS) Office fédéral de la cybersécurité (OFCS) Ufficio federale della cibersicurezza (UFCS) Uffizi federal da la cybersegirezza (UFCS) National Cyber Security Centre (NCSC) |  |
 |  |  | **2.** | **Administrative units of the**decentralised**Federal Administration:** |  |  |
 |  |  |  | 2.1 | Organisationally independent administrative units without legal personality: |  |
-|  |  |  |  | 2.1.1 | Unabhängige Aufsichtsbehörde über die nachrichtendienstlichen Tätigkeiten Autorité de surveillance indépendante des activités de renseignement Autorità de vigilanza indipendente sulle attività informative Autoridad da surveglianza independenta davart las activitads d'informaziun Independent Oversight Authority for Intelligence Activities |
+|  |  |  |  | 2.1.1 | Unabhängige Aufsichtsbehörde über die nachrichtendienstlichen Tätigkeiten (AB-ND) Autorité de surveillance indépendante des activités de renseignement (AS-Rens) Autorità de vigilanza indipendente sulle attività informative (AVI-AIn) Autoridad da surveglianza independenta davart las activitads d’informaziun (AS-AIn) Independent Oversight Authority for Intelligence Activities (OA-IA) |
 
 |  | V. | Eidgenössisches Finanzdepartement (EFD) <br>Département fédéral des finances (DFF) <br>Dipartimento federale delle finanze (DFF) <br>Departament federal da finanzas (DFF)<br>Federal Department of Finance (FDF) |  |  |  |
 |---|---|---|---|---|---|
 |  |  | **1.** | **Administrative units of the**central**Federal Administration:** |  |  |
 |  |  |  | 1.1 | Generalsekretariat (GS-EFD) Secrétariat général (SG-DFF) Segreteria generale (SG-DFF) Secretariat general (SG-DFF) General Secretariat (GS-FDF) |  |
-|  |  |  | 1.2 | Staatssekretariat für internationale Finanzfragen (SIF) Secrétariat d'Etat aux questions financières internationales (SFI) Segreteria di Stato per le questioni finanziarie internazionali (SFI) Secretariat da stadi per dumondas finanzialas internaziunalas (SFI) State Secretariat for International Finance (SIF) |  |
+|  |  |  | 1.2 | Staatssekretariat für internationale Finanzfragen (SIF) Secrétariat d’Etat aux questions financières internationales (SFI) Segreteria di Stato per le questioni finanziarie internazionali (SFI) Secretariat da stadi per dumondas finanzialas internaziunalas (SFI) State Secretariat for International Finance (SIF) |  |
 |  |  |  | 1.3 | Eidgenössische Finanzverwaltung (EFV) Administration fédérale des finances (AFF) Amministrazione federale delle finanze (AFF) Administraziun federala da finanzas (AFF) Federal Finance Administration (FFA) |  |
 |  |  |  | 1.4 | Eidgenössisches Personalamt (EPA) Office fédéral du personnel (OFPER) Ufficio federale del personale (UFPER) Uffizi federal da persunal (UFPER) Federal Office of Personnel (FOPER) |  |
 |  |  |  | 1.5 | Eidgenössische Steuerverwaltung (ESTV) Administration fédérale des contributions (AFC) Amministrazione federale delle contribuzioni (AFC) Administraziun federala da taglia (AFT) Federal Tax Administration (FTA) |  |
 |  |  |  | 1.6 | Bundesamt für Zoll und Grenzsicherheit (BAZG) Office fédéral de la douane et de la sécurité des frontières (OFDF) Ufficio federale della dogana e della sicurezza dei confini (UDSC) Uffizi federal da la duana e da la segirezza dals cunfins (UDSC) Federal Office for Customs and Border Security (FOCBS) |  |
-|  |  |  | 1.7 | Bundesamt für Informatik und Telekommunikation (BIT) Office fédéral de l'informatique et de la télécommunication (OFIT) Ufficio federale dell'informatica e della telecomunicazione (UFIT) Uffizi federal d'informatica e da telecommunicaziun (UFIT) Federal Office of Information Technology, Systems and Telecommunication (FOITT) |  |
+|  |  |  | 1.7 | Bundesamt für Informatik und Telekommunikation (BIT) Office fédéral de l’informatique et de la télécommunication (OFIT) Ufficio federale dell’informatica e della telecomunicazione (UFIT) Uffizi federal d’informatica e da telecommunicaziun (UFIT) Federal Office of Information Technology, Systems and Telecommunication (FOITT) |  |
 |  |  |  | 1.8 | Bundesamt für Bauten und Logistik (BBL) Office fédéral des constructions et de la logistique (OFCL) Ufficio federale delle costruzioni e della logistica (UFCL) Uffizi federal per edifizis e logistica (UFEL) Federal Office for Buildings and Logistics (FOBL) |  |
 |  |  |  | 1.9 | *Repealed* |  |
 |  |  | **2.** | **Administrative units of the**decentralised**Federal Administration:** |  |  |
 |  |  |  | **2.1** | **Organisationally independent administrative units without legal personality:** |  |
 |  |  |  |  | 2.1.1 | Eidgenössische Finanzkontrolle (EFK) Contrôle fédéral des finances (CDF) Controllo federale delle finanze (CDF) Controlla federala da finanzas (CDF) Swiss Federal Audit Office (SFAO) |
 |  |  |  | **2.2** | **Legally dependent corporations, institutions and foundations:** |  |
-|  |  |  |  | 2.2.1 | Eidgenössische Finanzmarktaufsicht (FINMA) |
-|  |  |  |  |  | Autorité fédérale de surveillance des marchés financiers (FINMA) Autorità federale di vigilanza sui mercati finanziari (FINMA) Autoritad federala per la surveglianza dals martgads da finanzas (FINMA) Swiss Federal Financial Market Supervisory Authority (FINMA) |
+|  |  |  |  | 2.2.1 | Eidgenössische Finanzmarktaufsicht (FINMA) Autorité fédérale de surveillance des marchés financiers (FINMA) Autorità federale di vigilanza sui mercati finanziari (FINMA) Autoritad federala per la surveglianza dals martgads da <br>finanzas (FINMA) Swiss Federal Financial Market Supervisory Authority (FINMA) |
 |  |  |  |  | 2.2.2 | Pensionskasse des Bundes (PUBLICA) Caisse fédérale de pensions (PUBLICA) Cassa pensioni della Confederazione (PUBLICA) Cassa federala da pensiun (PUBLICA) Swiss Federal Pension Fund (PUBLICA) |
 |  |  |  | **2.3** | **Companies limited by shares in which the Confederation holds a majority stake:** |  |
 |  |  |  |  | None |  |
 
-|  | VI. | Eidgenössisches Departement für Wirtschaft, <br>Bildung und Forschung (WBF) <br>Département fédéral de l’économie, de la formation et <br>de la recherche (DEFR) <br>Dipartimento federale dell'economia, della formazione e <br>della ricerca (DEFR) <br>Departament federal d'economia, furmaziun e retschertga (DEFR)<br>Federal Department of Economic Affairs, Education and Research (EAER) |  |  |  |
+|  | VI. | Eidgenössisches Departement für Wirtschaft, <br>Bildung und Forschung (WBF) <br>Département fédéral de l’économie, de la formation et <br>de la recherche (DEFR) <br>Dipartimento federale dell’economia, della formazione e <br>della ricerca (DEFR) <br>Departament federal d’economia, furmaziun e retschertga (DEFR)<br>Federal Department of Economic Affairs, Education and Research (EAER) |  |  |  |
 |---|---|---|---|---|---|
 |  |  | **1.** | **Administrative units of the**central**Federal Administration:** |  |  |
 |  |  |  | 1.1 | Generalsekretariat (GS-WBF) Secrétariat général (SG-DEFR) Segreteria generale (SG-DEFR) Secretariat general (SG-DEFR) General Secretariat (GS-EAER) |  |
 |  |  |  | 1.2 | Preisüberwachung (PUE) Surveillance des prix (SPR) Sorveglianza dei prezzi (SPR) Surveglianza dals pretschs (SPR) Office of the Price Supervisor (PRS) |  |
-|  |  |  | 1.3 | Staatssekretariat für Wirtschaft (SECO) Secrétariat d'Etat à l'économie (SECO) Segreteria di Stato dell'economia (SECO) Secretariat da stadi per l'economia (SECO) State Secretariat for Economic Affairs (SECO) |  |
-|  |  |  | 1.4 | Staatssekretariat für Bildung, Forschung und Innovation (SBFI) Secrétariat d'Etat à la formation, à la recherche et à l'innovation (SEFRI) Segreteria di Stato per la formazione, la ricerca e l'innovazione (SEFRI) Secretariat da stadi per furmaziun, retschertga ed innovaziun (SEFRI) State Secretariat for Education, Research and Innovation (SERI) |  |
-|  |  |  | 1.5 | Bundesamt für Landwirtschaft (BLW) Office fédéral de l'agriculture (OFAG) Ufficio federale dell'agricoltura (UFAG) Uffizi federal d'agricultura (UFAG) Federal Office for Agriculture (FOAG) |  |
+|  |  |  | 1.3 | Staatssekretariat für Wirtschaft (SECO) Secrétariat d’Etat à l’économie (SECO) Segreteria di Stato dell’economia (SECO) Secretariat da stadi per l’economia (SECO) State Secretariat for Economic Affairs (SECO) |  |
+|  |  |  | 1.4 | Staatssekretariat für Bildung, Forschung und Innovation (SBFI) Secrétariat d’Etat à la formation, à la recherche et à l’innovation (SEFRI) Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI) Secretariat da stadi per furmaziun, retschertga ed innovaziun (SEFRI) State Secretariat for Education, Research and Innovation (SERI) |  |
+|  |  |  | 1.5 | Bundesamt für Landwirtschaft (BLW) Office fédéral de l’agriculture (OFAG) Ufficio federale dell’agricoltura (UFAG) Uffizi federal d’agricultura (UFAG) Federal Office for Agriculture (FOAG) |  |
 |  |  |  | 1.6 | *Repealed* |  |
-|  |  |  | 1.7 | Bundesamt für wirtschaftliche Landesversorgung (BWL) Office fédéral pour l'approvisionnement économique du pays (OFAE) Ufficio federale per l'approvvigionamento economico del Paese (UFAE) Uffizi federal per il provediment economic dal pajais (UFPE) Federal Office for National Economic Supply (FONES) |  |
-|  |  |  | 1.8 | Bundesamt für Wohnungswesen (BWO) Office fédéral du logement (OFL) Ufficio federale delle abitazioni (UFAB) Uffizi federal d'abitaziuns (UFAB) Federal Office for Housing (FOH) |  |
+|  |  |  | 1.7 | Bundesamt für wirtschaftliche Landesversorgung (BWL) Office fédéral pour l’approvisionnement économique du pays (OFAE) Ufficio federale per l’approvvigionamento economico del Paese (UFAE) Uffizi federal per il provediment economic dal pajais (UFPE) Federal Office for National Economic Supply (FONES) |  |
+|  |  |  | 1.8 | Bundesamt für Wohnungswesen (BWO) Office fédéral du logement (OFL) Ufficio federale delle abitazioni (UFAB) Uffizi federal d’abitaziuns (UFAB) Federal Office for Housing (FOH) |  |
 |  |  |  | 1.9 | Bundesamt für Zivildienst (ZIVI) Office fédéral du service civil (CIVI) Ufficio federale del servizio civile (CIVI) Uffizi federal dal servetsch civil (CIVI) Federal Office for Civilian Service (CIVI) |  |
 |  |  | **2.** | **Administrative units of the**decentralised**Federal Administration:** |  |  |
 |  |  |  | **2.1** | **Organisationally independent administrative units without legal personality:** |  |
 |  |  |  |  | 2.1.1 | Bereich der Eidgenössischen Technischen Hochschulen (ETH-Bereich) Domaine des écoles polytechniques fédérales (domaine des EPF) Settore dei politecnici federali (settore dei PF) Sectur da las scolas politecnicas federalas (sectur da las PF) Domain of the Swiss Federal Institutes of Technology (ETH Domain) |
 |  |  |  | **2.2** | **Legally dependent corporations, institutions and foundations:** |  |
 |  |  |  |  | 2.2.1 | Schweiz Tourismus (ST) Suisse Tourisme (ST) Svizzera Turismo (ST) Svizra Turissem (ST) Switzerland Tourism (ST) |
-|  |  |  |  | 2.2.2 | Schweizerische Gesellschaft für Hotelkredit (SGH) Société suisse de crédit hôtelier (SCH) Società svizzera di credito alberghiero (SCA) Societad svizra da credit d'hotel (SCH) Swiss Association for Hotel Credit (SGH) |
-|  |  |  |  | 2.2.3 | Schweizerische Exportrisikoversicherung SERV: Assurance suisse contre les risques à l'exportation (ASRE) Assicurazione svizzera contro i rischi delle esportazioni (ASRE) Assicuranza svizra cunter las ristgas da l'export (ASRE) Swiss Export Risk Insurance SERV |
+|  |  |  |  | 2.2.2 | Schweizerische Gesellschaft für Hotelkredit (SGH) Société suisse de crédit hôtelier (SCH) Società svizzera di credito alberghiero (SCA) Societad svizra da credit d’hotel (SCH) Swiss Association for Hotel Credit (SGH) |
+|  |  |  |  | 2.2.3 | Schweizerische Exportrisikoversicherung (SERV) Assurance suisse contre les risques à l’exportation (ASRE) Assicurazione svizzera contro i rischi delle esportazioni (ASRE) Assicuranza svizra cunter las ristgas da l’export (ASRE) Swiss Export Risk Insurance (SERV) |
 |  |  |  |  | 2.2.4[^116] | Eidgenössische Hochschule für Berufsbildung (EHB) Haute école fédérale en formation professionnelle (HEFP) Scuola universitaria federale per la formazione professionale (SUFFP) Institut federal da scola auta per la furmaziun professiunala (IFFP) Swiss Federal University for Vocational Education and Training (SFUVET) |
 |  |  |  |  | 2.2.5 | Eidgenössische Technische Hochschule Zürich (ETHZ) Ecole polytechnique fédérale de Zürich (EPFZ) Politecnico federale di Zurigo (PFZ) Scola politecnica federala Turitg (SPFT) Swiss Federal Institute of Technology Zurich (ETHZ) |
 |  |  |  |  | 2.2.6 | Eidgenössische Technische Hochschule Lausanne (ETHL) Ecole polytechnique fédérale de Lausanne (EPFL) Politecnico federale di Losanna (PFL) Scola politecnica federala Losanna (SPFL) Swiss Federal Institute of Technology Lausanne (EPFL) |
 |  |  |  |  | 2.2.7 | Paul-Scherrer-Institut (PSI) Institut Paul Scherrer (PSI) Istituto Paul Scherrer (PSI) Institut Paul Scherrer (PSI) Paul Scherrer Institute (PSI) |
 |  |  |  |  | 2.2.8 | Eidgenössische Forschungsanstalt für Wald, Schnee und Landschaft (WSL) Institut fédéral de recherches sur la forêt, la neige et le paysage (WSL) Istituto federale di ricerca per la foresta, la neve e il paesaggio (WSL) Institut federal per la perscrutaziun da guaud, naiv e cuntrada (WSL) Swiss Federal Institute for Forest, Snow and Landscape Research (WSL) |
-|  |  |  |  | 2.2.9 | Eidgenössische Materialprüfungs- und Forschungsanstalt (Empa) Laboratoire fédéral d'essai des matériaux et de recherche (Empa) Laboratorio federale di prova dei materiali e di ricerca (Empa) Institut federal da controlla da material e da perscrutaziun (Empa) Swiss Federal Laboratories for Materials Science and Technology (Empa) |
-|  |  |  |  | 2.2.10 | Eidgenössische Anstalt für Wasserversorgung, Abwasserreinigung und Gewässerschutz (EAWAG) Institut fédéral pour l’aménagement, l’épuration et la protection des eaux (EAWAG) Istituto federale per l'approvvigionamento, la depurazione e la protezione delle acque (EAWAG) Institut federal per provediment, serenaziun e protecziun da las auas (EAWAG) Swiss Federal Institute of Aquatic Science and Technology (EAWAG) |
-|  |  |  |  | 2.2.11 | Schweizerische Agentur für Innovationsförderung (Innosuisse) Agence suisse pour l'encouragement de l'innovation (Innosuisse) Agenzia svizzera per la promozione dell'innovazione (Innosuisse) Agentura svizra per la promoziun da l'innovaziun <br>(Innosuisse) Swiss Innovation Agency (Innosuisse) |
+|  |  |  |  | 2.2.9 | Eidgenössische Materialprüfungs- und Forschungsanstalt (Empa) Laboratoire fédéral d’essai des matériaux et de recherche (Empa) Laboratorio federale di prova dei materiali e di ricerca (Empa) Institut federal da controlla da material e da perscrutaziun (Empa) Swiss Federal Laboratories for Materials Science and Technology (Empa) |
+|  |  |  |  | 2.2.10 | Eidgenössische Anstalt für Wasserversorgung, Abwasserreinigung und Gewässerschutz (EAWAG) Institut fédéral pour l’aménagement, l’épuration et la protection des eaux (EAWAG) Istituto federale per l’approvvigionamento, la depurazione e la protezione delle acque (EAWAG) Institut federal per provediment, serenaziun e protecziun da las auas (EAWAG) Swiss Federal Institute of Aquatic Science and Technology (EAWAG) |
+|  |  |  |  | 2.2.11 | Schweizerische Agentur für Innovationsförderung (Innosuisse) Agence suisse pour l’encouragement de l’innovation (Innosuisse) Agenzia svizzera per la promozione dell’innovazione (Innosuisse) Agentura svizra per la promoziun da l’innovaziun <br>(Innosuisse) Swiss Innovation Agency (Innosuisse) |
 |  |  |  | **2.3** | **Companies limited by shares in which the Confederation holds a majority stake:** |  |
 |  |  |  |  | 2.3.1 | Swiss Investment Fund for Emerging Markets <br>(SIFEM AG) Swiss Investment Fund for Emerging Markets <br>(SIFEM SA) Swiss Investment Fund for Emerging Markets <br>(SIFEM SA) Swiss Investment Fund for Emerging Markets <br>(SIFEM SA) Swiss Investment Fund for Emerging Markets <br>(SIFEM AG) |
 
-|  | VII. | Eidgenössisches Departement für Umwelt, Verkehr, Energie <br>und Kommunikation (UVEK) <br>Département fédéral de l'environnement, des transports, de l'énergie <br>et de la communication (DETEC) <br>Dipartimento federale dell'ambiente, dei trasporti, dell'energia <br>e delle comunicazioni (DATEC) <br>Departament federal per ambient, traffic, energia e communicaziun (DATEC)<br>Federal Department of the Environment, Transport, Energy and Communications (DETEC) |  |  |  |
+|  | VII. | Eidgenössisches Departement für Umwelt, Verkehr, Energie <br>und Kommunikation (UVEK) <br>Département fédéral de l’environnement, des transports, de l’énergie <br>et de la communication (DETEC) <br>Dipartimento federale dell’ambiente, dei trasporti, dell’energia <br>e delle comunicazioni (DATEC) <br>Departament federal per ambient, traffic, energia e communicaziun (DATEC)<br>Federal Department of the Environment, Transport, Energy and Communications (DETEC) |  |  |  |
 |---|---|---|---|---|---|
 |  |  | **1.** | **Administrative units of the**central**Federal Administration:** |  |  |
 |  |  |  | 1.1 | Generalsekretariat (GS-UVEK) Secrétariat général (SG-DETEC) Segreteria generale (SG-DATEC) Secretariat general (SG-DATEC) General Secretariat (GS-DETEC) |  |
 |  |  |  | 1.2 | Bundesamt für Verkehr (BAV) Office fédéral des transports (OFT) Ufficio federale dei trasporti (UFT) Uffizi federal da traffic (UFT) Federal Office of Transport (FOT) |  |
-|  |  |  | 1.3 | Bundesamt für Zivilluftfahrt (BAZL) Office fédéral de l'aviation civile (OFAC) Ufficio federale dell'aviazione civile (UFAC) Uffizi federal d'aviatica civila (UFAC) Federal Office of Civil Aviation (FOCA) |  |
-|  |  |  | 1.4 | Bundesamt für Energie (BFE) Office fédéral de l'énergie (OFEN) Ufficio federale dell'energia (UFE) Uffizi federal d'energia (UFE) Swiss Federal Office of Energy (SFOE) |  |
+|  |  |  | 1.3 | Bundesamt für Zivilluftfahrt (BAZL) Office fédéral de l’aviation civile (OFAC) Ufficio federale dell’aviazione civile (UFAC) Uffizi federal d’aviatica civila (UFAC) Federal Office of Civil Aviation (FOCA) |  |
+|  |  |  | 1.4 | Bundesamt für Energie (BFE) Office fédéral de l’énergie (OFEN) Ufficio federale dell’energia (UFE) Uffizi federal d’energia (UFE) Swiss Federal Office of Energy (SFOE) |  |
 |  |  |  | 1.5 | Bundesamt für Strassen (ASTRA) Office fédéral des routes (OFROU) Ufficio federale delle strade (USTRA) Uffizi federal da vias (UVIAS) Federal Roads Office (FEDRO) |  |
 |  |  |  | 1.6 | Bundesamt für Kommunikation (BAKOM) Office fédéral de la communication (OFCOM) Ufficio federale delle comunicazioni (UFCOM) Uffizi federal da communicaziun (UFCOM) Federal Office of Communications (OFCOM) |  |
-|  |  |  | 1.7 | Bundesamt für Umwelt (BAFU) Office fédéral de l'environnement (OFEV) Ufficio federale dell'ambiente (UFAM) Uffizi federal d'ambient (UFAM) Federal Office for the Environment (FOEN) |  |
+|  |  |  | 1.7 | Bundesamt für Umwelt (BAFU) Office fédéral de l’environnement (OFEV) Ufficio federale dell’ambiente (UFAM) Uffizi federal d’ambient (UFAM) Federal Office for the Environment (FOEN) |  |
 |  |  |  | 1.8 | Bundesamt für Raumentwicklung (ARE) Office fédéral du développement territorial (ARE) Ufficio federale dello sviluppo territoriale (ARE) Uffizi federal da svilup dal territori (ARE) Federal Office for Spatial Development (ARE) |  |
 |  |  | **2.** | **Administrative units of the**decentralised**Federal Administration:** |  |  |
 |  |  |  | **2.1** | **Organisationally independent administrative units without legal personality:** |  |
 |  |  |  |  | None |  |
 |  |  |  | **2.2** | **Legally dependent corporations, institutions and foundations:** |  |
 |  |  |  |  | 2.2.1 | Eidgenössisches Nuklearsicherheitsinspektorat (ENSI) Inspection fédérale de la sécurité nucléaire (IFSN) Ispettorato federale della sicurezza nucleare (IFSN) Inspecturat federal per la segirezza nucleara (IFSN) Swiss Federal Nuclear Safety Inspectorate (ENSI) |
-|  |  |  |  | 2.2.2 | Stilllegungs- und Entsorgungsfonds für Kernanlagen Fonds de désaffectation et Fonds de gestion pour les installations nucléaires Fondo di disattivazione e Fondo di smaltimento per gli impianti nucleari Fond da serrada e fond da dismessa per ils implants nuclears Waste Disposal Fund for Nuclear Installations |
-|  |  |  |  | 2.2.3 | Schweizerische Trassenvergabestelle (Trassenvergabestelle) Service suisse d'attribution des sillons (Service for the attribution of sillons) Servizio svizzero di assegnazione delle tracce (Servizio di assegnazione delle tracce) Servetsch svizzer d'attribuziun dals trassés (Servetsch d'attribuziun dals trassés) Swiss Capacity Allocation Body (TVS) |
+|  |  |  |  | 2.2.2 | Stilllegungs- und Entsorgungsfonds für Kernanlagen (STENFO) Fonds de désaffectation et Fonds de gestion pour les installations nucléaires (STENFO) Fondo di disattivazione e Fondo di smaltimento per gli impianti nucleari (STENFO) Fond da serrada e fond da dismessa per ils implants nuclears (STENFO) Waste Disposal Fund for Nuclear Installations (STENFO) |
+|  |  |  |  | 2.2.3 | Schweizerische Trassenvergabestelle (TVS) Service suisse d’attribution des sillons (SAS) Servizio svizzero di assegnazione delle tracce (SAT) Servetsch svizzer d’attribuziun dals trassés (SAT) Swiss Capacity Allocation Body (TVS) |
 |  |  |  | **2.3** | **Companies limited by shares in which the Confederation holds a majority stake:** |  |
 |  |  |  |  | None |  |
 
@@ -1199,7 +1198,7 @@ Annex 2
 | Responsible <br>Department | Extra-Parliamentary Commission |
 |---|---|
 | FDHA | Federal Commission for Monument Preservation Federal Commission for Radiological Protection Swiss Committee on Animal Experiments Federal Commission for Human Genetic Testing National Advisory Commission on Biomedical Ethics Expert Commission for Radiopharmaceuticals Commission for Medical Professions Commission for Psychology Professions Veterinary Examination Board Federal Quality Commission |
-| FDJP | Federal Commission for the Assessment of the Treatability of Offenders subject to Lifelong Incarceration |
+| FDJP | Federal Commission for the Assessment of the Treatability of <br>Offenders subject to Lifelong Incarceration |
 | FDF | Federal Commission for Construction Products Commission for Federal Examinations in Precious Metal Testing |
 | EAER | Supervisory Commission for the Unemployment Insurance Fund Territorial Development Policy Board Swiss Science Council (SSC) |
 | DETEC | Federal Energy Research Commission Swiss Expert Committee for Biosafety Federal Ethics Committee on Non-Human Biotechnology Federal Media Commission Federal Commission for the Protection of Nature and Cultural Heritage Federal Nuclear Safety Commission Federal Noise Abatement Commission Federal Commission for Air Hygiene National Platform for Natural Hazards |
@@ -1219,7 +1218,7 @@ Annex 2
 | Responsible <br>Department | Extra-Parliamentary Commission |
 |---|---|
 | FDFA | Advisory Committee on International Cooperation Swiss Commission for UNESCO |
-| FDHA | Supervisory Commission for the Oskar Reinhart Collection Am <br>Römerholz in Winterthur Federal Medicines Commission Federal Design Commission Federal Commission for Nutrition Federal Film Commission Federal Commission for the Gottfried Keller Foundation Federal Medical Services Commission Federal Commission for Analyses, Aids and Devices Federal Commission for the Old-Age, Survivors' and Invalidity Insurance Federal Commission on Matters relating to the Convention on International Trade in Endangered Species CITES Federal Commission for Occupational Benefits Provision Federal Commission for Family Affairs Federal Commission for Issues relating to Sexually Transmitted Infections Federal Commission for Issues relating to Addiction and the Prevention of Non-Communicable Diseases Federal Commission for Women’s Issues Federal Commission for Vaccination Federal Commission for Child and Youth Affairs Federal Commission for Pandemic Preparedness[^117] Federal Commission against Racism Federal Arts Commission Expert Commission on Film Promotion Expert Commission for the Tobacco Control Fund Commission for the Swiss National Library[^118] Federal Statistics Commission Commission for the Promotion of Swiss Education Abroad |
+| FDHA | Supervisory Commission for the Oskar Reinhart Collection Am <br>Römerholz in Winterthur Federal Medicines Commission Federal Design Commission Federal Commission for Nutrition Federal Film Commission Federal Commission for the Gottfried Keller Foundation Federal Medical Services Commission Federal Commission for Analyses, Aids and Devices Federal Commission for the Old-Age, Survivors’ and Invalidity Insurance Federal Commission on Matters relating to the Convention on International Trade in Endangered Species CITES Federal Commission for Occupational Benefits Provision Federal Commission for Family Affairs Federal Commission for Issues relating to Sexually Transmitted Infections Federal Commission for Issues relating to Addiction and the Prevention of Non-Communicable Diseases Federal Commission for Women’s Issues Federal Commission for Vaccination Federal Commission for Child and Youth Affairs Federal Commission for Pandemic Preparedness[^117] Federal Commission against Racism Federal Arts Commission Expert Commission on Film Promotion Expert Commission for the Tobacco Control Fund Commission for the Swiss National Library[^118] Federal Statistics Commission Commission for the Promotion of Swiss Education Abroad |
 | FDF | Conciliation Commission under the Gender Equality Act Consultative Body on VAT |
 | FDJP | Federal Commercial Register Commission Federal Commission on Migration[^119] Expert Commission for the Appraisal of Pilot Scheme Subsidy Requests Federal Commission on Debt Collection and Bankruptcy Advisory Commission on Compulsory Social Measures and Placements prior to 1981 |
 | EAER | Advisory Commission on Agriculture Tripartite Federal Commission for ILO Affairs Federal Labour Commission Federal Commission for Vocational and Professional Education and Training Federal Commission for Consumer Affairs Federal Commission for Space Affairs Federal Housing Commission Federal Accreditation Commission Federal Vocational Baccalaureate Commission Federal Board for Conciliation in Collective Labour Disputes Federal Commission for Scholarships for Foreign Students SME Forum Economic Policy Commission Public Procurement Commission for the Confederation and the Cantons Agricultural Research Council Swiss National FAO Committee Tripartite Federal Commission for Measures Accompanying the Free Movement of Persons Federal Advisory Board to the National Contact Point for the OECD Guidelines for Multinational Enterprises |
@@ -1245,7 +1244,7 @@ Annex 3
 
 (Art. 24*a*para. 2 and 3)
 
-# Assignment of independent units to the department with the closest relevance and joint exercise of owner's rights with the FFA
+# Assignment of independent units to the department with the closest relevance and joint exercise of owner’s rights with the FFA
 
 | Independent Unit | Department with the closest relevance and administrative unit responsible | Joint exercise of owner’s rights with: |
 |---|---|---|
@@ -1264,7 +1263,7 @@ Annex 3
 | Identitas AG | FDHA (GS) / EAER (GS) |  |
 | Innosuisse | EAER (GS) |  |
 | RUAG MRO Holding AG | DDPS (GS) | FDF (FFA) |
-| RUAG International Holding AG | FDF (FFA) |  |
+| RUAG International Holding AG | DDPS (GS) |  |
 | Swisscom AG | DETEC (GS) | FDF (FFA) |
 | Swiss Post AG | DETEC (GS) | FDF (FFA) |
 | SBB AG | DETEC (GS) | FDF (FFA) |
