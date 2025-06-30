@@ -4,8 +4,8 @@ sr: "817.023.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/164"
 title: "Verordnung des EDI vom 16. Dezember 2016 über Materialien und Gegenstände, die dazu bestimmt sind, mit Lebensmitteln in Berührung zu kommen (Bedarfsgegenständeverordnung)"
 lang: "de"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/164/20250101/de/xml/fedlex-data-admin-ch-eli-cc-2017-164-20250101-de-xml-1.xml"
+version: "2025-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/164/20250701/de/xml/fedlex-data-admin-ch-eli-cc-2017-164-20250701-de-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung des EDI<br>über Materialien und Gegenstände, die dazu bestimmt sind
 
 (Bedarfsgegenständeverordnung)
 
-vom 16. Dezember 2016 (Stand am 1. Januar 2025)
+vom 16. Dezember 2016 (Stand am 1. Juli 2025)
 
 Das Eidgenössische Departement des Innern (EDI),
 
@@ -543,6 +543,18 @@ Folgende Bewilligungen gemäss Artikel 10 der Verordnung des EDI vom 23. Novembe
 
 <sup>2</sup> Bedarfsgegenstände, die den übrigen Anforderungen der Änderung vom 8. Dezember 2023 nicht entsprechen, dürfen nach bisherigem Recht noch bis zum zum 31. Januar 2025 eingeführt, hergestellt und gekennzeichnet werden. Sie dürfen noch bis zum Abbau der Bestände an die Konsumentinnen und Konsumenten abgegeben werden.
 
+###### Art. 43c[^38] Übergangsbestimmungen zur Änderung vom 2. Juni 2025
+
+<sup>1</sup> Bedarfsgegenstände, die Stoffe nach den Einträgen 5103 oder 5111 in Tabelle 1 von Anhang 2 oder nach Eintrag 5103 in Tabelle 1 von Anhang 10 dieser Verordnung in der Fassung vom 13. November 2024[^39] enthalten, sowie Bedarfsgegenstände, die Anhang 13 Ziffer 3 oder Anhang 14 der Änderung vom 2. Juni 2025 nicht entsprechen, dürfen noch bis zum 20. Oktober 2027 nach bisherigem Recht eingeführt, hergestellt, gekennzeichnet und in Verkehr gebracht werden. Sie dürfen noch bis zum 20. Oktober 2028 an die Konsumentinnen und Konsumenten abgegeben werden.
+
+<sup>2</sup> Fertige Einwegbedarfsgegenstände, die Stoffe nach Eintrag 136 in Tabelle 1 von Anhang 2 oder nach Eintrag 136 in Tabelle 1 von Anhang 10 dieser Verordnung in der Fassung vom 13. November 2024 enthalten, sowie fertige Einwegbedarfsgegenstände, die Anhang 13 Ziffer 2 oder Anhang 14 der Änderung vom 2. Juni 2025 nicht entsprechen, dürfen noch bis zum 20. Juli 2026 nach bisherigem Recht eingeführt, hergestellt, gekennzeichnet und in Verkehr gebracht werden. Sie dürfen noch bis zum 20. Juli 2027 mit Lebensmitteln befüllt und verschlossen werden. Entsprechend verpackte Lebensmittel dürfen bis zur Erschöpfung der Bestände an die Konsumentinnen und Konsumenten abgegeben werden.
+
+<sup>3</sup> Abweichend von Absatz 2 dürfen fertige Einwegbedarfsgegenstände, die zur Haltbarmachung von Obst, Gemüse oder Fischereierzeugnissen bestimmt sind oder die nur auf ihrer äusseren Metalloberfläche lackiert oder beschichtet sind und die Anhang 13 Ziffer 2 oder Anhang 14 der Änderung vom 2. Juni 2025 nicht entsprechen, noch bis zum 20. Januar 2028 nach bisherigem Recht eingeführt, hergestellt, gekennzeichnet und in Verkehr gebracht werden. Die erwähnten Bedarfsgegenstände dürfen noch bis zum 20. Januar 2029 mit Lebensmitteln befüllt und verschlossen werden. Entsprechend verpackte Lebensmittel dürfen bis zur Erschöpfung der Bestände an die Konsumentinnen und Konsumenten abgegeben werden.
+
+<sup>4</sup> Fertige Mehrwegbedarfsgegenstände, die Stoffe nach Eintrag 136 in Tabelle 1 von Anhang 2 oder nach Eintrag 136 in Tabelle 1 von Anhang 10 dieser Verordnung in der Fassung vom 13. November 2024 enthalten, sowie fertige Mehrwegbedarfsgegenstände, die Anhang 13 Ziffer 2 oder Anhang 14 der Änderung vom 2. Juni 2025 nicht entsprechen, dürfen noch bis zum 20. Juli 2026 nach bisherigem Recht eingeführt, hergestellt, gekennzeichnet und in Verkehr gebracht werden. Die erwähnten Bedarfsgegenstände dürfen noch bis zum 20. Januar 2029 an die Konsumentinnen und Konsumenten abgegeben werden.
+
+<sup>5</sup> Abweichend von Absatz 4 dürfen fertige Mehrwegbedarfsgegenstände, die als Ausrüstung für die gewerbliche Lebensmittelherstellung verwendet werden und die Eintrag 136 in Tabelle 1 von Anhang 2, Anhang 13 Ziffer 2 oder Anhang 14 der Änderung vom 2. Juni 2025 nicht entsprechen, noch bis zum 20. Januar 2028 nach bisherigem Recht eingeführt, hergestellt, gekennzeichnet und in Verkehr gebracht werden. Die erwähnten Bedarfsgegenstände dürfen noch bis zum 20. Januar 2029 in Verkehr bleiben.
+
 ###### Art. 44 Inkrafttreten
 
 Diese Verordnung tritt am 1. Mai 2017 in Kraft.
@@ -559,7 +571,7 @@ Anhang 2
 
 (Art. 11 Abs. 1, 2 Bst. d und g sowie 4, 13 Abs. 1 sowie 2 Bst. a und b, <br>14 Abs. 1 Bst. b, 24 Abs. 3, 32 Abs. 1, 35 Bst. a und 43 Abs. 3)
 
-# Liste der zulässigen Stoffe für die Herstellung von Kunststoffschichten für Bedarfsgegenstände aus Kunststoff und Anforderungen an diese Stoffe[^38]
+# Liste der zulässigen Stoffe für die Herstellung von Kunststoffschichten für Bedarfsgegenstände aus Kunststoff und Anforderungen an diese Stoffe[^40]
 
 Anhang 3
 
@@ -578,7 +590,7 @@ Die in Artikel 15 Absatz 2 genannte Konformitätserklärung enthält folgende An
   ausreichende Informationen zu den verwendeten Stoffen oder deren Abbauprodukten, für die Anhang 2 Beschränkungen und/oder Spezifikationen enthält, damit auch die nachgelagerten Unternehmerinnen oder Unternehmer die Einhaltung der Verordnung sicherstellen; auf der Ebene von Zwischenstufen der Herstellung umfassen diese Angaben die Benennung und die Menge der Stoffe im Zwischenmaterial:
   - 1. für welche die Beschränkungen gemäss Anhang 2 gelten, oder
   - 2. deren Genotoxizität nicht ausgeschlossen worden ist und die aus der beabsichtigten Verwendung auf einer Herstellungsstufe dieses Zwischenmaterials herrühren und die in einer Menge vorhanden sein könnten, bei der eine Migration aus dem fertigen Material von mehr als 0,00015 mg/kg Lebensmittel oder Lebensmittelsimulanz zu erwarten ist;
-- g. ausreichende Informationen über die Stoffe, deren Verwendung in Lebensmitteln einer Einschränkung unterliegt, gewonnen aus Versuchsdaten oder theoretischen Berechnungen über deren spezifische Migrationswerte, sowie gegebenenfalls über Reinheitskriterien gemäss der ZuV[^39], damit der Anwender oder die Anwenderin dieser Bedarfsgegenstände die einschlägigen Vorschriften für Lebensmittel einhalten kann;
+- g. ausreichende Informationen über die Stoffe, deren Verwendung in Lebensmitteln einer Einschränkung unterliegt, gewonnen aus Versuchsdaten oder theoretischen Berechnungen über deren spezifische Migrationswerte, sowie gegebenenfalls über Reinheitskriterien gemäss der ZuV[^41], damit der Anwender oder die Anwenderin dieser Bedarfsgegenstände die einschlägigen Vorschriften für Lebensmittel einhalten kann;
 - h.
   Spezifikationen zur Verwendung des Bedarfsgegenstands, z. B.:
   - 1. Arten von Lebensmitteln, die damit in Berührung kommen sollen,
@@ -783,7 +795,6 @@ Tabelle 3 Zuordnung der Lebensmittelsimulanzien zum Nachweis der Einhaltung des 
 | Alle wässrigen und alkoholischen Lebensmittel und alle Milcherzeugnisse mit einem pH‑Wert ≥ 4,5 | Lebensmittelsimulans D1 |
 | Alle wässrigen, säurehaltigen und alkoholischen Lebensmittel und alle Milcherzeugnisse mit einem pH-Wert < 4,5 | [tab]Lebensmittelsimulans D1 und[tab]Lebensmittelsimulans B |
 | Alle wässrigen Lebensmittel und alkoholische Lebensmittel mit einem Alkoholgehalt bis zu 20 % | Lebensmittelsimulans C |
-|  | [tab] |
 | Alle wässrigen und säurehaltigen Lebensmittel und alkoholische Lebensmittel mit einem Alkoholgehalt bis zu 20 % | 1) Lebensmittelsimulans C und2) Lebensmittelsimulans B |
 
 ### 1.5 Allgemeine Ausnahmeregelung für die Zuordnung von Lebensmittelsimulanzien
@@ -805,7 +816,7 @@ Abweichend von Paragraf 1 wird für folgende Bedarfsgegenstände der Migrationsw
 - c. Platten und Folien, die noch nicht mit Lebensmitteln in Berührung sind;
 - d. Platten und Folien, die weniger als 500 ml oder g oder aber mehr als 10 l fassen.
 
-Paragraf 2 gilt nicht für Bedarfsgegenstände aus Kunststoff, die dazu bestimmt sind, mit Lebensmitteln für Säuglinge und Kleinkinder gemäss der Verordnung des EDI vom 16. Dezember 2016[^40] über Lebensmittel für Personen mit besonderem Ernährungsbedarf in Berührung gebracht zu werden, oder die bereits damit in Berührung sind.
+Paragraf 2 gilt nicht für Bedarfsgegenstände aus Kunststoff, die dazu bestimmt sind, mit Lebensmitteln für Säuglinge und Kleinkinder gemäss der Verordnung des EDI vom 16. Dezember 2016[^42] über Lebensmittel für Personen mit besonderem Ernährungsbedarf in Berührung gebracht zu werden, oder die bereits damit in Berührung sind.
 
 Abweichend von Paragraf 1 wird der spezifische Migrationswert für Kappen, Dichtungen, Stöpsel und ähnliche Dichtgegenstände ausgedrückt in:
 
@@ -883,11 +894,11 @@ Tabelle 5 Ersatzprüfung für OM 7 mit Lebensmittelsimulanz D2
 
 ##### 2.3.3.1 Einwegbedarfsgegenstände
 
-Am Ende der vorgeschriebenen Kontaktdauer wird zur Prüfung der Konformität die Gesamtmigration im Lebensmittelsimulanz unter Verwendung einer Analysemethode gemäss den Anforderungen in Artikel 34 der Verordnung (EU) 2017/625[^41] untersucht.
+Am Ende der vorgeschriebenen Kontaktdauer wird zur Prüfung der Konformität die Gesamtmigration im Lebensmittelsimulanz unter Verwendung einer Analysemethode gemäss den Anforderungen in Artikel 34 der Verordnung (EU) 2017/625[^43] untersucht.
 
 ##### 2.3.3.2 Mehrwegbedarfsgegenstände
 
-Die betreffende Prüfung der Gesamtmigration wird dreimal an ein und derselben Probe unter Verwendung einer jeweils anderen Portion des Lebensmittelsimulanz durchgeführt. Die Migration wird unter Verwendung einer Analysemethode gemäss den Anforderungen in Artikel 34 der Verordnung (EU) 2017/625[^42] bestimmt. Die Gesamtmigration muss bei der zweiten Prüfung niedriger sein als bei der ersten Prüfung, und bei der dritten Prüfung muss die Gesamtmigration niedriger sein als bei der zweiten Prüfung. Die Konformität mit dem Gesamtmigrationsgrenzwert wird auf der Grundlage der bei der dritten Prüfung ermittelten Gesamtmigration festgestellt.
+Die betreffende Prüfung der Gesamtmigration wird dreimal an ein und derselben Probe unter Verwendung einer jeweils anderen Portion des Lebensmittelsimulanz durchgeführt. Die Migration wird unter Verwendung einer Analysemethode gemäss den Anforderungen in Artikel 34 der Verordnung (EU) 2017/625[^44] bestimmt. Die Gesamtmigration muss bei der zweiten Prüfung niedriger sein als bei der ersten Prüfung, und bei der dritten Prüfung muss die Gesamtmigration niedriger sein als bei der zweiten Prüfung. Die Konformität mit dem Gesamtmigrationsgrenzwert wird auf der Grundlage der bei der dritten Prüfung ermittelten Gesamtmigration festgestellt.
 
 Ist es technisch nicht möglich, dieselbe Probe dreimal zu prüfen, etwa wenn die Prüfung in Pflanzenöl erfolgt, können zur Prüfung der Gesamtmigration unterschiedliche Proben während drei verschiedener Zeiträume, die dem Ein-, Zwei- und Dreifachen der für die Prüfung vorgesehenen Kontaktdauer entsprechen, geprüft werden. Als Gesamtmigration gilt die Differenz zwischen dem dritten und dem zweiten Prüfungsergebnis. Die Konformität wird anhand dieser Differenz festgestellt, die den Gesamtmigrationsgrenzwert nicht überschreiten darf. Ausserdem muss die Differenz zwischen dem zweiten und dem dritten Prüfungsergebnis niedriger sein als das Ergebnis der ersten Prüfung, und die Differenz zwischen dem dritten und dem zweiten Prüfungsergebnis muss niedriger sein als die Differenz zwischen dem zweiten und dem ersten Prüfungsergebnis.
 
@@ -919,7 +930,7 @@ Das Lebensmittel ist gemäss den Zubereitungsangaben auf der Verpackung zu behan
 
 ##### 2.4.1.3 Analyse der migrierten Stoffe
 
-Die spezifische Migration wird im Lebensmittel anhand einer Analysemethode gemäss Artikel 46 der Verordnung vom 16. Dezember 2016[^43] über den Vollzug der Lebensmittelgesetzgebung (LMVV) untersucht.
+Die spezifische Migration wird im Lebensmittel anhand einer Analysemethode gemäss Artikel 46 der Verordnung vom 16. Dezember 2016[^45] über den Vollzug der Lebensmittelgesetzgebung (LMVV) untersucht.
 
 ##### 2.4.1.4 Berücksichtigung von Stoffen aus anderen Quellen
 
@@ -1195,12 +1206,12 @@ Erläuterungen zu den Listen
 | 2. Harze | Die Gesamtmenge der Substanzen darf 12,5 mg/dm<sup>2</sup> des Lacks auf der Berührungsfläche mit den Lebensmitteln nicht überschreiten; nur zur Herstellung von Zellglasfolien, die mit einem Lack aus Cellulosenitrat beschichtet sind |
 | – Kasein |  |
 | – Kolophonium und/oder seine Polymerisations-, Hydrierungs- oder Disproportionierungsprodukte und deren Ester mit Methyl-, Ethyl- oder polyvalenten C<sub>2</sub>-C<sub>6</sub>-Alkoholen oder Gemischen dieser Alkohole |  |
-| – Kolophonium und/oder seine Polymerisations-, Hydrierungs- oder Disproportionierungsprodukte kondensiert mit Acrylsäure und/oder Maleinsäure und/oder Citronensäure, Fumarsäure und/oder Phthalsäure und/oder 2,2-Bis-(4-hydroxyphenyl)-Propan-Formaldehyd, verestert mit Methyl-Ethyl- oder polyvalenten C2-C6-Alkoholen oder Gemischen aus solchen[tab] |  |
-| – Ester des Bis-(2-Hydroxyethyl)-ethers mit Additionsprodukten des β-Pinen, Dipenten und/oder Diterpen und Maleinsäureanhydrid | [tab] |
+| – Kolophonium und/oder seine Polymerisations-, Hydrierungs- oder Disproportionierungsprodukte kondensiert mit Acrylsäure und/oder Maleinsäure und/oder Citronensäure, Fumarsäure und/oder Phthalsäure und/oder 2,2-Bis-(4-hydroxyphenyl)-Propan-Formaldehyd, verestert mit Methyl-Ethyl- oder polyvalenten C2-C6-Alkoholen oder Gemischen aus solchen |  |
+| – Ester des Bis-(2-Hydroxyethyl)-ethers mit Additionsprodukten des β-Pinen, Dipenten und/oder Diterpen und Maleinsäureanhydrid |  |
 | – Gelatine in Lebensmittelqualität |  |
 | – Ricinusöl und seine Dehydrations- und/oder Hydrierungsprodukte und seine Kondensationsprodukte mit Polyglycerin, Adipinsäure, Zitronensäure, Maleinsäure, Phthalsäure und Sebacinsäure |  |
 | – Naturharze [= Dammarharze] |  |
-| – Poly-β-pinen [= Terpenharze] | [tab] |
+| – Poly-β-pinen [= Terpenharze] |  |
 | – Harnstoff-Formaldehydharze (siehe Verankerungsmittel) |  |
 | 3. Weichmacher | Die Gesamtmenge der Substanzen darf 6 mg/dm<sup>2</sup> des Lacks auf der Berührungsfläche mit den Lebensmitteln nicht überschreiten. |
 | – Acetyltributylcitrat |  |
@@ -1270,7 +1281,7 @@ Anhang 8
 | c. Koch- und Backgeräte sowie Verpackungs- und Lagerbehältnisse, deren Füllvolumen grösser als drei Liter ist: | Blei Cadmium | 1,5 mg/l 0,1 mg/l |
 
 - 2. Besteht ein Gegenstand aus einem Behälter und einem Deckel, so werden diese unter den gleichen Bedingungen geprüft. Die Summe der beiden Blei- und Cadmiumlässigkeitswerte wird auf die Fläche (Abs. 1 Bst. a) oder das Volumen (Abs. 1 Bst. b und c) des Behälters allein bezogen. Für die Beurteilung gelten die Grenzwerte in mg/dm2 oder mg/l, wie sie in Absatz 1 für den entsprechenden Behälter festgelegt sind.
-- 3. Die Messung der Blei- und Cadmiumlässigkeit und die anzuwendenden Analysemethoden richten sich nach den Anhängen I und II der Richtlinie 84/500/EWG[^44].
+- 3. Die Messung der Blei- und Cadmiumlässigkeit und die anzuwendenden Analysemethoden richten sich nach den Anhängen I und II der Richtlinie 84/500/EWG[^46].
 
 Anhang 8a
 
@@ -1291,13 +1302,13 @@ Anhang 9
 
 (Art. 32 Abs. 1 und 2)
 
-# Liste der zulässigen Stoffe für die Herstellung von Bedarfsgegenständen aus Silikon und Anforderungen an diese Stoffe[^45]
+# Liste der zulässigen Stoffe für die Herstellung von Bedarfsgegenständen aus Silikon und Anforderungen an diese Stoffe[^47]
 
 Anhang 10
 
 (Art. 35 Bst. a und b)
 
-# Liste der zulässigen Stoffe für die Herstellung von Druckfarben und Anforderungen an diese Stoffe[^46]
+# Liste der zulässigen Stoffe für die Herstellung von Druckfarben und Anforderungen an diese Stoffe[^48]
 
 Anhang 11
 
@@ -1354,7 +1365,6 @@ Anhang 13
       darf folgende Höchstwerte nicht übersteigen:
       - – 9 mg/kg in Lebensmitteln oder Lebensmittelsimulanzien oder
       - – 9 mg/6 dm<sup>2</sup> gemäss den Fällen unter Ziffer 2.1 in Anhang 4.
-      - [tab]
   - b.
     Die Summe der Migrationswerte folgender Stoffe:
     - 1. BADGE.HCl (CAS-Nr. 13836-48-1)
@@ -1367,10 +1377,25 @@ Anhang 13
 - 1.2 Die Verwendung oder das Vorhandensein von Novolac-Glycidylether (NOGE), einschliesslich Bis(4-hydroxyphenyl)methan-bis-(2,3-epoxypropyl)ether (BFDGE, CAS-Nr. 39817-09-9), sind bei der Herstellung von Bedarfsgegenständen verboten.
 - 1.3 Die Anforderungen gemäss den Ziffern 1.1 und 1.2 gelten nicht für Behälter und Lagertanks mit einem Fassungsvermögen von über 10 000 Litern sowie für sämtliche zu ihnen gehörenden oder mit ihnen verbundenen Rohrleitungen, die mit speziellen Beschichtungen («heavy-duty coatings») ausgekleidet sind.
 
-## 2. 2,2-Bis(4-hydroxyphenyl)propan (BPA)
+## 2 Bisphenol A
 
-- 2.1 Die Menge an 2,2-Bis-(4-hydroxyphenyl)propan (BPA, CAS-Nr. 80-05-7), die aus Lacken und Beschichtungen, die auf Bedarfsgegenstände aufgebracht werden, in oder auf Lebensmittel übergeht, darf einen spezifischen Migrationsgrenzwert von 0,05 mg BPA je Kilogramm Lebensmittel (mg/kg) nicht überschreiten.
-- 2.2 Abweichend von Ziffer 2.1 ist keine Migration von BPA aus Lacken und Beschichtungen zulässig, die auf Bedarfsgegenstände aufgebracht werden, die dazu bestimmt sind, mit den folgenden Lebensmitteln gemäss der Verordnung des EDI vom 16. Dezember 2016[^47] über Lebensmittel für Personen mit besonderem Ernährungsbedarf in Berührung zu kommen: Säuglingsanfangsnahrung, Folgenahrung, Getreidebeikost, andere Beikost, Lebensmittel für besondere medizinische Zwecke, die für die Ernährungsanforderungen von Säuglingen und Kleinkindern entwickelt wurden, sowie Milchgetränke und gleichartige Erzeugnisse, die für Kleinkinder bestimmt sind.
+- 2.1 Sowohl die Verwendung von 2,2-Bis-(4-hydroxyphenyl)propan (BPA, CAS-Nr. 80‑05‑7) und seinen Salzen bei der Herstellung von Lacken und Beschichtungen als auch das Inverkehrbringen von lackierten oder beschichteten Bedarfsgegenständen, deren Lacke oder Beschichtungen unter Verwendung von BPA hergestellt wurden, sind verboten.
+- 2.2 Abweichend von Ziffer 2.1 darf BPA als Monomer oder Ausgangsstoff bei der Herstellung flüssiger Epoxidharze, die auf selbsttragende Bedarfsgegenstände mit einem Fassungsvermögen von mehr als 1000 Litern aufgebracht werden, eingesetzt werden. Eine Migration in Lebensmittel darf nicht nachweisbar sein. Es gilt eine Nachweisgrenze von 1 μg/kg Lebensmittel. Fertige Lebensmittelkontaktgegenstände sind vor dem ersten Kontakt mit Lebensmitteln zu reinigen und zu spülen.
+- 2.3 Um zu überprüfen, ob ein Bedarfsgegenstand kein BPA enthält, ist eine Extraktionsmethode anzuwenden. Die Nachweisgrenze der Methode muss 1 μg/kg betragen.
+
+## 3 Bisphenole und Bisphenolderivate
+
+- 3.1 Es gelten folgende chemische Strukturen:
+
+| Bisphenol: | [Bild] |
+|---|---|
+| Bisphenolderivat: | [Bild] |
+| X bezeichnet jede Brückengruppe, die die beiden Phenylringe durch ein einziges Atom trennt. Das Atom kann jedoch jegliche Substituenten aufweisen. R<sub>1</sub> bis R<sub>10</sub> bezeichnen jeglichen Substituenten. Mindestens einer der Substituenten ist kein Wasserstoffatom. |  |
+
+- 3.2 Beschichtungen und Lackierungen von Bedarfsgegenständen, die unter Verwendung eines anderen Bisphenols oder Bisphenolderivats hergestellt wurden, dürfen keine Rückstände von 2,2-Bis-(4-hydroxyphenyl)propan (BPA, CAS-Nr. 80‑05‑7) enthalten.
+- 3.3 Ein gefährliches Bisphenol oder gefährliches Bisphenolderivat ist ein Bisphenol oder ein Bisphenolderivat, das gemäss Anhang 2 Ziffer 1 ChemV[^49] harmonisiert als «erbgutverändernd» der Kategorien 1A oder 1B, «krebserregend», «fortpflanzungsgefährdend» oder «endokriner Disruptor mit Wirkung auf die menschliche Gesundheit» der Kategorie 1 (CMRED-Stoff) eingestuft ist.
+- 3.4 Sowohl die Verwendung von anderen gefährlichen Bisphenolen als BPA oder gefährlichen Bisphenolderivaten bei der Herstellung von Lacken und Beschichtungen als auch das Inverkehrbringen von lackierten oder beschichteten Bedarfsgegenständen, deren Lacke oder Beschichtungen unter Verwendung von anderen gefährlichen Bisphenolen als BPA oder gefährlichen Bisphenolderivaten hergestellt wurden, sind verboten.
+- 3.5 Um zu überprüfen, ob ein Bedarfsgegenstand kein gefährliches Bisphenol und kein gefährliches Bisphenolderivat enthält, ist eine Extraktionsmethode anzuwenden. Die Nachweisgrenze der Methode muss 1 μg/kg betragen.
 
 Anhang 14
 
@@ -1385,12 +1410,7 @@ Die in Artikel 40*b* Absatz 2 genannte Konformitätserklärung enthält folgende
 - c. Identität des lackierten oder beschichteten Bedarfsgegenstands;
 - d. Datum der Erklärung;
 - e. Bestätigung, dass die Lackierung oder die Beschichtung den einschlägigen Gesetzesvorschriften entspricht;
-- f.
-  Spezifikationen zur Verwendung des beschichteten Bedarfsgegenstands, z. B.:
-  - 1. Art oder Arten von Lebensmitteln, die damit in Berührung kommen sollen,
-  - 2. Dauer und Temperatur der Behandlung und der Lagerung bei Berührung mit Lebensmitteln,
-  - 3. das höchste Verhältnis der mit Lebensmitteln in Berührung kommenden Fläche zum Volumen, anhand dessen die Konformität mit den gesetzlichen Anforderungen festgestellt wurde.
-  - [tab]
+- f. eine Liste aller Bisphenole oder Bisphenolderivate, die bei der Herstellung des Bedarfsgegenstands verwendet wurden.
 
 Anhang 15
 
@@ -1406,7 +1426,7 @@ Die Konformitätserklärung gemäss Artikel 35*a* Absatz 2 muss die für jede He
 - 4 Datum der Erklärung;
 - 5 Bestätigung, dass die Druckfarbenschichten als Bestandteil eines Bedarfsgegenstandes, die Druckfarben sowie die für die Herstellung der Druckfarben bestimmten Stoffe den einschlägigen Vorschriften des 12. Abschnitts sowie der LGV entsprechen;
 - 6 ausreichende Informationen zu den verwendeten Stoffen oder deren Abbau- und Reaktionsprodukten und Verunreinigungen, damit auch die nachgelagerten Unternehmerinnen oder Unternehmer die Einhaltung der Verordnung sicherstellen können; diese Informationen umfassen insbesondere die Benennung und die Menge der Stoffe im Material der jeweiligen Zwischenstufe der Herstellung die in einer Menge vorhanden sein könnten, bei der eine Migration aus dem fertigen Material in Lebensmittel oder Lebensmittelsimulanz zu erwarten ist;
-- 7 ausreichende Informationen über die Stoffe, deren Verwendung in Lebensmitteln einer Einschränkung unterliegt, gewonnen aus Versuchsdaten oder theoretischen Berechnungen über deren spezifische Migrationswerte, sowie gegebenenfalls über Reinheitskriterien gemäss der ZuV[^48], damit der Anwender oder die Anwenderin dieser Bedarfsgegenstände die einschlägigen Vorschriften für Lebensmittel einhalten kann;
+- 7 ausreichende Informationen über die Stoffe, deren Verwendung in Lebensmitteln einer Einschränkung unterliegt, gewonnen aus Versuchsdaten oder theoretischen Berechnungen über deren spezifische Migrationswerte, sowie gegebenenfalls über Reinheitskriterien gemäss der ZuV[^50], damit der Anwender oder die Anwenderin dieser Bedarfsgegenstände die einschlägigen Vorschriften für Lebensmittel einhalten kann;
 - 8 Spezifikationen zur Verwendung der Druckfarben, etwa zu:
 - 8.1 den Gruppen von Bedarfsgegenständen, auf denen die Druckfarbe verwendet werden darf,
 - 8.2 den Lebensmitteln, die mit dem bedruckten Bedarfsgenstand in Berührung kommen:
@@ -1452,14 +1472,16 @@ Die Konformitätserklärung gemäss Artikel 35*a* Absatz 2 muss die für jede He
 [^35]: AS 2005 6363
 [^36]: Eingefügt durch Ziff. I der V des EDI vom 23. Okt. 2019, in Kraft seit 1. Dez. 2019 (AS 2019 3371).
 [^37]: Eingefügt durch Ziff. I der V des EDI vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2023 836).
-[^38]: Der Inhalt dieser Anhänge wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter https://fedlex.data.admin.ch/eli/oc/2024/755 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
-[^39]: SR 817.022.31
-[^40]: SR 817.022.104
-[^41]: Verordnung (EU) 2017/625 des Europäischen Parlaments und des Rates vom 15. März 2017 über amtliche Kontrollen und andere amtliche Tätigkeiten zur Gewährleistung der Anwendung des Lebens- und Futtermittelrechts und der Vorschriften über Tiergesundheit und Tierschutz, Pflanzengesundheit und Pflanzenschutzmittel, zur Änderung der Verordnungen (EG) Nr. 999/2001, (EG) Nr. 396/2005, (EG) Nr. 1069/2009, (EG) Nr. 1107/2009, (EU) Nr. 1151/2012, (EU) Nr. 652/2014, (EU) 2016/429 und (EU) 2016/2031 des Europäischen Parlaments und des Rates, der Verordnungen (EG) Nr. 1/2005 und (EG) Nr. 1099/2009 des Rates sowie der Richtlinien 98/58/EG, 1999/74/EG, 2007/43/EG, 2008/119/EG und 2008/120/EG des Rates und zur Aufhebung der Verordnungen (EG) Nr. 854/2004 und (EG) Nr. 882/2004 des Europäischen Parlaments und des Rates, der Richtlinien 89/608/EWG, 89/662/EWG, 90/425/EWG, 91/496/EEG, 96/23/EG, 96/93/EG und 97/78/EG des Rates und des Beschlusses 92/438/EWG des Rates (Verordnung über amtliche Kontrollen), ABl. L 95 vom 7.4.2017, S. 1; zuletzt geändert durch delegierte Verordnung (EU) 2021/1756, ABl. L 357 vom 8.10.2021, S. 27.
-[^42]: Siehe Fussnote zu Anhang 4 Ziffer 2.3.3.1.
-[^43]: [AS 2017 359, 2018 1251]. Siehe heute: die V vom 27. Mai 2020 (AS 817.042).
-[^44]: Richtlinie 84/500/EWG des Rates vom 15. Oktober 1984 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über Keramikgegenstände, die dazu bestimmt sind, mit Lebensmitteln in Berührung zu kommen, ABl. L 277 vom 20.10.1984, S. 12; zuletzt geändert durch Richtlinie 2005/31/EG, ABl. L 110 vom 30.4.2005, S. 36.
-[^45]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2023/836 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
-[^46]: Der Inhalt dieser Anhänge wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter https://fedlex.data.admin.ch/eli/oc/2024/755 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
-[^47]: SR 817.022.104
-[^48]: SR 817.022.31
+[^38]: Eingefügt durch Ziff. I der V des BLV vom 2. Juni 2025, in Kraft seit 1. Juli 2025 (AS 2025 395).
+[^39]: AS 2024 755
+[^40]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter https://fedlex.data.admin.ch/eli/oc/2025/395 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
+[^41]: SR 817.022.31
+[^42]: SR 817.022.104
+[^43]: Verordnung (EU) 2017/625 des Europäischen Parlaments und des Rates vom 15. März 2017 über amtliche Kontrollen und andere amtliche Tätigkeiten zur Gewährleistung der Anwendung des Lebens- und Futtermittelrechts und der Vorschriften über Tiergesundheit und Tierschutz, Pflanzengesundheit und Pflanzenschutzmittel, zur Änderung der Verordnungen (EG) Nr. 999/2001, (EG) Nr. 396/2005, (EG) Nr. 1069/2009, (EG) Nr. 1107/2009, (EU) Nr. 1151/2012, (EU) Nr. 652/2014, (EU) 2016/429 und (EU) 2016/2031 des Europäischen Parlaments und des Rates, der Verordnungen (EG) Nr. 1/2005 und (EG) Nr. 1099/2009 des Rates sowie der Richtlinien 98/58/EG, 1999/74/EG, 2007/43/EG, 2008/119/EG und 2008/120/EG des Rates und zur Aufhebung der Verordnungen (EG) Nr. 854/2004 und (EG) Nr. 882/2004 des Europäischen Parlaments und des Rates, der Richtlinien 89/608/EWG, 89/662/EWG, 90/425/EWG, 91/496/EEG, 96/23/EG, 96/93/EG und 97/78/EG des Rates und des Beschlusses 92/438/EWG des Rates (Verordnung über amtliche Kontrollen), ABl. L 95 vom 7.4.2017, S. 1; zuletzt geändert durch delegierte Verordnung (EU) 2021/1756, ABl. L 357 vom 8.10.2021, S. 27.
+[^44]: Siehe Fussnote zu Anhang 4 Ziffer 2.3.3.1.
+[^45]: [AS 2017 359, 2018 1251]. Siehe heute: die V vom 27. Mai 2020 (AS 817.042).
+[^46]: Richtlinie 84/500/EWG des Rates vom 15. Oktober 1984 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über Keramikgegenstände, die dazu bestimmt sind, mit Lebensmitteln in Berührung zu kommen, ABl. L 277 vom 20.10.1984, S. 12; zuletzt geändert durch Richtlinie 2005/31/EG, ABl. L 110 vom 30.4.2005, S. 36.
+[^47]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2023/836 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
+[^48]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter https://fedlex.data.admin.ch/eli/oc/2025/395 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
+[^49]: SR 813.11
+[^50]: SR 817.022.31

@@ -4,8 +4,8 @@ sr: "817.023.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/164"
 title: "Ordonnance du DFI du 16 décembre 2016 sur les matériaux et objets destinés à entrer en contact avec les denrées alimentaires (Ordonnance sur les matériaux et objets)"
 lang: "fr"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/164/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-2017-164-20250101-fr-xml-1.xml"
+version: "2025-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/164/20250701/fr/xml/fedlex-data-admin-ch-eli-cc-2017-164-20250701-fr-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance du DFI<br>sur les matériaux et objets destinés à entrer en contact
 
 (Ordonnance sur les matériaux et objets)
 
-du 16 décembre 2016 (État le 1<sup>er</sup> janvier 2025)
+du 16 décembre 2016 (État le 1<sup>er</sup> juillet 2025)
 
 Le Département fédéral de l’intérieur (DFI),
 
@@ -543,6 +543,18 @@ Les autorisations visées à l’art. 10 de l’ordonnance du DFI du 23 novembre
 
 <sup>2</sup> Les matériaux et objets qui ne sont pas conformes aux autres dispositions de la modification du 8 décembre 2023 peuvent encore être importés, fabriqués et étiquetés selon l’ancien droit jusqu’au 31 janvier 2025. Ils peuvent être remis aux consommateurs jusqu’à épuisement des stocks.
 
+###### Art. 43c[^38] Dispositions transitoires relatives à la modification du 2 juin 2025
+
+<sup>1</sup> Les matériaux et objets qui contiennent des substances selon les entrées 5103 ou 5011, tableau 1, annexe 2 ou selon l’entrée 5103, tableau 1, annexe 10 de la présente ordonnance dans sa version du 13 novembre 2024[^39] et les matériaux et objets qui ne sont pas conformes aux exigences de l’annexe 13, ch. 3 ou de l’annexe 14 de la modification du 2 juin 2025 peuvent encore être importés, fabriqués, étiquetés et mis sur le marché selon l’ancien droit jusqu’au 20 octobre 2027. Ils peuvent être remis aux consommateurs jusqu’au 20 octobre 2028.
+
+<sup>2</sup> Les matériaux et objets finis à usage unique qui contiennent des substances selon l’entrée 136, tableau 1, annexe 2 ou selon l’entrée 136, tableau 1, annexe 10 de la présente ordonnance dans sa version du 13 novembre 2024 et les matériaux et objets finis à usage unique qui ne sont pas conformes aux exigences de l’annexe 13, ch. 2 ou de l’annexe 14 de la modification du 2 juin 2025 peuvent encore être importés, fabriqués, étiquetés et mis sur le marché selon l’ancien droit jusqu’au 20 juillet 2026. Ils peuvent être remplis avec des denrées alimentaires et fermés jusqu’au 20 juillet 2027. Les denrées alimentaires emballées qui en résultent peuvent être remises aux consommateurs jusqu’à épuisement des stocks.
+
+<sup>3</sup> En dérogation à l’al. 2, les matériaux et objets finis à usage unique destinés à la conservation de fruits, légumes ou produits de la pêche ou sur lesquels un vernis ou un revêtement n’a été appliqué que sur la surface métallique extérieure et qui ne sont pas conformes aux exigences de l’annexe 13, ch. 2 ou de l’annexe 14 de la modification du 2 juin 2025 peuvent encore être importés, fabriqués, étiquetés et mis sur le marché selon l’ancien droit jusqu’au 20 janvier 2028. Ils peuvent encore être remplis avec des denrées alimentaires et fermés jusqu’au 20 janvier 2029. Les denrées alimentaires emballées qui en résultent peuvent être remises aux consommateurs jusqu’à épuisement des stocks.
+
+<sup>4</sup> Les matériaux et objets finis réutilisables qui contiennent des substances selon l’entrée 136, tableau 1, annexe 2 ou selon l’entrée 136, tableau 1, annexe 10 de la présente ordonnance dans sa version du 13 novembre 2024 et les matériaux et objets finis réutilisables qui ne sont pas conformes aux exigences de l’annexe 13, ch. 2 ou de l’annexe 14 de la modification du 2 juin 2025 peuvent encore être importés, fabriqués, étiquetés et mis sur le marché selon l’ancien droit jusqu’au 20 juillet 2026. Ils peuvent être remis aux consommateurs jusqu’au 20 janvier 2029.
+
+<sup>5</sup> En dérogation à l’al. 4, les matériaux et objets finis réutilisables utilisés comme équipement professionnel pour la production alimentaire qui ne sont pas conformes aux exigences de l’entrée 136, tableau 1, annexe 2, de l’annexe 13, ch. 2 ou de l’annexe 14 de la modification du 2 juin 2025 peuvent encore être importés, fabriqués, étiquetés et mis sur le marché selon l’ancien droit jusqu’au 20 janvier 2028. Ils peuvent rester sur le marché jusqu’au 20 janvier 2029.
+
 ###### Art. 44 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1<sup>er</sup> mai 2017.
@@ -559,7 +571,7 @@ Annexe 2
 
 (art. 11, al. 1, 2, let. d et g, et 4, 13, al. 1 et 2, let. a et b,<br>14, al. 1, let. b, 24, al. 3, 32, al. 1, 35, let. a, et 43, al. 3)
 
-# Liste des substances admises pour la fabrication de couches en matière plastique de matériaux et objets en matière plastique, exigences qui s’y rapportent[^38]
+# Liste des substances admises pour la fabrication de couches en matière plastique de matériaux et objets en matière plastique, exigences qui s’y rapportent[^40]
 
 Annexe 3
 
@@ -578,7 +590,7 @@ La déclaration de conformité visée à l’art. 15, al. 2, contient les inform
   des informations adéquates relatives aux substances utilisées ou à leurs produits de dégradation pour lesquels des restrictions et/ou spécifications sont prévues à l’annexe 2, afin de permettre aux exploitants d’entreprise en aval d’assurer la conformité à l’ordonnance; aux stades intermédiaires de la fabrication, ces informations doivent inclure l’identification et la quantité des substances présentes dans le matériau intermédiaire:
   - 1. qui sont soumises à des restrictions à l’annexe 2, ou
   - 2. pour lesquelles la génotoxicité n’a pas été exclue, et qui proviennent d’une utilisation intentionnelle, pendant une étape de la fabrication, de ce matériau intermédiaire et qui pourraient être présentes dans une quantité qui donne vraisemblablement lieu à une migration à partir du matériau final dépassant 0,00015 mg/kg de denrée alimentaire ou simulant de denrée alimentaire;
-- g. des informations adéquates relatives aux substances faisant l’objet d’une restriction dans les denrées alimentaires, obtenues par des données expérimentales ou un calcul théorique de leur niveau de migration spécifique et, le cas échéant, les critères de pureté conformément à l’OAdd[^39], pour permettre à l’utilisateur de ces matériaux ou objets de se conformer aux dispositions applicables aux denrées alimentaires;
+- g. des informations adéquates relatives aux substances faisant l’objet d’une restriction dans les denrées alimentaires, obtenues par des données expérimentales ou un calcul théorique de leur niveau de migration spécifique et, le cas échéant, les critères de pureté conformément à l’OAdd[^41], pour permettre à l’utilisateur de ces matériaux ou objets de se conformer aux dispositions applicables aux denrées alimentaires;
 - h.
   des spécifications relatives à l’utilisation du matériau ou de l’objet, telles que:
   - 1. les types de denrées alimentaires destinées à être mises en contact avec celui-ci,
@@ -804,7 +816,7 @@ Par dérogation au par. 1, la valeur de migration est exprimée en mg/kg, sur la
 - c. les feuilles et films qui ne sont pas encore en contact avec des denrées alimentaires;
 - d. les feuilles et films contenant moins de 500 millilitres ou grammes ou plus de 10 litres.
 
-Le par. 2 ne s’applique pas aux matériaux et objets en matière plastique qui sont destinés à entrer en contact ou qui sont déjà en contact avec des denrées alimentaires pour nourrissons et enfants en bas âge au sens de l’ordonnance du DFI du 16 décembre 2016 sur les denrées alimentaires destinées aux personnes ayant des besoins nutritionnels particuliers[^40].
+Le par. 2 ne s’applique pas aux matériaux et objets en matière plastique qui sont destinés à entrer en contact ou qui sont déjà en contact avec des denrées alimentaires pour nourrissons et enfants en bas âge au sens de l’ordonnance du DFI du 16 décembre 2016 sur les denrées alimentaires destinées aux personnes ayant des besoins nutritionnels particuliers[^42].
 
 Par dérogation au par. 1, pour les capsules, joints, bouchons et autres dispositifs de fermeture, la valeur de migration spécifique est exprimée en:
 
@@ -882,11 +894,11 @@ Tableau 5 Essai substitutif pour l’essai MG7 avec le simulant D2
 
 ##### 2.3.3.1 Matériaux et objets à usage unique
 
-Au terme de la durée de contact prescrite, aux fins du contrôle de la conformité, la migration globale est analysée dans le simulant à l’aide d’une méthode d’analyse conforme aux dispositions de l’art. 11 du règlement (UE) 2017/625[^41].
+Au terme de la durée de contact prescrite, aux fins du contrôle de la conformité, la migration globale est analysée dans le simulant à l’aide d’une méthode d’analyse conforme aux dispositions de l’art. 11 du règlement (UE) 2017/625[^43].
 
 ##### 2.3.3.2 Matériaux et objets réutilisables
 
-L’essai de migration globale applicable est effectué trois fois sur un échantillon unique, en utilisant chaque fois une autre portion de simulant. La migration est déterminée à l’aide d’une méthode d’analyse conforme aux dispositions de l’art. 34 du règlement (CE) n<sup>o</sup> 2017/625[^42]. La migration globale lors du deuxième essai est inférieure à celle du premier essai, et la migration globale lors du troisième essai est inférieure à celle du deuxième essai. La conformité avec la limite de migration globale est vérifiée sur la base du niveau de migration globale constaté lors du troisième essai.
+L’essai de migration globale applicable est effectué trois fois sur un échantillon unique, en utilisant chaque fois une autre portion de simulant. La migration est déterminée à l’aide d’une méthode d’analyse conforme aux dispositions de l’art. 34 du règlement (CE) n<sup>o</sup> 2017/625[^44]. La migration globale lors du deuxième essai est inférieure à celle du premier essai, et la migration globale lors du troisième essai est inférieure à celle du deuxième essai. La conformité avec la limite de migration globale est vérifiée sur la base du niveau de migration globale constaté lors du troisième essai.
 
 S’il est techniquement impossible de soumettre le même échantillon à trois essais, comme dans le cas d’un essai effectué dans de l’huile, l’essai de migration globale peut être effectué par des essais de différents échantillons pendant trois périodes différentes d’une durée correspondant à un, deux et trois fois la durée d’essai de contact applicable. La différence entre les résultats des troisième et deuxième essais est considérée comme représentant la migration globale. La conformité est vérifiée sur la base de cette différence, qui ne dépasse pas la limite de migration globale. De plus, la différence entre les résultats du deuxième et du premier essai doit être inférieure aux résultats du premier essai et la différence entre les résultats du troisième et du deuxième essai doit être inférieure à la différence entre les résultats du deuxième et du premier essai.
 
@@ -918,7 +930,7 @@ La denrée alimentaire est traitée conformément aux instructions de cuisson fi
 
 ##### 2.4.1.3 Analyse des substances cédées
 
-La migration spécifique est analysée dans la denrée alimentaire à l’aide d’une méthode d’analyse conforme aux dispositions de l’art. 46 de l’ordonnance du <br>16 décembre 2016 sur l’exécution de la législation sur les denrées alimentaires <br>(OELDAl)[^43].
+La migration spécifique est analysée dans la denrée alimentaire à l’aide d’une méthode d’analyse conforme aux dispositions de l’art. 46 de l’ordonnance du <br>16 décembre 2016 sur l’exécution de la législation sur les denrées alimentaires <br>(OELDAl)[^45].
 
 ##### 2.4.1.4 Prise en compte de substances provenant d’autres sources
 
@@ -1119,7 +1131,7 @@ Explications concernant les listes
 | – Éther bis-(2-hydroxyéthylique) [= diéthylèneglycol]– Éthanediol [= monoéthylèneglycol] |  | Seulement pour les pellicules destinées à être vernies et ensuite utilisées pour des denrées alimentaires non humides, c’est-à-dire qui ne contiennent pas d’eau physiquement libre à la surface. La quantité totale d’éther bis(2-hydroxyéthylique) et d’éthanediol présente dans les denrées alimentaires ayant été en contact avec une pellicule de ce type ne peut dépasser 30 mg par kg de la denrée alimentaire. |
 | – 1,3-Butanediol– Glycérol– 1,2-Propanediol [= 1,2‑propylèneglycol]– Polyoxyéthylène [= polyéthylèneglycol] |  | Poids moléculaire moyen entre 250 et 1200. |
 | – 1,2-Polyoxypropylène [= 1,2‑polypropylèneglycol] |  | Poids moléculaire moyen inférieur ou égal à 400 et teneur en 1,3-propanediol libre inférieure ou égale à 1 % (m/m) en substance. |
-| – Sorbitol | [tab] | [tab] |
+| – Sorbitol |  |  |
 | – Tétraéthylèneglycol |  |  |
 | – Triéthylèneglycol |  |  |
 | – Urée |  |  |
@@ -1194,11 +1206,11 @@ Explications concernant les listes
 | – Caséine |  |  |
 | – Colophane et/ou ses produits de polymérisation, d’hydrogénation ou de disproportionation et leurs esters des alcools méthylique et éthylique et alcools polyvalents C<sub>2</sub>–C<sub>6</sub> ou les mélanges de ces alcools |  |  |
 | – Colophane et/ou ses produits de polymérisation, d’hydrogénation ou de disproportionation condensés avec les acides acrylique et/ou maléique et/ou citrique et/ou fumarique et/ou phtalique et/ou 2,2-bis-(4-hydroxyphényl) propane-formaldéhyde et estérifiés avec les alcools méthylique et éthylique ou les alcools polyvalents de C<sub>2</sub> à C<sub>6</sub> ou les mélanges de ces alcools |  |  |
-| – Esters dérivés d’éther bis(2-hdroxy-éthylique) avec les produits d’addition de β-pinène, dipentène et/ou diterpène et anhydride maléique | [tab] | [tab] |
+| – Esters dérivés d’éther bis(2-hdroxy-éthylique) avec les produits d’addition de β-pinène, dipentène et/ou diterpène et anhydride maléique |  |  |
 | – Gélatine alimentaire |  |  |
 | – Huile de ricin et ses produits de déshydratation et/ou d’hydrogénation et ses produits de condensation avec le polyglycérol, les acides adipique, citrique, maléique, phtalique et sébacique |  |  |
 | – Résines naturelles [= damar] |  |  |
-| – Poly-β-pinène [= résines terpéniques] | [tab] | [tab] |
+| – Poly-β-pinène [= résines terpéniques] |  |  |
 | – Résines urée formaldéhyde (voir agents d’ancrage) |  |  |
 | 3. Plastifiants |  | La quantité totale des substances ne peut dépasser 6 mg/dm<sup>2</sup> du vernis sur la face en contact avec les denrées alimentaires. |
 | – Acétyl citrate de tributyle |  |  |
@@ -1264,14 +1276,14 @@ Annexe 8
 | Objet | Substance | Valeur limite |
 |---|---|---|
 | a. objets non remplissables et objets remplissables dont la profondeur interne est inférieure ou égale à 25 mm: | plomb | 0,8 mg/dm<sup>2</sup> |
-| [tab] | cadmium | 0,07 mg/dm<sup>2</sup> |
+|  | cadmium | 0,07 mg/dm<sup>2</sup> |
 | b. objets remplissables dont la profondeur interne est supérieure à 25 mm: | plomb | 4,0 mg/l |
-| [tab] | cadmium | 0,3 mg/l |
+|  | cadmium | 0,3 mg/l |
 | c. ustensiles de cuisson, de cuisson au four, emballages et récipients de stockage ayant une capacité supérieure à trois litres: | plomb | 1,5 mg/l |
-| [tab] | cadmium | 0,1 mg/l |
+|  | cadmium | 0,1 mg/l |
 
 - 2. Lorsqu’un objet est constitué d’un récipient muni d’un couvercle, le récipient et la surface interne du couvercle sont examinés dans les mêmes conditions. La somme des deux taux de cession de plomb ou de cadmium ainsi obtenue est rapportée, selon le cas, à la surface (al. 1, let. a) ou au volume (al. 1, let. b et c) du seul récipient. Pour l’appréciation, il y a lieu de tenir compte de la valeur limite exprimée en mg/dm2 ou en mg/l, telle que fixée à l’al. 1 pour le récipient en question.
-- 3. La mesure de la cession du plomb et du cadmium et les méthodes d’analyse à utiliser se fondent sur les annexes I et II de la directive 84/500/CEE[^44].
+- 3. La mesure de la cession du plomb et du cadmium et les méthodes d’analyse à utiliser se fondent sur les annexes I et II de la directive 84/500/CEE[^46].
 
 Annexe 8a
 
@@ -1292,13 +1304,13 @@ Annexe 9
 
 (art. 32, al. 1 et 2)
 
-# Liste des substances admises pour la fabrication des matériaux et objets en silicone et exigences qui s’y rapportent[^45]
+# Liste des substances admises pour la fabrication des matériaux et objets en silicone et exigences qui s’y rapportent[^47]
 
 Annexe 10
 
 (art. 35, let. a et b)
 
-# Liste des substances admises pour la fabrication des encres d’emballage et exigences y relatives[^46]
+# Liste des substances admises pour la fabrication des encres d’emballage et exigences y relatives[^48]
 
 Annexe 11
 
@@ -1367,10 +1379,25 @@ Annexe 13
 - 1.2 L’utilisation et/ou la présence de Novolac glycidyl éthers (NOGE), y compris de Bis(4-hydroxyphényl)-méthane bis(2,3-époxypropyl) éther (BFDGE, N<sup>o</sup> CAS 39817-09-9), dans la fabrication des matériaux et objets sont interdites.
 - 1.3 Les exigences des ch. 1.1 et 1.2 ne s’appliquent pas aux conteneurs ou réservoirs de stockage d’une capacité supérieure à 10 000 litres ou aux canalisations qui les équipent ou auxquelles ils sont reliés, enduits de revêtements spéciaux dits «à haut rendement».
 
-## 2. 2,2-Bis(4-hydroxyphényl)propane (BPA)
+## 2 Bisphénol A
 
-- 2.1 La migration dans ou sur des denrées alimentaires du 2,2-bis(4-hydroxyphényl)propane (BPA, N<sup>o</sup> CAS 80-05-7) provenant de vernis ou de revêtements appliqués sur des matériaux et objets ne doit pas excéder une limite de migration spécifique de 0,05 mg de BPA par kg de denrées alimentaires (mg/kg).
-- 2.2 En dérogation au ch. 2.1, aucune migration de BPA n’est autorisée à partir de vernis ou de revêtements appliqués sur des matériaux et objets spécifiquement destinés à entrer en contact avec des préparations pour nourrissons, des préparations de suite, des préparations à base de céréales, des denrées alimentaires pour bébés, des denrées alimentaires destinées à des fins médicales spéciales mises au point pour répondre aux besoins nutritionnels des nourrissons et des enfants en bas âge ou des boissons à base de lait et des produits similaires spécifiquement destinés aux enfants en bas âge au sens de l’ordonnance du DFI du 16 décembre 2016 sur les denrées alimentaires destinées aux personnes ayant des besoins nutritionnels particuliers[^47].
+- 2.1 L’utilisation de 2,2-bis(4-hydroxyphényl)propane (BPA, n<sup>o</sup> CAS 80-05-7) et de ses sels dans la fabrication de vernis et de revêtements et la mise sur le marché de matériaux et objets enduits d’un vernis ou d’un revêtement fabriqué à l’aide de BPA sont interdites.
+- 2.2 En dérogation au ch. 2.1, le BPA peut être utilisé comme monomère ou substance de départ dans la fabrication de résines époxy liquides en vue de leur application sur des matériaux ou objets autoporteurs d’une capacité supérieure à 1000 litres. La migration dans les denrées alimentaires ne doit pas être détectable. La limite de détection est fixée à 1 μg/kg de denrée alimentaire. Les objets finis entrant en contact avec des denrées alimentaires sont nettoyés et rincés avant d’être mis en contact pour la première fois avec des denrées alimentaires.
+- 2.3 Une méthode d’extraction est utilisée pour vérifier qu’un matériau ou un objet ne contient pas de BPA. La limite de détection de la méthode doit être de 1 μg/kg.
+
+## 3 Bisphénols et dérivés des bisphénols
+
+- 3.1 Les structures chimiques sont les suivantes:
+
+| Bisphénol: | [Bild] |
+|---|---|
+| Dérivé des bisphénols: | [Bild] |
+| X désigne tout groupe de liaison séparant les deux anneaux de phényle par un seul atome. L’atome peut toutefois avoir n’importe quel(s) substituant(s). R<sub>1</sub> à R<sub>10</sub> désignent tout substituant. Au moins un des substituants n’est pas un atome d’hydrogène (H). |  |
+
+- 3.2 Les vernis et les revêtements de matériaux et objets fabriqués à l’aide d’un autre bisphénol ou dérivé des bisphénols ne doivent pas contenir de résidus de 2,2-bis(4-hydroxyphényl)propane (BPA, n<sup>o</sup> CAS 80‑05‑7).
+- 3.3 Un bisphénol dangereux ou un dérivé dangereux des bisphénols est un bisphénol ou un dérivé des bisphénols répertorié à l’annexe 2, ch. 1, OChim[^49] en raison de sa classification harmonisée dans la catégorie 1A ou 1B «mutagène», «cancérogène», «toxique pour la reproduction» ou la catégorie 1 «perturbateur endocrinien» pour la santé humaine (substance CMRPE).
+- 3.4 L’utilisation de bisphénols dangereux autres que le BPA ou les dérivés dangereux des bisphénols dans la fabrication de vernis et de revêtements, et la mise sur le marché de matériaux et objets enduits d’un vernis ou d’un revêtement fabriqué à l’aide de bisphénols dangereux autres que le BPA ou de dérivés dangereux des bisphénols sont interdites.
+- 3.5 Une méthode d’extraction est utilisée pour vérifier qu’un matériau ou un objet ne contient pas de bisphénol dangereux ou de dérivé dangereux des bisphénols. La limite de détection de la méthode doit être de 1 μg/kg.
 
 Annexe 14
 
@@ -1384,12 +1411,8 @@ La déclaration de conformité visée à l’art. 40*b*, al. 2, contient les inf
 - b. l’identité et l’adresse de la personne responsable qui fabrique ou importe le matériau ou l’objet enduit;
 - c. l’identité du matériau ou de l’objet enduit;
 - d. la date de la déclaration;
-- e. la confirmation de la conformité du verni ou revêtement aux prescriptions légales applicables;
-- f.
-  des spécifications relatives à l’utilisation du matériau ou de l’objet enduit, telles que:
-  - 1. les types de denrées alimentaires destinées à être mises en contact avec celui-ci,
-  - 2. la durée et la température du traitement et de l’entreposage au contact de denrées alimentaires,
-  - 3. le rapport surface en contact avec la denrée alimentaire/volume le plus élevé dont la conformité a été vérifié conformément aux exigences légales.
+- e. la confirmation de la conformité du vernis ou revêtement aux prescriptions légales applicables;
+- f. une liste des bisphénols ou dérivés des bisphénols utilisés dans la fabrication du matériau ou de l’objet.
 
 Annexe 15
 
@@ -1405,7 +1428,7 @@ La déclaration de conformité visée à l’art. 35*a*, al. 2, contient les inf
 - 4. la date de la déclaration;
 - 5. la confirmation de la conformité des couches d’encres d’emballage en tant que partie des matériaux et objets, des encres d’emballage ainsi que des substances destinées à la fabrication des encres d’emballages aux exigences pertinentes de la section 12 de la présente ordonnance et de l’ ODAlOUs;
 - 6. des informations adéquates relatives aux substances utilisées ou à leurs produits de dégradation ou de réaction ainsi qu’aux impuretés, afin de permettre aux exploitants en aval d’assurer le respect des dispositions de l’ordonnance; ces informations comprennent notamment l’identification et la quantité des substances présentes dans le matériau à chaque stade intermédiaire de la fabrication et susceptibles de migrer du matériau fini vers les denrées alimentaires ou les simulants de denrées alimentaires;
-- 7. des informations adéquates relatives aux substances faisant l’objet d’une restriction dans les denrées alimentaires, obtenues par des données expérimentales ou un calcul théorique de leur niveau de migration spécifique et, le cas échéant, les critères de pureté conformément à l’OAdd[^48], pour permettre à l’utilisateur de ces matériaux ou objets de se conformer aux dispositions applicables aux denrées alimentaires;
+- 7. des informations adéquates relatives aux substances faisant l’objet d’une restriction dans les denrées alimentaires, obtenues par des données expérimentales ou un calcul théorique de leur niveau de migration spécifique et, le cas échéant, les critères de pureté conformément à l’OAdd[^50], pour permettre à l’utilisateur de ces matériaux ou objets de se conformer aux dispositions applicables aux denrées alimentaires;
 - 8. des spécifications relatives à l’util**is**ation des encres d’emballages, telles que:
 - 8.1 les groupes de matériaux et d’objets sur lesquels les encres d’emballages peuvent être utilisées,
 - 8.2 les denrées alimentaires mises en contact avec les matériaux et objets imprimés:
@@ -1436,7 +1459,7 @@ La déclaration de conformité visée à l’art. 35*a*, al. 2, contient les inf
 [^20]: Introduit par le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 836).
 [^21]: Nouvelle teneur selon le ch. I de l’O du DFI du 23 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3371).
 [^22]: Nouvelle teneur selon le ch. I de l’O du DFI du 23 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3371).
-[^23]: L’ouvrage peut être obtenu auprès de l’Office fédéral des constructions et de la logistique, Vente des publications fédérales, 3003 Berne: www.publicationsfederales.ch.
+[^23]: L’ouvrage peut être obtenu auprès de l’Office fédéral des constructions et de la logistique, Vente des publications fédérales, 3003 Berne: www.publicationsfederales.ch .
 [^24]: RS 817.022.31
 [^25]: Nouvelle teneur selon le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 836).
 [^26]: Nouvelle teneur selon le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 836).
@@ -1451,14 +1474,16 @@ La déclaration de conformité visée à l’art. 35*a*, al. 2, contient les inf
 [^35]: RO 2005 6363
 [^36]: Introduit par le ch. I de l’O du DFI du 23 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3371).
 [^37]: Introduit par le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 836).
-[^38]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2024/755 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
-[^39]: RS 817.022.31
-[^40]: RS 817.022.104
-[^41]: Règlement (UE) 2017/625 du Parlement européen et du Conseil du 15 mars 2017 concernant les contrôles officiels et les autres activités officielles servant à assurer le respect de la législation alimentaire et de la législation relative aux aliments pour animaux ainsi que des règles relatives à la santé et au bien-être des animaux, à la santé des végétaux et aux produits phytopharmaceutiques, modifiant les règlements du Parlement européen et du Conseil (CE) no 999/2001, (CE) no 396/2005, (CE) no 1069/2009, (CE) no 1107/2009, (UE) no 1151/2012, (UE) no 652/2014, (UE) 2016/429 et (UE) 2016/2031, les règlements du Conseil (CE) no 1/2005 et (CE) no 1099/2009 ainsi que les directives du Conseil 98/58/CE, 1999/74/CE, 2007/43/CE, 2008/119/CE et 2008/120/CE, et abrogeant les règlements du Parlement européen et du Conseil (CE) no 854/2004 et (CE) no 882/2004, les directives du Conseil 89/608/CEE, 89/662/CEE, 90/425/CEE, 91/496/CEE, 96/23/CE, 96/93/CE et 97/78/CE ainsi que la décision 92/438/CEE du Conseil (règlement sur les contrôles officiels), JO L 95 du 7.4.2017, p. 1; modifié en dernier lieu par le règlement délégué (UE) 2021/1756, JO L 357 du 8.10.2021, p. 27.
-[^42]: Cf. note de bas de page relative à l’annexe 4, ch. 2.3.3.1.
-[^43]: [RO 2017 359; 2018 1251. RO 2020 2465 art. 116]. Voir actuellement l’O du 27 mai 2020 (RS 817.042).
-[^44]: Directive 84/500/CEE du Conseil du 15 octobre 1984 relative au rapprochement des législations des États membres en ce qui concerne les objets céramiques destinés à entrer en contact avec les denrées alimentaires, JO L 277 du 20.10.1984, p. 12; modifiée en dernier lieu par la directive 2005/31/CE, JO L 110 du 30.4.2005, p. 36.
-[^45]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2023/836 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
-[^46]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2024/755 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
-[^47]: RS 817.022.104
-[^48]: RS 817.022.31
+[^38]: Introduit par le ch. I de l’O de l’OSAV du 2 juin 2025, en vigueur depuis le 1er juil. 2025 (RO 2025 395).
+[^39]: RO 2024 755
+[^40]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2025/395 > Informations générales > Portée de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
+[^41]: RS 817.022.31
+[^42]: RS 817.022.104
+[^43]: Règlement (UE) 2017/625 du Parlement européen et du Conseil du 15 mars 2017 concernant les contrôles officiels et les autres activités officielles servant à assurer le respect de la législation alimentaire et de la législation relative aux aliments pour animaux ainsi que des règles relatives à la santé et au bien-être des animaux, à la santé des végétaux et aux produits phytopharmaceutiques, modifiant les règlements du Parlement européen et du Conseil (CE) no 999/2001, (CE) no 396/2005, (CE) no 1069/2009, (CE) no 1107/2009, (UE) no 1151/2012, (UE) no 652/2014, (UE) 2016/429 et (UE) 2016/2031, les règlements du Conseil (CE) no 1/2005 et (CE) no 1099/2009 ainsi que les directives du Conseil 98/58/CE, 1999/74/CE, 2007/43/CE, 2008/119/CE et 2008/120/CE, et abrogeant les règlements du Parlement européen et du Conseil (CE) no 854/2004 et (CE) no 882/2004, les directives du Conseil 89/608/CEE, 89/662/CEE, 90/425/CEE, 91/496/CEE, 96/23/CE, 96/93/CE et 97/78/CE ainsi que la décision 92/438/CEE du Conseil (règlement sur les contrôles officiels), JO L 95 du 7.4.2017, p. 1; modifié en dernier lieu par le règlement délégué (UE) 2021/1756, JO L 357 du 8.10.2021, p. 27.
+[^44]: Cf. note de bas de page relative à l’annexe 4, ch. 2.3.3.1.
+[^45]: [RO 2017 359; 2018 1251. RO 2020 2465 art. 116]. Voir actuellement l’O du 27 mai 2020 (RS 817.042).
+[^46]: Directive 84/500/CEE du Conseil du 15 octobre 1984 relative au rapprochement des législations des États membres en ce qui concerne les objets céramiques destinés à entrer en contact avec les denrées alimentaires, JO L 277 du 20.10.1984, p. 12; modifiée en dernier lieu par la directive 2005/31/CE, JO L 110 du 30.4.2005, p. 36.
+[^47]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2023/836 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
+[^48]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2025/395 > Informations générales > Portée de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
+[^49]: RS 813.11
+[^50]: RS 817.022.31
