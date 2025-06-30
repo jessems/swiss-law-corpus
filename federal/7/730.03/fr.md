@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/766"
 title: "Ordonnance du 1<sup>er</sup> novembre 2017 sur l'encouragement de la production d'électricité issue d'énergies renouvelables (OEneR)"
 short: "OEneR"
 lang: "fr"
-version: "2025-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/766/20250301/fr/xml/fedlex-data-admin-ch-eli-cc-2017-766-20250301-fr-xml.xml"
+version: "2025-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/766/20250701/fr/xml/fedlex-data-admin-ch-eli-cc-2017-766-20250701-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur l’encouragement de la production d’électricité issue d�
 
 (OEneR)
 
-du 1<sup>er</sup> novembre 2017 (État le 1<sup>er</sup> mars 2025)
+du 1<sup>er</sup> novembre 2017 (État le 1<sup>er</sup> juillet 2025)
 
 Le Conseil fédéral suisse,
 
@@ -869,7 +869,7 @@ L’organe d’exécution révoque la garantie visée à l’art. 30*e*<sup>novi
 
 ###### Art. 32[^44] Autorisation d’un début anticipé des travaux
 
-L’OFEN peut autoriser un début anticipé des travaux pour les installations hydroélectriques, les installations de biomasse et les installations de géothermie lorsque l’attente de la garantie de principe impliquerait de sérieux préjudices. L’autorisation ne donne pas droit à une contribution d’investissement.
+L’autorité compétente peut autoriser un début anticipé des travaux pour les installations hydroélectriques, les installations de biomasse et les installations de géothermie lorsque l’attente de la garantie de principe impliquerait de sérieux préjudices. L’autorisation ne donne pas droit à une contribution d’investissement.
 
 ###### Art. 33[^45] Exigences applicables à l’exploitation et au fonctionnement de l’installation
 
@@ -1353,8 +1353,8 @@ L’art. 30*b*<sup>bis</sup> s’applique pour déterminer si l’agrandissement
 
 La contribution d’investissement se monte à 60 % des coûts d’investissement imputables pour:
 
-- a. les nouvelles installations et les agrandissements réputés notables au sens de l’art. 47, al. 1, let. a à c, ou e, pour autant que 50 % au moins de la production supplémentaire soient générés durant le semestre d’hiver et que cette production hivernale atteigne au moins 5 GWh;
-- b. les agrandissements réputés notables au sens de l’art. 47, al. 1, let. d.
+- a. les nouvelles installations et les agrandissements réputés notables au sens de l’art. 30*b*<sup>bis</sup>, al. 1, let. a à c, ou e, pour autant que 50 % au moins de la production supplémentaire soient générés durant le semestre d’hiver et que cette production hivernale atteigne au moins 5 GWh;
+- b. les agrandissements réputés notables au sens de l’art. 30*b*<sup>bis</sup>, al. 1, let. d.[^90]
 
 <sup>3</sup>
 
@@ -1373,7 +1373,7 @@ Pour les rénovations notables, la contribution d’investissement s’élève �
 
 ###### Art. 49 Ordre de prise en compte
 
-<sup>1</sup> La date de dépôt de la demande est déterminante pour la prise en compte d’un projet de réalisation, d’agrandissement notable ou de rénovation notable d’une installation hydroélectrique d’une puissance maximale de 10 MW.[^90]
+<sup>1</sup> La date de dépôt de la demande est déterminante pour la prise en compte d’un projet de réalisation, d’agrandissement notable ou de rénovation notable d’une installation hydroélectrique d’une puissance maximale de 10 MW.[^91]
 
 <sup>2</sup> Si les demandes déposées un même jour ne peuvent pas toutes être prises en compte, les projets qui présentent la production supplémentaire la plus importante par rapport à la contribution d’investissement sont choisis prioritairement.
 
@@ -1387,9 +1387,9 @@ Pour les rénovations notables, la contribution d’investissement s’élève �
 
 ## Section 3 Ordre de prise en compte des installations hydroélectriques d’une puissance supérieure à 10 MW
 
-###### Art. 51[^91] Moyens disponibles et dates de référence
+###### Art. 51[^92] Moyens disponibles et dates de référence
 
-<sup>1</sup> Les moyens qui peuvent être utilisés pour les contributions d’investissement destinées aux installations hydroélectriques d’une puissance supérieure à 10 MW (art. 36, al. 2, OEne[^92]) sont attribués à un rythme bisannuel. La période de deux ans débute le 1<sup>er</sup> janvier de l’année pour laquelle une date de référence est fixée.
+<sup>1</sup> Les moyens qui peuvent être utilisés pour les contributions d’investissement destinées aux installations hydroélectriques d’une puissance supérieure à 10 MW (art. 36, al. 2, OEne[^93]) sont attribués à un rythme bisannuel. La période de deux ans débute le 1<sup>er</sup> janvier de l’année pour laquelle une date de référence est fixée.
 
 <sup>2</sup> Les demandes doivent être déposées jusqu’à une date de référence bisannuelle. La date de référence est le 30 juin de chaque année civile dont le chiffre est pair, la dernière étant le 30 juin 2034.
 
@@ -1397,15 +1397,15 @@ Pour les rénovations notables, la contribution d’investissement s’élève �
 
 ###### Art. 52 Ordre de prise en compte
 
-<sup>1</sup> Si les demandes déposées jusqu’à une date de référence ne peuvent pas toutes être prises en compte, les projets menant à la réalisation d’une nouvelle installation ou d’un agrandissement qui présentent la production supplémentaire la plus importante par rapport à la contribution d’investissement sont choisis prioritairement. Dans le cas de projets qui, à la suite de mesures de construction, peuvent permettre de stocker une quantité d’énergie additionnelle, cette quantité d’énergie est ajoutée à la production supplémentaire.[^93]
+<sup>1</sup> Si les demandes déposées jusqu’à une date de référence ne peuvent pas toutes être prises en compte, les projets menant à la réalisation d’une nouvelle installation ou d’un agrandissement qui présentent la production supplémentaire la plus importante par rapport à la contribution d’investissement sont choisis prioritairement. Dans le cas de projets qui, à la suite de mesures de construction, peuvent permettre de stocker une quantité d’énergie additionnelle, cette quantité d’énergie est ajoutée à la production supplémentaire.[^94]
 
 <sup>2</sup> Sont prises en compte toutes les demandes qui peuvent être financées intégralement par les moyens disponibles pour la période de deux ans.
 
-<sup>3</sup> Si des moyens sont encore disponibles et qu’ils atteignent au moins 50 % de la contribution d’investissement nécessaire pour le projet qui suit dans l’ordre de prise en compte des projets menant à la réalisation d’une nouvelle installation ou d’un agrandissement, ce projet est aussi pris en compte. Le montant nécessaire à ce projet est déduit des moyens disponibles à la date de référence suivante.[^94]
+<sup>3</sup> Si des moyens sont encore disponibles et qu’ils atteignent au moins 50 % de la contribution d’investissement nécessaire pour le projet qui suit dans l’ordre de prise en compte des projets menant à la réalisation d’une nouvelle installation ou d’un agrandissement, ce projet est aussi pris en compte. Le montant nécessaire à ce projet est déduit des moyens disponibles à la date de référence suivante.[^95]
 
 <sup>4</sup> Si les moyens restants n’atteignent pas 50 %, aucun autre projet n’est pris en compte et les moyens restants sont ajoutés aux moyens disponibles pour la période de deux ans suivante.
 
-<sup>5</sup> Si toutes les demandes de contribution d’investissement pour de nouvelles installations ou des agrandissements déposées jusqu’à une date de référence peuvent être prises en compte et que des moyens sont ensuite encore disponibles, les projets menant à la réalisation de rénovations sont pris en compte. Les projets qui présentent la production supplémentaire la plus importante par rapport à la contribution d’investissement sont choisis prioritairement.[^95]
+<sup>5</sup> Si toutes les demandes de contribution d’investissement pour de nouvelles installations ou des agrandissements déposées jusqu’à une date de référence peuvent être prises en compte et que des moyens sont ensuite encore disponibles, les projets menant à la réalisation de rénovations sont pris en compte. Les projets qui présentent la production supplémentaire la plus importante par rapport à la contribution d’investissement sont choisis prioritairement.[^96]
 
 <sup>6</sup> Les demandes pour des installations qui ne peuvent pas être prises en compte sont réévaluées aux dates de référence suivantes en même temps que les nouvelles demandes conformément aux al. 1 à 5.
 
@@ -1425,13 +1425,13 @@ Pour les rénovations notables, la contribution d’investissement s’élève �
 
 Lorsqu’il ressort de l’examen de la demande que les conditions d’octroi sont remplies et que des moyens sont disponibles pour sa prise en compte, l’OFEN garantit la contribution d’investissement dans son principe et fixe ce qui suit:
 
-- a.[^96] le montant de la contribution d’investissement, calculé en pourcentage des coûts d’investissement imputables;
+- a.[^97] le montant de la contribution d’investissement, calculé en pourcentage des coûts d’investissement imputables;
 - b. le montant maximal que la contribution d’investissement ne doit pas dépasser;
 - c. la date à laquelle la construction doit commencer au plus tard;
 - d. le plan de paiement visé à l’art. 60;
 - e. le délai de mise en service de l’installation.
 
-###### Art. 55[^97] Avis de mise en service
+###### Art. 55[^98] Avis de mise en service
 
 L’obligation de remettre un avis de mise en service se fonde sur l’art. 30*b*<sup>decies</sup>, al. 1 et 2.
 
@@ -1457,7 +1457,7 @@ Sur demande, l’OFEN peut prolonger les délais de mise en service et de remise
 
 La production nette annuelle depuis la mise en service doit être déclarée à l’OFEN après la cinquième année complète d’exploitation.
 
-###### Art. 59[^98] Fixation définitive de la contribution d’investissement
+###### Art. 59[^99] Fixation définitive de la contribution d’investissement
 
 Si les conditions d’octroi sont encore remplies au moment de la déclaration de la production nette, l’OFEN fixe définitivement la contribution d’investissement en s’appuyant sur les coûts d’investissement effectifs.
 
@@ -1488,40 +1488,40 @@ Les coûts de construction, de planification et de direction des travaux ainsi q
 
 <sup>3</sup> Les prestations propres de l’exploitant telles que les prestations de planification ou de construction propres ne sont imputables que si elles sont usuelles et peuvent être justifiées au moyen d’un rapport de travail détaillé.
 
-<sup>4</sup> Lorsque des investissements destinés à rénover, à agrandir ou à remplacer une installation existante sont réalisés pendant la durée de la concession et que la durée résiduelle de la concession de l’installation est inférieure à la durée moyenne d’utilisation, pondérée en fonction des investissements, des pièces déterminantes de l’installation, les coûts d’investissement imputables sont pris en compte selon le rapport entre la durée résiduelle de la concession et la durée d’utilisation pondérée des investissements en appliquant un taux d’actualisation annuel correspondant au taux d’intérêt calculé. Cette règle ne s’applique pas lorsqu’il existe une convention portant sur une indemnisation de la valeur résiduelle et prenant en compte de manière appropriée une éventuelle contribution d’investissement.[^99]
+<sup>4</sup> Lorsque des investissements destinés à rénover, à agrandir ou à remplacer une installation existante sont réalisés pendant la durée de la concession et que la durée résiduelle de la concession de l’installation est inférieure à la durée moyenne d’utilisation, pondérée en fonction des investissements, des pièces déterminantes de l’installation, les coûts d’investissement imputables sont pris en compte selon le rapport entre la durée résiduelle de la concession et la durée d’utilisation pondérée des investissements en appliquant un taux d’actualisation annuel correspondant au taux d’intérêt calculé. Cette règle ne s’applique pas lorsqu’il existe une convention portant sur une indemnisation de la valeur résiduelle et prenant en compte de manière appropriée une éventuelle contribution d’investissement.[^100]
 
-###### Art. 62[^100] Coûts non imputables
+###### Art. 62[^101] Coûts non imputables
 
 <sup>1</sup>
 
 Ne sont notamment pas imputables:
 
 - a. les coûts en lien avec des parties de l’installation qui servent au pompage-turbinage;
-- b.[^101] les coûts qui sont indemnisés d’une autre manière, en particulier les coûts des mesures visées à l’art. 83*a* LEaux[^102] et à l’art. 10 LFSP[^103];
-- c.[^104]
+- b.[^102] les coûts qui sont indemnisés d’une autre manière, en particulier les coûts des mesures visées à l’art. 83*a* LEaux[^103] et à l’art. 10 LFSP[^104];
+- c.[^105]
   les coûts pour les parties des installations ci-après pour lesquelles aucune garantie de principe ou autorisation de début anticipé des travaux précisée à l’art. 32 n’a été accordée:
   - 1. les parties des installations d’exploitation accessoire qui servent en premier lieu à l’utilisation principale,
   - 2. les parties des installations d’exploitation accessoire qui ne servent pas à l’utilisation principale, mais qui sont érigées en même temps que les parties destinées à cette dernière et qui sont conçues pour la production d’électricité.
 
 <sup>2</sup> Si une partie de l’installation ne sert pas exclusivement au pompage-turbinage, seuls les coûts qui concernent le pompage-turbinage peuvent ne pas être pris en compte.
 
-###### Art. 63[^105] Calcul des coûts non couverts et de la contribution d’investissement dans des cas particuliers
+###### Art. 63[^106] Calcul des coûts non couverts et de la contribution d’investissement dans des cas particuliers
 
 <sup>1</sup> Lorsque des indices donnent à penser qu’il n’y a pas de coûts non couverts pour l’installation concernée (art. 29, al. 3, let. b<sup>bis</sup>, LEne), un calcul est effectué selon l’annexe 4 pour déterminer s’il y a des coûts non couverts.
 
 <sup>2</sup> Lorsque la contribution d’investissement est supérieure aux coûts non couverts, elle est réduite en conséquence.
 
-<sup>3</sup> Le requérant doit fournir à l’OFEN le calcul de rentabilité interne à l’entreprise actualisé pour le projet.[^106]
+<sup>3</sup> Le requérant doit fournir à l’OFEN le calcul de rentabilité interne à l’entreprise actualisé pour le projet.[^107]
 
-###### Art. 64 à 66[^107]
+###### Art. 64 à 66[^108]
 
 # Chapitre 6 Contribution d’investissement allouée pour les installations de biomasse
 
 ## Section 1 Conditions d’octroi
 
-###### Art. 67[^108]
+###### Art. 67[^109]
 
-###### Art. 68[^109] Agrandissement ou rénovation notables
+###### Art. 68[^110] Agrandissement ou rénovation notables
 
 <sup>1</sup> L’art. 30*e*<sup>ter</sup> s’applique pour déterminer si l’agrandissement ou la rénovation d’une installation de biogaz ou d’une centrale électrique à bois est réputé notable.
 
@@ -1541,15 +1541,15 @@ La rénovation d’une autre installation de biomasse est réputée notable lors
 
 <sup>2</sup> En cas de rénovation notable, l’installation doit produire au moins autant d’électricité après la rénovation qu’avant celle-ci.
 
-## Section 2[^110] Contribution d’investissement
+## Section 2[^111] Contribution d’investissement
 
-###### Art. 70[^111] Taux
+###### Art. 70[^112] Taux
 
 <sup>1</sup> La contribution d’investissement pour les UIOM, les installations d’incinération des boues et les installations au gaz de décharge est déterminée au cas par cas et s’élève à 20 % des coûts d’investissement imputables.
 
 <sup>2</sup> La contribution d’investissement pour les installations de biogaz, les centrales électriques à bois et les installations au gaz d’épuration est déterminée selon le principe des installations de référence, sur la base des taux fixés à l’annexe 2.3.
 
-###### Art. 71[^112] Contribution maximale
+###### Art. 71[^113] Contribution maximale
 
 La contribution d’investissement ne peut pas dépasser les montants suivants:
 
@@ -1574,7 +1574,7 @@ La contribution d’investissement ne peut pas dépasser les montants suivants:
 
 <sup>3</sup> Lorsque des moyens sont à nouveau disponibles, les projets sont pris en compte en fonction de la date de dépôt de la demande.
 
-## Section 4 Procédure de demande pour les UIOM, les installations d’incinération des boues et les installations au gaz de décharge[^113]
+## Section 4 Procédure de demande pour les UIOM, les installations d’incinération des boues et les installations au gaz de décharge[^114]
 
 ###### Art. 74 Demande
 
@@ -1588,7 +1588,7 @@ La contribution d’investissement ne peut pas dépasser les montants suivants:
 
 Lorsqu’il ressort de l’examen de la demande que les conditions d’octroi sont remplies et que des moyens sont disponibles pour sa prise en compte, l’OFEN garantit la contribution d’investissement dans son principe et fixe ce qui suit:
 
-- a.[^114] le montant de la contribution d’investissement, calculé en pourcentage des coûts d’investissement imputables;
+- a.[^115] le montant de la contribution d’investissement, calculé en pourcentage des coûts d’investissement imputables;
 - b. le montant maximal que la contribution d’investissement ne doit pas dépasser;
 - c. la date à laquelle la construction doit commencer au plus tard;
 - d. le plan de paiement visé à l’art. 80;
@@ -1614,7 +1614,7 @@ Il doit comporter au moins les données et les documents suivants:
 
 L’art. 57 s’applique par analogie à la prolongation des délais de mise en service et de remise de l’avis de fin des travaux.
 
-###### Art. 79[^115] Fixation définitive de la contribution d’investissement
+###### Art. 79[^116] Fixation définitive de la contribution d’investissement
 
 Si les conditions d’octroi sont encore remplies au moment de l’avis de fin des travaux, l’OFEN fixe définitivement la contribution d’investissement en s’appuyant sur les coûts d’investissement effectifs.
 
@@ -1628,7 +1628,7 @@ Si les conditions d’octroi sont encore remplies au moment de l’avis de fin d
 
 <sup>4</sup> La dernière tranche ne peut être versée qu’après la fixation définitive de la contribution d’investissement. Jusque-là, au maximum 80 % du montant maximal fixé dans la garantie visée à l’art. 75 peuvent être versés.
 
-## Section 4a[^116] Procédure de demande pour les installations de biogaz, les centrales électriques à bois et les installations au gaz d’épuration
+## Section 4a[^117] Procédure de demande pour les installations de biogaz, les centrales électriques à bois et les installations au gaz d’épuration
 
 ###### Art. 80a Demande
 
@@ -1679,9 +1679,9 @@ La contribution d’investissement est versée en trois tranches:
 - b. 30 % du montant maximal visé à l’art. 80*b*, let. c: après transmission de l’avis de mise en service;
 - c. la différence entre la somme des montants précisés aux let. a et b et la contribution d’investissement définitive: après l’entrée en force de la fixation définitive de la contribution d’investissement.
 
-## Section 5 Critères de mesure pour les UIOM, les installations d’incinération des boues et les installations au gaz de décharge[^117]
+## Section 5 Critères de mesure pour les UIOM, les installations d’incinération des boues et les installations au gaz de décharge[^118]
 
-###### Art. 81[^118] Coûts d’investissement imputables
+###### Art. 81[^119] Coûts d’investissement imputables
 
 Les coûts d’investissement visés à l’art. 61 sont imputables.
 
@@ -1689,29 +1689,29 @@ Les coûts d’investissement visés à l’art. 61 sont imputables.
 
 Ne sont notamment pas imputables:
 
-- a.[^119] …
+- a.[^120] …
 - b. les coûts pour les parties de l’installation destinées au traitement thermique des déchets;
 - c. les coûts pour les parties de l’installation destinées au traitement des eaux usées;
 - d. les coûts pour les parties de l’installation destinées au traitement des combustibles ou à l’exploitation d’un réseau de chaleur à distance.
 
-###### Art. 83[^120] Calcul des coûts non couverts et de la contribution d’investissement dans des cas particuliers
+###### Art. 83[^121] Calcul des coûts non couverts et de la contribution d’investissement dans des cas particuliers
 
 <sup>1</sup> Lorsque des indices donnent à penser qu’il n’y a pas de coûts non couverts pour l’installation concernée (art. 29, al. 3, let. b<sup>bis</sup>, LEne), un calcul est effectué selon l’annexe 4 pour déterminer s’il y a des coûts non couverts.
 
 <sup>2</sup> Lorsque la contribution d’investissement est supérieure aux coûts non couverts, elle est réduite en conséquence.
 
-<sup>3</sup> L’OFEN met à disposition la documentation et les formulaires nécessaires au calcul des coûts non couverts.[^121]
+<sup>3</sup> L’OFEN met à disposition la documentation et les formulaires nécessaires au calcul des coûts non couverts.[^122]
 
-## Section 5a Critères de mesure pour les installations de biogaz, les centrales électriques à bois et les installations au gaz d’épuration[^122]
+## Section 5a Critères de mesure pour les installations de biogaz, les centrales électriques à bois et les installations au gaz d’épuration[^123]
 
-###### Art. 84[^123] Part de la puissance de l’installation pour laquelle une contribution d’investissement est accordée en cas d’agrandissement ou de rénovation notables
+###### Art. 84[^124] Part de la puissance de l’installation pour laquelle une contribution d’investissement est accordée en cas d’agrandissement ou de rénovation notables
 
 Pour un agrandissement ou une rénovation notables, la part de la puissance de l’installation après la rénovation ou l’agrandissement pour laquelle une contribution d’investissement est accordée est déterminée comme suit:
 
 - a. pour un agrandissement notable: rapport entre l’augmentation de la puissance à attendre en raison de l’agrandissement, d’une part, et la puissance totale après l’agrandissement, d’autre part;
 - b. pour une rénovation notable: rapport entre les coûts d’investissement imputables en raison de la rénovation, d’une part, et les coûts d’investissement pour une nouvelle installation de référence, d’autre part.
 
-###### Art. 85[^124] Calcul de la contribution d’investissement
+###### Art. 85[^125] Calcul de la contribution d’investissement
 
 <sup>1</sup>
 
@@ -1728,13 +1728,13 @@ La contribution d’investissement est calculée comme suit:
 
 <sup>5</sup> Pour les installations de biogaz et les installations au gaz d’épuration, la puissance équivalente est déterminante.
 
-###### Art. 86 et 87[^125]
+###### Art. 86 et 87[^126]
 
-# Chapitre 6a[^126] Contribution d’investissement allouée pour les installations éoliennes
+# Chapitre 6a[^127] Contribution d’investissement allouée pour les installations éoliennes
 
 ## Section 1 Taux
 
-###### Art. 87a[^127]
+###### Art. 87a[^128]
 
 <sup>1</sup> La contribution d’investissement pour les installations éoliennes est déterminée au moyen du principe des installations de référence.
 
@@ -1752,7 +1752,7 @@ La contribution d’investissement est calculée comme suit:
 
 <sup>1</sup> Si les moyens ne suffisent pas pour une prise en compte immédiate, les projets sont inscrits sur une liste d’attente, sauf s’ils ne remplissent manifestement pas les conditions d’octroi.
 
-<sup>2</sup> L’organe d’exécution informe le requérant que son projet a été inscrit sur la liste d’attente.[^128]
+<sup>2</sup> L’organe d’exécution informe le requérant que son projet a été inscrit sur la liste d’attente.[^129]
 
 <sup>3</sup> Lorsque des moyens sont à nouveau disponibles, les projets sont pris en compte en fonction de la date de dépôt de la demande.
 
@@ -1760,37 +1760,32 @@ La contribution d’investissement est calculée comme suit:
 
 ###### Art. 87d Demande
 
-<sup>1</sup> La demande de contribution d’investissement doit être déposée auprès de l’organe d’exécution.[^129]
+<sup>1</sup> La demande de contribution d’investissement doit être déposée auprès de l’organe d’exécution.[^130]
 
 <sup>2</sup> Elle ne peut être déposée que si les résultats des mesures du vent effectuées sur l’emplacement d’une nouvelle installation ou les données d’exploitation d’installations éoliennes existantes ainsi qu’une évaluation du rendement énergétique à l’emplacement de l’installation éolienne ont été fournis. Les mesures et l’évaluation du rendement doivent respecter les exigences minimales visées à l’annexe 2.4.
 
 <sup>3</sup> La demande doit comporter l’ensemble des données et des documents visés à l’annexe 2.4.
 
-###### Art. 87e[^130] Garantie de principe
+###### Art. 87e[^131] Garantie de principe
 
 Lorsque les conditions d’octroi sont vraisemblablement remplies et que des moyens sont disponibles en suffisance, l’organe d’exécution garantit la contribution d’investissement dans son principe et fixe ce qui suit:
 
 - a. le montant probable de la contribution d’investissement compte tenu de la puissance prévue de l’installation;
 - b. le montant que la contribution d’investissement ne doit pas dépasser; il correspond au montant fixé conformément à la let. a.
 
-###### Art. 87f[^131] Avis d’avancement du projet, mise en service, prolongation du délai et obligations d’annoncer
+###### Art. 87f[^132] Avis d’avancement du projet, mise en service, prolongation du délai et obligations d’annoncer
 
 <sup>1</sup> Après notification de la décision visée à l’art. 87*e*, le requérant doit remettre un avis d’avancement du projet et mettre l’installation en service.
 
 <sup>2</sup> L’art. 30*d*<sup>septies</sup> s’applique aux délais, à l’avis d’avancement du projet, à la mise en service, à la prolongation des délais et aux obligations d’annoncer.
 
-###### Art. 87g[^132] Mise à jour de la garantie de principe
+###### Art. 87g[^133] Mise à jour de la garantie de principe
 
 <sup>1</sup> Après la remise de l’avis d’avancement du projet, le montant probable de la contribution d’investissement et le montant maximal qui ont été fixés dans la garantie de principe sont refixés en fonction de la puissance prévue de l’installation selon le permis de construire exécutoire.
 
 <sup>2</sup> Les montants fixés dans la garantie de principe ne doivent pas être dépassés.
 
-###### Art. 87h Prolongation du délai de mise en service[^133]
-
-Sur demande du requérant, l’organe d’exécution peut prolonger le délai de mise en service aux conditions suivantes:[^134]
-
-- a. le requérant ne peut pas respecter le délai pour des raisons qui ne lui sont pas imputables;
-- b. la demande est déposée avant l’expiration du délai.
+###### Art. 87h[^134]
 
 ###### Art. 87i[^135] Fixation définitive de la contribution d’investissement
 
@@ -2760,7 +2755,7 @@ Annexe 1.5
   - e. textiles;
   - f. gaz de décharge;
   - g. gaz d’épuration, boues brutes de STEP;
-  - h. carburants et combustibles biogènes dont la plus-value écologique a déjà été rétribuée par la délivrance d’attestations au sens de la législation sur le CO<sub>2</sub>, à l’exception du carburant biogène pour l’allumage utilisé dans des centrales à énergie totale équipée.
+  - h. carburants et combustibles renouvelables dont la plus-value écologique a déjà été rétribuée par la délivrance d’attestations au sens de la législation sur le CO<sub>2</sub>, à l’exception du carburant biogène pour l’allumage utilisé dans des centrales à énergie totale équipée.
 - 2.1.3 La période d’évaluation pour les exigences générales est de trois mois.
 - 2.2 Exigences énergétiques minimales
 - 2.2.1 Les exigences énergétiques minimales doivent être respectées au plus tard à compter du début de la troisième année civile complète suivant la mise en service.
@@ -2787,10 +2782,10 @@ Annexe 1.5
 
 - 2.3 Exigences écologiques minimales
 - 2.3.1 La période d’évaluation pour les exigences écologiques minimales est de trois mois.
-- 2.3.2 Les carburants biogènes doivent satisfaire aux exigences donnant droit à un allégement fiscal pour les biocarburants au sens de l’art. 12*b* de la loi du 21 juin 1996 sur l’imposition des huiles minérales[^176].
-- 2.3.3 En cas de production d’un carburant biogène utilisé directement sur place pour produire de l’électricité, il faut disposer, lors de la mise en service de l’installation, d’une autorisation d’établissement de fabrication avec droit à l’allégement fiscal établie par la Direction générale des douanes.
-- 2.3.4 Si les carburants biogènes sont utilisés pour la propulsion d’une installation de production d’électricité, il faut disposer, au moment de la réception des carburants, d’un numéro de preuve de la Direction générale des douanes pour chaque carburant utilisé.
-- 2.3.5 Lorsque du gaz biogène est prélevé sur le réseau de gaz naturel, les exigences écologiques minimales sont considérées comme remplies si le fournisseur de gaz apporte la preuve que le volume de gaz prélevé l’a été sur le réseau de gaz naturel et a été intégralement sorti du compte de l’office de clearing utilisé par l’industrie gazière en tant que biogaz.
+- 2.3.2 Les carburants renouvelables doivent satisfaire aux exigences donnant droit à un allégement fiscal pour les carburants renouvelables au sens de l’art. 12*b* de la loi du 21 juin 1996 sur l’imposition des huiles minérales[^176].
+- 2.3.3 En cas de production d’un carburant renouvelable utilisé directement sur place pour produire de l’électricité, il faut disposer, lors de la mise en service de l’installation, d’une autorisation d’établissement de fabrication avec droit à l’allégement fiscal établie par l’Office fédéral de la douane et de la sécurité des frontières.
+- 2.3.4 Si les carburants renouvelables sont utilisés pour la propulsion d’une installation de production d’électricité, il faut disposer, au moment de la réception des carburants, d’un numéro de preuve de l’Office fédéral de la douane et de la sécurité des frontières pour chaque carburant utilisé.
+- 2.3.5 Lorsque du gaz biogène est prélevé sur le réseau de gaz naturel, les exigences écologiques minimales sont considérées comme remplies si le fournisseur de gaz apporte la preuve au moyen de garanties d’origine que le volume de gaz prélevé l’a été sur le réseau de gaz naturel.
 
 ## 3 Taux de rétribution
 
@@ -3025,7 +3020,7 @@ Annexe 2.1
   - b. procès-verbal de reprise, comprenant un descriptif technique détaillé ou un rapport de sécurité au sens de l’art. 37 OIBT, y compris les procès-verbaux de mesure et de contrôle;
   - c. modifications éventuelles par rapport aux données figurant dans la demande;
   - d. certificat de conformité attestant les données de l’installation conformément à l’art. 2, al. 2, OGOM;
-  - e. pour les installations intégrées mises en service le 31 décembre 2012 au plus tard: des photos du générateur solaire pendant et après la construction permettant de déterminer qu’il s’agit d’une installation intégrée au sens de l’art. 6;
+  - e. pour les installations intégrées mises en service le 31 décembre 2012 au plus tard ou à partir du 1<sup>er</sup> avril 2025: des photos du générateur solaire pendant et après la construction permettant de déterminer qu’il s’agit d’une installation intégrée au sens de l’art. 6;
   - f. pour les installations faisant l’objet d’une demande de bonus pour les places de stationnement: des photos permettant de déterminer qu’il s’agit d’une installation sise sur une aire de stationnement permanente non couverte avant la mise en place de cette installation.
 
 ## 5 Demande et avis de mise en service pour les installations visées à l’art. 71a LEne
@@ -3520,7 +3515,10 @@ Annexe 2.5
   Les géodonnées peuvent être utilisées par:
   - a. swisstopo conformément aux objectifs de la loi du 5 octobre 2007 sur la géoinformation[^180] et de l’ordonnance du 21 mai 2008 sur la géologie nationale[^181];
   - b. les cantons d’implantation en vertu de leur propre réglementation.
-- 5.3 swisstopo met les géodonnées primaires et les géodonnées primaires traitées à la disposition du public au plus tard 24 mois après l’achèvement de la prospection et au plus tard 12 mois après l’achèvement de la mise en valeur.
+- 5.3
+  swisstopo met les géodonnées primaires et les géodonnées primaires traitées à la disposition du public après l’expiration des délais énumérés ci-après, qui commencent à courir à partir du relevé:
+  - a. en cas de prospection: 24 mois;
+  - b. en cas de mise en valeur: 12 mois.
 
 Annexe 2.6
 
@@ -3718,7 +3716,7 @@ Annexe 5
 - 3.6 Bonus pour l’utilisation de la chaleur
 - 3.6.1
   Le bonus pour l’utilisation de la chaleur des installations de biogaz est accordé si, pendant une année civile:
-  - a. au moins 25 % de la chaleur nette est utilisée en externe, cette règle s’appliquant aux installations remplissant les conditions du bonus visé au ch. 3.4;
+  - a. au moins 25 % de la chaleur nette est utilisée en externe, cette règle s’appliquant aux installations remplissant les conditions du bonus visé au ch. 3.4 ou 3.5;
   - b. au moins 30 % de la chaleur nette est utilisée en externe, cette règle s’appliquant à toutes les autres installations.
 - 3.6.2 Le bonus pour l’utilisation de la chaleur peut être cumulé avec les bonus pour la biomasse issue de l’agriculture visés aux ch. 3.4 et 3.5.
 - 3.6.3 Taux du bonus pour l’utilisation de la chaleur, par classe de puissance:
@@ -4169,7 +4167,7 @@ Annexe 6.3
 [^41]: Nouvelle teneur selon le ch. I de l’O du 20 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 708).
 [^42]: Nouvelle teneur selon le ch. I de l’O du 20 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 708).
 [^43]: Introduit par le ch. I de l’O du 25 nov. 2020 (RO 2020 6129). Nouvelle teneur selon le ch. I de l’O du 29 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 764).
-[^44]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 771).
+[^44]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2025, en vigueur depuis le 1er juil. 2025 (RO 2025 383).
 [^45]: Nouvelle teneur selon le ch. I de l’O du 20 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 708).
 [^46]: Nouvelle teneur selon le ch. I de l’O du 20 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 708).
 [^47]: RS 616.1
@@ -4215,51 +4213,51 @@ Annexe 6.3
 [^87]: Introduite par le ch. I de l’O du 17 mars 2023, en vigueur depuis le 1er avr. 2023 (RO 2023 144).
 [^88]: Nouvelle teneur selon le ch. I de l’O du 20 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 708).
 [^89]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 771).
-[^90]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 771).
-[^91]: Nouvelle teneur selon le ch. I de l’O du 20 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 708).
-[^92]: RS 730.01
-[^93]: Nouvelle teneur selon le ch. I de l’O du 20 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 708).
+[^90]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2025, en vigueur depuis le 1er juil. 2025 (RO 2025 383).
+[^91]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 771).
+[^92]: Nouvelle teneur selon le ch. I de l’O du 20 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 708).
+[^93]: RS 730.01
 [^94]: Nouvelle teneur selon le ch. I de l’O du 20 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 708).
 [^95]: Nouvelle teneur selon le ch. I de l’O du 20 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 708).
-[^96]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 771).
-[^97]: Nouvelle teneur selon le ch. I de l’O du 20 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 708).
-[^98]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 771).
-[^99]: Introduit par le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 771).
-[^100]: Nouvelle teneur selon le ch. I de l’O du 27 fév. 2019, en vigueur depuis le 1er avr. 2019 (RO 2019 923).
-[^101]: Nouvelle teneur selon le ch. I de l’O du 24 mai 2023, en vigueur depuis le 1er juil. 2023 (RO 2023 275).
-[^102]: RS 814.20
-[^103]: RS 923.0
-[^104]: Introduite par le ch. I de l’O du 20 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 708).
-[^105]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 771).
-[^106]: Introduit par le ch. I de l’O du 29 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 764).
-[^107]: Abrogés par le ch. I de l’O du 23 nov. 2022, avec effet au 1er janv. 2023 (RO 2022 771).
-[^108]: Abrogé par le ch. I de l’O du 20 nov. 2024, avec effet au 1er janv. 2025 (RO 2024 708).
-[^109]: Nouvelle teneur selon le ch. I de l’O du 20 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 708).
-[^110]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 771).
-[^111]: Nouvelle teneur selon le ch. I de l’O du 20 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 708).
+[^96]: Nouvelle teneur selon le ch. I de l’O du 20 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 708).
+[^97]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 771).
+[^98]: Nouvelle teneur selon le ch. I de l’O du 20 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 708).
+[^99]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 771).
+[^100]: Introduit par le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 771).
+[^101]: Nouvelle teneur selon le ch. I de l’O du 27 fév. 2019, en vigueur depuis le 1er avr. 2019 (RO 2019 923).
+[^102]: Nouvelle teneur selon le ch. I de l’O du 24 mai 2023, en vigueur depuis le 1er juil. 2023 (RO 2023 275).
+[^103]: RS 814.20
+[^104]: RS 923.0
+[^105]: Introduite par le ch. I de l’O du 20 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 708).
+[^106]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 771).
+[^107]: Introduit par le ch. I de l’O du 29 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 764).
+[^108]: Abrogés par le ch. I de l’O du 23 nov. 2022, avec effet au 1er janv. 2023 (RO 2022 771).
+[^109]: Abrogé par le ch. I de l’O du 20 nov. 2024, avec effet au 1er janv. 2025 (RO 2024 708).
+[^110]: Nouvelle teneur selon le ch. I de l’O du 20 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 708).
+[^111]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 771).
 [^112]: Nouvelle teneur selon le ch. I de l’O du 20 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 708).
 [^113]: Nouvelle teneur selon le ch. I de l’O du 20 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 708).
-[^114]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 771).
+[^114]: Nouvelle teneur selon le ch. I de l’O du 20 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 708).
 [^115]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 771).
-[^116]: Introduite par le ch. I de l’O du 20 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 708).
-[^117]: Nouvelle teneur selon le ch. I de l’O du 20 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 708).
-[^118]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 771).
-[^119]: Abrogée par le ch. I de l’O du 27 fév. 2019, avec effet au 1er avr. 2019 (RO 2019 923).
-[^120]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 771).
-[^121]: Introduit par le ch. I de l’O du 29 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 764).
-[^122]: Introduit par le ch. I de l’O du 20 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 708).
-[^123]: Nouvelle teneur selon le ch. I de l’O du 20 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 708).
+[^116]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 771).
+[^117]: Introduite par le ch. I de l’O du 20 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 708).
+[^118]: Nouvelle teneur selon le ch. I de l’O du 20 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 708).
+[^119]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 771).
+[^120]: Abrogée par le ch. I de l’O du 27 fév. 2019, avec effet au 1er avr. 2019 (RO 2019 923).
+[^121]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 771).
+[^122]: Introduit par le ch. I de l’O du 29 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 764).
+[^123]: Introduit par le ch. I de l’O du 20 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 708).
 [^124]: Nouvelle teneur selon le ch. I de l’O du 20 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 708).
-[^125]: Abrogés par le ch. I de l’O du 23 nov. 2022, avec effet au 1er janv. 2023 (RO 2022 771).
-[^126]: Introduit par le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 771).
-[^127]: Nouvelle teneur selon le ch. I de l’O du 20 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 708).
+[^125]: Nouvelle teneur selon le ch. I de l’O du 20 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 708).
+[^126]: Abrogés par le ch. I de l’O du 23 nov. 2022, avec effet au 1er janv. 2023 (RO 2022 771).
+[^127]: Introduit par le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 771).
 [^128]: Nouvelle teneur selon le ch. I de l’O du 20 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 708).
 [^129]: Nouvelle teneur selon le ch. I de l’O du 20 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 708).
 [^130]: Nouvelle teneur selon le ch. I de l’O du 20 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 708).
 [^131]: Nouvelle teneur selon le ch. I de l’O du 20 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 708).
 [^132]: Nouvelle teneur selon le ch. I de l’O du 20 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 708).
 [^133]: Nouvelle teneur selon le ch. I de l’O du 20 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 708).
-[^134]: Nouvelle teneur selon le ch. I de l’O du 20 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 708).
+[^134]: Abrogé par le ch. I de l’O du 21 mai 2025, avec effet au 1er juil. 2025 (RO 2025 383).
 [^135]: Nouvelle teneur selon le ch. I de l’O du 20 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 708).
 [^136]: Nouvelle teneur selon le ch. I de l’O du 20 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 708).
 [^137]: Nouvelle teneur selon le ch. I de l’O du 20 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 708).
