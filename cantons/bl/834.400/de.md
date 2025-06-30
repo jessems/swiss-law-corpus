@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "834.400"
 title: "Ordnung über die berufliche Vorsorge"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/253931/de"
+version: "2025-07-01"
+source: "https://www.lexfind.ch/tolv/254031/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33291"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 1
 
 Ordnung über die berufliche Vorsorge
-Vom 23. Januar 2012 (Stand 1. Januar 2023)
+Vom 23. Januar 2012 (Stand 1. Juli 2025)
 Der Verwaltungsrat der BSABB (BVG- und Stiftungsaufsicht beider Basel),
 gestützt auf § 6 Abs. 1 Bst. j und k des BVG- und Stiftungsaufsichtsvertrags
 von 8./14. Juni 20111) i. V. m. Art. 97 Abs. 2 des Bundesgesetzes über die
@@ -338,6 +338,16 @@ Name und Inhalt geändert
 
 GS 2022.085
 
+23.05.2025
+
+01.07.2025
+
+Anhang 1
+
+Name und Inhalt geändert
+
+GS 2025.024
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2020.125
@@ -457,15 +467,25 @@ Name und Inhalt geändert
 
 GS 2022.085
 
+Anhang 1
+
+23.05.2025
+
+01.07.2025
+
+Name und Inhalt geändert
+
+GS 2025.024
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2020.125
 
 1
 
-Anhang zu SGS 834.400, Stand 01.01.2023
+Anhang 1 zu SGS 834.400, Stand 01.07.2025
 
-Anhang zur Ordnung über die berufliche Vorsorge
+Anhang 1 zur Ordnung über die berufliche Vorsorge
 1 Die jährliche Grundgebühr für die Ausübung der Aufsicht rich-
 
 tet sich nach dem jeweils ausgewiesenen Bruttovermögen (Bilanzsumme, bei Vorsorgeeinrichtungen mit Vollversicherungsverträgen werden die Rückkaufswerte zur Bilanzsumme hinzugerechnet):
@@ -539,7 +559,7 @@ ab 10'000'000'001
 
 2
 
-Anhang zu SGS 834.400, Stand 01.01.2023
+Anhang 1 zu SGS 834.400, Stand 01.07.2025
 
 2 Die BSABB erhebt für die nachfolgend umschriebenen Hand-
 
@@ -571,8 +591,8 @@ Vorprüfung, Prüfung und Genehmigungen von Urkundenänderungen ohne vorgängige
 
 d)
 
-Definitive Registrierung, Änderungen oder Streichung im Register für berufliche
-Vorsorge (inkl. Genehmigung des
+Definitive Registrierung, Änderungen
+oder Streichung im Register für berufliche Vorsorge (inkl. Genehmigung des
 Schlussberichts)
 
 500–3'000
@@ -619,7 +639,7 @@ Andere Reglemente
 
 3
 
-Anhang zu SGS 834.400, Stand 01.01.2023
+Anhang 1 zu SGS 834.400, Stand 01.07.2025
 
 l)
 
@@ -676,13 +696,18 @@ Registerauszug pro Einrichtung
 
 50
 
+t)
+
+Genehmigung von Rentnerübertragun- 1'000–20’000
+gen gemäss Art. 53ebis BVG
+
 3 Zur Zahlung der vorgeschriebenen Gebühr ist verpflichtet, wer
 
 die Amtshandlung veranlasst. Wer eine Amtshandlung veranlasst, kann zudem zur Leistung eines Kostenvorschusses angehalten werden. Bei Aufsichtsbeschwerden und bei Beschwerden nach Art. 53d Abs. 6 BVG werden die Gebühren der unterliegenden Partei auferlegt. Davon ausgenommen sind Verfahren nach Art. 86a Abs. 8 BVG.
 
 4
 
-Anhang zu SGS 834.400, Stand 01.01.2023
+Anhang 1 zu SGS 834.400, Stand 01.07.2025
 
 4 Gibt eine beaufsichtigte Einrichtung Anlass zu ausserordentli-
 
