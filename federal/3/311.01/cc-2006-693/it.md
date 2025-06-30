@@ -5,22 +5,22 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/693"
 title: "Ordinanza del 19 settembre 2006 sul Codice penale e sul Codice penale militare (OCP-CPM)"
 short: "OCP-CPM"
 lang: "it"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/693/20190101/it/xml/fedlex-data-admin-ch-eli-cc-2006-693-20190101-it-xml-7.xml"
+version: "2025-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/693/20250701/it/xml/fedlex-data-admin-ch-eli-cc-2006-693-20250701-it-xml-3.xml"
 format: "akn"
 ---
 
 311.01
 
-Ordinanza<br>sul Codice penale e sul Codice penale militare
+Ordinanza<br>sul Codice penale, sul Codice penale militare <br>e sul diritto penale minorile
 
-(OCP-CPM)
+(OCP-CPM-DPMin)[^1]
 
-del 19 settembre 2006 (Stato 1° gennaio 2019)
+del 19 settembre 2006 (Stato 1° luglio 2025)
 
 Il Consiglio federale svizzero,
 
-visto l’articolo 387 capoverso 1 lettere a, b ed e del Codice penale[^1] (CP); <br>visti gli articoli 34*b* capoverso 1 e 47 del Codice penale militare del 13 giugno 1927[^2] (CPM),
+visto l’articolo 387 capoverso 1 lettere a, b ed e del Codice penale[^2] (CP); <br>visto l’articolo 38 del diritto penale minorile del 20 giugno 2003[^3] (DPMin); <br>visti gli articoli 34*b* capoverso 1 e 47 del Codice penale militare del 13 giugno 1927[^4] (CPM),[^5]
 
 ordina:
 
@@ -32,8 +32,9 @@ La presente ordinanza disciplina:
 
 - a. la competenza per l’esecuzione, nonché l’assunzione delle spese in caso di pene uniche, revoca di pene sospese condizionalmente e ripristino dell’esecuzione;
 - b. il concorso di più sanzioni secondo il CP;
+- b<sup>bis</sup>.[^6] il concorso di sanzioni secondo il DPMin e il CP;
 - c. il concorso, nell’ambito dell’esecuzione, di sanzioni pronunciate in diversi Cantoni;
-- c<sup>bis</sup>.[^3] l’inizio della durata dell’espulsione;
+- c<sup>bis</sup>.[^7] l’inizio della durata dell’espulsione;
 - d. le misure da prendere in caso di divieti di condurre, nonché l’ammontare e l’impiego della retribuzione dei detenuti;
 - e. l’applicazione per analogia delle disposizioni della presente ordinanza all’esecuzione di sentenze dei tribunali militari o del Tribunale penale federale.
 
@@ -47,7 +48,7 @@ La presente ordinanza disciplina:
 
 ###### Art. 3 Revoca della sospensione condizionale e ripristino dell’esecuzione
 
-<sup>1</sup> Se viene revocata la sospensione condizionale di una pena (pena pecuniaria, lavoro di pubblica utilità o pena detentiva) senza che venga pronunciata una pena unica secondo l’articolo 46 capoverso 1 CP, l’esecuzione della pena compete al Cantone il cui giudice l’ha ordinata.
+<sup>1</sup> Se viene revocata la sospensione condizionale di una pena pecuniaria o di una pena detentiva senza che venga pronunciata una pena unica secondo l’articolo 46 capoverso 1 CP, l’esecuzione della pena compete al Cantone il cui giudice l’ha ordinata.[^8]
 
 <sup>2</sup> Se è disposto il ripristino dell’esecuzione dopo la liberazione condizionale senza che venga pronunciata una pena unica secondo l’articolo 89 capoverso 6 CP, l’esecuzione della pena residua compete al Cantone che ha eseguito la pena detentiva sino al momento della liberazione condizionale.
 
@@ -55,11 +56,11 @@ La presente ordinanza disciplina:
 
 <sup>4</sup> Le spese d’esecuzione sono ripartite proporzionalmente tra i Cantoni interessati.
 
-# Sezione 3: Concorso di più sanzioni nell’ambito dell’esecuzione
+# Sezione 3: Concorso, nell’ambito dell’esecuzione, di più sanzioni a tenore del Codice penale[^9]
 
-###### Art. 4 Pene detentive eseguibili simultaneamente
+###### Art. 4[^10] Pene detentive eseguibili simultaneamente
 
-Se nell’esecuzione vi è concorso di più pene detentive, le pene sono eseguite congiuntamente conformemente agli articoli 76–79 CP, secondo la loro durata totale.
+Se nell’esecuzione vi è concorso di più pene detentive, le pene sono eseguite congiuntamente conformemente agli articoli 74–89 CP, secondo la loro durata totale.
 
 ###### Art. 5 Liberazione condizionale da pene detentive <br>eseguibili simultaneamente
 
@@ -112,72 +113,124 @@ Se nell’esecuzione vi è concorso di misure ambulatoriali a tenore dell’arti
 
 <sup>2</sup> Il giudice che ha ordinato la misura o pena detentiva eseguita decide se e in qual misura le misure o pene detentive differite giusta il capoverso 1 lettera b sono ancora eseguite successivamente.
 
-###### Art. 11 Lavori di pubblica utilità eseguibili simultaneamente
+###### Art. 11 e 12[^11]
 
-<sup>1</sup> Se nell’esecuzione vi è concorso di più lavori di pubblica utilità, tali lavori sono eseguiti congiuntamente. L’autorità d’esecuzione può prorogare in maniera adeguata i termini di cui agli articoli 38 o 107 capoverso 2 CP se complessivamente deve essere prestato un lavoro di pubblica utilità rispettivamente di oltre 720 o 360 ore.
-
-<sup>2</sup> Il giudice che ha ordinato il lavoro di pubblica utilità passato in giudicato per primo decide in merito alla commutazione successiva del lavoro di pubblica utilità in pena pecuniaria o detentiva secondo l’articolo 39 CP o all’esazione della multa secondo l’articolo 107 capoverso 3 CP.
-
-###### Art. 12 Lavoro di pubblica utilità e sanzioni privative della libertà eseguibili simultaneamente
-
-<sup>1</sup> Se nell’esecuzione vi è concorso di lavori di pubblica utilità con pene detentive, l’autorità competente esegue prima la pena più urgente o più appropriata.
-
-<sup>2</sup> Se nell’esecuzione vi è concorso di lavori di pubblica utilità con misure stazionarie a tenore degli articoli 59–61 CP o con tali misure e pene detentive, le misure sono eseguite prima delle pene. L’articolo 9 capoverso 1 si applica per analogia.
-
-###### Art. 12a[^4] Espulsioni eseguibili simultaneamente
+###### Art. 12a[^12] Espulsioni eseguibili simultaneamente
 
 <sup>1</sup> Le espulsioni concorrenti decorrono insieme per la durata in cui sono eseguite simultaneamente.
 
 <sup>2</sup> Se un’espulsione obbligatoria e una non obbligatoria sono eseguite simultaneamente, la sospensione dell’esecuzione è retta dall’articolo 66*d* CP.
 
-###### Art. 12b[^5] Pene o misure privative della libertà eseguibili simultaneamente all’espulsione
+###### Art. 12b[^13] Pene o misure privative della libertà eseguibili simultaneamente all’espulsione
 
 All’esecuzione di un’espulsione in concorso con pene o misure privative della libertà si applica l’articolo 66*c* capoversi 2 e 3 CP.
 
-# Sezione 4: Concorso, nell’ambito dell’esecuzione, di sanzioni pronunciate<br>in diversi Cantoni
+# Sezione 3a:[^14] Concorso, nell’ambito dell’esecuzione, di sanzioni a tenore del diritto penale minorile e del Codice penale
 
-###### Art. 13 Accordo tra i Cantoni interessati
+###### Art. 12c Pene del DPMin e pene detentive del CP <br>eseguibili simultaneamente
 
-Se nell’esecuzione vi è concorso di più sanzioni ordinate da sentenze pronunciate in Cantoni diversi, le autorità competenti dei Cantoni interessati si accordano tra loro, qualora occorra decidere in merito a:
+Se nell’esecuzione vi è concorso di prestazioni personali a tenore dell’articolo 23 DPMin o di privazioni della libertà a tenore dell’articolo 25 DPMin con pene detentive a tenore dell’articolo 40 CP, le pene sono eseguite consecutivamente.
+
+###### Art. 12d Misure protettive del DPMin e misure terapeutiche del CP <br>eseguibili simultaneamente
+
+<sup>1</sup> Se nell’esecuzione vi è concorso di misure protettive a tenore degli articoli 12–15 DPMin con misure terapeutiche a tenore degli articoli 59–61 e 63 CP, l’autorità com-petente esegue la misura protettiva o terapeutica più urgente o più appropriata. L’esecuzione delle altre misure è differita.
+
+<sup>2</sup> Se, nel corso dell’esecuzione secondo il capoverso 1, le misure protettive o terapeu-tiche differite si rivelano più urgenti o più appropriate, le autorità competenti ne ordinano l’esecuzione in vece delle misure protettive o terapeutiche precedentemente disposte.
+
+<sup>3</sup> Gli articoli 19 e 32 capoversi 2 e 3 DPMin nonché 62–62*d*, 63*a*e 63*b*CP si applicano per analogia alla conclusione delle misure eseguite e all’esecuzione delle misure differite.
+
+###### Art. 12e Collocamenti del DPMin e pene detentive del CP <br>eseguibili simultaneamente
+
+<sup>1</sup> Se nell’esecuzione vi è concorso di collocamenti a tenore dell’articolo 15 DPMin con pene detentive a tenore del CP, i collocamenti sono eseguiti prima delle pene detentive. L’esecuzione delle pene detentive è differita.
+
+<sup>2</sup> Gli articoli 19 e 32 capoversi 2 e 3 DPMin nonché 62*b* capoverso 3 e 62*c* capoverso 2 CP si applicano per analogia alla conclusione dei collocamenti e all’esecuzione delle pene detentive differite.
+
+###### Art. 12f Pene del DPMin e misure terapeutiche stazionarie del CP <br>eseguibili simultaneamente
+
+<sup>1</sup> Se nell’esecuzione vi è concorso di prestazioni personali a tenore dell’articolo 23 DPMin o di privazioni della libertà a tenore dell’articolo 25 DPMin con misure terapeutiche stazionarie a tenore degli articoli 59–61 CP, l’autorità competente esegue le misure terapeutiche stazionarie. L’esecuzione delle pene minorili è differita.
+
+<sup>2</sup> Gli articoli 62–62*d* CP e l’articolo 32 capoversi 2 e 3 DPMin si applicano per analogia alla conclusione delle misure terapeutiche stazionarie e all’esecuzione delle pene minorili differite.
+
+###### Art. 12g Trattamenti ambulatoriali del DPMin e pene detentive del CP eseguibili simultaneamente o trattamenti ambulatoriali del CP e privazioni della libertà del DPMin eseguibili simultaneamente
+
+<sup>1</sup>
+
+Se nell’esecuzione vi è concorso di trattamenti ambulatoriali a tenore dell’articolo 14 DPMin con pene detentive a tenore del CP, le autorità competenti eseguono:
+
+- a. le sanzioni simultaneamente; o
+- b. la sanzione più urgente o più appropriata; l’esecuzione delle altre sanzioni è differita.
+
+<sup>2</sup> Se vi è concorso di privazioni della libertà a tenore dell’articolo 25 DPMin con trattamenti ambulatoriali a tenore dell’articolo 63 CP, il capoverso 1 si applica per analogia.
+
+<sup>3</sup> Gli articoli 19 e 32 capoverso 4 DPMin nonché 56 capoverso 6 e 63*b* capoverso 1 CP si applicano per analogia quando occorre stabilire se e in quale misura le sanzioni differite giusta il capoverso 1 o 2 vadano ancora eseguite successivamente.
+
+###### Art. 12h Sanzioni del DPMin e internamenti del CP <br>eseguibili simultaneamente
+
+<sup>1</sup> Se nell’esecuzione vi è concorso di misure protettive a tenore degli articoli 12–15 DPMin o di prestazioni personali a tenore dell’articolo 23 DPMin con un internamento a tenore dell’articolo 64 capoverso 1 CP, l’internamento va eseguito prima delle altre sanzioni. L’esecuzione delle sanzioni per minori è differita.
+
+<sup>2</sup> Una misura terapeutica stazionaria a tenore dell’articolo 65 capoverso 1 CP o la liberazione definitiva dall’internamento grazie al superamento con successo del periodo di prova secondo l’articolo 64*a* capoverso 5 CP comporta la soppressione delle sanzioni differite secondo il DPMin.
+
+<sup>3</sup> Se nell’esecuzione vi è concorso di privazioni della libertà a tenore dell’articolo 25 DPMin con un internamento a tenore dell’articolo 64 capoverso 1 CP, le privazioni della libertà vanno eseguite prima dell’internamento.
+
+###### Art. 12i Collocamenti o pene del DPMin ed espulsioni del CP <br>eseguibili simultaneamente
+
+<sup>1</sup> Se nell’esecuzione vi è concorso di collocamenti a tenore dell’articolo 15 DPMin o di pene a tenore del DPMin con un’espulsione a tenore degli articoli 66*a*o 66*a*<sup>bis</sup> CP, i collocamenti e le pene o le parti delle pene senza condizionale vanno eseguite prima dell’espulsione.
+
+<sup>2</sup> L’espulsione è eseguita non appena il collocamento sia soppresso oppure il condannato sia liberato condizionalmente o definitivamente dall’esecuzione della pena o della misura, se non deve essere eseguita una pena residua o se non è ordinata un’altra misura protettiva.
+
+# Sezione 4: Concorso, nell’ambito dell’esecuzione, di sanzioni pronunciate in diversi Cantoni o di sanzioni pronunciate da diverse autorità giudicanti dello stesso Cantone[^15]
+
+###### Art. 13[^16] Accordo tra i Cantoni o le autorità interessati
+
+<sup>1</sup>
+
+Se nell’esecuzione vi è concorso di sanzioni ordinate da sentenze pronunciate in Cantoni diversi, le autorità competenti dei Cantoni interessati si accordano tra loro, se occorre decidere in merito a:
 
 - a. l’esecuzione delle sanzioni più urgenti o più appropriate;
 - b. l’esecuzione simultanea di sanzioni.
 
-###### Art. 14 Competenza
+<sup>2</sup> Se nell’esecuzione vi è concorso di più sanzioni del DPMin e del CP ordinate da autorità diverse dello stesso Cantone, il capoverso 1 si applica per analogia.
+
+###### Art. 14 Competenza per l’esecuzione in caso di concorso <br>di sanzioni del CP[^17]
 
 Se i Cantoni interessati non convengono altrimenti per quanto concerne la competenza per l’esecuzione, è competente:
 
 - a. per l’esecuzione congiunta di pene detentive in concorso tra loro (art. 4): il Cantone il cui giudice ha inflitto la pena singola o unica più lunga (art. 46 cpv. 1, 62*a* cpv. 2 e 89 cpv. 6 CP);
-- b. per l’esecuzione di misure identiche (art. 6 cpv. 1 e art. 8), l’esecuzione simultanea di misure terapeutiche diverse (art. 6 cpv. 2) o di misure ambulatoriali e pene detentive (art. 10 cpv. 1 lett. a) o l’esecuzione congiunta di lavori di pubblica utilità (art. 11): il Cantone in cui è stata pronunciata la sentenza passata in giudicato per prima;
-- c. in caso di concorso di lavori di pubblica utilità con pene detentive (art. 12 cpv. 1): il Cantone il cui giudice ha inflitto la sanzione che giunge ad esecuzione per prima;
+- b.[^18] per l’esecuzione di misure identiche (art. 6 cpv. 1 e art. 8), l’esecuzione simultanea di misure terapeutiche diverse (art. 6 cpv. 2) o di misure ambulato-riali e pene detentive (art. 10 cpv. 1 lett. a): il Cantone in cui è stata pronunciata la sentenza passata in giudicato per prima;
+- c.[^19] *...*
 - d. nei casi di cui all’articolo 6 capoverso 3: il Cantone cui compete l’esecuzione secondo l’articolo 6 capoverso 2;
 - e. nei casi restanti (art. 6 cpv. 2, art. 7, 9 e 10 cpv. 1 lett. b): il Cantone il cui giudice ha inflitto le sanzioni che giungono ad esecuzione.
 
-###### Art. 14a[^6] Espulsione
+###### Art. 14a[^20] Espulsione
 
 <sup>1</sup> All’esecuzione di un’espulsione in concorso con pene o misure privative della libertà pronunciate in un altro Cantone si applica l’articolo 66*c* capoversi 2 e 3 CP.
 
-<sup>2</sup> Per l’esecuzione di un’espulsione in concorso con una pena o una misura privativa della libertà pronunciata in un altro Cantone è competente il Cantone in cui è stata pronunciata l’espulsione.
+<sup>2</sup> Per l’esecuzione di un’espulsione in concorso con una pena a tenore del CP o del DPMin oppure con una misura privativa della libertà o una misura protettiva a tenore del DPMin pronunciata in un altro Cantone è competente il Cantone in cui è stata pronunciata l’espulsione.[^21]
 
 <sup>3</sup> Per l’esecuzione simultanea di espulsioni concorrenti pronunciate in diversi Cantoni è competente il Cantone in cui è stata pronunciata l’espulsione che termina per ultima. I Cantoni possono convenire altrimenti.
+
+###### Art. 14b[^22] Coordinamento dell’esecuzione in caso di concorso <br>di sanzioni del DPMin e del CP
+
+Se le autorità interessate dello stesso Cantone o di Cantoni diversi non convengono altrimenti per quanto concerne l’esecuzione delle seguenti sanzioni in concorso tra loro (art. 13), vale quanto segue:
+
+- a. in caso di concorso di misure protettive a tenore del DPMin e di misure stazionarie a tenore del CP (art. 12*d* cpv. 1), è eseguita la misura che per prima è passata in giudicato;
+- b. in caso di concorso di trattamenti ambulatoriali a tenore del DPMin e di pene detentive a tenore del CP o trattamenti ambulatoriali a tenore del CP e privazioni della libertà a tenore del DPMin (art. 12*g*), le sanzioni sono eseguite simultaneamente.
 
 ###### Art. 15 Competenze decisionali del Cantone competente
 
 Al Cantone cui incombe l’esecuzione congiunta delle sanzioni spettano le competenze decisionali in materia d’esecuzione anche per quanto concerne le sanzioni pronunciate negli altri Cantoni.
 
-###### Art. 16 Assunzione delle spese
+###### Art. 16 Assunzione delle spese di esecuzione in caso di concorso <br>di sanzioni del CP[^23]
 
-<sup>1</sup> Le spese d’esecuzione delle misure, compresa l’esecuzione dell’espulsione, sono assunte dal Cantone cui compete l’esecuzione in virtù della presente ordinanza o di una convenzione.[^7]
+<sup>1</sup> Le spese d’esecuzione delle misure, compresa l’esecuzione dell’espulsione, sono assunte dal Cantone cui compete l’esecuzione in virtù della presente ordinanza o di una convenzione.[^24]
 
 <sup>2</sup> Le spese d’esecuzione delle pene sono ripartite proporzionalmente tra i Cantoni interessati.
 
 <sup>3</sup> Le spese per l’esecuzione congiunta dell’internamento sono assunte in parti uguali dai Cantoni interessati.
 
-###### Art. 17 Proventi da pene pecuniarie e multe
+###### Art. 17[^25]
 
-Se nell’ambito dell’esecuzione congiunta di lavori di pubblica utilità è applicato l’articolo 11 capoverso 2, i proventi delle pene pecuniarie o delle multe sono ripartiti proporzionalmente tra i Cantoni interessati.
-
-# Sezione 4a:[^8] Inizio della durata dell’espulsione
+# Sezione 4a:[^26] Inizio della durata dell’espulsione
 
 ###### Art. 17a
 
@@ -187,7 +240,7 @@ La data di partenza ai sensi dell’articolo 66*c* capoverso 5 CP è la data eff
 
 ###### Art. 18 Divieto di condurre
 
-<sup>1</sup> Passata in giudicato la sentenza, il giudice comunica immediatamente il divieto di condurre disposto in virtù dell’articolo 67*e* CP all’autorità competente secondo l’articolo 7 capoverso 1 dell’ordinanza del 30 novembre 2018[^9] concernente il sistema d’informazione sull’ammissione alla circolazione.[^10]
+<sup>1</sup> Passata in giudicato la sentenza, il giudice comunica immediatamente il divieto di condurre disposto in virtù dell’articolo 67*e* CP all’autorità competente secondo l’articolo 7 capoverso 1 dell’ordinanza del 30 novembre 2018[^27] concernente il sistema d’informazione sull’ammissione alla circolazione.[^28]
 
 <sup>2</sup>
 
@@ -195,7 +248,7 @@ L’autorità competente:
 
 - a. determina la data d’entrata in vigore del divieto di condurre;
 - b. comunica tale data al condannato e gli ordina di consegnare la sua licenza per allievo conducente o di condurre;
-- c.[^11] trasmette al sistema d’informazione sull’ammissione alla circolazione i dati relativi al divieto di condurre.
+- c.[^29] trasmette al sistema d’informazione sull’ammissione alla circolazione i dati relativi al divieto di condurre.
 
 ###### Art. 19 Retribuzione
 
@@ -212,7 +265,7 @@ La presente ordinanza si applica per analogia all’esecuzione di sanzioni dispo
 - a. dei tribunali militari;
 - b. del Tribunale penale federale.
 
-<sup>2</sup> Se si applicano disposizioni della sezione 2 o 4, le sanzioni disposte dal tribunale militare o dal Tribunale penale federale sono considerate ordinate dal tribunale del Cantone competente per l’esecuzione secondo l’articolo 212 della procedura penale militare del 23 marzo 1979[^12] o secondo l’articolo 241 della legge federale del 15 giugno 1934[^13] sulla procedura penale. I tribunali militari e il Tribunale penale federale rimangono tuttavia competenti per le decisioni di cui agli articoli 6 capoverso 4 secondo periodo, 7 capoverso 2, 9 capoverso 1 ultimo periodo, 10 capoverso 2 e 11 capoverso 2.
+<sup>2</sup> Se si applicano disposizioni della sezione 2 o 4, le sanzioni disposte dal tribunale militare o dal Tribunale penale federale sono considerate ordinate dal tribunale del Cantone competente per l’esecuzione secondo l’articolo 212 della procedura penale militare del 23 marzo 1979[^30] o secondo l’articolo 241 della legge federale del 15 giugno 1934[^31] sulla procedura penale. I tribunali militari e il Tribunale penale federale rimangono tuttavia competenti per le decisioni di cui agli articoli 6 capoverso 4 secondo periodo, 7 capoverso 2, 9 capoverso 1 ultimo periodo, 10 capoverso 2 e 11 capoverso 2.
 
 <sup>3</sup> Sono fatte salve normative speciali in altri atti federali concernenti l’indennizzo dei Cantoni per tale esecuzione.
 
@@ -222,27 +275,45 @@ La presente ordinanza si applica per analogia all’esecuzione di sanzioni dispo
 
 Le seguenti ordinanze sono abrogate:
 
-- 1. ordinanza (1) del 13 novembre 1973[^14] sul Codice penale svizzero (OCP 1);
-- 2. ordinanza (2) del 6 dicembre 1982[^15] sul Codice penale svizzero (OCP 2);
-- 3. ordinanza (3) del 16 dicembre 1985[^16] sul Codice penale svizzero (OCP 3).
+- 1. ordinanza (1) del 13 novembre 1973[^32] sul Codice penale svizzero (OCP 1);
+- 2. ordinanza (2) del 6 dicembre 1982[^33] sul Codice penale svizzero (OCP 2);
+- 3. ordinanza (3) del 16 dicembre 1985[^34] sul Codice penale svizzero (OCP 3).
 
 ###### Art. 22 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2007.
 
-[^1]: RS 311.0
-[^2]: RS 321.0
-[^3]: Introdotta dalla cifra I n. 9 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
-[^4]: Introdotto dalla cifra I n. 9 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
-[^5]: Introdotto dalla cifra I n. 9 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
-[^6]: Introdotto dalla cifra I n. 9 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
-[^7]: Nuovo testo giusta la cifra I n. 9 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
-[^8]: Introdotta dalla cifra I n. 9 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
-[^9]: RS 741.58
-[^10]: Nuovo testo giusta la cifra II n. 1 dell’all. all’O del 30 nov. 2018 concernente il sistema d’informazione sull’ammissione alla circolazione, in vigore dal 1° gen. 2019 (RU 2018 4997).
-[^11]: Nuovo testo giusta la cifra II n. 1 dell’all. all’O del 30 nov. 2018 concernente il sistema d’informazione sull’ammissione alla circolazione, in vigore dal 1° gen. 2019 (RU 2018 4997).
-[^12]: RS 322.1
-[^13]: [CS 3 286; RU 1971 777 cifra III n. 4, 1974 1857 all. n. 2, 1978 688 art. 88 n. 4, 1979 1170, 1992 288 all. n. 15 2465 all. n. 2, 1993 1993, 1997 2465 all. n. 7, 2000 505 cifra I n. 3 2719 cifra II n. 3 2725 cifra II, 2001 118 cifra I n. 3 3071 cifra II n. 1 3096 all. n. 2 3308, 2003 2133 all. n. 9, 2004 1633 cifra I n. 4, 2005 5685 all. n. 19, 2006 1205 all. n. 10, 2007 6087, 2008 1607 all. n. 1 4989 all. 1 n. 6 5463 all. n. 3, 2009 6605 all. cifra II n. 3. RU 2010 1881 all. 1 n. I 1]. Vedi ora il Codice di procedura penale del 5 ott.. 2007 (RS 312.0).
-[^14]: [RU 1973 1841, 1983 1616, 1990 518]
-[^15]: [RU 1982 2237]
-[^16]: [RU 1985 1941, 1990 519, 1995 5273, 1998 882, 2001 3307]
+[^1]: Nuovo testo giusta la cifra I dell’O del 4 set. 2024, in vigore dal 1° lug. 2025 (RU 2024 489).
+[^2]: RS 311.0
+[^3]: RS 311.1
+[^4]: RS 321.0
+[^5]: Nuovo testo giusta la cifra I dell’O del 4 set. 2024, in vigore dal 1° lug. 2025 (RU 2024 489).
+[^6]: Introdotta dalla cifra I dell’O del 4 set. 2024, in vigore dal 1° lug. 2025 (RU 2024 489).
+[^7]: Introdotta dalla cifra I n. 9 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
+[^8]: Nuovo testo giusta la cifra I dell’O del 4 set. 2024, in vigore dal 1° lug. 2025 (RU 2024 489).
+[^9]: Nuovo testo giusta la cifra I dell’O del 4 set. 2024, in vigore dal 1° lug. 2025 (RU 2024 489).
+[^10]: Nuovo testo giusta la cifra I dell’O del 4 set. 2024, in vigore dal 1° lug. 2025 (RU 2024 489).
+[^11]: Introdotto dalla cifra I n. 9 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
+[^12]: Abrogati dalla cifra I dell’O del 4 set. 2024, con effetto dal 1° lug. 2025 (RU 2024 489)
+[^13]: Introdotto dalla cifra I n. 9 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
+[^14]: Introdotta dalla cifra I dell’O del 4 set. 2024, in vigore dal 1° lug. 2025 (RU 2024 489).
+[^15]: Nuovo testo giusta la cifra I dell’O del 4 set. 2024, in vigore dal 1° lug. 2025 (RU 2024 489).
+[^16]: Nuovo testo giusta la cifra I dell’O del 4 set. 2024, in vigore dal 1° lug. 2025 (RU 2024 489).
+[^17]: Nuovo testo giusta la cifra I dell’O del 4 set. 2024, in vigore dal 1° lug. 2025 (RU 2024 489).
+[^18]: Nuovo testo giusta la cifra I dell’O del 4 set. 2024, in vigore dal 1° lug. 2025 (RU 2024 489).
+[^19]: Abrogata dalla cifra I dell’O del 4 set. 2024, con effetto dal 1° lug. 2025 (RU 2024 489).
+[^20]: Introdotto dalla cifra I n. 9 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
+[^21]: Nuovo testo giusta la cifra I dell’O del 4 set. 2024, in vigore dal 1° lug. 2025 (RU 2024 489).
+[^22]: Introdotto dalla cifra I dell’O del 4 set. 2024, in vigore dal 1° lug. 2025 (RU 2024 489).
+[^23]: Nuovo testo giusta la cifra I dell’O del 4 set. 2024, in vigore dal 1° lug. 2025 (RU 2024 489).
+[^24]: Nuovo testo giusta la cifra I n. 9 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
+[^25]: Abrogato dalla cifra I dell’O del 4 set. 2024, con effetto dal 1° lug. 2025 (RU 2024 489).
+[^26]: Introdotta dalla cifra I n. 9 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
+[^27]: RS 741.58
+[^28]: Nuovo testo giusta la cifra II 1 dell’all. all’O del 30 nov. 2018 concernente il sistema d’informazione sull’ammissione alla circolazione, in vigore dal 1° gen. 2019 (RU 2018 4997).
+[^29]: Nuovo testo giusta la cifra II 1 dell’all. all’O del 30 nov. 2018 concernente il sistema d’informazione sull’ammissione alla circolazione, in vigore dal 1° gen. 2019 (RU 2018 4997).
+[^30]: RS 322.1
+[^31]: [CS 3 286; RU 1971 777 cifra III n. 4; 1974 1857 all. n. 2; 1978 688 art. 88 n. 4; 1979 1170; 1992 288 all. n. 15, 2465 all. n. 2; 1993 1993; 1997 2465 all. n. 7; 2000 505 cifra I n. 3, 2719 cifra II n. 3, 2725 cifra II; 2001 118 cifra I n. 3, 3071 cifra II n. 1, 3096 all. n. 2, 3308; 2003 2133 all. n. 9; 2004 1633 cifra I n. 4; 2005 5685 all. n. 19; 2006 1205 all. n. 10; 2007 6087; 2008 1607 all. n. 1, 4989 all. 1 n. 6, 5463 all. n. 3; 2009 6605 all. cifra II n. 3. RU 2010 1881 all. 1 cifra I n. 1]. Vedi ora il Codice di procedura penale del 5 ott. 2007 (RS 312.0).
+[^32]: [RU 1973 1841; 1983 1616; 1990 518]
+[^33]: [RU 1982 2237]
+[^34]: [RU 1985 1941; 1990 519; 1995 5273; 1998 882; 2001 3307]

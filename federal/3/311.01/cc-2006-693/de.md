@@ -5,22 +5,22 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/693"
 title: "Verordnung vom 19. September 2006 zum Strafgesetzbuch und zum Militärstrafgesetz (V-StGB-MStG)"
 short: "V-StGB-MSt"
 lang: "de"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/693/20190101/de/xml/fedlex-data-admin-ch-eli-cc-2006-693-20190101-de-xml-7.xml"
+version: "2025-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/693/20250701/de/xml/fedlex-data-admin-ch-eli-cc-2006-693-20250701-de-xml-3.xml"
 format: "akn"
 ---
 
 311.01
 
-Verordnung<br>zum Strafgesetzbuch und zum Militärstrafgesetz
+Verordnung<br>zum Strafgesetzbuch, zum Militärstrafgesetz <br>und zum Jugendstrafgesetz
 
-(V-StGB-MStG)
+(V-StGB-MStG-JStG)[^1]
 
-vom 19. September 2006 (Stand am 1. Januar 2019)
+vom 19. September 2006 (Stand am 1. Juli 2025)
 
 Der Schweizerische Bundesrat,
 
-gestützt auf Artikel 387 Absatz 1 Buchstaben a, b und e des Strafgesetzbuches (StGB)<sup>[^1]</sup> <br>und auf die Artikel 34*b* Absatz 1 und 47 des Militärstrafgesetzes vom <br>13. Juni 1927[^2] (MStG),
+gestützt auf Artikel 387 Absatz 1 Buchstaben a, b und e des Strafgesetzbuches (StGB)[^2], <br>Artikel 38 des Jugendstrafgesetzes vom 20. Juni 2003[^3] (JStG) <br>sowie Artikel 34*b* Absatz 1 und 47 des Militärstrafgesetzes vom 13. Juni 1927[^4] (MStG),[^5]
 
 verordnet:
 
@@ -32,12 +32,13 @@ Diese Verordnung regelt:
 
 - a. die Zuständigkeit zum Vollzug und die Kostentragung bei Gesamtstrafen, bei Widerruf bedingter Strafen und bei Rückversetzung;
 - b. das Zusammentreffen mehrerer Sanktionen nach dem StGB;
+- b<sup>bis</sup>.[^6] das Zusammentreffen von Sanktionen nach dem JStG und dem StGB;
 - c. das Zusammentreffen von Sanktionen aus verschiedenen Kantonen im Vollzug;
-- c<sup>bis</sup>.[^3] den Beginn der Dauer der Landesverweisung;
+- c<sup>bis</sup>.[^7] den Beginn der Dauer der Landesverweisung;
 - d. Massnahmen bei Anordnung von Fahrverboten sowie Höhe und Verwendung des Arbeitsentgelts Gefangener;
 - e. die sinngemässe Anwendung der Bestimmungen dieser Verordnung auf den Vollzug von Urteilen der Militärgerichte oder des Bundesstrafgerichtes.
 
-# 2. Abschnitt: Gesamtstrafen, Widerruf bedingter Strafen und Rückversetzung:<br>Zuständigkeit zum Vollzug und Kostentragung
+# 2. Abschnitt: Gesamtstrafen, Widerruf bedingter Strafen und Rückversetzung: <br>Zuständigkeit zum Vollzug und Kostentragung
 
 ###### Art. 2 Gesamtstrafen
 
@@ -47,7 +48,7 @@ Diese Verordnung regelt:
 
 ###### Art. 3 Widerruf bedingter Strafen und Rückversetzung
 
-<sup>1</sup> Wird der bedingte Vollzug einer Strafe (Geldstrafe, gemeinnützige Arbeit oder Freiheitsstrafe) widerrufen, ohne dass eine Gesamtstrafe nach Artikel 46 Absatz 1 StGB gebildet wird, so ist der Kanton für den Vollzug der Strafe zuständig, dessen Gericht diese Strafe angeordnet hat.
+<sup>1</sup> Wird der bedingte Vollzug einer Geldstrafe oder Freiheitsstrafe widerrufen, ohne dass eine Gesamtstrafe nach Artikel 46 Absatz 1 StGB gebildet wird, so ist der Kanton für den Vollzug der Strafe zuständig, dessen Gericht diese Strafe angeordnet hat.[^8]
 
 <sup>2</sup> Wird die Rückversetzung einer bedingt entlassenen Person in den Strafvollzug angeordnet, ohne dass eine Gesamtstrafe nach Artikel 89 Absatz 6 StGB gebildet wird, so ist der Kanton für den Vollzug der Reststrafe zuständig, der die Freiheitsstrafe bis zur bedingten Entlassung vollzogen hat.
 
@@ -55,11 +56,11 @@ Diese Verordnung regelt:
 
 <sup>4</sup> Die Vollzugskosten werden anteilsmässig auf die beteiligten Kantone verteilt.
 
-# 3. Abschnitt: Zusammentreffen mehrerer Sanktionen im Vollzug
+# 3. Abschnitt: <br>Zusammentreffen mehrerer Sanktionen nach dem Strafgesetzbuch im Vollzug[^9]
 
-###### Art. 4 Gleichzeitig vollziehbare Freiheitsstrafen
+###### Art. 4[^10] Gleichzeitig vollziehbare Freiheitsstrafen
 
-Treffen Freiheitsstrafen im Vollzug zusammen, so sind sie gemeinsam entsprechend ihrer Gesamtdauer nach den Artikeln 76–79 StGB zu vollziehen.
+Treffen Freiheitsstrafen im Vollzug zusammen, so sind sie gemeinsam entsprechend ihrer Gesamtdauer nach den Artikeln 74–89 StGB zu vollziehen.
 
 ###### Art. 5 Bedingte Entlassung bei gleichzeitig vollziehbaren Freiheitsstrafen
 
@@ -112,72 +113,124 @@ Treffen ambulante Massnahmen nach Artikel 63 StGB mit Freiheitsstrafen im Vollzu
 
 <sup>2</sup> Ob und wie weit die nach Absatz 1 Buchstabe b aufgeschobenen Massnahmen oder Freiheitsstrafen später noch vollstreckt werden sollen, entscheidet das Gericht, das die vollzogene Massnahme oder Freiheitsstrafe angeordnet hat.
 
-###### Art. 11 Gleichzeitig vollziehbare gemeinnützige Arbeiten
+###### Art. 11 und 12[^11]
 
-<sup>1</sup> Treffen gemeinnützige Arbeiten im Vollzug zusammen, so sind sie gemeinsam zu vollziehen. Die Vollzugsbehörde kann die Fristen nach Artikel 38 oder 107 Absatz 2 StGB angemessen verlängern, wenn insgesamt mehr als 720 beziehungsweise 360 Stunden gemeinnützige Arbeit zu leisten sind.
-
-<sup>2</sup> Über die nachträgliche Umwandlung der gemeinnützigen Arbeit in Geld- oder Freiheitsstrafe nach Artikel 39 StGB oder die Vollstreckung der Busse nach Artikel 107 Absatz 3 StGB entscheidet das Gericht, das die zuerst rechtskräftig gewordene gemeinnützige Arbeit angeordnet hat.
-
-###### Art. 12 Gleichzeitig vollziehbare gemeinnützige Arbeit und <br>freiheitsentziehende Sanktionen
-
-<sup>1</sup> Treffen gemeinnützige Arbeiten mit Freiheitsstrafen im Vollzug zusammen, so vollzieht die zuständige Behörde zuerst die dringlichste oder zweckmässigste Strafe.
-
-<sup>2</sup> Treffen gemeinnützige Arbeiten mit stationären Massnahmen nach den Artikeln 59–61 StGB allein oder mit solchen Massnahmen und Freiheitsstrafen im Vollzug zusammen, so geht der Vollzug der Massnahmen dem Vollzug der Strafen voraus. Artikel 9Absatz 1 ist sinngemäss anwendbar.
-
-###### Art. 12a[^4] Gleichzeitig vollziehbare Landesverweisungen
+###### Art. 12a[^12] Gleichzeitig vollziehbare Landesverweisungen
 
 <sup>1</sup> Treffen Landesverweisungen zusammen, so gehen sie für die Dauer, in der sie gleichzeitig vollzogen werden, ineinander auf.
 
 <sup>2</sup> Werden eine obligatorische und eine nicht obligatorische Landesverweisung gleichzeitig vollzogen, so gilt für den Aufschub des Vollzugs Artikel 66*d* StGB.
 
-###### Art. 12b[^5] Gleichzeitig mit einer Landesverweisung vollziehbare Strafen und freiheitsentziehende Massnahmen
+###### Art. 12b[^13] Gleichzeitig mit einer Landesverweisung vollziehbare Strafen und freiheitsentziehende Massnahmen
 
-Trifft eine Landesverweisung mit Strafen oder freiheitsentziehenden Massnahmen im Vollzug zusammen, so ist Artikel 66*c* Absätze 2 und 3 StGB anwendbar.
+Trifft eine Landesverweisung mit Strafen oder freiheitsentziehenden Massnahmen im Vollzug zusammen, so ist Artikel 66c Absätze 2 und 3 StGB anwendbar.
 
-# 4. Abschnitt: Zusammentreffen von Sanktionen aus verschiedenen Kantonen <br>im Vollzug
+# 3a. Abschnitt:[^14] Zusammentreffen von Sanktionen nach dem Jugendstrafgesetz und dem Strafgesetzbuch im Vollzug
 
-###### Art. 13 Verständigung der beteiligten Kantone
+###### Art. 12c Gleichzeitig vollziehbare Strafen nach JStG und Freiheitsstrafen nach StGB
+
+Treffen persönliche Leistungen nach Artikel 23 JStG oder Freiheitsentzüge nach Artikel 25 JStG mit Freiheitsstrafen nach Artikel 40 StGB im Vollzug zusammen, so sind sie nacheinander zu vollziehen.
+
+###### Art. 12d Gleichzeitig vollziehbare Schutzmassnahmen nach JStG und therapeutische Massnahmen nach StGB
+
+<sup>1</sup> Treffen Schutzmassnahmen nach den Artikeln 12–15 JStG mit therapeutischen Massnahmen nach den Artikeln 59–61 und 63 StGB im Vollzug zusammen, so vollzieht die zuständige Behörde die dringlichste oder zweckmässigste Schutzmassnahme oder therapeutische Massnahme. Der Vollzug der anderen Massnahmen wird aufgeschoben.
+
+<sup>2</sup> Erscheinen aufgeschobene Schutzmassnahmen oder therapeutische Massnahmen im Verlaufe des Vollzuges nach Absatz 1 als dringlicher oder zweckmässiger, so ordnen die zuständigen Behörden deren Vollzug an Stelle der bisher vollzogenen Schutzmassnahmen oder therapeutischen Massnahmen an.
+
+<sup>3</sup> Für die Beendigung der vollzogenen und den Vollzug der aufgeschobenen Massnahmen sind die Artikel 19 und 32 Absätze 2–3 JStG sowie die Artikel 62–62*d*, 63*a* und 63*b* StGB sinngemäss anwendbar.
+
+###### Art. 12e Gleichzeitig vollziehbare Unterbringungen nach JStG und Freiheitsstrafen nach StGB
+
+<sup>1</sup> Treffen Unterbringungen nach Artikel 15 JStG mit Freiheitsstrafen nach StGB im Vollzug zusammen, so gehen die Unterbringungen dem Vollzug der Freiheitsstrafen voraus. Der Vollzug der Freiheitsstrafen wird aufgeschoben.
+
+<sup>2</sup> Für die Beendigung der Unterbringungen und den Vollzug der aufgeschobenen Freiheitsstrafen sind die Artikel 19 und 32 Absätze 2–3 JStG sowie die Artikel 62*b* Absatz 3 und 62*c*Absatz 2 StGB sinngemäss anwendbar.
+
+###### Art. 12f Gleichzeitig vollziehbare Strafen nach JStG und stationäre therapeutische Massnahmen nach StGB
+
+<sup>1</sup> Treffen persönliche Leistungen nach Artikel 23 JStG oder Freiheitsentzüge nach Artikel 25 JStG mit stationären therapeutischen Massnahmen nach den Artikeln 59–61 StGB im Vollzug zusammen, so vollzieht die zuständige Behörde die stationären therapeutischen Massnahmen. Der Vollzug der Jugendstrafen wird aufgeschoben.
+
+<sup>2</sup> Für die Beendigung der stationären therapeutischen Massnahmen und den Vollzug der aufgeschobenen Jugendstrafen sind die Artikel 62–62*d* StGB sowie Artikel 32 Absätze 2–3 JStG sinngemäss anwendbar.
+
+###### Art. 12g Gleichzeitig vollziehbare ambulante Behandlungen nach JStG und Freiheitsstrafen nach StGB oder gleichzeitig vollziehbare ambulante Behandlungen nach StGB und Freiheitsentzüge nach JStG
+
+<sup>1</sup>
+
+Treffen ambulante Behandlungen nach Artikel 14 JStG mit Freiheitsstrafen nach StGB im Vollzug zusammen, so vollziehen die zuständigen Behörden:
+
+- a. die Sanktionen gleichzeitig; oder
+- b. die dringlichste oder zweckmässigste Sanktion; der Vollzug der anderen Sanktionen wird aufgeschoben.
+
+<sup>2</sup> Treffen Freiheitsentzüge nach Artikel 25 JStG mit ambulanten Behandlungen nach Artikel 63 StGB zusammen, so gilt Absatz 1 sinngemäss.
+
+<sup>3</sup> Ob und wie weit die nach Absatz 1 oder 2 aufgeschobenen Sanktionen später noch vollzogen werden sollen, richtet sich sinngemäss nach den Artikeln 19 und 32 Absatz 4 JStG sowie den Artikeln 56 Absatz 6 und 63*b* Absatz 1 StGB.
+
+###### Art. 12h Gleichzeitig vollziehbare Sanktionen nach JStG und Verwahrungen nach StGB
+
+<sup>1</sup> Treffen Schutzmassnahmen nach den Artikeln 12–15 JStG oder persönliche Leistungen nach Artikel 23 JStG mit einer Verwahrung nach Artikel 64 Absatz 1 StGB im Vollzug zusammen, so geht die Verwahrung dem Vollzug der übrigen Sanktionen voraus. Der Vollzug der Jugendsanktionen wird aufgeschoben.
+
+<sup>2</sup> Mit Anordnung einer stationären therapeutischen Massnahme nach Artikel 65 Absatz 1 StGB oder der endgültigen Entlassung aus der Verwahrung wegen Bewährung nach Artikel 64*a* Absatz 5 StGB werden aufgeschobene Sanktionen nach JStG aufgehoben.
+
+<sup>3</sup> Treffen Freiheitsentzüge nach Artikel 25 JStG mit einer Verwahrung nach Artikel 64 Absatz 1 StGB im Vollzug zusammen, so geht der Vollzug der Freiheitsentzüge dem Vollzug der Verwahrung voraus.
+
+###### Art. 12i Gleichzeitig vollziehbare Unterbringungen oder Strafen nach JStG und Landesverweisungen nach StGB
+
+<sup>1</sup> Treffen Unterbringungen nach Artikel 15 JStG oder Strafen nach JStG mit einer Landesverweisung nach Artikel 66*a* oder 66*a*<sup>bis</sup> StGB im Vollzug zusammen, so sind vor dem Vollzug der Landesverweisung die Unterbringungen sowie die unbedingten Strafen oder Strafteile zu vollziehen.
+
+<sup>2</sup> Die Landesverweisung wird vollzogen, sobald die Unterbringung aufgehoben wird oder die verurteilte Person bedingt oder endgültig aus dem Straf- oder Massnahmenvollzug entlassen wird, ohne dass eine Reststrafe zu vollziehen ist oder eine andere solche Schutzmassnahme angeordnet wird.
+
+# 4. Abschnitt: Zusammentreffen von Sanktionen aus verschiedenen Kantonen oder von Sanktionen verschiedener Urteilsbehörden des gleichen Kantons im Vollzug[^15]
+
+###### Art. 13[^16] Verständigung der beteiligten Kantone oder Behörden
+
+<sup>1</sup>
 
 Wurden die im Vollzug zusammentreffenden Sanktionen durch Urteile verschiedener Kantone angeordnet, so verständigen sich die zuständigen Behörden der Urteilskantone, wenn zu entscheiden ist über:
 
 - a. den Vollzug der dringlichsten oder zweckmässigsten Sanktionen;
 - b. den gleichzeitigen Vollzug von Sanktionen.
 
-###### Art. 14 Zuständigkeit
+<sup>2</sup> Wurden die im Vollzug zusammentreffenden Sanktionen des JStG und des StGB durch Urteile verschiedener Behörden desselben Kantons angeordnet, so gilt Absatz 1 sinngemäss.
+
+###### Art. 14 Zuständigkeit für den Vollzug beim Zusammentreffen von Sanktionen nach StGB[^17]
 
 Vereinbaren die beteiligten Kantone betreffend die Zuständigkeit für den Vollzug nichts anderes, so ist zuständig:
 
 - a. für den gemeinsamen Vollzug zusammentreffender Freiheitsstrafen (Art. 4): der Kanton, dessen Gericht die längste Einzelstrafe oder Gesamtstrafe (Art. 46 Abs. 1, 62*a* Abs. 2 und 89 Abs. 6 StGB) verhängt hat;
-- b. für den Vollzug von gleichen Massnahmen (Art. 6 Abs. 1 und Art. 8), den gleichzeitigen Vollzug von ungleichen therapeutischen Massnahmen (Art. 6 Abs. 2) oder von ambulanten Massnahmen und Freiheitsstrafen (Art. 10 Abs. 1 Bst. a) oder den gemeinsamen Vollzug von gemeinnützigen Arbeiten (Art. 11): der Kanton, in welchem das zuerst rechtskräftig gewordene Urteil gefällt wurde;
-- c. beim Zusammentreffen von gemeinützigen Arbeiten mit Freiheitsstrafen (Art. 12 Abs. 1): der Kanton, dessen Gericht die als erste zum Vollzug gelangende Sanktion verhängt hat;
+- b.[^18] für den Vollzug von gleichen Massnahmen (Art. 6 Abs. 1 und Art. 8), den gleichzeitigen Vollzug von ungleichen therapeutischen Massnahmen (Art. 6 Abs. 2) oder von ambulanten Massnahmen und Freiheitsstrafen (Art. 10 Abs. 1 Bst. a): der Kanton, in welchem das zuerst rechtskräftig gewordene Urteil gefällt wurde;
+- c.[^19] …
 - d. in den Fällen von Artikel 6 Absatz 3: der Kanton, der für den Vollzug nach Artikel 6 Absatz 2 zuständig ist;
 - e. in den übrigen Fällen (Art. 6 Abs. 2, Art. 7, 9, 10 Abs. 1 Bst. b): der Kanton, dessen Gericht die zum Vollzug gelangenden Sanktionen verhängt hat.
 
-###### Art. 14a[^6] Landesverweisung
+###### Art. 14a[^20] Landesverweisung
 
 <sup>1</sup> Trifft eine Landesverweisung mit Strafen oder freiheitsentziehenden Massnahmen aus einem anderen Kanton im Vollzug zusammen, so ist Artikel 66*c* Absätze 2 und 3 StGB anwendbar.
 
-<sup>2</sup> Zuständig für den Vollzug einer Landesverweisung, die mit einer Strafe oder einer freiheitsentziehenden Massnahme aus einem anderen Kanton zusammentrifft, ist der Kanton, der die Landesverweisung angeordnet hat.
+<sup>2</sup> Zuständig für den Vollzug einer Landesverweisung, die mit einer Strafe nach StGB oder JStG oder einer freiheitsentziehenden Massnahme oder Schutzmassnahme nach JStG aus einem anderen Kanton zusammentrifft, ist der Kanton, der die Landesverweisung angeordnet hat.[^21]
 
 <sup>3</sup> Zuständig für den Vollzug von zusammentreffenden Landesverweisungen aus verschiedenen Kantonen ist, sobald die Landesverweisungen gemeinsam zu vollziehen sind, der Kanton, der die später endende Landesverweisung angeordnet hat. Die Kantone können abweichende Vereinbarungen treffen.
+
+###### Art. 14b[^22] Koordination des Vollzugs beim Zusammentreffen von Sanktionen nach JStG und StGB
+
+Vereinbaren die beteiligten Behörden des gleichen Kantons oder verschiedener Kantone beim Zusammentreffen folgender Sanktionen betreffend Vollzug nichts anderes (Art. 13), so gilt, dass:
+
+- a. beim Zusammentreffen von Schutzmassnahmen nach JStG und stationären Massnahmen nach StGB (Art. 12*d* Abs. 1) diejenige Massnahme vollzogen wird, die zuerst in Rechtskraft erwachsen ist;
+- b. beim Zusammentreffen von ambulanten Behandlungen nach JStG und Freiheitsstrafen nach StGB oder ambulanten Behandlungen nach StGB und Freiheitsentzügen nach JStG (Art. 12*g*) die Sanktionen gleichzeitig vollzogen werden.
 
 ###### Art. 15 Verfügungskompetenzen des zuständigen Kantons
 
 Dem Kanton, der den gemeinsamen Vollzug von Sanktionen übernommen hat, stehen die den Vollzug betreffenden Verfügungskompetenzen auch in Bezug auf die Sanktionen aus den andern Kantonen zu.
 
-###### Art. 16 Kostentragung
+###### Art. 16[^23] Tragung der Kosten des Vollzugs beim Zusammentreffen von Sanktionen nach StGB
 
-<sup>1</sup> Die Kosten des Vollzugs von Massnahmen einschliesslich des Vollzugs der Landesverweisung trägt der Kanton, der aufgrund dieser Verordnung oder einer Vereinbarung für den Vollzug zuständig ist.[^7]
+<sup>1</sup> Die Kosten des Vollzugs von Massnahmen einschliesslich des Vollzugs der Landesverweisung trägt der Kanton, der aufgrund dieser Verordnung oder einer Vereinbarung für den Vollzug zuständig ist.[^24]
 
 <sup>2</sup> Die Kosten des Vollzuges von Strafen werden anteilsmässig auf die beteiligten Kantone verteilt.
 
 <sup>3</sup> Die Kosten des gemeinsamen Verwahrungsvollzuges tragen die beteiligten Kantone zu gleichen Teilen.
 
-###### Art. 17 Einnahmen aus Geldstrafen und Bussen
+###### Art. 17[^25]
 
-Kommt beim gemeinsamen Vollzug gemeinnütziger Arbeiten Artikel 11 Absatz 2 zur Anwendung, so werden die Einnahmen aus den Geldstrafen oder Bussen anteilsmässig auf die beteiligten Kantone verteilt.
-
-# 4a. Abschnitt:<sup>[^8]</sup> Beginn der Dauer der Landesverweisung
+# 4a. Abschnitt:<sup>[^26]</sup> Beginn der Dauer der Landesverweisung
 
 ###### Art. 17a
 
@@ -187,7 +240,7 @@ Das Ausreisedatum nach Artikel 66*c* Absatz 5 StGB ist das effektive Ausreisedat
 
 ###### Art. 18 Fahrverbot
 
-<sup>1</sup> Das Gericht meldet das von ihm nach Artikel 67*e* StGB angeordnete Fahrverbot nach dem Eintritt der Rechtskraft des Urteils umgehend der nach Artikel 7 Absatz 1 der Verordnung vom 30. November 2018[^9] über das Informationssystem Verkehrszulassung zuständigen Behörde.[^10]
+<sup>1</sup> Das Gericht meldet das von ihm nach Artikel 67*e* StGB angeordnete Fahrverbot nach dem Eintritt der Rechtskraft des Urteils umgehend der nach Artikel 7 Absatz 1 der Verordnung vom 30. November 2018[^27] über das Informationssystem Verkehrszulassung zuständigen Behörde.[^28]
 
 <sup>2</sup>
 
@@ -195,7 +248,7 @@ Die zuständige Behörde:
 
 - a. bestimmt das Datum, an welchem das Fahrverbot wirksam wird;
 - b. teilt es der verurteilten Person mit und fordert sie auf, ihren Lernfahr- oder ihren Führerausweis einzureichen;
-- c.[^11] übermittelt dem Informationssystem Verkehrszulassung die Daten zum Fahrverbot.
+- c.[^29] übermittelt dem Informationssystem Verkehrszulassung die Daten zum Fahrverbot.
 
 ###### Art. 19 Arbeitsentgelt
 
@@ -212,7 +265,7 @@ Diese Verordnung ist sinngemäss anwendbar auf den Vollzug von Sanktionen, die a
 - a. der Militärgerichte;
 - b. des Bundesstrafgerichtes.
 
-<sup>2</sup> Kommen Bestimmungen des 2. oder des 4. Abschnitts zur Anwendung, so gelten die vom Militärgericht oder vom Bundesstrafgericht angeordneten Sanktionen als vom Gericht des Kantons angeordnet, der nach Artikel 212 des Militärstrafprozesses vom 23. März 1979[^12] beziehungsweise nach Artikel 241 des Bundesgesetzes vom 15. Juni 1934[^13] über die Bundesstrafrechtspflege für ihren Vollzug zuständig ist. Die Militärgerichte beziehungsweise das Bundesstrafgericht bleiben jedoch zuständig für Entscheide nach den Artikeln 6 Absatz 4 zweiter Satz, 7 Absatz 2, 9 Absatz 1 letzter Satz, 10 Absatz 2 und 11 Absatz 2.
+<sup>2</sup> Kommen Bestimmungen des 2. oder des 4. Abschnitts zur Anwendung, so gelten die vom Militärgericht oder vom Bundesstrafgericht angeordneten Sanktionen als vom Gericht des Kantons angeordnet, der nach Artikel 212 des Militärstrafprozesses vom 23. März 1979[^30] beziehungsweise nach Artikel 241 des Bundesgesetzes vom 15. Juni 1934[^31] über die Bundesstrafrechtspflege für ihren Vollzug zuständig ist. Die Militärgerichte beziehungsweise das Bundesstrafgericht bleiben jedoch zuständig für Entscheide nach den Artikeln 6 Absatz 4 zweiter Satz, 7 Absatz 2, 9 Absatz 1 letzter Satz, 10 Absatz 2 und 11 Absatz 2.
 
 <sup>3</sup> Besondere Regelungen in andern Bundeserlassen über die Entschädigung der Kantone für diesen Vollzug bleiben vorbehalten.
 
@@ -222,27 +275,45 @@ Diese Verordnung ist sinngemäss anwendbar auf den Vollzug von Sanktionen, die a
 
 Folgende Verordnungen werden aufgehoben:
 
-- 1. Verordnung (1) vom 13. November 1973[^14] zum Schweizerischen Strafgesetzbuch;
-- 2. Verordnung (2) vom 6. Dezember 1982[^15] zum Schweizerischen Strafgesetzbuch;
-- 3. Verordnung (3) vom 16. Dezember 1985[^16] zum Schweizerischen Strafgesetzbuch.
+- 1. Verordnung (1) vom 13. November 1973[^32] zum Schweizerischen Strafgesetzbuch;
+- 2. Verordnung (2) vom 6. Dezember 1982[^33] zum Schweizerischen Strafgesetzbuch;
+- 3. Verordnung (3) vom 16. Dezember 1985[^34] zum Schweizerischen Strafgesetzbuch.
 
 ###### Art. 22 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2007 in Kraft.
 
-[^1]: SR 311.0
-[^2]: SR 321.0
-[^3]: Eingefügt durch Ziff. I 9 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
-[^4]: Eingefügt durch Ziff. I 9 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
-[^5]: Eingefügt durch Ziff. I 9 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
-[^6]: Eingefügt durch Ziff. I 9 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
-[^7]: Fassung gemäss Ziff. I 9 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
-[^8]: Eingefügt durch Ziff. I 9 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
-[^9]: SR 741.58
-[^10]: Fassung gemäss Anhang 4 Ziff. II 1 der V vom 30. Nov. 2018 über das Informationssystem Verkehrszulassung, in Kraft seit 1. Jan. 2019 (AS 2018 4997).
-[^11]: Fassung gemäss Anhang 4 Ziff. II 1 der V vom 30. Nov. 2018 über das Informationssystem Verkehrszulassung, in Kraft seit 1. Jan. 2019 (AS 2018 4997).
-[^12]: SR 322.1
-[^13]: [BS 3 303; AS 1971 777 Ziff. III 4, 1974 1857 Anhang Ziff. 2, 1978 688 Art. 88 Ziff. 4, 1979 1170, 1992 288 Anhang Ziff. 15 2465 Anhang Ziff. 2, 1993 1993, 1997 2465 Anhang Ziff. 7, 2000 505 Ziff. I 3 2719 Ziff. II 3 2725 Ziff. II, 2001 118 Ziff. I 3 3071 Ziff. II 1 3096 Anhang Ziff. 2 3308, 2003 2133 Anhang Ziff. 9, 2004 1633 Ziff. I 4, 2005 5685 Anhang Ziff. 19, 2006 1205 Anhang Ziff. 10, 2007 6087, 2008 1607 Anhang Ziff. 1 4989 Anhang 1 Ziff. 6 5463 Anhang Ziff. 3, 2009 6605 Anhang Ziff. II 3. AS 2010 1881 Anhang 1 Ziff. I 1]. Siehe heute: die Strafprozessordnung vom 5. Okt. 2007 (SR 312.0).
-[^14]: [AS 1973 1841, 1983 1616, 1990 518]
-[^15]: [AS 1982 2237]
-[^16]: [AS 1985 1941, 1990 519, 1995 5273, 1998 882, 2001 3307]
+[^1]: Fassung gemäss Ziff. I der V vom 4. Sept. 2024, in Kraft seit 1. Juli 2025 (AS 2024 489).
+[^2]: SR 311.0
+[^3]: SR 311.1
+[^4]: SR 321.0
+[^5]: Fassung gemäss Ziff. I der V vom 4. Sept. 2024, in Kraft seit 1. Juli 2025 (AS 2024 489).
+[^6]: Eingefügt durch Ziff. I der V vom 4. Sept. 2024, in Kraft seit 1. Juli 2025 (AS 2024 489).
+[^7]: Eingefügt durch Ziff. I 9 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
+[^8]: Fassung gemäss Ziff. I der V vom 4. Sept. 2024, in Kraft seit 1. Juli 2025 (AS 2024 489).
+[^9]: Fassung gemäss Ziff. I der V vom 4. Sept. 2024, in Kraft seit 1. Juli 2025 (AS 2024 489).
+[^10]: Fassung gemäss Ziff. I der V vom 4. Sept. 2024, in Kraft seit 1. Juli 2025 (AS 2024 489).
+[^11]: Aufgehoben durch Ziff. I der V vom 4. Sept. 2024, mit Wirkung seit 1. Juli 2025 (AS 2024 489).
+[^12]: Eingefügt durch Ziff. I 9 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
+[^13]: Eingefügt durch Ziff. I 9 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
+[^14]: Eingefügt durch Ziff. I der V vom 4. Sept. 2024, in Kraft seit 1. Juli 2025 (AS 2024 489).
+[^15]: Fassung gemäss Ziff. I der V vom 4. Sept. 2024, in Kraft seit 1. Juli 2025 (AS 2024 489).
+[^16]: Fassung gemäss Ziff. I der V vom 4. Sept. 2024, in Kraft seit 1. Juli 2025 (AS 2024 489).
+[^17]: Fassung gemäss Ziff. I der V vom 4. Sept. 2024, in Kraft seit 1. Juli 2025 (AS 2024 489).
+[^18]: Fassung gemäss Ziff. I der V vom 4. Sept. 2024, in Kraft seit 1. Juli 2025 (AS 2024 489).
+[^19]: Aufgehoben durch Ziff. I der V vom 4. Sept. 2024, mit Wirkung seit 1. Juli 2025 (AS 2024 489).
+[^20]: Eingefügt durch Ziff. I 9 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
+[^21]: Fassung gemäss Ziff. I der V vom 4. Sept. 2024, in Kraft seit 1. Juli 2025 (AS 2024 489).
+[^22]: Eingefügt durch Ziff. I der V vom 4. Sept. 2024, in Kraft seit 1. Juli 2025 (AS 2024 489).
+[^23]: Fassung gemäss Ziff. I der V vom 4. Sept. 2024, in Kraft seit 1. Juli 2025 (AS 2024 489).
+[^24]: Fassung gemäss Ziff. I 9 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
+[^25]: Aufgehoben durch Ziff. I der V vom 4. Sept. 2024, mit Wirkung seit 1. Juli 2025 (AS 2024 489).
+[^26]: Eingefügt durch Ziff. I 9 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
+[^27]: SR 741.58
+[^28]: Fassung gemäss Anhang 4 Ziff. II 1 der V vom 30. Nov. 2018 über das Informationssystem Verkehrszulassung, in Kraft seit 1. Jan. 2019 (AS 2018 4997).
+[^29]: Fassung gemäss Anhang 4 Ziff. II 1 der V vom 30. Nov. 2018 über das Informationssystem Verkehrszulassung, in Kraft seit 1. Jan. 2019 (AS 2018 4997).
+[^30]: SR 322.1
+[^31]: [BS 3 303; AS 1971 777 Ziff. III 4; 1974 1857 Anhang Ziff. 2; 1978 688 Art. 88 Ziff. 4; 1979 1170; 1992 288 Anhang Ziff. 15, 2465 Anhang Ziff. 2; 1993 1993; 1997 2465 Anhang Ziff. 7; 2000 505 Ziff. I 3, 2719 Ziff. II 3, 2725 Ziff. II; 2001 118 Ziff. I 3, 3071 Ziff. II 1, 3096 Anhang Ziff. 2, 3308; 2003 2133 Anhang Ziff. 9; 2004 1633 Ziff. I 4; 2005 5685 Anhang Ziff. 19; 2006 1205 Anhang Ziff. 10; 2007 6087; 2008 1607 Anhang Ziff. 1, 4989 Anhang 1 Ziff. 6, 5463 Anhang Ziff. 3; 2009 6605 Anhang Ziff. II 3. AS 2010 1881 Anhang 1 Ziff. I 1]. Siehe heute: die Strafprozessordnung vom 5. Okt. 2007 (SR 312.0).
+[^32]: [AS 1973 1841; 1983 1616; 1990 518]
+[^33]: [AS 1982 2237]
+[^34]: [AS 1985 1941; 1990 519; 1995 5273; 1998 882; 2001 3307]
