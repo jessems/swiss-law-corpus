@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "713.100"
 title: "Gesetz über Raumentwicklung und Bauwesen"
 lang: "de"
-version: "2025-04-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/713.100/versions/3683/show_as_json"
+version: "2025-07-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/713.100/versions/3784/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/471"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über Raumentwicklung und Bauwesen[^1] \*
 
 (Baugesetz, BauG)
 
-Vom 19.01.1993 (Stand 01.04.2025)
+Vom 19.01.1993 (Stand 01.07.2025)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -1429,7 +1429,7 @@ beschliesst:
 
 <sup>1</sup> Es sind alle Nachteile zu entschädigen, die dem Enteigneten aus dem Entzug oder der Beschränkung seiner Rechte erwachsen, nämlich:
 
-- a) der Verkehrswert;
+- a) \* der Verkehrswert; für Kulturland im Geltungsbereich des Bundesgesetzes über das bäuerliche Bodenrecht (BGBB) vom 4. Oktober 1991[^18] das 3-Fache des ermittelten Höchstpreises gemäss Art. 66 Abs. 1 BGBB;
 - b) bei einer Teilenteignung ein allfälliger Minderwert des Restes, soweit der Minderwert nicht durch besondere Vorteile aufgewogen wird, die sich aus dem Unternehmen des Enteigners ergeben;
 - c) zusätzliche Nachteile im übrigen Vermögen des Enteigneten, die nach dem gewöhnlichen Lauf der Dinge als Folge der Enteignung eintreten.
 
@@ -1562,7 +1562,7 @@ beschliesst:
 
 <sup>1</sup> Wird durch die Errichtung von Bauten oder Anlagen ohne Bewilligung, unter Verletzung einer solchen oder auf andere Weise ein unrechtmässiger Zustand geschaffen, so können die Einstellung der Arbeiten, die Einreichung eines Baugesuches sowie die Herstellung des rechtmässigen Zustandes, insbesondere die Beseitigung oder Änderung der rechtswidrigen Bauten oder Anlagen angeordnet werden.
 
-<sup>2</sup> Die Vollstreckung von Verfügungen richtet sich nach der Gesetzgebung über die Verwaltungsrechtspflege[^18].
+<sup>2</sup> Die Vollstreckung von Verfügungen richtet sich nach der Gesetzgebung über die Verwaltungsrechtspflege[^19].
 
 ###### § 160 Verwaltungsstrafen
 
@@ -1580,7 +1580,7 @@ beschliesst:
 
 <sup>1</sup> Die Verwaltungsstrafe kann für sich oder neben Massnahmen des Verwaltungszwanges angeordnet werden.
 
-<sup>2</sup> Im Übrigen finden die Bestimmungen des allgemeinen Teils des Schweizerischen Strafgesetzbuches[^19] Anwendung.
+<sup>2</sup> Im Übrigen finden die Bestimmungen des allgemeinen Teils des Schweizerischen Strafgesetzbuches[^20] Anwendung.
 
 ###### § 162 Strafverfahren
 
@@ -1604,11 +1604,11 @@ beschliesst:
 - c) \* durch den Enteigner: der Enteignungsbann.
 - d) \* …
 
-<sup>2</sup> Der Regierungsrat kann auf dem Verordnungsweg gemäss Art. 962 ZGB[^20] weitere Anmerkungen im Grundbuch vorsehen. \*
+<sup>2</sup> Der Regierungsrat kann auf dem Verordnungsweg gemäss Art. 962 ZGB[^21] weitere Anmerkungen im Grundbuch vorsehen. \*
 
 ###### § 164 Inkrafttreten
 
-<sup>1</sup> Dieses Gesetz wird nach der Annahme durch das Volk vom Regierungsrat in Kraft gesetzt[^21].
+<sup>1</sup> Dieses Gesetz wird nach der Annahme durch das Volk vom Regierungsrat in Kraft gesetzt[^22].
 
 ###### § 164a \* Ausführungsbestimmungen
 
@@ -1616,34 +1616,34 @@ beschliesst:
 
 ###### § 165 Ausführung von Bundesrecht
 
-<sup>1</sup> Der Grosse Rat ist ermächtigt, dieses Gesetz ändernde oder ergänzende Bestimmungen über die Organisation und das Verfahren zu erlassen, soweit dies zur Ausführung von Vorschriften des Bundes auf dem Gebiet der Raumentwicklung, des Umwelt- oder des Natur- und Heimatschutzes erforderlich ist und dabei keine erhebliche Entscheidungsfreiheit besteht.[^22]
+<sup>1</sup> Der Grosse Rat ist ermächtigt, dieses Gesetz ändernde oder ergänzende Bestimmungen über die Organisation und das Verfahren zu erlassen, soweit dies zur Ausführung von Vorschriften des Bundes auf dem Gebiet der Raumentwicklung, des Umwelt- oder des Natur- und Heimatschutzes erforderlich ist und dabei keine erhebliche Entscheidungsfreiheit besteht.[^23]
 
 ###### § 166 Aufhebung bisherigen Rechts
 
 <sup>1</sup> Durch dieses Gesetz werden aufgehoben:
 
-- a) das Baugesetz des Kantons Aargau vom 2. Februar 1971[^23];
-- b) § 4 des Gesetzes über den Bau, den Unterhalt und die Finanzierung der National- und Kantonsstrassen sowie über den Vollzug des Strassenverkehrsrechts (Strassenbaugesetz) vom 17. März 1969[^24];
-- c) das Gesetz über die Lagerung und Beseitigung von ausgedienten Fahrzeugen vom 17. August 1976[^25];
-- d) §§ 8 und 9 des Gesetzes über die Förderung des Baues von Alters-, Invaliden- und Familienwohnungen sowie die Regional- und Ortsplanung vom 14. Januar 1969[^26];
-- e) die Normalbauordnung vom 21. März 1972[^27];
-- f) das Dekret über das Verfahren bei Landumlegungen und Grenzbereinigungen in Baugebieten vom 9. Oktober 1974[^28];
-- g) das Dekret über das Verfahren vor der Schätzungskommission nach Baugesetz und nach Gewässerschutzgesetz vom 22. Februar 1972[^29];
-- h) \* §§ 15 und 47 des Einführungsgesetzes zum eidgenössischen Gewässerschutzgesetz (EG GSchG) vom 11. Januar 1977[^30].
+- a) das Baugesetz des Kantons Aargau vom 2. Februar 1971[^24];
+- b) § 4 des Gesetzes über den Bau, den Unterhalt und die Finanzierung der National- und Kantonsstrassen sowie über den Vollzug des Strassenverkehrsrechts (Strassenbaugesetz) vom 17. März 1969[^25];
+- c) das Gesetz über die Lagerung und Beseitigung von ausgedienten Fahrzeugen vom 17. August 1976[^26];
+- d) §§ 8 und 9 des Gesetzes über die Förderung des Baues von Alters-, Invaliden- und Familienwohnungen sowie die Regional- und Ortsplanung vom 14. Januar 1969[^27];
+- e) die Normalbauordnung vom 21. März 1972[^28];
+- f) das Dekret über das Verfahren bei Landumlegungen und Grenzbereinigungen in Baugebieten vom 9. Oktober 1974[^29];
+- g) das Dekret über das Verfahren vor der Schätzungskommission nach Baugesetz und nach Gewässerschutzgesetz vom 22. Februar 1972[^30];
+- h) \* §§ 15 und 47 des Einführungsgesetzes zum eidgenössischen Gewässerschutzgesetz (EG GSchG) vom 11. Januar 1977[^31].
 
 ###### § 167 Änderung bisherigen Rechts
 
-<sup>1</sup> Das Gesetz über die Verwaltungsrechtspflege vom 9. Juli 1968[^31] wird wie folgt geändert:
+<sup>1</sup> Das Gesetz über die Verwaltungsrechtspflege vom 9. Juli 1968[^32] wird wie folgt geändert:
 
-*Text im betreffenden Erlass eingefügt.*[^32]
+*Text im betreffenden Erlass eingefügt.*[^33]
 
-<sup>2</sup> Das Gesetz über die Förderung des Baues von Alters-, Invaliden- und Familienwohnungen sowie die Regional- und Ortsplanung vom 14. Januar 1969[^33], mit Abänderung vom 22. August 1972, wird wie folgt geändert:
+<sup>2</sup> Das Gesetz über die Förderung des Baues von Alters-, Invaliden- und Familienwohnungen sowie die Regional- und Ortsplanung vom 14. Januar 1969[^34], mit Abänderung vom 22. August 1972, wird wie folgt geändert:
 
-*Text im betreffenden Erlass eingefügt.*[^34]
+*Text im betreffenden Erlass eingefügt.*[^35]
 
-<sup>3</sup> Das Einführungsgesetz zum eidgenössischen Gewässerschutzgesetz (EG GSchG) vom 11. Januar 1977[^35] wird wie folgt geändert:
+<sup>3</sup> Das Einführungsgesetz zum eidgenössischen Gewässerschutzgesetz (EG GSchG) vom 11. Januar 1977[^36] wird wie folgt geändert:
 
-*Text im betreffenden Erlass eingefügt.*[^36] \*
+*Text im betreffenden Erlass eingefügt.*[^37] \*
 
 ###### § 168 Wirkung auf bestehende Pläne
 
@@ -1678,7 +1678,7 @@ beschliesst:
 
 <sup>1</sup> Auf laufende kantonale Nutzungsplanungen ist das neue Recht anzuwenden.
 
-<sup>2</sup> Die Gemeinden können Grundstücke, die zur Anpassung an das Bundesgesetz über die Raumplanung[^37] von der Bauzone ausgeschlossen werden müssen, in eine Übergangszone einweisen, wenn sie nicht aus überwiegenden Interessen einer andern Zone zuzuordnen sind. Bauten und Anlagen sind nur nach Art. 24 des Bundesgesetzes über die Raumplanung[^38] zulässig. Die Eigentümer können frühestens 10 Jahre nach der Genehmigung des allgemeinen Nutzungsplans eine Überprüfung der Zoneneinteilung verlangen. \*
+<sup>2</sup> Die Gemeinden können Grundstücke, die zur Anpassung an das Bundesgesetz über die Raumplanung[^38] von der Bauzone ausgeschlossen werden müssen, in eine Übergangszone einweisen, wenn sie nicht aus überwiegenden Interessen einer andern Zone zuzuordnen sind. Bauten und Anlagen sind nur nach Art. 24 des Bundesgesetzes über die Raumplanung[^39] zulässig. Die Eigentümer können frühestens 10 Jahre nach der Genehmigung des allgemeinen Nutzungsplans eine Überprüfung der Zoneneinteilung verlangen. \*
 
 <sup>3</sup> Die bei Inkrafttreten dieses Gesetzes beim Grossen Rat hängigen Verfahren betreffend Genehmigung kommunaler Sondernutzungspläne werden nach bisherigem Recht zu Ende geführt.
 
@@ -1702,9 +1702,9 @@ i.V. Meier
 
 *Angenommen in der Volksabstimmung vom 6. Juni 1993, 23. November 1997, 28. November 1999.*
 
-*Inkrafttreten: 1. April 1994*[^39] *(mit Ausnahme der §§ 34 und 35)*[^40]
+*Inkrafttreten: 1. April 1994*[^40] *(mit Ausnahme der §§ 34 und 35)*[^41]
 
-*§§ 39, 40, 165 und 167 (mit Ausnahme von § 68 VRPG): 14. Juli 1993*[^41]
+*§§ 39, 40, 165 und 167 (mit Ausnahme von § 68 VRPG): 14. Juli 1993*[^42]
 
 *§ 34 Abs. 5 vom Bund genehmigt am 13. Dezember 1999.*
 
@@ -1999,6 +1999,7 @@ Bd. 14 S. 309
 | 15.06.2021 | 01.01.2022 | § 99 Abs. 4 | geändert | 2021/18-04 |
 | 19.09.2023 | 01.07.2024 | § 23 Abs. 3 | eingefügt | 2024/04-01 |
 | 23.04.2024 | 01.04.2025 | § 61a | eingefügt | 2024/10-03 |
+| 10.09.2024 | 01.07.2025 | § 143 Abs. 1, lit. a) | geändert | 2025/02-02 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -2242,6 +2243,7 @@ Bd. 14 S. 309
 | § 136 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
 | § 137 Abs. 2 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
 | § 141 Abs. 2 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
+| § 143 Abs. 1, lit. a) | 10.09.2024 | 01.07.2025 | geändert | 2025/02-02 |
 | § 148 | 06.12.2011 | 01.01.2013 | Titel geändert | 2012/5-02 |
 | § 148 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
 | § 148 Abs. 2 | 06.12.2011 | 01.01.2013 | aufgehoben | 2012/5-02 |
@@ -2307,27 +2309,28 @@ Bd. 14 S. 309
 [^15]: In Kraft seit 14. Juli 1993 (AGS Bd. 14 S. 370)
 [^16]: SAR 495.200
 [^17]: Inkrafttreten für Gebiete ausserhalb der Bauzonen: 1. Januar 2017 (AGS 2016/2-7)
-[^18]: SAR 271.200
-[^19]: SR 311.0
-[^20]: SR 210
-[^21]: In Kraft seit 1. April 1994 (AGS Bd. 14 S. 454).
-[^22]: In Kraft seit 14. Juli 1993 (AGS Bd. 14 S. 370).
-[^23]: AGS Bd. 8 S. 125; Bd. 10 S. 319; Bd. 11 S. 403
-[^24]: SAR 751.100
-[^25]: AGS Bd. 9 S. 402
-[^26]: SAR 873.700
-[^27]: AGS Bd. 8 S. 227
-[^28]: AGS Bd. 8 S. 743
-[^29]: AGS Bd. 8 S. 250
-[^30]: AGS Bd. 9 S. 529; aufgehoben (AGS 2008 S. 201)
-[^31]: AGS Bd. 7 S. 199; aufgehoben (AGS 2008 S. 375)
-[^32]: In Kraft seit 14. Juli 1993 (AGS Bd. 14 S. 370).
-[^33]: SAR 873.700
-[^34]: In Kraft seit 14. Juli 1993 (AGS Bd. 14 S. 370).
-[^35]: AGS Bd. 9 S. 529; aufgehoben (AGS 2008 S. 201)
-[^36]: In Kraft seit 14. Juli 1993 (AGS Bd. 14 S. 370).
-[^37]: SR 700
+[^18]: SR 211.412.11
+[^19]: SAR 271.200
+[^20]: SR 311.0
+[^21]: SR 210
+[^22]: In Kraft seit 1. April 1994 (AGS Bd. 14 S. 454).
+[^23]: In Kraft seit 14. Juli 1993 (AGS Bd. 14 S. 370).
+[^24]: AGS Bd. 8 S. 125; Bd. 10 S. 319; Bd. 11 S. 403
+[^25]: SAR 751.100
+[^26]: AGS Bd. 9 S. 402
+[^27]: SAR 873.700
+[^28]: AGS Bd. 8 S. 227
+[^29]: AGS Bd. 8 S. 743
+[^30]: AGS Bd. 8 S. 250
+[^31]: AGS Bd. 9 S. 529; aufgehoben (AGS 2008 S. 201)
+[^32]: AGS Bd. 7 S. 199; aufgehoben (AGS 2008 S. 375)
+[^33]: In Kraft seit 14. Juli 1993 (AGS Bd. 14 S. 370).
+[^34]: SAR 873.700
+[^35]: In Kraft seit 14. Juli 1993 (AGS Bd. 14 S. 370).
+[^36]: AGS Bd. 9 S. 529; aufgehoben (AGS 2008 S. 201)
+[^37]: In Kraft seit 14. Juli 1993 (AGS Bd. 14 S. 370).
 [^38]: SR 700
-[^39]: RRB vom 14. Juli 1993 (AGS Bd. 14 S. 454).
-[^40]: RRB vom 16. Februar 1994 (AGS Bd. 14 S. 566).
-[^41]: RRB vom 16. Juni 1993 (AGS Bd. 14 S. 370).
+[^39]: SR 700
+[^40]: RRB vom 14. Juli 1993 (AGS Bd. 14 S. 454).
+[^41]: RRB vom 16. Februar 1994 (AGS Bd. 14 S. 566).
+[^42]: RRB vom 16. Juni 1993 (AGS Bd. 14 S. 370).
