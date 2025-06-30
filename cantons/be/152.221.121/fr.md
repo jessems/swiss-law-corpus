@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.121"
 title: "Verordnung über die Organisation und die Aufgaben der Gesundheits-, Sozial- und Integrationsdirektion"
 lang: "fr"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/253369/fr"
+version: "2025-07-01"
+source: "https://www.lexfind.ch/tolv/254045/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22769"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 sur l’organisation et les tâches de la Direction de la santé, des affaires
 sociales et de l’intégration (Ordonnance d’organisation DSSI, OO DSSI)
-du 30.06.2021 (état au 01.01.2025)
+du 30.06.2021 (état au 01.07.2025)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 21, alinéa 1b, 25, alinéa 2a, 25a, alinéa 2, et 50, alinéa 1, lettre b
@@ -92,17 +92,15 @@ a–b *
 …
 c
 Commission cantonale pour le service médical scolaire,
-d
-Commission cantonale de promotion de la santé et de lutte contre les dépendances,
+d* …
 e
 Commission pour la politique sociale, la politique de couverture du minimum vital et la politique de la famille,
-f * Commission de la santé,
+f* …
 g
 Commission cantonale pour l’intégration de la population étrangère,
 h
 Comité consultatif sur les innovations médicales,
-i * Commission des soins psychiatriques.
-k* …
+i–k * …
 2
 Le Conseil-exécutif et la Direction peuvent constituer des commissions
 consultatives non permanentes.
@@ -720,6 +718,9 @@ Décision
 23.11.2022
 23.11.2022
 15.11.2023
+13.11.2024
+13.11.2024
+13.11.2024
 20.11.2024
 20.11.2024
 
@@ -753,6 +754,9 @@ Entrée en vigueur
 01.01.2023
 01.01.2023
 01.01.2024
+01.07.2025
+01.07.2025
+01.07.2025
 01.01.2025
 01.01.2025
 
@@ -791,6 +795,9 @@ Art. 4 al. 1, a
 Art. 4 al. 1, i
 Art. 4 al. 1, k
 Art. 8 al. 1, b
+Art. 4 al. 1, d
+Art. 4 al. 1, f
+Art. 4 al. 1, i
 Art. 9 al. 2, r
 Art. 9 al. 2, s
 
@@ -823,6 +830,9 @@ abrogé
 modifié
 abrogé
 modifié
+abrogé
+abrogé
+abrogé
 modifié
 introduit
 
@@ -855,6 +865,9 @@ introduit
 22-105
 22-105
 23-075
+24-060
+24-060
+24-060
 24-059
 24-059
 
@@ -873,7 +886,10 @@ Art. 3 al. 1
 Art. 3 al. 2
 Art. 4 al. 1, a
 Art. 4 al. 1, b
+Art. 4 al. 1, d
 Art. 4 al. 1, f
+Art. 4 al. 1, f
+Art. 4 al. 1, i
 Art. 4 al. 1, i
 Art. 4 al. 1, k
 Art. 5 al. 3
@@ -905,8 +921,11 @@ Annexe 1
 06.04.2022
 23.11.2022
 06.04.2022
+13.11.2024
 17.11.2021
+13.11.2024
 23.11.2022
+13.11.2024
 23.11.2022
 06.04.2022
 06.04.2022
@@ -938,8 +957,11 @@ Entrée en vigueur
 01.05.2022
 01.01.2023
 01.05.2022
+01.07.2025
 01.01.2022
+01.07.2025
 01.01.2023
+01.07.2025
 01.01.2023
 01.05.2022
 01.05.2022
@@ -974,8 +996,11 @@ modifié
 abrogé
 abrogé
 abrogé
+abrogé
 modifié
+abrogé
 modifié
+abrogé
 abrogé
 modifié
 modifié
@@ -1006,8 +1031,11 @@ Contenu modifié
 22-037
 22-105
 22-037
+24-060
 21-107
+24-060
 22-105
+24-060
 22-105
 22-037
 22-037
