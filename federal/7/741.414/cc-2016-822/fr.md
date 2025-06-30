@@ -5,22 +5,22 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/822"
 title: "Ordonnance du 16 novembre 2016 concernant la reconnaissance des réceptions UE et les exigences techniques requises pour les motocycles, quadricycles légers à moteur, quadricycles à moteur, tricycles à moteur ainsi que pour les cyclomoteurs (OETV 3)"
 short: "OETV 3"
 lang: "fr"
-version: "2017-01-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/822/20170115/fr/xml/fedlex-data-admin-ch-eli-cc-2016-822-20170115-fr-xml-5.xml"
+version: "2025-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/822/20250701/fr/xml/fedlex-data-admin-ch-eli-cc-2016-822-20250701-fr-xml.xml"
 format: "akn"
 ---
 
 741.414
 
-Ordonnance<br>concernant la reconnaissance des réceptions UE et les exigences techniques requises pour les motocycles, quadricycles légers à moteur, quadricycles à moteur, tricycles à moteur ainsi que pour les cyclomoteurs
+Ordonnance<br>concernant la reconnaissance des réceptions UE <br>et les exigences techniques requises pour les motocycles, <br>quadricycles légers à moteur, quadricycles à moteur, <br>tricycles à moteur ainsi que pour les cyclomoteurs
 
 (OETV 3)
 
-du 16 novembre 2016 (État le 15 janvier 2017)
+du 16 novembre 2016 (État le 1<sup>er</sup> juillet 2025)
 
 Le Conseil fédéral suisse,
 
-vu les art. 8, al. 1, 9, al. 1<sup>bis</sup> et 3, 106, al. 1, 6 et 10, de la loi fédérale du 19 décembre 1958 sur la circulation routière (LCR)[^1],
+vu les art. 8, al. 1, 9, al. 1<sup>bis</sup> et 3, 106, al. 1, 6 et 10, de la loi fédérale <br>du 19 décembre 1958 sur la circulation routière (LCR)[^1],
 
 arrête:
 
@@ -45,7 +45,7 @@ Les définitions de l’ordonnance du 19 juin 1995 sur la réception par type de
 
 ###### Art. 4 Réglementations internationales
 
-<sup>1</sup> S’agissant des actes de l’UE mentionnés dans la présente ordonnance, c’est la version indiquée à l’annexe 2 OETV qui s’applique[^5].
+<sup>1</sup> S’agissant des actes de l’UE mentionnés dans la présente ordonnance, c’estla version indiquée à l’annexe 2 OETV qui s’applique[^5].
 
 <sup>2</sup> Si lesdits actes de l’UE renvoient à des dispositions figurant dans d’autres actes de l’UE ou dans des règlements CEE-ONU[^6], les dispositions en question s’appliquent également; à cet égard, la version indiquée à l’annexe 2 OETV est déterminante.
 
@@ -99,8 +99,8 @@ Annexe 1
 
 | UE | Suisse |
 |---|---|
-| motocycle à deux roues (L3e) | motocycle (art. 14, let. a, OETV[^10]) |
-| motocycle à deux roues avec side-car (L4e) | motocycle avec side-car (art. 14, let. a, OETV) |
+| motocycle à deux roues (L3e) | motocycle au sens de l’art. 14, let. a, OETV[^10] sans side-car |
+| motocycle à deux roues avec side-car (L4e) | motocycle au sens de l’art. 14, let. a, OETV, avec side-car |
 | deux-roues motorisé léger (L1e) | motocycle léger (art. 14, let. b, OETV) |
 | cyclomoteur à deux roues (L1e-B) | motocycle léger |
 | cyclomoteur à trois roues (L2e) | motocycle léger |
@@ -112,11 +112,10 @@ Annexe 1
 | quadricycle lourd (L7e) | quadricycle à moteur (art. 15, al. 3, OETV) |
 | quad routier lourd (L7e-A) | quadricycle à moteur |
 | quad tout-terrain lourd (L7e-B) | quadricycle à moteur |
-| quad tout terrain (L7e-B1) | quadricycle à moteur |
+| quad tout-terrain (L7e-B1) | quadricycle à moteur |
 | buggy côte à côte (L7e-B2) | quadricycle à moteur |
 | quadrimobile lourd (L7e-C) | quadricycle à moteur |
-| vélo à moteur (L1e-A), poids total de 200 kg au max. | cyclomoteur (art. 18, let. a, OETV) ou cyclomoteur léger (art. 18, let. b, OETV) ou vélo-taxi électrique (art. 14, let. b, ch. 3, OETV) |
-| vélo à moteur (L1e-A), poids total supérieur à 200 kg | vélo-taxi électrique (art. 14, let. b, ch. 3, OETV) |
+| vélo à moteur (L1e-A) | cyclomoteur léger (art. 18, let. b, OETV) ou cyclomoteur rapide (art. 18, let. a, OETV) ou cyclomoteur lourd (art. 18, let. e, OETV) |
 
 Annexe 2
 
@@ -146,7 +145,7 @@ Annexe 3
 [^3]: RS 741.41
 [^4]: RS 741.511
 [^5]: RS 741.41
-[^6]: Les textes des règlements CEE-ONU peuvent être consultés gratuitement sur le site www.unece.org > Our Work > Transport > Vehicle Regulations > UN Regulations (1958 Agreement) > Regulations (Addenda to the 1958 Agreement), ou obtenus contre paiement auprès de l’Office fédéral des routes, division Circulation routière, 3003 Berne.
+[^6]: Les textes des règlements CEE-ONU peuvent être consultés gratuitement sur le site www.unece.org > Our Work > Programmes > Transport > Vehicle Regulations > Regulations > UN Regulations (1958 Agreement), ou obtenus contre paiement auprès de l’Office fédéral des routes, division Circulation routière, 3003 Berne.
 [^7]: RS 741.41
 [^8]: RS 741.41
 [^9]: [RO 1998 2487, 2000 2403, 2002 3184, 2003 1824, 2009 5803, 2012 1919, 2015 509]
