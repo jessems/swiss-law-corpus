@@ -4,8 +4,8 @@ sr: "631.035"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/255"
 title: "Ordonnance du 4 avril 2007 sur les émoluments de l’Office fédéral de la douane et de la sécurité des frontières"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/255/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2007-255-20220101-fr-xml-4.xml"
+version: "2025-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/255/20250701/fr/xml/fedlex-data-admin-ch-eli-cc-2007-255-20250701-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance<br>sur les émoluments de l’Office fédéral<br>de la douane et de la sécurité des frontières[^1]
 
-du 4 avril 2007 (Etat le 1<sup>er</sup> janvier 2022)
+du 4 avril 2007 (État le 1<sup>er</sup> juillet 2025)
 
 Le Conseil fédéral suisse,
 
@@ -62,10 +62,10 @@ Annexe
 | 1 Émoluments calculés selon le tarif horaire |  |
 | 1.1 Un émolument est perçu: |  |
 | – pour les opérations officielles exécutées hors de l’emplacement officiel;– pour les escortes, surveillances et contrôles;– pour la mise en place ou la tenue de contrôles incombant à l’assujetti, mais que celui-ci n’a pas exécutés ou qu’il a exécutés de manière non conforme aux prescriptions;– pour les rectifications et des annulations, y compris dans les procédures avec le système e-dec import (e-dec) ou avec le nouveau système de transit informatisé (NCTS);– pour les analyses chimico-techniques;– pour l’intervention de l’OFDF en matière de propriété intellectuelle (ch. 12) |  |
-| par quart d’heure et par employé: | [tab] |
+| par quart d’heure et par employé: |  |
 | a. durant les heures d’ouverture | 22 fr. |
 | b. en dehors des heures d’ouverture | 27 fr. |
-| Toute fraction de quart d’heure compte pour un quart d’heure. | [tab] |
+| Toute fraction de quart d’heure compte pour un quart d’heure. |  |
 | 1.2 Un émolument réduit est perçu: |  |
 | 1.21 pour la surveillance ou l’escorte simultanée de plusieurs envois: |  |
 | pour l’ensemble de l’envoi, par quart d’heure et par employé: |  |
@@ -88,7 +88,7 @@ Annexe
 | 1.331 pour l’annulation des annonces de transit qui sont traitées automatiquement dans le NCTS; |  |
 | 1.332 pour les corrections et annulations effectuées avant l’établissement de la décision de taxation-export; |  |
 | 1.333 pour les corrections effectuées sur ordre du bureau de douane; |  |
-| 1.334 pour le traitement des listes internationales et de la liste nationale des cas en suspens *«E**n**trées en transit non liquidées»*; |  |
+| 1.334 pour le traitement des listes internationales et de la liste nationale des cas en suspens *«Entrées en transit non liquidées»*; |  |
 | 1.34 pour les vérifications hors de l’emplacement officiel et les contrôles d’entreprises ainsi que les contrôles chez des expéditeurs/destinataires agréés ou dans des entrepôts douaniers ouverts sur ordre du bureau de douane; |  |
 | 1.35 pour la taxation durant les heures d’ouverture des bureaux de douane d’expositions; |  |
 | 1.36 pour l’apposition, par l’OFDF, de scellés et de marques douanières, selon ch. 1.23 (dont le nombre n’excède pas 20 pièces par envoi); |  |
@@ -166,7 +166,7 @@ Annexe
 | 7.1 Un émolument est perçu: |  |
 | 7.11 pour le contrôle lors de taxations effectuées sur la base d’un engagement d’emploi | 15 ct. par 100 kg brut, min 7 fr. par envoi |
 | 7.12 pour l’approbation d’une déclaration de garantie ou d’une déclaration particulière en vertu de la législation sur l’imposition des huiles minérales | 100 fr. |
-| 7.13 pour le traitement de demandes concernant l’octroi d’allégements fiscaux fondés sur la législation sur l’imposition des huiles minérales aux biocarburants:a. demandes pour carburants fondées sur l’art. 12*b*, al. 2, de la loi sur l’imposition des huiles minérales: | [tab] |
+| 7.13 pour le traitement de demandes concernant l’octroi d’allégements fiscaux fondés sur la législation sur l’imposition des huiles minérales aux biocarburants:a. demandes pour carburants fondées sur l’art. 12*b*, al. 2, de la loi sur l’imposition des huiles minérales: |  |
 | – demandes pour carburants qui sont fabriqués exclusivement à partir de de matières premières qui figurent dans la liste positive[^8] de la Direction générale des douanes | [tab]100 fr. |
 | – autres demandes | [tab]300 fr. |
 | b. demandes pour autres carburants | [tab]1000 fr. |
@@ -217,22 +217,22 @@ Annexe
 | 9.33 pour les attestations, les authentifications et les duplicata ou la reproduction de documents établis à l’intention d’autorités suisses ou étrangères; |  |
 | 9.34 pour les attestations de taxation-UE lors de la première transmission par e-dec. |  |
 | 10 Application d’accords internationaux: |  |
-| 10.1 Convention du 20 mai 1987 relative à un régime de transit commun**[^14]** |  |
+| 10.1 Convention du 20 mai 1987 relative à un régime de transit commun[^14] |  |
 | 10.11 Un émolument est perçu pour: |  |
 | 10.111 l’authentification subséquente de documents T2L | 30 fr. |
 | 10.112 pour l’authentification de duplicata de:– documents d’accompagnement (DDA) dans le NCTS;– documents T2L;– listes de chargement;– récépissés;– DDA à titre de duplicata; (impression + timbre du bureau de douane); | 25 fr. par document |
 | 10.113 pour la répartition de DDA dans le NCTS et les documents T2L | 10 fr. par nouveau document |
 | 10.114 pour la décharge subséquente de DDA dans le NCTS en cas d’inobservation de la procédure ou du délai | émolument selon ch. 1 |
-| 10.2 Convention ATA du 6 décembre 1961**[^15]**; Convention du 26 juin 1990 relative à l’admission temporaire**[^16]** |  |
+| 10.2 Convention ATA du 6 décembre 1961[^15]; Convention du 26 juin 1990 relative à l’admission temporaire[^16] |  |
 | 10.21 Un émolument est perçu pour la régularisation des carnets ATA | 5 % des redevances d’entrée min. 20 fr. max. 100 fr. |
-| 10.3 Accords de libre-échange: ordonnance du 23 mai 2012 sur la délivrance des preuves d’origine**[^17]** |  |
+| 10.3 Accords de libre-échange: ordonnance du 23 mai 2012 sur la délivrance des preuves d’origine[^17] |  |
 | 10.31 Un émolument est perçu: |  |
 | 10.311 pour l’examen préalable du certificat de circulation des marchandises (CCM) | 40 fr. |
 | 10.312 pour le contrôle a posteriori, lorsque la preuve d’origine n’est pas conforme | émolument selon ch. 1 min. 40 fr. |
 | 10.313 pour l’établissement subséquent de CCM | 40 fr. par CCM |
 | 10.314 pour la répartition de CCM | 25 fr. par nouveau CCM |
 | 10.315 pour l’établissement de duplicata de CCM | 25 fr. par duplicata |
-| 10.4 Système généralisé de préférences (SGP): ordonnance du 30 mars 2011 relative aux règles d’origine**[^18]** |  |
+| 10.4 Système généralisé de préférences (SGP): ordonnance du 30 mars 2011 relative aux règles d’origine[^18] |  |
 | 10.41 Un émolument est perçu: |  |
 | 10.411 pour l’établissement subséquent de CO | 40 fr. par CO |
 | 10.412 pour la répartition de CO | 25 fr.par nouvelle form. |
@@ -264,13 +264,15 @@ Annexe
 | 12.14 pour chaque communication au requérant, y compris la rétention d’envois suspects | selon ch. 1.1, au min. 50 fr. |
 | 12.15 pour la prolongation du délai de rétention d’envois suspects | 30 fr. par prolongation |
 | 12.16 pour le traitement d’une demande de refus de remise d’échantillons | 100 fr. |
-| 12.17 pour le prélèvement d’échantillons et la remise ou l’envoi au requérant | selon ch. 1.1, au min. 100 fr. |
+| 12.17 le prélèvement d’échantillons et de modèles et leur remise ou leur envoi au requérant afin d’évaluer s’il existe une violation des droits de la propriété intellectuelle. La marchandise est détruite par l’OFDF après la restitution des échantillons et des modèles | selon ch. 1.1, au min. 100 fr. |
 | 12.18 pour la prise d’images numériques et l’envoi au requérant | selon ch. 1.1, au min. 50 fr. |
 | 12.19 pour l’organisation d’inspections et la participation de personnel douanier à des inspections | selon ch. 1.1, au min. 100 fr. |
+| 12.2 |  |
 | 12.20 pour le traitement d’un refus du déclarant, du possesseur ou du titulaire de détruire la marchandise | 100 fr. |
 | 12.21 pour la destruction de marchandises ou la surveillance de la destruction, y compris le prélèvement d’échantillons à des fins de preuve | selon ch. 1.1, au min. 50 fr. |
 | 12.22 pour l’acceptation d’un cautionnement (sûreté) | 30 fr. par cautionnement |
 | 12.23 pour le dépôt de marchandises retenues | selon ch. 4.1 |
+| 12.24 la remise ou l’envoi de marchandises qui violent les droits de propriété intellectuelle au requérant à des fins d’information et de formation. La marchandise est détruite par le requérant | selon ch. 1.1, au min. frais d’emballage et de port |
 | 12.3 Un émolument est perçu auprès du déclarant, du possesseur ou du propriétaire pour: |  |
 | 12.31 les échantillons conservés au-delà du délai d’un an | selon ch. 4.1 |
 | 12.4 Aucun émolument n’est perçu: |  |
@@ -281,12 +283,12 @@ Annexe
 [^2]: RS 631.0
 [^3]: RS 172.041.1
 [^4]: RS 172.041.1
-[^5]: [RO 1984 960, 2003 1126]
+[^5]: [RO 1984 960; 2003 1126]
 [^6]: RS 172.021
 [^7]: RS 313.0
 [^8]: La liste positive de la Direction générale des douanes peut être téléchargée gratuitement sur Internet à l’adresse suivante: www.bazg.admin.ch > Infos pour entreprises > Impôts et redevances > Importation en Suisse > Impôt sur les huiles minérales > Biocarburants > Preuves écologiques et sociales.
 [^9]: RS 641.51
-[^10]: [RO 2000 1300 1134, 2001 3086, 2002 1480, 2004 4719 annexe ch. II 5, 2005 4545 annexe ch. 2, 2006 2197 annexe ch. 52, 2006 2673 5379 annexe ch. II 5, 2007 1411 annexe ch. 7 3425 annexe ch. 1 6637 annexe ch. II 5 6827. RO 2009 5203 art. 110]. Voir actuellement la LF du 12 juin 2009 régissant la taxe sur la valeur ajoutée, en vigueur depuis le 1er janv. 2010 (RS 641.20).
+[^10]: [RO 2000 1300, 1134; 2001 3086; 2002 1480; 2004 4719 annexe ch. II 5; 2005 4545 annexe ch. 2; 2006 2197 annexe ch. 52; 2006 2673, 5379 annexe ch. II 5; 2007 1411 annexe ch. 7, 3425 annexe ch. 1, 6637 annexe ch. II 5, 6827. RO 2009 5203 art. 110]. Voir actuellement la LF du 12 juin 2009 régissant la taxe sur la valeur ajoutée, en vigueur depuis le 1er janv. 2010 (RS 641.20).
 [^11]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la loi du 18 juin 2004 sur les publications officielles (RS 170.512).
 [^12]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la loi du 18 juin 2004 sur les publications officielles (RS 170.512).
 [^13]: RS 641.61
