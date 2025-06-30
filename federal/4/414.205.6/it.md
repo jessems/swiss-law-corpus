@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/336"
 title: "Ordinanza del 23 marzo 2018 del Consiglio svizzero di accreditamento sugli emolumenti per le procedure di accreditamento e per prestazioni fornite per conto di terzi (Ordinanza sugli emolumenti CSA, OEm-CSA)"
 short: "OEm-CSA"
 lang: "it"
-version: "2020-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/336/20200901/it/xml/fedlex-data-admin-ch-eli-cc-2018-336-20200901-it-xml-6.xml"
+version: "2025-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/336/20250701/it/xml/fedlex-data-admin-ch-eli-cc-2018-336-20250701-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>del Consiglio svizzero di accreditamento <br>sugli emolumenti per l
 
 (Ordinanza sugli emolumenti CSA, OEm-CSA)
 
-del 23 marzo 2018 (Stato 1° settembre 2020)
+del 23 marzo 2018 (Stato 1° luglio 2025)
 
 Approvata dal Consiglio delle scuole universitarie il 25 maggio 2018
 
@@ -43,19 +43,14 @@ Per quanto la presente ordinanza non disponga altrimenti, si applicano le dispos
 
 <sup>1</sup>
 
-In base all’articolo 35 capoverso 1 LPSU, per le procedure di accreditamento secondo la LPSU sono riscossi emolumenti destinati a coprire i costi. Si distinguono due categorie di costi:
+In base all’articolo 35 capoverso 1 LPSU, per le procedure di accreditamento secondo la LPSU sono riscossi emolumenti destinati a coprire i costi. Questi sono composti da:[^4]
 
 - a. i costi diretti, segnatamente gli onorari degli esperti, le loro spese e le spese dei collaboratori dell’Agenzia di accreditamento legati alle visite sul posto;
 - b. i costi indiretti, segnatamente il dispendio del CSA e dell’Agenzia di accreditamento legato alle procedure di accreditamento.
 
-<sup>2</sup>
+<sup>2</sup> ...[^5]
 
-Nelle procedure di accreditamento istituzionale i costi diretti e indiretti sono fatturati come segue:
-
-- a. l’Agenzia di accreditamento fattura alle scuole universitarie e alle altre istituzioni del settore universitario i cui enti responsabili secondo la ConSU contribuiscono al finanziamento del CSA e dell’Agenzia di accreditamento solo i costi diretti;
-- b. le altre agenzie riconosciute fatturano alle scuole universitarie e alle altre istituzioni del settore universitario i costi diretti; esse possono fatturare loro i costi indiretti fino all’importo massimo fissato all’articolo 4 capoverso 2.[^4]
-
-<sup>3</sup> Nell’accreditamento di programmi i costi diretti e indiretti sono fatturati alle scuole universitarie e alle altre istituzioni del settore universitario, indipendentemente dall’ente responsabile.[^5]
+<sup>3</sup> ...[^6]
 
 # Sezione 2: Emolumenti per le procedure di accreditamento secondo la LPSU
 
@@ -101,7 +96,7 @@ Per le prestazioni fornite dagli esperti nelle procedure di accreditamento e in 
 
 <sup>2</sup> Sono considerate spese tutti i costi sostenuti per la prestazione di servizio da fornire, in particolare spese di viaggio, di vitto e di pernottamento.
 
-<sup>3</sup> L’Agenzia di accreditamento disciplina i dettagli per la definizione degli emolumenti, per la copertura delle spese e per il computo delle spese. Essa non può tuttavia superare gli importi massimi di cui agli articoli 41–48 dell’ordinanza del DFF del 6 dicembre 2001[^6] concernente l’ordinanza sul personale federale.
+<sup>3</sup> L’Agenzia di accreditamento disciplina i dettagli per la definizione degli emolumenti, per la copertura delle spese e per il computo delle spese. Essa non può tuttavia superare gli importi massimi di cui agli articoli 41–48 dell’ordinanza del DFF del 6 dicembre 2001[^7] concernente l’ordinanza sul personale federale.
 
 ###### Art. 8 Base di calcolo per le prestazioni dei collaboratori dell’Agenzia di accreditamento
 
@@ -115,7 +110,7 @@ Per le prestazioni dei collaboratori dell’Agenzia di accreditamento sono risco
 
 ###### Art. 9 Abrogazione di un altro atto normativo
 
-Il regolamento del 12 marzo 2015[^7] sugli emolumenti del CSA è abrogato.
+Il regolamento del 12 marzo 2015[^8] sugli emolumenti del CSA è abrogato.
 
 ###### Art. 10 Entrata in vigore
 
@@ -124,7 +119,8 @@ La presente ordinanza entra in vigore il 1° luglio 2018.
 [^1]: RS 414.20
 [^2]: RS 414.205
 [^3]: RS 172.041.1
-[^4]: Nuovo testo giusta il n. I dell’O del CSA del 27 set. 2019, approvata dal Consiglio delle scuole universitarie il 27 feb. 2020, in vigore dal 1° set. 2020 (RU 2020 3561).
-[^5]: Introdotto n. I dell’O del CSA del 27 set. 2019, approvata dal Consiglio delle scuole universitarie il 27 feb. 2020, in vigore dal 1° set. 2020 (RU 2020 3561).
-[^6]: RS 172.220.111.31
-[^7]: Non pubblicato nella RU.
+[^4]: Nuovo testo giusta la cifra I dell’O del CSA del 20 set. 2024, approvata dal Consiglio delle scuole universitarie il 28 feb. 2025, in vigore dal 1° lug. 2025 (RU 2025 378).
+[^5]: Abrogato dalla cifra I dell’O del CSA del 20 set. 2024, approvata dal Consiglio delle scuole universitarie il 28 feb. 2025, con effetto dal 1° lug. 2025 (RU 2025 378).
+[^6]: Introdotto cifra I dell’O del CSA del 27 set. 2019, approvata dal Consiglio delle scuole universitarie il 27 feb. 2020 (RU 2020 3561). Abrogato dalla cifra I dell’O del CSA del 20 set. 2024, approvata dal Consiglio delle scuole universitarie il 28 feb. 2025, con effetto dal 1° lug. 2025 (RU 2025 378).
+[^7]: RS 172.220.111.31
+[^8]: Non pubblicato nella RU.
