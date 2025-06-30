@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/274_274_274"
 title: "Bundesgesetz vom 28. August 1992 über den Schutz von Marken und Herkunftsangaben (Markenschutzgesetz, MSchG)"
 short: "MSchG"
 lang: "de"
-version: "2023-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/274_274_274/20230701/de/xml/fedlex-data-admin-ch-eli-cc-1993-274_274_274-20230701-de-xml-3.xml"
+version: "2025-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/274_274_274/20250701/de/xml/fedlex-data-admin-ch-eli-cc-1993-274_274_274-20250701-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz<br>über den Schutz von Marken und Herkunftsangaben
 
 (Markenschutzgesetz, MSchG)
 
-vom 28. August 1992 (Stand am 1. Juli 2023)
+vom 28. August 1992 (Stand am 1. Juli 2025)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -888,39 +888,61 @@ Artikel 69 des Strafgesetzbuches[^100] ist anwendbar; der Richter kann anordnen,
 
 Die Strafverfolgung ist Sache der Kantone.
 
-## 3. Kapitel: Hilfeleistung des Bundesamtes für Zoll und Grenzsicherheit[^101]
+## 3. Kapitel: Hilfeleistung beim Verbringen von Waren ins Zollgebiet oder aus dem Zollgebiet[^101]
 
 ###### Art. 70[^102] Anzeige verdächtiger Sendungen
 
-<sup>1</sup> Das Bundesamt für Zoll und Grenzsicherheit (BAZG) ist ermächtigt, den Markeninhaber, den an einer Herkunftsangabe Berechtigten oder eine nach Artikel 56 klageberechtigte Partei zu benachrichtigen, wenn der Verdacht besteht, dass das Verbringen von widerrechtlich mit einer Marke oder einer Herkunftsangabe versehenen Waren ins schweizerische Zollgebiet oder aus dem schweizerischen Zollgebiet bevorsteht.[^103]
+<sup>1</sup> Das Bundesamt für Zoll und Grenzsicherheit (BAZG) ist ermächtigt, den Markeninhaber, den an einer Herkunftsangabe Berechtigten oder eine nach Artikel 56 klageberechtigte Partei zu benachrichtigen, wenn der Verdacht besteht, dass das Verbringen einer Ware ins Zollgebiet oder aus dem Zollgebiet bevorsteht, die widerrechtlich mit einer Marke oder einer Herkunftsangabe versehen ist.
 
-<sup>2</sup> In diesem Fall ist das BAZG[^104] ermächtigt, die Waren während drei Werktagen zurückzubehalten, damit der Markeninhaber, der an einer Herkunftsangabe Berechtigte oder ein nach Artikel 56 klageberechtigter Berufs- oder Wirtschaftsverband einen Antrag nach Artikel 71 stellen kann.
+<sup>2</sup> In diesem Fall ist es ermächtigt, die Ware während drei Arbeitstagen zurückzubehalten, damit der Markeninhaber, der an einer Herkunftsangabe Berechtigte oder eine nach Artikel 56 klageberechtigte Partei einen Antrag nach Artikel 71 stellen kann.
 
-###### Art. 71 Antrag auf Hilfeleistung
+###### Art. 71[^103] Antrag auf Hilfeleistung
 
-<sup>1</sup> Hat der Markeninhaber, der klageberechtigte Lizenznehmer, der an einer Herkunftsangabe Berechtigte oder eine nach Artikel 56 klageberechtigte Partei konkrete Anhaltspunkte dafür, dass das Verbringen von widerrechtlich mit einer Marke oder einer Herkunftsangabe versehenen Waren ins schweizerische Zollgebiet oder aus dem schweizerischen Zollgebiet bevorsteht, so kann er oder sie dem BAZG schriftlich beantragen, die Freigabe der Waren zu verweigern.[^105]
+<sup>1</sup> Hat der Markeninhaber, der klageberechtigte Lizenznehmer, der an einer Herkunftsangabe Berechtigte oder eine nach Artikel 56 klageberechtigte Partei konkrete Anhaltspunkte dafür, dass das Verbringen einer Ware ins Zollgebiet oder aus dem Zollgebiet bevorsteht, die widerrechtlich mit einer Marke oder einer Herkunftsangabe versehen ist, so kann er beziehungsweise sie dem BAZG schriftlich beantragen, die Freigabe der Ware zu verweigern.
 
-<sup>2</sup> Der Antragsteller muss alle ihm zur Verfügung stehenden Angaben machen, die für den Entscheid des BAZG erforderlich sind; dazu gehört eine genaue Beschreibung der Waren.
+<sup>2</sup>
 
-<sup>3</sup> Das BAZG entscheidet über den Antrag endgültig. Es kann eine Gebühr zur Deckung der Verwaltungskosten erheben.
+Die Antragsteller können gleichzeitig schriftlich beantragen, dass die Ware vernichtet wird:
 
-###### Art. 72[^106] Zurückbehalten von Waren
+- a. im ordentlichen Verfahren (Art. 72*c*–72*h*); oder
+- b. im vereinfachten Verfahren (Art. 72*i*), wenn es sich um eine Kleinsendung handelt.
 
-<sup>1</sup> Hat das BAZG aufgrund eines Antrags nach Artikel 71 Absatz 1 den begründeten Verdacht, dass eine zum Verbringen ins schweizerische Zollgebiet oder aus dem schweizerischen Zollgebiet bestimmte Ware widerrechtlich mit einer Marke oder einer Herkunftsangabe versehen ist, so teilt es dies einerseits dem Antragsteller und andererseits dem Anmelder, Besitzer oder Eigentümer der Ware mit.[^107]
+<sup>3</sup> Sie können im Antrag nach Absatz 2 verlangen, dass die Ware ihnen übergeben wird, damit sie sie selber vernichten.
 
-<sup>2</sup> Es behält die Ware bis höchstens zehn Werktage vom Zeitpunkt der Mitteilung nach Absatz 1 an zurück, damit der Antragsteller vorsorgliche Massnahmen erwirken kann.
+<sup>4</sup> Der Antrag nach Absatz 2 Buchstabe a führt nicht dazu, dass die Fristen nach Artikel 72 Absätze 3 und 4 zur Erwirkung vorsorglicher Massnahmen verlängert werden.
 
-<sup>3</sup> In begründeten Fällen kann sie die Ware während höchstens zehn weiteren Werktagen zurückbehalten.
+<sup>5</sup> Der Bundesrat bestimmt, was als Kleinsendung gilt; er berücksichtigt dabei namentlich die Anzahl der in einer Sendung enthaltenen Einheiten.
 
-###### Art. 72a[^108] Proben oder Muster
+<sup>6</sup> Die Antragsteller müssen alle ihnen zur Verfügung stehenden Angaben machen, die das BAZG benötigt, um über den Antrag entscheiden zu können; dazu gehört eine genaue Beschreibung der Ware.
 
-<sup>1</sup> Während des Zurückbehaltens der Ware ist das BAZG ermächtigt, dem Antragsteller auf Antrag Proben oder Muster zur Prüfung zu übergeben oder zuzusenden oder ihm die Besichtigung der zurückbehaltenen Ware zu gestatten.
+<sup>7</sup> Das BAZG entscheidet endgültig über den Antrag. Es kann eine Gebühr zur Deckung der Verwaltungskosten erheben.
+
+###### Art. 72[^104] Zurückbehalten von Waren
+
+<sup>1</sup>
+
+Hat das BAZG aufgrund eines Antrags auf Hilfeleistung nach Artikel 71 Absatz 1 den Verdacht, dass die zum Verbringen ins Zollgebiet oder aus dem Zollgebiet bestimmte Ware widerrechtlich mit einer Marke oder einer Herkunftsangabe versehen ist, so:
+
+- a. behält es die Ware zurück; und
+- b. teilt es dies einerseits dem Antragsteller und andererseits dem Anmelder, Besitzer oder Eigentümer der Ware mit.
+
+<sup>2</sup> Wurde mit dem Antrag auf Hilfeleistung nach Artikel 71 Absatz 1 ein Antrag auf Vernichtung von Kleinsendungen (Art. 71 Abs. 2 Bst. b) gestellt, so richtet sich das Verfahren ausschliesslich nach Artikel 72*i.*
+
+<sup>3</sup> Das BAZG behält die Ware während höchstens zehn Arbeitstagen, nachdem der Antragsteller die Mitteilung nach Absatz 1 Buchstabe b erhalten hat, zurück, damit dieser vorsorgliche Massnahmen erwirken kann.
+
+<sup>4</sup> In begründeten Fällen kann es die Ware während höchstens zehn weiteren Arbeitstagen zurückbehalten.
+
+<sup>5</sup> Handelt es sich um eine Kleinsendung, so kann es die Zuständigkeit für die Mitteilung nach Absatz 1 Buchstabe b und die weiteren Verfahrensschritte dem IGE übertragen.
+
+###### Art. 72a[^105] Proben oder Muster
+
+<sup>1</sup> Während des Zurückbehaltens der Ware ist das BAZG[^106] ermächtigt, dem Antragsteller auf Antrag Proben oder Muster zur Prüfung zu übergeben oder zuzusenden oder ihm die Besichtigung der zurückbehaltenen Ware zu gestatten.
 
 <sup>2</sup> Die Proben oder Muster werden auf Kosten des Antragstellers entnommen und versandt.
 
 <sup>3</sup> Sie müssen nach erfolgter Prüfung, soweit sinnvoll, zurückgegeben werden. Verbleiben Proben oder Muster beim Antragsteller, so unterliegen sie den Bestimmungen der Zollgesetzgebung.
 
-###### Art. 72b[^109] Wahrung von Fabrikations- und Geschäftsgeheimnissen
+###### Art. 72b[^107] Wahrung von Fabrikations- und Geschäftsgeheimnissen
 
 <sup>1</sup> Gleichzeitig mit der Benachrichtigung nach Artikel 72 Absatz 1 informiert das BAZG den Anmelder, Besitzer oder Eigentümer der Ware über die mögliche Übergabe von Proben oder Mustern beziehungsweise die Besichtigungsmöglichkeit nach Artikel 72*a* Absatz 1.
 
@@ -928,41 +950,60 @@ Die Strafverfolgung ist Sache der Kantone.
 
 <sup>3</sup> Das BAZG kann auf begründeten Antrag des Anmelders, Besitzers oder Eigentümers die Übergabe von Proben oder Mustern verweigern.
 
-###### Art. 72c[^110] Antrag auf Vernichtung der Ware
+###### Art. 72c[^108] Mitteilung über den Antrag auf Vernichtung einer Ware[^109]
 
-<sup>1</sup> Zusammen mit dem Antrag nach Artikel 71 Absatz 1 kann der Antragsteller beim BAZG schriftlich beantragen, die Ware zu vernichten.
+<sup>1</sup> …[^110]
 
 <sup>2</sup> Wird ein Antrag auf Vernichtung gestellt, so teilt das BAZG dies dem Anmelder, Besitzer oder Eigentümer der Ware im Rahmen der Mitteilung nach Artikel 72 Absatz 1 mit.
 
-<sup>3</sup> Der Antrag auf Vernichtung führt nicht dazu, dass die Fristen nach Artikel 72 Absätze 2 und 3 zur Erwirkung vorsorglicher Massnahmen verlängert werden.
+<sup>3</sup> …[^111]
 
-###### Art. 72d[^111] Zustimmung
+###### Art. 72d[^112] Zustimmung
 
 <sup>1</sup> Für die Vernichtung der Ware ist die Zustimmung des Anmelders, Besitzers oder Eigentümers erforderlich.
 
-<sup>2</sup> Die Zustimmung gilt als erteilt, wenn der Anmelder, Besitzer oder Eigentümer die Vernichtung nicht innerhalb der Fristen nach Artikel 72 Absätze 2 und 3 ausdrücklich ablehnt.
+<sup>2</sup> Die Zustimmung gilt als erteilt, wenn der Anmelder, Besitzer oder Eigentümer die Vernichtung nicht innerhalb der Fristen nach Artikel 72 Absätze 2 und 3[^113] ausdrücklich ablehnt.
 
-###### Art. 72e[^112] Beweismittel
+###### Art. 72e[^114] Beweismittel
 
 Vor der Vernichtung der Ware entnimmt das BAZG Proben oder Muster und bewahrt sie als Beweismittel auf für allfällige Klagen auf Schadenersatz.
 
-###### Art. 72f[^113] Schadenersatz
+###### Art. 72f[^115] Schadenersatz
 
 <sup>1</sup> Erweist sich die Vernichtung der Ware als unbegründet, so haftet ausschliesslich der Antragsteller für den entstandenen Schaden.
 
 <sup>2</sup> Hat der Anmelder, Besitzer oder Eigentümer der Vernichtung schriftlich zugestimmt, so entstehen gegenüber dem Antragsteller auch dann keine Ansprüche auf Schadenersatz, wenn sich die Vernichtung später als unbegründet erweist.
 
-###### Art. 72g[^114] Kosten
+###### Art. 72g[^116] Kosten
 
 <sup>1</sup> Die Vernichtung der Ware erfolgt auf Kosten des Antragstellers.
 
 <sup>2</sup> Über die Kosten für die Entnahme und Aufbewahrung von Proben oder Mustern nach Artikel 72*e* entscheidet das Gericht im Zusammenhang mit der Beurteilung der Schadenersatzansprüche nach Artikel 72*f* Absatz 1.
 
-###### Art. 72h[^115] Haftungserklärung und Schadenersatz
+###### Art. 72h[^117] Haftungserklärung und Schadenersatz
 
 <sup>1</sup> Ist durch das Zurückbehalten der Ware ein Schaden zu befürchten, so kann das BAZG das Zurückbehalten davon abhängig machen, dass der Antragsteller ihm eine Haftungserklärung abgibt. An deren Stelle kann das BAZG vom Antragsteller in begründeten Fällen eine angemessene Sicherheitsleistung verlangen.
 
 <sup>2</sup> Der Antragsteller muss den Schaden, der durch das Zurückbehalten der Ware und die Entnahme von Proben oder Mustern entstanden ist, ersetzen, wenn vorsorgliche Massnahmen nicht angeordnet werden oder sich als unbegründet erweisen.
+
+###### Art. 72i[^118] Vereinfachtes Verfahren zur Vernichtung von Kleinsendungen
+
+<sup>1</sup>
+
+Das BAZG behält eine Ware zurück, wenn es sich um eine Kleinsendung handelt und:
+
+- a. es aufgrund eines Antrags auf Hilfeleistung nach Artikel 71 Absatz 1 den Verdacht hat, dass die zum Verbringen ins Zollgebiet oder aus dem Zollgebiet bestimmte Ware widerrechtlich mit einer Marke oder einer Herkunftsangabe versehen ist; und
+- b. ein Antrag auf Vernichtung von Kleinsendungen (Art. 71 Abs. 2 Bst. b) gestellt wurde.
+
+<sup>2</sup> Es kann die Zuständigkeit für die Durchführung des weiteren Verfahrens dem IGE übertragen.
+
+<sup>3</sup> Die zuständige Behörde informiert den Anmelder, Besitzer oder Eigentümer der Ware über den Verdacht und die zurückbehaltene Ware und weist ihn darauf hin, dass die Ware vernichtet wird, wenn er die Vernichtung nicht innerhalb von zehn Arbeitstagen nach Empfang dieser Information ausdrücklich ablehnt.
+
+<sup>4</sup> Lehnt der Anmelder, Besitzer oder Eigentümer die Vernichtung innerhalb der Frist nach Absatz 3 ausdrücklich ab, so teilt die zuständige Behörde dies dem Antragsteller mit. Das weitere Verfahren richtet sich sinngemäss nach den Artikeln 72 Absätze 3 und 4, 72*a*, 72*b* und 72*h*.
+
+<sup>5</sup> Stimmt der Anmelder, Besitzer oder Eigentümer der Vernichtung zu oder lässt er sich innerhalb der Frist nach Absatz 3 nicht vernehmen, so vernichtet die zuständige Behörde die Ware auf Kosten des Antragstellers frühestens drei Monate nach der Information nach Absatz 3 oder überlässt sie dem Antragsteller zur Vernichtung, sofern er dies nach Artikel 71 Absatz 3 verlangt hat. Schadenersatzansprüche des Antragstellers gegen den Anmelder, Besitzer oder Eigentümer sind ausgeschlossen.
+
+<sup>6</sup> Die zuständige Behörde informiert den Antragsteller über die Menge und die Art sowie über die Absender im In- oder Ausland der nach Absatz 5 vernichteten Waren.
 
 # 4. Titel: Schlussbestimmungen
 
@@ -976,13 +1017,13 @@ Der Bundesrat erlässt die Ausführungsbestimmungen.
 
 ###### Art. 74 Aufhebung bisherigen Rechts
 
-Das Bundesgesetz vom 26. September 1890[^116] betreffend den Schutz der Fabrik- und Handelsmarken, der Herkunftsbezeichnungen von Waren und der gewerblichen Auszeichnungen wird aufgehoben. Jedoch ist Artikel 16<sup>bis</sup> Absatz 2 bis zum Inkrafttreten von Artikel 36 dieses Gesetzes weiterhin anwendbar.
+Das Bundesgesetz vom 26. September 1890[^119] betreffend den Schutz der Fabrik- und Handelsmarken, der Herkunftsbezeichnungen von Waren und der gewerblichen Auszeichnungen wird aufgehoben. Jedoch ist Artikel 16<sup>bis</sup> Absatz 2 bis zum Inkrafttreten von Artikel 36 dieses Gesetzes weiterhin anwendbar.
 
 ###### Art. 75 Änderung bisherigen Rechts
 
-<sup>1.</sup> und 2. …[^117]
+<sup>1.</sup> und 2. …[^120]
 
-<sup>3.</sup> Der Ausdruck «Fabrik- und Handelsmarken» wird in sämtlichen Erlassen durch «Marken» ersetzt; davon ausgenommen sind die Artikel 1 und 2 des Bundesgesetzes vom 5. Juni 1931[^118] zum Schutz öffentlicher Wappen und anderer öffentlicher Zeichen. Die betreffenden Erlasse sind bei nächster Gelegenheit entsprechend anzupassen.
+<sup>3.</sup> Der Ausdruck «Fabrik- und Handelsmarken» wird in sämtlichen Erlassen durch «Marken» ersetzt; davon ausgenommen sind die Artikel 1 und 2 des Bundesgesetzes vom 5. Juni 1931[^121] zum Schutz öffentlicher Wappen und anderer öffentlicher Zeichen. Die betreffenden Erlasse sind bei nächster Gelegenheit entsprechend anzupassen.
 
 ## 3. Kapitel: Übergangsbestimmungen
 
@@ -1008,9 +1049,9 @@ Sind beim Inkrafttreten dieses Gesetzes Eintragungsgesuche für Marken hängig, 
 
 <sup>1</sup> Wer eine Marke vor dem Inkrafttreten dieses Gesetzes auf Waren oder deren Verpackung oder zur Kennzeichnung von Dienstleistungen zuerst gebraucht hat, ist gegenüber dem ersten Hinterleger besser berechtigt, sofern er die Marke innerhalb von zwei Jahren nach Inkrafttreten dieses Gesetzes hinterlegt und zugleich den Zeitpunkt angibt, in dem die Marke in Gebrauch genommen wurde.
 
-<sup>2</sup> …[^119]
+<sup>2</sup> …[^122]
 
-###### Art. 78a[^120] Klagebefugnis von Lizenznehmern
+###### Art. 78a[^123] Klagebefugnis von Lizenznehmern
 
 Die Artikel 55 Absatz 4 und 59 Absatz 5 sind nur auf Lizenzverträge anwendbar, die nach Inkrafttreten der Änderung vom 22. Juni 2007 dieses Gesetzes abgeschlossen oder bestätigt worden sind.
 
@@ -1022,9 +1063,9 @@ Die Artikel 55 Absatz 4 und 59 Absatz 5 sind nur auf Lizenzverträge anwendbar, 
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: Alle Bestimmungen ohne Art. 36: 1. April 1993[^121]
+Datum des Inkrafttretens: Alle Bestimmungen ohne Art. 36: 1. April 1993[^124]
 
-Art. 36: 1. Januar 1994[^122]
+Art. 36: 1. Januar 1994[^125]
 
 [^1]: SR 101
 [^2]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2017 (AS 2015 3631; BBl 2009 8533).
@@ -1053,7 +1094,7 @@ Art. 36: 1. Januar 1994[^122]
 [^25]: Aufgehoben durch Anhang Ziff. 2 des BG vom 24. März 1995 über Statut und Aufgaben des Eidgenössischen Instituts für Geistiges Eigentum, mit Wirkung seit 1. Jan. 1996 (AS 1995 5050; BBl 1994 III 964).
 [^26]: Eingefügt durch Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2017 (AS 2015 3631; BBl 2009 8533).
 [^27]: Eingefügt durch Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2017 (AS 2015 3631; BBl 2009 8533).
-[^28]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2017 (AS 2015 3631; BBl 2009 8533).
+[^28]: Eingefügt durch Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2017 (AS 2015 3631; BBl 2009 8533).
 [^29]: Eingefügt durch Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2017 (AS 2015 3631; BBl 2009 8533).
 [^30]: Eingefügt durch Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2017 (AS 2015 3631; BBl 2009 8533).
 [^31]: Eingefügt durch Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2017 (AS 2015 3631; BBl 2009 8533).
@@ -1126,25 +1167,28 @@ Art. 36: 1. Januar 1994[^122]
 [^98]: SR 313.0
 [^99]: Fassung gemäss Anhang Ziff. 3 des BG vom 22. Juni 2007, Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
 [^100]: SR 311.0
-[^101]: Fassung gemäss Ziff. I 3 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 (AS 2020 2743).
-[^102]: Fassung gemäss Anhang Ziff. 3 des BG vom 22. Juni 2007, Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
-[^103]: Fassung gemäss Ziff. I 3 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 (AS 2020 2743).
-[^104]: Ausdruck gemäss Ziff. I 3 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 (AS 2020 2743). Diese Änd. wurde im ganzen Erlass berücksichtigt.
-[^105]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2017 (AS 2015 3631; BBl 2009 8533).
-[^106]: Fassung gemäss Anhang Ziff. 3 des BG vom 22. Juni 2007, Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
-[^107]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2017 (AS 2015 3631; BBl 2009 8533).
+[^101]: Fassung gemäss Ziff. I 4 des BG vom 22. Dez. 2023 über die Einführung eines vereinfachten Verfahrens zur Vernichtung von Kleinsendungen im Immaterialgüterrecht, in Kraft seit 1. Juli 2025 (AS 2025 313; BBl 2023 1184).
+[^102]: Fassung gemäss Ziff. I 4 des BG vom 22. Dez. 2023 über die Einführung eines vereinfachten Verfahrens zur Vernichtung von Kleinsendungen im Immaterialgüterrecht, in Kraft seit 1. Juli 2025 (AS 2025 313; BBl 2023 1184).
+[^103]: Fassung gemäss Ziff. I 4 des BG vom 22. Dez. 2023 über die Einführung eines vereinfachten Verfahrens zur Vernichtung von Kleinsendungen im Immaterialgüterrecht, in Kraft seit 1. Juli 2025 (AS 2025 313; BBl 2023 1184).
+[^104]: Fassung gemäss Ziff. I 4 des BG vom 22. Dez. 2023 über die Einführung eines vereinfachten Verfahrens zur Vernichtung von Kleinsendungen im Immaterialgüterrecht, in Kraft seit 1. Juli 2025 (AS 2025 313; BBl 2023 1184).
+[^105]: Eingefügt durch Anhang Ziff. 3 des BG vom 22. Juni 2007, Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
+[^106]: Ausdruck gemäss Ziff. I 3 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 (AS 2020 2743). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^107]: Eingefügt durch Anhang Ziff. 3 des BG vom 22. Juni 2007, Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
 [^108]: Eingefügt durch Anhang Ziff. 3 des BG vom 22. Juni 2007, Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
-[^109]: Eingefügt durch Anhang Ziff. 3 des BG vom 22. Juni 2007, Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
-[^110]: Eingefügt durch Anhang Ziff. 3 des BG vom 22. Juni 2007, Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
-[^111]: Eingefügt durch Anhang Ziff. 3 des BG vom 22. Juni 2007, Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
+[^109]: Fassung gemäss Ziff. I 4 des BG vom 22. Dez. 2023 über die Einführung eines vereinfachten Verfahrens zur Vernichtung von Kleinsendungen im Immaterialgüterrecht, in Kraft seit 1. Juli 2025 (AS 2025 313; BBl 2023 1184).
+[^110]: Aufgehoben durch Ziff. I 4 des BG vom 22. Dez. 2023 über die Einführung eines vereinfachten Verfahrens zur Vernichtung von Kleinsendungen im Immaterialgüterrecht, mit Wirkung seit 1. Juli 2025 (AS 2025 313; BBl 2023 1184).
+[^111]: Aufgehoben durch Ziff. I 4 des BG vom 22. Dez. 2023 über die Einführung eines vereinfachten Verfahrens zur Vernichtung von Kleinsendungen im Immaterialgüterrecht, mit Wirkung seit 1. Juli 2025 (AS 2025 313; BBl 2023 1184).
 [^112]: Eingefügt durch Anhang Ziff. 3 des BG vom 22. Juni 2007, Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
-[^113]: Eingefügt durch Anhang Ziff. 3 des BG vom 22. Juni 2007, Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
+[^113]: Heute: Art. 72 Abs. 3 und 4.
 [^114]: Eingefügt durch Anhang Ziff. 3 des BG vom 22. Juni 2007, Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
 [^115]: Eingefügt durch Anhang Ziff. 3 des BG vom 22. Juni 2007, Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
-[^116]: [BS 2 845; AS 1951 903 Art. 1; 1971 1617; 1988 1776 Anhang Ziff. I Bst. e]
-[^117]: Diese Änderungen können unter AS 1993 274 konsultiert werden.
-[^118]: [AS 48 1; 2006 2197 Anhang Ziff. 25; 2008 3437 Ziff. II 13. AS 2015 3679 Anhang 3 Ziff. I 1]. Siehe heute: das BG vom 21. Juni 2013 (SR 232.21).
-[^119]: Aufgehoben durch Ziff. II 11 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
-[^120]: Eingefügt durch Anhang Ziff. 3 des BG vom 22. Juni 2007, Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
-[^121]: BRB vom 23. Dez. 1992
-[^122]: V vom 26. April 1993 (AS 1993 1839)
+[^116]: Eingefügt durch Anhang Ziff. 3 des BG vom 22. Juni 2007, Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
+[^117]: Eingefügt durch Anhang Ziff. 3 des BG vom 22. Juni 2007, Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
+[^118]: Eingefügt durch Ziff. I 4 des BG vom 22. Dez. 2023 über die Einführung eines vereinfachten Verfahrens zur Vernichtung von Kleinsendungen im Immaterialgüterrecht, in Kraft seit 1. Juli 2025 (AS 2025 313; BBl 2023 1184).
+[^119]: [BS 2 845; AS 1951 903 Art. 1; 1971 1617; 1988 1776 Anhang Ziff. I Bst. e]
+[^120]: Diese Änderungen können unter AS 1993 274 konsultiert werden.
+[^121]: [AS 48 1; 2006 2197 Anhang Ziff. 25; 2008 3437 Ziff. II 13. AS 2015 3679 Anhang 3 Ziff. I 1]. Siehe heute: das BG vom 21. Juni 2013 (SR 232.21).
+[^122]: Aufgehoben durch Ziff. II 11 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
+[^123]: Eingefügt durch Anhang Ziff. 3 des BG vom 22. Juni 2007, Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
+[^124]: BRB vom 23. Dez. 1992
+[^125]: V vom 26. April 1993 (AS 1993 1839)
