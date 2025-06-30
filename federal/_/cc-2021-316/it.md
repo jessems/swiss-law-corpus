@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/316"
 title: "Ordinanza del Consiglio delle scuole universitarie del 20 maggio 2021 sull’ammissione alle scuole universitarie professionali e agli istituti universitari professionali (Ordinanza sull’ammissione alle SUP)"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/316/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2021-316-20220101-it-xml-5.xml"
+version: "2025-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/316/20250701/it/xml/fedlex-data-admin-ch-eli-cc-2021-316-20250701-it-xml.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza del Consiglio delle scuole universitarie <br>sull’ammissione alle sc
 
 (Ordinanza sull’ammissione alle SUP)
 
-del 20 maggio 2021 (Stato 1° gennaio 2022)
+del 20 maggio 2021 (Stato 1° luglio 2025)
 
 Il Consiglio delle scuole universitarie,
 
@@ -34,7 +34,7 @@ La presente ordinanza disciplina per gli studi di livello bachelor presso una sc
 - b. gli ulteriori requisiti per singoli settori di studio specifici;
 - c. i requisiti dell’esperienza lavorativa in generale e per i singoli settori di studio.
 
-<sup>2</sup> L’ammissione agli studi di livello bachelor presso una scuola universitaria professionale nel settore di studio della sanità è disciplinata all’articolo 73 capoverso 3 lettera a LPSU.
+<sup>2</sup> Per gli studi di livello bachelor presso una scuola universitaria professionale nel settore di studio della sanità, essa disciplina la verifica dell’idoneità dei candidati al campo professionale e la procedura di selezione per l’assegnazione dei posti di studio. Per il resto, l’ammissione è disciplinata dall’articolo 73 capoverso 3 lettera a LPSU.[^3]
 
 # Sezione 2: Ammissione senza e con esame d’ammissione
 
@@ -73,7 +73,7 @@ Nei settori di studio tecnica e tecnologia dell’informazione, architettura, ed
 
 <sup>3</sup> Nei settori di studio design, musica, teatro e altre arti le scuole universitarie professionali e gli istituti universitari professionali possono in via eccezionale decidere di esonerare i candidati dotati di talento artistico o creativo straordinario dal soddisfare la condizione di possedere un titolo di livello secondario II.
 
-<sup>4</sup> All’ammissione ai cicli di studio per l’insegnamento nei settori di studio arti figurative e musica si applicano le disposizioni del diritto intercantonale della Conferenza svizzera dei direttori cantonali della pubblica educazione (CDPE)[^3] in materia di riconoscimento dei diplomi d’insegnamento.
+<sup>4</sup> All’ammissione ai cicli di studio per l’insegnamento nei settori di studio arti figurative e musica si applicano le disposizioni del diritto intercantonale della Conferenza svizzera dei direttori cantonali della pubblica educazione (CDPE)[^4] in materia di riconoscimento dei diplomi d’insegnamento.
 
 ###### Art. 5 Lavoro sociale e psicologia applicata
 
@@ -97,7 +97,7 @@ Nel settore di studio della linguistica applicata i candidati devono sottoporsi,
 
 <sup>1</sup> Nei settori di studio tecnica e della tecnologia dell’informazione, architettura, edilizia e progettazione, chimica e scienze della vita, agricoltura ed economia forestale, economia e servizi le scuole universitarie professionali e gli istituti universitari professionali provvedono, in collaborazione con le associazioni professionali, a determinare requisiti uniformi dell’esperienza lavorativa e li inseriscono in cataloghi di competenze.
 
-<sup>2</sup> I requisiti si basano sugli obiettivi d’insegnamento delle formazioni professionali di base dei singoli settori di studio. Gli obiettivi d’insegnamento sono stabiliti nelle ordinanze in materia di formazione della Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI) e nei piani di formazione[^4].
+<sup>2</sup> I requisiti si basano sugli obiettivi d’insegnamento delle formazioni professionali di base dei singoli settori di studio. Gli obiettivi d’insegnamento sono stabiliti nelle ordinanze in materia di formazione della Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI) e nei piani di formazione[^5].
 
 <sup>3</sup> I cataloghi di competenze devono essere trasmessi, per conoscenza, al Consiglio delle scuole universitarie.
 
@@ -121,13 +121,38 @@ Nel settore di studio della psicologia applicata i candidati devono dimostrare d
 
 <sup>2</sup> Queste competenze sono verificate dalle scuole universitarie professionali e dagli istituti universitari professionali mediante procedure di ammissione formali.
 
-# Sezione 5: Entrata in vigore
+# Sezione 4a:[^6] Disposizioni speciali per il settore di studio della sanità
 
-###### Art. 13
+###### Art. 12a Verifica dell’idoneità al campo professionale
+
+<sup>1</sup> Nel settore di studio della sanità, prima dell’inizio del primo semestre di studio di livello bachelor, le scuole universitarie professionali verificano l’idoneità dei candidati al relativo campo professionale. A tal fine possono organizzare delle prove.
+
+<sup>2</sup> Non viene verificata l’idoneità al campo professionale dei candidati titolari di un attestato federale di capacità nel settore della sanità accompagnato da una maturità professionale né dei candidati titolari di una maturità specializzata nel settore della sanità.
+
+###### Art. 12b Procedura di selezione per l’assegnazione dei posti di studio
+
+<sup>1</sup> Le scuole universitarie professionali possono prevedere una procedura di selezione per l’assegnazione dei posti di studio disponibili nel settore di studio della sanità.
+
+<sup>2</sup> Garantiscono che la procedura applicata non favorisca né penalizzi in particolare i candidati titolari di un attestato federale di capacità nel settore della sanità accompagnato da una maturità professionale, i candidati titolari di una maturità specializzata nel settore della sanità nonché i candidati titolari di una maturità liceale.
+
+<sup>3</sup> Verificano la procedura di selezione a intervalli regolari.
+
+# Sezione 5: Disposizioni finali[^7]
+
+###### Art. 12c[^8] Disposizione transitoria della modifica del 28 febbraio 2025
+
+Le scuole universitarie professionali devono adempiere i requisiti di cui agli articoli 12a e 12b entro dodici mesi dall’entrata in vigore della modifica del 28 febbraio 2025.
+
+###### Art. 13 Entrata in vigore[^9]
 
 La presente ordinanza entra in vigore il 1° gennaio 2022.
 
 [^1]: RS 414.20
 [^2]: RS 414.205
-[^3]: www.edk.ch > Testi ufficiali > Raccolta delle basi giuridiche > 4.2.2.10
-[^4]: www.sbfi.admin.ch > Formazione > Formazione professionale di base > Elenco delle professioni
+[^3]: Nuovo testo giusta la cifra I dell’O del Consiglio delle scuole universitarie del 28 feb. 2025, in vigore dal 1° lug. 2025 (RU 2025 333).
+[^4]: www.edk.ch > Testi ufficiali > Raccolta delle basi giuridiche > 4.2.2.10
+[^5]: www.sbfi.admin.ch > Formazione > Formazione professionale di base > Elenco delle professioni
+[^6]: Introdotta dalla cifra I dell’O del Consiglio delle scuole universitarie del 28 feb. 2025, in vigore dal 1° lug. 2025 (RU 2025 333).
+[^7]: Nuovo testo giusta la cifra I dell’O del Consiglio delle scuole universitarie del 28 feb. 2025, in vigore dal 1° lug. 2025 (RU 2025 333).
+[^8]: Introdotto dalla cifra I dell’O del Consiglio delle scuole universitarie del 28 feb. 2025, in vigore dal 1° lug. 2025 (RU 2025 333).
+[^9]: Introdotto dalla cifra I dell’O del Consiglio delle scuole universitarie del 28 feb. 2025, in vigore dal 1° lug. 2025 (RU 2025 333).

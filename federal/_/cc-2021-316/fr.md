@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/316"
 title: "Ordonnance du Conseil des hautes écoles du 20 mai 2021 sur l’admission aux hautes écoles spécialisées et aux instituts de niveau haute école spécialisée (Ordonnance d’admission HES)"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/316/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2021-316-20220101-fr-xml-5.xml"
+version: "2025-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/316/20250701/fr/xml/fedlex-data-admin-ch-eli-cc-2021-316-20250701-fr-xml.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance du Conseil des hautes écoles <br>sur l’admission aux hautes école
 
 (Ordonnance d’admission HES)
 
-du 20 mai 2021 (État le 1<sup>er</sup> janvier 2022)
+du 20 mai 2021 (État le 1<sup>er</sup> juillet 2025)
 
 Le Conseil des hautes écoles,
 
@@ -34,7 +34,7 @@ La présente ordonnance règle pour le cycle bachelor d’une haute école spéc
 - b. les conditions d’admission supplémentaires pour les différents domaines d’études;
 - c. les exigences relatives à l’expérience du monde du travail, en général et pour les différents domaines d’études.
 
-<sup>2</sup> L’admission au cycle bachelor d’une haute école spécialisée dans le domaine de la santé est régie par l’art. 73, al. 3, let. a, LEHE.
+<sup>2</sup> Pour le cycle bachelor d’une haute école spécialisée dans le domaine d’études de la santé, elle règle la vérification de l’aptitude personnelle des candidats pour le domaine professionnel ainsi que la procédure de sélection pour l’attribution des places d’études. Pour le reste, l’admission est régie par l’art. 73, al. 3, let. a, LEHE.[^3]
 
 # Section 2 Admission sans ou avec examen
 
@@ -73,7 +73,7 @@ Dans les domaines d’études technique et technologie de l’information, archi
 
 <sup>3</sup> Dans les domaines d’études design, musique ainsi qu’arts de la scène et autres arts, les hautes écoles spécialisées et les instituts de niveau haute école spécialisée peuvent, à titre exceptionnel, renoncer à exiger un diplôme du degré secondaire II si le candidat fait preuve d’un talent créateur ou artistique hors du commun.
 
-<sup>4</sup> Pour l’admission aux études en vue de la formation des enseignants dans les domaines des arts visuels ou de la musique, les dispositions du droit intercantonal concernant la reconnaissance des diplômes d’enseignement de la Conférence suisse des directeurs cantonaux de l’instruction publique (CDIP)[^3] s’appliquent.
+<sup>4</sup> Pour l’admission aux études en vue de la formation des enseignants dans les domaines des arts visuels ou de la musique, les dispositions du droit intercantonal concernant la reconnaissance des diplômes d’enseignement de la Conférence suisse des directeurs cantonaux de l’instruction publique (CDIP)[^4] s’appliquent.
 
 ###### Art. 5 Travail social et psychologie appliquée
 
@@ -97,7 +97,7 @@ Les candidats au domaine d’études de linguistique appliquée doivent passer, 
 
 <sup>1</sup> Dans les domaines d’études technique et technologie de l’information, architecture, construction et planification, chimie et sciences de la vie, agriculture et économie forestière ainsi qu’économie et services, les hautes écoles spécialisées et les instituts de niveau haute école spécialisée veillent, en collaboration avec les associations professionnelles, à l’homogénéité des exigences relatives à l’expérience du monde du travail et les définissent dans des catalogues de compétences.
 
-<sup>2</sup> Les exigences se basent sur les objectifs pédagogiques des formations professionnelles initiales se rapportant à chaque domaine d’études. Les objectifs pédagogiques sont contenus dans les ordonnances sur la formation édictées par le Secrétariat d’État à la formation, à la recherche et à l’innovation (SEFRI) et dans les plans de formation[^4].
+<sup>2</sup> Les exigences se basent sur les objectifs pédagogiques des formations professionnelles initiales se rapportant à chaque domaine d’études. Les objectifs pédagogiques sont contenus dans les ordonnances sur la formation édictées par le Secrétariat d’État à la formation, à la recherche et à l’innovation (SEFRI) et dans les plans de formation[^5].
 
 <sup>3</sup> Les catalogues de compétences doivent être portés à la connaissance du Conseil des hautes écoles.
 
@@ -121,13 +121,38 @@ Dans le domaine d’études psychologie appliquée, les candidats sont tenus de 
 
 <sup>2</sup> Les hautes écoles spécialisées et les instituts de niveau haute école spécialisée examinent les compétences avec une procédure d’admission formelle.
 
-# Section 5 Entrée en vigueur
+# Section 4a[^6] Dispositions spéciales pour le domaine d’études de la santé
 
-###### Art. 13
+###### Art. 12a Vérification de l’aptitude personnelle pour le domaine professionnel
+
+<sup>1</sup> Dans le domaine d’études de la santé, les hautes écoles spécialisées vérifient, avant l’entrée au premier semestre d’études de bachelor, l’aptitude personnelle des candidats pour le domaine professionnel. Elles peuvent organiser des tests dans ce but.
+
+<sup>2</sup> Elles ne vérifient pas l’aptitude personnelle pour le domaine professionnel des candidats titulaires d’un certificat fédéral de capacité dans le domaine de la santé complété d’une maturité professionnelle ni des candidats titulaires d’une maturité spécialisée Santé.
+
+###### Art. 12b Procédure de sélection pour l’attribution des places d’études
+
+<sup>1</sup> Les hautes écoles spécialisées peuvent prévoir une procédure de sélection pour attribuer les places d’études à disposition dans le domaine d’études de la santé.
+
+<sup>2</sup> Elles veillent à ce que la procédure appliquée ne favorise ni ne pénalise entre autres les candidats titulaires d’un certificat fédéral de capacité dans le domaine de la santé complété d’une maturité professionnelle, les candidats titulaires d’une maturité spécialisée Santé ainsi que les candidats titulaires d’une maturité gymnasiale.
+
+<sup>3</sup> Elles vérifient la procédure de sélection à intervalles réguliers.
+
+# Section 5 Dispositions finales[^7]
+
+###### Art. 12c[^8] Disposition transitoire relative à la modification du 28 février 2025
+
+Les hautes écoles spécialisées doivent satisfaire aux exigences prévues aux art. 12*a* et 12*b* au plus tard douze mois après l’entrée en vigueur de la modification du 28 février 2025.
+
+###### Art. 13 Entrée en vigueur[^9]
 
 La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2022.
 
 [^1]: RS 414.20
 [^2]: RS 414.205
-[^3]: www.edk.ch > Documents officiels > Recueil des bases légales > 4.2.2.10
-[^4]: www.sefri.admin.ch > Formation > Formation professionnelle initiale > Liste des professions
+[^3]: Nouvelle teneur selon le ch. I de l’O du Conseil des hautes écoles du 28 fév. 2025, en vigueur depuis le 1er juil. 2025 (RO 2025 333).
+[^4]: www.edk.ch > Documents officiels > Recueil des bases légales > 4.2.2.10
+[^5]: www.sefri.admin.ch > Formation > Formation professionnelle initiale > Liste des professions
+[^6]: Introduite par le ch. I de l’O du Conseil des hautes écoles du 28 fév. 2025, en vigueur depuis le 1er juil. 2025 (RO 2025 333).
+[^7]: Nouvelle teneur selon le ch. I de l’O du Conseil des hautes écoles du 28 fév. 2025, en vigueur depuis le 1er juil. 2025 (RO 2025 333).
+[^8]: Introduit par le ch. I de l’O du Conseil des hautes écoles du 28 fév. 2025, en vigueur depuis le 1er juil. 2025 (RO 2025 333).
+[^9]: Introduit par le ch. I de l’O du Conseil des hautes écoles du 28 fév. 2025, en vigueur depuis le 1er juil. 2025 (RO 2025 333).
