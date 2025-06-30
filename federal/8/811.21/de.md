@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/16"
 title: "Bundesgesetz vom 30. September 2016 über die Gesundheitsberufe (Gesundheitsberufegesetz, GesBG)"
 short: "GesBG"
 lang: "de"
-version: "2024-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/16/20240701/de/xml/fedlex-data-admin-ch-eli-cc-2020-16-20240701-de-xml-2.xml"
+version: "2025-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/16/20250701/de/xml/fedlex-data-admin-ch-eli-cc-2020-16-20250701-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz<br>über die Gesundheitsberufe
 
 (Gesundheitsberufegesetz, GesBG)
 
-vom 30. September 2016 (Stand am 1. Juli 2024)
+vom 30. September 2016 (Stand am 1. Juli 2025)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -383,6 +383,10 @@ Der Bundesrat beaufsichtigt den Vollzug dieses Gesetzes.
 
 Der Bundesrat erlässt die Ausführungsbestimmungen.
 
+###### Art. 32a[^17] Internationale Verträge
+
+Der Bundesrat kann im Anwendungsbereich dieses Gesetzes internationale Verträge über die Anerkennung von ausländischen Bildungsabschlüssen abschliessen.
+
 ###### Art. 33 Änderung anderer Erlasse
 
 Die Änderung anderer Erlasse ist im Anhang geregelt.
@@ -397,13 +401,13 @@ Die Änderung anderer Erlasse ist im Anhang geregelt.
 
 <sup>4</sup> Die Studiengänge nach Artikel 2 Absatz 2 Buchstabe a, die schon bei Inkrafttreten dieses Gesetzes durchgeführt werden, müssen spätestens sieben Jahre nach Inkrafttreten dieses Gesetzes akkreditiert sein.
 
-<sup>5</sup> Hochschulen, die nach dem Universitätsförderungsgesetz vom 8. Oktober 1999[^17] oder nach dem Fachhochschulgesetz vom 6. Oktober 1995[^18] als beitragsberechtigt anerkannt waren, können ihre Studiengänge bis zum 31. Dezember 2022 akkreditieren lassen, auch wenn sie die Voraussetzungen nach Artikel 7 Buchstabe a nicht erfüllen.
+<sup>5</sup> Hochschulen, die nach dem Universitätsförderungsgesetz vom 8. Oktober 1999[^18] oder nach dem Fachhochschulgesetz vom 6. Oktober 1995[^19] als beitragsberechtigt anerkannt waren, können ihre Studiengänge bis zum 31. Dezember 2022 akkreditieren lassen, auch wenn sie die Voraussetzungen nach Artikel 7 Buchstabe a nicht erfüllen.
 
-<sup>6</sup> Die Artikel 29 und 30 bleiben auf die während ihrer Geltungsdauer bewilligten Gesuche anwendbar.[^19]
+<sup>6</sup> Die Artikel 29 und 30 bleiben auf die während ihrer Geltungsdauer bewilligten Gesuche anwendbar.[^20]
 
 ###### Art. 35 Koordinationsbestimmungen
 
-Die Koordinationsbestimmungen zur Änderung zum Medizinalberufegesetz vom 20. März 2015[^20] finden sich im Anhang Ziff. 4.
+Die Koordinationsbestimmungen zur Änderung zum Medizinalberufegesetz vom 20. März 2015[^21] finden sich im Anhang Ziff. 4.
 
 ###### Art. 36 Referendum und Inkrafttreten
 
@@ -413,7 +417,7 @@ Die Koordinationsbestimmungen zur Änderung zum Medizinalberufegesetz vom 20. M�
 
 <sup>3</sup> Die Artikel 29 und 30 gelten während vier Jahren nach Inkrafttreten dieses Gesetzes.
 
-Inkrafttreten[^21]: 1. Februar 2020, <br>Artikel 29, 30 und 34 Absatz 6 zu einem späteren Zeitpunkt.
+Inkrafttreten[^22]: 1. Februar 2020, <br>Artikel 29, 30 und 34 Absatz 6 zu einem späteren Zeitpunkt.
 
 Anhang
 
@@ -423,7 +427,7 @@ Anhang
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-…[^22]
+…[^23]
 
 [^1]: SR 101
 [^2]: BBl 2015 8715
@@ -441,9 +445,10 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^14]: Fassung gemäss Anhang Ziff. 24 des BG vom 18. Dez. 2020 (Systematische Verwendung der AHV-Nummer durch Behörden), in Kraft seit 1. Jan. 2022 (AS 2021 758; BBl 2019 7359).
 [^15]: In Kraft vom 1. Juli 2024 bis zum 30. Juni 2028 (AS 2024 216).
 [^16]: SR 414.20
-[^17]: [AS 2000 948; 2003 187 Anhang Ziff. II 3; 2004 2013; 2007 5779 Ziff. II 5; 2008 307, 3437 Ziff. II 18; 2011 5871; 2012 3655 Ziff. I 10; 2014 4103 Anhang Ziff. I 1]
-[^18]: [AS 1996 2588; 2002 953; 2005 4635; 2006 2197 Anhang Ziff. 37; 2012 3655 Ziff. I 11; 2014 4103 Anhang Ziff. I 2]
-[^19]: In Kraft seit 1. Juli 2024 (AS 2024 216).
-[^20]: AS 2015 5081
-[^21]: BRB vom 13. Dez. 2019
-[^22]: Die Änderungen können unter AS 2020 57 konsultiert werden.
+[^17]: Eingefügt durch Ziff. I 2 des BG vom 27. Sept. 2024 über den Abschluss internationaler Verträge über die Anerkennung von Berufsqualifikationen, in Kraft seit 1. Juli 2025 (AS 2025 477; BBl 2024 460).
+[^18]: [AS 2000 948; 2003 187 Anhang Ziff. II 3; 2004 2013; 2007 5779 Ziff. II 5; 2008 307, 3437 Ziff. II 18; 2011 5871; 2012 3655 Ziff. I 10; 2014 4103 Anhang Ziff. I 1]
+[^19]: [AS 1996 2588; 2002 953; 2005 4635; 2006 2197 Anhang Ziff. 37; 2012 3655 Ziff. I 11; 2014 4103 Anhang Ziff. I 2]
+[^20]: In Kraft seit 1. Juli 2024 (AS 2024 216).
+[^21]: AS 2015 5081
+[^22]: BRB vom 13. Dez. 2019
+[^23]: Die Änderungen können unter AS 2020 57 konsultiert werden.
