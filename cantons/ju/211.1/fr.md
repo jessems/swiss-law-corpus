@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "211.1"
 title: "Loi d'introduction du Code civil suisse"
 lang: "fr"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/250682/fr"
+version: "2025-07-01"
+source: "https://www.lexfind.ch/tolv/254186/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9049"
 format: "pdf"
 ---
@@ -145,9 +145,9 @@ informer le juge qui a ordonné la surveillance de l'interdiction.
 
 l'exécution de la surveillance électronique. Il fixe en particulier les règles de
 participation de la personne surveillée aux coûts.
-3 Le juge qui a ordonné la surveillance de l'interdiction peut en tout
+3 Le juge qui a ordonné
 
-temps
+la surveillance de l'interdiction peut en tout temps
 prendre connaissance des données relatives à l'utilisation des appareils.
 
 3
@@ -362,7 +362,7 @@ autres
 
 Art. 21 1 Les corporations d'allmends, de forêts, de chemins, d'usagers, de
 pâturages, de digues, les associations de concessionnaires de forces
-hydrauliques prévues par l'article 60 de la loi sur l'utilisation des eaux13), les
+hydrauliques prévues par l'article 60 de la loi sur l'utilisation des eaux 13), les
 syndicats d'améliorations foncières, les caisses d'assurance du bétail et
 autres corporations du même genre soumises au droit cantonal acquièrent la
 personnalité civile par la sanction du département compétent en vertu du
@@ -464,7 +464,7 @@ mesure de protection (tutelle, curatelle de représentation ou de portée
 générale ou mandat pour cause d'inaptitude);
 b) à la demande d'un héritier;
 c) chaque fois qu'elle juge cette mesure opportune.
-2 Le décret sur l'établissement d'inventaires 17) règle la procédure.
+2 Le décret sur l'établissement d'inventaires17) règle la procédure.
 
 II. Inventaire
 successoral
@@ -481,7 +481,7 @@ d) quand le père ou la mère sont morts et qu'il y a des enfants mineurs.
 le défunt ne possédait aucune fortune ou seulement une fortune minime et
 n'avait pas effectué d'avancement d'hoirie.
 3 L'inventaire est dressé par un notaire.
-4 Le décret sur l'établissement d'inventaires 17) règle la procédure.
+4 Le décret sur l'établissement d'inventaires17) règle la procédure.
 
 lll. Recherche
 des héritiers
@@ -800,13 +800,13 @@ buissons
 Art. 74 1 Pour les arbres et buissons plantés après l'entrée en vigueur de la
 présente disposition, on observera à tout le moins les distances à la limite
 suivantes calculées jusqu'au milieu de l'endroit où se trouve la plantation :
- 5 m pour les arbres à haute tige qui ne sont pas des arbres fruitiers, ainsi
+− 5 m pour les arbres à haute tige qui ne sont pas des arbres fruitiers, ainsi
 que pour les noyers;
- 3 m pour les arbres fruitiers à haute tige;
- 1 m pour les arbres fruitiers nains, les arbres ornementaux et les espaliers,
+− 3 m pour les arbres fruitiers à haute tige;
+− 1 m pour les arbres fruitiers nains, les arbres ornementaux et les espaliers,
 pour autant qu'ils soient constamment taillés en vue de ne pas dépasser une
 hauteur de 3 m;
- 50 cm pour les buissons ornementaux d'une hauteur de 2 m au plus, ainsi
+− 50 cm pour les buissons ornementaux d'une hauteur de 2 m au plus, ainsi
 que pour les buissons à baies et les vignes.
 2 Ces distances seront observées aussi pour les arbres et buissons sauvages.
 3 Pour les
@@ -1078,8 +1078,8 @@ mobiliers
 I. Engagement
 du bétail
 
-Art. 92 Le préposé à l'Office des poursuites et faillites de chaque district
-tiendra registre des engagements de bétail.
+Art. 9288) Le préposé de l'Office des poursuites et faillites tient le registre des
+engagements de bétail.
 
 II. Profession de
 prêteur sur
@@ -1117,7 +1117,7 @@ du registre foncier, ainsi que les modalités d'accès aux données.
 2. Recours
 
 Art. 10022)58) La procédure de recours contre les décisions du conservateur
-est régie par les articles 956a et 956b du Code civil suisse2). Pour le surplus,
+est régie par les articles 956a et 956b du Code civil suisse 2). Pour le surplus,
 le Code de procédure administrative est applicable10).
 Art. 10175)
 
@@ -1172,7 +1172,7 @@ b) les acquisitions d'immeubles situés dans la zone à bâtir, lorsque leur
 contenance est inférieure à un are;
 c) les acquisitions d'immeubles situés hors de la zone à bâtir, lorsque leur
 contenance est inférieure à cinq ares;
-d) les acquisitions qui font l'objet d'un acte authentique simplifié 28);
+d) les acquisitions qui font l'objet d'un acte authentique simplifié28);
 e) les augmentations de parts de copropriété et de parts de propriété par
 étages de moins de dix pour cent.
 CHAPITRE VI : Des obligations
@@ -1388,7 +1388,7 @@ procédure civile français.
 D. Entrée en
 vigueur de la loi
 
-Art. 128 Le Gouvernement fixe la date de l'entrée en vigueur 33) de la
+Art. 128 Le Gouvernement fixe la date de l'entrée en vigueur33) de la
 présente loi.
 Delémont, le 9 novembre 1978
 
@@ -1452,7 +1452,7 @@ fédérale du 5 octobre 1984 modifiant le Code civil suisse, en vigueur depuis l
 211.1
 15) Nouvelle teneur selon la section 2 de la loi du 14 décembre 1994 modifiant la répartition
 
-des tâches et des charges entre l'Etat et les communes, en vigueur depuis le 1er janvier
+des tâches et des charges entre l'Etat et les communes, en vigueur depuis le 1 er janvier
 1995
 16) Abrogé par le ch. I de la loi du 18 décembre 1987 portant introduction de la loi fédérale du
 5 octobre 1984 modifiant le Code civil suisse, en vigueur depuis le 1er janvier 1988
@@ -1491,7 +1491,7 @@ depuis le 1er juillet 1998 (RSJU 935.11)
 33) 1er janvier 1979
 34) Nouvelle teneur selon le ch. VII de la loi du 13 septembre 2000 modifiant les actes
 législatifs liés à la réforme de la justice, en vigueur depuis le 1 er janvier 2001. Nouvelle
-teneur selon le ch. l de la loi du 20 mars 2002, en vigueur depuis le 1er juillet 2002.
+teneur selon le ch. l de la loi du 20 mars 2002, en vigueur depuis le 1 er juillet 2002.
 35) Nouvelle teneur selon l'art. 77 de la loi du 15 décembre 2000 sur l'action sociale, en
 vigueur depuis le 1er janvier 2002 (RSJU 850.1)
 36) Abrogé par l'art. 77 de la loi du 15 décembre 2000 sur l'action sociale, en vigueur depuis le
@@ -1501,7 +1501,7 @@ vigueur depuis le 1er janvier 2002 (RSJU 850.1)
 portant introduction à la modification du Code civil suisse (nouveau droit du divorce).
 Nouvelle teneur selon le ch. l de la loi du 22 septembre 2004, en vigueur depuis le 1 er
 janvier 2005
-38) Introduit par le ch. l de la loi du 22 septembre 2004, en vigueur depuis le 1er janvier 2005
+38) Introduit par le ch. l de la loi du 22 septembre 2004, en vigueur depuis le 1 er janvier 2005
 39) Nouvelle teneur selon le ch. l de la loi du 22 septembre 2004, en vigueur depuis le
 1er janvier 2005
 40) RS 211.231
@@ -1543,7 +1543,7 @@ pénale suisse du 16 juin 2010, en vigueur depuis le 1 er janvier 2011 (RSJU 321
 cantonal à la modification du Code civil suisse du 11 décembre 2009, en vigueur depuis le
 1er juin 2012
 59) Abrogé par le ch. I de la loi du 29 février 2012 portant adaptation du droit cantonal à la
-modification du Code civil suisse du 11 décembre 2009, en vigueur depuis le 1er juin 2012
+modification du Code civil suisse du 11 décembre 2009, en vigueur depuis le 1 er juin 2012
 60) RSJU 215.124.1
 61) RSJU 641.11
 62) RSJU 471.1
@@ -1586,12 +1586,14 @@ constructions, en vigueur depuis le 1er juillet 2019
 82) Introduit par le ch. I de la loi du 17 avril 2019 portant adaptation de la législation cantonale
 à l'accord intercantonal harmonisant la terminologie dans le domaine des constructions, en
 vigueur depuis le 1er juillet 2019
-83) Introduit par le ch. I de la loi du 29 septembre 2021, en vigueur depuis le 1er janvier 2022
+83) Introduit par le ch. I de la loi du 29 septembre 2021, en vigueur depuis le 1 er janvier 2022
 84) Nouvelle teneur selon le ch. I de la loi du 26 octobre 2022, en vigueur depuis le 1 er janvier
 2023
 85) Introduit par le ch. I de la loi du 26 octobre 2022, en vigueur depuis le 1er janvier 2023
 86) Nouvelle teneur selon le ch. I de la loi du 27 septembre 2023, en vigueur depuis le
 1er janvier 2024
 87) Introduit par le ch. I de la loi du 27 septembre 2023, en vigueur depuis le 1 er janvier 2024
+88) Nouvelle teneur selon le ch. II de la loi du 29 juin 2022 portant réorganisation des offices
+des poursuites et faillites, en vigueur depuis le 1er juillet 2025
 
 28
