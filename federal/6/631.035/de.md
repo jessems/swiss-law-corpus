@@ -4,8 +4,8 @@ sr: "631.035"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/255"
 title: "Verordnung vom 4. April 2007 über die Gebühren des Bundesamts für Zoll und Grenzsicherheit"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/255/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2007-255-20220101-de-xml-4.xml"
+version: "2025-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/255/20250701/de/xml/fedlex-data-admin-ch-eli-cc-2007-255-20250701-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung <br>über die Gebühren des Bundesamts für Zoll und Grenzsicherheit[^1]
 
-vom 4. April 2007 (Stand am 1. Januar 2022)
+vom 4. April 2007 (Stand am 1. Juli 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -79,7 +79,6 @@ Anhang
 | je Viertelstunde und für jeden Angestellten: |  |
 | a. während der Öffnungszeiten der Zollstelle | Fr. 11.– |
 | b. ausserhalb der Öffnungszeiten der Zollstelle | Fr. 13.50 |
-| [tab] |  |
 | 1.3 Keine Gebühr wird erhoben: |  |
 | 1.31 für Amtshandlungen, die wegen eines Fehlers des BAZG notwendig sind |  |
 | 1.32 für die Veranlagung mit e-dec-Import-System |  |
@@ -130,7 +129,6 @@ Anhang
 | 3.22 Voll- und Leerabwiegungen auf Brücken- und Radlastwaagen für von der Zollstelle oder polizeilich angeordnete Gewichtsnachprüfungen, sofern das festgestellte Gewicht nicht beanstandet wird |  |
 | 3.23 Abwiegungen auf Hallen- und Rampenwaagen: |  |
 | – durch die anmeldepflichtige Person auf eigene Verantwortung (ohne Zollüberwachung)– im Verkehr mit öffentlichen Transportanstalten– für Kontrollabwiegungen, wenn die Differenz 3 % des angemeldeten Gewichts nicht übersteigt– im nationalen Transitverfahren– im Verfahren der vorübergehenden Verwendung– für Waren im Reise- und Grenzzonenverkehr |  |
-| [tab] |  |
 | 3.24 die Benützung von Kranen u. dgl.: |  |
 | – bei der Gestellung– auf Anordnung der Zollstelle |  |
 | 4 Benützung von Amtsräumen und ‑plätzen des BAZG für das Abstellen von Waren oder Fahrzeugen |  |
@@ -180,9 +178,6 @@ Anhang
 | 7.12 die Entgegennahme einer Verwendungsverpflichtung oder einer besonderen Verpflichtung aufgrund der Mineralölsteuergesetzgebung | Fr. 100.– |
 | 7.13 die Bearbeitung von Gesuchen betreffend Steuererleichterungen von biogenen Treibstoffen nach der Mineralölsteuergesetzgebung |  |
 | a. Gesuche für Treibstoffe nach Artikel 12*b* Absatz 2 des Mineralölsteuergesetzes: |  |
-| [tab] |  |
-| [tab] |  |
-| [tab] |  |
 | – Gesuche für Treibstoffe, die ausschliesslich aus Rohstoffen, die der Positivliste der Oberzolldirektion[^8] entsprechen, hergestellt werden | Fr. 100.– |
 | – andere Gesuche | Fr. 300.– |
 | b. Gesuche für andere Treibstoffe | Fr. 1000.– |
@@ -288,7 +283,7 @@ Anhang
 | 12.14 jede Meldung an die Antragstellerin oder den Antragsteller, inkl. das Zurückbehalten verdächtiger Sendungen | nach Ziffer 1.1, mindestens Fr. 50.– |
 | 12.15 die Verlängerung der Frist für das Zurückbehalten verdächtiger Sendungen | Fr. 30.– je Verlängerung |
 | 12.16 die Behandlung eines Antrags auf Verweigerung der Übergabe von Proben oder Mustern | Fr. 100.– |
-| 12.17 die Entnahme und die Übergabe bzw. den Versand von Proben und Mustern an die Antragstellerin oder den Antragsteller | nach Ziffer 1.1, mindestens Fr. 100.– |
+| 12.17 die Entnahme von Proben und Mustern und deren Übergabe oder Versand an die Antragstellerin oder den Antragsteller zur Beurteilung, ob ein Verstoss gegen das Immaterialgüterrecht vorliegt. Die Vernichtung der Ware erfolgt nach der Rückgabe der Proben und Muster durch das BAZG | nach Ziffer 1.1, mindestens Fr. 100.– |
 | 12.18 das Erstellen und Versenden von Digitalbildern an die Antragstellerin oder den Antragsteller | nach Ziffer 1.1, mindestens Fr. 50.– |
 | 12.19 die Organisation von Besichtigungen und die Teilnahme von Zollpersonal an Besichtigungen | nach Ziffer 1.1, mindestens Fr. 100.– |
 | 12.2 |  |
@@ -296,6 +291,7 @@ Anhang
 | 12.21 die Vernichtung von Waren bzw. die Überwachung der Vernichtung, inkl. Entnahme von Proben oder Mustern als Beweismittel | nach Ziffer 1.1, mindestens Fr. 50.– |
 | 12.22 die Annahme einer Bürgschaft (Sicherheitsleistung) | Fr. 30.– je Bürgschaft |
 | 12.23 das Verwahren zurückbehaltener Waren | nach Ziffer 4.1 |
+| 12.24 die Übergabe oder den Versand von Waren, welche gegen das Immaterialgüterrecht verstossen, an die Antragstellerin oder den Antragssteller zur Verwendung zu Informations- und Schulungszwecken. Die Vernichtung der Ware erfolgt durch die Antragstellerin oder den Antragsteller | nach Ziffer 1.1, mindestens Verpackungs- und Portokosten |
 | 12.3 Eine Gebühr wird bei der Anmelderin, Besitzerin oder Eigentümerin bzw. beim Anmelder, Besitzer oder Eigentümer erhoben für: |  |
 | 12.31 das weitere Verwahren von Proben oder Mustern nach Ablauf eines Jahres | nach Ziffer 4.1 |
 | 12.4 Keine Gebühr wird erhoben für: |  |
