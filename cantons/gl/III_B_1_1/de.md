@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "III B/1/1"
 title: "Gesetz über die Einführung des Schweizerischen Zivilgesetzbuches im Kanton Glarus"
 lang: "de"
-version: "2023-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/III%20B/1/1/versions/2447/show_as_json"
+version: "2025-07-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/III%20B/1/1/versions/2566/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6952"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Einführung des Schweizerischen Zivilgesetzbuches im Kanton Gla
 
 (Einführungsgesetz zum Zivilgesetzbuch; EG ZGB)
 
-Vom 07.05.1911 (Stand 01.01.2023)
+Vom 07.05.1911 (Stand 01.07.2025)
 
 (Erlassen von der Landsgemeinde am 7. Mai 1911)
 
@@ -43,9 +43,7 @@ Vom 07.05.1911 (Stand 01.01.2023)
 
 <sup>2a</sup> Sie nimmt Vorsorgeaufträge (Art. 360 ff. ZGB) zur Aufbewahrung entgegen. \*
 
-<sup>3</sup> … \*
-
-<sup>4</sup> Sie nimmt die erbrechtlichen Aufgaben wahr, welche das Bundesrecht der zuständigen Behörde zuweist. \*
+<sup>3–4</sup> … \*
 
 ###### Art. 9b \*
 
@@ -144,7 +142,7 @@ Vom 07.05.1911 (Stand 01.01.2023)
 
 <sup>3</sup> In Fällen von Artikel 12 Ziffer 4 besteht keine Beschwerdemöglichkeit. \*
 
-<sup>4</sup> Der Rechtsschutz gegen Verfügungen der Kindes- und Erwachsenenschutzbehörde im Kindes- und Erwachsenenschutzrecht wie auch das Erbrecht richtet sich nach Artikel 67. \*
+<sup>4</sup> Der Rechtsschutz gegen Entscheide der Kindes- und Erwachsenenschutzbehörde richtet sich nach Artikel 67. \*
 
 <sup>4a–5</sup> … \*
 
@@ -216,7 +214,7 @@ Vom 07.05.1911 (Stand 01.01.2023)
 
 ###### Art. 32a \*
 
-<sup>1</sup> Der Rechtsschutz gegenüber Amtshandlungen der Zivilstandsamtes bzw. der Zivilstandsbeamten richtet sich nach der eidgenössischen Zivilstandsverordnung. Erste Beschwerdeinstanz ist das zuständige Departement (Aufsichtsbehörde), zweite Instanz das Verwaltungsgericht. \*
+<sup>1</sup> Der Rechtsschutz gegenüber Amtshandlungen des Zivilstandsamtes bzw. der Zivilstandsbeamten richtet sich nach der eidgenössischen Zivilstandsverordnung. Erste Beschwerdeinstanz ist das zuständige Departement (Aufsichtsbehörde), zweite Instanz das Verwaltungsgericht. \*
 
 <sup>2</sup> … \*
 
@@ -237,7 +235,7 @@ Vom 07.05.1911 (Stand 01.01.2023)
 <sup>1</sup> Das zuständige Departement kann die bei ihm nachgesuchte Genehmigung der Statuten nur insofern verweigern,
 
 - a. als die Korporation einen unerlaubten, unsittlichen oder die öffentliche Wohlfahrt gefährdenden Zweck verfolgt;
-- b. die Statuten Bestimmungen enthalten, welche der Bundes- oder Kantonsverfassung, bestehenden Gesetzen oder allgemein anerkannten Rechtsgrundsätzen zuwider laufen.
+- b. \* die Statuten Bestimmungen enthalten, welche der Bundes- oder Kantonsverfassung, bestehenden Gesetzen oder allgemein anerkannten Rechtsgrundsätzen zuwiderlaufen.
 
 ###### Art. 36 \* …
 
@@ -285,9 +283,9 @@ Vom 07.05.1911 (Stand 01.01.2023)
 
 ###### Art. 44 \*
 
-<sup>1</sup> Die Anzeige in Fällen der Gefährdung des Kindeswohles im Sinne der Artikel 307 ff. und 324 ff. ZGB kann bei der Kindes- und Erwachsenenschutzbehörde oder bei den Vollzugsorganen der Sozialhilfe erfolgen. \*
+<sup>1</sup> … \*
 
-<sup>2</sup> Anzeigepflichtig sind alle öffentlichen Angestellten, namentlich Polizeibeamte, die in Ausübung ihres Amtes von einem solchen Falle Kenntnis erhalten, sowie unter den gleichen Voraussetzungen Sozial- und Schulbehörden, Geistliche und Lehrpersonen, Gerichtsbehörden und Ärzte. Die Berechtigung zur Anzeige steht jedermann zu. \*
+<sup>2</sup> Die Berechtigung zur Anzeige von Kindeswohlgefährdungen bei der Kindesschutzbehörde steht jedermann zu. Anzeigepflichtig sind alle öffentlichen Angestellten, namentlich Polizeibeamte, die in Ausübung ihres Amtes von einem solchen Falle Kenntnis erhalten, sowie unter den gleichen Voraussetzungen Sozial- und Schulbehörden, Geistliche und Lehrpersonen, Gerichtsbehörden und Ärzte. \*
 
 ###### Art. 45–53c \* …
 
@@ -369,7 +367,7 @@ Vom 07.05.1911 (Stand 01.01.2023)
 
 - 1. Gewährung der Vollstreckungshilfe, soweit das kantonale Recht hierfür nicht eine andere Behörde für zuständig erklärt (Art. 131 und 290 ZGB);
 - 2. Antragstellung auf Neuregelung der elterlichen Sorge beim Scheidungs- oder Trennungsgericht sowie beim Eheschutzgericht (Art. 134 Abs. 1 ZGB);
-- 3. \* Bei Einigkeit der Eltern die Neuregelung der elterlichen Sorge, der Obhut sowie die Genehmigung von Unterhaltsverträgen (Art. 134 Abs. 3 ZGB);
+- 3. \* Bei Einigkeit der Eltern die Neuregelung der elterlichen Sorge, der Obhut, des persönlichen Verkehrs, der Betreuungsanteile, die Regelung der Erziehungsgutschriften sowie die Genehmigung von Unterhaltsverträgen (Art. 134 Abs. 3, 287, 298a, 298b und 298d ZGB sowie Art. 52f<sup>bis</sup> Abs. 3 AHVV[^10]);
 - 4. \* Antragstellung zur Anordnung einer Kindesvertretung im Scheidungs- oder Trennungsprozess (Art. 299 Abs. 2 Bst. b ZPO);
 - 5. Entgegennahme der Zustimmungserklärung von Vater und Mutter zur Adoption (Art. 265a Abs. 2 ZGB);
 - 6. \* Beratung der Eltern vor Abgabe der Erklärung zur gemeinsamen elterlichen Sorge sowie Entgegennahme derselben (Art. 298a Abs. 1 und 3 ZGB);
@@ -394,12 +392,16 @@ Vom 07.05.1911 (Stand 01.01.2023)
 - 16. \* …
 - 16a. \* Verfahren betreffend Übernahme und Übertragung einer bestehenden Massnahme (Art. 442 und 444 ZGB);
 - 16b. \* Anordnung einer Vertretung (Art. 449a ZGB);
+- 16c. \* Verfahrensleitende Verfügungen im Rahmen der Sachverhaltsabklärungen (Art. 446 ZGB);
 - 17. Gewährung des Akteneinsichtsrechts und entsprechende Einschränkung (Art. 449b ZGB);
+- 17a. \* Vollstreckung von Entscheiden samt Hinweis auf Strafandrohung (Art. 450g ZGB und Art. 292 StGB[^11]);
+- 17b. \* Auskunftserteilung über das Vorliegen und die Wirkungen einer Massnahme des Erwachsenenschutzes (Art. 451 Abs. 2 ZGB);
 - 18. \* …
 - 18a. \* Anordnung einer Vertretungsbeistandschaft für das ungeborene Kind zur Wahrung erbrechtlicher Ansprüche (Art. 544 Abs. 1<sup>bis</sup> ZGB);
 - 19. Antrag auf Anordnung eines Erbschaftsinventars (Art. 553 Abs. 1 Ziff. 3 ZGB);
-- 20. \* …
-- 21. \* erbrechtliche Aufgaben gemäss Artikel 9a Absatz 4.
+- 20.–21. \* …
+- 22. \* Stellung eines Strafantrages (Art. 30 Abs. 2 StGB);
+- 23. \* Entscheide in Vermögensangelegenheiten gemäss der Verordnung über die Vermögensverwaltung im Rahmen einer Beistandschaft oder Vormundschaft[^12].
 
 <sup>6</sup> Im Übrigen kann das zuständige Mitglied im Einzelfall eine Entscheidung in Dreierbesetzung verlangen. \*
 
@@ -411,7 +413,7 @@ Vom 07.05.1911 (Stand 01.01.2023)
 
 ###### Art. 66a \*
 
-<sup>1</sup> Die im Kanton über eine Bewilligung zur selbstständigen Berufsausübung verfügenden Ärztinnen und Ärzte der Grundversorgung oder der Psychiatrie sowie die zuständige Ärztin oder der zuständige Arzt der überweisenden Einrichtung können eine fürsorgerische Unterbringung anordnen, jedoch höchstens für sechs Wochen.
+<sup>1</sup> Die im Kanton in eigener fachlicher Verantwortung tätigen Ärztinnen und Ärzte der Grundversorgung sowie die zuständige Ärztin oder der zuständige Arzt der überweisenden Einrichtung können eine fürsorgerische Unterbringung anordnen, jedoch höchstens für sechs Wochen. Der Regierungsrat kann zusätzlich eine Amtsärztin oder einen Amtsarzt mit diesen Befugnissen und Aufgaben einsetzen. \*
 
 <sup>2</sup> Halten sie eine längere Unterbringung für notwendig, stellen sie der Kindes- und Erwachsenenschutzbehörde einen begründeten Antrag. Diese entscheidet unverzüglich. \*
 
@@ -445,8 +447,8 @@ Vom 07.05.1911 (Stand 01.01.2023)
 
 <sup>1</sup> Die Kindes- und Erwachsenenschutzbehörde ordnet ambulante Massnahmen an, gestützt auf: \*
 
-- a. \* einen begründeten Antrag der behandelnden Ärztin oder des behandelnden Arztes oder der behandelnden Psychiaterin oder des behandelnden Psychiaters der Einrichtung, wenn diese für die Entlassung der betroffenen Person zuständig ist;
-- b. \* einen Bericht der behandelnden Ärztin oder des behandelnden Arztes oder der behandelnden Psychiaterin oder des behandelnden Psychiaters der Einrichtung, wenn die Kindes- und Erwachsenenschutzbehörde für die Entlassung zuständig ist.
+- a. \* einen begründeten Antrag oder Bericht der behandelnden Ärztin oder des behandelnden Arztes oder der behandelnden Psychiaterin oder des behandelnden Psychiaters;
+- b. \* …
 
 ###### Art. 66d \*
 
@@ -460,7 +462,7 @@ Vom 07.05.1911 (Stand 01.01.2023)
 
 ###### Art. 66e \*
 
-<sup>1</sup> Die Kindes- und Erwachsenenschutzbehörde stellt für jede Person, die aus der fürsorgerischen Unterbringung entlassen wird, eine angemessene Nachbetreuung sicher. Sie holt vorgängig einen Bericht der behandelnden Ärztin oder des behandelnden Arztes oder der behandelnden Psychiaterin oder des behandelnden Psychiaters ein. \*
+<sup>1</sup> Sorgt die entlassende Einrichtung nicht für eine angemessene Nachbetreuung für aus der fürsorgerischen Unterbringung entlassene Personen, stellt die Kindes- und Erwachsenenschutzbehörde diese auf Antrag und gestützt auf einen entsprechenden Bericht der entlassenden Einrichtung sicher. \*
 
 <sup>2</sup> Die Nachbetreuung bezweckt die nachhaltige Stabilisierung des Gesundheitszustandes und die Vermeidung von Rückfällen.
 
@@ -472,7 +474,7 @@ Vom 07.05.1911 (Stand 01.01.2023)
 
 ###### Art. 67 \*
 
-<sup>1</sup> Gegen Entscheide der Kindes- und Erwachsenenschutzbehörde und gegen ärztliche Verfügungen im Sinne von Artikel 66a Absätze 1 und 3 kann beim Verwaltungsgericht Beschwerde geführt werden (Art. 450 ZGB). \*
+<sup>1</sup> Gegen Entscheide der Kindes- und Erwachsenenschutzbehörde und gegen ärztliche Entscheide im Sinne von Artikel 66a Absätze 1 und 3 kann beim Verwaltungsgericht Beschwerde geführt werden (Art. 450 ZGB). \*
 
 ##### 2.3.4.1c.2. … \*
 
@@ -486,11 +488,11 @@ Vom 07.05.1911 (Stand 01.01.2023)
 
 <sup>1</sup> Das Verfahren vor der Kindes- und Erwachsenenschutzbehörde richtet sich unter Vorbehalt der folgenden Abweichungen nach dem Verwaltungsrechtspflegegesetz soweit es nicht durch das Bundesrecht geregelt wird. Subsidiär gelangt die ZPO zur Anwendung.
 
-<sup>2</sup> Die Bestimmungen über den informationsrechtlichen Zugang zu amtlichen Dokumenten nach dem Gesetz über die Information der Öffentlichkeit, den Datenschutz und das Archivwesen[^10] finden im Bereich des Kindes- und Erwachsenenschutzes keine Anwendung. \*
+<sup>2</sup> Die Bestimmungen über den informationsrechtlichen Zugang zu amtlichen Dokumenten nach dem Gesetz über die Information der Öffentlichkeit, den Datenschutz und das Archivwesen[^13] finden im Bereich des Kindes- und Erwachsenenschutzes keine Anwendung. \*
 
 ###### Art. 69 \*
 
-<sup>1</sup> Die Meldepflicht gemäss Artikel 443 Absatz 2 ZGB obliegt auch den Verwandten in gerader Linie wie auch in Seitenlinie ersten und zweiten Grades.
+<sup>1</sup> Die Meldepflicht gemäss Artikel 443 Absatz 3 ZGB obliegt auch den Verwandten in gerader Linie wie auch in Seitenlinie ersten und zweiten Grades. \*
 
 ###### Art. 70 \* …
 
@@ -536,7 +538,7 @@ Vom 07.05.1911 (Stand 01.01.2023)
 
 <sup>1</sup> Die Kindes- und Erwachsenenschutzbehörde erhebt für ihre Amtshandlungen Gebühren. \*
 
-<sup>2</sup> Der Landrat erlässt einen Gebührentarif[^11]. Die Höhe der Gebühren richtet sich nach dem Umfang und dem Schwierigkeitsgrad der Verrichtung.
+<sup>2</sup> Der Landrat erlässt einen Gebührentarif[^14]. Die Höhe der Gebühren richtet sich nach dem Umfang und dem Schwierigkeitsgrad der Verrichtung.
 
 ###### Art. 93–94 \* …
 
@@ -566,9 +568,9 @@ Vom 07.05.1911 (Stand 01.01.2023)
 
 ###### Art. 104a \*
 
-<sup>1</sup> Der Regierungsrat regelt die administrative Betreuung der Kindes- und Erwachsenenschutzbehörde durch die kantonale Verwaltung in den erbrechtlichen Belangen.
+<sup>1</sup> … \*
 
-<sup>2</sup> Der Regierungsrat kann die Erfüllung der erbrechtlichen Aufgaben einer Verwaltungseinheit übertragen.
+<sup>2</sup> Der Regierungsrat weist die Erfüllung der erbrechtlichen Aufgaben einer Verwaltungseinheit zu und regelt das Weitere. \*
 
 <sup>3</sup> Die letztwilligen Verfügungen und Erbverträge können bei der Einwohnerkontrolle der Gemeinde offen oder verschlossen abgegeben werden. Der Empfang ist zu bescheinigen. Über Ein- und Ausgang der Urkunden führt die Einwohnerkontrolle ein besonderes Verzeichnis. Sie ist für die richtige Aufbewahrung verantwortlich. Bei Wegzug aus der Gemeinde sollen hinterlegte letztwillige Verfügungen und Erbverträge den Berechtigten bei der Abmeldung mitgegeben werden. Bei Todesfällen sind sie der zuständigen Behörde zur Eröffnung einzureichen.
 
@@ -578,9 +580,9 @@ Vom 07.05.1911 (Stand 01.01.2023)
 
 ###### Art. 105 \*
 
-<sup>1</sup> Die zuständige Amtsstelle hat der Kindes- und Erwachsenenschutzbehörde von jedem Todesfall Kenntnis zu geben.
+<sup>1</sup> Die zuständige Amtsstelle hat der Fachstelle Erbschaft von jedem Todesfall Kenntnis zu geben. \*
 
-<sup>2</sup> Hält die Kindes- und Erwachsenenschutzbehörde irgendwelche gesetzlichen Sicherungsmassregeln für erforderlich oder werden solche anbegehrt, so ordnet sie diese für den Erbgang an (Art. 551 ZGB).
+<sup>2</sup> Hält die Fachstelle Erbschaft irgendwelche gesetzlichen Sicherungsmassregeln für erforderlich oder werden solche anbegehrt, so ordnet sie diese für den Erbgang an (Art. 551 ZGB). \*
 
 ###### Art. 106
 
@@ -592,19 +594,19 @@ Vom 07.05.1911 (Stand 01.01.2023)
 
 ###### Art. 108 \*
 
-<sup>1</sup> Die Siegelung und die Aufnahme des Inventars werden von der Kindes- und Erwachsenenschutzbehörde angeordnet.
+<sup>1</sup> Die Siegelung und die Aufnahme des Inventars werden von der Fachstelle Erbschaft angeordnet. \*
 
-<sup>2</sup> Die Kindes- und Erwachsenenschutzbehörde ordnet auch in Fällen von Artikel 554 ZGB die Erbschaftsverwaltung an, erlässt die in Artikel 555 ZGB vorgesehenen öffentlichen Aufforderungen und trifft allfällige weitere Massregeln zur Sicherung des Erbganges.
+<sup>2</sup> Die Fachstelle Erbschaft ordnet auch in Fällen von Artikel 554 ZGB die Erbschaftsverwaltung an, erlässt die in Artikel 555 ZGB vorgesehenen öffentlichen Aufforderungen und trifft allfällige weitere Massregeln zur Sicherung des Erbganges. \*
 
 ###### Art. 109 \*
 
-<sup>1</sup> Bei der Siegelung muss ein Mitglied der Kindes- und Erwachsenenschutzbehörde oder eine Person aus der betreuenden Verwaltungseinheit in leitender Stellung mitwirken; über die Siegelung ist ein Protokoll aufzunehmen. \*
+<sup>1</sup> Bei der Siegelung muss eine Person aus der betreuenden Verwaltungseinheit mitwirken; über die Siegelung ist ein Protokoll aufzunehmen. \*
 
 ###### Art. 110 \*
 
-<sup>1</sup> Letztwillige Verfügungen hat die Kindes- und Erwachsenenschutzbehörde zu eröffnen (Art. 556–559 ZGB).
+<sup>1</sup> Letztwillige Verfügungen hat die Fachstelle Erbschaft zu eröffnen (Art. 556–559 ZGB). \*
 
-<sup>2</sup> Sind Willensvollstrecker bestellt worden, so hat ihnen die Kindes- und Erwachsenenschutzbehörde sofort Mitteilung zu machen und bei Annahme des Auftrages die im Gesetz vorgesehenen Verrichtungen und Befugnisse zu übertragen (vgl. Art. 517 und 518 ZGB).
+<sup>2</sup> Sind Willensvollstrecker bestellt worden, so hat ihnen die Fachstelle Erbschaft sofort Mitteilung zu machen und bei Annahme des Auftrages die im Gesetz vorgesehenen Verrichtungen und Befugnisse zu übertragen (vgl. Art. 517 und 518 ZGB). \*
 
 ### 2.4.5. Ausschlagung der Erbschaft (Vgl. Art. 566 ff. ZGB) \*
 
@@ -618,7 +620,7 @@ Vom 07.05.1911 (Stand 01.01.2023)
 
 <sup>1</sup> Jede Person, welche eine Erbschaft auszuschlagen beabsichtigt, hat dem Kantonsgericht den Nachweis darüber zu leisten, dass sie erbberechtigt ist. \*
 
-<sup>2</sup> Für die gesetzlichen Erben erfolgt dieser Nachweis durch zivilstandsamtliche Akten, für die eingesetzten Erben durch Vorlage der Verfügungen des Erblassers.[^12]
+<sup>2</sup> Für die gesetzlichen Erben erfolgt dieser Nachweis durch zivilstandsamtliche Akten, für die eingesetzten Erben durch Vorlage der Verfügungen des Erblassers.[^15]
 
 <sup>3</sup> … \*
 
@@ -626,11 +628,11 @@ Vom 07.05.1911 (Stand 01.01.2023)
 
 ###### Art. 113 \*
 
-<sup>1</sup> Das Begehren um ein öffentliches Inventar (Art. 580 ZGB) ist beim Kantonsgericht einzureichen, welches der Kindes- und Erwachsenenschutzbehörde hiervon Anzeige macht. \*
+<sup>1</sup> Das Begehren um ein öffentliches Inventar (Art. 580 ZGB) ist beim Kantonsgericht einzureichen, welches der Fachstelle Erbschaft hiervon Anzeige macht. \*
 
 ###### Art. 114 \*
 
-<sup>1</sup> Die Kindes- und Erwachsenenschutzbehörde oder ein von ihr bestellter Sachwalter hat nach Eingang der Anzeige die Inventarisierung (Art. 581 ZGB) in der Regel binnen dreier Monate zu vollenden. Falls erforderlich, beauftragt sie einen Sachwalter zur Verwaltung der Erbschaft. \*
+<sup>1</sup> Die Fachstelle Erbschaft oder ein von ihr bestellter Sachwalter hat nach Eingang der Anzeige die Inventarisierung (Art. 581 ZGB) in der Regel binnen dreier Monate zu vollenden. Falls erforderlich, beauftragt sie einen Sachwalter zur Verwaltung der Erbschaft. \*
 
 ###### Art. 115
 
@@ -658,15 +660,15 @@ Vom 07.05.1911 (Stand 01.01.2023)
 
 ###### Art. 118a \*
 
-<sup>1</sup> Auf Verlangen eines Erben stellt die Kindes- und Erwachsenenschutzbehörde eine Bescheinigung aus, die diesen berechtigt, namentlich bei Banken und Behörden Auskünfte über die Zusammensetzung des Nachlasses einzuholen.
+<sup>1</sup> Auf Verlangen eines Erben stellt die Fachstelle Erbschaft eine Bescheinigung aus, die diesen berechtigt, namentlich bei Banken und Behörden Auskünfte über die Zusammensetzung des Nachlasses einzuholen. \*
 
 ### 2.4.8. Erbschaftsteilung \*
 
 ###### Art. 119 \*
 
-<sup>1</sup> Die in Artikel 609 Absatz 1 ZGB vorgesehene behördliche Mitwirkung erfolgt durch die Kindes- und Erwachsenenschutzbehörde.
+<sup>1</sup> Die in Artikel 609 Absatz 1 ZGB vorgesehene behördliche Mitwirkung erfolgt durch die Fachstelle Erbschaft. \*
 
-<sup>2</sup> Die hiefür der Kindes- und Erwachsenenschutzbehörde oder ihren Angestellten zu bezahlenden Gebühren hat der gesuchstellende Gläubiger zu tragen.
+<sup>2</sup> Die hierfür zu bezahlenden Gebühren hat der Gläubiger zu tragen. \*
 
 ###### Art. 119a–119b \* …
 
@@ -674,11 +676,11 @@ Vom 07.05.1911 (Stand 01.01.2023)
 
 ###### Art. 119c \*
 
-<sup>1</sup> Der Rechtsschutz richtet sich nach Artikel 67.
+<sup>1</sup> Der Rechtsschutz richtet sich nach dem Verwaltungsrechtspflegegesetz. \*
 
 ## 2.5. Sachenrecht
 
-### 2.5.1. Bestandteile und Zugehör, herrenlose Sachen[^13] (Vgl. Art. 642–645 und 664 ZGB)
+### 2.5.1. Bestandteile und Zugehör, herrenlose Sachen[^16] (Vgl. Art. 642–645 und 664 ZGB)
 
 ###### Art. 120
 
@@ -749,7 +751,7 @@ Vom 07.05.1911 (Stand 01.01.2023)
 
 ###### Art. 132
 
-<sup>1</sup> In Bezug auf die Kantonsstrassen bleiben die Bestimmungen der Artikel 79 und 80 des Strassengesetzes[^14] vorbehalten[^15].
+<sup>1</sup> In Bezug auf die Kantonsstrassen bleiben die Bestimmungen der Artikel 79 und 80 des Strassengesetzes[^17] vorbehalten[^18].
 
 ###### Art. 133
 
@@ -769,7 +771,7 @@ Vom 07.05.1911 (Stand 01.01.2023)
 
 <sup>3</sup> Einzig wenn ein Fruchtbaum auf eine Strasse, ein Gewässer, eine Allmeind oder ein Saatengut einer Gemeinde hinüberragt, so gehören alle Früchte dem Eigentümer des Grundstückes, auf welchem der Baum steht.
 
-#### 2.5.2.3. Wegrechte (Art. 694–696 ZGB)[^16]
+#### 2.5.2.3. Wegrechte (Art. 694–696 ZGB)[^19]
 
 ###### Art. 136
 
@@ -858,7 +860,7 @@ Vom 07.05.1911 (Stand 01.01.2023)
 
 <sup>1</sup> Das Betreten fremden Wies- und Weidelandes sowie des Waldes ist zur Ausübung der Jagd gestattet, soweit dies ohne nennenswerte Schädigung des Grundeigentümers geschehen kann. Für entstandenen Schaden ist Ersatz zu leisten.
 
-### 2.5.4. Enteignung[^17]
+### 2.5.4. Enteignung[^20]
 
 ###### Art. 148
 
@@ -873,7 +875,7 @@ Vom 07.05.1911 (Stand 01.01.2023)
 - g. zur Sicherung gegen Feuer- und Wasserschaden;
 - h. \* zur Anlage neuer oder zur Erweiterung bestehender Turnplätze für den Schulbetrieb;
 - i. \* zur Erstellung und zum Betrieb von Luftseilbahnen und Skiliften sowie zur Sicherung von Skipisten, Skiabfahrten und Ski-Übungsgelände vor Überbauung;
-- k. \* für Massnahmen im Interesse des Natur- und Heimatschutzes.[^18]
+- k. \* für Massnahmen im Interesse des Natur- und Heimatschutzes.[^21]
 
 ###### Art. 149
 
@@ -887,7 +889,7 @@ Vom 07.05.1911 (Stand 01.01.2023)
 
 <sup>2</sup> Für die Enteignung im Sinne der Artikel 163 und 180 sowie anderweitiger Spezialbestimmungen dieses Gesetzes regeln sich die Befugnisse nach den dort enthaltenen nähern Vorschriften.
 
-<sup>3</sup> Vorbehalten bleibt das Enteignungsrecht des Bundes.[^19]
+<sup>3</sup> Vorbehalten bleibt das Enteignungsrecht des Bundes.[^22]
 
 ###### Art. 151
 
@@ -988,7 +990,7 @@ Vom 07.05.1911 (Stand 01.01.2023)
 - c. wenn der Wasserstand oder Wasserlauf eines Baches oder Flusses in erheblicher Weise nachteilig beeinflusst würde;
 - d. wenn die Ableitung über die Kantonsgrenze erfolgen soll.
 
-<sup>2</sup> Die Bewilligung kann an sichernde Bedingungen geknüpft werden; die Energie- und Gewässerschutzgesetzgebung[^20] bleiben vorbehalten. \*
+<sup>2</sup> Die Bewilligung kann an sichernde Bedingungen geknüpft werden; die Energie- und Gewässerschutzgesetzgebung[^23] bleiben vorbehalten. \*
 
 ###### Art. 168
 
@@ -1052,7 +1054,7 @@ Vom 07.05.1911 (Stand 01.01.2023)
 
 ###### Art. 179
 
-<sup>1</sup> Die Entscheidung, ob der Kanton von der Enteignung (Art. 177 Bst. a) für sich Gebrauch machen will oder nicht, fällt in die Kompetenz der Landsgemeinde.[^21]
+<sup>1</sup> Die Entscheidung, ob der Kanton von der Enteignung (Art. 177 Bst. a) für sich Gebrauch machen will oder nicht, fällt in die Kompetenz der Landsgemeinde.[^24]
 
 ###### Art. 180 \*
 
@@ -1150,7 +1152,7 @@ Vom 07.05.1911 (Stand 01.01.2023)
 
 <sup>2</sup> An der Linth sind die Wuhrungen bei Neubauten und Umbauten nach dem genehmigten Linthplan zu erstellen.
 
-<sup>3</sup> [^22]
+<sup>3</sup> [^25]
 
 <sup>4–5</sup> … \*
 
@@ -1571,7 +1573,7 @@ I. Insbesondere werden vollständig aufgehoben:
 - 1. Gesetz über die obligatorische Bildung von Korporationen zum Schutze gegen Flinsen, Erdrutschungen, Runsen, Wild- und Waldbäche vom 4. Mai 1890;
 - 2. Gesetz betreffend die polizeiliche Aufsicht über die öffentlichen Gewässer und den Uferschutz vom 4. Mai 1890;
 - 3. Verordnung betreffend die Wegnahme von Sand am Walensee vom 9. August 1859;
-- 4. vom Gesetz über Forderungen und Verträge die §§ 7 und 8[^23];
+- 4. vom Gesetz über Forderungen und Verträge die §§ 7 und 8[^26];
 - 5. Kantonales Einführungsgesetz zum Bundesgesetz betreffend Feststellung und Beurkundung des Zivilstandes und die Ehe vom 29. September 1875;
 - 6. Bürgerliches Gesetzbuch des Kantons Glarus mit allen Änderungen, vorbehältlich des Artikels 245 des Einführungsgesetzes;
 - 7. Gesetz über Handänderung von Liegenschaften durch Kauf oder Tausch vom 3. Mai 1885;
@@ -1591,7 +1593,7 @@ I. Insbesondere werden vollständig aufgehoben:
 
 - 1. Artikel 19 Absatz 2 der Kantonsverfassung, gemäss den Artikeln 328-330 ZGB;
 - 2. Artikel 21 der Verordnung über die Organisation und Geschäftsführung des Regierungsrates und seiner Direktionen vom 15. Juni 1887 (Art. 15 Ziff. 15 dieses Gesetzes);
-- 3. Artikel 29 des Strassengesetzes vom 6. Mai 1883; er wird ersetzt durch Artikel 122 dieses Gesetzes[^24];
+- 3. Artikel 29 des Strassengesetzes vom 6. Mai 1883; er wird ersetzt durch Artikel 122 dieses Gesetzes[^27];
 - 4. einzelne Bestimmungen der Zivilprozessordnung vom 5. Mai 1895. Solange eine Revision der Zivilprozessordnung nicht stattfindet und soweit dieses Gesetz keine Regelung enthält, finden für das in Artikel 6 dieses Gesetzes vorgesehene Verfahren bei Partei-Verhandlungen vor dem Zivilgerichtspräsidenten die Artikel 265-269 der Zivilprozessordnung entsprechende Anwendung.
 - 5. Artikel 3 des Gesetzes betreffend das Armenwesen vom 3. Mai 1903, gemäss Artikel 328-330 ZGB und die Artikel 4 des genannten Armengesetzes nach Artikel 12 Ziffer 4 dieses Gesetzes.
 
@@ -2425,6 +2427,40 @@ LB 4 1
 | 26.01.2022 | 01.01.2022 | Art. 15d | eingefügt | SBE 2022 03 |
 | 01.05.2022 | 01.01.2023 | Art. 37 Abs. 2 | eingefügt | SBE 2022 30 |
 | 01.05.2022 | 01.01.2023 | Art. 203 Abs. 1 | geändert | SBE 2022 30 |
+| 04.05.2025 | 01.07.2025 | Art. 9a Abs. 4 | aufgehoben | SBE 2025 17 |
+| 04.05.2025 | 01.07.2025 | Art. 17 Abs. 4 | geändert | SBE 2025 17 |
+| 04.05.2025 | 01.07.2025 | Art. 32a Abs. 1 | geändert | SBE 2025 17 |
+| 04.05.2025 | 01.07.2025 | Art. 35 Abs. 1, b. | geändert | SBE 2025 17 |
+| 04.05.2025 | 01.07.2025 | Art. 44 Abs. 1 | aufgehoben | SBE 2025 17 |
+| 04.05.2025 | 01.07.2025 | Art. 44 Abs. 2 | geändert | SBE 2025 17 |
+| 04.05.2025 | 01.07.2025 | Art. 65 Abs. 5, 3. | geändert | SBE 2025 17 |
+| 04.05.2025 | 01.07.2025 | Art. 65 Abs. 5, 16c. | eingefügt | SBE 2025 17 |
+| 04.05.2025 | 01.07.2025 | Art. 65 Abs. 5, 17a. | eingefügt | SBE 2025 17 |
+| 04.05.2025 | 01.07.2025 | Art. 65 Abs. 5, 17b. | eingefügt | SBE 2025 17 |
+| 04.05.2025 | 01.07.2025 | Art. 65 Abs. 5, 21. | aufgehoben | SBE 2025 17 |
+| 04.05.2025 | 01.07.2025 | Art. 65 Abs. 5, 22. | eingefügt | SBE 2025 17 |
+| 04.05.2025 | 01.07.2025 | Art. 65 Abs. 5, 23. | eingefügt | SBE 2025 17 |
+| 04.05.2025 | 01.07.2025 | Art. 66a Abs. 1 | geändert | SBE 2025 17 |
+| 04.05.2025 | 01.07.2025 | Art. 66c Abs. 1, a. | geändert | SBE 2025 17 |
+| 04.05.2025 | 01.07.2025 | Art. 66c Abs. 1, b. | aufgehoben | SBE 2025 17 |
+| 04.05.2025 | 01.07.2025 | Art. 66e Abs. 1 | geändert | SBE 2025 17 |
+| 04.05.2025 | 01.07.2025 | Art. 67 Abs. 1 | geändert | SBE 2025 17 |
+| 04.05.2025 | 01.07.2025 | Art. 69 Abs. 1 | geändert | SBE 2025 17 |
+| 04.05.2025 | 01.07.2025 | Art. 104a Abs. 1 | aufgehoben | SBE 2025 17 |
+| 04.05.2025 | 01.07.2025 | Art. 104a Abs. 2 | geändert | SBE 2025 17 |
+| 04.05.2025 | 01.07.2025 | Art. 105 Abs. 1 | geändert | SBE 2025 17 |
+| 04.05.2025 | 01.07.2025 | Art. 105 Abs. 2 | geändert | SBE 2025 17 |
+| 04.05.2025 | 01.07.2025 | Art. 108 Abs. 1 | geändert | SBE 2025 17 |
+| 04.05.2025 | 01.07.2025 | Art. 108 Abs. 2 | geändert | SBE 2025 17 |
+| 04.05.2025 | 01.07.2025 | Art. 109 Abs. 1 | geändert | SBE 2025 17 |
+| 04.05.2025 | 01.07.2025 | Art. 110 Abs. 1 | geändert | SBE 2025 17 |
+| 04.05.2025 | 01.07.2025 | Art. 110 Abs. 2 | geändert | SBE 2025 17 |
+| 04.05.2025 | 01.07.2025 | Art. 113 Abs. 1 | geändert | SBE 2025 17 |
+| 04.05.2025 | 01.07.2025 | Art. 114 Abs. 1 | geändert | SBE 2025 17 |
+| 04.05.2025 | 01.07.2025 | Art. 118a Abs. 1 | geändert | SBE 2025 17 |
+| 04.05.2025 | 01.07.2025 | Art. 119 Abs. 1 | geändert | SBE 2025 17 |
+| 04.05.2025 | 01.07.2025 | Art. 119 Abs. 2 | geändert | SBE 2025 17 |
+| 04.05.2025 | 01.07.2025 | Art. 119c Abs. 1 | geändert | SBE 2025 17 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -2515,6 +2551,7 @@ LB 4 1
 | Art. 9a Abs. 3 | 04.05.2014 | 01.09.2014 | aufgehoben | SBE 2014 40 |
 | Art. 9a Abs. 4 | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 40 |
 | Art. 9a Abs. 4 | 05.05.2019 | 01.07.2019 | geändert | SBE 2019 16 |
+| Art. 9a Abs. 4 | 04.05.2025 | 01.07.2025 | aufgehoben | SBE 2025 17 |
 | Art. 9b | 06.05.2012 | 01.01.2013 | eingefügt | SBE XII/4 268 |
 | Art. 10 | 07.05.2006 | 07.05.2006 | totalrevidiert | SBE X/1 24 |
 | Art. 10 Abs. 1, 1. | 07.05.2000 | 07.05.2000 | aufgehoben | SBE VII/5 156 |
@@ -2574,6 +2611,7 @@ LB 4 1
 | Art. 17 Abs. 3 | 06.05.2012 | 01.01.2013 | geändert | SBE XII/4 268 |
 | Art. 17 Abs. 4 | 06.05.2007 | 01.01.2008 | geändert | SBE X/5 300 |
 | Art. 17 Abs. 4 | 06.05.2012 | 01.01.2013 | geändert | SBE XII/4 268 |
+| Art. 17 Abs. 4 | 04.05.2025 | 01.07.2025 | geändert | SBE 2025 17 |
 | Art. 17 Abs. 4a | 06.05.2007 | 01.01.2008 | eingefügt | SBE X/5 300 |
 | Art. 17 Abs. 4a | 06.05.2012 | 01.01.2013 | aufgehoben | SBE XII/4 268 |
 | Art. 17 Abs. 5 | 06.05.2007 | 01.01.2008 | geändert | SBE X/5 300 |
@@ -2628,6 +2666,7 @@ LB 4 1
 | Art. 32a | 07.05.2006 | 07.05.2006 | totalrevidiert | SBE X/1 24 |
 | Art. 32a Abs. 1 | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 41 |
 | Art. 32a Abs. 1 | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 41 |
+| Art. 32a Abs. 1 | 04.05.2025 | 01.07.2025 | geändert | SBE 2025 17 |
 | Art. 32a Abs. 2 | 04.05.2014 | 01.09.2014 | aufgehoben | SBE 2014 41 |
 | Art. 32a Abs. 2 | 04.05.2014 | 01.09.2014 | aufgehoben | SBE 2014 41 |
 | Art. 33 | 03.05.1987 | 01.01.1988 | totalrevidiert | SBE III/3 241 |
@@ -2635,6 +2674,7 @@ LB 4 1
 | Art. 33 | 05.05.2002 | 01.07.2002 | aufgehoben | SBE VIII/4 195 |
 | Art. 34 Abs. 2 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 24 |
 | Art. 35 | 07.05.2006 | 07.05.2006 | totalrevidiert | SBE X/1 24 |
+| Art. 35 Abs. 1, b. | 04.05.2025 | 01.07.2025 | geändert | SBE 2025 17 |
 | Art. 36 | 21.05.1978 | 01.01.1979 | aufgehoben | SBE I/5 122 |
 | Art. 37 Abs. 2 | 01.05.2022 | 01.01.2023 | eingefügt | SBE 2022 30 |
 | Art. 38 Abs. 2 | 07.05.2017 | 01.07.2018 | geändert | SBE 2017 16 |
@@ -2655,7 +2695,9 @@ LB 4 1
 | Art. 44 Abs. 1 | 06.05.2012 | 01.01.2013 | geändert | SBE XII/4 268 |
 | Art. 44 Abs. 1 | 06.05.2012 | 01.01.2013 | geändert | SBE XII/4 288 |
 | Art. 44 Abs. 1 | 23.10.2012 | 01.01.2013 | geändert | SBE XII/5 |
+| Art. 44 Abs. 1 | 04.05.2025 | 01.07.2025 | aufgehoben | SBE 2025 17 |
 | Art. 44 Abs. 2 | 05.05.2002 | 01.07.2002 | geändert | SBE VIII/4 254 |
+| Art. 44 Abs. 2 | 04.05.2025 | 01.07.2025 | geändert | SBE 2025 17 |
 | Art. 45 | 06.05.2007 | 01.01.2008 | totalrevidiert | SBE X/5 300 |
 | Art. 45 | 06.05.2012 | 01.01.2013 | aufgehoben | SBE XII/4 268 |
 | Art. 45 Abs. 1 | 21.05.1978 | 01.01.1979 | geändert | SBE I/5 122 |
@@ -2778,6 +2820,7 @@ LB 4 1
 | Art. 65 Abs. 4 | 05.05.2019 | 01.07.2019 | geändert | SBE 2019 16 |
 | Art. 65 Abs. 5 | 05.05.2019 | 01.07.2019 | geändert | SBE 2019 16 |
 | Art. 65 Abs. 5, 3. | 05.05.2019 | 01.07.2019 | geändert | SBE 2019 16 |
+| Art. 65 Abs. 5, 3. | 04.05.2025 | 01.07.2025 | geändert | SBE 2025 17 |
 | Art. 65 Abs. 5, 4. | 05.05.2019 | 01.07.2019 | geändert | SBE 2019 16 |
 | Art. 65 Abs. 5, 6. | 05.05.2019 | 01.07.2019 | geändert | SBE 2019 16 |
 | Art. 65 Abs. 5, 6a. | 05.05.2019 | 01.07.2019 | eingefügt | SBE 2019 16 |
@@ -2797,10 +2840,16 @@ LB 4 1
 | Art. 65 Abs. 5, 16. | 05.05.2019 | 01.07.2019 | aufgehoben | SBE 2019 16 |
 | Art. 65 Abs. 5, 16a. | 05.05.2019 | 01.07.2019 | eingefügt | SBE 2019 16 |
 | Art. 65 Abs. 5, 16b. | 05.05.2019 | 01.07.2019 | eingefügt | SBE 2019 16 |
+| Art. 65 Abs. 5, 16c. | 04.05.2025 | 01.07.2025 | eingefügt | SBE 2025 17 |
+| Art. 65 Abs. 5, 17a. | 04.05.2025 | 01.07.2025 | eingefügt | SBE 2025 17 |
+| Art. 65 Abs. 5, 17b. | 04.05.2025 | 01.07.2025 | eingefügt | SBE 2025 17 |
 | Art. 65 Abs. 5, 18. | 05.05.2019 | 01.07.2019 | aufgehoben | SBE 2019 16 |
 | Art. 65 Abs. 5, 18a. | 05.05.2019 | 01.07.2019 | eingefügt | SBE 2019 16 |
 | Art. 65 Abs. 5, 20. | 05.05.2019 | 01.07.2019 | aufgehoben | SBE 2019 16 |
 | Art. 65 Abs. 5, 21. | 05.05.2019 | 01.07.2019 | geändert | SBE 2019 16 |
+| Art. 65 Abs. 5, 21. | 04.05.2025 | 01.07.2025 | aufgehoben | SBE 2025 17 |
+| Art. 65 Abs. 5, 22. | 04.05.2025 | 01.07.2025 | eingefügt | SBE 2025 17 |
+| Art. 65 Abs. 5, 23. | 04.05.2025 | 01.07.2025 | eingefügt | SBE 2025 17 |
 | Art. 65 Abs. 6 | 05.05.2019 | 01.07.2019 | eingefügt | SBE 2019 16 |
 | Art. 66 | 04.05.1980 | 01.01.1981 | totalrevidiert | SBE I/11 355, 356 |
 | Art. 66 | 03.05.1987 | 01.01.1988 | totalrevidiert | SBE III/3 241 |
@@ -2812,6 +2861,7 @@ LB 4 1
 | Art. 66a | 03.05.1987 | 01.01.1988 | eingefügt | SBE III/3 241 |
 | Art. 66a | 06.05.2007 | 01.01.2008 | totalrevidiert | SBE X/5 300 |
 | Art. 66a | 06.05.2012 | 01.01.2013 | totalrevidiert | SBE XII/4 268 |
+| Art. 66a Abs. 1 | 04.05.2025 | 01.07.2025 | geändert | SBE 2025 17 |
 | Art. 66a Abs. 2 | 05.05.2019 | 01.07.2019 | geändert | SBE 2019 16 |
 | Art. 66a Abs. 4 | 05.05.2019 | 01.07.2019 | geändert | SBE 2019 16 |
 | Art. 66a Abs. 6 | 05.05.2019 | 01.07.2019 | geändert | SBE 2019 16 |
@@ -2824,7 +2874,9 @@ LB 4 1
 | Art. 66c | 06.05.2012 | 01.01.2013 | totalrevidiert | SBE XII/4 268 |
 | Art. 66c Abs. 1 | 05.05.2019 | 01.07.2019 | geändert | SBE 2019 16 |
 | Art. 66c Abs. 1, a. | 05.05.2019 | 01.07.2019 | geändert | SBE 2019 16 |
+| Art. 66c Abs. 1, a. | 04.05.2025 | 01.07.2025 | geändert | SBE 2025 17 |
 | Art. 66c Abs. 1, b. | 05.05.2019 | 01.07.2019 | geändert | SBE 2019 16 |
+| Art. 66c Abs. 1, b. | 04.05.2025 | 01.07.2025 | aufgehoben | SBE 2025 17 |
 | Art. 66d | 03.05.1987 | 01.01.1988 | eingefügt | SBE III/3 241 |
 | Art. 66d | 06.05.2007 | 01.01.2008 | totalrevidiert | SBE X/5 300 |
 | Art. 66d | 06.05.2012 | 01.01.2013 | totalrevidiert | SBE XII/4 268 |
@@ -2833,6 +2885,7 @@ LB 4 1
 | Art. 66e | 06.05.2007 | 01.01.2008 | totalrevidiert | SBE X/5 300 |
 | Art. 66e | 06.05.2012 | 01.01.2013 | totalrevidiert | SBE XII/4 268 |
 | Art. 66e Abs. 1 | 05.05.2019 | 01.07.2019 | geändert | SBE 2019 16 |
+| Art. 66e Abs. 1 | 04.05.2025 | 01.07.2025 | geändert | SBE 2025 17 |
 | Titel 2.3.4.1c. | 06.05.2007 | 01.01.2008 | eingefügt | SBE X/5 300 |
 | Titel 2.3.4.1c.1. | 06.05.2007 | 01.01.2008 | eingefügt | SBE X/5 300 |
 | Art. 67 | 04.05.1980 | 04.05.1980 | totalrevidiert | SBE I/11 355, 356 |
@@ -2841,6 +2894,7 @@ LB 4 1
 | Art. 67 | 06.05.2007 | 01.01.2008 | totalrevidiert | SBE X/5 300 |
 | Art. 67 | 06.05.2012 | 01.01.2013 | totalrevidiert | SBE XII/4 268 |
 | Art. 67 Abs. 1 | 05.05.2019 | 01.07.2019 | geändert | SBE 2019 16 |
+| Art. 67 Abs. 1 | 04.05.2025 | 01.07.2025 | geändert | SBE 2025 17 |
 | Titel 2.3.4.1c.2. | 06.05.2007 | 01.01.2008 | eingefügt | SBE X/5 300 |
 | Art. 67a | 03.05.1987 | 01.10.1987 | totalrevidiert | SBE III/3 196 |
 | Art. 67a | 06.05.2007 | 01.01.2008 | totalrevidiert | SBE X/5 300 |
@@ -2853,6 +2907,7 @@ LB 4 1
 | Art. 69 | 06.05.2007 | 01.01.2008 | totalrevidiert | SBE X/5 300 |
 | Art. 69 | 02.05.2010 | 01.01.2011 | totalrevidiert | SBE XI/6 400 |
 | Art. 69 | 06.05.2012 | 01.01.2013 | totalrevidiert | SBE XII/4 268 |
+| Art. 69 Abs. 1 | 04.05.2025 | 01.07.2025 | geändert | SBE 2025 17 |
 | Art. 70 | 03.05.1987 | 01.10.1987 | totalrevidiert | SBE III/3 196 |
 | Art. 70 | 06.05.2007 | 01.01.2008 | totalrevidiert | SBE X/5 300 |
 | Art. 70 | 06.05.2012 | 01.01.2013 | aufgehoben | SBE XII/4 268 |
@@ -2962,18 +3017,27 @@ LB 4 1
 | Titel 2.4.3. | 06.05.2007 | 01.01.2008 | geändert | SBE X/5 300 |
 | Art. 104a | 06.05.2007 | 01.01.2008 | eingefügt | SBE X/5 300 |
 | Art. 104a | 06.05.2012 | 01.01.2013 | totalrevidiert | SBE XII/4 268 |
+| Art. 104a Abs. 1 | 04.05.2025 | 01.07.2025 | aufgehoben | SBE 2025 17 |
+| Art. 104a Abs. 2 | 04.05.2025 | 01.07.2025 | geändert | SBE 2025 17 |
 | Art. 104a Abs. 4 | 05.05.2019 | 01.07.2019 | aufgehoben | SBE 2019 16 |
 | Titel 2.4.4. | 06.05.2007 | 01.01.2008 | geändert | SBE X/5 300 |
 | Art. 105 | 06.05.2007 | 01.01.2008 | totalrevidiert | SBE X/5 300 |
 | Art. 105 | 06.05.2012 | 01.01.2013 | totalrevidiert | SBE XII/4 268 |
+| Art. 105 Abs. 1 | 04.05.2025 | 01.07.2025 | geändert | SBE 2025 17 |
+| Art. 105 Abs. 2 | 04.05.2025 | 01.07.2025 | geändert | SBE 2025 17 |
 | Art. 106 Abs. 1 | 06.05.2012 | 01.01.2013 | geändert | SBE XII/4 268 |
 | Art. 107 Abs. 1 | 06.05.2012 | 01.01.2013 | geändert | SBE XII/4 268 |
 | Art. 108 | 06.05.2007 | 01.01.2008 | totalrevidiert | SBE X/5 300 |
 | Art. 108 | 06.05.2012 | 01.01.2013 | totalrevidiert | SBE XII/4 268 |
+| Art. 108 Abs. 1 | 04.05.2025 | 01.07.2025 | geändert | SBE 2025 17 |
+| Art. 108 Abs. 2 | 04.05.2025 | 01.07.2025 | geändert | SBE 2025 17 |
 | Art. 109 | 06.05.2007 | 01.01.2008 | totalrevidiert | SBE X/5 300 |
 | Art. 109 Abs. 1 | 06.05.2012 | 01.01.2013 | geändert | SBE XII/4 268 |
+| Art. 109 Abs. 1 | 04.05.2025 | 01.07.2025 | geändert | SBE 2025 17 |
 | Art. 110 | 06.05.2007 | 01.01.2008 | totalrevidiert | SBE X/5 300 |
 | Art. 110 | 06.05.2012 | 01.01.2013 | totalrevidiert | SBE XII/4 268 |
+| Art. 110 Abs. 1 | 04.05.2025 | 01.07.2025 | geändert | SBE 2025 17 |
+| Art. 110 Abs. 2 | 04.05.2025 | 01.07.2025 | geändert | SBE 2025 17 |
 | Titel 2.4.5. | 06.05.2007 | 01.01.2008 | geändert | SBE X/5 300 |
 | Art. 111 | 07.05.2006 | 07.05.2006 | totalrevidiert | SBE X/1 24 |
 | Art. 111 Abs. 1 | 05.09.2021 | 01.07.2022 | geändert | SBE 2022 10 |
@@ -2989,9 +3053,11 @@ LB 4 1
 | Art. 113 | 06.05.2007 | 01.01.2008 | totalrevidiert | SBE X/5 300 |
 | Art. 113 Abs. 1 | 06.05.2012 | 01.01.2013 | geändert | SBE XII/4 268 |
 | Art. 113 Abs. 1 | 05.09.2021 | 01.07.2022 | geändert | SBE 2022 10 |
+| Art. 113 Abs. 1 | 04.05.2025 | 01.07.2025 | geändert | SBE 2025 17 |
 | Art. 114 | 06.05.2012 | 01.01.2013 | totalrevidiert | SBE XII/4 268 |
 | Art. 114 Abs. 1 | 06.05.2007 | 01.01.2008 | geändert | SBE X/5 300 |
 | Art. 114 Abs. 1 | 05.05.2019 | 01.07.2019 | geändert | SBE 2019 16 |
+| Art. 114 Abs. 1 | 04.05.2025 | 01.07.2025 | geändert | SBE 2025 17 |
 | Art. 115 Abs. 4 | 06.05.2012 | 01.01.2012 | geändert | SBE XII/4 268 |
 | Art. 116 Abs. 1 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 24 |
 | Art. 116 Abs. 1 | 05.09.2021 | 01.07.2022 | geändert | SBE 2022 10 |
@@ -3000,10 +3066,13 @@ LB 4 1
 | Art. 118 Abs. 1 | 05.05.2019 | 01.07.2019 | geändert | SBE 2019 16 |
 | Titel 2.4.7. | 06.05.2012 | 01.01.2013 | eingefügt | SBE XII/4 268 |
 | Art. 118a | 06.05.2012 | 01.01.2013 | eingefügt | SBE XII/4 268 |
+| Art. 118a Abs. 1 | 04.05.2025 | 01.07.2025 | geändert | SBE 2025 17 |
 | Titel 2.4.8. | 06.05.2007 | 01.01.2008 | eingefügt | SBE X/5 300 |
 | Titel 2.4.8. | 06.05.2012 | 01.01.2013 | geändert | SBE XII/4 268 |
 | Art. 119 | 06.05.2007 | 01.01.2008 | totalrevidiert | SBE X/5 300 |
 | Art. 119 | 06.05.2012 | 01.01.2013 | totalrevidiert | SBE XII/4 268 |
+| Art. 119 Abs. 1 | 04.05.2025 | 01.07.2025 | geändert | SBE 2025 17 |
+| Art. 119 Abs. 2 | 04.05.2025 | 01.07.2025 | geändert | SBE 2025 17 |
 | Art. 119a | 05.05.1968 | 01.07.1971 | totalrevidiert | N 35 2578 |
 | Art. 119a | 03.05.1987 | 01.10.1987 | totalrevidiert | SBE III/3 196 |
 | Art. 119a | 06.05.2012 | 01.01.2013 | aufgehoben | SBE XII/4 268 |
@@ -3012,6 +3081,7 @@ LB 4 1
 | Titel 2.4.9. | 06.05.2012 | 01.01.2013 | geändert | SBE XII/4 268 |
 | Art. 119c | 06.05.2007 | 01.01.2008 | eingefügt | SBE X/5 300 |
 | Art. 119c | 06.05.2012 | 01.01.2013 | aufgehoben | SBE XII/4 268 |
+| Art. 119c Abs. 1 | 04.05.2025 | 01.07.2025 | geändert | SBE 2025 17 |
 | Art. 122 | 03.05.1925 | 01.01.1926 | aufgehoben | LB 5 241 |
 | Art. 123 | 04.05.1952 | 04.05.1952 | aufgehoben | N 16 882 |
 | Art. 124 | 04.05.1952 | 04.05.1952 | totalrevidiert | N 16 882 |
@@ -3220,18 +3290,21 @@ LB 4 1
 [^7]: GS III G/1
 [^8]: GS III D/1
 [^9]: SR 220
-[^10]: GS I F/1
-[^11]: GS III B/7/1
-[^12]: Bereinigt durch LBK
-[^13]: Überschrift bereinigt durch LBK
-[^14]: GS VII C/11/1
+[^10]: SR 831.101
+[^11]: SR 311.0
+[^12]: SR 211.223.11
+[^13]: GS I F/1
+[^14]: GS III B/7/1
 [^15]: Bereinigt durch LBK
-[^16]: Bereinigt durch LBK
-[^17]: Die Verweisung auf Art. 702 ZGB, die in Klammern unter dem Titel «D. Enteignung» stand, wurde als unzutreffend von der LBK weggelassen.
-[^18]: Die Aufzählung ist nicht abschliessend. Weitere Enteignungsbestimmungen befinden sich z.B. im Baugesetz und im Strassenverkehrsgesetz sowie in weiteren Gesetzen.
-[^19]: Bereinigt durch die LBK
-[^20]: GS VII E; VIII B/2
-[^21]: Vgl. dazu LG vom 5. Mai 1918 über Verwertung von Wasserkräften im Kanton Glarus (GS VII B/531/1).
-[^22]: Abs. 3 von der LBK weggelassen (vgl. Memorial 1951 S. 61 Kommentar zu §§ 194<sup>bis</sup>,199, 212 und dazu den Text von Art. 194<sup>bis</sup>).
-[^23]: Durch Art. 43 EG OR wurde das erwähnte G vollständig aufgehoben.
-[^24]: Art. 122 aufgehoben (LG 3. Mai 1925)
+[^16]: Überschrift bereinigt durch LBK
+[^17]: GS VII C/11/1
+[^18]: Bereinigt durch LBK
+[^19]: Bereinigt durch LBK
+[^20]: Die Verweisung auf Art. 702 ZGB, die in Klammern unter dem Titel «D. Enteignung» stand, wurde als unzutreffend von der LBK weggelassen.
+[^21]: Die Aufzählung ist nicht abschliessend. Weitere Enteignungsbestimmungen befinden sich z.B. im Baugesetz und im Strassenverkehrsgesetz sowie in weiteren Gesetzen.
+[^22]: Bereinigt durch die LBK
+[^23]: GS VII E; VIII B/2
+[^24]: Vgl. dazu LG vom 5. Mai 1918 über Verwertung von Wasserkräften im Kanton Glarus (GS VII B/531/1).
+[^25]: Abs. 3 von der LBK weggelassen (vgl. Memorial 1951 S. 61 Kommentar zu §§ 194<sup>bis</sup>,199, 212 und dazu den Text von Art. 194<sup>bis</sup>).
+[^26]: Durch Art. 43 EG OR wurde das erwähnte G vollständig aufgehoben.
+[^27]: Art. 122 aufgehoben (LG 3. Mai 1925)
