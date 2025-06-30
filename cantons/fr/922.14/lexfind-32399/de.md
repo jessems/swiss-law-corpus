@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "922.14"
 title: "Verordnung über die Jagd auf das Wildschwein"
 lang: "de"
-version: "2024-07-01"
-source: "https://www.lexfind.ch/tolv/240021/de"
+version: "2025-07-01"
+source: "https://www.lexfind.ch/tolv/254103/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32399"
 format: "pdf"
 ---
 
 922.14
 Verordnung über die Jagd auf das Wildschwein
-vom 18.03.2024 (Fassung in Kraft getreten am 01.07.2024)
+vom 06.05.2025 (Fassung in Kraft getreten am 01.07.2025)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Bundesgesetz vom 20. Juni 1986 über die Jagd und den
@@ -29,16 +29,16 @@ beschliesst:
 Art. 1
 Zweck und Geltungsbereich
 1
-Mit dieser Verordnung wird bezweckt, die Jagd auf das Wildschwein im Juli 2024 zu gestatten, um die Wildschäden in der Landwirtschaft zu reduzieren.
+Mit dieser Verordnung wird bezweckt, die Jagd auf das Wildschwein im Juli 2025 zu gestatten, um die Wildschäden in der Landwirtschaft zu reduzieren.
 2
 Im Übrigen gelten die eidgenössische und die kantonale Jagdgesetzgebung.
 Art. 2
 Orte
 1
 Die Wildschweinjagd findet im Flachland und im Gebirge in folgenden
-Sektoren statt: 0202, 0701, 0702, 0703, 0704, 0705, 0706, 0801, 0802, 1001,
-1002, 1004, 1005, 1101, 1103, 1105, 1301, 1302, 1303, 1304, 1305, 1306,
-1401, 1405, 1406, 1501, 1502, 1503 und 1504.
+Sektoren statt: 0202, 0501, 0503, 0701, 0702, 0703, 0704, 0705, 0706, 0801,
+0802, 0803, 1001, 1002, 1004, 1005, 1101, 1103, 1105, 1301, 1302, 1303,
+1304, 1305, 1306, 1401, 1405, 1406, 1501, 1502, 1503 und 1504.
 
 1
 
@@ -83,7 +83,7 @@ Wer an der Sommerjagd auf das Wildschwein teilnehmen will, muss ein
 Grundpatent und ein Spezialpatent, für das eine Taxe von 50 Franken bezahlt
 werden muss, erwerben.
 2
-Das Spezialpatent kann vom 15. bis 30. Juni 2024 beim Oberamt beantragt
+Das Spezialpatent kann vom 15. bis 30. Juni 2025 beim Oberamt beantragt
 werden.
 Art. 7
 Meldung und Kontrolle der erlegten Tiere
@@ -91,7 +91,7 @@ Meldung und Kontrolle der erlegten Tiere
 Der Abschuss eines Wildschweins muss bis spätestens zum Ende der Jagdzeiten gemäss Artikel 5 Abs. 1 und 2 per Telefon der Wildhüterin-Fischereiaufseherin oder dem Wildhüter-Fischereiaufseher der Region gemeldet werden; diese oder dieser beschliesst und organisiert falls nötig die Kontrolle.
 2
 Jeder Schuss muss unverzüglich der Einsatz- und Alarmzentrale der
-Kantonspolizei (EAZ, T +41 26 304 17 17) gemeldet werden.
+Kantonspolizei (EAZ, T +41 26 347 01 17) gemeldet werden.
 Art. 8
 Strafbestimmungen
 1
@@ -105,7 +105,7 @@ gelten Widerhandlungen gegen Artikel 2–7 dieser Verordnung.
 Jagd auf das Wildschwein – V
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
-18.03.2024
+06.05.2025
 
 Berührtes Element
 Erlass
@@ -114,8 +114,8 @@ Erlass
 Grunderlass
 
 Inkrafttreten Quelle (ASF seit 2002)
-01.07.2024
-2024_025
+01.07.2025
+2025_024
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
@@ -125,10 +125,10 @@ Erlass
 Grunderlass
 
 Beschluss
-18.03.2024
+06.05.2025
 
 4
 
 Inkrafttreten Quelle (ASF seit 2002)
-01.07.2024
-2024_025
+01.07.2025
+2025_024

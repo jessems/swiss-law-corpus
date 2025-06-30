@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "922.14"
 title: "Verordnung über die Jagd auf das Wildschwein"
 lang: "fr"
-version: "2024-07-01"
-source: "https://www.lexfind.ch/tolv/240021/fr"
+version: "2025-07-01"
+source: "https://www.lexfind.ch/tolv/254103/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32399"
 format: "pdf"
 ---
 
 922.14
 Ordonnance concernant la chasse du sanglier
-du 18.03.2024 (version entrée en vigueur le 01.07.2024)
+du 06.05.2025 (version entrée en vigueur le 01.07.2025)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi fédérale du 20 juin 1986 sur la chasse et la protection des mammi fères et oiseaux sauvages (LChP), ainsi que son ordonnance du 29 février
@@ -29,16 +29,16 @@ Art. 1
 But et champ d'application
 1
 La présente ordonnance a pour but d'ouvrir la période de chasse du sanglier
-au mois de juillet 2024, afin de réduire les dommages causés dans le domaine
+au mois de juillet 2025, afin de réduire les dommages causés dans le domaine
 agricole.
 2
 Pour le reste, les législations fédérale et cantonale sur la chasse sont applicables.
 Art. 2
 Lieux
 1
-La chasse du sanglier a lieu en plaine et en montagne dans les secteurs suivants: 0202, 0701, 0702, 0703, 0704, 0705, 0706, 0801, 0802, 1001, 1002,
-1004, 1005, 1101, 1103, 1105, 1301, 1302, 1303, 1304, 1305, 1306, 1401,
-1405, 1406, 1501, 1502, 1503 et 1504.
+La chasse du sanglier a lieu en plaine et en montagne dans les secteurs suivants: 0202, 0501, 0503, 0701, 0702, 0703, 0704, 0705, 0706, 0801, 0802,
+0803, 1001, 1002, 1004, 1005, 1101, 1103, 1105, 1301, 1302, 1303, 1304,
+1305, 1306, 1401, 1405, 1406, 1501, 1502, 1503 et 1504.
 
 1
 
@@ -85,7 +85,7 @@ du permis de base ainsi que d'un permis spécial, moyennant paiement d'une
 taxe de 50 francs.
 2
 Le permis spécial peut être demandé auprès de la préfecture du 15 au
-30 juin 2024.
+30 juin 2025.
 Art. 7
 Annonce et contrôle des animaux abattus
 1
@@ -94,12 +94,12 @@ de chasse mentionnés à l'article 5 al. 1 et 2, par un appel téléphonique au 
 la garde-faune de la région qui décide et organise si nécessaire le contrôle.
 2
 Tout tir doit être annoncé immédiatement au Centre d'engagement et
-d'alarme de la Police cantonale (CEA, T +41 26 304 17 17).
+d'alarme de la Police cantonale (CEA, T +41 26 347 01 17).
 Art. 8
 Dispositions pénales
 1
-Constituent des contraventions, au sens de l'article 54 al. 1 let. b et
-al. 3 LCha, les infractions aux articles 2 à 7 de la présente ordonnance.
+Constituent des contraventions, au sens de l'article 54 al. 1 let. b et 3 LCha,
+les infractions aux articles 2 à 7 de la présente ordonnance.
 
 3
 
@@ -111,7 +111,7 @@ Adoption
 
 Elément touché
 
-18.03.2024
+06.05.2025
 
 Acte
 
@@ -121,17 +121,17 @@ acte de base
 
 Entrée en
 vigueur
-01.07.2024
+01.07.2025
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
-01.07.2024
+01.07.2025
 
 Source (ROF depuis 2002)
 
-2024_025
+2025_024
 
 Tableau des modifications – Par article
 Elément touché
@@ -142,8 +142,8 @@ modification
 acte de base
 
 Adoption
-18.03.2024
+06.05.2025
 
 4
 
-2024_025
+2025_024
