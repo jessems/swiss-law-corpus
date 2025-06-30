@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "52.1"
 title: "Gesetz über den Zivilschutz"
 lang: "de"
-version: "2013-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/52.1/versions/7190/show_as_json"
+version: "2025-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/52.1/versions/8156/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4716"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über den Zivilschutz
 
 (ZSG)
 
-vom 23.03.2004 (Fassung in Kraft getreten am 01.01.2013)
+vom 23.03.2004 (Fassung in Kraft getreten am 01.07.2025)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -53,17 +53,26 @@ beschliesst:
 
 # 2 Formationen und schutzdienstpflichtige Personen
 
-###### Art. 6 Einsatzkompanien
+###### Art. 6 …
 
-<sup>1</sup> Die Aufgaben im Bereich des Zivilschutzes werden in den Zivilschutzregionen durch folgende Formationen wahrgenommen:
+###### Art. 6a Steuerung und institutionelle Einteilung
 
-- a) die Einsatzkompanie Mitte (Zivilschutzregion: Saane- und Sensebezirk);
-- b) die Einsatzkompanie Nord (Zivilschutzregion: Broye- und Seebezirk);
-- c) die Einsatzkompanie Süd (Zivilschutzregion: Greyerz-, Glane- und Vivisbachbezirk).
+<sup>1</sup> Der Zivilschutz wird vom Staat organisiert und geführt.
 
-<sup>2</sup> Die Einsatzkompanie Mitte ist das Ersteinsatzdetachement für das gesamte Kantonsgebiet.
+<sup>2</sup> Seine Infrastruktur muss so verteilt sein, dass der Zivilschutz auf dem gesamten Kantonsgebiet mit der nötigen Effizienz für die Erfüllung seiner Aufgaben zum Einsatz kommen kann.
 
-<sup>3</sup> Die zuständige kantonale Behörde ernennt die Kommandantinnen und Kommandanten und die Kader der Einsatzkompanien.
+<sup>3</sup> Die Gebietsaufteilung richtet sich nach dem Leistungsprofil und hat zum Ziel:
+
+- a) die ermittelten Risiken abzuwenden;
+- b) die Partnerorganisationen des Bevölkerungsschutzes, die in den Bereichen Sicherheit, Hilfeleistungen und Rettung tätig sind, zu unterstützen.
+
+###### Art. 6b Operative Organisation des Zivilschutzes
+
+<sup>1</sup> Der Zivilschutz verfügt über eine Regimentsstruktur, die sich zusammensetzt aus:
+
+- a) dem kantonalen Führungsstab;
+- b) einem Zivilschutz-Stabsbataillon;
+- c) drei regionalen Zivilschutzbataillonen.
 
 ###### Art. 7 …
 
@@ -73,7 +82,7 @@ beschliesst:
 
 ###### Art. 10 Schutzdienstpflichtige Personen – Einteilung
 
-<sup>1</sup> Die zuständige kantonale Behörde teilt die schutzdienstpflichtigen Personen in die Einsatzkompanien ein. Sie berücksichtigt dabei:
+<sup>1</sup> Die zuständige kantonale Behörde teilt die schutzdienstpflichtigen Personen in die Kompanien und Führungsstäbe ein. Sie berücksichtigt dabei:
 
 - a) die zugewiesene Grundfunktion;
 - b) die Bedürfnisse an Personal;
@@ -108,7 +117,7 @@ beschliesst:
 
 ###### Art. 14 Einsatz
 
-<sup>1</sup> Die Einsatzkompanien werden von der zuständigen kantonalen Behörde aufgeboten, auf Antrag der in der Gesetzgebung über den Bevölkerungsschutz vorgesehenen Organe.
+<sup>1</sup> Die Kompanien und Führungsstäbe werden auf Antrag der Organe, die in der Gesetzgebung über den Bevölkerungsschutz vorgesehen sind, von der zuständigen kantonalen Behörde aufgeboten.
 
 <sup>2</sup> Das Personal der Reserve wird vom Staatsrat aufgeboten.
 
@@ -120,7 +129,13 @@ beschliesst:
 
 <sup>2</sup> …
 
-<sup>3</sup> Die Einsatzkompanien führen regelmässig, mindestens aber alle zehn Jahre, Kontrollen der Schutzräume und der Kommandoeinrichtungen sowie des Ausrüstungsmaterials der Einrichtungen durch.
+<sup>2a</sup> Die Eigentümer von Schutzräumen melden den zuständigen Gemeindebehörden die Fertigstellung von Schutzräumen zur Schlusskontrolle.
+
+<sup>2b</sup> Die Gemeinden nehmen die Schlusskontrolle der Schutzräume vor und melden sie dem für den Zivilschutz zuständigen Amt[^1] (das Amt), damit die Schutzplätze für die Erstzuweisung zur Verfügung gestellt werden.
+
+<sup>3</sup> Das Amt organisiert regelmässige Kontrollen der Schutzräume und Kommandoeinrichtungen sowie des Ausrüstungsmaterials der Einrichtungen.
+
+<sup>4</sup> Die Gemeinden sind verpflichtet, dem Amt auf Verlangen und in der von ihm verlangten Form die notwendigen Informationen für die Organisation der periodischen Kontrolle einzureichen.
 
 ###### Art. 16 Gemeinsame private Schutzräume
 
@@ -166,7 +181,7 @@ beschliesst:
 
 <sup>1</sup> Der Staat übernimmt folgende Kosten:
 
-- a) die Kosten des für den Zivilschutz zuständigen kantonalen Amtes[^1];
+- a) die Kosten des Amtes;
 - b) die Kosten für die persönliche Ausrüstung sowie die Kosten für den Kauf und den Betrieb der Fahrzeuge.
 
 <sup>2</sup> Die folgenden Kosten werden zu 50 % von den Gemeinden und zu 50 % vom Kanton übernommen:
@@ -175,8 +190,9 @@ beschliesst:
 - b) die Ausbildungskosten, einschliesslich der Entlöhnung des Ausbildungspersonals;
 - c) die Entschädigung der Kommandantinnen und Kommandanten der Einsatzkompanien sowie die Entschädigung der Gemeinden für die Benützung ihrer Einrichtungen durch die Einsatzkompanien;
 - d) die Betriebskosten der Alarmsysteme.
+- e) die Einsatzkosten, einschliesslich der Kosten für das Personal, das die Einsätze plant und leitet.
 
-<sup>3</sup> Der Staatsrat präzisiert den Begriff der Ausbildungskosten im Sinne von Absatz 2 Bst. b.
+<sup>3</sup> Der Staatsrat präzisiert den Begriff der Ausbildungskosten und der Einsatzkosten im Sinne von Absatz 2 Bst. b und e.
 
 <sup>4</sup> Die Kosten zu Lasten der Gemeinden werden zwischen den Gemeinden des Kantons im Verhältnis zu ihrer zivilrechtlichen Bevölkerungszahl aufgeteilt.
 
@@ -211,7 +227,7 @@ beschliesst:
 
 <sup>2</sup> Die ordentlichen Unterhaltskosten für diese Einrichtungen werden von den Gemeinden übernommen; die vom Bund geleisteten Pauschalbeiträge zum Unterhalt bleiben vorbehalten.
 
-<sup>3</sup> Für die Benützung der Kommandoeinrichtungen durch die Einsatzkompanien wird eine Entschädigung entrichtet.
+<sup>3</sup> Für die Benützung der Kommandoeinrichtungen durch die Kompanien und die Führungsstäbe wird eine Entschädigung entrichtet.
 
 ###### Art. 26 Rettungsmaterial
 
@@ -299,6 +315,19 @@ beschliesst:
 | 06.12.2012 | Art. 31 | aufgehoben | 01.01.2013 | 2012_119 |
 | 06.12.2012 | Art. 32 | aufgehoben | 01.01.2013 | 2012_119 |
 | 06.12.2012 | Art. 33 | aufgehoben | 01.01.2013 | 2012_119 |
+| 18.12.2024 | Art. 6 | aufgehoben | 01.07.2025 | 2024_110 |
+| 18.12.2024 | Art. 6a | eingefügt | 01.07.2025 | 2024_110 |
+| 18.12.2024 | Art. 6b | eingefügt | 01.07.2025 | 2024_110 |
+| 18.12.2024 | Art. 10 Abs. 1 | geändert | 01.07.2025 | 2024_110 |
+| 18.12.2024 | Art. 14 Abs. 1 | geändert | 01.07.2025 | 2024_110 |
+| 18.12.2024 | Art. 15 Abs. 2a | eingefügt | 01.07.2025 | 2024_110 |
+| 18.12.2024 | Art. 15 Abs. 2b | eingefügt | 01.07.2025 | 2024_110 |
+| 18.12.2024 | Art. 15 Abs. 3 | geändert | 01.07.2025 | 2024_110 |
+| 18.12.2024 | Art. 15 Abs. 4 | eingefügt | 01.07.2025 | 2024_110 |
+| 18.12.2024 | Art. 23 Abs. 1, a) | geändert | 01.07.2025 | 2024_110 |
+| 18.12.2024 | Art. 23 Abs. 2, e) | eingefügt | 01.07.2025 | 2024_110 |
+| 18.12.2024 | Art. 23 Abs. 3 | geändert | 01.07.2025 | 2024_110 |
+| 18.12.2024 | Art. 25 Abs. 3 | geändert | 01.07.2025 | 2024_110 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -307,23 +336,36 @@ beschliesst:
 | Erlass | Grunderlass | 23.03.2004 | 01.01.2004 | 2004_041 |
 | Art. 3 | aufgehoben | 06.12.2012 | 01.01.2013 | 2012_119 |
 | Art. 6 | geändert | 06.12.2012 | 01.01.2013 | 2012_119 |
+| Art. 6 | aufgehoben | 18.12.2024 | 01.07.2025 | 2024_110 |
+| Art. 6a | eingefügt | 18.12.2024 | 01.07.2025 | 2024_110 |
+| Art. 6b | eingefügt | 18.12.2024 | 01.07.2025 | 2024_110 |
 | Art. 7 | aufgehoben | 06.12.2012 | 01.01.2013 | 2012_119 |
 | Art. 8 | aufgehoben | 06.12.2012 | 01.01.2013 | 2012_119 |
 | Art. 9 | aufgehoben | 06.12.2012 | 01.01.2013 | 2012_119 |
 | Art. 10 | geändert | 06.12.2012 | 01.01.2013 | 2012_119 |
+| Art. 10 Abs. 1 | geändert | 18.12.2024 | 01.07.2025 | 2024_110 |
 | Art. 12 | geändert | 06.12.2012 | 01.01.2013 | 2012_119 |
 | Art. 13 | geändert | 06.12.2012 | 01.01.2013 | 2012_119 |
 | Art. 14 | geändert | 06.12.2012 | 01.01.2013 | 2012_119 |
+| Art. 14 Abs. 1 | geändert | 18.12.2024 | 01.07.2025 | 2024_110 |
 | Art. 15 | geändert | 06.12.2012 | 01.01.2013 | 2012_119 |
+| Art. 15 Abs. 2a | eingefügt | 18.12.2024 | 01.07.2025 | 2024_110 |
+| Art. 15 Abs. 2b | eingefügt | 18.12.2024 | 01.07.2025 | 2024_110 |
+| Art. 15 Abs. 3 | geändert | 18.12.2024 | 01.07.2025 | 2024_110 |
+| Art. 15 Abs. 4 | eingefügt | 18.12.2024 | 01.07.2025 | 2024_110 |
 | Art. 16 | geändert | 06.12.2012 | 01.01.2013 | 2012_119 |
 | Art. 18 | geändert | 06.12.2012 | 01.01.2013 | 2012_119 |
 | Art. 21 | geändert | 06.12.2012 | 01.01.2013 | 2012_119 |
 | Art. 23 | geändert | 16.11.2009 | 01.01.2011 | 2009_123 |
 | Art. 23 | geändert | 29.06.2010 | 01.07.2010 | 2010_075 |
 | Art. 23 | geändert | 06.12.2012 | 01.01.2013 | 2012_119 |
+| Art. 23 Abs. 1, a) | geändert | 18.12.2024 | 01.07.2025 | 2024_110 |
+| Art. 23 Abs. 2, e) | eingefügt | 18.12.2024 | 01.07.2025 | 2024_110 |
+| Art. 23 Abs. 3 | geändert | 18.12.2024 | 01.07.2025 | 2024_110 |
 | Art. 24a | eingefügt | 06.12.2012 | 01.01.2013 | 2012_119 |
 | Art. 24b | eingefügt | 06.12.2012 | 01.01.2013 | 2012_119 |
 | Art. 25 | geändert | 06.12.2012 | 01.01.2013 | 2012_119 |
+| Art. 25 Abs. 3 | geändert | 18.12.2024 | 01.07.2025 | 2024_110 |
 | Art. 26 | geändert | 06.12.2012 | 01.01.2013 | 2012_119 |
 | Art. 27 | aufgehoben | 06.12.2012 | 01.01.2013 | 2012_119 |
 | Art. 28 | geändert | 06.12.2012 | 01.01.2013 | 2012_119 |
@@ -333,5 +375,5 @@ beschliesst:
 | Art. 32 | aufgehoben | 06.12.2012 | 01.01.2013 | 2012_119 |
 | Art. 33 | aufgehoben | 06.12.2012 | 01.01.2013 | 2012_119 |
 
-[^1]: Heute: Amt für Bevölkerungsschutz und Militär.
+[^1]: Heute: Amt für zivile Sicherheit und Militär
 [^2]: Heute: Sicherheits-, Justiz- und Sportdirektion.

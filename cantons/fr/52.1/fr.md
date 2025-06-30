@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "52.1"
 title: "Gesetz über den Zivilschutz"
 lang: "fr"
-version: "2013-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/52.1/versions/7190/show_as_json"
+version: "2025-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/52.1/versions/8156/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4716"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi sur la protection civile
 
 (LPCi)
 
-du 23.03.2004 (version entrée en vigueur le 01.01.2013)
+du 23.03.2004 (version entrée en vigueur le 01.07.2025)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -53,17 +53,26 @@ Décrète:
 
 # 2 Formations et personnes astreintes
 
-###### Art. 6 Compagnies d'intervention
+###### Art. 6 …
 
-<sup>1</sup> Les tâches en matière de protection civile sont remplies, pour les régions de protection civile, par les formations suivantes:
+###### Art. 6a Gouvernance et découpage institutionnel
 
-- a) la compagnie d'intervention Centre (région de protection civile: districts de la Sarine et de la Singine);
-- b) la compagnie d'intervention Nord (région de protection civile: districts du Lac et de la Broye);
-- c) la compagnie d'intervention Sud (région de protection civile: districts de la Gruyère, de la Glâne et de la Veveyse).
+<sup>1</sup> La protection civile est organisée et conduite par l'Etat.
 
-<sup>2</sup> La compagnie d'intervention Centre agit comme détachement de première intervention sur l'ensemble du territoire cantonal.
+<sup>2</sup> L'emplacement de ses infrastructures doit lui permettre d'intervenir sur l'ensemble du territoire cantonal avec l'efficacité nécessaire à l'accomplissement de ses tâches.
 
-<sup>3</sup> L'autorité cantonale compétente nomme les commandants et commandantes et les cadres des compagnies d'intervention.
+<sup>3</sup> Le découpage territorial est basé sur le profil de prestations attendues afin:
+
+- a) de parer aux risques déterminés;
+- b) d'appuyer les partenaires de la protection de la population actifs dans le domaine de la sécurité, des secours et du sauvetage.
+
+###### Art. 6b Organisation opérationnelle de la protection civile
+
+<sup>1</sup> La protection civile revêt une structure régimentaire composée:
+
+- a) de l'état-major cantonal;
+- b) d'un bataillon d'état-major de protection civile;
+- c) de trois bataillons de protection civile régionaux.
 
 ###### Art. 7 …
 
@@ -73,7 +82,7 @@ Décrète:
 
 ###### Art. 10 Personnes astreintes – Incorporation
 
-<sup>1</sup> L'autorité cantonale compétente incorpore les personnes astreintes à la protection civile dans les compagnies d'intervention. Elle tient compte, à cet effet:
+<sup>1</sup> L'autorité cantonale compétente incorpore les personnes astreintes à la protection civile dans les compagnies et les états-majors. Elle tient compte, à cet effet:
 
 - a) de la fonction de base attribuée;
 - b) des besoins en effectifs;
@@ -108,7 +117,7 @@ Décrète:
 
 ###### Art. 14 Engagement
 
-<sup>1</sup> Les compagnies d'intervention sont mises sur pied par l'autorité cantonale compétente, à la demande des organes prévus par la législation sur la protection de la population.
+<sup>1</sup> Les compagnies et les états-majors sont mis sur pied par l'autorité cantonale compétente, à la demande des organes prévus par la législation sur la protection de la population.
 
 <sup>2</sup> Le personnel de réserve est mis sur pied par le Conseil d'Etat.
 
@@ -120,7 +129,13 @@ Décrète:
 
 <sup>2</sup> …
 
-<sup>3</sup> Les compagnies d'intervention contrôlent périodiquement, mais au moins tous les dix ans, les abris et les installations de commandement ainsi que le matériel équipant ces installations.
+<sup>2a</sup> Les propriétaires d'abris annoncent aux services communaux compétents la réalisation d'abris en vue de leur contrôle final.
+
+<sup>2b</sup> Les communes procèdent au contrôle final des abris et l'annoncent au service en charge de la protection civile[^1] (ci-après: le Service), afin de rendre ces places protégées disponibles pour l'attribution primaire.
+
+<sup>3</sup> Le Service organise le contrôle périodique des abris et des installations de commandement ainsi que du matériel équipant ces installations.
+
+<sup>4</sup> Sur demande du Service, et sous la forme requise par ce dernier, les communes sont tenues de fournir les informations nécessaires à l'organisation du contrôle périodique.
 
 ###### Art. 16 Abris privés communs
 
@@ -166,7 +181,7 @@ Décrète:
 
 <sup>1</sup> L'Etat prend en charge les frais suivants:
 
-- a) les frais du service cantonal chargé de la protection civile[^1];
+- a) les frais du Service;
 - b) les frais d'équipement personnel ainsi que les frais d'achat et d'exploitation des véhicules.
 
 <sup>2</sup> Les frais suivants sont répartis entre les communes et l'Etat à raison de 50 % à la charge des communes et de 50 % à la charge de l'Etat:
@@ -174,9 +189,10 @@ Décrète:
 - a) …
 - b) les frais d'instruction, y compris ceux du personnel instructeur;
 - c) l'indemnisation des commandants et commandantes des compagnies d'intervention ainsi que l'indemnisation des communes pour l'utilisation de leurs installations par les compagnies d'intervention;
-- d) les frais d'exploitation des systèmes d'alarme.
+- d) les frais d'exploitation des systèmes d'alarme;
+- e) les frais d'intervention y compris ceux du personnel planifiant et conduisant les interventions.
 
-<sup>3</sup> Le Conseil d'Etat précise la notion de frais d'instruction au sens de la lettre b de l'alinéa 2 ci-dessus.
+<sup>3</sup> Le Conseil d'Etat précise la notion de frais d'instruction et de frais d'intervention au sens des lettres b et e de l'alinéa 2 ci-dessus.
 
 <sup>4</sup> La part des frais à la charge de l'ensemble des communes est répartie entre elles selon le chiffre de la population dite légale.
 
@@ -211,7 +227,7 @@ Décrète:
 
 <sup>2</sup> Les frais de l'entretien ordinaire de ces installations sont à la charge des communes, sous réserve des indemnités forfaitaires d'entretien versées par la Confédération.
 
-<sup>3</sup> L'utilisation, par les compagnies d'intervention, des installations de commandement est sujette à indemnisation.
+<sup>3</sup> L'utilisation, par les compagnies et les états-majors, des installations de commandement est sujette à indemnisation.
 
 ###### Art. 26 Matériel de sauvetage
 
@@ -299,6 +315,19 @@ Décrète:
 | 06.12.2012 | Art. 31 | abrogé | 01.01.2013 | 2012_119 |
 | 06.12.2012 | Art. 32 | abrogé | 01.01.2013 | 2012_119 |
 | 06.12.2012 | Art. 33 | abrogé | 01.01.2013 | 2012_119 |
+| 18.12.2024 | Art. 6 | abrogé | 01.07.2025 | 2024_110 |
+| 18.12.2024 | Art. 6a | introduit | 01.07.2025 | 2024_110 |
+| 18.12.2024 | Art. 6b | introduit | 01.07.2025 | 2024_110 |
+| 18.12.2024 | Art. 10 al. 1 | modifié | 01.07.2025 | 2024_110 |
+| 18.12.2024 | Art. 14 al. 1 | modifié | 01.07.2025 | 2024_110 |
+| 18.12.2024 | Art. 15 al. 2a | introduit | 01.07.2025 | 2024_110 |
+| 18.12.2024 | Art. 15 al. 2b | introduit | 01.07.2025 | 2024_110 |
+| 18.12.2024 | Art. 15 al. 3 | modifié | 01.07.2025 | 2024_110 |
+| 18.12.2024 | Art. 15 al. 4 | introduit | 01.07.2025 | 2024_110 |
+| 18.12.2024 | Art. 23 al. 1, a) | modifié | 01.07.2025 | 2024_110 |
+| 18.12.2024 | Art. 23 al. 2, e) | introduit | 01.07.2025 | 2024_110 |
+| 18.12.2024 | Art. 23 al. 3 | modifié | 01.07.2025 | 2024_110 |
+| 18.12.2024 | Art. 25 al. 3 | modifié | 01.07.2025 | 2024_110 |
 
 # Tableau des modifications – Par article
 
@@ -307,23 +336,36 @@ Décrète:
 | Acte | acte de base | 23.03.2004 | 01.01.2004 | 2004_041 |
 | Art. 3 | abrogé | 06.12.2012 | 01.01.2013 | 2012_119 |
 | Art. 6 | modifié | 06.12.2012 | 01.01.2013 | 2012_119 |
+| Art. 6 | abrogé | 18.12.2024 | 01.07.2025 | 2024_110 |
+| Art. 6a | introduit | 18.12.2024 | 01.07.2025 | 2024_110 |
+| Art. 6b | introduit | 18.12.2024 | 01.07.2025 | 2024_110 |
 | Art. 7 | abrogé | 06.12.2012 | 01.01.2013 | 2012_119 |
 | Art. 8 | abrogé | 06.12.2012 | 01.01.2013 | 2012_119 |
 | Art. 9 | abrogé | 06.12.2012 | 01.01.2013 | 2012_119 |
 | Art. 10 | modifié | 06.12.2012 | 01.01.2013 | 2012_119 |
+| Art. 10 al. 1 | modifié | 18.12.2024 | 01.07.2025 | 2024_110 |
 | Art. 12 | modifié | 06.12.2012 | 01.01.2013 | 2012_119 |
 | Art. 13 | modifié | 06.12.2012 | 01.01.2013 | 2012_119 |
 | Art. 14 | modifié | 06.12.2012 | 01.01.2013 | 2012_119 |
+| Art. 14 al. 1 | modifié | 18.12.2024 | 01.07.2025 | 2024_110 |
 | Art. 15 | modifié | 06.12.2012 | 01.01.2013 | 2012_119 |
+| Art. 15 al. 2a | introduit | 18.12.2024 | 01.07.2025 | 2024_110 |
+| Art. 15 al. 2b | introduit | 18.12.2024 | 01.07.2025 | 2024_110 |
+| Art. 15 al. 3 | modifié | 18.12.2024 | 01.07.2025 | 2024_110 |
+| Art. 15 al. 4 | introduit | 18.12.2024 | 01.07.2025 | 2024_110 |
 | Art. 16 | modifié | 06.12.2012 | 01.01.2013 | 2012_119 |
 | Art. 18 | modifié | 06.12.2012 | 01.01.2013 | 2012_119 |
 | Art. 21 | modifié | 06.12.2012 | 01.01.2013 | 2012_119 |
 | Art. 23 | modifié | 16.11.2009 | 01.01.2011 | 2009_123 |
 | Art. 23 | modifié | 29.06.2010 | 01.07.2010 | 2010_075 |
 | Art. 23 | modifié | 06.12.2012 | 01.01.2013 | 2012_119 |
+| Art. 23 al. 1, a) | modifié | 18.12.2024 | 01.07.2025 | 2024_110 |
+| Art. 23 al. 2, e) | introduit | 18.12.2024 | 01.07.2025 | 2024_110 |
+| Art. 23 al. 3 | modifié | 18.12.2024 | 01.07.2025 | 2024_110 |
 | Art. 24a | introduit | 06.12.2012 | 01.01.2013 | 2012_119 |
 | Art. 24b | introduit | 06.12.2012 | 01.01.2013 | 2012_119 |
 | Art. 25 | modifié | 06.12.2012 | 01.01.2013 | 2012_119 |
+| Art. 25 al. 3 | modifié | 18.12.2024 | 01.07.2025 | 2024_110 |
 | Art. 26 | modifié | 06.12.2012 | 01.01.2013 | 2012_119 |
 | Art. 27 | abrogé | 06.12.2012 | 01.01.2013 | 2012_119 |
 | Art. 28 | modifié | 06.12.2012 | 01.01.2013 | 2012_119 |
@@ -333,5 +375,5 @@ Décrète:
 | Art. 32 | abrogé | 06.12.2012 | 01.01.2013 | 2012_119 |
 | Art. 33 | abrogé | 06.12.2012 | 01.01.2013 | 2012_119 |
 
-[^1]: Actuellement: Service de la protection de la population et des affaires militaires.
+[^1]: Actuellement: le Service de la sécurité civile et militaire
 [^2]: Actuellement: Direction de la sécurité, de la justice et du sport.
