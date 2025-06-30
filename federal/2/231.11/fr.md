@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/1821_1821_1821"
 title: "Ordonnance du 26 avril 1993 sur le droit d'auteur et les droits voisins (Ordonnance sur le droit d'auteur, ODAu)"
 short: "ODAu"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1821_1821_1821/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-1993-1821_1821_1821-20220101-fr-xml-10.xml"
+version: "2025-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1821_1821_1821/20250701/fr/xml/fedlex-data-admin-ch-eli-cc-1993-1821_1821_1821-20250701-fr-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur le droit d’auteur et les droits voisins
 
 (Ordonnance sur le droit d’auteur, ODAu)
 
-du 26 avril 1993 (État le 1<sup>er</sup> janvier 2022)
+du 26 avril 1993 (État le 1<sup>er</sup> juillet 2025)
 
 Le Conseil fédéral suisse,
 
@@ -173,13 +173,9 @@ Dans la mesure où la présente ordonnance ne contient pas de règle particuliè
 
 # Chapitre 1a[^19] Observatoire des mesures techniques
 
-###### Art. 16e Organisation
+###### Art. 16e[^20] Organisation
 
-<sup>1</sup> L’Institut Fédéral de la Propriété Intellectuelle assume les tâches de l’observatoire au sens de l’art. 39*b*, al. 1, LDA.[^20]
-
-<sup>2</sup> et <sup>3</sup> …[^21]
-
-<sup>4</sup> L’observatoire ne prélève pas de taxes pour ses activités.
+L’Institut Fédéral de la Propriété Intellectuelle (IPI) exécute les tâches de l’observatoire des mesures techniques conformément à l’art. 39*b*, al. 1, LDA.
 
 ###### Art. 16f Accomplissement des tâches
 
@@ -187,7 +183,7 @@ Dans la mesure où la présente ordonnance ne contient pas de règle particuliè
 
 <sup>2</sup> S’il constate de tels indices, il s’efforce, en tant que médiateur (art. 39*b*, al. 1, let. b, LDA), de parvenir à un règlement amiable avec les parties concernées.
 
-<sup>3</sup> Il n’a pas le pouvoir de prendre des décisions, ni de donner des instructions.[^22]
+<sup>3</sup> Il n’a pas le pouvoir de prendre des décisions, ni de donner des instructions.[^21]
 
 <sup>4</sup> Pour exercer ses attributions, il peut aussi faire appel à des mandataires qui ne font pas partie de l’Administration fédérale; ces personnes sont tenues au secret.
 
@@ -216,65 +212,98 @@ L’utilisation licite d’un logiciel en vertu de l’art. 12, al. 2, LDA compr
 
 # Chapitre 2a …
 
-###### Art. 17a[^23]
+###### Art. 17a[^22]
 
-# Chapitre 3 Intervention de l’Office fédéral de la douane et de la sécurité des frontières[^24]
+# Chapitre 3[^23] Interventions lors de l’introduction de produits sur le territoire douanier ou de leur acheminement hors de celui-ci
 
-###### Art. 18[^25] Domaine d’application
+###### Art. 18 Domaine d’application
 
-L’Office fédéral de la douane et de la sécurité des frontières (OFDF) est habilité à intervenir en cas d’introduction sur le territoire douanier suisse et de sortie dudit territoire de produits lorsqu’il y a lieu de soupçonner que la mise en circulation de ces produits contrevient à la législation suisse régissant le droit d’auteur ou les droits voisins.
+Le présent chapitre régit les interventions lors de l’introduction de produits sur le territoire douanier ou de leur acheminement hors de celui-ci lorsqu’il y a lieu de soupçonner que leur mise en circulation contrevient à la législation en vigueur en Suisse dans le domaine du droit d’auteur ou des droits voisins.
 
-###### Art. 19 Demande d’intervention
+###### Art. 18a Petit envoi
 
-<sup>1</sup> Le titulaire des droits d’auteur ou des droits voisins, ou le preneur de licence ayant qualité pour agir (requérant) doit présenter la demande d’intervention à la Direction générale des douanes.[^26]
+Un petit envoi est un envoi qui contient trois unités au maximum et dont le poids brut est inférieur à cinq kilogrammes.
 
-<sup>1bis</sup> La Direction générale des douanes douanes rend sa décision sur la demande au plus tard 40 jours après réception de l’intégralité des pièces justificatives.[^27]
+###### Art. 18b Demande d’intervention
 
-<sup>2</sup> La demande est valable deux ans à moins qu’elle ait été déposée pour une période plus courte. Elle peut être renouvelée.
+<sup>1</sup> Le titulaire des droits d’auteur ou des droits voisins, ou le preneur de licence ayant qualité pour agir (requérant), doit présenter la demande d’intervention à l’Office fédéral de la douane et de la sécurité des frontières (OFDF).
 
-###### Art. 20 Rétention
+<sup>2</sup> L’OFDF rend sa décision sur la demande au plus tard 40 jours après réception de tous les documents requis.
 
-<sup>1</sup> Lorsque le bureau de douane retient des produits, il en assume la garde moyennant le paiement d’une taxe ou confie cette tâche à un tiers aux frais du requérant.
+<sup>3</sup> Une fois approuvée, la demande est valable deux ans, à moins qu’elle ne spécifie une durée de validité plus courte. Elle peut être renouvelée.
 
-<sup>2</sup> Il transmet au requérant le nom et l’adresse du déclarant, du possesseur ou du propriétaire, une description précise et la quantité des produits retenus ainsi que le nom de l’expéditeur en Suisse ou à l’étranger desdits produits.[^28]
+###### Art. 19 Rétention des produits
 
-<sup>3</sup> Lorsqu’il est établi, avant l’échéance des délais prévus à l’art. 77, al. 2 et 2<sup>bis</sup>[^29], LDA, que le requérant n’est pas à même d’obtenir des mesures provisionnelles, les produits sont immédiatement libérés.[^30]
+<sup>1</sup> Lorsque l’OFDF retient des produits, il les garde en dépôt contre perception d’un émolument ou il les entrepose chez un tiers aux frais du requérant.
 
-###### Art. 20a[^31] Échantillons
+<sup>2</sup> Il communique au requérant le nom et l’adresse du déclarant, du possesseur ou du propriétaire, lui transmet une description précise des produits retenus et l’informe de la quantité et de l’expéditeur desdits produits.
 
-<sup>1</sup> Le requérant peut présenter une demande pour solliciter la remise ou l’envoi d’échantillons à des fins d’examen ou l’inspection des produits retenus. Au lieu d’échantillons, l’OFDF peut aussi lui remettre des photographies desdits produits si elles lui permettent d’effectuer cet examen.
+<sup>3</sup> S’il s’agit d’un petit envoi et que celui-ci a été détruit dans le cadre de la procédure simplifiée, l’OFDF informe le requérant de la quantité, de la nature et de l’expéditeur des produits détruits.
 
-<sup>2</sup> Le requérant peut présenter cette demande à la Direction générale des douanes en même temps que la demande d’intervention ou, pendant la rétention des produits, directement au bureau de douane qui retient les produits.
+<sup>4</sup> S’il s’avère, avant l’échéance du délai visé à l’art. 77, al. 3 ou 4, LDA, que le requérant ne pourra pas obtenir de mesures provisionnelles, les produits sont libérés sans délai.
 
-###### Art. 20b[^32] Protection des secrets de fabrication et d’affaires
+###### Art. 20 Délégation de la compétence pour les petits envois
 
-<sup>1</sup> L’OFDF informe le déclarant, le possesseur ou le propriétaire des produits de la possibilité de refuser le prélèvement d’échantillons sur présentation d’une demande motivée. Il lui impartit un délai raisonnable pour présenter cette demande.
+<sup>1</sup> Lorsqu’il s’agit d’un petit envoi, l’OFDF confie la responsabilité de l’exécution de la procédure à l’IPI et remet les produits retenus soit à ce dernier, soit à un tiers désigné par l’IPI pour qu’il les garde en dépôt.
 
-<sup>2</sup> Si l’OFDF autorise le requérant à inspecter les produits retenus, il tient compte, pour fixer le moment de l’inspection, de manière appropriée des intérêts du requérant, d’une part, et de ceux du déclarant, du possesseur ou du propriétaire, d’autre part.
+<sup>2</sup> Si l’IPI est le requérant, l’OFDF reste compétent.
 
-###### Art. 20c[^33] Conservation des moyens de preuve en cas de destruction des produits
+###### Art. 20a Spécimens ou échantillons
 
-<sup>1</sup> L’OFDF conserve les échantillons prélevés durant un an à compter de la communication adressée au déclarant, au possesseur ou au propriétaire conformément à l’art. 77, al. 1, LDA. Après expiration de ce délai, il invite le déclarant, le possesseur ou le propriétaire à reprendre possession des échantillons ou à supporter les frais pour la poursuite de leur conservation. Si le déclarant, le possesseur ou le propriétaire ne donne pas suite à cette invitation ou s’il ne fait pas connaître sa décision dans les 30 jours, l’OFDF détruit les échantillons.
+<sup>1</sup> Le requérant peut présenter une demande pour solliciter soit la remise ou l’envoi de spécimens ou d’échantillons à des fins d’examen, soit l’inspection des produits.
 
-<sup>2</sup> Au lieu de prélever des échantillons, l’OFDF peut faire des photographies des produits détruits pour autant que cette mesure permette de garantir la conservation des moyens de preuve.
+<sup>2</sup> Au lieu de spécimens ou d’échantillons, l’OFDF peut aussi remettre au requérant des photographies des produits retenus si elles lui permettent d’effectuer cet examen.
 
-###### Art. 21[^34] Émoluments
+<sup>3</sup> Le requérant peut présenter cette demande à l’OFDF en même temps que la demande d’intervention ou, pendant que les produits sont retenus, directement à l’autorité compétente.
 
-Les émoluments perçus pour l’intervention de l’OFDF sont fixés dans l’ordonnance du 4 avril 2007 sur les émoluments de l’ Office fédéral de la douane et de la sécurité des frontières[^35].
+###### Art. 20b Protection des secrets de fabrication ou d’affaires
+
+<sup>1</sup> Le déclarant, le possesseur ou le propriétaire des produits peut demander à l’OFDF de s’opposer au prélèvement de spécimens ou d’échantillons. La demande doit être motivée.
+
+<sup>2</sup> L’OFDF informe le déclarant, le possesseur ou le propriétaire des produits de la possibilité prévue à l’al. 1 et lui impartit un délai raisonnable.
+
+<sup>3</sup> Si l’OFDF autorise le requérant à inspecter les produits retenus, il fixe la date en prenant en considération de manière appropriée les intérêts du requérant, d’une part, et ceux du déclarant, du possesseur ou du propriétaire, d’autre part.
+
+###### Art. 20c Conservation des moyens de preuve en cas de destruction des produits
+
+<sup>1</sup> L’OFDF conserve les spécimens ou les échantillons prélevés durant un an à compter du moment où il a informé le déclarant, le possesseur ou le propriétaire de la rétention des produits. Au terme de ce délai, il invite le déclarant, le possesseur ou le propriétaire à reprendre possession des spécimens ou des échantillons ou à supporter les frais engendrés par leur conservation. Si le déclarant, le possesseur ou le propriétaire ne donne pas suite à cette invitation ou s’il ne fait pas connaître sa décision dans les 30 jours, l’OFDF détruit les spécimens ou les échantillons.
+
+<sup>2</sup> Au lieu de prélever des spécimens ou des échantillons, l’OFDF peut faire des photographies des produits détruits pour autant que cette mesure permette de garantir la conservation des moyens de preuve.
+
+###### Art. 20d Traitement, communication et conservation des données personnelles ou des données concernant des personnes morales
+
+<sup>1</sup>
+
+Les autorités chargées de l’exécution des interventions sont autorisées à traiter les données ci-après personnelles ou concernant les personnes morales des personnes concernées par l’introduction de produits sur le territoire douanier ou par leur acheminement hors de celui-ci, aux fins visées aux art. 75 à 77*h*<sup>bis</sup> LDA, en particulier en relation avec le traitement de demandes d’intervention, le signalement d’envois suspects, la rétention ou la destruction de produits ainsi que le prélèvement ou l’envoi de spécimens ou d’échantillons:
+
+- a. les informations du requérant, de l’expéditeur, du déclarant, du possesseur ou du propriétaire des produits, en particulier son nom et son prénom ou la raison sociale ainsi que l’adresse;
+- b. les indications et documents relatifs aux demandes visées à l’art. 76 LDA;
+- c. les indications et documents relatifs aux produits retenus visés à l’art. 77 LDA;
+- d. les indications et documents relatifs à la demande d’intervention, y compris la rétention et la destruction des produits ainsi que le prélèvement et l’envoi de spécimens et d’échantillons.
+
+<sup>2</sup> Lorsque l’exécution de la procédure relève de la compétence de l’IPI, l’OFDF lui communique les données requises visées à l’al. 1.
+
+<sup>3</sup> Les autorités chargées de l’exécution des interventions sont autorisées à conserver les données aussi longtemps que l’exige la finalité du traitement, mais au maximum pendant les cinq ans qui suivent l’expiration de la durée de validité de la demande d’intervention ou l’intervention.
+
+###### Art. 21 Émoluments et taxes
+
+<sup>1</sup> Les émoluments perçus pour l’intervention de l’OFDF sont fixés dans l’ordonnance du 4 avril 2007 sur les émoluments de l’Office fédéral de la douane et de la sécurité des frontières[^24].
+
+<sup>2</sup> Lorsque l’exécution de la procédure relève de la compétence de l’IPI, les taxes perçues sont celles qui sont fixées dans l’ordonnance de l’IPI du 14 juin 2016 sur les taxes[^25].
 
 # Chapitre 4 …
 
-###### Art. 21a à 21f[^36]
+###### Art. 21a à 21f[^26]
 
-# Chapitre 5[^37] Dispositions finales
+# Chapitre 5[^27] Dispositions finales
 
 ###### Art. 22 Abrogation du droit en vigueur
 
 Sont abrogés:
 
-- a. le règlement d’exécution du 7 février 1941 de la loi fédérale concernant la perception de droits d’auteur[^38];
-- b. l’ordonnance du DFJP du 8 avril 1982 concernant l’octroi d’autorisations pour la perception de droits d’auteur[^39];
-- c. le règlement du 22 mai 1958 de la Commission arbitrale fédérale en matière de perception de droits d’auteur[^40].
+- a. le règlement d’exécution du 7 février 1941 de la loi fédérale concernant la perception de droits d’auteur[^28];
+- b. l’ordonnance du DFJP du 8 avril 1982 concernant l’octroi d’autorisations pour la perception de droits d’auteur[^29];
+- c. le règlement du 22 mai 1958 de la Commission arbitrale fédérale en matière de perception de droits d’auteur[^30].
 
 ###### Art. 23 Entrée en vigueur
 
@@ -284,7 +313,7 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> juillet 1993.
 [^2]: RS 172.010.31
 [^3]: RS 172.010
 [^4]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2427).
-[^5]: [RO 1996 1651, 2000 1157, 2008 5949 ch. II. RO 2009 6137 ch. II 1]. Voir actuellement l’art. 8a ss de l’O du 25 nov. 1998 sur l’organisation du gouvernement et de l’administration (RS 172.010.1).
+[^5]: [RO 1996 1651; 2000 1157; 2008 5949 ch. II. RO 2009 6137 ch. II 1]. Voir actuellement l’art. 8a ss de l’O du 25 nov. 1998 sur l’organisation du gouvernement et de l’administration (RS 172.010.1).
 [^6]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2427).
 [^7]: Nouvelle teneur selon le ch. I de l’O du 25 oct. 1995, en vigueur depuis le 1er janv. 1996 (RO 1995 5152).
 [^8]: Introduit par le ch. I de l’O du 25 oct. 1995 (RO 1995 5152). Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2427).
@@ -299,24 +328,14 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> juillet 1993.
 [^17]: RS 172.041.0
 [^18]: RS 172.041.1
 [^19]: Introduit par le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2427).
-[^20]: Nouvelle teneur selon le ch. I de l’O du 29 sept. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6213).
-[^21]: Abrogés par le ch. I de l’O du 29 sept. 2017, avec effet au 1er janv. 2018 (RO 2017 6213).
-[^22]: Nouvelle teneur selon le ch. I de l’O du 29 sept. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6213).
-[^23]: Introduit par le ch. 3 de l’annexe 2 à l’O du 19 nov. 2003 sur l’égalité pour les handicapés (RO 2003 4501). Abrogé par le ch. I de l’O du 21 mai 2008, avec effet au 1er juil. 2008 (RO 2008 2427).
-[^24]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589). Il a été tenu compte de cette mod. dans tout le texte.
-[^25]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2541).
-[^26]: Nouvelle teneur selon le ch. 1 de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2541).
-[^27]: Introduit par le ch. I 1 de l’O du 6 juin 2014 sur la fixation de délais d’ordre dans le domaine de l’Administration fédérale des douanes, en vigueur depuis le 1er sept. 2014 (RO 2014 2051).
-[^28]: Nouvelle teneur selon le ch. 1 de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2541).
-[^29]: Actuellement «al.2 et 3»
-[^30]: Nouvelle teneur selon le ch. I de l’O du 17 mai 1995, en vigueur depuis le 1er juil. 1995 (RO 1995 1778).
-[^31]: Introduit par le ch. 1 de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2541).
-[^32]: Introduit par le ch. 1 de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2541).
-[^33]: Introduit par le ch. 1 de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2541).
-[^34]: Nouvelle teneur selon le ch. 1 de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2541).
-[^35]: RS 631.035
-[^36]: Introduit par le ch. I de l’O du 25 oct. 1995 (RO 1995 5152). Abrogé par le ch. I de l’O du 21 mai 2008, avec effet au 1er juil. 2008 (RO 2008 2427).
-[^37]: Anciennement chap. 4.
-[^38]: [RS 2 827; RO 1956 1802,1978 1692,1982 523]
-[^39]: [RO 1982 525]
-[^40]: [RO 1958 279]
+[^20]: Nouvelle teneur selon le ch. I 1 de l’O du 14 mai 2025 sur l’introduction d’une procédure simplifiée de destruction de petits envois dans le droit de la propriété intellectuelle, en vigueur depuis le 1er juil. 2025 (RO 2025 376).
+[^21]: Nouvelle teneur selon le ch. I de l’O du 29 sept. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6213).
+[^22]: Introduit par le ch. 3 de l’annexe 2 à l’O du 19 nov. 2003 sur l’égalité pour les handicapés (RO 2003 4501). Abrogé par le ch. I de l’O du 21 mai 2008, avec effet au 1er juil. 2008 (RO 2008 2427).
+[^23]: Nouvelle teneur selon le ch. I 1 de l’O du 14 mai 2025 sur l’introduction d’une procédure simplifiée de destruction de petits envois dans le droit de la propriété intellectuelle, en vigueur depuis le 1er juil. 2025 (RO 2025 376).
+[^24]: RS 631.035
+[^25]: RS 232.148
+[^26]: Introduit par le ch. I de l’O du 25 oct. 1995 (RO 1995 5152). Abrogé par le ch. I de l’O du 21 mai 2008, avec effet au 1er juil. 2008 (RO 2008 2427).
+[^27]: Anciennement chap. 4.
+[^28]: [RS 2 827; RO 1956 1802;1978 1692;1982 523]
+[^29]: [RO 1982 525]
+[^30]: [RO 1958 279]

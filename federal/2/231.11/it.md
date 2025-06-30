@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/1821_1821_1821"
 title: "Ordinanza del 26 aprile 1993 sul diritto d'autore e sui diritti di protezione affini (Ordinanza sul diritto d'autore, ODAu)"
 short: "ODAu"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1821_1821_1821/20220101/it/xml/fedlex-data-admin-ch-eli-cc-1993-1821_1821_1821-20220101-it-xml-10.xml"
+version: "2025-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1821_1821_1821/20250701/it/xml/fedlex-data-admin-ch-eli-cc-1993-1821_1821_1821-20250701-it-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sul diritto d’autore e sui diritti di protezione affini
 
 (Ordinanza sul diritto d’autore, ODAu[^1])
 
-del 26 aprile 1993 (Stato 1° gennaio 2022)
+del 26 aprile 1993 (Stato 1° luglio 2025)
 
 Il Consiglio federale svizzero,
 
@@ -173,13 +173,9 @@ Per quanto la presente ordinanza non disponga altrimenti, si applicano le dispos
 
 # Capitolo 1a:[^20] Osservatorio dei provvedimenti tecnici
 
-###### Art. 16e Organizzazione
+###### Art. 16e[^21] Organizzazione
 
-<sup>1</sup> L’Istituto federale della proprietà intellettuale adempie i compiti del servizio secondo l’articolo 39*b* capoverso 1 LDA.[^21]
-
-<sup>2</sup> e <sup>3</sup>...[^22]
-
-<sup>4</sup> Il servizio non riscuote tasse per le attività svolte.
+L’Istituto Federale della Proprietà Intellettuale (IPI) adempie i compiti del servizio secondo l’articolo 39*b* capoverso 1 LDA.
 
 ###### Art. 16f Adempimento dei compiti
 
@@ -187,7 +183,7 @@ Per quanto la presente ordinanza non disponga altrimenti, si applicano le dispos
 
 <sup>2</sup> Qualora rilevi tali indizi, nella sua funzione di organismo di collegamento (art. 39*b* cpv. 1 lett. b LDA) tra gli interessati, il servizio si adopera affinché le parti giungano a una soluzione concertata.
 
-<sup>3</sup> Non dispone della facoltà di prendere decisioni o d’impartire istruzioni.[^23]
+<sup>3</sup> Non dispone della facoltà di prendere decisioni o d’impartire istruzioni.[^22]
 
 <sup>4</sup> Per esercitare le sue funzioni, può far capo a persone esterne all’Amministrazione federale; esse sono tenute al segreto.
 
@@ -216,108 +212,131 @@ L’uso di un programma per computer, ammesso giusta l’articolo 12 capoverso 2
 
 # Capitolo 2a: …
 
-###### Art. 17a[^24]
+###### Art. 17a[^23]
 
-# Capitolo 3: Intervento dell’Ufficio federale della dogana e della sicurezza dei confini[^25]
+# Capitolo 3:[^24] Intervento in caso di introduzione di merci nel territorio doganale o di asportazione di merci dal territorio doganale
 
-###### Art. 18[^26] Campo d’applicazione
+###### Art. 18 Campo d’applicazione
 
-L’Ufficio federale della dogana e della sicurezza dei confini (UDSC) è abilitato a intervenire in caso di introduzione sul territorio doganale o di asportazione da esso di merci in merito alle quali esiste il sospetto che la loro messa in circolazione violi la legislazione vigente in Svizzera in materia di diritto d’autore o dei diritti di protezione affini.
+Il presente capitolo si applica a interventi in caso di introduzione nel territorio doganale o di asportazione dal territorio doganale di merce in merito alla quale esiste il sospetto che la sua messa in circolazione violi la legislazione vigente in Svizzera in materia di diritto d’autore o di diritti di protezione affini.
 
-###### Art. 19 Domanda d’intervento
+###### Art. 18a Piccoli invii
 
-<sup>1</sup> I titolari di diritti d’autore o di diritti di protezione affini o i titolari di una licenza legittimati ad agire (richiedenti) devono presentare la domanda d’intervento alla Direzione generale delle dogane.[^27]
+Per piccolo invio si intende un invio che contiene al massimo tre unità e il cui peso lordo è inferiore a cinque chilogrammi.
 
-1<sup>bis</sup> La Direzione generale delle dogane decide in merito alla domanda al più tardi entro 40 giorni dalla ricezione della documentazione completa.[^28]
+###### Art. 18b Domanda d’intervento
 
-<sup>2</sup> La domanda ha effetto per due anni a meno che, all’atto del deposito, sia stata fissata una durata inferiore. La domanda è rinnovabile.
+<sup>1</sup> I titolari di diritti d’autore o di diritti di protezione affini o i titolari di una licenza legittimati ad agire (richiedenti) devono presentare la domanda d’intervento all’Ufficio federale della dogana e della sicurezza dei confini (UDSC).
 
-###### Art. 20 Ritenzione di prodotti
+<sup>2</sup> L’UDSC decide in merito alla domanda al più tardi entro 40 giorni dalla ricezione della documentazione, non appena ne dispone integralmente.
 
-<sup>1</sup> Se l’ufficio doganale trattiene prodotti, ne assume la custodia dietro pagamento di una tassa oppure li affida a terzi, a spese del richiedente.
+<sup>3</sup> Una volta approvata, la domanda rimane valida per due anni qualora non sia stata presentata per una durata di validità più breve. Può essere rinnovata.
 
-<sup>2</sup> L’Ufficio doganale comunica al richiedente il nome e l’indirizzo del depositante, del detentore o del proprietario, una descrizione precisa, la quantità e il nome del mittente in Svizzera o all’estero della merce ritenuta.[^29]
+###### Art. 19 Ritenzione della merce
 
-<sup>3</sup> Qualora fosse stabilito già prima della scadenza del termine previsto all’articolo 77 capoversi 2 e 2<sup>bis</sup>[^30] LDA che al richiedente non è concesso ottenere provvedimenti cautelari, i prodotti sono sbloccati immediatamente.[^31]
+<sup>1</sup> Se l’UDSC trattiene della merce, la conserva dietro pagamento di un emolumento oppure la affida a terzi per la conservazione a spese del richiedente.
 
-###### Art. 20a[^32] Campioni
+<sup>2</sup> L’UDSC comunica al richiedente il nome e l’indirizzo del dichiarante, detentore o proprietario, una descrizione precisa, la quantità e il nome del mittente della merce ritenuta.
 
-<sup>1</sup> Il richiedente può chiedere la consegna o l’invio di campioni a scopo di esame oppure può chiedere di ispezionare la merce ritenuta. Invece dei campioni può trasmettere al richiedente fotografie della merce ritenuta, se queste ne consentono l’esame.
+<sup>3</sup> Se si tratta di un piccolo invio distrutto secondo la procedura semplificata, l’UDSC informa il richiedente sulla quantità e sulla natura nonché sul mittente della merce distrutta.
 
-<sup>2</sup> La richiesta può essere presentata insieme alla domanda d’intervento alla Direzione generale delle dogane o, durante la ritenzione della merce, direttamente all’ufficio doganale che trattiene la merce.
+<sup>4</sup> Se, già prima della scadenza del termine giusta l’articolo 77 capoverso 3 o 4 LDA, è chiaro che il richiedente non può ottenere provvedimenti cautelari, la merce è svincolata senza indugio.
 
-###### Art. 20b[^33] Tutela dei segreti di fabbricazione e di affari
+###### Art. 20 Delega della competenza per i piccoli invii
 
-<sup>1</sup> L’UDSC informa il depositante, il detentore o il proprietario della merce della possibilità di presentare una richiesta motivata per rifiutare il prelievo di campioni. Per l’inoltro della richiesta esso stabilisce un termine adeguato.
+<sup>1</sup> Se la merce ritenuta costituisce un piccolo invio, l’UDSC incarica l’IPI dell’esecuzione della procedura e consegna la merce a quest’ultimo o a un terzo designato dall’IPI affinché la conservi.
 
-<sup>2</sup> Qualora l’UDSC consenta al richiedente di ispezionare la merce ritenuta, per stabilire il momento dell’esame tiene conto in maniera adeguata degli interessi del richiedente e del depositante, del detentore o del proprietario.
+<sup>2</sup> Se il richiedente è l’IPI, rimane competente l’UDSC.
 
-###### Art. 20c[^34] Conservazione dei mezzi di prova in caso di distruzione della merce
+###### Art. 20a Campioni o modelli
 
-<sup>1</sup> L’UDSC trattiene i campioni prelevati per un periodo di un anno dalla notifica del depositante, del detentore o del proprietario in virtù dell’articolo 77 capoverso 1 LDA. Allo scadere di tale termine l’UDSC invita il depositante, il detentore o il proprietario a prendere in custodia i campioni, oppure ad assumere i costi per la conservazione ulteriore. Qualora il depositante, il detentore o il proprietario non sia disposto a prendere in custodia i campioni oppure ad assumere i costi per la conservazione ulteriore, o se non si esprime entro 30 giorni, l’UDSC distrugge i campioni.
+<sup>1</sup> Il richiedente può chiedere la consegna o l’invio di campioni o modelli a scopo di esame oppure può chiedere di ispezionare la merce ritenuta.
 
-<sup>2</sup> Invece di prelevare campioni essa può fotografare la merce distrutta, a condizione che ciò consenta di garantire la conservazione dei mezzi di prova.
+<sup>2</sup> Invece di campioni o modelli, l’UDSC può trasmettere al richiedente fotografie della merce ritenuta, se queste ne consentono l’esame.
 
-###### Art. 21[^35] Emolumenti
+<sup>3</sup> La richiesta può essere presentata insieme alla domanda d’intervento all’UDSC o, durante la ritenzione della merce, all’autorità competente.
 
-Gli emolumenti per l’intervento dell’UDSC sono retti dall’ordinanza del 4 aprile 2007[^36] sugli emolumenti dell’Ufficio federale della dogana e della sicurezza dei confini.
+###### Art. 20b Tutela dei segreti di fabbricazione e di affari
+
+<sup>1</sup> Il dichiarante, detentore o proprietario della merce può chiedere all’UDSC di rifiutare il prelievo di campioni o modelli. La richiesta va motivata.
+
+<sup>2</sup> L’UDSC informa il dichiarante, detentore o proprietario della merce della possibilità di cui al capoverso 1 e gli concede un termine adeguato.
+
+<sup>3</sup> Qualora consenta al richiedente di ispezionare la merce ritenuta, nel determinare il momento dell’ispezione l’UDSC tiene conto in maniera adeguata degli interessi del richiedente da una parte e di quelli del dichiarante, detentore o proprietario dall’altra.
+
+###### Art. 20c Conservazione dei mezzi di prova in caso di distruzione della merce
+
+<sup>1</sup> L’UDSC conserva i campioni o modelli per un anno dal momento in cui comunica la ritenzione della merce al dichiarante, detentore o proprietario. Allo scadere di tale termine l’UDSC invita il dichiarante, detentore o proprietario a riprendere possesso dei campioni o modelli, oppure ad assumere i costi per l’ulteriore conservazione. Se il dichiarante, detentore o proprietario non ottempera all’invito o non fornisce una risposta entro 30 giorni, l’UDSC distrugge i campioni o modelli.
+
+<sup>2</sup> Invece di prelevare campioni o modelli, l’UDSC può fotografare la merce distrutta, a condizione che ciò consenta di garantire la conservazione dei mezzi di prova.
+
+###### Art. 20d Trattamento, comunicazione e conservazione di dati personali e di dati concernenti persone giuridiche
+
+<sup>1</sup>
+
+Le autorità competenti per l’esecuzione dell’intervento sono autorizzate a trattare i seguenti dati, personali e concernenti persone giuridiche, delle persone coinvolte nell’introduzione nel territorio doganale o nell’asportazione dal territorio doganale di merce o nell’intervento, per gli scopi di cui agli articoli 75–77*h*<sup>bis</sup> LDA, soprattutto in relazione al trattamento di domande d’intervento, alla notifica di invii sospetti, alla ritenzione o alla distruzione di merce nonché al prelievo o invio di campioni e modelli:
+
+- a. generalità del richiedente, del mittente, del dichiarante, del detentore o del proprietario della merce, segnatamente il cognome e il nome o la ditta e l’indirizzo;
+- b. indicazioni e documenti relativi alle domande d’intervento di cui all’articolo 76 LDA;
+- c. indicazioni e documenti relativi alla merce ritenuta secondo l’articolo 77 LDA;
+- d. indicazioni e documenti relativi all’intervento, inclusi quelli relativi alla ritenzione e alla distruzione di merce nonché al prelievo e all’invio di campioni e modelli.
+
+<sup>2</sup> Se l’IPI è competente per l’esecuzione della procedura, l’UDSC gli comunica i dati necessari di cui al capoverso 1.
+
+<sup>3</sup> Le autorità competenti possono conservare i dati per il periodo necessario allo scopo del trattamento, ma al massimo per cinque anni dopo la scadenza della durata di validità di una domanda d’intervento o dopo l’intervento.
+
+###### Art. 21 Emolumenti e tasse
+
+<sup>1</sup> Gli emolumenti per l’intervento dell’UDSC sono retti dall’ordinanza del 4 aprile 2007[^25] sugli emolumenti dell’Ufficio federale della dogana e della sicurezza dei confini.
+
+<sup>2</sup> Se l’IPI è competente per l’esecuzione della procedura, le tasse sono rette dall’ordinanza dell’IPI del 14 giugno 2016[^26] sulle tasse.
 
 # Capitolo 4: …
 
-###### Art. 21a a 21f[^37]
+###### Art. 21a a 21f[^27]
 
-# Capitolo 5:[^38] Disposizioni finali
+# Capitolo 5:[^28] Disposizioni finali
 
 ###### Art. 22 Diritto previgente: abrogazione
 
 Sono abrogati:
 
-- a. il regolamento d’esecuzione del 7 febbraio 1941[^39] della legge federale concernente la riscossione dei diritti d’autore;
-- b. l’ordinanza del DFGP dell’8 aprile 1982[^40] concernente la concessione di autorizzazioni per la riscossione di diritti d’autore;
-- c. il regolamento del 22 maggio 1958[^41] concernente la Commissione arbitrale federale per la riscossione di diritti d’autore.
+- a. il regolamento d’esecuzione del 7 febbraio 1941[^29] della legge federale concernente la riscossione dei diritti d’autore;
+- b. l’ordinanza del DFGP dell’8 aprile 1982[^30] concernente la concessione di autorizzazioni per la riscossione di diritti d’autore;
+- c. il regolamento del 22 maggio 1958[^31] concernente la Commissione arbitrale federale per la riscossione di diritti d’autore.
 
 ###### Art. 23 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° luglio 1993.
 
-[^1]: RU 1993 1821 Nuova abbreviazione giusta l’art. 2 let. a dell’O del 10 gen. 1996 che rettifica alcune abbreviazioni di titoli di atti normativi (RU 1996 208).
+[^1]: RU 1993 1821 Nuova abbreviazione giusta l’art. 2 let. a dell’O del 10 gen. 1996 che rettifica alcune abbreviazioni di titoli di atti normativi, in vigore dal 1° feb. 1996 (RU 1996 208).
 [^2]: RS 231.1
 [^3]: RS 172.010.31
 [^4]: RS 172.010
-[^5]: Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2427).
-[^6]: [RU 1996 1651,2000 1157,2008 5949 n.II. RU 2009 6137 n. II 1]. Vedi ora art. 8a ss dell’O del 25 nov. 1998 sull’organizzazione del Governo e dell’Amministrazione (RS 172.010.1).
-[^7]: Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2427).
-[^8]: Nuovo testo giusta il n. I dell’O del 25 ott. 1995, in vigore dal 1° gen. 1996 (RU 1995 5152).
-[^9]: Introdotto dal n. I dell’O del 25 ott. 1995 (RU 1995 5152). Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2427).
-[^10]: Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2427).
-[^11]: Nuovo testo giusta il n. I dell’O del 25 ott. 1995, in vigore dal 1° gen. 1996 (RU 1995 5152).
-[^12]: Abrogato dal n. I dell’O del 25 ott. 1995, con effetto dal 1° gen. 1996 (RU 1995 5152).
-[^13]: Nuovo testo giusta il n. I dell’O del 25 ott. 1995, in vigore dal 1° gen. 1996 (RU 1995 5152).
-[^14]: Nuovo testo giusta il n. I dell’O del 25 ott. 1995, in vigore dal 1° gen. 1996 (RU 1995 5152).
-[^15]: Nuovo testo giusta il n. I dell’O del 25 ott. 1995, in vigore dal 1° gen. 1996 (RU 1995 5152).
-[^16]: Nuovo testo giusta il n. I dell’O del 25 ott. 1995, in vigore dal 1° gen. 1996 (RU 1995 5152).
-[^17]: Introdotta dal n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2427).
+[^5]: Nuovo testo giusta la cifra I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2427).
+[^6]: [RU 1996 1651,2000 1157,2008 5949 cifra II. RU 2009 6137 cifra II 1]. Vedi ora art. 8a ss dell’O del 25 nov. 1998 sull’organizzazione del Governo e dell’Amministrazione (RS 172.010.1).
+[^7]: Nuovo testo giusta la cifra I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2427).
+[^8]: Nuovo testo giusta la cifra I dell’O del 25 ott. 1995, in vigore dal 1° gen. 1996 (RU 1995 5152).
+[^9]: Introdotto dalla cifra I dell’O del 25 ott. 1995 (RU 1995 5152). Nuovo testo giusta la cifra I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2427).
+[^10]: Nuovo testo giusta la cifra I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2427).
+[^11]: Nuovo testo giusta la cifra I dell’O del 25 ott. 1995, in vigore dal 1° gen. 1996 (RU 1995 5152).
+[^12]: Abrogato dalla cifra I dell’O del 25 ott. 1995, con effetto dal 1° gen. 1996 (RU 1995 5152).
+[^13]: Nuovo testo giusta la cifra I dell’O del 25 ott. 1995, in vigore dal 1° gen. 1996 (RU 1995 5152).
+[^14]: Nuovo testo giusta la cifra I dell’O del 25 ott. 1995, in vigore dal 1° gen. 1996 (RU 1995 5152).
+[^15]: Nuovo testo giusta la cifra I dell’O del 25 ott. 1995, in vigore dal 1° gen. 1996 (RU 1995 5152).
+[^16]: Nuovo testo giusta la cifra I dell’O del 25 ott. 1995, in vigore dal 1° gen. 1996 (RU 1995 5152).
+[^17]: Introdotta dalla cifra I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2427).
 [^18]: RS 172.041.0
 [^19]: RS 172.041.1
-[^20]: Introdotto dal n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2427).
-[^21]: Nuovo testo giusta il n. I dell’O del 29 set. 2017, in vigore dal 1° gen. 2018 (RU 2017 6213).
-[^22]: Abrogati dal n. I dell’O del 29 set. 2017, con effetto dal 1° gen. 2018 (RU 2017 6213).
-[^23]: Nuovo testo giusta il n. I dell’O del 29 set. 2017, in vigore dal 1° gen. 2018 (RU 2017 6213).
-[^24]: Introdotto dal n. 3 dell’all. 2 all’O del 19 nov. 2003 sui disabili (RU 2003 4501). Abrogato dal n. I dell’O del 21 mag. 2008, con effetto dal 1° lug. 2008 (RU 2008 2427).
-[^25]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589). Di detta mod. è tenuto conto in tutto il presente testo.
-[^26]: Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2541).
-[^27]: Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2541).
-[^28]: Introdotto dal n. I 1 dell’O del 6 giu. 2014 sui termini ordinatori nell’ambito di competenza dell’Amministrazione federale delle dogane, in vigore dal 1° set. 2014 (RU 2014 2051).
-[^29]: Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2541).
-[^30]: Ora: cpv. 2 e 3.
-[^31]: Nuovo testo giusta il n. I dell’O del 17 mag. 1995, in vigore dal 1° lug. 1995 (RU 1995 1778).
-[^32]: Introdotto dal n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2541).
-[^33]: Introdotto dal n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2541).
-[^34]: Introdotto dal n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2541).
-[^35]: Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2541).
-[^36]: RS 631.035
-[^37]: Introdotto dal n. I dell’O del 25 ott. 1995 (RU 1995 5152). Abrogato dal n. I dell’O del 21 mag. 2008, con effetto dal 1° lug. 2008 (RU 2008 2427).
-[^38]: Originario Cap. 4.
-[^39]: [CS 2 820; RU 1956 1813, 1978 1692, 1982 523]
-[^40]: [RU 1982 525]
-[^41]: [RU 1958 285]
+[^20]: Introdotto dalla cifra I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2427).
+[^21]: Nuovo testo giusta la cifra I n. 1 dell’O del 14 mag. 2025 che introduce una procedura semplificata per la distruzione di piccoli invii nel diritto della proprietà intellettuale, in vigore dal 1° lug. 2025 (RU 2025 376).
+[^22]: Nuovo testo giusta la cifra I dell’O del 29 set. 2017, in vigore dal 1° gen. 2018 (RU 2017 6213).
+[^23]: Introdotto dal n. 3 dell’all. 2 all’O del 19 nov. 2003 sui disabili (RU 2003 4501). Abrogato dalla cifra I dell’O del 21 mag. 2008, con effetto dal 1° lug. 2008 (RU 2008 2427).
+[^24]: Nuovo testo giusta la cifra I n. 1 dell’O del 14 mag. 2025 che introduce una procedura semplificata per la distruzione di piccoli invii nel diritto della proprietà intellettuale, in vigore dal 1° lug. 2025 (RU 2025 376).
+[^25]: RS 631.035
+[^26]: RS 232.148
+[^27]: Introdotto dalla cifra I dell’O del 25 ott. 1995 (RU 1995 5152). Abrogato dalla cifra I dell’O del 21 mag. 2008, con effetto dal 1° lug. 2008 (RU 2008 2427).
+[^28]: Originario Cap. 4.
+[^29]: [CS 2 820; RU 1956 1813, 1978 1692, 1982 523]
+[^30]: [RU 1982 525]
+[^31]: [RU 1958 285]
