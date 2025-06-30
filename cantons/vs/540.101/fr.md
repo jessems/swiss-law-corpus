@@ -3,3846 +3,996 @@ jurisdiction: "VS"
 number: "540.101"
 title: "Verordnung betreffend den Unterhalt, die Reinigung und die Kontrolle der Feuerungs- und Rauchabzugsanlagen"
 lang: "fr"
-version: "2023-07-01"
-source: "https://www.lexfind.ch/tolv/244513/fr"
+version: "2025-07-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/540.101/versions/3497/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19280"
-format: "pdf"
+format: "lexwork"
 ---
 
 540.101
 
-Ordonnance
-concernant l'entretien, le nettoyage et le
-contrôle des installations recevant du feu ou
-des fumées
-du 12.12.2001 (état 01.07.2023)
+Ordonnance<br>concernant l'entretien, le nettoyage et le contrôle des installations recevant du feu ou des fumées
+
+du 12.12.2001 (état 01.07.2025)
 
 Le Conseil d'Etat du canton du Valais
+
 vu l'article 57 alinéa 2 de la Constitution cantonale;
-vu la loi fédérale sur la protection de l'environnement du 7 octobre
-1983 (LPE);
-vu l'ordonnance fédérale sur la protection de l'air du 16 décembre 1985
-(OPair);
-vu la loi sur la protection contre l'incendie et les éléments naturels du 18 no vembre 1977 (LPIEN);
-sur la proposition du département en charge de la sécurité, *
+
+vu la loi fédérale sur la protection de l'environnement du 7 octobre 1983 (LPE);
+
+vu l'ordonnance fédérale sur la protection de l'air du 16 décembre 1985 (OPair);
+
+vu la loi sur la protection contre l'incendie et les éléments naturels du 18 novembre 1977 (LPIEN);
+
+sur la proposition du département en charge de la sécurité, \*
+
 ordonne:
 
-1 Dispositions générales
-Art. 1
+# 1 Dispositions générales
 
-But et champ d'application
+###### Art. 1 But et champ d'application
 
-La présente ordonnance arrête les prescriptions nécessaires concernant
-l'entretien, le nettoyage et le contrôle des installations recevant du feu ou
-des fumées.
-1
+<sup>1</sup> La présente ordonnance arrête les prescriptions nécessaires concernant l'entretien, le nettoyage et le contrôle des installations recevant du feu ou des fumées.
 
-2
+<sup>2</sup> Elle régit, en particulier:
 
-Elle régit, en particulier:
+- a) les différences entre brûleur et canal de fumée;
+- b) l'organisation du service de ramonage;
+- c) \* la possibilité de déléguer les contrôles de combustion à certains corps de métiers spécialisés agréés;
+- d) l'octroi, le retrait des concessions et les nominations des différents intervenants;
+- e) les droits et obligations des concessionnaires, de leur personnel ainsi que du propriétaire et du locataire de l'installation;
+- f) la fréquence du nettoyage et du contrôle ainsi que la suppression des défauts constatés;
+- g) la procédure.
 
-a)
-b)
-c) *
-d)
+<sup>3</sup> Dans la présente ordonnance, toute désignation de personne, de statut, de fonction ou de profession s'applique indifféremment aux femmes et aux hommes. \*
 
-les différences entre brûleur et canal de fumée;
-l'organisation du service de ramonage;
-la possibilité de déléguer les contrôles de combustion à certains corps
-de métiers spécialisés agréés;
-l'octroi, le retrait des concessions et les nominations des différents intervenants;
+###### Art. 2 Surveillance
 
-* Tableaux des modifications à la fin du document
+<sup>1</sup> Le département chargé de la police du feu exerce la surveillance générale sur les activités relevant de l'ordonnance, en particulier à l'égard des concessionnaires. \*
 
-1
+<sup>2</sup> Le département chargé de la protection de l'environnement exerce la surveillance et la délégation des contrôles de combustion. \*
 
-540.101
-e)
-f)
-g)
+# 2 Contrôle, entretien et nettoyage des installations de chauffage
 
-les droits et obligations des concessionnaires, de leur personnel ainsi
-que du propriétaire et du locataire de l'installation;
-la fréquence du nettoyage et du contrôle ainsi que la suppression des
-défauts constatés;
-la procédure.
+###### Art. 3 Service de ramonage
 
-Dans la présente ordonnance, toute désignation de personne, de statut, de
-fonction ou de profession s'applique indifféremment aux femmes et aux
-hommes. *
-3
+<sup>1</sup> Le ramonage constitue un service officiel obligatoire exercé par des concessionnaires et placé sous le contrôle du département chargé de la police du feu, du service chargé de la sécurité civile et militaire par son office cantonal du feu (ci-après: OCF) et, sous réserve de l'article 10 du règlement organisant l'exécution du service de protection contre l'incendie et les éléments naturels, des commissions du feu. \*
 
-Art. 2
+<sup>2</sup> Il a pour but le nettoyage et le contrôle des foyers et des conduits d'évacuation des résidus de combustion ainsi que la limitation du dégagement de fumées, de polluants gazeux provenant des installations de combustion.
 
-Surveillance
+<sup>3</sup> Est considéré comme brûleur, tout appareil assurant le mélange d'un combustible solide, fluide ou pulvérulent et d'un comburant gazeux afin d'en permettre la combustion.
 
-Le département chargé de la police du feu exerce la surveillance générale
-sur les activités relevant de l'ordonnance, en particulier à l'égard des
-concessionnaires. *
-1
+<sup>4</sup> L'entretien des brûleurs n'est pas du ressort du service de ramonage.
 
-Le département chargé de la protection de l'environnement exerce la surveillance et la délégation des contrôles de combustion. *
-2
+<sup>5</sup> Les cheminées, conduits d'évacuation, tuyaux et canaux de raccordement, sont définis par la norme et des directives y relatives de l'association des établissements cantonaux d'assurance contre l'incendie (ci-après: AEAI) en vigueur dans le canton.
 
-2 Contrôle, entretien et nettoyage des installations de chauffage
-Art. 3
+###### Art. 4 Secteurs de ramonage
 
-Service de ramonage
+<sup>1</sup> Le département chargé de la police du feu délimite les secteurs de ramonage. \*
 
-Le ramonage constitue un service officiel obligatoire exercé par des
-concessionnaires et placé sous le contrôle du département chargé de la police du feu, du service chargé de la sécurité civile et militaire par son office
-cantonal du feu (ci-après: OCF) et, sous réserve de l'article 10 du règlement
-organisant l'exécution du service de protection contre l'incendie et les éléments naturels, des commissions du feu. *
-1
+<sup>2</sup> Il nomme, en collaboration avec le département chargé de la protection de l'environnement, pour chaque période administrative, aux conditions habituelles fixées par les règlements de l'Etat, les concessionnaires de chaque secteur. \*
 
-Il a pour but le nettoyage et le contrôle des foyers et des conduits d'évacuation des résidus de combustion ainsi que la limitation du dégagement de
-fumées, de polluants gazeux provenant des installations de combustion.
-2
+<sup>3</sup> L'âge limite pour le concessionnaire correspond à l'âge où ce dernier est mis au bénéfice de l'AVS. \*
 
-Est considéré comme brûleur, tout appareil assurant le mélange d'un combustible solide, fluide ou pulvérulent et d'un comburant gazeux afin d'en permettre la combustion.
-3
+<sup>4</sup> En l'absence de concessionnaire qualifié, un secteur peut être confié provisoirement au titulaire du ou des secteurs voisins, sous forme de sous-secteur.
 
-4
+###### Art. 5 Concessionnaires
 
-L'entretien des brûleurs n'est pas du ressort du service de ramonage.
+<sup>1</sup> Toute personne qui désire être concessionnaire du service de ramonage dans un secteur présente au département chargé de la police du feu une demande écrite accompagnée d'un certificat de bonnes moeurs, d'un extrait du casier judiciaire et d'un certificat médical attestant qu'aucune maladie ou infirmité ne s'oppose à l'exercice de la profession. \*
 
-Les cheminées, conduits d'évacuation, tuyaux et canaux de raccordement,
-sont définis par la norme et des directives y relatives de l'association des
-établissements cantonaux d'assurance contre l'incendie (ci-après: AEAI) en
-vigueur dans le canton.
-5
+<sup>2</sup> Le candidat doit remplir les conditions suivantes:
 
-2
+- a) être en possession du titre de maître ramoneur prévu par la loi fédérale sur la formation professionnelle;
+- b) être, en principe, domicilié dans le canton.
 
-540.101
-Art. 4
+<sup>3</sup> Avant d'entrer en fonction, le concessionnaire est assermenté par le préfet du district de domicile.
 
-Secteurs de ramonage
+<sup>4</sup> Les ramoneurs peuvent, en cas de nécessité, être appelés à collaborer à la lutte contre les incendies survenant dans leur secteur de ramonage. \*
 
-Le département chargé de la police du feu délimite les secteurs de ramonage. *
-1
+<sup>5</sup> Le maître ramoneur est responsable des questions d'assurance. \*
 
-Il nomme, en collaboration avec le département chargé de la protection de
-l'environnement, pour chaque période administrative, aux conditions habituelles fixées par les règlements de l'Etat, les concessionnaires de chaque
-secteur. *
-2
+###### Art. 6 Personnel
 
-L'âge limite pour le concessionnaire correspond à l'âge où ce dernier est
-mis au bénéfice de l'AVS. *
-3
+<sup>1</sup> Le maître ramoneur ne peut engager que des ouvriers porteurs du certificat fédéral de capacité ou formation jugée équivalente.
 
-En l'absence de concessionnaire qualifié, un secteur peut être confié provisoirement au titulaire du ou des secteurs voisins, sous forme de sous-secteur.
-4
+<sup>2</sup> En cas de pénurie de personnel professionnel, il pourra être dérogé à cette disposition par l'engagement d'ouvriers non spécialisés, mais agréés par l'OCF.
 
-Art. 5
+###### Art. 7 Obligations du concessionnaire
 
-Concessionnaires
+<sup>1</sup> Le concessionnaire est responsable du travail effectué dans son secteur.
 
-Toute personne qui désire être concessionnaire du service de ramonage
-dans un secteur présente au département chargé de la police du feu une demande écrite accompagnée d'un certificat de bonnes moeurs, d'un extrait du
-casier judiciaire et d'un certificat médical attestant qu'aucune maladie ou infirmité ne s'oppose à l'exercice de la profession. *
-1
+<sup>2</sup> Les obligations du concessionnaire sont les suivantes:
 
-2
+- a) tenir l'inventaire des installations de chauffage du secteur, quant au nombre, à leur état et aux contrôles de combustion effectués;
+- b) assurer les ramonages obligatoires conformément à l'article 11 de la présente ordonnance; un programme de travail peut être exigé par l'OCF;
+- c) \* vérifier les installations nouvelles avant leur mise en service. L'annonce de ces nouvelles installations est faite par le conseil municipal dès l'octroi de l'autorisation de construire;
+- d) procéder si nécessaire au dégoudronnage des cheminées;
+- e) collaborer à l'inspection des bâtiments avec l'organe communal compétent;
+- f) \* signaler par écrit à l'OCF, avec copie à l'organe communal compétent, tout fait ou anomalie pouvant présenter un danger;
+- g) \* annoncer par écrit à l'OCF, avec copie à l'organe communal compétent, tout refus de ramonage et toute inobservation des prescriptions légales en matière de police du feu;
+- h) \* annoncer au service de l'environnement (ci-après: SEN) toute inobservation des prescriptions légales en matière de protection de l'air.
 
-Le candidat doit remplir les conditions suivantes:
+<sup>3</sup> Le concessionnaire doit élire domicile dans le canton et dans son secteur de travail ou à proximité immédiate. \*
 
-a)
-b)
+<sup>4</sup> L'activité professionnelle du concessionnaire doit être neutre par rapport à la branche du chauffage. Il ne peut avoir d'intérêt direct à la vente ou à l'assainissement d'installations entières ou partielles (brûleurs, chaudières, régulations). \*
 
-être en possession du titre de maître ramoneur prévu par la loi fédérale sur la formation professionnelle;
-être, en principe, domicilié dans le canton.
+###### Art. 8 Avis de passage
 
-Avant d'entrer en fonction, le concessionnaire est assermenté par le préfet
-du district de domicile.
-3
+<sup>1</sup> Le concessionnaire doit annoncer son passage au moins un jour à l'avance.
 
-Les ramoneurs peuvent, en cas de nécessité, être appelés à collaborer à la
-lutte contre les incendies survenant dans leur secteur de ramonage. *
-4
+<sup>2</sup> Dans les communes à habitats dispersés, l'avis est donné au conseil municipal au moins dix jours à l'avance; celui-ci se charge des publications et affichages d'avis nécessaires. \*
 
-5
+###### Art. 9 Dispositions légales et directives de service
 
-Le maître ramoneur est responsable des questions d'assurance. *
+<sup>1</sup> Le concessionnaire doit se tenir au courant de toutes les dispositions légales et directives de service concernant sa profession. \*
 
-Art. 6
+<sup>2</sup> Il informe son personnel de toutes celles qui intéressent l'exécution du travail. \*
 
-Personnel
+<sup>3</sup> Le département chargé de la police du feu convoque à des cours d'instruction les maîtres ramoneurs et leur personnel. Il peut prendre à sa charge une partie des frais occasionnés. \*
 
-Le maître ramoneur ne peut engager que des ouvriers porteurs du certificat
-fédéral de capacité ou formation jugée équivalente.
-1
+###### Art. 10 Devoirs du propriétaire et du locataire
 
-En cas de pénurie de personnel professionnel, il pourra être dérogé à cette
-disposition par l'engagement d'ouvriers non spécialisés, mais agréés par
-l'OCF.
-2
+<sup>1</sup> Le propriétaire et le locataire sont tenus, chacun pour ce qui le concerne, de se conformer aux mesures de sécurité imposées par le maître ramoneur et de lui faciliter le travail.
 
-3
+<sup>2</sup> Si des raisons majeures les empêchent de laisser ramoner au jour indiqué, ils doivent prévenir à temps le maître ramoneur, à défaut de quoi ils peuvent être tenus de payer une indemnité de déplacement. \*
 
-540.101
-Art. 7
+<sup>3</sup> Les cas d'urgence et de nécessité demeurent réservés. \*
 
-Obligations du concessionnaire
+<sup>4</sup> Le propriétaire et le locataire peuvent, en cas de présence irrégulière dans l'immeuble, signaler au maître ramoneur la période favorable pour l'exécution du ramonage; les frais de déplacement supplémentaires sont à leur charge. \*
 
-1
+<sup>5</sup> Sur demande des organes officiels mandatés pour les inspections des bâtiments, ils doivent fournir la preuve écrite des contrôles officiels de combustion. \*
 
-Le concessionnaire est responsable du travail effectué dans son secteur.
+###### Art. 11 Fréquence annuelle des travaux de ramonage
 
-2
+<sup>1</sup> La fréquence des travaux de ramonage est fixée à l’annexe 1 de la présente ordonnance. \*
 
-Les obligations du concessionnaire sont les suivantes:
+<sup>2</sup> Précisions: \*
 
-a)
+- a) s'il faut procéder à deux nettoyages, l'un d'eux au moins est exécuté pendant la période de chauffage;
+- b) en cas de divergence en ce qui concerne la fréquence, l'OCF tranche définitivement.
 
-tenir l'inventaire des installations de chauffage du secteur, quant au
-nombre, à leur état et aux contrôles de combustion effectués;
-b)
-assurer les ramonages obligatoires conformément à l'article 11 de la
-présente ordonnance; un programme de travail peut être exigé par
-l'OCF;
-c) * vérifier les installations nouvelles avant leur mise en service. L'annonce de ces nouvelles installations est faite par le conseil municipal
-dès l'octroi de l'autorisation de construire;
-d)
-procéder si nécessaire au dégoudronnage des cheminées;
-e)
-collaborer à l'inspection des bâtiments avec l'organe communal compétent;
-f) * signaler par écrit à l'OCF, avec copie à l'organe communal compétent,
-tout fait ou anomalie pouvant présenter un danger;
-g) * annoncer par écrit à l'OCF, avec copie à l'organe communal compétent, tout refus de ramonage et toute inobservation des prescriptions
-légales en matière de police du feu;
-h) * annoncer au service de l'environnement (ci-après: SEN) toute inobservation des prescriptions légales en matière de protection de l'air.
-Le concessionnaire doit élire domicile dans le canton et dans son secteur
-de travail ou à proximité immédiate. *
-3
+<sup>3</sup> Exceptions: \*
 
-L'activité professionnelle du concessionnaire doit être neutre par rapport à
-la branche du chauffage. Il ne peut avoir d'intérêt direct à la vente ou à l'assainissement d'installations entières ou partielles (brûleurs, chaudières, régulations). *
-4
+- a) l'OCF peut autoriser les propriétaires de mayens, chalets d'alpage, cabanes de montagne utilisés seulement l'été, à procéder eux-mêmes au ramonage lorsqu'il ne s'y trouve, en tant qu'installations pour l'emploi du feu, que des foyers ouverts, fourneaux à pieds, potagers simples ou fourneaux transportables et pour l'évacuation de la fumée, que des cheminées en bois ou de simples tuyaux conducteurs de fumée. L'octroi de l'autorisation est subordonné aux conditions suivantes:
+  -  l'outillage nécessaire de nettoyage doit être à disposition,
+  -  les installations pour l'emploi du feu et l'évacuation de la fumée doivent être construites et entretenues conformément aux prescriptions y relatives,
+  -  ces installations sont nettoyées au moins une fois par année,
+  -  aucune modification n'est apportée aux installations sans l'accord écrit de l'OCF;
+- b) dans les bâtiments bénéficiant d'une telle autorisation, le propriétaire est tenu de faire procéder tous les six ans à un contrôle de surveillance par le ramoneur;
+- c) lorsqu'une cheminée de salon ou une installation de chauffage de résidence secondaire pour une famille est peu utilisée, la fréquence de ramonage est déterminée d'entente avec le propriétaire ou le responsable désigné et le maître ramoneur.
 
-Art. 8
+<sup>4</sup> … \*
 
-Avis de passage
+<sup>5</sup> … \*
 
-Le concessionnaire doit annoncer son passage au moins un jour à
-l'avance.
-1
+<sup>6</sup> … \*
 
-Dans les communes à habitats dispersés, l'avis est donné au conseil municipal au moins dix jours à l'avance; celui-ci se charge des publications et af fichages d'avis nécessaires. *
-2
+<sup>7</sup> … \*
 
-4
+###### Art. 12 Installations défectueuses
 
-540.101
-Art. 9
+<sup>1</sup> Le maître ramoneur signale immédiatement toute défectuosité constatée par écrit à l'OCF qui la transmet au conseil municipal. \*
 
-Dispositions légales et directives de service
+<sup>2</sup> Le conseil municipal fixe un délai raisonnable pour leur suppression en se conformant à la procédure prévue à l'article 8 de la loi sur la protection contre l'incendie et les éléments naturels et aux articles 8 et 9 de l'ordonnance sur les mesures préventives contre les incendies. \*
 
-Le concessionnaire doit se tenir au courant de toutes les dispositions légales et directives de service concernant sa profession. *
-1
+<sup>3</sup> Le maître ramoneur ou son représentant informe le propriétaire lors de son passage sur les défectuosités de l'installation. Il lui fait signer le rapport de travail dans lequel celles-ci sont mentionnées et l'informe sur les mesures à prendre pour y remédier. \*
 
-Il informe son personnel de toutes celles qui intéressent l'exécution du travail. *
-2
+###### Art. 13 Rémunération
 
-Le département chargé de la police du feu convoque à des cours d'instruction les maîtres ramoneurs et leur personnel. Il peut prendre à sa charge
-une partie des frais occasionnés. *
-3
+<sup>1</sup> Les travaux nécessaires à l'entretien, au nettoyage et au contrôle des installations recevant du feu ou des fumées, ainsi que toutes les autres prestations qui y sont liées, sont rémunérées conformément au tarif de ramonage contenues à l'annexe 2 de la présente ordonnance. \*
 
-Art. 10
+<sup>2</sup> Le tarif de ramonage est indexé sur la base de l'indice suisse des prix à la consommation. La réadaptation du tarif est décidée par le département chargé de la police du feu lors de chaque variation de deux pour cent de l'indice, avec effet au 1<sup>er</sup> janvier suivant. \*
 
-Devoirs du propriétaire et du locataire
+<sup>3</sup> Le maître ramoneur a la faculté d'exiger le paiement comptant. En cas d'opposition, la notification de la facturation vaut décision au sens de la loi sur la procédure et la juridiction administratives (LPJA). \*
 
-Le propriétaire et le locataire sont tenus, chacun pour ce qui le concerne,
-de se conformer aux mesures de sécurité imposées par le maître ramoneur
-et de lui faciliter le travail.
-1
+<sup>4</sup> Le département chargé de la police du feu est compétent pour statuer en première instance dans le cadre de la procédure de réclamation. \*
 
-Si des raisons majeures les empêchent de laisser ramoner au jour indiqué,
-ils doivent prévenir à temps le maître ramoneur, à défaut de quoi ils peuvent
-être tenus de payer une indemnité de déplacement. *
-2
+###### Art. 14 Assurances
 
-3
+<sup>1</sup> Les entreprises de ramonage sont soumises à l'assurance obligatoire en vertu de la loi fédérale en vigueur sur l'assurance en cas de maladies ou d'accidents.
 
-Les cas d'urgence et de nécessité demeurent réservés. *
+<sup>2</sup> Elles sont, de ce fait, soumises aux prescriptions et directives de sécurité ordonnées par la Caisse nationale suisse d'assurances en cas d'accidents (SUVA). \*
 
-Le propriétaire et le locataire peuvent, en cas de présence irrégulière dans
-l'immeuble, signaler au maître ramoneur la période favorable pour l'exécution du ramonage; les frais de déplacement supplémentaires sont à leur
-charge. *
-4
+<sup>3</sup> Le concessionnaire est responsable, dans son secteur, des conséquences d'une exécution défectueuse de son travail et de celui de son personnel, ainsi que des dommages causés par son activité. \*
 
-Sur demande des organes officiels mandatés pour les inspections des bâtiments, ils doivent fournir la preuve écrite des contrôles officiels de combustion. *
-5
+<sup>4</sup> Il doit conclure une assurance responsabilité civile le couvrant aussi bien pour les dommages corporels que pour les dommages matériels. Le montant de la couverture ne peut être inférieure à 5'000'000 de francs. \*
 
-Art. 11
+###### Art. 15 \* …
 
-Fréquence annuelle des travaux de ramonage
+# 3 Contrôle officiel de combustion obligatoire sur les installations aux huiles de chauffage, à gaz ou à bois \*
 
-La fréquence des travaux de ramonage est fixée à l’annexe 1 de la présente ordonnance. *
-1
+###### Art. 16 Autorité compétente
 
-2
+<sup>1</sup> Le département chargé de la protection de l'environnement est chargé d'appliquer le contrôle obligatoire des installations aux huiles de chauffage, à gaz ou à bois. \*
 
-Précisions: *
+<sup>2</sup> Il est compétent pour agréer les qualifications des corps de métiers spécialisés à même de procéder aux contrôles de combustion. \*
 
-a)
-b)
+- a) \* …
+- b) \* …
 
-s'il faut procéder à deux nettoyages, l'un d'eux au moins est exécuté
-pendant la période de chauffage;
-en cas de divergence en ce qui concerne la fréquence, l'OCF tranche
-définitivement.
+<sup>3</sup> Les contrôles officiels sont effectués par: \*
 
-5
+- a) \* les contrôleurs officiels agréés pour les installations aux huiles de chauffage et à gaz jusqu'à une puissance calorifique effective maximale de 1'000 kW, et pour les chauffages à bois jusqu’à 70 kW; le SEN se réserve le droit de réaliser des vérifications, notamment par des mesures, en cas de litige relatif aux résultats des contrôles;
+- b) \* le SEN pour les installations aux huiles de chauffage et à gaz avec une puissance calorifique effective supérieure à 1'000 kW et pour les installations à bois ou autres combustibles solides supérieures à 70 kW.
 
-540.101
-3
+###### Art. 17 Assurance de la qualité
 
-Exceptions: *
+<sup>1</sup> Le département chargé de la protection de l'environnement définit les exigences en rapport avec la délégation de compétence, dans le cadre de ses compétences et dans une directive d’application traitant notamment des exigences en matière de formation, de formation continue, la période intermédiaire par rapport aux exigences de formation, les conditions à remplir pour la reconnaissance des entreprises, les critères d’assurance qualité et de révocation de contrôleurs et d’entreprises spécialisées ou de ramonage, la procédure administrative, la vignette de contrôle à remplir par l’expert ou le tiers spécialisé lors de tout contrôle officiel, ainsi que les tarifs indicatifs des prix pratiqués. \*
 
-a)
+<sup>2</sup> Le département chargé de la protection de l'environnement surveille l'exercice des tâches qu'il délègue (assurance de qualité) et règle les litiges liés au contrôle des chauffages. \*
 
-b)
+<sup>3</sup> Pour le surplus, les recommandations de l'Office fédéral de l'environnement (ci-après: l'OFEV) sont applicables. \*
 
-c)
+###### Art. 18 Contrôle officiel et contrôleur officiel \*
 
-4
+<sup>1</sup> Un contrôle officiel consiste à mesurer les émissions d'une installation de chauffage conformément aux recommandations de l'OFEV pour le contrôle des effluents gazeux des installations aux huiles de chauffage, à gaz ou au bois. \*
 
-…*
+<sup>2</sup> Les contrôleurs officiels agréés sont nommés par le département chargé de la protection de l'environnement; ils reçoivent une attestation comme preuve de la délégation de compétence qui leur est faite. \*
 
-5
+<sup>3</sup> En cas de violation de ses obligations et après un avertissement, le contrôleur officiel agréé se voit retirer par le département chargé de la protection de l'environnement son attestation et est radié de la liste des contrôleurs officiels agréés. \*
 
-…*
+<sup>4</sup> Le département chargé de la protection de l'environnement tient la liste des contrôleurs officiels agréés. Elle est consultable en ligne sur le site internet du SEN. Elle est publiée une fois par année au Bulletin officiel de l’Etat du Valais. \*
 
-6
+<sup>5</sup> Les contrôleurs officiels agréés sont habilités à procéder aux contrôles officiels périodiques.
 
-…*
+<sup>6</sup> Les obligations des concessionnaires et des contrôleurs officiels en matière de contrôles de combustion sont les suivantes: \*
 
-7
+- a) exécuter toutes les tâches découlant de la présente ordonnance;
+- b) suivre la formation initiale requise et menant à la nomination définitive;
+- c) remplir les exigences de formation continue;
+- d) transmettre les informations et les documents nécessaires au SEN dans les délais;
+- e) faire exécuter les tâches découlant de la présente ordonnance à des employés en possession d’une nomination personnelle;
+- f) respecter les critères d’assurance qualité.
 
-…*
+###### Art. 19 \* Périodicité du contrôle officiel
 
-l'OCF peut autoriser les propriétaires de mayens, chalets d'alpage, cabanes de montagne utilisés seulement l'été, à procéder eux-mêmes au
-ramonage lorsqu'il ne s'y trouve, en tant qu'installations pour l'emploi
-du feu, que des foyers ouverts, fourneaux à pieds, potagers simples
-ou fourneaux transportables et pour l'évacuation de la fumée, que des
-cheminées en bois ou de simples tuyaux conducteurs de fumée. L'octroi de l'autorisation est subordonné aux conditions suivantes:
-1.
-l'outillage nécessaire de nettoyage doit être à disposition,
-2.
-les installations pour l'emploi du feu et l'évacuation de la fumée
-doivent être construites et entretenues conformément aux prescriptions y relatives,
-3.
-ces installations sont nettoyées au moins une fois par année,
-4.
-aucune modification n'est apportée aux installations sans l'accord écrit de l'OCF;
-dans les bâtiments bénéficiant d'une telle autorisation, le propriétaire
-est tenu de faire procéder tous les six ans à un contrôle de surveillance par le ramoneur;
-lorsqu'une cheminée de salon ou une installation de chauffage de résidence secondaire pour une famille est peu utilisée, la fréquence de ramonage est déterminée d'entente avec le propriétaire ou le responsable désigné et le maître ramoneur.
+<sup>1</sup> La conformité des installations aux huiles de chauffage, à gaz ou au bois est contrôlée selon les fréquences fixées par l'OPair. \*
 
-Art. 12
+<sup>2</sup> Lorsqu'une installation est utilisée moins de 100 heures par an, le nombre de contrôles peut être réduit conformément à l'OPair. Sur demande du SEN, un relevé du décompte de mesure des heures de fonctionnement doit pouvoir être présenté en tout temps au contrôleur officiel. \*
 
-Installations défectueuses
+<sup>3</sup> Un brûleur mixte, dont l'un des deux combustibles est utilisé moins de 100 heures par année, n'est pas soumis au contrôle officiel périodique pour le combustible concerné.
 
-Le maître ramoneur signale immédiatement toute défectuosité constatée
-par écrit à l'OCF qui la transmet au conseil municipal. *
-1
+<sup>4</sup> Si les valeurs limites de l'OPair ne sont pas respectées, un rapport officiel est établi pour le propriétaire ou le responsable désigné. Un délai de 30 jours est accordé pour effectuer le réglage de l'installation.
 
-Le conseil municipal fixe un délai raisonnable pour leur suppression en se
-conformant à la procédure prévue à l'article 8 de la loi sur la protection
-contre l'incendie et les éléments naturels et aux articles 8 et 9 de l'ordonnance sur les mesures préventives contre les incendies. *
-2
+###### Art. 20 \* Experts et expertises
 
-6
+<sup>1</sup> Les expertises relatives aux installations visées par l’article 16 alinéa 3 lettre a sont effectuées par des experts nommés par le département chargé de la protection de l'environnement. \*
 
-540.101
-Le maître ramoneur ou son représentant informe le propriétaire lors de son
-passage sur les défectuosités de l'installation. Il lui fait signer le rapport de
-travail dans lequel celles-ci sont mentionnées et l'informe sur les mesures à
-prendre pour y remédier. *
-3
+<sup>2</sup> L'expertise des installations de chauffage est obligatoire aux fréquences ci-après: \*
 
-Art. 13
+- a) \* tous les 6 ans sur les installations aux huiles de chauffage;
+- b) \* tous les 8 ans sur les chauffages à gaz;
+- c) \* tous les 4 ans sur les chauffages à bois, excepté pour les installations alimentées par des résidus de l’industrie et de l’artisanat du bois où elle a lieu tous les 2 ans.
 
-Rémunération
+<sup>2<sup>bis</sup></sup> Elle remplace un contrôle périodique ou la mesure de réception d'une installation nouvelle ou assainie. \*
 
-Les travaux nécessaires à l'entretien, au nettoyage et au contrôle des installations recevant du feu ou des fumées, ainsi que toutes les autres presta tions qui y sont liées, sont rémunérées conformément au tarif de ramonage
-contenues à l'annexe 2 de la présente ordonnance. *
-1
+<sup>3</sup> L’expert officiel effectue une expertise si possible dans les 3 mois mais au plus tard dans les douze mois après l’assainissement ou la mise en service d’une installation. Cette expertise vaut comme contrôle périodique de combustion. \*
 
-Le tarif de ramonage est indexé sur la base de l'indice suisse des prix à la
-consommation. La réadaptation du tarif est décidée par le département chargé de la police du feu lors de chaque variation de deux pour cent de l'indice,
-avec effet au 1er janvier suivant. *
-2
+<sup>4</sup> Si les résultats de la mesure de combustion d'une installation dépassent les valeurs limites, l'expertise la déclare non-conforme. L'installation doit alors être réglée dans un délai de 30 jours par un tiers spécialisé agréé au sens de l’article 21. Le rapport de réglage est transmis immédiatement au SEN par l’intermédiaire du maître ramoneur en charge du secteur. \*
 
-Le maître ramoneur a la faculté d'exiger le paiement comptant. En cas
-d'opposition, la notification de la facturation vaut décision au sens de la loi
-sur la procédure et la juridiction administratives (LPJA). *
-3
+<sup>5</sup> Dans tous les cas, l’expert adresse un rapport d'une part au propriétaire ou au responsable désigné et d'autre part au SEN. Les installations sans preuve de conformité ou marquage selon l’ordonnance fédérale sur les exigences relatives à l’efficacité énergétique d’installations, de véhicules et d’appareils fabriqués en série (OEEE) sont annoncées au propriétaire ou au responsable désigné et aux autorités compétentes en collaboration avec le SEN. \*
 
-Le département chargé de la police du feu est compétent pour statuer en
-première instance dans le cadre de la procédure de réclamation. *
-4
+<sup>6</sup> Afin de confirmer le résultat positif du contrôle, l’expert appose sur l'installation la vignette spécifique au combustible, dûment remplie, à un emplacement bien visible. \*
 
-Art. 14
+###### Art. 20a \* Rémunération des contrôles de combustion
 
-Assurances
+<sup>1</sup> Les contrôles de combustion sont rémunérés conformément au tarif de l'annexe 3 de la présente ordonnance. Seuls les contrôles relatifs aux chauffages à bois jusqu’à 70 kW sont concernés.
 
-Les entreprises de ramonage sont soumises à l'assurance obligatoire en
-vertu de la loi fédérale en vigueur sur l'assurance en cas de maladies ou
-d'accidents.
-1
+<sup>2</sup> Le calcul du tarif des contrôles de combustion tient compte de la part des coûts fixes relevant du tarif applicable au service de ramonage et des coûts variables (p. ex. frais pour l’appareil de mesure, formation). La part des coûts fixes dans le calcul du tarif est indexé sur la base de l’indice suisse des prix à la consommation conformément à l’article 13 alinéa 2.
 
-Elles sont, de ce fait, soumises aux prescriptions et directives de sécurité
-ordonnées par la Caisse nationale suisse d'assurances en cas d'accidents
-(SUVA). *
-2
+<sup>3</sup> Le maître ramoneur facture sa prestation au propriétaire ou au responsable désigné. La facturation peut faire l’objet d’une réclamation écrite dans les 30 jours dès sa notification, au SEN qui statue.
 
-Le concessionnaire est responsable, dans son secteur, des conséquences
-d'une exécution défectueuse de son travail et de celui de son personnel, ainsi que des dommages causés par son activité. *
-3
+<sup>4</sup> La décision du SEN peut faire l’objet d’un recours auprès du Conseil d’Etat dans un délai de 30 jours dès sa notification.
 
-Il doit conclure une assurance responsabilité civile le couvrant aussi bien
-pour les dommages corporels que pour les dommages matériels. Le montant de la couverture ne peut être inférieure à 5'000'000 de francs. *
-4
+###### Art. 21 \* Tiers spécialisés
 
-Art. 15 *
+<sup>1</sup> Les tiers spécialisés sont spécifiquement autorisés à effectuer des mises en service, des réglages, des modifications ou des travaux d'assainissement sur des installations de chauffage. \*
 
-…
+<sup>2</sup> Pour que les contrôles après réglage soient officialisés, les tiers spécialisés doivent être reconnus par le département chargé de la protection de l'environnement. \*
 
-7
+<sup>3</sup> Seules les installations de combustion au bénéfice d'un abonnement annuel peuvent être contrôlées officiellement par les tiers spécialisés nommés contrôleurs au sens de l'article 18. L'intervenant agréé doit remplir la vignette lors du contrôle périodique. \*
 
-540.101
-3 Contrôle officiel de combustion obligatoire sur les
-installations aux huiles de chauffage, à gaz ou à bois *
-Art. 16
+<sup>4</sup> … \*
 
-Autorité compétente
+<sup>5</sup> … \*
 
-Le département chargé de la protection de l'environnement est chargé
-d'appliquer le contrôle obligatoire des installations aux huiles de chauffage,
-à gaz ou à bois. *
-1
+###### Art. 22 Non-conformité
 
-Il est compétent pour agréer les qualifications des corps de métiers spécialisés à même de procéder aux contrôles de combustion. *
-2
+<sup>1</sup> En cas de dépassement de l'une ou de plusieurs valeurs limites fixées par l'OPair, l'installation est déclarée non conforme. Ce statut est consigné sur la vignette de contrôle. \*
 
-a) * …
-b) * …
-3
+<sup>2</sup> … \*
 
-Les contrôles officiels sont effectués par: *
+<sup>2<sup>bis</sup></sup> Le contrôleur officiel agréé signale immédiatement par écrit le constat de non-conformité au propriétaire ou au responsable désigné. \*
 
-a) * les contrôleurs officiels agréés pour les installations aux huiles de
-chauffage et à gaz jusqu'à une puissance calorifique effective maximale de 1'000 kW, et pour les chauffages à bois jusqu’à 70 kW; le
-SEN se réserve le droit de réaliser des vérifications, notamment par
-des mesures, en cas de litige relatif aux résultats des contrôles;
-b) * le SEN pour les installations aux huiles de chauffage et à gaz avec
-une puissance calorifique effective supérieure à 1'000 kW et pour les
-installations à bois ou autres combustibles solides supérieures à 70
-kW.
-Art. 17
+<sup>3</sup> Les travaux de réglage doivent être réalisés dans les 30 jours dès la notification du constat de non-conformité. \*
 
-Assurance de la qualité
+<sup>4</sup> Les travaux de réglage seront exécutés dans le délai imparti sur mandat du propriétaire ou du responsable désigné, par des tiers spécialisés agréés qui en confirment la bonne exécution ou l'impossibilité de la mise en conformité par un rapport de mesure. Ce rapport est adressé d'une part au mandant et d'autre part à: \*
 
-Le département chargé de la protection de l'environnement définit les exigences en rapport avec la délégation de compétence, dans le cadre de ses
-compétences et dans une directive d’application traitant notamment des exigences en matière de formation, de formation continue, la période intermédiaire par rapport aux exigences de formation, les conditions à remplir pour
-la reconnaissance des entreprises, les critères d’assurance qualité et de révocation de contrôleurs et d’entreprises spécialisées ou de ramonage, la
-procédure administrative, la vignette de contrôle à remplir par l’expert ou le
-tiers spécialisé lors de tout contrôle officiel, ainsi que les tarifs indicatifs des
-prix pratiqués. *
-1
+- a) \* si l’installation est sous contrat d’entretien annuel, au SEN dans le cadre d’un contrôle officiel ordinaire, ou à l’entreprise de ramonage responsable du secteur dans les autres cas;
+- b) \* si l’installation n’est pas sous contrat d’entretien annuel, à l’entreprise de ramonage responsable du secteur qui le transmet au SEN.
 
-Le département chargé de la protection de l'environnement surveille l'exercice des tâches qu'il délègue (assurance de qualité) et règle les litiges liés
-au contrôle des chauffages. *
-2
+<sup>5</sup> Les travaux d'assainissement sont notifiés par le SEN au cas où la remise en conformité d'une installation par un simple réglage s'est avérée impossible. À réception de la décision formelle d’assainissement accompagnée de sa vignette rouge qui spécifie les valeurs allégées et le délai fixé pour la mise en conformité, le propriétaire ou le responsable désigné l'appose sur le générateur de chaleur. La durée du délai est fixée en fonction du degré de non-conformité sur la base des critères de l'article 10 OPair. \*
 
-Pour le surplus, les recommandations de l'Office fédéral de l'environnement (ci-après: l'OFEV) sont applicables. *
-3
+<sup>6</sup> Les travaux d'assainissement seront exécutés dans le délai imparti par le SEN, sur mandat du propriétaire ou du responsable désigné. Si lors d’un contrôle intermédiaire les résultats dépassent les valeurs allégées accordées pendant la durée d’assainissement, le délai est reconsidéré sur la base des critères applicables. Le cas échéant, une nouvelle décision est rendue avec un délai d’assainissement raccourci. \*
 
-8
+<sup>7</sup> Après la mise en service d'une nouvelle installation ou après un assainissement, une expertise est réalisée pour confirmer la bonne conformité de l’installation. Le rapport de l’expertise est transmis au propriétaire ou au responsable désigné et au SEN. \*
 
-540.101
-Art. 18
+###### Art. 23 Exécution forcée
 
-Contrôle officiel et contrôleur officiel *
+<sup>1</sup> Si le propriétaire ou le responsable désigné ne respecte pas l’obligation de mise en conformité prévue par l’article 22, le département chargé de la protection de l’environnement ordonne qu’un tiers spécialisé agréé procède immédiatement, après ultime sommation, à la mise en conformité. Le propriétaire ou le responsable désigné assume les coûts de l'exécution par substitution. L’autorité peut exiger que ce dernier fasse l’avance des frais prévisibles. \*
 
-Un contrôle officiel consiste à mesurer les émissions d'une installation de
-chauffage conformément aux recommandations de l'OFEV pour le contrôle
-des effluents gazeux des installations aux huiles de chauffage, à gaz ou au
-bois. *
-1
+<sup>2</sup> Au besoin, le département chargé de la protection de l'environnement imposera l'arrêt de l'installation pour la durée de l'exécution des travaux prescrits. \*
 
-Les contrôleurs officiels agréés sont nommés par le département chargé
-de la protection de l'environnement; ils reçoivent une attestation comme
-preuve de la délégation de compétence qui leur est faite. *
-2
+# 3a Disposition commune \*
 
-En cas de violation de ses obligations et après un avertissement, le contrô leur officiel agréé se voit retirer par le département chargé de la protection
-de l'environnement son attestation et est radié de la liste des contrôleurs officiels agréés. *
-3
+###### Art. 23a \* Révocation de la concession
 
-Le département chargé de la protection de l'environnement tient la liste des
-contrôleurs officiels agréés. Elle est consultable en ligne sur le site internet
-du SEN. Elle est publiée une fois par année au Bulletin officiel de l’Etat du
-Valais. *
-4
+<sup>1</sup> Sur proposition commune du SEN et de l’OCF, le département chargé de la police du feu peut, après un avertissement, révoquer la concession accordée à un maître ramoneur qui contrevient de façon grave ou réitérée aux devoirs à sa charge tels que définis aux articles 7 et 18 notamment.
 
-Les contrôleurs officiels agréés sont habilités à procéder aux contrôles officiels périodiques.
-5
+<sup>2</sup> L'intéressé est préalablement entendu par le SEN et l'OCF.
 
-Les obligations des concessionnaires et des contrôleurs officiels en matière de contrôles de combustion sont les suivantes: *
-6
+<sup>3</sup> La révocation de la concession vaut pour l’ensemble des activités du concessionnaire.
 
-a)
-b)
-c)
-d)
-e)
-f)
+# 4 Dispositions finales
 
-exécuter toutes les tâches découlant de la présente ordonnance;
-suivre la formation initiale requise et menant à la nomination définitive;
-remplir les exigences de formation continue;
-transmettre les informations et les documents nécessaires au SEN
-dans les délais;
-faire exécuter les tâches découlant de la présente ordonnance à des
-employés en possession d’une nomination personnelle;
-respecter les critères d’assurance qualité.
+###### Art. 24 Sanctions
 
-Art. 19 *
+<sup>1</sup> Les infractions à la présente ordonnance constituent des contraventions passibles des peines prévues aux articles 42 et suivants de la loi sur la protection contre l'incendie et les éléments naturels. \*
 
-Périodicité du contrôle officiel
+<sup>2</sup> Pour le surplus, la procédure est régie par les articles 42 et 43 de la loi sur la protection contre l'incendie et les éléments naturels. \*
 
-La conformité des installations aux huiles de chauffage, à gaz ou au bois
-est contrôlée selon les fréquences fixées par l'OPair. *
-1
+###### Art. 25 Abrogation et entrée en vigueur
 
-Lorsqu'une installation est utilisée moins de 100 heures par an, le nombre
-de contrôles peut être réduit conformément à l'OPair. Sur demande du SEN,
-un relevé du décompte de mesure des heures de fonctionnement doit pouvoir être présenté en tout temps au contrôleur officiel. *
-2
+<sup>1</sup> Les dispositions contraires à la présente ordonnance sont abrogées, notamment l'ordonnance concernant l'entretien, le nettoyage et le contrôle des installations recevant du feu ou des fumées du 10 septembre 1997. La présente ordonnance sera publiée au Bulletin officiel pour entrer en vigueur le 1<sup>er</sup> janvier 2002.
 
-9
+# A1 Annexe 1 à l'article 11 \*
 
-540.101
-Un brûleur mixte, dont l'un des deux combustibles est utilisé moins de 100
-heures par année, n'est pas soumis au contrôle officiel périodique pour le
-combustible concerné.
-3
+###### Art. A1-1 \* Fréquences de ramonage
 
-Si les valeurs limites de l'OPair ne sont pas respectées, un rapport officiel
-est établi pour le propriétaire ou le responsable désigné. Un délai de 30
-jours est accordé pour effectuer le réglage de l'installation.
-4
+<sup>1</sup> … \*
 
-Art. 20 *
+<sup>2</sup> Généralités:
 
-Experts et expertises
+- a) les installations de chauffage - appareils de chauffage et conduits de fumée - doivent être contrôlés régulièrement et, si nécessaire, nettoyés. Le contrôle et le nettoyage doivent être effectués à des intervalles adéquats. En cas de deux nettoyages par an, au moins un des deux doit avoir lieu pendant la période de chauffage;
+- b) les délais de nettoyage indiqués ci-après se fondent sur un fonctionnement non perturbé de l'installation de chauffage, avec un temps d'exploitation normal. En cas d'encrassement supérieur ou inférieur à la normale, il faut, d'entente avec le propriétaire du bâtiment, son représentant ou l'exploitant, s'écarter des intervalles de contrôle et de nettoyage usuels.
 
-Les expertises relatives aux installations visées par l’article 16 alinéa 3
-lettre a sont effectuées par des experts nommés par le département chargé
-de la protection de l'environnement. *
-1
+<sup>3</sup> Nombre minimal de contrôles ou de nettoyages:
 
-L'expertise des installations de chauffage est obligatoire aux fréquences ciaprès: *
-2
+- a) installations servant au chauffage de locaux, à la préparation d'eau chaude et à la cuisson (sans cuisinières à gaz):
+  -  installations à combustibles liquides:
+  -  installations avec brûleur à évaporation d'huile (fourneaux à mazout)
+  -  installations avec brûleur à air pulsé inférieur ou égal à 70kW
+  -  installations avec brûleur à air pulsé supérieur à 70kW
+  -  installations à combustibles solides:
+  -  installations de chauffage à tirage naturel
+  -  installations de chauffage avec régulation des gaz de combustion
+  -  installations d'appoint (cheminée de salon, fourneaux-cheminées, etc.)
+  -  installations à combustibles gazeux:
+  -  installations avec brûleur à air pulsé inférieur ou égal à 70kW
+  -  installations avec brûleur à air pulsé supérieur à 70kW
+  -  installations avec brûleur atmosphérique
+  -  installations de chauffage à plusieurs combustibles:
+  -  les délais de nettoyage indiqués sous les chiffes 1.1., 1.2. et 1.3. sont applicables par analogie, en fonction de la durée d'exploitation de l'installation avec chacun des combustibles;
+- b) installations de chauffage professionnelles et industrielles:
+  -  il s'agit là d'installations de chauffage qui ne tombent pas sous les catégories précitées (fumoirs, chaudrons de fromagerie, fours à pâtisserie, chaudières à vapeur, étuves à émailler, installations de séchage, etc.),
+  -  les intervalles de contrôle et de nettoyage doivent être fixés d'entente avec la direction de l'exploitation,
+  -  les intervalles de contrôle et de nettoyage sont applicables par analogie,
+  -  les installations d'incinération de déchets urbains et de déchets spéciaux ne sont pas soumises à cette réglementation.
 
-a) * tous les 6 ans sur les installations aux huiles de chauffage;
-b) * tous les 8 ans sur les chauffages à gaz;
-c) * tous les 4 ans sur les chauffages à bois, excepté pour les installations
-alimentées par des résidus de l’industrie et de l’artisanat du bois où
-elle a lieu tous les 2 ans.
-Elle remplace un contrôle périodique ou la mesure de réception d'une
-installation nouvelle ou assainie. *
-2bis
+\*\*En cas d'exploitation purement occasionnelle: d'entente avec le propriétaire du bâtiment, son représentant ou l'exploitant.
 
-L’expert officiel effectue une expertise si possible dans les 3 mois mais au
-plus tard dans les douze mois après l’assainissement ou la mise en service
-d’une installation. Cette expertise vaut comme contrôle périodique de combustion. *
-3
+<sup>4</sup> … \*
 
-Si les résultats de la mesure de combustion d'une installation dépassent
-les valeurs limites, l'expertise la déclare non-conforme. L'installation doit
-alors être réglée dans un délai de 30 jours par un tiers spécialisé agréé au
-sens de l’article 21. Le rapport de réglage est transmis immédiatement au
-SEN par l’intermédiaire du maître ramoneur en charge du secteur. *
-4
+# A2 Annexe 2 à l'article 13
 
-Dans tous les cas, l’expert adresse un rapport d'une part au propriétaire ou
-au responsable désigné et d'autre part au SEN. Les installations sans
-preuve de conformité ou marquage selon l’ordonnance fédérale sur les exigences relatives à l’efficacité énergétique d’installations, de véhicules et
-d’appareils fabriqués en série (OEEE) sont annoncées au propriétaire ou au
-responsable désigné et aux autorités compétentes en collaboration avec le
-SEN. *
-5
+###### Art. A2-1 Principes généraux \*
 
-10
+<sup>1</sup> Le propriétaire est responsable de l'entretien des cheminées et des dispositifs de chauffage, entretien effectué à ses frais par des spécialistes habilités.
 
-540.101
-Afin de confirmer le résultat positif du contrôle, l’expert appose sur l'installation la vignette spécifique au combustible, dûment remplie, à un emplacement bien visible. *
-6
+<sup>2</sup> Le nettoyage des installations recevant du feu ou des fumées est obligatoire. Il est assuré aux frais du propriétaire par le service de ramonage officiel, sous le contrôle du département.
 
-Art. 20a * Rémunération des contrôles de combustion
-Les contrôles de combustion sont rémunérés conformément au tarif de
-l'annexe 3 de la présente ordonnance. Seuls les contrôles relatifs aux chauffages à bois jusqu’à 70 kW sont concernés.
-1
+###### Art. A2-2 \* Tarif de ramonage
 
-Le calcul du tarif des contrôles de combustion tient compte de la part des
-coûts fixes relevant du tarif applicable au service de ramonage et des coûts
-variables (p. ex. frais pour l’appareil de mesure, formation). La part des
-coûts fixes dans le calcul du tarif est indexé sur la base de l’indice suisse
-des prix à la consommation conformément à l’article 13 alinéa 2.
-2
+<sup>1</sup> Pour les travaux effectués dans le cadre du service de ramonage le prix de la minute de travail est fixé à 1,45 francs (TVA non comprise). L'indice de référence est celui de novembre 2024, soit 107.8 (base 105.5=juillet 2024). \*
 
-Le maître ramoneur facture sa prestation au propriétaire ou au responsable
-désigné. La facturation peut faire l’objet d’une réclamation écrite dans les 30
-jours dès sa notification, au SEN qui statue.
-3
+<sup>2</sup> La rémunération des différentes interventions est la suivante (TVA non comprise): \*
 
-La décision du SEN peut faire l’objet d’un recours auprès du Conseil d’Etat
-dans un délai de 30 jours dès sa notification.
-4
+| Pos. | Libellés | Minutes | Francs |
+|---|---|---|---|
+| 1.1 | Taxe de base (y compris la vérification des cheminées non utilisées) | 17 | 24,65 \* |
+| 2.1 | Supplément pour bâtiment hors agglomération | 3 | 4,35 \* |
+| 3.1 | Cheminées jusqu'à 3 niveaux | 12 | 17,40 \* |
+| 3.2 | Cheminées jusqu'à 5 niveaux | 16 | 23,20 \* |
+| 3.3 | Cheminées de plus de 5 niveaux | 20 | 29,00 \* |
+| 3.4 | Cheminées industrielles ou centrale de chauffe | En régie |  |
+| 3.5 | Cheminées pénétrables (Gd. Section avec manteau, borne) | En régie |  |
+| 4.1 | Cheminées de salon jusqu'à 3 niveaux avec foyer et hotte simple | 35 | 50,75 \* |
+| 4.2 | Cheminées de salon jusqu'à 5 niveaux avec foyer et hotte simple | 39 | 56,55 \* |
+| 4.3 | Cheminées de salon de plus de 5 niveaux avec foyer et hotte simple | 43 | 62,35 \* |
+| 4.4 | Cheminées de salon avec récupérateur | En régie |  |
+| 5.1 | Tuyaux de raccordement de 1 à 5m de longueur | 6 | 8,70 \* |
+| 5.2 | Tuyaux de raccordement de 5 à 8m de longueur | 10 | 14,50 \* |
+| 5.3 | Tuyaux de raccordement de 8m et plus | En régie |  |
+| 6.1 | Fourneaux cheminée à bois avec tuyaux | En régie |  |
+| 6.2 | Fourneaux pierre-olaire avec tuyaux | En régie |  |
+| 7.1 | Cuisinière à plaque chauffante 30dm² | 18 | 26,10 \* |
+| 7.1.1 | Majoration par tranche de 10dm² | 4 | 5.80 \* |
+| 7.1.2 | Majoration pour chauffe-eau et bouilleur intégré | 4 | 5,80 \* |
+| 7.1.3 | Majoration pour four à rôtir | 4 | 5.80 \* |
+| 7.2 | Cuisinière à trous avec 3 trous de cuisson (sont considérés comme trous de cuisson, le four, le bain-marie amovible ou fixe et les plaques de cuisson) | 10 | 14,50 \* |
+| 7.2.1 | Majoration pour chaque trou supplémentaire | 4 | 5,80 \* |
+| 7.2.2 | Majoration pour chauffe-eau et bouilleur intégrés | 4 | 5,80 \* |
+| 8.1 | Cuisinière à chauffage central jusqu'à 20kW jusqu'à 3 carneaux | 45 | 65,25 \* |
+| 8.2 | Cuisinière à chauffage central dès 20.1kW jusqu'à 3 carneaux | 55 | 79,75 \* |
+| 8.3 | Majoration pour chaque carneau supplémentaire | 4 | 5,80 \* |
+| 8.4 | Majoration pour four à rôtir | 4 | 5,80 \* |
+| 9.1 | Fourneaux, à banc, portatifs, en faïence, fours et installations similaires | 12 | 17,40 \* |
+| 9.1.1 | Majoration par carneaux supplémentaires (2 carneaux de moins de 50cm chacun représentent 1 carneaux) | 4 | 5,80 \* |
+| 9.1.2 | Majoration par chapiteau supplémentaire | 6 | 8,70 \* |
+| 10.1 | Fourneaux à mazout jusqu'à 10kW | 20 | 29,00 \* |
+| 10.2 | Fourneaux à mazout dès 10.1kW | 25 | 36,25 \* |
+| 10.3 | Majoration pour dispositif d'allumage | 5 | 7,25 \* |
+| 10.4 | Majoration pour nettoyage de la prise d'air | 10 | 14,50 \* |
+| 11.1 | Installations industrielles, artisanales | En régie |  |
+| 12.1 | Majoration pour pénétration de chaudière et travaux pénibles, inspection | 50% |  |
+| 13.1 | Installations de chauffage à gaz | En régie |  |
+| 14.1 | Dégoudronnage mécanique ou par brûlage | En régie |  |
+| 15.1 | Contrôle de conformité des installations neuves avant leur mise en service | En régie |  |
+| 16.1 | Indemnité de déplacement (pour intervention hors tournées) | le km | 1,00 \* |
+| 17.1 | Temps de déplacement | En régie |  |
+| 17.2 | Temps de déplacement pour trajet à pied à l'écart de route carrossable | En régie |  |
+| 18.1 | Travaux en régie (l'heure) | 60 | 87,00 \* |
+| 18.2 | Travaux en régie (la minute) | 1 | 1,45 \* |
+| 19.1 | Majoration pour travaux de 18h00-20h00 et de 06h00-07h00 | 25% |  |
+| 19.2 | Majoration pour travaux le samedi et de nuit (20h00-06h00) | 50% |  |
+| 19.3 | Majoration pour travaux le dimanche | 100% |  |
+| 40.00 | Chauffages centraux avec cheminée et tuyaux jusqu'à 3m inclus. Puissance nominale en kW |  |  |
+| 40.01 | jusqu'à 30kW | 50 | 72,50 \* |
+| 40.02 | de 30.1-40kW | 60 | 87,00 \* |
+| 40.03 | de 40.1-50kW | 65 | 94,25 \* |
+| 40.04 | de 50.1-60kW | 70 | 101,50 \* |
+| 40.05 | de 60.1-70kW | 75 | 108,75 \* |
+| 40.06 | de 70.1-80kW | 80 | 116,00 \* |
+| 40.07 | de 80.1-90kW | 85 | 123,25 \* |
+| 40.08 | de 90.1-100kW | 90 | 130,50 \* |
+| 40.09 | de 100.1-150kW | 110 | 159,50 \* |
+| 40.10 | de 150.1-200kW | 125 | 181,25 \* |
+| 50.01 | de 200.1-250kW | 140 | 203,00 \* |
+| 50.02 | de 250.1-300kW | 155 | 224,75 \* |
+| 50.03 | de 300.1-350kW | 170 | 246,50 \* |
+| 50.04 | de 350.1-400kW | 180 | 261,00 \* |
+| 50.05 | de 400.1-450kW | 190 | 275,50 \* |
+| 50.06 | de 450.1-500kW | 200 | 290,00 \* |
+| 50.07 | de 500.1-600kW | 210 | 304,50 \* |
+| 50.08 | de 600.1-700kW | 220 | 319,00 \* |
+| 50.09 | de 700.1-800kW | 230 | 333,50 \* |
+| 50.10 | de 800.1-900kW | 240 | 348,00 \* |
+| 60.01 | de 900.1-1'000kW | 250 | 362,50 \* |
+| 60.02 | Pour les installations de plus de 1'000kW | En régie |  |
+| 60.03 | Majoration pour chicanes et aide de combustion | \* | 10% du prix de nettoyage de la chaudière \* |
+| 70.01 | Nettoyage alcalin avec évacuation des eaux usées, au maximum | \* | 50% du prix de nettoyage de la chaudière \* |
+| 70.02 | Taxes d'évacuation des suies en décharges contrôlées | \* | selon taxes communales \* |
+| 70.03 | Taxes de sacs à poubelles | \* | selon taxes communales \* |
 
-Art. 21 *
+# A3 Annexe 3 à l'article 20a \*
 
-Tiers spécialisés
+###### Art. A3-1 \* Principes généraux
 
-Les tiers spécialisés sont spécifiquement autorisés à effectuer des mises
-en service, des réglages, des modifications ou des travaux d'assainissement
-sur des installations de chauffage. *
-1
+<sup>1</sup> Le contrôle de combustion des chauffages à bois jusqu'à 70 kW est obligatoire. Il est assuré aux frais du propriétaire par le service de ramonage officiel, sous le contrôle du département.
 
-Pour que les contrôles après réglage soient officialisés, les tiers spécialisés
-doivent être reconnus par le département chargé de la protection de l'environnement. *
-2
+###### Art. A3-2 \* Tarif des contrôles de combustion des chauffages à bois jusqu'à 70 kW
 
-Seules les installations de combustion au bénéfice d'un abonnement annuel peuvent être contrôlées officiellement par les tiers spécialisés nommés
-contrôleurs au sens de l'article 18. L'intervenant agréé doit remplir la vignette lors du contrôle périodique. *
-3
+<sup>1</sup> La rémunération des différents contrôles de combustion est la suivante (TVA non comprise):
 
-4
+| Pos. | Libellés | Francs |
+|---|---|---|
+| 1. | Mesure de réception pour chaudières à chargement automatique | 314,15 \* |
+| 2. | Contrôle périodique pour chaudières à chargement automatique | 286,40 \* |
+| 3.. | Mesure de réception pour chaudières à chargement manuel | 321,40 \* |
+| 4. | Contrôle périodique pour chaudières à chargement manuel | 293,65 \* |
+| 5. | Contrôle de combustion pour chauffages de locaux individuels | 271,90 \* |
 
-…*
+RCV BO/Abl. 51/2001
 
-5
+# Tableau des modifications par date de décision
 
-…*
-
-11
-
-540.101
-Art. 22
-
-Non-conformité
-
-En cas de dépassement de l'une ou de plusieurs valeurs limites fixées par
-l'OPair, l'installation est déclarée non conforme. Ce statut est consigné sur la
-vignette de contrôle. *
-1
-
-2
-
-…*
-
-Le contrôleur officiel agréé signale immédiatement par écrit le constat de
-non-conformité au propriétaire ou au responsable désigné. *
-2bis
-
-Les travaux de réglage doivent être réalisés dans les 30 jours dès la notification du constat de non-conformité. *
-3
-
-Les travaux de réglage seront exécutés dans le délai imparti sur mandat du
-propriétaire ou du responsable désigné, par des tiers spécialisés agréés qui
-en confirment la bonne exécution ou l'impossibilité de la mise en conformité
-par un rapport de mesure. Ce rapport est adressé d'une part au mandant et
-d'autre part à: *
-4
-
-a) * si l’installation est sous contrat d’entretien annuel, au SEN dans le
-cadre d’un contrôle officiel ordinaire, ou à l’entreprise de ramonage
-responsable du secteur dans les autres cas;
-b) * si l’installation n’est pas sous contrat d’entretien annuel, à l’entreprise
-de ramonage responsable du secteur qui le transmet au SEN.
-Les travaux d'assainissement sont notifiés par le SEN au cas où la remise
-en conformité d'une installation par un simple réglage s'est avérée impossible. À réception de la décision formelle d’assainissement accompagnée de
-sa vignette rouge qui spécifie les valeurs allégées et le délai fixé pour la
-mise en conformité, le propriétaire ou le responsable désigné l'appose sur le
-générateur de chaleur. La durée du délai est fixée en fonction du degré de
-non-conformité sur la base des critères de l'article 10 OPair. *
-5
-
-Les travaux d'assainissement seront exécutés dans le délai imparti par le
-SEN, sur mandat du propriétaire ou du responsable désigné. Si lors d’un
-contrôle intermédiaire les résultats dépassent les valeurs allégées accordées pendant la durée d’assainissement, le délai est reconsidéré sur la base
-des critères applicables. Le cas échéant, une nouvelle décision est rendue
-avec un délai d’assainissement raccourci. *
-6
-
-Après la mise en service d'une nouvelle installation ou après un assainissement, une expertise est réalisée pour confirmer la bonne conformité de
-l’installation. Le rapport de l’expertise est transmis au propriétaire ou au responsable désigné et au SEN. *
-7
-
-12
-
-540.101
-Art. 23
-
-Exécution forcée
-
-Si le propriétaire ou le responsable désigné ne respecte pas l’obligation de
-mise en conformité prévue par l’article 22, le département chargé de la protection de l’environnement ordonne qu’un tiers spécialisé agréé procède immédiatement, après ultime sommation, à la mise en conformité. Le propriétaire ou le responsable désigné assume les coûts de l'exécution par substitution. L’autorité peut exiger que ce dernier fasse l’avance des frais prévisibles. *
-1
-
-Au besoin, le département chargé de la protection de l'environnement imposera l'arrêt de l'installation pour la durée de l'exécution des travaux prescrits. *
-2
-
-3a Disposition commune *
-Art. 23a * Révocation de la concession
-Sur proposition commune du SEN et de l’OCF, le département chargé de
-la police du feu peut, après un avertissement, révoquer la concession accordée à un maître ramoneur qui contrevient de façon grave ou réitérée aux devoirs à sa charge tels que définis aux articles 7 et 18 notamment.
-1
-
-2
-
-L'intéressé est préalablement entendu par le SEN et l'OCF.
-
-La révocation de la concession vaut pour l’ensemble des activités du
-concessionnaire.
-3
-
-4 Dispositions finales
-Art. 24
-
-Sanctions
-
-Les infractions à la présente ordonnance constituent des contraventions
-passibles des peines prévues aux articles 42 et suivants de la loi sur la protection contre l'incendie et les éléments naturels. *
-1
-
-Pour le surplus, la procédure est régie par les articles 42 et 43 de la loi sur
-la protection contre l'incendie et les éléments naturels. *
-2
-
-13
-
-540.101
-Art. 25
-
-Abrogation et entrée en vigueur
-
-Les dispositions contraires à la présente ordonnance sont abrogées, notamment l'ordonnance concernant l'entretien, le nettoyage et le contrôle des
-installations recevant du feu ou des fumées du 10 septembre 1997. La présente ordonnance sera publiée au Bulletin officiel pour entrer en vigueur le
-1er janvier 2002.
-1
-
-A1 Annexe 1 à l'article 11 *
-Art. A1-1 * Fréquences de ramonage
-1
-
-…*
-
-2
-
-Généralités:
-
-a)
-
-b)
-
-3
-
-Nombre minimal de contrôles ou de nettoyages:
-
-a)
-
-14
-
-les installations de chauffage - appareils de chauffage et conduits de
-fumée - doivent être contrôlés régulièrement et, si nécessaire, nettoyés. Le contrôle et le nettoyage doivent être effectués à des intervalles adéquats. En cas de deux nettoyages par an, au moins un des
-deux doit avoir lieu pendant la période de chauffage;
-les délais de nettoyage indiqués ci-après se fondent sur un fonctionnement non perturbé de l'installation de chauffage, avec un temps d'exploitation normal. En cas d'encrassement supérieur ou inférieur à la
-normale, il faut, d'entente avec le propriétaire du bâtiment, son représentant ou l'exploitant, s'écarter des intervalles de contrôle et de nettoyage usuels.
-installations servant au chauffage de locaux, à la préparation d'eau
-chaude et à la cuisson (sans cuisinières à gaz):
-1.
-installations à combustibles liquides:
-1.1. installations avec brûleur à évaporation
-d'huile (fourneaux à mazout)
-2x par année
-1.2. installations avec brûleur à air pulsé inférieur ou égal à 70kW
-1x par année
-1.3. installations avec brûleur à air pulsé supérieur à 70kW
-2x par année
-2.
-installations à combustibles solides:
-2.1. installations de chauffage à tirage naturel
-2x par année
-
-540.101
-
-b)
-
-2.2. installations de chauffage avec régulation
-des gaz de combustion
-2x par année
-2.3. installations d'appoint (cheminée de salon,
-fourneaux-cheminées, etc.)
-1x par année**
-3.
-installations à combustibles gazeux:
-3.1. installations avec brûleur à air pulsé inférieur ou égal à 70kW
-1x chaque 2 ans
-3.2. installations avec brûleur à air pulsé supérieur à 70kW
-1x par année
-3.3. installations avec brûleur atmosphérique
-1x chaque 2 ans
-4.
-installations de chauffage à plusieurs combustibles:
-4.1. les délais de nettoyage indiqués sous les chiffes 1.1., 1.2. et 1.3.
-sont applicables par analogie, en fonction de la durée d'exploitation de l'installation avec chacun des combustibles;
-installations de chauffage professionnelles et industrielles:
-1.
-il s'agit là d'installations de chauffage qui ne tombent pas sous
-les catégories précitées (fumoirs, chaudrons de fromagerie, fours
-à pâtisserie, chaudières à vapeur, étuves à émailler, installations
-de séchage, etc.),
-2.
-les intervalles de contrôle et de nettoyage doivent être fixés d'entente avec la direction de l'exploitation,
-3.
-les intervalles de contrôle et de nettoyage sont applicables par
-analogie,
-4.
-les installations d'incinération de déchets urbains et de déchets
-spéciaux ne sont pas soumises à cette réglementation.
-
-**En cas d'exploitation purement occasionnelle: d'entente avec le propriétaire du bâtiment, son représentant ou l'exploitant.
-4
-
-…*
-
-A2 Annexe 2 à l'article 13
-Art. A2-1
-
-Principes généraux *
-
-Le propriétaire est responsable de l'entretien des cheminées et des dispositifs de chauffage, entretien effectué à ses frais par des spécialistes habilités.
-1
-
-15
-
-540.101
-Le nettoyage des installations recevant du feu ou des fumées est obligatoire. Il est assuré aux frais du propriétaire par le service de ramonage officiel, sous le contrôle du département.
-2
-
-Art. A2-2 * Tarif de ramonage
-Pour les travaux effectués dans le cadre du service de ramonage le prix de
-la minute de travail est fixé à 1.40 francs (TVA non comprise). L'indice de référence est celui de novembre 2022, soit 105.5 (base 100=décembre
-2015). *
-1
-
-La rémunération des différentes interventions est la suivante (TVA non
-comprise): *
-2
-
-Pos.
-
-Libellés
-
-1.1
-
-Taxe de base (y compris la vérification 17
-des cheminées non utilisées)
-
-23.80 *
-
-2.1
-
-Supplément pour bâtiment hors agglo- 3
-mération
-
-4.20 *
-
-3.1
-
-Cheminées jusqu'à 3 niveaux
-
-12
-
-16.80 *
-
-3.2
-
-Cheminées jusqu'à 5 niveaux
-
-16
-
-22.40 *
-
-3.3
-
-Cheminées de plus de 5 niveaux
-
-20
-
-28.00 *
-
-3.4
-
-Cheminées industrielles ou centrale
-de chauffe
-
-En régie
-
-3.5
-
-Cheminées pénétrables (Gd. Section
-avec manteau, borne)
-
-En régie
-
-4.1
-
-Cheminées de salon jusqu'à 3 niveaux 35
-avec foyer et hotte simple
-
-49.00 *
-
-4.2
-
-Cheminées de salon jusqu'à 5 niveaux 39
-avec foyer et hotte simple
-
-54.60 *
-
-4.3
-
-Cheminées de salon de plus de 5 niveaux avec foyer et hotte simple
-
-43
-
-60.20 *
-
-4.4
-
-Cheminées de salon avec récupérateur
-
-En régie
-
-5.1
-
-Tuyaux de raccordement de 1 à 5m
-de longueur
-
-6
-
-16
-
-Minutes Francs
-
-8.40 *
-
-540.101
-Pos.
-
-Libellés
-
-Minutes Francs
-
-5.2
-
-Tuyaux de raccordement de 5 à 8m
-de longueur
-
-10
-
-5.3
-
-Tuyaux de raccordement de 8m et
-plus
-
-En régie
-
-6.1
-
-Fourneaux cheminée à bois avec
-tuyaux
-
-En régie
-
-6.2
-
-Fourneaux pierre-olaire avec tuyaux
-
-En régie
-
-7.1
-
-Cuisinière à plaque chauffante 30dm²
-
-18
-
-25.20 *
-
-7.1.1
-
-Majoration par tranche de 10dm²
-
-4
-
-5.60 *
-
-7.1.2
-
-Majoration pour chauffe-eau et
-bouilleur intégré
-
-4
-
-5.60 *
-
-7.1.3
-
-Majoration pour four à rôtir
-
-4
-
-5.60 *
-
-7.2
-
-Cuisinière à trous avec 3 trous de
-10
-cuisson (sont considérés comme trous
-de cuisson, le four, le bain-marie amovible ou fixe et les plaques de cuisson)
-
-14.00 *
-
-7.2.1
-
-Majoration pour chaque trou supplémentaire
-
-4
-
-5.60 *
-
-7.2.2
-
-Majoration pour chauffe-eau et
-bouilleur intégrés
-
-4
-
-5.60 *
-
-8.1
-
-Cuisinière à chauffage central jusqu'à
-20kW jusqu'à 3 carneaux
-
-45
-
-63.00 *
-
-8.2
-
-Cuisinière à chauffage central dès
-20.1kW jusqu'à 3 carneaux
-
-55
-
-77.00 *
-
-8.3
-
-Majoration pour chaque carneau supplémentaire
-
-4
-
-5.60 *
-
-8.4
-
-Majoration pour four à rôtir
-
-4
-
-5.60 *
-
-9.1
-
-Fourneaux, à banc, portatifs, en
-faïence, fours et installations similaires
-
-12
-
-16.80 *
-
-14.00 *
-
-17
-
-540.101
-Pos.
-
-Libellés
-
-Minutes Francs
-
-9.1.1
-
-Majoration par carneaux supplémentaires (2 carneaux de moins de 50cm
-chacun représentent 1 carneaux)
-
-4
-
-5.60 *
-
-9.1.2
-
-Majoration par chapiteau supplémentaire
-
-6
-
-8.40 *
-
-10.1
-
-Fourneaux à mazout jusqu'à 10kW
-
-20
-
-28.00 *
-
-10.2
-
-Fourneaux à mazout dès 10.1kW
-
-25
-
-35.00 *
-
-10.3
-
-Majoration pour dispositif d'allumage
-
-5
-
-7.00 *
-
-10.4
-
-Majoration pour nettoyage de la prise
-d'air
-
-10
-
-14.00 *
-
-11.1
-
-Installations industrielles, artisanales
-
-En régie
-
-12.1
-
-Majoration pour pénétration de chaudière et travaux pénibles, inspection
-
-50%
-
-13.1
-
-Installations de chauffage à gaz
-
-En régie
-
-14.1
-
-Dégoudronnage mécanique ou par
-brûlage
-
-En régie
-
-15.1
-
-Contrôle de conformité des installations neuves avant leur mise en service
-
-En régie
-
-16.1
-
-Indemnité de déplacement (pour inter- le km
-vention hors tournées)
-
-17.1
-
-Temps de déplacement
-
-En régie
-
-17.2
-
-Temps de déplacement pour trajet à
-pied à l'écart de route carrossable
-
-En régie
-
-18.1
-
-Travaux en régie (l'heure)
-
-60
-
-84.00 *
-
-18.2
-
-Travaux en régie (la minute)
-
-1
-
-1.40 *
-
-19.1
-
-Majoration pour travaux de 18h0020h00 et de 06h00-07h00
-
-25%
-
-19.2
-
-Majoration pour travaux le samedi et
-de nuit (20h00-06h00)
-
-50%
-
-19.3
-
-Majoration pour travaux le dimanche
-
-100%
-
-18
-
-1.00
-
-540.101
-Pos.
-
-Libellés
-
-Minutes Francs
-
-40.00 Chauffages centraux avec cheminée
-et tuyaux jusqu'à 3m inclus. Puissance nominale en kW
-40.01 jusqu'à 30kW
-
-50
-
-70.00 *
-
-40.02 de 30.1-40kW
-
-60
-
-84.00 *
-
-40.03 de 40.1-50kW
-
-65
-
-91.00 *
-
-40.04 de 50.1-60kW
-
-70
-
-98.00 *
-
-40.05 de 60.1-70kW
-
-75
-
-105.00 *
-
-40.06 de 70.1-80kW
-
-80
-
-112.00 *
-
-40.07 de 80.1-90kW
-
-85
-
-119.00 *
-
-40.08 de 90.1-100kW
-
-90
-
-126.00 *
-
-40.09 de 100.1-150kW
-
-110
-
-154.00 *
-
-40.10 de 150.1-200kW
-
-125
-
-175.00 *
-
-50.01 de 200.1-250kW
-
-140
-
-196.00 *
-
-50.02 de 250.1-300kW
-
-155
-
-217.00 *
-
-50.03 de 300.1-350kW
-
-170
-
-238.00 *
-
-50.04 de 350.1-400kW
-
-180
-
-252.00 *
-
-50.05 de 400.1-450kW
-
-190
-
-266.00 *
-
-50.06 de 450.1-500kW
-
-200
-
-280.00 *
-
-50.07 de 500.1-600kW
-
-210
-
-294.00 *
-
-50.08 de 600.1-700kW
-
-220
-
-308.00 *
-
-50.09 de 700.1-800kW
-
-230
-
-322.00 *
-
-50.10 de 800.1-900kW
-
-240
-
-336.00 *
-
-60.01 de 900.1-1'000kW
-
-250
-
-350.00 *
-
-60.02 Pour les installations de plus de
-1'000kW
-
-En régie
-
-60.03 Majoration pour chicanes et aide de
-combustion
-
-10% du prix de
-nettoyage de la
-chaudière *
-19
-
-540.101
-Pos.
-
-Libellés
-
-Minutes Francs
-
-70.01 Nettoyage alcalin avec évacuation des
-eaux usées, au maximum
-
-50% du prix de
-nettoyage de la
-chaudière
-
-70.02 Taxes d'évacuation des suies en décharges contrôlées
-
-selon taxes communales
-
-70.03 Taxes de sacs à poubelles
-
-selon taxes communales
-
-A3 Annexe 3 à l'article 20a *
-Art. A3-1 * Principes généraux
-Le contrôle de combustion des chauffages à bois jusqu'à 70 kW est obligatoire. Il est assuré aux frais du propriétaire par le service de ramonage officiel, sous le contrôle du département.
-1
-
-Art. A3-2 * Tarif des contrôles de combustion des chauffages à bois jusqu'à
-70 kW
-La rémunération des différents contrôles de combustion est la suivante
-(TVA non comprise):
-1
-
-Pos. Libellés
-
-Francs
-
-1.
-
-Mesure de réception pour chaudières à chargement automatique
-
-307.15
-
-2.
-
-Contrôle périodique pour chaudières à chargement automatique
-
-280.15
-
-3..
-
-Mesure de réception pour chaudières à chargement manuel
-
-314.15
-
-4.
-
-Contrôle périodique pour chaudières à chargement manuel
-
-287.15
-
-5.
-
-Contrôle de combustion pour chauffages de locaux individuels
-
-266.15
-
-20
-
-540.101
-
-Tableau des modifications par date de décision
-Adoption
-
-Entrée en vigueur Elément
-
-12.12.2001
-11.04.2005
-07.03.2008
-25.06.2008
-25.06.2008
-25.06.2008
-25.06.2008
-25.06.2008
-25.06.2008
-25.06.2008
-25.06.2008
-25.06.2008
-25.06.2008
-25.06.2008
-25.06.2008
-25.06.2008
-25.06.2008
-25.06.2008
-25.06.2008
-25.06.2008
-25.06.2008
-25.06.2008
-25.06.2008
-25.06.2008
-25.06.2008
-25.06.2008
-25.06.2008
-25.06.2008
-25.06.2008
-25.06.2008
-25.06.2008
-25.06.2008
-25.06.2008
-25.06.2008
-25.06.2008
-25.06.2008
-25.06.2008
-25.06.2008
-25.06.2008
-25.06.2008
-25.06.2008
-25.06.2008
-25.06.2008
-25.06.2008
-25.06.2008
-25.06.2008
-25.06.2008
-25.06.2008
-25.06.2008
-25.06.2008
-
-01.01.2002
-06.05.2005
-14.03.2008
-25.07.2008
-25.07.2008
-25.07.2008
-25.07.2008
-25.07.2008
-25.07.2008
-25.07.2008
-25.07.2008
-25.07.2008
-25.07.2008
-25.07.2008
-25.07.2008
-25.07.2008
-25.07.2008
-25.07.2008
-25.07.2008
-25.07.2008
-25.07.2008
-25.07.2008
-25.07.2008
-25.07.2008
-25.07.2008
-25.07.2008
-25.07.2008
-25.07.2008
-25.07.2008
-25.07.2008
-25.07.2008
-25.07.2008
-25.07.2008
-25.07.2008
-25.07.2008
-25.07.2008
-25.07.2008
-25.07.2008
-25.07.2008
-25.07.2008
-25.07.2008
-25.07.2008
-25.07.2008
-25.07.2008
-25.07.2008
-25.07.2008
-25.07.2008
-25.07.2008
-25.07.2008
-25.07.2008
-
-Acte législatif
-Art. A2-2
-Art. A2-2
-Art. 1 al. 2, c)
-Art. 1 al. 3
-Art. 2 al. 1
-Art. 2 al. 2
-Art. 3 al. 1
-Art. 4 al. 1
-Art. 4 al. 2
-Art. 4 al. 3
-Art. 5 al. 1
-Art. 5 al. 4
-Art. 5 al. 5
-Art. 7 al. 2, c)
-Art. 7 al. 2, f)
-Art. 7 al. 2, g)
-Art. 7 al. 2, h)
-Art. 7 al. 3
-Art. 7 al. 4
-Art. 8 al. 2
-Art. 9 al. 1
-Art. 9 al. 2
-Art. 9 al. 3
-Art. 10 al. 2
-Art. 10 al. 3
-Art. 10 al. 4
-Art. 10 al. 5
-Art. 11 al. 1
-Art. 11 al. 2
-Art. 11 al. 3
-Art. 11 al. 4
-Art. 11 al. 5
-Art. 11 al. 6
-Art. 11 al. 7
-Art. 12 al. 1
-Art. 12 al. 2
-Art. 12 al. 3
-Art. 13 al. 1
-Art. 13 al. 2
-Art. 13 al. 3
-Art. 13 al. 4
-Art. 14 al. 2
-Art. 14 al. 3
-Art. 14 al. 4
-Art. 15 al. 1
-Art. 15 al. 2
-Titre 3
-Art. 16 al. 1
-Art. 16 al. 2
-
-Modification
-
-Source
-publication
-première version BO/Abl. 51/2001
-révisé totalement BO/Abl. 18/2005
-révisé totalement BO/Abl. 11/2008
-modifié
-BO/Abl. 30/2008
-modifié
-BO/Abl. 30/2008
-modifié
-BO/Abl. 30/2008
-introduit
-BO/Abl. 30/2008
-modifié
-BO/Abl. 30/2008
-modifié
-BO/Abl. 30/2008
-modifié
-BO/Abl. 30/2008
-modifié
-BO/Abl. 30/2008
-modifié
-BO/Abl. 30/2008
-modifié
-BO/Abl. 30/2008
-introduit
-BO/Abl. 30/2008
-modifié
-BO/Abl. 30/2008
-modifié
-BO/Abl. 30/2008
-modifié
-BO/Abl. 30/2008
-modifié
-BO/Abl. 30/2008
-modifié
-BO/Abl. 30/2008
-modifié
-BO/Abl. 30/2008
-modifié
-BO/Abl. 30/2008
-modifié
-BO/Abl. 30/2008
-modifié
-BO/Abl. 30/2008
-introduit
-BO/Abl. 30/2008
-modifié
-BO/Abl. 30/2008
-modifié
-BO/Abl. 30/2008
-modifié
-BO/Abl. 30/2008
-introduit
-BO/Abl. 30/2008
-modifié
-BO/Abl. 30/2008
-modifié
-BO/Abl. 30/2008
-modifié
-BO/Abl. 30/2008
-abrogé
-BO/Abl. 30/2008
-abrogé
-BO/Abl. 30/2008
-abrogé
-BO/Abl. 30/2008
-abrogé
-BO/Abl. 30/2008
-modifié
-BO/Abl. 30/2008
-introduit
-BO/Abl. 30/2008
-introduit
-BO/Abl. 30/2008
-modifié
-BO/Abl. 30/2008
-modifié
-BO/Abl. 30/2008
-modifié
-BO/Abl. 30/2008
-introduit
-BO/Abl. 30/2008
-modifié
-BO/Abl. 30/2008
-modifié
-BO/Abl. 30/2008
-introduit
-BO/Abl. 30/2008
-modifié
-BO/Abl. 30/2008
-modifié
-BO/Abl. 30/2008
-modifié
-BO/Abl. 30/2008
-modifié
-BO/Abl. 30/2008
-modifié
-BO/Abl. 30/2008
-
-21
-
-540.101
-Adoption
-
-Entrée en vigueur Elément
-
-Modification
-
-25.06.2008
-25.06.2008
-25.06.2008
-25.06.2008
-25.06.2008
-25.06.2008
-25.06.2008
-25.06.2008
-25.06.2008
-25.06.2008
-25.06.2008
-25.06.2008
-25.06.2008
-25.06.2008
-25.06.2008
-25.06.2008
-25.06.2008
-25.06.2008
-25.06.2008
-25.06.2008
-25.06.2008
-25.06.2008
-25.06.2008
-25.06.2008
-25.06.2008
-08.03.2017
-21.06.2023
-
-25.07.2008
-25.07.2008
-25.07.2008
-25.07.2008
-25.07.2008
-25.07.2008
-25.07.2008
-25.07.2008
-25.07.2008
-25.07.2008
-25.07.2008
-25.07.2008
-25.07.2008
-25.07.2008
-25.07.2008
-25.07.2008
-25.07.2008
-25.07.2008
-25.07.2008
-25.07.2008
-25.07.2008
-25.07.2008
-25.07.2008
-25.07.2008
-25.07.2008
-01.03.2017
-01.07.2023
-
-Art. 16 al. 2, a)
-Art. 16 al. 2, b)
-Art. 16 al. 3
-Art. 17 al. 1
-Art. 17 al. 2
-Art. 17 al. 3
-Art. 18
-Art. 18 al. 1
-Art. 18 al. 2
-Art. 18 al. 3
-Art. 18 al. 4
-Art. 19
-Art. 20
-Art. 21
-Art. 22 al. 2
-Art. 22 al. 4
-Art. 22 al. 6
-Art. 22 al. 7
-Art. 23 al. 1
-Art. 23 al. 2
-Art. 24 al. 1
-Art. 24 al. 2
-Titre A1
-Art. A1-1
-Art. A2-2
-Art. A2-2
-Préambule
-
-abrogé
-abrogé
-introduit
-modifié
-modifié
-introduit
-titre modifié
-modifié
-modifié
-modifié
-modifié
-révisé totalement
-révisé totalement
-révisé totalement
-modifié
-modifié
-modifié
-introduit
-modifié
-modifié
-modifié
-modifié
-introduit
-introduit
-révisé totalement
-révisé totalement
-modifié
-
-21.06.2023 01.07.2023
-
-Art. 7 al. 2, h)
-
-modifié
-
-21.06.2023 01.07.2023
-
-Art. 11 al. 1
-
-modifié
-
-21.06.2023 01.07.2023
-
-Art. 15
-
-abrogé
-
-21.06.2023 01.07.2023
-
-Titre 3
-
-modifié
-
-21.06.2023 01.07.2023
-
-Art. 16 al. 1
-
-modifié
-
-21.06.2023 01.07.2023
-
-Art. 16 al. 3, a)
-
-modifié
-
-21.06.2023 01.07.2023
-
-Art. 16 al. 3, b)
-
-modifié
-
-21.06.2023 01.07.2023
-
-Art. 17 al. 1
-
-modifié
-
-21.06.2023 01.07.2023
-
-Art. 18 al. 1
-
-modifié
-
-21.06.2023 01.07.2023
-
-Art. 18 al. 3
-
-modifié
-
-21.06.2023 01.07.2023
-
-Art. 18 al. 4
-
-modifié
-
-21.06.2023 01.07.2023
-
-Art. 18 al. 6
-
-introduit
-
-21.06.2023 01.07.2023
-
-Art. 19 al. 1
-
-modifié
-
-22
-
-Source
-publication
-BO/Abl. 30/2008
-BO/Abl. 30/2008
-BO/Abl. 30/2008
-BO/Abl. 30/2008
-BO/Abl. 30/2008
-BO/Abl. 30/2008
-BO/Abl. 30/2008
-BO/Abl. 30/2008
-BO/Abl. 30/2008
-BO/Abl. 30/2008
-BO/Abl. 30/2008
-BO/Abl. 30/2008
-BO/Abl. 30/2008
-BO/Abl. 30/2008
-BO/Abl. 30/2008
-BO/Abl. 30/2008
-BO/Abl. 30/2008
-BO/Abl. 30/2008
-BO/Abl. 30/2008
-BO/Abl. 30/2008
-BO/Abl. 30/2008
-BO/Abl. 30/2008
-BO/Abl. 30/2008
-BO/Abl. 30/2008
-BO/Abl. 30/2008
-BO/Abl. 11/2017
-RO/AGS 2023076
-RO/AGS 2023076
-RO/AGS 2023076
-RO/AGS 2023076
-RO/AGS 2023076
-RO/AGS 2023076
-RO/AGS 2023076
-RO/AGS 2023076
-RO/AGS 2023076
-RO/AGS 2023076
-RO/AGS 2023076
-RO/AGS 2023076
-RO/AGS 2023076
-RO/AGS 2023076
-
-540.101
-Adoption
-
-Entrée en vigueur Elément
-
-Modification
-
-21.06.2023 01.07.2023
-
-Art. 19 al. 2
-
-modifié
-
-21.06.2023 01.07.2023
-
-Art. 20 al. 1
-
-modifié
-
-21.06.2023 01.07.2023
-
-Art. 20 al. 2
-
-modifié
-
-21.06.2023 01.07.2023
-
-Art. 20 al. 2, a)
-
-introduit
-
-21.06.2023 01.07.2023
-
-Art. 20 al. 2, b)
-
-introduit
-
-21.06.2023 01.07.2023
-
-Art. 20 al. 2, c)
-
-introduit
-
-21.06.2023 01.07.2023
-
-Art. 20 al. 2
-
-introduit
-
-21.06.2023 01.07.2023
-
-Art. 20 al. 3
-
-modifié
-
-21.06.2023 01.07.2023
-
-Art. 20 al. 4
-
-modifié
-
-21.06.2023 01.07.2023
-
-Art. 20 al. 5
-
-modifié
-
-21.06.2023 01.07.2023
-
-Art. 20 al. 6
-
-modifié
-
-21.06.2023 01.07.2023
-
-Art. 20a
-
-introduit
-
-21.06.2023 01.07.2023
-
-Art. 21 al. 1
-
-modifié
-
-21.06.2023 01.07.2023
-
-Art. 21 al. 2
-
-modifié
-
-21.06.2023 01.07.2023
-
-Art. 21 al. 3
-
-modifié
-
-21.06.2023 01.07.2023
-
-Art. 21 al. 4
-
-abrogé
-
-21.06.2023 01.07.2023
-
-Art. 21 al. 5
-
-abrogé
-
-21.06.2023 01.07.2023
-
-Art. 22 al. 1
-
-modifié
-
-21.06.2023 01.07.2023
-
-Art. 22 al. 2
-
-21.06.2023 01.07.2023
-
-Art. 22 al. 2
-
-21.06.2023 01.07.2023
-
-Art. 22 al. 3
-
-modifié
-
-21.06.2023 01.07.2023
-
-Art. 22 al. 4
-
-modifié
-
-21.06.2023 01.07.2023
-
-Art. 22 al. 4, a)
-
-introduit
-
-21.06.2023 01.07.2023
-
-Art. 22 al. 4, b)
-
-introduit
-
-21.06.2023 01.07.2023
-
-Art. 22 al. 5
-
-modifié
-
-21.06.2023 01.07.2023
-
-Art. 22 al. 6
-
-modifié
-
-21.06.2023 01.07.2023
-
-Art. 22 al. 7
-
-modifié
-
-bis
-
-abrogé
-bis
-
-introduit
-
-Source
-publication
-RO/AGS 2023076
-RO/AGS 2023076
-RO/AGS 2023076
-RO/AGS 2023076
-RO/AGS 2023076
-RO/AGS 2023076
-RO/AGS 2023076
-RO/AGS 2023076
-RO/AGS 2023076
-RO/AGS 2023076
-RO/AGS 2023076
-RO/AGS 2023076
-RO/AGS 2023076
-RO/AGS 2023076
-RO/AGS 2023076
-RO/AGS 2023076
-RO/AGS 2023076
-RO/AGS 2023076
-RO/AGS 2023076
-RO/AGS 2023076
-RO/AGS 2023076
-RO/AGS 2023076
-RO/AGS 2023076
-RO/AGS 2023076
-RO/AGS 2023076
-RO/AGS 2023076
-RO/AGS 2023076
-
-23
-
-540.101
-Adoption
-
-Entrée en vigueur Elément
-
-Modification
-
-21.06.2023 01.07.2023
-
-Art. 23 al. 1
-
-modifié
-
-21.06.2023 01.07.2023
-
-Titre 3a
-
-introduit
-
-21.06.2023 01.07.2023
-
-Art. 23a
-
-introduit
-
-21.06.2023 01.07.2023
-
-Art. A1-1 al. 1
-
-abrogé
-
-21.06.2023 01.07.2023
-
-Art. A1-1 al. 4
-
-abrogé
-
-21.06.2023 01.07.2023
-
-Art. A2-1
-
-titre modifié
-
-21.06.2023 01.07.2023
-
-Art. A2-2 al. 1
-
-modifié
-
-21.06.2023 01.07.2023
-
-Art. A2-2 al. 2
-
-modifié
-
-21.06.2023 01.07.2023
-
-Art. A2-2 al. 2,
-Tableau, "1.1" /
-"Francs"
-Art. A2-2 al. 2,
-Tableau, "2.1" /
-"Francs"
-Art. A2-2 al. 2,
-Tableau, "3.1" /
-"Francs"
-Art. A2-2 al. 2,
-Tableau, "3.2" /
-"Francs"
-Art. A2-2 al. 2,
-Tableau, "3.3" /
-"Francs"
-Art. A2-2 al. 2,
-Tableau, "4.1" /
-"Francs"
-Art. A2-2 al. 2,
-Tableau, "4.2" /
-"Francs"
-Art. A2-2 al. 2,
-Tableau, "4.3" /
-"Francs"
-Art. A2-2 al. 2,
-Tableau, "5.1" /
-"Francs"
-Art. A2-2 al. 2,
-Tableau, "5.2" /
-"Francs"
-Art. A2-2 al. 2,
-Tableau, "7.1" /
-"Francs"
-Art. A2-2 al. 2,
-Tableau, "7.1.1" /
-"Francs"
-Art. A2-2 al. 2,
-Tableau, "7.1.2" /
-"Francs"
-
-modifié
-
-21.06.2023 01.07.2023
-21.06.2023 01.07.2023
-21.06.2023 01.07.2023
-21.06.2023 01.07.2023
-21.06.2023 01.07.2023
-21.06.2023 01.07.2023
-21.06.2023 01.07.2023
-21.06.2023 01.07.2023
-21.06.2023 01.07.2023
-21.06.2023 01.07.2023
-21.06.2023 01.07.2023
-21.06.2023 01.07.2023
-
-24
-
-Source
-publication
-RO/AGS 2023076
-RO/AGS 2023076
-RO/AGS 2023076
-RO/AGS 2023076
-RO/AGS 2023076
-RO/AGS 2023076
-RO/AGS 2023076
-RO/AGS 2023076
-RO/AGS 2023076
-
-modifié
-
-RO/AGS 2023076
-
-modifié
-
-RO/AGS 2023076
-
-modifié
-
-RO/AGS 2023076
-
-modifié
-
-RO/AGS 2023076
-
-modifié
-
-RO/AGS 2023076
-
-modifié
-
-RO/AGS 2023076
-
-modifié
-
-RO/AGS 2023076
-
-modifié
-
-RO/AGS 2023076
-
-modifié
-
-RO/AGS 2023076
-
-modifié
-
-RO/AGS 2023076
-
-modifié
-
-RO/AGS 2023076
-
-modifié
-
-RO/AGS 2023076
-
-540.101
-Adoption
-
-Entrée en vigueur Elément
-
-21.06.2023 01.07.2023
-21.06.2023 01.07.2023
-21.06.2023 01.07.2023
-21.06.2023 01.07.2023
-21.06.2023 01.07.2023
-21.06.2023 01.07.2023
-21.06.2023 01.07.2023
-21.06.2023 01.07.2023
-21.06.2023 01.07.2023
-21.06.2023 01.07.2023
-21.06.2023 01.07.2023
-21.06.2023 01.07.2023
-21.06.2023 01.07.2023
-21.06.2023 01.07.2023
-21.06.2023 01.07.2023
-21.06.2023 01.07.2023
-21.06.2023 01.07.2023
-21.06.2023 01.07.2023
-
-Art. A2-2 al. 2,
-Tableau, "7.1.3" /
-"Francs"
-Art. A2-2 al. 2,
-Tableau, "7.2" /
-"Francs"
-Art. A2-2 al. 2,
-Tableau, "7.2.1" /
-"Francs"
-Art. A2-2 al. 2,
-Tableau, "7.2.2" /
-"Francs"
-Art. A2-2 al. 2,
-Tableau, "8.1" /
-"Francs"
-Art. A2-2 al. 2,
-Tableau, "8.2" /
-"Francs"
-Art. A2-2 al. 2,
-Tableau, "8.3" /
-"Francs"
-Art. A2-2 al. 2,
-Tableau, "8.4" /
-"Francs"
-Art. A2-2 al. 2,
-Tableau, "9.1" /
-"Francs"
-Art. A2-2 al. 2,
-Tableau, "9.1.1" /
-"Francs"
-Art. A2-2 al. 2,
-Tableau, "9.1.2" /
-"Francs"
-Art. A2-2 al. 2,
-Tableau, "10.1" /
-"Francs"
-Art. A2-2 al. 2,
-Tableau, "10.2" /
-"Francs"
-Art. A2-2 al. 2,
-Tableau, "10.3" /
-"Francs"
-Art. A2-2 al. 2,
-Tableau, "10.4" /
-"Francs"
-Art. A2-2 al. 2,
-Tableau, "18.1" /
-"Francs"
-Art. A2-2 al. 2,
-Tableau, "18.2" /
-"Francs"
-Art. A2-2 al. 2,
-Tableau, "40.01" /
-"Francs"
-
-Modification
-modifié
-
-Source
-publication
-RO/AGS 2023076
-
-modifié
-
-RO/AGS 2023076
-
-modifié
-
-RO/AGS 2023076
-
-modifié
-
-RO/AGS 2023076
-
-modifié
-
-RO/AGS 2023076
-
-modifié
-
-RO/AGS 2023076
-
-modifié
-
-RO/AGS 2023076
-
-modifié
-
-RO/AGS 2023076
-
-modifié
-
-RO/AGS 2023076
-
-modifié
-
-RO/AGS 2023076
-
-modifié
-
-RO/AGS 2023076
-
-modifié
-
-RO/AGS 2023076
-
-modifié
-
-RO/AGS 2023076
-
-modifié
-
-RO/AGS 2023076
-
-modifié
-
-RO/AGS 2023076
-
-modifié
-
-RO/AGS 2023076
-
-modifié
-
-RO/AGS 2023076
-
-modifié
-
-RO/AGS 2023076
-
-25
-
-540.101
-Adoption
-
-Entrée en vigueur Elément
-
-21.06.2023 01.07.2023
-21.06.2023 01.07.2023
-21.06.2023 01.07.2023
-21.06.2023 01.07.2023
-21.06.2023 01.07.2023
-21.06.2023 01.07.2023
-21.06.2023 01.07.2023
-21.06.2023 01.07.2023
-21.06.2023 01.07.2023
-21.06.2023 01.07.2023
-21.06.2023 01.07.2023
-21.06.2023 01.07.2023
-21.06.2023 01.07.2023
-21.06.2023 01.07.2023
-21.06.2023 01.07.2023
-21.06.2023 01.07.2023
-21.06.2023 01.07.2023
-21.06.2023 01.07.2023
-
-26
-
-Art. A2-2 al. 2,
-Tableau, "40.02" /
-"Francs"
-Art. A2-2 al. 2,
-Tableau, "40.03" /
-"Francs"
-Art. A2-2 al. 2,
-Tableau, "40.04" /
-"Francs"
-Art. A2-2 al. 2,
-Tableau, "40.05" /
-"Francs"
-Art. A2-2 al. 2,
-Tableau, "40.06" /
-"Francs"
-Art. A2-2 al. 2,
-Tableau, "40.07" /
-"Francs"
-Art. A2-2 al. 2,
-Tableau, "40.08" /
-"Francs"
-Art. A2-2 al. 2,
-Tableau, "40.09" /
-"Francs"
-Art. A2-2 al. 2,
-Tableau, "40.10" /
-"Francs"
-Art. A2-2 al. 2,
-Tableau, "50.01" /
-"Francs"
-Art. A2-2 al. 2,
-Tableau, "50.02" /
-"Francs"
-Art. A2-2 al. 2,
-Tableau, "50.03" /
-"Francs"
-Art. A2-2 al. 2,
-Tableau, "50.04" /
-"Francs"
-Art. A2-2 al. 2,
-Tableau, "50.05" /
-"Francs"
-Art. A2-2 al. 2,
-Tableau, "50.06" /
-"Francs"
-Art. A2-2 al. 2,
-Tableau, "50.07" /
-"Francs"
-Art. A2-2 al. 2,
-Tableau, "50.08" /
-"Francs"
-Art. A2-2 al. 2,
-Tableau, "50.09" /
-"Francs"
-
-Modification
-modifié
-
-Source
-publication
-RO/AGS 2023076
-
-modifié
-
-RO/AGS 2023076
-
-modifié
-
-RO/AGS 2023076
-
-modifié
-
-RO/AGS 2023076
-
-modifié
-
-RO/AGS 2023076
-
-modifié
-
-RO/AGS 2023076
-
-modifié
-
-RO/AGS 2023076
-
-modifié
-
-RO/AGS 2023076
-
-modifié
-
-RO/AGS 2023076
-
-modifié
-
-RO/AGS 2023076
-
-modifié
-
-RO/AGS 2023076
-
-modifié
-
-RO/AGS 2023076
-
-modifié
-
-RO/AGS 2023076
-
-modifié
-
-RO/AGS 2023076
-
-modifié
-
-RO/AGS 2023076
-
-modifié
-
-RO/AGS 2023076
-
-modifié
-
-RO/AGS 2023076
-
-modifié
-
-RO/AGS 2023076
-
-540.101
-Adoption
-
-Entrée en vigueur Elément
-
-21.06.2023 01.07.2023
-
-Modification
-modifié
-
-21.06.2023 01.07.2023
-
-Art. A2-2 al. 2,
-Tableau, "50.10" /
-"Francs"
-Art. A2-2 al. 2,
-Tableau, "60.01" /
-"Francs"
-Art. A2-2 al. 2,
-Tableau, "60.03" /
-"Francs"
-Titre A3
-
-21.06.2023 01.07.2023
-
-Art. A3-1
-
-introduit
-
-21.06.2023 01.07.2023
-
-Art. A3-2
-
-introduit
-
-21.06.2023 01.07.2023
-21.06.2023 01.07.2023
-
-Source
-publication
-RO/AGS 2023076
-
-modifié
-
-RO/AGS 2023076
-
-modifié
-
-RO/AGS 2023076
-
-introduit
-
-RO/AGS 2023076
-RO/AGS 2023076
-RO/AGS 2023076
-
-27
-
-540.101
-
-Tableau des modifications par disposition
-Elément
-
-Modification
-
-Acte législatif
-Préambule
-
-Entrée en
-vigueur
-12.12.2001 01.01.2002
-21.06.2023 01.07.2023
-
-Art. 1 al. 2, c)
-Art. 1 al. 3
-Art. 2 al. 1
-Art. 2 al. 2
-Art. 3 al. 1
-Art. 4 al. 1
-Art. 4 al. 2
-Art. 4 al. 3
-Art. 5 al. 1
-Art. 5 al. 4
-Art. 5 al. 5
-Art. 7 al. 2, c)
-Art. 7 al. 2, f)
-Art. 7 al. 2, g)
-Art. 7 al. 2, h)
-Art. 7 al. 2, h)
-
-25.06.2008
-25.06.2008
-25.06.2008
-25.06.2008
-25.06.2008
-25.06.2008
-25.06.2008
-25.06.2008
-25.06.2008
-25.06.2008
-25.06.2008
-25.06.2008
-25.06.2008
-25.06.2008
-25.06.2008
-21.06.2023
-
-25.07.2008
-25.07.2008
-25.07.2008
-25.07.2008
-25.07.2008
-25.07.2008
-25.07.2008
-25.07.2008
-25.07.2008
-25.07.2008
-25.07.2008
-25.07.2008
-25.07.2008
-25.07.2008
-25.07.2008
-01.07.2023
-
-modifié
-modifié
-modifié
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-
-Art. 7 al. 3
-Art. 7 al. 4
-Art. 8 al. 2
-Art. 9 al. 1
-Art. 9 al. 2
-Art. 9 al. 3
-Art. 10 al. 2
-Art. 10 al. 3
-Art. 10 al. 4
-Art. 10 al. 5
-Art. 11 al. 1
-Art. 11 al. 1
-
-25.06.2008
-25.06.2008
-25.06.2008
-25.06.2008
-25.06.2008
-25.06.2008
-25.06.2008
-25.06.2008
-25.06.2008
-25.06.2008
-25.06.2008
-21.06.2023
-
-25.07.2008
-25.07.2008
-25.07.2008
-25.07.2008
-25.07.2008
-25.07.2008
-25.07.2008
-25.07.2008
-25.07.2008
-25.07.2008
-25.07.2008
-01.07.2023
-
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-modifié
-modifié
-modifié
-introduit
-modifié
-modifié
-
-Art. 11 al. 2
-Art. 11 al. 3
-Art. 11 al. 4
-Art. 11 al. 5
-Art. 11 al. 6
-Art. 11 al. 7
-Art. 12 al. 1
-Art. 12 al. 2
-Art. 12 al. 3
-Art. 13 al. 1
-Art. 13 al. 2
-Art. 13 al. 3
-Art. 13 al. 4
-Art. 14 al. 2
-Art. 14 al. 3
-Art. 14 al. 4
-
-25.06.2008
-25.06.2008
-25.06.2008
-25.06.2008
-25.06.2008
-25.06.2008
-25.06.2008
-25.06.2008
-25.06.2008
-25.06.2008
-25.06.2008
-25.06.2008
-25.06.2008
-25.06.2008
-25.06.2008
-25.06.2008
-
-25.07.2008
-25.07.2008
-25.07.2008
-25.07.2008
-25.07.2008
-25.07.2008
-25.07.2008
-25.07.2008
-25.07.2008
-25.07.2008
-25.07.2008
-25.07.2008
-25.07.2008
-25.07.2008
-25.07.2008
-25.07.2008
-
-modifié
-modifié
-abrogé
-abrogé
-abrogé
-abrogé
-modifié
-introduit
-introduit
-modifié
-modifié
-modifié
-introduit
-modifié
-modifié
-introduit
-
-28
-
-Adoption
-
-première version
-modifié
-
-Source
-publication
-BO/Abl. 51/2001
-RO/AGS 2023076
-BO/Abl. 30/2008
-BO/Abl. 30/2008
-BO/Abl. 30/2008
-BO/Abl. 30/2008
-BO/Abl. 30/2008
-BO/Abl. 30/2008
-BO/Abl. 30/2008
-BO/Abl. 30/2008
-BO/Abl. 30/2008
-BO/Abl. 30/2008
-BO/Abl. 30/2008
-BO/Abl. 30/2008
-BO/Abl. 30/2008
-BO/Abl. 30/2008
-BO/Abl. 30/2008
-RO/AGS 2023076
-BO/Abl. 30/2008
-BO/Abl. 30/2008
-BO/Abl. 30/2008
-BO/Abl. 30/2008
-BO/Abl. 30/2008
-BO/Abl. 30/2008
-BO/Abl. 30/2008
-BO/Abl. 30/2008
-BO/Abl. 30/2008
-BO/Abl. 30/2008
-BO/Abl. 30/2008
-RO/AGS 2023076
-BO/Abl. 30/2008
-BO/Abl. 30/2008
-BO/Abl. 30/2008
-BO/Abl. 30/2008
-BO/Abl. 30/2008
-BO/Abl. 30/2008
-BO/Abl. 30/2008
-BO/Abl. 30/2008
-BO/Abl. 30/2008
-BO/Abl. 30/2008
-BO/Abl. 30/2008
-BO/Abl. 30/2008
-BO/Abl. 30/2008
-BO/Abl. 30/2008
-BO/Abl. 30/2008
-BO/Abl. 30/2008
-
-540.101
-Elément
-
-Adoption
-
-Art. 15
-
-Entrée en
-vigueur
-21.06.2023 01.07.2023
-
-Art. 15 al. 1
-Art. 15 al. 2
-Titre 3
-Titre 3
-
-25.06.2008
-25.06.2008
-25.06.2008
-21.06.2023
-
-Art. 16 al. 1
-Art. 16 al. 1
-
-25.06.2008 25.07.2008
-21.06.2023 01.07.2023
-
-Art. 16 al. 2
-Art. 16 al. 2, a)
-Art. 16 al. 2, b)
-Art. 16 al. 3
-Art. 16 al. 3, a)
-
-25.06.2008
-25.06.2008
-25.06.2008
-25.06.2008
-21.06.2023
-
-Art. 16 al. 3, b)
-
-21.06.2023 01.07.2023
-
-Art. 17 al. 1
-Art. 17 al. 1
-
-25.06.2008 25.07.2008
-21.06.2023 01.07.2023
-
-Art. 17 al. 2
-Art. 17 al. 3
-Art. 18
-Art. 18 al. 1
-Art. 18 al. 1
-
-25.06.2008
-25.06.2008
-25.06.2008
-25.06.2008
-21.06.2023
-
-Art. 18 al. 2
-Art. 18 al. 3
-Art. 18 al. 3
-
-25.06.2008 25.07.2008
-25.06.2008 25.07.2008
-21.06.2023 01.07.2023
-
-Art. 18 al. 4
-Art. 18 al. 4
-
-25.06.2008 25.07.2008
-21.06.2023 01.07.2023
-
-Art. 18 al. 6
-
-21.06.2023 01.07.2023
-
-Art. 19
-Art. 19 al. 1
-
-25.06.2008 25.07.2008
-21.06.2023 01.07.2023
-
-Art. 19 al. 2
-
-21.06.2023 01.07.2023
-
-Art. 20
-Art. 20 al. 1
-
-25.06.2008 25.07.2008
-21.06.2023 01.07.2023
-
-Art. 20 al. 2
-
-21.06.2023 01.07.2023
-
-Art. 20 al. 2, a)
-
-21.06.2023 01.07.2023
-
-Art. 20 al. 2, b)
-
-21.06.2023 01.07.2023
-
-Art. 20 al. 2, c)
-
-21.06.2023 01.07.2023
-
-Art. 20 al. 2bis
-
-21.06.2023 01.07.2023
-
-25.07.2008
-25.07.2008
-25.07.2008
-01.07.2023
-
-25.07.2008
-25.07.2008
-25.07.2008
-25.07.2008
-01.07.2023
-
-25.07.2008
-25.07.2008
-25.07.2008
-25.07.2008
-01.07.2023
-
-Modification
-
-Source
-publication
-abrogé
-RO/AGS 2023076
-modifié
-BO/Abl. 30/2008
-modifié
-BO/Abl. 30/2008
-modifié
-BO/Abl. 30/2008
-modifié
-RO/AGS 2023076
-modifié
-BO/Abl. 30/2008
-modifié
-RO/AGS 2023076
-modifié
-BO/Abl. 30/2008
-abrogé
-BO/Abl. 30/2008
-abrogé
-BO/Abl. 30/2008
-introduit
-BO/Abl. 30/2008
-modifié
-RO/AGS 2023076
-modifié
-RO/AGS 2023076
-modifié
-BO/Abl. 30/2008
-modifié
-RO/AGS 2023076
-modifié
-BO/Abl. 30/2008
-introduit
-BO/Abl. 30/2008
-titre modifié
-BO/Abl. 30/2008
-modifié
-BO/Abl. 30/2008
-modifié
-RO/AGS 2023076
-modifié
-BO/Abl. 30/2008
-modifié
-BO/Abl. 30/2008
-modifié
-RO/AGS 2023076
-modifié
-BO/Abl. 30/2008
-modifié
-RO/AGS 2023076
-introduit
-RO/AGS 2023076
-révisé totalement BO/Abl. 30/2008
-modifié
-RO/AGS 2023076
-modifié
-RO/AGS 2023076
-révisé totalement BO/Abl. 30/2008
-modifié
-RO/AGS 2023076
-modifié
-RO/AGS 2023076
-introduit
-RO/AGS 2023076
-introduit
-RO/AGS 2023076
-introduit
-RO/AGS 2023076
-introduit
-RO/AGS 2023076
-
-29
-
-540.101
-Elément
-Art. 20 al. 3
-
-Entrée en
-vigueur
-21.06.2023 01.07.2023
-
-Art. 20 al. 4
-
-21.06.2023 01.07.2023
-
-Art. 20 al. 5
-
-21.06.2023 01.07.2023
-
-Art. 20 al. 6
-
-21.06.2023 01.07.2023
-
-Art. 20a
-
-21.06.2023 01.07.2023
-
-Art. 21
-Art. 21 al. 1
-
-25.06.2008 25.07.2008
-21.06.2023 01.07.2023
-
-Art. 21 al. 2
-
-21.06.2023 01.07.2023
-
-Art. 21 al. 3
-
-21.06.2023 01.07.2023
-
-Art. 21 al. 4
-
-21.06.2023 01.07.2023
-
-Art. 21 al. 5
-
-21.06.2023 01.07.2023
-
-Art. 22 al. 1
-
-21.06.2023 01.07.2023
-
-Art. 22 al. 2
-Art. 22 al. 2
-
-25.06.2008 25.07.2008
-21.06.2023 01.07.2023
-
-Art. 22 al. 2bis
-
-21.06.2023 01.07.2023
-
-Art. 22 al. 3
-
-21.06.2023 01.07.2023
-
-Art. 22 al. 4
-Art. 22 al. 4
-
-25.06.2008 25.07.2008
-21.06.2023 01.07.2023
-
-Art. 22 al. 4, a)
-
-21.06.2023 01.07.2023
-
-Art. 22 al. 4, b)
-
-21.06.2023 01.07.2023
-
-Art. 22 al. 5
-
-21.06.2023 01.07.2023
-
-Art. 22 al. 6
-Art. 22 al. 6
-
-25.06.2008 25.07.2008
-21.06.2023 01.07.2023
-
-Art. 22 al. 7
-Art. 22 al. 7
-
-25.06.2008 25.07.2008
-21.06.2023 01.07.2023
-
-Art. 23 al. 1
-Art. 23 al. 1
-
-25.06.2008 25.07.2008
-21.06.2023 01.07.2023
-
-Art. 23 al. 2
-Titre 3a
-
-25.06.2008 25.07.2008
-21.06.2023 01.07.2023
-
-Art. 23a
-
-21.06.2023 01.07.2023
-
-Art. 24 al. 1
-Art. 24 al. 2
-
-25.06.2008 25.07.2008
-25.06.2008 25.07.2008
-
-30
-
-Adoption
-
-Modification
-
-Source
-publication
-modifié
-RO/AGS 2023076
-modifié
-RO/AGS 2023076
-modifié
-RO/AGS 2023076
-modifié
-RO/AGS 2023076
-introduit
-RO/AGS 2023076
-révisé totalement BO/Abl. 30/2008
-modifié
-RO/AGS 2023076
-modifié
-RO/AGS 2023076
-modifié
-RO/AGS 2023076
-abrogé
-RO/AGS 2023076
-abrogé
-RO/AGS 2023076
-modifié
-RO/AGS 2023076
-modifié
-BO/Abl. 30/2008
-abrogé
-RO/AGS 2023076
-introduit
-RO/AGS 2023076
-modifié
-RO/AGS 2023076
-modifié
-BO/Abl. 30/2008
-modifié
-RO/AGS 2023076
-introduit
-RO/AGS 2023076
-introduit
-RO/AGS 2023076
-modifié
-RO/AGS 2023076
-modifié
-BO/Abl. 30/2008
-modifié
-RO/AGS 2023076
-introduit
-BO/Abl. 30/2008
-modifié
-RO/AGS 2023076
-modifié
-BO/Abl. 30/2008
-modifié
-RO/AGS 2023076
-modifié
-BO/Abl. 30/2008
-introduit
-RO/AGS 2023076
-introduit
-RO/AGS 2023076
-modifié
-BO/Abl. 30/2008
-modifié
-BO/Abl. 30/2008
-
-540.101
-Elément
-
-Adoption
-
-Modification
-
-Titre A1
-Art. A1-1
-Art. A1-1 al. 1
-
-Entrée en
-vigueur
-25.06.2008 25.07.2008
-25.06.2008 25.07.2008
-21.06.2023 01.07.2023
-
-Art. A1-1 al. 4
-
-21.06.2023 01.07.2023
-
-abrogé
-
-Art. A2-1
-
-21.06.2023 01.07.2023
-
-titre modifié
-
-Art. A2-2
-Art. A2-2
-Art. A2-2
-Art. A2-2
-Art. A2-2 al. 1
-
-11.04.2005
-07.03.2008
-25.06.2008
-08.03.2017
-21.06.2023
-
-révisé totalement
-révisé totalement
-révisé totalement
-révisé totalement
-modifié
-
-Art. A2-2 al. 2
-
-21.06.2023 01.07.2023
-
-modifié
-
-Art. A2-2 al. 2, Tableau,
-"1.1" / "Francs"
-Art. A2-2 al. 2, Tableau,
-"2.1" / "Francs"
-Art. A2-2 al. 2, Tableau,
-"3.1" / "Francs"
-Art. A2-2 al. 2, Tableau,
-"3.2" / "Francs"
-Art. A2-2 al. 2, Tableau,
-"3.3" / "Francs"
-Art. A2-2 al. 2, Tableau,
-"4.1" / "Francs"
-Art. A2-2 al. 2, Tableau,
-"4.2" / "Francs"
-Art. A2-2 al. 2, Tableau,
-"4.3" / "Francs"
-Art. A2-2 al. 2, Tableau,
-"5.1" / "Francs"
-Art. A2-2 al. 2, Tableau,
-"5.2" / "Francs"
-Art. A2-2 al. 2, Tableau,
-"7.1" / "Francs"
-Art. A2-2 al. 2, Tableau,
-"7.1.1" / "Francs"
-Art. A2-2 al. 2, Tableau,
-"7.1.2" / "Francs"
-Art. A2-2 al. 2, Tableau,
-"7.1.3" / "Francs"
-Art. A2-2 al. 2, Tableau,
-"7.2" / "Francs"
-Art. A2-2 al. 2, Tableau,
-"7.2.1" / "Francs"
-Art. A2-2 al. 2, Tableau,
-"7.2.2" / "Francs"
-Art. A2-2 al. 2, Tableau,
-"8.1" / "Francs"
-Art. A2-2 al. 2, Tableau,
-"8.2" / "Francs"
-
-21.06.2023 01.07.2023
-
-modifié
-
-21.06.2023 01.07.2023
-
-modifié
-
-21.06.2023 01.07.2023
-
-modifié
-
-21.06.2023 01.07.2023
-
-modifié
-
-21.06.2023 01.07.2023
-
-modifié
-
-21.06.2023 01.07.2023
-
-modifié
-
-21.06.2023 01.07.2023
-
-modifié
-
-21.06.2023 01.07.2023
-
-modifié
-
-21.06.2023 01.07.2023
-
-modifié
-
-21.06.2023 01.07.2023
-
-modifié
-
-21.06.2023 01.07.2023
-
-modifié
-
-21.06.2023 01.07.2023
-
-modifié
-
-21.06.2023 01.07.2023
-
-modifié
-
-21.06.2023 01.07.2023
-
-modifié
-
-21.06.2023 01.07.2023
-
-modifié
-
-21.06.2023 01.07.2023
-
-modifié
-
-21.06.2023 01.07.2023
-
-modifié
-
-21.06.2023 01.07.2023
-
-modifié
-
-21.06.2023 01.07.2023
-
-modifié
-
-06.05.2005
-14.03.2008
-25.07.2008
-01.03.2017
-01.07.2023
-
-introduit
-introduit
-abrogé
-
-Source
-publication
-BO/Abl. 30/2008
-BO/Abl. 30/2008
-RO/AGS 2023076
-RO/AGS 2023076
-RO/AGS 2023076
-BO/Abl. 18/2005
-BO/Abl. 11/2008
-BO/Abl. 30/2008
-BO/Abl. 11/2017
-RO/AGS 2023076
-RO/AGS 2023076
-RO/AGS 2023076
-RO/AGS 2023076
-RO/AGS 2023076
-RO/AGS 2023076
-RO/AGS 2023076
-RO/AGS 2023076
-RO/AGS 2023076
-RO/AGS 2023076
-RO/AGS 2023076
-RO/AGS 2023076
-RO/AGS 2023076
-RO/AGS 2023076
-RO/AGS 2023076
-RO/AGS 2023076
-RO/AGS 2023076
-RO/AGS 2023076
-RO/AGS 2023076
-RO/AGS 2023076
-RO/AGS 2023076
-
-31
-
-540.101
-Elément
-Art. A2-2 al. 2, Tableau,
-"8.3" / "Francs"
-Art. A2-2 al. 2, Tableau,
-"8.4" / "Francs"
-Art. A2-2 al. 2, Tableau,
-"9.1" / "Francs"
-Art. A2-2 al. 2, Tableau,
-"9.1.1" / "Francs"
-Art. A2-2 al. 2, Tableau,
-"9.1.2" / "Francs"
-Art. A2-2 al. 2, Tableau,
-"10.1" / "Francs"
-Art. A2-2 al. 2, Tableau,
-"10.2" / "Francs"
-Art. A2-2 al. 2, Tableau,
-"10.3" / "Francs"
-Art. A2-2 al. 2, Tableau,
-"10.4" / "Francs"
-Art. A2-2 al. 2, Tableau,
-"18.1" / "Francs"
-Art. A2-2 al. 2, Tableau,
-"18.2" / "Francs"
-Art. A2-2 al. 2, Tableau,
-"40.01" / "Francs"
-Art. A2-2 al. 2, Tableau,
-"40.02" / "Francs"
-Art. A2-2 al. 2, Tableau,
-"40.03" / "Francs"
-Art. A2-2 al. 2, Tableau,
-"40.04" / "Francs"
-Art. A2-2 al. 2, Tableau,
-"40.05" / "Francs"
-Art. A2-2 al. 2, Tableau,
-"40.06" / "Francs"
-Art. A2-2 al. 2, Tableau,
-"40.07" / "Francs"
-Art. A2-2 al. 2, Tableau,
-"40.08" / "Francs"
-Art. A2-2 al. 2, Tableau,
-"40.09" / "Francs"
-Art. A2-2 al. 2, Tableau,
-"40.10" / "Francs"
-Art. A2-2 al. 2, Tableau,
-"50.01" / "Francs"
-Art. A2-2 al. 2, Tableau,
-"50.02" / "Francs"
-Art. A2-2 al. 2, Tableau,
-"50.03" / "Francs"
-Art. A2-2 al. 2, Tableau,
-"50.04" / "Francs"
-Art. A2-2 al. 2, Tableau,
-"50.05" / "Francs"
-Art. A2-2 al. 2, Tableau,
-"50.06" / "Francs"
-
-32
-
-Adoption
-
-Entrée en
-vigueur
-21.06.2023 01.07.2023
-
-Modification
-
-21.06.2023 01.07.2023
-
-modifié
-
-21.06.2023 01.07.2023
-
-modifié
-
-21.06.2023 01.07.2023
-
-modifié
-
-21.06.2023 01.07.2023
-
-modifié
-
-21.06.2023 01.07.2023
-
-modifié
-
-21.06.2023 01.07.2023
-
-modifié
-
-21.06.2023 01.07.2023
-
-modifié
-
-21.06.2023 01.07.2023
-
-modifié
-
-21.06.2023 01.07.2023
-
-modifié
-
-21.06.2023 01.07.2023
-
-modifié
-
-21.06.2023 01.07.2023
-
-modifié
-
-21.06.2023 01.07.2023
-
-modifié
-
-21.06.2023 01.07.2023
-
-modifié
-
-21.06.2023 01.07.2023
-
-modifié
-
-21.06.2023 01.07.2023
-
-modifié
-
-21.06.2023 01.07.2023
-
-modifié
-
-21.06.2023 01.07.2023
-
-modifié
-
-21.06.2023 01.07.2023
-
-modifié
-
-21.06.2023 01.07.2023
-
-modifié
-
-21.06.2023 01.07.2023
-
-modifié
-
-21.06.2023 01.07.2023
-
-modifié
-
-21.06.2023 01.07.2023
-
-modifié
-
-21.06.2023 01.07.2023
-
-modifié
-
-21.06.2023 01.07.2023
-
-modifié
-
-21.06.2023 01.07.2023
-
-modifié
-
-21.06.2023 01.07.2023
-
-modifié
-
-modifié
-
-Source
-publication
-RO/AGS 2023076
-RO/AGS 2023076
-RO/AGS 2023076
-RO/AGS 2023076
-RO/AGS 2023076
-RO/AGS 2023076
-RO/AGS 2023076
-RO/AGS 2023076
-RO/AGS 2023076
-RO/AGS 2023076
-RO/AGS 2023076
-RO/AGS 2023076
-RO/AGS 2023076
-RO/AGS 2023076
-RO/AGS 2023076
-RO/AGS 2023076
-RO/AGS 2023076
-RO/AGS 2023076
-RO/AGS 2023076
-RO/AGS 2023076
-RO/AGS 2023076
-RO/AGS 2023076
-RO/AGS 2023076
-RO/AGS 2023076
-RO/AGS 2023076
-RO/AGS 2023076
-RO/AGS 2023076
-
-540.101
-Elément
-
-Entrée en
-vigueur
-21.06.2023 01.07.2023
-
-Modification
-
-21.06.2023 01.07.2023
-
-modifié
-
-21.06.2023 01.07.2023
-
-modifié
-
-21.06.2023 01.07.2023
-
-modifié
-
-21.06.2023 01.07.2023
-
-modifié
-
-21.06.2023 01.07.2023
-
-modifié
-
-21.06.2023 01.07.2023
-
-introduit
-
-Art. A3-1
-
-21.06.2023 01.07.2023
-
-introduit
-
-Art. A3-2
-
-21.06.2023 01.07.2023
-
-introduit
-
-Art. A2-2 al. 2, Tableau,
-"50.07" / "Francs"
-Art. A2-2 al. 2, Tableau,
-"50.08" / "Francs"
-Art. A2-2 al. 2, Tableau,
-"50.09" / "Francs"
-Art. A2-2 al. 2, Tableau,
-"50.10" / "Francs"
-Art. A2-2 al. 2, Tableau,
-"60.01" / "Francs"
-Art. A2-2 al. 2, Tableau,
-"60.03" / "Francs"
-Titre A3
-
-Adoption
-
-modifié
-
-Source
-publication
-RO/AGS 2023076
-RO/AGS 2023076
-RO/AGS 2023076
-RO/AGS 2023076
-RO/AGS 2023076
-RO/AGS 2023076
-RO/AGS 2023076
-RO/AGS 2023076
-RO/AGS 2023076
-
-33
+| Adoption | Entrée en vigueur | Elément | Modification | Source publication |
+|---|---|---|---|---|
+| 12.12.2001 | 01.01.2002 | Acte législatif | première version | BO/Abl. 51/2001 |
+| 11.04.2005 | 06.05.2005 | Art. A2-2 | révisé totalement | BO/Abl. 18/2005 |
+| 07.03.2008 | 14.03.2008 | Art. A2-2 | révisé totalement | BO/Abl. 11/2008 |
+| 25.06.2008 | 25.07.2008 | Art. 1 al. 2, c) | modifié | BO/Abl. 30/2008 |
+| 25.06.2008 | 25.07.2008 | Art. 1 al. 3 | modifié | BO/Abl. 30/2008 |
+| 25.06.2008 | 25.07.2008 | Art. 2 al. 1 | modifié | BO/Abl. 30/2008 |
+| 25.06.2008 | 25.07.2008 | Art. 2 al. 2 | introduit | BO/Abl. 30/2008 |
+| 25.06.2008 | 25.07.2008 | Art. 3 al. 1 | modifié | BO/Abl. 30/2008 |
+| 25.06.2008 | 25.07.2008 | Art. 4 al. 1 | modifié | BO/Abl. 30/2008 |
+| 25.06.2008 | 25.07.2008 | Art. 4 al. 2 | modifié | BO/Abl. 30/2008 |
+| 25.06.2008 | 25.07.2008 | Art. 4 al. 3 | modifié | BO/Abl. 30/2008 |
+| 25.06.2008 | 25.07.2008 | Art. 5 al. 1 | modifié | BO/Abl. 30/2008 |
+| 25.06.2008 | 25.07.2008 | Art. 5 al. 4 | modifié | BO/Abl. 30/2008 |
+| 25.06.2008 | 25.07.2008 | Art. 5 al. 5 | introduit | BO/Abl. 30/2008 |
+| 25.06.2008 | 25.07.2008 | Art. 7 al. 2, c) | modifié | BO/Abl. 30/2008 |
+| 25.06.2008 | 25.07.2008 | Art. 7 al. 2, f) | modifié | BO/Abl. 30/2008 |
+| 25.06.2008 | 25.07.2008 | Art. 7 al. 2, g) | modifié | BO/Abl. 30/2008 |
+| 25.06.2008 | 25.07.2008 | Art. 7 al. 2, h) | modifié | BO/Abl. 30/2008 |
+| 25.06.2008 | 25.07.2008 | Art. 7 al. 3 | modifié | BO/Abl. 30/2008 |
+| 25.06.2008 | 25.07.2008 | Art. 7 al. 4 | modifié | BO/Abl. 30/2008 |
+| 25.06.2008 | 25.07.2008 | Art. 8 al. 2 | modifié | BO/Abl. 30/2008 |
+| 25.06.2008 | 25.07.2008 | Art. 9 al. 1 | modifié | BO/Abl. 30/2008 |
+| 25.06.2008 | 25.07.2008 | Art. 9 al. 2 | modifié | BO/Abl. 30/2008 |
+| 25.06.2008 | 25.07.2008 | Art. 9 al. 3 | introduit | BO/Abl. 30/2008 |
+| 25.06.2008 | 25.07.2008 | Art. 10 al. 2 | modifié | BO/Abl. 30/2008 |
+| 25.06.2008 | 25.07.2008 | Art. 10 al. 3 | modifié | BO/Abl. 30/2008 |
+| 25.06.2008 | 25.07.2008 | Art. 10 al. 4 | modifié | BO/Abl. 30/2008 |
+| 25.06.2008 | 25.07.2008 | Art. 10 al. 5 | introduit | BO/Abl. 30/2008 |
+| 25.06.2008 | 25.07.2008 | Art. 11 al. 1 | modifié | BO/Abl. 30/2008 |
+| 25.06.2008 | 25.07.2008 | Art. 11 al. 2 | modifié | BO/Abl. 30/2008 |
+| 25.06.2008 | 25.07.2008 | Art. 11 al. 3 | modifié | BO/Abl. 30/2008 |
+| 25.06.2008 | 25.07.2008 | Art. 11 al. 4 | abrogé | BO/Abl. 30/2008 |
+| 25.06.2008 | 25.07.2008 | Art. 11 al. 5 | abrogé | BO/Abl. 30/2008 |
+| 25.06.2008 | 25.07.2008 | Art. 11 al. 6 | abrogé | BO/Abl. 30/2008 |
+| 25.06.2008 | 25.07.2008 | Art. 11 al. 7 | abrogé | BO/Abl. 30/2008 |
+| 25.06.2008 | 25.07.2008 | Art. 12 al. 1 | modifié | BO/Abl. 30/2008 |
+| 25.06.2008 | 25.07.2008 | Art. 12 al. 2 | introduit | BO/Abl. 30/2008 |
+| 25.06.2008 | 25.07.2008 | Art. 12 al. 3 | introduit | BO/Abl. 30/2008 |
+| 25.06.2008 | 25.07.2008 | Art. 13 al. 1 | modifié | BO/Abl. 30/2008 |
+| 25.06.2008 | 25.07.2008 | Art. 13 al. 2 | modifié | BO/Abl. 30/2008 |
+| 25.06.2008 | 25.07.2008 | Art. 13 al. 3 | modifié | BO/Abl. 30/2008 |
+| 25.06.2008 | 25.07.2008 | Art. 13 al. 4 | introduit | BO/Abl. 30/2008 |
+| 25.06.2008 | 25.07.2008 | Art. 14 al. 2 | modifié | BO/Abl. 30/2008 |
+| 25.06.2008 | 25.07.2008 | Art. 14 al. 3 | modifié | BO/Abl. 30/2008 |
+| 25.06.2008 | 25.07.2008 | Art. 14 al. 4 | introduit | BO/Abl. 30/2008 |
+| 25.06.2008 | 25.07.2008 | Art. 15 al. 1 | modifié | BO/Abl. 30/2008 |
+| 25.06.2008 | 25.07.2008 | Art. 15 al. 2 | modifié | BO/Abl. 30/2008 |
+| 25.06.2008 | 25.07.2008 | Titre 3 | modifié | BO/Abl. 30/2008 |
+| 25.06.2008 | 25.07.2008 | Art. 16 al. 1 | modifié | BO/Abl. 30/2008 |
+| 25.06.2008 | 25.07.2008 | Art. 16 al. 2 | modifié | BO/Abl. 30/2008 |
+| 25.06.2008 | 25.07.2008 | Art. 16 al. 2, a) | abrogé | BO/Abl. 30/2008 |
+| 25.06.2008 | 25.07.2008 | Art. 16 al. 2, b) | abrogé | BO/Abl. 30/2008 |
+| 25.06.2008 | 25.07.2008 | Art. 16 al. 3 | introduit | BO/Abl. 30/2008 |
+| 25.06.2008 | 25.07.2008 | Art. 17 al. 1 | modifié | BO/Abl. 30/2008 |
+| 25.06.2008 | 25.07.2008 | Art. 17 al. 2 | modifié | BO/Abl. 30/2008 |
+| 25.06.2008 | 25.07.2008 | Art. 17 al. 3 | introduit | BO/Abl. 30/2008 |
+| 25.06.2008 | 25.07.2008 | Art. 18 | titre modifié | BO/Abl. 30/2008 |
+| 25.06.2008 | 25.07.2008 | Art. 18 al. 1 | modifié | BO/Abl. 30/2008 |
+| 25.06.2008 | 25.07.2008 | Art. 18 al. 2 | modifié | BO/Abl. 30/2008 |
+| 25.06.2008 | 25.07.2008 | Art. 18 al. 3 | modifié | BO/Abl. 30/2008 |
+| 25.06.2008 | 25.07.2008 | Art. 18 al. 4 | modifié | BO/Abl. 30/2008 |
+| 25.06.2008 | 25.07.2008 | Art. 19 | révisé totalement | BO/Abl. 30/2008 |
+| 25.06.2008 | 25.07.2008 | Art. 20 | révisé totalement | BO/Abl. 30/2008 |
+| 25.06.2008 | 25.07.2008 | Art. 21 | révisé totalement | BO/Abl. 30/2008 |
+| 25.06.2008 | 25.07.2008 | Art. 22 al. 2 | modifié | BO/Abl. 30/2008 |
+| 25.06.2008 | 25.07.2008 | Art. 22 al. 4 | modifié | BO/Abl. 30/2008 |
+| 25.06.2008 | 25.07.2008 | Art. 22 al. 6 | modifié | BO/Abl. 30/2008 |
+| 25.06.2008 | 25.07.2008 | Art. 22 al. 7 | introduit | BO/Abl. 30/2008 |
+| 25.06.2008 | 25.07.2008 | Art. 23 al. 1 | modifié | BO/Abl. 30/2008 |
+| 25.06.2008 | 25.07.2008 | Art. 23 al. 2 | modifié | BO/Abl. 30/2008 |
+| 25.06.2008 | 25.07.2008 | Art. 24 al. 1 | modifié | BO/Abl. 30/2008 |
+| 25.06.2008 | 25.07.2008 | Art. 24 al. 2 | modifié | BO/Abl. 30/2008 |
+| 25.06.2008 | 25.07.2008 | Titre A1 | introduit | BO/Abl. 30/2008 |
+| 25.06.2008 | 25.07.2008 | Art. A1-1 | introduit | BO/Abl. 30/2008 |
+| 25.06.2008 | 25.07.2008 | Art. A2-2 | révisé totalement | BO/Abl. 30/2008 |
+| 08.03.2017 | 01.03.2017 | Art. A2-2 | révisé totalement | BO/Abl. 11/2017 |
+| 21.06.2023 | 01.07.2023 | Préambule | modifié | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. 7 al. 2, h) | modifié | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. 11 al. 1 | modifié | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. 15 | abrogé | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Titre 3 | modifié | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. 16 al. 1 | modifié | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. 16 al. 3, a) | modifié | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. 16 al. 3, b) | modifié | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. 17 al. 1 | modifié | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. 18 al. 1 | modifié | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. 18 al. 3 | modifié | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. 18 al. 4 | modifié | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. 18 al. 6 | introduit | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. 19 al. 1 | modifié | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. 19 al. 2 | modifié | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. 20 al. 1 | modifié | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. 20 al. 2 | modifié | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. 20 al. 2, a) | introduit | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. 20 al. 2, b) | introduit | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. 20 al. 2, c) | introduit | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. 20 al. 2<sup>bis</sup> | introduit | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. 20 al. 3 | modifié | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. 20 al. 4 | modifié | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. 20 al. 5 | modifié | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. 20 al. 6 | modifié | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. 20a | introduit | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. 21 al. 1 | modifié | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. 21 al. 2 | modifié | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. 21 al. 3 | modifié | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. 21 al. 4 | abrogé | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. 21 al. 5 | abrogé | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. 22 al. 1 | modifié | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. 22 al. 2 | abrogé | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. 22 al. 2<sup>bis</sup> | introduit | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. 22 al. 3 | modifié | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. 22 al. 4 | modifié | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. 22 al. 4, a) | introduit | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. 22 al. 4, b) | introduit | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. 22 al. 5 | modifié | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. 22 al. 6 | modifié | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. 22 al. 7 | modifié | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. 23 al. 1 | modifié | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Titre 3a | introduit | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. 23a | introduit | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. A1-1 al. 1 | abrogé | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. A1-1 al. 4 | abrogé | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. A2-1 | titre modifié | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. A2-2 al. 1 | modifié | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. A2-2 al. 2 | modifié | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. A2-2 al. 2, Tableau, "1.1" / "Francs" | modifié | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. A2-2 al. 2, Tableau, "2.1" / "Francs" | modifié | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. A2-2 al. 2, Tableau, "3.1" / "Francs" | modifié | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. A2-2 al. 2, Tableau, "3.2" / "Francs" | modifié | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. A2-2 al. 2, Tableau, "3.3" / "Francs" | modifié | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. A2-2 al. 2, Tableau, "4.1" / "Francs" | modifié | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. A2-2 al. 2, Tableau, "4.2" / "Francs" | modifié | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. A2-2 al. 2, Tableau, "4.3" / "Francs" | modifié | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. A2-2 al. 2, Tableau, "5.1" / "Francs" | modifié | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. A2-2 al. 2, Tableau, "5.2" / "Francs" | modifié | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. A2-2 al. 2, Tableau, "7.1" / "Francs" | modifié | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. A2-2 al. 2, Tableau, "7.1.1" / "Francs" | modifié | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. A2-2 al. 2, Tableau, "7.1.2" / "Francs" | modifié | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. A2-2 al. 2, Tableau, "7.1.3" / "Francs" | modifié | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. A2-2 al. 2, Tableau, "7.2" / "Francs" | modifié | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. A2-2 al. 2, Tableau, "7.2.1" / "Francs" | modifié | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. A2-2 al. 2, Tableau, "7.2.2" / "Francs" | modifié | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. A2-2 al. 2, Tableau, "8.1" / "Francs" | modifié | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. A2-2 al. 2, Tableau, "8.2" / "Francs" | modifié | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. A2-2 al. 2, Tableau, "8.3" / "Francs" | modifié | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. A2-2 al. 2, Tableau, "8.4" / "Francs" | modifié | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. A2-2 al. 2, Tableau, "9.1" / "Francs" | modifié | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. A2-2 al. 2, Tableau, "9.1.1" / "Francs" | modifié | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. A2-2 al. 2, Tableau, "9.1.2" / "Francs" | modifié | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. A2-2 al. 2, Tableau, "10.1" / "Francs" | modifié | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. A2-2 al. 2, Tableau, "10.2" / "Francs" | modifié | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. A2-2 al. 2, Tableau, "10.3" / "Francs" | modifié | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. A2-2 al. 2, Tableau, "10.4" / "Francs" | modifié | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. A2-2 al. 2, Tableau, "18.1" / "Francs" | modifié | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. A2-2 al. 2, Tableau, "18.2" / "Francs" | modifié | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. A2-2 al. 2, Tableau, "40.01" / "Francs" | modifié | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. A2-2 al. 2, Tableau, "40.02" / "Francs" | modifié | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. A2-2 al. 2, Tableau, "40.03" / "Francs" | modifié | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. A2-2 al. 2, Tableau, "40.04" / "Francs" | modifié | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. A2-2 al. 2, Tableau, "40.05" / "Francs" | modifié | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. A2-2 al. 2, Tableau, "40.06" / "Francs" | modifié | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. A2-2 al. 2, Tableau, "40.07" / "Francs" | modifié | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. A2-2 al. 2, Tableau, "40.08" / "Francs" | modifié | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. A2-2 al. 2, Tableau, "40.09" / "Francs" | modifié | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. A2-2 al. 2, Tableau, "40.10" / "Francs" | modifié | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. A2-2 al. 2, Tableau, "50.01" / "Francs" | modifié | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. A2-2 al. 2, Tableau, "50.02" / "Francs" | modifié | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. A2-2 al. 2, Tableau, "50.03" / "Francs" | modifié | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. A2-2 al. 2, Tableau, "50.04" / "Francs" | modifié | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. A2-2 al. 2, Tableau, "50.05" / "Francs" | modifié | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. A2-2 al. 2, Tableau, "50.06" / "Francs" | modifié | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. A2-2 al. 2, Tableau, "50.07" / "Francs" | modifié | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. A2-2 al. 2, Tableau, "50.08" / "Francs" | modifié | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. A2-2 al. 2, Tableau, "50.09" / "Francs" | modifié | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. A2-2 al. 2, Tableau, "50.10" / "Francs" | modifié | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. A2-2 al. 2, Tableau, "60.01" / "Francs" | modifié | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. A2-2 al. 2, Tableau, "60.03" / "Francs" | modifié | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Titre A3 | introduit | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. A3-1 | introduit | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. A3-2 | introduit | RO/AGS 2023-076 |
+| 18.06.2025 | 01.07.2025 | Art. A2-2 al. 1 | modifié | RO/AGS 2025-064 |
+| 18.06.2025 | 01.07.2025 | Art. A2-2 al. 2, Tableau, "1.1" / "Francs" | modifié | RO/AGS 2025-064 |
+| 18.06.2025 | 01.07.2025 | Art. A2-2 al. 2, Tableau, "2.1" / "Francs" | modifié | RO/AGS 2025-064 |
+| 18.06.2025 | 01.07.2025 | Art. A2-2 al. 2, Tableau, "3.1" / "Francs" | modifié | RO/AGS 2025-064 |
+| 18.06.2025 | 01.07.2025 | Art. A2-2 al. 2, Tableau, "3.2" / "Francs" | modifié | RO/AGS 2025-064 |
+| 18.06.2025 | 01.07.2025 | Art. A2-2 al. 2, Tableau, "3.3" / "Francs" | modifié | RO/AGS 2025-064 |
+| 18.06.2025 | 01.07.2025 | Art. A2-2 al. 2, Tableau, "4.1" / "Francs" | modifié | RO/AGS 2025-064 |
+| 18.06.2025 | 01.07.2025 | Art. A2-2 al. 2, Tableau, "4.2" / "Francs" | modifié | RO/AGS 2025-064 |
+| 18.06.2025 | 01.07.2025 | Art. A2-2 al. 2, Tableau, "4.3" / "Francs" | modifié | RO/AGS 2025-064 |
+| 18.06.2025 | 01.07.2025 | Art. A2-2 al. 2, Tableau, "5.1" / "Francs" | modifié | RO/AGS 2025-064 |
+| 18.06.2025 | 01.07.2025 | Art. A2-2 al. 2, Tableau, "5.2" / "Francs" | modifié | RO/AGS 2025-064 |
+| 18.06.2025 | 01.07.2025 | Art. A2-2 al. 2, Tableau, "7.1" / "Francs" | modifié | RO/AGS 2025-064 |
+| 18.06.2025 | 01.07.2025 | Art. A2-2 al. 2, Tableau, "7.1.1" / "Francs" | modifié | RO/AGS 2025-064 |
+| 18.06.2025 | 01.07.2025 | Art. A2-2 al. 2, Tableau, "7.1.2" / "Francs" | modifié | RO/AGS 2025-064 |
+| 18.06.2025 | 01.07.2025 | Art. A2-2 al. 2, Tableau, "7.1.3" / "Francs" | modifié | RO/AGS 2025-064 |
+| 18.06.2025 | 01.07.2025 | Art. A2-2 al. 2, Tableau, "7.2" / "Francs" | modifié | RO/AGS 2025-064 |
+| 18.06.2025 | 01.07.2025 | Art. A2-2 al. 2, Tableau, "7.2.1" / "Francs" | modifié | RO/AGS 2025-064 |
+| 18.06.2025 | 01.07.2025 | Art. A2-2 al. 2, Tableau, "7.2.2" / "Francs" | modifié | RO/AGS 2025-064 |
+| 18.06.2025 | 01.07.2025 | Art. A2-2 al. 2, Tableau, "8.1" / "Francs" | modifié | RO/AGS 2025-064 |
+| 18.06.2025 | 01.07.2025 | Art. A2-2 al. 2, Tableau, "8.2" / "Francs" | modifié | RO/AGS 2025-064 |
+| 18.06.2025 | 01.07.2025 | Art. A2-2 al. 2, Tableau, "8.3" / "Francs" | modifié | RO/AGS 2025-064 |
+| 18.06.2025 | 01.07.2025 | Art. A2-2 al. 2, Tableau, "8.4" / "Francs" | modifié | RO/AGS 2025-064 |
+| 18.06.2025 | 01.07.2025 | Art. A2-2 al. 2, Tableau, "9.1" / "Francs" | modifié | RO/AGS 2025-064 |
+| 18.06.2025 | 01.07.2025 | Art. A2-2 al. 2, Tableau, "9.1.1" / "Francs" | modifié | RO/AGS 2025-064 |
+| 18.06.2025 | 01.07.2025 | Art. A2-2 al. 2, Tableau, "9.1.2" / "Francs" | modifié | RO/AGS 2025-064 |
+| 18.06.2025 | 01.07.2025 | Art. A2-2 al. 2, Tableau, "10.1" / "Francs" | modifié | RO/AGS 2025-064 |
+| 18.06.2025 | 01.07.2025 | Art. A2-2 al. 2, Tableau, "10.2" / "Francs" | modifié | RO/AGS 2025-064 |
+| 18.06.2025 | 01.07.2025 | Art. A2-2 al. 2, Tableau, "10.3" / "Francs" | modifié | RO/AGS 2025-064 |
+| 18.06.2025 | 01.07.2025 | Art. A2-2 al. 2, Tableau, "10.4" / "Francs" | modifié | RO/AGS 2025-064 |
+| 18.06.2025 | 01.07.2025 | Art. A2-2 al. 2, Tableau, "16.1" / "Francs" | modifié | RO/AGS 2025-064 |
+| 18.06.2025 | 01.07.2025 | Art. A2-2 al. 2, Tableau, "18.1" / "Francs" | modifié | RO/AGS 2025-064 |
+| 18.06.2025 | 01.07.2025 | Art. A2-2 al. 2, Tableau, "18.2" / "Francs" | modifié | RO/AGS 2025-064 |
+| 18.06.2025 | 01.07.2025 | Art. A2-2 al. 2, Tableau, "40.01" / "Francs" | modifié | RO/AGS 2025-064 |
+| 18.06.2025 | 01.07.2025 | Art. A2-2 al. 2, Tableau, "40.02" / "Francs" | modifié | RO/AGS 2025-064 |
+| 18.06.2025 | 01.07.2025 | Art. A2-2 al. 2, Tableau, "40.03" / "Francs" | modifié | RO/AGS 2025-064 |
+| 18.06.2025 | 01.07.2025 | Art. A2-2 al. 2, Tableau, "40.04" / "Francs" | modifié | RO/AGS 2025-064 |
+| 18.06.2025 | 01.07.2025 | Art. A2-2 al. 2, Tableau, "40.05" / "Francs" | modifié | RO/AGS 2025-064 |
+| 18.06.2025 | 01.07.2025 | Art. A2-2 al. 2, Tableau, "40.06" / "Francs" | modifié | RO/AGS 2025-064 |
+| 18.06.2025 | 01.07.2025 | Art. A2-2 al. 2, Tableau, "40.07" / "Francs" | modifié | RO/AGS 2025-064 |
+| 18.06.2025 | 01.07.2025 | Art. A2-2 al. 2, Tableau, "40.08" / "Francs" | modifié | RO/AGS 2025-064 |
+| 18.06.2025 | 01.07.2025 | Art. A2-2 al. 2, Tableau, "40.09" / "Francs" | modifié | RO/AGS 2025-064 |
+| 18.06.2025 | 01.07.2025 | Art. A2-2 al. 2, Tableau, "40.10" / "Francs" | modifié | RO/AGS 2025-064 |
+| 18.06.2025 | 01.07.2025 | Art. A2-2 al. 2, Tableau, "50.01" / "Francs" | modifié | RO/AGS 2025-064 |
+| 18.06.2025 | 01.07.2025 | Art. A2-2 al. 2, Tableau, "50.02" / "Francs" | modifié | RO/AGS 2025-064 |
+| 18.06.2025 | 01.07.2025 | Art. A2-2 al. 2, Tableau, "50.03" / "Francs" | modifié | RO/AGS 2025-064 |
+| 18.06.2025 | 01.07.2025 | Art. A2-2 al. 2, Tableau, "50.04" / "Francs" | modifié | RO/AGS 2025-064 |
+| 18.06.2025 | 01.07.2025 | Art. A2-2 al. 2, Tableau, "50.05" / "Francs" | modifié | RO/AGS 2025-064 |
+| 18.06.2025 | 01.07.2025 | Art. A2-2 al. 2, Tableau, "50.06" / "Francs" | modifié | RO/AGS 2025-064 |
+| 18.06.2025 | 01.07.2025 | Art. A2-2 al. 2, Tableau, "50.07" / "Francs" | modifié | RO/AGS 2025-064 |
+| 18.06.2025 | 01.07.2025 | Art. A2-2 al. 2, Tableau, "50.08" / "Francs" | modifié | RO/AGS 2025-064 |
+| 18.06.2025 | 01.07.2025 | Art. A2-2 al. 2, Tableau, "50.09" / "Francs" | modifié | RO/AGS 2025-064 |
+| 18.06.2025 | 01.07.2025 | Art. A2-2 al. 2, Tableau, "50.10" / "Francs" | modifié | RO/AGS 2025-064 |
+| 18.06.2025 | 01.07.2025 | Art. A2-2 al. 2, Tableau, "60.01" / "Francs" | modifié | RO/AGS 2025-064 |
+| 18.06.2025 | 01.07.2025 | Art. A2-2 al. 2, Tableau, "60.03" / "Minutes" | modifié | RO/AGS 2025-064 |
+| 18.06.2025 | 01.07.2025 | Art. A2-2 al. 2, Tableau, "60.03" / "Francs" | modifié | RO/AGS 2025-064 |
+| 18.06.2025 | 01.07.2025 | Art. A2-2 al. 2, Tableau, "70.01" / "Minutes" | modifié | RO/AGS 2025-064 |
+| 18.06.2025 | 01.07.2025 | Art. A2-2 al. 2, Tableau, "70.01" / "Francs" | modifié | RO/AGS 2025-064 |
+| 18.06.2025 | 01.07.2025 | Art. A2-2 al. 2, Tableau, "70.02" / "Minutes" | modifié | RO/AGS 2025-064 |
+| 18.06.2025 | 01.07.2025 | Art. A2-2 al. 2, Tableau, "70.02" / "Francs" | modifié | RO/AGS 2025-064 |
+| 18.06.2025 | 01.07.2025 | Art. A2-2 al. 2, Tableau, "70.03" / "Minutes" | modifié | RO/AGS 2025-064 |
+| 18.06.2025 | 01.07.2025 | Art. A2-2 al. 2, Tableau, "70.03" / "Francs" | modifié | RO/AGS 2025-064 |
+| 18.06.2025 | 01.07.2025 | Art. A3-2 al. 1, Tableau, "1." / "Francs" | modifié | RO/AGS 2025-064 |
+| 18.06.2025 | 01.07.2025 | Art. A3-2 al. 1, Tableau, "2." / "Francs" | modifié | RO/AGS 2025-064 |
+| 18.06.2025 | 01.07.2025 | Art. A3-2 al. 1, Tableau, "3.." / "Francs" | modifié | RO/AGS 2025-064 |
+| 18.06.2025 | 01.07.2025 | Art. A3-2 al. 1, Tableau, "4." / "Francs" | modifié | RO/AGS 2025-064 |
+| 18.06.2025 | 01.07.2025 | Art. A3-2 al. 1, Tableau, "5." / "Francs" | modifié | RO/AGS 2025-064 |
+
+# Tableau des modifications par disposition
+
+| Elément | Adoption | Entrée en vigueur | Modification | Source publication |
+|---|---|---|---|---|
+| Acte législatif | 12.12.2001 | 01.01.2002 | première version | BO/Abl. 51/2001 |
+| Préambule | 21.06.2023 | 01.07.2023 | modifié | RO/AGS 2023-076 |
+| Art. 1 al. 2, c) | 25.06.2008 | 25.07.2008 | modifié | BO/Abl. 30/2008 |
+| Art. 1 al. 3 | 25.06.2008 | 25.07.2008 | modifié | BO/Abl. 30/2008 |
+| Art. 2 al. 1 | 25.06.2008 | 25.07.2008 | modifié | BO/Abl. 30/2008 |
+| Art. 2 al. 2 | 25.06.2008 | 25.07.2008 | introduit | BO/Abl. 30/2008 |
+| Art. 3 al. 1 | 25.06.2008 | 25.07.2008 | modifié | BO/Abl. 30/2008 |
+| Art. 4 al. 1 | 25.06.2008 | 25.07.2008 | modifié | BO/Abl. 30/2008 |
+| Art. 4 al. 2 | 25.06.2008 | 25.07.2008 | modifié | BO/Abl. 30/2008 |
+| Art. 4 al. 3 | 25.06.2008 | 25.07.2008 | modifié | BO/Abl. 30/2008 |
+| Art. 5 al. 1 | 25.06.2008 | 25.07.2008 | modifié | BO/Abl. 30/2008 |
+| Art. 5 al. 4 | 25.06.2008 | 25.07.2008 | modifié | BO/Abl. 30/2008 |
+| Art. 5 al. 5 | 25.06.2008 | 25.07.2008 | introduit | BO/Abl. 30/2008 |
+| Art. 7 al. 2, c) | 25.06.2008 | 25.07.2008 | modifié | BO/Abl. 30/2008 |
+| Art. 7 al. 2, f) | 25.06.2008 | 25.07.2008 | modifié | BO/Abl. 30/2008 |
+| Art. 7 al. 2, g) | 25.06.2008 | 25.07.2008 | modifié | BO/Abl. 30/2008 |
+| Art. 7 al. 2, h) | 25.06.2008 | 25.07.2008 | modifié | BO/Abl. 30/2008 |
+| Art. 7 al. 2, h) | 21.06.2023 | 01.07.2023 | modifié | RO/AGS 2023-076 |
+| Art. 7 al. 3 | 25.06.2008 | 25.07.2008 | modifié | BO/Abl. 30/2008 |
+| Art. 7 al. 4 | 25.06.2008 | 25.07.2008 | modifié | BO/Abl. 30/2008 |
+| Art. 8 al. 2 | 25.06.2008 | 25.07.2008 | modifié | BO/Abl. 30/2008 |
+| Art. 9 al. 1 | 25.06.2008 | 25.07.2008 | modifié | BO/Abl. 30/2008 |
+| Art. 9 al. 2 | 25.06.2008 | 25.07.2008 | modifié | BO/Abl. 30/2008 |
+| Art. 9 al. 3 | 25.06.2008 | 25.07.2008 | introduit | BO/Abl. 30/2008 |
+| Art. 10 al. 2 | 25.06.2008 | 25.07.2008 | modifié | BO/Abl. 30/2008 |
+| Art. 10 al. 3 | 25.06.2008 | 25.07.2008 | modifié | BO/Abl. 30/2008 |
+| Art. 10 al. 4 | 25.06.2008 | 25.07.2008 | modifié | BO/Abl. 30/2008 |
+| Art. 10 al. 5 | 25.06.2008 | 25.07.2008 | introduit | BO/Abl. 30/2008 |
+| Art. 11 al. 1 | 25.06.2008 | 25.07.2008 | modifié | BO/Abl. 30/2008 |
+| Art. 11 al. 1 | 21.06.2023 | 01.07.2023 | modifié | RO/AGS 2023-076 |
+| Art. 11 al. 2 | 25.06.2008 | 25.07.2008 | modifié | BO/Abl. 30/2008 |
+| Art. 11 al. 3 | 25.06.2008 | 25.07.2008 | modifié | BO/Abl. 30/2008 |
+| Art. 11 al. 4 | 25.06.2008 | 25.07.2008 | abrogé | BO/Abl. 30/2008 |
+| Art. 11 al. 5 | 25.06.2008 | 25.07.2008 | abrogé | BO/Abl. 30/2008 |
+| Art. 11 al. 6 | 25.06.2008 | 25.07.2008 | abrogé | BO/Abl. 30/2008 |
+| Art. 11 al. 7 | 25.06.2008 | 25.07.2008 | abrogé | BO/Abl. 30/2008 |
+| Art. 12 al. 1 | 25.06.2008 | 25.07.2008 | modifié | BO/Abl. 30/2008 |
+| Art. 12 al. 2 | 25.06.2008 | 25.07.2008 | introduit | BO/Abl. 30/2008 |
+| Art. 12 al. 3 | 25.06.2008 | 25.07.2008 | introduit | BO/Abl. 30/2008 |
+| Art. 13 al. 1 | 25.06.2008 | 25.07.2008 | modifié | BO/Abl. 30/2008 |
+| Art. 13 al. 2 | 25.06.2008 | 25.07.2008 | modifié | BO/Abl. 30/2008 |
+| Art. 13 al. 3 | 25.06.2008 | 25.07.2008 | modifié | BO/Abl. 30/2008 |
+| Art. 13 al. 4 | 25.06.2008 | 25.07.2008 | introduit | BO/Abl. 30/2008 |
+| Art. 14 al. 2 | 25.06.2008 | 25.07.2008 | modifié | BO/Abl. 30/2008 |
+| Art. 14 al. 3 | 25.06.2008 | 25.07.2008 | modifié | BO/Abl. 30/2008 |
+| Art. 14 al. 4 | 25.06.2008 | 25.07.2008 | introduit | BO/Abl. 30/2008 |
+| Art. 15 | 21.06.2023 | 01.07.2023 | abrogé | RO/AGS 2023-076 |
+| Art. 15 al. 1 | 25.06.2008 | 25.07.2008 | modifié | BO/Abl. 30/2008 |
+| Art. 15 al. 2 | 25.06.2008 | 25.07.2008 | modifié | BO/Abl. 30/2008 |
+| Titre 3 | 25.06.2008 | 25.07.2008 | modifié | BO/Abl. 30/2008 |
+| Titre 3 | 21.06.2023 | 01.07.2023 | modifié | RO/AGS 2023-076 |
+| Art. 16 al. 1 | 25.06.2008 | 25.07.2008 | modifié | BO/Abl. 30/2008 |
+| Art. 16 al. 1 | 21.06.2023 | 01.07.2023 | modifié | RO/AGS 2023-076 |
+| Art. 16 al. 2 | 25.06.2008 | 25.07.2008 | modifié | BO/Abl. 30/2008 |
+| Art. 16 al. 2, a) | 25.06.2008 | 25.07.2008 | abrogé | BO/Abl. 30/2008 |
+| Art. 16 al. 2, b) | 25.06.2008 | 25.07.2008 | abrogé | BO/Abl. 30/2008 |
+| Art. 16 al. 3 | 25.06.2008 | 25.07.2008 | introduit | BO/Abl. 30/2008 |
+| Art. 16 al. 3, a) | 21.06.2023 | 01.07.2023 | modifié | RO/AGS 2023-076 |
+| Art. 16 al. 3, b) | 21.06.2023 | 01.07.2023 | modifié | RO/AGS 2023-076 |
+| Art. 17 al. 1 | 25.06.2008 | 25.07.2008 | modifié | BO/Abl. 30/2008 |
+| Art. 17 al. 1 | 21.06.2023 | 01.07.2023 | modifié | RO/AGS 2023-076 |
+| Art. 17 al. 2 | 25.06.2008 | 25.07.2008 | modifié | BO/Abl. 30/2008 |
+| Art. 17 al. 3 | 25.06.2008 | 25.07.2008 | introduit | BO/Abl. 30/2008 |
+| Art. 18 | 25.06.2008 | 25.07.2008 | titre modifié | BO/Abl. 30/2008 |
+| Art. 18 al. 1 | 25.06.2008 | 25.07.2008 | modifié | BO/Abl. 30/2008 |
+| Art. 18 al. 1 | 21.06.2023 | 01.07.2023 | modifié | RO/AGS 2023-076 |
+| Art. 18 al. 2 | 25.06.2008 | 25.07.2008 | modifié | BO/Abl. 30/2008 |
+| Art. 18 al. 3 | 25.06.2008 | 25.07.2008 | modifié | BO/Abl. 30/2008 |
+| Art. 18 al. 3 | 21.06.2023 | 01.07.2023 | modifié | RO/AGS 2023-076 |
+| Art. 18 al. 4 | 25.06.2008 | 25.07.2008 | modifié | BO/Abl. 30/2008 |
+| Art. 18 al. 4 | 21.06.2023 | 01.07.2023 | modifié | RO/AGS 2023-076 |
+| Art. 18 al. 6 | 21.06.2023 | 01.07.2023 | introduit | RO/AGS 2023-076 |
+| Art. 19 | 25.06.2008 | 25.07.2008 | révisé totalement | BO/Abl. 30/2008 |
+| Art. 19 al. 1 | 21.06.2023 | 01.07.2023 | modifié | RO/AGS 2023-076 |
+| Art. 19 al. 2 | 21.06.2023 | 01.07.2023 | modifié | RO/AGS 2023-076 |
+| Art. 20 | 25.06.2008 | 25.07.2008 | révisé totalement | BO/Abl. 30/2008 |
+| Art. 20 al. 1 | 21.06.2023 | 01.07.2023 | modifié | RO/AGS 2023-076 |
+| Art. 20 al. 2 | 21.06.2023 | 01.07.2023 | modifié | RO/AGS 2023-076 |
+| Art. 20 al. 2, a) | 21.06.2023 | 01.07.2023 | introduit | RO/AGS 2023-076 |
+| Art. 20 al. 2, b) | 21.06.2023 | 01.07.2023 | introduit | RO/AGS 2023-076 |
+| Art. 20 al. 2, c) | 21.06.2023 | 01.07.2023 | introduit | RO/AGS 2023-076 |
+| Art. 20 al. 2<sup>bis</sup> | 21.06.2023 | 01.07.2023 | introduit | RO/AGS 2023-076 |
+| Art. 20 al. 3 | 21.06.2023 | 01.07.2023 | modifié | RO/AGS 2023-076 |
+| Art. 20 al. 4 | 21.06.2023 | 01.07.2023 | modifié | RO/AGS 2023-076 |
+| Art. 20 al. 5 | 21.06.2023 | 01.07.2023 | modifié | RO/AGS 2023-076 |
+| Art. 20 al. 6 | 21.06.2023 | 01.07.2023 | modifié | RO/AGS 2023-076 |
+| Art. 20a | 21.06.2023 | 01.07.2023 | introduit | RO/AGS 2023-076 |
+| Art. 21 | 25.06.2008 | 25.07.2008 | révisé totalement | BO/Abl. 30/2008 |
+| Art. 21 al. 1 | 21.06.2023 | 01.07.2023 | modifié | RO/AGS 2023-076 |
+| Art. 21 al. 2 | 21.06.2023 | 01.07.2023 | modifié | RO/AGS 2023-076 |
+| Art. 21 al. 3 | 21.06.2023 | 01.07.2023 | modifié | RO/AGS 2023-076 |
+| Art. 21 al. 4 | 21.06.2023 | 01.07.2023 | abrogé | RO/AGS 2023-076 |
+| Art. 21 al. 5 | 21.06.2023 | 01.07.2023 | abrogé | RO/AGS 2023-076 |
+| Art. 22 al. 1 | 21.06.2023 | 01.07.2023 | modifié | RO/AGS 2023-076 |
+| Art. 22 al. 2 | 25.06.2008 | 25.07.2008 | modifié | BO/Abl. 30/2008 |
+| Art. 22 al. 2 | 21.06.2023 | 01.07.2023 | abrogé | RO/AGS 2023-076 |
+| Art. 22 al. 2<sup>bis</sup> | 21.06.2023 | 01.07.2023 | introduit | RO/AGS 2023-076 |
+| Art. 22 al. 3 | 21.06.2023 | 01.07.2023 | modifié | RO/AGS 2023-076 |
+| Art. 22 al. 4 | 25.06.2008 | 25.07.2008 | modifié | BO/Abl. 30/2008 |
+| Art. 22 al. 4 | 21.06.2023 | 01.07.2023 | modifié | RO/AGS 2023-076 |
+| Art. 22 al. 4, a) | 21.06.2023 | 01.07.2023 | introduit | RO/AGS 2023-076 |
+| Art. 22 al. 4, b) | 21.06.2023 | 01.07.2023 | introduit | RO/AGS 2023-076 |
+| Art. 22 al. 5 | 21.06.2023 | 01.07.2023 | modifié | RO/AGS 2023-076 |
+| Art. 22 al. 6 | 25.06.2008 | 25.07.2008 | modifié | BO/Abl. 30/2008 |
+| Art. 22 al. 6 | 21.06.2023 | 01.07.2023 | modifié | RO/AGS 2023-076 |
+| Art. 22 al. 7 | 25.06.2008 | 25.07.2008 | introduit | BO/Abl. 30/2008 |
+| Art. 22 al. 7 | 21.06.2023 | 01.07.2023 | modifié | RO/AGS 2023-076 |
+| Art. 23 al. 1 | 25.06.2008 | 25.07.2008 | modifié | BO/Abl. 30/2008 |
+| Art. 23 al. 1 | 21.06.2023 | 01.07.2023 | modifié | RO/AGS 2023-076 |
+| Art. 23 al. 2 | 25.06.2008 | 25.07.2008 | modifié | BO/Abl. 30/2008 |
+| Titre 3a | 21.06.2023 | 01.07.2023 | introduit | RO/AGS 2023-076 |
+| Art. 23a | 21.06.2023 | 01.07.2023 | introduit | RO/AGS 2023-076 |
+| Art. 24 al. 1 | 25.06.2008 | 25.07.2008 | modifié | BO/Abl. 30/2008 |
+| Art. 24 al. 2 | 25.06.2008 | 25.07.2008 | modifié | BO/Abl. 30/2008 |
+| Titre A1 | 25.06.2008 | 25.07.2008 | introduit | BO/Abl. 30/2008 |
+| Art. A1-1 | 25.06.2008 | 25.07.2008 | introduit | BO/Abl. 30/2008 |
+| Art. A1-1 al. 1 | 21.06.2023 | 01.07.2023 | abrogé | RO/AGS 2023-076 |
+| Art. A1-1 al. 4 | 21.06.2023 | 01.07.2023 | abrogé | RO/AGS 2023-076 |
+| Art. A2-1 | 21.06.2023 | 01.07.2023 | titre modifié | RO/AGS 2023-076 |
+| Art. A2-2 | 11.04.2005 | 06.05.2005 | révisé totalement | BO/Abl. 18/2005 |
+| Art. A2-2 | 07.03.2008 | 14.03.2008 | révisé totalement | BO/Abl. 11/2008 |
+| Art. A2-2 | 25.06.2008 | 25.07.2008 | révisé totalement | BO/Abl. 30/2008 |
+| Art. A2-2 | 08.03.2017 | 01.03.2017 | révisé totalement | BO/Abl. 11/2017 |
+| Art. A2-2 al. 1 | 21.06.2023 | 01.07.2023 | modifié | RO/AGS 2023-076 |
+| Art. A2-2 al. 1 | 18.06.2025 | 01.07.2025 | modifié | RO/AGS 2025-064 |
+| Art. A2-2 al. 2 | 21.06.2023 | 01.07.2023 | modifié | RO/AGS 2023-076 |
+| Art. A2-2 al. 2, Tableau, "1.1" / "Francs" | 21.06.2023 | 01.07.2023 | modifié | RO/AGS 2023-076 |
+| Art. A2-2 al. 2, Tableau, "1.1" / "Francs" | 18.06.2025 | 01.07.2025 | modifié | RO/AGS 2025-064 |
+| Art. A2-2 al. 2, Tableau, "2.1" / "Francs" | 21.06.2023 | 01.07.2023 | modifié | RO/AGS 2023-076 |
+| Art. A2-2 al. 2, Tableau, "2.1" / "Francs" | 18.06.2025 | 01.07.2025 | modifié | RO/AGS 2025-064 |
+| Art. A2-2 al. 2, Tableau, "3.1" / "Francs" | 21.06.2023 | 01.07.2023 | modifié | RO/AGS 2023-076 |
+| Art. A2-2 al. 2, Tableau, "3.1" / "Francs" | 18.06.2025 | 01.07.2025 | modifié | RO/AGS 2025-064 |
+| Art. A2-2 al. 2, Tableau, "3.2" / "Francs" | 21.06.2023 | 01.07.2023 | modifié | RO/AGS 2023-076 |
+| Art. A2-2 al. 2, Tableau, "3.2" / "Francs" | 18.06.2025 | 01.07.2025 | modifié | RO/AGS 2025-064 |
+| Art. A2-2 al. 2, Tableau, "3.3" / "Francs" | 21.06.2023 | 01.07.2023 | modifié | RO/AGS 2023-076 |
+| Art. A2-2 al. 2, Tableau, "3.3" / "Francs" | 18.06.2025 | 01.07.2025 | modifié | RO/AGS 2025-064 |
+| Art. A2-2 al. 2, Tableau, "4.1" / "Francs" | 21.06.2023 | 01.07.2023 | modifié | RO/AGS 2023-076 |
+| Art. A2-2 al. 2, Tableau, "4.1" / "Francs" | 18.06.2025 | 01.07.2025 | modifié | RO/AGS 2025-064 |
+| Art. A2-2 al. 2, Tableau, "4.2" / "Francs" | 21.06.2023 | 01.07.2023 | modifié | RO/AGS 2023-076 |
+| Art. A2-2 al. 2, Tableau, "4.2" / "Francs" | 18.06.2025 | 01.07.2025 | modifié | RO/AGS 2025-064 |
+| Art. A2-2 al. 2, Tableau, "4.3" / "Francs" | 21.06.2023 | 01.07.2023 | modifié | RO/AGS 2023-076 |
+| Art. A2-2 al. 2, Tableau, "4.3" / "Francs" | 18.06.2025 | 01.07.2025 | modifié | RO/AGS 2025-064 |
+| Art. A2-2 al. 2, Tableau, "5.1" / "Francs" | 21.06.2023 | 01.07.2023 | modifié | RO/AGS 2023-076 |
+| Art. A2-2 al. 2, Tableau, "5.1" / "Francs" | 18.06.2025 | 01.07.2025 | modifié | RO/AGS 2025-064 |
+| Art. A2-2 al. 2, Tableau, "5.2" / "Francs" | 21.06.2023 | 01.07.2023 | modifié | RO/AGS 2023-076 |
+| Art. A2-2 al. 2, Tableau, "5.2" / "Francs" | 18.06.2025 | 01.07.2025 | modifié | RO/AGS 2025-064 |
+| Art. A2-2 al. 2, Tableau, "7.1" / "Francs" | 21.06.2023 | 01.07.2023 | modifié | RO/AGS 2023-076 |
+| Art. A2-2 al. 2, Tableau, "7.1" / "Francs" | 18.06.2025 | 01.07.2025 | modifié | RO/AGS 2025-064 |
+| Art. A2-2 al. 2, Tableau, "7.1.1" / "Francs" | 21.06.2023 | 01.07.2023 | modifié | RO/AGS 2023-076 |
+| Art. A2-2 al. 2, Tableau, "7.1.1" / "Francs" | 18.06.2025 | 01.07.2025 | modifié | RO/AGS 2025-064 |
+| Art. A2-2 al. 2, Tableau, "7.1.2" / "Francs" | 21.06.2023 | 01.07.2023 | modifié | RO/AGS 2023-076 |
+| Art. A2-2 al. 2, Tableau, "7.1.2" / "Francs" | 18.06.2025 | 01.07.2025 | modifié | RO/AGS 2025-064 |
+| Art. A2-2 al. 2, Tableau, "7.1.3" / "Francs" | 21.06.2023 | 01.07.2023 | modifié | RO/AGS 2023-076 |
+| Art. A2-2 al. 2, Tableau, "7.1.3" / "Francs" | 18.06.2025 | 01.07.2025 | modifié | RO/AGS 2025-064 |
+| Art. A2-2 al. 2, Tableau, "7.2" / "Francs" | 21.06.2023 | 01.07.2023 | modifié | RO/AGS 2023-076 |
+| Art. A2-2 al. 2, Tableau, "7.2" / "Francs" | 18.06.2025 | 01.07.2025 | modifié | RO/AGS 2025-064 |
+| Art. A2-2 al. 2, Tableau, "7.2.1" / "Francs" | 21.06.2023 | 01.07.2023 | modifié | RO/AGS 2023-076 |
+| Art. A2-2 al. 2, Tableau, "7.2.1" / "Francs" | 18.06.2025 | 01.07.2025 | modifié | RO/AGS 2025-064 |
+| Art. A2-2 al. 2, Tableau, "7.2.2" / "Francs" | 21.06.2023 | 01.07.2023 | modifié | RO/AGS 2023-076 |
+| Art. A2-2 al. 2, Tableau, "7.2.2" / "Francs" | 18.06.2025 | 01.07.2025 | modifié | RO/AGS 2025-064 |
+| Art. A2-2 al. 2, Tableau, "8.1" / "Francs" | 21.06.2023 | 01.07.2023 | modifié | RO/AGS 2023-076 |
+| Art. A2-2 al. 2, Tableau, "8.1" / "Francs" | 18.06.2025 | 01.07.2025 | modifié | RO/AGS 2025-064 |
+| Art. A2-2 al. 2, Tableau, "8.2" / "Francs" | 21.06.2023 | 01.07.2023 | modifié | RO/AGS 2023-076 |
+| Art. A2-2 al. 2, Tableau, "8.2" / "Francs" | 18.06.2025 | 01.07.2025 | modifié | RO/AGS 2025-064 |
+| Art. A2-2 al. 2, Tableau, "8.3" / "Francs" | 21.06.2023 | 01.07.2023 | modifié | RO/AGS 2023-076 |
+| Art. A2-2 al. 2, Tableau, "8.3" / "Francs" | 18.06.2025 | 01.07.2025 | modifié | RO/AGS 2025-064 |
+| Art. A2-2 al. 2, Tableau, "8.4" / "Francs" | 21.06.2023 | 01.07.2023 | modifié | RO/AGS 2023-076 |
+| Art. A2-2 al. 2, Tableau, "8.4" / "Francs" | 18.06.2025 | 01.07.2025 | modifié | RO/AGS 2025-064 |
+| Art. A2-2 al. 2, Tableau, "9.1" / "Francs" | 21.06.2023 | 01.07.2023 | modifié | RO/AGS 2023-076 |
+| Art. A2-2 al. 2, Tableau, "9.1" / "Francs" | 18.06.2025 | 01.07.2025 | modifié | RO/AGS 2025-064 |
+| Art. A2-2 al. 2, Tableau, "9.1.1" / "Francs" | 21.06.2023 | 01.07.2023 | modifié | RO/AGS 2023-076 |
+| Art. A2-2 al. 2, Tableau, "9.1.1" / "Francs" | 18.06.2025 | 01.07.2025 | modifié | RO/AGS 2025-064 |
+| Art. A2-2 al. 2, Tableau, "9.1.2" / "Francs" | 21.06.2023 | 01.07.2023 | modifié | RO/AGS 2023-076 |
+| Art. A2-2 al. 2, Tableau, "9.1.2" / "Francs" | 18.06.2025 | 01.07.2025 | modifié | RO/AGS 2025-064 |
+| Art. A2-2 al. 2, Tableau, "10.1" / "Francs" | 21.06.2023 | 01.07.2023 | modifié | RO/AGS 2023-076 |
+| Art. A2-2 al. 2, Tableau, "10.1" / "Francs" | 18.06.2025 | 01.07.2025 | modifié | RO/AGS 2025-064 |
+| Art. A2-2 al. 2, Tableau, "10.2" / "Francs" | 21.06.2023 | 01.07.2023 | modifié | RO/AGS 2023-076 |
+| Art. A2-2 al. 2, Tableau, "10.2" / "Francs" | 18.06.2025 | 01.07.2025 | modifié | RO/AGS 2025-064 |
+| Art. A2-2 al. 2, Tableau, "10.3" / "Francs" | 21.06.2023 | 01.07.2023 | modifié | RO/AGS 2023-076 |
+| Art. A2-2 al. 2, Tableau, "10.3" / "Francs" | 18.06.2025 | 01.07.2025 | modifié | RO/AGS 2025-064 |
+| Art. A2-2 al. 2, Tableau, "10.4" / "Francs" | 21.06.2023 | 01.07.2023 | modifié | RO/AGS 2023-076 |
+| Art. A2-2 al. 2, Tableau, "10.4" / "Francs" | 18.06.2025 | 01.07.2025 | modifié | RO/AGS 2025-064 |
+| Art. A2-2 al. 2, Tableau, "16.1" / "Francs" | 18.06.2025 | 01.07.2025 | modifié | RO/AGS 2025-064 |
+| Art. A2-2 al. 2, Tableau, "18.1" / "Francs" | 21.06.2023 | 01.07.2023 | modifié | RO/AGS 2023-076 |
+| Art. A2-2 al. 2, Tableau, "18.1" / "Francs" | 18.06.2025 | 01.07.2025 | modifié | RO/AGS 2025-064 |
+| Art. A2-2 al. 2, Tableau, "18.2" / "Francs" | 21.06.2023 | 01.07.2023 | modifié | RO/AGS 2023-076 |
+| Art. A2-2 al. 2, Tableau, "18.2" / "Francs" | 18.06.2025 | 01.07.2025 | modifié | RO/AGS 2025-064 |
+| Art. A2-2 al. 2, Tableau, "40.01" / "Francs" | 21.06.2023 | 01.07.2023 | modifié | RO/AGS 2023-076 |
+| Art. A2-2 al. 2, Tableau, "40.01" / "Francs" | 18.06.2025 | 01.07.2025 | modifié | RO/AGS 2025-064 |
+| Art. A2-2 al. 2, Tableau, "40.02" / "Francs" | 21.06.2023 | 01.07.2023 | modifié | RO/AGS 2023-076 |
+| Art. A2-2 al. 2, Tableau, "40.02" / "Francs" | 18.06.2025 | 01.07.2025 | modifié | RO/AGS 2025-064 |
+| Art. A2-2 al. 2, Tableau, "40.03" / "Francs" | 21.06.2023 | 01.07.2023 | modifié | RO/AGS 2023-076 |
+| Art. A2-2 al. 2, Tableau, "40.03" / "Francs" | 18.06.2025 | 01.07.2025 | modifié | RO/AGS 2025-064 |
+| Art. A2-2 al. 2, Tableau, "40.04" / "Francs" | 21.06.2023 | 01.07.2023 | modifié | RO/AGS 2023-076 |
+| Art. A2-2 al. 2, Tableau, "40.04" / "Francs" | 18.06.2025 | 01.07.2025 | modifié | RO/AGS 2025-064 |
+| Art. A2-2 al. 2, Tableau, "40.05" / "Francs" | 21.06.2023 | 01.07.2023 | modifié | RO/AGS 2023-076 |
+| Art. A2-2 al. 2, Tableau, "40.05" / "Francs" | 18.06.2025 | 01.07.2025 | modifié | RO/AGS 2025-064 |
+| Art. A2-2 al. 2, Tableau, "40.06" / "Francs" | 21.06.2023 | 01.07.2023 | modifié | RO/AGS 2023-076 |
+| Art. A2-2 al. 2, Tableau, "40.06" / "Francs" | 18.06.2025 | 01.07.2025 | modifié | RO/AGS 2025-064 |
+| Art. A2-2 al. 2, Tableau, "40.07" / "Francs" | 21.06.2023 | 01.07.2023 | modifié | RO/AGS 2023-076 |
+| Art. A2-2 al. 2, Tableau, "40.07" / "Francs" | 18.06.2025 | 01.07.2025 | modifié | RO/AGS 2025-064 |
+| Art. A2-2 al. 2, Tableau, "40.08" / "Francs" | 21.06.2023 | 01.07.2023 | modifié | RO/AGS 2023-076 |
+| Art. A2-2 al. 2, Tableau, "40.08" / "Francs" | 18.06.2025 | 01.07.2025 | modifié | RO/AGS 2025-064 |
+| Art. A2-2 al. 2, Tableau, "40.09" / "Francs" | 21.06.2023 | 01.07.2023 | modifié | RO/AGS 2023-076 |
+| Art. A2-2 al. 2, Tableau, "40.09" / "Francs" | 18.06.2025 | 01.07.2025 | modifié | RO/AGS 2025-064 |
+| Art. A2-2 al. 2, Tableau, "40.10" / "Francs" | 21.06.2023 | 01.07.2023 | modifié | RO/AGS 2023-076 |
+| Art. A2-2 al. 2, Tableau, "40.10" / "Francs" | 18.06.2025 | 01.07.2025 | modifié | RO/AGS 2025-064 |
+| Art. A2-2 al. 2, Tableau, "50.01" / "Francs" | 21.06.2023 | 01.07.2023 | modifié | RO/AGS 2023-076 |
+| Art. A2-2 al. 2, Tableau, "50.01" / "Francs" | 18.06.2025 | 01.07.2025 | modifié | RO/AGS 2025-064 |
+| Art. A2-2 al. 2, Tableau, "50.02" / "Francs" | 21.06.2023 | 01.07.2023 | modifié | RO/AGS 2023-076 |
+| Art. A2-2 al. 2, Tableau, "50.02" / "Francs" | 18.06.2025 | 01.07.2025 | modifié | RO/AGS 2025-064 |
+| Art. A2-2 al. 2, Tableau, "50.03" / "Francs" | 21.06.2023 | 01.07.2023 | modifié | RO/AGS 2023-076 |
+| Art. A2-2 al. 2, Tableau, "50.03" / "Francs" | 18.06.2025 | 01.07.2025 | modifié | RO/AGS 2025-064 |
+| Art. A2-2 al. 2, Tableau, "50.04" / "Francs" | 21.06.2023 | 01.07.2023 | modifié | RO/AGS 2023-076 |
+| Art. A2-2 al. 2, Tableau, "50.04" / "Francs" | 18.06.2025 | 01.07.2025 | modifié | RO/AGS 2025-064 |
+| Art. A2-2 al. 2, Tableau, "50.05" / "Francs" | 21.06.2023 | 01.07.2023 | modifié | RO/AGS 2023-076 |
+| Art. A2-2 al. 2, Tableau, "50.05" / "Francs" | 18.06.2025 | 01.07.2025 | modifié | RO/AGS 2025-064 |
+| Art. A2-2 al. 2, Tableau, "50.06" / "Francs" | 21.06.2023 | 01.07.2023 | modifié | RO/AGS 2023-076 |
+| Art. A2-2 al. 2, Tableau, "50.06" / "Francs" | 18.06.2025 | 01.07.2025 | modifié | RO/AGS 2025-064 |
+| Art. A2-2 al. 2, Tableau, "50.07" / "Francs" | 21.06.2023 | 01.07.2023 | modifié | RO/AGS 2023-076 |
+| Art. A2-2 al. 2, Tableau, "50.07" / "Francs" | 18.06.2025 | 01.07.2025 | modifié | RO/AGS 2025-064 |
+| Art. A2-2 al. 2, Tableau, "50.08" / "Francs" | 21.06.2023 | 01.07.2023 | modifié | RO/AGS 2023-076 |
+| Art. A2-2 al. 2, Tableau, "50.08" / "Francs" | 18.06.2025 | 01.07.2025 | modifié | RO/AGS 2025-064 |
+| Art. A2-2 al. 2, Tableau, "50.09" / "Francs" | 21.06.2023 | 01.07.2023 | modifié | RO/AGS 2023-076 |
+| Art. A2-2 al. 2, Tableau, "50.09" / "Francs" | 18.06.2025 | 01.07.2025 | modifié | RO/AGS 2025-064 |
+| Art. A2-2 al. 2, Tableau, "50.10" / "Francs" | 21.06.2023 | 01.07.2023 | modifié | RO/AGS 2023-076 |
+| Art. A2-2 al. 2, Tableau, "50.10" / "Francs" | 18.06.2025 | 01.07.2025 | modifié | RO/AGS 2025-064 |
+| Art. A2-2 al. 2, Tableau, "60.01" / "Francs" | 21.06.2023 | 01.07.2023 | modifié | RO/AGS 2023-076 |
+| Art. A2-2 al. 2, Tableau, "60.01" / "Francs" | 18.06.2025 | 01.07.2025 | modifié | RO/AGS 2025-064 |
+| Art. A2-2 al. 2, Tableau, "60.03" / "Minutes" | 18.06.2025 | 01.07.2025 | modifié | RO/AGS 2025-064 |
+| Art. A2-2 al. 2, Tableau, "60.03" / "Francs" | 21.06.2023 | 01.07.2023 | modifié | RO/AGS 2023-076 |
+| Art. A2-2 al. 2, Tableau, "60.03" / "Francs" | 18.06.2025 | 01.07.2025 | modifié | RO/AGS 2025-064 |
+| Art. A2-2 al. 2, Tableau, "70.01" / "Minutes" | 18.06.2025 | 01.07.2025 | modifié | RO/AGS 2025-064 |
+| Art. A2-2 al. 2, Tableau, "70.01" / "Francs" | 18.06.2025 | 01.07.2025 | modifié | RO/AGS 2025-064 |
+| Art. A2-2 al. 2, Tableau, "70.02" / "Minutes" | 18.06.2025 | 01.07.2025 | modifié | RO/AGS 2025-064 |
+| Art. A2-2 al. 2, Tableau, "70.02" / "Francs" | 18.06.2025 | 01.07.2025 | modifié | RO/AGS 2025-064 |
+| Art. A2-2 al. 2, Tableau, "70.03" / "Minutes" | 18.06.2025 | 01.07.2025 | modifié | RO/AGS 2025-064 |
+| Art. A2-2 al. 2, Tableau, "70.03" / "Francs" | 18.06.2025 | 01.07.2025 | modifié | RO/AGS 2025-064 |
+| Titre A3 | 21.06.2023 | 01.07.2023 | introduit | RO/AGS 2023-076 |
+| Art. A3-1 | 21.06.2023 | 01.07.2023 | introduit | RO/AGS 2023-076 |
+| Art. A3-2 | 21.06.2023 | 01.07.2023 | introduit | RO/AGS 2023-076 |
+| Art. A3-2 al. 1, Tableau, "1." / "Francs" | 18.06.2025 | 01.07.2025 | modifié | RO/AGS 2025-064 |
+| Art. A3-2 al. 1, Tableau, "2." / "Francs" | 18.06.2025 | 01.07.2025 | modifié | RO/AGS 2025-064 |
+| Art. A3-2 al. 1, Tableau, "3.." / "Francs" | 18.06.2025 | 01.07.2025 | modifié | RO/AGS 2025-064 |
+| Art. A3-2 al. 1, Tableau, "4." / "Francs" | 18.06.2025 | 01.07.2025 | modifié | RO/AGS 2025-064 |
+| Art. A3-2 al. 1, Tableau, "5." / "Francs" | 18.06.2025 | 01.07.2025 | modifié | RO/AGS 2025-064 |
