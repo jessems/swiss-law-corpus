@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/151"
 title: "Verordnung des EDI vom 16. Dezember 2016 über die Höchstgehalte für Pestizidrückstände in oder auf Erzeugnissen pflanzlicher und tierischer Herkunft (VPRH)"
 short: "VPRH"
 lang: "de"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/151/20250101/de/xml/fedlex-data-admin-ch-eli-cc-2017-151-20250101-de-xml-1.xml"
+version: "2025-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/151/20250701/de/xml/fedlex-data-admin-ch-eli-cc-2017-151-20250701-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des EDI <br>über die Höchstgehalte für Pestizidrückstände in ode
 
 (VPRH)
 
-vom 16. Dezember 2016 (Stand am 1. Januar 2025)
+vom 16. Dezember 2016 (Stand am 1. Juli 2025)
 
 Das Eidgenössische Departement des Innern (EDI),
 
@@ -197,6 +197,10 @@ Lebensmittel, die Wirkstoffe enthalten, für die mit der Änderung vom 29. Mai 2
 
 Lebensmittel, die Wirkstoffe enthalten, für die mit der Änderung vom 13. November 2024 ein tieferer Höchstgehalt festgelegt wird, dürfen noch bis zum 1. Juli 2025 mit dem Höchstgehalt nach bisherigem Recht eingeführt und hergestellt und noch bis zum Abbau der Bestände an Konsumentinnen und Konsumenten abgegeben werden.
 
+###### Art. 13h[^26] Übergangsbestimmung zur Änderung vom 2. Juni 2025
+
+Lebensmittel, die Wirkstoffe enthalten, für die mit der Änderung vom 2. Juni 2025 ein tieferer Höchstgehalt festgelegt wird, dürfen noch bis zum 1. Januar 2026 mit dem Höchstgehalt nach bisherigem Recht eingeführt und hergestellt und noch bis zum Abbau der Bestände an Konsumentinnen und Konsumenten abgegeben werden.
+
 ###### Art. 14 Inkrafttreten
 
 Diese Verordnung tritt am 1. Mai 2017 in Kraft.
@@ -209,7 +213,7 @@ Anhang 1
 
 ## 1 Erläuterung
 
-Es gilt die Liste der Erzeugnisse pflanzlicher und tierischer Herkunft nach Anhang I Teil A und Teil B der Verordnung (EG) Nr. 396/2005[^26]. Nicht in dieser Liste aufgeführte Erzeugnisse werden in der Tabelle in diesem Anhang aufgeführt.
+Es gilt die Liste der Erzeugnisse pflanzlicher und tierischer Herkunft nach Anhang I Teil A und Teil B der Verordnung (EG) Nr. 396/2005[^27]. Nicht in dieser Liste aufgeführte Erzeugnisse werden in der Tabelle in diesem Anhang aufgeführt.
 
 ## 2 Erläuterung zu Anhang I der Verordnung (EG) Nr. 396/2005
 
@@ -231,7 +235,7 @@ Anhang 2
 
 (Art. 3 Abs. 3 und 5 sowie 8 Abs. 1 Bst. a und 3 Bst. c)
 
-# Zulässige Höchstgehalte für Pestizidrückstände[^27]
+# Zulässige Höchstgehalte für Pestizidrückstände[^28]
 
 Anhang 3
 
@@ -436,5 +440,6 @@ In dieser Tabelle sind Wirkstoff-Erzeugnis-Kombinationen aufgeführt, für die d
 [^23]: Eingefügt durch Ziff. I der V des BLV vom 24. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 789).
 [^24]: Eingefügt durch Ziff. I der V des BLV vom 29. Mai 2024, in Kraft seit 1. Juli 2024 (AS 2024 247).
 [^25]: Eingefügt durch Ziff. I der V des BLV vom 13. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 754).
-[^26]: Verordnung (EG) Nr. 396/2005 des Europäischen Parlaments und des Rates vom 23. Februar 2005 über Höchstgehalte an Pestizidrückständen in oder auf Lebens- und Futtermitteln pflanzlichen und tierischen Ursprungs und zur Änderung der Richtlinie 91/414/EWG des Rates, ABl. L 70 vom 16.3.2005, S. 1; zuletzt geändert durch Verordnung (EU) 2018/1049, ABl. L 189 vom 26.7.2018, S. 9.
-[^27]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter https://fedlex.data.admin.ch/eli/oc/2024/754 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
+[^26]: Eingefügt durch Ziff. I der V des BLV vom 2. Juni 2025, in Kraft seit 1. Juli 2025 (AS 2025 388).
+[^27]: Verordnung (EG) Nr. 396/2005 des Europäischen Parlaments und des Rates vom 23. Februar 2005 über Höchstgehalte an Pestizidrückständen in oder auf Lebens- und Futtermitteln pflanzlichen und tierischen Ursprungs und zur Änderung der Richtlinie 91/414/EWG des Rates, ABl. L 70 vom 16.3.2005, S. 1; zuletzt geändert durch Verordnung (EU) 2018/1049, ABl. L 189 vom 26.7.2018, S. 9.
+[^28]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter https://fedlex.data.admin.ch/eli/oc/2025/388 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
