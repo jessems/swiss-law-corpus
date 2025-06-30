@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "860.22"
 title: "Verordnung über die Leistungsangebote der Familien-, Kinder- und Jugendförderung"
 lang: "fr"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/253886/fr"
+version: "2025-07-01"
+source: "https://www.lexfind.ch/tolv/254044/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33703"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 sur les programmes de soutien à l’enfance, à la jeunesse et à la famille
 (OEJF)
-du 24.11.2021 (état au 01.01.2025)
+du 24.11.2021 (état au 01.07.2025)
 
 Le Conseil-exécutif du canton de Berne,
 vu l’article 316 du Code civil suisse du 10 décembre 1907 (CC)1), l’article 2, alinéa 2 et l’article 3 de l’ordonnance fédérale du 19 octobre 1977 sur le placement d’enfants (OPE)2), l’article 8, alinéa 4 de la loi du 7 mars 2022 sur l’administration numérique (LAN)3), l’article 46, alinéa 2, l’article 47, alinéa 2, l’article 49, alinéa 3, l’article 58, alinéa 2, l’article 107, alinéa 3, l’article 116, l’article 119, alinéa 2, l’article 120, alinéa 2, l’article 131 et l’article 138, alinéa 4 de
@@ -131,8 +131,8 @@ a
 
 proposée pendant au minimum deux mois d’affilée par année ou au total
 39 semaines par année et
-b * d’une durée de plus de trois heures par jour ou de plus de six heures par
-semaine, par enfant.
+b * d’une durée de plus de trois heures par jour ou de plus de neuf heures
+par semaine, par enfant.
 3
 Les offres de prise en charge relevant de la LEO ne sont pas soumises au régime de l’autorisation.
 Art. 5 Autorité compétente
@@ -677,16 +677,15 @@ l’hébergement chez des parents nourriciers au sens de l’article 8 LPEP.
 13
 3
 
-a
-b
-
 860.22
 
 L’accueil d’un enfant est considéré comme régulier au sens de l’alinéa 1 s’il
+
+a
+
 a lieu pendant au minimum deux mois d’affilée par année ou au total 39
 semaines par année et
-dure plus de trois heures par jour ou plus de six heures par semaine.
-
+b * dure plus de trois heures par jour ou plus de neuf heures par semaine.
 Art. 27b *
 Nuitées en milieu familial de jour
 1
@@ -3086,6 +3085,8 @@ Décision
 15.11.2023
 16.01.2024
 10.01.2025
+14.05.2025
+14.05.2025
 
 56
 Entrée en vigueur
@@ -3127,6 +3128,8 @@ Entrée en vigueur
 01.01.2024
 01.01.2024
 01.01.2025
+01.07.2025
+01.07.2025
 
 Elément
 
@@ -3172,6 +3175,8 @@ Art. T1-3
 Art. T1-4
 Art. 91 al. 1, a
 Art. 91 al. 1, a
+Art. 4 al. 2, b
+Art. 27a al. 3, b
 
 introduit
 introduit
@@ -3209,6 +3214,8 @@ introduit
 introduit
 introduit
 introduit
+modifié
+modifié
 modifié
 modifié
 
@@ -3250,6 +3257,8 @@ modifié
 23-077
 24-004
 25-009
+25-036
+25-036
 
 57
 
@@ -3265,6 +3274,7 @@ Préambule
 Art. 1 al. 1
 Art. 1 al. 1, c
 Art. 4 al. 1
+Art. 4 al. 2, b
 Art. 4 al. 2, b
 Art. 13 al. 1
 Art. 13 al. 1, a
@@ -3299,8 +3309,7 @@ Art. 26 al. 3
 Titre 2.1a
 Titre 2.1a.1
 Art. 27a
-Art. 27b
-Art. 27c
+Art. 27a al. 3, b
 
 24.11.2021
 15.11.2023
@@ -3308,6 +3317,7 @@ Art. 27c
 15.11.2023
 15.11.2023
 15.11.2023
+14.05.2025
 15.11.2023
 15.11.2023
 15.11.2023
@@ -3341,8 +3351,7 @@ Art. 27c
 15.11.2023
 15.11.2023
 15.11.2023
-15.11.2023
-15.11.2023
+14.05.2025
 
 Entrée en vigueur
 01.01.2022
@@ -3351,6 +3360,7 @@ Entrée en vigueur
 01.01.2024
 01.01.2024
 01.01.2024
+01.07.2025
 01.01.2024
 01.01.2024
 01.01.2024
@@ -3384,8 +3394,7 @@ Entrée en vigueur
 01.01.2024
 01.01.2024
 01.01.2024
-01.01.2024
-01.01.2024
+01.07.2025
 
 Modification
 
@@ -3398,22 +3407,23 @@ introduit
 modifié
 modifié
 modifié
-abrogé
-abrogé
-abrogé
-abrogé
-modifié
-introduit
-introduit
-introduit
-modifié
-introduit
-abrogé
-introduit
 modifié
 abrogé
 abrogé
 abrogé
+abrogé
+modifié
+introduit
+introduit
+introduit
+modifié
+introduit
+abrogé
+introduit
+modifié
+abrogé
+abrogé
+abrogé
 introduit
 abrogé
 modifié
@@ -3430,8 +3440,7 @@ modifié
 introduit
 introduit
 introduit
-introduit
-introduit
+modifié
 
 21-123
 23-077
@@ -3439,6 +3448,7 @@ introduit
 23-077
 23-077
 23-077
+25-036
 23-077
 23-077
 23-077
@@ -3472,8 +3482,7 @@ introduit
 23-077
 23-077
 23-077
-23-077
-23-077
+25-036
 
 860.22
 
@@ -3483,6 +3492,8 @@ Elément
 
 Décision
 
+Art. 27b
+Art. 27c
 Art. 27d
 Titre 2.1a.2
 Art. 27e
@@ -3522,6 +3533,8 @@ Art. T1-2
 Art. T1-3
 Art. T1-4
 
+15.11.2023
+15.11.2023
 15.11.2023
 15.11.2023
 15.11.2023
@@ -3591,6 +3604,8 @@ Entrée en vigueur
 01.01.2024
 01.01.2024
 01.01.2024
+01.01.2024
+01.01.2024
 01.01.2022
 01.01.2023
 01.01.2024
@@ -3628,6 +3643,8 @@ introduit
 introduit
 introduit
 introduit
+introduit
+introduit
 abrogé
 abrogé
 abrogé
@@ -3644,6 +3661,8 @@ introduit
 introduit
 introduit
 
+23-077
+23-077
 23-077
 23-077
 23-077
