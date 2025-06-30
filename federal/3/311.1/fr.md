@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/551"
 title: "Loi fédérale du 20 juin 2003 régissant la condition pénale des mineurs (Droit pénal des mineurs, DPMin)"
 short: "DPMin"
 lang: "fr"
-version: "2024-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/551/20240701/fr/xml/fedlex-data-admin-ch-eli-cc-2006-551-20240701-fr-xml-3.xml"
+version: "2025-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/551/20250701/fr/xml/fedlex-data-admin-ch-eli-cc-2006-551-20250701-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale <br>régissant la condition pénale des mineurs
 
 (Droit pénal des mineurs, DPMin)
 
-du 20 juin 2003 (État le 1<sup>er</sup> juillet 2024)
+du 20 juin 2003 (État le 1<sup>er</sup> juillet 2025)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -68,11 +68,11 @@ Les dispositions ci-après du CP, applicables par analogie, complètent la prés
 
 <sup>1</sup> La présente loi s’applique à quiconque commet un acte punissable entre 10 et 18 ans.
 
-<sup>2</sup> Lorsque plusieurs infractions commises avant et après l’âge de 18 ans doivent être jugées en même temps, le CP[^10] est seul applicable en ce qui concerne les peines. Il en va de même pour les peines complémentaires (art. 49, al. 2, CP) prononcées pour un acte commis avant l’âge de 18 ans. Lorsqu’une mesure est nécessaire, l’autorité de jugement ordonne celle qui est prévue par le code pénal ou par la présente loi, en fonction des circonstances. Lorsqu’une procédure pénale des mineurs est introduite avant la connaissance d’un acte commis après l’âge de 18 ans, cette procédure reste applicable. Dans les autres cas, la procédure pénale relative aux adultes est applicable.
+<sup>2</sup> Lorsque plusieurs infractions commises avant et après l’âge de 18 ans doivent être jugées en même temps et que les autorités n’ont eu connaissance d’un acte commis avant l’âge de 18 ans qu’après l’ouverture d’une procédure pour un acte commis après l’âge de 18 ans, le CP[^10] est seul applicable en ce qui concerne les peines et les mesures, et la procédure est régie par le code de procédure pénale[^11].[^12]
 
 ###### Art. 4 Actes commis avant l’âge de dix ans
 
-Si l’autorité compétente constate au cours d’une procédure qu’un acte a été commis par un enfant de moins de dix ans, elle avise ses représentants légaux. S’il apparaît que l’enfant a besoin d’une aide particulière, elle avise également l’autorité tutélaire[^11] ou le service d’aide à la jeunesse désigné par le droit cantonal.
+Si l’autorité compétente constate au cours d’une procédure qu’un acte a été commis par un enfant de moins de dix ans, elle avise ses représentants légaux. S’il apparaît que l’enfant a besoin d’une aide particulière, elle avise également l’autorité de protection de l’enfant ou le service d’aide à la jeunesse désigné par le droit cantonal.[^13]
 
 # Chapitre 2 Instruction
 
@@ -80,7 +80,7 @@ Si l’autorité compétente constate au cours d’une procédure qu’un acte a
 
 Pendant l’instruction, l’autorité compétente peut ordonner, à titre provisionnel, les mesures de protection visées aux art. 12 à 15.
 
-###### Art. 6 à 8[^12]
+###### Art. 6 à 8[^14]
 
 ###### Art. 9 Enquête sur la situation personnelle du mineur, <br>observation et expertise
 
@@ -90,13 +90,15 @@ Pendant l’instruction, l’autorité compétente peut ordonner, à titre provi
 
 <sup>3</sup> S’il existe une raison sérieuse de douter de la santé physique ou psychique du mineur ou si le placement en établissement ouvert en vue du traitement d’un trouble psychique ou le placement en établissement fermé paraissent indiqués, l’autorité compétente ordonne une expertise médicale ou psychologique.
 
+<sup>4</sup> Si les conditions visées à l’art. 25*a*, al. 1, let. a à c, sont remplies, l’autorité compétente ordonne une expertise sur la menace que le mineur représente pour des tiers.[^15]
+
 # Chapitre 3 Mesures de protection et peines
 
 ## Section 1 Conditions générales
 
 ###### Art. 10 Prononcé des mesures de protection
 
-<sup>1</sup> Si le mineur a commis un acte punissable et que l’enquête sur sa situation personnelle conclut à la nécessité d’une prise en charge éducative ou thérapeutique particulière, l’autorité de jugement ordonne les mesures de protection exigées par les circonstances, que le mineur ait agi de manière coupable ou non.
+<sup>1</sup> Si le mineur a commis un acte punissable et que l’enquête sur sa situation personnelle conclut à la nécessité d’une prise en charge éducative ou thérapeutique particulière, l’autorité de jugement ordonne les mesures de protection exigées par les circonstances, que le mineur ait agi de manière coupable ou non. Si plusieurs mesures de protection sont nécessaires, l’autorité de jugement peut les ordonner ensemble.[^16]
 
 <sup>2</sup> Si le mineur n’a pas sa résidence habituelle en Suisse, l’autorité de jugement peut renoncer à ordonner une mesure de protection.
 
@@ -112,7 +114,7 @@ Pendant l’instruction, l’autorité compétente peut ordonner, à titre provi
 
 <sup>1</sup> S’il y a lieu de supposer que les détenteurs de l’autorité parentale ou les parents nourriciers prendront les mesures nécessaires pour assurer au mineur une prise en charge éducative ou thérapeutique appropriée, l’autorité de jugement désigne une personne ou un service doté des compétences requises qui aura un droit de regard et d’information. L’autorité de jugement peut adresser des instructions aux parents.
 
-<sup>2</sup> Aucune surveillance ne peut être ordonnée à l’égard du mineur sous tutelle.
+<sup>2</sup> Si le mineur est sous tutelle ou si le jeune adulte est sous curatelle, il n’est pas possible d’ordonner une surveillance.[^17]
 
 <sup>3</sup> Aucune surveillance ne peut être ordonnée après la majorité de l’intéressé sans son consentement.
 
@@ -120,9 +122,9 @@ Pendant l’instruction, l’autorité compétente peut ordonner, à titre provi
 
 <sup>1</sup> Si la surveillance prévue à l’art. 12 ne suffit pas, l’autorité de jugement désigne une personne à même de seconder les parents dans leur tâche éducative et d’apporter une assistance personnelle au mineur.
 
-<sup>2</sup> L’autorité de jugement peut conférer à la personne chargée de cette assistance certains pouvoirs en rapport avec l’éducation, le traitement et la formation du mineur et limiter l’autorité parentale en conséquence. Elle peut confier à cette personne la gestion du revenu provenant du travail du mineur, en dérogation à l’art. 323, al. 1, du code civil (CC)[^13].
+<sup>2</sup> L’autorité de jugement peut conférer à la personne chargée de cette assistance certains pouvoirs en rapport avec l’éducation, le traitement et la formation du mineur et limiter l’autorité parentale en conséquence. Elle peut confier à cette personne la gestion du revenu provenant du travail du mineur, en dérogation à l’art. 323, al. 1, du code civil (CC)[^18].
 
-<sup>3</sup> Aucune assistance personnelle ne peut être ordonnée à l’égard du mineur sous tutelle.
+<sup>3</sup> Si le mineur est sous tutelle ou si le jeune adulte est sous curatelle, l’assistance personnelle ne peut pas être ordonnée.[^19]
 
 <sup>4</sup> Aucune assistance personnelle ne peut être ordonnée après la majorité de l’intéressé sans son consentement.
 
@@ -130,7 +132,7 @@ Pendant l’instruction, l’autorité compétente peut ordonner, à titre provi
 
 <sup>1</sup> Si le mineur souffre de troubles psychiques, de troubles du développement de sa personnalité, de toxicodépendance ou d’une autre addiction, l’autorité de jugement peut ordonner un traitement ambulatoire.
 
-<sup>2</sup> Le traitement ambulatoire peut être cumulé avec la surveillance (art. 12), l’assistance personnelle (art. 13) ou le placement dans un établissement d’éducation (art. 15, al. 1).
+<sup>2</sup> …[^20]
 
 ###### Art. 15 Placement<br>a. Contenu et conditions
 
@@ -145,19 +147,21 @@ L’autorité de jugement ne peut ordonner le placement en établissement fermé
 
 <sup>3</sup> Avant d’ordonner le placement en établissement ouvert en vue du traitement d’un trouble psychique ou le placement en établissement fermé, l’autorité de jugement requiert une expertise médicale ou psychologique si celle-ci n’a pas été effectuée en vertu de l’art. 9, al. 3.
 
-<sup>4</sup> Si le mineur est sous tutelle, l’autorité de jugement communique la décision de placement à l’autorité tutélaire[^14].
+<sup>4</sup> Si le mineur est sous tutelle ou si le jeune adulte est sous curatelle, l’autorité de jugement communique la décision de placement à l’autorité de protection de l’enfant ou de l’adulte.[^21]
+
+<sup>5</sup> Si le placement en établissement fermé a été ordonné en raison d’un assassinat (art. 112 CP[^22]) et dans le but de protéger des tiers d’une grave menace de la part du mineur, il peut être poursuivi aux conditions de l’art. 19*c* sous la forme d’un internement au sens de l’art. 64, al. 1, CP.[^23]
 
 ###### Art. 16 b. Exécution
 
-<sup>1</sup> Pour la durée du placement, l’autorité d’exécution règle l’exercice du droit des parents et des tiers d’entretenir des relations personnelles avec le mineur en vertu des art. 273 ss CC[^15].
+<sup>1</sup> Pour la durée du placement, l’autorité d’exécution règle l’exercice du droit des parents et des tiers d’entretenir des relations personnelles avec le mineur en vertu des art. 273 ss CC[^24].
 
 <sup>2</sup> Le mineur qui exécute une mesure disciplinaire ne peut être isolé qu’à titre exceptionnel des autres pensionnaires, et pendant sept jours consécutifs au plus.
 
-<sup>3</sup> Si le mineur a 17 ans, la mesure peut être exécutée ou poursuivie dans un établissement pour jeunes adultes (art. 61 CP[^16]).
+<sup>3</sup> Si le mineur a 17 ans, la mesure peut être exécutée ou poursuivie dans un établissement pour jeunes adultes (art. 61 CP[^25]).
 
-<sup>4</sup> L’exécution des mesures peut être confiée à des établissements privés.[^17]
+<sup>4</sup> L’exécution des mesures peut être confiée à des établissements privés.[^26]
 
-###### Art. 16a[^18] Interdiction d’exercer une activité, interdiction<br>de contact et interdiction géographique
+###### Art. 16a[^27] Interdiction d’exercer une activité, interdiction<br>de contact et interdiction géographique
 
 <sup>1</sup> L’autorité de jugement peut interdire au mineur d’exercer une activité professionnelle ou une activité non professionnelle organisée s’il y a lieu de craindre qu’il commette des actes d’ordre sexuel avec des mineurs ou d’autres personnes particulièrement vulnérables dans l’exercice de cette activité.
 
@@ -185,11 +189,49 @@ L’autorité de jugement ne peut ordonner le placement en établissement fermé
 
 <sup>1</sup> L’autorité d’exécution examine chaque année si et quand la mesure peut être levée. Elle la lève si son objectif est atteint ou s’il est établi qu’elle n’a plus d’effet éducatif ou thérapeutique.
 
-<sup>2</sup> Toutes les mesures prennent fin lorsque l’intéressé atteint l’âge de 25 ans.[^19]
+<sup>1bis</sup> Si le placement en établissement fermé a été ordonné en raison d’un assassinat (art. 112 CP[^28]) et dans le but de protéger des tiers d’une grave menace de la part du mineur, l’autorité d’exécution prend la décision en se fondant sur l’évaluation de la commission prévue à l’art. 91*a* CP[^29].[^30]
 
-<sup>3</sup> Si la fin d’une mesure expose l’intéressé à des inconvénients majeurs ou compromet gravement la sécurité d’autrui et qu’il ne peut être paré d’une autre manière à ces risques, l’autorité d’exécution requiert en temps utile les mesures tutélaires[^20] appropriées.
+<sup>2</sup> Toutes les mesures prennent fin lorsque l’intéressé atteint l’âge de 25 ans.[^31]
 
-<sup>4</sup> Si la levée d’une interdiction au sens de l’art. 16a compromet gravement la sécurité d’autrui, l’autorité d’exécution demande en temps utile au juge du domicile de la personne concernée d’examiner si les conditions d’une interdiction au sens de l’art. 67 ou 67b CP[^21] sont réunies. Si tel est le cas, le juge prononce une interdiction au sens du droit pénal applicable aux adultes. Si les conditions d’une interdiction au sens de l’art. 67, al. 3 ou 4, CP sont réunies, la durée de l’interdiction est de un à dix ans.[^22]
+<sup>3</sup> …[^32]
+
+<sup>4</sup> …[^33]
+
+###### Art. 19a[^34] Mesures consécutives <br>a. Principes
+
+<sup>1</sup> Si la fin d’une mesure de protection expose le mineur ou le jeune adulte à un grave danger ou porte atteinte à la sécurité d’autrui et qu’il ne peut y être paré d’une autre manière, l’autorité d’exécution requiert en temps utile le prononcé des mesures appropriées de protection de l’enfant ou de l’adulte.
+
+<sup>2</sup> L’autorité d’exécution ne peut requérir une mesure du CP[^35] sur la base des art. 19*b*et 19*c* que si les conditions pour prononcer des mesures de protection de l’adulte ne sont pas réunies ou si de telles mesures ne suffisent pas pour préserver la sécurité d’autrui d’un grave danger.
+
+###### Art. 19b[^36] b. Interdiction d’exercer une activité, interdiction de contact et interdiction géographique au sens du CP
+
+<sup>1</sup> Si la fin d’une interdiction au sens de l’art. 16*a* expose la sécurité d’autrui à un grave danger, l’autorité d’exécution demande au tribunal pour adultes du domicile du jeune adulte d’ordonner une interdiction au sens de l’art. 67, al. 2, ou 67*b*, al. 1, CP[^37].
+
+<sup>2</sup> À la demande de l’autorité d’exécution, le tribunal pour adultes peut prolonger les interdictions en vertu des art. 67, al. 2<sup>bis</sup>, et 67*b*, al. 5, CP.
+
+<sup>3</sup> Il peut étendre les interdictions ou ordonner une nouvelle interdiction à la demande de l’autorité d’exécution en vertu de l’art. 67*d*, al. 1, CP.
+
+###### Art. 19c[^38] c. Internement au sens de l’art. 64, al. 1, CP à l’issue d’un placement en établissement fermé
+
+<sup>1</sup>
+
+L’autorité d’exécution demande au tribunal pour adultes du domicile du jeune adulte d’ordonner un internement au sens de l’art. 64, al. 1, CP[^39] avant la fin du placement en établissement fermé ou d’une privation de liberté qui est exécutée à l’issue de cette mesure:
+
+- a. si le jeune adulte a commis un assassinat (art. 112 CP) après avoir atteint l’âge de 16 ans;
+- b. si, en raison de cette infraction, il a été ordonné un placement qui a été exécuté en établissement fermé pour protéger autrui d’une grave menace;
+- c. si, à la fin d’un placement en établissement fermé ou une fois que la privation de liberté, à l’issue de cette mesure, a été exécutée, il est sérieusement à craindre qu’il commette à nouveau un assassinat (art. 112 CP), et
+- d. s’il est majeur.
+
+<sup>2</sup>
+
+L’autorité d’exécution appuie sa requête:
+
+- a. sur le rapport de la direction de l’établissement chargé de l’exécution;
+- b. sur l’expertise établie par un expert indépendant au sens de l’art. 56, al. 3 et 4, CP;
+- c. sur l’évaluation de la commission prévue à l’art. 91*a* CP[^40], et
+- d. sur l’audition du jeune adulte.
+
+<sup>3</sup> Si le tribunal pour adultes ordonne un internement au sens de l’art. 64, al. 1, CP, il lève le placement en établissement fermé encore existant.
 
 ###### Art. 20 Collaboration entre autorité civile et autorité pénale des mineurs
 
@@ -222,7 +264,7 @@ L’autorité de jugement renonce à prononcer une peine:
 
 - a. si la peine risque de compromettre l’objectif visé par une mesure de protection déjà ordonnée ou qui sera ordonnée dans la procédure en cours;
 - b. si la culpabilité du mineur et les conséquences de l’acte sont peu importants;
-- c.[^23]
+- c.[^41]
   si le mineur a réparé lui-même le dommage dans la mesure de ses moyens ou a fourni un effort particulier pour compenser le tort causé, et que:
   - 1. la réprimande visée à l’art. 22 est la seule peine envisageable,
   - 2. l’intérêt public et l’intérêt du lésé à poursuivre le mineur pénalement sont peu importants, et
@@ -233,7 +275,7 @@ L’autorité de jugement renonce à prononcer une peine:
 
 <sup>2</sup> L’autorité de jugement peut également renoncer à prononcer une peine si l’infraction est déjà poursuivie dans l’Etat étranger où le mineur a sa résidence habituelle ou si cet Etat s’est déclaré prêt à la poursuivre.
 
-<sup>3</sup> … [^24]
+<sup>3</sup> … [^42]
 
 ###### Art. 22 Réprimande
 
@@ -281,7 +323,30 @@ Lorsque l’avertissement reste sans effet et que le mineur avait quinze ans le 
 Est condamné à une privation de liberté de quatre ans au plus le mineur qui avait seize ans le jour de l’infraction:
 
 - a. s’il a commis un crime pour lequel le droit applicable aux adultes prévoit une peine privative de liberté de trois ans au moins;
-- b. s’il a commis une infraction prévue aux art. 122, 140, al. 3, ou 184 CP[^25] en faisant preuve d’une absence particulière de scrupules, notamment si son mobile, sa façon d’agir ou le but de l’acte révèlent des dispositions d’esprit hautement répréhensibles.
+- b. s’il a commis une infraction prévue aux art. 122, 140, al. 3, ou 184 CP[^43] en faisant preuve d’une absence particulière de scrupules, notamment si son mobile, sa façon d’agir ou le but de l’acte révèlent des dispositions d’esprit hautement répréhensibles.
+
+###### Art. 25a[^44] a<sup>bis</sup>. Réserve de l’internement
+
+<sup>1</sup>
+
+Dans le jugement de condamnation, le tribunal des mineurs réserve la possibilité d’ordonner un internement au sens de l’art. 64, al. 1, CP[^45] une fois que le mineur aura atteint l’âge de 18 ans:
+
+- a. s’il a commis un assassinat (art. 112 CP);
+- b. s’il a été condamné à une privation de liberté d’au moins trois ans pour cette infraction;
+- c. si aucun placement n’est ordonné au sens de l’art. 15, et
+- d. si en raison des circonstances dans lesquelles il a commis l’infraction et de sa personnalité au moment du jugement de condamnation, il faut considérer qu’il représente une grave menace pour des tiers.
+
+<sup>2</sup> Si, dans le cadre d’une même procédure, il a été prononcé contre le mineur une privation de liberté pour plusieurs infractions, l’autorité de jugement détermine la part de la peine qui correspond à l’assassinat. Cette part détermine si la condition de l’al. 1, let. b, est remplie.
+
+<sup>3</sup> La réserve est valable jusqu’à la libération définitive de la privation de liberté. Si, pendant l’exécution d’un jugement contenant une réserve, un nouveau jugement est rendu en vertu de cette loi pour une infraction du même mineur, la réserve vaut aussi jusqu’à la fin de l’exécution du nouveau jugement.
+
+<sup>4</sup>
+
+L’autorité d’exécution lève la réserve si le mineur ne représente pas une grave menace pour des tiers. Elle examine chaque année si la réserve peut être levée, pour ce faire elle se fonde:
+
+- a. sur le rapport de la direction de l’établissement chargé de l’exécution ainsi que sur celui de la personne qui accompagne le mineur;
+- b. sur une expertise;
+- c. sur l’audition du mineur si le maintien de la réserve est envisagé.
 
 ###### Art. 26 b. Conversion en prestation personnelle
 
@@ -289,7 +354,7 @@ A la demande du mineur, l’autorité de jugement peut convertir une privation d
 
 ###### Art. 27 c. Exécution
 
-<sup>1</sup> La privation de liberté qui ne dépasse pas un an peut être exécutée sous forme de semi-détention (art. 77*b*CP[^26]). Si la privation de liberté ne dépasse pas un mois, elle peut être exécutée sous forme de journées séparées. Dans ce cas, la peine est fractionnée en plusieurs périodes de détention et exécutée les jours de repos ou de vacances du mineur.[^27]
+<sup>1</sup> La privation de liberté qui ne dépasse pas un an peut être exécutée sous forme de semi-détention (art. 77*b*CP[^46]). Si la privation de liberté ne dépasse pas un mois, elle peut être exécutée sous forme de journées séparées. Dans ce cas, la peine est fractionnée en plusieurs périodes de détention et exécutée les jours de repos ou de vacances du mineur.[^47]
 
 <sup>2</sup> La privation de liberté est exécutée dans un établissement pour mineurs qui doit assurer à chaque mineur une prise en charge éducative adaptée à sa personnalité et, notamment, un encadrement propre à préparer son intégration sociale après sa libération.
 
@@ -299,7 +364,27 @@ A la demande du mineur, l’autorité de jugement peut convertir une privation d
 
 <sup>5</sup> Si la privation de liberté dure plus d’un mois, une personne dotée des compétences requises et indépendante de l’institution accompagne le mineur et l’aide à faire valoir ses intérêts.
 
-<sup>6</sup> L’exécution des peines peut être confiée à des établissements privés.[^28]
+<sup>6</sup> L’exécution des peines peut être confiée à des établissements privés.[^48]
+
+###### Art. 27a[^49] c<sup>bis</sup>. Prononcé de l’internement réservé
+
+<sup>1</sup>
+
+L’autorité d’exécution demande d’ordonner un internement au sens de l’art 64, al. 1, CP[^50] au tribunal pour adultes du domicile du mineur condamné, avant la fin de la privation de liberté:
+
+- a. si un internement a été réservé en vertu de l’art. 25*a*;
+- b. s’il est sérieusement à craindre qu’à la fin de la privation de liberté, le mineur condamné commette à nouveau un assassinat (art. 112 CP);
+- c. si les conditions d’une mesure appropriée de protection de l’adulte en vertu du droit civil ne sont pas réunies, et
+- d. si le mineur condamné est majeur à sa libération.
+
+<sup>2</sup>
+
+L’autorité d’exécution appuie sa requête:
+
+- a. sur le rapport de la direction de l’établissement chargé de l’exécution;
+- b. sur l’expertise établie par un expert indépendant au sens de l’art. 56, al. 3 et 4, CP;
+- c. sur l’évaluation de la commission prévue à l’art. 91*a* CP[^51], et
+- d. sur l’audition du jeune adulte.
 
 ###### Art. 28 Libération conditionnelle<br>a. Octroi
 
@@ -307,7 +392,7 @@ A la demande du mineur, l’autorité de jugement peut convertir une privation d
 
 <sup>2</sup> L’autorité d’exécution examine d’office si le mineur peut être libéré conditionnellement. Elle demande un rapport à la direction de l’établissement et à la personne chargée d’accompagner le mineur. Si elle a l’intention de refuser la libération conditionnelle, le mineur doit être entendu.
 
-<sup>3</sup> Si la privation de liberté a été prononcée en vertu de l’art. 25, al. 2, l’autorité d’exécution statue après avoir entendu une commission constituée conformément à l’art. 62*d*, al. 2, CP[^29].
+<sup>3</sup> Si la privation de liberté a été prononcée en vertu de l’art. 25, al. 2, l’autorité d’exécution prend une décision en se fondant sur l’évaluation de la commission prévue à l’art. 91*a* CP[^52].[^53]
 
 <sup>4</sup> Si la libération conditionnelle a été refusée, l’autorité compétente doit réexaminer au moins une fois tous les six mois la possibilité de l’accorder.
 
@@ -333,7 +418,7 @@ Le mineur libéré conditionnellement est libéré définitivement s’il a subi
 
 <sup>4</sup> La réintégration ne peut être ordonnée que dans les deux ans qui suivent l’expiration du délai d’épreuve.
 
-<sup>5</sup> Si une nouvelle infraction commise pendant la libération conditionnelle doit être jugée d’après le CP[^30], l’autorité de jugement applique l’art. 89 CP à la révocation.
+<sup>5</sup> Si une nouvelle infraction commise pendant la libération conditionnelle doit être jugée d’après le CP[^54], l’autorité de jugement applique l’art. 89 CP à la révocation.
 
 ###### Art. 32 Concours entre une mesure de protection et une privation de liberté
 
@@ -341,7 +426,7 @@ Le mineur libéré conditionnellement est libéré définitivement s’il a subi
 
 <sup>2</sup> S’il est mis fin au placement parce qu’il a atteint son objectif, la privation de liberté n’est plus exécutée.
 
-<sup>3</sup> S’il est mis fin au placement pour un autre motif, l’autorité de jugement décide si la privation de liberté doit être exécutée et dans quelle mesure elle doit l’être. En pareil cas, la durée du placement est imputée sur la privation de liberté.
+<sup>3</sup> S’il est mis fin au placement pour un autre motif, l’autorité de jugement décide si la privation de liberté doit être exécutée et dans quelle mesure elle doit l’être. En pareil cas, la durée du placement est imputée sur la privation de liberté. Si le placement en établissement fermé, ordonné en raison d’un assassinat (art. 112 CP[^55]) et dans le but de protéger des tiers d’une grave menace par le mineur, est levé pour un autre motif, l’autorité d’exécution ordonne l’exécution du solde de la peine.[^56]
 
 <sup>4</sup> Si un traitement ambulatoire, une assistance personnelle ou une surveillance sont en concours avec une privation de liberté exécutoire prononcée conjointement ou avec une privation de liberté qui doit être exécutée en raison d’une révocation ou d’une réintégration, l’autorité de jugement peut suspendre l’exécution de la privation de liberté. Si ces mesures de protection sont levées, les al. 2 et 3 s’appliquent par analogie.
 
@@ -375,11 +460,11 @@ L’action pénale se prescrit:
 - b. par trois ans si l’infraction est passible d’une peine privative de liberté de trois ans au plus en vertu du droit applicable aux adultes;
 - c. par un an si l’infraction est passible d’une autre peine en vertu du droit applicable aux adultes.
 
-<sup>1bis</sup> La prescription ne court plus si, avant son échéance, un jugement de première instance a été rendu.[^31]
+<sup>1bis</sup> La prescription ne court plus si, avant son échéance, un jugement de première instance a été rendu.[^57]
 
-<sup>2</sup> En cas d’infractions prévues aux art. 111 à 113, 122, 124, 182, 189 à 191, 193, 193*a*, 195 et 197, al. 3, CP[^32] dirigées contre un enfant de moins de 16 ans, la prescription de l’action pénale court en tout cas jusqu’au jour où la victime a 25 ans.[^33]
+<sup>2</sup> En cas d’infractions prévues aux art. 111 à 113, 122, 124, 182, 189 à 191, 193, 193*a*, 195 et 197, al. 3, CP[^58] dirigées contre un enfant de moins de 16 ans, la prescription de l’action pénale court en tout cas jusqu’au jour où la victime a 25 ans.[^59]
 
-<sup>3</sup> La prescription de l’action pénale en cas d’infractions au sens des art. 111 à 113, 122, 182, 189 à 191 et 195 CP dirigées contre un enfant de moins de 16 ans est fixée selon l’al. 2 si l’infraction a été commise avant l’entrée en vigueur de la présente loi et que la prescription n’est pas encore échue à cette date.[^34]
+<sup>3</sup> La prescription de l’action pénale en cas d’infractions au sens des art. 111 à 113, 122, 182, 189 à 191 et 195 CP dirigées contre un enfant de moins de 16 ans est fixée selon l’al. 2 si l’infraction a été commise avant l’entrée en vigueur de la présente loi et que la prescription n’est pas encore échue à cette date.[^60]
 
 ###### Art. 37 Prescription de la peine
 
@@ -392,9 +477,16 @@ La peine se prescrit:
 
 <sup>2</sup> L’exécution de toute peine prononcée en vertu de la présente loi prend fin lorsque la personne condamnée atteint l’âge de 25 ans.
 
-# Chapitre 5 …
+# Chapitre 5 Dispositions complémentaires du Conseil fédéral[^61]
 
-###### Art. 38 à 43[^35]
+###### Art. 38[^62]
+
+Après consultation des cantons, le Conseil fédéral peut édicter des dispositions concernant:
+
+- a. l’exécution des peines d’ensemble et des peines supplémentaires, ainsi que des peines et des mesures exécutables simultanément;
+- b. la prise en charge de l’exécution de peines et de mesures par un autre canton.
+
+###### Art 39 à 43[^63]
 
 # Chapitre 6 Dispositions finales
 
@@ -402,40 +494,40 @@ La peine se prescrit:
 
 ###### Art. 44
 
-…[^36]
+…[^64]
 
 ## Section 2 Dispositions transitoires
 
 ###### Art. 45 Enfants âgés de 7 à 10 ans
 
-<sup>1</sup> Si les mesures éducatives, les traitements spéciaux et les punitions disciplinaires ordonnées en vertu des anciens art. 84, 85 et 87 CP[^37] à l’égard d’enfants qui avaient moins de dix ans le jour de l’infraction n’ont pas été exécutés ou ne l’ont été que partiellement, ils ne sont plus exécutés après l’entrée en vigueur de la présente loi.
+<sup>1</sup> Si les mesures éducatives, les traitements spéciaux et les punitions disciplinaires ordonnées en vertu des anciens art. 84, 85 et 87 CP[^65] à l’égard d’enfants qui avaient moins de dix ans le jour de l’infraction n’ont pas été exécutés ou ne l’ont été que partiellement, ils ne sont plus exécutés après l’entrée en vigueur de la présente loi.
 
-<sup>2</sup> S’il apparaît que l’enfant a besoin d’une aide particulière, l’autorité d’exécution en informe l’autorité tutélaire[^38] ou le service d’aide à la jeunesse désigné par le droit cantonal.
+<sup>2</sup> S’il apparaît que l’enfant a besoin d’une aide particulière, l’autorité d’exécution en informe l’autorité de protection de l’enfant ou le service d’aide à la jeunesse désigné par le droit cantonal.[^66]
 
 ###### Art. 46 Exécution de la privation de liberté
 
 <sup>1</sup>
 
-Les dispositions ci-après s’appliquent au mineur condamné à la détention en vertu de l’ancien art. 95, ch. 1, al. 1, CP[^39]:
+Les dispositions ci-après s’appliquent au mineur condamné à la détention en vertu de l’ancien art. 95, ch. 1, al. 1, CP[^67]:
 
 - a. art. 26, en ce qui concerne l’exécution de la privation de liberté sous forme de prestation personnelle;
 - b. art. 27, al. 1, en ce qui concerne l’exécution de la privation de liberté par journées séparées ou sous forme de semi-détention;
 - c. art. 27, al. 5, en ce qui concerne la désignation d’une personne d’accompagnement;
 - d. art. 28 à 31, en ce qui concerne la libération conditionnelle.
 
-<sup>2</sup> L’ancien art. 95, ch. 3, al. 1, CP[^40] reste applicable jusqu’à ce que les cantons aient mis en place les établissements destinés à l’exécution de la privation de liberté prévue à l’art. 27 de la présente loi (art. 48). La privation de liberté est exécutée dans la mesure du possible conformément à l’art. 27, al. 2 à 4, de la présente loi.
+<sup>2</sup> L’ancien art. 95, ch. 3, al. 1, CP[^68] reste applicable jusqu’à ce que les cantons aient mis en place les établissements destinés à l’exécution de la privation de liberté prévue à l’art. 27 de la présente loi (art. 48). La privation de liberté est exécutée dans la mesure du possible conformément à l’art. 27, al. 2 à 4, de la présente loi.
 
 ###### Art. 47 Prononcé et exécution des mesures de protection
 
 <sup>1</sup> Les dispositions relatives aux mesures de protection (art. 10 et 12 à 20) sont applicables également aux actes commis ou jugés avant l’entrée en vigueur de la présente loi. Les mesures de protection ordonnées pour des actes commis avant l’entrée en vigueur de la présente loi par des mineurs de moins de 15 ans prennent fin au plus tard lorsqu’ils atteignent l’âge de 20 ans.
 
-<sup>2</sup> Les traitements spéciaux visés aux anciens art. 85 et 92 CP[^41] sont poursuivis sous forme de traitement ambulatoire (art. 14) ou de placement (art. 15). Si les conditions d’application de ces mesures ne sont pas remplies, l’autorité d’exécution avise l’autorité civile compétente du canton.
+<sup>2</sup> Les traitements spéciaux visés aux anciens art. 85 et 92 CP[^69] sont poursuivis sous forme de traitement ambulatoire (art. 14) ou de placement (art. 15). Si les conditions d’application de ces mesures ne sont pas remplies, l’autorité d’exécution avise l’autorité civile compétente du canton.
 
 ###### Art. 48 Etablissements d’exécution du placement et de la privation de liberté
 
 Les cantons créent les établissements nécessaires à l’exécution du placement (art. 15) et de la privation de liberté (art. 27) au plus tard dix ans après l’entrée en vigueur de la présente loi.
 
-## Section 2a[^42] Disposition transitoire relative à la modification du 19 juin 2015
+## Section 2a[^70] Disposition transitoire relative à la modification du 19 juin 2015
 
 ###### Art. 48a
 
@@ -447,11 +539,11 @@ L’art. 19, al. 2, dans sa version du 19 juin 2015, s’applique aux mineurs qu
 
 <sup>1</sup> La présente loi est sujette au référendum.
 
-<sup>2</sup> Elle entre en vigueur en même temps que les modifications du 13 décembre 2002 du code pénal[^43] et du 21 mars 2003 du code pénal militaire[^44].
+<sup>2</sup> Elle entre en vigueur en même temps que les modifications du 13 décembre 2002 du code pénal[^71] et du 21 mars 2003 du code pénal militaire[^72].
 
 <sup>3</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2007[^45]
+Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2007[^73]
 
 [^1]: RS 101
 [^2]: FF 1999 1787
@@ -463,38 +555,66 @@ Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2007[^45]
 [^8]: Nouvelle teneur selon l’annexe ch. 1 de la Procédure pénale applicable aux mineurs du 20 mars 2009, en vigueur depuis le 1er janv. 2011 (RO 2010 1573; FF 2006 1057, 2008 2759).
 [^9]: Abrogée par l’annexe 1 ch. 4 de la L du 17 juin 2016 sur le casier judiciaire, avec effet au 23 janv. 2023 (RO 2022 600; FF 2014 5525).
 [^10]: RS 311.0
-[^11]: Depuis l’entrée en vigueur de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation; RO 2011 725) le 1er janv. 2013: autorité de protection de l’enfant.
-[^12]: Abrogés par l’annexe ch. 1 de la Procédure pénale applicable aux mineurs du 20 mars 2009, avec effet au 1er janv. 2011 (RO 2010 1573; FF 2006 1057, 2008 2759).
-[^13]: RS 210
-[^14]: Depuis l’entrée en vigueur de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation; RO 2011 725) le 1er janv. 2013: autorité de protection de l’enfant.
-[^15]: RS 210
-[^16]: RS 311.0
-[^17]: Introduit par l’annexe ch. 1 de la Procédure pénale applicable aux mineurs du 20 mars 2009, en vigueur depuis le 1er janv. 2011 (RO 2010 1573; FF 2006 1057, 2008 2759).
-[^18]: Introduit par le ch. I 3 de la LF du 13 déc. 2013 sur l’interdiction d’exercer une activité, l’interdiction de contact et l’interdiction géographique, en vigueur depuis le 1er janv. 2015 (RO 2014 2055; FF 2012 8151).
-[^19]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 19 juin 2015 (Réforme du droit des sanctions), en vigueur depuis le 1er juil. 2016 (RO 2016 1249; FF 2012 4385).
-[^20]: Depuis l’entrée en vigueur de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation; RO 2011 725) le 1er janv. 2013: mesures de protection de l’enfant.
-[^21]: RS 311.0
-[^22]: Introduit par le ch. I 3 de la LF du 13 déc. 2013 sur l’interdiction d’exercer une activité, l’interdiction de contact et l’interdiction géographique, en vigueur depuis le 1er janv. 2015 (RO 2014 2055; FF 2012 8151).
-[^23]: Nouvelle teneur selon le ch. I 2 de la LF du 14 déc. 2018 modifiant la disposition sur la réparation, en vigueur depuis le 1er juil. 2019 (RO 2019 1809; FF 2018 3881 5029).
-[^24]: Abrogé par l’annexe ch. 1 de la Procédure pénale applicable aux mineurs du 20 mars 2009, avec effet au 1er janv. 2011 (RO 2010 1573; FF 2006 1057, 2008 2759).
+[^11]: RS 312.0
+[^12]: Nouvelle teneur selon l’annexe 1 ch. 5 de la LF du 17 juin 2022, en vigueur depuis le 1er juil. 2025 (RO 2023 468; 2024 490; FF 2019 6351).
+[^13]: Nouvelle teneur de la phrase selon le ch. I de la LF du 14 juin 2024 (Train de mesures. Exécution des sanctions), en vigueur depuis le 1er juil. 2025 (RO 2025 224; FF 2022 2991).
+[^14]: Abrogés par l’annexe ch. 1 de la Procédure pénale applicable aux mineurs du 20 mars 2009, avec effet au 1er janv. 2011 (RO 2010 1573; FF 2006 1057, 2008 2759).
+[^15]: Introduit par le ch. I de la LF du 14 juin 2024 (Train de mesures. Exécution des sanctions), en vigueur depuis le 1er juil. 2025 (RO 2025 224; FF 2022 2991).
+[^16]: Phrase ntroduite par le ch. I de la LF du 14 juin 2024 (Train de mesures. Exécution des sanctions), en vigueur depuis le 1er juil. 2025 (RO 2025 224; FF 2022 2991).
+[^17]: Nouvelle teneur selon le ch. I de la LF du 14 juin 2024 (Train de mesures. Exécution des sanctions), en vigueur depuis le 1er juil. 2025 (RO 2025 224; FF 2022 2991).
+[^18]: RS 210
+[^19]: Nouvelle teneur selon le ch. I de la LF du 14 juin 2024 (Train de mesures. Exécution des sanctions), en vigueur depuis le 1er juil. 2025 (RO 2025 224; FF 2022 2991).
+[^20]: Abrogé par le ch. I de la LF du 14 juin 2024 (Train de mesures. Exécution des sanctions), avec effet au 1er juil. 2025 (RO 2025 224; FF 2022 2991).
+[^21]: Nouvelle teneur selon le ch. I de la LF du 14 juin 2024 (Train de mesures. Exécution des sanctions), en vigueur depuis le 1er juil. 2025 (RO 2025 224; FF 2022 2991).
+[^22]: RS 311.0
+[^23]: Introduit par le ch. I de la LF du 14 juin 2024 (Train de mesures. Exécution des sanctions), en vigueur depuis le 1er juil. 2025 (RO 2025 224; FF 2022 2991).
+[^24]: RS 210
 [^25]: RS 311.0
-[^26]: RS 311.0
-[^27]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 19 juin 2015 (Réforme du droit des sanctions), en vigueur depuis le 1er janv. 2018 (RO 2016 1249; FF 2012 4385).
-[^28]: Introduit par l’annexe ch. 1 de la Procédure pénale applicable aux mineurs du 20 mars 2009, en vigueur depuis le 1er janv. 2011 (RO 2010 1573; FF 2006 1057, 2008 2759).
-[^29]: RS 311.0
-[^30]: RS 311.0
-[^31]: Introduit par l’annexe 1 ch. 5 de la LF du 17 juin 2022, en vigueur depuis le 1er janv. 2024 (RO 2023 468; FF 2019 6351).
-[^32]: RS 311.0
-[^33]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 16 juin 2023 portant révision du droit pénal en matière sexuelle, en vigueur depuis le 1er juil. 2024 (RO 2024 27; FF 2018 2889; 2022 687, 1011).
-[^34]: Introduit par le ch. I 2 de la LF du 16 juin 2023 portant révision du droit pénal en matière sexuelle, en vigueur depuis le 1er juil. 2024 (RO 2024 27; FF 2018 2889; 2022 687, 1011).
-[^35]: Abrogés par l’annexe ch. 1 de la Procédure pénale applicable aux mineurs du 20 mars 2009, avec effet au 1er janv. 2011 (RO 2010 1573; FF 2006 1057, 2008 2759).
-[^36]: Les mod. peuvent être consultées au RO 2006 3545.
-[^37]: RO 1971 777
-[^38]: Depuis l’entrée en vigueur de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation; RO 2011 725) le 1er janv. 2013: autorité de protection de l’enfant.
-[^39]: RO 1971 777
-[^40]: RO 1971 777
-[^41]: RO 1971 777
-[^42]: Introduite par l’annexe ch. 2 de la LF du 19 juin 2015 (Réforme du droit des sanctions), en vigueur depuis le 1er juil. 2016 (RO 2016 1249; FF 2012 4385).
-[^43]: RO 2006 3459
-[^44]: RO 2006 3389
-[^45]: ACF du 5 juil. 2006
+[^26]: Introduit par l’annexe ch. 1 de la Procédure pénale applicable aux mineurs du 20 mars 2009, en vigueur depuis le 1er janv. 2011 (RO 2010 1573; FF 2006 1057, 2008 2759).
+[^27]: Introduit par le ch. I 3 de la LF du 13 déc. 2013 sur l’interdiction d’exercer une activité, l’interdiction de contact et l’interdiction géographique, en vigueur depuis le 1er janv. 2015 (RO 2014 2055; FF 2012 8151).
+[^28]: RS 311.0
+[^29]: Suite au rejet, le 14 juin 2024 (BO 2024 N 1347), du projet 1 du «Train de mesures. Exécution des sanctions» (FF 2022 2992), le renvoi n’est plus correct. Voir jusqu’à nouvel avis l’art. 62d, al. 2, CP.
+[^30]: Introduit par le ch. I de la LF du 14 juin 2024 (Train de mesures. Exécution des sanctions), en vigueur depuis le 1er juil. 2025 (RO 2025 224; FF 2022 2991).
+[^31]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 19 juin 2015 (Réforme du droit des sanctions), en vigueur depuis le 1er juil. 2016 (RO 2016 1249; FF 2012 4385).
+[^32]: Abrogé par le ch. I de la LF du 14 juin 2024 (Train de mesures. Exécution des sanctions), avec effet au 1er juil. 2025 (RO 2025 224; FF 2022 2991).
+[^33]: Introduit par le ch. I 3 de la LF du 13 déc. 2013 sur l’interdiction d’exercer une activité, l’interdiction de contact et l’interdiction géographique (RO 2014 2055; FF 2012 8151). Abrogé par le ch. I de la LF du 14 juin 2024 (Train de mesures. Exécution des sanctions), avec effet au 1er juil. 2025 (RO 2025 224; FF 2022 2991).
+[^34]: Introduit par le ch. I de la LF du 14 juin 2024 (Train de mesures. Exécution des sanctions), en vigueur depuis le 1er juil. 2025 (RO 2025 224; FF 2022 2991).
+[^35]: RS 311.0
+[^36]: Introduit par le ch. I de la LF du 14 juin 2024 (Train de mesures. Exécution des sanctions), en vigueur depuis le 1er juil. 2025 (RO 2025 224; FF 2022 2991).
+[^37]: RS 311.0
+[^38]: Introduit par le ch. I de la LF du 14 juin 2024 (Train de mesures. Exécution des sanctions), en vigueur depuis le 1er juil. 2025 (RO 2025 224; FF 2022 2991).
+[^39]: RS 311.0
+[^40]: Suite au rejet, le 14 juin 2024 (BO 2024 N 1347), du projet 1 du «Train de mesures. Exécution des sanctions» (FF 2022 2992), le renvoi n’est plus correct. Voir jusqu’à nouvel avis l’art. 62d, al. 2, CP.
+[^41]: Nouvelle teneur selon le ch. I 2 de la LF du 14 déc. 2018 modifiant la disposition sur la réparation, en vigueur depuis le 1er juil. 2019 (RO 2019 1809; FF 2018 3881 5029).
+[^42]: Abrogé par l’annexe ch. 1 de la Procédure pénale applicable aux mineurs du 20 mars 2009, avec effet au 1er janv. 2011 (RO 2010 1573; FF 2006 1057, 2008 2759).
+[^43]: RS 311.0
+[^44]: Introduit par le ch. I de la LF du 14 juin 2024 (Train de mesures. Exécution des sanctions), en vigueur depuis le 1er juil. 2025 (RO 2025 224; FF 2022 2991).
+[^45]: RS 311.0
+[^46]: RS 311.0
+[^47]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 19 juin 2015 (Réforme du droit des sanctions), en vigueur depuis le 1er janv. 2018 (RO 2016 1249; FF 2012 4385).
+[^48]: Introduit par l’annexe ch. 1 de la Procédure pénale applicable aux mineurs du 20 mars 2009, en vigueur depuis le 1er janv. 2011 (RO 2010 1573; FF 2006 1057, 2008 2759).
+[^49]: Introduit par le ch. I de la LF du 14 juin 2024 (Train de mesures. Exécution des sanctions), en vigueur depuis le 1er juil. 2025 (RO 2025 224; FF 2022 2991).
+[^50]: RS 311.0
+[^51]: Suite au rejet, le 14 juin 2024 (BO 2024 N 1347), du projet 1 du «Train de mesures. Exécution des sanctions» (FF 2022 2992), le renvoi n’est plus correct. Voir jusqu’à nouvel avis l’art. 62d, al. 2, CP.
+[^52]: Suite au rejet, le 14 juin 2024 (BO 2024 N 1347), du projet 1 du «Train de mesures. Exécution des sanctions» (FF 2022 2992), le renvoi n’est plus correct. Voir jusqu’à nouvel avis l’art. 62d, al. 2, CP.
+[^53]: Nouvelle teneur selon le ch. I de la LF du 14 juin 2024 (Train de mesures. Exécution des sanctions), en vigueur depuis le 1er juil. 2025 (RO 2025 224; FF 2022 2991).
+[^54]: RS 311.0
+[^55]: RS 311.0
+[^56]: Phrase introduite par le ch. I de la LF du 14 juin 2024 (Train de mesures. Exécution des sanctions), en vigueur depuis le 1er juil. 2025 (RO 2025 224; FF 2022 2991).
+[^57]: Introduit par l’annexe 1 ch. 5 de la LF du 17 juin 2022, en vigueur depuis le 1er janv. 2024 (RO 2023 468; FF 2019 6351).
+[^58]: RS 311.0
+[^59]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 16 juin 2023 portant révision du droit pénal en matière sexuelle, en vigueur depuis le 1er juil. 2024 (RO 2024 27; FF 2018 2889; 2022 687, 1011).
+[^60]: Introduit par le ch. I 2 de la LF du 16 juin 2023 portant révision du droit pénal en matière sexuelle, en vigueur depuis le 1er juil. 2024 (RO 2024 27; FF 2018 2889; 2022 687, 1011).
+[^61]: Nouvelle teneur selon l’annexe 1 ch. 5 de la LF du 17 juin 2022, en vigueur depuis le 1er juil. 2025 (RO 2023 468; 2024 490; FF 2019 6351).
+[^62]: Nouvelle teneur selon l’annexe 1 ch. 5 de la LF du 17 juin 2022, en vigueur depuis le 1er juil. 2025 (RO 2023 468; 2024 490; FF 2019 6351).
+[^63]: Abrogés par l’annexe ch. 1 de la Procédure pénale applicable aux mineurs du 20 mars 2009, avec effet au 1er janv. 2011 (RO 2010 1573; FF 2006 1057, 2008 2759).
+[^64]: Les mod. peuvent être consultées au RO 2006 3545.
+[^65]: RO 1971 777
+[^66]: Nouvelle teneur selon le ch. I de la LF du 14 juin 2024 (Train de mesures. Exécution des sanctions), en vigueur depuis le 1er juil. 2025 (RO 2025 224; FF 2022 2991).
+[^67]: RO 1971 777
+[^68]: RO 1971 777
+[^69]: RO 1971 777
+[^70]: Introduite par l’annexe ch. 2 de la LF du 19 juin 2015 (Réforme du droit des sanctions), en vigueur depuis le 1er juil. 2016 (RO 2016 1249; FF 2012 4385).
+[^71]: RO 2006 3459
+[^72]: RO 2006 3389
+[^73]: ACF du 5 juil. 2006
