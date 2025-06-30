@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "922.100"
 title: "Ausführungsreglement zum Jagdgesetz"
 lang: "de"
-version: "2024-07-01"
-source: "https://www.lexfind.ch/tolv/251685/de"
+version: "2025-07-01"
+source: "https://www.lexfind.ch/tolv/254610/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18797"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ausführungsreglement zum Jagdgesetz
 (ReKJSG)
-vom 16.06.2021 (Stand 01.07.2024)
+vom 16.06.2021 (Stand 01.07.2025)
 
 Der Staatsrat des Kantons Wallis
 eingesehen den Artikel 57 Absatz 1 der Kantonsverfassung;
@@ -596,8 +596,8 @@ Das Kaliber der Flinten beträgt 12 bis 20. Diese ein- oder zweiläufigen
 Waffen dürfen maximal zwei Patronen aufnehmen können.
 3
 
-Kleinkalibrige einschüssige Büchsen sowie gemischte Waffen desselben
-Kugelkalibers sind für die Passjagd auf Kleinraubwild gestattet.
+Kleinkalibrige Büchsen sowie gemischte Waffen desselben Kugelkalibers
+sind für die Passjagd auf Kleinraubwild gestattet. *
 4
 
 Der Staatsrat kann vorschreiben, dass die Jagdwaffen durch eine von ihm
@@ -617,8 +617,8 @@ Vollmantelgeschosse sind verboten; die Verwendung von Vollmantelmunition ist nur
 c)
 Geschosse mit einem Kaliber von .22 Hornet bis 5.6X52 sind für die
 Passjagd auf Kleinraubwild erlaubt;
-d)
-Geschosse aus Blei oder mit einem Bleikern sind verboten.
+d) * bleihaltige Kugelmunition ab Kaliber 6 Millimetern ist verboten;
+e) * Munition, deren Projektil eine Mündungsgeschwindigkeit unter Schallgeschwindigkeit aufweist, ist verboten.
 2
 
 Für die Jagd mit der Flinte:
@@ -635,6 +635,9 @@ Bleischrotpatronen sind für den Abschuss von Wasserwild verboten;
 Flintenlaufgeschosse sind nur für den Abschuss von Wildschweinen
 erlaubt.
 
+11
+
+922.100
 Art. 31
 1
 
@@ -643,13 +646,9 @@ Einschiessen von Jagdwaffen
 Das Einschiessen von Jagdwaffen ist wie folgt geregelt:
 
 a)
-
-erlaubt auf homologierten Schiessständen;
-11
-
-922.100
 b)
 
+erlaubt auf homologierten Schiessständen;
 verboten an allen anderen Orten.
 
 Die Organisation eines Schiessens mit Jagdwaffen erfordert eine vom Organisator abgeschlossene Haftpflichtversicherung.
@@ -797,24 +796,22 @@ Art. 36
 
 Schweisshunde, offizielle Liste und Verwendung zur Jagdausübung
 
-Zur Nachsuche berechtigt ist der Schweisshundeführer mit einem Hund,
-der folgende Anforderungen erfüllt:
+Zur Nachsuche berechtigt sind Nachsuchegespanne (bestehend aus einem geprüften und für den entsprechenden Einsatz geeigneten Schweisshund mit einem jagdberechtigten und waffentragenden Hundeführer) welche
+folgende Anforderungen erfüllen: *
 1
 
 a)
-b)
-
-c)
 
 im laufenden Jahr eine von der DJFW anerkannte Schweisshundeprüfung bestanden hat, oder
-den Nachweis über die Teilnahme an einem vom KWJV organisierten
-Wiederholungskurs erbringt, welcher innert drei Jahre seit der Prüfung
+b) * den Nachweis über die Teilnahme an einem vom KWJV organisierten
+Wiederholungskurs erbringt, welcher innert 3 Jahren seit der Prüfung
 oder dem letzten Wiederholungskurs absolviert wurde, oder
+c)
 den Nachweis einer bestandenen Prüfung und einer regelmässigen erfolgreichen Nachsuchenpraxis auf verletztes Wild erbringt.
-
 Von der DJFW anerkannt werden neben der Prüfung des KWJV alle
 Schweissprüfungen, welche den Anforderungen, die im Reglement der
-Technischen Kommission für das Jagdhundewesen (TKJ) über Schweissprüfungen enthalten sind und von der TKJ anerkannten Vereinen durchgeführt werden, entsprechen.
+Technischen Kommission für das Jagdhundewesen (TKJ) über Schweissprüfungen enthalten sind und von der TKJ anerkannten Vereinen durchgeführt werden, entsprechen. Dieselben Kriterien zur Anerkennung gelten für
+die Wiederholungskurse. *
 2
 
 Der KWJV führt die offizielle Liste der zur Nachsuche berechtigten
@@ -823,7 +820,7 @@ KWJV und der DJFW publiziert. Der Schweisshundeführer, der die Voraussetzungen 
 3
 
 Nur die auf der offiziellen Liste aufgeführten Schweisshundeführer dürfen
-für sich und andere Jäger Nachsuchen durchführen. Sie verpflichten sich damit, auf Anfrage eines Jägers, die Nachsuche durchzuführen.
+für sich und andere Jäger Nachsuchen durchführen. Sie verpflichten sich damit, auf Anfrage einer jagdberechtigten Person die Nachsuche durchzuführen. *
 4
 
 Der Jäger der einen Schweisshund besitzt, der eine der Voraussetzungen
@@ -839,15 +836,16 @@ Fällen erfolgen und muss in jedem Fall vorgängig dem Wildhüter mitgeteilt
 werden.
 7
 
+15
+
+922.100
 Art. 37
 1
 
 Jagd an Sonn- und Feiertagen
 
 An Sonntagen und offiziellen Feiertagen ist die Jagd verboten.
-15
 
-922.100
 Art. 38
 
 Schontage
@@ -902,6 +900,9 @@ Die Jagd in den Rebkulturen ist vom 25. Oktober an gestattet. Diese Bestimmung g
 In den Obstgärten und anderen Kulturen ist die Jagd ab Ende der Ernte gestattet.
 2
 
+16
+
+922.100
 Art. 42
 
 Köder
@@ -911,9 +912,6 @@ Lokalisierung oder Stabilisierung des Wildes ist verboten, ausgenommen für
 die Passjagd auf Kleinraubwild.
 1
 
-16
-
-922.100
 Art. 43
 
 Geschütztes Wild
@@ -949,44 +947,38 @@ a)
 während der Hochjagd:
 1.
 Abschuss einer melken Gämsgeiss:
-2.
+Fr. 300.2.
 Abschuss eines Gämskitzes:
-3.
-Abschuss eines nicht erlaubten Gämsjährlings:
-3bis. * Abschuss einer 2.5 jährigen Gämse
-4.
-Abschuss einer Gämse aus einer Kategorie, über die der Jäger nicht mehr verfügt:
-5.
-Abschuss einer melken Rehgeiss:
-6.
-Abschuss eines Rehkitzes:
-bis
-6 . * Abschuss eines Rehbocks ohne Geweih
-oder mit einer mittleren Geweihlänge bis
-und mit 5cm:
-6ter. * Abschuss eines Rehbocks mit einer mittleren Geweihlänge über 5cm und bis und mit
-15cm:
-
-Fr. 300.Fr. 200.Fr. 200.Fr. 200.Fr. 200.Fr. 250.Fr. 200.-
-
-Fr. 250.-
-
-Fr. 300.-
-
-17
+Fr. 200.3. * Abschuss eines nicht erlaubten Gämsjährlings (mit Kontingentverlust):
+Fr. 100.3bis. * Abschuss eines nicht erlaubten Gämsjährlings (ohne Kontingentverlust):
+Fr. 200.ter
+3 . * Abschuss einer 2,5 jährigen Gämse (mit
+Kontingentverlust):
+Fr. 100.3quater * Abschuss einer 2,5 jährigen Gämse (ohne Kontingentverlust):
+Fr. 200.17
 
 922.100
+4.
 
 b)
 
-c)
-
+c) *
 d)
 e)
 
 18
 
-6quater. *
+Abschuss einer Gämse aus einer Kategorie, über die der Jäger nicht mehr verfügt:
+Fr. 200.5.
+Abschuss einer melken Rehgeiss:
+Fr. 250.6.
+Abschuss eines Rehkitzes:
+Fr. 200.6bis. * Abschuss eines Rehbocks ohne Geweih
+oder mit einer mittleren Geweihlänge bis
+und mit 5cm:
+Fr. 250.6ter. * Abschuss eines Rehbocks mit einer mittleren Geweihlänge über 5cm und bis und mit
+15cm:
+Fr. 300.6quater. *
 Abschuss eines Rehbocks mit einer mittleren Geweihlänge
 über 15cm:
 Fr. 350.7.
@@ -1009,22 +1001,8 @@ Fr. 300.2.
 Abschuss eines Rehkitzes:
 Fr. 200.3.
 Abschuss einer melken Bache:
-Fr. 250.während der Spezialjagd auf Rehwild:
-1.
-Abschuss einer 2. Rehgeiss (nicht melk):
-Fr. 200.2.
-Abschuss einer 2. Rehgeiss (melk):
-Fr. 300.2bis. * Abschuss eines Rehbocks ohne Geweih
-oder mit einer mittleren Geweihlänge bis
-und mit 5cm:
-Fr. 250.2ter. * Abschuss eines Rehbocks mit einer mittleren Geweihlänge über 5cm und bis und mit
-15cm:
-Fr. 300.2quater. *
-Abschuss eines Rehbocks mit einer mittleren Geweihlänge
-über 15cm:
-Fr. 350.3.
-Abschuss einer melken Bache:
-Fr. 250.während der Spezialjagd auf Wildschweine (Patent S):
+Fr. 250.…
+während der Spezialjagd auf Wildschweine (Patent S):
 1.
 Abschuss einer melken Bache:
 Fr. 250.während der Steinwildregulation:
@@ -1503,6 +1481,18 @@ Die Umsetzung dieser Bestimmung tritt mit der Jagderöffnung 2026-2027 in
 Kraft.
 2
 
+T4 Übergangsbestimmung der Änderung vom 18. Juni 2025 *
+Art. T4-1 * Anpassungen der Bestimmungen und Übergangsbestimmungen
+Während einer Übergangsfrist von 4 Jahren ab Inkrafttreten dieses Ausführungsreglements muss der Jäger mindestens alle 2 Jahre einen Treffsicherheitsnachweis über die Befähigung zum effizienten Umgang mit seiner Waffe vorlegen, die den Anforderungen der DJFW gemäss der Richtlinie über
+periodische Schiessübungen entspricht. Ab dem Jahr 2025 muss der Jäger
+jährlich einen Treffsicherheitsnachweis vorlegen, welcher vom entsprechenden Kalenderjahr datiert ist.
+1
+
+Die Übergangsfrist betreffend der Erlaubnis zur Verwendung von bleihaltiger Munition zur Ausübung der Jagd mit Büchsen gemäss Artikel 30 Abstand 1 Buchstabe d dieses Reglements wird basierend auf der revidierten
+eidg. Jagdverordnung verlängert. Das Verbot tritt auf den 1. Januar 2030 in
+Kraft.
+2
+
 28
 
 922.100
@@ -1793,6 +1783,20 @@ Beschluss
 19.06.2024
 19.06.2024
 19.06.2024
+18.06.2025
+18.06.2025
+18.06.2025
+18.06.2025
+18.06.2025
+18.06.2025
+18.06.2025
+18.06.2025
+18.06.2025
+18.06.2025
+18.06.2025
+18.06.2025
+18.06.2025
+18.06.2025
 
 30
 
@@ -1813,6 +1817,20 @@ Inkrafttreten
 01.07.2024
 01.07.2024
 01.07.2024
+01.07.2025
+01.07.2025
+01.07.2025
+01.07.2025
+01.07.2025
+01.07.2025
+01.07.2025
+01.07.2025
+01.07.2025
+01.07.2025
+01.07.2025
+01.07.2025
+01.07.2025
+01.07.2025
 
 Element
 Art. 32 Abs. 8
@@ -1831,6 +1849,20 @@ Art. 49 Abs. 5
 Art. 57 Abs. 1
 Titel T3
 Art. T3-1
+Art. 29 Abs. 4
+Art. 30 Abs. 1, d)
+Art. 30 Abs. 1, e)
+Art. 36 Abs. 1
+Art. 36 Abs. 1, b)
+Art. 36 Abs. 2
+Art. 36 Abs. 4
+Art. 44 Abs. 3, a), 3.
+Art. 44 Abs. 3, a), 3bis.
+Art. 44 Abs. 3, a), 3ter.
+Art. 44 Abs. 3, a), 3quater
+Art. 44 Abs. 3, c)
+Titel T4
+Art. T4-1
 
 Änderung
 geändert
@@ -1847,6 +1879,20 @@ geändert
 geändert
 eingefügt
 geändert
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+aufgehoben
 eingefügt
 eingefügt
 
@@ -1867,6 +1913,20 @@ RO/AGS 2024-070
 RO/AGS 2024-070
 RO/AGS 2024-070
 RO/AGS 2024-070
+RO/AGS 2025-066
+RO/AGS 2025-066
+RO/AGS 2025-066
+RO/AGS 2025-066
+RO/AGS 2025-066
+RO/AGS 2025-066
+RO/AGS 2025-066
+RO/AGS 2025-066
+RO/AGS 2025-066
+RO/AGS 2025-066
+RO/AGS 2025-066
+RO/AGS 2025-066
+RO/AGS 2025-066
+RO/AGS 2025-066
 
 922.100
 
@@ -1905,7 +1965,10 @@ Art. 7 Abs. 1, c)
 Art. 25 Abs. 1
 Art. 29 Abs. 1
 Art. 29 Abs. 2bis
+Art. 29 Abs. 4
 Art. 30 Abs. 1, a)
+Art. 30 Abs. 1, d)
+Art. 30 Abs. 1, e)
 Art. 32 Abs. 5
 Art. 32 Abs. 5bis
 Art. 32 Abs. 6
@@ -1916,13 +1979,10 @@ Art. 33
 Art. 33 Abs. 3
 Art. 34 Abs. 1, b)
 Art. 34 Abs. 1, c)
-Art. 43 Abs. 1
-Art. 43 Abs. 1
-Art. 44 Abs. 3
-Art. 44 Abs. 3, a), 3bis.
-Art. 44 Abs. 3, a), 6bis.
-Art. 44 Abs. 3, a), 6ter.
-Art. 44 Abs. 3, a), 6quater.
+Art. 36 Abs. 1
+Art. 36 Abs. 1, b)
+Art. 36 Abs. 2
+Art. 36 Abs. 4
 
 Beschluss
 16.06.2021
@@ -1958,7 +2018,10 @@ Beschluss
 14.06.2023
 28.06.2022
 28.06.2022
+18.06.2025
 28.06.2022
+18.06.2025
+18.06.2025
 28.06.2022
 28.06.2022
 19.06.2024
@@ -1969,13 +2032,10 @@ Beschluss
 14.06.2023
 28.06.2022
 28.06.2022
-14.06.2023
-19.06.2024
-28.06.2022
-14.06.2023
-28.06.2022
-28.06.2022
-28.06.2022
+18.06.2025
+18.06.2025
+18.06.2025
+18.06.2025
 
 Inkrafttreten
 25.06.2021
@@ -2011,7 +2071,10 @@ Inkrafttreten
 01.07.2023
 08.07.2022
 08.07.2022
+01.07.2025
 08.07.2022
+01.07.2025
+01.07.2025
 08.07.2022
 08.07.2022
 01.07.2024
@@ -2022,13 +2085,10 @@ Inkrafttreten
 01.07.2023
 08.07.2022
 08.07.2022
-01.07.2023
-01.07.2024
-08.07.2022
-01.07.2023
-08.07.2022
-08.07.2022
-08.07.2022
+01.07.2025
+01.07.2025
+01.07.2025
+01.07.2025
 
 Änderung
 Erstfassung
@@ -2066,6 +2126,9 @@ geändert
 eingefügt
 geändert
 geändert
+geändert
+eingefügt
+geändert
 eingefügt
 geändert
 geändert
@@ -2078,10 +2141,7 @@ eingefügt
 geändert
 geändert
 geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
+geändert
 
 Quelle Publikation
 RO/AGS 2021-075
@@ -2117,7 +2177,10 @@ RO/AGS 2023-073
 RO/AGS 2023-073
 RO/AGS 2022-059
 RO/AGS 2022-059
+RO/AGS 2025-066
 RO/AGS 2022-059
+RO/AGS 2025-066
+RO/AGS 2025-066
 RO/AGS 2022-059
 RO/AGS 2022-059
 RO/AGS 2024-070
@@ -2128,21 +2191,30 @@ RO/AGS 2023-073
 RO/AGS 2023-073
 RO/AGS 2022-059
 RO/AGS 2022-059
-RO/AGS 2023-073
-RO/AGS 2024-070
-RO/AGS 2022-059
-RO/AGS 2023-073
-RO/AGS 2022-059
-RO/AGS 2022-059
-RO/AGS 2022-059
+RO/AGS 2025-066
+RO/AGS 2025-066
+RO/AGS 2025-066
+RO/AGS 2025-066
 
 31
 
 922.100
 Element
+Art. 43 Abs. 1
+Art. 43 Abs. 1
+Art. 44 Abs. 3
+Art. 44 Abs. 3, a), 3.
+Art. 44 Abs. 3, a), 3bis.
+Art. 44 Abs. 3, a), 3bis.
+Art. 44 Abs. 3, a), 3ter.
+Art. 44 Abs. 3, a), 3quater
+Art. 44 Abs. 3, a), 6bis.
+Art. 44 Abs. 3, a), 6ter.
+Art. 44 Abs. 3, a), 6quater.
 Art. 44 Abs. 3, a), 8.
 Art. 44 Abs. 3, a), 9.
 Art. 44 Abs. 3, a), 10.
+Art. 44 Abs. 3, c)
 Art. 44 Abs. 3, c), 2bis.
 Art. 44 Abs. 3, c), 2ter.
 Art. 44 Abs. 3, c), 2quater.
@@ -2156,13 +2228,27 @@ Titel T2
 Art. T2-1
 Titel T3
 Art. T3-1
+Titel T4
+Art. T4-1
 
 32
 
 Beschluss
+14.06.2023
+19.06.2024
+28.06.2022
+18.06.2025
+14.06.2023
+18.06.2025
+18.06.2025
+18.06.2025
 28.06.2022
 28.06.2022
 28.06.2022
+28.06.2022
+28.06.2022
+28.06.2022
+18.06.2025
 28.06.2022
 28.06.2022
 28.06.2022
@@ -2176,11 +2262,25 @@ Beschluss
 14.06.2023
 19.06.2024
 19.06.2024
+18.06.2025
+18.06.2025
 
 Inkrafttreten
+01.07.2023
+01.07.2024
+08.07.2022
+01.07.2025
+01.07.2023
+01.07.2025
+01.07.2025
+01.07.2025
 08.07.2022
 08.07.2022
 08.07.2022
+08.07.2022
+08.07.2022
+08.07.2022
+01.07.2025
 08.07.2022
 08.07.2022
 08.07.2022
@@ -2194,11 +2294,25 @@ Inkrafttreten
 01.07.2023
 01.07.2024
 01.07.2024
+01.07.2025
+01.07.2025
 
 Änderung
 geändert
 geändert
 geändert
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
 eingefügt
 eingefügt
 eingefügt
@@ -2206,6 +2320,8 @@ geändert
 eingefügt
 geändert
 geändert
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -2214,9 +2330,21 @@ eingefügt
 eingefügt
 
 Quelle Publikation
+RO/AGS 2023-073
+RO/AGS 2024-070
+RO/AGS 2022-059
+RO/AGS 2025-066
+RO/AGS 2023-073
+RO/AGS 2025-066
+RO/AGS 2025-066
+RO/AGS 2025-066
 RO/AGS 2022-059
 RO/AGS 2022-059
 RO/AGS 2022-059
+RO/AGS 2022-059
+RO/AGS 2022-059
+RO/AGS 2022-059
+RO/AGS 2025-066
 RO/AGS 2022-059
 RO/AGS 2022-059
 RO/AGS 2022-059
@@ -2230,3 +2358,5 @@ RO/AGS 2023-073
 RO/AGS 2023-073
 RO/AGS 2024-070
 RO/AGS 2024-070
+RO/AGS 2025-066
+RO/AGS 2025-066

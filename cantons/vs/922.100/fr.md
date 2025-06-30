@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "922.100"
 title: "Ausführungsreglement zum Jagdgesetz"
 lang: "fr"
-version: "2024-07-01"
-source: "https://www.lexfind.ch/tolv/251685/fr"
+version: "2025-07-01"
+source: "https://www.lexfind.ch/tolv/254610/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18797"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Règlement
 d'exécution de la loi sur la chasse
 (RexChP)
-du 16.06.2021 (état 01.07.2024)
+du 16.06.2021 (état 01.07.2025)
 
 Le Conseil d'Etat du canton du Valais
 vu l'article 57 alinéa 1 de la Constitution cantonale;
@@ -618,8 +618,7 @@ Les express à canon rayé d'un calibre minimal de 7 millimètres sont autorisé
 Le calibre des armes à canon lisse doit être de 12 à 20. Ces armes à canon lisse à un ou deux canons ne doivent pouvoir contenir que deux cartouches.
 3
 
-Les armes à canon rayé de petit calibre à un seul coup ainsi que les fusils
-mixtes sont autorisés lors du tir des petits prédateurs à l'affût.
+Les armes à canon rayé de petit calibre ainsi que les fusils mixtes sont autorisés lors du tir des petits prédateurs à l'affût. *
 4
 
 Le Conseil d'Etat peut ordonner le contrôle et le poinçonnage des armes
@@ -639,9 +638,9 @@ la balle blindée est interdite, à l’exception du tir de la marmotte;
 c)
 la cartouche à balle d’un calibre allant du .22 Hornet jusqu’au 5.6X52
 est autorisée pour le tir des petits prédateurs à l’affût;
-d)
-les munitions avec des projectiles en plomb ou comprenant un noyau
-en plomb sont interdites.
+d) * la munition à balles contenant du plomb à partir d’un calibre de 6 milli mètres est interdite;
+e) * la munition dont les projectiles affichent une vitesse initiale inférieure à
+la vitesse du son est interdite.
 2
 
 Pour la chasse avec arme à canon lisse:
@@ -824,27 +823,26 @@ Art. 36
 Chien de rouge, liste officielle et utilisation pour l'exercice de la
 chasse
 
-Est autorisé à entreprendre des recherches de gibier, le conducteur dont le
-chien rempli les conditions suivantes:
+Sont autorisés à effectuer des recherches des couples de conducteur
+chien (personne titulaire d’une autorisation de chasser et porteuse d’une
+arme, accompagnée de son chien de rouge évalué et jugé apte à la tâche): *
 1
 
 a)
-b)
-
-c)
 
 avoir réussi durant l'année en cours un examen d'aptitude reconnu par
 le SCPF, ou
-avoir participé à un cours de répétition organisé par la FVSC dans les
-trois années qui suivent la réussite de l'examen, puis selon cette
-même fréquence par la suite, ou
+b) * apporter la preuve de participation à un cours de répétition organisé
+par la FVSC, dans les 3 années qui suivent la réussite de l'examen
+puis selon cette même fréquence par la suite, ou
+c)
 pouvoir attester la réussite d'un examen d'aptitude et apporter la
 preuve de recherches régulières et réussies, opérées sur du gibier
 blessé.
-
 Seuls les examens d'aptitudes effectués par la FVSC, ainsi que les
 épreuves dont les exigences correspondent à celles prévues par le règlement du CoTCH, et qui sont organisées par des associations cynologiques
-validées par le CoTCH, sont reconnus par le SCPF.
+validées par le CoTCH, sont reconnus par le SCPF. Les mêmes critères de
+reconnaissance s'appliquent aux cours de répétition. *
 2
 
 La FVSC tient la liste officielle des conducteurs de chiens de rouge autorisés à effectuer des recherches. Cette liste qui inventorie les conducteurs
@@ -856,7 +854,7 @@ s'adressant à la FVSC.
 
 Seuls les conducteurs de chien de rouge qui figurent sur la liste officielle
 sont autorisés à effectuer des recherches pour lui-même ou un autre chasseur. Ils sont dès lors tenus de donner suite à une demande de recherche
-formulée par un chasseur.
+formulée par un chasseur. *
 4
 
 Le chasseur qui dispose d'un chien de rouge remplissant l'une des conditions fixées à l'alinéa 1 ci-dessus et qui ne souhaite pas être inscrit dans la
@@ -878,7 +876,6 @@ Art. 37
 Chasse les dimanches et jours fériés
 
 Il est interdit de chasser les dimanches et les jours fériés officiels.
-
 15
 
 922.100
@@ -984,9 +981,15 @@ durant la chasse haute:
 tir d'une chèvre de chamois allaitante:
 Fr. 300.2.
 tir d'un cabri de chamois:
-Fr. 200.3.
-tir d'un éterle de chamois non autorisé:
-Fr. 200.3bis. * tir d’un chamois de 2,5 ans :
+Fr. 200.3. * tir d’un éterle chamois non autorisé (avec
+perte de contingent):
+Fr. 100.bis
+3 . * tir d’un éterle chamois non autorisé (sans
+perte de contingent):
+Fr. 200.3ter. * tir d’un chamois de 2,5 ans (avec perte de
+contingent):
+Fr. 100.3quater *
+tir d’un chamois de 2,5 ans (sans perte de contingent):
 Fr. 200.4.
 erreur de tir sur la catégorie chamois
 lorsque le chasseur ne dispose plus du
@@ -995,28 +998,25 @@ Fr. 200.5.
 tir d'une chevrette allaitante:
 Fr. 250.6.
 tir d'un faon de chevreuil:
-Fr. 200.6bis. * tir d'un brocard sans bois ou dont la longueur des bois est inférieure à 5cm y.c.:
-Fr. 250.6ter. * tir d'un brocard dont la longueur est supérieure à 5cm et jusqu'à 15cm y.c.:
-Fr. 300.quater
-6
-.*
+Fr. 200.bis
+6 . * tir d'un brocard sans bois ou dont la longueur des bois est inférieure à 5cm y.c.:
+Fr. 250.17
+
+922.100
+
+b)
+
+c) *
+d)
+e)
+
+6ter. * tir d'un brocard dont la longueur est supérieure à 5cm et jusqu'à 15cm y.c.:
+Fr. 300.6quater. *
 tir d'un brocard dont la longueur est supérieure à 15cm:
 Fr. 350.e
 7.
 tir d'une 3 biche ou bichette:
-Fr. 500.17
-
-922.100
-8. *
-
-b)
-
-c)
-
-d)
-e)
-
-tir d'un daguet non-chétif dont la longueur
+Fr. 500.8. * tir d'un daguet non-chétif dont la longueur
 des bois est supérieure à 25cm et jusqu'à
 30cm y.c.:
 Fr. 750.9. * tir d'un daguet non-chétif dont la longueur
@@ -1032,20 +1032,8 @@ Fr. 300.2.
 tir d'un faon de chevreuil:
 Fr. 200.3.
 tir d'une laie allaitante:
-Fr. 250.durant la chasse particulière au chevreuil:
-1.
-tir d'une 2e chevrette:
-Fr. 200.2.
-tir d'une 2e chevrette allaitante:
-Fr. 300.bis
-2 . * tir d'un brocard sans bois ou dont la longueur des bois est inférieure à 5cm y.c.:
-Fr. 250.ter
-2 . * tir d'un brocard dont la longueur est supérieure à 5cm et jusqu'à 15cm y.c.:
-Fr. 300.2quater. *
-tir d'un brocard dont la longueur est supérieure à 15cm:
-Fr. 350.3.
-tir d'une laie allaitante:
-Fr. 250.durant le permis S:
+Fr. 250.…
+durant le permis S:
 1.
 tir d'une laie allaitante:
 Fr. 250.durant la régulation du bouquetin:
@@ -1068,9 +1056,6 @@ Dans tous les cas susmentionnés, le chasseur a l'obligation de prendre en
 charge le gibier qu'il a abattu.
 6
 
-18
-
-922.100
 Art. 45
 
 Gibier blessé
@@ -1078,6 +1063,9 @@ Gibier blessé
 Tout animal sur lequel le chasseur a tiré doit être recherché. Cette exigence peut être précisée par l'arrêté périodique.
 1
 
+18
+
+922.100
 La recherche du gibier blessé dans un district franc s'opère sous la supervision du garde-faune qui fixe les conditions.
 2
 
@@ -1122,9 +1110,6 @@ en étant porteur de 2 armes différentes, l'une à canon rayé et l'autre à ca
 lisse.
 5
 
-19
-
-922.100
 Art. 48
 
 Vente de gibier - Contrôle des viandes
@@ -1135,6 +1120,9 @@ une personne qualifiée, puis munies d'une marque de contrôle et accompagnées 
 (ci-après: fiche d’accompagnement du gibier).
 1
 
+19
+
+922.100
 Les chasseurs ayant suivi leur formation et passé leurs examens de
 chasse en Valais sont considérés comme des personne qualifiées. Ils sont
 habilités à effectuer les contrôles, à poser les marques de contrôle et à établir la fiche d’accompagnement du gibier.
@@ -1184,14 +1172,14 @@ Le carnet signé par le chasseur doit être remis au SCPF dans les 10 jours
 qui suivent la fermeture de la chasse concernée. Sans réception de ce document après un rappel, l'autorité administrative prononce une sanction.
 4
 
-20
-
-922.100
 Ces dispositions ne s'appliquent pas au carnet de contrôle électronique. Le
 chasseur qui abat un gibier doit l'inscrire dans son carnet de contrôle électronique, avec tous les détails requis, dès qu'il se trouve près de l'animal
 abattu, avant toute manipulation et tout déplacement. *
 5
 
+20
+
+922.100
 Art. 50
 
 Chats errants
@@ -1241,19 +1229,18 @@ les mesures préventives appropriées varie, compte tenu notamment:
 
 a)
 b)
-
-de l'adéquation entre les mesures de prévention adoptées et la probabilité du dommage;
-de l'usage incorrect des moyens de prévention;
-21
-
-922.100
 c)
 d)
 
+de l'adéquation entre les mesures de prévention adoptées et la probabilité du dommage;
+de l'usage incorrect des moyens de prévention;
 de l'insuffisance d'entretien des moyens de prévention;
 des mesures prises dès la connaissance du dommage pour en limiter
 l'importance.
 
+21
+
+922.100
 La réduction est en principe de 20 pour cent au moins et de 80 pour cent
 au plus.
 2
@@ -1303,9 +1290,6 @@ Demeure réservée la possibilité pour le lésé de requérir, à ses frais, l'
 Le Conseil d'Etat désigne périodiquement les experts chargés de la taxation sur requête du SCPF. Pour des situations particulières, cette désignation intervient au cas par cas.
 4
 
-22
-
-922.100
 Art. 56
 
 Fond cantonal
@@ -1313,6 +1297,9 @@ Fond cantonal
 Une contribution annuelle minimale de 25 francs par permis délivré est prélevée sur la taxe du permis de chasse.
 1
 
+22
+
+922.100
 5 Dispositions diverses
 Art. 57
 
@@ -1361,9 +1348,7 @@ b)
 en période de chasse, toute arme de tir non autorisée pour la chasse
 considérée;
 hors de la période de chasse, toute arme de tir.
-23
 
-922.100
 Art. 60
 
 Clôtures
@@ -1372,6 +1357,9 @@ Le SCPF est compétent pour interdire, ordonner le dépôt au sol, ou faire
 enlever les clôtures qui s'avèrent dangereuses pour la faune sauvage.
 1
 
+23
+
+922.100
 Art. 61
 1
 
@@ -1421,9 +1409,6 @@ lieu, les moyens autorisés, les personnes autorisées aux tirs (de manière
 concrète et individuelle), ainsi que les mesures d'accompagnement pour minimiser le dérangement.
 2
 
-24
-
-922.100
 Art. 63
 
 Sanctions
@@ -1433,6 +1418,9 @@ leurs annexes, ainsi que des avenants sont punies selon la LChP et selon
 les dispositions cantonales.
 1
 
+24
+
+922.100
 Doit être considérée comme infraction grave au sens de l'article 14 alinéa 1
 lettre g LcChP:
 2
@@ -1478,14 +1466,14 @@ fourni d’attestation depuis 2018, doit impérativement faire valoir une attest
 chasse.
 1
 
-25
-
-922.100
 Dans un délai transitoire de 2 ans, dès l’entrée en vigueur du présent règlement, la cartouche à grenaille d'un diamètre de plus que 4,5 millimètres
 est tolérée pour l'exercice de la chasse selon l'article 30 alinéa 2 lettre a du
 présent règlement. *
 2
 
+25
+
+922.100
 Dans un délai transitoire de 5 ans, dès l’entrée en vigueur du présent règlement, la munition, pour les armes à canon rayé, contenant du plomb est
 tolérée pour l'exercice de la chasse selon l'article 30 alinéa 1 lettre d du présent règlement, ceci afin de résorber les stocks de munition en circulation.
 Tout achat de nouvelle munition doit concerner prioritairement de la munition
@@ -1544,6 +1532,22 @@ mise en oeuvre de l'article 33 est effectif pour la saison de chasse 20262027.
 2
 
 27
+
+922.100
+T4 Disposition transitoire de la modification du 18 juin 2025 *
+Art. T4-1 * Adaptations de dispositions et dispositions transitoires
+Dans un délai transitoire de 4 ans, dès l’entrée en vigueur du présent règlement d’exécution, afin de justifier de ses capacités à utiliser son arme
+avec efficience le chasseur doit présenter, au minimum tous les 2 ans, une
+attestation correspondant aux modalités fixées dans la directive du SCPF relative aux exercices périodiques de tir. A partir de l'année 2025, le chasseur
+devra présenter chaque année une attestation daté de l'année civile correspondante.
+1
+
+Le délai transitoire concernant l'autorisation d'utiliser des munitions contenant du plomb pour la pratique de la chasse avec des carabines, conformément à l'article 30 alinéa 1 lettre d du présent règlement, est prolongé sur la
+base de l'ordonnance fédérale révisée sur la chasse. L'interdiction entre en
+vigueur le 1er janvier 2030.
+2
+
+28
 
 922.100
 
@@ -1653,8 +1657,6 @@ Entrée en vigueur Elément
 01.07.2023
 01.07.2023
 01.07.2023
-
-28
 
 Modification
 
@@ -1809,6 +1811,8 @@ Art. 7 al. 1, c)
 modifié
 RO/AGS 2023-073
 
+29
+
 922.100
 Adoption
 
@@ -1833,6 +1837,20 @@ Modification
 19.06.2024
 19.06.2024
 19.06.2024
+18.06.2025
+18.06.2025
+18.06.2025
+18.06.2025
+18.06.2025
+18.06.2025
+18.06.2025
+18.06.2025
+18.06.2025
+18.06.2025
+18.06.2025
+18.06.2025
+18.06.2025
+18.06.2025
 
 01.07.2023
 01.07.2023
@@ -1851,6 +1869,20 @@ Modification
 01.07.2024
 01.07.2024
 01.07.2024
+01.07.2025
+01.07.2025
+01.07.2025
+01.07.2025
+01.07.2025
+01.07.2025
+01.07.2025
+01.07.2025
+01.07.2025
+01.07.2025
+01.07.2025
+01.07.2025
+01.07.2025
+01.07.2025
 
 modifié
 modifié
@@ -1869,6 +1901,22 @@ introduit
 modifié
 introduit
 introduit
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+abrogé
+introduit
+introduit
+
+30
 
 Art. 25 al. 1
 Art. 32 al. 8
@@ -1887,6 +1935,20 @@ Art. 49 al. 5
 Art. 57 al. 1
 Titre T3
 Art. T3-1
+Art. 29 al. 4
+Art. 30 al. 1, d)
+Art. 30 al. 1, e)
+Art. 36 al. 1
+Art. 36 al. 1, b)
+Art. 36 al. 2
+Art. 36 al. 4
+Art. 44 al. 3, a), 3.
+Art. 44 al. 3, a), 3bis.
+Art. 44 al. 3, a), 3ter.
+Art. 44 al. 3, a), 3quater
+Art. 44 al. 3, c)
+Titre T4
+Art. T4-1
 
 Source
 publication
@@ -1907,8 +1969,20 @@ RO/AGS 2024-070
 RO/AGS 2024-070
 RO/AGS 2024-070
 RO/AGS 2024-070
-
-29
+RO/AGS 2025-066
+RO/AGS 2025-066
+RO/AGS 2025-066
+RO/AGS 2025-066
+RO/AGS 2025-066
+RO/AGS 2025-066
+RO/AGS 2025-066
+RO/AGS 2025-066
+RO/AGS 2025-066
+RO/AGS 2025-066
+RO/AGS 2025-066
+RO/AGS 2025-066
+RO/AGS 2025-066
+RO/AGS 2025-066
 
 922.100
 
@@ -1918,161 +1992,6 @@ Elément
 Adoption
 
 Entrée en vigueur Modification
-
-Acte législatif
-Titre 1
-Art. 1 al. 1
-Art. 1 al. 2
-Art. 1 al. 4
-Art. 2 al. 1
-Art. 2 al. 2
-Art. 2 al. 2, a)
-Art. 2 al. 2, b)
-Art. 2 al. 2, e)
-Art. 2 al. 3
-Art. 2 al. 4
-Art. 2 al. 4, a)
-Art. 2 al. 4, b)
-Art. 2 al. 4, c)
-Art. 2 al. 5
-Art. 3 al. 1
-Art. 4
-Art. 4 al. 3
-Art. 5 al. 2, a)
-Art. 5 al. 2, b)
-Art. 5 al. 3
-Art. 5 al. 4
-Art. 5 al. 5
-Art. 5 al. 6
-Art. 6 al. 1
-Art. 6 al. 3
-Art. 6 al. 4
-Art. 7 al. 1, a)
-Art. 7 al. 1, c)
-Art. 25 al. 1
-Art. 29 al. 1
-Art. 29 al. 2bis
-Art. 30 al. 1, a)
-Art. 32 al. 5
-Art. 32 al. 5bis
-Art. 32 al. 6
-Art. 32 al. 8
-Art. 32 al. 8
-Art. 32 al. 10
-Art. 33
-Art. 33 al. 3
-Art. 34 al. 1, b)
-Art. 34 al. 1, c)
-Art. 43 al. 1
-Art. 43 al. 1
-Art. 44 al. 3
-Art. 44 al. 3, a), 3bis.
-Art. 44 al. 3, a), 6bis.
-Art. 44 al. 3, a), 6ter.
-
-16.06.2021
-14.06.2023
-14.06.2023
-14.06.2023
-14.06.2023
-14.06.2023
-14.06.2023
-14.06.2023
-14.06.2023
-14.06.2023
-14.06.2023
-14.06.2023
-14.06.2023
-14.06.2023
-14.06.2023
-14.06.2023
-14.06.2023
-14.06.2023
-14.06.2023
-14.06.2023
-14.06.2023
-14.06.2023
-14.06.2023
-14.06.2023
-14.06.2023
-14.06.2023
-14.06.2023
-14.06.2023
-14.06.2023
-14.06.2023
-14.06.2023
-28.06.2022
-28.06.2022
-28.06.2022
-28.06.2022
-28.06.2022
-19.06.2024
-14.06.2023
-19.06.2024
-19.06.2024
-14.06.2023
-14.06.2023
-28.06.2022
-28.06.2022
-14.06.2023
-19.06.2024
-28.06.2022
-14.06.2023
-28.06.2022
-28.06.2022
-
-25.06.2021
-01.07.2023
-01.07.2023
-01.07.2023
-01.07.2023
-01.07.2023
-01.07.2023
-01.07.2023
-01.07.2023
-01.07.2023
-01.07.2023
-01.07.2023
-01.07.2023
-01.07.2023
-01.07.2023
-01.07.2023
-01.07.2023
-01.07.2023
-01.07.2023
-01.07.2023
-01.07.2023
-01.07.2023
-01.07.2023
-01.07.2023
-01.07.2023
-01.07.2023
-01.07.2023
-01.07.2023
-01.07.2023
-01.07.2023
-01.07.2023
-08.07.2022
-08.07.2022
-08.07.2022
-08.07.2022
-08.07.2022
-01.07.2024
-01.07.2023
-01.07.2024
-01.07.2024
-01.07.2023
-01.07.2023
-08.07.2022
-08.07.2022
-01.07.2023
-01.07.2024
-08.07.2022
-01.07.2023
-08.07.2022
-08.07.2022
-
-30
 
 Source
 publication
@@ -2142,7 +2061,13 @@ RO/AGS 2022-059
 introduit
 RO/AGS 2022-059
 modifié
+RO/AGS 2025-066
+modifié
 RO/AGS 2022-059
+modifié
+RO/AGS 2025-066
+introduit
+RO/AGS 2025-066
 modifié
 RO/AGS 2022-059
 introduit
@@ -2164,25 +2089,190 @@ RO/AGS 2022-059
 introduit
 RO/AGS 2022-059
 modifié
-RO/AGS 2023-073
+RO/AGS 2025-066
 modifié
-RO/AGS 2024-070
+RO/AGS 2025-066
 modifié
-RO/AGS 2022-059
-introduit
-RO/AGS 2023-073
-introduit
-RO/AGS 2022-059
-introduit
-RO/AGS 2022-059
+RO/AGS 2025-066
+
+Acte législatif
+Titre 1
+Art. 1 al. 1
+Art. 1 al. 2
+Art. 1 al. 4
+Art. 2 al. 1
+Art. 2 al. 2
+Art. 2 al. 2, a)
+Art. 2 al. 2, b)
+Art. 2 al. 2, e)
+Art. 2 al. 3
+Art. 2 al. 4
+Art. 2 al. 4, a)
+Art. 2 al. 4, b)
+Art. 2 al. 4, c)
+Art. 2 al. 5
+Art. 3 al. 1
+Art. 4
+Art. 4 al. 3
+Art. 5 al. 2, a)
+Art. 5 al. 2, b)
+Art. 5 al. 3
+Art. 5 al. 4
+Art. 5 al. 5
+Art. 5 al. 6
+Art. 6 al. 1
+Art. 6 al. 3
+Art. 6 al. 4
+Art. 7 al. 1, a)
+Art. 7 al. 1, c)
+Art. 25 al. 1
+Art. 29 al. 1
+Art. 29 al. 2bis
+Art. 29 al. 4
+Art. 30 al. 1, a)
+Art. 30 al. 1, d)
+Art. 30 al. 1, e)
+Art. 32 al. 5
+Art. 32 al. 5bis
+Art. 32 al. 6
+Art. 32 al. 8
+Art. 32 al. 8
+Art. 32 al. 10
+Art. 33
+Art. 33 al. 3
+Art. 34 al. 1, b)
+Art. 34 al. 1, c)
+Art. 36 al. 1
+Art. 36 al. 1, b)
+Art. 36 al. 2
+
+16.06.2021
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
+28.06.2022
+28.06.2022
+18.06.2025
+28.06.2022
+18.06.2025
+18.06.2025
+28.06.2022
+28.06.2022
+19.06.2024
+14.06.2023
+19.06.2024
+19.06.2024
+14.06.2023
+14.06.2023
+28.06.2022
+28.06.2022
+18.06.2025
+18.06.2025
+18.06.2025
+
+25.06.2021
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
+08.07.2022
+08.07.2022
+01.07.2025
+08.07.2022
+01.07.2025
+01.07.2025
+08.07.2022
+08.07.2022
+01.07.2024
+01.07.2023
+01.07.2024
+01.07.2024
+01.07.2023
+01.07.2023
+08.07.2022
+08.07.2022
+01.07.2025
+01.07.2025
+01.07.2025
+
+31
 
 922.100
 Elément
-Art. 44 al. 3, a), 6
-.
+
+Adoption
+
+Entrée en vigueur Modification
+
+Art. 36 al. 4
+Art. 43 al. 1
+Art. 43 al. 1
+Art. 44 al. 3
+Art. 44 al. 3, a), 3.
+Art. 44 al. 3, a), 3bis.
+Art. 44 al. 3, a), 3bis.
+Art. 44 al. 3, a), 3ter.
+Art. 44 al. 3, a), 3quater
+Art. 44 al. 3, a), 6bis.
+Art. 44 al. 3, a), 6ter.
+Art. 44 al. 3, a), 6quater.
 Art. 44 al. 3, a), 8.
 Art. 44 al. 3, a), 9.
 Art. 44 al. 3, a), 10.
+Art. 44 al. 3, c)
 Art. 44 al. 3, c), 2bis.
 Art. 44 al. 3, c), 2ter.
 Art. 44 al. 3, c), 2quater.
@@ -2196,16 +2286,25 @@ Titre T2
 Art. T2-1
 Titre T3
 Art. T3-1
-quater
+Titre T4
+Art. T4-1
 
-Adoption
-
-Entrée en vigueur Modification
-
+18.06.2025
+14.06.2023
+19.06.2024
+28.06.2022
+18.06.2025
+14.06.2023
+18.06.2025
+18.06.2025
+18.06.2025
 28.06.2022
 28.06.2022
 28.06.2022
 28.06.2022
+28.06.2022
+28.06.2022
+18.06.2025
 28.06.2022
 28.06.2022
 28.06.2022
@@ -2219,11 +2318,25 @@ Entrée en vigueur Modification
 14.06.2023
 19.06.2024
 19.06.2024
+18.06.2025
+18.06.2025
 
+01.07.2025
+01.07.2023
+01.07.2024
+08.07.2022
+01.07.2025
+01.07.2023
+01.07.2025
+01.07.2025
+01.07.2025
 08.07.2022
 08.07.2022
 08.07.2022
 08.07.2022
+08.07.2022
+08.07.2022
+01.07.2025
 08.07.2022
 08.07.2022
 08.07.2022
@@ -2237,11 +2350,27 @@ Entrée en vigueur Modification
 01.07.2023
 01.07.2024
 01.07.2024
+01.07.2025
+01.07.2025
 
+32
+
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+introduit
+introduit
+introduit
+introduit
 introduit
 modifié
 modifié
 modifié
+abrogé
 introduit
 introduit
 introduit
@@ -2249,6 +2378,8 @@ modifié
 introduit
 modifié
 modifié
+introduit
+introduit
 introduit
 introduit
 introduit
@@ -2258,10 +2389,22 @@ introduit
 
 Source
 publication
+RO/AGS 2025-066
+RO/AGS 2023-073
+RO/AGS 2024-070
+RO/AGS 2022-059
+RO/AGS 2025-066
+RO/AGS 2023-073
+RO/AGS 2025-066
+RO/AGS 2025-066
+RO/AGS 2025-066
 RO/AGS 2022-059
 RO/AGS 2022-059
 RO/AGS 2022-059
 RO/AGS 2022-059
+RO/AGS 2022-059
+RO/AGS 2022-059
+RO/AGS 2025-066
 RO/AGS 2022-059
 RO/AGS 2022-059
 RO/AGS 2022-059
@@ -2275,5 +2418,5 @@ RO/AGS 2023-073
 RO/AGS 2023-073
 RO/AGS 2024-070
 RO/AGS 2024-070
-
-31
+RO/AGS 2025-066
+RO/AGS 2025-066
