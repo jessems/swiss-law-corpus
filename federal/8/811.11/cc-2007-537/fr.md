@@ -5,18 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/537"
 title: "Loi fédérale du 23 juin 2006 sur les professions médicales universitaires (Loi sur les professions médicales, LPMéd)"
 short: "LPMéd"
 lang: "fr"
-version: "2024-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/537/20240701/fr/xml/fedlex-data-admin-ch-eli-cc-2007-537-20240701-fr-xml-2.xml"
+version: "2025-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/537/20250701/fr/xml/fedlex-data-admin-ch-eli-cc-2007-537-20250701-fr-xml-4.xml"
 format: "akn"
 ---
 
 811.11
 
-Loi fédérale<br>sur les professions médicales universitaires<sup>[^1]</sup>
+Loi fédérale<br>sur les professions médicales universitaires[^1]*
 
 (Loi sur les professions médicales, LPMéd)
 
-du 23 juin 2006 (État le 1<sup>er</sup> juillet 2024)
+du 23 juin 2006 (État le 1<sup>er</sup> juillet 2025)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -40,7 +40,7 @@ Dans ce but, elle:
 - b. fixe les conditions d’obtention des diplômes fédéraux et des titres postgrades fédéraux pour les professions médicales universitaires;
 - c. prescrit l’accréditation périodique des filières d’études et des filières de formation postgrade;
 - d. fixe les conditions de reconnaissance de diplômes et de titres postgrades étrangers;
-- e.[^5] établit les règles régissant l’exercice des professions médicales universitaires ...[^6] sous propre responsabilité professionnelle;
+- e.[^5] établit les règles régissant l’exercice des professions médicales universitaires …[^6] sous propre responsabilité professionnelle;
 - f. fixe les exigences auxquelles doit répondre le registre des titulaires de diplômes et de titres postgrades (registre).
 
 ###### Art. 2 Professions médicales universitaires
@@ -294,7 +294,7 @@ L’organisation responsable de la filière de formation postgrade accréditée 
 
 <sup>3</sup> La reconnaissance de titres postgrades étrangers relève de la compétence de la Commission des professions médicales.
 
-<sup>4</sup> ...[^33]
+<sup>4</sup> …[^33]
 
 # Chapitre 5 Accréditation des filières d’études et des filières de formation postgrade et reconnaissance de filières d’études étrangères
 
@@ -405,7 +405,7 @@ Les organisations responsables de la formation postgrade sont tenues de fournir 
 
 ## Section 3a Financement de l’accréditation[^48]
 
-###### Art. 32 ...[^49]
+###### Art. 32 …[^49]
 
 <sup>1</sup> L’accréditation des filières d’études est financée conformément à l’art. 35 LEHE[^50].[^51]
 
@@ -434,7 +434,7 @@ Toute personne exerçant une profession médicale universitaire doit:
 
 <sup>2</sup>
 
-Toute personne désirant exercer une profession médicale universitaire ...[^53] sous surveillance professionnelle et qui ne possède ni un diplôme fédéral ni un diplôme étranger reconnu au sens de de la présente loi, doit:
+Toute personne désirant exercer une profession médicale universitaire …[^53] sous surveillance professionnelle et qui ne possède ni un diplôme fédéral ni un diplôme étranger reconnu au sens de de la présente loi, doit:
 
 - a. être titulaire d’un diplôme qui autorise, dans le pays où il a été délivré, à exercer une profession médicale universitaire sous surveillance professionnelle au sens de la présente loi;
 - b. soumettre une demande auprès de la Commission des professions médicales pour être inscrite au registre.
@@ -452,7 +452,7 @@ L’employeur d’une personne exerçant une profession médicale universitaire 
 
 <sup>1</sup> L’exercice d’une profession médicale universitaire sous propre responsabilité professionnelle requiert une autorisation du canton sur le territoire duquel la profession médicale est exercée.
 
-<sup>2</sup> ...[^55]
+<sup>2</sup> …[^55]
 
 ###### Art. 35 Obligation de s’annoncer
 
@@ -460,7 +460,7 @@ L’employeur d’une personne exerçant une profession médicale universitaire 
 
 <sup>2</sup> Les titulaires d’une autorisation cantonale ont le droit d’exercer leur profession médicale sous leur propre responsabilité professionnelle dans un autre canton, pendant 90 jours au plus par année civile, sans devoir requérir une autorisation de ce canton.[^61] Ces personnes doivent s’annoncer auprès de l’autorité cantonale compétente. Celle-ci inscrit l’annonce au registre.[^62]
 
-<sup>3</sup> ...[^63]
+<sup>3</sup> …[^63]
 
 ###### Art. 36 Conditions requises pour l’octroi de l’autorisation
 
@@ -732,11 +732,15 @@ Le Conseil fédéral surveille l’exécution de la présente loi.
 
 Le Conseil fédéral édicte les dispositions d’exécution.
 
+###### Art. 60a[^101] Traités internationaux
+
+Le Conseil fédéral peut, dans le champ d’application de la présente loi, conclure des traités internationaux en matière de reconnaissance de diplômes et de titres postgrades étrangers.
+
 ## Section 2 Abrogation du droit en vigueur
 
 ###### Art. 61
 
-La loi fédérale du 19 décembre 1877 concernant l’exercice des professions de médecin, de pharmacien et de vétérinaire dans la Confédération suisse[^101] est abrogée.
+La loi fédérale du 19 décembre 1877 concernant l’exercice des professions de médecin, de pharmacien et de vétérinaire dans la Confédération suisse[^102] est abrogée.
 
 ## Section 3 Dispositions transitoires
 
@@ -768,15 +772,15 @@ La loi fédérale du 19 décembre 1877 concernant l’exercice des professions d
 
 ###### Art. 65 Titres postgrades fédéraux
 
-<sup>1</sup> Les titulaires d’un diplôme fédéral de médecin qui, le 1<sup>er</sup> juin 2002, étaient au bénéfice d’une autorisation cantonale de pratiquer à titre indépendant restent autorisés à exercer leur profession sous leur propre responsabilité professionnelle sur tout le territoire suisse sans titre postgrade fédéral. Ceux qui n’avaient pas obtenu de titre postgrade avant cette date obtiennent un titre correspondant à leur formation postgrade pratique et théorique.[^102]
+<sup>1</sup> Les titulaires d’un diplôme fédéral de médecin qui, le 1<sup>er</sup> juin 2002, étaient au bénéfice d’une autorisation cantonale de pratiquer à titre indépendant restent autorisés à exercer leur profession sous leur propre responsabilité professionnelle sur tout le territoire suisse sans titre postgrade fédéral. Ceux qui n’avaient pas obtenu de titre postgrade avant cette date obtiennent un titre correspondant à leur formation postgrade pratique et théorique.[^103]
 
-<sup>1bis</sup> Les titulaires d’un diplôme fédéral de pharmacien qui, lors de l’entrée en vigueur de la modification du 20 mars 2015, étaient au bénéfice d’une autorisation cantonale de pratiquer à titre indépendant restent autorisés à exercer sur tout le territoire suisse leur profession, sous leur propre responsabilité professionnelle sans titre postgrade fédéral. Ceux qui n’avaient pas obtenu de titre postgrade avant cette date obtiennent un titre correspondant à leur formation postgrade pratique et théorique.[^103]
+<sup>1bis</sup> Les titulaires d’un diplôme fédéral de pharmacien qui, lors de l’entrée en vigueur de la modification du 20 mars 2015, étaient au bénéfice d’une autorisation cantonale de pratiquer à titre indépendant restent autorisés à exercer sur tout le territoire suisse leur profession, sous leur propre responsabilité professionnelle sans titre postgrade fédéral. Ceux qui n’avaient pas obtenu de titre postgrade avant cette date obtiennent un titre correspondant à leur formation postgrade pratique et théorique.[^104]
 
 <sup>2</sup> Le Conseil fédéral règle les modalités.
 
 ###### Art. 66 Chiropraticiens
 
-<sup>1</sup> Les personnes qui, à l’entrée en vigueur de la présente loi, sont au bénéfice d’une autorisation cantonale d’exercer à titre indépendant la profession de chiropraticien restent autorisées à exercer la profession de chiropraticien sous leur propre responsabilité professionnelle sur tout le territoire suisse sans titre postgrade fédéral ni diplôme fédéral.[^104]
+<sup>1</sup> Les personnes qui, à l’entrée en vigueur de la présente loi, sont au bénéfice d’une autorisation cantonale d’exercer à titre indépendant la profession de chiropraticien restent autorisées à exercer la profession de chiropraticien sous leur propre responsabilité professionnelle sur tout le territoire suisse sans titre postgrade fédéral ni diplôme fédéral.[^105]
 
 <sup>2</sup> Si le Conseil fédéral use de la compétence que l’art. 2, al. 2, lui accorde, il règle le statut des personnes qui exercent déjà la profession nouvellement soumise à la présente loi.
 
@@ -786,7 +790,7 @@ La loi fédérale du 19 décembre 1877 concernant l’exercice des professions d
 
 <sup>2</sup> Une interdiction temporaire ou définitive de pratiquer sous propre responsabilité professionnelle peut être prononcée pour des actes antérieurs à l’entrée en vigueur de la présente loi qui constituent une violation du devoir professionnel visé à l’art. 40, let. a, si cette mesure répond à un motif impérieux de santé publique.
 
-###### Art. 67a[^105] Dispositions transitoires de la modification du 20 mars 2015
+###### Art. 67a[^106] Dispositions transitoires de la modification du 20 mars 2015
 
 <sup>1</sup> Les personnes qui, avant l’entrée en vigueur de la modification du 20 mars 2015, exerçaient leur profession, sous leur propre responsabilité professionnelle, sans être indépendantes au sens de l’ancien droit et sans être tenues de disposer d’une autorisation de pratiquer en vertu du droit cantonal, peuvent continuer à exercer leur profession sans autorisation au sens de la présente loi pendant cinq ans au plus après l’entrée en vigueur de la modification du 20 mars 2015.
 
@@ -794,13 +798,13 @@ La loi fédérale du 19 décembre 1877 concernant l’exercice des professions d
 
 <sup>3</sup> Toute personne exerçant une profession médicale universitaire au moment de l’entrée en vigueur de la modification du 20 mars 2015 doit, dans les deux ans suivant la date de cette entrée en vigueur, déposer une demande pour que ses connaissance linguistiques soient inscrites au registre.
 
-###### Art. 67b[^106] Dispositions transitoires relatives à la modification du 30 septembre 2016
+###### Art. 67b[^107] Dispositions transitoires relatives à la modification du 30 septembre 2016
 
 <sup>1</sup> Les autorisations de pratiquer sous propre responsabilité professionnelle dans un service public cantonal ou communal qui ont été octroyées en conformité avec le droit cantonal avant l’entrée en vigueur de la présente modification conservent leur validité dans le canton en question.
 
 <sup>2</sup> Les personnes qui, avant l’entrée en vigueur de la présente modification, n’avaient pas besoin d’une autorisation en vertu du droit cantonal pour exercer leur profession sous leur propre responsabilité professionnelle dans un service public cantonal ou communal doivent être titulaires d’une autorisation au sens de la présente loi au plus tard cinq ans après l’entrée en vigueur de la présente modification.
 
-<sup>3</sup> Les art. 54a et 54b sont applicables pendant quatre ans à compter de l’entrée en vigueur de la présente modification. Ils demeurent applicables aux demandes acceptées pendant leur durée de validité.[^107]
+<sup>3</sup> Les art. 54a et 54b sont applicables pendant quatre ans à compter de l’entrée en vigueur de la présente modification. Ils demeurent applicables aux demandes acceptées pendant leur durée de validité.[^108]
 
 ## Section 4 Référendum et entrée en vigueur
 
@@ -810,9 +814,9 @@ La loi fédérale du 19 décembre 1877 concernant l’exercice des professions d
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur[^108]: 1<sup>er</sup> septembre 2007<br>Art. 35 et 51 à 54: 1<sup>er</sup> septembre 2008
+Date de l’entrée en vigueur[^109]: 1<sup>er</sup> septembre 2007<br>Art. 35 et 51 à 54: 1<sup>er</sup> septembre 2008
 
-[^1]: ∗ Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
+[^1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
 [^2]: RS 101
 [^3]: Nouvelle teneur selon le ch. I de la LF du 20 mars 2015, en vigueur depuis le 1er janv. 2018 (RO 2015 5081, 2017 2703; FF 2013 5583).
 [^4]: FF 2005 157
@@ -912,11 +916,12 @@ Date de l’entrée en vigueur[^108]: 1<sup>er</sup> septembre 2007<br>Art. 35 e
 [^98]: Introduit par le ch. I de la LF du 20 mars 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 5081; FF 2013 5583).
 [^99]: Abrogé par l’annexe ch. II 6 de la LF du 30 sept. 2011 sur l’encouragement et la coordination des hautes écoles, avec effet au 1er janv. 2015 (RO 2014 4103;FF 2009 4067).
 [^100]: Introduite par le ch. I de la LF du 20 mars 2015, en vigueur depuis le 1er janv. 2018 (RO 2015 5081, 2017 2703; FF 2013 5583).
-[^101]: [RS 4 303; RO 2000 1891 ch. III 1, 2002 701 ch. I 3, 2006 2197 annexe ch. 88]
-[^102]: Nouvelle teneur selon le ch. I de la LF du 20 mars 2015, en vigueur depuis le 1er janv. 2018 (RO 2015 5081, 2017 2703; FF 2013 5583).
-[^103]: Introduit par le ch. I de la LF du 20 mars 2015, en vigueur depuis le 1er janv. 2018 (RO 2015 5081, 2017 2703; FF 2013 5583).
-[^104]: Nouvelle teneur selon le ch. I de la LF du 20 mars 2015, en vigueur depuis le 1er janv. 2018 (RO 2015 5081, 2017 2703; FF 2013 5583).
-[^105]: Introduit par le ch. I de la LF du 20 mars 2015, en vigueur depuis le 1er janv. 2018 (RO 2015 5081, 2017 2703; FF 2013 5583).
-[^106]: Introduit par l’annexe ch. 4 de la LF du 30 sept. 2016 sur les professions de la santé, en vigueur depuis le 1er fév. 2020 (RO 2020 57; FF 2015 7925).
-[^107]: En vigueur depuis le 1er juil. 2024 (RO 2024 216).
-[^108]: ACF du 27 juin 2007
+[^101]: Introduit par le ch. I 1 de la LF du 27 sept. 2024 sur la conclusion de traités internationaux en matière de reconnaissance des qualifications professionnelles, en vigueur depuis le 1er juil. 2025 (RO 2025 477; FF 2024 460).
+[^102]: [RS 4 303; RO 2000 1891 ch. III 1, 2002 701 ch. I 3, 2006 2197 annexe ch. 88]
+[^103]: Nouvelle teneur selon le ch. I de la LF du 20 mars 2015, en vigueur depuis le 1er janv. 2018 (RO 2015 5081, 2017 2703; FF 2013 5583).
+[^104]: Introduit par le ch. I de la LF du 20 mars 2015, en vigueur depuis le 1er janv. 2018 (RO 2015 5081, 2017 2703; FF 2013 5583).
+[^105]: Nouvelle teneur selon le ch. I de la LF du 20 mars 2015, en vigueur depuis le 1er janv. 2018 (RO 2015 5081, 2017 2703; FF 2013 5583).
+[^106]: Introduit par le ch. I de la LF du 20 mars 2015, en vigueur depuis le 1er janv. 2018 (RO 2015 5081, 2017 2703; FF 2013 5583).
+[^107]: Introduit par l’annexe ch. 4 de la LF du 30 sept. 2016 sur les professions de la santé, en vigueur depuis le 1er fév. 2020 (RO 2020 57; FF 2015 7925).
+[^108]: En vigueur depuis le 1er juil. 2024 (RO 2024 216).
+[^109]: ACF du 27 juin 2007
