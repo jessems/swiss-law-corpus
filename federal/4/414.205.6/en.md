@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/336"
 title: "Ordinance of the Swiss Accreditation Council of 23 March 2018 on the Fees for Accreditation Procedures and Services on behalf of Third Parties (SAC Fees Ordinance, FeeO-SAC)"
 short: "FeeO-SAC"
 lang: "en"
-version: "2020-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/336/20200901/en/xml/fedlex-data-admin-ch-eli-cc-2018-336-20200901-en-xml-6.xml"
+version: "2025-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/336/20250701/en/xml/fedlex-data-admin-ch-eli-cc-2018-336-20250701-en-xml.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinance <br>of the Swiss Accreditation Council on the Fees for Accreditation P
 
 (SAC Fees Ordinance, FeeO-SAC)
 
-of 23 March 2018 (Status as of 1 September 2020)
+of 23 March 2018 (Status as of 1 July 2025)
 
 approved by the Higher Education Council on 25 May 2018
 
@@ -45,19 +45,14 @@ Where this Ordinance does not lay down specific provisions, the provisions of th
 
 <sup>1</sup>
 
-Based on Article 35 paragraph 1 HEdA, cost-covering fees shall be charged for accreditation procedures in accordance with HEdA. Here, a distinction shall be drawn between:
+Based on Article 35 paragraph 1 HEdA, cost-covering fees shall be charged for accreditation procedures in accordance with HEdA. These fees cover:[^4]
 
 - a. direct costs, in particular the fees paid to assessors, their expenses and the expenses of Accreditation Agency employees in connection with on-site visits;
 - b. indirect costs, in particular the expenditure of the SAC and the Accreditation Agency in connection with accreditation procedures.
 
-<sup>2</sup>
+<sup>2</sup> …[^5]
 
-In the case of institutional accreditation, the direct and indirect costs shall be charged as follows:
-
-- a. The Accreditation Agency shall invoice higher education institutions and other institutions within the higher education sector whose sponsors are required under FCA-CHE to contribute funding to the SAC and to the Accreditation Agency for the direct costs.
-- b. The other recognised agencies shall invoice higher education institutions and other institutions within the higher education sector for the direct costs; they may invoice them for indirect costs up to the amount specified in Article 4 paragraph 2.[^4]
-
-<sup>3</sup> In the case of programme accreditation, the higher education institutions and other institutions within the higher education sector shall be invoiced for the direct and indirect costs irrespective of the sponsor.[^5]
+<sup>3</sup> …[^6]
 
 # Section 2 Fees for Accreditation Procedures in accordance with HEdA
 
@@ -103,7 +98,7 @@ Fees shall be charged to cover the following costs of the services of assessors 
 
 <sup>2</sup> Expenses include all costs incurred while providing the services concerned, and in particular travel, food and accommodation costs.
 
-<sup>3</sup> The Accreditation Agency shall regulate the details for determining the fees, and for covering and billing the expenses. In doing so, it may not exceed the maximum rates set out in Articles 41–48 of the FDF Ordinance of 6 December 2001[^6] to the Federal Personnel Ordinance.
+<sup>3</sup> The Accreditation Agency shall regulate the details for determining the fees, and for covering and billing the expenses. In doing so, it may not exceed the maximum rates set out in Articles 41–48 of the FDF Ordinance of 6 December 2001[^7] to the Federal Personnel Ordinance.
 
 ###### Art. 8 Calculation basis for services provided by Accreditation Agency employees
 
@@ -117,7 +112,7 @@ Fees shall be charged for the services provided by Accreditation Agency employee
 
 ###### Art. 9 Repeal of other legislation
 
-The Fee Regulations of the Swiss Accreditation Council of 12 March 2015[^7] are repealed.
+The Fee Regulations of the Swiss Accreditation Council of 12 March 2015[^8] are repealed.
 
 ###### Art. 10 Commencement
 
@@ -126,7 +121,8 @@ This Ordinance comes into force on 1 July 2018.
 [^1]: SR 414.20
 [^2]: SR 414.205
 [^3]: SR 172.041.1
-[^4]: Amended by No I of the SAC O of 27 Sept. 2019, approved by the Higher Education Council on 27 Feb. 2020 and in force since 1 Sept. 2020 (AS 2020 3561).
-[^5]: Inserted by No I of the SAC O of 27 Sept. 2019, approved by the Higher Education Council on 27 Feb. 2020 and in force since 1 Sept. 2020 (AS 2020 3561).
-[^6]: SR 172.220.111.31
-[^7]: Not published in the AS.
+[^4]: Amended by No I of the SAC O of 20 Sept. 2024, approved by the Higher Education Council on 28 Feb. 2025 and in force since 1 July 2025 (AS 2025 378).
+[^5]: Repealed by No I of the SAC O of 20 Sept. 2024, approved by the Higher Education Council on 28 Feb. 2025 and with effect from 1 July 2025 (AS 2025 378).
+[^6]: Eingefügt durch Ziff. I der V des SAR vom 27. Sept. 2019 (AS 2020 3561). Repealed by No I of the SAC O of 20 Sept. 2024, approved by the Higher Education Council on 28 Feb. 2025 and with effect from 1 July 2025 (AS 2025 378).
+[^7]: SR 172.220.111.31
+[^8]: Not published in the AS.
