@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/153"
 title: "Bundesgesetz vom 23. Juni 2000 über die Freizügigkeit der Anwältinnen und Anwälte (Anwaltsgesetz, BGFA)"
 short: "BGFA"
 lang: "de"
-version: "2023-01-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/153/20230123/de/xml/fedlex-data-admin-ch-eli-cc-2002-153-20230123-de-xml-4.xml"
+version: "2025-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/153/20250701/de/xml/fedlex-data-admin-ch-eli-cc-2002-153-20250701-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz<br>über die Freizügigkeit der Anwältinnen und Anwälte
 
 (Anwaltsgesetz, BGFA)
 
-vom 23. Juni 2000 (Stand am 23. Januar 2023)
+vom 23. Juni 2000 (Stand am 1. Juli 2025)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -39,11 +39,12 @@ Dieses Gesetz gewährleistet die Freizügigkeit der Anwältinnen und Anwälte un
 Es bestimmt die Modalitäten für die Vertretung von Parteien vor Gerichtsbehörden durch Anwältinnen und Anwälte, die:
 
 - a. Staatsangehörige von Mitgliedstaaten der Europäischen Union (EU) oder der Europäischen Freihandelsassoziation (EFTA) sind;
-- b. Staatsangehörige des Vereinigten Königreichs von Grossbritannien und Nordirlands sind, die von Teil Vier des Abkommens vom 25. Februar 2019[^4] zwischen der Schweizerischen Eidgenossenschaft und dem Vereinigten Königreich von Grossbritannien und Nordirland über die Rechte der Bürgerinnen und Bürger infolge des Austritts des Vereinigten Königreichs aus der Europäischen Union und des Wegfalls des Freizügigkeitsabkommens erfasst werden.[^5]
+- b. Staatsangehörige des Vereinigten Königreichs von Grossbritannien und Nordirlands sind, die von Teil Vier des Abkommens vom 25. Februar 2019[^4] zwischen der Schweizerischen Eidgenossenschaft und dem Vereinigten Königreich von Grossbritannien und Nordirland über die Rechte der Bürgerinnen und Bürger infolge des Austritts des Vereinigten Königreichs aus der Europäischen Union und des Wegfalls des Freizügigkeitsabkommens erfasst werden;
+- c.[^5] von Anhang A des Abkommens vom 14. Juni 2023[^6] zwischen der Schweizerischen Eidgenossenschaft und dem Vereinigten Königreich von Grossbritannien und Nordirland über die Anerkennung von Berufsqualifikationen erfasst sind.[^7]
 
-<sup>3</sup> Diese Modalitäten gelten auch für Schweizerinnen und Schweizer, die berechtigt sind, den Anwaltsberuf unter einer der im Anhang aufgeführten Berufsbezeichnungen in einem Mitgliedstaat der EU oder der EFTA[^6] auszuüben.
+<sup>3</sup> Diese Modalitäten gelten auch für Schweizerinnen und Schweizer, die berechtigt sind, den Anwaltsberuf unter einer der im Anhang aufgeführten Berufsbezeichnungen in einem Mitgliedstaat der EU oder der EFTA[^8] auszuüben.
 
-<sup>4</sup> Die Bestimmungen über Anwältinnen und Anwälte aus Mitgliedstaaten der EU oder der EFTA gelten sinngemäss auch für Anwältinnen und Anwälte des Vereinigten Königreichs nach Absatz 2 Buchstabe b.[^7]
+<sup>4</sup> Die Bestimmungen über Anwältinnen und Anwälte aus Mitgliedstaaten der EU oder der EFTA gelten sinngemäss auch für Anwältinnen und Anwälte des Vereinigten Königreichs nach Absatz 2 Buchstaben b und c; davon ausgenommen sind die Bestimmungen zum freien Dienstleistungsverkehr (Art. 21 und 22).[^9]
 
 ###### Art. 3 Verhältnis zum kantonalen Recht
 
@@ -83,7 +84,7 @@ Das Register enthält folgende persönliche Daten:
 
 <sup>4</sup> Gegen Eintragungen ins kantonale Register steht das Beschwerderecht auch dem Anwaltsverband des betroffenen Kantons zu.
 
-###### Art. 7[^8] Fachliche Voraussetzungen
+###### Art. 7[^10] Fachliche Voraussetzungen
 
 <sup>1</sup>
 
@@ -103,7 +104,7 @@ Für den Registereintrag müssen die Anwältinnen und Anwälte über ein Anwalts
 Für den Registereintrag müssen die Anwältinnen und Anwälte folgende persönliche Voraussetzungen erfüllen:
 
 - a. sie müssen handlungsfähig sein;
-- b.[^9] es darf keine strafrechtliche Verurteilung vorliegen wegen Handlungen, die mit dem Anwaltsberuf nicht zu vereinbaren sind, es sei denn, diese Verurteilung erscheine nicht mehr im Privatauszug nach Artikel 41 des Strafregistergesetzes vom 17. Juni 2016[^10];
+- b.[^11] es darf keine strafrechtliche Verurteilung vorliegen wegen Handlungen, die mit dem Anwaltsberuf nicht zu vereinbaren sind, es sei denn, diese Verurteilung erscheine nicht mehr im Privatauszug nach Artikel 41 des Strafregistergesetzes vom 17. Juni 2016[^12];
 - c. es dürfen gegen sie keine Verlustscheine bestehen;
 - d. sie müssen in der Lage sein, den Anwaltsberuf unabhängig auszuüben; sie können Angestellte nur von Personen sein, die ihrerseits in einem kantonalen Register eingetragen sind.
 
@@ -126,9 +127,9 @@ Einsicht in das Register erhalten:
 
 <sup>2</sup> Jede Person hat ein Recht auf Auskunft, ob eine Anwältin oder ein Anwalt im Register eingetragen ist und ob gegen sie oder ihn ein Berufsausübungsverbot verhängt ist.
 
-###### Art. 10a[^11] Meldung
+###### Art. 10a[^13] Meldung
 
-Die Daten des Registers, die für die Zuweisung und Verwendung der Unternehmens-Identifikationsnummer nach dem Bundesgesetz vom 18. Juni 2010[^12] über die Unternehmens-Identifikationsnummer erforderlich sind, werden dem Bundesamt für Statistik mitgeteilt.
+Die Daten des Registers, die für die Zuweisung und Verwendung der Unternehmens-Identifikationsnummer nach dem Bundesgesetz vom 18. Juni 2010[^14] über die Unternehmens-Identifikationsnummer erforderlich sind, werden dem Bundesamt für Statistik mitgeteilt.
 
 ###### Art. 11 Berufsbezeichnung
 
@@ -147,7 +148,7 @@ Für Anwältinnen und Anwälte gelten folgende Berufsregeln:
 - c. Sie meiden jeden Konflikt zwischen den Interessen ihrer Klientschaft und den Personen, mit denen sie geschäftlich oder privat in Beziehung stehen.
 - d. Sie können Werbung machen, solange diese objektiv bleibt und solange sie dem Informationsbedürfnis der Öffentlichkeit entspricht.
 - e. Sie dürfen vor Beendigung eines Rechtsstreits mit der Klientin oder dem Klienten keine Vereinbarung über die Beteiligung am Prozessgewinn als Ersatz für das Honorar abschliessen; sie dürfen sich auch nicht dazu verpflichten, im Falle eines ungünstigen Abschlusses des Verfahrens auf das Honorar zu verzichten.
-- f.[^13] Sie haben eine Berufshaftpflichtversicherung nach Massgabe der Art und des Umfangs der Risiken, die mit ihrer Tätigkeit verbunden sind, abzuschliessen; die Versicherungssumme muss mindestens eine Million Franken pro Jahr betragen; anstelle der Haftpflichtversicherung können andere, gleichwertige Sicherheiten erbracht werden.
+- f.[^15] Sie haben eine Berufshaftpflichtversicherung nach Massgabe der Art und des Umfangs der Risiken, die mit ihrer Tätigkeit verbunden sind, abzuschliessen; die Versicherungssumme muss mindestens eine Million Franken pro Jahr betragen; anstelle der Haftpflichtversicherung können andere, gleichwertige Sicherheiten erbracht werden.
 - g. Sie sind verpflichtet, in dem Kanton, in dessen Register sie eingetragen sind, amtliche Pflichtverteidigungen und im Rahmen der unentgeltlichen Rechtspflege Rechtsvertretungen zu übernehmen.
 - h. Sie bewahren die ihnen anvertrauten Vermögenswerte getrennt von ihrem eigenen Vermögen auf.
 - i. Sie klären ihre Klientschaft bei Übernahme des Mandates über die Grundsätze ihrer Rechnungsstellung auf und informieren sie periodisch oder auf Verlangen über die Höhe des geschuldeten Honorars.
@@ -163,7 +164,7 @@ Für Anwältinnen und Anwälte gelten folgende Berufsregeln:
 
 Jeder Kanton bezeichnet eine Behörde, welche die Anwältinnen und Anwälte beaufsichtigt, die auf seinem Gebiet Parteien vor Gerichtsbehörden vertreten.
 
-###### Art. 15[^14] Meldepflicht
+###### Art. 15[^16] Meldepflicht
 
 <sup>1</sup> Die kantonalen Gerichts- und Verwaltungsbehörden melden der Aufsichtsbehörde ihres Kantons unverzüglich das Fehlen persönlicher Voraussetzungen nach Artikel 8 sowie Vorfälle, welche die Berufsregeln verletzen könnten.
 
@@ -316,11 +317,26 @@ Die Anwältinnen und Anwälte können neben der Berufsbezeichnung des Kantons, i
 
 <sup>2</sup> Sie sehen für die Prüfung der Voraussetzungen für die Eintragung ins kantonale Anwaltsregister ein einfaches und rasches Verfahren vor.
 
+# 7a. Abschnitt:[^17] Internationale Verträge
+
+###### Art. 34a
+
+<sup>1</sup> Der Bundesrat kann im Anwendungsbereich dieses Gesetzes internationale Verträge über die Anerkennung von ausländischen Berufsbezeichnungen, die zur Ausübung des Anwaltsberufs berechtigen, abschliessen.
+
+<sup>2</sup>
+
+Er stellt dabei namentlich sicher, dass:
+
+- a. die Anwältinnen und Anwälte den Berufsregeln nach Artikel 25 unterstellt sind; und
+- b. sich die Eintragung in das kantonale Anwaltsregister nach den Grundsätzen richtet, die für Anwältinnen und Anwälte aus Mitgliedstaaten der EU oder der EFTA gelten.
+
+<sup>3</sup> Er kann Ausführungsbestimmungen zur Umsetzung dieser Verträge erlassen.
+
 # 8. Abschnitt: Schlussbestimmungen
 
 ###### Art. 35 Änderung bisherigen Rechts
 
-…[^15]
+…[^18]
 
 ###### Art. 36 Übergangsrecht
 
@@ -330,9 +346,9 @@ Personen, die auf Grund bisherigen kantonalen Rechts über ein Anwaltspatent ver
 
 <sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.
 
-<sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten. Artikel 2 Absätze 2 und 3 und Artikel 10 Absatz 1 Buchstabe b sowie die Abschnitte 4, 5 und 6 treten nur im Falle des Inkrafttretens des Abkommens vom 21. Juni 1999[^16] zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft sowie ihren Mitgliedstaaten andererseits über die Freizügigkeit in Kraft.
+<sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten. Artikel 2 Absätze 2 und 3 und Artikel 10 Absatz 1 Buchstabe b sowie die Abschnitte 4, 5 und 6 treten nur im Falle des Inkrafttretens des Abkommens vom 21. Juni 1999[^19] zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft sowie ihren Mitgliedstaaten andererseits über die Freizügigkeit in Kraft.
 
-<sup>3</sup> Für die Angehörigen von Mitgliedstaaten der EFTA treten die Artikel 2 Absätze 2 und 3 und Artikel 10 Absatz 1 Buchstabe b sowie die Abschnitte 4, 5 und 6 nur im Falle des Inkrafttretens des Bundesgesetzes vom 14. Dezember 2001[^17] bezüglich der Bestimmungen über die Personenfreizügigkeit im Abkommen vom 21. Juni 2001 zur Änderung des Übereinkommens vom 4. Januar 1960 zur Errichtung der Europäischen Freihandelsassoziation (EFTA) in Kraft.[^18]
+<sup>3</sup> Für die Angehörigen von Mitgliedstaaten der EFTA treten die Artikel 2 Absätze 2 und 3 und Artikel 10 Absatz 1 Buchstabe b sowie die Abschnitte 4, 5 und 6 nur im Falle des Inkrafttretens des Bundesgesetzes vom 14. Dezember 2001[^20] bezüglich der Bestimmungen über die Personenfreizügigkeit im Abkommen vom 21. Juni 2001 zur Änderung des Übereinkommens vom 4. Januar 1960 zur Errichtung der Europäischen Freihandelsassoziation (EFTA) in Kraft.[^21]
 
 Datum des Inkrafttretens: 1. Juni 2002
 
@@ -340,7 +356,7 @@ Anhang
 
 (Art. 21 Abs. 1 und 27 Abs. 1)
 
-# Liste der Berufsbezeichnungen in den Mitgliedstaaten der EU und der EFTA gemäss den Richtlinien 77/249/EWG und 98/5/EG
+# Liste der Berufsbezeichnungen in den Mitgliedstaaten der EU<sup>[^22]</sup> und der EFTA<sup>[^23]</sup> sowie im Vereinigten Königreich<sup>[^24]</sup>
 
 Belgien Avocat/Advocaat/Rechtsanwalt
 
@@ -356,7 +372,7 @@ Finnland Asianajaja/Advokat
 
 Frankreich Avocat
 
-Griechenland 
+Griechenland Δικηγορος
 
 Irland Barrister, Solicitor
 
@@ -402,23 +418,29 @@ Ungarn Ügyvéd
 
 Vereinigtes Königreich Advocate/Barrister/Solicitor
 
-Zypern ό
+Zypern Δικηγόρος
 
 [^1]: SR 101
 [^2]: SR 0.142.112.681
 [^3]: BBl 1999 6013
 [^4]: SR 0.142.113.672
-[^5]: Fassung gemäss Anhang Ziff. 2 des BB vom 25. Sept. 2020 über die Genehmigung und die Umsetzung des Abk. zwischen der Schweiz und dem Vereinigten Königreich über die Rechte der Bürgerinnen und Bürger infolge dessen Austritt aus der EU und des Wegfalls des Freizügigkeitsabkommens, in Kraft seit 1. März 2021 (AS 2021 85; BBl 2020 1029).
-[^6]: Ausdruck beigefügt durch Ziff. I des BG vom 22. März 2002, in Kraft seit 1. Aug. 2002 (AS 2002 2134; BBl 2002 2637). Diese Änd. ist im ganzen Erlass berücksichtigt.
-[^7]: Eingefügt durch Anhang Ziff. 2 des BB vom 25. Sept. 2020 über die Genehmigung und die Umsetzung des Abk. zwischen der Schweiz und dem Vereinigten Königreich über die Rechte der Bürgerinnen und Bürger infolge dessen Austritt aus der EU und des Wegfalls des Freizügigkeitsabkommens, in Kraft seit 1. März 2021 (AS 2021 85; BBl 2020 1029).
-[^8]: Fassung gemäss Ziff. I des BG vom 23. Juni 2006, in Kraft seit 1. Jan. 2007 (AS 2006 4399; BBl 2005 6621).
-[^9]: Fassung gemäss Anhang 1 Ziff. 13 des Strafregistergesetzes vom 17. Juni 2016, in Kraft seit 23. Jan. 2023 (AS 2022 600; BBl 2014 5713).
-[^10]: SR 330
-[^11]: Eingefügt durch Anhang Ziff. 3 des BG vom 18. Juni 2010 über die Unternehmens-Identifikationsnummer, in Kraft seit 1. Jan. 2011 (AS 2010 4989; BBl 2009 7855).
-[^12]: SR 431.03
-[^13]: Fassung gemäss Ziff. I des BG vom 23. Juni 2006, in Kraft seit 1. Jan. 2007 (AS 2006 4399; BBl 2005 6621).
-[^14]: Fassung gemäss Ziff. I des BG vom 23. Juni 2006, in Kraft seit 1. Jan. 2007 (AS 2006 4399; BBl 2005 6621).
-[^15]: Die Änderung kann unter AS 2002 863 konsultiert werden.
-[^16]: SR 0.142.112.681
-[^17]: AS 2002 685. Dieses BG ist am 1. Juni 2002 in Kraft getreten.
-[^18]: Eingefügt durch Ziff. I des BG vom 22. März 2002, in Kraft seit 1. Aug. 2002 (AS 2002 2134; BBl 2002 2637).
+[^5]: Eingefügt durch Anhang des BB vom 27. Sept. 2024 über die Genehmigung des Abkommens zwischen der Schweiz und dem Vereinigten Königreich über die Anerkennung von Berufsqualifikationen und über dessen Umsetzung, in Kraft seit 1. Juli 2025 (AS 2025 478; BBl 2024 460).
+[^6]: SR 0.412.136.7
+[^7]: Fassung gemäss Anhang Ziff. 2 des BB vom 25. Sept. 2020 über die Genehmigung und die Umsetzung des Abk. zwischen der Schweiz und dem Vereinigten Königreich über die Rechte der Bürgerinnen und Bürger infolge dessen Austritt aus der EU und des Wegfalls des Freizügigkeitsabkommens, in Kraft seit 1. März 2021 (AS 2021 85; BBl 2020 1029).
+[^8]: Ausdruck beigefügt durch Ziff. I des BG vom 22. März 2002, in Kraft seit 1. Aug. 2002 (AS 2002 2134; BBl 2002 2637). Diese Änd. ist im ganzen Erlass berücksichtigt.
+[^9]: Eingefügt durch Anhang Ziff. 2 des BB vom 25. Sept. 2020 über die Genehmigung und die Umsetzung des Abk. zwischen der Schweiz und dem Vereinigten Königreich über die Rechte der Bürgerinnen und Bürger infolge dessen Austritt aus der EU und des Wegfalls des Freizügigkeitsabkommens (AS 2021 85; BBl 2020 1029). Fassung gemäss Anhang des BB vom 27. Sept. 2024 über die Genehmigung des Abkommens zwischen der Schweiz und dem Vereinigten Königreich über die Anerkennung von Berufsqualifikationen und über dessen Umsetzung, in Kraft seit 1. Juli 2025 (AS 2025 478; BBl 2024 460).
+[^10]: Fassung gemäss Ziff. I des BG vom 23. Juni 2006, in Kraft seit 1. Jan. 2007 (AS 2006 4399; BBl 2005 6621).
+[^11]: Fassung gemäss Anhang 1 Ziff. 13 des Strafregistergesetzes vom 17. Juni 2016, in Kraft seit 23. Jan. 2023 (AS 2022 600; BBl 2014 5713).
+[^12]: SR 330
+[^13]: Eingefügt durch Anhang Ziff. 3 des BG vom 18. Juni 2010 über die Unternehmens-Identifikationsnummer, in Kraft seit 1. Jan. 2011 (AS 2010 4989; BBl 2009 7855).
+[^14]: SR 431.03
+[^15]: Fassung gemäss Ziff. I des BG vom 23. Juni 2006, in Kraft seit 1. Jan. 2007 (AS 2006 4399; BBl 2005 6621).
+[^16]: Fassung gemäss Ziff. I des BG vom 23. Juni 2006, in Kraft seit 1. Jan. 2007 (AS 2006 4399; BBl 2005 6621).
+[^17]: Eingefügt durch Ziff. I 3 des BG vom 27. Sept. 2024 über den Abschluss internationaler Verträge über die Anerkennung von Berufsqualifikationen, in Kraft seit 1. Juli 2025 (AS 2025 477; BBl 2024 460).
+[^18]: Die Änderung kann unter AS 2002 863 konsultiert werden.
+[^19]: SR 0.142.112.681
+[^20]: AS 2002 685. Dieses BG ist am 1. Juni 2002 in Kraft getreten.
+[^21]: Eingefügt durch Ziff. I des BG vom 22. März 2002, in Kraft seit 1. Aug. 2002 (AS 2002 2134; BBl 2002 2637).
+[^22]: Gemäss Anhang III Abschnitt A des Abkommens vom 21. Juni 1999 zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit (SR 0.142.112.681).
+[^23]: Gemäss Anhang K Anlage 3 Abschnitt A des Übereinkommens vom 4. Januar 1960 zur Errichtung der Europäischen Freihandelsassoziation (EFTA) (SR 0.632.31).
+[^24]: Gemäss dem Abkommen vom 25. Februar 2019 zwischen der Schweizerischen Eidgenossenschaft und dem Vereinigten Königreich von Grossbritannien und Nordirland über die Rechte der Bürgerinnen und Bürger infolge des Austritts des Vereinigten Königreichs aus der Europäischen Union und des Wegfalls des Freizügigkeitsabkommens (SR 0.142.113.672) und dem Abkommen vom 14. Juni 2023 zwischen der Schweizerischen Eidgenossenschaft und dem Vereinigten Königreich von Grossbritannien und Nordirland über die Anerkennung von Berufsqualifikationen (SR 0.412.136.7).
