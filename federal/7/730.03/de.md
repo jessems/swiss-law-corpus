@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/766"
 title: "Verordnung vom 1. November 2017 über die Förderung der Produktion von Elektrizität aus erneuerbaren Energien (Energieförderungsverordnung, EnFV)"
 short: "EnFV"
 lang: "de"
-version: "2025-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/766/20250301/de/xml/fedlex-data-admin-ch-eli-cc-2017-766-20250301-de-xml.xml"
+version: "2025-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/766/20250701/de/xml/fedlex-data-admin-ch-eli-cc-2017-766-20250701-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Förderung der Produktion von Elektrizität <br>aus erne
 
 (Energieförderungsverordnung, EnFV)
 
-vom 1. November 2017 (Stand am 1. März 2025)
+vom 1. November 2017 (Stand am 1. Juli 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -869,7 +869,7 @@ Die Vollzugsstelle widerruft die Zusicherung nach Artikel 30*e*<sup>novies</sup>
 
 ###### Art. 32[^44] Bewilligung des früheren Baubeginns
 
-Das BFE kann den früheren Baubeginn bei Wasserkraft-, Biomasse- und Geothermieanlagen bewilligen, wenn es mit schwerwiegenden Nachteilen verbunden wäre, die Zusicherung dem Grundsatz nach abzuwarten. Die Bewilligung gibt keinen Anspruch auf einen Investitionsbeitrag.
+Die zuständige Behörde kann den früheren Baubeginn bei Wasserkraft-, Biomasse- und Geothermieanlagen bewilligen, wenn es mit schwerwiegenden Nachteilen verbunden wäre, die Zusicherung dem Grundsatz nach abzuwarten. Die Bewilligung gibt keinen Anspruch auf einen Investitionsbeitrag.
 
 ###### Art. 33[^45] Anforderungen an den Betrieb und die Betriebstüchtigkeit der Anlage
 
@@ -1353,8 +1353,8 @@ Ob die Erweiterung oder die Erneuerung einer Wasserkraftanlage erheblich ist, be
 
 In den folgenden Fällen beträgt der Investitionsbeitrag 60 Prozent der anrechenbaren Investitionskosten:
 
-- a. für Neuanlagen und erhebliche Erweiterungen die unter ein Erheblichkeitskriterium gemäss Artikel 47 Absatz 1 Buchstaben a–c und e fallen, sofern mindestens 50 Prozent der zusätzlichen Produktion im Winterhalbjahr anfallen und diese Winterproduktion mindestens 5 GWh beträgt;
-- b. für erhebliche Erweiterungen, die unter das Erheblichkeitskriterium von Artikel 47 Absatz 1 Buchstabe d fallen.
+- a. für Neuanlagen und erhebliche Erweiterungen, die unter ein Erheblichkeitskriterium gemäss Artikel 30*b*<sup>bis</sup> Absatz 1 Buchstaben a–c und e fallen, sofern mindestens 50 Prozent der zusätzlichen Produktion im Winterhalbjahr anfallen und diese Winterproduktion mindestens 5 GWh beträgt;
+- b. für erhebliche Erweiterungen, die unter das Erheblichkeitskriterium von Artikel 30*b*<sup>bis</sup> Absatz 1 Buchstabe d fallen.[^90]
 
 <sup>3</sup>
 
@@ -1373,7 +1373,7 @@ Für erhebliche Erneuerungen beträgt der Investitionsbeitrag:
 
 ###### Art. 49 Reihenfolge der Berücksichtigung
 
-<sup>1</sup> Massgebend für die Berücksichtigung eines Projekts, mit dem eine Wasserkraftanlage mit einer Leistung von höchstens 10 MW erstellt, erheblich erweitert oder erneuert werden soll, ist das Einreichedatum des Gesuchs.[^90]
+<sup>1</sup> Massgebend für die Berücksichtigung eines Projekts, mit dem eine Wasserkraftanlage mit einer Leistung von höchstens 10 MW erstellt, erheblich erweitert oder erneuert werden soll, ist das Einreichedatum des Gesuchs.[^91]
 
 <sup>2</sup> Können nicht alle am gleichen Tag eingereichten Gesuche berücksichtigt werden, so werden die Projekte zuerst berücksichtigt, die die grösste Mehrproduktion im Verhältnis zum Investitionsbeitrag aufweisen.
 
@@ -1387,9 +1387,9 @@ Für erhebliche Erneuerungen beträgt der Investitionsbeitrag:
 
 ## 3. Abschnitt: Reihenfolge der Berücksichtigung von Wasserkraftanlagen mit einer Leistung von mehr als 10 MW
 
-###### Art. 51[^91] Zur Verfügung stehende Mittel und Stichtage
+###### Art. 51[^92] Zur Verfügung stehende Mittel und Stichtage
 
-<sup>1</sup> Die Mittel, die für Investitionsbeiträge für Wasserkraftanlagen mit einer Leistung von mehr als 10 MW verwendet werden können (Art. 36 Abs. 2 EnV[^92]), werden im Zweijahresrhythmus zugeteilt. Die Zweijahresperiode beginnt am 1. Januar des Jahres, in das ein Stichtag fällt.
+<sup>1</sup> Die Mittel, die für Investitionsbeiträge für Wasserkraftanlagen mit einer Leistung von mehr als 10 MW verwendet werden können (Art. 36 Abs. 2 EnV[^93]), werden im Zweijahresrhythmus zugeteilt. Die Zweijahresperiode beginnt am 1. Januar des Jahres, in das ein Stichtag fällt.
 
 <sup>2</sup> Die Gesuche sind jeweils bis zum zweijährlichen Stichtag einzureichen. Die Stichtage sind jeweils der 30. Juni der geraden Kalenderjahre, letztmals der 30. Juni 2034.
 
@@ -1397,7 +1397,7 @@ Für erhebliche Erneuerungen beträgt der Investitionsbeitrag:
 
 ###### Art. 52 Reihenfolge der Berücksichtigung
 
-<sup>1</sup> Können nicht alle bis zu einem Stichtag eingereichten Gesuche berücksichtigt werden, so werden die Projekte zur Realisierung einer Neuanlage oder einer Erweiterung zuerst berücksichtigt, die die grösste Mehrproduktion im Verhältnis zum Investitionsbeitrag aufweisen. Bei Projekten, die durch bauliche Massnahmen zur Speicherung einer zusätzlichen Menge Energie führen können, wird diese Energiemenge zur Mehrproduktion dazugerechnet.[^93]
+<sup>1</sup> Können nicht alle bis zu einem Stichtag eingereichten Gesuche berücksichtigt werden, so werden die Projekte zur Realisierung einer Neuanlage oder einer Erweiterung zuerst berücksichtigt, die die grösste Mehrproduktion im Verhältnis zum Investitionsbeitrag aufweisen. Bei Projekten, die durch bauliche Massnahmen zur Speicherung einer zusätzlichen Menge Energie führen können, wird diese Energiemenge zur Mehrproduktion dazugerechnet.[^94]
 
 <sup>2</sup> Berücksichtigt werden alle Gesuche, die vollständig mit den für die Zweijahresperiode zur Verfügung stehenden Mitteln finanziert werden können.
 
@@ -1425,13 +1425,13 @@ Für erhebliche Erneuerungen beträgt der Investitionsbeitrag:
 
 Ergibt die Prüfung des Gesuchs, dass die Anspruchsvoraussetzungen erfüllt sind, und stehen Mittel zur Berücksichtigung des Gesuchs zur Verfügung, so sichert das BFE den Investitionsbeitrag dem Grundsatz nach zu und setzt Folgendes fest:
 
-- a.[^94] die Höhe des Investitionsbeitrags in Prozent der anrechenbaren Investitionskosten;
+- a.[^95] die Höhe des Investitionsbeitrags in Prozent der anrechenbaren Investitionskosten;
 - b. den Höchstbetrag, den der Investitionsbeitrag nicht überschreiten darf;
 - c. bis wann spätestens mit dem Bau zu beginnen ist;
 - d. den Zahlungsplan gemäss Artikel 60;
 - e. die Frist, innerhalb der die Anlage in Betrieb zu nehmen ist.
 
-###### Art. 55[^95] Inbetriebnahmemeldung
+###### Art. 55[^96] Inbetriebnahmemeldung
 
 Die Pflicht zur Einreichung der Inbetriebnahmemeldung richtet sich nach Artikel 30*b*<sup>decies</sup> Absätze 1 und 2.
 
@@ -1457,7 +1457,7 @@ Das BFE kann die Fristen für die Inbetriebnahme und für das Einreichen der Bau
 
 Nach dem fünften vollen Betriebsjahr ist dem BFE die jährliche Nettoproduktion seit der Inbetriebnahme zu melden.
 
-###### Art. 59[^96] Definitive Festsetzung des Investitionsbeitrags
+###### Art. 59[^97] Definitive Festsetzung des Investitionsbeitrags
 
 Sind die Anspruchsvoraussetzungen zum Zeitpunkt der Meldung der Nettoproduktion noch erfüllt, so setzt das BFE den Investitionsbeitrag anhand der tatsächlich angefallenen Investitionskosten definitiv fest.
 
@@ -1488,40 +1488,40 @@ Für die Berechnung des Investitionsbeitrags sind insbesondere die Erstellungs-,
 
 <sup>3</sup> Eigenleistungen des Betreibers wie eigene Planungs- oder Bauleistungen sind nur anrechenbar, wenn sie üblich sind und mittels detailliertem Arbeitsrapport nachgewiesen werden können.
 
-<sup>4</sup> Werden während der Konzessionsdauer Investitionen in die Erneuerung, die Erweiterung oder den Ersatz einer bestehenden Anlage getätigt und ist die verbleibende Konzessionsrestdauer der Anlage kleiner als die mittlere, investitionsgewichtete Nutzungsdauer der massgebenden Anlageteile, so sind die anrechenbaren Investitionskosten im Verhältnis der Konzessionsrestdauer zur investitionsgewichteten Nutzungsdauer mit einem jährlichen Diskontierungssatz in der Höhe des kalkulatorischen Zinssatzes zu berücksichtigen. Dies gilt nicht, wenn eine Vereinbarung über eine Restwertentschädigung vorliegt, die einen allfälligen Investitionsbeitrag angemessen berücksichtigt.[^97]
+<sup>4</sup> Werden während der Konzessionsdauer Investitionen in die Erneuerung, die Erweiterung oder den Ersatz einer bestehenden Anlage getätigt und ist die verbleibende Konzessionsrestdauer der Anlage kleiner als die mittlere, investitionsgewichtete Nutzungsdauer der massgebenden Anlageteile, so sind die anrechenbaren Investitionskosten im Verhältnis der Konzessionsrestdauer zur investitionsgewichteten Nutzungsdauer mit einem jährlichen Diskontierungssatz in der Höhe des kalkulatorischen Zinssatzes zu berücksichtigen. Dies gilt nicht, wenn eine Vereinbarung über eine Restwertentschädigung vorliegt, die einen allfälligen Investitionsbeitrag angemessen berücksichtigt.[^98]
 
-###### Art. 62[^98] Nicht anrechenbare Kosten
+###### Art. 62[^99] Nicht anrechenbare Kosten
 
 <sup>1</sup>
 
 Nicht anrechenbar sind insbesondere Kosten:
 
 - a. die im Zusammenhang mit Anlagenteilen entstehen, die dem Umwälzbetrieb dienen;
-- b.[^99] die anderweitig vergütet werden, namentlich die Kosten für Massnahmen nach Artikel 83*a* GSchG[^100] und Artikel 10 BGF[^101];
-- c.[^102]
+- b.[^100] die anderweitig vergütet werden, namentlich die Kosten für Massnahmen nach Artikel 83*a* GSchG[^101] und Artikel 10 BGF[^102];
+- c.[^103]
   für folgende Anlagenteile, für die keine Zusicherung dem Grundsatz nach oder keine Bewilligung des früheren Baubeginns nach Artikel 32 erteilt wurde:
   - 1. Anlagenteile von Nebennutzungsanlagen, die primär der Hauptnutzung dienen,
   - 2. Anlagenteile von Nebennutzungsanlagen, die nicht der Hauptnutzung dienen, die gleichzeitig mit den Teilen für die Hauptnutzung erstellt werden und die auf die Produktion von Elektrizität ausgerichtet sind.
 
 <sup>2</sup> Dient ein Anlagenteil nicht ausschliesslich dem Umwälzbetrieb, so können nur die Kosten nicht angerechnet werden, die auf den Umwälzbetrieb entfallen.
 
-###### Art. 63[^103] Berechnung der ungedeckten Kosten und des Investitionsbeitrags im Einzelfall
+###### Art. 63[^104] Berechnung der ungedeckten Kosten und des Investitionsbeitrags im Einzelfall
 
 <sup>1</sup> Gibt es Anhaltspunkte, dass bei einer Anlage keine ungedeckten Kosten (Art. 29 Abs. 3 Bst. b<sup>bis</sup> EnG) vorliegen, so ist gemäss Anhang 4 zu berechnen, ob ungedeckte Kosten vorliegen.
 
 <sup>2</sup> Übersteigt der Investitionsbeitrag die ungedeckten Kosten, so wird er entsprechend gekürzt.
 
-<sup>3</sup> Die gesuchstellende Person hat die aktuelle unternehmensinterne Wirtschaftlichkeitsrechnung für das Projekt beim BFE einzureichen.[^104]
+<sup>3</sup> Die gesuchstellende Person hat die aktuelle unternehmensinterne Wirtschaftlichkeitsrechnung für das Projekt beim BFE einzureichen.[^105]
 
-###### Art. 64–66[^105]
+###### Art. 64–66[^106]
 
 # 6. Kapitel: Investitionsbeitrag für Biomasseanlagen
 
 ## 1. Abschnitt: Anspruchsvoraussetzungen
 
-###### Art. 67[^106]
+###### Art. 67[^107]
 
-###### Art. 68[^107] Erheblichkeit der Erweiterung oder Erneuerung
+###### Art. 68[^108] Erheblichkeit der Erweiterung oder Erneuerung
 
 <sup>1</sup> Ob die Erweiterung oder Erneuerung einer Biogasanlage oder eines Holzkraftwerks erheblich ist, bestimmt sich nach Artikel 30*e*<sup>ter</sup>.
 
@@ -1541,15 +1541,15 @@ Die Erneuerung einer anderen Biomasseanlage ist erheblich, wenn die anrechenbare
 
 <sup>2</sup> Bei erheblichen Erneuerungen muss die Anlage nach der Erneuerung mindestens gleich viel Elektrizität produzieren wie vorher.
 
-## 2. Abschnitt:[^108] Investitionsbeitrag
+## 2. Abschnitt:[^109] Investitionsbeitrag
 
-###### Art. 70[^109] Ansätze
+###### Art. 70[^110] Ansätze
 
 <sup>1</sup> Der Investitionsbeitrag für KVA sowie für Schlammverbrennungs- und Deponiegasanlagen wird einzelfallweise bestimmt und beträgt 20 Prozent der anrechenbaren Investitionskosten.
 
 <sup>2</sup> Der Investitionsbeitrag für Biogasanlagen, Holzkraftwerke und Klärgasanlagen wird nach dem Referenzanlagenprinzip gestützt auf die Ansätze in Anhang 2.3 bestimmt.
 
-###### Art. 71[^110] Höchstbeitrag
+###### Art. 71[^111] Höchstbeitrag
 
 Der Investitionsbeitrag darf die folgenden Beträge nicht überschreiten:
 
@@ -1574,7 +1574,7 @@ Der Investitionsbeitrag darf die folgenden Beträge nicht überschreiten:
 
 <sup>3</sup> Stehen wieder Mittel zur Verfügung, so werden die Projekte entsprechend dem Einreichedatum des Gesuchs berücksichtigt.
 
-## 4. Abschnitt: Gesuchsverfahren für KVA sowie für Schlammverbrennungs- und Deponiegasanlagen[^111]
+## 4. Abschnitt: Gesuchsverfahren für KVA sowie für Schlammverbrennungs- und Deponiegasanlagen[^112]
 
 ###### Art. 74 Gesuch
 
@@ -1588,7 +1588,7 @@ Der Investitionsbeitrag darf die folgenden Beträge nicht überschreiten:
 
 Ergibt die Prüfung des Gesuchs, dass die Anspruchsvoraussetzungen erfüllt sind, und stehen Mittel zur Berücksichtigung des Gesuchs zur Verfügung, so sichert das BFE den Investitionsbeitrag dem Grundsatz nach zu und setzt Folgendes fest:
 
-- a.[^112] die Höhe des Investitionsbeitrags in Prozent der anrechenbaren Investitionskosten;
+- a.[^113] die Höhe des Investitionsbeitrags in Prozent der anrechenbaren Investitionskosten;
 - b. den Höchstbetrag, den der Investitionsbeitrag nicht überschreiten darf;
 - c. bis wann spätestens mit dem Bau zu beginnen ist;
 - d. den Zahlungsplan gemäss Artikel 80;
@@ -1614,7 +1614,7 @@ Diese muss folgende Angaben und Unterlagen enthalten:
 
 Die Erstreckung der Fristen für die Inbetriebnahme und das Einreichen der Bauabschlussmeldung richtet sich sinngemäss nach Artikel 57.
 
-###### Art. 79[^113] Definitive Festsetzung des Investitionsbeitrags
+###### Art. 79[^114] Definitive Festsetzung des Investitionsbeitrags
 
 Sind die Anspruchsvoraussetzungen zum Zeitpunkt der Bauabschlussmeldung noch erfüllt, so setzt das BFE den Investitionsbeitrag anhand der tatsächlich angefallenen Investitionskosten definitiv fest.
 
@@ -1628,7 +1628,7 @@ Sind die Anspruchsvoraussetzungen zum Zeitpunkt der Bauabschlussmeldung noch erf
 
 <sup>4</sup> Die letzte Tranche darf erst nach der definitiven Festsetzung des Investitionsbeitrags ausbezahlt werden. Bis dahin dürfen maximal 80 Prozent des in der Zusicherung nach Artikel 75 festgesetzten Höchstbetrags ausbezahlt werden.
 
-## 4a. Abschnitt:[^114] Gesuchsverfahren für Biogasanlagen, Holzkraftwerke und Klärgasanlagen
+## 4a. Abschnitt:[^115] Gesuchsverfahren für Biogasanlagen, Holzkraftwerke und Klärgasanlagen
 
 ###### Art. 80a Gesuch
 
@@ -1679,9 +1679,9 @@ Der Investitionsbeitrag wird in drei Tranchen ausbezahlt:
 - b. 30 Prozent des Höchstbetrags nach Artikel 80*b* Buchstabe c: nach Einreichen der Inbetriebnahmemeldung;
 - c. Differenz der Summe der Beträge nach den Buchstaben a und b zum definitiven Investitionsbeitrag: nach Eintritt der Rechtskraft der definitiven Festsetzung des Investitionsbeitrags.
 
-## 5. Abschnitt: Bemessungskriterien für KVA sowie für Schlammverbrennungs- und Deponiegasanlagen[^115]
+## 5. Abschnitt: Bemessungskriterien für KVA sowie für Schlammverbrennungs- und Deponiegasanlagen[^116]
 
-###### Art. 81[^116] Anrechenbare Investitionskosten
+###### Art. 81[^117] Anrechenbare Investitionskosten
 
 Anrechenbar sind die Investitionskosten nach Artikel 61.
 
@@ -1689,29 +1689,29 @@ Anrechenbar sind die Investitionskosten nach Artikel 61.
 
 Nicht anrechenbar sind insbesondere Kosten:
 
-- a.[^117] …
+- a.[^118] …
 - b. für Anlagenteile zur thermischen Behandlung von Abfällen;
 - c. für Anlagenteile zur Behandlung von Abwässern;
 - d. für Anlagenteile zur Aufbereitung von Brennstoffen oder für den Betrieb eines Fernwärmenetzes.
 
-###### Art. 83[^118] Berechnung der ungedeckten Kosten und des Investitionsbeitrags im Einzelfall
+###### Art. 83[^119] Berechnung der ungedeckten Kosten und des Investitionsbeitrags im Einzelfall
 
 <sup>1</sup> Gibt es Anhaltspunkte, dass bei einer Anlage keine ungedeckten Kosten (Art. 29 Abs. 3 Bst. b<sup>bis</sup> EnG) vorliegen, so ist gemäss Anhang 4 zu berechnen, ob ungedeckte Kosten vorliegen.
 
 <sup>2</sup> Übersteigt der Investitionsbeitrag die ungedeckten Kosten, so wird er entsprechend gekürzt.
 
-<sup>3</sup> Das BFE stellt die nötigen Grundlagen und Formulare für die Berechnung der ungedeckten Kosten zur Verfügung.[^119]
+<sup>3</sup> Das BFE stellt die nötigen Grundlagen und Formulare für die Berechnung der ungedeckten Kosten zur Verfügung.[^120]
 
-## 5a. Abschnitt: Bemessungskriterien für Biogasanlagen, Holzkraftwerke und Klärgasanlagen[^120]
+## 5a. Abschnitt: Bemessungskriterien für Biogasanlagen, Holzkraftwerke und Klärgasanlagen[^121]
 
-###### Art. 84[^121] Anteil der Anlagenleistung, für den bei erheblichen Erweiterungen und Erneuerungen ein Investitionsbeitrag gewährt wird
+###### Art. 84[^122] Anteil der Anlagenleistung, für den bei erheblichen Erweiterungen und Erneuerungen ein Investitionsbeitrag gewährt wird
 
 Bei erheblichen Erweiterungen und Erneuerungen wird der Anteil der Anlagenleistung nach der Erweiterung oder Erneuerung, für den ein Investitionsbeitrag gewährt wird, wie folgt bestimmt:
 
 - a. bei erheblichen Erweiterungen: aus dem Verhältnis der Leistungssteigerung, die aufgrund der Erweiterung zu erwarten ist, zur Gesamtleistung nach der Erweiterung;
 - b. bei erheblichen Erneuerungen: aus dem Verhältnis der anrechenbaren Investitionskosten, die aufgrund der Erneuerung anfallen, zu den Investitionskosten für eine neue Referenzanlage.
 
-###### Art. 85[^122] Berechnung des Investitionsbeitrags
+###### Art. 85[^123] Berechnung des Investitionsbeitrags
 
 <sup>1</sup>
 
@@ -1728,13 +1728,13 @@ Der Investitionsbeitrag berechnet sich wie folgt:
 
 <sup>5</sup> Bei Biogas- und Klärgasanlagen ist die äquivalente Leistung massgebend.
 
-###### Art. 86 und 87[^123]
+###### Art. 86 und 87[^124]
 
-# 6a. Kapitel:[^124] Investitionsbeitrag für Windenergieanlagen
+# 6a. Kapitel:[^125] Investitionsbeitrag für Windenergieanlagen
 
 ## 1. Abschnitt: Ansatz
 
-###### Art. 87a[^125]
+###### Art. 87a[^126]
 
 <sup>1</sup> Der Investitionsbeitrag für Windenergieanlagen wird anhand des Referenzanlagenprinzips bestimmt.
 
@@ -1752,7 +1752,7 @@ Der Investitionsbeitrag berechnet sich wie folgt:
 
 <sup>1</sup> Reichen die Mittel nicht für eine sofortige Berücksichtigung aus, so werden die Projekte in eine Warteliste aufgenommen, es sei denn, sie erfüllen die Anspruchsvoraussetzungen offensichtlich nicht.
 
-<sup>2</sup> Die Vollzugsstelle teilt der gesuchstellenden Person mit, dass ihr Projekt in die Warteliste aufgenommen wurde.[^126]
+<sup>2</sup> Die Vollzugsstelle teilt der gesuchstellenden Person mit, dass ihr Projekt in die Warteliste aufgenommen wurde.[^127]
 
 <sup>3</sup> Stehen wieder Mittel zur Verfügung, so werden die Projekte entsprechend dem Einreichedatum des Gesuchs berücksichtigt.
 
@@ -1760,37 +1760,32 @@ Der Investitionsbeitrag berechnet sich wie folgt:
 
 ###### Art. 87d Gesuch
 
-<sup>1</sup> Das Gesuch um einen Investitionsbeitrag ist bei der Vollzugsstelle einzureichen.[^127]
+<sup>1</sup> Das Gesuch um einen Investitionsbeitrag ist bei der Vollzugsstelle einzureichen.[^128]
 
 <sup>2</sup> Es kann erst gestellt werden, wenn die Resultate von Windmessungen für den Standort einer neuen Anlage oder die Betriebsdaten bestehender Windenergieanlagen und ein Gutachten zum Energieertrag am Standort der Windenergieanlage vorliegen. Die Messungen und das Ertragsgutachten müssen die Mindestanforderungen nach Anhang 2.4 erfüllen.
 
 <sup>3</sup> Das Gesuch hat sämtliche Angaben und Unterlagen nach Anhang 2.4 zu enthalten.
 
-###### Art. 87e[^128] Zusicherung dem Grundsatz nach
+###### Art. 87e[^129] Zusicherung dem Grundsatz nach
 
 Sind die Anspruchsvoraussetzungen voraussichtlich erfüllt und stehen genügend Mittel zur Verfügung, so sichert die Vollzugsstelle den Investitionsbeitrag dem Grundsatz nach zu und setzt Folgendes fest:
 
 - a. die voraussichtliche Höhe des Investitionsbeitrags aufgrund der geplanten Anlagenleistung;
 - b. den Höchstbetrag, den der Investitionsbeitrag nicht überschreiten darf; er entspricht dem nach Buchsstabe a festgesetzten Betrag.
 
-###### Art. 87f[^129] Projektfortschrittsmeldung, Inbetriebnahme, Fristerstreckung und Meldepflichten
+###### Art. 87f[^130] Projektfortschrittsmeldung, Inbetriebnahme, Fristerstreckung und Meldepflichten
 
 <sup>1</sup> Die gesuchstellende Person muss nach Eröffnung der Verfügung nach Artikel 87*e* eine Projektfortschrittsmeldung einreichen und die Anlage in Betrieb nehmen.
 
 <sup>2</sup> Die Fristen, die Projektfortschrittsmeldung, die Inbetriebnahme, die Fristerstreckung und die Meldepflichten richten sich nach Artikel 30*d*<sup>septies</sup>.
 
-###### Art. 87g[^130] Aktualisierung der Zusicherung dem Grundsatz nach
+###### Art. 87g[^131] Aktualisierung der Zusicherung dem Grundsatz nach
 
 <sup>1</sup> Nach dem Einreichen der Projektfortschrittsmeldung werden die voraussichtliche Höhe des Investitionsbeitrags und der Höchstbetrag, die in der Zusicherung dem Grundsatz nach festgesetzt wurden, aufgrund der gemäss der rechtskräftigen Baubewilligung geplanten Anlagenleistung neu festgesetzt.
 
 <sup>2</sup> Die Beträge, die in der Zusicherung dem Grundsatz nach festgesetzt wurden, dürfen nicht überschritten werden.
 
-###### Art. 87h Erstrecken der Inbetriebnahmefrist[^131]
-
-Die Vollzugsstelle kann die Frist für die Inbetriebnahme auf Gesuch des Antragstellers erstrecken, wenn:[^132]
-
-- a. die Frist aus Gründen, für die der Antragsteller nicht einzustehen hat, nicht eingehalten werden kann; und
-- b. das Gesuch vor Ablauf der Frist eingereicht wird.
+###### Art. 87h[^132]
 
 ###### Art. 87i[^133] Definitive Festsetzung des Investitionsbeitrags
 
@@ -2760,7 +2755,7 @@ Anhang 1.5
   - e. Textilien;
   - f. Deponiegas;
   - g. Klärgas, Rohschlamm aus ARA;
-  - h. biogene Treib- und Brennstoffe, für die bereits der ökologische Mehrwert mit Bescheinigungen nach der CO<sub>2</sub>-Gesetzgebung abgegolten wurde, mit Ausnahme von in Blockheizkraftwerken verwendetem biogenem Zündöl.
+  - h. erneuerbare Treib- und Brennstoffe, für die bereits der ökologische Mehrwert mit Bescheinigungen nach der CO<sub>2</sub>-Gesetzgebung abgegolten wurde, mit Ausnahme von in Blockheizkraftwerken verwendetem biogenem Zündöl.
 - 2.1.3 Die Beurteilungsperiode für die allgemeinen Anforderungen beträgt drei Monate.
 - 2.2 Energetische Mindestanforderungen
 - 2.2.1 Die energetischen Mindestanforderungen sind spätestens ab Beginn des dritten vollen Kalenderjahrs nach der Inbetriebnahme einzuhalten.
@@ -2787,10 +2782,10 @@ Anhang 1.5
 
 - 2.3 Ökologische Mindestanforderungen
 - 2.3.1 Die Beurteilungsperiode für die ökologischen Mindestanforderungen beträgt drei Monate.
-- 2.3.2 Biogene Treibstoffe haben die Anforderungen zu erfüllen, die zu einer Steuererleichterung für biogene Treibstoffe gemäss Artikel 12*b* des Mineralölsteuergesetzes vom 21. Juni 1996[^175] berechtigen würden.
-- 2.3.3 Wird ein biogener Treibstoff hergestellt und direkt vor Ort zur Elektrizitätsproduktion eingesetzt, so muss bei der Inbetriebnahme der Anlage eine Bewilligung als Produktionsbetrieb mit Anrecht auf Steuererleichterung von der Oberzolldirektion vorliegen.
-- 2.3.4 Werden biogene Treibstoffe für den Antrieb einer Elektrizitätsproduktionsanlage eingesetzt, so muss im Zeitpunkt der Treibstoffannahme für jeden einzusetzenden Treibstoff eine Nachweisnummer der Oberzolldirektion vorliegen.
-- 2.3.5 Wird biogenes Gas aus dem Erdgasnetz bezogen, so gelten die ökologischen Mindestanforderungen als erfüllt, wenn der Gaslieferant nachweist, dass die bezogene Gasmenge aus dem Erdgasnetz entnommen und vollumfänglich als Biogas aus der von der Gasbranche eingesetzten Clearingstelle ausgebucht worden ist.
+- 2.3.2 Erneuerbare Treibstoffe haben die Anforderungen zu erfüllen, die zu einer Steuererleichterung für erneuerbare Treibstoffe gemäss Artikel 12*b* des Mineralölsteuergesetzes vom 21. Juni 1996[^175] berechtigen würden.
+- 2.3.3 Wird ein erneuerbarer Treibstoff hergestellt und direkt vor Ort zur Elektrizitätsproduktion eingesetzt, so muss bei der Inbetriebnahme der Anlage eine Bewilligung als Produktionsbetrieb mit Anrecht auf Steuererleichterung vom Bundesamt für Zoll und Grenzsicherheit vorliegen.
+- 2.3.4 Werden erneuerbare Treibstoffe für den Antrieb einer Elektrizitätsproduktionsanlage eingesetzt, so muss im Zeitpunkt der Treibstoffannahme für jeden einzusetzenden Treibstoff eine Nachweisnummer des Bundesamts für Zoll und Grenzsicherheit vorliegen.
+- 2.3.5 Wird biogenes Gas aus dem Erdgasnetz bezogen, so gelten die ökologischen Mindestanforderungen als erfüllt, wenn der Gaslieferant mittels Herkunftsnachweisen belegt, dass die bezogene Gasmenge aus dem Erdgasnetz entnommen wurde.
 
 ## 3 Vergütungssatz
 
@@ -3025,7 +3020,7 @@ Anhang 2.1
   - b. Abnahmeprotokoll mit detaillierter Beschreibung oder Sicherheitsnachweis nach Artikel 37 NIV inklusive Mess- und Prüfprotokolle;
   - c. allfällige Änderungen gegenüber den im Gesuch gemachten Angaben;
   - d. Beglaubigung der Anlagedaten gemäss Artikel 2 Absatz 2 HKSV;
-  - e. für integrierte Anlagen, die bis zum 31. Dezember 2012 in Betrieb genommen wurden: Fotos, die den Solarstromgenerator während des Baus und nach der Fertigstellung zeigen und aus denen ersichtlich wird, dass eine integrierte Anlage nach Artikel 6 vorliegt;
+  - e. für integrierte Anlagen, die bis zum 31. Dezember 2012 oder ab dem 1. April 2025 in Betrieb genommen wurden: Fotos, die den Solarstromgenerator während des Baus und nach der Fertigstellung zeigen und aus denen ersichtlich wird, dass eine integrierte Anlage nach Artikel 6 vorliegt;
   - f. für Anlagen, für die der Parkflächenbonus beantragt wird: Fotos, aus denen ersichtlich wird, dass es sich um eine Anlage über einem dauerhaften, bisher unüberdachten Parkplatzareal handelt.
 
 ## 5 Gesuch und Inbetriebnahmemeldung für Anlagen nach Artikel 71a EnG
@@ -3392,8 +3387,6 @@ Anhang 2.4
 | II | 1500 |
 | III | 1650 |
 
-- [tab]
-
 Anhang 2.5
 
 (Art. 87*r* und 87*t*)
@@ -3522,7 +3515,10 @@ Anhang 2.5
   Die Geodaten dürfen genutzt werden:
   - a. vom swisstopo gemäss den Zielsetzungen des Geoinformationsgesetzes vom 5. Oktober 2007[^179] und der Landesgeologieverordnung vom 21. Mai 2008[^180];
   - b. von den Standortkantonen gemäss den jeweiligen kantonalen Regelungen.
-- 5.3 swisstopo stellt die primären und die prozessierten primären Geodaten innert 24 Monaten nach Abschluss der Prospektion und innert 12 Monaten nach Abschluss der Erschliessung der Öffentlichkeit zur Verfügung.
+- 5.3
+  Das swisstopo stellt die primären und die prozessierten primären Geodaten nach Ablauf der nachfolgend aufgeführten Fristen ab der Erhebung der Öffentlichkeit zur Verfügung:
+  - a. bei Prospektion: 24 Monate;
+  - b. bei Erschliessung: 12 Monate.
 
 Anhang 2.6
 
@@ -3561,7 +3557,6 @@ Anhang 2.6
   - g. Projektbeschrieb, der aufzeigt, dass sämtliche Voraussetzungen für die Ausrichtung eines Investitionsbeitrags erfüllt werden;
   - h. detaillierte Terminpläne und Kostenschätzungen mit Abweichungen von höchstens 20 Prozent;
   - i. Finanzierungsnachweis für die Bau-, Betriebs- und Rückbauphasen.
-  - [tab]
 
 Anhang 3
 
@@ -3721,7 +3716,7 @@ Anhang 5
 - 3.6 Bonus für Wärmenutzung
 - 3.6.1
   Der Bonus für die Nutzung von Wärme aus Biogasanlagen wird gewährt, wenn während einem Kalenderjahr:
-  - a. bei Anlagen, die die Voraussetzungen für den Bonus nach Ziffer 3.4 erfüllen: mindestens 25 Prozent der Nettowärme extern genutzt wird;
+  - a. bei Anlagen, die die Voraussetzungen für den Bonus nach Ziffer 3.4 oder 3.5 erfüllen: mindestens 25 Prozent der Nettowärme extern genutzt wird;
   - b. bei allen anderen Anlagen: mindestens 30 Prozent der Nettowärme extern genutzt wird.
 - 3.6.2 Der Bonus für Wärmenutzung ist kumulierbar mit den Boni für landwirtschaftliche Biomasse nach den Ziffern 3.4 und 3.5.
 - 3.6.3 Der Satz für den Bonus für Wärmenutzung beträgt je Leistungsklasse:
@@ -3758,7 +3753,6 @@ Anhang 5
   - b. allfällige Änderungen gegenüber Ziffer 5.1, sofern die Anlage bei Gesuchseinreichung noch nicht in Betrieb war;
   - c. Abnahmeprotokoll mit detaillierter Beschreibung oder Sicherheitsnachweis nach Artikel 37 NIV[^182] inklusive Mess- und Prüfprotokollen;
   - d. Beglaubigung der Anlagedaten gemäss Artikel 2 Absatz 2 HKSV[^183].
-  - [tab]
 
 Anhang 6.1
 
@@ -4127,8 +4121,6 @@ Anhang 6.3
   - g. Brutto-Elektrizitäts- und Wärmeproduktion in kWh pro Kalenderjahr vor und nach der Investition;
   - h. Netto-Elektrizitäts- und Wärmeproduktion sowie extern genutzte Wärme pro Kalenderjahr vor und nach der Investition;
   - i. geplantes Inbetriebnahmedatum.
-  - [tab]
-  - [tab]
 
 [^1]: SR 730.0
 [^2]: SR 730.01
@@ -4173,7 +4165,7 @@ Anhang 6.3
 [^41]: Fassung gemäss Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 708).
 [^42]: Fassung gemäss Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 708).
 [^43]: Eingefügt durch Ziff. I der V vom 25. Nov. 2020 (AS 2020 6129). Fassung gemäss Ziff. I der V vom 29. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 764).
-[^44]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 771).
+[^44]: Fassung gemäss Ziff. I der V vom 21. Mai 2025, in Kraft seit 1. Juli 2025 (AS 2025 383).
 [^45]: Fassung gemäss Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 708).
 [^46]: Fassung gemäss Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 708).
 [^47]: SR 616.1
@@ -4219,49 +4211,49 @@ Anhang 6.3
 [^87]: Eingefügt durch Ziff. I der V vom 17. März 2023, in Kraft seit 1. April 2023 (AS 2023 144).
 [^88]: Fassung gemäss Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 708).
 [^89]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 771).
-[^90]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 771).
-[^91]: Fassung gemäss Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 708).
-[^92]: SR 730.01
-[^93]: Fassung gemäss Ziff. I der V vom 23. Okt. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3479).
-[^94]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 771).
-[^95]: Fassung gemäss Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 708).
-[^96]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 771).
-[^97]: Eingefügt durch Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 771).
-[^98]: Fassung gemäss Ziff. I der V vom 27. Febr. 2019, in Kraft seit 1. April 2019 (AS 2019 923).
-[^99]: Fassung gemäss Ziff. I der V vom 24. Mai 2023, in Kraft seit 1. Juli 2023 (AS 2023 275).
-[^100]: SR 814.20
-[^101]: SR 923.0
-[^102]: Eingefügt durch Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 708).
-[^103]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 771).
-[^104]: Eingefügt durch Ziff. I der V vom 29. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 764).
-[^105]: Aufgehoben durch Ziff. I der V vom 23. Nov. 2022, mit Wirkung seit 1. Jan. 2023 (AS 2022 771).
-[^106]: Aufgehoben durch Ziff. I der V vom 20. Nov. 2024, mit Wirkung seit 1. Jan. 2025 (AS 2024 708).
-[^107]: Fassung gemäss Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 708).
-[^108]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 771).
-[^109]: Fassung gemäss Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 708).
+[^90]: Fassung gemäss Ziff. I der V vom 21. Mai 2025, in Kraft seit 1. Juli 2025 (AS 2025 383).
+[^91]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 771).
+[^92]: Fassung gemäss Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 708).
+[^93]: SR 730.01
+[^94]: Fassung gemäss Ziff. I der V vom 23. Okt. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3479).
+[^95]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 771).
+[^96]: Fassung gemäss Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 708).
+[^97]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 771).
+[^98]: Eingefügt durch Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 771).
+[^99]: Fassung gemäss Ziff. I der V vom 27. Febr. 2019, in Kraft seit 1. April 2019 (AS 2019 923).
+[^100]: Fassung gemäss Ziff. I der V vom 24. Mai 2023, in Kraft seit 1. Juli 2023 (AS 2023 275).
+[^101]: SR 814.20
+[^102]: SR 923.0
+[^103]: Eingefügt durch Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 708).
+[^104]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 771).
+[^105]: Eingefügt durch Ziff. I der V vom 29. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 764).
+[^106]: Aufgehoben durch Ziff. I der V vom 23. Nov. 2022, mit Wirkung seit 1. Jan. 2023 (AS 2022 771).
+[^107]: Aufgehoben durch Ziff. I der V vom 20. Nov. 2024, mit Wirkung seit 1. Jan. 2025 (AS 2024 708).
+[^108]: Fassung gemäss Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 708).
+[^109]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 771).
 [^110]: Fassung gemäss Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 708).
 [^111]: Fassung gemäss Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 708).
-[^112]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 771).
+[^112]: Fassung gemäss Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 708).
 [^113]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 771).
-[^114]: Eingefügt durch Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 708).
-[^115]: Fassung gemäss Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 708).
-[^116]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 771).
-[^117]: Aufgehoben durch Ziff. I der V vom 27. Febr. 2019, mit Wirkung seit 1. April 2019 (AS 2019 923).
-[^118]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 771).
-[^119]: Eingefügt durch Ziff. I der V vom 29. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 764).
-[^120]: Eingefügt durch Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 708).
-[^121]: Fassung gemäss Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 708).
+[^114]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 771).
+[^115]: Eingefügt durch Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 708).
+[^116]: Fassung gemäss Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 708).
+[^117]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 771).
+[^118]: Aufgehoben durch Ziff. I der V vom 27. Febr. 2019, mit Wirkung seit 1. April 2019 (AS 2019 923).
+[^119]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 771).
+[^120]: Eingefügt durch Ziff. I der V vom 29. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 764).
+[^121]: Eingefügt durch Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 708).
 [^122]: Fassung gemäss Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 708).
-[^123]: Aufgehoben durch Ziff. I der V vom 23. Nov. 2022, mit Wirkung seit 1. Jan. 2023 (AS 2022 771).
-[^124]: Eingefügt durch Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 771).
-[^125]: Fassung gemäss Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 708).
+[^123]: Fassung gemäss Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 708).
+[^124]: Aufgehoben durch Ziff. I der V vom 23. Nov. 2022, mit Wirkung seit 1. Jan. 2023 (AS 2022 771).
+[^125]: Eingefügt durch Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 771).
 [^126]: Fassung gemäss Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 708).
 [^127]: Fassung gemäss Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 708).
 [^128]: Fassung gemäss Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 708).
 [^129]: Fassung gemäss Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 708).
 [^130]: Fassung gemäss Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 708).
 [^131]: Fassung gemäss Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 708).
-[^132]: Fassung gemäss Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 708).
+[^132]: Aufgehoben durch Ziff. I der V vom 21. Mai 2025, mit Wirkung seit 1. Juli 2025 (AS 2025 383).
 [^133]: Fassung gemäss Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 708).
 [^134]: Fassung gemäss Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 708).
 [^135]: Fassung gemäss Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 708).
