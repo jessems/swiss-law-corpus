@@ -5,18 +5,20 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/5050_5050_5050"
 title: "Federal Act of 24 March 1995 on the Status and Tasks of the Swiss Federal Institute of Intellectual Property (IPIA)"
 short: "IPIA"
 lang: "en"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/5050_5050_5050/20170101/en/xml/fedlex-data-admin-ch-eli-cc-1995-5050_5050_5050-20170101-en-xml-5.xml"
+version: "2025-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/5050_5050_5050/20250701/en/xml/fedlex-data-admin-ch-eli-cc-1995-5050_5050_5050-20250701-en-xml.xml"
 format: "akn"
 ---
 
 172.010.31
 
+English is not an official language of the Swiss Confederation. This translation is provided for information purposes only and has no legal force.
+
 Federal Act<br>on the Status and Tasks of the <br>Swiss Federal Institute of Intellectual Property
 
 (IPIA)
 
-of 24 March 1995 (Status as of 1 January 2017)
+of 24 March 1995 (Status as of 1 July 2025)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -138,9 +140,17 @@ The IPI’s operating funds shall consist of the fees for its sovereign activiti
 
 ###### Art. 13 Fees for sovereign activities
 
-<sup>1</sup> The IPI shall charge fees in connection with the granting and maintenance of intellectual property rights, the keeping and publication of registers, the granting of authorisations, and the supervision of collective rights management organisations and legally required publications.
+<sup>1</sup>
 
-<sup>2</sup> …[^14]
+The IPI shall charge fees for:
+
+- a. granting and maintaining intellectual property rights;
+- b. keeping and publishing registers;
+- c. granting authorisations to and supervising collective rights management organisations;
+- d. legally required publications; and
+- e. further enforcement measures in accordance with the legislation on intellectual property.[^14]
+
+<sup>2</sup> ...[^15]
 
 <sup>3</sup> The IPI’s fee regulations are subject to approval by the Federal Council.
 
@@ -148,7 +158,7 @@ The IPI’s operating funds shall consist of the fees for its sovereign activiti
 
 Remuneration for services provided by the IPI shall be based on market rates; the IPI shall publish the respective applicable tariffs.
 
-###### Art. 15[^15]
+###### Art. 15[^16]
 
 ###### Art. 16 Reserves
 
@@ -167,23 +177,23 @@ The foregoing is without prejudice to federal legislation on:
 - a. value added tax for remuneration under Article 14;
 - b. withholding tax and stamp duties.
 
-# Section 5 Referendum and Commencement[^16]
+# Section 5 Referendum and Commencement[^17]
 
-###### Art. 18[^17]
+###### Art. 18[^18]
 
-###### Art. 19 …[^18]
+###### Art. 19 ...[^19]
 
 <sup>1</sup> This Act is subject to an optional referendum.
 
 <sup>2</sup> The Federal Council shall determine the commencement date.
 
-Commencement date:[^19] 1 January 1996<br>for Articles 3 and 4 paragraphs 1, 2 and 4: 15 November 1995 <br>for Article 4 paragraph 3 and 13 paragraph 3: 1 January 1997
+Commencement date:[^20] 1 January 1996<br>for Articles 3 and 4 paragraphs 1, 2 and 4: 15 November 1995 <br>for Article 4 paragraph 3 and 13 paragraph 3: 1 January 1997
 
 Annex
 
 # Amendment of current legislation
 
-…[^20]
+...[^21]
 
 [^1]: SR 101
 [^2]: Amended by Annex No 1 of the FA of 21 June 2013, in force since 1 Jan. 2017 (AS 2015 3631; BBl 2009 8533).
@@ -198,10 +208,11 @@ Annex
 [^11]: SR 172.220.1
 [^12]: Second sentence inserted by No I 1 of the FA of 20 June 2003 on the Remuneration and Other Contractual Conditions of Senior Staff and Management Officers of Federal Enterprises and Institutions, in force since 1 Feb. 2004 (AS 2004 297; BBl 2002 7496 7514).
 [^13]: Amended by No I 1 of the FA of 17 June 2005 on the 2004 Budgetary Relief Programme, in force since 1 Jan. 2006 (AS 2005 5427; BBl 2005 759).
-[^14]: Repealed by No I 1 of the FA of 17 June 2005 on the 2004 Budgetary Relief Programme, with effect from 1 Jan. 2006 (AS 2005 5427; BBl 2005 759).
+[^14]: Amended by No I 1 of the FA of 22 Dec. 2023 on the Introduction of a Simplified Procedure for Destroying Small Consignments in Intellectual Property Law, in force since 1 July 2025 (AS 2025 313; BBl 2023 1184).
 [^15]: Repealed by No I 1 of the FA of 17 June 2005 on the 2004 Budgetary Relief Programme, with effect from 1 Jan. 2006 (AS 2005 5427; BBl 2005 759).
-[^16]: Amended by No II 6 of the FA of 20 March 2008 on the Formal Revision of Federal Legislation, in force since 1 Aug. 2008 (AS 2008 3437; BBl 2007 6121).
-[^17]: Repealed by No II 6 of the FA of 20 March 2008 on the Formal Revision of Federal Legislation, with effect from 1 Aug. 2008 (AS 2008 3437; BBl 2007 6121).
+[^16]: Repealed by No I 1 of the FA of 17 June 2005 on the 2004 Budgetary Relief Programme, with effect from 1 Jan. 2006 (AS 2005 5427; BBl 2005 759).
+[^17]: Amended by No II 6 of the FA of 20 March 2008 on the Formal Revision of Federal Legislation, in force since 1 Aug. 2008 (AS 2008 3437; BBl 2007 6121).
 [^18]: Repealed by No II 6 of the FA of 20 March 2008 on the Formal Revision of Federal Legislation, with effect from 1 Aug. 2008 (AS 2008 3437; BBl 2007 6121).
-[^19]: FCD of 25 Oct. 1995.
-[^20]: The amendments can be consulted under AS 1995 5050.
+[^19]: Repealed by No II 6 of the FA of 20 March 2008 on the Formal Revision of Federal Legislation, with effect from 1 Aug. 2008 (AS 2008 3437; BBl 2007 6121).
+[^20]: FCD of 25 Oct. 1995.
+[^21]: The amendments can be consulted under AS 1995 5050.
