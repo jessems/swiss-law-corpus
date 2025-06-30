@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "349.14"
 title: "Arrêté approuvant le règlement du 30 mars 2017 sur l’exécution des peines sous la forme de la semi-détention (Règlement sur la semi-détention)"
 lang: "fr"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/225603/fr"
+version: "2025-07-01"
+source: "https://www.lexfind.ch/tolv/254190/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9723"
 format: "pdf"
 ---
@@ -126,6 +126,43 @@ Le chancelier : Jean-Baptiste Maître
 
 349.14
 
+Arrêté
+approuvant la modification du règlement du 30 mars 2017 sur
+l’exécution des peines sous la forme de la semi-détention
+(Règlement sur la semi-détention)
+du 10 juin 2025
+
+Le Gouvernement de la République et Canton du Jura,
+vu l'arrêté du Parlement du 25 octobre 2006 portant adhésion de la
+République et Canton du Jura au concordat sur l'exécution des peines
+privatives de liberté et des mesures concernant les adultes et les jeunes
+adultes dans les cantons latins1),
+vu l'article 4 du concordat du 10 avril 2006 sur l'exécution des peines
+privatives de liberté et des mesures concernant les adultes et les jeunes
+adultes dans les cantons latins,
+vu l'article 45 de la loi du 2 octobre 2013 sur l’exécution des peines et
+mesures2),
+arrête :
+
+Article premier 1 La modification du 27 mars 2025 du règlement du
+30 mars 2017 sur l’exécution des peines sous la forme de la semi-détention
+(Règlement sur la semi-détention), adoptée par la Conférence latine des
+autorités cantonales compétentes en matière d'exécution des peines et des
+mesures, est approuvée.
+2 L’article 12 du règlement est modifié comme il suit :
+
+…7)
+Art. 2 Le présent arrêté entre en vigueur le 1er juillet 2025.
+Delémont, le 10 juin 2025
+
+AU NOM DU GOUVERNEMENT DE LA
+REPUBLIQUE ET CANTON DU JURA
+Le président : Martial Courtet
+Le chancelier : Jean-Baptiste Maître
+5
+
+349.14
+
 Annexe
 Règlement sur l’exécution des peines sous la forme de la
 semi-détention (Règlement sur la semi-détention)
@@ -163,7 +200,7 @@ continue son activité ou son travail à l’extérieur de l’établissement au
 conditions fixées par l’établissement.
 2 Elle passe ses heures de loisirs et de repos dans l’établissement.
 
-5
+6
 
 349.14
 
@@ -209,7 +246,7 @@ d’occupation ou toute autre occupation structurée sont réputés
 g) des garanties quant au respect des conditions-cadre de la semi-détention
 et du règlement de l’établissement d’exécution.
 
-6
+7
 
 349.14
 
@@ -266,7 +303,7 @@ coopérer et de communiquer, de non-observation des délais, de remise de
 documents incomplets, ainsi qu’en présence de circonstances qui excluent
 d’emblée une forme d’exécution alternative.
 
-7
+8
 
 349.14
 
@@ -317,17 +354,14 @@ b) se rendre sur le lieu d'activité ou de formation du condamné.
 
 une autre autorité.
 
-8
+9
 
 349.14
 
-Autorisation de
-sorties
+Sorties
 
-Art. 12 La personne détenue peut bénéficier des autorisations de sortie
-conformément au règlement du 31 octobre 2013 concernant l’octroi
-d’autorisations de sortie aux personnes condamnées adultes et jeunes
-adultes applicable par analogie.
+Art. 1211) Les sorties sont régies par le règlement du 27 mars 2025
+concernant les sorties12).
 V. Changement des conditions d’admission
 l’autorisation ou pendant l’exécution
 
@@ -360,10 +394,10 @@ Art. 14 L'autorité dont le condamné dépend peut adresser un avertissement
 au condamné qui ne respecte pas les conditions inhérentes au régime de la
 semi-détention ou si, de toute autre manière, il trompe la confiance mise en
 lui, notamment s’il :
-
-
-
-
+−
+−
+−
+−
 
 abuse du temps passé hors de l’établissement d’exécution;
 ne respecte pas les heures d’entrée et de sortie;
@@ -371,7 +405,7 @@ possède ou consomme des produits stupéfiants;
 ne respecte pas une obligation qui lui a été faite (p. ex. de suivre une
 thérapie, de ne pas boire d’alcool, de respecter le règlement de
 l'établissement);
- refuse de payer l’avance ou la participation aux frais.
+− refuse de payer l’avance ou la participation aux frais.
 Révocation du
 régime
 
@@ -380,9 +414,10 @@ son comportement, l'autorité dont il dépend peut révoquer le régime de la
 semi-détention et ordonner, avec effet immédiat, l'exécution du solde de peine
 en régime ordinaire.
 
-9
+10
 
 349.14
+
 2 Dans les cas graves, la révocation peut être ordonnée sans avertissement
 
 préalable.
@@ -431,7 +466,7 @@ Principe
 Art. 20 1 La personne qui bénéficie de ce régime doit payer une participation
 aux frais d'exécution de la peine.
 
-10
+11
 
 349.14
 2 Le montant de cette participation est fixé par la Conférence.
@@ -484,7 +519,7 @@ Art. 23 La personne détenue peut demander à renoncer à poursuivre le
 régime de la semi-détention. Dans ce cas, le solde de la peine est exécuté, en
 principe immédiatement, dans un établissement ouvert ou fermé.
 
-11
+12
 
 349.14
 
@@ -519,16 +554,15 @@ relative à l'exécution des peines sous la forme de la semi-détention.
 latine à adapter par la suite leurs réglementations cantonales relatives à la
 semi-détention.
 3 Le présent règlement entre en vigueur le 1 er janvier 2018.
-4 Il est également applicable aux peines qui ont été
+4 Il est également applicable aux peines qui ont été prononcées avant son
 
-prononcées avant son
 entrée en vigueur, mais dont l'exécution n'a pas encore débuté.
 5 Il est publié sur le site internet de la Conférence et par chaque canton selon
 
 la procédure qui lui est propre.
 Suivent les signatures
 
-12
+13
 
 349.14
 
@@ -548,10 +582,9 @@ la peine prononcée, avec imputation de la détention déjà effectuée.
 depuis le 1er janvier 2023
 10) Nouvelle teneur selon l'article premier, alinéa 3, de l'arrêté du 10 janvier 2023, en vigueur
 depuis le 1er janvier 2023
+11) Nouvelle teneur selon l'article premier, alinéa 2, de l'arrêté du 10 juin 2025, en vigueur
+depuis le 1er juillet 2025
+12) RSJU 349.11
 2)
-
-13
-
-349.14
 
 14
