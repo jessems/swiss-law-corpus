@@ -5,22 +5,22 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/693"
 title: "Ordonnance du 19 septembre 2006 relative au code pénal et au code pénal militaire (O-CP-CPM)"
 short: "O-CP-CPM"
 lang: "fr"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/693/20190101/fr/xml/fedlex-data-admin-ch-eli-cc-2006-693-20190101-fr-xml-7.xml"
+version: "2025-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/693/20250701/fr/xml/fedlex-data-admin-ch-eli-cc-2006-693-20250701-fr-xml-3.xml"
 format: "akn"
 ---
 
 311.01
 
-Ordonnance<br>relative au code pénal et au code pénal militaire
+Ordonnance<br>relative au code pénal, au code pénal militaire <br>et au droit pénal des mineurs
 
-(O-CP-CPM)
+(O-CP-CPM-DPMin)[^1]
 
-du 19 septembre 2006 (État le 1<sup>er</sup> janvier 2019)
+du 19 septembre 2006 (État le 1<sup>er</sup> juillet 2025)
 
 Le Conseil fédéral suisse,
 
-vu l’art. 387, al. 1, let. a, b et e, du code pénal (CP)[^1], <br>vu les art. 34*b*, al. 1, et 47 du code pénal militaire du 13 juin 1927 (CPM)[^2],
+vu l’art. 387, al. 1, let. a, b et e, du code pénal (CP)[^2], <br>vu l’art. 38 du droit pénal des mineurs du 20 juin 2003 (DPMin)[^3], <br>vu les art. 34*b*, al. 1, et 47 du code pénal militaire du 13 juin 1927 (CPM)[^4],[^5]
 
 arrête:
 
@@ -32,8 +32,9 @@ La présente ordonnance règle:
 
 - a. la compétence en matière d’exécution et la prise en charge des frais en cas de prononcé de peines d’ensemble, de révocation du sursis et de réintégration;
 - b. le concours de plusieurs sanctions au sens du CP;
+- b<sup>bis</sup>.[^6] le concours de sanctions au sens du DPMin et du CP;
 - c. le concours, lors de l’exécution, de sanctions prononcées par des autorités de différents cantons;
-- c<sup>bis</sup>.[^3] le début de la durée de l’expulsion;
+- c<sup>bis</sup>.[^7] le début de la durée de l’expulsion;
 - d. les mesures à prendre en cas de prononcé d’une interdiction de conduire ainsi que le montant de la rémunération des détenus et l’utilisation qu’ils peuvent en faire;
 - e. l’application par analogie des présentes dispositions à l’exécution des jugements rendus par les tribunaux militaires ou par le Tribunal pénal fédéral.
 
@@ -47,7 +48,7 @@ La présente ordonnance règle:
 
 ###### Art. 3 Révocationdu sursis et réintégration
 
-<sup>1</sup> Si le sursis dont est assorti une peine (peine pécuniaire, travail d’intérêt général ou peine privative de liberté) est révoqué sans qu’il y ait fixation d’une peine d’ensemble au sens de l’art. 46, al. 1, CP, le canton dont le tribunal a prononcé la peine est compétent pour l’exécution de celle-ci.
+<sup>1</sup> Si le sursis dont est assorti une peine pécuniaire ou une peine privative de liberté est révoqué sans qu’une peine d’ensemble au sens de l’art. 46, al. 1, CP soit fixée, le canton dont le tribunal a prononcé la peine est compétent pour l’exécution de celle-ci.[^8]
 
 <sup>2</sup> Si la réintégration dans l’exécution de la peine d’une personne libérée conditionnellement est ordonnée sans qu’il y ait fixation d’une peine d’ensemble au sens de l’art. 89, al. 6, CP, le canton qui a assuré l’exécution de la peine privative de liberté subie jusqu’a la libération conditionnelle est compétent pour l’exécution du solde de la peine.
 
@@ -55,11 +56,11 @@ La présente ordonnance règle:
 
 <sup>4</sup> Les frais d’exécution sont répartis au prorata entre les cantons concernés.
 
-# Section 3 Concours, lors de l’exécution, de plusieurs sanctions
+# Section 3 Concours, lors de l’exécution, de plusieurs sanctions au sens du code pénal[^9]
 
-###### Art. 4 Peines privatives de liberté exécutables simultanément
+###### Art. 4[^10] Peines privatives de liberté exécutables simultanément
 
-Si, lors de l’exécution, il y a concours de plusieurs peines privatives de liberté, elles sont exécutées simultanément, conformément aux art. 76 à 79, CP, leur durée totale étant déterminante.
+Si, lors de l’exécution, il y a concours de plusieurs peines privatives de liberté, elles sont exécutées simultanément, conformément aux art. 74 à 89 CP, leur durée totale étant déterminante.
 
 ###### Art. 5 Libération conditionnelle en cas de peines privatives de liberté exécutables simultanément
 
@@ -112,72 +113,124 @@ Lorsque, au cours de l’exécution, il y a concours de mesures ambulatoires au 
 
 <sup>2</sup> Le tribunal qui a ordonné la mesure ou la peine qui a été exécutée détermine si et dans quelle mesure il est nécessaire d’exécuter ultérieurement les mesures ou les peines suspendues selon l’al. 1, let. b.
 
-###### Art. 11 Travaux d’intérêt général exécutables simultanément
+###### Art. 11 et 12[^11]
 
-<sup>1</sup> Lorsque, au cours de l’exécution, il y a concours de travaux d’intérêt général, ceux-ci sont exécutés conjointement. L’autorité d’exécution peut prolonger de manière appropriée les délais fixés aux art. 38 et 107, al. 2, CP, si la durée totale des travaux d’intérêt général excède 720 heures ou 360 heures, respectivement.
-
-<sup>2</sup> Le tribunal qui a ordonné le travail d’intérêt général ayant le premier acquis force exécutoire statue sur la conversion ultérieure de cette sanction en peine pécuniaire ou peine privative de liberté au sens de l’art. 39 CP ou sur l’exécution de l’amende selon l’art. 107, al. 3, CP.
-
-###### Art. 12 Travaux d’intérêt généralet sanctions privatives de liberté exécutables simultanément
-
-<sup>1</sup> Lorsque, au cours de l’exécution, il y a concours de travaux d’intérêt général avec des peines privatives de liberté, l’autorité compétente assure en priorité l’exécution de la sanction la plus urgente ou la plus appropriée.
-
-<sup>2</sup> Lorsque, au cours de l’exécution, il y a concours de travaux d’intérêt général avec des mesures thérapeutiques institutionnelles au sens des art. 59 à 61 CP, seules, ou avec de telles mesures et des peines privatives de liberté, l’exécution des mesures précède celle des peines. L’art. 9, al. 1, est applicable par analogie.
-
-###### Art. 12a[^4] Expulsions exécutables simultanément
+###### Art. 12a[^12] Expulsions exécutables simultanément
 
 <sup>1</sup> Lorsqu’il y a concours d’expulsions, celles-ci sont fusionnées pour la durée de leur exécution simultanée.
 
 <sup>2</sup> Si une expulsion non obligatoire doit être exécutée en même temps qu’une expulsion obligatoire, le report de l’exécution est régi par l’art. 66*d* CP.
 
-###### Art. 12b[^5] Peines ou mesures entraînant une privation de liberté et expulsion exécutables simultanément
+###### Art. 12b[^13] Peines ou mesures entraînant une privation de liberté et expulsion exécutables simultanément
 
 Lorsque, au cours de l’exécution, il y a concours d’une expulsion avec des peines ou des mesures entraînant une privation de liberté, l’art. 66*c*, al. 2 et 3, CP s’applique.
 
-# Section 4 Concours, lors de l’exécution, de sanctions prononcées par des autorités de différents cantons
+# Section 3a[^14] Concours, lors de l’exécution, de sanctions au sens du droit pénal des mineurs et du code pénal
 
-###### Art. 13 Concertation entre les cantons concernés
+###### Art. 12c Peines au sens du DPMin et peines privatives de liberté au sens du CP exécutables simultanément
+
+Si, lors de l’exécution, il y a concours de prestations personnelles au sens de l’art. 23 DPMin, ou de privations de liberté au sens de l’art. 25 DPMin, et de peines privatives de liberté au sens de l’art. 40 CP, elles sont exécutées les unes après les autres.
+
+###### Art. 12d Mesures de protection au sens du DPMin et mesures thérapeutiques au sens du CP exécutables simultanément
+
+<sup>1</sup> Si, lors de l’exécution, il y a concours de mesures de protection au sens des art. 12 à 15 DPMin et de mesures thérapeutiques au sens des art. 59 à 61 et 63 CP, l’autorité compétente ordonne l’exécution de la mesure la plus urgente ou la plus appropriée. L’exécution des autres mesures est suspendue.
+
+<sup>2</sup> Si, au cours de l’exécution des mesures au sens de l’al. 1, des mesures de protection ou des mesures thérapeutiques qui ont été suspendues apparaissent plus urgentes ou plus appropriées, les autorités compétentes ordonnent leur exécution en lieu et place des mesures de protection ou des mesures thérapeutiques exécutées jusqu’alors.
+
+<sup>3</sup> Les art. 19 et 32, al. 2 et 3, DPMin et 62 à 62*d,* 63*a* et 63*b* CP s’appliquent par analogie à la fin des mesures déjà exécutées et à l’exécution des mesures qui ont été suspendues.
+
+###### Art. 12e Placements au sens du DPMin et peines privatives de liberté au sens du CP exécutables simultanément
+
+<sup>1</sup> Si, lors de l’exécution, il y a concours de placements au sens de l’art. 15 DPMin et de peines privatives de liberté au sens du CP, l’exécution des placements précède celle des peines privatives de liberté. L’exécution des peines privatives de liberté est suspendue.
+
+<sup>2</sup> Les art. 19 et 32, al. 2 et 3, DPMin et 62*b*, al. 3, et 62*c*, al. 2, CP s’appliquent par analogie à la fin des placements et à l’exécution des peines privatives de liberté qui ont été suspendues.
+
+###### Art. 12f Peines au sens du DPMin et mesures thérapeutiques institutionnelles au sens du CP exécutables simultanément
+
+<sup>1</sup> Si, lors de l’exécution, il y a concours de prestations personnelles au sens de l’art. 23 DPMin, ou de privations de liberté au sens de l’art. 25 DPMin, et de mesures thérapeutiques institutionnelles au sens des art. 59 à 61 CP, l’autorité compétente ordonne l’exécution des mesures thérapeutiques institutionnelles. L’exécution des peines au sens du DPMin est suspendue.
+
+<sup>2</sup> Les art. 62 à *62d*CP et 32, al. 2 et 3, DPMin s’appliquent par analogie à la fin des mesures thérapeutiques institutionnelles et à l’exécution des peines au sens du DPMin qui ont été suspendues.
+
+###### Art. 12g Traitements ambulatoires au sens du DPMin et peines privatives de liberté au sens du CP ou traitements ambulatoires au sens du CP et privations de libertés au sens du DPMin exécutables simultanément
+
+<sup>1</sup>
+
+Lorsque, au cours de l’exécution, il y a concours de mesures ambulatoires au sens de l’art. 14 DPMin et de peines privatives de liberté au sens du CP, les autorités compétentes:
+
+- a. assurent l’exécution simultanée des sanctions, ou
+- b. ordonnent l’exécution de la sanction la plus urgente ou la plus appropriée; l’exécution des autres sanctions est suspendue.
+
+<sup>2</sup> Lorsque, au cours de l’exécution, il y a concours de privations de liberté au sens de l’art. 25 DPMin et de traitements ambulatoires au sens de l’art. 63 CP, l’al. 1 s’applique par analogie.
+
+<sup>3</sup> Les art. 19 et 32, al. 4, DPMin et 56, al. 6, et 63*b*, al. 1, CP s’appliquent par analogie lorsqu’il y a lieu de déterminer si et dans quelle mesure les sanctions dont l’exécution a été suspendue en vertu de l’al. 1 ou 2 doivent encore être exécutées ultérieurement.
+
+###### Art. 12h Sanctions au sens du DPMin et internement au sens du CP exécutables simultanément
+
+<sup>1</sup> Si, lors de l’exécution, il y a concours de mesures de protection au sens des art. 12 à 15 DPMin, ou de prestations personnelles au sens de l’art. 23 DPMin, et d’un internement au sens de l’art. 64, al. 1, CP, l’exécution de l’internement précède celle des autres sanctions. L’exécution des peines au sens du DPMin est suspendue.
+
+<sup>2</sup> Le prononcé d’une mesure thérapeutique institutionnelle au sens de l’art. 65, al. 1, CP ou la libération définitive de l’internement en cas de succès de la mise à l’épreuve conformément à l’art. 64*a*, al. 5, CP met fin aux sanctions au sens du DPMin qui ont été suspendues.
+
+<sup>3</sup> Si, lors de l’exécution, il y a concours de privations de liberté au sens de l’art. 25 DPMin et d’un internement au sens de l’art. 64, al. 1, CP, l’exécution des privations de liberté précède celle de l’internement.
+
+###### Art. 12i Placements ou peines au sens du DPMin et expulsion au sens du CP exécutables simultanément
+
+<sup>1</sup> Si, lors de l’exécution, il y a concours de placements au sens de l’art. 15 DPMin, ou de peines au sens du DPMin, et d’une expulsion au sens de l’art. 66*a* ou 66*a**<sup>bis</sup>* CP, les placements ou les peines ou parties de peines fermes doivent être exécutés avant l’expulsion.
+
+<sup>2</sup> L’expulsion est exécutée dès que le placement est levé ou dès que la personne condamnée est libérée conditionnellement ou définitivement de l’exécution de la peine ou de la mesure, s’il n’y a pas de peine restante à exécuter et qu’aucune autre mesure de protection privative de liberté n’est ordonnée.
+
+# Section 4 Concours, lors de l’exécution, de sanctions prononcées par des autorités de différents cantons ou par différentes autorités de jugement d’un même canton[^15]
+
+###### Art. 13[^16] Concertation entre les cantons ou autorités concernés
+
+<sup>1</sup>
 
 Lorsque les sanctions qui sont en concours, lors de l’exécution, ont été infligées par des jugements rendus par des autorités de différents cantons, celles-ci se concertent lorsqu’il s’agit de statuer sur:
 
 - a. l’exécution des sanctions les plus urgentes ou les plus appropriées;
 - b. l’exécution simultanée de plusieurs sanctions.
 
-###### Art. 14 Compétence
+<sup>2</sup> Lorsque les sanctions au sens du DPMin ou du CP qui sont en concours, lors de l’exécution, ont été infligées par des jugements rendus par différentes autorités d’un même canton, l’al. 1 s’applique par analogie.
+
+###### Art. 14 Compétence en matière d’exécution en cas de concours de sanctions au sens du CP[^17]
 
 Sauf convention contraire des cantons concernés quant à la compétence en matière d’exécution, est compétent:
 
 - a. pour l’exécution conjointe de peines privatives de liberté concomitantes (art. 4): le canton dont le tribunal a prononcé la sanction ou la peine d’ensemble (art. 46, al. 1, 62*a*, al. 2, et 89, al. 6, CP) la plus longue;
-- b. pour l’exécution de mesures identiques (art. 6, al. 1, et art. 8), l’exécution simultanée de mesures thérapeutiques différentes (art. 6, al. 2) ou de mesures ambulatoires et de peines privatives de liberté (art. 10, al. 1, let. a), ou l’exécution conjointe de travaux d’intérêt général (art. 11): le canton dans lequel a été prononcé le jugement entré en force en premier lieu;
-- c. en cas de concours de travaux d’intérêt général et de peines privatives de liberté (art. 12, al. 1): le canton dont le tribunal a prononcé la sanction qui est exécutoire en premier lieu;
+- b.[^18] pour l’exécution de mesures identiques (art. 6, al. 1, et 8), l’exécution simultanée de mesures thérapeutiques différentes (art. 6, al. 2) ou de mesures ambulatoires et de peines privatives de liberté (art. 10, al. 1, let. a): le canton dans lequel a été prononcé le jugement entré en force en premier lieu;
+- c.[^19] …
 - d. dans les cas visés à l’art. 6, al. 3: le canton qui est compétent pour l’exécution selon l’art. 6, al. 2;
 - e. dans les autres cas (art. 6, al. 2, art. 7, 9 et 10, al. 1, let. b): le canton dont le tribunal a prononcé les sanctions qui sont exécutoires.
 
-###### Art. 14a[^6] Expulsion
+###### Art. 14a[^20] Expulsion
 
 <sup>1</sup> Lorsque, au cours de l’exécution, il y a concours d’une expulsion avec des peines ou des mesures entraînant une privation de liberté ordonnées par un autre canton, l’art. 66*c*, al. 2 et 3, CP s’applique.
 
-<sup>2</sup> Le canton qui a ordonné une expulsion est compétent pour l’exécution de celle-ci lorsqu’elle est concomitante d’une peine ou d’une mesure entraînant une privation de liberté ordonnée par un autre canton.
+<sup>2</sup> Le canton qui a ordonné une expulsion est compétent pour l’exécution de celle-ci lorsqu’elle est concomitante d’une peine au sens du CP ou du DPMin ou d’une mesure entraînant une privation de liberté ou de protection au sens du DPMin ordonnée par un autre canton.[^21]
 
 <sup>3</sup> Le canton qui a ordonné l’expulsion qui expire en dernier, dès lors que des expulsions doivent être exécutées simultanément, est compétent pour l’exécution d’expulsions concomitantes ordonnées par différents cantons. Les cantons peuvent conclure des conventions dérogatoires.
+
+###### Art. 14b[^22] Coordination de l’exécution en cas de concours de sanctions au sens du DPMin et du CP
+
+Si les autorités concernées d’un même canton ou de cantons différents ne conviennent pas d’autres modalités d’exécution (art. 13) en cas de concours des sanctions ci-après, les dispositions suivantes s’appliquent:
+
+- a. en cas de concours de mesures de protection au sens du DPMin et de mesures institutionnelles au sens du CP (art. 12*d*, al. 1), la mesure entrée en force en premier est exécutée;
+- b. en cas de concours de traitements ambulatoires au sens du DPMin et de peines privatives de liberté au sens du CP ou de traitements ambulatoires au sens du CP et de privations de liberté au sens du DPMin (art. 12*g*), les sanctions sont exécutées simultanément.
 
 ###### Art. 15 Compétences décisionnelles du canton compétent
 
 Le canton qui assume la responsabilité de l’exécution conjointe de sanctions dispose des compétences décisionnelles nécessaires à cette exécution, y compris en ce qui concerne les sanctions prononcées dans les autres cantons.
 
-###### Art. 16 Prise en charge des frais
+###### Art. 16 Prise en charge des frais en cas de concours de sanctions au sens du CP[^23]
 
-<sup>1</sup> Les frais d’exécution des mesures, y compris de l’expulsion, sont à la charge du canton qui assume la responsabilité de cette exécution en vertu de la présente ordonnance ou d’une convention.[^7]
+<sup>1</sup> Les frais d’exécution des mesures, y compris de l’expulsion, sont à la charge du canton qui assume la responsabilité de cette exécution en vertu de la présente ordonnance ou d’une convention.[^24]
 
 <sup>2</sup> Les frais d’exécution des sanctions sont répartis au prorata entre les cantons concernés.
 
 <sup>3</sup> Les frais d’exécution de l’internement sont répartis à parts égales entre les cantons qui l’ont prononcé.
 
-###### Art. 17 Produit des peines pécuniaires et des amendes
+###### Art. 17[^25]
 
-Lorsque, pour l’exécution conjointe de travaux d’intérêt général, il est fait application de l’art. 11, al. 2, le produit des peines pécuniaires ou des amendes est réparti au prorata entre les cantons concernés.
-
-# Section 4a[^8] Début de la durée de l’expulsion
+# Section 4a[^26] Début de la durée de l’expulsion
 
 ###### Art. 17a Début de la durée de l’expulsion
 
@@ -187,7 +240,7 @@ La date de sortie du territoire au sens de l’art. 66*c*, al. 5, CP, est la dat
 
 ###### Art. 18 Interdiction de conduire
 
-<sup>1</sup> À l’entrée en force du jugement, le juge annonce sans délai l’interdiction de conduire qu’il a ordonnée en vertu de l’art. 67*e* CP à l’autorité compétente selon l’art. 7, al. 1, de l’ordonnance du 30 novembre 2018 sur le système d’information relatif à l’admission à la circulation[^9].[^10]
+<sup>1</sup> À l’entrée en force du jugement, le juge annonce sans délai l’interdiction de conduire qu’il a ordonnée en vertu de l’art. 67*e* CP à l’autorité compétente selon l’art. 7, al. 1, de l’ordonnance du 30 novembre 2018 sur le système d’information relatif à l’admission à la circulation[^27].[^28]
 
 <sup>2</sup>
 
@@ -195,7 +248,7 @@ L’autorité compétente:
 
 - a. fixe la date à laquelle l’interdiction produit effet;
 - b. communique la date à la personne condamnée et lui enjoint de lui remettre son permis d’élève conducteur ou son permis de conduire;
-- c.[^11] transmet les données relatives à l’interdiction de conduire au système d’information relatif à l’admission à la circulation.
+- c.[^29] transmet les données relatives à l’interdiction de conduire au système d’information relatif à l’admission à la circulation.
 
 ###### Art. 19 Rémunération
 
@@ -212,7 +265,7 @@ La présente ordonnance s’applique par analogie à l’exécution des sanction
 - a. les tribunaux militaires;
 - b. le Tribunal pénal fédéral.
 
-<sup>2</sup> Lorsqu’il est fait application des dispositions de la section 2 ou de la section 4, les sanctions prononcées par les tribunaux militaires ou par le Tribunal pénal fédéral sont considérées comme ayant été infligées par le tribunal du canton compétent pour leur exécution selon l’art. 212 de la procédure pénale militaire du 23 mars 1979[^12] ou selon l’art. 241 de la loi fédérale du 15 juin 1934 sur la procédure pénale[^13]. Les tribunaux militaires ou le Tribunal pénal fédéral demeurent toutefois compétents pour arrêter les décisions visées aux art. 6, al. 4, 2<sup>e</sup> phrase, 7, al. 2, 9, al. 1, dernière phrase, 10, al. 2, et 11, al. 2.
+<sup>2</sup> Lorsqu’il est fait application des dispositions de la section 2 ou de la section 4, les sanctions prononcées par les tribunaux militaires ou par le Tribunal pénal fédéral sont considérées comme ayant été infligées par le tribunal du canton compétent pour leur exécution selon l’art. 212 de la procédure pénale militaire du 23 mars 1979[^30] ou selon l’art. 241 de la loi fédérale du 15 juin 1934 sur la procédure pénale[^31]. Les tribunaux militaires ou le Tribunal pénal fédéral demeurent toutefois compétents pour arrêter les décisions visées aux art. 6, al. 4, 2<sup>e</sup> phrase, 7, al. 2, 9, al. 1, dernière phrase, 10, al. 2, et 11, al. 2.
 
 <sup>3</sup> Sont réservées les dispositions spéciales d’autres actes législatifs fédéraux, en ce qui concerne l’indemnisation des cantons pour cette exécution.
 
@@ -222,27 +275,45 @@ La présente ordonnance s’applique par analogie à l’exécution des sanction
 
 Les ordonnances suivantes sont abrogées:
 
-- 1. l’ordonnance (1) du 13 novembre 1973 relative au code pénal suisse[^14];
-- 2. l’ordonnance (2) du 6 décembre 1982 relative au code pénal[^15];
-- 3. l’ordonnance (3) du 16 décembre 1985 relative au code pénal[^16].
+- 1. l’ordonnance (1) du 13 novembre 1973 relative au code pénal suisse[^32];
+- 2. l’ordonnance (2) du 6 décembre 1982 relative au code pénal[^33];
+- 3. l’ordonnance (3) du 16 décembre 1985 relative au code pénal[^34].
 
 ###### Art. 22 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2007.
 
-[^1]: RS 311.0
-[^2]: RS 321.0
-[^3]: Introduite par le ch. I 9 de l’O du 1er fév. 2017 sur la mise en oeuvre de l’expulsion pénale, en vigueur depuis le 1er mars 2017 (RO 2017 563).
-[^4]: Introduit par le ch. I 9 de l’O du 1er fév. 2017 sur la mise en oeuvre de l’expulsion pénale, en vigueur depuis le 1er mars 2017 (RO 2017 563).
-[^5]: Introduit par le ch. I 9 de l’O du 1er fév. 2017 sur la mise en oeuvre de l’expulsion pénale, en vigueur depuis le 1er mars 2017 (RO 2017 563).
-[^6]: Introduit par le ch. I 9 de l’O du 1er fév. 2017 sur la mise en oeuvre de l’expulsion pénale, en vigueur depuis le 1er mars 2017 (RO 2017 563).
-[^7]: Nouvelle teneur selon le ch. I 9 de l’O du 1er fév. 2017 sur la mise en oeuvre de l’expulsion pénale, en vigueur depuis le 1er mars 2017 (RO 2017 563).
-[^8]: Introduite par le ch. I 9 de l’O du 1er fév. 2017 sur la mise en oeuvre de l’expulsion pénale, en vigueur depuis le 1er mars 2017 (RO 2017 563).
-[^9]: RS 741.58
-[^10]: Nouvelle teneur selon le ch. II 1 de l’annexe 4 à l’O du 30 nov. 2018 sur le système d’information relatif à l’admission à la circulation, en vigueur depuis le 1er janv. 2019 (RO 2018 4997).
-[^11]: Nouvelle teneur selon le ch. II 1 de l’annexe 4 à l’O du 30 nov. 2018 sur le système d’information relatif à l’admission à la circulation, en vigueur depuis le 1er janv. 2019 (RO 2018 4997).
-[^12]: RS 322.1
-[^13]: [RS 3 295; RO 1971 777 III ch. 4, 1974 1857 annexe ch. 2, 1978 688 art. 88 ch. 4, 1979 1170, 1992 288 annexe ch. 15 2465 annexe ch. 2, 1993 1993, 1997 2465 app. ch. 7, 2000 505 ch. I 3 2719 ch. II 3 2725, 2001 118 ch. I 3 3071 ch. II 1 3096 annexe ch. 2 3308, 2003 2133 annexe ch. 9, 2004 1633 ch. I 4, 2005 5685 annexe ch. 19, 2006 1205 annexe ch. 10, 2007 6087, 2008 1607 annexe ch. I 4989 annexe 1 ch. 6 5463 annexe ch. 3, 2009 6605 annexe ch. II 3. RO 2010 1881 annexe 1 ch. I 1]. Voir actuellement le code de procédure pénale suisse du 5 oct. 2007 (RS 312.0).
-[^14]: [RO 1973 1841, 1983 1616, 1990 518]
-[^15]: [RO 1982 2237]
-[^16]: [RO 1985 1941, 1990 519, 1995 5273, 1998 882, 2001 3307]
+[^1]: Nouvelle teneur selon le ch. I de l’O du 4 sept. 2024, en vigueur depuis le 1er juil. 2025 (RO 2024 489).
+[^2]: RS 311.0
+[^3]: RS 311.1
+[^4]: RS 321.0
+[^5]: Nouvelle teneur selon le ch. I de l’O du 4 sept. 2024, en vigueur depuis le 1er juil. 2025 (RO 2024 489).
+[^6]: Introduite par le ch. I de l’O du 4 sept. 2024, en vigueur depuis le 1er juil. 2025 (RO 2024 489).
+[^7]: Introduite par le ch. I 9 de l’O du 1er fév. 2017 sur la mise en oeuvre de l’expulsion pénale, en vigueur depuis le 1er mars 2017 (RO 2017 563).
+[^8]: Nouvelle teneur selon le ch. I de l’O du 4 sept. 2024, en vigueur depuis le 1er juil. 2025 (RO 2024 489).
+[^9]: Nouvelle teneur selon le ch. I de l’O du 4 sept. 2024, en vigueur depuis le 1er juil. 2025 (RO 2024 489).
+[^10]: Nouvelle teneur selon le ch. I de l’O du 4 sept. 2024, en vigueur depuis le 1er juil. 2025 (RO 2024 489).
+[^11]: Abrogés par le ch. I de l’O du 4 sept. 2024, avec effet au 1er juil. 2025 (RO 2024 489).
+[^12]: Introduit par le ch. I 9 de l’O du 1er fév. 2017 sur la mise en oeuvre de l’expulsion pénale, en vigueur depuis le 1er mars 2017 (RO 2017 563).
+[^13]: Introduit par le ch. I 9 de l’O du 1er fév. 2017 sur la mise en oeuvre de l’expulsion pénale, en vigueur depuis le 1er mars 2017 (RO 2017 563).
+[^14]: Introduite par le ch. I de l’O du 4 sept. 2024, en vigueur depuis le 1er juil. 2025 (RO 2024 489).
+[^15]: Nouvelle teneur selon le ch. I de l’O du 4 sept. 2024, en vigueur depuis le 1er juil. 2025 (RO 2024 489).
+[^16]: Nouvelle teneur selon le ch. I de l’O du 4 sept. 2024, en vigueur depuis le 1er juil. 2025 (RO 2024 489).
+[^17]: Nouvelle teneur selon le ch. I de l’O du 4 sept. 2024, en vigueur depuis le 1er juil. 2025 (RO 2024 489).
+[^18]: Nouvelle teneur selon le ch. I de l’O du 4 sept. 2024, en vigueur depuis le 1er juil. 2025 (RO 2024 489).
+[^19]: Abrogée par le ch. I de l’O du 4 sept. 2024, avec effet au 1er juil. 2025 (RO 2024 489).
+[^20]: Introduit par le ch. I 9 de l’O du 1er fév. 2017 sur la mise en oeuvre de l’expulsion pénale, en vigueur depuis le 1er mars 2017 (RO 2017 563).
+[^21]: Nouvelle teneur selon le ch. I de l’O du 4 sept. 2024, en vigueur depuis le 1er juil. 2025 (RO 2024 489).
+[^22]: Introduit par le ch. I de l’O du 4 sept. 2024, en vigueur depuis le 1er juil. 2025 (RO 2024 489).
+[^23]: Nouvelle teneur selon le ch. I de l’O du 4 sept. 2024, en vigueur depuis le 1er juil. 2025 (RO 2024 489).
+[^24]: Nouvelle teneur selon le ch. I 9 de l’O du 1er fév. 2017 sur la mise en oeuvre de l’expulsion pénale, en vigueur depuis le 1er mars 2017 (RO 2017 563).
+[^25]: Abrogé par le ch. I de l’O du 4 sept. 2024, avec effet au 1er juil. 2025 (RO 2024 489).
+[^26]: Introduite par le ch. I 9 de l’O du 1er fév. 2017 sur la mise en oeuvre de l’expulsion pénale, en vigueur depuis le 1er mars 2017 (RO 2017 563).
+[^27]: RS 741.58
+[^28]: Nouvelle teneur selon le ch. II 1 de l’annexe 4 à l’O du 30 nov. 2018 sur le système d’information relatif à l’admission à la circulation, en vigueur depuis le 1er janv. 2019 (RO 2018 4997).
+[^29]: Nouvelle teneur selon le ch. II 1 de l’annexe 4 à l’O du 30 nov. 2018 sur le système d’information relatif à l’admission à la circulation, en vigueur depuis le 1er janv. 2019 (RO 2018 4997).
+[^30]: RS 322.1
+[^31]: [RS 3 295; RO 1971 777 III ch. 4, 1974 1857 annexe ch. 2, 1978 688 art. 88 ch. 4, 1979 1170, 1992 288 annexe ch. 15 2465 annexe ch. 2, 1993 1993, 1997 2465 app. ch. 7, 2000 505 ch. I 3 2719 ch. II 3 2725, 2001 118 ch. I 3 3071 ch. II 1 3096 annexe ch. 2 3308, 2003 2133 annexe ch. 9, 2004 1633 ch. I 4, 2005 5685 annexe ch. 19, 2006 1205 annexe ch. 10, 2007 6087, 2008 1607 annexe ch. I 4989 annexe 1 ch. 6 5463 annexe ch. 3, 2009 6605 annexe ch. II 3. RO 2010 1881 annexe 1 ch. I 1]. Voir actuellement le code de procédure pénale suisse du 5 oct. 2007 (RS 312.0).
+[^32]: [RO 1973 1841, 1983 1616, 1990 518]
+[^33]: [RO 1982 2237]
+[^34]: [RO 1985 1941, 1990 519, 1995 5273, 1998 882, 2001 3307]
