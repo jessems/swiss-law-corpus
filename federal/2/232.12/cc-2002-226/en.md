@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/226"
 title: "Federal Act of 5 October 2001 on the Protection of Designs (Designs Act, DesA)"
 short: "DesA"
 lang: "en"
-version: "2023-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/226/20230701/en/xml/fedlex-data-admin-ch-eli-cc-2002-226-20230701-en-xml-2.xml"
+version: "2025-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/226/20250701/en/xml/fedlex-data-admin-ch-eli-cc-2002-226-20250701-en-xml-3.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Federal Act <br>on the Protection of Designs
 
 (Designs Act, DesA)
 
-of 5 October 2001 (Status as of 1 July 2023)
+of 5 October 2001 (Status as of 1 July 2025)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -386,39 +386,61 @@ The court may order the forfeiture and sale or destruction of the unlawfully pro
 
 Prosecution is the responsibility of the cantons.
 
-## Section 5 <br>Assistance provided by the Federal Office for Customs and Border Security[^26]
+## Section 5 <br>Assistance in connection with Items being brought into or taken out of the Customs Territory[^26]
 
-###### Art. 46 Notification of suspicious goods[^27]
+###### Art. 46[^27] Notification of suspicious items
 
-<sup>1</sup> The Federal Office for Customs and Border Security (FOCBS) is authorised to notify the right holder of a filed design if there is any suspicion that unlawfully manufactured items may imminently be brought into or taken out of Swiss customs territory.[^28]
+<sup>1</sup> The Federal Office for Customs and Border Security (FOCBS) is authorised to notify the right holder of a filed design if there is any suspicion that unlawfully manufactured items are about to be brought into or taken out of Swiss customs territory.
 
-<sup>2</sup> In such cases, the FOCBS[^29] is authorised to withhold the items for three working days in order that the right holder may file an application under Article 47.
+<sup>2</sup> In such cases, the FOCBS is authorised to withhold the items for three working days in order that the right holder may file an application under Article 47.
 
-###### Art. 47 Application for assistance
+###### Art. 47[^28] Application for assistance
 
-<sup>1</sup> If the right holder or a licensee of a filed design entitled to initiate proceedings has clear indications that unlawfully manufactured items may imminently be brought into or taken out of Swiss customs territory, he may request the FOCBS in writing to refuse the release of the items.[^30]
+<sup>1</sup> If the right holder or a licensee of a filed design entitled to initiate proceedings has clear indications that unlawfully manufactured items are about to be brought into or taken out of the customs territory, he may request the FOCBS in writing to refuse the release of the items.
 
-<sup>2</sup> The person filing the application (the applicant) must provide all relevant information available to him that is necessary for the FOCBS’s decision; this includes a precise description of the items.
+<sup>2</sup>
 
-<sup>3</sup> The FOCBS makes the final decision on the application. It may charge a fee to cover the administrative costs.
+The person filing the application (applicant) may at the same time request in writing that the items be destroyed:
 
-###### Art. 48 Withholding of items
+- a. in accordance with the ordinary procedure (Art. 48*c*–49); or
+- b. in accordance with the simplified procedure (Art. 49*a*) if the consignment is small.
 
-<sup>1</sup> If the FOCBS, based on an application under Article 47 paragraph 1, has reasonable grounds to suspect that certain items intended to be brought into or taken out of Swiss customs territory have been unlawfully manufactured, then it shall notify both the applicant and the declarant, holder or owner of the items accordingly.[^31]
+<sup>3</sup> In the application in accordance with paragraph 2, applicants may request that the items be handed over to them so that they can destroy the items themselves.
 
-<sup>2</sup> The FOCBS shall withhold the items in question for a maximum of ten working days from the time of notification pursuant to paragraph 1, so that the applicant may obtain preliminary measures.
+<sup>4</sup> The application in accordance with paragraph 2 letter a must not result in the time limits for obtaining preliminary measures in accordance with Article 48 paragraphs 3 and 4 being extended.
 
-<sup>3</sup> Where justified by circumstances, the FOCBS may withhold the items in question for a maximum of ten additional working days.
+<sup>5</sup> The Federal Council shall determine what constitutes a small consignment, taking into account in particular the number of units contained in a consignment.
 
-###### Art. 48a[^32] Samples
+<sup>6</sup> Applicants shall provide all the information available to them that the FOCBS requires in order to be able to decide on the application; this shall include a precise description of the items.
 
-<sup>1</sup> While the items are being withheld, the FOCBS is authorised to hand over or deliver to the applicant, on request, samples for examination or to permit the applicant to inspect the items being withheld.
+<sup>7</sup> The FOCBS makes the final decision on the application. It may charge a fee to cover the administrative costs.
+
+###### Art. 48[^29] Detention of items
+
+<sup>1</sup>
+
+If, as a result of an application for assistance in accordance with Article 47 paragraph 1, the FOCBS has grounds to suspect that the items intended to be brought into or taken out of the customs territory were unlawfully manufactured, it shall:
+
+- a. detain the items; and
+- b. inform the applicant and the declarant, holder or owner of the objects.
+
+<sup>2</sup> If an application for the destruction of small consignments (Art. 47 para. 2 let. b) was submitted with the application for assistance in accordance with Article 47 paragraph 1, the procedure shall be governed exclusively by Article 49*a*.
+
+<sup>3</sup> The FOCBS shall detain the items for a maximum of ten working days from the date on which the applicant received the notification in accordance with paragraph 1 letter b so that the applicant may obtain preliminary measures.
+
+<sup>4</sup> Where justified by the circumstances, it may detain the item for a maximum of ten additional working days.
+
+<sup>5</sup> If the consignment is small, the FOCBS may transfer responsibility for the notification in accordance with paragraph 1 letter b and the further procedural steps to the IPI.
+
+###### Art. 48a[^30] Samples
+
+<sup>1</sup> While the items are being withheld, the FOCBS[^31] is authorised to hand over or deliver to the applicant, on request, samples for examination or to permit the applicant to inspect the items being withheld.
 
 <sup>2</sup> The samples are collected and delivered at the expense of the applicant.
 
 <sup>3</sup> They must be returned after the examination has been carried out, if this is reasonable. If samples are retained by the applicant, they are subject to the provisions of customs legislation.
 
-###### Art. 48b[^33] Safeguarding of manufacturing and trade secrets
+###### Art. 48b[^32] Safeguarding of manufacturing and trade secrets
 
 <sup>1</sup> At the same time as notification is made in accordance with Article 48 paragraph 1, the FOCBS shall inform the declarant, holder or owner of the items of the possible handover of samples or the opportunity to inspect them in accordance with Article 48*a* paragraph 1.
 
@@ -426,41 +448,60 @@ Prosecution is the responsibility of the cantons.
 
 <sup>3</sup> The FOCBS may refuse to hand over samples on reasoned request from the declarant, holder or owner.
 
-###### Art. 48c[^34] Application for destruction of the items
+###### Art. 48c[^33] Notification of the application for destruction of items[^34]
 
-<sup>1</sup> When making an application under Article 47 paragraph 1, the applicant may submit a written request to the FOCBS to destroy the items.
+<sup>1</sup> ...[^35]
 
 <sup>2</sup> If an application for destruction is made, the FOCBS shall notify the declarant, holder or owner of the items accordingly as part of the notification made under Article 48 paragraph 1.
 
-<sup>3</sup> The application for destruction does not result in an extension to the time limits for obtaining preliminary measures under Article 48 paragraphs 2 and 3.
+<sup>3</sup> …[^36]
 
-###### Art. 48d[^35] Consent
+###### Art. 48d[^37] Consent
 
 <sup>1</sup> The destruction of the items requires the consent of the declarant, holder or owner.
 
-<sup>2</sup> Consent is deemed to be given if the declarant, holder or owner does not expressly object to the destruction within the time limits under Article 48 paragraphs 2 and 3.
+<sup>2</sup> Consent is deemed to be given if the declarant, holder or owner does not expressly object to the destruction within the time limits under Article 48 paragraphs 2 and 3[^38].
 
-###### Art. 48e[^36] Evidence
+###### Art. 48e[^39] Evidence
 
 Before the destruction of the items, the FOCBS shall remove samples and hold them in safekeeping as evidence in any actions for damages.
 
-###### Art. 48f[^37] Damages
+###### Art. 48f[^40] Damages
 
 <sup>1</sup> If the destruction of the items proves to be unjustified, the applicant is exclusively liable for the resultant loss.
 
 <sup>2</sup> If the declarant, holder or owner has given express written consent for the destruction, no claims for damages may be made against the applicant if the destruction later proves to be unjustified.
 
-###### Art. 48g[^38] Costs
+###### Art. 48g[^41] Costs
 
 <sup>1</sup> The destruction of the items is carried out at the expense of the applicant.
 
 <sup>2</sup> The decision about the costs of collecting and safekeeping samples under Article 48*e* are decided by the court in connection with the assessment of claims for damages in accordance with Article 48*f* paragraph 1.
 
-###### Art. 49[^39] Accountability statement and damages
+###### Art. 49[^42] Accountability statement and damages
 
 <sup>1</sup> Where it is anticipated that withholding the items may lead to a loss being incurred, the FOCBS may make withholding of the items dependent on the applicant providing them with an accountability statement. As an alternative to this statement and where justified by circumstances, the FOCBS may request the applicant to provide appropriate security.
 
 <sup>2</sup> The applicant is liable for any losses incurred from withholding the items and from collecting the samples if preliminary measures are not ordered or prove to be unfounded.
+
+###### Art. 49a[^43] Simplified procedure for destroying small consignments
+
+<sup>1</sup>
+
+The FOCBS shall detain items if the consignment is small and:
+
+- a. if, as a result of an application for assistance in accordance with Article 47 paragraph 1, it has grounds to suspect that the items intended to be brought into or taken out of the customs territory were unlawfully manufactured; and
+- b. an application for the destruction of small consignments (Art. 47 para. 2 let. b) has been submitted.
+
+<sup>2</sup> It may transfer responsibility for conducting the further procedure to the IPI.
+
+<sup>3</sup> The competent authority shall provide the declarant, holder or owner of the items with notification of the suspicion and of the detained items and inform him that the items will be destroyed if he does not expressly object to the destruction within ten working days of receiving this notification.
+
+<sup>4</sup> If the declarant, holder or owner expressly objects to the destruction within the time limit specified in paragraph 3, the competent authority shall notify the applicant accordingly. The further procedure shall be governed *mutatis mutandis* by Articles 48 paragraphs 3 and 4, 48*a*, 48*b* and 49.
+
+<sup>5</sup> If the declarant, holder or owner agrees to the destruction or does not give an opinion within the time limit referred to in paragraph 3, the competent authority shall destroy the items at the applicant’s expense no earlier than three months after the notification specified in paragraph 3 or hand them over to the applicant for destruction if the applicant has requested this in accordance with Article 47 paragraph 3. Claims for damages by the applicant against the declarant, holder or owner are excluded.
+
+<sup>6</sup> The competent authority shall provide the applicant with information about the quantity and type of items destroyed in accordance with paragraph 5 and about the senders, whether inside or outside Switzerland.
 
 # Chapter 4 Final Provisions
 
@@ -488,7 +529,7 @@ The repeal and amendment of the current law is regulated in the Annex.
 
 <sup>2</sup> The Federal Council shall determine the commencement date.
 
-Commencement date: 1 July 2002[^40]
+Commencement date: 1 July 2002[^44]
 
 Annex
 
@@ -498,13 +539,13 @@ Annex
 
 I
 
-The Federal Act of 30 March 1900[^41] on Industrial Designs is repealed.
+The Federal Act of 30 March 1900[^45] on Industrial Designs is repealed.
 
 II
 
 The following federal acts are amended as follows:
 
-…[^42]
+…[^46]
 
 [^1]: SR 101
 [^2]: Amended by Annex No 5 of the FA of 21 June 2013, in force since 1 Jan. 2017 (AS 2015 3631; BBl 2009 8533).
@@ -518,7 +559,7 @@ The following federal acts are amended as follows:
 [^10]: Amended by Annex No 5 of the FA of 19 Dec. 2003 on Electronic Signatures, in force since 1 Jan. 2005 (AS 2004 5085; BBl 2001 5679).
 [^11]: Inserted by Annex No 5 of the FA of 19 Dec. 2003 on Electronic Signatures, in force since 1 Jan. 2005 (AS 2004 5085; BBl 2001 5679).
 [^12]: [BS 11 1039]. See now the Agreement of 28 Nov. 1960 (SR 0.232.121.2).
-[^13]: [AS 1997 2173; 1999 2632; 2005 2323; 2006 4487; 2007 4477 Ziff. VI; 2008 1897; 2011 2251; 2013 1307; 2016 1049. AS 2016 4845 Art. 12]. See now the Ordinance of the IG of 14 June 2016 about fees (SR 232.148).
+[^13]: [AS 1997 2173; 1999 2632; 2005 2323; 2006 4487; 2007 4477 No VI; 2008 1897; 2011 2251; 2013 1307; 2016 1049. AS 2016 4845 Art. 12]. See now the Ordinance of the IG of 14 June 2016 about fees (SR 232.148).
 [^14]: Amended by Annex No 4 of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
 [^15]: Repealed by Annex No 22 of the Federal Administrative Court Act of 17 June 2005, with effect from 1 Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 [^16]: SR 220
@@ -531,20 +572,24 @@ The following federal acts are amended as follows:
 [^23]: Amended by Annex No 4 of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
 [^24]: Inserted by Annex No 4 of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
 [^25]: SR 313.0
-[^26]: Amended by No I 4 of the O of 12 June 2020 on the Amendment of Legislation as a consequence of the Change in the Name of the Federal Customs Administration as part of its further Development, in force since 1 Jan. 2022 (AS 2020 2743).
-[^27]: Amended by Annex No 4 of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
-[^28]: Amended by No I 4 of the O of 12 June 2020 on the Amendment of Legislation as a consequence of the Change in the Name of the Federal Customs Administration as part of its further Development, in force since 1 Jan. 2022 (AS 2020 2743).
-[^29]: Name in accordance with No I 4 of the O of 12 June 2020 on the Amendment of Legislation as a consequence of the Change in the Name of the Federal Customs Administration as part of its further Development, in force since 1 Jan. 2022 (AS 2020 2743). This amendment has been made throughout the text.
-[^30]: Amended by Annex No 5 of the FA of 21 June 2013, in force since 1 Jan. 2017 (AS 2015 3631; BBl 2009 8533).
-[^31]: Amended by Annex No 5 of the FA of 21 June 2013, in force since 1 Jan. 2017 (AS 2015 3631; BBl 2009 8533).
+[^26]: Amended by No I 5 of the FA of 22 Dec. 2023 on the Introduction of a Simplified Procedure for Destroying Small Consignments in Intellectual Property Law, in force since 1 July 2025 (AS 2025 313; BBl 2023 1184).
+[^27]: Amended by No I 5 of the FA of 22 Dec. 2023 on the Introduction of a Simplified Procedure for Destroying Small Consignments in Intellectual Property Law, in force since 1 July 2025 (AS 2025 313; BBl 2023 1184).
+[^28]: Amended by No I 5 of the FA of 22 Dec. 2023 on the Introduction of a Simplified Procedure for Destroying Small Consignments in Intellectual Property Law, in force since 1 July 2025 (AS 2025 313; BBl 2023 1184).
+[^29]: Amended by No I 5 of the FA of 22 Dec. 2023 on the Introduction of a Simplified Procedure for Destroying Small Consignments in Intellectual Property Law, in force since 1 July 2025 (AS 2025 313; BBl 2023 1184).
+[^30]: Inserted by Annex No 4 of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
+[^31]: Name in accordance with No I 3 of the O of 12 June 2020 on the Amendment of Legislation as a consequence of the Change to the Name of the Federal Customs Administration as part of its further Development, in force since 1 Jan. 2022 (AS 2020 2743). This change has been made throughout the text.
 [^32]: Inserted by Annex No 4 of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
-[^33]: Inserted by Annex No 4 of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
-[^34]: Inserted by Annex No 4 of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
-[^35]: Inserted by Annex No 4 of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
-[^36]: Inserted by Annex No 4 of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
+[^33]: Inserted by Annex No 3 of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
+[^34]: Amended by No I 5 of the FA of 22 Dec. 2023 on the Introduction of a Simplified Procedure for Destroying Small Consignments in Intellectual Property Law, in force since 1 July 2025 (AS 2025 313; BBl 2023 1184).
+[^35]: Repealed by No I 5 of the FA of 22 Dec. 2023 on the Introduction of a Simplified Procedure for Destroying Small Consignments in Intellectual Property Law, with effect from 1 July 2025 (AS 2025 313; BBl 2023 1184).
+[^36]: Repealed by No I 5 of the FA of 22 Dec. 2023 on the Introduction of a Simplified Procedure for Destroying Small Consignments in Intellectual Property Law, with effect from 1 July 2025 (AS 2025 313; BBl 2023 1184).
 [^37]: Inserted by Annex No 4 of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
-[^38]: Inserted by Annex No 4 of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
-[^39]: Amended by Annex No 4 of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
-[^40]: FCD of 8 March 2002.
-[^41]: [BS 2 873; AS 1956 805; 1962 459; 1988 1776 Annex No I let. f; 1992 288 Annex No 9; 1995 1784, 5050 Annex No 3]
-[^42]: The amendments may be consulted under AS 2002 1456.
+[^38]: Presently: Art. 48 para. 3 and 4.
+[^39]: Inserted by Annex No 4 of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
+[^40]: Inserted by Annex No 4 of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
+[^41]: Inserted by Annex No 4 of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
+[^42]: Amended by Annex No 4 of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
+[^43]: Inserted by No I 5 of the FA of 22 Dec. 2023 on the Introduction of a Simplified Procedure for Destroying Small Consignments in Intellectual Property Law, in force since 1 July 2025 (AS 2025 313; BBl 2023 1184).
+[^44]: FCD of 8 March 2002.
+[^45]: [BS 2 873; AS 1956 805; 1962 459; 1988 1776 Annex No I let. f; 1992 288 Annex No 9; 1995 1784, 5050 Annex No 3]
+[^46]: The amendments may be consulted under AS 2002 1456.
