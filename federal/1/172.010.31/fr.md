@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/5050_5050_5050"
 title: "Loi fédérale du 24 mars 1995 sur le statut et les tâches de l'Institut Fédéral de la Propriété Intellectuelle (LIPI)"
 short: "LIPI"
 lang: "fr"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/5050_5050_5050/20170101/fr/xml/fedlex-data-admin-ch-eli-cc-1995-5050_5050_5050-20170101-fr-xml-5.xml"
+version: "2025-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/5050_5050_5050/20250701/fr/xml/fedlex-data-admin-ch-eli-cc-1995-5050_5050_5050-20250701-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>sur le statut et les tâches<br>de l’Institut Fédéral de l
 
 (LIPI)
 
-du 24 mars 1995 (État le 1<sup>er</sup> janvier 2017)
+du 24 mars 1995 (État le 1<sup>er</sup> juillet 2025)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -138,9 +138,17 @@ Les moyens d’exploitation de l’IPI se composent des taxes qu’il perçoit p
 
 ###### Art. 13 Taxes sur les activités relevant de la souveraineté de l’Etat
 
-<sup>1</sup> L’IPI perçoit des taxes sur la délivrance et le maintien en vigueur des titres de propriété intellectuelle, la tenue et la mise à disposition des registres, l’octroi d’autorisations et la surveillance des sociétés de gestion collective, et les publications légalement prescrites.
+<sup>1</sup>
 
-<sup>2</sup> …[^14]
+L’IPI perçoit des taxes:
+
+- a. sur la délivrance et le maintien en vigueur des titres de propriété intellectuelle;
+- b. sur la tenue et la mise à disposition des registres;
+- c. sur l’octroi d’autorisations à des sociétés de gestion collective et sur leur surveillance;
+- d. sur les publications légalement prescrites, et
+- e. sur d’autres mesures d’exécution prévues par la législation sur la propriété intellectuelle.[^14]
+
+<sup>2</sup> …[^15]
 
 <sup>3</sup> Le règlement des taxes de l’IPI est soumis à l’approbation du Conseil fédéral.
 
@@ -148,7 +156,7 @@ Les moyens d’exploitation de l’IPI se composent des taxes qu’il perçoit p
 
 La rémunération des prestations de l’IPI est adaptée à l’évolution des prix du marché; l’IPI publie les tarifs en vigueur.
 
-###### Art. 15[^15]
+###### Art. 15[^16]
 
 ###### Art. 16 Réserves
 
@@ -167,23 +175,23 @@ Est réservé le droit fédéral régissant:
 - a. la taxe sur la valeur ajoutée grevant les rémunérations au sens de l’art. 14;
 - b. l’impôt anticipé et les droits de timbre.
 
-# Section 5 Référendum et entrée en vigueur[^16]
+# Section 5 Référendum et entrée en vigueur[^17]
 
-###### Art. 18[^17]
+###### Art. 18[^18]
 
-###### Art. 19 …[^18]
+###### Art. 19 …[^19]
 
 <sup>1</sup> La présente loi est sujette au référendum facultatif.
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur:[^19] 1<sup>er</sup> janv. 1996<br>Art. 3 et 4, al. 1, 2 et 4: 15 nov. 1995<br>Art. 4, al. 3 et 13, al. 3: 1<sup>er</sup> janv. 1997
+Date de l’entrée en vigueur:[^20] 1<sup>er</sup> janv. 1996<br>Art. 3 et 4, al. 1, 2 et 4: 15 nov. 1995<br>Art. 4, al. 3 et 13, al. 3: 1<sup>er</sup> janv. 1997
 
 Annexe
 
 # Modification du droit en vigueur
 
-…[^20]
+…[^21]
 
 [^1]: RS 101
 [^2]: Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2017 (RO 2015 3631; FF 2009 7711).
@@ -198,10 +206,11 @@ Annexe
 [^11]: RS 172.220.1
 [^12]: Phrase introduite par le ch. I 1 de la LF du 20 juin 2003 sur la rémunération et sur d’autres conditions contractuelles convenues avec les cadres du plus haut niveau hiérarchique et les membres des organes dirigeants des entreprises et établissements de la Confédération, en vigueur depuis le 1er fév. 2004 (RO 2004 297; FF 2002 6972 6990).
 [^13]: Nouvelle teneur selon le ch. I 1 de la LF du 17 juin 2005 sur le programme d’allégement budgétaire 2004, en vigueur depuis le 1er janv. 2006 (RO 2005 5427; FF 2005 693).
-[^14]: Abrogé par le ch. I 1 de la LF du 17 juin 2005 sur le programme d’allégement budgétaire 2004, avec effet au 1er janv. 2006 (RO 2005 5427; FF 2005 693).
+[^14]: Nouvelle teneur selon le ch. I 1 de la LF du 22 déc. 2023 sur l’introduction d’une procédure simplifiée de destruction de petits envois dans le droit de la propriété intellectuelle, en vigueur depuis le 1er juil. 2025 (RO 2025 313; FF 2023 1184).
 [^15]: Abrogé par le ch. I 1 de la LF du 17 juin 2005 sur le programme d’allégement budgétaire 2004, avec effet au 1er janv. 2006 (RO 2005 5427; FF 2005 693).
-[^16]: Nouvelle teneur selon le ch. II 6 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, en vigueur depuis le 1er août 2008 (RO 2008 3437; FF 2007 5789).
-[^17]: Abrogé par le ch. II 6 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
+[^16]: Abrogé par le ch. I 1 de la LF du 17 juin 2005 sur le programme d’allégement budgétaire 2004, avec effet au 1er janv. 2006 (RO 2005 5427; FF 2005 693).
+[^17]: Nouvelle teneur selon le ch. II 6 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, en vigueur depuis le 1er août 2008 (RO 2008 3437; FF 2007 5789).
 [^18]: Abrogé par le ch. II 6 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
-[^19]: ACF du 25 oct. 1995
-[^20]: Les mod. peuvent être consultées au RO 1995 5050.
+[^19]: Abrogé par le ch. II 6 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
+[^20]: ACF du 25 oct. 1995
+[^21]: Les mod. peuvent être consultées au RO 1995 5050.

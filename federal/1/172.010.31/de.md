@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/5050_5050_5050"
 title: "Bundesgesetz vom 24. März 1995 über Statut und Aufgaben des Eidgenössischen Instituts für Geistiges Eigentum (IGEG)"
 short: "IGEG"
 lang: "de"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/5050_5050_5050/20170101/de/xml/fedlex-data-admin-ch-eli-cc-1995-5050_5050_5050-20170101-de-xml-5.xml"
+version: "2025-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/5050_5050_5050/20250701/de/xml/fedlex-data-admin-ch-eli-cc-1995-5050_5050_5050-20250701-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz <br>über Statut und Aufgaben des <br>Eidgenössischen Instituts f�
 
 (IGEG)
 
-vom 24. März 1995 (Stand am 1. Januar 2017)
+vom 24. März 1995 (Stand am 1. Juli 2025)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -138,9 +138,17 @@ Die Betriebsmittel des IGE setzen sich zusammen aus den Gebühren für seine hoh
 
 ###### Art. 13 Gebühren für hoheitliche Tätigkeit
 
-<sup>1</sup> Das IGE erhebt Gebühren im Zusammenhang mit dem Erteilen und Aufrechterhalten von immaterialgüterrechtlichen Schutztiteln, dem Führen und Auflegen von Registern, der Bewilligungserteilung und der Aufsicht über die Verwertungsgesellschaften sowie den gesetzlich vorgeschriebenen Publikationen.
+<sup>1</sup>
 
-<sup>2</sup> …[^14]
+Das IGE erhebt Gebühren für:
+
+- a. das Erteilen und das Aufrechterhalten von immaterialgüterrechtlichen Schutztiteln;
+- b. das Führen und das Auflegen von Registern;
+- c. die Bewilligungserteilung an und die Aufsicht über die Verwertungsgesellschaften;
+- d. die gesetzlich vorgeschriebenen Publikationen; und
+- e. weitere Vollzugshandlungen nach den Erlassen auf dem Gebiet des geistigen Eigentums.[^14]
+
+<sup>2</sup> …[^15]
 
 <sup>3</sup> Die Gebührenordnung des IGE unterliegt der Genehmigung durch den Bundesrat.
 
@@ -148,7 +156,7 @@ Die Betriebsmittel des IGE setzen sich zusammen aus den Gebühren für seine hoh
 
 Die Entgelte für Dienstleistungen des IGE richten sich nach dem Markt; das IGE gibt die jeweils geltenden Ansätze bekannt.
 
-###### Art. 15[^15]
+###### Art. 15[^16]
 
 ###### Art. 16 Reserven
 
@@ -167,23 +175,23 @@ Vorbehalten bleibt das Bundesrecht über:
 - a. die Mehrwertsteuer auf Entgelten nach Artikel 14;
 - b. die Verrechnungssteuer und die Stempelabgaben.
 
-# 5. Abschnitt: Referendum und Inkrafttreten[^16]
+# 5. Abschnitt: Referendum und Inkrafttreten[^17]
 
-###### Art. 18[^17]
+###### Art. 18[^18]
 
-###### Art. 19 …[^18]
+###### Art. 19 …[^19]
 
 <sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens:[^19] 1. Januar 1996<br>für die Artikel 3 und 4 Absätze 1, 2 und 4: 15. November 1995 <br>für die Artikel 4 Absatz 3 und 13 Absatz 3: 1. Januar 1997
+Datum des Inkrafttretens:[^20] 1. Januar 1996<br>für die Artikel 3 und 4 Absätze 1, 2 und 4: 15. November 1995 <br>für die Artikel 4 Absatz 3 und 13 Absatz 3: 1. Januar 1997
 
 Anhang
 
 # Änderungen bisherigen Rechts
 
-…[^20]
+…[^21]
 
 [^1]: SR 101
 [^2]: Fassung gemäss Anhang Ziff. 1 des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2017 (AS 2015 3631; BBl 2009 8533).
@@ -198,10 +206,11 @@ Anhang
 [^11]: SR 172.220.1
 [^12]: Zweiter Satz eingefügt durch Ziff. I 1 des BG vom 20. Juni 2003 über die Entlöhnung und weitere Vertragsbedingungen des obersten Kaders und der Mitglieder leitender Organe von Unternehmen und Anstalten des Bundes, in Kraft seit 1. Febr. 2004 (AS 2004 297; BBl 2002 7496 7514).
 [^13]: Fassung gemäss Ziff. I 1 des BG vom 17. Juni 2005 über das Entlastungsprogramm 2004, in Kraft seit 1. Jan. 2006 (AS 2005 5427; BBl 2005 759).
-[^14]: Aufgehoben durch Ziff. I 1 des BG vom 17. Juni 2005 über das Entlastungsprogramm 2004, mit Wirkung seit 1. Jan. 2006 (AS 2005 5427; BBl 2005 759).
-[^15]: Aufgehoben durch Ziff. I 1 des BG vom 17. Juni 2005 über das Entlastungsprogramm 2004 mit Wirkung seit 1. Jan. 2006 (AS 2005 5427; BBl 2005 759).
-[^16]: Fassung gemäss Ziff. II 6 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, in Kraft seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
-[^17]: Aufgehoben durch Ziff. II 6 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
+[^14]: Fassung gemäss Ziff. I 1 des BG vom 22. Dez. 2023 über die Einführung eines vereinfachten Verfahrens zur Vernichtung von Kleinsendungen im Immaterialgüterrecht, in Kraft seit 1. Juli 2025 (AS 2025 313; BBl 2023 1184).
+[^15]: Aufgehoben durch Ziff. I 1 des BG vom 17. Juni 2005 über das Entlastungsprogramm 2004, mit Wirkung seit 1. Jan. 2006 (AS 2005 5427; BBl 2005 759).
+[^16]: Aufgehoben durch Ziff. I 1 des BG vom 17. Juni 2005 über das Entlastungsprogramm 2004 mit Wirkung seit 1. Jan. 2006 (AS 2005 5427; BBl 2005 759).
+[^17]: Fassung gemäss Ziff. II 6 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, in Kraft seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
 [^18]: Aufgehoben durch Ziff. II 6 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
-[^19]: BRB vom 25. Okt. 1995
-[^20]: Die Änderungen können unter AS 1995 5050 konsultiert werden.
+[^19]: Aufgehoben durch Ziff. II 6 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
+[^20]: BRB vom 25. Okt. 1995
+[^21]: Die Änderungen können unter AS 1995 5050 konsultiert werden.
