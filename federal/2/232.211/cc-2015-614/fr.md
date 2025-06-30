@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/614"
 title: "Ordonnance du 2 septembre 2015 sur la protection des armoiries de la Suisse et des autres signes publics (Ordonnance sur la protection des armoiries, OPAP)"
 short: "OPAP"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/614/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2015-614-20220101-fr-xml-6.xml"
+version: "2025-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/614/20250701/fr/xml/fedlex-data-admin-ch-eli-cc-2015-614-20250701-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur la protection des armoiries de la Suisse et<br>des autres sign
 
 (Ordonnance sur la protection des armoiries, OPAP)
 
-du 2 septembre 2015 (État le 1<sup>er</sup> janvier 2022)
+du 2 septembre 2015 (État le 1<sup>er</sup> juillet 2025)
 
 Le Conseil fédéral suisse,
 
@@ -69,23 +69,23 @@ Le cas échéant, la liste contient en plus des indications énumérées à l’
 
 L’IPI donne des renseignements sur le contenu de la liste.
 
-###### Art. 7 Intervention de l’Office fédéral de la douane et de la sécurité des frontières[^5]
+###### Art. 7[^5] Interventions lors de l’introduction de produits sur le territoire douanier ou de leur acheminement hors de celui-ci
 
-L’Office fédéral de la douane et de la sécurité des frontières (OFDF) est habilité à intervenir en cas d’introduction dans le territoire douanier ou de sortie dudit territoire de marchandises munies illicitement d’un signe public protégé suisse ou étranger, de même qu’en cas d’entreposage de telles marchandises dans un entrepôt douanier ou un dépôt franc.
+Les art. 7 à 9 s’appliquent aux interventions lors de l’introduction sur le territoire douanier ou de l’acheminement hors de celui-ci de produits désignés illicitement par un signe public protégé suisse ou étranger, de même qu’en cas d’entreposage de tels produits dans un entrepôt douanier ou un dépôt franc.
 
-###### Art. 8 Demande d’intervention de l’OFDF
+###### Art. 8 Demande d’intervention[^6]
 
 <sup>1</sup> Les ayants droit au sens des art. 20, 21 ou 22 LPAP peuvent présenter une demande d’intervention.
 
-<sup>2</sup> Les demandes doivent être présentées à la Direction générale des douanes.
+<sup>2</sup> Les demandes doivent être présentées à l’Office fédéral de la douane et de la sécurité des frontières (OFDF).[^7]
 
-<sup>3</sup> La Direction générale des douanes se prononce sur la demande au plus tard dans les 40 jours ouvrables après réception de tous les documents requis.
+<sup>3</sup> L’OFDF rend sa décision sur la demande au plus tard 40 jours après réception de tous les documents requis.[^8]
 
-<sup>4</sup> La demande est valable deux ans, à moins qu’elle ne prévoie une durée de validité plus courte. Elle peut être renouvelée.
+<sup>4</sup> Une fois approuvée, la demande est valable deux ans, à moins qu’elle ne spécifie une durée de validité plus courte. Elle peut être renouvelée.[^9]
 
-###### Art. 9 Autres dispositions applicables à l’intervention de l’OFDF
+###### Art. 9[^10] Autres dispositions applicables aux interventions
 
-Au demeurant, l’intervention de l’OFDF est régie par les art. 56 à 57 de l’ordonnance du 23 décembre 1992 sur la protection des marques[^6].
+Au demeurant, les interventions sont régies par les art. 54*a* et 55 à 57 de l’ordonnance du 23 décembre 1992 sur la protection des marques[^11].
 
 ###### Art. 10 Disposition transitoire
 
@@ -99,5 +99,10 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2017.
 [^2]: RS 941.210
 [^3]: RS 941.311
 [^4]: RS 946.512
-[^5]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589). Il a été tenu compte de cette mod. dans tout le texte.
-[^6]: RS 232.111
+[^5]: Nouvelle teneur selon le ch. I 6 de l'O du 14 mai 2025 sur l’introduction d’une procédure simplifiée de destruction de petits envois dans le droit de la propriété intellectuelle, en vigueur depuis le 1er juil. 2025 (RO 2025 376).
+[^6]: Nouvelle teneur selon le ch. I 6 de l'O du 14 mai 2025 sur l’introduction d’une procédure simplifiée de destruction de petits envois dans le droit de la propriété intellectuelle, en vigueur depuis le 1er juil. 2025 (RO 2025 376).
+[^7]: Nouvelle teneur selon le ch. I 6 de l'O du 14 mai 2025 sur l’introduction d’une procédure simplifiée de destruction de petits envois dans le droit de la propriété intellectuelle, en vigueur depuis le 1er juil. 2025 (RO 2025 376).
+[^8]: Nouvelle teneur selon le ch. I 6 de l'O du 14 mai 2025sur l’introduction d’une procédure simplifiée de destruction de petits envois dans le droit de la propriété intellectuelle, en vigueur depuis le 1er juil. 2025 (RO 2025 376).
+[^9]: Nouvelle teneur selon le ch. I 6 de l'O du 14 mai 2025 sur l’introduction d’une procédure simplifiée de destruction de petits envois dans le droit de la propriété intellectuelle, en vigueur depuis le 1er juil. 2025 (RO 2025 376).
+[^10]: Nouvelle teneur selon le ch. I 6 de l'O du 14 mai 2025 sur l’introduction d’une procédure simplifiée de destruction de petits envois dans le droit de la propriété intellectuelle, en vigueur depuis le 1er juil. 2025 (RO 2025 376).
+[^11]: RS 232.111
