@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "741.104"
 title: "Reglement über den Tarif der Gebühren und Kosten im Bereich der Zulassung von Personen und Fahrzeugen zum Strassenverkehr"
 lang: "de"
-version: "2024-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/741.104/versions/3246/show_as_json"
+version: "2025-07-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/741.104/versions/3481/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19261"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement<br>über den Tarif der Gebühren und Kosten im Bereich der Zulassung v
 
 (RTarVZV)
 
-vom 15.12.2021 (Stand 01.01.2024)
+vom 15.12.2021 (Stand 01.07.2025)
 
 Der Staatsrat des Kantons Wallis
 
@@ -45,6 +45,8 @@ beschliesst:
 
 - a) Erstellen eines Lernfahrausweises
 - b) Ausstellen eines Duplikats oder eines neuen Lernfahrausweises nach Verlust, Diebstahl oder infolge anderer Umstände, die einen Ersatz erforderlich machen
+
+<sup>2</sup> Ein elektronischer Lernfahrausweis wird gratis erteilt, solange ein Lernfahrausweis in Papierformat erforderlich ist. Zu einem späteren Zeitpunkt wird der Preis eines elektronischen Lernfahrausweis zum aktuellen Preis eines Lernfahrausweises in Papierformat in Rechnung gestellt. \*
 
 ###### Art. 3 Führerprüfungen
 
@@ -292,6 +294,7 @@ CSW RO/AGS 2021-176
 | 22.11.2023 | 01.01.2024 | Art. 3 Abs. 1, h), 1. | eingefügt | RO/AGS 2023-111 |
 | 22.11.2023 | 01.01.2024 | Art. 3 Abs. 1, h), 2. | eingefügt | RO/AGS 2023-111 |
 | 22.11.2023 | 01.01.2024 | Art. 3 Abs. 1, h), 3. | eingefügt | RO/AGS 2023-111 |
+| 16.04.2025 | 01.07.2025 | Art. 2 Abs. 2 | eingefügt | RO/AGS 2025-041 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -299,6 +302,7 @@ CSW RO/AGS 2021-176
 |---|---|---|---|---|
 | Erlass | 15.12.2021 | 01.01.2022 | Erstfassung | RO/AGS 2021-176 |
 | Erlasstitel | 22.03.2023 | 01.04.2023 | geändert | RO/AGS 2023-037 |
+| Art. 2 Abs. 2 | 16.04.2025 | 01.07.2025 | eingefügt | RO/AGS 2025-041 |
 | Art. 3 Abs. 1, d) | 21.12.2022 | 01.01.2023 | geändert | RO/AGS 2022-105 |
 | Art. 3 Abs. 1, e) | 21.12.2022 | 01.01.2023 | geändert | RO/AGS 2022-105 |
 | Art. 3 Abs. 1, h) | 21.12.2022 | 01.01.2023 | geändert | RO/AGS 2022-105 |

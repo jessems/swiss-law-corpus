@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "741.104"
 title: "Reglement über den Tarif der Gebühren und Kosten im Bereich der Zulassung von Personen und Fahrzeugen zum Strassenverkehr"
 lang: "fr"
-version: "2024-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/741.104/versions/3246/show_as_json"
+version: "2025-07-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/741.104/versions/3481/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19261"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement<br>fixant le tarif des émoluments et des frais en matière d'admissi
 
 (RTarOAC)
 
-du 15.12.2021 (état 01.01.2024)
+du 15.12.2021 (état 01.07.2025)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -45,6 +45,8 @@ arrête:
 
 - a) délivrance d'un permis d'élève conducteur
 - b) établissement d'un duplicata ou d'un nouveau permis d'élève conducteur suite à perte, vol ou toute autre circonstance nécessitant son remplacement
+
+<sup>2</sup> Un permis d'élève conducteur électronique sera délivré gratuitement tant qu'un permis d'élève conducteur en format papier est nécessaire. Ultérieurement le permis d'élève conducteur électronique sera facturé au prix du format papier actuel. \*
 
 ###### Art. 3 Examens de conduite
 
@@ -292,6 +294,7 @@ RCV RO/AGS 2021-176
 | 22.11.2023 | 01.01.2024 | Art. 3 al. 1, h), 1. | introduit | RO/AGS 2023-111 |
 | 22.11.2023 | 01.01.2024 | Art. 3 al. 1, h), 2. | introduit | RO/AGS 2023-111 |
 | 22.11.2023 | 01.01.2024 | Art. 3 al. 1, h), 3. | introduit | RO/AGS 2023-111 |
+| 16.04.2025 | 01.07.2025 | Art. 2 al. 2 | introduit | RO/AGS 2025-041 |
 
 # Tableau des modifications par disposition
 
@@ -299,6 +302,7 @@ RCV RO/AGS 2021-176
 |---|---|---|---|---|
 | Acte législatif | 15.12.2021 | 01.01.2022 | première version | RO/AGS 2021-176 |
 | Titre de l'acte législatif | 22.03.2023 | 01.04.2023 | modifié | RO/AGS 2023-037 |
+| Art. 2 al. 2 | 16.04.2025 | 01.07.2025 | introduit | RO/AGS 2025-041 |
 | Art. 3 al. 1, d) | 21.12.2022 | 01.01.2023 | modifié | RO/AGS 2022-105 |
 | Art. 3 al. 1, e) | 21.12.2022 | 01.01.2023 | modifié | RO/AGS 2022-105 |
 | Art. 3 al. 1, h) | 21.12.2022 | 01.01.2023 | modifié | RO/AGS 2022-105 |
