@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "151.211"
 title: "Geschäftsordnung des Grossen Rates"
 lang: "fr"
-version: "2024-10-01"
-source: "https://www.lexfind.ch/tolv/253815/fr"
+version: "2025-07-01"
+source: "https://www.lexfind.ch/tolv/259218/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23817"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Règlement
 du Grand Conseil (RGC)
-du 04.06.2013 (état au 01.10.2024)
+du 04.06.2013 (état au 01.07.2025)
 
 Le Grand Conseil du canton de Berne,
 vu l’article 3 de la loi du 4 juin 2013 sur le Grand Conseil (LGC)1),
@@ -924,9 +924,13 @@ groupes dont la force numérique ne leur donne pas droit à un siège directemen
 3
 
 Les changements dans la force numérique des groupes intervenant en cours
-de législature sont pris en compte lors de l’élection et de la désignation des
-commissions de la législature suivante ou lors de l’élection ou de la désignation
-complémentaire de membres des commissions.
+de législature n'ont aucune influence sur la répartition des sièges calculée en
+début de législature. *
+4
+
+En cas de dissolution d'un groupe existant ou de création d'un nouveau
+groupe en cours de législature, le calcul de la répartition des sièges est revu et,
+le cas échéant, les sièges sont réattribués. *
 Art. 44 Représentation de la Députation
 1
 La Députation a droit à un siège au moins par commission si elle peut présenter suffisamment de candidats et de candidates.
@@ -1232,31 +1236,26 @@ international ou intercantonal, arrêté de principe et arrêté de dépenses.
 
 Le rapport peut faire l’objet d’ajouts, de suppressions ou de corrections, apportés sur proposition de l’autorité qui a l’a rédigé, sous une forme adaptée, en
 règle générale sous forme d’un complément.
-
-151.211
-
-24
-
 Art. 67 Contenu
 1
 Le rapport relatif à un projet législatif, à un traité international ou intercantonal
 ou à un arrêté de principe renseigne sur les objectifs politiques recherchés et
-sur les problèmes devant être résolus. Si nécessaire, il commente les dispositions.
+sur les problèmes devant être résolus. *
+
+151.211
 2
+
+24
 
 Le rapport aborde en particulier les points suivants:
 
-a
-b
-c
+a * le contexte,
+b * les grandes lignes du projet,
+c* …
 d
-e
-
-le contexte et les besoins,
-la présentation du projet,
-les différentes solutions proposées ou étudiées,
 les aspects juridiques,
-la place du projet dans le programme gouvernemental de législature et
+d1 * les articles et dispositions du projet,
+e * la place du projet dans le programme gouvernemental de législature et
 dans d’autres planifications importantes,
 f
 les répercussions financières,
@@ -1264,8 +1263,8 @@ g
 les répercussions sur le personnel et l’organisation,
 h
 les répercussions sur les communes,
-i
-les répercussions sur l’économie.
+i * les répercussions sur l’économie,
+k * le résultat des éventuelles procédures de consultation ou des consultations.
 3
 Les présentes dispositions sont applicables par analogie aux rapports relatifs
 aux initiatives, aux contre-projets et aux projets populaires.
@@ -1273,23 +1272,20 @@ Art. 68 Arrêtés de dépenses
 1
 Le rapport relatif à un arrêté de dépenses renseigne sur les détails des dépenses. Il aborde en particulier les points suivants:
 a
-b
-c
-d
-e
-f
-
 la présentation du projet,
-le type de crédit,
-les autres solutions possibles,
+b* …
+c * les autres solutions possibles et les conséquences d'un abandon du projet,
+d
 les bases légales et la légalité de la dépense,
+e
 les motifs, de manière détaillée, dans le cas des dépenses liées,
-la place de l’arrêté dans le programme gouvernemental de législature et
-d’autres planifications importantes, en particulier le budget et le plan intégré mission-financement,
-g
-les répercussions sur le canton et les communes,
-h
-l’évaluation éventuellement prévue et les coûts induits.
+f * la place de l’arrêté dans le programme gouvernemental de législature et
+d’autres planifications importantes, en particulier le budget et le plan intégré mission-financement ainsi que le plan d'investissement intégré,
+f1 * les répercussions sur les finances, l’organisation, le personnel, l’informatique et les locaux,
+f2 * le type d'investissements et leurs effets,
+g * les répercussions sur les communes,
+g1 * les répercussions sur l'économie, l'environnement et la société.
+h* …
 2
 Si le projet est important ou de grande envergure, le rapport renseigne sur les
 détails des répercussions escomptées.
@@ -1312,7 +1308,7 @@ commission chargée de la préaviser n’a pas statué sur le soutien provisoire
 
 Le Grand Conseil décide s’il accorde son soutien provisoire.
 
-Art. 70
+Art. 70 Préavis
 1
 La commission chargée de préaviser l'initiative parlementaire peut soumettre
 préalablement le projet à des experts ou expertes.
@@ -1399,21 +1395,20 @@ Art. 75 Examen préalable des motions financières et réponse
 1
 La motion financière est soumise à l’avis du Conseil-exécutif ou de la Direction de la magistrature.
 2
+3
 
 Une réponse doit lui être donnée dans les deux mois.
 
-3
-
 Elle est préavisée par la Commission des finances ou par la Commission de
 justice.
-Art. 76 Délai de réponse aux questions
-1
-Les questions déposées le premier jour de la session avant 16 heures obtiennent une réponse pendant la même session.
 
 27
 
 151.211
 
+Art. 76 Délai de réponse aux questions
+1
+Les questions déposées au plus tard une semaine avant la session (dimanche soir) obtiennent une réponse au plus tard le jeudi de la première semaine de session. *
 Art. 77 Cours des délais de réponse
 1
 Le délai de réponse débute le dernier jour de la session ou, si l’intervention a
@@ -1447,16 +1442,16 @@ le plan des sessions et le programme de la session.
 
 Les objets devant être traités par le Grand Conseil sont soumis au Bureau
 deux semaines au plus tard avant le début de la session.
-Art. 81 Modification du programme de la session, délibération groupée
-1
-Des modifications peuvent être apportées au programme de la session tant
-que le Bureau ne l’a pas adopté. Elles requièrent ensuite l’approbation du
-Grand Conseil ou, si elles sont proposées par le Conseil-exécutif et la commission consultative, du président ou de la présidente du Grand Conseil.
 
 151.211
 
 28
 
+Art. 81 Modification du programme de la session, délibération groupée
+1
+Des modifications peuvent être apportées au programme de la session tant
+que le Bureau ne l’a pas adopté. Elles requièrent ensuite l’approbation du
+Grand Conseil ou, si elles sont proposées par le Conseil-exécutif et la commission consultative, du président ou de la présidente du Grand Conseil.
 2
 
 Tant que la délibération au Grand Conseil n’a pas débuté, un objet peut être
@@ -1503,6 +1498,11 @@ session aux membres du Grand Conseil.
 Art. 84
 1
 Les présences sont constatées au début de chaque séance.
+
+29
+
+151.211
+
 2
 
 Les membres du Grand Conseil qui ne peuvent pas participer à une séance
@@ -1510,10 +1510,6 @@ s’excusent préalablement.
 3
 
 Les noms des personnes absentes, excusées ou non, sont consignés au procès-verbal.
-
-29
-
-151.211
 
 8.4 Demande de parole et octroi de la parole
 Art. 85
@@ -1559,6 +1555,11 @@ le rapporteur ou la rapporteuse de la commission et l’auteur ou auteure de
 la proposition, de l’initiative parlementaire, de la motion ou du postulat.
 6
 L’ordre est rompu lorsqu’un député ou une députée souhaite répliquer brièvement à une attaque personnelle (déclaration personnelle).
+
+151.211
+
+30
+
 7
 
 Le président ou la présidente rappelle à l’ordre quiconque s’écarte du sujet en
@@ -1567,10 +1568,6 @@ délibération ou blesse les convenances parlementaires.
 
 Il ou elle retire la parole au député ou à la députée qui persiste à contrevenir
 à la discipline parlementaire.
-
-151.211
-
-30
 
 8.5 Délibération
 Art. 86 Mode de délibération et temps de parole
@@ -1604,28 +1601,30 @@ Le rapporteur ou la rapporteuse de la commission et le conseiller ou la
 conseillère d’Etat s’expriment brièvement.
 3
 
-Au surplus, le temps de parole est de
-
 a
 
+b
+
+Au surplus, le temps de parole est de
 cinq minutes pour les interventions des porte-parole des groupes, des auteurs et auteures des propositions et de l’auteur ou de l’auteure de l’initiative parlementaire, de la motion ou du postulat ou éventuellement du ou
 de la porte-parole de la Députation,
-b
 trois minutes pour les interventions des membres qui soutiennent une proposition déjà déposée ainsi que pour les autres membres et pour la seconde intervention du rapporteur ou de la rapporteuse de la commission,
 de l’auteur ou de l’auteure de l’initiative parlementaire, de la motion ou du
 postulat.
+
+31
+
+151.211
+
 4
+
 Le temps de parole est de trois minutes pour les interventions destinées à
 motiver le retrait de l’intervention parlementaire.
 Art. 88 Débat organisé
 1
 Lors du débat organisé, le temps de parole total et le nombre d’orateurs et
 d’oratrices sont limités.
-
-31
 2
-
-151.211
 
 Peuvent notamment faire l’objet du débat organisé
 
@@ -1677,20 +1676,19 @@ motion ou du postulat,
 les porte-parole des groupes,
 les membres du Grand Conseil n’appartenant à aucun groupe.
 
+151.211
+
+32
+
 Art. 90 Procédure écrite
 1
 Les interpellations et les questions sont traitées selon la procédure écrite.
 2
 
-Les interpellations sont jointes aux documents de la session, accompagnées
-de la réponse, et publiées dans le Journal.
+Elles sont publiées avec les documents de la session sur Internet, accompagnées de la réponse. *
 3
 
-Les questions sont distribuées aux membres du Grand Conseil, accompagnées de la réponse, et publiées dans le Journal.
-
-151.211
-
-32
+…*
 
 8.6 Propositions
 Art. 91 Motion d’ordre
@@ -1735,23 +1733,23 @@ Art. 93 Renvoi de propositions
 1
 Le président ou la présidente renvoie les propositions qui ne sont pas en rapport direct avec l’affaire en cours.
 
+33
+
+151.211
+
 8.7 Entrée en matière et discussion par article
 Art. 94
 1
 Le Grand Conseil décide d’abord s’il veut traiter l’affaire (débat d’entrée en
 matière).
 2
-3
 
 S’il refuse d’entrer en matière, l’affaire est classée.
 
+3
+
 Après l’entrée en matière, le Grand Conseil passe à la discussion par article.
 Il peut aussi décider de discuter le projet par chapitre ou dans son ensemble.
-
-33
-
-151.211
-
 4
 
 L’entrée en matière est obligatoire lorsqu’il s’agit d’affaires dont le traitement
@@ -1789,6 +1787,10 @@ Si la proposition est adoptée, l’article, le chapitre ou la partie en cause e
 
 La discussion ne peut pas être rouverte sur l’entrée en matière.
 
+151.211
+
+34
+
 8.9 Délibération et vote des projets législatifs
 Art. 98 Seconde lecture
 1
@@ -1797,11 +1799,6 @@ discussion par article.
 2
 
 Tant que le projet n’a pas fait l’objet du vote final, le Grand Conseil peut décider le maintien de la seconde lecture.
-
-151.211
-
-34
-
 Art. 99 Vote d’ensemble et vote final
 1
 A l’issue de la première lecture, le projet législatif qui doit être soumis à une
@@ -1841,7 +1838,11 @@ l’autre. Le double oui est exclu.
 
 S’il n’est pas possible de les opposer l’une à l’autre, elles sont mises aux voix
 séparément.
+
+35
 4
+
+151.211
 
 Les propositions ne suscitant aucune opposition sont réputées adoptées.
 
@@ -1850,11 +1851,6 @@ Art. 102 Elimination progressive des propositions
 Si plus de deux propositions sont déposées sur une même question, elles
 sont mises aux voix successivement, deux par deux (vote préliminaire), jusqu’à
 ce qu’il n’en reste plus que deux à opposer.
-
-35
-
-151.211
-
 2
 
 La mise aux voix des propositions débute avec celles qui divergent le moins
@@ -1897,22 +1893,23 @@ ceux qui la rejettent et enfin, ceux qui s’abstiennent.
 Si l’adoption est manifeste, le rejet et les abstentions peuvent ne pas être déterminés.
 3
 
+Les voix sont toujours comptées dans le cas
+
 a
+
+du vote d’ensemble et du vote final,
+
+151.211
 b
 
-Les voix sont toujours comptées dans le cas
-du vote d’ensemble et du vote final,
+36
+
 d’un vote dont l’adoption requiert la majorité qualifiée des membres du
 Grand Conseil.
 
 Art. 105 Vote par appel nominal
 1
 Lorsque le vote a lieu par appel nominal, les membres du Grand Conseil répondent dans l’ordre alphabétique par «oui», «non» ou «abstention» à la question posée.
-
-151.211
-
-36
-
 2
 
 Seules comptent les voix des membres du Grand Conseil qui ont répondu immédiatement à l’appel.
@@ -1956,6 +1953,11 @@ Les Services parlementaires communiquent les résultats du vote.
 Art. 106 Vote du président ou de la présidente
 1
 Le président ou la présidente ne vote pas, sauf pour les élections.
+
+37
+
+151.211
+
 2
 
 Il ou elle a voix prépondérante en cas d’égalité des suffrages. Dans le cas du
@@ -1968,11 +1970,6 @@ Art. 107 Proclamation du résultat
 1
 Le président ou la présidente proclame le résultat du vote, qui est consigné
 au procès-verbal des décisions.
-
-37
-
-151.211
-
 Art. 108 Procès-verbal des décisions
 1
 Le Grand Conseil tient un procès-verbal de ses décisions qui indique
@@ -2005,26 +2002,26 @@ Les séances des organes du Grand Conseil se tiennent en principe en présence d
 Une séance d'un organe du Grand Conseil peut exceptionnellement se tenir
 sans rassemblement des membres, au sens où elle peut avoir lieu virtuellement, si les conditions suivantes sont réunies:
 a
-b
-c
-d
-e
 
 le Bureau du Grand Conseil a décidé d’admettre le principe de séances
 virtuelles des organes du Grand Conseil pour une période définie;
-un organe du Grand Conseil décide à la majorité de ses membres d’opter
-pour une telle solution;
-les affaires se prêtent à une prise de décision virtuelle;
-le travail des membres s’effectue exclusivement avec la plateforme informatique mise à disposition par le canton;
-les personnes participant à la séance garantissent que la confidentialité et
-la protection des données restent assurées même dans leur autre environnement (locaux, etc.).
 
 151.211
 
 38
 
-3
+b
 
+un organe du Grand Conseil décide à la majorité de ses membres d’opter
+pour une telle solution;
+c
+les affaires se prêtent à une prise de décision virtuelle;
+d
+le travail des membres s’effectue exclusivement avec la plateforme informatique mise à disposition par le canton;
+e
+les personnes participant à la séance garantissent que la confidentialité et
+la protection des données restent assurées même dans leur autre environnement (locaux, etc.).
+3
 Un organe du Grand Conseil peut exceptionnellement décider qu’une affaire
 fasse l’objet d’une décision par voie de circulation, si les conditions suivantes
 sont réunies:
@@ -2072,17 +2069,16 @@ Si des candidats et candidates sont élus alors que de par la loi, ils ne sont
 pas simultanément éligibles, la personne qui a recueilli le plus grand nombre
 de suffrages est élue.
 
+39
+
+151.211
+
 10 Cas particuliers d’objets soumis à délibération
 Art. 111 Pétitions et autres requêtes au Grand Conseil
 1
 La Commission de justice accuse réception des pétitions et requêtes ou les
 transmet à l’autorité compétente lorsqu’elles ne ressortissent pas au Grand
 Conseil.
-
-39
-
-151.211
-
 2
 
 Les pétitions qui concernent une affaire inscrite au programme de la session
@@ -2124,6 +2120,11 @@ b
 dans les autres cas, s’il veut accepter l’initiative ou en recommander le rejet au peuple.
 4
 S’il rejette l’initiative, il décide également s’il recommande au peuple d’adopter le contre-projet.
+
+151.211
+
+40
+
 Art. 114 Projet alternatif
 1
 Les projets alternatifs au sens de l’article 63, alinéa 2 de la Constitution cantonale8) doivent être présentés au plus tard à la fin de la discussion par article.
@@ -2131,15 +2132,6 @@ Les projets alternatifs au sens de l’article 63, alinéa 2 de la Constitution 
 
 En cas de présentation d’un projet alternatif, la discussion par article a lieu
 après la discussion par article du projet principal.
-
-8)
-
-RSB 101.1
-
-151.211
-
-40
-
 Art. 115 Référendum des autorités
 1
 La proposition de soumettre un projet soumis à la votation facultative à la votation obligatoire ou de soumettre une décision qui ne porte pas sur une question de procédure à la votation facultative peut être déposée oralement ou par
@@ -2183,6 +2175,9 @@ Celle-ci informe alors le Grand Conseil.
 
 Les membres du Grand Conseil sont informés régulièrement des procédures
 de consultation fédérales.
+8)
+
+RSB 101.1
 
 41
 
@@ -2420,10 +2415,10 @@ Art. 133
 La Chancellerie d’Etat accomplit en particulier les tâches suivantes pour le
 Grand Conseil, ses organes et les Services parlementaires:
 a
-b
-
 participer à la préparation et au déroulement des sessions;
-consigner les délibérations et les décisions du Grand Conseil au procèsverbal et assurer la rédaction du Journal;
+a1 * gérer l'infrastructure technique dans la salle du Grand Conseil et les salles
+de réunion;
+b* …
 c
 assurer le service de traduction;
 d
@@ -2434,12 +2429,8 @@ f
 publier des informations sous forme électronique, en particulier sur Internet;
 g
 gérer les finances et la comptabilité;
-h
-assurer le service informatique;
-i
-assurer le service des imprimés;
-k
-assurer la gestion des locaux et le service des huissiers.
+h–i * …
+k * assurer la gestion des locaux, la sécurité et le service des huissiers.
 2
 Les modalités de détail sont réglées dans une convention de prestations.
 3
@@ -2453,13 +2444,11 @@ Art. 134 Composition et organisation
 La Commission de rédaction (CRéd) est présidée par le chancelier ou la
 chancelière. Elle compte huit autres membres issus
 a
-b
-c
-d
-
 du Grand Conseil,
+b
 de la Chancellerie d’Etat et du service d’accompagnement législatif,
-des autorités judiciaires cantonales supérieures et
+c * des autorités judiciaires ou du Ministère public,
+d
 de l’Université.
 2
 Elle peut faire appel
@@ -2495,8 +2484,8 @@ Le Grand Conseil peut décider, avant ou après le vote final, de soumettre un
 projet législatif encore une fois à la Commission de rédaction.
 Art. 136 Indemnités
 1
-Les membres de la Commission de rédaction touchent les mêmes jetons de
-présence que les membres du Grand Conseil.
+Les membres du Grand Conseil siégeant à la Commission de rédaction
+touchent les jetons de présence prévus à l'article 124. *
 
 13 Dispositions finales
 Art. 137 Modification d’un acte législatif
@@ -2563,6 +2552,13 @@ Décision
 02.09.2024
 02.09.2024
 02.09.2024
+02.06.2025
+02.06.2025
+02.06.2025
+02.06.2025
+02.06.2025
+02.06.2025
+02.06.2025
 
 Entrée en vigueur
 01.06.2014
@@ -2599,6 +2595,13 @@ Entrée en vigueur
 01.10.2024
 01.10.2024
 01.10.2024
+01.07.2025
+01.07.2025
+01.07.2025
+01.07.2025
+01.07.2025
+01.07.2025
+01.07.2025
 
 Elément
 
@@ -2640,6 +2643,13 @@ Art. 40 al. 4, b
 Art. 57 al. 1
 Art. 57a
 Art. 126 al. 2
+Art. 43 al. 3
+Art. 43 al. 4
+Art. 67 al. 1
+Art. 67 al. 2, a
+Art. 67 al. 2, b
+Art. 67 al. 2, c
+Art. 67 al. 2, d1
 
 première version
 modifié
@@ -2675,6 +2685,13 @@ modifié
 modifié
 introduit
 modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+abrogé
+introduit
 
 13-87
 22-042
@@ -2710,10 +2727,137 @@ modifié
 24-043
 24-043
 24-043
+25-051
+25-051
+25-051
+25-051
+25-051
+25-051
+25-051
 
 151.211
+Décision
+02.06.2025
+02.06.2025
+02.06.2025
+02.06.2025
+02.06.2025
+02.06.2025
+02.06.2025
+02.06.2025
+02.06.2025
+02.06.2025
+02.06.2025
+02.06.2025
+02.06.2025
+02.06.2025
+02.06.2025
+02.06.2025
+02.06.2025
+02.06.2025
+02.06.2025
+02.06.2025
+02.06.2025
 
 48
+Entrée en vigueur
+01.07.2025
+01.07.2025
+01.07.2025
+01.07.2025
+01.07.2025
+01.07.2025
+01.07.2025
+01.07.2025
+01.07.2025
+01.07.2025
+01.07.2025
+01.07.2025
+01.07.2025
+01.07.2025
+01.07.2025
+01.07.2025
+01.07.2025
+01.07.2025
+01.07.2025
+01.07.2025
+01.07.2025
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 67 al. 2, e
+Art. 67 al. 2, i
+Art. 67 al. 2, k
+Art. 68 al. 1, b
+Art. 68 al. 1, c
+Art. 68 al. 1, f
+Art. 68 al. 1, f1
+Art. 68 al. 1, f2
+Art. 68 al. 1, g
+Art. 68 al. 1, g1
+Art. 68 al. 1, h
+Art. 76 al. 1
+Art. 90 al. 2
+Art. 90 al. 3
+Art. 133 al. 1, a1
+Art. 133 al. 1, b
+Art. 133 al. 1, h
+Art. 133 al. 1, i
+Art. 133 al. 1, k
+Art. 134 al. 1, c
+Art. 136 al. 1
+
+modifié
+modifié
+introduit
+abrogé
+modifié
+modifié
+introduit
+introduit
+modifié
+introduit
+abrogé
+modifié
+modifié
+abrogé
+introduit
+abrogé
+abrogé
+abrogé
+modifié
+modifié
+modifié
+
+25-051
+25-051
+25-051
+25-051
+25-051
+25-051
+25-051
+25-051
+25-051
+25-051
+25-051
+25-051
+25-051
+25-051
+25-051
+25-051
+25-051
+25-051
+25-051
+25-051
+25-051
+
+49
+
+151.211
 
 Tableau des modifications par disposition
 Elément
@@ -2743,17 +2887,24 @@ Art. 40 al. 4, a
 Art. 40 al. 4, a, 1.
 Art. 40 al. 4, a, 2.
 Art. 40 al. 4, b
+Art. 43 al. 3
+Art. 43 al. 4
 Art. 57 al. 1
 Art. 57a
-Art. 72 al. 5a
-Art. 105a
-Art. 105a
-Art. 105a al. 2
-Art. 105b
-Art. 105b
-Titre 8.12
-Art. 108a
-Art. 126 al. 2
+Art. 67 al. 1
+Art. 67 al. 2, a
+Art. 67 al. 2, b
+Art. 67 al. 2, c
+Art. 67 al. 2, d1
+Art. 67 al. 2, e
+Art. 67 al. 2, i
+Art. 67 al. 2, k
+Art. 68 al. 1, b
+Art. 68 al. 1, c
+Art. 68 al. 1, f
+Art. 68 al. 1, f1
+Art. 68 al. 1, f2
+Art. 68 al. 1, g
 
 04.06.2013
 02.09.2024
@@ -2778,17 +2929,24 @@ Art. 126 al. 2
 02.09.2024
 02.09.2024
 02.09.2024
+02.06.2025
+02.06.2025
 02.09.2024
 02.09.2024
-07.03.2022
-29.11.2021
-04.09.2023
-04.09.2023
-29.11.2021
-04.09.2023
-29.11.2021
-29.11.2021
-02.09.2024
+02.06.2025
+02.06.2025
+02.06.2025
+02.06.2025
+02.06.2025
+02.06.2025
+02.06.2025
+02.06.2025
+02.06.2025
+02.06.2025
+02.06.2025
+02.06.2025
+02.06.2025
+02.06.2025
 
 Entrée en vigueur
 01.06.2014
@@ -2814,17 +2972,24 @@ Entrée en vigueur
 01.10.2024
 01.10.2024
 01.10.2024
+01.07.2025
+01.07.2025
 01.10.2024
 01.10.2024
-01.06.2022
-01.06.2022
-01.04.2024
-01.04.2024
-01.06.2022
-01.04.2024
-01.06.2022
-01.06.2022
-01.10.2024
+01.07.2025
+01.07.2025
+01.07.2025
+01.07.2025
+01.07.2025
+01.07.2025
+01.07.2025
+01.07.2025
+01.07.2025
+01.07.2025
+01.07.2025
+01.07.2025
+01.07.2025
+01.07.2025
 
 Modification
 
@@ -2855,12 +3020,19 @@ introduit
 modifié
 modifié
 introduit
-introduit
-introduit
-titre modifié
 modifié
 introduit
-titre modifié
+modifié
+modifié
+modifié
+abrogé
+introduit
+modifié
+modifié
+introduit
+abrogé
+modifié
+modifié
 introduit
 introduit
 modifié
@@ -2888,9 +3060,132 @@ modifié
 24-043
 24-043
 24-043
+25-051
+25-051
 24-043
 24-043
+25-051
+25-051
+25-051
+25-051
+25-051
+25-051
+25-051
+25-051
+25-051
+25-051
+25-051
+25-051
+25-051
+25-051
+
+151.211
+
+50
+
+Elément
+
+Décision
+
+Art. 68 al. 1, g1
+Art. 68 al. 1, h
+Art. 72 al. 5a
+Art. 76 al. 1
+Art. 90 al. 2
+Art. 90 al. 3
+Art. 105a
+Art. 105a
+Art. 105a al. 2
+Art. 105b
+Art. 105b
+Titre 8.12
+Art. 108a
+Art. 126 al. 2
+Art. 133 al. 1, a1
+Art. 133 al. 1, b
+Art. 133 al. 1, h
+Art. 133 al. 1, i
+Art. 133 al. 1, k
+Art. 134 al. 1, c
+Art. 136 al. 1
+
+02.06.2025
+02.06.2025
+07.03.2022
+02.06.2025
+02.06.2025
+02.06.2025
+29.11.2021
+04.09.2023
+04.09.2023
+29.11.2021
+04.09.2023
+29.11.2021
+29.11.2021
+02.09.2024
+02.06.2025
+02.06.2025
+02.06.2025
+02.06.2025
+02.06.2025
+02.06.2025
+02.06.2025
+
+Entrée en vigueur
+01.07.2025
+01.07.2025
+01.06.2022
+01.07.2025
+01.07.2025
+01.07.2025
+01.06.2022
+01.04.2024
+01.04.2024
+01.06.2022
+01.04.2024
+01.06.2022
+01.06.2022
+01.10.2024
+01.07.2025
+01.07.2025
+01.07.2025
+01.07.2025
+01.07.2025
+01.07.2025
+01.07.2025
+
+Modification
+
+Référence ROB
+
+introduit
+abrogé
+introduit
+modifié
+modifié
+abrogé
+introduit
+titre modifié
+modifié
+introduit
+titre modifié
+introduit
+introduit
+modifié
+introduit
+abrogé
+abrogé
+abrogé
+modifié
+modifié
+modifié
+
+25-051
+25-051
 22-026
+25-051
+25-051
+25-051
 22-042
 24-012
 24-012
@@ -2899,3 +3194,10 @@ modifié
 22-042
 22-042
 24-043
+25-051
+25-051
+25-051
+25-051
+25-051
+25-051
+25-051
