@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "625.31"
 title: "Verordnung zum Bundesgesetz über die Wehrpflichtersatzabgabe"
 lang: "de"
-version: "2021-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/625.31/versions/1338/show_as_json"
+version: "2025-07-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/625.31/versions/1568/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2425"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zum Bundesgesetz über die Wehrpflichtersatzabgabe
 
-vom 06.04.2004 (Stand 01.01.2021)
+vom 06.04.2004 (Stand 01.07.2025)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 
@@ -35,7 +35,13 @@ verordnet:
 
 <sup>1</sup> Als Rekurskommission wird das Obergericht eingesetzt. \*
 
-###### Art. 4a–5 \* …
+###### Art. 4a \* …
+
+###### Art. 4b \* Strafverfolgung
+
+<sup>1</sup> Erachtet das Amt für Militär und Bevölkerungsschutz die Voraussetzungen für eine Strafverfolgung für gegeben, überweist es die Akten an die Staatsanwaltschaft.
+
+###### Art. 5 \* …
 
 ###### Art. 6 Inkrafttreten
 
@@ -55,6 +61,7 @@ Lf. Nr. / Abl. 864
 | 24.11.2015 | 01.01.2016 | Art. 2 | aufgehoben | 1293 / 2015, S. 1348 |
 | 01.12.2020 | 01.01.2021 | Ingress | geändert | 1411 / 04.12.2020 |
 | 01.12.2020 | 01.01.2021 | Art. 4a | aufgehoben | 1411 / 04.12.2020 |
+| 11.06.2025 | 01.07.2025 | Art. 4b | eingefügt | 1525 / 13.06.2025 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -67,6 +74,7 @@ Lf. Nr. / Abl. 864
 | Art. 4 Abs. 1 | 07.05.2013 | 01.06.2013 | geändert | 1252 / 2013, S. 554 |
 | Art. 4a | 07.01.2014 | 01.01.2014 | eingefügt | 1265 / 2014, S. 6 |
 | Art. 4a | 01.12.2020 | 01.01.2021 | aufgehoben | 1411 / 04.12.2020 |
+| Art. 4b | 11.06.2025 | 01.07.2025 | eingefügt | 1525 / 13.06.2025 |
 | Art. 5 | 07.05.2013 | 01.06.2013 | aufgehoben | 1252 / 2013, S. 554 |
 
 [^1]: WPEG (SR 661)
