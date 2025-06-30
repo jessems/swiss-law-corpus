@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/340"
 title: "Ordinanza del 12 maggio 2010 concernente l'immissione sul mercato di prodotti fitosanitari (Ordinanza sui prodotti fitosanitari, OPF)"
 short: "OPF"
 lang: "it"
-version: "2025-04-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/340/20250415/it/xml/fedlex-data-admin-ch-eli-cc-2010-340-20250415-it-xml.xml"
+version: "2025-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/340/20250701/it/xml/fedlex-data-admin-ch-eli-cc-2010-340-20250701-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente l’immissione sul mercato<br>di prodotti fitosanitari
 
 (Ordinanza sui prodotti fitosanitari, OPF)
 
-del 12 maggio 2010 (Stato 15 aprile 2025)
+del 12 maggio 2010 (Stato 1° luglio 2025)
 
 Il Consiglio federale svizzero,
 
@@ -1520,6 +1520,17 @@ I prodotti fitosanitari contenenti principi attivi stralciati dall’allegato 1 
 | Mepanipyrim | 01.07.2025 | 01.01.2026 |
 | Virus della granulosi della capua, isolato GV-0001 | 01.07.2025 | 01.07.2026 |
 
+###### Art. 86m[^202] Disposizione transitoria della modifica del 21 maggio 2025
+
+I prodotti fitosanitari contenenti principi attivi stralciati dall’allegato 1 con la modifica del 21 maggio 2025 possono essere immessi sul mercato e utilizzati fino alle date seguenti:
+
+| Nome comune, <br>numero d’identificazione <br>del principio attivo | Termine per l’immissione sul mercato dei prodotti fitosanitari <br>contenenti il principio attivo | Termine per l’utilizzo <br>dei prodotti fitosanitari <br>contenenti il principio attivo |
+|---|---|---|
+| Fenpyrazamin | 01.01.2026 | 01.01.2027 |
+| Flufenacet | 01.01.2026 | 01.01.2027 |
+| Metribuzin | 01.01.2026 | 01.07.2026 |
+| Tritosulfuron | 01.01.2026 | 01.07.2026 |
+
 ## Sezione 3: Entrata in vigore
 
 ###### Art. 87
@@ -1550,12 +1561,12 @@ Allegato 1
 | Acequinocyl | 3-dodecyl-1,4-dihydro-1,4-dioxo-2-naphthyl acetate | 57960-19-7 | 760 | acaricida |
 | Acidi grassi da C7 a C20 |  |  |  | insetticida, acaricida, erbicida, fitoregolatore |
 | (Acido pelargonico) | acido nonanoico | 112-05-0 | 888 |  |
-| (Acidi grassi da C7 a C18 e sali di potassio insaturi C18) |  | 67701-09-1 | 889 |  |
+| (Acidi grassi da C7 a<br> C18 e sali di potassio<br> insaturi C18) |  | 67701-09-1 | 889 |  |
 | (Acido caprileico) | acido ottanoico | 124-07-2 | 887 |  |
 | (Acido caprico) | acido decanoico | 334-48-5 | 886 |  |
 | (Acidi grassi da C7 a C20) |  |  | 891 |  |
 | (Acido oleico) | acido cis-ottadec-9-enoico | 112-07-80 | 894 |  |
-| (e i relativi sali di sodio e di potassio) |  |  |  |  |
+| (e i relativi sali di sodio<br> e di potassio) |  |  |  |  |
 | Acido 1-naftilacetico | 1-naphthylacetic acid | 86-87-3 | 313 | fitoregolatore |
 | Acido acetico | acetic acid | 64-19-7 | ‑ | erbicida |
 | Acido benzoico | benzoate | 65-85-0 | 622 | disinfettante |
@@ -1610,8 +1621,9 @@ Allegato 1
 | Clorotoluron | 3-(3-chloro-p-tolyl)-1,1-dimethylurea | 15545-48-9 | 217 | erbicida |
 | Composti di rame |  |  | 44 | fungicida, battericida |
 |  | *Variante* (sotto forma di idrossido): copper(II) hydroxide | 20427-59-2 | 44.305 | fungicida, battericida |
-|  | *Variante* (sotto forma di preparati a base di calce, poltiglia bordolese): A mixture of calcium hydroxide and copper(II) sulfate | 8011-63-0 | 44.604 | fungicida |
+|  | *Variante* (sotto forma di preparati a base di calce, poltiglia bordolese): miscela di calcium hydroxide e copper(II) sulfate | 8011-63-0 | 44.604 | fungicida |
 |  | *Variante* (sotto forma di ottanoato): copper octanoate | 20543-04-8 | 44.407 | fungicida |
+|  | *Variante* (sotto forma di ossido): copper(I) oxide | 1317-39-1 | 44.603 | fungicida |
 |  | *Variante* (sotto forma di ossicloruro): dicopper chloride trihydroxide | 1332-65-6, 1332-40-7 | 44.602 | fungicida |
 |  | *Variante* (sotto forma di solfato di rame tribasico) | 12527-76-3 | 44.606 | fungicida |
 | Copolimeri stirene-butilacrilati |  |  | ‑ | repellente antiselvaggina |
@@ -1631,7 +1643,6 @@ Allegato 1
 | Dimethachlor | 2-chloro-N-(2-methoxyethyl)aceto-2’,6’-xylidide | 50563-36-5 | 688 | erbicida |
 | Dimethenamid-P | S-2-chloro-N-(2,4-dimethyl-3-thienyl)-N-(2-<br>methoxy-1-methylethyl)-acetamide | 163515-14-8 | 638 | erbicida |
 | Ditianon | 5,10-dihydro-5,10-dioxonaphtho[2,3-b]-1,4-dithi-in-<br>2,3-dicarbonitrile | 3347-22-6 | 153 | fungicida |
-| Dodemorph | 4-cyclododecyl-2,6-dimethylmorpholine | 1593-77-7 | 300 | fungicida |
 | Dodina | 1-dodecylguanidinium acetate | 2439-10-3 | 101 | fungicida |
 | E2Z13-18 Ac | E,Z-2,13 Octadecadien-1-yl acetate | 086252-74-6 | ‑ | feromone |
 | E3Z13-18 Ac | E,Z-3,13 Octadecadien-1-yl acetate | 053120-26-6 | ‑ | feromone |
@@ -1660,14 +1671,12 @@ Allegato 1
 | Fenossaprop-P-etile | (R)-2-[4-(6-chloro-2-benzoxazol-2-yloxy)phenoxy]propionate | 71283-80-2 | 484.202 | erbicida |
 | Fenpiroximate | tert-butyl (E)-α-(1,3-dimethyl-5-phenoxypyrazol-4-ylmethyleneamino-oxy)-p-toluate | 111812-58-9 | 695 | acaricida |
 | Fenpropidin | (RS)-1-[3-(4-tert-butylphenyl)-2-methylpropyl]piperidine | 67306-00-7 | 520 | fungicida |
-| Fenpyrazamine | S-Allyl-5-amino-2,3-dihydro- 2-isopropyl-3-oxo-4-(o-tolyl) pyrazol-1-carbothioat | 473798-59-3 | 832 | fungicida |
 | Flazasulfuron | 1-(4,6-dimethoxypyrimidin-2-yl)-3-(3-trifluoromethyl-2-pyridylsulfonyl)urea | 104040-78-0 | 595 | erbicida |
 | Flonicamid | N-cyanomethyl-4-(trifluoromethyl)nicotinamide | 158062-67-0 | 763 | insetticida |
 | Florasulam | 2’,6’,8-trifluoro-5-methoxy[1,2,4]triazolo[1,5-*c*]pyrimidine-2-sulfonanilide | 145701-23-1 | 616 | erbicida |
 | Fluazifop-P-butile | butyl-(R)-2-[4-(5-trifluormethyl-2-pyridyloxy)phenoxy]propionat | 79241-46-6 | 467.205 | erbicida |
 | Fluazinam | 3-chloro-N-(3-chloro-5-trifluoromethyl-2-pyridyl)-α,α,α-trifluoro-2,6-dinitro-p-toluidine | 79622-59-6 | 521 | fungicida |
 | Fludioxonil | 4-(2,2-difluoro-1,3-benzodioxol-4-yl)pyrrole-3-carbonitrile | 131341-86-1 | 522 | fungicida |
-| Flufenacet | N-(4-fluoro-phenyl)-N-isopropyl-2-(5-trifluoro-methyl-[1,3,4]thiadiazol-2-yloxy)-acetamide | 142459-58-3 | 588 | erbicida |
 | Flumiossazina | N-(7-fluoro-3,4-dihydro-3-oxo-4-prop-2-ynyl-2H-1,4-benzoxazin-6-yl)cyclohex-1-ene-1,2-dicarboximide | 103361-09-7 | 578 | erbicida |
 | Fluopicolide | 2,6-dichloro-N-[3-chloro-5-(trifluorométhyl)- 2-pyridylméthyl]benzamide | 239110-15-7 | 787 | fungicida |
 | Fluopyram | N-{2-[3-chloro-5-(trifluoromethyl)-2-pyridyl]ethyl}-á,á,á-trifluoro-o-toluamide | 658066-35-4 | 807 | fungicida |
@@ -1719,7 +1728,6 @@ Allegato 1
 | Mefenpir-dietile | diethyl (RS)-1-(2,4-dichlororphenyl)-5-methyl-2-pyrazoline-3,5-dicarboxylate | 135590-91-9 | 651.229 | erbicida «safener» |
 | Mefentrifluconazolo | (2RS)-2-[4-(4-chlorophenoxy)-2-(trifluoromethyl)phenyl]-1-(1H-1,2,4-triazol-1-yl)propan-2-ol | 1417782-03-6 | 1004 | fungicida |
 | Mepiquat | 1,1-dimethylpiperidinium*<br>Variante*: Mepiquat-chloride | 15302-91-7<br>24307-26-4 | 440<br>440.302 | fitoregolatore |
-| Meptildinocap | Miscela al 75-100 % di (RS)-2-(1- methylheptyl)-4,6- dinitrophenyl crotonate e al 25-0 % di (RS)-2-(1- methylheptyl)-4,6- dinitrophenyl isocrotonate | 6119-92-2 | 811 | fungicida |
 | Mesosulfuron-metile | methyl 2-[3-(4,6-dimethoxypyrimidin-2-yl)ureidosulfonyl]-4-methanesulfonamidomethylbenzoate | 208465-21-8 | 663.201 | erbicida |
 | Mesotrione | 2-(4-mesyl-2-nitrobenzoyl)cyclohexane-1,3-dione | 104206-82-8 | 625 | erbicida |
 | Metalaxil-M | methyl N-(methocyacetyl)-N-2,6-xylyl-D-alaninate | 70630-17-0 | 580 | fungicida |
@@ -1731,7 +1739,6 @@ Allegato 1
 | Metobromuron | 3-(4-bromophenyl)- 1-methoxy-1-methylurea | 3060-89-7 | 168 | erbicida |
 | Metossifenozide | *N*-tert-butyl-*N’*-(3-methoxy-o-toluoyl)-3,5-xylohydrazide | 161050-58-4 | 656 | insetticida |
 | Metrafenone | 3’-bromo-2,3,4,6’-tetramethoxy-2’,6-dimethylbenzophenone | 220899-03-6 | 752 | fungicida |
-| Metribuzin | 4-amino-6-tert-butyl-4,5-dihydro-3-methylthio-1,2,4-triazin-5-one | 21087-64-9 | 283 | erbicida |
 | Metsulfuron-metile | methyl-2-[[[[(4-methoxy-6-methyl-1,3,5-triazin-zyl)-amino]carbonyl]amino]sulfonil]benzoate | 74223-64-6 | 441.201 | erbicida |
 | Milbemectin | mixture of 70 % (10E,14E,16E)-(1R,4S,5’S,6R,6’R,8R,13R,20R,21R,24S)-6’-ethyl-21,24-dihydroxy-5’,11,13,22-tetramethyl-(3,7,19-trioxatetracyclo[15.6.1.14,8.020,24]pentacosa-10,14,16,22-tetraene)-6-spiro-2’-(tetrahydropyran)-2-one and 30 % (10E,14E,16E)-(1R,4S,5’S,6R,6’R,8R,13R,20R,21R,24S)-21,24-dihydroxy-5’,6’,11,13,22-pentamethyl-(3,7,19-trioxatetracyclo[15.6.1.14,8.020,24]pentacosa-10,14,16,22-tetraene)-6-spiro-2’-(tetrahydropyran)-2-one | 51596-10-2 (milbemycin A3) + 51596-11-3 (milbemycin A4) | 660 | acaricida, insetticida |
 | Napropamide | (RS)-N,N-diethyl-2-(1-naphthyloxy)propionamide | 15299-99-7 | 271 | erbicida |
@@ -1816,7 +1823,6 @@ Allegato 1
 | Trifloxystrobin | (E,E)-methoxyimino-{2-[1-(3-trifluoromethyl-<br>phenyl)-ethylideneaminooxymethyl]-phenyl}-acetic acid methyl ester | 141517-21-7 | 617 | fungicida |
 | Trinexapac-etile | ethyl 4-cyclopropyl(hydroxy)methylene-3,5-dioxocyclohexanecarboxylate | 95266-40-3 | 732.202 | fitoregolatore |
 | Triticonazolo | (±)-(E)-5+(4-chlorobenzylidene)-2,2-dimethyl-1-(1H-1,2,4-triazol-1-methyl)cyclopentanol | 131983-72-7 | 652 | fungicida |
-| Tritosulfuron | 1-(4-methoxy-6-trifluoromethyl-1,3,5-triazin-2-yl)-3-<br>(2-trifluoromethylbenzenesulfonyl)urea | 142469-14-5 | 735 | erbicida |
 | Valifenalate | Methyl-*N*-(isopropoxycarbonyl)-L-valyl- (3*RS*)-3-(4-chlorphenyl)-β-alaninat | 283159-90-0 | 857 | fungicida |
 | Winter Green Oil | - | - | - | insetticida |
 | Z11-14 Ac | (Z)-tetradec-11-en-1-yl acetate | 20711-10-8 | ‑ | feromone |
@@ -1863,7 +1869,7 @@ Allegato 1
 | Trichoderma asperellum – ceppo ICC 012 | Fungo antagonista | Funghi | fungicida |
 | Trichoderma gamsii – ceppo ICC 080 | Fungo antagonista | Funghi | fungicida |
 | Verticillium lecanii – ceppi IMI 328553, IMI 528555 | Fungo entomopatogeno | Funghi | insetticida |
-| Cydia pomonella Granulovirus (Virus della granulosi della carpocapsa, CpGV) isolati CpGV NPP-R2, CpGV NPP-R5, CpGV GV-0003, CpGV-I12, CpGV GV-0013, CpGV GV-0006, CpGV GV-0014 | Virus entomopatogeno | Virus | insetticida, sostanza a basso rischio |
+| Cydia pomonella Granulovirus (Virus della granulosi della carpocapsa, CpGV) isolati CpGV NPP-R2, CpGV NPP-R5, CpGV GV-0003, CpGV-I12, CpGV GV-0013, CpGV GV-0006, CpGV GV-0014 | Virus entomopatogeno | Virus | insetticida, sostanza a basso rischio |
 | Virus della poliendrosi nucleare di Helicoverpa armigera – ceppo HaNPV-BJ | Virus entomopatogeno | Virus | insetticida |
 | Xenorhabdus bovienii – ceppo ATCC35271 | Batteri entomopatogeni | Batteri | insetticida |
 
@@ -1911,6 +1917,7 @@ Allegato 1
 | Leptomastix dactylopii | Imenottero parassita | Insetti | insetticida |
 | Macrolophus pigmaeus | Cimice predatrice | Insetti | insetticida |
 | Metaphycus helvolus | Imenottero parassita | Insetti | insetticida |
+| Micromus angulatus | Neurottero predatore | Insetti | insetticida |
 | Microterys flavus | Imenottero parassita | Insetti | insetticida |
 | Neoseiulus cucumeris (sinonimo: Amblyseius cucumeris) | Acaro predatore | Acari | insetticida |
 | Orius insidiosus | Cimice predatrice | Insetti | insetticida |
@@ -1940,8 +1947,8 @@ Allegato 1
 | Nome comune | Specifica | Funzione/condizioni specifiche e limitazioni |
 |---|---|---|
 | Birra N. CAS: 8029-31-0 | Derrata alimentare secondo la legislazione sulle derrate alimentari | Utilizzo come esca per trappole a bicchiere per la cattura. |
-| Carbone argilloso – N. CAS: 7440-44-0 (carbone attivo)– N. CAS: 1333-86-4 (nero di carbone)– N. CAS: 1302-78-9 (bentonite) | Miscela di carbone di legna e di bentonite. Carbone di legna: purezza richiesta dal regolamento (UE) n. 231/2012[^202] Bentonite: purezza richiesta dal regolamento di esecuzione (UE) n. 1060/2013[^203] | Utilizzo nella lotta contro il mal dell’esca della vite per incorporazione nel suolo; dose max. 500 kg/ha |
-| Chitosano N. CAS: 9012-76-4 | ≥ 85 % di chitosano Tenore massimo di metalli pesanti: 20 mg/kg Grado alimentare, conforme alle specifiche per «l’estratto di chitosano dai funghi», come stabilito dal regolamento di esecuzione (UE) n. 2017/2470[^204] della Commissione. | Utilizzo come fungicida e battericida per il trattamento delle sementi o per applicazione fogliare; dose max. 800 g a.i/ha |
+| Carbone argilloso – N. CAS: 7440-44-0 (carbone attivo)– N. CAS: 1333-86-4 (nero di carbone)– N. CAS: 1302-78-9 (bentonite) | Miscela di carbone di legna e di bentonite. Carbone di legna: purezza richiesta dal regolamento (UE) n. 231/2012[^203] Bentonite: purezza richiesta dal regolamento di esecuzione (UE) n. 1060/2013[^204] | Utilizzo nella lotta contro il mal dell’esca della vite per incorporazione nel suolo; dose max. 500 kg/ha |
+| Chitosano N. CAS: 9012-76-4 | ≥ 85 % di chitosano Tenore massimo di metalli pesanti: 20 mg/kg Grado alimentare, conforme alle specifiche per «l’estratto di chitosano dai funghi», come stabilito dal regolamento di esecuzione (UE) n. 2017/2470[^205] della Commissione. | Utilizzo come fungicida e battericida per il trattamento delle sementi o per applicazione fogliare; dose max. 800 g a.i/ha |
 | Chitosano cloridrato N. CAS: 9012-76-4 | Purezza conforme alle specifiche della Farmacopea europea. Tenore massimo di metalli pesanti: 40 ppm | Utilizzo come fungicida e battericida per il trattamento delle sementi o per applicazione fogliare; dose max. 800 g a.i/ha |
 | Cloruro di sodio N. CAS: 7647-14-5 | Purezza 970 g/kg Derrata alimentare secondo la legislazione sulle derrate alimentari | Utilizzo come fungicida contro l’oidio della vite, stadi BBCH 10-57; dose max. 6 kg a.i/ha e anno; periodo d’attesa 30 giorni. Utilizzo come fungicida contro le tignole <br>della vite, stadi BBCH 55-91; dose <br>max. 3.6 kg a.i./ha e anno; periodo d’attesa 30 giorni. Utilizzo contro le malattie fungine nei funghi commestibili; max. 0.03g a.i./kg di substrato. |
 | Equisetum arvense L. | Purezza conforme alle specifiche della Farmacopea europea | Estrazione per decozione in acqua calda del fusto aereo sterile essiccato |
@@ -1949,12 +1956,12 @@ Allegato 1
 | Fruttosio N. CAS: 57-48-7 | Derrata alimentare secondo la legislazione sulle derrate alimentari | Utilizzo contro i vermi dei frutti del melo; dose max. 100 g/ha; max. 7 applicazioni all’anno. Utilizzo contro la cicalina della flavescenza dorata (Scafoideus titanus), stadi BBCH <br>17-57; max. 45 g/ha e anno. Utilizzo contro la peronospora della vite, <br>stadi BBCH 10-57; max. 240g/ha e anno. |
 | Olio di cipolla N. CAS: 8002-72-0 | Derrata alimentare secondo la legislazione sulle derrate alimentari | Su ombrellifere contro la mosca della carota |
 | Olio di girasole N. CAS: 8001-21-6 | Derrata alimentare secondo la legislazione sulle derrate alimentari | Utilizzo come fungicida su pomodoro contro l’oidio; stadi 32–71; concentrazione max. 0,5%; non trattare il fiore |
-| Idrogenocarbonato di sodio N. CAS: 144-55-8 | Derrata alimentare secondo la legislazione sulle derrate alimentari | Utilizzo come fungicida per le indicazioni seguenti:–verdura, piante ornamentali, viti, bacche, oidio, stadi BBCH 12-89; concentrazione max.: 1 %; periodo d’attesa 1 giorno;–melo, ticchiolatura, stadi 10-85; concentrazione max. 1 %; periodo d’attesa 1 giorno;–lotta contro le malattie nello stoccaggio di frutta, dopo il raccolto; max. 2 trattamenti; concentrazione max. 4 %. Lotta contro i muschi nelle piante in vaso; max. 122 kg/ha; testarne dapprima la tollerabilità su poche piante. |
+| Idrogenocarbonato di sodio N. CAS: 144-55-8 | Derrata alimentare secondo la legislazione sulle derrate alimentari | Utilizzo come fungicida per le indicazioni seguenti:verdura, piante ornamentali, viti, bacche, oidio, stadi BBCH 12-89; concentrazione max.: 1 %; periodo d’attesa 1 giorno;melo, ticchiolatura, stadi 10-85; concentrazione max. 1 %; periodo d’attesa 1 giorno;lotta contro le malattie nello stoccaggio di frutta, dopo il raccolto; max. 2 trattamenti; concentrazione max. 4 %. Lotta contro i muschi nelle piante in vaso; max. 122 kg/ha; testarne dapprima la tollerabilità su poche piante. |
 | Idrossido di calcio N. CAS: 1305-62-0 | 920 g/kg Qualità alimentare Le impurità seguenti non devono eccedere <br>i livelli seguenti (espressi in mg/kg di sostanza secca): bario: 300 mg/kg, fluoruro: 50 mg/kg, arsenico: 3 mg/kg, piombo: 2 mg/kg. | Utilizzo soltanto al di fuori del periodo vegetativo su frutta a granella e a nocciolo per la lotta contro i cancri. |
-| Latte scremato (latte magro) | Derrata alimentare secondo la legislazione sulle derrate alimentari | Il latte scremato utilizzato deve essere stato sottoposto a un trattamento termico secondo l’articolo 49 capoverso 1 dell’ordinanza del DFI del 16 dicembre 2016[^205] sui requisiti igienici (ORI). Il latte scremato non può essere utilizzato su parti commestibili di piante destinate all’alimentazione umana. L’utilizzo su uva da torchiare è consentito se sull’etichetta del vino da essa prodotto figurano le indicazioni di cui all’articolo 75 capoverso 1 lettera e dell’ordinanza del DFI del 16 dicembre 2016[^206] sulle bevande. |
+| Latte scremato (latte magro) | Derrata alimentare secondo la legislazione sulle derrate alimentari | Il latte scremato utilizzato deve essere stato sottoposto a un trattamento termico secondo l’articolo 49 capoverso 1 dell’ordinanza del DFI del 16 dicembre 2016[^206] sui requisiti igienici (ORI). Il latte scremato non può essere utilizzato su parti commestibili di piante destinate all’alimentazione umana. L’utilizzo su uva da torchiare è consentito se sull’etichetta del vino da essa prodotto figurano le indicazioni di cui all’articolo 75 capoverso 1 lettera e dell’ordinanza del DFI del 16 dicembre 2016[^207] sulle bevande. |
 | Lecitine N. CAS: 8002-43-5 | Derrata alimentare secondo la legislazione sulle derrate alimentari | Utilizzo come fungicida secondo le indicazioni seguenti:– melo, oidio, stadi BBCH 03-79; dose <br>max. 750 g a.i/ha; periodo d’attesa 5 giorni;– pesco, bolla del pesco, stadi BBCH 03-79; dose max. 750 g a.i/ha; periodo d’attesa 5 giorni;– uva spina, stadi BBCH 10–85; dose max. 2000 g a.i/ha; periodo d’attesa 5 giorni; – cetriolo, lattuga cappuccio, valerianella, pomodoro, cicoria belga, oidio, marciume delle foglie, alternaria, stadi BBCH 10-89; dose max. 2250 g a.i/ha; periodo d’attesa 5 giorni;– coltura ornamentale, stadi BBCH 10-89; dose max. 225 g a.i/ha;– vite, marcescenza e oidio, stadi <br>BBCH 10-85; dose max. 225 g a.i/ha; <br>periodo d’attesa 30 giorni;– fragola, lampone, malattie fungine, stadi BBCH 10-89; dose max. 1 kg a.i./ha;– patata, marciume, stadi BBCH 10-90; <br>dose max. 800 g a.i./ha;– carota, oidio, stadi BBCH 19-90; dose <br>max. 2 kg a.i./ha. |
 | Siero (siero di latte) | Derrata alimentare secondo la legislazione sulle derrate alimentari | Il siero utilizzato deve essere stato sottoposto a un trattamento termico secondo l’articolo 49 capoverso 1 ORI. Il siero non può essere utilizzato su parti commestibili di piante destinate all’alimentazione umana. L’utilizzo su uva da torchiare è consentito se sull’etichetta del vino da essa prodotto figurano le indicazioni di cui all’articolo 75 capoverso 1 lettera e dell’ordinanza del DFI del 16 dicembre 2016 sulle bevande. |
-| Perossido di idrogeno N. CAS: 7722-84-1 | Soluzione disciolta in acqua (< 5 %) Il perossido di idrogeno utilizzato per la produzione della soluzione deve avere una purezza conforme alle specifiche del JEFCA[^207] della FAO/OMS. | Utilizzo per la disinfezione delle sementi e delle cesoie |
+| Perossido di idrogeno N. CAS: 7722-84-1 | Soluzione disciolta in acqua (< 5 %) Il perossido di idrogeno utilizzato per la produzione della soluzione deve avere una purezza conforme alle specifiche del JEFCA[^208] della FAO/OMS. | Utilizzo per la disinfezione delle sementi e delle cesoie |
 | Fosfato biammonico N. CAS: 7783-28-0 | Qualità enologica | Utilizzo come esca per trappole a bicchiere per la cattura di massa della mosca della ciliegia e della mosca dell’olivo |
 | Polvere di semi di mostarda | Derrata alimentare secondo la legislazione sulle derrate alimentari | Utilizzo per il trattamento di sementi di grano; dose max. 1500 g a.i/100 kg di sementi |
 | *Salix* spp. Cortex | Purezza conformemente alle specifiche <br>della Farmacopea europea | Estrazione per infusione della corteccia <br>in acqua calda. Utilizzo come fungicida <br>per le indicazioni seguenti:– melo, oidio, ticchiolatura, stadi <br>BBCH 53-67; dose max. 2222 g a.i/ha;– pesco, bolla del pesco, stadi BBCH 10-57; dose max. 2222 g a.i/ha;– vite, marcescenza e oidio, stadi <br>BBCH 10-57; dose max. 667 g a.i/ha. |
@@ -1978,8 +1985,9 @@ Allegato 1
 | Clortoluron | 15545-48-9 |
 | Composti di rame | – |
 | *Variante* (sotto forma di idrossido): copper(II) hydroxide | 20427-59-2 |
-| *Variante* (sotto forma di preparati a base di calce, poltiglia bordolese): A mixture of calcium hydroxide and copper(II) sulfate | 8011-63-0 |
+| *Variante* (sotto forma di preparati a base di calce, poltiglia bordolese): miscela di calcium hydroxide e copper(II) sulfate | 8011-63-0 |
 | *Variante* (sotto forma di ottanoato): copper octanoate | 20543-04-8 |
+| *Variante* (sotto forma di ossido): copper(I) oxide | 1317-39-1 |
 | *Variante* (sotto forma di ossicloruro): dicopper chloride trihydroxide | 1332-65-6, 1332-40-7 |
 | *Variante* (sotto forma di solfato di rame tribasico) | 12527-76-3 |
 | Difenoconazolo | 119446-68-3 |
@@ -1989,7 +1997,6 @@ Allegato 1
 | Etoxazol | 153233-91-1 |
 | Famoxadone | 131807-57-3 |
 | Fludioxonil | 131341-86-1 |
-| Flufenacet | 142459-58-3 |
 | Fluopicolide | 239110-15-7 |
 | Flurocloridone | 61213-25-0 |
 | Imazamox | 114311-32-9 |
@@ -1997,7 +2004,6 @@ Allegato 1
 | Lenacil | 2164-08-1 |
 | Metconazolo | 125116-23-6 |
 | Metossifenozide | 161050-58-4 |
-| Metribuzin | 21087-64-9 |
 | Metsulfuron-methile | 74223-64-6 |
 | Nicosulfuron | 111991-09-4 |
 | Oxifluorfen | 42874-03-3 |
@@ -2041,11 +2047,11 @@ In casi eccezionali, l’approvazione di un principio attivo, un fitoprotettore 
 
 ## 3. Criteri per l’approvazione di un principio attivo
 
-I criteri per l’approvazione di un principio attivo corrispondono a quelli fissati nell’allegato II numero 3 del regolamento (CE) n. 1107/2009[^208].
+I criteri per l’approvazione di un principio attivo corrispondono a quelli fissati nell’allegato II numero 3 del regolamento (CE) n. 1107/2009[^209].
 
 ## 4. Sostanze candidate alla sostituzione
 
-Un principio attivo è approvato come sostanza candidata alla sostituzione a norma dell’articolo 5 se è soddisfatta una delle condizioni fissate nell’allegato II numero 4 del regolamento (CE) n 1107/2009[^209].
+Un principio attivo è approvato come sostanza candidata alla sostituzione a norma dell’articolo 5 se è soddisfatta una delle condizioni fissate nell’allegato II numero 4 del regolamento (CE) n 1107/2009[^210].
 
 ## 5. Principi attivi a basso rischio
 
@@ -2053,7 +2059,7 @@ Un principio attivo è approvato come sostanza candidata alla sostituzione a nor
 - 5.1.1.
   Un principio attivo diverso da un microrganismo non è considerato a basso rischio se adempie una delle seguenti condizioni:
   - a.
-    conformemente al regolamento (CE) n. 1272/2008[^210], è classificato o deve essere classificato in una delle categorie seguenti:
+    conformemente al regolamento (CE) n. 1272/2008[^211], è classificato o deve essere classificato in una delle categorie seguenti:
     - – cancerogeno di categoria 1 A, 1B o 2,
     - – mutageno di categoria 1 A, 1B o 2,
     - – tossico per la riproduzione di categoria 1 A, 1B o 2,
@@ -2065,7 +2071,7 @@ Un principio attivo è approvato come sostanza candidata alla sostituzione a nor
     - – tossicità per gli organismi acquatici, tossicità acuta o cronica di categoria 1, sulla base di test normalizzati appropriati,
     - – esplosivo,
     - – corrosivo per la pelle, di categoria 1 A, 1B o 1C;
-  - b. è stato identificato come sostanza prioritaria in virtù della direttiva 2000/60/CE[^211];
+  - b. è stato identificato come sostanza prioritaria in virtù della direttiva 2000/60/CE[^212];
   - c. è considerato perturbatore endocrino;
   - d. ha degli effetti neurotossici o immunotossici.
 - 5.1.2. Un principio attivo diverso da un microrganismo non è considerato a basso rischio se è persistente (tempo di dimezzamento nel suolo superiore a 60 giorni) o se il suo fattore di bioconcentrazione è superiore a 100.
@@ -2083,7 +2089,7 @@ Allegato 3
 
 <sup>1</sup> Il coformulante POE-tallowamine (n. CAS 61791-26-2) non può entrare nella composizioni di prodotti fitosanitari contenenti il principio attivo glifosato.
 
-<sup>2</sup> L’elenco dei coformulanti che non possono entrare nella composizione dei prodotti fitosanitari corrisponde a quello fissato nell’allegato III del regolamento (CE) n. 1107/2009[^212].
+<sup>2</sup> L’elenco dei coformulanti che non possono entrare nella composizione dei prodotti fitosanitari corrisponde a quello fissato nell’allegato III del regolamento (CE) n. 1107/2009[^213].
 
 Allegato 4
 
@@ -2091,7 +2097,7 @@ Allegato 4
 
 # Valutazione comparativa
 
-La procedura di valutazione comparativa di un prodotto fitosanitario contenente una sostanza candidata alla sostituzione corrisponde a quella fissata nell’allegato IV del regolamento (CE) n. 1107/2009[^213].
+La procedura di valutazione comparativa di un prodotto fitosanitario contenente una sostanza candidata alla sostituzione corrisponde a quella fissata nell’allegato IV del regolamento (CE) n. 1107/2009[^214].
 
 Allegato 5
 
@@ -2111,15 +2117,15 @@ Allegato 5
   comprendere un rapporto completo e obiettivo sugli studi svolti, con descrizione esauriente degli stessi o una giustificazione che possa essere accettata dal servizio d’omologazione o dai servizi di valutazione nel caso in cui:
   - 1. non vengano forniti dati o informazioni particolari, superflui in considerazione della natura del prodotto o del proposto uso dello stesso, oppure
   - 2. non sia scientificamente necessario o tecnicamente possibile fornire i dati e le informazioni richieste;
-- f. se del caso, essere state ottenute secondo le disposizioni della legge federale del 16 dicembre 2005[^214] sulla protezione degli animali (LPAn).
+- f. se del caso, essere state ottenute secondo le disposizioni della legge federale del 16 dicembre 2005[^215] sulla protezione degli animali (LPAn).
 
-<sup>1bis</sup> Nel caso di principi attivi che contengono un nanomateriale di cui all’articolo 2 capoverso 2 lettera q OPChim[^215], le informazioni devono inoltre contenere la composizione del nanomateriale, la forma delle particelle e la grandezza media dei granuli, nonché, se disponibili, la distribuzione dimensionale numerica, il rapporto superficie-volume, lo stato di aggregazione, il rivestimento e la funzionalizzazione di superficie.
+<sup>1bis</sup> Nel caso di principi attivi che contengono un nanomateriale di cui all’articolo 2 capoverso 2 lettera q OPChim[^216], le informazioni devono inoltre contenere la composizione del nanomateriale, la forma delle particelle e la grandezza media dei granuli, nonché, se disponibili, la distribuzione dimensionale numerica, il rapporto superficie-volume, lo stato di aggregazione, il rivestimento e la funzionalizzazione di superficie.
 
-<sup>2</sup> Le prove e le analisi intese a ottenere dati sulle proprietà e/o sulla sicurezza per gli esseri umani, gli animali o l’ambiente devono essere effettuate in osservanza ai principi dell’ordinanza del 18 maggio 2005[^216] sulla buona prassi di laboratorio (OBPL).
+<sup>2</sup> Le prove e le analisi intese a ottenere dati sulle proprietà e/o sulla sicurezza per gli esseri umani, gli animali o l’ambiente devono essere effettuate in osservanza ai principi dell’ordinanza del 18 maggio 2005[^217] sulla buona prassi di laboratorio (OBPL).
 
 ## 2. Sostanze chimiche
 
-<sup>1</sup> I requisiti cui devono adempiere i fascicoli riguardanti la domanda d’autorizzazione di un prodotto fitosanitario contenente sostanze chimiche o microrganismi corrispondono a quelli fissati nell’allegato del regolamento (UE) n. 283/2013[^217].
+<sup>1</sup> I requisiti cui devono adempiere i fascicoli riguardanti la domanda d’autorizzazione di un prodotto fitosanitario contenente sostanze chimiche o microrganismi corrispondono a quelli fissati nell’allegato del regolamento (UE) n. 283/2013[^218].
 
 <sup>2</sup> Per i prodotti fitosanitari che contengono nanomateriali di cui all’articolo 2 capoverso 2 lettera q OPChim, le informazioni devono inoltre contenere la composizione del nanomateriale, la forma delle particelle e la grandezza media dei granuli, nonché, se disponibili, la distribuzione dimensionale numerica, il rapporto superficie-volume, lo stato di aggregazione, il rivestimento e la funzionalizzazione di superficie.
 
@@ -2131,11 +2137,11 @@ Allegato 5
 | le autorità competenti (n. 3.2.3) | Servizio d’omologazione |
 | direttiva (CE) n. 2010/63/UE (n. 1.10) | Legge federale del 16 dicembre 2005 sulla protezione degli animali (LPAn) |
 | direttiva (CE) n. 2004/10/CE (n. 3.1) | Ordinanza del 18 maggio 2005 sulla buona prassi di laboratorio (OBPL) |
-| regolamento (CE) n. 396/2005/CE (n. 1.11, lett. s) | Ordinanza del DFI del 16 dicembre 2016[^218] concernente i livelli massimi per i residui di antiparassitari nei o sui prodotti di origine vegetale e animale (OAOVA) |
+| regolamento (CE) n. 396/2005/CE (n. 1.11, lett. s) | Ordinanza del DFI del 16 dicembre 2016[^219] concernente i livelli massimi per i residui di antiparassitari nei o sui prodotti di origine vegetale e animale (OAOVA) |
 
 ## 3. Microrganismi
 
-<sup>1</sup> I requisiti ai quali devono adempiere i fascicoli riguardanti la domanda d’iscrizione di un microrganismo nell’allegato 1 corrispondono a quelli fissati nell’allegato parte B del regolamento (UE) n. 544/2011[^219].
+<sup>1</sup> I requisiti ai quali devono adempiere i fascicoli riguardanti la domanda d’iscrizione di un microrganismo nell’allegato 1 corrispondono a quelli fissati nell’allegato parte B del regolamento (UE) n. 544/2011[^220].
 
 <sup>2</sup> Ai fini della corretta interpretazione dell’allegato parte B del regolamento (UE) n. 544/2011 si applicano le seguenti equivalenze terminologiche:
 
@@ -2162,22 +2168,22 @@ Allegato 6
   comprendere un rapporto completo e obiettivo sugli studi svolti, con descrizione esauriente degli stessi, nonché una giustificazione che possa essere accettata dal servizio d’omologazione nel caso in cui:
   - 1. non vengano forniti dati o informazioni particolari, superflui in considerazione della natura del prodotto o del proposto uso dello stesso, oppure
   - 2. non sia scientificamente necessario o tecnicamente possibile fornire i dati e le informazioni richieste;
-- f. se del caso, essere state ottenute secondo le disposizioni della LPAn[^220].
+- f. se del caso, essere state ottenute secondo le disposizioni della LPAn[^221].
 
-<sup>1bis</sup> Nel caso di prodotti fitosanitari che contengono un nanomateriale di cui all’articolo 2 capoverso 2 lettera q OPChim[^221], le informazioni devono inoltre contenere la composizione del nanomateriale, la forma delle particelle e la grandezza media dei granuli, nonché, se disponibili, la distribuzione dimensionale numerica, il rapporto superficie specifica-volume, lo stato di aggregazione, il rivestimento e la funzionalizzazione di superficie.
+<sup>1bis</sup> Nel caso di prodotti fitosanitari che contengono un nanomateriale di cui all’articolo 2 capoverso 2 lettera q OPChim[^222], le informazioni devono inoltre contenere la composizione del nanomateriale, la forma delle particelle e la grandezza media dei granuli, nonché, se disponibili, la distribuzione dimensionale numerica, il rapporto superficie specifica-volume, lo stato di aggregazione, il rivestimento e la funzionalizzazione di superficie.
 
-<sup>2</sup> Le prove e le analisi intese a ottenere dati sulle proprietà e/o sulla sicurezza per gli esseri umani, gli animali o l’ambiente devono essere effettuate in osservanza ai principi dell’OBPL[^222].
+<sup>2</sup> Le prove e le analisi intese a ottenere dati sulle proprietà e/o sulla sicurezza per gli esseri umani, gli animali o l’ambiente devono essere effettuate in osservanza ai principi dell’OBPL[^223].
 
 <sup>3</sup> Le informazioni richieste dovranno comprendere la classificazione e l’etichettatura proposta per il prodotto fitosanitario in conformità delle pertinenti direttive.
 
-<sup>4</sup> In casi particolari può essere necessario richiedere per alcune componenti della formulazione alcune delle informazioni previste nell’allegato II parte A della direttiva 91/414/CEE[^223]. Prima di procedere a siffatta richiesta, saranno esaminate tutte le informazioni sulla formulazione messe a disposizione dal servizio d’omologazione, in particolare quando:
+<sup>4</sup> In casi particolari può essere necessario richiedere per alcune componenti della formulazione alcune delle informazioni previste nell’allegato II parte A della direttiva 91/414/CEE[^224]. Prima di procedere a siffatta richiesta, saranno esaminate tutte le informazioni sulla formulazione messe a disposizione dal servizio d’omologazione, in particolare quando:
 
 - a. il diritto svizzero consente l’impiego di tale componente in alimenti, mangimi, medicinali o cosmetici; o
 - b. per il componente interessato è stata presentata una scheda di dati di sicurezza.
 
 ## 2. Prodotti fitosanitari contenenti sostanze chimiche
 
-<sup>1</sup> I requisiti cui devono adempiere i fascicoli riguardanti la domanda d’autorizzazione di un prodotto fitosanitario contenente sostanze chimiche o microrganismi corrispondono a quelli fissati nell’allegato del regolamento (UE) n. 284/2013[^224].
+<sup>1</sup> I requisiti cui devono adempiere i fascicoli riguardanti la domanda d’autorizzazione di un prodotto fitosanitario contenente sostanze chimiche o microrganismi corrispondono a quelli fissati nell’allegato del regolamento (UE) n. 284/2013[^225].
 
 <sup>2</sup> Per i prodotti fitosanitari che contengono nanomateriali di cui all’articolo 2 capoverso 2 lettera q OPChim, le informazioni devono inoltre contenere la composizione del nanomateriale, la forma delle particelle e la grandezza media dei granuli, nonché, se disponibili, la distribuzione dimensionale numerica, il rapporto superficie-volume, lo stato di aggregazione, il rivestimento e la funzionalizzazione di superficie.
 
@@ -2195,7 +2201,7 @@ Allegato 6
 
 ## 3. Prodotti fitosanitari contenenti microrganismi
 
-<sup>1</sup> I requisiti ai quali devono adempiere i fascicoli riguardanti la domanda d’autorizzazione di un prodotto fitosanitario contenente microrganismi corrispondono a quelli fissati nell’allegato parte B del regolamento (UE) n. 545/2011[^225].
+<sup>1</sup> I requisiti ai quali devono adempiere i fascicoli riguardanti la domanda d’autorizzazione di un prodotto fitosanitario contenente microrganismi corrispondono a quelli fissati nell’allegato parte B del regolamento (UE) n. 545/2011[^226].
 
 <sup>2</sup> Ai fini della corretta interpretazione dell’allegato parte B del regolamento (UE) n. 545/2011 si applicano le seguenti equivalenze terminologiche:
 
@@ -2211,17 +2217,17 @@ Allegato 7
 
 ## Introduzione
 
-<sup>1</sup> Nei casi in cui l’etichettatura secondo l’articolo 10 OPChim[^226] non fosse sufficiente per descrivere i rischi specifici che potrebbero intervenire con l’uso di prodotti fitosanitari, occorre descrivere, mediante le frasi specifiche riportate nel presente allegato, la natura dei particolari effetti sulla salute umana e degli animali nonché sull’ambiente.
+<sup>1</sup> Nei casi in cui l’etichettatura secondo l’articolo 10 OPChim[^227] non fosse sufficiente per descrivere i rischi specifici che potrebbero intervenire con l’uso di prodotti fitosanitari, occorre descrivere, mediante le frasi specifiche riportate nel presente allegato, la natura dei particolari effetti sulla salute umana e degli animali nonché sull’ambiente.
 
-<sup>2</sup> Le disposizioni del presente allegato sono applicabili anche ai prodotti fitofarmaceutici contenenti microrganismi, virus compresi, quali principi attivi. L’etichettatura di tali prodotti deve altresì essere conforme alle disposizioni relative ai test di sensibilizzazione cutanea e respiratoria di cui alla parte B dell’allegato del regolamento (UE) n. 283/2013[^227] e alla parte B dell’allegato del regolamento (UE) n. 284/2013[^228].
+<sup>2</sup> Le disposizioni del presente allegato sono applicabili anche ai prodotti fitofarmaceutici contenenti microrganismi, virus compresi, quali principi attivi. L’etichettatura di tali prodotti deve altresì essere conforme alle disposizioni relative ai test di sensibilizzazione cutanea e respiratoria di cui alla parte B dell’allegato del regolamento (UE) n. 283/2013[^228] e alla parte B dell’allegato del regolamento (UE) n. 284/2013[^229].
 
 <sup>3</sup> Visto che i prodotti fitosanitari sono omologati soltanto per determinati usi, spetta ai servizi di valutazione stabilire se si giustifichi o meno una determinata frase R (rischi particolari) o S (consigli di prudenza). A tal fine, si prendono in considerazione l’uso, la natura del preparato, l’imballaggio e altri fattori che possono comportare un rischio prevedibile.
 
 | Codice | Rischi particolari | Criteri per l’attribuzione delle frasi tipo |
 |---|---|---|
-| RSh 1 | Tossico per contatto oculare. | Questa frase deve essere utilizzata quando un esame dell’irritazione oculare, eseguito conformemente alla parte A numero 7.1.5 dell’allegato del regolamento (UE) n. 284/2013[^229] ha dato come risultato, tra gli animali sottoposti all’esame, chiari segni di tossicità sistemica (legati, p.es., all’inibizione della colinesterasi) o una mortalità che possono essere attribuite all’assorbimento del principio attivo attraverso le membrane mucose dell’occhio. La frase va impiegata anche se vi sono prove di tossicità sistemica nell’essere umano in seguito a contatto oculare. |
+| RSh 1 | Tossico per contatto oculare. | Questa frase deve essere utilizzata quando un esame dell’irritazione oculare, eseguito conformemente alla parte A numero 7.1.5 dell’allegato del regolamento (UE) n. 284/2013[^230] ha dato come risultato, tra gli animali sottoposti all’esame, chiari segni di tossicità sistemica (legati, p.es., all’inibizione della colinesterasi) o una mortalità che possono essere attribuite all’assorbimento del principio attivo attraverso le membrane mucose dell’occhio. La frase va impiegata anche se vi sono prove di tossicità sistemica nell’essere umano in seguito a contatto oculare. |
 | RSh 2 | Può causare fotosensibilizzazione. | Questa frase deve essere utilizzata ove sussistano prove chiare derivanti da sistemi sperimentali o da un’esposizione umana documentata che il prodotto presenti effetti fotosensibilizzanti. La frase va impiegata anche per i prodotti contenenti un dato principio attivo o un ingrediente di formulazione che presentano effetti fotosensibilizzanti nell’essere umano qualora il prodotto contenga tale componente fotosensibilizzante in una concentrazione di 1 per cento (p/p) o superiore. In questi casi devono essere specificate misure di protezione personale, come indicato nelle disposizioni generali dell’allegato 8. |
-| RSh 3 | Il contatto con il vapore può causare ustioni della pelle e bruciori agli occhi; il contatto con il liquido può causare congelamento. | Questa frase deve essere utilizzata, ove appropriato, per i prodotti fitosanitari preparati sotto forma di gas liquefatti (p. es. per i preparati di bromuro di metile). In questi casi devono essere specificate misure di protezione personale, come indicato nelle disposizioni generali dell’allegato 8. La frase non deve essere utilizzata se sono impiegate le seguenti indicazioni di pericolo:– R34 o R35 conformemente all’ordinanza del 18 maggio 2005[^230] sui prodotti chimici; o– H314 conformemente alle prescrizioni tecniche secondo l’allegato 2 numero 1 OPChim. |
+| RSh 3 | Il contatto con il vapore può causare ustioni della pelle e bruciori agli occhi; il contatto con il liquido può causare congelamento. | Questa frase deve essere utilizzata, ove appropriato, per i prodotti fitosanitari preparati sotto forma di gas liquefatti (p. es. per i preparati di bromuro di metile). In questi casi devono essere specificate misure di protezione personale, come indicato nelle disposizioni generali dell’allegato 8. La frase non deve essere utilizzata se sono impiegate le seguenti indicazioni di pericolo:– R34 o R35 conformemente all’ordinanza del 18 maggio 2005[^231] sui prodotti chimici; o– H314 conformemente alle prescrizioni tecniche secondo l’allegato 2 numero 1 OPChim. |
 
 Allegato 8
 
@@ -2243,7 +2249,7 @@ Tutti i prodotti fitosanitari devono recare sull’etichetta la seguente frase, 
 
 ### 2.1 Precauzioni specifiche per operatori (SPo)
 
-<sup>1</sup> Il servizio d’omologazione può prescrivere agli operatori l’uso di dispositivi di protezione individuale adeguati con indicazioni precise (tuta, grembiule, guanti, calzature solide, stivali di gomma, maschere, visiere, occhiali di protezione, elmetto, passamontagna o un tipo specifico di maschera a gas). Tali misure di precauzione supplementari si applicano in aggiunta alle frasi tipo di cui all’OPChim[^231].
+<sup>1</sup> Il servizio d’omologazione può prescrivere agli operatori l’uso di dispositivi di protezione individuale adeguati con indicazioni precise (tuta, grembiule, guanti, calzature solide, stivali di gomma, maschere, visiere, occhiali di protezione, elmetto, passamontagna o un tipo specifico di maschera a gas). Tali misure di precauzione supplementari si applicano in aggiunta alle frasi tipo di cui all’OPChim[^232].
 
 <sup>2</sup> Il servizio d’omologazione può inoltre stabilire compiti specifici che richiedono speciali dispositivi di protezione, quali la miscelazione, il carico o la manipolazione del prodotto non diluito, l’applicazione o la nebulizzazione del prodotto diluito, la manipolazione di materiali trattati di recente, come vegetali o suolo, o l’accesso a zone trattate di recente.
 
@@ -2258,7 +2264,7 @@ Tutti i prodotti fitosanitari devono recare sull’etichetta la seguente frase, 
 | SPo 1 | Dopo il contatto con la pelle, rimuovere dapprima il prodotto con un panno asciutto e quindi lavare abbondantemente con acqua. | La frase deve essere utilizzata per i prodotti fitosanitari contenenti ingredienti che possono reagire violentemente a contatto con l’acqua, quali i sali di cianuro e il fosfuro di alluminio. |
 | SPo 2 | Lavare tutto l’abbigliamento di protezione dopo l’impiego. | L’uso di questa frase è consigliato quando l’abbigliamento di protezione è necessario per proteggere gli operatori. È prescritto per i prodotti fitosanitari la cui etichetta contiene un elemento di cui all’allegato 5 numero 1.1 lettera a o c, numero 1.2 lettera a o b, numero 2.1 lettera a o c oppure numero 2.2 lettera a o b OPChim. |
 | SPo 3 | Una volta avviata la fumigazione, non inalare il fumo e abbandonare immediatamente la zona trattata. | Questa frase può essere impiegata per prodotti fitosanitari utilizzati per la fumigazione qualora non sia giustificato l’uso della maschera respiratoria. |
-| SPo 4 | L’imballaggio deve essere aperto all’esterno e in condizioni di tempo secco. | Questa frase deve essere utilizzata per i prodotti fitosanitari contenenti principi attivi che possono reagire violentemente a contatto con l’acqua o l’umidità dell’aria, come il fosfuro di alluminio, o che possono causare una combustione spontanea, come i ditiocarbamati (alchilene-bis). La frase può essere impiegata anche per i prodotti volatili classificati con:– R20, R23 o R26 conformemente all’ordinanza del 18 maggio 2005[^232] sui prodotti chimici; o– H330, H331 o H332 conformemente alle prescrizioni tecniche secondo l’allegato 2 numero 1 OPChim. Gli esperti devono essere consultati per i singoli casi al fine di valutare se le proprietà del preparato e l’imballaggio siano tali da causare danni all’operatore. |
+| SPo 4 | L’imballaggio deve essere aperto all’esterno e in condizioni di tempo secco. | Questa frase deve essere utilizzata per i prodotti fitosanitari contenenti principi attivi che possono reagire violentemente a contatto con l’acqua o l’umidità dell’aria, come il fosfuro di alluminio, o che possono causare una combustione spontanea, come i ditiocarbamati (alchilene-bis). La frase può essere impiegata anche per i prodotti volatili classificati con:– R20, R23 o R26 conformemente all’ordinanza del 18 maggio 2005[^233] sui prodotti chimici; o– H330, H331 o H332 conformemente alle prescrizioni tecniche secondo l’allegato 2 numero 1 OPChim. Gli esperti devono essere consultati per i singoli casi al fine di valutare se le proprietà del preparato e l’imballaggio siano tali da causare danni all’operatore. |
 | SPo 5 | Ventilare [a fondo/*per una durata da specificare/*fino all’essiccazione dello spray] le zone/serre trattate prima di accedervi. | Questa frase può essere utilizzata per i prodotti fitosanitari impiegati in serre o altri luoghi chiusi, quali i magazzini. |
 
 ### 2.2 Precauzioni specifiche per l’ambiente (SPe)
@@ -2524,7 +2530,7 @@ I servizi di valutazione valutano, tenendo conto dei modelli statistici appropri
 
 #### 9BI-2.4.2.4Residui presenti nei prodotti di origine animale
 
-I servizi di valutazione valutano le concentrazioni di residui nei prodotti di origine animale tenendo in considerazione le informazioni di cui all’allegato III parte A numero 8.4 della direttiva 91/414/CEE[^233] e i residui originati da altri usi.
+I servizi di valutazione valutano le concentrazioni di residui nei prodotti di origine animale tenendo in considerazione le informazioni di cui all’allegato III parte A numero 8.4 della direttiva 91/414/CEE[^234] e i residui originati da altri usi.
 
 #### 9BI-2.4.2.5Potenziale esposizione dei consumatori attraverso la dieta
 
@@ -2542,7 +2548,7 @@ Nella valutazione del destino e della distribuzione del prodotto fitosanitario n
 
 #### 9BI-2.5.1.1Destino e distribuzione nel suolo
 
-<sup>1</sup> I servizi di valutazione vagliano la possibilità che il prodotto fitosanitario nelle condizioni d’uso proposte raggiunga il suolo; se esiste questa possibilità, essi valutano il tasso e il meccanismo di degradazione nel suolo, la mobilità nel suolo e la variazione della concentrazione totale del principio attivo (residui estraibili e non estraibili[^234]), dei metaboliti e dei prodotti di degradazione e di reazione prevedibili nel suolo nella zona d’uso prevista dopo l’impiego del prodotto fitosanitario secondo le modalità proposte.
+<sup>1</sup> I servizi di valutazione vagliano la possibilità che il prodotto fitosanitario nelle condizioni d’uso proposte raggiunga il suolo; se esiste questa possibilità, essi valutano il tasso e il meccanismo di degradazione nel suolo, la mobilità nel suolo e la variazione della concentrazione totale del principio attivo (residui estraibili e non estraibili[^235]), dei metaboliti e dei prodotti di degradazione e di reazione prevedibili nel suolo nella zona d’uso prevista dopo l’impiego del prodotto fitosanitario secondo le modalità proposte.
 
 <sup>2</sup> Questa valutazione prende in considerazione quanto segue:
 
@@ -2808,7 +2814,7 @@ I servizi di valutazione valutano l’effettivo tenore di principio attivo del p
 <sup>1</sup> I servizi di valutazione valutano le proprietà fisiche e chimiche del prodotto fitosanitario e in particolare:
 
 - a. se esiste una specifica FAO appropriata, le proprietà fisiche e chimiche indicate nella stessa;
-- b. se non esistono specifiche FAO appropriate, tutte le proprietà fisiche e chimiche pertinenti per la formulazione citata nel «*Manual on the development and use of FAO specifications for plant protection products»*[^235].
+- b. se non esistono specifiche FAO appropriate, tutte le proprietà fisiche e chimiche pertinenti per la formulazione citata nel «*Manual on the development and use of FAO specifications for plant protection products»*[^236].
 
 <sup>2</sup> Questa valutazione prende in considerazione quanto segue:
 
@@ -2926,7 +2932,7 @@ Le istruzioni proposte per la pulizia delle attrezzature per l’applicazione de
 
 <sup>1</sup> L’autorizzazione non viene concessa se il grado di esposizione dell’operatore nella manipolazione e nell’impiego del prodotto fitosanitario secondo le modalità proposte, ivi compresi le dosi e il metodo di applicazione, supera il livello di AOEL.
 
-<sup>2</sup> Inoltre, la concessione dell’autorizzazione è subordinata al rispetto del valore limite stabilito per il principio attivo e/o per i componenti tossici presenti nel prodotto in applicazione dell’ordinanza del DFI del 16 dicembre 2016[^236] concernente i livelli massimi per i residui di antiparassitari nei o sui prodotti di origine vegetale e animale.
+<sup>2</sup> Inoltre, la concessione dell’autorizzazione è subordinata al rispetto del valore limite stabilito per il principio attivo e/o per i componenti tossici presenti nel prodotto in applicazione dell’ordinanza del DFI del 16 dicembre 2016[^237] concernente i livelli massimi per i residui di antiparassitari nei o sui prodotti di origine vegetale e animale.
 
 #### 9CI-2.4.1.2Indumenti o dispositivi di protezione
 
@@ -2958,7 +2964,7 @@ Le autorizzazioni devono assicurare che i residui provengano dalle quantità min
 
 <sup>1</sup> I servizi di valutazione, nel caso non esista una concentrazione massima di residui (LMR), ne stabiliscono una provvisoria. Le conclusioni relative ai livelli fissati devono essere valide per tutte le circostanze che possono influenzare la concentrazione di residui nella coltura, come i tempi e le dosi di applicazione, la frequenza e la modalità d’uso.
 
-<sup>2</sup> Basandosi sulla valutazione di potenziali residui in e su parti commestibili di vegetali e prodotti vegetali a opera del servizio di valutazione responsabile e sull’OAOVA[^237], l’USAV stabilisce le concentrazioni massime di principi attivi.
+<sup>2</sup> Basandosi sulla valutazione di potenziali residui in e su parti commestibili di vegetali e prodotti vegetali a opera del servizio di valutazione responsabile e sull’OAOVA[^238], l’USAV stabilisce le concentrazioni massime di principi attivi.
 
 #### 9CI-2.4.2.3Dose giornaliera ammissibile (DGA)
 
@@ -2989,7 +2995,7 @@ Quando i vegetali o i prodotti vegetali trattati sono destinati all’alimentazi
 
 #### 9CI-2.5.1.2Destino e comportamento nelle acque sotterranee
 
-L’autorizzazione non viene concessa se si può prevedere che, in seguito all’uso del prodotto fitosanitario nelle condizioni proposte, la concentrazione del principio attivo o dei pertinenti metaboliti, prodotti di degradazione o di reazione nelle acque sotterranee utilizzate come acqua potabile o previste a tal fine, non risponda ai requisiti dell’allegato 2 numero 22 OPAc[^238].
+L’autorizzazione non viene concessa se si può prevedere che, in seguito all’uso del prodotto fitosanitario nelle condizioni proposte, la concentrazione del principio attivo o dei pertinenti metaboliti, prodotti di degradazione o di reazione nelle acque sotterranee utilizzate come acqua potabile o previste a tal fine, non risponda ai requisiti dell’allegato 2 numero 22 OPAc[^239].
 
 #### 9CI-2.5.1.3Destino e comportamento nelle acque superficiali
 
@@ -3156,7 +3162,7 @@ Se l’etichetta proposta prescrive o raccomanda l’uso del preparato in associ
 
 <sup>8</sup> I servizi di valutazione devono tener conto dei documenti d’orientamento comunicati al comitato permanente per la catena alimentare e la salute degli animali.
 
-<sup>9</sup> Per quanto riguarda i microrganismi geneticamente modificati, occorre tener conto dell’OEDA[^239]. La valutazione completata nel quadro di tale direttiva deve essere fornita e tenuta in considerazione.
+<sup>9</sup> Per quanto riguarda i microrganismi geneticamente modificati, occorre tener conto dell’OEDA[^240]. La valutazione completata nel quadro di tale direttiva deve essere fornita e tenuta in considerazione.
 
 <sup>10</sup> Definizioni e spiegazioni di termini di microbiologia:
 
@@ -3586,7 +3592,7 @@ Occorre tener conto dei vari stadi di sviluppo/del ciclo di vita del microrganis
 
 <sup>2</sup> La base di una valutazione del destino e del comportamento ambientale è costituita da informazioni sull’origine e le proprietà (p. es. la specificità) del microrganismo/dei metaboliti/tossine residui e sull’impiego previsto. Il meccanismo d’azione del microrganismo va preso in considerazione.
 
-<sup>3</sup> Si deve procedere a una valutazione del destino e del comportamento dei metaboliti rilevanti noti che sono prodotti dal microrganismo. La valutazione, prevista per ciascun comparto ambientale, è effettuata in base ai criteri di cui alla sezione 7, punto iv), dell’allegato IIB della direttiva 91/414/CEE[^240].
+<sup>3</sup> Si deve procedere a una valutazione del destino e del comportamento dei metaboliti rilevanti noti che sono prodotti dal microrganismo. La valutazione, prevista per ciascun comparto ambientale, è effettuata in base ai criteri di cui alla sezione 7, punto iv), dell’allegato IIB della direttiva 91/414/CEE[^241].
 
 <sup>4</sup> Nella valutazione del destino e del comportamento ambientale del prodotto fitosanitario, i servizi di valutazione considerano tutti gli aspetti ambientali, inclusi flora e fauna. Il potenziale di persistenza e di moltiplicazione del microrganismo deve essere valutato in tutti i comparti ambientali, tranne qualora si possa dimostrare che un particolare microrganismo non raggiungerà un determinato comparto. La mobilità dei microrganismi e dei loro metaboliti/tossine residui deve essere presa in considerazione.
 
@@ -3813,7 +3819,7 @@ Il servizio d’omologazione informa i richiedenti circa le misure precisate all
 
 <sup>10</sup> Nessuna autorizzazione viene concessa se nel prodotto fitosanitario sono presenti metaboliti/tossine rilevanti (ossia che comportano un rischio per la salute umana e/o per l’ambiente) che si sa essere formati dal microrganismo e/o dai contaminanti microbici, tranne qualora si possa dimostrare che la quantità presente rimane a un livello accettabile prima e dopo l’uso proposto.
 
-<sup>11</sup> Il servizio d’omologazione provvede affinché siano applicate misure adeguate di controllo della qualità allo scopo di accertare l’identità del microrganismo e il contenuto del prodotto fitosanitario. Tali misure devono includere l’analisi dei rischi e dei punti critici di controllo (HACCP)[^241] o un sistema equivalente.
+<sup>11</sup> Il servizio d’omologazione provvede affinché siano applicate misure adeguate di controllo della qualità allo scopo di accertare l’identità del microrganismo e il contenuto del prodotto fitosanitario. Tali misure devono includere l’analisi dei rischi e dei punti critici di controllo (HACCP)[^242] o un sistema equivalente.
 
 ### 9CII-2 Principi specifici
 
@@ -3827,7 +3833,7 @@ Ai fini della concessione di un’autorizzazione, il servizio d’omologazione d
 
 #### 9CII-2.2.1Tenore minimo e massimo dei microrganismi
 
-Occorre disporre di informazioni sufficienti per permettere la valutazione del tenore minimo e massimo del microrganismo nel materiale utilizzato per la fabbricazione del prodotto fitosanitario e nel prodotto fitosanitario stesso. Il tenore di altri componenti e formulanti del prodotto fitosanitario e i microrganismi contaminanti derivati dal processo di produzione devono essere per quanto possibile definiti. Il servizio d’omologazione provvede affinché il livello di organismi contaminanti sia mantenuto entro limiti accettabili. Occorre inoltre indicare lo stato fisico e la natura del prodotto fitosanitario, di preferenza secondo il *«**Catalogue of pesticide formulation types and international coding system**»*[^242].
+Occorre disporre di informazioni sufficienti per permettere la valutazione del tenore minimo e massimo del microrganismo nel materiale utilizzato per la fabbricazione del prodotto fitosanitario e nel prodotto fitosanitario stesso. Il tenore di altri componenti e formulanti del prodotto fitosanitario e i microrganismi contaminanti derivati dal processo di produzione devono essere per quanto possibile definiti. Il servizio d’omologazione provvede affinché il livello di organismi contaminanti sia mantenuto entro limiti accettabili. Occorre inoltre indicare lo stato fisico e la natura del prodotto fitosanitario, di preferenza secondo il *«**Catalogue of pesticide formulation types and international coding system**»*[^243].
 
 #### 9CII-2.2.2Resistenza
 
@@ -3962,7 +3968,7 @@ I tempi di rientro e i periodi di attesa o altre precauzioni volte ad escludere 
 
 #### 9CII-2.6.1.9Condizioni di autorizzazione
 
-Le condizioni di autorizzazione devono essere conformi alla direttiva 98/24/CE[^243], e alla direttiva 2000/54/CE[^244]. Devono essere esaminati i dati sperimentali e le informazioni pertinenti per il riconoscimento dei sintomi di infezione o patogenicità e relative all’efficacia delle previste misure di pronto soccorso e terapeutiche. Le condizioni di autorizzazione devono essere inoltre conformi alla direttiva 2004/37/CE[^245]. Le condizioni di autorizzazione devono essere inoltre conformi alla direttiva 89/656/CEE[^246].
+Le condizioni di autorizzazione devono essere conformi alla direttiva 98/24/CE[^244], e alla direttiva 2000/54/CE[^245]. Devono essere esaminati i dati sperimentali e le informazioni pertinenti per il riconoscimento dei sintomi di infezione o patogenicità e relative all’efficacia delle previste misure di pronto soccorso e terapeutiche. Le condizioni di autorizzazione devono essere inoltre conformi alla direttiva 2004/37/CE[^246]. Le condizioni di autorizzazione devono essere inoltre conformi alla direttiva 89/656/CEE[^247].
 
 #### 9CII-2.6.2Impatto sulla salute dell’uomo e degli animali dovuto ai residui
 
@@ -4063,7 +4069,7 @@ Ogni imballaggio di un prodotto fitosanitario deve recare in modo chiaramente le
 
 - 1. il nome commerciale del prodotto fitosanitario;
 - 2. il nome e l’indirizzo del titolare dell’autorizzazione o del permesso di vendita, il numero d’omologazione del prodotto fitosanitario e, se si tratta di un’altra persona, il nome e l’indirizzo dei responsabili dell’imballaggio e dell’etichettatura finali del prodotto fitosanitario;
-- 3. il nome di ogni principio attivo, con indicazione precisa della forma chimica; il principio attivo deve essere indicato con il nome menzionato nell’allegato 1 oppure, se il principio attivo non vi figura, con la sua denominazione comune secondo l’Organizzazione internazionale di normazione (ISO *Common Name*); se questa non è disponibile, il principio attivo va indicato con la sua designazione chimica secondo le norme dell’Unione internazionale di chimica pura e applicata (norme IUPAC)[^247]; se il principio attivo è un microrganismo, deve essere indicato il nome della specie e del ceppo, dell’isolato o del biotipo; se il principio attivo è un macrorganismo, deve essere indicato il nome della specie e della selezione;
+- 3. il nome di ogni principio attivo, con indicazione precisa della forma chimica; il principio attivo deve essere indicato con il nome menzionato nell’allegato 1 oppure, se il principio attivo non vi figura, con la sua denominazione comune secondo l’Organizzazione internazionale di normazione (ISO *Common Name*); se questa non è disponibile, il principio attivo va indicato con la sua designazione chimica secondo le norme dell’Unione internazionale di chimica pura e applicata (norme IUPAC)[^248]; se il principio attivo è un microrganismo, deve essere indicato il nome della specie e del ceppo, dell’isolato o del biotipo; se il principio attivo è un macrorganismo, deve essere indicato il nome della specie e della selezione;
 - 4.
   la concentrazione di ciascun principio attivo espressa come segue:
   - 4.1 per i prodotti solidi, gli aerosol, i liquidi volatili con punto massimo di ebollizione a 50 °C o i liquidi viscosi con limite inferiore 1 Pas a 20 °C: in per cento del peso e in grammi per chilogrammo,
@@ -4112,7 +4118,7 @@ Allegato 12
 - a. non contiene alcun principio attivo elencato nell’allegato 1 parte E;
 - b. se è destinato a eliminare vegetali indesiderati o parti di vegetali oppure a influire sulla crescita indesiderata di vegetali, non contiene alcun principio attivo ad azione sistemica;
 - c.
-  l’etichettatura del prodotto non comprende alcun elemento di cui all’allegato 7 e secondo l’allegato 1 parti 2–5 del regolamento (CE) n. 1272/2008[^248] non è classificato o non va classificato in una delle categorie seguenti:
+  l’etichettatura del prodotto non comprende alcun elemento di cui all’allegato 7 e secondo l’allegato 1 parti 2–5 del regolamento (CE) n. 1272/2008[^249] non è classificato o non va classificato in una delle categorie seguenti:
   - 1. cancerogeno di categoria 1A, 1B o 2,
   - 2. mutageno di categoria 1A, 1B o 2,
   - 3. tossico per la riproduzione di categoria 1A, 1B o 2,
@@ -4130,9 +4136,9 @@ Allegato 12
 
 ## 2. Criteri di divieto ai sensi dell’articolo 68 capoverso 4 per l’uso di prodotti fitosanitari e coadiuvanti nelle zone d’insediamento
 
-- a. contengono un principio attivo elencato nell’allegato 1 parte E, tranne nel caso in cui figuri nell’allegato 1 dell’ordinanza del DEFR del 22 settembre 1997[^249] sull’agricoltura biologica;
+- a. contengono un principio attivo elencato nell’allegato 1 parte E, tranne nel caso in cui figuri nell’allegato 1 dell’ordinanza del DEFR del 22 settembre 1997[^250] sull’agricoltura biologica;
 - b.
-  l’etichettatura del prodotto contiene un elemento di cui all’allegato 7 o il prodotto è classificato o va classificato secondo l’allegato 1 parti 2–5 del regolamento (CE) n. 1272/2008[^250] in una delle categorie seguenti:
+  l’etichettatura del prodotto contiene un elemento di cui all’allegato 7 o il prodotto è classificato o va classificato secondo l’allegato 1 parti 2–5 del regolamento (CE) n. 1272/2008[^251] in una delle categorie seguenti:
   - 1. cancerogeno di categoria 1A, 1B o 2,
   - 2. mutageno di categoria 1A, 1B o 2,
   - 3. tossico per la riproduzione di categoria 1A, 1B o 2,
@@ -4342,52 +4348,53 @@ Allegato 12
 [^199]: RS 813.11
 [^200]: Introdotto dalla cifra I dell’O del DFI del 27 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 245).
 [^201]: Introdotto dalla cifra I dell’O del DFI del 6 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 3).
-[^202]: Regolamento (UE) n. 231/2012 della Commissione, del 9 marzo 2012, che stabilisce le specifiche degli additivi alimentari elencati negli allegati II e III del regolamento (CE) n. 1333/2008 del Parlamento europeo e del Consiglio, GU L 83 del 22.3.2012, pag. 1.
-[^203]: Regolamento di esecuzione (UE) n. 1060/2013 della Commissione, del 29 ottobre 2013, relativo all’autorizzazione della bentonite quale additivo per mangimi destinati a tutte le specie animali, GU L 289 del 31.10.2013, pag. 33.
-[^204]: Regolamento di esecuzione (UE) n. 2017/2470 della Commissione, del 20 dicembre 2017, che istituisce l’elenco dell’Unione dei nuovi alimenti a norma del regolamento (UE) 2015/2283 del Parlamento europeo e del Consiglio relativo ai nuovi alimenti, GU L 351 del 30.12.2017, pag. 72.
-[^205]: RS 817.024.1
-[^206]: RS 817.022.12
-[^207]: Comitato congiunto di esperti sugli additivi alimentari della FAO e dell’OMS
-[^208]: Regolamento (CE) n. 1107/2009 del Parlamento europeo e del Consiglio, del 21 ottobre 2009, relativo all’immissione sul mercato dei prodotti fitosanitari e che abroga le direttive del Consiglio 79/117/CEE e 91/414/CEE; modificato da ultimo dal Regolamento (UE) 2018/605 della Commissione, del 19 aprile 2018, GU L 101 del 20.4.2018, pag. 33.
-[^209]: Cfr. nota ad art. 3 cpv. 2.
-[^210]: Cfr. nota ad art. 3 cpv. 1 lett. d.
-[^211]: Direttiva 2000/60/CE del Parlamento europeo e del Consiglio, del 23 ottobre 2000, che istituisce un quadro per l’azione comunitaria in materia di acque, GU L 327 del 22.12.2000, pag. 1.
-[^212]: Cfr. nota a piè di pagina relativa all’art. 3 cpv. 2
-[^213]: Cfr. nota ad art. 3 cpv. 2.
-[^214]: RS 455
-[^215]: RS 813.11
-[^216]: RS 813.112.1
-[^217]: Regolamento (UE) n. 283/2013 della Commissione, dell’1° marzo 2013, che stabilisce i requisiti relativi ai dati applicabili alle sostanze attive, conformemente al regolamento (CE) n. 1107/2009 del Parlamento europeo e del Consiglio relativo all’immissione sul mercato dei prodotti fitosanitari, versione della GU L 93 del 3.4.2013, pag. 1.
-[^218]: RS 817.021.23
-[^219]: Cfr. nota a n. 2 cpv. 1.
-[^220]: RS 455
-[^221]: RS 813.11
-[^222]: RS 813.112.1
-[^223]: Cfr. nota ad art. 86 cpv. 1 lett. a.
-[^224]: Regolamento (UE) n. 284/2013 della Commissione, dell’1° marzo 2013, che stabilisce i requisiti relativi ai dati applicabili ai prodotti fitosanitari, conformemente al regolamento (CE) n. 1107/2009 del Parlamento europeo e del Consiglio relativo all’immissione sul mercato dei prodotti fitosanitari, versione della GU L 93 del 3.4.2013, pag. 85.
-[^225]: Cfr. nota a n. 2 cpv. 1.
-[^226]: RS 813.11
-[^227]: Cfr. nota a piè di pagina relativa all’all. 5 n. 2 cpv. 1.
-[^228]: Cfr. nota a piè di pagina relativa all’all. 6 n. 2 cpv. 1.
+[^202]: Introdotto dalla cifra I dell’O del DFI del 21 mag. 2025, in vigore dal 1° lug. 2025 (RU 2025 356).
+[^203]: Regolamento (UE) n. 231/2012 della Commissione, del 9 marzo 2012, che stabilisce le specifiche degli additivi alimentari elencati negli allegati II e III del regolamento (CE) n. 1333/2008 del Parlamento europeo e del Consiglio, GU L 83 del 22.3.2012, pag. 1.
+[^204]: Regolamento di esecuzione (UE) n. 1060/2013 della Commissione, del 29 ottobre 2013, relativo all’autorizzazione della bentonite quale additivo per mangimi destinati a tutte le specie animali, GU L 289 del 31.10.2013, pag. 33.
+[^205]: Regolamento di esecuzione (UE) n. 2017/2470 della Commissione, del 20 dicembre 2017, che istituisce l’elenco dell’Unione dei nuovi alimenti a norma del regolamento (UE) 2015/2283 del Parlamento europeo e del Consiglio relativo ai nuovi alimenti, GU L 351 del 30.12.2017, pag. 72.
+[^206]: RS 817.024.1
+[^207]: RS 817.022.12
+[^208]: Comitato congiunto di esperti sugli additivi alimentari della FAO e dell’OMS
+[^209]: Regolamento (CE) n. 1107/2009 del Parlamento europeo e del Consiglio, del 21 ottobre 2009, relativo all’immissione sul mercato dei prodotti fitosanitari e che abroga le direttive del Consiglio 79/117/CEE e 91/414/CEE; modificato da ultimo dal Regolamento (UE) 2018/605 della Commissione, del 19 aprile 2018, GU L 101 del 20.4.2018, pag. 33.
+[^210]: Cfr. nota ad art. 3 cpv. 2.
+[^211]: Cfr. nota ad art. 3 cpv. 1 lett. d.
+[^212]: Direttiva 2000/60/CE del Parlamento europeo e del Consiglio, del 23 ottobre 2000, che istituisce un quadro per l’azione comunitaria in materia di acque, GU L 327 del 22.12.2000, pag. 1.
+[^213]: Cfr. nota a piè di pagina relativa all’art. 3 cpv. 2
+[^214]: Cfr. nota ad art. 3 cpv. 2.
+[^215]: RS 455
+[^216]: RS 813.11
+[^217]: RS 813.112.1
+[^218]: Regolamento (UE) n. 283/2013 della Commissione, dell’1° marzo 2013, che stabilisce i requisiti relativi ai dati applicabili alle sostanze attive, conformemente al regolamento (CE) n. 1107/2009 del Parlamento europeo e del Consiglio relativo all’immissione sul mercato dei prodotti fitosanitari, versione della GU L 93 del 3.4.2013, pag. 1.
+[^219]: RS 817.021.23
+[^220]: Cfr. nota a n. 2 cpv. 1.
+[^221]: RS 455
+[^222]: RS 813.11
+[^223]: RS 813.112.1
+[^224]: Cfr. nota ad art. 86 cpv. 1 lett. a.
+[^225]: Regolamento (UE) n. 284/2013 della Commissione, dell’1° marzo 2013, che stabilisce i requisiti relativi ai dati applicabili ai prodotti fitosanitari, conformemente al regolamento (CE) n. 1107/2009 del Parlamento europeo e del Consiglio relativo all’immissione sul mercato dei prodotti fitosanitari, versione della GU L 93 del 3.4.2013, pag. 85.
+[^226]: Cfr. nota a n. 2 cpv. 1.
+[^227]: RS 813.11
+[^228]: Cfr. nota a piè di pagina relativa all’all. 5 n. 2 cpv. 1.
 [^229]: Cfr. nota a piè di pagina relativa all’all. 6 n. 2 cpv. 1.
-[^230]: RU 2005 2721; 2007 821; 2009 401, 805; 2010 5223; 2011 5227; 2012 6103; 2013 201, 3041; 2014 2073, 3857
-[^231]: RS 813.11
-[^232]: RU 2005 2721, 2007 821, 2009 401 805, 2010 5223, 2011 5227, 2012 6103, 2013 201 3041, 2014 2073 3857
-[^233]: Cfr. nota ad art. 86 cpv. 1 lett. a.
-[^234]: I residui non estraibili nei vegetali e nei suoli sono quei prodotti chimici originati dagli antiparassitari usati secondo la buona pratica agricola, che non possono essere estratti senza che ne risulti significativamente alterata la natura chimica. Ai residui di questo tipo non appartengono i metaboliti che vengono trasformati in prodotti naturali.
-[^235]: Manual on Development and Use of FAO Specifications for Plant Protection Products. Fifth Edition, prepared by the Group on Specifications of the FAO panel of Experts on Pesticide Specifications, Registration Requirements and Application Standards and Prior Informed Consent, January 1999.
-[^236]: RS 817.021.23
+[^230]: Cfr. nota a piè di pagina relativa all’all. 6 n. 2 cpv. 1.
+[^231]: RU 2005 2721; 2007 821; 2009 401, 805; 2010 5223; 2011 5227; 2012 6103; 2013 201, 3041; 2014 2073, 3857
+[^232]: RS 813.11
+[^233]: RU 2005 2721, 2007 821, 2009 401 805, 2010 5223, 2011 5227, 2012 6103, 2013 201 3041, 2014 2073 3857
+[^234]: Cfr. nota ad art. 86 cpv. 1 lett. a.
+[^235]: I residui non estraibili nei vegetali e nei suoli sono quei prodotti chimici originati dagli antiparassitari usati secondo la buona pratica agricola, che non possono essere estratti senza che ne risulti significativamente alterata la natura chimica. Ai residui di questo tipo non appartengono i metaboliti che vengono trasformati in prodotti naturali.
+[^236]: Manual on Development and Use of FAO Specifications for Plant Protection Products. Fifth Edition, prepared by the Group on Specifications of the FAO panel of Experts on Pesticide Specifications, Registration Requirements and Application Standards and Prior Informed Consent, January 1999.
 [^237]: RS 817.021.23
-[^238]: RS 814.201
-[^239]: RS 814.911
-[^240]: Cfr. nota ad art. 86 cpv. 1 lett. a.
-[^241]: FAO & WHO. 2003. Recommended international codex of practice. General principles of food hygiene, CAC/RCP 1 - 1969, Rev. 4-2003, including «Annex on Hazard Analysis Critical Control Point (HACCP) System and Guidelines for its Application
-[^242]: CropLife International: Technical Monograf No. 2, 5th Edition, 2002
-[^243]: Direttiva 98/24/CE del Consiglio del 7 apr. 1998 sulla protezione della salute e della sicurezza dei lavoratori contro i rischi derivanti da agenti chimici durante il lavoro, GU L 131 del 5 mag. 1998, pag. 11, modificata da ultimo dalla direttiva 2007/30/CE, GU L 165 del 27 giu. 2007, pag. 21.
-[^244]: Direttiva 2000/54/CE del Parlamento europeo e del Consiglio del 18 set. 2000 relativa alla protezione dei lavoratori contro i rischi derivanti da un’esposizione ad agenti biologici durante il lavoro, versione GU L 262 del 17 ott. 2000, pag. 21.
-[^245]: Direttiva 2004/37/CE del Parlamento europeo e del Consiglio del 29 apr. 2004 sulla protezione dei lavoratori contro i rischi derivanti da un’esposizione ad agenti cancerogeni o mutageni durante il lavoro, versione GU L 204 del 4 ago. 2007, pag. 28.
-[^246]: Direttiva 89/656/CEE del Consiglio del 30 nov. 1989 relativa alle prescrizioni minime in materia di sicurezza e salute per l’uso da parte dei lavoratori di attrezzature di protezione individuale durante il lavoro, GU L 393 del 30 dic. 1989, pag. 18, modificata da ultimo dalla direttiva 2007/30/CE, GU L 165 del 27 giu. 2007, pag. 21.
-[^247]: Le norme IUPAC possono essere scaricate dal sito Internet dell’Unione internazionale di chimica pura e applicata: www.iupac.org
-[^248]: Cfr. nota a piè di pagina relativa all’art. 3 cpv. 1 lett. d.
-[^249]: RS 910.181
-[^250]: Cfr. nota a piè di pagina relativa all’art. 3 cpv. 1 lett. d.
+[^238]: RS 817.021.23
+[^239]: RS 814.201
+[^240]: RS 814.911
+[^241]: Cfr. nota ad art. 86 cpv. 1 lett. a.
+[^242]: FAO & WHO. 2003. Recommended international codex of practice. General principles of food hygiene, CAC/RCP 1 - 1969, Rev. 4-2003, including «Annex on Hazard Analysis Critical Control Point (HACCP) System and Guidelines for its Application
+[^243]: CropLife International: Technical Monograf No. 2, 5th Edition, 2002
+[^244]: Direttiva 98/24/CE del Consiglio del 7 apr. 1998 sulla protezione della salute e della sicurezza dei lavoratori contro i rischi derivanti da agenti chimici durante il lavoro, GU L 131 del 5 mag. 1998, pag. 11, modificata da ultimo dalla direttiva 2007/30/CE, GU L 165 del 27 giu. 2007, pag. 21.
+[^245]: Direttiva 2000/54/CE del Parlamento europeo e del Consiglio del 18 set. 2000 relativa alla protezione dei lavoratori contro i rischi derivanti da un’esposizione ad agenti biologici durante il lavoro, versione GU L 262 del 17 ott. 2000, pag. 21.
+[^246]: Direttiva 2004/37/CE del Parlamento europeo e del Consiglio del 29 apr. 2004 sulla protezione dei lavoratori contro i rischi derivanti da un’esposizione ad agenti cancerogeni o mutageni durante il lavoro, versione GU L 204 del 4 ago. 2007, pag. 28.
+[^247]: Direttiva 89/656/CEE del Consiglio del 30 nov. 1989 relativa alle prescrizioni minime in materia di sicurezza e salute per l’uso da parte dei lavoratori di attrezzature di protezione individuale durante il lavoro, GU L 393 del 30 dic. 1989, pag. 18, modificata da ultimo dalla direttiva 2007/30/CE, GU L 165 del 27 giu. 2007, pag. 21.
+[^248]: Le norme IUPAC possono essere scaricate dal sito Internet dell’Unione internazionale di chimica pura e applicata: www.iupac.org
+[^249]: Cfr. nota a piè di pagina relativa all’art. 3 cpv. 1 lett. d.
+[^250]: RS 910.181
+[^251]: Cfr. nota a piè di pagina relativa all’art. 3 cpv. 1 lett. d.
