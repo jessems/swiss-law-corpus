@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "890.700"
 title: "Gesetz über die Harmonisierung und Koordination von bedarfsabhängigen Sozialleistungen"
 lang: "de"
-version: "2025-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/890.700/versions/6543/show_as_json"
+version: "2025-07-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/890.700/versions/6622/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4685"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Harmonisierung und Koordination von bedarfsabhängigen Sozialle
 
 (Harmonisierungsgesetz Sozialleistungen, SoHaG)
 
-Vom 25. Juni 2008 (Stand 1. Januar 2025)
+Vom 25. Juni 2008 (Stand 1. Juli 2025)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -27,13 +27,13 @@ beschliesst:
 
 ###### § 1 Zweck
 
-<sup>1</sup> Dieses Gesetz regelt insbesondere die Grundsätze für \*
+<sup>1</sup> Dieses Gesetz bezweckt die Harmonisierung und Koordination folgender kantonaler und kommunaler bedarfsabhängiger Sozialleistungen: \*
 
 - a) Alimentenbevorschussung[^2];
 - b) \* …
-- c) Mietzinsbeiträge[^3];
-- d) Prämienverbilligung[^4];
-- e) \* Beiträge an die Tagesbetreuung[^5], Unterbringung von Kindern und Jugendlichen in Heimen und Pflegefamilien[^6] ;
+- c) \* Mietbeiträge;
+- d) Prämienverbilligung[^3];
+- e) \* Beiträge an die Tagesbetreuung[^4], Unterbringung von Kindern und Jugendlichen in Heimen und Pflegefamilien[^5] ;
 - f) Leistungen, für welche einkommensabhängige Vergünstigungen gewährt werden.
 
 <sup>2</sup> Die Sozialleistungen gemäss Abs. 1 lit. a bis e werden nachfolgend als Leistungen, jene nach Abs. 1 lit. f als Verbilligungen bezeichnet.
@@ -83,14 +83,14 @@ beschliesst:
 
 <sup>2</sup> Das massgebliche Einkommen der Haushaltseinheit gemäss § 5 dieses Gesetzes beinhaltet
 
-- a) für die Anspruchsermittlung auf Alimentenbevorschussung gemäss § 1 Abs. 1 lit. a dieses Gesetzes das anrechenbare Einkommen gemäss § 7 dieses Gesetzes.[^7]
+- a) für die Anspruchsermittlung auf Alimentenbevorschussung gemäss § 1 Abs. 1 lit. a dieses Gesetzes das anrechenbare Einkommen gemäss § 7 dieses Gesetzes.[^6]
 - b) \* …
-- c) \* für die Anspruchsermittlung auf Mietzinsbeiträge gemäss § 1 Abs. 1 lit. c dieses Gesetzes
+- c) \* für die Anspruchsermittlung auf Mietbeiträge gemäss § 1 Abs. 1 lit. c dieses Gesetzes
   -  das anrechenbare Einkommen gemäss § 7 dieses Gesetzes;
   -  nach § 1 Abs. 1 lit. a dieses Gesetzes bezogene Leistungen.
-  -  Ausbildungsbeiträge nach dem Gesetz betreffend Ausbildungsbeiträge vom 12. Oktober 1967[^8] (nachfolgend Ausbildungsbeiträge).
-  -  Gemäss dem Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELG) vom 6. Oktober 2006[^9] bezogene Ergänzungsleistungen (nachfolgend Ergänzungsleistungen) und gemäss dem Gesetz über die Einführung des Bundesgesetzes über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung sowie über die Ausrichtung von kantonalen Beihilfen (EG/ELG) vom 11. November 1987[^10] bezogene Beihilfen (nachfolgend Beihilfen).
-  -  Mietzinsbeiträge gemäss Wohnbau- und Eigentumsförderungsgesetz (WEG) vom 4. Oktober 1974[^11] und dem Bundesgesetz über die Förderung von preisgünstigem Wohnraum (Wohnraumförderungsgesetz, WFG) vom 21. März 2003[^12] (nachfolgend Mietzinsbeiträge des Bundes).
+  -  Ausbildungsbeiträge nach dem Gesetz betreffend Ausbildungsbeiträge vom 12. Oktober 1967[^7] (nachfolgend Ausbildungsbeiträge).
+  -  Gemäss dem Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELG) vom 6. Oktober 2006[^8] bezogene Ergänzungsleistungen (nachfolgend Ergänzungsleistungen) und gemäss dem Gesetz über die Einführung des Bundesgesetzes über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung sowie über die Ausrichtung von kantonalen Beihilfen (EG/ELG) vom 11. November 1987[^9] bezogene Beihilfen (nachfolgend Beihilfen).
+  -  Mietzinsbeiträge gemäss Wohnbau- und Eigentumsförderungsgesetz (WEG) vom 4. Oktober 1974[^10] und dem Bundesgesetz über die Förderung von preisgünstigem Wohnraum (Wohnraumförderungsgesetz, WFG) vom 21. März 2003[^11] (nachfolgend Mietzinsbeiträge des Bundes).
 - d) \* für die Anspruchsermittlung auf Prämienverbilligung gemäss § 1 Abs. 1 lit. d dieses Gesetzes
   -  das anrechenbare Einkommen gemäss § 7 dieses Gesetzes;
   -  nach § 1 Abs. 1 lit. a bis c dieses Gesetzes bezogene Leistungen;
@@ -136,7 +136,7 @@ beschliesst:
 
 <sup>2</sup> Sie enthält für die Haushaltseinheit in ihrer Gesamtheit sowie die einzelnen darunter fallenden Personen mindestens die Daten zu den folgenden Identifikatoren und Merkmalen:
 
-- a) Versichertennummer gemäss Art. 92a[^13] des Bundesgesetzes über die Alters- und Hinterlassenenversicherung (AHVG) vom 20. Dezember 1946[^14];
+- a) Versichertennummer gemäss Art. 92a[^12] des Bundesgesetzes über die Alters- und Hinterlassenenversicherung (AHVG) vom 20. Dezember 1946[^13];
 - b) Name und Vorname;
 - c) Wohnadresse;
 - d) Geburtsdatum;
@@ -226,7 +226,7 @@ beschliesst:
 
 ###### § 22 \* Bekanntgabe von Personendaten
 
-<sup>1</sup> Die Bekanntgabe von in der zentralen Datenbank gemäss § 9 dieses Gesetzes enthaltenen Personendaten richtet sich nach dem Gesetz über die Information und den Datenschutz (Informations- und Datenschutzgesetz, IDG) vom 9. Juni 2010[^15].
+<sup>1</sup> Die Bekanntgabe von in der zentralen Datenbank gemäss § 9 dieses Gesetzes enthaltenen Personendaten richtet sich nach dem Gesetz über die Information und den Datenschutz (Informations- und Datenschutzgesetz, IDG) vom 9. Juni 2010[^14].
 
 ###### § 23 Rechte der betroffenen Personen \*
 
@@ -246,9 +246,9 @@ beschliesst:
 
 ###### § 25 \* Bekanntgabe von Daten aus der zentralen Datenbank für statistische und weitere nicht personenbezogene Zwecke
 
-<sup>1</sup> Die Bekanntgabe von Daten an die zentrale Statistikstelle des Kantons richtet sich nach den Bestimmungen des Gesetzes über die öffentliche Statistik (StatG) vom 21. Mai 2014[^16].
+<sup>1</sup> Die Bekanntgabe von Daten an die zentrale Statistikstelle des Kantons richtet sich nach den Bestimmungen des Gesetzes über die öffentliche Statistik (StatG) vom 21. Mai 2014[^15].
 
-<sup>2</sup> Die Bekanntgabe von Daten für einen nicht personenbezogenen Zweck, namentlich für Planung und Forschung, an andere öffentliche Organe im Kanton sowie an öffentliche Organe in anderen Kantonen oder des Bundes richtet sich nach § 22 des Gesetzes über die Information und den Datenschutz (Informations- und Datenschutzgesetz, IDG) vom 9. Juni 2010[^17]. \*
+<sup>2</sup> Die Bekanntgabe von Daten für einen nicht personenbezogenen Zweck, namentlich für Planung und Forschung, an andere öffentliche Organe im Kanton sowie an öffentliche Organe in anderen Kantonen oder des Bundes richtet sich nach § 22 des Gesetzes über die Information und den Datenschutz (Informations- und Datenschutzgesetz, IDG) vom 9. Juni 2010[^16]. \*
 
 <sup>3</sup> Die Bekanntgabe von Daten an Private kann zum Zweck der Forschung ausschliesslich in anonymisierter Form erfolgen. \*
 
@@ -270,18 +270,18 @@ beschliesst:
 
 ###### § 29 Änderung anderer Erlasse
 
-<sup>1</sup> Die nachfolgenden Erlasse werden wie folgt geändert:[^18]
+<sup>1</sup> Die nachfolgenden Erlasse werden wie folgt geändert:[^17]
 
-- 1. Das Gesetz über die Ausrichtung von Mietzinsbeiträgen an Familien mit Kindern sowie an Bezüger von Alters- und Invalidenrenten (Mietbeitragsgesetz, MBG)[^19] wird wie folgt geändert:
-- 2. Das Gesetz über die Krankenversicherung im Kanton Basel-Stadt (GKV) vom 15. November 1989[^20] wird wie folgt geändert:
-- 3. Das Gesetz betreffend die Tagesbetreuung von Kindern (Tagesbetreuungsgesetz) vom 17. September 2003[^21] wird wie folgt geändert:
+- 1. Das Gesetz über die Ausrichtung von Mietzinsbeiträgen an Familien mit Kindern sowie an Bezüger von Alters- und Invalidenrenten (Mietbeitragsgesetz, MBG)[^18] wird wie folgt geändert:
+- 2. Das Gesetz über die Krankenversicherung im Kanton Basel-Stadt (GKV) vom 15. November 1989[^19] wird wie folgt geändert:
+- 3. Das Gesetz betreffend die Tagesbetreuung von Kindern (Tagesbetreuungsgesetz) vom 17. September 2003[^20] wird wie folgt geändert:
 - 4. Das Gesetz zur Förderung des Baus und der Erneuerung von Wohnungen (Wohnförderungsgesetz, WFG) vom 21. November 1990 wird aufgehoben
 
 ###### § 30 Referendum und Wirksamkeit
 
 <sup>1</sup> Dieses Gesetz ist zu publizieren. Es unterliegt dem Referendum.
 
-<sup>2</sup> Der Regierungsrat bestimmt nach Eintritt der Rechtskraft den Zeitpunkt der Wirksamkeit.[^22] Er kann die Ausbildungsbeiträge vorläufig vollständig oder teilweise von der Anwendung dieses Gesetzes ausnehmen. Bei einer definitiven Unterstellung der Ausbildungsbeiträge unter dieses Gesetz kann der Regierungsrat diese von § 5 Abs. 3 ausnehmen.[^23]
+<sup>2</sup> Der Regierungsrat bestimmt nach Eintritt der Rechtskraft den Zeitpunkt der Wirksamkeit.[^21] Er kann die Ausbildungsbeiträge vorläufig vollständig oder teilweise von der Anwendung dieses Gesetzes ausnehmen. Bei einer definitiven Unterstellung der Ausbildungsbeiträge unter dieses Gesetz kann der Regierungsrat diese von § 5 Abs. 3 ausnehmen.[^22]
 
 KB 28.06.2008
 
@@ -312,6 +312,9 @@ KB 28.06.2008
 | 08.05.2019 | 01.01.2022 | § 6 Abs. 2, lit. e) | geändert | KB 11.05.2019 |
 | 20.10.2022 | 01.01.2025 | § 25 Abs. 2 | geändert | KB 26.10.2022 |
 | 20.10.2022 | 01.01.2025 | § 25 Abs. 3 | geändert | KB 26.10.2022 |
+| 12.02.2025 | 01.07.2025 | § 1 Abs. 1 | geändert | KB 15.02.2025 |
+| 12.02.2025 | 01.07.2025 | § 1 Abs. 1, lit. c) | geändert | KB 15.02.2025 |
+| 12.02.2025 | 01.07.2025 | § 6 Abs. 2, lit. c) | geändert | KB 15.02.2025 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -319,11 +322,14 @@ KB 28.06.2008
 |---|---|---|---|---|
 | Erlass | 25.06.2008 | 01.01.2009 | Erstfassung | KB 28.06.2008 |
 | § 1 Abs. 1 | 08.05.2019 | 01.01.2022 | geändert | KB 11.05.2019 |
+| § 1 Abs. 1 | 12.02.2025 | 01.07.2025 | geändert | KB 15.02.2025 |
 | § 1 Abs. 1, lit. b) | 11.01.2012 | 26.02.2012 | aufgehoben | - |
+| § 1 Abs. 1, lit. c) | 12.02.2025 | 01.07.2025 | geändert | KB 15.02.2025 |
 | § 1 Abs. 1, lit. e) | 08.05.2019 | 01.01.2022 | geändert | KB 11.05.2019 |
 | § 2 Abs. 1, lit. f) | 21.05.2014 | 01.07.2015 | geändert | - |
 | § 6 Abs. 2, lit. b) | 11.01.2012 | 26.02.2012 | aufgehoben | - |
 | § 6 Abs. 2, lit. c) | 11.01.2012 | 26.02.2012 | geändert | - |
+| § 6 Abs. 2, lit. c) | 12.02.2025 | 01.07.2025 | geändert | KB 15.02.2025 |
 | § 6 Abs. 2, lit. d) | 11.01.2012 | 26.02.2012 | geändert | - |
 | § 6 Abs. 2, lit. e) | 11.01.2012 | 26.02.2012 | geändert | - |
 | § 6 Abs. 2, lit. e) | 08.05.2019 | 01.01.2022 | geändert | KB 11.05.2019 |
@@ -343,24 +349,23 @@ KB 28.06.2008
 
 [^1]: SG 111.100.
 [^2]: Verordnung über das Inkasso und die Bevorschussung von Unterhaltsforderungen (Alimentenbevorschussungsverordnung, ABVV) vom 25. November 2008 (SG 212.200).
-[^3]: Gesetz über die Ausrichtung von Mietzinsbeiträgen an Familien mit Kindern (Mietbeitragsgesetz, MBG) vom 21. November 1990 (SG 890.500).
-[^4]: Gesetz über die Krankenversicherung im Kanton Basel-Stadt vom 15. November 1989 (SG 834.400).
-[^5]: Gesetz betreffend Tagesbetreuung von Kindern vom 8. Mai 2019 (SG 815.100).
-[^6]: Verordnung über die Beiträge der Kinder, Jugendlichen und Eltern an die Kosten der Unterbringung von Kindern und Jugendlichen in Heimen und in Pflegefamilien (Kinderbetreuungsbeitragsverordnung, KBBV) vom 6. Dezember 2016 (SG 212.470)
-[^7]: § 6: Softwarebedingte, redaktionelle Einfügung von Gliederungsziffern und -buchstaben.
-[^8]: SG 491.100
-[^9]: SR 831.30
-[^10]: SG 832.700
-[^11]: SR 843
-[^12]: SR 842
-[^13]: § 10 Abs. 1 lit. a: Dieser Artikel ist aufgehoben. Massgeblich ist jetzt Art. 50c.
-[^14]: SR 831.10
-[^15]: SG 153.260
-[^16]: SG 453.200
-[^17]: SG 153.260
-[^18]: § 29: Die Änderungen anderer Erlasse werden hier nicht abgedruckt.
-[^19]: SG 890.500.
-[^20]: SG 834.400.
-[^21]: SG 815.100.
-[^22]: Wirksam seit 1. 1. 2009.
-[^23]: § 30 Abs 2: Mit der Gesetzesänderung vom 26. 2. 2012 sind die Ausbildungsbeiträge definitiv von diesem Gesetz ausgenommen worden. § 30 Abs. 2 ist damit inhaltlich hinfällig geworden.
+[^3]: Gesetz über die Krankenversicherung im Kanton Basel-Stadt vom 15. November 1989 (SG 834.400).
+[^4]: Gesetz betreffend Tagesbetreuung von Kindern vom 8. Mai 2019 (SG 815.100).
+[^5]: Verordnung über die Beiträge der Kinder, Jugendlichen und Eltern an die Kosten der Unterbringung von Kindern und Jugendlichen in Heimen und in Pflegefamilien (Kinderbetreuungsbeitragsverordnung, KBBV) vom 6. Dezember 2016 (SG 212.470)
+[^6]: § 6: Softwarebedingte, redaktionelle Einfügung von Gliederungsziffern und -buchstaben.
+[^7]: SG 491.100
+[^8]: SR 831.30
+[^9]: SG 832.700
+[^10]: SR 843
+[^11]: SR 842
+[^12]: § 10 Abs. 1 lit. a: Dieser Artikel ist aufgehoben. Massgeblich ist jetzt Art. 50c.
+[^13]: SR 831.10
+[^14]: SG 153.260
+[^15]: SG 453.200
+[^16]: SG 153.260
+[^17]: § 29: Die Änderungen anderer Erlasse werden hier nicht abgedruckt.
+[^18]: SG 890.500.
+[^19]: SG 834.400.
+[^20]: SG 815.100.
+[^21]: Wirksam seit 1. 1. 2009.
+[^22]: § 30 Abs 2: Mit der Gesetzesänderung vom 26. 2. 2012 sind die Ausbildungsbeiträge definitiv von diesem Gesetz ausgenommen worden. § 30 Abs. 2 ist damit inhaltlich hinfällig geworden.
