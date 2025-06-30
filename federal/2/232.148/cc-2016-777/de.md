@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/777"
 title: "Verordnung des IGE vom 14. Juni 2016 über Gebühren (GebV-IGE)"
 short: "GebV-IGE"
 lang: "de"
-version: "2023-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/777/20230701/de/xml/fedlex-data-admin-ch-eli-cc-2016-777-20230701-de-xml-3.xml"
+version: "2025-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/777/20250701/de/xml/fedlex-data-admin-ch-eli-cc-2016-777-20250701-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des IGE<br>über Gebühren
 
 (GebV-IGE)
 
-vom 14. Juni 2016 (Stand am 1. Juli 2023)
+vom 14. Juni 2016 (Stand am 1. Juli 2025)
 
 Vom Bundesrat genehmigt am 2. Dezember 2016
 
@@ -221,7 +221,7 @@ Anhang
 |---|---|---|---|---|
 | Art. 14 Abs. 2 | ToG[^20] | Anmeldegebühr | 4500 | 450.– |
 
-## 7. Verschiedene Kanzleigebühren
+## 7. Übrige Gebühren
 
 | Beschreibung der Gebühr | Code | Fr. |
 |---|---|---|
@@ -229,6 +229,8 @@ Anhang
 | Kopien sowie Behandlung besonderer Anträge und Dienstleistungen nach Artikel 3 Absatz 2, nach Zeitaufwand |  |  |
 | – pro angebrochene Zeiteinheit von 5 Minuten | 5200 | 15.– |
 | Zuschlag bei dringlichen Aufträgen | 5300 | bis zu 50 %<br>der geschuldeten Gebühr |
+| Verfahren zur Vernichtung von Kleinsendungen | 5400 | 120.– |
+| Vereinfachtes Verfahren zur Vernichtung von Kleinsendungen | 5500 | 80.– |
 
 [^1]: SR 172.010.31
 [^2]: SR 172.041.1
