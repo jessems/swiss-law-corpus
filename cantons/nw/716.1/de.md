@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "716.1"
 title: "Einführungsverordnung zur Bundesgesetzgebung über die Betäubungsmittel"
 lang: "de"
-version: "2016-07-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/716.1/versions/750/show_as_json"
+version: "2025-07-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/716.1/versions/1392/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12368"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsverordnung<br>zur Bundesgesetzgebung über die Betäubungsmittel
 
 (Kantonale Betäubungsmittelverordnung, kBetmV)
 
-vom 19.04.2016 (Stand 01.07.2016)
+vom 19.04.2016 (Stand 01.07.2025)
 
 Der Regierungsrat von Nidwalden,
 
@@ -67,21 +67,19 @@ beschliesst:
 - 3. erteilt anderen Ärztinnen und Ärzten über Bewilligungen Auskunft, sofern medizinische Gründe dies erfordern;
 - 4. übt zusammen mit dem Bund die Kontrolle über Institutionen aus, die heroingestützte Behandlungen durchführen gemäss Art. 25 der Betäubungsmittelsuchtverordnung (BetmSV)[^8].
 
-###### § 6 5. Kantonspolizei
-
-<sup>1</sup> Die Kantonspolizei ist zuständig für die Erhebung von Ordnungsbussen gemäss der Betäubungsmittelgesetzgebung[^9].
+###### § 6 \* …
 
 ###### § 7 Änderung bisherigen Rechts 1. Gebührenverordnung
 
-<sup>1</sup> Der Anhang der Vollzugsverordnung vom 4. Dezember 2001 zum Gesetz über die amtlichen Kosten (Gebührenverordnung, GebV)[^10] wird wie folgt geändert: …
+<sup>1</sup> Der Anhang der Vollzugsverordnung vom 4. Dezember 2001 zum Gesetz über die amtlichen Kosten (Gebührenverordnung, GebV)[^9] wird wie folgt geändert: …
 
 ###### § 8 2. Regierungsratsverordnung
 
-<sup>1</sup> Der Anhang der Vollzugsverordnung vom 7. Juli 1998 zum Gesetz über die Organisation des Regierungsrates und der Verwaltung (Regierungsratsverordnung)[^11] wird wie folgt geändert: …
+<sup>1</sup> Der Anhang der Vollzugsverordnung vom 7. Juli 1998 zum Gesetz über die Organisation des Regierungsrates und der Verwaltung (Regierungsratsverordnung)[^10] wird wie folgt geändert: …
 
 ###### § 9 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Die Einführungsverordnung vom 12. Dezember 2000 zum Bundesgesetz über die Betäubungsmittel und die psychotropen Stoffe (Kantonale Betäubungsmittelverordnung)[^12] wird aufgehoben.
+<sup>1</sup> Die Einführungsverordnung vom 12. Dezember 2000 zum Bundesgesetz über die Betäubungsmittel und die psychotropen Stoffe (Kantonale Betäubungsmittelverordnung)[^11] wird aufgehoben.
 
 ###### § 10 Inkrafttreten
 
@@ -96,12 +94,14 @@ A 2016, 722
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 19.04.2016 | 01.07.2016 | Erlass | Erstfassung | A 2016, 722 |
+| 10.06.2025 | 01.07.2025 | § 6 | aufgehoben | 2025-027 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 19.04.2016 | 01.07.2016 | Erstfassung | A 2016, 722 |
+| § 6 | 10.06.2025 | 01.07.2025 | aufgehoben | 2025-027 |
 
 [^1]: SR 812.121
 [^2]: SR 812.121
@@ -111,7 +111,6 @@ A 2016, 722
 [^6]: SR 812.121.1
 [^7]: SR 812.121
 [^8]: SR 812.121.6
-[^9]: SR 812.121
-[^10]: NG 265.51
-[^11]: NG 152.11
-[^12]: A 2000, 1774
+[^9]: NG 265.51
+[^10]: NG 152.11
+[^11]: A 2000, 1774
