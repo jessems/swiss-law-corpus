@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "732.1.1"
 title: "Gesetz über die Gebäudeversicherung, die Prävention und die Hilfeleistungen bei Brand und Elementarschäden"
 lang: "fr"
-version: "2023-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/732.1.1/versions/7609/show_as_json"
+version: "2025-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/732.1.1/versions/8137/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5170"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi sur l'assurance immobilière, la prévention et les secours en matière de f
 
 (LECAB)
 
-du 09.09.2016 (version entrée en vigueur le 01.01.2023)
+du 09.09.2016 (version entrée en vigueur le 01.07.2025)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -833,7 +833,7 @@ sont grevés d'une surprime qui s'ajoute à la prime de base.
 
 <sup>1</sup> Est puni‑e d'une amende de 50 à 2000 francs celui ou celle qui contrevient aux dispositions de la présente loi ou des dispositions d'exécution.
 
-<sup>2</sup> Est puni‑e d'une amende de 50 à 500 francs celui ou celle qui refuse de servir dans un corps de sapeurs-pompiers.
+<sup>2</sup> …
 
 <sup>3</sup> L'instigateur ou l'instigatrice et le ou la complice sont punissables comme l'auteur‑e de l'infraction.
 
@@ -910,6 +910,7 @@ sont grevés d'une surprime qui s'ajoute à la prime de base.
 | 26.03.2021 | Art. 107 al. 2 | introduit | 01.07.2021 | 2021_044 |
 | 26.03.2021 | Art. 110 al. 1 | modifié | 01.07.2021 | 2021_044 |
 | 26.03.2021 | Art. 128 al. 2 | modifié | 01.07.2021 | 2021_044 |
+| 18.12.2024 | Art. 129 al. 2 | abrogé | 01.07.2025 | 2024_110 |
 
 # Tableau des modifications – Par article
 
@@ -955,5 +956,6 @@ sont grevés d'une surprime qui s'ajoute à la prime de base.
 | Art. 107 al. 2 | introduit | 26.03.2021 | 01.07.2021 | 2021_044 |
 | Art. 110 al. 1 | modifié | 26.03.2021 | 01.07.2021 | 2021_044 |
 | Art. 128 al. 2 | modifié | 26.03.2021 | 01.07.2021 | 2021_044 |
+| Art. 129 al. 2 | abrogé | 18.12.2024 | 01.07.2025 | 2024_110 |
 
 [^1]: Date d'entrée en vigueur: 1<sup>er</sup> juillet 2018 (ACE 07.11.2017).
