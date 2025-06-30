@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "732.1.1"
 title: "Gesetz über die Gebäudeversicherung, die Prävention und die Hilfeleistungen bei Brand und Elementarschäden"
 lang: "de"
-version: "2023-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/732.1.1/versions/7609/show_as_json"
+version: "2025-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/732.1.1/versions/8137/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5170"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Gebäudeversicherung, die Prävention und die Hilfeleistungen b
 
 (KGVG)
 
-vom 09.09.2016 (Fassung in Kraft getreten am 01.01.2023)
+vom 09.09.2016 (Fassung in Kraft getreten am 01.07.2025)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -833,7 +833,7 @@ werden mit einer Zuschlagsprämie belastet, zusätzlich zur Grundprämie.
 
 <sup>1</sup> Widerhandlungen gegen dieses Gesetz und die Ausführungsbestimmungen werden mit einer Busse von 50 bis 2000 Franken bestraft.
 
-<sup>2</sup> Wer den Feuerwehrdienst verweigert, wird mit einer Busse von 50 bis 500 Franken bestraft.
+<sup>2</sup> …
 
 <sup>3</sup> Anstifterinnen und Anstifter, Mittäterinnen und Mittäter machen sich wie eine Täterin oder ein Täter strafbar.
 
@@ -910,6 +910,7 @@ werden mit einer Zuschlagsprämie belastet, zusätzlich zur Grundprämie.
 | 26.03.2021 | Art. 107 Abs. 2 | eingefügt | 01.07.2021 | 2021_044 |
 | 26.03.2021 | Art. 110 Abs. 1 | geändert | 01.07.2021 | 2021_044 |
 | 26.03.2021 | Art. 128 Abs. 2 | geändert | 01.07.2021 | 2021_044 |
+| 18.12.2024 | Art. 129 Abs. 2 | aufgehoben | 01.07.2025 | 2024_110 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -955,5 +956,6 @@ werden mit einer Zuschlagsprämie belastet, zusätzlich zur Grundprämie.
 | Art. 107 Abs. 2 | eingefügt | 26.03.2021 | 01.07.2021 | 2021_044 |
 | Art. 110 Abs. 1 | geändert | 26.03.2021 | 01.07.2021 | 2021_044 |
 | Art. 128 Abs. 2 | geändert | 26.03.2021 | 01.07.2021 | 2021_044 |
+| Art. 129 Abs. 2 | aufgehoben | 18.12.2024 | 01.07.2025 | 2024_110 |
 
 [^1]: Datum des Inkrafttretens: 1. Juli 2018 (SRB 07.11.2017).
