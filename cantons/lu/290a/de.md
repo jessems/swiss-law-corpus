@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "290a"
 title: "Vollzugsverordnung zum Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs"
 lang: "de"
-version: "2013-06-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/290a/versions/2452/show_as_json"
+version: "2025-07-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/290a/versions/4492/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10382"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Vollzugsverordnung<br>zum Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs
 
-vom 17.12.2010 (Stand 01.06.2013)
+vom 17.12.2010 (Stand 01.07.2025)
 
 Das Obergericht des Kantons Luzern,
 
@@ -62,7 +62,7 @@ beschliesst:
 <sup>1</sup> Der gemäss § 10 Absatz 3 des Einführungsgesetzes zum Bundesgesetz über Schuldbetreibung und Konkurs abzuschliessende Versicherungsvertrag hat folgenden Anforderungen zu genügen:
 
 - a. Zu deckendes Risiko ist die Haftung, für welche die Betreibungs- und Konkursbeamtinnen und -beamten und deren Stellvertreterinnen und Stellvertreter sowie die ausseramtlichen Konkursverwalterinnen und -verwalter, die Sachwalterinnen und Sachwalter und die Liquidatorinnen und Liquidatoren aus der Ausübung ihrer Tätigkeit subsidiär (vgl. § 10 Abs. 2 Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs) aufzukommen haben. Der Versicherungsschutz hat sich insbesondere auch auf Schadenfälle zu beziehen, die während der Versicherungsdauer verursacht, aber erst nach deren Ablauf bekannt und angemeldet werden (Nachhaftung).
-- b. Die Versicherungssumme muss mindestens eine Million Franken betragen.
+- b. \* Die Versicherungssumme muss mindestens fünf Millionen Franken betragen.
 - c. Der Selbstbehalt darf 10 000 Franken nicht übersteigen.
 - d. Die «Besonderen Bedingungen» müssen folgenden Text enthalten: «Der Versicherungsnehmer ermächtigt den Versicherer, das Aussetzen oder Aufhören der Versicherung dem Kantonsgericht des Kantons Luzern mitzuteilen.»
 
@@ -98,6 +98,7 @@ G 2010 461
 |---|---|---|---|---|
 | Erlass | 17.12.2010 | 01.01.2011 | Erstfassung | G 2010 461 |
 | § 1 | 28.08.2012 | 01.01.2013 | geändert | G 2012 229 |
+| § 5 Abs. 1, b. | 04.02.2025 | 01.07.2025 | geändert | G 2025-021 |
 
 # Änderungstabelle - nach Beschlussdatum
 
@@ -105,6 +106,7 @@ G 2010 461
 |---|---|---|---|---|
 | 17.12.2010 | 01.01.2011 | Erlass | Erstfassung | G 2010 461 |
 | 28.08.2012 | 01.01.2013 | § 1 | geändert | G 2012 229 |
+| 04.02.2025 | 01.07.2025 | § 5 Abs. 1, b. | geändert | G 2025-021 |
 
 [^1]: SRL Nr. 290. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 [^2]: SR 281.35. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
