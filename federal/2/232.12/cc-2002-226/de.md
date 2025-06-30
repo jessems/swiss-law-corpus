@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/226"
 title: "Bundesgesetz vom 5. Oktober 2001 über den Schutz von Design (Designgesetz, DesG)"
 short: "DesG"
 lang: "de"
-version: "2023-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/226/20230701/de/xml/fedlex-data-admin-ch-eli-cc-2002-226-20230701-de-xml-3.xml"
+version: "2025-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/226/20250701/de/xml/fedlex-data-admin-ch-eli-cc-2002-226-20250701-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz <br>über den Schutz von Design
 
 (Designgesetz, DesG)
 
-vom 5. Oktober 2001 (Stand am 1. Juli 2023)
+vom 5. Oktober 2001 (Stand am 1. Juli 2025)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -384,39 +384,61 @@ Das Gericht kann selbst im Falle eines Freispruchs die Einziehung oder Vernichtu
 
 Die Strafverfolgung ist Sache der Kantone.
 
-## 5. Abschnitt: Hilfeleistung des Bundesamtes für Zoll und Grenzsicherheit[^26]
+## 5. Abschnitt: Hilfeleistung beim Verbringen von Gegenständen ins Zollgebiet oder aus dem Zollgebiet[^26]
 
-###### Art. 46 Anzeige verdächtiger Waren[^27]
+###### Art. 46[^27] Anzeige verdächtiger Gegenstände
 
-<sup>1</sup> Das Bundesamt für Zoll und Grenzsicherheit (BAZG) ist ermächtigt, die Rechtsinhaberin eines hinterlegten Designs zu benachrichtigen, wenn der Verdacht besteht, dass das Verbringen von widerrechtlich hergestellten Gegenständen ins schweizerische Zollgebiet oder aus dem schweizerischen Zollgebiet bevorsteht.[^28]
+<sup>1</sup> Das Bundesamt für Zoll und Grenzsicherheit (BAZG) ist ermächtigt, die Rechtsinhaberin eines hinterlegten Designs zu benachrichtigen, wenn der Verdacht besteht, dass das Verbringen von widerrechtlich hergestellten Gegenständen ins Zollgebiet oder aus dem Zollgebiet bevorsteht.
 
-<sup>2</sup> In diesem Falle ist das BAZG[^29] ermächtigt, die Gegenstände während drei Arbeitstagen zurückzuhalten, damit die Rechtsinhaberin einen Antrag nach Artikel 47 stellen kann.
+<sup>2</sup> In diesem Falle ist es ermächtigt, die Gegenstände während drei Arbeitstagen zurückzuhalten, damit die Rechtsinhaberin einen Antrag nach Artikel 47 stellen kann.
 
-###### Art. 47 Antrag auf Hilfeleistung
+###### Art. 47[^28] Antrag auf Hilfeleistung
 
-<sup>1</sup> Hat die Rechtsinhaberin oder die klageberechtigte Lizenznehmerin beziehungsweise der klageberechtigte Lizenznehmer eines hinterlegten Designs konkrete Anhaltspunkte dafür, dass das Verbringen von widerrechtlich hergestellten Gegenständen ins schweizerische Zollgebiet oder aus dem schweizerischen Zollgebiet bevorsteht, so kann sie oder er beim BAZG schriftlich beantragen, die Freigabe der Gegenstände zu verweigern.[^30]
+<sup>1</sup> Hat die Rechtsinhaberin oder die klageberechtigte Lizenznehmerin beziehungsweise der klageberechtigte Lizenznehmer eines hinterlegten Designs konkrete Anhaltspunkte dafür, dass das Verbringen von widerrechtlich hergestellten Gegenständen ins Zollgebiet oder aus dem Zollgebiet bevorsteht, so kann sie oder er beim BAZG schriftlich beantragen, die Freigabe der Gegenstände zu verweigern.
 
-<sup>2</sup> Die den Antrag stellende Person (Antragstellerin) muss alle ihr zur Verfügung stehenden Angaben machen, die für den Entscheid des BAZG erforderlich sind; dazu gehört eine genaue Beschreibung der Gegenstände.
+<sup>2</sup>
 
-<sup>3</sup> Das BAZG entscheidet endgültig über den Antrag. Es kann eine Gebühr zur Deckung der Verwaltungskosten erheben.
+Die den Antrag stellende Person (Antragstellerin) kann gleichzeitig schriftlich beantragen, dass die Gegenstände vernichtet werden:
 
-###### Art. 48 Zurückbehaltung der Gegenstände
+- a. im ordentlichen Verfahren (Art. 48*c*–49); oder
+- b. im vereinfachten Verfahren (Art. 49*a*), wenn es sich um eine Kleinsendung handelt.
 
-<sup>1</sup> Hat das BAZG aufgrund eines Antrags nach Artikel 47 Absatz 1 den begründeten Verdacht, dass zum Verbringen ins schweizerische Zollgebiet oder aus dem schweizerischen Zollgebiet bestimmte Gegenstände widerrechtlich hergestellt worden sind, so teilt es dies einerseits der Antragstellerin beziehungsweise dem Antragsteller und andererseits der Anmelderin, Besitzerin oder Eigentümerin beziehungsweise dem Anmelder, Besitzer oder Eigentümer der Gegenstände mit.[^31]
+<sup>3</sup> Sie kann im Antrag nach Absatz 2 verlangen, dass die Gegenstände ihr übergeben werden, damit sie sie selber vernichtet.
 
-<sup>2</sup> Das BAZG behält die betreffenden Gegenstände bis zu zehn Arbeitstage vom Zeitpunkt der Mitteilung nach Absatz 1 an zurück, damit die Antragstellerin vorsorgliche Massnahmen erwirken kann.
+<sup>4</sup> Der Antrag nach Absatz 2 Buchstabe a führt nicht dazu, dass die Fristen nach Artikel 48 Absätze 3 und 4 zur Erwirkung vorsorglicher Massnahmen verlängert werden.
 
-<sup>3</sup> In begründeten Fällen kann das BAZG die betreffenden Gegenstände während höchstens zehn weiteren Arbeitstagen zurückbehalten.
+<sup>5</sup> Der Bundesrat bestimmt, was als Kleinsendung gilt; er berücksichtigt dabei namentlich die Anzahl der in einer Sendung enthaltenen Einheiten.
 
-###### Art. 48a[^32] Proben oder Muster
+<sup>6</sup> Die Antragstellerin muss alle ihr zur Verfügung stehenden Angaben machen, die das BAZG benötigt, um über den Antrag entscheiden zu können; dazu gehört eine genaue Beschreibung der Gegenstände.
 
-<sup>1</sup> Während des Zurückbehaltens der Gegenstände ist das BAZG ermächtigt, der Antragstellerin auf Antrag Proben oder Muster zur Prüfung zu übergeben oder zuzusenden oder ihr die Besichtigung der Gegenstände zu gestatten.
+<sup>7</sup> Das BAZG entscheidet endgültig über den Antrag. Es kann eine Gebühr zur Deckung der Verwaltungskosten erheben.
+
+###### Art. 48[^29] Zurückbehaltung der Gegenstände
+
+<sup>1</sup>
+
+Hat das BAZG aufgrund eines Antrags auf Hilfeleistung nach Artikel 47 Absatz 1 den Verdacht, dass die zum Verbringen ins Zollgebiet oder aus dem Zollgebiet bestimmten Gegenstände widerrechtlich hergestellt worden sind, so:
+
+- a. behält es die Gegenstände zurück; und
+- b. teilt es dies einerseits der Antragstellerin und andererseits der Anmelderin, Besitzerin oder Eigentümerin beziehungsweise dem Anmelder, Besitzer oder Eigentümer der Gegenstände mit.
+
+<sup>2</sup> Wurde mit dem Antrag auf Hilfeleistung nach Artikel 47 Absatz 1 ein Antrag auf Vernichtung von Kleinsendungen (Art. 47 Abs. 2 Bst. b) gestellt, so richtet sich das Verfahren ausschliesslich nach Artikel 49*a.*
+
+<sup>3</sup> Das BAZG behält die Gegenstände während höchstens zehn Arbeitstagen, nachdem die Antragstellerin die Mitteilung nach Absatz 1 Buchstabe b erhalten hat, zurück, damit diese vorsorgliche Massnahmen erwirken kann.
+
+<sup>4</sup> In begründeten Fällen kann es den Gegenstand während höchstens zehn weiteren Arbeitstagen zurückbehalten.
+
+<sup>5</sup> Handelt es sich um eine Kleinsendung, so kann es die Zuständigkeit für die Mitteilung nach Absatz 1 Buchstabe b und die weiteren Verfahrensschritte dem IGE übertragen.
+
+###### Art. 48a[^30] Proben oder Muster
+
+<sup>1</sup> Während des Zurückbehaltens der Gegenstände ist das BAZG[^31] ermächtigt, der Antragstellerin auf Antrag Proben oder Muster zur Prüfung zu übergeben oder zuzusenden oder ihr die Besichtigung der Gegenstände zu gestatten.
 
 <sup>2</sup> Die Proben oder Muster werden auf Kosten der Antragstellerin entnommen und versandt.
 
 <sup>3</sup> Sie müssen nach erfolgter Prüfung, soweit sinnvoll, zurückgegeben werden. Verbleiben Proben oder Muster bei der Antragstellerin, so unterliegen sie den Bestimmungen der Zollgesetzgebung.
 
-###### Art. 48b[^33] Wahrung von Fabrikations- und Geschäftsgeheimnissen
+###### Art. 48b[^32] Wahrung von Fabrikations- und Geschäftsgeheimnissen
 
 <sup>1</sup> Gleichzeitig mit der Benachrichtigung nach Artikel 48 Absatz 1 informiert das BAZG die Anmelderin, Besitzerin oder Eigentümerin beziehungsweise den Anmelder, Besitzer oder Eigentümer über die mögliche Übergabe von Proben oder Mustern beziehungsweise die Besichtigungsmöglichkeit nach Artikel 48*a* Absatz 1.
 
@@ -424,41 +446,60 @@ Die Strafverfolgung ist Sache der Kantone.
 
 <sup>3</sup> Das BAZG kann auf begründeten Antrag der Anmelderin, Besitzerin oder Eigentümerin beziehungsweise des Anmelders, Besitzers oder Eigentümers die Übergabe von Proben oder Mustern verweigern.
 
-###### Art. 48c[^34] Antrag auf Vernichtung der Gegenstände
+###### Art. 48c[^33] Mitteilung über den Antrag auf Vernichtung der Gegenstände[^34]
 
-<sup>1</sup> Zusammen mit dem Antrag nach Artikel 47 Absatz 1 kann die Antragstellerin beim BAZG schriftlich beantragen, die Gegenstände zu vernichten.
+<sup>1</sup> …[^35]
 
 <sup>2</sup> Wird ein Antrag auf Vernichtung gestellt, so teilt das BAZG dies der Anmelderin, Besitzerin oder Eigentümerin beziehungsweise dem Anmelder, Besitzer oder Eigentümer im Rahmen der Mitteilung nach Artikel 48 Absatz 1 mit.
 
-<sup>3</sup> Der Antrag auf Vernichtung führt nicht dazu, dass die Fristen nach Artikel 48 Absätze 2 und 3 zur Erwirkung vorsorglicher Massnahmen verlängert werden.
+<sup>3</sup> …[^36]
 
-###### Art. 48d[^35] Zustimmung
+###### Art. 48d[^37] Zustimmung
 
 <sup>1</sup> Für die Vernichtung der Gegenstände ist die Zustimmung der Anmelderin, Besitzerin oder Eigentümerin beziehungsweise des Anmelders, Besitzers oder Eigentümers erforderlich.
 
-<sup>2</sup> Die Zustimmung gilt als erteilt, wenn die Anmelderin, Besitzerin oder Eigentümerin beziehungsweise der Anmelder, Besitzer oder Eigentümer die Vernichtung nicht innerhalb der Fristen nach Artikel 48 Absätze 2 und 3 ausdrücklich ablehnt.
+<sup>2</sup> Die Zustimmung gilt als erteilt, wenn die Anmelderin, Besitzerin oder Eigentümerin beziehungsweise der Anmelder, Besitzer oder Eigentümer die Vernichtung nicht innerhalb der Fristen nach Artikel 48 Absätze 2 und 3[^38] ausdrücklich ablehnt.
 
-###### Art. 48e[^36] Beweismittel
+###### Art. 48e[^39] Beweismittel
 
 Vor der Vernichtung der Gegenstände entnimmt das BAZG Proben oder Muster und bewahrt sie als Beweismittel auf für allfällige Klagen auf Schadenersatz.
 
-###### Art. 48f[^37] Schadenersatz
+###### Art. 48f[^40] Schadenersatz
 
 <sup>1</sup> Erweist sich die Vernichtung der Gegenstände als unbegründet, so haftet ausschliesslich die Antragstellerin für den entstandenen Schaden.
 
 <sup>2</sup> Hat die Anmelderin, Besitzerin oder Eigentümerin beziehungsweise der Anmelder, Besitzer oder Eigentümer der Vernichtung schriftlich zugestimmt, so entstehen gegenüber der Antragstellerin auch dann keine Ansprüche auf Schadenersatz, wenn sich die Vernichtung später als unbegründet erweist.
 
-###### Art. 48g[^38] Kosten
+###### Art. 48g[^41] Kosten
 
 <sup>1</sup> Die Vernichtung der Gegenstände erfolgt auf Kosten der Antragstellerin.
 
 <sup>2</sup> Über die Kosten für die Entnahme und Aufbewahrung von Proben oder Mustern nach Artikel 48*e* entscheidet das Gericht im Zusammenhang mit der Beurteilung der Schadenersatzansprüche nach Artikel 48*f* Absatz 1.
 
-###### Art. 49[^39] Haftungserklärung und Schadenersatz
+###### Art. 49[^42] Haftungserklärung und Schadenersatz
 
 <sup>1</sup> Ist durch das Zurückbehalten der Gegenstände ein Schaden zu befürchten, so kann das BAZG das Zurückbehalten davon abhängig machen, dass die Antragstellerin ihm eine Haftungserklärung abgibt. An deren Stelle kann das BAZG von der Antragstellerin in begründeten Fällen eine angemessene Sicherheitsleistung verlangen.
 
 <sup>2</sup> Die Antragstellerin muss den Schaden, der durch das Zurückbehalten der Gegenstände und die Entnahme von Proben oder Mustern entstanden ist, ersetzen, wenn vorsorgliche Massnahmen nicht angeordnet werden oder sich als unbegründet erweisen.
+
+###### Art. 49a[^43] Vereinfachtes Verfahren zur Vernichtung von Kleinsendungen
+
+<sup>1</sup>
+
+Das BAZG behält Gegenstände zurück, wenn es sich um eine Kleinsendung handelt und:
+
+- a. es aufgrund eines Antrags auf Hilfeleistung nach Artikel 47 Absatz 1 den Verdacht hat, dass die zum Verbringen ins Zollgebiet oder aus dem Zollgebiet bestimmten Gegenstände widerrechtlich hergestellt worden sind; und
+- b. ein Antrag auf Vernichtung von Kleinsendungen (Art. 47 Abs. 2 Bst. b) gestellt wurde.
+
+<sup>2</sup> Es kann die Zuständigkeit für die Durchführung des weiteren Verfahrens dem IGE übertragen.
+
+<sup>3</sup> Die zuständige Behörde informiert die Anmelderin, Besitzerin oder Eigentümerin beziehungsweise den Anmelder, Besitzer oder Eigentümer der Gegenstände über den Verdacht und die zurückbehaltenen Gegenstände und weist sie oder ihn darauf hin, dass die Gegenstände vernichtet werden, wenn sie oder er die Vernichtung nicht innerhalb von zehn Arbeitstagen nach Empfang dieser Information ausdrücklich ablehnt.
+
+<sup>4</sup> Lehnt die Anmelderin, Besitzerin oder Eigentümerin beziehungsweise der Anmelder, Besitzer oder Eigentümer die Vernichtung innerhalb der Frist nach Absatz 3 ausdrücklich ab, so teilt die zuständige Behörde dies der Antragstellerin mit. Das weitere Verfahren richtet sich sinngemäss nach den Artikeln 48 Absätze 3 und 4, 48*a*, 48*b* und 49.
+
+<sup>5</sup> Stimmt die Anmelderin, Besitzerin oder Eigentümerin beziehungsweise der Anmelder, Besitzer oder Eigentümer der Vernichtung zu oder lässt sie oder er sich innerhalb der Frist nach Absatz 3 nicht vernehmen, so vernichtet die zuständige Behörde die Gegenstände auf Kosten der Antragstellerin frühestens drei Monate nach der Information nach Absatz 3 oder überlässt sie der Antragstellerin zur Vernichtung, sofern sie dies nach Artikel 47 Absatz 3 verlangt hat. Schadenersatzansprüche der Antragstellerin gegen die Anmelderin, Besitzerin oder Eigentümerin beziehungsweise den Anmelder, Besitzer oder Eigentümer sind ausgeschlossen.
+
+<sup>6</sup> Die zuständige Behörde informiert die Antragstellerin über die Menge und die Art sowie über die Absender im In- oder Ausland der nach Absatz 5 vernichteten Gegenstände.
 
 # 4. Kapitel: Schlussbestimmungen
 
@@ -486,7 +527,7 @@ Die Aufhebung und die Änderung bisherigen Rechts werden im Anhang geregelt.
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Juli 2002[^40]
+Datum des Inkrafttretens: 1. Juli 2002[^44]
 
 Anhang
 
@@ -496,13 +537,13 @@ Anhang
 
 I
 
-Das Bundesgesetz vom 30. März 1900[^41] betreffend die gewerblichen Muster und Modelle wird aufgehoben.
+Das Bundesgesetz vom 30. März 1900[^45] betreffend die gewerblichen Muster und Modelle wird aufgehoben.
 
 II
 
 Die nachstehenden Bundesgesetze werden wie folgt geändert:
 
-…[^42]
+…[^46]
 
 [^1]: SR 101
 [^2]: Fassung gemäss Anhang Ziff. 5 des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2017 (AS 2015 3631; BBl 2009 8533).
@@ -529,20 +570,24 @@ Die nachstehenden Bundesgesetze werden wie folgt geändert:
 [^23]: Fassung gemäss Anhang Ziff. 4 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
 [^24]: Eingefügt durch Anhang Ziff. 4 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
 [^25]: SR 313.0
-[^26]: Fassung gemäss Ziff. I 4 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 (AS 2020 2743).
-[^27]: Fassung gemäss Anhang Ziff. 4 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
-[^28]: Fassung gemäss Ziff. I 4 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 (AS 2020 2743).
-[^29]: Ausdruck gemäss Ziff. I 4 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 (AS 2020 2743). Diese Änd. wurde im ganzen Erlass berücksichtigt.
-[^30]: Fassung gemäss Anhang Ziff. 5 des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2017 (AS 2015 3631; BBl 2009 8533).
-[^31]: Fassung gemäss Anhang Ziff. 5 des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2017 (AS 2015 3631; BBl 2009 8533).
+[^26]: Fassung gemäss Ziff. I 5 des BG vom 22. Dez. 2023 über die Einführung eines vereinfachten Verfahrens zur Vernichtung von Kleinsendungen im Immaterialgüterrecht, in Kraft seit 1. Juli 2025 (AS 2025 313; BBl 2023 1184).
+[^27]: Fassung gemäss Ziff. I 5 des BG vom 22. Dez. 2023 über die Einführung eines vereinfachten Verfahrens zur Vernichtung von Kleinsendungen im Immaterialgüterrecht, in Kraft seit 1. Juli 2025 (AS 2025 313; BBl 2023 1184).
+[^28]: Fassung gemäss Ziff. I 5 des BG vom 22. Dez. 2023 über die Einführung eines vereinfachten Verfahrens zur Vernichtung von Kleinsendungen im Immaterialgüterrecht, in Kraft seit 1. Juli 2025 (AS 2025 313; BBl 2023 1184).
+[^29]: Fassung gemäss Ziff. I 5 des BG vom 22. Dez. 2023 über die Einführung eines vereinfachten Verfahrens zur Vernichtung von Kleinsendungen im Immaterialgüterrecht, in Kraft seit 1. Juli 2025 (AS 2025 313; BBl 2023 1184).
+[^30]: Eingefügt durch Anhang Ziff. 4 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
+[^31]: Ausdruck gemäss Ziff. I 4 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 (AS 2020 2743). Diese Änd. wurde im ganzen Erlass berücksichtigt.
 [^32]: Eingefügt durch Anhang Ziff. 4 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
 [^33]: Eingefügt durch Anhang Ziff. 4 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
-[^34]: Eingefügt durch Anhang Ziff. 4 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
-[^35]: Eingefügt durch Anhang Ziff. 4 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
-[^36]: Eingefügt durch Anhang Ziff. 4 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
+[^34]: Fassung gemäss Ziff. I 5 des BG vom 22. Dez. 2023 über die Einführung eines vereinfachten Verfahrens zur Vernichtung von Kleinsendungen im Immaterialgüterrecht, in Kraft seit 1. Juli 2025 (AS 2025 313; BBl 2023 1184).
+[^35]: Aufgehoben durch Ziff. I 5 des BG vom 22. Dez. 2023 über die Einführung eines vereinfachten Verfahrens zur Vernichtung von Kleinsendungen im Immaterialgüterrecht, mit Wirkung seit 1. Juli 2025 (AS 2025 313; BBl 2023 1184).
+[^36]: Aufgehoben durch Ziff. I 5 des BG vom 22. Dez. 2023 über die Einführung eines vereinfachten Verfahrens zur Vernichtung von Kleinsendungen im Immaterialgüterrecht, mit Wirkung seit 1. Juli 2025 (AS 2025 313; BBl 2023 1184).
 [^37]: Eingefügt durch Anhang Ziff. 4 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
-[^38]: Eingefügt durch Anhang Ziff. 4 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
-[^39]: Fassung gemäss Anhang Ziff. 4 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
-[^40]: BRB vom 8. März 2002
-[^41]: [BS 2 873; AS 1956 805; 1962 459; 1988 1776 Anhang Ziff. I Bst. f; 1992 288 Anhang Ziff. 9; 1995 1784, 5050 Anhang Ziff. 3]
-[^42]: Die Änderungen können unter AS 2002 1456 konsultiert werden.
+[^38]: Heute: Art. 48 Abs. 3 und 4.
+[^39]: Eingefügt durch Anhang Ziff. 4 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
+[^40]: Eingefügt durch Anhang Ziff. 4 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
+[^41]: Eingefügt durch Anhang Ziff. 4 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
+[^42]: Fassung gemäss Anhang Ziff. 4 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
+[^43]: Eingefügt durch Ziff. I 5 des BG vom 22. Dez. 2023 über die Einführung eines vereinfachten Verfahrens zur Vernichtung von Kleinsendungen im Immaterialgüterrecht, in Kraft seit 1. Juli 2025 (AS 2025 313; BBl 2023 1184).
+[^44]: BRB vom 8. März 2002
+[^45]: [BS 2 873; AS 1956 805; 1962 459; 1988 1776 Anhang Ziff. I Bst. f; 1992 288 Anhang Ziff. 9; 1995 1784, 5050 Anhang Ziff. 3]
+[^46]: Die Änderungen können unter AS 2002 1456 konsultiert werden.
