@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "290a"
 title: "Vollzugsverordnung zum Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs"
 lang: "de"
-version: "2013-06-01"
-source: "https://www.lexfind.ch/tolv/237032/de"
+version: "2025-07-01"
+source: "https://www.lexfind.ch/tolv/254061/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10382"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 290a
 Vollzugsverordnung
 zum Einführungsgesetz zum Bundesgesetz über
 Schuldbetreibung und Konkurs
-vom 17. Dezember 2010 (Stand 1. Juni 2013)
+vom 17. Dezember 2010 (Stand 1. Juli 2025)
 
 Das Obergericht des Kantons Luzern,
 gestützt auf die §§ 10 und 16 des Einführungsgesetzes zum Bundesgesetz über Schuldbetreibung und Konkurs vom 22. Oktober 19961,
@@ -109,8 +109,7 @@ Sachwalter und die Liquidatorinnen und Liquidatoren aus der Ausübung ihrer Tät
 Schuldbetreibung und Konkurs) aufzukommen haben. Der Versicherungsschutz
 hat sich insbesondere auch auf Schadenfälle zu beziehen, die während der Versicherungsdauer verursacht, aber erst nach deren Ablauf bekannt und angemeldet
 werden (Nachhaftung).
-b.
-Die Versicherungssumme muss mindestens eine Million Franken betragen.
+b. * Die Versicherungssumme muss mindestens fünf Millionen Franken betragen.
 c.
 Der Selbstbehalt darf 10 000 Franken nicht übersteigen.
 d.
@@ -175,22 +174,27 @@ Nr. 290a
 Element
 Erlass
 §1
+§ 5 Abs. 1, b.
 
 Beschlussdatum
 17.12.2010
 28.08.2012
+04.02.2025
 
 Inkrafttreten
 01.01.2011
 01.01.2013
+01.07.2025
 
 Änderung
 Erstfassung
+geändert
 geändert
 
 Fundstelle G
 G 2010 461
 G 2012 229
+G 2025-021
 
 6
 
@@ -200,19 +204,24 @@ Nr. 290a
 Beschlussdatum
 17.12.2010
 28.08.2012
+04.02.2025
 
 Inkrafttreten
 01.01.2011
 01.01.2013
+01.07.2025
 
 Element
 Erlass
 §1
+§ 5 Abs. 1, b.
 
 Änderung
 Erstfassung
+geändert
 geändert
 
 Fundstelle G
 G 2010 461
 G 2012 229
+G 2025-021
