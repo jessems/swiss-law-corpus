@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "118.400"
 title: "Vereinbarung über die Nordwestschweizer Regierungskonferenz"
 lang: "de"
-version: "2012-07-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/118.400/versions/6612/show_as_json"
+version: "2025-07-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/118.400/versions/6613/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3137"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Vereinbarung über die Nordwestschweizer Regierungskonferenz
 
-Vom 11. Juni 2004 (Stand 1. Juli 2012)
+Vom 11. Juni 2004 (Stand 1. Juli 2025)
 
 Die Regierungen der Kantone Solothurn, Basel-Stadt, Basel-Landschaft, Aargau und Jura
 
@@ -54,6 +54,8 @@ schliessen folgende Vereinbarung ab:
 
 <sup>3</sup> Die Behandlung von dringenden Fragen erfolgt im Rahmen des Arbeitsausschusses.
 
+<sup>4</sup> Der Arbeitsausschuss kann eine ausserordentliche Plenarkonferenz einberufen oder einen Zirkularbeschluss aller fünf Regierungen anstreben. \*
+
 ###### § 5
 
 <sup>1</sup> Die Plenarkonferenz wählt im Turnus unter den Kantonen Solothurn, Basel-Stadt, Basel-Landschaft, Aargau und Jura ein Regierungsmitglied als Vorsitzenden oder als Vorsitzende. Der stellvertretende Vorsitz wird durch den nachfolgenden Vorsitzkanton wahrgenommen. \*
@@ -80,7 +82,7 @@ schliessen folgende Vereinbarung ab:
 
 <sup>4</sup> Zur Behandlung einzelner Geschäfte kann der Arbeitsausschuss Arbeitsgruppen oder Beauftragte einsetzen.
 
-<sup>5</sup> Der Vorsitzende wird in den Leitenden Ausschuss der Konferenz der Kantonsregierungen delegiert. \*
+<sup>5</sup> Der Arbeitsausschuss delegiert eines seiner Mitglieder jeweils für maximal vier Jahre in den Leitenden Ausschuss der Konferenz der Kantonsregierungen. \*
 
 ###### § 8
 
@@ -184,6 +186,8 @@ KB 09.02.2005
 | 08.06.2012 | 01.07.2012 | § 5 Abs. 1 | geändert | Ohne Publikation im Kantonsblatt |
 | 08.06.2012 | 01.07.2012 | § 7 Abs. 5 | geändert | Ohne Publikation im Kantonsblatt |
 | 08.06.2012 | 01.07.2012 | § 9 Abs. 1 | geändert | Ohne Publikation im Kantonsblatt |
+| 13.06.2025 | 01.07.2025 | § 4 Abs. 4 | eingefügt | Ohne Publikation im Kantonsblatt. |
+| 13.06.2025 | 01.07.2025 | § 7 Abs. 5 | geändert | Ohne Publikation im Kantonsblatt. |
 
 # Änderungstabelle - Nach Artikel
 
@@ -194,8 +198,10 @@ KB 09.02.2005
 | § 2 Abs. 1, lit. e) | 08.06.2012 | 01.07.2012 | geändert | Ohne Publikation im Kantonsblatt |
 | § 3 | 08.06.2007 | 01.07.2007 | totalrevidiert | - |
 | § 4 Abs. 1 | 08.06.2012 | 01.07.2012 | geändert | Ohne Publikation im Kantonsblatt |
+| § 4 Abs. 4 | 13.06.2025 | 01.07.2025 | eingefügt | Ohne Publikation im Kantonsblatt. |
 | § 5 Abs. 1 | 08.06.2012 | 01.07.2012 | geändert | Ohne Publikation im Kantonsblatt |
 | § 5 Abs. 2 | 08.06.2007 | 01.07.2007 | aufgehoben | - |
 | § 7 Abs. 5 | 08.06.2007 | 01.07.2007 | geändert | - |
 | § 7 Abs. 5 | 08.06.2012 | 01.07.2012 | geändert | Ohne Publikation im Kantonsblatt |
+| § 7 Abs. 5 | 13.06.2025 | 01.07.2025 | geändert | Ohne Publikation im Kantonsblatt. |
 | § 9 Abs. 1 | 08.06.2012 | 01.07.2012 | geändert | Ohne Publikation im Kantonsblatt |
