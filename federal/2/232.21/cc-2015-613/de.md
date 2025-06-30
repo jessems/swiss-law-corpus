@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/613"
 title: "Bundesgesetz vom 21. Juni 2013 über den Schutz des Schweizerwappens und anderer öffentlicher Zeichen (Wappenschutzgesetz, WSchG)"
 short: "WSchG"
 lang: "de"
-version: "2023-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/613/20230701/de/xml/fedlex-data-admin-ch-eli-cc-2015-613-20230701-de-xml-3.xml"
+version: "2025-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/613/20250701/de/xml/fedlex-data-admin-ch-eli-cc-2015-613-20250701-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz<br>über den Schutz des Schweizerwappens und<br>anderer öffentlich
 
 (Wappenschutzgesetz, WSchG)
 
-vom 21. Juni 2013 (Stand am 1. Juli 2023)
+vom 21. Juni 2013 (Stand am 1. Juli 2025)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -274,11 +274,11 @@ Das Gericht kann, selbst im Falle eines Freispruchs die Einziehung oder Vernicht
 
 <sup>2</sup> Das IGE kann bei der zuständigen Strafverfolgungsbehörde Anzeige erstatten und im Verfahren die Rechte einer Privatklägerschaft wahrnehmen.
 
-# 5. Kapitel: Hilfeleistung des Bundesamtes für Zoll und Grenzsicherheit[^13]
+# 5. Kapitel: Hilfeleistung beim Verbringen von Waren ins Zollgebiet oder aus dem Zollgebiet[^13]
 
 ###### Art. 32
 
-<sup>1</sup> Für die Hilfeleistung des Bundesamtes für Zoll und Grenzsicherheit (BAZG) gelten die Artikel 70–72*h*MSchG[^14] sinngemäss.[^15]
+<sup>1</sup> Die Hilfeleistung beim Verbringen einer Ware ins Zollgebiet oder aus dem Zollgebiet richtet sich sinngemäss nach den Artikeln 70–72*i* MSchG[^14].[^15]
 
 <sup>2</sup> Wer nach Artikel 20, 21 oder 22 zur Zivilklage berechtigt ist, kann Antrag auf Hilfeleistung stellen.
 
@@ -407,9 +407,9 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^10]: Zweiter Satz aufgehoben durch Ziff. I 9 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, mit Wirkung seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
 [^11]: SR 232.11
 [^12]: SR 313.0
-[^13]: Fassung gemäss Ziff. I 5 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 (AS 2020 2743).
+[^13]: Fassung gemäss Ziff. I 7 des BG vom 22. Dez. 2023 über die Einführung eines vereinfachten Verfahrens zur Vernichtung von Kleinsendungen im Immaterialgüterrecht, in Kraft seit 1. Juli 2025 (AS 2025 313; BBl 2023 1184).
 [^14]: SR 232.11
-[^15]: Fassung gemäss Ziff. I 5 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 (AS 2020 2743).
+[^15]: Fassung gemäss Ziff. I 7 des BG vom 22. Dez. 2023 über die Einführung eines vereinfachten Verfahrens zur Vernichtung von Kleinsendungen im Immaterialgüterrecht, in Kraft seit 1. Juli 2025 (AS 2025 313; BBl 2023 1184).
 [^16]: SR 232.11
 [^17]: AS 2015 3631
 [^18]: SR 232.11
