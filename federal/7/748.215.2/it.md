@@ -4,38 +4,38 @@ sr: "748.215.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1970/587_587_587"
 title: "Ordinanza dell'UFAC del 15 aprile 1970 concernente l'esame degli aeromobili"
 lang: "it"
-version: "2008-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/587_587_587/20080801/it/xml/fedlex-data-admin-ch-eli-cc-1970-587_587_587-20080801-it-xml-2.xml"
+version: "2025-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/587_587_587/20250701/it/xml/fedlex-data-admin-ch-eli-cc-1970-587_587_587-20250701-it-xml.xml"
 format: "akn"
 ---
 
 748.215.2
 
-Ordinanza dell’UFAC<br>concernente l’esame degli aeromobili**[^1]**
+Ordinanza dell’UFAC<br>concernente l’esame degli aeromobili[^1]
 
-del 15 aprile 1970 (Stato 1° agosto 2008)
+del 15 aprile 1970 (Stato 1° luglio 2025)
 
 L’Ufficio federale dell’aviazione civile (UFAC),
 
-visto l’articolo 58 capoverso 3 della legge federale del 21 dicembre 1948[^2] sulla navigazione aerea (LNA),[^3]
+visto l’articolo 58 capoverso 3 della legge federale del 21 dicembre 1948[^2] sulla navigazione aerea,[^3]
 
 dispone:
 
 # Sezione 1:[^4] Campo d’applicazione e diritto applicabile
 
-###### Art. 1
+###### Art. 1[^5]
 
-La presente ordinanza si applica nella misura in cui non sia applicabile, conformemente al numero 3 dell’allegato all’Accordo del 21 giugno 1999[^5] tra la Confederazione Svizzera e la Comunità europea sul trasporto aereo, uno dei seguenti regolamenti CE nella versione vincolante per la Svizzera:
+La presente ordinanza si applica nella misura in cui non sia applicabile, conformemente al numero 3 dell’allegato all’Accordo del 21 giugno 1999[^6] tra la Confederazione Svizzera e la Comunità europea sul trasporto aereo, uno dei seguenti regolamenti UE nella versione vincolante per la Svizzera:
 
-- a. regolamento (CE) n. 1592/2002;
-- b. regolamento (CE) n. 2042/2003;
-- c. regolamento (CE) n. 1702/2003.
+- a. regolamento (UE) 2018/1139[^7];
+- b. regolamento (UE) n. 1321/2014[^8];
+- c. regolamento (UE) n. 748/2012[^9].
 
-# Sezione 2:[^6] Estensione dell’esame
+# Sezione 2:[^10] Estensione dell’esame
 
 ###### Art. 1a
 
-<sup>1</sup> L’Ufficio federale dell’aviazione civile (UFAC) accerta mediante esami la conformità dell’aeromobile all’ordinanza del DATEC del 18 settembre 1995[^7] concernente la navigabilità degli aeromobili e all’ordinanza del DATEC del 10 gennaio 1996[^8] sulle emissioni di aeromobili.
+<sup>1</sup> L’Ufficio federale dell’aviazione civile (UFAC) accerta mediante esami la conformità dell’aeromobile all’ordinanza del DATEC del 18 settembre 1995[^11] concernente la navigabilità degli aeromobili e all’ordinanza del DATEC del 10 gennaio 1996[^12] sulle emissioni di aeromobili.
 
 <sup>2</sup>
 
@@ -44,48 +44,65 @@ Gli esami comprendono:
 - a. l’esame delle prove di navigabilità e dei documenti pertinenti;
 - b. l’esame, per sondaggi, dello stato degli aeromobili al suolo e in volo.
 
-# Sezione 3: Genere d’esame[^9]
+# Sezione 3: Genere d’esame[^13]
 
-###### Art. 2
+###### Art. 2[^14] Primi esami ed esami completivi
 
 <sup>1</sup>
 
-Gli esami sono fatti sotto forma di primi esami o di esami completivi:
+I seguenti esami vengono svolti come primi esami:
 
-- a.
-  i primi esami comprendono:
-  - – l’esame del tipo per conseguire il certificato di tipo,
-  - – l’esame parziale di tipo, dopo una modificazione d’un tipo ammesso,
-  - –[^10] l’esame di serie (esame di riproduzione, esame parziale di riproduzione, esame d’entrata) per conseguire il certificato di navigabilità, il certificato di navigabilità limitato o l’autorizzazione di volo.
-- b.
-  gli esami completivi comprendono:
-  - – l’esame dello stato, inteso a controllare lo stato dell’aeromobile, periodicamente, secondo gli intervalli stabiliti UFAC[^11],
-  - – gli esami intermedi di controllo dello stato dell’aeromobile, ordinati dall’UFAC fra due esami periodici o in occasione di lavori di manutenzione dopo riparazioni gravi o difetti tecnici,
-  - – gli esami all’esportazione per il controllo dello stato dell’aeromobile prima dell’esportazione.
+- a. l’esame del tipo per conseguire il certificato di tipo;
+- b. l’esame parziale di tipo, dopo una modifica d’un tipo ammesso;
+- c. l’esame di serie per conseguire il certificato di navigabilità, il certificato di navigabilità limitato o l’autorizzazione di volo.
 
-<sup>2</sup> A titolo eccezionale, l’UFAC può rinunciare, totalmente o parzialmente, agli esami completivi, qualora non nutra dubbi circa la navigabilità e se l’aeromobile è alle cure d’un’organizzazione di manutenzione approvata e sorvegliata permanentemente da detto Ufficio.
+<sup>2</sup>
 
-# Sezione 4: Procedura d’esame[^12]
+I seguenti esami vengono svolti come esami completivi:
 
-###### Art. 3 Domanda
+- a. gli esami completivi periodici di controllo dello stato dell’aeromobile;
+- b. gli esami intermedi di controllo dello stato dell’aeromobile;
+- c. gli esami all’esportazione per il controllo dello stato dell’aeromobile.
 
-<sup>1</sup> Le domande d’organizzazione dei primi esami e di quelli completivi precedenti l’esportazione devono essere presentate all’UFAC. Gli altri esami completivi sono ordinati dall’UFAC.[^13]
+###### Art. 2a[^15] Esami completivi periodici di controllo dello stato dell’aeromobile
 
-<sup>1bis</sup> In caso di esame per il rilascio di un certificato di navigabilità, un certificato di navigabilità limitato o un’autorizzazione di volo, il richiedente deve indicare per che tipo di operazioni verrà impiegato l’aeromobile.[^14]
+Gli esami completivi periodici devono essere svolti a intervalli regolari di 12–36 mesi. L’UFAC stabilisce l’intervallo tra gli esami caso per caso, prendendo in considerazione in particolare:
 
-<sup>2</sup> Il proprietario e l’esercente iscritto possono designare un rappresentante per la collaborazione prevista agli articoli 4 a 8.
+- a. il potenziale pericolo derivante dall’aeromobile;
+- b. il tipo di operazioni a cui è destinato l’aeromobile;
+- c. dati empirici ed eventi anteriori.
+
+###### Art. 2b[^16] Esami intermedi di controllo dello stato dell’aeromobile
+
+<sup>1</sup>
+
+L’UFAC può ordinare esami intermedi di controllo dello stato dell’aeromobile tra gli esami completivi periodici:
+
+- a. dopo interventi di manutenzione finalizzati a riparare danni gravi o difetti tecnici;
+- b. dopo un inconveniente;
+- c. in caso di sospetto di difetti tecnici.
+
+<sup>2</sup> In qualsiasi momento può essere ordinato un esame intermedio come ispezione di rampa.
+
+# Sezione 4: Procedura d’esame[^17]
+
+###### Art. 3[^18] Domanda
+
+<sup>1</sup> I primi esami, gli esami completivi periodici e gli esami all’esportazione vengono eseguiti su domanda.
+
+<sup>2</sup> Gli esami intermedi possono essere ordinati e svolti dall’UFAC in qualsiasi momento senza che ne venga fatta domanda.
 
 ###### Art. 4 Luogo, data e programma d’esame
 
-<sup>1</sup> L’UFAC stabilisce il luogo e la data dell’esame, possibilmente tenendo conto dei desideri motivati del proprietario o dell’esercente iscritto.
+<sup>1</sup> L’UFAC[^19] stabilisce il luogo e la data dell’esame, possibilmente tenendo conto dei desideri motivati del proprietario o dell’esercente iscritto.
 
 <sup>2</sup> L’UFAC emana il programma d’esame.
 
-<sup>3</sup> Di norma, l’esame inizia, al più presto, due settimane dopo la ricezione della documentazione completa e dopo che l’aeromobile è stato iscritto nella matricola svizzera. Su domanda scritta, l’UFAC può prevedere deroghe a questa disposizione.[^15]
+<sup>3</sup> L’esame inizia soltanto dopo la ricezione della documentazione necessaria e dopo che l’aeromobile è stato iscritto nella matricola svizzera.[^20]
 
 <sup>4</sup> Soltanto per motivi speciali l’esame può essere fatto all’estero.
 
-###### Art. 5[^16] Trasferimento dell’esame
+###### Art. 5[^21] Trasferimento dell’esame
 
 <sup>1</sup> L’UFAC può affidare gli esami ad organizzazioni specializzate, o far capo ad esperti o ad organismi di prova appropriati.
 
@@ -109,11 +126,11 @@ L’UFAC e il proprietario o l’esercente iscritto si informano tempestivamente
 
 L’esame è rifiutato o sospeso se non può essere svolto normalmente o mancano i documenti necessari.
 
-###### Art. 9[^17] Rapporto d’esame
+###### Art. 9[^22] Rapporto d’esame
 
-<sup>1</sup> Al termine dell’esame vengono preparati un rapporto e una conferma dell’avvenuto esame.
+<sup>1</sup> Al termine dell’esame vengono preparati un rapporto e una conferma dell’avvenuto esame. Entrambi i documenti possono essere redatti su carta o in formato elettronico.
 
-<sup>2</sup> Nel rapporto d’esame sono menzionati gli eventuali difetti e i termini d’esecuzione dei lavori necessari. Se l’esame deve essere ripetuto, ne è fatta espressa menzione nel rapporto.
+<sup>2</sup> Nel rapporto d’esame sono menzionati gli eventuali difetti e i termini per la loro eliminazione. Se l’esame deve essere ripetuto, ne è fatta espressa menzione nel rapporto.
 
 <sup>3</sup> Il rapporto d’esame è parte integrante dell’incarto tecnico dell’aeromobile e deve essere custodito dal proprietario o dall’esercente iscritto.
 
@@ -121,7 +138,7 @@ L’esame è rifiutato o sospeso se non può essere svolto normalmente o mancano
 
 ###### Art. 10 Tasse e spese
 
-<sup>1</sup> Per gli esami sono riscosse le tasse stabilite nell’ordinanza del 28 settembre 2007[^18] sugli emolumenti dell’UFAC.[^19]
+<sup>1</sup> Per gli esami sono riscosse le tasse stabilite nell’ordinanza del 28 settembre 2007[^23] sugli emolumenti dell’UFAC.[^24]
 
 <sup>2</sup> Il proprietario o l’esercente iscritto sopporta le spese speciali d’esame, segnatamente quelle per i voli d’esame e le indennità di trasferta per esami all’estero.
 
@@ -131,25 +148,30 @@ L’esame è rifiutato o sospeso se non può essere svolto normalmente o mancano
 
 <sup>1</sup> Il presente regolamento entra in vigore il 1° giugno 1970.
 
-<sup>2</sup> Alla stessa data è abrogato il regolamento del 31 ottobre 1953[^20] concernente l’esame degli apparecchi aeronautici.
+<sup>2</sup> Alla stessa data è abrogato il regolamento del 31 ottobre 1953[^25] concernente l’esame degli apparecchi aeronautici.
 
-[^1]: Nuovo testo giusta il n. I dell’O dell’UFAC del 21 lug. 2008, in vigore dal 1° ago. 2008 (RU 2008 3647).
+[^1]: Nuovo testo giusta la cifra I dell’O dell’UFAC del 21 lug. 2008, in vigore dal 1° ago. 2008 (RU 2008 3647).
 [^2]: RS 748.0
-[^3]: Nuovo testo giusta il n. I dell’O dell’UFAC del 21 lug. 2008, in vigore dal 1° ago. 2008 (RU 2008 3647).
-[^4]: Nuovo testo giusta il n. I dell’O dell’UFAC del 21 lug. 2008, in vigore dal 1° ago. 2008 (RU 2008 3647).
-[^5]: RS 0.748.127.192.68. La versione vincolante per la Svizzera è riportata nell’allegato all’Accordo e può essere consultata o richiesta all’UFAC. Indirizzo: Ufficio federale dell’aviazione civile, 3003 Berna (www.bazl.admin.ch).
-[^6]: Introdotta dal n. I dell’O dell’UFAC del 21 lug. 2008, in vigore dal 1° ago. 2008 (RU 2008 3647).
-[^7]: RS 748.215.1
-[^8]: RS 748.215.3
-[^9]: Nuovo testo giusta il n. I dell’O dell’UFAC del 21 lug. 2008, in vigore dal 1° ago. 2008 (RU 2008 3647).
-[^10]: Nuovo testo giusta il n. I dell’O dell’UFAC del 21 lug. 2008, in vigore dal 1° ago. 2008 (RU 2008 3647).
-[^11]: Nuova espressione giusta il n. I dell’O dell’UFAC del 21 lug. 2008, in vigore dal 1° ago. 2008 (RU 2008 3647). Di detta modifica è tenuto conto in tutto il presente testo.
-[^12]: Nuovo testo giusta il n. I dell’O dell’UFAC del 21 lug. 2008, in vigore dal 1° ago. 2008 (RU 2008 3647).
-[^13]: Nuovo testo giusta il n. I dell’O dell’UFAC del 21 lug. 2008, in vigore dal 1° ago. 2008 (RU 2008 3647).
-[^14]: Introdotto dal n. I dell’O dell’UFAC del 21 lug. 2008, in vigore dal 1° ago. 2008 (RU 2008 3647).
-[^15]: Nuovo testo giusta il n. I dell’O dell’UFAC del 21 lug. 2008, in vigore dal 1° ago. 2008 (RU 2008 3647).
-[^16]: Nuovo testo giusta il n. I dell’O dell’UFAC del 24 nov. 1994, in vigore dal 1° gen. 1995 (RU 1994 3074).
-[^17]: Nuovo testo giusta il n. I dell’O dell’UFAC del 21 lug. 2008, in vigore dal 1° ago. 2008 (RU 2008 3647).
-[^18]: RS 748.112.11
-[^19]: Nuovo testo giusta il n. I dell’O dell’UFAC del 21 lug. 2008, in vigore dal 1° ago. 2008 (RU 2008 3647).
-[^20]: [RU 1953 1020, 1960 1331]
+[^3]: Nuovo testo giusta la cifra I dell’O dell’UFAC del 16 mag. 2025, in vigore dal 1° lug. 2025 (RU 2025 368).
+[^4]: Nuovo testo giusta la cifra I dell’O dell’UFAC del 21 lug. 2008, in vigore dal 1° ago. 2008 (RU 2008 3647).
+[^5]: Nuovo testo giusta la cifra I dell’O dell’UFAC del 16 mag. 2025, in vigore dal 1° lug. 2025 (RU 2025 368).
+[^6]: RS 0.748.127.192.68. La versione vincolante per la Svizzera è riportata nell’allegato all’Accordo e può essere consultata o richiesta all’UFAC. Indirizzo: Ufficio federale dell’aviazione civile, 3003 Berna (www.bazl.admin.ch).
+[^7]: Regolamento (UE) 2018/1139 del Parlamento europeo e del Consiglio, del 4 luglio 2018, recante norme comuni nel settore dell’aviazione civile, che istituisce un’Agenzia dell’Unione europea per la sicurezza aerea e che modifica i regolamenti (CE) n. 2111/2005, (CE) n. 1008/2008, (UE) n. 996/2010, (UE) n. 376/2014 e le direttive 2014/30/UE e 2014/53/UE del Parlamento europeo e del Consiglio, e abroga i regolamenti (CE) n. 552/2004 e (CE) n. 216/2008 del Parlamento europeo e del Consiglio e il regolamento (CEE) n. 3922/91 del Consiglio, GU L 212 del 22.8.2018, p. 1.
+[^8]: Regolamento (UE) n. 1321/2014 della Commissione, del 26 novembre 2014, sul mantenimento dell’aeronavigabilità di aeromobili e di prodotti aeronautici, parti e pertinenze, nonché sull’approvazione delle organizzazioni e del personale autorizzato a tali mansioni (rifusione), GU L 362 del 17.12.2014, p. 1.
+[^9]: Regolamento (UE) n. 748/2012 della Commissione, del 3 agosto 2012, che stabilisce le regole di attuazione per la certificazione di aeronavigabilità e ambientale di aeromobili e relativi prodotti, parti e pertinenze, nonché per la certificazione delle imprese di progettazione e di produzione (rifusione), GU L 224 del 21.8.2012, p. 1.
+[^10]: Introdotta dalla cifra I dell’O dell’UFAC del 21 lug. 2008, in vigore dal 1° ago. 2008 (RU 2008 3647).
+[^11]: RS 748.215.1
+[^12]: RS 748.215.3
+[^13]: Nuovo testo giusta la cifra I dell’O dell’UFAC del 21 lug. 2008, in vigore dal 1° ago. 2008 (RU 2008 3647).
+[^14]: Nuovo testo giusta la cifra I dell’O dell’UFAC del 16 mag. 2025, in vigore dal 1° lug. 2025 (RU 2025 368).
+[^15]: Introdotto dalla cifra I dell’O dell’UFAC del 16 mag. 2025, in vigore dal 1° lug. 2025 (RU 2025 368).
+[^16]: Introdotto dalla cifra I dell’O dell’UFAC del 16 mag. 2025, in vigore dal 1° lug. 2025 (RU 2025 368).
+[^17]: Nuovo testo giusta la cifra I dell’O dell’UFAC del 21 lug. 2008, in vigore dal 1° ago. 2008 (RU 2008 3647).
+[^18]: Nuovo testo giusta la cifra I dell’O dell’UFAC del 16 mag. 2025, in vigore dal 1° lug. 2025 (RU 2025 368).
+[^19]: Nuova espr. giusta la cifra n. I dell’O dell’UFAC del 21 lug. 2008, in vigore dal 1° ago. 2008 (RU 2008 3647). Di detta mod. è tenuto conto in tutto il presente testo.
+[^20]: Nuovo testo giusta la cifra I dell’O dell’UFAC del 16 mag. 2025, in vigore dal 1° lug. 2025 (RU 2025 368).
+[^21]: Nuovo testo giusta la cifra I dell’O dell’UFAC del 24 nov. 1994, in vigore dal 1° gen. 1995 (RU 1994 3074).
+[^22]: Nuovo testo giusta la cifra I dell’O dell’UFAC del 16 mag. 2025, in vigore dal 1° lug. 2025 (RU 2025 368).
+[^23]: RS 748.112.11
+[^24]: Nuovo testo giusta la cifra I dell’O dell’UFAC del 21 lug. 2008, in vigore dal 1° ago. 2008 (RU 2008 3647).
+[^25]: [RU 1953 1020; 1960 1331]

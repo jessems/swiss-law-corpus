@@ -4,16 +4,16 @@ sr: "748.215.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1970/587_587_587"
 title: "Ordonnance de l'OFAC du 15 avril 1970 concernant l'examen des aéronefs"
 lang: "fr"
-version: "2008-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/587_587_587/20080801/fr/xml/fedlex-data-admin-ch-eli-cc-1970-587_587_587-20080801-fr-xml-2.xml"
+version: "2025-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/587_587_587/20250701/fr/xml/fedlex-data-admin-ch-eli-cc-1970-587_587_587-20250701-fr-xml.xml"
 format: "akn"
 ---
 
 748.215.2
 
-Ordonnance de l’OFAC<br>concernant l’examen des aéronefs**[^1]**
+Ordonnance de l’OFAC<br>concernant l’examen des aéronefs[^1]
 
-du 15 avril 1970 (Etat le 1<sup>er</sup> août 2008)
+du 15 avril 1970 (État le 1<sup>er</sup> juillet 2025)
 
 L’Office fédéral de l’aviation civile,
 
@@ -23,19 +23,19 @@ arrête:
 
 # Section 1[^4] Champ d’application et droit applicable
 
-###### Art. 1
+###### Art. 1[^5]
 
-La présente ordonnance s’applique à moins que la version contraignante pour la Suisse de l’un des règlements CE suivants ne soit applicable conformément au ch. 3 de l’annexe de l’accord entre la Confédération suisse et la Communauté européenne sur le transport aérien conclu le 21 juin 1999[^5]:
+La présente ordonnance s’applique à moins que la version contraignante pour la Suisse de l’un des règlements UE suivants ne soit applicable conformément au ch. 3 de l’annexe de l’Accord entre la Confédération suisse et la Communauté européenne sur le transport aérien[^6] conclu le 21 juin 1999:
 
-- a. règlement (CE) n<sup>o</sup> 1592/2002;
-- b. règlement (CE) n<sup>o</sup> 2042/2003;
-- c. règlement (CE) n<sup>o</sup> 1702/2003.
+- a. règlement (UE) n<sup>o</sup> 2018/1139[^7];
+- b. règlement (UE) n<sup>o</sup> 1321/2014[^8];
+- c. règlement (UE) n<sup>o</sup> 748/2012[^9].
 
-# Section 2[^6] Etendue de l’examen
+# Section 2[^10] Étendue de l’examen
 
 ###### Art. 1a
 
-<sup>1</sup> L’Office fédéral de l’aviation civile (OFAC) vérifie par des examens si l’aéronef est conforme à l’ordonnance du DETEC du 18 septembre 1995 sur la navigabilité des aéronefs[^7] et à l’ordonnance du DETEC du 10 janvier 1996 sur les émissions des aéronefs[^8].
+<sup>1</sup> L’Office fédéral de l’aviation civile (OFAC) vérifie par des examens si l’aéronef est conforme à l’ordonnance du DETEC du 18 septembre 1995 sur la navigabilité des aéronefs[^11] et à l’ordonnance du DETEC du 10 janvier 1996 sur les émissions des aéronefs[^12].
 
 <sup>2</sup>
 
@@ -44,48 +44,65 @@ Les examens comprennent:
 - a. l’examen des preuves de navigabilité et des documents s’y rapportant;
 - b. l’examen par sondage de l’état de l’aéronef au sol et en vol.
 
-# Section 3 Genres d’examen[^9]
+# Section 3 Genres d’examen[^13]
 
-###### Art. 2
+###### Art. 2[^14] Exécution de premiers examens ou d’examens complémentaires
 
 <sup>1</sup>
 
-Les examens ont lieu sous forme de premiers examens ou d’examens complémentaires:
+Les examens suivants ont lieu sous forme de premiers examens:
 
-- a.
-  les premiers examens comprennent:
-  - – l’examen de type en vue de l’octroi du certificat de type,
-  - – l’examen partiel de type, après modification d’un type admis,
-  - –[^10] l’examen de série (examen de reproduction, examen partiel de reproduction, examen d’entrée) en vue de l’octroi du certificat de navigabilité, du certificat de navigabilité restreint ou de l’autorisation de vol;
-- b.
-  les examens complémentaires comprennent:
-  - – les examens de l’état destinés à contrôler l’état de l’aéronef à des intervalles périodiques fixés par l’OFAC[^11],
-  - – les examens intermédiaires destinés à contrôler l’état de l’aéronef qui sont ordonnés par l’OFAC entre les examens de l’état ou lors de travaux d’entretien destinés à réparer de graves dommages ou des défauts techniques.
-  - – les examens à l’exportation en vue de contrôler l’état de l’aéronef avant l’exportation.
+- a. l’examen de type en vue de l’octroi du certificat de type;
+- b. l’examen partiel de type, après modification d’un type certifié;
+- c. l’examen de série en vue de l’octroi du certificat de navigabilité, du certificat de navigabilité restreint ou de l’autorisation de vol.
 
-<sup>2</sup> A titre exceptionnel, l’OFAC peut renoncer totalement ou partiellement aux examens complémentaires s’il ne met pas en doute la navigabilité et si l’aéronef est entretenu par un organisme d’entretien approuvé et surveillé en permanence par cet office.
+<sup>2</sup>
 
-# Section 4 Procédure d’examen[^12]
+Les examens suivants ont lieu sous forme d’examens complémentaires:
 
-###### Art. 3 Demande
+- a. les examens complémentaires périodiques destinés à contrôler l’état de l’aéronef;
+- b. les examens intermédiaires destinés à contrôler l’état de l’aéronef;
+- c. les examens à l’exportation destinés à contrôler l’état de l’aéronef.
 
-<sup>1</sup> Les demandes d’organisation des premiers examens ainsi que des examens complémentaires avant l’exportation doivent être présentées à l’OFAC. Les autres examens complémentaires sont ordonnés par l’OFAC.[^13]
+###### Art. 2a[^15] Examens complémentaires périodiques destinés à contrôler l’état de l’aéronef
 
-<sup>1bis</sup> Dans le cas des examens préalables à la délivrance d’un certificat de navigabilité, d’un certificat de navigabilité restreint ou d’une autorisation de vol, le requérant indique le type d’exploitation prévu pour l’aéronef.[^14]
+Les examens complémentaires périodiques doivent avoir lieu à intervalles réguliers allant de 12 à 36 mois. L’OFAC arrête les intervalles périodiques au cas par cas en prenant notamment en considération:
 
-<sup>2</sup> Le propriétaire et l’exploitant inscrit peuvent désigner un représentant pour la collaboration prévue aux art. 4 à 8.
+- a. le danger potentiel que représente l’aéronef;
+- b. le type d’exploitation de l’aéronef;
+- c. les données empiriques et l’historique des événements.
+
+###### Art. 2b[^16] Examens intermédiaires destinés à contrôler l’état de l’aéronef
+
+<sup>1</sup>
+
+L’OFAC peut ordonner des examens intermédiaires destinés à contrôler l’état de l’aéronef entre les examens complémentaires périodiques:
+
+- a. à la suite de travaux d’entretien destinés à réparer de graves dommages ou des défauts techniques;
+- b. à la suite d’incidents;
+- c. en cas de suspicion de défauts techniques.
+
+<sup>2</sup> Un examen intermédiaire sous forme d’inspection au sol peut être ordonné à tout moment.
+
+# Section 4 Procédure d’examen[^17]
+
+###### Art. 3[^18] Demande
+
+<sup>1</sup> Les premiers examens, les examens complémentaires périodiques et les examens à l’exportation sont exécutés sur demande.
+
+<sup>2</sup> Des examens intermédiaires peuvent être à tout moment ordonnés et exécutés par l’OFAC en l’absence de toute demande.
 
 ###### Art. 4 Lieu, date et programme de l’examen
 
-<sup>1</sup> L’OFAC fixe le lieu et la date de l’examen, en prenant si possible en considération les désirs motivés du propriétaire ou de l’exploitant inscrit.
+<sup>1</sup> L’OFAC[^19] fixe le lieu et la date de l’examen, en prenant si possible en considération les désirs motivés du propriétaire ou de l’exploitant inscrit.
 
 <sup>2</sup> L’OFAC arrête le programme d’examen.
 
-<sup>3</sup> En règle générale, l’examen commence au plus tôt deux semaines après réception du dossier de demande complet et après inscription de l’aéronef dans le registre matricule suisse des aéronefs. L’OFAC peut, sur demande écrite, prévoir des dérogations à cette disposition.[^15]
+<sup>3</sup> L’examen n’est exécuté que lorsque les documents exigés ont été remis et que l’aéronef a été enregistré dans le registre matricule suisse des aéronefs.[^20]
 
 <sup>4</sup> Un examen n’a lieu à l’étranger que pour des motifs spéciaux.
 
-###### Art. 5[^16] Transfert de l’examen
+###### Art. 5[^21] Transfert de l’examen
 
 <sup>1</sup> L’OFAC peut confier les examens à des organisations appropriées ou faire appel à des experts ou à des organisations appropriées.
 
@@ -109,11 +126,11 @@ L’OFAC et le propriétaire ou l’exploitant inscrit se préviennent à temps 
 
 L’examen est refusé ou suspendu lorsqu’il ne peut pas se dérouler normalement ou que les documents nécessaires font défaut.
 
-###### Art. 9[^17] Rapport d’examen
+###### Art. 9[^22] Rapport d’examen
 
-<sup>1</sup> Un rapport d’examen et une attestation d’examen sont établis à l’issue de l’examen.
+<sup>1</sup> Un rapport d’examen et une attestation d’examen sont établis à l’issue de l’examen. Ils peuvent être établis soit sous forme imprimée, soit sous forme électronique.
 
-<sup>2</sup> Le rapport d’examen indique les éventuelles constatations et les délais impartis pour exécuter les travaux nécessaires. Si l’examen doit être répété, il en est fait expressément mention dans le rapport d’examen.
+<sup>2</sup> Le rapport d’examen mentionne le cas échéant les constatations et les délais impartis pour les corriger. Si l’examen doit être répété, il en est fait expressément mention dans le rapport d’examen.
 
 <sup>3</sup> Le rapport d’examen fait partie du dossier technique de l’aéronef et est conservé par le propriétaire ou l’exploitant inscrit.
 
@@ -121,7 +138,7 @@ L’examen est refusé ou suspendu lorsqu’il ne peut pas se dérouler normalem
 
 ###### Art. 10 Taxes et frais
 
-<sup>1</sup> Les examens donnent lieu à la perception des émoluments fixés par l’ordonnance du 28 septembre 2007 sur les émoluments de l’Office fédéral de l’aviation civile[^18].[^19]
+<sup>1</sup> Les examens donnent lieu à la perception des émoluments fixés par l’ordonnance du 28 septembre 2007 sur les émoluments de l’Office fédéral de l’aviation civile[^23].[^24]
 
 <sup>2</sup> Le propriétaire ou l’exploitant inscrit supporte lui-même les frais spéciaux qu’entraîne l’examen, notamment les frais des vols d’examen et les indemnités de déplacement pour les examens à l’étranger.
 
@@ -131,25 +148,30 @@ L’examen est refusé ou suspendu lorsqu’il ne peut pas se dérouler normalem
 
 <sup>1</sup> Le présent règlement entre en vigueur le 1<sup>er</sup> juin 1970.
 
-<sup>2</sup> Le règlement du 31 octobre 1953 concernant l’examen des aéronefs[^20] est abrogé à la même date.
+<sup>2</sup> Le règlement du 31 octobre 1953 concernant l’examen des aéronefs[^25] est abrogé à la même date.
 
 [^1]: Nouvelle teneur selon le ch. I de l’O de l’OFAC du 21 juillet 2008, en vigueur depuis le 1er août 2008 (RO 2008 3647).
 [^2]: RS 748.0
 [^3]: Nouvelle teneur selon le ch. I de l’O de l’OFAC du 21 juillet 2008, en vigueur depuis le 1er août 2008 (RO 2008 3647).
 [^4]: Nouvelle teneur selon le ch. I de l’O de l’OFAC du 21 juillet 2008, en vigueur depuis le 1er août 2008 (RO 2008 3647).
-[^5]: RS 0.748.127.192.68. La version contraignante pour la Suisse est mentionnée dans l’annexe de cet accord et peut être consultée ou obtenue auprès de l’OFAC. Adresse: Office fédéral de l’aviation civile, 3003 Berne (www.bazl.admin.ch).
-[^6]: Introduite par le ch. I de l’O de l’OFAC du 21 juillet 2008, en vigueur depuis le 1er août 2008 (RO 2008 3647).
-[^7]: RS 748.215.1
-[^8]: RS 748.215.3
-[^9]: Nouvelle teneur selon le ch. I de l’O de l’OFAC du 21 juillet 2008, en vigueur depuis le 1er août 2008 (RO 2008 3647).
-[^10]: Nouvelle teneur selon le ch. I de l’O de l’OFAC du 21 juillet 2008, en vigueur depuis le 1er août 2008 (RO 2008 3647).
-[^11]: Nouvelle expression selon le ch. I de l’O de l’OFAC du 21 juillet 2008, en vigueur depuis le 1er août 2008 (RO 2008 3647). Il a été tenu compte de cette modification dans tout le présent texte.
-[^12]: Nouvelle teneur selon le ch. I de l’O de l’OFAC du 21 juillet 2008, en vigueur depuis le 1er août 2008 (RO 2008 3647).
+[^5]: Nouvelle teneur selon le ch. I de l’O de l’OFAC du 16 mai 2025, en vigueur depuis le 1er juil. 2025 (RO 2025 368).
+[^6]: RS 0.748.127.192.68. La version qui lie la Suisse est mentionnée dans l’annexe de cet accord et peut être consultée ou obtenue auprès de l’OFAC. Adresse: Office fédéral de l’aviation civile, 3003 Berne ( www.bazl.admin.ch ).
+[^7]: Règlement (UE) 2018/1139 du Parlement européen et du Conseil du 4 juillet 2018 concernant des règles communes dans le domaine de l’aviation civile et instituant une Agence de l’Union européenne pour la sécurité aérienne, et modifiant les règlements (CE) no 2111/2005, (CE) no 1008/2008, (UE) no 996/2010, (UE) no 376/2014 et les directives 2014/30/UE et 2014/53/UE du Parlement européen et du Conseil, et abrogeant les règlements (CE) no 552/2004 et (CE) no 216/2008 du Parlement européen et du Conseil ainsi que le règlement (CEE) no 3922/91 du Conseil, JO L 212 du 22.8.2018, p. 1.
+[^8]: Règlement (UE) no 1321/2014 de la Commission du 26 novembre 2014 relatif au maintien de la navigabilité des aéronefs et des produits, pièces et équipements aéronautiques, et relatif à l’agrément des organismes et des personnels participant à ces tâches (refonte), JO L 362 du 17.12.2024, p. 1.
+[^9]: Règlement (UE) no 748/2012 de la Commission du 3 août 2012 établissant des règles d’application pour la certification de navigabilité et environnementale des aéronefs et produits, pièces et équipements associés, ainsi que pour la certification des organismes de conception et de production (refonte), JO L 224 du 21.8.2012, p. 1.
+[^10]: Introduite par le ch. I de l’O de l’OFAC du 21 juillet 2008, en vigueur depuis le 1er août 2008 (RO 2008 3647).
+[^11]: RS 748.215.1
+[^12]: RS 748.215.3
 [^13]: Nouvelle teneur selon le ch. I de l’O de l’OFAC du 21 juillet 2008, en vigueur depuis le 1er août 2008 (RO 2008 3647).
-[^14]: Introduit par le ch. I de l’O de l’OFAC du 21 juillet 2008, en vigueur depuis le 1er août 2008 (RO 2008 3647).
-[^15]: Nouvelle teneur selon le ch. I de l’O de l’OFAC du 21 juillet 2008, en vigueur depuis le 1er août 2008 (RO 2008 3647).
-[^16]: Nouvelle teneur selon le ch. I de l’O de l’OFAC du 24 nov. 1994, en vigueur depuis le 1er janv. 1995 (RO 1994 3074).
+[^14]: Nouvelle teneur selon le ch. I de l’O de l’OFAC du 16 mai 2025, en vigueur depuis le 1er juil. 2025 (RO 2025 368).
+[^15]: Introduit par le ch. I de l’O de l’OFAC du 16 mai 2025, en vigueur depuis le 1er juil. 2025 (RO 2025 368).
+[^16]: Introduit par le ch. I de l’O de l’OFAC du 16 mai 2025, en vigueur depuis le 1er juil. 2025 (RO 2025 368).
 [^17]: Nouvelle teneur selon le ch. I de l’O de l’OFAC du 21 juillet 2008, en vigueur depuis le 1er août 2008 (RO 2008 3647).
-[^18]: RS 748.112.11
-[^19]: Nouvelle teneur selon le ch. I de l’O de l’OFAC du 21 juillet 2008, en vigueur depuis le 1er août 2008 (RO 2008 3647).
-[^20]: [RO 1953 986]
+[^18]: Nouvelle teneur selon le ch. I de l’O de l’OFAC du 16 mai 2025, en vigueur depuis le 1er juil. 2025 (RO 2025 368).
+[^19]: Nouvelle expression selon le ch. I de l’O de l’OFAC du 21 juillet 2008, en vigueur depuis le 1er août 2008 (RO 2008 3647). Il a été tenu compte de cette modification dans tout le présent texte.
+[^20]: Nouvelle teneur selon le ch. I de l’O de l’OFAC du 16 mai 2025, en vigueur depuis le 1er juil. 2025 (RO 2025 368).
+[^21]: Nouvelle teneur selon le ch. I de l’O de l’OFAC du 24 nov. 1994, en vigueur depuis le 1er janv. 1995 (RO 1994 3074).
+[^22]: Nouvelle teneur selon le ch. I de l’O de l’OFAC du 16 mai 2025, en vigueur depuis le 1er juil. 2025 (RO 2025 368).
+[^23]: RS 748.112.11
+[^24]: Nouvelle teneur selon le ch. I de l’O de l’OFAC du 21 juillet 2008, en vigueur depuis le 1er août 2008 (RO 2008 3647).
+[^25]: [RO 1953 986]
