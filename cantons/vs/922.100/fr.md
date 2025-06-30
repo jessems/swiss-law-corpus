@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "922.100"
 title: "Ausführungsreglement zum Jagdgesetz"
 lang: "fr"
-version: "2024-07-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/922.100/versions/3476/show_as_json"
+version: "2025-07-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/922.100/versions/3504/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18797"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement<br>d'exécution de la loi sur la chasse
 
 (RexChP)
 
-du 16.06.2021 (état 01.07.2024)
+du 16.06.2021 (état 01.07.2025)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -307,7 +307,7 @@ ordonne:[^1]
 
 <sup>3</sup> Le calibre des armes à canon lisse doit être de 12 à 20. Ces armes à canon lisse à un ou deux canons ne doivent pouvoir contenir que deux cartouches.
 
-<sup>4</sup> Les armes à canon rayé de petit calibre à un seul coup ainsi que les fusils mixtes sont autorisés lors du tir des petits prédateurs à l'affût.
+<sup>4</sup> Les armes à canon rayé de petit calibre ainsi que les fusils mixtes sont autorisés lors du tir des petits prédateurs à l'affût. \*
 
 <sup>5</sup> Le Conseil d'Etat peut ordonner le contrôle et le poinçonnage des armes de chasse par l'instance qu'il désigne.
 
@@ -318,7 +318,8 @@ ordonne:[^1]
 - a) \* la cartouche à balle d'une énergie initiale de 3000 joules (EO) au minimum;
 - b) la balle blindée est interdite, à l’exception du tir de la marmotte;
 - c) la cartouche à balle d’un calibre allant du .22 Hornet jusqu’au 5.6X52 est autorisée pour le tir des petits prédateurs à l’affût;
-- d) les munitions avec des projectiles en plomb ou comprenant un noyau en plomb sont interdites.
+- d) \* la munition à balles contenant du plomb à partir d’un calibre de 6 millimètres est interdite;
+- e) \* la munition dont les projectiles affichent une vitesse initiale inférieure à la vitesse du son est interdite.
 
 <sup>2</sup> Pour la chasse avec arme à canon lisse:
 
@@ -394,17 +395,17 @@ ordonne:[^1]
 
 ###### Art. 36 Chien de rouge, liste officielle et utilisation pour l'exercice de la chasse
 
-<sup>1</sup> Est autorisé à entreprendre des recherches de gibier, le conducteur dont le chien rempli les conditions suivantes:
+<sup>1</sup> Sont autorisés à effectuer des recherches des couples de conducteur chien (personne titulaire d’une autorisation de chasser et porteuse d’une arme, accompagnée de son chien de rouge évalué et jugé apte à la tâche): \*
 
 - a) avoir réussi durant l'année en cours un examen d'aptitude reconnu par le SCPF, ou
-- b) avoir participé à un cours de répétition organisé par la FVSC dans les trois années qui suivent la réussite de l'examen, puis selon cette même fréquence par la suite, ou
+- b) \* apporter la preuve de participation à un cours de répétition organisé par la FVSC, dans les 3 années qui suivent la réussite de l'examen puis selon cette même fréquence par la suite, ou
 - c) pouvoir attester la réussite d'un examen d'aptitude et apporter la preuve de recherches régulières et réussies, opérées sur du gibier blessé.
 
-<sup>2</sup> Seuls les examens d'aptitudes effectués par la FVSC, ainsi que les épreuves dont les exigences correspondent à celles prévues par le règlement du CoTCH, et qui sont organisées par des associations cynologiques validées par le CoTCH, sont reconnus par le SCPF.
+<sup>2</sup> Seuls les examens d'aptitudes effectués par la FVSC, ainsi que les épreuves dont les exigences correspondent à celles prévues par le règlement du CoTCH, et qui sont organisées par des associations cynologiques validées par le CoTCH, sont reconnus par le SCPF. Les mêmes critères de reconnaissance s'appliquent aux cours de répétition. \*
 
 <sup>3</sup> La FVSC tient la liste officielle des conducteurs de chiens de rouge autorisés à effectuer des recherches. Cette liste qui inventorie les conducteurs remplissant l'une des conditions fixées à l'alinéa 1 ci-dessus, est disponible sur les sites Internet de la FVSC et du SCPF. Il incombe au conducteur qui remplit les conditions de solliciter son inscription sur la liste officielle en s'adressant à la FVSC.
 
-<sup>4</sup> Seuls les conducteurs de chien de rouge qui figurent sur la liste officielle sont autorisés à effectuer des recherches pour lui-même ou un autre chasseur. Ils sont dès lors tenus de donner suite à une demande de recherche formulée par un chasseur.
+<sup>4</sup> Seuls les conducteurs de chien de rouge qui figurent sur la liste officielle sont autorisés à effectuer des recherches pour lui-même ou un autre chasseur. Ils sont dès lors tenus de donner suite à une demande de recherche formulée par un chasseur. \*
 
 <sup>5</sup> Le chasseur qui dispose d'un chien de rouge remplissant l'une des conditions fixées à l'alinéa 1 ci-dessus et qui ne souhaite pas être inscrit dans la liste officielle, peut entreprendre des recherches de gibier exclusivement pour lui-même et les membres de son groupe de chasse.
 
@@ -463,8 +464,10 @@ ordonne:[^1]
 - a) durant la chasse haute:
   -  tir d'une chèvre de chamois allaitante:
   -  tir d'un cabri de chamois:
-  -  tir d'un éterle de chamois non autorisé:
-  -  tir d’un chamois de 2,5 ans :
+  -  tir d’un éterle chamois non autorisé (avec perte de contingent):
+  -  tir d’un éterle chamois non autorisé (sans perte de contingent):
+  -  tir d’un chamois de 2,5 ans (avec perte de contingent):
+  -  tir d’un chamois de 2,5 ans (sans perte de contingent):
   -  erreur de tir sur la catégorie chamois lorsque le chasseur ne dispose plus du droit de tir correspondant:
   -  tir d'une chevrette allaitante:
   -  tir d'un faon de chevreuil:
@@ -480,13 +483,7 @@ ordonne:[^1]
   -  tir d'une chevrette allaitante ou non:
   -  tir d'un faon de chevreuil:
   -  tir d'une laie allaitante:
-- c) durant la chasse particulière au chevreuil:
-  -  tir d'une 2<sup>e</sup> chevrette:
-  -  tir d'une 2<sup>e</sup> chevrette allaitante:
-  -  tir d'un brocard sans bois ou dont la longueur des bois est inférieure à 5cm y.c.:
-  -  tir d'un brocard dont la longueur est supérieure à 5cm et jusqu'à 15cm y.c.:
-  -  tir d'un brocard dont la longueur est supérieure à 15cm:
-  -  tir d'une laie allaitante:
+- c) \* …
 - d) durant le permis S:
   -  tir d'une laie allaitante:
 - e) durant la régulation du bouquetin:
@@ -703,6 +700,14 @@ ordonne:[^1]
 
 <sup>2</sup> Le délai transitoire pour la validation des exigences minimales en matière de compétences des chiens reconnues par le SCPF conformément aux dispositions de l'article 33 du présent règlement est repoussé de 2 ans. La mise en oeuvre de l'article 33 est effectif pour la saison de chasse 2026-2027.
 
+# T4 Disposition transitoire de la modification du 18 juin 2025 \*
+
+###### Art. T4-1 \* Adaptations de dispositions et dispositions transitoires
+
+<sup>1</sup> Dans un délai transitoire de 4 ans, dès l’entrée en vigueur du présent règlement d’exécution, afin de justifier de ses capacités à utiliser son arme avec efficience le chasseur doit présenter, au minimum tous les 2 ans, une attestation correspondant aux modalités fixées dans la directive du SCPF relative aux exercices périodiques de tir. A partir de l'année 2025, le chasseur devra présenter chaque année une attestation daté de l'année civile correspondante.
+
+<sup>2</sup> Le délai transitoire concernant l'autorisation d'utiliser des munitions contenant du plomb pour la pratique de la chasse avec des carabines, conformément à l'article 30 alinéa 1 lettre d du présent règlement, est prolongé sur la base de l'ordonnance fédérale révisée sur la chasse. L'interdiction entre en vigueur le 1<sup>er</sup> janvier 2030.
+
 RCV RO/AGS 2021-075
 
 # Tableau des modifications par date de décision
@@ -776,6 +781,20 @@ RCV RO/AGS 2021-075
 | 19.06.2024 | 01.07.2024 | Art. 57 al. 1 | modifié | RO/AGS 2024-070 |
 | 19.06.2024 | 01.07.2024 | Titre T3 | introduit | RO/AGS 2024-070 |
 | 19.06.2024 | 01.07.2024 | Art. T3-1 | introduit | RO/AGS 2024-070 |
+| 18.06.2025 | 01.07.2025 | Art. 29 al. 4 | modifié | RO/AGS 2025-066 |
+| 18.06.2025 | 01.07.2025 | Art. 30 al. 1, d) | modifié | RO/AGS 2025-066 |
+| 18.06.2025 | 01.07.2025 | Art. 30 al. 1, e) | introduit | RO/AGS 2025-066 |
+| 18.06.2025 | 01.07.2025 | Art. 36 al. 1 | modifié | RO/AGS 2025-066 |
+| 18.06.2025 | 01.07.2025 | Art. 36 al. 1, b) | modifié | RO/AGS 2025-066 |
+| 18.06.2025 | 01.07.2025 | Art. 36 al. 2 | modifié | RO/AGS 2025-066 |
+| 18.06.2025 | 01.07.2025 | Art. 36 al. 4 | modifié | RO/AGS 2025-066 |
+| 18.06.2025 | 01.07.2025 | Art. 44 al. 3, a), 3. | modifié | RO/AGS 2025-066 |
+| 18.06.2025 | 01.07.2025 | Art. 44 al. 3, a), 3<sup>bis</sup>. | modifié | RO/AGS 2025-066 |
+| 18.06.2025 | 01.07.2025 | Art. 44 al. 3, a), 3<sup>ter</sup>. | introduit | RO/AGS 2025-066 |
+| 18.06.2025 | 01.07.2025 | Art. 44 al. 3, a), 3<sup>quater</sup> | introduit | RO/AGS 2025-066 |
+| 18.06.2025 | 01.07.2025 | Art. 44 al. 3, c) | abrogé | RO/AGS 2025-066 |
+| 18.06.2025 | 01.07.2025 | Titre T4 | introduit | RO/AGS 2025-066 |
+| 18.06.2025 | 01.07.2025 | Art. T4-1 | introduit | RO/AGS 2025-066 |
 
 # Tableau des modifications par disposition
 
@@ -814,7 +833,10 @@ RCV RO/AGS 2021-075
 | Art. 25 al. 1 | 14.06.2023 | 01.07.2023 | modifié | RO/AGS 2023-073 |
 | Art. 29 al. 1 | 28.06.2022 | 08.07.2022 | modifié | RO/AGS 2022-059 |
 | Art. 29 al. 2<sup>bis</sup> | 28.06.2022 | 08.07.2022 | introduit | RO/AGS 2022-059 |
+| Art. 29 al. 4 | 18.06.2025 | 01.07.2025 | modifié | RO/AGS 2025-066 |
 | Art. 30 al. 1, a) | 28.06.2022 | 08.07.2022 | modifié | RO/AGS 2022-059 |
+| Art. 30 al. 1, d) | 18.06.2025 | 01.07.2025 | modifié | RO/AGS 2025-066 |
+| Art. 30 al. 1, e) | 18.06.2025 | 01.07.2025 | introduit | RO/AGS 2025-066 |
 | Art. 32 al. 5 | 28.06.2022 | 08.07.2022 | modifié | RO/AGS 2022-059 |
 | Art. 32 al. 5<sup>bis</sup> | 28.06.2022 | 08.07.2022 | introduit | RO/AGS 2022-059 |
 | Art. 32 al. 6 | 19.06.2024 | 01.07.2024 | modifié | RO/AGS 2024-070 |
@@ -825,16 +847,25 @@ RCV RO/AGS 2021-075
 | Art. 33 al. 3 | 14.06.2023 | 01.07.2023 | modifié | RO/AGS 2023-073 |
 | Art. 34 al. 1, b) | 28.06.2022 | 08.07.2022 | modifié | RO/AGS 2022-059 |
 | Art. 34 al. 1, c) | 28.06.2022 | 08.07.2022 | introduit | RO/AGS 2022-059 |
+| Art. 36 al. 1 | 18.06.2025 | 01.07.2025 | modifié | RO/AGS 2025-066 |
+| Art. 36 al. 1, b) | 18.06.2025 | 01.07.2025 | modifié | RO/AGS 2025-066 |
+| Art. 36 al. 2 | 18.06.2025 | 01.07.2025 | modifié | RO/AGS 2025-066 |
+| Art. 36 al. 4 | 18.06.2025 | 01.07.2025 | modifié | RO/AGS 2025-066 |
 | Art. 43 al. 1 | 14.06.2023 | 01.07.2023 | modifié | RO/AGS 2023-073 |
 | Art. 43 al. 1 | 19.06.2024 | 01.07.2024 | modifié | RO/AGS 2024-070 |
 | Art. 44 al. 3 | 28.06.2022 | 08.07.2022 | modifié | RO/AGS 2022-059 |
+| Art. 44 al. 3, a), 3. | 18.06.2025 | 01.07.2025 | modifié | RO/AGS 2025-066 |
 | Art. 44 al. 3, a), 3<sup>bis</sup>. | 14.06.2023 | 01.07.2023 | introduit | RO/AGS 2023-073 |
+| Art. 44 al. 3, a), 3<sup>bis</sup>. | 18.06.2025 | 01.07.2025 | modifié | RO/AGS 2025-066 |
+| Art. 44 al. 3, a), 3<sup>ter</sup>. | 18.06.2025 | 01.07.2025 | introduit | RO/AGS 2025-066 |
+| Art. 44 al. 3, a), 3<sup>quater</sup> | 18.06.2025 | 01.07.2025 | introduit | RO/AGS 2025-066 |
 | Art. 44 al. 3, a), 6<sup>bis</sup>. | 28.06.2022 | 08.07.2022 | introduit | RO/AGS 2022-059 |
 | Art. 44 al. 3, a), 6<sup>ter</sup>. | 28.06.2022 | 08.07.2022 | introduit | RO/AGS 2022-059 |
 | Art. 44 al. 3, a), 6<sup>quater</sup>. | 28.06.2022 | 08.07.2022 | introduit | RO/AGS 2022-059 |
 | Art. 44 al. 3, a), 8. | 28.06.2022 | 08.07.2022 | modifié | RO/AGS 2022-059 |
 | Art. 44 al. 3, a), 9. | 28.06.2022 | 08.07.2022 | modifié | RO/AGS 2022-059 |
 | Art. 44 al. 3, a), 10. | 28.06.2022 | 08.07.2022 | modifié | RO/AGS 2022-059 |
+| Art. 44 al. 3, c) | 18.06.2025 | 01.07.2025 | abrogé | RO/AGS 2025-066 |
 | Art. 44 al. 3, c), 2<sup>bis</sup>. | 28.06.2022 | 08.07.2022 | introduit | RO/AGS 2022-059 |
 | Art. 44 al. 3, c), 2<sup>ter</sup>. | 28.06.2022 | 08.07.2022 | introduit | RO/AGS 2022-059 |
 | Art. 44 al. 3, c), 2<sup>quater</sup>. | 28.06.2022 | 08.07.2022 | introduit | RO/AGS 2022-059 |
@@ -848,5 +879,7 @@ RCV RO/AGS 2021-075
 | Art. T2-1 | 14.06.2023 | 01.07.2023 | introduit | RO/AGS 2023-073 |
 | Titre T3 | 19.06.2024 | 01.07.2024 | introduit | RO/AGS 2024-070 |
 | Art. T3-1 | 19.06.2024 | 01.07.2024 | introduit | RO/AGS 2024-070 |
+| Titre T4 | 18.06.2025 | 01.07.2025 | introduit | RO/AGS 2025-066 |
+| Art. T4-1 | 18.06.2025 | 01.07.2025 | introduit | RO/AGS 2025-066 |
 
 [^1]: Dans le présent règlement, toute désignation de personne, de statut ou de fonction, vise indifféremment l'homme ou la femme.

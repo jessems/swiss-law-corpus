@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "922.100"
 title: "Ausführungsreglement zum Jagdgesetz"
 lang: "de"
-version: "2024-07-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/922.100/versions/3476/show_as_json"
+version: "2025-07-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/922.100/versions/3504/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18797"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ausführungsreglement zum Jagdgesetz
 
 (ReKJSG)
 
-vom 16.06.2021 (Stand 01.07.2024)
+vom 16.06.2021 (Stand 01.07.2025)
 
 Der Staatsrat des Kantons Wallis
 
@@ -307,7 +307,7 @@ verordnet:[^1]
 
 <sup>3</sup> Das Kaliber der Flinten beträgt 12 bis 20. Diese ein- oder zweiläufigen Waffen dürfen maximal zwei Patronen aufnehmen können.
 
-<sup>4</sup> Kleinkalibrige einschüssige Büchsen sowie gemischte Waffen desselben Kugelkalibers sind für die Passjagd auf Kleinraubwild gestattet.
+<sup>4</sup> Kleinkalibrige Büchsen sowie gemischte Waffen desselben Kugelkalibers sind für die Passjagd auf Kleinraubwild gestattet. \*
 
 <sup>5</sup> Der Staatsrat kann vorschreiben, dass die Jagdwaffen durch eine von ihm bestimmte Instanz kontrolliert und markiert werden.
 
@@ -318,7 +318,8 @@ verordnet:[^1]
 - a) \* die Initialenergie (EO) muss mindestens 3000 Joule betragen;
 - b) Vollmantelgeschosse sind verboten; die Verwendung von Vollmantelmunition ist nur für den Abschuss von Murmeltieren erlaubt;
 - c) Geschosse mit einem Kaliber von .22 Hornet bis 5.6X52 sind für die Passjagd auf Kleinraubwild erlaubt;
-- d) Geschosse aus Blei oder mit einem Bleikern sind verboten.
+- d) \* bleihaltige Kugelmunition ab Kaliber 6 Millimetern ist verboten;
+- e) \* Munition, deren Projektil eine Mündungsgeschwindigkeit unter Schallgeschwindigkeit aufweist, ist verboten.
 
 <sup>2</sup> Für die Jagd mit der Flinte:
 
@@ -394,17 +395,17 @@ verordnet:[^1]
 
 ###### Art. 36 Schweisshunde, offizielle Liste und Verwendung zur Jagdausübung
 
-<sup>1</sup> Zur Nachsuche berechtigt ist der Schweisshundeführer mit einem Hund, der folgende Anforderungen erfüllt:
+<sup>1</sup> Zur Nachsuche berechtigt sind Nachsuchegespanne (bestehend aus einem geprüften und für den entsprechenden Einsatz geeigneten Schweisshund mit einem jagdberechtigten und waffentragenden Hundeführer) welche folgende Anforderungen erfüllen: \*
 
 - a) im laufenden Jahr eine von der DJFW anerkannte Schweisshundeprüfung bestanden hat, oder
-- b) den Nachweis über die Teilnahme an einem vom KWJV organisierten Wiederholungskurs erbringt, welcher innert drei Jahre seit der Prüfung oder dem letzten Wiederholungskurs absolviert wurde, oder
+- b) \* den Nachweis über die Teilnahme an einem vom KWJV organisierten Wiederholungskurs erbringt, welcher innert 3 Jahren seit der Prüfung oder dem letzten Wiederholungskurs absolviert wurde, oder
 - c) den Nachweis einer bestandenen Prüfung und einer regelmässigen erfolgreichen Nachsuchenpraxis auf verletztes Wild erbringt.
 
-<sup>2</sup> Von der DJFW anerkannt werden neben der Prüfung des KWJV alle Schweissprüfungen, welche den Anforderungen, die im Reglement der Technischen Kommission für das Jagdhundewesen (TKJ) über Schweissprüfungen enthalten sind und von der TKJ anerkannten Vereinen durchgeführt werden, entsprechen.
+<sup>2</sup> Von der DJFW anerkannt werden neben der Prüfung des KWJV alle Schweissprüfungen, welche den Anforderungen, die im Reglement der Technischen Kommission für das Jagdhundewesen (TKJ) über Schweissprüfungen enthalten sind und von der TKJ anerkannten Vereinen durchgeführt werden, entsprechen. Dieselben Kriterien zur Anerkennung gelten für die Wiederholungskurse. \*
 
 <sup>3</sup> Der KWJV führt die offizielle Liste der zur Nachsuche berechtigten Schweisshundeführer. Die Liste bezeichnet die Schweisshundeführer, die eine der Voraussetzungen für den Einsatz des Hundes gemäss Absatz 1 dieses Artikels erfüllen. Die Liste wird auf den jeweiligen Internetseiten des KWJV und der DJFW publiziert. Der Schweisshundeführer, der die Voraussetzungen erfüllt, muss beim KWJV ein entsprechendes Gesuch zur Aufnahme in die Liste stellen.
 
-<sup>4</sup> Nur die auf der offiziellen Liste aufgeführten Schweisshundeführer dürfen für sich und andere Jäger Nachsuchen durchführen. Sie verpflichten sich damit, auf Anfrage eines Jägers, die Nachsuche durchzuführen.
+<sup>4</sup> Nur die auf der offiziellen Liste aufgeführten Schweisshundeführer dürfen für sich und andere Jäger Nachsuchen durchführen. Sie verpflichten sich damit, auf Anfrage einer jagdberechtigten Person die Nachsuche durchzuführen. \*
 
 <sup>5</sup> Der Jäger der einen Schweisshund besitzt, der eine der Voraussetzungen für den Einsatz des Hundes gemäss Absatz 1 dieses Artikels erfüllt, aber nicht auf der Liste aufgeführt sein will, darf nur für sich selber oder die Mitglieder seiner Jagdgruppe Nachsuchen durchführen.
 
@@ -463,8 +464,10 @@ verordnet:[^1]
 - a) während der Hochjagd:
   -  Abschuss einer melken Gämsgeiss:
   -  Abschuss eines Gämskitzes:
-  -  Abschuss eines nicht erlaubten Gämsjährlings:
-  -  Abschuss einer 2.5 jährigen Gämse
+  -  Abschuss eines nicht erlaubten Gämsjährlings (mit Kontingentverlust):
+  -  Abschuss eines nicht erlaubten Gämsjährlings (ohne Kontingentverlust):
+  -  Abschuss einer 2,5 jährigen Gämse (mit Kontingentverlust):
+  -  Abschuss einer 2,5 jährigen Gämse (ohne Kontingentverlust):
   -  Abschuss einer Gämse aus einer Kategorie, über die der Jäger nicht mehr verfügt:
   -  Abschuss einer melken Rehgeiss:
   -  Abschuss eines Rehkitzes:
@@ -480,13 +483,7 @@ verordnet:[^1]
   -  Abschuss einer melken oder nicht melken Rehgeiss:
   -  Abschuss eines Rehkitzes:
   -  Abschuss einer melken Bache:
-- c) während der Spezialjagd auf Rehwild:
-  -  Abschuss einer 2. Rehgeiss (nicht melk):
-  -  Abschuss einer 2. Rehgeiss (melk):
-  -  Abschuss eines Rehbocks ohne Geweih oder mit einer mittleren Geweihlänge bis und mit 5cm:
-  -  Abschuss eines Rehbocks mit einer mittleren Geweihlänge über 5cm und bis und mit 15cm:
-  -  Abschuss eines Rehbocks mit einer mittleren Geweihlänge über 15cm:
-  -  Abschuss einer melken Bache:
+- c) \* …
 - d) während der Spezialjagd auf Wildschweine (Patent S):
   -  Abschuss einer melken Bache:
 - e) während der Steinwildregulation:
@@ -703,6 +700,14 @@ verordnet:[^1]
 
 <sup>2</sup> Die Übergangsfrist für die Validierung der Mindestanforderungen an die von der DJFW anerkannten Fähigkeiten von Hunden gemäß den Bestimmungen von Artikel 33 dieser Verordnung wird um zwei Jahre verlängert. Die Umsetzung dieser Bestimmung tritt mit der Jagderöffnung 2026-2027 in Kraft.
 
+# T4 Übergangsbestimmung der Änderung vom 18. Juni 2025 \*
+
+###### Art. T4-1 \* Anpassungen der Bestimmungen und Übergangsbestimmungen
+
+<sup>1</sup> Während einer Übergangsfrist von 4 Jahren ab Inkrafttreten dieses Ausführungsreglements muss der Jäger mindestens alle 2 Jahre einen Treffsicherheitsnachweis über die Befähigung zum effizienten Umgang mit seiner Waffe vorlegen, die den Anforderungen der DJFW gemäss der Richtlinie über periodische Schiessübungen entspricht. Ab dem Jahr 2025 muss der Jäger jährlich einen Treffsicherheitsnachweis vorlegen, welcher vom entsprechenden Kalenderjahr datiert ist.
+
+<sup>2</sup> Die Übergangsfrist betreffend der Erlaubnis zur Verwendung von bleihaltiger Munition zur Ausübung der Jagd mit Büchsen gemäss Artikel 30 Abstand 1 Buchstabe d dieses Reglements wird basierend auf der revidierten eidg. Jagdverordnung verlängert. Das Verbot tritt auf den 1. Januar 2030 in Kraft.
+
 CSW RO/AGS 2021-075
 
 # Änderungstabelle - Nach Beschluss
@@ -776,6 +781,20 @@ CSW RO/AGS 2021-075
 | 19.06.2024 | 01.07.2024 | Art. 57 Abs. 1 | geändert | RO/AGS 2024-070 |
 | 19.06.2024 | 01.07.2024 | Titel T3 | eingefügt | RO/AGS 2024-070 |
 | 19.06.2024 | 01.07.2024 | Art. T3-1 | eingefügt | RO/AGS 2024-070 |
+| 18.06.2025 | 01.07.2025 | Art. 29 Abs. 4 | geändert | RO/AGS 2025-066 |
+| 18.06.2025 | 01.07.2025 | Art. 30 Abs. 1, d) | geändert | RO/AGS 2025-066 |
+| 18.06.2025 | 01.07.2025 | Art. 30 Abs. 1, e) | eingefügt | RO/AGS 2025-066 |
+| 18.06.2025 | 01.07.2025 | Art. 36 Abs. 1 | geändert | RO/AGS 2025-066 |
+| 18.06.2025 | 01.07.2025 | Art. 36 Abs. 1, b) | geändert | RO/AGS 2025-066 |
+| 18.06.2025 | 01.07.2025 | Art. 36 Abs. 2 | geändert | RO/AGS 2025-066 |
+| 18.06.2025 | 01.07.2025 | Art. 36 Abs. 4 | geändert | RO/AGS 2025-066 |
+| 18.06.2025 | 01.07.2025 | Art. 44 Abs. 3, a), 3. | geändert | RO/AGS 2025-066 |
+| 18.06.2025 | 01.07.2025 | Art. 44 Abs. 3, a), 3<sup>bis</sup>. | geändert | RO/AGS 2025-066 |
+| 18.06.2025 | 01.07.2025 | Art. 44 Abs. 3, a), 3<sup>ter</sup>. | eingefügt | RO/AGS 2025-066 |
+| 18.06.2025 | 01.07.2025 | Art. 44 Abs. 3, a), 3<sup>quater</sup> | eingefügt | RO/AGS 2025-066 |
+| 18.06.2025 | 01.07.2025 | Art. 44 Abs. 3, c) | aufgehoben | RO/AGS 2025-066 |
+| 18.06.2025 | 01.07.2025 | Titel T4 | eingefügt | RO/AGS 2025-066 |
+| 18.06.2025 | 01.07.2025 | Art. T4-1 | eingefügt | RO/AGS 2025-066 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -814,7 +833,10 @@ CSW RO/AGS 2021-075
 | Art. 25 Abs. 1 | 14.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-073 |
 | Art. 29 Abs. 1 | 28.06.2022 | 08.07.2022 | geändert | RO/AGS 2022-059 |
 | Art. 29 Abs. 2<sup>bis</sup> | 28.06.2022 | 08.07.2022 | eingefügt | RO/AGS 2022-059 |
+| Art. 29 Abs. 4 | 18.06.2025 | 01.07.2025 | geändert | RO/AGS 2025-066 |
 | Art. 30 Abs. 1, a) | 28.06.2022 | 08.07.2022 | geändert | RO/AGS 2022-059 |
+| Art. 30 Abs. 1, d) | 18.06.2025 | 01.07.2025 | geändert | RO/AGS 2025-066 |
+| Art. 30 Abs. 1, e) | 18.06.2025 | 01.07.2025 | eingefügt | RO/AGS 2025-066 |
 | Art. 32 Abs. 5 | 28.06.2022 | 08.07.2022 | geändert | RO/AGS 2022-059 |
 | Art. 32 Abs. 5<sup>bis</sup> | 28.06.2022 | 08.07.2022 | eingefügt | RO/AGS 2022-059 |
 | Art. 32 Abs. 6 | 19.06.2024 | 01.07.2024 | geändert | RO/AGS 2024-070 |
@@ -825,16 +847,25 @@ CSW RO/AGS 2021-075
 | Art. 33 Abs. 3 | 14.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-073 |
 | Art. 34 Abs. 1, b) | 28.06.2022 | 08.07.2022 | geändert | RO/AGS 2022-059 |
 | Art. 34 Abs. 1, c) | 28.06.2022 | 08.07.2022 | eingefügt | RO/AGS 2022-059 |
+| Art. 36 Abs. 1 | 18.06.2025 | 01.07.2025 | geändert | RO/AGS 2025-066 |
+| Art. 36 Abs. 1, b) | 18.06.2025 | 01.07.2025 | geändert | RO/AGS 2025-066 |
+| Art. 36 Abs. 2 | 18.06.2025 | 01.07.2025 | geändert | RO/AGS 2025-066 |
+| Art. 36 Abs. 4 | 18.06.2025 | 01.07.2025 | geändert | RO/AGS 2025-066 |
 | Art. 43 Abs. 1 | 14.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-073 |
 | Art. 43 Abs. 1 | 19.06.2024 | 01.07.2024 | geändert | RO/AGS 2024-070 |
 | Art. 44 Abs. 3 | 28.06.2022 | 08.07.2022 | geändert | RO/AGS 2022-059 |
+| Art. 44 Abs. 3, a), 3. | 18.06.2025 | 01.07.2025 | geändert | RO/AGS 2025-066 |
 | Art. 44 Abs. 3, a), 3<sup>bis</sup>. | 14.06.2023 | 01.07.2023 | eingefügt | RO/AGS 2023-073 |
+| Art. 44 Abs. 3, a), 3<sup>bis</sup>. | 18.06.2025 | 01.07.2025 | geändert | RO/AGS 2025-066 |
+| Art. 44 Abs. 3, a), 3<sup>ter</sup>. | 18.06.2025 | 01.07.2025 | eingefügt | RO/AGS 2025-066 |
+| Art. 44 Abs. 3, a), 3<sup>quater</sup> | 18.06.2025 | 01.07.2025 | eingefügt | RO/AGS 2025-066 |
 | Art. 44 Abs. 3, a), 6<sup>bis</sup>. | 28.06.2022 | 08.07.2022 | eingefügt | RO/AGS 2022-059 |
 | Art. 44 Abs. 3, a), 6<sup>ter</sup>. | 28.06.2022 | 08.07.2022 | eingefügt | RO/AGS 2022-059 |
 | Art. 44 Abs. 3, a), 6<sup>quater</sup>. | 28.06.2022 | 08.07.2022 | eingefügt | RO/AGS 2022-059 |
 | Art. 44 Abs. 3, a), 8. | 28.06.2022 | 08.07.2022 | geändert | RO/AGS 2022-059 |
 | Art. 44 Abs. 3, a), 9. | 28.06.2022 | 08.07.2022 | geändert | RO/AGS 2022-059 |
 | Art. 44 Abs. 3, a), 10. | 28.06.2022 | 08.07.2022 | geändert | RO/AGS 2022-059 |
+| Art. 44 Abs. 3, c) | 18.06.2025 | 01.07.2025 | aufgehoben | RO/AGS 2025-066 |
 | Art. 44 Abs. 3, c), 2<sup>bis</sup>. | 28.06.2022 | 08.07.2022 | eingefügt | RO/AGS 2022-059 |
 | Art. 44 Abs. 3, c), 2<sup>ter</sup>. | 28.06.2022 | 08.07.2022 | eingefügt | RO/AGS 2022-059 |
 | Art. 44 Abs. 3, c), 2<sup>quater</sup>. | 28.06.2022 | 08.07.2022 | eingefügt | RO/AGS 2022-059 |
@@ -848,5 +879,7 @@ CSW RO/AGS 2021-075
 | Art. T2-1 | 14.06.2023 | 01.07.2023 | eingefügt | RO/AGS 2023-073 |
 | Titel T3 | 19.06.2024 | 01.07.2024 | eingefügt | RO/AGS 2024-070 |
 | Art. T3-1 | 19.06.2024 | 01.07.2024 | eingefügt | RO/AGS 2024-070 |
+| Titel T4 | 18.06.2025 | 01.07.2025 | eingefügt | RO/AGS 2025-066 |
+| Art. T4-1 | 18.06.2025 | 01.07.2025 | eingefügt | RO/AGS 2025-066 |
 
 [^1]: In diesem Reglement gilt jede Bezeichnung der Person, des Status oder der Funktion in gleicher Weise für Mann und Frau.
