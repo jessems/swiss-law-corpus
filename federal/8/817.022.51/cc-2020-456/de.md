@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/456"
 title: "Verordnung des EDI vom 27. Mai 2020 über gentechnisch veränderte Lebensmittel (VGVL)"
 short: "VGVL"
 lang: "de"
-version: "2024-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/456/20240201/de/xml/fedlex-data-admin-ch-eli-cc-2020-456-20240201-de-xml-8.xml"
+version: "2025-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/456/20250701/de/xml/fedlex-data-admin-ch-eli-cc-2020-456-20250701-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des EDI<br>über gentechnisch veränderte Lebensmittel
 
 (VGVL)
 
-vom 27. Mai 2020 (Stand am 1. Februar 2024)
+vom 27. Mai 2020 (Stand am 1. Juli 2025)
 
 Das Eidgenössische Departement des Innern (EDI),
 
@@ -170,6 +170,10 @@ Lebensmittel, die den Bestimmungen dieser Verordnung nicht entsprechen, dürfen 
 
 Lebensmittel, die der Änderung vom 8. Dezember 2023 nicht entsprechen, dürfen noch bis zum 31. Januar 2025 nach bisherigem Recht eingeführt, hergestellt und gekennzeichnet und noch bis zum Abbau der Bestände an Konsumentinnen und Konsumenten abgegeben werden.
 
+###### Art. 14b[^11] Übergangsbestimmung zur Änderung vom 2. Juni 2025
+
+Lebensmittel, die der Änderung vom 2. Juni 2025 nicht entsprechen, dürfen noch bis zum 30. Juni 2026 nach bisherigem Recht eingeführt, hergestellt und gekennzeichnet und noch bis zum Abbau der Bestände an Konsumentinnen und Konsumenten abgegeben werden.
+
 ###### Art. 15 Inkrafttreten
 
 Diese Verordnung tritt am 1. Juli 2020 in Kraft.
@@ -264,6 +268,7 @@ Anhang 2
 
 | Bezeichnung | Erkennungsmarker | Einschränkungen/Auflagen |
 |---|---|---|
+| Baumwolle 281-24-236 x 3006-210-23 | DAS-24236-5 x DAS-21Ø23-5 | keine |
 | Baumwolle GHB119 | BCS-GHØØ5-8 | keine |
 | Baumwolle GHB614 | BCS-GHØØ2-5 | keine |
 | Baumwolle GHB614 x LLCotton 25 | BCS-GHØØ2-5 x ACS-GHØØ1-3 | keine |
@@ -274,10 +279,13 @@ Anhang 2
 | Baumwolle T304-40 | BCS-GHØØ4-7 | keine |
 | Mais 1507 | DAS-Ø15Ø7-1 | keine |
 | Mais 3272 | SYN-E3272-5 | keine |
+| Mais 4114 | DP-ØØ4114-3 | keine |
 | Mais 5307 | SYN-Ø53Ø7-1 | keine |
 | Mais 59122 | DAS-59122-7 | keine |
 | Mais Bt11 x MIR162 x 1507 x GA21 | SYN-BTØ11-1 × SYN-IR162-4 × DAS-Ø15Ø7-1 × MON‑ØØØ21-9 | keine |
+| Mais Bt11 x MIR162 x MIR604 x 1507 x 5307 x GA21 | SYN-BTØ11-1 × SYN-IR162-4 × SYN-IR6Ø4-5 × DAS‑Ø15Ø7‑1 × SYN‑Ø53Ø7‑1 × MON‑ØØØ21‑9 | keine |
 | Mais Bt11 x MIR162 x MIR604 x GA21 | SYN-BTØ11-1 × SYN-IR162-4 × SYN-IR6Ø4-5 × MON‑ØØØ21-9 | keine |
+| Mais DAS-40278-9 | DAS-4Ø278-9 | keine |
 | Mais GA21 | MON-ØØØ21-9 | keine |
 | Mais MIR 162 | SYN-IR162-4 | keine |
 | Mais MIR 604 | SYN-IR6Ø4-5 | keine |
@@ -298,12 +306,17 @@ Anhang 2
 | Mais NK603 x MON 810 | MON-ØØ6Ø3-6 x MON-ØØ81Ø-6 | keine |
 | Mais NK603 x T25 | MON-ØØ6Ø3-6 x ACS-ZMØØ3-2 | keine |
 | Mais T25 | ACS-ZMØØ3-2 | keine |
+| Raps 73496 | DP-Ø73496-4 | nur vermehrungsunfähig |
 | Raps GT73 | MON-ØØØ73-7 | nur vermehrungsunfähig |
 | Raps MS8 x RF3 x GT73 | ACS-BNØØ5-8 x ACS-BNØØ3-6 x MON-ØØØ73-7 | nur vermehrungsunfähig |
 | Raps MS8, RF3, MS8 x RF3 | ACS-BNØØ5-8, ACS-BNØØ3-6, ACS-BNØØ5-8 x ACS‑BNØØ3-6 | nur vermehrungsunfähig |
 | Raps MS11 | BCS-BNØ12-7 | nur vermehrungsunfähig |
+| Raps T45 | ACS-BNØØ8-2 | nur vermehrungsunfähig |
+| Soja 305423 | DP-3Ø5423-1 | keine |
 | Soja A2704-12 | ACS-GMØØ5-3 | keine |
 | Soja A5547-127 | ACS-GMØØ6-4 | keine |
+| Soja DAS-44406-6 | DAS-444Ø6-6 | keine |
+| Soja DAS-81419-2 | DAS-81419-2 | keine |
 | Soja FG72 | MST-FGØ72-2 | keine |
 | Soja FG72 x A5547-127 | MST-FGØ72-2 x ACS-GMØØ6-4 | keine |
 | Soja GMB151 | BCS-GM151-6 | keine |
@@ -319,8 +332,6 @@ Anhang 2
 | Soja MON 87769 | MON-87769-7 | keine |
 | Soja MON 89788 | MON-89788-1 | keine |
 | Soja SYHT0H2 | SYN-ØØØH2-5 | keine |
-
-- [tab]
 
 Anhang 3
 
@@ -378,7 +389,7 @@ Anhang 3
 
 | GVO-Erzeugnis | Einzuhaltende Vorschriften |
 |---|---|
-| GVO-Erzeugnisse, die der Definition nach Artikel 31 Absatz 4 LGV entsprechen und die nach der Verordnung (EG) 2015/2283[^11] in Verkehr gebracht werden dürfen. | Die Vorschriften gemäss den einzelnen Durchführungsbeschlüssen und Meldungen sind einzuhalten. Die im Durchführungsbeschluss oder in der Meldung genannte Person, an die sich der Beschluss oder die Meldung richtet, gilt als Bewilligungsinhaberin oder -inhaber. Das genannte Produkt darf nur durch diese Person oder mit deren Einverständnis durch andere Personen in Verkehr gebracht werden. |
+| GVO-Erzeugnisse, die der Definition nach Artikel 31 Absatz 4 LGV entsprechen und die nach der Verordnung (EG) 2015/2283[^12] in Verkehr gebracht werden dürfen. | Die Vorschriften gemäss den einzelnen Durchführungsbeschlüssen und Meldungen sind einzuhalten. Die im Durchführungsbeschluss oder in der Meldung genannte Person, an die sich der Beschluss oder die Meldung richtet, gilt als Bewilligungsinhaberin oder -inhaber. Das genannte Produkt darf nur durch diese Person oder mit deren Einverständnis durch andere Personen in Verkehr gebracht werden. |
 
 [^1]: SR 817.02
 [^2]: SR 814.911
@@ -390,4 +401,5 @@ Anhang 3
 [^8]: Verordnung (EG) Nr. 65/2004 der Kommission vom 14. Januar 2004 über ein System für die Entwicklung und Zuweisung spezifischer Erkennungsmarker für genetisch veränderte Organismen, Fassung gemäss ABl. L 10 vom 16.1.2004, S. 5.
 [^9]: [AS 2005 6353; 2006 4987; 2007 2935; 2008 1057; 2013 4139 Ziff. I 1; 2016 3685]
 [^10]: Eingefügt durch Ziff. I der V des EDI vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2023 844).
-[^11]: Verordnung (EU) 2015/2283 des Europäischen Parlaments und des Rates vom 25. November 2015 über neuartige Lebensmittel, zur Änderung der Verordnung (EU) Nr. 1169/2011 des Europäischen Parlaments und des Rates und zur Aufhebung der Verordnung (EG) Nr. 258/97 des Europäischen Parlaments und des Rates und der Verordnung (EG) Nr. 1852/2001 der Kommission, ABl. L 327 vom 11.12.2015, S. 1; zuletzt geändert durch Verordnung (EU) 2019/1381, ABl. L 231 vom 6.9.2019, S. 1.
+[^11]: Eingefügt durch Ziff. I der V des BLV vom 2. Juni 2025, in Kraft seit 1. Juli 2025 (AS 2025 394).
+[^12]: Verordnung (EU) 2015/2283 des Europäischen Parlaments und des Rates vom 25. November 2015 über neuartige Lebensmittel, zur Änderung der Verordnung (EU) Nr. 1169/2011 des Europäischen Parlaments und des Rates und zur Aufhebung der Verordnung (EG) Nr. 258/97 des Europäischen Parlaments und des Rates und der Verordnung (EG) Nr. 1852/2001 der Kommission, ABl. L 327 vom 11.12.2015, S. 1; zuletzt geändert durch Verordnung (EU) 2019/1381, ABl. L 231 vom 6.9.2019, S. 1.

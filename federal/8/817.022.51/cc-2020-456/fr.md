@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/456"
 title: "Ordonnance du DFI du 27 mai 2020 sur les denrées alimentaires génétiquement modifiées (ODAlGM)"
 short: "ODAlGM"
 lang: "fr"
-version: "2024-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/456/20240201/fr/xml/fedlex-data-admin-ch-eli-cc-2020-456-20240201-fr-xml-8.xml"
+version: "2025-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/456/20250701/fr/xml/fedlex-data-admin-ch-eli-cc-2020-456-20250701-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance du DFI <br>sur les denrées alimentaires génétiquement modifiées
 
 (ODAlGM)
 
-du 27 mai 2020 (État le 1<sup>er</sup> février 2024)
+du 27 mai 2020 (État le 1<sup>er</sup> juillet 2025)
 
 Le Département fédéral de l’intérieur (DFI),
 
@@ -170,6 +170,10 @@ Les denrées alimentaires non conformes à la présente ordonnance peuvent encor
 
 Les denrées alimentaires non conformes à la modification du 8 décembre 2023 peuvent encore être importées, fabriquées et étiquetées selon l’ancien droit jusqu’au 31 janvier 2025 et remises au consommateur jusqu’à épuisement des stocks.
 
+###### Art. 14b[^11] Disposition transitoire relative à la modification du 2 juin 2025
+
+Les denrées alimentaires non conformes à la modification du 2 juin 2025 peuvent encore être importées, fabriquées et étiquetées selon l’ancien droit jusqu’au 30 juin 2026 remises au consommateur jusqu’à épuisement des stocks.
+
 ###### Art. 15 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1<sup>er</sup>juillet 2020.
@@ -263,10 +267,13 @@ Annexe 2
 
 | Désignation | Identificateur unique | Restrictions/charges |
 |---|---|---|
+| Colza 73496 | DP-Ø73496-4 | seulement ceux qui ne peuvent se multiplier |
 | Colza GT73 | MON-ØØØ73-7 | seulement ceux qui ne peuvent se multiplier |
 | Colza MS8 x RF3 x GT73 | ACS-BNØØ5-8 x ACS-BNØØ3-6 x MON-ØØØ73-7 | seulement ceux qui ne peuvent se multiplier |
 | Colza MS8, RF3, MS8 x RF3 | ACS-BNØØ5-8, ACS-BNØØ3-6, ACS-BNØØ5-8 x ACS‑BNØØ3-6 | seulement ceux qui ne peuvent se multiplier |
 | Colza MS11 | BCS-BNØ12-7 | seulement ceux qui ne peuvent se multiplier |
+| Colza T45 | ACS-BNØØ8-2 | seulement ceux qui ne peuvent se multiplier |
+| Coton 281-24-236 x 3006-210-23 | DAS-24236-5 x DAS-21Ø23-5 | aucune |
 | Coton GHB119 | BCS-GHØØ5-8 | aucune |
 | Coton GHB614 | BCS-GHØØ2-5 | aucune |
 | Coton GHB614 x LLCotton 25 | BCS-GHØØ2-5 x ACS-GHØØ1-3 | aucune |
@@ -277,10 +284,13 @@ Annexe 2
 | Coton T304-40 | BCS-GHØØ4-7 | aucune |
 | Maïs 1507 | DAS-Ø15Ø7-1 | aucune |
 | Maïs 3272 | SYN-E3272-5 | aucune |
+| Maïs 4114 | DP-ØØ4114-3 | aucune |
 | Maïs 5307 | SYN-Ø53Ø7-1 | aucune |
 | Maïs 59122 | DAS-59122-7 | aucune |
 | Maïs Bt11 x MIR162 x 1507 x GA21 | SYN-BTØ11-1 × SYN-IR162-4 × DAS-Ø15Ø7-1 × MON‑ØØØ21-9 | aucune |
 | Maïs Bt11 x MIR162 x MIR604 x GA21 | SYN-BTØ11-1 × SYN-IR162-4 × SYN-IR6Ø4-5 × MON‑ØØØ21-9 | aucune |
+| Maïs Bt11 x MIR162 x MIR604 x 1507 x 5307 x GA21 | SYN-BTØ11-1 × SYN-IR162-4 × SYN-IR6Ø4-5 × DAS‑Ø15Ø7‑1 × SYN‑Ø53Ø7‑1 × MON‑ØØØ21‑9 | aucune |
+| Maïs DAS-40278-9 | DAS-4Ø278-9 | aucune |
 | Maïs GA21 | MON-ØØØ21-9 | aucune |
 | Maïs MIR 162 | SYN-IR162-4 | aucune |
 | Maïs MIR604 | SYN-IR6Ø4-5 | aucune |
@@ -301,8 +311,11 @@ Annexe 2
 | Maïs NK603 x MON 810 | MON-ØØ6Ø3-6 x MON-ØØ81Ø-6 | aucune |
 | Maïs NK603 x T25 | MON-ØØ6Ø3-6 x ACS-ZMØØ3-2 | aucune |
 | Maïs T25 | ACS-ZMØØ3-2 | aucune |
+| Soja 305423 | DP-3Ø5423-1 | aucune |
 | Soja A2704-12 | ACS-GMØØ5-3 | aucune |
 | Soja A5547-127 | ACS-GMØØ6-4 | aucune |
+| Soja DAS-44406-6 | DAS-444Ø6-6 | aucune |
+| Soja DAS-81419-2 | DAS-81419-2 | aucune |
 | Soja FG72 | MST-FGØ72-2 | aucune |
 | Soja FG72 x A5547-127 | MST-FGØ72-2 x ACS-GMØØ6-4 | aucune |
 | Soja GMB151 | BCS-GM151-6 | aucune |
@@ -318,8 +331,6 @@ Annexe 2
 | Soja MON 87769 | MON-87769-7 | aucune |
 | Soja MON 89788 | MON-89788-1 | aucune |
 | Soja SYHT0H2 | SYN-ØØØH2-5 | aucune |
-
-- [tab]
 
 Annexe 3
 
@@ -377,7 +388,7 @@ Annexe 3
 
 | Produit OGM | Prescriptions à respecter |
 |---|---|
-| Produits OGM qui correspondent à la définition de l’art. 31, al. 4, ODAlOUs et qui peuvent être mis sur le marché en vertu du règlement (CE) 2015/2283[^11] | Les prescriptions découlant des décisions d’exécution et des notifications doivent être respectées. La personne figurant dans la décision d’exécution ou la notification, à qui la décision ou la notification est destinée, est considérée comme le titulaire de l’autorisation. Le produit cité ne peut être mis sur le marché que par cette personne ou, avec son accord, par d’autres personnes. |
+| Produits OGM qui correspondent à la définition de l’art. 31, al. 4, ODAlOUs et qui peuvent être mis sur le marché en vertu du règlement (CE) 2015/2283[^12] | Les prescriptions découlant des décisions d’exécution et des notifications doivent être respectées. La personne figurant dans la décision d’exécution ou la notification, à qui la décision ou la notification est destinée, est considérée comme le titulaire de l’autorisation. Le produit cité ne peut être mis sur le marché que par cette personne ou, avec son accord, par d’autres personnes. |
 
 [^1]: RS 817.02
 [^2]: RS 814.911
@@ -389,4 +400,5 @@ Annexe 3
 [^8]: Règlement (CE) no 65/2004 de la Commission du 14 janvier 2004 instaurant un système pour l’élaboration et l’attribution d’identificateurs uniques pour les organismes génétiquement modifiés, version du JO L 10 du 16.1.2004, p. 5.
 [^9]: [RO 2005 6353, 2006 4987, 2007 2935, 2008 1057, 2013 4139 ch. I 1, 2016 3685]
 [^10]: Introduit par le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 844).
-[^11]: Règlement (UE) 2015/2283 du Parlement européen et du Conseil du 25 novembre 2015 relatif aux nouveaux aliments, modifiant le règlement (UE) no 1169/2011 du Parlement européen et du Conseil et abrogeant le règlement (CE) no 258/97 du Parlement européen et du Conseil et le règlement (CE) no 1852/2001 de la Commission JO L 327 du 11.12.2015, p. 1; modifié en dernier lieu par le règlement (EU) 2019/1381, JO L 231 du 6.9.2019, p. 1
+[^11]: Introduit par le ch. I de l’O de l’OSAV du 2 juin 2025, en vigueur depuis le 1er juil. 2025 (RO 2025 394).
+[^12]: Règlement (UE) 2015/2283 du Parlement européen et du Conseil du 25 novembre 2015 relatif aux nouveaux aliments, modifiant le règlement (UE) no 1169/2011 du Parlement européen et du Conseil et abrogeant le règlement (CE) no 258/97 du Parlement européen et du Conseil et le règlement (CE) no 1852/2001 de la Commission JO L 327 du 11.12.2015, p. 1; modifié en dernier lieu par le règlement (EU) 2019/1381, JO L 231 du 6.9.2019, p. 1
