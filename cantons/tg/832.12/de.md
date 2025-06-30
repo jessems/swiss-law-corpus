@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "832.12"
 title: "Verordnung über die Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung"
 lang: "de"
-version: "2023-07-01"
-source: "https://www.lexfind.ch/tolv/247658/de"
+version: "2025-07-01"
+source: "https://www.lexfind.ch/tolv/256460/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18329"
 format: "pdf"
 ---
@@ -14,10 +14,10 @@ format: "pdf"
 Verordnung über die Einschränkung der Zulassung von
 Leistungserbringern zur Tätigkeit zulasten der
 obligatorischen Krankenpflegeversicherung (TG VEZL)
-vom 20. Juni 2023 (Stand 1. Juli 2023)
+vom 20. Juni 2023 (Stand 1. Juli 2025)
 
 § 1
-Geltungsbereich1)
+Geltungsbereich1) *
 1 Diese Verordnung bestimmt für den ambulanten Bereich, in welchen medizinischen Fachgebieten Höchstzahlen für ärztliche Leistungserbringer und Leistungserbringerinnen gemäss Art. 35 Abs. 2 lit. a, lit. h und lit. n des Bundesgesetzes über
 die Krankenversicherung (KVG)2) gelten.
 2 Leistungserbringer und Leistungserbringerinnen werden zur Tätigkeit zulasten der
@@ -39,7 +39,7 @@ das Total ihrer Stellenprozente im beschränkten Fachgebiet nicht überschritten
 
 1)
 
-Diese Verordnung ist gemäss RRB Nr. 346 vom 20. Juni 2023 S. 3 befristet bis zum 30. Juni 2025.
+Diese Verordnung ist gemäss RRB Nr. 346 vom 20. Juni 2023 S. 3 befristet bis zum 30. Juni 2025. Mit RRB Nr. 375 vom 1. Juli 2025 verlängert bis 31. Dezember 2025.
 2)
 SR 832.10
 
@@ -73,18 +73,23 @@ TG VEZL
 Änderungstabelle - Nach Paragraph
 Element
 Erlass
+§1
 
 Beschluss
 20.06.2023
+01.07.2025
 
 Inkrafttreten
 01.07.2023
+01.07.2025
 
 Änderung
 Erstfassung
+Titel geändert
 
 Amtsblatt
 25/2023
+27/2025
 
 3
 
