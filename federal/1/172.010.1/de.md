@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/170"
 title: "Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 1998 (RVOV)"
 short: "RVOV"
 lang: "de"
-version: "2025-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20250501/de/xml/fedlex-data-admin-ch-eli-cc-1999-170-20250501-de-xml-1.xml"
+version: "2025-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20250701/de/xml/fedlex-data-admin-ch-eli-cc-1999-170-20250701-de-xml-8.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Regierungs- und<br>Verwaltungsorganisationsverordnung
 
 (RVOV)
 
-vom 25. November 1998 (Stand am 1. Mai 2025)
+vom 25. November 1998 (Stand am 1. Juli 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -1113,9 +1113,9 @@ Die Bundesverwaltung besteht aus den folgenden Verwaltungseinheiten:
 |  |  |  | 1.8 | Bundesamt für Cybersicherheit (BACS) Office fédéral de la cybersécurité (OFCS) Ufficio federale della cibersicurezza (UFCS) Uffizi federal da la cybersegirezza (UFCS) |  |
 |  |  | **2.** | **Verwaltungseinheiten der**dezentralen**Bundesverwaltung:** |  |  |
 |  |  |  | 2.1 | Organisatorisch verselbstständigte Verwaltungseinheiten ohne Rechtspersönlichkeit: |  |
-|  |  |  |  | 2.1.1 | Unabhängige Aufsichtsbehörde über die nachrichtendienstlichen Tätigkeiten Autorité de surveillance indépendante des activités de renseignement Autorità de vigilanza indipendente sulle attività informative Autoridad da surveglianza independenta davart las activitads d'informaziun |
+|  |  |  |  | 2.1.1 | Unabhängige Aufsichtsbehörde über die nachrichtendienstlichen Tätigkeiten (AB-ND) Autorité de surveillance indépendante des activités de renseignement (AS-Rens) Autorità de vigilanza indipendente sulle attività informative (AVI-AIn) Autoridad da surveglianza independenta davart las activitads d'informaziun (AS-AIn) |
 
-|  | V. | Eidgenössisches Finanzdepartement (EFD) <br>Département fédéral des finances (DFF) <br>Dipartimento federale delle finanze (DFF) <br>Departament federal da finanzas (DFF) |  |  |  |
+|  | V. | Eidgenössisches Finanzdepartement (EFD) Département fédéral des finances (DFF) <br>Dipartimento federale delle finanze (DFF) <br>Departament federal da finanzas (DFF) |  |  |  |
 |---|---|---|---|---|---|
 |  |  | **1.** | **Verwaltungseinheiten der**zentralen**Bundesverwaltung:** |  |  |
 |  |  |  | 1.1 | Generalsekretariat (GS-EFD) Secrétariat général (SG-DFF) Segreteria generale (SG-DFF) Secretariat general (SG-DFF) |  |
@@ -1131,8 +1131,7 @@ Die Bundesverwaltung besteht aus den folgenden Verwaltungseinheiten:
 |  |  |  | **2.1** | **Organisatorisch verselbstständigte Verwaltungseinheiten ohne Rechtspersönlichkeit:** |  |
 |  |  |  |  | 2.1.1 | Eidgenössische Finanzkontrolle (EFK) Contrôle fédéral des finances (CDF) Controllo federale delle finanze (CDF) Controlla federala da finanzas (CDF) |
 |  |  |  | **2.2** | **Rechtlich verselbstständigte Körperschaften, Anstalten und Stiftungen:** |  |
-|  |  |  |  | 2.2.1 | Eidgenössische Finanzmarktaufsicht (FINMA) |
-|  |  |  |  |  | Autorité fédérale de surveillance des marchés financiers (FINMA) Autorità federale di vigilanza sui mercati finanziari (FINMA) Autoritad federala per la surveglianza dals martgads da finanzas (FINMA) |
+|  |  |  |  | 2.2.1 | Eidgenössische Finanzmarktaufsicht (FINMA) Autorité fédérale de surveillance des marchés financiers (FINMA) Autorità federale di vigilanza sui mercati finanziari (FINMA) Autoritad federala per la surveglianza dals martgads da finanzas (FINMA) |
 |  |  |  |  | 2.2.2 | Pensionskasse des Bundes (PUBLICA) Caisse fédérale de pensions (PUBLICA) Cassa pensioni della Confederazione (PUBLICA) Cassa federala da pensiun (PUBLICA) |
 |  |  |  | **2.3** | **Aktiengesellschaften mit Mehrheitsbeteiligung des Bundes:** |  |
 |  |  |  |  | Keine |  |
@@ -1183,8 +1182,8 @@ Die Bundesverwaltung besteht aus den folgenden Verwaltungseinheiten:
 |  |  |  |  | Keine |  |
 |  |  |  | **2.2** | **Rechtlich verselbstständigte Körperschaften, Anstalten und Stiftungen:** |  |
 |  |  |  |  | 2.2.1 | Eidgenössisches Nuklearsicherheitsinspektorat (ENSI) Inspection fédérale de la sécurité nucléaire (IFSN) Ispettorato federale della sicurezza nucleare (IFSN) Inspecturat federal per la segirezza nucleara (IFSN) |
-|  |  |  |  | 2.2.2 | Stilllegungs- und Entsorgungsfonds für Kernanlagen Fonds de désaffectation et Fonds de gestion pour les installations nucléaires Fondo di disattivazione e Fondo di smaltimento per gli impianti nucleari Fond da serrada e fond da dismessa per ils implants nuclears |
-|  |  |  |  | 2.2.3 | Schweizerische Trassenvergabestelle (Trassenvergabestelle) Service suisse d’attribution des sillons (Service d’attribution des sillons) Servizio svizzero di assegnazione delle tracce (Servizio di assegnazione delle tracce) Servetsch svizzer d’attribuziun dals trassés (Servetsch d’attribuziun dals trassés) |
+|  |  |  |  | 2.2.2 | Stilllegungs- und Entsorgungsfonds für Kernanlagen (STENFO) Fonds de désaffectation et Fonds de gestion pour les installations nucléaires (STENFO) Fondo di disattivazione e Fondo di smaltimento per gli impianti nucleari (STENFO) Fond da serrada e fond da dismessa per ils implants nuclears (STENFO) |
+|  |  |  |  | 2.2.3 | Schweizerische Trassenvergabestelle (TVS) Service suisse d’attribution des sillons (SAS) Servizio svizzero di assegnazione delle tracce (SAT) Servetsch svizzer d’attribuziun dals trassés (SAT) |
 |  |  |  | **2.3** | **Aktiengesellschaften mit Mehrheitsbeteiligung des Bundes:** |  |
 |  |  |  |  | Keine |  |
 
@@ -1245,7 +1244,7 @@ Anhang 2
 
 Anhang 3
 
-(Art. 24*a*Abs. 2 und 3)
+(Art. 24*a* Abs. 2 und 3)
 
 # Zuordnung der verselbstständigten Einheiten zum Departement mit dem engsten Sachbezug und gemeinsame Ausübung der Eignerrechte mit der EFV
 
@@ -1266,7 +1265,7 @@ Anhang 3
 | Identitas AG | EDI (GS) / WBF (GS) |  |
 | Innosuisse | WBF (GS) |  |
 | RUAG MRO Holding AG | VBS (GS) | EFD (EFV) |
-| RUAG International Holding AG | EFD (EFV) |  |
+| RUAG International Holding AG | VBS (GS) | EFD (EFV) |
 | Swisscom AG | UVEK (GS) | EFD (EFV) |
 | Schweizerische Post AG | UVEK (GS) | EFD (EFV) |
 | SBB AG | UVEK (GS) | EFD (EFV) |

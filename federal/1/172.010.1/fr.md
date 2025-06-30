@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/170"
 title: "Ordonnance du 25 novembre 1998 sur l'organisation du gouvernement et de l'administration (OLOGA)"
 short: "OLOGA"
 lang: "fr"
-version: "2025-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20250501/fr/xml/fedlex-data-admin-ch-eli-cc-1999-170-20250501-fr-xml-1.xml"
+version: "2025-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20250701/fr/xml/fedlex-data-admin-ch-eli-cc-1999-170-20250701-fr-xml-8.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur l’organisation du gouvernement et de l’administration
 
 (OLOGA)
 
-du 25 novembre 1998 (État le 1<sup>er</sup> mai 2025)
+du 25 novembre 1998 (État le 1<sup>er</sup> juillet 2025)
 
 Le Conseil fédéral suisse,
 
@@ -1105,7 +1105,7 @@ L’administration fédérale se compose des unités suivantes:
 |  |  |  | 1.8 | Bundesamt für Cybersicherheit (BACS) Office fédéral de la cybersécurité (OFCS) Ufficio federale della cibersicurezza (UFCS) Uffizi federal da la cybersegirezza (UFCS) |  |
 |  |  | **2.** | **Unités de l’administration fédérale**décentralisée**:** |  |  |
 |  |  |  | 2.1 | Unités administratives sans personnalité juridique devenues autonomes sur le plan organisationnel: |  |
-|  |  |  |  | 2.1.1 | Unabhängige Aufsichtsbehörde über die nachrichtendienstlichen Tätigkeiten Autorité de surveillance indépendante des activités de renseignement Autorità di vigilanza indipendente sulle attività informative Autoritad da surveglianza independenta davart las activitads d’infurmaziun |
+|  |  |  |  | 2.1.1 | Unabhängige Aufsichtsbehörde über die nachrichtendienstlichen Tätigkeiten (AB-ND) Autorité de surveillance indépendante des activités de renseignement (AS-Rens) Autorità di vigilanza indipendente sulle attività informative (AVI-AIn) Autoritad da surveglianza independenta davart las activitads d’infurmaziun (AS-AIn) |
 
 |  | V. | Eidgenössisches Finanzdepartement (EFD) Département fédéral des finances (DFF) Dipartimento federale delle finanze (DFF) Departament federal da finanzas (DFF) |  |  |  |
 |---|---|---|---|---|---|
@@ -1147,7 +1147,7 @@ L’administration fédérale se compose des unités suivantes:
 |  |  |  |  | 2.2.1 | Schweiz Tourismus (ST) Suisse Tourisme (ST) Svizzera Turismo (ST) Svizra Turissem (ST) |
 |  |  |  |  | 2.2.2 | Schweizerische Gesellschaft für Hotelkredit (SGH) Société suisse de crédit hôtelier (SCH) Società svizzera di credito alberghiero (SCA) Societad svizra da credit d’hotel (SCH) |
 |  |  |  |  | 2.2.3 | Schweizerische Exportrisikoversicherung (SERV) Assurance suisse contre les risques à l’exportation (ASRE) Assicurazione svizzera contro i rischi delle esportazioni (ASRE) Assicuranza svizra cunter las ristgas da l’export (ASRE) |
-|  |  |  |  | 2.2.4<br>[^114] | Eidgenössische Hochschule für Berufsbildung <br>(EHB) Haute école fédérale en formation professionnelle <br>(HEFP) Scuola universitaria federale per la formazione professionale (SUFFP) Institut federal da scola auta per la furmaziun professiunala (IFFP) |
+|  |  |  |  | 2.2.4[^114] | Eidgenössische Hochschule für Berufsbildung <br>(EHB) Haute école fédérale en formation professionnelle <br>(HEFP) Scuola universitaria federale per la formazione professionale (SUFFP) Institut federal da scola auta per la furmaziun professiunala (IFFP) |
 |  |  |  |  | 2.2.5 | Eidgenössische Technische Hochschule Zürich (ETHZ) École polytechnique fédérale de Zürich (EPFZ) Politecnico federale di Zurigo (PFZ) Scola politecnica federala Turitg (SPFT) |
 |  |  |  |  | 2.2.6 | Eidgenössische Technische Hochschule Lausanne (ETHL) École polytechnique fédérale de Lausanne (EPFL) Politecnico federale di Losanna (PFL) Scola politecnica federala Losanna (SPFL) |
 |  |  |  |  | 2.2.7 | Paul-Scherrer-Institut (PSI) Institut Paul Scherrer (PSI) Istituto Paul Scherrer (PSI) Institut Paul Scherrer (PSI) |
@@ -1174,8 +1174,8 @@ L’administration fédérale se compose des unités suivantes:
 |  |  |  |  | Aucune |  |
 |  |  |  | **2.2** | **Corporations, établissements et fondations devenus juridiquement autonomes:** |  |
 |  |  |  |  | 2.2.1 | Eidgenössisches Nuklearsicherheitsinspektorat (ENSI) Inspection fédérale de la sécurité nucléaire (IFSN) Ispettorato federale della sicurezza nucleare (IFSN) Inspecturat federal per la segirezza nucleara (IFSN) |
-|  |  |  |  | 2.2.2 | Stilllegungs- und Entsorgungsfonds für Kernanlagen Fonds de désaffectation et Fonds de gestion pour les installations nucléaires Fondo di disattivazione e Fondo di smaltimento per gli impianti nucleari Fond da serrada e fond da dismessa per ils implants nuclears |
-|  |  |  |  | 2.2.3 | Schweizerische Trassenvergabestelle (Trassenvergabestelle) Service suisse d’attribution des sillons (Service d’attribution des sillons) Servizio svizzero di assegnazione delle tracce (Servizio di assegnazione delle tracce) Servetsch svizzer d’attribuziun dals trassés (Servetsch d’attribuziun dals trassés) |
+|  |  |  |  | 2.2.2 | Stilllegungs- und Entsorgungsfonds für Kernanlagen (STENFO) Fonds de désaffectation et Fonds de gestion pour les installations nucléaires (STENFO) Fondo di disattivazione e Fondo di smaltimento per gli impianti nucleari (STENFO) Fond da serrada e fond da dismessa per ils implants nuclears (STENFO) |
+|  |  |  |  | 2.2.3 | Schweizerische Trassenvergabestelle (TVS) Service suisse d’attribution des sillons (SAS) Servizio svizzero di assegnazione delle tracce (SAT) Servetsch svizzer d’attribuziun dals trassés (SAT) |
 |  |  |  | **2.3** | **Sociétés anonymes dans lesquelles la Confédération détient une participation majoritaire:** |  |
 |  |  |  |  | Aucune |  |
 
@@ -1257,13 +1257,13 @@ Annexe 3
 | Identitas AG | DFI (SG) / DEFR (SG) |  |
 | Innosuisse | DEFR (SG) |  |
 | RUAG MRO Holding SA | DDPS (SG) | DFF (AFF) |
-| RUAG International Holding SA | DFF (AFF) |  |
+| RUAG International Holding SA | DDPS (SG) | DFF (AFF) |
 | Swisscom SA | DETEC (SG) | DFF (AFF) |
 | La Poste Suisse SA | DETEC (SG) | DFF (AFF) |
 | CFF SA | DETEC (SG) | DFF (AFF) |
 | Skyguide | DETEC (SG) / DDPS (SG) | DFF (AFF) |
 | IFSN | DETEC (SG) |  |
-| Service d’attribution<br>des sillons | DETEC (SG) |  |
+| Service d’attribution des sillons | DETEC (SG) |  |
 
 [^1]: RS 172.010
 [^2]: RS 172.220.1
