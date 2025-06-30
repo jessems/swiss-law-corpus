@@ -5,22 +5,22 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/822"
 title: "Ordinanza del 16 novembre 2016 concernente il riconoscimento delle omologazioni UE e le esigenze tecniche per motoveicoli, quadricicli leggeri a motore, quadricicli a motore, tricicli a motore e ciclomotori (OETV 3)"
 short: "OETV 3"
 lang: "it"
-version: "2017-01-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/822/20170115/it/xml/fedlex-data-admin-ch-eli-cc-2016-822-20170115-it-xml-5.xml"
+version: "2025-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/822/20250701/it/xml/fedlex-data-admin-ch-eli-cc-2016-822-20250701-it-xml.xml"
 format: "akn"
 ---
 
 741.414
 
-Ordinanza<br>concernente il riconoscimento delle omologazioni UE e le esigenze tecniche per motoveicoli, quadricicli leggeri a motore, quadricicli a motore, tricicli a motore e ciclomotori
+Ordinanza<br>concernente il riconoscimento delle omologazioni UE <br>e le esigenze tecniche per motoveicoli, quadricicli leggeri a motore, quadricicli a motore, tricicli a motore e ciclomotori
 
 (OETV 3)
 
-del 16 novembre 2016 (Stato 15 gennaio 2017)
+del 16 novembre 2016 (Stato 1° luglio 2025)
 
 Il Consiglio federale svizzero,
 
-visti gli articoli 8 capoverso 1, 9 capoversi 1<sup>bis</sup>e 3 nonché 106 capoversi 1, 6 e 10 della legge del 19 dicembre 1958[^1] sulla circolazione stradale (LCStr),
+visti gli articoli 8 capoverso 1, 9 capoversi 1<sup>bis</sup>e 3 nonché 106 capoversi 1, <br>6 e 10 della legge del 19 dicembre 1958[^1] sulla circolazione stradale (LCStr),
 
 ordina:
 
@@ -99,8 +99,8 @@ Allegato 1
 
 | UE | Svizzera |
 |---|---|
-| motociclo a due ruote (L3e) | motoveicolo (art. 14 lett. a OETV[^10]) |
-| motociclo a due ruote con sidecar (L4e) | motoveicolo con carrozzino laterale (art. 14 lett. a OETV) |
+| motociclo a due ruote (L3e) | motoveicolo secondo l’articolo 14 lettera a OETV[^10] senza carrozzino laterale |
+| motociclo a due ruote con sidecar (L4e) | motoveicolo secondo l’articolo 14 lettera a OETV con carrozzino laterale |
 | veicolo a motore leggero a due ruote (L1e) | motoleggera (art. 14 lett. b OETV) |
 | ciclomotore a due ruote (L1e-B) | motoleggera |
 | ciclomotore a tre ruote (L2e) | motoleggera |
@@ -111,12 +111,11 @@ Allegato 1
 | quadrimobile leggera (L6e-B) | quadriciclo leggero a motore |
 | quadrimobile pesante (L7e) | quadriciclo a motore (art. 15 cpv. 3 OETV) |
 | quad da strada pesante (L7e-A) | quadriciclo a motore |
-| quad entro/fuori strada pesante (L7e-B) | quadriciclo a motore |
+| quad entro/fuori strada pesante (L7e‑B) | quadriciclo a motore |
 | quad entro/fuori strada (L7e-B1) | quadriciclo a motore |
 | buggy con sedili affiancati (L7e-B2) | quadriciclo a motore |
 | quadrimobile pesante (L7e-C) | quadriciclo a motore |
-| ciclo a propulsione (L1e-A), peso totale fino a 200 kg | ciclomotore leggero (art. 18 lett. b OETV) oppure ciclomotore (art. 18 lett. a OETV) oppure risciò elettrico (art. 14 lett. b n. 3 OETV) |
-| ciclo a propulsione (L1e-A), peso totale superiore a 200 kg | risciò elettrico (art. 14 lett. b n. 3 OETV) |
+| ciclo a propulsione (L1e-A) | ciclomotore leggero (art. 18 lett. b OETV) oppure ciclomotore veloce (art. 18 lett. a OETV) oppure ciclomotore pesante (art. 18 lett. e OETV) |
 
 Allegato 2
 
@@ -146,7 +145,7 @@ Allegato 3
 [^3]: RS 741.41
 [^4]: RS 741.511
 [^5]: RS 741.41
-[^6]: I regolamenti UNECE contenuti negli atti normativi UE citati sono disponibili gratuitamente sul sito web dell’UNECE www.unece.org/trans/welcome.html > Vehicle Regulations > UN Regulations (1958 Agreement) > Regulations (Addenda to the 1958 Agreement) o possono essere richiesti, a pagamento, all’Ufficio federale delle strade, divisione Circolazione stradale, 3003 Berna.
+[^6]: I regolamenti UNECE contenuti negli atti normativi UE citati sono disponibili gratuitamente sul sito web dell’UNECE www.unece.org > Our Work > Programmes > Transport > Vehicle Regulations > Regulations > UN Regulations (1958 Agreement) o possono essere richiesti, a pagamento, all’Ufficio federale delle strade, divisione Circolazione stradale, 3003 Berna.
 [^7]: RS 741.41
 [^8]: RS 741.41
 [^9]: [RU 1998 2487, 2000 2403, 2002 3184, 2003 1824, 2009 5803, 2012 1919, 2015 509]
