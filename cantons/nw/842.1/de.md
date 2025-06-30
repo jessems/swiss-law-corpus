@@ -3,1011 +3,491 @@ jurisdiction: "NW"
 number: "842.1"
 title: "Einführungsgesetz zum Bundesgesetz über die Fischerei"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/233478/de"
+version: "2025-07-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/842.1/versions/1389/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12115"
-format: "pdf"
+format: "lexwork"
 ---
 
 842.1
-Einführungsgesetz
-zum Bundesgesetz über die Fischerei
+
+Einführungsgesetz<br>zum Bundesgesetz über die Fischerei
+
 (Fischereigesetz, kFG)
-vom 31. Mai 2023 (Stand 1. Januar 2024)
+
+vom 31.05.2023 (Stand 01.07.2025)
 
 Der Landrat von Nidwalden,
-gestützt auf Art. 60 der Kantonsverfassung, in Ausführung des Bundesgesetzes vom 21. Juni 1991 über die Fischerei (BGF)1),
+
+gestützt auf Art. 60 der Kantonsverfassung, in Ausführung des Bundesgesetzes vom 21. Juni 1991 über die Fischerei (BGF)[^1],
+
 beschliesst:
-1 Allgemeine Bestimmungen
-Art. 1
 
-Gegenstand
+# 1 Allgemeine Bestimmungen
 
-Dieses Gesetz regelt die Ausübung der Fischerei im Kanton einschliesslich den Vollzug des Bundesgesetzes über die Fischerei
-(BGF)2).
-1
+###### Art. 1 Gegenstand
 
-Art. 2
+<sup>1</sup> Dieses Gesetz regelt die Ausübung der Fischerei im Kanton einschliesslich den Vollzug des Bundesgesetzes über die Fischerei (BGF)[^2].
 
-Geltungsbereich
+###### Art. 2 Geltungsbereich
 
-Dieses Gesetz gilt für:
-1.
-alle öffentlichen und privaten Gewässer;
-2.
-Fischzuchtanstalten, soweit dazu ausdrückliche Regelungen enthalten sind.
-1
+<sup>1</sup> Dieses Gesetz gilt für:
 
-Es gilt nicht für künstlich angelegte private Gewässer, in die Fische
-und Krebse aus offenen Gewässern auf natürliche Weise nicht gelangen können.
-2
+- 1. alle öffentlichen und privaten Gewässer;
+- 2. Fischzuchtanstalten, soweit dazu ausdrückliche Regelungen enthalten sind.
 
-Art. 3
+<sup>2</sup> Es gilt nicht für künstlich angelegte private Gewässer, in die Fische und Krebse aus offenen Gewässern auf natürliche Weise nicht gelangen können.
 
-Hoheitsrecht in öffentlichen Gewässern
-1. Grundsatz
+###### Art. 3 Hoheitsrecht in öffentlichen Gewässern 1. Grundsatz
 
-Das Hoheitsrecht zum Fang von Fischen und anderen nutzbaren
-Wassertieren in den öffentlichen Gewässern steht dem Kanton zu. Vorbehalten bleiben nachgewiesene private Rechte.
-1
+<sup>1</sup> Das Hoheitsrecht zum Fang von Fischen und anderen nutzbaren Wassertieren in den öffentlichen Gewässern steht dem Kanton zu. Vorbehalten bleiben nachgewiesene private Rechte.
 
-1)
-2)
+###### Art. 4 2. nachgewiesene private Rechte
 
-SR 923.0
-SR 923.0
+<sup>1</sup> Als nachgewiesene private Rechte gelten Fischereirechte, die gemäss § 61 f. der Vollziehungsverordnung vom 14. Juni 1969 zum Einführungsgesetz zur Bundesgesetzgebung betreffend die Fischerei (kantonale Fischereiverordnung, kFV)[^3] angemeldet wurden und als Dienstbarkeit im Grundbuch eingetragen sind.
 
-* Änderungstabellen am Schluss des Erlasses
+<sup>2</sup> Die Berechtigten haben sich während des Fischens schriftlich über ihre Berechtigung und Identität auszuweisen.
 
-1
+<sup>3</sup> In Gebieten, für die Fischereirechte bestehen, ist der Fischfang im Rahmen der Dienstbarkeit für Dritte untersagt.
 
-842.1
-Art. 4
+###### Art. 5 Grenzgewässer
 
-2. nachgewiesene private Rechte
+<sup>1</sup> Die noch gültigen Bestimmungen des gerichtlichen Vergleichs vom 20. März 1967 zwischen dem Kanton Luzern und dem Kanton Nidwalden über die Hoheits- und Fischereigrenzen im Vierwaldstättersee und die Interkantonale Vereinbarung über die Fischerei im Vierwaldstättersee[^4] bleiben vorbehalten.
 
-Als nachgewiesene private Rechte gelten Fischereirechte, die gemäss
-§ 61 f. der Vollziehungsverordnung vom 14. Juni 1969 zum Einführungsgesetz zur Bundesgesetzgebung betreffend die Fischerei (kantonale Fischereiverordnung, kFV)3) angemeldet wurden und als Dienstbarkeit im Grundbuch eingetragen sind.
-1
+# 2 Fischereiberechtigung
 
-Die Berechtigten haben sich während des Fischens schriftlich über
-ihre Berechtigung und Identität auszuweisen.
-2
+## 2.1 Allgemeines
 
-In Gebieten, für die Fischereirechte bestehen, ist der Fischfang im
-Rahmen der Dienstbarkeit für Dritte untersagt.
-3
+###### Art. 6 Grundsatz
 
-Art. 5
+<sup>1</sup> Die Berechtigung zum Fang von Fischen und anderen nutzbaren Wassertieren im nidwaldnerischen Gebiet des Vierwaldstättersees wird durch Patent und in den übrigen Gewässern im Kanton durch Pacht erworben.
 
-Grenzgewässer
+<sup>2</sup> Im Vierwaldstättersee ist der Fischfang vom Ufer aus ohne Patent gestattet, sofern kein Widerhaken verwendet wird.
 
-Die noch gültigen Bestimmungen des gerichtlichen Vergleichs vom 20.
-März 1967 zwischen dem Kanton Luzern und dem Kanton Nidwalden
-über die Hoheits- und Fischereigrenzen im Vierwaldstättersee und die
-Interkantonale Vereinbarung über die Fischerei im Vierwaldstättersee 4)
-bleiben vorbehalten.
-1
+<sup>3</sup> Die Direktion ist berechtigt, aus fischereiwirtschaftlichen oder anderen Gründen des öffentlichen Interesses die Zahl der Fischereipatente beziehungsweise der in einem Pachtkreis zugelassenen Fischerinnen und Fischer zu beschränken.
 
-2 Fischereiberechtigung
-2.1 Allgemeines
-Art. 6
+###### Art. 7 Voraussetzungen für die Fischereiberechtigung 1. Sachkunde-Nachweis
 
-Grundsatz
+<sup>1</sup> Den Sachkunde-Nachweis gemäss den Ausführungsbestimmungen zur Vereinbarung über die Fischerei im Vierwaldstättersee[^5] hat zu erbringen, wer ein Patent mit einer Gültigkeitsdauer von über einem Monat oder eine Pacht erwerben oder mit einem Widerhaken fischen will.
 
-Die Berechtigung zum Fang von Fischen und anderen nutzbaren
-Wassertieren im nidwaldnerischen Gebiet des Vierwaldstättersees wird
-durch Patent und in den übrigen Gewässern im Kanton durch Pacht erworben.
-1
+###### Art. 8 2. Mindestalter
 
-Im Vierwaldstättersee ist der Fischfang vom Ufer aus ohne Patent gestattet, sofern kein Widerhaken verwendet wird.
-2
+<sup>1</sup> Ein Patent oder eine Pacht können Personen erwerben, die folgendes Mindestalter erreicht haben:
 
-Die Direktion ist berechtigt, aus fischereiwirtschaftlichen oder anderen
-Gründen des öffentlichen Interesses die Zahl der Fischereipatente beziehungsweise der in einem Pachtkreis zugelassenen Fischerinnen und
-Fischer zu beschränken.
-3
+- 1. 18 Jahre für ein Gewerbepatent, Angelfischereipatent, Uferpatent, Krebsfangpatent oder eine Pacht;
+- 2. 10 Jahre für ein Jugendpatent.
 
-3)
-4)
+###### Art. 9 3. Ausschluss
 
-2
+<sup>1</sup> Weder ein Patent noch eine Pacht können Personen erwerben, die:
 
-A 1996, 692, 914
-NG 112.2
+- 1. durch Gerichtsurteil von der Ausübung der Fischerei ausgeschlossen sind;
+- 2. in den letzten drei Jahren wegen Widerhandlungen gegen Fischereivorschriften mit einer Busse von mehr als Fr. 300.- bestraft worden sind;
+- 3. Bussen oder Kosten nicht bezahlt haben, die ihnen infolge Widerhandlungen gegen Fischereivorschriften auferlegten wurden;
+- 4. in den letzten drei Jahren Abgaben für Patente oder Pacht trotz zweimaliger Mahnung nicht bezahlt haben.
 
-842.1
-Art. 7
+<sup>2</sup> Personen, die ihre Fangstatistik des vorangehenden Jahres nach erfolgter Mahnung bis am 30. April nicht abgegeben haben, können für das laufende Jahr kein Patent erwerben.
 
-Voraussetzungen für die Fischereiberechtigung
-1. Sachkunde-Nachweis
+###### Art. 10 Widerruf der Fischereiberechtigung
 
-Den Sachkunde-Nachweis gemäss den Ausführungsbestimmungen
-zur Vereinbarung über die Fischerei im Vierwaldstättersee 5) hat zu erbringen, wer ein Patent mit einer Gültigkeitsdauer von über einem Monat oder eine Pacht erwerben oder mit einem Widerhaken fischen will.
-1
+<sup>1</sup> Das Amt hat die Fischereiberechtigung mit sofortiger Wirkung zu widerrufen, wenn Patentinhaberinnen und Patentinhaber oder Pächterinnen und Pächter:
 
-Art. 8
+- 1. wegen Widerhandlungen gegen Fischereivorschriften mit einer Busse von mehr als Fr. 300.- bestraft werden;
+- 2. Abgaben für Patente oder Pacht trotz zweimaliger Mahnung nicht bezahlen;
+- 3. ihre Fangstatistik des vorangehenden Jahres nach erfolgter Mahnung bis am 30. April nicht abgegeben haben.
 
-2. Mindestalter
+<sup>2</sup> Die Aufhebung des Patentes oder der Pacht begründet weder Anspruch auf Rückerstattung von Patentgebühr oder des Pachtzinses noch auf Schadenersatz. Die Pächterin beziehungsweise der Pächter haftet für den allfälligen Verlust, der bei der Neuverpachtung des Pachtkreises durch Mindererlös entsteht.
 
-Ein Patent oder eine Pacht können Personen erwerben, die folgendes
-Mindestalter erreicht haben:
-1.
-18 Jahre für ein Gewerbepatent, Angelfischereipatent, Uferpatent,
-Krebsfangpatent oder eine Pacht;
-2.
-10 Jahre für ein Jugendpatent.
-1
+<sup>3</sup> Beschwerden gegen den Widerruf der Fischereiberechtigung haben keine aufschiebende Wirkung.
 
-Art. 9
+## 2.2 Patent
 
-3. Ausschluss
+###### Art. 11 Grundsatz
 
-Weder ein Patent noch eine Pacht können Personen erwerben, die:
-1.
-durch Gerichtsurteil von der Ausübung der Fischerei ausgeschlossen sind;
-2.
-in den letzten drei Jahren wegen Widerhandlungen gegen Fischereivorschriften mit einer Busse von mehr als Fr. 300.- bestraft
-worden sind;
-3.
-Bussen oder Kosten nicht bezahlt haben, die ihnen infolge Widerhandlungen gegen Fischereivorschriften auferlegten wurden;
-4.
-in den letzten drei Jahren Abgaben für Patente oder Pacht trotz
-zweimaliger Mahnung nicht bezahlt haben.
-1
+<sup>1</sup> Das nidwaldnerische Gebiet des Vierwaldstättersees bildet einen Patentkreis.
 
-Personen, die ihre Fangstatistik des vorangehenden Jahres nach erfolgter Mahnung bis am 30. April nicht abgegeben haben, können für
-das laufende Jahr kein Patent erwerben.
-2
+<sup>2</sup> Das Patent ist persönlich und nicht übertragbar.
 
-Art. 10
+###### Art. 12 Patentarten 1. Gewerbepatente
 
-Widerruf der Fischereiberechtigung
+<sup>1</sup> Gewerbepatente werden für das Kalenderjahr an Berufsfischerinnen und Berufsfischer abgegeben.
 
-Das Amt hat die Fischereiberechtigung mit sofortiger Wirkung zu widerrufen, wenn Patentinhaberinnen und Patentinhaber oder Pächterinnen und Pächter:
-1.
-wegen Widerhandlungen gegen Fischereivorschriften mit einer
-Busse von mehr als Fr. 300.- bestraft werden;
-2.
-Abgaben für Patente oder Pacht trotz zweimaliger Mahnung nicht
-bezahlen;
-1
+<sup>2</sup> Inhaberinnen und Inhaber eines Gewerbepatentes sind berechtigt, den Fischfang mit zwei Gehilfen zu betreiben.
 
-5)
+<sup>3</sup> Die Gehilfen müssen mindestens 15 Jahre alt und beim Fischfang durch die Inhaberin oder den Inhaber des Gewerbepatents begleitet sein. Es darf kein Ausschlussgrund vorliegen. Sie benötigen keinen Sachkunde-Nachweis.
 
-NG 842.21
+###### Art. 13 2. Sportfischereipatente a) Grundsatz
 
-3
+<sup>1</sup> Die Sportfischerei-Patente berechtigen zur Angelfischerei.
 
-842.1
-3.
+<sup>2</sup> An Sportfischerinnen und Sportfischer darf nur ein Patent abgegeben werden; vorbehalten bleibt die zusätzliche Abgabe eines Gäste-Zusatzpatents.
 
-ihre Fangstatistik des vorangehenden Jahres nach erfolgter Mahnung bis am 30. April nicht abgegeben haben.
+###### Art. 14 b) Angelfischereipatent
 
-Die Aufhebung des Patentes oder der Pacht begründet weder Anspruch auf Rückerstattung von Patentgebühr oder des Pachtzinses
-noch auf Schadenersatz. Die Pächterin beziehungsweise der Pächter
-haftet für den allfälligen Verlust, der bei der Neuverpachtung des Pachtkreises durch Mindererlös entsteht.
-2
+<sup>1</sup> Das Angelfischereipatent berechtigt zum Fischen auf dem See und vom Ufer aus.
 
-Beschwerden gegen den Widerruf der Fischereiberechtigung haben
-keine aufschiebende Wirkung.
-3
+<sup>2</sup> Zur Ausübung der Angelfischerei werden abgegeben:
 
-2.2 Patent
-Art. 11
+- 1. Jahrespatente für das Kalenderjahr;
+- 2. Monatspatente für 30 aufeinanderfolgende Tage;
+- 3. Wochenpatent für sieben aufeinanderfolgende Tage;
+- 4. Tagespatente.
 
-Grundsatz
+###### Art. 15 c) Gäste-Zusatzpatent
 
-Das nidwaldnerische Gebiet des Vierwaldstättersees bildet einen Patentkreis.
-1
+<sup>1</sup> Wer ein Jahres-Angelfischereipatent besitzt, kann ein Gäste-Zusatzpatent erwerben.
 
-2
+<sup>2</sup> Dieses wird nur als Jahrespatent abgegeben und gilt für den gleichen Zeitraum wie das Jahres-Angelfischereipatent.
 
-Das Patent ist persönlich und nicht übertragbar.
+<sup>3</sup> Das Gäste-Zusatzpatent berechtigt die Inhaberin oder den Inhaber des Jahres-Angelfischereipatents, auf dem Boot, in ihrer beziehungsweise seiner Anwesenheit und unter Begleitung einen Gast, der über kein Patent verfügt, die Angelfischerei ausüben zu lassen.
 
-Art. 12
+<sup>4</sup> Gäste, gegen die ein Ausschlussgrund gemäss Art. 9 vorliegt, dürfen das Gäste-Zusatzpatent nicht nutzen.
 
-Patentarten
-1. Gewerbepatente
+###### Art. 16 d) Jugendpatent
 
-Gewerbepatente werden für das Kalenderjahr an Berufsfischerinnen
-und Berufsfischer abgegeben.
-1
+<sup>1</sup> Zur Ausübung der Angelfischerei auf dem See und vom Ufer aus werden an Personen, die noch nicht 18 Jahre alt sind, Jahrespatente für das laufende Kalenderjahr abgegeben.
 
-Inhaberinnen und Inhaber eines Gewerbepatentes sind berechtigt, den
-Fischfang mit zwei Gehilfen zu betreiben.
-2
+###### Art. 17 e) Uferpatent
 
-Die Gehilfen müssen mindestens 15 Jahre alt und beim Fischfang
-durch die Inhaberin oder den Inhaber des Gewerbepatents begleitet
-sein. Es darf kein Ausschlussgrund vorliegen. Sie benötigen keinen
-Sachkunde-Nachweis.
-3
+<sup>1</sup> Das Uferpatent berechtigt zur Angelfischerei vom Ufer aus.
 
-Art. 13
-1
+<sup>2</sup> Es werden nur Jahrespatente für ein Kalenderjahr abgegeben.
 
-2. Sportfischereipatente
-a) Grundsatz
+###### Art. 18 3. Patent für Krebsfang
 
-Die Sportfischerei-Patente berechtigen zur Angelfischerei.
+<sup>1</sup> Für den Krebsfang kann das Amt eine beschränkte Zahl von Jahrespatenten für das laufende Kalenderjahr abgeben.
 
-An Sportfischerinnen und Sportfischer darf nur ein Patent abgegeben
-werden; vorbehalten bleibt die zusätzliche Abgabe eines Gäste-Zusatzpatents.
-2
+<sup>2</sup> Der Regierungsrat kann den Krebsfang in einer Verordnung ganz oder teilweise verbieten.
 
-4
+###### Art. 19 Begleitung durch Minderjährige
 
-842.1
-Art. 14
+<sup>1</sup> Inhaberinnen und Inhaber eines Angelfischerei- oder Uferpatents sind berechtigt, zwei Minderjährige unter 14 Jahren zum Fischfang mitzunehmen und unter Anleitung und Aufsicht fischen zu lassen.
 
-b) Angelfischereipatent
+<sup>2</sup> Inhaberinnen und Inhaber von Gäste-Zusatzpatenten dürfen insgesamt höchstens zwei Personen fischen lassen, wovon mindestens eine Person unter 14 Jahren sein muss.
 
-Das Angelfischereipatent berechtigt zum Fischen auf dem See und
-vom Ufer aus.
-1
+###### Art. 20 Ausstellen des Patentes 1. Grundsatz
 
-Zur Ausübung der Angelfischerei werden abgegeben:
-1.
-Jahrespatente für das Kalenderjahr;
-2.
-Monatspatente für 30 aufeinanderfolgende Tage;
-3.
-Wochenpatent für sieben aufeinanderfolgende Tage;
-4.
-Tagespatente.
-2
+<sup>1</sup> Die Fischereipatente werden durch das Amt erteilt; vorbehalten bleibt der elektronische Erwerb gemäss Art. 21.
 
-Art. 15
+<sup>2</sup> Das Amt kann das Ausstellen von Monats-, Wochen- oder Tagespatenten in einem Vertrag an Dritte übertragen. Im Vertrag ist die Entschädigung für den Aufwand zu regeln.
 
-c) Gäste-Zusatzpatent
+<sup>3</sup> Der Antrag um Erteilung eines Patents gilt als Bestätigung, dass kein Ausschliessungsgrund gemäss Art. 9 vorliegt.
 
-Wer ein Jahres-Angelfischereipatent besitzt, kann ein Gäste-Zusatzpatent erwerben.
-1
+###### Art. 21 2. elektronischer Erwerb
 
-Dieses wird nur als Jahrespatent abgegeben und gilt für den gleichen
-Zeitraum wie das Jahres-Angelfischereipatent.
-2
+<sup>1</sup> Das Amt kann den Erwerb von Patenten auf dem elektronischen Weg ermöglichen.
 
-Das Gäste-Zusatzpatent berechtigt die Inhaberin oder den Inhaber des
-Jahres-Angelfischereipatents, auf dem Boot, in ihrer beziehungsweise
-seiner Anwesenheit und unter Begleitung einen Gast, der über kein Patent verfügt, die Angelfischerei ausüben zu lassen.
-3
+<sup>2</sup> Personen, die Patente auf dem elektronischen Weg erwerben, haben mittels Selbstdeklaration zu bestätigen, dass die Voraussetzungen gemäss Art. 7 ff. erfüllt sind.
 
-Gäste, gegen die ein Ausschlussgrund gemäss Art. 9 vorliegt, dürfen
-das Gäste-Zusatzpatent nicht nutzen.
-4
+<sup>3</sup> Die Erwerberinnen und Erwerber sind auf die Pflicht zur Selbstdeklaration und die möglichen strafrechtlichen Folgen gemäss Art. 51 aufmerksam zu machen.
 
-Art. 16
+###### Art. 22 Patentgebühr
 
-d) Jugendpatent
+<sup>1</sup> Der Regierungsrat legt die Höhe der Patentgebühr in einer Verordnung fest. Bei der Gebührenfestlegung berücksichtigt er insbesondere die Patentart und die Aufwendungen des Kantons für die Bewirtschaftung des Vierwaldstättersees.
 
-Zur Ausübung der Angelfischerei auf dem See und vom Ufer aus werden an Personen, die noch nicht 18 Jahre alt sind, Jahrespatente für
-das laufende Kalenderjahr abgegeben.
-1
+<sup>2</sup> Der Regierungsrat kann für Personen mit Wohnsitz im Kanton Nidwalden tiefere Patentgebühren vorsehen.
 
-Art. 17
+<sup>3</sup> Die Patentgebühren fallen in die Staatskasse; vorbehalten bleiben Entschädigungen für den Aufwand beim Ausstellen von Patenten durch Dritte gemäss Art. 20 Abs. 2.
 
-e) Uferpatent
+<sup>4</sup> Eine Rückvergütung der Patentgebühren erfolgt nur, wenn vor Beginn der Patentdauer darum nachgesucht wird und die Patentdauer mindestens einen Monat beträgt.
 
-1
+<sup>5</sup> Bei einem Widerruf des Fischereipatents nach Beginn der Patentdauer sind die vollständigen Patentgebühren zu leisten.
 
-Das Uferpatent berechtigt zur Angelfischerei vom Ufer aus.
+## 2.3 Pacht
 
-2
+###### Art. 23 Pachtkreise
 
-Es werden nur Jahrespatente für ein Kalenderjahr abgegeben.
+<sup>1</sup> Die Abgrenzung der Pachtkreise ist durch die Direktion nach fischereiwirtschaftlichen Gesichtspunkten vorzunehmen.
 
-Art. 18
+<sup>2</sup> Die Direktion kann bestimmte Gewässer für die Aufzucht von Fischen von der Verpachtung ausnehmen.
 
-3. Patent für Krebsfang
+<sup>3</sup> Sie setzt mit der Abgrenzung der Pachtkreise fest:
 
-Für den Krebsfang kann das Amt eine beschränkte Zahl von Jahrespatenten für das laufende Kalenderjahr abgeben.
-1
+- 1. den Wert des Pachtkreises; er richtet sich insbesondere nach Massgabe der Fläche beziehungsweise Länge, des Zustandes sowie der geografischen Lage des Pachtgewässers;
+- 2. die im Pachtkreis höchstens zugelassene Anzahl Fischereikarten.
 
-Der Regierungsrat kann den Krebsfang in einer Verordnung ganz oder
-teilweise verbieten.
-2
+###### Art. 24 Verpachtung 1. Dauer
 
-5
+<sup>1</sup> Eine Pacht dauert höchstens acht Jahre.
 
-842.1
-Art. 19
+###### Art. 25 2. Pächterinnen und Pächter
 
-Begleitung durch Minderjährige
+<sup>1</sup> Zur Pacht sind natürliche Personen und Vereine mit einem fischereirechtlichen Zweck zugelassen.
 
-Inhaberinnen und Inhaber eines Angelfischerei- oder Uferpatents sind
-berechtigt, zwei Minderjährige unter 14 Jahren zum Fischfang mitzunehmen und unter Anleitung und Aufsicht fischen zu lassen.
-1
+<sup>2</sup> Jede natürliche Person oder jeder Verein darf höchstens eine Pacht erwerben.
 
-Inhaberinnen und Inhaber von Gäste-Zusatzpatenten dürfen insgesamt höchstens zwei Personen fischen lassen, wovon mindestens eine
-Person unter 14 Jahren sein muss.
-2
+<sup>3</sup> Unterpacht ist nicht gestattet.
 
-Art. 20
+###### Art. 26 3. Versteigerung
 
-Ausstellen des Patentes
-1. Grundsatz
+<sup>1</sup> Die Verpachtung erfolgt aufgrund einer öffentlichen Versteigerung.
 
-Die Fischereipatente werden durch das Amt erteilt; vorbehalten bleibt
-der elektronische Erwerb gemäss Art. 21.
-1
+<sup>2</sup> Der Regierungsrat legt die Verfahrensvorschriften und die Versteigerungsbedingungen in einer Verordnung fest.
 
-Das Amt kann das Ausstellen von Monats-, Wochen- oder Tagespatenten in einem Vertrag an Dritte übertragen. Im Vertrag ist die Entschädigung für den Aufwand zu regeln.
-2
+###### Art. 27 4. Pachtvertrag
 
-Der Antrag um Erteilung eines Patents gilt als Bestätigung, dass kein
-Ausschliessungsgrund gemäss Art. 9 vorliegt.
-3
+<sup>1</sup> Die Direktion schliesst die Pachtverträge mit den Pächterinnen und Pächtern ab.
 
-Art. 21
+###### Art. 28 Pflichten der Pächterinnen und Pächter
 
-2. elektronischer Erwerb
+<sup>1</sup> Der Pachtzins ist für das entsprechende Kalenderjahr binnen 30 Tagen nach erfolgter Rechnungsstellung zu entrichten.
 
-Das Amt kann den Erwerb von Patenten auf dem elektronischen Weg
-ermöglichen.
-1
+<sup>2</sup> Fischbesatz ist nur unter Einhaltung der Vorgaben des Amtes zulässig. Das Amt kann Pächterinnen und Pächter verpflichten, eine bestimmte Anzahl von Fischen in das gepachtete Gewässer einzusetzen.
 
-Personen, die Patente auf dem elektronischen Weg erwerben, haben
-mittels Selbstdeklaration zu bestätigen, dass die Voraussetzungen gemäss Art. 7 ff. erfüllt sind.
-2
+<sup>3</sup> Pächterinnen und Pächter dürfen im Pachtgewässer nur Personen mit einer Fischereikarte zur Fischerei zulassen.
 
-Die Erwerberinnen und Erwerber sind auf die Pflicht zur Selbstdeklaration und die möglichen strafrechtlichen Folgen gemäss Art. 51 aufmerksam zu machen.
-3
+###### Art. 29 Fischereikarten 1. allgemein
 
-Art. 22
+<sup>1</sup> Zur Ausübung der Fischerei wird eine persönliche Fischereikarte benötigt.
 
-Patentgebühr
+<sup>2</sup> Der Erwerb von Fischereikarten in mehreren Pachtkreisen ist zulässig.
 
-Der Regierungsrat legt die Höhe der Patentgebühr in einer Verordnung
-fest. Bei der Gebührenfestlegung berücksichtigt er insbesondere die Patentart und die Aufwendungen des Kantons für die Bewirtschaftung des
-Vierwaldstättersees.
-1
+<sup>3</sup> Pächterinnen und Pächter haben die persönlichen Fischereikarten beim Amt zu beantragen und geben diese den Berechtigten ab.
 
-Der Regierungsrat kann für Personen mit Wohnsitz im Kanton Nidwalden tiefere Patentgebühren vorsehen.
-2
+<sup>4</sup> Die Abgabe von Fischereikarten ist nur an Personen zulässig, die über einen Sachkunde-Nachweis verfügen und gegen die kein Ausschlussgrund gemäss Art. 9 vorliegt.
 
-Die Patentgebühren fallen in die Staatskasse; vorbehalten bleiben Entschädigungen für den Aufwand beim Ausstellen von Patenten durch
-Dritte gemäss Art. 20 Abs. 2.
-3
+###### Art. 30 2. Geltungsdauer, Gebühr
 
-6
+<sup>1</sup> Fischereikarten werden für die Dauer eines Kalenderjahres ausgestellt.
 
-842.1
-Eine Rückvergütung der Patentgebühren erfolgt nur, wenn vor Beginn
-der Patentdauer darum nachgesucht wird und die Patentdauer mindestens einen Monat beträgt.
-4
+<sup>2</sup> Der Regierungsrat legt die Höhe der Gebühren für die Fischereikarte in einer Verordnung fest. Die Pächterinnen und Pächter bestimmen den Abgabepreis.
 
-Bei einem Widerruf des Fischereipatents nach Beginn der Patentdauer
-sind die vollständigen Patentgebühren zu leisten.
-5
+###### Art. 31 3. Entzug
 
-2.3 Pacht
-Art. 23
+<sup>1</sup> Das Amt hat die Fischereikarte mit sofortiger Wirkung zu entziehen, wenn die Inhaberin oder der Inhaber wegen Widerhandlungen gegen Fischereivorschriften mit einer Busse von mehr als Fr. 300.- bestraft wird.
 
-Pachtkreise
+<sup>2</sup> Beschwerden gegen den Entzug haben keine aufschiebende Wirkung.
 
-Die Abgrenzung der Pachtkreise ist durch die Direktion nach fischereiwirtschaftlichen Gesichtspunkten vorzunehmen.
-1
+###### Art. 32 Beendigung der Pacht 1. Erlöschen, Entzug
 
-Die Direktion kann bestimmte Gewässer für die Aufzucht von Fischen
-von der Verpachtung ausnehmen.
-2
+<sup>1</sup> Die Pacht erlischt bei Tod oder Konkurs der Pächterin oder des Pächters.
 
-Sie setzt mit der Abgrenzung der Pachtkreise fest:
-1.
-den Wert des Pachtkreises; er richtet sich insbesondere nach
-Massgabe der Fläche beziehungsweise Länge, des Zustandes
-sowie der geografischen Lage des Pachtgewässers;
-2.
-die im Pachtkreis höchstens zugelassene Anzahl Fischereikarten.
-3
+<sup>2</sup> Bei wesentlichen Pflichtverletzungen kann die Direktion die Pacht entziehen. Als wesentliche Pflichtverletzungen gilt insbesondere die Nichtbezahlung des Pachtzinses nach zweimaliger Mahnung. Die Pächterinnen und Pächter sind für die nächste Pachtperiode von der Pacht ausgeschlossen.
 
-Art. 24
-1
+<sup>3</sup> Der Pachtzins für das begonnene Pachtjahr wird nicht zurückbezahlt.
 
-Verpachtung
-1. Dauer
+<sup>4</sup> Beim Tod oder Konkurs der Pächterin oder des Pächters oder bei Vereinsauflösung behalten die Fischereikarten ihre Gültigkeit.
 
-Eine Pacht dauert höchstens acht Jahre.
+###### Art. 33 2. Kündigung
 
-Art. 25
+<sup>1</sup> Pächterinnen und Pächter können Pachtverträge während der Pachtdauer unter Einhaltung einer Kündigungsfrist von sechs Monaten auf Jahresende kündigen. Sie sind für die nächste Pachtperiode für diesen Pachtkreis von der Pacht ausgeschlossen.
 
-2. Pächterinnen und Pächter
+<sup>2</sup> Die Direktion kann Pachtverträge unter Einhaltung einer Kündigungsfrist von sechs Monaten auf Jahresende kündigen, wenn dies aus überwiegenden öffentlichen Interessen, insbesondere Hochwasserschutz, erforderlich ist. Die Pächterinnen und Pächter haben Anspruch auf eine angemessene Entschädigung, wenn getätigte Investitionen infolge der Kündigung nicht amortisiert werden können.
 
-Zur Pacht sind natürliche Personen und Vereine mit einem fischereirechtlichen Zweck zugelassen.
-1
+###### Art. 34 Änderung des Pachtvertrages, Übertragung der Pacht
 
-Jede natürliche Person oder jeder Verein darf höchstens eine Pacht
-erwerben.
-2
+<sup>1</sup> Es besteht kein Anspruch auf Änderung des Pachtvertrages bei Einwirkungen auf das Fischereigewässer durch Dritte oder höhere Gewalt.
 
-3
+<sup>2</sup> Die Pacht kann mit Zustimmung der Direktion auf eine andere Person übertragen werden, sofern dies keine Umgehung der Versteigerungsbedingungen darstellt.
 
-Unterpacht ist nicht gestattet.
+# 3 Ausübung der Fischerei
 
-Art. 26
-1
+###### Art. 35 Fanggeräte, Fangmethoden
 
-3. Versteigerung
+<sup>1</sup> Die Ausführungsbestimmungen zur Vereinbarung über die Fischerei im Vierwaldstättersee[^6] regeln die zugelassenen Fanggeräte und Fangmethoden.
 
-Die Verpachtung erfolgt aufgrund einer öffentlichen Versteigerung.
+<sup>2</sup> Für die Pachtgewässer legt der Regierungsrat die zugelassenen Fanggeräte und Fangmethoden in einer Verordnung fest.
 
-Der Regierungsrat legt die Verfahrensvorschriften und die Versteigerungsbedingungen in einer Verordnung fest.
-2
+###### Art. 36 Schonzeit, Fangmindestmasse
 
-7
+<sup>1</sup> Für die Fischerei im Vierwaldstättersee sind die Ausführungsbestimmungen zur Vereinbarung über die Fischerei im Vierwaldstättersee[^7] anwendbar.
 
-842.1
-Art. 27
+<sup>2</sup> Für die Pachtgewässer legt der Regierungsrat die Schonzeiten und die Fangmindestmasse in einer Verordnung fest.
 
-4. Pachtvertrag
+###### Art. 37 Fangstatistik 1. Pflicht
 
-Die Direktion schliesst die Pachtverträge mit den Pächterinnen und
-Pächtern ab.
-1
+<sup>1</sup> Alle Inhaberinnen und Inhaber eines Fischereipatentes oder einer Fischereikarte sind verpflichtet, eine Fangstatistik zu führen. Ausgenommen sind Tagespatente.
 
-Art. 28
+###### Art. 38 2. Verfahren
 
-Pflichten der Pächterinnen und Pächter
+<sup>1</sup> Die Fangstatistik ist auf dem durch das Amt zur Verfügung gestellten amtlichen Formular auszuweisen und einzureichen.
 
-Der Pachtzins ist für das entsprechende Kalenderjahr binnen 30 Tagen nach erfolgter Rechnungsstellung zu entrichten.
-1
+<sup>2</sup> Die Fangstatistik über das abgelaufene Jahr ist spätestens bis am 31. Januar unaufgefordert beim Amt einzureichen. Das Amt hat die Säumigen zu mahnen.
 
-Fischbesatz ist nur unter Einhaltung der Vorgaben des Amtes zulässig.
-Das Amt kann Pächterinnen und Pächter verpflichten, eine bestimmte
-Anzahl von Fischen in das gepachtete Gewässer einzusetzen.
-2
+<sup>3</sup> Wird die Statistik bis Ende Februar nicht eingereicht, ist ungeachtet der Mahnung gemäss Abs. 2 eine Verzugsgebühr von Fr. 100.- fällig.
 
-Pächterinnen und Pächter dürfen im Pachtgewässer nur Personen mit
-einer Fischereikarte zur Fischerei zulassen.
-3
+<sup>4</sup> Wird die Fangstatistik nach erfolgter Mahnung nicht bis am 30. April eingereicht, richten sich die Rechtsfolgen nach Art. 9 Abs. 2 beziehungsweise Art. 10.
 
-Art. 29
+###### Art. 39 Sonderfänge
 
-Fischereikarten
-1. allgemein
+<sup>1</sup> Zur Gewinnung von Fortpflanzungsprodukten kann das Amt den Fang von Fischen während der Schonzeit in Patent- und Pachtkreisen bewilligen oder anordnen (Laichfischfang).
 
-Zur Ausübung der Fischerei wird eine persönliche Fischereikarte benötigt.
-1
+<sup>2</sup> Die Pächterinnen und Pächter sind verpflichtet, die Ausübung des Laichfischfangs durch das Amt zu dulden.
 
-2
+<sup>3</sup> Der Regierungsrat regelt in einer Verordnung insbesondere die Bewilligung von Sonderfängen und die Ablieferung der Fortpflanzungsprodukte.
 
-Der Erwerb von Fischereikarten in mehreren Pachtkreisen ist zulässig.
+###### Art. 40 Uferbegehungsrecht, Privateigentum, Haftung
 
-Pächterinnen und Pächter haben die persönlichen Fischereikarten
-beim Amt zu beantragen und geben diese den Berechtigten ab.
-3
+<sup>1</sup> Das Betreten von privaten Grundstücken zur Ausübung der Fischerei ist nur mit Erlaubnis der Grundeigentümerschaft gestattet. Das Betreten von Wäldern und Alpen zur Ausübung der Fischerei ist gestattet.
 
-Die Abgabe von Fischereikarten ist nur an Personen zulässig, die über
-einen Sachkunde-Nachweis verfügen und gegen die kein Ausschlussgrund gemäss Art. 9 vorliegt.
-4
+<sup>2</sup> Die Fischerei ist so auszuüben, dass das Privateigentum nicht beeinträchtigt wird.
 
-Art. 30
+<sup>3</sup> Die Patentinhaberinnen und –inhaber sowie Pächterinnen und Pächter sind für Schäden, die sie, ihre Gehilfen, die Gäste oder die Inhaberinnen und Inhaber von Fischereikarten bei der Ausübung des Fischfangs verursachen, gegenüber den Geschädigten haftbar. Der Kanton ist nicht haftpflichtig.
 
-2. Geltungsdauer, Gebühr
+# 4 Schutz des Fischbestandes
 
-Fischereikarten werden für die Dauer eines Kalenderjahres ausgestellt.
-1
+###### Art. 41 Schadenfälle
 
-Der Regierungsrat legt die Höhe der Gebühren für die Fischereikarte
-in einer Verordnung fest. Die Pächterinnen und Pächter bestimmen den
-Abgabepreis.
-2
+<sup>1</sup> Die Fischereiberechtigten und die Aufsichtsorgane sind verpflichtet, Schäden, die am Fischbestand eintreten oder einzutreten drohen, unverzüglich dem Amt zu melden.
 
-Art. 31
+<sup>2</sup> Das Amt ordnet die zur Behebung oder Abwehr des Schadens erforderlichen Vorkehren an.
 
-3. Entzug
+###### Art. 42 Bestandeskontrollen
 
-Das Amt hat die Fischereikarte mit sofortiger Wirkung zu entziehen,
-wenn die Inhaberin oder der Inhaber wegen Widerhandlungen gegen Fischereivorschriften mit einer Busse von mehr als Fr. 300.- bestraft wird.
-1
+<sup>1</sup> Das Amt kann im Bedarfsfall zu fischereiwirtschaftlichen und wissenschaftlichen Zwecken Bestandeskontrollen durchführen.
 
-2
+<sup>2</sup> Die Pächterinnen und Pächter haben die damit zusammenhängenden Vorkehren ohne Entschädigung zu dulden.
 
-8
+###### Art. 43 Fischschongebiete
 
-Beschwerden gegen den Entzug haben keine aufschiebende Wirkung.
+<sup>1</sup> Der Regierungsrat kann Schongebiete ausscheiden, wo der Schutz der Fisch- und Krebsbestände dies erfordert und nicht bereits durch andere Massnahmen sichergestellt ist.
 
-842.1
-Art. 32
+<sup>2</sup> Das Verfahren richtet sich sinngemäss nach Art. 14 des Naturschutzgesetzes (NSchG)[^8].
 
-Beendigung der Pacht
-1. Erlöschen, Entzug
+###### Art. 44 Fischzucht 1. allgemein
 
-Die Pacht erlischt bei Tod oder Konkurs der Pächterin oder des Pächters.
-1
+<sup>1</sup> Anlagen, die der Fortpflanzung von Fischen dienen, unterstehen der Aufsicht des Amtes; dieses kann verbindliche Weisungen erteilen.
 
-Bei wesentlichen Pflichtverletzungen kann die Direktion die Pacht entziehen. Als wesentliche Pflichtverletzungen gilt insbesondere die Nichtbezahlung des Pachtzinses nach zweimaliger Mahnung. Die Pächterinnen und Pächter sind für die nächste Pachtperiode von der Pacht ausgeschlossen.
-2
+###### Art. 45 2. kantonale Fischbrutanstalt
 
-3
+<sup>1</sup> Der Kanton unterhält eine Fischbrutanstalt.
 
-Der Pachtzins für das begonnene Pachtjahr wird nicht zurückbezahlt.
+<sup>2</sup> Das Brut- und Zuchtmaterial der kantonalen Fischbrutanstalt ist nach Massgabe der Bedürfnisse für die Fischereigewässer des Kantons zu verwenden.
 
-Beim Tod oder Konkurs der Pächterin oder des Pächters oder bei Vereinsauflösung behalten die Fischereikarten ihre Gültigkeit.
-4
+<sup>3</sup> Pächterinnen und Pächter sind verpflichtet, die in ihren Pachtkreisen einzusetzenden Fische von der kantonalen Fischbrutanstalt zu beziehen, sofern diese die erforderlichen Fische anbietet.
 
-Art. 33
+# 5 Organisation und Aufsicht
 
-2. Kündigung
+###### Art. 46 Zuständigkeit
 
-Pächterinnen und Pächter können Pachtverträge während der Pachtdauer unter Einhaltung einer Kündigungsfrist von sechs Monaten auf
-Jahresende kündigen. Sie sind für die nächste Pachtperiode für diesen
-Pachtkreis von der Pacht ausgeschlossen.
-1
+<sup>1</sup> Der Regierungsrat legt die Zuständigkeiten in einer Verordnung fest.
 
-Die Direktion kann Pachtverträge unter Einhaltung einer Kündigungsfrist von sechs Monaten auf Jahresende kündigen, wenn dies aus überwiegenden öffentlichen Interessen, insbesondere Hochwasserschutz,
-erforderlich ist. Die Pächterinnen und Pächter haben Anspruch auf eine
-angemessene Entschädigung, wenn getätigte Investitionen infolge der
-Kündigung nicht amortisiert werden können.
-2
+###### Art. 47 Fischereikommission
 
-Art. 34
+<sup>1</sup> Der Regierungsrat wählt auf die verfassungsmässige Amtsdauer eine aus fünf Mitgliedern bestehende Fischereikommission und aus deren Mitte das Präsidium. Die verschiedenen an der Fischerei interessierten Kreise sind angemessen zu berücksichtigen.
 
-Änderung des Pachtvertrages, Übertragung der Pacht
+<sup>2</sup> Die Fischereikommission unterstützt und berät die für die Fischerei zuständigen Instanzen bei Fischereifragen.
 
-Es besteht kein Anspruch auf Änderung des Pachtvertrages bei
-Einwirkungen auf das Fischereigewässer durch Dritte oder höhere
-Gewalt.
-1
+###### Art. 48 Aufsicht 1. Aufsichtsorgane
 
-Die Pacht kann mit Zustimmung der Direktion auf eine andere Person
-übertragen werden, sofern dies keine Umgehung der Versteigerungsbedingungen darstellt.
-2
+<sup>1</sup> Für die Verhütung, Feststellung und Anzeige von Widerhandlungen gegen die Gesetzgebung über die Fischerei sind die Aufsichtsorgane zuständig.
 
-9
+<sup>2</sup> Der Regierungsrat legt diese in einer Verordnung fest.
 
-842.1
-3 Ausübung der Fischerei
-Art. 35
+###### Art. 49 2. Kontrollrecht
 
-Fanggeräte, Fangmethoden
+<sup>1</sup> Die Fischerinnen und Fischer sind verpflichtet, beim Fischfang den Ausweis über ihre Fischereiberechtigung (Patent, Fischereikarte, Gehilfenkarte, Identitätsnachweis) und den Sachkunde-Nachweis auf sich zu tragen.
 
-Die Ausführungsbestimmungen zur Vereinbarung über die Fischerei
-im Vierwaldstättersee6) regeln die zugelassenen Fanggeräte und Fangmethoden.
-1
+<sup>2</sup> Auf Verlangen der Aufsichtsorgane sind die Ausweise, der Sachkunde-Nachweis sowie Fischereigerätschaften und die gefangenen Fische vorzuweisen. Taschen, Behälter, Boote, Fahrzeuge und dergleichen sind zur Durchsuchung freizugeben.
 
-Für die Pachtgewässer legt der Regierungsrat die zugelassenen Fanggeräte und Fangmethoden in einer Verordnung fest.
-2
+###### Art. 50 3. Beschlagnahme
 
-Art. 36
+<sup>1</sup> Der Beschlagnahme durch die Aufsichtsorgane unterliegen:
 
-Schonzeit, Fangmindestmasse
+- 1. unerlaubterweise gefangene Fische und andere nutzbare Wassertiere;
+- 2. verbotene oder in verbotener Weise betätigte Fischereigeräte.
 
-Für die Fischerei im Vierwaldstättersee sind die Ausführungsbestimmungen zur Vereinbarung über die Fischerei im Vierwaldstättersee 7) anwendbar.
-1
+<sup>2</sup> Unerlaubterweise gefangene Fische und andere nutzbare Wassertiere sind grundsätzlich zugunsten der Staatskasse zu verwerten. Das Amt stellt sie den Pächterinnen und Pächtern zur Verfügung, wenn diese kein Verschulden trifft.
 
-Für die Pachtgewässer legt der Regierungsrat die Schonzeiten und die
-Fangmindestmasse in einer Verordnung fest.
-2
+<sup>3</sup> Verbotene Fischereigeräte sind ohne Rücksicht auf die Strafbarkeit einer bestimmten Person einzuziehen.
 
-Art. 37
+# 6 Strafbestimmungen
 
-Fangstatistik
-1. Pflicht
+###### Art. 51 Strafbarkeit
 
-Alle Inhaberinnen und Inhaber eines Fischereipatentes oder einer Fischereikarte sind verpflichtet, eine Fangstatistik zu führen. Ausgenommen sind Tagespatente.
-1
+<sup>1</sup> Widerhandlungen gegen Bestimmungen dieses Gesetzes und gestützt darauf erlassene Ausführungsbestimmungen oder Verfügungen werden mit Busse bestraft.
 
-Art. 38
+<sup>2</sup> Strafbar macht sich insbesondere, wer:
 
-2. Verfahren
+- 1. ohne ausreichende Berechtigung den Fang von Fischen oder anderen nutzbaren Wassertieren (Fischfang) ausübt (Art. 6);
+- 2. den Fischfang mit einem fremden Patent ausübt (Art. 11 Abs. 2);
+- 3. als Inhaberin oder Inhaber eines Gewerbepatents den Fischfang mit mehr als zwei Gehilfen ausübt (Art. 12 Abs. 2);
+- 4. als Inhaberin oder Inhaber eines Gewerbepatents den Fischfang mit Gehilfen unter 15 Jahren ausübt oder die Gehilfen nicht begleitet (Art. 12 Abs. 3);
+- 5. als Benutzerin oder Benutzer eines Gäste-Zusatzpatents die Voraussetzungen gemäss Art. 9 nicht erfüllt (Art. 15 Abs. 4);
+- 6. mehr als ein Gast mit dem Gäste-Zusatzpatent fischen lässt (Art. 15 Abs. 4);
+- 7. Krebse ohne Bewilligung fängt (Art. 18);
+- 8. gegen die Krebsfangbewilligung verstösst (Art. 18);
+- 9. als Inhaberin oder Inhaber eines Angelfischerei- oder Uferpatents mehr als zwei Minderjährige in seiner Begleitung fischen lässt (Art. 19);
+- 10. beim Antrag um Erteilung eines Patentes falsche Angaben macht (Art. 20);
+- 11. bei der Selbstdeklaration beim elektronischen Erwerb eines Patents falsche oder unvollständige Angaben macht (Art. 21);
+- 12. für ein Pachtgewässer einer anderen Person eine Unterpacht ein-räumt (Art. 25 Abs. 3);
+- 13. bei der Anmeldung zur Versteigerung eines Pachtgewässers falsche Angaben macht (Art. 25 f.);
+- 14. in Pachtgewässer beim Fischbesatz die Vorgaben des Amtes nicht einhält (Art. 28);
+- 15. den Fischfang ohne oder mit einer fremden Fischereikarte ausübt (Art. 29[^9]);
+- 16. eine Pacht ohne Zustimmung der Direktion einer anderen Person überträgt (Art. 34);
+- 17. den Fischfang mit unerlaubten Fangmethoden oder Fanggeräten ausübt (Art. 35);
+- 18. gegen das Verbot zur Nachtfischerei im Vierwaldstättersee verstösst (Art. 35 Abs. 1);
+- 19. beim Fischfang gegen die Schonzeiten oder die Fangmindestmasse verstösst (Art. 36);
+- 20. den Laichfischfang ohne Bewilligung ausübt (Art. 39);
+- 21. beim Laichfischfang gegen die Bewilligung verstösst (Art. 39);
+- 22. die Meldepflicht bei eingetretenen oder drohenden Schäden am Fischbestand vorsätzlich verletzt (Art. 41);
+- 23. beim Fischfang die vorgeschriebenen Ausweise für die Fischerei nicht mitführt (Art. 49).
 
-Die Fangstatistik ist auf dem durch das Amt zur Verfügung gestellten
-amtlichen Formular auszuweisen und einzureichen.
-1
+###### Art. 52 Verantwortlichkeit des Unternehmens
 
-Die Fangstatistik über das abgelaufene Jahr ist spätestens bis am 31.
-Januar unaufgefordert beim Amt einzureichen. Das Amt hat die Säumigen zu mahnen.
-2
+<sup>1</sup> Anstelle einer juristischen Person, einer Kollektiv- oder Kommanditgesellschaft sind die natürlichen Personen strafbar, die für sie gehandelt haben oder hätten handeln sollen.
 
-Wird die Statistik bis Ende Februar nicht eingereicht, ist ungeachtet
-der Mahnung gemäss Abs. 2 eine Verzugsgebühr von Fr. 100.- fällig.
-3
+<sup>2</sup> Können diese nicht festgestellt werden, wird die juristische Person oder die Gesellschaft zur Bezahlung der Busse verurteilt.
 
-Wird die Fangstatistik nach erfolgter Mahnung nicht bis am 30. April
-eingereicht, richten sich die Rechtsfolgen nach Art. 9 Abs. 2 beziehungsweise Art. 10.
-4
+###### Art. 53 Verjährung
 
-6)
-7)
+<sup>1</sup> Die Strafverfolgung verjährt fünf Jahre nach der letzten strafbaren Handlung.
 
-NG 842.21
-NG 842.21
+###### Art. 54 Anzeigepflicht
 
-10
+<sup>1</sup> Die Vollzugsinstanzen sind zur Strafanzeige verpflichtet, sofern kein Übertretungstatbestand betroffen ist. \*
 
-842.1
-Art. 39
+###### Art. 55 Mitteilungspflicht, Mitwirkungsrecht
 
-Sonderfänge
+<sup>1</sup> Polizeirapporte sowie rechtskräftige Erledigungsverfügungen, Strafbefehle und Urteile der Strafinstanzen, die sich auf diese Gesetzgebung stützen, sind dem Amt mitzuteilen.
 
-Zur Gewinnung von Fortpflanzungsprodukten kann das Amt den Fang
-von Fischen während der Schonzeit in Patent- und Pachtkreisen bewilligen oder anordnen (Laichfischfang).
-1
+<sup>2</sup> Die Vollzugsinstanzen können im Strafverfahren Parteirechte ausüben.
 
-Die Pächterinnen und Pächter sind verpflichtet, die Ausübung des
-Laichfischfangs durch das Amt zu dulden.
-2
+###### Art. 56 \* …
 
-Der Regierungsrat regelt in einer Verordnung insbesondere die Bewilligung von Sonderfängen und die Ablieferung der Fortpflanzungsprodukte.
-3
+# 7 Vollzugs- und Übergangsbestimmungen
 
-Art. 40
+###### Art. 57 Vollzug
 
-Uferbegehungsrecht, Privateigentum, Haftung
+<sup>1</sup> Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes erforderlichen Bestimmungen in einer Verordnung.
 
-Das Betreten von privaten Grundstücken zur Ausübung der Fischerei
-ist nur mit Erlaubnis der Grundeigentümerschaft gestattet. Das Betreten
-von Wäldern und Alpen zur Ausübung der Fischerei ist gestattet.
-1
+###### Art. 58 Übergangsbestimmung 1. frühere Widerhandlungen gegen Fischereivorschriften
 
-Die Fischerei ist so auszuüben, dass das Privateigentum nicht beeinträchtigt wird.
-2
+<sup>1</sup> Für den Ausschluss von Patent oder Pacht gemäss Art. 9 sind Widerhandlungen gegen Fischereivorschriften, die vor Inkrafttreten dieses Gesetzes verübt worden sind und unter altem Recht nicht zum Ausschluss geführt haben, nicht zu berücksichtigen.
 
-Die Patentinhaberinnen und –inhaber sowie Pächterinnen und Pächter
-sind für Schäden, die sie, ihre Gehilfen, die Gäste oder die Inhaberinnen
-und Inhaber von Fischereikarten bei der Ausübung des Fischfangs verursachen, gegenüber den Geschädigten haftbar. Der Kanton ist nicht
-haftpflichtig.
-3
+###### Art. 59 2. bestehende Pachtverträge
 
-4 Schutz des Fischbestandes
-Art. 41
+<sup>1</sup> Die beim Inkrafttreten dieser Verordnung bestehenden Pachtverträge bleiben bis zum nächstmöglichen Ablauf der vertragsmässigen Dauer in Kraft; eine stillschweigende Erneuerung ist nicht möglich.
 
-Schadenfälle
+<sup>2</sup> Die Direktion kann für Pachtgewässer, die auf das Jahr des Inkrafttretens dieses Gesetzes neu ausgeschrieben werden müssten:
 
-Die Fischereiberechtigten und die Aufsichtsorgane sind verpflichtet,
-Schäden, die am Fischbestand eintreten oder einzutreten drohen, unverzüglich dem Amt zu melden.
-1
-
-Das Amt ordnet die zur Behebung oder Abwehr des Schadens erforderlichen Vorkehren an.
-2
-
-Art. 42
-
-Bestandeskontrollen
-
-Das Amt kann im Bedarfsfall zu fischereiwirtschaftlichen und wissenschaftlichen Zwecken Bestandeskontrollen durchführen.
-1
-
-Die Pächterinnen und Pächter haben die damit zusammenhängenden
-Vorkehren ohne Entschädigung zu dulden.
-2
-
-11
-
-842.1
-Art. 43
-
-Fischschongebiete
-
-Der Regierungsrat kann Schongebiete ausscheiden, wo der Schutz
-der Fisch- und Krebsbestände dies erfordert und nicht bereits durch
-andere Massnahmen sichergestellt ist.
-1
-
-Das Verfahren richtet sich sinngemäss nach Art. 14 des Naturschutzgesetzes (NSchG)8).
-2
-
-Art. 44
-
-Fischzucht
-1. allgemein
-
-Anlagen, die der Fortpflanzung von Fischen dienen, unterstehen der
-Aufsicht des Amtes; dieses kann verbindliche Weisungen erteilen.
-1
-
-Art. 45
-1
-
-2. kantonale Fischbrutanstalt
-
-Der Kanton unterhält eine Fischbrutanstalt.
-
-Das Brut- und Zuchtmaterial der kantonalen Fischbrutanstalt ist nach
-Massgabe der Bedürfnisse für die Fischereigewässer des Kantons zu
-verwenden.
-2
-
-Pächterinnen und Pächter sind verpflichtet, die in ihren Pachtkreisen
-einzusetzenden Fische von der kantonalen Fischbrutanstalt zu beziehen, sofern diese die erforderlichen Fische anbietet.
-3
-
-5 Organisation und Aufsicht
-Art. 46
-1
-
-Zuständigkeit
-
-Der Regierungsrat legt die Zuständigkeiten in einer Verordnung fest.
-
-Art. 47
-
-Fischereikommission
-
-Der Regierungsrat wählt auf die verfassungsmässige Amtsdauer eine
-aus fünf Mitgliedern bestehende Fischereikommission und aus deren
-Mitte das Präsidium. Die verschiedenen an der Fischerei interessierten
-Kreise sind angemessen zu berücksichtigen.
-1
-
-Die Fischereikommission unterstützt und berät die für die Fischerei zuständigen Instanzen bei Fischereifragen.
-2
-
-8)
-
-NG 331.1
-
-12
-
-842.1
-Art. 48
-
-Aufsicht
-1. Aufsichtsorgane
-
-Für die Verhütung, Feststellung und Anzeige von Widerhandlungen
-gegen die Gesetzgebung über die Fischerei sind die Aufsichtsorgane
-zuständig.
-1
-
-2
-
-Der Regierungsrat legt diese in einer Verordnung fest.
-
-Art. 49
-
-2. Kontrollrecht
-
-Die Fischerinnen und Fischer sind verpflichtet, beim Fischfang den
-Ausweis über ihre Fischereiberechtigung (Patent, Fischereikarte, Gehilfenkarte, Identitätsnachweis) und den Sachkunde-Nachweis auf sich zu
-tragen.
-1
-
-Auf Verlangen der Aufsichtsorgane sind die Ausweise, der SachkundeNachweis sowie Fischereigerätschaften und die gefangenen Fische vorzuweisen. Taschen, Behälter, Boote, Fahrzeuge und dergleichen sind
-zur Durchsuchung freizugeben.
-2
-
-Art. 50
-
-3. Beschlagnahme
-
-Der Beschlagnahme durch die Aufsichtsorgane unterliegen:
-1.
-unerlaubterweise gefangene Fische und andere nutzbare
-Wassertiere;
-2.
-verbotene oder in verbotener Weise betätigte Fischereigeräte.
-1
-
-Unerlaubterweise gefangene Fische und andere nutzbare Wassertiere
-sind grundsätzlich zugunsten der Staatskasse zu verwerten. Das Amt
-stellt sie den Pächterinnen und Pächtern zur Verfügung, wenn diese
-kein Verschulden trifft.
-2
-
-Verbotene Fischereigeräte sind ohne Rücksicht auf die Strafbarkeit einer bestimmten Person einzuziehen.
-3
-
-6 Strafbestimmungen
-Art. 51
-
-Strafbarkeit
-
-Widerhandlungen gegen Bestimmungen dieses Gesetzes und gestützt
-darauf erlassene Ausführungsbestimmungen oder Verfügungen werden
-mit Busse bestraft.
-1
-
-13
-
-842.1
-Strafbar macht sich insbesondere, wer:
-1.
-ohne ausreichende Berechtigung den Fang von Fischen oder
-anderen nutzbaren Wassertieren (Fischfang) ausübt (Art. 6);
-2.
-den Fischfang mit einem fremden Patent ausübt (Art. 11 Abs. 2);
-3.
-als Inhaberin oder Inhaber eines Gewerbepatents den Fischfang
-mit mehr als zwei Gehilfen ausübt (Art. 12 Abs. 2);
-4.
-als Inhaberin oder Inhaber eines Gewerbepatents den Fischfang
-mit Gehilfen unter 15 Jahren ausübt oder die Gehilfen nicht begleitet (Art. 12 Abs. 3);
-5.
-als Benutzerin oder Benutzer eines Gäste-Zusatzpatents die Voraussetzungen gemäss Art. 9 nicht erfüllt (Art. 15 Abs. 4);
-6.
-mehr als ein Gast mit dem Gäste-Zusatzpatent fischen lässt (Art.
-15 Abs. 4);
-7.
-Krebse ohne Bewilligung fängt (Art. 18);
-8.
-gegen die Krebsfangbewilligung verstösst (Art. 18);
-9.
-als Inhaberin oder Inhaber eines Angelfischerei- oder Uferpatents
-mehr als zwei Minderjährige in seiner Begleitung fischen lässt
-(Art. 19);
-10. beim Antrag um Erteilung eines Patentes falsche Angaben macht
-(Art. 20);
-11. bei der Selbstdeklaration beim elektronischen Erwerb eines Patents falsche oder unvollständige Angaben macht (Art. 21);
-12. für ein Pachtgewässer einer anderen Person eine Unterpacht einräumt (Art. 25 Abs. 3);
-13. bei der Anmeldung zur Versteigerung eines Pachtgewässers
-falsche Angaben macht (Art. 25 f.);
-14. in Pachtgewässer beim Fischbesatz die Vorgaben des Amtes
-nicht einhält (Art. 28);
-15. den Fischfang ohne oder mit einer fremden Fischereikarte ausübt
-(Art. 299));
-16. eine Pacht ohne Zustimmung der Direktion einer anderen Person
-überträgt (Art. 34);
-17. den Fischfang mit unerlaubten Fangmethoden oder Fanggeräten
-ausübt (Art. 35);
-18. gegen das Verbot zur Nachtfischerei im Vierwaldstättersee verstösst (Art. 35 Abs. 1);
-19. beim Fischfang gegen die Schonzeiten oder die Fangmindestmasse verstösst (Art. 36);
-20. den Laichfischfang ohne Bewilligung ausübt (Art. 39);
-21. beim Laichfischfang gegen die Bewilligung verstösst (Art. 39);
-2
-
-9)
-
-Korrektur der Staatskanzlei vom 31. August 2023 gestützt auf § 13 Abs. 1 der Publikationsverordnung
-
-14
-
-842.1
-22.
-23.
-
-die Meldepflicht bei eingetretenen oder drohenden Schäden am
-Fischbestand vorsätzlich verletzt (Art. 41);
-beim Fischfang die vorgeschriebenen Ausweise für die Fischerei
-nicht mitführt (Art. 49).
-
-Art. 52
-
-Verantwortlichkeit des Unternehmens
-
-Anstelle einer juristischen Person, einer Kollektiv- oder Kommanditgesellschaft sind die natürlichen Personen strafbar, die für sie gehandelt
-haben oder hätten handeln sollen.
-1
-
-Können diese nicht festgestellt werden, wird die juristische Person
-oder die Gesellschaft zur Bezahlung der Busse verurteilt.
-2
-
-Art. 53
-
-Verjährung
-
-Die Strafverfolgung verjährt fünf Jahre nach der letzten strafbaren
-Handlung.
-1
-
-Art. 54
-
-Anzeigepflicht
-
-Die Vollzugsinstanzen sind zur Strafanzeige verpflichtet, sofern kein
-Übertretungstatbestand gemäss Art. 56 betroffen ist.
-1
-
-Art. 55
-
-Mitteilungspflicht, Mitwirkungsrecht
-
-Polizeirapporte sowie rechtskräftige Erledigungsverfügungen, Strafbefehle und Urteile der Strafinstanzen, die sich auf diese Gesetzgebung
-stützen, sind dem Amt mitzuteilen.
-1
-
-2
-
-Die Vollzugsinstanzen können im Strafverfahren Parteirechte ausüben.
-
-Art. 56
-
-Ordnungsbussenverfahren
-
-Übertretungen können in einem vereinfachten Verfahren mit Ordnungsbussen geahndet werden, wenn es sich um einfache und klar erfassbare Tatbestände handelt.
-1
-
-Die Aufsichtsorgane gemäss Art. 48 sind zuständig, Übertretungen mit
-Ordnungsbussen zu ahnden.
-2
-
-15
-
-842.1
-Für die Bezeichnung der Übertretungstatbestände, die Höhe der Ordnungsbussen, das Verfahren, den Ausschluss des Ordnungsbussenverfahrens sowie die Registrierung gelten die Regelungen gemäss Art. 43
-bis 46 des Einführungsgesetz zum Bundesgesetz über die Jagd und
-den Schutz wildlebender Säugetiere und Vögel (Kantonales Jagdgesetz, kJSG)10).
-3
-
-7 Vollzugs- und Übergangsbestimmungen
-Art. 57
-
-Vollzug
-
-Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes erforderlichen Bestimmungen in einer Verordnung.
-1
-
-Art. 58
-
-Übergangsbestimmung
-1. frühere Widerhandlungen gegen Fischereivorschriften
-
-Für den Ausschluss von Patent oder Pacht gemäss Art. 9 sind Widerhandlungen gegen Fischereivorschriften, die vor Inkrafttreten dieses
-Gesetzes verübt worden sind und unter altem Recht nicht zum Ausschluss geführt haben, nicht zu berücksichtigen.
-1
-
-Art. 59
-
-2. bestehende Pachtverträge
-
-Die beim Inkrafttreten dieser Verordnung bestehenden Pachtverträge
-bleiben bis zum nächstmöglichen Ablauf der vertragsmässigen Dauer in
-Kraft; eine stillschweigende Erneuerung ist nicht möglich.
-1
-
-Die Direktion kann für Pachtgewässer, die auf das Jahr des Inkrafttretens dieses Gesetzes neu ausgeschrieben werden müssten:
-1.
-die bestehende Pacht mit den gleichen Pachtbedingungen um
-höchstens ein Jahr verlängern; sie vereinbart die Verlängerung
-mit den Pächterinnen und Pächtern; oder
-2.
-die Pacht für höchstens ein Jahr aussetzen.
-2
-
-10)
-
-NG 841.1
-
-16
-
-842.1
-Änderungstabelle - Nach Beschluss
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-Fundstelle
-
-31.05.2023
-
-01.01.2024
-
-Erlass
-
-Erstfassung
+- 1. die bestehende Pacht mit den gleichen Pachtbedingungen um höchstens ein Jahr verlängern; sie vereinbart die Verlängerung mit den Pächterinnen und Pächtern; oder
+- 2. die Pacht für höchstens ein Jahr aussetzen.
 
 2023-043
 
-17
+# Änderungstabelle - Nach Beschluss
 
-842.1
-Änderungstabelle - Nach Artikel
-Element
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 31.05.2023 | 01.01.2024 | Erlass | Erstfassung | 2023-043 |
+| 19.02.2025 | 01.07.2025 | Art. 54 Abs. 1 | geändert | 2025-026 |
+| 19.02.2025 | 01.07.2025 | Art. 56 | aufgehoben | 2025-026 |
 
-Beschluss
+# Änderungstabelle - Nach Artikel
 
-Inkrafttreten
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 31.05.2023 | 01.01.2024 | Erstfassung | 2023-043 |
+| Art. 54 Abs. 1 | 19.02.2025 | 01.07.2025 | geändert | 2025-026 |
+| Art. 56 | 19.02.2025 | 01.07.2025 | aufgehoben | 2025-026 |
 
-Änderung
-
-Fundstelle
-
-Erlass
-
-31.05.2023
-
-01.01.2024
-
-Erstfassung
-
-2023-043
-
-18
+[^1]: SR 923.0
+[^2]: SR 923.0
+[^3]: A 1996, 692, 914
+[^4]: NG 112.2
+[^5]: NG 842.21
+[^6]: NG 842.21
+[^7]: NG 842.21
+[^8]: NG 331.1
+[^9]: Korrektur der Staatskanzlei vom 31. August 2023 gestützt auf § 13 Abs. 1 der Publikationsverordnung
