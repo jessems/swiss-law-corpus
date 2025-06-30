@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/413"
 title: "Verordnung vom 26. Juni 2019 über Rohrleitungsanlagen zur Beförderung flüssiger oder gasförmiger Brenn- oder Treibstoffe (Rohrleitungsverordnung, RLV)"
 short: "RLV"
 lang: "de"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/413/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2019-413-20240101-de-xml-3.xml"
+version: "2025-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/413/20250701/de/xml/fedlex-data-admin-ch-eli-cc-2019-413-20250701-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über Rohrleitungsanlagen zur Beförderung flüssiger <br>oder ga
 
 (Rohrleitungsverordnung, RLV)
 
-vom 26. Juni 2019 (Stand am 1. Januar 2024)
+vom 26. Juni 2019 (Stand am 1. Juli 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -43,11 +43,21 @@ Diese Verordnung gilt vollumfänglich für:
 
 <sup>3</sup> Für Rohrleitungsanlagen unter kantonaler Aufsicht nach Abschnitt IV RLG gelten die 7.−9. Abschnitte dieser Verordnung.
 
-###### Art. 3 Rohrleitungen nach Artikel 1 Absatz 2 Buchstabe a RLG
+###### Art. 3[^3] Rohrleitungen nach Artikel 1 Absatz 2 Buchstabe a RLG
 
-<sup>1</sup> Als Rohrleitungen nach Artikel 1 Absatz 2 Buchstabe a RLG gelten Rohrleitungsanlagen, bei denen der maximal zulässige Betriebsdruck grösser als 5 bar und der Aussendurchmesser grösser als 6 cm ist; bei den Angaben ist der Druck als Überdruck zu verstehen.
+<sup>1</sup>
 
-<sup>2</sup> Bei Rohrleitungen für den Transport von flüssigen Brenn- oder Treibstoffen gilt als maximal zulässiger Betriebsdruck nach Absatz 1 der maximal mögliche Druck inklusive Druckstoss.
+Als Rohrleitungen nach Artikel 1 Absatz 2 Buchstabe a RLG gelten:
+
+- a. Ölleitungen und Gasleitungen mit einem maximal zulässigen Betriebsdruck grösser als 5 bar und einem Aussendurchmesser grösser als 6 cm;
+- b.
+  Wasserstoffleitungen:
+  - 1. mit einem maximal zulässigen Betriebsdruck grösser als 30 bar und einem Aussendurchmesser grösser als 6 cm,
+  - 2. mit einem maximal zulässigen Betriebsdruck grösser als 5 bar und nicht grösser als 30 bar sowie einem Aussendurchmesser grösser als 12 cm.
+
+<sup>2</sup> Alle Druckangaben sind als Überdruckangaben zu verstehen.
+
+<sup>3</sup> Bei Rohrleitungen für den Transport von flüssigen Brenn- oder Treibstoffen gilt als maximal zulässiger Betriebsdruck nach Absatz 1 der maximal mögliche Druck inklusive Druckstoss.
 
 ###### Art. 4 Nicht unter das RLG fallende Anlagen
 
@@ -113,7 +123,7 @@ Der technische Bericht umfasst insbesondere:
 - d. die Projektbeschreibung;
 - e. die rohrleitungstechnischen Angaben;
 - f. das Kathodenschutzkonzept;
-- g. den Antrag und die Begründung für Ausnahmeregelungen nach Artikel 6 der Rohrleitungssicherheitsverordnung vom 4. April 2007[^3] (RLSV);
+- g.[^4] den Antrag und die Begründung für Ausnahmeregelungen nach Artikel 5 der Rohrleitungssicherheitsverordnung vom 4. Juni 2021[^5] (RLSV);
 - h. die Terminplanung;
 - i. das Konzept für die Fernmelde- und die Fernsteuerungsanlage sowie für die Überwachungseinrichtungen;
 - j. die Massnahmen aufgrund von Gefährdungen der Anlage nach Artikel 10 Buchstabe g.
@@ -126,7 +136,7 @@ Der Bericht über die Auswirkungen auf die Umwelt und über die Abstimmung mit d
   in Bezug auf die Umweltaspekte:
   - 1. bei Projekten, die der Pflicht zur Umweltverträglichkeitsprüfung unterstehen: einen Umweltverträglichkeitsbericht,
   - 2. bei Projekten, die nicht der Pflicht zur Umweltverträglichkeitsprüfung unterstehen: einen Umweltbericht;
-- b. einen Kurzbericht nach Artikel 5 Absatz 3 der Störfallverordnung vom 27. Februar 1991[^4] (StFV);
+- b. einen Kurzbericht nach Artikel 5 Absatz 3 der Störfallverordnung vom 27. Februar 1991[^6] (StFV);
 - c. eine Risikoermittlung im Sinne von Anhang 4.4 StFV, wenn dies aufgrund der Beurteilung nach Artikel 6 StFV notwendig ist;
 - d. einen hydrogeologischen Bericht;
 - e. einen Bericht über den Bodenschutz einschliesslich Kartierungen;
@@ -150,7 +160,7 @@ Die Pläne beinhalten insbesondere:
 
 - a. die massstäblich genaue Lage und die Überdeckung der Rohrleitung und der Nebenanlagen einschliesslich der Hochbauten, der Dämme usw. in ihrem Verhältnis zu anderen Objekten bis zu einer Entfernung von 100 m beidseitig der Rohrleitungsanlage; auf weiter entfernte Objekte, die für die Plangenehmigung von Bedeutung sind, ist hinzuweisen;
 - b. die Grenzen und die Nummern der Parzellen, deren Gemeinde- und Kantonszugehörigkeit sowie der Name und die Adresse des Eigentümers oder der Eigentümerin;
-- c. die Sicherheitsabstände nach Artikel 12 Absatz 1 Buchstaben b und c RLSV[^5] und die Schutzbereiche nach Artikel 16 RLSV;
+- c. die Sicherheitsabstände nach Artikel 12 Absatz 1 Buchstaben b und c RLSV[^7] und die Schutzbereiche nach Artikel 16 RLSV;
 - d. Hinweise auf die zu den Strecken- und Situationsplänen dazugehörenden Pläne;
 - e. die technischen Daten der Rohre und der Einbauteile wie Rohrwerkstoff, Rohrdimensionen und Rohrbeschichtung;
 - f. die Angaben zum maximal zulässigen Betriebsdruck nach Artikel 3;
@@ -197,7 +207,7 @@ Für die Behandlung eines Plangenehmigungsgesuches gelten für das BFE in der Re
 
 Benötigt die Unternehmung für die Ergänzung der Gesuchsunterlagen, die Erarbeitung von Projektvarianten oder die Verhandlungen mit Behörden und Einsprechenden mehr als drei Monate, so kann das Verfahren sistiert werden, bis die Wiederaufnahme verlangt wird.
 
-###### Art. 17a[^6] Meldungen an die kantonale Vermessungsaufsicht
+###### Art. 17a[^8] Meldungen an die kantonale Vermessungsaufsicht
 
 <sup>1</sup> Das BFE informiert die kantonale Vermessungsaufsicht über die Eröffnung eines Plangenehmigungsverfahrens.
 
@@ -220,7 +230,7 @@ Die Unternehmung reicht dem ERI die folgenden rohrleitungstechnischen Unterlagen
 
 <sup>2</sup> Das ERI kann bei Bedarf zusätzliche Unterlagen verlangen.
 
-<sup>3</sup> Es prüft die Unterlagen auf ihre Übereinstimmung mit den Regeln der Technik nach Artikel 3 RLSV[^7], der Plangenehmigung und der Betriebsbewilligung und teilt der Unternehmung das Ergebnis seiner Prüfung mit.
+<sup>3</sup> Es prüft die Unterlagen auf ihre Übereinstimmung mit den Regeln der Technik nach Artikel 3 RLSV[^9], der Plangenehmigung und der Betriebsbewilligung und teilt der Unternehmung das Ergebnis seiner Prüfung mit.
 
 # 4. Abschnitt: Bau
 
@@ -285,7 +295,7 @@ Dem Gesuch sind folgende Unterlagen beizulegen:
 
 <sup>1</sup> Das Gesuch um eine Bewilligung für die Inbetriebnahme der Anlage oder einzelner Anlageteile ist von der Unternehmung nach der Erstellung oder der Änderung der Rohrleitungsanlage dem BFE einzureichen.
 
-<sup>2</sup> Dem Gesuch ist eine Bestätigung beizulegen, wonach die zuständigen Ereignisdienste über die Erstellung oder die Änderung der Rohrleitungsanlage informiert worden sind.[^8]
+<sup>2</sup> Dem Gesuch ist eine Bestätigung beizulegen, wonach die zuständigen Ereignisdienste über die Erstellung oder die Änderung der Rohrleitungsanlage informiert worden sind.[^10]
 
 <sup>3</sup> Das BFE erteilt die Bewilligung, wenn eine generelle Betriebsbewilligung vorliegt, die Voraussetzungen nach Artikel 30 Absatz 2 Buchstaben a und b RLG erfüllt sind und die technische Abnahmeprüfung nach Artikel 22 erfolgreich durchgeführt wurde. Zudem ordnet es die notwendigen Anpassungen des Betriebsreglements nach Artikel 26 an.
 
@@ -307,7 +317,7 @@ Als geringfügige technische Änderungen gelten:
 
 <sup>2</sup>
 
-Das Betriebsreglement umfasst insbesondere die folgenden Angaben über die Organisation der Unternehmung:
+Es umfasst insbesondere die folgenden Angaben über die Organisation der Unternehmung:[^11]
 
 - a. das Organigramm;
 - b. die Zuständigkeiten und die Verantwortlichkeiten für die einzelnen Anlageteile;
@@ -322,8 +332,8 @@ Es umfasst insbesondere die folgenden Angaben über den Betrieb der Anlage:
 - b. den Betrieb und die Instandhaltung der Stationen und der verschiedenen Leitungsabschnitte;
 - c. die Pflichtenhefte für die Kontrolle und den Unterhalt von Stationen und Leitungen;
 - d. das Konzept über die Information der betroffenen Grundeigentümer und Grundeigentümerinnen sowie der betroffenen Gemeinden;
-- e.[^9] die Organisation zur Behebung von Schäden;
-- f.[^10] …
+- e.[^12] die Organisation zur Behebung von Schäden;
+- f.[^13] …
 - g. das Vorgehen bei Bauarbeiten Dritter;
 - h. die Liste des Reparaturmaterials.
 
@@ -336,7 +346,8 @@ Es umfasst insbesondere die folgenden Angaben über die Rohrleitungsanlage:
 - c. die Liste der gültigen Planunterlagen;
 - d. die Liste der betrieblichen Sonderregelungen;
 - e. die Vorschriften über die Kontrolle und die Instandhaltung von Leitungen, Trassee und Nebenanlagen;
-- f. die Sicherheitsbestimmungen für den Betrieb und die Instandhaltung der Anlagen.
+- f. die Sicherheitsbestimmungen für den Betrieb und die Instandhaltung der Anlagen;
+- g.[^14] die Dokumentation der getroffenen Massnahmen zum Schutz der Rohrleitungsanlagen vor Cyberbedrohungen (Art. 39*a* RLSV[^15]).
 
 ###### Art. 27 Ausführungspläne
 
@@ -438,7 +449,7 @@ Strafbar im Sinne von Artikel 45 RLG ist:
 
 ###### Art. 35 Aufhebung eines anderen Erlasses
 
-Die Rohrleitungsverordnung vom 2. Februar 2000[^11] wird aufgehoben.
+Die Rohrleitungsverordnung vom 2. Februar 2000[^16] wird aufgehoben.
 
 ###### Art. 36 Änderung anderer Erlasse
 
@@ -466,17 +477,22 @@ Anhang
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-…[^12]
+…[^17]
 
 [^1]: SR 746.1
 [^2]: Fassung gemäss Ziff. I der V vom 24. Mai 2023, in Kraft seit 1. Juli 2023 (AS 2023 276).
-[^3]: SR 746.12
-[^4]: SR 814.012
+[^3]: Fassung gemäss Ziff. I der V vom 21. Mai 2025, in Kraft seit 1. Juli 2025 (AS 2025 385).
+[^4]: Fassung gemäss Ziff. I der V vom 21. Mai 2025, in Kraft seit 1. Juli 2025 (AS 2025 385).
 [^5]: SR 746.12
-[^6]: Eingefügt durch Anhang Ziff. 14 der V vom 23. Aug. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 529).
+[^6]: SR 814.012
 [^7]: SR 746.12
-[^8]: Fassung gemäss Anhang 2 Ziff. 3 der Rohrleitungssicherheitsverordnung vom 4. Juni 2021, in Kraft seit 1. Juli 2021 (AS 2021 348).
-[^9]: Fassung gemäss Anhang 2 Ziff. 3 der Rohrleitungssicherheitsverordnung vom 4. Juni 2021, in Kraft seit 1. Juli 2021 (AS 2021 348).
-[^10]: Aufgehoben durch Anhang 2 Ziff. 3 der Rohrleitungssicherheitsverordnung vom 4. Juni 2021, mit Wirkung seit 1. Juli 2021 (AS 2021 348).
-[^11]: [AS 2000 746; 2006 4889 Anhang 2 Ziff. 4; 2008 2745 Anhang Ziff. 4; 2013 749 Ziff. III; 2015 4791 Anhang Ziff. 1]
-[^12]: Die Änderungen können unter AS 2019 2205 konsultiert werden.
+[^8]: Eingefügt durch Anhang Ziff. 14 der V vom 23. Aug. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 529).
+[^9]: SR 746.12
+[^10]: Fassung gemäss Anhang 2 Ziff. 3 der Rohrleitungssicherheitsverordnung vom 4. Juni 2021, in Kraft seit 1. Juli 2021 (AS 2021 348).
+[^11]: Fassung gemäss Ziff. I der V vom 21. Mai 2025, in Kraft seit 1. Juli 2025 (AS 2025 385).
+[^12]: Fassung gemäss Anhang 2 Ziff. 3 der Rohrleitungssicherheitsverordnung vom 4. Juni 2021, in Kraft seit 1. Juli 2021 (AS 2021 348).
+[^13]: Aufgehoben durch Anhang 2 Ziff. 3 der Rohrleitungssicherheitsverordnung vom 4. Juni 2021, mit Wirkung seit 1. Juli 2021 (AS 2021 348).
+[^14]: Eingefügt durch Ziff. I der V vom 21. Mai 2025, in Kraft seit 1. Juli 2025 (AS 2025 385).
+[^15]: SR 746.12
+[^16]: [AS 2000 746; 2006 4889 Anhang 2 Ziff. 4; 2008 2745 Anhang Ziff. 4; 2013 749 Ziff. III; 2015 4791 Anhang Ziff. 1]
+[^17]: Die Änderungen können unter AS 2019 2205 konsultiert werden.
