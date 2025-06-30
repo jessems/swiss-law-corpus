@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/1798_1798_1798"
 title: "Legge federale del 9 ottobre 1992 sul diritto d'autore e sui diritti di protezione affini (Legge sul diritto d'autore, LDA)"
 short: "LDA"
 lang: "it"
-version: "2023-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1798_1798_1798/20230701/it/xml/fedlex-data-admin-ch-eli-cc-1993-1798_1798_1798-20230701-it-xml-5.xml"
+version: "2025-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1798_1798_1798/20250701/it/xml/fedlex-data-admin-ch-eli-cc-1993-1798_1798_1798-20250701-it-xml-7.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sul diritto d’autore e sui diritti di protezione affini
 
 (Legge sul diritto d’autore, LDA)
 
-del 9 ottobre 1992 (Stato 1° luglio 2023)
+del 9 ottobre 1992 (Stato 1° luglio 2025)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -647,7 +647,7 @@ Il prestatore di un servizio di hosting in Internet che memorizza le informazion
 
 Sottostanno alla sorveglianza della Confederazione:
 
-- a. la gestione dei diritti esclusivi d’esecuzione e diffusione delle opere musicali non teatrali nonché di registrazione di tali opere su supporti audio o audio-visivi;
+- a. la gestione dei diritti esclusivi d’esecuzione e diffusione delle opere musicali non teatrali nonché di registrazione di tali opere su supporti audio o audiovisivi;
 - a<sup>bis</sup>.[^45] l’esercizio di diritti esclusivi secondo gli articoli 22, 22*a -*22*c* e 24*b;*
 - b.[^46] l’esercizio dei diritti al compenso previsti negli articoli 13, 13*a*, 20, 24*c*, 35 e 35*a*.
 
@@ -988,83 +988,124 @@ La procedura di ricorso dinanzi al Tribunale amministrativo federale è retta da
 - c. il termine fissato dal Tribunale amministrativo federale per presentare eventuali osservazioni è di 30 giorni al massimo; non può essere prorogato;
 - d. di norma non si procede a un ulteriore scambio di scritti secondo l’articolo 57 capoverso 2 PA.[^87]
 
-## Capitolo 4: Intervento dell’Ufficio federale della dogana e della sicurezza dei confini[^88]
+## Capitolo 4: Intervento in caso di introduzione di merci nel territorio doganale o di asportazione di merci dal territorio doganale[^88]
 
 ###### Art. 75[^89] Denuncia di merci sospette
 
-<sup>1</sup> L’Ufficio federale della dogana e della sicurezza dei confini (UDSC) è autorizzato ad avvisare i titolari di diritti d’autore o di diritti di protezione affini nonché le società di gestione autorizzate, qualora vi sia il sospetto dell’imminente importazione, esportazione o transito di merci la cui messa in circolazione viola la legislazione in vigore in Svizzera in materia di diritto d’autore o di diritti di protezione affini.[^90]
+<sup>1</sup> L’Ufficio federale della dogana e della sicurezza dei confini (UDSC) è autorizzato ad avvisare i titolari di diritti d’autore o di diritti di protezione affini nonché le società di gestione autorizzate qualora vi sia il sospetto dell’imminente introduzione nel territorio doganale o dell’imminente asportazione dal territorio doganale di merce la cui messa in circolazione viola la legislazione in vigore in Svizzera in materia di diritto d’autore o di diritti di protezione affini.
 
-<sup>2</sup> In tali casi, l’UDSC[^91] è autorizzato a trattenere le merci per tre giorni feriali, affinché le persone autorizzate possano presentare una domanda secondo l’articolo 76 capoverso 1.
+<sup>2</sup> In tali casi, è autorizzato a trattenere la merce per tre giorni feriali, affinché le persone autorizzate possano presentare una domanda secondo l’articolo 76.
 
-###### Art. 76 Domanda d’intervento
+###### Art. 76[^90] Domanda d’intervento
 
-<sup>1</sup> Se dispone di indizi concreti per ritenere imminente l’introduzione nel territorio doganale svizzero o l’asportazione dal territorio doganale svizzero di merci la cui messa in circolazione viola la legislazione in vigore in Svizzera in materia di diritto d’autore o diritti di protezione affini, il titolare di diritti d’autore o di diritti di protezione affini, il titolare di una licenza legittimato ad agire o una società di gestione autorizzata può chiedere per scritto all’UDSC di negare lo svincolo di tali merci.[^92]
+<sup>1</sup> Se dispone di indizi concreti per ritenere imminente l’introduzione nel territorio doganale o l’asportazione dal territorio doganale di merce la cui messa in circolazione viola la legislazione in vigore in Svizzera in materia di diritto d’autore o diritti di protezione affini, il titolare di diritti d’autore o di diritti di protezione affini, il titolare di una licenza legittimato ad agire o una società di gestione autorizzata può chiedere per scritto all’UDSC[^91] di negare lo svincolo di tale merce.
 
-<sup>2</sup> Il richiedente fornisce all’UDSC le indicazioni necessarie per decidere in merito alla richiesta. Gli rimette in particolare una descrizione precisa delle merci.[^93]
+<sup>2</sup>
 
-<sup>3</sup> L’UDSC decide definitivamente sulla domanda. Può riscuotere un emolumento per coprire le spese amministrative.[^94]
+Il richiedente può al contempo chiedere per scritto che la merce sia distrutta:
 
-###### Art. 77[^95] Ritenzione della merce
+- a. secondo la procedura ordinaria (art. 77*c*–77*h*); o
+- b. secondo la procedura semplificata (art. 77*h*<sup>bis</sup>), se si tratta di un piccolo invio.
 
-<sup>1</sup> Se, in seguito a una domanda d’intervento ai sensi dell’articolo 76 capoverso 1, ha motivi fondati di sospettare che l’introduzione nel territorio doganale svizzero o l’asportazione dal territorio doganale svizzero di una determinata merce violi la legislazione in vigore in Svizzera in materia di diritto d’autore o diritti di protezione affini, l’UDSC lo comunica al richiedente nonché al dichiarante, al detentore o al proprietario di tale merce.[^96]
+<sup>3</sup> Nella domanda di cui al capoverso 2 il richiedente può chiedere che la merce gli sia consegnata perché provveda lui stesso alla distruzione.
 
-<sup>2</sup> L’UDSC trattiene la merce al massimo per dieci giorni feriali dal momento della comunicazione secondo il capoverso 1, per consentire al richiedente di chiedere provvedimenti cautelari.
+<sup>4</sup> La domanda di cui al capoverso 2 lettera a non dà luogo a una proroga dei termini per chiedere provvedimenti cautelari secondo l’articolo 77 capoversi 3 e 4.
 
-<sup>3</sup> In casi motivati, può trattenere la merce per altri dieci giorni feriali al massimo.
+<sup>5</sup> Il Consiglio federale definisce cosa si debba considerare piccolo invio; a tal fine tiene conto in particolare del numero di unità contenute nell’invio.
 
-###### Art. 77a[^97] Campioni
+<sup>6</sup> Il richiedente fornisce tutte le indicazioni in suo possesso di cui l’UDSC necessita per decidere in merito alla domanda; fornisce in particolare una descrizione precisa della merce.
 
-<sup>1</sup> Durante la ritenzione della merce, l’UDSC è abilitato, su domanda, a consegnare o inviare, per esame, campioni della merce al richiedente o a consentirgli di ispezionare la merce ritenuta.
+<sup>7</sup> L’UDSC decide definitivamente sulla domanda. Può riscuotere un emolumento per coprire le spese amministrative.
 
-<sup>2</sup> Le spese per il prelievo e l’invio dei campioni sono a carico del richiedente.
+###### Art. 77[^92] Ritenzione della merce
 
-<sup>3</sup> Dopo l’esame, i campioni, sempre che ciò sia opportuno, devono essere restituiti. Se rimangono presso il richiedente, i campioni sottostanno alle disposizioni della legislazione doganale.
+<sup>1</sup>
 
-###### Art. 77b[^98] Tutela dei segreti di fabbricazione e d’affari
+Se, in seguito a una domanda d’intervento secondo l’articolo 76 capoverso 1, ha motivo di sospettare che l’introduzione nel territorio doganale o l’asportazione dal territorio doganale di una determinata merce violi la legislazione in vigore in Svizzera in materia di diritto d’autore o diritti di protezione affini, l’UDSC:
 
-<sup>1</sup> Contemporaneamente alla comunicazione di cui all’articolo 77 capoverso 1, l’UDSC informa il dichiarante, detentore o proprietario della merce della possibile consegna di campioni e della possibilità di ispezionarli secondo l’articolo 77*a* capoverso 1.
+- a. trattiene la merce; e
+- b. lo comunica al richiedente nonché al dichiarante, detentore o proprietario della merce.
+
+<sup>2</sup> Se con la domanda d’intervento di cui all’articolo 76 capoverso 1 è presentata una domanda di distruzione di piccoli invii (art. 76 cpv. 2 lett. b), la procedura è retta esclusivamente dall’articolo 77*h*<sup>bis</sup>.
+
+<sup>3</sup> L’UDSC trattiene la merce al massimo per dieci giorni feriali dalla ricezione da parte del richiedente della comunicazione di cui al capoverso 1 lettera b, per consentirgli di chiedere provvedimenti cautelari.
+
+<sup>4</sup> In casi motivati, può trattenere la merce per altri dieci giorni feriali al massimo.
+
+<sup>5</sup> Se si tratta di un piccolo invio, può incaricare l’IPI della comunicazione di cui al capoverso 1 lettera b e delle ulteriori fasi della procedura.
+
+###### Art. 77a[^93] Campioni o modelli
+
+<sup>1</sup> Durante la ritenzione della merce, l’UDSC è abilitato, su domanda, a consegnare o inviare, per esame, campioni o modelli della merce al richiedente o a consentirgli di ispezionare la merce ritenuta.
+
+<sup>2</sup> Le spese per il prelievo e l’invio dei campioni o modelli sono a carico del richiedente.
+
+<sup>3</sup> Dopo l’esame, i campioni o modelli, sempre che ciò sia opportuno, devono essere restituiti. Se rimangono presso il richiedente, i campioni o modelli sottostanno alle disposizioni della legislazione doganale.
+
+###### Art. 77b[^94] Tutela dei segreti di fabbricazione e d’affari
+
+<sup>1</sup> Contemporaneamente alla comunicazione di cui all’articolo 77 capoverso 1, l’UDSC informa il dichiarante, detentore o proprietario della merce della possibile consegna di campioni o modelli e della possibilità di ispezionarli secondo l’articolo 77*a* capoverso 1.[^95]
 
 <sup>2</sup> Il dichiarante, detentore o proprietario può chiedere di essere presente durante l’ispezione al fine di tutelare i propri segreti di fabbricazione o d’affari.
 
-<sup>3</sup> L’UDSC può, su richiesta motivata del dichiarante, detentore o proprietario, rifiutare la consegna di campioni.
+<sup>3</sup> L’UDSC può, su richiesta motivata del dichiarante, detentore o proprietario, rifiutare la consegna di campioni o modelli.[^96]
 
-###### Art. 77c[^99] Domanda di distruzione della merce
+###### Art. 77c[^97] Comunicazione concernente la domanda di distruzione della merce[^98]
 
-<sup>1</sup> Insieme con la domanda di cui all’articolo 76 capoverso 1, il richiedente può chiedere per scritto all’UDSC di distruggere la merce.
+<sup>1</sup> ... [^99]
 
-<sup>2</sup> Se è presentata una domanda di distruzione della merce secondo il capoverso 1, l’UDSC ne avvisa il dichiarante, detentore o proprietario della merce nella comunicazione di cui all’articolo 77 capoverso 1.
+<sup>2</sup> Se è presentata una domanda di distruzione della merce, l’UDSC ne avvisa il dichiarante, detentore o proprietario della merce nella comunicazione di cui all’articolo 77 capoverso 1.[^100]
 
-<sup>3</sup> La domanda di distruzione della merce non implica un prolungamento dei termini per chiedere provvedimenti cautelari secondo l’articolo 77 capoversi 2 e 3.
+<sup>3</sup> ... [^101]
 
-###### Art. 77d[^100] Consenso
+###### Art. 77d[^102] Consenso
 
 <sup>1</sup> Per la distruzione della merce è necessario il consenso del dichiarante, detentore o proprietario.
 
-<sup>2</sup> Il consenso è considerato dato se il dichiarante, detentore o proprietario non si oppone esplicitamente alla distruzione della merce entro i termini di cui all’articolo 77 capoversi 2 e 3.
+<sup>2</sup> Il consenso è considerato dato se il dichiarante, detentore o proprietario non si oppone esplicitamente alla distruzione della merce entro i termini di cui all’articolo 77 capoversi 2 e 3[^103].
 
-###### Art. 77e[^101] Mezzi probatori
+###### Art. 77e[^104] Mezzi probatori
 
-Prima di distruggere la merce, l’UDSC preleva campioni e li conserva come prova per un’eventuale azione per risarcimento dei danni.
+Prima di distruggere la merce, l’UDSC preleva campioni o modelli e li conserva come prova per un’eventuale azione per risarcimento dei danni.
 
-###### Art. 77f[^102] Risarcimento
+###### Art. 77f[^105] Risarcimento
 
 <sup>1</sup> Se la distruzione della merce si rivela ingiustificata, soltanto il richiedente risponde del danno.
 
 <sup>2</sup> Se il dichiarante, detentore o proprietario ha acconsentito per scritto alla distruzione della merce, il richiedente non può essere chiamato a rispondere del danno nemmeno se successivamente la distruzione si rivela ingiustificata.
 
-###### Art. 77g[^103] Spese
+###### Art. 77g[^106] Spese
 
 <sup>1</sup> Le spese per la distruzione della merce sono a carico del richiedente.
 
-<sup>2</sup> Sulle spese per il prelievo e la conservazione di campioni ai sensi dell’articolo 77*e* decide il giudice nell’ambito del giudizio relativo alle pretese di risarcimento dei danni secondo l’articolo 77*f* capoverso 1.
+<sup>2</sup> Sulle spese per il prelievo e la conservazione di campioni o modelli ai sensi dell’articolo 77*e* decide il giudice nell’ambito del giudizio relativo alle pretese di risarcimento dei danni secondo l’articolo 77*f* capoverso 1.[^107]
 
-###### Art. 77h[^104] Dichiarazione di responsabilità e risarcimento
+###### Art. 77h[^108] Dichiarazione di responsabilità e risarcimento
 
 <sup>1</sup> Se vi è da temere un danno dovuto alla ritenzione della merce, l’UDSC può subordinare la ritenzione della merce a una dichiarazione di responsabilità da parte del richiedente. Al posto di tale dichiarazione, l’UDSC può, in casi motivati, chiedere al richiedente un’adeguata garanzia.
 
-<sup>2</sup> Se non vengono ordinati provvedimenti cautelari o se i provvedimenti presi si rivelano infondati, il richiedente deve risarcire il danno causato dalla ritenzione della merce e dal prelievo dei campioni.
+<sup>2</sup> Se non vengono ordinati provvedimenti cautelari o se i provvedimenti presi si rivelano infondati, il richiedente deve risarcire il danno causato dalla ritenzione della merce e dal prelievo dei campioni o modelli.[^109]
 
-# Titolo quinto a:[^105] Trattamento di dati personali a fini di querela o denuncia
+###### Art. 77h<sup>bis</sup>[^110] Procedura semplificata per la distruzione di piccoli invii
+
+<sup>1</sup>
+
+Se si tratta di un piccolo invio, l’UDSC trattiene la merce:
+
+- a. se, in seguito a una domanda d’intervento secondo l’articolo 76 capoverso 1, ha motivo di sospettare che l’introduzione nel territorio doganale o l’asportazione dal territorio doganale della merce violi la legislazione in vigore in Svizzera in materia di diritto d’autore o diritti di protezione affini; e
+- b. se è stata presentata una domanda di distruzione di piccoli invii (art. 76 cpv. 2 lett. b).
+
+<sup>2</sup> Può incaricare l’IPI di svolgere le ulteriori fasi della procedura.
+
+<sup>3</sup> L’autorità competente informa il dichiarante, detentore o proprietario dei suoi sospetti e della ritenzione della merce, comunicandogli che la merce verrà distrutta se non si sarà espressamente opposto alla distruzione entro dieci giorni feriali dalla ricezione della comunicazione.
+
+<sup>4</sup> Se il dichiarante, detentore o proprietario si oppone espressamente alla distruzione entro il termine di cui al capoverso 3, l’autorità competente lo comunica al richiedente. Il seguito della procedura è retto per analogia dagli articoli 77 capoversi 3 e 4, 77*a*, 77*b* e 77*h*.
+
+<sup>5</sup> Se il dichiarante, detentore o proprietario acconsente alla distruzione o se non si pronuncia entro il termine di cui al capoverso 3, l’autorità competente distrugge la merce a spese del richiedente al più presto tre mesi dopo la comunicazione di cui al capoverso 3 oppure la affida al richiedente per la distruzione se questi lo ha richiesto secondo l’articolo 76 capoverso 3. È esclusa qualsiasi pretesa di risarcimento dei danni da parte del richiedente nei confronti del dichiarante, detentore o proprietario.
+
+<sup>6</sup> L’autorità competente informa il richiedente sulla quantità e sulla natura nonché sui mittenti in Svizzera e all’estero della merce distrutta in virtù del capoverso 5.
+
+# Titolo quinto a:[^111] Trattamento di dati personali a fini di querela o denuncia
 
 ###### Art. 77i
 
@@ -1086,8 +1127,8 @@ Il Consiglio federale emana le disposizioni d’esecuzione.
 
 Sono abrogate:
 
-- a. la legge federale del 7 dicembre 1922[^106] concernente il diritto d’autore sulle opere letterarie e artistiche;
-- b. la legge federale del 25 settembre 1940[^107] concernente la riscossione dei diritti d’autore.
+- a. la legge federale del 7 dicembre 1922[^112] concernente il diritto d’autore sulle opere letterarie e artistiche;
+- b. la legge federale del 25 settembre 1940[^113] concernente la riscossione dei diritti d’autore.
 
 ## Capitolo 2: Disposizioni transitorie
 
@@ -1103,15 +1144,15 @@ Sono abrogate:
 
 <sup>2</sup> Salvo patto contrario, questi contratti non sono applicabili ai diritti introdotti dalla presente legge.
 
-<sup>3</sup> Gli articoli 13*a* e 35*a* non sono applicabili ai contratti conclusi prima dell’entrata in vigore della modifica del 27 settembre 2019.[^108]
+<sup>3</sup> Gli articoli 13*a* e 35*a* non sono applicabili ai contratti conclusi prima dell’entrata in vigore della modifica del 27 settembre 2019.[^114]
 
-###### Art. 81a[^109] Legittimazione all’azione dei titolari di licenza
+###### Art. 81a[^115] Legittimazione all’azione dei titolari di licenza
 
 Gli articoli 62 capoverso 3 e 65 capoverso 5 sono applicabili unicamente ai contratti di licenza conclusi o confermati dopo l’entrata in vigore della modifica del 22 giugno 2007 della presente legge.
 
 ###### Art. 82 Autorizzazioni per la gestione di diritti d’autore
 
-Le società di gestione di diritti d’autore ammesse ad esercitare la propria attività in virtù della legge federale del 25 settembre 1940[^110] concernente la riscossione dei diritti d’autore devono chiedere una nuova autorizzazione (art. 41) entro sei mesi dall’entrata in vigore della presente legge.
+Le società di gestione di diritti d’autore ammesse ad esercitare la propria attività in virtù della legge federale del 25 settembre 1940[^116] concernente la riscossione dei diritti d’autore devono chiedere una nuova autorizzazione (art. 41) entro sei mesi dall’entrata in vigore della presente legge.
 
 ###### Art. 83 Tariffe
 
@@ -1127,34 +1168,34 @@ Le società di gestione di diritti d’autore ammesse ad esercitare la propria a
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore:[^111] 1° luglio 1993<br>Art. 74 cpv. 1: 1° gennaio 1994
+Data dell’entrata in vigore:[^117] 1° luglio 1993<br>Art. 74 cpv. 1: 1° gennaio 1994
 
 [^1]: RS 101
 [^2]: Nuovo testo giusta l’all. n. 3 della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
 [^3]: FF 1989 III 413
-[^4]: Introdotto dal n. I della LF del 27 set. 2019, in vigore il 1° apr. 2020 (RU 2020 1003; FF 2018 505).
-[^5]: Nuovo testo giusta il n. I della LF del 27 set. 2019, in vigore il 1° apr. 2020 (RU 2020 1003; FF 2018 505).
+[^4]: Introdotto dalla cifra I della LF del 27 set. 2019, in vigore il 1° apr. 2020 (RU 2020 1003; FF 2018 505).
+[^5]: Nuovo testo giusta la cifra I della LF del 27 set. 2019, in vigore il 1° apr. 2020 (RU 2020 1003; FF 2018 505).
 [^6]: Nuovo testo giusta l’art. 2 del DF del 5 ott. 2007, in vigore dal 1° lug. 2008 (RU 2008 2497; FF 2006 3135).
 [^7]: Nuovo testo giusta l’art. 2 del DF del 5 ott. 2007, in vigore dal 1° lug. 2008 (RU 2008 2497; FF 2006 3135).
-[^8]: Introdotto dall’art. 36 n. 3 della L del 14 dic. 2001 sul cinema (RU 2002 1904; FF 2000 4725). Nuovo testo giusta il n. II della LF del 20 giu. 2003, in vigore dal 1° apr. 2004 (RU 2004 1385; FF 2002 1835 4927).
-[^9]: Introdotto dal n. I della LF del 27 set. 2019, in vigore il 1° apr. 2020 (RU 2020 1003; FF 2018 505).
-[^10]: Nuovo testo giusta il n. I della LF del 5 ott. 2007, in vigore dal 1° lug. 2008 (RU 2008 2421; FF 2006 3135).
-[^11]: Nuovo testo giusta il n. I della LF del 5 ott. 2007, in vigore dal 1° lug. 2008 (RU 2008 2421; FF 2006 3135).
-[^12]: Introdotto dal n. I della LF del 5 ott. 2007, in vigore dal 1° lug. 2008 (RU 2008 2421; FF 2006 3135).
-[^13]: Introdotto dal n. I della LF del 5 ott. 2007, in vigore dal 1° lug. 2008 (RU 2008 2421; FF 2006 3135).
+[^8]: Introdotto dall’art. 36 n. 3 della L del 14 dic. 2001 sul cinema (RU 2002 1904; FF 2000 4725). Nuovo testo giusta la cifra II della LF del 20 giu. 2003, in vigore dal 1° apr. 2004 (RU 2004 1385; FF 2002 1835 4927).
+[^9]: Introdotto dalla cifra I della LF del 27 set. 2019, in vigore il 1° apr. 2020 (RU 2020 1003; FF 2018 505).
+[^10]: Nuovo testo giusta la cifra I della LF del 5 ott. 2007, in vigore dal 1° lug. 2008 (RU 2008 2421; FF 2006 3135).
+[^11]: Nuovo testo giusta la cifra I della LF del 5 ott. 2007, in vigore dal 1° lug. 2008 (RU 2008 2421; FF 2006 3135).
+[^12]: Introdotto dalla cifra I della LF del 5 ott. 2007, in vigore dal 1° lug. 2008 (RU 2008 2421; FF 2006 3135).
+[^13]: Introdotto dalla cifra I della LF del 5 ott. 2007, in vigore dal 1° lug. 2008 (RU 2008 2421; FF 2006 3135).
 [^14]: RS 784.40
-[^15]: Introdotto dal n. I della LF del 5 ott. 2007 (RU 2008 2421; FF 2006 3135). Nuovo testo giusta il n. I della LF del 27 set. 2019, in vigore il 1° apr. 2020 (RU 2020 1003; FF 2018 505).
-[^16]: Introdotto dal n. I della LF del 5 ott. 2007, in vigore dal 1° lug. 2008 (RU 2008 2421; FF 2006 3135).
-[^17]: Introdotto dal n. I della LF del 5 ott. 2007 (RU 2008 2421; FF 2006 3135). Nuovo testo giusta il n. I della LF del 27 set. 2019, in vigore il 1° apr. 2020 (RU 2020 1003; FF 2018 505).
-[^18]: Introdotto dal n. I della LF del 5 ott. 2007, in vigore dal 1° lug. 2008 (RU 2008 2421; FF 2006 3135).
-[^19]: Introdotto dal n. I della LF del 5 ott. 2007, in vigore dal 1° lug. 2008 (RU 2008 2421; FF 2006 3135).
+[^15]: Introdotto dalla cifra I della LF del 5 ott. 2007 (RU 2008 2421; FF 2006 3135). Nuovo testo giusta la cifra I della LF del 27 set. 2019, in vigore il 1° apr. 2020 (RU 2020 1003; FF 2018 505).
+[^16]: Introdotto dalla cifra I della LF del 5 ott. 2007, in vigore dal 1° lug. 2008 (RU 2008 2421; FF 2006 3135).
+[^17]: Introdotto dalla cifra I della LF del 5 ott. 2007 (RU 2008 2421; FF 2006 3135). Nuovo testo giusta la cifra I della LF del 27 set. 2019, in vigore il 1° apr. 2020 (RU 2020 1003; FF 2018 505).
+[^18]: Introdotto dalla cifra I della LF del 5 ott. 2007, in vigore dal 1° lug. 2008 (RU 2008 2421; FF 2006 3135).
+[^19]: Introdotto dalla cifra I della LF del 5 ott. 2007, in vigore dal 1° lug. 2008 (RU 2008 2421; FF 2006 3135).
 [^20]: RS 784.40
-[^21]: Introdotto dal n. I della LF del 5 ott. 2007, (RU 2008 2421; FF 2006 3135). Nuovo testo giusta l’all. del DF del 21 giu. 2019 che approva il Trattato di Marrakech volto a facilitare l’accesso alle opere pubblicate per le persone non vedenti, con disabilità visive o con altre difficoltà nella lettura di testi a stampa e lo traspone nel diritto svizzero, in vigore dal 1° apr. 2020 (RU 2020 1013; FF 2018 505).
-[^22]: Introdotto dal n. I della LF del 27 set. 2019, in vigore il 1° apr. 2020 (RU 2020 1003; FF 2018 505).
-[^23]: Introdotto dal n. I della LF del 27 set. 2019, in vigore il 1° apr. 2020 (RU 2020 1003; FF 2018 505).
-[^24]: Introdotta dal n. I della LF del 27 set. 2019, in vigore il 1° apr. 2020 (RU 2020 1003; FF 2018 505).
+[^21]: Introdotto dalla cifra I della LF del 5 ott. 2007, (RU 2008 2421; FF 2006 3135). Nuovo testo giusta l’all. del DF del 21 giu. 2019 che approva il Trattato di Marrakech volto a facilitare l’accesso alle opere pubblicate per le persone non vedenti, con disabilità visive o con altre difficoltà nella lettura di testi a stampa e lo traspone nel diritto svizzero, in vigore dal 1° apr. 2020 (RU 2020 1013; FF 2018 505).
+[^22]: Introdotto dalla cifra I della LF del 27 set. 2019, in vigore il 1° apr. 2020 (RU 2020 1003; FF 2018 505).
+[^23]: Introdotto dalla cifra I della LF del 27 set. 2019, in vigore il 1° apr. 2020 (RU 2020 1003; FF 2018 505).
+[^24]: Introdotta dalla cifra I della LF del 27 set. 2019, in vigore il 1° apr. 2020 (RU 2020 1003; FF 2018 505).
 [^25]: Rettificato dalla Commissione di redazione dell’AF (art. 58, cpv. 1, LParl – RS 171.10).
-[^26]: Introdotto dal n. I della LF del 27 set. 2019, in vigore il 1° apr. 2020 (RU 2020 1003; FF 2018 505).
+[^26]: Introdotto dalla cifra I della LF del 27 set. 2019, in vigore il 1° apr. 2020 (RU 2020 1003; FF 2018 505).
 [^27]: Rettificato dalla Commissione di redazione dell’AF (art. 58, cpv. 1, LParl – RS 171.10).
 [^28]: Rettificato dalla Commissione di redazione dell’AF (art. 58, cpv. 1, LParl – RS 171.10).
 [^29]: Rettificato dalla Commissione di redazione dell’AF (art. 58, cpv. 1, LParl – RS 171.10).
@@ -1165,46 +1206,46 @@ Data dell’entrata in vigore:[^111] 1° luglio 1993<br>Art. 74 cpv. 1: 1° genn
 [^34]: Nuovo testo giusta l’art. 2 del DF del 5 ott. 2007, in vigore dal 1° lug. 2008 (RU 2008 2497; FF 2006 3135).
 [^35]: Introdotto dall’art. 2 del DF del 5 ott. 2007, in vigore dal 1° lug. 2008 (RU 2008 2497; FF 2006 3135).
 [^36]: RS 210
-[^37]: Nuovo testo giusta il n. I della LF del 5 ott. 2007, in vigore dal 1° lug. 2008 (RU 2008 2421; FF 2006 3135).
-[^38]: Introdotto dal n. I della LF del 27 set. 2019, in vigore il 1° apr. 2020 (RU 2020 1003; FF 2018 505).
+[^37]: Nuovo testo giusta la cifra I della LF del 5 ott. 2007, in vigore dal 1° lug. 2008 (RU 2008 2421; FF 2006 3135).
+[^38]: Introdotto dalla cifra I della LF del 27 set. 2019, in vigore il 1° apr. 2020 (RU 2020 1003; FF 2018 505).
 [^39]: Nuovo testo giusta l’art. 2 del DF del 5 ott. 2007, in vigore dal 1° lug. 2008 (RU 2008 2497; FF 2006 3135).
 [^40]: Introdotta dall’art. 2 del DF del 5 ott. 2007, in vigore dal 1° lug. 2008 (RU 2008 2497; FF 2006 3135).
-[^41]: Nuovo testo giusta il n. I della LF del 27 set. 2019, in vigore il 1° apr. 2020 (RU 2020 1003; FF 2018 505).
+[^41]: Nuovo testo giusta la cifra I della LF del 27 set. 2019, in vigore il 1° apr. 2020 (RU 2020 1003; FF 2018 505).
 [^42]: Introdotto dall’art. 2 del DF del 5 ott. 2007, in vigore dal 1° lug. 2008 (RU 2008 2497; FF 2006 3135).
 [^43]: Introdotto dall’art. 2 del DF del 5 ott. 2007, in vigore dal 1° lug. 2008 (RU 2008 2497; FF 2006 3135).
-[^44]: Introdotto dal n. I della LF del 27 set. 2019, in vigore il 1° apr. 2020 (RU 2020 1003; FF 2018 505).
-[^45]: Introdotta dal n. I della LF del 5 ott. 2007, in vigore dal 1° lug. 2008 (RU 2008 2421; FF 2006 3135).
-[^46]: Nuovo testo giusta il n. I della LF del 27 set. 2019, in vigore il 1° apr. 2020 (RU 2020 1003; FF 2018 505).
-[^47]: Nuovo testo giusta il n. I della LF del 5 ott. 2007, in vigore dal 1° lug. 2008 (RU 2008 2421; FF 2006 3135).
+[^44]: Introdotto dalla cifra I della LF del 27 set. 2019, in vigore il 1° apr. 2020 (RU 2020 1003; FF 2018 505).
+[^45]: Introdotta dalla cifra I della LF del 5 ott. 2007, in vigore dal 1° lug. 2008 (RU 2008 2421; FF 2006 3135).
+[^46]: Nuovo testo giusta la cifra I della LF del 27 set. 2019, in vigore il 1° apr. 2020 (RU 2020 1003; FF 2018 505).
+[^47]: Nuovo testo giusta la cifra I della LF del 5 ott. 2007, in vigore dal 1° lug. 2008 (RU 2008 2421; FF 2006 3135).
 [^48]: Nuovo testo giusta l’all. n. 3 della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
-[^49]: Introdotto dal n. I della LF del 27 set. 2019, in vigore il 1° apr. 2020 (RU 2020 1003; FF 2018 505).
-[^50]: Nuovo testo giusta il n. I della LF del 27 set. 2019, in vigore il 1° apr. 2020 (RU 2020 1003; FF 2018 505).
-[^51]: Nuova espr. giusta il n. I della LF del 27 set. 2019, in vigore il 1° apr. 2020 (RU 2020 1003; FF 2018 505). Di detta mod. é tenuto conto unicamente nelle disp. menzionate nella RU.
-[^52]: Nuovo testo giusta il n. I della LF del 27 set. 2019, in vigore il 1° apr. 2020 (RU 2020 1003; FF 2018 505).
-[^53]: Introdotto dal n. I della LF del 27 set. 2019, in vigore il 1° apr. 2020 (RU 2020 1003; FF 2018 505).
-[^54]: Nuovo testo giusta il n. I della LF del 27 set. 2019, in vigore il 1° apr. 2020 (RU 2020 1003; FF 2018 505).
+[^49]: Introdotto dalla cifra I della LF del 27 set. 2019, in vigore il 1° apr. 2020 (RU 2020 1003; FF 2018 505).
+[^50]: Nuovo testo giusta la cifra I della LF del 27 set. 2019, in vigore il 1° apr. 2020 (RU 2020 1003; FF 2018 505).
+[^51]: Nuova espr. giusta la cifra I della LF del 27 set. 2019, in vigore il 1° apr. 2020 (RU 2020 1003; FF 2018 505). Di detta mod. é tenuto conto unicamente nelle disp. menzionate nella RU.
+[^52]: Nuovo testo giusta la cifra I della LF del 27 set. 2019, in vigore il 1° apr. 2020 (RU 2020 1003; FF 2018 505).
+[^53]: Introdotto dalla cifra I della LF del 27 set. 2019, in vigore il 1° apr. 2020 (RU 2020 1003; FF 2018 505).
+[^54]: Nuovo testo giusta la cifra I della LF del 27 set. 2019, in vigore il 1° apr. 2020 (RU 2020 1003; FF 2018 505).
 [^55]: RS 172.021
-[^56]: Introdotto dal n. I della LF del 27 set. 2019, in vigore il 1° apr. 2020 (RU 2020 1003; FF 2018 505).
+[^56]: Introdotto dalla cifra I della LF del 27 set. 2019, in vigore il 1° apr. 2020 (RU 2020 1003; FF 2018 505).
 [^57]: Nuovo testo giusta il n. 1 dell’all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
-[^58]: Introdotto dall’art. 2 del DF del 5 ott. 2007 (RU 2008 2497; FF 2006 3135). Nuovo testo giusta il n. I della LF del 27 set. 2019, in vigore il 1° apr. 2020 (RU 2020 1003; FF 2018 505).
+[^58]: Introdotto dall’art. 2 del DF del 5 ott. 2007 (RU 2008 2497; FF 2006 3135). Nuovo testo giusta la cifra I della LF del 27 set. 2019, in vigore il 1° apr. 2020 (RU 2020 1003; FF 2018 505).
 [^59]: RS 220
 [^60]: Introdotto dall’all. n. 1 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
 [^61]: Nuovo testo giusta l’all. n. 1 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
-[^62]: Abrogato dall’all. 1 n. II 9 del Codice di procedura civile del 19 dic. 2008, con effetto dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
-[^63]: Nuovo testo giusta l’all. 1 n. II 9 del Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
+[^62]: Abrogato dall’all. 1 cifra II n. 9 del Codice di procedura civile del 19 dic. 2008, con effetto dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
+[^63]: Nuovo testo giusta l’all. 1 cifra II n. 9 del Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
 [^64]: Introdotto dall’all. n. 1 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
 [^65]: Nuovo testo giusta l’art. 2 del DF del 5 ott. 2007, in vigore dal 1° lug. 2008 (RU 2008 2497; FF 2006 3135).
 [^66]: Introdotta dall’art. 2 del DF del 5 ott. 2007, in vigore dal 1° lug. 2008 (RU 2008 2497; FF 2006 3135).
 [^67]: Nuovo testo giusta l’art. 2 del DF del 5 ott. 2007, in vigore dal 1° lug. 2008 (RU 2008 2497; FF 2006 3135).
 [^68]: Nuovo testo giusta l’all. n. 1 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
-[^69]: Per. abrogato dal n. I 4 della LF del 17 dic. 2021 sull’armonizzazione delle pene, con effetto dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^69]: Per. abrogato dalla cifra I n. 4 della LF del 17 dic. 2021 sull’armonizzazione delle pene, con effetto dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
 [^70]: Nuovo testo giusta l’art. 2 del DF del 5 ott. 2007, in vigore dal 1° lug. 2008 (RU 2008 2497; FF 2006 3135).
 [^71]: Nuovo testo giusta l’art. 2 del DF del 5 ott. 2007, in vigore dal 1° lug. 2008 (RU 2008 2497; FF 2006 3135).
 [^72]: Nuovo testo giusta l’art. 2 del DF del 5 ott. 2007, in vigore dal 1° lug. 2008 (RU 2008 2497; FF 2006 3135).
 [^73]: Introdotta dall’art. 2 del DF del 5 ott. 2007, in vigore dal 1° lug. 2008 (RU 2008 2497; FF 2006 3135).
 [^74]: Introdotta dall’art. 2 del DF del 5 ott. 2007, in vigore dal 1° lug. 2008 (RU 2008 2497; FF 2006 3135).
 [^75]: Nuovo testo giusta l’all. n. 1 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
-[^76]: Per. abrogato dal n. I 4 della LF del 17 dic. 2021 sull’armonizzazione delle pene, con effetto dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^76]: Per. abrogato dalla cifra I n. 4 della LF del 17 dic. 2021 sull’armonizzazione delle pene, con effetto dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
 [^77]: Nuovo testo giusta l’art. 2 del DF del 5 ott. 2007, in vigore dal 1° lug. 2008 (RU 2008 2497; FF 2006 3135).
 [^78]: Introdotto dall’art. 2 del DF del 5 ott. 2007, in vigore dal 1° lug. 2008 (RU 2008 2497; FF 2006 3135).
 [^79]: Nuovo testo giusta l’all. n. 1 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
@@ -1215,28 +1256,34 @@ Data dell’entrata in vigore:[^111] 1° luglio 1993<br>Art. 74 cpv. 1: 1° genn
 [^84]: Nuovo testo giusta l’all. n. 19 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
 [^85]: RS 173.32
 [^86]: RS 172.021
-[^87]: Nuovo testo giusta il n. I della LF del 27 set. 2019, in vigore il 1° apr. 2020 (RU 2020 1003; FF 2018 505).
-[^88]: Nuovo testo giusta il n. I 1 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore il 1° gen. 2022 (RU 2020 2743).
-[^89]: Nuovo testo giusta l’all. n. 1 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
-[^90]: Nuovo testo giusta il n. I 1 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore il 1° gen. 2022 (RU 2020 2743).
-[^91]: Nuova espr. giusta il n. I 1 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore il 1° gen. 2022 (RU 2020 2743). Di detta mod. é tenuto conto in tutto il presente testo.
-[^92]: Nuovo testo giusta l’all. n. 3 della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
-[^93]: Nuovo testo giusta l’all. n. 3 della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
-[^94]: Nuovo testo giusta l’all. n. 1 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
-[^95]: Nuovo testo giusta l’all. n. 1 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
-[^96]: Nuovo testo giusta l’all. n. 3 della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
+[^87]: Nuovo testo giusta la cifra I della LF del 27 set. 2019, in vigore il 1° apr. 2020 (RU 2020 1003; FF 2018 505).
+[^88]: Nuovo testo giusta la cifra I n. 2 della LF del 22 dic. 2023 che introduce una procedura semplificata per la distruzione di piccoli invii nel diritto della proprietà intellettuale, in vigore dal 1° lug. 2025 (RU 2025 313; FF 2023 1184).
+[^89]: Nuovo testo giusta la cifra I n. 2 della LF del 22 dic. 2023 che introduce una procedura semplificata per la distruzione di piccoli invii nel diritto della proprietà intellettuale, in vigore dal 1° lug. 2025 (RU 2025 313; FF 2023 1184).
+[^90]: Nuovo testo giusta la cifra I n. 2 della LF del 22 dic. 2023 che introduce una procedura semplificata per la distruzione di piccoli invii nel diritto della proprietà intellettuale, in vigore dal 1° lug. 2025 (RU 2025 313; FF 2023 1184).
+[^91]: Nuova espr. giusta il n. I 4 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743). Di detta mod. è tenuto conto in tutto il presente testo.
+[^92]: Nuovo testo giusta la cifra I n. 2 della LF del 22 dic. 2023 che introduce una procedura semplificata per la distruzione di piccoli invii nel diritto della proprietà intellettuale, in vigore dal 1° lug. 2025 (RU 2025 313; FF 2023 1184).
+[^93]: Introdotto dall’all. n. 1 della LF del 22 giu. 2007 (RU 2008 2551; FF 2006 1). Nuovo testo giusta la cifra I n. 2 della LF del 22 dic. 2023 che introduce una procedura semplificata per la distruzione di piccoli invii nel diritto della proprietà intellettuale, in vigore dal 1° lug. 2025 (RU 2025 313; FF 2023 1184).
+[^94]: Introdotto dall’all. n. 1 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
+[^95]: Nuovo testo giusta la cifra I n. 2 della LF del 22 dic. 2023 che introduce una procedura semplificata per la distruzione di piccoli invii nel diritto della proprietà intellettuale, in vigore dal 1° lug. 2025 (RU 2025 313; FF 2023 1184).
+[^96]: Nuovo testo giusta la cifra I n. 2 della LF del 22 dic. 2023 che introduce una procedura semplificata per la distruzione di piccoli invii nel diritto della proprietà intellettuale, in vigore dal 1° lug. 2025 (RU 2025 313; FF 2023 1184).
 [^97]: Introdotto dall’all. n. 1 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
-[^98]: Introdotto dall’all. n. 1 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
-[^99]: Introdotto dall’all. n. 1 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
-[^100]: Introdotto dall’all. n. 1 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
-[^101]: Introdotto dall’all. n. 1 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
+[^98]: Nuovo testo giusta la cifra I n. 2 della LF del 22 dic. 2023 che introduce una procedura semplificata per la distruzione di piccoli invii nel diritto della proprietà intellettuale, in vigore dal 1° lug. 2025 (RU 2025 313; FF 2023 1184).
+[^99]: Abrogato dalla cifra I n. 2 della LF del 22 dic. 2023 che introduce una procedura semplificata per la distruzione di piccoli invii nel diritto della proprietà intellettuale, con effetto dal 1° lug. 2025 (RU 2025 313; FF 2023 1184).
+[^100]: Nuovo testo giusta la cifra I n. 2 della LF del 22 dic. 2023 che introduce una procedura semplificata per la distruzione di piccoli invii nel diritto della proprietà intellettuale, in vigore dal 1° lug. 2025 (RU 2025 313; FF 2023 1184).
+[^101]: Abrogato dalla cifra I n. 2 della LF del 22 dic. 2023 che introduce una procedura semplificata per la distruzione di piccoli invii nel diritto della proprietà intellettuale, con effetto dal 1° lug. 2025 (RU 2025 313; FF 2023 1184).
 [^102]: Introdotto dall’all. n. 1 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
-[^103]: Introdotto dall’all. n. 1 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
-[^104]: Introdotto dall’all. n. 1 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
-[^105]: Introdotto dal n. I della LF del 27 set. 2019, in vigore il 1° apr. 2020 (RU 2020 1003; FF 2018 505).
-[^106]: [CS 2 801; RU 1955 885, 1028]
-[^107]: [CS 2 818]
-[^108]: Introdotto dal n. I della LF del 27 set. 2019, in vigore il 1° apr. 2020 (RU 2020 1003; FF 2018 505).
-[^109]: Introdotto dall’all. n. 1 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
-[^110]: [CS 2 818]
-[^111]: DCF del 26 apr. 1993.
+[^103]: Ora: art. 77 cpv. 3 e 4.
+[^104]: Introdotto dall’all. n. 1 della LF del 22 giu. 2007 (RU 2008 2551; FF 2006 1). Nuovo testo giusta la cifra I n. 2 della LF del 22 dic. 2023 che introduce una procedura semplificata per la distruzione di piccoli invii nel diritto della proprietà intellettuale, in vigore dal 1° lug. 2025 (RU 2025 313; FF 2023 1184).
+[^105]: Introdotto dall’all. n. 1 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
+[^106]: Introdotto dall’all. n. 1 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
+[^107]: Nuovo testo giusta la cifra I n. 2 della LF del 22 dic. 2023 che introduce una procedura semplificata per la distruzione di piccoli invii nel diritto della proprietà intellettuale, in vigore dal 1° lug. 2025 (RU 2025 313; FF 2023 1184).
+[^108]: Introdotto dall’all. n. 1 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
+[^109]: Nuovo testo giusta la cifra I n. 2 della LF del 22 dic. 2023 che introduce una procedura semplificata per la distruzione di piccoli invii nel diritto della proprietà intellettuale, in vigore dal 1° lug. 2025 (RU 2025 313; FF 2023 1184).
+[^110]: Introdotto dalla cifra I n. 2 della LF del 22 dic. 2023 che introduce una procedura semplificata per la distruzione di piccoli invii nel diritto della proprietà intellettuale, in vigore dal 1° lug. 2025 (RU 2025 313; FF 2023 1184).
+[^111]: Introdotto dalla cifra I della LF del 27 set. 2019, in vigore il 1° apr. 2020 (RU 2020 1003; FF 2018 505).
+[^112]: [CS 2 801; RU 1955 885, 1028]
+[^113]: [CS 2 818]
+[^114]: Introdotto dalla cifra I della LF del 27 set. 2019, in vigore il 1° apr. 2020 (RU 2020 1003; FF 2018 505).
+[^115]: Introdotto dall’all. n. 1 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
+[^116]: [CS 2 818]
+[^117]: DCF del 26 apr. 1993.

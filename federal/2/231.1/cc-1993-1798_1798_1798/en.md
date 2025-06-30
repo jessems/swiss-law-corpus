@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/1798_1798_1798"
 title: "Federal Act of 9 October 1992 on Copyright and Related Rights (Copyright Act, CopA)"
 short: "CopA"
 lang: "en"
-version: "2023-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1798_1798_1798/20230701/en/xml/fedlex-data-admin-ch-eli-cc-1993-1798_1798_1798-20230701-en-xml-4.xml"
+version: "2025-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1798_1798_1798/20250701/en/xml/fedlex-data-admin-ch-eli-cc-1993-1798_1798_1798-20250701-en-xml-6.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Federal Act on Copyright and Related Rights
 
 (Copyright Act, CopA)
 
-of 9 October 1992 (Status as of 1 July 2023)
+of 9 October 1992 (Status as of 1 July 2025)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -200,8 +200,8 @@ No remuneration is owed if:
 - b.
   the audio-visual work is one of the following:
   - 1. company profile films, industrial films, advertising or promotional films, computer games, services or commissioned works by broadcasting organisations or other works in the field of journalism that are created under an employment contract or that are commissioned,
-  - 2. archived works of broadcasting organisations (Art. 22*a*),
-  - 3. orphan works (Art. 22*b*).
+  - 2. archived works of broadcasting organisations (Art. 22a),
+  - 3. orphan works (Art. 22b).
 
 <sup>3</sup> The right to remuneration is inalienable and unwaivable and only the authors are entitled to claim it; it substitutes any remuneration for the contractually agreed use of the audio-visual work. It may only be asserted by the approved collective rights management organisations.
 
@@ -449,7 +449,7 @@ A work forming part of a collection accessible to the public may be reproduced i
 Protection expires:
 
 - a. in the case of computer programs, 50 years after the death of the author;
-- [tab] a<sup>bis</sup>.[^23] 50 years after production for photographic depictions and depictions of three-dimensional objects produced by a process similar to that of photography if the depictions do not have individual character;
+- a<sup>bis</sup>.[^23] 50 years after production for photographic depictions and depictions of three-dimensional objects produced by a process similar to that of photography if the depictions do not have individual character;
 - b. in the case of all other works, 70 years after the death of the author.
 
 <sup>3</sup> Where it is has to be assumed that the author has been dead for more than 50 or 70 years[^24] respectively, protection no longer applies.
@@ -875,15 +875,14 @@ Any person whose copyright or related right is infringed or threatened may reque
 
 ###### Art. 65[^63] Preliminary measures
 
-<sup>1</sup> Any person requesting preliminary measures may, in particular, request that the court orders measures to:
+<sup>1</sup>
 
-secure evidence;
+Any person requesting preliminary measures may, in particular, request that the court orders measures to:
 
-establish the origin of items unlawfully manufactured or placed on the market;
-
-preserve the existing state of affairs; or
-
-provisionally enforce claims for injunctive relief and remedy infringement.
+- a. secure evidence;
+- b. establish the origin of items unlawfully manufactured or placed on the market;
+- c. preserve the existing state of affairs; or
+- d. provisionally enforce claims for injunctive relief and remedy infringement.
 
 ###### Art. 66 Publication of the judgment
 
@@ -993,39 +992,61 @@ The procedure for appeals before the Federal Administrative Court is subject to 
 - c. For filing a response, the Federal Administrative Court sets a time limit of a maximum 30 days, which cannot be extended.
 - d. An exchange of written submissions under Article 57 paragraph 2 APA generally does not take place.[^87]
 
-## Chapter 4 Assistance provided by the Federal Office for Customs and Border Security[^88]
+## Chapter 4 Assistance in connection with Goods being brought into or taken out of the Customs Territory [^88]
 
 ###### Art. 75[^89] Notification of suspicious goods
 
-<sup>1</sup> The Federal Office for Customs and Border Security (FOCBS) is authorised to notify the owners of copyright or related rights as well as the authorised collective rights management organisations if there is any suspicion that goods the distribution of which would violate legislation applicable in Switzerland on copyright or related rights may be imported, exported or carried in transit.[^90]
+<sup>1</sup> The Federal Office for Customs and Border Security (FOCBS) is authorised to notify the owners of copyright or related rights and the authorised collective rights management organisations if there is any suspicion that goods are about to be brought into or taken out of the customs territory whose distribution would violate legislation applicable in Switzerland on copyright and related rights.
 
-<sup>2</sup> In such cases, the FOCBS[^91] is authorised to withhold the goods for three working days in order that the persons entitled may file an application in accordance with Article 76 paragraph 1.
+<sup>2</sup> In such cases, the FOCBS is authorised to withhold the goods for three working days in order that the persons entitled may file an application in accordance with Article 76.
 
-###### Art. 76 Application for assistance
+###### Art. 76[^90] Application for assistance
 
-<sup>1</sup> If owners or licensees of copyright or related rights entitled to institute proceedings or an authorised collective rights management organisation have clear indications that goods the distribution of which would violate legislation applicable in Switzerland on copyright or related rights may imminently be brought into or taken out of Swiss customs territory, they may request the FOCBS in writing to refuse the release of the goods.[^92]
+<sup>1</sup> If owners or licensees of copyright or related rights that are entitled to institute proceedings or authorised collective rights management organisations have clear indications that goods are about to be brought into or taken out of the customs territory whose distribution would violate legislation applicable in Switzerland on copyright or related rights, they may request the FOCBS in writing to refuse the release of the goods.
 
-<sup>2</sup> The applicants must provide all the relevant information available to them that is required by the FOCBS in order to decide on the application. In particular, they shall provide a precise description of the goods.
+<sup>2</sup>
 
-<sup>3</sup> The FOCBS makes the final decision on the application. It may charge a fee to cover the administrative costs.[^93]
+Applicants may at the same time apply in writing for the goods to be destroyed:
 
-###### Art. 77[^94] Withholding of goods
+- a. in accordance with the ordinary procedure (Art. 77*c*–77*h*); or
+- b. in accordance with the simplified procedure (Art. 77*h*<sup>bis</sup>) if the consignment is small.
 
-<sup>1</sup> If the FOCBS, as a result of an application under Article 76 paragraph 1, has grounds to suspect that certain goods that violate legislation applicable in Switzerland on copyright or related rights may be brought into or taken out of Swiss customs territory, then it shall notify the applicant and the declarant, holder or owner of the goods accordingly.[^95]
+<sup>3</sup> In the application in accordance with paragraph 2, they may request that the goods be handed over to them so that they can destroy them themselves.
 
-<sup>2</sup> The FOCBS shall withhold the goods for a maximum of ten working days from the time of notification pursuant to paragraph 1 so that the applicant may obtain preliminary measures.
+<sup>4</sup> The application in accordance with paragraph 2 letter a must not result in the time limits for obtaining preliminary measures in accordance with Article 77 paragraphs 3 and 4 being extended.
 
-<sup>3</sup> Where justified by the circumstances, it may withhold the goods for a maximum of ten additional working days.
+<sup>5</sup> The Federal Council shall determine what constitutes a small consignment, taking into account in particular the number of units contained in a consignment.
 
-###### Art. 77a[^96] Samples
+<sup>6</sup> Applicants shall provide all the information available to them that the FOCBS requires in order to be able to decide on the application; this shall include a precise description of the goods.
 
-<sup>1</sup> While the goods are being withheld, the FOCBS is authorised to hand over or deliver to the applicant, on request, samples for examination or to permit the applicant to inspect the goods being withheld.
+<sup>7</sup> The FOCBS makes the final decision on the application. It may charge a fee to cover the administrative costs.
+
+###### Art. 77[^91] Detention of goods
+
+<sup>1</sup>
+
+If, as a result of an application for assistance in accordance with Article 76 paragraph 1, the FOCBS has grounds to suspect that transporting the goods into or out of the customs territory may violate the legislation on copyright and related rights applicable in Switzerland, it shall:
+
+- a. detain the goods; and
+- b. notify the applicant and the declarant, holder or owner of the goods.
+
+<sup>2</sup> If an application for the destruction of small consignments (Art. 76 para. 2 let. b) was submitted with the application for assistance in accordance with Article 76 paragraph 1, the procedure shall be governed exclusively by Article 77*h*<sup>bis</sup>.
+
+<sup>3</sup> The FOCBS shall detain the goods for a maximum of ten working days from the date on which the applicant received the notification in accordance with paragraph 1 letter b so that the applicant may obtain preliminary measures.
+
+<sup>4</sup> Where justified by the circumstances, it may detain the goods for a maximum of ten additional working days.
+
+<sup>5</sup> If the consignment is small, the FOCBS may transfer responsibility for the notification in accordance with paragraph 1 letter b and the further procedural steps to the IPI.
+
+###### Art. 77a[^92] Samples
+
+<sup>1</sup> While the goods are being withheld, the FOCBS[^93] is authorised to hand over or deliver to the applicant, on request, samples for examination or to permit the applicant to inspect the goods being withheld.
 
 <sup>2</sup> The samples are collected and delivered at the expense of the applicant.
 
 <sup>3</sup> They must be returned after the examination has been carried out, if this is reasonable. If samples are retained by the applicant, they are subject to the provisions of customs legislation.
 
-###### Art. 77b[^97] Safeguarding manufacturing and trade secrets
+###### Art. 77b[^94] Safeguarding manufacturing and trade secrets
 
 <sup>1</sup> At the same time as notification is made in accordance with Article 77 paragraph 1, the FOCBS shall inform the declarant, holder or owner of the goods of the possible handover of samples or the opportunity to inspect them in accordance with Article 77*a* paragraph 1.
 
@@ -1033,43 +1054,62 @@ The procedure for appeals before the Federal Administrative Court is subject to 
 
 <sup>3</sup> The FOCBS may refuse to hand over samples on a reasoned request from the declarant, holder or owner.
 
-###### Art. 77c[^98] Application for destruction of the goods
+###### Art. 77c[^95] Application for destruction of the goods[^96]
 
-<sup>1</sup> When making an application under Article 76 paragraph 1, the applicant may submit a written request for the FOCBS to destroy the goods.
+<sup>1</sup> …[^97]
 
 <sup>2</sup> If an application for destruction is made, the FOCBS shall notify the declarant, holder or owner of the goods accordingly as part of the notification made under Article 77 paragraph 1.
 
-<sup>3</sup> The application for destruction does not result in the time limits for obtaining preliminary measures under Article 77 paragraphs 2 and 3 being extended.
+<sup>3</sup> …[^98]
 
 ###### Art. 77d[^99] Consent
 
 <sup>1</sup> The destruction of the goods requires the consent of the declarant, holder or owner.
 
-<sup>2</sup> Consent is deemed to be given if the declarant, holder or owner does not expressly object to the destruction within the time limits given under Article 77 paragraphs 2 and 3.
+<sup>2</sup> Consent is deemed to be given if the declarant, holder or owner does not expressly object to the destruction within the time limits given under Article 77 paragraphs 2 and 3[^100].
 
-###### Art. 77e[^100] Evidence
+###### Art. 77e[^101] Evidence
 
 Before the destruction of the goods, the FOCBS shall remove samples and hold them in safekeeping as evidence in any actions for damages.
 
-###### Art. 77f[^101] Damages
+###### Art. 77f[^102] Damages
 
 <sup>1</sup> If the destruction of the goods proves to be unjustified, the applicant is exclusively liable for the resultant loss.
 
 <sup>2</sup> If the declarant, holder or owner has given express written consent for the destruction, no claims for damages may be made against the applicant if the destruction later proves to be unjustified.
 
-###### Art. 77g[^102] Costs
+###### Art. 77g[^103] Costs
 
 <sup>1</sup> The destruction of the goods is carried out at the expense of the applicant.
 
 <sup>2</sup> The costs for collecting and safekeeping samples under Article 77*e* are decided by the court in connection with the assessment of claims for damages in accordance with Article 77*f* paragraph 1.
 
-###### Art. 77h[^103] Accountability statement and damages
+###### Art. 77h[^104] Accountability statement and damages
 
 <sup>1</sup> If it is anticipated that withholding the goods may lead to a loss being incurred, the FOCBS may make the withholding of the goods dependent on the applicant providing them with an accountability statement. As an alternative to this statement and where justified by the circumstances, the FOCBS may request the applicant to provide appropriate security.
 
 <sup>2</sup> The applicant is liable for any losses incurred from withholding the goods and from collecting the samples if preliminary measures are not ordered or prove to be unjustified.
 
-# Title 5a[^104] Processing of Personal Data for the purpose of Filing a Criminal Complaint or Reporting a Criminal Offence
+###### Art. 77h<sup>bis</sup>[^105] Simplified procedure for destroying small consignments
+
+<sup>1</sup>
+
+The FOCBS shall detain goods if the consignment is small and:
+
+- a. based on an application for assistance in accordance with Article 76 paragraph 1, it has grounds to suspect that transporting the goods into or out of the customs territory may violate the legislation on copyright and related rights applicable in Switzerland; and
+- b. an application for the destruction of small consignments (Art. 76 para. 2 let. b) has been submitted.
+
+<sup>2</sup> It may transfer responsibility for conducting the further procedure to the IPI.
+
+<sup>3</sup> The competent authority shall provide the declarant, holder or owner of the goods with notification of the suspicion and of the detained goods and inform him that the goods will be destroyed if he does not expressly object to the destruction within ten working days of receiving this notification.
+
+<sup>4</sup> If the declarant, holder or owner expressly objects to the destruction within the time limit specified in paragraph 3, the competent authority shall notify the applicant accordingly. The further procedure shall be governed *mutatis mutandis* by Articles 77 paragraphs 3 and 4, 77*a*, 77*b* and 77*h*.
+
+<sup>5</sup> If the declarant, holder or owner agrees to the destruction or does not give an opinion within the time limit specified in paragraph 3, the competent authority shall destroy the goods at the applicant’s expense no earlier than three months after the notification specified in paragraph 3 or hand them over to the applicant for destruction if the applicant has requested this in accordance with Article 76 paragraph 3. Claims for damages by the applicant against the declarant, holder or owner are excluded.
+
+<sup>6</sup> The competent authority shall provide the applicant with information about the quantity and type of the goods destroyed in accordance with paragraph 5 and about the senders, whether inside or outside Switzerland.
+
+# Title 5a[^106] Processing of Personal Data for the purpose of Filing a Criminal Complaint or Reporting a Criminal Offence
 
 ###### Art. 77i
 
@@ -1091,8 +1131,8 @@ The Federal Council enacts the implementing provisions.
 
 The following are repealed:
 
-- a. the Federal Act of 7 December 1922[^105] on Copyright in Literary and Artistic Works;
-- b. the Federal Act of 25 September 1940[^106] on the Collection of Copyright Royalties.
+- a. the Federal Act of 7 December 1922[^107] on Copyright in Literary and Artistic Works;
+- b. the Federal Act of 25 September 1940[^108] on the Collection of Copyright Royalties.
 
 ## Chapter 2 Transitional Provisions
 
@@ -1108,15 +1148,15 @@ The following are repealed:
 
 <sup>2</sup> Unless otherwise agreed, such contracts do not apply to rights first created by this Act.
 
-<sup>3</sup> Articles 13*a* and 35*a* do not apply to agreements concluded before the Amendment of 27 September 2019 came into force.[^107]
+<sup>3</sup> Articles 13*a* and 35*a* do not apply to agreements concluded before the Amendment of 27 September 2019 came into force.[^109]
 
-###### Art. 81a[^108] Licensees’ right of action
+###### Art. 81a[^110] Licensees’ right of action
 
 Article 62 paragraph 3 and Article 65 paragraph 5 apply only to licence agreements that have been concluded or confirmed after the Amendment to this Act dated 22 June 2007 comes into force.
 
 ###### Art. 82 Authorisation for the exploitation of copyright
 
-The collective rights management organisations authorised under the Federal Act of 25 September 1940[^109] on the Collection of Copyright Royalties must request reauthorisation (Art. 41) within six months of the commencement of this Act.
+The collective rights management organisations authorised under the Federal Act of 25 September 1940[^111] on the Collection of Copyright Royalties must request reauthorisation (Art. 41) within six months of the commencement of this Act.
 
 ###### Art. 83 Tariffs
 
@@ -1132,7 +1172,7 @@ The collective rights management organisations authorised under the Federal Act 
 
 <sup>2</sup> The Federal Council shall determine the commencement date.
 
-Commencement date:[^110] 1 July 1993 <br>Art. 74 para. 1: 1 January 1994.
+Commencement date:[^112] 1 July 1993 <br>Art. 74 para. 1: 1 January 1994.
 
 [^1]: SR 101
 [^2]: Amended by Annex No 3 of the FA of 21 June 2013, in force since 1 Jan. 2017 (AS 2015 3631; BBl 2009 8533).
@@ -1221,26 +1261,28 @@ Commencement date:[^110] 1 July 1993 <br>Art. 74 para. 1: 1 January 1994.
 [^85]: SR 173.32
 [^86]: SR 172.021
 [^87]: Amended by No I of the FA of 27 Sept. 2019, in force since 1 April 2020 (AS 2020 1003; BBl 2018 591).
-[^88]: Amended by No I 1 of the O of 12 June 2020 on the Amendment of Legislation as a consequence of the Change to the Name of the Federal Customs Administration as part of its further Development, in force since 1 Jan. 2022 (AS 2020 2743).
-[^89]: Amended by Annex No I of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
-[^90]: Amended by No I 1 of the O of 12 June 2020 on the Amendment of Legislation as a consequence of the Change to the Name of the Federal Customs Administration as part of its further Development, in force since 1 Jan. 2022 (AS 2020 2743).
-[^91]: Name in accordance with No I 1 of the O of 12 June 2020 on the Amendment of Legislation as a consequence of the Change to the Name of the Federal Customs Administration as part of its further Development, in force since 1 Jan. 2022 (AS 2020 2743). This change has been made throughout the text.
-[^92]: Amended by Annex No 3 of the FA of 21 June 2013, in force since 1 Jan. 2017 (AS 2015 3631; BBl 2009 8533).
-[^93]: Amended by Annex No I of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
-[^94]: Amended by Annex No I of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
-[^95]: Amended by Annex No 3 of the FA of 21 June 2013, in force since 1 Jan. 2017 (AS 2015 3631; BBl 2009 8533).
-[^96]: Inserted by Annex No I of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
-[^97]: Inserted by Annex No I of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
-[^98]: Inserted by Annex No I of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
+[^88]: Amended by No 1 2 of the FA of 22 Dec. 2023 on the Introduction of a Simplified Procedure for Destroying Small Consignments in Intellectual Property Law, in force since 1 July 2025 (AS 2025 313; BBl 2023 1184).
+[^89]: Amended by No 1 2 of the FA of 22 Dec. 2023 on the Introduction of a Simplified Procedure for Destroying Small Consignments in Intellectual Property Law, in force since 1 July 2025 (AS 2025 313; BBl 2023 1184).
+[^90]: Amended by No 1 2 of the FA of 22 Dec. 2023 on the Introduction of a Simplified Procedure for Destroying Small Consignments in Intellectual Property Law, in force since 1 July 2025 (AS 2025 313; BBl 2023 1184).
+[^91]: Amended by No 1 2 of the FA of 22 Dec. 2023 on the Introduction of a Simplified Procedure for Destroying Small Consignments in Intellectual Property Law, in force since 1 July 2025 (AS 2025 313; BBl 2023 1184).
+[^92]: Inserted by Annex No I of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
+[^93]: Name in accordance with No I 1 of the O of 12 June 2020 on the Amendment of Legislation because of the Change in Name of the Federal Customs Administration as part of its Further Development, in force since 1 Jan. 2022 (AS 2020 2743). This change has been made throughout the text.
+[^94]: Inserted by Annex No I of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
+[^95]: Inserted by Annex No I of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
+[^96]: Amended by No 1 2 of the FA of 22 Dec. 2023 on the Introduction of a Simplified Procedure for Destroying Small Consignments in Intellectual Property Law, in force since 1 July 2025 (AS 2025 313; BBl 2023 1184).
+[^97]: Repealed by No 1 2 of the FA of 22 Dec. 2023 on the Introduction of a Simplified Procedure for Destroying Small Consignments in Intellectual Property Law, with effect from 1 July 2025 (AS 2025 313; BBl 2023 1184).
+[^98]: Repealed by No 1 2 of the FA of 22 Dec. 2023 on the Introduction of a Simplified Procedure for Destroying Small Consignments in Intellectual Property Law, with effect from 1 July 2025 (AS 2025 313; BBl 2023 1184).
 [^99]: Inserted by Annex No I of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
-[^100]: Inserted by Annex No I of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
+[^100]: Presently: Art. 77 para. 3 and 4.
 [^101]: Inserted by Annex No I of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
 [^102]: Inserted by Annex No I of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
 [^103]: Inserted by Annex No I of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
-[^104]: Inserted by No I of the FA of 27 Sept. 2019, in force since 1 April 2020 (AS 2020 1003; BBl 2018 591).
-[^105]: [BS 2 817; AS 1955 855]
-[^106]: [BS 2 834]
-[^107]: Inserted by No I of the FA of 27 Sept. 2019, in force since 1 April 2020 (AS 2020 1003; BBl 2018 591).
-[^108]: Inserted by Annex No I of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
-[^109]: [BS 2 834]
-[^110]: FCD of 26 April 1993.
+[^104]: Inserted by Annex No I of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
+[^105]: Inserted by No 1 2 of the FA of 22 Dec. 2023 on the Introduction of a Simplified Procedure for Destroying Small Consignments in Intellectual Property Law, in force since 1 July 2025 (AS 2025 313; BBl 2023 1184).
+[^106]: Inserted by No I of the FA of 27 Sept. 2019, in force since 1 April 2020 (AS 2020 1003; BBl 2018 591).
+[^107]: [BS 2 817; AS 1955 855]
+[^108]: [BS 2 834]
+[^109]: Inserted by No I of the FA of 27 Sept. 2019, in force since 1 April 2020 (AS 2020 1003; BBl 2018 591).
+[^110]: Inserted by Annex No I of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
+[^111]: [BS 2 834]
+[^112]: FCD of 26 April 1993.
