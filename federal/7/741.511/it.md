@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/3997_3997_3997"
 title: "Ordinanza del 19 giugno 1995 concernente l'approvazione del tipo di veicoli stradali (OATV)"
 short: "OATV"
 lang: "it"
-version: "2025-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3997_3997_3997/20250501/it/xml/fedlex-data-admin-ch-eli-cc-1995-3997_3997_3997-20250501-it-xml-1.xml"
+version: "2025-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3997_3997_3997/20250701/it/xml/fedlex-data-admin-ch-eli-cc-1995-3997_3997_3997-20250701-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente l’approvazione del tipo <br>di veicoli stradali
 
 (OATV)
 
-del 19 giugno 1995 (Stato 1° maggio 2025)
+del 19 giugno 1995 (Stato 1° luglio 2025)
 
 Il Consiglio federale svizzero,
 
@@ -292,13 +292,13 @@ L’organo di controllo riconosciuto ai sensi dell’articolo 17 capoverso 1[^64
 
 ###### Art. 23 Esecuzione dell’esame tecnico di parti staccate di veicoli, accessori d’equipaggiamento e dispositivi di protezione
 
-<sup>1</sup> In occasione degli esami tecnici di parti staccate di veicoli, accessori d’equipaggiamento e dispositivi di protezione, l’organo di controllo riconosciuto ai sensi dell’articolo 17 capoverso 1 può trattenere un modello di costruzione come prova o oggetto di confronto.
+<sup>1</sup> In occasione degli esami tecnici di parti staccate di veicoli, accessori d’equipaggiamento e dispositivi di protezione, l’organo di controllo riconosciuto ai sensi dell’articolo 17 capoverso 1può trattenere un modello di costruzione come prova o oggetto di confronto.
 
 <sup>2</sup> Per gli oggetti distrutti o resi inutilizzabili in conseguenza dell’esame tecnico non è data pretesa a risarcimento. Ove lo esiga il richiedente, gli oggetti gli sono restituiti.
 
 ###### Art. 24 Comunicazione dei vizi
 
-Se in occasione dell’esame tecnico è accertato che l’oggetto sottoposto a esame non corrisponde o corrisponde soltanto parzialmente alle prescrizioni svizzere, l’organo di controllo riconosciuto ai sensi dell’articolo 17 capoverso 1 comunica i vizi per scritto al richiedente.
+Se in occasione dell’esame tecnico è accertato che l’oggetto sottoposto a esame non corrisponde o corrisponde soltanto parzialmente alle prescrizioni svizzere, l’organo di controllo riconosciuto ai sensi dell’articolo 17 capoverso 1comunica i vizi per scritto al richiedente.
 
 ###### Art. 25 Contrassegno di conformità
 
@@ -312,9 +312,9 @@ Se in occasione dell’esame tecnico è accertato che l’oggetto sottoposto a e
 
 <sup>1</sup> L’Ufficio federale può in ogni tempo ordinare esami della conformità.[^67]
 
-<sup>2</sup> L’esame della conformità è eseguito dall’Ufficio federale sulla base di documenti e giustificativi o in collaborazione con il competente organo di controllo riconosciuto ai sensi dell’articolo 17 capoverso 1.[^68]
+<sup>2</sup> L’esame della conformità è eseguito dall’Ufficio federale sulla base dei giustificativi e dei documenti o in collaborazione con i servizi d’esame competenti.[^68]
 
-<sup>3</sup> I costi dell’esame della conformità come anche dei provvedimenti che ne risultano sono a carico del titolare dell’approvazione del tipo. Se è data un’approvazione del tipo straniera i costi sono a carico dell’importatore.[^69]
+<sup>2</sup> L’esame della conformità è eseguito dall’Ufficio federale sulla base di documenti e giustificativi o in collaborazione con il competente organo di controllo riconosciuto ai sensi dell’articolo 17 capoverso 1.[^69]
 
 <sup>4</sup> Possono essere disposti esami della conformità anche per oggetti immatricolati sulla base di una scheda tecnica, di una valutazione della conformità o di una certificazione della conformità.[^70]
 
@@ -544,10 +544,10 @@ Sottostanno all’approvazione del tipo i veicoli e oggetti seguenti, fabbricati
   - – luci di lavoro;
   - – contrassegni luminosi dei tassì e luci per controllare il tassametro di cui all’articolo 110 capoverso 2 lettera b OETV;
   - – luci orientabili dei veicoli del servizio antincendio, della polizia, del servizio sanitario e del servizio doganale di cui all’articolo 110 capoverso 3 lettera a numero 5 OETV;
-  - – iscrizioni illuminate della polizia e del servizio doganale di cui all’articolo 110 capoverso 3 lettera c OETV;
-  - – luci di circolazione diurna di ciclomotori di cui all’articolo 18 lettera a OETV;
+  - – scritte illuminate della polizia e del servizio doganale di cui all’articolo 110 capoverso 3 lettera c OETV;
+  - – luci di circolazione diurna di ciclomotori veloci di cui all’articolo 18 lettera a OETV;
   - – luci gialle di cui agli articoli 120*a* lettera a e 193 capoverso 1 lettera s OETV;
-  - – luci e catarifrangenti di monopattini elettrici e ciclomotori leggeri; agli indicatori di direzione lampeggianti si applica il numero 2.2.
+  - – luci e catarifrangenti di monopattini autobilanciati, ciclomotori leggeri e sedie a rotelle motorizzate; agli indicatori di direzione lampeggianti si applica il numero 2.2.
 - 2.2
   Dispositivi di segnalazione:
   - – segnale di veicolo fermo (triangolo);
@@ -648,7 +648,7 @@ Allegato 5
 [^4]: Nuovo testo giusta la cifra I n. 4 dell’O dell’11 giu. 2010 che adegua le ordinanze settoriali in materia di sicurezza dei prodotti, in vigore dal 1° lug. 2010 (RU 2010 2749).
 [^5]: Nuovo testo giusta la cifra I dell’O del 2 set. 1998, in vigore dal 1° ott. 1998 (RU 1998 2501).
 [^6]: Nuova espr. giusta la cifra I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 325). Di detta mod. é tenuto conto in tutto il presente testo.
-[^7]: Nuova espr. giusta la cifra I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 325). Di detta mod. é tenuto conto in tutto il presente testo.
+[^7]: Nuova espresione giusta la cifra I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 325). Di detta mod. é tenuto conto in tutto il presente testo.
 [^8]: Nuovo testo giusta la cifra I dell’O del 2 set. 1998, in vigore dal 1° ott. 1998 (RU 1998 2501).
 [^9]: Nuovo testo giusta la cifra I dell’O del 2 set. 1998, in vigore dal 1° ott. 1998 (RU 1998 2501).
 [^10]: Introdotta dalla cifra I dell’O del 2 set. 1998, in vigore dal 1° ott. 1998 (RU 1998 2501).
@@ -709,8 +709,8 @@ Allegato 5
 [^65]: Abrogato dalla cifra I dell’O del 6 set. 2000, con effetto dal 1° ott. 2000 (RU 2000 2291).
 [^66]: Nuovo testo giusta la cifra I dell’O del 2 set. 1998, in vigore dal 1° ott. 1998 (RU 1998 2501).
 [^67]: Nuovo testo giusta la cifra I dell’O del 14 ott. 2009, in vigore dal 1° apr. 2010 (RU 2009 5805).
-[^68]: Nuovo testo giusta la cifra I dell’O del 15 gen. 2025, in vigore dal 1° mag. 2025 (RU 2025 71).
-[^69]: Nuovo testo giusta la cifra I dell’O del 2 set. 1998, in vigore dal 1° ott. 1998 (RU 1998 2501).
+[^68]: Nuovo testo giusta la cifra I dell’O del 14 ott. 2009, in vigore dal 1° apr. 2010 (RU 2009 5805).
+[^69]: Nuovo testo giusta la cifra I dell’O del 15 gen. 2025, in vigore dal 1° mag. 2025 (RU 2025 71).
 [^70]: Introdotto dalla cifra I dell’O del 29 nov. 2006, in vigore dal 1° feb. 2007 (RU 2007 95).
 [^71]: Nuovo testo giusta la cifra I dell’O del 14 ott. 2009, in vigore dal 1° apr. 2010 (RU 2009 5805).
 [^72]: Nuovo testo giusta la cifra I dell’O del 14 ott. 2009, in vigore dal 1° apr. 2010 (RU 2009 5805).

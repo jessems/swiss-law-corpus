@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/3997_3997_3997"
 title: "Ordonnance du 19 juin 1995 sur la réception par type des véhicules routiers (ORT)"
 short: "ORT"
 lang: "fr"
-version: "2025-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3997_3997_3997/20250501/fr/xml/fedlex-data-admin-ch-eli-cc-1995-3997_3997_3997-20250501-fr-xml-1.xml"
+version: "2025-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3997_3997_3997/20250701/fr/xml/fedlex-data-admin-ch-eli-cc-1995-3997_3997_3997-20250701-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur la réception par type des véhicules routiers
 
 (ORT)
 
-du 19 juin 1995 (État le 1<sup>er</sup> mai 2025)
+du 19 juin 1995 (État le 1<sup>er</sup> juillet 2025)
 
 Le Conseil fédéral suisse,
 
@@ -540,14 +540,14 @@ Sont soumis à la réception par type les véhicules et objets suivants, fabriqu
   - – les catadioptres prescrits.
 -
   Font exception:
-  - – les feux, les dynamos et les catadioptres des cycles;
+  - – les feux, les dynamos et les catadioptres des cycles et de leurs remorques;
   - – les lampes de travail;
   - – les enseignes lumineuses des taxis et les lampes permettant de contrôler l’utilisation du taximètre, au sens de l’art. 110, al. 2, let. b, OETV;
   - – les feux orientables des véhicules du service du feu, de la police, du service d’ambulances et de la douane visés à l’art. 110, al. 3, let. a, ch. 5, OETV;
   - – les inscriptions éclairées des véhicules de la police et de la douane, au sens de l’art. 110, al. 3, let. c, OETV;
-  - – les feux de circulation diurne des cyclomoteurs visés à l’art. 18, let. a, OETV;
-  - – les feux jaunes visés aux art. 120*a*, let. a, et 193, al. 1, let. s, OETV;
-  - – les feux et les catadioptres des gyropodes électriques et des cyclomoteurs légers; le ch. 2.2 s’applique aux clignoteurs de direction.
+  - – les feux de circulation diurne des cyclomoteurs rapides visés à l’art. 18, let. a, OETV;
+  - – les feux jaunes visés aux art. 120*a,*let. a, et 193, al. 1, let. s, OETV;
+  - – les feux et les catadioptres des gyropodes électriques, des cyclomoteurs légers et des fauteuils roulants motorisés; le ch. 2.2 s’applique aux clignoteurs de direction.
 - 2.2
   Dispositifs de signalisation:
   - – le signal de panne (triangle de présignalisation);
