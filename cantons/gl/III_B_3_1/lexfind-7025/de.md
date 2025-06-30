@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "III B/3/1"
 title: "Gesetz über Beurkundung und Beglaubigung"
 lang: "de"
-version: "2023-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/III%20B/3/1/versions/2353/show_as_json"
+version: "2025-07-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/III%20B/3/1/versions/2567/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7025"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über Beurkundung und Beglaubigung
 
 (Beurkundungsgesetz)
 
-Vom 06.05.2007 (Stand 01.01.2023)
+Vom 06.05.2007 (Stand 01.07.2025)
 
 (Erlassen von der Landsgemeinde am 6. Mai 2007)
 
@@ -47,7 +47,7 @@ Vom 06.05.2007 (Stand 01.01.2023)
 
 ###### Art. 4 Urkundspersonen
 
-<sup>1</sup> Die öffentliche Beurkundung ist den Rechtsanwälten sowie kraft ihres Amtes dem Grundbuchverwalter und seinen Stellvertretern sowie den Gemeindeschreibern sowie deren Stellvertretern vorbehalten.
+<sup>1</sup> Die öffentliche Beurkundung ist den Rechtsanwälten sowie dem Grundbuchverwalter und seinen Stellvertretern vorbehalten. \*
 
 <sup>2</sup> Auf Gesuch hin ernennt die Anwaltskommission nach bestandener Eignungsprüfung die Urkundspersonen. Sie kann Ausweise eines anderen Kantons über die Befähigung von Urkundspersonen anerkennen, sofern Ausbildung und Prüfungen gleichwertig sind und der andere Kanton Gegenrecht hält. Rechtsanwälte können nur dann die Funktion einer Urkundsperson ausüben, wenn sie im Glarner Anwaltsregister eingetragen sind. Vorbehalten bleibt Artikel 38 Absatz 2.
 
@@ -61,7 +61,7 @@ Vom 06.05.2007 (Stand 01.01.2023)
 
 <sup>2</sup> Für Verträge auf Errichtung eines Grundpfandes (Art. 799 ZGB) sind sämtliche Urkundspersonen nach Artikel 4 zuständig.
 
-<sup>3</sup> Die zur öffentlichen Beurkundung zugelassenen Gemeindeschreiber und Gemeindeschreiber-Stellvertreter sind für Grundstückgeschäfte und für Bürgschaftserklärungen zuständig. \*
+<sup>3</sup> … \*
 
 ## 2.1. Allgemeine Bestimmungen
 
@@ -221,7 +221,13 @@ Vom 06.05.2007 (Stand 01.01.2023)
 
 ###### Art. 24 Zuständigkeit
 
-<sup>1</sup> Für die Vornahme von Beglaubigungen sind die Rechtsanwälte zuständig sowie kraft ihres Amtes der Grundbuchverwalter und seine Stellvertreter, die Gemeindeschreiber und ihre Stellvertreter sowie die von der Staatskanzlei und von den Gerichten bezeichneten Mitarbeiter.
+<sup>1</sup> Für die Vornahme von Beglaubigungen zuständig sind: \*
+
+- a. \* die Rechtsanwälte;
+- b. \* die von den Gerichten, der Staatskanzlei und den Gemeinden bezeichneten Mitarbeiter;
+- c. \* der Grundbuchverwalter und seine Stellvertreter sowie die vom Grundbuchamt bezeichneten Mitarbeiter;
+- d. \* die von der Fachstelle Erbschaft bezeichneten Mitarbeiter in Bezug auf Bescheinigungen aus deren Zuständigkeitsbereich;
+- e. \* die von der Kantonalen Schlichtungsbehörde bezeichneten Mitarbeiter in Bezug auf Bescheinigungen aus deren Zuständigkeitsbereich.
 
 <sup>2</sup> Für Überbeglaubigungen und Apostillen sind die von der Staatskanzlei bezeichneten Mitarbeiter zuständig.
 
@@ -319,7 +325,7 @@ Vom 06.05.2007 (Stand 01.01.2023)
 
 <sup>1</sup> Eine vor dem Inkrafttreten dieses Gesetzes von einer Urkundsperson errichtete Urkunde oder vorgenommene Beglaubigung ist gültig, wenn sie die Voraussetzungen des bisherigen oder des neuen Rechts erfüllt.
 
-<sup>2</sup> Rechtsanwälte, welche im Zeitpunkt der Annahme dieses Gesetzes im Kanton Glarus zur Beurkundung zugelassen sind, sowie der Grundbuchverwalter und seine Stellvertreter, die vor diesem Datum angestellt wurden, haben keine Eignungsprüfung abzulegen und sind zur Beurkundung weiterhin befugt.
+<sup>2</sup> Rechtsanwälte, welche im Zeitpunkt der Annahme dieses Gesetzes im Kanton Glarus zur Beurkundung zugelassen sind, haben keine Eignungsprüfung abzulegen und sind zur Beurkundung weiterhin befugt. \*
 
 <sup>3</sup> Alle übrigen Urkundspersonen im Sinne von Artikel 4 haben eine Eignungsprüfung abzulegen. Ohne Prüfung erlischt die Beurkundungszulassung spätestens vier Jahre nach Inkrafttreten dieses Gesetzes.
 
@@ -332,14 +338,32 @@ SBE X/5 264
 | 06.05.2007 | 01.01.2008 | Erlass | Erstfassung | SBE X/5 264 |
 | 04.05.2014 | 01.09.2014 | Art. 5 Abs. 3 | geändert | SBE 2014 40 |
 | 05.09.2021 | 01.01.2023 | Art. 9 Abs. 1 | geändert | SBE 2022 47 |
+| 04.05.2025 | 01.07.2025 | Art. 4 Abs. 1 | geändert | SBE 2025 17 |
+| 04.05.2025 | 01.07.2025 | Art. 5 Abs. 3 | aufgehoben | SBE 2025 17 |
+| 04.05.2025 | 01.07.2025 | Art. 24 Abs. 1 | geändert | SBE 2025 17 |
+| 04.05.2025 | 01.07.2025 | Art. 24 Abs. 1, a. | eingefügt | SBE 2025 17 |
+| 04.05.2025 | 01.07.2025 | Art. 24 Abs. 1, b. | eingefügt | SBE 2025 17 |
+| 04.05.2025 | 01.07.2025 | Art. 24 Abs. 1, c. | eingefügt | SBE 2025 17 |
+| 04.05.2025 | 01.07.2025 | Art. 24 Abs. 1, d. | eingefügt | SBE 2025 17 |
+| 04.05.2025 | 01.07.2025 | Art. 24 Abs. 1, e. | eingefügt | SBE 2025 17 |
+| 04.05.2025 | 01.07.2025 | Art. 38 Abs. 2 | geändert | SBE 2025 17 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 06.05.2007 | 01.01.2008 | Erstfassung | SBE X/5 264 |
+| Art. 4 Abs. 1 | 04.05.2025 | 01.07.2025 | geändert | SBE 2025 17 |
 | Art. 5 Abs. 3 | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 40 |
+| Art. 5 Abs. 3 | 04.05.2025 | 01.07.2025 | aufgehoben | SBE 2025 17 |
 | Art. 9 Abs. 1 | 05.09.2021 | 01.01.2023 | geändert | SBE 2022 47 |
+| Art. 24 Abs. 1 | 04.05.2025 | 01.07.2025 | geändert | SBE 2025 17 |
+| Art. 24 Abs. 1, a. | 04.05.2025 | 01.07.2025 | eingefügt | SBE 2025 17 |
+| Art. 24 Abs. 1, b. | 04.05.2025 | 01.07.2025 | eingefügt | SBE 2025 17 |
+| Art. 24 Abs. 1, c. | 04.05.2025 | 01.07.2025 | eingefügt | SBE 2025 17 |
+| Art. 24 Abs. 1, d. | 04.05.2025 | 01.07.2025 | eingefügt | SBE 2025 17 |
+| Art. 24 Abs. 1, e. | 04.05.2025 | 01.07.2025 | eingefügt | SBE 2025 17 |
+| Art. 38 Abs. 2 | 04.05.2025 | 01.07.2025 | geändert | SBE 2025 17 |
 
 [^1]: GS I F/1
 [^2]: GS III B/1/1
