@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "732.1"
 title: "Gesetz betreffend die Elektrizitätswerke des Kantons Zürich"
 lang: "de"
-version: "2019-07-01"
-source: "https://zh.odat.ch/cc/732.1-105.html"
+version: "2025-07-01"
+source: "https://zh.odat.ch/cc/732.1-129.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23240"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -80,7 +80,32 @@ Die EKZ fördern im Rahmen ihrer Tätigkeit den sparsamen Umgang mit Energie. Si
 
 ###### § 11 Beteiligungen
 
-Die EKZ können sich zur Erfüllung ihrer Aufgaben an andern Unternehmungen beteiligen.
+<sup>1</sup> Die EKZ können sich zur Erfüllung ihrer Aufgaben an andern Unternehmungen beteiligen.
+
+<sup>2</sup> Sie setzen sich bei der Ausübung der Stimmrechte und bei ihren Beteiligungen dafür ein, dass[^7]
+
+- a. direkte oder indirekte Beteiligungen an der Netzinfrastruktur und an für die Versorgung wichtigen Kraftwerken in der Schweiz grundsätzlich in öffentlicher Hand verbleiben,
+- b. sich die gemeinsamen Eignerstrategien der Aktionäre an den Zielsetzungen der Schweizer und der Zürcher Klimapolitik orientieren,
+- c. die finanziellen Risiken der Geschäftstätigkeit im Ausland die Ziele gemäss lit. a und b nicht gefährden,
+- d. der inländische Anteil an der Stromproduktion jederzeit eine sichere, ausreichende und wirtschaftliches Versorgung mit elektrischer Energie gewährleistet.
+
+###### § 11a[^7] Beteiligung an der Axpo Holding AG – a. Aufgaben des Verwaltungsrates
+
+<sup>1</sup> Der Verwaltungsrat nimmt die Rechte und Pflichten der EKZ als Aktionärin der Axpo Holding AG wahr.
+
+<sup>2</sup> Er kann mit den anderen Aktionären einen Aktionärbindungsvertrag abschliessen und eine gemeinsame Eignerstrategie festlegen.
+
+###### § 11b[^7] b. Genehmigung durch den Kantonsrat
+
+<sup>1</sup> Der Genehmigung durch den Kantonsrat unterstehen:
+
+- a. die Übertragung von Aktien,
+- b. Anpassungen der gemeinsamen Eignerstrategie oder des Aktionärbindungsvertrags, die
+  - 1. das Stimmrecht des Kantons beschränken,
+  - 2. die direkten und indirekten Beteiligungen der Axpo Holding AG an der Netzinfrastruktur und an für die Versorgung wichtigen Kraftwerken in der Schweiz betreffen,
+- c. der Verzicht auf die Ausübung des Rechts, angebotene Aktien zu erwerben.
+
+<sup>2</sup> Beschlüsse des Kantonsrates betreffend Abs. 1 lit. a und b unterstehen dem fakultativen Referendum.
 
 ###### § 12 Haftung
 
@@ -98,13 +123,13 @@ Für die Inanspruchnahme öffentlichen Eigentums von Kanton[^2] und Gemeinden du
 
 ###### § 15 Änderung bisherigen Rechts
 
-Das Gesetz über den Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegegesetz) vom 24. Mai 1959[^7] wird wie folgt geändert: . . .[^8]
+Das Gesetz über den Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegegesetz) vom 24. Mai 1959[^8] wird wie folgt geändert: . . .[^9]
 
 ###### § 16 Inkrafttreten
 
 <sup>1</sup> Dieses Gesetz untersteht der Volksabstimmung.
 
-<sup>2</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens[^9]. Auf den gleichen Zeitpunkt wird das Gesetz betreffend die Elektrizitätswerke des Kantons Zürich vom 15. März 1908 aufgehoben.
+<sup>2</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens[^10]. Auf den gleichen Zeitpunkt wird das Gesetz betreffend die Elektrizitätswerke des Kantons Zürich vom 15. März 1908 aufgehoben.
 
 # Übergangsbestimmung zur Änderung vom 22. Oktober 2018
 
@@ -122,6 +147,7 @@ Das Gesetz über den Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegeg
 [^4]: Aufgehoben durch G vom 22. Oktober 2018 (OS 74, 297; ABl 2018-02-02). In Kraft seit 1. Juli 2019.
 [^5]: Eingefügt durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
 [^6]: Fassung gemäss G vom 16. April 2007 (OS 62, 261; ABl 2007, 161). In Kraft seit 20. Mai 2007.
-[^7]: LS 175.2.
-[^8]: Text siehe OS 48, 753.
-[^9]: In Kraft seit 1. Oktober 1985 (OS 49, 435).
+[^7]: Eingefügt durch G vom 4. Dezember 2023 (OS 80, 154; ABl 2022-04-08). In Kraft seit 1. Juli 2025.
+[^8]: LS 175.2.
+[^9]: Text siehe OS 48, 753.
+[^10]: In Kraft seit 1. Oktober 1985 (OS 49, 435).
