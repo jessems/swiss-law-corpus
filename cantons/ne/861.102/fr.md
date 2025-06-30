@@ -1,940 +1,422 @@
 ---
 jurisdiction: "NE"
 number: "861.102"
-title: "Règlement concernant le service de ramonage"
+title: "Règlement sur le ramonage et le contrôle des installations thermiques"
 lang: "fr"
-version: "2025-05-27"
-source: "https://www.lexfind.ch/tolv/254451/fr"
+version: "2025-07-01"
+source: "https://www.lexfind.ch/tolv/255512/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10012"
 format: "pdf"
 ---
 
 861.102
-24
-juin
-1996
+5
+février
+2025
 
 Règlement
-concernant le service de ramonage (RSR)
+sur le ramonage et le contrôle des installations
+thermiques (RRC)
 
-Etat au
-27 mai 2025
+État au
+1er juillet 2025
 
-Le Conseil d'Etat de la République et Canton de Neuchâtel,
+Le Conseil d’État de la République et Canton de Neuchâtel,
 vu la loi sur la prévention et la défense contre les incendies et les éléments
-naturels ainsi que les secours (LPDIENS), du 27 juin 20121);
+naturels, ainsi que les secours (LPDIENS), du 27 juin 20121) ;
 vu le règlement d’application de la loi sur la prévention et la défense contre les
-incendies et les éléments naturels ainsi que les secours (RALPDIENS), du 24
-mars 20142);
-sur la proposition du conseiller d'Etat, chef du Département de la justice, de la
-santé et de la sécurité,
-arrête:
+incendies et les éléments naturels, ainsi que les secours (RALPDIENS), du 24
+mars 20142) ;
+sur la proposition du conseiller d'État, chef du Département du développement
+territorial et de l’environnement,
+arrête :
 
 CHAPITRE PREMIER
-Autorités de surveillance et d'organisation
+Champ d’application
+Service de
+ramonage
+
+Article premier 1Le présent règlement arrête les prescriptions nécessaires
+relatives au nettoyage et au contrôle obligatoires des installations thermiques
+qui doivent être effectués par une entreprise de ramonage agréée.
+Sont agréées les entreprises de ramonage placées sous la responsabilité d’une
+maître ramoneuse ou d’un maître ramoneur autorisé-e.
+2
+
+3
+
+Ne sont pas soumis au présent règlement :
+
+a) l’entretien du brûleur ;
+b) les installations d’incinération de déchets urbains et de déchets spéciaux.
+CHAPITRE 2
+Autorités de surveillance et d’organisation
 Département
 
-Article premier3) 1Le Département de la sécurité, de la digitalisation et de la
-culture (le département) est chargé de la surveillance du service de ramonage.
+Art. 2 1Le Département de l’économie, de la sécurité et de la culture (ci-après :
+le département) est chargé de la surveillance du service de ramonage.
 2
 
-Il établit un tarif cantonal pour le service de ramonage; ce tarif est annexé au
-présent règlement.
+Il délivre et retire les autorisations de pratiquer.
+
 3
 
-Il délivre les autorisations de pratiquer et approuve les conventions signées
-entre les maîtres ramoneurs et les communes.
+Il tient une liste accessible au public des maîtres ramoneuses et des maîtres
+ramoneurs autorisés-es.
+Le service de la sécurité civile et militaire (ci-après : SSCM) est l’organe
+d’exécution du département.
 4
 
-Il peut retirer l’autorisation de pratiquer en cas de manquement grave ou répété
-du maître ramoneur.
 Communes
 
-Art. 24) 1Chaque commune est tenue d'organiser un service régulier de
-ramonage. Ce service est confié par convention à un maître ramoneur porteur
-de l'autorisation prévue à l'article 12 du présent règlement.
-2
-
-L'autorité communale veille à la bonne exécution du service de ramonage. Elle
-ordonne la mise en conformité et procède conformément aux articles 28 et
-suivants LPDIENS.
-
-FO 1996 No 47
-1) RSN 861.10 ; Teneur selon A du 18 décembre 2019 (FO 2019 N° 51) avec effet au 1 er janvier
-2020
-2) RSN 861.100 ; Teneur selon A du 18 décembre 2019 (FO 2019 N° 51) avec effet au 1er janvier
-2020
-3) Teneur selon A du 18 décembre 2019 (FO 2019 N° 51) avec effet au 1 er janvier 2020. La
-désignation du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
-(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
-départements et de la chancellerie d'État, du 27 mai 2025 (FO 2025 N° 23), avec effet
-immédiat.
-4) Teneur selon A du 18 décembre 2019 (FO 2019 N° 51) avec effet au 1 er janvier 2020
+Art. 3 1Chaque commune veille à la bonne exécution du service de ramonage.
+Elle peut déléguer certaines tâches de suivi à l’ECAP par convention.
+FO 2025 No 6
+1) RSN 861.10
+2) RSN 861.100
 
 1
 
 861.102
-Renseignements
-et conseils
-
-Art. 35) Chaque fois qu'elle le juge nécessaire, l'autorité communale peut
-demander renseignements et conseils:
-a) au service de la sécurité civile et militaire (SSCM), chargé de la surveillance
-de l'application du tarif pour le service de ramonage;
-b) à l’Etablissement cantonal d’assurance et de prévention (ECAP) pour les
-sujets en lien avec la prévention et la police du feu;
-c) au service de l’énergie et de l’environnement (SENE) pour toute question
-technique et environnementale;
-d) abrogée.
-
-CHAPITRE 2
-Annonce, contrôles, ramonage obligatoire et fréquence6)
-Art. 47)
-Conduits de fumée Art. 4a8) 1Abrogé.
-1. Contrôle en
 2
-cours de
-Abrogé.
-construction:
+
+Dans les cas où les propriétaires et locataires n'ont pas rempli leurs obligations,
+elle ordonne les contrôles, nettoyages, réparations et mises en conformité
+nécessaires et procède conformément aux articles 68 et suivants RALPDIENS.
+Dans l’exercice de sa tâche, la commune peut demander renseignements et
+conseils :
 3
-Dans le secteur qui lui est attribué par convention, le maître ramoneur ne peut
-a) principes
 
-pas procéder à l'installation de conduits de fumée, ni au tubage de cheminées.
-Art. 4b9)
+a) au SENE, pour toute question technique ou environnementale ;
+b) à l’ECAP, pour les sujets en lien avec la prévention incendie et la police du
+feu ;
+c) au SSCM, pour toute question relative aux autorisations de pratiquer.
+ECAP
 
-b) frais
-
-Art. 4c10) 1Les frais de contrôle, d’un montant forfaitaire de 150 francs, pour le
-contrôle initial des installations nouvelles ou en cours de modification (art. 68
-RALPDIENS), sont à la charge de l’installateur qui peut les répercuter sur le
-propriétaire; ce dernier est toutefois solidairement responsable du paiement
-desdits frais.
+Art. 4 1L’Établissement cantonal d'assurance et de prévention (ECAP) gère les
+données relatives aux installations thermiques sur la base des informations
+fournies par les propriétaires et locataires d'installations, les maîtres
+ramoneuses et maîtres ramoneurs, le service de l'énergie et de l'environnement
+(SENE) et les communes.
 2
 
-Si la non-conformité des conduits de fumée, constatée lors du contrôle initial,
-nécessite un ou des contrôles supplémentaires, les frais en résultant sont alors
-calculés au temps effectif (TEF).
-Art. 4d et 4e11)
-Contrôle et
-nettoyage
+Il communique trimestriellement aux communes la liste des installations qui
+n'ont pas fait l'objet des contrôles ou nettoyages prescrits.
+CHAPITRE 3
+Autorisation de pratiquer
+Principes
 
-Art. 512) 1Tout propriétaire ou locataire a l'obligation de faire contrôler et, si
-nécessaire, nettoyer les installations de chauffage, appareils de chauffage et
-conduits de fumée de son bâtiment ou de son appartement.
+Art. 5 1Toute personne au bénéfice de la maîtrise fédérale de maître
+ramoneuse ou de maître ramoneur ou d’un titre jugé équivalent souhaitant
+entreprendre un service de ramonage sur le territoire cantonal doit obtenir une
+autorisation écrite du département. Le SENE, le SSCM et l’ECAP sont
+consultés.
+2
 
-5)
+La demande est adressée au département, au moyen du formulaire ad hoc
+accompagné des documents suivants :
+a) une copie de la maîtrise ou du titre jugé équivalent ;
+b) un extrait du casier judiciaire ;
+c) une attestation d’assurance professionnelle ou d’assurance responsabilité
+civile d’entreprise portant sur un montant assuré de 5 millions de francs.
+Le département peut demander d’autres documents afin de garantir un exercice
+irréprochable de la profession.
+3
 
-Teneur selon A du 22 décembre 2004 (FO 2004 N° 101), A du 22 février 2010 (FO 2010 N° 8)
-et A du 18 décembre 2019 (FO 2019 N° 51) avec effet au 1 er janvier 2020
-6) Teneur selon A du 22 décembre 2004 (FO 2004 N° 101)
-7) Abrogé par A du 18 décembre 2019 (FO 2019 N° 51) avec effet au 1 er janvier 2020
-8) Introduit par A du 22 décembre 2004 (FO 2004 N° 101) et modifié par A du 18 décembre 2019
-(FO 2019 N° 51) avec effet au 1er janvier 2020
-9) Abrogé par A du 18 décembre 2019 (FO 2019 N° 51) avec effet au 1 er janvier 2020
-10) Introduit par A du 22 décembre 2004 (FO 2004 N° 101) et modifié par A du 18 décembre 2019
-(FO 2019 N° 51) avec effet au 1er janvier 2020
-11) Abrogés par A du 18 décembre 2019 (FO 2019 N° 51) avec effet au 1 er janvier 2020
-12) Teneur selon A du 22 décembre 2004 (FO 2004 N° 101) et A du 18 décembre 2019 (FO 2019
-N° 51) avec effet au 1er janvier 2020
+4
+
+Les maîtres ramoneuses et maîtres ramoneurs ayant le siège de leur entreprise
+dans un canton organisé selon le système monopolistique ne peuvent pas
+obtenir d’autorisation de pratiquer.
+L’autorisation de pratiquer est valable cinq ans et est renouvelable.
+
+1
+
+Durée de validité
+et émoluments
+
+Art. 6
+
+Retrait
+
+Art. 7 1En cas de manquements répétés à ses obligations, la personne titulaire
+de l’autorisation fait l’objet d’un avertissement de la part du département.
+
+Le département perçoit un émolument pour l’octroi de l’autorisation initiale et
+un émolument réduit pour chaque renouvellement.
+2
+
+En cas de violation grave, ce dernier peut retirer l’autorisation de pratiquer sans
+avertissement préalable.
+2
 
 2
 
 861.102
+CHAPITRE 4
+Obligations des maîtres ramoneuses et maîtres ramoneurs
+Conduits de fumée Art. 8
+
+La maître ramoneuse ou le maître ramoneur ne peut pas procéder au
+contrôle des conduits de fumée qu’elle a elle-même ou qu’il a lui-même installés
+ou modifiés, au sens de l'article 68 RALPDIENS
+
+Non-conformité
+
+Art. 9 1La maître ramoneuse ou le maître ramoneur qui constate une nonconformité ou une source de dangers en informe par écrit les propriétaires et
+locataires de l'installation ainsi que la commune concernée dans un délai de 30
+jours.
 2
 
-Le contrôle et le nettoyage doivent être effectués à des intervalles adéquats.
-En cas de deux nettoyages par an, au moins un des deux doit avoir lieu pendant
-la période de chauffage.
+En cas de danger imminent la maître ramoneuse ou le maître ramoneur prend
+toutes les dispositions nécessaires selon l’article 25 LPDIENS.
+Brûlage
+
+Art. 10 1La maître ramoneuse ou le maître ramoneur ne peut procéder au
+brûlage d'un canal de cheminée qu'avec l’accord préalable de la commandante
+ou du commandant du corps de sapeurs-pompiers concerné.
+2
+
+La maître ramoneuse ou le maître ramoneur doit être présent-e pendant toute
+l'opération de brûlage et prend les mesures de sécurité nécessaires pour
+s'assurer de son bon déroulement jusqu’à ce qu'il ne subsiste plus aucun
+danger.
 3
 
-Le maître ramoneur adopte la méthode de nettoyage la mieux adaptée,
-conformément aux prescriptions du fabricant.
+Il est interdit de ramoner un canal par brûlage en cas de fort vent ou de grande
+sécheresse.
+Service de piquet
+
+Art. 11 1À la fin de chaque année, le SSCM établit et communique à la centrale
+neuchâteloise d’urgence (CNU) le plan du service de piquet prévu à l’article 9
+LPDIENS pour l’année à venir. Il est publié annuellement dans la Feuille officielle
+et sur les sites de l’ECAP et du SSCM.
+2
+
+La maître ramoneuse ou le maître ramoneur de piquet est responsable
+d'assurer la présence sur place d'une ramoneuse ou d'un ramoneur qualifié-e
+dans un délai d’une heure.
+Contrôle de la
+vignette
+
+Art. 12 Les entreprises de ramonage agréées doivent procéder au contrôle de
+la vignette officielle des installations de chauffage, selon les modalités de l’arrêté
+relatif au contrôle officiel des installations de chauffage de puissance effective
+inférieure à 1 MW, du 15 novembre 1999.
+CHAPITRE 5
+Obligations des propriétaires et locataires
+
+Principe
+
+Art. 13 1Chaque propriétaire ou locataire d’une installation thermique a
+l'obligation de la faire contrôler et nettoyer selon les fréquences mentionnées
+dans l'annexe au présent règlement.
+2
+
+Il confie cette tâche à une maître ramoneuse ou un maître ramoneur au
+bénéfice d’une autorisation de pratiquer conformément à l’article 5 du présent
+règlement.
+Nettoyage et
+contrôle
+
+3
+
+861.102
+Art. 14 1En cas de deux nettoyages par an, au moins un des deux doit avoir
+lieu pendant la période de chauffage.
+2
+
+Chaque propriétaire ou locataire doit annoncer à une maître ramoneuse ou un
+maître ramoneur toute utilisation intensive d'une installation thermique pouvant
+provoquer un encrassement anormal.
+D’un commun accord, les parties précitées peuvent déroger par écrit aux
+fréquences prévues dans l’annexe.
+3
+
+En cas de désaccord, l’autorité communale statue après avoir entendu les
+parties.
 4
 
-Les anciennes cheminées doivent être contrôlées par le maître ramoneur avant
-la réalisation de toute nouvelle installation de chauffage et, au besoin, doivent
-être adaptées.
+Modification
+d’installation
+
+Art. 15 1Toute modification, mise hors service ou remise en fonction doit être
+annoncée à la commune dans un délai de 30 jours.
+2
+
+Elle doit être contrôlée par une maître ramoneuse ou un maître ramoneur qui
+procède aux nettoyages nécessaires.
+Les dispositions de l’article 68 RALPDIENS s’appliquent.
+
+3
+
+CHAPITRE 6
+Définitions
+Brûleur
+
+Art. 16 Le brûleur est l’élément mécanique permettant la production de chaleur
+en assurant un mélange entre un combustible et de l’air comburant chargé
+d’oxygène.
+
+Installation
+thermique
+
+Art. 17 Au sens du présent règlement, on entend par installation thermique tout
+appareil de chauffage fonctionnant avec des combustibles solides, liquides ou
+gazeux ainsi que ses dispositifs d’évacuation des gaz de combustion et des
+condensats.
+
+Installation
+thermique
+professionnelle ou
+industrielle
+
+Art. 18 1Sont notamment considérées comme installations thermiques
+professionnelles ou industrielles, les installations qui ne tombent pas dans les
+catégories de l'annexe au présent règlement, telles que fumoirs, chaudrons de
+fromagerie, fours de boulangerie, à pizza ou à pâtisserie, rôtisseries, étuves à
+émailler, installations de séchage ou fonderies.
+2
+
+Les intervalles de nettoyage et de contrôle doivent être fixés d'entente entre la
+maître ramoneuse ou le maître ramoneur et la direction de l'exploitation et en
+appliquant, par analogie, ceux de l'annexe relative aux fréquences.
+CHAPITRE 7
+Système de gestion
+Registre des
+installations
+thermiques
+
+Art. 19 1L’ECAP est habilité à collecter et à traiter toutes les données
+nécessaires à l’accomplissement de ses tâches légales.
+Afin d’assurer la sécurité des installations thermiques et faciliter le suivi de leur
+contrôle, il crée un registre qui contient notamment les données suivantes :
+2
+
+a) coordonnées du propriétaire de l’installation ;
+b) adresse de l’installation ;
+c) données techniques relative à l’installation ;
+d) dates des contrôles ou nettoyages effectués ;
+e) défauts constatés.
+4
+
+861.102
+Le droit d’accès à ce fichier est délivré par l’ECAP et les modalités sont réglées
+par convention.
+3
+
+Les utilisateurs échangent par l’intermédiaire de ce fichier les informations qui
+sont nécessaires à l’accomplissement de leur tâche.
+4
+
 5
 
-Le ramoneur procède au contrôle de la vignette officielle des installations de
-chauffage qui y sont soumises selon l’arrêté relatif au contrôle officiel des
-installations de chauffage de puissance effective inférieure à 1MW, du 15
-novembre 199913).
-Nombre minimal
-de contrôles ou de
-nettoyages
-a) principe
+Les informations du fichier ne peuvent être divulguées ou cédées par les
+utilisateurs.
+Saisie
 
-Art. 614)
+Art. 20 La maître ramoneuse ou le maître ramoneur saisit dans le registre,
+dans un délai de 30 jours, les installations ayant fait l'objet d'un nettoyage ou
+d'un contrôle et y rapporte toute modification ou non-conformité constatée lors
+de son passage.
+CHAPITRE 8
+Dispositions finales
 
-1
+Disposition
+transitoire
 
-Un contrôle annuel au minimum doit être effectué.
+Art. 21 Les autorisations délivrées par le département avant l'entrée en vigueur
+du présent règlement restent valables jusqu’au 1er janvier 2030.
 
+Abrogation
+
+Art. 22 Le présent règlement abroge le règlement concernant le service de
+ramonage, du 24 juin 19963) et son annexe.
+
+Voies de recours
+
+Art. 23 Les décisions des conseils communaux, de l'ECAP et des services
+compétents sont susceptibles d'un recours au département, celles du
+département au Tribunal cantonal, conformément à la loi sur la procédure et la
+juridiction administratives (LPJA), du 27 juin 19794).
+
+Entrée en vigueur
+
+Art. 24 1Le présent règlement et son annexe entrent en vigueur avec effet au
+1er juillet 2025.
 2
 
-En cas d'encrassement supérieur ou inférieur à la normale ou pour des raisons
-d'économie d'énergie, le maître ramoneur peut, d'entente avec le propriétaire du
-bâtiment, son représentant ou l'exploitant, s'écarter des intervalles usuels. A
-défaut d'entente et sur proposition du maître ramoneur, l'autorité communale
-statue.
-3
+Il fera l'objet d'une publication dans la Feuille officielle et sera inséré au Recueil
+de la législation neuchâteloise.
 
-Les délais de nettoyage indiqués ci-après se fondent sur un fonctionnement
-non perturbé de l'installation de chauffage, avec un temps d'exploitation normal.
-4
+3)
+4)
 
-Le nombre minimal de nettoyages des installations servant au chauffage des
-locaux, à la préparation d'eau chaude et à la cuisson (sans cuisinière à gaz) est
-réglé comme suit:
-1. Installations à combustibles liquides (avec ou sans brûleur):
-a) à
-évaporation
-d'huile
-....................................................................................
-b) à
-air
-pulsé
-/
-ventilé
->
-70
-kW
-....................................................................................
-c) à
-air
-pulsé
-/
-ventilé
-
-70
-kW
-....................................................................................
+FO 1996 N° 47
+RSN 152.130
 
-2 fois par an
-2 fois par an
-1 fois par an
-
-2. Installations de chauffage à combustibles solides:
-a) à
-tirage
-naturel 2 fois par an
-....................................................................................
-b) avec
-régulation
-des
-gaz
-de
-combustion 2 fois par an
-....................................................................................
-c) d'appoint (cheminée de salon, fourneaux-cheminées,
-etc.)
-1 fois par an
-....................................................................................
-à
-air
-pulsé
-
-70
-kW
-....................................................................................
-ou, en cas d'exploitation purement occasionnelle, d'entente
-avec le propriétaire du bâtiment, son représentant ou
-l'exploitant. A défaut d'entente et sur proposition du maître
-ramoneur, l'autorité communale statue.
-
-13)
-14)
-
-RSN 740.103
-Teneur selon A du 22 décembre 2004 (FO 2004 N° 101) et A du 18 décembre 2019 (FO 2019
-N° 51) avec effet au 1er janvier 2020
-
-3
+5
 
 861.102
-3. Installations de chauffage à combustibles gazeux:
-a) avec brûleur à air pulsé / ventilé
+Annexe 1
+A. Fréquences de ramonage
+En complément des dispositions de l'article 13 du présent règlement, le nombre
+minimal de nettoyages des installations est réglé comme suit :
+1. Installations de chauffage à combustibles solides :
+a) à tirage naturel
+
+2 fois par an
+
+b) avec régulation des gaz de combustion
+
+2 fois par an
+
+c) d'appoint (cheminée de salon, fourneaux-cheminées,
+etc.)
 
 1 fois par an
 
-b) avec brûleur atmosphérique,
-contrôle par brossage
+2. Installations à combustibles liquides (avec ou sans brûleur) :
+a) à évaporation d'huile
 
-1 fois tous les
-2 ans
+2 fois par an
 
-4. Installations de chauffage à plusieurs combustibles:
+b) à air pulsé / ventilé > 70 kW
+
+2 fois par an
+
+c) à air pulsé / ventilé  70 kW
+
+1 fois par an
+
+3. Installations de chauffage à combustibles gazeux :
+a) avec brûleur à air pulsé / ventilé
+b) avec brûleur atmosphérique, contrôle par brossage
+
+1 fois par an
+1 fois tous les 2
+ans
+
+4. Installations de chauffage à plusieurs combustibles :
 Les délais de nettoyage indiqués sous chiffre 1 sont applicables par analogie,
 en fonction de la durée d'exploitation de l'installation avec chacun des
 combustibles.
-b) ramonages
-particuliers
-
-Art. 715) 1Tout propriétaire ou locataire chez lequel le ramoneur n'a pas effectué
-le ramonage selon la fréquence prévue à l'article 6 doit avertir le maître
-ramoneur ou l'autorité communale.
-2
-
-Tout propriétaire ou locataire qui constate un encrassement anormal de son
-installation doit exiger du maître ramoneur un ramonage supplémentaire.
-c) installations de
-chauffage
-professionnelles et
-industrielles
-
-Art. 816) 1Sont notamment considérées comme installations de chauffage
-professionnelles et industrielles, les installations qui ne tombent pas dans les
-catégories de l'article 6, telles que fumoirs, chaudrons de fromagerie, fours de
-boulangerie ou à pâtisserie, chaudières à vapeur, étuves à émailler, installations
-de séchage.
-2
-
-Les intervalles de contrôle et de nettoyage doivent être fixés d'entente avec la
-direction de l'exploitation et en appliquant par analogie ceux de l'article 6.
-3
-
-Les installations d'incinération de déchets urbains et de déchets spéciaux ne
-sont pas soumises aux dispositions du présent règlement.
-Installations
-temporaires ou
-supprimées
-
-Art. 9 1Lorsque des installations de chauffage sont mises hors service
-temporairement, définitivement ou démontées, le maître ramoneur est tenu de
-s'assurer de l'obturation et de l'étanchéité des raccordements supprimés. Au
-besoin, la cheminée sera ramonée.
-2
-
-Il est interdit aux habitants de procéder eux-mêmes à ces opérations.
-
-Brûlage de
-cheminées
-
-Art. 1017) 1Le maître ramoneur ne peut procéder au brûlage d'un canal de
-cheminée qu'avec l’accord préalable du commandant du corps de sapeurspompiers concerné.
-2
-
-Abrogé.
-
-Mesures de
-sécurité lors du
-brûlage de
-cheminées
-
-Art. 11 1Le maître ramoneur doit être continuellement présent pendant
-l'opération de brûlage. Il prend toute mesure pour s'assurer de son bon
-déroulement et pour qu'il ne subsiste aucun danger.
-2
-
-Les frais des mesures de sécurité nécessaires sont à la charge du propriétaire.
-
-15)
-
-Teneur selon A du 22 décembre 2004 (FO 2004 N° 101)
-Teneur selon A du 22 décembre 2004 (FO 2004 N° 101) et A du 18 décembre 2019 (FO 2019
-N° 51) avec effet au 1er janvier 2020
-17) Teneur selon A du 22 décembre 2004 (FO 2004 N° 101) et A du 18 décembre 2019 (FO 2019
-N° 51) avec effet au 1er janvier 2020
-16)
-
-4
-
-861.102
-3
-
-Il est interdit de ramoner un canal par brûlage, lorsqu'il fait du vent ou en temps
-de grande sécheresse.
-
-CHAPITRE 3
-Autorisation et convention
-Autorisation et
-condition
-
-Art. 1218) 1Toute personne qui veut entreprendre un service de ramonage doit
-obtenir une autorisation écrite du département.
-2
-
-Cette autorisation n'est délivrée au postulant que s'il est possesseur de la
-maîtrise fédérale ou d’un titre jugé équivalent.
-Convention
-
-Art. 1319)
-
-1
-
-Abrogé.
-
-2
-
-La convention entre l’autorité communale et le maître ramoneur est établie pour
-une durée de cinq ans, renouvelable. Le SSCM et l’ECAP sont consultés.
-3
-
-Elle est soumise à émolument.
-
-4
-
-Elle peut être dénoncée en tout temps par l’autorité communale en cas de
-manquement grave ou répété du maître ramoneur.
-
-CHAPITRE 4
-Obligations des maîtres ramoneurs et ordre de réparations
-Généralités
-
-Art. 1420) 1Le maître ramoneur doit connaître parfaitement les dispositions en
-matière de police du feu et de ramonage.
-2
-
-Le maître ramoneur doit en outre connaître toutes les installations, cheminées,
-canaux, conduits de fumée et tuyaux en service qui existent dans sa
-circonscription. Il est tenu de les contrôler et de les nettoyer.
-3
-
-Sur demande de l’autorité communale ou du département, le maître ramoneur
-doit communiquer la liste des installations thermiques de sa circonscription, en
-y incluant la localisation, l’année de fabrication de la chaudière ainsi que les
-principales données techniques.
-Infractions,
-défectuosités et
-dégradations
-
-Art. 1521) 1Le maître ramoneur est tenu de signaler immédiatement à l’autorité
-communale tout ce qui n’est pas conforme au présent règlement, à la LPDIENS,
-au RALPDIENS ou aux prescriptions de l’Association des établissements
-d’assurance incendie (AEAI).
-2
-
-Par mesure de sécurité, il doit lui signaler également toutes défectuosités ou
-dégradations qu'il a pu constater ou que le ramonage a fait découvrir. Son
-obligation de signaler s'étend aussi aux cheminées qui présentent des dangers
-par la chute possible de leurs matériaux.
-Art. 1622)
-
-18)
-
-Teneur selon A du 18 décembre 2019 (FO 2019 N° 51) avec effet au 1er janvier 2020
-Teneur selon A du 22 décembre 2004 (FO 2004 N° 101) et A du 18 décembre 2019 (FO 2019
-N° 51) avec effet au 1er janvier 2020
-20) Teneur selon A du 22 décembre 2004 (FO 2004 N° 101) et A du 18 décembre 2019 (FO 2019
-N° 51) avec effet au 1er janvier 2020
-21) Teneur selon A du 18 décembre 2019 (FO 2019 N° 51) avec effet au 1 er janvier 2020
-22) Abrogé par A du 18 décembre 2019 (FO 2019 N° 51) avec effet au 1 er janvier 2020
-19)
-
-5
-
-861.102
-Dénonciation pour
-ramonage
-empêché
-
-Art. 1723) La personne qui, après avoir été avertie au moins sept jours
-ouvrables à l'avance du passage du ramoneur, empêche celui-ci de faire son
-service sera immédiatement dénoncée à l'autorité communale par le maître
-ramoneur.
-
-Remplacement et
-service de piquet
-
-Art. 1824) 1Le maître ramoneur est tenu d'informer l'autorité communale, s'il
-s'absente pour une période de plus de trois jours ouvrables. Dans ce cas, il
-désignera un remplaçant dont les coordonnées seront transmises à l'autorité
-communale et à la centrale neuchâteloise d’urgence (CNU).
-2
-
-Conformément à l'article 9 LPDIENS, les maîtres ramoneurs sont tenus
-d'organiser entre eux un service de piquet. Le plan du service de piquet est
-communiqué à la CNU.
-3
-
-Lorsqu’il est requis par la CNU, le ramoneur de piquet doit pouvoir se rendre
-sur place dans un délai d’une heure.
-Collaboration des Art. 1925)
-maîtres ramoneurs
-
-1
-
-Sur demande de l'autorité communale, le maître ramoneur
-accompagne la commission de police du feu chargée de l'inspection des
-bâtiments.
-2
-
-Il doit également prêter son concours à l’ECAP, lorsqu'il s'agit d'expertises de
-cheminées.
-Rapport de travail
-et réclamations
-
-Art. 2026) 1Le maître ramoneur remet au propriétaire ou au locataire un rapport
-de travail détaillé mentionnant le temps de travail passé sur site et qui sert de
-base de facturation si les prestations effectuées s’écartent de plus de 20% vers
-le haut ou vers le bas, du temps imparti selon le tarif annexé. Sur demande, il
-lui remet un exemplaire du tarif cantonal.
-2
-
-Les réclamations concernant la facturation ou l’exécution du travail doivent être
-adressées au maître ramoneur. Si le litige persiste, le propriétaire ou le locataire
-peut s’adresser à l’autorité communale qui statue.
-Assurances et
-responsabilité
-
-Art. 21 1Le maître ramoneur doit s'assurer en responsabilité civile dans le
-cadre de ses activités.
-2
-
-Il est seul responsable à l'égard du propriétaire ou du locataire des dégâts ou
-dommages causés par ses ouvriers ou apprentis dans l'accomplissement de
-leur travail.
-3
-
-Il peut être rendu responsable de tout feu de cheminée ou incendie survenu
-dans sa circonscription et dont la cause peut lui être imputée.
-Dispositions
-transitoires
-
-Art. 21a27) Les conventions existant entre les ramoneurs et les communes sont
-valables jusqu’au 31 décembre 2021.
-
-23)
-
-Teneur selon A du 18 décembre 2019 (FO 2019 N° 51) avec effet au 1er janvier 2020
-Teneur selon A du 18 décembre 2019 (FO 2019 N° 51) avec effet au 1er janvier 2020
-25) Teneur selon A du 18 décembre 2019 (FO 2019 N° 51) avec effet au 1 er janvier 2020
-26) Teneur selon A du 18 décembre 2019 (FO 2019 N° 51) avec effet au 1er janvier 2020
-27) Introduit par A du 18 décembre 2019 (FO 2019 N° 51) avec effet au 1 er janvier 2020
-24)
+5. En cas d’utilisation purement occasionnelle un contrôle annuel est
+obligatoire.
+6. Le nettoyage/contrôle par une maître ramoneuse ou un maître ramoneur
+est obligatoire et n’est assimilable à aucun autre contrat de
+maintenance.
+B. Frais et émolument
 
 6
 
-861.102
-CHAPITRE 5
-Dispositions finales
-Abrogation
+1. Autorisation de pratiquer initiale :
+2. Renouvellement de l’autorisation :
 
-Art. 22 Le tarif de ramonage, du 12 avril 198928), et ses modifications
-postérieures29) sont abrogés avec effet au 30 juin 1996.
+250.-
 
-Entrée en vigueur
-et publication
+3. Frais de rappel :
 
-Art. 23
+30.-
 
-1
-
-Le présent règlement entre en vigueur avec effet au 1er juillet 1996.
-
-2
-
-Il fera l'objet d'une publication dans la Feuille officielle et sera inséré au
-Recueil de la législation neuchâteloise.
-
-28)
-29)
-
-RLN XIV 175
-RLN XV 462; FO 1994 N° 5
-
-7
-
-861.102
-ANNEXE
-
-Tarif cantonal pour le service de ramonage30)
-Valable dès le 1er janvier 2019
-
-Notice explicative
-A) Salaire horaire de l'exécutant
-Fr.
-–
-–
-–
-–
-
-Maître ramoneur
-Ouvrier ramoneur
-Apprenti 1ère année
-Apprenti 2e et 3e année
-
-MR ................................................. 81.10
-OR ................................................. 76.20
-AP1ère ............................................ 20.75
-AP2e/AP3e ..................................... 30.70
-
-B) Intervention d'urgence / Heures supplémentaires
-– Dimanche et jour férié ................................................ supplément 100%
-– Samedi et nuit (de 20h00 à 06h00) ............................ supplément 50%
-– Heures supplémentaires
-(de 06h00 à 07h00 et de 18h00 à 20h00) .................. supplément 25%
-C) Le prix des travaux de ramonage se détermine
-a) soit par le temps imparti (TIM), indifféremment que le travail soit effectué
-par le maître ramoneur (MR), l'ouvrier ramoneur (OR), ou par l'apprenti
-(AP) quant à la durée, mais calculé comme suit:
-(2x Fr. 76.20) + (1x Fr. 81.10) = Fr. 77.83/heure
-3
-L'AP1ère ou l'AP2e ne travaille jamais sans OR ou MR;
-b) soit par le temps effectif (TEF), calculé en référence au salaire de
-l’exécutant, à savoir l’OR ou le MR;
-c) par une taxe de base unique (TB) forfaitaire de 17 minutes, perçue en
-sus du TIM, du TEF ou des prix fixes pour les chauffages centraux jusqu'à
-600 kW), et calculée en référence au TIM, soit:
-Fr. 77.83 x 17' = Fr. 22.05
-60'
-d) les chauffages centraux indiquent des prix fixes selon la puissance en
-kW, et ce jusqu'à 1000 kW.
-
-30)
-
-8
-
-Teneur selon A du 25 janvier 2005 (FO 2005 N° 8), A du 12 août 2009 (FO 2009 N° 33) et A
-du 12 décembre 2018 (FO 2018 N° 50) avec effet au 1er janvier 2019
-
-861.102
-e) Le TIM tient compte de tous les frais inhérents au nettoyage dans l'objet,
-notamment l'utilisation d'appareils, outils et machines, et correspond à la
-moyenne du temps nécessaire pour le nettoyage d'une installation dont
-l'encrassement est normal; conseils, facturation/encaissement,
-contrôles/rapports de la police du feu sont compris dans le TIM.
-Exception: lorsque, pour des raisons imputables à l'installation, le
-dépassement du TIM est de plus 20% vers le haut ou de moins 20% vers
-le bas, mais d'une durée de dix minutes au minimum, le prix se calcule en
-référence au TEF. Si l'exécutant est un AP1ère ou AP2e, le TIM reste
-applicable même en cas de dépassement.
-f) Le TEF comprend le temps effectif du nettoyage par personne travaillant
-dans
-l'objet,
-sur
-l'installation
-de
-chauffage;
-conseils,
-facturation/encaissement, contrôles/rapports de la police du feu sont
-compris dans le TEF. Le prix du ramonage se fera selon le TEF pour tout
-ce qui n'est pas calculé selon le TIM, pour tout ce qui ne figure pas dans
-le tarif, ou pour toute intervention particulière (tel que le nettoyage alcalin)
-ou supplémentaire demandée expressément par le client.
-g) La TB sert à couvrir la partie des coûts qui ne peut être imputée
-directement à chaque objet, soit les déplacements, les avis de passage,
-la préparation du travail et consignes, les établissements des rapports de
-police du feu, la mise à disposition et la reddition des outils, appareils,
-machines et véhicules, le décompte, la pause et le temps consacré aux
-soins corporels. Le forfait est de 17 minutes.
-La TB ne peut être facturée qu'une seule fois par ménage indépendant.
-Pour les immeubles avec chauffages individuels pouvant être nettoyés en
-une seule opération, la taxe de base s'élève à 5 minutes par appartement,
-mais au moins à 17 minutes par immeuble.
-Une indemnité égale à une TB et demie peut être facturée, si le ramonage
-ordinaire annoncé réglementairement 7 jours ouvrables à l'avance n'a pu
-être exécuté.
-Pour les travaux extra-périodiques et ceux effectués à l'extérieur de
-l'arrondissement attribué, la TB peut être augmentée en conséquence,
-mais au maximum jusqu'à concurrence du double.
-D) Un rapport de travail détaillé sera remis au client sur sa demande, rapport
-contenant le TEF engagé, le montant dû et les bases tarifaires du TIM ou
-autre. Les réclamations quant à l'exécution du travail ou concernant la
-facturation doivent être adressées au MR, dans les 8 jours qui suivent la
-réception de la facture (copie de cette dernière jointe à la requête). Si le litige
-n'est toujours pas réglé, le client s'adressera à l'autorité communale.
-
-9
-
-861.102
-E) La TVA n'est pas comprise dans le présent tarif.
-1. Chauffages centraux ( 1 kW = 860 cal/h)
-(conduits de fumée et tuyaux jusqu'à 3 m de longueur inclus)
-Puissance kW (cal/h)
-jusqu'à
-jusqu'à
-jusqu'à
-jusqu'à
-jusqu'à
-jusqu'à
-jusqu'à
-jusqu'à
-jusqu'à
-jusqu'à
-jusqu'à
-jusqu'à
-jusqu'à
-jusqu'à
-jusqu'à
-jusqu'à
-jusqu'à
-jusqu'à
-jusqu'à
-jusqu'à
-jusqu'à
-
-30 kW
-40 kW
-50 kW
-60 kW
-70 kW
-80 kW
-90 kW
-100 kW
-150 kW
-200 kW
-250 kW
-300 kW
-350 kW
-400 kW
-450 kW
-500 kW
-600 kW
-700 kW
-800 kW
-900 kW
-1000 kW
-
- que
-
-1000 kW
-
-Prix fixe en Fr.
-(25.800) .............................................. 64.85
-(34.400) .............................................. 77.80
-(43.000) .............................................. 84.30
-(51.600) .............................................. 90.75
-(60.200) .............................................. 97.30
-(68.800) ............................................ 103.80
-(77.400) ............................................ 110.25
-(86.000) ............................................ 116.75
-(129.000) ............................................ 142.65
-(172.000) ............................................ 162.10
-(215.000) ............................................ 181.60
-(258.000) ............................................ 201.05
-(301.000) ............................................ 220.55
-(344.000) ............................................ 233.50
-(387.000) ............................................ 246.45
-(430.000) ............................................ 259.40
-(516.000) ............................................ 272.45
-(602.000) ............................................ 285.40
-(688.000) ............................................ 298.35
-(774.000) ............................................ 311.30
-(860.000) ............................................ 324.25
-(dès 860.001)
-
-
-
-TEF
-
-Majoration pour dispositifs auxiliaires, pour autant que le temps
-correspondant au forfait soit dépassé (chicanes et éléments d'aide à la
-combustion, carrosseries spéciales et entraves anormales au service de
-nettoyage):
-– jusqu'à 5
- inclus dans le prix fixe
-– à partir de 6
- + 1/10 du prix fixe ou du TEF si la puissance est
-supérieure à 1000 kW.
-Nettoyage des installations de filtrage:
-
-10
-
-
-
-TEF
-
-861.102
-2. Cuisinières, poêles en faïence et fours à chauffage central avec
-3 carneaux
-Fr.
-Jusqu'à 20 kW (17.200 cal/h)
-Dès 20.1 kW (17.201 cal/h)
-Majoration pour chaque
-carneau supplémentaire
-(2 carneaux de moins de 50 cm
-chacun représentant 1 carneau)
-Majoration pour four à rôtir
-
-45' TIM 
-55' TIM 
-
-58.35
-71.35
-
-4' TIM 
-4' TIM 
-
-5.20
-5.20
-
-3. Fourneaux, fourneaux à banc, fourneaux portatifs, fourneaux en
-faïence, fourneaux de bain, fours et installations similaires
-Fr.
-Temps donné avec un carneau
-Majoration pour chaque
-carneau supplémentaire
-(2 carneaux de moins de 50 cm
-chacun représentant 1 carneau)
-Majoration par chapiteau
-
-12' TIM 
-
-15.55
-
-4' TIM 
-6' TIM 
-
-5.20
-7.80
-
-4. Cuisinière à trous
-Fr.
-Temps donné avec 3 trous de cuisson
-Majoration pour chaque trou supplémentaire
-(sont considérés comme trous de cuisson
-le four, le bain-marie amovible ou fixe et
-les plaques de cuisson)
-Majoration pour chauffe-eau et
-bouilleur intégrés
-
-10' TIM 
-4' TIM 
-
-12.95
-5.20
-
-4' TIM 
-
-5.20
-
-5. Cuisinières à plaques
-Fr.
-Jusqu'à une surface de cuisinière de
-30 dm2
-Majoration pour chaque tranche de
-10 dm2 supplémentaire
-Majoration pour chauffe-eau et bouilleur
-intégrés
-Majoration pour four à rôtir
-
-18' TIM 
-
-23.35
-
-4' TIM 
-
-5.20
-
-4' TIM 
-4' TIM 
-
-5.20
-5.20
-
-6. Fourneaux à mazout
-Fr.
-Jusqu'à 10 kW (8600 cal/h), 1 brûleur
-Dès 10.1 kW (8601 cal/h), 1 brûleur
-Majoration pour le démontage et le
-montage du dispositif d'allumage électrique
-Pulseur d'air nécessaire à la combustion
-
-20' TIM 
-25' TIM 
-
-25.95
-32.40
-
-5' TIM 
-10' TIM 
-
-6.50
-12.95
-
-11
-
-861.102
-7. Cheminées de salon, fumoirs, chambresfumoirs et installations similaires
-
-
-
-TEF
-
-8. Conduits de fumée et tuyaux
-Pour les chauffages centraux (chiffre 1), le contrôle et le nettoyage des
-conduits de fumée et des tuyaux de raccordement allant jusqu'à 3 m de
-longueur sont compris dans le TIM. Pour les tuyaux de plus de 3 m de
-longueur, la position 8.4 est applicable. Pour tous les chauffages centraux
-spéciaux (chiffre 2) et les fourneaux isolés (chiffres 3 à 7), le contrôle et le
-nettoyage du conduit de fumée et des tuyaux de raccordement excédant 3
-m de longueur sont facturés séparément.
-8.1. Conduits de fumée
-Fr.
-16' TIM 
-
-20.75
-
-Conduits de fumée dans lesquels le ramoneur
-doit pénétrer pour procéder au nettoyage
-
-
-
-TEF
-
-8.3. Brûlage
-
-
-
-TEF
-
-Dès 3.01 m de longueur
-
-Temps moyen
-
-8.2. Conduits de fumées pénétrables
-
-8.4. Tuyaux de raccordement
-Fr.
-1.00 - 5.00 m de longueur
-5,01 - 8.00 m de longueur
-8,01 m de longueur et plus
-(pour le calcul, deux coudes constituent 1 m)
-
-6' TIM 
-10' TIM 
-
-
-7.80
-12.95
-TEF
-
-9. Installations de chauffage à gaz
-
-
-TEF
-
-Installations dans des exploitations artisanales, industrielles
-et similaires qui ne servent pas au chauffage de locaux
-
-
-TEF
-
-
-
-TEF
-
-Installations et conduits de fumée; contrôle par brossage
-10. Installations industrielles
-
-11. Travaux de contrôle
-
-12. Taxe de base y.c. contrôle des cheminées sans ramonage
-Fr.
-En sus du TIM, du TEF et des prix fixes
-
-17' TIM 
-
-22.05
-
-13. Nettoyage par voie humide
-Les coûts supplémentaires ne doivent pas excéder 50% des coûts du
-nettoyage mécanique, sans compter la taxe de base. Dans ces coûts sont
-compris le temps de travail supplémentaire, le matériel et les frais
-d'évacuation des eaux usées.
-
-12
+150.-
