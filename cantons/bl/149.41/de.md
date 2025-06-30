@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "149.41"
 title: "Vereinbarung über die Nordwestschweizer Regierungskonferenz"
 lang: "de"
-version: "2012-07-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/149.41/versions/4285/show_as_json"
+version: "2025-07-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/149.41/versions/4289/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3066"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Vereinbarung über die Nordwestschweizer Regierungskonferenz
 
-Vom 11.06.2004 (Stand 01.07.2012)
+Vom 11.06.2004 (Stand 01.07.2025)
 
 Die Regierungen der Kantone Solothurn, Basel-Stadt, Basel-Landschaft, Aargau und Jura schliessen folgende Vereinbarung ab: \*
 
@@ -52,6 +52,8 @@ Die Regierungen der Kantone Solothurn, Basel-Stadt, Basel-Landschaft, Aargau und
 
 <sup>3</sup> Die Behandlung von dringenden Fragen erfolgt im Rahmen des Arbeitsausschusses.
 
+<sup>4</sup> Der Arbeitsausschuss kann eine ausserordentliche Plenarkonferenz einberufen oder einen Zirkularbeschluss aller 5 Regierungen anstreben. \*
+
 ###### § 5
 
 <sup>1</sup> Die Plenarkonferenz wählt im Turnus unter den Kantonen Solothurn, Basel-Stadt, Basel-Landschaft, Aargau und Jura ein Regierungsmitglied als Vorsitzenden oder als Vorsitzende. Der stellvertretende Vorsitz wird durch den nachfolgenden Vorsitzkanton wahrgenommen. \*
@@ -78,7 +80,7 @@ Die Regierungen der Kantone Solothurn, Basel-Stadt, Basel-Landschaft, Aargau und
 
 <sup>4</sup> Zur Behandlung einzelner Geschäfte kann der Arbeitsausschuss Arbeitsgruppen oder Beauftragte einsetzen.
 
-<sup>5</sup> Der Vorsitzende wird in den Leitenden Ausschuss der Konferenz der Kantonsregierungen delegiert. \*
+<sup>5</sup> Der Arbeitsausschuss delegiert eines seiner Mitglieder jeweils für maximal 4 Jahre in den Leitenden Ausschuss der Konferenz der Kantonsregierungen. \*
 
 ###### § 8
 
@@ -92,7 +94,7 @@ Die Regierungen der Kantone Solothurn, Basel-Stadt, Basel-Landschaft, Aargau und
 - f. Aufbau und Pflege eines Beziehungsnetzes zu eidgenössischen Parlamentarierinnen und Parlamentariern, zu Stellen der Bundesverwaltung sowie zu anderen Grossregionen;
 - g. Nomination von Mitgliedern der Nordwestschweizer Regierungskonferenz für Organe der Konferenz der Kantonsregierungen;
 - h. Einsetzung von weiteren Arbeitsgruppen und von Beauftragten;
-- i. Regelung von finanziellen Abgeltungen bei ordentlichen und ausserordentlichen Aufwendungen gemäss der Vereinbarung über die Interparlamentarische Konferenz der Nordwestschweiz vom 7. Dezember 1978[^1].
+- i. Regelung von finanziellen Abgeltungen bei ordentlichen und ausserordentlichen Aufwendungen gemäss der Vereinbarung über die Interparlamentarische Konferenz der Nordwestschweiz vom 14. Juni 2022[^1].
 
 ###### § 9 \*
 
@@ -120,6 +122,8 @@ GS 35.0305
 | 08.06.2012 | 01.07.2012 | § 5 Abs. 1 | geändert | GS 37.966 |
 | 08.06.2012 | 01.07.2012 | § 7 Abs. 5 | geändert | GS 37.966 |
 | 08.06.2012 | 01.07.2012 | § 9 | totalrevidiert | GS 37.966 |
+| 13.06.2025 | 01.07.2025 | § 4 Abs. 4 | eingefügt | GS 2025.025 |
+| 13.06.2025 | 01.07.2025 | § 7 Abs. 5 | geändert | GS 2025.025 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -131,9 +135,11 @@ GS 35.0305
 | § 2 Abs. 1, Bst. e. | 08.06.2012 | 01.07.2012 | geändert | GS 37.966 |
 | § 3 | 08.06.2007 | 01.07.2007 | totalrevidiert | GS 36.302 |
 | § 4 Abs. 1 | 08.06.2012 | 01.07.2012 | geändert | GS 37.966 |
+| § 4 Abs. 4 | 13.06.2025 | 01.07.2025 | eingefügt | GS 2025.025 |
 | § 5 Abs. 1 | 08.06.2012 | 01.07.2012 | geändert | GS 37.966 |
 | § 5 Abs. 2 | 08.06.2007 | 01.07.2007 | aufgehoben | GS 36.302 |
 | § 7 Abs. 5 | 08.06.2012 | 01.07.2012 | geändert | GS 37.966 |
+| § 7 Abs. 5 | 13.06.2025 | 01.07.2025 | geändert | GS 2025.025 |
 | § 9 | 08.06.2012 | 01.07.2012 | totalrevidiert | GS 37.966 |
 
 [^1]: SGS 131.9
