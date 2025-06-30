@@ -1,454 +1,325 @@
 ---
 jurisdiction: "GE"
 number: "E 4 55.15"
-title: "Règlement concernant l'octroi d'autorisations de sortie aux personnes condamnées adultes et jeunes adultes"
+title: "Règlement concernant les sorties"
 lang: "fr"
-version: "2014-04-16"
-source: "https://www.lexfind.ch/tolv/247162/fr"
+version: "2025-07-01"
+source: "https://silgeneve.ch/legis/program/books/rsg/htm/rsg_e4_55p15.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31956"
-format: "pdf"
+format: "portal-html"
 ---
 
-rsGE E 4 55.15: Règlement concernant l'octroi d'autorisations de sortie aux personnes condamnées ...
+**Refonte**
 
-Source SILGENEVE PUBLIC
+Règlement concernant les sorties<br>(RCS)
 
-Dernières modifications au 4 avril 2014
+du 27 mars 2025
 
-Règlement concernant l'octroi
-d'autorisations de sortie aux
-personnes condamnées adultes
-et jeunes adultes
-(RASPCA)
-
-E 4 55.15
-
-du 31 octobre 2013
-(Entrée en vigueur pour Genève : 16 avril 2014)
+(Entrée en vigueur: 1<sup>er</sup> juillet 2025)
 
 La Conférence latine des autorités cantonales compétentes en matière d’exécution des peines et des mesures,
-vu :
-les articles 74 et 75, 75a, 84, alinéa 6, 90, alinéas 4 et 4 bis, et 372, alinéa 3, du code pénal suisse, du 21
-décembre 1937 (CP),
-l’ordonnance du 19 septembre 2006 relative au code pénal suisse et au code pénal militaire (O-CP-CPM);
-les articles 234 à 237 du code de procédure pénale suisse, du 5 octobre 2007 (CPP);
-l'article 4, lettre b, du concordat du 10 avril 2006 sur l’exécution des peines privatives de liberté et des mesures
-concernant les adultes et les jeunes adultes dans les cantons latins (Concordat latin sur la détention pénale
-des adultes);
-la Décision du 10 octobre 1988 concernant la conclusion d’un accord entre les trois concordats pénitentiaires
-suisses en matière de congés pénitentiaires;
-la Notice sur les allégements dans l’exécution des peines et mesures adoptée par la CCDJP le 29 mars 2012
-(www.cldjp.ch);
-considérant :
-De l’article 123, alinéa 2, de la Constitution fédérale (RS 101) découle le principe selon lequel l’exécution des
-sanctions pénales est du ressort des cantons. Les cantons sont tenus d’exécuter les jugements rendus par
-leurs tribunaux (art. 372, al. 1, du code pénal suisse, RS 311.0, abrégé CP). Ils doivent garantir une exécution
-uniforme des sanctions pénales (art. 372, al. 3 CP). Les trois Concordats régionaux d'exécution pourvoient à
-cet effort d'uniformisation de la législation.
-Dans le domaine des relations que les personnes détenues ont avec le monde extérieur, le CP pose des
-principes clairement énoncés et rappelle que les autorisations de sortie (congé, permission et conduite)
-introduites par la pratique et les normes concordataires sont accordées aux personnes détenues pour leur
-permettre d’entretenir des relations avec le monde extérieur, préparer leur libération et pour des motifs
-particuliers (par exemple : régler des affaires personnelles très importantes ou juridiques qui ne souffrent
-d’aucun délai et qui exigent la présence de l’intéressé).
-Néanmoins, l’octroi de ces sorties est limité aux conditions que le comportement de la personne détenue
-pendant l’exécution de la sanction pénale ne s’y oppose pas, qu’il n’y a pas lieu de craindre qu’elle ne s’enfuie
-ou ne commette d’autres infractions, respectivement qu’elle ne mette pas en danger la collectivité (art. 75 CP)
-et qu’elle ne soit pas l’objet de mesures particulières de sécurité (art. 75a CP).
-Cependant, aucun congé ou autre allègement dans l’exécution n’est accordé aux délinquants extrêmement
-dangereux pendant l’exécution de la peine qui précède l’internement ou durant l’internement à vie (art. 84, al.
-6bis, et 90, al. 4ter CP).
-Il appartient aux autorités compétentes de fixer des conditions que la personne détenue devra respecter; dans
-certains cas, des mesures techniques pourront être prévues, par exemple : bracelet électronique (cf. art. 237
-CPP ou des dispositions d‘application de droit cantonal).
-Les autorités compétentes désignées par le canton contrôlent dès lors que la personne détenue qui fait une
-demande d’autorisation de sortie en remplit les conditions. Selon une longue pratique, différents éléments sont
-pris en compte pour établir cette appréciation (par ex. infraction commise, durée de la sanction pénale, risque
-de fuite, état de santé psychique, comportement et attitude, durée du séjour, liens sérieux avec notre pays et
-risque de mise en danger de la collectivité).
-Source SILGENEVE PUBLIC, 1
 
-rsGE E 4 55.15: Règlement concernant l'octroi d'autorisations de sortie aux personnes condamnées ...
-Dans certains cas, les autorités compétentes prennent en plus l’avis de la commission désignée aux articles
-75a et 90, alinéa 4bis CP. Cette dernière se détermine dans les cas prévus par l’article 62d, alinéa 2 CP, en cas
-d’allégements du régime (par ex. les autorisations de sortie) pour se prononcer sur le caractère dangereux de
-la personne détenue pour la collectivité (la personne détenue a commis un crime visé à l’article 64, alinéa 1
-CP).
-Le présent règlement tient compte de la pratique et des expériences faites et des nouvelles dispositions
-législatives.
-Sur les propositions des Commissions concordataire et de probation du 26 septembre 2013,
+vu :
+
+les articles 74 et 75, 75a, 84, alinéa 6, 90, alinéas 4 et 4<sup>bis</sup>, et 372, alinéa 3, du code pénal suisse, du 21 décembre 1937 (CP),
+
+l’ordonnance du 19 septembre 2006 relative au code pénal suisse et au code pénal militaire (O-CP-CPM);
+
+l’article 236 du code de procédure pénale suisse, du 5 octobre 2007 (CPP);
+
+l'article 4, lettre b, du concordat du 10 avril 2006 sur l’exécution des peines privatives de liberté et des mesures concernant les adultes et les jeunes adultes dans les cantons latins (Concordat latin sur la détention pénale des adultes);
+
+la Décision du 10 octobre 1988 concernant la conclusion d’un accord entre les 3 concordats pénitentiaires suisses en matière de congés pénitentiaires;
+
+la Notice sur les allégements dans l’exécution des peines et mesures adoptée par la CCDJP le 29 mars 2012;
+
+considérant :
+
+De l’article 123, alinéa 2, de la Constitution fédérale (RS 101) découle le principe selon lequel l’exécution des sanctions pénales est du ressort des cantons. Les cantons sont tenus d’exécuter les jugements rendus par leurs tribunaux (art. 372, al. 1, du code pénal suisse, RS 311.0, abrégé CP). Ils doivent garantir une exécution uniforme des sanctions pénales (art. 372, al. 3 CP). Les 3 Concordats régionaux d'exécution pourvoient à cet effort d'uniformisation de la législation.
+
+Dans le domaine des relations que les personnes détenues ont avec le monde extérieur, le CP pose des principes clairement énoncés et rappelle que les sorties introduites par la pratique et les normes concordataires sont accordées aux personnes détenues pour leur permettre d’entretenir des relations avec le monde extérieur, préparer leur libération et pour des motifs particuliers (par exemple : régler des affaires personnelles très importantes ou juridiques qui ne souffrent d’aucun délai et qui exigent la présence de l’intéressé).
+
+Néanmoins, l’octroi de ces sorties est limité aux conditions que le comportement de la personne détenue pendant l’exécution de la sanction pénale ne s’y oppose pas, qu’il n’y a pas lieu de craindre qu’elle ne s’enfuie ou ne commette d’autres infractions, respectivement qu’elle ne mette pas en danger la collectivité (art. 75 CP) et qu’elle ne soit pas l’objet de mesures particulières de sécurité (art. 75a CP).
+
+Cependant, aucun congé ou autre allègement dans l’exécution n’est accordé aux personnes internées à vie pendant l’exécution de la peine qui précède l’internement (art. 84, al. 6<sup>bis</sup>, et 90, al. 4<sup>ter</sup> CP).
+
+Il appartient aux autorités compétentes de fixer des conditions que la personne détenue devra respecter.
+
+Les autorités compétentes désignées par le canton contrôlent dès lors que la personne détenue qui fait une demande de sortie en remplit les conditions. Tout en tenant compte du motif de la demande, une pesée d’intérêts est effectuée entre les risques et les ressources que présente la personne détenue.
+
+En cas d’infraction visée à l’article 64, alinéa 1 CP et lorsqu’elles ne peuvent se prononcer de manière catégorique sur le caractère dangereux de la personne détenue pour la collectivité, les autorités compétentes, conformément aux articles 75a, alinéa 1, et 90, alinéa 4<sup>bis</sup> CP, prennent l’avis de la commission visée à l’article 62d, alinéa 2 CP.
+
+Sur la proposition de la Commission concordataire latine du 6 février 2025,
+
 décide :
 
-Section 1
+# Section 1 Dispositions générales
 
-Dispositions générales
+###### Art. 1 Champ d’application
 
-Art. 1
-Champ d’application
-1 Le présent règlement s’applique aux personnes exécutant leurs peines ou leurs mesures privatives de liberté,
-en régime ouvert ou fermé.
-2 Ces dispositions s’appliquent par analogie pour la semi-détention, le régime des courtes peines, le travail
-externe ainsi que pour l’exécution de mesures et l’exécution de la peine qui précède l’internement.
-Art. 2
-Principes
-1 L’autorisation de sortie ne doit enlever à la condamnation ni ses caractères de prévention, ni nuire à la sécurité
-ou mettre en danger la collectivité, en particulier pour les cas d’internement.
-2 Pour les personnes détenues en exécution anticipée de peine ou de mesure, une conduite, une permission
-ou un congé peuvent être accordés. L’autorité judiciaire peut être appelée à donner son préavis.
-3 La personne détenue placée en régime de travail externe peut bénéficier de congés selon le barème progressif
-prévu à l’article 11, alinéa 4, du présent règlement.
-4 La personne détenue placée en régime de semi-détention peut bénéficier de congés selon le barème
-progressif prévu à l’article 11, alinéa 5, du présent règlement.
-5 Les autorités compétentes ne peuvent octroyer une autorisation de sortie à une personne détenue contre
-laquelle une enquête pénale est ouverte qu'avec l'accord préalable de l'autorité judiciaire compétente.
-6 Pour l’exécution d’une peine en régime de haute sécurité et de l’internement à vie des délinquants
-extrêmement dangereux, la Conférence édictera si nécessaire des dispositions particulières.
-7 Les articles 75a et 90, alinéa 4bis CP sont réservés.
+<sup>1</sup> Le présent règlement s’applique aux personnes exécutant dans les établissements concordataires leurs peines ou leurs mesures privatives de liberté, en régime ouvert ou fermé, y compris la semi-détention et le travail externe.
 
-Section 2
+<sup>2</sup> Pour les personnes détenues en exécution anticipée de peine ou de mesure, des sorties au sens de l’article 3 peuvent être accordées. La direction de la procédure peut être appelée à donner son préavis.
 
-Définitions
+###### Art. 2 Principes
 
-Art. 3
-Définitions
-Les autorisations de sortie s'entendent :
-a) du congé, qui est un des moyens dont dispose l'autorité compétente pour permettre à la personne détenue
-d'entretenir des relations avec le monde extérieur et de préparer sa libération. Le principe du congé doit
-être prévu dans le plan d’exécution de la sanction pénale pour autant qu’il puisse être utilement établi;
-b) d'une permission, qui est accordée à la personne détenue pour s'occuper d'affaires personnelles,
-professionnelles ou judiciaires qui ne peuvent être différées et pour lesquelles sa présence hors de
-l'établissement est indispensable;
-c) d'une conduite, qui est une sortie accompagnée, accordée en raison d'un motif particulier.
-Art. 4
-Autorisations de sortie
-1 Les autorisations de sortie sont des allégements dans l’exécution spécialement réglementés en tant
-qu’absences de l’établissement d’exécution autorisées et limitées dans le temps. Ils font partie intégrante des
-plans d'exécution individuels (art. 75, al. 3, et art. 90, al. 2 CP) et servent a priori à atteindre l'objectif légal de
-l’exécution des peines, à savoir la future aptitude à vivre sans commettre d’infractions (art. 75, al. 1 CP). Ils
-servent notamment à :
-a) entretenir des relations avec le monde extérieur et structurer l’exécution;
-b) s’occuper d’affaires personnelles, professionnelles ou judiciaires qui ne peuvent être différées et pour
-lesquelles sa présence hors de l’établissement est indispensable;
-c) s’occuper d’affaires personnelles, vitales et légales qui ne peuvent être différées et pour lesquelles la
-présence de la personne détenue hors de l’établissement d’exécution est indispensable;
-d) maintenir le lien avec le monde extérieur et structurer une exécution de longue durée;
-e) des fins thérapeutiques (par ex. l’accomplissement de tâches thérapeutiques, la vérification du travail
-thérapeutique, le maintien d’une motivation de base au travail thérapeutique);
-f) préparer la libération.
-Source SILGENEVE PUBLIC, 2
+La sortie s’inscrit dans le principe selon lequel l’exécution des condamnations pénales doit, pendant toute sa durée, être systématiquement orientée vers l’analyse du risque et des ressources de la personne concernée, ainsi que des besoins d’interventions afin de prévenir la récidive et de favoriser l’insertion sociale.
 
-rsGE E 4 55.15: Règlement concernant l'octroi d'autorisations de sortie aux personnes condamnées ...
-2 En règle générale, les congés et les permissions ne sont pas accompagnés. L’autorité qui octroie l’autorisation
+# Section 2 Définitions
 
-peut ordonner que la personne détenue soit accompagnée, lorsque cela semble nécessaire afin d’assurer le
-déroulement normal de l’allègement dans l’exécution. A moins qu’il n’en soit expressément ordonné autrement,
-l'accompagnement est effectué par des collaborateurs de l’établissement d’exécution. Il incombe à la personne
-accompagnante de veiller au respect du programme de sortie ou de congé.
-Art. 5
-Allégements dans l’exécution
-1 Sont considérés comme des allégements dans l’exécution tous les séjours de personnes détenues :
-a) hors du secteur de sécurité d’un établissement d’exécution fermé ou d’une section fermée d’un
-établissement d’exécution ouvert;
-b) hors de l’enceinte d’un établissement d’exécution ouvert, à l’exception des activités accompagnées,
-prévues dans le plan d’exécution et connues des autorités de placement.
-2 Les allégements dans l’exécution reconnus par la CCDJP sont répertoriés dans la Notice de la CCDJP du 29
-mars 2012 annexée au présent règlement.
-3 Ne sont pas considérés comme allégements dans l’exécution :
-a) le fait que la police amène des personnes détenues (par ex. pour interrogatoires, audience, rendez-vous
-chez un médecin);
-b) des transports de personnes détenues avec le système intercantonal de transport JTS ou des transports
-de prisonniers propre au canton.
-4 Si, dans le cadre de l’exécution des peines et mesures, une personne est détenue à l'hôpital ou en clinique
-psychiatrique, les déplacements accompagnés dans l’enceinte même de l’hôpital ou de la clinique sont du
-ressort de l’hôpital ou de la clinique, sauf si les autorités de placement en ont expressément disposé autrement.
+###### Art. 3 Sorties
 
-Section 3
+<sup>1</sup> Les sorties sont des allégements dans l’exécution spécialement réglementés en tant qu’absences de l’établissement autorisées et limitées dans le temps. Elles servent notamment à atteindre l'objectif légal de l’exécution des sanctions pénales, à savoir la future aptitude à vivre sans commettre d’infractions (art. 75, al. 1 CP).
 
-Autorités compétentes
+<sup>2</sup> Pour les personnes sous mesures pénales, les sorties servent également à des fins thérapeutiques (par ex. l’accomplissement de tâches thérapeutiques, la vérification du travail thérapeutique, le maintien d’une motivation de base au travail thérapeutique).
 
-Art. 6
-Principes
-1 L’autorité de placement est responsable de la planification de l’ensemble de l’exécution et coordonne cette
-dernière.
-2 Elle détermine l’établissement d’exécution approprié et décide notamment aussi des allégements dans
-l’exécution.
-3 Elle peut lier l’octroi d’allégements dans l’exécution au respect de certaines conditions et obligations.
-Art. 7
-Préavis et avis
-1 La direction de l'établissement préavise toute demande de sortie dont l’autorisation relève des autorités
-compétentes du canton de jugement.
-2 L’avis des services de probation, un rapport du thérapeute, ainsi que toute information d’une autorité ou de
-tiers peuvent être requis.
-3 Si la personne détenue souhaite se rendre dans sa famille ou chez des tiers, les autorités compétentes
-peuvent préalablement demander l'accord des personnes intéressées.
-Art. 8
-Délégation de compétence
-1 L’autorité de placement peut déléguer entièrement ou en partie sa compétence de statuer en matière
-d'allégements dans l’exécution à l'établissement d'exécution. Cette délégation, qui intervient d’un commun
-accord, doit être faite par écrit. Elle peut être accompagnée de conditions.
-2 Une délégation de la compétence de décision est exclue pour les personnes détenues dont le caractère
-dangereux pour la collectivité est admis. La commission d’une des infractions visées à l’article 64, alinéa 1 CP
-emporte présomption de la dangerosité.
-3 En fixant les conditions d'autorisation de sortie, les autorités compétentes tiennent compte en particulier des
-intérêts des victimes et des circonstances de l'infraction commise.
-Art. 9(1)
-Compétence en cas d’urgence
-1 Si la décision concernant un allégement dans l'exécution ne peut être reportée, que l'autorité de placement
-ne peut être jointe et que les compétences de décision n'ont pas été déléguées, la direction de l’établissement
-d’exécution prend la décision. Elle veille à ce soit mis en place un dispositif de sécurité approprié et s’inspire
-pour cela des éventuels allégements dans l’exécution octroyés précédemment. En cas de doute, elle requiert
-l’assistance de la police.
-2 La direction de l’établissement d’exécution informe dès que possible l’autorité de placement. Cette dernière
-décide du maintien, de l’adaptation ou de la suppression de la décision.
+<sup>3</sup> Ne sont pas considérées comme des sorties au sens du présent règlement :
 
-Section 4
+- a) le fait que la police ou des convoyeurs propres aux cantons transportent et accompagnent des personnes détenues à la demande d’une autorité ou de l’établissement (par ex. pour interrogatoires, audience, rendez-vous chez un médecin, etc.);
+- b) les transports de personnes détenues avec le système intercantonal de transport JTS;
+- c) les déplacements accompagnés dans l’enceinte même de l’hôpital ou de la clinique psychiatrique où la personne est détenue, lesquels sont du ressort de ces établissements, sauf si l’autorité d’exécution en a expressément disposé autrement;
+- d) des activités organisées et encadrées par un établissement hors de son enceinte, après consultation de l’autorité d’exécution.
 
-Prescriptions à observer
-Source SILGENEVE PUBLIC, 3
+<sup>4</sup> Les allégements dans l’exécution reconnus par la CCDJP sont répertoriés dans la Notice de la CCDJP du 29 mars 2012 annexée au présent règlement.
 
-rsGE E 4 55.15: Règlement concernant l'octroi d'autorisations de sortie aux personnes condamnées ...
-Art. 10
-Conditions d'obtention d'une autorisation de sortie
-1 Pour obtenir une autorisation de sortie, respectivement un congé ou une permission, la personne détenue
-doit :
-a) demander formellement une autorisation de sortie;
-b) avoir effectué un séjour de deux mois dans le même établissement, pour autant qu’elle ait accompli au
-moins le tiers de sa peine; demeure réservée la Décision relative à l’exécution des peines sous la forme
-de la semi-détention;
-c) apporter des éléments probants pour démontrer que l'octroi d'une autorisation de sortie est compatible
-avec le besoin de protection de la collectivité;
-d) justifier qu'elle a pris une part active aux objectifs de resocialisation prévus dans le plan d’exécution de la
-sanction pénale et que cette demande est inscrite dans ledit plan;
-e) démontrer que son attitude au cours de la détention la rend digne de la confiance accrue qu'elle sollicite;
-f) disposer d'une somme suffisante, acquise par son travail, respectivement la rémunération qui lui aura été
-créditée sur son compte.
-2 Les demandes de congé doivent être déposées au moins un mois avant la date prévisible du congé.
-3 Les motifs exceptionnels pour l’octroi d’une permission sont réservés.
-4 Pour l’obtention d’une autorisation de sortie, l’autorité compétente fixe les conditions de cas en cas.
-5 En outre, selon les circonstances, les autorités compétentes désignées par le canton peuvent notamment
-exiger :
-a) la preuve que les papiers d'identité de la personne détenue sont déposés auprès d'une autorité suisse;
-b) des garanties quant aux circonstances de nature à favoriser le bon déroulement de la sortie;
-c) la mise en place de mesures techniques de surveillance supplémentaires.
-Art. 11
-Cadence et durée d'une autorisation de sortie
-1 La personne détenue peut obtenir au plus un congé tous les deux mois.
-2 Pour des raisons particulières, l'autorité compétente peut déroger à la cadence par l'octroi de congés
-fractionnés.
-3 La durée du congé est fixée selon le barème suivant :
-a) 1er et 2e congés, maximum 24 h.;
-b) 3e et 4e congés, maximum 36 h.;
-c) 5e et 6e congés, maximum 48 h.;
-d) dès le 7e congé, maximum 54 h.
-4 Les personnes détenues qui remplissent les conditions d’octroi du travail externe mais qui ne peuvent pas en
-bénéficier pour des raisons qui ne leur sont pas imputables, ont la possibilité d’obtenir des sorties
-hebdomadaires selon le barème suivant :
-a) 1er mois : 52 h.;
-b) 2e mois : 72 h.;
-c) 3e mois : 86 h.;
-d) 4e mois : 124 h.;
-e) dès le 5e mois : 172 h.
-5 Pour la semi-détention, l’établissement définit le temps que la personne passe dehors dans le cadre de son
-activité professionnelle. Sauf exceptions dûment justifiées, ce quota ne peut excéder 13 heures. Les congés
-sont octroyés selon le barème suivant :
-a) 1er mois : maximum 24 h.;
-b) 2e mois : maximum 36 h.;
-c) 3e mois : maximum 48 h.;
-d) 4e mois : maximum 52 h.;
-e) 5e mois : maximum 72 h.;
-f) 6e mois : maximum 86 h.;
-g) 7e mois : maximum 124 h.;
-h) dès le 8e mois : maximum 172 h.
-6 La durée d’une permission est en règle générale de 12 heures au maximum, durée des trajets comprise; dans
-tous les cas elle ne peut excéder 16 heures.
-7 La durée d’une conduite est en règle générale de 4 heures. Elle ne peut excéder 8 heures, durée des trajets
-comprise.
-Art. 12
-Congés spéciaux à Noël
-1 Un congé peut être accordé pour autant que les circonstances le permettent et aux conditions suivantes :
-a) un congé a été préalablement accordé et réussi;
-b) le congé ne peut pas être accordé pour la nuit du 31 décembre;
-c) les autres conditions relatives à l’octroi de sortie sont réservées.
-Source SILGENEVE PUBLIC, 4
+<sup>5</sup> Durant une sortie, la personne a l'interdiction de quitter le territoire suisse.
 
-rsGE E 4 55.15: Règlement concernant l'octroi d'autorisations de sortie aux personnes condamnées ...
-2 L’octroi du congé est soumis aux modalités suivantes :
+###### Art. 4 Types de sortie
 
-a) lorsque la date de ce congé à accorder tombe entre le 1er décembre et le 31 janvier, le congé prévu peut
-être déplacé (avancé ou retardé), pour qu’il coïncide avec la période des fêtes de Noël;
-b) le nombre d’heures supplémentaires attribuées est de 12 heures au maximum;
-c) il n’est pas possible d’obtenir un second congé pendant le mois de décembre;
-d) le congé suivant ne pourra être pris qu’à partir du 25 février.
-Art. 13
-Délivrance du sauf-conduit
-1 En vertu et dans le cadre de l’octroi d’une sortie, l’établissement d’exécution délivre à la personne détenue un
-sauf-conduit qu’elle doit obligatoirement porter sur elle et montrer en cas de contrôle.
-2 Pour les détenus en exécution ordinaire, une copie du sauf-conduit est envoyée préalablement :
-a) aux autorités qui ont pris la décision;
-b) cas échéant, au curateur ou à la curatrice;
-c) au service de probation ou au service social de l’établissement;
-d) le cas échéant, à la famille ou au tiers chez qui la personne détenue se rend (art. 7, al. 3, du présent
-règlement).
-3 L’établissement informe, le cas échéant, la police de la sortie selon les modalités qui lui paraissent les plus
-appropriées.
-Art. 14
-Contenu du sauf-conduit
+<sup>1</sup> Les sorties s’entendent :
+
+- a) du congé, qui est un des moyens dont dispose l'autorité compétente pour permettre à la personne détenue d'entretenir des relations avec le monde extérieur et de favoriser sa réinsertion;
+- b) d'une permission, qui est accordée à la personne détenue pour s'occuper d'affaires personnelles, professionnelles ou judiciaires qui ne peuvent être différées et pour lesquelles sa présence hors de l'établissement est indispensable;
+- c) d'une conduite accordée en raison d'un motif particulier, à des fins, notamment, d’observation ou d’évaluation. Cette sortie est encadrée par du personnel de l’établissement ou de ses partenaires.
+
+<sup>2</sup> En règle générale, les congés et les permissions ne sont pas accompagnés. L’autorité qui octroie l’autorisation peut toutefois ordonner que la personne détenue soit accompagnée lorsque cela semble nécessaire afin d’assurer le bon déroulement de la sortie.
+
+# Section 3 Autorités compétentes
+
+###### Art. 5 Principes
+
+<sup>1</sup> L’autorité d’exécution est responsable de la planification de l’ensemble de l’exécution et coordonne cette dernière en collaboration avec les établissements.
+
+<sup>2</sup> Elle décide notamment des allégements, lesquels doivent s’inscrire dans le plan d’exécution de la sanction lorsqu’il a été établi.
+
+<sup>3</sup> Elle peut lier l’octroi de sorties au respect de certaines conditions et charges. En fixant les conditions de la sortie, elle tiendra compte en particulier des intérêts des victimes et des circonstances de l'infraction commise, ainsi que des facteurs de risques, de protection et des caractéristiques spécifiques de la personne.
+
+###### Art. 6 Préavis et avis
+
+<sup>1</sup> La direction de l'établissement préavise toute demande de sortie.
+
+<sup>2</sup> Le préavis contient les informations sur l’organisation concrète et sur les conditions de la sortie sollicitée. L’établissement informe en outre de l’attitude de la personne détenue, du respect du plan d’exécution et de la mise en œuvre de ses objectifs.
+
+<sup>3</sup> Si la personne détenue suit un traitement thérapeutique ordonné dans l’établissement, ce dernier prend en considération la prise de position du thérapeute compétent sur, notamment :
+
+- a) l’évolution dudit traitement;
+- b) l’existence de contre-indications médicales;
+- c) les recommandations visant à réduire le risque.
+
+<sup>4</sup> L’avis des services de probation, de la direction de la procédure, un rapport du thérapeute, ainsi que toute information d’une autorité ou de tiers peuvent être requis par l’autorité d’exécution. D’autres mesures d’instruction demeurent réservées.
+
+<sup>5</sup> Si la personne détenue souhaite se rendre dans sa famille ou chez des tiers, les autorités compétentes peuvent préalablement demander l'accord des personnes intéressées.
+
+###### Art. 7 Délégation de compétence
+
+<sup>1</sup> L’autorité d’exécution peut déléguer entièrement ou en partie à l'établissement sa compétence de statuer en matière de sorties. Cette délégation, qui intervient d’un commun accord, doit être faite par écrit. Elle peut être accompagnée de conditions.
+
+<sup>2</sup> Une délégation de la compétence de décision est exclue pour les personnes détenues dont le caractère dangereux pour la collectivité est admis. La commission d’une des infractions visées à l’article 64, alinéa 1 CP emporte présomption de la dangerosité.
+
+# Section 4 Prescriptions à observer
+
+###### Art. 8 Conditions d'obtention d’un congé
+
+<sup>1</sup> Pour obtenir un congé, la personne détenue doit en faire la demande formelle et :
+
+- a) avoir effectué un séjour de 2 mois dans le même établissement. Pour les personnes condamnées à une peine, le tiers de celle-ci doit au moins avoir été accompli;
+- b) avoir apporté des éléments probants démontrant que l'octroi d'un congé est compatible avec le besoin de protection de la collectivité;
+- c) avoir démontré que son attitude au cours de la détention la rend digne de la confiance accrue qu'elle sollicite;
+- d) disposer d'une somme suffisante sur son compte disponible et adaptée au programme de sortie.
+
+<sup>2</sup> Le délai de séjour de 2 mois fixé à l’alinéa 1, lettre a, ci-dessus peut exceptionnellement être inférieur si l’établissement est à même de rendre son préavis de manière anticipée. Aucun délai n’est toutefois requis pour les régimes de semi-détention et de travail externe.
+
+<sup>3</sup> Les demandes de congé doivent être déposées au moins un mois avant la date prévisible du congé. Pour les régimes de semi-détention et de travail externe, l’établissement fixe ce délai.
+
+<sup>4</sup> Pour l’obtention du congé, l’autorité compétente fixe les conditions de cas en cas.
+
+<sup>5</sup> En outre, selon les circonstances, les autorités compétentes désignées par le canton peuvent notamment exiger :
+
+- a) la preuve que les papiers d'identité de la personne détenue sont déposés auprès de l’établissement ou d'une autorité suisse;
+- b) des garanties quant aux circonstances de nature à favoriser le bon déroulement de la sortie;
+- c) la mise en place de mesures techniques de surveillance supplémentaires.
+
+###### Art. 9 Cadence et durée du congé
+
+<sup>1</sup> La personne détenue peut obtenir au plus un congé tous les 2 mois.
+
+<sup>2</sup> Pour des raisons particulières, l'autorité compétente peut déroger à la cadence par l'octroi de congés fractionnés.
+
+<sup>3</sup> La durée du congé est fixée selon les étapes suivantes :
+
+- a) 1<sup>er</sup> et 2<sup>e</sup> congés, maximum 24 h.;
+- b) 3<sup>e</sup> congé, maximum 36 h.;
+- c) 4<sup>e</sup> congé, maximum 48 h.;
+- d) 5<sup>e</sup> congé, maximum 60 h.;
+- e) dès le 6<sup>e</sup> congé, maximum 72 h.
+
+<sup>4</sup> En cas d’exécution de mesures thérapeutiques institutionnelles, l’autorité compétente peut déroger aux alinéas 1 et 3 pour tenir compte des besoins, des ressources et de la prise en charge de la personne détenue.
+
+<sup>5</sup> Pour le régime du travail externe, la durée du congé est fixée selon les étapes suivantes :
+
+- a) 1<sup>er</sup> mois : maximum 60 h.;
+- b) 2<sup>e</sup> mois : maximum 72 h.;
+- c) 3<sup>e</sup> mois : maximum 84 h.;
+- d) 4<sup>e</sup> mois : maximum 96 h.;
+- e) 5<sup>e</sup> mois : maximum 108 h.;
+- f) 6<sup>e</sup> mois : maximum 132 h.;
+- g) dès le 7<sup>e</sup> mois : maximum 156 h.
+
+Cependant, dans tous les cas, la durée maximale d’un congé ininterrompu est de 72 heures.
+
+<sup>6</sup> Pour le régime de la semi-détention, l’établissement définit le temps que la personne passe dehors dans le cadre de son activité professionnelle. Sauf exceptions dûment justifiées, ce quota ne peut excéder 13 heures. La durée du congé est fixée selon les étapes suivantes :
+
+- a) 1<sup>er</sup> mois : maximum 36 h.;
+- b) 2<sup>e</sup> mois : maximum 48 h.;
+- c) 3<sup>e</sup> mois : maximum 60 h.;
+- d) 4<sup>e</sup> mois : maximum 84 h.;
+- e) 5<sup>e</sup> mois : maximum 108 h.;
+- f) 6<sup>e</sup> mois : maximum 132 h.;
+- g) dès le 8<sup>e</sup> mois : maximum 156 h.
+
+Cependant, dans tous les cas, la durée maximale d’un congé ininterrompu est de 72 heures.
+
+<sup>7</sup> L’autorité compétente peut refuser l’accès à l’étape suivante en cas de non-respect par la personne détenue des conditions d’un précédent congé.
+
+###### Art. 10 Conditions et durée de la permission
+
+<sup>1</sup> Pour obtenir une permission, la personne détenue doit en faire la demande formelle et :
+
+- a) avoir apporté la preuve que sa présence hors de l’établissement est indispensable;
+- b) avoir apporté des éléments probants démontrant que l'octroi d'une permission est compatible avec le besoin de protection de la collectivité;
+- c) avoir démontré que son attitude au cours de la détention la rend digne de la confiance accrue qu'elle sollicite;
+- d) disposer d'une somme suffisante sur son compte disponible et adaptée au programme de la permission.
+
+<sup>2</sup> Pour l’obtention d’une permission, l’autorité compétente fixe les conditions de cas en cas.
+
+<sup>3</sup> En outre, selon les circonstances, les autorités compétentes désignées par le canton peuvent notamment exiger :
+
+- a) la preuve que les papiers d'identité de la personne détenue sont déposés auprès de l’établissement ou d'une autorité suisse;
+- b) des garanties quant aux circonstances de nature à favoriser le bon déroulement de la permission;
+- c) la mise en place de mesures techniques de surveillance supplémentaires.
+
+<sup>4</sup> La durée d’une permission est en règle générale de 12 heures au maximum, durée des trajets comprise. Dans tous les cas, elle ne peut excéder 16 heures, pour autant que l’organisation de l’établissement le permette.
+
+###### Art. 11 Conditions et durée de la conduite
+
+<sup>1</sup> Pour obtenir une conduite, la personne détenue doit en faire la demande formelle et :
+
+- a) avoir apporté des éléments probants démontrant que l'octroi d'une conduite est compatible avec le besoin de protection de la collectivité;
+- b) avoir démontré que son attitude au cours de la détention la rend digne de la confiance accrue qu'elle sollicite;
+- c) disposer d'une somme suffisante sur son compte disponible et adaptée au programme de la conduite.
+
+<sup>2</sup> En outre, selon les circonstances, les autorités compétentes désignées par le canton peuvent notamment exiger :
+
+- a) la preuve que les papiers d'identité de la personne détenue sont déposés auprès de l’établissement ou d'une autorité suisse;
+- b) des garanties quant aux circonstances de nature à favoriser le bon déroulement de la conduite;
+- c) la mise en place de mesures techniques de surveillance supplémentaires.
+
+<sup>3</sup> La durée d’une conduite est en règle générale de 4 heures.
+
+###### Art. 12 Sortie de fin de peine
+
+<sup>1</sup> En dérogation à l’article 9, un congé précédant immédiatement la libération et sans retour dans l'établissement (congé de fin de peine) peut être autorisé pour une durée maximale de 96 heures, à moins que des motifs particuliers ne s’y opposent.
+
+<sup>2</sup> En cas de renvoi ou d’expulsion, en dérogation aux articles 8 et 9 du présent règlement et à l’initiative de l’autorité, la sortie de la personne détenue peut intervenir jusqu’à 96 heures avant la fin de peine.
+
+###### Art. 13 Délivrance du sauf-conduit
+
+<sup>1</sup> En vertu et dans le cadre de l’octroi d’une sortie, l’établissement délivre à la personne détenue un sauf-conduit qu’elle doit obligatoirement porter sur elle et montrer en cas de contrôle.
+
+<sup>2</sup> L’établissement informe, le cas échéant, la police de la sortie selon les modalités qui lui paraissent les plus appropriées.
+
+###### Art. 14 Contenu du sauf-conduit
+
 Le sauf-conduit comporte obligatoirement les indications suivantes :
-a) les dates de sortie et de retour;
-b) l'heure du départ et l'heure du retour;
-c) la ou les localités où se rend la personne détenue;
-d) le montant de l'argent remis à la personne détenue (uniquement pour les personnes détenues en régime
-ordinaire);
-e) l'obligation d'un comportement correct;
-f) les éventuelles conditions à la sortie;
-g) l'interdiction de quitter le territoire suisse.
-Art. 15
-Révocation de l’autorisation de sortie accordée
-1 Si la personne détenue au bénéfice d’une autorisation de sortie n’en remplit plus les conditions et que les
-autorités compétentes ne peuvent pas encore se prononcer, la direction de l’établissement peut suspendre
-provisoirement la sortie, pour des motifs graves ou à titre de mesure conservatoire.
-2 Elle en informe sans délai les autorités compétentes qui doivent statuer dans un délai de 10 jours.
-3 Un éventuel recours contre la décision n’a pas d’effet suspensif.
 
-Section 5
+- a) les dates de sortie et de retour;
+- b) l'heure du départ et l'heure du retour;
+- c) la ou les localités où se rend la personne détenue;
+- d) le montant de l'argent remis à la personne détenue (uniquement pour les personnes détenues en régime ordinaire);
+- e) l'obligation d'un comportement correct;
+- f) les éventuelles conditions à la sortie;
+- g) l'interdiction de quitter le territoire suisse.
 
-Collaboration et information
+###### Art. 15 Gestion des cas d’urgence
 
-Art. 16
-Autorités de placement
-L’autorité de placement a la responsabilité de veiller à ce que l'établissement d'exécution reçoive lors du
-placement, et durant l’exécution, toutes les informations importantes pour l’organisation de l’exécution. Elle
-remet à l’établissement d’exécution les documents utiles, notamment un mandat d'exécution avec données
-personnelles, délits et données d'exécution, les jugements, d'éventuelles expertises et recommandations de la
-commission spécialisée et l’extrait du casier judiciaire. Elle informe dans la mesure du possible sur l’état de
-santé de la personne détenue, sur le statut relevant du droit des étrangers, sur d’éventuelles mesures
-d’éloignement et inscriptions au système RIPOL, ainsi que sur les procédures en cours.
-Art. 17
-Etablissements d’exécution
-1 Si les compétences pour l’octroi d’allégements dans l’exécution ne sont pas déléguées, l’établissement
-d’exécution transmet avec préavis la demande auprès de l'autorité de placement. La demande contient les
-informations sur l’organisation concrète et sur les conditions-cadres de l’allégement prévu dans l’exécution.
-L’établissement d’exécution informe en outre du respect du plan d’exécution et de la collaboration de la
-personne détenue à la planification et à la mise en œuvre des objectifs de planification de l'exécution.
-2 L’établissement d’exécution préavise les conditions de l’octroi d’allégements dans l’exécution et détermine s’il
-est possible de remédier à d’éventuelles insuffisances par des conditions ou des mesures d’accompagnement.
-3 Si la personne détenue suit un traitement thérapeutique ordonné dans l’établissement d’exécution, ce dernier
-prend en considération la prise de position du thérapeute compétent sur, notamment :
-a) l’évolution dudit traitement;
-b) l’existence de contre-indications médicales;
-c) les recommandations visant à réduire le risque.
-Source SILGENEVE PUBLIC, 5
+<sup>1</sup> Si la décision concernant une sortie ne peut être reportée, que l'autorité d’exécution ne peut être jointe ou ne peut pas statuer dans les délais et que les compétences de décision n'ont pas été déléguées, l’établissement prend la décision. Il veille à ce que soit mis en place un dispositif de sécurité approprié à l’éventuel caractère dangereux de la personne détenue et s’inspire pour cela des éventuels allégements dans l’exécution octroyés précédemment. En cas de doute, il requiert l’assistance de la police.
 
-rsGE E 4 55.15: Règlement concernant l'octroi d'autorisations de sortie aux personnes condamnées ...
+<sup>2</sup> Si la personne détenue au bénéfice d’une sortie n’en remplit plus les conditions, l’établissement ne met pas en œuvre la sortie. Il en va de même, pour les personnes faisant l’objet d’un traitement thérapeutique ordonné, en cas de contre-indications médicales constatées par le service médical.
 
-Art. 18
-Transfert
-En cas de transfert de la personne détenue, le dossier itinérant est transmis au nouvel établissement
-d'exécution.
-Art. 19
-Disposition complémentaire
-Demeure réservée la Décision concernant la conclusion d’un accord entre les trois concordats pénitentiaires
-suisses en matière de congés pénitentiaires.
+<sup>3</sup> En cas de circonstances modifiant le programme de la sortie tel que validé par l’autorité, l’établissement décide de maintenir, d’adapter ou de ne pas mettre en œuvre la sortie.
 
-Section 6
+<sup>4</sup> L’établissement informe dans les meilleurs délais l’autorité, pour suite utile, ainsi que les tiers impliqués.
 
-Relations avec des délinquants potentiellement dangereux
+# Section 5 Collaboration
 
-Art. 20
-Attention accrue
-1 Dans le cas de personnes qui ont été condamnées pour une infraction visée à l’article 64, alinéa 1 CP, l’autorité
-de placement doit examiner plus en détails le caractère dangereux en collaboration avec la commission
-spécialisée. Elle peut également demander une nouvelle expertise.
-2 Pour ce faire, elle tient compte en particulier de l’analyse du type et de la motivation de l’acte, du mode
-opératoire, de l’évolution de la criminalité, des troubles mentaux, de la personnalité et des domaines
-problématiques correspondants, d’un comportement conflictuel spécifique, des compétences sociales, des
-développements intervenus depuis le moment du délit en matière de délinquance, du comportement en
-détention, des capacités relationnelles, de la capacité à prendre et tenir ses engagements, de l’évolution de la
-thérapie, de la conscience de l’acte, de la reconnaissance de responsabilité du délit, de la possibilité de
-traitement, de la motivation à suivre la thérapie, ainsi que de l’environnement social qui recevra la personne en
-cas d’adoucissement dans l’exécution de la peine.
-Art. 21
-Allégement dans l’exécution
-1 La décision quant à l’opportunité d’autoriser un allègement dans l’exécution doit être prise sur la base d’une
-analyse des risques concrets de fuite ou de commission d’une nouvelle infraction, en tenant compte du but et
-des modalités concrètes de l’allègement envisagé, tout comme de la situation actuelle de la personne détenue.
-2 Des allégements dans l’exécution peuvent être octroyés lorsque :
-a) la personne condamnée n’est pas (plus) jugée dangereuse pour la collectivité; ou
-b) des tierces personnes peuvent être suffisamment protégées d'un risque résiduel par des mesures
-d’accompagnement ou conditions; ou
-c) au vu de la situation, des allégements sont nécessaires afin de préparer la libération conditionnelle ou
-définitive.
-3 L’autorité de placement fixe les règles de l’accompagnement selon le protocole établi par la Commission
-concordataire.
-Art. 22
-Prise de position de la commission spécialisée
-1 L’autorité de placement prend en considération la prise de position de la commission spécialisée lorsque :
-a) elle envisage d’autoriser un allègement dans l’exécution; et
-b) la personne détenue est internée ou condamnée à une peine privative de liberté; ou
-c) elle ne peut pas se prononcer elle-même sans ambiguïté sur le caractère dangereux pour la collectivité de
-la personne détenue.
-2 La commission spécialisée se prononce sur la menace pour des tiers que constitue l'allégement dans
-l'exécution prévu et émet le cas échéant des recommandations sur les conditions-cadres et les mesures
-d'accompagnement qui permettraient de réduire une éventuelle menace.
-Art. 23
-Motivation de la décision
-1 L’autorité de placement prend une décision écrite et motivée sur l’allégement dans l’exécution. Elle veille à
-l’insertion de la personne détenue dans RIPOL.
-2 L’établissement d’exécution veille à ce que la décision soit mise en œuvre. Il doit remettre aux personnes
-accompagnantes toutes les informations utiles sur la personne détenue et sur le but de l'allégement, ainsi que
-sur le dispositif de sécurité et sur le comportement à avoir en cas d'urgence. Si l'établissement d’exécution
-considère que la décision ou les conditions ordonnées ne sont pas réalisables, il l'annonce immédiatement à
-l'autorité de placement; la sortie est dès lors suspendue.
+###### Art. 16 Accord interconcordataire
 
-Section 7
+Demeure réservée la Décision concernant la conclusion d’un accord entre les 3 concordats pénitentiaires suisses en matière de congés pénitentiaires.
 
-Dispositions finales
+# Section 6 Relations avec des délinquants potentiellement dangereux
 
-Art. 24
-1 Le présent règlement abroge le règlement du 25 septembre 2008 concernant l’octroi d’autorisations de sortie
-aux personnes condamnées adultes et jeunes adultes.
-Source SILGENEVE PUBLIC, 6
+###### Art. 17 Attention accrue
 
-rsGE E 4 55.15: Règlement concernant l'octroi d'autorisations de sortie aux personnes condamnées ...
-2 La Conférence invite dès lors les gouvernements des cantons de la Suisse latine à adapter par la suite leurs
+<sup>1</sup> Dans le cas de personnes qui ont été condamnées pour un crime qui peut en principe porter gravement atteinte à l'intégrité physique, psychique ou sexuelle d'une autre personne ou pour lesquelles il existe des indications de risque pour des tierces personnes, l’autorité compétente doit examiner plus en détails le caractère dangereux, le cas échéant en collaboration avec la commission spécialisée. Elle peut également demander une nouvelle expertise. Il en va de même en cas d’exécution anticipée de sanction.
 
-réglementations cantonales relatives aux autorisations de sortie.
-3 Le présent règlement entre en vigueur après avoir été adopté par les cantons selon les règles qui leur sont
-propres.
-4 Il est publié sur le site internet de la Conférence et par chaque canton selon la procédure qui lui est propre.
+<sup>2</sup> Pour ce faire, elle tient compte en particulier de l’analyse du type et de la motivation de l’acte, du mode opératoire, de la trajectoire délictuelle, des troubles mentaux, de la personnalité et des domaines problématiques correspondants, d’un comportement conflictuel spécifique, des compétences sociales, des développements intervenus depuis le moment de l’infraction en matière de délinquance, du comportement en détention, des capacités relationnelles, de la capacité à prendre et tenir ses engagements, de l’évolution de la thérapie, de la conscience de l’acte, de la reconnaissance de responsabilité de l’infraction, de la possibilité de traitement, de la motivation à suivre la thérapie, ainsi que de l’environnement social qui recevra la personne en cas d’allègement dans l’exécution de la sanction.
 
-RSG
+###### Art. 18 Sortie
 
-Le Secrétaire général :
+<sup>1</sup> La décision quant à l’opportunité d’autoriser une sortie durant l’exécution doit être prise selon une pesée des intérêts. Celle-ci s’effectue sur la base d’une analyse des risques concrets de fuite ou de commission d’une nouvelle infraction, en tenant compte du but et des modalités concrètes de la sortie envisagée, tout comme de la situation actuelle de la personne détenue.
 
-La Présidente :
+<sup>2</sup> Des sorties peuvent être octroyées lorsque :
 
-Blaise Péquignot
+- a) la personne condamnée n’est pas (plus) jugée dangereuse pour la collectivité; ou
+- b) des tierces personnes peuvent être suffisamment protégées d'un risque résiduel par des mesures d’accompagnement ou conditions; ou
+- c) au vu de la situation, des allégements sont nécessaires afin de préparer la progression dans l’exécution de la sanction ou la libération conditionnelle ou définitive.
 
-Béatrice Métraux
-Conseillère d’Etat
+<sup>3</sup> L’autorité compétente fixe les règles de l’accompagnement selon le protocole établi par la Commission concordataire.
 
-Intitulé
+###### Art. 19 Prise de position de la commission spécialisée
 
-E 4 55.15 R concernant l'octroi
-d'autorisations de sortie aux
-personnes condamnées adultes
-et jeunes adultes
-Modification :
-1. n.t. : 9
+<sup>1</sup> L’autorité compétente prend en considération la prise de position de la commission spécialisée lorsqu’elle envisage d’autoriser une sortie si :
 
-Date
-d'adoption
+- a) la personne détenue est condamnée à un internement ou à une peine privative de liberté à vie; ou
+- b) elle ne peut pas se prononcer elle-même de manière catégorique sur le caractère dangereux pour la collectivité de la personne détenue.
 
-Entrée en
-vigueur
+<sup>2</sup> La commission spécialisée se prononce notamment sur les risques que la sortie prévue constitue pour des tiers et émet le cas échéant des recommandations sur les conditions-cadres et les mesures d'accompagnement qui permettraient de réduire une éventuelle menace.
 
-31.10.2013
+###### Art. 20 Décision
 
-16.04.2014
+<sup>1</sup> L’autorité d’exécution prend une décision écrite et motivée sur la sortie. Le cas échéant, elle veille à l’insertion de la personne détenue dans RIPOL.
 
-03.04.2014
+<sup>2</sup> L’établissement veille à ce que la décision soit mise en œuvre. Il doit remettre aux personnes accompagnantes toutes les informations utiles sur la personne détenue et sur le but de la sortie, ainsi que sur le dispositif de sécurité et sur le comportement à avoir en cas d'urgence. Si l'établissement considère que la décision ou les conditions ordonnées ne sont pas réalisables, il l'annonce immédiatement à l'autorité compétente et ne met pas en œuvre la sortie.
 
-04.04.2014
+# Section 7 Dispositions finales
 
-Source SILGENEVE PUBLIC, 7
+###### Art. 21
+
+<sup>1</sup> Le présent règlement abroge le règlement du 31 octobre 2013 concernant l’octroi d’autorisations de sortie aux personnes condamnées adultes et jeunes adultes.
+
+<sup>2</sup> La Conférence invite dès lors les gouvernements des cantons de la Suisse latine à adapter par la suite leurs réglementations cantonales relatives aux autorisations de sortie.
+
+<sup>3</sup> Le présent règlement entre en vigueur le 1<sup>er</sup> juillet 2025.
+
+<sup>4</sup> Il est publié sur le site Internet de la Conférence et par chaque canton selon la procédure qui lui est propre.
+
+| Le Secrétaire général : | Le Président : |
+|---|---|
+| Blaise Péquignot | Romain Collaud Conseiller d’Etat |
+
+# Tableau des modifications
+
+| RSG Intitulé | Date d'adoption | Entrée en vigueur |
+|---|---|---|
+| E 4 55.15 R concernant les sorties | 27.03.2025 | 01.07.2025 |
+| Modification : néant |  |  |
