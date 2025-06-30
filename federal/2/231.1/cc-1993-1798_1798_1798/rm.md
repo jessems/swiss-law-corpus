@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/1798_1798_1798"
 title: "Lescha federala dals 9 d'october 1992 davart ils dretgs d'autur ed ils dretgs da protecziun parents (Lescha davart ils dretgs d'autur, LDAu)"
 short: "LDAu"
 lang: "rm"
-version: "2023-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1798_1798_1798/20230701/rm/xml/fedlex-data-admin-ch-eli-cc-1993-1798_1798_1798-20230701-rm-xml-3.xml"
+version: "2025-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1798_1798_1798/20250701/rm/xml/fedlex-data-admin-ch-eli-cc-1993-1798_1798_1798-20250701-rm-xml-5.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Lescha federala<br>davart il dretg d’autur ed ils dretgs da protecziun parents
 
 (Lescha davart il dretg d’autur, LDAu)
 
-dals 9 d’october 1992 (versiun dal 1. da fanadur 2023)
+dals 9 d’october 1992 (versiun dal 1. da fanadur 2025)
 
 L’Assamblea federala da la Confederaziun svizra,
 
@@ -990,39 +990,61 @@ La procedura da recurs davant il Tribunal administrativ federal sa drizza tenor 
 - c. per inoltrar ina consultaziun fixescha il Tribunal administrativ federal in termin da maximalmain 30 dis; quest termin na po betg vegnir prolungà;
 - d. in’ulteriura correspundenza tenor l’artitgel 57 alinea 2 LFPA n’ha per regla betg lieu.[^87]
 
-## 4. chapitel Agid da l’Uffizi federal da la duana e da la segirezza dals cunfins[^88]
+## 4. chapitel Agid tar l’apport da raubas en il territori da duana u or dal territori da duana[^88]
 
-###### Art. 75[^89] Denunzia da rauba suspectusa
+###### Art. 75[^89] Denunzia da raubas suspectusas
 
-<sup>1</sup> L’Uffizi federal da la duana e da la segirezza dals cunfins (UDSC) è autorisà d’infurmar ils titulars dals dretgs d’autur u dals dretgs da protecziun parents sco er las societads da gestiun admessas, sch’igl exista in suspect d’in import, export u transit imminent da rauba, da la quala la derasaziun cuntrafa a la legislaziun ch’è en vigur en Svizra davart il dretg d’autur u davart ils dretgs da protecziun parents.[^90]
+<sup>1</sup> L’Uffizi federal da la duana e da la segirezza dals cunfins (UDSC) è autorisà d’infurmar ils titulars dals dretgs d’autur u dals dretgs da protecziun parents sco er las societads da gestiun admessas, sch’i vegn suspectà ch’i dettia proximamain in apport d’ina rauba en il territori da duana u or dal territori da duana e sche la derasaziun da questa rauba cuntrafa a la legislaziun ch’è en vigur en Svizra davart il dretg d’autur u davart ils dretgs da protecziun parents.
 
-<sup>2</sup> En quest cas è il UDSC[^91] autorisà da retegnair la rauba durant 3 dis da lavur, per che las persunas autorisadas possian far ina dumonda tenor l’artitgel 76 alinea 1.
+<sup>2</sup> En quest cas è el autorisà da retegnair la rauba durant 3 dis da lavur, per che las persunas autorisadas possian far ina dumonda tenor l’artitgel 76.
 
-###### Art. 76 Dumonda d’agid
+###### Art. 76[^90] Dumonda d’agid
 
-<sup>1</sup> Sche titulars da dretgs d’autur u da dretgs da protecziun parents respectivamain titulars da licenzas cun dretg da purtar plant u ina societad da gestiun admessa han indizis concrets per in apport imminent da rauba, da la quala la derasaziun cuntrafa a la legislaziun ch’è en vigur en Svizra davart il dretg d’autur u davart ils dretgs da protecziun parents, en il territori da duana svizzer u or dal territori da duana svizzer, pon els pretender en scrit tar il UDSC da refusar da dar liber la rauba.[^92]
+<sup>1</sup> Sche titulars da dretgs d’autur u da dretgs da protecziun parents respectivamain titulars da licenzas cun dretg da purtar plant u ina societad da gestiun admessa han indizis concrets, ch’i dettia proximamain in apport d’ina rauba en il territori da duana u or dal territori da duana e sche la derasaziun da questa rauba cuntrafa a la legislaziun ch’è en vigur en Svizra davart il dretg d’autur u davart ils dretgs da protecziun parents, pon els pretender en scrit dal UDSC ch’el refusia da dar liber la rauba.
 
-<sup>2</sup> Ils petents ston furnir al UDSC tut las indicaziuns utilas e disponiblas che quel dovra per pudair decider davart la dumonda. Els al surdattan en spezial ina descripziun exacta da la rauba.
+<sup>2</sup>
 
-<sup>3</sup> Il UDSC decida definitivamain davart la dumonda. El po incassar ina taxa per cuvrir ils custs administrativs.[^93]
+A medem temp pon ils petents pretender en scrit, che la rauba vegnia destruida:
 
-###### Art. 77[^94] Retenziun da rauba
+- a. en la procedura ordinaria (art. 77*c*–77*h*); u
+- b. en la procedura simplifitgada (art. 77*h*<sup>bis</sup>), sch’i sa tracta d’ina spediziun pitschna.
 
-<sup>1</sup> Sch’il UDSC ha – sin basa d’ina dumonda tenor l’artitgel 76 alinea 1 – in suspect motivà che l’apport da rauba en il territori da duana svizzer u or dal territori da duana svizzer cuntrafetschia a la legislaziun ch’è en vigur en Svizra davart il dretg d’autur u davart ils dretgs da protecziun parents, communitgescha el quai d’ina vart al petent e da l’autra vart al declerant, al possessur u al proprietari da la rauba.[^95]
+<sup>3</sup> En la dumonda tenor l’alinea 2 pon els pretender che la rauba vegnia surdada ad els, per ch’els possian destruir sezs la rauba.
 
-<sup>2</sup> Il UDSC retegna la rauba fin maximalmain 10 dis da lavur a partir dal mument da la communicaziun tenor l’alinea 1, per ch’il petent possia effectuar mesiras preventivas.
+<sup>4</sup> La dumonda tenor l’alinea 2 litera a na chaschuna betg ina prolungaziun dals termins tenor l’artitgel 77 alineas 3 e 4 per effectuar mesiras preventivas.
 
-<sup>3</sup> En cas motivads po el retegnair la rauba durant maximalmain 10 ulteriurs dis da lavur.
+<sup>5</sup> Il Cussegl federal fixescha, tge che vala sco spediziun pitschna; en quest connex resguarda el en spezial il dumber d’unitads ch’èn cuntegnidas en ina spediziun.
 
-###### Art. 77a[^96] Emprovas u musters
+<sup>6</sup> Ils petents ston furnir tut las indicaziuns ch’els han a disposiziun e ch’il UDSC dovra per pudair decider davart la dumonda, particularmain ina descripziun exacta da la rauba.
 
-<sup>1</sup> Durant che la rauba vegn retegnida, è il UDSC autorisà da surdar u da trametter al petent sin dumonda emprovas u musters per l’examinaziun u d’al permetter d’inspectar la rauba retegnida.
+<sup>7</sup> Il UDSC decida definitivamain davart la dumonda. El po incassar ina taxa per cuvrir ils custs administrativs.
+
+###### Art. 77[^91] Retenziun da raubas
+
+<sup>1</sup>
+
+Sch’il UDSC suspecta – sin basa d’ina dumonda d’agid tenor l’artitgel 76 alinea 1 – che l’apport da la rauba en il territori da duana u or dal territori da duana cuntrafetschia a la legislaziun ch’è en vigur en Svizra davart il dretg d’autur u davart ils dretgs da protecziun parents, lura:
+
+- a. retegna el la rauba; e
+- b. communitgescha quai d’ina vart al petent e da l’autra vart al declerant, al possessur u al proprietari da la rauba.
+
+<sup>2</sup> Sch’ina dumonda da destruir spediziuns pitschnas (art. 76 al. 2 lit. b) è vegnida inoltrada ensemen cun la dumonda d’agid tenor l’artitgel 76 alinea 1, sa drizza la procedura unicamain tenor l’artitgel 77*h*<sup>bis</sup>.
+
+<sup>3</sup> Il UDSC retegna la rauba durant maximalmain 10 dis da lavur suenter ch’il petent ha survegnì la communicaziun tenor l’alinea 1 litera b, per che quel possia effectuar mesiras preventivas.
+
+<sup>4</sup> En cas motivads po el retegnair la rauba durant maximalmain 10 ulteriurs dis da lavur.
+
+<sup>5</sup> En cas d’ina spediziun pitschna po el surdar al IPI la cumpetenza per la communicaziun tenor l’alinea 1 litera b e per ils ulteriurs pass da la procedura.
+
+###### Art. 77a[^92] Emprovas u musters
+
+<sup>1</sup> Durant che la rauba vegn retegnida, è il UDSC[^93] autorisà da surdar u da trametter al petent sin dumonda emprovas u musters per l’examinaziun u d’al permetter d’inspectar la rauba retegnida.
 
 <sup>2</sup> Las emprovas u ils musters vegnan prelevads e tramess sin donn e cust dal petent.
 
 <sup>3</sup> Suenter che l’examinaziun è fatga, ston las emprovas u ils musters vegnir restituids, sche quai è raschunaivel. Sche las emprovas u ils musters restan tar il petent, èn els suttamess a las disposiziuns da la legislaziun da duana.
 
-###### Art. 77b[^97] Protecziun da secrets da fabricaziun e da fatschenta
+###### Art. 77b[^94] Protecziun da secrets da fabricaziun e da fatschenta
 
 <sup>1</sup> Ensemen cun la communicaziun tenor l’artitgel 77 alinea 1 infurmescha il UDSC il declerant, il possessur u il proprietari da la rauba davart in’eventuala surdada d’emprovas u da musters respectivamain davart la pussaivladad d’ina inspecziun tenor l’artitgel 77*a* alinea 1.
 
@@ -1030,13 +1052,13 @@ La procedura da recurs davant il Tribunal administrativ federal sa drizza tenor 
 
 <sup>3</sup> Sin dumonda motivada dal declerant, dal possessur u dal proprietari po il UDSC refusar la surdada d’emprovas u da musters.
 
-###### Art. 77c[^98] Dumonda da destruir la rauba
+###### Art. 77c[^95] Communicaziun davart la dumonda da destruir ina rauba[^96]
 
-<sup>1</sup> Ensemen cun la dumonda tenor l’artitgel 76 alinea 1 po il petent pretender en scrit ch’il UDSC destrueschia la rauba.
+<sup>1</sup> …[^97]
 
 <sup>2</sup> Sch’i vegn fatga ina dumonda da destruir la rauba, communitgescha il UDSC quai al declerant, al possessur u al proprietari da la rauba en il rom da la communicaziun tenor l’artitgel 77 alinea 1.
 
-<sup>3</sup> La dumonda da destruir la rauba na chaschuna betg ina prolungaziun dals termins tenor l’artitgel 77 alineas 2 e 3 per effectuar mesiras preventivas.
+<sup>3</sup> ...[^98]
 
 ###### Art. 77d[^99] Consentiment
 
@@ -1066,7 +1088,26 @@ Avant che destruir la rauba preleva il UDSC emprovas u musters e tegna en salv q
 
 <sup>2</sup> Il petent sto remplazzar il donn ch’è resultà cun retegnair la rauba e cun prelevar emprovas u musters, sche mesiras preventivas na vegnan betg ordinadas u sa mussan sco nunmotivadas.
 
-# 5a. titel[^104] Elavuraziun da datas persunalas cun l’intent da purtar in plant penal u da far ina denunzia penala
+###### Art. 77h<sup>bis</sup>[^104] Procedura simplifitgada per destruir spediziuns pitschnas
+
+<sup>1</sup>
+
+Il UDSC retegna ina rauba, sch’i sa tracta d’ina spediziun pitschna e:
+
+- a. sch’el suspecta – sin basa d’ina dumonda d’agid tenor l’artitgel 76 alinea 1 – che l’apport da la rauba en il territori da duana u or dal territori da duana cuntrafetschia a la legislaziun ch’è en vigur en Svizra davart il dretg d’autur u davart ils dretgs da protecziun parents; e
+- b. sch’igl è vegnida inoltrada ina dumonda da destruir spediziuns pitschnas (art. 76 al. 2 lit. b).
+
+<sup>2</sup> El po surdar al IPI la cumpetenza per realisar ils ulteriurs pass da la procedura.
+
+<sup>3</sup> L’autoritad cumpetenta infurmescha il declerant, il possessur u il proprietari da la rauba davart il suspect e davart la rauba retegnida ed al renda attent, che la rauba vegnia destruida, sch’el na refusia betg explicitamain la destrucziun entaifer 10 dis da lavur suenter ch’el ha survegnì questa infurmaziun.
+
+<sup>4</sup> Sch’il declerant, il possessur u il proprietari refusa explicitamain la destrucziun entaifer il termin tenor l’alinea 3, communitgescha l’autoritad cumpetenta quai al petent. L’ulteriura procedura sa drizza analogamain tenor ils artitgels 77 alineas 3 e 4, 77*a*, 77*b* e 77*h*.
+
+<sup>5</sup> Sch’il declerant, il possessur u il proprietari accepta la destrucziun u sch’el na prenda betg posiziun entaifer il termin tenor l’alinea 3, destruescha l’autoritad cumpetenta la rauba sin donn e cust dal petent il pli baud 3 mais suenter l’infurmaziun tenor l’alinea 3, u surdat la rauba al petent per la destrucziun, sch’el ha pretendì quai tenor l’artitgel 76 alinea 3. Pretensiuns d’indemnisaziun dal petent envers il declerant, il possessur u il proprietari èn exclusas.
+
+<sup>6</sup> L’autoritad cumpetenta infurmescha il petent davart la quantitad e davart il gener da las raubas destruidas tenor l’alinea 5, sco er davart ils spediturs da questas raubas en Svizra u a l’exteriur.
+
+# 5a. titel[^105] Elavuraziun da datas persunalas cun l’intent da purtar in plant penal u da far ina denunzia penala
 
 ###### Art. 77i
 
@@ -1088,8 +1129,8 @@ Il Cussegl federal decretescha las disposiziuns executivas.
 
 Abolidas vegnan:
 
-- a. la Lescha federala dals 7 da december 1922[^105] davart il dretg d’autur sin ovras litteraras ed artisticas;
-- b. la Lescha federala dals 25 da settember 1940[^106] davart la gestiun da dretgs d’autur.
+- a. la Lescha federala dals 7 da december 1922[^106] davart il dretg d’autur sin ovras litteraras ed artisticas;
+- b. la Lescha federala dals 25 da settember 1940[^107] davart la gestiun da dretgs d’autur.
 
 ## 2. chapitel Disposiziuns transitoricas
 
@@ -1105,15 +1146,15 @@ Abolidas vegnan:
 
 <sup>2</sup> Sch’i n’è fixà nagut auter, n’èn quests contracts betg applitgabels per dretgs che vegnan stgaffids pir tras questa lescha.
 
-<sup>3</sup> Ils artitgels 13*a* e 35*a* n’èn betg applitgabels per contracts ch’èn vegnids concludids avant l’entrada en vigur da la midada dals 27 da settember 2019.[^107]
+<sup>3</sup> Ils artitgels 13*a* e 35*a* n’èn betg applitgabels per contracts ch’èn vegnids concludids avant l’entrada en vigur da la midada dals 27 da settember 2019.[^108]
 
-###### Art. 81a[^108] Dretg da titulars da licenzas da purtar plant
+###### Art. 81a[^109] Dretg da titulars da licenzas da purtar plant
 
 Ils artitgels 62 alinea 3 e 65 alinea 5 èn applitgabels mo per contracts da licenza ch’èn vegnids concludids u confermads suenter l’entrada en vigur da la midada dals 22 da zercladur 2007 da questa lescha.
 
 ###### Art. 82 Permissiuns per la gestiun da dretgs d’autur
 
-Las societads da gestiun admessas tenor la Lescha federala dals 25 da settember 1940[^109] davart la gestiun da dretgs d’autur ston dumandar ina nova permissiun (art. 41) entaifer 6 mais suenter l’entrada en vigur da questa lescha.
+Las societads da gestiun admessas tenor la Lescha federala dals 25 da settember 1940[^110] davart la gestiun da dretgs d’autur ston dumandar ina nova permissiun (art. 41) entaifer 6 mais suenter l’entrada en vigur da questa lescha.
 
 ###### Art. 83 Tariffas
 
@@ -1129,7 +1170,7 @@ Las societads da gestiun admessas tenor la Lescha federala dals 25 da settember 
 
 <sup>2</sup> Il Cussegl federal fixescha l’entrada en vigur.
 
-Data da l’entrada en vigur:[^110] 1. da fanadur 1993<br>Art. 74 al. 1: 1. da schaner 1994.
+Data da l’entrada en vigur:[^111] 1. da fanadur 1993<br>Art. 74 al. 1: 1. da schaner 1994.
 
 [^1]: SR 101
 [^2]: Versiun tenor la cifra 3 da l’agiunta da la LF dals 21 da zer. 2013, en vigur dapi il 1. da schan. 2017 (AS 2015 3631; BBl 2009 8533).
@@ -1218,26 +1259,27 @@ Data da l’entrada en vigur:[^110] 1. da fanadur 1993<br>Art. 74 al. 1: 1. da s
 [^85]: SR 173.32
 [^86]: SR 172.021
 [^87]: Versiun tenor la cifra I da la LF dals 27 da sett. 2019, en vigur dapi il 1. d’avr. 2020 (AS 2020 1003; BBl 2018 591).
-[^88]: Versiun tenor la cifra I 1 da l’O dals 12 da zer. 2020 davart l’adattaziun da leschas en consequenza da la midada da la designaziun da l’Administraziun federala da duana en il rom da ses ulteriur svilup, en vigur dapi il 1. da schan. 2022 (AS 2020 2743).
-[^89]: Versiun tenor la cifra 1 da l’agiunta da la LF dals 22 da zer. 2007, en vigur dapi il 1. da fan. 2008 (AS 2008 2551; BBl 2006 1).
-[^90]: Versiun tenor la cifra I 1 da l’O dals 12 da zer. 2020 davart l’adattaziun da leschas en consequenza da la midada da la designaziun da l’Administraziun federala da duana en il rom da ses ulteriur svilup, en vigur dapi il 1. da schan. 2022 (AS 2020 2743).
-[^91]: Expressiun tenor la cifra I 1 da l’O dals 12 da zer. 2020 davart l’adattaziun da leschas en consequenza da la midada da la designaziun da l’Administraziun federala da duana en il rom da ses ulteriur svilup, en vigur dapi il 1. da schan. 2022 (AS 2020 2743). Questa midada è vegnida resguardada en l’entir decret.
-[^92]: Versiun tenor la cifra 3 da l’agiunta da la LF dals 21 da zer. 2013, en vigur dapi il 1. da schan. 2017 (AS 2015 3631; BBl 2009 8533).
-[^93]: Versiun tenor la cifra 1 da l’agiunta da la LF dals 22 da zer. 2007, en vigur dapi il 1. da fan. 2008 (AS 2008 2551; BBl 2006 1).
-[^94]: Versiun tenor la cifra 1 da l’agiunta da la LF dals 22 da zer. 2007, en vigur dapi il 1. da fan. 2008 (AS 2008 2551; BBl 2006 1).
-[^95]: Versiun tenor la cifra 3 da l’agiunta da la LF dals 21 da zer. 2013, en vigur dapi il 1. da schan. 2017 (AS 2015 3631; BBl 2009 8533).
-[^96]: Integrà tras la cifra 1 da l’agiunta da la LF dals 22 da zer. 2007, en vigur dapi il 1. da fan. 2008 (AS 2008 2551; BBl 2006 1).
-[^97]: Integrà tras la cifra 1 da l’agiunta da la LF dals 22 da zer. 2007, en vigur dapi il 1. da fan. 2008 (AS 2008 2551; BBl 2006 1).
-[^98]: Integrà tras la cifra 1 da l’agiunta da la LF dals 22 da zer. 2007, en vigur dapi il 1. da fan. 2008 (AS 2008 2551; BBl 2006 1).
+[^88]: Versiun tenor la cifra I 2 da la LF dals 22 da dec. 2023 davart l’introducziun d’ina procedura simplifitgada per la destrucziun da spediziuns pitschnas en il dretg dals bains immaterials, en vigur dapi il 1. da fan. 2025 (AS 2025 313; BBl 2023 1184).
+[^89]: Versiun tenor la cifra I 2 da la LF dals 22 da dec. 2023 davart l’introducziun d’ina procedura simplifitgada per la destrucziun da spediziuns pitschnas en il dretg dals bains immaterials, en vigur dapi il 1. da fan. 2025 (AS 2025 313; BBl 2023 1184).
+[^90]: Versiun tenor la cifra I 2 da la LF dals 22 da dec. 2023 davart l’introducziun d’ina procedura simplifitgada per la destrucziun da spediziuns pitschnas en il dretg dals bains immaterials, en vigur dapi il 1. da fan. 2025 (AS 2025 313; BBl 2023 1184).
+[^91]: Versiun tenor la cifra I 2 da la LF dals 22 da dec. 2023 davart l’introducziun d’ina procedura simplifitgada per la destrucziun da spediziuns pitschnas en il dretg dals bains immaterials, en vigur dapi il 1. da fan. 2025 (AS 2025 313; BBl 2023 1184).
+[^92]: Integrà tras la cifra 1 da l’agiunta da la LF dals 22 da zer. 2007, en vigur dapi il 1. da fan. 2008 (AS 2008 2551; BBl 2006 1).
+[^93]: Expressiun tenor la cifra I 1 da l’O dals 12 da zer. 2020 davart l’adattaziun da leschas en consequenza da la midada da la designaziun da l’Administraziun federala da duana en il rom da ses ulteriur svilup, en vigur dapi il 1. da schan. 2022 (AS 2020 2743). Questa midada è vegnida resguardada en l’entir decret.
+[^94]: Integrà tras la cifra 1 da l’agiunta da la LF dals 22 da zer. 2007, en vigur dapi il 1. da fan. 2008 (AS 2008 2551; BBl 2006 1).
+[^95]: Integrà tras la cifra 1 da l’agiunta da la LF dals 22 da zer. 2007, en vigur dapi il 1. da fan. 2008 (AS 2008 2551; BBl 2006 1).
+[^96]: Versiun tenor la cifra I 2 da la LF dals 22 da dec. 2023 davart l’introducziun d’ina procedura simplifitgada per la destrucziun da spediziuns pitschnas en il dretg dals bains immaterials, en vigur dapi il 1. da fan. 2025 (AS 2025 313; BBl 2023 1184).
+[^97]: Abolì tras la cifra I 2 da la LF dals 22 da dec. 2023 davart l’introducziun d’ina procedura simplifitgada per la destrucziun da spediziuns pitschnas en il dretg dals bains immaterials, cun effect dapi il 1. da fan. 2025 (AS 2025 313; BBl 2023 1184).
+[^98]: Abolì tras la cifra I 2 da la LF dals 22 da dec. 2023 davart l’introducziun d’ina procedura simplifitgada per la destrucziun da spediziuns pitschnas en il dretg dals bains immaterials, cun effect dapi il 1. da fan. 2025 (AS 2025 313; BBl 2023 1184).
 [^99]: Integrà tras la cifra 1 da l’agiunta da la LF dals 22 da zer. 2007, en vigur dapi il 1. da fan. 2008 (AS 2008 2551; BBl 2006 1).
 [^100]: Integrà tras la cifra 1 da l’agiunta da la LF dals 22 da zer. 2007, en vigur dapi il 1. da fan. 2008 (AS 2008 2551; BBl 2006 1).
 [^101]: Integrà tras la cifra 1 da l’agiunta da la LF dals 22 da zer. 2007, en vigur dapi il 1. da fan. 2008 (AS 2008 2551; BBl 2006 1).
 [^102]: Integrà tras la cifra 1 da l’agiunta da la LF dals 22 da zer. 2007, en vigur dapi il 1. da fan. 2008 (AS 2008 2551; BBl 2006 1).
 [^103]: Integrà tras la cifra 1 da l’agiunta da la LF dals 22 da zer. 2007, en vigur dapi il 1. da fan. 2008 (AS 2008 2551; BBl 2006 1).
-[^104]: Integrà tras la cifra I da la LF dals 27 da sett. 2019, en vigur dapi il 1. d’avr. 2020 (AS 2020 1003; BBl 2018 591).
-[^105]: [BS 2 817; AS 1955 855]
-[^106]: [BS 2 834]
-[^107]: Integrà tras la cifra I da la LF dals 27 da sett. 2019, en vigur dapi il 1. d’avr. 2020 (AS 2020 1003; BBl 2018 591).
-[^108]: Integrà tras la cifra 1 da l’agiunta da la LF dals 22 da zer. 2007, en vigur dapi il 1. da fan. 2008 (AS 2008 2551; BBl 2006 1).
-[^109]: [BS 2 834]
-[^110]: COCF dals 26 d’avr. 1993.
+[^104]: Integrà tras la cifra I 2 da la LF dals 22 da dec. 2023 davart l’introducziun d’ina procedura simplifitgada per la destrucziun da spediziuns pitschnas en il dretg dals bains immaterials, en vigur dapi il 1. da fan. 2025 (AS 2025 313; BBl 2023 1184).
+[^105]: Integrà tras la cifra I da la LF dals 27 da sett. 2019, en vigur dapi il 1. d’avr. 2020 (AS 2020 1003; BBl 2018 591).
+[^106]: [BS 2 817; AS 1955 855]
+[^107]: [BS 2 834]
+[^108]: Integrà tras la cifra I da la LF dals 27 da sett. 2019, en vigur dapi il 1. d’avr. 2020 (AS 2020 1003; BBl 2018 591).
+[^109]: Integrà tras la cifra 1 da l’agiunta da la LF dals 22 da zer. 2007, en vigur dapi il 1. da fan. 2008 (AS 2008 2551; BBl 2006 1).
+[^110]: [BS 2 834]
+[^111]: COCF dals 26 d’avr. 1993.
