@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/156"
 title: "Verordnung des EDI vom 16. Dezember 2016 über die Höchstgehalte für Kontaminanten (Kontaminantenverordnung, VHK)"
 short: "VHK"
 lang: "de"
-version: "2024-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/156/20240201/de/xml/fedlex-data-admin-ch-eli-cc-2017-156-20240201-de-xml-3.xml"
+version: "2025-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/156/20250701/de/xml/fedlex-data-admin-ch-eli-cc-2017-156-20250701-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des EDI<br>über die Höchstgehalte für Kontaminanten
 
 (Kontaminantenverordnung, VHK)
 
-vom 16. Dezember 2016 (Stand am 1. Februar 2024)
+vom 16. Dezember 2016 (Stand am 1. Juli 2025)
 
 Das Eidgenössische Departement des Innern (EDI),
 
@@ -156,6 +156,10 @@ Lebensmittel, die den Anforderungen dieser Verordnung nicht genügen, dürfen no
 
 <sup>2</sup> In Abweichung von Absatz 1 dürfen Lebensmittel, die den Höchstgehalten für Perfluoralkylsubstanzen (PFAS) nach Anhang 8*a* nicht entsprechen, noch bis zum 31. Juli 2024 nach bisherigem Recht eingeführt und hergestellt und noch bis zum Abbau der Bestände an Konsumentinnen und Konsumenten abgegeben werden.
 
+###### Art. 8c[^19] Übergangsbestimmung zur Änderung vom 2. Juni 2025
+
+Lebensmittel, die der Änderung vom 2. Juni 2025 nicht entsprechen, dürfen noch bis zum 30. Juni 2026 nach bisherigem Recht eingeführt und hergestellt und noch bis zum Abbau der Bestände an Konsumentinnen und Konsumenten abgegeben werden.
+
 ###### Art. 9 Inkrafttreten
 
 Diese Verordnung tritt am 1. Mai 2017 in Kraft.
@@ -164,7 +168,7 @@ Anhang 1
 
 (Art. 2 Abs. 3 Bst. a, 4 Abs. 4, 5 Abs. 1 und 2 sowie 7 Abs. 1)
 
-# Höchstgehalte für Nitrat in Lebensmitteln
+# Höchstgehalte für Nitrat und Perchlorat in Lebensmitteln
 
 ## Teil A: Erläuterungen
 
@@ -172,7 +176,7 @@ Anhang 1
 
 2 Wenn keine Angaben über die Art des Anbaus von Salat vorhanden sind, gilt der strengeren Wert für Nitrat.
 
-3 Bei Obst, Gemüse und Getreide wird Bezug genommen auf die in der jeweiligen Kategorie aufgeführten Erzeugnisse gemäss der Definition nach Anhang 1 der Verordnung des EDI vom 16. Dezember 2016[^19] über die Höchstgehalte für Pestizidrückstände in oder auf Erzeugnissen pflanzlicher und tierischer Herkunft (VPRH). Der Höchstgehalt für Obst gilt nicht für Hartschalenobst.
+3 Bei Obst, Gemüse und Getreide wird Bezug genommen auf die in der jeweiligen Kategorie aufgeführten Erzeugnisse gemäss der Definition nach Anhang 1 der Verordnung des EDI vom 16. Dezember 2016[^20] über die Höchstgehalte für Pestizidrückstände in oder auf Erzeugnissen pflanzlicher und tierischer Herkunft (VPRH). Der Höchstgehalt für Obst gilt nicht für Hartschalenobst.
 
 ## Teil B: Tabelle
 
@@ -191,7 +195,8 @@ Anhang 1
 | " | Spinat | 3500 | frisch; ausgenommen Spinat, der zur Verarbeitung bestimmt ist und lose direkt vom Feld zum Verarbeitungsbetrieb befördert wird |
 | " | " | 2000 | haltbar gemacht, tiefgefroren oder gefroren |
 | Perchlorat | Blattgemüse und frische Kräuter | 0,5 |  |
-| " | Gemüse | 0,05 | ausgenommen Blattgemüse und frische Kräuter, Grünkohl und Kürbisgewächse |
+| " | Bohnen (*Phaseolus vulgaris*) mit Hülsen | 0,15 |  |
+| " | Gemüse | 0,05 | ausgenommen Blattgemüse und frische Kräuter, Grünkohl, Kürbisgewächse und Bohnen (*Phaseolus vulgaris*) mit Hülsen |
 | " | Getreidebeikost für Säuglinge und Kleinkinder | 0,01 |  |
 | " | Beikost für Säuglinge und Kleinkinder | 0,02 | ausgenommen Getreidebeikost; bezogen auf die genussfertige Zubereitung |
 | " | Grünkohl | 0,1 |  |
@@ -213,7 +218,7 @@ Anhang 2
 
 2 Die Höchstgehalte für Aflatoxine beziehen sich auf den essbaren Teil der Erdnüsse und Hartschalenobst. Wenn Erdnüsse und Hartschalenobst «in der Schale» analysiert werden, wird bei der Berechnung des Aflatoxingehalts angenommen, dass die gesamte Kontamination den essbaren Teil betrifft; diese Annahme gilt nicht für Paranüsse.
 
-3 Wenn Folge- oder Verarbeitungserzeugnisse ausschliesslich oder fast ausschliesslich aus dem jeweiligen Hartschalenobst hergestellt werden, gelten die für das Hartschalenobst festgelegten Aflatoxin-Höchstgehalte auch für die Folge- oder Verarbeitungserzeugnisse. In allen anderen Fällen gilt für die Folge- oder Verarbeitungserzeugnisse Artikel 4 Absätze 1–3.
+3 Für Lebensmittel, die ausschliesslich aus Hartschalenobst bestehen, sowie für Verarbeitungserzeugnisse, die mindestens 80 Prozent des betreffenden Hartschalenobstes enthalten, gelten die für die entsprechenden Schalenfrüchte festgelegten Höchstgehalte. Für alle anderen Fälle gilt Artikel 4 Absätze 1 und 2.
 
 4 Bei Getreidebeikost und anderer Beikost für Säuglinge und Kleinkinder beziehen sich die Höchstgehalte auf die Trockenmasse.
 
@@ -239,7 +244,7 @@ Fehlt ein eindeutiger Hinweis darauf, dass die Lebensmittel nicht für den mensc
 
 Für Erdnüsse und andere Ölsaaten, die zum Zermahlen bestimmt sind, sind in Bezug auf die Einhaltung der in Teil B festgelegten Höchstgehalte für die Erzeugnisse, die vor ihrem Verzehr oder ihrer Verwendung als Lebensmittelzutat einer Sortierung oder einer anderen physikalischen Behandlung unterzogen werden sollen, Ausnahmen möglich. In diesem Fall müssen die Sendungen eine Kennzeichnung aufweisen, die den Verwendungszweck eindeutig angibt, und mit dem folgenden Hinweis versehen sind: «Zum Zermahlen für die Erzeugung von raffiniertem Pflanzenöl bestimmtes Erzeugnis». Dieser Hinweis muss auf dem Etikett jeder einzelnen Verpackungseinheit, wie Beutel oder Kiste, und in den Begleitdokumenten enthalten sein. Der endgültige Bestimmungsort muss eine Mühle sein.
 
-10 Bei Obst, Gemüse und Getreide wird Bezug genommen auf die in der jeweiligen Kategorie aufgeführten Erzeugnisse gemäss der Definition nach Anhang 1 VPRH[^20]. Der Höchstgehalt für Obst gilt nicht für Hartschalenobst.
+10 Bei Obst, Gemüse und Getreide wird Bezug genommen auf die in der jeweiligen Kategorie aufgeführten Erzeugnisse gemäss der Definition nach Anhang 1 VPRH[^21]. Der Höchstgehalt für Obst gilt nicht für Hartschalenobst.
 
 11 Der Höchstgehalt für Ergotalkaloide bezieht sich auf die Untergrenze (*Lower Bound*) der Summe der folgenden zwölf Ergotalkaloide:
 
@@ -256,6 +261,14 @@ Für Erdnüsse und andere Ölsaaten, die zum Zermahlen bestimmt sind, sind in Be
 – Ergotamin/Ergotaminin.
 
 Bei der Untergrenze der Summe wird der Beitrag jedes nicht quantifizierten Epimers auf null festgesetzt.
+
+12 Für Lebensmittel, die ausschliesslich aus Trockenobst bestehen, sowie für Verarbeitungserzeugnisse, die mindestens 80 Prozent des betreffenden Trockenobstes enthalten, gelten die für das entsprechende Trockenobst festgelegten Höchstgehalte. Für alle anderen Fälle gilt Artikel 4 Absätze 1 und 2.
+
+13 Unter aus unverarbeitetem Getreide gewonnene Erzeugnisse fallen alle Erzeugnisse, die mindestens 80 Prozent Getreideerzeugnisse enthalten.
+
+14 Bei Getreidebeikost und anderer Beikost für Säuglinge und Kleinkinder, die Getreide oder daraus gewonnene Erzeugnisse enthalten, fallen unter daraus gewonnene Erzeugnisse alle Erzeugnisse, die mindestens 80 Prozent dieser Getreideerzeugnisse enthalten.
+
+15 Für die Summe der Toxine T-2- und HT-2 beziehen sich die Höchstgehalte auf die Untergrenzen (*«lower bound»*), die auf Basis der Annahme berechnet werden, dass alle Werte unterhalb der Bestimmungsgrenze bei 0 liegen.
 
 ## Teil B: Tabelle
 
@@ -297,17 +310,21 @@ Bei der Untergrenze der Summe wird der Beitrag jedes nicht quantifizierten Epime
 | Aflatoxin M<sub>1</sub> | Diätetische Lebensmittel für besondere <br>medizinische Zwecke, die eigens für <br>Säuglinge bestimmt sind | 0,025 µg/kg |  |
 | " | Milch | 0,05 µg/kg | Rohmilch, wärmebehandelte Milch und Milch zur weiteren Verarbeitung |
 | " | Säuglingsanfangsnahrung und Folgenahrung | 0,025 µg/kg | auch Säuglingsmilchnahrung und Folgemilch |
-| Deoxynivalenol | Brot, einschliesslich Kleingebäck, <br>feine Backwaren, Kekse, Getreide-Snacks <br>und Frühstückscerealien | 500 µg/kg |  |
-| " | Getreide, unverarbeitet | 1250 µg/kg | ausgenommen Hartweizen, Hafer und Mais |
-| " | Getreidebeikost und andere Beikost für <br>Säuglinge und Kleinkinder | 200 µg/kg |  |
-| " | Hafer, unverarbeitet | 1750 µg/kg |  |
-| " | Hartweizen, unverarbeitet | 1750 µg/kg |  |
-| " | Mais, unverarbeitet | 1750 µg/kg | ausgenommen unverarbeiteter Mais, der zur Verarbeitung durch Nassmahlen bestimmt ist |
-| " | Maismahlerzeugnis als Grobgriess, Feingriess oder Pellets | 750 µg/kg | mit einer Partikelgrösse > 500 Mikrometer, die nicht zum unmittelbaren menschlichen Verzehr bestimmt sind |
-| " | Maismehl und durch Aufblähen oder Rösten hergestelltes Maismahlerzeugnis | 1250 µg/kg | mit einer Partikelgrösse ≤ 500 Mikrometer, die nicht zum unmittelbaren menschlichen Verzehr bestimmt sind |
-| " | Teigwaren | 750 µg/kg | trocken, Wassergehalt ca. 12 % |
-| " | zum unmittelbaren menschlichen Verzehr <br>bestimmtes Getreide, Getreidemehl, als <br>Enderzeugnis für den unmittelbaren menschlichen Verzehr vermarktete Kleie und Keime | 750 µg/kg | ausgenommen Getreidebeikost und andere Beikost für Säuglinge und Kleinkinder |
-| Ergotalkaloide | Mahlerzeugnisse aus Gerste, Weizen, Dinkel und Hafer | 100 µg/kg | mit einem Aschegehalt < 900 mg/100 g |
+| Deoxynivalenol | Backwaren, Getreide-Snacks und Frühstückscerealien | 400 µg/kg | ausgenommen Reiserzeugnisse (Erzeugnisse, bei denen Reis oder Reisverarbeitungserzeugnisse die einzigen Cerealienbestandteile sind); einschliesslich Kleingebäck |
+| " | Getreide, unverarbeitet | 1000 µg/kg | ausgenommen unverarbeiteter Hartweizen, unverarbeiteter Mais und unverarbeiteter Hafer einschliesslich Spelzen, die nicht verzehrt werden; ausgenommen unverarbeiteter Mais, der zur Verarbeitung durch Nassmahlen bestimmt ist, und ausgenommen Reis |
+| " | Getreidebeikost und andere Beikost für Säuglinge und Kleinkinder | 150 µg/kg | ausgenommen Reiserzeugnisse (Erzeugnisse, bei denen Reis oder Reisverarbeitungserzeugnisse die einzigen Cerealienbestandteile sind) |
+| " | Hafer, unverarbeitet | 1750 µg/kg | einschliesslich Spelzen, die nicht verzehrt werden |
+| " | Hartweizen, unverarbeitet | 1500 µg/kg |  |
+|  | Lebensmittel für besondere medizinische Zwecke, die speziell für Säuglinge und Kleinkinder bestimmt sind | 150 µg/kg | ausgenommen Reiserzeugnisse (Erzeugnisse, bei denen Reis oder Reisverarbeitungserzeugnisse die einzigen Cerealienbestandteile sind); |
+| " | Mais, unverarbeitet | 1500 µg/kg | ausgenommen unverarbeiteter Mais, der zur Verarbeitung durch Nassmahlen bestimmt ist |
+| " | Mahlerzeugnisse aus Getreide | 600 µg/kg | ausgenommen Mahlerzeugnisse aus Mais und Mahlerzeugnisse aus Reis |
+| " | Mahlerzeugnisse aus Mais | 750 µg/kg | die zum unmittelbaren menschlichen Verzehr bestimmt sind |
+| " | Mahlerzeugnisse aus Mais | 1000 µg/kg | die nicht zum unmittelbaren menschlichen Verzehr bestimmt sind |
+| " | Polenta, vorgekocht und verzehrfertig | 250 µg/kg |  |
+| " | Teigwaren | 600 µg/kg | trocken, Wassergehalt ca. 12 % |
+| " | zum unmittelbaren menschlichen Verzehr bestimmtes Getreide, Popcorn-Mais und Popcorn | 750 µg/kg | ausgenommen Reis |
+| Ergotalkaloide | Mahlerzeugnisse aus Gerste, Dinkel und Hafer | 50 µg/kg | mit einem Aschegehalt < 900 mg/100 g Trockenmasse |
+| " | Mahlerzeugnisse aus Weizen | 100 µg/kg | mit einem Aschegehalt < 900 mg/100 g Trockenmasse |
 | " | Mahlerzeugnisse aus Gerste, Weizen, Dinkel und Hafer | 150 µg/kg | mit einem Aschegehalt ≥ 900 mg/100 g |
 | " | Gerste, Weizen, Dinkel und Hafer | 150 µg/kg | Körner, die für Konsumentinnen und Konsumenten bestimmt sind |
 | " | Mahlerzeugnisse aus Roggen | 500 µg/kg |  |
@@ -321,7 +338,7 @@ Bei der Untergrenze der Summe wird der Beitrag jedes nicht quantifizierten Epime
 | " | Maismahlerzeugnis als Grobgriess, Feingriess oder Pellets | 1400 µg/kg | mit einer Partikelgrösse > 500 Mikrometer, die nicht zum unmittelbaren menschlichen Verzehr bestimmt sind |
 | " | Mehl und durch Aufblähen oder Rösten <br>hergestelltes Maismahlerzeugnis | 2000 µg/kg | mit einer Partikelgrösse ≤ 500 Mikrometer, die nicht zum unmittelbaren menschlichen Verzehr bestimmt sind |
 | Mutterkorn-Sklerotien | Getreide | 0,2 g/kg | unverarbeitet; ausgenommen Mais, Reis und Roggen |
-| " | Roggen | 0,5 g/kg | unverarbeitet |
+| " | Roggen | 0,2 g/kg | unverarbeitet |
 | Ochratoxin A | alkoholfreie Malzgetränke | 3 µg/kg |  |
 | " | aromatisierter Wein, aromatisierte <br>weinhaltige Getränke und aromatisierte <br>weinhaltige Cocktails | 2 µg/kg |  |
 | " | aus unverarbeitetem Getreide gewonnene Erzeugnisse | 3 µg/kg | ausgenommen alkoholfreie Malzgetränke, Backwaren, Getreide-Snacks und Frühstückscerealien, diätetische Lebensmittel für besondere medizinische Zwecke, die eigens für Säuglinge bestimmt sind, Getreidebeikost und andere Beikost für Säuglinge und Kleinkinder sowie Weizengluten; einschliesslich verarbeiteter Getreideerzeugnisse und zum unmittelbaren menschlichen Verzehr bestimmtes Getreide |
@@ -364,14 +381,36 @@ Bei der Untergrenze der Summe wird der Beitrag jedes nicht quantifizierten Epime
 | " | Obstwein | 50 µg/kg | übriger |
 | " | Obstwein, alkoholfrei | 50 µg/kg |  |
 | " | Spirituosen, Apfelwein und andere aus <br>Äpfeln gewonnene oder Apfelsaft enthaltende fermentierte Getränke | 50 µg/kg |  |
-| Zearalenon | Brot, feine Backwaren, Kekse, Getreide-Snacks und Frühstückscerealien | 50 µg/kg | ausgenommen Mais-Snacks und Frühstückscerealien auf Maisbasis; einschliesslich Kleingebäck |
-| " | Getreide, unverarbeitet | 100 µg/kg | ausgenommen Mais |
-| " | Getreide und Getreidemehl | 75 µg/kg | zum unmittelbaren menschlichen Verzehr; einschliesslich als Enderzeugnis für den unmittelbaren menschlichen Verzehr vermarktete Kleie und Keime; ausgenommen für den unmittelbaren menschlichen Verzehr bestimmter Mais, Snacks und Frühstückscerealien auf Maisbasis, Getreidebeikost, ausser Getreidebeikost auf Maisbasis, und andere Beikost für Säuglinge und Kleinkinder, verarbeitete Lebensmittel auf Maisbasis für Säuglinge und Kleinkinder, Maismahlerzeugnis als Grobgriess, Feingriess oder Pellets sowie Mehl und durch Aufblähen oder Rösten hergestelltes Maismahlerzeugnis |
-| " | Getreidebeikost und andere Beikost für <br>Säuglinge und Kleinkinder | 20 µg/kg | ausgenommen Getreidebeikost auf Maisbasis |
-| " | Lebensmittel auf Maisbasis für Säuglinge <br>und Kleinkinder, verarbeitet | 20 µg/kg |  |
-| " | Mais, Snacks und Frühstückscerealien auf Maisbasis | 100 µg/kg | zum unmittelbaren menschlichen Verzehr |
+| Summe der Toxine T-2 und HT-2 | Backwaren | 20 μg/kg | übrige, ausgenommen Backwaren mit einem Anteil an Hafermahlerzeugnissen von mindestens 75 % und ausgenommen Reiserzeugnisse (Erzeugnisse, bei denen Reis oder Reisverarbeitungserzeugnisse die einzigen Cerealienbestandteile sind) |
+| " | Backwaren mit einem Anteil an Hafermahlerzeugnissen von mindestens 75 % | 100 μg/kg | einschliesslich Kleingebäck |
+| " | Braugerste, unverarbeitet | 200 μg/kg |  |
+| " | Frühstückscerealien mit einem Anteil von mindestens 50 % an Getreidekleie, Mahlerzeugnissen aus Haferkörnern, Mahlerzeugnissen aus Maiskörnern, Hafer-, Gerste-, Mais- oder Hartweizenvollkorngetreide, und zu mindestens 40 % bestehend aus Mahlerzeugnissen aus Haferkörnern und Vollkornhafer | 75 μg/kg |  |
+| " | Frühstückscerealien mit einem Anteil von mindestens 50 % an Getreidekleie, Mahlerzeugnissen aus Haferkörnern, Mahlerzeugnissen aus Maiskörnern, Hafer-, Gerste-, Mais- oder Hartweizenvollkorngetreide, und zu weniger als 40 % bestehend aus Mahlerzeugnissen von Haferkörnern und Vollkornhafer | 50 μg/kg |  |
+| " | Gerste | 50 μg/kg | zum unmittelbaren menschlichen Verzehr bestimmt |
+| " | Gerste, unverarbeitet | 150 μg/kg | übrige |
+|  | Getreide, unverarbeitet | 50 μg/kg | ausgenommen unverarbeitete Braugerste und übrige Gerste, unverarbeiteter Mais, unverarbeiteter Hartweizen, unverarbeiteter Hafer einschliesslich Spelzen, die nicht verzehrt werden; ausgenommen Mais, der zur Verarbeitung durch Nassmahlen bestimmt ist, und Reis |
+| " | Getreidebeikost und andere Beikost für Säuglinge und Kleinkinder | 10 μg/kg | ausgenommen Reiserzeugnisse (Erzeugnisse, bei denen Reis oder Reisverarbeitungserzeugnisse die einzigen Cerealienbestandteile sind) |
+| " | Getreideerzeugnisse | 20 μg/kg | zum unmittelbaren menschlichen Verzehr bestimmt; ausgenommen Hafer, Gerste, Mais und Hartweizen, die zum unmittelbaren menschlichen Verzehr bestimmt sind; ausgenommen Reis |
+| " | Hafer | 100 μg/kg | zum unmittelbaren menschlichen Verzehr bestimmt |
+| " | Haferflocken | 100 μg/kg |  |
+| " | Hartweizen | 50 μg/kg | zum unmittelbaren menschlichen Verzehr bestimmt |
+| " | Hartweizen, unverarbeitet | 100 μg/kg |  |
+| " | Kleie aus anderem Getreide als Hafer | 50 μg/kg |  |
+| " | Lebensmittel für besondere medizinische Zwecke, die speziell für Säuglinge und Kleinkinder bestimmt sind | 10 μg/kg | ausgenommen Reiserzeugnisse (Erzeugnisse, bei denen Reis oder Reisverarbeitungserzeugnisse die einzigen Cerealienbestandteile sind) |
+| " | Mahlerzeugnisse aus Getreide | 20 μg/kg | ausgenommen Mahlerzeugnisse aus Hafer (einschliesslich Haferkleie) und Kleie aus anderem Getreide als Hafer und Mahlerzeugnisse aus Mais; ausgenommen Mahlerzeugnisse aus Reis |
+| " | Mahlerzeugnisse aus Hafer | 100 μg/kg | einschliesslich Haferkleie |
+| " | Mahlerzeugnisse aus Mais | 50 μg/kg |  |
+|  | Mais | 50 μg/kg | zum unmittelbaren menschlichen Verzehr bestimmt |
+| " | Mais, unverarbeitet | 100 μg/kg | ausgenommen unverarbeiteter Mais, der zur Verarbeitung durch Nassmahlen bestimmt ist |
+| " | Teigwaren | 20 μg/kg | trocken, Wassergehalt ca. 12 % |
+| Zearalenon | Brot, feine Backwaren, Kekse, Getreide-Snacks und Frühstückscerealien | 50 µg/kg | ausgenommen Mais-Snacks und Frühstückscerealien auf Maisbasis; ausgenommen Reiserzeugnisse (Erzeugnisse, bei denen Reis oder Reisverarbeitungserzeugnisse die einzigen Cerealienbestandteile sind); einschliesslich Kleingebäck |
+| " | Getreide, unverarbeitet | 100 µg/kg | ausgenommen unverarbeiteter Mais und ausgenommen Reis |
+| " | Getreide, Getreidekleie und -keime, zum unmittelbaren menschlichen Verzehr Getreidemehl und -griess | 75 µg/kg | ausgenommen Mais, zum unmittelbaren menschlichen Verzehr, Snacks und Frühstückscerealien; ausgenommen Maismahlerzeugnis als Grobgriess, Feingriess oder Pellets und ausgenommen andere Beikost für Säuglinge und Kleinkinder; ausgenommen Reis und Reiserzeugnisse (Erzeugnisse, bei denen Reis oder Reisverarbeitungserzeugnisse die einzigen Cerealienbestandteile sind) |
+| " | Getreidebeikost und andere Beikost für<br>Säuglinge und Kleinkinder | 20 µg/kg | ausgenommen Reiserzeugnisse (Erzeugnisse, bei denen Reis oder Reisverarbeitungserzeugnisse die einzigen Cerealienbestandteile sind) |
+| " | Lebensmittel auf Maisbasis für Säuglinge<br>und Kleinkinder, verarbeitet | 20 µg/kg |  |
+| " | Mais zum unmittelbaren menschlichen Verzehr, Snacks und Frühstückscerealien auf Maisbasis | 100 µg/kg |  |
 | " | Mais, unverarbeitet | 350 µg/kg | ausgenommen unverarbeiteter Mais, der zur Verarbeitung durch Nassmahlen bestimmt ist |
-| " | Maismahlerzeugnis als Grobgriess, <br>Feingriess oder Pellets | 200 µg/kg | mit einer Partikelgrösse > 500 Mikrometer, die nicht zum unmittelbaren menschlichen Verzehr bestimmt sind |
+| " | Maismahlerzeugnis als Grobgriess, Feingriess oder Pellets | 200 µg/kg | mit einer Partikelgrösse > 500 Mikrometer, die nicht zum unmittelbaren menschlichen Verzehr bestimmt sind |
 | " | Maisöl | 400 µg/kg | raffiniert |
 | " | Mehl und durch Aufblähen oder Rösten <br>hergestelltes Maismahlerzeugnis | 300 µg/kg | mit einer Partikelgrösse ≤ 500 Mikrometer, die nicht zum unmittelbaren menschlichen Verzehr bestimmt sind |
 
@@ -397,7 +436,13 @@ Anhang 3
 
 7 Die Höchstgehalte für Getreide gelten für die Körner.
 
-8 Bei Obst, Gemüse und Getreide wird Bezug genommen auf die in der jeweiligen Kategorie aufgeführten Erzeugnisse gemäss der Definition nach Anhang 1 VPRH[^21]. Der Höchstgehalt für Obst gilt nicht für Hartschalenobst.
+8 Bei Obst, Gemüse und Getreide wird Bezug genommen auf die in der jeweiligen Kategorie aufgeführten Erzeugnisse gemäss der Definition nach Anhang 1 VPRH[^22]. Der Höchstgehalt für Obst gilt nicht für Hartschalenobst.
+
+9 Der Höchstgehalt für Schalenfrüchte gilt nicht für Schalenfrüchte zum Zermahlen und zur Ölraffination, sofern die restlichen gepressten Schalenfrüchte nicht als Lebensmittel in Verkehr gebracht werden. Werden die restlichen gepressten Schalenfrüchte als Lebensmittel in Verkehr gebracht, so gilt der Höchstgehalt unter Berücksichtigung von Artikel 4 Absätze 1 und 2.
+
+10 Der Höchstgehalt für Ölsaaten gilt nicht für Ölsaaten zum Zermahlen und zur Ölraffination, sofern die restlichen gepressten Ölsaaten nicht als Lebensmittel in Verkehr gebracht werden. Werden die restlichen gepressten Ölsaaten als Lebensmittel in Verkehr gebracht, so gilt der Höchstgehalt unter Berücksichtigung von Artikel 4 Absätze 1 und 2.
+
+11 Bei getrocknetem Seetang gilt der Höchstgehalt für das Erzeugnis, wie es in Verkehr gebracht wird. Bei frischem Seetang gilt der Höchstgehalt für den abgetrennten und gewaschenen geniessbaren Teil. Bei frischem Seetang gilt der Höchstgehalt bezogen auf die Trockenmasse
 
 ## Teil B: Tabelle
 
@@ -405,21 +450,26 @@ Anhang 3
 |---|---|---|---|
 | Stoff | Lebensmittel | Höchstgehalt <br>(mg/kg) | Bemerkungen |
 | Arsen (anorganisch) | alkoholfreie Getränke | 0,1 | übrige |
-| " | Braunalge *Sargassum fusiforme (Hizikia fusiformis)* | 35 | bezogen auf Trockenmasse |
-| " | Fruchtsäfte, verdünnte Fruchtsäfte, Fruchtnektare und Fruchtsirupe | 0,2 |  |
+| " | alkoholfreie Getränke auf Reisbasis | 0,03 |  |
+| " | Braunalge *Sargassum* fusiforme (Hizikia fusiformis) | 35 | bezogen auf Trockenmasse |
+| " | Beikost für Säuglinge und Kleinkinder | 0,02 |  |
+| " | Fruchtsäfte, rekonstituiertes Fruchtsaftkonzentrat und Fruchtnektare | 0,02 |  |
 | " | Gelatine | 1 |  |
 | " | Kollagen | 1 |  |
 | " | Margarine | 0,1 |  |
 | " | Minarine | 0,1 |  |
 | " | Obstwein, alkoholfrei | 0,2 |  |
-| " | Reis, geschliffen, nicht parboiled (polierter oder weisser Reis) | 0,2 |  |
+| " | Reis, geschliffen, nicht parboiled (polierter oder weisser Reis) | 0,15 |  |
 | " | Reis, parboiled oder geschält | 0,25 |  |
-| " | Reiskekse, Reiswaffeln, Reiskräcker und Reiskuchen | 0,3 |  |
-| " | Reis für die Herstellung von Lebensmitteln für Säuglinge und <br>Kleinkinder | 0,1 |  |
+| " | Reiskekse, Reiswaffeln, Reiskräcker, Reiskuchen, Reisflocken und Frühstückspuffreis | 0,3 |  |
+| " | Reis für die Herstellung von Lebensmitteln für Säuglinge und Kleinkinder | 0,1 |  |
+| " | Reismehl | 0,25 |  |
+| " | Säuglingsanfangsnahrung, Folgenahrung und Lebensmittel für besondere medizinische Zwecke für Säuglinge und Kleinkinder | 0,02 | in Pulverform |
+| " | Säuglingsanfangsnahrung, Folgenahrung und Lebensmittel für besondere medizinische Zwecke für Säuglinge und Kleinkinder | 0,01 | flüssig |
 | " | Speisefette und Speiseöle | 0,1 |  |
-| " | Speisesalz | 1 |  |
 | " | Wein | 0,2 |  |
 | " | Wermut und Bitter, alkoholfrei | 0,2 |  |
+| Gesamtarsen (Summe aus As<sup>(III)</sup> und As<sup>(V)</sup>) | Speisesalz | 0,5 |  |
 | Blei | aromatisierter Wein, aromatisierte weinhaltige Getränke und aromatisierte weinhaltige Cocktails | 0,2 | aus der Weinlese von 2001 bis 2015 |
 | " | aromatisierter Wein, aromatisierte weinhaltige Getränke und aromatisierte weinhaltige Cocktails | 0,15 | aus der Weinlese ab 2016 bis 2021 |
 | " | aromatisierter Wein, aromatisierte weinhaltige Getränke und aromatisierte weinhaltige Cocktails | 0,1 | aus der Weinlese ab 2022 |
@@ -485,13 +535,14 @@ Anhang 3
 | " | Zuchtchampignons, Austernseitling, Shiitake | 0,3 |  |
 | " | Zuckermais | 0,1 |  |
 | " | Zwiebelgemüse | 0,1 |  |
-| Cadmium | Austernpilz | 0,15 |  |
+| Cadmium | Agaricus bisporus | 0,05 |  |
 | " | Ananas | 0,02 |  |
 | " | Auberginen | 0,03 |  |
 | " | Bananen | 0,02 |  |
 | " | Beeren- und Kleinobst | 0,03 | ausgenommen Himbeeren |
 | " | Blattgemüse | 0,1 | ausgenommen frische Kräuter, Senfsämlinge, Spinat und verwandte Arten (Blätter) |
 | " | Blattkohle | 0,1 |  |
+| " | Erdmandeln | 0,1 |  |
 | " | Erdnüsse | 0,2 |  |
 | " | Fleisch von Rindern, Schafen, Schweinen und Geflügel | 0,05 | ausgenommen Nebenprodukte der Schlachtung |
 | " | Fleisch von Pferden | 0,2 | ausgenommen Nebenprodukte der Schlachtung |
@@ -518,7 +569,7 @@ Anhang 3
 | " | Kopffüsser | 1 | ohne Eingeweide |
 | " | Krabben und krabbenartige Krebstiere (*Brachyura und Anomura*) | 0,5 | Muskelfleisch der Extremitäten |
 | " | Krebstiere | 0,5 | Muskelfleisch der Extremitäten und des Hinterleibes |
-| " | Kulturpilze | 0,05 | ausgenommen Austernpilz und Shiitake |
+| " | Kulturpilze | 0,15 | übrige |
 | " | Lauch | 0,04 |  |
 | " | Lebensmittel für Sportlerinnen und Sportler mit einem definierten Gehalt an Vitaminen und Mineralstoffen oder anderen für <br>Sportlerinnen und Sportler relevanten Stoffen | 1 | ausgenommen Getränke und Produkte, die ausschliesslich oder vorwiegend aus getrockneten marinen Algen oder aus Erzeugnissen bestehen, die aus marinen Algen gewonnen wurden, oder die aus getrockneten Muscheln bestehen |
 | " | Leber von Rindern, Schafen, Schweinen, Geflügel und Pferden | 0,5 |  |
@@ -557,7 +608,6 @@ Anhang 3
 | " | Schwarzwurzeln | 0,2 |  |
 | " | Senfsamen | 0,3 |  |
 | " | Senfsämlinge | 0,2 |  |
-| " | Shiitake | 0,15 |  |
 | " | Sojabohnen | 0,2 |  |
 | " | Sonnenblumenkerne | 0,5 |  |
 | " | Speisesalz | 0,5 |  |
@@ -572,16 +622,44 @@ Anhang 3
 | " | Weizenkleie | 0,15 |  |
 | " | Weizengluten | 0,15 |  |
 | " | wilde Pilze | 0,5 |  |
-| " | Wurzel- und Knollengemüse | 0,1 | ausgenommen Knollensellerie, Meerrettich, Pastinaken, Petersilienwurzeln, Randen, Rettich, Schwarzwurzeln, Speiserüben, tropisches Wurzel- und Knollengemüse |
+| " | Wurzel- und Knollengemüse | 0,1 | ausgenommen Knollensellerie, Meerrettich, Pastinaken, Petersilienwurzeln, Randen, Rettich, Schwarzwurzeln, Speiserüben, tropisches Wurzel- und Knollengemüse und Erdmandeln |
 | " | Zitrusfrüchte | 0,02 |  |
 | " | Zwiebelgemüse | 0,03 | ausgenommen Knoblauch |
 | Chrom | Gelatine | 10 |  |
 | " | Kollagen | 10 |  |
 | Kupfer | Gelatine | 30 |  |
 | " | Kollagen | 30 |  |
+| Nickel | Beikost für Säuglinge und Kleinkinder | 0,5 | ausgenommen Fruchtsäfte, Fruchtnektare und Gemüsesäfte, die als Beikost bestimmt sind |
+| " | Blattgemüse | 0,5 | ausgenommen frische Kräuter, bezogen auf Frischgewicht |
+| " | Cashewnüsse, Esskastanien, Paranüsse, Pinienkerne und Walnüsse, | 10 |  |
+| " | Erdnüsse (Ölsaaten) | 12 |  |
+| " | frische Kräuter | 1,2 | bezogen auf Frischgewicht |
+| " | Fruchtgemüse | 0,4 | bezogen auf Frischgewicht |
+|  | Fruchtsäfte, Fruchtnektare und Gemüsesäfte | 0,25 | ausgenommen Fruchtsäfte und Fruchtnektare, die Säfte und Nektare aus Passionsfrüchten, Kakaofrüchten sowie aus Kleinobst und Beeren und Kokosnusswasser enthalten; einschliesslich Fruchtsäfte, Fruchtnektare und Gemüsesäfte, die als Beikost bestimmt sind |
+|  | Fruchtsäfte und Fruchtnektare, die Säfte und Nektare aus Passionsfrüchten, Kakaofrüchten sowie aus Kleinobst und Beeren und Kokosnusswasser enthalten | 1 | einschliesslich Fruchtsäfte, Fruchtnektare und Gemüsesäfte, die als Beikost bestimmt sind |
+| " | Getreidebeikost für Säuglinge und Kleinkinder | 3 |  |
+| " | getrocknete Bohnen und getrocknete Lupinen/Lupinenbohnen | 12 |  |
+| " | Hartschalenobst | 3,5 | ausgenommen Esskastanien, Pinienkerne, Walnüsse, Paranüsse und Cashewnüsse |
+| " | Hülsengemüse | 1 | ausgenommen Sojabohnen/Edamame (*Glycine max*) |
+| " | Hülsenfrüchte | 4 | ausgenommen getrocknete Bohnen und getrocknete Lupinen/Lupinenbohnen |
+| " | Kakaopulver und fettarmes Kakaopulver | 15 | zum unmittelbaren Verzehr oder zur Verwendung als Zutat in gezuckertem Kakaopulver oder Schokoladepulver bestimmt (Trinkschokoladenpulver) |
+| " | Kohlgemüse | 0,5 | bezogen auf Frischgewicht |
+| " | Säuglingsanfangsnahrung, Folgenahrung und Lebensmittel für besondere medizinische Zwecke für Säuglinge und Kleinkinder | 0,25 | in Pulverform |
+| " | " | 0,1 | flüssig |
+| " | " | 0,4 | in Pulverform, nur aus Sojaproteinisolaten oder gemischt mit Kuhmilchproteinen hergestellt |
+| " | Schokolade (Milchschokolade) mit < 30 % Gesamtkakaotrockenmasse | 2,5 |  |
+| " | Schokolade mit ≥ 30 % Gesamtkakaotrockenmasse | 7 |  |
+| " | Seetang | 30 | ausgenommen Wakame (*Undaria pinnatifida*) |
+| " | Sonnenblumenkerne (Ölsaaten) | 8 |  |
+| " | Sojabohnen (Ölsaaten) | 15 |  |
+| " | Sojabohnen/Edamame (*Glycine max*) | 6 |  |
+| " | Stängelgemüse | 0,4 | bezogen auf Frischgewicht |
+| " | Wakame (*Undaria pinnatifida*) | 40 |  |
+| " | Wurzel- und Knollengemüse | 0,9 | bezogen auf Frischgewicht |
+| " | Zwiebelgemüse | 0,9 | bezogen auf Frischgewicht |
 | Quecksilber | Alle Erzeugnisse pflanzlicher und tierischer Herkunft nach Anhang 1 VPRH |  | Es gelten die Höchstgehalte für Quecksilber-Verbindungen gemäss Anhang 2 VPRH |
 | " | Fischereierzeugnisse und Muskelfleisch von Fischen | 0,5 | übrige |
-| " | Kopffüsser | 0,3 |  |
+|  | Kopffüsser | 0,3 | ohne Eingeweide |
 | " | Krabben und krabbenartige Krebstiere (Brachyura und Anomura) | 0,5 | Höchstgehalt gilt für das Muskelfleisch der Extremitäten |
 | " | Krebstiere | 0,5 | Höchstgehalt gilt für das Muskelfleisch der Extremitäten und des Hinterleibes |
 | " | Lebensmittel für Sportlerinnen und Sportler mit einem definierten Gehalt an Vitaminen und Mineralstoffen oder anderen für <br>Sportlerinnen und Sportler relevanten Stoffen | 0,1 | ausgenommen Getränke |
@@ -620,8 +698,8 @@ Anhang 4
 | Summe aus 3‑Monochlorpropandiol (3‑MCPD) und 3‑MCPD-Fettsäureestern | Speisefette und Speiseöle aus Kokosnuss, Mais, Raps, Sonnenblumen, Sojabohnen, Ölpalmenkernen und Olivenölen (bestehend aus raffiniertem Olivenöl und nativem Olivenöl) | 1250 | ausgenommen native Olivenöle, pflanzliche Öle und Fette, die für die Herstellung von Beikost und Getreidebeikost für Säuglinge und Kleinkinder bestimmt sind; zum unmittelbaren Verzehr oder zur Verwendung als Lebensmittelzutat bestimmt; ausgedrückt als 3‑MCPD; der Höchstgehalt gilt nur dann für Mischungen dieser Fette und Öle, wenn deren Zusammensetzung ein Geschäftsgeheimnis ist und die Wareninhaberin oder der Wareninhaber diese nicht kennt und nicht in Erfahrung bringen kann |
 | " | Speisefette und Speiseöle aus anderen Pflanzen (einschliesslich Oliventresterölen), Fischöle und Öle anderer mariner Organismen | 2500 | ausgenommen pflanzliche Öle und Fette, Fischöle und Öle anderer mariner Organismen, die für die Herstellung von Beikost und Getreidebeikost für Säuglinge und Kleinkinder bestimmt sind; zum unmittelbaren Verzehr oder zur Verwendung als Lebensmittelzutat bestimmt; ausgedrückt als 3- MCPD; der Höchstgehalt gilt nur dann für Mischungen dieser Fette und Öle, wenn deren Zusammensetzung ein Geschäftsgeheimnis ist und die Wareninhaberin oder der Wareninhaber diese nicht kennt und nicht in Erfahrung bringen kann |
 | " | pflanzliche Öle und Fette, Fischöle und Öle anderer mariner Organismen, die für die Herstellung von Beikost und Getreidebeikost für Säuglinge und Kleinkinder bestimmt sind | 750 | handelt es sich bei dem Erzeugnis um ein Gemisch aus verschiedenen Ölen oder Fetten desselben oder unterschiedlichen botanischen Ursprungs, so gilt der Höchstgehalt für die Mischung; bei den für die Mischung als Zutat verwendeten Ölen und Fetten muss der für das Öl bzw. Fett festgelegte Höchstgehalt eingehalten werden; ausgedrückt als 3‑MCPD |
-| " | Säuglingsanfangsnahrung, Folgenahrung und Lebensmittel für besondere medizinische Zwecke für Säuglinge und Kleinkinder | 125 | in Pulverform; ausgedrückt als 3‑MCPD |
-| " | " | 15 | in flüssiger Form; ausgedrückt als 3‑MCPD |
+| " | Säuglingsanfangsnahrung, Folgenahrung und Lebensmittel für besondere medizinische Zwecke für Säuglinge und Kleinkinder | 80 | in Pulverform; ausgedrückt als 3- MCPD |
+| " | " | 12 | in flüssiger Form; ausgedrückt als 3- MCPD |
 | 3-MCPD | hydrolysiertes Pflanzenprotein | 20 | der Höchstgehalt bezieht sich auf das flüssige Erzeugnis mit 40 % Trockenmasse; dies entspricht einem Höchstgehalt von 50 µg/kg Trockenmasse. Der Gehalt muss proportional zum Trockenmassengehalt des Erzeugnisses angepasst werden |
 | " | Sojasauce | 20 | der Höchstgehalt bezieht sich auf das flüssige Erzeugnis mit 40 % Trockenmasse; dies entspricht einem Höchstgehalt von 50 µg/kg Trockenmasse; der Gehalt muss proportional zum Trockenmassengehalt des Erzeugnisses angepasst werden |
 
@@ -641,9 +719,9 @@ Anhang 5
 
 4 Im Fall von Fischleber in Dosen findet der Höchstkonzentration auf den gesamten genusstauglichen Inhalt der Dose Anwendung.
 
-5 Die Höchstgehalte in Fett gelten nicht für Lebensmittel, die weniger als 2 % Fett enthalten. Für Lebensmittel, die weniger als 2 % Fett enthalten, gilt der Höchstgehalt bezogen auf das gesamte Erzeugnis, der dem auf das gesamte Erzeugnis bezogenen Höchstgehalt eines Lebensmittels mit 2 % Fett entspricht, der auf Grundlage von dessen Fettgehalt bestimmt wurde, wobei die Umrechnung nach folgender Formel erfolgt:
+5 In Bezug auf Fleisch und Fleischerzeugnisse, Rohmilch und Milcherzeugnisse sowie Eier und Eiererzeugnisse gelten die Höchstgehalte in Fett nicht für Lebensmittel, die weniger als 2 % Fett enthalten. Für Lebensmittel, die weniger als 2 % Fett enthalten, gilt der Höchstgehalt bezogen auf das gesamte Erzeugnis. Dieser Höchstgehalt wird anhand folgender Formel berechnet:
 
-– Höchstgehalt, ausgedrückt bezogen auf das gesamte Erzeugnis, für Lebensmittel, die weniger als 2 % Fett enthalten = Höchstgehalt, ausgedrückt bezogen auf den Fettanteil, für das betreffende Lebensmittel × 0,02.
+– Auf das gesamte Erzeugnis bezogener Höchstgehalt (für Lebensmittel, die weniger als 2 % Fett enthalten) = auf den Fettanteil bezogener Höchstgehalt (für das betreffende Lebensmittel) × 0,02.
 
 6 Die Höchstgehalte sind für folgende Parameter festgelegt:
 
@@ -670,13 +748,13 @@ Anhang 5
 | Summe aus Dioxinen (WHO- PCDD/F-TEQ) | Fett von Geflügel | 1,75 pg/g | bezogen auf Fett |
 | " | Fett von Rindern und Schafen | 2,5 pg/g | bezogen auf Fett |
 | " | Fett von Schweinen | 1 pg/g | bezogen auf Fett |
+| " | Fleisch und Fleischerzeugnisse von *Cervidae* | 3,0 pg/g | ausgenommen Nebenprodukte der Schlachtung; bezogen auf Fett |
 | " | Fleisch und Fleischerzeugnisse von Federwild | 2 pg/g | ausgenommen Nebenprodukte der Schlachtung; bezogen auf Fett |
 | " | Fleisch und Fleischerzeugnisse von Geflügel | 1,75 pg/g | ausgenommen Nebenprodukte der Schlachtung; bezogen auf Fett |
 | " | Fleisch und Fleischerzeugnisse von Kaninchen | 1 pg/g | ausgenommen Nebenprodukte der Schlachtung; bezogen auf Fett |
 | " | Fleisch und Fleischerzeugnisse von Pferden | 5 pg/g | ausgenommen Nebenprodukte der Schlachtung; bezogen auf Fett |
 | " | Fleisch und Fleischerzeugnisse von Rindern, Schafen und Ziegen | 2,5 pg/g | ausgenommen Nebenprodukte der Schlachtung; bezogen auf Fett |
 | " | Fleisch und Fleischerzeugnisse von Schweinen | 1 pg/g | ausgenommen Nebenprodukte der Schlachtung; bezogen auf Fett |
-| " | Fleisch und Fleischerzeugnisse von Wildbret | 3 pg/g | ausgenommen Nebenprodukte der Schlachtung; bezogen auf Fett |
 | " | Fleisch und Fleischerzeugnisse von Wildschweinen (*Sus scrofa*) | 5 pg/g | ausgenommen Nebenprodukte der Schlachtung; bezogen auf Fett |
 | " | Frischwasserfisch, wild gefangen | 3,5 pg/g | ausgenommen in Frischwasser gefangene diadrome Fischarten und deren Erzeugnissen; bezogen auf Frischgewicht |
 | " | gemischte tierische Fette | 1,5 pg/g | bezogen auf Fett |
@@ -695,13 +773,13 @@ Anhang 5
 | " | Fett von Rindern und Schafen | 4 pg/g | bezogen auf Fett |
 | " | Fett von Schweinen | 1,25 pg/g | bezogen auf Fett |
 | " | Fischleber und ihre Verarbeitungserzeugnisse | 20 pg/g | ausgenommen Öle von Meerestieren, wie Fischkörperöl, Fischleberöl und Öle anderer mariner Organismen, die zum menschlichen Verzehr bestimmt sind; bezogen auf Frischgewicht |
+|  | Fleisch und Fleischerzeugnisse von *Cervidae* | 7,5 pg/g | ausgenommen Nebenprodukte der Schlachtung; bezogen auf Fett |
 | " | Fleisch und Fleischerzeugnisse von Federwild | 4 pg/g | ausgenommen Nebenprodukte der Schlachtung; bezogen auf Fett |
 | " | Fleisch und Fleischerzeugnisse von Geflügel | 3 pg/g | ausgenommen Nebenprodukte der Schlachtung; bezogen auf Fett |
 | " | Fleisch und Fleischerzeugnisse von Kaninchen | 1,5 pg/g | ausgenommen Nebenprodukte der Schlachtung; bezogen auf Fett |
 | " | Fleisch und Fleischerzeugnisse von Pferden | 10 pg/g | ausgenommen Nebenprodukte der Schlachtung; bezogen auf Fett |
 | " | Fleisch und Fleischerzeugnisse von Rindern, Schafen und Ziegen | 4 pg/g | ausgenommen Nebenprodukte der Schlachtung; bezogen auf Fett |
 | " | Fleisch und Fleischerzeugnisse von Schweinen | 1,25 pg/g | ausgenommen Nebenprodukte der Schlachtung; bezogen auf Fett |
-| " | Fleisch und Fleischerzeugnisse von Wildbret | 7,5 pg/g | ausgenommen Nebenprodukte der Schlachtung; bezogen auf Fett |
 | " | Fleisch und Fleischerzeugnisse von Wildschweinen (*Sus scrofa*) | 10 pg/g | ausgenommen Nebenprodukte der Schlachtung; bezogen auf Fett |
 | " | Frischwasserfisch, wild gefangen | 6,5 pg/g | ausgenommen in Frischwasser gefangene diadrome Fischarten und deren Erzeugnissen; bezogen auf Frischgewicht |
 | " | gemischte tierische Fette | 2,5 pg/g | bezogen auf Fett |
@@ -760,7 +838,8 @@ Anhang 6
 |---|---|---|---|
 | Stoff | Lebensmittel | Höchstgehalt<br>(µg/kg) | Bemerkungen |
 | Benzo(a)pyren | Bananenchips | 2 |  |
-| " | diätetische Lebensmittel für besondere medizinische Zwecke, die eigens für Säuglinge bestimmt sind | 1 |  |
+| " | diätetische Lebensmittel für besondere medizinische Zwecke, die eigens für Säuglinge bestimmt sind | 1 | in Pulverform |
+|  | " | 1 | flüssig |
 | " | Fleisch und Fleischerzeugnisse | 5 | wärmebehandelt; für den Verkauf an den Konsumenten oder der Konsumentin |
 | " | " | 2 | geräuchert |
 | " | Getreidebeikost und andere Beikost für Säuglinge <br>und Kleinkinder | 1 |  |
@@ -776,11 +855,13 @@ Anhang 6
 | " | Muskelfleisch von Fischen und Fischereierzeugnissen | 2 | ausgenommen Sprotten, Sprotten in Konservendosen, Muscheln; geräuchert |
 | " | Nahrungsergänzungsmittel, die pflanzliche Stoffe <br>enthalten | 10 | ausgenommen Nahrungsergänzungsmittel, die pflanzliche Öle enthalten; einschliesslich Nahrungsergänzungsmittel, die Propolis, Gelée Royale oder Spirulina enthalten sowie Zubereitungen daraus; die Höchstgehalte gelten für Nahrungsergänzungsmittel wie sie im Handel erhältlich sind |
 | " | Pulver aus Lebensmitteln pflanzlichen Ursprungs zur Zubereitung von Getränken | 10 | ausgenommen Kakaobohnen und Kakaofasern sowie daraus hergestellte Erzeugnisse |
-| " | Säuglingsanfangsnahrung und Folgenahrung | 1 | einschliesslich Säuglingsmilchnahrung und Folgemilch |
+|  | Säuglingsanfangsnahrung und Folgenahrung | 1 | in Pulverform |
+|  | " | 1 | flüssig |
 | " | Sprotten (*Sprattus sprattus*) | 5 | einschliesslich Sprotten in Konservendosen; geräuchert |
 | " | zum unmittelbaren menschlichen Verzehr oder zur <br>Verwendung als Lebensmittelzutat bestimmte Öle <br>und Fette | 2 | ausgenommen Kakaobutter und Kokosnussöl |
 | Summe von Benzo(a)pyren, Benz(a)anthracen, Benzo(b)<br>fluoranthen und Chrysen | Bananenchips | 20 |  |
-| " | diätetische Lebensmittel für besondere medizinische Zwecke, die eigens für Säuglinge bestimmt sind | 1 |  |
+|  | diätetische Lebensmittel für besondere medizinische Zwecke, die eigens für Säuglinge bestimmt sind | 1 | in Pulverform |
+|  | " | 1 | flüssig |
 | " | Fleisch und Fleischerzeugnisse | 30 | wärmebehandelt; für den Verkauf an den Konsumenten oder der Konsumentin |
 | " | " | 12 | geräuchert |
 | " | Getreidebeikost und andere Beikost für Säuglinge und Kleinkinder | 1 |  |
@@ -796,7 +877,8 @@ Anhang 6
 | " | Muskelfleisch von Fischen und Fischereierzeugnissen | 12 | ausgenommen Sprotten, Sprotten in Konservendosen, Muscheln; geräuchert |
 | " | Nahrungsergänzungsmittel, die pflanzliche Stoffe <br>enthalten | 50 | ausgenommen Nahrungsergänzungsmittel, die pflanzliche Öle enthalten; einschliesslich Nahrungsergänzungsmittel, die Propolis, Gelée Royale oder Spirulina enthalten sowie Zubereitungen daraus; die Höchstgehalte gelten für Nahrungsergänzungsmittel wie sie im Handel erhältlich sind |
 | " | Pulver aus Lebensmitteln pflanzlichen Ursprungs zur Zubereitung von Getränken | 50 | ausgenommen Kakaobohnen und Kakaofasern sowie daraus hergestellte Erzeugnisse |
-| " | Säuglingsanfangsnahrung und Folgenahrung | 1 | einschliesslich Säuglingsmilchnahrung und Folgemilch |
+|  | Säuglingsanfangsnahrung und Folgenahrung | 1 | in Pulverform; einschliesslich Säuglingsmilchnahrung und Folgemilch |
+|  | " | 1 | flüssig; einschliesslich Säuglingsmilchnahrung und Folgemilch |
 | " | Sprotten (*Sprattus sprattus*) | 30 | einschliesslich Sprotten in Konservendosen; geräuchert |
 | " | zum unmittelbaren menschlichen Verzehr oder zur <br>Verwendung als Lebensmittelzutat bestimmte Öle <br>und Fette | 10 | ausgenommen Kakaobutter und Kokosnussöl |
 
@@ -870,9 +952,11 @@ Anhang 8
 
 3 Die Höchstgehalte für Opiumalkaloide beziehen sich auf die Summe von Morphin und Codein, wobei für den Codeingehalt ein Faktor von 0,2 verwendet wird. Deshalb bezieht sich der Höchstgehalt auf die Summe von Morphin + 0,2 × Codein.
 
-4 Bei Obst, Gemüse und Getreide wird Bezug genommen auf die in der jeweiligen Kategorie aufgeführten Erzeugnisse gemäss der Definition nach Anhang 1 VPRH[^22]. Der Höchstgehalt für Obst gilt nicht für Hartschalenobst.
+4 Bei Obst, Gemüse und Getreide wird Bezug genommen auf die in der jeweiligen Kategorie aufgeführten Erzeugnisse gemäss der Definition nach Anhang 1 VPRH[^23]. Der Höchstgehalt für Obst gilt nicht für Hartschalenobst.
 
-5 Der Höchstgehalt für Blausäure, einschliesslich in Blausäureglycosiden gebundener Blausäure, gilt nicht für unverarbeitete ganze, geriebene, gemahlene, geknackte oder gehackte Leinsamen und unverarbeitete ganze, geriebene, gemahlene, geknackte, oder gehackte Bittermandeln, die in kleinen Mengen für Konsumentinnen und Konsumenten bestimmt sind, wenn der Hinweis «nur zum Kochen und Backen verwenden. Nicht zum roh verzehren» vorhanden ist. Diese unverarbeiteten ganzen, geriebenen, gemahlenen, geknackten oder gehackten Leinsamen mit diesem Warnhinweis müssen dem Höchstgehalt von 250 mg/kg Blausäure entsprechen.
+5 Der Höchstgehalt für Blausäure, einschliesslich in Blausäureglycosiden gebundener Blausäure, gilt nicht für ganze, geriebene, gemahlene, geknackte oder gehackte Leinsamen und unverarbeitete ganze, geriebene, gemahlene, geknackte oder gehackte Bittermandeln, die in kleinen Mengen für Konsumentinnen und Konsumenten bestimmt sind, wenn der Hinweis «nur zum Kochen und Backen verwenden. Nicht zum roh verzehren» vorhanden ist. Diese ganzen, geriebenen, gemahlenen, geknackten oder gehackten Leinsamen mit diesem Warnhinweis müssen dem Höchstgehalt von 250 mg/kg Blausäure entsprechen.
+
+6 Bei Getreidebeikost und anderer Beikost für Säuglinge und Kleinkinder, die Getreide oder daraus gewonnene Erzeugnisse enthalten, fallen unter daraus gewonnene Erzeugnisse alle Erzeugnisse, die mindestens 80 % dieser Getreideerzeugnisse enthalten.
 
 ## Teil B: Tabelle
 
@@ -881,8 +965,8 @@ Anhang 8
 | Stoff | Lebensmittel | Höchstgehalt | Bemerkungen |
 | Atropin | Getreidebeikost und andere Beikost für Säuglinge und Kleinkinder, die Hirse, Sorghumhirse, Buchweizen, Mais oder daraus gewonnene Erzeugnisse enthalten | 1 µg/kg | bezogen auf das im Handel erhältliche Erzeugnis |
 | Blausäure, einschliesslich in Blausäureglycosiden gebundene Blausäure | Aprikosenkerne | 20 mg/kg | unverarbeitet ganz, gerieben, gemahlen, geknackt oder gehackt, die für Konsumentinnen und Konsumenten bestimmt sind |
-| " | Leinsamen | 250 mg/kg | unverarbeitet ganz, gerieben, gemahlen, geknackt oder gehackt, ausgenommen Leinsamen, die für Konsumentinnen und Konsumenten bestimmt sind |
-| " | Leinsamen | 150 mg/kg | unverarbeitet ganz, gerieben, gemahlen, geknackt oder gehackt, die für Konsumentinnen und Konsumenten bestimmt sind |
+| " | Leinsamen | 250 mg/kg | unverarbeitet ganz, gerieben, gemahlen, geknackt oder gehackt, ausgenommen Leinsamen, die nicht für Konsumentinnen und Konsumenten bestimmt sind und ausgenommen Ölsaaten, die zum Zermahlen für die Erzeugung von raffiniertem Pflanzenöl bestimmt sind, sofern die restlichen gepressten Ölsaaten nicht als Lebensmittel in Verkehr gebracht werden. Werden die restlichen gepressten Ölsaaten als Lebensmittel in Verkehr gebracht, gilt der Höchstgehalt unter Berücksichtigung von Artikel 4 Absätze 1 und 2. |
+| " | " | 150 mg/kg | ganz, gerieben, gemahlen, geknackt oder gehackt, die für Konsumentinnen und Konsumenten bestimmt sind |
 | " | Mandeln | 35 mg/kg | unverarbeitet ganz, gerieben, gemahlen, geknackt oder gehackt, die für Konsumentinnen und Konsumenten bestimmt sind |
 | " | Maniok (Kassawawurzel) | 50 mg/kg | frisch, geschält |
 | " | Maniok-Mehl und Tapiokamehl | 10 mg/kg |  |
@@ -1017,6 +1101,12 @@ Anhang 9
 
 3 nd = nicht nachweisbar
 
+4 Für Delta-9-Tetrahydrocannabinol-Äquivalente (Δ<sup>9</sup>-THC-Äquivalente) beziehen sich die Höchstgehalte auf die Konzentrationsuntergrenzen, die auf Basis der Annahme berechnet werden, dass alle Werte unterhalb der Bestimmungsgrenze bei 0 liegen.
+
+5 Die Höchstgehalte beziehen sich auf die Summe aus Delta-9-Tetrahydrocannabinol (Δ<sup>9</sup>-THC) und Delta-9-Tetrahydrocannabinolsäure (Δ<sup>9</sup>-THCA), ausgedrückt als Δ<sup>9</sup>-THC. Auf den Gehalt an Δ<sup>9</sup>-THCA wird ein Faktor von 0,877 angewendet, und der Höchstgehalt bezieht sich auf die Summe aus Δ<sup>9</sup>-THC + 0,877 x Δ<sup>9</sup>-THCA (bei getrennter Ermittlung und Bestimmung von Δ<sup>9</sup>-THC und Δ<sup>9</sup>-THCA).
+
+6 Als aus Hanfsamen gewonnene/verarbeitete Erzeugnisse gelten ausschliesslich aus Hanfsamen gewonnene/verarbeitete Erzeugnisse.
+
 ## Teil B: Tabelle
 
 | 1 | 2 | 3 | 4 |
@@ -1069,22 +1159,16 @@ Anhang 9
 | " | Zwetschgenbrand | 1200 g/hl | " |
 | Nitrosamine, flüchtige | Bier | 0.5 µg/kg | Summe |
 | Weitere pflanzliche Inhaltsstoffe |  |  |  |
+| Delta-9-Tetrahydrocannabinol-Äquivalente (Δ<sup>9</sup>-THC-Äquivalente) | gemahlene Hanfsamen, (teilweise) entfettete Hanfsamen und andere aus Hanfsamen gewonnene/verarbeitete Erzeugnisse | 3 mg/kg | ausgenommen Hanfsamenöl |
+| " | Hanfsamen | 3 mg/kg |  |
+| " | Hanfsamenöl | 7,5 mg/kg |  |
 | Morphin | Mohnsamen | 30 mg/kg | berechnet als Base |
-| Tetrahydrocannabinol, Delta 9- | alkoholfreie Getränke | 200 µg/kg | Produkte mit Hanfbestandteilen; bezogen auf trinkfertige Zubereitung |
-| " | alkoholhaltige Getränke | 200 µg/kg | ausgenommen Spirituosen; Produkte mit Hanfbestandteilen |
-| " | Back- und Dauerbackwaren | 2 mg/kg | Produkte mit Hanfbestandteilen; bezogen auf Trockenmasse |
-| " | Hanfsamen | 10 mg/kg | bezogen auf Trockenmasse |
-| " | Hanfsamenöl | 20 mg/kg |  |
-| " | Kräuter- und Früchtetee | 200 µg/kg | Produkte mit Hanfbestandteilen; bezogen auf trinkfertige Zubereitung, 15 g Pflanzenteile pro kg Wasser, mit kochendem Wasser übergiessen und während 30 Minuten über 85 °C halten |
-| " | pflanzliche Lebensmittel | 1 mg/kg | übrige; Produkte mit Hanfbestandteilen; bezogen auf Trockenmasse |
-| " | Spirituosen | 5 mg/l | Produkte mit Hanfbestandteilen; bezogen auf reinen Alkohol |
-| " | Teigwaren | 2 mg/kg | Produkte mit Hanfbestandteilen; bezogen auf Trockenmasse |
 
 ## Teil C: Methoden
 
-1 Werden Lebensmittel zur Kontrolle des Gehalts an weiteren mikrobiellen Toxinen untersucht, so sind die Anforderungen gemäss Anhang III der Verordnung (EU) 2074/2005<sup>[^23]</sup> zu berücksichtigen.
+1 Werden Lebensmittel zur Kontrolle des Gehalts an weiteren mikrobiellen Toxinen untersucht, so sind die Anforderungen gemäss Anhang III der Verordnung (EU) 2074/2005<sup>[^24]</sup> zu berücksichtigen.
 
-2 Werden Lebensmittel zur Kontrolle des Gehalts an Kontaminanten aus der Herstellung von Gelatine und Kollagen untersucht, so gelten die Anforderungen gemäss dem Europäischen Arzneibuch *Pharmacopoea Europaea,* 10. Ausgabe (Ph. Eur. 10), vom November 2018<sup>[^24]</sup>.
+2 Werden Lebensmittel zur Kontrolle des Gehalts an Kontaminanten aus der Herstellung von Gelatine und Kollagen untersucht, so gelten die Anforderungen gemäss dem Europäischen Arzneibuch *Pharmacopoea Europaea,* 10. Ausgabe (Ph. Eur. 10), vom November 2018<sup>[^25]</sup>.
 
 Anhang 10
 
@@ -1202,7 +1286,7 @@ Anhang 11
 
 ## Teil B: Methoden
 
-Die Lebensmittel sind zur Kontrolle des Gehalts an Acrylamid nach den Anforderungen gemäss Anhang III der Verordnung (EU) 2017/2158[^25] zu untersuchen.
+Die Lebensmittel sind zur Kontrolle des Gehalts an Acrylamid nach den Anforderungen gemäss Anhang III der Verordnung (EU) 2017/2158[^26] zu untersuchen.
 
 [^1]: SR 817.02
 [^2]: Fassung gemäss Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2317).
@@ -1222,10 +1306,11 @@ Die Lebensmittel sind zur Kontrolle des Gehalts an Acrylamid nach den Anforderun
 [^16]: Fassung gemäss Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2317).
 [^17]: Eingefügt durch Ziff. I der V des BLV vom 12. März 2018 (AS 2018 1539). Fassung gemäss Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2317).
 [^18]: Eingefügt durch Ziff. I der V des EDI vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2023 847).
-[^19]: SR 817.021.23
+[^19]: Eingefügt durch Ziff. I der V des BLV vom 2. Juni 2025, in Kraft seit 1. Juli 2025 (AS 2025 391).
 [^20]: SR 817.021.23
 [^21]: SR 817.021.23
 [^22]: SR 817.021.23
-[^23]: Verordnung (EG) 2074/2005 der Kommission vom 5. Dezember 2005 zur Festlegung von Durchführungsvorschriften für bestimmte unter die Verordnung (EG) Nr. 853/2004 des Europäischen Parlaments und des Rates fallende Erzeugnisse und für die in den Verordnungen (EG) Nr. 854/2004 des Europäischen Parlaments und des Rates und (EG) Nr. 882/2004 des Europäischen Parlaments und des Rates vorgesehenen amtlichen Kontrollen, zur Abweichung von der Verordnung (EG) Nr. 852/2004 des Europäischen Parlaments und des Rates und zur Änderung der Verordnungen (EG) Nr. 853/2004 und (EG) Nr. 854/2004, ABl. L 338 vom 22.12.2005, S. 27, zuletzt geändert durch Durchführungsverordnung (EU) 2019/1139, ABl. L 180 vom 4.7.2019, S. 12.
-[^24]: Die Pharmacopoea Europaea wird im Original vom Europarat herausgegeben. Die französische Originalausgabe kann beim Bundesamt für Bauten und Logistik (BBL), Verkauf Bundespublikationen, 3003 Bern, http://www.bundespublikationen.admin.ch, zu den in der Gebührenverordnung Publikationen vom 19. Nov. 2014 (GebV-Publ; SR 172.041.11) vorgesehenen Bedingungen bezogen werden. Bis zur Herausgabe der deutschen Fassung können einzelne Texte in deutscher Sprache als Druckfahne bei der Abteilung Pharmakopöe des Schweizerischen Heilmittelinstituts (Swissmedic) bezogen werden.
-[^25]: Verordnung (EU) 2017/2158 der Kommission vom 20. November 2017 zur Festlegung von Minimierungsmassnahmen und Richtwerte für die Senkung des Acrylamidgehalts in Lebensmitteln, Fassung gemäss ABl. L 304 vom 21.11.2017, S. 24.
+[^23]: SR 817.021.23
+[^24]: Verordnung (EG) 2074/2005 der Kommission vom 5. Dezember 2005 zur Festlegung von Durchführungsvorschriften für bestimmte unter die Verordnung (EG) Nr. 853/2004 des Europäischen Parlaments und des Rates fallende Erzeugnisse und für die in den Verordnungen (EG) Nr. 854/2004 des Europäischen Parlaments und des Rates und (EG) Nr. 882/2004 des Europäischen Parlaments und des Rates vorgesehenen amtlichen Kontrollen, zur Abweichung von der Verordnung (EG) Nr. 852/2004 des Europäischen Parlaments und des Rates und zur Änderung der Verordnungen (EG) Nr. 853/2004 und (EG) Nr. 854/2004, ABl. L 338 vom 22.12.2005, S. 27, zuletzt geändert durch Durchführungsverordnung (EU) 2019/1139, ABl. L 180 vom 4.7.2019, S. 12.
+[^25]: Die Pharmacopoea Europaea wird im Original vom Europarat herausgegeben. Die französische Originalausgabe kann beim Bundesamt für Bauten und Logistik (BBL), Verkauf Bundespublikationen, 3003 Bern, http://www.bundespublikationen.admin.ch , zu den in der Gebührenverordnung Publikationen vom 19. Nov. 2014 (GebV-Publ; SR 172.041.11) vorgesehenen Bedingungen bezogen werden. Bis zur Herausgabe der deutschen Fassung können einzelne Texte in deutscher Sprache als Druckfahne bei der Abteilung Pharmakopöe des Schweizerischen Heilmittelinstituts (Swissmedic) bezogen werden.
+[^26]: Verordnung (EU) 2017/2158 der Kommission vom 20. November 2017 zur Festlegung von Minimierungsmassnahmen und Richtwerte für die Senkung des Acrylamidgehalts in Lebensmitteln, Fassung gemäss ABl. L 304 vom 21.11.2017, S. 24.

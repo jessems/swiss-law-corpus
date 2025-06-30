@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/156"
 title: "Ordinanza del DFI del 16 dicembre 2016 sui tenori massimi di contaminanti (Ordinanza sui contaminanti, OCont)"
 short: "OCont"
 lang: "it"
-version: "2024-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/156/20240201/it/xml/fedlex-data-admin-ch-eli-cc-2017-156-20240201-it-xml-3.xml"
+version: "2025-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/156/20250701/it/xml/fedlex-data-admin-ch-eli-cc-2017-156-20250701-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza del DFI <br>sui tenori massimi di contaminanti
 
 (Ordinanza sui contaminanti, OCont)
 
-del 16 dicembre 2016 (Stato 1° febbraio 2024)
+del 16 dicembre 2016 (Stato 1° luglio 2025)
 
 Il Dipartimento federale dell’interno (DFI),
 
@@ -156,6 +156,10 @@ Le derrate alimentari che non soddisfano i requisiti della presente ordinanza po
 
 <sup>2</sup> In deroga al capoverso 1, le derrate alimentari che non rispettano i tenori massimi di sostanze perfluoroalchiliche (PFAS) secondo l’allegato 8*a* possono essere importate e fabbricate secondo il diritto anteriore sino al 31 luglio 2024 ed essere consegnate ai consumatori fino a esaurimento delle scorte.
 
+###### Art. 8c[^19] Disposizione transitoria relativa alla modifica del 2 giugno 2025
+
+Le derrate alimentari non conformi alla modifica del 2 giugno 2025 possono ancora essere importate e fabbricate secondo il diritto anteriore sino al 30 giugno 2026 ed essere consegnate ai consumatori fino a esaurimento delle scorte.
+
 ###### Art. 9 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° maggio 2017.
@@ -172,7 +176,7 @@ Allegato 1
 
 2 In assenza di indicazioni sul tipo di coltivazione dell’insalata, si applica il tenore massimo più severo per il nitrato.
 
-3 Per la frutta, la verdura e i cereali si fa riferimento ai prodotti elencati nella rispettiva categoria come definiti nell’allegato 1 dell’ordinanza del DFI del 16 dicembre 2016[^19] concernente i livelli massimi per i residui di antiparassitari nei o sui prodotti di origine vegetale e animale (OAOVA). Il tenore massimo per la frutta non si applica alla frutta con guscio.
+3 Per la frutta, la verdura e i cereali si fa riferimento ai prodotti elencati nella rispettiva categoria come definiti nell’allegato 1 dell’ordinanza del DFI del 16 dicembre 2016[^20] concernente i livelli massimi per i residui di antiparassitari nei o sui prodotti di origine vegetale e animale (OAOVA). Il tenore massimo per la frutta non si applica alla frutta con guscio.
 
 ## Parte B: tabella
 
@@ -195,9 +199,10 @@ Allegato 1
 | " | alimenti per lattanti, alimenti di proseguimento e alimenti a fini medici speciali destinati a lattanti e bambini piccoli | 0,01 | riferito alla preparazione pronta al consumo |
 | " | cavolo riccio | 0,1 |  |
 | " | cucurbitacee | 0,1 |  |
+| " | fagioli (*Phaseolus vulgaris*) con baccello | 0,15 |  |
 | " | frutta | 0,05 |  |
 | " | ortaggi a foglia ed erbe fresche | 0,5 |  |
-| " | verdura | 0,05 | eccetto verdure a foglia ed erbe fresche, cavolo riccio e cucurbitacee |
+| " | verdura | 0,05 | eccetto verdure a foglia ed erbe fresche, cavolo riccio, cucurbitacee e fagioli (*Phaseolus vulgaris*) con baccello |
 | " | tè (*Camellia sinensis*) | 0,75 | essiccati |
 | " | tè di erbe e di frutti | 0,75 | essiccato |
 
@@ -213,7 +218,7 @@ Allegato 2
 
 2 I tenori massimi delle aflatossine si riferiscono alla parte commestibile delle arachidi e della frutta con guscio. Se le arachidi e la frutta con guscio sono analizzati interi, nel calcolo del tenore delle aflatossine si suppone che tutta la contaminazione sia nella parte commestibile, tranne nel caso delle noci del Brasile.
 
-3 Qualora i relativi prodotti derivati o di trasformazione siano derivati o trasformati esclusivamente o quasi esclusivamente a partire dalla frutta con guscio in questione, i tenori massimi delle aflatossine definiti per la corrispondente frutta con guscio si applicano anche ai prodotti derivati o di trasformazione. Negli altri casi, ai prodotti derivati o di trasformazione si applica l’articolo 4 capoversi 1–3.
+3 Nel caso di derrate alimentari costituite da frutta con guscio impiegata come unico ingrediente o nel caso di prodotti di trasformazione costituiti per almeno l’80 % dalla frutta con guscio in questione, i tenori massimi stabiliti per la frutta con guscio si applicano anche a tali prodotti. Negli altri casi si applica l’articolo 4 capoversi 1 e 2.
 
 4 Per gli alimenti a base di cereali e gli altri alimenti destinati ai lattanti e ai bambini piccoli, i tenori massimi si riferiscono alla materia secca.
 
@@ -239,7 +244,7 @@ In assenza di un’indicazione chiara attestante che la destinazione di utilizza
 
 Per le arachidi e gli altri semi oleosi da sottoporre a pressatura, sono ammesse eccezioni per quanto riguarda il rispetto dei tenori massimi definiti nella parte B per i prodotti da sottoporre a cernita o ad altro trattamento fisico prima del consumo umano o dell’utilizzazione quali ingredienti di derrate alimentari. In questo caso le partite devono recare un’etichettatura che ne specifichi chiaramente l’utilizzazione, compresa l’indicazione «prodotto da sottoporre a pressatura per la produzione di olio vegetale raffinato». Tale indicazione deve comparire sull’etichetta di ogni unità d’imballaggio quale sacco o cassa e sui documenti di accompagnamento. La destinazione finale deve essere un impianto di pressatura.
 
-10 Per la frutta, la verdura e i cereali si fa riferimento ai prodotti elencati nella rispettiva categoria secondo la definizione di cui all’allegato 1 OAOVA[^20]. Il tenore massimo per la frutta non si applica alla frutta con guscio.
+10 Per la frutta, la verdura e i cereali si fa riferimento ai prodotti elencati nella rispettiva categoria secondo la definizione di cui all’allegato 1 OAOVA[^21]. Il tenore massimo per la frutta non si applica alla frutta con guscio.
 
 11 Il tenore massimo degli alcaloidi della *Claviceps* spp. si riferisce al limite inferiore («lower bound») della somma dei seguenti dodici alcaloidi della *Claviceps* spp:
 
@@ -256,6 +261,14 @@ Per le arachidi e gli altri semi oleosi da sottoporre a pressatura, sono ammesse
 – ergotamina/ergotaminina.
 
 Nella somma del limite inferiore il contributo di ciascun epimero non quantificato è fissato a zero.
+
+12 Nel caso di derrate alimentari costituite da frutta secca impiegata come unico ingrediente o nel caso di prodotti di trasformazione costituiti per almeno l’80 % dalla frutta secca in questione, i tenori massimi stabiliti per la corrispondente frutta secca si applicano anche a tali prodotti. In tutti gli altri casi si applica l’articolo 4 capoversi 1 e 2.
+
+13 Per prodotti derivati da cereali non trasformati si intendono prodotti contenenti almeno l’80 % di prodotti a base di cereali.
+
+14 Nel caso di alimenti a base di cereali e altri alimenti destinati ai lattanti e ai bambini costituiti da cereali o prodotti a base di cereali, i prodotti derivati si riferiscono ai prodotti contenenti almeno l’80 % di tali prodotti a base di cereali.
+
+15 Per la somma delle tossine T-2 e HT-2, i tenori massimi si riferiscono ai limiti inferiori («lower bound»), che sono calcolati ipotizzando che tutti i valori inferiori al limite di quantificazione siano pari a zero.
 
 ## Parte B: tabella
 
@@ -300,20 +313,24 @@ Nella somma del limite inferiore il contributo di ciascun epimero non quantifica
 | Alcaloidi della *Claviceps* spp. | alimenti a base di cereali destinati ai lattanti e ai bambini piccoli | 20 µg/kg |  |
 | " | glutine di frumento | 400 µg/kg |  |
 | " | orzo, frumento, spelta e avena | 150 µg/kg | chicchi destinati ai consumatori |
-| " | prodotti di macinazione di orzo, frumento, spelta e avena | 100 µg/kg | con un tenore di ceneri < 900 mg/100 g, fino al 30.6.2024 |
+| " | prodotti di macinazione di frumento | 100 µg/kg | con un tenore di ceneri< 900 mg/100 g nella materia secca |
+| " | prodotti di macinazione di orzo, spelta e avena | 50 µg/kg | con un tenore di ceneri< 900 mg/100 g nella materia secca |
 | " | prodotti di macinazione di orzo, frumento, spelta e avena | 150 µg/kg | con un tenore di ceneri ≥ 900 mg/100 g |
 | " | prodotti di macinazione di segale | 500 µg/kg |  |
 | " | segale | 500 µg/kg | destinata ai consumatori |
-| Deossinivalenolo | alimenti a base di cereali e altri alimenti destinati ai lattanti e ai bambini piccoli | 200 µg/kg |  |
-| " | avena non trasformata | 1750 µg/kg |  |
-| " | cereali destinati al consumo umano diretto, farina di cereali, crusca e germi come prodotto finito commercializzato per il consumo umano diretto | 750 µg/kg | eccetto alimenti a base di cereali e gli altri alimenti destinati ai lattanti e ai bambini piccoli |
-| " | cereali non trasformati | 1250 µg/kg | eccetto grano duro, avena e mais |
-| " | farina e prodotti della molitura del mais ottenuti per soffiatura o tostatura | 1250 µg/kg | con una grandezza delle particelle ≤ 500 micrometri, non destinati al consumo umano diretto |
-| " | grano duro non trasformato | 1750 µg/kg |  |
-| " | mais non trasformato | 1750 µg/kg | eccetto mais non trasformato destinato alla molitura ad umido |
-| " | pane, compresi piccoli prodotti da forno, prodotti di pasticceria, biscotteria, merende a base di cereali e cereali da colazione | 500 µg/kg |  |
-| " | pasta | 750 µg/kg | secca, contenuto di acqua circa 12 % |
-| " | prodotti della molitura del mais sotto forma di semole, semolini e agglomerati in forma di pellet | 750 µg/kg | con una grandezza delle particelle > 500 micrometri, non destinati al consumo umano diretto |
+| Deossinivalenolo | alimenti a base di cereali e altri alimenti destinati ai lattanti e ai bambini | 150 µg/kg | eccetto prodotti a base di riso (prodotti di cui il riso o i prodotti trasformati a base di riso sono gli unici ingredienti cerealicoli) |
+|  | alimenti a fini medici speciali destinati specificamente ai lattanti e ai bambini | 150 µg/kg | eccetto prodotti a base di riso (prodotti di cui il riso o i prodotti trasformati a base di riso sono gli unici ingredienti cerealicoli) |
+| " | avena, non trasformata | 1750 µg/kg | compreso tegumento non commestibile |
+|  | cereali, non trasformati | 1000 µg/kg | eccetto grano duro non trasformato, mais non trasformato e avena non trasformata con tegumento non commestibile; eccetto mais non trasformato destinato alla molitura ad umido e riso |
+| " | cereali, popcorn di mais e popcorn destinati al consumo umano diretto | 750 µg/kg | eccetto riso |
+| " | grano duro, non trasformato | 1500 µg/kg |  |
+| " | mais, non trasformato | 1500 µg/kg | eccetto mais non trasformato destinato alla molitura ad umido |
+| " | pasta | 600 µg/kg | secca, contenuto di acqua circa 12 % |
+| " | polenta precotta pronta per il consumo | 250 µg/kg |  |
+| " | prodotti da forno, merende a base di cereali e cereali da colazione | 400 µg/kg | eccetto prodotti a base di riso (prodotti di cui il riso o i prodotti trasformati a base di riso sono gli unici ingredienti cerealicoli); compresi i piccoli prodotti da forno |
+| " | prodotti di macinazione di cereali | 600 µg/kg | eccetto prodotti di macinazione di mais e riso |
+| " | prodotti di macinazione di mais | 750 µg/kg | destinati al consumo umano diretto |
+| " | prodotti di macinazione di mais | 1000 µg/kg | non destinati al consumo umano diretto |
 | Fumonisine (somma di B<sub>1</sub> e B<sub>2</sub>) | cereali e altri alimenti a base di mais destinati ai lattanti e ai bambini piccoli | 200 µg/kg |  |
 | " | cereali da colazione e merende a base di mais | 800 µg/kg |  |
 | " | farina e prodotti della molitura del mais ottenuti per soffiatura o tostatura | 2000 µg/kg | con una grandezza delle particelle ≤ 500 micrometri, non destinati al consumo umano diretto |
@@ -363,16 +380,40 @@ Nella somma del limite inferiore il contributo di ciascun epimero non quantifica
 | " | succhi di frutta, succhi di frutta concentrati ricostituiti e nettari di frutta | 50 µg/kg |  |
 | " | succo di mela e prodotti contenenti mele allo stato solido, compresi composta e passato di mele, per lattanti e bambini piccoli | 10 µg/kg | etichettati e venduti come tali |
 | Sclerozi della *Claviceps* spp. | cereali | 0,2 g/kg | non trasformati; eccetto mais, riso e segale |
-| " | segale | 0,5 g/kg | non trasformata |
-| Zearalenone | alimenti a base di cereali e altri alimenti destinati ai lattanti e ai bambini piccoli | 20 µg/kg | eccetto alimenti a base di mais |
-| " | cereali e farina di cereali | 75 µg/kg | destinati al consumo umano diretto; compresi crusca e germi come prodotto finito commercializzato per il consumo umano diretto; eccetto mais destinato al consumo umano diretto, merende a base di mais e cereali da colazione a base di mais, alimenti a base di cereali (esclusi quelli a base di mais) e altri alimenti destinati ai lattanti e ai bambini piccoli, derrate alimentari trasformate a base di mais destinate ai lattanti e ai bambini piccoli, prodotti della molitura del mais sotto forma di semole, semolini o agglomerati in forma di pellet, nonché farina e prodotti della molitura del mais ottenuti per soffiatura o tostatura |
-| " | cereali non trasformati | 100 µg/kg | diversi dal mais |
+| " | segale | 0,2 g/kg | non trasformata |
+| Somma delle tossine T-2 e HT‑2 | alimenti a base di cereali e altri alimenti destinati ai lattanti e ai bambini | 10 μg/kg | eccetto prodotti a base di riso (prodotti di cui il riso o i prodotti trasformati a base di riso sono gli unici ingredienti cerealicoli) |
+| " | alimenti a fini medici speciali destinati specificamente ai lattanti e ai bambini | 10 μg/kg | eccetto prodotti a base di riso (prodotti di cui il riso o i prodotti trasformati a base di riso sono gli unici ingredienti cerealicoli) |
+|  | avena | 100 μg/kg | destinata al consumo umano diretto |
+| " | avena, non trasformata | 1250 μg/kg | compreso tegumento non commestibile |
+| " | cereali da colazione costituiti almeno per il 50 % di crusca di cereali, prodotti di macinazione di chicchi di avena, prodotti di macinazione di chicchi di mais, chicchi di avena integrale, chicchi di orzo, chicchi di mais o chicchi di frumento duro, e costituiti per meno del 40 % di prodotti di macinazione di chicchi di avena e chicchi di avena integrale | 50 μg/kg |  |
+| " | cereali da colazione costituiti almeno per il 50 % di crusca di cereali, prodotti di macinazione di chicchi di avena, prodotti di macinazione di chicchi di mais, chicchi di avena integrale, chicchi di orzo, chicchi di mais o chicchi di frumento duro, e costituiti almeno per il 40 % di prodotti di macinazione di chicchi di avena e chicchi di avena integrale | 75 μg/kg |  |
+| " | cereali, non trasformati | 50 μg/kg | eccetto orzo non trasformato da destinare alla maltazione e altro orzo, mais non trasformato, grano duro non trasformato e avena non trasformata con tegumento non commestibile; eccetto mais destinato alla molitura ad umido e riso |
+| " | crusca di cereali diversi dall’avena | 50 μg/kg |  |
+| " | fiocchi di avena | 100 μg/kg |  |
+| " | grano duro | 50 μg/kg | destinata al consumo umano diretto |
+| " | grano duro, non trasformato | 100 μg/kg |  |
+| " | mais | 50 μg/kg | destinata al consumo umano diretto |
+| " | mais, non trasformato | 100 μg/kg | eccetto mais non trasformato destinato alla molitura ad umido |
+| " | merende a base di cereali e cereali da colazione | 20 μg/kg | eccetto prodotti a base di riso (prodotti di cui il riso o i prodotti trasformati a base di riso sono gli unici ingredienti cerealicoli); eccetto fiocchi di avena, cereali da colazione costituiti almeno per il 50 % di crusca di cereali, prodotti di macinazione di chicchi di avena, prodotti di macinazione di chicchi di mais, chicchi di avena integrale, chicchi di orzo, chicchi di mais o chicchi di frumento duro, e costituiti per meno del 40 % o almeno per il 40 % di prodotti di macinazione di chicchi di avena e chicchi di avena integrale |
+| " | orzo | 50 μg/kg | destinata al consumo umano diretto |
+| " | orzo destinato alla maltazione, non trasformato | 200 μg/kg |  |
+| " | orzo, non trasformato | 150 μg/kg | altro |
+| " | pasta | 20 μg/kg | secca, contenuto di acqua circa 12 % |
+| " | prodotti a base di cereali | 20 μg/kg | destinati al consumo umano diretto; eccetto avena, orzo, mais e grano duro destinati al consumo umano diretto; eccetto riso |
+| " | prodotti da forno | 20 μg/kg | altri, eccetto prodotti da forno contenenti almeno il 75 % di prodotti di macinazione di avena ed eccetto prodotti a base di riso (prodotti di cui il riso o i prodotti trasformati a base di riso sono gli unici ingredienti cerealicoli) |
+| " | prodotti da forno contenenti almeno il 75 % di prodotti di macinazione di avena | 100 μg/kg | compresi piccoli prodotti da forno |
+| " | prodotti di macinazione di avena | 100 μg/kg | compresa crusca di avena |
+| " | prodotti di macinazione di cereali | 20 μg/kg | eccetto prodotti di macinazione di avena (compresa crusca di avena), crusca di cereali diversi dall’avena e prodotti di macinazione di mais; eccetto prodotti di macinazione di riso |
+| " | prodotti di macinazione di mais | 50 μg/kg |  |
+| Zearalenone | alimenti a base di cereali e altri alimenti destinati ai lattanti e ai bambini | 20 µg/kg | eccetto prodotti a base di riso (prodotti di cui il riso o i prodotti trasformati a base di riso sono gli unici ingredienti cerealicoli) |
+| " | cereali, crusca e germe, destinati al consumo umano diretto farina di cereali e semola | 75 µg/kg | eccetto mais destinato al consumo umano diretto, merende e cereali da colazione; eccetto prodotti della molitura del mais sotto forma di semole, semolini e agglomerati in forma di pellet ed eccetto altri alimenti destinati ai lattanti e ai bambini piccoli; eccetto riso e prodotti a base di riso (prodotti di cui il riso o i prodotti trasformati a base di riso sono gli unici ingredienti cerealicoli) |
+| " | cereali, non trasformati | 100 µg/kg | eccetto mais non trasformato e riso |
 | " | derrate alimentari trasformate a base di mais, destinate ai lattanti e ai bambini piccoli | 20 µg/kg |  |
 | " | farina e prodotti della molitura del mais ottenuti per soffiatura o tostatura | 300 µg/kg | con una grandezza delle particelle ≤ 500 micrometri, non destinati al consumo umano diretto |
-| " | mais, merende a base di mais e cereali da colazione a base di mais | 100 µg/kg | destinati al consumo umano diretto |
-| " | mais non trasformato | 350 µg/kg | eccetto mais non trasformato destinato alla molitura ad umido |
-| " | olio di mais | 400 µg/kg | raffinato |
-| " | pane, prodotti della pasticceria, biscotteria, merende a base di cereali e cereali da colazione | 50 µg/kg | eccetto merende a base di mais e cereali da colazione a base di mais; compresi piccoli prodotti da forno |
+| " | mais destinato al consumo umano diretto, merende a base di mais e cereali da colazione a base di mais | 100 µg/kg |  |
+| " | mais, non trasformato | 350 µg/kg | eccetto mais non trasformato destinato alla molitura ad umido |
+| " | olio di mais | 400 µg/kg | Raffinato |
+| " | pane, prodotti della pasticceria, biscotteria, merende a base di cereali e cereali da colazione | 50 µg/kg | eccetto merende a base di mais e cereali da colazione a base di mais; eccetto prodotti a base di riso (prodotti di cui il riso o i prodotti trasformati a base di riso sono gli unici ingredienti cerealicoli); compresi i piccoli prodotti da forno |
 | " | prodotti della molitura del mais sotto forma di semole, semolini e agglomerati in forma di pellet | 200 µg/kg | con una grandezza delle particelle > 500 micrometri, non destinati al consumo umano diretto |
 
 Allegato 3
@@ -397,31 +438,43 @@ Allegato 3
 
 7 I tenori massimi per i cereali si applicano ai chicchi.
 
-8 Per la frutta, la verdura e i cereali si fa riferimento ai prodotti elencati nella rispettiva categoria secondo la definizione di cui all’allegato 1 OAOVA[^21]. Il tenore massimo per la frutta non si applica alla frutta con guscio.
+8 Per la frutta, la verdura e i cereali si fa riferimento ai prodotti elencati nella rispettiva categoria secondo la definizione di cui all’allegato 1 OAOVA[^22]. Il tenore massimo per la frutta non si applica alla frutta con guscio.
+
+9 Il tenore massimo per la frutta con guscio non si applica alla frutta con guscio destinata alla pressatura e alla raffinazione di olio, purché la frutta con guscio pressata restante non sia immessa sul mercato come derrata alimentare. Nel caso in cui la frutta con guscio pressata restante sia immessa sul mercato come derrata alimentare, si applica il tenore massimo, tenendo conto dell’articolo 4 capoversi 1 e 2.
+
+10 Il tenore massimo per i semi oleosi non si applica ai semi oleosi destinati alla pressatura e alla raffinazione di olio, purché i semi oleosi pressati restanti non siano immessi sul mercato come derrate alimentari. Nel caso in cui i semi oleosi pressati restanti siano immessi sul mercato come derrate alimentari, si applica il tenore massimo, tenendo conto dell’articolo 4 capoversi 1 e 2.
+
+11 Per le alghe marine secche, il tenore massimo si applica al prodotto come immesso sul mercato. Per le alghe marine fresche, il tenore massimo si applica dopo il lavaggio e la separazione della parte commestibile. Per le alghe marine fresche, il tenore massimo si applica sulla base della materia secca.
 
 ## Parte B: tabella
 
 | 1 | 2 | 3 | 4 |
 |---|---|---|---|
 | Sostanza | Derrata alimentare | Tenore massimo<br>(mg/kg) | Osservazioni |
-| Arsenico (inorganico) | alga bruna *Sargassum fusiforme* (*Hizikia fusiformis*) | 35 | riferito alla materia secca |
+| Arsenico (inorganico) | alga bruna *Sargassum fusiforme (Hizikia fusiformis)* | 35 | riferito alla materia secca |
+| " | alimenti destinati ai lattanti e ai bambini piccoli | 0,02 |  |
+| " | alimenti per lattanti, alimenti di proseguimento e alimenti a fini medici speciali destinati a lattanti e bambini piccoli | 0,02 | in polvere |
+| " | alimenti per lattanti, alimenti di proseguimento e alimenti a fini medici speciali destinati a lattanti e bambini piccoli | 0,01 | liquido |
 | " | bevande senz’alcool | 0,1 | altre |
-| " | biscotti di riso, gallette di riso, cracker di riso e torte di riso | 0,3 |  |
+| " | bevande senz’alcool a base di riso | 0,03 |  |
+| " | biscotti di riso, gallette di riso, cracker di riso, fiocchi di riso, riso soffiato da colazione e torte di riso e | 0,3 |  |
 | " | collagene | 1 |  |
+| " | farina di riso | 0,25 |  |
 | " | gelatina | 1 |  |
 | " | grassi e oli commestibili | 0,1 |  |
 | " | margarine | 0,1 |  |
 | " | minarina | 0,1 |  |
 | " | riso destinato alla produzione di alimenti per lattanti e bambini piccoli | 0,1 |  |
-| " | riso lavorato non parboiled (riso brillato o bianco) | 0,2 |  |
+| " | riso lavorato non parboiled (riso brillato o bianco) | 0,15 |  |
 | " | riso parboiled o riso semigreggio | 0,25 |  |
-| " | sale commestibile | 1 |  |
 | " | sidro senz’alcool | 0,2 |  |
-| " | succhi di frutta, succhi di frutta diluiti, nettari di frutta e sciroppi di frutta | 0,2 |  |
+| " | succhi di frutta, succhi di frutta concentrati ricostituiti e nettari di frutta | 0,02 |  |
 | " | vermut e bitter senz’alcool | 0,2 |  |
 | " | vino | 0,2 |  |
+| Arsenico totale (somma di As<sup>(III)</sup> e As<sup>(V)</sup>) | sale commestibile | 0,5 |  |
 | Cadmio | aceto di fermentazione e acido acetico commestibile | 0,02 |  |
 |  | aglio | 0,05 |  |
+| " | *Agaricus bisporus* | 0,05 |  |
 | " | agrumi | 0,02 |  |
 | " | alimenti a base di cereali e altri alimenti destinati ai lattanti e ai bambini piccoli | 0,04 |  |
 | " | alimenti per lattanti e alimenti di proseguimento a base di proteine o di idrolizzati proteici di latte vaccino | 0,01 | in polvere |
@@ -446,6 +499,7 @@ Allegato 3
 | " | cioccolato contenente ≥ 30 % e < 50 % di sostanza secca di cacao totale | 0,3 |  |
 | " | cioccolato contenente ≥ 50 % e < 70 % di sostanza secca di cacao totale | 0,8 |  |
 | " | cioccolato contenente ≥ 70 % di sostanza secca di cacao totale | 0,9 |  |
+| " | ciperi dolci | 0,1 |  |
 | " | collagene | 0,5 |  |
 | " | crostacei | 0,5 | muscolo delle appendici e dell’addome |
 | " | erbe fresche | 0,2 |  |
@@ -455,9 +509,8 @@ Allegato 3
 | " | frutta a granelli | 0,02 |  |
 | " | frutta a nocciolo | 0,02 |  |
 | " | frutta con guscio | 0,2 | eccetto i pinoli |
-| " | funghi coltivati | 0,05 | eccetto fungo ostrica e shiitake |
+| " | funghi coltivati | 0,15 | altre |
 | " | funghi selvatici | 0,5 |  |
-| " | fungo ostrica | 0,15 |  |
 | " | gelatina | 0,5 |  |
 | " | germi di frumento | 0,2 |  |
 | " | glutine di frumento | 0,15 |  |
@@ -480,7 +533,7 @@ Allegato 3
 | " | ortaggi a bulbo | 0,03 | eccetto aglio |
 | " | ortaggi a frutto | 0,02 | eccetto le melanzane |
 | " | ortaggi a radice e tubero tropici | 0,05 |  |
-| " | ortaggi a radice e tubero | 0,1 | eccetto sedano rapa, rafano, pastinache, radici di prezzemolo, barbabietola rossa, ramolaccio, salsefrica, rapa, ortaggi a radice e tubero tropici |
+| " | ortaggi a radice e tubero | 0,1 | eccetto sedano rapa, rafano, pastinache, radici di prezzemolo, barbabietola rossa, ramolaccio, salsefrica, rapa, ortaggi a radice e tubero tropici e ciperi dolci |
 | " | orzo | 0,05 |  |
 | " | papaie | 0,02 |  |
 | " | pastinache | 0,2 |  |
@@ -506,14 +559,13 @@ Allegato 3
 | " | semi di senape | 0,3 |  |
 | " | semi di soia | 0,2 |  |
 | " | semi oleosi | 0,1 | eccetto arachidi, semi di lino, semi di papavero, semi di colza, semi di senape, semi di soia e semi di girasole |
-| " | shiitake | 0,15 |  |
 | " | spinaci e simili (foglie) | 0,2 |  |
 | " | verdure a gambo | 0,03 | eccetto porri e sedano |
 | " | verdure a foglia | 0,1 | eccetto erbe fresche, piantine di senape, spinaci e simili (foglie) |
 | Cromo | collagene | 10 |  |
 | " | gelatina | 10 |  |
 | Mercurio | alimenti per sportivi con un tenore definito di vitamine e sali minerali o <br>altre sostanze rilevanti per sportivi | 0,1 | eccetto le bevande |
-| " | cefalopodi | 0,3 |  |
+|  | cefalopodi | 0,3 | senza visceri |
 | " | crostacei | 0,5 | il tenore massimo si applica al muscolo delle appendici e dell’addome |
 | " | gasteropodi marini | 0,3 |  |
 | " | granchi e crostacei analoghi *(Brachyura* e *Anomura)* | 0,5 | il tenore massimo si applica al muscolo delle appendici |
@@ -523,6 +575,34 @@ Allegato 3
 | " | prodotti della pesca e muscolo di pesce | 0,5 | altri |
 | " | sale commestibile | 0,1 |  |
 | " | tutti i prodotti di origine vegetale e animale di cui all’allegato 1 OAOVA |  | si applicano i tenori massimi per i composti di mercurio secondo l’allegato 2 OAOVA. |
+| Nichel | alga wakame *(Undaria pinnatifida)* | 40 |  |
+| " | alghe marine | 30 | eccetto alga wakame (*Undaria pinnatifida)* |
+| " | alimenti a base di cereali destinati ai lattanti e ai bambini piccoli | 3 |  |
+| " | alimenti destinati ai lattanti e ai bambini piccoli | 0,5 | eccetto succhi di frutta, nettari di frutta e succhi di verdura destinati all’alimentazione per lattanti e bambini piccoli |
+| " | alimenti per lattanti, alimenti di proseguimento e alimenti a fini medici speciali destinati a lattanti e bambini piccoli | 0,25 | in polvere |
+| " | " | 0,1 | liquido |
+| " | arachidi (semi oleosi) | 12 |  |
+| " | cacao in polvere e cacao magro in polvere | 15 | destinati al consumo diretto o a essere utilizzati come ingrediente nel cacao zuccherato in polvere o cioccolato in polvere (bevande al cacao in polvere) |
+| " | castagne, noci comuni, noci del Brasile, noci di anacardi e pinoli | 10 |  |
+| " | cavoli | 0,5 | riferito al peso fresco |
+| " | cioccolato (cioccolato al latte) contenente < 30 % di sostanza secca di cacao totale | 2,5 |  |
+| " | cioccolato contenente ≥ 30 % di sostanza secca di cacao totale | 7 |  |
+|  | erbe fresche | 1,2 | riferito al peso fresco |
+| " | fagioli secchi e lupini secchi/semi di lupini | 12 |  |
+| " | frutta con guscio | 3,5 | eccetto castagne, pinoli, noci comuni, noci del Brasile e noci di anacardi |
+| " | legumi | 4 | eccetto fagioli secchi e lupini secchi/semi di lupini |
+| " | leguminose | 1 | eccetto semi di soia/edamame (Glycine max) |
+| " | ortaggi a bulbo | 0,9 | riferito al peso fresco |
+| " | ortaggi a frutto | 0,4 | riferito al peso fresco |
+| " | ortaggi a radice e tubero | 0,9 | riferito al peso fresco |
+| " | semi di girasole (semi oleosi) | 8 |  |
+| " | semi di soia (semi oleosi) | 15 |  |
+| " | semi di soia/edamame (*Glycine max*) | 6 |  |
+|  | succhi di frutta e nettari di frutta contenenti succhi e nettari derivanti da frutti della passione, frutti del cacao, piccoli frutti, bacche e acqua di cocco | 1 | compresi succhi di frutta, nettari di frutta e succhi di verdura destinati all’alimentazione |
+|  | succhi di frutta, nettari di frutta e succhi di verdura | 0,25 | eccetto succhi di frutta e nettari di frutta contenenti succhi e nettari derivanti da frutti della passione, frutti del cacao, piccoli frutti, bacche e acqua di cocco; compresi succhi di frutta, nettari di frutta e succhi di verdura destinati all’alimentazione |
+| " | " | 0,4 | in polvere, a base di isolati proteici della soia, soli o mescolati a proteine di latte vaccino |
+| " | verdure a foglia | 0,5 | eccetto erbe fresche, riferito al peso fresco |
+| " | verdure a gambo | 0,4 | riferito al peso fresco |
 | Piombo | aceto di fermentazione | 0,2 |  |
 | " | alimenti a base di cereali e altri alimenti destinati ai lattanti e ai bambini | 0,02 | eccetto le bevande |
 | " | alimenti a fini medici speciali destinati specificamente ai lattanti e ai bambini | 0,02 | commercializzati in polvere |
@@ -617,8 +697,8 @@ Allegato 4
 | " | " | 6 | in forma liquida; espressi in glicidolo |
 | " | oli e grassi vegetali, oli di pesce e oli di altri organismi marini destinati al consumatore o all’uso come ingredienti in derrate alimentari | 1000 | eccetto oli e grassi vegetali, oli di pesce e oli di altri organismi marini destinati alla fabbricazione di alimenti a base di cereali e altri alimenti per lattanti e bambini piccoli; espressi in glicidolo |
 | " | oli e grassi vegetali, oli di pesce e oli di altri organismi marini destinati alla fabbricazione di alimenti a base di cereali e altri alimenti per lattanti e bambini piccoli | 500 | espressi in glicidolo |
-| Somma di 3‑monocloropropandiolo (3‑MCPD) e relativi esteri degli acidi grassi | alimenti per lattanti, alimenti di proseguimento e alimenti a fini medici speciali destinati a lattanti e bambini piccoli | 125 | in polvere; espressi come 3‑MCPD |
-| " | " | 15 | in forma liquida; espressi come 3‑MCPD |
+| Somma di 3‑monocloropropandiolo (3‑MCPD) e relativi esteri degli acidi grassi | alimenti per lattanti, alimenti di proseguimento e alimenti a fini medici speciali destinati a lattanti e bambini piccoli | 80 | in polvere; espressi come 3-MCPD |
+| " | " | 12 | in forma liquida; espressi come 3-MCPD |
 | " | grassi e oli commestibili di cocco, mais, colza, girasole, semi di soia, palmisti e oli di oliva (composti da oli di oliva raffinati e oli di oliva vergini) | 1 250 | eccetto oli di oliva vergini, oli e grassi vegetali destinati alla fabbricazione di alimenti a base di cereali e altri alimenti per lattanti e bambini piccoli; destinati al consumo umano diretto o all’impiego quali ingredienti di derrate alimentari; espressi come 3‑MCPD; il tenore massimo si applica solo alle miscele di questi grassi e oli se la loro composizione è un segreto aziendale e il titolare della merce non lo conosce e non può scoprirlo |
 | " | grassi e oli commestibili di altre piante (compresi oli di sansa d’oliva), oli di pesce e oli di altri organismi marini | 2 500 | eccetto oli e grassi vegetali, oli di pesce e oli di altri organismi marini destinati alla fabbricazione di alimenti a base di cereali e altri alimenti per lattanti e bambini piccoli; destinati al consumo umano diretto o all’impiego quali ingredienti di derrate alimentari; espressi come 3‑MCPD; il tenore massimo si applica solo alle miscele di questi grassi e oli se la loro composizione è un segreto aziendale e il titolare della merce non lo conosce e non può scoprirlo |
 | " | oli e grassi vegetali, oli di pesce e oli di altri organismi marini destinati alla fabbricazione di alimenti a base di cereali e altri alimenti per lattanti e bambini piccoli | 750 | Se il prodotto è una miscela di diversi oli o grassi di origine botanica identica o diversa, il tenore massimo si applica alla miscela; gli oli e i grassi usati come ingredienti per la miscela devono rispettare il tenore massimo stabilito per l’olio e il grasso; espressi come 3‑MCPD |
@@ -641,9 +721,9 @@ Allegato 5
 
 4 Per il fegato di pesce in scatola il tenore massimo si applica all’intero contenuto commestibile della scatola.
 
-5 I tenori massimi espressi in rapporto al grasso non si applicano alle derrate alimentari contenenti < 2 % di grassi. Per le derrate alimentari che contengono meno del 2 % di grassi, il tenore massimo applicabile è il tenore in funzione del prodotto corrispondente al tenore in funzione del prodotto per una derrata alimentare contenente 2 % di grassi, calcolato a partire dal tenore massimo fissato in rapporto al grasso, secondo la seguente formula:
+5 Per quanto concerne la carne e i prodotti a base di carne, il latte crudo e i prodotti lattiero caseari nonché le uova e gli ovoprodotti, i tenori massimi espressi in rapporto al grasso non si applicano alle derrate alimentari contenenti meno del 2 % di grassi. Per le derrate alimentari contenenti meno del 2 % di grassi, il tenore massimo applicabile è il tenore in funzione del prodotto. Questo tenore massimo è calcolato secondo la seguente formula:
 
-- Tenore massimo espresso in funzione del prodotto per le derrate alimentari contenenti meno del 2 % di grassi = tenore massimo espresso in rapporto al grasso per queste derrate alimentari × 0,02.
+- tenore massimo espresso in funzione del prodotto per gli alimenti contenenti meno del 2 % di grassi = tenore massimo espresso in rapporto al grasso (per queste derrate alimentari) × 0,02
 
 6 I tenori massimi sono fissati per i seguenti parametri:
 
@@ -672,9 +752,9 @@ Allegato 5
 | " | carne e prodotti a base di carne di selvaggina da penna | 2 pg/g | eccetto frattaglie; riferito al grasso |
 | " | carne e prodotti a base di carne di coniglio | 1 pg/g | eccetto frattaglie; riferito al grasso |
 | " | carne e prodotti a base di carne di equini | 5 pg/g | eccetto frattaglie; riferito al grasso |
-| " | carne e prodotti a base di carne di cervo | 3 pg/g | eccetto frattaglie; riferito al grasso |
-| " | carne e prodotti a base di carne di cinghiale (*Sus scrofa*) | 5 pg/g | eccetto frattaglie; riferito al grasso |
+| " | carne e prodotti di carne a base di cervidi | 3,0 pg/g | eccetto frattaglie; riferito al grasso |
 | " | carne suina e prodotti a base di carne suina | 1 pg/g | eccetto frattaglie; riferito al grasso |
+| " | carne e prodotti a base di carne di cinghiale (*Sus scrofa*) | 5 pg/g | eccetto frattaglie; riferito al grasso |
 | " | derrate alimentari destinate ai lattanti e ai bambini piccoli | 0,1 pg/g | riferito al peso fresco |
 | " | fegato di bovini, caprini, pollame, suini ed equini e prodotti derivati | 0,3 pg/g | riferito al peso fresco |
 | " | fegato di ovini e prodotti derivati | 1,25 pg/g | riferito al peso fresco |
@@ -694,8 +774,8 @@ Allegato 5
 | Somma di diossine e dl-PCB (OMS-PCDD/ F-PCB-TEQ) | carne e prodotti a base di carne di bovini, ovini e caprini | 4 pg/g | eccetto frattaglie; riferito al grasso |
 | " | carne e prodotti a base di carne di coniglio | 1,5 pg/g | eccetto frattaglie; riferito al grasso |
 | " | carne e prodotti a base di carne di equini | 10 pg/g | eccetto frattaglie; riferito al grasso |
-| " | carne e prodotti a base di carne di cervo | 7,5 pg/g | eccetto frattaglie; riferito al grasso |
 | " | carne e prodotti a base di carne di cinghiale (*Sus scrofa*) | 10 pg/g | eccetto frattaglie; riferito al grasso |
+| " | carne e prodotti di carne a base di cervidi | 7.5 pg/g | eccetto frattaglie; riferito al grasso |
 | " | carne di pollame e prodotti a base di carne di <br>pollame | 3 pg/g | eccetto frattaglie; riferito al grasso |
 | " | carne e prodotti a base di carne di selvaggina da penna | 4 pg/g | eccetto frattaglie; riferito al grasso |
 | " | carne suina e prodotti a base di carne suina | 1,25 pg/g | eccetto frattaglie; riferito al grasso |
@@ -761,11 +841,13 @@ Allegato 6
 | Sostanza | Derrata alimentare | Tenore massimo<br>(µg/kg) | Osservazioni |
 | Benzo(a)pirene | alimenti a base di cereali e altri alimenti destinati ai lattanti e ai bambini piccoli | 1 |  |
 | " | alimenti di origine vegetale in polvere per la preparazione di bevande | 10 | eccetto fave di cacao e fibra di cacao e prodotti da esse derivati |
-| " | alimenti dietetici a fini medici speciali destinati specificamente ai lattanti | 1 |  |
-| " | alimenti per lattanti e alimenti di proseguimento | 1 | compresi latte per lattanti e latte di proseguimento |
+| " | alimenti dietetici a fini medici speciali destinati specificamente ai lattanti | 1 | in polvere |
+|  | " | 1 | liquido |
+|  | alimenti per lattanti e alimenti di proseguimento | 1 | in polvere |
+|  | " | 1 | liquido |
 | " | carne e prodotti a base di carne | 5 | trattati termicamente; per la vendita al consumatore |
 | " | " | 2 | affumicati |
-| Benzo(a)pirene | chips di banana | 2 |  |
+| " | chips di banana | 2 |  |
 | " | crostacei | 2 | affumicati; il tenore massimo si applica al muscolo delle appendici e dell’addome |
 | " | erbe aromatiche | 10 | essiccate |
 | " | fibra di cacao e prodotti derivati dalla fibra di cacao, destinati a essere utilizzati come ingredienti di derrate alimentari | 3 |  |
@@ -781,8 +863,10 @@ Allegato 6
 | " | spratti (*Sprattus sprattus*) | 5 | compresi spratti in scatola; affumicati |
 | Somma di benzo(a)pirene, benzo(a)antracene, benzo(b)fluorantene e crisene | alimenti a base di cereali e altri alimenti destinati ai lattanti e ai bambini piccoli | 1 |  |
 | " | alimenti di origine vegetale in polvere per la preparazione di bevande | 50 | eccetto fave di cacao e fibra di cacao e prodotti da esse derivati |
-| " | alimenti dietetici a fini medici speciali destinati specificamente ai lattanti | 1 |  |
-| " | alimenti per lattanti e alimenti di proseguimento | 1 | compresi latte per lattanti e latte di proseguimento |
+|  | alimenti dietetici a fini medici speciali destinati specificamente ai lattanti | 1 | in polvere |
+|  | " | 1 | liquido |
+|  | alimenti per lattanti e alimenti di proseguimento | 1 | in polvere; compresi latte per lattanti e latte di proseguimento |
+|  | " | 1 | liquido; compresi latte per lattanti e latte di proseguimento |
 | " | carne e prodotti a base di carne | 30 | trattati termicamente; per la vendita al consumatore finale |
 | " | " | 12 | affumicati |
 | " | chips di banana | 20 |  |
@@ -870,9 +954,11 @@ Allegato 8
 
 3 I tenori massimi per gli alcaloidi oppiacei si riferiscono alla somma di morfina e codeina, dove al tenore di codeina è applicato un fattore di 0,2. Il tenore massimo si riferisce pertanto alla somma di morfina + 0,2 × codeina.
 
-4 Per la frutta, la verdura e i cereali si fa riferimento ai prodotti elencati nella rispettiva categoria secondo la definizione di cui all’allegato 1 OAOVA[^22]. Il tenore massimo per la frutta non si applica alla frutta a guscio.
+4 Per la frutta, la verdura e i cereali si fa riferimento ai prodotti elencati nella rispettiva categoria secondo la definizione di cui all’allegato 1 OAOVA[^23]. Il tenore massimo per la frutta non si applica alla frutta a guscio.
 
-5 Il tenore massimo per l’acido cianidrico, compreso l’acido cianidrico combinato con glicosidi cianogenetici, non si applica ai semi di lino non trasformati interi, macinati, moliti, frantumati o tritati e alle mandorle amare non trasformate intere, macinate, molite, frantumate o tritate destinate al consumatore in piccole quantità laddove vi è l’avvertenza «Da consumarsi previa cottura. Non consumare crudi!». I semi di lino non trasformati interi, macinati, moliti, frantumati o tritati che presentano l’avvertenza devono rispettare il tenore massimo di 250 mg/kg di acido cianidrico.
+5 Il tenore massimo per l’acido cianidrico, compreso l’acido cianidrico combinato con glicosidi cianogenetici, non si applica ai semi di lino non trasformati interi, macinati, moliti, frantumati o tritati e alle mandorle amare non trasformate intere, macinate, molite, frantumate o tritate destinate al consumatore in piccole quantità laddove vi è l’avvertenza «Da consumarsi previa cottura. Non consumare crudi!». I semi di lino interi, macinati, moliti, frantumati o tritati che presentano l’avvertenza devono rispettare il tenore massimo di 250 mg/kg di acido cianidrico.
+
+6 Nel caso di alimenti a base di cereali e altri alimenti destinati ai lattanti e ai bambini costituiti da cereali o prodotti a base di cereali, i prodotti derivati si riferiscono ai prodotti contenenti almeno l’80 % di tali prodotti a base di cereali.
 
 ## Parte B: tabella
 
@@ -884,8 +970,8 @@ Allegato 8
 | " | mandorle | 35 mg/kg | non trasformate intere, macinate, molite, frantumate o tritate destinate al consumatore |
 | " | radice di manioca | 50 mg/kg | fresca, pelata |
 | " | semi di albicocca | 20 mg/kg | non trasformati interi, macinati, moliti, frantumati o tritati destinati al consumatore |
-| " | semi di lino | 250 mg/kg | non trasformati interi, macinati, moliti, frantumati o tritati, eccetto i semi di lino destinati al consumatore |
-| " | semi di lino | 150 mg/kg | non trasformati interi, macinati, moliti, frantumati o tritati destinati al consumatore |
+| " | semi di lino | 250 mg/kg | non trasformati interi, macinati, moliti, frantumati o tritati, eccetto i semi di lino destinati al consumatore ed eccetto semi oleosi da sottoporre a pressatura per la produzione di oli vegetali raffinati, purché i semi oleosi pressati restanti non siano immessi sul mercato come alimenti. Nel caso in cui i semi oleosi pressati restanti siano immessi sul mercato come derrate alimentari, si applica il tenore massimo, tenendo conto dell’articolo 4 capoversi 1 e 2. |
+| " | " | 150 mg/kg | interi, macinati, moliti, frantumati o tritati, destinati ai consumatori |
 | Acido erucico | oli e grassi vegetali | 20 g/kg | eccetto olio di camelina, olio di senape e olio di borragine; destinati al consumo umano diretto o all’impiego quali ingredienti di derrate alimentari; il tenore massimo si riferisce al tenore di acido erucico, calcolato sul tenore totale di acidi grassi nella componente lipidica degli alimenti |
 | " | olio di camelina, olio di senape e olio di borragine | 50 g/kg | se autorizzato dall’autorità competente, il tenore massimo non si applica all’olio di senape prodotto e consumato a livello locale; il tenore massimo si riferisce al tenore di acido erucico, calcolato sul tenore totale di acidi grassi nella componente lipidica degli alimenti |
 | " | senape | 35 g/kg | il tenore massimo si riferisce al tenore di acido erucico; calcolato sul tenore totale di acidi grassi nella componente lipidica degli alimenti |
@@ -1017,6 +1103,12 @@ Allegato 9
 
 3 nr = non reperibile
 
+4 Per gli equivalenti di delta-9-tetraidrocannabinolo (Δ<sup>9</sup>-THC), i tenori massimi si riferiscono alle concentrazioni dei limiti inferiori («lower bound»), che sono calcolate ipotizzando che tutti i valori inferiori al limite di quantificazione siano pari a zero.
+
+5 I tenori massimi si riferiscono alla somma del delta-9-tetraidrocannabinolo (Δ<sup>9</sup>-THC) e dell’acido delta-9-tetraidrocannabinolico (Δ<sup>9</sup>-THCA), espressa in Δ<sup>9</sup>-THC. Un fattore di 0,877 è applicato al tenore di Δ<sup>9</sup>-THCA e il tenore massimo si riferisce alla somma di Δ<sup>9</sup>-THC + 0,877 x Δ<sup>9</sup>-THCA (nel caso di una determinazione e quantificazione separate di Δ<sup>9</sup>-THC e Δ<sup>9</sup>-THCA).
+
+6 I prodotti derivati/trasformati dai semi di canapa sono prodotti derivati/trasformati esclusivamente dai semi di canapa.
+
 ## Parte B: tabella
 
 | 1 | 2 | 3 | 4 |
@@ -1069,22 +1161,24 @@ Allegato 9
 | " | vodka | 10 g/hl | " |
 | Nitrosamine volatili | birra | 0,5 µg/kg | somma |
 | Altre sostanze vegetali |  |  |  |
+| Equivalenti di delta‑9‑tetraidrocannabinolo (Δ<sup>9</sup>-THC) | olio di semi di canapa | 7,5 mg/kg |  |
+| " | semi di canapa macinati, semi di canapa (parzialmente) disoleati e altri prodotti derivati/trasformati dai semi di canapa | 3 mg/kg | eccetto olio di semi di canapa |
+|  | semi di canapa | 3 mg/kg |  |
+| " | paste alimentari | 2 mg/kg | prodotti con ingredienti di canapa; riferito alla sostanza secca |
+| " | semi di canapa | 10 mg/kg | riferito alla massa secca |
+| " | tè di erbe e di frutti | 200 µg/kg | prodotti con ingredienti di canapa; riferito alla preparazione pronta al consumo, 15 g di parti di pianta per kg d’acqua, aspergere con acqua bollente e mantenere a una temperatura di 85 °C per 30 minuti |
 | Morfina | semi di papavero | 30 mg/kg | calcolato come base |
 | Tetraidrocannabinolo, Delta 9- | articoli di panetteria e di biscotteria | 2 mg/kg | prodotti con ingredienti di canapa; riferito alla sostanza secca |
 | " | bevande alcoliche | 200 µg/kg | eccetto bevande spiritose; prodotti con ingredienti di canapa |
 | " | bevande senz’alcool | 200 µg/kg | prodotti con ingredienti di canapa; riferito alla preparazione pronta al consumo |
 | " | bevande spiritose | 5 mg/kg | prodotti con ingredienti di canapa; riferito all’alcool puro |
 | " | derrate alimentari vegetali | 1 mg/kg | altre; prodotti con ingredienti di canapa; riferito alla sostanza secca |
-| Tetraidrocannabinolo, Delta 9- | olio di semi di canapa | 20 mg/kg |  |
-| " | paste alimentari | 2 mg/kg | prodotti con ingredienti di canapa; riferito alla sostanza secca |
-| " | semi di canapa | 10 mg/kg | riferito alla massa secca |
-| " | tè di erbe e di frutti | 200 µg/kg | prodotti con ingredienti di canapa; riferito alla preparazione pronta al consumo, 15 g di parti di pianta per kg d’acqua, aspergere con acqua bollente e mantenere a una temperatura di 85 °C per 30 minuti |
 
 ## Parte C: metodi
 
-1 Se sono esaminate derrate alimentari per controllarne il tenore di ulteriori tossine microbiche, devono essere considerati i requisiti di cui all’allegato III del regolamento (UE) 2074/2005<sup>[^23]</sup>.
+1 Se sono esaminate derrate alimentari per controllarne il tenore di ulteriori tossine microbiche, devono essere considerati i requisiti di cui all’allegato III del regolamento (UE) 2074/2005<sup>[^24]</sup>.
 
-2 Se sono esaminate derrate alimentari per controllarne il tenore di contaminanti derivanti dalla produzione di gelatina e collagene, si applicano i requisiti secondo la *Pharmacopea europea*, 10<sup>a</sup> edizione (Ph. Eur. 10) del novembre 2018<sup>[^24]</sup>.
+2 Se sono esaminate derrate alimentari per controllarne il tenore di contaminanti derivanti dalla produzione di gelatina e collagene, si applicano i requisiti secondo la *Pharmacopea europea*, 10<sup>a</sup> edizione (Ph. Eur. 10) del novembre 2018<sup>[^25]</sup>.
 
 Allegato 10
 
@@ -1201,30 +1295,31 @@ Allegato 11
 
 ## Parte B: metodi
 
-Le derrate alimentari devono essere esaminate per il controllo del tenore di acrilammide secondo i requisiti di cui all’allegato III del regolamento (UE) 2017/2158 della Commissione del 20 novembre 2017[^25].
+Le derrate alimentari devono essere esaminate per il controllo del tenore di acrilammide secondo i requisiti di cui all’allegato III del regolamento (UE) 2017/2158 della Commissione del 20 novembre 2017[^26].
 
 [^1]: RS 817.02
-[^2]: Nuovo testo giusta il n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2317).
-[^3]: Nuovo testo giusta il n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2317).
+[^2]: Nuovo testo giusta la cifra I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2317).
+[^3]: Nuovo testo giusta la cifra I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2317).
 [^4]: Regolamento (Euratom) 2016/52 del Consiglio, del 15 gennaio 2016, che fissa i livelli massimi ammissibili di radioattività per i prodotti alimentari e per gli alimenti per animali a seguito di un incidente nucleare o in qualsiasi altro caso di emergenza radiologica e che abroga il regolamento (Euratom) n. 3954/87 del Consiglio e i regolamenti (Euratom) n. 944/89 e (Euratom) n. 770/90 della Commissione; GU L 13 del 20.1.2016, pag. 2.
-[^5]: Introdotto dal n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2317).
-[^6]: Nuovo testo giusta il n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2317).
-[^7]: Nuovo testo giusta il n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2317).
-[^8]: Abrogata dal n. I dal n. I dell’O del DFI del 27 mag. 2020, con effetto dal 1° lug. 2020 (RU 2020 2317).
-[^9]: Nuovo testo giusta il n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2317).
-[^10]: Nuovo testo giusta il n. I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 847).
-[^11]: Nuovo testo giusta il n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2317).
-[^12]: Introdotta dal n. I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 847).
-[^13]: Nuovo testo giusta il n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2317).
-[^14]: Introdotto dal n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2317).
-[^15]: Introdotto dal n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2317).
-[^16]: Nuovo testo giusta il n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2317).
-[^17]: Introdotto dal n. I dell’O dell’USAV del 12 mar. 2018 (RU 2018 1539). Nuovo testo giusta il n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2317).
-[^18]: Introdotto dal n. I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 847).
-[^19]: RS 817.021.23
+[^5]: Introdotto dalla cifra I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2317).
+[^6]: Nuovo testo giusta la cifra I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2317).
+[^7]: Nuovo testo giusta la cifra I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2317).
+[^8]: Abrogata dalla cifra I dalla cifra I dell’O del DFI del 27 mag. 2020, con effetto dal 1° lug. 2020 (RU 2020 2317).
+[^9]: Nuovo testo giusta la cifra I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2317).
+[^10]: Nuovo testo giusta la cifra I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 847).
+[^11]: Nuovo testo giusta la cifra I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2317).
+[^12]: Introdotta dalla cifra I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 847).
+[^13]: Nuovo testo giusta la cifra I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2317).
+[^14]: Introdotto dalla cifra I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2317).
+[^15]: Introdotto dalla cifra I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2317).
+[^16]: Nuovo testo giusta la cifra I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2317).
+[^17]: Introdotto dalla cifra I dell’O dell’USAV del 12 mar. 2018 (RU 2018 1539). Nuovo testo giusta la cifra I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2317).
+[^18]: Introdotto dalla cifra I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 847).
+[^19]: Introdotto dalla cifra I dell’O del USAV del 2 giu. 2025, in vigore dal 1° lug. 2025 (RU 2025 391)
 [^20]: RS 817.021.23
 [^21]: RS 817.021.23
 [^22]: RS 817.021.23
-[^23]: Regolamento (CE) n. 2074/2005 della Commissione, del 5 dicembre 2005, recante modalità di attuazione relative a taluni prodotti di cui al regolamento (CE) n. 853/2004 del Parlamento europeo e del Consiglio e all’organizzazione di controlli ufficiali a norma dei regolamenti del Parlamento europeo e del Consiglio (CE) n. 854/2004 e (CE) n. 882/2004, deroga al regolamento (CE) n. 852/2004 del Parlamento europeo e del Consiglio e modifica dei regolamenti (CE) n. 853/2004 e (CE) n. 854/2004, GU L 338 del 22.12.2005, pag. 27; modificato da ultimo dal regolamento di esecuzione (UE) 2019/1139, GU L 180 del 4.7.2019, pag. 12.
-[^24]: La versione originale della Pharmacopea europea è edita dal Consiglio d’Europa. L’edizione originale francese può essere ottenuta presso l’Ufficio federale delle costruzioni e della logistica (UFCL), Vendita pubblicazioni federali, 3003 Berna, www.pubblicazionifederali.admin.ch, alle condizioni previste dall’ordinanza del 19 nov. 2014 sugli emolumenti per le pubblicazioni. (OEm-Pub; RS 172.041.11). Fino alla pubblicazione della versione tedesca, le bozze di singoli testi in lingua tedesca sono ottenibili presso la divisione della Farmacopea dell’Istituto svizzero per gli agenti terapeutici (Swissmedic).
-[^25]: Regolamento (UE) 2017/2158 della Commissione, del 20 novembre 2017, che istituisce misure di attenuazione e livelli di riferimento per la riduzione della presenza di acrilammide negli alimenti, GU L 304 del 21.11.2017, pag. 24.
+[^23]: RS 817.021.23
+[^24]: Regolamento (CE) n. 2074/2005 della Commissione, del 5 dicembre 2005, recante modalità di attuazione relative a taluni prodotti di cui al regolamento (CE) n. 853/2004 del Parlamento europeo e del Consiglio e all’organizzazione di controlli ufficiali a norma dei regolamenti del Parlamento europeo e del Consiglio (CE) n. 854/2004 e (CE) n. 882/2004, deroga al regolamento (CE) n. 852/2004 del Parlamento europeo e del Consiglio e modifica dei regolamenti (CE) n. 853/2004 e (CE) n. 854/2004, GU L 338 del 22.12.2005, pag. 27; modificato da ultimo dal regolamento di esecuzione (UE) 2019/1139, GU L 180 del 4.7.2019, pag. 12.
+[^25]: La versione originale della Pharmacopea europea è edita dal Consiglio d’Europa. L’edizione originale francese può essere ottenuta presso l’Ufficio federale delle costruzioni e della logistica (UFCL), Vendita pubblicazioni federali, 3003 Berna, www.pubblicazionifederali.admin.ch , alle condizioni previste dall’ordinanza del 19 nov. 2014 sugli emolumenti per le pubblicazioni. (OEm-Pub; RS 172.041.11). Fino alla pubblicazione della versione tedesca, le bozze di singoli testi in lingua tedesca sono ottenibili presso la divisione della Farmacopea dell’Istituto svizzero per gli agenti terapeutici (Swissmedic).
+[^26]: Regolamento (UE) 2017/2158 della Commissione, del 20 novembre 2017, che istituisce misure di attenuazione e livelli di riferimento per la riduzione della presenza di acrilammide negli alimenti, GU L 304 del 21.11.2017, pag. 24.
