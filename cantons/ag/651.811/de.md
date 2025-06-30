@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "651.811"
 title: "Verordnung über die Amtshilfe der Steuerbehörden"
 lang: "de"
-version: "2024-05-01"
-source: "https://www.lexfind.ch/tolv/241674/de"
+version: "2025-07-01"
+source: "https://www.lexfind.ch/tolv/254013/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1837"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 über die Amtshilfe der Steuerbehörden (VAS)
-Vom 6. November 2019 (Stand 1. Mai 2024)
+Vom 6. November 2019 (Stand 1. Juli 2025)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf § 171 Abs. 1bis des Steuergesetzes (StG) vom 15. Dezember 1998 1),
@@ -81,22 +81,27 @@ TRIVIGNO
 Beschluss
 06.11.2019
 27.03.2024
+23.04.2025
 
 Inkrafttreten
 01.01.2020
 01.05.2024
+01.07.2025
 
 Element
 Erlass
+Anhang 1
 Anhang 1
 
 Änderung
 Erstfassung
 Inhalt geändert
+Name und Inhalt geändert
 
 AGS Fundstelle
 2019/7-16
 2024/03-12
+2025/04-09
 
 3
 
@@ -106,27 +111,32 @@ AGS Fundstelle
 Element
 Erlass
 Anhang 1
+Anhang 1
 
 4
 
 Beschluss
 06.11.2019
 27.03.2024
+23.04.2025
 
 Inkrafttreten
 01.01.2020
 01.05.2024
+01.07.2025
 
 Änderung
 Erstfassung
 Inhalt geändert
+Name und Inhalt geändert
 
 AGS Fundstelle
 2019/7-16
 2024/03-12
+2025/04-09
 
-651.811
-Anhang 1 1 (Stand 1. Mai 2024)
+651.711
+Anhang 1 1 (Stand 1. Juli 2025)
 
 Generelle Ermächtigung zur Leistung von Amtshilfe (§ 3 Abs. 1)
 Behörde
@@ -199,8 +209,7 @@ SAR 651.271
 
 1
 
-651.811
-
+651.711
 5. Departement
 Finanzen und
 Ressourcen,
@@ -212,11 +221,8 @@ Behörde oder
 zuständiges
 Gericht
 
-3
-
-2
-
-SR 221.411
+8. Zuständiges
+Gericht
 
 Statistische Auswertungen und Berechnungen
 im Auftrag des Kantonalen Steueramts
@@ -225,7 +231,36 @@ Tatsachen
 Geltendmachung
 Nachzahlung unentgeltliche Rechtspflege
 oder amtliche
-Verteidigung
+Verteidigung, Bezug
+Gebühren und
+Auslagen sowie
+Prüfung der
+Voraussetzungen
+gemäss § 14 des
+Allgemeinen
+Gebührengesetzes
+(GebührG) vom
+19. September 2023 4
+Berechnung von
+Kinderunterhaltsbeiträgen
+
+9. Strassenverkehrs- Beurteilung von
+amt
+Verkehrssteuererlassund Verkehrssteuererleichterungsgesuchen
+gemäss § 19 des
+Dekrets über die
+Steuern im Strassenverkehr vom 18. Oktober
+1977 5
+
+3
+4
+5
+
+2
+
+SR 221.411
+SAR 622.100
+SAR 755.110
 
 Veranlagungs- und Bezugsdaten
 
@@ -233,6 +268,15 @@ Auskunft gemäss Art. 157 Abs. 3
 der Handelsregisterverordnung
 (HRegV) vom 17. Oktober 2007 3
 aktuelle Einkommens- und
+Vermögensverhältnisse
+
+Einkommens- und
+Vermögensverhältnisse Eheleute
+inklusive unmündige Kinder,
+sofern die Informationen von den
+Eheleuten nicht erhältlich
+gemacht werden konnten
+Aktuelle Einkommens- und
 Vermögensverhältnisse
 
 651.811
