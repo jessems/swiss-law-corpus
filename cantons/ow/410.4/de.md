@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "410.4"
 title: "Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/236787/de"
+version: "2025-07-01"
+source: "https://www.lexfind.ch/tolv/254602/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13140"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Interkantonale Vereinbarung
 über die Anerkennung von
 Ausbildungsabschlüssen
-vom 18. Februar 1993 (Stand 1. Januar 2017)
+vom 18. Februar 1993 (Stand 1. Juli 2025)
 Die Schweizerische Konferenz der kantonalen Erziehungsdirektoren (Erziehungsdirektorenkonferenz) und die Schweizerischen Konferenz der
 kantonalen Gesundheitsdirektorinnen und -direktoren (Gesundheitsdirektorenkonferenz),
 im Einvernehmen mit der Konferenz der kantonalen Sozialdirektoren, *
@@ -424,7 +424,9 @@ Anhang geändert (Art. 12ter) durch
 - Beschluss der GDK vom 9. April 2015, in Kraft seit 1. Mai 2015 (OGS
 2015, 24),
 - Beschluss der GDK vom 22. Oktober 2015, in Kraft seit 1. November
-2015 (OGS 2015, 57)
+2015 (OGS 2015, 57),
+- Beschluss der GDK vom 26. Juni 2025, in Kraft seit 1. Juli 2025 (OGS
+2025, 13)
 
 9
 
@@ -685,10 +687,12 @@ OGS 2017, 27
 26.06.2014
 09.04.2015
 22.10.2015
+26.06.2025
 
 01.09.2014
 01.05.2015
 01.11.2015
+01.07.2025
 
 Art. 12ter Abs. 6
 Art. 12ter Abs. 7
@@ -701,7 +705,9 @@ Art. 12ter Abs.
 Anhang 1
 Anhang 1
 Anhang 1
+Anhang 1
 
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -709,6 +715,7 @@ Inhalt geändert
 OGS 2014, 34
 OGS 2015, 24
 OGS 2015, 57
+OGS 2025, 13
 
 11
 
@@ -945,6 +952,7 @@ Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
+Anhang 1
 
 24.10.2013
 24.10.2013
@@ -975,13 +983,16 @@ OGS 2017, 27
 26.06.2014
 09.04.2015
 22.10.2015
+26.06.2025
 
 01.01.2008
 01.01.2013
 01.09.2014
 01.05.2015
 01.11.2015
+01.07.2025
 
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -993,39 +1004,39 @@ OGS 2013, 37
 OGS 2014, 34
 OGS 2015, 24
 OGS 2015, 57
+OGS 2025, 13
 
 13
 
 410.4
-Anhang 1
+Anhang1
 gemäss Artikel 12ter Absatz 1 IKV:
-Osteopathin und Osteopath mit interkantonalem Diplom GDK
-Diplomierte Logopädin und diplomierter Logopäde (EDK)
-Bachelor of Science FH in Ernährung und Diätetik
-Bachelor/Master of Science FH in Ergotherapie
-Bachelor of Science FH in Hebamme
-Bachelor/Master of Science FH in Physiotherapie
-Bachelor/Master of Science FH in Pflege/Master of Science in Nursing 2
-Bachelor of Science FH in Optometrie
-Augenoptikerin und Augenoptiker HFP
-Naturheilpraktikerin und Naturheilpraktiker mit eidgenössischem Diplom
-Aktivierungsfachfrau und Aktivierungsfachmann HF
-Biomedizinische Analytikerin und biomedizinischer Analytiker HF
-Dentalhygienikerin und Deantalhygieniker HF
-Drogistin und Drogist HF
-Fachfrau und Fachmann für medizinisch-technische Radiologie
-HF/Bachelor of Science HES-SO en technique en radiologie médicale 3
-Fachfrau und Fachmann Operationstechnik HF
-Orthoptistin und Orthoptist HF
-Pflegefachfrau und Pflegefachmann HF
-Podologin und Podologe HF
-Rettungssanitäterin und Rettungssanitäter HF
-Augenoptikerin und Augenoptiker EFZ mit kantonaler Berufsausübungsbewilligung
+
+-
+
 1
 
-2
-
-3
+Dipl. Logopäde und Logopädin (EDK)
+Master of Science FH in Ergotherapie
+Master of Science FH in Ernährung und Diätetik
+Master of Science FH in Hebamme
+Master of Science FH in Physiotherapie
+Master of Science FH in Pflege / Master of Science in Nursing
+Naturheilpraktikerin und Naturheilpraktiker mit eidgenössischem
+Diplom
+Aktivierungsfachfrau und Aktivierungsfachmann HF
+Biomedizinische Analytikerin und biomedizinischer Analytiker HF
+Bachelor of Science in Biomedizinischer Labordiagnostik
+Dentalhygienikerin und Dentalhygieniker HF
+Drogistin und Drogist HF
+Radiologiefachfrau und Radiologiefachmann HF
+Bachelor of Science in Medizinisch-technischer Radiologie
+Fachfrau und Fachmann Operationstechnik HF
+Orthoptistin und Orthoptist HF
+Podologin und Podologe HF
+Rettungssanitäterin und Rettungssanitäter HF
+Augenoptikerin und Augenoptiker EFZ mit kantonaler
+Berufsausübungsbewilligung
 
 Anhang geändert durch Nachtrag vom 16. Juni 2005, in Kraft seit 1. Januar 2008
 (OGS 2006, 22), Beschluss der Schweizerischen Konferenz der kantonalen
@@ -1036,17 +1047,24 @@ Gesundheitsdirektorinnen und -direktoren vom 26. Juni 2014, in Kraft seit
 Gesundheitsdirektorinnen und –direktoren vom 9. April 2015, in Kraft seit 1. Mai
 2015 (OGS 2015, 24), Beschluss der Schweizerischen Konferenz der
 Gesundheitsdirektorinnen und –direktoren vom 22. Oktober 2015, in Kraft seit
-1. November 2015 (OGS 2015, 57)
-Institut für Pflegewissenschaft, Medizinische Fakultät der Universität Basel.
-Bis zum Beginn des Wintersemesters 2014/15 befristet bewilligter, z.Zt.
-ausschliesslich an der Fachhochschule Westschweiz (HES-SO) angebotener
-Studiengang.
+1. November 2015 (OGS 2015, 57), Beschluss der Schweizerische Konferenz der
+Gesundheitsdirektorinnen und -direktoren vom 26. Juni 2025, in Kraft seit 1. Juli
+2025 (OGS 2025, 13)
 
-113.123
+410.4
+-
 
-Podologin und Podologe EFZ mit kantonaler Berufsausübungsbewilligung
+Podologin und Podologe EFZ mit kantonaler
+Berufsausübungsbewilligung
 Medizinische Masseurin und medizinischer Masseur mit eidg.
 Fachausweis
+
+Das Register über Gesundheitsfachpersonen gemäss Artikel 12ter der
+Interkantonalen Vereinbarung über die Anerkennung von
+Ausbildungsabschlüssen umfasst zudem Angaben zu Personen mit
+Ausbildungsabschlüssen gemäss Artikel 8 bis 14 der
+Gesundheitsberufeanerkennungsverordnung (SR 811.214), die über
+keine Berufsausübungsbewilligung verfügen.
 
 2
 
