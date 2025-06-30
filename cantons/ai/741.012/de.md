@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "741.012"
 title: "Standeskommissionsbeschluss über das gebührenpflichtige Parkieren"
 lang: "de"
-version: "2024-11-01"
-source: "https://www.lexfind.ch/tolv/251781/de"
+version: "2025-07-01"
+source: "https://www.lexfind.ch/tolv/254925/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1656"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Appenzell Innerrhoden
 Standeskommissionsbeschluss über das
 gebührenpflichtige Parkieren
 (StKB Parkgebühren)
-vom 2. Juli 2019 (Stand 1. November 2024)
+vom 2. Juli 2019 (Stand 1. Juli 2025)
 Die Standeskommission des Kantons Appenzell I.Rh.,
 gestützt auf Art. 6 Abs. 1 des Einführungsgesetzes zum Strassenverkehrsgesetz vom 26. April 1992 (EG SVG),
 beschliesst:
@@ -373,6 +373,15 @@ aufgehoben
 
 2024-22
 
+17.06.2025
+
+01.07.2025
+
+Anhang 1
+
+Name und Inhalt 2025-27
+geändert
+
 5
 
 741.012
@@ -460,6 +469,15 @@ eingefügt
 
 2024-22
 
+Anhang 1
+
+17.06.2025
+
+01.07.2025
+
+Name und Inhalt 2025-27
+geändert
+
 Anhang 741.012A1
 
 31.03.2020
@@ -507,7 +525,7 @@ Kanton Appenzell Innerrhoden
 741.012-A1
 
 Anhang
-(Stand 1. Oktober 2024)
+(Stand 1. Juli 2025)
 
 Parkplätze A
 Zielparkplatz, Parzelle Nr. 221, Grundbuchkreis Appenzell
@@ -544,8 +562,6 @@ Parkplatz auf der Parzelle Nr. 1802, Grundbuchkreis Rüte
 Parkplatz auf der Parzelle Nr. 1803, Grundbuchkreis Rüte
 Parkplatz auf der Parzelle Nr. 2388, Grundbuchkreis Rüte
 Parkplatz auf der Parzelle Nr. 2387, Grundbuchkreis Rüte
-
-Parkplätze D
 Parkplatz auf der Parzelle Nr. 125, Grundbuchkreis Schwende
 Parkplatz auf der Parzelle Nr. 685, Grundbuchkreis Schwende
 Parkplatz auf der Parzelle Nr. 692, Grundbuchkreis Schwende
@@ -554,5 +570,7 @@ Parkplatz auf der Parzelle Nr. 755, Grundbuchkreis Schwende
 Parkplatz auf der Parzelle Nr. 811, Grundbuchkreis Schwende
 Parkplatz auf der Parzelle Nr. 1066, Grundbuchkreis Schwende
 Parkplatz auf der Parzelle Nr. 1252 Grundbuchkreis Schwende
+Parkplätze D
+-
 
 2
