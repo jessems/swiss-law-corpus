@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "551.11"
 title: "Kantonspolizeiverordnung"
 lang: "de"
-version: "2023-03-01"
-source: "https://www.lexfind.ch/tolv/226435/de"
+version: "2025-07-01"
+source: "https://www.lexfind.ch/tolv/254092/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22289"
 format: "pdf"
 ---
@@ -31,15 +31,15 @@ b. das Personal der Verwaltung.
 
 Aufgabenträger
 
-§ 3.13 Das Polizeikorps besteht aus höchstens 48 Offizierinnen und Bestand des
-Offizieren sowie 2269 Unteroffizierinnen und Unteroffizieren, Gefrei- Polizeikorps
-ten, Soldatinnen und Soldaten sowie Aspirantinnen und Aspiranten.
+§ 3.17 Das Polizeikorps besteht aus höchstens 48 Offizierinnen und Bestand des
+Offizieren sowie 2299 Unteroffizierinnen und Unteroffizieren, Gefreiten, Polizeikorps
+Soldatinnen und Soldaten sowie Aspirantinnen und Aspiranten.
 § 4. 1 Die Kantonspolizei ist der Sicherheitsdirektion8 unterstellt. Organisation
 2 Die Organisation der Kantonspolizei richtet sich unter Berücksichtigung betriebswirtschaftlicher Gesichtspunkte nach den polizeitaktischen Erfordernissen.
 3 Die Kommandantin oder der Kommandant und die ihr oder ihm
 direkt unterstellten Offizierinnen und Offiziere bilden das Polizeikommando.
 
-1. 4. 23 - 120
+1. 7. 25 - 129
 
 1
 
@@ -130,7 +130,7 @@ und Verordnungen ohne Ansehen der Person zu verzeigen, überhaupt Eure Verpflich
 2 Das Gelübde wird durch Handschlag und die Worte «Ich gelobe
 es» geleistet.
 
-1. 4. 23 - 120
+1. 7. 25 - 129
 
 3
 
@@ -232,7 +232,7 @@ bisherigen
 Rechts
 betreffend das Kantonspolizeikorps vom 8. Mai 1974 aufgehoben.
 
-1. 4. 23 - 120
+1. 7. 25 - 129
 
 5
 
@@ -274,6 +274,8 @@ Kraft seit 1. Januar 2022.
 Kraft seit 1. Januar 2022.
 16 Fassung gemäss RRB vom 14. Dezember 2022 (OS 78, 78; ABl 2021-11-05). In
 Kraft seit 1. März 2023.
+17 Fassung gemäss RRB vom 4. September 2024 (OS 79, 419; ABl 2024-09-13). In
+Kraft seit 1. Juli 2025.
 2
 
 6
