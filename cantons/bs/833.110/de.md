@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "833.110"
 title: "Ordnung über die berufliche Vorsorge"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/240973/de"
+version: "2025-07-01"
+source: "https://www.lexfind.ch/tolv/254021/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4795"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Ordnung über die berufliche Vorsorge
 
 1)
 
-Vom 23. Januar 2012 (Stand 1. Januar 2023)
+Vom 23. Januar 2012 (Stand 1. Juli 2025)
 Der Verwaltungsrat der BSABB (BVG- und Stiftungsaufsicht beider Basel),
 gestützt auf § 6 lit. j und k des BVG- und Stiftungsaufsichtsvertrags vom 8./14. Juni 2011 2) i.V.m.
 Art. 97 Abs. 2 des Bundesgesetzes über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
@@ -302,6 +302,16 @@ Inhalt geändert
 
 KB 29.10.2022
 
+23.05.2025
+
+01.07.2025
+
+Anhang 833.110
+
+Inhalt geändert
+
+KB 18.06.2025
+
 4
 
 833.110
@@ -389,6 +399,16 @@ Inhalt geändert
 
 KB 29.10.2022
 
+Anhang 833.110
+
+23.05.2025
+
+01.07.2025
+
+Inhalt geändert
+
+KB 18.06.2025
+
 5
 
 Berufliche Vorsorge: Ordnung
@@ -405,8 +425,6 @@ Bilanzsumme in Fr.
 bis
 
 ab
-
-1)
 
 100’000
 
@@ -473,7 +491,8 @@ Gebühr in Fr.
 
 42’075
 
-Fassung vom 29. August 2022, in Kraft seit 1. Januar 2023 (KB 29.10.2022)
+1) Fassung vom 23. Mai 2025, in Kraft seit 1. Juli 2025 (KB 18.06.2025)
+
 1
 
 Berufliche Vorsorge: Ordnung
@@ -606,6 +625,12 @@ Registerauszug pro Einrichtung
 
 50
 
+t)
+
+Genehmigung von Rentnerübertragungen gemäss Art. 53ebis BVG
+
+1’000 - 20’000
+
 3
 
 Zur Zahlung der vorgeschriebenen Gebühr ist verpflichtet, wer die Amtshandlung veranlasst. Wer eine
@@ -615,5 +640,4 @@ Aufsichtsbeschwerden und bei Beschwerden nach Art. 53d Abs. 6 BVG werden die Geb
 Gibt eine beaufsichtigte Einrichtung Anlass zu ausserordentlicher Kontrolle oder zu ausserordentlichen Abklärungen, so können die Gebühren, bei Gebührenrahmen die obere Gebühr, maximal verdoppelt werden.
 5
 Die Gebühr wird bei Rechnungsstellung fällig und sie ist innert 30 Tagen zu bezahlen.
-
 2
