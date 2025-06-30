@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "172.110.1"
 title: "Organisationsverordnung der Direktion der Justiz und des Innern"
 lang: "de"
-version: "2023-07-01"
-source: "https://zh.odat.ch/cc/172.110.1-121.html"
+version: "2025-07-01"
+source: "https://zh.odat.ch/cc/172.110.1-129.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23692"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -16,9 +16,7 @@ Organisationsverordnung der Direktion der Justiz und des Innern (JIOV)
 
 Die Direktion der Justiz und des Innern,
 
-gestützt auf § 40 Abs. 1 des Gesetzes über die Organisation des Regierungsrates und der kantonalen Verwaltung vom 6. Juni 2005 (OG RR)<sup>7</sup>
-
-und § 60 Abs. 1 der Verordnung über die Organisation des Regierungsrates und der kantonalen Verwaltung vom 18. Juli 2007 (VOG RR)<sup>8</sup>,
+gestützt auf § 40 Abs. 1 des Gesetzes über die Organisation des Regierungsrates und der kantonalen Verwaltung vom 6. Juni 2005 (OG RR)[^3] und § 60 Abs. 1 der Verordnung über die Organisation des Regierungsrates und der kantonalen Verwaltung vom 18. Juli 2007 (VOG RR)[^4],
 
 verfügt:
 
@@ -41,7 +39,8 @@ verfügt:
   - 1. Fachstelle Gleichstellung (FG),
   - 2. Fachstelle Integration (FI),
   - 3. Fachstelle Kultur (FK),
-  - 4. Kantonale Opferhilfestelle (KOH).
+  - 4. [^5] Fachstelle Religion (FR),
+  - 5. Kantonale Opferhilfestelle (KOH).
 
 <sup>2</sup> Die Gliederung richtet sich
 
@@ -103,7 +102,8 @@ Der Direktionsvorsteherin oder dem Direktionsvorsteher direkt unterstellt sind:
 <sup>1</sup> Die Direktionsassistenz und die ihr unterstellten Personen unterstützen
 
 - a. die Direktionsvorsteherin oder den Direktionsvorsteher,
-- b. die Generalsekretärin oder den Generalsekretär sowie ihre oder seine Stellvertreterinnen und Stellvertreter.
+- b. die Generalsekretärin oder den Generalsekretär sowie ihre oder seine Stellvertreterinnen und Stellvertreter,
+- c. [^5] die Leitung des Rechtsdiensts.
 
 <sup>2</sup> Zu ihren Aufgaben gehören insbesondere:
 
@@ -112,30 +112,33 @@ Der Direktionsvorsteherin oder dem Direktionsvorsteher direkt unterstellt sind:
 - c. Betreuung des physischen und elektronischen Posteingangs und -ausgangs sowie des zentralen Telefonanschlusses der Direktion,
 - d. Korrespondenz und Aufbereitung von Führungsinformationen,
 - e. Beratung bei und Kontrolle der Einhaltung von internen Abläufen, die insbesondere die Antragstellung an den Regierungsrat und die Kontaktaufnahme mit der Direktionsvorsteherin oder dem Direktionsvorsteher betreffen,
-- f. ihre verwaltungsinterne Vernetzung.
+- f. ihre verwaltungsinterne Vernetzung,
+- g. [^5] Sicherstellung des Unterhalts der Sitzungszimmer und der Cafeteria,
+- h. [^5] Verwaltung des Büromaterials.
 
 <sup>3</sup> Die Direktionsassistenz und die ihr unterstellten Personen sind administrativ dem Generalsekretariat zugeordnet.
 
 # 2. Abschnitt: Generalsekretariat
 
-###### § 8 Funktion und Gliederung
+###### § 8[^6] Funktion und Gliederung
 
-<sup>1</sup> Das Generalsekretariat ist die Stabsstelle der Direktion.
+<sup>1</sup> Das Generalsekretariat nimmt die Stabsfunktionen der Direktion wahr.
 
 <sup>2</sup> Es erfüllt die Aufgaben gemäss § 41 Abs. 2 OG RR, §§ 61–64 VOG RR und dieser Verordnung. Es erfüllt zudem die Aufgaben der Direktion, soweit sie keiner anderen Verwaltungseinheit zugewiesen sind.
 
 <sup>3</sup> Es gliedert sich in:
 
-- a. Stabs- und Rechtsdienst (SRD),
-- b. Hauptabteilung Digital Solutions (DigiSol),
-- c. Abteilung Finanzen, Controlling und Logistik (FCL),
-- d. Abteilung Human Resources (HR),
-- e. Abteilung Kommunikation (KOMM),
-- f. Abteilung Business Support (BS).
+- a. Rechtsdienst (RD),
+- b. Abteilung Business Support & Compliance (BS&C),
+- c. Hauptabteilung Digital Solutions (DigiSol),
+- d. Abteilung Planung und Ressourcen (P&R),
+- e. Abteilung Human Resources (HR),
+- f. Abteilung Kommunikation (KOMM),
+- g. Stabsstelle Recht Digital (ReDigi).
 
-###### § 9 Aufgaben – a. Stabs- und Rechtsdienst
+###### § 9[^6] Rechtsdienst
 
-Der Stabs- und Rechtsdienst
+Der Rechtsdienst
 
 - a. unterstützt und berät die Direktionsvorsteherin oder den Direktionsvorsteher insbesondere bei der Leitung der Direktion und der Ausübung der Aufsicht über die Verwaltungseinheiten gemäss § 1 Abs. 1 lit. b und c und die administrativ angegliederten Einheiten sowie bei der Antragstellung an den Regierungsrat,
 - b. unterstützt und berät das Generalsekretariat, die anderen Verwaltungseinheiten und die administrativ angegliederten Einheiten, insbesondere bei der Antragstellung an den Regierungsrat, bei Rechtsetzungsvorhaben sowie in organisations- und verfahrensrechtlichen Belangen,
@@ -144,13 +147,20 @@ Der Stabs- und Rechtsdienst
 - e. entscheidet im Namen der Direktion über Rekurse gegen Anordnungen, welche die Verwaltungseinheiten gemäss § 1 Abs. 1 lit. b und c erstinstanzlich in eigenem Namen getroffen haben, soweit gemäss § 6 Abs. 2 lit. b nicht die Generalsekretärin oder der Generalsekretär entscheidet,
 - f. bereitet in Verfahren über Rekurse gegen Anordnungen der administrativ angegliederten Einheiten, die in den sachlichen Zuständigkeitsbereich der Direktion fallen, die Anträge an den Regierungsrat vor,
 - g. vertritt die Direktion und den Regierungsrat vor Rechtsmittelinstanzen in Verfahren, die in den sachlichen Zuständigkeitsbereich der Direktion fallen,
-- h. führt den Gesetzgebungsdienst gemäss § 5 der Rechtsetzungsverordnung vom 29. November 2000 <sup>10</sup>,
-- i. ist zuständig für das Kirchenwesen und Religionsfragen nach Massgabe der Spezialgesetzgebung,
-- j. berät die für die Sicherstellung der Einhaltung der Vorgaben über den Datenschutz, die Informationsverwaltung und die Informationssicherheit verantwortlichen Personen innerhalb der Direktion und bei den administrativ angegliederten Einheiten in rechtlicher Hinsicht,
-- k. führt die Ablage der geltenden Fassungen der Organisationsreglemente,
-- l. verwaltet die Bibliothek.
+- h. führt den Gesetzgebungsdienst gemäss § 5 der Rechtsetzungsverordnung vom 29. November 2000[^7],
+- i. führt die Ablage der geltenden Fassungen der Organisationsreglemente,
+- j. verwaltet die Bibliothek.
 
-###### § 10 b. Hauptabteilung Digital Solutions
+###### § 9a[^5] Abteilung Business Support – & Compliance
+
+Die Abteilung Business Support & Compliance
+
+- a. berät und unterstützt die Direktionsvorsteherin oder den Direktionsvorsteher, das Generalsekretariat, die anderen Verwaltungseinheiten und die administrativ angegliederten Einheiten zu den Themen Datenschutz und Informationssicherheit, dem Öffentlichkeitsprinzip, Beschaffungswesen, Vertragswesen, den finanziellen Zuständigkeitsregelungen sowie den diesbezüglichen internen Prozessen,
+- b. koordiniert die Bearbeitung von Fragestellungen zu diesen Themen innerhalb der Direktion sowie zwischen der Direktion und Stellen ausserhalb der Direktion,
+- c. berät und unterstützt die Direktionsvorsteherin oder den Direktionsvorsteher bei der Sicherstellung der Einhaltung der datenschutzrechtlichen Vorgaben sowie der Vorgaben betreffend Informationssicherheit innerhalb der Direktion,
+- d. berät die für die Sicherstellung der Einhaltung der Vorgaben über den Datenschutz, die Informationsverwaltung und die Informationssicherheit verantwortlichen Personen innerhalb der Direktion und bei den administrativ angegliederten Einheiten in rechtlicher Hinsicht.
+
+###### § 10 Hauptabteilung Digital Solutions
 
 Die Hauptabteilung Digital Solutions
 
@@ -159,17 +169,17 @@ Die Hauptabteilung Digital Solutions
 - c. schliesst nach Zustimmung der Generalsekretärin oder des Generalsekretärs oder der Leiterin oder des Leiters einer anderen Verwaltungseinheit oder einer administrativ angegliederten Einheit Vereinbarungen zur Bereitstellung von Informatikdienstleistungen ab,
 - d. sorgt unter Vorbehalt der Zuständigkeitsbereiche anderer Direktionen oder der Staatskanzlei für die technischen Voraussetzungen, dass die Vorgaben über den Datenschutz, die Informationsverwaltung und die Informationssicherheit innerhalb der Direktion und bei den administrativ angegliederten Einheiten eingehalten werden können.
 
-###### § 11 c. Abteilung Finanzen, Controlling und Logistik
+###### § 11[^6] Abteilung Planung und Ressourcen
 
-Die Abteilung Finanzen, Controlling und Logistik
+Die Abteilung Planung und Ressourcen
 
 - a. führt und koordiniert die Prozesse gemäss der Gesetzgebung über Controlling und Rechnungslegung,
 - b. besorgt das Rechnungswesen für das Generalsekretariat und andere Verwaltungseinheiten,
-- c. unterstützt und berät das Generalsekretariat, die anderen Verwaltungseinheiten und die administrativ angegliederten Einheiten im Finanzwesen und bei Bauvorhaben,
-- d. koordiniert die Prozesse des internen Kontrollsystems (IKS) und pflegt die dazugehörige Datenbank,
+- c. unterstützt und berät das Generalsekretariat, die anderen Verwaltungseinheiten und die administrativ angegliederten Einheiten im Finanzwesen, Risikomanagement, Portfoliomanagement und bei Bauvorhaben,
+- d. koordiniert und pflegt die finanzrelevanten Geschäftsprozesse des internen Kontrollsystems (IKS),
 - e. vertritt die Interessen der Direktion als Bestellerin und Nutzerin von Büro- und Betriebsräumlichkeiten.
 
-###### § 12 d. Abteilung Human Resources
+###### § 12 Abteilung Human Resources
 
 Die Abteilung Human Resources
 
@@ -184,7 +194,7 @@ Die Abteilung Human Resources
 - i. koordiniert die Prozesse des IKS im Personalwesen,
 - j. berät Mitarbeitende in personalrechtlichen Angelegenheiten.
 
-###### § 13 e. Abteilung Kommunikation
+###### § 13 Abteilung Kommunikation
 
 Die Abteilung Kommunikation
 
@@ -196,14 +206,13 @@ Die Abteilung Kommunikation
 - f. unterstützt und berät das Generalsekretariat, die anderen Verwaltungseinheiten, die administrativ angegliederten Einheiten und die Mitarbeitenden in Fragen der Kommunikation und des Corporate Designs,
 - g. bietet Weiterbildungen und Anlässe für Mitarbeitende an.
 
-###### § 14 f. Abteilung Business Support
+###### § 14[^6] Stabsstelle Recht Digital
 
-Die Abteilung Business Support
+Die Stabsstelle Recht Digital
 
-- a. unterstützt die Generalsekretärin oder den Generalsekretär sowie deren oder dessen Stellvertreterinnen und Stellvertreter in administrativer und technischer Hinsicht, insbesondere bei der Organisation, Koordination und Vorbereitung von Sitzungen und Anlässen,
-- b. unterstützt den Stabs- und Rechtsdienst in administrativer und technischer Hinsicht, insbesondere bei der Verfahrensführung, der Aktenablage, der Archivierung, der Verwaltung der Bibliothek und bei Projekten sowie bei der Organisation, Koordination und Vorbereitung von Sitzungen und Anlässen,
-- c. stellt den Unterhalt der Sitzungszimmer und der Cafeteria sicher,
-- d. verwaltet das Büromaterial.
+- a. unterstützt und berät die Direktionsvorsteherin oder den Direktionsvorsteher, das Generalsekretariat, die anderen Verwaltungseinheiten und die administrativ angegliederten Einheiten bei Querschnittsthemen der digitalen Transformation,
+- b. fördert die Vernetzung zu diesen Themen innerhalb der Direktion sowie mit den anderen Direktionen und der Staatskanzlei,
+- c. kann in diesen Bereichen direktionsübergreifende Aufgaben übernehmen.
 
 # 3. Abschnitt: Generalsekretariat, andere Verwaltungseinheiten und administrativ angegliederte Einheiten
 
@@ -237,7 +246,7 @@ Die Abteilung Business Support
 - f. kann den untergeordneten Einheiten des Generalsekretariats über diese Verordnung hinausgehende erstinstanzliche Entscheidbefugnisse zuweisen, insbesondere für Entscheide im Namen der Direktion,
 - g. legt die Unterschriftsberechtigung der Mitarbeitenden innerhalb der untergeordneten Einheiten des Generalsekretariats fest, insbesondere für Entscheide im Namen der Direktion; für Ausgaben unter Vorbehalt des übergeordneten Rechts sowie von § 18 und Anhang 3,
 - h. bezeichnet die für die Sicherstellung der Einhaltung der Vorgaben über den Datenschutz, die Informationsverwaltung und die Informationssicherheit verantwortlichen Personen des Generalsekretariats einschliesslich des jeweiligen Verantwortungsbereichs,
-- i. bezeichnet die für die Sicherstellung der Einhaltung der Vorgaben über den Datenschutz, die Informationsverwaltung und die Informationssicherheit der Direktion verantwortliche Person und ihre Stellvertreterin oder ihren Stellvertreter gemäss § 10 Abs. 2 der Verordnung über die Datenbearbeitung der Direktion der Justiz und des Innern vom 27. Januar 2016 <sup>9</sup> einschliesslich des Verantwortungsbereichs,
+- i. bezeichnet die für die Sicherstellung der Einhaltung der Vorgaben über den Datenschutz, die Informationsverwaltung und die Informationssicherheit der Direktion verantwortliche Person und ihre Stellvertreterin oder ihren Stellvertreter gemäss § 10 Abs. 2 der Verordnung über die Datenbearbeitung der Direktion der Justiz und des Innern vom 27. Januar 2016[^8] einschliesslich des Verantwortungsbereichs,
 - j. führt die Dokumente auf, in denen die für die Sicherstellung der Einhaltung der Vorgaben über den Datenschutz, die Informationsverwaltung und die Informationssicherheit notwendigen Prozesse festgelegt sind.
 
 <sup>3</sup> Das Organisationsreglement einer anderen Verwaltungseinheit
@@ -260,7 +269,7 @@ Die Abteilung Business Support
 - e. bezeichnet die für die Sicherstellung der Einhaltung der Vorgaben über den Datenschutz, die Informationsverwaltung und die Informationssicherheit verantwortlichen Personen der administrativ angegliederten Einheit einschliesslich des jeweiligen Verantwortungsbereichs,
 - f. führt die Dokumente auf, in denen die für die Sicherstellung der Einhaltung der Vorgaben über den Datenschutz, die Informationsverwaltung und die Informationssicherheit innerhalb der administrativ angegliederten Einheit notwendigen Prozesse festgelegt sind.
 
-<sup>5</sup> Die Generalsekretärin oder der Generalsekretär sowie die Leiterinnen und Leiter der anderen Verwaltungseinheiten und der administrativ angegliederten Einheiten informieren die Direktionsvorsteherin oder den Direktionsvorsteher über Inhalt und Änderungen des Organisationsreglements und übermitteln dem Stabs- und Rechtsdienst des Generalsekretariats die jeweils aktuelle Fassung.
+<sup>5</sup> Die Generalsekretärin oder der Generalsekretär sowie die Leiterinnen und Leiter der anderen Verwaltungseinheiten und der administrativ angegliederten Einheiten informieren die Direktionsvorsteherin oder den Direktionsvorsteher über Inhalt und Änderungen des Organisationsreglements und übermitteln dem Rechtsdienst des Generalsekretariats die jeweils aktuelle Fassung.[^6]
 
 ###### § 17 Informations- und Genehmigungspflichten
 
@@ -286,7 +295,7 @@ Die Abteilung Business Support
 <sup>1</sup> Das Generalsekretariat, die anderen Verwaltungseinheiten und die administrativ angegliederten Einheiten beschliessen über
 
 - a. neue oder gebundene einmalige oder wiederkehrende Ausgaben bis zu den in Anhang 3 genannten Beträgen,
-- b. gebundene wiederkehrende Ausgaben unabhängig von ihrer Höhe, sofern sie zulasten eines der im Anhang 1 der Finanzcontrollingverordnung vom 5. März 2008 (FCV) <sup>13</sup> aufgeführten Konten des kantonalen Kontenplans zu verbuchen sind,
+- b. gebundene wiederkehrende Ausgaben unabhängig von ihrer Höhe, sofern sie zulasten eines der im Anhang 1 der Finanzcontrollingverordnung vom 5. März 2008 (FCV)[^9] aufgeführten Konten des kantonalen Kontenplans zu verbuchen sind,
 - c. gebundene einmalige oder wiederkehrende Ausgaben unabhängig von ihrer Höhe, sofern sie aufgrund einer der im Anhang 2 FCV aufgeführten Bestimmungen bewilligt werden.
 
 <sup>2</sup> Besondere Bestimmungen, die dem Generalsekretariat, den anderen Verwaltungseinheiten oder den administrativ angegliederten Einheiten weitergehende Ausgabenkompetenzen einräumen, bleiben vorbehalten.
@@ -333,7 +342,7 @@ Die Abteilung Business Support
 
 ###### § 23 Gesuche um Informationszugang
 
-<sup>1</sup> Das Generalsekretariat, die anderen Verwaltungseinheiten und die administrativ angegliederten Einheiten sind öffentliche Organe im Sinne von § 3 Abs. 1 lit. b des Gesetzes über die Information und den Datenschutz vom 12. Februar 2007[^3].
+<sup>1</sup> Das Generalsekretariat, die anderen Verwaltungseinheiten und die administrativ angegliederten Einheiten sind öffentliche Organe im Sinne von § 3 Abs. 1 lit. b des Gesetzes über die Information und den Datenschutz vom 12. Februar 2007[^10].
 
 <sup>2</sup> Sie behandeln Gesuche um Informationszugang in ihrem Zuständigkeitsbereich. Fällt ein Gesuch in den Zuständigkeitsbereich mehrerer öffentlicher Organe, wird die Zuständigkeit unter Beizug des Generalsekretariats ermittelt, ausser das Gesuch betrifft nur administrativ angegliederte Einheiten.
 
@@ -415,20 +424,20 @@ Die Mitarbeitenden des Generalsekretariats, der anderen Verwaltungseinheiten und
 <sup>2</sup> Am Kaderdialog Strafjustiz nehmen teil:
 
 - a. die Direktionsvorsteherin oder der Direktionsvorsteher,
-- b. die Generalsekretärin oder der Generalsekretär und eine oder einer ihrer oder seiner Stellvertreterinnen und Stellvertreter,
+- b. [^6] die Generalsekretärin oder der Generalsekretär oder eine oder einer ihrer oder seiner Stellvertreterinnen und Stellvertreter,
 - c. die Leiterinnen oder Leiter von Justizvollzug und Wiedereingliederung, der Oberstaatsanwaltschaft, der Oberjugendanwaltschaft und der Kantonalen Opferhilfestelle,
 - d. eine Statthalterin oder ein Statthalter, soweit Gegenstände aus dem Bereich des Übertretungsstrafrechts behandelt werden,
 - e. weitere Personen nach Bedarf.
 
-###### § 31 Kaderdialog Gesellschaft
+###### § 31[^6] Dialog Geschäftsfeld Gesellschaft
 
-<sup>1</sup> Der Kaderdialog Gesellschaft dient der Koordination der Planung und Steuerung der Aufgabenerfüllung im Bereich der Förderung des gesellschaftlichen Zusammenhalts und der Teilhabe.
+<sup>1</sup> Das Dialog Geschäftsfeld Gesellschaft (DGG) dient der Koordination der Planung und Steuerung der Aufgabenerfüllung im Bereich der Förderung des gesellschaftlichen Zusammenhalts und der Teilhabe.
 
-<sup>2</sup> Am Kaderdialog Gesellschaft nehmen teil:
+<sup>2</sup> Am Dialog Geschäftsfeld Gesellschaft nehmen teil:
 
 - a. die Direktionsvorsteherin oder der Direktionsvorsteher,
-- b. die Generalsekretärin oder der Generalsekretär und eine oder einer ihrer oder seiner Stellvertreterinnen und Stellvertreter,
-- c. die Leiterinnen oder Leiter der Fachstelle Integration, der Fachstelle Gleichstellung, der Fachstelle Kultur und der Kantonalen Opferhilfestelle,
+- b. die Generalsekretärin oder der Generalsekretär oder eine oder einer ihrer oder seiner Stellvertreterinnen und Stellvertreter,
+- c. die Leiterinnen oder Leiter der Fachstelle Integration, der Fachstelle Gleichstellung, der Fachstelle Kultur, der Fachstelle Religion und der Kantonalen Opferhilfestelle,
 - d. weitere Personen nach Bedarf.
 
 ###### § 32 Kaderdialoge mit Verwaltungseinheiten oder administrativ angegliederten Einheiten
@@ -456,9 +465,10 @@ Die Mitarbeitenden des Generalsekretariats, der anderen Verwaltungseinheiten und
 - c. Forschung und Entwicklung
 - d. Justizvollzugsanstalt Pöschwies
 - e. Massnahmenzentrum Uitikon
-- f. Psychiatrisch-Psychologischer Dienst
-- g. Untersuchungsgefängnisse Zürich
-- h. Vollzugseinrichtungen Zürich
+- f. [^5] Medizinischer Dienst
+- g. Psychiatrisch-Psychologischer Dienst
+- h. Untersuchungsgefängnisse Zürich
+- i. Vollzugseinrichtungen Zürich
 
 ### 2. Oberstaatsanwaltschaft und Staatsanwaltschaften (Staatsanwaltschaft, STA.ZH)
 
@@ -509,6 +519,7 @@ Die Mitarbeitenden des Generalsekretariats, der anderen Verwaltungseinheiten und
 - d. Analysen und Studien
 - e. Befragungen und Sozialhilfestatistik
 - f. Wahlen und Abstimmungen
+- g. [^5] Koordinationsstelle Teilhabe
 
 ### 7. Staatsarchiv (StAZH)
 
@@ -526,43 +537,56 @@ Die Mitarbeitenden des Generalsekretariats, der anderen Verwaltungseinheiten und
 
 | Verwaltungseinheit | Gliederung |
 |---|---|
-| Gemeindeamt | a. Antragstellung an das Eidgenössische Justiz- und Polizeidepartement betreffend erleichterte Einbürgerung und Wiedereinbürgerung b. Entscheide über Beschwerden gegen Anordnungen der Zivilstandsämter gemäss Art. 90 Abs. 1 der Zivilstandsverordnung vom 28. April 2004<sup>14</sup>c. Entscheide als Aufsichtsbehörde über die Kindes- und Erwachsenenschutzbehörden |
+| Gemeindeamt | a. Antragstellung an das Eidgenössische Justiz- und Polizeidepartement betreffend erleichterte Einbürgerung und Wiedereinbürgerung b. Entscheide über Beschwerden gegen Anordnungen der Zivilstandsämter gemäss Art. 90 Abs. 1 der Zivilstandsverordnung vom 28. April 2004<sup>[^11]</sup> c. Entscheide als Aufsichtsbehörde über die Kindes- und Erwachsenenschutzbehörden |
 
 ### Anhang 3: Ausgabenkompetenzen
 
 (§ 18 Abs. 1 lit. a)
 
-| a. Generalsekretariat |  | einmalig bis (in Fr.) | jährlich wiederkehrend bis (in Fr.) |
-|---|---|---|---|
-|  | 500 000 | 100 000 |  |
-| b. Justizvollzug und Wiedereingliederung | im Allgemeinen | 1 000 000 | 200 000 |
-| gebundene Ausgaben gemäss §§ 14 ff. des Straf- und Justizvollzugsgesetzes vom 19. Juni 2006 (StJVG)<sup>11</sup> | unbegrenzt | unbegrenzt |  |
-| c. Oberstaatsanwaltschaft | im Allgemeinen | 1 000 000 | 200 000 |
-| gebundene Ausgaben gemäss Art. 422 ff. der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 (StPO)<sup>15</sup>in Verbindung mit Anhang 2 FCV<sup>13</sup> | unbegrenzt | unbegrenzt |  |
-| d. Oberjugendanwaltschaft | im Allgemeinen | 1 000 000 | 200 000 |
-| gebundene Ausgaben gemäss §§ 33 ff. StJVG<sup>11</sup>, Art. 44 f. der Schweizerischen Jugendstrafprozessordnung vom 20. März 2009 und Art. 422 ff. StPO<sup>15</sup>in Verbindung mit Anhang 2 FCV<sup>13</sup> | unbegrenzt | unbegrenzt |  |
-| e. Gemeindeamt | im Allgemeinen | 1 000 000 | 200 000 |
-| gebundene Ausgaben gemäss §§ 156 ff. des Gemeindegesetzes vom 20. April 2015<sup>[^4]</sup> und §§ 41ff. der Gemeindeverordnung vom 29. Juni 2016<sup>[^5]</sup> in Verbindung mit Anhang 2 FCV<sup>13</sup> | unbegrenzt | unbegrenzt |  |
-| f. Handelsregisteramt |  | 300 000 | 60 000 |
-
 |  |  | einmalig bis (in Fr.) | jährlich wiederkehrend bis (in Fr.) |
 |---|---|---|---|
-| g. Statistisches Amt | im Allgemeinen | 300 000 | 60 000 |
-| gebundene Ausgaben gemäss §§ 60 ff. und 95 des Gesetzes über die politischen Rechte vom 1. September 2003 (GPR)<sup>[^6]</sup> | 1 000 000 | 200 000 |  |
-| h. Staatsarchiv |  | 300 000 | 60 000 |
-| i. Fachstelle Gleichstellung |  | 150 000 | 30 000 |
-| j. Fachstelle Integration |  | 150 000 | 30 000 |
-| k. Fachstelle Kultur |  | 150 000 | 30 000 |
-| l. Kantonale Opferhilfestelle | im Allgemeinen | 150 000 | 30 000 |
-| gebundene Ausgaben gemäss §§ 8 ff. des Einführungsgesetzes zum Opferhilfegesetz vom 25. Juni 1995<sup>12</sup> | 1 000 000 | 200 000 |  |
-| gebundene Ausgaben gemäss Art. 16 des Bundesgesetzes über die Hilfe an Opfer von Straftaten vom 23. März 2007<sup>16</sup> | 1 000 000 | 200 000 |  |
-| m. Bezirksratspräsidentin oder Bezirksratspräsident (einschliesslich Bezirks-ratskanzlei) | im Allgemeinen | 150 000 | 30 000 |
-| gebundene Ausgaben gemäss §§ 60 ff. GPR<sup>[^6]</sup> | 1 000 000 | 200 000 |  |
-| n. Statthalteramt |  | 150 000 | 30 000 |
+| a. Generalsekretariat |  | 500 000 | 100 000 |
+| b. Justizvollzug und Wiedereingliederung | im Allgemeinen | 1 000 000 | 200 000 |
+| gebundene Ausgaben gemäss §§ 14 ff. des Straf- und Justizvollzugsgesetzes vom 19. Juni 2006 (StJVG)<sup>[^12]</sup> | unbegrenzt | unbegrenzt |  |
+| c. Oberstaatsanwaltschaft | im Allgemeinen | 1 000 000 | 200 000 |
+| gebundene Ausgaben gemäss Art. 422 ff. der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 (StPO)<sup>[^13]</sup> in Verbindung mit Anhang 2 FCV<sup>[^9]</sup> | unbegrenzt | unbegrenzt |  |
+| d. Oberjugendanwaltschaft | im Allgemeinen | 1 000 000 | 200 000 |
+| gebundene Ausgaben gemäss §§ 33 ff. StJVG<sup>[^12]</sup>, Art. 44 f. der Schweizerischen Jugendstrafprozessordnung vom 20. März 2009 und Art. 422 ff. StPO<sup>[^13]</sup> in Verbindung mit Anhang 2 FCV<sup>[^9]</sup> | unbegrenzt | unbegrenzt |  |
+| e. Gemeindeamt | im Allgemeinen | 1 000 000 | 200 000 |
+| gebundene Ausgaben gemäss §§ 156 ff. des Gemeindegesetzes vom 20. April 2015<sup>[^14]</sup> und §§ 41ff. der Gemeindeverordnung vom 29. Juni 2016<sup>[^15]</sup> in Verbindung mit Anhang 2 FCV<sup>[^9]</sup> | unbegrenzt | unbegrenzt |  |
+| f. Handelsregisteramt |  | 300 000 | 60 000 |
+
+|  |  |  | einmalig bis (in Fr.) | jährlich wiederkehrend bis (in Fr.) |
+|---|---|---|---|---|
+| g. Statistisches Amt |  | im Allgemeinen | 300 000 | 60 000 |
+| gebundene Ausgaben gemäss §§ 60 ff. und 95 des Gesetzes über die politischen Rechte vom 1. September 2003 (GPR)<sup>[^16]</sup> | 1 000 000 | 200 000 |  |  |
+| h. Staatsarchiv |  |  | 300 000 | 60 000 |
+| i. Fachstelle Gleichstellung |  |  | 150 000 | 30 000 |
+| j. Fachstelle Integration |  |  | 150 000 | 30 000 |
+| k. Fachstelle Kultur |  |  | 150 000 | 30 000 |
+| l.<sup>[^5]</sup> Fachstelle Religion |  |  | 150 000 | 30 000 |
+| m. Kantonale Opferhilfestelle |  | im Allgemeinen | 150 000 | 30 000 |
+| gebundene Ausgaben gemäss §§ 8 ff. des Einführungsgesetzes zum Opferhilfegesetz vom 25. Juni 1995<sup>[^17]</sup> | 1 000 000 | 200 000 |  |  |
+| gebundene Ausgaben gemäss Art. 16 des Bundesgesetzes über die Hilfe an Opfer von Straftaten vom 23. März 2007<sup>[^18]</sup> | 1 000 000 | 200 000 |  |  |
+| n. | Bezirksratspräsidentin oder Bezirksratspräsident (einschliesslich Bezirks-ratskanzlei) | im Allgemeinen | 150 000 | 30 000 |
+| gebundene Ausgaben gemäss §§ 60 ff. GPR<sup>[^16]</sup> | 1 000 000 | 200 000 |  |  |
+| o. Statthalteramt |  |  | 150 000 | 30 000 |
 
 [^1]: OS 78, 185; Begründung siehe ABl 2023-03-31.
 [^2]: Inkrafttreten: 1. Juli 2023.
-[^3]: LS 170.4. LS 172.1. LS 172.11. LS 172.110.11. LS 172.16. LS 331. LS 341. LS 611.2. SR 211.112.2. SR 312.0. SR 312.5.
-[^4]: LS 131.1.
-[^5]: LS 131.11.
-[^6]: LS 161.
+[^3]: LS 172.1.
+[^4]: LS 172.11.
+[^5]: Eingefügt durch Vfg. vom 8. Mai 2025 (OS 80, 129; ABl 2025-05-16). In Kraft seit 1. Juli 2025.
+[^6]: Fassung gemäss Vfg. vom 8. Mai 2025 (OS 80, 129; ABl 2025-05-16). In Kraft seit 1. Juli 2025.
+[^7]: LS 172.16.
+[^8]: LS 172.110.11.
+[^9]: LS 611.2.
+[^10]: LS 170.4.
+[^11]: SR 211.112.2.
+[^12]: LS 331.
+[^13]: SR 312.0.
+[^14]: LS 131.1.
+[^15]: LS 131.11.
+[^16]: LS 161.
+[^17]: LS 341.
+[^18]: SR 312.5.
