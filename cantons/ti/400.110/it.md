@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "400.110"
 title: "Regolamento della legge della scuola"
 lang: "it"
-version: "2022-02-25"
-source: "https://www.lexfind.ch/tolv/214062/it"
+version: "2025-07-01"
+source: "https://www.lexfind.ch/tolv/254082/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21032"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Regolamento
 della legge della scuola
 (RLSc)1
-(del 19 maggio 1992)
+del 19 maggio 1992 (stato 1° luglio 2025)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
 richiamati
@@ -25,10 +25,10 @@ dipartimenti del 25 giugno 1928,2
 decreta:
 TITOLO I
 Disposizioni generali
-Dipartimento e unità amministrative3
+Dipartimento e unità amministrative
 (art. 8 Lsc)
 1Il Dipartimento dell’educazione, della cultura e dello sport (di seguito Dipartimento) è
-Art. 14
+Art. 13
 competente per l’applicazione della legge della scuola del 1° febbraio 1990 (di seguito legge) e del
 presente regolamento.
 2Le unità amministrative subordinate designate genericamente nel presente regolamento sono:
@@ -37,41 +37,39 @@ b) con il termine sezioni dell’insegnamento e della formazione: la Sezione del
 la Sezione dell’insegnamento medio, la Sezione della pedagogia speciale, la Sezione
 dell’insegnamento medio superiore, la Sezione della formazione industriale, agraria, artigianale
 e artistica, la Sezione della formazione commerciale e dei servizi, la Sezione della formazione
-sanitaria e sociale e l’Ufficio della formazione continua e dell’innovazione.5
-Competenze decisionali in materia finanziaria6
-Art. 1a7 Le competenze decisionali in materia di spesa a gestione corrente sono attribuite come
+sanitaria e sociale e l’Ufficio della formazione continua e dell’innovazione.4
+Competenze decisionali in materia finanziaria
+Art. 1a5 Le competenze decisionali in materia di spesa a gestione corrente sono attribuite come
 segue:
-a) al caposezione o al responsabile CRB fino a fr. 10’000.–;8
+a) al caposezione o al responsabile CRB fino a fr. 10’000.–;6
 b) al capodivisione per importi superiori a fr. 10’000.- e fino a fr. 30’000.–;
 c) al direttore del Dipartimento per importi superiori a fr. 30’000.– e fino a fr. 100’000.–;
 d) al Consiglio di Stato per importi superiori a fr. 100’000.–.
 Obbligo scolastico e formativo
-Art. 1b9 Le disposizioni particolari concernenti la frequenza delle scuole obbligatorie e l’obbligo
+Art. 1b7 Le disposizioni particolari concernenti la frequenza delle scuole obbligatorie e l’obbligo
 formativo sono stabilite nelle leggi speciali e nei rispettivi regolamenti di applicazione.
 Ammissione alle scuole cantonali
+a) condizioni del domicilio
+Art. 1c8 1Nelle scuole cantonali sono ammessi gli allievi domiciliati in Ticino; nel dubbio, è
+richiesta l’attestazione del Comune di domicilio.
 
 Titolo modificato dal R 8.4.2020; in vigore dal 1.6.2020 - BU 2020, 124; precedente modifica: BU 2003,
 369.
 2 Ingresso modificato dal R 23.12.2014; in vigore dal 30.12.2014 - BU 2014, 594.
-3 Nota marginale modificata dal R 1.7.2014; in vigore a partire dall’anno scolastico 2014/2015 - BU 2014,
-340.
-4 Art. modificato dal R 1.7.2014; in vigore a partire dall’anno scolastico 2014/2015 - BU 2014, 340.
-5 Lett. modificata dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 462.
-6 Nota marginale modificata dal R 23.12.2014; in vigore dal 30.12.2014 - BU 2014, 594; precedente
-modifica: BU 2014, 340.
-7 Art. modificato dal R 23.12.2014; in vigore dal 30.12.2014 - BU 2014, 594; precedenti modifiche: BU
+3 Art. modificato dal R 1.7.2014; in vigore dal 1.9.2014 - BU 2014, 340.
+4 Lett. modificata dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 462.
+5 Art. modificato dal R 23.12.2014; in vigore dal 30.12.2014 - BU 2014, 594; precedenti modifiche: BU
 1994, 607; BU 2014, 340.
-8 Lett. modificata dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 462.
-9 Art. modificato dal R 26.5.2021; in vigore dal 1.9.2021 - BU 2021, 174; precedenti modifiche: BU 1994,
-607; BU 2014, 340; BU 2014, 594.
+6 Lett. modificata dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 462.
+7 Art. modificato dal R 26.5.2021; in vigore dal 1.9.2021 - BU 2021, 174; precedenti modifiche: BU 1994,
+607; BU 2014, 340 e 594.
+8 Art. modificato dal R 23.12.2014; in vigore dal 30.12.2014 - BU 2014, 594; precedenti modifiche: BU
+1994, 607; BU 2009, 179; BU 2012, 282; BU 2014, 340.
 1
 
 1
 
 400.110
-a) condizioni del domicilio10
-Art. 1c11 1Nelle scuole cantonali sono ammessi gli allievi domiciliati in Ticino; nel dubbio, è
-richiesta l’attestazione del Comune di domicilio.
 2È assimilata al domicilio la residenza in Ticino autorizzata secondo le disposizioni in materia di
 polizia degli stranieri.
 3Allievi domiciliati fuori Cantone possono essere eccezionalmente ammessi, tenendo conto delle
@@ -80,65 +78,64 @@ ragioni invocate e commisurandole con l’aggravio che ne deriva all’istituto 
 4L’ammissione dei non domiciliati è autorizzata dalle Divisioni per le rispettive scuole,
 congiuntamente con la decisione sulla tassa, riservata la facoltà di reclamo e quella di ricorso al
 Consiglio di Stato.
-b) tasse12
-(art. 7 cpv. 1bis e 4 Lsc)
-Art. 1d13 1Per l’ammissione dei non domiciliati è prelevata la tassa annua seguente:
-a) scuola media fr. 7’500.–;
-b) scuole medie superiori e scuole professionali di base a tempo pieno fr. 15’000.–;
-c) scuole speciali fr. 44’000.–;
-d) scuole dell’infanzia ed elementari: la tassa è decisa dal Municipio.
+
+b) tasse9
+(art. 4 e 7 cpv. 1bis Lsc)
+Art. 1d10 1Per l’ammissione dei non domiciliati è prelevata la tassa annua seguente:
+a) scuola media fr. 8’250.–;
+b) scuole medie superiori e scuole professionali di base a tempo pieno fr. 16’500.–;
+c) scuole speciali fr. 48’400.–;
+d) scuole dell’infanzia ed elementari: la tassa è decisa dal Municipio.11
 2Sono riservate le convenzioni con altri Cantoni o Paesi.
 3La tassa può essere ridotta secondo libero apprezzamento, segnatamente nel caso di allievi ospiti
 nell’ambito di scambi scolastici; nell’ambito di scambi individuali di allievi tra Cantoni, qualora il
 medesimo principio venga applicato dal Cantone partner, la tassa non è percepita per gli allievi del
-Cantone partner che frequentano la scuola per un anno al massimo.14
+Cantone partner che frequentano la scuola per un anno al massimo.12
 Collaborazioni con altre scuole
-Art. 1e15 Il Dipartimento può sottoscrivere convenzioni che prevedono collaborazioni tra scuole
+Art. 1e13 Il Dipartimento può sottoscrivere convenzioni che prevedono collaborazioni tra scuole
 ticinesi e scuole di altri Cantoni o estere quando esse sono nell’interesse degli allievi e del sistema
 scolastico.
 Programmi e piani di studio delle scuole professionali
-Art. 1f16 L’approvazioni di programmi e piani di studio delle scuole professionali, per quanto non
+Art. 1f14 L’approvazioni di programmi e piani di studio delle scuole professionali, per quanto non
 previsto da norme federali, compete al Dipartimento.
 Innovazioni e sperimentazioni
 (art. 13 Lsc)
 a) proposte
 1Oltre al Dipartimento, agli organi scolastici cantonali e agli organi degli istituti, possono
-Art. 217
+Art. 215
 proporre sperimentazioni e innovazioni le associazioni magistrali, le associazioni di docenti di
 determinati ordini di scuola o di materia e i gruppi di docenti appositamente costituiti.
 2Per lo studio delle proposte il Dipartimento può allestire gruppi di lavoro con riferimento ai disposti
 del regolamento concernente le commissioni, i gruppi di lavoro e le rappresentanze presso enti di
-nomina del Consiglio di Stato del 6 maggio 2008.18
-
-Nota marginale modificata dal R 23.12.2014; in vigore dal 30.12.2014 - BU 2014, 594; precedente
-modifica: BU 2014, 340.
-11 Art. modificato dal R 23.12.2014; in vigore dal 30.12.2014 - BU 2014, 594; precedenti modifiche: BU
-1994, 607; BU 2009, 179; BU 2012, 282; BU 2014, 340.
-12 Nota marginale modificata dal R 12.5.2021; in vigore dal 1.6.2021 - BU 2021, 166; precedente modifica:
+nomina del Consiglio di Stato del 6 maggio 2008.16
+b) presentazione e preavviso
+1Le proposte di innovazione e di sperimentazione sono da presentare agli organi
+Art. 317
+competenti designati dalla legge (Consiglio di Stato, Dipartimento, organi scolastici cantonali), i quali
+le esaminano, prendono posizione in merito e, se del caso, elaborano o fanno elaborare il relativo
+progetto.
+Nota marginale modificata dal R 12.5.2021; in vigore dal 1.6.2021 - BU 2021, 166; precedente modifica:
 BU 2014, 340.
-13 Art. modificato dal R 23.12.2014; in vigore dal 30.12.2014 - BU 2014, 594; precedenti modifiche: BU
-2014, 53; BU 2014, 340.
-14 Cpv. modificato dal R 12.5.2021; in vigore dal 1.6.2021 - BU 2021, 166.
-15 Art. modificato dal R 23.12.2014; in vigore dal 30.12.2014 - BU 2014, 594; precedente modifica: BU
+10 Art. modificato dal R 23.12.2014; in vigore dal 30.12.2014 - BU 2014, 594; precedenti modifiche: BU
+2014, 53 e 340.
+11 Cpv. modificato dal R 18.12.2024; in vigore dal 1.7.2025 - BU 2024, 348.
+12 Cpv. modificato dal R 12.5.2021; in vigore dal 1.6.2021 - BU 2021, 166.
+13 Art. modificato dal R 23.12.2014; in vigore dal 30.12.2014 - BU 2014, 594; precedente modifica: BU
 2014, 340.
-16 Art. modificato dal R 23.12.2014; in vigore dal 30.12.2014 - BU 2014, 594; precedente modifica: BU
+14 Art. modificato dal R 23.12.2014; in vigore dal 30.12.2014 - BU 2014, 594; precedente modifica: BU
 2014, 340.
-17 Art. modificato dal R 1.7.2014; in vigore a partire dall’anno scolastico 2014/2015 - BU 2014, 340;
-precedenti modifiche: BU 2002, 195; BU 2012, 282.
-18 Cpv. introdotto dal R 5.9.2018; in vigore dal 1.9.2018 - BU 2018, 341.
-10
+15 Art. modificato dal R 1.7.2014; in vigore dal 1.9.2014 - BU 2014, 340; precedenti modifiche: BU 2002,
+195; BU 2012, 282.
+16 Cpv. introdotto dal R 5.9.2018; in vigore dal 1.9.2018 - BU 2018, 341.
+17 Art. modificato dal R 1.7.2014; in vigore dal 1.9.2014 - BU 2014, 340.
+9
 
 2
 
 400.110
-b) presentazione e preavviso
-1Le proposte di innovazione e di sperimentazione sono da presentare agli organi
-Art. 319
-competenti designati dalla legge (Consiglio di Stato, Dipartimento, organi scolastici cantonali), i quali
-le esaminano, prendono posizione in merito e, se del caso, elaborano o fanno elaborare il relativo
-progetto.
 2Le proposte concernenti i singoli istituti presentate agli organi competenti sono preavvisate dagli
 organi di conduzione degli istituti interessati.
+
 c) contenuto ed eccezioni
 1Le proposte devono indicare:
 Art. 4
@@ -169,59 +166,58 @@ Art. 6
 Un’eventuale revoca avviene, di regola, al termine dell’anno scolastico.
 
 Concessione deroga temporanea
-Art. 6a20 La concessione della deroga temporanea prevista dall’art. 13 cpv. 3 lett. b) della legge
+Art. 6a18 La concessione della deroga temporanea prevista dall’art. 13 cpv. 3 lett. b) della legge
 spetta alle Divisioni.
 Eccezioni al mercoledì pomeriggio
-Art. 6b21 La concessione delle eccezioni previste dall’art. 15 cpv. 6 della legge spetta alle rispettive
+Art. 6b19 La concessione delle eccezioni previste dall’art. 15 cpv. 6 della legge spetta alle rispettive
 sezioni dell’insegnamento e della formazione; è data facoltà di reclamo alla sezione che ha
 concesso l’eccezione.
 Comprensori di frequenza
-Art. 6c22 La definizione dei comprensori di frequenza prevista dall’art. 16 della legge spetta al
+Art. 6c20 La definizione dei comprensori di frequenza prevista dall’art. 16 della legge spetta al
 Dipartimento; è data facoltà di reclamo allo stesso Dipartimento.
 Art. 7
 
-…23
+…21
 TITOLO II
 Organi degli istituti scolastici
 Capitolo primo
 Organi di conduzione degli istituti cantonali
 
-Art. modificato dal R 1.7.2014; in vigore a partire dall’anno scolastico 2014/2015 - BU 2014, 340.
-Art. modificato dal R 1.7.2014; in vigore a partire dall’anno scolastico 2014/2015 - BU 2014, 340;
-precedente modifica: BU 2003, 369.
-21 Art. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 462; precedenti modifiche: BU 2003,
+Composizione
+(art. 27 cpv. 1 Lsc)
+Art. 822
+La composizione della direzione di istituto è quella stabilita dall’art. 27 cpv. 1 della legge.
+
+Art. modificato dal R 1.7.2014; in vigore dal 1.9.2014 - BU 2014, 340; precedente modifica: BU 2003,
+369.
+19 Art. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 462; precedenti modifiche: BU 2003,
 369; BU 2014, 340.
-22 Art. modificato dal R 1.7.2014; in vigore a partire dall’anno scolastico 2014/2015 - BU 2014, 340;
-precedente modifica: BU 2003, 369.
-23 Art. abrogato dal R 1.7.2014; in vigore a partire dall’anno scolastico 2014/2015 - BU 2014, 340.
-19
-20
+20 Art. modificato dal R 1.7.2014; in vigore dal 1.9.2014 - BU 2014, 340; precedente modifica: BU 2003,
+369.
+21 Art. abrogato dal R 1.7.2014; in vigore dal 1.9.2014 - BU 2014, 340.
+22 Art. modificato dal R 1.7.2014; in vigore dal 1.9.2014 - BU 2014, 340.
+18
 
 3
 
 400.110
-
-Composizione
-(art. 27 cpv. 1 Lsc)
-Art. 824
-La composizione della direzione di istituto è quella stabilita dall’art. 27 cpv. 1 della legge.
 Il direttore
 (art. 28 e 29 Lsc)
 a) compiti
-1I compiti specifici del direttore sono stabiliti dall’art. 29 della legge.25
+1I compiti specifici del direttore sono stabiliti dall’art. 29 della legge.23
 Art. 9
 2L’opera di vigilanza e di consulenza pedagogico-didattica riguarda:
 a) l’insegnamento, specialmente nei suoi aspetti pedagogici generali;
 b) i rapporti fra le componenti dell’istituto;
 c) la partecipazione alla vita dell’istituto;
-d) il rispetto delle norme che disciplinano il rapporto d’impiego del personale scolastico.26
+d) il rispetto delle norme che disciplinano il rapporto d’impiego del personale scolastico.24
 3Per quanto riguarda l’insegnamento, riservate le competenze degli organi scolastici cantonali, il
 direttore:
 a) assicura contributi e verifiche all’attività dei docenti mediante assistenza a lezioni, colloqui ed
 esame della documentazione didattica e dei piani di lavoro annuali;
 b) presta particolare assistenza ai docenti neoassunti;
 c) richiede all’occorrenza l’intervento o la collaborazione degli organi scolastici cantonali previsti
-dall’art. 11 della legge.27
+dall’art. 11 della legge.25
 b) requisiti
 1Il direttore dev’essere in possesso dei titoli richiesti per l’assunzione nel grado e
 Art. 10
@@ -252,18 +248,7 @@ nell’ordine di scuola in cui opera, dell’abilitazione all’insegnamento e, 
 d’insegnamento di almeno 4 anni.
 2In difetto dell’abilitazione all’insegnamento, il vicedirettore assunto è tenuto a conseguirla.
 c) riduzione d’orario
-
-Art. modificato dal R 1.7.2014; in vigore a partire dall’anno scolastico 2014/2015 - BU 2014, 340.
-Cpv. modificato dal R 1.7.2014; in vigore a partire dall’anno scolastico 2014/2015 - BU 2014, 340.
-26 Lett. modificata dal R 12.7.2016; in vigore dal 1.8.2016 - BU 2016, 345.
-27 Lett. modificata dal R 1.7.2014; in vigore a partire dall’anno scolastico 2014/2015 - BU 2014, 340.
-24
-25
-
-4
-
-400.110
-Art. 1528 1La funzione di vicedirettore negli istituti di scuola media comporta una riduzione
+Art. 1526 1La funzione di vicedirettore negli istituti di scuola media comporta una riduzione
 dell’orario settimanale d’insegnamento di 5 ore-lezione oltre a un’ora-lezione ogni 65 allievi o
 frazione residua di almeno metà di questo numero, ritenuto un massimo di 12 ore-lezione.
 2La funzione di vicedirettore negli istituti di scuola speciale comporta una riduzione dell’orario
@@ -271,27 +256,39 @@ settimanale d’insegnamento di 16 ore-lezione.
 3La riduzione dell’orario settimanale d’insegnamento per i vicedirettori degli istituti del settore
 postobbligatorio è inserita nella dotazione oraria di direzione di questi ultimi di cui all’art. 20.
 4Le modalità di rientro nell’insegnamento del vicedirettore sono quelle previste per il direttore.
-d) numero dei vicedirettori29
-Art. 1630 1Ogni istituto di scuola media e di scuola speciale ha un vicedirettore.
+Cpv. modificato dal R 1.7.2014; in vigore dal 1.9.2014 - BU 2014, 340.
+Lett. modificata dal R 12.7.2016; in vigore dal 1.8.2016 - BU 2016, 345.
+25 Lett. modificata dal R 1.7.2014; in vigore dal 1.9.2014 - BU 2014, 340.
+26 Art. modificato dal R 23.5.2018; in vigore dal 1.8.2018 - BU 2018, 190; precedenti modifiche: BU 2007,
+695; BU 2016, 346.
+23
+24
+
+4
+
+400.110
+
+d) numero dei vicedirettori
+Art. 1627 1Ogni istituto di scuola media e di scuola speciale ha un vicedirettore.
 2Il numero dei vicedirettori degli istituti del settore postobbligatorio dipende dalla dotazione oraria di
 direzione di questi ultimi di cui all’art. 20.
 Membri del consiglio di direzione eletti dai docenti
 (art. 34 Lsc)
-a) designazione31
-Art. 1732 1Il collegio dei docenti elegge i membri del consiglio di direzione di sua spettanza; la
+a) designazione
+Art. 1728 1Il collegio dei docenti elegge i membri del consiglio di direzione di sua spettanza; la
 designazione è ratificata dal Consiglio di Stato.
 2I candidati alla carica di membro del consiglio di direzione devono essere docenti nominati o
 incaricati almeno a metà tempo, avere un’esperienza d’insegnamento di almeno 3 anni e avere la
 sede di servizio nella sede interessata.
 3L’attività complessiva esercitata dai membri del consiglio di direzione eletti dai docenti dev’essere
 equivalente ad almeno 3/4 dell’onere d’insegnamento a orario completo.
-b) numero dei membri33
-Art. 1834 1Ogni istituto di scuola media e di scuola speciale ha due membri del consiglio di
+b) numero dei membri
+Art. 1829 1Ogni istituto di scuola media e di scuola speciale ha due membri del consiglio di
 direzione eletti dai docenti.
 2Il numero dei membri del consiglio di direzione eletti dai docenti degli istituti del settore
 postobbligatorio dipende dalla dotazione oraria di direzione di questi ultimi di cui all’art. 20.
-c) riduzione d’orario35
-Art. 1936 1La funzione di membro del consiglio di direzione eletto dai docenti negli istituti di scuola
+c) riduzione d’orario
+Art. 1930 1La funzione di membro del consiglio di direzione eletto dai docenti negli istituti di scuola
 media comporta una riduzione dell’orario settimanale d’insegnamento di 2 ore-lezione oltre a un’oralezione ogni 68 allievi o frazione residua di almeno metà di questo numero, ritenuto un massimo di
 9 ore-lezione.
 2La funzione di membro del consiglio di direzione eletto dai docenti negli istituti di scuola speciale
@@ -301,28 +298,9 @@ istituti del settore postobbligatorio è inserita nella dotazione oraria di dire
 all’art. 20.
 4Al termine del loro mandato i membri del consiglio di direzione eletti dai docenti sono reintegrati
 nella funzione da loro occupata all’inizio dello stesso, con precedenza rispetto ai docenti entrati
-successivamente nell’istituto.37
-Dotazione di direzione negli istituti del settore postobbligatorio38
-
-Art. modificato dal R 23.5.2018; in vigore dal 1.8.2018 - BU 2018, 190; precedenti modifiche: BU 2007,
-695; BU 2016, 346.
-29 Nota marginale modificata dal R 23.5.2018; in vigore dal 1.8.2018 - BU 2018, 190.
-30 Art. modificato dal R 23.5.2018; in vigore dal 1.8.2018 - BU 2018, 190; precedenti modifiche: BU 2003,
-369; BU 2016, 346.
-31 Nota marginale modificata dal R 23.5.2018; in vigore dal 1.8.2018 - BU 2018, 190.
-32 Art. modificato dal R 23.5.2018; in vigore dal 1.8.2018 - BU 2018, 190.
-33 Nota marginale modificata dal R 23.5.2018; in vigore dal 1.8.2018 - BU 2018, 190.
-34 Art. modificato dal R 23.5.2018; in vigore dal 1.8.2018 - BU 2018, 190.
-35 Nota marginale modificata dal R 23.5.2018; in vigore dal 1.8.2018 - BU 2018, 190.
-36 Art. modificato dal R 23.5.2018; in vigore dal 1.8.2018 - BU 2018, 190.
-37 Cpv. introdotto dal R 22.8.2018; in vigore dal 24.8.2018 - BU 2018, 329.
-38 Nota marginale modificata dal R 23.5.2018; in vigore dal 1.8.2018 - BU 2018, 190.
-28
-
-5
-
-400.110
-Art. 2039 1Gli istituti del settore postobbligatorio dispongono di una dotazione oraria di direzione
+successivamente nell’istituto.31
+Dotazione di direzione negli istituti del settore postobbligatorio
+Art. 2032 1Gli istituti del settore postobbligatorio dispongono di una dotazione oraria di direzione
 che comprende le riduzioni dell’orario settimanale d’insegnamento dei direttori, vicedirettori, dei
 membri del consiglio di direzione eletti dai docenti; essa considera il saldo positivo o negativo del
 direttore rispetto alle 4 ore-lezione di cui all’art. 11.
@@ -334,8 +312,20 @@ procedura per la designazione dei membri del consiglio di direzione eletti dai d
 in carica per il nuovo quadriennio.
 4Nel caso di istituti o centri professionali con esigenze particolari, il Dipartimento può derogare ai
 parametri indicati ai capoversi 2 e 3.
-Ripartizione delle riduzioni d’orario40
-Art. 20a41 1Nel contesto definito dalle disposizioni precedenti, prima di iniziare la procedura per la
+Ripartizione delle riduzioni d’orario
+27 Art. modificato dal R 23.5.2018; in vigore dal 1.8.2018 - BU 2018, 190; precedenti modifiche: BU 2003,
+
+369; BU 2016, 346.
+28 Art. modificato dal R 23.5.2018; in vigore dal 1.8.2018 - BU 2018, 190.
+29 Art. modificato dal R 23.5.2018; in vigore dal 1.8.2018 - BU 2018, 190.
+30 Art. modificato dal R 23.5.2018; in vigore dal 1.8.2018 - BU 2018, 190.
+31 Cpv. introdotto dal R 22.8.2018; in vigore dal 24.8.2018 - BU 2018, 329.
+32 Art. modificato dal R 23.5.2018; in vigore dal 1.8.2018 - BU 2018, 190; precedente modifica: BU 2007,
+695.
+5
+
+400.110
+Art. 20a33 1Nel contesto definito dalle disposizioni precedenti, prima di iniziare la procedura per la
 designazione dei membri del consiglio di direzione eletti dai docenti che entreranno in carica per il
 nuovo biennio, i consigli di direzione degli istituti del settore postobbligatorio decidono, con l’avvallo
 della Divisione competente, la ripartizione delle riduzioni dell’orario settimanale d’insegnamento tra
@@ -346,7 +336,7 @@ speciali possono decidere, con l’avvallo della Divisione della scuola, una div
 riduzioni dell’orario settimanale d’insegnamento dei vicedirettori e dei membri del consiglio di
 direzione eletti dai docenti.
 Conversione delle risorse
-Art. 20b42 1Il consiglio di direzione può chiedere alla Divisione di convertire delle ore-lezione
+Art. 20b34 1Il consiglio di direzione può chiedere alla Divisione di convertire delle ore-lezione
 attribuite ai vicedirettori e ai membri del consiglio di direzione eletti dai docenti in ore lavorative del
 personale amministrativo con lo scopo di potenziare il lavoro di segretariato.
 2La conversione non genera costi supplementari ed è stabilita a tempo determinato; per determinare
@@ -356,43 +346,28 @@ ore-lezione convertite secondo modalità definite dal Dipartimento.
 sull’ordinamento degli impiegati dello Stato e dei docenti del 15 marzo 1995.
 Art. 21
 
-…43
+…35
 
 Base di calcolo
-Art. 2244 Richiamato l’art. 9 del regolamento sull’onere d’insegnamento dei docenti del 23 maggio
+Art. 2236 Richiamato l’art. 9 del regolamento sull’onere d’insegnamento dei docenti del 23 maggio
 2018, la durata effettiva dell’attività di vicedirettore, rispettivamente di membro del consiglio di
-direzione eletto dai docenti, si ottiene moltiplicando il numero delle ore–lezione di riduzione
-concesse per i coefficienti propri ad ogni grado o ordine di scuola in base a una normativa stabilita
-dal Dipartimento.
+direzione eletto dai docenti, si ottiene moltiplicando il numero delle ore-lezione di riduzione concesse
+per i coefficienti propri ad ogni grado o ordine di scuola in base a una normativa stabilita dal
+Dipartimento.
 Il consiglio di direzione
 (art. 35 Lsc)
 a) compiti
-1I compiti del consiglio di direzione sono definiti dall’art. 35 della legge.45
+1I compiti del consiglio di direzione sono definiti dall’art. 35 della legge.37
 Art. 23
 2La ripartizione dei compiti all’interno del consiglio di direzione è decisa dal consiglio di direzione
 stesso.
 b) riunioni e verbali
-Art. modificato dal R 23.5.2018; in vigore dal 1.8.2018 - BU 2018, 190; precedente modifica: BU 2007,
-695.
-40 Nota marginale modificata dal R 23.5.2018; in vigore dal 1.8.2018 - BU 2018, 190.
-41 Art. modificato dal R 23.5.2018; in vigore dal 1.8.2018 - BU 2018, 190; precedente modifica: BU 2007,
-695.
-42 Art. introdotto dal R 23.5.2018; in vigore dal 1.8.2018 - BU 2018, 190.
-43 Art. abrogato dal R 22.8.2018; in vigore dal 24.8.2018 - BU 2018, 329.
-44 Art. modificato dal R 22.8.2018; in vigore dal 24.8.2018 - BU 2018, 329.
-45 Cpv. modificato dal R 1.7.2014; in vigore a partire dall’anno scolastico 2014/2015 - BU 2014, 340.
-39
-
-6
-
-400.110
 3Il consiglio di direzione si riunisce, di regola, almeno una volta la settimana.
 4Di ogni seduta viene tenuto un verbale.
-
 Il collegio dei docenti
 (art. 36 e 37 Lsc)
 a) membri del collegio
-Art. 2446 1I docenti e le altre figure scolastiche possono essere, a pieno titolo, membri di un solo
+Art. 2438 1I docenti e le altre figure scolastiche possono essere, a pieno titolo, membri di un solo
 collegio; per la definizione fa stato la sede di servizio.
 2Sono considerate figure scolastiche ai sensi del cpv. 1 gli orientatori scolastici e professionali, i
 bibliotecari, i logopedisti, gli psicomotricisti, gli operatori della differenziazione curricolare, gli
@@ -402,8 +377,21 @@ in più sedi, il Dipartimento definisce l’istituto del quale essi sono membri 
 docenti di scuola speciale operanti nella sede, possono partecipare alle sedute del collegio a titolo
 consultivo, compatibilmente con i propri impegni d’insegnamento.
 4Il direttore e il vicedirettore sono membri del collegio dei docenti.
+Art. modificato dal R 23.5.2018; in vigore dal 1.8.2018 - BU 2018, 190; precedente modifica: BU 2007,
+695.
+34 Art. introdotto dal R 23.5.2018; in vigore dal 1.8.2018 - BU 2018, 190.
+35 Art. abrogato dal R 22.8.2018; in vigore dal 24.8.2018 - BU 2018, 329.
+36 Art. modificato dal R 22.8.2018; in vigore dal 24.8.2018 - BU 2018, 329.
+37 Cpv. modificato dal R 1.7.2014; in vigore dal 1.9.2014 - BU 2014, 340.
+38 Art. modificato dal R 12.7.2016; in vigore dal 1.8.2016 - BU 2016, 345.
+33
+
+6
+
+400.110
+
 b) compiti
-Art. 2547 I compiti del collegio dei docenti sono definiti dall’art. 37 della legge. Compiti particolari
+Art. 2539 I compiti del collegio dei docenti sono definiti dall’art. 37 della legge. Compiti particolari
 possono essere previsti dal regolamento interno dell’istituto.
 c) presidenza
 1Il collegio dei docenti designa all’inizio di ogni anno scolastico un presidente cui
@@ -418,7 +406,7 @@ Art. 27
 2La partecipazione alle riunioni è obbligatoria per i membri del collegio.
 3Di regola le riunioni hanno luogo fuori dal tempo di lezione. Riunioni in tempo di lezione sono
 ammesse solo a partire dalle 16.30; in casi eccezionali le sezioni dell’insegnamento e della
-formazione possono concedere delle deroghe.48
+formazione possono concedere delle deroghe.40
 e) partecipazione delle altre componenti alle sedute
 Art. 28
 Una rappresentanza delle altre componenti della scuola può essere invitata dal collegio
@@ -441,41 +429,43 @@ in casi urgenti, all’inizio della seduta, il collegio può inserire nuove trat
 maggioranza assoluta dei membri presenti.
 2Le decisioni sono prese a maggioranza semplice dei membri presenti; le elezioni sono effettuate
 secondo le norme stabilite dal regolamento interno dell’istituto.
-Art. modificato dal R 12.7.2016; in vigore dal 1.8.2016 - BU 2016, 345.
-Art. modificato dal R 1.7.2014; in vigore a partire dall’anno scolastico 2014/2015 - BU 2014, 340.
-48 Cpv. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 462; precedenti modifiche: BU
+3A richiesta anche di un solo membro le elezioni devono essere effettuate a scrutinio segreto.
+4Di ogni seduta viene steso un verbale.
+Istituti di scuola speciale
+(art. 24 Lsc)
+Art. 3241 Per gli istituti di scuola speciale fanno stato le indicazioni previste dal regolamento della
+pedagogia speciale del 14 giugno 2017.
+Capitolo secondo
+Organi di conduzione degli istituti comunali o consortili della scuola dell’infanzia e della
+scuola elementare
+Composizione e finanziamento42
+(art. 27 Lsc)
+Art. modificato dal R 1.7.2014; in vigore dal 1.9.2014 - BU 2014, 340.
+Cpv. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 462; precedenti modifiche: BU
 2003, 369; BU 2014, 340.
-46
-47
+41 Art. modificato dal R 18.12.2024; in vigore dal 1.7.2025 - BU 2024, 348; precedenti modifiche: BU 2003,
+369; BU 2014, 340.
+42 Nota marginale modificata dal R 18.12.2024; in vigore dal 1.7.2025 - BU 2024, 348.
+39
+40
 
 7
 
 400.110
-3A richiesta anche di un solo membro le elezioni devono essere effettuate a scrutinio segreto.
-4Di ogni seduta viene steso un verbale.
-
-Istituti di scuola speciale
-(art. 24 Lsc)
-Art. 3249 Per gli istituti di scuola speciale fanno stato le indicazioni previste dal regolamento della
-pedagogia speciale del 26 giugno 2012.
-Capitolo secondo
-Organi di conduzione degli istituti comunali o consortili della scuola dell’infanzia
-e della scuola elementare
-Composizione e finanziamento
-(art. 27 Lsc e art. 34 cpv. 3 Lstip)
 1La composizione della direzione degli istituti comunali e consortili spetta al municipio,
 Art. 33
 rispettivamente alla delegazione scolastica consortile, sulla base delle possibilità indicate all’art. 27
-cpv. 3 e 4 della legge.50
+cpv. 3 e 4 della legge.43
 2I relativi oneri sono interamente a carico dell’autorità di nomina.
+
 Il direttore
 (art. 30 e 31 Lsc)
 a) compiti
 1I compiti specifici del direttore sono stabiliti dall’art. 31 della legge; negli istituti dove non
 Art. 34
-esiste il consiglio di direzione il direttore assume anche i compiti previsti dall’art. 35 della legge.51
+esiste il consiglio di direzione il direttore assume anche i compiti previsti dall’art. 35 della legge.44
 2Il direttore inoltre:
-a) coordina l’organizzazione dei servizi e delle attività extrascolastiche;52
+a) coordina l’organizzazione dei servizi e delle attività extrascolastiche;45
 b) coordina l’utilizzazione delle infrastrutture scolastiche.
 b) vigilanza e consulenza
 Art. 35
@@ -483,41 +473,26 @@ L’opera di vigilanza e di consulenza pedagogico-didattica riguarda:
 a) le attività educative e l’insegnamento;
 b) i rapporti con gli allievi e i genitori;
 c) la vita dell’istituto;
-d) il rispetto delle norme che disciplinano il rapporto d’impiego del personale scolastico.53
+d) il rispetto delle norme che disciplinano il rapporto d’impiego del personale scolastico.46
 c) attività educative e insegnamento
 Art. 36
 Per quanto riguarda le attività educative e l’insegnamento, il direttore:
 a) collabora con l’ispettorato, assumendo i compiti pedagogico-didattici che esso gli attribuisce
-sulla base delle indicazioni cantonali;54
+sulla base delle indicazioni cantonali;47
 b) presta particolare assistenza ai docenti neoassunti;
 c) richiede, all’occorrenza, l’intervento o la collaborazione degli organi scolastici cantonali previsti
-dall’art. 11 della legge.55
+dall’art. 11 della legge.48
 d) requisiti
 1Il direttore deve essere in possesso di un titolo accademico o di un’abilitazione
 Art. 37
-all’insegnamento nelle scuole elementari o nelle scuole dell’infanzia.56
+all’insegnamento nelle scuole elementari o nelle scuole dell’infanzia.49
 2Egli deve inoltre possedere, di regola, un’esperienza d’insegnamento di almeno 4 anni ed eventuali
 altri requisiti, indicati nel bando di concorso, richiesti dallo specifico carattere di determinati istituti.
 e) onere di lavoro
-Art. modificato dal R 1.7.2014; in vigore a partire dall’anno scolastico 2014/2015 - BU 2014, 340;
-precedente modifica: BU 2003, 369.
-50 Cpv. modificato dal R 1.7.2014; in vigore a partire dall’anno scolastico 2014/2015 - BU 2014, 340.
-51 Cpv. modificato dal R 1.7.2014; in vigore a partire dall’anno scolastico 2014/2015 - BU 2014, 340.
-52 Lett. modificata dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 286.
-53 Lett. modificata dal R 12.7.2016; in vigore dal 1.8.2016 - BU 2016, 345.
-54 Lett. modificata dal R 1.7.2014; in vigore a partire dall’anno scolastico 2014/2015 - BU 2014, 340.
-55 Lett. modificata dal R 1.7.2014; in vigore a partire dall’anno scolastico 2014/2015 - BU 2014, 340.
-56 Cpv. modificato dal R 1.7.2014; in vigore a partire dall’anno scolastico 2014/2015 - BU 2014, 340;
-precedente modifica: BU 2001, 370.
-49
-
-8
-
-400.110
-Art. 3857 1Il direttore può essere assunto a tempo pieno o a tempo parziale non inferiore a metà
+Art. 3850 1Il direttore può essere assunto a tempo pieno o a tempo parziale non inferiore a metà
 tempo.
 2In caso di assunzione parziale, non può assumere la funzione di docente titolare o di materie
-speciali nell’istituto di cui è direttore.58
+speciali nell’istituto di cui è direttore.51
 Il vicedirettore
 (art. 30 e 31 Lsc)
 a) compiti
@@ -525,14 +500,33 @@ Art. 39
 Il vicedirettore collabora con il direttore nello svolgimento delle sue funzioni e, in caso di
 assenza o di impedimento del direttore, ne assume i compiti e le responsabilità.
 b) requisiti
+Cpv. modificato dal R 1.7.2014; in vigore dal 1.9.2014 - BU 2014, 340.
+Cpv. modificato dal R 1.7.2014; in vigore dal 1.9.2014 - BU 2014, 340.
+45 Lett. modificata dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 286.
+46 Lett. modificata dal R 12.7.2016; in vigore dal 1.8.2016 - BU 2016, 345.
+47 Lett. modificata dal R 1.7.2014; in vigore dal 1.9.2014 - BU 2014, 340.
+48 Lett. modificata dal R 1.7.2014; in vigore dal 1.9.2014 - BU 2014, 340.
+49 Cpv. modificato dal R 1.7.2014; in vigore dal 1.9.2014 - BU 2014, 340; precedente modifica: BU 2001,
+370.
+50 Disposizione transitoria:
+L’Ufficio delle scuole comunali può autorizzare deroghe al principio di cui all’art. 38 cpv. 2 per il solo anno
+scolastico 2015/2016; in vigore dal 1.8.2015 - BU 2015, 286.
+51 Cpv. introdotto dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 286.
+43
+44
+
+8
+
+400.110
 1Il vicedirettore deve essere in possesso dei requisiti indicati nell’art. 37 cpv. 1 del
 Art. 40
 presente regolamento.
 c) onere di lavoro
 2Il vicedirettore può essere assunto a tempo pieno, a tempo parziale oppure senza riduzione
 dell’onere d’insegnamento; in quest’ultimo caso egli beneficia di un compenso stabilito dall’autorità
-di nomina.59
-3Valgono le disposizioni previste dall’art. 22.60
+di nomina.52
+3Valgono le disposizioni previste dall’art. 22.53
+
 d) numero dei vicedirettori
 Art. 41
 Il numero dei vicedirettori di un istituto comunale o consortile è deciso dal municipio,
@@ -552,64 +546,65 @@ c) requisiti
 incaricati almeno a metà tempo nella sede interessata, avere un’esperienza d’insegnamento di
 almeno 3 anni e avere la sede di servizio nella sede interessata.
 d) numero dei membri
-Art. 4461 Il numero dei membri eletti dai docenti è stabilito dall’autorità di nomina, riservate le
+Art. 4454 Il numero dei membri eletti dai docenti è stabilito dall’autorità di nomina, riservate le
 disposizioni dell’art. 34 cpv. 1 della legge.
 e) riduzione dell’onere d’insegnamento
 1La funzione di membro del consiglio di direzione comporta:
 Art. 45
-a) una riduzione settimanale dell’onere d’insegnamento, oppure62
-b) nel caso di un docente assunto a tempo parziale, un incarico aggiuntivo.63
+a) una riduzione settimanale dell’onere d’insegnamento, oppure55
+b) nel caso di un docente assunto a tempo parziale, un incarico aggiuntivo.56
 2Se quanto previsto al cpv. 1 non è possibile, l’autorità di nomina corrisponde un adeguato
 compenso.
-3Valgono le disposizioni previste dall’art. 22.64
-Disposizione transitoria:
-L’Ufficio delle scuole comunali può autorizzare deroghe al principio di cui all’art. 38 cpv. 2 per il solo anno
-scolastico 2015/2016; in vigore dal 1.8.2015 - BU 2015, 286.
-58 Cpv. introdotto dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 286.
-59 Cpv. modificato dal R 26.6.2012; in vigore dal 1.8.2012 - BU 2012, 282.
-60 Cpv. modificato dal R 22.8.2018; in vigore dal 24.8.2018 - BU 2018, 329.
-61 Art. modificato dal R 1.7.2014; in vigore a partire dall’anno scolastico 2014/2015 - BU 2014, 340;
-precedente modifica: BU 1996, 417.
-62 Lett. modificata dal R 26.6.2012; in vigore dal 1.8.2012 - BU 2012, 282.
-63 Lett. modificata dal R 26.6.2012; in vigore dal 1.8.2012 - BU 2012, 282.
-64 Cpv. modificato dal R 22.8.2018; in vigore dal 24.8.2018 - BU 2018, 329.
-57
-
-9
-
-400.110
-
+3Valgono le disposizioni previste dall’art. 22.57
 f) sostituzione, orario e termine del mandato
 1Per la sostituzione dei docenti titolari e contitolari eletti nel consiglio di direzione che
 Art. 46
 beneficiano di una riduzione dell’onere d’insegnamento, l’autorità di nomina procede mediante
 incarico annuale, previo concorso.
-2…65
+2…58
 3Al termine del loro mandato i membri del consiglio di direzione eletti dai docenti sono reintegrati
 nella funzione da loro occupata al momento dell’inizio del loro mandato quali collaboratori di
 direzione, con precedenza rispetto ai docenti entrati successivamente nell’istituto.
 Art. 47
 
-…66
+…59
 
 Il consiglio di direzione
+Cpv. modificato dal R 26.6.2012; in vigore dal 1.8.2012 - BU 2012, 282.
+Cpv. modificato dal R 22.8.2018; in vigore dal 24.8.2018 - BU 2018, 329.
+54 Art. modificato dal R 1.7.2014; in vigore dal 1.9.2014 - BU 2014, 340; precedente modifica: BU 1996,
+417.
+55 Lett. modificata dal R 26.6.2012; in vigore dal 1.8.2012 - BU 2012, 282.
+56 Lett. modificata dal R 26.6.2012; in vigore dal 1.8.2012 - BU 2012, 282.
+57 Cpv. modificato dal R 22.8.2018; in vigore dal 24.8.2018 - BU 2018, 329.
+58 Cpv. abrogato dal R 6.11.2001; in vigore dal 1.7.2002 - BU 2001, 370.
+59 Art. abrogato dal R 1.7.2014; in vigore dal 1.9.2014 - BU 2014, 340; precedente modifica: BU 2012,
+282.
+52
+53
+
+9
+
+400.110
 Art. 48
+
 Valgono le disposizioni previste dall’art. 23 del presente regolamento.
+
 Il collegio dei docenti
 Art. 49
 Valgono le disposizioni previste dagli art. da 24 a 31 del presente regolamento.
 Capitolo terzo
-Organi di conduzione degli istituti comunali postobbligatori
+…60
 Art. 50
 
-…67
+…61
 Capitolo quarto
 Organi pedagogico-didattici
 
 Il consiglio di classe
 (art. 38 Lsc)
 a) composizione
-Art. 5168 Nelle scuole cantonali i docenti che insegnano le materie obbligatorie nella stessa classe
+Art. 5162 Nelle scuole cantonali i docenti che insegnano le materie obbligatorie nella stessa classe
 formano il consiglio di classe.
 b) compiti
 Art. 52
@@ -623,7 +618,7 @@ c) esamina le difficoltà che gli allievi incontrano nella vita scolastica e pro
 d) esamina i casi personali e collettivi che gli vengono sottoposti;
 e) prende, presieduto dal direttore, le opportune decisioni a fine anno sul passaggio degli allievi
 da una classe a quella successiva e sul rilascio degli attestati finali; sono riservate le
-disposizioni particolari per le scuole postobbligatorie.69
+disposizioni particolari per le scuole postobbligatorie.63
 c) riunioni
 1Il consiglio di classe si riunisce:
 Art. 53
@@ -632,46 +627,46 @@ b) alla fine di ogni periodo scolastico;
 c) alla fine dell’anno scolastico.
 2Il consiglio di classe può essere inoltre convocato, secondo le necessità, dal direttore, dal consiglio
 di direzione o dal docente di classe o su richiesta di almeno 1/5 dei docenti della classe.
-
-Cpv. abrogato dal R 6.11.2001; in vigore dal 1.7.2002 - BU 2001, 370.
-Art. abrogato dal R 1.7.2014; in vigore a partire dall’anno scolastico 2014/2015 - BU 2014, 340;
-precedente modifica: BU 2012, 282.
-67 Art. abrogato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 369.
-68 Art. modificato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 369.
-69 Lett. modificata dal R 1.7.2014; in vigore a partire dall’anno scolastico 2014/2015 - BU 2014, 340.
-65
-66
-
-10
-
-400.110
 3Di regola le riunioni hanno luogo fuori dal tempo di lezione. Riunioni in tempo di lezione sono
-
 ammesse solo a partire dalle 16.30; in casi eccezionali le sezioni dell’insegnamento e della
-formazione possono concedere delle deroghe.70
+formazione possono concedere delle deroghe.64
 d) partecipazione
 1La partecipazione alle riunioni del consiglio di classe è obbligatoria per i docenti delle
 Art. 54
 materie obbligatorie.
 2La partecipazione dei docenti delle materie opzionali e facoltative e degli operatori scolastici
-specializzati è definita nei regolamenti delle leggi speciali.71
+specializzati è definita nei regolamenti delle leggi speciali.65
 e) modalità di funzionamento
 Art. 55
 La convocazione del consiglio di classe deve avvenire almeno 10 giorni prima della
 seduta, salvo in casi di urgenza; la convocazione è accompagnata dall’elenco delle trattande.
+
+Capitolo abrogato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 369.
+Art. abrogato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 369.
+62 Art. modificato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 369.
+63 Lett. modificata dal R 1.7.2014; in vigore dal 1.9.2014 - BU 2014, 340.
+64 Cpv. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 462; precedenti modifiche: BU
+2003, 369; BU 2014, 340.
+65 Cpv. modificato dal R 12.7.2016; in vigore dal 1.8.2016 - BU 2016, 345.
+60
+61
+
+10
+
+400.110
 f) decisioni sulla promozione degli allievi
 1Nel caso di decisioni sulla promozione degli allievi il consiglio di classe può deliberare
 Art. 56
 solo se sono presenti tutti i suoi membri.
 2Qualora per motivi di forza maggiore si verifichino assenze, le deliberazioni avranno luogo solo nel
-caso in cui, a giudizio della direzione di istituto, sussistano le condizioni per una decisione corretta.72
+caso in cui, a giudizio della direzione di istituto, sussistano le condizioni per una decisione corretta.66
 3I docenti riuniti per decidere della promozione di un allievo non possono astenersi dal voto; non è
 consentito il voto segreto.
 4Delle decisioni prese si stende un verbale.
 Il docente di classe
 (art. 38 Lsc)
 a) attribuzione
-Art. 5773 1A ogni classe delle scuole medie e delle scuole postobbligatorie è assegnato un docente
+Art. 5767 1A ogni classe delle scuole medie e delle scuole postobbligatorie è assegnato un docente
 di classe.
 2A un docente delle scuole medie e delle scuole postobbligatorie è assegnata, di regola, una sola
 docenza di classe; nelle scuole professionali con tirocinio in azienda allo stesso docente possono
@@ -693,29 +688,17 @@ e) curare la redazione dei rapporti periodici di valutazione scolastica degli al
 f) collaborare con l’orientatore scolastico e professionale, con il Servizio di sostegno pedagogico
 e con altri servizi.
 Gruppi di docenti per materie
-(art. 10 cpv. 2 c Lsc)
+(art. 10 cpv. 2 lett. c Lsc)
 1A partire dalla scuola media i docenti formano dei gruppi per ogni materia
 Art. 59
 d’insegnamento o per materie affini. Di regola la costituzione avviene per istituto.
 2I compiti e le modalità di funzionamento sono definiti nei regolamenti delle leggi speciali.
-
-Cpv. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 462; precedenti modifiche: BU
-2003, 369; BU 2014, 340.
-71 Cpv. modificato dal R 12.7.2016; in vigore dal 1.8.2016 - BU 2016, 345.
-72 Cpv. modificato dal R 1.7.2014; in vigore a partire dall’anno scolastico 2014/2015 - BU 2014, 340.
-73 Art. modificato dal R 1.7.2014; in vigore a partire dall’anno scolastico 2014/2015 - BU 2014, 340;
-precedente modifica: BU 2003, 369.
-70
-
-11
-
-400.110
 Capitolo quinto
 Organi di rappresentanza
 L’assemblea degli allievi
 (art. 39 e 40 Lsc)
 a) costituzione e riunioni
-Art. 6074 1A partire dal secondo biennio della scuola media gli allievi si costituiscono in assemblea.
+Art. 6068 1A partire dal secondo biennio della scuola media gli allievi si costituiscono in assemblea.
 2La costituzione avviene previa informazione degli allievi da parte della direzione di istituto.
 3Gli organi dell’assemblea informano tempestivamente la direzione di istituto sulle decisioni
 adottate.
@@ -724,6 +707,16 @@ ogni anno, al massimo 10 ore-lezione.
 5Per le scuole professionali con tirocinio in azienda i regolamenti di applicazione delle leggi speciali
 possono prevedere modalità particolari di funzionamento dell’assemblea.
 b) regolamento
+Cpv. modificato dal R 1.7.2014; in vigore dal 1.9.2014 - BU 2014, 340.
+Art. modificato dal R 1.7.2014; in vigore dal 1.9.2014 - BU 2014, 340; precedente modifica: BU 2003,
+369.
+68 Art. modificato dal R 1.7.2014; in vigore dal 1.9.2014 - BU 2014, 340.
+66
+67
+
+11
+
+400.110
 Art. 61
 L’assemblea degli allievi è disciplinata da un regolamento adottato dall’assemblea
 stessa; esso è approvato dal consiglio di direzione.
@@ -741,7 +734,7 @@ o dei docenti.
 L’assemblea dei genitori
 (art. 41 e 42 Lsc)
 a) costituzione e riunioni
-Art. 6375 1I genitori degli allievi si costituiscono in assemblea.
+Art. 6369 1I genitori degli allievi si costituiscono in assemblea.
 2La costituzione avviene previa informazione dei genitori da parte della direzione di istituto.
 3Gli organi dell’assemblea informano tempestivamente la direzione di istituto sulle decisioni
 adottate.
@@ -749,8 +742,8 @@ b) regolamento
 1L’assemblea dei genitori è disciplinata da un regolamento adottato dall’assemblea
 Art. 64
 stessa; esso è approvato:
-a) dal consiglio di direzione per gli istituti cantonali;76
-b) dagli ispettorati per gli altri istituti comunali e per le scuole speciali.77
+a) dal consiglio di direzione per gli istituti cantonali;70
+b) dagli ispettorati per gli altri istituti comunali e per le scuole speciali.71
 2Tutti i detentori dell’autorità parentale hanno diritto di voto.
 Il consiglio d’istituto
 (art. 26 Lsc)
@@ -758,27 +751,14 @@ a) Istituzione
 1Il consiglio d’istituto è istituito quando vi sia il consenso degli organi seguenti:
 Art. 65
 a) nelle scuole cantonali; del consiglio di direzione, del collegio dei docenti, dell’assemblea dei
-genitori e dell’assemblea degli allievi;78
+genitori e dell’assemblea degli allievi;72
 b) nelle scuole dell’infanzia e nelle scuole elementari: del collegio dei docenti, dell’assemblea dei
 genitori, del municipio o della delegazione scolastica consortile e, a seconda dei casi, del
-consiglio di direzione o della direzione di istituto.79
-Art. modificato dal R 1.7.2014; in vigore a partire dall’anno scolastico 2014/2015 - BU 2014, 340.
-Art. modificato dal R 1.7.2014; in vigore a partire dall’anno scolastico 2014/2015 - BU 2014, 340.
-76 Lett. modificata dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 369.
-77 Lett. modificata dal R 1.7.2014; in vigore a partire dall’anno scolastico 2014/2015 - BU 2014, 340.
-78 Lett. modificata dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 369.
-79 Lett. modificata dal R 1.7.2014; in vigore a partire dall’anno scolastico 2014/2015 - BU 2014, 340.
-74
-75
-
-12
-
-400.110
+consiglio di direzione o della direzione di istituto.73
 2Il consenso è espresso su richiesta della direzione, previa adeguata informazione delle
 componenti.
-
 b) compiti
-Art. 6680
+Art. 6674
 
 I compiti assegnati al consiglio d’istituto sono definiti dall’art. 26 della legge.
 
@@ -792,6 +772,19 @@ Art. 68
 dei 3 rappresentanti comunali nel consiglio d’istituto è fatta dai rispettivi municipi, Ogni comune,
 indipendentemente dal numero degli allievi che frequentano l’istituto, deve essere rappresentato da
 almeno un membro.
+
+Art. modificato dal R 1.7.2014; in vigore dal 1.9.2014 - BU 2014, 340.
+Lett. modificata dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 369.
+71 Lett. modificata dal R 1.7.2014; in vigore dal 1.9.2014 - BU 2014, 340.
+72 Lett. modificata dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 369.
+73 Lett. modificata dal R 1.7.2014; in vigore dal 1.9.2014 - BU 2014, 340.
+74 Art. modificato dal R 1.7.2014; in vigore dal 1.9.2014 - BU 2014, 340.
+69
+70
+
+12
+
+400.110
 2Quando un istituto accoglie allievi provenienti da più di tre comuni la designazione dei 3
 rappresentanti comunali nel consiglio d’istituto avviene per sorteggio fra i comuni che hanno posto
 la loro candidatura. In ogni caso il rappresentante del comune sede dell’istituto vi fa parte di diritto.
@@ -799,6 +792,7 @@ la loro candidatura. In ogni caso il rappresentante del comune sede dell’istit
 intercomunale fra i suoi membri.
 4I rappresentanti dei comuni sono designati entro le prime sei settimane di scuola, rimangono in
 carica per due anni e sono sempre rieleggibili.
+
 e) modalità di funzionamento
 1Nella prima seduta dell’anno scolastico il consiglio d’istituto elegge fra i suoi membri il
 Art. 69
@@ -814,7 +808,7 @@ d) del Dipartimento.
 2La prima seduta dell’anno scolastico è convocata direttamente dal consiglio di direzione.
 Disposizioni comuni
 (art. 44 Lsc)
-Art. 7181 1Le disposizioni comuni indicate all’art. 44 della legge valgono per i seguenti organi:
+Art. 7175 1Le disposizioni comuni indicate all’art. 44 della legge valgono per i seguenti organi:
 a) assemblea degli allievi;
 b) assemblea dei genitori;
 c) consiglio d’istituto.
@@ -822,38 +816,42 @@ c) consiglio d’istituto.
 genitori.
 Art. 71a
 
-…82
+…76
 Capitolo sesto
 Regolamento degli istituti
 
 Regolamento interno
 (art. 24 cpv. 7 Lsc)
-Art. 7283 Entro un anno dalla sua costituzione, ogni istituto deve darsi un regolamento interno,
+Art. 7277 Entro un anno dalla sua costituzione, ogni istituto deve darsi un regolamento interno,
 preventivamente sottoposto in consultazione alle sue componenti, la cui approvazione spetta al
-Art. modificato dal R 1.7.2014; in vigore a partire dall’anno scolastico 2014/2015 - BU 2014, 340.
-Art. modificato dal R 1.7.2014; in vigore a partire dall’anno scolastico 2014/2015 - BU 2014, 340.
-82 Art. abrogato dal R 22.1.2014; in vigore dal 24.1.2014 - BU 2014, 53; precedente modifica: BU 2003,
-369.
-83 Art. modificato dal R 1.7.2014; in vigore a partire dall’anno scolastico 2014/2015 - BU 2014, 340;
-precedente modifica: BU 2003, 369.
-80
-81
-
-13
-
-400.110
 Dipartimento per le scuole cantonali e ai municipi, rispettivamente alle delegazioni scolastiche
 consortili, per le scuole comunali e consortili, su preavviso degli ispettorati.
 TITOLO III
 Insegnamento privato
 Lingua d’insegnamento
 (art. 80 cpv. 2 e 3 Lsc)
-Art. 7384 1La lingua di insegnamento nelle scuole dell’obbligo private è l’italiano.
+Art. 7378 1La lingua di insegnamento nelle scuole dell’obbligo private è l’italiano.
 2Il Dipartimento può autorizzare curricoli formativi che prevedono l’insegnamento di una o più
 discipline in un’altra lingua secondo i seguenti parametri massimi:
 a) alla scuola dell’infanzia alcune attività ludiche in francese, tedesco o inglese, ma al massimo
 per 1/6 dell’orario settimanale;
-b) alla scuola elementare insegnamento in francese o tedesco, ma al massimo per 1/3 dell’orario
+
+Art. modificato dal R 1.7.2014; in vigore dal 1.9.2014 - BU 2014, 340.
+Art. abrogato dal R 22.1.2014; in vigore dal 24.1.2014 - BU 2014, 53; precedente modifica: BU 2003,
+369.
+77 Art. modificato dal R 1.7.2014; in vigore dal 1.9.2014 - BU 2014, 340; precedente modifica: BU 2003,
+369.
+78 Art. modificato dal R 12.5.2021; in vigore dal 1.6.2021 - BU 2021, 166; precedenti modifiche: BU 2003,
+369; BU 2005, 13; BU 2014, 340.
+75
+76
+
+13
+
+400.110
+b)
+
+alla scuola elementare insegnamento in francese o tedesco, ma al massimo per 1/3 dell’orario
 settimanale, oppure insegnamento in inglese, ma al massimo per 1/4 dell’orario settimanale;
 c) alla scuola media insegnamento in francese o tedesco, ma al massimo per 2/3 dell’orario
 settimanale, oppure insegnamento in inglese, ma al massimo per 1/2 dell’orario settimanale.
@@ -869,7 +867,7 @@ Dipartimento decide anche sulla sua eventuale limitazione o sulla sua revoca.
 5È data facoltà di reclamo allo stesso Dipartimento.
 Deroga temporanea all’insegnamento in italiano
 (art. 80 cpv. 3 LSc)
-Art. 73a85 1La deroga prevista dall’art. 80 cpv. 3 della legge è concessa annualmente dal
+Art. 73a79 1La deroga prevista dall’art. 80 cpv. 3 della legge è concessa annualmente dal
 Dipartimento solo nel caso di famiglie che risiedono temporaneamente in Ticino e dopo il primo anno
 può essere rinnovata al massimo per cinque anni.
 2Durante tale periodo agli allievi in età d’obbligo scolastico l’insegnamento deve essere impartito in
@@ -885,27 +883,14 @@ solo temporaneamente nel Cantone e quali siano i bisogni dell’allievo che rend
 la deroga.
 6È riservata l’applicazione degli art. 53 cpv. 2 e 54 della legge.
 Apertura ed esercizio di scuole private
-Art. 73b86 1L’autorizzazione all’apertura e all’esercizio di scuole private deve essere richiesta al
+Art. 73b80 1L’autorizzazione all’apertura e all’esercizio di scuole private deve essere richiesta al
 Dipartimento presentando un’istanza motivata.
 2Per le scuole dell’obbligo l’istanza di cui al cpv. 1 deve contenere:
 a) la descrizione del progetto pedagogico, che deve essere congruente con quanto disposto dalla
 legge; per le scuole parificate il piano di studi, gli orari, l’organizzazione della scuola e il sistema
 di valutazione devono essere conformi a quanto previsto per le scuole pubbliche;
 b) un piano economico che attesti la sostenibilità finanziaria della scuola a medio termine;
-
-Art. modificato dal R 12.5.2021; in vigore dal 1.6.2021 - BU 2021, 166; precedenti modifiche: BU 2003,
-369; BU 2005, 13; BU 2014, 340.
-85 Art. modificato dal R 12.5.2021; in vigore dal 1.6.2021 - BU 2021, 166; precedenti modifiche: BU 2003,
-369; BU 2014, 340.
-86 Art. introdotto dal R 12.5.2021; in vigore dal 1.6.2021 - BU 2021, 166.
-84
-
-14
-
-400.110
-c)
-
-un documento di identità, l’estratto per privati e l’estratto specifico per privati del casellario
+c) un documento di identità, l’estratto per privati e l’estratto specifico per privati del casellario
 giudiziale del direttore, dei membri della direzione e dei docenti;
 d) i titoli di idoneità alla professione del direttore, dei membri della direzione e dei docenti; per le
 scuole parificate i titoli d’idoneità dei docenti devono essere quelli richiesti per l’insegnamento
@@ -920,63 +905,77 @@ b) un piano economico che attesti la sostenibilità finanziaria della scuola a m
 c) un documento di identità, l’estratto per privati e l’estratto specifico per privati del casellario
 giudiziale del direttore, dei membri della direzione e dei docenti;
 d) i titoli di idoneità alla professione del direttore, dei membri della direzione e dei docenti;
-e) un’attestazione di idoneità dei locali destinati alle attività scolastiche rilasciata dall’Ufficio di
-sanità del Dipartimento della sanità e della socialità.87
+
+Art. modificato dal R 12.5.2021; in vigore dal 1.6.2021 - BU 2021, 166; precedenti modifiche: BU 2003,
+369; BU 2014, 340.
+80 Art. introdotto dal R 12.5.2021; in vigore dal 1.6.2021 - BU 2021, 166.
+79
+
+14
+
+400.110
+e)
+
+un’attestazione di idoneità dei locali destinati alle attività scolastiche rilasciata dall’Ufficio di
+sanità del Dipartimento della sanità e della socialità.81
 3bisLe scuole medie superiori preparatorie alla maturità private che intendono preparare gli studenti
 ad una maturità estera possono essere autorizzate all’apertura e all’esercizio solo a condizione che
 il loro progetto pedagogico sia congruente con l’iter formativo estero che porta al conseguimento
 della maturità estera. Il Dipartimento può richiedere tutta la documentazione necessaria per una
 verifica in tal senso e, se del caso, porre condizioni adeguate a garantire la qualità della
-formazione.88
+formazione.82
 4La decisione sul rilascio dell’autorizzazione all’apertura e sulla sua revoca è decisa dal
-Dipartimento.89
+Dipartimento.83
 4bisLa decisione sul rilascio all’autorizzazione all’esercizio, che ha una durata massima di quattro
 anni e può essere sempre rinnovata, sulla sua limitazione e sulla sua revoca compete al
 Dipartimento; la procedura di rinnovo è semplificata per le scuole per le quali il progetto pedagogico
-non cambia.90
+non cambia.84
 5È data facoltà di reclamo allo stesso Dipartimento.
-Vigilanza generale e didattica sulle scuole dell’infanzia, elementari e medie private parificate91
+Vigilanza generale e didattica sulle scuole dell’infanzia, elementari e medie private parificate
 (art. 82, 83 e 96 Lsc)
-Art. 7492 1Nell’ambito della vigilanza generale e didattica delle scuole dell’infanzia, elementari e
+Art. 7485 1Nell’ambito della vigilanza generale e didattica delle scuole dell’infanzia, elementari e
 medie private parificate, il Dipartimento accerta che i requisiti necessari al riconoscimento siano
 costantemente soddisfatti.
 2La vigilanza è esercitata di regola dagli organi a questo preposti per le corrispondenti scuole
-pubbliche, che possono chiedere in ogni tempo alla scuola la lista degli allievi.93
+pubbliche, che possono chiedere in ogni tempo alla scuola la lista degli allievi.86
 3Il Dipartimento vigila anche affinché nell’esercizio dell’attività scolastica le scuole dell’infanzia,
 elementari e medie private parificate rispettino le disposizioni relative all’insegnamento contenute
 nelle leggi speciali e nei rispettivi regolamenti di applicazione, con particolare riferimento ai piani di
 studio, alle valutazioni e ai criteri di promozione, alla durata e all’organizzazione dell’anno scolastico.
 4La presente disposizione si applica anche alle scuole speciali private.
-Vigilanza generale sulle scuole dell’infanzia, elementari e medie private non parificate94
+Vigilanza generale sulle scuole dell’infanzia, elementari e medie private non parificate
 (art. 82 e 85 Lsc)
+Art. 7587 1Nell’ambito della vigilanza generale sulle scuole dell’infanzia, elementari e medie
+private non parificate, il Dipartimento accerta che i requisiti necessari all’apertura e all’esercizio
+siano costantemente soddisfatti.
+2La vigilanza è esercitata di regola dagli organi a questo preposti per le corrispondenti scuole
+pubbliche, che possono chiedere in ogni tempo alla scuola la lista degli allievi.88
+Elenco delle scuole private dell’infanzia, elementari e medie
+Art. 7689 Il Dipartimento pubblica annualmente l’elenco delle scuole private dell’infanzia,
+elementari e medie parificate e non parificate.
+Vigilanza generale sulle scuole medie superiori preparatorie alla maturità private
+(art. 86 Lsc)
 
 Cpv. modificato dal R 8.4.2020; in vigore dal 1.6.2020 - BU 2020, 124.
 Cpv. introdotto dal R 8.4.2020; in vigore dal 1.6.2020 - BU 2020, 124.
-89 Cpv. modificato dal R 8.4.2020; in vigore dal 1.6.2020 - BU 2020, 124; precedente modifica: BU 2019,
+83 Cpv. modificato dal R 8.4.2020; in vigore dal 1.6.2020 - BU 2020, 124; precedente modifica: BU 2019,
 244.
-90 Cpv. introdotto dal R 8.4.2020; in vigore dal 1.6.2020 - BU 2020, 124.
-91 Nota marginale modificata dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 286.
-92 Art. modificato dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 286; precedenti modifiche: BU 2003,
+84 Cpv. introdotto dal R 8.4.2020; in vigore dal 1.6.2020 - BU 2020, 124.
+85 Art. modificato dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 286; precedenti modifiche: BU 2003,
 369; BU 2012, 282.
-93 Cpv. modificato dal R 8.4.2020; in vigore dal 1.6.2020 - BU 2020, 124.
-94 Nota marginale modificata dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 286.
-87
-88
+86 Cpv. modificato dal R 8.4.2020; in vigore dal 1.6.2020 - BU 2020, 124.
+87 Art. modificato dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 286; precedente modifica: BU 2012,
+282.
+88 Cpv. modificato dal R 8.4.2020; in vigore dal 1.6.2020 - BU 2020, 124.
+89 Art. modificato dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 286: precedente modifica: BU 2012,
+282.
+81
+82
 
 15
 
 400.110
-Art. 7595 1Nell’ambito della vigilanza generale sulle scuole dell’infanzia, elementari e medie
-private non parificate, il Dipartimento accerta che i requisiti necessari all’apertura e all’esercizio
-siano costantemente soddisfatti.
-2La vigilanza è esercitata di regola dagli organi a questo preposti per le corrispondenti scuole
-pubbliche, che possono chiedere in ogni tempo alla scuola la lista degli allievi.96
-Elenco delle scuole private dell’infanzia, elementari e medie97
-Art. 7698 Il Dipartimento pubblica annualmente l’elenco delle scuole private dell’infanzia,
-elementari e medie parificate e non parificate.
-Vigilanza generale sulle scuole medie superiori preparatorie alla maturità private
-(art. 86 Lsc)
-Art. 7799 1Nell’ambito della vigilanza generale sulle scuole medie superiori preparatorie alla
+Art. 7790 1Nell’ambito della vigilanza generale sulle scuole medie superiori preparatorie alla
 maturità private, il Dipartimento accerta che i requisiti necessari all’apertura e all’esercizio siano
 costantemente soddisfatti.
 2La vigilanza è di regola esercitata dagli organi a questo preposti per le corrispondenti scuole
@@ -985,55 +984,31 @@ di maturità e dei promossi.
 Art. 78
 Art. 79
 
-…100
-…101
+…91
+…92
 
 Passaggio di allievi dalle scuole dell’infanzia, elementari e medie non parificate alle scuole
-obbligatorie pubbliche o private parificate102
+obbligatorie pubbliche o private parificate
 (art. 85 cpv. 2 Lsc)
-Art. 80103 1Il passaggio di allievi dalle scuole dell’infanzia, elementari e medie non parificate alle
+Art. 8093 1Il passaggio di allievi dalle scuole dell’infanzia, elementari e medie non parificate alle
 scuole obbligatorie pubbliche o private parificate è subordinato al superamento di una prova di
 accertamento.
-2…104
+2…94
 3Le prove di accertamento sono organizzate dagli ispettorati tramite le direzioni di istituto per le
 scuole dell’infanzia e elementari, rispettivamente dalle direzioni di istituto per le scuole medie, in
-base alle modalità stabilite dai rispettivi regolamenti di applicazione delle leggi speciali.105
+base alle modalità stabilite dai rispettivi regolamenti di applicazione delle leggi speciali.95
 Passaggio di allievi dalle scuole medie non parificate e dalle scuole medie superiori preparatorie
 alla maturità private alle scuole medie superiori pubbliche
 (art. 85 cpv. 3 e 86 cpv. 4 Lsc)
-Art. 81106 Il passaggio di allievi dalle scuole medie non parificate e dalle scuole medie superiori
+Art. 8196 Il passaggio di allievi dalle scuole medie non parificate e dalle scuole medie superiori
 preparatorie alla maturità private alle scuole medie superiori pubbliche è subordinato al
 superamento di esami d’ammissione in base a quanto previsto dal regolamento delle scuole medie
 superiori del 15 giugno 2016.
 Insegnamento presso le famiglie
-Art. modificato dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 286; precedente modifica: BU 2012,
-282.
-96 Cpv. modificato dal R 8.4.2020; in vigore dal 1.6.2020 - BU 2020, 124.
-97 Nota marginale modificata dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 286.
-98 Art. modificato dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 286: precedente modifica: BU 2012,
-282.
-99 Art. reintrodotto dal R 8.4.2020; in vigore dal 1.6.2020 - BU 2020, 124; precedenti modifiche: BU 2003,
-417; BU 2012, 282 e BU 2015, 199.
-100 Art. abrogato dal R 2.12.2003; in vigore dal 1.1.2004 - BU 2003, 417; precedente modifica: BU 1994,
-77; BU 2002, 76; BU 2003, 369.
-101 Art. abrogato dal R 2.12.2003; in vigore dal 1.1.2004 - BU 2003, 417.
-102 Nota marginale modificata dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 286.
-103 Art. modificato dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 286; precedenti modifiche: BU 2003,
-369; BU 2012, 282; BU 2014, 340.
-104 Cpv. abrogato dal R 14.3.2017; in vigore dal 17.3.2017 - BU 2017, 54.
-105 Cpv. modificato dal R 21.10.2020; in vigore dal 1.1.2021 - BU 2020, 309.
-106 Art. modificato dal R 8.4.2020; in vigore dal 1.6.2020 - BU 2020, 124; precedente modifica: BU 2003,
-369.
-95
-
-16
-
-400.110
-Art. 81a107
-La concessione dell’autorizzazione di cui all’art. 90 della legge spetta alla Divisione
-della scuola; è data facoltà di reclamo alla stessa Divisione.
+Art. 81a97 La concessione dell’autorizzazione di cui all’art. 90 della legge spetta alla Divisione della
+scuola; è data facoltà di reclamo alla stessa Divisione.
 Tasse
-108
+98
 1Per l’istruzione delle pratiche di concessione di un’autorizzazione e per le altre
 Art. 81abis
 incombenze sono dovute le seguenti tasse:
@@ -1046,14 +1021,35 @@ d) da 200 a 800 franchi per un’autorizzazione all’insegnamento presso le fam
 revoca o limitazione;
 e) da 100 a 200 franchi per la concessione di una deroga giusta l’art. 73a e per il suo rinnovo;
 f) da 200 a 1’000 franchi per un’ispezione straordinaria giustificata da concreti indizi di anomalie.
+Art. reintrodotto dal R 8.4.2020; in vigore dal 1.6.2020 - BU 2020, 124; precedenti modifiche: BU 2003,
+417; BU 2012, 282; BU 2015, 199.
+91 Art. abrogato dal R 2.12.2003; in vigore dal 1.1.2004 - BU 2003, 417; precedenti modifiche: BU 1994,
+77; BU 2002, 76; BU 2003, 369.
+92 Art. abrogato dal R 2.12.2003; in vigore dal 1.1.2004 - BU 2003, 417.
+93 Art. modificato dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 286; precedenti modifiche: BU 2003,
+369; BU 2012, 282; BU 2014, 340.
+94 Cpv. abrogato dal R 14.3.2017; in vigore dal 17.3.2017 - BU 2017, 54.
+95 Cpv. modificato dal R 21.10.2020; in vigore dal 1.1.2021 - BU 2020, 309.
+96 Art. modificato dal R 8.4.2020; in vigore dal 1.6.2020 - BU 2020, 124; precedente modifica: BU 2003,
+369.
+97 Art. modificato dal R 1.7.2014; in vigore dal 1.9.2014 - BU 2014, 340; precedente modifica: BU 2003,
+369.
+98 Art. modificato dal R 12.5.2021; in vigore dal 1.6.2021 - BU 2021, 166; precedente modifica: BU 2020,
+124.
+90
+
+16
+
+400.110
 2Per le tasse di cui al cpv. 1 lett. a), b), d) ed e) è possibile chiedere l’anticipo da parte dell’istante
+
 dell’importo minimo; in questo caso l’esame della pratica da parte delle autorità prende avvio con la
-ricezione del giustificativo del pagamento dell’anticipo.109
+ricezione del giustificativo del pagamento dell’anticipo.99
 TITOLO IV
-Banca dati scolastica110
+Banca dati scolastica100
 Competenze
 1Il Centro di competenze GAGI (di seguito centro GAGI) è l’organo responsabile
-Art. 81b111
+Art. 81b101
 della banca dati GAGI di cui agli art. 91a e segg. della legge. Esso decide le modalità di elaborazione
 dei dati, decide e gestisce i diritti di accesso tenendo conto in particolare delle necessità degli utenti
 per l’esecuzione di specifici compiti legali, assicura il controllo dell’uso da parte degli utenti
@@ -1061,7 +1057,7 @@ autorizzati e garantisce la sicurezza dei dati adottando le opportune misure tec
 2Il Dipartimento è l’autorità di vigilanza sull’attività del centro GAGI.
 Immissione e catalogo dei dati
 1Tutti gli istituti scolastici della scuola pubblica aggiornano costantemente i dati dei
-Art. 81c112
+Art. 81c102
 loro allievi nella banca dati GAGI.
 2Gli istituti privati possono chiedere di usare la banca dati GAGI presentando un’istanza al centro
 GAGI, che decide positivamente se sono garantiti gli standard validi per gli istituti della scuola
@@ -1085,56 +1081,50 @@ l)
 datore di lavoro e contratto se apprendista;
 m) numero fratelli/sorelle;
 n) paese e luogo di nascita se nato/a all’estero;
-Art. modificato dal R 1.7.2014; in vigore a partire dall’anno scolastico 2014/2015 - BU 2014, 340;
-precedente modifica: BU 2003, 369.
-108 Art. modificato dal R 12.5.2021; in vigore dal 1.6.2021 - BU 2021, 166; precedente modifica: BU 2020,
-124.
-109 Cpv. modificato dal R 23.2.2022; in vigore dal 25.2.2022 - BU 2022, 53.
-110 Titolo modificato dal R 5.9.2018; in vigore dal 1.9.2018 - BU 2018, 341.
-111 Art. introdotto dal R 5.9.2018; in vigore dal 1.9.2018 - BU 2018, 341.
-112 Art. introdotto dal R 5.9.2018; in vigore dal 1.9.2018 - BU 2018, 341.
-107
-
-17
-
-400.110
-o)
-p)
-q)
-r)
-s)
-t)
-
-u)
-
-data di entrata in Svizzera se straniero/a;
-permesso se straniero/a (tipo, data di rilascio, data scadenza);
-identificativo per le statistiche federali della formazione;
-fotografia;
-codice SBT;
-tutti i dati scolastici, segnatamente inerenti ad iscrizioni, ammissioni, orientamento scolastico
+o) data di entrata in Svizzera se straniero/a;
+p) permesso se straniero/a (tipo, data di rilascio, data scadenza);
+q) identificativo per le statistiche federali della formazione;
+r) fotografia;
+s) codice SBT;
+t) tutti i dati scolastici, segnatamente inerenti ad iscrizioni, ammissioni, orientamento scolastico
 e professionale, stage, servizi attivati, dispense, esoneri, percorso scolastico, assenze, giudizi,
 pagelle, promozioni, titoli, trasporti, sanzioni scolastiche, eventuali dati medici per accesso alle
 scuole sanitarie;
-tutti i dati concernenti le attività inerenti al rispetto dell’obbligo formativo tra quelle previste
-dall’art. 2a cpv. 2 del regolamento della formazione professionale e continua del 1° luglio 2014.
-113
-
+u) tutti i dati concernenti le attività inerenti al rispetto dell’obbligo formativo tra quelle previste
+dall’art. 2a cpv. 2 del regolamento della formazione professionale e continua del 1° luglio
+2014.103
 5Oltre ai dati elencati al cpv. 4, per l’adempimento dei loro compiti legali, gli istituti, il Servizio
-
 dell’educazione precoce speciale e il Servizio di sostegno pedagogico possono raccogliere anche i
 seguenti dati dell’allievo:
 a) rappresentante legale (tutore, curatore);
 b) ente di accoglienza;
 c) malattie, allergie e/o disabilità;
-d) medico/i da allertare se necessario, altri operatori o professionisti significativi;
-e) assicurazioni e/o cassa malattia;
-f) riconoscimenti o prestazioni dell’assicurazione invalidità;
-g) tappe dello sviluppo;
-h) anamnesi, diagnosi, piano terapeutico;
+Cpv. modificato dal R 23.2.2022; in vigore dal 25.2.2022 - BU 2022, 53.
+Titolo modificato dal R 5.9.2018; in vigore dal 1.9.2018 - BU 2018, 341.
+101 Art. introdotto dal R 5.9.2018; in vigore dal 1.9.2018 - BU 2018, 341.
+102 Art. introdotto dal R 5.9.2018; in vigore dal 1.9.2018 - BU 2018, 341.
+103 Lett. introdotta dal R 26.5.2021; in vigore dal 1.9.2021 - BU 2021, 174.
+99
+
+100
+
+17
+
+400.110
+d)
+e)
+f)
+g)
+h)
 i)
-medicamenti ed eventuali ospedalizzazioni;
 j)
+
+medico/i da allertare se necessario, altri operatori o professionisti significativi;
+assicurazioni e/o cassa malattia;
+riconoscimenti o prestazioni dell’assicurazione invalidità;
+tappe dello sviluppo;
+anamnesi, diagnosi, piano terapeutico;
+medicamenti ed eventuali ospedalizzazioni;
 disturbi comportamentali, di autoregolazione, di adattamento, dello sviluppo o di
 apprendimento, disfunzioni cognitive e altre tipologie di difficoltà o disturbo;
 k) svantaggi socio-economico-culturali;
@@ -1145,15 +1135,15 @@ m) scolarizzazione pregressa irregolare o insufficiente.
 l’adempimento di specifici compiti legali.
 Mancato rispetto dell’obbligo scolastico e formativo
 1La banca dati GAGI segnala al servizio designato dal Dipartimento se un allievo
-Art. 81cbis114
+Art. 81cbis104
 fino ai quindici anni di età non risulta iscritto ad una scuola.
 2Parimenti essa segnala se un minorenne tra i quindici anni e la maggiore età non sta frequentando
 una scuola postobbligatoria, a tempo pieno o per apprendisti, un pretirocinio, oppure un’attività
-formativa tra quelle previste all’art. 2 lett. a e segg. del regolamento della formazione professionale
+formativa tra quelle previste all’art. 2 lett. a) e segg. del regolamento della formazione professionale
 e continua del 1° luglio 2014.
 Diritti di immissione e di richiamo
 1Il centro GAGI gestisce l’elenco delle persone che per funzione hanno un diritto
-Art. 81d115
+Art. 81d105
 personale all’immissione dei dati nella banca dati GAGI, dei dati che queste persone possono
 inserire o modificare, rispettivamente delle persone che hanno un diritto a richiamare dei dati e a
 vederli. L’autorità di vigilanza è regolarmente informata.
@@ -1168,21 +1158,12 @@ b) i dati richiesti;
 c) la prova dell’esistenza di una base legale o di un compito legale o di un interesse legittimo;
 d) lo scopo per il quale i dati vengono utilizzati.
 Diritto alle informazioni e agli estratti
-Lett. introdotta dal R 26.5.2021; in vigore dal 1.9.2021 - BU 2021, 174.
-Art. introdotto dal R 26.5.2021; in vigore dal 1.9.2021 - BU 2021, 174.
-115 Art. introdotto dal R 5.9.2018; in vigore dal 1.9.2018 - BU 2018, 341.
-113
-114
-
-18
-
-400.110
-Art. 81e116
+Art. 81e106
 I genitori dell’allievo minorenne e l’allievo maggiorenne hanno il diritto di ottenere
 dall’autorità di vigilanza su semplice richiesta scritta qualsiasi informazione, dichiarazione o estratto
 che concerne i dati personali dell’allievo.
 TITOLO V
-Procedura di ricorso in materia di valutazioni scolastiche117
+Procedura di ricorso in materia di valutazioni scolastiche107
 Capitolo primo
 Generalità
 Ricorso contro le valutazioni scolastiche
@@ -1194,19 +1175,35 @@ applicano sia alle scuole pubbliche sia alle scuole parificate.
 2Il ricorso è proponibile solamente contro quelle finali o d’esame.
 b) autorità di ricorso
 (art. 11 e 27 Lsc)
+Art. introdotto dal R 26.5.2021; in vigore dal 1.9.2021 - BU 2021, 174.
+Art. introdotto dal R 5.9.2018; in vigore dal 1.9.2018 - BU 2018, 341.
+106 Art. introdotto dal R 5.9.2018; in vigore dal 1.9.2018 - BU 2018, 341.
+107 Titolo modificato dal R 5.9.2018; in vigore dal 1.9.2018 - BU 2018, 341.
+104
+105
+
+18
+
+400.110
 3Il ricorso è proponibile:
-a) all’ispettorato per le valutazioni nelle scuole dell’infanzia ed elementare;118
-b) alla direzione di istituto, in tutti gli altri casi;119
-c) al Consiglio di Stato contro le decisioni delle due precedenti istanze.120
+
+a)
+b)
+c)
+
+all’ispettorato per le valutazioni nelle scuole dell’infanzia ed elementare;108
+alla direzione di istituto, in tutti gli altri casi;109
+al Consiglio di Stato contro le decisioni delle due precedenti istanze.110
 Capitolo secondo
 Ricorsi in prima istanza
-Ricorsi all’ispettorato e alla direzione di istituto121
+
+Ricorsi all’ispettorato e alla direzione di istituto111
 (art. 96 cpv. 2 Lsc)
 1Hanno facoltà di ricorso gli allievi e le allieve personalmente interessate se hanno
 Art. 83
 compiuto il diciottesimo anno d’età, altrimenti i loro genitori o tutori, o i loro rappresentanti legali.
-2…122
-3…123
+2…112
+3…113
 Ricevibilità e irricevibilità
 (art. 92 Lsc)
 1I ricorsi che non adempiono ai requisiti di cui all’art. 83 sono rinviati al ricorrente per
@@ -1214,55 +1211,53 @@ Art. 84
 completazione sotto comminatoria di irricevibilità una volta trascorso il nuovo termine assegnato.
 2Ai ricorsi dichiarati irricevibili è applicabile quanto previsto dall’art. 92 Lsc.
 Evasione dei ricorsi
-Art. 85124 1I ricorsi sono trasmessi d’ufficio per decisione all’autorità competente secondo la legge
-(ispettorato o direzione di istituto).125
+Art. 85114 1I ricorsi sono trasmessi d’ufficio per decisione all’autorità competente secondo la legge
+(ispettorato o direzione di istituto).115
 2L’ispettorato o la direzione di istituto decidono dopo avere accertato i fatti rilevanti e avere dato la
-possibilità al ricorrente e ai docenti di essere sentiti, per iscritto od oralmente.126
+possibilità al ricorrente e ai docenti di essere sentiti, per iscritto od oralmente.116
 3Quando il ricorso concerne decisioni del consiglio di classe, ed esso non può riunirsi
 compatibilmente con l’urgenza di una decisione sul futuro scolastico dell’allievo, in sua vece può
 essere sentito il solo docente di classe.
-
-Art. introdotto dal R 5.9.2018; in vigore dal 1.9.2018 - BU 2018, 341.
-Titolo modificato dal R 5.9.2018; in vigore dal 1.9.2018 - BU 2018, 341.
-118 Lett. modificata dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 286; precedenti modifiche: BU 2009,
-309; BU 2012, 282; BU 2014, 340.
-119 Lett. modificata dal R 1.7.2014; in vigore a partire dall’anno scolastico 2014/2015 - BU 2014, 340.
-120 Lett. modificata dal R 7.7.2009; in vigore dal 7.7.2009 - BU 2009, 309.
-121 Nota marginale modificata dal R 1.7.2014; in vigore a partire dall’anno scolastico 2014/2015 - BU 2014,
-340.
-122 Cpv. abrogato dal R 18.2.2014; in vigore dal 1.3.2014 - BU 2014, 118.
-123 Cpv. abrogato dal R 18.2.2014; in vigore dal 1.3.2014 - BU 2014, 118.
-124 Art. modificato dal R 7.6.1995; in vigore dal 13.6.1995 - BU 1995, 303.
-125 Cpv. modificato dal R 1.7.2014; in vigore a partire dall’anno scolastico 2014/2015 - BU 2014, 340.
-126 Cpv. modificato dal R 1.7.2014; in vigore a partire dall’anno scolastico 2014/2015 - BU 2014, 340.
-116
-117
-
-19
-
-400.110
 4La decisione deve essere motivata, indicare il termine di ricorso al Consiglio di Stato ed essere
-comunicata al ricorrente per lettera raccomandata.127
+comunicata al ricorrente per lettera raccomandata.117
+Art. 86-87
 
-Art. 86
-Art. 87
-
-...128
-...129
+...118
 Capitolo terzo
-Ricorsi in seconda istanza
+…119
 
-Art. 88
-Art. 89
+Art. 88-89
 
-…130
-…131
-TITOLO VI132
+…120
+TITOLO VI121
 Disposizioni transitorie e finali
 
 Art. 90
 
-…133
+…122
+
+Lett. modificata dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 286; precedenti modifiche: BU 2009,
+309; BU 2012, 282; BU 2014, 340.
+109 Lett. modificata dal R 1.7.2014; in vigore dal 1.9.2014 - BU 2014, 340.
+110 Lett. modificata dal R 7.7.2009; in vigore dal 7.7.2009 - BU 2009, 309.
+111 Nota marginale modificata dal R 1.7.2014; in vigore dal 1.9.2014 - BU 2014, 340.
+112 Cpv. abrogato dal R 18.2.2014; in vigore dal 1.3.2014 - BU 2014, 118.
+113 Cpv. abrogato dal R 18.2.2014; in vigore dal 1.3.2014 - BU 2014, 118.
+114 Art. modificato dal R 7.6.1995; in vigore dal 13.6.1995 - BU 1995, 303.
+115 Cpv. modificato dal R 1.7.2014; in vigore dal 1.9.2014 - BU 2014, 340.
+116 Cpv. modificato dal R 1.7.2014; in vigore dal 1.9.2014 - BU 2014, 340.
+117 Cpv. modificato dal R 7.7.2009; in vigore dal 7.7.2009 - BU 2009, 309.
+118 Art. abrogati dal R 7.6.1995; in vigore dal 13.6.1995 - BU 1995, 303.
+119 Capitolo abrogato dal R 18.2.2014; in vigore dal 1.3.2014 - BU 2014, 118.
+120 Art. abrogati dal R 18.2.2014; in vigore dal 1.3.2014 - BU 2014, 118; precedente modifica: BU 2009,
+309.
+121 Titolo introdotto dal R 5.9.2018; in vigore dal 1.9.2018 - BU 2018, 341.
+122 Art. abrogato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 369.
+108
+
+19
+
+400.110
 
 Pubblicazione ed entrata in vigore
 1Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi e degli atti
@@ -1281,16 +1276,5 @@ Norma transitoria della modifica dell’8 marzo 2020
 Con l’entrata in vigore della modifica dell’art. 73a cpv. 2, 3, 3bis, 4 e 4bis tutti i rinnovi delle
 autorizzazioni precedenti sono trattati la prima volta come autorizzazioni all’apertura e all’esercizio.
 BU 2020, 124.
-
-Cpv. modificato dal R 7.7.2009; in vigore dal 7.7.2009 - BU 2009, 309.
-Art. abrogato dal R 7.6.1995; in vigore dal 13.6.1995 - BU 1995, 303.
-129 Art. abrogato dal R 7.6.1995; in vigore dal 13.6.1995 - BU 1995, 303.
-130 Art. abrogato dal R 18.2.2014; in vigore dal 1.3.2014 - BU 2014, 118; precedente modifica: BU 2009,
-309.
-131 Art. abrogato dal R 18.2.2014; in vigore dal 1.3.2014 - BU 2014, 118.
-132 Titolo introdotto dal R 5.9.2018; in vigore dal 1.9.2018 - BU 2018, 341.
-133 Art. abrogato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 369.
-127
-128
 
 20
