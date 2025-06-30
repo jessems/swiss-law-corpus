@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/803"
 title: "Ordinanza del DFI del 28 novembre 2022 sulla determinazione dei tassi regionali di approvvigionamento per campo di specializzazione medica nel settore ambulatoriale"
 lang: "it"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/803/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2022-803-20230101-it-xml-3.xml"
+version: "2025-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/803/20250701/it/xml/fedlex-data-admin-ch-eli-cc-2022-803-20250701-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordinanza del DFI<br>sulla determinazione dei tassi regionali di approvvigionamento per campo di specializzazione medica nel settore ambulatoriale
 
-del 28 novembre 2022 (Stato 1° gennaio 2023)
+del 28 novembre 2022 (Stato 1° luglio 2025)
 
 Il Dipartimento federale dell’interno (DFI),
 
@@ -32,20 +32,13 @@ Il campo di specializzazione medicina interna generale comprende i seguenti tito
 
 <sup>1</sup> Le regioni della categoria 1 corrispondono ai Cantoni.
 
-<sup>2</sup> Le regioni della categoria 2 comprendono i distretti secondo l’elenco ufficiale dei Comuni della Svizzera del 1° gennaio 2019[^2] dell’Ufficio federale di statistica.
+<sup>2</sup> Le regioni della categoria 2 sono determinate nell’allegato 1.[^2]
 
-<sup>3</sup>
-
-In deroga al capoverso 2, nel Cantone di Neuchâtel le seguenti regioni elettorali sono considerate distretti:
-
-- a. Littoral;
-- b. Montagnes;
-- c. Val-de-Ruz;
-- d. Val-de-Travers.
+<sup>3</sup> Dopo un’aggregazione di Comuni, il territorio della regione della categoria 2 comprendente i Comuni precedenti l’aggregazione e definita nell’allegato 1 rimane invariato fintanto che il Comune risultante dalla nuova aggregazione non è attribuito a una regione definita nell’allegato 1 e i tassi di approvvigionamento per le regioni interessate non sono definiti nell’allegato 3.[^3]
 
 ###### Art. 3 Tassi di approvvigionamento
 
-<sup>1</sup> I tassi regionali di approvvigionamento sono determinati per ogni regione della categoria 1 e per ogni campo di specializzazione medica nell’allegato 1.
+<sup>1</sup> I tassi regionali di approvvigionamento sono determinati per ogni regione della categoria 1 e per ogni campo di specializzazione medica nell’allegato 2.[^4]
 
 <sup>2</sup>
 
@@ -56,7 +49,7 @@ Per i seguenti campi di specializzazione i tassi regionali di approvvigionamento
 - c. pediatria;
 - d. psichiatria e psicoterapia.
 
-<sup>3</sup> I tassi di approvvigionamento di cui al capoverso 2 sono elencati nell’allegato 2.
+<sup>3</sup> I tassi di approvvigionamento di cui al capoverso 2 sono elencati nell’allegato 3.[^5]
 
 ###### Art. 4 Entrata in vigore
 
@@ -64,17 +57,27 @@ La presente ordinanza entra in vigore il 1° gennaio 2023.
 
 Allegato 1
 
-(art. 3 cpv. 1)
+(art. 2 cpv. 2)
 
-# Tassi di approvvigionamento delle regioni della categoria 1[^3]
+# Regioni della categoria 2<sup>[^6]</sup>
 
 Allegato 2
 
-(art. 3 cpv. 3)
+(art. 3 cpv. 1)
 
-# Tassi di approvvigionamento delle regioni della categoria 2[^4]
+# Tassi di approvvigionamento delle regioni della categoria 1<sup>[^7]</sup>
+
+Allegato 3
+
+(Art. 3 cpv. 3)
+
+# Tassi di approvvigionamento delle regioni della categoria 2<sup>[^8]</sup>
 
 [^1]: RS 832.107
-[^2]: L’elenco dei Comuni è consultabile al link: www.bfs.admin.ch > Basi statistiche e rilevazioni > Elenco ufficiale dei Comuni.
-[^3]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2022/803 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
-[^4]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2022/803 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^2]: Nuovo testo giusta la cifra I dell’O del DFI del 30 set. 2024, in vigore dal 1° lug. 2025 (RU 2024 565).
+[^3]: Nuovo testo giusta la cifra I dell’O del DFI del 30 set. 2024, in vigore dal 1° lug. 2025 (RU 2024 565).
+[^4]: Nuovo testo giusta la cifra I dell’O del DFI del 30 set. 2024, in vigore dal 1° lug. 2025 (RU 2024 565).
+[^5]: Nuovo testo giusta la cifra I dell’O del DFI del 30 set. 2024, in vigore dal 1° lug. 2025 (RU 2024 565).
+[^6]: Il contenuto del presente allegato è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2024/565> Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^7]: Il contenuto del presente allegato è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2024/565> Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^8]: Il contenuto del presente allegato è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2024/565> Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
