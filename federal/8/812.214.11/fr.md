@@ -4,8 +4,8 @@ sr: "812.214.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/443"
 title: "Ordonnance de l'Institut suisse des produits thérapeutiques du 9 novembre 2001 concernant l'édiction de la pharmacopée et la reconnaissance d'autres pharmacopées"
 lang: "fr"
-version: "2025-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/443/20250601/fr/xml/fedlex-data-admin-ch-eli-cc-2001-443-20250601-fr-xml.xml"
+version: "2025-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/443/20250701/fr/xml/fedlex-data-admin-ch-eli-cc-2001-443-20250701-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance<br>de l’Institut suisse des produits thérapeutiques concernant l’édiction de la pharmacopée et la reconnaissance d’autres pharmacopées<sup>[^1]</sup>
 
-du 9 novembre 2001 (État le 1<sup>er</sup> juin 2025)
+du 9 novembre 2001 (État le 1<sup>er</sup> juillet 2025)
 
 Le Conseil de l’Institut suisse des produits thérapeutiques (Conseil de l’Institut),
 
@@ -21,11 +21,20 @@ vu l’art. 52, al. 1, de la loi du 15 décembre 2000 sur les produits thérapeu
 
 arrête:
 
-###### Art. 1[^6] Pharmacopée
+###### Art. 1 Pharmacopée
 
 Sont reconnus au titre de pharmacopée:
 
-- a. la *Pharmacopoea Europaea,* 11<sup>e</sup> édition[^7] (Ph. Eur. 11) de novembre 2021, le supplément 11.1 à la *Pharmacopoea Europaea* de mars 2022, le supplément 11.2 à la *Pharmacopoea Europaea* de juin 2022, le supplément 11.3 à la *Pharmacopoea Europaea* de novembre 2022, le supplément 11.4 à la *Pharmacopoea Europaea* de mars 2023, le supplément 11.5 à la *Pharmacopoea Europaea* de juin 2023, le supplément 11.6 à la *Pharmacopoea Europaea* de novembre 2023 et le supplément 11.7 à la *Pharmacopoea Europaea* de mars 2024;
+- a.[^6]
+  la *Pharmacopoea Europaea,* 11<sup>e</sup> édition[^7] (Ph. Eur. 11) de novembre 2021, ainsi que les suppléments suivants:
+  - 1. supplément 11.1 de mars 2022,
+  - 2. supplément 11.2 de juin 2022,
+  - 3. supplément 11.3 de novembre 2022,
+  - 4. supplément 11.4 de mars 2023,
+  - 5. supplément 11.5 de juin 2023,
+  - 6. supplément 11.6 de novembre 2023,
+  - 7. supplément 11.7 de mars 2024,
+  - 8. supplément 11.8 de juin 2024;
 - b.[^8] la *Pharmacopoea Helvetica,* 12<sup>e</sup> édition[^9] (Ph. Helv. 12) d’août 2022 et la modification urgente *des chapitres 20.1.A.2, 20.1.B, 20.2.A.2, 20.2.B, 20.3.A.2, 20.3.B, 21.1.A.2 et 21.1.B*de la *Pharmacopoea Helvetica* d’avril 2025.
 
 ###### Art. 1a[^10] Pharmacopées reconnues
@@ -53,7 +62,7 @@ Sont reconnues au titre de pharmacopées ou de portions de pharmacopées spécia
 [^3]: [RO 2001 3399; 2004 4037 ch. I 2; 2006 2945; 2007 1469 annexe 4 ch. 40, 1847 annexe 3 ch. 2, 1961 annexe 7 ch. 1, 5651 ch. II 2; 2010 4031; 2011 2561 art. 87 ch. 1; 2015 1497 art. 27 ch. 2, 1901 ch. II; 2016 1171 ch. I 3; 2017 2785, 5935 annexe ch. 2; 2018 3577 annexe 6 ch. II 3. RO 2018 5029 annexe 8 ch. I]. Voir actuellement l’O du 14 nov. 2018 (RS 812.212.1).
 [^4]: [RO 2001 3025. RO 2018 3577 annexe 6 ch. I 3]
 [^5]: Nouvelle teneur selon l’annexe 7 ch. I de l’O du 22 juin 2006 sur les médicaments complémentaires et les phytomédicaments, en vigueur depuis le 1er oct. 2006 (RO 2006 3641).
-[^6]: Nouvelle teneur selon le ch. I de l’O du Conseil de l’Institut du 22 nov. 2024, en vigueur depuis le 1er avr. 2025 (RO 2024 753).
+[^6]: Nouvelle teneur selon le ch. I de l’O du Conseil de l’Institut du 14 mars 2025, en vigueur depuis le 1er juil. 2025 (RO 2025 186).
 [^7]: Les versions originales de la Pharmacopoea Europaea sont publiées par le Conseil de l’Europe. L’édition originale française peut être obtenue auprès de l’Office fédéral des constructions et de la logistique (OFCL), Vente des publications fédérales, 3003 Berne, www.publicationsfederales.admin.ch , aux conditions fixées par l’ordonnance du 19 novembre 2014 sur les émoluments relatifs aux publications (OEmol-Publ; RS 172.041.11). Jusqu’à la publication de la version allemande, les épreuves des textes en langue allemande peuvent être obtenues auprès de la division Pharmacopée de l’Institut suisse des produits thérapeutiques (Swissmedic).
 [^8]: Nouvelle teneur selon le ch. I de l’O de l’Institut du 30 avr. 2025, en vigueur depuis le 1er juin 2025 (RO 2025 301).
 [^9]: La Pharmacopoea Helvetica est publiée par Swissmedic. Elle peut être téléchargée à l’adresse www.phhelv.ch ou être obtenue auprès de l’OFCL, Vente des publications fédérales, 3003 Berne, www.publicationsfederales.admin.ch, aux conditions fixées par l’OEmol-Publ.
