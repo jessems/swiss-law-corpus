@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "336.11"
 title: "Verordnung über die Wehrpflichtersatzabgabe"
 lang: "de"
-version: "2024-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/336.11/versions/3709/show_as_json"
+version: "2025-07-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/336.11/versions/4265/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2739"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Wehrpflichtersatzabgabe
 
-Vom 27.09.2005 (Stand 01.01.2024)
+Vom 27.09.2005 (Stand 01.07.2025)
 
 Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf Artikel 74 Absatz 2 der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984[^1], beschliesst:
 
@@ -54,9 +54,9 @@ Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf Artikel 74 Absatz 
 
 ###### § 4 Rekursinstanz
 
-<sup>1</sup> Rekursinstanz ist das Steuer- und Enteignungsgericht des Kantons Basel-Landschaft (Abteilung Steuergericht).
+<sup>1</sup> Rekursinstanz ist das Kantonsgericht des Kantons Basel-Landschaft (Abteilung Verfassungs- und Verwaltungsrecht). \*
 
-<sup>2</sup> Die §§ 125 - 130 des Steuergesetzes[^2] sind sinngemäss anwendbar.
+<sup>2</sup> § 130 des Steuergesetzes[^2] ist sinngemäss anwendbar. \*
 
 ###### § 5 Strafgerichtspräsidium
 
@@ -105,6 +105,8 @@ GS 35.0672
 | 29.08.2023 | 01.01.2024 | § 3 Abs. 2 | geändert | GS 2023.062 |
 | 29.08.2023 | 01.01.2024 | § 7 Abs. 1 | geändert | GS 2023.062 |
 | 29.08.2023 | 01.01.2024 | § 11 | aufgehoben | GS 2023.062 |
+| 13.05.2025 | 01.07.2025 | § 4 Abs. 1 | geändert | GS 2025.019 |
+| 13.05.2025 | 01.07.2025 | § 4 Abs. 2 | geändert | GS 2025.019 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -121,13 +123,15 @@ GS 35.0672
 | § 3 Abs. 1, Bst. b. | 29.08.2023 | 01.01.2024 | geändert | GS 2023.062 |
 | § 3 Abs. 1, Bst. c. | 29.08.2023 | 01.01.2024 | geändert | GS 2023.062 |
 | § 3 Abs. 2 | 29.08.2023 | 01.01.2024 | geändert | GS 2023.062 |
+| § 4 Abs. 1 | 13.05.2025 | 01.07.2025 | geändert | GS 2025.019 |
+| § 4 Abs. 2 | 13.05.2025 | 01.07.2025 | geändert | GS 2025.019 |
 | § 6 | 08.11.2011 | 01.01.2012 | totalrevidiert | mit GS 37.681 |
 | § 7 Abs. 1 | 29.08.2023 | 01.01.2024 | geändert | GS 2023.062 |
 | § 8 | 22.02.2011 | 01.04.2011 | aufgehoben | GS 37.401 |
 | § 11 | 29.08.2023 | 01.01.2024 | aufgehoben | GS 2023.062 |
 
 [^1]: GS 29.276, SGS 100
-[^2]: GS 25.427, SGS 331
+[^2]: SGS 331
 [^3]: SR 312.0
 [^4]: GS 35.1092, SGS 261
 [^5]: GS 25.427, SGS 331
