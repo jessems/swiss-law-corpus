@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "173.100"
 title: "Organisationsreglement der Walliser Gerichte"
 lang: "fr"
-version: "2017-08-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/173.100/versions/3455/show_as_json"
+version: "2025-07-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/173.100/versions/3502/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19319"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement<br>d'organisation des tribunaux valaisans
 
 (ROT)
 
-du 21.12.2010 (état 01.08.2017)
+du 21.12.2010 (état 01.07.2025)
 
 Le Tribunal cantonal
 
@@ -25,7 +25,7 @@ vu la loi sur l'organisation de la Justice du 11 février 2009 (LOJ);
 
 vu la législation cantonale d'application du droit fédéral des assurances sociales et la législation cantonale en ce domaine;
 
-vu la loi sur la procédure et la juridiction administratives du 6 octobre 1976 (LPJA);
+vu la loi sur la procédure et la juridiction administratives du 6 octobre 1976 (LPJA); \*
 
 décide:
 
@@ -114,7 +114,7 @@ décide:
 
 ###### Art. 11 Compétence financière
 
-<sup>1</sup> Le juge ou le président d'un tribunal collégial dispose des crédits en tant qu'ils concernent les procédures judiciaires, tel le règlement des frais de justice et des frais d'avocats et d'avocats d'office.
+<sup>1</sup> Le juge ou le président d'un tribunal collégial dispose des crédits en tant qu'ils concernent les procédures judiciaires, tel le règlement des frais d’administration des preuves, des frais de justice ainsi que des frais d'avocats et d'avocats d'office. \*
 
 # 2 Tribunaux de première instance
 
@@ -184,13 +184,13 @@ décide:
 
 <sup>2</sup> La convocation écrite prévoit l'ordre du jour. Dans la mesure du possible, elle est accompagnée d'un rapport écrit contenant une proposition de décision. Les objets ne figurant pas à l'ordre du jour ne peuvent faire l'objet de décision qu'en présence et avec l'accord de tous les membres de la Cour plénière. Chacun des membres peut, au plus tard entre trois et cinq jours avant la séance, proposer à la présidence des objets à porter à l'ordre du jour.
 
-<sup>3</sup> La Cour plénière peut valablement délibérer dès que six de ses membres sont présents. Les décisions sont prises généralement à main levée et à la majorité absolue. Si au moins trois membres l'exigent, le vote est secret. Le président prend part au vote et a voix déterminante en cas d'égalité.
+<sup>3</sup> La Cour plénière peut valablement délibérer dès que huit de ses membres sont présents. Les décisions sont prises généralement à main levée et à la majorité absolue. Les bulletins blancs et les abstentions ne sont pas pris en compte pour le calcul de la majorité. Si au moins trois membres l'exigent, le vote est secret. Le président prend part au vote et a voix déterminante en cas d'égalité. \*
 
 <sup>4</sup> Lors de nominations, si aucun candidat n'obtient la majorité absolue au premier tour, un second scrutin a lieu à la majorité relative.
 
-<sup>5</sup> Les décisions peuvent être prises par voie de circulation. Elles nécessitent le consentement d'au moins deux tiers des membres de la Cour plénière.
+<sup>5</sup> Les décisions peuvent être prises par voie de circulation. \*
 
-<sup>6</sup> Un procès-verbal des séances est tenu, qui est, en règle générale, communiqué à tous les membres dans le délai d'une semaine et dans tous les cas approuvé lors de la séance suivante.
+<sup>6</sup> Un procès-verbal des séances est tenu, qui est approuvé lors de la séance suivante. \*
 
 ## 3.2 Juridiction
 
@@ -202,7 +202,7 @@ décide:
 
 <sup>3</sup> Le Tribunal cantonal répartit équitablement les juges suppléants entre les sections. Cette répartition intervient chaque année en même temps que la constitution des sections et délégations.
 
-<sup>4</sup> Chaque section est composée de trois juges. Leur fonctionnement est régi par l'article 9 de ce règlement.
+<sup>4</sup> Chaque section est composée d'au moins trois juges. Leur fonctionnement est régi par l'article 9 de ce règlement. \*
 
 <sup>5</sup> Les conflits de compétence et divergences de jurisprudence entre sections sont tranchés par les sections concernées réunies sous la présidence du juge le plus ancien en fonctions. Si aucune majorité ne se dégage, la Cour plénière tranche.
 
@@ -297,7 +297,7 @@ décide:
 
 <sup>2</sup> Le Tribunal cantonal tient compte de manière appropriée de l'avis de la Conférence des autorités judiciaires de première instance, qu'il consulte sur les questions de portée générale.
 
-<sup>3</sup> En cas d'intervention de la Commission de justice auprès d'un juge ou d'un tribunal de première instance, le juge intéressé ou le doyen en avise sans retard le Tribunal cantonal.
+<sup>3</sup> En cas d'intervention de la Commission de justice ou du Conseil de la magistrature auprès d'un juge ou d'un tribunal de première instance, le juge intéressé ou le doyen en avise sans retard le Tribunal cantonal. \*
 
 ###### Art. 29 Indépendance et crédibilité
 
@@ -318,18 +318,7 @@ décide:
 
 <sup>3</sup> Les tribunaux mettent à la disposition des journalistes accrédités la liste des causes faisant l'objet de débats publics.
 
-###### Art. 31 Publication des jugements
-
-<sup>1</sup> Les jugements de la première et deuxième instance qui présentent un intérêt en raison de leurs particularités, de leurs nouveautés ou de leur intérêt public, sont publiés.
-
-<sup>2</sup> La commission administrative détermine la quantité de jugements à publier.
-
-<sup>3</sup> Le président de la Cour ou le juge unique détermine le moyen par lequel le jugement sera publié:
-
-- a) par la communication interne au tribunal;
-- b) sur l'internet;
-- c) dans une base de données juridiques;
-- d) dans la revue valaisanne de jurisprudence.
+###### Art. 31 \* …
 
 ###### Art. 32 Revue valaisanne de jurisprudence
 
@@ -353,7 +342,7 @@ décide:
 
 ###### Art. 35 Conférence annuelle des autorités judiciaires valaisannes
 
-<sup>1</sup> La conférence annuelle des autorités judiciaires valaisannes réunit l'ensemble des juges, des juges suppléants ainsi que leurs remplaçants.
+<sup>1</sup> La conférence annuelle des autorités judiciaires valaisannes réunit l'ensemble des juges, des juges cantonaux suppléants ainsi que des juges assesseurs. \*
 
 <sup>2</sup> Elle est convoquée par le Tribunal cantonal, se tient au mois de décembre et sert de formation continue. Elle offre également à toutes les autorités judiciaires cantonales la possibilité de débattre en commun des questions relatives à la justice.
 
@@ -379,7 +368,8 @@ décide:
 
 - a) leur appartenance aux organes de direction ou de surveillance de corporations, entreprises, établissements ou fondations de droit privé ou de droit public;
 - b) les fonctions qu'ils occupent au sein de commissions ou d'autres organes de la Confédération, d'un canton, d'une commune ou d'une collaboration intercantonale ou intercommunale;
-- c) toutes les activités accessoires.
+- c) \* toutes les activités accessoires;
+- d) \* l’appartenance à un parti politique.
 
 <sup>2</sup> Les modifications éventuelles sont annoncées dès qu'elles se produisent.
 
@@ -389,7 +379,7 @@ décide:
 
 ###### Art. 38 Autorisation obligatoire
 
-<sup>1</sup> Est soumise à autorisation l'acceptation par un magistrat de la justice d'un mandat d'arbitre, d'expert ou de conseiller juridique, ou d'une autre activité accessoire exigeante en temps ou à but lucratif.
+<sup>1</sup> Est soumise à autorisation de la commission administrative l'acceptation par un magistrat de la justice d'un mandat d'arbitre, d'expert ou de conseiller juridique, ou d'une autre activité accessoire exigeante en temps ou à but lucratif. \*
 
 <sup>2</sup> L'autorisation ne peut être accordée que si:
 
@@ -415,15 +405,15 @@ décide:
 
 ###### Art. 41 Procédure d'autorisation
 
-<sup>1</sup> La demande est adressée à la présidence du Tribunal cantonal. Elle contient toutes les indications nécessaires sur la nature et l'objet de l'activité accessoire envisagée, ainsi que sur le temps probablement nécessaire à son exécution.
+<sup>1</sup> La demande est adressée à la commission administrative. Elle contient toutes les indications nécessaires sur la nature et l'objet de l'activité accessoire envisagée, ainsi que sur le temps probablement nécessaire à son exécution. \*
 
 ###### Art. 42 Contrôle
 
 <sup>1</sup> Le secrétaire général tient le contrôle des autorisations délivrées.
 
-<sup>2</sup> La présidence du Tribunal cantonal peut en tout temps exiger des magistrats des renseignements sur le temps consacré à une activité accessoire.
+<sup>2</sup> La commission administrative peut en tout temps exiger des magistrats des renseignements sur le temps consacré à une activité accessoire. \*
 
-<sup>3</sup> La résiliation et la fin d'un mandat doivent être annoncées à la présidence; il y a lieu de lui indiquer, en même temps, le montant des revenus perçus.
+<sup>3</sup> La résiliation et la fin d'un mandat doivent être annoncées à la commission adminstrative; il y a lieu de lui indiquer, en même temps, le montant des revenus perçus. \*
 
 ###### Art. 43 Devoir de cession
 
@@ -473,7 +463,7 @@ décide:
 
 <sup>1</sup> Le Tribunal cantonal exerce, conformément à la loi, la surveillance des autorités judiciaires subordonnées.
 
-<sup>2</sup> Une procédure disciplinaire peut être ouverte contre le personnel administratif, les greffiers ainsi que les juges qui violent leurs devoirs de fonction.
+<sup>2</sup> Une procédure disciplinaire peut être ouverte contre le personnel administratif et les greffiers qui violent leurs devoirs de fonction. \*
 
 ## 7.2 Procédure disciplinaire
 
@@ -489,21 +479,9 @@ décide:
 
 <sup>5</sup> La fin des rapports de service exclut le prononcé d'une mesure disciplinaire.
 
-###### Art. 50 Magistrats
+###### Art. 50 \* …
 
-<sup>1</sup> En cas de manquements disciplinaires de juges et de leurs suppléants nommés par le Tribunal cantonal, la procédure est ouverte par décision du Tribunal cantonal.
-
-<sup>2</sup> L'ouverture de la procédure est communiquée par écrit à la personne concernée.
-
-<sup>3</sup> Il est donné connaissance à la personne concernée des griefs portés à son endroit et le droit d'être entendue lui est accordé.
-
-<sup>4</sup> L'instruction et le prononcé de mesures disciplinaires sont du ressort de la commission administrative.
-
-###### Art. 51 Mesures
-
-<sup>1</sup> Sont applicables aux juges les mesures disciplinaires énumérées dans la LOJ, que le Tribunal cantonal prononce en respectant les dispositions qui y figurent.
-
-<sup>2</sup> Il en va de même pour la prescription. Lorsque l'affaire fait l'objet d'une procédure pénale, le délai de prescription ne commence cependant à courir qu'après l'entrée en force du jugement pénal.
+###### Art. 51 \* …
 
 ## 7.3 Dispositions sociales
 
@@ -511,9 +489,9 @@ décide:
 
 <sup>1</sup> La commission nommée par le Conseil d'Etat en vertu de l'article 6 de la loi du 19 juin 1996 concernant l'application du principe d'égalité entre femmes et hommes est aussi compétente pour les personnes employées dans les tribunaux valaisans.
 
-###### Art. 53 Consultation sociale
+###### Art. 53 Bureau de soutien et de gestion des conflits \*
 
-<sup>1</sup> La consultation sociale de l'administration cantonale est également à la disposition des magistrats, des greffiers et du personnel administratif.
+<sup>1</sup> Le bureau de soutien et de gestion des conflits de l'administration cantonale est également à la disposition des magistrats, des greffiers et du personnel administratif. \*
 
 # 8 Abrogation du droit en vigueur et entrée en vigueur
 
@@ -534,11 +512,51 @@ RCV BO/Abl. 1/2011
 | 21.12.2010 | 01.01.2011 | Acte législatif | première version | BO/Abl. 1/2011 |
 | 05.07.2017 | 01.08.2017 | Titre 6 | modifié | BO/Abl. 28/2017 |
 | 05.07.2017 | 01.08.2017 | Art. 37a | introduit | BO/Abl. 28/2017 |
+| 26.03.2025 | 01.07.2025 | Préambule | modifié | RO/AGS 2025-069 |
+| 26.03.2025 | 01.07.2025 | Art. 11 al. 1 | modifié | RO/AGS 2025-069 |
+| 26.03.2025 | 01.07.2025 | Art. 19 al. 3 | modifié | RO/AGS 2025-069 |
+| 26.03.2025 | 01.07.2025 | Art. 19 al. 5 | modifié | RO/AGS 2025-069 |
+| 26.03.2025 | 01.07.2025 | Art. 19 al. 6 | modifié | RO/AGS 2025-069 |
+| 26.03.2025 | 01.07.2025 | Art. 20 al. 4 | modifié | RO/AGS 2025-069 |
+| 26.03.2025 | 01.07.2025 | Art. 28 al. 3 | modifié | RO/AGS 2025-069 |
+| 26.03.2025 | 01.07.2025 | Art. 31 | abrogé | RO/AGS 2025-069 |
+| 26.03.2025 | 01.07.2025 | Art. 35 al. 1 | modifié | RO/AGS 2025-069 |
+| 26.03.2025 | 01.07.2025 | Art. 37a al. 1, c) | modifié | RO/AGS 2025-069 |
+| 26.03.2025 | 01.07.2025 | Art. 37a al. 1, d) | introduit | RO/AGS 2025-069 |
+| 26.03.2025 | 01.07.2025 | Art. 38 al. 1 | modifié | RO/AGS 2025-069 |
+| 26.03.2025 | 01.07.2025 | Art. 41 al. 1 | modifié | RO/AGS 2025-069 |
+| 26.03.2025 | 01.07.2025 | Art. 42 al. 2 | modifié | RO/AGS 2025-069 |
+| 26.03.2025 | 01.07.2025 | Art. 42 al. 3 | modifié | RO/AGS 2025-069 |
+| 26.03.2025 | 01.07.2025 | Art. 48 al. 2 | modifié | RO/AGS 2025-069 |
+| 26.03.2025 | 01.07.2025 | Art. 50 | abrogé | RO/AGS 2025-069 |
+| 26.03.2025 | 01.07.2025 | Art. 51 | abrogé | RO/AGS 2025-069 |
+| 26.03.2025 | 01.07.2025 | Art. 53 | titre modifié | RO/AGS 2025-069 |
+| 26.03.2025 | 01.07.2025 | Art. 53 al. 1 | modifié | RO/AGS 2025-069 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 21.12.2010 | 01.01.2011 | première version | BO/Abl. 1/2011 |
+| Préambule | 26.03.2025 | 01.07.2025 | modifié | RO/AGS 2025-069 |
+| Art. 11 al. 1 | 26.03.2025 | 01.07.2025 | modifié | RO/AGS 2025-069 |
+| Art. 19 al. 3 | 26.03.2025 | 01.07.2025 | modifié | RO/AGS 2025-069 |
+| Art. 19 al. 5 | 26.03.2025 | 01.07.2025 | modifié | RO/AGS 2025-069 |
+| Art. 19 al. 6 | 26.03.2025 | 01.07.2025 | modifié | RO/AGS 2025-069 |
+| Art. 20 al. 4 | 26.03.2025 | 01.07.2025 | modifié | RO/AGS 2025-069 |
+| Art. 28 al. 3 | 26.03.2025 | 01.07.2025 | modifié | RO/AGS 2025-069 |
+| Art. 31 | 26.03.2025 | 01.07.2025 | abrogé | RO/AGS 2025-069 |
+| Art. 35 al. 1 | 26.03.2025 | 01.07.2025 | modifié | RO/AGS 2025-069 |
 | Titre 6 | 05.07.2017 | 01.08.2017 | modifié | BO/Abl. 28/2017 |
 | Art. 37a | 05.07.2017 | 01.08.2017 | introduit | BO/Abl. 28/2017 |
+| Art. 37a al. 1, c) | 26.03.2025 | 01.07.2025 | modifié | RO/AGS 2025-069 |
+| Art. 37a al. 1, d) | 26.03.2025 | 01.07.2025 | introduit | RO/AGS 2025-069 |
+| Art. 38 al. 1 | 26.03.2025 | 01.07.2025 | modifié | RO/AGS 2025-069 |
+| Art. 41 al. 1 | 26.03.2025 | 01.07.2025 | modifié | RO/AGS 2025-069 |
+| Art. 42 al. 2 | 26.03.2025 | 01.07.2025 | modifié | RO/AGS 2025-069 |
+| Art. 42 al. 3 | 26.03.2025 | 01.07.2025 | modifié | RO/AGS 2025-069 |
+| Art. 48 al. 2 | 26.03.2025 | 01.07.2025 | modifié | RO/AGS 2025-069 |
+| Art. 50 | 26.03.2025 | 01.07.2025 | abrogé | RO/AGS 2025-069 |
+| Art. 51 | 26.03.2025 | 01.07.2025 | abrogé | RO/AGS 2025-069 |
+| Art. 53 | 26.03.2025 | 01.07.2025 | titre modifié | RO/AGS 2025-069 |
+| Art. 53 al. 1 | 26.03.2025 | 01.07.2025 | modifié | RO/AGS 2025-069 |

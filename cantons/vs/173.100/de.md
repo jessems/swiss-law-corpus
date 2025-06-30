@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "173.100"
 title: "Organisationsreglement der Walliser Gerichte"
 lang: "de"
-version: "2017-08-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/173.100/versions/3455/show_as_json"
+version: "2025-07-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/173.100/versions/3502/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19319"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Organisationsreglement der Walliser Gerichte
 
 (ORG)
 
-vom 21.12.2010 (Stand 01.08.2017)
+vom 21.12.2010 (Stand 01.07.2025)
 
 Das Kantonsgericht
 
@@ -25,7 +25,7 @@ eingesehen das Gesetz über die Rechtspflege vom 11. Februar 2009 (RPflG);
 
 eingesehen die kantonale Ausführungsgesetzgebung zum eidgenössischen Sozialversicherungsrecht sowie die kantonale Gesetzgebung in diesem Bereich;
 
-eingesehen das Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege vom 6. Oktober 1976;
+eingesehen das Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege vom 6. Oktober 1976 (VVRG); \*
 
 beschliesst:
 
@@ -114,7 +114,7 @@ beschliesst:
 
 ###### Art. 11 Finanzkompetenzen
 
-<sup>1</sup> Der Richter und bei Kollegialgerichten der Präsident, verfügt über die Kredite, soweit sie die gerichtlichen Verfahren wie die Regelung der Kosten, Prozesskosten und Honorare für Rechtsbeistand und amtliche Verteidigung betreffen.
+<sup>1</sup> Der Richter und bei Kollegialgerichten der Präsident, verfügt über die Kredite, soweit sie die gerichtlichen Verfahren wie die Regelung der Kosten der Beweisführung, Prozesskosten sowie Honorare für Rechtsbeistand und amtliche Verteidigung betreffen. \*
 
 # 2 Erstinstanzliche Gerichte
 
@@ -184,13 +184,13 @@ beschliesst:
 
 <sup>2</sup> Die Einladung erfolgt schriftlich unter Angabe der Traktanden und nach Möglichkeit mit einem erläuternden Bericht und einem Antrag. Über nicht traktandierte Geschäfte kann nur abgestimmt werden, wenn alle Mitglieder des Gesamtgerichts anwesend und damit einverstanden sind. Jedes Mitglied kann drei bis fünf Tage vor der nächsten Sitzung dem Präsidium zu traktandierende Gegenstände vorschlagen.
 
-<sup>3</sup> Das Gesamtgericht ist beschlussfähig, wenn mindestens sechs Mitglieder anwesend sind. Die Beschlüsse werden in der Regel mit offener Stimmabgabe und mit der absoluten Mehrheit gefasst. Wenn mindestens drei Mitglieder es verlangen, erfolgt die Abstimmung geheim. Der Vorsitzende stimmt ebenfalls und hat bei Stimmengleichheit den Stichentscheid.
+<sup>3</sup> Das Gesamtgericht ist beschlussfähig, wenn mindestens acht Mitglieder anwesend sind. Die Beschlüsse werden in der Regel mit offener Stimmabgabe und mit der absoluten Mehrheit gefasst. Leere Stimmzettel und Enthaltungen werden bei der Berechnung der Mehrheit nicht berücksichtigt. Wenn mindestens drei Mitglieder es verlangen, erfolgt die Abstimmung geheim. Der Vorsitzende stimmt ebenfalls und hat bei Stimmengleichheit den Stichentscheid. \*
 
 <sup>4</sup> Bei Wahlen findet, sofern niemand im ersten Umgang das absolute Mehr erreicht hat, ein zweiter Wahlgang mit relativem Mehr statt.
 
-<sup>5</sup> Zirkulationsbeschlüsse sind zulässig. Sie bedürfen der Zustimmung von mindestens zwei Dritteln der Mitglieder des Gesamtgerichts.
+<sup>5</sup> Zirkulationsbeschlüsse sind zulässig. \*
 
-<sup>6</sup> Über die Sitzungen wird ein Protokoll geführt, das in der Regel allen Mitgliedern innert Wochenfrist zugestellt und allenfalls in der folgenden Sitzung bereinigt wird.
+<sup>6</sup> Über die Sitzungen wird ein Protokoll geführt, das in der folgenden Sitzung genehmigt wird. \*
 
 ## 3.2 Rechtsprechung
 
@@ -202,7 +202,7 @@ beschliesst:
 
 <sup>3</sup> Es teilt die Ersatzrichter den einzelnen Abteilungen gleichmässig zu. Dies erfolgt jährlich bei der Bestellung der Abteilungen und Delegationen.
 
-<sup>4</sup> Jede Abteilung umfasst drei Richter. Die Arbeitsweise ist durch Artikel 9 ff. dieses Reglements geregelt.
+<sup>4</sup> Jede Abteilung umfasst mindestens drei Richter. Die Arbeitsweise ist durch Artikel 9 dieses Reglements geregelt. \*
 
 <sup>5</sup> Kompetenzkonflikte unter den Abteilungen und Differenzen in der Rechtsprechung zwischen einzelnen Abteilungen werden durch die betroffenen Abteilungen in einer gemeinsamen Beratung unter Leitung des amtsältesten Richters entschieden. Dieser bestimmt das rapportierende Mitglied. Findet sich keine Mehrheit, entscheidet das Gesamtgericht.
 
@@ -297,7 +297,7 @@ beschliesst:
 
 <sup>2</sup> Bei Fragen von allgemeiner Bedeutung holt das Kantonsgericht die Meinung der Konferenz der erstinstanzlichen richterlichen Behörden ein und berücksichtigt sie bei seinen Entscheiden angemessen.
 
-<sup>3</sup> Interveniert die Justizkommission bei einem Richter oder einem erstinstanzlichen Gericht, orientiert der betroffene Richter oder der Doyen unverzüglich das Kantonsgericht.
+<sup>3</sup> Interveniert die Justizkommission oder der Justizrat bei einem Richter oder einem erstinstanzlichen Gericht, orientiert der betroffene Richter oder der Doyen unverzüglich das Kantonsgericht. \*
 
 ###### Art. 29 Unabhängigkeit und Glaubwürdigkeit
 
@@ -318,18 +318,7 @@ beschliesst:
 
 <sup>3</sup> Die Gerichte stellen den akkreditierten Medienschaffenden die Tagungsliste der öffentlich verhandelten Fälle zur Verfügung.
 
-###### Art. 31 Publikation von Urteilen
-
-<sup>1</sup> Urteile erster und zweiter Instanz werden aufgrund ihrer Besonderheit, Neuartigkeit oder des öffentlichen Interesses wegen publiziert.
-
-<sup>2</sup> Die Verwaltungskommission bestimmt den Anteil der zu publizierenden Urteile.
-
-<sup>3</sup> Der Abteilungspräsident oder der Einzelrichter bestimmt das Publikationsmittel:
-
-- a) Gerichtsinterne Verbreitung;
-- b) Internet;
-- c) Anbieter von juristischen Datenbanken;
-- d) Zeitschrift für Walliser Rechtsprechung.
+###### Art. 31 \* …
 
 ###### Art. 32 Zeitschrift für Walliser Rechtsprechung
 
@@ -353,7 +342,7 @@ beschliesst:
 
 ###### Art. 35 Jahreskonferenz der Walliser Gerichtsbehörden
 
-<sup>1</sup> Die Jahreskonferenz der Walliser Gerichtsbehörden umfasst sämtliche Richter, Richter-Stellvertreter und Ersatzmitglieder.
+<sup>1</sup> Die Jahreskonferenz der Walliser Gerichtsbehörden umfasst sämtliche Richter, kantonale Ersatzrichter- und Beisitzer. \*
 
 <sup>2</sup> Sie wird durch das Kantonsgericht einberufen, findet im Monat Dezember statt und dient der Weiterbildung. Im Übrigen bietet sie allen Gerichtsbehörden des Kantons die Möglichkeit, gemeinsam die Probleme der Justiz zu besprechen.
 
@@ -379,7 +368,8 @@ beschliesst:
 
 - a) ihren Zugehörigkeit zu Führungs- und Aufsichtsgremien von Körperschaften, Unternehmen, Anstalten oder Stiftungen des privaten und des öffentlichen Rechts;
 - b) die Funktionen, die sie in Kommissionen oder anderen Organen der Eidgenossenschaft, eines Kantons, einer Gemeinde oder im Rahmen einer interkantonalen oder interkommunalen Zusammenarbeit ausüben;
-- c) jegliche Nebenbeschäftigungen.
+- c) \* jegliche Nebenbeschäftigungen;
+- d) \* die Parteizugehörigkeit.
 
 <sup>2</sup> Allfällige Änderungen sind bei deren Eintreten bekannt zu geben.
 
@@ -389,7 +379,7 @@ beschliesst:
 
 ###### Art. 38 Bewilligungspflicht
 
-<sup>1</sup> Die Übernahme eines Mandates als Schiedsrichter, Gutachter oder Rechtsberater sowie die Übernahme einer anderen aufwändigen oder Erwerbszwecken dienenden Nebenbeschäftigung durch einen Magistraten der Justiz bedarf einer Bewilligung.
+<sup>1</sup> Die Übernahme eines Mandates als Schiedsrichter, Gutachter oder Rechtsberater sowie die Übernahme einer anderen aufwändigen oder Erwerbszwecken dienenden Nebenbeschäftigung durch einen Magistraten der Justiz bedarf einer Bewilligung der Verwaltungskommission. \*
 
 <sup>2</sup> Die Bewilligung kann erteilt werden, wenn:
 
@@ -415,15 +405,15 @@ beschliesst:
 
 ###### Art. 41 Bewilligungsverfahren
 
-<sup>1</sup> Das Gesuch wird beim Präsidium des Kantonsgerichts eingereicht. Es enthält alle notwendigen Angaben über Art und Gegenstand der Nebenbeschäftigung sowie über den Zeitaufwand, der voraussichtlich damit verbunden sein wird.
+<sup>1</sup> Das Gesuch wird bei der Verwaltungskommission des Kantonsgerichts eingereicht. Es enthält alle notwendigen Angaben über Art und Gegenstand der Nebenbeschäftigung sowie über den Zeitaufwand, der voraussichtlich damit verbunden sein wird. \*
 
 ###### Art. 42 Kontrolle
 
 <sup>1</sup> Der Generalsekretär führt eine Kontrolle der erteilten Bewilligungen.
 
-<sup>2</sup> Das Präsidium des Kantonsgerichts kann vom Magistraten jederzeit Auskunft über die zeitliche Beanspruchung einer Nebenbeschäftigung verlangen.
+<sup>2</sup> Die Verwaltungskommission des Kantonsgerichts kann vom Magistraten jederzeit Auskunft über die zeitliche Beanspruchung einer Nebenbeschäftigung verlangen. \*
 
-<sup>3</sup> Die Niederlegung und die Beendigung eines Mandats wird dem Präsidium mitgeteilt; gleichzeitig ist ihm die Höhe der Einkünfte bekannt zu geben.
+<sup>3</sup> Die Niederlegung und die Beendigung eines Mandats wird der Verwaltungskommission mitgeteilt; gleichzeitig ist ihm die Höhe der Einkünfte bekannt zu geben. \*
 
 ###### Art. 43 Abgabepflicht
 
@@ -473,7 +463,7 @@ beschliesst:
 
 <sup>1</sup> Das Kantonsgericht übt gemäss Gesetz die Aufsicht über die unteren Gerichtsbehörden aus.
 
-<sup>2</sup> Gegen das administrative Personal, die Gerichtsschreiber und die Richter, die ihre Dienst- oder Amtspflichten verletzen, kann ein Disziplinarverfahren eröffnet werden.
+<sup>2</sup> Gegen das administrative Personal und die Gerichtsschreiber, die ihre Dienst- oder Amtspflichten verletzen, kann ein Disziplinarverfahren eröffnet werden. \*
 
 ## 7.2 Disziplinarverfahren
 
@@ -489,21 +479,9 @@ beschliesst:
 
 <sup>5</sup> Der Austritt aus dem Gerichtsdienst verhindert eine disziplinarische Bestrafung.
 
-###### Art. 50 Magistraten
+###### Art. 50 \* …
 
-<sup>1</sup> Bei disziplinarischen Verfehlungen von Richtern sowie deren Stellvertretern, die vom Kantonsgericht ernannt wurden, wird das Disziplinarverfahren durch Beschluss des Kantonsgerichts eingeleitet.
-
-<sup>2</sup> Die Eröffnung ist den betroffenen Personen schriftlich mitzuteilen.
-
-<sup>3</sup> Die beschuldigte Person ist zu den vorgebrachten Anschuldigungen anzuhören und es ist ihr das rechtliche Gehör zu gewähren.
-
-<sup>4</sup> Die Untersuchung und das Aussprechen von Disziplinarmassnahmen erfolgen durch die Verwaltungskommission.
-
-###### Art. 51 Massnahmen
-
-<sup>1</sup> Das Kantonsgericht hält sich bei der Aussprechung der Disziplinarmassnahmen an die im RPflG vorgesehenen Sanktionsarten und berücksichtigt dabei die dort angeführten Grundsätze.
-
-<sup>2</sup> Dasselbe gilt für die Verjährung. Falls der Tatbestand jedoch Gegenstand eines Strafverfahrens bildet, beginnt die Verjährungsfrist erst mit dem Eintritt der Rechtskraft des Strafurteils.
+###### Art. 51 \* …
 
 ## 7.3 Sozialbestimmungen
 
@@ -511,9 +489,9 @@ beschliesst:
 
 <sup>1</sup> Die vom Staatsrat gemäss Artikel 6 des Gesetzes vom 19. Juni 1996 über die Anwendung des Grundsatzes der Gleichstellung von Mann und Frau ernannte Kommission gilt auch als Fachkommission für die bei den Walliser Gerichten Beschäftigten.
 
-###### Art. 53 Sozialberatung
+###### Art. 53 Büro für Mitarbeiterunterstützung und Konfliktmanagement \*
 
-<sup>1</sup> Die Sozialberatung der kantonalen Verwaltung steht auch den Magistraten sowie den Gerichtsschreibern und dem administrativen Personal zur Verfügung.
+<sup>1</sup> Das Büro für Mitarbeiterunterstützung und Konfliktmanagement der kantonalen Verwaltung steht auch den Magistraten sowie den Gerichtsschreibern und dem administrativen Personal zur Verfügung. \*
 
 # 8 Aufhebungen geltenden Rechts und Inkrafttreten
 
@@ -534,11 +512,51 @@ CSW BO/Abl. 1/2011
 | 21.12.2010 | 01.01.2011 | Erlass | Erstfassung | BO/Abl. 1/2011 |
 | 05.07.2017 | 01.08.2017 | Titel 6 | geändert | BO/Abl. 28/2017 |
 | 05.07.2017 | 01.08.2017 | Art. 37a | eingefügt | BO/Abl. 28/2017 |
+| 26.03.2025 | 01.07.2025 | Ingress | geändert | RO/AGS 2025-069 |
+| 26.03.2025 | 01.07.2025 | Art. 11 Abs. 1 | geändert | RO/AGS 2025-069 |
+| 26.03.2025 | 01.07.2025 | Art. 19 Abs. 3 | geändert | RO/AGS 2025-069 |
+| 26.03.2025 | 01.07.2025 | Art. 19 Abs. 5 | geändert | RO/AGS 2025-069 |
+| 26.03.2025 | 01.07.2025 | Art. 19 Abs. 6 | geändert | RO/AGS 2025-069 |
+| 26.03.2025 | 01.07.2025 | Art. 20 Abs. 4 | geändert | RO/AGS 2025-069 |
+| 26.03.2025 | 01.07.2025 | Art. 28 Abs. 3 | geändert | RO/AGS 2025-069 |
+| 26.03.2025 | 01.07.2025 | Art. 31 | aufgehoben | RO/AGS 2025-069 |
+| 26.03.2025 | 01.07.2025 | Art. 35 Abs. 1 | geändert | RO/AGS 2025-069 |
+| 26.03.2025 | 01.07.2025 | Art. 37a Abs. 1, c) | geändert | RO/AGS 2025-069 |
+| 26.03.2025 | 01.07.2025 | Art. 37a Abs. 1, d) | eingefügt | RO/AGS 2025-069 |
+| 26.03.2025 | 01.07.2025 | Art. 38 Abs. 1 | geändert | RO/AGS 2025-069 |
+| 26.03.2025 | 01.07.2025 | Art. 41 Abs. 1 | geändert | RO/AGS 2025-069 |
+| 26.03.2025 | 01.07.2025 | Art. 42 Abs. 2 | geändert | RO/AGS 2025-069 |
+| 26.03.2025 | 01.07.2025 | Art. 42 Abs. 3 | geändert | RO/AGS 2025-069 |
+| 26.03.2025 | 01.07.2025 | Art. 48 Abs. 2 | geändert | RO/AGS 2025-069 |
+| 26.03.2025 | 01.07.2025 | Art. 50 | aufgehoben | RO/AGS 2025-069 |
+| 26.03.2025 | 01.07.2025 | Art. 51 | aufgehoben | RO/AGS 2025-069 |
+| 26.03.2025 | 01.07.2025 | Art. 53 | Titel geändert | RO/AGS 2025-069 |
+| 26.03.2025 | 01.07.2025 | Art. 53 Abs. 1 | geändert | RO/AGS 2025-069 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 21.12.2010 | 01.01.2011 | Erstfassung | BO/Abl. 1/2011 |
+| Ingress | 26.03.2025 | 01.07.2025 | geändert | RO/AGS 2025-069 |
+| Art. 11 Abs. 1 | 26.03.2025 | 01.07.2025 | geändert | RO/AGS 2025-069 |
+| Art. 19 Abs. 3 | 26.03.2025 | 01.07.2025 | geändert | RO/AGS 2025-069 |
+| Art. 19 Abs. 5 | 26.03.2025 | 01.07.2025 | geändert | RO/AGS 2025-069 |
+| Art. 19 Abs. 6 | 26.03.2025 | 01.07.2025 | geändert | RO/AGS 2025-069 |
+| Art. 20 Abs. 4 | 26.03.2025 | 01.07.2025 | geändert | RO/AGS 2025-069 |
+| Art. 28 Abs. 3 | 26.03.2025 | 01.07.2025 | geändert | RO/AGS 2025-069 |
+| Art. 31 | 26.03.2025 | 01.07.2025 | aufgehoben | RO/AGS 2025-069 |
+| Art. 35 Abs. 1 | 26.03.2025 | 01.07.2025 | geändert | RO/AGS 2025-069 |
 | Titel 6 | 05.07.2017 | 01.08.2017 | geändert | BO/Abl. 28/2017 |
 | Art. 37a | 05.07.2017 | 01.08.2017 | eingefügt | BO/Abl. 28/2017 |
+| Art. 37a Abs. 1, c) | 26.03.2025 | 01.07.2025 | geändert | RO/AGS 2025-069 |
+| Art. 37a Abs. 1, d) | 26.03.2025 | 01.07.2025 | eingefügt | RO/AGS 2025-069 |
+| Art. 38 Abs. 1 | 26.03.2025 | 01.07.2025 | geändert | RO/AGS 2025-069 |
+| Art. 41 Abs. 1 | 26.03.2025 | 01.07.2025 | geändert | RO/AGS 2025-069 |
+| Art. 42 Abs. 2 | 26.03.2025 | 01.07.2025 | geändert | RO/AGS 2025-069 |
+| Art. 42 Abs. 3 | 26.03.2025 | 01.07.2025 | geändert | RO/AGS 2025-069 |
+| Art. 48 Abs. 2 | 26.03.2025 | 01.07.2025 | geändert | RO/AGS 2025-069 |
+| Art. 50 | 26.03.2025 | 01.07.2025 | aufgehoben | RO/AGS 2025-069 |
+| Art. 51 | 26.03.2025 | 01.07.2025 | aufgehoben | RO/AGS 2025-069 |
+| Art. 53 | 26.03.2025 | 01.07.2025 | Titel geändert | RO/AGS 2025-069 |
+| Art. 53 Abs. 1 | 26.03.2025 | 01.07.2025 | geändert | RO/AGS 2025-069 |
