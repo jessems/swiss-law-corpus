@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "213.310"
 title: "Kantonale Grundbuchverordnung"
 lang: "de"
-version: "2021-03-01"
-source: "https://www.lexfind.ch/tolv/244214/de"
+version: "2025-07-01"
+source: "https://www.lexfind.ch/tolv/254048/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2260"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Kantonale Grundbuchverordnung
 (kGBV)
-vom 12. Dezember 2017 (Stand 1. März 2021)
+vom 12. Dezember 2017 (Stand 1. Juli 2025)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 gestützt auf Art. 247 ff. des Gesetzes vom 27. April 1969 über die Einführung des Schweizerischen Zivilgesetzbuches1),
@@ -237,8 +237,8 @@ Das Departement Inneres und Sicherheit entscheidet, für welche Grundbuchämter 
 die Zustellplattform.
 2
 
-Im elektronischen Geschäftsverkehr sind sämtliche für die Anmeldung erforderlichen Belege elektronisch einzureichen. Papierschuldbriefe sind unter
-Angabe der elektronischen Referenznummer innert zehn Tagen nachzureichen.
+Im elektronischen Geschäftsverkehr ist die gemischte Einreichung von
+elektronischen Belegen und solchen in Papierform zulässig. *
 Art. 10
 
 Qualifizierte Zustellzertifikate
@@ -270,6 +270,15 @@ Die Eintragung wird der anmeldenden Person erst bestätigt, wenn die Eintragung 
 4
 
 Die Gesamtgebühr gemäss Art. 12 Ziff. 8.6 lit. e des Gesetzes über die Gebühren der Gemeinden7) wird vom Grundbuchamt, das die Anmeldung entgegengenommen hat, eingezogen und auf die beteiligten Gemeinden verteilt.
+Art. 12
+
+Selbständige Teilrechte an privatrechtlichen Körperschaften des
+kantonalen Rechts
+
+1
+
+Übertragbare und vererbliche Teilrechte an privatrechtlichen Körperschaften (Alprechte, Kuhrechte, Stösse) werden im Grundbuch als Grundstücke
+aufgenommen. Für sie sind eigene Grundbuchblätter anzulegen.
 
 6)
 7)
@@ -280,17 +289,9 @@ bGS 153.2
 5
 
 213.310
-Art. 12
 
 Ausserrhodische Gesetzessammlung
 
-Selbständige Teilrechte an privatrechtlichen Körperschaften des
-kantonalen Rechts
-
-1
-
-Übertragbare und vererbliche Teilrechte an privatrechtlichen Körperschaften (Alprechte, Kuhrechte, Stösse) werden im Grundbuch als Grundstücke
-aufgenommen. Für sie sind eigene Grundbuchblätter anzulegen.
 2
 
 Anstelle der Aufnahme als Grundstücke kann ein separates Teilrechtsverzeichnis geführt werden. Für die Anlage und Führung des Teilrechtsverzeichnisses sind die Vorschriften über die Anlage und Führung des eidgenössischen Grundbuches analog anwendbar.
@@ -322,6 +323,17 @@ Miteigentumsverhältnisse
 
 Miteigentumsverhältnisse an gegenseitig überragenden Bauten oder an
 Bauwerken auf fremdem Boden (Art. 670 ZGB 9), Art. 96 Abs. 2 GBV10)) können als Dienstbarkeit eingetragen werden.
+Art. 16
+
+Pfandtitelregister
+
+1
+
+Im informatisierten Grundbuch wird ein Pfandtitelregister als kantonales
+Hilfsregister geführt. Darin sind einzutragen:
+a)
+b)
+c)
 
 8)
 9)
@@ -334,25 +346,13 @@ SR 211.432.1
 
 6
 
-Ausserrhodische Gesetzessammlung
-
-Art. 16
-
-213.310
-
-Pfandtitelregister
-
-1
-
-Im informatisierten Grundbuch wird ein Pfandtitelregister als kantonales
-Hilfsregister geführt. Darin sind einzutragen:
-a)
-b)
-c)
-
 neu errichtete Pfandtitel;
 vorübergehend eingereichte Pfandtitel;
 entkräftete und kraftlos erklärte Pfandtitel.
+
+Ausserrhodische Gesetzessammlung
+
+213.310
 
 2
 
@@ -392,6 +392,11 @@ Die Gemeinden veröffentlichen periodisch, mindestens einmal pro Jahr,
 den Erwerb des Eigentums an Grundstücken im amtlichen Publikationsorgan oder auf ihrer Homepage. Nicht veröffentlicht werden:
 a)
 b)
+c)
+
+d)
+e)
+f) *
 
 11)
 
@@ -399,25 +404,20 @@ Erwerb von Flächen ohne Gebäude bis 100 m2 in der Bauzone und
 bis 500 m2 ausserhalb der Bauzone;
 separate Veräusserungen von Mit- oder Gesamteigentumsanteilen
 von weniger als 10 % am gesamten Grundstück;
+separate Veräusserungen von kleinen Einheiten im Stockwerkeigentum wie Garagenboxen, Abstellplätze, Bastelräume etc. sowie Wertquotenänderungen bis zu einem Zehntel der bisherigen Quote;
+Landabtretungen für Strassenkorrektionen ohne Gebäude;
+Landumlegungen;
+Handänderungen zwischen Ehegatten und eingetragenen Partnern
+und Partnerinnen sowie zwischen Eltern und Nachkommen.
 
 SR 211.432.1
 
 7
 
 213.310
-c)
-
-d)
-e)
-f)
 2
 
 Ausserrhodische Gesetzessammlung
-
-separate Veräusserungen von kleinen Einheiten im Stockwerkeigentum wie Garagenboxen, Abstellplätze, Bastelräume etc. sowie Wertquotenänderungen bis zu einem Zehntel der bisherigen Quote;
-Landabtretungen für Strassenkorrektionen ohne Gebäude;
-Landumlegungen;
-güter- und erbrechtliche Handänderungen.
 
 Die Veröffentlichung umfasst folgende Angaben:
 
@@ -455,30 +455,30 @@ a)
 
 b)
 
-12)
-
-8
-
 die Verhältnisse sich tatsächlich oder rechtlich verändert haben und
 deswegen eine grössere Zahl von Dienstbarkeiten, Vor- oder Anmerkungen ganz oder weitgehend hinfällig geworden ist;
 unklare Rechtsverhältnisse an Grundstücken bestehen, insbesondere hinsichtlich deren privatrechtlicher Erschliessung oder im Fall von
 örtlich beschränkt ausübbaren Dienstbarkeiten, deren Lage nicht
 mehr bestimmt werden kann.
 
+Art. 21
+1
+
+Durchführung
+
+Das Grundbuchamt überprüft mit den Beteiligten die Dienstbarkeiten, Vorund Anmerkungen auf ihre aktuelle rechtliche und tatsächliche Bedeutung
+sowie auf ihre Klarheit. Es unterbreitet den Beteiligten einen Bereinigungsvorschlag.
+
+12)
+
+8
+
 SR 210
 
 Ausserrhodische Gesetzessammlung
 
-Art. 21
-
 213.310
 
-Durchführung
-
-1
-
-Das Grundbuchamt überprüft mit den Beteiligten die Dienstbarkeiten, Vorund Anmerkungen auf ihre aktuelle rechtliche und tatsächliche Bedeutung
-sowie auf ihre Klarheit. Es unterbreitet den Beteiligten einen Bereinigungsvorschlag.
 2
 
 Der Bereinigungsvorschlag bezeichnet die zu löschenden, die unverändert
@@ -501,24 +501,18 @@ Das Departement Inneres und Sicherheit ist über den Abschluss des Verfahrens in
 
 IV. Übergangsbestimmungen
 Art. 23
+1–2
 
 (4.)
 
 Datensicherung des Papiergrundbuches
 
-1
+…*
 
-Gemeinden, welche die Grundbuchführung mittels Informatik noch nicht
-eingeführt haben, sichern die aufzubewahrenden Teile des Grundbuches alle fünf Jahre auf unveränderbaren Bild- oder Datenträgern. Sie bewahren
-die Datenträger sicher auf.
-2
-
-Während der Einführung des informatisierten Grundbuches erfolgt die
-Nachführung sowohl auf Papier als auch mittels Informatik.
 3
 
-Die kantonalen Protokolle, die Tagebücher und die auf Papier geführten
-Hilfsregister werden bei den Gemeinden archiviert.
+Unterlagen zu Grundbucheinrichtungen, die vor Einführung des informatisierten Grundbuches auf Papier geführt wurden, werden bei den Gemeinden
+archiviert. *
 
 13)
 
@@ -541,6 +535,12 @@ Beschluss
 23.02.2021
 23.02.2021
 23.02.2021
+11.06.2025
+11.06.2025
+11.06.2025
+11.06.2025
+11.06.2025
+11.06.2025
 
 10
 
@@ -554,6 +554,12 @@ Inkrafttreten
 01.03.2021
 01.03.2021
 01.03.2021
+01.07.2025
+01.07.2025
+01.07.2025
+01.07.2025
+01.07.2025
+01.07.2025
 
 Element
 Art. 8
@@ -564,6 +570,12 @@ Art. 8 Abs. 2
 Art. 8a
 Art. 8b
 Art. 8c
+Anhang 1
+Art. 9 Abs. 2
+Art. 19 Abs. 1, f)
+Art. 23 Abs. 1
+Art. 23 Abs. 2
+Art. 23 Abs. 3
 Anhang 1
 
 Änderung
@@ -576,6 +588,12 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+Inhalt geändert
 
 Lf. Nr. / Abl.
 1423 / 26.02.2021
@@ -587,6 +605,12 @@ Lf. Nr. / Abl.
 1423 / 26.02.2021
 1423 / 26.02.2021
 1423 / 26.02.2021
+1526 / 13.06.2025
+1526 / 13.06.2025
+1526 / 13.06.2025
+1526 / 13.06.2025
+1526 / 13.06.2025
+1526 / 13.06.2025
 
 Ausserrhodische Gesetzessammlung
 
@@ -602,6 +626,12 @@ Art. 8 Abs. 2
 Art. 8a
 Art. 8b
 Art. 8c
+Art. 9 Abs. 2
+Art. 19 Abs. 1, f)
+Art. 23 Abs. 1
+Art. 23 Abs. 2
+Art. 23 Abs. 3
+Anhang 1
 Anhang 1
 
 Beschluss
@@ -613,7 +643,13 @@ Beschluss
 23.02.2021
 23.02.2021
 23.02.2021
+11.06.2025
+11.06.2025
+11.06.2025
+11.06.2025
+11.06.2025
 23.02.2021
+11.06.2025
 
 Inkrafttreten
 01.03.2021
@@ -624,7 +660,13 @@ Inkrafttreten
 01.03.2021
 01.03.2021
 01.03.2021
+01.07.2025
+01.07.2025
+01.07.2025
+01.07.2025
+01.07.2025
 01.03.2021
+01.07.2025
 
 Änderung
 Titel geändert
@@ -635,7 +677,13 @@ geändert
 eingefügt
 eingefügt
 eingefügt
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
 eingefügt
+Inhalt geändert
 
 Lf. Nr. / Abl.
 1423 / 26.02.2021
@@ -646,51 +694,81 @@ Lf. Nr. / Abl.
 1423 / 26.02.2021
 1423 / 26.02.2021
 1423 / 26.02.2021
+1526 / 13.06.2025
+1526 / 13.06.2025
+1526 / 13.06.2025
+1526 / 13.06.2025
+1526 / 13.06.2025
 1423 / 26.02.2021
+1526 / 13.06.2025
 
 11
 
-Benutzerrollen
-
 213.310
 
-Belege
+Anhang zur kantonalen Grundbuchverordnung
 
-Eigentum-Informationen ehemaliger Eigentümer
+1.
 
-Pendente Tagebucheinträge
+Benutzerrollen
 
-x
+Den Behörden des Kantons und der Gemeinden sowie den Gerichten wird zur Erfüllung ihrer gesetzlichen Aufgaben eine der nachstehenden
+Benutzerrollen zugeteilt:
+Abfragerechte auf Daten des Grundbuchs
 
-x
+Benutzerrollen
 
-x
+Ergänzend zu R1-R6
 
-x
+R1
 
-x
+R2
 
-x
+R3
 
-x
-
-x
-
-x
-
-x
-
-Anmerkungen
-
-x
-
-x
-
-x
-
-x
+R4
 
 R5
+
+R6
+
+Eigentum
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+Dominierte Grundstücke
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+Dienstbarkeiten
+
+x
+
+x
+
+x
+
+x
 
 x
 
@@ -704,45 +782,19 @@ x
 
 x
 
-R4
-
-Vormerkungen
-
-x
-
-Dienstbarkeiten
-
 x
 
 x
 
-R3
-
 x
-
-x
-
-Dominierte Grundstücke
-
-x
-
-R2
-
-Benutzerrollen
 
 Grundpfandrechte
 
 x
 
-R1
+x
 
-Eigentum
-
-Anzeigen von Daten aus dem Grundbuch
-
-Abfragerechte auf Daten des Grundbuchs
-
-Benutzerrollen zugeteilt:
+Vormerkungen
 
 x
 
@@ -755,12 +807,6 @@ x
 x
 
 x
-
-x
-
-x
-
-R6
 
 RE24
 
@@ -770,60 +816,37 @@ RE26
 
 RE27
 
-x
+Auditor
 
 RE28
 
-Ergänzend zu R1-R6
+RE29
+
+Anzeigen von Daten aus dem Grundbuch
+
+Anmerkungen
+Pendente Tagebucheinträge
+Eigentum-Informationen ehemaliger Eigentümer
+Belege
 
 x
 
-RE29
+x
+
+x
+x
 
 R9
 
 R10
 
-Auditor
-
-Den Behörden des Kantons und der Gemeinden sowie den Gerichten wird zur Erfüllung ihrer gesetzlichen Aufgaben eine der nachstehenden
-
-1.
+213.310
 
 Anhang zur kantonalen Grundbuchverordnung
-
-Personensuche mit Vergangenheit (auf
-Eigentum)
-
-Personensuche mittels beliebiger UID auf
-Rechte Dritter (ohne Eigentum)
-
-Personensuche mittels beliebiger UID auf
-Grundstücke Dritter
-
-Personensuche mittels eigener UID auf
-eigene Rechte (ohne Eigentum)
-
-Personensuche mittels eigener UID auf
-eigene Grundstücke
-
-Personenbezogene Suche
-
-Grundstückbezogene Suche
-
-Suchfunktionen
-
-«Versicherungs- und Steuerwerte zum
-Grundstück» (wo verfügbar)
-
-Korrespondenzadresse
-
-Anzeigen von Daten aus Hilfsregistern
-
-Plan für das Grundbuch / ÖREB
 
 Anzeigen von Daten aus der amtlichen
 Vermessung
+Plan für das Grundbuch / ÖREB
 
 x
 
@@ -857,7 +880,23 @@ x
 
 x
 
-x
+Anzeigen von Daten aus Hilfsregistern
+Korrespondenzadresse
+«Versicherungs- und Steuerwerte zum
+Grundstück» (wo verfügbar)
+Suchfunktionen
+Grundstückbezogene Suche
+Personenbezogene Suche
+Personensuche mittels eigener UID auf
+eigene Grundstücke
+Personensuche mittels eigener UID auf
+eigene Rechte (ohne Eigentum)
+Personensuche mittels beliebiger UID auf
+Grundstücke Dritter
+Personensuche mittels beliebiger UID auf
+Rechte Dritter (ohne Eigentum)
+Personensuche mit Vergangenheit (auf
+Eigentum)
 
 x
 
@@ -873,171 +912,102 @@ x
 
 x
 x
-
-Anhang zur kantonalen Grundbuchverordnung
-
+x
 x
 x
 x
 
 213.310
 
-Zugriffsberechtigungen
+Anhang zur kantonalen Grundbuchverordnung
 
-R4
+Kontrollfunktionen
+Abfragen durch die eigenen Endbenutzer
 
 x
 
+Abfragen auf das eigene Grundbuchsystem
+
+2.
+
+x
+
+Zugriffsberechtigungen
+
+Den Behörden des Kantons und der Gemeinden sowie den Gerichten werden die nachstehenden Zugriffsrechte gewährt:
+Zugriffsrechte
+
+Benutzerrollen
+
+R1
+
+R2
+
 R3
+
+R4
+
+R5
+
+Ergänzend zu R1-R6
+
+R6
+
+RE24
+
+Auditor
+
+RE25
+
+RE26
+
+RE27
+
+RE28
+
+x
+
+x
+
+x
+
+x
+
+Kantonale Verwaltung
+Departement Finanzen
+Kantonale Steuerverwaltung, Abt. Rechtsdienst und Spezialsteuern
+
+x
+
+Grundstückschätzungsbehörde
+
+x
 
 Amt für Immobilien, Abt. Liegenschaftenverwaltung
 
 x
 
-R2
-
-x
-
-R1
-
-R5
-
-Benutzerrollen
-
-Amt für Immobilien, Grundstückschätzungsbehörde
-
-Kantonale Steuerverwaltung, Abt. Rechtsdienst und Spezialsteuern
-
-Departement Finanzen
-
-Rechtsdienst
-
-Kantonskanzlei
-
-Kantonale Verwaltung
-
-Zugriffsrechte
-
-x
-
-R6
-
-RE24
+Departement Bildung und Kultur
+Amt für Kultur, Denkmalpflege
+Departement Gesundheit und Soziales
 
 x
 
 x
 
-RE25
-
 x
-
-RE26
-
-x
-
-RE27
-
-x
-
-x
-
-RE28
-
-Ergänzend zu R1-R6
-
-Den Behörden des Kantons und der Gemeinden sowie den Gerichten werden die nachstehenden Zugriffsrechte gewährt:
-
-2.
-
-Abfragen auf das eigene Grundbuchsystem
-
-Abfragen durch die eigenen Endbenutzer
-
-Kontrollfunktionen
-
-Anhang zur kantonalen Grundbuchverordnung
 
 RE29
-
-x
 
 R9
 
 R10
 
-Auditor
-
-x
-
 213.310
-
-x
-x
-x
-x
-
-Departementssekretariat, Baukoordinationsdienst
-
-Tiefbauamt, Abt. Mobilität und Support
-
-Amt für Umwelt, Abt. Wasser und Stoffe
-
-Amt für Wirtschaft und Arbeit, Abt. Standortförderung
-
-x
-
-Amt für Militär und Bevölkerungsschutz,
-Abt. Zivilschutz
-
-Konkursamt
-
-x
-
-Amt für Militär und Bevölkerungsschutz,
-Abt. Bevölkerungsschutz
-
-Departementssekretariat, Grundbuchinspektorat
-
-Departement Inneres und Sicherheit
-
-x
-
-x
-
-Departementssekretariat
-
-Departement Bau und Volkswirtschaft
-
-Kindes- und Erwachsenenschutzbehörde
-
-Departement Gesundheit und Soziales
-
-Amt für Kultur, Denkmalpflege
-
-Departement Bildung und Kultur
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
 
 Anhang zur kantonalen Grundbuchverordnung
 
-x
-
-x
-
-x
-
-x
+Kindes- und Erwachsenenschutzbehörde
 
 x
 
@@ -1049,101 +1019,161 @@ x
 
 X
 
+Departement Bau und Volkswirtschaft
+Departementssekretariat
+
+x
+
+Departementssekretariat, Baukoordinationsdienst
+
+x
+
+Tiefbauamt, Abt. Mobilität und Support
+
+x
+
+Amt für Raum und Wald, Abt. Raumentwicklung
+
+x
+
+Amt für Umwelt, Abt. Wasser und Stoffe
+
+x
+
+Amt für Umwelt, Abt. Luft und Boden
+
+x
+
+Amt für Landwirtschaft (landwirtschaftliche
+Kreditkasse)
+Amt für Landwirtschaft, Abt. Direktzahlungen
+und Tierzucht
+
+x
+
+x
+
+x
+
+Departement Inneres und Sicherheit
+Departementssekretariat, Grundbuchinspektorat
+
+x
+
+x
+
+x
+
+x
+
+x
+
+Konkursamt
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+Gerichte
+Kantonsgericht
+
+x
+
 x
 
 213.310
 
-x
-
-x
+Anhang zur kantonalen Grundbuchverordnung
 
 Obergericht
 
 x
-x
-x
-
-Soziales
-
-Erbschaftsamt
-
-Grundbuchamt
 
 x
 
-Bauamt
 x
 
 x
 
-Einwohnerkontrolle
+x
 
 Betreibungsamt
 
 x
 
-Gemeindepräsidium / Gemeindekanzlei
+x
+
+x
+
+x
+
+x
+
+Soziales
+
+x
+
+x
+
+x
+
+x
+
+x
+
+Erbschaftsamt
+
+x
+
+x
+
+x
+
+x
+
+x
+
+Grundbuchamt
+
+x
+
+x
+
+x
+
+x
+
+x
 
 Kommunale Verwaltung
+Gemeindepräsidium / Gemeindekanzlei
 
 x
 
-Kantonsgericht
-
-Gerichte
+Einwohnerkontrolle
 
 x
 
-x
-
-x
+Bauamt
 
 x
 
 x
-
-x
-
-Anhang zur kantonalen Grundbuchverordnung
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-213.310
 
 x
