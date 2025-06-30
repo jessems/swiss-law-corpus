@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/296_296_296"
 title: "Ordinance of 23 December 1992 on the Protection of Trade Marks and Indications of Source (TmPO)"
 short: "TmPO"
 lang: "en"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/296_296_296/20220101/en/xml/fedlex-data-admin-ch-eli-cc-1993-296_296_296-20220101-en-xml-16.xml"
+version: "2025-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/296_296_296/20250701/en/xml/fedlex-data-admin-ch-eli-cc-1993-296_296_296-20250701-en-xml-4.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinance <br>on the Protection of Trade Marks and <br>Indications of Source<sup
 
 (TmPO)
 
-of 23 December 1992 (Status as of 1 January 2022)
+of 23 December 1992 (Status as of 1 July 2025)
 
 The Swiss Federal Council,
 
@@ -78,7 +78,7 @@ If the contested intellectual property right is transferred during the course of
 
 ###### Art. 7[^17] Fees
 
-For fees which must be paid in accordance with the TmPA or this Ordinance, the IPI Fee Ordinance of 14 June 2016[^18] applies.
+For fees which must be paid in accordance with the TmPA or this Ordinance, the IPI Fee Ordinance of 14 June 2016[^18] (IPI-FeeO) applies.
 
 ###### Art. 7a[^19] Electronic communication
 
@@ -197,21 +197,21 @@ For the further processing of an application which was refused due to failure to
 
 <sup>1</sup> The applicant must pay the filing fee within the time limit set by the IPI.
 
-<sup>2</sup> If the list of goods or services of the filed trade mark includes more than three classes, the applicant must pay a surcharge for each additional class. The IPI shall determine the number of classes subject to a surcharge in accordance with the list of classes under the Nice Agreement.
+<sup>2</sup> If the list of goods or services of the filed trade mark includes more than three classes, the applicant must pay a surcharge for each additional class. The IPI shall determine the number of classes subject to a surcharge in accordance with the list of classes under the Nice Agreement[^43].
 
 <sup>3</sup> The class surcharge must be paid within the time limit set by the IPI.
 
-###### Art. 18a[^43] Accelerated examination
+###### Art. 18a[^44] Accelerated examination
 
 <sup>1</sup> The applicant may request an accelerated examination.
 
-<sup>2</sup> The request shall not be considered to have been filed until the fee for an accelerated examination has been paid in addition to the filing fee.[^44]
+<sup>2</sup> The request shall not be considered to have been filed until the fee for an accelerated examination has been paid in addition to the filing fee.[^45]
 
 ###### Art. 19 Registration and publication
 
 <sup>1</sup> If there are no grounds for refusal, the IPI shall register the trade mark in the Trade Mark Register and publish the registration.
 
-<sup>2</sup> It will provide the proprietor of the trade mark with a confirmation of the registration. The confirmation shall include the information entered in the Register.[^45]
+<sup>2</sup> It will provide the proprietor of the trade mark with a confirmation of the registration. The confirmation shall include the information entered in the Register.[^46]
 
 ## Section 2 Opposition Proceedings
 
@@ -219,13 +219,13 @@ For the further processing of an application which was refused due to failure to
 
 The opposition must be submitted in two copies and must include:
 
-- a.[^46] the surname and first name or the company name, the address of the opposing party and, if applicable, their address for service in Switzerland;
+- a.[^47] the surname and first name or the company name, the address of the opposing party and, if applicable, their address for service in Switzerland;
 - b. the number of the trade mark registration or the application number of the filed trade mark on which the opposition is based;
 - c. the number of the disputed trade mark registration as well as the name or company name of the proprietor of the trade mark;
 - d. a declaration of the extent of the opposition to the registration;
 - e. a short statement of reasons for the opposition.
 
-###### Art. 21[^47] Address for service in Switzerland
+###### Art. 21[^48] Address for service in Switzerland
 
 <sup>1</sup> If an opposing party who is required under Article 42 TmPA to indicate an address for service in Switzerland does not provide this when filing the opposition, the IPI shall set a grace period. The IPI shall also inform the opposing party that failure to comply before expiry of the grace period will result in the dismissal of the opposition.
 
@@ -237,27 +237,27 @@ The opposition must be submitted in two copies and must include:
 
 <sup>2</sup> The defendant must submit two copies of the response.
 
-<sup>3</sup> In the defendant’s first response, the defendant must invoke any non-use of the opposing party’s trade mark in accordance with Article 12 paragraph 1 TmPA; however, this is only permitted if, at that time, an uninterrupted period of five years has elapsed following the expiry of the opposition period with no opposition having been filed, or upon conclusion of the opposition proceedings.[^48]
+<sup>3</sup> In the defendant’s first response, the defendant must invoke any non-use of the opposing party’s trade mark in accordance with Article 12 paragraph 1 TmPA; however, this is only permitted if, at that time, an uninterrupted period of five years has elapsed following the expiry of the opposition period with no opposition having been filed, or upon conclusion of the opposition proceedings.[^49]
 
 <sup>4</sup> The IPI may enter into further exchanges of written submissions.
 
-###### Art. 23 Multiple oppositions and suspension of proceedings[^49]
+###### Art. 23 Multiple oppositions and suspension of proceedings[^50]
 
 <sup>1</sup> If multiple oppositions are submitted against the same trade mark registration, the IPI shall bring the oppositions to the attention of all opposing parties. It may combine the handling of the oppositions in one procedure.
 
-<sup>2</sup> If the IPI deems it necessary, it may first examine one of the multiple oppositions, make a decision on it and suspend the other opposition proceedings.[^50]
+<sup>2</sup> If the IPI deems it necessary, it may first examine one of the multiple oppositions, make a decision on it and suspend the other opposition proceedings.[^51]
 
-<sup>3</sup> Where the opposition is based on the filing of a trade mark application, the IPI may suspend opposition proceedings until the trade mark is registered.[^51]
+<sup>3</sup> Where the opposition is based on the filing of a trade mark application, the IPI may suspend opposition proceedings until the trade mark is registered.[^52]
 
-<sup>4</sup> The IPI may suspend opposition proceedings if the decision on the opposition depends on the outcome of cancellation proceedings on the grounds of non-use, civil proceedings or other proceedings.[^52]
+<sup>4</sup> The IPI may suspend opposition proceedings if the decision on the opposition depends on the outcome of cancellation proceedings on the grounds of non-use, civil proceedings or other proceedings.[^53]
 
-###### Art. 24[^53] Reimbursement of the opposition fee
+###### Art. 24[^54] Reimbursement of the opposition fee
 
 <sup>1</sup> If an opposition is not submitted within the time limit or if the opposition fee is not paid on time, the opposition shall be considered not to have been filed. No costs shall be incurred; any opposition fee that has already been paid shall be reimbursed.
 
 <sup>2</sup> If a proceeding becomes groundless or is settled or withdrawn, half of the opposition fee shall be reimbursed.
 
-## Section 2a[^54] Procedure for Cancelling a Trade Mark Registration on the Grounds of Non-Use
+## Section 2a[^55] Procedure for Cancelling a Trade Mark Registration on the Grounds of Non-Use
 
 ###### Art. 24a Form and content of the request
 
@@ -295,27 +295,27 @@ The request for cancellation of a trade mark registration on the grounds of non-
 
 <sup>1</sup> If the request for cancellation is submitted before the expiry of the time limit under Article 35*a* paragraph 2 TmPA and Article 50*a* of this Ordinance or if the cancellation fee is not paid on time, the request shall be considered not to have been filed. No charges shall be incurred; any cancellation fee that has already been paid shall be reimbursed.
 
-<sup>2</sup> If a proceeding becomes groundless or is settled or withdrawn, half of the cancellation fee shall be reimbursed. If the requirements under Article 33*b* of the Federal Act on Administrative Procedure of 20 December 1968[^55] (APA) are fulfilled, the fee shall be fully reimbursed.[^56]
+<sup>2</sup> If a proceeding becomes groundless or is settled or withdrawn, half of the cancellation fee shall be reimbursed. If the requirements under Article 33*b* of the Federal Act on Administrative Procedure of 20 December 1968[^56] (APA) are fulfilled, the fee shall be fully reimbursed.[^57]
 
 ## Section 3 Renewal of the Trade Mark Registration
 
-###### Art. 25[^57] Notification of expiry of the term of validity
+###### Art. 25[^58] Notification of expiry of the term of validity
 
 Before the term of validity expires, the IPI may remind the right holder entered in the Register, or their representative, about the date of expiry and the possibility of renewal. The IPI may also send such notifications abroad.
 
-###### Art. 26 Procedure[^58]
+###### Art. 26 Procedure[^59]
 
-<sup>1</sup> The application for renewal of a trade mark registration may be submitted, at the earliest, twelve months prior to the expiry of the term of validity.[^59]
+<sup>1</sup> The application for renewal of a trade mark registration may be submitted, at the earliest, twelve months prior to the expiry of the term of validity.[^60]
 
 <sup>2</sup> The renewal takes effect on expiry of the previous term of validity.
 
-<sup>3</sup> The IPI shall provide the proprietor of the trade mark with a confirmation of the renewal of the registration.[^60]
+<sup>3</sup> The IPI shall provide the proprietor of the trade mark with a confirmation of the renewal of the registration.[^61]
 
-<sup>4</sup> The renewal fee must be paid within the time limits under Article 10 paragraph 3 TmPA.[^61]
+<sup>4</sup> The renewal fee must be paid within the time limits under Article 10 paragraph 3 TmPA.[^62]
 
-<sup>5</sup> If the renewal fee is paid after the expiry of the term of validity, a surcharge must be paid.[^62]
+<sup>5</sup> If the renewal fee is paid after the expiry of the term of validity, a surcharge must be paid.[^63]
 
-###### Art. 27[^63] Reimbursement of the renewal fee
+###### Art. 27[^64] Reimbursement of the renewal fee
 
 If an application for renewal has been submitted and it does not result in the renewal of the registration, the renewal fee shall be reimbursed.
 
@@ -328,10 +328,10 @@ If an application for renewal has been submitted and it does not result in the r
 The request for registration of the assignment must be made by the former proprietor of the trade mark or the acquirer and must include:
 
 - a. an express declaration by the former proprietor or another satisfactory document stating that the trade mark has been transferred to the acquirer;
-- b.[^64] the surname and first name or company name, the address of the acquirer and, where applicable, their address for service in Switzerland;
+- b.[^65] the surname and first name or company name, the address of the acquirer and, where applicable, their address for service in Switzerland;
 - c. in the case of partial assignment, an indication of the goods or services for which the trade mark has been assigned.
 
-<sup>2</sup> ...[^65]
+<sup>2</sup> ...[^66]
 
 ###### Art. 29 Licensing
 
@@ -346,7 +346,7 @@ The request for the registration of a licence must be made by the proprietor of 
 
 <sup>2</sup> For the registration of a sub-licence, paragraph 1 applies. In addition, it must be proven that the licensee is authorised to grant sub-licences.
 
-<sup>3</sup> As long as an exclusive licence is entered in the Register, no other licences that are incompatible with the exclusive licence shall be entered in the Register for the same trade mark.[^66]
+<sup>3</sup> As long as an exclusive licence is entered in the Register, no other licences that are incompatible with the exclusive licence shall be entered in the Register for the same trade mark.[^67]
 
 ###### Art. 30 Other amendments to the trade mark registration
 
@@ -366,11 +366,11 @@ On the request of the proprietor of the trade mark, the IPI shall cancel a right
 
 <sup>2</sup> If the error results from an oversight by the IPI, it shall be rectified ex officio.
 
-###### Art. 33 and 34[^67]
+###### Art. 33 and 34[^68]
 
 ## Section 5 Cancellation of the Trade Mark Registration
 
-###### Art. 35[^68]
+###### Art. 35[^69]
 
 Partial or full cancellation of the trade mark registration is free of charge. Cancellation on the grounds of non-use is not free of charge.
 
@@ -386,13 +386,13 @@ The IPI shall maintain a dossier for each application for registration and each 
 
 - a. the stages of the registration procedure, any opposition proceedings and any cancellation procedures on the grounds of non-use;
 - b. the renewal and cancellation of the registration, any international registration as well as any amendments to trade mark law;
-- c. other amendments to the trade mark registration.[^69]
+- c. other amendments to the trade mark registration.[^70]
 
-<sup>2</sup> The regulations for a guarantee or collective mark or the regulations for a geographical mark must also be included in the dossier.[^70]
+<sup>2</sup> The regulations for a guarantee or collective mark or the regulations for a geographical mark must also be included in the dossier.[^71]
 
-<sup>3</sup> Official documents of evidence that disclose manufacturing or trade secrets shall be filed separately on request. This will be noted in the dossier.[^71]
+<sup>3</sup> Official documents of evidence that disclose manufacturing or trade secrets shall be filed separately on request. This will be noted in the dossier.[^72]
 
-<sup>4</sup> ...[^72]
+<sup>4</sup> ...[^73]
 
 ###### Art. 37 Inspection of the files
 
@@ -410,26 +410,26 @@ Prior to the registration of the trade mark, the dossier may be inspected by:
 
 <sup>4</sup> The IPI shall make a decision regarding the inspection of separately filed official documents of evidence (Art. 36 para. 3) following consultation with the proprietor of the trade mark.
 
-<sup>5</sup> On request, the files to be inspected shall be issued in the form of copies.[^73]
+<sup>5</sup> On request, the files to be inspected shall be issued in the form of copies.[^74]
 
 ###### Art. 38 Information on applications for registration
 
-<sup>1</sup> The IPI shall provide third parties with information on applications for registration including withdrawn or rejected applications.[^74]
+<sup>1</sup> The IPI shall provide third parties with information on applications for registration including withdrawn or rejected applications.[^75]
 
 <sup>2</sup>
 
 The information shall be limited to:
 
 - a. details which are published when a trade mark is registered;
-- b. details of the reasons for the refusal of an application.[^75]
+- b. details of the reasons for the refusal of an application.[^76]
 
 ###### Art. 39 Retention of files
 
 <sup>1</sup> The IPI shall retain the originals or copies of the files of completely cancelled register entries for five years following the cancellation.
 
-<sup>2</sup> The IPI shall retain the originals or copies of the files of withdrawn, refused or fully revoked registrations (Art. 33 TmPA) for five years following the withdrawal, refusal or revocation.[^76]
+<sup>2</sup> The IPI shall retain the originals or copies of the files of withdrawn, refused or fully revoked registrations (Art. 33 TmPA) for five years following the withdrawal, refusal or revocation.[^77]
 
-<sup>3</sup> ...[^77]
+<sup>3</sup> ...[^78]
 
 ## Section 2 The Trade Mark Register
 
@@ -444,23 +444,23 @@ The entry of a trade mark in the Register shall include:
 - c. the surname and first name or the company name as well as the address of the proprietor of the trade mark;
 - d. the name and address of the representative, where applicable;
 - e. a representation of the trade mark;
-- f.[^78] the goods and services for which the trade mark is claimed, with an indication of the classes under the Nice Classification[^79];
+- f.[^79] the goods and services for which the trade mark is claimed, with an indication of the classes under the Nice Classification[^80];
 - g. the date of publication of the registration;
-- h.[^80] details of the replacement of a former national registration by an international registration;
-- i.[^81] the date of registration;
-- k.[^82] the number of the application for registration.
+- h.[^81] details of the replacement of a former national registration by an international registration;
+- i.[^82] the date of registration;
+- k.[^83] the number of the application for registration.
 
 <sup>2</sup>
 
 Where applicable, the registration shall also include the following:
 
 - a. an indication of the colour or colour combination claimed;
-- b.[^83] the words «three-dimensional trade mark» or other indications which specify the particular type of trade mark;
+- b.[^84] the words «three-dimensional trade mark» or other indications which specify the particular type of trade mark;
 - c. the words «trade mark which has acquired distinctiveness through use»;
 - d. an indication that it is a guarantee or a collective mark;
-- d<sup>bis</sup>.[^84] an indication that it is a geographical mark;
+- d<sup>bis</sup>.[^85] an indication that it is a geographical mark;
 - e. information concerning the priority claim in accordance with Articles 7 and 8 TmPA;
-- f.[^85] ...
+- f.[^86] ...
 
 <sup>3</sup>
 
@@ -470,7 +470,7 @@ In addition to the date of publication, the following shall be entered in the Tr
 - b. the complete or partial revocation of the trade mark registration;
 - c. the complete or partial cancellation of the trade mark registration with the reason for the cancellation;
 - d. the complete or partial assignment of the trade mark;
-- e.[^86] the grant of a licence or sub-licence, where applicable, with an indication as to whether it concerns an exclusive licence or a partial licence;
+- e.[^87] the grant of a licence or sub-licence, where applicable, with an indication as to whether it concerns an exclusive licence or a partial licence;
 - f. the usufruct of the trade mark and pledging of the trade mark;
 - g. restrictions on powers of disposal ordered by the courts and compulsory enforcement authorities;
 - h. amendments concerning registered information;
@@ -478,19 +478,19 @@ In addition to the date of publication, the following shall be entered in the Tr
 
 <sup>4</sup> The IPI may enter other information of public interest.
 
-###### Art. 40a[^87]
+###### Art. 40a[^88]
 
-###### Art. 41[^88] Inspection and extracts from the Register
+###### Art. 41[^89] Inspection and extracts from the Register
 
 <sup>1</sup> Anyone may inspect the Trade Mark Register.
 
-<sup>2</sup> The IPI shall issue extracts from the Trade Mark Register.[^89]
+<sup>2</sup> The IPI shall issue extracts from the Trade Mark Register.[^90]
 
-###### Art. 41a[^90] Priority document for Swiss first filings
+###### Art. 41a[^91] Priority document for Swiss first filings
 
 The IPI will prepare a priority document for a Swiss first filing on request.
 
-# Chapter 4 Publications by the IPI[^91]
+# Chapter 4 Publications by the IPI[^92]
 
 ###### Art. 42 Subject matter of the publication
 
@@ -500,37 +500,37 @@ The IPI shall publish:
 - b. the entries under Article 40 paragraph 3;
 - c. the information under Article 40 paragraph 4 where its publication appears appropriate.
 
-###### Art. 43[^92] Organ of publication
+###### Art. 43[^93] Organ of publication
 
 <sup>1</sup> The IPI shall determine the organ of publication.
 
 <sup>2</sup> On request and subject to a fee, it shall make paper copies of data that has only been published electronically.
 
-###### Art. 44[^93]
+###### Art. 44[^94]
 
 # Chapter 5 ...
 
-###### Art. 45-46[^94]
+###### Art. 45-46[^95]
 
-# Chapter 6 International Registration of Trade Marks[^95]
+# Chapter 6 International Registration of Trade Marks[^96]
 
 ## Section 1 Application for International Registration
 
 ###### Art. 47 Filing the application
 
-<sup>1</sup> The application for international registration of a trade mark or of an application for registration must be submitted to the IPI if Switzerland is the country of origin as defined in Article 1 paragraph 3 of the Madrid Agreement of 14 July 1967[^96] concerning the International Registration of Marks (Madrid Agreement) or as defined in Article 2 paragraph 1 of the Protocol of 27 June 1989[^97] relating to the Madrid Agreement concerning the International Registration of Marks (Madrid Protocol).[^98]
+<sup>1</sup> The application for international registration of a trade mark or of an application for registration must be submitted to the IPI if Switzerland is the country of origin as defined in Article 1 paragraph 3 of the Madrid Agreement of 14 July 1967[^97] concerning the International Registration of Marks (Madrid Agreement) or as defined in Article 2 paragraph 1 of the Protocol of 27 June 1989[^98] relating to the Madrid Agreement concerning the International Registration of Marks (Madrid Protocol).[^99]
 
-<sup>2</sup> Either a form from the International Bureau of the World Intellectual Property Organization (WIPO) or a form approved by the IPI must be used to file the application.[^99]
+<sup>2</sup> Either a form from the International Bureau of the World Intellectual Property Organization (WIPO) or a form approved by the IPI must be used to file the application.[^100]
 
-<sup>2bis</sup> If an application that is otherwise formally valid contains all the information required, the IPI may waive the requirement to submit the form.[^100]
+<sup>2bis</sup> If an application that is otherwise formally valid contains all the information required, the IPI may waive the requirement to submit the form.[^101]
 
-<sup>3</sup> The IPI shall determine the language in which the goods and services for which the trade mark or the application for registration is claimed must be indicated.[^101]
+<sup>3</sup> The IPI shall determine the language in which the goods and services for which the trade mark or the application for registration is claimed must be indicated.[^102]
 
-<sup>4</sup> The national fee (Article 45 paragraph 2 TmPA) must be paid at the request by the IPI.[^102]
+<sup>4</sup> The national fee (Article 45 paragraph 2 TmPA) must be paid at the request by the IPI.[^103]
 
 ###### Art. 48 Examination by the IPI
 
-<sup>1</sup> If an application filed with the IPI does not fulfil the formal requirements of the TmPA, this Ordinance or the Common Regulations to the Madrid Agreement of 18 January 1996[^103] and the Madrid Protocol, or if the prescribed fees are not paid, the IPI shall set the applicant a time limit to remedy the deficiency.[^104]
+<sup>1</sup> If an application filed with the IPI does not fulfil the formal requirements of the TmPA, this Ordinance or the Common Regulations to the Madrid Agreement of 18 January 1996[^104] and the Madrid Protocol, or if the prescribed fees are not paid, the IPI shall set the applicant a time limit to remedy the deficiency.[^105]
 
 <sup>2</sup> If the applicant does not remedy the deficiency within the time limit, the IPI shall refuse the application. The IPI may set further time limits in exceptional cases.
 
@@ -538,19 +538,19 @@ The IPI shall publish:
 
 <sup>1</sup> The IPI shall maintain a dossier for each internationally registered trade mark with Switzerland as the country of origin.
 
-<sup>2</sup> ...[^105]
+<sup>2</sup> ...[^106]
 
 ## Section 2 Effect of International Registration in Switzerland
 
 ###### Art. 50 Opposition proceedings
 
-<sup>1</sup> In the case of an opposition to an international registration, the opposition period under Article 31 paragraph 2 TmPA shall begin on the first day of the month following the month of publication in the organ of publication of the International Bureau of WIPO.[^106]
+<sup>1</sup> In the case of an opposition to an international registration, the opposition period under Article 31 paragraph 2 TmPA shall begin on the first day of the month following the month of publication in the organ of publication of the International Bureau of WIPO.[^107]
 
 <sup>2</sup> The IPI shall maintain a dossier in which the stages of the opposition proceedings are recorded.
 
-<sup>3</sup> ...[^107]
+<sup>3</sup> ...[^108]
 
-###### Art. 50a[^108] Procedure for cancellation of an international registration on the grounds of non-use
+###### Art. 50a[^109] Procedure for cancellation of an international registration on the grounds of non-use
 
 The request for cancellation of an international registration on the grounds of non-use may be filed at the earliest:
 
@@ -561,9 +561,9 @@ The request for cancellation of an international registration on the grounds of 
 
 <sup>1</sup> If the opposition is based on an international registration which is the subject of a provisional refusal of protection by the IPI, the IPI may suspend the decision on the opposition until a final decision on the refusal of protection has been taken.
 
-<sup>2</sup> If the international registration lapses and a conversion into a national application for registration is possible in accordance with Article 46*a* TmPA, the IPI may suspend the decision on the opposition until the conversion has taken place.[^109]
+<sup>2</sup> If the international registration lapses and a conversion into a national application for registration is possible in accordance with Article 46*a* TmPA, the IPI may suspend the decision on the opposition until the conversion has taken place.[^110]
 
-###### Art. 52[^110] Refusal of protection and invalidation
+###### Art. 52[^111] Refusal of protection and invalidation
 
 <sup>1</sup>
 
@@ -574,7 +574,7 @@ The following applies for internationally registered trade marks:
 
 <sup>2</sup> The IPI shall not publish the refusal of protection nor the invalidation.
 
-# Chapter 6a[^111] Indications of Source
+# Chapter 6a[^112] Indications of Source
 
 ## Section 1 General Provisions
 
@@ -587,7 +587,7 @@ This Chapter regulates the use of indications of source for:
 - a. products under Article 48*c* TmPA;
 - b. services under Article 49 TmPA.
 
-<sup>2</sup> For foodstuffs, the Ordinance of 2 September 2015[^112] on the Use of Swiss Indications of Source for Foodstuffs as well as Articles 52*c* and 52*d* of this Ordinance apply.
+<sup>2</sup> For foodstuffs, the Ordinance of 2 September 2015[^113] on the Use of Swiss Indications of Source for Foodstuffs as well as Articles 52*c* and 52*d* of this Ordinance apply.
 
 ###### Art. 52b Definitions
 
@@ -711,7 +711,7 @@ A place of effective administration under Article 49 TmPA is presumed to be the 
 - a. the activities which are essential to the fulfilment of the commercial purpose are carried out; and
 - b. the decisions which determine the provision of the service are made.
 
-# Chapter 6b[^113] International Registration of Geographical Indications
+# Chapter 6b[^114] International Registration of Geographical Indications
 
 ## Section 1 Application for the International Registration or the Amendment of the International Registration of a Swiss Appellation of Origin or Geographical Indication
 
@@ -741,7 +741,7 @@ A place of effective administration under Article 49 TmPA is presumed to be the 
 
 Applications invoking a ground under Article 50*e*paragraph 1 TmPA and applications in accordance with Article 50*e* paragraph 4 TmPA may be submitted:
 
-- a. by any party in accordance with the APA[^114];
+- a. by any party in accordance with the APA[^115];
 - b. by a canton if it concerns a foreign denomination that is the same as or similar to that of a cantonal geographical unit or a traditional denomination used in Switzerland.
 
 <sup>2</sup> Applications must be submitted in writing to the IPI within three months of the publication of the international registration by the International Bureau. The time limit shall begin on the first day of the month following the publication in the organ of publication of the International Bureau of WIPO.
@@ -754,7 +754,7 @@ Applications invoking a ground under Article 50*e*paragraph 1 TmPA and applicati
 
 ###### Art. 53
 
-<sup>1</sup> Swiss watches and watch movements as defined in the Ordinance of 23 December 1971[^115] on the Use of the Designation «Swiss» for Watches must display the identification mark of the manufacturer. On watches, the identification mark must be placed on the case or on the dial.
+<sup>1</sup> Swiss watches and watch movements as defined in the Ordinance of 23 December 1971[^116] on the Use of the Designation «Swiss» for Watches must display the identification mark of the manufacturer. On watches, the identification mark must be placed on the case or on the dial.
 
 <sup>2</sup> The producer identification mark must be clearly visible and permanently affixed. Instead of the producer identification mark, the company name or a trade mark owned by the manufacturer may be affixed.
 
@@ -764,49 +764,82 @@ Applications invoking a ground under Article 50*e*paragraph 1 TmPA and applicati
 
 <sup>5</sup> The grounds for refusal under Article 3 paragraph 1 TmPA also apply to producer identification marks.
 
-# Chapter 8 Assistance provided by the FOCBS
+# Chapter 8[^117] Assistance in connection with Goods being brought into or taken out of the Customs Territory
 
-###### Art. 54[^116] Scope
+###### Art. 54 Scope
 
-The assistance provided by the FOCBS shall extend to the movement of goods which unlawfully bear a trade mark or an indication of source into or out of the customs territory.
+This chapter applies to assistance where goods are brought into or taken out of the customs territory that unlawfully bear a trade mark or an indication of source.
 
-###### Art. 55 Application for assistance
+###### Art. 54a Small consignment
 
-<sup>1</sup> The proprietor of the trade mark, the licensee entitled to institute proceedings, the person entitled to use an indication of source or a party (applicant) entitled to institute proceedings under Article 56 TmPA, must submit the application for assistance to the Directorate General of Customs.[^117]
+A small consignment is a consignment that contains a maximum of three units and has a gross weight of less than five kilogrammes.
 
-<sup>1bis</sup> The Directorate General of Customs shall make a decision on the application no later than 40 days after receipt of the complete documentation.[^118]
+###### Art. 54b Application for assistance
 
-<sup>2</sup> The application is valid for a period of two years unless a shorter period of validity is requested. It may be renewed.
+<sup>1</sup> The proprietor of the trade mark, the licensee entitled to institute proceedings, the person entitled to use an indication of source or a party (applicant) entitled to institute proceedings under Article 56 TmPA must submit the application for assistance to the FOCBS.
 
-###### Art. 56 Withholding of goods
+<sup>2</sup> Once the FOCBS has received the application in full, it shall decide on it within 40 days.
 
-<sup>1</sup> If the customs office withholds goods, it shall retain the goods for a fee or shall place them in the custody of a third party at the cost of the applicant.[^119]
+<sup>3</sup> The approved application is valid for a period of two years unless a shorter period of validity is requested. It may be renewed.
 
-<sup>2</sup> It shall provide the applicant with the name and address of the declarant, holder or owner, a precise description and the quantity, and details of the sender of the withheld goods in Switzerland or abroad.[^120]
+###### Art. 55 Detention of goods
 
-<sup>3</sup> If it is established prior to the expiry of the time limits under Article 72 paragraphs 2 and 3 TmPA that the applicant is unable to obtain preliminary measures, the goods shall be released immediately.[^121]
+<sup>1</sup> If the FOCBS detains goods, it shall hold them in safekeeping for a fee or place them in the safekeeping of a third party at the cost of the applicant.
 
-###### Art. 56a[^122] Specimens or samples
+<sup>2</sup> It shall provide the applicant with the name and address of the declarant, holder or owner, a precise description, the quantity, and the sender of the detained goods.
 
-<sup>1</sup> The applicant may request that the specimens or samples are handed over or delivered to them for examination or that the items are inspected. Instead of specimens or samples, the FOCBS may provide the applicant with photographs of the withheld goods if this enables the applicant to assess the goods.
+<sup>3</sup> If the consignment is small and it has been destroyed under the simplified procedure, the FOCBS shall inform the applicant of the quantity and type of goods destroyed and the sender.
 
-<sup>2</sup> The request may be submitted with the application for assistance to the Directorate General of Customs or, while the goods are being withheld, directly to the customs office that is withholding the goods.
+<sup>4</sup> If it is established prior to the expiry of the time limit under Article 72 paragraph 3 or 4 TmPA that the applicant is unable to obtain preliminary measures, the goods shall be released immediately.
 
-###### Art. 56b[^123] Safeguarding of manufacturing and trade secrets
+###### Art. 56 Assignment of responsibility for small consignments
 
-<sup>1</sup> The FOCBS shall inform the declarant, holder or owner of the goods of the possibility of refusing to take specimens or samples on presentation of a reasoned request. It shall set a suitable time limit for him or her to submit the request.
+<sup>1</sup> If the detained goods are in a small consignment, the FOCBS shall assign responsibility for carrying out the procedure to the Swiss Federal Institute of Intellectual Property (IPI) and hand the goods over to the IPI or a third party designated by the IPI for safekeeping.
 
-<sup>2</sup> If the FOCBS permits the applicant to inspect the withheld goods, it shall take appropriate consideration of the interests of the applicant and the declarant or holder or owner when determining the date of inspection.
+<sup>2</sup> If the IPI is the applicant, the FOCBS shall remain responsible.
 
-###### Art. 56c[^124] Safekeeping of evidence in the event of destruction of goods
+###### Art. 56a Specimens or samples
 
-<sup>1</sup> The FOCBS shall keep the specimens or samples collected for a period of one year starting from the date of notification of the declarant, right holder or owner in accordance with Article 72 paragraph 1 TmPA. After this time limit expires, it shall request the declarant, holder or owner to take possession of the specimens or samples or bear the costs of their continued safekeeping. If the declarant, holder or owner is not willing to do so or does not respond to this request within 30 days, the FOCBS shall destroy the specimens or samples.
+<sup>1</sup> The applicant may request that specimens or samples be handed over or delivered for examination or that the goods be made available for inspection.
+
+<sup>2</sup> Instead of specimens or samples, the FOCBS may provide the applicant with photographs of the withheld goods if these enable the applicant to assess the goods.
+
+<sup>3</sup> The request may be submitted with the application for assistance to the Directorate General of Customs or, while the goods are being withheld, directly to the customs office that is withholding the goods.
+
+###### Art. 56b Safeguarding of manufacturing and trade secrets
+
+<sup>1</sup> The declarant, holder or owner of the goods may request the FOCBS to refuse to take specimens or samples. The request must be substantiated.
+
+<sup>2</sup> The FOCBS shall inform the declarant, holder or owner of the goods of the option stipulated in paragraph 1 and set an appropriate time limit.
+
+<sup>3</sup> If the FOCBS permits the applicant to inspect the detained goods, it shall take appropriate consideration of the interests of the applicant and the declarant, holder or owner when determining the date of inspection.
+
+###### Art. 56c Safekeeping of evidence in the event of destruction of goods
+
+<sup>1</sup> The FOCBS shall hold the specimens or samples in safekeeping for one year from the date of notifying the declarant, holder or owner that the goods are being detained. After this time limit expires, it shall request the declarant, holder or owner to take possession of the specimens or samples or bear the costs of their continued safekeeping. If the declarant, holder or owner does not comply with the request or does not respond within 30 days, the FOCBS shall destroy the specimens or samples.
 
 <sup>2</sup> Instead of collecting specimens or samples, the FOCBS may take photographs of the destroyed goods, provided this serves the purpose of preserving evidence.
 
-###### Art. 57[^125] Fees
+###### Art. 56d Processing, disclosure and storage of personal data and data of legal entities
 
-The fees for assistance provided by the FOCBS are governed by the Ordinance of 4 April 2007[^126] on the Fees charged by the Federal Office for Customs and Border Security.
+<sup>1</sup>
+
+The authorities responsible for providing assistance are authorised to process the following personal data and data of legal entities that concern persons involved in the movement of goods into or out of the customs territory or in the provision of assistance where the said data processing is for the purposes set out in Articles 70–72*i* TmPA, in particular in connection with the processing of applications for assistance, notifications of suspicious consignments, the detention or destruction of goods and the taking or delivery of specimens and samples:
+
+- a. personal details of the applicant, sender, declarant, holder or owner of the goods, in particular their last name and first name or company name and address;
+- b. information and documents relating to the applications in accordance with Article 71 TmPA;
+- c. information and documents relating to the goods detained in accordance with Article 72 TmPA;
+- d. information and documents on assistance, including the detention and destruction of goods and the taking and delivery of specimens and samples.
+
+<sup>2</sup> If the IPI is responsible for carrying out the procedure, the FOCBS shall provide it with the necessary data in accordance with paragraph 1.
+
+<sup>3</sup> The authorities responsible may store the data for as long as required for the purpose of processing, but for no longer than five years after the period of validity of an application for assistance has expired or the assistance has been provided.
+
+###### Art. 57 Fees
+
+<sup>1</sup> The fees for assistance provided by the FOCBS are governed by the Ordinance of 4 April 2007[^118] on the Fees charged by the Federal Office for Customs and Border Security.
+
+<sup>2</sup> If the IPI is responsible for carrying out the procedure, the fees are based on the FeeO-IPI[^119].
 
 # Chapter 9 Final Provisions
 
@@ -816,8 +849,8 @@ The fees for assistance provided by the FOCBS are governed by the Ordinance of 4
 
 The following are repealed:
 
-- a. the Ordinance of 24 April 1929[^127] on the Protection of Factory and Trade Marks (TmPO);
-- b. The Federal Council Decree of 4 November 1966[^128] concerning the Implementation of the Madrid Agreement on the International Registration of Factory and Trade Marks.
+- a. the Ordinance of 24 April 1929[^120] on the Protection of Factory and Trade Marks (TmPO);
+- b. The Federal Council Decree of 4 November 1966[^121] concerning the Implementation of the Madrid Agreement on the International Registration of Factory and Trade Marks.
 
 ## Section 2 Transitional Provisions
 
@@ -831,11 +864,11 @@ Time limits set by the IPI that are running on the day this Ordinance comes into
 
 <sup>2</sup> If it concerns an internationally registered trade mark, the relevant information must be provided to the IPI by the end of the month of publication of the international registration; the date on which the use of the trade mark commenced shall be entered in a special register and published.
 
-###### Art. 60a[^129] Transitional Provision to the Amendment of 2 September 2015
+###### Art. 60a[^122] Transitional Provision to the Amendment of 2 September 2015
 
 Products manufactured before the commencement of the Amendment of 2 September 2015 may be placed on the market for the first time with an indication of source that complies with the law in force only until 31 December 2018.
 
-###### Art. 60b[^130] Transitional Provision to the Amendment of 18 August 2021
+###### Art. 60b[^123] Transitional Provision to the Amendment of 18 August 2021
 
 Until the organ of publication of the International Bureau of WIPO is operational, the IPI shall publish the international registrations of appellations of origin and geographical indications whose protection on Swiss territory has been requested in the Federal Gazette.
 
@@ -861,7 +894,7 @@ This Ordinance comes into force on 1 April 1993.
 [^14]: Amended by No I of the O of 2 Dec. 2016, in force since 1 Jan. 2017 (AS 2016 4829).
 [^15]: Amended by No I of the O of 8 March 2002, in force since 1 July 2002 (AS 2002 1119).
 [^16]: Inserted by No I of the O of 2 Dec. 2016, in force since 1 Jan. 2017 (AS 2016 4829).
-[^17]: Amended by No I of the O of 2 Dec. 2016, in force since 1 Jan. 2017 (AS 2016 4829).
+[^17]: Amended by No I 3 of the O of 14 May 2025 on the Introduction of a Simplified Procedure for Destroying Small Consignments in Intellectual Property Law, in force since 1 July 2025 (AS 2025 376).
 [^18]: SR 232.148
 [^19]: Inserted by No I of the O of 22 Jan. 1997, in force since 1 May 1997 (AS 1997 865).
 [^20]: Inserted by No II of the O of 31 March 1999, in force since 1 May 1999 (AS 1999 1443).
@@ -887,91 +920,84 @@ This Ordinance comes into force on 1 April 1993.
 [^40]: Amended by No I of the O of 2 Sept. 2015, in force since 1 Jan. 2017 (AS 2015 3649).
 [^41]: Inserted by No I of the O of 25 Oct. 1995, in force since 1 Jan. 1996 (AS 1995 5158).
 [^42]: Amended by No I of the O of 2 Dec. 2016, in force since 1 Jan. 2017 (AS 2016 4829).
-[^43]: Inserted by No I of the O of 17 Sept. 1997, in force since 1 Jan. 1998 (AS 1997 2170).
-[^44]: Amended by No I of the O of 8 March 2002, in force since 1 July 2002 (AS 2002 1119).
-[^45]: Amended by No I of the O of 2 Dec. 2016, in force since 1 Jan. 2017 (AS 2016 4829).
-[^46]: Amended by No I of the O of 11 May 2011, in force since 1 July 2011 AS 2011 2243).
-[^47]: Amended by No I of the O of 2 Sept. 2015, in force since 1 Jan. 2017 (AS 2015 3649).
-[^48]: Amended by No I of the O of 18 Aug. 2021, in force since 1 Dec. 2021 (AS 2021 510).
-[^49]: Amended by No I of the O of 2 Sept. 2015, in force since 1 Jan. 2017 (AS 2015 3649).
+[^43]: SR 0.232.112.7, 0.232.112.8,0.232.112.9
+[^44]: Inserted by No I of the O of 17 Sept. 1997, in force since 1 Jan. 1998 (AS 1997 2170).
+[^45]: Amended by No I of the O of 8 March 2002, in force since 1 July 2002 (AS 2002 1119).
+[^46]: Amended by No I of the O of 2 Dec. 2016, in force since 1 Jan. 2017 (AS 2016 4829).
+[^47]: Amended by No I of the O of 11 May 2011, in force since 1 July 2011 AS 2011 2243).
+[^48]: Amended by No I of the O of 2 Sept. 2015, in force since 1 Jan. 2017 (AS 2015 3649).
+[^49]: Amended by No I of the O of 18 Aug. 2021, in force since 1 Dec. 2021 (AS 2021 510).
 [^50]: Amended by No I of the O of 2 Sept. 2015, in force since 1 Jan. 2017 (AS 2015 3649).
 [^51]: Amended by No I of the O of 2 Sept. 2015, in force since 1 Jan. 2017 (AS 2015 3649).
-[^52]: Inserted by No I of the O of 2 Sept. 2015, in force since 1 Jan. 2017 (AS 2015 3649).
-[^53]: Amended by No I of the O of 14 March 2008, in force since 1 July 2008 (AS 2008 1893).
-[^54]: Inserted by No I of the O of 2 Sept. 2015, in force since 1 Jan. 2017 (AS 2015 3649).
-[^55]: SR 172.021
-[^56]: Amended by No I of the O of 18 Aug. 2021, in force since 1 Dec. 2021 (AS 2021 510).
-[^57]: Amended by No I of the O of 18 Oct. 2006, in force since 1 Jan. 2007 (AS 2006 4479).
-[^58]: Amended by No I of the O of 8 March 2002, in force since 1 July 2002 (AS 2002 1119).
+[^52]: Amended by No I of the O of 2 Sept. 2015, in force since 1 Jan. 2017 (AS 2015 3649).
+[^53]: Inserted by No I of the O of 2 Sept. 2015, in force since 1 Jan. 2017 (AS 2015 3649).
+[^54]: Amended by No I of the O of 14 March 2008, in force since 1 July 2008 (AS 2008 1893).
+[^55]: Inserted by No I of the O of 2 Sept. 2015, in force since 1 Jan. 2017 (AS 2015 3649).
+[^56]: SR 172.021
+[^57]: Amended by No I of the O of 18 Aug. 2021, in force since 1 Dec. 2021 (AS 2021 510).
+[^58]: Amended by No I of the O of 18 Oct. 2006, in force since 1 Jan. 2007 (AS 2006 4479).
 [^59]: Amended by No I of the O of 8 March 2002, in force since 1 July 2002 (AS 2002 1119).
-[^60]: Amended by No I of the O of 2 Dec. 2016, in force since 1 Jan. 2017 (AS 2016 4829).
-[^61]: Inserted by No I of the O of 25 Oct. 1995 (AS 1995 5158). Amended by No I of the O of 2 Dec. 2016, in force since 1 Jan. 2017 (AS 2016 4829).
+[^60]: Amended by No I of the O of 8 March 2002, in force since 1 July 2002 (AS 2002 1119).
+[^61]: Amended by No I of the O of 2 Dec. 2016, in force since 1 Jan. 2017 (AS 2016 4829).
 [^62]: Inserted by No I of the O of 25 Oct. 1995 (AS 1995 5158). Amended by No I of the O of 2 Dec. 2016, in force since 1 Jan. 2017 (AS 2016 4829).
-[^63]: Amended by No I of the O of 14 March 2008, in force since 1 July 2008 (AS 2008 1891).
-[^64]: Amended by No I of the O of 11 May 2011, in force since 1 July 2011 (AS 2011 2243).
-[^65]: Repealed by No I of the O of 2 Dec. 2016, with effect from 1 Jan. 2017 (AS 2016 4829).
-[^66]: Inserted by No I of the O of 2 Dec. 2016, in force since 1 Jan. 2017 (AS 2016 4829).
-[^67]: Repealed by No I of the O of 18 Oct. 2006, with effect from 1 Jan. 2007 (AS 2006 4479).
-[^68]: Amended by No I of the O of 2 Sept. 2015, in force since 1 Jan. 2017 (AS 2015 3649).
+[^63]: Inserted by No I of the O of 25 Oct. 1995 (AS 1995 5158). Amended by No I of the O of 2 Dec. 2016, in force since 1 Jan. 2017 (AS 2016 4829).
+[^64]: Amended by No I of the O of 14 March 2008, in force since 1 July 2008 (AS 2008 1891).
+[^65]: Amended by No I of the O of 11 May 2011, in force since 1 July 2011 (AS 2011 2243).
+[^66]: Repealed by No I of the O of 2 Dec. 2016, with effect from 1 Jan. 2017 (AS 2016 4829).
+[^67]: Inserted by No I of the O of 2 Dec. 2016, in force since 1 Jan. 2017 (AS 2016 4829).
+[^68]: Repealed by No I of the O of 18 Oct. 2006, with effect from 1 Jan. 2007 (AS 2006 4479).
 [^69]: Amended by No I of the O of 2 Sept. 2015, in force since 1 Jan. 2017 (AS 2015 3649).
 [^70]: Amended by No I of the O of 2 Sept. 2015, in force since 1 Jan. 2017 (AS 2015 3649).
-[^71]: Amended by No I of the O of 18 Oct. 2006, in force since 1 Jan. 2007 (AS 2006 4479).
-[^72]: Inserted by No I of the O of 22 Jan. 1997 (AS 1997 865). Repealed by No I of the O of 3 Dec. 2004, with effect from 1 Jan. 2005 (AS 2004 5019).
-[^73]: Amended by No I of the O of 18 Oct. 2006, in force since 1 Jan. 2007 (AS 2006 4479).
+[^71]: Amended by No I of the O of 2 Sept. 2015, in force since 1 Jan. 2017 (AS 2015 3649).
+[^72]: Amended by No I of the O of 18 Oct. 2006, in force since 1 Jan. 2007 (AS 2006 4479).
+[^73]: Inserted by No I of the O of 22 Jan. 1997 (AS 1997 865). Repealed by No I of the O of 3 Dec. 2004, with effect from 1 Jan. 2005 (AS 2004 5019).
 [^74]: Amended by No I of the O of 18 Oct. 2006, in force since 1 Jan. 2007 (AS 2006 4479).
-[^75]: Amended by No I of the O of 2 Sept. 2015, in force since 1 Jan. 2017 (AS 2015 3649).
-[^76]: Amended by No I of the O of 2 Dec. 2016, in force since 1 Jan. 2017 (AS 2016 4829).
-[^77]: Inserted by No I of the O of 22 Jan. 1997 (AS 1997 865). Repealed by No I of the O of 3 Dec. 2004, with effect from 1 Jan. 2005 (AS 2004 5019).
-[^78]: Amended by No I of the O of 2 Dec. 2016, in force since 1 Jan. 2017 (AS 2016 4829).
-[^79]: SR 0.232.112.7, 0.232.112.8,0.232.112.9
-[^80]: Inserted by No I of the O of 22 Jan. 1997, in force since 1 May 1997 (AS 1997 865).
+[^75]: Amended by No I of the O of 18 Oct. 2006, in force since 1 Jan. 2007 (AS 2006 4479).
+[^76]: Amended by No I of the O of 2 Sept. 2015, in force since 1 Jan. 2017 (AS 2015 3649).
+[^77]: Amended by No I of the O of 2 Dec. 2016, in force since 1 Jan. 2017 (AS 2016 4829).
+[^78]: Inserted by No I of the O of 22 Jan. 1997 (AS 1997 865). Repealed by No I of the O of 3 Dec. 2004, with effect from 1 Jan. 2005 (AS 2004 5019).
+[^79]: Amended by No I of the O of 2 Dec. 2016, in force since 1 Jan. 2017 (AS 2016 4829).
+[^80]: SR 0.232.112.7, 0.232.112.8,0.232.112.9
 [^81]: Inserted by No I of the O of 22 Jan. 1997, in force since 1 May 1997 (AS 1997 865).
 [^82]: Inserted by No I of the O of 22 Jan. 1997, in force since 1 May 1997 (AS 1997 865).
-[^83]: Amended by No I of the O of 8 March 2002, in force since 1 July 2002 (AS 2002 1119).
-[^84]: Inserted by No I of the O of 2 Sept. 2015, in force since 1 Jan. 2017 (AS 2015 3649).
-[^85]: Repealed by No I of the O of 22 Jan. 1997, with effect from 1 May 1997 (AS 1997 865).
-[^86]: Amended by No I of the O of 2 Dec. 2016, in force since 1 Jan. 2017 (AS 2016 4829).
-[^87]: Inserted by No I of the O of 22 Jan. 1997(AS 1997 865). Repealed by No I of the O of 3 Dec. 2004, with effect from 1 Jan. 2005 (AS 2004 5019).
-[^88]: Amended by No I of the O of 18 Oct. 2006, in force since 1 Jan. 2007 (AS 2006 4479).
-[^89]: Amended by No I of the O of 2 Dec. 2016, in force since 1 Jan. 2017 (AS 2016 4829).
-[^90]: Inserted by No I of the O of 25 Oct. 1995 (AS 1995 5158). Amended by No I of the O of 18 Oct. 2006, in force since 1 Jan. 2007 (AS 2006 4479).
-[^91]: Amended by No I of the O of 3 Dec. 2004, in force since 1 Jan. 2005 (AS 2004 5019).
+[^83]: Inserted by No I of the O of 22 Jan. 1997, in force since 1 May 1997 (AS 1997 865).
+[^84]: Amended by No I of the O of 8 March 2002, in force since 1 July 2002 (AS 2002 1119).
+[^85]: Inserted by No I of the O of 2 Sept. 2015, in force since 1 Jan. 2017 (AS 2015 3649).
+[^86]: Repealed by No I of the O of 22 Jan. 1997, with effect from 1 May 1997 (AS 1997 865).
+[^87]: Amended by No I of the O of 2 Dec. 2016, in force since 1 Jan. 2017 (AS 2016 4829).
+[^88]: Inserted by No I of the O of 22 Jan. 1997(AS 1997 865). Repealed by No I of the O of 3 Dec. 2004, with effect from 1 Jan. 2005 (AS 2004 5019).
+[^89]: Amended by No I of the O of 18 Oct. 2006, in force since 1 Jan. 2007 (AS 2006 4479).
+[^90]: Amended by No I of the O of 2 Dec. 2016, in force since 1 Jan. 2017 (AS 2016 4829).
+[^91]: Inserted by No I of the O of 25 Oct. 1995 (AS 1995 5158). Amended by No I of the O of 18 Oct. 2006, in force since 1 Jan. 2007 (AS 2006 4479).
 [^92]: Amended by No I of the O of 3 Dec. 2004, in force since 1 Jan. 2005 (AS 2004 5019).
-[^93]: Repealed by No I of the O of 8 March 2002, with effect from 1 July 2002 (AS 2002 1119).
-[^94]: Repealed by No I of the O of 25 Oct. 1995, with effect from 1 Jan. 1996 (AS 1995 5158).
-[^95]: Amended by No I of the O of 22 Jan. 1997, in force since 1 May 1997 (AS 1997 865).
-[^96]: SR 0.232.112.3
-[^97]: SR 0.232.112.4
-[^98]: Amended by No I of the O of 22 Jan. 1997, in force since 1 May 1997 (AS 1997 865).
-[^99]: Amended by No I of the O of 18 Aug. 2021, in force since 1 Dec. 2021 (AS 2021 510).
-[^100]: Inserted by No I of the O of 2 Dec. 2016, in force since 1 Jan. 2017 (AS 2016 4829).
-[^101]: Amended by No I of the O of 22 Jan. 1997, in force since 1 May 1997 (AS 1997 865).
+[^93]: Amended by No I of the O of 3 Dec. 2004, in force since 1 Jan. 2005 (AS 2004 5019).
+[^94]: Repealed by No I of the O of 8 March 2002, with effect from 1 July 2002 (AS 2002 1119).
+[^95]: Repealed by No I of the O of 25 Oct. 1995, with effect from 1 Jan. 1996 (AS 1995 5158).
+[^96]: Amended by No I of the O of 22 Jan. 1997, in force since 1 May 1997 (AS 1997 865).
+[^97]: SR 0.232.112.3
+[^98]: SR 0.232.112.4
+[^99]: Amended by No I of the O of 22 Jan. 1997, in force since 1 May 1997 (AS 1997 865).
+[^100]: Amended by No I of the O of 18 Aug. 2021, in force since 1 Dec. 2021 (AS 2021 510).
+[^101]: Inserted by No I of the O of 2 Dec. 2016, in force since 1 Jan. 2017 (AS 2016 4829).
 [^102]: Amended by No I of the O of 22 Jan. 1997, in force since 1 May 1997 (AS 1997 865).
-[^103]: SR 0.232.112.21
-[^104]: Amended by No I of the O of 22 Jan. 1997, in force since 1 May 1997 (AS 1997 865).
-[^105]: Inserted by No I of the O of 22 Jan. 1997 (AS 1997 865). Repealed by No I of the O of 3 Dec. 2004, with effect from 1 Jan. 2005 (AS 2004 5019).
-[^106]: Amended by No I of the O of 18 Aug. 2021, in force since 1 Dec. 2021 (AS 2021 510).
-[^107]: Inserted by No I of the O of 22 Jan. 1997 (AS 1997 865). Repealed by No I of the O of 3 Dec. 2004, with effect from 1 Jan. 2005 (AS 2004 5019).
-[^108]: Inserted by No I of the O of 2 Sept. 2015, in force since 1 Jan. 2017 (AS 2015 3649).
-[^109]: Inserted by No I of the O of 22 Jan. 1997, in force since 1 May 1997 (AS 1997 865).
-[^110]: Amended by No I of the O of 2 Sept. 2015, in force since 1 Jan. 2017 (AS 2015 3649).
-[^111]: Inserted by No I of the O of 2 Sept. 2015, in force since 1 Jan. 2017 (AS 2015 3649).
-[^112]: SR 232.112.1
-[^113]: Inserted by No I of the O of 18 Aug. 2021, in force since 1 Dec. 2021 (AS 2021 510).
-[^114]: SR 172.021
-[^115]: SR 232.119
-[^116]: Amended by No I of the O of 21 May 2008, in force since 1 July 2008 (AS 2008 2547).
-[^117]: Amended by No I of the O of 2 Sept. 2015, in force since 1 Jan. 2017 (AS 2015 3649).
-[^118]: Inserted by No I 3 of the O of 6 June 2014 on Official Processing Times for Matters within the Jurisdiction of the Federal Customs Administration, in force since 1 Sept. 2014 (AS 2014 2051).
-[^119]: Amended by Annex 4 No 3 of the Customs Ordinance of 1 Nov. 2006 in force since 1 May 2007 (AS 2007 1469).
-[^120]: Amended by No I of the O of 21 May 2008, in force since 1 July 2008 (AS 2008 2547).
-[^121]: Amended by No I of the O of 2 Sept. 2015, in force since 1 Jan. 2017 (AS 2015 3649).
-[^122]: Inserted by No I of the O of 21 May 2008, in force since 1 July 2008 (AS 2008 2547).
-[^123]: Inserted by No I of the O of 21 May 2008, in force since 1 July 2008 (AS 2008 2547).
-[^124]: Inserted by No I of the O of 21 May 2008, in force since 1 July 2008 (AS 2008 2547).
-[^125]: Amended by No I of the O of 21 May 2008, in force since 1 July 2008 (AS 2008 2547).
-[^126]: SR 631.035
-[^127]: [BS 2 856; AS 1951 905; 1959 2100; 1962 1060; 1968 601; 1972 2444; 1977 1989; 1983 1478 No III 2; 1986 526]
-[^128]: [AS 1966 1413; 1973 1839; 1977 1992]
-[^129]: Inserted by No I of the O of 18 Oct. 2006 (AS 2006 4479). Amended by No I of the O of 2 Sept. 2015, in force since 1 Jan. 2017 (AS 2015 3649).
-[^130]: Inserted by No I of the O of 18 Aug. 2021, in force since 1 Dec. 2021 (AS 2021 510).
+[^103]: Amended by No I of the O of 22 Jan. 1997, in force since 1 May 1997 (AS 1997 865).
+[^104]: SR 0.232.112.21
+[^105]: Amended by No I of the O of 22 Jan. 1997, in force since 1 May 1997 (AS 1997 865).
+[^106]: Inserted by No I of the O of 22 Jan. 1997 (AS 1997 865). Repealed by No I of the O of 3 Dec. 2004, with effect from 1 Jan. 2005 (AS 2004 5019).
+[^107]: Amended by No I of the O of 18 Aug. 2021, in force since 1 Dec. 2021 (AS 2021 510).
+[^108]: Inserted by No I of the O of 22 Jan. 1997 (AS 1997 865). Repealed by No I of the O of 3 Dec. 2004, with effect from 1 Jan. 2005 (AS 2004 5019).
+[^109]: Inserted by No I of the O of 2 Sept. 2015, in force since 1 Jan. 2017 (AS 2015 3649).
+[^110]: Inserted by No I of the O of 22 Jan. 1997, in force since 1 May 1997 (AS 1997 865).
+[^111]: Amended by No I of the O of 2 Sept. 2015, in force since 1 Jan. 2017 (AS 2015 3649).
+[^112]: Inserted by No I of the O of 2 Sept. 2015, in force since 1 Jan. 2017 (AS 2015 3649).
+[^113]: SR 232.112.1
+[^114]: Inserted by No I of the O of 18 Aug. 2021, in force since 1 Dec. 2021 (AS 2021 510).
+[^115]: SR 172.021
+[^116]: SR 232.119
+[^117]: Amended by No I 3 of the O of 14 May 2025 on the Introduction of a Simplified Procedure for Destroying Small Consignments in Intellectual Property Law, in force since 1 July 2025 (AS 2025 376).
+[^118]: SR 631.035
+[^119]: SR 232.148
+[^120]: [BS 2 856; AS 1951 905; 1959 2100; 1962 1060; 1968 601; 1972 2444; 1977 1989; 1983 1478 No III 2; 1986 526]
+[^121]: [AS 1966 1413; 1973 1839; 1977 1992]
+[^122]: Inserted by No I of the O of 18 Oct. 2006 (AS 2006 4479). Amended by No I of the O of 2 Sept. 2015, in force since 1 Jan. 2017 (AS 2015 3649).
+[^123]: Inserted by No I of the O of 18 Aug. 2021, in force since 1 Dec. 2021 (AS 2021 510).
