@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "311.010"
 title: "Verordnung über die Ordnungsbussen"
 lang: "de"
-version: "2023-08-01"
-source: "https://www.lexfind.ch/tolv/243959/de"
+version: "2025-07-01"
+source: "https://www.lexfind.ch/tolv/254050/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1501"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Appenzell Innerrhoden
 
 Verordnung über die Ordnungsbussen
 (VOB)
-vom 20. Juni 2022 (Stand 1. August 2023)
+vom 20. Juni 2022 (Stand 1. Juli 2025)
 Der Grosse Rat des Kantons Appenzell I.Rh.,
 gestützt auf Art. 2 des Ordnungsbussengesetzes vom 18. März 2016 (OBG)
 sowie Art. 4 Abs. 2 des Übertretungsstrafgesetzes vom 30. April 2006
@@ -151,6 +151,26 @@ Inhalt geändert
 
 2023-8
 
+31.03.2025
+
+01.07.2025
+
+Anhang 1
+
+Inhalt geändert
+
+2025-9
+
+31.03.2025
+
+01.07.2025
+
+Anhang 2
+
+Inhalt geändert
+
+2025-9
+
 3
 
 311.010
@@ -188,6 +208,16 @@ Inhalt geändert
 
 2023-8
 
+Anhang 1
+
+31.03.2025
+
+01.07.2025
+
+Inhalt geändert
+
+2025-9
+
 Anhang 2
 
 19.06.2023
@@ -198,6 +228,16 @@ Inhalt geändert
 
 2023-8
 
+Anhang 2
+
+31.03.2025
+
+01.07.2025
+
+Inhalt geändert
+
+2025-9
+
 4
 
 Kanton Appenzell Innerrhoden
@@ -205,7 +245,7 @@ Kanton Appenzell Innerrhoden
 311.010
 
 Anhang 1: Ordnungsbussen
-(Stand 1. August 2023)
+(Stand 31. März 2025)
 Nr.
 
 Busse in Fr.
@@ -329,42 +369,59 @@ Verordnung zum Jagdgesetz (JaV, GS 922.010)
 4.1.
 
 Verbotener Betrieb eines unbemannten Luftfahrzeugs wie einer Drohne
-(Art. 37 Abs. 2a i.V.m. Art. 51 JaV)
+(Art. 37 Abs. 2a i.V.m. Art. 57 JaV)
 
 150.--
 
 4.2.
 
-Irrtümlicher Abschuss eines säugenden Tiers (Art. 51 JaV)
+Irrtümlicher Abschuss eines säugenden Tiers (Art. 51 Abs. 4 JaV)
 
 200.--
 
 4.3.
 
-Irrtümlicher Abschuss eines zu jungen Tiers (Art. 51 JaV)
+Irrtümlicher Abschuss eines zu jungen oder zu alten Tiers (Art. 51 Abs. 4
+JaV)
 
 150.--
 
 4.4.
 
-Irrtümlicher Abschuss eines Tiers, das aufgrund des Geschlechts nicht
-hätte gejagt werden dürfen (Art. 51 JaV)
+Irrtümlicher Abschuss eines Tiers, das aufgrund des Geschlechts oder
+der Tierart nicht hätte gejagt werden dürfen (Art. 51 Abs. 4 JaV)
 
 120.--
 
 4.5.
 
 Irrtümlicher Abschuss eines Rehbocks oder einer Rehgeiss statt eines
-Rehkitzes (Art. 51 JaV)
+Rehkitzes (Art. 51 Abs. 4 JaV)
 
 100.--
 
 4.6.
 
 Irrtümlicher Abschuss eines Kronenhirschs mit Stangenlänge bis 60cm
-(Art. 51 JaV)
+(Art. 51 Abs. 4 JaV)
 
 300.--
+
+4a.
+
+Wildruheverordnung (WRV, GS 922.012)
+
+4a.1
+
+Verstoss gegen das Wege- und Routengebot (Art. 4 Abs. 1 WRV)
+
+150.--
+
+4a.2
+
+Verstoss gegen Leinenpflicht für Hunde (Art. 5 Abs. 1 WRV)
+
+150.--
 
 5.
 
@@ -374,6 +431,20 @@ Fischereiverordnung (FischV, GS 923.010)
 
 Nichtmitführen von Fischereipatent oder Fangstatistik (Art. 4 FischV
 i.V.m. Art. 6 FischG)
+
+2
+
+100.--
+
+50.--
+
+Kanton Appenzell Innerrhoden
+
+311.010
+
+Nr.
+
+Busse in Fr.
 
 6.
 
@@ -393,20 +464,6 @@ i.V.m. Art. 18 HuG)
 
 100.--
 
-2
-
-100.--
-
-50.--
-
-Kanton Appenzell Innerrhoden
-
-311.010
-
-Nr.
-
-Busse in Fr.
-
 7.
 
 Gastgewerbegesetz (GaG, GS 935.300)
@@ -417,12 +474,14 @@ Nichtbefolgen der Weisungen des Patent- oder Bewilligungsinhabers
 oder dessen Personals zur Ruhe und Ordnung oder zum Verlassen des
 Lokals durch den Gast (Art. 54 Abs. 2 GaG)
 
+80.--
+
 7.2.
 
 Widersetzen gegen Beherbergungskontrolle oder falsche Angaben durch
 den Gast (Art. 54 Abs. 2 GaG)
 
-80.-100.--
+100.--
 
 3
 
@@ -438,6 +497,8 @@ Bundesgesetz über die Jagd und den Schutz wildlebender Säugetiere und Vögel v
 (JSG, SR 922.0)
 Verordnung zum Jagdgesetz vom 13. Juni 1989
 (JaV, GS 922.010)
+Wildruheverordnung vom 31. März 2025 (WRV,
+GS 922.012)
 Bundesgesetz über die Fischerei vom 21. Juni
 1991 (BGF, SR 923.0)
 Fischereiverordnung vom 28. Oktober 1996
@@ -445,11 +506,11 @@ Fischereiverordnung vom 28. Oktober 1996
 
 Kanton Appenzell Innerrhoden
 
-Freiwillige Fischereiaufseherinnen und -aufseher
+Freiwillige Fischereiaufseherin
+nen und -aufseher
 
-Leiterin oder Leiter
-Fachstelle Natur- und
-Landschaftsschutz
+Leiterin oder Leiter Fachstelle
+Natur und Landschaftsschutz
 
 Pilzkontrollstelle
 
@@ -459,18 +520,17 @@ X
 
 Anhang 2: Weitere Organe
 
-(Stand 1. August 2023)
+(Stand 31. März 2025)
 
 Kantonales Forstpersonal,
-Revierförsterinnen und
--förster
+Revierförsterinnen und -förster
 X
 X
 X
 X
 
-Jagd- und Fischereiverwalterin oder Jagd- und
-Fischereiverwalter
+Jagd- und Fischereiverwalterin oder Jagd- und Fischereiverwalter
+X
 X
 X
 X
@@ -479,6 +539,8 @@ X
 X
 
 Wildhüterin oder Wildhüter
+
+X
 
 X
 
