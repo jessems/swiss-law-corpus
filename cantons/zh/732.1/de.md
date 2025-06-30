@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "732.1"
 title: "Gesetz betreffend die Elektrizitätswerke des Kantons Zürich"
 lang: "de"
-version: "2019-07-01"
-source: "https://www.lexfind.ch/tolv/130765/de"
+version: "2025-07-01"
+source: "https://www.lexfind.ch/tolv/254093/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23240"
 format: "pdf"
 ---
@@ -45,7 +45,7 @@ licher Gebühren für Anschluss und Lieferung abgegeben.
 die Eigenart von Industrie, Gewerbe, Landwirtschaft, Haushalt und Wiederverkäufern nach Möglichkeit berücksichtigt.
 3 Die Bezügergruppen tragen nach Art und Wertigkeit ihres Energiebezugs angemessen an die Aufwendungen der EKZ bei.
 
-1. 7. 19 - 105
+1. 7. 25 - 129
 
 1
 
@@ -83,27 +83,17 @@ bedarf der Genehmigung durch den Kantonsrat.8
 
 Beteiligungen
 
-§ 11. Die EKZ können sich zur Erfüllung ihrer Aufgaben an andern Unternehmungen beteiligen.
-
-Haftung
-
-§ 12. Die Mitglieder des Verwaltungsrates und des Leitenden Ausschusses haften den EKZ und dem Kanton8 für den Schaden, den sie
-durch vorsätzliche oder fahrlässige Verletzung ihrer Pflichten verursacht
-haben. Ansprüche aus dieser Haftung sind durch den Kantonsrat beim
-Verwaltungsgericht geltend zu machen.
-
-Steuerfreiheit
-
-§ 13. 1 Die EKZ sind von allen Staats- und Gemeindesteuern befreit.
-2 Sie sind von den Grundsteuern befreit, sofern die Grundstücke
-unmittelbar öffentlichen Zwecken gedient haben oder dienen werden.
-
-Inanspruchnahme
-öffentlichen
-Eigentums
-
-§ 14. Für die Inanspruchnahme öffentlichen Eigentums von Kanton8 und Gemeinden durch Übertragungs- und Verteilanlagen sind die
-EKZ nicht entschädigungspflichtig.
+§ 11. 1 Die EKZ können sich zur Erfüllung ihrer Aufgaben an
+andern Unternehmungen beteiligen.
+2 Sie setzen sich bei der Ausübung der Stimmrechte und bei ihren
+Beteiligungen dafür ein, dass10
+a. direkte oder indirekte Beteiligungen an der Netzinfrastruktur und
+an für die Versorgung wichtigen Kraftwerken in der Schweiz grundsätzlich in öffentlicher Hand verbleiben,
+b. sich die gemeinsamen Eignerstrategien der Aktionäre an den Zielsetzungen der Schweizer und der Zürcher Klimapolitik orientieren,
+c. die finanziellen Risiken der Geschäftstätigkeit im Ausland die Ziele
+gemäss lit. a und b nicht gefährden,
+d. der inländische Anteil an der Stromproduktion jederzeit eine sichere,
+ausreichende und wirtschaftliches Versorgung mit elektrischer Energie gewährleistet.
 
 2
 
@@ -111,6 +101,39 @@ EKZ-Gesetz
 
 732.1
 
+§ 11 a.10 1 Der Verwaltungsrat nimmt die Rechte und Pflichten der Beteiligung
+an der Axpo
+EKZ als Aktionärin der Axpo Holding AG wahr.
+Holding AG
+2 Er kann mit den anderen Aktionären einen Aktionärbindungsvera. Aufgaben des
+trag abschliessen und eine gemeinsame Eignerstrategie festlegen.
+Verwaltungsrates
+
+§ 11 b.10 1 Der Genehmigung durch den Kantonsrat unterstehen: b. Genehmigung
+durch den
+a. die Übertragung von Aktien,
+Kantonsrat
+b. Anpassungen der gemeinsamen Eignerstrategie oder des Aktionärbindungsvertrags, die
+1. das Stimmrecht des Kantons beschränken,
+2. die direkten und indirekten Beteiligungen der Axpo Holding AG
+an der Netzinfrastruktur und an für die Versorgung wichtigen
+Kraftwerken in der Schweiz betreffen,
+c. der Verzicht auf die Ausübung des Rechts, angebotene Aktien zu
+erwerben.
+2 Beschlüsse des Kantonsrates betreffend Abs. 1 lit. a und b unterstehen dem fakultativen Referendum.
+§ 12. Die Mitglieder des Verwaltungsrates und des Leitenden Aus- Haftung
+schusses haften den EKZ und dem Kanton8 für den Schaden, den sie
+durch vorsätzliche oder fahrlässige Verletzung ihrer Pflichten verursacht
+haben. Ansprüche aus dieser Haftung sind durch den Kantonsrat beim
+Verwaltungsgericht geltend zu machen.
+§ 13. 1 Die EKZ sind von allen Staats- und Gemeindesteuern be- Steuerfreiheit
+freit.
+2 Sie sind von den Grundsteuern befreit, sofern die Grundstücke
+unmittelbar öffentlichen Zwecken gedient haben oder dienen werden.
+§ 14. Für die Inanspruchnahme öffentlichen Eigentums von Kan- Inanspruchton8 und Gemeinden durch Übertragungs- und Verteilanlagen sind die nahme
+öffentlichen
+EKZ nicht entschädigungspflichtig.
+Eigentums
 § 15. Das Gesetz über den Rechtsschutz in Verwaltungssachen Änderung bis(Verwaltungsrechtspflegegesetz) vom 24. Mai 19592 wird wie folgt geän- herigen Rechts
 dert: . . .4
 § 16. 1 Dieses Gesetz untersteht der Volksabstimmung.
@@ -118,11 +141,17 @@ Inkrafttreten
 2 Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens3.
 Auf den gleichen Zeitpunkt wird das Gesetz betreffend die Elektrizitätswerke des Kantons Zürich vom 15. März 1908 aufgehoben.
 
+1. 7. 25 - 129
+
+3
+
+732.1
+
+EKZ-Gesetz
+
 Übergangsbestimmung zur Änderung vom 22. Oktober 2018
 (OS 74, 297)
-1
-
-Die Gewinnausschüttung gemäss § 3 a erfolgt erstmals für das
+1 Die Gewinnausschüttung gemäss § 3 a erfolgt erstmals für das
 Geschäftsjahr, in dem die Änderung vom 22. Oktober 2018 in Kraft
 tritt.
 2 In den ersten drei Jahren beträgt die Ausschüttung mindestens je
@@ -146,8 +175,8 @@ Kraft seit 1. Juli 2019.
 Kraft seit 1. Juli 2019.
 9 Aufgehoben durch G vom 22. Oktober 2018 (OS 74, 297; ABl 2018-02-02). In
 Kraft seit 1. Juli 2019.
+10 Eingefügt durch G vom 4. Dezember 2023 (OS 80, 154; ABl 2022-04-08). In
+Kraft seit 1. Juli 2025.
 2
 
-1. 7. 19 - 105
-
-3
+4
