@@ -3,203 +3,103 @@ jurisdiction: "NW"
 number: "742.16"
 title: "Verordnung betreffend die Zulassung zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung"
 lang: "de"
-version: "2023-07-01"
-source: "https://www.lexfind.ch/tolv/230784/de"
+version: "2025-07-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/742.16/versions/1400/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33711"
-format: "pdf"
+format: "lexwork"
 ---
 
 742.16
-Verordnung
-betreffend die Zulassung zur Tätigkeit zulasten der
-obligatorischen Krankenpflegeversicherung
+
+Verordnung<br>betreffend die Zulassung zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung
+
 (Zulassungsverordnung, ZulV)
-vom 20. Juni 2023 (Stand 1. Juli 2023)
+
+vom 20.06.2023 (Stand 01.07.2025)
 
 Der Regierungsrat von Nidwalden,
-gestützt auf Art. 64 Abs. 1 Ziff. 1 der Kantonsverfassung, in Ausführung
-von Art. 36 und Art. 55a des Bundesgesetzes vom 18. März 1994 über
-die Krankenversicherung (KVG)1) und Art. 37 des Einführungsgesetzes
-vom 25. Oktober 2006 zum Bundesgesetz über die Krankenversicherung (Krankenversicherungsgesetz, kKVG)2),
+
+gestützt auf Art. 64 Abs. 1 Ziff. 1 der Kantonsverfassung, in Ausführung von Art. 36 und Art. 55a des Bundesgesetzes vom 18. März 1994 über die Krankenversicherung (KVG)[^1] und Art. 37 des Einführungsgesetzes vom 25. Oktober 2006 zum Bundesgesetz über die Krankenversicherung (Krankenversicherungsgesetz, kKVG)[^2],
+
 beschliesst:
-§ 1
 
-Gegenstand
+###### § 1 Gegenstand
 
-Diese Verordnung regelt die Zulassung von Leistungserbringern gemäss Art. 35 Abs. 2 lit. a–g, m und n des Bundesgesetzes über die
-Krankenversicherung (KVG)3) zur obligatorischen Krankenpflegeversicherung.
-1
+<sup>1</sup> Diese Verordnung regelt die Zulassung von Leistungserbringern gemäss Art. 35 Abs. 2 lit. a–g, m und n des Bundesgesetzes über die Krankenversicherung (KVG)[^3] zur obligatorischen Krankenpflegeversicherung.
 
-§ 2
+###### § 2 Zulassungsverfahren
 
-Zulassungsverfahren
+<sup>1</sup> Gesuche um Zulassung zur obligatorischen Krankenpflegeversicherung sind vor Tätigkeitsbeginn einzureichen.
 
-Gesuche um Zulassung zur obligatorischen Krankenpflegeversicherung sind vor Tätigkeitsbeginn einzureichen.
-1
+<sup>2</sup> Das Amt entscheidet über die Zulassung.
 
-2
+<sup>3</sup> Es eröffnet die Zulassungsverfügung in der Regel gleichzeitig mit der Berufsausübungs- oder Betriebsbewilligung.
 
-Das Amt entscheidet über die Zulassung.
+###### § 3 Verfall der Zulassung
 
-Es eröffnet die Zulassungsverfügung in der Regel gleichzeitig mit der
-Berufsausübungs- oder Betriebsbewilligung.
-3
+<sup>1</sup> Die Zulassung verfällt, wenn sie während sechs Monaten nicht genutzt wird.
 
-§ 3
+<sup>2</sup> Das Amt erlässt auf Gesuch hin eine Feststellungsverfügung.
 
-Verfall der Zulassung
+<sup>3</sup> Es kann die Frist gemäss Abs. 1 in begründeten Fällen verlängern, wenn der Leistungserbringer vor dem Verfall ein Gesuch einreicht.
 
-Die Zulassung verfällt, wenn sie während sechs Monaten nicht genutzt
-wird.
-1
+###### § 4 Höchstzahlen für Ärztinnen und Ärzte 1. Grundsatz
 
-SR 832.10
-NG 742.1
-3)
-SR 832.10
-1)
-2)
+<sup>1</sup> In der Zulassungsverfügung hat das Amt den zur obligatorischen Krankenpflegeversicherung zugelassenen Leistungsumfang (Vollzeitäquivalente) festzulegen.
 
-* Änderungstabellen am Schluss des Erlasses
+<sup>2</sup> In folgenden medizinischen Fachgebieten ist die Anzahl der Ärztinnen und Ärzte, die im Kanton Leistungen im ambulanten Bereich zulasten der obligatorischen Krankenpflegeversicherung erbringen dürfen, beschränkt:
 
-1
+| Medizinisches Fachgebiet | Höchstzahl (Vollzeitäquivalent) |
+|---|---|
+| Radiologie | 1.82 \* |
 
-742.16
-2
+###### § 5 2. Überprüfung
 
-Das Amt erlässt auf Gesuch hin eine Feststellungsverfügung.
+<sup>1</sup> Das Amt kann die Höchstzahlen jederzeit überprüfen. Die Direktion kann dem Regierungsrat bei Bedarf einen Antrag zur Festsetzung neuer Höchstzahlen unterbreiten.
 
-Es kann die Frist gemäss Abs. 1 in begründeten Fällen verlängern,
-wenn der Leistungserbringer vor dem Verfall ein Gesuch einreicht.
-3
+<sup>2</sup> Die Höchstzahlen werden insbesondere überprüft, wenn:
 
-§ 4
+- 1. der Bund den Versorgungsgrad neu berechnet hat;
+- 2. in einem medizinischen Fachgebiet eine erhebliche Überschreitung des Versorgungsgrads absehbar ist.
 
-Höchstzahlen für Ärztinnen und Ärzte
-1. Grundsatz
+<sup>3</sup> Vor der Festlegung neuer Höchstzahlen sind die Verbände der Ärztinnen und Ärzte, der Versicherer und der Versicherten anzuhören. Das Amt gewährt den Verbänden eine Frist von 30 Tagen zur Stellungnahme.
 
-In der Zulassungsverfügung hat das Amt den zur obligatorischen Krankenpflegeversicherung zugelassenen Leistungsumfang (Vollzeitäquivalente) festzulegen.
-1
+<sup>4</sup> Das Amt koordiniert sich bei der Überprüfung der Höchstzahlen mit den anderen Kantonen.
 
-In folgenden medizinischen Fachgebieten ist die Anzahl der Ärztinnen
-und Ärzte, die im Kanton Leistungen im ambulanten Bereich zulasten
-der obligatorischen Krankenpflegeversicherung erbringen dürfen, beschränkt:
-2
+###### § 6 3. Warteliste
 
-Medizinisches Fachgebiet
+<sup>1</sup> Verweigert das Amt eine Zulassung aufgrund der Obergrenze gemäss § 4, setzt es die Ärztin beziehungsweise den Arzt auf eine Warteliste.
 
-Höchstzahl (Vollzeitäquivalent)
+<sup>2</sup> Ärztinnen und Ärzte auf der Warteliste werden gegenüber neuen Gesuchstellerinnen und Gesuchstellern bevorzugt. Ausgenommen sind neue Gesuche bei Praxisübernahmen, wenn:
 
-Radiologie
+- 1. die Leistung im gleichen medizinischen Fachgebiet erbracht wird; und
+- 2. die bisherige Praxisinhaberin beziehungsweise der bisherige Praxisinhaber auf die Zulassung verzichtet.
 
-2.2
+<sup>3</sup> Die Ärztinnen und Ärzte verbleiben längstens sechs Monate auf der Warteliste.
 
-§ 5
+###### § 7 Meldepflicht
 
-2. Überprüfung
+<sup>1</sup> Ärztinnen und Ärzte haben innert 30 Tagen zu melden, wenn sie:
 
-Das Amt kann die Höchstzahlen jederzeit überprüfen. Die Direktion
-kann dem Regierungsrat bei Bedarf einen Antrag zur Festsetzung neuer
-Höchstzahlen unterbreiten.
-1
-
-Die Höchstzahlen werden insbesondere überprüft, wenn:
-1.
-der Bund den Versorgungsgrad neu berechnet hat;
-2.
-in einem medizinischen Fachgebiet eine erhebliche Überschreitung des Versorgungsgrads absehbar ist.
-2
-
-Vor der Festlegung neuer Höchstzahlen sind die Verbände der Ärztinnen und Ärzte, der Versicherer und der Versicherten anzuhören. Das
-Amt gewährt den Verbänden eine Frist von 30 Tagen zur Stellungnahme.
-3
-
-Das Amt koordiniert sich bei der Überprüfung der Höchstzahlen mit
-den anderen Kantonen.
-4
-
-§ 6
-
-3. Warteliste
-
-Verweigert das Amt eine Zulassung aufgrund der Obergrenze gemäss
-§ 4, setzt es die Ärztin beziehungsweise den Arzt auf eine Warteliste.
-1
-
-2
-
-742.16
-Ärztinnen und Ärzte auf der Warteliste werden gegenüber neuen Gesuchstellerinnen und Gesuchstellern bevorzugt. Ausgenommen sind
-neue Gesuche bei Praxisübernahmen, wenn:
-1.
-die Leistung im gleichen medizinischen Fachgebiet erbracht wird;
-und
-2.
-die bisherige Praxisinhaberin beziehungsweise der bisherige Praxisinhaber auf die Zulassung verzichtet.
-2
-
-Die Ärztinnen und Ärzte verbleiben längstens sechs Monate auf der
-Warteliste.
-3
-
-§ 7
-
-Meldepflicht
-
-Ärztinnen und Ärzte haben innert 30 Tagen zu melden, wenn sie:
-1.
-in einem medizinischen Fachgebiet, für das sie zugelassen sind,
-ihren Leistungsumfang fortdauernd ändern;
-2.
-die Zulassung während sechs Monaten nicht nutzen.
-1
-
-3
-
-742.16
-Änderungstabelle - Nach Beschluss
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-Fundstelle
-
-20.06.2023
-
-01.07.2023
-
-Erlass
-
-Erstfassung
+- 1. in einem medizinischen Fachgebiet, für das sie zugelassen sind, ihren Leistungsumfang fortdauernd ändern;
+- 2. die Zulassung während sechs Monaten nicht nutzen.
 
 2023-024
 
-4
+# Änderungstabelle - Nach Beschluss
 
-742.16
-Änderungstabelle - Nach Artikel
-Element
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 20.06.2023 | 01.07.2023 | Erlass | Erstfassung | 2023-024 |
+| 24.06.2025 | 01.07.2025 | § 4 Abs. 2, Tabelle, "Radiologie" / "Höchstzahl (Vollzeitäquivalent)" | geändert | 2025-031 |
 
-Beschluss
+# Änderungstabelle - Nach Artikel
 
-Inkrafttreten
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 20.06.2023 | 01.07.2023 | Erstfassung | 2023-024 |
+| § 4 Abs. 2, Tabelle, "Radiologie" / "Höchstzahl (Vollzeitäquivalent)" | 24.06.2025 | 01.07.2025 | geändert | 2025-031 |
 
-Änderung
-
-Fundstelle
-
-Erlass
-
-20.06.2023
-
-01.07.2023
-
-Erstfassung
-
-2023-024
-
-5
+[^1]: SR 832.10
+[^2]: NG 742.1
+[^3]: SR 832.10
