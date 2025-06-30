@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "542.120"
 title: "Verordnung zum Gesetz über die Krankenversicherung und die Prämienverbilligung"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/244995/de"
+version: "2025-07-01"
+source: "https://www.lexfind.ch/tolv/256087/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8347"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung zum Gesetz über die Krankenversicherung
 und die Prämienverbilligung (VOzKPVG)
-Vom 22. November 2011 (Stand 1. Januar 2022)
+Vom 22. November 2011 (Stand 1. Juli 2025)
 
 Gestützt auf Art. 45 Abs. 1 der Kantonsverfassung1) *
 von der Regierung erlassen am 22. November 2011
@@ -370,22 +370,36 @@ Die Zulassung zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicher
 2
 Das Amt ist für die Aufsicht gemäss Artikel 38 KVG zuständig und kann bei
 Nichteinhaltung der Zulassungsvoraussetzungen die Massnahmen gemäss Artikel 38 Absatz 2 Litera a bis Litera d KVG anordnen.
+Art. 27b *
+Höchstzahlen
+1
+Im medizinischen Fachgebiet Plastische, Rekonstruktive und Ästhetische Chirurgie
+wird die Anzahl der Ärztinnen und Ärzte, die im Kanton Leistungen im ambulanten
+Bereich zulasten der obligatorischen Krankenpflegeversicherung erbringen dürfen,
+auf drei Vollzeitäquivalente beschränkt.
+2
+Eine Erhöhung des Beschäftigungsgrads im Fachgebiet nach Absatz 1 ist bewilligungspflichtig. Die Aufgabe der Tätigkeit und die Reduktionen des Beschäftigungsgrads sind meldepflichtig.
+
+12)
+
+8
+
+SR 832.10
+
+542.120
+3
+
+Die Gesuche um Zulassung in den Fachgebieten nach Absatz 1 werden unter Voraussetzung der Vollständigkeit entsprechend dem Zeitpunkt des Eingangs berücksichtigt. Davon ausgenommen sind Gesuche zur Sicherstellung der stationären
+Zentrumsversorgung. Diese werden prioritär berücksichtigt.
+4
+Zur Sicherstellung der stationären Zentrumsversorgung kann das Gesundheitsamt
+die Höchstzahl im Fachgebiet nach Absatz 1 ausnahmsweise für maximal sechs Monate neu festlegen.
 
 5. Schlussbestimmungen
 Art. 28
 Aufhebung von Erlassen
 1
 Die Verordnung vom 17. Dezember 2002 zum Gesetz über die Krankenversicherung und die Prämienverbilligung13) wird aufgehoben.
-
-12)
-13)
-
-8
-
-SR 832.10
-AGS 2002, 3954; AGS 2003, 2082; AGS 2006, 5104; AGS 2007, 4702
-
-542.120
 Art. 29
 Inkrafttreten
 1
@@ -395,11 +409,13 @@ Die Artikel 5, 7, 8 und 9 dieser Verordnung treten zusammen mit der Inkraftsetzu
 des Gesetzes über die Krankenversicherung und die Prämienverbilligung vom
 26. November 1995 in Kraft15).
 
-14)
-15)
+13)
 
+AGS 2002, 3954; AGS 2003, 2082; AGS 2006, 5104; AGS 2007, 4702
 1. Januar 2012
+15)
 Mit RB vom 17. Dezember 2013 auf den 1. Januar 2014 in Kraft gesetzt.
+14)
 
 9
 
@@ -441,6 +457,7 @@ Beschluss
 19.06.2018
 21.12.2021
 21.12.2021
+14.10.2025
 
 10
 
@@ -479,6 +496,7 @@ Inkrafttreten
 01.08.2018
 01.01.2022
 01.01.2022
+01.07.2025
 
 Element
 Erlass
@@ -515,6 +533,7 @@ Art. 8
 Art. 9
 Titel 4a.
 Art. 27a
+Art. 27b
 
 Änderung
 Erstfassung
@@ -551,6 +570,7 @@ aufgehoben
 aufgehoben
 eingefügt
 eingefügt
+eingefügt
 
 AGS Fundstelle
 2016-013
@@ -565,6 +585,7 @@ AGS Fundstelle
 2018-009
 2021-048
 2021-048
+2025-052
 
 542.120
 
@@ -604,6 +625,7 @@ Art. 24 Abs. 2
 Art. 24 Abs. 3
 Titel 4a.
 Art. 27a
+Art. 27b
 
 Beschluss
 22.11.2011
@@ -640,6 +662,7 @@ Beschluss
 17.12.2013
 21.12.2021
 21.12.2021
+14.10.2025
 
 Inkrafttreten
 01.01.2012
@@ -676,6 +699,7 @@ Inkrafttreten
 01.01.2014
 01.01.2022
 01.01.2022
+01.07.2025
 
 Änderung
 Erstfassung
@@ -712,6 +736,7 @@ geändert
 aufgehoben
 eingefügt
 eingefügt
+eingefügt
 
 AGS Fundstelle
 2018-009
@@ -726,5 +751,6 @@ AGS Fundstelle
 2018-009
 2021-048
 2021-048
+2025-052
 
 11

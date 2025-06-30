@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "542.120"
 title: "Verordnung zum Gesetz über die Krankenversicherung und die Prämienverbilligung"
 lang: "rm"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/244995/rm"
+version: "2025-07-01"
+source: "https://www.lexfind.ch/tolv/256087/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8347"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordinaziun tar la lescha davart l'assicuranza da malsauns e
 la reducziun da las premias (OEtLARP)
-dals 22-11-2011 (versiun dals 01-01-2022)
+dals 22-11-2011 (versiun dals 01-07-2025)
 
 sa basond sin l'art. 45 al. 1 da la constituziun chantunala1) *
 relaschada da la regenza ils 22 da november 2011
@@ -456,6 +456,27 @@ premissas d'admissiun na vegnan betg observadas.
 CS 832.10
 
 542.120
+Art. 27b *
+Dumbers maximals
+1
+En il sectur medicinal spezial chirurgia plastica, reconstructiva ed estetica vegn il
+dumber da medias e medis che dastgan furnir en il chantun prestaziuns en il sectur
+ambulant a quint da l'assicuranza obligatorica per la tgira da malsauns, limità sin
+trais equivalents a temp cumplain.
+2
+Per in augment dal grad d'occupaziun en il sectur spezial tenor l'alinea 1 dovri ina
+permissiun. La renunzia a l'activitad e las reducziuns dal grad d'occupaziun ston
+vegnir annunziadas.
+3
+Premess che las dumondas per l'admissiun als secturs spezials tenor l'alinea 1 sajan
+cumplettas, vegnan ellas resguardadas tenor lur data d'entrada. Exceptadas da quai
+èn dumondas per garantir il provediment da center staziunar. Questas dumondas
+vegnan resguardadas cun prioritad.
+4
+Per garantir il provediment da center staziunar po l'Uffizi da sanadad
+excepziunalmain fixar da nov il dumber maximal en il sectur spezial tenor l'alinea 1,
+e quai per ina durada da maximalmain 6 mais.
+
 5. Disposiziuns finalas
 Art. 28
 Aboliziun da relaschs
@@ -522,6 +543,7 @@ Conclus
 19-06-2018
 21-12-2021
 21-12-2021
+14-10-2025
 
 10
 
@@ -560,6 +582,7 @@ Entrada en vigur
 01-08-2018
 01-01-2022
 01-01-2022
+01-07-2025
 
 Element
 relasch
@@ -596,6 +619,7 @@ Art. 8
 Art. 9
 Titel 4a.
 Art. 27a
+Art. 27b
 
 Modificaziun
 emprima versiun
@@ -632,6 +656,7 @@ aboliziun
 aboliziun
 integraziun
 integraziun
+integraziun
 
 Publicaziun en la CUL
 2016-013
@@ -646,6 +671,7 @@ Publicaziun en la CUL
 2018-009
 2021-048
 2021-048
+2025-052
 
 542.120
 
@@ -685,6 +711,7 @@ Art. 24 al. 2
 Art. 24 al. 3
 Titel 4a.
 Art. 27a
+Art. 27b
 
 Conclus
 22-11-2011
@@ -721,6 +748,7 @@ Conclus
 17-12-2013
 21-12-2021
 21-12-2021
+14-10-2025
 
 Entrada en vigur
 01-01-2012
@@ -757,6 +785,7 @@ Entrada en vigur
 01-01-2014
 01-01-2022
 01-01-2022
+01-07-2025
 
 Modificaziun
 emprima versiun
@@ -793,6 +822,7 @@ midada
 aboliziun
 integraziun
 integraziun
+integraziun
 
 Publicaziun en la CUL
 2018-009
@@ -807,5 +837,6 @@ Publicaziun en la CUL
 2018-009
 2021-048
 2021-048
+2025-052
 
 11

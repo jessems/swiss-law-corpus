@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "542.120"
 title: "Verordnung zum Gesetz über die Krankenversicherung und die Prämienverbilligung"
 lang: "it"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/244995/it"
+version: "2025-07-01"
+source: "https://www.lexfind.ch/tolv/256087/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8347"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordinanza relativa alla legge sull'assicurazione malattie e
 la riduzione dei premi (OLAMRP)
-del 22 novembre 2011 (stato 1 gennaio 2022)
+del 22 novembre 2011 (stato 1 luglio 2025)
 
 emanata dal Governo il 22 novembre 2011
 visto l'art. 45 cpv. 1 della Costituzione cantonale1) *
@@ -383,6 +383,30 @@ L'autorizzazione a esercitare a carico dell'assicurazione obbligatoria delle cur
 2
 L'Ufficio è competente per la vigilanza in conformità all'articolo 38 LAMal e in caso di inosservanza delle condizioni d'autorizzazione può pronunciare le misure in
 conformità all'articolo 38 capoverso 2 lettera a – lettera d LAMal.
+Art. 27b *
+Numeri massimi
+1
+Nel campo di specializzazione medica della chirurgia plastica, ricostruttiva ed estetica il numero di medici autorizzati a fornire prestazioni nel settore ambulatoriale a
+carico dell'assicurazione obbligatoria delle cure medico-sanitarie nel Cantone viene
+limitato a tre equivalenti a tempo pieno.
+2
+L'aumento del grado di occupazione nel campo di specializzazione secondo il capoverso 1 è soggetto ad autorizzazione. La cessazione dell'attività e le riduzioni del
+grado di occupazione sono soggette a obbligo di notifica.
+12)
+
+8
+
+RS 832.10
+
+542.120
+3
+
+Le domande di ammissione nei campi di specializzazione secondo il capoverso 1
+vengono tenute in considerazione, purché siano complete, secondo l'ordine in cui
+pervengono. Fanno eccezione le domande finalizzate a garantire l'assistenza stazionaria centralizzata. Queste vengono tenute in considerazione in via prioritaria.
+4
+Al fine di garantire l'assistenza stazionaria centralizzata, l'Ufficio dell'igiene pubblica può eccezionalmente determinare un nuovo numero massimo nel campo di
+specializzazione secondo il capoverso 1, valido al massimo per sei mesi.
 
 5. Disposizioni finali
 Art. 28
@@ -390,16 +414,6 @@ Abrogazione di atti normativi
 1
 L'ordinanza del 17 dicembre 2002 relativa alla legge sull'assicurazione malattie e la
 riduzione dei premi13) è abrogata.
-
-12)
-13)
-
-8
-
-RS 832.10
-AGS 2002, 3954; AGS 2003, 2082; AGS 2006, 5104; AGS 2007, 4702
-
-542.120
 Art. 29
 Entrata in vigore
 1
@@ -409,13 +423,15 @@ sull'assicurazione malattie e la riduzione dei premi del 26 novembre 199514).
 Gli articoli 5, 7, 8 e 9 della presente ordinanza entrano in vigore insieme agli articoli 2a e 11a, nonché all'abrogazione dell'articolo 11 della revisione parziale della
 legge sull'assicurazione malattie e la riduzione dei premi del 26 novembre 1995.15)
 
-14)
-15)
+13)
 
+AGS 2002, 3954; AGS 2003, 2082; AGS 2006, 5104; AGS 2007, 4702
 1° gennaio 2012
+15)
 Conformemente al DG del 22 novembre 2011, gli articoli 2a e 11a, nonché l'abrogazione
 dell'articolo 11 della revisione parziale della legge sull'assicurazione malattie e la riduzione
 dei premi saranno posti in vigore in un secondo tempo.
+14)
 
 9
 
@@ -457,6 +473,7 @@ Decisione
 19.06.2018
 21.12.2021
 21.12.2021
+14.10.2025
 
 10
 
@@ -495,6 +512,7 @@ Entrata in vigore
 01.08.2018
 01.01.2022
 01.01.2022
+01.07.2025
 
 Elemento
 atto normativo
@@ -531,6 +549,7 @@ Art. 8
 Art. 9
 Titolo 4a.
 Art. 27a
+Art. 27b
 
 Cambiamento
 prima versione
@@ -567,6 +586,7 @@ abrogazione
 abrogazione
 introduzione
 introduzione
+introduzione
 
 Rimando AGS
 2016-013
@@ -581,6 +601,7 @@ Rimando AGS
 2018-009
 2021-048
 2021-048
+2025-052
 
 542.120
 
@@ -620,6 +641,7 @@ Art. 24 cpv. 2
 Art. 24 cpv. 3
 Titolo 4a.
 Art. 27a
+Art. 27b
 
 Decisione
 22.11.2011
@@ -656,6 +678,7 @@ Decisione
 17.12.2013
 21.12.2021
 21.12.2021
+14.10.2025
 
 Entrata in vigore
 01.01.2012
@@ -692,6 +715,7 @@ Entrata in vigore
 01.01.2014
 01.01.2022
 01.01.2022
+01.07.2025
 
 Cambiamento
 prima versione
@@ -728,6 +752,7 @@ modifica
 abrogazione
 introduzione
 introduzione
+introduzione
 
 Rimando AGS
 2018-009
@@ -742,5 +767,6 @@ Rimando AGS
 2018-009
 2021-048
 2021-048
+2025-052
 
 11
