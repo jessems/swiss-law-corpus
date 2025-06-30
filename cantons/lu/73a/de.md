@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "73a"
 title: "Besoldungsverordnung für das Staatspersonal"
 lang: "de"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/249248/de"
+version: "2025-07-01"
+source: "https://www.lexfind.ch/tolv/254059/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11355"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 73a
 Besoldungsverordnung
 für das Staatspersonal
 (BVO)
-vom 24. September 2002 (Stand 1. Januar 2025)
+vom 24. September 2002 (Stand 1. Juli 2025)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 25 Absätze 4 und 6, 27, 32, 35, 37 Absatz 2, 38, 41, 42 Absatz 2 und
@@ -461,8 +461,31 @@ Die zuständige Behörde kann einzelnen oder einer Gruppe von Angestellten eine 
 kann das zuständige Departement, die Staatskanzlei oder das zuständige oberste Gericht
 den Angestellten eine Vergütung von maximal 2000 Franken zusprechen.
 
+§ 20a *
+
+Vergütung für die Empfehlung von neuem Personal
+Für die Empfehlung, die zu einer Neuanstellung einer Person in einem befristeten
+Arbeitsverhältnis von mindestens 12 Monaten oder in einem unbefristeten Arbeitsverhältnis führt, spricht die zuständige Behörde der oder dem empfehlenden Angestellten
+eine Vergütung von 500 Franken zu.
+1
+
+2
+
+Für Empfehlungen zur Anstellung von Lernenden sowie Praktikantinnen und Praktikanten werden keine Vergütungen zugesprochen.
+Angestellte der Funktionsgruppe Ia gemäss § 2 der Besoldungsordnung6, direkte Vorgesetzte der zu besetzenden Stelle sowie Angestellte, die in der HR-Beratung und im
+Recruiting Center der Dienststelle Personal tätig sind, haben keinen Anspruch auf die
+Vergütung.
+3
+
+6
+
+SRL Nr. 73
+
+Nr. 73a
+
 § 21 *
 
+9
 …
 
 5 Spesenersatz
@@ -474,10 +497,6 @@ auf Ersatz der Spesen, die sie zur Erfüllung ihrer Dienstpflicht notwendigerwei
 müssen. Die Spesen werden grundsätzlich aufgrund der tatsächlichen, abgerechneten
 Auslagen vergütet.
 1
-
-Nr. 73a
-
-9
 
 2
 
@@ -517,6 +536,10 @@ Ist die Benützung der öffentlichen Verkehrsmittel oder eines Fahrzeugs einer C
 die Kosten für die Benützung eines Privatfahrzeuges ersetzt.
 1
 
+10
+
+Nr. 73a
+
 2
 
 Die Kosten für die Benützung eines Autos sowie anderer Privatfahrzeuge werden wie
@@ -540,11 +563,6 @@ Kosten für den Arbeitsweg und Parkgebühren am Arbeitsort werden nicht vergüte
 einer Dienstreise ist nur die kürzestmögliche Wegstrecke anrechenbar. Parkkosten, die
 auf einer Dienstreise anfallen, werden vergütet. Für die Privatfahrzeuge auf Dienstreisen
 besteht eine vom Kanton abgeschlossene Vollkaskoversicherung.
-
-10
-
-Nr. 73a
-
 4
 
 Muss das Privatfahrzeug regelmässig für Dienstreisen mitgebracht werden, kann die
@@ -593,6 +611,10 @@ zur Ausübung ihrer beruflichen Tätigkeit spezielle Zivilkleider tragen müssen
 
 …
 
+Nr. 73a
+
+11
+
 § 30
 
 Kanzleientschädigung
@@ -608,11 +630,6 @@ Dienstpflichten entfallende Teil der allgemeinen Geschäftsunkosten der Angestel
 beachten. Insbesondere sind zu berücksichtigen: *
 a.
 die Benützung von eigenen Geschäftsräumen,
-
-Nr. 73a
-
-11
-
 b.
 die Benützung von eigenen technischen Hilfsmitteln,
 c.
@@ -632,9 +649,19 @@ Naturalleistungen
 § 31
 
 Mietwert der Dienstwohnung
-Die Dienststelle Personal legt nach Rücksprache mit der kantonalen Dienststelle Immobilien6 den Mietwert der Dienstwohnungen periodisch fest. Sie berücksichtigt den
+Die Dienststelle Personal legt nach Rücksprache mit der kantonalen Dienststelle Immobilien7 den Mietwert der Dienstwohnungen periodisch fest. Sie berücksichtigt den
 Marktwert und allfällige Nachteile, die mit der Benützung der Dienstwohnung verbunden sind.
 1
+
+7
+
+Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und
+der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli
+2007 (G 2007 33), wurde die Bezeichnung «Amt für Hochbauten und Immobilien» durch «Dienststelle Immobilien» ersetzt.
+
+12
+
+Nr. 73a
 
 7 Verschiedenes
 § 32
@@ -652,16 +679,6 @@ gemäss § 22 Absatz 1 des Personalgesetzes noch gedauert hätte.
 2
 In Ausnahmefällen kann die oberste Verwaltungsbehörde des Gemeinwesens vor Erreichen des 51. Altersjahres eine Abfindung von bis zu 13 Monatslöhnen zusprechen. *
 1
-
-6
-
-Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und
-der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli
-2007 (G 2007 33), wurde die Bezeichnung «Amt für Hochbauten und Immobilien» durch «Dienststelle Immobilien» ersetzt.
-
-12
-
-Nr. 73a
 
 3
 
@@ -696,6 +713,10 @@ Dienstjahre
 Die Dienstjahre werden längstens bis zum Zeitpunkt der Beendigung des Arbeitsverhältnisses aus Altersgründen gemäss § 22 Absatz 1 des Personalgesetzes berücksichtigt. Wurde das Arbeitsverhältnis unterbrochen, werden die Dienstjahre vor dem Unterbruch mitgezählt. *
 1
 
+Nr. 73a
+
+13
+
 2
 
 Die bis zum 31. Dezember 1989 anrechenbaren Dienstjahre werden nach dem bis zu
@@ -714,10 +735,6 @@ Teilpensum bemisst sich diese Leistung nach dem Beschäftigungsgrad.
 Hinterlässt die oder der Angestellte eine Ehegattin oder einen Ehegatten, eine eingetragene Partnerin oder einen eingetragenen Partner, minderjährige Kinder oder bei Fehlen
 dieser Erben andere Personen, denen gegenüber eine Unterstützungspflicht bestand, ist
 die Besoldung mit den Sozialzulagen für einen weiteren Monat zu entrichten. *
-
-Nr. 73a
-
-13
 
 § 36
 
@@ -740,13 +757,21 @@ Zur Sicherung familienrechtlicher Unterhalts- und Unterstützungspflichten kann 
 oder der Angestellte künftige Besoldungsforderungen so weit abtreten oder verpfänden,
 als sie pfändbar sind; auf Ansuchen eines Beteiligten setzt das Betreibungsamt am
 Wohnsitz des oder der Angestellten den nach Artikel 93 des Bundesgesetzes über
-Schuldbetreibung und Konkurs vom 11. April 18897 unpfändbaren Betrag fest.
+Schuldbetreibung und Konkurs vom 11. April 18898 unpfändbaren Betrag fest.
 1
 
 2
 
 Die Abtretung und die Verpfändung künftiger Besoldungsforderungen zur Sicherung
 anderer Verbindlichkeiten sind nichtig.
+
+8
+
+SR 281.1
+
+14
+
+Nr. 73a
 
 8 Übergangs- und Schlussbestimmungen *
 § 39
@@ -763,21 +788,11 @@ Die Zuordnung der beruflichen Tätigkeit zu einer Funktion und einer Lohnklasse 
 § 40
 1
 
-7
-8
-
 Aufhebung eines Erlasses
 
-Die Besoldungsverordnung für das Staatspersonal vom 11. Juli 19898 wird aufgehoben.
-
-SR 281.1
-K 1989 1398 und G 1990 97 und 220 (SRL Nr. 73a)
-
-14
+Die Besoldungsverordnung für das Staatspersonal vom 11. Juli 19899 wird aufgehoben.
 
 § 40a *
-
-Nr. 73a
 
 Übergangsbestimmung zur Änderung vom (Tendenzkurve)
 Die Tendenzkurven der Lohnklassen 14 bis 18 betragen per 1. März 2024 mindestens
@@ -801,8 +816,12 @@ entsprechen. Die erste Anhebung erfolgt per 1. März 2024, die letzte per 1. Mä
 § 41
 1
 
+9
+
 Inkrafttreten
 Die Verordnung tritt am 1. Januar 2003 in Kraft. Sie ist zu veröffentlichen.
+
+K 1989 1398 und G 1990 97 und 220 (SRL Nr. 73a)
 
 Nr. 73a
 
@@ -844,6 +863,7 @@ Ingress
 § 15
 § 18 Abs. 2
 § 18 Abs. 3
+§ 20a
 § 21
 § 22 Abs. 2
 § 22 Abs. 4
@@ -868,7 +888,6 @@ Anhang 1
 Anhang 2
 Anhang 2
 Anhang 2a
-Anhang 3
 Anhang 3
 
 Beschlussdatum
@@ -906,6 +925,7 @@ Beschlussdatum
 14.10.2008
 10.12.2024
 10.12.2024
+18.02.2025
 22.11.2011
 10.12.2024
 04.12.2012
@@ -930,7 +950,6 @@ Beschlussdatum
 22.11.2011
 03.05.2022
 18.02.2014
-22.11.2011
 22.11.2011
 
 Inkrafttreten
@@ -968,6 +987,7 @@ Inkrafttreten
 01.01.2009
 01.01.2025
 01.01.2025
+01.07.2025
 01.01.2012
 01.01.2025
 01.01.2013
@@ -992,7 +1012,6 @@ Inkrafttreten
 01.01.2012
 01.01.2023
 01.07.2014
-01.01.2012
 01.01.2012
 
 Änderung
@@ -1030,6 +1049,7 @@ eingefügt
 geändert
 geändert
 geändert
+eingefügt
 aufgehoben
 geändert
 geändert
@@ -1054,7 +1074,6 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 eingefügt
-Inhalt geändert
 Inhalt geändert
 
 Fundstelle G
@@ -1092,6 +1111,7 @@ G 2015 116
 G 2008 375
 G 2024-099
 G 2024-099
+G 2025-025
 G 2011 319
 G 2024-099
 G 2012 380
@@ -1117,10 +1137,10 @@ G 2011 319
 G 2022-025
 G 2014 81
 G 2011 319
-G 2011 340
 
 16
 Element
+Anhang 3
 Anhang 3
 Anhang 3
 Anhang 3
@@ -1138,6 +1158,7 @@ Anhang 6
 
 Nr. 73a
 Beschlussdatum
+22.11.2011
 27.11.2012
 16.04.2013
 30.04.2013
@@ -1154,6 +1175,7 @@ Beschlussdatum
 22.11.2011
 
 Inkrafttreten
+01.01.2012
 01.01.2012
 01.04.2013
 01.06.2013
@@ -1179,6 +1201,7 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 aufgehoben
 Inhalt geändert
 Inhalt geändert
@@ -1186,6 +1209,7 @@ Inhalt geändert
 aufgehoben
 
 Fundstelle G
+G 2011 340
 G 2012 318
 G 2013 164
 G 2013 187
@@ -1532,6 +1556,7 @@ Beschlussdatum
 10.12.2024
 10.12.2024
 10.12.2024
+18.02.2025
 
 Nr. 73a
 Inkrafttreten
@@ -1549,6 +1574,7 @@ Inkrafttreten
 01.01.2025
 01.01.2025
 01.01.2025
+01.07.2025
 
 Element
 § 7 Abs. 2
@@ -1565,6 +1591,7 @@ Anhang 3
 § 22 Abs. 2
 § 24 Abs. 2, a)
 § 25 Abs. 1
+§ 20a
 
 Änderung
 eingefügt
@@ -1581,6 +1608,7 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
 
 Fundstelle G
 G 2023-099
@@ -1597,6 +1625,7 @@ G 2024-099
 G 2024-099
 G 2024-099
 G 2024-099
+G 2025-025
 
 Nr. 73a-A1
 
