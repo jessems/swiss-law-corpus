@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "172.111"
 title: "Décret d'organisation du Gouvernement et de l'administration cantonale"
 lang: "fr"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/225392/fr"
+version: "2025-07-01"
+source: "https://www.lexfind.ch/tolv/254191/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9197"
 format: "pdf"
 ---
@@ -164,7 +164,7 @@ e) le Département de l'intérieur.
 Ils comprennent les unités administratives qui exercent les tâches
 relevant de leurs domaines. Pour le surplus, le Gouvernement répartit les
 unités administratives conformément à l'article 30, alinéa 2, de la loi
-d'organisation du Gouvernement et de l'administration cantonale 1).
+d'organisation du Gouvernement et de l'administration cantonale1).
 Chancellerie
 d'Etat
 
@@ -1065,7 +1065,7 @@ Section de
 l'entretien des
 routes
 
-Art. 73 La Section de l'entretien des routes a les attributions suivantes 14) :
+Art. 73 La Section de l'entretien des routes a les attributions suivantes14) :
 
 Section de
 l'Unité territoriale
@@ -1299,27 +1299,28 @@ Office des
 poursuites et
 faillites
 
-Art. 88 1 Un office des poursuites et faillites est tenu dans chaque district.
-2 Chaque office est dirigé par un préposé.
+Art. 8821) 1 Un Office des poursuites et faillites est tenu pour l'ensemble du
+territoire cantonal.
+2 L'Office est dirigé par un préposé.
 
 24
 
 172.111
-3 Les offices ont leur siège à Delémont, à Porrentruy et à Saignelégier.
+3 Il a son siège à Porrentruy.
 4
 
-La législation fixe les attributions et le fonctionnement des offices des
+La législation fixe les attributions et le fonctionnement de l'Office des
 poursuites et faillites.
-Registre de
+Registres de
 l'engagement
 du bétail et
 des pactes de
 réserve de
 propriété
 
-Art. 89 1 Les registres de l'engagement du bétail et des pactes de réserve
-de propriété sont tenus, dans chaque district, par le préposé de l'office des
-poursuites et faillites.
+Art. 89 1 Les registres de l'engagement de bétail et des pactes de réserve
+de propriété sont tenus par le préposé de l'Office des poursuites et
+faillites.21)
 2 La législation fixe les attributions du préposé et le fonctionnement des
 
 registres.
@@ -1649,6 +1650,8 @@ Article 75, lettre j : 1er janvier 2017
 2023
 20) Abrogée par le ch. I du décret du 23 novembre 2022, en vigueur depuis le 1er janvier
 2023
+21) Nouvelle teneur selon le ch. I de la loi du 29 juin 2022 portant réorganisation des offices
+des poursuites et faillites, en vigueur depuis le 1er juillet 2025
 5)
 
 31
