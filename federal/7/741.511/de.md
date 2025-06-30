@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/3997_3997_3997"
 title: "Verordnung vom 19. Juni 1995 über die Typengenehmigung von Strassenfahrzeugen (TGV)"
 short: "TGV"
 lang: "de"
-version: "2025-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3997_3997_3997/20250501/de/xml/fedlex-data-admin-ch-eli-cc-1995-3997_3997_3997-20250501-de-xml-1.xml"
+version: "2025-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3997_3997_3997/20250701/de/xml/fedlex-data-admin-ch-eli-cc-1995-3997_3997_3997-20250701-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über die Typengenehmigung <br>von Strassenfahrzeugen
 
 (TGV)
 
-vom 19. Juni 1995 (Stand am 1. Mai 2025)
+vom 19. Juni 1995 (Stand am 1. Juli 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -545,9 +545,9 @@ Es unterstehen folgende serienmässig hergestellte Gegenstände der Typengenehmi
   - – Taxikennlampen und Lichter zur Kontrolle der Taxuhr nach Artikel 110 Absatz 2 Buchstabe b VTS;
   - – Suchlampen von Fahrzeugen der Feuerwehr, Polizei, Sanität und des Zolls nach Artikel 110 Absatz 3 Buchstabe a Ziffer 5 VTS;
   - – beleuchtete Aufschriften der Polizei und des Zolls nach Artikel 110 Absatz 3 Buchstabe c VTS;
-  - – Tagfahrlichter von Motorfahrrädern nach Artikel 18 Buchstabe a VTS;
+  - – Tagfahrlichter von schnellen Motorfahrrädern nach Artikel 18 Buchstabe a VTS;
   - – gelbe Lichter nach den Artikeln 120*a*Buchstabe a und 193 Absatz 1 Buchstabe s VTS;
-  - – Lichter und Rückstrahler für Elektro-Stehroller und Leicht-Motorfahrräder; für Richtungsblinker gilt Ziffer 2.2.
+  - – Lichter und Rückstrahler für Elektro-Stehroller, Leicht-Motorfahrräder und motorisierte Rollstühle; für Richtungsblinker gilt Ziffer 2.2.
 - 2.2
   Signalvorrichtungen:
   - – Pannensignal (Warndreieck);
