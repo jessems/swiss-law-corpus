@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/777"
 title: "Ordonnance de l'IPI du 14 juin 2016 sur les taxes (OTa-IPI)"
 short: "OTa-IPI"
 lang: "fr"
-version: "2023-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/777/20230701/fr/xml/fedlex-data-admin-ch-eli-cc-2016-777-20230701-fr-xml-3.xml"
+version: "2025-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/777/20250701/fr/xml/fedlex-data-admin-ch-eli-cc-2016-777-20250701-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance de l’IPI<br>sur les taxes
 
 (OTa-IPI)
 
-du 14 juin 2016 (État le 1<sup>er</sup> juillet 2023)
+du 14 juin 2016 (État le 1<sup>er</sup> juillet 2025)
 
 Approuvée par le Conseil fédéral le 16 décembre 2022
 
@@ -143,7 +143,6 @@ Annexe
 |---|---|---|---|---|
 | Art. 17, al. 1 | ODes[^15] | Taxe d’enregistrement |  |  |
 | Art. 19, al. 2 Art. 17, al. 2, let. a | LDes[^16] ODes | – Taxe de base pour la première période de protection (1<sup>re</sup> à 5<sup>e</sup> années) |  |  |
-|  |  | [tab] |  |  |
 |  |  | – pour un design déposé isolément oupour le premier design d’un dépôt multiple | 3000 | 200.– |
 |  |  | – pour chaque design supplémentaire d’un dépôt multiple | 3100 | 100.– |
 |  |  | mais au maximum | 3200 | 700.– |
@@ -229,7 +228,9 @@ Annexe
 | Légalisation par la Chancellerie fédérale | 5100 | frais |
 | Copies, traitement de demandes particulières et prestations de services au sens de l’art. 3, al. 2, en fonction du temps effectif |  |  |
 | – par unité de temps de 5 minutes commencée | 5200 | 15.– |
-| [tab]Surtaxe pour les mandats urgents | 5300 | jusqu’à concurrence de 50 % de la taxe due initialement |
+| Surtaxe pour les mandats urgents | 5300 | jusqu’à concurrence de 50 % de<br>la taxe due initialement |
+| Procédure de destruction de petits envois | 5400 | 120.– |
+| Procédure simplifiée de destruction de petits envois | 5500 | 80.– |
 
 [^1]: RS 172.010.31
 [^2]: RS 172.041.1
