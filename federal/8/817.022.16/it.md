@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/158"
 title: "Ordinanza del DFI del 16 dicembre 2016 concernente le informazioni sulle derrate alimentari (OID)"
 short: "OID"
 lang: "it"
-version: "2025-01-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/158/20250124/it/xml/fedlex-data-admin-ch-eli-cc-2017-158-20250124-it-xml.xml"
+version: "2025-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/158/20250701/it/xml/fedlex-data-admin-ch-eli-cc-2017-158-20250701-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza del DFI <br>concernente le informazioni sulle derrate alimentari
 
 (OID)
 
-del 16 dicembre 2016 (Stato 24 gennaio 2025)
+del 16 dicembre 2016 (Stato 1° luglio 2025)
 
 Il Dipartimento federale dell’interno (DFI),
 
@@ -56,11 +56,12 @@ Al momento della consegna ai consumatori, le derrate alimentari devono essere ca
 - h. il Paese di produzione delle derrate alimentari (art. 15);
 - i. la provenienza degli ingredienti quantitativamente più importanti della derrata alimentare (art. 16);
 - j.[^3] indicazioni specifiche per la carne di bovino, suino, ovino, caprino e pollame (art. 17);
+- j<sup>bis</sup>.[^4] se necessario, un’indicazione secondo l’articolo 36 capoverso 1 lettera j ODerr;
 - k. le istruzioni per l’uso, qualora la loro omissione renda difficile utilizzare la derrata alimentare conformemente alla sua destinazione;
 - l. il tenore alcolico per bevande con un tenore alcolico superiore all’1,2 per cento in volume (art. 18);
 - m. la partita (art. 19–20);
 - n. la dichiarazione del valore nutritivo (art. 21–28);
-- o.[^4] una menzione per le derrate alimentari che sono organismi geneticamente modificati (OGM), contengono OGM o sono state ricavate da OGM (art. 8 dell’ordinanza del DFI del 27 maggio 2020[^5] concernente le derrate alimentari geneticamente modificate);
+- o.[^5] una menzione per le derrate alimentari che sono organismi geneticamente modificati (OGM), contengono OGM o sono state ricavate da OGM (art. 8 dell’ordinanza del DFI del 27 maggio 2020[^6] concernente le derrate alimentari geneticamente modificate);
 - p. se necessario, il marchio di identificazione (art. 36–38);
 - q. ulteriori indicazioni di cui all’allegato 2.
 
@@ -97,8 +98,9 @@ Nel caso di imballaggi multipli (ossia di più prodotti uguali o diversi riuniti
 Nello stesso campo visivo della denominazione specifica devono figurare:
 
 - a. il tenore alcolico secondo l’articolo 18;
-- b.[^6] la dichiarazione concernente lʼimpiego di modalità di produzione vietate in Svizzera ai sensi dellʼarticolo 3 dellʼordinanza del 26 novembre 2003[^7] sulle dichiarazioni agricole;
-- c.[^8] le indicazioni di quantità ai sensi delle prescrizioni dellʼordinanza del 5 settembre 2012[^9] sulle indicazioni di quantità.
+- b.[^7] la dichiarazione concernente lʼimpiego di modalità di produzione vietate in Svizzera ai sensi dellʼarticolo 3 dellʼordinanza del 26 novembre 2003[^8] sulle dichiarazioni agricole;
+- c.[^9] le indicazioni di quantità ai sensi delle prescrizioni dellʼordinanza del 5 settembre 2012[^10] sulle indicazioni di quantità;
+- d.[^11] se necessario le indicazioni secondo l’articolo 36 capoverso 1 lettera j ODerr.
 
 ###### Art. 5 Derrate alimentari immesse sfuse sul mercato
 
@@ -106,22 +108,22 @@ Nello stesso campo visivo della denominazione specifica devono figurare:
 
 Per le derrate alimentari immesse sfuse sul mercato si applicano per le informazioni secondo l’articolo 39 capoversi 1 e 2 ODerr le disposizioni seguenti:
 
-- a.[^10]
+- a.[^12]
   la provenienza degli animali deve essere sempre indicata per scritto per:
-  - 1. la carne degli animali di cui allʼarticolo 2 lettere a, d ed e dellʼordinanza del DFI del 16 dicembre 2016[^11] sulle derrate alimentari di origine animale (ODOA), intera o in pezzi, fresca o trasformata,
+  - 1. la carne degli animali di cui allʼarticolo 2 lettere a, d ed e dellʼordinanza del DFI del 16 dicembre 2016[^13] sulle derrate alimentari di origine animale (ODOA), intera o in pezzi, fresca o trasformata,
   - 2. il pesce intero, sfilettato o in pezzi, fresco o trasformato;
 - b.
   per l’indicazione di provenienza di un animale secondo la lettera a:
   - 1. è determinante il Paese in cui l’animale è stato allevato, in cui l’ingrasso è avvenuto in maggior misura o in cui ha trascorso la maggior parte della sua esistenza,
   - 2. per il pesce catturato in mare si applica l’allegato 4,
   - 3. non si applicano gli articoli 16 e 17;
-- c.[^12] lʼobbligo di informazione orale si applica alle indicazioni sulla salute di cui allʼarticolo 34 capoverso 1 lettere a e b soltanto se le indicazioni sulla salute sono fornite per scritto;
+- c.[^14] lʼobbligo di informazione orale si applica alle indicazioni sulla salute di cui allʼarticolo 34 capoverso 1 lettere a e b soltanto se le indicazioni sulla salute sono fornite per scritto;
 - d.
-  le indicazioni di cui allʼarticolo 10 sugli ingredienti che potrebbero provocare allergie o altre reazioni indesiderate possono essere fornite oralmente soltanto se:[^13]
-  - 1.[^14] figura per iscritto in modo ben visibile che le informazioni possono essere richieste oralmente,
+  le indicazioni di cui allʼarticolo 10 sugli ingredienti che potrebbero provocare allergie o altre reazioni indesiderate possono essere fornite oralmente soltanto se:[^15]
+  - 1.[^16] figura per iscritto in modo ben visibile che le informazioni possono essere richieste oralmente,
   - 2. le informazioni sono a disposizione del personale per scritto oppure possono essere fornite direttamente da una persona competente in materia;
-- e.[^15] per le derrate alimentari con un’indicazione sul contenuto di glutine o lattosio ai sensi degli articoli 41 e 42, in deroga all’articolo 21 capoverso 2 lettera b, si può rinunciare alla dichiarazione del valore nutritivo;
-- f.[^16] le miscele involontarie ai sensi dellʼarticolo 11 capoverso 5 non devono essere indicate.
+- e.[^17] per le derrate alimentari con un’indicazione sul contenuto di glutine o lattosio ai sensi degli articoli 41 e 42, in deroga all’articolo 21 capoverso 2 lettera b, si può rinunciare alla dichiarazione del valore nutritivo;
+- f.[^18] le miscele involontarie ai sensi dellʼarticolo 11 capoverso 5 non devono essere indicate.
 
 <sup>2</sup> Le indicazioni da riportare per scritto devono essere fornite in forma appropriata. Nelle aziende di ristorazione collettiva possono figurare nella carta delle vivande o su un cartello.
 
@@ -139,13 +141,13 @@ Per le derrate alimentari immesse sfuse sul mercato si applicano per le informaz
 
 ###### Art. 7 Denominazioni e indicazioni protette
 
-<sup>1</sup> La denominazione specifica può essere sostituita da denominazioni che sono protette secondo l’ordinanza del 28 maggio 1997[^17] sulle DOP/IGP, l’ordinanza del 2 settembre 2015[^18] DOP/IGP per prodotti non agricoli, una legislazione cantonale analoga oppure un trattato internazionale vincolante per la Svizzera.
+<sup>1</sup> La denominazione specifica può essere sostituita da denominazioni che sono protette secondo l’ordinanza del 28 maggio 1997[^19] sulle DOP/IGP, l’ordinanza del 2 settembre 2015[^20] DOP/IGP per prodotti non agricoli, una legislazione cantonale analoga oppure un trattato internazionale vincolante per la Svizzera.
 
-<sup>2</sup> Le denominazioni specifiche riguardanti carne, preparazioni a base di carne e prodotti a base di carne di cui all’articolo 9 ODOA[^19] non possono essere sostituite da denominazioni di cui al capoverso 1; è fatto salvo l’articolo 9 capoverso 4 ODOA.
+<sup>2</sup> Le denominazioni specifiche riguardanti carne, preparazioni a base di carne e prodotti a base di carne di cui all’articolo 9 ODOA[^21] non possono essere sostituite da denominazioni di cui al capoverso 1; è fatto salvo l’articolo 9 capoverso 4 ODOA.
 
-<sup>3</sup> L’utilizzo di denominazioni protette per il vino è disciplinato nell’ordinanza del 14 novembre 2007[^20] sul vino, l’ordinanza del DFI del 16 dicembre 2016[^21] sulle bevande e nelle corrispondenti legislazioni cantonali.
+<sup>3</sup> L’utilizzo di denominazioni protette per il vino è disciplinato nell’ordinanza del 14 novembre 2007[^22] sul vino, l’ordinanza del DFI del 16 dicembre 2016[^23] sulle bevande e nelle corrispondenti legislazioni cantonali.
 
-###### Art. 7a[^22] Eccezioni
+###### Art. 7a[^24] Eccezioni
 
 Le eccezioni stabilite dal DFI secondo lʼarticolo 14 capoverso 2 lettera b ODerr sono elencate nellʼallegato 5*a*.
 
@@ -186,7 +188,7 @@ I seguenti componenti di una derrata alimentare non devono essere compresi nell�
 - a. componenti di un ingrediente eliminati temporaneamente durante la fabbricazione e poi aggiunti nuovamente alla derrata alimentare, senza superare quantitativamente la parte allo stato originale;
 - b.
   additivi ed enzimi alimentari:
-  - 1. considerati additivi trasferiti ai sensi dell’articolo 4 dell’ordinanza del DFI del 25 novembre 2013[^23] sugli additivi, purché essi non svolgano più alcuna funzione tecnologica nel prodotto finito, oppure
+  - 1. considerati additivi trasferiti ai sensi dell’articolo 4 dell’ordinanza del DFI del 25 novembre 2013[^25] sugli additivi, purché essi non svolgano più alcuna funzione tecnologica nel prodotto finito, oppure
   - 2. utilizzati come sostanze ausiliarie per la preparazione;
 - c. sostanze di supporto e altre sostanze diverse dagli additivi alimentari, ma utilizzate nella stessa maniera e allo stesso scopo delle sostanze di supporto e soltanto nelle quantità assolutamente necessarie;
 - d. sostanze diverse dagli additivi alimentari, ma utilizzate nella stessa maniera e allo stesso scopo delle sostanze ausiliarie per la lavorazione e presenti nel prodotto finito, eventualmente anche in forma modificata;
@@ -211,7 +213,7 @@ Le sostanze che potrebbero provocare allergie o altre reazioni indesiderate sono
 
 <sup>4</sup> L’indicazione di cui al capoverso 1 non è obbligatoria se la denominazione specifica della derrata alimentare contiene un chiaro riferimento all’ingrediente in questione.
 
-<sup>4bis</sup> Lʼindicazione di cui al capoverso 1 non è obbligatoria per le derrate alimentari di cui allʼarticolo 9 capoverso 1 lettera d.[^24]
+<sup>4bis</sup> Lʼindicazione di cui al capoverso 1 non è obbligatoria per le derrate alimentari di cui allʼarticolo 9 capoverso 1 lettera d.[^26]
 
 <sup>5</sup>
 
@@ -223,16 +225,16 @@ Gli ingredienti secondo i capoversi 1 e 2 devono essere indicati anche quando no
 - d. per il lattosio: 1 g per chilogrammo o litro di derrata alimentare pronta al consumo;
 - e. per tutti gli altri casi: 1 g per chilogrammo o litro di derrata alimentare pronta al consumo.
 
-<sup>6</sup> Il responsabile deve essere in grado di provare che sono state applicate tutte le misure previste nell’ambito della buona prassi procedurale allo scopo di impedire o ridurre il più possibile le miscele o le contaminazioni involontarie secondo il capoverso 5. [^25]
+<sup>6</sup> Il responsabile deve essere in grado di provare che sono state applicate tutte le misure previste nell’ambito della buona prassi procedurale allo scopo di impedire o ridurre il più possibile le miscele o le contaminazioni involontarie secondo il capoverso 5. [^27]
 
-<sup>7</sup> Le miscele o le contaminazioni involontarie secondo il capoverso 5, che si situano al di sotto dei limiti massimi stabiliti nel capoverso stesso, possono essere indicate.[^26]
+<sup>7</sup> Le miscele o le contaminazioni involontarie secondo il capoverso 5, che si situano al di sotto dei limiti massimi stabiliti nel capoverso stesso, possono essere indicate.[^28]
 
 <sup>7bis</sup>
 
 Le diciture secondo il capoverso 7 possono essere indicate con una denominazione di gruppo:
 
 - a. per gli ingredienti di cui all’allegato 6 numero 1: con la denominazione di gruppo «cereali contenenti glutine»;
-- b. per gli ingredienti di cui all’allegato 6 numero 8: con la denominazione di gruppo «frutta a guscio», «frutta oleaginosa» o «noci».[^27]
+- b. per gli ingredienti di cui all’allegato 6 numero 8: con la denominazione di gruppo «frutta a guscio», «frutta oleaginosa» o «noci».[^29]
 
 <sup>8</sup> Le diciture secondo il capoverso 5, quale «può contenere arachidi», devono essere apposte immediatamente dopo l’elenco degli ingredienti.
 
@@ -259,7 +261,7 @@ La quantità di un ingrediente deve essere indicata se l’ingrediente è:
 
 <sup>1</sup> Sulle derrate alimentari deve essere indicato il termine minimo di conservazione.
 
-<sup>2</sup> Nel caso di derrate alimentari che deperiscono molto facilmente dal punto di vista microbiologico e che dopo breve tempo possono rappresentare un pericolo diretto per la salute umana deve essere indicata la data di scadenza anziché il termine minimo di conservazione.[^28]
+<sup>2</sup> Nel caso di derrate alimentari che deperiscono molto facilmente dal punto di vista microbiologico e che dopo breve tempo possono rappresentare un pericolo diretto per la salute umana deve essere indicata la data di scadenza anziché il termine minimo di conservazione.[^30]
 
 <sup>3</sup> I dettagli concernenti l’indicazione della data, le eccezioni concernenti l’obbligo di datazione e l’indicazione della data di congelamento sono disciplinati nell’allegato 8.
 
@@ -307,15 +309,15 @@ Sono considerati interamente fabbricati in un Paese:
 
 <sup>3</sup> Una derrata alimentare è considerata sufficientemente elaborata o trasformata in un determinato Paese se ha ottenuto le sue proprietà caratteristiche o una nuova denominazione specifica in tale Paese.
 
-<sup>3bis</sup> Il pane e i prodotti di panetteria fine non sono considerati sufficientemente elaborati o trasformati in un determinato Paese se ottengono le loro proprietà caratteristiche o la nuova denominazione specifica solo attraverso la cottura al forno di impasti già formati.[^29]
+<sup>3bis</sup> Il pane e i prodotti di panetteria fine non sono considerati sufficientemente elaborati o trasformati in un determinato Paese se ottengono le loro proprietà caratteristiche o la nuova denominazione specifica solo attraverso la cottura al forno di impasti già formati.[^31]
 
 <sup>4</sup> Per le derrate alimentari trasformate, in alternativa al Paese di produzione può essere indicata una regione geografica più ampia, quale «UE» o «Sudamerica». Per quanto riguarda l’indicazione del Paese di produzione, le miscele di prodotti tagliati e le miscele di miele sono considerate derrate alimentari trasformate.
 
-<sup>5</sup> Per i prodotti della pesca catturati in mare secondo l’allegato 1 lettere a–c del regolamento (UE) n. 1379/2013[^30] al posto del Paese di produzione deve essere indicata la zona di pesca secondo l’allegato 4.[^31]
+<sup>5</sup> Per i prodotti della pesca catturati in mare secondo l’allegato 1 lettere a–c del regolamento (UE) n. 1379/2013[^32] al posto del Paese di produzione deve essere indicata la zona di pesca secondo l’allegato 4.[^33]
 
 <sup>6</sup> È consentito rinunciare all’indicazione del Paese di produzione, se questo risulta dalla denominazione specifica o dall’indirizzo secondo l’articolo 3 capoverso 1 lettera g. Nell’indirizzo devono figurare almeno il Paese, il numero postale d’avviamento e la località.
 
-<sup>7</sup> Lʼindicazione del Paese di produzione può essere abbreviata qualora sia utilizzata unʼabbreviazione conforme al codice ISO-2 secondo lʼelenco dei Paesi per la statistica del commercio estero nella tariffa dʼuso nella versione del 1° gennaio 2019[^32]. Sono ammesse abbreviazioni solo per i Paesi riconosciuti dalla Svizzera.[^33]
+<sup>7</sup> Lʼindicazione del Paese di produzione può essere abbreviata qualora sia utilizzata unʼabbreviazione conforme al codice ISO-2 secondo lʼelenco dei Paesi per la statistica del commercio estero nella tariffa dʼuso nella versione del 1° gennaio 2019[^34]. Sono ammesse abbreviazioni solo per i Paesi riconosciuti dalla Svizzera.[^35]
 
 ###### Art. 16 Indicazione dell’origine degli ingredienti
 
@@ -328,13 +330,13 @@ L’origine di una materia prima secondo l’articolo 15 capoverso 2 che è util
 
 <sup>2</sup> Qualora un ingrediente da dichiarare secondo il capoverso 1 provenga da diversi Paesi, devono essere indicati tutti i Paesi.
 
-<sup>2bis</sup> Per l’indicazione volontaria dell’origine degli ingredienti, in alternativa al Paese di origine, può essere indicata una regione geografica più ampia, quale «UE» o «Sudamerica».[^34]
+<sup>2bis</sup> Per l’indicazione volontaria dell’origine degli ingredienti, in alternativa al Paese di origine, può essere indicata una regione geografica più ampia, quale «UE» o «Sudamerica».[^36]
 
-<sup>3</sup> In deroga al capoverso 1 lettera a, per gli ingredienti di origine animale di cui all’articolo 1 ODOA[^35] la provenienza dell’animale deve essere indicata se è contenuto nel prodotto finito in quantità pari o superiore al 20 per cento in massa.
+<sup>3</sup> In deroga al capoverso 1 lettera a, per gli ingredienti di origine animale di cui all’articolo 1 ODOA[^37] la provenienza dell’animale deve essere indicata se è contenuto nel prodotto finito in quantità pari o superiore al 20 per cento in massa.
 
 <sup>4</sup> L’indicazione della provenienza di un ingrediente deve figurare nell’elenco degli ingredienti o nello stesso campo visivo.
 
-###### Art 17[^36] Indicazioni specifiche per la carne fresca
+###### Art 17[^38] Indicazioni specifiche per la carne fresca
 
 <sup>1</sup>
 
@@ -377,7 +379,7 @@ In deroga al capoverso 3, la carne fresca di suino, ovino, caprino e pollame pu�
 
 ## Sezione 9: Tenore alcolico
 
-###### Art. 18[^37]
+###### Art. 18[^39]
 
 <sup>1</sup> Se il tenore alcolico delle bevande è superiore all’1,2 per cento in volume deve essere indicato in «% vol.».
 
@@ -406,7 +408,7 @@ Il tenore alcolico effettivo può avere un margine di tolleranza massimo e minim
 - c. 1,5 per cento in volume per le bevande contenenti frutta o parte di piante in macerazione;
 - d. 0,5 per cento in volume per tutte le altre bevande alcoliche con un tenore alcolico di oltre lʼ1,2 per cento in volume.
 
-<sup>3</sup> La determinazione del tenore alcolico è disciplinata nell’ordinanza del 15 febbraio 2006[^38] sugli strumenti di misurazione e dalle disposizioni su di essa basate, emanate dal Dipartimento federale di giustizia e polizia.
+<sup>3</sup> La determinazione del tenore alcolico è disciplinata nell’ordinanza del 15 febbraio 2006[^40] sugli strumenti di misurazione e dalle disposizioni su di essa basate, emanate dal Dipartimento federale di giustizia e polizia.
 
 ## Sezione 10: Partita
 
@@ -423,7 +425,7 @@ Non è necessario indicare la partita:
   - 1. venduti o consegnati direttamente dall’azienda agricola a centri di deposito o di confezionamento,
   - 2. avviati verso organizzazioni di produttori, oppure
   - 3. raccolti per essere subito integrati in un sistema operativo di preparazione o di trasformazione;
-- b.[^39] nel caso di derrate alimentari immesse sfuse sul mercato ai sensi dellʼarticolo 2 capoverso 1 numero 12 ODerr;
+- b.[^41] nel caso di derrate alimentari immesse sfuse sul mercato ai sensi dellʼarticolo 2 capoverso 1 numero 12 ODerr;
 - c. quando il termine minimo di conservazione, la data di scadenza, di imballaggio o di raccolta sono forniti nella caratterizzazione e indicano in modo chiaro e nell’ordine almeno il giorno e il mese;
 - d. sulle porzioni individuali di gelato, se l’indicazione è fornita sull’imballaggio collettivo.
 
@@ -435,7 +437,7 @@ Non è necessario indicare la partita:
 
 ## Sezione 11: Dichiarazione del valore nutritivo
 
-###### Art. 21[^40] Principi
+###### Art. 21[^42] Principi
 
 <sup>1</sup> La dichiarazione del valore nutritivo è obbligatoria per tutte le derrate alimentari, eccetto per le derrate alimentari di cui all’allegato 9.
 
@@ -445,13 +447,13 @@ Per le derrate alimentari di cui all’allegato 9 la dichiarazione del valore nu
 
 - a. recano un’indicazione nutrizionale o sulla salute;
 - b. recano una dicitura concernente il contenuto di glutine o lattosio secondo gli articoli 41 e 42;
-- c. sono definite nell’ordinanza del DFI del 16 dicembre 2016[^41] sulle derrate alimentari destinate alle persone con particolari esigenze nutrizionali;
+- c. sono definite nell’ordinanza del DFI del 16 dicembre 2016[^43] sulle derrate alimentari destinate alle persone con particolari esigenze nutrizionali;
 - d. sono state arricchite con vitamine, sali minerali e altre sostanze;
 - e. recano un’informazione sull’osmolarità secondo l’articolo 42*b*.
 
 <sup>3</sup> Le disposizioni della presente sezione non si applicano agli integratori alimentari e alle acque minerali e di sorgente.
 
-###### Art. 22[^42] Indicazioni necessarie
+###### Art. 22[^44] Indicazioni necessarie
 
 La dichiarazione del valore nutritivo deve contenere le seguenti indicazioni: valore energetico e tenore di grassi, acidi grassi saturi, carboidrati, zuccheri, proteine e sale.
 
@@ -459,7 +461,7 @@ La dichiarazione del valore nutritivo deve contenere le seguenti indicazioni: va
 
 <sup>1</sup>
 
-Oltre alle indicazioni necessarie, la dichiarazione del valore nutritivo può includere le seguenti sostanze:[^43]
+Oltre alle indicazioni necessarie, la dichiarazione del valore nutritivo può includere le seguenti sostanze:[^45]
 
 - a. acidi grassi monoinsaturi;
 - b. acidi grassi polinsaturi;
@@ -468,11 +470,11 @@ Oltre alle indicazioni necessarie, la dichiarazione del valore nutritivo può in
 - e. fibre;
 - f. vitamine e sali minerali, qualora siano presenti in quantità significative secondo l’allegato 10.
 
-<sup>2</sup> Se è menzionato il contenuto particolare di sostanze di cui al capoverso 1 lettere a–f, il loro tenore deve essere riportato nella dichiarazione del valore nutritivo.[^44]
+<sup>2</sup> Se è menzionato il contenuto particolare di sostanze di cui al capoverso 1 lettere a–f, il loro tenore deve essere riportato nella dichiarazione del valore nutritivo.[^46]
 
 <sup>3</sup>
 
-Se la caratterizzazione di una derrata alimentare preimballata contiene una dichiarazione del valore nutritivo, possono essere ripetute le seguenti indicazioni:[^45]
+Se la caratterizzazione di una derrata alimentare preimballata contiene una dichiarazione del valore nutritivo, possono essere ripetute le seguenti indicazioni:[^47]
 
 - a. il valore energetico; oppure
 - b. il valore energetico insieme al tenore di grassi, acidi grassi saturi, zuccheri e sale.
@@ -667,7 +669,7 @@ Le indicazioni nutrizionali e sulla salute concernenti la mancanza o il ridotto 
 
 <sup>4</sup> Marchi commerciali, nomi di produttori o denominazioni di fantasia che figurano nella caratterizzazione, nella presentazione o nella pubblicità di una derrata alimentare e che possono essere interpretati come un’indicazione nutrizionale o sulla salute, possono essere utilizzati soltanto se accompagnati da un’indicazione nutrizionale o sulla salute che adempie alle disposizioni della presente sezione.
 
-<sup>5</sup> Diversamente da quanto stabilito nel capoverso 4, l’USAV può stabilire eccezioni nell’allegato 14*a* per denominazioni generiche tradizionalmente utilizzate per indicare la peculiarità di una categoria di derrate alimentari o bevande che potrebbe avere un effetto sulla salute umana, purché sia garantita la protezione della salute e i consumatori non siano indotti in inganno*.**[^46]*
+<sup>5</sup> Diversamente da quanto stabilito nel capoverso 4, l’USAV può stabilire eccezioni nell’allegato 14*a* per denominazioni generiche tradizionalmente utilizzate per indicare la peculiarità di una categoria di derrate alimentari o bevande che potrebbe avere un effetto sulla salute umana, purché sia garantita la protezione della salute e i consumatori non siano indotti in inganno*.**[^48]*
 
 <sup>6</sup> Le disposizioni della presente sezione non si applicano alle acque minerali e di sorgente.
 
@@ -675,9 +677,9 @@ Le indicazioni nutrizionali e sulla salute concernenti la mancanza o il ridotto 
 
 ###### Art. 36 Principio ed eccezioni
 
-<sup>1</sup> Alle derrate alimentari di origine animale sprovviste di un bollo di idoneità al consumo secondo l’articolo 8 dell’ordinanza del DFI del 23 novembre 2005[^47] concernente l’igiene nella macellazione, deve essere apposto un marchio d’identificazione; fanno eccezione le derrate alimentari di origine animale che provengono da unʼazienda non sottoposta ad autorizzazione secondo lʼarticolo 21 capoverso 2 ODerr.
+<sup>1</sup> Alle derrate alimentari di origine animale sprovviste di un bollo di idoneità al consumo secondo l’articolo 8 dell’ordinanza del DFI del 23 novembre 2005[^49] concernente l’igiene nella macellazione, deve essere apposto un marchio d’identificazione; fanno eccezione le derrate alimentari di origine animale che provengono da unʼazienda non sottoposta ad autorizzazione secondo lʼarticolo 21 capoverso 2 ODerr.
 
-<sup>2</sup> Sugli imballaggi di uova non è necessario apporre un marchio di identificazione se è apposto il codice di un centro d’imballaggio secondo l’allegato VII parte VI sezione III del regolamento (UE) n. 1308/2013[^48].
+<sup>2</sup> Sugli imballaggi di uova non è necessario apporre un marchio di identificazione se è apposto il codice di un centro d’imballaggio secondo l’allegato VII parte VI sezione III del regolamento (UE) n. 1308/2013[^50].
 
 <sup>3</sup> Il bollo di idoneità al consumo può essere rimosso dalla carne solo se questa è fatta a pezzi, trasformata o elaborata in altra maniera.
 
@@ -695,7 +697,7 @@ Le indicazioni nutrizionali e sulla salute concernenti la mancanza o il ridotto 
 
 Il marchio d’identificazione deve contenere:
 
-- a. il nome del Paese in cui si trova l’azienda, per intero o abbreviato, conformemente all’allegato II lettera b numero 6 del regolamento (CE) n. 853/2004[^49];
+- a. il nome del Paese in cui si trova l’azienda, per intero o abbreviato, conformemente all’allegato II lettera b numero 6 del regolamento (CE) n. 853/2004[^51];
 - b. il numero di autorizzazione dell’azienda.
 
 ###### Art. 38 Disposizioni speciali
@@ -710,7 +712,7 @@ Il marchio d’identificazione deve contenere:
 
 <sup>5</sup> Se l’imballaggio o la confezione di una derrata alimentare di origine animale sono asportati o se la derrata è stata trasformata in un’altra azienda, deve essere apposto un nuovo marchio d’identificazione; quest’ultimo deve recare il numero di autorizzazione dell’azienda in cui hanno avuto luogo le fasi di trasformazione.
 
-<sup>6</sup> Quando il marchio d’identificazione è apposto direttamente sui prodotti, i colori utilizzati devono essere ammessi secondo l’allegato 1 lettera a dell’ordinanza del DFI del 25 novembre 2013[^50] sugli additivi ammessi nelle derrate alimentari.
+<sup>6</sup> Quando il marchio d’identificazione è apposto direttamente sui prodotti, i colori utilizzati devono essere ammessi secondo l’allegato 1 lettera a dell’ordinanza del DFI del 25 novembre 2013[^52] sugli additivi ammessi nelle derrate alimentari.
 
 # Capitolo 3: Informazioni volontarie sulle derrate alimentari
 
@@ -720,7 +722,7 @@ Il marchio d’identificazione deve contenere:
 
 <sup>2</sup> Se le informazioni sulle derrate alimentari di cui all’articolo 3 sono fornite su base volontaria, devono soddisfare i requisiti in materia.
 
-###### Art. 40[^51] «Vegetariano» o «vegetaliano»
+###### Art. 40[^53] «Vegetariano» o «vegetaliano»
 
 <sup>1</sup>
 
@@ -764,7 +766,7 @@ Una derrata alimentare è considerata povera di lattosio quando il tenore di lat
 
 <sup>2</sup> Una derrata alimentare è considerata priva di lattosio quando il prodotto pronto al consumo contiene meno di 0,1 g di lattosio per 100 g o 100 ml. Per gli integratori alimentari tale quantità si applica a una dose giornaliera.
 
-###### Art. 42a[^52] Informazioni sullʼadeguamento della ricetta di una derrata alimentare
+###### Art. 42a[^54] Informazioni sullʼadeguamento della ricetta di una derrata alimentare
 
 <sup>1</sup>
 
@@ -786,11 +788,11 @@ L’informazione deve soddisfare i seguenti requisiti:
 
 <sup>3</sup> L’informazione non è ammessa sulle bevande con un tenore alcolico superiore all’1,2 per cento in volume.
 
-###### Art. 42b[^53] Informazione sull’osmolarità delle bevande
+###### Art. 42b[^55] Informazione sull’osmolarità delle bevande
 
 <sup>1</sup> Le bevande con un’osmolarità compresa fra 260 e 300 mOsm per litro possono essere definite isotoniche, mentre le bevande con un’osmolarità inferiore a 260 mOsm per litro possono essere definite ipotoniche.
 
-<sup>2</sup> L’informazione non è ammessa sulle bevande contenenti caffeina ai sensi dell’articolo 37 dell’ordinanza del DFI del 16 dicembre 2016[^54] sulle bevande e sulle bevande alcoliche ai sensi dell’articolo 61 capoverso 1 dell’ordinanza del DFI sulle bevande.
+<sup>2</sup> L’informazione non è ammessa sulle bevande contenenti caffeina ai sensi dell’articolo 37 dell’ordinanza del DFI del 16 dicembre 2016[^56] sulle bevande e sulle bevande alcoliche ai sensi dell’articolo 61 capoverso 1 dell’ordinanza del DFI sulle bevande.
 
 # Capitolo 4: Adeguamento degli allegati
 
@@ -800,25 +802,29 @@ L’informazione deve soddisfare i seguenti requisiti:
 
 <sup>2</sup> Può stabilire disposizioni transitorie.
 
-<sup>3</sup> Per quanto riguarda l’adeguamento degli allegati 13 e 14, tiene conto del registro comunitario di cui all’articolo 20 del regolamento (CE) n. 1924/2006[^55].
+<sup>3</sup> Per quanto riguarda l’adeguamento degli allegati 13 e 14, tiene conto del registro comunitario di cui all’articolo 20 del regolamento (CE) n. 1924/2006[^57].
 
 # Capitolo 5: Disposizioni finali
 
 ###### Art. 44 Abrogazione di un altro atto normativo
 
-L’ordinanza del DFI del 23 novembre 2005[^56] sulla caratterizzazione e la pubblicità delle derrate alimentari è abrogata.
+L’ordinanza del DFI del 23 novembre 2005[^58] sulla caratterizzazione e la pubblicità delle derrate alimentari è abrogata.
 
 ###### Art. 45 Disposizioni transitorie
 
 I prodotti con marchi commerciali o nomi di produttori esistenti prima del 1° gennaio 2005, che non soddisfano i requisiti in materia di indicazioni nutrizionali e sulla salute di cui agli articoli 29–35 della presente ordinanza, possono essere immessi sul mercato ancora fino al 19 gennaio 2022 secondo il diritto concernente i marchi commerciali o i nomi di produttori in vigore prima del 7 marzo 2008. Dopo il 19 gennaio 2022 tali prodotti possono essere venduti ai consumatori secondo il diritto anteriore fino a esaurimento delle scorte.
 
-###### Art. 45a[^57] Disposizioni transitorie della modifica del 27 maggio 2020
+###### Art. 45a[^59] Disposizioni transitorie della modifica del 27 maggio 2020
 
 Le derrate alimentari non conformi alla modifica del 27 maggio 2020 possono essere importate e caratterizzate secondo il diritto anteriore sino al 30 giugno 2021 ed essere consegnate ai consumatori fino a esaurimento delle scorte.
 
-###### Art. 45b[^58] Disposizione transitoria relativa alla modifica dell’8 dicembre 2023
+###### Art. 45b[^60] Disposizione transitoria relativa alla modifica dell’8 dicembre 2023
 
 Le derrate alimentari non conformi alla modifica dell’8 dicembre 2023 possono essere importate, fabbricate e caratterizzate secondo il diritto anteriore sino al 31 gennaio 2025 ed essere consegnate ai consumatori fino a esaurimento delle scorte.
+
+###### Art. 45c[^61] Disposizione transitoria della modifica del 28 maggio 2025
+
+Le derrate alimentari non conformi alla modifica del 28 maggio 2025 possono essere importate, fabbricate e caratterizzate secondo il diritto anteriore sino al 30 giugno 2027 ed essere consegnate ai consumatori fino a esaurimento delle scorte.
 
 ###### Art. 46 Entrata in vigore
 
@@ -899,7 +905,7 @@ Allegato 2
 | Tipo o categoria di derrata alimentare | Indicazione/avvertenza |
 |---|---|
 | **1****Derrate alimentari imballate in determinati gas** |  |
-| 1.1 Derrate alimentari la cui conservazione è stata prolungata mediante gas di imballaggio ammessi dal regolamento (CE) n. 1333/2008[^59] | «Confezionato in atmosfera protettiva» |
+| 1.1 Derrate alimentari la cui conservazione è stata prolungata mediante gas di imballaggio ammessi dal regolamento (CE) n. 1333/2008[^62] | «Confezionato in atmosfera protettiva» |
 | **2****Derrate alimentari contenenti edulcoranti** |  |
 | 2.1 Derrate alimentari contenenti uno o più edulcoranti ammessi | La denominazione della derrata alimentare deve essere accompagnata dalla dicitura «con edulcorante(i)» |
 | 2.2 Derrate alimentari contenenti sia uno o più zuccheri aggiunti sia uno o più edulcoranti ammessi | La denominazione della derrata alimentare deve essere accompagnata dalla dicitura «con zucchero(i) ed edulcorante(i)» |
@@ -937,9 +943,9 @@ Legenda
 
 Allegato 4
 
-(art. 5 cpv. 1[^60] lett. b n. 2 e 15 cpv. 5)
+(art. 5 cpv. 1[^63] lett. b n. 2 e 15 cpv. 5)
 
-# Zone di pesca FAO[^61]
+# Zone di pesca FAO[^64]
 
 | Zona di pesca | Definizione della zona |
 |---|---|
@@ -1021,7 +1027,7 @@ Gli ingredienti che appartengono a una delle categorie di derrate alimentari sot
   - [tab] Agenti di trattamento della farina
   - [tab] Agenti lievitanti
   - [tab] Agenti schiumogeni
-  - [tab] Amidi modificati[^62]
+  - [tab] Amidi modificati[^65]
   - [tab] Acidificanti
   - [tab] Coloranti
   - [tab] Conservanti
@@ -1031,7 +1037,7 @@ Gli ingredienti che appartengono a una delle categorie di derrate alimentari sot
   - [tab] Esaltatori di sapidità
   - [tab] Gas propulsore
   - [tab] Gelificanti
-  - [tab] Sali di fusione[^63]
+  - [tab] Sali di fusione[^66]
   - [tab] Sequestranti
   - [tab] Stabilizzanti
   - [tab] Umidificanti
@@ -1039,7 +1045,7 @@ Gli ingredienti che appartengono a una delle categorie di derrate alimentari sot
 ## Parte D Designazione degli aromi nell’elenco degli ingredienti
 
 - 1. Gli aromi devono essere designati con i termini:
-- 1.1 «aroma(i)» oppure con una denominazione più specifica o una descrizione dell’aroma se il componente aromatizzante contiene aromi ai sensi dell’articolo 2 capoverso 1 lettere b–h dell’ordinanza del DFI del 16 dicembre 2016[^64] sugli aromi;
+- 1.1 «aroma(i)» oppure con una denominazione più specifica o una descrizione dell’aroma se il componente aromatizzante contiene aromi ai sensi dell’articolo 2 capoverso 1 lettere b–h dell’ordinanza del DFI del 16 dicembre 2016[^67] sugli aromi;
 - 1.2 «aroma(i) di affumicatura» o «aroma(i) di affumicatura ricavato(i) da una derrata alimentare/da derrate alimentari, da una categoria alimentare o da una base/da basi alimentare(i)», quale «aroma di affumicatura ottenuto dal faggio», se il componente aromatizzante contiene aromi ai sensi dell’articolo 2 capoverso 1 lettera e dell’ordinanza del DFI sugli aromi e conferisce un aroma di affumicatura alle derrate alimentari.
 - 2. Il termine «naturale» è utilizzato per descrivere aromi conformi all’articolo 10 dell’ordinanza del DFI sugli aromi.
 - 3. La chinina o la caffeina utilizzate come aromi nella fabbricazione o nella preparazione di derrate alimentari devono essere riportate nell’elenco degli ingredienti con la denominazione specifica immediatamente dopo il termine «aroma(i)».
@@ -1153,7 +1159,7 @@ Allegato 8
   - e. aceti,
   - f. sale da cucina,
   - g. sorte di zuccheri allo stato solido,
-    - h. prodotti di confetteria consistenti quasi unicamente in zuccheri con sostanze aromatizzanti o coloranti,
+  - h. prodotti di confetteria consistenti quasi unicamente in zuccheri con sostanze aromatizzanti o coloranti,
   - i. gomme da masticare e prodotti analoghi da masticare;
 - 1.5 le indicazioni di cui al numero 1.1 devono essere integrate, se necessario, da una descrizione delle condizioni di conservazione che garantiscono la durata di conservazione indicata.
 - 2. Per l’indicazione della data di scadenza si applica quanto segue:
@@ -1403,7 +1409,7 @@ Lʼindicazione che una derrata alimentare è a basso contenuto di zuccheri e ogn
 ## 20 A basso contenuto di sodio o sale
 
 - 20.1 Lʼindicazione che una derrata alimentare è a basso contenuto di sodio o di sale e ogni altra indicazione che può avere lo stesso significato per il consumatore sono ammesse solo se il prodotto contiene non più di 0,12 g di sodio, o un valore equivalente di sale, per 100 g o 100 ml.
-- 20.2 Nel caso di acque diverse da quelle minerali naturali e di sorgente secondo gli articoli 5 e 12 dell’ordinanza del DFI del 16 dicembre 2016[^65] sulle bevande, questo valore non deve superare 2 mg di sodio per 100 ml.
+- 20.2 Nel caso di acque diverse da quelle minerali naturali e di sorgente secondo gli articoli 5 e 12 dell’ordinanza del DFI del 16 dicembre 2016[^68] sulle bevande, questo valore non deve superare 2 mg di sodio per 100 ml.
 - 20.3 I condimenti in polvere, i condimenti e la senape da tavola sono considerati a basso contenuto di sodio o di sale quando il loro tenore di sodio o lʼequivalente tenore di sale non supera 0,36 g per 100 g.
 
 ## 21 A bassissimo contenuto di sodio o sale
@@ -1478,7 +1484,7 @@ Se una derrata alimentare soddisfa in natura le condizioni stabilite dal present
   Lʼindicazione che un prodotto è «a basso contenuto proteico» è consentita solo se il tenore di proteine nel prodotto pronto al consumo:
   - a. è ridotto di almeno la metà rispetto alla derrata alimentare normale corrispondente; e
   - b. non supera 1 g per 100 g di sostanza secca.
-- 35.2 A differenza delle paste alimentari di cui agli articoli 70–72 dell’ordinanza del DFI del 16 dicembre 2016[^66] concernente le derrate alimentari di origine vegetale, i funghi e il sale commestibile, le paste alimentari povere di proteine possono contenere anche una percentuale variabile di amido o fecola.
+- 35.2 A differenza delle paste alimentari di cui agli articoli 70–72 dell’ordinanza del DFI del 16 dicembre 2016[^69] concernente le derrate alimentari di origine vegetale, i funghi e il sale commestibile, le paste alimentari povere di proteine possono contenere anche una percentuale variabile di amido o fecola.
 
 Allegato 14
 
@@ -1506,7 +1512,7 @@ Allegato 14
 | Acido pantotenico | Lʼacido pantotenico contribuisce alla normale sintesi e al normale metabolismo degli ormoni steroidei, della vitamina D e di alcuni neurotrasmettitori. | Questa indicazione può essere impiegata solo per una derrata alimentare che è almeno una fonte di acido pantotenico secondo l’allegato 13 numero 28 della presente ordinanza. |  |
 | Acido pantotenico | Lʼacido pantotenico contribuisce alla riduzione della stanchezza e dellʼaffaticamento. | Questa indicazione può essere impiegata solo per una derrata alimentare che è almeno una fonte di acido pantotenico secondo l’allegato 13 numero 28 della presente ordinanza. |  |
 | Acido pantotenico | Lʼacido pantotenico contribuisce a prestazioni mentali normali. | Questa indicazione può essere impiegata solo per una derrata alimentare che è almeno una fonte di acido pantotenico secondo l’allegato 13 numero 28 della presente ordinanza. |  |
-| Acqua | Lʼacqua contribuisce al mantenimento di funzioni cognitive e fisiche normali. | Lʼindicazione deve essere accompagnata dallʼinformazione al consumatore che lʼeffetto indicato si ottiene con lʼassunzione giornaliera di almeno 2,0 l di acqua sotto qualunque forma. | Lʼindicazione può essere utilizzata solo per le acque che soddisfano i requisiti dellʼordinanza del DFI del 16 dicembre 2016[^67] sull’acqua potabile e sulle acque per piscine e docce accessibili al pubblico. |
+| Acqua | Lʼacqua contribuisce al mantenimento di funzioni cognitive e fisiche normali. | Lʼindicazione deve essere accompagnata dallʼinformazione al consumatore che lʼeffetto indicato si ottiene con lʼassunzione giornaliera di almeno 2,0 l di acqua sotto qualunque forma. | Lʼindicazione può essere utilizzata solo per le acque che soddisfano i requisiti dellʼordinanza del DFI del 16 dicembre 2016[^70] sull’acqua potabile e sulle acque per piscine e docce accessibili al pubblico. |
 | Acqua | L’acqua contribuisce al mantenimento della normale regolazione della temperatura corporea. | Lʼindicazione deve essere accompagnata dallʼinformazione al consumatore che lʼeffetto indicato si ottiene con lʼassunzione giornaliera di almeno 2,0 l di acqua sotto qualunque forma. | Lʼindicazione può essere utilizzata solo per le acque che soddisfano i requisiti dellʼordinanza del DFI sull’acqua potabile e sulle acque per piscine e docce accessibili al pubblico. |
 | Amido lentamente <br>digeribile (SDS) | Il consumo di prodotti ad alto contenuto di amido lentamente digeribile (SDS— slowly digestible starch) determina un aumento della concentrazione di glucosio nel sangue dopo i pasti inferiore rispetto a quello dei prodotti a basso contenuto di amido lentamente digeribile. | L’indicazione può essere usata solo sugli alimenti nei quali i carboidrati digeribili forniscono almeno il 60 per cento dell’energia totale e nei quali almeno il 55 per cento di tali carboidrati è costituito da amido digeribile, costituito a sua volta da almeno il 40 per cento di amido lentamente digeribile. |  |
 | Amido resistente | La sostituzione di amidi digeribili con amido resistente in un pasto contribuisce alla riduzione dellʼaumento del glucosio ematico post-prandiale. | Questa indicazione può essere impiegata solo per una derrata alimentare in cui lʼamido digeribile è stato sostituito con amido resistente in modo da ottenere un contenuto finale di amido resistente pari almeno al 14 per cento dellʼamido totale. |  |
@@ -1534,7 +1540,7 @@ Allegato 14
 | Calcio | Il calcio contribuisce alla normale funzione degli enzimi digestivi. | Questa indicazione può essere impiegata solo per una derrata alimentare che è almeno una fonte di calcio secondo l’allegato 13 numero 28 della presente ordinanza. |  |
 | Calcio | Il calcio interviene nel processo di divisione e di specializzazione delle cellule. | Questa indicazione può essere impiegata solo per una derrata alimentare che è almeno una fonte di calcio secondo l’allegato 13 numero 28 della presente ordinanza. |  |
 | Calcio | Il calcio è necessario per il mantenimento di ossa normali. | Questa indicazione può essere impiegata solo per una derrata alimentare che è almeno una fonte di calcio secondo l’allegato 13 numero 28 della presente ordinanza. |  |
-| Creatina | Il consumo quotidiano di creatina può rafforzare lʼeffetto dellʼallenamento con resistenza sulla forza muscolare negli adulti di età superiore ai 55 anni. | Il consumatore va informato che:– lʼindicazione è destinata ad adulti di età superiore ai <br>55 anni che praticano regolarmente un allenamento <br>con resistenza;– lʼeffetto benefico si ottiene con lʼassunzione <br>quotidiana di 3 g di creatina abbinata a un allenamento con resistenza che permetta un incremento del carico nel tempo e che dovrebbe essere svolto almeno tre volte alla settimana per diverse settimane, con unʼintensità almeno pari al 65–75 % del carico massimale di ripetizione[^68]. | Lʼindicazione può essere usata solo per alimenti destinati ad adulti di età superiore ai 55 anni che praticano regolarmente un allenamento con resistenza. |
+| Creatina | Il consumo quotidiano di creatina può rafforzare lʼeffetto dellʼallenamento con resistenza sulla forza muscolare negli adulti di età superiore ai 55 anni. | Il consumatore va informato che:– lʼindicazione è destinata ad adulti di età superiore ai <br>55 anni che praticano regolarmente un allenamento <br>con resistenza;– lʼeffetto benefico si ottiene con lʼassunzione <br>quotidiana di 3 g di creatina abbinata a un allenamento con resistenza che permetta un incremento del carico nel tempo e che dovrebbe essere svolto almeno tre volte alla settimana per diverse settimane, con unʼintensità almeno pari al 65–75 % del carico massimale di ripetizione[^71]. | Lʼindicazione può essere usata solo per alimenti destinati ad adulti di età superiore ai 55 anni che praticano regolarmente un allenamento con resistenza. |
 | Calcio | Il calcio è necessario per il mantenimento di denti normali. | Questa indicazione può essere impiegata solo per una derrata alimentare che è almeno una fonte di calcio secondo l’allegato 13 numero 28 della presente ordinanza. |  |
 | Calcio | Il calcio contribuisce a ridurre la perdita di minerale osseo nelle donne in postmenopausa. Una scarsa densità minerale ossea costituisce un fattore di rischio per le fratture ossee osteoporotiche. | L’indicazione può essere utilizzata solo per le derrate alimentari che apportano almeno 400 mg di calcio per porzione quantificata. Il consumatore deve essere informato del fatto che l’indicazione si riferisce in modo specifico alle donne di 50 anni e più e che l’effetto benefico si ottiene con l’assunzione quotidiana di almeno 1200 mg di calcio, considerate tutte le fonti. | Per le derrate alimentari addizionate di calcio l’indicazione può essere impiegata solo per quelle destinate alle donne di 50 anni e più. |
 | Calcio e vitamina D | Il calcio e la vitamina D contribuiscono a ridurre la perdita di minerale osseo nelle donne in postmenopausa. Una scarsa densità minerale ossea costituisce un fattore di rischio per le fratture ossee osteoporotiche. | L’indicazione può essere utilizzata solo per gli integratori alimentari che apportano almeno 400 mg di calcio e 15 µg di vitamina D per porzione giornaliera. Il consumatore deve essere informato del fatto che l’indicazione si riferisce in modo specifico alle donne di 50 anni e più e che l’effetto benefico si ottiene con l’assunzione quotidiana di almeno 1200 mg di calcio e 20 µg di vitamina D, considerate tutte le fonti. | Per gli integratori alimentari addizionati di calcio e di vitamina D l’indicazione può essere impiegata solo per quelli destinati alle donne di 50 anni e più. |
@@ -1550,7 +1556,7 @@ Allegato 14
 | Colina | La colina contribuisce al mantenimento della normale funzione epatica. | L’indicazione può unicamente essere utilizzata per le derrate alimentari che contengono almeno 82,5 mg di colina ogni 100 g o 100 ml o singola porzione. |  |
 | Concentrato di pomodoro solubile in acqua <br>(WSTC I e II) | Il concentrato di pomodoro solubile in acqua (WSTC I e II) aiuta a mantenere una normale aggregazione delle piastrine e contribuisce a un sano flusso sanguigno. | Informazioni per il consumatore: lʼeffetto benefico è ottenuto con un consumo giornaliero di 3 g di WSTC I o di 150 mg di WSTC II in 250 ml di succo di frutta, bevande aromatizzate o bevande a base di yogurt (tranne quelle fortemente pastorizzate) o con un consumo giornaliero di 3 g di WSTC I o di 150 mg di WSTC II in integratori alimentari, se assunti con un bicchiere di acqua o altro liquido. |  |
 | Creatina | La creatina incrementa le prestazioni fisiche in caso di attività ripetitive, di elevata intensità e di breve durata. | Questa indicazione può essere impiegata solo per una derrata alimentare che fornisce un apporto giornaliero di 3 g di creatina. Lʼindicazione deve essere accompagnata dallʼinformazione al consumatore che lʼeffetto benefico si ottiene con lʼassunzione giornaliera di 3 g di creatina. | Lʼindicazione può essere utilizzata solo per derrate alimentari destinate ad adulti che praticano un esercizio fisico intenso. |
-| Creatina | Il consumo quotidiano di creatina può rafforzare lʼeffetto dellʼallenamento con resistenza sulla forza muscolare negli adulti di età superiore ai 55 anni. | Il consumatore va informato che:– lʼindicazione è destinata ad adulti di età superiore ai 55 anni che praticano regolarmente un allenamento con resistenza;– lʼeffetto benefico si ottiene con lʼassunzione quotidiana di 3 g di creatina abbinata a un allenamento con resistenza che permetta un incremento del carico nel tempo e che dovrebbe essere svolto almeno tre volte alla settimana per diverse settimane, con unʼintensità almeno pari al 65–75 % del carico massimale di ripetizione[^69]. | Lʼindicazione può essere usata solo per alimenti destinati ad adulti di età superiore ai 55 anni che praticano regolarmente un allenamento con resistenza. |
+| Creatina | Il consumo quotidiano di creatina può rafforzare lʼeffetto dellʼallenamento con resistenza sulla forza muscolare negli adulti di età superiore ai 55 anni. | Il consumatore va informato che:– lʼindicazione è destinata ad adulti di età superiore ai 55 anni che praticano regolarmente un allenamento con resistenza;– lʼeffetto benefico si ottiene con lʼassunzione quotidiana di 3 g di creatina abbinata a un allenamento con resistenza che permetta un incremento del carico nel tempo e che dovrebbe essere svolto almeno tre volte alla settimana per diverse settimane, con unʼintensità almeno pari al 65–75 % del carico massimale di ripetizione[^72]. | Lʼindicazione può essere usata solo per alimenti destinati ad adulti di età superiore ai 55 anni che praticano regolarmente un allenamento con resistenza. |
 | Cromo | Il cromo contribuisce al normale metabolismo dei macronutrienti. | Questa indicazione può essere impiegata solo per una derrata alimentare che è almeno una fonte di cromo trivalente secondo l’allegato 13 numero 28 della presente ordinanza. |  |
 | Cromo | Il cromo contribuisce al mantenimento di livelli normali di glucosio nel sangue. | Questa indicazione può essere impiegata solo per una derrata alimentare che è almeno una fonte di cromo trivalente secondo l’allegato 13 numero 28 della presente ordinanza. |  |
 | Derrate alimentari a basso o a ridotto contenuto di acidi grassi saturi | La riduzione dellʼassunzione di grassi saturi contribuisce al mantenimento di livelli normali di colesterolo nel sangue. | Questa indicazione può essere impiegata solo per una derrata alimentare a basso contenuto di acidi grassi saturi (a basso contenuto di grassi saturi) secondo lʼallegato 13 numero 11 della presente ordinanza o a ridotto contenuto di acidi grassi saturi (a tasso ridotto di una sostanza nutritiva) secondo l’allegato 13 numero 32 della presente ordinanza. |  |
@@ -1607,7 +1613,7 @@ Allegato 14
 | Iodio | Lo iodio contribuisce al mantenimento di una pelle normale. | Questa indicazione può essere impiegata solo per una derrata alimentare che è almeno una fonte di iodio secondo l’allegato 13 numero 28 della presente ordinanza. |  |
 | Iodio | Lo iodio contribuisce alla normale produzione di ormoni della tiroide e alla normale funzione tiroidea. | Questa indicazione può essere impiegata solo per una derrata alimentare che è almeno una fonte di iodio secondo l’allegato 13 numero 28 della presente ordinanza. |  |
 | Iodio | Lo iodio contribuisce alla crescita normale dei bambini | Questa indicazione può essere impiegata solo per una derrata alimentare che è almeno una fonte di iodio secondo l’allegato 13 numero 28 della presente ordinanza. |  |
-| Lattasi | La lattasi migliora la digestione del lattosio nei soggetti che maldigeriscono il lattosio. | Questa indicazione può essere impiegata solo per gli integratori alimentari con una dose minima di 4500 unità di FCC[^70], con lʼavvertenza per il consumatore della necessità dellʼassunzione a ogni pasto contenente lattosio. | I consumatori devono essere inoltre avvertiti che la tolleranza al lattosio è variabile e che è opportuno chiedere consiglio circa il ruolo di tale sostanza nella propria dieta. |
+| Lattasi | La lattasi migliora la digestione del lattosio nei soggetti che maldigeriscono il lattosio. | Questa indicazione può essere impiegata solo per gli integratori alimentari con una dose minima di 4500 unità di FCC[^73], con lʼavvertenza per il consumatore della necessità dellʼassunzione a ogni pasto contenente lattosio. | I consumatori devono essere inoltre avvertiti che la tolleranza al lattosio è variabile e che è opportuno chiedere consiglio circa il ruolo di tale sostanza nella propria dieta. |
 | Lattitolo | Il lattitolo contribuisce alle normali funzioni intestinali grazie a un aumento della frequenza di evacuazione. | Questa indicazione può essere impiegata solo per integratori alimentari che contengono 10 g di lattitolo in una singola porzione giornaliera quantificata. L’indicazione va accompagnata dall’informazione al consumatore che lʼeffetto benefico si ottiene con lʼassunzione di 10 g di lattitolo in un’unica dose giornaliera. | L’indicazione non va utilizzata per alimenti destinati a bambini. |
 | Lattulosio | Il lattulosio contribuisce allʼaccelerazione del transito intestinale. | Questa indicazione può essere impiegata solo per un alimento che contiene 10 g di lattulosio in una singola porzione quantificata. L’indicazione va accompagnata dall’informazione al consumatore che l’effetto benefico si ottiene con una dose di 10 g di lattulosio al giorno. |  |
 | Magnesio | Il magnesio contribuisce alla riduzione della stanchezza e dellʼaffaticamento. | Questa indicazione può essere impiegata solo per una derrata alimentare che è almeno una fonte di magnesio secondo l’allegato 13 numero 28 della presente ordinanza. |  |
@@ -1669,9 +1675,9 @@ Allegato 14
 | Soluzioni di carboidrati | Le soluzioni di carboidrati contribuiscono al miglioramento delle prestazioni fisiche durante un esercizio fisico intenso e prolungato negli adulti allenati. | L’indicazione può essere impiegata solo per le soluzioni di carboidrati che, secondo le istruzioni per l’uso, forniscono tra 30 g e 90 g di carboidrati all’ora, quando i carboidrati in questione sono glucosio, saccarosio, fruttosio o maltodestrine e sono soddisfatte le seguenti condizioni:a) il fruttosio (derivato da fruttosio o da saccarosio) non può rappresentare più di un terzo dei carboidrati totali; b) il glucosio (derivato da glucosio, da saccarosio o da maltodestrine) non può superare 60 g/h. Il consumatore va informato del fatto che solo gli adulti allenati che svolgono un esercizio fisico intenso (almeno il 65 % del VO<sub>2max</sub>) e prolungato (almeno 60 minuti) ottengono l’effetto benefico. | L’indicazione può essere impiegata solo per gli alimenti per sportivi destinati ad adulti allenati che svolgono un esercizio fisico intenso e prolungato**.** |
 | Soluzioni di carboidrati-elettroliti | Le soluzioni di carboidrati-elettroliti aumentano lʼassorbimento di acqua durante lʼesercizio fisico. | Per poter recare lʼindicazione, le soluzioni di carboidrati-elettroliti devono contenere 80–350 kcal/L da carboidrati e almeno il 75 per cento dellʼenergia deve essere fornito da carboidrati capaci di indurre unʼelevata risposta glicemica, quali glucosio, polimeri di glucosio e saccarosio. Inoltre le bevande devono contenere tra 20 mmol/l/L (460 mg/L) e 50 mmol/l/L (1150 mg/L) di sodio e devono avere unʼosmolarità compresa tra 200 e 330 mOsm/kg di acqua. |  |
 | Soluzioni dicarboidrati-elettroliti | Le soluzioni di carboidrati-elettroliti contribuiscono al mantenimento di prestazioni di resistenza durante lʼesercizio fisico prolungato. | Per poter recare lʼindicazione, le soluzioni di carboidrati-elettroliti devono contenere 80–350 kcal/L da carboidrati e almeno il 75 per cento dellʼenergia deve essere fornito da carboidrati capaci di indurre unʼelevata risposta glicemica, quali glucosio, polimeri di glucosio e saccarosio. Inoltre le bevande devono contenere tra 20 mmol/l/L (460 mg/L) e 50 mmol/l/L (1150 mg/L) di sodio e devono avere unʼosmolarità compresa tra 200 e 330 mOsm/kg di acqua. |  |
-| Sostituti dello zucchero, ossia edulcoranti intensi; xilitolo, sorbitolo, mannitolo, maltitolo, lactitolo, isomalto, eritritolo, sucralosio e polidestrosio oppure D‑tagatosio e isomaltulosio | L’assunzione di alimenti/bevande contenenti X (nome del sostituto dello zucchero oppure di altre sorte di zucchero D‑tagatosio o isomaltulosio) anziché zucchero[^71] induce un minore aumento del glucosio ematico dopo la loro assunzione rispetto agli alimenti/bevande contenenti zucchero. | Lʼindicazione è consentita solo se gli zuccheri sono sostituiti nelle derrate alimentari o nelle bevande con sostituti dello zucchero, ossia edulcoranti intensi, xilitolo, sorbitolo, mannitolo, maltitolo, lactitolo, isomalto, eritritolo, sucralosio o polidestrosio, o una loro combinazione, in modo tale che il contenuto di zuccheri in tali derrate alimentari o bevande sia ridotto almeno nella misura specificata nellʼallegato 13 numero 32 della presente ordinanza. Nel caso del D-tagatosio e dellʼisomaltulosio, essi devono sostituire quantità equivalenti di altri zuccheri nella stessa proporzione specificata nellʼallegato 13 numero 32 della presente ordinanza. |  |
-| Sostituti dello zucchero, ossia edulcoranti intensi; xilitolo, sorbitolo, mannitolo, maltitolo, lactitolo, isomalto, eritritolo, sucralosio e polidestrosio; D-tagatosio e isomaltulosio | Lʼassunzione di alimenti/bevande contenenti X (nome del sostituto dello zucchero oppure di altre sorte di zucchero D-tagatosio o isomaltulosio) anziché zucchero[^72] contribuisce al mantenimento della mineralizzazione dei denti. | Lʼindicazione è consentita solo se gli zuccheri sono sostituiti nelle derrate alimentari o nelle bevande che riducono il pH della placca a un valore inferiore a 5,7 con sostituti dello zucchero, ossia edulcoranti intensi, xilitolo, sorbitolo, mannitolo, maltitolo, lactitolo, isomalto, eritritolo, D-tagatosio, isomaltulosio, sucralosio o polidestrosio, o una loro combinazione, in quantità tali che il consumo di tali derrate alimentari o bevande non riduca il pH della placca a un valore inferiore a 5,7 nel corso dellʼassunzione e fino a 30 minuti dopo tale assunzione. |  |
-| Sostituto di un pasto per il controllo del peso | La sostituzione di un pasto giornaliero principale di una dieta ipocalorica con un sostituto di un pasto contribuisce al mantenimento del peso dopo la perdita di peso. | Questa indicazione può essere impiegata solo se la derrata alimentare soddisfa i requisiti di cui agli articoli 3 e 35*d* ODPPE[^73]. | Per poter utilizzare l’indicazione sulla salute è indispensabile informare i consumatori sull’importanza di mantenere giornalmente un adeguato apporto di liquidi e sul fatto che i prodotti sono utili per l’uso previsto soltanto nell’ambito di una dieta ipocalorica che deve necessariamente comprendere altri alimenti. Per poter ottenere l’effetto indicato, è necessario sostituire ogni giorno un pasto principale con un sostituto di un pasto. |
+| Sostituti dello zucchero, ossia edulcoranti intensi; xilitolo, sorbitolo, mannitolo, maltitolo, lactitolo, isomalto, eritritolo, sucralosio e polidestrosio oppure D‑tagatosio e isomaltulosio | L’assunzione di alimenti/bevande contenenti X (nome del sostituto dello zucchero oppure di altre sorte di zucchero D‑tagatosio o isomaltulosio) anziché zucchero[^74] induce un minore aumento del glucosio ematico dopo la loro assunzione rispetto agli alimenti/bevande contenenti zucchero. | Lʼindicazione è consentita solo se gli zuccheri sono sostituiti nelle derrate alimentari o nelle bevande con sostituti dello zucchero, ossia edulcoranti intensi, xilitolo, sorbitolo, mannitolo, maltitolo, lactitolo, isomalto, eritritolo, sucralosio o polidestrosio, o una loro combinazione, in modo tale che il contenuto di zuccheri in tali derrate alimentari o bevande sia ridotto almeno nella misura specificata nellʼallegato 13 numero 32 della presente ordinanza. Nel caso del D-tagatosio e dellʼisomaltulosio, essi devono sostituire quantità equivalenti di altri zuccheri nella stessa proporzione specificata nellʼallegato 13 numero 32 della presente ordinanza. |  |
+| Sostituti dello zucchero, ossia edulcoranti intensi; xilitolo, sorbitolo, mannitolo, maltitolo, lactitolo, isomalto, eritritolo, sucralosio e polidestrosio; D-tagatosio e isomaltulosio | Lʼassunzione di alimenti/bevande contenenti X (nome del sostituto dello zucchero oppure di altre sorte di zucchero D-tagatosio o isomaltulosio) anziché zucchero[^75] contribuisce al mantenimento della mineralizzazione dei denti. | Lʼindicazione è consentita solo se gli zuccheri sono sostituiti nelle derrate alimentari o nelle bevande che riducono il pH della placca a un valore inferiore a 5,7 con sostituti dello zucchero, ossia edulcoranti intensi, xilitolo, sorbitolo, mannitolo, maltitolo, lactitolo, isomalto, eritritolo, D-tagatosio, isomaltulosio, sucralosio o polidestrosio, o una loro combinazione, in quantità tali che il consumo di tali derrate alimentari o bevande non riduca il pH della placca a un valore inferiore a 5,7 nel corso dellʼassunzione e fino a 30 minuti dopo tale assunzione. |  |
+| Sostituto di un pasto per il controllo del peso | La sostituzione di un pasto giornaliero principale di una dieta ipocalorica con un sostituto di un pasto contribuisce al mantenimento del peso dopo la perdita di peso. | Questa indicazione può essere impiegata solo se la derrata alimentare soddisfa i requisiti di cui agli articoli 3 e 35*d* ODPPE[^76]. | Per poter utilizzare l’indicazione sulla salute è indispensabile informare i consumatori sull’importanza di mantenere giornalmente un adeguato apporto di liquidi e sul fatto che i prodotti sono utili per l’uso previsto soltanto nell’ambito di una dieta ipocalorica che deve necessariamente comprendere altri alimenti. Per poter ottenere l’effetto indicato, è necessario sostituire ogni giorno un pasto principale con un sostituto di un pasto. |
 | Sostituto di un pasto per il controllo del peso | La sostituzione di due pasti giornalieri principali di una dieta ipocalorica con sostituti di un pasto contribuisce alla perdita di peso. | Questa indicazione può essere impiegata solo se la derrata alimentare soddisfa i requisiti di cui agli articoli 3 e 35*d* ODPPE. | Per poter utilizzare l’indicazione sulla salute è indispensabile informare i consumatori sull’importanza di mantenere giornalmente un adeguato apporto di liquidi e sul fatto che i prodotti sono utili per l’uso previsto soltanto nell’ambito di una dieta ipocalorica che deve necessariamente comprendere altri alimenti. Per poter ottenere l’effetto indicato, è necessario sostituire ogni giorno due pasti principali con sostituti di un pasto. |
 | Steroli e stanoli vegetali | Gli steroli e gli stanoli vegetali contribuiscono al mantenimento di livelli normali di colesterolo nel sangue. | Lʼindicazione deve essere accompagnata dallʼinformazione al consumatore che lʼeffetto benefico si ottiene con lʼassunzione giornaliera di almeno 0,8 g di steroli o stanoli vegetali. |  |
 | Steroli vegetali: <br>steroli estratti da piante, liberi o esterificati con acidi grassi alimentari. | È stato dimostrato che gli steroli vegetali abbassano/riducono il colesterolo nel sangue. Lʼipercolesterolemia costituisce un fattore di rischio per lo sviluppo di cardiopatie coronariche | Il consumatore deve essere informato che lʼeffetto benefico si ottiene con lʼassunzione quotidiana di almeno 1,5–3 g di steroli vegetali. È possibile fare riferimento allʼentità dellʼeffetto solo per derrate alimentari delle categorie seguenti: grassi da spalmare, prodotti di tipo latte, maionese e salse per insalata. Quando si fa riferimento allʼentità dellʼeffetto, al consumatore devono essere comunicati lʼintero intervallo «da 7 a 10 %» per derrate alimentari che assicurano unʼassunzione giornaliera di 1,5–2,4 g di steroli vegetali oppure lʼintero intervallo «da 10 a 12,5 %» per derrate alimentari che assicurano unʼassunzione giornaliera di 2,5–3 g di steroli vegetali, e il tempo necessario a ottenere lʼeffetto «in 2–3 settimane». |  |
@@ -1797,73 +1803,76 @@ nome e indirizzo del destinatario:
 [^1]: RS 817.02
 [^2]: Nuovo testo giusta la cifra I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2337).
 [^3]: Nuovo testo giusta la cifra I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2024 7).
-[^4]: Nuovo testo giusta la cifra I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2337).
-[^5]: RS 817.022.51
-[^6]: Nuovo testo giusta la cifra I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2337).
-[^7]: RS 916.51
-[^8]: Introdotta dalla cifra I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2337).
-[^9]: RS 941.204
-[^10]: Nuovo testo giusta la cifra I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2337).
-[^11]: RS 817.022.108
+[^4]: Introdotta dalla cifra I dell’O del DFI del 28 mag. 2025, in vigore dal 1° lug. 2025 (RU 2025 371).
+[^5]: Nuovo testo giusta la cifra I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2337).
+[^6]: RS 817.022.51
+[^7]: Nuovo testo giusta la cifra I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2337).
+[^8]: RS 916.51
+[^9]: Introdotta dalla cifra I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2337).
+[^10]: RS 941.204
+[^11]: Introdotta dalla cifra I dell’O del DFI del 28 mag. 2025, in vigore dal 1° lug. 2025 (RU 2025 371).
 [^12]: Nuovo testo giusta la cifra I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2337).
-[^13]: Nuovo testo giusta la cifra I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2337).
-[^14]: Correzione del 19 nov. 2019 (RU 2019 3683).
-[^15]: Introdotta dalla cifra I dell’O del DFI del 27 mag. 2020 (RU 2020 2337). Nuovo testo giusta la cifra I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2024 7).
-[^16]: Introdotta dalla cifra I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2337).
-[^17]: RS 910.12
-[^18]: RS 232.112.2
-[^19]: RS 817.022.108
-[^20]: RS 916.140
-[^21]: RS 817.022.12
-[^22]: Introdotto dalla cifra I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2337).
-[^23]: RS 817.022.31
+[^13]: RS 817.022.108
+[^14]: Nuovo testo giusta la cifra I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2337).
+[^15]: Nuovo testo giusta la cifra I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2337).
+[^16]: Correzione del 19 nov. 2019 (RU 2019 3683).
+[^17]: Introdotta dalla cifra I dell’O del DFI del 27 mag. 2020 (RU 2020 2337). Nuovo testo giusta la cifra I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2024 7).
+[^18]: Introdotta dalla cifra I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2337).
+[^19]: RS 910.12
+[^20]: RS 232.112.2
+[^21]: RS 817.022.108
+[^22]: RS 916.140
+[^23]: RS 817.022.12
 [^24]: Introdotto dalla cifra I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2337).
-[^25]: Nuovo testo giusta la cifra I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2024 7).
-[^26]: Nuovo testo giusta la cifra I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2024 7).
-[^27]: Introdotto dalla cifra I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2024 7).
-[^28]: Nuovo testo giusta la cifra I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2337).
+[^25]: RS 817.022.31
+[^26]: Introdotto dalla cifra I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2337).
+[^27]: Nuovo testo giusta la cifra I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2024 7).
+[^28]: Nuovo testo giusta la cifra I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2024 7).
 [^29]: Introdotto dalla cifra I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2024 7).
-[^30]: Regolamento (UE) n. 1379/2013 del Parlamento europeo e del Consiglio, dell’11 dicembre 2013, relativo all’organizzazione comune dei mercati nel settore dei prodotti della pesca e dell’acquacoltura, recante modifica ai regolamenti (CE) n. 1184/2006 e (CE) n. 1224/2009 del Consiglio e che abroga il regolamento (CE) n. 104/2000 del Consiglio, GU L 354 del 28.12.2013, pag. 1; modificato da ultimo dal regolamento (UE) 2020/560, GU L 130 del 20.4.2020, pag. 11.
-[^31]: Nuovo testo giusta la cifra I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2024 7).
-[^32]: La tariffa d’uso è consultabile o ottenibile gratuitamente presso la Direzione generale delle dogane, Monbijoustrasse 40, 3003 Berna.
-[^33]: Nuovo testo giusta la cifra I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2337).
-[^34]: Introdotto dalla cifra I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2024 7).
-[^35]: RS 817.022.108
-[^36]: Nuovo testo giusta la cifra I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2024 7).
-[^37]: Nuovo testo giusta la cifra I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2024 7).
-[^38]: RS 941.210
-[^39]: Nuovo testo giusta la cifra I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2337).
-[^40]: Nuovo testo giusta la cifra I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2024 7).
-[^41]: RS 817.022.104
+[^30]: Nuovo testo giusta la cifra I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2337).
+[^31]: Introdotto dalla cifra I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2024 7).
+[^32]: Regolamento (UE) n. 1379/2013 del Parlamento europeo e del Consiglio, dell’11 dicembre 2013, relativo all’organizzazione comune dei mercati nel settore dei prodotti della pesca e dell’acquacoltura, recante modifica ai regolamenti (CE) n. 1184/2006 e (CE) n. 1224/2009 del Consiglio e che abroga il regolamento (CE) n. 104/2000 del Consiglio, GU L 354 del 28.12.2013, pag. 1; modificato da ultimo dal regolamento (UE) 2020/560, GU L 130 del 20.4.2020, pag. 11.
+[^33]: Nuovo testo giusta la cifra I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2024 7).
+[^34]: La tariffa d’uso è consultabile o ottenibile gratuitamente presso la Direzione generale delle dogane, Monbijoustrasse 40, 3003 Berna.
+[^35]: Nuovo testo giusta la cifra I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2337).
+[^36]: Introdotto dalla cifra I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2024 7).
+[^37]: RS 817.022.108
+[^38]: Nuovo testo giusta la cifra I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2024 7).
+[^39]: Nuovo testo giusta la cifra I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2024 7).
+[^40]: RS 941.210
+[^41]: Nuovo testo giusta la cifra I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2337).
 [^42]: Nuovo testo giusta la cifra I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2024 7).
-[^43]: Nuovo testo giusta la cifra I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2024 7).
+[^43]: RS 817.022.104
 [^44]: Nuovo testo giusta la cifra I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2024 7).
 [^45]: Nuovo testo giusta la cifra I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2024 7).
 [^46]: Nuovo testo giusta la cifra I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2024 7).
-[^47]: RS 817.190.1
-[^48]: Regolamento (UE) n. 1308/2013 del Parlamento europeo e del Consiglio, del 17 dicembre 2013, recante organizzazione comune dei mercati dei prodotti agricoli e che abroga i regolamenti (CEE) n. 922/72, (CEE) n. 234/79, (CE) n. 1037/2001 e (CE) n. 1234/2007 del Consiglio, GU L 347 del 20.12.2013, pag. 671, modificato da ultimo dal regolamento (UE) n. 2016/1614, GU L 242 del 9.9.2016, pag. 15.
-[^49]: Regolamento (CE) n. 853/2004 del Parlamento europeo e del Consiglio, del 29 aprile 2004, che stabilisce norme specifiche in materia di igiene per gli alimenti di origine animale, GU L 139 del 30.04.2004, pag. 55, modificato da ultimo dal regolamento (UE) n. 2016/355, GU L 67 del 12.03.2016, pag. 22.
-[^50]: RS 817.022.31
-[^51]: Nuovo testo giusta la cifra I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2337).
-[^52]: Introdotto dalla cifra I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2337).
-[^53]: Introdotto dalla cifra I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2024 7).
-[^54]: RS 817.022.12
-[^55]: Regolamento (UE) n. 1924/2006 del Parlamento europeo e del Consiglio, del 20 dicembre 2006, relativo alle indicazioni nutrizionali e sulla salute fornite sui prodotti alimentari, GU L 404 del 30.12.2006, pag. 9; modificato da ultimo dal regolamento (UE) n. 1047/2012, GU L 310 del 9.11.2012, pag. 36.
-[^56]: [RU 2005 6159; 2006 733, 4981; 2008 1029, 6045; 2009 2025; 2010 975, 4649; 2011 6255; 2012 6811; 2013 5031]
-[^57]: Introdotto dalla cifra I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2337).
-[^58]: Introdotto dalla cifra I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2024 7).
-[^59]: Regolamento (CE) n. 1333/2008 del Parlamento europeo e del Consiglio, del 16 dicembre 2008, relativo agli additivi alimentari, GU L 354 del 31.12.2008, pag. 16; modificato da ultimo dal regolamento (UE) 2019/1676, GU L 257 dellʼ8.10.2019, pag. 11.
-[^60]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° mag. 2017.
-[^61]: FAO = Food and Agriculture Organisation of the United Nations (Organizzazione per l’alimentazione e l’agricoltura delle Nazioni Unite)
-[^62]: L’indicazione della denominazione singola o del numero E non è necessaria.
-[^63]: Soltanto per i formaggi fusi o i prodotti a base di formaggio fuso.
-[^64]: RS 817.022.41
-[^65]: RS 817.022.12
-[^66]: RS 817.022.17
-[^67]: RS 817.022.11
-[^68]: Il carico massimale di ripetizione è il peso massimo o la forza massima che un individuo può esercitare in un singolo sollevamento.
-[^69]: Il carico massimale di ripetizione è il peso massimo o la forza massima che un individuo può esercitare in un singolo sollevamento.
-[^70]: FCC = Food Chemicals Codex
-[^71]: Nel caso del D-tagatosio e dell’isomaltulosio si legga qui «altre sorte di zuccheri» anziché «zucchero».
-[^72]: Nel caso del D-tagatosio e dell’isomaltulosio si legga qui «altre sorte di zuccheri» anziché «zucchero».
-[^73]: RS 817.022.104
+[^47]: Nuovo testo giusta la cifra I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2024 7).
+[^48]: Nuovo testo giusta la cifra I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2024 7).
+[^49]: RS 817.190.1
+[^50]: Regolamento (UE) n. 1308/2013 del Parlamento europeo e del Consiglio, del 17 dicembre 2013, recante organizzazione comune dei mercati dei prodotti agricoli e che abroga i regolamenti (CEE) n. 922/72, (CEE) n. 234/79, (CE) n. 1037/2001 e (CE) n. 1234/2007 del Consiglio, GU L 347 del 20.12.2013, pag. 671, modificato da ultimo dal regolamento (UE) n. 2016/1614, GU L 242 del 9.9.2016, pag. 15.
+[^51]: Regolamento (CE) n. 853/2004 del Parlamento europeo e del Consiglio, del 29 aprile 2004, che stabilisce norme specifiche in materia di igiene per gli alimenti di origine animale, GU L 139 del 30.04.2004, pag. 55, modificato da ultimo dal regolamento (UE) n. 2016/355, GU L 67 del 12.03.2016, pag. 22.
+[^52]: RS 817.022.31
+[^53]: Nuovo testo giusta la cifra I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2337).
+[^54]: Introdotto dalla cifra I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2337).
+[^55]: Introdotto dalla cifra I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2024 7).
+[^56]: RS 817.022.12
+[^57]: Regolamento (UE) n. 1924/2006 del Parlamento europeo e del Consiglio, del 20 dicembre 2006, relativo alle indicazioni nutrizionali e sulla salute fornite sui prodotti alimentari, GU L 404 del 30.12.2006, pag. 9; modificato da ultimo dal regolamento (UE) n. 1047/2012, GU L 310 del 9.11.2012, pag. 36.
+[^58]: [RU 2005 6159; 2006 733, 4981; 2008 1029, 6045; 2009 2025; 2010 975, 4649; 2011 6255; 2012 6811; 2013 5031]
+[^59]: Introdotto dalla cifra I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2337).
+[^60]: Introdotto dalla cifra I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2024 7).
+[^61]: Introdotto dalla cifra I dell’O del DFI del 28 mag. 2025, in vigore dal 1° lug. 2025 (RU 2025 371).
+[^62]: Regolamento (CE) n. 1333/2008 del Parlamento europeo e del Consiglio, del 16 dicembre 2008, relativo agli additivi alimentari, GU L 354 del 31.12.2008, pag. 16; modificato da ultimo dal regolamento (UE) 2019/1676, GU L 257 dellʼ8.10.2019, pag. 11.
+[^63]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° mag. 2017.
+[^64]: FAO = Food and Agriculture Organisation of the United Nations (Organizzazione per l’alimentazione e l’agricoltura delle Nazioni Unite)
+[^65]: L’indicazione della denominazione singola o del numero E non è necessaria.
+[^66]: Soltanto per i formaggi fusi o i prodotti a base di formaggio fuso.
+[^67]: RS 817.022.41
+[^68]: RS 817.022.12
+[^69]: RS 817.022.17
+[^70]: RS 817.022.11
+[^71]: Il carico massimale di ripetizione è il peso massimo o la forza massima che un individuo può esercitare in un singolo sollevamento.
+[^72]: Il carico massimale di ripetizione è il peso massimo o la forza massima che un individuo può esercitare in un singolo sollevamento.
+[^73]: FCC = Food Chemicals Codex
+[^74]: Nel caso del D-tagatosio e dell’isomaltulosio si legga qui «altre sorte di zuccheri» anziché «zucchero».
+[^75]: Nel caso del D-tagatosio e dell’isomaltulosio si legga qui «altre sorte di zuccheri» anziché «zucchero».
+[^76]: RS 817.022.104
