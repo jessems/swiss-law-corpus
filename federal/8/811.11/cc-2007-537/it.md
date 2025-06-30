@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/537"
 title: "Legge federale del 23 giugno 2006 sulle professioni mediche universitarie (Legge sulle professioni mediche, LPMed)"
 short: "LPMed"
 lang: "it"
-version: "2024-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/537/20240701/it/xml/fedlex-data-admin-ch-eli-cc-2007-537-20240701-it-xml-2.xml"
+version: "2025-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/537/20250701/it/xml/fedlex-data-admin-ch-eli-cc-2007-537-20250701-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sulle professioni mediche universitarie
 
 (Legge sulle professioni mediche, LPMed)
 
-del 23 giugno 2006 (Stato 1° luglio 2024)
+del 23 giugno 2006 (Stato 1° luglio 2025)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -40,7 +40,7 @@ A tale scopo, la presente legge definisce:
 - b. le condizioni per l’ottenimento di un diploma federale e di un titolo federale di perfezionamento per le professioni mediche universitarie;
 - c. l’accreditamento periodico dei cicli di studio e di perfezionamento;
 - d. le condizioni per il riconoscimento di diplomi e titoli di perfezionamento esteri;
-- e.[^4] le norme relative all’esercizio delle professioni mediche universitarie ...[^5] sotto la propria responsabilità professionale;
+- e.[^4] le norme relative all’esercizio delle professioni mediche universitarie …[^5] sotto la propria responsabilità professionale;
 - f. le condizioni che il registro dei titolari di diplomi e di titoli di perfezionamento (registro) deve adempiere.
 
 ###### Art. 2 Professioni mediche universitarie
@@ -294,7 +294,7 @@ L’organizzazione responsabile di un ciclo di perfezionamento accreditato rilas
 
 <sup>3</sup> Il riconoscimento dei titoli di perfezionamento esteri è di competenza della Commissione delle professioni mediche.
 
-<sup>4</sup> ...[^31]
+<sup>4</sup> …[^31]
 
 # Capitolo 5: Accreditamento di cicli di formazione e di perfezionamento e riconoscimento di cicli di studio esteri
 
@@ -405,7 +405,7 @@ Su richiesta, le organizzazioni responsabili del perfezionamento forniscono grat
 
 ## Sezione 3a: Finanziamento dell’accreditamento[^46]
 
-###### Art. 32 ...[^47]
+###### Art. 32 …[^47]
 
 <sup>1</sup> Le spese di accreditamento dei cicli di studio sono finanziate conformemente all’articolo 35 LPSU[^48].[^49]
 
@@ -434,7 +434,7 @@ Chi esercita una professione medica universitaria deve:
 
 <sup>2</sup>
 
-Chi desidera esercitare una professione medica universitaria ...[^51] sotto vigilanza professionale e non è titolare di un diploma federale o di un diploma estero riconosciuto secondo la presente legge deve:
+Chi desidera esercitare una professione medica universitaria …[^51] sotto vigilanza professionale e non è titolare di un diploma federale o di un diploma estero riconosciuto secondo la presente legge deve:
 
 - a. essere titolare di un diploma che lo autorizza a esercitare, nello Stato che ha rilasciato tale diploma, una professione medica universitaria sotto vigilanza professionale ai sensi della presente legge;
 - b. richiedere alla Commissione delle professioni mediche l’iscrizione nel registro.
@@ -452,7 +452,7 @@ Il datore di lavoro è incaricato di verificare che la persona che esercita una 
 
 <sup>1</sup> L’esercizio di una professione medica universitaria sotto la propria responsabilità professionale è subordinato all’ottenimento di un’autorizzazione del Cantone sul cui territorio è esercitata.
 
-<sup>2</sup> ...[^53]
+<sup>2</sup> …[^53]
 
 ###### Art. 35 Obbligo di annunciarsi
 
@@ -460,7 +460,7 @@ Il datore di lavoro è incaricato di verificare che la persona che esercita una 
 
 <sup>2</sup> I titolari di un’autorizzazione cantonale possono esercitare in un altro Cantone la propria professione medica, e sotto la propria responsabilità professionale, durante un periodo non superiore a 90 giorni per anno civile, senza essere tenuti a chiedere un’autorizzazione di tale Cantone.[^59] Le restrizioni e gli oneri legati alla loro autorizzazione si applicano pure a tale attività. Queste persone devono annunciarsi presso l’autorità cantonale competente. Quest’ultima iscrive l’annuncio nel registro.[^60]
 
-<sup>3</sup> ...[^61]
+<sup>3</sup> …[^61]
 
 ###### Art. 36 Condizioni d’autorizzazione
 
@@ -619,7 +619,7 @@ La Commissione delle professioni mediche ha le seguenti attribuzioni e competenz
 
 <sup>4</sup> Il registro deve inoltre contenere in particolare le informazioni di cui i Cantoni e gli organi federali abbisognano per l’esecuzione della legge federale del 18 marzo 1994[^87] sull’assicurazione malattie.
 
-<sup>4bis</sup> ...[^88]
+<sup>4bis</sup> …[^88]
 
 <sup>5</sup> Il Consiglio federale emana disposizioni dettagliate sui dati personali contenuti nel registro e sulle relative modalità di trattamento.
 
@@ -734,11 +734,15 @@ Al Consiglio federale compete la vigilanza sull’esecuzione della presente legg
 
 Il Consiglio federale emana le prescrizioni esecutive.
 
+###### Art. 60a[^98] Trattati internazionali
+
+Nel campo d’applicazione della presente legge il Consiglio federale può concludere trattati internazionali sul riconoscimento di diplomi e titoli di perfezionamento esteri.
+
 ## Sezione 2: Diritto previgente, abrogazione
 
 ###### Art. 61
 
-La legge federale del 19 dicembre 1877[^98] sulla libera circolazione del personale medico è abrogata.
+La legge federale del 19 dicembre 1877[^99] sulla libera circolazione del personale medico è abrogata.
 
 ## Sezione 3: Disposizioni transitorie
 
@@ -770,15 +774,15 @@ La legge federale del 19 dicembre 1877[^98] sulla libera circolazione del person
 
 ###### Art. 65 Titoli federali di perfezionamento
 
-<sup>1</sup> I titolari di un diploma federale in medicina che il 1° giugno 2002 erano in possesso di un’autorizzazione cantonale al libero esercizio della professione rimangono autorizzati a esercitare la professione sotto la propria responsabilità professionale su tutto il territorio svizzero senza alcun titolo federale di perfezionamento. Coloro che prima di tale data non avevano ottenuto un titolo di perfezionamento ricevono un titolo corrispondente al loro perfezionamento pratico e teorico.[^99]
+<sup>1</sup> I titolari di un diploma federale in medicina che il 1° giugno 2002 erano in possesso di un’autorizzazione cantonale al libero esercizio della professione rimangono autorizzati a esercitare la professione sotto la propria responsabilità professionale su tutto il territorio svizzero senza alcun titolo federale di perfezionamento. Coloro che prima di tale data non avevano ottenuto un titolo di perfezionamento ricevono un titolo corrispondente al loro perfezionamento pratico e teorico.[^100]
 
-<sup>1bis</sup> I titolari di un diploma federale di farmacista che prima dell’entrata in vigore della modifica del 20 marzo 2015 erano in possesso di un’autorizzazione cantonale al libero esercizio della professione rimangono autorizzati a esercitare la professione sotto la propria responsabilità professionale su tutto il territorio svizzero senza alcun titolo federale di perfezionamento. Coloro che prima dell’entrata in vigore della presente legge non avevano ottenuto un titolo di perfezionamento ricevono un titolo corrispondente al loro perfezionamento pratico e teorico.[^100]
+<sup>1bis</sup> I titolari di un diploma federale di farmacista che prima dell’entrata in vigore della modifica del 20 marzo 2015 erano in possesso di un’autorizzazione cantonale al libero esercizio della professione rimangono autorizzati a esercitare la professione sotto la propria responsabilità professionale su tutto il territorio svizzero senza alcun titolo federale di perfezionamento. Coloro che prima dell’entrata in vigore della presente legge non avevano ottenuto un titolo di perfezionamento ricevono un titolo corrispondente al loro perfezionamento pratico e teorico.[^101]
 
 <sup>2</sup> Il Consiglio federale disciplina i particolari.
 
 ###### Art. 66 Chiropratici
 
-<sup>1</sup> Le persone che, al momento dell’entrata in vigore della presente legge, sono in possesso di un’autorizzazione cantonale all’esercizio della professione di chiropratico sotto la propria responsabilità professionale rimangono autorizzate a esercitare la professione sotto la propria responsabilità professionale su tutto il territorio svizzero senza titolo federale di perfezionamento o diploma federale.[^101]
+<sup>1</sup> Le persone che, al momento dell’entrata in vigore della presente legge, sono in possesso di un’autorizzazione cantonale all’esercizio della professione di chiropratico sotto la propria responsabilità professionale rimangono autorizzate a esercitare la professione sotto la propria responsabilità professionale su tutto il territorio svizzero senza titolo federale di perfezionamento o diploma federale.[^102]
 
 <sup>2</sup> Qualora faccia uso della competenza attribuitagli nell’articolo 2 capoverso 2, il Consiglio federale disciplinerà anche lo statuto delle persone che hanno già esercitato la professione che entra a far parte delle professioni sottoposte alla presente legge.
 
@@ -788,7 +792,7 @@ La legge federale del 19 dicembre 1877[^98] sulla libera circolazione del person
 
 <sup>2</sup> Un divieto temporaneo o definitivo d’esercizio della professione sotto la propria responsabilità professionale in ragione di una violazione degli obblighi professionali di cui all’articolo 40 lettera a verificatasi prima dell’entrata in vigore della presente legge può essere pronunciato se motivi di tutela della salute pubblica lo richiedono assolutamente.
 
-###### Art. 67a[^102] Disposizioni transitorie della modifica del 20 marzo 2015
+###### Art. 67a[^103] Disposizioni transitorie della modifica del 20 marzo 2015
 
 <sup>1</sup> Le persone che prima dell’entrata in vigore della presente modifica esercitavano la loro professione sotto la propria responsabilità professionale, non erano indipendenti ai sensi del diritto previgente e che, secondo il diritto cantonale, non necessitavano di un’autorizzazione per l’esercizio di tale professione, possono continuare a esercitare la loro professione senza autorizzazione ai sensi della presente legge per al massimo cinque anni dall’entrata in vigore della presente modifica.
 
@@ -796,13 +800,13 @@ La legge federale del 19 dicembre 1877[^98] sulla libera circolazione del person
 
 <sup>3</sup> Le persone che all’entrata in vigore della presente modifica esercitano una professione medica universitaria devono chiedere di fare iscrivere nel registro le loro conoscenze linguistiche entro due anni dall’entrata in vigore della presente modifica.
 
-###### Art. 67b[^103] Disposizioni transitorie della modifica del 30 settembre 2016
+###### Art. 67b[^104] Disposizioni transitorie della modifica del 30 settembre 2016
 
 <sup>1</sup> Le autorizzazioni all’esercizio della professione sotto la propria responsabilità professionale alle dipendenze di Cantoni o Comuni, rilasciate secondo il diritto cantonale prima dell’entrata in vigore della presente modifica, conservano la loro validità nel relativo Cantone.
 
 <sup>2</sup> Chi, prima dell’entrata in vigore della presente modifica, esercitava la sua attività sotto la propria responsabilità professionale alle dipendenze di Cantoni o Comuni e, secondo il diritto cantonale, non necessitava di un’autorizzazione per l’esercizio di tale professione, deve disporre di un’autorizzazione secondo la presente legge entro cinque anni dall’entrata in vigore della presente modifica.
 
-<sup>3</sup> Gli articoli 54*a* e 54*b* sono applicabili per quattro anni a contare dall’entrata in vigore della presente modifica. Sono applicabili alle domande accettate durante la loro validità.[^104]
+<sup>3</sup> Gli articoli 54*a* e 54*b* sono applicabili per quattro anni a contare dall’entrata in vigore della presente modifica. Sono applicabili alle domande accettate durante la loro validità.[^105]
 
 ## Sezione 4: Referendum ed entrata in vigore
 
@@ -812,110 +816,111 @@ La legge federale del 19 dicembre 1877[^98] sulla libera circolazione del person
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore:[^105] 1° settembre 2007<br>Gli articoli 35 e 51–54 entrano in vigore il 1° settembre 2008
+Data dell’entrata in vigore:[^106] 1° settembre 2007<br>Gli articoli 35 e 51–54 entrano in vigore il 1° settembre 2008
 
 [^1]: RS 101
-[^2]: Nuovo testo giusta il n. I della L del 20 mar. 2015, in vigore dal 1° gen. 2018 (RU 2015 5081, 2017 2703; FF 2013 5363).
+[^2]: Nuovo testo giusta la cifra I della L del 20 mar. 2015, in vigore dal 1° gen. 2018 (RU 2015 5081, 2017 2703; FF 2013 5363).
 [^3]: FF 2005 145
-[^4]: Nuovo testo giusta il n. I della L del 20 mar. 2015, in vigore dal 1° gen. 2018 (RU 2015 5081, 2017 2703; FF 2013 5363).
+[^4]: Nuovo testo giusta la cifra I della L del 20 mar. 2015, in vigore dal 1° gen. 2018 (RU 2015 5081, 2017 2703; FF 2013 5363).
 [^5]: Espr. stralciata dall’all. n. 4 della LF del 30 set. 2016 sulle professioni sanitarie, in vigore dal 1° feb. 2020 (RU 2020 57; FF 2015 7125). Di detta mod. é tenuto conto in tutto il presente testo.
-[^6]: Nuovo testo giusta il n. I della L del 20 mar. 2015, in vigore dal 1° gen. 2018 (RU 2015 5081, 2017 2703; FF 2013 5363).
-[^7]: Nuovo testo giusta il n. I della L del 20 mar. 2015, in vigore dal 1° gen. 2016 (RU 2015 5081; FF 2013 5363).
-[^8]: Nuovo testo giusta il n. I della L del 20 mar. 2015, in vigore dal 1° gen. 2018 (RU 2015 5081, 2017 2703; FF 2013 5363).
+[^6]: Nuovo testo giusta la cifra I della L del 20 mar. 2015, in vigore dal 1° gen. 2018 (RU 2015 5081, 2017 2703; FF 2013 5363).
+[^7]: Nuovo testo giusta la cifra I della L del 20 mar. 2015, in vigore dal 1° gen. 2016 (RU 2015 5081; FF 2013 5363).
+[^8]: Nuovo testo giusta la cifra I della L del 20 mar. 2015, in vigore dal 1° gen. 2018 (RU 2015 5081, 2017 2703; FF 2013 5363).
 [^9]: Nuovo testo giusta l’all. n. 4 della LF del 30 set. 2016 sulle professioni sanitarie, in vigore dal 1° feb. 2020 (RU 2020 57; FF 2015 7125).
-[^10]: Nuovo testo giusta il n. I della L del 20 mar. 2015, in vigore dal 1° gen. 2016 (RU 2015 5081; FF 2013 5363).
-[^11]: Nuovo testo giusta il n. I della L del 20 mar. 2015, in vigore dal 1° gen. 2016 (RU 2015 5081; FF 2013 5363).
-[^12]: Nuovo testo giusta il n. I della L del 20 mar. 2015, in vigore dal 1° gen. 2016 (RU 2015 5081; FF 2013 5363).
-[^13]: Introdotta dal n. I della L del 20 mar. 2015, in vigore dal 1° gen. 2016 (RU 2015 5081; FF 2013 5363).
-[^14]: Introdotta dal n. I della L del 20 mar. 2015, in vigore dal 1° gen. 2016 (RU 2015 5081; FF 2013 5363).
-[^15]: Nuovo testo giusta il n. I della L del 20 mar. 2015, in vigore dal 1° gen. 2016 (RU 2015 5081; FF 2013 5363).
-[^16]: Nuovo testo giusta il n. I della L del 20 mar. 2015, in vigore dal 1° gen. 2016 (RU 2015 5081; FF 2013 5363).
-[^17]: Introdotta dal n. I della L del 20 mar. 2015, in vigore dal 1° gen. 2016 (RU 2015 5081; FF 2013 5363).
-[^18]: Introdotta dal n. I della L del 20 mar. 2015, in vigore dal 1° gen. 2016 (RU 2015 5081; FF 2013 5363).
-[^19]: Introdotta dal n. I della L del 20 mar. 2015, in vigore dal 1° gen. 2016 (RU 2015 5081; FF 2013 5363).
-[^20]: Introdotta dal n. I della L del 20 mar. 2015, in vigore dal 1° gen. 2016 (RU 2015 5081; FF 2013 5363).
-[^21]: Nuovo testo giusta il n. I della L del 20 mar. 2015, in vigore dal 1° gen. 2018 (RU 2015 5081, 2017 2703; FF 2013 5363).
+[^10]: Nuovo testo giusta la cifra I della L del 20 mar. 2015, in vigore dal 1° gen. 2016 (RU 2015 5081; FF 2013 5363).
+[^11]: Nuovo testo giusta la cifra I della L del 20 mar. 2015, in vigore dal 1° gen. 2016 (RU 2015 5081; FF 2013 5363).
+[^12]: Nuovo testo giusta la cifra I della L del 20 mar. 2015, in vigore dal 1° gen. 2016 (RU 2015 5081; FF 2013 5363).
+[^13]: Introdotta dalla cifra I della L del 20 mar. 2015, in vigore dal 1° gen. 2016 (RU 2015 5081; FF 2013 5363).
+[^14]: Introdotta dalla cifra I della L del 20 mar. 2015, in vigore dal 1° gen. 2016 (RU 2015 5081; FF 2013 5363).
+[^15]: Nuovo testo giusta la cifra I della L del 20 mar. 2015, in vigore dal 1° gen. 2016 (RU 2015 5081; FF 2013 5363).
+[^16]: Nuovo testo giusta la cifra I della L del 20 mar. 2015, in vigore dal 1° gen. 2016 (RU 2015 5081; FF 2013 5363).
+[^17]: Introdotta dalla cifra I della L del 20 mar. 2015, in vigore dal 1° gen. 2016 (RU 2015 5081; FF 2013 5363).
+[^18]: Introdotta dalla cifra I della L del 20 mar. 2015, in vigore dal 1° gen. 2016 (RU 2015 5081; FF 2013 5363).
+[^19]: Introdotta dalla cifra I della L del 20 mar. 2015, in vigore dal 1° gen. 2016 (RU 2015 5081;FF 2013 5363).
+[^20]: Introdotta dalla cifra I della L del 20 mar. 2015, in vigore dal 1° gen. 2016 (RU 2015 5081; FF 2013 5363).
+[^21]: Nuovo testo giusta la cifra I della L del 20 mar. 2015, in vigore dal 1° gen. 2018 (RU 2015 5081, 2017 2703; FF 2013 5363).
 [^22]: Nuova espr. giusta l’all. n. 4 della LF del 30 set. 2016 sulle professioni sanitarie, in vigore dal 1° feb. 2020 (RU 2020 57; FF 2015 7125). Di detta mod. é tenuto conto in tutto il presente testo.
-[^23]: Nuovo testo giusta l’all. n. II 6 della LF del 30 set. 2011 sulla promozione e sul coordinamento del settore universitario svizzero, in vigore dal 1° gen. 2015 (RU 2014 4103; FF 2009 3925).
-[^24]: Nuovo testo giusta il n. I della L del 20 mar. 2015, in vigore dal 1° gen. 2018 (RU 2015 5081, 2017 2703; FF 2013 5363).
-[^25]: Introdotto dal n. I della L del 20 mar. 2015, in vigore dal 1° gen. 2018 (RU 2015 5081, 2017 2703; FF 2013 5363).
-[^26]: Nuovo testo giusta il n. I della L del 20 mar. 2015, in vigore dal 1° gen. 2018 (RU 2015 5081, 2017 2703; FF 2013 5363).
-[^27]: Nuovo testo giusta il n. I della L del 20 mar. 2015, in vigore dal 1° gen. 2016 (RU 2015 5081; FF 2013 5363).
-[^28]: Introdotta dal n. I della L del 20 mar. 2015, in vigore dal 1° gen. 2016 (RU 2015 5081; FF 2013 5363).
-[^29]: Introdotto dal n. I della L del 20 mar. 2015, in vigore dal 1° gen. 2016 (RU 2015 5081; FF 2013 5363).
-[^30]: Nuovo testo giusta il n. I della L del 20 mar. 2015, in vigore dal 1° gen. 2018 (RU 2015 5081, 2017 2703; FF 2013 5363).
-[^31]: Abrogato dal n. I della L del 20 mar. 2015, con effetto dal 1° gen. 2016 (RU 2015 5081; FF 2013 5363).
+[^23]: Nuovo testo giusta l’all. cifra II n. 6 della LF del 30 set. 2011 sulla promozione e sul coordinamento del settore universitario svizzero, in vigore dal 1° gen. 2015 (RU 2014 4103; FF 2009 3925).
+[^24]: Nuovo testo giusta la cifra I della L del 20 mar. 2015, in vigore dal 1° gen. 2018 (RU 2015 5081, 2017 2703; FF 2013 5363).
+[^25]: Introdotto dalla cifra I della L del 20 mar. 2015, in vigore dal 1° gen. 2018 (RU 2015 5081, 2017 2703; FF 2013 5363).
+[^26]: Nuovo testo giusta la cifra I della L del 20 mar. 2015, in vigore dal 1° gen. 2018 (RU 2015 5081, 2017 2703; FF 2013 5363).
+[^27]: Nuovo testo giusta la cifra I della L del 20 mar. 2015, in vigore dal 1° gen. 2016 (RU 2015 5081; FF 2013 5363).
+[^28]: Introdotta dalla cifra I della L del 20 mar. 2015, in vigore dal 1° gen. 2016 (RU 2015 5081; FF 2013 5363).
+[^29]: Introdotto dalla cifra I della L del 20 mar. 2015, in vigore dal 1° gen. 2016 (RU 2015 5081;FF 2013 5363).
+[^30]: Nuovo testo giusta la cifra I della L del 20 mar. 2015, in vigore dal 1° gen. 2018 (RU 2015 5081, 2017 2703; FF 2013 5363).
+[^31]: Abrogato dalla cifra I della L del 20 mar. 2015, con effetto dal 1° gen. 2016 (RU 2015 5081; FF 2013 5363).
 [^32]: RS 414.20
-[^33]: Nuovo testo giusta l’all. n. II 6 della LF del 30 set. 2011 sulla promozione e sul coordinamento del settore universitario svizzero, in vigore dal 1° gen. 2015 (RU 2014 4103; FF 2009 3925).
-[^34]: Nuovo testo giusta l’all. n. II 6 della LF del 30 set. 2011 sulla promozione e sul coordinamento del settore universitario svizzero, in vigore dal 1° gen. 2015 (RU 2014 4103; FF 2009 3925).
+[^33]: Nuovo testo giusta l’all. cifra II n. 6 della LF del 30 set. 2011 sulla promozione e sul coordinamento del settore universitario svizzero, in vigore dal 1° gen. 2015 (RU 2014 4103; FF 2009 3925).
+[^34]: Nuovo testo giusta l’all. cifra II n. 6 della LF del 30 set. 2011 sulla promozione e sul coordinamento del settore universitario svizzero, in vigore dal 1° gen. 2015 (RU 2014 4103; FF 2009 3925).
 [^35]: RS 414.20
-[^36]: Nuovo testo giusta l’all. n. II 6 della LF del 30 set. 2011 sulla promozione e sul coordinamento del settore universitario svizzero, in vigore dal 1° gen. 2015 (RU 2014 4103; FF 2009 3925).
-[^37]: Nuovo testo giusta l’all. n. II 6 della LF del 30 set. 2011 sulla promozione e sul coordinamento del settore universitario svizzero, in vigore dal 1° gen. 2015 (RU 2014 4103; FF 2009 3925).
-[^38]: Nuovo testo giusta l’all. n. II 6 della LF del 30 set. 2011 sulla promozione e sul coordinamento del settore universitario svizzero, in vigore dal 1° gen. 2015 (RU 2014 4103; FF 2009 3925).
-[^39]: Nuovo testo giusta il n. I della L del 20 mar. 2015, in vigore dal 1° gen. 2016 (RU 2015 5081; FF 2013 5363).
-[^40]: Nuovo testo giusta il n. I della L del 20 mar. 2015, in vigore dal 1° gen. 2016 (RU 2015 5081; FF 2013 5363).
+[^36]: Nuovo testo giusta l’all. cifra II n. 6 della LF del 30 set. 2011 sulla promozione e sul coordinamento del settore universitario svizzero, in vigore dal 1° gen. 2015 (RU 2014 4103; FF 2009 3925).
+[^37]: Nuovo testo giusta l’all. cifra II n. 6 della LF del 30 set. 2011 sulla promozione e sul coordinamento del settore universitario svizzero, in vigore dal 1° gen. 2015 (RU 2014 4103; FF 2009 3925).
+[^38]: Nuovo testo giusta l’all. cifra II n. 6 della LF del 30 set. 2011 sulla promozione e sul coordinamento del settore universitario svizzero, in vigore dal 1° gen. 2015 (RU 2014 4103; FF 2009 3925).
+[^39]: Nuovo testo giusta la cifra I della L del 20 mar. 2015, in vigore dal 1° gen. 2016 (RU 2015 5081; FF 2013 5363).
+[^40]: Nuovo testo giusta la cifra I della L del 20 mar. 2015, in vigore dal 1° gen. 2016 (RU 2015 5081; FF 2013 5363).
 [^41]: RS 414.20
-[^42]: Nuovo testo giusta l’all. n. II 6 della LF del 30 set. 2011 sulla promozione e sul coordinamento del settore universitario svizzero, in vigore dal 1° gen. 2015 (RU 2014 4103; FF 2009 3925).
-[^43]: Nuovo testo giusta l’all. n. II 6 della LF del 30 set. 2011 sulla promozione e sul coordinamento del settore universitario svizzero, in vigore dal 1° gen. 2015 (RU 2014 4103; FF 2009 3925).
-[^44]: Nuovo testo giusta il n. I della L del 20 mar. 2015, in vigore dal 1° gen. 2016 (RU 2015 5081; FF 2013 5363).
-[^45]: Introdotto dal n. I della L del 20 mar. 2015, in vigore dal 1° gen. 2016 (RU 2015 5081; FF 2013 5363).
-[^46]: Introdotto dall’all. n. II 6 della LF del 30 set. 2011 sulla promozione e sul coordinamento del settore universitario svizzero, in vigore dal 1° gen. 2015 (RU 2014 4103; FF 2009 3925).
-[^47]: Abrogata dall’all. n. II 6 della LF del 30 set. 2011 sulla promozione e sul coordinamento del settore universitario svizzero, con effetto dal 1° gen. 2015 (RU 2014 4103; FF 2009 3925).
+[^42]: Nuovo testo giusta l’all. cifra II n. 6 della LF del 30 set. 2011 sulla promozione e sul coordinamento del settore universitario svizzero, in vigore dal 1° gen. 2015 (RU 2014 4103; FF 2009 3925).
+[^43]: Nuovo testo giusta l’all. cifra II n. 6 della LF del 30 set. 2011 sulla promozione e sul coordinamento del settore universitario svizzero, in vigore dal 1° gen. 2015 (RU 2014 4103; FF 2009 3925).
+[^44]: Nuovo testo giusta la cifra I della L del 20 mar. 2015, in vigore dal 1° gen. 2016 (RU 2015 5081; FF 2013 5363).
+[^45]: Introdotto dalla cifra I della L del 20 mar. 2015, in vigore dal 1° gen. 2016 (RU 2015 5081; FF 2013 5363).
+[^46]: Introdotto dall’all. cifra II n. 6 della LF del 30 set. 2011 sulla promozione e sul coordinamento del settore universitario svizzero, in vigore dal 1° gen. 2015 (RU 2014 4103; FF 2009 3925).
+[^47]: Abrogata dall’all. cifra II n. 6 della LF del 30 set. 2011 sulla promozione e sul coordinamento del settore universitario svizzero, con effetto dal 1° gen. 2015 (RU 2014 4103; FF 2009 3925).
 [^48]: RS 414.20
-[^49]: Nuovo testo giusta l’all. n. II 6 della LF del 30 set. 2011 sulla promozione e sul coordinamento del settore universitario svizzero, in vigore dal 1° gen. 2015 (RU 2014 4103; FF 2009 3925).
-[^50]: Introdotto dal n. I della L del 20 mar. 2015, in vigore dal 1° gen. 2018 (RU 2015 5081, 2017 2703; FF 2013 5363).
+[^49]: Nuovo testo giusta l’all. cifra II n. 6 della LF del 30 set. 2011 sulla promozione e sul coordinamento del settore universitario svizzero, in vigore dal 1° gen. 2015 (RU 2014 4103; FF 2009 3925).
+[^50]: Introdotto dalla cifra I della L del 20 mar. 2015, in vigore dal 1° gen. 2018 (RU 2015 5081, 2017 2703; FF 2013 5363).
 [^51]: Espr. stralciata dall’all. n. 4 della LF del 30 set. 2016 sulle professioni sanitarie, in vigore dal 1° feb. 2020 (RU 2020 57; FF 2015 7125). Di detta mod. é tenuto conto unicamente nelle disp. menzionate nella RU.
-[^52]: Nuovo testo giusta il n. I della L del 20 mar. 2015, in vigore dal 1° gen. 2018 (RU 2015 5081, 2017 2703; FF 2013 5363).
+[^52]: Nuovo testo giusta la cifra I della L del 20 mar. 2015, in vigore dal 1° gen. 2018 (RU 2015 5081, 2017 2703; FF 2013 5363).
 [^53]: Abrogato dall’all. n. 4 della LF del 30 set. 2016 sulle professioni sanitarie, con effetto dal 1° feb. 2020 (RU 2020 57; FF 2015 7125).
 [^54]: RS 0.142.112.681
 [^55]: RS 0.632.31
-[^56]: Nuovo testo giusta il n. I della L del 20 mar. 2015, in vigore dal 1° gen. 2018 (RU 2015 5081, 2017 2703; FF 2013 5363).
+[^56]: Nuovo testo giusta la cifra I della L del 20 mar. 2015, in vigore dal 1° gen. 2018 (RU 2015 5081, 2017 2703; FF 2013 5363).
 [^57]: RS 935.01
 [^58]: Nuovo testo giusta l’art. 8 n. 1 della LF del 14 dic. 2012 sull’obbligo di dichiarazione e sulla verifica delle qualifiche professionali dei prestatori di servizi in professioni regolamentate, in vigore dal 1° set. 2013 (RU 2013 2417; FF 2012 3915).
-[^59]: Nuovo testo giusta il n. I della L del 20 mar. 2015, in vigore dal 1° gen. 2018 (RU 2015 5081, 2017 2703; FF 2013 5363).
+[^59]: Nuovo testo giusta la cifra I della L del 20 mar. 2015, in vigore dal 1° gen. 2018 (RU 2015 5081, 2017 2703; FF 2013 5363).
 [^60]: Per. introdotto dall’art. 8 n. 1 della LF del 14 dic. 2012 sull’obbligo di dichiarazione e sulla verifica delle qualifiche professionali dei prestatori di servizi in professioni regolamentate, in vigore dal 1° set. 2013 (RU 2013 2417; FF 2012 3915).
 [^61]: Abrogato dall’art. 8 n. 1 della LF del 14 dic. 2012 sull’obbligo di dichiarazione e sulla verifica delle qualifiche professionali dei prestatori di servizi in professioni regolamentate, con effeto dal 1° set. 2013 (RU 2013 2417; FF 2012 3915).
-[^62]: Nuovo testo giusta il n. I della L del 20 mar. 2015, in vigore dal 1° gen. 2018 (RU 2015 5081, 2017 2703; FF 2013 5363).
-[^63]: Nuovo testo giusta il n. I della L del 20 mar. 2015, in vigore dal 1° gen. 2018 (RU 2015 5081, 2017 2703; FF 2013 5363).
-[^64]: Introdotta dal n. I della L del 20 mar. 2015, in vigore dal 1° gen. 2018 (RU 2015 5081, 2017 2703; FF 2013 5363).
-[^65]: Nuovo testo giusta il n. I della L del 20 mar. 2015, in vigore dal 1° gen. 2018 (RU 2015 5081, 2017 2703; FF 2013 5363).
-[^66]: Nuovo testo giusta il n. I della L del 20 mar. 2015, in vigore dal 1° gen. 2018 (RU 2015 5081, 2017 2703; FF 2013 5363).
-[^67]: Introdotto dal n. I della L del 20 mar. 2015, in vigore dal 1° gen. 2018 (RU 2015 5081, 2017 2703; FF 2013 5363).
+[^62]: Nuovo testo giusta la cifra I della L del 20 mar. 2015, in vigore dal 1° gen. 2018 (RU 2015 5081, 2017 2703; FF 2013 5363).
+[^63]: Nuovo testo giusta la cifra I della L del 20 mar. 2015, in vigore dal 1° gen. 2018 (RU 2015 5081, 2017 2703; FF 2013 5363).
+[^64]: Introdotta dalla cifra I della L del 20 mar. 2015, in vigore dal 1° gen. 2018 (RU 2015 5081, 2017 2703; FF 2013 5363).
+[^65]: Nuovo testo giusta la cifra I della L del 20 mar. 2015, in vigore dal 1° gen. 2018 (RU 2015 5081, 2017 2703; FF 2013 5363).
+[^66]: Nuovo testo giusta la cifra I della L del 20 mar. 2015, in vigore dal 1° gen. 2018 (RU 2015 5081, 2017 2703; FF 2013 5363).
+[^67]: Introdotto dalla cifra I della L del 20 mar. 2015, in vigore dal 1° gen. 2018 (RU 2015 5081, 2017 2703; FF 2013 5363).
 [^68]: Nuovo testo giusta l’all. n. 4 della LF del 30 set. 2016 sulle professioni sanitarie, in vigore dal 1° feb. 2020 (RU 2020 57; FF 2015 7125).
 [^69]: Nuovo testo giusta l’all. n. 4 della LF del 30 set. 2016 sulle professioni sanitarie, in vigore dal 1° feb. 2020 (RU 2020 57; FF 2015 7125).
 [^70]: Nuovo testo giusta l’all. n. 4 della LF del 30 set. 2016 sulle professioni sanitarie, in vigore dal 1° feb. 2020 (RU 2020 57; FF 2015 7125).
-[^71]: Nuovo testo giusta il n. I della L del 20 mar. 2015, in vigore dal 1° gen. 2018 (RU 2015 5081, 2017 2703; FF 2013 5363).
+[^71]: Nuovo testo giusta la cifra I della L del 20 mar. 2015, in vigore dal 1° gen. 2018 (RU 2015 5081, 2017 2703; FF 2013 5363).
 [^72]: Nuovo testo giusta l’all. n. 4 della LF del 30 set. 2016 sulle professioni sanitarie, in vigore dal 1° feb. 2020 (RU 2020 57; FF 2015 7125).
-[^73]: Nuovo testo giusta il n. I della L del 20 mar. 2015, in vigore dal 1° gen. 2018 (RU 2015 5081, 2017 2703; FF 2013 5363).
+[^73]: Nuovo testo giusta la cifra I della L del 20 mar. 2015, in vigore dal 1° gen. 2018 (RU 2015 5081, 2017 2703; FF 2013 5363).
 [^74]: RS 414.20
-[^75]: Nuovo testo giusta l’all. n. II 6 della LF del 30 set. 2011 sulla promozione e sul coordinamento del settore universitario svizzero, in vigore dal 1° gen. 2015 (RU 2014 4103; FF 2009 3925).
-[^76]: Nuovo testo giusta l’all. n. II 6 della LF del 30 set. 2011 sulla promozione e sul coordinamento del settore universitario svizzero, in vigore dal 1° gen. 2015 (RU 2014 4103; FF 2009 3925).
+[^75]: Nuovo testo giusta l’all. cifra II n. 6 della LF del 30 set. 2011 sulla promozione e sul coordinamento del settore universitario svizzero, in vigore dal 1° gen. 2015 (RU 2014 4103; FF 2009 3925).
+[^76]: Nuovo testo giusta l’all. cifra II n. 6 della LF del 30 set. 2011 sulla promozione e sul coordinamento del settore universitario svizzero, in vigore dal 1° gen. 2015 (RU 2014 4103; FF 2009 3925).
 [^77]: RS 414.20
-[^78]: Nuovo testo giusta l’all. n. II 6 della LF del 30 set. 2011 sulla promozione e sul coordinamento del settore universitario svizzero, in vigore dal 1° gen. 2015 (RU 2014 4103; FF 2009 3925).
-[^79]: Nuovo testo giusta l’all. n. II 6 della LF del 30 set. 2011 sulla promozione e sul coordinamento del settore universitario svizzero, in vigore dal 1° gen. 2015 (RU 2014 4103; FF 2009 3925).
-[^80]: Introdotta dal n. I della L del 20 mar. 2015, in vigore dal 1° gen. 2018 (RU 2015 5081, 2017 2703; FF 2013 5363).
-[^81]: Introdotta dal n. I della L del 20 mar. 2015, in vigore dal 1° gen. 2018 (RU 2015 5081, 2017 2703; FF 2013 5363).
-[^82]: Nuovo testo giusta il n. I della L del 20 mar. 2015, in vigore dal 1° gen. 2018 (RU 2015 5081, 2017 2703; FF 2013 5363).
-[^83]: Nuovo testo giusta il n. I della L del 20 mar. 2015, in vigore dal 1° gen. 2018 (RU 2015 5081, 2017 2703; FF 2013 5363).
-[^84]: Nuovo testo del per. giusta il n. I della L del 20 mar. 2015, in vigore dal 1° gen. 2018 (RU 2015 5081, 2017 2703; FF 2013 5363).
+[^78]: Nuovo testo giusta l’all. cifra II n. 6 della LF del 30 set. 2011 sulla promozione e sul coordinamento del settore universitario svizzero, in vigore dal 1° gen. 2015 (RU 2014 4103; FF 2009 3925).
+[^79]: Nuovo testo giusta l’all. cifra II n. 6 della LF del 30 set. 2011 sulla promozione e sul coordinamento del settore universitario svizzero, in vigore dal 1° gen. 2015 (RU 2014 4103; FF 2009 3925).
+[^80]: Introdotta dalla cifra I della L del 20 mar. 2015, in vigore dal 1° gen. 2018 (RU 2015 5081, 2017 2703; FF 2013 5363).
+[^81]: Introdotta dalla cifra I della L del 20 mar. 2015, in vigore dal 1° gen. 2018 (RU 2015 5081, 2017 2703; FF 2013 5363).
+[^82]: Nuovo testo giusta la cifra I della L del 20 mar. 2015, in vigore dal 1° gen. 2018 (RU 2015 5081, 2017 2703; FF 2013 5363).
+[^83]: Nuovo testo giusta la cifra I della L del 20 mar. 2015, in vigore dal 1° gen. 2018 (RU 2015 5081, 2017 2703; FF 2013 5363).
+[^84]: Nuovo testo del per. giusta la cifra I della L del 20 mar. 2015, in vigore dal 1° gen. 2018 (RU 2015 5081, 2017 2703; FF 2013 5363).
 [^85]: RS 235.1
-[^86]: Nuovo testo giusta l’all. 1 n. II 71 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^86]: Nuovo testo giusta l’all. 1 cifra II n. 71 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
 [^87]: RS 832.10
-[^88]: Introdotto dal n. I della L del 20 mar. 2015 (RU 2015 5081; FF 2013 5363). Abrogato dall’all. n. 23 della LF del 18 dic. 2020 (Utilizzazione sistematica del numero AVS da parte delle autorità), con effetto dal 1° gen. 2022 (RU 2021 758; FF 2019 6043).
-[^89]: Nuovo testo giusta il n. I della L del 20 mar. 2015, in vigore dal 1° gen. 2018 (RU 2015 5081, 2017 2703; FF 2013 5363).
+[^88]: Introdotto dalla cifra I della L del 20 mar. 2015 (RU 2015 5081; FF 2013 5363). Abrogato dall’all. n. 23 della LF del 18 dic. 2020 (Utilizzazione sistematica del numero AVS da parte delle autorità), con effetto dal 1° gen. 2022 (RU 2021 758; FF 2019 6043).
+[^89]: Nuovo testo giusta la cifra I della L del 20 mar. 2015, in vigore dal 1° gen. 2018 (RU 2015 5081, 2017 2703; FF 2013 5363).
 [^90]: Nuovo testo giusta l’all. n. 4 della LF del 30 set. 2016 sulle professioni sanitarie, in vigore dal 1° feb. 2020 (RU 2020 57; FF 2015 7125).
 [^91]: Nuovo testo giusta l’all. n. 23 della LF del 18 dic. 2020 (Utilizzazione sistematica del numero AVS da parte delle autorità), in vigore dal 1° gen. 2022 (RU 2021 758; FF 2019 6043).
-[^92]: Nuovo testo giusta il n. I della L del 20 mar. 2015, in vigore dal 1° gen. 2018 (RU 2015 5081, 2017 2703; FF 2013 5363).
+[^92]: Nuovo testo giusta la cifra I della L del 20 mar. 2015, in vigore dal 1° gen. 2018 (RU 2015 5081, 2017 2703; FF 2013 5363).
 [^93]: Introdotto dall’all. n. 4 della LF del 30 set. 2016 sulle professioni sanitarie, in vigore dal 1° lug. 2024 fino al 30 giu. 2028 (RU 2020 57, 2024 216; FF 2015 7125).
 [^94]: RS 172.021
-[^95]: Introdotto dal n. I della L del 20 mar. 2015, in vigore dal 1° gen. 2016 (RU 2015 5081; FF 2013 5363).
-[^96]: Abrogato dall’all. n. II 6 della LF del 30 set. 2011 sulla promozione e sul coordinamento del settore universitario svizzero, con effetto dal 1° gen. 2015 (RU 2014 4103; FF 2009 3925).
-[^97]: Introdotta dal n. I della L del 20 mar. 2015, in vigore dal 1° gen. 2018 (RU 2015 5081, 2017 2703; FF 2013 5363).
-[^98]: [CS 4 295; RU 2000 III 11891, 2002 I 3701, 2006 2197 all. n. 88]
-[^99]: Nuovo testo giusta il n. I della L del 20 mar. 2015, in vigore dal 1° gen. 2018 (RU 2015 5081, 2017 2703; FF 2013 5363).
-[^100]: Introdotto dal n. I della L del 20 mar. 2015, in vigore dal 1° gen. 2018 (RU 2015 5081, 2017 2703; FF 2013 5363).
-[^101]: Nuovo testo giusta il n. I della L del 20 mar. 2015, in vigore dal 1° gen. 2018 (RU 2015 5081, 2017 2703; FF 2013 5363).
-[^102]: Introdotto dal n. I della L del 20 mar. 2015, in vigore dal 1° gen. 2018 (RU 2015 5081, 2017 2703; FF 2013 5363).
-[^103]: Introdotto dall’all. n. 4 della LF del 30 set. 2016 sulle professioni sanitarie, in vigore dal 1° feb. 2020 (RU 2020 57; FF 2015 7125).
-[^104]: In vigore dal 1° lug. 2024 (RU 2024 216).
-[^105]: DCF del 27 giu. 2007.
+[^95]: Introdotto dalla cifra I della L del 20 mar. 2015, in vigore dal 1° gen. 2016 (RU 2015 5081; FF 2013 5363).
+[^96]: Abrogato dall’all. cifra II n. 6 della LF del 30 set. 2011 sulla promozione e sul coordinamento del settore universitario svizzero, con effetto dal 1° gen. 2015 (RU 2014 4103; FF 2009 3925).
+[^97]: Introdotta dalla cifra I della L del 20 mar. 2015, in vigore dal 1° gen. 2018 (RU 2015 5081, 2017 2703; FF 2013 5363).
+[^98]: Introdotto dalla cifra I n. 1 della LF del 27 set. 2024 concernente la conclusione di trattati internazionali sul riconoscimento delle qualifiche professionali, in vigore dal 1° lug. 2025 (RU 2025 477; FF 2024 460).
+[^99]: [CS 4 295; RU 2000 III 11891, 2002 I 3701, 2006 2197 all. n. 88]
+[^100]: Nuovo testo giusta la cifra I della L del 20 mar. 2015, in vigore dal 1° gen. 2018 (RU 2015 5081, 2017 2703; FF 2013 5363).
+[^101]: Introdotto dalla cifra I della L del 20 mar. 2015, in vigore dal 1° gen. 2018 (RU 2015 5081, 2017 2703; FF 2013 5363).
+[^102]: Nuovo testo giusta la cifra I della L del 20 mar. 2015, in vigore dal 1° gen. 2018 (RU 2015 5081, 2017 2703; FF 2013 5363).
+[^103]: Introdotto dalla cifra I della L del 20 mar. 2015, in vigore dal 1° gen. 2018 (RU 2015 5081, 2017 2703; FF 2013 5363).
+[^104]: Introdotto dall’all. n. 4 della LF del 30 set. 2016 sulle professioni sanitarie, in vigore dal 1° feb. 2020 (RU 2020 57; FF 2015 7125).
+[^105]: In vigore dal 1° lug. 2024 (RU 2024 216).
+[^106]: DCF del 27 giu. 2007.

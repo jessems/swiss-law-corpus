@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/537"
 title: "Bundesgesetz vom 23. Juni 2006 über die universitären Medizinalberufe (Medizinalberufegesetz, MedBG)"
 short: "MedBG"
 lang: "de"
-version: "2024-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/537/20240701/de/xml/fedlex-data-admin-ch-eli-cc-2007-537-20240701-de-xml-2.xml"
+version: "2025-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/537/20250701/de/xml/fedlex-data-admin-ch-eli-cc-2007-537-20250701-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz<br>über die universitären Medizinalberufe
 
 (Medizinalberufegesetz, MedBG)
 
-vom 23. Juni 2006 (Stand am 1. Juli 2024)
+vom 23. Juni 2006 (Stand am 1. Juli 2025)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -491,7 +491,7 @@ Der Kanton kann vorsehen, dass die Bewilligung zur Berufsausübung in eigener fa
 
 <sup>1</sup> Die Bewilligung wird entzogen, wenn ihre Voraussetzungen nicht mehr erfüllt sind oder nachträglich Tatsachen festgestellt werden, auf Grund derer sie hätte verweigert werden müssen.
 
-<sup>2</sup> Besitzt die Medizinalperson, der die Bewilligung entzogen wird, auch eine Bewil-ligung eines anderen Kantons, so informiert die zuständige Behörde die Aufsichts-behörde dieses Kantons.
+<sup>2</sup> Besitzt die Medizinalperson, der die Bewilligung entzogen wird, auch eine Bewilligung eines anderen Kantons, so informiert die zuständige Behörde die Aufsichtsbehörde dieses Kantons.
 
 ###### Art. 39 Berufsbezeichnung
 
@@ -732,11 +732,15 @@ Der Bundesrat hat die Aufsicht über den Vollzug dieses Gesetzes.
 
 Der Bundesrat erlässt die Ausführungsvorschriften.
 
+###### Art. 60a[^98] Internationale Verträge
+
+Der Bundesrat kann im Anwendungsbereich dieses Gesetzes internationale Verträge über die Anerkennung von ausländischen Diplomen und Weiterbildungstiteln abschliessen.
+
 ## 2. Abschnitt: Aufhebung bisherigen Rechts
 
 ###### Art. 61
 
-Das Bundesgesetz vom 19. Dezember 1877[^98] betreffend die Freizügigkeit des Medizinalpersonals in der Schweizerischen Eidgenossenschaft wird aufgehoben.
+Das Bundesgesetz vom 19. Dezember 1877[^99] betreffend die Freizügigkeit des Medizinalpersonals in der Schweizerischen Eidgenossenschaft wird aufgehoben.
 
 ## 3. Abschnitt: Übergangsbestimmungen
 
@@ -768,15 +772,15 @@ Das Bundesgesetz vom 19. Dezember 1877[^98] betreffend die Freizügigkeit des Me
 
 ###### Art. 65 Eidgenössische Weiterbildungstitel
 
-<sup>1</sup> Die Inhaberinnen und Inhaber eines eidgenössischen Diploms der Medizin, die am 1. Juni 2002 im Besitz einer kantonalen Bewilligung zur selbstständigen Berufsausübung waren, sind weiterhin berechtigt, ihren Beruf ohne eidgenössischen Weiterbildungstitel in eigener fachlicher Verantwortung in der ganzen Schweiz auszuüben. Diejenigen, die vor diesem Datum keinen Weiterbildungstitel erhalten hatten, erhalten einen ihrer praktischen und theoretischen Weiterbildung entsprechenden Titel.[^99]
+<sup>1</sup> Die Inhaberinnen und Inhaber eines eidgenössischen Diploms der Medizin, die am 1. Juni 2002 im Besitz einer kantonalen Bewilligung zur selbstständigen Berufsausübung waren, sind weiterhin berechtigt, ihren Beruf ohne eidgenössischen Weiterbildungstitel in eigener fachlicher Verantwortung in der ganzen Schweiz auszuüben. Diejenigen, die vor diesem Datum keinen Weiterbildungstitel erhalten hatten, erhalten einen ihrer praktischen und theoretischen Weiterbildung entsprechenden Titel.[^100]
 
-<sup>1bis</sup> Die Inhaberinnen und Inhaber eines eidgenössischen Apothekerdiploms, die vor Inkrafttreten der Änderung vom 20. März 2015 im Besitz einer kantonalen Bewilligung zur selbstständigen Berufsausübung waren, sind weiterhin berechtigt, ihren Beruf in der ganzen Schweiz ohne eidgenössischen Weiterbildungstitel in eigener fachlicher Verantwortung auszuüben. Diejenigen, die vor diesem Datum keinen Weiterbildungstitel erhalten hatten, erhalten einen ihrer praktischen und theoretischen Weiterbildung entsprechenden Titel.[^100]
+<sup>1bis</sup> Die Inhaberinnen und Inhaber eines eidgenössischen Apothekerdiploms, die vor Inkrafttreten der Änderung vom 20. März 2015 im Besitz einer kantonalen Bewilligung zur selbstständigen Berufsausübung waren, sind weiterhin berechtigt, ihren Beruf in der ganzen Schweiz ohne eidgenössischen Weiterbildungstitel in eigener fachlicher Verantwortung auszuüben. Diejenigen, die vor diesem Datum keinen Weiterbildungstitel erhalten hatten, erhalten einen ihrer praktischen und theoretischen Weiterbildung entsprechenden Titel.[^101]
 
 <sup>2</sup> Der Bundesrat regelt die Einzelheiten.
 
 ###### Art. 66 Chiropraktorinnen und Chiropraktoren
 
-<sup>1</sup> Personen, die bei Inkrafttreten des vorliegenden Gesetzes im Besitz einer kantonalen Bewilligung zur selbstständigen Ausübung des Berufs der Chiropraktorin oder des Chiropraktors waren, sind weiterhin berechtigt, ihren Beruf ohne eidgenössischen Weiterbildungstitel oder eidgenössisches Diplom auf dem Gebiete der ganzen Schweiz in eigener fachlicher Verantwortung auszuüben.[^101]
+<sup>1</sup> Personen, die bei Inkrafttreten des vorliegenden Gesetzes im Besitz einer kantonalen Bewilligung zur selbstständigen Ausübung des Berufs der Chiropraktorin oder des Chiropraktors waren, sind weiterhin berechtigt, ihren Beruf ohne eidgenössischen Weiterbildungstitel oder eidgenössisches Diplom auf dem Gebiete der ganzen Schweiz in eigener fachlicher Verantwortung auszuüben.[^102]
 
 <sup>2</sup> Macht der Bundesrat von der ihm in Artikel 2 Absatz 2 eingeräumten Kompetenz Gebrauch, so regelt er gleichzeitig die Rechtsstellung derjenigen Personen, die den Beruf, welcher dem vorliegenden Gesetz neu unterstellt werden soll, bereits ausgeübt haben.
 
@@ -786,7 +790,7 @@ Das Bundesgesetz vom 19. Dezember 1877[^98] betreffend die Freizügigkeit des Me
 
 <sup>2</sup> Auf Grund der Verletzung von Berufspflichten gemäss Artikel 40 Buchstabe a, die sich vor Inkrafttreten dieses Gesetzes ereignet hat, kann ein befristetes oder definitives Verbot der Berufsausübung in eigener fachlicher Verantwortung ausgesprochen werden, wenn es zum Schutz der öffentlichen Gesundheit unabdingbar erscheint.
 
-###### Art. 67a[^102] Übergangsbestimmungen zur Änderung vom 20. März 2015
+###### Art. 67a[^103] Übergangsbestimmungen zur Änderung vom 20. März 2015
 
 <sup>1</sup> Personen, die vor Inkrafttreten der Änderung vom 20. März 2015 ihren Beruf in eigener fachlicher Verantwortung ausübten, nach bisherigem Recht nicht selbstständig waren und zu dieser Berufsausübung nach kantonalem Recht keine Bewilligung brauchten, dürfen ihren Beruf nach Inkrafttreten dieser Änderung noch während längstens fünf Jahren ohne Bewilligung nach diesem Gesetz ausüben.
 
@@ -794,13 +798,13 @@ Das Bundesgesetz vom 19. Dezember 1877[^98] betreffend die Freizügigkeit des Me
 
 <sup>3</sup> Wer bei Inkrafttreten dieser Änderung einen universitären Medizinalberuf ausübt, muss innert zwei Jahren ab Inkrafttreten dieser Änderung ein Gesuch um Eintragung seiner Sprachkenntnisse ins Register stellen.
 
-###### Art. 67b[^103] Übergangsbestimmung zur Änderung vom 30. September 2016
+###### Art. 67b[^104] Übergangsbestimmung zur Änderung vom 30. September 2016
 
 <sup>1</sup> Die in Übereinstimmung mit dem kantonalen Recht vor dem Inkrafttreten dieser Änderung erteilten Bewilligungen für die Berufsausübung in eigener fachlicher Verantwortung im öffentlichen Dienst von Kantonen und Gemeinden behalten ihre Gültigkeit im entsprechenden Kanton.
 
 <sup>2</sup> Personen, die vor Inkrafttreten dieser Änderung ihren Beruf im öffentlichen Dienst von Kantonen und Gemeinden in eigener fachlicher Verantwortung ausübten und zu dieser Berufsausübung nach kantonalem Recht keine Bewilligung brauchten, müssen spätestens fünf Jahre nach dessen Inkrafttreten über eine Bewilligung nach diesem Gesetz verfügen.
 
-<sup>3</sup> Die Artikel 54*a* und 54*b* gelten während vier Jahren nach Inkrafttreten dieser Änderung. Sie bleiben auf die während ihrer Geltungsdauer bewilligten Gesuche anwendbar.[^104]
+<sup>3</sup> Die Artikel 54*a* und 54*b* gelten während vier Jahren nach Inkrafttreten dieser Änderung. Sie bleiben auf die während ihrer Geltungsdauer bewilligten Gesuche anwendbar.[^105]
 
 ## 4. Abschnitt: Referendum und Inkrafttreten
 
@@ -810,7 +814,7 @@ Das Bundesgesetz vom 19. Dezember 1877[^98] betreffend die Freizügigkeit des Me
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens:[^105] 1. September 2007 <br>Artikel 35, 51–54: 1. September 2008
+Datum des Inkrafttretens:[^106] 1. September 2007 <br>Artikel 35, 51–54: 1. September 2008
 
 [^1]: SR 101
 [^2]: Fassung gemäss Ziff. I des BG vom 20. März 2015, in Kraft seit 1. Jan. 2018 (AS 2015 5081, 2017 2703; BBl 2013 6205).
@@ -909,11 +913,12 @@ Datum des Inkrafttretens:[^105] 1. September 2007 <br>Artikel 35, 51–54: 1. Se
 [^95]: Eingefügt durch Ziff. I des BG vom 20. März 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5081; BBl 2013 6205).
 [^96]: Aufgehoben durch Anhang Ziff. II 6 des Hochschulförderungs- und -koordinationsgesetzes vom 30. Sept. 2011, mit Wirkung seit 1. Jan. 2015 (AS 2014 4103; BBl 2009 4561).
 [^97]: Eingefügt durch Ziff. I des BG vom 20. März 2015, in Kraft seit 1. Jan. 2018 (AS 2015 5081, 2017 2703; BBl 2013 6205).
-[^98]: [BS 4 291; AS 2000 1891 Ziff. III 1; 2002 701 Ziff. I 3; 2006 2197 Anhang Ziff. 88]
-[^99]: Fassung gemäss Ziff. I des BG vom 20. März 2015, in Kraft seit 1. Jan. 2018 (AS 2015 5081, 2017 2703; BBl 2013 6205).
-[^100]: Eingefügt durch Ziff. I des BG vom 20. März 2015, in Kraft seit 1. Jan. 2018 (AS 2015 5081, 2017 2703; BBl 2013 6205).
-[^101]: Fassung gemäss Ziff. I des BG vom 20. März 2015, in Kraft seit 1. Jan. 2018 (AS 2015 5081, 2017 2703; BBl 2013 6205).
-[^102]: Eingefügt durch Ziff. I des BG vom 20. März 2015, in Kraft seit 1. Jan. 2018 (AS 2015 5081, 2017 2703; BBl 2013 6205).
-[^103]: Eingefügt durch Anhang Ziff. 4 des Gesundheitsberufegesetzes vom 30. Sept. 2016, in Kraft seit 1. Febr. 2020 (AS 2020 57; BBl 2015 8715).
-[^104]: In Kraft seit 1. Juli 2024 (AS 2024 216).
-[^105]: BRB vom 27. Juni 2007
+[^98]: Eingefügt durch Ziff. I 1 des BG vom 27. Sept. 2024 über den Abschluss internationaler Verträge über die Anerkennung von Berufsqualifikationen, in Kraft seit 1. Juli 2025 (AS 2025 477; BBl 2024 460).
+[^99]: [BS 4 291; AS 2000 1891 Ziff. III 1; 2002 701 Ziff. I 3; 2006 2197 Anhang Ziff. 88]
+[^100]: Fassung gemäss Ziff. I des BG vom 20. März 2015, in Kraft seit 1. Jan. 2018 (AS 2015 5081, 2017 2703; BBl 2013 6205).
+[^101]: Eingefügt durch Ziff. I des BG vom 20. März 2015, in Kraft seit 1. Jan. 2018 (AS 2015 5081, 2017 2703; BBl 2013 6205).
+[^102]: Fassung gemäss Ziff. I des BG vom 20. März 2015, in Kraft seit 1. Jan. 2018 (AS 2015 5081, 2017 2703; BBl 2013 6205).
+[^103]: Eingefügt durch Ziff. I des BG vom 20. März 2015, in Kraft seit 1. Jan. 2018 (AS 2015 5081, 2017 2703; BBl 2013 6205).
+[^104]: Eingefügt durch Anhang Ziff. 4 des Gesundheitsberufegesetzes vom 30. Sept. 2016, in Kraft seit 1. Febr. 2020 (AS 2020 57; BBl 2015 8715).
+[^105]: In Kraft seit 1. Juli 2024 (AS 2024 216).
+[^106]: BRB vom 27. Juni 2007
