@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "742.16"
 title: "Verordnung betreffend die Zulassung zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung"
 lang: "de"
-version: "2023-07-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/742.16/versions/1159/show_as_json"
+version: "2025-07-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/742.16/versions/1400/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33711"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>betreffend die Zulassung zur Tätigkeit zulasten der obligatorisch
 
 (Zulassungsverordnung, ZulV)
 
-vom 20.06.2023 (Stand 01.07.2023)
+vom 20.06.2023 (Stand 01.07.2025)
 
 Der Regierungsrat von Nidwalden,
 
@@ -51,7 +51,7 @@ beschliesst:
 
 | Medizinisches Fachgebiet | Höchstzahl (Vollzeitäquivalent) |
 |---|---|
-| Radiologie | 2.2 |
+| Radiologie | 1.82 \* |
 
 ###### § 5 2. Überprüfung
 
@@ -91,12 +91,14 @@ beschliesst:
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 20.06.2023 | 01.07.2023 | Erlass | Erstfassung | 2023-024 |
+| 24.06.2025 | 01.07.2025 | § 4 Abs. 2, Tabelle, "Radiologie" / "Höchstzahl (Vollzeitäquivalent)" | geändert | 2025-031 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 20.06.2023 | 01.07.2023 | Erstfassung | 2023-024 |
+| § 4 Abs. 2, Tabelle, "Radiologie" / "Höchstzahl (Vollzeitäquivalent)" | 24.06.2025 | 01.07.2025 | geändert | 2025-031 |
 
 [^1]: SR 832.10
 [^2]: NG 742.1
