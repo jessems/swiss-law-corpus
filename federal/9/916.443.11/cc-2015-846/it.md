@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/846"
 title: "Ordinanza del 18 novembre 2015 concernente l'importazione, il transito e l'esportazione di animali e prodotti animali nel traffico con Stati membri dell'UE, Islanda e Norvegia nonché Irlanda del Nord (OITE-UE)"
 short: "OITE-UE"
 lang: "it"
-version: "2024-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/846/20240701/it/xml/fedlex-data-admin-ch-eli-cc-2015-846-20240701-it-xml-2.xml"
+version: "2025-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/846/20250701/it/xml/fedlex-data-admin-ch-eli-cc-2015-846-20250701-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente l’importazione, il transito e l’esportazione <br>di
 
 (OITE-UE)
 
-del 18 novembre 2015 (Stato 1° luglio 2024)
+del 18 novembre 2015 (Stato 1° luglio 2025)
 
 Il Consiglio federale svizzero,
 
@@ -103,7 +103,91 @@ Per l’importazione di animali e prodotti animali si applicano le condizioni ar
 
 <sup>5</sup> Sono fatte salve le misure emanate dall’USAV in virtù dell’articolo 24 capoverso 3 lettera a LFE volte a impedire la propagazione di un’epizoozia.
 
-###### Art. 5a[^30] Divieto di importazione di prodotti derivati dai pinnipedi
+###### Art. 5a[^30] Pellicce e prodotti di pellicceria: campo di applicazione
+
+Gli articoli 5*b*–5*i* si applicano alle pellicce e ai prodotti di pellicceria di cui all’articolo 2 dell’ordinanza del 7 dicembre 2012[^31] sulla dichiarazione delle pellicce.
+
+###### Art. 5b[^32] Pellicce e prodotti di pellicceria: divieto di importazione se sono ottenuti con metodi che infliggono sofferenze agli animali
+
+<sup>1</sup> L’importazione di pellicce e prodotti di pellicceria ottenuti con metodi che infliggono sofferenze agli animali è vietata.
+
+<sup>2</sup>
+
+I metodi che infliggono sofferenze agli animali sono metodi in cui il benessere degli animali utilizzati per l’ottenimento di pellicce e prodotti di pellicceria è gravemente compromesso. Sono considerati metodi che infliggono sofferenze agli animali in particolare:
+
+- a. la detenzione degli animali in gabbie con fondo a griglia;
+- b. la caccia di animali con l’aiuto di tagliole, trappole a laccio o trappole sott’acqua in cui essi annegano.
+
+###### Art. 5c[^33] Pellicce e prodotti di pellicceria: deroghe al divieto di importazione
+
+<sup>1</sup>
+
+L’importazione di pellicce e prodotti di pellicceria ottenuti con metodi che infliggono sofferenze agli animali è consentita:
+
+- a. per il consumo privato;
+- b. come masserizie di trasloco;
+- c. per scopi espositivi o di ricerca non commerciali.
+
+<sup>2</sup> Si tratta di consumo privato quando le pellicce o i prodotti di pellicceria vengono indossati o portati con sé da una persona al momento dell’importazione nel traffico turistico e le servono come oggetti personali nella vita quotidiana.
+
+###### Art. 5d[^34] Pellicce e prodotti di pellicceria: condizione per l’importazione se non sono stati ottenuti con metodi che infliggono sofferenze agli animali
+
+L’importazione di pellicce e prodotti di pellicceria che non sono stati ottenuti con metodi che infliggono sofferenze agli animali è consentita se le pellicce e i prodotti di pellicceria sono accompagnati da un certificato attestante che provengono da un’azienda di produzione certificata ai sensi dell’articolo 5*e*.
+
+###### Art. 5e[^35] Pellicce e prodotti di pellicceria: programma di certificazione
+
+<sup>1</sup> Sono certificate le aziende di produzione che rispettano il programma di certificazione dell’USAV per l’ottenimento di pellicce e prodotti di pellicceria.
+
+<sup>2</sup> Il programma di certificazione si basa sulla norma SN EN ISO/IEC 17067:2013, Valutazione della conformità − Elementi fondamentali della certificazione di prodotto e linee guida per gli schemi di certificazione di prodotto[^36].
+
+<sup>3</sup>
+
+Deve contenere quanto segue:
+
+- a. le condizioni che garantiscono che le pellicce e i prodotti di pellicceria non siano ottenuti con metodi che infliggono sofferenze agli animali;
+- b. i singoli punti di controllo per i controlli da parte degli organismi di certificazione;
+- c. le misure da adottare se un’azienda di produzione non rispetta pienamente il programma di certificazione.
+
+<sup>4</sup> L’USAV pubblica il programma di certificazione sul proprio sito Internet.
+
+###### Art. 5f[^37] Pellicce e prodotti di pellicceria: riconoscimento degli organismi di certificazione
+
+<sup>1</sup> L’USAV riconosce un organismo di certificazione nazionale se questo è accreditato dal Servizio di accreditamento svizzero come organismo di valutazione della conformità per il programma di certificazione dell’USAV secondo la norma SN EN ISO/IEC 17065:2012, Valutazione della conformità – Requisiti per organismi che certificano prodotti, processi e servizi[^38].
+
+<sup>2</sup>
+
+Esso riconosce un organismo di certificazione estero se questo è accreditato come organismo di valutazione della conformità per il programma di certificazione dell’USAV secondo la norma EN ISO/IEC 17065:2012, Valutazione della conformità – Requisiti per organismi che certificano prodotti, processi e servizi. L’accreditamento è rilasciato da:
+
+- a. un servizio di accreditamento estero membro dell’*European co-operation for Accreditation*; oppure
+- b. un servizio di accreditamento riconosciuto dalla Svizzera nel quadro di un accordo internazionale.
+
+<sup>3</sup> Esso pubblica sul proprio sito Internet un elenco degli organismi di certificazione riconosciuti.
+
+<sup>4</sup> Un organismo di certificazione notifica immediatamente all’USAV se non soddisfa più i requisiti per il riconoscimento.
+
+###### Art. 5g[^39] Pellicce e prodotti di pellicceria: compiti e obblighi degli organismi di certificazione
+
+<sup>1</sup> L’organismo di certificazione può certificare un’azienda di produzione di pellicce e prodotti di pellicceria soltanto se un controllo senza preavviso dimostra che per l’ottenimento delle pellicce e dei prodotti di pellicceria il programma di certificazione viene pienamente rispettato.
+
+<sup>2</sup> Dopo la concessione della certificazione, verifica con un controllo annuale senza preavviso se l’azienda di produzione rispetta ancora pienamente il programma di certificazione.
+
+<sup>3</sup> Se constata che l’azienda di produzione non rispetta pienamente il programma di certificazione, adotta le misure previste dal programma di certificazione. In casi gravi, ritira la certificazione all’azienda di produzione.
+
+<sup>4</sup> Redige un rapporto su ogni controllo e su richiesta lo sottopone all’USAV.
+
+<sup>5</sup> Redige annualmente un rapporto all’attenzione dell’USAV su tutti i controlli eseguiti.
+
+###### Art. 5h[^40] Pellicce e prodotti di pellicceria: procedura d’imposizione doganale
+
+<sup>1</sup> La procedura d’imposizione doganale in caso di importazione di pellicce e prodotti di pellicceria è disciplinata dalla legislazione sulle dogane.
+
+<sup>2</sup> Chiunque importa o fa importare pellicce o prodotti di pellicceria la cui importazione è consentita soltanto con un certificato secondo l’articolo 5*d* deve fornire nella dichiarazione doganale le informazioni necessarie relative a tale certificato.
+
+###### Art. 5i[^41] Pellicce e prodotti di pellicceria: rintracciabilità
+
+Le pellicce e i prodotti di pellicceria consegnati ai consumatori devono poter essere rintracciati dall’ottenimento fino alla consegna.
+
+###### Art. 5j[^42] Divieto di importazione di prodotti derivati dai pinnipedi
 
 <sup>1</sup> L’importazione di prodotti derivati dai pinnipedi è vietata.
 
@@ -113,21 +197,21 @@ Per l’importazione di animali e prodotti animali si applicano le condizioni ar
 
 - a.
   l’importazione di prodotti derivati dai pinnipedi che:
-  - 1. provengono dalla caccia ai sensi dell’articolo 3 paragrafo 1 del regolamento (CE) n. 1007/2009[^31], e
-  - 2.[^32] sono accompagnati da un certificato in formato cartaceo secondo l’articolo 4 e l’allegato del regolamento di esecuzione (UE) n. 2015/1850[^33] emesso da un organismo riconosciuto dalla Commissione europea;
+  - 1. provengono dalla caccia ai sensi dell’articolo 3 paragrafo 1 del regolamento (CE) n. 1007/2009[^43], e
+  - 2.[^44] sono accompagnati da un certificato in formato cartaceo secondo l’articolo 4 e l’allegato del regolamento di esecuzione (UE) n. 2015/1850[^45] emesso da un organismo riconosciuto dalla Commissione europea;
 - b. l’importazione di prodotti derivati dai pinnipedi destinati al consumo privato;
 - c. l’importazione di prodotti derivati dai pinnipedi come masserizie di trasloco;
-- d. l’importazione di prodotti derivati dai pinnipedi per scopi espositivi o di ricerca.
+- d.[^46] l’importazione di prodotti derivati dai pinnipedi per scopi espositivi o di ricerca non commerciali.
 
 ###### Art. 6 Documenti di accompagnamento
 
-<sup>1</sup> Gli animali e i prodotti animali possono essere importati soltanto se i certificati sanitari, prescritti dalle condizioni armonizzate dell’UE relative al traffico intracomunitario, sono allegati alla partita in formato cartaceo o elettronico.[^34]
+<sup>1</sup> Gli animali e i prodotti animali possono essere importati soltanto se i certificati sanitari, prescritti dalle condizioni armonizzate dell’UE relative al traffico intracomunitario, sono allegati alla partita in formato cartaceo o elettronico.[^47]
 
-<sup>2</sup> Il DFI stabilisce per quali animali e prodotti animali devono essere presentate garanzie sanitarie supplementari. Può esigere tali garanzie sanitarie se la Svizzera ha ottenuto lo status di «indenne da malattia» per un’epizoozia secondo il regolamento (UE) 2016/429[^35] e il regolamento delegato (UE) 2020/689[^36]. Le garanzie sanitarie devono essere elencate nei certificati sanitari previsti dalle condizioni d’importazione armonizzate dell’UE relative al traffico intracomunitario.[^37]
+<sup>2</sup> Il DFI stabilisce per quali animali e prodotti animali devono essere presentate garanzie sanitarie supplementari. Può esigere tali garanzie sanitarie se la Svizzera ha ottenuto lo status di «indenne da malattia» per un’epizoozia secondo il regolamento (UE) 2016/429[^48] e il regolamento delegato (UE) 2020/689[^49]. Le garanzie sanitarie devono essere elencate nei certificati sanitari previsti dalle condizioni d’importazione armonizzate dell’UE relative al traffico intracomunitario.[^50]
 
-<sup>3</sup> Se non è prescritto un certificato sanitario, la partita deve essere provvista di un documento commerciale in formato cartaceo o elettronico.[^38]
+<sup>3</sup> Se non è prescritto un certificato sanitario, la partita deve essere provvista di un documento commerciale in formato cartaceo o elettronico.[^51]
 
-<sup>4</sup> Per i prodotti di cui all’allegato 1*a* OSOAn[^39] non sono richiesti né un certificato sanitario né un documento commerciale.[^40]
+<sup>4</sup> Per i prodotti di cui all’allegato 1*a* OSOAn[^52] non sono richiesti né un certificato sanitario né un documento commerciale.[^53]
 
 ###### Art. 7 Autorizzazioni
 
@@ -136,7 +220,7 @@ Per l’importazione di animali e prodotti animali si applicano le condizioni ar
 È necessaria un’autorizzazione dell’USAV per l’importazione di:
 
 - a. animali e prodotti animali che non soddisfano le condizioni armonizzate dell’UE relative al traffico intracomunitario, segnatamente per quanto concerne la reimportazione di animali ad unghia fessa dopo brevi soggiorni nell’ambito di esposizioni o manifestazioni analoghe;
-- b.[^41] sottoprodotti delle categorie 1 e 2 ai sensi degli articoli 5 e 6 OSOAn[^42], eccettuati i campioni destinati alla ricerca e i campioni diagnostici nonché i campioni commerciali e gli articoli da esposizioni ai sensi degli articoli 11 e 12 del regolamento (UE) n. 142/2011[^43];
+- b.[^54] sottoprodotti delle categorie 1 e 2 ai sensi degli articoli 5 e 6 OSOAn[^55], eccettuati i campioni destinati alla ricerca e i campioni diagnostici nonché i campioni commerciali e gli articoli da esposizioni ai sensi degli articoli 11 e 12 del regolamento (UE) n. 142/2011[^56];
 - c. animali e prodotti animali per i quali non vi sono condizioni armonizzate dell’UE relative al traffico intracomunitario.
 
 <sup>2</sup>
@@ -153,7 +237,7 @@ L’USAV può negare o revocare l’autorizzazione di cui al capoverso 1 lettera
 - a. esiste un elevato rischio di introdurre un’epizoozia tramite sottoprodotti di origine animale; oppure
 - b. la capacità complessiva degli impianti di eliminazione interessati è necessaria per l’eliminazione dei relativi sottoprodotti di origine animale nazionali.
 
-###### Art. 8[^44] Registrazione in TRACES
+###### Art. 8[^57] Registrazione in TRACES
 
 <sup>1</sup> Per l’importazione di animali e prodotti animali per cui devono essere emessi certificati sanitari mediante TRACES in base alle condizioni armonizzate dell’UE relative al traffico intracomunitario, l’azienda di destinazione, l’importatore e, se del caso, l’impresa di trasporto devono essere registrati in TRACES con le proprietà corrispondenti al loro ruolo riferito all’importazione.
 
@@ -171,11 +255,11 @@ L’importatore è tenuto a notificare preventivamente al veterinario cantonale,
 
 <sup>1</sup> I certificati sanitari devono essere emessi dall’autorità competente mediante TRACES prima dell’importazione, purché sia previsto dalle condizioni armonizzate dell’UE relative al traffico intracomunitario per la rispettiva categoria animale o per il rispettivo prodotto animale.
 
-<sup>2</sup> I certificati sanitari devono essere validi per l’intera partita. Devono essere allegati alla partita in originale cartaceo o elettronico e accompagnarla fino all’azienda di destinazione.[^45]
+<sup>2</sup> I certificati sanitari devono essere validi per l’intera partita. Devono essere allegati alla partita in originale cartaceo o elettronico e accompagnarla fino all’azienda di destinazione.[^58]
 
-<sup>3</sup> L’autorità competente deve firmare i certificati sanitari in formato cartaceo o elettronico. Là dove previsto, i certificati possono essere firmati anche da un’impresa autorizzata a emetterli.[^46]
+<sup>3</sup> L’autorità competente deve firmare i certificati sanitari in formato cartaceo o elettronico. Là dove previsto, i certificati possono essere firmati anche da un’impresa autorizzata a emetterli.[^59]
 
-<sup>4</sup> Il DFI stabilisce i requisiti formali dei certificati sanitari. Disciplina i certificati sostitutivi.[^47]
+<sup>4</sup> Il DFI stabilisce i requisiti formali dei certificati sanitari. Disciplina i certificati sostitutivi.[^60]
 
 ###### Art. 11 Documenti commerciali
 
@@ -194,7 +278,7 @@ L’USAV mette a disposizione in Internet i modelli per i certificati sanitari e
 
 <sup>1</sup> Le persone soggette all’obbligo di dichiarazione garantiscono che all’ufficio doganale siano presentati i documenti di accompagnamento, in caso di richiesta, durante un controllo a campione delle partite.
 
-<sup>2</sup> In caso di partite di animali a unghia fessa, gallinacei, palmipedi e struzioniformi la persona soggetta all’obbligo di dichiarazione deve indicare nella dichiarazione doganale il numero del certificato sanitario secondo TRACES oppure dell’autorizzazione dell’USAV.[^48]
+<sup>2</sup> In caso di partite di animali a unghia fessa, gallinacei, palmipedi e struzioniformi la persona soggetta all’obbligo di dichiarazione deve indicare nella dichiarazione doganale il numero del certificato sanitario secondo TRACES oppure dell’autorizzazione dell’USAV.[^61]
 
 ###### Art. 14 Importazione di derrate alimentari nel traffico turistico
 
@@ -206,7 +290,7 @@ Per le derrate alimentari di origine animale o contenenti una parte di derrate a
 
 <sup>2</sup> La paglia e altri prodotti agricoli simili che sono serviti da materiale d’imballaggio nonché strame e fieno provenienti da mezzi di trasporto degli animali e aeromobili devono essere eliminati senza indugio e in maniera innocua dopo il trasporto.
 
-###### Art. 16 Temperature durante il trasporto e l’immagazzinamento[^49]
+###### Art. 16 Temperature durante il trasporto e l’immagazzinamento[^62]
 
 <sup>1</sup> Per tutta la durata del trasporto di prodotti animali devono essere rispettati i livelli di temperatura indicati nel certificato sanitario.
 
@@ -224,9 +308,9 @@ Per le derrate alimentari di origine animale o contenenti una parte di derrate a
 
 <sup>3</sup> Se vengono trasportati animali ad unghia fessa, gallinacei, palmipedi e struzioniformi, non possono essere caricati altri animali.
 
-###### Art. 18[^50] Bestiame da macello
+###### Art. 18[^63] Bestiame da macello
 
-Il bestiame da macello può unicamente essere trasferito in una grande azienda ai sensi dell’articolo 3 lettera l dell’ordinanza del 16 dicembre 2016[^51] concernente la macellazione e il controllo delle carni.
+Il bestiame da macello può unicamente essere trasferito in una grande azienda ai sensi dell’articolo 3 lettera l dell’ordinanza del 16 dicembre 2016[^64] concernente la macellazione e il controllo delle carni.
 
 ###### Art. 19 Obbligo di notifica dell’azienda di destinazione
 
@@ -236,7 +320,7 @@ L’azienda di destinazione deve notificare entro 24 ore al veterinario cantonal
 - b. animali ad unghia fessa, gallinacei, palmipedi e struzioniformi;
 - c. api mellifere europee e bombi.
 
-###### Art. 19a[^52] Obbligo di registrazione dell’azienda di destinazione in caso di cessione di bombi importati
+###### Art. 19a[^65] Obbligo di registrazione dell’azienda di destinazione in caso di cessione di bombi importati
 
 Le aziende di destinazione che hanno importato bombi devono tenere un registro della cessione dei bombi importati. Devono essere registrate per scritto almeno le seguenti indicazioni:
 
@@ -244,7 +328,7 @@ Le aziende di destinazione che hanno importato bombi devono tenere un registro d
 - b. il nome e l’indirizzo del destinatario;
 - c. il numero di colonie di bombi cedute.
 
-###### Art. 20[^53] Obbligo di conservazione dell’azienda di destinazione
+###### Art. 20[^66] Obbligo di conservazione dell’azienda di destinazione
 
 Le aziende di destinazione devono conservare per tre anni a decorrere dal giorno in cui arriva la partita i certificati sanitari per gli animali e i prodotti animali di cui all’articolo 19. Anche le registrazioni di cui all’articolo 19*a* sulla cessione delle colonie di bombi importate devono essere conservate per tre anni e presentate su richiesta agli organi di polizia delle epizoozie.
 
@@ -262,9 +346,9 @@ Le aziende di destinazione devono conservare per tre anni a decorrere dal giorno
 
 <sup>2</sup> Devono provvedere affinché gli animali siano curati durante la loro permanenza all’aeroporto.
 
-<sup>3</sup> Per le imprese che prestano servizi di sdoganamento di animali vivi valgono per analogia i requisiti applicabili alle pensioni per animali fissati nella legislazione sulla protezione degli animali, in particolare gli articoli 101–102 OPAn<sup>[^54]</sup>.
+<sup>3</sup> Per le imprese che prestano servizi di sdoganamento di animali vivi valgono per analogia i requisiti applicabili alle pensioni per animali fissati nella legislazione sulla protezione degli animali, in particolare gli articoli 101–102 OPAn<sup>[^67]</sup>.
 
-###### Art. 23[^55] Obblighi degli esercenti di aeroporti
+###### Art. 23[^68] Obblighi degli esercenti di aeroporti
 
 Gli esercenti di aeroporti devono richiamare l’attenzione delle imprese che prestano servizi di sdoganamento sui loro obblighi secondo l’articolo 22.
 
@@ -290,7 +374,7 @@ Si applicano per analogia le seguenti disposizioni:
 - c. articoli 10–13 (documenti di accompagnamento);
 - d. articolo 14 (importazione di derrate alimentari nel traffico turistico);
 - e. articolo 15 capoverso 1 (condizioni d’igiene nel trasporto);
-- f.[^56] articolo 16 (temperature durante il trasporto e l’immagazzinamento);
+- f.[^69] articolo 16 (temperature durante il trasporto e l’immagazzinamento);
 - g. articoli 21–23 (obblighi delle persone interessate).
 
 # Sezione 4: Esportazione
@@ -305,7 +389,7 @@ Per l’esportazione di animali e prodotti animali dal territorio d’importazio
 - b. articoli 10–13 (documenti di accompagnamento);
 - c. articolo 14 (importazione di derrate alimentari nel traffico turistico);
 - d. articolo 15 capoverso 1 (condizioni d’igiene nel trasporto);
-- e.[^57] articolo 16 (temperature durante il trasporto e l’immagazzinamento).
+- e.[^70] articolo 16 (temperature durante il trasporto e l’immagazzinamento).
 
 <sup>2</sup> Valgono inoltre eventuali altre condizioni di polizia sanitaria del Paese di destinazione.
 
@@ -321,7 +405,7 @@ Le uova da cova possono solamente essere esportate se le uova stesse e gli imbal
 
 I seguenti sottoprodotti di origine animale possono essere esportati soltanto con un’autorizzazione dell’USAV:
 
-- a. i sottoprodotti delle categorie 1 e 2 ai sensi degli articoli 5 e 6 OSOAn[^58], eccettuati i campioni destinati alla ricerca e i campioni diagnostici nonché i campioni commerciali e gli articoli da esposizioni ai sensi degli articoli 11 e 12 del regolamento (UE) n. 142/2011[^59];
+- a. i sottoprodotti delle categorie 1 e 2 ai sensi degli articoli 5 e 6 OSOAn[^71], eccettuati i campioni destinati alla ricerca e i campioni diagnostici nonché i campioni commerciali e gli articoli da esposizioni ai sensi degli articoli 11 e 12 del regolamento (UE) n. 142/2011[^72];
 - b. i sottoprodotti di origine animale della categoria 3 ai sensi dell’articolo 7 OSOAN, eccettuati i prodotti di cui all’articolo 39 capoverso 3 OSOAN.
 
 <sup>2</sup>
@@ -337,20 +421,20 @@ L’USAV rilascia l’autorizzazione se:
 
 ###### Art. 28 Documenti di accompagnamento per sottoprodotti di origine animale
 
-I seguenti sottoprodotti di origine animale possono essere esportati soltanto se la partita è provvista di un certificato sanitario in formato cartaceo o elettronico emesso mediante TRACES:[^60]
+I seguenti sottoprodotti di origine animale possono essere esportati soltanto se la partita è provvista di un certificato sanitario in formato cartaceo o elettronico emesso mediante TRACES:[^73]
 
 - a. sottoprodotti di origine animale ai sensi dell’articolo 27 capoverso 1 lettera a;
-- b.[^61] proteine animali trasformate ai sensi dell’articolo 3 lettera h<sup>bis</sup> OSOAn[^62].
+- b.[^74] proteine animali trasformate ai sensi dell’articolo 3 lettera h<sup>bis</sup> OSOAn[^75].
 
 ###### Art. 29 Disposizioni per l’eliminazione di determinati sottoprodotti di origine animale
 
-Per i sottoprodotti di origine animale ai sensi degli articoli 27 e 28 destinati a essere eliminati all’estero si applicano, per quanto attiene alla loro raccolta, alla loro identificazione e ai documenti di accompagnamento, ad integrazione degli articoli 19 e 20 OSOAN[^63], le disposizioni di cui all’allegato VIII capi I–III del regolamento (UE) n. 142/2011[^64].
+Per i sottoprodotti di origine animale ai sensi degli articoli 27 e 28 destinati a essere eliminati all’estero si applicano, per quanto attiene alla loro raccolta, alla loro identificazione e ai documenti di accompagnamento, ad integrazione degli articoli 19 e 20 OSOAN[^76], le disposizioni di cui all’allegato VIII capi I–III del regolamento (UE) n. 142/2011[^77].
 
 ###### Art. 30 Carne bovina proveniente da Paesi che non vietano l’uso di sostanze ormonali per accrescere le prestazioni
 
 È vietato esportare dal territorio doganale verso gli Stati membri dell’UE e le enclavi doganali carne bovina delle voci di tariffa 0201.2091, 0202.2091, 0201.3091 e 0202.3091 proveniente da Paesi che non vietano l’uso di sostanze ormonali per accrescere le prestazioni.
 
-###### Art. 31[^65] Registrazione in TRACES
+###### Art. 31[^78] Registrazione in TRACES
 
 <sup>1</sup> Per l’esportazione di animali e prodotti animali per cui devono essere emessi certificati sanitari mediante TRACES in base alle condizioni armonizzate dell’UE relative al traffico intracomunitario, l’azienda di provenienza, l’esportatore e, se del caso, l’impresa di trasporto devono essere registrati in TRACES con le proprietà corrispondenti al loro ruolo riferito all’esportazione.
 
@@ -368,13 +452,13 @@ Il pascolo transfrontaliero per l’estivazione, lo svernamento e il pascolo gio
 
 # Sezione 6: Controlli e misure
 
-###### Art. 34[^66] Controllo dell’importazione e del transito
+###### Art. 34[^79] Controllo dell’importazione e del transito
 
 <sup>1</sup> In caso di partite importate di animali a unghia fessa, gallinacei, palmipedi e struzioniformi notificate al momento della dichiarazione doganale tramite il sistema «e‑dec» viene effettuato un confronto elettronico con i dati contenuti in TRACES e nel sistema informatico OITE (art. 42*a*). Con il confronto dei dati si verifica se esistono il certificato sanitario oppure l’autorizzazione richiesti.
 
-<sup>2</sup> In caso di partite di animali a unghia fessa, gallinacei, palmipedi e struzioniformi non notificate tramite il sistema «e—dec», l’UDSC controlla in funzione dei rischi se sono provviste dei certificati sanitari o dalle autorizzazioni richiesti.[^67]
+<sup>2</sup> In caso di partite di animali a unghia fessa, gallinacei, palmipedi e struzioniformi non notificate tramite il sistema «e—dec», l’UDSC controlla in funzione dei rischi se sono provviste dei certificati sanitari o dalle autorizzazioni richiesti.[^80]
 
-<sup>3</sup> Nelle restanti partite importate e in transito, l’UDSC può controllare a campione se sono provviste dei documenti di accompagnamento necessari.[^68]
+<sup>3</sup> Nelle restanti partite importate e in transito, l’UDSC può controllare a campione se sono provviste dei documenti di accompagnamento necessari.[^81]
 
 ###### Art. 35 Sorveglianza veterinaria ufficiale
 
@@ -395,9 +479,11 @@ Si effettua una sorveglianza veterinaria ufficiale basata sui rischi per:
 
 <sup>1</sup> Se l’UDSC constata che vi sono animali o prodotti animali che non soddisfano le condizioni di importazione, transito o esportazione, lo comunica all’autorità competente del Cantone sul cui territorio è avvenuto il controllo.
 
+<sup>1bis</sup> Se, al momento dell’importazione, constata che vi sono pellicce, prodotti di pellicceria o prodotti derivati dai pinnipedi la cui importazione è vietata, l’UDSC lo comunica all’USAV.[^82]
+
 <sup>2</sup> L’UDSC fornisce, su richiesta, all’autorità cantonale competente informazioni riguardo a tutti i fatti importanti e le consente di esaminare gli atti.
 
-###### Art. 36a[^69] Misure al momento della dichiarazione doganale tramite il sistema «e-dec»
+###### Art. 36a[^83] Misure al momento della dichiarazione doganale tramite il sistema «e-dec»
 
 Se dall’esame secondo l’articolo 34 capoverso 1 emerge che non esistono il certificato sanitario oppure l’autorizzazione richiesti, è inviata automaticamente una notifica all’autorità cantonale competente nel luogo dell’azienda di destinazione.
 
@@ -405,9 +491,15 @@ Se dall’esame secondo l’articolo 34 capoverso 1 emerge che non esistono il c
 
 <sup>1</sup> Se gli animali e i prodotti animali non soddisfano le condizioni per l’importazione, il transito o l’esportazione, l’autorità cantonale competente adotta le misure necessarie per proteggere la salute dell’uomo e dell’animale.
 
+<sup>1bis</sup> Se un’autorità cantonale constata che vi sono pellicce, prodotti di pellicceria o prodotti derivati dai pinnipedi la cui importazione è vietata, l’UDSC lo comunica all’USAV.[^84]
+
 <sup>2</sup> Se privati o organi diversi dall’UDSC notificano animali o prodotti animali importati o fatti transitare all’interno del territorio d’importazione illegalmente, l’autorità cantonale competente ne informa l’UDSC.
 
 <sup>3</sup> L’autorità può decidere in particolare il respingimento e il sequestro degli animali o dei prodotti animali o l’abbattimento degli animali. L’autorità che ha ordinato un sequestro di animali ricovera gli animali sequestrati in un luogo da essa designato, a spese e a rischio dell’autore dell’infrazione.
+
+###### Art. 37a[^85] Misure dell’USAV nel caso di importazione illegale di pellicce, prodotti di pellicceria o prodotti derivati dai pinnipedi
+
+Nel caso di notifiche ai sensi dell’articolo 36 capoverso 1<sup>bis</sup> o 37 capoverso 1<sup>bis</sup>, l’USAV può prelevare campioni per identificare pellicce, prodotti di pellicceria o prodotti derivati dai pinnipedi. Respinge le pellicce, i prodotti di pellicceria e i prodotti derivati dai pinnipedi la cui importazione è vietata.
 
 # Sezione 7: Sistema informatico TRACES
 
@@ -428,20 +520,20 @@ Devono essere registrate in TRACES le seguenti autorità e persone:
 
 <sup>3</sup> Le autorità e le persone registrate devono comunicare senza indugio all’USAV i cambiamenti d’indirizzo.
 
-###### Art. 39[^70] Accesso
+###### Art. 39[^86] Accesso
 
 Hanno accesso a TRACES le persone che soddisfanno le condizioni seguenti:
 
 - a. l’autorità o l’azienda per la quale lavorano è registrata in TRACES;
 - b. hanno frequentato un corso di formazione proposto dall’autorità cantonale competente oppure l’autorità o l’azienda confermano che tali persone possiedono le conoscenze necessarie per utilizzare TRACES.
 
-###### Art. 39a[^71] Trattamento dei dati
+###### Art. 39a[^87] Trattamento dei dati
 
 <sup>1</sup> Le aziende possono inserire dati sulle loro partite e modificarli fino al controllo della partita.
 
 <sup>2</sup> Le autorità possono trattare i dati delle partite nella misura in cui rientrano nel loro ambito di competenza.
 
-###### Art. 40[^72] Organizzazione dei corsi di formazione
+###### Art. 40[^88] Organizzazione dei corsi di formazione
 
 <sup>1</sup> L’USAV organizza i corsi di formazione per l’UDSC e i responsabili TRACES dei servizi cantonali. Per la frequentazione di questi corsi non è riscosso alcun emolumento.
 
@@ -458,9 +550,9 @@ I responsabili TRACES dei servizi cantonali organizzano i corsi di formazione pe
 
 <sup>2</sup> Ogni ufficio cantonale registrato deve designare un responsabile TRACES.
 
-###### Art. 41a[^73] Collegamento
+###### Art. 41a[^89] Collegamento
 
-Il collegamento di TRACES con il sistema «e-dec» è disciplinato dall’articolo 101*a* OITE-PT[^74].
+Il collegamento di TRACES con il sistema «e-dec» è disciplinato dall’articolo 101*a* OITE-PT[^90].
 
 ###### Art. 42 Coordinamento
 
@@ -468,11 +560,11 @@ Il collegamento di TRACES con il sistema «e-dec» è disciplinato dall’artico
 
 <sup>2</sup> Può emanare direttive tecniche relative a TRACES.
 
-# Sezione 7a:[^75] Sistema informatico OITE
+# Sezione 7a:[^91] Sistema informatico OITE
 
 ###### Art. 42a
 
-<sup>1</sup> Per l’importazione e l’esportazione di animali e prodotti animali di cui alla presente ordinanza il sistema informatico OITE contiene i dati di cui all’articolo 102*b* OITE-PT[^76] nonché i dati sull’esportatore.
+<sup>1</sup> Per l’importazione e l’esportazione di animali e prodotti animali di cui alla presente ordinanza il sistema informatico OITE contiene i dati di cui all’articolo 102*b* OITE-PT[^92] nonché i dati sull’esportatore.
 
 <sup>2</sup> Per il rimanente sono applicabili gli articoli 102*°* e 102*c*–102*i* OITE-PT.
 
@@ -484,7 +576,7 @@ La totalità delle le tasse e dci costi legati all’importazione, al transito e
 
 ###### Art. 44 Tasse dell’USAV
 
-L’ammontare delle tasse per i servizi e le decisioni dellʼUSAV è disciplinato dallʼordinanza del 30 ottobre 1985[^77] sulle tasse dellʼUSAV.
+L’ammontare delle tasse per i servizi e le decisioni dellʼUSAV è disciplinato dallʼordinanza del 30 ottobre 1985[^93] sulle tasse dellʼUSAV.
 
 ###### Art. 45 Riscossione delle tasse da parte dei Cantoni
 
@@ -494,15 +586,15 @@ I Cantoni possono riscuotere tasse conformemente al diritto cantonale per i serv
 
 ###### Art. 46 Decisioni e rimedi giuridici
 
-<sup>1</sup> Per le autorizzazioni e le altre decisioni dell’USAV si applica la legge federale del 20 dicembre 1968[^78] sulla procedura amministrativa. Per le opposizioni si applica inoltre l’articolo 59*b* LFE.
+<sup>1</sup> Per le autorizzazioni e le altre decisioni dell’USAV si applica la legge federale del 20 dicembre 1968[^94] sulla procedura amministrativa. Per le opposizioni si applica inoltre l’articolo 59*b* LFE.
 
-<sup>2</sup> Le opposizioni e i ricorsi rientranti nel campo d’applicazione della legislazione sulle derrate alimentari sono disciplinati dagli articoli 67–71 LDerr.[^79]
+<sup>2</sup> Le opposizioni e i ricorsi rientranti nel campo d’applicazione della legislazione sulle derrate alimentari sono disciplinati dagli articoli 67–71 LDerr.[^95]
 
 <sup>3</sup> La procedura delle autorità cantonali d’esecuzione è retta dal diritto procedurale del rispettivo Cantone.
 
 ###### Art. 47 Notifica di infrazioni
 
-Il veterinario cantonale o il chimico cantonale notifica all’autorità competente per il perseguimento penale le infrazioni riscontrate alla legislazione sulle epizoozie, sulla protezione degli animali e sulle derrate alimentari, in particolare quelle concernenti:[^80]
+Il veterinario cantonale o il chimico cantonale notifica all’autorità competente per il perseguimento penale le infrazioni riscontrate alla legislazione sulle epizoozie, sulla protezione degli animali e sulle derrate alimentari, in particolare quelle concernenti:[^96]
 
 - a. l’identità e la provenienza degli animali o dei prodotti animali;
 - b. la tutela della salute umana e animale; o
@@ -510,13 +602,13 @@ Il veterinario cantonale o il chimico cantonale notifica all’autorità compete
 
 ###### Art. 48 Perseguimento penale
 
-<sup>1</sup> In caso di importazione o transito illegali l’autorità cantonale competente per il perseguimento penale promuove un’azione penale. Se simultaneamente è commessa un’infrazione alla LD[^81] o alla legge del 12 giugno 2009[^82] sull’IVA, è l’UDSC a promuovere un’azione penale.
+<sup>1</sup> In caso di importazione o transito illegali l’autorità cantonale competente per il perseguimento penale promuove un’azione penale. Se simultaneamente è commessa un’infrazione alla LD[^97] o alla legge del 12 giugno 2009[^98] sull’IVA, è l’UDSC a promuovere un’azione penale.
 
 <sup>2</sup> Su richiesta dell’autorità cantonale competente per il perseguimento penale, l’UDSC notifica ed esegue i decreti penali e le decisioni penali per infrazioni che sono state oggetto di un’inchiesta da parte di quest’ultimo.
 
 <sup>3</sup> In caso di esportazione illegale l’autorità cantonale competente per il perseguimento penale promuove un’azione penale.
 
-<sup>4</sup> È fatto salvo l’articolo 37 LDerr.[^83]
+<sup>4</sup> È fatto salvo l’articolo 37 LDerr.[^99]
 
 # Sezione 10: Disposizioni finali
 
@@ -540,86 +632,107 @@ Il veterinario cantonale o il chimico cantonale notifica all’autorità compete
 
 <sup>2</sup> L’articolo 22 capoverso 3 entra in vigore il 1° luglio 2016.
 
-[^1]: Nuovo testo giusta il n. I dell’O del 31 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 269).
+###### Art. 52[^100] Disposizione transitoria della modifica del 28 maggio 2025
+
+Le pellicce e i prodotti di pellicceria non contemplati dagli articoli 5*c* o 5*d*possono essere importati fino al 30 giugno 2027 e venduti fino al 30 giugno 2029.
+
+[^1]: Nuovo testo giusta la cifra I dell’O del 31 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 269).
 [^2]: RS 455
 [^3]: RS 817.0
 [^4]: RS 916.40
 [^5]: RS 0.916.026.81
-[^6]: Nuovo testo giusta il n. I dell’O del 15 gen. 2020, in vigore dal 1° mar. 2020 (RU 2020 423).
-[^7]: Nuovo testo giusta il n. I dell’O del 31 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 269).
-[^8]: Nuovo testo giusta il n. I dell’O del 3 mar. 2017, in vigore dal 1° apr. 2017 (RU 2017 1671).
+[^6]: Nuovo testo giusta la cifra I dell’O del 15 gen. 2020, in vigore dal 1° mar. 2020 (RU 2020 423).
+[^7]: Nuovo testo giusta la cifra I dell’O del 31 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 269).
+[^8]: Nuovo testo giusta la cifra I dell’O del 3 mar. 2017, in vigore dal 1° apr. 2017 (RU 2017 1671).
 [^9]: RS 916.443.10
-[^10]: Nuovo testo giusta il n. I dell’O del 3 mar. 2017, in vigore dal 1° apr. 2017 (RU 2017 1671).
+[^10]: Nuovo testo giusta la cifra I dell’O del 3 mar. 2017, in vigore dal 1° apr. 2017 (RU 2017 1671).
 [^11]: RS 916.443.14
 [^12]: RS 916.401
 [^13]: RS 817.02
 [^14]: [RU 2017 359; 2018 1251. RU 2020 2465 art. 116]. Vedi ora l’O del 27 mag. 2020 (RS 817.042).
-[^15]: Nuovo testo giusta il n. I dell’O del 15 gen. 2020, in vigore dal 1° mar. 2020 (RU 2020 423).
+[^15]: Nuovo testo giusta la cifra I dell’O del 15 gen. 2020, in vigore dal 1° mar. 2020 (RU 2020 423).
 [^16]: RS 455.1
 [^17]: RS 453.0
-[^18]: Nuovo testo giusta il n. I dell’O del 31 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 269).
-[^19]: Nuovo testo giusta il n. I dell’O del 31 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 269).
-[^20]: Nuovo testo giusta il n. I dell’O del 15 gen. 2020, in vigore dal 1° mar. 2020 (RU 2020 423).
-[^21]: Nuovo testo giusta il n. I dell’O del 15 gen. 2020, in vigore dal 1° mar. 2020 (RU 2020 423).
+[^18]: Nuovo testo giusta la cifra I dell’O del 31 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 269).
+[^19]: Nuovo testo giusta la cifra I dell’O del 31 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 269).
+[^20]: Nuovo testo giusta la cifra I dell’O del 15 gen. 2020, in vigore dal 1° mar. 2020 (RU 2020 423).
+[^21]: Nuovo testo giusta la cifra I dell’O del 15 gen. 2020, in vigore dal 1° mar. 2020 (RU 2020 423).
 [^22]: RS 916.441.22
-[^23]: Nuovo testo giusta il n. I dell’O del 31 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 269).
+[^23]: Nuovo testo giusta la cifra I dell’O del 31 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 269).
 [^24]: Regolamento (UE) 2017/625 del Parlamento europeo e del Consiglio, del 15 marzo 2017, relativo ai controlli ufficiali e alle altre attività ufficiali effettuati per garantire l’applicazione della legislazione sugli alimenti e sui mangimi, delle norme sulla salute e sul benessere degli animali, sulla sanità delle piante nonché sui prodotti fitosanitari, recante modifica dei regolamenti (CE) n. 999/2001, (CE) n. 396/2005, (CE) n. 1069/2009, (CE) n. 1107/2009, (UE) n. 1151/2012, (UE) n. 652/2014, (UE) 2016/429 e (UE) 2016/2031 del Parlamento europeo e del Consiglio, dei regolamenti (CE) n. 1/2005 e (CE) n. 1099/2009 del Consiglio e delle direttive 98/58/CE, 1999/74/CE, 2007/43/CE, 2008/119/CE e 2008/120/CE del Consiglio, e che abroga i regolamenti (CE) n. 854/2004 e (CE) n. 882/2004 del Parlamento europeo e del Consiglio, le direttive 89/608/CEE, 89/662/CEE, 90/425/CEE, 91/496/CEE, 96/23/CE, 96/93/CE e 97/78/CE del Consiglio e la decisione 92/438/CEE del Consiglio (regolamento sui controlli ufficiali), GU L 95 del 7.4.2017, pag. 1; modificato da ultimo dal regolamento (UE) 2021/1756, GU L 357 dell’8.10.2021, pag. 27.
-[^25]: Introdotta dal n. I dell’O del 3 mar. 2017, in vigore dal 1° apr. 2017 (RU 2017 1671).
+[^25]: Introdotta dalla cifra I dell’O del 3 mar. 2017, in vigore dal 1° apr. 2017 (RU 2017 1671).
 [^26]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589). Di detta mod. è tenuto conto in tutto il presente testo.
 [^27]: RS 631.0
-[^28]: Nuovo testo giusta il n. I dell’O del 15 gen. 2020, in vigore dal 1° mar. 2020 (RU 2020 423).
+[^28]: Nuovo testo giusta la cifra I dell’O del 15 gen. 2020, in vigore dal 1° mar. 2020 (RU 2020 423).
 [^29]: RS 631.0
-[^30]: Introdotto dal n. I dell’O del 3 mar. 2017, in vigore dal 1° apr. 2017 (RU 2017 1671).
-[^31]: Regolamento (CE) n. 1007/2009 del Parlamento europeo e del Consiglio, del 16 settembre 2009, sul commercio dei prodotti derivati dalla foca, GU L 286 del 31.10.2009, pag. 36; modificato da ultimo dal regolamento (UE) 2015/1775, GU L 262 del 7.10.2015, pag. 1.
-[^32]: Nuovo testo giusta il n. I dell’O del 15 gen. 2020, in vigore dal 1° mar. 2020 (RU 2020 423).
-[^33]: Regolamento di esecuzione (UE) 2015/1850 della Commissione, del 13 ottobre 2015, recante modalità di applicazione del regolamento (CE) n. 1007/2009 del Parlamento europeo e del Consiglio sul commercio dei prodotti derivati dalla foca, versione della GU L 271 del 16.10.2015, p. 1.
-[^34]: Nuovo testo giusta il n. I dell’O del 15 gen. 2020, in vigore dal 1° mar. 2020 (RU 2020 423).
-[^35]: Regolamento (UE) 2016/429 del Parlamento europeo e del Consiglio, del 9 marzo 2016, relativo alle malattie animali trasmissibili e che modifica e abroga taluni atti in materia di sanità animale («normativa in materia di sanità animale»), GU L 84 del 31.3.2016, pag. 1; modificato da ultimo dal regolamento delegato (UE) 2018/1629, GU L 272 del 31.10.2018, pag. 11.
-[^36]: Regolamento delegato (UE) 2020/689 della Commissione, del 17 dicembre 2019, che integra il regolamento (UE) 2016/429 del Parlamento europeo e del Consiglio per quanto riguarda le norme relative alla sorveglianza, ai programmi di eradicazione e allo status di indenne da malattia per determinate malattie elencate ed emergenti, GU L 174 del 3.6.2020, pag. 211; modificato da ultimo dal regolamento delegato (UE) 2023/1798, GU L 233 del 21.9.2023, pag. 24.
-[^37]: Nuovo testo giusta il n. I dell’O del 31 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 269).
-[^38]: Nuovo testo giusta il n. I dell’O del 15 gen. 2020, in vigore dal 1° mar. 2020 (RU 2020 423).
-[^39]: RS 916.441.22
-[^40]: Introdotto dal n. I dell’O del 31 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 269).
-[^41]: Nuovo testo giusta il n. I dell’O del 31 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 269).
-[^42]: RS 916.441.22
-[^43]: Regolamento (UE) n. 142/2011 della Commissione, del 25 febbraio 2011, recante disposizioni di applicazione del regolamento (CE) n. 1069/2009 del Parlamento europeo e del Consiglio recante norme sanitarie relative ai sottoprodotti di origine animale e ai prodotti derivati non destinati al consumo umano, e della direttiva 97/78/CE del Consiglio per quanto riguarda taluni campioni e articoli non sottoposti a controlli veterinari alla frontiera, GU L 54 del 26.2.2011, pag. 1; modificato da ultimo dal regolamento (UE) 2023/2613, GU L, 2023/2613, 24.11.2023.
-[^44]: Nuovo testo giusta il n. I dell’O del 31 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 269).
-[^45]: Nuovo testo giusta il n. I dell’O del 15 gen. 2020, in vigore dal 1° mar. 2020 (RU 2020 423).
-[^46]: Nuovo testo giusta il n. I dell’O del 15 gen. 2020, in vigore dal 1° mar. 2020 (RU 2020 423).
-[^47]: Nuovo testo giusta il n. I dell’O del 31 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 269).
-[^48]: Nuovo testo giusta il n. I dell’O del 3 mar. 2017, in vigore dal 1° apr. 2017 (RU 2017 1671).
-[^49]: Nuovo testo giusta il n. I dell’O del 15 gen. 2020, in vigore dal 1° mar. 2020 (RU 2020 423).
-[^50]: Nuovo testo giusta il n. I dell’O del 15 gen. 2020, in vigore dal 1° mar. 2020 (RU 2020 423).
-[^51]: RS 817.190
-[^52]: Introdotto dal n. I dell’O del 31 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 269).
-[^53]: Nuovo testo giusta il n. I dell’O del 31 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 269).
-[^54]: RS 455.1
-[^55]: Nuovo testo giusta il n. I dell’O del 31 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 269).
-[^56]: Nuovo testo giusta il n. I dell’O del 15 gen. 2020, in vigore dal 1° mar. 2020 (RU 2020 423).
-[^57]: Nuovo testo giusta il n. I dell’O del 15 gen. 2020, in vigore dal 1° mar. 2020 (RU 2020 423).
-[^58]: RS 916.441.22
-[^59]: Cfr. nota a piè di pagina relativa all’art. 7 cpv. 1 lett. b.
-[^60]: Nuovo testo giusta il n. I dell’O del 15 gen. 2020, in vigore dal 1° mar. 2020 (RU 2020 423).
-[^61]: Nuovo testo giusta il n. I dell’O del 15 gen. 2020, in vigore dal 1° mar. 2020 (RU 2020 423).
-[^62]: RS 916.441.22
-[^63]: RS 916.441.22
-[^64]: Cfr. nota a piè di pagina relativa all’art. 7 cpv. 1 lett. b.
-[^65]: Nuovo testo giusta il n. I dell’O del 31 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 269).
-[^66]: Nuovo testo giusta il n. I dell’O del 3 mar. 2017, in vigore dal 1° apr. 2017 (RU 2017 1671).
-[^67]: Nuovo testo giusta il n. I dell’O del 15 gen. 2020, in vigore dal 1° mar. 2020 (RU 2020 423).
-[^68]: Nuovo testo giusta il n. I dell’O del 15 gen. 2020, in vigore dal 1° mar. 2020 (RU 2020 423).
-[^69]: Introdotto dal n. I dell’O del 3 mar. 2017, in vigore dal 1° apr. 2017 (RU 2017 1671).
-[^70]: Nuovo testo giusta il n. I dell’O del 31 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 269).
-[^71]: Introdotto dal n. I dell’O del 31 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 269).
-[^72]: Nuovo testo giusta il n. I dell’O del 31 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 269).
-[^73]: Introdotto dal n. I dell’O del 3 mar. 2017, in vigore dal 1° apr. 2017 (RU 2017 1671).
-[^74]: RS 916.443.10
-[^75]: Introdotta dal n. I dell’O del 3 mar. 2017, in vigore dal 1° apr. 2017 (RU 2017 1671).
-[^76]: RS 916.443.10
-[^77]: RS 916.472
-[^78]: RS 172.021
-[^79]: Nuovo testo giusta il n. I dell’O del 15 gen. 2020, in vigore dal 1° mar. 2020 (RU 2020 423).
-[^80]: Nuovo testo giusta il n. I dell’O del 3 mar. 2017, in vigore dal 1° apr. 2017 (RU 2017 1671).
-[^81]: RS 631.0
-[^82]: RS 641.20
-[^83]: Nuovo testo giusta il n. I dell’O del 15 gen. 2020, in vigore dal 1° mar. 2020 (RU 2020 423).
+[^30]: Introdotto dalla cifra I dell’O del 28 mag. 2025, in vigore dal 1° lug. 2025 (RU 2025 374).
+[^31]: RS 944.022
+[^32]: Introdotto dalla cifra I dell’O del 28 mag. 2025, in vigore dal 1° lug. 2025 (RU 2025 374).
+[^33]: Introdotto dalla cifra I dell’O del 28 mag. 2025, in vigore dal 1° lug. 2025 (RU 2025 374).
+[^34]: Introdotto dalla cifra I dell’O del 28 mag. 2025, in vigore dal 1° lug. 2025 (RU 2025 374).
+[^35]: Introdotto dalla cifra I dell’O del 28 mag. 2025, in vigore dal 1° lug. 2025 (RU 2025 374).
+[^36]: La norma può essere consultata gratuitamente od ottenuta a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^37]: Introdotto dalla cifra I dell’O del 28 mag. 2025, in vigore dal 1° lug. 2025 (RU 2025 374).
+[^38]: La norma può essere consultata gratuitamente od ottenuta a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch
+[^39]: Introdotto dalla cifra I dell’O del 28 mag. 2025, in vigore dal 1° lug. 2025 (RU 2025 374).
+[^40]: Introdotto dalla cifra I dell’O del 28 mag. 2025, in vigore dal 1° lug. 2025 (RU 2025 374).
+[^41]: Introdotto dalla cifra I dell’O del 28 mag. 2025, in vigore dal 1° lug. 2025 (RU 2025 374).
+[^42]: Originario art. 5a. Introdotto dalla cifra I dell’O del 3 mar. 2017, in vigore dal 1° apr. 2017 (RU 2017 1671).
+[^43]: Regolamento (CE) n. 1007/2009 del Parlamento europeo e del Consiglio, del 16 settembre 2009, sul commercio dei prodotti derivati dalla foca, GU L 286 del 31.10.2009, pag. 36; modificato da ultimo dal regolamento (UE) 2015/1775, GU L 262 del 7.10.2015, pag. 1.
+[^44]: Nuovo testo giusta la cifra I dell’O del 15 gen. 2020, in vigore dal 1° mar. 2020 (RU 2020 423).
+[^45]: Regolamento di esecuzione (UE) 2015/1850 della Commissione, del 13 ottobre 2015, recante modalità di applicazione del regolamento (CE) n. 1007/2009 del Parlamento europeo e del Consiglio sul commercio dei prodotti derivati dalla foca, versione della GU L 271 del 16.10.2015, p. 1.
+[^46]: Nuovo testo giusta la cifra I dell’O del 28 mag. 2025, in vigore dal 1° lug. 2025 (RU 2025 374).
+[^47]: Nuovo testo giusta la cifra I dell’O del 15 gen. 2020, in vigore dal 1° mar. 2020 (RU 2020 423).
+[^48]: Regolamento (UE) 2016/429 del Parlamento europeo e del Consiglio, del 9 marzo 2016, relativo alle malattie animali trasmissibili e che modifica e abroga taluni atti in materia di sanità animale («normativa in materia di sanità animale»), GU L 84 del 31.3.2016, pag. 1; modificato da ultimo dal regolamento delegato (UE) 2018/1629, GU L 272 del 31.10.2018, pag. 11.
+[^49]: Regolamento delegato (UE) 2020/689 della Commissione, del 17 dicembre 2019, che integra il regolamento (UE) 2016/429 del Parlamento europeo e del Consiglio per quanto riguarda le norme relative alla sorveglianza, ai programmi di eradicazione e allo status di indenne da malattia per determinate malattie elencate ed emergenti, GU L 174 del 3.6.2020, pag. 211; modificato da ultimo dal regolamento delegato (UE) 2023/1798, GU L 233 del 21.9.2023, pag. 24.
+[^50]: Nuovo testo giusta la cifra I dell’O del 31 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 269).
+[^51]: Nuovo testo giusta la cifra I dell’O del 15 gen. 2020, in vigore dal 1° mar. 2020 (RU 2020 423).
+[^52]: RS 916.441.22
+[^53]: Introdotto dalla cifra I dell’O del 31 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 269).
+[^54]: Nuovo testo giusta la cifra I dell’O del 31 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 269).
+[^55]: RS 916.441.22
+[^56]: Regolamento (UE) n. 142/2011 della Commissione, del 25 febbraio 2011, recante disposizioni di applicazione del regolamento (CE) n. 1069/2009 del Parlamento europeo e del Consiglio recante norme sanitarie relative ai sottoprodotti di origine animale e ai prodotti derivati non destinati al consumo umano, e della direttiva 97/78/CE del Consiglio per quanto riguarda taluni campioni e articoli non sottoposti a controlli veterinari alla frontiera, GU L 54 del 26.2.2011, pag. 1; modificato da ultimo dal regolamento (UE) 2023/2613, GU L, 2023/2613, 24.11.2023.
+[^57]: Nuovo testo giusta la cifra I dell’O del 31 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 269).
+[^58]: Nuovo testo giusta la cifra I dell’O del 15 gen. 2020, in vigore dal 1° mar. 2020 (RU 2020 423).
+[^59]: Nuovo testo giusta la cifra I dell’O del 15 gen. 2020, in vigore dal 1° mar. 2020 (RU 2020 423).
+[^60]: Nuovo testo giusta la cifra I dell’O del 31 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 269).
+[^61]: Nuovo testo giusta la cifra I dell’O del 3 mar. 2017, in vigore dal 1° apr. 2017 (RU 2017 1671).
+[^62]: Nuovo testo giusta la cifra I dell’O del 15 gen. 2020, in vigore dal 1° mar. 2020 (RU 2020 423).
+[^63]: Nuovo testo giusta la cifra I dell’O del 15 gen. 2020, in vigore dal 1° mar. 2020 (RU 2020 423).
+[^64]: RS 817.190
+[^65]: Introdotto dalla cifra I dell’O del 31 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 269).
+[^66]: Nuovo testo giusta la cifra I dell’O del 31 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 269).
+[^67]: RS 455.1
+[^68]: Nuovo testo giusta la cifra I dell’O del 31 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 269).
+[^69]: Nuovo testo giusta la cifra I dell’O del 15 gen. 2020, in vigore dal 1° mar. 2020 (RU 2020 423).
+[^70]: Nuovo testo giusta la cifra I dell’O del 15 gen. 2020, in vigore dal 1° mar. 2020 (RU 2020 423).
+[^71]: RS 916.441.22
+[^72]: Cfr. nota a piè di pagina relativa all’art. 7 cpv. 1 lett. b.
+[^73]: Nuovo testo giusta la cifra I dell’O del 15 gen. 2020, in vigore dal 1° mar. 2020 (RU 2020 423).
+[^74]: Nuovo testo giusta la cifra I dell’O del 15 gen. 2020, in vigore dal 1° mar. 2020 (RU 2020 423).
+[^75]: RS 916.441.22
+[^76]: RS 916.441.22
+[^77]: Cfr. nota a piè di pagina relativa all’art. 7 cpv. 1 lett. b.
+[^78]: Nuovo testo giusta la cifra I dell’O del 31 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 269).
+[^79]: Nuovo testo giusta la cifra I dell’O del 3 mar. 2017, in vigore dal 1° apr. 2017 (RU 2017 1671).
+[^80]: Nuovo testo giusta la cifra I dell’O del 15 gen. 2020, in vigore dal 1° mar. 2020 (RU 2020 423).
+[^81]: Nuovo testo giusta la cifra I dell’O del 15 gen. 2020, in vigore dal 1° mar. 2020 (RU 2020 423).
+[^82]: Introdotto dalla cifra I dell’O del 28 mag. 2025, in vigore dal 1° lug. 2025 (RU 2025 374).
+[^83]: Introdotto dalla cifra I dell’O del 3 mar. 2017, in vigore dal 1° apr. 2017 (RU 2017 1671).
+[^84]: Introdotto dalla cifra I dell’O del 28 mag. 2025, in vigore dal 1° lug. 2025 (RU 2025 374).
+[^85]: Introdotto dalla cifra I dell’O del 28 mag. 2025, in vigore dal 1° lug. 2025 (RU 2025 374).
+[^86]: Nuovo testo giusta la cifra I dell’O del 31 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 269).
+[^87]: Introdotto dalla cifra I dell’O del 31 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 269).
+[^88]: Nuovo testo giusta la cifra I dell’O del 31 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 269).
+[^89]: Introdotto dalla cifra I dell’O del 3 mar. 2017, in vigore dal 1° apr. 2017 (RU 2017 1671).
+[^90]: RS 916.443.10
+[^91]: Introdotta dalla cifra I dell’O del 3 mar. 2017, in vigore dal 1° apr. 2017 (RU 2017 1671).
+[^92]: RS 916.443.10
+[^93]: RS 916.472
+[^94]: RS 172.021
+[^95]: Nuovo testo giusta la cifra I dell’O del 15 gen. 2020, in vigore dal 1° mar. 2020 (RU 2020 423).
+[^96]: Nuovo testo giusta la cifra I dell’O del 3 mar. 2017, in vigore dal 1° apr. 2017 (RU 2017 1671).
+[^97]: RS 631.0
+[^98]: RS 641.20
+[^99]: Nuovo testo giusta la cifra I dell’O del 15 gen. 2020, in vigore dal 1° mar. 2020 (RU 2020 423).
+[^100]: Introdotto dalla cifra I dell’O del 28 mag. 2025, in vigore dal 1° lug. 2025 (RU 2025 374).

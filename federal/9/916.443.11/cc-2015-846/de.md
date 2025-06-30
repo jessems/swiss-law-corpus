@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/846"
 title: "Verordnung vom 18. November 2015 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit den EU-Mitgliedstaaten, Island und Norwegen sowie Nordirland (EDAV-EU)"
 short: "EDAV-EU"
 lang: "de"
-version: "2024-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/846/20240701/de/xml/fedlex-data-admin-ch-eli-cc-2015-846-20240701-de-xml-2.xml"
+version: "2025-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/846/20250701/de/xml/fedlex-data-admin-ch-eli-cc-2015-846-20250701-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Ein-, Durch- und Ausfuhr von Tieren und <br>Tierprodukte
 
 (EDAV-EU)
 
-vom 18. November 2015 (Stand am 1. Juli 2024)
+vom 18. November 2015 (Stand am 1. Juli 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -103,7 +103,91 @@ Für die Einfuhr von Tieren und Tierprodukten gelten die harmonisierten Bedingun
 
 <sup>5</sup> Massnahmen, die das BLV gestützt auf Artikel 24 Absatz 3 Buchstabe a TSG zur Verhinderung einer Seuchenverschleppung erlässt, bleiben vorbehalten.
 
-###### Art. 5a[^30] Einfuhrverbot für Robbenprodukte
+###### Art. 5a[^30] Pelze und Pelzprodukte: Geltungsbereich
+
+Die Artikel 5*b*–5*i* gelten für Pelze und Pelzprodukte nach Artikel 2 der Pelzdeklarationsverordnung vom 7. Dezember 2012[^31].
+
+###### Art. 5b[^32] Pelze und Pelzprodukte: Einfuhrverbot, wenn sie mit tierquälerischen Methoden erzeugt wurden
+
+<sup>1</sup> Die Einfuhr von Pelzen und Pelzprodukten, die mit tierquälerischen Methoden erzeugt wurden, ist verboten.
+
+<sup>2</sup>
+
+Tierquälerische Methoden sind Methoden, bei denen das Wohlergehen der für die Erzeugung der Pelze und Pelzprodukte verwendeten Tiere stark beeinträchtigt wird. Als tierquälerische Methoden gelten insbesondere:
+
+- a. die Haltung der Tiere in Käfigen mit Gitterböden;
+- b. die Jagd von Tieren mit Hilfe von Tellereisen, von Schlingenfallen oder von Fallen unter Wasser, in denen die Tiere ertrinken.
+
+###### Art. 5c[^33] Pelze und Pelzprodukte: Ausnahmen vom Einfuhrverbot
+
+<sup>1</sup>
+
+Die Einfuhr von Pelzen und Pelzprodukten, die mit tierquälerischen Methoden erzeugt wurden, ist zulässig:
+
+- a. zum Eigengebrauch;
+- b. als Übersiedlungsgut;
+- c. zu nicht kommerziellen Ausstellungs- oder Forschungszwecken.
+
+<sup>2</sup> Eigengebrauch liegt vor, wenn Pelze oder Pelzprodukte von einer Person bei der Einfuhr im Reiseverkehr auf sich getragen oder mitgeführt werden und ihr als persönliche Gegenstände im Alltag dienen.
+
+###### Art. 5d[^34] Pelze und Pelzprodukte: Voraussetzung für die Einfuhr, wenn sie nicht mit tierquälerischen Methoden erzeugt wurden
+
+Die Einfuhr von Pelzen und Pelzprodukten, die nicht mit tierquälerischen Methoden erzeugt wurden, ist zulässig, wenn die Pelze und Pelzprodukte von einer Bescheinigung begleitet sind, wonach sie aus einem nach Artikel 5*e* zertifizierten Produktionsbetrieb stammen.
+
+###### Art. 5e[^35] Pelze und Pelzprodukte: Zertifizierungsprogramm
+
+<sup>1</sup> Zertifiziert werden Produktionsbetriebe, die das Zertifizierungsprogramm des BLV für die Erzeugung von Pelzen und Pelzprodukten einhalten.
+
+<sup>2</sup> Das Zertifizierungsprogramm basiert auf der Norm SN EN ISO/IEC 17067:2013, Konformitätsbewertung – Grundlagen der Produktzertifizierung und Leitlinien für Produktzertifizierungsprogramme[^36].
+
+<sup>3</sup>
+
+Es muss Folgendes enthalten:
+
+- a. die Voraussetzungen, die gewährleisten, dass die Pelze und Pelzprodukte nicht mit tierquälerischen Methoden erzeugt werden;
+- b. die einzelnen Kontrollpunkte für die Kontrollen durch die Zertifizierungsstellen;
+- c. die Massnahmen, wenn ein Produktionsbetrieb das Zertifizierungsprogramm nicht vollständig einhält.
+
+<sup>4</sup> Das BLV veröffentlicht das Zertifizierungsprogramm auf seiner Internetseite.
+
+###### Art. 5f[^37] Pelze und Pelzprodukte: Anerkennung von Zertifizierungsstellen
+
+<sup>1</sup> Das BLV anerkennt eine inländische Zertifizierungsstelle, wenn sie von der Schweizerischen Akkreditierungsstelle nach der Norm SN EN ISO/IEC 17065:2012, Konformitätsbewertung – Anforderungen an Stellen, die Produkte, Prozesse und Dienstleistungen zertifizieren[^38], als Konformitätsbewertungsstelle für das Zertifizierungsprogramm des BLV akkreditiert ist.
+
+<sup>2</sup>
+
+Es anerkennt eine ausländische Zertifizierungsstelle, wenn sie über eine Akkreditierung als Konformitätsbewertungsstelle für das Zertifizierungsprogramm des BLV nach der Norm EN ISO/IEC 17065:2012 Konformitätsbewertung – Anforderungen an Stellen, die Produkte, Prozesse und Dienstleistungen zertifizieren, verfügt. Die Akkreditierung muss erteilt worden sein von:
+
+- a. einer ausländischen Akkreditierungsstelle, die Mitglied der European cooperation for Accreditation ist; oder
+- b. einer von der Schweiz gestützt auf ein internationales Abkommen anerkannten Akkreditierungsstelle.
+
+<sup>3</sup> Es veröffentlicht eine Liste mit den anerkannten Zertifizierungsstellen auf seiner Internetseite.
+
+<sup>4</sup> Eine Zertifizierungsstelle muss dem BLV unverzüglich melden, wenn sie die Voraussetzungen für die Anerkennung nicht mehr erfüllt.
+
+###### Art. 5g[^39] Pelze und Pelzprodukte: Aufgaben und Pflichten der Zertifizierungsstellen
+
+<sup>1</sup> Die Zertifizierungsstelle darf einen Produktionsbetrieb für Pelze und Pelzprodukte nur dann zertifizieren, wenn eine unangemeldete Kontrolle ergeben hat, dass bei der Erzeugung der Pelze und Pelzprodukte das Zertifizierungsprogramm vollständig eingehalten wird.
+
+<sup>2</sup> Sie muss nach Erteilung der Zertifizierung jährlich durch eine unangemeldete Kontrolle überprüfen, ob der Produktionsbetrieb das Zertifizierungsprogramm noch immer vollständig einhält.
+
+<sup>3</sup> Stellt sie fest, dass der Produktionsbetrieb das Zertifizierungsprogramm nicht mehr vollständig einhält, so muss sie die im Zertifizierungsprogramm vorgeschriebenen Massnahmen treffen. In schwerwiegenden Fällen muss sie dem Produktionsbetrieb die Zertifizierung entziehen.
+
+<sup>4</sup> Sie muss über jede Kontrolle einen Bericht verfassen und ihn auf Verlangen dem BLV vorlegen.
+
+<sup>5</sup> Sie muss zuhanden des BLV jährlich einen Bericht über alle durchgeführten Kontrollen verfassen.
+
+###### Art. 5h[^40] Pelze und Pelzprodukte: Zollveranlagungsverfahren
+
+<sup>1</sup> Das Zollveranlagungsverfahren bei der Einfuhr von Pelzen und Pelzprodukten richtet sich nach der Zollgesetzgebung.
+
+<sup>2</sup> Wer Pelze oder Pelzprodukte einführt oder einführen lässt, deren Einfuhr nur mit einer Bescheinigung nach Artikel 5*d* zulässig ist, muss in der Zollanmeldung die notwendigen Angaben zu dieser Bescheinigung machen.
+
+###### Art. 5i[^41] Pelze und Pelzprodukte: Rückverfolgbarkeit
+
+Pelze und Pelzprodukte, die an Konsumentinnen und Konsumenten abgegeben werden, müssen von der Erzeugung bis zur Abgabe zurückverfolgt werden können.
+
+###### Art. 5j[^42] Einfuhrverbot für Robbenprodukte
 
 <sup>1</sup> Die Einfuhr von Robbenprodukten ist verboten.
 
@@ -113,21 +197,21 @@ Zulässig ist:
 
 - a.
   die Einfuhr von Robbenprodukten, die:
-  - 1. aus einer Jagd im Sinne von Artikel 3 Absatz 1 der Verordnung (EG) Nr. 1007/2009[^31] stammen, und
-  - 2.[^32] begleitet sind von einer Bescheinigung in Papierform nach Artikel 4 und dem Anhang der Durchführungsverordnung (EU) 2015/1850[^33], die von einer von der EU-Kommission anerkannten Stelle ausgestellt worden ist;
+  - 1. aus einer Jagd im Sinne von Artikel 3 Absatz 1 der Verordnung (EG) Nr. 1007/2009[^43] stammen, und
+  - 2.[^44] begleitet sind von einer Bescheinigung in Papierform nach Artikel 4 und dem Anhang der Durchführungsverordnung (EU) 2015/1850[^45], die von einer von der EU-Kommission anerkannten Stelle ausgestellt worden ist;
 - b. das Mitführen von Robbenprodukten zum Eigengebrauch;
 - c. die Einfuhr von Robbenprodukten als Übersiedlungsgut;
-- d. die Einfuhr von Robbenprodukten zu Ausstellungs- oder Forschungszwecken.
+- d.[^46] die Einfuhr von Robbenprodukten zu nicht kommerziellen Ausstellungs- oder Forschungszwecken.
 
 ###### Art. 6 Begleitdokumente
 
-<sup>1</sup> Tiere und Tierprodukte dürfen nur eingeführt werden, wenn die Gesundheitsbescheinigungen, die nach den harmonisierten Bedingungen der EU zum innergemeinschaftlichen Verkehr vorgeschrieben sind, mit der Sendung in Papierform oder in elektronischer Form mitgeführt werden.[^34]
+<sup>1</sup> Tiere und Tierprodukte dürfen nur eingeführt werden, wenn die Gesundheitsbescheinigungen, die nach den harmonisierten Bedingungen der EU zum innergemeinschaftlichen Verkehr vorgeschrieben sind, mit der Sendung in Papierform oder in elektronischer Form mitgeführt werden.[^47]
 
-<sup>2</sup> Das EDI legt fest, für welche Tiere und Tierprodukte zusätzliche Gesundheitsgarantien zu erbringen sind. Es kann solche Gesundheitsgarantien einfordern, wenn die Schweiz für eine Tierseuche den Status «seuchenfrei» nach der Verordnung (EU) 2016/429[^35] und der Delegierten Verordnung (EU) 2020/689[^36] erreicht hat. Die Gesundheitsgarantien sind in den Gesundheitsbescheinigungen nach den harmonisierten Bedingungen der EU zum innergemeinschaftlichen Verkehr aufzuführen.[^37]
+<sup>2</sup> Das EDI legt fest, für welche Tiere und Tierprodukte zusätzliche Gesundheitsgarantien zu erbringen sind. Es kann solche Gesundheitsgarantien einfordern, wenn die Schweiz für eine Tierseuche den Status «seuchenfrei» nach der Verordnung (EU) 2016/429[^48] und der Delegierten Verordnung (EU) 2020/689[^49] erreicht hat. Die Gesundheitsgarantien sind in den Gesundheitsbescheinigungen nach den harmonisierten Bedingungen der EU zum innergemeinschaftlichen Verkehr aufzuführen.[^50]
 
-<sup>3</sup> Ist keine Gesundheitsbescheinigung vorgeschrieben, so muss mit der Sendung ein Handelspapier in Papierform oder elektronischer Form mitgeführt werden.[^38]
+<sup>3</sup> Ist keine Gesundheitsbescheinigung vorgeschrieben, so muss mit der Sendung ein Handelspapier in Papierform oder elektronischer Form mitgeführt werden.[^51]
 
-<sup>4</sup> Für Produkte nach Anhang 1*a* VTNP[^39] ist weder eine Gesundheitsbescheinigung noch ein Handelspapier erforderlich.[^40]
+<sup>4</sup> Für Produkte nach Anhang 1*a* VTNP[^52] ist weder eine Gesundheitsbescheinigung noch ein Handelspapier erforderlich.[^53]
 
 ###### Art. 7 Bewilligungen
 
@@ -136,7 +220,7 @@ Zulässig ist:
 Eine Bewilligung des BLV ist erforderlich für die Einfuhr von:
 
 - a. Tieren oder Tierprodukten, die nicht die harmonisierten Bedingungen der EU zum innergemeinschaftlichen Verkehr erfüllen, namentlich für die Wiedereinfuhr von Klauentieren nach Kurzaufenthalten im Rahmen von Ausstellungen oder ähnlichen Veranstaltungen;
-- b.[^41] tierischen Nebenprodukten der Kategorien 1 und 2 nach den Artikeln 5 und 6 VTNP[^42], mit Ausnahme von Proben für Forschungs- und Diagnosezwecke sowie von Handelsmustern und Ausstellungsstücken nach den Artikeln 11 und 12 der Verordnung (EU) Nr. 142/2011[^43];
+- b.[^54] tierischen Nebenprodukten der Kategorien 1 und 2 nach den Artikeln 5 und 6 VTNP[^55], mit Ausnahme von Proben für Forschungs- und Diagnosezwecke sowie von Handelsmustern und Ausstellungsstücken nach den Artikeln 11 und 12 der Verordnung (EU) Nr. 142/2011[^56];
 - c. Tieren oder Tierprodukten, für die es keine harmonisierten Bedingungen der EU zum innergemeinschaftlichen Verkehr gibt.
 
 <sup>2</sup>
@@ -153,7 +237,7 @@ Das BLV kann die Bewilligung nach Absatz 1 Buchstabe b verweigern oder entziehen
 - a. eine erhöhte Gefahr besteht, dass mit den tierischen Nebenprodukten Seuchen eingeschleppt werden; oder
 - b. die gesamte Kapazität der betreffenden Entsorgungsbetriebe für die Entsorgung von entsprechenden inländischen tierischen Nebenprodukten benötigt wird.
 
-###### Art. 8[^44] Registrierung in TRACES
+###### Art. 8[^57] Registrierung in TRACES
 
 <sup>1</sup> Für die Einfuhr von Tieren und Tierprodukten, für die die Gesundheitsbescheinigungen nach den harmonisierten Bedingungen der EU zum innergemeinschaftlichen Verkehr via TRACES auszustellen sind, müssen der Bestimmungsbetrieb, der Importeur und gegebenenfalls das Transportunternehmen mit denjenigen Eigenschaften in TRACES registriert sein, die ihrer Rolle im Zusammenhang mit der Einfuhr entsprechen.
 
@@ -171,11 +255,11 @@ Sendungen folgender Tiere und Tierprodukte müssen vom Importeur spätestens zeh
 
 <sup>1</sup> Gesundheitsbescheinigungen sind vor der Einfuhr von der zuständigen Behörde via TRACES auszustellen, soweit dies die harmonisierten Bedingungen der EU zum innergemeinschaftlichen Verkehr für die jeweilige Tierkategorie oder für das jeweilige Tierprodukt vorsehen.
 
-<sup>2</sup> Gesundheitsbescheinigungen müssen jeweils den gesamten Umfang einer Sendung abdecken. Sie müssen mit der Sendung in Papierform oder in elektronischer Form im Original bis zum Bestimmungsbetrieb mitgeführt werden.[^45]
+<sup>2</sup> Gesundheitsbescheinigungen müssen jeweils den gesamten Umfang einer Sendung abdecken. Sie müssen mit der Sendung in Papierform oder in elektronischer Form im Original bis zum Bestimmungsbetrieb mitgeführt werden.[^58]
 
-<sup>3</sup> Gesundheitsbescheinigungen müssen von der zuständigen Behörde auf Papier oder elektronisch unterzeichnet sein. Sie können auch von einem ausstellungsberechtigten Unternehmen unterzeichnet sein, sofern dies vorgesehen ist.[^46]
+<sup>3</sup> Gesundheitsbescheinigungen müssen von der zuständigen Behörde auf Papier oder elektronisch unterzeichnet sein. Sie können auch von einem ausstellungsberechtigten Unternehmen unterzeichnet sein, sofern dies vorgesehen ist.[^59]
 
-<sup>4</sup> Das EDI legt die formalen Anforderungen an die Gesundheitsbescheinigungen fest. Es regelt die Ersatzbescheinigungen.[^47]
+<sup>4</sup> Das EDI legt die formalen Anforderungen an die Gesundheitsbescheinigungen fest. Es regelt die Ersatzbescheinigungen.[^60]
 
 ###### Art. 11 Handelspapiere
 
@@ -194,7 +278,7 @@ Das BLV stellt die Vorlagen für die erforderlichen Gesundheitsbescheinigungen u
 
 <sup>1</sup> Die anmeldepflichtige Person stellt sicher, dass der Zollstelle bei der stichprobenweise Kontrolle einer Sendung die Begleitdokumente auf Aufforderung hin vorgelegt werden.
 
-<sup>2</sup> Bei Sendungen von Klauentieren, Hühnervögeln, Gänsevögeln und Laufvögeln muss die anmeldepflichtige Person in der Zollanmeldung die Nummer der Gesundheitsbescheinigung gemäss TRACES beziehungsweise die Nummer der Bewilligung des BLV angeben.[^48]
+<sup>2</sup> Bei Sendungen von Klauentieren, Hühnervögeln, Gänsevögeln und Laufvögeln muss die anmeldepflichtige Person in der Zollanmeldung die Nummer der Gesundheitsbescheinigung gemäss TRACES beziehungsweise die Nummer der Bewilligung des BLV angeben.[^61]
 
 ###### Art. 14 Mitführen von Lebensmitteln im Reiseverkehr
 
@@ -206,7 +290,7 @@ Für Lebensmittel tierischer Herkunft und solche mit einem Anteil von Lebensmitt
 
 <sup>2</sup> Stroh und ähnliche Erzeugnisse aus der Landwirtschaft, die als Packmaterial verwendet wurden, sowie Einstreu und Heu aus Tiertransportfahrzeugen und Flugzeugen müssen nach dem Transportende unverzüglich auf unschädliche Art beseitigt werden.
 
-###### Art. 16 Temperaturen bei Transport und Lagerung[^49]
+###### Art. 16 Temperaturen bei Transport und Lagerung[^62]
 
 <sup>1</sup> Beim Transport von Tierprodukten muss der in der Gesundheitsbescheinigung angegebene Temperaturbereich während der gesamten Transportdauer eingehalten werden.
 
@@ -224,9 +308,9 @@ Für Lebensmittel tierischer Herkunft und solche mit einem Anteil von Lebensmitt
 
 <sup>3</sup> Bei Transporten von Klauentieren sowie von Hühnervögeln, Gänsevögeln und Laufvögeln dürfen keine anderen Tiere zugeladen werden.
 
-###### Art. 18[^50] Schlachtvieh
+###### Art. 18[^63] Schlachtvieh
 
-Schlachtvieh darf nur in einen Grossbetrieb nach Artikel 3 Buchstabe l der Verordnung vom 16. Dezember 2016[^51] über das Schlachten und die Fleischkontrolle verbracht werden.
+Schlachtvieh darf nur in einen Grossbetrieb nach Artikel 3 Buchstabe l der Verordnung vom 16. Dezember 2016[^64] über das Schlachten und die Fleischkontrolle verbracht werden.
 
 ###### Art. 19 Meldepflicht des Bestimmungsbetriebs
 
@@ -236,7 +320,7 @@ Der Bestimmungsbetrieb muss das Eintreffen der folgenden Tiere und Tierprodukte 
 - b. Klauentiere sowie Hühnervögel, Gänsevögel und Laufvögel;
 - c. Europäische Honigbienen und Hummeln.
 
-###### Art. 19a[^52] Aufzeichnungspflicht des Bestimmungsbetriebs bei der Weitergabe importierter Hummeln
+###### Art. 19a[^65] Aufzeichnungspflicht des Bestimmungsbetriebs bei der Weitergabe importierter Hummeln
 
 Bestimmungsbetriebe, die Hummeln importiert haben, müssen über die Weitergabe der importierten Hummeln Buch führen. Es sind mindestens folgende Angaben schriftlich festzuhalten:
 
@@ -244,7 +328,7 @@ Bestimmungsbetriebe, die Hummeln importiert haben, müssen über die Weitergabe 
 - b. der Name und die Adresse des Empfängers;
 - c. die Anzahl der abgegebenen Hummelvölker.
 
-###### Art. 20[^53] Aufbewahrungspflicht des Bestimmungsbetriebs
+###### Art. 20[^66] Aufbewahrungspflicht des Bestimmungsbetriebs
 
 Bestimmungsbetriebe müssen die Gesundheitsbescheinigungen für Tiere und Tierprodukte nach Artikel 19 nach Eintreffen der Sendung drei Jahre lang aufbewahren. Die Aufzeichnungen nach Artikel 19*a* über die Weitergabe der importierten Hummeln sind ebenfalls drei Jahre lang aufzubewahren und den seuchenpolizeilichen Organen auf Verlangen vorzuweisen.
 
@@ -262,9 +346,9 @@ Bestimmungsbetriebe müssen die Gesundheitsbescheinigungen für Tiere und Tierpr
 
 <sup>2</sup> Sie müssen sicherstellen, dass Tiere während des Verbleibs am Flughafen gepflegt werden.
 
-<sup>3</sup> Für Abfertigungsunternehmen, die lebende Tiere abfertigen, gelten die in der Tierschutzgesetzgebung festgelegten Anforderungen an Tierheime, insbesondere die Artikel 101–102 TSchV<sup>[^54]</sup>, sinngemäss.
+<sup>3</sup> Für Abfertigungsunternehmen, die lebende Tiere abfertigen, gelten die in der Tierschutzgesetzgebung festgelegten Anforderungen an Tierheime, insbesondere die Artikel 101–102 TSchV<sup>[^67]</sup>, sinngemäss.
 
-###### Art. 23[^55] Pflichten des Flughafenhalters
+###### Art. 23[^68] Pflichten des Flughafenhalters
 
 Die Flughafenhalter müssen die Abfertigungsunternehmen auf deren Pflichten nach Artikel 22 hinweisen.
 
@@ -290,7 +374,7 @@ Es sind dabei die folgenden Bestimmungen sinngemäss anwendbar:
 - c. die Artikel 10–13 (Begleitdokumente);
 - d. Artikel 14 (Mitführen von Lebensmitteln im Reiseverkehr);
 - e. Artikel 15 Absatz 1 (Hygienebedingungen beim Transport);
-- f.[^56] Artikel 16 (Temperaturen bei Transport und Lagerung);
+- f.[^69] Artikel 16 (Temperaturen bei Transport und Lagerung);
 - g. die Artikel 21–23 (Pflichten der beteiligten Personen).
 
 # 4. Abschnitt: Ausfuhr
@@ -305,7 +389,7 @@ Für die Ausfuhr von Tieren und Tierprodukten aus dem Einfuhrgebiet gelten sinng
 - b. die Artikel 10–13 (Begleitdokumente);
 - c. Artikel 14 (Mitführen von Lebensmitteln im Reiseverkehr);
 - d. Artikel 15 Absatz 1 (Hygienebedingungen beim Transport);
-- e.[^57] Artikel 16 (Temperaturen bei Transport und Lagerung).
+- e.[^70] Artikel 16 (Temperaturen bei Transport und Lagerung).
 
 <sup>2</sup> Darüber hinaus gelten allfällige weitere tierseuchenpolizeiliche Bedingungen des Bestimmungsstaates.
 
@@ -321,7 +405,7 @@ Bruteier dürfen nur ausgeführt werden, wenn die Eier selbst und die Verpackung
 
 Folgende tierische Nebenprodukte dürfen nur mit Bewilligung des BLV ausgeführt werden:
 
-- a. tierische Nebenprodukte der Kategorien 1 und 2 nach den Artikeln 5 und 6 VTNP[^58], mit Ausnahme von Proben für Forschungs- und Diagnosezwecke sowie von Handelsmustern und Ausstellungsstücken nach den Artikeln 11 und 12 der Verordnung (EU) Nr. 142/2011[^59];
+- a. tierische Nebenprodukte der Kategorien 1 und 2 nach den Artikeln 5 und 6 VTNP[^71], mit Ausnahme von Proben für Forschungs- und Diagnosezwecke sowie von Handelsmustern und Ausstellungsstücken nach den Artikeln 11 und 12 der Verordnung (EU) Nr. 142/2011[^72];
 - b. tierische Nebenprodukte der Kategorie 3 nach Artikel 7 VTNP, mit Ausnahme von Erzeugnissen nach Artikel 39 Absatz 3 VTNP.
 
 <sup>2</sup>
@@ -337,20 +421,20 @@ Das BLV erteilt die Bewilligung, wenn:
 
 ###### Art. 28 Begleitdokumente für tierische Nebenprodukte
 
-Folgende tierische Nebenprodukte dürfen nur ausgeführt werden, wenn mit der Sendung eine via TRACES ausgestellte Gesundheitsbescheinigung in Papierform oder in elektronischer Form mitgeführt wird:[^60]
+Folgende tierische Nebenprodukte dürfen nur ausgeführt werden, wenn mit der Sendung eine via TRACES ausgestellte Gesundheitsbescheinigung in Papierform oder in elektronischer Form mitgeführt wird:[^73]
 
 - a. tierische Nebenprodukte nach Artikel 27 Absatz 1 Buchstabe a;
-- b.[^61] verarbeitetes tierisches Protein nach Artikel 3 Buchstabe h<sup>bis</sup> VTNP[^62].
+- b.[^74] verarbeitetes tierisches Protein nach Artikel 3 Buchstabe h<sup>bis</sup> VTNP[^75].
 
 ###### Art. 29 Bestimmungen für zur Entsorgung bestimmte tierische Nebenprodukte
 
-Für tierische Nebenprodukte nach den Artikeln 27 und 28, die zur Entsorgung im Ausland bestimmt sind, gelten in Bezug auf die Sammlung, die Kennzeichnung und die Begleitdokumente ergänzend zu den Artikeln 19 und 20 VTNP[^63] die Bestimmungen nach Anhang VIII Kapitel I–III der Verordnung (EU) Nr. 142/2011[^64].
+Für tierische Nebenprodukte nach den Artikeln 27 und 28, die zur Entsorgung im Ausland bestimmt sind, gelten in Bezug auf die Sammlung, die Kennzeichnung und die Begleitdokumente ergänzend zu den Artikeln 19 und 20 VTNP[^76] die Bestimmungen nach Anhang VIII Kapitel I–III der Verordnung (EU) Nr. 142/2011[^77].
 
 ###### Art. 30 Rindfleisch aus Staaten ohne Verbot von hormonellen Stoffen als Leistungsförderer
 
 Es ist verboten, Rindfleisch der Zolltarifnummern 0201.2091, 0202.2091, 0201.3091 und 0202.3091, das aus Staaten stammt, in denen der Einsatz von hormonellen Stoffen als Leistungsförderer nicht verboten ist, aus dem Zollgebiet nach EU-Mitgliedstaaten und in die Zollausschlussgebiete zu verbringen.
 
-###### Art. 31[^65] Registrierung in TRACES
+###### Art. 31[^78] Registrierung in TRACES
 
 <sup>1</sup> Für die Ausfuhr von Tieren und Tierprodukten, für die die Gesundheitsbescheinigungen nach den harmonisierten Bedingungen der EU zum innergemeinschaftlichen Verkehr via TRACES auszustellen sind, müssen der Herkunftsbetrieb, der Exporteur und gegebenenfalls das Transportunternehmen mit denjenigen Eigenschaften in TRACES registriert sein, die ihrer Rolle im Zusammenhang mit der Ausfuhr entsprechen.
 
@@ -368,13 +452,13 @@ Für den Grenzweidegang zur Sömmerung, zur Winterung und auf die Tagesweide gel
 
 # 6. Abschnitt: Kontrollen und Massnahmen
 
-###### Art. 34[^66] Kontrolle der Einfuhr und der Durchfuhr
+###### Art. 34[^79] Kontrolle der Einfuhr und der Durchfuhr
 
 <sup>1</sup> Bei Einfuhrsendungen von Klauentieren, Hühnervögeln, Gänsevögeln und Laufvögeln, die bei der Zollanmeldung über das System «e-dec» angemeldet werden, wird ein elektronischer Abgleich mit den in TRACES beziehungsweise im Informationssystem EDAV (Art. 42*a*) enthaltenen Daten durchgeführt. Beim Datenabgleich wird geprüft, ob die erforderliche Gesundheitsbescheinigung oder Bewilligung vorliegt.
 
-<sup>2</sup> Bei Sendungen von Klauentieren, Hühnervögeln, Gänsevögeln und Laufvögeln, die nicht über das System «e-dec» angemeldet werden, kontrolliert das BAZG risikobasiert, ob die erforderlichen Gesundheitsbescheinigungen oder Bewilligungen mitgeführt werden.[^67]
+<sup>2</sup> Bei Sendungen von Klauentieren, Hühnervögeln, Gänsevögeln und Laufvögeln, die nicht über das System «e-dec» angemeldet werden, kontrolliert das BAZG risikobasiert, ob die erforderlichen Gesundheitsbescheinigungen oder Bewilligungen mitgeführt werden.[^80]
 
-<sup>3</sup> Bei den übrigen Ein- und Durchfuhrsendungen kann das BAZG stichprobenweise kontrollieren, ob die erforderlichen Begleitdokumente mitgeführt werden.[^68]
+<sup>3</sup> Bei den übrigen Ein- und Durchfuhrsendungen kann das BAZG stichprobenweise kontrollieren, ob die erforderlichen Begleitdokumente mitgeführt werden.[^81]
 
 ###### Art. 35 Amtstierärztliche Überwachung
 
@@ -395,9 +479,11 @@ Risikobasiert wird eine amtstierärztliche Überwachung durchgeführt bei:
 
 <sup>1</sup> Stellt das BAZG Tiere oder Tierprodukte fest, bei denen die Ein-, Durch- oder Ausfuhrbedingungen nicht erfüllt sind, so meldet es dies der zuständigen Behörde des Kantons, auf dessen Gebiet die Kontrolle erfolgte.
 
+<sup>1bis</sup> Stellt es bei der Einfuhr Pelze, Pelzprodukte oder Robbenprodukte fest, deren Einfuhr verboten ist, so meldet es dies dem BLV.[^82]
+
 <sup>2</sup> Das BAZG erteilt der zuständigen kantonalen Behörde auf Verlangen Auskunft über alle wesentlichen Tatsachen und gewährt ihr Einsicht in die Akten.
 
-###### Art. 36a[^69] Massnahmen bei der Zollanmeldung über das System «e-dec»
+###### Art. 36a[^83] Massnahmen bei der Zollanmeldung über das System «e-dec»
 
 Ergibt die Prüfung nach Artikel 34 Absatz 1, dass die erforderliche Gesundheitsbescheinigung oder Bewilligung nicht vorliegt, so erfolgt automatisch eine Meldung an die zuständige kantonale Behörde am Ort des Bestimmungsbetriebs.
 
@@ -405,9 +491,15 @@ Ergibt die Prüfung nach Artikel 34 Absatz 1, dass die erforderliche Gesundheits
 
 <sup>1</sup> Sind bei Tieren und Tierprodukten die Ein-, Durch- oder Ausfuhrbedingungen nicht erfüllt, so trifft die zuständige kantonale Behörde die zum Schutz der Gesundheit von Mensch und Tier erforderlichen Massnahmen.
 
+<sup>1bis</sup> Stellt eine kantonale Behörde Pelze, Pelzprodukte oder Robbenprodukte fest, deren Einfuhr verboten ist, so meldet sie dies dem BLV.[^84]
+
 <sup>2</sup> Melden Private oder andere Organe als das BAZG widerrechtlich ein- oder durchgeführte Tiere oder Tierprodukte im Einfuhrgebiet, so benachrichtigt die zuständige kantonale Behörde das BAZG.
 
 <sup>3</sup> Die Behörde kann insbesondere die Rückweisung und die Beschlagnahme der Tiere oder Tierprodukte oder die Tötung der Tiere verfügen. Die Behörde, die eine Beschlagnahme von Tieren verfügt hat, bringt die beschlagnahmten Tiere an einem von ihr bestimmten Ort auf Kosten und Gefahr der oder des widerrechtlich Handelnden unter.
+
+###### Art. 37a[^85] Massnahmen des BLV bei der widerrechtlichen Einfuhr von Pelzen, Pelzprodukten oder Robbenprodukten
+
+Bei Meldungen nach Artikel 36 Absatz 1<sup>bis</sup> oder 37 Absatz 1<sup>bis</sup> kann das BLV Proben entnehmen, um Pelze, Pelzprodukte oder Robbenprodukte zu identifizieren. Es weist Pelze, Pelzprodukte und Robbenprodukte, deren Einfuhr verboten ist, zurück.
 
 # 7. Abschnitt: Informationssystem TRACES
 
@@ -428,20 +520,20 @@ Die folgenden Behörden und Personen müssen in TRACES registriert sein:
 
 <sup>3</sup> Die registrierten Behörden und Personen müssen dem BLV Adressänderungen unverzüglich mitteilen.
 
-###### Art. 39[^70] Zugang
+###### Art. 39[^86] Zugang
 
 Zugang zu TRACES erhalten Personen, welche die folgenden Voraussetzungen erfüllen:
 
 - a. Die Behörde oder der Betrieb, für die oder den die Personen tätig sind, ist in TRACES registriert.
 - b. Sie haben die von der zuständigen kantonalen Behörde angebotene Schulung besucht oder die Behörde oder der Betrieb bestätigt, dass bei diesen Personen das für die Nutzung von TRACES erforderliche Wissen vorliegt.
 
-###### Art. 39a[^71] Datenbearbeitung
+###### Art. 39a[^87] Datenbearbeitung
 
 <sup>1</sup> Die Betriebe dürfen die Daten zu ihren Sendungen erfassen und diese Daten bis zur Kontrolle der Sendung bearbeiten.
 
 <sup>2</sup> Die Behörden dürfen die Daten der Sendungen bearbeiten, die in ihren Zuständigkeitsbereich fallen.
 
-###### Art. 40[^72] Durchführung der Schulungen
+###### Art. 40[^88] Durchführung der Schulungen
 
 <sup>1</sup> Das BLV führt die Schulungen für das BAZG und die TRACES-Verantwortlichen der kantonalen Amtsstellen durch. Für den Besuch dieser Schulungen wird keine Gebühr erhoben.
 
@@ -458,9 +550,9 @@ Die TRACES-Verantwortlichen der kantonalen Amtsstellen führen die Schulungen du
 
 <sup>2</sup> Jede registrierte kantonale Amtsstelle muss eine TRACES-Verantwortliche oder einen TRACES-Verantwortlichen bezeichnen.
 
-###### Art. 41a[^73] Verknüpfung
+###### Art. 41a[^89] Verknüpfung
 
-Die Verknüpfung von TRACES mit dem System «e-dec» richtet sich nach Artikel 101*a* EDAV-DS[^74].
+Die Verknüpfung von TRACES mit dem System «e-dec» richtet sich nach Artikel 101*a* EDAV-DS[^90].
 
 ###### Art. 42 Koordination
 
@@ -468,11 +560,11 @@ Die Verknüpfung von TRACES mit dem System «e-dec» richtet sich nach Artikel 1
 
 <sup>2</sup> Es kann Weisungen technischer Art zu TRACES erlassen.
 
-# 7a. Abschnitt:[^75] Informationssystem EDAV
+# 7a. Abschnitt:[^91] Informationssystem EDAV
 
 ###### Art. 42a
 
-<sup>1</sup> Das Informationssystem EDAV enthält für die Ein- und Ausfuhr von Tieren und Tierprodukten nach dieser Verordnung die Daten nach Artikel 102*b* EDAV-DS[^76] sowie die Daten zum Exporteur.
+<sup>1</sup> Das Informationssystem EDAV enthält für die Ein- und Ausfuhr von Tieren und Tierprodukten nach dieser Verordnung die Daten nach Artikel 102*b* EDAV-DS[^92] sowie die Daten zum Exporteur.
 
 <sup>2</sup> Im Übrigen gelten die Artikel 102*a*und 102*c*–102*i* EDAV-DS.
 
@@ -484,7 +576,7 @@ Sämtliche Gebühren und Kosten im Zusammenhang mit der Ein-, Durch- und Ausfuhr
 
 ###### Art. 44 Gebühren des BLV
 
-Die Höhe der Gebühren für Dienstleistungen und Verfügungen des BLV richtet sich nach der Gebührenverordnung BLV vom 30. Oktober 1985[^77].
+Die Höhe der Gebühren für Dienstleistungen und Verfügungen des BLV richtet sich nach der Gebührenverordnung BLV vom 30. Oktober 1985[^93].
 
 ###### Art. 45 Gebührenerhebung durch die Kantone
 
@@ -494,15 +586,15 @@ Die Kantone können für Dienstleistungen, Kontrollen und Massnahmen zum Vollzug
 
 ###### Art. 46 Verfügungen und Rechtsmittel
 
-<sup>1</sup> Für Bewilligungen und andere Verfügungen des BLV gilt das Verwaltungsverfahrensgesetz vom 20. Dezember 1968[^78]. Für Einsprachen gilt zudem Artikel 59*b* TSG.
+<sup>1</sup> Für Bewilligungen und andere Verfügungen des BLV gilt das Verwaltungsverfahrensgesetz vom 20. Dezember 1968[^94]. Für Einsprachen gilt zudem Artikel 59*b* TSG.
 
-<sup>2</sup> Einsprachen und Beschwerden im Geltungsbereich der Lebensmittelgesetzgebung richten sich nach den Artikeln 67–71 LMG.[^79]
+<sup>2</sup> Einsprachen und Beschwerden im Geltungsbereich der Lebensmittelgesetzgebung richten sich nach den Artikeln 67–71 LMG.[^95]
 
 <sup>3</sup> Das Verfahren der kantonalen Vollzugsbehörden richtet sich nach dem Verfahrensrecht des Kantons.
 
 ###### Art. 47 Meldung von Widerhandlungen
 
-Die Kantonstierärztin, der Kantonstierarzt, die Kantonschemikerin oder der Kantonschemiker meldet der zuständigen Strafverfolgungsbehörde festgestellte Widerhandlungen gegen die Tierseuchen-, Tierschutz- und Lebensmittelgesetzgebung, insbesondere betreffend:[^80]
+Die Kantonstierärztin, der Kantonstierarzt, die Kantonschemikerin oder der Kantonschemiker meldet der zuständigen Strafverfolgungsbehörde festgestellte Widerhandlungen gegen die Tierseuchen-, Tierschutz- und Lebensmittelgesetzgebung, insbesondere betreffend:[^96]
 
 - a. die Identität und die Herkunft von Tieren oder Tierprodukten;
 - b. den Schutz der Gesundheit von Mensch und Tier; oder
@@ -510,13 +602,13 @@ Die Kantonstierärztin, der Kantonstierarzt, die Kantonschemikerin oder der Kant
 
 ###### Art. 48 Strafverfolgung
 
-<sup>1</sup> Bei der widerrechtlichen Einfuhr oder Durchfuhr leitet die zuständige kantonale Strafverfolgungsbehörde eine Strafverfolgung ein. Liegt gleichzeitig eine Widerhandlung gegen das ZG[^81] oder gegen das Mehrwertsteuergesetz vom 12. Juni 2009[^82] vor, so leitet das BAZG eine Strafverfolgung ein.
+<sup>1</sup> Bei der widerrechtlichen Einfuhr oder Durchfuhr leitet die zuständige kantonale Strafverfolgungsbehörde eine Strafverfolgung ein. Liegt gleichzeitig eine Widerhandlung gegen das ZG[^97] oder gegen das Mehrwertsteuergesetz vom 12. Juni 2009[^98] vor, so leitet das BAZG eine Strafverfolgung ein.
 
 <sup>2</sup> Das BAZG eröffnet und vollstreckt auf Ersuchen der zuständigen kantonalen Strafverfolgungsbehörden die Strafbescheide und -verfügungen wegen Widerhandlungen, die vom BAZG untersucht wurden.
 
 <sup>3</sup> Bei der widerrechtlichen Ausfuhr leitet die zuständige kantonale Strafverfolgungsbehörde eine Strafverfolgung ein.
 
-<sup>4</sup> Vorbehalten bleibt Artikel 37 LMG.[^83]
+<sup>4</sup> Vorbehalten bleibt Artikel 37 LMG.[^99]
 
 # 10. Abschnitt: Schlussbestimmungen
 
@@ -539,6 +631,10 @@ Die Kantonstierärztin, der Kantonstierarzt, die Kantonschemikerin oder der Kant
 <sup>1</sup> Diese Verordnung tritt unter Vorbehalt von Absatz 2 am 1. Januar 2016 in Kraft.
 
 <sup>2</sup> Artikel 22 Absatz 3 tritt am 1. Juli 2016 in Kraft.
+
+###### Art. 52[^100] Übergangsbestimmung zur Änderung vom 28. Mai 2025
+
+Pelze und Pelzprodukte, die nicht unter Artikel 5*c* oder 5*d*fallen, dürfen noch bis zum 30. Juni 2027 eingeführt und bis zum 30. Juni 2029 verkauft werden.
 
 [^1]: Fassung gamäss Ziff. I der V vom 31. Mai 2024, in Kraft seit 1. Juli 2024 (AS 2024 269).
 [^2]: SR 455
@@ -569,57 +665,74 @@ Die Kantonstierärztin, der Kantonstierarzt, die Kantonschemikerin oder der Kant
 [^27]: SR 631.0
 [^28]: Fassung gemäss Ziff. I der V vom 15. Jan. 2020, in Kraft seit 1. März 2020 (AS 2020 423).
 [^29]: SR 631.0
-[^30]: Eingefügt durch Ziff. I der V vom 3. März 2017, in Kraft seit 1. April 2017 (AS 2017 1671).
-[^31]: Verordnung (EG) Nr. 1007/2009 des Europäischen Parlaments und des Rates vom 16. September 2009 über den Handel mit Robbenerzeugnissen, ABl. L 286 vom 31.10.2009, S. 36; zuletzt geändert durch Verordnung (EU) 2015/1775, ABl. L 262 vom 7.10.2015, S. 1.
-[^32]: Fassung gemäss Ziff. I der V vom 15. Jan. 2020, in Kraft seit 1. März 2020 (AS 2020 423).
-[^33]: Durchführungsverordnung (EU) 2015/1850 der Kommission vom 13. Oktober 2015 mit Durchführungsvorschriften zur Verordnung (EG) Nr. 1007/2009 des Europäischen Parlaments und des Rates über den Handel mit Robbenerzeugnissen, Fassung gemäss ABl. L 271 vom 16.10.2015, S. 1.
-[^34]: Fassung gemäss Ziff. I der V vom 15. Jan. 2020, in Kraft seit 1. März 2020 (AS 2020 423).
-[^35]: Verordnung (EU) 2016/429 des Europäischen Parlaments und des Rates vom 9. März 2016 zu Tierseuchen und zur Änderung und Aufhebung einiger Rechtsakte im Bereich der Tiergesundheit («Tiergesundheitsrecht»), ABl. L 84 vom 31.3.2016, S. 1; zuletzt geändert durch Delegierte Verordnung (EU) 2018/1629, ABl. L 272 vom 31.10.2018, S. 11.
-[^36]: Delegierte Verordnung (EU) 2020/689 der Kommission vom 17. Dezember 2019 zur Ergänzung der Verordnung (EU) 2016/429 des Europäischen Parlaments und des Rates hinsichtlich Vorschriften betreffend Überwachung, Tilgungsprogramme und den Status «seuchenfrei» für bestimmte gelistete und neu auftretende Seuchen, ABl. L 174 vom 3.6.2020, S. 211; zuletzt geändert durch Delegierte Verordnung (EU) 2023/1798, ABl. L 233 vom 21.9.2023, S. 24.
-[^37]: Fassung gamäss Ziff. I der V vom 31. Mai 2024, in Kraft seit 1. Juli 2024 (AS 2024 269).
-[^38]: Fassung gemäss Ziff. I der V vom 15. Jan. 2020, in Kraft seit 1. März 2020 (AS 2020 423).
-[^39]: SR 916.441.22
-[^40]: Eingefügt durch Ziff. I der V vom 31. Mai 2024, in Kraft seit 1. Juli 2024 (AS 2024 269).
-[^41]: Fassung gamäss Ziff. I der V vom 31. Mai 2024, in Kraft seit 1. Juli 2024 (AS 2024 269).
-[^42]: SR 916.441.22
-[^43]: Verordnung (EU) Nr. 142/2011 der Kommission vom 25. Februar 2011 zur Durchführung der Verordnung (EG) Nr. 1069/2009 des Europäischen Parlaments und des Rates mit Hygienevorschriften für nicht für den menschlichen Verzehr bestimmte tierische Nebenprodukte sowie zur Durchführung der Richtlinie 97/78/EG des Rates hinsichtlich bestimmter gemäss der genannten Richtlinie von Veterinärkontrollen an der Grenze befreiter Proben und Waren, ABl. L 54 vom 26.2.2011, S. 1; zuletzt geändert durch Verordnung (EU) 2023/2613, ABl. L, 2023/2613, 24.11.2023.
-[^44]: Fassung gamäss Ziff. I der V vom 31. Mai 2024, in Kraft seit 1. Juli 2024 (AS 2024 269).
-[^45]: Fassung gemäss Ziff. I der V vom 15. Jan. 2020, in Kraft seit 1. März 2020 (AS 2020 423).
-[^46]: Fassung gemäss Ziff. I der V vom 15. Jan. 2020, in Kraft seit 1. März 2020 (AS 2020 423).
-[^47]: Fassung gamäss Ziff. I der V vom 31. Mai 2024, in Kraft seit 1. Juli 2024 (AS 2024 269).
-[^48]: Fassung gemäss Ziff. I der V vom 3. März 2017, in Kraft seit 1. April 2017 (AS 2017 1671).
-[^49]: Fassung gemäss Ziff. I der V vom 15. Jan. 2020, in Kraft seit 1. März 2020 (AS 2020 423).
-[^50]: Fassung gemäss Ziff. I der V vom 15. Jan. 2020, in Kraft seit 1. März 2020 (AS 2020 423).
-[^51]: SR 817.190
-[^52]: Eingefügt durch Ziff. I der V vom 31. Mai 2024, in Kraft seit 1. Juli 2024 (AS 2024 269).
-[^53]: Fassung gamäss Ziff. I der V vom 31. Mai 2024, in Kraft seit 1. Juli 2024 (AS 2024 269).
-[^54]: SR 455.1
-[^55]: Fassung gamäss Ziff. I der V vom 31. Mai 2024, in Kraft seit 1. Juli 2024 (AS 2024 269).
-[^56]: Fassung gemäss Ziff. I der V vom 15. Jan. 2020, in Kraft seit 1. März 2020 (AS 2020 423).
-[^57]: Fassung gemäss Ziff. I der V vom 15. Jan. 2020, in Kraft seit 1. März 2020 (AS 2020 423).
-[^58]: SR 916.441.22
-[^59]: Siehe Fussnote zu Art. 7 Abs. 1 Bst. b.
-[^60]: Fassung gemäss Ziff. I der V vom 15. Jan. 2020, in Kraft seit 1. März 2020 (AS 2020 423).
-[^61]: Fassung gemäss Ziff. I der V vom 15. Jan. 2020, in Kraft seit 1. März 2020 (AS 2020 423).
-[^62]: SR 916.441.22
-[^63]: SR 916.441.22
-[^64]: Siehe Fussnote zu Art. 7 Abs. 1 Bst. b.
-[^65]: Fassung gamäss Ziff. I der V vom 31. Mai 2024, in Kraft seit 1. Juli 2024 (AS 2024 269).
-[^66]: Fassung gemäss Ziff. I der V vom 3. März 2017, in Kraft seit 1. April 2017 (AS 2017 1671).
-[^67]: Fassung gemäss Ziff. I der V vom 15. Jan. 2020, in Kraft seit 1. März 2020 (AS 2020 423).
-[^68]: Fassung gemäss Ziff. I der V vom 15. Jan. 2020, in Kraft seit 1. März 2020 (AS 2020 423).
-[^69]: Eingefügt durch Ziff. I der V vom 3. März 2017, in Kraft seit 1. April 2017 (AS 2017 1671).
-[^70]: Fassung gamäss Ziff. I der V vom 31. Mai 2024, in Kraft seit 1. Juli 2024 (AS 2024 269).
-[^71]: Eingefügt durch Ziff. I der V vom 31. Mai 2024, in Kraft seit 1. Juli 2024 (AS 2024 269).
-[^72]: Fassung gamäss Ziff. I der V vom 31. Mai 2024, in Kraft seit 1. Juli 2024 (AS 2024 269).
-[^73]: Eingefügt durch Ziff. I der V vom 3. März 2017, in Kraft seit 1. April 2017 (AS 2017 1671).
-[^74]: SR 916.443.10
-[^75]: Eingefügt durch Ziff. I der V vom 3. März 2017, in Kraft seit 1. April 2017 (AS 2017 1671).
-[^76]: SR 916.443.10
-[^77]: SR 916.472
-[^78]: SR 172.021
-[^79]: Fassung gemäss Ziff. I der V vom 15. Jan. 2020, in Kraft seit 1. März 2020 (AS 2020 423).
-[^80]: Fassung gemäss Ziff. I der V vom 3. März 2017, in Kraft seit 1. April 2017 (AS 2017 1671).
-[^81]: SR 631.0
-[^82]: SR 641.20
-[^83]: Fassung gemäss Ziff. I der V vom 15. Jan. 2020, in Kraft seit 1. März 2020 (AS 2020 423).
+[^30]: Eingefügt durch Ziff. I der V vom 28. Mai 2025, in Kraft seit 1. Juli 2025 (AS 2025 374).
+[^31]: SR 944.022
+[^32]: Eingefügt durch Ziff. I der V vom 28. Mai 2025, in Kraft seit 1. Juli 2025 (AS 2025 374).
+[^33]: Eingefügt durch Ziff. I der V vom 28. Mai 2025, in Kraft seit 1. Juli 2025 (AS 2025 374).
+[^34]: Eingefügt durch Ziff. I der V vom 28. Mai 2025, in Kraft seit 1. Juli 2025 (AS 2025 374).
+[^35]: Eingefügt durch Ziff. I der V vom 28. Mai 2025, in Kraft seit 1. Juli 2025 (AS 2025 374).
+[^36]: Die Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^37]: Eingefügt durch Ziff. I der V vom 28. Mai 2025, in Kraft seit 1. Juli 2025 (AS 2025 374).
+[^38]: Die Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^39]: Eingefügt durch Ziff. I der V vom 28. Mai 2025, in Kraft seit 1. Juli 2025 (AS 2025 374).
+[^40]: Eingefügt durch Ziff. I der V vom 28. Mai 2025, in Kraft seit 1. Juli 2025 (AS 2025 374).
+[^41]: Eingefügt durch Ziff. I der V vom 28. Mai 2025, in Kraft seit 1. Juli 2025 (AS 2025 374).
+[^42]: Ursprünglich Art. 5a. Eingefügt durch Ziff. I der V vom 3. März 2017, in Kraft seit 1. April 2017 (AS 2017 1671).
+[^43]: Verordnung (EG) Nr. 1007/2009 des Europäischen Parlaments und des Rates vom 16. September 2009 über den Handel mit Robbenerzeugnissen, ABl. L 286 vom 31.10.2009, S. 36; zuletzt geändert durch Verordnung (EU) 2015/1775, ABl. L 262 vom 7.10.2015, S. 1.
+[^44]: Fassung gemäss Ziff. I der V vom 15. Jan. 2020, in Kraft seit 1. März 2020 (AS 2020 423).
+[^45]: Durchführungsverordnung (EU) 2015/1850 der Kommission vom 13. Oktober 2015 mit Durchführungsvorschriften zur Verordnung (EG) Nr. 1007/2009 des Europäischen Parlaments und des Rates über den Handel mit Robbenerzeugnissen, Fassung gemäss ABl. L 271 vom 16.10.2015, S. 1.
+[^46]: Fassung gemäss Ziff. I der V vom 28. Mai 2025, in Kraft seit 1. Juli 2025 (AS 2025 374).
+[^47]: Fassung gemäss Ziff. I der V vom 15. Jan. 2020, in Kraft seit 1. März 2020 (AS 2020 423).
+[^48]: Verordnung (EU) 2016/429 des Europäischen Parlaments und des Rates vom 9. März 2016 zu Tierseuchen und zur Änderung und Aufhebung einiger Rechtsakte im Bereich der Tiergesundheit («Tiergesundheitsrecht»), ABl. L 84 vom 31.3.2016, S. 1; zuletzt geändert durch Delegierte Verordnung (EU) 2018/1629, ABl. L 272 vom 31.10.2018, S. 11.
+[^49]: Delegierte Verordnung (EU) 2020/689 der Kommission vom 17. Dezember 2019 zur Ergänzung der Verordnung (EU) 2016/429 des Europäischen Parlaments und des Rates hinsichtlich Vorschriften betreffend Überwachung, Tilgungsprogramme und den Status «seuchenfrei» für bestimmte gelistete und neu auftretende Seuchen, ABl. L 174 vom 3.6.2020, S. 211; zuletzt geändert durch Delegierte Verordnung (EU) 2023/1798, ABl. L 233 vom 21.9.2023, S. 24.
+[^50]: Fassung gamäss Ziff. I der V vom 31. Mai 2024, in Kraft seit 1. Juli 2024 (AS 2024 269).
+[^51]: Fassung gemäss Ziff. I der V vom 15. Jan. 2020, in Kraft seit 1. März 2020 (AS 2020 423).
+[^52]: SR 916.441.22
+[^53]: Eingefügt durch Ziff. I der V vom 31. Mai 2024, in Kraft seit 1. Juli 2024 (AS 2024 269).
+[^54]: Fassung gamäss Ziff. I der V vom 31. Mai 2024, in Kraft seit 1. Juli 2024 (AS 2024 269).
+[^55]: SR 916.441.22
+[^56]: Verordnung (EU) Nr. 142/2011 der Kommission vom 25. Februar 2011 zur Durchführung der Verordnung (EG) Nr. 1069/2009 des Europäischen Parlaments und des Rates mit Hygienevorschriften für nicht für den menschlichen Verzehr bestimmte tierische Nebenprodukte sowie zur Durchführung der Richtlinie 97/78/EG des Rates hinsichtlich bestimmter gemäss der genannten Richtlinie von Veterinärkontrollen an der Grenze befreiter Proben und Waren, ABl. L 54 vom 26.2.2011, S. 1; zuletzt geändert durch Verordnung (EU) 2023/2613, ABl. L, 2023/2613, 24.11.2023.
+[^57]: Fassung gamäss Ziff. I der V vom 31. Mai 2024, in Kraft seit 1. Juli 2024 (AS 2024 269).
+[^58]: Fassung gemäss Ziff. I der V vom 15. Jan. 2020, in Kraft seit 1. März 2020 (AS 2020 423).
+[^59]: Fassung gemäss Ziff. I der V vom 15. Jan. 2020, in Kraft seit 1. März 2020 (AS 2020 423).
+[^60]: Fassung gamäss Ziff. I der V vom 31. Mai 2024, in Kraft seit 1. Juli 2024 (AS 2024 269).
+[^61]: Fassung gemäss Ziff. I der V vom 3. März 2017, in Kraft seit 1. April 2017 (AS 2017 1671).
+[^62]: Fassung gemäss Ziff. I der V vom 15. Jan. 2020, in Kraft seit 1. März 2020 (AS 2020 423).
+[^63]: Fassung gemäss Ziff. I der V vom 15. Jan. 2020, in Kraft seit 1. März 2020 (AS 2020 423).
+[^64]: SR 817.190
+[^65]: Eingefügt durch Ziff. I der V vom 31. Mai 2024, in Kraft seit 1. Juli 2024 (AS 2024 269).
+[^66]: Fassung gamäss Ziff. I der V vom 31. Mai 2024, in Kraft seit 1. Juli 2024 (AS 2024 269).
+[^67]: SR 455.1
+[^68]: Fassung gamäss Ziff. I der V vom 31. Mai 2024, in Kraft seit 1. Juli 2024 (AS 2024 269).
+[^69]: Fassung gemäss Ziff. I der V vom 15. Jan. 2020, in Kraft seit 1. März 2020 (AS 2020 423).
+[^70]: Fassung gemäss Ziff. I der V vom 15. Jan. 2020, in Kraft seit 1. März 2020 (AS 2020 423).
+[^71]: SR 916.441.22
+[^72]: Siehe Fussnote zu Art. 7 Abs. 1 Bst. b.
+[^73]: Fassung gemäss Ziff. I der V vom 15. Jan. 2020, in Kraft seit 1. März 2020 (AS 2020 423).
+[^74]: Fassung gemäss Ziff. I der V vom 15. Jan. 2020, in Kraft seit 1. März 2020 (AS 2020 423).
+[^75]: SR 916.441.22
+[^76]: SR 916.441.22
+[^77]: Siehe Fussnote zu Art. 7 Abs. 1 Bst. b.
+[^78]: Fassung gamäss Ziff. I der V vom 31. Mai 2024, in Kraft seit 1. Juli 2024 (AS 2024 269).
+[^79]: Fassung gemäss Ziff. I der V vom 3. März 2017, in Kraft seit 1. April 2017 (AS 2017 1671).
+[^80]: Fassung gemäss Ziff. I der V vom 15. Jan. 2020, in Kraft seit 1. März 2020 (AS 2020 423).
+[^81]: Fassung gemäss Ziff. I der V vom 15. Jan. 2020, in Kraft seit 1. März 2020 (AS 2020 423).
+[^82]: Eingefügt durch Ziff. I der V vom 28. Mai 2025, in Kraft seit 1. Juli 2025 (AS 2025 374).
+[^83]: Eingefügt durch Ziff. I der V vom 3. März 2017, in Kraft seit 1. April 2017 (AS 2017 1671).
+[^84]: Eingefügt durch Ziff. I der V vom 28. Mai 2025, in Kraft seit 1. Juli 2025 (AS 2025 374).
+[^85]: Eingefügt durch Ziff. I der V vom 28. Mai 2025, in Kraft seit 1. Juli 2025 (AS 2025 374).
+[^86]: Fassung gamäss Ziff. I der V vom 31. Mai 2024, in Kraft seit 1. Juli 2024 (AS 2024 269).
+[^87]: Eingefügt durch Ziff. I der V vom 31. Mai 2024, in Kraft seit 1. Juli 2024 (AS 2024 269).
+[^88]: Fassung gamäss Ziff. I der V vom 31. Mai 2024, in Kraft seit 1. Juli 2024 (AS 2024 269).
+[^89]: Eingefügt durch Ziff. I der V vom 3. März 2017, in Kraft seit 1. April 2017 (AS 2017 1671).
+[^90]: SR 916.443.10
+[^91]: Eingefügt durch Ziff. I der V vom 3. März 2017, in Kraft seit 1. April 2017 (AS 2017 1671).
+[^92]: SR 916.443.10
+[^93]: SR 916.472
+[^94]: SR 172.021
+[^95]: Fassung gemäss Ziff. I der V vom 15. Jan. 2020, in Kraft seit 1. März 2020 (AS 2020 423).
+[^96]: Fassung gemäss Ziff. I der V vom 3. März 2017, in Kraft seit 1. April 2017 (AS 2017 1671).
+[^97]: SR 631.0
+[^98]: SR 641.20
+[^99]: Fassung gemäss Ziff. I der V vom 15. Jan. 2020, in Kraft seit 1. März 2020 (AS 2020 423).
+[^100]: Eingefügt durch Ziff. I der V vom 28. Mai 2025, in Kraft seit 1. Juli 2025 (AS 2025 374).
