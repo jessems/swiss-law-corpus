@@ -4,8 +4,8 @@ sr: "0.232.141.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1978/942_941_941"
 title: "Ausführungsordnung vom 19. Juni 1970 zum Vertrag über die internationale Zusammenarbeit auf dem Gebiet des Patentwesens"
 lang: "de"
-version: "2024-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/942_941_941/20240701/de/xml/fedlex-data-admin-ch-eli-cc-1978-942_941_941-20240701-de-xml-2.xml"
+version: "2025-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/942_941_941/20250701/de/xml/fedlex-data-admin-ch-eli-cc-1978-942_941_941-20250701-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -21,7 +21,7 @@ Abgeschlossen In Washington am 19. Juni 1970 <br>Von der Bundesversammlung geneh
 
 In der ab 1. Juli 2010 geltenden Fassung[^3]
 
-(Stand am 1. Juli 2024)
+(Stand am 1. Juli 2025)
 
 # Teil A Einleitende Regeln
 
@@ -953,9 +953,9 @@ Das Anmeldeamt braucht die Aufforderung nach Artikel 14 Absatz 1 Buchstabe b zur
 
 - a)[^47]
   Werden die Zusammenfassung oder Textbestandteile der Zeichnungen in einer anderen Sprache eingereicht als derjenigen – vorbehaltlich der Regeln 12.1<sup>bis</sup> und 26.3<sup>ter</sup> Absatz e – in der die Beschreibung und die Ansprüche abgefasst sind, so fordert das Anmeldeamt den Anmelder auf, eine Übersetzung der Zusammenfassung oder der Textbestandteile der Zeichnungen in der Sprache einzureichen, in der die internationale Anmeldung zu veröffentlichen ist, es sei denn:
-  - i) es ist eine Übersetzung der internationalen Anmeldung nach Regel 12.3 Absatz a erforderlich; oder
+  - i) es ist eine Übersetzung der internationalen Anmeldung nach Regel 12.3 Absatz a in die Sprache erforderlich, in der die internationale Anmeldung zu veröffentlichen ist, oder
   - ii) die Zusammenfassung oder die Textbestandteile der Zeichnungen sind in der Sprache abgefasst, in der die internationale Anmeldung zu veröffentlichen ist.
-- Die Regeln 26.1, 26.2, 26.3, 26.3<sup>bis</sup>, 26.5 und 29.1 sind entsprechend anzuwenden.
+- Die Regeln 26.1, 26.2, 26.3, 26.3*<sup>bis</sup>*, 26.5 und 29.1 sind entsprechend anzuwenden.
 - b) Ist Absatz a am 1. Oktober 1997 nicht mit dem vom Anmeldeamt anzuwendenden nationalen Recht vereinbar, so gilt er für das Anmeldeamt nicht, solange diese Unvereinbarkeit besteht, sofern dieses Amt das Internationale Büro bis zum 31. Dezember 1997 davon unterrichtet. Diese Mitteilung wird vom Internationalen Büro unverzüglich im Blatt veröffentlicht.[^48]
 - c) Entspricht der Antrag nicht Regel 12.1 Absatz c, so fordert das Anmeldeamt den Anmelder auf, entsprechend dieser Regel eine Übersetzung einzureichen. Die Regeln 3, 26.1, 26.2, 26.5 und 29.1 sind entsprechend anzuwenden.
 - d) Ist Absatz c am 1. Oktober 1997 nicht mit dem vom Anmeldeamt anzuwendenden nationalen Recht vereinbar, so gilt er für das Anmeldeamt nicht, solange diese Unvereinbarkeit besteht, sofern dieses Amt das Internationale Büro bis zum 31. Dezember 1997 davon unterrichtet. Diese Mitteilung wird vom Internationalen Büro unverzüglich im Blatt veröffentlicht.[^49]
@@ -2697,15 +2697,17 @@ Jeder Vorschlag zur Änderung einer der in Regel 88.1 oder 88.3 genannten Bestim
 
 89<sup>bis</sup>.1 Internationale Anmeldungen
 
-- a) Internationale Anmeldungen können vorbehaltlich der Absätze b–e in elektronischer Form oder mit elektronischen Mitteln gemäss den Verwaltungsvorschriften eingereicht und bearbeitet werden mit der Massgabe, dass jedes Anmeldeamt die Einreichung internationaler Anmeldungen auf Papier gestatten muss.
+- a)[^131] Internationale Anmeldungen können vorbehaltlich der Absätze b bis e in elektronischer Form oder mit elektronischen Mitteln gemäss den Verwaltungsvorschriften eingereicht und bearbeitet werden.
 - b) Diese Ausführungsordnung ist auf internationale Anmeldungen, die in elektronischer Form oder mit elektronischen Mitteln eingereicht werden, vorbehaltlich besonderer Bestimmungen in den Verwaltungsvorschriften, entsprechend anzuwenden.
 - c) In den Verwaltungsvorschriften werden die Vorschriften und Erfordernisse für die Einreichung und Bearbeitung internationaler Anmeldungen festgelegt, die ganz oder teilweise in elektronischer Form oder mit elektronischen Mitteln eingereicht werden, einschliesslich, aber nicht begrenzt auf Vorschriften und Erfordernisse betreffend die Empfangsbescheinigung, die Verfahren für die Zuerkennung eines internationalen Anmeldedatums, die Formerfordernisse und die Folgen im Fall einer Nichterfüllung dieser Erfordernisse, die Unterzeichnung von Schriftstücken, die Mittel zur Bescheinigung der Echtheit von Schriftstücken und der Identität von Beteiligten im Schriftverkehr mit den Ämtern und Behörden, und die Durchführung des Artikels 12 im Zusammenhang mit dem Anmeldeamts-, dem Akten- und dem Recherchenexemplar; sie können ferner unterschiedliche Vorschriften und Erfordernisse für in unterschiedlichen Sprachen eingereichte internationale Anmeldungen enthalten.
-- d) Kein nationales Amt und keine zwischenstaatliche Organisation ist verpflichtet, in elektronischer Form oder mit elektronischen Mitteln eingereichte internationale Anmeldungen entgegenzunehmen und zu bearbeiten, es sei denn, dieses Amt oder diese Organisation hat dem Internationalen Büro mitgeteilt, dass es bzw. sie hierzu unter Beachtung der diesbezüglichen Verwaltungsvorschriften bereit ist. Das Internationale Büro veröffentlicht diese Mitteilung im Blatt.[^131]
+- d) Kein nationales Amt und keine zwischenstaatliche Organisation ist verpflichtet, in elektronischer Form oder mit elektronischen Mitteln eingereichte internationale Anmeldungen entgegenzunehmen und zu bearbeiten, es sei denn, dieses Amt oder diese Organisation hat dem Internationalen Büro mitgeteilt, dass es bzw. sie hierzu unter Beachtung der diesbezüglichen Verwaltungsvorschriften bereit ist. Das Internationale Büro veröffentlicht diese Mitteilung im Blatt.[^132]
+- d<sup>bis</sup>)[^133] Ein nationales Amt oder eine zwischenstaatliche Organisation, mit Ausnahme des Internationalen Büros, das beziehungsweise die eine Mitteilung gemäss Absatz d abgegeben hat, kann das Internationale Büro davon in Kenntnis setzen, dass es beziehungsweise sie internationale Anmeldungen nur dann entgegennimmt, wenn sie in elektronischer Form oder mit elektronischen Mitteln eingereicht werden. Das Internationale Büro veröffentlicht eine nach diesem Absatz abgegebene Mitteilung im Blatt.
+- d<sup>ter</sup>)[^134] Ein nationales Amt oder eine zwischenstaatliche Organisation, das beziehungsweise die eine Mitteilung nach Absatz d, aber nicht nach Absatz d<sup>bis</sup> abgegeben hat, kann das Internationale Büro davon in Kenntnis setzen, dass innerhalb von zwei Monaten nach einer entsprechenden Aufforderung durch dieses Amt beziehungsweise diese Organisation alle auf Papier eingereichten Anmeldungen mit elektronischen Mitteln erneut eingereicht werden müssen. Gehen die entsprechenden Schriftstücke nicht fristgerecht ein, so gilt die internationale Anmeldung als zurückgenommen und wird vom Anmeldeamt für zurückgenommen erklärt. Das Internationale Büro veröffentlicht eine nach diesem Absatz abgegebene Mitteilung im Blatt.
 - e) Kein Anmeldeamt, das dem Internationalen Büro eine Mitteilung nach Absatz d zugeleitet hat, darf die Bearbeitung einer in elektronischer Form oder mit elektronischen Mitteln eingereichten internationalen Anmeldung, die den diesbezüglichen Erfordernissen der Verwaltungsvorschriften entspricht, ablehnen.
 
-89<sup>bis</sup>.2 Andere Schriftstücke
+89<sup>bis</sup>.2[^135] Andere Schriftstücke
 
-Regel 89<sup>bis</sup>.1 ist auf andere im Zusammenhang mit internationalen Anmeldungen stehende Unterlagen und Schriftstücke entsprechend anzuwenden.
+Regel 89<sup>bis</sup>.1 ist auf andere im Zusammenhang mit internationalen Anmeldungen stehende Unterlagen und Schriftstücke entsprechend anzuwenden mit der Massgabe, dass in den Fällen, in denen ein nationales Amt oder eine zwischenstaatliche Organisation eine Mitteilung gemäss Regel 89<sup>bis</sup>.1 Absatz d<sup>ter</sup> abgegeben hat, solche Unterlagen und Schriftstücke, die auf Papier eingereicht und nicht innerhalb von zwei Monaten nach einer entsprechenden Aufforderung mit elektronischen Mitteln erneut eingereicht werden, unberücksichtigt bleiben.
 
 89<sup>bis</sup>.3 Übermittlung zwischen Ämtern
 
@@ -2721,7 +2723,7 @@ Jedes nationale Amt oder jede zwischenstaatliche Organisation kann vorsehen, das
 
 90.1 Bestellung als Anwalt
 
-- a) Eine Person, die befugt ist, vor dem nationalen Amt, bei dem die internationale Anmeldung eingereicht wird, oder, wenn die internationale Anmeldung beim Internationalen Büro eingereicht wird, in bezug auf die internationale Anmeldung vor dem Internationalen Büro als Anmeldeamt aufzutreten, kann vom Anmelder als Anwalt zu seiner Vertretung vor dem Anmeldeamt, dem Internationalen Büro, der Internationalen Recherchenbehörde, einer für die ergänzende Recherche bestimmten Behörde und der mit der internationalen vorläufigen Prüfung beauftragten Behörde bestellt werden.
+- a) Eine Person, die befugt ist, vor dem nationalen Amt, bei dem die internationale Anmeldung eingereicht wird, oder, wenn die internationale Anmeldung beim Internationalen Büro eingereicht wird, in bezug auf die internationale Anmeldung vor dem Internationalen Büro als Anmeldeamt aufzutreten, kann vom Anmelder als Anwalt zu seiner Vertretung vor dem Anmeldeamt, dem Internationalen Büro, der Internationalen Recherchenbehörde, einer für die ergänzende Recherche bestimmten Behörde und der mit der internationalen
 - b) Eine Person, die befugt ist, vor dem nationalen Amt oder der zwischenstaatlichen Organisation aufzutreten, die als Internationale Recherchenbehörde handelt, kann vom Anmelder als Anwalt zu seiner Vertretung speziell vor dieser Behörde bestellt werden.
 - b<sup>bis</sup>) Eine Person, die befugt ist, vor dem nationalen Amt oder der zwischenstaatlichen Organisation aufzutreten, die als für die ergänzende Recherche bestimmte Behörde handelt, kann vom Anmelder als Anwalt zu seiner Vertretung speziell vor dieser Behörde bestellt werden.
 - c) Eine Person, die befugt ist, vor dem nationalen Amt oder der zwischenstaatlichen Organisation aufzutreten, die als mit der internationalen vorläufigen Prüfung beauftragte Behörde handelt, kann vom Anmelder als Anwalt zu seiner Vertretung speziell vor dieser Behörde bestellt werden.
@@ -2739,7 +2741,7 @@ Jedes nationale Amt oder jede zwischenstaatliche Organisation kann vorsehen, das
 
 - a) Eine von einem Anwalt oder ihm gegenüber vorgenommene Handlung hat die gleiche Wirkung wie eine von dem oder den Anmeldern oder ihm/ihnen gegenüber vorgenommene Handlung.
 - b) Vertreten zwei oder mehr Anwälte den- oder dieselben Anmelder, so hat eine von einem dieser Anwälte oder ihm gegenüber vorgenommene Handlung die gleiche Wirkung wie eine von diesem oder diesen Anmeldern oder ihm/ihnen gegenüber vorgenommene Handlung.
-- c)[^132] Vorbehaltlich Regel 90<sup>bis</sup>.5 zweiter Satz hat eine von einem gemeinsamen Vertreter oder dessen Anwalt oder ihm gegenüber vorgenommene Handlung die gleiche Wirkung wie eine von allen Anmeldern oder ihnen gegenüber vorgenommene Handlung.
+- c)[^136] Vorbehaltlich Regel 90<sup>bis</sup>.5 zweiter Satz hat eine von einem gemeinsamen Vertreter oder dessen Anwalt oder ihm gegenüber vorgenommene Handlung die gleiche Wirkung wie eine von allen Anmeldern oder ihnen gegenüber vorgenommene Handlung.
 
 90.4 Bestellung eines Anwalts oder gemeinsamen Vertreters
 
@@ -2757,7 +2759,7 @@ Jedes nationale Amt oder jede zwischenstaatliche Organisation kann vorsehen, das
   - ii) eine Abschrift davon dem Antrag, dem Antrag auf internationale vorläufige Prüfung oder der gesonderten Mitteilung beigefügt ist. Diese Abschrift muss nicht unterzeichnet sein.
 - b) Die allgemeine Vollmacht ist beim Anmeldeamt zu hinterlegen; wird jedoch mit der Vollmacht ein Anwalt nach Regel 90.1 Absatz b, b<sup>bis</sup>, c oder d Ziffer ii bestellt, so ist sie bei der Internationalen Recherchenbehörde, der für die ergänzende Recherche bestimmten Behörde oder der mit der internationalen vorläufigen Prüfung beauftragten Behörde zu hinterlegen.
 - c) Jedes Anmeldeamt, jede Internationale Recherchenbehörde, jede für ergänzende Recherchen zuständige Behörde und jede mit der internationalen vorläufigen Prüfung beauftragte Behörde kann von der Einhaltung des Absatzes a Ziffer ii absehen, wonach eine Abschrift der allgemeinen Vollmacht dem Antrag, dem Antrag auf internationale vorläufige Prüfung oder der gesonderten Mitteilung beigefügt sein muss.
-- d)[^133] Reicht der Anwalt beim Anmeldeamt, bei der für die ergänzende Recherche bestimmten Behörde, der mit der internationalen vorläufigen Prüfung beauftragten Behörde oder beim Internationalen Büro eine Zurücknahmeerklärung nach Regel 90<sup>bis</sup>.1 ‒ 90<sup>bis</sup>.4 ein, so ist diesem Amt, dieser Behörde oder diesem Büro ungeachtet des Absatzes c eine Abschrift der allgemeinen Vollmacht vorzulegen.
+- d)[^137] Reicht der Anwalt beim Anmeldeamt, bei der für die ergänzende Recherche bestimmten Behörde, der mit der internationalen vorläufigen Prüfung beauftragten Behörde oder beim Internationalen Büro eine Zurücknahmeerklärung nach Regel 90<sup>bis</sup>.1 ‒ 90<sup>bis</sup>.4 ein, so ist diesem Amt, dieser Behörde oder diesem Büro ungeachtet des Absatzes c eine Abschrift der allgemeinen Vollmacht vorzulegen.
 
 90.6 Widerruf und Verzicht
 
@@ -2802,7 +2804,7 @@ Jedes nationale Amt oder jede zwischenstaatliche Organisation kann vorsehen, das
 - b) Die Zurücknahme wird mit Eingang der vom Anmelder an das Internationale Büro gerichteten Erklärung wirksam.
 - c) Reicht der Anmelder die Zurücknahmeerklärung bei der mit der internationalen vorläufigen Prüfung beauftragten Behörde ein, so vermerkt diese das Eingangsdatum auf der Erklärung und leitet sie unverzüglich an das Internationale Büro weiter. Die Erklärung gilt als an dem so vermerkten Eingangsdatum beim Internationalen Büro eingereicht.
 
-90<sup>bis</sup>.5[^134] Unterschrift
+90<sup>bis</sup>.5[^138] Unterschrift
 
 Eine Zurücknahmeerklärung nach den Regeln 90<sup>bis</sup>.1–90<sup>bis</sup>.4 ist vom Anmelder oder bei zwei oder mehr Anmeldern von ihnen allen zu unterzeichnen. Ein Anmelder, der als gemeinsamer Vertreter nach Regel 90.2 Buchstabe b gilt, ist nicht berechtigt, eine solche Erklärung für die anderen Anmelder zu unterzeichnen.
 
@@ -2870,11 +2872,11 @@ Ein Antrag auf Berichtigung nach Regel 91.1 muss bei der zuständigen Behörde i
 
 92.2 Sprachen
 
-- a)[^135] Vorbehaltlich der Regeln 55.1 und 55.3 sowie Absatz b ist ein vom Anmelder bei der Internationalen Recherchenbehörde oder der mit der internationalen vorläufigen Prüfung beauftragten Behörde eingereichtes Schreiben oder Schriftstück in derselben Sprache abzufassen wie die zugehörige internationale Anmeldung. Ist jedoch eine Übersetzung der internationalen Anmeldung nach Regel 23.1 Absatz b übermittelt oder nach Regel 55.2 eingereicht worden, so ist die Sprache der Übersetzung zu verwenden.
+- a)[^139] Vorbehaltlich der Regeln 55.1 und 55.3 sowie Absatz b ist ein vom Anmelder bei der Internationalen Recherchenbehörde oder der mit der internationalen vorläufigen Prüfung beauftragten Behörde eingereichtes Schreiben oder Schriftstück in derselben Sprache abzufassen wie die zugehörige internationale Anmeldung. Ist jedoch eine Übersetzung der internationalen Anmeldung nach Regel 23.1 Absatz b übermittelt oder nach Regel 55.2 eingereicht worden, so ist die Sprache der Übersetzung zu verwenden.
 - b) Jedes Schreiben des Anmelders an die Internationale Recherchenbehörde oder die mit der internationalen vorläufigen Prüfung beauftragte Behörde kann in einer anderen Sprache als der Sprache der internationalen Anmeldung abgefasst sein, wenn diese Behörde den Gebrauch der anderen Sprache zugelassen hat.
 - c) *[Gestrichen]*
-- d)[^136] Jedes Schreiben des Anmelders an das Internationale Büro wird in englischer oder französischer Sprache oder in einer anderen durch die Verwaltungsvorschriften zugelassenen Veröffentlichungssprache abgefasst.
-- e) Jedes Schreiben oder jede Mitteilung des Internationalen Büros an den Anmelder oder an ein nationales Amt wird in englischer oder französischer Sprache abgefasst.
+- d)[^140] Jedes Schreiben des Anmelders an das Internationale Büro wird in englischer oder französischer Sprache oder in einer anderen durch die Verwaltungsvorschriften zugelassenen Veröffentlichungssprache abgefasst.
+- e)[^141] Jedes Schreiben oder jede Mitteilung des Internationalen Büros an den Anmelder oder an ein nationales Amt wird in englischer oder französischer Sprache oder in einer anderen durch die Verwaltungsvorschriften zugelassenen Veröffentlichungssprache abgefasst.
 
 92.3 Postversand durch nationale Ämter oder zwischenstaatliche Organisationen
 
@@ -2934,51 +2936,51 @@ Für die Zwecke dieser Regel können Vorgänge, Exemplare und Akten als fotograf
 - a) Die im Vertrag, in dieser Ausführungsordnung oder in den Verwaltungsvorschriften vorgeschriebene Übermittlung, Zustellung oder Übersendung («Übermittlung») von internationalen Anmeldungen, Mitteilungen, Schriftstücken, Schreiben oder anderen Unterlagen («Unterlagen») vom Internationalen Büro an ein Bestimmungsamt oder ein ausgewähltes Amt wird nur auf Anforderung des betreffenden Amts und zu dem von ihm genannten Zeitpunkt vorgenommen. Die Anforderung kann sich auf einzeln angegebene Unterlagen oder auf eine angegebene Art beziehungsweise Arten von Unterlagen beziehen.
 - b) Eine Übermittlung nach Absatz a gilt, wenn das Internationale Büro und das betreffende Bestimmungsamt oder das betreffende ausgewählte Amt dies miteinander vereinbart haben, als zu dem Zeitpunkt erfolgt, zu dem das Internationale Büro dem Amt die Unterlage in elektronischer Form nach Massgabe der Verwaltungsvorschriften in einer digitalen Bibliothek zur Verfügung stellt, aus der dieses Amt berechtigt ist, die Unterlage abzurufen.
 
-## Regel 94[^137]Akteneinsicht
+## Regel 94[^142]Akteneinsicht
 
 94.1 Akteneinsicht beim Internationalen Büro
 
 - a) Auf Antrag des Anmelders oder einer von ihm bevollmächtigten Person erteilt das Internationale Büro, gegen Erstattung der entstehenden Kosten, Kopien von allen in seiner Akte befindlichen Schriftstücken.
-- b)[^138] Vorbehaltlich des Artikels 38 und der Absätze d–g erteilt das Internationale Büro nach der internationalen Veröffentlichung der internationalen Anmeldung jedermann auf Antrag Kopien von allen in seiner Akte befindlichen Schriftstücken. Die Ausstellung von Kopien kann von der Erstattung der entstehenden Kosten abhängig gemacht werden.
-- c)[^139] Auf Antrag eines ausgewählten Amts stellt das Internationale Büro im Namen dieses Amtes, jedoch nicht vor Erstellung des internationalen vorläufigen Prüfungsberichts, Kopien nach Absatz b jeder Unterlage zur Verfügung, die ihm nach Regel 71.1 Absatz a oder b von der mit der internationalen vorläufigen Prüfung beauftragten Behörde übermittelt wurde. Das Internationale Büro veröffentlicht die Einzelheiten eines solchen Antrags unverzüglich im Blatt.
-- d)[^140] Das Internationale Büro gestattet keine Einsicht in die in seiner Akte enthaltenen Angaben, die gemäss Regel 48.2 Absatz l von der Veröffentlichung ausgeschlossen wurden, und in die in seiner Akte befindlichen Schriftstücke, die im Zusammenhang mit einem Antrag nach jener Regel stehen.
-- e)[^141]
+- b)[^143] Vorbehaltlich des Artikels 38 und der Absätze d–g erteilt das Internationale Büro nach der internationalen Veröffentlichung der internationalen Anmeldung jedermann auf Antrag Kopien von allen in seiner Akte befindlichen Schriftstücken. Die Ausstellung von Kopien kann von der Erstattung der entstehenden Kosten abhängig gemacht werden.
+- c)[^144] Auf Antrag eines ausgewählten Amts stellt das Internationale Büro im Namen dieses Amtes, jedoch nicht vor Erstellung des internationalen vorläufigen Prüfungsberichts, Kopien nach Absatz b jeder Unterlage zur Verfügung, die ihm nach Regel 71.1 Absatz a oder b von der mit der internationalen vorläufigen Prüfung beauftragten Behörde übermittelt wurde. Das Internationale Büro veröffentlicht die Einzelheiten eines solchen Antrags unverzüglich im Blatt.
+- d)[^145] Das Internationale Büro gestattet keine Einsicht in die in seiner Akte enthaltenen Angaben, die gemäss Regel 48.2 Absatz l von der Veröffentlichung ausgeschlossen wurden, und in die in seiner Akte befindlichen Schriftstücke, die im Zusammenhang mit einem Antrag nach jener Regel stehen.
+- e)[^146]
   Auf begründeten Antrag des Anmelders gestattet das Internationale Büro keine Einsicht in die in seiner Akte enthaltenen Angaben und in die in seiner Akte befindlichen Schriftstücke, die im Zusammenhang mit einem solchen Antrag stehen, wenn es feststellt, dass:
   - i) diese Angaben nicht offensichtlich dem Zweck dienen, die Öffentlichkeit über die internationale Anmeldung zu unterrichten;
   - ii) die öffentliche Einsicht in solche Angaben eindeutig persönliche oder wirtschaftliche Interessen einer Person beeinträchtigen würde; und
   - iii) kein vorherrschendes öffentliches Interesse an der Einsicht in diese Angaben besteht.
 - Regel 26.4 findet auf die Art und Weise, wie der Anmelder die Angaben darzulegen hat, die Gegenstand eines Antrags nach diesem Absatz sind, entsprechend Anwendung.
-- f)[^142] Hat das Internationale Büro Angaben von der öffentlichen Einsichtnahme gemäss Absatz d oder e ausgeschlossen und befinden sich diese Angaben auch in der Akte der internationalen Anmeldung, die sich beim Anmeldeamt, der Internationalen Recherchenbehörde, der für die ergänzende Recherche bestimmten Behörde oder der mit der internationalen vorläufigen Prüfung beauftragten Behörde befindet, so teilt das Internationale Büro dies diesem Amt und dieser Behörde unverzüglich mit.
-- g)[^143] Das Internationale Büro gestattet keine Einsicht in die in seiner Akte befindlichen Schriftstücke, die ausschliesslich für den internen Gebrauch innerhalb des Internationalen Büros erstellt wurden.
+- f)[^147] Hat das Internationale Büro Angaben von der öffentlichen Einsichtnahme gemäss Absatz d oder e ausgeschlossen und befinden sich diese Angaben auch in der Akte der internationalen Anmeldung, die sich beim Anmeldeamt, der Internationalen Recherchenbehörde, der für die ergänzende Recherche bestimmten Behörde oder der mit der internationalen vorläufigen Prüfung beauftragten Behörde befindet, so teilt das Internationale Büro dies diesem Amt und dieser Behörde unverzüglich mit.
+- g)[^148] Das Internationale Büro gestattet keine Einsicht in die in seiner Akte befindlichen Schriftstücke, die ausschliesslich für den internen Gebrauch innerhalb des Internationalen Büros erstellt wurden.
 
 94.1<sup>bis</sup> Akteneinsicht beim Anmeldeamt
 
 - a) Auf Antrag des Anmelders oder einer von ihm bevollmächtigten Person kann das Anmeldeamt Einsicht in alle in seiner Akte befindlichen Schriftstücke gestatten. Die Ausstellung von Kopien von Schriftstücken kann von der Erstattung der entstehenden Kosten abhängig gemacht werden.
 - b) Vorbehaltlich des Absatzes c kann das Anmeldeamt nach der internationalen Veröffentlichung der internationalen Anmeldung jedermann auf Antrag Einsicht in alle in seiner Akte befindlichen Schriftstücke gestatten. Die Ausstellung von Kopien von Schriftstücken kann von der Erstattung der entstehenden Kosten abhängig gemacht werden.
-- c) Das Anmeldeamt gestattet keine Einsicht nach Absatz b in Angaben, hinsichtlich derer es vom Internationalen Büro davon in Kenntnis gesetzt wurde, dass diese Angaben gemäss Regel 48.2 Absatz l von der Veröffentlichung oder gemäss Regel 94.1 Absatz d oder e von der öffentlichen Einsichtnahme ausgeschlossen wurden.[^144]
+- c) Das Anmeldeamt gestattet keine Einsicht nach Absatz b in Angaben, hinsichtlich derer es vom Internationalen Büro davon in Kenntnis gesetzt wurde, dass diese Angaben gemäss Regel 48.2 Absatz l von der Veröffentlichung oder gemäss Regel 94.1 Absatz d oder e von der öffentlichen Einsichtnahme ausgeschlossen wurden.[^149]
 
 94.1<sup>ter</sup> Akteneinsicht bei der Internationalen Recherchenbehörde
 
 - a) Auf Antrag des Anmelders oder einer von ihm bevollmächtigten Person kann die Internationale Recherchenbehörde Einsicht in alle in ihrer Akte befindlichen Schriftstücke gestatten. Die Ausstellung von Kopien von Schriftstücken kann von der Erstattung der entstehenden Kosten abhängig gemacht werden.
 - b) Vorbehaltlich des Absatzes c kann die Internationale Recherchenbehörde nach der internationalen Veröffentlichung der internationalen Anmeldung jedermann auf Antrag Einsicht in alle in ihrer Akte befindlichen Schriftstücke gestatten. Die Ausstellung von Kopien von Schriftstücken kann von der Erstattung der entstehenden Kosten abhängig gemacht werden.
 - c) Die Internationale Recherchenbehörde gestattet keine Einsicht nach Absatz b in Angaben, hinsichtlich derer sie vom Internationalen Büro davon in Kenntnis gesetzt wurde, dass diese Angaben gemäss Regel 48.2 Absatz l von der Veröffentlichung oder gemäss Regel 94.1 Absatz d oder e von der öffentlichen Einsichtnahme ausgeschlossen wurden.
-- d) Die Absätze a–c finden entsprechend Anwendung auf die für die ergänzende Recherche bestimmte Behörde.[^145]
+- d) Die Absätze a–c finden entsprechend Anwendung auf die für die ergänzende Recherche bestimmte Behörde.[^150]
 
 94.2 Akteneinsicht bei der mit der internationalen vorläufigen Prüfung beauftragten Behörde
 
 - a) Auf Antrag des Anmelders oder einer von ihm bevollmächtigten Person gestattet die mit der internationalen vorläufigen Prüfung beauftragte Behörde Einsicht in alle in ihrer Akte befindlichen Schriftstücke. Die Ausstellung von Kopien von Schriftstücken kann von der Erstattung der entstehenden Kosten abhängig gemacht werden.
 - b) Vorbehaltlich des Absatzes c gestattet die mit der internationalen vorläufigen Prüfung beauftragte Behörde nach der Erstellung des internationalen vorläufigen Prüfungsberichts auf Antrag eines ausgewählten Amtes Einsicht in alle in ihrer Akte befindlichen Schriftstücke. Die Ausstellung von Kopien von Schriftstücken kann von der Erstattung der entstehenden Kosten abhängig gemacht werden.
-- c) Die mit der internationalen vorläufigen Prüfung beauftragte Behörde gestattet keine Einsicht nach Absatz b in Angaben, hinsichtlich derer sie vom Internationalen Büro davon in Kenntnis gesetzt wurde, dass diese Angaben gemäss Regel 48.2 Absatz l von der Veröffentlichung oder gemäss Regel 94.1 Absatz d oder e von der öffentlichen Einsichtnahme ausgeschlossen wurden.[^146]
+- c) Die mit der internationalen vorläufigen Prüfung beauftragte Behörde gestattet keine Einsicht nach Absatz b in Angaben, hinsichtlich derer sie vom Internationalen Büro davon in Kenntnis gesetzt wurde, dass diese Angaben gemäss Regel 48.2 Absatz l von der Veröffentlichung oder gemäss Regel 94.1 Absatz d oder e von der öffentlichen Einsichtnahme ausgeschlossen wurden.[^151]
 
 94.2<sup>bis</sup> Akteneinsicht beim Bestimmungsamt
 
-Gestattet das vom Bestimmungsamt anzuwendende nationale Recht Dritten Einsicht in die Akte einer nationalen Anmeldung, so kann dieses Amt – jedoch nicht vor dem frühesten der in Artikel 30 Absatz 2 Buchstabe a aufgeführten Daten – in dem nach dem nationalen Recht für die Einsicht in die Akte einer nationalen Anmeldung vorgesehenen Umfang Einsicht in alle in seiner Akte befindlichen, zu einer internationalen Anmeldung gehörigen Schriftstücke gestatten. Die Ausstellung von Kopien von Schriftstücken kann von der Erstattung der entstehenden Kosten abhängig gemacht werden.[^147]
+Gestattet das vom Bestimmungsamt anzuwendende nationale Recht Dritten Einsicht in die Akte einer nationalen Anmeldung, so kann dieses Amt – jedoch nicht vor dem frühesten der in Artikel 30 Absatz 2 Buchstabe a aufgeführten Daten – in dem nach dem nationalen Recht für die Einsicht in die Akte einer nationalen Anmeldung vorgesehenen Umfang Einsicht in alle in seiner Akte befindlichen, zu einer internationalen Anmeldung gehörigen Schriftstücke gestatten. Die Ausstellung von Kopien von Schriftstücken kann von der Erstattung der entstehenden Kosten abhängig gemacht werden.[^152]
 
 94.3 Akteneinsicht beim ausgewählten Amt
 
-Gestattet das vom ausgewählten Amt anzuwendende nationale Recht Dritten Einsicht in die Akte einer nationalen Anmeldung, so kann dieses Amt – jedoch nicht vor dem frühesten der in Artikel 30 Absatz 2 Buchstabe a aufgeführten Daten – in dem nach dem nationalen Recht für die Einsicht in die Akte einer nationalen Anmeldung vorgesehenen Umfang Einsicht in alle in seiner Akte befindlichen, zu einer internationalen Anmeldung gehörigen Schriftstücke, einschliesslich aller Schriftstücke, die sich auf die internationale vorläufige Prüfung beziehen, gestatten. Die Ausstellung von Kopien von Schriftstücken kann von der Erstattung der entstehenden Kosten abhängig gemacht werden.[^148]
+Gestattet das vom ausgewählten Amt anzuwendende nationale Recht Dritten Einsicht in die Akte einer nationalen Anmeldung, so kann dieses Amt – jedoch nicht vor dem frühesten der in Artikel 30 Absatz 2 Buchstabe a aufgeführten Daten – in dem nach dem nationalen Recht für die Einsicht in die Akte einer nationalen Anmeldung vorgesehenen Umfang Einsicht in alle in seiner Akte befindlichen, zu einer internationalen Anmeldung gehörigen Schriftstücke, einschliesslich aller Schriftstücke, die sich auf die internationale vorläufige Prüfung beziehen, gestatten. Die Ausstellung von Kopien von Schriftstücken kann von der Erstattung der entstehenden Kosten abhängig gemacht werden.[^153]
 
-## Regel 95[^149]Angaben und Übersetzungen von Bestimmungsämtern und ausgewählten Ämtern
+## Regel 95[^154]Angaben und Übersetzungen von Bestimmungsämtern und ausgewählten Ämtern
 
 - 95.1 *Angaben betreffend Ereignisse bei Bestimmungsämtern und ausgewählten Ämtern*
 
@@ -2991,13 +2993,13 @@ Jedes Bestimmungsamt oder ausgewählte Amt setzt das Internationale Büro von de
 - a) Jedes Bestimmungsamt oder ausgewählte Amt übersendet dem Internationalen Büro auf dessen Antrag eine Kopie der bei ihm vom Anmelder eingereichten Übersetzung der internationalen Anmeldung.
 - b) Auf Antrag und gegen Kostenerstattung übersendet das Internationale Büro Kopien der nach Absatz a erhaltenen Übersetzungen an jedermann.
 
-## Regel 96Gebührenverzeichnis; Erhalt und Überweisung von Gebühren[^150]
+## Regel 96Gebührenverzeichnis; Erhalt und Überweisung von Gebühren[^155]
 
 96.1 Gebührenverzeichnis im Anhang zur Ausführungsordnung
 
 Die Beträge der in den Regeln 15, 45<sup>bis</sup>.2 und 57 genannten Gebühren werden in Schweizer Währung angegeben. Sie ergeben sich aus dem Gebührenverzeichnis, das im Anhang zu dieser Ausführungsordnung erscheint und Bestandteil hiervon ist.
 
-- 96.2[^151] *Mitteilung über den Erhalt von Gebühren; Überweisung von Gebühren*
+- 96.2[^156] *Mitteilung über den Erhalt von Gebühren; Überweisung von Gebühren*
 - a) Im Sinne dieser Regel bedeutet «Amt» das Anmeldeamt (einschliesslich des als Anmeldeamt handelnden Internationalen Büros), die Internationale Recherchenbehörde, eine für die ergänzende Recherche bestimmte Behörde, die mit der internationalen vorläufigen Prüfung beauftragte Behörde oder das Internationale Büro.
 - b) Bei der Erhebung einer Gebühr durch ein Amt («gebühreneinziehendes Amt») zugunsten eines anderen Amts («begünstigtes Amt») in Übereinstimmung mit dieser Ausführungsordnung bzw. den Verwaltungsvorschriften teilt das gebühreneinziehende Amt in Übereinstimmung mit den Verwaltungsvorschriften den Eingang einer solchen Gebühr unverzüglich mit. Mit Eingang der Mitteilung verfährt das begünstigte Amt, als ob es die Gebühr an dem Datum, an dem die Gebühr beim gebühreneinziehenden Amt eingegangen ist, erhalten hätte.
 - c) Das gebühreneinziehende Amt überweist alle Gebühren, die zugunsten eines begünstigten Amts erhoben wurden, in Übereinstimmung mit den Verwaltungsvorschriften an dieses Amt.
@@ -3012,11 +3014,11 @@ Anhang
 | 2. Bearbeitungsgebühr für die ergänzende Recherche: (Regel 45<sup>bis</sup>.2) |  | 200 Schweizer Franken |
 | 3. Bearbeitungsgebühr: (Regel 57.2) |  | 200 Schweizer Franken |
 | Ermässigungen |  |  |
-| 4. Die internationale Anmeldegebühr ermässigt sich um folgenden Betrag, wenn die <br>internationale Anmeldung in einer der in den Verwaltungsvorschriften vorgesehenen Formen eingereicht wird: | [tab] | [tab] |
+| 4. Die internationale Anmeldegebühr ermässigt sich um folgenden Betrag, wenn die <br>internationale Anmeldung in einer der in den Verwaltungsvorschriften vorgesehenen Formen eingereicht wird: |  |  |
 | a) in elektronischer Form, wenn der Antrag nicht zeichenkodiert ist |  | 100 Schweizer Franken |
 | b) in elektronischer Form, wenn der Antrag zeichenkodiert ist: |  | 200 Schweizer Franken |
 | c) in elektronischer Form, wenn Antrag, Beschreibung, Ansprüche und Zusammenfassung zeichenkodiert sind: |  | 300 Schweizer Franken |
-| 5. Die internationale Anmeldegebühr gemäss Nummer 1 (gegebenenfalls ermässigt um den in Nummer 4 genannten Betrag), die Bearbeitungsgebühr für die ergänzende Recherche gemäss Nummer 2 und die Bearbeitungsgebühr gemäss Nummer 3 ermässigen sich um 90 %, wenn die internationale Anmeldung von einem Anmelder eingereicht wird,a) eine natürliche Person und Staatsangehöriger eines Staates ist und in einem Staat seinen Wohnsitz hat, welcher als Staat geführt wird, dessen Pro-Kopf-Bruttoinlandsprodukt unter 25 000 US-Dollar liegt (entsprechend den Zahlen, die für das durchschnittliche Pro-Kopf-Bruttoinlandsprodukt der letzten zehn Jahre, bei einem konstantem 2005 US Dollar Wert, von den Vereinten Nationen veröffentlicht wurden) und dessen Staatsangehörige, die natürliche Personen sind und ihren Wohnsitz in diesem Staat haben, weniger als 10 internationale Anmeldungen pro Jahr (pro Million Einwohner) oder 50 internationale Anmeldungen pro Jahr (in absoluten Zahlen), gemäss den vom Internationalen Büro veröffentlichten Zahlen für den letzten Fünf-Jahres-Durchschnitt der jährlichen internationalen Anmeldungen, eingereicht haben; oderb) unabhängig davon, ob es sich um eine natürliche Person handelt oder nicht, Staatsangehöriger eines Staates ist und seinen Wohnsitz oder Sitz in einem Staat hat, der von den Vereinten Nationen als eines der am wenigsten entwickelten Länder geführt wird;sofern es zum Zeitpunkt der Einreichung der internationalen Anmeldung keine wirtschaftlich Berechtigten der internationalen Anmeldung gibt, die die unter Absatz a oder b genannten Kriterien nicht erfüllen würden, und sofern im Fall von mehreren Anmeldern jeder die in Absatz a oder b genannten Kriterien erfüllt. Die in den Absätzen a und b[^152] genannten Listen von Staaten sind vom Generaldirektor mindestens alle fünf Jahre gemäss den Weisungen der Versammlung auf den neuesten Stand zu bringen. Die in den Absätzen a und b niedergelegten Kriterien sind von der Versammlung mindestens alle fünf Jahre zu überprüfen. |  |  |
+| 5. Die internationale Anmeldegebühr gemäss Nummer 1 (gegebenenfalls ermässigt um den in Nummer 4 genannten Betrag), die Bearbeitungsgebühr für die ergänzende Recherche gemäss Nummer 2 und die Bearbeitungsgebühr gemäss Nummer 3 ermässigen sich um 90 %, wenn die internationale Anmeldung von einem Anmelder eingereicht wird,a) eine natürliche Person und Staatsangehöriger eines Staates ist und in einem Staat seinen Wohnsitz hat, welcher als Staat geführt wird, dessen Pro-Kopf-Bruttoinlandsprodukt unter 25 000 US-Dollar liegt (entsprechend den Zahlen, die für das durchschnittliche Pro-Kopf-Bruttoinlandsprodukt der letzten zehn Jahre, bei einem konstantem 2005 US Dollar Wert, von den Vereinten Nationen veröffentlicht wurden) und dessen Staatsangehörige, die natürliche Personen sind und ihren Wohnsitz in diesem Staat haben, weniger als 10 internationale Anmeldungen pro Jahr (pro Million Einwohner) oder 50 internationale Anmeldungen pro Jahr (in absoluten Zahlen), gemäss den vom Internationalen Büro veröffentlichten Zahlen für den letzten Fünf-Jahres-Durchschnitt der jährlichen internationalen Anmeldungen, eingereicht haben; oderb) unabhängig davon, ob es sich um eine natürliche Person handelt oder nicht, Staatsangehöriger eines Staates ist und seinen Wohnsitz oder Sitz in einem Staat hat, der von den Vereinten Nationen als eines der am wenigsten entwickelten Länder geführt wird;sofern es zum Zeitpunkt der Einreichung der internationalen Anmeldung keine wirtschaftlich Berechtigten der internationalen Anmeldung gibt, die die unter Absatz a oder b genannten Kriterien nicht erfüllen würden, und sofern im Fall von mehreren Anmeldern jeder die in Absatz a oder b genannten Kriterien erfüllt. Die in den Absätzen a und b[^157] genannten Listen von Staaten sind vom Generaldirektor mindestens alle fünf Jahre gemäss den Weisungen der Versammlung auf den neuesten Stand zu bringen. Die in den Absätzen a und b niedergelegten Kriterien sind von der Versammlung mindestens alle fünf Jahre zu überprüfen. |  |  |
 
 # Inhaltsverzeichnis
 
@@ -3066,7 +3068,7 @@ Anhang
 [^44]: Anmerkung des Herausgebers: Diese Information wird auch auf der Internetseite der WIPO unter: www.wipo.int/pct/de/texts/reservations/res_incomp.html veröffentlicht.
 [^45]: Anmerkung des Herausgebers: Diese Information wird auch auf der Internetseite der WIPO unter: www.wipo.int/pct/de/texts/reservations/res_incomp.html veröffentlicht.
 [^46]: Fassung gemäss der von der PCT-Versammlung am 14. Juli 2023 angenommenen Änd., in Kraft seit 1. Juli 2024 (AS 2024 262). Die Änderungen der Regel 26.3 finden Anwendung auf internationale Anmeldungen, deren internationals Anmeldedatum der 1. Juli 2024 oder ein späteres Datum ist.
-[^47]: Fassung gemäss der von der PCT-Versammlung am 14. Juli 2023 angenommenen Änd., in Kraft seit 1. Juli 2024 (AS 2024 262). Die Änderungen der Regel 26.3ter finden Anwendung auf internationale Anmeldungen, deren internationals Anmeldedatum der 1. Juli 2024 oder ein späteres Datum ist.
+[^47]: Fassung gemäss der von der PCT-Versammlung am 17. Juli 2024 angenommenen Änd., in Kraft seit 1. Juli 2025 (AS 2025 357). Die Änderungen der Regel 26.3ter finden Anwendung auf jede internationale Anmeldung, deren internationales Anmeldedatum auf dieses oder ein späteres Datum fällt.
 [^48]: Anmerkung des Herausgebers: Diese Information wird auch auf der Internetseite der WIPO unter: www.wipo.int/pct/de/texts/reservations/res_incomp.html veröffentlicht.
 [^49]: Anmerkung des Herausgebers: Diese Information wird auch auf der Internetseite der WIPO unter: www.wipo.int/pct/de/texts/reservations/res_incomp.html veröffentlicht.
 [^50]: Eingefügt durch Beschluss der PCT-Versammlung vom 14. Juli 2023, in Kraft seit 1. Juli 2024 (AS 2024 262). Die Änderungen der Regel 26.3ter finden Anwendung auf internationale Anmeldungen, deren internationals Anmeldedatum der 1. Juli 2024 oder ein späteres Datum ist.
@@ -3150,25 +3152,30 @@ Anhang
 [^128]: Eingefügt durch Beschluss der PCT-Versammlung vom 8. Okt. 2021, in Kraft seit 1. Juli 2022 (AS 2022 401). Die neue Regel findet für jede in der Ausführungsordnung festgesetzte Frist Anwendung, die an oder nach dem 1. Juli 2022 abläuft.
 [^129]: Fassung gemäss der von der PCT-Versammlung am 14. Juli 2023 angenommenen Änd., in Kraft seit 1. Juli 2024 (AS 2024 262). Die Änderungen der Regel 82quater finden Anwendung auf internationale Anmeldungen, deren internationals Anmeldedatum der 1. Juli 2024 oder ein späteres Datum ist. Die Änderungen der Regel 82quater.3.c) gelten für jede in der Ausführungsordnung festgelegte Frist, die an diesem oder einem späteren Tag abläuft. Diese Änderung ist eine Änderung zur Beseitigung der Unstimmigkeit zwischen dem englischen und dem französischen Text dieser Regel.
 [^130]: Fassung gemäss Beschluss der PCT-Versammlung vom 14. Okt. 2015, in Kraft seit 1. Juli 2017 (AS 2017 3521). Die neue Regel findet Anwendung auf internationale Anmeldungen, deren internationales Anmeldedatum der 1. Juli 2017 oder ein späteres Datum ist. Die Änderung findet auch Anwendung auf internationale Anmeldungen, deren internationales Anmeldedatum vor dem 1. Juli 2017 liegt, hinsichtlich derer die in Artikel 22 oder Artikel 39 genannten Handlungen am 1. Juli 2017 oder zu einem späteren Datum vorgenommen werden.
-[^131]: Anmerkung des Herausgebers: Diese Information wird auch auf der Internetseite der WIPO unter: www.wipo.int/pct/de/texts/reservations/res_incomp.html veröffentlicht.
-[^132]: Fassung gemäss der von der PCT-Versammlung am 30. Sept. 2014 angenommenen Änd., in Kraft seit 1. Juli 2015 (AS 2015 4287).
-[^133]: Fassung gemäss der von der PCT-Versammlung am 30. Sept. 2014 angenommenen Änd., in Kraft seit 1. Juli 2015 (AS 2015 4287).
-[^134]: Fassung gemäss der von der PCT-Versammlung am 9. Okt. 2012 angenommenen Änd., in Kraft seit 1. Jan. 2013 (AS 2013 823).
-[^135]: Fassung gemäss der von der PCT-Versammlung am 29. Sept. 2010 angenommenen Änd., in Kraft seit 1. Juli 2011 (AS 2011 4311).
-[^136]: Fassung gemäss der von der PCT-Versammlung am 14. Okt. 2015 angenommenen Änd., in Kraft seit 1. Juli 2016 (AS 2016 3491). Diese Änd. findet auch Anwendung auf Schriftverkehr, der am 1. Juli 2016 oder zu einem späteren Datum beim Internationalen Büro eingeht und internationale Anmeldungen betrifft, deren internationales Anmeldedatum vor dem 1. Juli 2016 liegt, und zwar in dem Umfang, wie er zur Zeit der Bekanntmachung jeglicher nach dieser Regel erlassenen Verwaltungsvorschriften vorgesehen ist.
-[^137]: Anmerkung des Herausgebers: Regel 94 in der ab dem 1. Juli 1998 geltenden Fassung findet nur Anwendung auf internationale Anmeldungen, die an diesem Datum oder später eingereicht werden. Regel 94 in der bis zum 30. Juni 1998 geltenden Fassung findet nach diesem Datum weiterhin Anwendung auf internationale Anmeldungen, die vor diesem Datum eingereicht worden sind. Regel 94 in der bis zum 30. Juni 1998 geltenden Fassung lautet wie folgt: «Regel 94Erteilung von Kopien durch das Internationale Büro und die mit der internationalen vorläufigen Prüfung beauftragte Behörde 94.1 Verpflichtung zur Erteilung Auf Antrag des Anmelders oder einer von ihm bevollmächtigten Person erteilen das Internationale Büro und die mit der internationalen vorläufigen Prüfung beauftragte Behörde gegen Erstattung der entstehenden Auslagen Kopien eines jeden Schriftstücks, das sich in den Akten der internationalen Anmeldung oder vorgeblichen internationalen Anmeldung des Anmelders befindet.»
-[^138]: Fassung gemäss der von der PCT-Versammlung am 14. Okt. 2015 angenommenen Änd., in Kraft seit 1. Juli 2016 (AS 2016 3491).
-[^139]: Fassung gemäss der von der PCT-Versammlung am 9. Okt. 2019 angenommenen Änd., in Kraft seit 1. Juli 2020 (AS 2020 3457). Diese Regel findet Anwendung auf jede Unterlage, die bei der mit der internationalen vorläufigen Prüfung beauftragten Behörde an oder nach dem 1. Juli 2020 eingegangen ist oder von dieser erstellt wurde.
-[^140]: Eingefügt durch Beschluss der PCT-Versammlung vom 14. Okt. 2015, in Kraft seit 1. Juli 2016 (AS 2016 3491).
-[^141]: Eingefügt durch Beschluss der PCT-Versammlung vom 14. Okt. 2015, in Kraft seit 1. Juli 2016 (AS 2016 3491).
-[^142]: Eingefügt durch Beschluss der PCT-Versammlung vom 14. Okt. 2015, in Kraft seit 1. Juli 2016 (AS 2016 3491).
-[^143]: Eingefügt durch Beschluss der PCT-Versammlung vom 14. Okt. 2015, in Kraft seit 1. Juli 2016 (AS 2016 3491).
-[^144]: Eingefügt durch Beschluss der PCT-Versammlung vom 14. Okt. 2015, in Kraft seit 1. Juli 2016 (AS 2016 3491).
+[^131]: Fassung gemäss der von der PCT-Versammlung am 17. Juli 2024 angenommenen Änd., in Kraft seit 1. Juli 2025 (AS 2025 357).
+[^132]: Anmerkung des Herausgebers: Diese Information wird auch auf der Internetseite der WIPO unter: www.wipo.int/pct/de/texts/reservations/res_incomp.html veröffentlicht.
+[^133]: Eingefügt durch die von der PCT-Versammlung am 17. Juli 2024 angenommenen Änd., in Kraft seit 1. Juli 2025 (AS 2025 357).
+[^134]: Eingefügt durch die von der PCT-Versammlung am 17. Juli 2024 angenommenen Änd., in Kraft seit 1. Juli 2025 (AS 2025 357).
+[^135]: Fassung gemäss der von der PCT-Versammlung am 17. Juli 2024 angenommenen Änd., in Kraft seit 1. Juli 2025 (AS 2025 357).
+[^136]: Fassung gemäss der von der PCT-Versammlung am 30. Sept. 2014 angenommenen Änd., in Kraft seit 1. Juli 2015 (AS 2015 4287).
+[^137]: Fassung gemäss der von der PCT-Versammlung am 30. Sept. 2014 angenommenen Änd., in Kraft seit 1. Juli 2015 (AS 2015 4287).
+[^138]: Fassung gemäss der von der PCT-Versammlung am 9. Okt. 2012 angenommenen Änd., in Kraft seit 1. Jan. 2013 (AS 2013 823).
+[^139]: Fassung gemäss der von der PCT-Versammlung am 29. Sept. 2010 angenommenen Änd., in Kraft seit 1. Juli 2011 (AS 2011 4311).
+[^140]: Fassung gemäss der von der PCT-Versammlung am 14. Okt. 2015 angenommenen Änd., in Kraft seit 1. Juli 2016 (AS 2016 3491). Diese Änd. findet auch Anwendung auf Schriftverkehr, der am 1. Juli 2016 oder zu einem späteren Datum beim Internationalen Büro eingeht und internationale Anmeldungen betrifft, deren internationales Anmeldedatum vor dem 1. Juli 2016 liegt, und zwar in dem Umfang, wie er zur Zeit der Bekanntmachung jeglicher nach dieser Regel erlassenen Verwaltungsvorschriften vorgesehen ist.
+[^141]: Fassung gemäss der von der PCT-Versammlung am 17. Juli 2024 angenommenen Änd., in Kraft seit 1. Juli 2025 (AS 2025 357).
+[^142]: Anmerkung des Herausgebers: Regel 94 in der ab dem 1. Juli 1998 geltenden Fassung findet nur Anwendung auf internationale Anmeldungen, die an diesem Datum oder später eingereicht werden. Regel 94 in der bis zum 30. Juni 1998 geltenden Fassung findet nach diesem Datum weiterhin Anwendung auf internationale Anmeldungen, die vor diesem Datum eingereicht worden sind. Regel 94 in der bis zum 30. Juni 1998 geltenden Fassung lautet wie folgt: «Regel 94Erteilung von Kopien durch das Internationale Büro und die mit der internationalen vorläufigen Prüfung beauftragte Behörde 94.1 Verpflichtung zur Erteilung Auf Antrag des Anmelders oder einer von ihm bevollmächtigten Person erteilen das Internationale Büro und die mit der internationalen vorläufigen Prüfung beauftragte Behörde gegen Erstattung der entstehenden Auslagen Kopien eines jeden Schriftstücks, das sich in den Akten der internationalen Anmeldung oder vorgeblichen internationalen Anmeldung des Anmelders befindet.»
+[^143]: Fassung gemäss der von der PCT-Versammlung am 14. Okt. 2015 angenommenen Änd., in Kraft seit 1. Juli 2016 (AS 2016 3491).
+[^144]: Fassung gemäss der von der PCT-Versammlung am 9. Okt. 2019 angenommenen Änd., in Kraft seit 1. Juli 2020 (AS 2020 3457). Diese Regel findet Anwendung auf jede Unterlage, die bei der mit der internationalen vorläufigen Prüfung beauftragten Behörde an oder nach dem 1. Juli 2020 eingegangen ist oder von dieser erstellt wurde.
 [^145]: Eingefügt durch Beschluss der PCT-Versammlung vom 14. Okt. 2015, in Kraft seit 1. Juli 2016 (AS 2016 3491).
 [^146]: Eingefügt durch Beschluss der PCT-Versammlung vom 14. Okt. 2015, in Kraft seit 1. Juli 2016 (AS 2016 3491).
 [^147]: Eingefügt durch Beschluss der PCT-Versammlung vom 14. Okt. 2015, in Kraft seit 1. Juli 2016 (AS 2016 3491).
-[^148]: Fassung gemäss der von der PCT-Versammlung am 14. Okt. 2015 angenommenen Änd., in Kraft seit 1. Juli 2016 (AS 2016 3491).
-[^149]: Fassung gemäss Beschluss der PCT-Versammlung vom 14. Okt. 2015, in Kraft seit 1. Juli 2017 (AS 2017 3521). Die neue Regel findet Anwendung auf internationale Anmeldungen, deren internationales Anmeldedatum der 1. Juli 2017 oder ein späteres Datum ist. Die Änderung findet auch Anwendung auf internationale Anmeldungen, deren internationales Anmeldedatum vor dem 1. Juli 2017 liegt, hinsichtlich derer die in Artikel 22 oder Artikel 39 genannten Handlungen am 1. Juli 2017 oder zu einem späteren Datum vorgenommen werden.
-[^150]: Fassung gemäss der von der PCT-Versammlung am 9. Okt. 2019 angenommenen Änd., in Kraft seit 1. Juli 2020 (AS 2020 3457).
-[^151]: Eingefügt durch Beschluss der PCT-Versammlung vom 9. Okt. 2019, in Kraft seit 1. Juli 2020 (AS 2020 3457). Diese Regel findet Anwendung auf jede internationale Anmeldung, für welche vom gebühreneinziehenden Amt an oder nach dem 1. Juli 2020 Gebühren überwiesen werden, einschliesslich der Gebühren, die nach der gemäss Regel 45bis.3 Absatz b anzuwendenden Regel 16 erhoben werden.
-[^152]: Anmerkung des Herausgebers: Die ersten Listen von Staaten wurden am 12. Februar 2015 im Blatt auf Seite 32 veröffentlicht (siehe unter: www.wipo.int/pct/en/official_notices/index.html [auf Englisch]).
+[^148]: Eingefügt durch Beschluss der PCT-Versammlung vom 14. Okt. 2015, in Kraft seit 1. Juli 2016 (AS 2016 3491).
+[^149]: Eingefügt durch Beschluss der PCT-Versammlung vom 14. Okt. 2015, in Kraft seit 1. Juli 2016 (AS 2016 3491).
+[^150]: Eingefügt durch Beschluss der PCT-Versammlung vom 14. Okt. 2015, in Kraft seit 1. Juli 2016 (AS 2016 3491).
+[^151]: Eingefügt durch Beschluss der PCT-Versammlung vom 14. Okt. 2015, in Kraft seit 1. Juli 2016 (AS 2016 3491).
+[^152]: Eingefügt durch Beschluss der PCT-Versammlung vom 14. Okt. 2015, in Kraft seit 1. Juli 2016 (AS 2016 3491).
+[^153]: Fassung gemäss der von der PCT-Versammlung am 14. Okt. 2015 angenommenen Änd., in Kraft seit 1. Juli 2016 (AS 2016 3491).
+[^154]: Fassung gemäss Beschluss der PCT-Versammlung vom 14. Okt. 2015, in Kraft seit 1. Juli 2017 (AS 2017 3521). Die neue Regel findet Anwendung auf internationale Anmeldungen, deren internationales Anmeldedatum der 1. Juli 2017 oder ein späteres Datum ist. Die Änderung findet auch Anwendung auf internationale Anmeldungen, deren internationales Anmeldedatum vor dem 1. Juli 2017 liegt, hinsichtlich derer die in Artikel 22 oder Artikel 39 genannten Handlungen am 1. Juli 2017 oder zu einem späteren Datum vorgenommen werden.
+[^155]: Fassung gemäss der von der PCT-Versammlung am 9. Okt. 2019 angenommenen Änd., in Kraft seit 1. Juli 2020 (AS 2020 3457).
+[^156]: Eingefügt durch Beschluss der PCT-Versammlung vom 9. Okt. 2019, in Kraft seit 1. Juli 2020 (AS 2020 3457). Diese Regel findet Anwendung auf jede internationale Anmeldung, für welche vom gebühreneinziehenden Amt an oder nach dem 1. Juli 2020 Gebühren überwiesen werden, einschliesslich der Gebühren, die nach der gemäss Regel 45bis.3 Absatz b anzuwendenden Regel 16 erhoben werden.
+[^157]: Anmerkung des Herausgebers: Die ersten Listen von Staaten wurden am 12. Februar 2015 im Blatt auf Seite 32 veröffentlicht (siehe unter: www.wipo.int/pct/en/official_notices/index.html [auf Englisch]).
