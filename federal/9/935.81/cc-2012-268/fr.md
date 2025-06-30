@@ -5,18 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/268"
 title: "Loi fédérale du 18 mars 2011 sur les professions relevant du domaine de la psychologie (Loi sur les professions de la psychologie, LPsy)"
 short: "LPsy"
 lang: "fr"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/268/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2012-268-20230901-fr-xml-4.xml"
+version: "2025-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/268/20250701/fr/xml/fedlex-data-admin-ch-eli-cc-2012-268-20250701-fr-xml-1.xml"
 format: "akn"
 ---
 
 935.81
 
-Loi fédérale<br>sur les professions relevant du domaine de la psychologie<sup>[^1]*</sup>
+Loi fédérale<br>sur les professions relevant du domaine de la psychologie[^1]*
 
 (Loi sur les professions de la psychologie, LPsy)
 
-du 18 mars 2011 (État le 1<sup>er</sup> septembre 2023)
+du 18 mars 2011 (État le 1<sup>er</sup> juillet 2025)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -44,7 +44,7 @@ La présente loi vise les buts suivants:
 - c. les conditions d’obtention d’un titre postgrade fédéral;
 - d. l’accréditation périodique des filières de formation postgrade;
 - e. la reconnaissance de diplômes et de titres postgrades étrangers;
-- f. les exigences liées à l’exercice de la profession de psychothérapeute ...[^5], sous sa propre responsabilité professionnelle;
+- f. les exigences liées à l’exercice de la profession de psychothérapeute …[^5], sous sa propre responsabilité professionnelle;
 - g. les conditions d’utilisation des dénominations professionnelles protégées et des titres postgrades fédéraux.
 
 <sup>3</sup> La formation postgrade en psychothérapie et l’exercice de la profession dans ce domaine sont régis, pour les titulaires d’un diplôme fédéral en médecine humaine, par la loi du 23 juin 2006 sur les professions médicales[^6].
@@ -249,7 +249,7 @@ L’accréditation des filières de formation postgrade est financée par des é
 
 <sup>1</sup> Pour exercer sa profession sous sa propre responsabilité professionnelle, le psychothérapeute doit avoir obtenu une autorisation du canton sur le territoire duquel il exerce.
 
-<sup>2</sup> ...[^9]
+<sup>2</sup> …[^9]
 
 ###### Art. 23[^10] Obligation de s’annoncer
 
@@ -477,11 +477,15 @@ Le Conseil fédéral surveille l’exécution de la présente loi.
 
 Le Conseil fédéral édicte les dispositions d’exécution.
 
+###### Art. 47a[^23] Traités internationaux
+
+Le Conseil fédéral peut, dans le champ d’application de la présente loi, conclure des traités internationaux en matière de reconnaissance de diplômes et de titres postgrades étrangers.
+
 ###### Art. 48 Modification du droit en vigueur
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-…[^23]
+…[^24]
 
 ###### Art. 49 Dispositions transitoires
 
@@ -491,9 +495,9 @@ Les actes mentionnés ci-après sont modifiés comme suit:
 
 <sup>3</sup> Les autorisations d’exercer la psychothérapie à titre indépendant ou sous sa propre responsabilité professionnelle qui ont été octroyées en conformité avec le droit cantonal avant l’entrée en vigueur de la présente loi conservent leur validité dans le canton en question.
 
-<sup>4</sup> Les personnes qui, avant l’entrée en vigueur de la présente loi, n’avaient pas besoin d’une autorisation en vertu du droit cantonal pour exercer la psychothérapie sous leur propre responsabilité professionnelle doivent être titulaires d’une autorisation valable au plus tard cinq ans après l’entrée en vigueur de la présente loi.[^24]
+<sup>4</sup> Les personnes qui, avant l’entrée en vigueur de la présente loi, n’avaient pas besoin d’une autorisation en vertu du droit cantonal pour exercer la psychothérapie sous leur propre responsabilité professionnelle doivent être titulaires d’une autorisation valable au plus tard cinq ans après l’entrée en vigueur de la présente loi.[^25]
 
-###### Art. 49a[^25] Dispositions transitoires relatives à la modification du 30 septembre 2016
+###### Art. 49a[^26] Dispositions transitoires relatives à la modification du 30 septembre 2016
 
 <sup>1</sup> Les autorisations d’exercer la psychothérapie sous sa propre responsabilité professionnelle dans un service public cantonal ou communal qui ont été octroyées en conformité avec le droit cantonal avant l’entrée en vigueur de la présente modification conservent leur validité dans le canton en question.
 
@@ -505,7 +509,7 @@ Les actes mentionnés ci-après sont modifiés comme suit:
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur:[^26] 1<sup>er</sup> avril 2013<br>Art. 36 et 37: 1<sup>er</sup> mai 2012.<br>Art. 38 à 43:[^27] 1<sup>er</sup> août 2016.
+Date de l’entrée en vigueur:[^27] 1<sup>er</sup> avril 2013<br>Art. 36 et 37: 1<sup>er</sup> mai 2012.<br>Art. 38 à 43:[^28] 1<sup>er</sup> août 2016.
 
 [^1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
 [^2]: RS 101
@@ -529,8 +533,9 @@ Date de l’entrée en vigueur:[^26] 1<sup>er</sup> avril 2013<br>Art. 36 et 37:
 [^20]: Nouvelle teneur selon l’annexe ch. 6 de la LF du 30 sept. 2016 sur les professions de la santé, en vigueur depuis le 1er fév. 2020 (RO 2020 57; FF 2015 7925).
 [^21]: Nouvelle teneur selon le ch. II 2 de la LF du 20 mars 2015, en vigueur depuis le 1er janv. 2018 (RO 2015 5081, 2017 2703; FF 2013 5583).
 [^22]: RS 172.021
-[^23]: Les mod. peuvent être consultées au RO 2012 1929.
-[^24]: Nouvelle teneur selon l’annexe ch. 6 de la LF du 30 sept. 2016 sur les professions de la santé, en vigueur depuis le 1er fév. 2020 (RO 2020 57; FF 2015 7925).
-[^25]: Introduit par l’annexe ch. 6 de la LF du 30 sept. 2016 sur les professions de la santé, en vigueur depuis le 1er fév. 2020 (RO 2020 57; FF 2015 7925).
-[^26]: O du 15 mars 2013 (RO 2013 915)
-[^27]: O du 6 juil. 2016 (RO 2016 2601)
+[^23]: Introduit par le ch. I 4 de la LF du 27 sept. 2024 sur la conclusion de traités internationaux en matière de reconnaissance des qualifications professionnelles, en vigueur depuis le 1er juil. 2025 (RO 2025 477; FF 2024 460).
+[^24]: Les mod. peuvent être consultées au RO 2012 1929.
+[^25]: Nouvelle teneur selon l’annexe ch. 6 de la LF du 30 sept. 2016 sur les professions de la santé, en vigueur depuis le 1er fév. 2020 (RO 2020 57; FF 2015 7925).
+[^26]: Introduit par l’annexe ch. 6 de la LF du 30 sept. 2016 sur les professions de la santé, en vigueur depuis le 1er fév. 2020 (RO 2020 57; FF 2015 7925).
+[^27]: O du 15 mars 2013 (RO 2013 915)
+[^28]: O du 6 juil. 2016 (RO 2016 2601)
