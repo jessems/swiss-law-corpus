@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "963.111"
 title: "Standeskommissionsbeschluss über die Verwendung des Feuerwehrfonds"
 lang: "de"
-version: "2006-02-07"
-source: "https://ai.clex.ch/api/de/texts_of_law/963.111/versions/1104/show_as_json"
+version: "2025-07-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/963.111/versions/2371/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/711"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Standeskommissionsbeschluss über die Verwendung des Feuerwehrfonds
 
-vom 07.02.2006 (Stand 07.02.2006)
+vom 07.02.2006 (Stand 01.07.2025)
 
 Die Standeskommission des Kantons Appenzell I.Rh.,
 
@@ -34,7 +34,8 @@ beschliesst:
 - c) Zug- und Personentransportfahrzeuge;
 - d) Schlauchauslegefahrzeuge;
 - e) Autodrehleitern / Hubretter;
-- f) Atemschutzgeräte und Zubehör.
+- f) \* Atemschutzgeräte und Zubehör;
+- g) \* Grosslüfter.
 
 <sup>2</sup> Bei der Anschaffung von Fahrzeugen sind zugehörige Gerätschaften und Ausrüstungsgegenstände nicht beitragsberechtigt.
 
@@ -60,11 +61,17 @@ beschliesst:
 
 ###### Art. 4 Abrechnung
 
-<sup>1</sup> Die Abrechnung einer Anschaffung, welche der Feuerwehrkommission einzureichen ist, muss eine Rechnungszusammenstellung mit den entsprechenden Auszahlungsbelegen enthalten.
+<sup>1</sup> Die Abrechnung einer Anschaffung muss eine detaillierte Rechnungszusammenstellung mit den entsprechenden Auszahlungsbelegen enthalten. \*
+
+<sup>2</sup> Die Abrechnung sowie die Beilagen sind beim Sekretär der Feuerwehrkommission einzureichen. Dieser überprüft die ordnungsgemässe Erstellung und sachliche Richtigkeit der Abrechnung. \*
+
+<sup>3</sup> Die Prüfung umfasst insbesondere die Kontrolle der Vollständigkeit, Nachvollziehbarkeit und Übereinstimmung der Abrechnung mit den zugrunde liegenden Beschlüssen und Belegen. \*
+
+<sup>4</sup> Das Ergebnis der Prüfung ist der Feuerwehrkommission in geeigneter Form zur Kenntnis zu bringen. \*
 
 ###### Art. 5 Auszahlung
 
-<sup>1</sup> Die Auszahlung erfolgt nach Genehmigung der Abrechnung durch die Feuerwehrkommission.
+<sup>1</sup> Die Auszahlung erfolgt nach durchgeführter Abrechnung sowie der Genehmigung durch den Vorsitzenden der Feuerwehrkommission. \*
 
 <sup>2</sup> Der Zeitpunkt der Auszahlung kann je nach Stand und Möglichkeit des Feuerwehrfonds hinausgeschoben werden, sofern es die Finanzlage des Feuerwehrfonds erfordert. Die Beitragszusicherung bleibt jedoch in jedem Fall gewahrt.
 
@@ -79,7 +86,8 @@ beschliesst:
 - c) Zug- und Personentransportfahrzeuge:
 - d) Schlauchauslegefahrzeuge:
 - e) Autodrehleitern / Hubretter:
-- f) Atemschutzgeräte und Zubehör:
+- f) \* Atemschutzgeräte und Zubehör:
+- g) \* Grosslüfter:
 
 ###### Art. 7 Amortisationsfristen
 
@@ -90,7 +98,8 @@ beschliesst:
 - c) Zug- und Personentransportfahrzeuge:
 - d) Schlauchauslegefahrzeuge:
 - e) Autodrehleitern / Hubretter:
-- f) Atemschutzgeräte und Zubehör: Nach den Sicherheitsvorschriften des Schweizerischen Feuerwehrverbandes.
+- f) \* Atemschutzgeräte und Zubehör: Nach den Sicherheitsvorschriften des Schweizerischen Feuerwehrverbandes:
+- g) \* Grosslüfter:
 
 <sup>2</sup> In speziell begründeten Fällen kann die Feuerwehrkommission der Standeskommission beantragen, von diesen Fristen abzuweichen.
 
@@ -109,9 +118,31 @@ cGS -
 | Beschluss | Inkrafttreten | Element | Änderung | cGS Publikation |
 |---|---|---|---|---|
 | 07.02.2006 | 07.02.2006 | Erlass | Erstfassung | - |
+| 01.07.2025 | 01.07.2025 | Art. 2 Abs. 1, f) | geändert | 2025-23 |
+| 01.07.2025 | 01.07.2025 | Art. 2 Abs. 1, g) | eingefügt | 2025-23 |
+| 01.07.2025 | 01.07.2025 | Art. 4 Abs. 1 | geändert | 2025-23 |
+| 01.07.2025 | 01.07.2025 | Art. 4 Abs. 2 | eingefügt | 2025-23 |
+| 01.07.2025 | 01.07.2025 | Art. 4 Abs. 3 | eingefügt | 2025-23 |
+| 01.07.2025 | 01.07.2025 | Art. 4 Abs. 4 | eingefügt | 2025-23 |
+| 01.07.2025 | 01.07.2025 | Art. 5 Abs. 1 | geändert | 2025-23 |
+| 01.07.2025 | 01.07.2025 | Art. 6 Abs. 1, f) | geändert | 2025-23 |
+| 01.07.2025 | 01.07.2025 | Art. 6 Abs. 1, g) | eingefügt | 2025-23 |
+| 01.07.2025 | 01.07.2025 | Art. 7 Abs. 1, f) | geändert | 2025-23 |
+| 01.07.2025 | 01.07.2025 | Art. 7 Abs. 1, g) | eingefügt | 2025-23 |
 
 # Änderungstabelle – Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
 |---|---|---|---|---|
 | Erlass | 07.02.2006 | 07.02.2006 | Erstfassung | - |
+| Art. 2 Abs. 1, f) | 01.07.2025 | 01.07.2025 | geändert | 2025-23 |
+| Art. 2 Abs. 1, g) | 01.07.2025 | 01.07.2025 | eingefügt | 2025-23 |
+| Art. 4 Abs. 1 | 01.07.2025 | 01.07.2025 | geändert | 2025-23 |
+| Art. 4 Abs. 2 | 01.07.2025 | 01.07.2025 | eingefügt | 2025-23 |
+| Art. 4 Abs. 3 | 01.07.2025 | 01.07.2025 | eingefügt | 2025-23 |
+| Art. 4 Abs. 4 | 01.07.2025 | 01.07.2025 | eingefügt | 2025-23 |
+| Art. 5 Abs. 1 | 01.07.2025 | 01.07.2025 | geändert | 2025-23 |
+| Art. 6 Abs. 1, f) | 01.07.2025 | 01.07.2025 | geändert | 2025-23 |
+| Art. 6 Abs. 1, g) | 01.07.2025 | 01.07.2025 | eingefügt | 2025-23 |
+| Art. 7 Abs. 1, f) | 01.07.2025 | 01.07.2025 | geändert | 2025-23 |
+| Art. 7 Abs. 1, g) | 01.07.2025 | 01.07.2025 | eingefügt | 2025-23 |
