@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "842.1"
 title: "Einführungsgesetz zum Bundesgesetz über die Fischerei"
 lang: "de"
-version: "2024-01-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/842.1/versions/1226/show_as_json"
+version: "2025-07-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/842.1/versions/1389/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12115"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz<br>zum Bundesgesetz über die Fischerei
 
 (Fischereigesetz, kFG)
 
-vom 31.05.2023 (Stand 01.01.2024)
+vom 31.05.2023 (Stand 01.07.2025)
 
 Der Landrat von Nidwalden,
 
@@ -435,7 +435,7 @@ beschliesst:
 
 ###### Art. 54 Anzeigepflicht
 
-<sup>1</sup> Die Vollzugsinstanzen sind zur Strafanzeige verpflichtet, sofern kein Übertretungstatbestand gemäss Art. 56 betroffen ist.
+<sup>1</sup> Die Vollzugsinstanzen sind zur Strafanzeige verpflichtet, sofern kein Übertretungstatbestand betroffen ist. \*
 
 ###### Art. 55 Mitteilungspflicht, Mitwirkungsrecht
 
@@ -443,13 +443,7 @@ beschliesst:
 
 <sup>2</sup> Die Vollzugsinstanzen können im Strafverfahren Parteirechte ausüben.
 
-###### Art. 56 Ordnungsbussenverfahren
-
-<sup>1</sup> Übertretungen können in einem vereinfachten Verfahren mit Ordnungsbussen geahndet werden, wenn es sich um einfache und klar erfassbare Tatbestände handelt.
-
-<sup>2</sup> Die Aufsichtsorgane gemäss Art. 48 sind zuständig, Übertretungen mit Ordnungsbussen zu ahnden.
-
-<sup>3</sup> Für die Bezeichnung der Übertretungstatbestände, die Höhe der Ordnungsbussen, das Verfahren, den Ausschluss des Ordnungsbussenverfahrens sowie die Registrierung gelten die Regelungen gemäss Art. 43 bis 46 des Einführungsgesetz zum Bundesgesetz über die Jagd und den Schutz wildlebender Säugetiere und Vögel (Kantonales Jagdgesetz, kJSG)[^10].
+###### Art. 56 \* …
 
 # 7 Vollzugs- und Übergangsbestimmungen
 
@@ -477,12 +471,16 @@ beschliesst:
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 31.05.2023 | 01.01.2024 | Erlass | Erstfassung | 2023-043 |
+| 19.02.2025 | 01.07.2025 | Art. 54 Abs. 1 | geändert | 2025-026 |
+| 19.02.2025 | 01.07.2025 | Art. 56 | aufgehoben | 2025-026 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 31.05.2023 | 01.01.2024 | Erstfassung | 2023-043 |
+| Art. 54 Abs. 1 | 19.02.2025 | 01.07.2025 | geändert | 2025-026 |
+| Art. 56 | 19.02.2025 | 01.07.2025 | aufgehoben | 2025-026 |
 
 [^1]: SR 923.0
 [^2]: SR 923.0
@@ -493,4 +491,3 @@ beschliesst:
 [^7]: NG 842.21
 [^8]: NG 331.1
 [^9]: Korrektur der Staatskanzlei vom 31. August 2023 gestützt auf § 13 Abs. 1 der Publikationsverordnung
-[^10]: NG 841.1
