@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/591"
 title: "Verordnung vom 7. September 2018 des Schweizerischen Heilmittelinstituts über die vereinfachte Zulassung und das Meldeverfahren von Komplementär- und Phytoarzneimitteln (Komplementär- und Phytoarzneimittelverordnung, KPAV)"
 short: "KPAV"
 lang: "de"
-version: "2023-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/591/20230701/de/xml/fedlex-data-admin-ch-eli-cc-2018-591-20230701-de-xml-2.xml"
+version: "2025-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/591/20250701/de/xml/fedlex-data-admin-ch-eli-cc-2018-591-20250701-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>des Schweizerischen Heilmittelinstituts <br>über die vereinfachte
 
 (Komplementär- und Phytoarzneimittelverordnung, KPAV)
 
-vom 7. September 2018 (Stand am 1. Juli 2023)
+vom 7. September 2018 (Stand am 1. Juli 2025)
 
 Der Institutsrat des Schweizerischen Heilmittelinstituts (Institutsrat),
 
@@ -123,7 +123,7 @@ Komplementär- und Phytoarzneimittel werden vereinfacht oder aufgrund einer Meld
 
 <sup>2</sup> Die Anforderungen an die Dokumentation zu Arzneimitteln für Nutztiere gemäss den Artikeln 9 und 10 AMZV bleiben vorbehalten.
 
-- [tab] <sup>3</sup> Für Komplementär- und Phytoarzneimittel, die Artikel 14 Absatz 1 Buchstaben a<sup>bis</sup>–a<sup>quater</sup> HMG entsprechen, gelten die Anforderungen gemäss den Artikeln <br>17*a*–17*d*VAZV[^10].
+<sup>3</sup> Für Komplementär- und Phytoarzneimittel, die Artikel 14 Absatz 1 Buchstaben a<sup>bis</sup>–a<sup>quater</sup> HMG entsprechen, gelten die Anforderungen gemäss den Artikeln <br>17*a*–17*d*VAZV[^10].
 
 ###### Art. 7 Nachweis der Heilwirkungen und der Sicherheit
 
@@ -843,10 +843,10 @@ Anhang 10
 [^27]: SR 812.212.22
 [^28]: SR 812.212.22
 [^29]: SR 812.121.1
-[^30]: Dieser Text wird in der AS und in der SR nicht publiziert (Art. 5 PublG; SR 170.512). Er kann unter www.swissmedic.ch abgerufen werden.
-[^31]: Dieser Text wird in der AS und in der SR nicht publiziert (Art. 5 PublG; SR 170.512). Er kann unter www.swissmedic.ch abgerufen werden.
-[^32]: Der Inhalt dieser Anhänge wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter https://fedlex.data.admin.ch/eli/oc/2023/220 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
-[^33]: Dieser Text wird in der AS und in der SR nicht publiziert (Art. 5 PublG; SR 170.512). Er kann unter www.swissmedic.ch abgerufen werden.
-[^34]: Dieser Text wird in der AS und in der SR nicht publiziert (Art. 5 PublG; SR 170.512). Er kann unter www.swissmedic.ch abgerufen werden.
-[^35]: Der Inhalt dieser Anhänge wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter https://fedlex.data.admin.ch/eli/oc/2023/220 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
-[^36]: Der Inhalt dieser Anhänge wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter https://fedlex.data.admin.ch/eli/oc/2023/220 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
+[^30]: Dieser Text wird in der AS und in der SR nicht publiziert (Art. 5 PublG; SR 170.512). Er kann unter: www.swissmedic.ch abgerufen werden.
+[^31]: Dieser Text wird in der AS und in der SR nicht publiziert (Art. 5 PublG; SR 170.512). Er kann unter: www.swissmedic.ch abgerufen werden.
+[^32]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2025/300 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
+[^33]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2025/300 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
+[^34]: Dieser Text wird in der AS und in der SR nicht publiziert (Art. 5 PublG; SR 170.512). Er kann unter: www.swissmedic.ch abgerufen werden.
+[^35]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter https://fedlex.data.admin.ch/eli/oc/2023/220 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
+[^36]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2025/300 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/591"
 title: "Ordinanza del 7 settembre 2018 dell'Istituto svizzero per gli agenti terapeutici concernente l'omologazione semplificata e la procedura di notifica dei medicamenti complementari e fitoterapeutici (Ordinanza sui medicamenti complementari e fitoterapeutici, OMCF)"
 short: "OMCF"
 lang: "it"
-version: "2023-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/591/20230701/it/xml/fedlex-data-admin-ch-eli-cc-2018-591-20230701-it-xml-2.xml"
+version: "2025-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/591/20250701/it/xml/fedlex-data-admin-ch-eli-cc-2018-591-20250701-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>dell’Istituto svizzero per gli agenti terapeutici <br>concernente
 
 (Ordinanza sui medicamenti complementari e fitoterapeutici, OMCF)
 
-del 7 settembre 2018 (Stato 1° luglio 2023)
+del 7 settembre 2018 (Stato 1° luglio 2025)
 
 Il Consiglio dell’Istituto svizzero per gli agenti terapeutici (Consiglio dell’Istituto),
 
@@ -794,7 +794,7 @@ Allegato 7
 
 (art. 15 cpv. 2 e 28)
 
-# Lista SC
+# Lista SC[^31]
 
 Allegato 8
 
@@ -806,13 +806,13 @@ Allegato 9
 
 (art. 30 cpv. 2 e 31 cpv. 2)
 
-# Lista opere di riferimento[^31]
+# Lista opere di riferimento[^32]
 
 Allegato 10
 
 (art. 31 cpv. 1, 32 e 45 cpv. 2)
 
-# Lista STA[^32]
+# Lista STA[^33]
 
 [^1]: RS 812.21
 [^2]: RS 946.51
@@ -843,6 +843,7 @@ Allegato 10
 [^27]: RS 812.212.22
 [^28]: RS 812.212.22
 [^29]: RS 812.121.1
-[^30]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2023/220 > Informazioni generali > Portata del-la pubblicazione > Pubblicazione di una parte di testo mediante rimando.
-[^31]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2023/220 > Informazioni generali > Portata del-la pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^30]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2025/300 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^31]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2025/300 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
 [^32]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2023/220 > Informazioni generali > Portata del-la pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^33]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2025/300 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
