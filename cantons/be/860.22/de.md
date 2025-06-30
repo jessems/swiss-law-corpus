@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "860.22"
 title: "Verordnung über die Leistungsangebote der Familien-, Kinder- und Jugendförderung"
 lang: "de"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/253886/de"
+version: "2025-07-01"
+source: "https://www.lexfind.ch/tolv/254044/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33703"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 über die Leistungsangebote der Familien-, Kinder- und Jugendförderung
 (FKJV)
-vom 24.11.2021 (Stand 01.01.2025)
+vom 24.11.2021 (Stand 01.07.2025)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 316 des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907 (ZGB)1), Artikel 2 Absatz 2 und Artikel 3 der Verordnung des Bundesrates vom 19. Oktober 1977 über die Aufnahme von Pflegekindern (Pflegekinderverordnung, PAVO)2), Artikel 8 Absatz 4 des Gesetzes vom 7. März 2022
@@ -130,7 +130,7 @@ a
 während mindestens zwei Monaten pro Jahr am Stück oder gesamthaft
 39 Wochen pro Jahr angeboten wird sowie
 b * einen Umfang pro Kind von mehr als drei Stunden pro Tag oder mehr als
-sechs Stunden pro Woche hat.
+neun Stunden pro Woche hat.
 3
 Von der Bewilligungspflicht ausgenommen sind vom Volksschulgesetz erfasste Betreuungsangebote.
 Art. 5 Zuständige Behörde
@@ -649,13 +649,11 @@ die Unterbringung bei Pflegeeltern gemäss Artikel 8 KFSG.
 3
 Als regelmässig im Sinne von Absatz 1 gilt die Betreuung eines Kindes, die
 a
-b
 
 während mindestens zwei Monaten pro Jahr am Stück oder gesamthaft
 39 Wochen pro Jahr stattfindet und
-einen Umfang von mehr als drei Stunden pro Tag oder mehr als sechs
+b * einen Umfang von mehr als drei Stunden pro Tag oder mehr als neun
 Stunden pro Woche hat.
-
 Art. 27b *
 Übernachtung in Tagesfamilien
 1
@@ -2991,6 +2989,8 @@ Beschluss
 15.11.2023
 16.01.2024
 10.01.2025
+14.05.2025
+14.05.2025
 
 860.22
 Inkrafttreten
@@ -3031,6 +3031,8 @@ Inkrafttreten
 01.01.2024
 01.01.2024
 01.01.2025
+01.07.2025
+01.07.2025
 
 Element
 Art. 27c
@@ -3070,6 +3072,8 @@ Art. T1-3
 Art. T1-4
 Art. 91 Abs. 1, a
 Art. 91 Abs. 1, a
+Art. 4 Abs. 2, b
+Art. 27a Abs. 3, b
 
 Änderung
 eingefügt
@@ -3107,6 +3111,8 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+geändert
+geändert
 geändert
 geändert
 
@@ -3148,6 +3154,8 @@ BAG-Fundstelle
 23-077
 24-004
 25-009
+25-036
+25-036
 
 860.22
 
@@ -3160,6 +3168,7 @@ Ingress
 Art. 1 Abs. 1
 Art. 1 Abs. 1, c
 Art. 4 Abs. 1
+Art. 4 Abs. 2, b
 Art. 4 Abs. 2, b
 Art. 13 Abs. 1
 Art. 13 Abs. 1, a
@@ -3194,9 +3203,8 @@ Art. 26 Abs. 3
 Titel 2.1a
 Titel 2.1a.1
 Art. 27a
+Art. 27a Abs. 3, b
 Art. 27b
-Art. 27c
-Art. 27d
 
 Beschluss
 24.11.2021
@@ -3205,6 +3213,7 @@ Beschluss
 15.11.2023
 15.11.2023
 15.11.2023
+14.05.2025
 15.11.2023
 15.11.2023
 15.11.2023
@@ -3238,8 +3247,7 @@ Beschluss
 15.11.2023
 15.11.2023
 15.11.2023
-15.11.2023
-15.11.2023
+14.05.2025
 15.11.2023
 
 Inkrafttreten
@@ -3249,6 +3257,7 @@ Inkrafttreten
 01.01.2024
 01.01.2024
 01.01.2024
+01.07.2025
 01.01.2024
 01.01.2024
 01.01.2024
@@ -3282,8 +3291,7 @@ Inkrafttreten
 01.01.2024
 01.01.2024
 01.01.2024
-01.01.2024
-01.01.2024
+01.07.2025
 01.01.2024
 
 Änderung
@@ -3294,22 +3302,23 @@ eingefügt
 geändert
 geändert
 geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-eingefügt
-aufgehoben
-eingefügt
 geändert
 aufgehoben
 aufgehoben
 aufgehoben
+aufgehoben
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+aufgehoben
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
 eingefügt
 aufgehoben
 geändert
@@ -3326,8 +3335,7 @@ geändert
 eingefügt
 eingefügt
 eingefügt
-eingefügt
-eingefügt
+geändert
 eingefügt
 
 BAG-Fundstelle
@@ -3337,6 +3345,7 @@ BAG-Fundstelle
 23-077
 23-077
 23-077
+25-036
 23-077
 23-077
 23-077
@@ -3370,12 +3379,13 @@ BAG-Fundstelle
 23-077
 23-077
 23-077
-23-077
-23-077
+25-036
 23-077
 
 57
 Element
+Art. 27c
+Art. 27d
 Titel 2.1a.2
 Art. 27e
 Art. 27f
@@ -3416,6 +3426,8 @@ Art. T1-4
 
 860.22
 Beschluss
+15.11.2023
+15.11.2023
 15.11.2023
 15.11.2023
 15.11.2023
@@ -3483,6 +3495,8 @@ Inkrafttreten
 01.01.2024
 01.01.2024
 01.01.2024
+01.01.2024
+01.01.2024
 01.01.2022
 01.01.2023
 01.01.2024
@@ -3494,6 +3508,8 @@ Inkrafttreten
 01.01.2024
 
 Änderung
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -3533,6 +3549,8 @@ eingefügt
 eingefügt
 
 BAG-Fundstelle
+23-077
+23-077
 23-077
 23-077
 23-077
