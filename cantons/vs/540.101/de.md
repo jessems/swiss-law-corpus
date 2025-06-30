@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "540.101"
 title: "Verordnung betreffend den Unterhalt, die Reinigung und die Kontrolle der Feuerungs- und Rauchabzugsanlagen"
 lang: "de"
-version: "2023-07-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/540.101/versions/3224/show_as_json"
+version: "2025-07-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/540.101/versions/3497/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19280"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>betreffend den Unterhalt, die Reinigung und die Kontrolle der Feuerungs- und Rauchabzugsanlagen
 
-vom 12.12.2001 (Stand 01.07.2023)
+vom 12.12.2001 (Stand 01.07.2025)
 
 Der Staatsrat des Kantons Wallis
 
@@ -394,86 +394,86 @@ verordnet:
 
 ###### Art. A2-2 \* Kaminfegertarif
 
-<sup>1</sup> Für die im Rahmen des Kaminfegerdienstes durchgeführten Arbeiten wird der Preis pro Arbeitsminute auf 1.40 Franken (exkl. MWST) festgelegt. Dieser Preis basiert auf dem Index vom November 2022 mit einem Wert von 105.5 Punkten (Basis 100=Dezember 2015). \*
+<sup>1</sup> Für die im Rahmen des Kaminfegerdienstes durchgeführten Arbeiten wird der Preis pro Arbeitsminute auf 1,45 Franken (exkl. MWST) festgelegt. Dieser Preis basiert auf dem Index vom November 2024 mit einem Wert von 107.8 Punkten (Basis 100=Juli 2024). \*
 
 <sup>2</sup> Folgende Entschädigungen gelten für die verschiedenen Massnahmen (exkl. MWST): \*
 
 | Pos. | Bezeichnung | Minuten | Franken |
 |---|---|---|---|
-| 1.1 | Grundtaxe (einschliesslich der Überprüfung der nichtbenutzten Kamine) | 17 | 23.80 \* |
-| 2.1 | Zuschläge für entlegene Gebäude | 3 | 4.20 \* |
-| 3.1 | Kamine bis zu 3 Stockwerken | 12 | 16.80 \* |
-| 3.2 | Kamine bis zu 5 Stockwerken | 16 | 22.40 \* |
-| 3.3 | Kamine mehr als 5 Stockwerke | 20 | 28.00 \* |
+| 1.1 | Grundtaxe (einschliesslich der Überprüfung der nichtbenutzten Kamine) | 17 | 24,65 \* |
+| 2.1 | Zuschläge für entlegene Gebäude | 3 | 4,35 \* |
+| 3.1 | Kamine bis zu 3 Stockwerken | 12 | 17,40 \* |
+| 3.2 | Kamine bis zu 5 Stockwerken | 16 | 23,20 \* |
+| 3.3 | Kamine mehr als 5 Stockwerke | 20 | 29,00 \* |
 | 3.4 | Industrielle Kamine oder Zentralheizungen | In Regie |  |
 | 3.5 | Steigbare Kamine (Gr. Sektion mit Ummantelung, abgeschlossen) | In Regie |  |
-| 4.1 | Cheminées bis zu 3 Stockwerke, mit Herd und einfachem Rauchfang | 35 | 49.00 \* |
-| 4.2 | Cheminées bis zu 5 Stockwerke, mit Herd und einfachem Rauchfang | 39 | 54.60 \* |
-| 4.3 | Cheminées mit mehr als 5 Stockwerken, mit Herd und einfachem Rauchfang | 43 | 60.20 \* |
+| 4.1 | Cheminées bis zu 3 Stockwerke, mit Herd und einfachem Rauchfang | 35 | 50,75 \* |
+| 4.2 | Cheminées bis zu 5 Stockwerke, mit Herd und einfachem Rauchfang | 39 | 56,55 \* |
+| 4.3 | Cheminées mit mehr als 5 Stockwerken, mit Herd und einfachem Rauchfang | 43 | 62,35 \* |
 | 4.4 | Cheminées mit Wärmespeicher | In Regie |  |
-| 5.1 | Anschlussrohre von 1 bis 5m Länge | 6 | 8.40 \* |
-| 5.2 | Anschlussrohre von 5 bis 8m Länge | 10 | 14.00 \* |
+| 5.1 | Anschlussrohre von 1 bis 5m Länge | 6 | 8,70 \* |
+| 5.2 | Anschlussrohre von 5 bis 8m Länge | 10 | 14,50 \* |
 | 5.3 | Anschlussrohre von 8m und mehr | In Regie |  |
 | 6.1 | Holzöfen mit Rohren | In Regie |  |
 | 6.2 | Giltsteinöfen mit Rohren | In Regie |  |
-| 7.1 | Kochherd mit Wärmeplatten 30dm² | 18 | 25.20 \* |
-| 7.1.1 | Zuschlag pro 10dm² | 4 | 5.60 \* |
-| 7.1.2 | Zuschlag für Warmwasser- und Boilereinbauten | 4 | 5.60 \* |
-| 7.1.3 | Zuschlag für Bratöfen | 4 | 5.60 \* |
-| 7.2 | Lochherd mit 3 Kochlöchern (als Kochlöcher gelten Bratofen, aushebbare und eingebaute Schiffe und Kochplatten) | 10 | 14.00 \* |
-| 7.2.1 | Zuschlag für jedes zusätzliche Loch | 4 | 5.60 \* |
-| 7.2.2 | Zuschlag für Warmwasser- und Boilereinbauten | 4 | 5.60 \* |
-| 8.1 | Kochherd mit Zentralheizung bis zu 20kW bis zu 3 Zügen | 45 | 63.00 \* |
-| 8.2 | Kochherd mit Zentralheizung ab 20.1kW bis zu 3 Zügen | 55 | 77.00 \* |
-| 8.3 | Zuschlag für jeden weiteren Zug | 4 | 5.60 \* |
-| 8.4 | Zuschlag für Bratofen | 4 | 5.60 \* |
-| 9.1 | Heizöfen, Sitzöfen, Tragöfen, Kachelöfen, Backöfen und dergleichen Anlagen | 12 | 16.80 \* |
-| 9.1.1 | Zuschlag für jeden weiteren Zug (2 Züge unter je 50cm gelten als 1 Zug) | 4 | 5.60 \* |
-| 9.1.2 | Zuschlag für jeden weiteren Aufsatz | 6 | 8.40 \* |
-| 10.1 | Ölofen bis 10kW | 20 | 28.00 \* |
-| 10.2 | Ölofen ab 10.1kW | 25 | 35.00 \* |
-| 10.3 | Zuschlag für Zündung | 5 | 7.00 \* |
-| 10.4 | Zuschlag für Reinigung der Luftzufuhr | 10 | 14.00 \* |
+| 7.1 | Kochherd mit Wärmeplatten 30dm² | 18 | 26,10 \* |
+| 7.1.1 | Zuschlag pro 10dm² | 4 | 5,80 \* |
+| 7.1.2 | Zuschlag für Warmwasser- und Boilereinbauten | 4 | 5,80 \* |
+| 7.1.3 | Zuschlag für Bratöfen | 4 | 5,80 \* |
+| 7.2 | Lochherd mit 3 Kochlöchern (als Kochlöcher gelten Bratofen, aushebbare und eingebaute Schiffe und Kochplatten) | 10 | 14,50 \* |
+| 7.2.1 | Zuschlag für jedes zusätzliche Loch | 4 | 5,80 \* |
+| 7.2.2 | Zuschlag für Warmwasser- und Boilereinbauten | 4 | 5,80 \* |
+| 8.1 | Kochherd mit Zentralheizung bis zu 20kW bis zu 3 Zügen | 45 | 65,25 \* |
+| 8.2 | Kochherd mit Zentralheizung ab 20.1kW bis zu 3 Zügen | 55 | 79,75 \* |
+| 8.3 | Zuschlag für jeden weiteren Zug | 4 | 5,80 \* |
+| 8.4 | Zuschlag für Bratofen | 4 | 5,80 \* |
+| 9.1 | Heizöfen, Sitzöfen, Tragöfen, Kachelöfen, Backöfen und dergleichen Anlagen | 12 | 17,40 \* |
+| 9.1.1 | Zuschlag für jeden weiteren Zug (2 Züge unter je 50cm gelten als 1 Zug) | 4 | 5,80 \* |
+| 9.1.2 | Zuschlag für jeden weiteren Aufsatz | 6 | 8,70 \* |
+| 10.1 | Ölofen bis 10kW | 20 | 29,00 \* |
+| 10.2 | Ölofen ab 10.1kW | 25 | 36,25 \* |
+| 10.3 | Zuschlag für Zündung | 5 | 7,25 \* |
+| 10.4 | Zuschlag für Reinigung der Luftzufuhr | 10 | 14,50 \* |
 | 11.1 | Industrielle und gewerbliche Einrichtungen | In Regie |  |
 | 12.1 | Zuschlag für Arbeiten im Innern von Heizanlagen, erschwerte Arbeiten, Kontrolle | 50% |  |
 | 13.1 | Gasfeuerungen | In Regie |  |
 | 14.1 | Entschlackung mechanisch oder mit Brenner | In Regie |  |
 | 15.1 | Abnahmekontrolle neuer Anlagen vor der Inbetriebnahme | In Regie |  |
-| 16.1 | Reiseentschädigung (für Reinigungen ausserhalb der Reinigungsrunde) | pro km | 1.00 |
+| 16.1 | Reiseentschädigung (für Reinigungen ausserhalb der Reinigungsrunde) | pro km | 1,00 \* |
 | 17.1 | Reisezeit | In Regie |  |
 | 17.2 | Reisezeit für die Strecke zu Fuss abseits eines befahrbaren Weges | In Regie |  |
-| 18.1 | Arbeiten in Regie (pro Stunde) | 60 | 84.00 \* |
-| 18.2 | Arbeiten in Regie (pro Minute) | 1 | 1.40 \* |
+| 18.1 | Arbeiten in Regie (pro Stunde) | 60 | 87,00 \* |
+| 18.2 | Arbeiten in Regie (pro Minute) | 1 | 1,45 \* |
 | 19.1 | Zuschlag für Arbeiten von 18h00-20h00 et de 06h00-07h00 | 25% |  |
 | 19.2 | Zuschlag für Samstagsarbeiten und Nachtzuschlag (20h00-06h00) | 50% |  |
 | 19.3 | Zuschlag für Sonntagsarbeiten | 100% |  |
 | 40.00 | Zentralheizungen inklusive Kamin und Verbindungswege bis zu 3m Nennleisung in kW |  |  |
-| 40.01 | bis zu 30kW | 50 | 70.00 \* |
-| 40.02 | von 30.1-40kW | 60 | 84.00 \* |
-| 40.03 | von 40.1-50kW | 65 | 91.00 \* |
-| 40.04 | von 50.1-60kW | 70 | 98.00 \* |
-| 40.05 | von 60.1-70kW | 75 | 105.00 \* |
-| 40.06 | von 70.1-80kW | 80 | 112.00 \* |
-| 40.07 | von 80.1-90kW | 85 | 119.00 \* |
-| 40.08 | von 90.1-100kW | 90 | 126.00 \* |
-| 40.09 | von 100.1-150kW | 110 | 154.00 \* |
-| 40.10 | von 150.1-200kW | 125 | 175.00 \* |
-| 50.01 | von 200.1-250kW | 140 | 196.00 \* |
-| 50.02 | von 250.1-300kW | 155 | 217.00 \* |
-| 50.03 | von 300.1-350kW | 170 | 238.00 \* |
-| 50.04 | von 350.1-400kW | 180 | 252.00 \* |
-| 50.05 | von 400.1-450kW | 190 | 266.00 \* |
-| 50.06 | von 450.1-500kW | 200 | 280.00 \* |
-| 50.07 | von 500.1-600kW | 210 | 294.00 \* |
-| 50.08 | von 600.1-700kW | 220 | 308.00 \* |
-| 50.09 | von 700.1-800kW | 230 | 322.00 \* |
-| 50.10 | von 800.1-900kW | 240 | 336.00 \* |
-| 60.01 | von 900.1-1'000kW | 250 | 350.00 \* |
+| 40.01 | bis zu 30kW | 50 | 72,50 \* |
+| 40.02 | von 30.1-40kW | 60 | 87,00 \* |
+| 40.03 | von 40.1-50kW | 65 | 94,25 \* |
+| 40.04 | von 50.1-60kW | 70 | 101,50 \* |
+| 40.05 | von 60.1-70kW | 75 | 108,75 \* |
+| 40.06 | von 70.1-80kW | 80 | 116,00 \* |
+| 40.07 | von 80.1-90kW | 85 | 123,25 \* |
+| 40.08 | von 90.1-100kW | 90 | 130,50 \* |
+| 40.09 | von 100.1-150kW | 110 | 159,50 \* |
+| 40.10 | von 150.1-200kW | 125 | 181,25 \* |
+| 50.01 | von 200.1-250kW | 140 | 203,00 \* |
+| 50.02 | von 250.1-300kW | 155 | 224,75 \* |
+| 50.03 | von 300.1-350kW | 170 | 246,50 \* |
+| 50.04 | von 350.1-400kW | 180 | 261,00 \* |
+| 50.05 | von 400.1-450kW | 190 | 275,50 \* |
+| 50.06 | von 450.1-500kW | 200 | 290,00 \* |
+| 50.07 | von 500.1-600kW | 210 | 304,50 \* |
+| 50.08 | von 600.1-700kW | 220 | 319,00 \* |
+| 50.09 | von 700.1-800kW | 230 | 333,50 \* |
+| 50.10 | von 800.1-900kW | 240 | 348,00 \* |
+| 60.01 | von 900.1-1'000kW | 250 | 362,50 \* |
 | 60.02 | Für Einrichtungen über 1'000 kW | In Regie |  |
-| 60.03 | Zuschlag für Einbauten und Verbrennungshilfen | 10% des Preises für die Reinigung der Heizungsanlage | \* |
-| 70.01 | Alkalische Reinigung mit Abwasserentsorgung, maximal | 50% des Preises für die Reinigung der Heizungsanlage |  |
-| 70.02 | Entsorgungsgebühren für den Russ auf eine geordnete Schuttablage | gemäss Gemeindegebühren |  |
-| 70.03 | Kehrichtsackgebühr | gemäss Gemeindegebühren |  |
+| 60.03 | Zuschlag für Einbauten und Verbrennungshilfen | \* | 10% des Preises für die Reinigung der Heizungsanlage \* |
+| 70.01 | Alkalische Reinigung mit Abwasserentsorgung, maximal | \* | 50% des Preises für die Reinigung der Heizungsanlage \* |
+| 70.02 | Entsorgungsgebühren für den Russ auf eine geordnete Schuttablage | \* | gemäss Gemeindegebühren \* |
+| 70.03 | Kehrichtsackgebühr | \* | gemäss Gemeindegebühren \* |
 
 # A3 Anhang 3 zu Artikel 20a \*
 
@@ -487,11 +487,11 @@ verordnet:
 
 | Pos. | Bezeichnung | Franken |
 |---|---|---|
-| 1. | Abnahmemessung für automatische Heizkessel | 307.15 |
-| 2. | Periodische Kontrolle für automatische Heizkessel | 280.15 |
-| 3. | Abnahmemessung für handbeschickte Heizkessel | 314.15 |
-| 4. | Periodische Kontrolle für handbeschickte Heizkessel | 287.15 |
-| 5. | Feuerungskontrolle für Einzelraumfeuerungen | 266.15 |
+| 1. | Abnahmemessung für automatische Heizkessel | 314,15 \* |
+| 2. | Periodische Kontrolle für automatische Heizkessel | 286,40 \* |
+| 3. | Abnahmemessung für handbeschickte Heizkessel | 321,40 \* |
+| 4. | Periodische Kontrolle für handbeschickte Heizkessel | 293,65 \* |
+| 5. | Feuerungskontrolle für Einzelraumfeuerungen | 271,90 \* |
 
 CSW BO/Abl. 51/2001
 
@@ -679,6 +679,72 @@ CSW BO/Abl. 51/2001
 | 21.06.2023 | 01.07.2023 | Titel A3 | eingefügt | RO/AGS 2023-076 |
 | 21.06.2023 | 01.07.2023 | Art. A3-1 | eingefügt | RO/AGS 2023-076 |
 | 21.06.2023 | 01.07.2023 | Art. A3-2 | eingefügt | RO/AGS 2023-076 |
+| 18.06.2025 | 01.07.2025 | Art. A2-2 Abs. 1 | geändert | RO/AGS 2025-064 |
+| 18.06.2025 | 01.07.2025 | Art. A2-2 Abs. 2, Tabelle, "1.1" / "Franken" | geändert | RO/AGS 2025-064 |
+| 18.06.2025 | 01.07.2025 | Art. A2-2 Abs. 2, Tabelle, "2.1" / "Franken" | geändert | RO/AGS 2025-064 |
+| 18.06.2025 | 01.07.2025 | Art. A2-2 Abs. 2, Tabelle, "3.1" / "Franken" | geändert | RO/AGS 2025-064 |
+| 18.06.2025 | 01.07.2025 | Art. A2-2 Abs. 2, Tabelle, "3.2" / "Franken" | geändert | RO/AGS 2025-064 |
+| 18.06.2025 | 01.07.2025 | Art. A2-2 Abs. 2, Tabelle, "3.3" / "Franken" | geändert | RO/AGS 2025-064 |
+| 18.06.2025 | 01.07.2025 | Art. A2-2 Abs. 2, Tabelle, "4.1" / "Franken" | geändert | RO/AGS 2025-064 |
+| 18.06.2025 | 01.07.2025 | Art. A2-2 Abs. 2, Tabelle, "4.2" / "Franken" | geändert | RO/AGS 2025-064 |
+| 18.06.2025 | 01.07.2025 | Art. A2-2 Abs. 2, Tabelle, "4.3" / "Franken" | geändert | RO/AGS 2025-064 |
+| 18.06.2025 | 01.07.2025 | Art. A2-2 Abs. 2, Tabelle, "5.1" / "Franken" | geändert | RO/AGS 2025-064 |
+| 18.06.2025 | 01.07.2025 | Art. A2-2 Abs. 2, Tabelle, "5.2" / "Franken" | geändert | RO/AGS 2025-064 |
+| 18.06.2025 | 01.07.2025 | Art. A2-2 Abs. 2, Tabelle, "7.1" / "Franken" | geändert | RO/AGS 2025-064 |
+| 18.06.2025 | 01.07.2025 | Art. A2-2 Abs. 2, Tabelle, "7.1.1" / "Franken" | geändert | RO/AGS 2025-064 |
+| 18.06.2025 | 01.07.2025 | Art. A2-2 Abs. 2, Tabelle, "7.1.2" / "Franken" | geändert | RO/AGS 2025-064 |
+| 18.06.2025 | 01.07.2025 | Art. A2-2 Abs. 2, Tabelle, "7.1.3" / "Franken" | geändert | RO/AGS 2025-064 |
+| 18.06.2025 | 01.07.2025 | Art. A2-2 Abs. 2, Tabelle, "7.2" / "Franken" | geändert | RO/AGS 2025-064 |
+| 18.06.2025 | 01.07.2025 | Art. A2-2 Abs. 2, Tabelle, "7.2.1" / "Franken" | geändert | RO/AGS 2025-064 |
+| 18.06.2025 | 01.07.2025 | Art. A2-2 Abs. 2, Tabelle, "7.2.2" / "Franken" | geändert | RO/AGS 2025-064 |
+| 18.06.2025 | 01.07.2025 | Art. A2-2 Abs. 2, Tabelle, "8.1" / "Franken" | geändert | RO/AGS 2025-064 |
+| 18.06.2025 | 01.07.2025 | Art. A2-2 Abs. 2, Tabelle, "8.2" / "Franken" | geändert | RO/AGS 2025-064 |
+| 18.06.2025 | 01.07.2025 | Art. A2-2 Abs. 2, Tabelle, "8.3" / "Franken" | geändert | RO/AGS 2025-064 |
+| 18.06.2025 | 01.07.2025 | Art. A2-2 Abs. 2, Tabelle, "8.4" / "Franken" | geändert | RO/AGS 2025-064 |
+| 18.06.2025 | 01.07.2025 | Art. A2-2 Abs. 2, Tabelle, "9.1" / "Franken" | geändert | RO/AGS 2025-064 |
+| 18.06.2025 | 01.07.2025 | Art. A2-2 Abs. 2, Tabelle, "9.1.1" / "Franken" | geändert | RO/AGS 2025-064 |
+| 18.06.2025 | 01.07.2025 | Art. A2-2 Abs. 2, Tabelle, "9.1.2" / "Franken" | geändert | RO/AGS 2025-064 |
+| 18.06.2025 | 01.07.2025 | Art. A2-2 Abs. 2, Tabelle, "10.1" / "Franken" | geändert | RO/AGS 2025-064 |
+| 18.06.2025 | 01.07.2025 | Art. A2-2 Abs. 2, Tabelle, "10.2" / "Franken" | geändert | RO/AGS 2025-064 |
+| 18.06.2025 | 01.07.2025 | Art. A2-2 Abs. 2, Tabelle, "10.3" / "Franken" | geändert | RO/AGS 2025-064 |
+| 18.06.2025 | 01.07.2025 | Art. A2-2 Abs. 2, Tabelle, "10.4" / "Franken" | geändert | RO/AGS 2025-064 |
+| 18.06.2025 | 01.07.2025 | Art. A2-2 Abs. 2, Tabelle, "16.1" / "Franken" | geändert | RO/AGS 2025-064 |
+| 18.06.2025 | 01.07.2025 | Art. A2-2 Abs. 2, Tabelle, "18.1" / "Franken" | geändert | RO/AGS 2025-064 |
+| 18.06.2025 | 01.07.2025 | Art. A2-2 Abs. 2, Tabelle, "18.2" / "Franken" | geändert | RO/AGS 2025-064 |
+| 18.06.2025 | 01.07.2025 | Art. A2-2 Abs. 2, Tabelle, "40.01" / "Franken" | geändert | RO/AGS 2025-064 |
+| 18.06.2025 | 01.07.2025 | Art. A2-2 Abs. 2, Tabelle, "40.02" / "Franken" | geändert | RO/AGS 2025-064 |
+| 18.06.2025 | 01.07.2025 | Art. A2-2 Abs. 2, Tabelle, "40.03" / "Franken" | geändert | RO/AGS 2025-064 |
+| 18.06.2025 | 01.07.2025 | Art. A2-2 Abs. 2, Tabelle, "40.04" / "Franken" | geändert | RO/AGS 2025-064 |
+| 18.06.2025 | 01.07.2025 | Art. A2-2 Abs. 2, Tabelle, "40.05" / "Franken" | geändert | RO/AGS 2025-064 |
+| 18.06.2025 | 01.07.2025 | Art. A2-2 Abs. 2, Tabelle, "40.06" / "Franken" | geändert | RO/AGS 2025-064 |
+| 18.06.2025 | 01.07.2025 | Art. A2-2 Abs. 2, Tabelle, "40.07" / "Franken" | geändert | RO/AGS 2025-064 |
+| 18.06.2025 | 01.07.2025 | Art. A2-2 Abs. 2, Tabelle, "40.08" / "Franken" | geändert | RO/AGS 2025-064 |
+| 18.06.2025 | 01.07.2025 | Art. A2-2 Abs. 2, Tabelle, "40.09" / "Franken" | geändert | RO/AGS 2025-064 |
+| 18.06.2025 | 01.07.2025 | Art. A2-2 Abs. 2, Tabelle, "40.10" / "Franken" | geändert | RO/AGS 2025-064 |
+| 18.06.2025 | 01.07.2025 | Art. A2-2 Abs. 2, Tabelle, "50.01" / "Franken" | geändert | RO/AGS 2025-064 |
+| 18.06.2025 | 01.07.2025 | Art. A2-2 Abs. 2, Tabelle, "50.02" / "Franken" | geändert | RO/AGS 2025-064 |
+| 18.06.2025 | 01.07.2025 | Art. A2-2 Abs. 2, Tabelle, "50.03" / "Franken" | geändert | RO/AGS 2025-064 |
+| 18.06.2025 | 01.07.2025 | Art. A2-2 Abs. 2, Tabelle, "50.04" / "Franken" | geändert | RO/AGS 2025-064 |
+| 18.06.2025 | 01.07.2025 | Art. A2-2 Abs. 2, Tabelle, "50.05" / "Franken" | geändert | RO/AGS 2025-064 |
+| 18.06.2025 | 01.07.2025 | Art. A2-2 Abs. 2, Tabelle, "50.06" / "Franken" | geändert | RO/AGS 2025-064 |
+| 18.06.2025 | 01.07.2025 | Art. A2-2 Abs. 2, Tabelle, "50.07" / "Franken" | geändert | RO/AGS 2025-064 |
+| 18.06.2025 | 01.07.2025 | Art. A2-2 Abs. 2, Tabelle, "50.08" / "Franken" | geändert | RO/AGS 2025-064 |
+| 18.06.2025 | 01.07.2025 | Art. A2-2 Abs. 2, Tabelle, "50.09" / "Franken" | geändert | RO/AGS 2025-064 |
+| 18.06.2025 | 01.07.2025 | Art. A2-2 Abs. 2, Tabelle, "50.10" / "Franken" | geändert | RO/AGS 2025-064 |
+| 18.06.2025 | 01.07.2025 | Art. A2-2 Abs. 2, Tabelle, "60.01" / "Franken" | geändert | RO/AGS 2025-064 |
+| 18.06.2025 | 01.07.2025 | Art. A2-2 Abs. 2, Tabelle, "60.03" / "Minuten" | geändert | RO/AGS 2025-064 |
+| 18.06.2025 | 01.07.2025 | Art. A2-2 Abs. 2, Tabelle, "60.03" / "Franken" | geändert | RO/AGS 2025-064 |
+| 18.06.2025 | 01.07.2025 | Art. A2-2 Abs. 2, Tabelle, "70.01" / "Minuten" | geändert | RO/AGS 2025-064 |
+| 18.06.2025 | 01.07.2025 | Art. A2-2 Abs. 2, Tabelle, "70.01" / "Franken" | geändert | RO/AGS 2025-064 |
+| 18.06.2025 | 01.07.2025 | Art. A2-2 Abs. 2, Tabelle, "70.02" / "Minuten" | geändert | RO/AGS 2025-064 |
+| 18.06.2025 | 01.07.2025 | Art. A2-2 Abs. 2, Tabelle, "70.02" / "Franken" | geändert | RO/AGS 2025-064 |
+| 18.06.2025 | 01.07.2025 | Art. A2-2 Abs. 2, Tabelle, "70.03" / "Minuten" | geändert | RO/AGS 2025-064 |
+| 18.06.2025 | 01.07.2025 | Art. A2-2 Abs. 2, Tabelle, "70.03" / "Franken" | geändert | RO/AGS 2025-064 |
+| 18.06.2025 | 01.07.2025 | Art. A3-2 Abs. 1, Tabelle, "1." / "Franken" | geändert | RO/AGS 2025-064 |
+| 18.06.2025 | 01.07.2025 | Art. A3-2 Abs. 1, Tabelle, "2." / "Franken" | geändert | RO/AGS 2025-064 |
+| 18.06.2025 | 01.07.2025 | Art. A3-2 Abs. 1, Tabelle, "3." / "Franken" | geändert | RO/AGS 2025-064 |
+| 18.06.2025 | 01.07.2025 | Art. A3-2 Abs. 1, Tabelle, "4." / "Franken" | geändert | RO/AGS 2025-064 |
+| 18.06.2025 | 01.07.2025 | Art. A3-2 Abs. 1, Tabelle, "5." / "Franken" | geändert | RO/AGS 2025-064 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -808,59 +874,125 @@ CSW BO/Abl. 51/2001
 | Art. A2-2 | 25.06.2008 | 25.07.2008 | totalrevidiert | BO/Abl. 30/2008 |
 | Art. A2-2 | 08.03.2017 | 01.03.2017 | totalrevidiert | BO/Abl. 11/2017 |
 | Art. A2-2 Abs. 1 | 21.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-076 |
+| Art. A2-2 Abs. 1 | 18.06.2025 | 01.07.2025 | geändert | RO/AGS 2025-064 |
 | Art. A2-2 Abs. 2 | 21.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-076 |
 | Art. A2-2 Abs. 2, Tabelle, "1.1" / "Franken" | 21.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-076 |
+| Art. A2-2 Abs. 2, Tabelle, "1.1" / "Franken" | 18.06.2025 | 01.07.2025 | geändert | RO/AGS 2025-064 |
 | Art. A2-2 Abs. 2, Tabelle, "2.1" / "Franken" | 21.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-076 |
+| Art. A2-2 Abs. 2, Tabelle, "2.1" / "Franken" | 18.06.2025 | 01.07.2025 | geändert | RO/AGS 2025-064 |
 | Art. A2-2 Abs. 2, Tabelle, "3.1" / "Franken" | 21.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-076 |
+| Art. A2-2 Abs. 2, Tabelle, "3.1" / "Franken" | 18.06.2025 | 01.07.2025 | geändert | RO/AGS 2025-064 |
 | Art. A2-2 Abs. 2, Tabelle, "3.2" / "Franken" | 21.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-076 |
+| Art. A2-2 Abs. 2, Tabelle, "3.2" / "Franken" | 18.06.2025 | 01.07.2025 | geändert | RO/AGS 2025-064 |
 | Art. A2-2 Abs. 2, Tabelle, "3.3" / "Franken" | 21.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-076 |
+| Art. A2-2 Abs. 2, Tabelle, "3.3" / "Franken" | 18.06.2025 | 01.07.2025 | geändert | RO/AGS 2025-064 |
 | Art. A2-2 Abs. 2, Tabelle, "4.1" / "Franken" | 21.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-076 |
+| Art. A2-2 Abs. 2, Tabelle, "4.1" / "Franken" | 18.06.2025 | 01.07.2025 | geändert | RO/AGS 2025-064 |
 | Art. A2-2 Abs. 2, Tabelle, "4.2" / "Franken" | 21.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-076 |
+| Art. A2-2 Abs. 2, Tabelle, "4.2" / "Franken" | 18.06.2025 | 01.07.2025 | geändert | RO/AGS 2025-064 |
 | Art. A2-2 Abs. 2, Tabelle, "4.3" / "Franken" | 21.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-076 |
+| Art. A2-2 Abs. 2, Tabelle, "4.3" / "Franken" | 18.06.2025 | 01.07.2025 | geändert | RO/AGS 2025-064 |
 | Art. A2-2 Abs. 2, Tabelle, "5.1" / "Franken" | 21.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-076 |
+| Art. A2-2 Abs. 2, Tabelle, "5.1" / "Franken" | 18.06.2025 | 01.07.2025 | geändert | RO/AGS 2025-064 |
 | Art. A2-2 Abs. 2, Tabelle, "5.2" / "Franken" | 21.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-076 |
+| Art. A2-2 Abs. 2, Tabelle, "5.2" / "Franken" | 18.06.2025 | 01.07.2025 | geändert | RO/AGS 2025-064 |
 | Art. A2-2 Abs. 2, Tabelle, "7.1" / "Franken" | 21.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-076 |
+| Art. A2-2 Abs. 2, Tabelle, "7.1" / "Franken" | 18.06.2025 | 01.07.2025 | geändert | RO/AGS 2025-064 |
 | Art. A2-2 Abs. 2, Tabelle, "7.1.1" / "Franken" | 21.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-076 |
+| Art. A2-2 Abs. 2, Tabelle, "7.1.1" / "Franken" | 18.06.2025 | 01.07.2025 | geändert | RO/AGS 2025-064 |
 | Art. A2-2 Abs. 2, Tabelle, "7.1.2" / "Franken" | 21.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-076 |
+| Art. A2-2 Abs. 2, Tabelle, "7.1.2" / "Franken" | 18.06.2025 | 01.07.2025 | geändert | RO/AGS 2025-064 |
 | Art. A2-2 Abs. 2, Tabelle, "7.1.3" / "Franken" | 21.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-076 |
+| Art. A2-2 Abs. 2, Tabelle, "7.1.3" / "Franken" | 18.06.2025 | 01.07.2025 | geändert | RO/AGS 2025-064 |
 | Art. A2-2 Abs. 2, Tabelle, "7.2" / "Franken" | 21.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-076 |
+| Art. A2-2 Abs. 2, Tabelle, "7.2" / "Franken" | 18.06.2025 | 01.07.2025 | geändert | RO/AGS 2025-064 |
 | Art. A2-2 Abs. 2, Tabelle, "7.2.1" / "Franken" | 21.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-076 |
+| Art. A2-2 Abs. 2, Tabelle, "7.2.1" / "Franken" | 18.06.2025 | 01.07.2025 | geändert | RO/AGS 2025-064 |
 | Art. A2-2 Abs. 2, Tabelle, "7.2.2" / "Franken" | 21.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-076 |
+| Art. A2-2 Abs. 2, Tabelle, "7.2.2" / "Franken" | 18.06.2025 | 01.07.2025 | geändert | RO/AGS 2025-064 |
 | Art. A2-2 Abs. 2, Tabelle, "8.1" / "Franken" | 21.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-076 |
+| Art. A2-2 Abs. 2, Tabelle, "8.1" / "Franken" | 18.06.2025 | 01.07.2025 | geändert | RO/AGS 2025-064 |
 | Art. A2-2 Abs. 2, Tabelle, "8.2" / "Franken" | 21.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-076 |
+| Art. A2-2 Abs. 2, Tabelle, "8.2" / "Franken" | 18.06.2025 | 01.07.2025 | geändert | RO/AGS 2025-064 |
 | Art. A2-2 Abs. 2, Tabelle, "8.3" / "Franken" | 21.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-076 |
+| Art. A2-2 Abs. 2, Tabelle, "8.3" / "Franken" | 18.06.2025 | 01.07.2025 | geändert | RO/AGS 2025-064 |
 | Art. A2-2 Abs. 2, Tabelle, "8.4" / "Franken" | 21.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-076 |
+| Art. A2-2 Abs. 2, Tabelle, "8.4" / "Franken" | 18.06.2025 | 01.07.2025 | geändert | RO/AGS 2025-064 |
 | Art. A2-2 Abs. 2, Tabelle, "9.1" / "Franken" | 21.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-076 |
+| Art. A2-2 Abs. 2, Tabelle, "9.1" / "Franken" | 18.06.2025 | 01.07.2025 | geändert | RO/AGS 2025-064 |
 | Art. A2-2 Abs. 2, Tabelle, "9.1.1" / "Franken" | 21.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-076 |
+| Art. A2-2 Abs. 2, Tabelle, "9.1.1" / "Franken" | 18.06.2025 | 01.07.2025 | geändert | RO/AGS 2025-064 |
 | Art. A2-2 Abs. 2, Tabelle, "9.1.2" / "Franken" | 21.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-076 |
+| Art. A2-2 Abs. 2, Tabelle, "9.1.2" / "Franken" | 18.06.2025 | 01.07.2025 | geändert | RO/AGS 2025-064 |
 | Art. A2-2 Abs. 2, Tabelle, "10.1" / "Franken" | 21.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-076 |
+| Art. A2-2 Abs. 2, Tabelle, "10.1" / "Franken" | 18.06.2025 | 01.07.2025 | geändert | RO/AGS 2025-064 |
 | Art. A2-2 Abs. 2, Tabelle, "10.2" / "Franken" | 21.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-076 |
+| Art. A2-2 Abs. 2, Tabelle, "10.2" / "Franken" | 18.06.2025 | 01.07.2025 | geändert | RO/AGS 2025-064 |
 | Art. A2-2 Abs. 2, Tabelle, "10.3" / "Franken" | 21.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-076 |
+| Art. A2-2 Abs. 2, Tabelle, "10.3" / "Franken" | 18.06.2025 | 01.07.2025 | geändert | RO/AGS 2025-064 |
 | Art. A2-2 Abs. 2, Tabelle, "10.4" / "Franken" | 21.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-076 |
+| Art. A2-2 Abs. 2, Tabelle, "10.4" / "Franken" | 18.06.2025 | 01.07.2025 | geändert | RO/AGS 2025-064 |
+| Art. A2-2 Abs. 2, Tabelle, "16.1" / "Franken" | 18.06.2025 | 01.07.2025 | geändert | RO/AGS 2025-064 |
 | Art. A2-2 Abs. 2, Tabelle, "18.1" / "Franken" | 21.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-076 |
+| Art. A2-2 Abs. 2, Tabelle, "18.1" / "Franken" | 18.06.2025 | 01.07.2025 | geändert | RO/AGS 2025-064 |
 | Art. A2-2 Abs. 2, Tabelle, "18.2" / "Franken" | 21.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-076 |
+| Art. A2-2 Abs. 2, Tabelle, "18.2" / "Franken" | 18.06.2025 | 01.07.2025 | geändert | RO/AGS 2025-064 |
 | Art. A2-2 Abs. 2, Tabelle, "40.01" / "Franken" | 21.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-076 |
+| Art. A2-2 Abs. 2, Tabelle, "40.01" / "Franken" | 18.06.2025 | 01.07.2025 | geändert | RO/AGS 2025-064 |
 | Art. A2-2 Abs. 2, Tabelle, "40.02" / "Franken" | 21.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-076 |
+| Art. A2-2 Abs. 2, Tabelle, "40.02" / "Franken" | 18.06.2025 | 01.07.2025 | geändert | RO/AGS 2025-064 |
 | Art. A2-2 Abs. 2, Tabelle, "40.03" / "Franken" | 21.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-076 |
+| Art. A2-2 Abs. 2, Tabelle, "40.03" / "Franken" | 18.06.2025 | 01.07.2025 | geändert | RO/AGS 2025-064 |
 | Art. A2-2 Abs. 2, Tabelle, "40.04" / "Franken" | 21.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-076 |
+| Art. A2-2 Abs. 2, Tabelle, "40.04" / "Franken" | 18.06.2025 | 01.07.2025 | geändert | RO/AGS 2025-064 |
 | Art. A2-2 Abs. 2, Tabelle, "40.05" / "Franken" | 21.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-076 |
+| Art. A2-2 Abs. 2, Tabelle, "40.05" / "Franken" | 18.06.2025 | 01.07.2025 | geändert | RO/AGS 2025-064 |
 | Art. A2-2 Abs. 2, Tabelle, "40.06" / "Franken" | 21.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-076 |
+| Art. A2-2 Abs. 2, Tabelle, "40.06" / "Franken" | 18.06.2025 | 01.07.2025 | geändert | RO/AGS 2025-064 |
 | Art. A2-2 Abs. 2, Tabelle, "40.07" / "Franken" | 21.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-076 |
+| Art. A2-2 Abs. 2, Tabelle, "40.07" / "Franken" | 18.06.2025 | 01.07.2025 | geändert | RO/AGS 2025-064 |
 | Art. A2-2 Abs. 2, Tabelle, "40.08" / "Franken" | 21.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-076 |
+| Art. A2-2 Abs. 2, Tabelle, "40.08" / "Franken" | 18.06.2025 | 01.07.2025 | geändert | RO/AGS 2025-064 |
 | Art. A2-2 Abs. 2, Tabelle, "40.09" / "Franken" | 21.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-076 |
+| Art. A2-2 Abs. 2, Tabelle, "40.09" / "Franken" | 18.06.2025 | 01.07.2025 | geändert | RO/AGS 2025-064 |
 | Art. A2-2 Abs. 2, Tabelle, "40.10" / "Franken" | 21.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-076 |
+| Art. A2-2 Abs. 2, Tabelle, "40.10" / "Franken" | 18.06.2025 | 01.07.2025 | geändert | RO/AGS 2025-064 |
 | Art. A2-2 Abs. 2, Tabelle, "50.01" / "Franken" | 21.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-076 |
+| Art. A2-2 Abs. 2, Tabelle, "50.01" / "Franken" | 18.06.2025 | 01.07.2025 | geändert | RO/AGS 2025-064 |
 | Art. A2-2 Abs. 2, Tabelle, "50.02" / "Franken" | 21.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-076 |
+| Art. A2-2 Abs. 2, Tabelle, "50.02" / "Franken" | 18.06.2025 | 01.07.2025 | geändert | RO/AGS 2025-064 |
 | Art. A2-2 Abs. 2, Tabelle, "50.03" / "Franken" | 21.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-076 |
+| Art. A2-2 Abs. 2, Tabelle, "50.03" / "Franken" | 18.06.2025 | 01.07.2025 | geändert | RO/AGS 2025-064 |
 | Art. A2-2 Abs. 2, Tabelle, "50.04" / "Franken" | 21.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-076 |
+| Art. A2-2 Abs. 2, Tabelle, "50.04" / "Franken" | 18.06.2025 | 01.07.2025 | geändert | RO/AGS 2025-064 |
 | Art. A2-2 Abs. 2, Tabelle, "50.05" / "Franken" | 21.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-076 |
+| Art. A2-2 Abs. 2, Tabelle, "50.05" / "Franken" | 18.06.2025 | 01.07.2025 | geändert | RO/AGS 2025-064 |
 | Art. A2-2 Abs. 2, Tabelle, "50.06" / "Franken" | 21.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-076 |
+| Art. A2-2 Abs. 2, Tabelle, "50.06" / "Franken" | 18.06.2025 | 01.07.2025 | geändert | RO/AGS 2025-064 |
 | Art. A2-2 Abs. 2, Tabelle, "50.07" / "Franken" | 21.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-076 |
+| Art. A2-2 Abs. 2, Tabelle, "50.07" / "Franken" | 18.06.2025 | 01.07.2025 | geändert | RO/AGS 2025-064 |
 | Art. A2-2 Abs. 2, Tabelle, "50.08" / "Franken" | 21.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-076 |
+| Art. A2-2 Abs. 2, Tabelle, "50.08" / "Franken" | 18.06.2025 | 01.07.2025 | geändert | RO/AGS 2025-064 |
 | Art. A2-2 Abs. 2, Tabelle, "50.09" / "Franken" | 21.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-076 |
+| Art. A2-2 Abs. 2, Tabelle, "50.09" / "Franken" | 18.06.2025 | 01.07.2025 | geändert | RO/AGS 2025-064 |
 | Art. A2-2 Abs. 2, Tabelle, "50.10" / "Franken" | 21.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-076 |
+| Art. A2-2 Abs. 2, Tabelle, "50.10" / "Franken" | 18.06.2025 | 01.07.2025 | geändert | RO/AGS 2025-064 |
 | Art. A2-2 Abs. 2, Tabelle, "60.01" / "Franken" | 21.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-076 |
+| Art. A2-2 Abs. 2, Tabelle, "60.01" / "Franken" | 18.06.2025 | 01.07.2025 | geändert | RO/AGS 2025-064 |
+| Art. A2-2 Abs. 2, Tabelle, "60.03" / "Minuten" | 18.06.2025 | 01.07.2025 | geändert | RO/AGS 2025-064 |
 | Art. A2-2 Abs. 2, Tabelle, "60.03" / "Franken" | 21.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-076 |
+| Art. A2-2 Abs. 2, Tabelle, "60.03" / "Franken" | 18.06.2025 | 01.07.2025 | geändert | RO/AGS 2025-064 |
+| Art. A2-2 Abs. 2, Tabelle, "70.01" / "Minuten" | 18.06.2025 | 01.07.2025 | geändert | RO/AGS 2025-064 |
+| Art. A2-2 Abs. 2, Tabelle, "70.01" / "Franken" | 18.06.2025 | 01.07.2025 | geändert | RO/AGS 2025-064 |
+| Art. A2-2 Abs. 2, Tabelle, "70.02" / "Minuten" | 18.06.2025 | 01.07.2025 | geändert | RO/AGS 2025-064 |
+| Art. A2-2 Abs. 2, Tabelle, "70.02" / "Franken" | 18.06.2025 | 01.07.2025 | geändert | RO/AGS 2025-064 |
+| Art. A2-2 Abs. 2, Tabelle, "70.03" / "Minuten" | 18.06.2025 | 01.07.2025 | geändert | RO/AGS 2025-064 |
+| Art. A2-2 Abs. 2, Tabelle, "70.03" / "Franken" | 18.06.2025 | 01.07.2025 | geändert | RO/AGS 2025-064 |
 | Titel A3 | 21.06.2023 | 01.07.2023 | eingefügt | RO/AGS 2023-076 |
 | Art. A3-1 | 21.06.2023 | 01.07.2023 | eingefügt | RO/AGS 2023-076 |
 | Art. A3-2 | 21.06.2023 | 01.07.2023 | eingefügt | RO/AGS 2023-076 |
+| Art. A3-2 Abs. 1, Tabelle, "1." / "Franken" | 18.06.2025 | 01.07.2025 | geändert | RO/AGS 2025-064 |
+| Art. A3-2 Abs. 1, Tabelle, "2." / "Franken" | 18.06.2025 | 01.07.2025 | geändert | RO/AGS 2025-064 |
+| Art. A3-2 Abs. 1, Tabelle, "3." / "Franken" | 18.06.2025 | 01.07.2025 | geändert | RO/AGS 2025-064 |
+| Art. A3-2 Abs. 1, Tabelle, "4." / "Franken" | 18.06.2025 | 01.07.2025 | geändert | RO/AGS 2025-064 |
+| Art. A3-2 Abs. 1, Tabelle, "5." / "Franken" | 18.06.2025 | 01.07.2025 | geändert | RO/AGS 2025-064 |
