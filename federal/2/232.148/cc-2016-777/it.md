@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/777"
 title: "Ordinanza dell'IPI del 14 giugno 2016 sulle tasse (OTa-IPI)"
 short: "OTa-IPI"
 lang: "it"
-version: "2023-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/777/20230701/it/xml/fedlex-data-admin-ch-eli-cc-2016-777-20230701-it-xml-3.xml"
+version: "2025-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/777/20250701/it/xml/fedlex-data-admin-ch-eli-cc-2016-777-20250701-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza dell’IPI<br>sulle tasse
 
 (OTa-IPI)
 
-del 14 giugno 2016 (Stato 1° luglio 2023)
+del 14 giugno 2016 (Stato 1° luglio 2025)
 
 Approvata dal Consiglio federale il 2 dicembre 2016
 
@@ -143,7 +143,6 @@ Allegato
 |---|---|---|---|---|
 | Art. 17 cpv. 1 | ODes[^15] | Tassa di registrazione |  |  |
 | Art. 19 cpv. 2 Art. 17 cpv. 2 lett. a | LDes[^16] ODes | – Tassa di base per il primo periodo di protezione (1°–5° anno) |  |  |
-|  |  | [tab] |  |  |
 |  |  | – per un design depositato separatamente oppureper il primo design di un deposito cumulativo | 3000 | 200.– |
 |  |  | – per ogni design supplementare di un deposito cumulativo | 3100 | 100.– |
 |  |  | ma al massimo | 3200 | 700.– |
@@ -228,8 +227,10 @@ Allegato
 |---|---|---|
 | Autenticazione da parte della Cancelleria federale | 5100 | spese |
 | Copie, nonché trattazione di richieste speciali e prestazione di servizi giusta l’articolo 3 capoverso 2, secondo il tempo impiegato |  |  |
-| – inoltre per ogni periodo di cinque minuti iniziato | 5200 | 15.– |
-| [tab]Soprattassa per richieste urgenti | 5300 | fino al 50 % della tassa dovuta |
+| – per ogni periodo di cinque minuti iniziato | 5200 | 15.– |
+| Soprattassa per richieste urgenti | 5300 | fino al 50 % della tassa dovuta |
+| Procedura per la distruzione di piccoli invii | 5400 | 120.– |
+| Procedura semplificata per la distruzione di piccoli invii | 5500 | 80.– |
 
 [^1]: RS 172.010.31
 [^2]: RS 172.041.1
@@ -239,8 +240,8 @@ Allegato
 [^6]: RS 232.12
 [^7]: RS 232.14
 [^8]: RS 935.62
-[^9]: Introdotto dal n. I dell’O dell’IPI del 23 giu. 2022, approvata dal CF il 16 dic. 2022, in vigore dal 1° lug. 2023 (RU 2023 1).
-[^10]: [RU 1997 2173, 1999 2632, 2005 2323, 2006 4487, 2007 4477 n. VI, 2008 1897, 2011 2251, 2013 1307, 2016 1049]
+[^9]: Introdotto dalla cifra I dell’O dell’IPI del 23 giu. 2022, approvata dal CF il 16 dic. 2022, in vigore dal 1° lug. 2023 (RU 2023 1).
+[^10]: [RU 1997 2173, 1999 2632, 2005 2323, 2006 4487, 2007 4477 cifra VI, 2008 1897, 2011 2251, 2013 1307, 2016 1049]
 [^11]: RS 232.11
 [^12]: O del 23 dicembre 1992 sulla protezione dei marchi e delle indicazioni di provenienza (RS 232.111)
 [^13]: Prot. del 27 giugno 1989 relativo all’Accordo di Madrid per la registrazione internazionale dei marchi (RS 0.232.112.4)
