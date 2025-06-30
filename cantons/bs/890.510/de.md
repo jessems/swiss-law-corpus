@@ -1,1600 +1,1112 @@
 ---
 jurisdiction: "BS"
 number: "890.510"
-title: "Verordnung zum Gesetz über die Ausrichtung von Mietzinsbeiträgen an Familien mit Kindern"
+title: "Verordnung zum Gesetz über die Ausrichtung von Mietbeiträgen"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/240728/de"
+version: "2025-07-01"
+source: "https://www.lexfind.ch/tolv/254507/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3028"
 format: "pdf"
 ---
 
-Mietzinsbeitragsverordnung
+Sozialhilfe / Sozialbeiträge
 
 890.510
 
-Verordnung zum Gesetz über die Ausrichtung von Mietzinsbeiträgen an
-Familien mit Kindern
-(Mietbeitragsverordnung, MIVO)
-Vom 25. November 2008 (Stand 1. Januar 2023)
-Der Regierungsrat,
-gestützt auf das Gesetz über die Ausrichtung von Mietzinsbeiträgen an Familien mit Kindern
-(Mietbeitragsgesetz, MBG) vom 21. November 1990 1) sowie das Gesetz über die Harmonisierung und
-Koordination von bedarfsabhängigen Sozialleistungen (Harmonisierungsgesetz Sozialleistungen, SoHaG) vom 25. Juni 2008 2),
+Verordnung zum Gesetz über die Ausrichtung von Mietbeiträgen
+(Mietbeitragsverordnung, MBVO)
+Vom 24. Juni 2025 (Stand 1. Juli 2025)
+Der Regierungsrat des Kantons Basel-Stadt,
+gestützt auf das Gesetz über die Ausrichtung von Mietbeiträgen (Mietbeitragsgesetz, MBG) vom
+12. Februar 2025 1), unter Verweis auf seine Erläuterungen Nr. P250895,
 beschliesst:
 
-I. Definitionen
+1. Anspruchsermittlung
 § 1
 
-Familien mit Kindern
+Höhe des Mietbeitrags und Auszahlung
 
-Familien mit Kindern im Sinne des Mietbeitragsgesetzes umfassen mindestens einen Elternteil mit
-einem Kind.
-2
-Mindestens ein Kind muss sich überwiegend in der elterlichen Wohnung aufhalten. *
+Die Ermittlung des Beitrags richtet sich nach den Bestimmungen von § 3 Abs. 1 und 2 MBG.
+Übt ein getrennt lebender oder geschiedener Elternteil ein regelmässiges Besuchsrecht aus oder liegt
+eine alternierende Obhut vor, erfolgt die Berechnung der Mietbeiträge für diesen Elternteil wie bei ei ner Haushaltseinheit gemäss § 5 des Gesetzes über die Harmonisierung und Koordination von bedarfsabhängigen Sozialleistungen (SoHaG) vom 25. Juni 2008 2) mit einem oder mehreren Kindern.
 3
-Ein Kind kann nur einer Haushaltseinheit gemäss § 5 SoHaG zugeordnet werden. *
+Die Höhe der Mietbeiträge kann der Mietbeitragstabelle im Anhang 1 zu dieser Verordnung entnommen werden. Der Anspruch beträgt höchstens Fr. 12'720 pro Jahr. Bei Beiträgen unter Fr. 600 jährlich
+besteht weder ein Anspruch auf Auszahlung noch auf eine spätere Verrechnung.
 4
-Bei gemeinsamer Sorge mit alternierender Obhut gemäss Art. 298 Abs. 2 ter und Art. 298b Abs. 3ter des
-Schweizerischen Zivilgesetzbuches (ZGB) vom 10. Dezember 1907 teilen die Eltern dem Amt für
-Sozialbeiträge gemeinsam mit, welcher Haushaltseinheit gemäss § 5 SoHaG das Kind zugeordnet werden soll. *
-5
-Bei einer Fremdplatzierung des einzigen Kindes oder aller Kinder besteht während zwölf Monaten ab
-Datum der erstmaligen Platzierung ein Anspruch auf den Mietzinsbeitrag, falls die übrigen Voraussetzungen erfüllt sind. *
+Die Mietbeiträge werden monatlich in Höhe eines Zwölftels des jährlichen Anspruchs ausgerichtet.
 1
+2
 
 § 2
 
-Wohnsitz
+Mietzins bei Wohngemeinschaften
 
-Wohnsitz im Kanton Basel-Stadt hat, wer nach den Bestimmungen des Schweizerischen Zivilgesetzbuches im Kanton wohnt und angemeldet ist.
-1
-
-II. Anspruchsvoraussetzungen
-§ 3
-
-Wohnsitzdauer
-
-Familien können Mietzinsbeiträge gemäss Mietbeitragsgesetz beantragen, sofern ein Elternteil unmittelbar vor Antragsstellung ununterbrochen während mindestens 5 Jahren im Kanton Basel-Stadt
-Wohnsitz hatte.
-1
-
-§ 4
-
-Wohnungsbelegung
-
-In Wohnungen mit mehr als zwei Zimmern besteht ein Anspruch auf Mietzinsbeiträge, wenn die Zahl
-der Zimmer die Zahl der Mitglieder der Haushaltseinheit gemäss § 5 SoHaG nicht übersteigt.
+Wohnen mehrere Haushaltseinheiten gemäss § 5 SoHaG in derselben Wohnung, gelten als Nettomieten der einzelnen Haushaltseinheiten die jeweils vertraglich vereinbarten Mietzinse. Bei Vorliegen eines Hauptmietverhältnisses wird die Nettomiete der entsprechenden Haushaltseinheit um die vertraglich vereinbarten Untermietzinse reduziert.
 2
-Besteht die Haushaltseinheit gemäss § 5 SoHaG aus einem Elternteil mit einem Kind oder mehreren
-Kindern, wird der Mietzinsbeitrag auch gewährt, wenn die Zahl der Zimmer die Zahl der Mitglieder
-der Haushaltseinheit um ein Zimmer übersteigt.
+Liegt kein vereinbarter Mietzins vor, wird die Nettomiete anteilsmässig nach der Anzahl Personen
+pro Haushaltseinheit bestimmt.
 1
+
+§ 3
+1
+
+Nebenkostenpauschale
+
+Für die Nebenkosten werden folgende Pauschalen berücksichtigt:
+a)
+Wohnungen mit einem Zimmer: Fr. 1’800 jährlich bzw. Fr. 150 monatlich;
+b)
+Wohnungen mit zwei Zimmern: Fr. 2’160 jährlich bzw. Fr. 180 monatlich;
+c)
+Wohnungen mit drei Zimmern: Fr. 2’520 jährlich bzw. Fr. 210 monatlich;
+d)
+Wohnungen mit vier Zimmern: Fr. 2’880 jährlich bzw. Fr. 240 monatlich;
+e)
+Wohnungen mit fünf und mehr Zimmern: Fr. 3’240 jährlich bzw. Fr. 270 monatlich.
+
+Sind die Nebenkosten im vertraglich festgelegten Mietzins eingeschlossen, werden 85 Prozent desselben, zuzüglich einer Pauschale für Nebenkosten gemäss Abs. 1, als massgebender Mietzins berücksichtigt.
+3
+Sind bei möblierten Wohnungen die Nebenkosten im vertraglich festgelegten Mietzins eingeschlos sen, werden 65 Prozent desselben, zuzüglich einer Pauschale für Nebenkosten gemäss Abs. 1, als
+massgebender Mietzins berücksichtigt.
+2
 
 1)
 2)
 
-SG 890.500.
-SG 890.700.
+SG 890.500
+SG 890.700
 
 1
-
-Mietzinsbeitragsverordnung
 
 890.510
 
-Besteht bei einer Wohnung, für die Mietzinsbeiträge ausgerichtet werden, ein erhebliches Missverhältnis zwischen Quadratmeterzahl und Anzahl Zimmer, kann das Amt für Sozialbeiträge der Beitragsberechnung eine von der effektiven Zimmerzahl abweichende Anzahl Zimmer zugrunde legen.
-Das Amt für Sozialbeiträge regelt die Einzelheiten mittels Weisung.
-3
+Sozialhilfe / Sozialbeiträge
 
-§ 5
-
-Veränderung der Wohnungsbelegung während der Beitragsdauer
-
-Übersteigt während der Beitragsdauer die Zahl der Zimmer die Zahl der Mitglieder der Haushaltsein heit um ein Zimmer, besteht noch während einem halben Jahr Anspruch auf den Mietzinsbeitrag, sofern die aktuellen Einkommensverhältnisse weiterhin zu einem solchen berechtigen.
-2
-Übersteigt während der Beitragsdauer die Zahl der Zimmer die Zahl der Mitglieder der Haushaltsein heit um mehr als ein Zimmer, entfällt der Anspruch auf Mietzinsbeiträge auf den nächsten Wohnungskündigungstermin.
+§ 4
 1
 
-III. Anspruchsermittlung
+Mietzinsgrenzen
+
+Es gelten folgende jährliche Mindest- und Höchstmietzinsgrenzen (Werte in Fr.):
+Anzahl Zimmer je Wohnung
+
+Mindestmietzins jährlich
+
+Höchstmietzins jährlich
+
+1
+
+5'520
+
+11'520
+
+2
+
+6’720
+
+15’120
+
+3
+
+7’920
+
+19’920
+
+4
+
+9’120
+
+23’520
+
+5 und mehr
+
+10’320
+
+28’320
+
+Liegt der massgebende Mietzins gemäss § 3 Abs. 2 MBG unterhalb des Mindestmietzinses gemäss
+Abs. 1, besteht kein Anspruch auf Mietbeiträge.
+3
+Liegt der massgebende Mietzins oberhalb des Höchstmietzinses gemäss Abs. 1, gilt letzterer als
+massgebender Mietzins.
+2
+
+2. Wohnungsbelegung
+§ 5
+
+Allgemeines
+
+Besteht ein erhebliches Missverhältnis zwischen der Fläche (Quadratmeter) und der Anzahl Zimmer,
+gilt für die Einhaltung der Belegungsvorschriften eine von der effektiven Zimmerzahl abweichende
+Anzahl Zimmer gemäss Anhang 2 zu dieser Verordnung.
+1
+
 § 6
 
-Anspruchsermittlung und Anspruchsberechnung
+Anzahl Zimmer
 
-Grundlage für die Ermittlung und Berechnung des Anspruchs auf Mietzinsbeiträge bilden das Harmonisierungsgesetz Sozialleistungen (SoHaG) vom 25. Juni 2008 sowie die Verordnung über die Harmonisierung und Koordination von bedarfsabhängigen Sozialleistungen (SoHaV) vom 25. November
-2008.
+Besteht die Haushaltseinheit gemäss § 5 SoHaG aus einem Elternteil mit einem Kind oder mehreren
+Kindern, wird der Mietbeitrag in Abweichung von § 5 Abs.1 Satz 1 MBG auch gewährt, wenn die
+Zahl der belegten Zimmer der Wohnung die Zahl der Mitglieder der Haushaltseinheit um ein Zimmer
+übersteigt.
+2
+Das Gleiche gilt, wenn die Haushaltseinheit gemäss § 5 SoHaG aus zwei Personen ohne Kinder besteht.
 1
 
 § 7
 
-Höhe des individuellen Mietzinsbeitrags
+Wohngemeinschaften
 
-Die Höhe des individuellen Mietzinsbeitrags hängt vom massgeblichen Einkommen der Haushaltseinheit gemäss § 6 Abs. 2 lit. c SoHaG, von der Anzahl Zimmer der Wohnung, vom massgebenden
-Mietzins gemäss § 11 dieser Verordnung sowie von der Anzahl Personen pro Haushaltseinheit ab und
-kann der Mietzinsbeitragstabelle im Anhang dieser Verordnung entnommen werden.
+Wohnen mehrere Haushaltseinheiten gemäss § 5 SoHaG in einer Wohnung, muss die Belegung nach
+§ 5 Abs. 1 MBG sowie nach § 6 dieser Verordnung für die einzelnen Haushaltseinheiten und den von
+diesen belegten Zimmern erfüllt sein.
+1
+
+§ 8
+
+Veränderung der Wohnungsbelegung
+
+Wird während der Beitragsdauer infolge Auszugs oder Ausscheidens einer Person aus der Haushaltseinheit gemäss § 5 SoHaG die Belegungszahl an zulässigen Zimmern für die Haushaltseinheit überschritten, besteht bei sonst erfüllten Voraussetzungen noch während sechs Monaten Anspruch auf
+Mietbeiträge.
 2
-Zwischenwerte werden linear interpoliert (ermittelt) und gerundet.
+Das Gleiche gilt sinngemäss bei einem Wegfall des regelmässigen Besuchsrechts oder der alternie renden Obhut.
 1
 
-§ 8*
-1
-
-Maximaler jährlicher Mietzinsbeitrag
-
-Der Mietzinsbeitrag beträgt höchstens CHF 12'720 pro Jahr. *
-
+3. Weitere Bestimmungen
 § 9
 
-Koordination mit Mietzinsbeiträgen des Bundesrechts
+Sicherstellung der bestimmungsgemässen Verwendung
 
-Werden für eine Wohnung Mietzinsbeiträge gemäss Bundesrecht bezogen, werden diese an das
-massgebliche Einkommen gemäss § 6 Abs. 2 lit. c SoHaG angerechnet.
-2
-Beim Bezug von Ergänzungsleistungen und/oder Beihilfen zurAHV/IV besteht ein Anspruch auf
-Mietzinsbeiträge, sofern der massgebende Mietzins gemäss § 11 dieser Verordnung die für die Berechnung des Anspruchs auf Ergänzungsleistungen und/oder Beihilfen massgeblichen Mietzinsgrenzen gemäss Art. 10 Abs. 1 lit. b des Bundesgesetzes über Ergänzungsleistungen zur Alters-, Hinterlas senen- und Invalidenversicherung (ELG) vom 6. Oktober 2006 überschreitet.
-3
-Wird gestützt auf Abs. 2 ein Mietzinsbeitrag gemäss § 7 dieser Verordnungermittelt, wird dieser
-höchstens in der Höhe der Differenz zwischen den massgeblichen Mietzinsgrenzen gemäss Art. 10
-Abs. 1 lit. b ELG und dem massgeblichen Mietzins gemäss § 11 dieser Verordnung ausgerichtet.
+Keine bestimmungsgemässe Verwendung der Mietbeiträge liegt insbesondere vor, wenn die Miete
+nicht oder nur teilweise bezahlt oder nicht in Geldform geleistet wird.
 1
+
+2
+
+Sozialhilfe / Sozialbeiträge
+
+890.510
+
+Nach Feststellung einer nicht bestimmungsgemässen Verwendung wird die Auszahlung der Mietbeiträge nach Aufforderung vorsorglich bis zur Wiederaufnahme der bestimmungsgemässen Verwendung
+eingestellt oder erfolgt mit Einverständnis der beitragsberechtigten Personen direkt an die vermietende
+Person.
+2
 
 § 10
 
-Änderungen in den massgeblichen Verhältnissen
+Verhältnis zu Sozialhilfe-, Ergänzungs- und Überbrückungsleistungen
 
-Zusätzlich zu den in § 38 Abs. 1 SoHaV genannten meldepflichtigen Veränderungen in den für den
-Anspruch auf Mietzinsbeiträge massgeblichen Verhältnissen sind von den anspruchsberechtigten Personen im Rahmen dieser Verordnung folgende weiteren Veränderungen zu melden:
-a)
-Mietzinsänderungen,
-b)
-Wohnungskündigungen,
-c)
-Wohnungswechsel,
+Der Anspruch auf Mietbeiträge besteht ab dem ersten Tag nach dem Monatsende der Ablösung von
+der Sozialhilfe, den Ergänzungsleistungen oder den Überbrückungsleistungen, sofern der Antrag innert zwei Monaten seit der Ablösung eingereicht wird. Besteht ein neuer Anspruch auf eine dieser
+Leistungen, werden die Mietbeiträge auf das Ende des Vormonats des neuen Anspruchs eingestellt.
+2
+Beziehen nur Kinder im Sinne von § 2 der Verordnung über die Harmonisierung und Koordination
+von bedarfsabhängigen Sozialleistungen (SoHaV) vom 25. November 2008 3) Leistungen gemäss
+Abs. 1, so besteht bei sonst erfüllten Voraussetzungen ein Anspruch auf Mietbeiträge für die Haushaltseinheit gemäss § 5 SoHaG.
+3
+Dasselbe gilt bei einer Haushaltseinheit gemäss § SoHaG mit mehreren Personen, wenn nur eine erwachsene Person Leistungen gemäss Abs. 1 bezieht und die andere Person oder die anderen Personen
+nicht anspruchsberechtigt sind.
 1
-
-2
-
-890.510
-
-Mietzinsbeitragsverordnung
-
-d)
-e)
-
-Wegzug,
-Unterstützung durch die öffentliche Sozialhilfe.
-
-Die Meldung gemäss Abs. 1 hat innerhalb eines Monats nach Eintritt der Veränderung an das Amt
-für Sozialbeiträge zu erfolgen.
-2
 
 § 11
 
-Massgebender Mietzins
+Aufenthalt von Kindern
 
-Der für die Berechnung der Mietzinsbeiträge massgebende Mietzins ergibt sich aus den §§ 12 und 13
-dieser Verordnung.
+Bei gemeinsamer Sorge mit alternierender Obhut teilen die Eltern dem Amt für Sozialbeiträge
+gemeinsam mit, welcher Haushaltseinheit gemäss § 5 SoHaG das Kind zugeordnet werden soll.
+2
+Bei einer Fremdplatzierung des einzigen Kindes oder aller Kinder bleibt ein Anspruch auf Mietbeiträge bei sonst erfüllten Voraussetzungen während zwölf Monaten ab Datum der erstmaligen Platzierung weiterbestehen. Danach erfolgt von Amtes wegen eine Prüfung als Haushalt ohne Kinder.
 1
 
+4. Verfahren und Zuständigkeit
 § 12
 
-Mietzins
+Antragstellung und Überprüfung laufender Ansprüche
 
-Als Mietzins ist der vertraglich festgelegte Jahresmietzins massgebend, zuzüglich einer von der
-Wohnungsgrösse abhängigen Pauschale für die Nebenkosten.
+Der Anspruch auf Mietbeiträge ist durch Einreichen des Antragsformulars, des Mietvertrags und der
+weiteren notwendigen Unterlagen geltend zu machen.
 2
-Für die Nebenkosten werden folgende Pauschalen berücksichtigt:
-a) *
-Wohnungen mit einem Zimmer: CHF 1'800 pro Jahr bzw. CHF 150 pro Monat;
-b) *
-Wohnungen mit zwei Zimmern: CHF 2'160 pro Jahr bzw. CHF 180 pro Monat;
-c) *
-Wohnungen mit drei Zimmern: CHF 2'520 pro Jahr bzw. CHF 210 pro Monat;
-d) *
-Wohnungen mit vier Zimmern: CHF 2'880 pro Jahr bzw. CHF 240 pro Monat;
-e) *
-Wohnungen mit fünf und mehr Zimmern: CHF 3'240 pro Jahr bzw. CHF 270 pro Monat.
-1
-
-Sind Nebenkosten im vertraglich festgelegten Jahresmietzins eingeschlossen, werden 85% desselben,
-zuzüglich einer Pauschale für Nebenkosten gemäss Abs. 2, als massgebend anerkannt.
-4
-Bei möblierten Wohnungen werden, sofern die Nebenkosten im vertraglich festgelegten Jahresmietzins eingeschlossen sind, 65% desselben, zuzüglich einer Pauschale für Nebenkosten gemäss Abs. 2,
-als massgebend anerkannt.
+Fehlende Unterlagen werden nachgefordert und sind innerhalb von zwei Monaten ab Zugang des
+Nachforderungsschreibens einzureichen. Bleibt diese Frist ungenutzt, ist ein neuer Antrag mit Wirkung für die Zukunft zu stellen.
 3
+Bleibt bei der Überprüfung laufender Ansprüche die Frist nach Abs. 2 ungenutzt, erfolgt die Einstellung ab Folgemonat der Einstellungsverfügung. Es kann ein neuer Antrag mit Wirkung für die Zu kunft gestellt werden.
+1
 
 § 13
 
-Mindest- bzw. Höchstmietzinsgrenzen
+Besondere Meldepflichten
 
-Liegt der vertraglich festgelegte Jahresmietzins gemäss § 12 dieser Verordnung (inkl. Nebenkostenpauschale) unterhalb dem je Wohnungseinheit festgelegten jährlichen Mindestmietzins gemäss Abs. 3,
-besteht kein Anspruch auf Mietzinsbeiträge.
-2
-Liegt der vertraglich festgelegte Jahresmietzins gemäss § 12 dieser Verordnung (inkl. Nebenkostenpauschale) oberhalb dem je Wohnungseinheit festgelegten jährlichen Höchstmietzins gemäss Abs. 3,
-gilt letzterer als massgebender Mietzins gemäss § 11 dieser Verordnung.
-3
-Es gelten folgende Mindestmietzins- bzw. Höchstmietzinsgrenzen: *
+Zusätzlich zu den meldepflichtigen Veränderungen in § 38 Abs. 1 SoHaV sind von den anspruchsberechtigten Personen folgende weitere Veränderungen zu melden:
+a)
+Mietzinsänderungen;
+b)
+Veränderung der Anzahl Personen in der Wohnung;
+c)
+Bezug von vorrangigen Leistungen nach § 7 MBG;
+d)
+Wegfall der Besuche der Kinder nach § 1 Abs. 2 dieser Verordnung seit mindestens drei
+Monaten.
 1
 
-Anzahl Zimmer pro Wohnung
-
-Mindestmietzins pro Jahr in CHF
-
-Höchstmietzins pro Jahr in CHF
-
-1
-
-5'520 *
-
-11'520 *
-
+Die Meldung hat unverzüglich, jedoch spätestens innerhalb eines Monats nach Kenntnisnahme der
+Veränderung an das Amt für Sozialbeiträge zu erfolgen.
 2
 
-6'720 *
+3)
 
-15'120 *
-
-3
-
-7'920 *
-
-19'920 *
-
-4
-
-9'120 *
-
-23'520 *
-
-5 und mehr
-
-10'320 *
-
-28'320 *
+SG 890.710
 
 3
 
-Mietzinsbeitragsverordnung
+Sozialhilfe / Sozialbeiträge
+
+§ 14
+1
 
 890.510
-
-IV. Antragsstellung, Anspruchsbeginn, Auszahlungsmodus, Vollzug,
-Rechtsmittelverfahren
-§ 14
-
-Antragsstellung
-
-Der Antrag auf Mietzinsbeiträge ist mit ausgefülltem und unterzeichnetem Antragsformular beim
-Amt für Sozialbeiträge einzureichen.
-2
-Die zur Überprüfung des Antrags notwendigen Unterlagen sind dem Antragsformular gemäss Abs. 1
-beizulegen.
-3
-Fehlende Unterlagen werden nachgefordert und sind innerhalb von zwei Monaten ab Zugang des
-Nachforderungsschreibens einzureichen. Bleibt diese Frist ungenutzt, ist ein neuer Antrag zu stellen.
-1
-
-§ 15
-
-Anspruchsbeginn
-
-Der Anspruch auf Mietzinsbeiträge entsteht ab dem ersten Tag des Folgemonats nach Einreichung
-des schriftlichen Antrags.
-1
-
-§ 16
-
-Auszahlungsmodus und Auszahlungsgrenze
-
-Die Mietzinsbeiträge werden monatlich ausbezahlt. Mietzinsbeiträge unter CHF 600 pro Jahr bzw.
-CHF 50 pro Monat werden nicht ausbezahlt.
-1
-
-§ 17
 
 Vollzug
 
-Das Departement für Wirtschaft, Soziales und Umwelt (Amt für Sozialbeiträge) wird mit dem
-Vollzug beauftragt.
-1
+Das Amt für Sozialbeiträge wird mit dem Vollzug betreffend Mietbeiträge beauftragt.
 
-§ 18
-
-Rechtsmittelverfahren
-
-Gegen Verfügungen betreffend Mietzinsbeiträge und Gebühren wegen Meldepflichtverletzung (§ 39
-SoHaV) kann beim Departement für Wirtschaft, Soziales und Umwelt Rekurs erhoben werden.
-2
-Der weitere Rechtsmittelweg richtet sich nach den Bestimmungen des Gesetzes betreffend die Orga nisation des Regierungsrates und der Verwaltung des Kantons Basel-Stadt (Organisationsgesetz) vom
-22. April 1976.
-1
-
-V. Übergangs- und Schlussbestimmungen
-§ 19
-
-Aufhebung bisherigen Rechts
-
-Die Verordnung zum Gesetz über die Ausrichtung von Mietzinsbeiträgen an Familien mit Kindern
-sowie an Bezüger von Altersund Invalidenrenten (Mietbeitragsverordnung, MIVO) vom 20. Dezember
-1994 wird aufgehoben.
-1
-
-§ 20
-1
-
-Wirksamkeit
-
-Diese Verordnung ist zu publizieren. Sie wird am 1. Januar 2009 wirksam.
+Schlussbestimmungen
+Diese Verordnung ist zu publizieren; sie tritt am 1. Juli 2025 in Kraft. Auf den gleichen Zeitpunkt
+wird die Verordnung zum Gesetz über die Ausrichtung von Mietbeiträgen an Familien mit Kindern
+(Mietbeitragsverordnung, MIVO) vom 25. November 2008 aufgehoben.
 
 4
 
 890.510
 
-Mietzinsbeitragsverordnung
+Sozialhilfe / Sozialbeiträge
 
 Änderungstabelle - Nach Beschluss
 Beschluss
 
-Inkrafttreten Element
+Inkrafttreten
+
+Element
 
 Änderung
 
 Fundstelle
 
-25.11.2008 01.01.2009
+24.06.2025
+
+01.07.2025
 
 Erlass
 
 Erstfassung
 
-KB 29.11.2008
-
-17.04.2012 01.01.2013
-
-§8
-
-totalrevidiert
-
--
-
-17.04.2012 01.01.2013
-
-§ 13 Abs. 3
-
-geändert
-
--
-
-17.04.2012 01.01.2013
-
-Anhang 890.510
-
-Inhalt geändert KB 25.04.2012
-
-01.09.2020 01.10.2020
-
-§ 1 Abs. 2
-
-eingefügt
-
-KB 05.09.2020
-
-01.09.2020 01.10.2020
-
-§ 1 Abs. 3
-
-eingefügt
-
-KB 05.09.2020
-
-01.09.2020 01.10.2020
-
-§ 1 Abs. 4
-
-eingefügt
-
-KB 05.09.2020
-
-01.09.2020 01.10.2020
-
-§ 1 Abs. 5
-
-eingefügt
-
-KB 05.09.2020
-
-06.12.2022 01.01.2023
-
-§ 8 Abs. 1
-
-geändert
-
-KB 10.12.2022
-
-06.12.2022 01.01.2023
-
-§ 12 Abs. 2, lit. a)
-
-geändert
-
-KB 10.12.2022
-
-06.12.2022 01.01.2023
-
-§ 12 Abs. 2, lit. b)
-
-geändert
-
-KB 10.12.2022
-
-06.12.2022 01.01.2023
-
-§ 12 Abs. 2, lit. c)
-
-geändert
-
-KB 10.12.2022
-
-06.12.2022 01.01.2023
-
-§ 12 Abs. 2, lit. d)
-
-geändert
-
-KB 10.12.2022
-
-06.12.2022 01.01.2023
-
-§ 12 Abs. 2, lit. e)
-
-geändert
-
-KB 10.12.2022
-
-06.12.2022 01.01.2023
-
-§ 13 Abs. 3, Tabelle, "1" / "Mindestmietzins pro Jahr in CHF"
-
-geändert
-
-KB 10.12.2022
-
-06.12.2022 01.01.2023
-
-§ 13 Abs. 3, Tabelle, "1" / "Höchstmietzins pro Jahr in CHF"
-
-geändert
-
-KB 10.12.2022
-
-06.12.2022 01.01.2023
-
-§ 13 Abs. 3, Tabelle, "2" / "Mindestmietzins pro Jahr in CHF"
-
-geändert
-
-KB 10.12.2022
-
-06.12.2022 01.01.2023
-
-§ 13 Abs. 3, Tabelle, "2" / "Höchstmietzins pro Jahr in CHF"
-
-geändert
-
-KB 10.12.2022
-
-06.12.2022 01.01.2023
-
-§ 13 Abs. 3, Tabelle, "3" / "Mindestmietzins pro Jahr in CHF"
-
-geändert
-
-KB 10.12.2022
-
-06.12.2022 01.01.2023
-
-§ 13 Abs. 3, Tabelle, "3" / "Höchstmietzins pro Jahr in CHF"
-
-geändert
-
-KB 10.12.2022
-
-06.12.2022 01.01.2023
-
-§ 13 Abs. 3, Tabelle, "4" / "Mindestmietzins pro Jahr in CHF"
-
-geändert
-
-KB 10.12.2022
-
-06.12.2022 01.01.2023
-
-§ 13 Abs. 3, Tabelle, "4" / "Höchstmietzins pro Jahr in CHF"
-
-geändert
-
-KB 10.12.2022
-
-06.12.2022 01.01.2023
-
-§ 13 Abs. 3, Tabelle, "5 und mehr" / "Mindestmietzins pro Jahr in CHF"
-
-geändert
-
-KB 10.12.2022
-
-06.12.2022 01.01.2023
-
-§ 13 Abs. 3, Tabelle, "5 und mehr" / "Höchstmietzins pro Jahr in CHF"
-
-geändert
-
-KB 10.12.2022
-
-06.12.2022 01.01.2023
-
-Anhang 890.510
-
-Inhalt geändert KB 10.12.2022
+KB 28.06.2025
 
 5
 
 890.510
 
-Mietzinsbeitragsverordnung
+Sozialhilfe / Sozialbeiträge
 
 Änderungstabelle - Nach Artikel
 Element
 
 Beschluss
 
-Inkrafttreten Änderung
+Inkrafttreten
+
+Änderung
 
 Fundstelle
 
 Erlass
 
-25.11.2008 01.01.2009
+24.06.2025
+
+01.07.2025
 
 Erstfassung
 
-KB 29.11.2008
-
-§ 1 Abs. 2
-
-01.09.2020 01.10.2020
-
-eingefügt
-
-KB 05.09.2020
-
-§ 1 Abs. 3
-
-01.09.2020 01.10.2020
-
-eingefügt
-
-KB 05.09.2020
-
-§ 1 Abs. 4
-
-01.09.2020 01.10.2020
-
-eingefügt
-
-KB 05.09.2020
-
-§ 1 Abs. 5
-
-01.09.2020 01.10.2020
-
-eingefügt
-
-KB 05.09.2020
-
-§8
-
-17.04.2012 01.01.2013
-
-totalrevidiert
-
--
-
-§ 8 Abs. 1
-
-06.12.2022 01.01.2023
-
-geändert
-
-KB 10.12.2022
-
-§ 12 Abs. 2, lit. a)
-
-06.12.2022 01.01.2023
-
-geändert
-
-KB 10.12.2022
-
-§ 12 Abs. 2, lit. b)
-
-06.12.2022 01.01.2023
-
-geändert
-
-KB 10.12.2022
-
-§ 12 Abs. 2, lit. c)
-
-06.12.2022 01.01.2023
-
-geändert
-
-KB 10.12.2022
-
-§ 12 Abs. 2, lit. d)
-
-06.12.2022 01.01.2023
-
-geändert
-
-KB 10.12.2022
-
-§ 12 Abs. 2, lit. e)
-
-06.12.2022 01.01.2023
-
-geändert
-
-KB 10.12.2022
-
-§ 13 Abs. 3
-
-17.04.2012 01.01.2013
-
-geändert
-
--
-
-§ 13 Abs. 3, Tabelle, "1" / "Mindestmietzins pro Jahr in CHF"
-
-06.12.2022 01.01.2023
-
-geändert
-
-KB 10.12.2022
-
-§ 13 Abs. 3, Tabelle, "1" / "Höchstmietzins pro Jahr in CHF"
-
-06.12.2022 01.01.2023
-
-geändert
-
-KB 10.12.2022
-
-§ 13 Abs. 3, Tabelle, "2" / "Mindestmietzins pro Jahr in CHF"
-
-06.12.2022 01.01.2023
-
-geändert
-
-KB 10.12.2022
-
-§ 13 Abs. 3, Tabelle, "2" / "Höchstmietzins pro Jahr in CHF"
-
-06.12.2022 01.01.2023
-
-geändert
-
-KB 10.12.2022
-
-§ 13 Abs. 3, Tabelle, "3" / "Mindestmietzins pro Jahr in CHF"
-
-06.12.2022 01.01.2023
-
-geändert
-
-KB 10.12.2022
-
-§ 13 Abs. 3, Tabelle, "3" / "Höchstmietzins pro Jahr in CHF"
-
-06.12.2022 01.01.2023
-
-geändert
-
-KB 10.12.2022
-
-§ 13 Abs. 3, Tabelle, "4" / "Mindestmietzins pro Jahr in CHF"
-
-06.12.2022 01.01.2023
-
-geändert
-
-KB 10.12.2022
-
-§ 13 Abs. 3, Tabelle, "4" / "Höchstmietzins pro Jahr in CHF"
-
-06.12.2022 01.01.2023
-
-geändert
-
-KB 10.12.2022
-
-§ 13 Abs. 3, Tabelle, "5 und mehr" / "Mindestmietzins pro Jahr in CHF"
-
-06.12.2022 01.01.2023
-
-geändert
-
-KB 10.12.2022
-
-§ 13 Abs. 3, Tabelle, "5 und mehr" / "Höchstmietzins pro Jahr in CHF"
-
-06.12.2022 01.01.2023
-
-geändert
-
-KB 10.12.2022
-
-Anhang 890.510
-
-17.04.2012 01.01.2013
-
-Inhalt geändert KB 25.04.2012
-
-Anhang 890.510
-
-06.12.2022 01.01.2023
-
-Inhalt geändert KB 10.12.2022
+KB 28.06.2025
 
 6
 
-Anhang 890.510
+Anhang 1 890.510
 
-Mietzinsbeitragsverordnung
+Mietbeitragsverordnung
 
-Mietzinsbeitragstabelle1)
-Massgebender Mietzins gemäss § 11 dieser Verordnung pro Jahr in CHF
-(inkl. Nebenkostenpauschale)
-Massgebliches Einkommen
-gemäss § 6 Abs. 2 lit. c SoHaG
-pro Jahr in CHF
-
-2 PH*
-
-3 PH
-
-4 PH
-
-5 PH
-
-6 PH
-
-7 PH
-
-31'200 41'200 49'200 55'200 59'200 63'200
-32'400 42'400 50'400 56'400 60'400 64'400
-33'600 43'600 51'600 57'600 61'600 65'600
-34'800 44'800 52'800 58'800 62'800 66'800
-36'000 46'000 54'000 60'000 64'000 68'000
-37'200 47'200 55'200 61'200 65'200 69'200
-38'400 48'400 56'400 62'400 66'400 70'400
-39'600 49'600 57'600 63'600 67'600 71'600
-40'800 50'800 58'800 64'800 68'800 72'800
-42'000 52'000 60'000 66'000 70'000 74'000
-43'200 53'200 61'200 67'200 71'200 75'200
-44'400 54'400 62'400 68'400 72'400 76'400
-45'600 55'600 63'600 69'600 73'600 77'600
-46'800 56'800 64'800 70'800 74'800 78'800
-48'000 58'000 66'000 72'000 76'000 80'000
-2 PH*
-
-3 PH
-
-4 PH
-
-5 PH
-
-6 PH
-
-7 PH
-
-11520
-
-12720
-
-13920
-
-15120
-
-16320
-
-17520
-
-18720
-
-19920
-
-21120
-
-22320
-
-23520
-
-24720
-
-25920
-
-27120
-
-9120
-7920
-
-10320
-9120
-
-11520
-10320
-
-12720
-11520
-
-13920
-12720
-
-15120
-13920
-
-16320
-15120
-
-17520
-16320
-
-18720
-17520
-
-19920
-18720
-
-21120
-19920
-
-22320
--
-
-23520
--
-
--
-
--
-
-6720
-5520
-
-7920
-6720
-
-9120
-7920
-
-10320
-9120
-
-11520
-10320
-
-12720
-11520
-
-13920
--
-
-15120
--
-
--
-
--
-
--
-
--
-
--
-
--
-
--
-
-8+ PH
-Für jede weitere Person plus CHF 4'000.- ausgehend
-vom 7 PH gemäss Berechnungsmodus von § 11 Abs. 2
-SoHaV
-
-30'000 40'000 48'000 54'000 58'000 62'000
-
-10320
-
+Anhang 1: Mietbeitragstabelle 1)
 Anzahl
 Zimmer
-28320
+18’720 19’920 21’120 22’320 23’520 24’720 25’920 27’120 28’320
 5
 4
+17’520 18’720 19’920 21’120 22’320 23’520
+16’320 17’520 18’720 19’920
 3
 2
+15’120
 1
 -
 
-Individueller Mietzinsbeitrag pro Jahr in CHF
-612
+Massgebender Mietzins gemäss § 3 Abs. 2 MBG pro Jahr in Fr.
+(inkl. Nebenkostenpauschale)
+Massgebliches Einkommen
+gemäss § 6 Abs. 2 lit. c SoHaG
+pro Jahr in Fr.
+
+10’320 11’520 12’720 13’920 15’120 16’320 17’520
+9’120 10’320 11’520 12’720 13’920 15’120 16’320
+7’920 9’120 10’320 11’520 12’720 13’920 15’120
+6’720
+5’520
+
+*
+
+9’120 10’320 11’520 12’720 13’920
+7’920 9’120 10’320 11’520
 -
 
-1632
-1578
+1PH*
 
-2652
-2564
+2PH
 
-3672
-3550
+2 PHK*
+
+3 PH
+
+4 PH
+
+5 PH
+
+15’750
+
+18’000
+
+30’000
+
+40’000
+
+48’000
+
+54’000
+
+612
+
+1’632
+
+2’652
+
+3’672
 
 4692
-4536
 
-5712
-5522
+5’712
 
-6732
-6508
+6’732
 
-7752
-7494
+7’752
 
-8772
-8480
+8’772
 
-9792
-9466
+9’792 10’812 11’832 12’720 12’720 12’720 12’720
 
-10812
-10452
+16’950
+18’150
+19’350
 
-11832
-11438
+19’200
+20’400
+21’600
 
-12720
-12424
+31’200
+32’400
 
-12720
-12720
+41’200
+42’400
 
-12720
-12720
+49’200
+50’400
 
-12720
-12720
+55’200
+56’400
 
--
+51’600
+52’800
+54’000
 
-1523
-1469
+57’600
+58’800
+60’000
 
-2475
-2387
+2’564
+2’475
+2’387
 
-3427
-3305
+3’550
+3’427
+3’305
 
-4379
-4223
+4’536
+4’379
+4’223
 
-5331
-5141
+5’522
+5’331
+5’141
 
-6283
-6059
+6’508
+6’283
+6’059
 
-7235
-6977
+7’494
+7’235
+6’977
 
-8187
-7895
+8’480
+8’187
+7’895
 
-9139
-8813
+9’466 10’452 11’438 12’424 12’720 12’720 12’720
+9’139 10’091 11’043 11’995 12’720 12’720 12’720
+8’813 9’731 10’649 11’567 12’485 12’720 12’720
 
-10091
-9731
+22’800
+24’000
 
-11043
-10649
+43’600
+44’800
+46’000
 
-11995
-11567
+1’578
+1’523
+1’469
 
-12720
-12485
+20’550
+21’750
 
-12720
-12720
-
-12720
-12720
-
--
-
-1414
-1360
-
-2298
-2210
-
-3182
-3060
-
-4066
-3910
-
-4950
-4760
-
-5834
-5610
-
-6718
-6460
-
-7602
-7310
-
-8486
-8160
-
-9370
-9010
-
-10254
-9860
-
-11138
-10710
-
-12022
-11560
-
-12720
-12410
-
-12720
-12720
+33’600
+34’800
+36’000
 
 -
 
-1306
-1251
-1197
+1’414
+1’360
 
-2122
-2033
-1945
+2’298
+2’210
 
-2938
-2815
-2693
+3’182
+3’060
 
-3754
-3597
-3441
+4’066
+3’910
 
-4570
-4379
-4189
+4’950
+4’760
 
-5386
-5161
-4937
+5’834
+5’610
 
-6202
-5943
-5685
+6’718
+6’460
 
-7018
-6725
-6433
+7’602
+7’310
 
-7834
-7507
-7181
+8’486
+8’160
 
-8650
-8289
-7929
+9’370 10’254 11’138 12’022 12’720 12’720
+9’010 9’860 10’710 11’560 12’410 12’720
 
-9466
-9071
-8677
+22’950
+24’150
+25’350
 
-10282
-9853
-9425
+25’200
+26’400
+27’600
 
-11098
-10635
-10173
+37’200
+38’400
 
-11914
-11417
-10921
+47’200
+48’400
 
-12720
-12199
-11669
+55’200
+56’400
+
+61’200
+62’400
+
+57’600
+58’800
+
+63’600
+64’800
+
+2’122
+2’033
+1’945
+
+2’938
+2’815
+2’693
+
+3’754
+3’597
+3’441
+
+4’570
+4’379
+4’189
+
+5’386
+5’161
+4’937
+
+6’202
+5’943
+5’685
+
+7’018
+6’725
+6’433
+
+7’834
+7’507
+7’181
+
+8’650
+8’289
+7’929
+
+9’466 10’282 11’098 11’914 12’720
+9’071 9’853 10’635 11’417 12’199
+8’677 9’425 10’173 10’921 11’669
+
+28’800
+30’000
+
+49’600
+50’800
+
+1’306
+1’251
+1’197
+
+26’550
+27’750
+
+39’600
+40’800
 
 -
 
-1142
-1088
+60’000
+61’200
+62’400
 
-1856
-1768
+66’000
+67’200
+68’400
 
-2570
-2448
+1’142
+1’088
 
-3284
-3128
+1’856
+1’768
 
-3998
-3808
+2’570
+2’448
 
-4712
-4488
+3’284
+3’128
 
-5426
-5168
+3’998
+3’808
 
-6140
-5848
+4’712
+4’488
 
-6854
-6528
+5’426
+5’168
 
-7568
-7208
+6’140
+5’848
 
-8282
-7888
+6’854
+6’528
 
-8996
-8568
+7’568
+7’208
 
-9710
-9248
+8’282
+7’888
 
-10424
-9928
+8’996
+8’568
 
-11138
-10608
+9’710 10’424 11’138
+9’248 9’928 10’608
+
+31’200
+32’400
+
+52’000
+53’200
+54’400
 
 -
 
-1034
+28’950
+30’150
+
+42’000
+43’200
+44’400
+
+-
+
+1’034
 979
-925
 
-1680
-1591
-1503
+1’680
+1’591
 
-2326
-2203
-2081
+2’326
+2’203
 
-2972
-2815
-2659
+2’972
+2’815
 
-3618
-3427
-3237
+3’618
+3’427
 
-4264
-4039
-3815
+4’264
+4’039
 
-4910
-4651
-4393
+4’910
+4’651
 
-5556
-5263
-4971
+5’556
+5’263
 
-6202
-5875
-5549
+6’202
+5’875
 
-6848
-6487
-6127
+6’848
+6’487
 
-7494
-7099
-6705
+7’494
+7’099
 
-8140
-7711
-7283
+8’140
+7’711
 
-8786
-8323
-7861
+8’786
+8’323
 
-9432
-8935
-8439
+9’432 10’078
+8’935 9’547
 
-10078
-9547
-9017
+31’350
+32’550
+33’750
+
+33’600
+34’800
+36’000
+
+45’600
+46’800
+
+55’600
+56’800
+
+63’600
+64’800
+
+69’600
+70’800
+
+48’000
+
+58’000
+
+66’000
+
+72’000
 
 -
 
+925
 870
 816
 
-1414
-1326
+1’503
+1’414
+1’326
 
-1958
+2’081
+1’958
 1836
 
-2502
-2346
+2’659
+2’502
+2’346
 
-3046
-2856
+3’237
+3’046
+2’856
 
-3590
-3366
+3’815
+3’590
+3’366
 
-4134
-3876
+4’393
+4’134
+3’876
 
-4678
-4386
+4’971
+4’678
+4’386
 
-5222
-4896
+5’549
+5’222
+4’896
 
-5766
-5406
+6’127
+5’766
+5’406
 
-6310
-5916
+6’705
+6’310
+5’916
 
-6854
-6426
+7’283
+6’854
+6’426
 
-7398
-6936
+7’861
+7’398
+6’936
 
-7942
-7446
+8’439
+7’942
+7’446
 
-8486
-7956
+6+ PH
 
-8+ PH
+Für jede weitere Person plus Fr. 4’000.- ausgehend
+vom 5 PH gemäss Berechnungsmodus von
+§ 11 Abs. 2 SoHaV
 
 *
+
+7’920
+6’720
+
+Individueller Mietbeitrag pro Jahr in Fr.
+
+9’017
+8’486
+7’956
 
 PH = Personenhaushalt
+PHK = Personenhaushalt mit Kind/Besuchsrecht
+
+1)
+
+Fassung vom 24. Juni 2025, in Kraft seit 1. Juli 2025 (KB 28.06.2025)
 
 1
 
-Fassung vom 6. Dezember 2022, in Kraft seit 1. Januar 2023 (KB 10.12.2022)
+Anhang 1 890.510
 
-Individueller Mietzinsbeitrag pro Jahr in CHF
+Mietbeitragsverordnung
 
-1
-
-Anhang 890.510
-
-Mietzinsbeitragsverordnung
-
-Fortsetzung Mietzinsbeitragstabelle
-Massgebender Mietzins gemäss § 11 dieser Verordnung pro Jahr in CHF
-(inkl. Nebenkostenpauschale)
-Massgebliches Einkommen
-gemäss § 6 Abs. 2 lit. c SoHaG
-pro Jahr in CHF
-
-2 PH*
-
-3 PH
-
-4 PH
-
-5 PH
-
-6 PH
-
-7 PH
-
-51'600 61'600 69'600 75'600 79'600 83'600
-52'800 62'800 70'800 76'800 80'800 84'800
-54'000 64'000 72'000 78'000 82'000 86'000
-55'200 65'200 73'200 79'200 83'200 87'200
-56'400 66'400 74'400 80'400 84'400 88'400
-57'600 67'600 75'600 81'600 85'600 89'600
-58'800 68'800 76'800 82'800 86'800 90'800
-60'000 70'000 78'000 84'000 88'000 92'000
-61'200 71'200 79'200 85'200 89'200 93'200
-62'400 72'400 80'400 86'400 90'400 94'400
-63'600 73'600 81'600 87'600 91'600 95'600
-*
-
-2 PH
-*
-
-3 PH
-
-4 PH
-
-5 PH
-
-6 PH
-
-7 PH
-
-10320
-
-11520
-
-12720
-
-13920
-
-15120
-
-16320
-
-17520
-
-18720
-
-19920
-
-21120
-
-22320
-
-23520
-
-24720
-
-25920
-
-27120
-
-9120
-7920
-6720
-
-10320
-9120
-7920
-
-11520
-10320
-9120
-
-12720
-11520
-10320
-
-13920
-12720
-11520
-
-15120
-13920
-12720
-
-16320
-15120
-13920
-
-17520
-16320
-15120
-
-18720
-17520
--
-
-19920
-18720
--
-
-21120
-19920
--
-
-22320
--
-
-23520
--
-
--
-
--
-
-5520
-
-6720
-
-7920
-
-9120
-
-10320
-
-11520
-
--
-
--
-
--
-
--
-
--
-
--
-
--
-
--
-
--
-
--
-
-8+ PH
-Für jede weitere Person plus CHF 4'000.ausgehend vom 7 PH gemäss Berechnungsmodus von § 11 Abs. 2 SoHaV
-
-49'200 59'200 67'200 73'200 77'200 81'200
-50'400 60'400 68'400 74'400 78'400 82'400
-
-8+ PH
-
+Fortsetzung Mietbeitragstabelle
 Anzahl
 Zimmer
+18’720 19’920 21’120 22’320 23’520 24’720 25’920 27’120 28’320
 5
-28320
 4
+17’520 18’720 19’920 21’120 22’320 23’520
 3
--
-
+16’320 17’520 18’720 19’920
+15’120
 2
 1
+-
 
-Individueller Mietzinsbeitrag pro Jahr in CHF
+Massgebender Mietzins gemäss § 3 Abs. 2 MBG pro Jahr in Fr.
+(inkl. Nebenkostenpauschale)
+
+10’320 11’520 12’720 13’920 15’120 16’320 17’520
+
+Massgebliches Einkommen
+gemäss § 6 Abs. 2 lit. c SoHaG
+pro Jahr in Fr.
+
+9’120 10’320 11’520 12’720 13’920 15’120 16’320
+7’920 9’120 10’320 11’520 12’720 13’920 15’120
+6’720 7’920 9’120 10’320 11’520 12’720 13’920
+5’520
+
+*
+
+3 PH
+
+4 PH
+
+5 PH
+
+1PH
+
+2PH
+
+2 PHK
+
+34’950
+36’150
+
+37’200
+38’400
+
+49’200
+50’400
+
+59’200
+60’400
+
+67’200
+68’400
+
+73’200
+74’400
+
+37’350
+38’550
+39’750
+
+39’600
+40’800
+42’000
+
+51’600
+52’800
+
+61’600
+62’800
+
+69’600
+70’800
+
+75’600
+76’800
+
+40’950
+42’150
+
+43’200
+44’400
+
+54’000
+55’200
+56’400
+
+64’000
+65’200
+66’400
+
+72’000
+73’200
+74’400
+
+78’000
+79’200
+80’400
+
+43’350
+44’550
+45’750
+
+45’600
+46’800
+48’000
+
+57’600
+58’800
+
+67’600
+68’800
+
+75’600
+76’800
+
+81’600
+82’800
+
+46’950
+48’150
+
+49’200
+50’400
+
+60’000
+61’200
+
+70’000
+71’200
+
+78’000
+79’200
+
+84’000
+85’200
+
+49’350
+
+51’600
+
+62’400
+63’600
+
+72’400
+73’600
+
+80’400
+81’600
+
+86’400
+87’600
+
+6’720
+
+7’920
+
+9’120 10’320 11’520
+
+6+ PH
+
+Für jede weitere Person plus Fr. 4’000.- ausgehend vom 5 PH gemäss Berechnungsmodus von § 11 Abs. 2 SoHaV
+
+*
+
+*
+
+-
+
+Individueller Mietbeitrag pro Jahr in Fr.
 -
 
 762
 707
+
+1’238
+1’149
+
+1’714
+1’591
+
+2’190
+2’033
+
+2’666
+2’475
+
+3’142
+2’917
+
+3’618
+3’359
+
+4’094
+3’801
+
+4’570
+4’243
+
+5’046
+4’685
+
+5’522
+5’127
+
+5’998
+5’569
+
+6’474
+6’011
+
+6’950
+6’453
+
+7’426
+6’895
+
+-
+
 653
-
-1238
-1149
-1061
-
-1714
-1591
-1469
-
-2190
-2033
-1877
-
-2666
-2475
-2285
-
-3142
-2917
-2693
-
-3618
-3359
-3101
-
-4094
-3801
-3509
-
-4570
-4243
-3917
-
-5046
-4685
-4325
-
-5522
-5127
-4733
-
-5998
-5569
-5141
-
-6474
-6011
-5549
-
-6950
-6453
-5957
-
-7426
-6895
-6365
-
 -
 
--
-
+1’061
 972
 884
 
-1346
-1224
+1’469
+1’346
+1’224
 
-1720
-1564
+1’877
+1’720
+1’564
 
-2094
-1904
+2’285
+2’094
+1’904
 
-2468
-2244
+2’693
+2’468
+2’244
 
-2842
-2584
+3’101
+2’842
+2’584
 
-3216
-2924
+3’509
+3’216
+2’924
 
-3590
-3264
+3’917
+3’590
+3’264
 
-3964
-3604
+4’325
+3’964
+3’604
 
-4338
-3944
+4’733
+4’338
+3’944
 
-4712
-4284
+5’141
+4’712
+4’284
 
-5086
-4624
+5’549
+5’086
+4’624
 
-5460
-4964
+5’957
+5’460
+4’964
 
-5834
-5304
+6’365
+5’834
+5’304
 
 -
 
@@ -1603,44 +1115,44 @@ Individueller Mietzinsbeitrag pro Jahr in CHF
 796
 707
 
-1102
+1’102
 979
 
-1408
-1251
+1’408
+1’251
 
-1714
-1523
+1’714
+1’523
 
-2020
-1795
+2’020
+1’795
 
-2326
-2067
+2’326
+2’067
 
-2632
-2339
+2’632
+2’339
 
-2938
-2611
+2’938
+2’611
 
-3244
-2883
+3’244
+2’883
 
-3550
-3155
+3’550
+3’155
 
-3856
-3427
+3’856
+3’427
 
-4162
-3699
+4’162
+3’699
 
-4468
-3971
+4’468
+3’971
 
-4774
-4243
+4’774
+4’243
 
 -
 
@@ -1653,53 +1165,53 @@ Individueller Mietzinsbeitrag pro Jahr in CHF
 734
 612
 
-1095
+1’095
 938
 782
 
-1333
-1142
+1’333
+1’142
 952
 
-1571
-1346
-1122
+1’571
+1’346
+1’122
 
-1809
-1550
-1292
+1’809
+1’550
+1’292
 
-2047
-1754
-1462
+2’047
+1’754
+1’462
 
-2285
-1958
-1632
+2’285
+1’958
+1’632
 
-2523
-2162
-1802
+2’523
+2’162
+1’802
 
-2761
-2366
-1972
+2’761
+2’366
+1’972
 
-2999
-2570
-2142
+2’999
+2’570
+2’142
 
-3237
-2774
-2312
+3’237
+2’774
+2’312
 
-3475
-2978
-2482
+3’475
+2’978
+2’482
 
-3713
-3182
-2652
+3’713
+3’182
+2’652
 
 -
 
@@ -1718,32 +1230,32 @@ Individueller Mietzinsbeitrag pro Jahr in CHF
 898
 673
 
-1034
+1’034
 775
 
-1170
+1’170
 877
 
-1306
+1’306
 979
 
-1442
-1081
+1’442
+1’081
 
-1578
-1183
+1’578
+1’183
 
-1714
-1285
+1’714
+1’285
 
-1850
-1387
+1’850
+1’387
 
-1986
-1489
+1’986
+1’489
 
-2122
-1591
+2’122
+1’591
 
 -
 
@@ -1775,10 +1287,80 @@ Individueller Mietzinsbeitrag pro Jahr in CHF
 
 993
 
-1061
-
-Individueller Mietzinsbeitrag pro Jahr in CHF
+1’061
 
 PH = Personenhaushalt
+PHK = Personenhaushalt mit Kind/Besuchsrecht
 
 2
+
+Anhang 2 890.510
+
+Mietbeitragsverordnung
+
+Anhang 2: Missverhältnis Wohnfläche nach § 5 1)
+Bei Vorliegen eines Missverhältnisses zwischen der Wohnungsfläche und der Anzahl Zimmer wird die
+Zimmerzahl entsprechend reduziert:
+Wohnfläche bis
+Gilt als
+
+62 m2
+
+80 m2
+
+100 m2
+
+117 m2
+
+2-Zimmerwohnung
+
+3-Zimmerwohnung
+
+4-Zimmerwohnung
+
+5-Zimmerwohnung
+
+Gemäss Auswertung des Statistischen Amtes Basel-Stadt, Kantonales Gebäude- und Wohnungsregister, 1. Dezil (Stand 31.12.2024).
+
+Beispiel:
+
+Beispiel:
+
+Eine vierköpfige Familie lebt in einer 5.5-Zimmerwohnung von 92 m2. Halbe Zimmer werden gemäss Amtspraxis abgerundet.
+Es wird von einer 4-Zimmerwohnung ausgegangen.
+Eine dreiköpfige Familie lebt in einer 4-Zimmerwohnung von 79 m2.Es wird von einer 3Zimmerwohnung ausgegangen
+
+Bei Vorliegen eines Missverhältnisses zwischen der Wohnungsfläche und der Anzahl Zimmer wird die
+Zimmerzahl entsprechend erhöht:
+Wohnfläche ab
+Gilt als
+
+67 m2
+
+91 m2
+
+127 m2
+
+168 m2
+
+3-Zimmerwohnung
+
+4-Zimmerwohnung
+
+5-Zimmerwohnung
+
+6-Zimmerwohnung
+
+Gemäss Auswertung des Statistischen Amtes Basel-Stadt, Kantonales Gebäude- und Wohnungsregister, 9. Dezil (Stand 31.12.2024).
+
+Beispiel:
+Beispiel:
+
+Eine vierköpfige Familie lebt in einer 4-Zimmerwohnung von 130 m2.
+Es wird von einer 5-Zimmerwohnung ausgegangen.
+Eine fünfköpfige Familie lebt in einer 5-Zimmerwohnung von 170 m2.
+Es wird von einer 6-Zimmerwohnung ausgegangen.
+
+1) Fassung vom 24. Juni 2025, in Kraft seit 1. Juli 2025 (KB 28.06.2025)
+
+1
