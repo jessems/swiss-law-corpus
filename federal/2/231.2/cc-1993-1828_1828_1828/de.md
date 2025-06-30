@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/1828_1828_1828"
 title: "Bundesgesetz vom 9. Oktober 1992 über den Schutz von Topographien von Halbleitererzeugnissen (Topographiengesetz, ToG)"
 short: "ToG"
 lang: "de"
-version: "2023-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1828_1828_1828/20230701/de/xml/fedlex-data-admin-ch-eli-cc-1993-1828_1828_1828-20230701-de-xml-2.xml"
+version: "2025-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1828_1828_1828/20250701/de/xml/fedlex-data-admin-ch-eli-cc-1993-1828_1828_1828-20250701-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz<br>über den Schutz von Topographien <br>von Halbleitererzeugnissen
 
 (Topographiengesetz, ToG)
 
-vom 9. Oktober 1992 (Stand am 1. Juli 2023)
+vom 9. Oktober 1992 (Stand am 1. Juli 2025)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -117,9 +117,9 @@ Auf Antrag der in ihren Rechten verletzten Person wird mit Freiheitsstrafe bis z
 
 <sup>2</sup> Wer eine Tat nach Absatz 1 gewerbsmässig begangen hat, wird von Amtes wegen verfolgt. Die Strafe ist Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe. …[^8] [^9]
 
-###### Art. 12[^10] Hilfeleistung durch das Bundesamt für Zoll und Grenzsicherheit
+###### Art. 12[^10] Hilfeleistung beim Verbringen von Waren ins Zollgebiet oder aus dem Zollgebiet
 
-Die Hilfeleistung durch das Bundesamt für Zoll und Grenzsicherheit richtet sich nach den Artikeln 75–77*h*des Urheberrechtsgesetzes vom 9. Oktober 1992[^11].
+Die Hilfeleistung beim Verbringen einer Ware ins Zollgebiet oder aus dem Zollgebiet richtet sich nach den Artikeln 75–77*h*<sup>bis</sup> des Urheberrechtsgesetzes vom 9. Oktober 1992[^11].
 
 # 2. Kapitel: Das Register
 
@@ -212,7 +212,7 @@ Datum des Inkrafttretens:[^17] 1. Juli 1993 <br>Art. 17: 1. Januar 1994
 [^7]: Fassung gemäss Anhang Ziff. 2 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
 [^8]: Dritter Satz aufgehoben durch Ziff. I 5 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, mit Wirkung seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
 [^9]: Fassung gemäss Anhang Ziff. 2 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
-[^10]: Fassung gemäss Ziff. I 2 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 (AS 2020 2743).
+[^10]: Fassung gemäss Ziff. I 3 des BG vom 22. Dez. 2023 über die Einführung eines vereinfachten Verfahrens zur Vernichtung von Kleinsendungen im Immaterialgüterrecht, in Kraft seit 1. Juli 2025 (AS 2025 313; BBl 2023 1184).
 [^11]: SR 231.1
 [^12]: Bezeichnung gemäss Anhang Ziff. 3 des BG vom 19. Dez. 2003 über die elektronische Signatur, in Kraft seit 1. Jan. 2005 (AS 2004 5085; BBl 2001 5679). Diese Änd. ist im ganzen Erlass berücksichtigt.
 [^13]: Ausdruck gemäss Anhang Ziff. 4 des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2017 (AS 2015 3631; BBl 2009 8533). Die Änd. wurde im ganzen Text berücksichtigt.

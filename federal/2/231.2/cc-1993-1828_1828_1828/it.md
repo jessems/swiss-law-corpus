@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/1828_1828_1828"
 title: "Legge federale del 9 ottobre 1992 sulla protezione delle topografie di prodotti a semiconduttori (Legge sulle topografie, LTo)"
 short: "LTo"
 lang: "it"
-version: "2023-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1828_1828_1828/20230701/it/xml/fedlex-data-admin-ch-eli-cc-1993-1828_1828_1828-20230701-it-xml-2.xml"
+version: "2025-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1828_1828_1828/20250701/it/xml/fedlex-data-admin-ch-eli-cc-1993-1828_1828_1828-20250701-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sulla protezione delle topografie di prodotti <br>a semicondut
 
 (Legge sulle topografie, LTo)
 
-del 9 ottobre 1992 (Stato 1° luglio 2023)
+del 9 ottobre 1992 (Stato 1° luglio 2025)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -117,9 +117,9 @@ A querela della parte lesa è punito con una pena detentiva fino a un anno o con
 
 <sup>2</sup> Chiunque commette a titolo commerciale un reato di cui al capoverso 1 è perseguito d’ufficio. È punito con una pena detentiva fino a cinque anni o con una pena pecuniaria. ...[^8] [^9]
 
-###### Art. 12[^10] Intervento dell’Ufficio federale della dogana e della sicurezza dei confini
+###### Art. 12[^10] Intervento in caso di introduzione di merce nel territorio doganale o di asportazione di merce dal territorio doganale
 
-L’intervento dell’Ufficio federale della dogana e della sicurezza dei confini è retto dagli articoli 75–77*h*della legge del 9 ottobre 1992[^11] sul diritto d’autore.
+L’intervento in caso di introduzione di merce nel territorio doganale o di asportazione di merce dal territorio doganale è retto dagli articoli 75–77*h*<sup>bis</sup> della legge del 9 ottobre 1992[^11] sul diritto d’autore.
 
 # Capitolo 2: Registro delle topografie
 
@@ -210,9 +210,9 @@ Data dell’entrata in vigore: 1° luglio 1993[^17] <br>Articolo 17: 1° gennaio
 [^5]: RS 231.1
 [^6]: Nuovo testo giusta l’all. n. 2 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
 [^7]: Nuovo testo giusta l’all. n. 2 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
-[^8]: Per. abrogato dal n. I 5 della LF del 17 dic. 2021 sull’armonizzazione delle pene, con effetto dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^8]: Per. abrogato dalla cifra I n. 5 della LF del 17 dic. 2021 sull’armonizzazione delle pene, con effetto dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
 [^9]: Nuovo testo giusta l’all. n. 2 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
-[^10]: Nuovo testo giusta il n. I 2 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore il 1° gen. 2022 (RU 2020 2743).
+[^10]: Nuovo testo giusta la cifra I n. 3 della LF del 22 dic. 2023 che introduce una procedura semplificata per la distruzione di piccoli invii nel diritto della proprietà intellettuale, in vigore dal 1° lug. 2025 (RU 2025 313; FF 2023 1184).
 [^11]: RS 231.1
 [^12]: Nuova espr. giusta l’all. n. 3 della L del 19 dic. 2003 sulla firma elettronica, in vigore dal 1° gen. 2005 (RU 2004 5085; FF 2001 5109). Di detta mod. è tenuto conto in tutto il presente testo.
 [^13]: Nuovo testo giusta l’all. n. 4 della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425). Di detta mod. è tenuto conto in tutto il presente testo.
