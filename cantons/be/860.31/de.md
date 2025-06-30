@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "860.31"
 title: "Verordnung über die Leistungen für Menschen mit Behinderungen"
 lang: "de"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/253911/de"
+version: "2025-07-01"
+source: "https://www.lexfind.ch/tolv/254047/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34463"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Leistungen für Menschen mit Behinderungen (BLV)
-vom 22.11.2023 (Stand 01.01.2025)
+vom 22.11.2023 (Stand 01.07.2025)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf die Artikel 4 Absatz 4, Artikel 5 Absatz 4, Artikel 8 Absatz 2 und 3,
@@ -444,15 +444,13 @@ Art. 26 Gewichtung
 Die BPS gewichtet die geprüften und bereinigten Leistungsstunden, indem sie
 diese mit folgenden Referenzansätzen multipliziert:
 a
-b
-c
-
 A-Leistungen mit dem Referenzansatz
-B-Leistungen mit dem Referenzansatz
+b * B-Leistungen mit dem Referenzansatz
+c
 C-Leistungen mit dem Referenzansatz
 
 1
-0,8
+0,81
 0,54
 
 Art. 27 Bemessung des Unterstützungsbedarfs und Empfehlung
@@ -2640,6 +2638,10 @@ Inkrafttreten
 
 01.01.2025
 
+11.06.2025
+
+01.07.2025
+
 Element
 Art. A2-1 Abs. 1,
 Tabelle, "8" / "Beitrag pro Präsenztag"
@@ -2648,6 +2650,7 @@ Tabelle, "9" / "Beitrag pro Präsenztag"
 Art. A2-1 Abs. 1,
 Tabelle, "10" /
 "Beitrag pro Präsenztag"
+Art. 26 Abs. 1, b
 
 Änderung
 geändert
@@ -2663,6 +2666,10 @@ geändert
 
 24-057
 
+geändert
+
+25-053
+
 860.31
 
 38
@@ -2671,6 +2678,7 @@ geändert
 Element
 Erlass
 Art. 20 Abs. 2
+Art. 26 Abs. 1, b
 Art. 36 Abs. 1
 Art. 44 Abs. 1, a
 Art. 44 Abs. 1, b
@@ -2710,12 +2718,11 @@ Art. 51 Abs. 2, d
 Art. 51 Abs. 2, e
 Art. 52 Abs. 1
 Art. 52 Abs. 2
-Art. 65 Abs. 2
 
 Beschluss
 22.11.2023
 20.11.2024
-20.11.2024
+11.06.2025
 20.11.2024
 20.11.2024
 20.11.2024
@@ -2759,7 +2766,7 @@ Beschluss
 Inkrafttreten
 01.01.2024
 01.01.2025
-01.01.2025
+01.07.2025
 01.01.2025
 01.01.2025
 01.01.2025
@@ -2847,7 +2854,7 @@ geändert
 BAG-Fundstelle
 23-087
 24-057
-24-057
+25-053
 24-057
 24-057
 24-057
@@ -2890,6 +2897,7 @@ BAG-Fundstelle
 
 39
 Element
+Art. 65 Abs. 2
 Art. A1-1 Abs. 1,
 Tabelle, "Beitrag
 pro Monat"
@@ -2933,14 +2941,18 @@ Tag"
 860.31
 Beschluss
 20.11.2024
+20.11.2024
 
 Inkrafttreten
 01.01.2025
+01.01.2025
 
 Änderung
+geändert
 umbenannt
 
 BAG-Fundstelle
+24-057
 24-057
 
 20.11.2024
