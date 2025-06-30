@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "301.100"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2024-07-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/301.100/versions/3629/show_as_json"
+version: "2025-07-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/301.100/versions/3813/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/121"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Gesundheitsgesetz
 
 (GesG)
 
-Vom 20.01.2009 (Stand 01.07.2024)
+Vom 20.01.2009 (Stand 01.07.2025)
 
 Der Grosse Rat des Kantons Aargau,
 
-gestützt auf § 41 der Kantonsverfassung,
+gestützt auf die Art. 35–38 und 55a des Bundesgesetzes über die Krankenversicherung (KVG) vom 18. März 1994[^1], die Verordnung über die Festlegung der Höchstzahlen für Ärztinnen und Ärzte im ambulanten Bereich vom 23. Juni 2021[^2] und § 41 der Kantonsverfassung, \*
 
 beschliesst:
 
@@ -61,7 +61,7 @@ beschliesst:
 
 - a) Krankheiten, Verletzungen, sonstige gesundheitliche Beeinträchtigungen, Störungen der physischen oder psychischen Gesundheit oder Schwangerschaften nach den Erkenntnissen der anerkannten Wissenschaften oder im Rahmen der wissenschaftlichen Forschung feststellt oder behandelt,
 - b) einen Beruf im Gesundheitswesen ausübt, der
-  -  unter das Bundesgesetz über die universitären Medizinalberufe (Medizinalberufegesetz, MedBG) vom 23. Juni 2006[^1] fällt,
+  -  unter das Bundesgesetz über die universitären Medizinalberufe (Medizinalberufegesetz, MedBG) vom 23. Juni 2006[^3] fällt,
   -  in der Krankenversicherungsgesetzgebung zur Gruppe der Leistungserbringer zählt,
 - c) übertragbare, die Allgemeinheit gefährdende Krankheiten feststellt oder behandelt,
 - d) Verrichtungen zur Veränderung der Empfängnis- und Zeugungsfähigkeit tätigt,
@@ -89,7 +89,7 @@ beschliesst:
 
 ###### § 6 Meldepflicht
 
-<sup>1</sup> Personen, die in Anwendung von Art. 5 des bilateralen Abkommens zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit vom 21. Juni 1999[^2] eine nach § 4 bewilligungspflichtige Tätigkeit während höchstens 90 Arbeitstagen pro Kalenderjahr im Kanton Aargau ausüben wollen, melden dies im Voraus der zuständigen Behörde.
+<sup>1</sup> Personen, die in Anwendung von Art. 5 des bilateralen Abkommens zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit vom 21. Juni 1999[^4] eine nach § 4 bewilligungspflichtige Tätigkeit während höchstens 90 Arbeitstagen pro Kalenderjahr im Kanton Aargau ausüben wollen, melden dies im Voraus der zuständigen Behörde.
 
 <sup>2</sup> Sie legen der Meldung bei:
 
@@ -292,7 +292,7 @@ beschliesst:
 - c) die gesamtverantwortliche Leitungsperson über eine Berufsausübungsbewilligung gemäss § 4 verfügt, die das Leistungsangebot des Betriebs fachlich abdeckt, sowie bei der Entscheidung von Fachfragen unabhängig ist und
 - d) bei Abwesenheit der gesamtverantwortlichen Leitungsperson die Stellvertretung durch fachlich qualifizierte Personen sichergestellt ist.
 
-<sup>2</sup> In Einrichtungen gemäss Art. 35 Abs. 2 lit. n des Bundesgesetzes über die Krankenversicherung (KVG) vom 18. März 1994[^3] muss jede fachlich selbstständige Person über eine Berufsausübungsbewilligung gemäss § 4 verfügen.
+<sup>2</sup> In Einrichtungen gemäss Art. 35 Abs. 2 lit. n des Bundesgesetzes über die Krankenversicherung (KVG) vom 18. März 1994[^5] muss jede fachlich selbstständige Person über eine Berufsausübungsbewilligung gemäss § 4 verfügen.
 
 <sup>3</sup> Der Regierungsrat regelt die für die einzelnen Bewilligungen erforderlichen Voraussetzungen näher und regelt Ausnahmen von Absatz 1 lit. c.
 
@@ -305,6 +305,30 @@ beschliesst:
 <sup>2</sup> Der Regierungsrat regelt die für die einzelnen Bewilligungen erforderlichen Voraussetzungen und erlässt Ausführungsbestimmungen.
 
 <sup>3</sup> Die §§ 9–12 und 26 gelten sinngemäss.
+
+# 4<sup>bis</sup>. Zulassung zur Abrechnung zulasten der obligatorischen Krankenpflegeversicherung \*
+
+###### § 27a \* Zulassungsverfahren
+
+<sup>1</sup> Wer als Leistungserbringerin oder -erbringer im ambulanten Bereich zulasten der obligatorischen Krankenpflegeversicherung (OKP) tätig sein will, bedarf einer Zulassung des zuständigen Departements und untersteht dessen Aufsicht.
+
+<sup>2</sup> Die Voraussetzungen für die Erteilung der Zulassung richten sich nach Bundesrecht.
+
+<sup>3</sup> Die Zulassung kann mit Einschränkungen fachlicher, zeitlicher und räumlicher Art oder mit Auflagen oder Bedingungen verbunden werden, soweit dies für die Sicherung einer qualitativ hochstehenden, wirtschaftlichen und zweckmässigen Leistungserbringung erforderlich ist.
+
+<sup>4</sup> Ungenutzte Zulassungen verfallen zwölf Monate nach Erteilung. Das zuständige Departement entscheidet in begründeten Einzelfällen über Ausnahmen.
+
+<sup>5</sup> Der Regierungsrat regelt durch Verordnung die Einzelheiten der Zulassung und des Zulassungsverfahrens sowie die Meldepflichten der Inhaberinnen und Inhaber einer Zulassung. Er kann besondere Bestimmungen für Praxisübernahmen erlassen.
+
+###### § 27b \* Höchstzahlen bei der Zulassung von Ärztinnen und Ärzten
+
+<sup>1</sup> Der Regierungsrat legt in einem oder mehreren medizinischen Fachgebieten eine Höchstzahl an Ärztinnen und Ärzten, die im ambulanten Bereich zulasten der OKP Leistungen erbringen, für den gesamten Kanton, für eine oder für mehrere Regionen durch Verordnung fest.
+
+<sup>2</sup> Regionen können aus mehreren Gemeinden, einem Bezirk oder mehreren Bezirken bestehen.
+
+<sup>3</sup> Ist aufgrund der Versorgungssituation davon auszugehen, dass in einem Fachgebiet eine bedarfsgerechte und wirtschaftliche Versorgung nicht gewährleistet ist, kann er nachträglich die Höchstzahl für dieses Fachgebiet anpassen oder aufheben.
+
+<sup>4</sup> Er kann bei Vorliegen der Voraussetzungen gemäss Art. 55a Abs. 6 KVG anordnen, dass keine Ärztin und kein Arzt im betroffenen Fachgebiet eine Tätigkeit zulasten der OKP neu aufnehmen kann.
 
 # 5. Rechte und Pflichten der Patientinnen und Patienten
 
@@ -336,7 +360,7 @@ beschliesst:
 
 <sup>1</sup> Ausnahmsweise kann in Spitälern die Bewegungsfreiheit von Patientinnen und Patienten eingeschränkt werden, wenn dies zur Abwendung einer ernsthaften Gefahr für das Leben oder die körperliche Integrität der betroffenen Person oder Dritter oder zur Beseitigung einer schwerwiegenden Störung des Gemeinschaftslebens erforderlich ist. \*
 
-<sup>2</sup> Für die Zuständigkeit und das Vorgehen bei Anordnung dieser Massnahme, ihre Protokollierung und die Information gelten die Bestimmungen über die Einschränkung der Bewegungsfreiheit in Wohn- oder Pflegeeinrichtungen (Art. 383–384 des Schweizerischen Zivilgesetzbuchs [ZGB] vom 10. Dezember 1907[^4], § 62 Abs. 1 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch [EG ZGB] vom 27. Juni 2017[^5]) sinngemäss. § 62 Abs. 2 EG ZGB gilt auch für Spitäler. \*
+<sup>2</sup> Für die Zuständigkeit und das Vorgehen bei Anordnung dieser Massnahme, ihre Protokollierung und die Information gelten die Bestimmungen über die Einschränkung der Bewegungsfreiheit in Wohn- oder Pflegeeinrichtungen (Art. 383–384 des Schweizerischen Zivilgesetzbuchs [ZGB] vom 10. Dezember 1907[^6], § 62 Abs. 1 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch [EG ZGB] vom 27. Juni 2017[^7]) sinngemäss. § 62 Abs. 2 EG ZGB gilt auch für Spitäler. \*
 
 <sup>3</sup> Die betroffene oder eine ihr nahe stehende Person kann gegen eine Massnahme zur Einschränkung der Bewegungsfreiheit jederzeit schriftlich die Kindes- und Erwachsenenschutzbehörde am Sitz der Einrichtung anrufen. Art. 385 Abs. 2 und 3 ZGB sind sinngemäss anwendbar. \*
 
@@ -399,7 +423,7 @@ beschliesst:
 
 ###### § 36a \* Verwendung des Alkoholzehntels
 
-<sup>1</sup> Der vom Bund erhaltene Anteil am Reinertrag aus der Besteuerung der gebrannten Wasser (Alkoholzehntel) gemäss Art. 131 Abs. 3 der Bundesverfassung und gemäss Art. 45 Abs. 2 des Bundesgesetzes über die gebrannten Wasser (Alkoholgesetz, AlkG) vom 21. Juni 1932[^6], wird zur Bekämpfung der Ursachen und Wirkungen von Suchtproblemen verwendet.
+<sup>1</sup> Der vom Bund erhaltene Anteil am Reinertrag aus der Besteuerung der gebrannten Wasser (Alkoholzehntel) gemäss Art. 131 Abs. 3 der Bundesverfassung und gemäss Art. 45 Abs. 2 des Bundesgesetzes über die gebrannten Wasser (Alkoholgesetz, AlkG) vom 21. Juni 1932[^8], wird zur Bekämpfung der Ursachen und Wirkungen von Suchtproblemen verwendet.
 
 <sup>2</sup> Das zuständige Departement entscheidet über die Verwendung der Mittel des Alkoholzehntels.
 
@@ -411,7 +435,7 @@ beschliesst:
 
 <sup>2</sup> Der Verkauf von Tabakwaren durch Automaten ist zulässig, wenn deren Betreiber durch geeignete Massnahmen den Verkauf an Kinder und Jugendliche unter 16 Jahren verunmöglichen.
 
-<sup>3</sup> Die Gemeinden können zur Kontrolle der Einhaltung der Abgabevorschriften gemäss Absatz 1 und 2 beziehungsweise § 1 Abs. 2 lit. a und b des Gesetzes über das Gastgewerbe und den Kleinhandel mit alkoholhaltigen Getränken (Gastgewerbegesetz, GGG) vom 25. November 1997[^7] Testkäufe durch Minderjährige vornehmen. Sie können den Vollzug mittels Leistungsvereinbarung Dritten übertragen. Der Regierungsrat legt zur Sicherstellung eines einheitlichen Vollzugs Rahmenbedingungen für die Durchführung der Testkäufe fest.
+<sup>3</sup> Die Gemeinden können zur Kontrolle der Einhaltung der Abgabevorschriften gemäss Absatz 1 und 2 beziehungsweise § 1 Abs. 2 lit. a und b des Gesetzes über das Gastgewerbe und den Kleinhandel mit alkoholhaltigen Getränken (Gastgewerbegesetz, GGG) vom 25. November 1997[^9] Testkäufe durch Minderjährige vornehmen. Sie können den Vollzug mittels Leistungsvereinbarung Dritten übertragen. Der Regierungsrat legt zur Sicherstellung eines einheitlichen Vollzugs Rahmenbedingungen für die Durchführung der Testkäufe fest.
 
 <sup>4</sup> Die Abgabe von Tabakwaren und alkoholischen Getränken an Kinder und Jugendliche unter 16 Jahren oder von Spirituosen an Kinder und Jugendliche unter 18 Jahren ist verboten. Davon ausgenommen ist die Abgabe durch die Eltern. Vorbehalten bleiben die Bestimmungen des Gastgewerbegesetzes.
 
@@ -466,7 +490,7 @@ beschliesst:
 
 <sup>2<sup>bis</sup></sup> Der Kanton fördert psychiatrische gemeindenahe personenzentrierte Angebote. Er kann namentlich mit Leistungserbringenden entsprechender Angebote Leistungsverträge abschliessen. \*
 
-<sup>2<sup>ter</sup></sup> Für die Leistung eines kantonalen Finanzierungsbeitrags gelten die Voraussetzungen gemäss § 17a Abs. 2 Spitalgesetz (SpiG) vom 25. Februar 2003[^8]. \*
+<sup>2<sup>ter</sup></sup> Für die Leistung eines kantonalen Finanzierungsbeitrags gelten die Voraussetzungen gemäss § 17a Abs. 2 Spitalgesetz (SpiG) vom 25. Februar 2003[^10]. \*
 
 <sup>3</sup> Der Regierungsrat regelt die Einzelheiten.
 
@@ -541,7 +565,7 @@ beschliesst:
 
 ###### § 40f \* Spezialfinanzierung Ausbildungsverpflichtung
 
-<sup>1</sup> Es wird eine Spezialfinanzierung gemäss § 37 des Gesetzes über die wirkungsorientierte Steuerung von Aufgaben und Finanzen (GAF) vom 5. Juni 2012[^9] mit der Bezeichnung Ausbildungsverpflichtung geführt.
+<sup>1</sup> Es wird eine Spezialfinanzierung gemäss § 37 des Gesetzes über die wirkungsorientierte Steuerung von Aufgaben und Finanzen (GAF) vom 5. Juni 2012[^11] mit der Bezeichnung Ausbildungsverpflichtung geführt.
 
 <sup>2</sup> Erträge der Spezialfinanzierung Ausbildungsverpflichtung sind die geleisteten Ersatzabgaben (Malus) gemäss § 40d Abs. 1.
 
@@ -560,7 +584,7 @@ beschliesst:
 
 ###### § 40h \* Rechtsmittel
 
-<sup>1</sup> Gegen Entscheide der zuständigen kantonalen Behörde gemäss den §§ 40b–g kann innert 30 Tagen seit Zustellung Einsprache erhoben werden. Die allgemeinen Bestimmungen zum Beschwerdeverfahren gemäss §§ 41 ff. des Gesetzes über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007[^10] sind sinngemäss anwendbar, ausgenommen die §§ 45 und 48 Abs. 1 Satz 2 VRPG.
+<sup>1</sup> Gegen Entscheide der zuständigen kantonalen Behörde gemäss den §§ 40b–g kann innert 30 Tagen seit Zustellung Einsprache erhoben werden. Die allgemeinen Bestimmungen zum Beschwerdeverfahren gemäss §§ 41 ff. des Gesetzes über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007[^12] sind sinngemäss anwendbar, ausgenommen die §§ 45 und 48 Abs. 1 Satz 2 VRPG.
 
 <sup>2</sup> Einspracheentscheide können mit Beschwerde ans Verwaltungsgericht angefochten werden.
 
@@ -767,7 +791,7 @@ Schmid
 
 *Ablauf der Referendumsfrist: 6. Juli 2009*
 
-*Inkrafttreten: 1. Januar 2010*[^11]
+*Inkrafttreten: 1. Januar 2010*[^13]
 
 2009 S. 194
 
@@ -813,14 +837,22 @@ Schmid
 | 19.09.2023 | 01.07.2024 | § 10 Abs. 5 | aufgehoben | 2024/04-01 |
 | 19.09.2023 | 01.07.2024 | § 50 | aufgehoben | 2024/04-01 |
 | 19.09.2023 | 01.07.2024 | § 54 Abs. 1, lit. b) | geändert | 2024/04-01 |
+| 14.01.2025 | 01.07.2025 | Ingress | geändert | 2025/04-06 |
+| 14.01.2025 | 01.07.2025 | Titel 4<sup>bis</sup>. | eingefügt | 2025/04-06 |
+| 14.01.2025 | 01.07.2025 | § 27a | eingefügt | 2025/04-06 |
+| 14.01.2025 | 01.07.2025 | § 27b | eingefügt | 2025/04-06 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 20.01.2009 | 01.01.2010 | Erstfassung | 2009 S. 194 |
+| Ingress | 14.01.2025 | 01.07.2025 | geändert | 2025/04-06 |
 | § 10 Abs. 5 | 19.09.2023 | 01.07.2024 | aufgehoben | 2024/04-01 |
 | § 21 Abs. 2, lit. c) | 06.12.2011 | 01.01.2013 | geändert | 2012/6-03 |
+| Titel 4<sup>bis</sup>. | 14.01.2025 | 01.07.2025 | eingefügt | 2025/04-06 |
+| § 27a | 14.01.2025 | 01.07.2025 | eingefügt | 2025/04-06 |
+| § 27b | 14.01.2025 | 01.07.2025 | eingefügt | 2025/04-06 |
 | § 28a | 23.06.2015 | 01.01.2016 | eingefügt | 2015/6-05 |
 | § 29 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/6-03 |
 | § 29 Abs. 2 | 06.12.2011 | 01.01.2013 | geändert | 2012/6-03 |
@@ -857,14 +889,16 @@ Schmid
 | § 56b | 23.06.2015 | 01.01.2016 | eingefügt | 2015/6-06 |
 | § 56a | 23.06.2015 | 01.01.2016 | eingefügt | 2015/6-04 |
 
-[^1]: SR 811.11
-[^2]: SR 0.142.112.681
-[^3]: SR 832.10
-[^4]: SR 210
-[^5]: SAR 210.300
-[^6]: SR 680
-[^7]: SAR 970.100
-[^8]: SAR 331.200
-[^9]: SAR 612.300
-[^10]: SAR 271.200
-[^11]: RRB vom 11. November 2009
+[^1]: SR 832.10
+[^2]: SR 832.107
+[^3]: SR 811.11
+[^4]: SR 0.142.112.681
+[^5]: SR 832.10
+[^6]: SR 210
+[^7]: SAR 210.300
+[^8]: SR 680
+[^9]: SAR 970.100
+[^10]: SAR 331.200
+[^11]: SAR 612.300
+[^12]: SAR 271.200
+[^13]: RRB vom 11. November 2009
