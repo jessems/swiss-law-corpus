@@ -3,242 +3,197 @@ jurisdiction: "ZH"
 number: "414.251"
 title: "Hochschulordnung der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2008-04-01"
-source: "https://www.lexfind.ch/tolv/132170/de"
+version: "2025-07-01"
+source: "https://zh.odat.ch/cc/414.251-129.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23541"
-format: "pdf"
+format: "odat"
+license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Hochschulordnung der ZHAW
+Hochschulordnung der Zürcher Hochschule für Angewandte Wissenschaften
 
-414.251
+(vom 23. Januar 2025)[^1]
 
-Hochschulordnung
-der Zürcher Hochschule
-für Angewandte Wissenschaften
-(vom 25. Januar 2008)1
 Die Hochschulleitung,
-gestützt auf § 24 Abs. 2 lit. b des Fachhochschulgesetzes vom 2. April
-20072,
+
+gestützt auf § 24 Abs. 2 lit. b des Fachhochschulgesetzes vom 2. April 2007[^2],
+
 beschliesst:
 
-1. Teil: Grundlagen
-§ 1. Die Hochschulordnung gilt für die Zürcher Hochschule für Geltungsbereich
-Angewandte Wissenschaften (ZHAW).
-§ 2. Im Rahmen der Vorgaben der Hochschulleitung und der Freiheit von
-Departementsleitungen gilt die Forschungs- und Lehrfreiheit. Diese ist Lehre und
-gegenüber den Organen der ZHAW sowie gegenüber Dritten gewähr- Forschung
-leistet.
-§ 3. Alle Hochschulangehörigen und Teilnehmenden an Weiter- Ethische
-bildungsprogrammen und weiteren Veranstaltungen nehmen ihre ethi- Verantwortung
-sche Verantwortung wahr.
-§ 4. Die Hochschulleitung verpflichtet sich zur Sicherstellung der Qualität
-Qualität und unterstützt deren fortwährende Verbesserung. Zu diesem
-Zweck verfügt sie unter anderem über ein Qualitätsmanagementsystem.
-§ 5. Allfällige Gewinne aus der Verwertung von Rechten an Im- Immaterialgüter
-materialgütern werden nach Abzug der angemessenen Gewinnbeteiligung der Erfinderin oder des Erfinders sowie der Urheberin oder des
-Urhebers dem zuständigen Departement zugewiesen.
+# A. Grundlagen
 
-2. Teil: Leistungsauftrag
-§ 6. 1 In der Lehre bietet die ZHAW wissenschaftlich fundierte, Lehre
-praxisorientierte Bachelor- und konsekutive Masterstudiengänge an.
+###### § 1 Geltungsbereich und Zweck
 
-1. 4. 08 - 60
+<sup>1</sup> Die Hochschulordnung gilt für die Zürcher Hochschule für Angewandte Wissenschaften (ZHAW).
 
-1
+<sup>2</sup> Sie regelt die Grundsätze der Organisation, der Aufgaben und der Zuständigkeiten innerhalb der Hochschule.
 
-414.251
+###### § 2 Praxisbezug
 
-Hochschulordnung der ZHAW
+<sup>1</sup> Lehre, Weiterbildung, Forschung und Dienstleistungen sind praxisbezogen und anwendungsorientiert.
 
-2 Die Hochschulleitung beschliesst auf Gesuch der Departementsleitungen die Antragstellung auf Schaffung oder Aufhebung von Studiengängen beim Fachhochschulrat.
+<sup>2</sup> Die Forschung bildet eine unabdingbare Grundlage für die weiteren Leistungsbereiche der ZHAW. Sie generiert neues Wissen und entfaltet ihre Wirkung in der Gesellschaft.
 
-Weiterbildung
+###### § 3 Qualität
 
-§ 7. Die Hochschule sorgt für ein breites, bedarfsgerechtes Angebot an Weiterbildungsveranstaltungen. In diesen werden wissenschaftliche Kenntnisse und Fähigkeiten praxisnah vermittelt und vertieft.
+<sup>1</sup> Die ZHAW pflegt ein System der Qualitätssicherung und -entwicklung. Es umfasst die Bereiche Leistungen, Ressourcen und Governance.
 
-Anwendungsorientierte
-Forschung und
-Entwicklung,
-Dienstleistungen
+<sup>2</sup> Die Mitarbeitenden der ZHAW sind angehalten, ihre Arbeit fortlaufend zu reflektieren, zu überprüfen und zu verbessern.
 
-§ 8. Die ZHAW erbringt anwendungsorientierte Forschung und
-Entwicklung sowie Dienstleistungen. Diese sind darauf ausgerichtet,
-den Wissens- und Technologietransfer in Praxis und Lehre zu unterstützen und zu fördern.
+###### § 4 Wissenschaftliche Integrität
 
-Kooperationen
+<sup>1</sup> Die Hochschulleitung sorgt für die Einhaltung wissenschaftlicher Integrität.
 
-§ 9. 1 Die ZHAW fördert Kontakte und Zusammenarbeit mit
-anderen Hochschulen und Institutionen auf nationaler und internationaler Ebene.
-2 Für den Abschluss von Verträgen mit Partnerhochschulen und
-entsprechenden in- und ausländischen Institutionen aus Wissenschaft,
-Bildung, Wirtschaft und Gesellschaft, welche mehrere Departemente
-betreffen, ist die Rektorin oder der Rektor zuständig.
-3 Für den Abschluss von Verträgen mit Partnerhochschulen und
-entsprechenden in- und ausländischen Institutionen aus Bildung, Wirtschaft und Gesellschaft, die ein einzelnes Departement betreffen, ist
-das beteiligte Departement zuständig.
+<sup>2</sup> Die Mitarbeitenden, Studierenden und Weiterbildungsteilnehmenden der ZHAW handeln nach den Regeln guter wissenschaftlicher Praxis.
 
-Kommunikation
+###### § 5 Besondere Leistungen
 
-§ 10. Die Rektorin oder der Rektor ist verantwortlich für die
-Kommunikation auf Stufe Hochschule. Für die fachbereichsorientierte
-Kommunikation und die Marketingkommunikation liegt die Verantwortung bei den einzelnen Departementen. Die Grundsätze der Kommunikation sind in einem Kommunikationskonzept festgelegt.
+Die ZHAW kann zugunsten der Öffentlichkeit besondere wissenschaftliche und kulturelle Leistungen erbringen, insbesondere im Bereich der offenen Wissenschaft.
 
-3. Teil: Angehörige der Hochschule
-Dozierende und
-Lehrbeauftragte
+###### § 6 Kommunikation
 
-§ 11. Dozierende und Lehrbeauftragte sind, im Rahmen der von
-der Hochschulleitung erlassenen Regelungen und des Qualitätsmanagements, verantwortlich für die Qualität in Lehre, Weiterbildung, anwendungsorientierter Forschung und Entwicklung sowie Dienstleistungen.
+<sup>1</sup> Die ZHAW pflegt die Kommunikation nach innen und aussen.
 
-Mittelbau
+<sup>2</sup> Die Rektorin oder der Rektor ist verantwortlich für die Kommunikation der ZHAW. Sie oder er legt ein Kommunikationskonzept fest, in dem insbesondere die Aufgaben, Kompetenzen und Verantwortlichkeiten der Departemente geregelt werden.
 
-§ 12. Angehörige des Mittelbaus sind wissenschaftliche Mitarbeitende, wissenschaftliche Mitarbeitende mit besonderen Aufgaben und
-wissenschaftliche Assistierende. Sie werden für die Forschung und
-Entwicklung sowie für Dienstleistungen, administrative Aufgaben und
-für die Lehre eingesetzt.
+###### § 7 Nachhaltigkeit
 
-2
+Die ZHAW nimmt ihre soziale, ökologische und ökonomische Verantwortung wahr und setzt sich für eine nachhaltige Entwicklung ein.
 
-Hochschulordnung der ZHAW
+###### § 8 Hochschulversammlung
 
-414.251
+<sup>1</sup> Die Hochschulversammlung erlässt eine Geschäftsordnung, die von der Hochschulleitung genehmigt wird.
 
-§ 13. Das administrative und technische Personal unterstützt den Personal in
-Technik und
-Lehr- und Hochschulbetrieb durch seine Dienstleistungen.
+<sup>2</sup> Die Geschäftsordnung berücksichtigt folgende vom Fachhochschulrat festgelegten Eckwerte:
 
-Administration
+- a. Die Hochschulversammlung besteht aus 40–50 Mitgliedern.
+- b. Die Personalkategorien sowie die Departemente, Finanzen & Services und das Rektorat sind gleichwertig entsprechend ihrer Grösse vertreten.
+- c. Das Präsidium der Hochschulversammlung kann von einer oder zwei Personen wahrgenommen werden, wobei bei einem Co-Präsidium festzulegen ist, wer die Hochschulversammlung gegen aussen vertritt.
+- d. In das Präsidium können ausschliesslich Mitglieder der Hochschulversammlung gewählt werden, die mit einem Beschäftigungsgrad von mindestens 50% an der ZHAW angestellt sind.
 
-§ 14. 1 Das Auswahl- und Anstellungsverfahren aller Personal- Anstellung
-kategorien wird durch die Hochschulleitung geregelt. Sie kann diese und Führung
-Aufgabe ganz oder teilweise an die Departemente delegieren. Vor- des Personals
-behalten bleiben die Befugnisse des Fachhochschulrates.
-2 Die Hochschulleitung erlässt Grundsätze zur Personalführung.
-3 Die Aufgaben, Verantwortungen und Pflichten des Personals werden in Rahmenpflichtenheften und Stellenbeschreibungen festgelegt.
+<sup>3</sup> Die Rektorin oder der Rektor pflegt eine konstruktive Zusammenarbeit mit der Hochschulversammlung.
 
-4. Teil: Studierende
-§ 15. 1 Studierende an der ZHAW sind immatrikulierte Teilneh- Studierende
-mende von Bachelorstudiengängen, konsekutiven Masterstudiengängen und Master of Advanced Studies (MAS).
-2 Auf Gesuch hin stehen Lehrveranstaltungen auch externen Auditorinnen und Auditoren offen.
-§ 16. Einzelheiten zum Studium sind in der Rahmenprüfungsord- Regelung des
-Studiums
-nung sowie in den Studienordnungen geregelt.
-§ 17. 1 Bei Verstössen von Studierenden und Kursteilnehmenden Disziplinargegen die für die Hochschule geltenden Bestimmungen oder bei ande- massnahmen
-ren Verstössen gegen die Disziplin können folgende Disziplinarmassnahmen ergriffen werden:
-a. schriftlicher Verweis durch die Departementsleitung,
-b. Androhung des Ausschlusses von einzelnen Lehrveranstaltungen,
-von Prüfungen oder vom Studium durch die Departementsleitung,
-c. Ausschluss von einzelnen Lehrveranstaltungen, von Prüfungen oder
-vom Studium durch die Hochschulleitung.
-2 Vor der Anordnung der Disziplinarmassnahmen hat die oder der
-Studierende bzw. die Kursteilnehmerin oder der Kursteilnehmer das
-Recht, angehört zu werden.
-3 Für Disziplinarmassnahmen gegenüber den übrigen Angehörigen
-der ZHAW gilt das kantonale Personalrecht.
+###### § 9 Vorschlags- und Beschwerderecht
 
-1. 4. 08 - 60
+<sup>1</sup> Die Mitarbeitenden und Studierenden der ZHAW haben das Recht, bei der vorgesetzten Stelle oder der Rektorin oder dem Rektor schriftlich Vorschläge oder Beschwerden anzubringen. Sie haben Anspruch auf eine Antwort.
 
-3
+<sup>2</sup> Das Beschwerderecht gilt nur, soweit kein ordentliches Rechtsmittel besteht.
 
-414.251
+# B. Gliederungseinheiten
 
-Hochschulordnung der ZHAW
+###### § 10 Gliederung der Hochschule
 
-5. Teil: Organisation
-a.
-b.
-c.
-d.
-e.
-f.
-g.
-h.
-i.
-j.
+Die ZHAW gliedert sich in
 
-§ 18. Die ZHAW gliedert sich in
-Rektorat,
-Finanzen & Services,
-Departement Architektur und Bauwesen,
-Departement Gesundheit,
-Departement Life Sciences und Facility Management,
-Departement Angewandte Linguistik,
-Departement Angewandte Psychologie,
-Departement Soziale Arbeit,
-Departement Technik und Informatik,
-Departement Wirtschaft, Management und Recht.
+- a. Rektorat,
+- b. Finanzen & Services,
+- c. Departemente.
 
-a.
-b.
-c.
-d.
+###### § 11 Departemente – a. allgemein
 
-§ 19. Die Organe der ZHAW sind
-die Rektorin oder der Rektor,
-die Hochschulleitung,
-die Departementsleiterin oder der Departementsleiter,
-die Hochschulversammlung.
+Departemente sind Organisationseinheiten auf der höchsten Gliederungsstufe, die in einem oder mehreren Fachgebieten für die Wahrnehmung des Auftrags der ZHAW in Lehre, Weiterbildung, anwendungsorientierter Forschung und Entwicklung sowie im Dienstleistungsbereich verantwortlich sind.
 
-Gliederung
+###### § 12 b. Bezeichnung
 
-Organe
+Die Departemente werden folgendermassen bezeichnet:
 
-Hochschulleitung
+- a. Departement Angewandte Linguistik,
+- b. Departement Angewandte Psychologie,
+- c. Departement Architektur, Gestaltung und Bauingenieurwesen,
+- d. Departement Gesundheit,
+- e. Departement Life Sciences und Facility Management,
+- f. Departement Soziale Arbeit,
+- g. School of Engineering,
+- h. School of Management and Law.
 
-§ 20. Die Hochschulleitung erlässt:
-a. die Geschäftsordnung,
-b. Ausführungsbestimmungen zu Lehre, Weiterbildung, Forschung und
-Entwicklung sowie zu Dienstleistungen,
-c. die Hausordnung.
+###### § 13 c. Struktur und Aufgaben
 
-Hochschulversammlung
+Die Departemente
 
-§ 21. 1 Die Hochschulversammlung besteht aus Delegierten, welche sich zur Hälfte aus Dozierenden und Lehrbeauftragten und zu je
-einem Viertel aus dem übrigen Hochschulpersonal und den Studierenden zusammensetzen.
-2 Der Vorsitz steht einer Vertreterin oder einem Vertreter der Dozierenden und Lehrbeauftragten zu. Im Übrigen konstituiert sich die
-Hochschulversammlung selbst.
-3 Die Hochschulversammlung und die Hochschulleitung arbeiten
-konstruktiv zusammen. Die Rektorin oder der Rektor orientiert die
-Hochschulversammlung regelmässig über wichtige Ereignisse und
-Entwicklungen.
-4 Die Hochschulversammlung erlässt eine Geschäftsordnung, die
-von der Hochschulleitung zu genehmigen ist.
+- a. verfügen über eine auf die Hochschulstrategie abgestimmte Departementsstrategie,
+- b. sind für die Einhaltung der von der Rektorin oder dem Rektor definierten Budgetvorgaben sowie für die Qualität in Lehre, Weiterbildung, angewandter Forschung und Entwicklung sowie im Dienstleistungsbereich verantwortlich,
+- c. erstellen ein Umsetzungskonzept zu ihrer Qualitätsarbeit,
+- d. erlassen eigene Geschäftsordnungen, die von der Rektorin oder dem Rektor genehmigt werden.
 
-4
+###### § 14 d. Departementsdirektorin oder -direktor
 
-Hochschulordnung der ZHAW
+<sup>1</sup> Die Direktorinnen und Direktoren führen ihr Departement und vertreten es nach aussen.
 
-414.251
+<sup>2</sup> Die Hochschulleitung erlässt ausführende Bestimmungen.
 
-§ 22. 1 Die Angehörigen der ZHAW haben das Recht, bei der Vorschlags- und
-vorgesetzten Stelle oder der Rektorin oder dem Rektor schriftlich Beschwerderecht
-Vorschläge anzubringen. Sie haben Anspruch auf eine Antwort.
-2 Die Angehörigen der ZHAW haben das Recht, bei der oder dem
-Vorgesetzten oder bei der nächsthöheren Instanz schriftlich oder
-mündlich Beschwerde anzubringen.
-3 Das Beschwerderecht gilt nur, soweit kein ordentliches Rechtsmittel besteht.
-§ 23. 1 Gegen Personalentscheide kann bei der Rekurskommis- Rekurswesen
-sion der Zürcher Hochschulen rekurriert werden.
-2 Gegen Entscheide, die Studierende betreffen und an deren
-Änderung oder Aufhebung sie ein schutzwürdiges Interesse haben,
-kann bei der Rekurskommission der Zürcher Hochschulen rekurriert
-werden. Nicht selbstständig anfechtbar sind Leistungsausweise, welche
-als Erfahrungsnoten dienen. Die Einzelheiten werden in der Rahmenprüfungsordnung geregelt.
-§ 24. Veranstaltungen auf dem gesamten Areal der ZHAW, die Veranstaltungen
-nicht im Zusammenhang mit dem Leistungsauftrag Lehre, Weiterbildung, Forschung und Dienstleistung stehen, sind bewilligungspflichtig.
-Die Hausordnung regelt die Einzelheiten.
+###### § 15 e. Departementsleitung
 
-6. Teil: Schlussbestimmung
-§ 25. Diese Hochschulordnung tritt nach der Genehmigung Inkrafttreten
-durch den Fachhochschulrat am 1. April 2008 in Kraft.
+<sup>1</sup> Die Departementsleitung ist das oberste Gremium und besteht aus der Direktorin oder dem Direktor sowie weiteren Führungspersonen im Departement.
 
-1
-2
+<sup>2</sup> Aufgaben, Kompetenzen und Verantwortlichkeiten regeln die Geschäftsordnungen der Departemente.
 
-OS 63, 73. Vom Fachhochschulrat genehmigt am 26. Februar 2008.
-LS 414.10.
+###### § 16 f. Mitwirkung im Departement
 
-1. 4. 08 - 60
+Die Departemente verfügen über Mitwirkungsorgane für ihre Mitarbeitenden und Studierenden.
 
-5
+###### § 17 Abteilungen
+
+Die Departemente können als höchste Gliederungseinheiten Abteilungen schaffen. Sie dienen insbesondere als übergeordnete Einheiten für mehrere Institute.
+
+###### § 18 Institute – a. allgemein
+
+Institute sind Organisationseinheiten, die in einem oder mehreren thematischen Schwerpunkten in der Regel in den vier Leistungsbereichen tätig sind. Sie können in weitere Untereinheiten gegliedert werden.
+
+###### § 19 b. Gründung und Auflösung
+
+Die Rektorin oder der Rektor stellt auf Antrag der Departementsdirektorin oder des Departementsdirektors dem Fachhochschulrat Antrag auf Genehmigung der Gründung und Auflösung eines Instituts.
+
+###### § 20 c. Voraussetzungen
+
+<sup>1</sup> Institute verfügen über
+
+- a. eine eigene Strategie, eingebettet in die Hochschul- und Departementsstrategie, die alle vier Jahre aktualisiert wird,
+- b. einen jährlichen Drittmittelumsatz von mindestens Fr. 500 000 für die Institute der Departemente Angewandte Linguistik, Angewandte Psychologie, Architektur, Gestaltung und Bauingenieurwesen, Gesundheit und Soziale Arbeit,
+- c. einen jährlichen Drittmittelumsatz von mindestens Fr. 1 000 000 für die Institute der Departemente Life Sciences und Facility Management, School of Engineering und School of Management and Law,
+- d. eine Mindestgrösse von 1000 Stellenprozenten,
+- e. mindestens eine Professur.
+
+<sup>2</sup> Tiefere Schwellenwerte beim Drittmittelumsatz sowie bei den Stellenprozenten sind zu begründen.
+
+###### § 21 d. Berichterstattung
+
+<sup>1</sup> Die unter § 20 Abs. 1 genannten Indikatoren fliessen in ein jährliches Reporting zuhanden des Fachhochschulrates ein.
+
+<sup>2</sup> Für Institute, die einzelne Indikatoren nicht einhalten, legt die Departementsdirektorin oder der Departementsdirektor der Rektorin oder dem Rektor Rechenschaft ab.
+
+<sup>3</sup> Die Leiterin oder der Leiter des Instituts nimmt im Rahmen der Aktualisierung der Institutsstrategien zusammen mit der vorgesetzten Stelle eine Beurteilung der Ausrichtung und Abstimmung der Professuren vor.
+
+###### § 22 Ressorts
+
+<sup>1</sup> Ressorts sind Organisationseinheiten, die ZHAW-weit für die Rahmenbedingungen von Leistungsbereichen oder strategisch wichtigen Themen verantwortlich sind.
+
+<sup>2</sup> Ressorts werden von einem Mitglied der Hochschulleitung geleitet.
+
+<sup>3</sup> Die Hochschulleitung entscheidet über die Schaffung und Aufhebung von Ressorts und regelt die Aufgaben, Kompetenzen und Verantwortlichkeiten in einem Grundauftrag.
+
+###### § 23 Kommissionen
+
+<sup>1</sup> ZHAW-weite Kommissionen sind in der Regel beratend tätig.
+
+<sup>2</sup> Die Hochschulleitung entscheidet über die Schaffung und Aufhebung von ZHAW-weiten Kommissionen und kann Aufgaben, Kompetenzen und Verantwortlichkeiten an ZHAW-weite Kommissionen delegieren.
+
+###### § 24 Weitere Organisationseinheiten
+
+<sup>1</sup> Die ZHAW kann weitere ZHAW-weite Organisationseinheiten zur Wahrnehmung aktueller Aufgaben schaffen.
+
+<sup>2</sup> Die Hochschulleitung entscheidet über die Schaffung und Aufhebung, Aufgaben, Kompetenzen und Verantwortlichkeiten dieser Organisationeinheiten.
+
+# C. Schlussbestimmungen
+
+###### § 25 Inkrafttreten
+
+Diese Hochschulordnung tritt nach der Genehmigung durch den Fachhochschulrat am 1. Juli 2025 in Kraft.
+
+###### § 26 Aufhebung bisherigen Rechts
+
+<sup>1</sup> Die Hochschulordnung der Zürcher Hochschule für Angewandte Wissenschaften vom 25. Januar 2008 wird auf den Zeitpunkt des Inkrafttretens gemäss § 25 aufgehoben.
+
+<sup>2</sup> Das Institutsreglement ZHAW vom 23. August 2012 wird auf den Zeitpunkt des Inkrafttretens gemäss § 25 aufgehoben.
+
+[^1]: OS 80, 137; Begründung siehe ABl 2025-05-09. Vom Fachhochschulrat genehmigt am 15. April 2025.
+[^2]: LS 414.10.
