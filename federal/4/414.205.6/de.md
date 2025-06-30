@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/336"
 title: "Verordnung vom 23. März 2018 des Schweizerischen Akkreditierungsrats über die Gebühren für die Akkreditierungsverfahren und für Leistungen im Auftrag Dritter (Gebührenverordnung SAR, GebV-SAR)"
 short: "GebV-SAR"
 lang: "de"
-version: "2020-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/336/20200901/de/xml/fedlex-data-admin-ch-eli-cc-2018-336-20200901-de-xml-6.xml"
+version: "2025-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/336/20250701/de/xml/fedlex-data-admin-ch-eli-cc-2018-336-20250701-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>des Schweizerischen Akkreditierungsrats<br>über die Gebühren fü
 
 (Gebührenverordnung SAR, GebV-SAR)
 
-vom 23. März 2018 (Stand am 1. September 2020)
+vom 23. März 2018 (Stand am 1. Juli 2025)
 
 vom Hochschulrat genehmigt am 25. Mai 2018
 
@@ -43,19 +43,14 @@ Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestimmung
 
 <sup>1</sup>
 
-Für die Akkreditierungsverfahren nach HFKG werden gestützt auf Artikel 35 Absatz 1 HFKG kostendeckende Gebühren erhoben. Dabei wird unterschieden zwischen:
+Für die Akkreditierungsverfahren nach HFKG werden gestützt auf Artikel 35 Absatz 1 HFKG kostendeckende Gebühren erhoben. Diese setzen sich zusammen aus:[^4]
 
 - a. den direkten Kosten, namentlich den Honoraren der Gutachterinnen und Gutachter, deren Spesen sowie den Spesen der Mitarbeiterinnen und Mitarbeiter der Akkreditierungsagentur im Zusammenhang mit der Vor-Ort-Visite;
 - b. den indirekten Kosten, namentlich dem Aufwand des SAR und der Akkreditierungsagentur im Zusammenhang mit den Akkreditierungsverfahren.
 
-<sup>2</sup>
+<sup>2</sup> …[^5]
 
-Bei der institutionellen Akkreditierung werden die direkten und die indirekten Kosten wie folgt in Rechnung gestellt:
-
-- a. Die Akkreditierungsagentur stellt den Hochschulen und anderen Institutionen des Hochschulbereichs, deren Träger gemäss ZSAV-HS zur Finanzierung des SAR und der Akkreditierungsagentur beitragen, nur die direkten Kosten in Rechnung.
-- b. Die anderen anerkannten Agenturen stellen den Hochschulen und anderen Institutionen des Hochschulbereichs die direkten Kosten in Rechnung; sie können ihnen die indirekten Kosten bis zum Betrag gemäss Artikel 4 Absatz 2 in Rechnung stellen.[^4]
-
-<sup>3</sup> Bei der Programmakkreditierung werden den Hochschulen und anderen Institutionen des Hochschulbereichs unabhängig vom Träger die direkten und die indirekten Kosten in Rechnung gestellt.[^5]
+<sup>3</sup> …[^6]
 
 # 2. Abschnitt: Gebühren für Akkreditierungsverfahren nach HFKG
 
@@ -101,7 +96,7 @@ Für die Leistungen, die Gutachterinnen und Gutachter in Akkreditierungs- und an
 
 <sup>2</sup> Unter Spesen fallen alle Aufwendungen, die aufgrund der zu erbringenden Dienstleistung anfallen, namentlich Reise-, Verpflegungs- und Übernachtungskosten.
 
-<sup>3</sup> Die Akkreditierungsagentur regelt die Einzelheiten zur Festsetzung der Gebühren, zur Deckung der Spesen und zur Abrechnung der Spesen. Dabei darf sie die Höchstansätze nach den Artikeln 41–48 der Verordnung des EFD vom 6. Dezember 2001[^6] zur Bundespersonalverordnung nicht überschreiten.
+<sup>3</sup> Die Akkreditierungsagentur regelt die Einzelheiten zur Festsetzung der Gebühren, zur Deckung der Spesen und zur Abrechnung der Spesen. Dabei darf sie die Höchstansätze nach den Artikeln 41–48 der Verordnung des EFD vom 6. Dezember 2001[^7] zur Bundespersonalverordnung nicht überschreiten.
 
 ###### Art. 8 Berechnungsgrundlage für Leistungen von Mitarbeitenden der Akkreditierungsagentur
 
@@ -115,7 +110,7 @@ Für die Leistungen der Mitarbeiterinnen und Mitarbeiter der Akkreditierungsagen
 
 ###### Art. 9 Aufhebung eines anderen Erlasses
 
-Das Gebührenreglement des Schweizerischen Akkreditierungsrats vom 12. März 2015[^7] wird aufgehoben.
+Das Gebührenreglement des Schweizerischen Akkreditierungsrats vom 12. März 2015[^8] wird aufgehoben.
 
 ###### Art. 10 Inkrafttreten
 
@@ -124,7 +119,8 @@ Diese Verordnung tritt am 1. Juli 2018 in Kraft.
 [^1]: SR 414.20
 [^2]: SR 414.205
 [^3]: SR 172.041.1
-[^4]: Fassung gemäss Ziff. I der V des SAR vom 27. Sept. 2019, genehmigt vom Hochschulrat am 27. Febr. 2020 und in Kraft seit 1. Sept. 2020 (AS 2020 3561).
-[^5]: Eingefügt durch Ziff. I der V des SAR vom 27. Sept. 2019, genehmigt vom Hochschulrat am 27. Febr. 2020 und in Kraft seit 1. Sept. 2020 (AS 2020 3561).
-[^6]: SR 172.220.111.31
-[^7]: In der AS nicht veröffentlicht.
+[^4]: Fassung gemäss Ziff. I der V des SAR vom 20. Sept. 2024, vom Hochschulrat genehmigt am 28. Febr. 2025 und in Kraft seit 1. Juli 2025 (AS 2025 378).
+[^5]: Aufgehoben durch Ziff. I der V des SAR vom 20. Sept. 2024, vom Hochschulrat genehmigt am 28. Febr. 2025 und mit Wirkung seit 1. Juli 2025 (AS 2025 378).
+[^6]: Eingefügt durch Ziff. I der V des SAR vom 27. Sept. 2019 (AS 2020 3561). Aufgehoben durch Ziff. I der V des SAR vom 20. Sept. 2024, vom Hochschulrat genehmigt am 28. Febr. 2025 und mit Wirkung seit 1. Juli 2025 (AS 2025 378).
+[^7]: SR 172.220.111.31
+[^8]: In der AS nicht veröffentlicht.
