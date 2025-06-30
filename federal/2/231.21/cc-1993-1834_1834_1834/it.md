@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/1834_1834_1834"
 title: "Ordinanza del 26 aprile 1993 sulla protezione delle topografie di prodotti a semiconduttori (Ordinanza sulle topografie, OTo)"
 short: "OTo"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1834_1834_1834/20220101/it/xml/fedlex-data-admin-ch-eli-cc-1993-1834_1834_1834-20220101-it-xml-7.xml"
+version: "2025-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1834_1834_1834/20250701/it/xml/fedlex-data-admin-ch-eli-cc-1993-1834_1834_1834-20250701-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulla protezione delle topografie di prodotti<br>a semiconduttori
 
 (Ordinanza sulle topografie, OTo)
 
-del 26 aprile 1993 (Stato 1° gennaio 2022)
+del 26 aprile 1993 (Stato 1° luglio 2025)
 
 Il Consiglio federale svizzero,
 
@@ -54,7 +54,7 @@ ordina:
 
 ###### Art. 3[^9] Tasse
 
-Alle tasse esigibili giusta la LTo o la presente ordinanza si applica l’ordinanza dell’IPI del 14 giugno 2016[^10] sulle tasse.
+Alle tasse esigibili giusta la LTo o la presente ordinanza si applica l’ordinanza dell’IPI del 14 giugno 2016[^10] sulle tasse (OTa-IPI).
 
 # Sezione 2: Procedura di deposito della domanda d’iscrizione
 
@@ -160,49 +160,82 @@ L’IPI allestisce estratti del registro.
 
 <sup>2</sup> I supporti di dati e i prodotti a semiconduttori di cui non viene richiesta la restituzione dopo la scadenza del termine di conservazione possono essere restituiti d’ufficio. Qualora fosse impossibile stabilire l’indirizzo degli aventi diritto, gli oggetti depositati vengono distrutti insieme agli atti.
 
-# Sezione 4: Intervento dell’UDSC
+# Sezione 4:[^23] Intervento in caso di introduzione di prodotti a semiconduttori nel territorio doganale o di asportazione di prodotti a semiconduttori dal territorio doganale
 
-###### Art. 16[^23] Campo d’applicazione
+###### Art. 16 Campo d’applicazione
 
-L’UDSC è abilitata a intervenire in caso di introduzione sul territorio doganale e all’asportazione da esso di prodotti a semiconduttori in merito ai quali esiste il sospetto che la messa in circolazione violi la legislazione vigente in Svizzera relativa alla protezione di topografie di prodotti a semiconduttori.
+La presente sezione si applica a interventi in caso di introduzione nel territorio doganale o di asportazione dal territorio doganale di prodotti a semiconduttori in merito ai quali esiste il sospetto che la loro messa in circolazione violi la legislazione vigente in Svizzera in materia di protezione di topografie di prodotti a semiconduttori.
 
-###### Art. 17 Domanda d’intervento
+###### Art. 16a Piccoli invii
 
-<sup>1</sup> I produttori o i titolari di una licenza legittimati ad agire (richiedenti) devono presentare la domanda d’intervento alla Direzione generale delle dogane.[^24]
+Per piccolo invio si intende un invio che contiene al massimo tre unità e il cui peso lordo è inferiore a cinque chilogrammi.
 
-<sup>1bis</sup> La Direzione generale delle dogane decide in merito alla domanda al più tardi entro 40 giorni dalla ricezione della documentazione completa.[^25]
+###### Art. 16b Domanda d’intervento
 
-<sup>2</sup> La domanda ha effetto per due anni, a meno che all’atto del deposito sia stata fissata una durata inferiore. La domanda è rinnovabile.
+<sup>1</sup> I produttori o i titolari di una licenza legittimati ad agire (richiedenti) devono presentare la domanda d’intervento all’UDSC.
 
-###### Art. 18 Ritenzione di prodotti a semiconduttori[^26]
+<sup>2</sup> L’UDSC decide in merito alla domanda al più tardi entro 40 giorni dalla ricezione della documentazione, non appena ne dispone integralmente.
 
-<sup>1</sup> In caso di ritenzione di prodotti a semiconduttori, l’ufficio doganale li custodisce esso stesso contro pagamento di una tassa oppure li fa custodire da terzi a spese del richiedente.
+<sup>3</sup> Una volta approvata, la domanda rimane valida per due anni qualora non sia stata presentata per una durata di validità più breve. Può essere rinnovata.
 
-<sup>2</sup> L’ufficio doganale comunica al richiedente il nome e l’indirizzo del depositante, del detentore o del proprietario, una descrizione precisa, la quantità e il nome del mittente in Svizzera o all’estero dei prodotti a semiconduttori ritenuti.
+###### Art. 17 Ritenzione di prodotti a semiconduttori
 
-<sup>3</sup> Se già prima della scadenza del termine giusta l’articolo 77 capoverso 2, rispettivamente 2<sup>bis</sup> della legge del 9 ottobre 1992[^27] sul diritto d’autore è chiaro che il richiedente non può ottenere provvedimenti cautelari, l’ufficio doganale libera immediatamente i prodotti a semiconduttori.
+<sup>1</sup> Se l’UDSC trattiene dei prodotti a semiconduttori, li conserva dietro pagamento di un emolumento oppure li affida a terzi per la conservazione a spese del richiedente.
 
-###### Art. 18a[^28] Campioni
+<sup>2</sup> L’UDSC comunica al richiedente il nome e l’indirizzo del dichiarante, detentore o proprietario, una descrizione precisa, la quantità e il nome del mittente dei prodotti a semiconduttori ritenuti.
 
-<sup>1</sup> Il richiedente può chiedere la consegna o l’invio di campioni a scopo di esame oppure può chiedere di ispezionare i prodotti a semiconduttori ritenuti. Invece di campioni l’UDSC può trasmettere al richiedente fotografie dei prodotti a semiconduttori ritenuti, se queste ne consentono l’esame.
+<sup>3</sup> Se si tratta di un piccolo invio distrutto secondo la procedura semplificata, l’UDSC informa il richiedente sulla quantità e sulla natura nonché sul mittente dei prodotti a semiconduttori distrutti.
 
-<sup>2</sup> La richiesta può essere presentata insieme alla domanda d’intervento alla Direzione generale delle dogane o, durante la ritenzione dei prodotti a semiconduttori, direttamente all’ufficio doganale che trattiene i prodotti a semiconduttori.
+<sup>4</sup> Se, già prima della scadenza del termine giusta l’articolo 77 capoverso 3 o 4 della legge del 9 ottobre 1992[^24] sul diritto d’autore (LDA), è chiaro che il richiedente non può ottenere provvedimenti cautelari, i prodotti a semiconduttori sono svincolati senza indugio.
 
-###### Art. 18b[^29] Tutela dei segreti di fabbricazione e di affari
+###### Art. 18 Delega della competenza per i piccoli invii
 
-<sup>1</sup> L’UDSC informa il depositante, il detentore o il proprietario dei prodotti a semiconduttori della possibilità di presentare una richiesta motivata per rifiutare il prelievo di campioni. Per l’inoltro della richiesta essa stabilisce un termine adeguato.
+<sup>1</sup> Se i prodotti a semiconduttori ritenuti costituiscono un piccolo invio, l’UDSC incarica l’IPI dell’esecuzione della procedura e consegna i prodotti a semiconduttori a quest’ultimo o a un terzo designato dall’IPI affinché li conservi.
 
-<sup>2</sup> Qualora l’UDSC consenta al richiedente di ispezionare i prodotti a semiconduttori ritenuti, per stabilire il momento dell’esame tiene conto in maniera adeguata degli interessi del richiedente e del depositante, del detentore o del proprietario.
+<sup>2</sup> Se il richiedente è l’IPI, rimane competente l’UDSC.
 
-###### Art. 18c[^30] Conservazione dei mezzi di prova in caso di distruzione dei prodotti a semiconduttori
+###### Art. 18a Campioni o modelli
 
-<sup>1</sup> L’UDSC trattiene i campioni prelevati per un periodo di un anno dalla notifica del depositante, del detentore o del proprietario in virtù dell’articolo 77 capoverso 1 della legge del 9 ottobre 1992[^31] sul diritto d’autore. Allo scadere di tale termine l’UDSC invita il depositante, il detentore o il proprietario a prendere in custodia i campioni, oppure ad assumere i costi per la conservazione ulteriore. Qualora il depositante, il detentore o il proprietario non sia disposto a prendere in custodia i campioni oppure ad assumere i costi per la conservazione ulteriore, o se non si esprime entro 30 giorni, l’UDSC distrugge i campioni.
+<sup>1</sup> Il richiedente può chiedere la consegna o l’invio di campioni o modelli a scopo di esame oppure può chiedere di ispezionare i prodotti a semiconduttori ritenuti.
 
-<sup>2</sup> Invece di prelevare campioni l’Amministrazione delle dogane può fotografare i prodotti a semiconduttori distrutti, a condizione che ciò consenta di garantire la conservazione dei mezzi di prova.
+<sup>2</sup> Invece di campioni o modelli, l’UDSC può trasmettere al richiedente fotografie dei prodotti a semiconduttori ritenuti, se queste ne consentono l’esame.
 
-###### Art. 19[^32] Emolumenti
+<sup>3</sup> La richiesta può essere presentata insieme alla domanda d’intervento all’UDSC o, durante la ritenzione dei prodotti a semiconduttori, all’autorità competente.
 
-Gli emolumenti per l’intervento dell’UDSC sono retti dall’ordinanza del 4 aprile 2007[^33] sugli emolumenti dell’Ufficio federale della dogana e della sicurezza dei confini.
+###### Art. 18b Tutela dei segreti di fabbricazione e di affari
+
+<sup>1</sup> Il dichiarante, detentore o proprietario dei prodotti a semiconduttori può chiedere all’UDSC di rifiutare il prelievo di campioni o modelli. La richiesta va motivata.
+
+<sup>2</sup> L’UDSC informa il dichiarante, detentore o proprietario dei prodotti a semiconduttori della possibilità di cui al capoverso 1 e gli concede un termine adeguato.
+
+<sup>3</sup> Qualora consenta al richiedente di ispezionare i prodotti a semiconduttori ritenuti, nel determinare il momento dell’ispezione l’UDSC tiene conto in maniera adeguata degli interessi del richiedente da una parte e di quelli del dichiarante, detentore o proprietario dall’altra.
+
+###### Art. 18c Conservazione dei mezzi di prova in caso di distruzione dei prodotti a semiconduttori
+
+<sup>1</sup> L’UDSC conserva i campioni o modelli per un anno dal momento in cui comunica la ritenzione dei prodotti a semiconduttori al dichiarante, detentore o proprietario. Allo scadere di tale termine l’UDSC invita il dichiarante, detentore o proprietario a riprendere possesso dei campioni o modelli, oppure ad assumere i costi per l’ulteriore conservazione. Se il dichiarante, il detentore o il proprietario non ottempera all’invito o non fornisce una risposta entro 30 giorni, l’UDSC distrugge i campioni o modelli.
+
+<sup>2</sup> Invece di prelevare campioni o modelli, l’UDSC può fotografare i prodotti a semiconduttori distrutti, a condizione che ciò consenta di garantire la conservazione dei mezzi di prova.
+
+###### Art. 18d Trattamento, comunicazione e conservazione di dati personali e di dati concernenti persone giuridiche
+
+<sup>1</sup>
+
+Le autorità competenti per l’esecuzione dell’intervento sono autorizzate a trattare i seguenti dati, personali e concernenti persone giuridiche, delle persone coinvolte nell’introduzione nel territorio doganale o nell’asportazione dal territorio doganale di prodotti a semiconduttori o nell’intervento, per gli scopi di cui agli articoli 75–77*h*<sup>bis</sup> LDA[^25], soprattutto in relazione al trattamento di domande d’intervento, alla notifica di invii sospetti, alla ritenzione o alla distruzione di prodotti a semiconduttori nonché al prelievo o invio di campioni e modelli:
+
+- a. generalità del richiedente, del mittente, del dichiarante, del detentore o del proprietario di prodotti a semiconduttori, segnatamente il cognome e il nome o la ditta e l’indirizzo;
+- b. indicazioni e documenti relativi alle domande d’intervento di cui all’articolo 76 LDA;
+- c. indicazioni e documenti relativi ai prodotti a semiconduttori ritenuti secondo l’articolo 77 LDA;
+- d. indicazioni e documenti relativi all’intervento, inclusi quelli relativi alla ritenzione e alla distruzione di prodotti a semiconduttori nonché al prelievo e all’invio di campioni e modelli.
+
+<sup>2</sup> Se l’IPI è competente per l’esecuzione della procedura, l’UDSC gli comunica i dati necessari di cui al capoverso 1.
+
+<sup>3</sup> Le autorità competenti possono conservare i dati per il periodo necessario allo scopo del trattamento, ma al massimo per cinque anni dopo la scadenza della durata di validità di una domanda d’intervento o dopo l’intervento.
+
+###### Art. 19 Emolumenti e tasse
+
+<sup>1</sup> Gli emolumenti per l’intervento dell’UDSC sono retti dall’ordinanza del 4 aprile 2007[^26] sugli emolumenti dell’Ufficio federale della dogana e della sicurezza dei confini.
+
+<sup>2</sup> Se l’IPI è competente per l’esecuzione della procedura, le tasse sono rette dalla OTa‑IPI[^27].
 
 # Sezione 5: Entrata in vigore
 
@@ -212,34 +245,28 @@ La presente ordinanza entra in vigore il 1° luglio 1993.
 
 [^1]: RS 231.2
 [^2]: RS 172.010.31
-[^3]: Nuovo testo giusta il n. I dell’O del 25 ott. 1995, in vigore dal 1° gen. 1996 (RU 1995 5156).
+[^3]: Nuovo testo giusta la cifra I dell’O del 25 ott. 1995, in vigore dal 1° gen. 1996 (RU 1995 5156).
 [^4]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937). Di detta mod. è tenuto conto in tutto il presente testo.
-[^5]: Nuovo testo giusta il n. I dell’O del 25 ott. 1995, in vigore dal 1° gen. 1996 (RU 1995 5156).
+[^5]: Nuovo testo giusta la cifra I dell’O del 25 ott. 1995, in vigore dal 1° gen. 1996 (RU 1995 5156).
 [^6]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589). Di detta mod. è tenuto conto in tutto il presente testo.
-[^7]: Introdotto dal n. I dell’O del 3 dic. 2004, in vigore il 1° gen. 2005 (RU 2004 5037).
-[^8]: Introdotto dal n. I dell’O del 3 dic. 2004, in vigore il 1° gen. 2005 (RU 2004 5037).
-[^9]: Nuovo testo giusta il n. I dell’O del 2 dic. 2016, in vigore il 1° gen. 2017 (RU 2016 4827).
+[^7]: Introdotto dalla cifra I dell’O del 3 dic. 2004, in vigore il 1° gen. 2005 (RU 2004 5037).
+[^8]: Introdotto dalla cifra I dell’O del 3 dic. 2004, in vigore il 1° gen. 2005 (RU 2004 5037).
+[^9]: Nuovo testo giusta la cifra I n. 2 dell’O del 14 mag. 2025 che introduce una procedura semplificata per la distruzione di piccoli invii nel diritto della proprietà intellettuale, in vigore dal 1° lug. 2025 (RU 2025 376).
 [^10]: RS 232.148
-[^11]: Nuovo testo giusta il n. I dell’O del 2 dic. 2016, in vigore il 1° gen. 2017 (RU 2016 4827).
-[^12]: Introdotto dal n. I dell’O del 3 dic. 2004, in vigore il 1° gen. 2005 (RU 2004 5037).
-[^13]: Nuovo testo giusta il n. I dell’O del 2 dic. 2016, in vigore il 1° gen. 2017 (RU 2016 4827).
+[^11]: Nuovo testo giusta la cifra I dell’O del 2 dic. 2016, in vigore il 1° gen. 2017 (RU 2016 4827).
+[^12]: Introdotto dalla cifra I dell’O del 3 dic. 2004, in vigore il 1° gen. 2005 (RU 2004 5037).
+[^13]: Nuovo testo giusta la cifra I dell’O del 2 dic. 2016, in vigore il 1° gen. 2017 (RU 2016 4827).
 [^14]: Nuovo testo giusta il n. 1dell’all. all’O dell’8 mar. 2002, in vigore dal 1° lug. 2002 (RU 2002 1122).
-[^15]: Introdotta dal n. I dell’O del 2 dic. 2016, in vigore il 1° gen. 2017 (RU 2016 4827).
-[^16]: Nuovo testo giusta il n. I dell’O del 2 dic. 2016, in vigore il 1° gen. 2017 (RU 2016 4827).
-[^17]: Nuovo testo giusta il n. I dell’O del 2 dic. 2016, in vigore il 1° gen. 2017 (RU 2016 4827).
+[^15]: Introdotta dalla cifra I dell’O del 2 dic. 2016, in vigore il 1° gen. 2017 (RU 2016 4827).
+[^16]: Nuovo testo giusta la cifra I dell’O del 2 dic. 2016, in vigore il 1° gen. 2017 (RU 2016 4827).
+[^17]: Nuovo testo giusta la cifra I dell’O del 2 dic. 2016, in vigore il 1° gen. 2017 (RU 2016 4827).
 [^18]: Nuovo testo giusta il n. 1 dell’all. all’O dell’8 mar. 2002, in vigore dal 1° lug. 2002 (RU 2002 1122).
-[^19]: Nuovo testo giusta il n. I dell’O del 3 dic. 2004, in vigore il 1° gen. 2005 (RU 2004 5037).
-[^20]: Abrogato dal n. I dell’O del 3 dic. 2004, con effetto dal 1° gen. 2005 (RU 2004 5037).
-[^21]: Nuovo testo giusta il n. I dell’O del 2 dic. 2016, in vigore il 1° gen. 2017 (RU 2016 4827).
-[^22]: Nuovo testo giusta il n. I dell’O del 2 dic. 2016, in vigore il 1° gen. 2017 (RU 2016 4827).
-[^23]: Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2543).
-[^24]: Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2543).
-[^25]: Introdotto dal n. I 2 dell’O del 6 giu. 2014 sui termini ordinatori nell’ambito di competenza dell’Amministrazione federale delle dogane, in vigore dal 1° set. 2014 (RU 2014 2051).
-[^26]: Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2543).
-[^27]: RS 231.1
-[^28]: Introdotto testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2543).
-[^29]: Introdotto testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2543).
-[^30]: Introdotto testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2543).
-[^31]: RS 231.1
-[^32]: Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2543).
-[^33]: RS 631.035
+[^19]: Nuovo testo giusta la cifra I dell’O del 3 dic. 2004, in vigore il 1° gen. 2005 (RU 2004 5037).
+[^20]: Abrogato dalla cifra I dell’O del 3 dic. 2004, con effetto dal 1° gen. 2005 (RU 2004 5037).
+[^21]: Nuovo testo giusta la cifra I dell’O del 2 dic. 2016, in vigore il 1° gen. 2017 (RU 2016 4827).
+[^22]: Nuovo testo giusta la cifra I dell’O del 2 dic. 2016, in vigore il 1° gen. 2017 (RU 2016 4827).
+[^23]: Nuovo testo giusta la cifra I n. 2 dell’O del 14 mag. 2025 che introduce una procedura semplificata per la distruzione di piccoli invii nel diritto della proprietà intellettuale, in vigore dal 1° lug. 2025 (RU 2025 376).
+[^24]: RS 231.1
+[^25]: RS 231.1
+[^26]: RS 631.035
+[^27]: RS 232.148
