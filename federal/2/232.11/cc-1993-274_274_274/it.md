@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/274_274_274"
 title: "Legge federale del 28 agosto 1992 sulla protezione dei marchi e delle indicazioni di provenienza (Legge sulla protezione dei marchi, LPM)"
 short: "LPM"
 lang: "it"
-version: "2023-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/274_274_274/20230701/it/xml/fedlex-data-admin-ch-eli-cc-1993-274_274_274-20230701-it-xml-3.xml"
+version: "2025-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/274_274_274/20250701/it/xml/fedlex-data-admin-ch-eli-cc-1993-274_274_274-20250701-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sulla protezione dei marchi e delle indicazioni <br>di proveni
 
 (Legge sulla protezione dei marchi, LPM)
 
-del 28 agosto 1992 (Stato 1° luglio 2023)
+del 28 agosto 1992 (Stato 1° luglio 2025)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -888,81 +888,122 @@ L’articolo 69 del Codice penale[^103] è applicabile; il giudice può ordinare
 
 Il perseguimento penale spetta ai Cantoni.
 
-## Capitolo 3: Intervento dell’Ufficio federale della dogana e della sicurezza dei confini[^104]
+## Capitolo 3: Intervento in caso di introduzione di merce nel territorio doganale o di asportazione di merce dal territorio doganale[^104]
 
 ###### Art. 70[^105] Denuncia di merci sospette
 
-<sup>1</sup> L’Ufficio federale della dogana e della sicurezza dei confini (UDSC) è autorizzato ad avvisare il titolare di un marchio, l’avente diritto a un’indicazione di provenienza o una parte legittimata ad agire in virtù dell’articolo 56 qualora vi sia il sospetto dell’imminente introduzione nel territorio doganale svizzero o dell’imminente asportazione dal territorio doganale svizzero di merci munite illecitamente di un marchio o di un’indicazione di provenienza.[^106]
+<sup>1</sup> L’Ufficio federale della dogana e della sicurezza dei confini (UDSC) è autorizzato ad avvisare il titolare di un marchio, l’avente diritto a un’indicazione di provenienza o una parte legittimata ad agire in virtù dell’articolo 56 qualora vi sia il sospetto dell’imminente introduzione nel territorio doganale o dell’imminente asportazione dal territorio doganale di merce munita illecitamente di un marchio o di un’indicazione di provenienza.
 
-<sup>2</sup> In tali casi, l’UDSC[^107] è autorizzata a trattenere la merce per tre giorni feriali, affinché il titolare del marchio, l’avente diritto a un’indicazione di provenienza oppure un’associazione professionale o economica legittimata ad agire in virtù dell’articolo 56 possa presentare una domanda secondo l’articolo 71
+<sup>2</sup> In tali casi, è autorizzato a trattenere la merce per tre giorni feriali, affinché il titolare del marchio, l’avente diritto a un’indicazione di provenienza o una parte legittimata ad agire in virtù dell’articolo 56 possa presentare una domanda secondo l’articolo 71.
 
-###### Art. 71 Domanda d’intervento
+###### Art. 71[^106] Domanda d’intervento
 
-<sup>1</sup> Se dispone di indizi concreti per ritenere imminente l’introduzione nel territorio doganale svizzero o l’asportazione dal territorio doganale svizzero di merci munite illecitamente di un marchio o di un’indicazione di provenienza, il titolare di un marchio, il titolare di una licenza legittimato ad agire, l’avente diritto a un’indicazione di provenienza o una parte legittimata ad agire in virtù dell’articolo 56 può chiedere per scritto all’Amministrazione delle dogane di negare lo svincolo di tali merci.[^108]
+<sup>1</sup> Se dispone di indizi concreti per ritenere imminente l’introduzione nel territorio doganale o l’asportazione dal territorio doganale di merce munita illecitamente di un marchio o di un’indicazione di provenienza, il titolare di un marchio, il titolare di una licenza legittimato ad agire, l’avente diritto a un’indicazione di provenienza o una parte legittimata ad agire in virtù dell’articolo 56 può chiedere per scritto all’UDSC[^107] di negare lo svincolo di tale merce.
 
-<sup>2</sup> Il richiedente deve fornire tutte le informazioni utili di cui dispone e che sono necessarie all’Amministrazione delle dogane per decidere in merito alla sua domanda; le rimette in particolare una descrizione esatta delle merci.[^109]
+<sup>2</sup>
 
-<sup>3</sup> L’Amministrazione delle dogane decide definitivamente. Può riscuotere una tassa per coprire le spese amministrative.
+Il richiedente può al contempo chiedere per scritto che la merce sia distrutta:
 
-###### Art. 72[^110] Ritenzione della merce
+- a. secondo la procedura ordinaria (art. 72*c*–72*h*); o
+- b. secondo la procedura semplificata (art. 72*i*), se si tratta di un piccolo invio.
 
-<sup>1</sup> Se, in seguito a una domanda d’intervento ai sensi dell’articolo 71 capoverso 1, ha motivi fondati di sospettare che una determinata merce destinata all’introduzione nel territorio doganale svizzero o all’asportazione dal territorio doganale svizzero sia munita illecitamente di un marchio o di un’indicazione di provenienza, l’Amministrazione delle dogane lo comunica al richiedente, nonché al dichiarante, al detentore o al proprietario della merce.[^111]
+<sup>3</sup> Nella domanda di cui al capoverso 2 il richiedente può chiedere che la merce gli sia consegnata perché provveda lui stesso alla distruzione.
 
-<sup>2</sup> L’Amministrazione delle dogane trattiene la merce al massimo per dieci giorni feriali a decorrere dal momento della comunicazione secondo il capoverso 1, per consentire al richiedente di chiedere provvedimenti cautelari.
+<sup>4</sup> La domanda di cui al capoverso 2 lettera a non dà luogo a una proroga dei termini per chiedere provvedimenti cautelari secondo l’articolo 72 capoversi 3 e 4.
 
-<sup>3</sup> In casi motivati, l’Amministrazione delle dogane può trattenere la merce per altri dieci giorni feriali al massimo.
+<sup>5</sup> Il Consiglio federale definisce cosa si debba considerare piccolo invio; a tal fine tiene conto in particolare del numero di unità contenute nell’invio.
 
-###### Art. 72a[^112] Campioni
+<sup>6</sup> Il richiedente fornisce tutte le indicazioni in suo possesso di cui l’UDSC necessita per decidere in merito alla domanda; fornisce in particolare una descrizione precisa della merce.
 
-<sup>1</sup> Durante la ritenzione della merce, l’Amministrazione delle dogane è abilitata, su domanda, a consegnare o inviare, per esame, campioni della merce al richiedente o a consentirgli di ispezionare la merce ritenuta.
+<sup>7</sup> L’UDSC decide definitivamente in merito alla domanda. Può riscuotere un emolumento per coprire le spese amministrative.
 
-<sup>2</sup> Le spese per il prelievo e l’invio dei campioni sono a carico del richiedente.
+###### Art. 72[^108] Ritenzione della merce
 
-<sup>3</sup> Dopo l’esame, i campioni, sempre che ciò sia opportuno, devono essere restituiti. Se rimangono presso il richiedente, i campioni sottostanno alle disposizioni della legislazione doganale.
+<sup>1</sup>
 
-###### Art. 72b[^113] Tutela dei segreti di fabbricazione e d’affari
+Se, in seguito a una domanda d’intervento ai sensi dell’articolo 71 capoverso 1, ha motivo di sospettare che la merce destinata all’introduzione nel territorio doganale o all’asportazione dal territorio doganale sia munita illecitamente di un marchio o di un’indicazione di provenienza, l’UDSC:
 
-<sup>1</sup> Contemporaneamente alla comunicazione di cui all’articolo 72 capoverso 1, l’Amministrazione delle dogane informa il dichiarante, detentore o proprietario della merce della possibile consegna di campioni o della possibilità di ispezionarli secondo l’articolo 72*a* capoverso 1.
+- a. trattiene la merce; e
+- b. lo comunica al richiedente nonché al dichiarante, detentore o proprietario della merce.
+
+<sup>2</sup> Se con la domanda d’intervento ai sensi dell’articolo 71 capoverso 1 è presentata una domanda di distruzione di piccoli invii (art. 71 cpv. 2 lett. b), la procedura è retta esclusivamente dall’articolo 72*i*.
+
+<sup>3</sup> L’UDSC trattiene la merce al massimo per dieci giorni feriali dalla ricezione da parte del richiedente della comunicazione di cui al capoverso 1 lettera b, per consentirgli di chiedere provvedimenti cautelari.
+
+<sup>4</sup> In casi motivati, può trattenere la merce per altri dieci giorni feriali al massimo.
+
+<sup>5</sup> Se si tratta di un piccolo invio, può incaricare l’IPI della comunicazione di cui al capoverso 1 lettera b e delle ulteriori fasi della procedura.
+
+###### Art. 72a[^109] Campioni o modelli
+
+<sup>1</sup> Durante la ritenzione della merce, l’UDSC è abilitato, su domanda, a consegnare o inviare, per esame, campioni o modelli della merce al richiedente o a consentirgli di ispezionare la merce ritenuta.
+
+<sup>2</sup> Le spese per il prelievo e l’invio dei campioni o modelli sono a carico del richiedente.
+
+<sup>3</sup> Dopo l’esame, i campioni o modelli, sempre che ciò sia opportuno, devono essere restituiti. Se rimangono presso il richiedente, i campioni o modelli sottostanno alle disposizioni della legislazione doganale.
+
+###### Art. 72b[^110] Tutela dei segreti di fabbricazione e d’affari
+
+<sup>1</sup> Contemporaneamente alla comunicazione di cui all’articolo 72 capoverso 1, l’UDSC informa il dichiarante, detentore o proprietario della merce della possibile consegna di campioni o modelli e della possibilità di ispezionarli secondo l’articolo 72*a* capoverso 1.[^111]
 
 <sup>2</sup> Il dichiarante, detentore o proprietario può chiedere di essere presente durante l’ispezione al fine di tutelare i propri segreti di fabbricazione o d’affari.
 
-<sup>3</sup> L’Amministrazione delle dogane può, su richiesta motivata del dichiarante, detentore o proprietario, rifiutare la consegna di campioni.
+<sup>3</sup> L’UDSC può, su richiesta motivata del dichiarante, detentore o proprietario, rifiutare la consegna di campioni o modelli.[^112]
 
-###### Art. 72c[^114] Domanda di distruzione della merce
+###### Art. 72c[^113] Comunicazione concernente la domanda di distruzione della merce[^114]
 
-<sup>1</sup> Insieme con la domanda secondo l’articolo 71 capoverso 1, il richiedente può chiedere per scritto all’Amministrazione delle dogane di distruggere la merce.
+<sup>1</sup> *...*[^115]
 
-<sup>2</sup> Se è presentata una domanda di distruzione della merce, l’Amministrazione delle dogane ne avvisa il dichiarante, detentore o proprietario della merce nella comunicazione di cui all’articolo 72 capoverso 1.
+<sup>2</sup> Se è presentata una domanda di distruzione della merce, l’UDSC ne avvisa il dichiarante, detentore o proprietario della merce nella comunicazione di cui all’articolo 72 capoverso 1.[^116]
 
-<sup>3</sup> La domanda di distruzione della merce non implica un prolungamento dei termini per chiedere provvedimenti cautelari secondo l’articolo 72 capoversi 2 e 3.
+<sup>3</sup> *...*[^117]
 
-###### Art. 72d[^115] Consenso
+###### Art. 72d[^118] Consenso
 
 <sup>1</sup> Per la distruzione della merce è necessario il consenso del dichiarante, detentore o proprietario.
 
-<sup>2</sup> Il consenso è considerato dato se il dichiarante, detentore o proprietario non si oppone espressamente alla distruzione della merce entro i termini di cui all’articolo 72 capoversi 2 e 3.
+<sup>2</sup> Il consenso è considerato dato se il dichiarante, detentore o proprietario non si oppone espressamente alla distruzione della merce entro i termini di cui all’articolo 72 capoversi 2 e 3[^119].
 
-###### Art. 72e[^116] Mezzi probatori
+###### Art. 72e[^120] Mezzi probatori
 
-Prima della distruzione della merce, l’Amministrazione delle dogane preleva campioni e li conserva come prova per un’eventuale azione per risarcimento dei danni.
+Prima di distruggere la merce, l’UDSC preleva campioni o modelli e li conserva come prova per un’eventuale azione per risarcimento dei danni.
 
-###### Art. 72f[^117] Risarcimento
+###### Art. 72f[^121] Risarcimento
 
 <sup>1</sup> Se la distruzione della merce si rivela ingiustificata, soltanto il richiedente risponde del danno.
 
 <sup>2</sup> Se il dichiarante, detentore o proprietario ha acconsentito per scritto alla distruzione della merce, il richiedente non può essere chiamato a rispondere del danno nemmeno se successivamente la distruzione si rivela ingiustificata.
 
-###### Art. 72g[^118] Spese
+###### Art. 72g[^122] Spese
 
 <sup>1</sup> Le spese per la distruzione della merce sono a carico del richiedente.
 
-<sup>2</sup> Sulle spese per il prelievo e la conservazione di campioni ai sensi dell’articolo 72*e* decide il giudice nell’ambito del giudizio relativo alle pretese di risarcimento dei danni secondo l’articolo 72*f* capoverso 1.
+<sup>2</sup> Sulle spese per il prelievo e la conservazione di campioni o modelli ai sensi dell’articolo 72*e* decide il giudice nell’ambito del giudizio relativo alle pretese di risarcimento dei danni secondo l’articolo 72*f* capoverso 1.[^123]
 
-###### Art. 72h[^119] Dichiarazione di responsabilità e risarcimento
+###### Art. 72h[^124] Dichiarazione di responsabilità e risarcimento
 
-<sup>1</sup> Se vi è da temere un danno dovuto alla ritenzione della merce, l’Amministrazione delle dogane può subordinare la ritenzione a una dichiarazione di responsabilità da parte del richiedente. Al posto di tale dichiarazione, l’Amministrazione delle dogane può, in casi motivati, chiedere al richiedente un’adeguata garanzia.
+<sup>1</sup> Se vi è da temere un danno dovuto alla ritenzione della merce, l’UDSC può subordinare la ritenzione a una dichiarazione di responsabilità da parte del richiedente. Al posto di tale dichiarazione, l’UDSC può, in casi motivati, chiedere al richiedente un’adeguata garanzia.[^125]
 
-<sup>2</sup> Se non vengono ordinati provvedimenti cautelari o se i provvedimenti presi si rivelano infondati, il richiedente deve risarcire il danno causato dalla ritenzione della merce e dal prelievo dei campioni.
+<sup>2</sup> Se non vengono ordinati provvedimenti cautelari o se i provvedimenti presi si rivelano infondati, il richiedente deve risarcire il danno causato dalla ritenzione della merce e dal prelievo dei campioni o modelli.[^126]
+
+###### Art. 72i[^127] Procedura semplificata per la distruzione di piccoli invii
+
+<sup>1</sup>
+
+Se si tratta di un piccolo invio, l’UDSC trattiene la merce:
+
+- a. se, in seguito a una domanda d’intervento secondo l’articolo 71 capoverso 1, ha motivo di sospettare che la merce destinata all’introduzione nel territorio doganale o all’asportazione dal territorio doganale sia munita illecitamente di un marchio o di un’indicazione di provenienza; e
+- b. se è stata presentata una domanda di distruzione di piccoli invii (art. 71 cpv. 2 lett. b).
+
+<sup>2</sup> Può incaricare l’IPI delle ulteriori fasi della procedura.
+
+<sup>3</sup> L’autorità competente informa il dichiarante, detentore o proprietario dei suoi sospetti e della ritenzione della merce, comunicandogli che la merce verrà distrutta se non si sarà espressamente opposto alla distruzione entro dieci giorni feriali dalla ricezione della comunicazione.
+
+<sup>4</sup> Se il dichiarante, detentore o proprietario si oppone espressamente alla distruzione entro il termine di cui al capoverso 3, l’autorità competente lo comunica al richiedente. Il seguito della procedura è retto per analogia dagli articoli 72 capoversi 3 e 4, 72*a*, 72*b* e 72*h*.
+
+<sup>5</sup> Se il dichiarante, detentore o proprietario acconsente alla distruzione o se non si pronuncia entro il termine di cui al capoverso 3, l’autorità competente distrugge la merce a spese del richiedente al più presto tre mesi dopo la comunicazione di cui al capoverso 3 oppure la affida al richiedente per la distruzione se questi ne ha fatto richiesta secondo l’articolo 71 capoverso 3. È esclusa qualsiasi pretesa di risarcimento dei danni da parte del richiedente nei confronti del dichiarante, detentore o proprietario.
+
+<sup>6</sup> L’autorità competente informa il richiedente sulla quantità e sulla natura nonché sui mittenti in Svizzera e all’estero della merce distrutta in virtù del capoverso 5.
 
 # Titolo 4: Disposizioni finali
 
@@ -976,13 +1017,13 @@ Il Consiglio federale emana le disposizioni esecutive.
 
 ###### Art. 74 Diritto previgente: abrogazione
 
-La legge federale del 26 settembre 1890[^120] concernente la protezione delle marche di fabbrica e di commercio, delle indicazioni di provenienza di merci e delle distinzioni industriali è abrogata. L’articolo 16<sup>bis</sup> capoverso 2 rimane tuttavia applicabile sino all’entrata in vigore dell’articolo 36 della presente legge.
+La legge federale del 26 settembre 1890[^128] concernente la protezione delle marche di fabbrica e di commercio, delle indicazioni di provenienza di merci e delle distinzioni industriali è abrogata. L’articolo 16<sup>bis</sup> capoverso 2 rimane tuttavia applicabile sino all’entrata in vigore dell’articolo 36 della presente legge.
 
 ###### Art. 75 Modificazione del diritto in vigore
 
-<sup>1.</sup> e 2. …[^121]
+<sup>1.</sup> e 2. …[^129]
 
-<sup>3.</sup> In tutti gli atti legislativi, l’espressione «marchio di fabbrica e di commercio» è sostituita con il termine «marchio», fatti salvi gli articoli 1 e 2 della legge federale del 5 giugno 1931[^122] per la protezione degli stemmi pubblici e di altri segni pubblici. Gli atti legislativi rispettivi saranno adattati alla prossima occasione.
+<sup>3.</sup> In tutti gli atti legislativi, l’espressione «marchio di fabbrica e di commercio» è sostituita con il termine «marchio», fatti salvi gli articoli 1 e 2 della legge federale del 5 giugno 1931[^130] per la protezione degli stemmi pubblici e di altri segni pubblici. Gli atti legislativi rispettivi saranno adattati alla prossima occasione.
 
 ## Capitolo 3: Disposizioni transitorie
 
@@ -1008,9 +1049,9 @@ Se le domande di registrazione concernenti marchi esclusi dalla registrazione da
 
 <sup>1</sup> Chi, prima dell’entrata in vigore della presente legge, ha usato per primo un marchio su prodotti o sul loro imballaggio o per designare servizi, gode di un diritto prioritario rispetto a quello del primo depositante, a condizione di depositare il marchio entro due anni a partire dall’entrata in vigore della presente legge e di indicare il momento a partire dal quale il marchio è stato usato.
 
-<sup>2</sup> …[^123]
+<sup>2</sup> …[^131]
 
-###### Art. 78a[^124] Legittimazione all’azione dei titolari di licenza
+###### Art. 78a[^132] Legittimazione all’azione dei titolari di licenza
 
 Gli articoli 55 capoverso 4 e 59 capoverso 5 sono applicabili unicamente ai contratti di licenza conclusi o confermati dopo l’entrata in vigore della modifica del 22 giugno 2007 della presente legge.
 
@@ -1022,133 +1063,141 @@ Gli articoli 55 capoverso 4 e 59 capoverso 5 sono applicabili unicamente ai cont
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° aprile 1993[^125]
+Data dell’entrata in vigore: 1° aprile 1993[^133]
 
-Art. 36: 1° gennaio 1994[^126]
+Art. 36: 1° gennaio 1994[^134]
 
 [^1]: RS 101
-[^2]: Nuovo testo giusta il n. I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
+[^2]: Nuovo testo giusta la cifra I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
 [^3]: FF 1991 I 1
 [^4]: RS 0.232.01,0.232.02,0.232.03,0.232.04
 [^5]: RS 0.232.01,0.232.02,0.232.03,0.232.04
 [^6]: RS 0.945.11
 [^7]: RS 0.232.01,0.232.02,0.232.03,0.232.04
 [^8]: RS 0.232.01,0.232.02,0.232.03,0.232.04
-[^9]: Nuovo testo giusta il n. I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
+[^9]: Nuovo testo giusta la cifra I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
 [^10]: Nuovo testo giusta l’appendice n. 2 della LF del 24 mar. 1995 sullo statuto e sui compiti dell’Istituto federale della proprietà intellettuale, in vigore dal 1° gen. 1996 (RU 1995 5050; FF 1994 III 873).
-[^11]: Nuovo testo giusta il n. I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
+[^11]: Nuovo testo giusta la cifra I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
 [^12]: Abrogato dall’appendice n. 2 della LF del 24 mar. 1995 sullo statuto e sui compiti dell’Istituto federale della proprietà intellettuale, con effetto dal 1° gen. 1996 (RU 1995 5050; FF 1994 III 873).
 [^13]: Nuovo testo giusta l’all. n. 3 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
-[^14]: Introdotto dall’all. n. 3 della LF del 22 giu. 2007 (RU 2008 2551; FF 2006 1). Nuovo testo giusta il n. I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
+[^14]: Introdotto dall’all. n. 3 della LF del 22 giu. 2007 (RU 2008 2551; FF 2006 1). Nuovo testo giusta la cifra I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
 [^15]: Nuovo testo giusta l’all. n. 3 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
-[^16]: Introdotto dal n. I della LF del 4 ott. 1996, in vigore dal 1° mag. 1997 (RU 1997 1028; FF 1996 II 1273).
-[^17]: Nuovo testo giusta il n. I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
-[^18]: Abrogato dal n. II 11 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
-[^19]: Nuova espr giusta il n. I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425). Di detta mod. è tenuto conto in tutto il presente testo.
-[^20]: Introdotto dal n. I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
+[^16]: Introdotto dalla cifra I della LF del 4 ott. 1996, in vigore dal 1° mag. 1997 (RU 1997 1028; FF 1996 II 1273).
+[^17]: Nuovo testo giusta la cifra I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
+[^18]: Abrogato dalla cifra II n. 11 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
+[^19]: Nuova espr giusta la cifra I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425). Di detta mod. è tenuto conto in tutto il presente testo.
+[^20]: Introdotto dalla cifra I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
 [^21]: Nuovo testo giusta l’all. del DF del 19 mar. 2021 approva l’Atto di Ginevra dell’Accordo di Lisbona sulle denominazioni d’origine e le indicazioni geografiche e lo traspone nel diritto svizzero, in vigore dal 1° dic. 2021 (RU 2021 742; FF 2020 5215).
 [^22]: RS 910.1
 [^23]: Nuovo testo giusta l’appendice n. 2 della LF del 24 mar. 1995 sullo statuto e sui compiti dell’Istituto federale della proprietà intellettuale, in vigore dal 1° gen. 1996 (RU 1995 5050; FF 1994 III 873).
 [^24]: Abrogato dall’appendice n. 2 della LF del 24 mar. 1995 sullo statuto e sui compiti dell’Istituto federale della proprietà intellettuale, con effetto dal 1° ott. 1996 (RU 1995 5050; FF 1994 III 873).
-[^25]: Introdotta dal n. I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
-[^26]: Introdotto dal n. I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
-[^27]: Introdotta dal n. I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
-[^28]: Introdotta dal n. I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
-[^29]: Introdotta dal n. I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
-[^30]: Introdotto dal n. I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
-[^31]: Introdotto dal n. I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
-[^32]: Introdotto dal n. I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
+[^25]: Introdotta dalla cifra I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
+[^26]: Introdotto dalla cifra I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
+[^27]: Introdotta dalla cifra I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
+[^28]: Introdotta dalla cifra I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
+[^29]: Introdotta dalla cifra I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
+[^30]: Introdotto dalla cifra I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
+[^31]: Introdotto dalla cifra I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
+[^32]: Introdotto dalla cifra I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
 [^33]: Abrogato dall’all. n. 21 della L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
 [^34]: Nuovo testo giusta l’all. n. 4 della LF del 19 dic. 2003 sulla firma elettronica, in vigore dal 1° gen. 2005 (RU 2004 5085; FF 2001 5109).
-[^35]: Nuovo testo giusta l’all. n. II 3 della L del 5 ott. 2001 sul design, in vigore dal 1° lug. 2002 (RU 2002 1456; FF FF 2000 2432).
+[^35]: Nuovo testo giusta l’all. cifra II n. 3 della L del 5 ott. 2001 sul design, in vigore dal 1° lug. 2002 (RU 2002 1456; FF FF 2000 2432).
 [^36]: Nuovo testo giusta l’all. n. 4 della LF del 19 dic. 2003 sulla firma elettronica, in vigore dal 1° gen. 2005 (RU 2004 5085; FF 2001 5109).
 [^37]: RS 172.021
 [^38]: Nuovo testo giusta l’all. n. 3 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
 [^39]: Nuovo testo giusta l’appendice n. 2 della LF del 24 mar. 1995 sullo statuto e sui compiti dell’Istituto federale della proprietà intellettuale, in vigore dal 1° gen. 1996 (RU 1995 5050; FF 1994 III 873).
 [^40]: Introdotta dall’all. n. 3 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
-[^41]: Introdotta dal n. I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
+[^41]: Introdotta dalla cifra I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
 [^42]: Nuovo testo giusta l’all. n. 2 del DF del 28 set. 2018 concernente l’approvazione e l’attuazione della Conv. n. 94 del Consiglio d’Europa sulla notificazione all’estero dei documenti in materia amministrativa, in vigore dal 1° apr. 2019 (RU 2019 975; FF 2017 5061).
 [^43]: Abrogato dall’appendice n. 2 della LF del 24 mar. 1995 sullo statuto e sui compiti dell’Istituto federale della proprietà intellettuale, con effetto dal 1° gen. 1996 (RU 1995 5050; FF 1994 III 873).
-[^44]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° mag. 1997 (RU 1997 1028; FF 1996 II 1273).
+[^44]: Nuovo testo giusta la cifra I della LF del 4 ott. 1996, in vigore dal 1° mag. 1997 (RU 1997 1028; FF 1996 II 1273).
 [^45]: RS 0.232.112.3
 [^46]: RS 0.232.112.4
-[^47]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° mag. 1997 (RU 1997 1028; FF 1996 II 1273).
+[^47]: Nuovo testo giusta la cifra I della LF del 4 ott. 1996, in vigore dal 1° mag. 1997 (RU 1997 1028; FF 1996 II 1273).
 [^48]: RS 0.232.112.3
 [^49]: RS 0.232.112.4
-[^50]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° maggio 1997 (RU 1997 1028; FF 1996 II 1273).
-[^51]: Introdotto dal n. I della LF del 4 ott. 1996, in vigore dal 1° mag. 1997 (RU 1997 1028; FF 1996 II 1273).
+[^50]: Nuovo testo giusta la cifra I della LF del 4 ott. 1996, in vigore dal 1° maggio 1997 (RU 1997 1028; FF 1996 II 1273).
+[^51]: Introdotto dalla cifra I della LF del 4 ott. 1996, in vigore dal 1° mag. 1997 (RU 1997 1028; FF 1996 II 1273).
 [^52]: Nuovo testo giusta l’all. del DF del 19 mar. 2021 che approva l’Atto di Ginevra dell’Accordo di Lisbona sulle denominazioni d’origine e le indicazioni geografiche e lo traspone nel diritto svizzero, in vigore dal 1° dic. 2021 (RU 2021 742; FF 2020 5215).
 [^53]: Introdotto dall’all. del DF del 19 mar. 2021 che approva l’Atto di Ginevra dell’Accordo di Lisbona sulle denominazioni d’origine e le indicazioni geografiche e lo traspone nel diritto svizzero, in vigore dal 1° dic. 2021 (RU 2021 742; FF 2020 5215).
-[^54]: Nuovo testo giusta il n. I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
-[^55]: Introdotto dal n. I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
-[^56]: Introdotto dal n. I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
-[^57]: Nuovo testo giusta il n. I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
-[^58]: Introdotto dal n. I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
-[^59]: Introdotto dal n. I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
-[^60]: [RU 1995 1469; 1996 1725 all. n. 3; 1998 3033 all. n. 5; 2001 2790 all. n. 5; 2002 775; 2003 4803 all. n. 6; 2004 3553; 2005 971; 2006 2197 all. n. 94, 2363 n. II; 2008 785; 2011 5227 n. I 2.8; 2013 3095 all. 1 n. 3. RU 2017 249 all. n. I]. Vedi ora la LF del 20 giu. 2014 (RS 817.0).
-[^61]: Introdotto dal n. I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
-[^62]: Introdotto dal n. I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
+[^54]: Nuovo testo giusta la cifra I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
+[^55]: Introdotto dalla cifra I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
+[^56]: Introdotto dalla cifra I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
+[^57]: Nuovo testo giusta la cifra I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
+[^58]: Introdotto dalla cifra I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
+[^59]: Introdotto dalla cifra I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
+[^60]: [RU 1995 1469; 1996 1725 all. n. 3; 1998 3033 all. n. 5; 2001 2790 all. n. 5; 2002 775; 2003 4803 all. n. 6; 2004 3553; 2005 971; 2006 2197 all. n. 94, 2363 cifra II; 2008 785; 2011 5227 cifra I n. 2.8; 2013 3095 all. 1 n. 3. RU 2017 249 all. cifra I]. Vedi ora la LF del 20 giu. 2014 (RS 817.0).
+[^61]: Introdotto dalla cifra I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
+[^62]: Introdotto dalla cifra I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
 [^63]: RS 910.1
-[^64]: Nuovo testo giusta il n. I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
-[^65]: Introdotto dal n. I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
-[^66]: Nuovo testo giusta il n. I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
+[^64]: Nuovo testo giusta la cifra I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
+[^65]: Introdotto dalla cifra I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
+[^66]: Nuovo testo giusta la cifra I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
 [^67]: Originario art. 51.
 [^68]: Introdotto dall’all. del DF del 19 mar. 2021 che approva l’Atto di Ginevra dell’Accordo di Lisbona sulle denominazioni d’origine e le indicazioni geografiche e lo traspone nel diritto svizzero, in vigore dal 1° dic. 2021 (RU 2021 742; FF 2020 5215).
-[^69]: Originario art. 50a (senza rubrica). Introdotto dal n. I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
+[^69]: Originario art. 50a (senza rubrica). Introdotto dalla cifra I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
 [^70]: Introdotto dall’all. del DF del 19 mar. 2021 che approva l’Atto di Ginevra dell’Accordo di Lisbona sulle denominazioni d’origine e le indicazioni geografiche e lo traspone nel diritto svizzero, in vigore dal 1° dic. 2021 (RU 2021 742; FF 2020 5215).
 [^71]: RS 0.232.111.14
 [^72]: RS 910.1
 [^73]: RS 0.232.111.14
 [^74]: RS 0.232.111.14
-[^75]: Introdotto dal n. I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
+[^75]: Introdotto dalla cifra I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
 [^76]: Introdotto dall’all. n. 3 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
 [^77]: Introdotto dall’all. n. 3 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
-[^78]: Nuovo testo giusta il n. I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
+[^78]: Nuovo testo giusta la cifra I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
 [^79]: Nuovo testo giusta l’all. n. 3 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
 [^80]: RS 220
 [^81]: Introdotto dall’all. n. 3 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
 [^82]: Introdotto dall’all. n. 3 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
-[^83]: Nuovo testo giusta il n. I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
+[^83]: Nuovo testo giusta la cifra I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
 [^84]: Nuovo testo giusta l’all. n. 3 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
-[^85]: Abrogato dall’all. 1 n. II 9 del Codice di procedura civile del 19 dic. 2008, con effetto dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
-[^86]: Nuovo testo giusta l’all. 1 n. II 9 del Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
+[^85]: Abrogato dall’all. 1 cifra II n. 9 del Codice di procedura civile del 19 dic. 2008, con effetto dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
+[^86]: Nuovo testo giusta l’all. 1 cifra II n. 9 del Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
 [^87]: Nuovo testo giusta l’all. n. 3 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
-[^88]: Nuovo testo giusta il n. I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
-[^89]: Nuovo testo giusta il n. I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
-[^90]: Terzo per. abrogato dal n. I 6 della LF del 17 dic. 2021 sull’armonizzazione delle pene, con effetto dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^88]: Nuovo testo giusta la cifra I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
+[^89]: Nuovo testo giusta la cifra I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
+[^90]: Terzo per. abrogato dalla cifra I n. 6 della LF del 17 dic. 2021 sull’armonizzazione delle pene, con effetto dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
 [^91]: Nuovo testo giusta l’all. n. 3 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
-[^92]: Per. abrogato dal n. I 6 della LF del 17 dic. 2021 sull’armonizzazione delle pene, con effetto dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^92]: Per. abrogato dalla cifra I n. 6 della LF del 17 dic. 2021 sull’armonizzazione delle pene, con effetto dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
 [^93]: Nuovo testo giusta l’all. n. 3 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
-[^94]: Abrogato dal n. I della LF del 21 giu. 2013, con effetto dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
+[^94]: Abrogato dalla cifra I della LF del 21 giu. 2013, con effetto dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
 [^95]: Nuovo testo giusta l’all. n. 3 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
 [^96]: Nuovo testo giusta l’all. n. 3 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
-[^97]: Terzo per. abrogato dal n. I 6 della LF del 17 dic. 2021 sull’armonizzazione delle pene, con effetto dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
-[^98]: Nuovo testo giusta il n. I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
-[^99]: Per. abrogato dal n. I 6 della LF del 17 dic. 2021 sull’armonizzazione delle pene, con effetto dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^97]: Terzo per. abrogato dalla cifra I n. 6 della LF del 17 dic. 2021 sull’armonizzazione delle pene, con effetto dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^98]: Nuovo testo giusta la cifra I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
+[^99]: Per. abrogato dalla cifra I n. 6 della LF del 17 dic. 2021 sull’armonizzazione delle pene, con effetto dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
 [^100]: Introdotto dall’all. n. 3 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
 [^101]: RS 313.0
 [^102]: Nuovo testo giusta l’all. n. 3 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
 [^103]: RS 311.0
-[^104]: Nuovo testo giusta il n. I 3 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore il 1° gen. 2022 (RU 2020 2743).
-[^105]: Nuovo testo giusta l’all. n. 3 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
-[^106]: Nuovo testo giusta il n. I 3 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore il 1° gen. 2022 (RU 2020 2743).
-[^107]: Nuova espr. giusta il n. I 3 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore il 1° gen. 2022 (RU 2020 2743). Di detta mod. é tenuto conto in tutto il presente testo.
-[^108]: Nuovo testo giusta il n. I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
-[^109]: Nuovo testo giusta il n. I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
-[^110]: Nuovo testo giusta l’all. n. 3 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
-[^111]: Nuovo testo giusta il n. I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
-[^112]: Introdotto dall’all. n. 3 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
+[^104]: Nuovo testo giusta la cifra I n. 4 della LF del 22 dic. 2023 che introduce una procedura semplificata per la distruzione di piccoli invii nel diritto della proprietà intellettuale, in vigore dal 1° lug. 2025 (RU 2025 313; FF 2023 1184).
+[^105]: Nuovo testo giusta la cifra I n. 4 della LF del 22 dic. 2023 che introduce una procedura semplificata per la distruzione di piccoli invii nel diritto della proprietà intellettuale, in vigore dal 1° lug. 2025 (RU 2025 313; FF 2023 1184).
+[^106]: Nuovo testo giusta la cifra I n. 4 della LF del 22 dic. 2023 che introduce una procedura semplificata per la distruzione di piccoli invii nel diritto della proprietà intellettuale, in vigore dal 1° lug. 2025 (RU 2025 313; FF 2023 1184).
+[^107]: Nuova espr. giusta il n. I 4 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743). Di detta mod. è tenuto conto in tutto il presente testo.
+[^108]: Nuovo testo giusta la cifra I n. 4 della LF del 22 dic. 2023 che introduce una procedura semplificata per la distruzione di piccoli invii nel diritto della proprietà intellettuale, in vigore dal 1° lug. 2025 (RU 2025 313; FF 2023 1184).
+[^109]: Introdotto dall’all. n. 3 della LF del 22 giu. 2007 (RU 2008 2551; FF 2006 1). Nuovo testo giusta la cifra I n. 4 della LF del 22 dic. 2023 che introduce una procedura semplificata per la distruzione di piccoli invii nel diritto della proprietà intellettuale, in vigore dal 1° lug. 2025 (RU 2025 313; FF 2023 1184).
+[^110]: Introdotto dall’all. n. 3 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
+[^111]: Nuovo testo giusta la cifra I n. 4 della LF del 22 dic. 2023 che introduce una procedura semplificata per la distruzione di piccoli invii nel diritto della proprietà intellettuale, in vigore dal 1° lug. 2025 (RU 2025 313; FF 2023 1184).
+[^112]: Nuovo testo giusta la cifra I n. 4 della LF del 22 dic. 2023 che introduce una procedura semplificata per la distruzione di piccoli invii nel diritto della proprietà intellettuale, in vigore dal 1° lug. 2025 (RU 2025 313; FF 2023 1184).
 [^113]: Introdotto dall’all. n. 3 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
-[^114]: Introdotto dall’all. n. 3 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
-[^115]: Introdotto dall’all. n. 3 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
-[^116]: Introdotto dall’all. n. 3 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
-[^117]: Introdotto dall’all. n. 3 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
+[^114]: Nuovo testo giusta la cifra I n. 4 della LF del 22 dic. 2023 che introduce una procedura semplificata per la distruzione di piccoli invii nel diritto della proprietà intellettuale, in vigore dal 1° lug. 2025 (RU 2025 313; FF 2023 1184).
+[^115]: Abrogato dalla cifra I n. 4 della LF del 22 dic. 2023 che introduce una procedura semplificata per la distruzione di piccoli invii nel diritto della proprietà intellettuale, con effetto dal 1° lug. 2025 (RU 2025 313; FF 2023 1184).
+[^116]: Nuovo testo giusta la cifra I n. 4 della LF del 22 dic. 2023 che introduce una procedura semplificata per la distruzione di piccoli invii nel diritto della proprietà intellettuale, in vigore dal 1° lug. 2025 (RU 2025 313; FF 2023 1184).
+[^117]: Abrogato dalla cifra I n. 4 della LF del 22 dic. 2023 che introduce una procedura semplificata per la distruzione di piccoli invii nel diritto della proprietà intellettuale, con effetto dal 1° lug. 2025 (RU 2025 313; FF 2023 1184).
 [^118]: Introdotto dall’all. n. 3 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
-[^119]: Introdotto dall’all. n. 3 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
-[^120]: [CS 2 829; RU 1951 931 art. 1, 1971 1617, 1988 1776 all. n. I lett. e]
-[^121]: Queste modifiche possono essere consultate alla RU 1993 274.
-[^122]: [CS 2 919; RU 2006 2197 all. n. 25, 2008 3437 II 13. RU 2015 3679 all. 3 n. I 1] . Vedi ora la LF del 21 giu. 2013 (RS 232.21).
-[^123]: Abrogato dal n. II 11 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
-[^124]: Introdotto dall’all. n. 3 della LF del 22 giu. 2007 sui brevetti, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
-[^125]: DCF del 23 dic. 1992.
-[^126]: O del 26 apr. 1993 (RU 1993 1839).
+[^119]: Ora: art. 72 cpv. 3 e 4.
+[^120]: Introdotto dall’all. n. 3 della LF del 22 giu. 2007 (RU 2008 2551; FF 2006 1). Nuovo testo giusta la cifra I n. 4 della LF del 22 dic. 2023 che introduce una procedura semplificata per la distruzione di piccoli invii nel diritto della proprietà intellettuale, in vigore dal 1° lug. 2025 (RU 2025 313; FF 2023 1184).
+[^121]: Introdotto dall’all. n. 3 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
+[^122]: Introdotto dall’all. n. 3 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
+[^123]: Nuovo testo giusta la cifra I n. 4 della LF del 22 dic. 2023 che introduce una procedura semplificata per la distruzione di piccoli invii nel diritto della proprietà intellettuale, in vigore dal 1° lug. 2025 (RU 2025 313; FF 2023 1184).
+[^124]: Introdotto dall’all. n. 3 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
+[^125]: Nuovo testo giusta la cifra I n. 4 della LF del 22 dic. 2023 che introduce una procedura semplificata per la distruzione di piccoli invii nel diritto della proprietà intellettuale, in vigore dal 1° lug. 2025 (RU 2025 313; FF 2023 1184).
+[^126]: Nuovo testo giusta la cifra I n. 4 della LF del 22 dic. 2023 che introduce una procedura semplificata per la distruzione di piccoli invii nel diritto della proprietà intellettuale, in vigore dal 1° lug. 2025 (RU 2025 313; FF 2023 1184).
+[^127]: Introdotto dalla cifra I n. 4 della LF del 22 dic. 2023 che introduce una procedura semplificata per la distruzione di piccoli invii nel diritto della proprietà intellettuale, in vigore dal 1° lug. 2025 (RU 2025 313; FF 2023 1184).
+[^128]: [CS 2 829; RU 1951 931 art. 1, 1971 1617, 1988 1776 all. cifra I lett. e]
+[^129]: Queste modifiche possono essere consultate alla RU 1993 274.
+[^130]: [CS 2 919; RU 2006 2197 all. n. 25, 2008 3437 II 13. RU 2015 3679 all. 3 cifra I n. 1] . Vedi ora la LF del 21 giu. 2013 (RS 232.21).
+[^131]: Abrogato dalla cifra II n. 11 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
+[^132]: Introdotto dall’all. n. 3 della LF del 22 giu. 2007 sui brevetti, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
+[^133]: DCF del 23 dic. 1992.
+[^134]: O del 26 apr. 1993 (RU 1993 1839).

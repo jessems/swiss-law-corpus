@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/274_274_274"
 title: "Loi fédérale du 28 août 1992 sur la protection des marques et des indications de provenance (Loi sur la protection des marques, LPM)"
 short: "LPM"
 lang: "fr"
-version: "2023-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/274_274_274/20230701/fr/xml/fedlex-data-admin-ch-eli-cc-1993-274_274_274-20230701-fr-xml-3.xml"
+version: "2025-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/274_274_274/20250701/fr/xml/fedlex-data-admin-ch-eli-cc-1993-274_274_274-20250701-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>sur la protection des marques et des indications<br>de provena
 
 (Loi sur la protection des marques, LPM)
 
-du 28 août 1992 (État le 1<sup>er</sup> juillet 2023)
+du 28 août 1992 (État le 1<sup>er</sup> juillet 2025)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -506,7 +506,7 @@ L’enregistrement international peut être transformé en demande d’enregistr
 
 # Titre 2 Indications de provenance et indications géographiques[^55]
 
-# Chapitre 1 Dispositions générales[^56]
+## Chapitre 1 Dispositions générales[^56]
 
 ###### Art. 47 Principe
 
@@ -888,81 +888,122 @@ L’art. 69 du code pénal[^106] est applicable; le juge peut ordonner la confis
 
 La poursuite pénale incombe aux cantons.
 
-## Chapitre 3 <br>Intervention de l’Office fédéral de la douane et de la sécurité <br>des frontières[^107]
+## Chapitre 3 <br>Interventions lors de l’introduction de produits sur le territoire douanier ou de leur acheminement hors de celui‑ci[^107]
 
 ###### Art. 70[^108] Dénonciation d’envois suspects
 
-<sup>1</sup> L’Office fédéral de la douane et de la sécurité des frontières (OFDF) est habilité à informer le titulaire d’une marque, l’ayant droit à une indication de provenance ou une partie qui a qualité pour intenter une action en vertu de l’art. 56 lorsqu’il y a lieu de soupçonner que l’introduction dans le territoire douanier suisse de produits sur lesquels la marque ou l’indication de provenance a été illicitement apposée ou leur sortie sont imminentes.[^109]
+<sup>1</sup> L’Office fédéral de la douane et de la sécurité des frontières (OFDF) est habilité à informer le titulaire d’une marque, l’ayant droit à une indication de provenance ou une partie qui a qualité pour intenter une action en vertu de l’art. 56 lorsqu’il y a lieu de soupçonner que l’introduction sur le territoire douanier de produits désignés illicitement par une marque ou une indication de provenance ou l’acheminement de tels produits hors du territoire douanier sont imminents.
 
-<sup>2</sup> Dans ce cas, il est habilité à retenir les produits pendant trois jours ouvrables afin de permettre au titulaire de la marque, à l’ayant droit à l’indication de provenance ou à une association professionnelle ou économique ayant qualité pour intenter une action en vertu de l’art. 56 de déposer une demande conformément à l’art. 71.
+<sup>2</sup> Dans ce cas, il est habilité à retenir les produits pendant trois jours ouvrables afin de permettre au titulaire de la marque, à l’ayant droit à l’indication de provenance ou à une partie qui a qualité pour intenter une action en vertu de l’art. 56 de déposer une demande au sens de l’art. 71.
 
-###### Art. 71 Demande d’intervention
+###### Art. 71[^109] Demande d’intervention
 
-<sup>1</sup> Lorsque le titulaire d’une marque, le preneur de licence qui a qualité pour agir, l’ayant droit à une indication de provenance ou une partie qui a qualité pour intenter une action en vertu de l’art. 56 ont des indices sérieux permettant de soupçonner que l’introduction dans le territoire douanier suisse de produits sur lesquels la marque ou l’indication de provenance a été illicitement apposée ou leur sortie sont imminentes, ils peuvent demander par écrit à l’OFDF[^110] de refuser la mainlevée de ces produits.[^111]
+<sup>1</sup> Lorsque le titulaire d’une marque, le preneur de licence qui a qualité pour agir, l’ayant droit à une indication de provenance ou une partie qui a qualité pour intenter une action en vertu de l’art. 56 a des indices concrets que l’introduction sur le territoire douanier de produits désignés illicitement par une marque ou une indication de provenance ou l’acheminement de tels produits hors du territoire douanier sont imminents, il peut demander par écrit à l’OFDF de refuser la mainlevée des produits.
 
-<sup>2</sup> Le requérant fournira à l’OFDF toutes les indications dont il dispose et dont celui-ci a besoin pour statuer sur sa demande; il lui remettra notamment une description précise des produits.
+<sup>2</sup>
 
-<sup>3</sup> L’OFDF statue définitivement. Il peut percevoir un émolument pour couvrir les frais administratifs.
+Le requérant peut par la même occasion demander par écrit que les produits soient détruits:
 
-###### Art. 72[^112] Rétention des produits
+- a. selon la procédure ordinaire (art. 72*c* à 72*h*), ou
+- b. selon la procédure simplifiée (art. 72*i*) s’il s’agit d’un petit envoi.
 
-<sup>1</sup> Lorsque, à la suite d’une demande d’intervention au sens de l’art. 71, al. 1, l’OFDF a des raisons fondées de soupçonner l’introduction dans le territoire douanier suisse de produits sur lesquels une marque ou une indication de provenance a été illicitement apposée ou leur sortie, il en informe le requérant, d’une part, et le déclarant, le possesseur ou le propriétaire des produits, d’autre part.[^113]
+<sup>3</sup> Dans la demande visée à l’al. 2, il peut exiger que les produits lui soient remis afin qu’il les détruise lui-même.
 
-<sup>2</sup> Afin de permettre au requérant d’obtenir des mesures provisionnelles, il retient les produits durant dix jours ouvrables au plus à compter du moment de l’information au sens de l’al. 1.
+<sup>4</sup> La demande visée à l’al. 2, let. a, ne donne pas lieu à une prolongation des délais prévus à l’art. 72, al. 3 et 4, pour l’obtention de mesures provisionnelles.
 
-<sup>3</sup> Si les circonstances le justifient, il peut retenir les produits en cause pendant une durée supplémentaire de dix jours ouvrables au plus.
+<sup>5</sup> Le Conseil fédéral détermine ce qu’il faut entendre par petit envoi; ce faisant, il tient compte notamment du nombre d’unités contenues dans un envoi.
 
-###### Art. 72a[^114] Échantillons
+<sup>6</sup> Le requérant fournit à l’OFDF toutes les indications dont il dispose et dont celui-ci a besoin pour statuer sur la demande, notamment une description précise des produits.
 
-<sup>1</sup> Sur demande, l’OFDF est habilité, pendant la durée de la rétention des produits, à remettre ou à envoyer au requérant des échantillons à des fins d’examen ou à le laisser examiner sur place les produits retenus.
+<sup>7</sup> L’OFDF statue définitivement sur la demande. Il peut percevoir un émolument pour couvrir les frais administratifs.
 
-<sup>2</sup> Les échantillons sont prélevés et envoyés aux frais du requérant.
+###### Art. 72[^110] Rétention des produits
 
-<sup>3</sup> Une fois l’examen des échantillons effectué, ceux-ci doivent être restitués, pour autant que cela se justifie. Si des échantillons demeurent chez le requérant, ils sont soumis aux dispositions de la législation douanière.
+<sup>1</sup>
 
-###### Art. 72b[^115] Protection des secrets de fabrication ou d’affaires
+Lorsque, à la suite d’une demande d’intervention au sens de l’art. 71, al. 1, l’OFDF a des raisons de soupçonner que les produits destinés à être introduits sur le territoire douanier ou à être acheminés hors de celui-ci sont désignés illicitement par une marque ou une indication de provenance, il:
 
-<sup>1</sup> En même temps que la communication visée à l’art. 72, al. 1 l’OFDF informe le déclarant, le possesseur ou le propriétaire des produits de la possibilité, prévue à l’art. 72*a*, al. 1, de remettre des échantillons au requérant ou de le laisser examiner sur place les produits retenus.
+- a. retient les produits, et
+- b. en informe le requérant, d’une part, et le déclarant, le possesseur ou le propriétaire des produits, de l’autre.
+
+<sup>2</sup> Si une demande de destruction d’un petit envoi (art. 71, al. 2, let. b) a été déposée avec la demande d’intervention visée à l’art. 71, al. 1, la procédure est régie uniquement par l’art. 72*i*.
+
+<sup>3</sup> Afin de permettre au requérant d’obtenir des mesures provisionnelles, l’OFDF retient les produits durant dix jours ouvrables au plus à compter du moment où il l’a informé conformément à l’al. 1, let. b.
+
+<sup>4</sup> Si les circonstances le justifient, il peut prolonger ce délai de dix jours ouvrables au plus.
+
+<sup>5</sup> Lorsqu’il s’agit d’un petit envoi, il peut confier à l’IPI la responsabilité d’informer le requérant conformément à l’al. 1, let. b, et de conduire la suite de la procédure.
+
+###### Art. 72a[^111] Spécimens ou échantillons
+
+<sup>1</sup> Sur demande, l’OFDF est habilité, pendant la durée de la rétention des produits, à remettre ou à envoyer au requérant des spécimens ou des échantillons à des fins d’examen ou à le laisser examiner sur place les produits retenus.
+
+<sup>2</sup> Le requérant supporte les frais liés au prélèvement et à l’envoi des spécimens ou des échantillons.
+
+<sup>3</sup> Une fois l’examen des spécimens ou des échantillons effectué, ceux-ci doivent être restitués, pour autant que cela se justifie. Si des spécimens ou des échantillons demeurent chez le requérant, ils sont soumis aux dispositions de la législation douanière.
+
+###### Art. 72b[^112] Protection des secrets de fabrication ou d’affaires
+
+<sup>1</sup> En même temps que la communication visée à l’art. 72, al. 1, l’OFDF informe le déclarant, le possesseur ou le propriétaire des produits de la possibilité, prévue à l’art. 72*a*, al. 1, de remettre des spécimens ou des échantillons au requérant ou de le laisser examiner sur place les produits retenus.[^113]
 
 <sup>2</sup> Le déclarant, le possesseur ou le propriétaire des produits peut demander d’assister à l’examen afin de protéger ses secrets de fabrication ou d’affaires.
 
-<sup>3</sup> Sur demande motivée du déclarant, du possesseur ou du propriétaire des produits, l’OFDF peut refuser la remise d’échantillons.
+<sup>3</sup> Sur demande motivée du déclarant, du possesseur ou du propriétaire des produits, l’OFDF peut refuser la remise de spécimens ou d’échantillons.[^114]
 
-###### Art. 72c[^116] Demande de destruction des produits
+###### Art. 72c[^115] Information concernant la demande de destruction des produits[^116]
 
-<sup>1</sup> Lorsqu’il dépose une demande au sens de l’art. 71, al. 1 le requérant peut demander par écrit à l’OFDF la destruction des produits.
+<sup>1</sup> …[^117]
 
-<sup>2</sup> Lorsqu’une demande de destruction est déposée, l’OFDF en informe le déclarant, le possesseur ou le propriétaire des produits dans le cadre de l’information visée à l’art. 72, al. 1.
+<sup>2</sup> Lorsqu’une demande de destruction est déposée, l’OFDF[^118] en informe le déclarant, le possesseur ou le propriétaire des produits dans le cadre de l’information visée à l’art. 72, al. 1.
 
-<sup>3</sup> La demande de destruction ne donne pas lieu à une prolongation des délais prévus à l’art. 72, al. 2 et 3 pour l’obtention de mesures provisionnelles.
+<sup>3</sup> …[^119]
 
-###### Art. 72d[^117] Approbation
+###### Art. 72d[^120] Approbation
 
 <sup>1</sup> La destruction des produits requiert l’approbation du déclarant, du possesseur ou du propriétaire.
 
-<sup>2</sup> L’approbation est réputée acquise lorsque le déclarant, le possesseur ou le propriétaire des produits ne s’oppose pas expressément à leur destruction dans les délais prévus à l’art. 72, al. 2 et 3.
+<sup>2</sup> L’approbation est réputée acquise lorsque le déclarant, le possesseur ou le propriétaire des produits ne s’oppose pas expressément à leur destruction dans les délais prévus à l’art. 72, al. 2 et 3[^121].
 
-###### Art. 72e[^118] Moyens de preuve
+###### Art. 72e[^122] Moyens de preuve
 
-Avant la destruction des produits, l’OFDF prélève des échantillons et les conserve en tant que moyens de preuve en vue d’une éventuelle action en dommages-intérêts.
+Avant la destruction des produits, l’OFDF prélève des spécimens ou des échantillons et les conserve en tant que moyens de preuve en vue d’une éventuelle action en dommages-intérêts.
 
-###### Art. 72f[^119] Dommages-intérêts
+###### Art. 72f[^123] Dommages-intérêts
 
 <sup>1</sup> Si la destruction des produits se révèle infondée, le requérant répond seul du dommage qui en résulte.
 
-<sup>2</sup> Si le déclarant, le possesseur ou le propriétaire des produits donne son approbation par écrit à leur destruction et que celle-ci se révèle par la suite infondée, le requérant ne peut être tenu de verser des dommages-intérêts.
+<sup>2</sup> Si le déclarant, le possesseur ou le propriétaire des produits donne son approbation par écrit pour leur destruction et si celle-ci se révèle par la suite infondée, le requérant ne peut être tenu de verser des dommages-intérêts.[^124]
 
-###### Art. 72g[^120] Coûts
+###### Art. 72g[^125] Coûts
 
 <sup>1</sup> Le requérant supporte les frais liés à la destruction des produits.
 
-<sup>2</sup> La question des coûts liés au prélèvement et à la conservation des échantillons au sens de l’art. 72*e* est tranchée par le juge dans le cadre de l’appréciation des dommages-intérêts visés à l’art. 72*f*, al. 1.
+<sup>2</sup> La question des coûts liés au prélèvement et à la conservation des spécimens ou des échantillons au sens de l’art. 72*e* est tranchée par le juge dans le cadre de l’appréciation des dommages-intérêts visés à l’art. 72*f*, al. 1.[^126]
 
-###### Art. 72h[^121] Déclaration de responsabilité et dommages-intérêts
+###### Art. 72h[^127] Déclaration de responsabilité et dommages-intérêts
 
 <sup>1</sup> Si la rétention des produits risque d’occasionner un dommage, l’OFDF peut la subordonner à la condition que le requérant lui fournisse une déclaration de responsabilité. Si les circonstances le justifient, il peut, en lieu et place, exiger du requérant qu’il fournisse des sûretés adéquates.
 
-<sup>2</sup> Le requérant est tenu de réparer le dommage causé par la rétention des produits et par le prélèvement d’échantillons si des mesures provisionnelles n’ont pas été ordonnées ou si elles se sont révélées infondées.
+<sup>2</sup> Le requérant est tenu de réparer le dommage causé par la rétention des produits et par le prélèvement de spécimens ou d’échantillons si des mesures provisionnelles n’ont pas été ordonnées ou si elles se sont révélées infondées.[^128]
+
+###### Art. 72i[^129] Procédure simplifiée de destruction de petits envois
+
+<sup>1</sup>
+
+S’il s’agit d’un petit envoi, l’OFDF retient les produits:
+
+- a. si, à la suite d’une demande d’intervention au sens de l’art. 71, al. 1, il a des raisons de soupçonner que ces produits destinés à être introduits sur le territoire douanier ou à être acheminés hors de celui-ci sont désignés illicitement par une marque ou une indication de provenance, et
+- b. si une demande de destruction d’un petit envoi (art. 71, al. 2, let. b) a été déposée.
+
+<sup>2</sup> Il peut confier à l’IPI la responsabilité de la suite de la procédure.
+
+<sup>3</sup> L’autorité compétente informe le déclarant, le possesseur ou le propriétaire de son soupçon et de la rétention des produits et lui signifie que les produits seront détruits s’il ne s’y oppose pas expressément dans les dix jours ouvrables à compter de la réception de l’information.
+
+<sup>4</sup> Si le déclarant, le possesseur ou le propriétaire s’oppose expressément à la destruction dans le délai visé à l’al. 3, l’autorité compétente en informe le requérant. Pour la suite de la procédure, les art. 72, al. 3 et 4, 72*a*, 72*b* et 72*h* s’appliquent par analogie.
+
+<sup>5</sup> Si le déclarant, le possesseur ou le propriétaire consent à la destruction ou s’il ne donne pas son avis dans le délai prévu à l’al. 3, l’autorité compétente détruit les produits aux frais du requérant au plus tôt trois mois à compter de l’information visée à l’al. 3 ou les confie au requérant en vue de leur destruction si celui-ci l’a requis conformément à l’art. 71, al. 3. Toute demande de dommages-intérêts du requérant à l’égard du déclarant, du possesseur ou du propriétaire est exclue.
+
+<sup>6</sup> L’autorité compétente informe le requérant de la quantité des produits détruits en vertu de l’al. 5, de leur nature ainsi que des expéditeurs en Suisse ou à l’étranger.
 
 # Titre 4 Dispositions finales
 
@@ -976,13 +1017,13 @@ Le Conseil fédéral édicte les dispositions d’exécution.
 
 ###### Art. 74 Abrogation du droit en vigueur
 
-La loi fédérale du 26 septembre 1890[^122] concernant la protection des marques de fabrique et de commerce, des indications de provenance et des mentions de récompenses industrielles est abrogée. Cependant, l’art. 16<sup>bis</sup>, al. 2, reste applicable jusqu’à l’entrée en vigueur de l’art. 36 de la présente loi.
+La loi fédérale du 26 septembre 1890[^130] concernant la protection des marques de fabrique et de commerce, des indications de provenance et des mentions de récompenses industrielles est abrogée. Cependant, l’art. 16<sup>bis</sup>, al. 2, reste applicable jusqu’à l’entrée en vigueur de l’art. 36 de la présente loi.
 
 ###### Art. 75 Modification du droit en vigueur
 
-<sup>1.</sup> et 2. …[^123]
+<sup>1.</sup> et 2. …[^131]
 
-<sup>3.</sup> Dans tous les actes législatifs, l’expression «*marque de fabrique et de com**merce*» est remplacée par l’expression «*marque*», à l’exception des art. 1 et 2 de la loi fédérale du 5 juin 1931 pour la protection des armoiries publiques et autres signes publics[^124]. Les actes législatifs concernés seront adaptés à la prochaine occasion.
+<sup>3.</sup> Dans tous les actes législatifs, l’expression «*marque de fabrique et de com**merce*» est remplacée par l’expression «*marque*», à l’exception des art. 1 et 2 de la loi fédérale du 5 juin 1931 pour la protection des armoiries publiques et autres signes publics[^132]. Les actes législatifs concernés seront adaptés à la prochaine occasion.
 
 ## Chapitre 3 Dispositions transitoires
 
@@ -1008,9 +1049,9 @@ Si les demandes d’enregistrement concernant des marques exclues de l’enregis
 
 <sup>1</sup> Celui qui, avant l’entrée en vigueur de la présente loi, a le premier utilisé une marque sur des produits ou leur emballage ou pour des services jouit d’un droit qui prime celui du premier déposant, à condition de déposer la marque dans les deux ans suivant l’entrée en vigueur de la présente loi et d’indiquer le moment à partir duquel la marque a été utilisée.
 
-<sup>2</sup> …[^125]
+<sup>2</sup> …[^133]
 
-###### Art. 78a[^126] Qualité pour agir des preneurs de licence
+###### Art. 78a[^134] Qualité pour agir des preneurs de licence
 
 Les art. 55, al. 4 et 59, al. 5, ne sont applicables qu’aux contrats de licence conclus ou confirmés après l’entrée en vigueur de la modification du 22 juin 2007 de la présente loi.
 
@@ -1022,9 +1063,9 @@ Les art. 55, al. 4 et 59, al. 5, ne sont applicables qu’aux contrats de licenc
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> avril 1993[^127]
+Date de l’entrée en vigueur: 1<sup>er</sup> avril 1993[^135]
 
-Art. 36: 1<sup>er</sup> janvier 1994[^128]
+Art. 36: 1<sup>er</sup> janvier 1994[^136]
 
 [^1]: RS 101
 [^2]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2017 (RO 2015 3631; FF 2009 7711).
@@ -1132,25 +1173,33 @@ Art. 36: 1<sup>er</sup> janvier 1994[^128]
 [^104]: RS 313.0
 [^105]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
 [^106]: RS 311.0
-[^107]: Nouvelle teneur selon le ch. I 3 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743).
-[^108]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
-[^109]: Nouvelle teneur selon le ch. I 3 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743).
-[^110]: Nouvelle expression selon le ch. I 3 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743). Il a été tenu compte de cette mod. dans tout le texte.
-[^111]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2017 (RO 2015 3631; FF 2009 7711).
-[^112]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
-[^113]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2017 (RO 2015 3631; FF 2009 7711).
-[^114]: Introduit par l’annexe ch. 3 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
+[^107]: Nouvelle teneur selon le ch. I 4 de la LF du 22 déc. 2023 sur l’introduction d’une procédure simplifiée de destruction de petits envois dans le droit de la propriété intellectuelle, en vigueur depuis le 1er juil. 2025 (RO 2025 313; FF 2023 1184).
+[^108]: Nouvelle teneur selon le ch. I 4 de la LF du 22 déc. 2023 sur l’introduction d’une procédure simplifiée de destruction de petits envois dans le droit de la propriété intellectuelle, en vigueur depuis le 1er juil. 2025 (RO 2025 313; FF 2023 1184).
+[^109]: Nouvelle teneur selon le ch. I 4 de la LF du 22 déc. 2023 sur l’introduction d’une procédure simplifiée de destruction de petits envois dans le droit de la propriété intellectuelle, en vigueur depuis le 1er juil. 2025 (RO 2025 313; FF 2023 1184).
+[^110]: Nouvelle teneur selon le ch. I 4 de la LF du 22 déc. 2023 sur l’introduction d’une procédure simplifiée de destruction de petits envois dans le droit de la propriété intellectuelle, en vigueur depuis le 1er juil. 2025 (RO 2025 313; FF 2023 1184).
+[^111]: Introduit par l’annexe ch. 3 de la LF du 22 juin 2007 (RO 2008 2551; FF 2006 1). Nouvelle teneur selon le ch. I 4 de la LF du 22 déc. 2023 sur l’introduction d’une procédure simplifiée de destruction de petits envois dans le droit de la propriété intellectuelle, en vigueur depuis le 1er juil. 2025 (RO 2025 313; FF 2023 1184).
+[^112]: Introduit par l’annexe ch. 3 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
+[^113]: Nouvelle teneur selon le ch. I 4 de la LF du 22 déc. 2023 sur l’introduction d’une procédure simplifiée de destruction de petits envois dans le droit de la propriété intellectuelle, en vigueur depuis le 1er juil. 2025 (RO 2025 313; FF 2023 1184).
+[^114]: Nouvelle teneur selon le ch. I 4 de la LF du 22 déc. 2023 sur l’introduction d’une procédure simplifiée de destruction de petits envois dans le droit de la propriété intellectuelle, en vigueur depuis le 1er juil. 2025 (RO 2025 313; FF 2023 1184).
 [^115]: Introduit par l’annexe ch. 3 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
-[^116]: Introduit par l’annexe ch. 3 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
-[^117]: Introduit par l’annexe ch. 3 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
-[^118]: Introduit par l’annexe ch. 3 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
-[^119]: Introduit par l’annexe ch. 3 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
+[^116]: Nouvelle teneur selon le ch. I 4 de la LF du 22 déc. 2023 sur l’introduction d’une procédure simplifiée de destruction de petits envois dans le droit de la propriété intellectuelle, en vigueur depuis le 1er juil. 2025 (RO 2025 313; FF 2023 1184).
+[^117]: Abrogé par le ch. I 4 de la LF du 22 déc. 2023 sur l’introduction d’une procédure simplifiée de destruction de petits envois dans le droit de la propriété intellectuelle, avec effet au 1er juil. 2025 (RO 2025 313; FF 2023 1184).
+[^118]: Nouvelle expression selon le ch. I 3 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743). Il a été tenu compte de cette mod. dans tout le texte.
+[^119]: Abrogé par le ch. I 4 de la LF du 22 déc. 2023 sur l’introduction d’une procédure simplifiée de destruction de petits envois dans le droit de la propriété intellectuelle, avec effet au 1er juil. 2025 (RO 2025 313; FF 2023 1184).
 [^120]: Introduit par l’annexe ch. 3 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
-[^121]: Introduit par l’annexe ch. 3 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
-[^122]: [RS 2 837; RO 1951 906 art. 1, 1971 1617, 1988 1776 annexe ch. I let. e]
-[^123]: Ces mod. peuvent être consultées au RO 1993 274.
-[^124]: [RS 2 928; RO 2006 2197 annexe ch. 25, 2008 3437 ch. II 13. RO 2015 3679 annexe 3 ch. I al. 1]. Voir actuellement la L du 21 juin 2013 sur la protection des armoiries (RS 232.21).
-[^125]: Abrogé par le ch. II 11 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
-[^126]: Introduit par l’annexe ch. 3 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
-[^127]: ACF du 23 déc. 1992
-[^128]: O du 26 avr. 1993 (RO 1993 1839)
+[^121]: Actuellement: art. 72, al. 3 et 4.
+[^122]: Introduit par l’annexe ch. 3 de la LF du 22 juin 2007 (RO 2008 2551; FF 2006 1). Nouvelle teneur selon le ch. I 4 de la LF du 22 déc. 2023 sur l’introduction d’une procédure simplifiée de destruction de petits envois dans le droit de la propriété intellectuelle, en vigueur depuis le 1er juil. 2025 (RO 2025 313; FF 2023 1184).
+[^123]: Introduit par l’annexe ch. 3 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
+[^124]: Nouvelle teneur selon le ch. I 4 de la LF du 22 déc. 2023 sur l’introduction d’une procédure simplifiée de destruction de petits envois dans le droit de la propriété intellectuelle, en vigueur depuis le 1er juil. 2025 (RO 2025 313; FF 2023 1184).
+[^125]: Introduit par l’annexe ch. 3 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
+[^126]: Nouvelle teneur selon le ch. I 4 de la LF du 22 déc. 2023 sur l’introduction d’une procédure simplifiée de destruction de petits envois dans le droit de la propriété intellectuelle, en vigueur depuis le 1er juil. 2025 (RO 2025 313; FF 2023 1184).
+[^127]: Introduit par l’annexe ch. 3 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
+[^128]: Nouvelle teneur selon le ch. I 4 de la LF du 22 déc. 2023 sur l’introduction d’une procédure simplifiée de destruction de petits envois dans le droit de la propriété intellectuelle, en vigueur depuis le 1er juil. 2025 (RO 2025 313; FF 2023 1184).
+[^129]: Introduit par le ch. I 4 de la LF du 22 déc. 2023 sur l’introduction d’une procédure simplifiée de destruction de petits envois dans le droit de la propriété intellectuelle, en vigueur depuis le 1er juil. 2025 (RO 2025 313; FF 2023 1184).
+[^130]: [RS 2 837; RO 1951 906 art. 1, 1971 1617, 1988 1776 annexe ch. I let. e]
+[^131]: Ces mod. peuvent être consultées au RO 1993 274.
+[^132]: [RS 2 928; RO 2006 2197 annexe ch. 25, 2008 3437 ch. II 13. RO 2015 3679 annexe 3 ch. I al. 1]. Voir actuellement la L du 21 juin 2013 sur la protection des armoiries (RS 232.21).
+[^133]: Abrogé par le ch. II 11 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
+[^134]: Introduit par l’annexe ch. 3 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
+[^135]: ACF du 23 déc. 1992
+[^136]: O du 26 avr. 1993 (RO 1993 1839)
