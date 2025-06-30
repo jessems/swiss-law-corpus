@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/153"
 title: "Federal Act of 23 June 2000 on the Free Movement of Lawyers (Lawyers Act, FMLA)"
 short: "FMLA"
 lang: "en"
-version: "2023-01-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/153/20230123/en/xml/fedlex-data-admin-ch-eli-cc-2002-153-20230123-en-xml-2.xml"
+version: "2025-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/153/20250701/en/xml/fedlex-data-admin-ch-eli-cc-2002-153-20250701-en-xml.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Federal Act<br>on the Free Movement of Lawyers
 
 (Lawyers Act, FMLA)
 
-of 23 June 2000 (Status as of 23 January 2023)
+of 23 June 2000 (Status as of 1 July 2025)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -41,11 +41,12 @@ This Act guarantees free movement for lawyers and set outs the principles for pr
 It sets out the modalities by which parties may be represented before judicial authorities by lawyers who:
 
 - a. are citizens of member states of the European Union (EU) or of the European Free Trade Association (EFTA);
-- b. are citizens of the United Kingdom of Great Britain and Northern Ireland who are covered by Part Four of the Agreement of 25 February 2019[^4] between the Swiss Confederation and the United Kingdom of Great Britain and Northern Ireland on Citizens’ Rights following the Withdrawal of the United Kingdom from the European Union and the Free Movement of Persons Agreement.[^5]
+- b. are citizens of the United Kingdom of Great Britain and Northern Ireland who are covered by Part Four of the Agreement of 25 February 2019[^4] between the Swiss Confederation and the United Kingdom of Great Britain and Northern Ireland on Citizens’ Rights following the Withdrawal of the United Kingdom from the European Union and the Free Movement of Persons Agreement;
+- c.[^5] who are covered by Annex A to the Agreement of 14 June 2023[^6] between the Swiss Confederation and the United Kingdom of Great Britain and Northern Ireland on the Recognition of Professional Qualifications.[^7]
 
-<sup>3</sup> These modalities also apply to Swiss citizens who are entitled to practise the profession of a lawyer in a member state of the EU or of EFTA[^6] under any of the professional titles listed in the Annex.
+<sup>3</sup> These modalities also apply to Swiss citizens who are entitled to practise the profession of a lawyer in a member state of the EU or of EFTA[^8] under any of the professional titles listed in the Annex.
 
-<sup>4</sup> The provisions on lawyers from EU or EFTA member states also apply mutatis mutandis to lawyers from the United Kingdom in accordance with paragraph 2 letter b.[^7]
+<sup>4</sup> The provisions on lawyers from EU or EFTA member states also apply mutatis mutandis to lawyers from the United Kingdom in accordance with paragraph 2 letters b and c; this does not apply to the provisions on free movement of services (Arts 21 and 22).[^9]
 
 ###### Art. 3 Relationship with cantonal law
 
@@ -85,7 +86,7 @@ The roll shall contain the following personal data:
 
 <sup>4</sup> The lawyers’ association of the canton concerned also has the right to object to a lawyer’s entry on the roll.
 
-###### Art. 7[^8] Professional requirements
+###### Art. 7[^10] Professional requirements
 
 <sup>1</sup>
 
@@ -105,7 +106,7 @@ To be entered on the roll, the lawyer must hold a lawyer’s practising certific
 To be entered on the roll, the lawyer must satisfy the following personal requirements:
 
 - a. they must have the capacity to act;
-- b.[^9] they must not have any criminal conviction for offences incompatible with the profession of being a lawyer, unless this conviction no longer appears on a standard private extract in accordance with Article 41 of the Criminal Records Register Act of 17 June 2016[^10];
+- b.[^11] they must not have any criminal conviction for offences incompatible with the profession of being a lawyer, unless this conviction no longer appears on a standard private extract in accordance with Article 41 of the Criminal Records Register Act of 17 June 2016[^12];
 - c. they must not have any unpaid debt certificates issued against them;
 - d. they must be able to practise as a lawyer independently; they may be an employee only of persons who are also entered on a cantonal roll.
 
@@ -128,9 +129,9 @@ The following bodies and persons may inspect the roll:
 
 <sup>2</sup> Any person is entitled to information on whether a lawyer is entered on the roll and whether a lawyer is subject to a disqualification from practising.
 
-###### Art. 10a[^11] Report
+###### Art. 10a[^13] Report
 
-The data from the roll that is required to assign and use the Business Identification Number in accordance with the Federal Act of 18 June 2010[^12] on the Business Identification Number shall be reported to the Swiss Federal Statistical Office.
+The data from the roll that is required to assign and use the Business Identification Number in accordance with the Federal Act of 18 June 2010[^14] on the Business Identification Number shall be reported to the Swiss Federal Statistical Office.
 
 ###### Art. 11 Professional title
 
@@ -149,7 +150,7 @@ The following professional rules apply to lawyers:
 - c. They shall avoid any conflict between the interests of their clients and persons with whom they have a business or personal relationship.
 - d. They may advertise their services, provided the advertising remains objective and meets a public need for information.
 - e. They shall not enter into any agreement with their client before the conclusion of a legal dispute on sharing in the proceeds from the proceedings as a substitute for their fee; furthermore, they shall not undertake to waive their fee in the event of an unfavourable outcome to the proceedings.
-- f.[^13] They must obtain professional indemnity insurance commensurate with the nature and extent of the risks related to their work; the sum insured must amount to at least one million francs per annum; instead of indemnity insurance, other equivalent security may be provided.
+- f.[^15] They must obtain professional indemnity insurance commensurate with the nature and extent of the risks related to their work; the sum insured must amount to at least one million francs per annum; instead of indemnity insurance, other equivalent security may be provided.
 - g. They are required in the canton on whose roll they are entered to carry out official public defence work and provide legal representation under the legal aid system.
 - h. They shall keep the assets entrusted to them separate from their own assets.
 - i. They shall on taking on a case explain their billing principles to their client and inform their client periodically or on request about the amount of the fee due.
@@ -165,7 +166,7 @@ The following professional rules apply to lawyers:
 
 Each canton shall designate an authority to supervise the lawyers that represent parties before court authorities on its territory.
 
-###### Art. 15[^14] Duty to notify
+###### Art. 15[^16] Duty to notify
 
 <sup>1</sup> The cantonal court and administrative authorities shall immediately notify the supervisory authority for their canton of any failure to meet the personal requirements under Article 8 and of incidents that could breach the professional rules.
 
@@ -318,11 +319,26 @@ In addition to the professional title of the canton on whose roll they are enter
 
 <sup>2</sup> They shall provide for a simple and quick procedure for verifying that the requirements are satisfied for entry on the cantonal lawyers’ roll.
 
+# Section 7a[^17] International Agreements
+
+###### Art. 34a
+
+<sup>1</sup> Within the scope of this Act, the Federal Council may conclude international agreements on the recognition of foreign professional titles that entitle the holder to practise as a lawyer.
+
+<sup>2</sup>
+
+In doing so, it shall ensure in particular that:
+
+- a. lawyers are subject to the professional rules set out in Article 25; and
+- b. entry in the cantonal lawyers’ roll is governed by the principles applicable to lawyers from EU or EFTA member states.
+
+<sup>3</sup> It may issue implementing provisions for these agreements.
+
 # Section 8 Final Provisions
 
 ###### Art. 35 Amendment of current legislation
 
-...[^15]
+...[^18]
 
 ###### Art. 36 Transitional law
 
@@ -332,9 +348,9 @@ Persons who hold a lawyer’s practising certificate under the current cantonal 
 
 <sup>1</sup> This Act is subject to an optional referendum.
 
-<sup>2</sup> The Federal Council shall determine the commencement date. Article 2 paragraphs 2 and 3 and Article 10 paragraph 1 letter b as well as Sections 4, 5 and 6 shall only come into force if the Agreement of 21 June 1999[^16] between the Swiss Confederation of the one part and the European Union and its member states of the other on the Free Movement of Persons comes into force.
+<sup>2</sup> The Federal Council shall determine the commencement date. Article 2 paragraphs 2 and 3 and Article 10 paragraph 1 letter b as well as Sections 4, 5 and 6 shall only come into force if the Agreement of 21 June 1999[^19] between the Swiss Confederation of the one part and the European Union and its member states of the other on the Free Movement of Persons comes into force.
 
-<sup>3</sup> For citizens of member states of EFTA, Article 2 paragraphs 2 and 3 and Article 10 paragraph 1 letter b as well as the Sections 4, 5 and 6 only come into force if the Federal Act of 14 December 2001[^17] in relation to the Provisions on the Free Movement of Persons in the Agreement of 21 June 2001 on the Amendment of the Convention of 4 January 1960 establishing the European Free Trade Association (EFTA) comes in force.[^18]
+<sup>3</sup> For citizens of member states of EFTA, Article 2 paragraphs 2 and 3 and Article 10 paragraph 1 letter b as well as the Sections 4, 5 and 6 only come into force if the Federal Act of 14 December 2001[^20] in relation to the Provisions on the Free Movement of Persons in the Agreement of 21 June 2001 on the Amendment of the Convention of 4 January 1960 establishing the European Free Trade Association (EFTA) comes in force.[^21]
 
 Commencement date: 1 June 2002
 
@@ -342,7 +358,7 @@ Annex
 
 (Art. 21 para. 1 and 27 para. 1)
 
-# List of professional titles in the EU and EFTA member states in accordance with Directives 77/249/EEC and 98/5/EU
+# List of professional titles in the EU<sup>[^22]</sup> and EFTA<sup>[^23]</sup> member states and in the United Kingdom<sup>[^24]</sup>
 
 Belgium Avocat/Advocaat/Rechtsanwalt
 
@@ -358,7 +374,7 @@ Finland Asianajaja/Advokat
 
 France Avocat
 
-Greece 
+Greece Δικηγορος
 
 Ireland Barrister, Solicitor
 
@@ -404,23 +420,29 @@ Hungary Ügyvéd
 
 United Kingdom Advocate/Barrister/Solicitor
 
-Cyprus ό
+Cyprus Δικηγόρος
 
 [^1]: SR 101
 [^2]: SR 0.142.112.681
 [^3]: BBl 1999 6013
 [^4]: SR 0.142.113.672
-[^5]: Amended by Annex No 2 of the FD of 25 Sept. 2020 on the Approval and Implementation of the Agreement between Switzerland and the United Kingdom on Citizens’ Rights following the Withdrawal of the United Kingdom from the European Union and the Free Movement of Persons Agreement, in in force since 1 March 2021 (AS 2021 85; BBl 2020 1029).
-[^6]: Term added by No I of the FA of 22 March 2002, in force since 1 Aug. 2002 (AS 2002 2134; BBl 2002 2637). This amendment has been made throughout the text.
-[^7]: Inserted by Annex No 2 of the FD of 25 Sept. 2020 on the Approval and Implementation of the Agreement between Switzerland and the United Kingdom on Citizens’ Rights following the Withdrawal of the United Kingdom from the European Union and the Free Movement of Persons Agreement, in in force since 1 March 2021 (AS 2021 85; BBl 2020 1029).
-[^8]: Amended by No I of the FA of 23 June 2006, in force since 1 Jan. 2007 (AS 2006 4399; BBl 2005 6621).
-[^9]: Amended by Annex 1 No 13 of the Criminal Records Register Act of 17 June 2016, in force since 23 Jan. 2023 (AS 2022 600; BBl 2014 5713).
-[^10]: SR 330
-[^11]: Inserted by Annex No 3 of the FA of 18 June 2010 on the Business Identification Number, in force since 1 Jan. 2011 (AS 2010 4989; BBl 2009 7855).
-[^12]: SR 431.03
-[^13]: Amended by No I of the FA of 23 June 2006, in force since 1 Jan. 2007 (AS 2006 4399; BBl 2005 6621).
-[^14]: Amended by No I of the FA of 23 June 2006, in force since 1 Jan. 2007 (AS 2006 4399; BBl 2005 6621).
-[^15]: The amendment may be consulted under AS 2002 863.
-[^16]: SR 0.142.112.681
-[^17]: AS 2002 685. This FA came into force on 1 June 2002.
-[^18]: Inserted by No I of the FA of 22 March 2002, in force since 1 Aug. 2002 (AS 2002 2134; BBl 2002 2637).
+[^5]: Inserted by the Annex to the FD of 27 Sept. 2024 on the Approval and Implementation of the Agreement between Switzerland and the United Kingdom on the Recognition of Professional Qualifications, in force since 1 July 2025 (AS 2025 478; BBl 2024 460).
+[^6]: SR 0.412.136.7
+[^7]: Amended by Annex No 2 of the FD of 25 Sept. 2020 on the Approval and Implementation of the Agreement between Switzerland and the United Kingdom on Citizens’ Rights following the Withdrawal of the United Kingdom from the European Union and the Free Movement of Persons Agreement, in force since 1 March 2021 (AS 2021 85; BBl 2020 1029).
+[^8]: Term added by No I of the FA of 22 March 2002, in force since 1 Aug. 2002 (AS 2002 2134; BBl 2002 2637). This amendment has been made throughout the text.
+[^9]: Inserted by Annex No 2 of the FD of 25 Sept. 2020 on the Approval and Implementation of the Agreement between Switzerland and the United Kingdom on Citizens’ Rights following the Withdrawal of the United Kingdom from the European Union and the Free Movement of Persons Agreement, in force since 1 March 2021 (AS 2021 85; BBl 2020 1029). Amended by the Annex to the FD of 27 Sept. 2024 on the Approval and Implementation of the Agreement between Switzerland and the United Kingdom on the Recognition of Professional Qualifications, in force since 1 July 2025 (AS 2025 478; BBl 2024 460).
+[^10]: Amended by No I of the FA of 23 June 2006, in force since 1 Jan. 2007 (AS 2006 4399; BBl 2005 6621).
+[^11]: Amended by Annex 1 No 13 of the Criminal Records Register Act of 17 June 2016, in force since 23 Jan. 2023 (AS 2022 600; BBl 2014 5713).
+[^12]: SR 330
+[^13]: Inserted by Annex No 3 of the FA of 18 June 2010 on the Business Identification Number, in force since 1 Jan. 2011 (AS 2010 4989; BBl 2009 7855).
+[^14]: SR 431.03
+[^15]: Amended by No I of the FA of 23 June 2006, in force since 1 Jan. 2007 (AS 2006 4399; BBl 2005 6621).
+[^16]: Amended by No I of the FA of 23 June 2006, in force since 1 Jan. 2007 (AS 2006 4399; BBl 2005 6621).
+[^17]: Inserted by No I 3 of the FA of 27 Sept. 2024 on the Conclusion of International Agreements on the Recognition of Professional Qualifications, in force since 1 July 2025 (AS 2025 477; BBl 2024 460).
+[^18]: The amendment may be consulted under AS 2002 863.
+[^19]: SR 0.142.112.681
+[^20]: AS 2002 685. This FA came into force on 1 June 2002.
+[^21]: Inserted by No I of the FA of 22 March 2002, in force since 1 Aug. 2002 (AS 2002 2134; BBl 2002 2637).
+[^22]: In accordance with Annex III Section A of the Agreement between the European Community and its Member States, of the one part, and the Swiss Confederation, of the other, on the free movement of persons (SR 0.142.112.681).
+[^23]: In accordance with Annex K Appendix 3 Section A of the Convention of 4 January 1960 establishing the European Free Trade Association (EFTA) (SR 0.632.31).
+[^24]: In accordance with the Agreement of 25 February 2019 between the Swiss Confederation and the United Kingdom of Great Britain and Northern Ireland on the Citizens’ Rights following the Withdrawal of the United Kingdom from the European Union and the Free Movement of Persons Agreement (SR 0.142.113.672) and the Agreement of 14 June 2023 between the Swiss Confederation and the United Kingdom of Great Britain and Northern Ireland on the Recognition of Professional Qualifications (SR 0.412.136.7).

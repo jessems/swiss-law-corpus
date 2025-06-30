@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/153"
 title: "Legge federale del 23 giugno 2000 sulla libera circolazione degli avvocati (Legge sugli avvocati, LLCA)"
 short: "LLCA"
 lang: "it"
-version: "2023-01-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/153/20230123/it/xml/fedlex-data-admin-ch-eli-cc-2002-153-20230123-it-xml-4.xml"
+version: "2025-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/153/20250701/it/xml/fedlex-data-admin-ch-eli-cc-2002-153-20250701-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sulla libera circolazione degli avvocati
 
 (Legge sugli avvocati, LLCA)
 
-del 23 giugno 2000 (Stato 23 gennaio 2023)
+del 23 giugno 2000 (Stato 1° luglio 2025)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -39,11 +39,12 @@ La presente legge garantisce la libera circolazione degli avvocati e stabilisce 
 Determina le modalità secondo cui possono esercitare la rappresentanza in giudizio:
 
 - a. gli avvocati cittadini degli Stati membri dell’Unione europea (UE) o dell’Associazione europea di libero scambio (AELS);
-- b. gli avvocati cittadini del Regno Unito di Gran Bretagna e Irlanda del Nord ai quali si applica la parte quarta dell’Accordo del 25 febbraio 2019[^4] tra la Confederazione Svizzera e il Regno Unito di Gran Bretagna e Irlanda del Nord sui diritti dei cittadini in seguito al recesso del Regno Unito dall’Unione europea e dall’Accordo sulla libera circolazione delle persone.[^5]
+- b. gli avvocati cittadini del Regno Unito di Gran Bretagna e Irlanda del Nord ai quali si applica la parte quarta dell’Accordo del 25 febbraio 2019[^4] tra la Confederazione Svizzera e il Regno Unito di Gran Bretagna e Irlanda del Nord sui diritti dei cittadini in seguito al recesso del Regno Unito dall’Unione europea e dall’Accordo sulla libera circolazione delle persone;
+- c.[^5] gli avvocati di cui all’allegato A dell’Accordo del 14 giugno 2023[^6] tra la Confederazione Svizzera e il Regno Unito di Gran Bretagna e Irlanda del Nord sul riconoscimento delle qualifiche professionali.[^7]
 
-<sup>3</sup> Tali modalità si applicano anche ai cittadini svizzeri abilitati a esercitare l’avvocatura in uno Stato membro dell’UE o dell’AELS[^6] con uno dei titoli professionali elencati nell’allegato.
+<sup>3</sup> Tali modalità si applicano anche ai cittadini svizzeri abilitati a esercitare l’avvocatura in uno Stato membro dell’UE o dell’AELS[^8] con uno dei titoli professionali elencati nell’allegato.
 
-<sup>4</sup> Le disposizioni concernenti gli avvocati cittadini degli Stati membri dell’UE o dell’AELS sono applicabili per analogia agli avvocati cittadini del Regno Unito di cui al capoverso 2 lettera b.[^7]
+<sup>4</sup> Le disposizioni concernenti gli avvocati cittadini degli Stati membri dell’UE o dell’AELS sono applicabili per analogia agli avvocati cittadini del Regno Unito di cui al capoverso 2 lettere b e c, fatte salve le disposizioni riguardanti la prestazione di servizi (art. 21 e 22).[^9]
 
 ###### Art. 3 Rapporti con il diritto cantonale
 
@@ -83,7 +84,7 @@ Il registro contiene i dati personali seguenti:
 
 <sup>4</sup> Le iscrizioni nel registro cantonale possono essere impugnate mediante ricorso anche dall’associazione degli avvocati del Cantone interessato.
 
-###### Art. 7[^8] Condizioni di formazione
+###### Art. 7[^10] Condizioni di formazione
 
 <sup>1</sup>
 
@@ -103,7 +104,7 @@ Per poter essere iscritto nel registro, l’avvocato dev’essere titolare di un
 Per poter essere iscritto nel registro, l’avvocato deve adempiere le condizioni personali seguenti:
 
 - a. avere l’esercizio dei diritti civili;
-- b.[^9] non aver subito condanne penali pronunciate per fatti incompatibili con la professione di avvocato, salvo che tali condanne non figurino più nell’estratto per privati di cui all’articolo 41 della legge del 17 giugno 2016[^10] sul casellario giudiziale;
+- b.[^11] non aver subito condanne penali pronunciate per fatti incompatibili con la professione di avvocato, salvo che tali condanne non figurino più nell’estratto per privati di cui all’articolo 41 della legge del 17 giugno 2016[^12] sul casellario giudiziale;
 - c. non essere gravato da attestati di carenza di beni;
 - d. essere in grado di esercitare in piena indipendenza; può essere impiegato soltanto di persone iscritte a loro volta in un registro cantonale.
 
@@ -126,9 +127,9 @@ Il registro può essere consultato:
 
 <sup>2</sup> Chiunque ha il diritto di sapere se un avvocato è iscritto nel registro e se è sospeso o definitivamente escluso dall’esercizio dell’avvocatura.
 
-###### Art. 10a[^11] Notifica
+###### Art. 10a[^13] Notifica
 
-I dati del registro necessari per l’attribuzione e l’utilizzo del numero d’identificazione delle imprese ai sensi della legge federale del 18 giugno 2010[^12] sul numero d’identificazione delle imprese sono inoltre comunicati all’Ufficio federale di statistica.
+I dati del registro necessari per l’attribuzione e l’utilizzo del numero d’identificazione delle imprese ai sensi della legge federale del 18 giugno 2010[^14] sul numero d’identificazione delle imprese sono inoltre comunicati all’Ufficio federale di statistica.
 
 ###### Art. 11 Denominazione professionale
 
@@ -147,7 +148,7 @@ L’avvocato è soggetto alle regole professionali seguenti:
 - c. evita qualsiasi conflitto tra gli interessi del suo cliente e quelli delle persone con cui ha rapporti professionali o privati;
 - d. può pubblicizzare i servizi offerti, sempreché la pubblicità si limiti a fatti oggettivi e risponda ai bisogni d’informazione del pubblico;
 - e. prima della conclusione di una causa, non può stipulare un accordo nel quale il suo cliente s’impegni a versargli parte dei proventi della causa anziché onorari; non può inoltre impegnarsi a rinunciare all’onorario in caso di soccombenza;
-- f.[^13] dev’essere assicurato contro le conseguenze della sua responsabilità civile professionale secondo la natura e l’entità dei rischi connessi con la sua attività; la copertura assicurativa deve ammontare almeno a 1 milione di franchi all’anno; in luogo dell’assicurazione di responsabilità civile possono essere fornite garanzie equivalenti;
+- f.[^15] dev’essere assicurato contro le conseguenze della sua responsabilità civile professionale secondo la natura e l’entità dei rischi connessi con la sua attività; la copertura assicurativa deve ammontare almeno a 1 milione di franchi all’anno; in luogo dell’assicurazione di responsabilità civile possono essere fornite garanzie equivalenti;
 - g. è tenuto ad assumere le difese d’ufficio e ad accettare i mandati di gratuito patrocinio nel Cantone nel cui registro è iscritto;
 - h. custodisce separatamente dal proprio patrimonio gli averi che gli sono affidati;
 - i. all’atto dell’accettazione del mandato spiega al cliente i principi della fatturazione; lo informa inoltre regolarmente, o su sua domanda, circa l’importo degli onorari dovuti;
@@ -163,7 +164,7 @@ L’avvocato è soggetto alle regole professionali seguenti:
 
 Ogni Cantone designa un’autorità incaricata della sorveglianza degli avvocati che esercitano la rappresentanza in giudizio nel suo territorio.
 
-###### Art. 15[^14] Obbligo di comunicazione
+###### Art. 15[^16] Obbligo di comunicazione
 
 <sup>1</sup> Le autorità giudiziarie e amministrative cantonali comunicano senza indugio all’autorità di sorveglianza del loro Cantone l’inadempimento delle condizioni personali di cui all’articolo 8, nonché i fatti che potrebbero costituire una violazione delle regole professionali.
 
@@ -316,11 +317,26 @@ L’avvocato può far uso, a fianco della denominazione professionale del Canton
 
 <sup>2</sup> Prevedono una procedura semplice e rapida per l’esame delle condizioni d’iscrizione nel registro cantonale degli avvocati.
 
+# Sezione 7a:[^17] Trattati internazionali
+
+###### Art. 34a
+
+<sup>1</sup> Nel campo d’applicazione della presente legge il Consiglio federale può concludere trattati internazionali sul riconoscimento di titoli professionali esteri che abilitano all’esercizio dell’avvocatura.
+
+<sup>2</sup>
+
+Provvede in particolare affinché:
+
+- a. gli avvocati siano soggetti alle regole professionali di cui all’articolo 25;
+- b. l’iscrizione nel registro cantonale degli avvocati si basi sui principi applicabili agli avvocati cittadini degli Stati membri dell’UE o dell’AELS.
+
+<sup>3</sup> Il Consiglio federale può emanare disposizioni d’esecuzione per l’attuazione di questi trattati.
+
 # Sezione 8: Disposizioni finali
 
 ###### Art. 35 Diritto vigente: abrogazione e modifica
 
-...[^15]
+…[^18]
 
 ###### Art. 36 Diritto transitorio
 
@@ -330,17 +346,17 @@ I titolari di patenti di avvocato rilasciate conformemente al diritto cantonale 
 
 <sup>1</sup> La presente legge sottostà al referendum facoltativo.
 
-<sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore. Gli articoli 2 capoversi 2 e 3 e 10 capoverso 1 lettera b e le sezioni 4, 5 e 6 entrano in vigore soltanto in caso di entrata in vigore dell’Accordo del 21 giugno 1999[^16] tra la Confederazione Svizzera, da una parte, e la Comunità europea e i suoi Stati membri, dall’altra, sulla libera circolazione delle persone.
+<sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore. Gli articoli 2 capoversi 2 e 3 e 10 capoverso 1 lettera b e le sezioni 4, 5 e 6 entrano in vigore soltanto in caso di entrata in vigore dell’Accordo del 21 giugno 1999[^19] tra la Confederazione Svizzera, da una parte, e la Comunità europea e i suoi Stati membri, dall’altra, sulla libera circolazione delle persone.
 
-<sup>3</sup> Per i cittadini di Stati membri dell’AELS, l’articolo 2 capoversi 2 e 3 e l’articolo 10 capoverso 1 lettera b cosí come le sezioni 4, 5 e 6 entrano in vigore unicamente in caso di entrata in vigore della legge federale del 14 dicembre 2001[^17] relativa alle disposizioni concernenti la libera circolazione delle persone dell’Accordo del 21 giugno 2001 di emendamento della Convenzione del 4 gennaio 1960 istitutiva dell’Associazione europea di libero scambio (AELS).[^18]
+<sup>3</sup> Per i cittadini di Stati membri dell’AELS, l’articolo 2 capoversi 2 e 3 e l’articolo 10 capoverso 1 lettera b cosí come le sezioni 4, 5 e 6 entrano in vigore unicamente in caso di entrata in vigore della legge federale del 14 dicembre 2001[^20] relativa alle disposizioni concernenti la libera circolazione delle persone dell’Accordo del 21 giugno 2001 di emendamento della Convenzione del 4 gennaio 1960 istitutiva dell’Associazione europea di libero scambio (AELS).[^21]
 
-Data dell’entrata in vigore: 1° giugno 2002[^19]
+Data dell’entrata in vigore: 1° giugno 2002[^22]
 
 Allegato
 
 (art. 21 cpv. 1 e 27 cpv. 1)
 
-# Elenco dei titoli professionali negli Stati membri dell’UE e dell’AELS secondo le direttive 77/249/CEE e 98/5/CE
+# Elenco dei titoli professionali negli Stati membri dell’UE<sup>[^23]</sup> e dell’AELS<sup>[^24]</sup> e nel Regno Unito<sup>[^25]</sup>
 
 Austria Rechtsanwalt
 
@@ -348,7 +364,7 @@ Belgio Avocat/Advocaat/Rechtsanwalt
 
 Bulgaria Aдвокат
 
-Cipro ό
+Cipro Δικηγόρος
 
 Croazia Odvjetnik/Odvjetnica
 
@@ -362,7 +378,7 @@ Francia Avocat
 
 Germania Rechtsanwalt
 
-Grecia 
+Grecia Δικηγορος
 
 Irlanda Barrister, Solicitor
 
@@ -408,18 +424,24 @@ Ungheria Ügyvéd
 [^2]: RS 0.142.112.681
 [^3]: FF 1999 4983
 [^4]: RS 0.142.113.672
-[^5]: Nuovo testo giusta l’all. n. 2 del DF del 25 set. 2020 che approva e traspone nel diritto svizzero l’Accordo tra la Svizzera e il Regno Unito sui diritti dei cittadini in seguito al recesso del Regno Unito dall’Unione europea e dall’Accordo sulla libera circolazione delle persone, in vigore dal 1° mar. 2021 (RU 2021 85; FF 2020 915).
-[^6]: Nuova espr. giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° ago. 2002 (RU 2002 2134; FF 2002 2381). Di detta mod. è tenuto conto in tutto il presente testo.
-[^7]: Introdotto dall’all. n. 2 del DF del 25 set. 2020 che approva e traspone nel diritto svizzero l’Accordo tra la Svizzera e il Regno Unito sui diritti dei cittadini in seguito al recesso del Regno Unito dall’Unione europea e dall’Accordo sulla libera circolazione delle persone, in vigore dal 1° mar. 2021 (RU 2021 85; FF 2020 915).
-[^8]: Nuovo testo giusta il n. I della LF del 23 giu. 2006, in vigore dal 1° gen. 2007 (RU 2006 4399; FF 2005 5907).
-[^9]: Nuovo testo giusta l’all. 1 n. 13 della L del 17 giu. 2016 sul casellario giudiziale, in vigore dal 23 gen. 2023 (RU 2022 600; FF 2014 4929).
-[^10]: RS 330
-[^11]: Introdotto dall’all. n. 3 della LF del 18 giu. 2010 sul numero d’identificazione delle imprese, in vigore dal 1° gen. 2011 (RU 2010 4989; FF 2009 6817).
-[^12]: RS 431.03
-[^13]: Nuovo testo giusta il n. I della LF del 23 giu. 2006, in vigore dal 1° gen. 2007 (RU 2006 4399, 2007 2785; FF 2005 5907).
-[^14]: Nuovo testo giusta il n. I della LF del 23 giu. 2006, in vigore dal 1° gen. 2007 (RU 2006 4399; FF 2005 5907).
-[^15]: La mod. può essere consultata alla RU 2002 863.
-[^16]: RS 0.142.112.681
-[^17]: RU 2002 685. Questa L è entrata in vigore il 1° giu. 2002.
-[^18]: Introdotto dal n. I della LF del 22 mar. 2002, in vigore dal 1° ago. 2002 (RU 2002 2134; FF 2002 2381).
-[^19]: DCF del 24 apr. 2002.
+[^5]: Introdotta dall’all. del DF del 27 set. 2024 che approva l’Accordo tra la Svizzera e il Regno Unito sul riconoscimento delle qualifiche professionali e lo traspone nel diritto svizzero, in vigore dal 1° lug. 2025 (RU 2025 478; FF 2024 460).
+[^6]: RS 0.412.136.7
+[^7]: Nuovo testo giusta l’all. n. 2 del DF del 25 set. 2020 che approva e traspone nel diritto svizzero l’Accordo tra la Svizzera e il Regno Unito sui diritti dei cittadini in seguito al recesso del Regno Unito dall’Unione europea e dall’Accordo sulla libera circolazione delle persone, in vigore dal 1° mar. 2021 (RU 2021 85; FF 2020 915).
+[^8]: Nuova espr. giusta la cifra I della LF del 22 mar. 2002, in vigore dal 1° ago. 2002 (RU 2002 2134; FF 2002 2381). Di detta mod. è tenuto conto in tutto il presente testo.
+[^9]: Introdotto dall’all. n. 2 del DF del 25 set. 2020 che approva e traspone nel diritto svizzero l’Accordo tra la Svizzera e il Regno Unito sui diritti dei cittadini in seguito al recesso del Regno Unito dall’Unione europea e dall’Accordo sulla libera circolazione delle persone (RU 2021 85; FF 2020 915). Nuovo testo giusta l’all. del DF del 27 set. 2024 che approva l’Accordo tra la Svizzera e il Regno Unito sul riconoscimento delle qualifiche professionali e lo traspone nel diritto svizzero, in vigore dal 1° lug. 2025 (RU 2025 478; FF 2024 460).
+[^10]: Nuovo testo giusta la cifra I della LF del 23 giu. 2006, in vigore dal 1° gen. 2007 (RU 2006 4399; FF 2005 5907).
+[^11]: Nuovo testo giusta l’all. 1 n. 13 della L del 17 giu. 2016 sul casellario giudiziale, in vigore dal 23 gen. 2023 (RU 2022 600; FF 2014 4929).
+[^12]: RS 330
+[^13]: Introdotto dall’all. n. 3 della LF del 18 giu. 2010 sul numero d’identificazione delle imprese, in vigore dal 1° gen. 2011 (RU 2010 4989; FF 2009 6817).
+[^14]: RS 431.03
+[^15]: Nuovo testo giusta la cifra I della LF del 23 giu. 2006, in vigore dal 1° gen. 2007 (RU 2006 4399, 2007 2785; FF 2005 5907).
+[^16]: Nuovo testo giusta la cifra I della LF del 23 giu. 2006, in vigore dal 1° gen. 2007 (RU 2006 4399; FF 2005 5907).
+[^17]: Introdotta dalla cifra I n. 3 della LF del 27 set. 2024 concernente la conclusione di trattati internazionali sul riconoscimento delle qualifiche professionali, in vigore dal 1° lug. 2025 (RU 2025 477; FF 2024 460).
+[^18]: La mod. può essere consultata alla RU 2002 863.
+[^19]: RS 0.142.112.681
+[^20]: RU 2002 685. Questa L è entrata in vigore il 1° giu. 2002.
+[^21]: Introdotto dalla cifra I della LF del 22 mar. 2002, in vigore dal 1° ago. 2002 (RU 2002 2134; FF 2002 2381).
+[^22]: DCF del 24 apr. 2002.
+[^23]: Secondo l’allegato III, sezione A dell’Accordo del 21 giugno 1999 tra la Confederazione Svizzera, da una parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera circolazione delle persone (RS 0.142.112.681).
+[^24]: Secondo l’allegato K, appendice 3, sezione A della Convenzione del 4 gennaio 1960 istitutiva dell’Associazione europea di libero scambio (AELS) (RS 0.632.31).
+[^25]: Secondo l’Accordo del 25 febbraio 2019 tra la Confederazione Svizzera e il Regno Unito di Gran Bretagna e Irlanda del Nord sui diritti dei cittadini in seguito al recesso del Regno Unito dall’Unione europea e dall’Accordo sulla libera circolazione delle persone (RS 0.142.113.672) e l’Accordo del 14 giugno 2023 tra la Confederazione Svizzera e il Regno Unito di Gran Bretagna e Irlanda del Nord sul riconoscimento delle qualifiche professionali (RS 0.412.136.7).
