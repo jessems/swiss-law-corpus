@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/16"
 title: "Legge federale del 30 settembre 2016 sulle professioni sanitarie (LPSan)"
 short: "LPSan"
 lang: "it"
-version: "2024-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/16/20240701/it/xml/fedlex-data-admin-ch-eli-cc-2020-16-20240701-it-xml-2.xml"
+version: "2025-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/16/20250701/it/xml/fedlex-data-admin-ch-eli-cc-2020-16-20250701-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sulle professioni sanitarie
 
 (LPSan)
 
-del 30 settembre 2016 (Stato 1° luglio 2024)
+del 30 settembre 2016 (Stato 1° luglio 2025)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -383,6 +383,10 @@ Il Consiglio federale vigila sull’esecuzione della presente legge.
 
 Il Consiglio federale emana le disposizioni d’esecuzione.
 
+###### Art. 32a[^17] Trattati internazionali
+
+Nel campo d’applicazione della presente legge il Consiglio federale può concludere trattati internazionali sul riconoscimento di titoli di studio esteri.
+
 ###### Art. 33 Modifica di altri atti normativi
 
 La modifica di altri atti normativi è disciplinata nell’allegato.
@@ -397,13 +401,13 @@ La modifica di altri atti normativi è disciplinata nell’allegato.
 
 <sup>4</sup> I cicli di studio di cui all’articolo 2 capoverso 2 lettera a già offerti al momento dell’entrata in vigore della presente legge devono essere accreditati entro al massimo sette anni dalla sua entrata in vigore.
 
-<sup>5</sup> Le scuole universitarie che secondo la legge dell’8 ottobre 1999[^17] sull’aiuto alle università oppure la legge del 6 ottobre 1995[^18] sulle scuole universitarie professionali erano riconosciute come aventi diritto a un sussidio possono far accreditare i propri cicli di studio entro il 31 dicembre 2022, anche qualora non soddisfino le condizioni di cui all’articolo 7 lettera a.
+<sup>5</sup> Le scuole universitarie che secondo la legge dell’8 ottobre 1999[^18] sull’aiuto alle università oppure la legge del 6 ottobre 1995[^19] sulle scuole universitarie professionali erano riconosciute come aventi diritto a un sussidio possono far accreditare i propri cicli di studio entro il 31 dicembre 2022, anche qualora non soddisfino le condizioni di cui all’articolo 7 lettera a.
 
-<sup>6</sup> Gli articoli 29 e 30 sono applicabili alle domande presentate durante la loro validità.[^19]
+<sup>6</sup> Gli articoli 29 e 30 sono applicabili alle domande presentate durante la loro validità.[^20]
 
 ###### Art. 35 Disposizioni di coordinamento
 
-Il coordinamento con la modifica del 20 marzo 2015[^20] della legge sulle professioni mediche è disciplinato nell’allegato, numero 4.
+Il coordinamento con la modifica del 20 marzo 2015[^21] della legge sulle professioni mediche è disciplinato nell’allegato, numero 4.
 
 ###### Art. 36 Referendum ed entrata in vigore
 
@@ -413,7 +417,7 @@ Il coordinamento con la modifica del 20 marzo 2015[^20] della legge sulle profes
 
 <sup>3</sup> Gli articoli 29 e 30 sono applicabili per quattro anni a contare dall’entrata in vigore della presente legge.
 
-Data dell’entrata in vigore: 1° febbraio 2020[^21]<br>Art. 29, 30 e 34 cpv 6: 1° luglio 2024[^22]
+Data dell’entrata in vigore: 1° febbraio 2020[^22]<br>Art. 29, 30 e 34 cpv 6: 1° luglio 2024[^23]
 
 Allegato
 
@@ -423,7 +427,7 @@ Allegato
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-....[^23]
+….[^24]
 
 [^1]: RS 101
 [^2]: FF 2015 7125
@@ -436,15 +440,16 @@ Gli atti normativi qui appresso sono modificati come segue:
 [^9]: RS 0.632.31
 [^10]: RS 935.01
 [^11]: RS 235.1
-[^12]: Nuovo testo del per. giusta l’all. 1 n. II 72 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^12]: Nuovo testo del per. giusta l’all. 1 cifra II n. 72 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
 [^13]: Nuovo testo giusta l’all. n. 24 della LF del 18 dic. 2020 (Utilizzazione sistematica del numero AVS da parte delle autorità), in vigore dal 1° gen. 2022 (RU 2021 758; FF 2019 6043).
 [^14]: Nuovo testo giusta l’all. n. 24 della LF del 18 dic. 2020 (Utilizzazione sistematica del numero AVS da parte delle autorità), in vigore dal 1° gen. 2022 (RU 2021 758; FF 2019 6043).
 [^15]: In vigore dal 1° lug. 2024 al 30 giu. 2028 (RU 2024 216).
 [^16]: RS 414.20
-[^17]: RU 2000 948, 2003 187 all. cifra II 3, 2004 2013, 2007 5779 cifra II 5, 2008 307 3437 cifra II 18, 2011 5871, 2012 3655 cifra I 10, 2014 4103 all. cifra I 1
-[^18]: RU 1996 2588, 2002 953, 2005 4635, 2006 2197 all. n. 37, 2012 3655 cifra I 11, 2014 4103 all. cifra I 2
-[^19]: In vigore dal 1° lug. 2024 (RU 2024 216).
-[^20]: RU 2015 5081
-[^21]: DCF del 13 dic. 2019.
-[^22]: O dell’8 mag. 2024 concernente l’entrata in vigore integrale della LF sulle professioni sanitarie (RU 2024 216).
-[^23]: Le mod. possono essere consultate alla RU 2020 57.
+[^17]: Introdotto dalla cifra I n. 2 della LF del 27 set. 2024 concernente la conclusione di trattati internazionali sul riconoscimento delle qualifiche professionali, in vigore dal 1° lug. 2025 (RU 2025 477; FF 2024 460).
+[^18]: RU 2000 948 , 2003 187 all. cifra II n. 3, 2004 2013, 2007 5779 cifra II n. 5, 2008 307 3437 cifra II n. 18, 2011 5871, 2012 3655 cifra I n. 10, 2014 4103 all. cifra I n. 1
+[^19]: RU 1996 2588, 2002 953, 2005 4635, 2006 2197 all. n. 37, 2012 3655 cifra I n. 11, 2014 4103 all. cifra I n. 2
+[^20]: In vigore dal 1° lug. 2024 (RU 2024 216).
+[^21]: RU 2015 5081
+[^22]: DCF del 13 dic. 2019.
+[^23]: O dell’8 mag. 2024 concernente l’entrata in vigore integrale della LF sulle professioni sanitarie (RU 2024 216).
+[^24]: Le mod. possono essere consultate alla RU 2020 57.

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/16"
 title: "Loi fédérale du 30 septembre 2016 sur les professions de la santé (LPSan)"
 short: "LPSan"
 lang: "fr"
-version: "2024-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/16/20240701/fr/xml/fedlex-data-admin-ch-eli-cc-2020-16-20240701-fr-xml-2.xml"
+version: "2025-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/16/20250701/fr/xml/fedlex-data-admin-ch-eli-cc-2020-16-20250701-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>sur les professions de la santé[^1]*
 
 (LPSan)
 
-du 30 septembre 2016 (État le 1<sup>er</sup> juillet 2024)
+du 30 septembre 2016 (État le 1<sup>er</sup> juillet 2025)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -383,6 +383,10 @@ Le Conseil fédéral surveille l’exécution de la présente loi.
 
 Le Conseil fédéral édicte les dispositions d’exécution.
 
+###### Art. 32a[^18] Traités internationaux
+
+Le Conseil fédéral peut, dans le champ d’application de la présente loi, conclure des traités internationaux en matière de reconnaissance de diplômes étrangers.
+
 ###### Art. 33 Modification d’autres actes
 
 La modification d’autres actes est réglée en annexe.
@@ -397,13 +401,13 @@ La modification d’autres actes est réglée en annexe.
 
 <sup>4</sup> Les filières d’études au sens de l’art. 2, al. 2, let. a, qui existaient déjà à l’entrée en vigueur de la présente loi doivent être accréditées dans les sept années qui suivent ladite entrée en vigueur.
 
-<sup>5</sup> Les hautes écoles qui étaient reconnues comme ayant droit à une subvention en vertu de la loi du 8 octobre 1999 sur l’aide aux universités[^18] ou de la loi du 6 octobre 1995 sur les hautes écoles spécialisées[^19] peuvent faire accréditer leurs filières d’études jusqu’au 31 décembre 2022, même si elles ne satisfont pas aux conditions prévues à l’art. 7, let. a.
+<sup>5</sup> Les hautes écoles qui étaient reconnues comme ayant droit à une subvention en vertu de la loi du 8 octobre 1999 sur l’aide aux universités[^19] ou de la loi du 6 octobre 1995 sur les hautes écoles spécialisées[^20] peuvent faire accréditer leurs filières d’études jusqu’au 31 décembre 2022, même si elles ne satisfont pas aux conditions prévues à l’art. 7, let. a.
 
-<sup>6</sup> Les art. 29 et 30 demeurent applicables aux demandes acceptées pendant leur durée de validité.[^20]
+<sup>6</sup> Les art. 29 et 30 demeurent applicables aux demandes acceptées pendant leur durée de validité.[^21]
 
 ###### Art. 35 Dispositions de coordination
 
-Les coordinations avec la modification du 20 mars 2015 de la loi sur les professions médicales[^21] se trouvent au ch. 4 de l’annexe.
+Les coordinations avec la modification du 20 mars 2015 de la loi sur les professions médicales[^22] se trouvent au ch. 4 de l’annexe.
 
 ###### Art. 36 Référendum et entrée en vigueur
 
@@ -413,7 +417,7 @@ Les coordinations avec la modification du 20 mars 2015 de la loi sur les profess
 
 <sup>3</sup> Les art. 29 et 30 sont applicables pendant quatre ans à compter de l’entrée en vigueur de la présente loi.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> février 2020[^22]<br>Art. 29, 30 et 34, al. 6: entrent ultérieurement en vigueur.
+Date de l’entrée en vigueur: 1<sup>er</sup> février 2020[^23]<br>Art. 29, 30 et 34, al. 6: entrent ultérieurement en vigueur.
 
 Annexe
 
@@ -423,7 +427,7 @@ Annexe
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-...[^23]
+…[^24]
 
 [^1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
 [^2]: RS 101
@@ -442,9 +446,10 @@ Les actes mentionnés ci-après sont modifiés comme suit:
 [^15]: Nouvelle teneur selon l’annexe ch. 24 de la LF du 18 déc. 2020 (Utilisation systématique du numéro AVS par les autorités), en vigueur depuis le 1er janv. 2022 (RO 2021 758; FF 2019 6955).
 [^16]: En vigueur du 1er juil. 2024 au 30 juin 2028 (RO 2024 216).
 [^17]: RS 414.20
-[^18]: [RO 2000 948, 2003 187 annexe ch. II 3, 2004 2013, 2007 5779 ch. II 5, 2008 307 3437 ch. II 18, 2011 5871, 2012 3655 ch. I 10, 2014 4103 annexe ch. I 1]
-[^19]: [RO 1996 2588, 2002 953, 2005 4635, 2006 2197 annexe ch. 37, 2012 3655 ch. I 11, 2014 4103 annexe ch. I 2]
-[^20]: En vigueur depuis le 1er juil. 2024 (RO 2024 216).
-[^21]: RO 2015 5081
-[^22]: ACF du 13 déc. 2019
-[^23]: Les mod. peuvent être consultées au RO 2020 57.
+[^18]: Introduit par le ch. I 2 de la LF du 27 sept. 2024 sur la conclusion de traités internationaux en matière de reconnaissance des qualifications professionnelles, en vigueur depuis le 1er juil. 2025 (RO 2025 477; FF 2024 460).
+[^19]: [RO 2000 948, 2003 187 annexe ch. II 3, 2004 2013, 2007 5779 ch. II 5, 2008 307 3437 ch. II 18, 2011 5871, 2012 3655 ch. I 10, 2014 4103 annexe ch. I 1]
+[^20]: [RO 1996 2588, 2002 953, 2005 4635, 2006 2197 annexe ch. 37, 2012 3655 ch. I 11, 2014 4103 annexe ch. I 2]
+[^21]: En vigueur depuis le 1er juil. 2024 (RO 2024 216).
+[^22]: RO 2015 5081
+[^23]: ACF du 13 déc. 2019
+[^24]: Les mod. peuvent être consultées au RO 2020 57.
