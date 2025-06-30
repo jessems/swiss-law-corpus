@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/268"
 title: "Legge federale del 18 marzo 2011 sulle professioni psicologiche (LPPsi)"
 short: "LPPsi"
 lang: "it"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/268/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2012-268-20230901-it-xml-4.xml"
+version: "2025-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/268/20250701/it/xml/fedlex-data-admin-ch-eli-cc-2012-268-20250701-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sulle professioni psicologiche
 
 (LPPsi)
 
-del 18 marzo 2011 (Stato 1° settembre 2023)
+del 18 marzo 2011 (Stato 1° luglio 2025)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -44,7 +44,7 @@ A tal fine disciplina:
 - c. le condizioni per ottenere un titolo federale di perfezionamento;
 - d. l’accreditamento periodico dei cicli di perfezionamento;
 - e. il riconoscimento dei diplomi e dei titoli di perfezionamento esteri;
-- f. le esigenze che lo psicoterapeuta deve adempiere per esercitare la psicoterapia ...[^4] sotto la propria responsabilità professionale;
+- f. le esigenze che lo psicoterapeuta deve adempiere per esercitare la psicoterapia …[^4] sotto la propria responsabilità professionale;
 - g. le condizioni per l’impiego di denominazioni professionali protette e titoli federali di perfezionamento.
 
 <sup>3</sup> Per i titolari di un diploma federale in medicina umana, il perfezionamento in psicoterapia e l’esercizio della professione in tale settore sono retti dalla legge del 23 giugno 2006[^5] sulle professioni mediche.
@@ -249,7 +249,7 @@ Le spese per l’accreditamento di un ciclo di perfezionamento sono finanziate c
 
 <sup>1</sup> Chi intende esercitare la psicoterapia sotto la propria responsabilità professionale deve chiedere l’autorizzazione del Cantone sul cui territorio intende esercitare.
 
-<sup>2</sup> ...[^8]
+<sup>2</sup> …[^8]
 
 ###### Art. 23[^9] Obbligo di annunciarsi
 
@@ -477,11 +477,15 @@ Il Consiglio federale vigila sull’esecuzione della presente legge.
 
 Il Consiglio federale emana le disposizioni esecutive.
 
+###### Art. 47a[^25] Trattati internazionali
+
+Nel campo d’applicazione della presente legge il Consiglio federale può concludere trattati internazionali sul riconoscimento di diplomi e titoli di perfezionamento esteri.
+
 ###### Art. 48 Modifica del diritto vigente
 
 Le leggi federali qui appresso sono modificate come segue:
 
-...[^25]
+…[^26]
 
 ###### Art. 49 Disposizioni transitorie
 
@@ -493,7 +497,7 @@ Le leggi federali qui appresso sono modificate come segue:
 
 <sup>4</sup> Le persone che prima dell’entrata in vigore della presente legge secondo il diritto cantonale non necessitavano di un’autorizzazione per esercitare la psicoterapia sotto la propria responsabilità professionale sono tenute a disporre di un’autorizzazione valida entro cinque anni dall’entrata in vigore della presente legge.
 
-###### Art. 49a[^26] Disposizioni transitorie della modifica del 30 settembre 2016
+###### Art. 49a[^27] Disposizioni transitorie della modifica del 30 settembre 2016
 
 <sup>1</sup> Le autorizzazioni all’esercizio della psicoterapia alle dipendenze dei Cantoni e dei Comuni sotto la propria responsabilità professionale, rilasciate secondo il diritto cantonale prima dell’entrata in vigore della presente modifica, conservano la loro validità nel relativo Cantone.
 
@@ -505,15 +509,15 @@ Le leggi federali qui appresso sono modificate come segue:
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore:[^27] 1° aprile 2013<br>art. 36 e 37: 1° maggio 2012<br>art. 38 a 43:[^28] 1° agosto 2016
+Data dell’entrata in vigore:[^28] 1° aprile 2013<br>art. 36 e 37: 1° maggio 2012<br>art. 38 a 43:[^29] 1° agosto 2016
 
 [^1]: RS 101
 [^2]: Nuovo testo giusta l’all. n. 6 della LF del 30 set. 2016 sulle professioni sanitarie, in vigore dal 1° feb. 2020 (RU 2020 57; FF 2015 7125).
 [^3]: FF 2009 6005
 [^4]: Espr. stralciata giusta l’all. n. 6 della LF del 30 set. 2016 sulle professioni sanitarie, in vigore dal 1° feb. 2020 (RU 2020 57; FF 2015 7125). Di detto stralcio é tenuto conto in tutto il presente testo.
 [^5]: RS 811.11
-[^6]: [RU 2000 948; 2003 187 all. n. II 3; 2004 2013; 2007 5779 n. II 5; 2008 307, 3437 n. II 18; 2011 5871; 2012 3655 n. I 10. RU 2014 4103 all. n. I 1]. Vedi ora la LF del 30 set. 2011 sulla promozione e sul coordinamento del settore universitario svizzero (RS 414.20).
-[^7]: [RU 1996 2588, 2002 953, 2005 4635, 2006 2197 all. n. 37, 2012 3655 n. I 11. RU 2014 4103 all. n. I 2]. Vedi ora la LF del 30 set. 2011 sulla promozione e sul coordinamento del settore universitario svizzero (RS 414.20).
+[^6]: [RU 2000 948; 2003 187 all. cifra II n. 3; 2004 2013; 2007 5779 cifra II n. 5; 2008 307, 3437 cifra II n. 18; 2011 5871; 2012 3655 cifra I n. 10. RU 2014 4103 all. cifra I n. 1]. Vedi ora la LF del 30 set. 2011 sulla promozione e sul coordinamento del settore universitario svizzero (RS 414.20).
+[^7]: [RU 1996 2588, 2002 953, 2005 4635, 2006 2197 all. n. 37, 2012 3655 cifra I n. 11. RU 2014 4103 all. cifra I n. 2]. Vedi ora la LF del 30 set. 2011 sulla promozione e sul coordinamento del settore universitario svizzero (RS 414.20).
 [^8]: Abrogato dall’all. n. 6 della LF del 30 set. 2016 sulle professioni sanitarie, con effetto dal 1° feb. 2020 (RU 2020 57; FF 2015 7125).
 [^9]: Nuovo testo giusta l’art. 8 n. 2 della LF del 14 dic. 2012 sull’obbligo di dichiarazione e sulla verifica delle qualifiche professionali dei prestatori di servizi in professioni regolamentate, in vigore dal 1° set. 2013 (RU 2013 2417; FF 2012 3915).
 [^10]: RS 0.142.112.681
@@ -527,11 +531,12 @@ Data dell’entrata in vigore:[^27] 1° aprile 2013<br>art. 36 e 37: 1° maggio 
 [^18]: Nuovo testo giusta l’all. n. 6 della LF del 30 set. 2016 sulle professioni sanitarie, in vigore dal 1° feb. 2020 (RU 2020 57; FF 2015 7125).
 [^19]: Rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
 [^20]: RS 235.1
-[^21]: Nuovo testo giusta l’all. 1 n. II 91della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^21]: Nuovo testo giusta l’all. 1 cifra II n. 91 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
 [^22]: Nuovo testo giusta l’all. n. 6 della LF del 30 set. 2016 sulle professioni sanitarie, in vigore dal 1° feb. 2020 (RU 2020 57; FF 2015 7125).
-[^23]: Nuovo testo giusta il n. II 2 della LF del 20 mar. 2015, in vigore dal 1° gen. 2018 (RU 2015 5081, 2017 2703; FF 2013 5363).
+[^23]: Nuovo testo giusta la cifra II n. 2 della LF del 20 mar. 2015, in vigore dal 1° gen. 2018 (RU 2015 5081, 2017 2703; FF 2013 5363).
 [^24]: RS 172.021
-[^25]: Le mod. possono essere consultate alla RU 2012 1929.
-[^26]: Introdotto dal’all. n. 6 della LF del 30 set. 2016 sulle professioni sanitarie, in vigore dal 1° feb. 2020 (RU 2020 57; FF 2015 7125).
-[^27]: O del 15 mar. 2013 (RU 2013 915).
-[^28]: O del 6 lug. 2016 (RU 2016 2601).
+[^25]: Introdotto dalla cifra I n. 4 della LF del 27 set. 2024 concernente la conclusione di trattati internazionali sul riconoscimento delle qualifiche professionali, in vigore dal 1° lug. 2025 (RU 2025 477; FF 2024 460).
+[^26]: Le mod. possono essere consultate alla RU 2012 1929.
+[^27]: Introdotto dal’all. n. 6 della LF del 30 set. 2016 sulle professioni sanitarie, in vigore dal 1° feb. 2020 (RU 2020 57; FF 2015 7125).
+[^28]: O del 15 mar. 2013 (RU 2013 915).
+[^29]: O del 6 lug. 2016 (RU 2016 2601).

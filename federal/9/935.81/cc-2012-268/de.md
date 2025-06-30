@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/268"
 title: "Bundesgesetz vom 18. März 2011 über die Psychologieberufe (Psychologieberufegesetz, PsyG)"
 short: "PsyG"
 lang: "de"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/268/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2012-268-20230901-de-xml-4.xml"
+version: "2025-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/268/20250701/de/xml/fedlex-data-admin-ch-eli-cc-2012-268-20250701-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz über die Psychologieberufe
 
 (Psychologieberufegesetz, PsyG)
 
-vom 18. März 2011 (Stand am 1. September 2023)
+vom 18. März 2011 (Stand am 1. Juli 2025)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -477,11 +477,15 @@ Der Bundesrat hat die Aufsicht über den Vollzug dieses Gesetzes.
 
 Der Bundesrat erlässt die Ausführungsbestimmungen.
 
+###### Art. 47a[^23] Internationale Verträge
+
+Der Bundesrat kann im Anwendungsbereich dieses Gesetzes internationale Verträge über die Anerkennung von ausländischen Ausbildungsabschlüssen und Weiterbildungstiteln abschliessen.
+
 ###### Art. 48 Änderung bisherigen Rechts
 
 Die nachstehenden Bundesgesetze werden wie folgt geändert:
 
-…[^23]
+…[^24]
 
 ###### Art. 49 Übergangsbestimmungen
 
@@ -493,7 +497,7 @@ Die nachstehenden Bundesgesetze werden wie folgt geändert:
 
 <sup>4</sup> Personen, die vor Inkrafttreten des Gesetzes für die Berufsausübung in eigener fachlicher Verantwortung nach kantonalem Recht keine Bewilligung brauchten, müssen spätestens fünf Jahre nach Inkrafttreten dieses Gesetzes über eine gültige Bewilligung verfügen.
 
-###### Art. 49a[^24] Übergangsbestimmungen zur Änderung vom 30. September 2016
+###### Art. 49a[^25] Übergangsbestimmungen zur Änderung vom 30. September 2016
 
 <sup>1</sup> Die in Übereinstimmung mit dem kantonalen Recht vor dem Inkrafttreten dieser Änderung erteilten Bewilligungen für die Berufsausübung der Psychotherapie in eigener fachlicher Verantwortung im öffentlichen Dienst von Kantonen und Gemeinden behalten ihre Gültigkeit im entsprechenden Kanton.
 
@@ -505,7 +509,7 @@ Die nachstehenden Bundesgesetze werden wie folgt geändert:
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Inkrafttreten:[^25] 1. April 2013 <br>Artikel 36 und 37: 1. Mai 2012, <br>Art. 38-43:[^26] 1. August 2016.
+Inkrafttreten:[^26] 1. April 2013 <br>Artikel 36 und 37: 1. Mai 2012, <br>Art. 38-43:[^27] 1. August 2016.
 
 [^1]: SR 101
 [^2]: Fassung gemäss Anhang Ziff. 6 des Gesundheitsberufegesetzes vom 30. Sept. 2016, in Kraft seit 1. Febr. 2020 (AS 2020 57; BBl 2015 8715).
@@ -529,7 +533,8 @@ Inkrafttreten:[^25] 1. April 2013 <br>Artikel 36 und 37: 1. Mai 2012, <br>Art. 3
 [^20]: Fassung gemäss Anhang Ziff. 6 des Gesundheitsberufegesetzes vom 30. Sept. 2016, in Kraft seit 1. Febr. 2020 (AS 2020 57; BBl 2015 8715).
 [^21]: Fassung gemäss Ziff. II 2 des BG vom 20. März 2015, in Kraft seit 1. Jan. 2018 (AS 2015 5081, 2017 2703; BBl 2013 6205).
 [^22]: SR 172.021
-[^23]: Die Änd. können unter AS 2012 1929 konsultiert werden.
-[^24]: Eingefügt durch Anhang Ziff. 6 des Gesundheitsberufegesetzes vom 30. Sept. 2016, in Kraft seit 1. Febr. 2020 (AS 2020 57; BBl 2015 8715).
-[^25]: V vom 15. März 2013 (AS 2013 915)
-[^26]: V vom 6. Juli 2016 (AS 2016 2601)
+[^23]: Eingefügt durch Ziff. I 4 des BG vom 27. Sept. 2024 über den Abschluss internationaler Verträge über die Anerkennung von Berufsqualifikationen, in Kraft seit 1. Juli 2025 (AS 2025 477; BBl 2024 460).
+[^24]: Die Änd. können unter AS 2012 1929 konsultiert werden.
+[^25]: Eingefügt durch Anhang Ziff. 6 des Gesundheitsberufegesetzes vom 30. Sept. 2016, in Kraft seit 1. Febr. 2020 (AS 2020 57; BBl 2015 8715).
+[^26]: V vom 15. März 2013 (AS 2013 915)
+[^27]: V vom 6. Juli 2016 (AS 2016 2601)
