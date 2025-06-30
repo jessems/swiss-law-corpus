@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "311.15"
 title: "LOI pénale vaudoise"
 lang: "fr"
-version: "2023-10-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/14fd4fa3-7884-44ed-95d6-5dd73f2015c5/html"
+version: "2025-07-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/311.15?id=6858c6f4-8fcd-445b-9389-86971193f7c4"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19239"
 format: "portal-html"
 ---
@@ -142,9 +142,16 @@ sont réprimées conformément aux dispositions du Code pénal (titres X, XI, XI
 
 ###### Art. 23 Mendicité[^18]
 
-<sup>1</sup> Celui qui mendie sera puni d'une amende de 50 à 100 francs.
+<sup>1</sup> La mendicité est interdite si elle est de nature à porter atteinte à la liberté de choix du passant.
 
-<sup>2</sup> Celui qui envoie mendier des personnes de moins de 18 ans, qui envoie mendier des personnes dépendantes, qui organise la mendicité d'autrui ou qui mendie accompagné d'une ou de plusieurs personnes mineures ou dépendantes, sera puni d'une amende de 500 à 2000 francs.
+<sup>2</sup> Est de nature à porter atteinte à la liberté de choix du passant :
+
+- a. la mendicité intrusive, agressive, déloyale ou trompeuse ;
+- b. la mendicité pratiquée dans les transports publics et leurs arrêts, les cimetières, les marchés et files d'attente d'établissements qui pratiquent la vente de mets ou de boissons à l'emporter, sur les terrasses et aux entrées des établissements publics, à proximité immédiate des écoles, crèches, places de jeux, banques, bureaux de poste, distributeurs automatiques d'argent, horodateurs, aux entrées des immeubles d'habitation et de bureaux, bâtiments et installations publics, magasins, établissements médicaux et de soins, musées, théâtres et cinémas.
+
+<sup>3</sup> La personne qui mendie en violation de l'article 23, alinéa 2, lettre a sera punie d'une amende de 50 à 100 francs.
+
+<sup>4</sup> La personne qui mendie en violation de l'article 23, alinéa 2, lettre b fait l'objet d'un avertissement de la part de la police, qui l'invite à quitter la zone d'interdiction. Si, malgré ces mesures, la personne persiste à pratiquer la mendicité dans une telle zone, elle sera punie d'une amende de 50 francs.
 
 ###### Art. 23bis Mesures de sûreté - Expulsion[^19]
 
@@ -155,9 +162,23 @@ sont réprimées conformément aux dispositions du Code pénal (titres X, XI, XI
 
 ###### Art. 23a …[^20]
 
-###### Art. 24 …[^21]
+###### Art. 23b Bénéfice de la mendicité d'autrui[^21]
 
-###### Art. 25 Mesure d'éloignement[^22]
+<sup>1</sup> La personne qui organise la mendicité d'autrui à des fins d'exploitation, celle qui tire profit de la mendicité d'autrui, sera punie d'une amende de 1000 à 10'000 francs.
+
+<sup>2</sup> La personne qui organise la mendicité de personnes dépendantes ou de mineurs, la personne qui tire profit de la mendicité de personnes dépendantes ou de mineurs, sera punie d'une amende de 2000 à 10'000 francs.
+
+###### Art. 23c Mendicité en compagnie de mineurs[^22]
+
+<sup>1</sup> La personne qui mendie en compagnie d'une ou de plusieurs personnes mineures sera punie d'une amende de 100 à 500 francs.
+
+###### Art. 23d Récidive[^23]
+
+<sup>1</sup> En cas de récidive, les montants maximaux prévus par les articles 23b à 23c peuvent être doublés.
+
+###### Art. 24 …[^24]
+
+###### Art. 25 Mesure d'éloignement[^25]
 
 <sup>1</sup> La police peut éloigner une personne d'un lieu ou d'un périmètre déterminé et lui en interdire l'accès, si :
 
@@ -187,8 +208,11 @@ sont réprimées conformément aux dispositions du Code pénal (titres X, XI, XI
 [^15]: Historique: Modif. 3 du 18.01.2005 (Modification Art. 20; entrée en vigueur au 01.05.2005) / Modif. 4 du 04.07.2006 (Abrogation Art. 20; entrée en vigueur au 01.01.2007)
 [^16]: Historique: Modif. 3 du 18.01.2005 (Modification Art. 21; entrée en vigueur au 01.05.2005) / Modif. 4 du 04.07.2006 (Abrogation Art. 21; entrée en vigueur au 01.01.2007)
 [^17]: Historique: Modif. 1 du 28.02.1944 (Modification Art. 22; entrée en vigueur au 10.03.1944) / Modif. 2 du 18.11.1969 (Modification Art. 22; entrée en vigueur au 01.04.1970) / Modif. 4 du 04.07.2006 (Abrogation Art. 22; entrée en vigueur au 01.01.2007)
-[^18]: Historique: Modif. 1 du 28.02.1944 (Modification Art. 23; entrée en vigueur au 10.03.1944) / Modif. 2 du 18.11.1969 (Modification Art. 23; entrée en vigueur au 01.04.1970) / Modif. 4 du 04.07.2006 (Modification Art. 23; entrée en vigueur au 01.01.2007) / Modif. 6 du 27.09.2016 (Modification Al. 1; entrée en vigueur au 01.11.2018; Introduction Al. 2; entrée en vigueur au 01.11.2018) / Modif. 8 du 01.10.2024 (Modification Al. 1-2; entrée en vigueur au 01.07.2025; Introduction Al. 2, a-b; entrée en vigueur au 01.07.2025; Introduction Al. 3-4; entrée en vigueur au 01.07.2025; Introduction Art. 23b; entrée en vigueur au 01.07.2025; Introduction Art. 23c; entrée en vigueur au 01.07.2025; Introduction Art. 23d; entrée en vigueur au 01.07.2025)
+[^18]: Historique: Modif. 1 du 28.02.1944 (Modification Art. 23; entrée en vigueur au 10.03.1944) / Modif. 2 du 18.11.1969 (Modification Art. 23; entrée en vigueur au 01.04.1970) / Modif. 4 du 04.07.2006 (Modification Art. 23; entrée en vigueur au 01.01.2007) / Modif. 6 du 27.09.2016 (Modification Al. 1; entrée en vigueur au 01.11.2018; Introduction Al. 2; entrée en vigueur au 01.11.2018) / Modif. 8 du 01.10.2024 (Modification Al. 1-2; entrée en vigueur au 01.07.2025; Introduction Al. 2, a-b; entrée en vigueur au 01.07.2025; Introduction Al. 3-4; entrée en vigueur au 01.07.2025)
 [^19]: Historique: Modif. 1 du 28.02.1944 (Introduction Art. 23bis; entrée en vigueur au 10.03.1944) / Modif. 2 du 18.11.1969 (Modification Art. 23bis; entrée en vigueur au 01.04.1970)
 [^20]: Historique: Modif. 4 du 04.07.2006 (Abrogation Art. 23a; entrée en vigueur au 01.01.2007)
-[^21]: Historique: Modif. 4 du 04.07.2006 (Abrogation Art. 24; entrée en vigueur au 01.01.2007)
-[^22]: Historique: Modif. 7 du 21.12.2022 (Introduction tArt; entrée en vigueur au 01.10.2023; Introduction Al. 1-2; entrée en vigueur au 01.10.2023; Introduction Art. 25; entrée en vigueur au 01.10.2023)
+[^21]: Historique: Modif. 8 du 01.10.2024 (Introduction Art. 23b; entrée en vigueur au 01.07.2025)
+[^22]: Historique: Modif. 8 du 01.10.2024 (Introduction Art. 23c; entrée en vigueur au 01.07.2025)
+[^23]: Historique: Modif. 8 du 01.10.2024 (Introduction Art. 23d; entrée en vigueur au 01.07.2025)
+[^24]: Historique: Modif. 4 du 04.07.2006 (Abrogation Art. 24; entrée en vigueur au 01.01.2007)
+[^25]: Historique: Modif. 7 du 21.12.2022 (Introduction tArt; entrée en vigueur au 01.10.2023; Introduction Al. 1-2; entrée en vigueur au 01.10.2023; Introduction Art. 25; entrée en vigueur au 01.10.2023)
