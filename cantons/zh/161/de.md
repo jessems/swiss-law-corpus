@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "161"
 title: "Gesetz über die politischen Rechte"
 lang: "de"
-version: "2022-10-01"
-source: "https://www.lexfind.ch/tolv/221452/de"
+version: "2025-07-01"
+source: "https://www.lexfind.ch/tolv/254089/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22647"
 format: "pdf"
 ---
@@ -54,7 +54,7 @@ im betreffenden Gemeinwesen politischen Wohnsitz hat,
 von der Ausübung der politischen Rechte auf Bundesebene nicht
 ausgeschlossen ist.
 
-1. 10. 22 - 118
+1. 7. 25 - 129
 
 1
 
@@ -153,7 +153,7 @@ mindestens fünf Mitgliedern.
 a. Im
 Allgemeinen
 
-1. 10. 22 - 118
+1. 7. 25 - 129
 
 3
 
@@ -240,7 +240,7 @@ e. die erforderlichen statistischen Auswertungen vornimmt.
 Verfügung gestellt. Sie sind verpflichtet, es bei allen Urnenwahlen und
 -abstimmungen auf der Ebene des Kantons und der Bezirke zu verwenden.
 
-1. 10. 22 - 118
+1. 7. 25 - 129
 
 5
 
@@ -316,7 +316,7 @@ oder den Datenschutzbeauftragten gegenüber jedem anderen Amt
 und jeder anderen Anstellung auf der Ebene des Kantons, eines
 Bezirks oder einer Gemeinde,
 
-1. 10. 22 - 118
+1. 7. 25 - 129
 
 7
 
@@ -378,8 +378,7 @@ c. Entscheid durch das Los.
 
 C. Amtszwang
 § 31. 1 Für folgende Organe besteht Amtszwang:
-Amtszwang33
-a.34 Gemeindevorstand, Rechnungsprüfungskommission, Schulpflege
+a. Gemeindevorstand, Rechnungsprüfungskommission, Schulpflege
 und Wahlbüro,
 b.25 Beisitzende des Arbeitsgerichts und des Mietgerichts sowie Handelsrichterinnen und Handelsrichter,
 c. Organe von Zweckverbänden.
@@ -393,6 +392,7 @@ c. wer schon während zwei Amtsdauern Mitglied des betreffenden
 Organs war,
 d. wem die Ausübung des Amtes aus andern wichtigen Gründen nicht
 zumutbar ist.
+34
 
 D. Amtsdauer
 § 32. 1 Für die Richterinnen und Richter sowie die Friedensrich- Ordentliche
@@ -402,7 +402,7 @@ die Mitglieder der übrigen Organe vier Jahre.25
 mit der Konstituierung des neu gewählten Organs, bei Organen mit
 einem Mitglied mit dem Amtsantritt.
 
-1. 10. 22 - 118
+1. 7. 25 - 129
 
 9
 
@@ -411,6 +411,9 @@ einem Mitglied mit dem Amtsantritt.
 Gesetz über die politischen Rechte (GPR)
 
 3 Die Amtsdauer endet mit dem Beginn der Amtsdauer des erneuerten Organs.
+4 Voll- und teilamtlich tätige Mitglieder und Ersatzmitglieder der
+Gerichte scheiden am Ende des Monats, in dem sie das 68. Altersjahr
+vollenden, aus dem Amt aus.52
 
 Konstituierung
 und Amtsantritt
@@ -496,7 +499,7 @@ und Staatsanwälte,
 c. die Notarinnen und Notare.
 a.
 
-1. 10. 22 - 118
+1. 7. 25 - 129
 
 11
 
@@ -587,7 +590,7 @@ Wahl gemäss § 57 Abs. 2 eine Frist von 40 Tagen an, innert welcher a. Einreich
 Wahlvorschläge bei ihr eingereicht werden können.
 2 Die Gemeindeordnung kann für kommunale Wahlen eine kürzere Frist vorsehen.
 
-1. 10. 22 - 118
+1. 7. 25 - 129
 
 13
 
@@ -680,7 +683,7 @@ B. Anordnung, Wahl- und Abstimmungsunterlagen
 wahlleitenden Behörde angeordnet.
 a. Zuständigkeit, Inhalt
 und Veröffentlichung
-1. 10. 22 - 118
+1. 7. 25 - 129
 
 15
 
@@ -775,7 +778,7 @@ Abstimmungstag zu.
 2 Die Wahl- und Stimmzettel und der Stimmrechtsausweis dürfen
 frühestens vier Wochen vor dem Abstimmungstag zugestellt werden.
 
-1. 10. 22 - 118
+1. 7. 25 - 129
 
 17
 
@@ -863,7 +866,7 @@ wird ein weitergehender Nachweis der Identität verlangt. Im Zweifelsfall entsch
 3 Eine stimmberechtigte Person kann höchstens zwei weitere Personen an der Urne vertreten. Die vertretene Person hat sich damit auf
 dem Stimmrechtsausweis schriftlich einverstanden zu erklären.
 
-1. 10. 22 - 118
+1. 7. 25 - 129
 
 19
 
@@ -957,7 +960,7 @@ E. Ermittlung des Wahl- und Abstimmungsergebnisses
 § 75.50 1 Die wahlleitende Behörde ermittelt das Ergebnis der Wahl Zuständigkeit
 oder Abstimmung.
 
-1. 10. 22 - 118
+1. 7. 25 - 129
 
 21
 
@@ -1054,7 +1057,7 @@ ten erhalten einen leeren Wahlzettel mit einem Beiblatt.
 Tage) können gültige Wahlvorschläge zurückgezogen oder neue Wahl- Ständerates
 vorschläge eingereicht werden.
 
-1. 10. 22 - 118
+1. 7. 25 - 129
 
 23
 
@@ -1161,7 +1164,7 @@ Bezeichnung, erhalten dieselbe Listennummer.
 4 Die Vertreterinnen und Vertreter der Wahlvorschläge können bei
 der Losziehung anwesend sein.
 
-1. 10. 22 - 118
+1. 7. 25 - 129
 
 25
 
@@ -1263,7 +1266,7 @@ Sitze vergeben werden, wenn gemäss Abs. 2 vorgegangen wird.
 gelegenen ganzen Zahl gerundet. Das Ergebnis bezeichnet die Zahl auf die Listen
 der Sitze dieser Liste.
 
-1. 10. 22 - 118
+1. 7. 25 - 129
 
 27
 
@@ -1360,7 +1363,7 @@ die Gemeindeordnung von den Quoren gemäss § 102 Abs. 3 abweichen.47
 § 112.26
 § 113.43
 
-1. 10. 22 - 118
+1. 7. 25 - 129
 
 29
 
@@ -1449,7 +1452,7 @@ Prüfung ihrer Unterzeichnung in der Gemeinde, die auf der Liste
 angegeben ist, politischen Wohnsitz hat und wenn die Person die Initiative nicht bereits einmal unterzeichnet hat.
 3 Die Direktion lässt so viele Unterzeichnungen durch die Stimmregisterführenden auf ihre Gültigkeit hin prüfen, wie für das Zustandekommen der Initiative erforderlich ist.
 
-1. 10. 22 - 118
+1. 7. 25 - 129
 
 31
 
@@ -1542,7 +1545,7 @@ Volksabstimmung über die Initiative statt.
 3 Beschliesst er einen Gegenvorschlag zur Initiative, findet eine
 Volksabstimmung über die beiden Vorlagen statt.
 
-1. 10. 22 - 118
+1. 7. 25 - 129
 
 33
 
@@ -1640,7 +1643,7 @@ Kantonsrat dazu einen dem fakultativen Referendum unterstehenden Rückzug
 Gegenvorschlag beschlossen, kann das Komitee die Initiative unter
 der Bedingung zurückziehen, dass gegen den Gegenvorschlag kein
 Referendum zustande kommt.
-1. 10. 22 - 118
+1. 7. 25 - 129
 
 35
 
@@ -1730,7 +1733,7 @@ die erforderliche Anzahl Unterschriften für das Volksreferendum einreichte.49
 und veröffentlicht den Entscheid.
 § 144.21 1 Die Unterschriftenliste für das Kantonsratsreferendum Kantonsratsnennt die Bezeichnung und das Datum des Beschlusses, über den die referendum
 Volksabstimmung verlangt wird.
-1. 10. 22 - 118
+1. 7. 25 - 129
 
 37
 
@@ -1824,7 +1827,7 @@ der Urnenabstimmung untersteht, bringt der Gemeindevorstand die der UrnenInitiat
 ten einen Gegenvorschlag beantragen. Für den Gegenvorschlag gilt
 § 138 b.40
 
-1. 10. 22 - 118
+1. 7. 25 - 129
 
 39
 
@@ -1912,7 +1915,7 @@ a. An die Stelle der Direktion tritt der Verbandsvorstand, an die
 Stelle des Kantonsrates die Delegiertenversammlung.
 b. An die Stelle des Kantonsratsreferendums tritt das Delegiertenreferendum.
 
-1. 10. 22 - 118
+1. 7. 25 - 129
 
 41
 
@@ -2013,7 +2016,7 @@ Ablauf der ordentlichen Amtsdauer eines der beiden Ämter.
 Hat der Kantonsrat vor Inkrafttreten dieser Gesetzesänderung eine
 Vorlage beschlossen, so gilt für das Referendum das bisherige Recht.
 
-1. 10. 22 - 118
+1. 7. 25 - 129
 
 43
 
@@ -2099,7 +2102,7 @@ Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 568; ABl 2009,
 der Baurekurskommissionen unter das Verwaltungsgericht vom 13. September 2010 (OS 65, 953; ABl 2010, 266). In Kraft seit 1. Januar 2011.
 7
 
-1. 10. 22 - 118
+1. 7. 25 - 129
 
 45
 
@@ -2160,7 +2163,10 @@ Fassung gemäss G vom 9. Mai 2022 (OS 77, 403; ABl 2021-07-16). In Kraft seit
 1. Oktober 2022.
 51 Aufgehoben durch G vom 9. Mai 2022 (OS 77, 403; ABl 2021-07-16). In Kraft
 seit 1. Oktober 2022.
+52 Eingefügt durch Gesetz über die Anpassung der Wählbarkeitsvoraussetzungen
+für die obersten kantonalen Gerichte vom 25. September 2023 (OS 79, 217).
+In Kraft seit 1. Juli 2025.
 
-1. 10. 22 - 118
+1. 7. 25 - 129
 
 47
