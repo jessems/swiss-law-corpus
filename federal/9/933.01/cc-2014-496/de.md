@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2014/496"
 title: "Verordnung vom 27. August 2014 über Bauprodukte (Bauprodukteverordnung, BauPV)"
 short: "BauPV"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/496/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2014-496-20220101-de-xml-6.xml"
+version: "2025-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/496/20250701/de/xml/fedlex-data-admin-ch-eli-cc-2014-496-20250701-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über Bauprodukte
 
 (Bauprodukteverordnung, BauPV)
 
-vom 27. August 2014 (Stand am 1. Januar 2022)
+vom 27. August 2014 (Stand am 1. Juli 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -392,7 +392,8 @@ Die Angabe der Fundstelle einer harmonisierten technischen Spezifikation ist fü
 - b. Feuerbeständigkeit;
 - c. Verhalten bei einem Brand von aussen;
 - d. Schallleistung;
-- e. Emission von gefährlichen Stoffen.
+- e. Emission von gefährlichen Stoffen;
+- f.[^8] ökologische Nachhaltigkeit.
 
 ###### Art. 23 Konformitätsvermutung (Art. 15 Abs. 3 BauPG)
 
@@ -402,12 +403,13 @@ Die Angabe der Fundstelle einer harmonisierten technischen Spezifikation ist fü
 
 Als harmonisierte Akkreditierungsnormen nach Absatz 1 sind anzuwenden:
 
-- a.[^8] für Produktzertifizierungsstellen (Anhang 2 Ziff. 2.1) und für Zertifizierungsstellen für die werkseigene Produktionskontrolle (Anhang 2 Ziff. 2.2): Anhang 2 Buchstabe h AkkBV[^9];
-- b. für Prüflabore (Anhang 2 Ziff. 2.3): Anhang 2 Buchstabe a AkkBV.
+- a.[^9] für Produktzertifizierungsstellen (Anhang 2 Ziff. 2.1) und für Zertifizierungsstellen für die werkseigene Produktionskontrolle (Anhang 2 Ziff. 2.2): Anhang 2 Buchstabe h AkkBV[^10];
+- b. für Prüflabore (Anhang 2 Ziff. 2.3): Anhang 2 Buchstabe a AkkBV;
+- c.[^11] für Validierungsstellen für die Bewertung (Anhang 2 Ziff. 2.4): Anhang 2 Buchstabe h in Verbindung mit Buchstabe j AkkBV.
 
 ###### Art. 24 Änderung der Bezeichnung oder Notifizierung (Art. 15 Abs. 3 Bst. b und 15 Abs. 1 BauPG)
 
-<sup>1</sup> Stellt das BBL fest oder wird es darüber unterrichtet, dass eine bezeichnete Stelle die in Artikel 21 festgelegten Anforderungen nicht mehr erfüllt oder dass sie ihren Verpflichtungen nicht nachkommt, so ergreift es die geeigneten Massnahmen; das 3. Kapitel der AkkBV[^10] gilt sinngemäss.
+<sup>1</sup> Stellt das BBL fest oder wird es darüber unterrichtet, dass eine bezeichnete Stelle die in Artikel 21 festgelegten Anforderungen nicht mehr erfüllt oder dass sie ihren Verpflichtungen nicht nachkommt, so ergreift es die geeigneten Massnahmen; das 3. Kapitel der AkkBV[^12] gilt sinngemäss.
 
 <sup>2</sup> Das BBL schränkt die Bezeichnung gegebenenfalls ein, suspendiert oder widerruft sie. Dabei berücksichtigt es das Ausmass, in dem die Stelle den Anforderungen nicht genügt oder den Verpflichtungen nicht nachgekommen ist.
 
@@ -498,13 +500,13 @@ Das BBL stellt sicher, dass:
 
 <sup>1</sup> Das BBL kann weitere TBS für einen oder mehrere Produktbereiche, die in Anhang 5 aufgeführt werden, benennen.
 
-<sup>2</sup> Die TBS muss für den betreffenden Produktebereich auf der Grundlage einer Akkreditierung nach der AkkBV[^11] die Erfüllung der Anforderungen nach Anhang 2 des MRA sowie nach Anhang 6 gegenüber dem BBL nachweisen.
+<sup>2</sup> Die TBS muss für den betreffenden Produktebereich auf der Grundlage einer Akkreditierung nach der AkkBV[^13] die Erfüllung der Anforderungen nach Anhang 2 des MRA sowie nach Anhang 6 gegenüber dem BBL nachweisen.
 
 <sup>3</sup> Eine TBS macht ihr Organigramm und die Namen der Mitglieder ihrer internen Beschlussgremien öffentlich zugänglich.
 
 ###### Art. 33 Benennung Technischer Bewertungsstellen (Art. 17 Abs. 7 BauPG)
 
-<sup>1</sup> Das Verfahren für die Benennung weiterer TBS richtet sich sinngemäss nach den Bezeichnungsvorschriften der Artikel 26–37 AkkBV[^12].
+<sup>1</sup> Das Verfahren für die Benennung weiterer TBS richtet sich sinngemäss nach den Bezeichnungsvorschriften der Artikel 26–37 AkkBV[^14].
 
 <sup>2</sup> Das BBL teilt dem SECO im Hinblick auf die Notifizierung den Namen und die Anschrift sowie die Produktebereiche mit, für welche die TBS benannt wurde.
 
@@ -559,15 +561,15 @@ Die Produktinformationsstelle für das Bauwesen stellt auf Anfrage einer zustän
 
 ###### Art. 38 Mitwirkung anderer Behörden und Organisationen (Art. 29 Abs. 4 BauPG)
 
-<sup>1</sup> Die Vollzugsorgane des Arbeitsgesetzes vom 13. März 1964[^13] achten im Rahmen ihrer Tätigkeit darauf, dass die Arbeitgeber Bauprodukte einsetzen, welche die Sicherheitsvorschriften erfüllen.
+<sup>1</sup> Die Vollzugsorgane des Arbeitsgesetzes vom 13. März 1964[^15] achten im Rahmen ihrer Tätigkeit darauf, dass die Arbeitgeber Bauprodukte einsetzen, welche die Sicherheitsvorschriften erfüllen.
 
 <sup>2</sup> Sie melden dem BBL und den Marktüberwachungsorganen nach Artikel 37 Absatz 1 jene Produkte, bei denen ein Mangel erkannt oder vermutet wird.
 
-<sup>3</sup> Die Marktüberwachungsorgane können vom Bundesamt für Zoll und Grenzsicherheit[^14] für eine beschränkte Dauer Meldungen über die Einfuhr genau bezeichneter Produkte verlangen.
+<sup>3</sup> Die Marktüberwachungsorgane können vom Bundesamt für Zoll und Grenzsicherheit[^16] für eine beschränkte Dauer Meldungen über die Einfuhr genau bezeichneter Produkte verlangen.
 
 ###### Art. 39 Verfahren der Marktüberwachungsorgane (Art. 34 Abs. 1 BauPG)
 
-Das Verwaltungsverfahrensgesetz vom 20. Dezember 1968[^15] ist auch für Marktüberwachungsorgane, die nicht dem öffentlichen Recht unterstehen, anwendbar.
+Das Verwaltungsverfahrensgesetz vom 20. Dezember 1968[^17] ist auch für Marktüberwachungsorgane, die nicht dem öffentlichen Recht unterstehen, anwendbar.
 
 ###### Art. 40 Koordination und Information der Marktüberwachungsorgane (Art. 29 BauPG)
 
@@ -631,7 +633,7 @@ Mit Marktüberwachungsaufgaben betrauten Behörden und privaten Organisationen w
 
 ###### Art. 45 Anwendbarkeit der Allgemeinen Gebührenverordnung (Art. 33 BauPG)
 
-<sup>1</sup> Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004[^16] (Allg-GebV).
+<sup>1</sup> Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004[^18] (Allg-GebV).
 
 <sup>2</sup> Für die Kontrollen und die Verfügungen der Marktüberwachungsorgane nach Artikel 37 Absatz 1 gelten die Artikel 2 und 6–14 AllgGebV sinngemäss.
 
@@ -639,7 +641,7 @@ Mit Marktüberwachungsaufgaben betrauten Behörden und privaten Organisationen w
 
 ###### Art. 46 Aufhebung eines anderen Erlasses
 
-Die Bauprodukteverordnung vom 27. November 2000[^17] wird aufgehoben.
+Die Bauprodukteverordnung vom 27. November 2000[^19] wird aufgehoben.
 
 ###### Art. 47 Inkrafttreten
 
@@ -674,7 +676,7 @@ Das Bauwerk muss derart entworfen und ausgeführt sein, dass bei einem Brand:
 
 ## 3. Hygiene, Gesundheit und Umweltschutz
 
-Das Bauwerk muss derart entworfen und ausgeführt sein, dass es während seines gesamten Lebenszyklus[^18] weder die Hygiene noch die Gesundheit und Sicherheit von Arbeitnehmerinnen und Arbeitnehmern, Bewohnerinnen und Bewohnern oder Anwohnerinnen und Anwohnern gefährdet und sich über seine gesamte Lebensdauer hinweg weder bei Errichtung noch bei Nutzung oder Abriss insbesondere folgende Einflüsse übermässig stark auf die Umweltqualität oder das Klima auswirken:
+Das Bauwerk muss derart entworfen und ausgeführt sein, dass es während seines gesamten Lebenszyklus[^20] weder die Hygiene noch die Gesundheit und Sicherheit von Arbeitnehmerinnen und Arbeitnehmern, Bewohnerinnen und Bewohnern oder Anwohnerinnen und Anwohnern gefährdet und sich über seine gesamte Lebensdauer hinweg weder bei Errichtung noch bei Nutzung oder Abriss insbesondere folgende Einflüsse übermässig stark auf die Umweltqualität oder das Klima auswirken:
 
 - a. Freisetzung giftiger Gase;
 - b. Emission von gefährlichen Stoffen, flüchtigen organischen Verbindungen, Treibhausgasen oder gefährlichen Partikeln in die Innen- oder Aussenluft;
@@ -758,6 +760,20 @@ Die Herstellerin erstellt die Leistungserklärung und bestimmt den Produkttyp au
 - a. Die Herstellerin führt die werkseigene Produktionskontrolle durch.
 - b. Das bezeichnete oder gemäss Artikel 6 Absatz 2 Buchstabe b BauPG anerkannte Prüflabor stellt anhand einer Prüfung (auf der Grundlage der von der Herstellerin gezogenen Stichprobe), einer Berechnung, von Werttabellen oder von Unterlagen zur Produktbeschreibung die Leistung fest.
 
+### 1.4<sup>bis</sup> System 3+
+
+- a.
+  Die Herstellerin führt folgende Schritte durch:
+  - i. Bewertung der Leistung des Produkts auf der Grundlage von Datenerhebungen für Inputwerte, Annahmen und Modellierung;
+  - ii. werkseigene Produktionskontrolle.
+- b.
+  Die bezeichnete oder gemäss Artikel 6 Absatz 2 Buchstabe b BauPG anerkannte Validierungsstelle für die Bewertung entscheidet über die Ausstellung, Beschränkung, Aussetzung oder Zurücknahme des Validierungsberichts zur Leistungsbeständigkeit des Bauprodukts auf der Grundlage folgender von der Stelle vorgenommener Bewertungen und Überprüfungen:
+  - i. Validierung der Inputwerte, der zugrunde gelegten Annahmen und der Einhaltung der geltenden generischen Regeln oder produktkategoriespezifischen Vorschriften;
+  - ii. Validierung der von der Herstellerin vorgenommenen Bewertung;
+  - iii. Validierung des zur Erstellung dieser Bewertung verwendeten Verfahrens;
+  - iv. Validierung der korrekten Verwendung der für die Bewertung geeigneten Software;
+  - v. Erstinspektion des Herstellungsbetriebs zur Validierung unternehmensspezifischer Daten.
+
 ### 1.5. System 4
 
 - a.
@@ -768,7 +784,7 @@ Die Herstellerin erstellt die Leistungserklärung und bestimmt den Produkttyp au
 
 ### 1.6. Bauprodukte, für die eine Europäische Technische Bewertung ausgestellt wurde
 
-Bezeichnete oder gemäss Artikel 6 Absatz 2 Buchstabe b BauPG anerkannte Stellen, die im Rahmen der Systeme 1+, 1 und 3 Aufgaben wahrnehmen, sowie Herstellerinnen, die im Rahmen der Systeme 2+ und 4 Aufgaben wahrnehmen, betrachten die für das betroffene Bauprodukt ausgestellte Europäische Technische Bewertung als Bewertung der Leistung dieses Produkts. Bezeichnete oder gemäss Artikel 6 Absatz 2 Buchstabe b BauPG anerkannte Stellen und Herstellerinnen nehmen daher die unter 1.1 b) i), 1.2 b) i), 1.3 a) i), 1.4 b) bzw. 1.5 a) i) aufgeführten Aufgaben nicht wahr.
+Bezeichnete oder gemäss Artikel 6 Absatz 2 Buchstabe b BauPG anerkannte Stellen, die im Rahmen der Systeme 1+, 1, 3 und 3+ Aufgaben wahrnehmen, sowie Herstellerinnen, die im Rahmen der Systeme 2+ und 4 Aufgaben wahrnehmen, betrachten die für das betroffene Bauprodukt ausgestellte Europäische Technische Bewertung als Bewertung der Leistung dieses Produkts. Bezeichnete oder gemäss Artikel 6 Absatz 2 Buchstabe b BauPG anerkannte Stellen und Herstellerinnen nehmen daher die unter den Ziffern 1.1 Buchstabe b Ziffer i, 1.2 Buchstabe b Ziffer i, 1.3 Buchstabe a Ziffer i, 1.4 Buchstabe b, 1.4*a* Buchstabe a Ziffer i und 1.5 Buchstabe a Ziffer i aufgeführten Aufgaben nicht wahr.
 
 ## 2. Stellen, die an der Bewertung und Überprüfung der Leistungsbeständigkeit beteiligt sind
 
@@ -777,6 +793,14 @@ Im Zusammenhang mit der Funktion der bezeichneten oder gemäss Artikel 6 Absatz 
 - 1. Produktzertifizierungsstelle: Eine Stelle, die gemäss Abschnitt 4 für die Zertifizierung der Leistungsbeständigkeit bezeichnet oder gemäss Artikel 6 Absatz 2 Buchstabe b BauPG für diese Tätigkeit anerkannt wurde.
 - 2. Zertifizierungsstelle für die werkseigene Produktionskontrolle: Eine Stelle, die gemäss Abschnitt 4 für die Zertifizierung der werkseigenen Produktionskontrolle bezeichnet oder gemäss Artikel 6 Absatz 2 Buchstabe b BauPG für diese Tätigkeit anerkannt wurde.
 - 3. Prüflabor: Eine gemäss Abschnitt 4 bezeichnete oder gemäss Artikel 6 Absatz 2 Buchstabe b anerkannte Stelle, die die Leistung von Bauprodukten misst, untersucht, prüft, berechnet oder auf andere Art und Weise bewertet.
+- 4. Validierungsstelle für die Bewertung: eine gemäss dem 4. Abschnitt bezeichnete oder gemäss Artikel 6 Absatz 2 Buchstabe b BauPG anerkannte Stelle, welche die Bewertung der Leistung von Bauprodukten validiert.
+
+## 3. Systeme zur Bewertung und Überprüfung der Leistungsbeständigkeit für die wesentlichen Merkmale ökologischer Nachhaltigkeit
+
+Für die unter das BauPG fallenden Produkte gelten unter Berücksichtigung ihrer wesentlichen Merkmale die Systeme wie folgt für die wesentlichen Merkmale ökologischer Nachhaltigkeit:
+
+- 1. System 4 bei Produkten, bei denen anhand einer geltenden Rechtsgrundlage festgestellt werden kann, ob sie ohne Prüfung oder Berechnung beziehungsweise ohne weitere Prüfung oder Berechnung einer bestimmten Leistungsstufe oder -klasse entsprechen;
+- 2. System 3+ bei Produkten, die nicht zu den unter Ziffer 1 aufgeführten Unterfamilien gehören.
 
 Anhang 3
 
@@ -942,14 +966,16 @@ Anhang 6
 [^5]: SR 930.111
 [^6]: SR 946.512
 [^7]: SR 946.512
-[^8]: Berichtigung vom 9. Dez. 2014 (AS 2014 4439).
-[^9]: SR 946.512
+[^8]: Eingefügt durch Ziff. I der V vom 14. Mai 2025, in Kraft seit 1. Juli 2025 (AS 2025 328).
+[^9]: Berichtigung vom 9. Dez. 2014 (AS 2014 4439).
 [^10]: SR 946.512
-[^11]: SR 946.512
+[^11]: Eingefügt durch Ziff. I der V vom 14. Mai 2025, in Kraft seit 1. Juli 2025 (AS 2025 328).
 [^12]: SR 946.512
-[^13]: SR 822.11
-[^14]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589).
-[^15]: SR 172.021
-[^16]: SR 172.041.1
-[^17]: [AS 2001 100; 2006 4291 Ziff. IV; 2010 2631 Anhang Ziff. 4]
-[^18]: Gemäss Art. 2 Nr. 28 der Verordnung (EU) Nr. 305/2011 des Europäischen Parlaments und des Rates vom 9. März 2011 zur Festlegung harmonisierter Bedingungen für die Vermarktung von Bauprodukten und zur Aufhebung der Richtlinie 89/106/EWG des Rates, Fassung gemäss ABl. L 88 vom 4.4.2011, S. 5, sind unter Lebenszyklus zu verstehen: die aufeinanderfolgenden und untereinander verbundenen Phasen eines Bauproduktelebens von der Beschaffung der Rohstoffe oder der Gewinnung aus natürlichen Ressourcen bis zur Entsorgung.
+[^13]: SR 946.512
+[^14]: SR 946.512
+[^15]: SR 822.11
+[^16]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589).
+[^17]: SR 172.021
+[^18]: SR 172.041.1
+[^19]: [AS 2001 100; 2006 4291 Ziff. IV; 2010 2631 Anhang Ziff. 4]
+[^20]: Gemäss Art. 2 Nr. 28 der Verordnung (EU) Nr. 305/2011 des Europäischen Parlaments und des Rates vom 9. März 2011 zur Festlegung harmonisierter Bedingungen für die Vermarktung von Bauprodukten und zur Aufhebung der Richtlinie 89/106/EWG des Rates, Fassung gemäss ABl. L 88 vom 4.4.2011, S. 5, sind unter Lebenszyklus zu verstehen: die aufeinanderfolgenden und untereinander verbundenen Phasen eines Bauproduktelebens von der Beschaffung der Rohstoffe oder der Gewinnung aus natürlichen Ressourcen bis zur Entsorgung.

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2014/496"
 title: "Ordinanza del 27 agosto 2014 sui prodotti da costruzione (OProdC)"
 short: "OProdC"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/496/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2014-496-20220101-it-xml-6.xml"
+version: "2025-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/496/20250701/it/xml/fedlex-data-admin-ch-eli-cc-2014-496-20250701-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sui prodotti da costruzione
 
 (OProdC)
 
-del 27 agosto 2014 (Stato 1° gennaio 2022)
+del 27 agosto 2014 (Stato 1° luglio 2025)
 
 Il Consiglio federale svizzero,
 
@@ -390,7 +390,8 @@ Il riferimento a una specifica tecnica armonizzata non è tuttavia richiesto se 
 - b. resistenza al fuoco;
 - c. comportamento in caso d’incendio esterno;
 - d. potenza sonora;
-- e. emissioni di sostanze pericolose.
+- e. emissioni di sostanze pericolose;
+- f.[^8] sostenibilità ambientale.
 
 ###### Art. 23 Presunzione di conformità (art. 15 cpv. 3 LProdC)
 
@@ -400,12 +401,13 @@ Il riferimento a una specifica tecnica armonizzata non è tuttavia richiesto se 
 
 Quali norme di accreditamento armonizzate di cui al capoverso 1 si applicano:
 
-- a.[^8] per organismi di certificazione del prodotto (allegato 2 numero 2.1) e per organismi di certificazione del controllo della produzione in fabbrica (allegato 2 numero 2.2): allegato 2 lettera h OAccD[^9];
-- b. per laboratori di prova (allegato 2 numero 2.3): allegato 2 lettera a OAccD.
+- a.[^9] per organismi di certificazione del prodotto (allegato 2 numero 2.1) e per organismi di certificazione del controllo della produzione in fabbrica (allegato 2 numero 2.2): allegato 2 lettera h OAccD[^10];
+- b. per laboratori di prova (allegato 2 numero 2.3): allegato 2 lettera a OAccD;
+- c.[^11] per organismi di convalida della valutazione (allegato 2 numero 2.4): allegato 2 lettera h in combinato disposto con la lettera j OAccD.
 
 ###### Art. 24 Modifica della notifica o della designazione (art. 15 cpv. 3 lett. b e 15 cpv. 1 LProdC)
 
-<sup>1</sup> Se accerta o viene informato che un organismo designato non soddisfa più i requisiti di cui all’articolo 21 o non adempie i suoi obblighi, l’UFCL adotta le misure necessarie; il capitolo 3 dell’OAccD[^10] si applica per analogia.
+<sup>1</sup> Se accerta o viene informato che un organismo designato non soddisfa più i requisiti di cui all’articolo 21 o non adempie i suoi obblighi, l’UFCL adotta le misure necessarie; il capitolo 3 dell’OAccD[^12] si applica per analogia.
 
 <sup>2</sup> Se del caso, l’UFCL limita, sospende o ritira la notifica, secondo la gravità dell’inosservanza di tali requisiti o obblighi da parte dell’organismo designato.
 
@@ -496,13 +498,13 @@ L’UFCL garantisce che:
 
 <sup>1</sup> L’UFCL può nominare ulteriori organismi di valutazione tecnica per una o più aree di prodotto elencate nell’allegato 5.
 
-<sup>2</sup> Per la pertinente area di prodotto, l’organismo di valutazione tecnica, sulla base di un accreditamento secondo l’OAccD[^11], deve dimostrare nei confronti dell’UFCL di adempiere i requisiti di cui all’allegato 2 dell’ARR e all’allegato 6.
+<sup>2</sup> Per la pertinente area di prodotto, l’organismo di valutazione tecnica, sulla base di un accreditamento secondo l’OAccD[^13], deve dimostrare nei confronti dell’UFCL di adempiere i requisiti di cui all’allegato 2 dell’ARR e all’allegato 6.
 
 <sup>3</sup> Un organismo di valutazione tecnica rende pubblico il suo organigramma e i nominativi dei membri dei suoi organi decisionali interni.
 
 ###### Art. 33 Nomina di organismi di valutazione tecnica (art. 17 cpv. 7 LProdC)
 
-<sup>1</sup> Alla procedura per la nomina di ulteriori organismi di valutazione tecnica vanno applicate, per analogia, le disposizioni sulla designazione degli articoli 26–37 OAccD[^12].
+<sup>1</sup> Alla procedura per la nomina di ulteriori organismi di valutazione tecnica vanno applicate, per analogia, le disposizioni sulla designazione degli articoli 26–37 OAccD[^14].
 
 <sup>2</sup> L’UFCL comunica alla SECO, ai fini della notifica, la denominazione, l’indirizzo e le aree di prodotto per le quali è stato nominato l’organismo di valutazione tecnica.
 
@@ -557,15 +559,15 @@ Su richiesta di un’autorità competente di uno Stato membro dell’UE o dell�
 
 ###### Art. 38 Collaborazione di altre autorità e organizzazioni (art. 29 cpv. 4 LProdC)
 
-<sup>1</sup> Gli organi di esecuzione della legge del 13 marzo 1964[^13] sul lavoro vigilano, nell’ambito della loro attività, affinché i datori di lavoro utilizzino prodotti da costruzione conformi alle prescrizioni di sicurezza.
+<sup>1</sup> Gli organi di esecuzione della legge del 13 marzo 1964[^15] sul lavoro vigilano, nell’ambito della loro attività, affinché i datori di lavoro utilizzino prodotti da costruzione conformi alle prescrizioni di sicurezza.
 
 <sup>2</sup> Gli organi di esecuzione notificano all’UFCL e agli organi di vigilanza del mercato di cui all’articolo 37 capoverso 1 i prodotti che presentano o si presuppone presentino carenze in materia di sicurezza.
 
-<sup>3</sup> Gli organi di vigilanza del mercato possono chiedere all’Ufficio federale della dogana e della sicurezza dei confini[^14], per un periodo limitato, informazioni sull’importazione di prodotti designati con precisione.
+<sup>3</sup> Gli organi di vigilanza del mercato possono chiedere all’Ufficio federale della dogana e della sicurezza dei confini[^16], per un periodo limitato, informazioni sull’importazione di prodotti designati con precisione.
 
 ###### Art. 39 Procedura degli organi di vigilanza del mercato (art. 34 cpv. 1 LProdC)
 
-La legge federale del 20 dicembre 1968[^15] sulla procedura amministrativa si applica parimenti agli organi di vigilanza del mercato non sottoposti al diritto pubblico.
+La legge federale del 20 dicembre 1968[^17] sulla procedura amministrativa si applica parimenti agli organi di vigilanza del mercato non sottoposti al diritto pubblico.
 
 ###### Art. 40 Coordinamento e informazione degli organi di vigilanza del mercato (art. 29 LProdC)
 
@@ -629,7 +631,7 @@ Per i compiti di vigilanza del mercato svolti da autorità e organizzazioni priv
 
 ###### Art. 45 Applicabilità dell’ordinanza generale sugli emolumenti (art. 33 LProdC)
 
-<sup>1</sup> Se la presente ordinanza non dispone altrimenti, si applicano le disposizioni dell’ordinanza generale dell’8 settembre 2004[^16] sugli emolumenti (OgeEm).
+<sup>1</sup> Se la presente ordinanza non dispone altrimenti, si applicano le disposizioni dell’ordinanza generale dell’8 settembre 2004[^18] sugli emolumenti (OgeEm).
 
 <sup>2</sup> Per i controlli e le decisioni degli organi di vigilanza del mercato secondo l’articolo 37 capoverso 1 si applicano per analogia gli articoli 2 e 6–14 OgeEm.
 
@@ -637,7 +639,7 @@ Per i compiti di vigilanza del mercato svolti da autorità e organizzazioni priv
 
 ###### Art. 46 Abrogazione di un altro atto normativo
 
-L’ordinanza del 27 novembre 2000[^17] sui prodotti da costruzione è abrogata.
+L’ordinanza del 27 novembre 2000[^19] sui prodotti da costruzione è abrogata.
 
 ###### Art. 47 Entrata in vigore
 
@@ -672,7 +674,7 @@ Le opere di costruzione devono essere concepite e realizzate in modo che, in cas
 
 ## 3. Igiene, salute e ambiente
 
-Le opere di costruzione devono essere concepite e realizzate in modo da non rappresentare, durante il loro intero ciclo di vita[^18], una minaccia per l’igiene o la salute e la sicurezza dei lavoratori, degli occupanti o dei vicini e da non esercitare un impatto eccessivo, per tutto il loro ciclo di vita, sulla qualità dell’ambiente o sul clima, durante la loro costruzione, uso e demolizione, in particolare a causa di uno dei seguenti eventi:
+Le opere di costruzione devono essere concepite e realizzate in modo da non rappresentare, durante il loro intero ciclo di vita[^20], una minaccia per l’igiene o la salute e la sicurezza dei lavoratori, degli occupanti o dei vicini e da non esercitare un impatto eccessivo, per tutto il loro ciclo di vita, sulla qualità dell’ambiente o sul clima, durante la loro costruzione, uso e demolizione, in particolare a causa di uno dei seguenti eventi:
 
 - a. sviluppo di gas tossici;
 - b. emissione di sostanze pericolose, composti organici volatili, gas a effetto serra o particolato pericoloso nell’aria interna o esterna;
@@ -756,6 +758,20 @@ Il fabbricante redige la dichiarazione di prestazione e determina il prodotto–
 - a. Il fabbricante effettua il controllo della produzione in fabbrica;
 - b. il laboratorio di prova designato o riconosciuto secondo l’articolo 6 capoverso 2 lettera b LProdC valuta la prestazione in base a prove (sulla scorta del campionamento effettuato dal fabbricante), a calcoli, a valori desunti da tabelle o a una documentazione descrittiva del prodotto.
 
+### 1.4. <sup>bis</sup> Sistema 3+
+
+- a.
+  Il fabbricante effettua:
+  - i. la valutazione della prestazione del prodotto in base alla raccolta di dati per i valori iniziali, le ipotesi e la modellizzazione,
+  - ii. il controllo della produzione in fabbrica;
+- b.
+  l’organismo di convalida della valutazione designato o riconosciuto secondo l’articolo 6 capoverso 2 lettera b LProdC decide in merito al rilascio, alla limitazione, alla sospensione o al ritiro della relazione di convalida della costanza della prestazione del prodotto da costruzione, in base all’esito delle seguenti valutazioni e verifiche da esso effettuate:
+  - i. convalida dei valori iniziali, delle ipotesi formulate e della conformità rispetto alle norme generali o specifiche per categoria di prodotti applicabili,
+  - ii. convalida della valutazione del fabbricante,
+  - iii. convalida del processo applicato per generare tale valutazione,
+  - iv. convalida dell’uso corretto del software adeguato per la valutazione,
+  - v. ispezione iniziale dello stabilimento di produzione per convalidare eventuali dati specifici dell’impresa.
+
 ### 1.5. Sistema 4
 
 - a.
@@ -766,7 +782,7 @@ Il fabbricante redige la dichiarazione di prestazione e determina il prodotto–
 
 ### 1.6. Prodotti da costruzione per i quali è stata rilasciata una valutazione tecnica europea
 
-Gli organismi designati o riconosciuti secondo l’articolo 6 capoverso 2 lettera b LProdC che svolgono i compiti indicati per i sistemi 1+, 1 e 3, come pure i fabbricanti che svolgono i compiti indicati per i sistemi 2+ e 4, assumono quale valutazione della prestazione del prodotto da costruzione la valutazione tecnica europea rilasciata per tale prodotto. Gli organismi designati o riconosciuti secondo l’articolo 6 capoverso 2 lettera b LProdC e i fabbricanti non svolgono quindi i compiti di cui ai punti 1.1 b) i), 1.2 b) i), 1.3 a) i), 1.4 b) e 1.5 a) i).
+Gli organismi designati o riconosciuti secondo l’articolo 6 capoverso 2 lettera b LProdC che svolgono i compiti indicati per i sistemi 1+, 1, 3 e 3+, come pure i fabbricanti che svolgono i compiti indicati per i sistemi 2+ e 4, assumono quale valutazione della prestazione del prodotto da costruzione la valutazione tecnica europea rilasciata per tale prodotto. Gli organismi designati o riconosciuti secondo l’articolo 6 capoverso 2 lettera b LProdC e i fabbricanti non svolgono quindi i compiti di cui ai numeri 1.1 lettera b numero i, 1.2 lettera b numero i, 1.3 lettera a numero i, 1.4 lettera b, 1.4.<sup>bis</sup> lettera a numero i nonché 1.5 lettera a numero i.
 
 ## 2. Organismi coinvolti nella valutazione e nella verifica della costanza della prestazione
 
@@ -774,7 +790,15 @@ Riguardo alla funzione degli organismi designati o riconosciuti secondo l’arti
 
 - 1. organismo di certificazione del prodotto: un organismo designato secondo la sezione 4 per certificare la costanza della prestazione o riconosciuto per tale attività secondo l’articolo 6 capoverso 2 lettera b LProdC;
 - 2. organismo di certificazione del controllo della produzione in fabbrica: un organismo designato secondo la sezione 4 per certificare il controllo della produzione in fabbrica o riconosciuto per tale attività secondo l’articolo 6 capoverso 2 lettera b LProdC;
-- 3. laboratorio di prova: un laboratorio designato secondo la sezione 4 o riconosciuto secondo l’articolo 6 capoverso 2 lettera b LProdC che misura, esamina, verifica, calcola o valuta in altro modo la prestazione dei prodotti da costruzione.
+- 3. laboratorio di prova: un laboratorio designato secondo la sezione 4 o riconosciuto secondo l’articolo 6 capoverso 2 lettera b LProdC che misura, esamina, verifica, calcola o valuta in altro modo la prestazione dei prodotti da costruzione;
+- 4. organismo di convalida della valutazione: un organismo designato secondo la sezione 4 o riconosciuto secondo l’articolo 6 capoverso 2 lettera b LProdC, incaricato di convalidare la valutazione della prestazione dei prodotti da costruzione.
+
+## 3. Sistemi di valutazione e verifica della costanza della prestazione applicati alle caratteristiche essenziali in materia di sostenibilità ambientale
+
+Per i prodotti che rientrano nell’ambito di applicazione della LProdC, tenendo conto delle loro caratteristiche essenziali, i sistemi seguenti si applicano per le caratteristiche essenziali in materia di sostenibilità ambientale:
+
+- 1. sistema 4, per i prodotti per i quali esiste una base giuridica applicabile per stabilire che si ritiene che raggiungano un certo livello o una certa classe di prestazione senza prove o calcoli o senza prove o calcoli ulteriori;
+- 2. sistema 3+, per i prodotti non appartenenti alle sottofamiglie di cui al numero 1.
 
 Allegato 3
 
@@ -939,14 +963,16 @@ Allegato 6
 [^5]: RS 930.111
 [^6]: RS 946.512
 [^7]: RS 946.512
-[^8]: Correzione del 9 dic. 2014 (RU 2014 4439).
-[^9]: RS 946.512
+[^8]: Introdotta dalla cifra I dell’O del 14 mag. 2025, in vigore dal 1° lug. 2025 (RU 2025 328).
+[^9]: Correzione del 9 dic. 2014 (RU 2014 4439).
 [^10]: RS 946.512
-[^11]: RS 946.512
+[^11]: Introdotta dalla cifra I dell’O del 14 mag. 2025, in vigore dal 1° lug. 2025 (RU 2025 328).
 [^12]: RS 946.512
-[^13]: RS 822.11
-[^14]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589).
-[^15]: RS 172.021
-[^16]: RS 172.041.1
-[^17]: [RU 2001 100; 2006 4291 IV; 2010 2631 all. n. 4]
-[^18]: Secondo l’art. 2 n. 28 del Regolamento (UE) n. 305/2011 del Parlamento europeo e del Consiglio, del 9 marzo 2011, che fissa condizioni armonizzate per la commercializzazione dei prodotti da costruzione e che abroga la direttiva 89/106/CEE del Consiglio, versione della GU L 88 del 4.4.2011, pag. 5, per «ciclo di vita» s’intendono le fasi consecutive e collegate della vita di un prodotto da costruzione, dall’acquisizione della materia prima o dalla generazione a partire da risorse naturali allo smaltimento finale.
+[^13]: RS 946.512
+[^14]: RS 946.512
+[^15]: RS 822.11
+[^16]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589).
+[^17]: RS 172.021
+[^18]: RS 172.041.1
+[^19]: [RU 2001 100; 2006 4291 IV; 2010 2631 all. n. 4]
+[^20]: Secondo l’art. 2 n. 28 del Regolamento (UE) n. 305/2011 del Parlamento europeo e del Consiglio, del 9 marzo 2011, che fissa condizioni armonizzate per la commercializzazione dei prodotti da costruzione e che abroga la direttiva 89/106/CEE del Consiglio, versione della GU L 88 del 4.4.2011, pag. 5, per «ciclo di vita» s’intendono le fasi consecutive e collegate della vita di un prodotto da costruzione, dall’acquisizione della materia prima o dalla generazione a partire da risorse naturali allo smaltimento finale.

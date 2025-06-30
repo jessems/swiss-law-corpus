@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2014/496"
 title: "Ordonnance du 27 août 2014 sur les produits de construction (OPCo)"
 short: "OPCo"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/496/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2014-496-20220101-fr-xml-6.xml"
+version: "2025-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/496/20250701/fr/xml/fedlex-data-admin-ch-eli-cc-2014-496-20250701-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance*<br>*sur les produits de construction
 
 (OPCo)
 
-du 27 août 2014 (État le 1<sup>er</sup> janvier 2022)
+du 27 août 2014 (État le 1<sup>er</sup> juillet 2025)
 
 Le Conseil fédéral suisse,
 
@@ -392,7 +392,8 @@ Lorsque les tâches au sens de l’al. 1 qui incomberont à l’organisme à dé
 - b. résistance au feu;
 - c. comportement en cas d’exposition à un incendie extérieur;
 - d. performances acoustiques;
-- e. émission de substances dangereuses.
+- e. émission de substances dangereuses;
+- f.[^8] durabilité environnementale.
 
 ###### Art. 23 Présomption de conformité (art. 15, al. 3, LPCo)
 
@@ -402,12 +403,13 @@ Lorsque les tâches au sens de l’al. 1 qui incomberont à l’organisme à dé
 
 Les normes d’accréditation harmonisées applicables visées à l’al. 1 sont indiquées:
 
-- a.[^8] à l’annexe 2, let. h, OAccD[^9] pour ce qui est des normes applicables aux organismes de certification des produits (annexe 2, ch. 2.1) et aux organes de certification du contrôle de la production en usine (annexe 2, ch. 2.2);
-- b. à l’annexe 2, let. a, OAccD pour ce qui est des normes applicables aux laboratoires d’essais (annexe 2, ch. 2.3).
+- a.[^9] à l’annexe 2, let. h, OAccD[^10] pour ce qui est des normes applicables aux organismes de certification des produits (annexe 2, ch. 2.1) et aux organes de certification du contrôle de la production en usine (annexe 2, ch. 2.2);
+- b. à l’annexe 2, let. a, OAccD pour ce qui est des normes applicables aux laboratoires d’essais (annexe 2, ch. 2.3);
+- c.[^11] à l’annexe 2, let. h en relation avec la let. j, OAccD pour ce qui est des normes applicables aux organismes de validation de l’évaluation (annexe 2, ch. 2.4).
 
 ###### Art. 24 Modification de la désignation ou de la notification (art. 15, al. 3, let. b, et 15, al. 1, LPCo)
 
-<sup>1</sup> Lorsque l’OFCL a établi ou a été informé qu’un organisme désigné ne répond plus aux exigences fixées à l’art. 21 ou qu’il ne s’acquitte pas de ses obligations, il prend les mesures qui s’imposent. Le chap. 3 OAccD[^10] s’applique par analogie.
+<sup>1</sup> Lorsque l’OFCL a établi ou a été informé qu’un organisme désigné ne répond plus aux exigences fixées à l’art. 21 ou qu’il ne s’acquitte pas de ses obligations, il prend les mesures qui s’imposent. Le chap. 3 OAccD[^12] s’applique par analogie.
 
 <sup>2</sup> Le cas échéant, l’OFCL soumet la désignation à des restrictions, la suspend ou la retire, selon la gravité du manquement à ces exigences ou à ces obligations.
 
@@ -498,13 +500,13 @@ L’OFCL veille:
 
 <sup>1</sup> L’OFCL peut désigner d’autres OET pour un ou plusieurs domaines de produits énumérés à l’annexe 5.
 
-<sup>2</sup> L’OET doit prouver à l’OFCL, au moyen d’une accréditation fondée sur l’OAccD[^11], qu’il respecte les exigences énoncées à l’annexe 2 de l’ARM et à l’annexe 6 pour le domaine de produits concerné.
+<sup>2</sup> L’OET doit prouver à l’OFCL, au moyen d’une accréditation fondée sur l’OAccD[^13], qu’il respecte les exigences énoncées à l’annexe 2 de l’ARM et à l’annexe 6 pour le domaine de produits concerné.
 
 <sup>3</sup> L’OET rend publics son organigramme et les noms des membres de ses organes de décision.
 
 ###### Art. 33 Désignation des organismes d’évaluation technique (art. 17, al. 7, LPCo)
 
-<sup>1</sup> La procédure de désignation d’autres OET est régie par analogie par les art. 26 à 37 OAccD[^12].
+<sup>1</sup> La procédure de désignation d’autres OET est régie par analogie par les art. 26 à 37 OAccD[^14].
 
 <sup>2</sup> En vue de la notification, l’OFCL communique au SECO le nom et l’adresse de l’OET désigné ainsi que les domaines de produits pour lesquels celui-ci a été désigné.
 
@@ -521,8 +523,6 @@ L’OFCL veille:
 Les OET établis en Suisse élisent pour un an un organisme qui les représente dans l’OOET.
 
 ###### Art. 35 Indemnisation des organismes d’évaluation technique (art. 18, al. 2, LPCo)
-
-<sup>1</sup>
 
 Les OET suisses reçoivent une indemnité pour la défense des intérêts de la Suisse en matière de normalisation au sein de l’OOET. Ils sont indemnisés:
 
@@ -561,15 +561,15 @@ Les OET suisses reçoivent une indemnité pour la défense des intérêts de la 
 
 ###### Art. 38 Collaboration d’autres autorités et organisations (art. 29, al. 4, LPCo)
 
-<sup>1</sup> Dans l’exercice de leurs activités, les organes d’exécution de la loi du 13 mars 1964 sur le travail[^13] veillent à ce que les employeurs utilisent des produits de construction répondant aux prescriptions de sécurité.
+<sup>1</sup> Dans l’exercice de leurs activités, les organes d’exécution de la loi du 13 mars 1964 sur le travail[^15] veillent à ce que les employeurs utilisent des produits de construction répondant aux prescriptions de sécurité.
 
 <sup>2</sup> Ils annoncent à l’OFCL et aux organes de surveillance cités à l’art. 37, al. 1, tout produit dont on sait ou suppose qu’il présente un défaut.
 
-<sup>3</sup> Les organes de surveillance peuvent demander à l’Office fédéral de la douane et de la sécurité des frontières[^14] de leur fournir, pendant une durée limitée, des informations sur l’importation de produits clairement désignés.
+<sup>3</sup> Les organes de surveillance peuvent demander à l’Office fédéral de la douane et de la sécurité des frontières[^16] de leur fournir, pendant une durée limitée, des informations sur l’importation de produits clairement désignés.
 
 ###### Art. 39 Procédures des organes de surveillance (art. 34, al. 1, LPCo)
 
-La loi fédérale du 20 décembre 1968 sur la procédure administrative[^15] s’applique également aux organes de surveillance non soumis au droit public.
+La loi fédérale du 20 décembre 1968 sur la procédure administrative[^17] s’applique également aux organes de surveillance non soumis au droit public.
 
 ###### Art. 40 Coordination et information des organes de surveillance (art. 29 LPCo)
 
@@ -633,7 +633,7 @@ Les autorités et les organisations privées chargées de tâches de surveillanc
 
 ###### Art. 45 Applicabilité de l’ordonnance générale sur les émoluments (art. 33 LPCo)
 
-<sup>1</sup> À moins que la présente ordonnance n’en dispose autrement, l’ordonnance générale du 8 septembre 2004 sur les émoluments (OGEmol)[^16] est applicable.
+<sup>1</sup> À moins que la présente ordonnance n’en dispose autrement, l’ordonnance générale du 8 septembre 2004 sur les émoluments (OGEmol)[^18] est applicable.
 
 <sup>2</sup> Les art. 2 et 6 à 14 OGEmol s’appliquent par analogie aux contrôles et aux décisions des organes de surveillance cités à l’art. 37, al. 1.
 
@@ -641,7 +641,7 @@ Les autorités et les organisations privées chargées de tâches de surveillanc
 
 ###### Art. 46 Abrogation d’un autre acte
 
-L’ordonnance du 27 novembre 2000 sur les produits de construction[^17] est abrogée.
+L’ordonnance du 27 novembre 2000 sur les produits de construction[^19] est abrogée.
 
 ###### Art. 47 Entrée en vigueur
 
@@ -676,7 +676,7 @@ Les ouvrages de construction doivent être conçus et construits de manière à 
 
 ## 3. Hygiène, santé et environnement
 
-Les ouvrages de construction doivent être conçus et construits de manière à ne pas constituer, tout au long de leur cycle de vie[^18], une menace pour l’hygiène ou la santé et la sécurité des travailleurs, des occupants ou des voisins et à ne pas avoir d’impact excessif sur la qualité de l’environnement, ni sur le climat tout au long de leur cycle de vie, que ce soit au cours de leur construction, de leur usage ou de leur démolition, du fait notamment:
+Les ouvrages de construction doivent être conçus et construits de manière à ne pas constituer, tout au long de leur cycle de vie[^20], une menace pour l’hygiène ou la santé et la sécurité des travailleurs, des occupants ou des voisins et à ne pas avoir d’impact excessif sur la qualité de l’environnement, ni sur le climat tout au long de leur cycle de vie, que ce soit au cours de leur construction, de leur usage ou de leur démolition, du fait notamment:
 
 - a. d’un dégagement de gaz toxiques;
 - b. de l’émission, à l’intérieur ou à l’extérieur, de substances dangereuses, de composés organiques volatils (COV), de gaz à effet de serre ou de particules dangereuses;
@@ -760,6 +760,20 @@ Le fabricant établit la déclaration des performances et détermine le produit 
 - a. Le fabricant effectue un contrôle de la production en usine.
 - b. Le laboratoire d’essais désigné ou reconnu conformément à l’art. 6, al. 2, let. b, LPCo évalue les performances du produit sur la base d’essais (reposant sur l’échantillonnage réalisé par le fabricant), de calculs, de valeurs issues de tableaux ou de la documentation descriptive du produit.
 
+### 1.4<sup>bis</sup> Système 3+
+
+- a.
+  Le fabricant effectue:
+  - i. l’évaluation de la performance du produit sur la base de la collecte de données pour les valeurs d’entrée, les hypothèses et la modélisation;
+  - ii. un contrôle de la production en usine.
+- b.
+  L’organisme de validation de l’évaluation désigné ou reconnu conformément à l’art. 6, al. 2, let. b, LPCo décide de délivrer, de soumettre à des restrictions, de suspendre ou de retirer le rapport de validation de la constance des performances du produit de construction en fonction des résultats des évaluations et vérifications suivantes effectuées par lui:
+  - i. validation des valeurs d’entrée, des hypothèses formulées et de la conformité avec les règles génériques ou spécifiques à la catégorie de produits applicables;
+  - ii. validation de l’évaluation du fabricant;
+  - iii. validation du processus appliqué pour générer cette évaluation;
+  - iv. validation de l’utilisation correcte du logiciel approprié pour l’évaluation;
+  - v. inspection initiale de l’usine de fabrication en vue de valider toute donnée spécifique de l’entreprise.
+
 ### 1.5 Système 4
 
 - a.
@@ -770,7 +784,7 @@ Le fabricant établit la déclaration des performances et détermine le produit 
 
 ### 1.6 Produits de construction pour lesquels une évaluation technique européenne a été délivrée
 
-Les organismes désignés ou reconnus conformément à l’art. 6, al. 2, let. b, LPCo qui réalisent des tâches relevant des systèmes 1+, 1 et 3 et les fabricants qui réalisent des tâches relevant des systèmes 2+ et 4 considèrent l’évaluation technique européenne délivrée pour le produit de construction concerné comme l’évaluation des performances de ce produit. En conséquence, les organismes désignés ou reconnus conformément à l’art. 6, al. 2, let. b, LPCo et les fabricants ne réalisent pas les tâches visées respectivement aux points 1.1 b i, 1.2 b i, 1.3 a i, 1.4 b et 1.5 a i.
+Les organismes désignés ou reconnus conformément à l’art. 6, al. 2, let. b, LPCo qui réalisent des tâches relevant des systèmes 1+, 1, 3 et 3+ et les fabricants qui réalisent des tâches relevant des systèmes 2+ et 4 considèrent l’évaluation technique européenne délivrée pour le produit de construction concerné comme l’évaluation des performances de ce produit. En conséquence, les organismes désignés ou reconnus conformément à l’art. 6, al. 2, let. b, LPCo et les fabricants ne réalisent pas les tâches visées respectivement aux ch. 1.1, let. b, ch. i, 1.2, let. b, ch. i, 1.3, let. a, ch. i, 1.4, let. b, ch. 1.4<sup>bis</sup>, let. a, ch. i, et 1.5, let. a, ch. i.
 
 ## 2. Organismes participant à l’évaluation et à la vérification de la constance des performances
 
@@ -778,7 +792,15 @@ Pour ce qui est de la fonction des organismes désignés ou reconnus conforméme
 
 - 1. l’organisme de certification du produit: organisme désigné conformément à la section 4 aux fins de la certification de la constance des performances ou reconnu pour cette activité conformément à l’art. 6, al. 2, let. b, LPCo;
 - 2. l’organisme de certification du contrôle de la production en usine: organisme désigné conformément à la section 4 aux fins de la certification du contrôle de la production en usine ou reconnu pour cette activité conformément à l’art. 6, al. 2, let. b, LPCo;
-- 3. le laboratoire d’essais: organisme désigné conformément à la section 4 ou reconnu conformément à l’art. 6, al. 2, let. b, LPCo qui mesure, examine, teste, calcule ou détermine de toute autre manière les performances des produits de construction.
+- 3. le laboratoire d’essais: organisme désigné conformément à la section 4 ou reconnu conformément à l’art. 6, al. 2, let. b, LPCo qui mesure, examine, teste, calcule ou détermine de toute autre manière les performances des produits de construction;
+- 4. l’organisme de validation de l’évaluation: organisme désigné conformément à la section 4 ou reconnu conformément à l’art. 6, al. 2, let. b, LPCo, chargé de valider l’évaluation de la performance des produits de construction.
+
+## 3. Systèmes d’évaluation et de vérification de la constance des performances pour les caractéristiques essentielles de durabilité environnementale
+
+Pour les produits couverts par la LPCo, compte tenu de leurs caractéristiques essentielles, les systèmes suivants s’appliquent pour les caractéristiques essentielles de durabilité environnementale:
+
+- 1. système 4 pour les produits pour lesquels il existe une base légale applicable pour déterminer qu’ils sont réputés atteindre un certain niveau ou une certaine classe de performance sans essai ou calcul, ou sans autres essais ou calculs;
+- 2. système 3+ pour les produits n’appartenant pas aux sous-familles visées au ch. 1.
 
 Annexe 3
 
@@ -945,14 +967,16 @@ Annexe 6
 [^5]: RS 930.111
 [^6]: RS 946.512
 [^7]: RS 946.512
-[^8]: Erratum du 9 déc. 2014 (RO 2014 4439).
-[^9]: RS 946.512
+[^8]: Introduite par le ch. I de l’O du 14 mai 2025, en vigueur depuis le 1er juil. 2025 (RO 2025 328).
+[^9]: Erratum du 9 déc. 2014 (RO 2014 4439).
 [^10]: RS 946.512
-[^11]: RS 946.512
+[^11]: Introduite par le ch. I de l’O du 14 mai 2025, en vigueur depuis le 1er juil. 2025 (RO 2025 328).
 [^12]: RS 946.512
-[^13]: RS 822.11
-[^14]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589).
-[^15]: RS 172.021
-[^16]: RS 172.041.1
-[^17]: [RO 2001 100, 2006 4291 IV, 2010 2631 annexe ch. 4]
-[^18]: Au sens de l’art. 2, ch. 28, du règlement (UE) no 305/2011 du Parlement européen et du Conseil du 9 mars 2011 établissant des conditions harmonisées de commercialisation pour les produits de construction et abrogeant la directive 89/106/CEE du Conseil, version du JO L 88 du 4.4.2011, p. 5, on entend par cycle de vie «les étapes successives et interdépendantes de la vie d’un produit de construction, depuis l’acquisition des matières premières ou leur génération à partir de ressources naturelles jusqu’à l’élimination finale».
+[^13]: RS 946.512
+[^14]: RS 946.512
+[^15]: RS 822.11
+[^16]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589).
+[^17]: RS 172.021
+[^18]: RS 172.041.1
+[^19]: [RO 2001 100; 2006 4291 IV; 2010 2631 annexe ch. 4]
+[^20]: Au sens de l’art. 2, ch. 28, du règlement (UE) no 305/2011 du Parlement européen et du Conseil du 9 mars 2011 établissant des conditions harmonisées de commercialisation pour les produits de construction et abrogeant la directive 89/106/CEE du Conseil, version du JO L 88 du 4.4.2011, p. 5, on entend par cycle de vie «les étapes successives et interdépendantes de la vie d’un produit de construction, depuis l’acquisition des matières premières ou leur génération à partir de ressources naturelles jusqu’à l’élimination finale».
