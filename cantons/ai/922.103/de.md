@@ -1,10 +1,10 @@
 ---
 jurisdiction: "AI"
 number: "922.103"
-title: "Standeskommissionsbeschluss über die Steinwildjagd"
+title: "Standeskommissionsbeschluss über die Regulierung von Steinböcken"
 lang: "de"
-version: "2024-08-01"
-source: "https://www.lexfind.ch/tolv/241894/de"
+version: "2025-07-01"
+source: "https://www.lexfind.ch/tolv/254222/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33844"
 format: "pdf"
 ---
@@ -14,9 +14,9 @@ Kanton Appenzell Innerrhoden
 922.103
 
 Standeskommissionsbeschluss über die
-Steinwildjagd
-(StKB Steinwild)
-vom 1. Februar 2022 (Stand 1. August 2024)
+Regulierung von Steinböcken *
+(StKB Steinböcke)
+vom 1. Februar 2022 (Stand 1. Juli 2025)
 Die Standeskommission des Kantons Appenzell I.Rh.,
 gestützt auf Art. 1 Abs. 1 der Verordnung zum Jagdgesetz vom 13. Juni
 1989,
@@ -27,14 +27,15 @@ Art. 1
 
 Zweck
 
-Dieser Beschluss regelt die Zulassung für Jägerinnen und Jäger zur Steinwildjagd, den Ablauf dieser Jagd und die zu erhebenden Gebühren.
+Dieser Beschluss regelt die Zulassung für Jägerinnen und Jäger zur Regulierung von Steinböcken, den Ablauf dieser Jagd und die zu erhebenden Gebühren. *
 1
 
 Art. 2
 
 Zulassungsbedingungen
 
-Zur Steinwildjagd können sich jagdberechtigte Jägerinnen und Jäger anmelden.
+Zur Regulierung von Steinböcken können sich jagdberechtigte Jägerinnen
+und Jäger anmelden. *
 1
 
 Sie müssen zum Zeitpunkt der Anmeldung die folgenden Voraussetzungen
@@ -42,18 +43,15 @@ erfüllen:
 2
 
 a)
-b)
+b) *
 c)
-d)
-
+d) *
 3
 
 Lösen von mindestens fünf Hochjagdpatenten;
-Abschluss der vorgeschriebenen Haftpflichtversicherung für Jägerinnen und Jäger;
+…
 Teilnahme an einer durch die Jagdverwaltung organisierten Feldbegehung im Alpstein im betreffenden Jagdjahr;
-Keine Ausübung einer Steinwildjagd in den vorangehenden sechs
-Jahren im Kanton Appenzell I.Rh. Davon ausgenommen sind
-Bockabschüsse nach Art. 3 dieses Beschlusses.
+…
 
 …*
 
@@ -66,19 +64,16 @@ Art. 3
 Kanton Appenzell Innerrhoden
 Auslosung
 
-Unter den angemeldeten Jägerinnen und Jägern für die Geissen- und
-Jungtierjagd wird die Reihenfolge der berechtigten Jägerinnen und Jäger
-ausgelost. Die zum Abschuss freigegebenen Tiere werden jährlich anhand
-dieser Liste zugeteilt.
+Unter den angemeldeten Jägerinnen und Jägern wird die Reihenfolge der
+berechtigten Jägerinnen und Jäger ausgelost. Die zur Regulierung freigegebenen Tiere werden jährlich anhand dieser Liste zugeteilt. *
 1
 
 Nach der Auslosung hinzukommende Jägerinnen und Jäger werden der
-Liste des ersten Jahrs angefügt und erstmals berücksichtigt, wenn alle Jägerinnen und Jäger der Vorjahre die Steinwildjagd ausgeübt haben. Kommen
-mehrere hinzu, wird unter diesen die Reihenfolge ausgelost.
+Liste des ersten Jahrs angefügt und erstmals berücksichtigt, wenn alle Jägerinnen und Jäger der Vorjahre die Regulierung der Steinböcke ausgeübt haben. Die Reihenfolge erfolgt nach dem Datum der Anmeldung. *
 2
 
 Die Zulosung gilt für das fragliche Jahr und kann grundsätzlich nicht nachgeholt werden. Ist eine Teilnahme aus gesundheitlichen Gründen ausgeschlossen, ist eine Verschiebung auf das folgende Jahr möglich, sofern dies
-der Jagdverwaltung vor dem 1. Oktober schriftlich und unter Einreichung eines Arztzeugnisses mitgeteilt wird. Eine weitere Verschiebung ist nicht möglich.
+der Jagdverwaltung unter Einreichung eines Arztzeugnisses mitgeteilt wird. *
 3
 
 Art. 4
@@ -89,75 +84,67 @@ Die patentälteste Jägerin oder der patentälteste Jäger darf einen Steinbock
 erlegen. Hierfür sind die Zulassungsbedingungen nach Art. 2 dieses Erlasses zu erfüllen.
 1
 
-Der Bockabschuss richtet sich nach der Abschussplanung, welche aufgrund der Populationsstruktur erstellt wird. Es besteht kein Anspruch auf den
-Abschuss eines älteren Bockes.
+Der Bockabschuss richtet sich nach der Abschussplanung, welche aufgrund der Populationsstruktur erstellt wird. Die Liste der patentältesten Jägerin oder des patentältesten Jägers ist dem Amt für Umwelt vom Patentjägerverein Appenzell I.Rh. jährlich bis zum 30. April zu übermitteln. Es besteht
+kein Anspruch auf den Abschuss eines älteren Bockes. *
 2
 
 Bei einem Ausfall einer Jägerin oder eines Jägers kann der Abschuss von
 der Jagdverwaltung turnusgemäss weitergegeben werden.
 3
 
-II. Abschussplan und Zuteilung der Abschüsse
+II. Regulierung von Steinböcken *
 Art. 5
 
-Abschussplan und Altersklasse
+Regulierung von Steinböcken *
 
-Anzahl und Aufteilung der Abschüsse nach Geschlecht und Alter richten
-sich nach dem "Konzept für einen nachhaltigen Umgang mit dem Steinwild
-im Alpstein" und dem vom Bundesamt für Umwelt genehmigten, durch die
-Jagdverwaltung erstellten, Abschussplan.
+Anzahl und Aufteilung der Regulierung nach Geschlecht und Alter richten
+sich nach der eidgenössischen Jagdverordnung und dem vom Bundesamt
+für Umwelt genehmigten, durch die Jagdverwaltung erstellten Antrag. *
 1
 
-2
-
-Kanton Appenzell Innerrhoden
 2
 
 Es gelten folgende Kategorien:
 
 a)
-b)
-c)
-d)
-e)
-f)
+b) *
+2
+
+Kitze;
+ein- und zweijährige Jungtiere beiderlei Geschlechts;
+
+Kanton Appenzell Innerrhoden
+c) *
+d) *
+e) *
+f) *
 3
 
 922.103
 
-Kitze;
-Jungtiere beiderlei Geschlechts (ein- und zweijährige);
-Nichtsäugende Geissen, dreijährige und älter;
-Böcke, drei- bis fünfjährige;
-Böcke, sechs- bis zehnjährige;
-Böcke, elfjährige und älter.
+dreijährige und ältere Geissen;
+drei- bis fünfjährige Böcke;
+sechs- bis zehnjährige Böcke;
+elfjährige und ältere Böcke.
 
 Säugende Geissen und Kitze sind geschützt.
 
-Art. 6
+Die Anzahl Jagdberechtigter richtet sich nach dem Antrag auf Regulierung
+von Steinwild. *
+4
 
-Zuteilung der Abschüsse
+Art. 6 *
 
-1
+…
 
-Die Jagdverwaltung bestimmt jährlich die Anzahl der Jagdberechtigten.
-
-2
-
-Die Anzahl Jagdberechtigter richtet sich nach der Abschussplanung.
-
-Die Abschussplanung kann aus wichtigen Gründen, beispielsweise wegen
-Krankheiten, jederzeit angepasst werden.
-3
-
-III. Vorschriften für die Steinwildjagd
+III. Vorschriften für die Regulierung von Steinböcken *
 Art. 7
 
 Jagd- und Schusszeiten
 
+Die Regulierung von Steinböcken findet zwischen dem 15. September und
+20. Oktober statt. *
 1
-
-Die Steinwildjagd findet zwischen dem 1. Oktober und 20. Oktober statt.
 
 2
 
@@ -186,6 +173,9 @@ Erlegte Tiere müssen am Abschusstag der Wildhut gemeldet und innert 24
 Stunden zur Vorweisung in die Kühlzelle an der Mettlenstrasse 24 gehängt
 werden.
 4
+
+Hegeabschüsse werden für die Regulierung von Steinwild nicht angerechnet. Diese Tiere gehen an den Kanton über. *
+5
 
 3
 
@@ -271,6 +261,226 @@ aufgehoben
 
 2024-18
 
+01.07.2025
+
+01.07.2025
+
+Erlasstitel
+
+geändert
+
+2025-21
+
+01.07.2025
+
+01.07.2025
+
+Art. 1 Abs. 1
+
+geändert
+
+2025-21
+
+01.07.2025
+
+01.07.2025
+
+Art. 2 Abs. 1
+
+geändert
+
+2025-21
+
+01.07.2025
+
+01.07.2025
+
+Art. 2 Abs. 2, b)
+
+aufgehoben
+
+2025-21
+
+01.07.2025
+
+01.07.2025
+
+Art. 2 Abs. 2, d)
+
+aufgehoben
+
+2025-21
+
+01.07.2025
+
+01.07.2025
+
+Art. 3 Abs. 1
+
+geändert
+
+2025-21
+
+01.07.2025
+
+01.07.2025
+
+Art. 3 Abs. 2
+
+geändert
+
+2025-21
+
+01.07.2025
+
+01.07.2025
+
+Art. 3 Abs. 3
+
+geändert
+
+2025-21
+
+01.07.2025
+
+01.07.2025
+
+Art. 4 Abs. 2
+
+geändert
+
+2025-21
+
+01.07.2025
+
+01.07.2025
+
+Titel II.
+
+geändert
+
+2025-21
+
+01.07.2025
+
+01.07.2025
+
+Art. 5
+
+Titel geändert
+
+2025-21
+
+01.07.2025
+
+01.07.2025
+
+Art. 5 Abs. 1
+
+geändert
+
+2025-21
+
+01.07.2025
+
+01.07.2025
+
+Art. 5 Abs. 2, b)
+
+geändert
+
+2025-21
+
+01.07.2025
+
+01.07.2025
+
+Art. 5 Abs. 2, c)
+
+geändert
+
+2025-21
+
+01.07.2025
+
+01.07.2025
+
+Art. 5 Abs. 2, d)
+
+geändert
+
+2025-21
+
+01.07.2025
+
+01.07.2025
+
+Art. 5 Abs. 2, e)
+
+geändert
+
+2025-21
+
+01.07.2025
+
+01.07.2025
+
+Art. 5 Abs. 2, f)
+
+geändert
+
+2025-21
+
+01.07.2025
+
+01.07.2025
+
+Art. 5 Abs. 4
+
+eingefügt
+
+2025-21
+
+01.07.2025
+
+01.07.2025
+
+Art. 6
+
+aufgehoben
+
+2025-21
+
+01.07.2025
+
+01.07.2025
+
+Titel III.
+
+geändert
+
+2025-21
+
+01.07.2025
+
+01.07.2025
+
+Art. 7 Abs. 1
+
+geändert
+
+2025-21
+
+01.07.2025
+
+01.07.2025
+
+Art. 8 Abs. 5
+
+eingefügt
+
+2025-21
+
 5
 
 922.103
@@ -298,6 +508,56 @@ Erstfassung
 
 2022-1
 
+Erlasstitel
+
+01.07.2025
+
+01.07.2025
+
+geändert
+
+2025-21
+
+Art. 1 Abs. 1
+
+01.07.2025
+
+01.07.2025
+
+geändert
+
+2025-21
+
+Art. 2 Abs. 1
+
+01.07.2025
+
+01.07.2025
+
+geändert
+
+2025-21
+
+Art. 2 Abs. 2, b)
+
+01.07.2025
+
+01.07.2025
+
+aufgehoben
+
+2025-21
+
+Art. 2 Abs. 2, d)
+
+01.07.2025
+
+01.07.2025
+
+aufgehoben
+
+2025-21
+
 Art. 2 Abs. 3
 
 18.06.2024
@@ -307,5 +567,175 @@ Art. 2 Abs. 3
 aufgehoben
 
 2024-18
+
+Art. 3 Abs. 1
+
+01.07.2025
+
+01.07.2025
+
+geändert
+
+2025-21
+
+Art. 3 Abs. 2
+
+01.07.2025
+
+01.07.2025
+
+geändert
+
+2025-21
+
+Art. 3 Abs. 3
+
+01.07.2025
+
+01.07.2025
+
+geändert
+
+2025-21
+
+Art. 4 Abs. 2
+
+01.07.2025
+
+01.07.2025
+
+geändert
+
+2025-21
+
+Titel II.
+
+01.07.2025
+
+01.07.2025
+
+geändert
+
+2025-21
+
+Art. 5
+
+01.07.2025
+
+01.07.2025
+
+Titel geändert
+
+2025-21
+
+Art. 5 Abs. 1
+
+01.07.2025
+
+01.07.2025
+
+geändert
+
+2025-21
+
+Art. 5 Abs. 2, b)
+
+01.07.2025
+
+01.07.2025
+
+geändert
+
+2025-21
+
+Art. 5 Abs. 2, c)
+
+01.07.2025
+
+01.07.2025
+
+geändert
+
+2025-21
+
+Art. 5 Abs. 2, d)
+
+01.07.2025
+
+01.07.2025
+
+geändert
+
+2025-21
+
+Art. 5 Abs. 2, e)
+
+01.07.2025
+
+01.07.2025
+
+geändert
+
+2025-21
+
+Art. 5 Abs. 2, f)
+
+01.07.2025
+
+01.07.2025
+
+geändert
+
+2025-21
+
+Art. 5 Abs. 4
+
+01.07.2025
+
+01.07.2025
+
+eingefügt
+
+2025-21
+
+Art. 6
+
+01.07.2025
+
+01.07.2025
+
+aufgehoben
+
+2025-21
+
+Titel III.
+
+01.07.2025
+
+01.07.2025
+
+geändert
+
+2025-21
+
+Art. 7 Abs. 1
+
+01.07.2025
+
+01.07.2025
+
+geändert
+
+2025-21
+
+Art. 8 Abs. 5
+
+01.07.2025
+
+01.07.2025
+
+eingefügt
+
+2025-21
 
 6
