@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "736a"
 title: "Beschluss über die gemeindeweise Inkraftsetzung von neuen Bestimmungen im Planungs- und Baurecht"
 lang: "de"
-version: "2025-06-23"
-source: "https://www.lexfind.ch/tolv/253984/de"
+version: "2025-07-01"
+source: "https://www.lexfind.ch/tolv/254210/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11904"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 736a
 Beschluss
 über die gemeindeweise Inkraftsetzung von neuen
 Bestimmungen im Planungs- und Baurecht
-vom 4. Juli 2017 (Stand 23. Juni 2025)
+vom 4. Juli 2017 (Stand 1. Juli 2025)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf Teil III der Änderung des Planungs- und Baugesetzes vom 17. Juni 20131
@@ -217,6 +217,9 @@ Horw *
 Aesch *
 Egolzwil *
 Adligenswil *
+Knutwil *
+Malters *
+Udligenswil *
 
 30. Oktober 2023
 9. Juni 2024
@@ -226,6 +229,9 @@ Adligenswil *
 12. August 2024
 4. September 2024
 24. November 2024
+13. Dezember 2023
+22. September 2024
+25. November 2024
 
 24. Januar 2025
 4. Februar 2025
@@ -235,6 +241,9 @@ Adligenswil *
 15. April 2025
 20. Mai 2025
 23. Juni 2025
+1. Juli 2025
+1. Juli 2025
+1. Juli 2025
 
 4
 
@@ -594,6 +603,12 @@ Ziff. 1 Abs. 1, Tabelle,
 "Egolzwil"
 Ziff. 1 Abs. 1, Tabelle,
 "Adligenswil"
+Ziff. 1 Abs. 1, Tabelle,
+"Knutwil"
+Ziff. 1 Abs. 1, Tabelle,
+"Malters"
+Ziff. 1 Abs. 1, Tabelle,
+"Udligenswil"
 
 5
 Beschlussdatum
@@ -743,6 +758,30 @@ G 2025-045
 eingefügt
 
 G 2025-052
+
+01.07.2025
+
+01.07.2025
+
+eingefügt
+
+G 2025-054
+
+01.07.2025
+
+01.07.2025
+
+eingefügt
+
+G 2025-055
+
+01.07.2025
+
+01.07.2025
+
+eingefügt
+
+G 2025-056
 
 6
 
@@ -1142,6 +1181,18 @@ Inkrafttreten
 
 23.06.2025
 
+01.07.2025
+
+01.07.2025
+
+01.07.2025
+
+01.07.2025
+
+01.07.2025
+
+01.07.2025
+
 Element
 Ziff. 1 Abs. 1, Tabelle,
 "Schwarzenberg"
@@ -1179,6 +1230,12 @@ Ziff. 1 Abs. 1, Tabelle,
 "Egolzwil"
 Ziff. 1 Abs. 1, Tabelle,
 "Adligenswil"
+Ziff. 1 Abs. 1, Tabelle,
+"Knutwil"
+Ziff. 1 Abs. 1, Tabelle,
+"Malters"
+Ziff. 1 Abs. 1, Tabelle,
+"Udligenswil"
 
 Änderung
 eingefügt
@@ -1253,3 +1310,15 @@ G 2025-045
 eingefügt
 
 G 2025-052
+
+eingefügt
+
+G 2025-054
+
+eingefügt
+
+G 2025-055
+
+eingefügt
+
+G 2025-056
