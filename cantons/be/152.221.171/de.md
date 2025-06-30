@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.171"
 title: "Verordnung über die Organisation und die Aufgaben der Finanzdirektion"
 lang: "de"
-version: "2023-03-01"
-source: "https://www.lexfind.ch/tolv/253399/de"
+version: "2025-07-01"
+source: "https://www.lexfind.ch/tolv/254043/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22689"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 über die Organisation und die Aufgaben der Finanzdirektion
 (Organisationsverordnung FIN; OrV FIN)
-vom 18.10.1995 (Stand 01.03.2023)
+vom 18.10.1995 (Stand 01.07.2025)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 21, Artikel 25, Artikel 31 und Artikel 50 Buchstabe b des Gesetzes vom 20. Juni 1995 über die Organisation des Regierungsrates und der
@@ -408,16 +408,15 @@ c
 gewährleistet es den Informationssicherheitsgrundschutz für die ICTGrundversorgung.
 2
 Es beschafft
-a
+a * zentral Leistungen für die ICT-Grundversorgung,
 b
+Betriebsleistungen grundsätzlich bei externen Anbieterinnen und Anbietern, mit Ausnahme des Supports der ersten Ebene.
 
 2)
 3)
 4)
 5)
 
-zentral Leistungen für die ICT-Grundversorgung und für Konzernapplikationen,
-Betriebsleistungen grundsätzlich bei externen Anbieterinnen und Anbietern, mit Ausnahme des Supports der ersten Ebene.
 BSG 109.111
 BSG 731.22
 BSG 152.05
@@ -969,6 +968,7 @@ Beschluss
 11.01.2023
 11.01.2023
 11.01.2023
+21.05.2025
 
 14
 Inkrafttreten
@@ -980,6 +980,7 @@ Inkrafttreten
 01.03.2023
 01.03.2023
 01.03.2023
+01.07.2025
 
 Element
 Art. 7 Abs. 1, p
@@ -990,6 +991,7 @@ Art. 11a
 Art. 11b
 Art. 11c
 Art. 11d
+Art. 11a Abs. 2, a
 
 Änderung
 geändert
@@ -1000,6 +1002,7 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+geändert
 
 BAG-Fundstelle
 22-099
@@ -1010,6 +1013,7 @@ BAG-Fundstelle
 23-006
 23-006
 23-006
+25-040
 
 15
 
@@ -1476,6 +1480,7 @@ BAG-Fundstelle
 17
 Element
 Art. 11a
+Art. 11a Abs. 2, a
 Art. 11b
 Art. 11c
 Art. 11d
@@ -1487,6 +1492,7 @@ Anhang 1
 152.221.171
 Beschluss
 11.01.2023
+21.05.2025
 11.01.2023
 11.01.2023
 11.01.2023
@@ -1497,6 +1503,7 @@ Beschluss
 
 Inkrafttreten
 01.03.2023
+01.07.2025
 01.03.2023
 01.03.2023
 01.03.2023
@@ -1507,6 +1514,7 @@ Inkrafttreten
 
 Änderung
 eingefügt
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -1517,6 +1525,7 @@ Inhalt geändert
 
 BAG-Fundstelle
 23-006
+25-040
 23-006
 23-006
 23-006

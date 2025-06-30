@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.171"
 title: "Verordnung über die Organisation und die Aufgaben der Finanzdirektion"
 lang: "fr"
-version: "2023-03-01"
-source: "https://www.lexfind.ch/tolv/253399/fr"
+version: "2025-07-01"
+source: "https://www.lexfind.ch/tolv/254043/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22689"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 sur l'organisation et les tâches de la Direction des finances (Ordonnance
 d'organisation FIN, OO FIN)
-du 18.10.1995 (état au 01.03.2023)
+du 18.10.1995 (état au 01.07.2025)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 21, 25, 31 et 50, lettre b de la loi du 20 juin 1995 sur l'organisation du Conseil-exécutif et de l'administration (loi d'organisation, LOCA)1),
@@ -451,14 +451,10 @@ pilote et coordonne les prestataires;
 garantit la protection de base de la sécurité de l'information pour les services TIC de base.
 2
 Il achète
-a
+a * de manière centralisée les prestations pour les services TIC de base,
 b
-
-de manière centralisée les prestations pour les services TIC de base et
-pour les applications de groupe,
 en principe les prestations d'exploitation auprès de prestataires externes,
 à l'exception de l'assistance de premier niveau.
-
 Art. 11b *
 Assistance
 1
@@ -995,6 +991,7 @@ Décision
 11.01.2023
 11.01.2023
 11.01.2023
+21.05.2025
 
 14
 Entrée en vigueur
@@ -1008,6 +1005,7 @@ Entrée en vigueur
 01.03.2023
 01.03.2023
 01.03.2023
+01.07.2025
 
 Elément
 
@@ -1025,6 +1023,7 @@ Art. 11a
 Art. 11b
 Art. 11c
 Art. 11d
+Art. 11a al. 2, a
 
 modifié
 modifié
@@ -1036,6 +1035,7 @@ introduit
 introduit
 introduit
 introduit
+modifié
 
 22-099
 22-099
@@ -1047,6 +1047,7 @@ introduit
 23-006
 23-006
 23-006
+25-040
 
 15
 
@@ -1521,6 +1522,7 @@ Décision
 Art. 11 al. 2, c
 Art. 11 al. 3
 Art. 11a
+Art. 11a al. 2, a
 Art. 11b
 Art. 11c
 Art. 11d
@@ -1532,6 +1534,7 @@ Annexe 1
 20.01.2021
 24.01.2018
 11.01.2023
+21.05.2025
 11.01.2023
 11.01.2023
 11.01.2023
@@ -1544,6 +1547,7 @@ Entrée en vigueur
 01.03.2021
 01.03.2018
 01.03.2023
+01.07.2025
 01.03.2023
 01.03.2023
 01.03.2023
@@ -1559,6 +1563,7 @@ Référence ROB
 modifié
 introduit
 introduit
+modifié
 introduit
 introduit
 introduit
@@ -1570,6 +1575,7 @@ Contenu modifié
 21-006
 18-012
 23-006
+25-040
 23-006
 23-006
 23-006
