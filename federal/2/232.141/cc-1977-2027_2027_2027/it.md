@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1977/2027_2027_2027"
 title: "Ordinanza del 19 ottobre 1977 relativa ai brevetti d'invenzione (Ordinanza sui brevetti, OBI)"
 short: "OBI"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/2027_2027_2027/20220101/it/xml/fedlex-data-admin-ch-eli-cc-1977-2027_2027_2027-20220101-it-xml-6.xml"
+version: "2025-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/2027_2027_2027/20250701/it/xml/fedlex-data-admin-ch-eli-cc-1977-2027_2027_2027-20250701-it-xml-7.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>relativa ai brevetti d’invenzione
 
 (Ordinanza sui brevetti, OBI[^1])
 
-del 19 ottobre 1977 (Stato 1° gennaio 2022)
+del 19 ottobre 1977 (Stato 1° luglio 2025)
 
 Il Consiglio federale svizzero,
 
@@ -919,15 +919,13 @@ L’IPI non pubblica il fascicolo della domanda:
 - d.[^165] se si tratta di una domanda risultante dalla trasformazione di una domanda di brevetto europeo e la domanda di brevetto europeo è già stata pubblicata; o
 - e.[^166] se la domanda di brevetto è stata divisa secondo l’articolo 57 LBI.
 
-###### Art. 61
+###### Art. 61[^167]
 
-Abrogato
+## Capitolo 4: Esame relativo al contenuto<sup>[^168]</sup>
 
-## Capitolo 4: Esame relativo al contenuto<sup>[^167]</sup>
+### Sezione 1: Disposizioni generali<sup>[^169]</sup>
 
-### Sezione 1: Disposizioni generali<sup>[^168]</sup>
-
-###### Art. 61a[^169] Tassa di esame e di rivendicazione
+###### Art. 61a[^170] Tassa di esame e di rivendicazione
 
 <sup>1</sup> Prima dell’inizio dell’esame relativo al contenuto, su invito dell’Istituto ed entro il termine da esso stabilito, il depositante deve pagare la tassa di esame.
 
@@ -935,7 +933,7 @@ Abrogato
 
 <sup>3</sup> In caso di mancato pagamento o di pagamento parziale delle tasse di rivendicazione, le rivendicazioni soprannumerarie sono stralciate cominciando dall’ultima.
 
-###### Art. 62[^170] Rinvio dell’esame relativo al contenuto
+###### Art. 62[^171] Rinvio dell’esame relativo al contenuto
 
 <sup>1</sup>
 
@@ -966,27 +964,27 @@ L’esame relativo al contenuto è differito al più tardi fino al momento in cu
 - a. la domanda di brevetto internazionale con effetto in Svizzera è stata definitivamente ritirata o respinta;
 - b. il termine di opposizione contro il brevetto risultato dalla domanda internazionale è scaduto inutilizzato;
 - c. una decisione relativa all’opposizione contro il brevetto risultato dalla domanda di brevetto internazionale passa in giudicato; o
-- d. nel caso di una domanda di brevetto europeo risultata da una domanda internazionale, è scaduto il termine previsto alla regola 159 del regolamento di esecuzione del 7 dicembre 2006[^171] della Convenzione sul brevetto europeo.
+- d. nel caso di una domanda di brevetto europeo risultata da una domanda internazionale, è scaduto il termine previsto alla regola 159 del regolamento di esecuzione del 7 dicembre 2006[^172] della Convenzione sul brevetto europeo.
 
 <sup>5</sup> Le richieste di cui ai capoversi 1–4 non hanno effetto sospensivo per i termini già stabiliti.
 
-###### Art. 62a[^172] Rinvio dell’esame relativo al contenuto in caso di rivendicazione della priorità interna
+###### Art. 62a[^173] Rinvio dell’esame relativo al contenuto in caso di rivendicazione della priorità interna
 
 <sup>1</sup> Se una domanda serve da base alla rivendicazione della priorità interna e se la procedura d’esame relativa al contenuto non è ancora conclusa, il depositante può chiedere che l’esame relativo al contenuto sia differito fino al rilascio del brevetto risultante dalla domanda più recente.
 
-<sup>2</sup> Se la domanda più recente è considerata irricevibile, definitivamente ritirata o respinta, l’esame relativo al contenuto è ripreso.[^173]
+<sup>2</sup> Se la domanda più recente è considerata irricevibile, definitivamente ritirata o respinta, l’esame relativo al contenuto è ripreso.[^174]
 
 <sup>3</sup> Termini già fissati non sono sospesi da domande giusta il capoverso 1.
 
-###### Art. 63[^174] Procedura accelerata
+###### Art. 63[^175] Procedura accelerata
 
-<sup>1</sup> Il depositante può inoltrare domanda affinché l’esame relativo al contenuto sia attuato secondo una procedura accelerata. Fino a 18 mesi dalla data di deposito o di priorità, una tale domanda può essere presentata solo se sono soddisfatte le condizioni formali di cui agli articoli 46–52.[^175]
+<sup>1</sup> Il depositante può inoltrare domanda affinché l’esame relativo al contenuto sia attuato secondo una procedura accelerata. Fino a 18 mesi dalla data di deposito o di priorità, una tale domanda può essere presentata solo se sono soddisfatte le condizioni formali di cui agli articoli 46–52.[^176]
 
-<sup>2</sup> La domanda è considerata presentata soltanto dopo il pagamento della tassa fatturata dall’IPI.[^176]
+<sup>2</sup> La domanda è considerata presentata soltanto dopo il pagamento della tassa fatturata dall’IPI.[^177]
 
-<sup>3</sup> Il fascicolo del brevetto è pubblicato prima della scadenza del termine di priorità secondo l’articolo 17 LBI solo su richiesta del depositante.[^177]
+<sup>3</sup> Il fascicolo del brevetto è pubblicato prima della scadenza del termine di priorità secondo l’articolo 17 LBI solo su richiesta del depositante.[^178]
 
-###### Art. 64[^178] Modifica degli atti tecnici
+###### Art. 64[^179] Modifica degli atti tecnici
 
 <sup>1</sup> All’inizio dell’esame relativo al contenuto il depositante può modificare gli atti tecnici di sua iniziativa.
 
@@ -1007,7 +1005,7 @@ Se risulta dall’esame relativo al contenuto che l’oggetto della domanda di b
 
 <sup>7</sup> Se il depositante comunica all’IPI di rinunciare alla modifica prima che la decisione di rigetto sia passata in giudicato, l’esame relativo al contenuto è ripreso sulla base di tale rinuncia.
 
-###### Art. 65[^179] Data di deposito della domanda divisa
+###### Art. 65[^180] Data di deposito della domanda divisa
 
 <sup>1</sup> Su domanda dell’IPI, il depositante deve indicare in quale parte degli atti tecnici depositati inizialmente (art. 46*d*) è stato esposto per la prima volta l’oggetto definito nella domanda divisa.
 
@@ -1015,45 +1013,45 @@ Se risulta dall’esame relativo al contenuto che l’oggetto della domanda di b
 
 ###### Art. 66 Classificazione
 
-<sup>1</sup> Ogni domanda di brevetto è classificata secondo la Classificazione internazionale dei brevetti istituita dall’Accordo di Strasburgo del 24 marzo 1971[^180]. Il depositante deve fornire le indicazioni necessarie a questo scopo.
+<sup>1</sup> Ogni domanda di brevetto è classificata secondo la Classificazione internazionale dei brevetti istituita dall’Accordo di Strasburgo del 24 marzo 1971[^181]. Il depositante deve fornire le indicazioni necessarie a questo scopo.
 
-<sup>2</sup> L’IPI può modificare la classificazione fino al rilascio del brevetto.[^181]
+<sup>2</sup> L’IPI può modificare la classificazione fino al rilascio del brevetto.[^182]
 
 ### Sezione 2: Oggetto e fine dell’esame
 
-###### Art. 67[^182] Procedura
+###### Art. 67[^183] Procedura
 
 <sup>1</sup> L’IPI esamina anzitutto se la domanda di brevetto deve essere oggetto di una notificazione secondo l’articolo 59 capoverso 1 LBI. Se ciò dovesse essere il caso, l’IPI respinge la domanda di brevetto quando il depositante, modificando gli atti tecnici o in un altro modo, non riesce a confutare le obiezioni sollevate.
 
 <sup>2</sup> Se la domanda di brevetto non soddisfa gli articoli 49*a*, 50, 50*a*, 51, 52, 55 e 57 LBI e le disposizioni della presente ordinanza, l’IPI assegna al depositante un termine per rimediare alle manchevolezze. Se dette manchevolezze vengono corrette soltanto parzialmente, l’IPI, se lo ritiene utile, può inviare altre notificazioni.
 
-###### Art. 68[^183]
+###### Art. 68[^184]
 
-###### Art. 69[^184] Fine dell’esame
+###### Art. 69[^185] Fine dell’esame
 
 <sup>1</sup> Se le condizioni dalle quali dipende il rilascio di un brevetto sono soddisfatte, la data prevista della fine della procedura di esame è annunciata al depositante con almeno un mese di anticipo. Con l’annuncio gli sono pure comunicate le eventuali modifiche dell’estratto e del titolo, nonché le correzioni giusta l’articolo 22.
 
 <sup>2</sup> Se gli atti tecnici corrispondono fin dall’inizio o dopo notificazione alla LBI e alla presente ordinanza in virtù del capoverso 1, si ritiene che il depositante approva la versione nella quale il brevetto deve essere rilasciato.
 
-## Capitolo 5: Preparazione del rilascio del brevetto[^185]
+## Capitolo 5: Preparazione del rilascio del brevetto[^186]
 
-###### Art. 70[^186]
+###### Art. 70[^187]
 
-###### Art. 71[^187]
+###### Art. 71[^188]
 
-###### Art. 72[^188] Termine sospensivo
+###### Art. 72[^189] Termine sospensivo
 
 Le domande tendenti a far iscrivere provvisoriamente o definitivamente modifiche nel registro, nonché il ritiro della domanda di brevetto, che giungono all’IPI dopo la data della fine della procedura di esame comunicata, sono ritenute presentate solo dopo il rilascio del brevetto.
 
-## Capitolo 6:[^189] Procedura di opposizione
+## Capitolo 6:[^190] Procedura di opposizione
 
 ###### Art. 73 Forma e contenuto
 
 <sup>1</sup>
 
-L’opposizione deve essere presentata per scritto entro nove mesi dalla pubblicazione dell’iscrizione nel registro dei brevetti, e deve contenere:[^190]
+L’opposizione deve essere presentata per scritto entro nove mesi dalla pubblicazione dell’iscrizione nel registro dei brevetti, e deve contenere:[^191]
 
-- a.[^191] il cognome e il nome o la ditta, nonché l’indirizzo dell’opponente e, se del caso, il suo recapito in Svizzera;
+- a.[^192] il cognome e il nome o la ditta, nonché l’indirizzo dell’opponente e, se del caso, il suo recapito in Svizzera;
 - b. il numero e il titolo del brevetto impugnato;
 - c. la dichiarazione precisante in che misura viene fatta opposizione al brevetto;
 - d. le cause d’opposizione (art. 1*a*, 1*b*e 2 LBI);
@@ -1079,7 +1077,7 @@ L’opposizione deve essere presentata per scritto entro nove mesi dalla pubblic
 
 <sup>3</sup> Qualsiasi modifica degli atti tecnici (art. 81) deve essere presentata nella lingua della procedura.
 
-<sup>4</sup> Qualora un documento addotto come mezzo di prova non sia redatto né in una lingua ufficiale né in inglese, l’IPI può chiedere che sia prodotta una traduzione nella lingua della procedura. Se la traduzione non è prodotta, l’IPI non è tenuto a prendere in considerazione detto mezzo di prova.[^192]
+<sup>4</sup> Qualora un documento addotto come mezzo di prova non sia redatto né in una lingua ufficiale né in inglese, l’IPI può chiedere che sia prodotta una traduzione nella lingua della procedura. Se la traduzione non è prodotta, l’IPI non è tenuto a prendere in considerazione detto mezzo di prova.[^193]
 
 ###### Art. 76 Parti
 
@@ -1087,19 +1085,19 @@ L’opposizione deve essere presentata per scritto entro nove mesi dalla pubblic
 
 <sup>2</sup> Qualora il brevetto sia stato trasferito, l’articolo 33 capoverso 3 LBI si applica per analogia.
 
-###### Art. 77 Recapito delle parti[^193]
+###### Art. 77 Recapito delle parti[^194]
 
-<sup>1</sup> L’opponente che deve indicare un recapito in Svizzera (art. 13 LBI) è tenuto a indicarlo entro il termine d’opposizione o un termine supplementare prescritto dall’IPI.[^194] Allo stesso tempo l’IPI informa l’opponente che, in caso di inosservanza del termine, l’opposizione non è accolta.
+<sup>1</sup> L’opponente che deve indicare un recapito in Svizzera (art. 13 LBI) è tenuto a indicarlo entro il termine d’opposizione o un termine supplementare prescritto dall’IPI.[^195] Allo stesso tempo l’IPI informa l’opponente che, in caso di inosservanza del termine, l’opposizione non è accolta.
 
-<sup>2</sup> Il titolare del brevetto che deve indicare un recapito in Svizzera è tenuto a indicarlo entro il termine prescritto dall’IPI.[^195] Se non adempie tali obblighi, è escluso dalla procedura.
+<sup>2</sup> Il titolare del brevetto che deve indicare un recapito in Svizzera è tenuto a indicarlo entro il termine prescritto dall’IPI.[^196] Se non adempie tali obblighi, è escluso dalla procedura.
 
-<sup>3</sup> …[^196]
+<sup>3</sup> …[^197]
 
 ###### Art. 78 Pluralità di opposizioni
 
 Se nei confronti dello stesso brevetto sono state presentate più opposizioni, l’IPI le tratta in un unico procedimento.
 
-###### Art. 79[^197]
+###### Art. 79[^198]
 
 ###### Art. 80 Risposta all’opposizione
 
@@ -1152,7 +1150,7 @@ Quando gli atti lo consentono, l’IPI decide che:
 
 <sup>3</sup> Se gli atti tecnici modificati durante la procedura di opposizione corrispondono fin dall’inizio alla decisione dell’IPI, si ritiene che il depositante approva la versione nella quale il brevetto è mantenuto.
 
-###### Art. 86[^198] Restituzione della tassa d’opposizione
+###### Art. 86[^199] Restituzione della tassa d’opposizione
 
 <sup>1</sup> Se l’opposizione è accolta, la tassa d’opposizione è di norma restituita all’opponente; se l’opposizione è accolta parzialmente, la tassa d’opposizione è di norma restituita in proporzione.
 
@@ -1164,9 +1162,9 @@ La revoca, il mantenimento senza modifiche o il mantenimento del brevetto in una
 
 ###### Art. 88 Diritto applicabile
 
-Se non altrimenti previsto nella presente ordinanza, alla procedura di opposizione si applicano le disposizioni della legge federale del 20 dicembre 1968[^199] sulla procedura amministrativa.
+Se non altrimenti previsto nella presente ordinanza, alla procedura di opposizione si applicano le disposizioni della legge federale del 20 dicembre 1968[^200] sulla procedura amministrativa.
 
-# Titolo quarto: Inserto, registro dei brevetti e pubblicazioni dell’IPI[^200]
+# Titolo quarto: Inserto, registro dei brevetti e pubblicazioni dell’IPI[^201]
 
 ## Capitolo primo: Inserto
 
@@ -1176,41 +1174,41 @@ Se non altrimenti previsto nella presente ordinanza, alla procedura di opposizio
 
 <sup>2</sup> Chi allega agli atti un documento probatorio e dichiara che lo stesso divulga segreti di fabbricazione o d’affari, può domandare che tale documento sia archiviato a parte. Nell’inserto è fatta menzione dell’esistenza di tali documenti.
 
-<sup>3</sup> …[^201]
+<sup>3</sup> …[^202]
 
 ###### Art. 90 Consultazione
 
 <sup>1</sup>
 
-Prima della pubblicazione del fascicolo della domanda o del rilascio del brevetto, qualora avvenga prima, sono autorizzati a consultare l’inserto:[^202]
+Prima della pubblicazione del fascicolo della domanda o del rilascio del brevetto, qualora avvenga prima, sono autorizzati a consultare l’inserto:[^203]
 
 - a. il depositante ed il suo mandatario;
 - b. le persone che dimostrano di essere accusate dal depositante di violare i diritti derivanti dalla sua domanda di brevetto o di essere da lui messe in guardia contro tale violazione;
 - c. i terzi in grado di dimostrare consenso del depositante o del suo mandatario.
 
-<sup>2</sup> Queste persone sono autorizzate a consultare anche domande di brevetto considerate irricevibili, ritirate o respinte.[^203]
+<sup>2</sup> Queste persone sono autorizzate a consultare anche domande di brevetto considerate irricevibili, ritirate o respinte.[^204]
 
-<sup>2bis</sup> Su domanda dell’UEB, l’IPI può trasmettergli una copia del rapporto sullo stato della tecnica già prima della data di cui al capoverso 1 (art. 58 cpv. 2).[^204]
+<sup>2bis</sup> Su domanda dell’UEB, l’IPI può trasmettergli una copia del rapporto sullo stato della tecnica già prima della data di cui al capoverso 1 (art. 58 cpv. 2).[^205]
 
-<sup>3</sup> Dopo il termine di cui al capoverso 1, ciascuno può consultare l’inserto.[^205]
+<sup>3</sup> Dopo il termine di cui al capoverso 1, ciascuno può consultare l’inserto.[^206]
 
-<sup>4</sup> …[^206]
+<sup>4</sup> …[^207]
 
-<sup>5</sup> Qualora venga richiesta la consultazione di documenti probatori archiviati a parte (art. 89 cpv. 2), l’IPI si pronuncia dopo aver udito il depositante o il titolare del brevetto.[^207]
+<sup>5</sup> Qualora venga richiesta la consultazione di documenti probatori archiviati a parte (art. 89 cpv. 2), l’IPI si pronuncia dopo aver udito il depositante o il titolare del brevetto.[^208]
 
-<sup>6</sup> Qualora l’interesse pubblico lo esiga, il Dipartimento federale di giustizia e polizia può autorizzare l’IPI a permettere agli uffici competenti dell’Amministrazione federale di consultare l’inserto.[^208]
+<sup>6</sup> Qualora l’interesse pubblico lo esiga, il Dipartimento federale di giustizia e polizia può autorizzare l’IPI a permettere agli uffici competenti dell’Amministrazione federale di consultare l’inserto.[^209]
 
-<sup>7</sup> Su richiesta, la consultazione viene concessa tramite il rilascio di copie.[^209]
+<sup>7</sup> Su richiesta, la consultazione viene concessa tramite il rilascio di copie.[^210]
 
-<sup>8</sup> …[^210]
+<sup>8</sup> …[^211]
 
-###### Art. 91[^211]
+###### Art. 91[^212]
 
-###### Art. 92[^212] Conservazione dei documenti
+###### Art. 92[^213] Conservazione dei documenti
 
 <sup>1</sup> L’IPI conserva l’originale o la copia dei documenti relativi a brevetti totalmente cancellati per cinque anni a contare dalla cancellazione.
 
-<sup>2</sup> Conserva l’originale o la copia dei documenti relativi a domande di brevetto considerate irricevibili, ritirate o respinte durante cinque anni a decorrere dal momento in cui le domande sono state considerate irricevibili, ritirate o respinte, ma durante almeno dieci anni a contare dalla data di deposito.[^213]
+<sup>2</sup> Conserva l’originale o la copia dei documenti relativi a domande di brevetto considerate irricevibili, ritirate o respinte durante cinque anni a decorrere dal momento in cui le domande sono state considerate irricevibili, ritirate o respinte, ma durante almeno dieci anni a contare dalla data di deposito.[^214]
 
 ## Capitolo 2: Registro dei brevetti
 
@@ -1220,7 +1218,7 @@ Prima della pubblicazione del fascicolo della domanda o del rilascio del brevett
 
 <sup>2</sup> Le domande di brevetto pubblicate vi sono provvisoriamente iscritte. Dopo il rilascio del brevetto, le iscrizioni provvisorie sono considerate definitive.
 
-<sup>3</sup> …[^214]
+<sup>3</sup> …[^215]
 
 ###### Art. 94 Contenuto del registro
 
@@ -1229,31 +1227,31 @@ Prima della pubblicazione del fascicolo della domanda o del rilascio del brevett
 I brevetti sono definitivamente iscritti nel registro con le indicazioni seguenti:
 
 - a. numero del brevetto;
-- b.[^215] classificazione;
+- b.[^216] classificazione;
 - c. titolo dell’invenzione;
 - d. data di deposito;
-- e.[^216] numero di deposito;
-- f.[^217] …
+- e.[^217] numero di deposito;
+- f.[^218] …
 - g. data di rilascio del brevetto;
 - h. priorità ed immunità derivate da esposizioni;
 - i. cognome e nome o ditta, domicilio o sede nonché indirizzo del titolare del brevetto;
-- k.[^218] nome e indirizzo di un eventuale mandatario;
+- k.[^219] nome e indirizzo di un eventuale mandatario;
 - l. nome e domicilio dell’inventore, se questi non ha rinunciato ad essere menzionato;
 - m. diritti concessi, come pure restrizioni al diritto di disporre ordinate da tribunali o autorità incaricate dell’esecuzione forzata;
 - n. modificazioni relative all’esistenza del brevetto o al diritto al brevetto;
 - o. cambiamenti di domicilio o di sede del titolare del brevetto;
-- p.[^219] cambiamenti di mandatario o del suo indirizzo;
-- [tab] q.[^220] le procedure di opposizione in corso.
+- p.[^220] cambiamenti di mandatario o del suo indirizzo;
+- q.[^221] le procedure di opposizione in corso.
 
-<sup>2</sup> Le domande di brevetto pubblicate sono provvisoriamente iscritte con le indicazioni corrispondenti.[^221]
+<sup>2</sup> Le domande di brevetto pubblicate sono provvisoriamente iscritte con le indicazioni corrispondenti.[^222]
 
-<sup>3</sup> L’IPI può inoltre iscrivere provvisoriamente o definitivamente altri dati che giudica utili.[^222]
+<sup>3</sup> L’IPI può inoltre iscrivere provvisoriamente o definitivamente altri dati che giudica utili.[^223]
 
-###### Art. 95[^223] Consultazione ed estratti del registro
+###### Art. 95[^224] Consultazione ed estratti del registro
 
 <sup>1</sup> Chiunque può consultare il registro dei brevetti.
 
-<sup>2</sup> L’IPI allestisce estratti del registro dei brevetti.[^224]
+<sup>2</sup> L’IPI allestisce estratti del registro dei brevetti.[^225]
 
 ## Capitolo 3: Modificazioni
 
@@ -1261,23 +1259,25 @@ I brevetti sono definitivamente iscritti nel registro con le indicazioni seguent
 
 ###### Art. 96 Rinuncia parziale <br>a. Forma
 
-<sup>1</sup> …[^225]
+<sup>1</sup> …[^226]
 
-<sup>2</sup> La dichiarazione di rinuncia parziale a un brevetto (art. 24 LBI) è incondizionata.[^226]
+<sup>2</sup> La dichiarazione di rinuncia parziale a un brevetto (art. 24 LBI) è incondizionata.[^227]
 
-<sup>3</sup> È soggetta a tassa.[^227]
+<sup>3</sup> È soggetta a tassa.[^228]
 
 ###### Art. 97 b. Contenuto
 
 <sup>1</sup> La dichiarazione di rinuncia parziale non deve in alcun modo rendere oscura la portata giuridica delle rivendicazioni; gli articoli 1, 1*a*, 2, 51, 52 e 55 LBI sono parimente determinanti per il nuovo ordinamento delle rivendicazioni.
 
-<sup>2</sup> La descrizione, i disegni e l’estratto non possono essere modificati. Comunque la rinuncia parziale deve contenere una nota analoga alla seguente:
+<sup>2</sup>
 
-«Le parti della descrizione e dei disegni che dovessero essere incompatibili con il nuovo ordinamento delle rivendicazioni sono da considerare soppresse.»
+La descrizione, i disegni e l’estratto non possono essere modificati. Comunque la rinuncia parziale deve contenere una nota analoga alla seguente:
+
+- «Le parti della descrizione e dei disegni che dovessero essere incompatibili con il nuovo ordinamento delle rivendicazioni sono da considerare soppresse.»
 
 <sup>3</sup> Se la dichiarazione di rinuncia parziale non è conforme alle prescrizioni, l’IPI assegna al titolare del brevetto un termine per rimediare alle manchevolezze. Se dette manchevolezze vengono corrette soltanto parzialmente, l’IPI, se lo ritiene utile, può inviare altre notificazioni.
 
-<sup>4</sup> …[^228]
+<sup>4</sup> …[^229]
 
 ###### Art. 98 c. Registrazione e pubblicazione
 
@@ -1287,7 +1287,7 @@ I brevetti sono definitivamente iscritti nel registro con le indicazioni seguent
 
 <sup>3</sup> Simultaneamente l’IPI assegna al titolare del brevetto un termine di tre mesi per richiedere la costituzione di nuovi brevetti (art. 25 LBI).
 
-###### Art. 98a[^229] d. Limitazione della rinuncia parziale
+###### Art. 98a[^230] d. Limitazione della rinuncia parziale
 
 Una richiesta di rinuncia parziale a un brevetto è inammissibile fintantoché contro il brevetto è possibile presentare un’opposizione e la decisione sull’opposizione non è passata in giudicato.
 
@@ -1303,7 +1303,7 @@ Le disposizioni che reggono le domande di brevetto si applicano alla richiesta d
 
 <sup>1</sup> Per ogni nuovo brevetto da costituire conformemente all’articolo 100, deve essere formulata almeno una nuova rivendicazione nei limiti delle rivendicazioni eliminate dal brevetto iniziale e tenendo conto dell’articolo 24 LBI.
 
-<sup>2</sup> …[^230]
+<sup>2</sup> …[^231]
 
 ###### Art. 102 c. Descrizione
 
@@ -1319,21 +1319,21 @@ Le disposizioni che reggono le domande di brevetto si applicano alla richiesta d
 
 <sup>2</sup> Se il giudice ordina la cessione di un brevetto eliminandone certe rivendicazioni (art. 30 LBI), il titolare soccombente del brevetto può richiedere la costituzione di uno o più nuovi brevetti (art. 100 a 102) con le rivendicazioni eliminate.
 
-<sup>3</sup> Quando è in possesso della sentenza definitiva in cessione, l’IPI assegna al depositante soccombente o al titolare soccombente del brevetto un termine per presentare nuove domande di brevetto o una richiesta di costituzione di nuovi brevetti.[^231]
+<sup>3</sup> Quando è in possesso della sentenza definitiva in cessione, l’IPI assegna al depositante soccombente o al titolare soccombente del brevetto un termine per presentare nuove domande di brevetto o una richiesta di costituzione di nuovi brevetti.[^232]
 
 ###### Art. 104 Menzione nell’inserto
 
 <sup>1</sup>
 
-Prima del rilascio di un brevetto, sono menzionati nell’inserto:[^232]
+Prima del rilascio di un brevetto, sono menzionati nell’inserto:[^233]
 
 - a. i cambiamenti di depositante;
 - b. i cambiamenti di ditta;
-- c.[^233] le altre modificazioni, quali i cambiamenti di recapito in Svizzera o di mandatario, la concessione di diritti e le restrizioni al diritto di disporre ordinate da tribunali o autorità incaricate dell’esecuzione forzata.
+- c.[^234] le altre modificazioni, quali i cambiamenti di recapito in Svizzera o di mandatario, la concessione di diritti e le restrizioni al diritto di disporre ordinate da tribunali o autorità incaricate dell’esecuzione forzata.
 
-<sup>2</sup> L’articolo 105 capoversi 2–4 si applica per analogia.[^234]
+<sup>2</sup> L’articolo 105 capoversi 2–4 si applica per analogia.[^235]
 
-<sup>3</sup> L’acquirente di una domanda di brevetto la riprende nello stato in cui essa si trova quando il documento probatorio perviene all’IPI.[^235]
+<sup>3</sup> L’acquirente di una domanda di brevetto la riprende nello stato in cui essa si trova quando il documento probatorio perviene all’IPI.[^236]
 
 ###### Art. 105 Iscrizione provvisoria o definitiva nel registro dei brevetti
 
@@ -1341,24 +1341,24 @@ Prima del rilascio di un brevetto, sono menzionati nell’inserto:[^232]
 
 Nel registro dei brevetti vengono provvisoriamente o definitivamente iscritti:
 
-- a.[^236] …
+- a.[^237] …
 - b. le modificazioni relative al diritto al brevetto;
 - c. i cambiamenti di ditta;
 - d. le altre modificazioni, quali il cambiamento di mandatario, la concessione di diritti e le restrizioni al diritto di disporre ordinate da tribunali o autorità incaricate dell’esecuzione forzata.
 
-<sup>1bis</sup> La domanda di registrazione di una licenza deve essere presentata dal titolare del brevetto o dal titolare della licenza.[^237]
+<sup>1bis</sup> La domanda di registrazione di una licenza deve essere presentata dal titolare del brevetto o dal titolare della licenza.[^238]
 
-<sup>2</sup> Tutte le modificazioni devono essere attestate da una dichiarazione del titolare o del depositante precedente o da un altro documento probatorio sufficiente; sono riservati gli articoli 106 e 107. I documenti probatori fanno parte dell’inserto.[^238]
+<sup>2</sup> Tutte le modificazioni devono essere attestate da una dichiarazione del titolare o del depositante precedente o da un altro documento probatorio sufficiente; sono riservati gli articoli 106 e 107. I documenti probatori fanno parte dell’inserto.[^239]
 
-<sup>2bis</sup> …[^239]
+<sup>2bis</sup> …[^240]
 
 <sup>3</sup> Fintanto che una licenza esclusiva è provvisoriamente o definitivamente iscritta nel registro, nessun’altra licenza incompatibile con essa sarà provvisoriamente o definitivamente iscritta per lo stesso brevetto.
 
-<sup>4</sup> Una sottolicenza è iscritta provvisoriamente o definitivamente nel registro se è attestata da una dichiarazione scritta del licenziatario provvisoriamente o definitivamente iscritto, o da un altro documento probatorio sufficiente. Deve inoltre essere provato il diritto del licenziatario a concedere sottolicenze.[^240]
+<sup>4</sup> Una sottolicenza è iscritta provvisoriamente o definitivamente nel registro se è attestata da una dichiarazione scritta del licenziatario provvisoriamente o definitivamente iscritto, o da un altro documento probatorio sufficiente. Deve inoltre essere provato il diritto del licenziatario a concedere sottolicenze.[^241]
 
-<sup>5 e <sup>6</sup></sup> …[^241]
+<sup>5 e <sup>6</sup></sup> …[^242]
 
-###### Art. 106[^242] Cancellazione di diritti di terzi
+###### Art. 106[^243] Cancellazione di diritti di terzi
 
 Su domanda del depositante o del titolare del brevetto, l’IPI cancella il diritto in favore di un terzo, annotato nell’inserto o iscritto provvisoriamente o definitivamente nel registro dei brevetti se, in pari tempo, è presentata una dichiarazione espressa di rinuncia del terzo o un altro documento equivalente..
 
@@ -1368,35 +1368,35 @@ Su domanda del depositante o del titolare del brevetto, l’IPI cancella il diri
 
 <sup>2</sup> Per l’IPI, la designazione di un nuovo mandatario vale come revoca della procura per il precedente.
 
-<sup>3</sup> …[^243]
+<sup>3</sup> …[^244]
 
-###### Art. 107a[^244] Rettifiche
+###### Art. 107a[^245] Rettifiche
 
 <sup>1</sup> Su domanda del titolare del brevetto, le registrazioni errate sono rettificate senza indugio.
 
 <sup>2</sup> Se l’errore è imputabile a una svista dell’IPI, la rettifica avviene d’ufficio.
 
-## Capitolo 4: Pubblicazioni dell’IPI[^245]
+## Capitolo 4: Pubblicazioni dell’IPI[^246]
 
-###### Art. 108[^246] Organo di pubblicazione
+###### Art. 108[^247] Organo di pubblicazione
 
 <sup>1</sup> L’IPI designa l’organo di pubblicazione.
 
-<sup>2</sup> Su domanda e previa restituzione delle spese, l’IPI fa copie su carta dei dati pubblicati esclusivamente in forma elettronica.[^247]
+<sup>2</sup> Su domanda e previa restituzione delle spese, l’IPI fa copie su carta dei dati pubblicati esclusivamente in forma elettronica.[^248]
 
-###### Art. 109[^248] Fascicolo del brevetto
+###### Art. 109[^249] Fascicolo del brevetto
 
 Il fascicolo del brevetto è pubblicato il giorno del rilascio del brevetto.
 
-# Titolo quinto: Restrizioni al diritto derivanti dal brevetto[^249]
+# Titolo quinto: Restrizioni al diritto derivanti dal brevetto[^250]
 
-## Capitolo primo: Privilegio degli agricoltori[^250]
+## Capitolo primo: Privilegio degli agricoltori[^251]
 
-###### Art. 110[^251]
+###### Art. 110[^252]
 
-Le specie vegetali che beneficiano del privilegio degli agricoltori sono stabilite nell’allegato 1 dell’ordinanza del 25 giugno 2008[^252] sulla protezione delle varietà.
+Le specie vegetali che beneficiano del privilegio degli agricoltori sono stabilite nell’allegato 1 dell’ordinanza del 25 giugno 2008[^253] sulla protezione delle varietà.
 
-## Capitolo 2: Licenze obbligatorie per l’esportazione di prodotti farmaceutici[^253]
+## Capitolo 2: Licenze obbligatorie per l’esportazione di prodotti farmaceutici[^254]
 
 ###### Art. 111 Oggetto dell’azione
 
@@ -1455,51 +1455,84 @@ Se il Paese beneficiario è membro dell’OMC, l’IPI comunica al Consiglio TRI
 
 <sup>3</sup> I tribunali comunicano all’IPI le informazioni necessarie affinché esso possa adempiere il suo obbligo d’informare e di notificare.
 
-# Titolo sesto:[^254] Intervento dell’Ufficio federale della dogana e della sicurezza dei confini
+# Titolo sesto: Intervento in caso di introduzione di merce nel territorio doganale o di asportazione di merce dal territorio doganale[^255]
 
-###### Art. 112 Campo d’applicazione
+###### Art. 112[^256] Campo d’applicazione
 
-L’UDSC è abilitato a intervenire in caso di introduzione sul territorio doganale o di asportazione da esso di merci che violano un brevetto valido in Svizzera.
+Il presente titolo si applica a interventi in caso di introduzione nel territorio doganale o di asportazione dal territorio doganale di merce che viola un brevetto valido in Svizzera.
 
-###### Art. 112a Domanda d’intervento
+###### Art. 112a[^257] Piccoli invii
 
-<sup>1</sup> Il titolare del brevetto o il titolare di una licenza legittimato ad agire (richiedente) deve presentare la domanda d’intervento alla Direzione generale delle dogane.
+Per piccolo invio si intende un invio che contiene al massimo tre unità e il cui peso lordo è inferiore a cinque chilogrammi.
 
-1<sup>bis</sup> La Direzione generale delle dogane decide in merito alla domanda al più tardi entro 40 giorni dalla ricezione della documentazione completa.[^255]
+###### Art. 112b[^258] Domanda d’intervento
 
-<sup>2</sup> La domanda rimane valida per due anni, qualora non sia stata posta per una durata di validità più breve. Può essere rinnovata.
+<sup>1</sup> Il titolare del brevetto o il titolare di una licenza legittimato ad agire (richiedente) deve presentare la domanda d’intervento all’UDSC.
 
-###### Art. 112b Ritenzione della merce
+<sup>2</sup> L’UDSC decide in merito alla domanda al più tardi entro 40 giorni dalla ricezione della documentazione, non appena ne dispone integralmente.
 
-<sup>1</sup> In caso di ritenzione, l’ufficio doganale custodisce esso stesso la merce contro pagamento di una tassa oppure la fa custodire da terzi a spese del richiedente.
+<sup>3</sup> Una volta approvata, la domanda rimane valida per due anni qualora non sia stata presentata per una durata di validità più breve. Può essere rinnovata.
 
-<sup>2</sup> Esso comunica al richiedente il nome e l’indirizzo del depositante, del detentore o del proprietario, una descrizione precisa, la quantità e il nome del mittente in Svizzera o all’estero della merce ritenuta*.*[^256]
+###### Art. 112c[^259] Ritenzione della merce
 
-<sup>3</sup> Se già prima della scadenza del termine giusta l’articolo 86*c* capoverso 2 o 3 LBI è chiaro che il richiedente non può ottenere provvedimenti cautelari, l’ufficio doganale libera immediatamente la merce.
+<sup>1</sup> Se l’UDSC trattiene della merce, la conserva dietro pagamento di un emolumento oppure la affida a terzi per la conservazione a spese del richiedente.
 
-###### Art. 112c Campioni
+<sup>2</sup> L’UDSC comunica al richiedente il nome e l’indirizzo del dichiarante, del detentore o del proprietario, una descrizione precisa, la quantità e il nome del mittente della merce ritenuta.
 
-<sup>1</sup> Il richiedente può chiedere la consegna o l’invio di campioni a scopo di esame oppure può chiedere di ispezionare la merce ritenuta. Invece dei campioni l’UDSC può trasmettere al depositante fotografie della merce ritenuta, se queste ne consentono l’esame.
+<sup>3</sup> Se si tratta di un piccolo invio distrutto secondo la procedura semplificata, l’UDSC informa il richiedente sulla quantità e sulla natura nonché sul mittente della merce distrutta.
 
-<sup>2</sup> La richiesta può essere presentata insieme alla domanda d’intervento alla Direzione generale delle dogane o, durante la ritenzione della merce, direttamente all’ufficio doganale che trattiene la merce.
+<sup>4</sup> Se, già prima della scadenza del termine giusta l’articolo 86*c* capoverso 3 o 4 LBI, è chiaro che il richiedente non può ottenere provvedimenti cautelari, la merce è svincolata senza indugio.
 
-###### Art. 112d Tutela dei segreti di fabbricazione e di affari
+###### Art. 112d[^260] Delega della competenza per i piccoli invii
 
-<sup>1</sup> L’UDSC informa il depositante, il detentore o il proprietario della merce della possibilità di presentare una richiesta motivata per rifiutare il prelievo di campioni. Per l’inoltro della richiesta l’IPI stabilisce un termine adeguato.
+<sup>1</sup> Se la merce ritenuta costituisce un piccolo invio, l’UDSC incarica l’IPI dell’esecuzione della procedura e consegna la merce a quest’ultimo o a un terzo designato dall’IPI affinché la conservi.
 
-<sup>2</sup> Qualora l’UDSC consenta al richiedente di ispezionare la merce ritenuta, per stabilire il momento dell’esame tiene conto in maniera adeguata degli interessi del richiedente e del depositante, del detentore o del proprietario.[^257]
+<sup>2</sup> Se il richiedente è l’IPI, rimane competente l’UDSC.
 
-###### Art. 112e Conservazione dei mezzi di prova in caso di distruzione della merce
+###### Art. 112e[^261] Campioni o modelli
 
-<sup>1</sup> L’UDSC trattiene i campioni prelevati per un anno dalla notifica del depositante, del detentore o del proprietario in virtù dell’articolo 86*c* capoverso 1 LBI. Allo scadere di tale termine l’UDSC invita il depositante, il detentore o il proprietario a prendere in custodia i campioni, oppure ad assumere i costi per la conservazione ulteriore. Qualora il depositante, il detentore o il proprietario non sia disposto a prendere in custodia i campioni oppure ad assumere i costi per la conservazione ulteriore, o se non si esprime entro 30 giorni, l’UDSC distrugge i campioni.
+<sup>1</sup> Il richiedente può chiedere la consegna o l’invio di campioni o modelli a scopo di esame oppure può chiedere di ispezionare la merce ritenuta.
 
-<sup>2</sup> Invece di prelevare campioni l’UDSC può fotografare la merce distrutta, sempre che in tal modo la conservazione dei mezzi di prova sia garantita.
+<sup>2</sup> Invece di campioni o modelli, l’UDSC può trasmettere al richiedente fotografie della merce ritenuta, se queste ne consentono l’esame.
 
-###### Art. 112f Emolumenti
+<sup>3</sup> La richiesta può essere presentata insieme alla domanda d’intervento all’UDSC o, durante la ritenzione della merce, all’autorità competente.
 
-Gli emolumenti per l’intervento dell’UDSC sono retti dall’ordinanza del 4 aprile 2007[^258] sugli emolumenti dell’Ufficio federale della dogana e della sicurezza dei confini.
+###### Art. 112f[^262] Tutela dei segreti di fabbricazione e di affari
 
-###### Art. 113[^259]
+<sup>1</sup> Il dichiarante, il detentore o il proprietario della merce può chiedere all’UDSC di rifiutare il prelievo di campioni o modelli. La richiesta va motivata.
+
+<sup>2</sup> L’UDSC informa il dichiarante, detentore o proprietario della merce della possibilità di cui al capoverso 1 e gli concede un termine adeguato.
+
+<sup>3</sup> Qualora consenta al richiedente di ispezionare la merce ritenuta, nel determinare il momento dell’ispezione l’UDSC tiene conto in maniera adeguata degli interessi del richiedente da una parte e di quelli del dichiarante, detentore o proprietario dall’altra.
+
+###### Art. 112g[^263] Conservazione dei mezzi di prova in caso di distruzione della merce
+
+<sup>1</sup> L’UDSC conserva i campioni o modelli per un anno dal momento in cui comunica la ritenzione della merce al dichiarante, detentore o proprietario. Allo scadere di tale termine l’UDSC invita il dichiarante, detentore o proprietario a riprendere possesso dei campioni o modelli, oppure ad assumere i costi per l’ulteriore conservazione. Se il dichiarante, detentore o proprietario non ottempera all’invito o non fornisce una risposta entro 30 giorni, l’UDSC distrugge i campioni o modelli.
+
+<sup>2</sup> Invece di prelevare campioni o modelli, l’UDSC può fotografare la merce distrutta, a condizione che ciò consenta di garantire la conservazione dei mezzi di prova.
+
+###### Art. 112h[^264] Trattamento, comunicazione e conservazione di dati personali e di dati concernenti persone giuridiche
+
+<sup>1</sup>
+
+Le autorità competenti per l’esecuzione dell’intervento sono autorizzate a trattare i seguenti dati, personali e concernenti persone giuridiche, delle persone coinvolte nell’introduzione nel territorio doganale o nell’asportazione dal territorio doganale di merce o nell’intervento, per gli scopi di cui agli articoli 86*a*–86*l* LBI, soprattutto in relazione al trattamento di domande d’intervento, alla notifica di invii sospetti, alla ritenzione o alla distruzione di merce nonché al prelievo o invio di campioni e modelli:
+
+- a. generalità del richiedente, del mittente, del dichiarante, del detentore o del proprietario della merce, segnatamente il cognome e il nome o la ditta e l’indirizzo;
+- b. indicazioni e documenti relativi alle domande d’intervento di cui all’articolo 86*b* LBI;
+- c. indicazioni e documenti relativi alla merce ritenuta secondo l’articolo 86*c* LBI;
+- d. indicazioni e documenti relativi all’intervento, inclusi quelli relativi alla ritenzione e alla distruzione di merce nonché al prelievo e all’invio di campioni e modelli.
+
+<sup>2</sup> Se l’IPI è competente per l’esecuzione della procedura, l’UDSC gli comunica i dati necessari di cui al capoverso 1.
+
+<sup>3</sup> Le autorità competenti possono conservare i dati per il periodo necessario allo scopo del trattamento, ma al massimo per cinque anni dopo la scadenza della durata di validità di una domanda d’intervento o dopo l’intervento.
+
+###### Art. 112i[^265] Emolumenti e tasse
+
+<sup>1</sup> Gli emolumenti per l’intervento dell’UDSC sono retti dall’ordinanza del 4 aprile 2007[^266] sugli emolumenti dell’Ufficio federale della dogana e della sicurezza dei confini.
+
+<sup>2</sup> Se l’IPI è competente per l’esecuzione della procedura, le tasse sono rette dalla OTa‑IPI[^267].
+
+###### Art. 113[^268]
 
 # Titolo settimo: Domande di brevetto europeo e brevetti europei
 
@@ -1515,9 +1548,9 @@ Gli emolumenti per l’intervento dell’UDSC sono retti dall’ordinanza del 4 
 
 <sup>2</sup> L’IPI indica sugli atti della domanda il giorno nel quale gli sono pervenuti.
 
-<sup>3</sup> Le tasse percepite in virtù della Convenzione del 5 ottobre 1973[^260] sul brevetto europeo devono essere pagate direttamente all’UEB.[^261]
+<sup>3</sup> Le tasse percepite in virtù della Convenzione del 5 ottobre 1973[^269] sul brevetto europeo devono essere pagate direttamente all’UEB.[^270]
 
-###### Art. 116[^262]
+###### Art. 116[^271]
 
 ###### Art. 117 Registro e inserto
 
@@ -1526,32 +1559,32 @@ Gli emolumenti per l’intervento dell’UDSC sono retti dall’ordinanza del 4 
 Nel registro svizzero dei brevetti europei (art. 117 LBI) vengono registrati:
 
 - a. le indicazioni riportate nel registro europeo dei brevetti al momento del rilascio;
-- b.[^263] le indicazioni riportate nel registro europeo dei brevetti in merito alla procedura d’opposizione, di limitazione o di revoca;
+- b.[^272] le indicazioni riportate nel registro europeo dei brevetti in merito alla procedura d’opposizione, di limitazione o di revoca;
 - c. inoltre, le indicazioni previste per i brevetti svizzeri.
 
-<sup>2</sup> L’IPI registra le indicazioni nella lingua della procedura dell’UEB; se questa è l’inglese, registra le indicazioni in tedesco, fermo restando che il titolare del brevetto può esigere la registrazione in francese in ogni momento.[^264]
+<sup>2</sup> L’IPI registra le indicazioni nella lingua della procedura dell’UEB; se questa è l’inglese, registra le indicazioni in tedesco, fermo restando che il titolare del brevetto può esigere la registrazione in francese in ogni momento.[^273]
 
 <sup>3</sup> La lingua scelta secondo il capoverso 2 diventa la lingua della procedura (art. 4).
 
 <sup>4</sup> L’IPI tiene un inserto di ogni brevetto europeo.
 
-###### Art. 117a[^265] Segno del brevetto
+###### Art. 117a[^274] Segno del brevetto
 
 Nel caso di brevetti europei con effetto in Svizzera il segno del brevetto (art. 11 LBI) consta della menzione «EP/CH» seguita dal numero del brevetto.
 
-###### Art. 118[^266] Trasformazione
+###### Art. 118[^275] Trasformazione
 
 <sup>1</sup>
 
-Se una domanda di brevetto europeo è trasformata in domanda di brevetto svizzero, l’IPI assegna al depositante un termine di due mesi entro i quali deve:[^267]
+Se una domanda di brevetto europeo è trasformata in domanda di brevetto svizzero, l’IPI assegna al depositante un termine di due mesi entro i quali deve:[^276]
 
 - a. pagare la tassa di deposito (art. 17*a* cpv. 1 lett. a);
 - b. presentare la traduzione (art. 123 LBI);
-- c.[^268] indicare un recapito in Svizzera (art. 13 LBI).
+- c.[^277] indicare un recapito in Svizzera (art. 13 LBI).
 
 <sup>2</sup> Le tasse annuali esigibili devono essere pagate entro sei mesi a decorrere dal relativo invito dell’IPI; se il pagamento è effettuato nei tre ultimi mesi, è riscossa una soprattassa.
 
-###### Art. 118a[^269] Tasse annuali
+###### Art. 118a[^278] Tasse annuali
 
 Per il brevetto europeo una tassa annuale deve essere pagata anticipatamente all’IPI, la prima volta per l’anno che segue quello in cui il rilascio del brevetto europeo è menzionato nel Bollettino europeo dei brevetti, ma al più presto dall’inizio del quarto anno che segue il deposito della domanda.
 
@@ -1561,41 +1594,41 @@ Per il brevetto europeo una tassa annuale deve essere pagata anticipatamente all
 
 ###### Art. 119
 
-<sup>1</sup> Il titolo presente si applica alle domande internazionali di brevetto, per le quali l’IPI funge da ufficio ricevente, ufficio designato o ufficio eletto.[^270]
+<sup>1</sup> Il titolo presente si applica alle domande internazionali di brevetto, per le quali l’IPI funge da ufficio ricevente, ufficio designato o ufficio eletto.[^279]
 
 <sup>2</sup> Le altre disposizioni della presente ordinanza sono applicabili, sempre che l’articolo 131 LBI o il titolo presente non dispongano altrimenti.
 
 ## Capitolo 2: L’IPI quale ufficio ricevente
 
-###### Art. 120[^271] Deposito della domanda internazionale
+###### Art. 120[^280] Deposito della domanda internazionale
 
 <sup>1</sup> La domanda internazionale depositata presso l’IPI deve essere redatta in lingua tedesca, francese o inglese.
 
 <sup>2</sup> L’IPI corrisponde con il depositante in tedesco o francese.
 
-###### Art. 121 Tassa di trasmissione e tassa di ricerca[^272]
+###### Art. 121 Tassa di trasmissione e tassa di ricerca[^281]
 
-<sup>1</sup> La tassa di trasmissione (art. 133 cpv. 2 LBI) deve essere pagata all’IPI entro il mese che segue la ricezione della domanda internazionale.[^273]
+<sup>1</sup> La tassa di trasmissione (art. 133 cpv. 2 LBI) deve essere pagata all’IPI entro il mese che segue la ricezione della domanda internazionale.[^282]
 
-<sup>2</sup> Il capoverso 1 si applica per analogia alla tassa di ricerca il cui importo è stabilito in base all’accordo concluso con l’amministrazione incaricata della ricerca internazionale, competente per la Svizzera. L’IPI indica nell’organo di pubblicazione l’importo della tassa di ricerca stabilito dall’autorità internazionale.[^274]
+<sup>2</sup> Il capoverso 1 si applica per analogia alla tassa di ricerca il cui importo è stabilito in base all’accordo concluso con l’amministrazione incaricata della ricerca internazionale, competente per la Svizzera. L’IPI indica nell’organo di pubblicazione l’importo della tassa di ricerca stabilito dall’autorità internazionale.[^283]
 
-###### Art. 122[^275] Altre tasse
+###### Art. 122[^284] Altre tasse
 
-<sup>1</sup> Il pagamento delle altre tasse si fonda sul regolamento d’esecuzione del 19 giugno 1970[^276] del Trattato di cooperazione in materia di brevetti (regolamento d’esecuzione del Trattato di cooperazione).
+<sup>1</sup> Il pagamento delle altre tasse si fonda sul regolamento d’esecuzione del 19 giugno 1970[^285] del Trattato di cooperazione in materia di brevetti (regolamento d’esecuzione del Trattato di cooperazione).
 
 <sup>2</sup> Gli importi di queste tasse sono quelli figuranti nell’elenco delle tasse del regolamento d’esecuzione del Trattato di cooperazione.
 
-###### Art. 122a[^277]
+###### Art. 122a[^286]
 
-###### Art. 122b[^278] Ripristino del diritto di priorità
+###### Art. 122b[^287] Ripristino del diritto di priorità
 
-<sup>1</sup> Dietro pagamento di una tassa, l’IPI ripristina il termine di priorità secondo la regola 26<sup>bis</sup>.3 del regolamento d’esecuzione del Trattato di cooperazione[^279], se il depositante non è stato in grado di rispettare questo termine nonostante abbia agito con la diligenza richiesta dalle circostanze.
+<sup>1</sup> Dietro pagamento di una tassa, l’IPI ripristina il termine di priorità secondo la regola 26<sup>bis</sup>.3 del regolamento d’esecuzione del Trattato di cooperazione[^288], se il depositante non è stato in grado di rispettare questo termine nonostante abbia agito con la diligenza richiesta dalle circostanze.
 
 <sup>2</sup> La decisione dell’IPI è definitiva.
 
 ## Capitolo 3: L’IPI quale ufficio designato
 
-###### Art. 123[^280] Protezione provvisoria
+###### Art. 123[^289] Protezione provvisoria
 
 <sup>1</sup>
 
@@ -1612,7 +1645,7 @@ Se una domanda di brevetto internazionale non è stata pubblicata in una lingua 
 
 <sup>5</sup> Se la traduzione è rettificata, i capoversi 1–4 si applicano per analogia.
 
-###### Art. 124[^281] Condizioni per l’inizio della fase nazionale
+###### Art. 124[^290] Condizioni per l’inizio della fase nazionale
 
 <sup>1</sup>
 
@@ -1625,23 +1658,23 @@ Il depositante deve compiere i seguenti atti presso l’IPI entro 30 mesi dalla 
 
 <sup>2</sup> Qualora il depositante non adempia le condizioni di cui al capoverso 1, la domanda internazionale è considerata ritirata per quanto concerne la Svizzera.
 
-<sup>3</sup> Se il depositante non ha domicilio né sede in Svizzera, deve indicare un recapito in Svizzera (art. 13 LBI) entro il termine di cui al capoverso 1. Qualora non abbia indicato un recapito entro tale termine, l’IPI assegna al depositante un termine di due mesi per farlo. Se tale termine non è rispettato, l’IPI considera la domanda irricevibile.[^282]
+<sup>3</sup> Se il depositante non ha domicilio né sede in Svizzera, deve indicare un recapito in Svizzera (art. 13 LBI) entro il termine di cui al capoverso 1. Qualora non abbia indicato un recapito entro tale termine, l’IPI assegna al depositante un termine di due mesi per farlo. Se tale termine non è rispettato, l’IPI considera la domanda irricevibile.[^291]
 
 <sup>4</sup> Qualora il documento di priorità non sia presentato all’ufficio ricevente o all’IPI internazionale entro 16 mesi a decorrere dalla data di priorità, il diritto di priorità si estingue.
 
 <sup>5</sup> L’articolo 52 capoverso 1 si applica per analogia se il documento di priorità non è redatto in una lingua ufficiale svizzera o in inglese.
 
-###### Art. 125[^283] Ripristino del diritto di priorità
+###### Art. 125[^292] Ripristino del diritto di priorità
 
-Dietro pagamento di una tassa, l’IPI ripristina il termine di priorità secondo la regola 49<sup>ter</sup>.2 del regolamento d’esecuzione del Trattato di cooperazione[^284], se il depositante non è stato in grado di rispettare questo termine nonostante abbia agito con la diligenza richiesta dalle circostanze.
+Dietro pagamento di una tassa, l’IPI ripristina il termine di priorità secondo la regola 49<sup>ter</sup>.2 del regolamento d’esecuzione del Trattato di cooperazione[^293], se il depositante non è stato in grado di rispettare questo termine nonostante abbia agito con la diligenza richiesta dalle circostanze.
 
-## Capitolo 4:[^285] L’IPI in quanto ufficio designato[^286]
+## Capitolo 4:[^294] L’IPI in quanto ufficio designato[^295]
 
 ###### Art. 125a Traduzione degli allegati relativi al rapporto dell’esame preliminare internazionale
 
-<sup>1</sup> Se è richiesto l’inoltro di una traduzione giusta l’articolo 138 lettera d LBI, occorre tradurre gli allegati relativi al rapporto dell’esame preliminare internazionale entro un termine di 30 mesi a decorrere dalla data di deposito o di priorità nella medesima lingua ufficiale svizzera di quella del deposito internazionale.[^287]
+<sup>1</sup> Se è richiesto l’inoltro di una traduzione giusta l’articolo 138 lettera d LBI, occorre tradurre gli allegati relativi al rapporto dell’esame preliminare internazionale entro un termine di 30 mesi a decorrere dalla data di deposito o di priorità nella medesima lingua ufficiale svizzera di quella del deposito internazionale.[^296]
 
-<sup>2</sup> Se il termine per la traduzione degli allegati non è rispettato giusta il capoverso 1, l’IPI assegna al depositante un termine supplementare di due mesi. Se tale termine supplementare non è rispettato, l’IPI considera la domanda irricevibile.[^288]
+<sup>2</sup> Se il termine per la traduzione degli allegati non è rispettato giusta il capoverso 1, l’IPI assegna al depositante un termine supplementare di due mesi. Se tale termine supplementare non è rispettato, l’IPI considera la domanda irricevibile.[^297]
 
 ###### Art. 125b Contenuto e consultazione dell’inserto
 
@@ -1649,35 +1682,35 @@ Dietro pagamento di una tassa, l’IPI ripristina il termine di priorità second
 
 <sup>2</sup> Non appena la domanda internazionale è entrata nella fase nazionale, la consultazione dell’inserto è aperta a chiunque.
 
-###### Art. 125c[^289] Ripristino del diritto di priorità
+###### Art. 125c[^298] Ripristino del diritto di priorità
 
-Dietro pagamento di una tassa, l’IPI ripristina il termine di priorità secondo la regola 49<sup>ter</sup>.2 del regolamento d’esecuzione del Trattato di cooperazione[^290], se il depositante non è stato in grado di rispettare questo termine nonostante abbia agito con la diligenza richiesta dalle circostanze.
+Dietro pagamento di una tassa, l’IPI ripristina il termine di priorità secondo la regola 49<sup>ter</sup>.2 del regolamento d’esecuzione del Trattato di cooperazione[^299], se il depositante non è stato in grado di rispettare questo termine nonostante abbia agito con la diligenza richiesta dalle circostanze.
 
 # Titolo nono: Ricerche di tipo internazionale
 
 ###### Art. 126 Condizioni
 
-<sup>1</sup> Una ricerca di tipo internazionale ai sensi dell’articolo 15 capoverso 5 PCT[^291] può essere chiesta per una prima domanda di brevetto svizzero.[^292]
+<sup>1</sup> Una ricerca di tipo internazionale ai sensi dell’articolo 15 capoverso 5 PCT[^300] può essere chiesta per una prima domanda di brevetto svizzero.[^301]
 
-<sup>2</sup> La richiesta deve essere inoltrata all’IPI entro sei mesi a decorrere dalla data di deposito. Nel contempo deve essere pagata la tassa di ricerca internazionale. L’ammontare della tassa è fissato dall’amministrazione incaricata della ricerca internazionale, competente per la Svizzera, a meno che l’OTa-IPI non disponga diversamente.[^293]
+<sup>2</sup> La richiesta deve essere inoltrata all’IPI entro sei mesi a decorrere dalla data di deposito. Nel contempo deve essere pagata la tassa di ricerca internazionale. L’ammontare della tassa è fissato dall’amministrazione incaricata della ricerca internazionale, competente per la Svizzera, a meno che l’OTa-IPI non disponga diversamente.[^302]
 
 <sup>3</sup> Se la lingua nella quale è redatta la domanda di brevetto non è una lingua di lavoro dell’amministrazione incaricata della ricerca internazionale, competente per la Svizzera, deve essere presentata simultaneamente una traduzione in una lingua di lavoro.
 
 <sup>4</sup> L’IPI non esamina se la domanda di brevetto e la traduzione soddisfino le altre condizioni stabilite nel Trattato di cooperazione, segnatamente le prescrizioni di forma valevoli per le domande internazionali.
 
-<sup>5</sup> La ricerca di tipo internazionale viene eseguita in base agli atti tecnici eventualmente modificati in seguito all’esame al momento del deposito o all’esame relativo al contenuto (art. 46–50).[^294]
+<sup>5</sup> La ricerca di tipo internazionale viene eseguita in base agli atti tecnici eventualmente modificati in seguito all’esame al momento del deposito o all’esame relativo al contenuto (art. 46–50).[^303]
 
-<sup>6</sup> Su richiesta, la ricerca di tipo internazionale viene eseguita in base agli atti tecnici presentati in lingua inglese, se gli atti tecnici soddisfano le altre condizioni di cui agli articoli 46–50.[^295]
+<sup>6</sup> Su richiesta, la ricerca di tipo internazionale viene eseguita in base agli atti tecnici presentati in lingua inglese, se gli atti tecnici soddisfano le altre condizioni di cui agli articoli 46–50.[^304]
 
-###### Art. 127[^296] Procedura
+###### Art. 127[^305] Procedura
 
 <sup>1</sup> Se le condizioni di cui all’articolo 126 sono soddisfatte, l’IPI trasmette i documenti richiesti all’autorità competente incaricata della ricerca internazionale.
 
 <sup>2</sup> L’IPI trasmette al depositante il rapporto di ricerca e una copia dei documenti ivi citati; una copia è allegata agli atti.
 
-# Titolo decimo:[^297] Certificati protettivi complementari per medicinali[^298]
+# Titolo decimo:[^306] Certificati protettivi complementari per medicinali[^307]
 
-## Capitolo primo:[^299]Campo d’applicazione
+## Capitolo primo:[^308]Campo d’applicazione
 
 ###### Art. 127a
 
@@ -1687,9 +1720,9 @@ Dietro pagamento di una tassa, l’IPI ripristina il termine di priorità second
 
 <sup>3</sup> Si applicano le rimanenti disposizioni della presente ordinanza purché il titolo settimo della LBI o questo titolo non dispongano altrimenti.
 
-## Capitolo 2: Domanda di rilascio del certificato o di proroga della durata di protezione[^300]
+## Capitolo 2: Domanda di rilascio del certificato o di proroga della durata di protezione[^309]
 
-###### Art. 127b[^301] Contenuto della domanda e tassa
+###### Art. 127b[^310] Contenuto della domanda e tassa
 
 <sup>1</sup>
 
@@ -1706,7 +1739,7 @@ La domanda di proroga della durata di protezione del certificato deve contenere:
 - a. la relativa richiesta;
 - b. la prova di quando è stata presentata la domanda di omologazione per la Svizzera del medicinale contenente il prodotto con il relativo piano d’indagine pediatrica (art. 140*n* cpv. 1 lett. a LBI);
 - c. la conferma dell’Istituto svizzero per gli agenti terapeutici secondo l’articolo 140*n* capoverso 1 lettera a LBI;
-- d.[^302] la prova di quando è stata presentata la domanda secondo l’articolo 140*n* capoverso 1 lettera b LBI oppure una dichiarazione che non è stata presentata una domanda di questo tipo più datata di quella svizzera.
+- d.[^311] la prova di quando è stata presentata la domanda secondo l’articolo 140*n* capoverso 1 lettera b LBI oppure una dichiarazione che non è stata presentata una domanda di questo tipo più datata di quella svizzera.
 
 <sup>3</sup> La tassa per il deposito del certificato e la tassa per la domanda di proroga della durata di protezione del certificato devono essere pagate entro il termine fissato dall’IPI.
 
@@ -1716,23 +1749,23 @@ La domanda di proroga della durata di protezione del certificato deve contenere:
 
 La richiesta di rilascio del certificato deve contenere i dati seguenti:
 
-- a.[^303] il nome o la ditta del depositante e, se del caso, il suo recapito in Svizzera;
-- b.[^304] se il depositante ha designato un mandatario, il suo nome, il suo indirizzo ed eventualmente il suo recapito in Svizzera;
+- a.[^312] il nome o la ditta del depositante e, se del caso, il suo recapito in Svizzera;
+- b.[^313] se il depositante ha designato un mandatario, il suo nome, il suo indirizzo ed eventualmente il suo recapito in Svizzera;
 - c. numero del brevetto su cui si basa la domanda (brevetto di base);
 - d. titolo dell’invenzione protetta dal brevetto di base;
-- e.[^305] data dell’omologazione secondo l’articolo 127*b* capoverso 1 lettera b;
-- f.[^306] designazione del prodotto coperto dall’omologazione del medicinale per la Svizzera e relativo numero di omologazione.
-- g.[^307] …
+- e.[^314] data dell’omologazione secondo l’articolo 127*b* capoverso 1 lettera b;
+- f.[^315] designazione del prodotto coperto dall’omologazione del medicinale per la Svizzera e relativo numero di omologazione.
+- g.[^316] …
 
 <sup>2</sup>
 
 La richiesta di proroga della durata di protezione del certificato deve contenere in aggiunta i dati seguenti:
 
 - a. data della domanda di omologazione per la Svizzera del medicinale contenente il prodotto con il relativo piano d’indagine pediatrica (art. 140*n* cpv. 1 lett. a LBI);
-- b.[^308] data dell’eventuale domanda secondo l’articolo 140*n* capoverso 1 lettera b LBI e autorità competente;
-- c. se la domanda di proroga della durata di protezione del certificato non è presentata insieme alla domanda di rilascio del certificato, il numero della domanda di rilascio del certificato o del certificato rilasciato e i dati di cui al capoverso 1 lettere a e b.[^309]
+- b.[^317] data dell’eventuale domanda secondo l’articolo 140*n* capoverso 1 lettera b LBI e autorità competente;
+- c. se la domanda di proroga della durata di protezione del certificato non è presentata insieme alla domanda di rilascio del certificato, il numero della domanda di rilascio del certificato o del certificato rilasciato e i dati di cui al capoverso 1 lettere a e b.[^318]
 
-###### Art. 127d[^310] Pubblicazione dei dati delle domande
+###### Art. 127d[^319] Pubblicazione dei dati delle domande
 
 <sup>1</sup>
 
@@ -1753,21 +1786,21 @@ Per le domande di proroga della durata di protezione del certificato sono pubbli
 
 - a. data dell’inoltro della domanda;
 - b. data della domanda di omologazione per la Svizzera del medicinale contenente il prodotto con il relativo piano d’indagine pediatrica (art. 140*n* cpv. 1 lett. a LBI);
-- c.[^311] data dell’eventuale domanda secondo l’articolo 140*n* capoverso 1 lettera b LBI e autorità competente.
+- c.[^320] data dell’eventuale domanda secondo l’articolo 140*n* capoverso 1 lettera b LBI e autorità competente.
 
 <sup>3</sup> La pubblicazione avviene una volta concluso l’esame giusta l’articolo 127*e*.
 
-## Capitolo 3: Esame della domanda di rilascio del certificato o di proroga della durata di protezione[^312]
+## Capitolo 3: Esame della domanda di rilascio del certificato o di proroga della durata di protezione[^321]
 
 ###### Art. 127e Esame in occasione dell’inoltro della domanda
 
 <sup>1</sup> Dopo il deposito della domanda, l’IPI esamina se il termine d’inoltro della domanda è rispettato e se sono soddisfatte le condizioni giusta gli articoli 127*b*e 127*c*.
 
-<sup>2</sup> Se le condizioni non sono soddisfatte, l’IPI assegna al depositante un termine di due mesi per correggere la domanda.[^313]
+<sup>2</sup> Se le condizioni non sono soddisfatte, l’IPI assegna al depositante un termine di due mesi per correggere la domanda.[^322]
 
-<sup>3</sup> Se il termine non è rispettato, l’IPI considera la domanda irricevibile.[^314]
+<sup>3</sup> Se il termine non è rispettato, l’IPI considera la domanda irricevibile.[^323]
 
-###### Art. 127f [^315] Esame delle condizioni per il rilascio del certificato o per la proroga della durata di protezione
+###### Art. 127f [^324] Esame delle condizioni per il rilascio del certificato o per la proroga della durata di protezione
 
 <sup>1</sup> L’IPI esamina se sono soddisfatte le condizioni per il rilascio del certificato secondo gli articoli 140*b* e 140*c* capoversi 2 e 3 LBI.
 
@@ -1775,7 +1808,7 @@ Per le domande di proroga della durata di protezione del certificato sono pubbli
 
 <sup>3</sup> Se le condizioni di cui ai capoversi 1 e 2 non sono soddisfatte, l’IPI respinge la domanda.
 
-## Capitolo 4:[^316] Rilascio del certificato e proroga della durata di protezione
+## Capitolo 4:[^325] Rilascio del certificato e proroga della durata di protezione
 
 ###### Art. 127g
 
@@ -1804,9 +1837,9 @@ In aggiunta a quelli di cui al capoverso 2 sono pubblicati anche i dati seguenti
 - a. data dell’inoltro della domanda di proroga della durata di protezione;
 - b. data della scadenza della proroga della durata di protezione del certificato;
 - c. data della domanda di omologazione per la Svizzera del medicinale contenente il prodotto con il relativo piano d’indagine pediatrica (art. 140*n* cpv. 1 lett. a LBI);
-- d.[^317] data dell’eventuale domanda secondo l’articolo 140*n* capoverso 1 lettera b LBI e autorità competente.
+- d.[^326] data dell’eventuale domanda secondo l’articolo 140*n* capoverso 1 lettera b LBI e autorità competente.
 
-## Capitolo 5:[^318] Pubblicazione
+## Capitolo 5:[^327] Pubblicazione
 
 ###### Art. 127h
 
@@ -1818,7 +1851,7 @@ In caso di rigetto della domanda di rilascio del certificato o di proroga della 
 
 <sup>1</sup> L’inserto del certificato è allegato all’inserto del brevetto di base.
 
-<sup>2</sup> È a disposizione di chiunque desideri consultarlo.[^319]
+<sup>2</sup> È a disposizione di chiunque desideri consultarlo.[^328]
 
 <sup>3</sup> Il certificato riceve il numero del brevetto di base, munito di un’aggiunta.
 
@@ -1836,25 +1869,25 @@ Sono iscritti i dati seguenti:
 - d. data dell’inoltro della domanda;
 - e. numero del brevetto di base;
 - f. titolo dell’invenzione protetta dal brevetto di base;
-- g.[^320] data dell’omologazione secondo l’articolo 127*b* capoverso 1 lettera b;
-- h.[^321] designazione del prodotto coperto dall’omologazione del medicinale per la Svizzera e relativo numero di omologazione;
-- i.[^322] data del rilascio o della proroga della durata di protezione del certificato;
+- g.[^329] data dell’omologazione secondo l’articolo 127*b* capoverso 1 lettera b;
+- h.[^330] designazione del prodotto coperto dall’omologazione del medicinale per la Svizzera e relativo numero di omologazione;
+- i.[^331] data del rilascio o della proroga della durata di protezione del certificato;
 - k. data di scadenza della durata di protezione del certificato;
 - l. diritti concessi come pure restrizioni al diritto di disporre ordinate da tribunali o autorità incaricate dell’esecuzione forzata;
 - m. modificazioni relative all’esistenza del certificato o al diritto al certificato;
 - n. cambiamenti di domicilio o di sede del titolare del certificato;
-- o.[^323] cambiamenti riguardanti il mandatario, inclusi i cambiamenti di domicilio o di sede;
-- p.[^324] data della domanda di omologazione per la Svizzera del medicinale contenente il prodotto con il relativo piano d’indagine pediatrica (art. 140*n* cpv. 1 lett. a LBI);
-- q.[^325] data dell’eventuale domanda secondo l’articolo 140*n* capoverso 1 lettera b LBI e autorità competente;
-- r.[^326] data della revoca.
+- o.[^332] cambiamenti riguardanti il mandatario, inclusi i cambiamenti di domicilio o di sede;
+- p.[^333] data della domanda di omologazione per la Svizzera del medicinale contenente il prodotto con il relativo piano d’indagine pediatrica (art. 140*n* cpv. 1 lett. a LBI);
+- q.[^334] data dell’eventuale domanda secondo l’articolo 140*n* capoverso 1 lettera b LBI e autorità competente;
+- r.[^335] data della revoca.
 
-<sup>3</sup> L’IPI può inoltre iscrivere provvisoriamente o definitivamente altri dati che giudica utili.[^327]
+<sup>3</sup> L’IPI può inoltre iscrivere provvisoriamente o definitivamente altri dati che giudica utili.[^336]
 
-<sup>4</sup> Iscrizioni concernenti concessioni di diritti sul brevetto di base nonché restrizioni al diritto di disporre ordinate per il brevetto di base da tribunali o autorità incaricate dell’esecuzione forzata sono supposte valere per il certificato nella medesima misura che per il brevetto di base.[^328]
+<sup>4</sup> Iscrizioni concernenti concessioni di diritti sul brevetto di base nonché restrizioni al diritto di disporre ordinate per il brevetto di base da tribunali o autorità incaricate dell’esecuzione forzata sono supposte valere per il certificato nella medesima misura che per il brevetto di base.[^337]
 
-## Capitolo 7: Tasse[^329]
+## Capitolo 7: Tasse[^338]
 
-###### Art. 127l[^330] Tasse annuali
+###### Art. 127l[^339] Tasse annuali
 
 <sup>1</sup> La tassa annuale per parte dell’anno ammonta, per ogni mese intero o parte di mese della durata di validità del certificato, a un dodicesimo della tassa annuale dovuta per l’anno corrispondente, arrotondato al franco superiore.
 
@@ -1865,13 +1898,13 @@ Le tasse annuali diventano esigibili l’ultimo giorno del mese in cui:
 - a. inizia la validità del certificato;
 - b. è rilasciato il certificato, se è rilasciato dopo la scadenza della durata massima di protezione del brevetto.
 
-<sup>3</sup> Se la domanda di proroga della durata di protezione è presentata prima dei due mesi precedenti l’inizio della durata di validità del certificato, la tassa annuale per la proroga della durata di protezione diventa esigibile contemporaneamente alle altre tasse annuali.[^331]
+<sup>3</sup> Se la domanda di proroga della durata di protezione è presentata prima dei due mesi precedenti l’inizio della durata di validità del certificato, la tassa annuale per la proroga della durata di protezione diventa esigibile contemporaneamente alle altre tasse annuali.[^340]
 
-<sup>4</sup> Se la domanda di proroga della durata di protezione è presentata dopo il termine dei due mesi precedenti l’inizio della durata di validità del certificato, la tassa annuale per la proroga della durata di protezione diventa esigibile due mesi dopo il deposito della domanda.[^332]
+<sup>4</sup> Se la domanda di proroga della durata di protezione è presentata dopo il termine dei due mesi precedenti l’inizio della durata di validità del certificato, la tassa annuale per la proroga della durata di protezione diventa esigibile due mesi dopo il deposito della domanda.[^341]
 
-<sup>5</sup> Le tasse annuali devono essere pagate al più tardi l’ultimo giorno del sesto mese a decorrere dalla rispettiva scadenza; se il pagamento è effettuato dopo l’ultimo giorno del terzo mese dalla scadenza, è riscossa una soprattassa.[^333]
+<sup>5</sup> Le tasse annuali devono essere pagate al più tardi l’ultimo giorno del sesto mese a decorrere dalla rispettiva scadenza; se il pagamento è effettuato dopo l’ultimo giorno del terzo mese dalla scadenza, è riscossa una soprattassa.[^342]
 
-###### Art. 127m[^334] Restituzione delle tasse annuali
+###### Art. 127m[^343] Restituzione delle tasse annuali
 
 <sup>1</sup> In caso di nullità di un certificato sono restituite le tasse annuali per il periodo compreso tra l’accertamento passato in giudicato della nullità del certificato e il momento in cui sarebbe cessata la sua durata di validità.
 
@@ -1892,7 +1925,7 @@ La restituzione avviene soltanto su domanda; quest’ultima deve essere presenta
 - c. dalla revoca dell’omologazione secondo l’articolo 127*b* capoverso 1 lettera b;
 - d. dalla fine della sospensione dell’omologazione secondo l’articolo 127*b* capoverso 1 lettera b.
 
-## Capitolo 8:[^335] Revoca della proroga della durata di protezione del certificato
+## Capitolo 8:[^344] Revoca della proroga della durata di protezione del certificato
 
 ###### Art. 127n Forma e contenuto della richiesta
 
@@ -1955,7 +1988,7 @@ Quando gli atti lo consentono, l’IPI decide che la proroga della durata di pro
 
 <sup>2</sup> Qualora circostanze particolari lo giustifichino, l’IPI può rinunciare alla restituzione della tassa di revoca, segnatamente se il richiedente ha intenzionalmente ritardato la procedura.
 
-# Titolo undicesimo:[^336] Certificati protettivi complementari pediatrici per medicinali
+# Titolo undicesimo:[^345] Certificati protettivi complementari pediatrici per medicinali
 
 ## Capitolo primo: Campo d’applicazione
 
@@ -1979,7 +2012,7 @@ La domanda di rilascio del certificato pediatrico deve contenere:
 - b. una copia dell’omologazione per la Svizzera del medicinale contenente il prodotto per il quale viene domandato il rilascio del certificato con il relativo piano d’indagine pediatrica secondo l’articolo 140*t* capoverso 1 lettera a LBI;
 - c. la prova di quando è stata presentata la domanda di omologazione di cui alla lettera b;
 - d. la conferma dell’Istituto svizzero per gli agenti terapeutici secondo l’articolo 140*t* capoverso 1 lettera a LBI;
-- e.[^337] la prova di quando è stata presentata la domanda secondo l’articolo 140*t* capoverso 1 lettera b LBI oppure una dichiarazione che non è stata presentata una domanda di questo tipo più datata di quella svizzera;
+- e.[^346] la prova di quando è stata presentata la domanda secondo l’articolo 140*t* capoverso 1 lettera b LBI oppure una dichiarazione che non è stata presentata una domanda di questo tipo più datata di quella svizzera;
 - f. se del caso, il consenso del destinatario secondo l’articolo 140*u* capoverso 3 LBI.
 
 <sup>2</sup> La tassa per il certificato pediatrico deve essere pagata entro il termine fissato dall’IPI.
@@ -1994,7 +2027,7 @@ La richiesta di rilascio del certificato pediatrico deve contenere i dati seguen
 - d. titolo dell’invenzione protetta dal brevetto di base;
 - e. data dell’omologazione secondo l’articolo 127*v* capoverso 1 lettera b;
 - f. designazione del prodotto coperto dall’omologazione del medicinale per la Svizzera e relativo numero di omologazione;
-- g.[^338] data dell’eventuale domanda secondo l’articolo 140*t* capoverso 1 lettera b LBI e autorità competente;
+- g.[^347] data dell’eventuale domanda secondo l’articolo 140*t* capoverso 1 lettera b LBI e autorità competente;
 - h. data della domanda di omologazione secondo l’articolo 127*v* capoverso 1 lettera b.
 
 ###### Art. 127x Pubblicazione dei dati delle domande
@@ -2011,7 +2044,7 @@ Per le domande di rilascio del certificato pediatrico sono pubblicati i dati seg
 - f. titolo dell’invenzione protetta dal brevetto di base;
 - g. data dell’omologazione secondo l’articolo 127*v* capoverso 1 lettera b;
 - h. designazione del prodotto coperto dall’omologazione del medicinale per la Svizzera e relativo numero di omologazione;
-- i.[^339] data dell’eventuale domanda secondo l’articolo 140*t*capoverso 1 lettera b LBI e autorità competente;
+- i.[^348] data dell’eventuale domanda secondo l’articolo 140*t*capoverso 1 lettera b LBI e autorità competente;
 - j. data della domanda di omologazione secondo l’articolo 127*v* capoverso 1 lettera b.
 
 <sup>2</sup> La pubblicazione avviene una volta concluso l’esame giusta l’articolo 127*y*.
@@ -2050,7 +2083,7 @@ Sono pubblicati i dati seguenti:
 - f. titolo dell’invenzione protetta dal brevetto di base;
 - g. data dell’omologazione secondo l’articolo 127*v* capoverso 1 lettera b;
 - h. designazione del prodotto coperto dall’omologazione del medicinale per la Svizzera e relativo numero di omologazione;
-- i.[^340] data dell’eventuale domanda secondo l’articolo 140*t* capoverso 1 lettera b LBI e autorità competente;
+- i.[^349] data dell’eventuale domanda secondo l’articolo 140*t* capoverso 1 lettera b LBI e autorità competente;
 - j. data della domanda di omologazione secondo l’articolo 127*v* capoverso 1 lettera b;
 - k. data della scadenza della durata di protezione del certificato pediatrico.
 
@@ -2092,14 +2125,14 @@ Sono iscritti i dati seguenti:
 - l. modificazioni relative all’esistenza del certificato pediatrico o al diritto al certificato pediatrico;
 - m. cambiamenti di domicilio o di sede del titolare del certificato pediatrico;
 - n. cambiamenti riguardanti il mandatario, inclusi i cambiamenti di domicilio o di sede;
-- o.[^341] data dell’eventuale domanda secondo l’articolo 140*t* capoverso 1 lettera b LBI e autorità competente;
+- o.[^350] data dell’eventuale domanda secondo l’articolo 140*t* capoverso 1 lettera b LBI e autorità competente;
 - p. data della domanda di omologazione secondo l’articolo 127*v* capoverso 1 lettera b.
 
 <sup>3</sup> L’IPI può inoltre iscrivere provvisoriamente o definitivamente altri dati che giudica utili.
 
 <sup>4</sup> Iscrizioni concernenti concessioni di diritti sul brevetto di base nonché restrizioni al diritto di disporre ordinate per il brevetto di base da tribunali o autorità incaricate dell’esecuzione forzata sono supposte valere per il certificato pediatrico nella medesima misura che per il brevetto di base.
 
-# Titolo dodicesimo:[^342] Certificati protettivi complementari per prodotti fitosanitari
+# Titolo dodicesimo:[^351] Certificati protettivi complementari per prodotti fitosanitari
 
 ###### Art. 127z<sup>sexies</sup> Campo d’applicazione
 
@@ -2123,13 +2156,13 @@ La domanda di rilascio del certificato protettivo complementare per prodotti fit
 
 Gli articoli 127*a* capoverso 2, 127*c* capoverso 1, 127*d* capoversi 1 e 3, 127*e*, 127*f* capoversi 1 e 3, 127*g*capoversi 1 e 2, 127*h*, 127*i*, 127*k*, 127*l*capoversi 1, 2 e 5 nonché 127*m* si applicano per analogia.
 
-# Titolo tredicesimo: Disposizioni finali[^343]
+# Titolo tredicesimo: Disposizioni finali[^352]
 
-## Capitolo primo: Abrogazione del diritto previgente[^344]
+## Capitolo primo: Abrogazione del diritto previgente[^353]
 
 ###### Art. 128
 
-L’ordinanza (1) del 14 dicembre 1959[^345] e l’ordinanza (2) dell’8 settembre 1959[^346] per la legge federale sui brevetti d’invenzione sono abrogate.
+L’ordinanza (1) del 14 dicembre 1959[^354] e l’ordinanza (2) dell’8 settembre 1959[^355] per la legge federale sui brevetti d’invenzione sono abrogate.
 
 ## Capitolo 2: Disposizioni transitorie
 
@@ -2137,11 +2170,11 @@ L’ordinanza (1) del 14 dicembre 1959[^345] e l’ordinanza (2) dell’8 settem
 
 Il termini che hanno cominciato a decorrere prima del 1° gennaio 1978 rimangono invariati.
 
-###### Art. 130 Tasse[^347]
+###### Art. 130 Tasse[^356]
 
-<sup>1</sup> L’importo delle tasse annuali esigibili dal 1° gennaio 1978 è determinato dal nuovo diritto, anche se dette tasse annuali sono state pagate prima di questa data.[^348]
+<sup>1</sup> L’importo delle tasse annuali esigibili dal 1° gennaio 1978 è determinato dal nuovo diritto, anche se dette tasse annuali sono state pagate prima di questa data.[^357]
 
-<sup>2</sup> Per le domande di brevetto la cui data di deposito risale, il 1° gennaio 1978, a più di due anni, le tasse annuali devono essere pagate, conformemente al nuovo diritto, entro 6 mesi a decorrere dall’invito dell’IPI.[^349]
+<sup>2</sup> Per le domande di brevetto la cui data di deposito risale, il 1° gennaio 1978, a più di due anni, le tasse annuali devono essere pagate, conformemente al nuovo diritto, entro 6 mesi a decorrere dall’invito dell’IPI.[^358]
 
 <sup>3</sup> Il capoverso 2 si applica per analogia alle domande di brevetto addizionali a un brevetto principale, la cui trasformazione è richiesta dopo il 1° gennaio 1978.
 
@@ -2173,9 +2206,9 @@ Gli inserti dei brevetti rilasciati prima del 1° gennaio 1978 potranno essere c
 
 <sup>2</sup> Il titolo settimo entra in vigore il 1° giugno 1978.
 
-<sup>3</sup> I titoli ottavo e nono entrano in vigore contemporaneamente al titolo sesto della LBI[^350] (domande internazionali di brevetto).
+<sup>3</sup> I titoli ottavo e nono entrano in vigore contemporaneamente al titolo sesto della LBI[^359] (domande internazionali di brevetto).
 
-# Disposizioni finali della modifica del 12 agosto 1986[^351]
+# Disposizioni finali della modifica del 12 agosto 1986[^360]
 
 <sup>1</sup> Le domande di brevetto pendenti il giorno dell’entrata in vigore del nuovo diritto sono rette da quest’ultimo.
 
@@ -2187,7 +2220,7 @@ Gli inserti dei brevetti rilasciati prima del 1° gennaio 1978 potranno essere c
 
 <sup>5</sup> Se l’esame della domanda di brevetto è stato concluso prima del giorno dell’entrata in vigore, la procedura fino alla pubblicazione della domanda di brevetto o al rilascio del brevetto prosegue secondo il vecchio diritto.
 
-# Disposizioni transitorie della modifica del 21 maggio 2008[^352]
+# Disposizioni transitorie della modifica del 21 maggio 2008[^361]
 
 <sup>1</sup> Anche le domande di brevetto già depositate il giorno dell’entrata in vigore della modifica del 21 maggio 2008 della presente ordinanza sono rette dal nuovo diritto.
 
@@ -2205,362 +2238,371 @@ Gli inserti dei brevetti rilasciati prima del 1° gennaio 1978 potranno essere c
 
 <sup>8</sup> In caso di atti depositati in parte prima e in parte dopo l’entrata in vigore, è considerato giorno del deposito il giorno in cui è stata depositata la prima parte.
 
-# Disposizioni transitorie della modifica del 21 settembre 2018[^353]
+# Disposizioni transitorie della modifica del 21 settembre 2018[^362]
 
 <sup>1</sup> Se l’omologazione per la Svizzera del medicinale contenente il prodotto per il quale viene domandata la proroga del certificato (art. 140*n* cpv. 1 lett. a LBI) è richiesta entro sei mesi dall’entrata in vigore della modifica del 21 settembre 2018, non si applicano gli articoli 127*b* capoverso 2 lettera d, 127*c* capoverso 2 lettera b, 127*d* capoverso 2 lettera c, 127*g* capoverso 4 lettera d e 127*k* capoverso 2 lettera q.
 
 <sup>2</sup> Se l’omologazione per la Svizzera del medicinale contenente il prodotto per il quale viene domandato il rilascio del certificato pediatrico (art. 140*t* cpv. 1 lett. a LBI) è richiesta entro sei mesi dall’entrata in vigore della modifica del 21 settembre 2018, non si applicano gli articoli 127*v* capoverso 1 lettera e, 127*w* lettera g, 127*x* capoverso 1 lettera i, 127*z*<sup>bis</sup> capoverso 2 lettera i e 127*z*<sup>quinquies</sup> capoverso 2 lettera o.
 
-[^1]: Abbreviazione introdotta dal n. I dell’O del 25 ott. 1995, in vigore dal 1° gen. 1996 (RU 1995 5164).
+[^1]: Abbreviazione introdotta dalla cifra I dell’O del 25 ott. 1995, in vigore dal 1° gen. 1996 (RU 1995 5164).
 [^2]: RS 232.14
 [^3]: RS 172.010.31
-[^4]: Nuovo testo giusta il n. I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3551).
-[^5]: Nuovo testo giusta il n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4837).
-[^6]: Nuovo testo giusta il n. I dell’O del 25 ott. 1995, in vigore dal 1° gen. 1996 (RU 1995 5164).
-[^7]: Nuova espr. giusta il n. I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3551). Di detta. mod. è tenuto conto in tutto il testo.
-[^8]: Nuovo testo giusta il n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4837).
+[^4]: Nuovo testo giusta la cifra I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3551).
+[^5]: Nuovo testo giusta la cifra I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4837).
+[^6]: Nuovo testo giusta la cifra I dell’O del 25 ott. 1995, in vigore dal 1° gen. 1996 (RU 1995 5164).
+[^7]: Nuova espr. giusta la cifra I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3551). Di detta. mod. è tenuto conto in tutto il testo.
+[^8]: Nuovo testo giusta la cifra I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4837).
 [^9]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589). Di detta mod. è tenuto conto in tutto il testo.
-[^10]: Introdotto dal n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
-[^11]: Nuovo testo giusta il n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4837).
-[^12]: Nuovo testo giusta il n. I dell’O del 3 dic. 2004, in vigore dal 1° gen. 2005 (RU 2004 5025).
-[^13]: Nuovo testo giusta il n. I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3551).
-[^14]: Nuovo testo giusta il n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4837).
-[^15]: Nuova espr. giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585). Di detta mod. è tenuto conto in tutto il presente testo.
-[^16]: Nuovo testo giusta il n. I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3551).
-[^17]: Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
-[^18]: Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
-[^19]: Introdotto dal n. I dell’O del 31 mar. 1999, in vigore dal 1° mag. 1999 (RU 1999 1443).
-[^20]: Introdotto dal n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
-[^21]: Nuovo testo giusta il n. I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3551).
-[^22]: Nuovo testo giusta il n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4837).
-[^23]: Abrogati dal n. I dell’O del 2 dic. 2016, con effetto dal 1° gen. 2017 (RU 2016 4837).
-[^24]: Abrogato dal n. I dell’O del 2 dic. 2016, con effetto dal 1° gen. 2017 (RU 2016 4837).
-[^25]: Introdotto dal n. I dell’O del 18 ott. 2006 (RU 2006 4483). Nuovo testo giusta il n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4837).
-[^26]: Nuovo testo giusta il n. I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3551).
-[^27]: Abrogato dal n. I dell’O dell’11 mag. 2011, con effetto dal 1° lug. 2011 (RU 2011 2247).
-[^28]: Nuovo testo giusta il n. I dell’O del 25 ott. 1995, in vigore dal 1° gen. 1996 (RU 1995 5164).
-[^29]: Abrogato dal n. I dell’O del 2 dic. 2016, con effetto dal 1° gen. 2017 (RU 2016 4837).
-[^30]: Nuovo testo giusta il n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4837).
-[^31]: Abrogati dal n. I dell’O del 2 dic. 2016, con effetto dal 1° gen. 2017 (RU 2016 4837).
-[^32]: Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
-[^33]: Nuovo testo giusta il n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4837).
+[^10]: Introdotto dalla cifra I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
+[^11]: Nuovo testo giusta la cifra I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4837).
+[^12]: Nuovo testo giusta la cifra I dell’O del 3 dic. 2004, in vigore dal 1° gen. 2005 (RU 2004 5025).
+[^13]: Nuovo testo giusta la cifra I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3551).
+[^14]: Nuovo testo giusta la cifra I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4837).
+[^15]: Nuova espr. giusta la cifra I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585). Di detta mod. è tenuto conto in tutto il presente testo.
+[^16]: Nuovo testo giusta la cifra I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3551).
+[^17]: Nuovo testo giusta la cifra I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
+[^18]: Nuovo testo giusta la cifra I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
+[^19]: Introdotto dalla cifra I dell’O del 31 mar. 1999, in vigore dal 1° mag. 1999 (RU 1999 1443).
+[^20]: Introdotto dalla cifra I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
+[^21]: Nuovo testo giusta la cifra I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3551).
+[^22]: Nuovo testo giusta la cifra I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4837).
+[^23]: Abrogati dalla cifra I dell’O del 2 dic. 2016, con effetto dal 1° gen. 2017 (RU 2016 4837).
+[^24]: Abrogato dalla cifra I dell’O del 2 dic. 2016, con effetto dal 1° gen. 2017 (RU 2016 4837).
+[^25]: Introdotto dalla cifra I dell’O del 18 ott. 2006 (RU 2006 4483). Nuovo testo giusta la cifra I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4837).
+[^26]: Nuovo testo giusta la cifra I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3551).
+[^27]: Abrogato dalla cifra I dell’O dell’11 mag. 2011, con effetto dal 1° lug. 2011 (RU 2011 2247).
+[^28]: Nuovo testo giusta la cifra I dell’O del 25 ott. 1995, in vigore dal 1° gen. 1996 (RU 1995 5164).
+[^29]: Abrogato dalla cifra I dell’O del 2 dic. 2016, con effetto dal 1° gen. 2017 (RU 2016 4837).
+[^30]: Nuovo testo giusta la cifra I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4837).
+[^31]: Abrogati dalla cifra I dell’O del 2 dic. 2016, con effetto dal 1° gen. 2017 (RU 2016 4837).
+[^32]: Nuovo testo giusta la cifra I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
+[^33]: Nuovo testo giusta la cifra I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4837).
 [^34]: RS 232.148
-[^35]: Abrogata dal n. I dell’O del 2 dic. 2016, con effetto dal 1° gen. 2017 (RU 2016 4837).
-[^36]: Nuovo testo giusta il n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4837).
-[^37]: Nuovo testo giusta il n. I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3551).
-[^38]: Nuova espr. giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585). Di detta mod. è tenuto conto in tutto il presente testo.
-[^39]: Nuovo testo giusta il n. I dell’O del 3 dic. 2004, in vigore dal 1° gen. 2005 (RU 2004 5025).
-[^40]: Nuovo testo giusta il n. I dell’O del 3 dic. 2004, in vigore dal 1° gen. 2005 (RU 2004 5025).
-[^41]: Nuovo testo giusta il n. I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3551).
-[^42]: Nuovo testo giusta il n. I dell’O del 3 dic. 2004, in vigore dal 1° gen. 2005 (RU 2004 5025).
-[^43]: Nuovo testo giusta il n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4837).
+[^35]: Abrogata dalla cifra I dell’O del 2 dic. 2016, con effetto dal 1° gen. 2017 (RU 2016 4837).
+[^36]: Nuovo testo giusta la cifra I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4837).
+[^37]: Nuovo testo giusta la cifra I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3551).
+[^38]: Nuova espr. giusta la cifra I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585). Di detta mod. è tenuto conto in tutto il presente testo.
+[^39]: Nuovo testo giusta la cifra I dell’O del 3 dic. 2004, in vigore dal 1° gen. 2005 (RU 2004 5025).
+[^40]: Nuovo testo giusta la cifra I dell’O del 3 dic. 2004, in vigore dal 1° gen. 2005 (RU 2004 5025).
+[^41]: Nuovo testo giusta la cifra I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3551).
+[^42]: Nuovo testo giusta la cifra I dell’O del 3 dic. 2004, in vigore dal 1° gen. 2005 (RU 2004 5025).
+[^43]: Nuovo testo giusta la cifra I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4837).
 [^44]: RS 232.148
-[^45]: Introdotto dal n. I dell’O del 25 ott. 1995, in vigore dal 1° gen. 1996 (RU 1995 5164).
-[^46]: Nuovo testo giusta il n. I dell’O del 3 dic. 2004, in vigore dal 1° gen. 2005 (RU 2004 5025).
-[^47]: Nuovo testo giusta il n. I dell’O del 3 dic. 2004, in vigore dal 1° gen. 2005 (RU 2004 5025).
-[^48]: Nuovo testo giusta il n. I dell’O del 3 dic. 2004, in vigore dal 1° gen. 2005 (RU 2004 5025).
-[^49]: Nuovo testo giusta il n. I dell’O del 3 dic. 2004, in vigore dal 1° gen. 2005 (RU 2004 5025).
-[^50]: Nuovo testo giusta il n. I dell’O del 3 dic. 2004, in vigore dal 1° gen. 2005 (RU 2004 5025).
-[^51]: Abrogata dal n. I dell’O dell’11 ago. 1999, con effetto dal 1° gen. 2000 (RU 1999 2629).
-[^52]: Nuovo testo giusta il n. I dell’O del 3 dic. 2004, in vigore dal 1° gen. 2005 (RU 2004 5025).
-[^53]: Abrogato dal n. I dell’O del 21 mag. 2008, con effetto dal 1° lug. 2008 (RU 2008 2585).
-[^54]: Nuovo testo giusta il n. I dell’O del 3 dic. 2004, in vigore dal 1° gen. 2005 (RU 2004 5025).
-[^55]: Nuovo testo giusta il n. I dell’O del 1° mag. 2013, in vigore dal 1° gen. 2014 (RU 2013 1305).
-[^56]: Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
-[^57]: Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
-[^58]: Introdotto dal n. I dell’O del 25 ott. 1995 (RU 1995 5164). Nuovo testo giusta il n. I dell’O del 3 dic. 2004, in vigore dal 1° gen. 2005 (RU 2004 5025).
-[^59]: Introdotto dal n. I dell’O del 25 ott. 1995 (RU 1995 5164). Nuovo testo giusta il n. I dell’O del 3 dic. 2004, in vigore dal 1° gen. 2005 (RU 2004 5025).
-[^60]: Nuovo testo giusta il n. I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3551).
-[^61]: Introdotto dal n. I dell’O del 25 ott. 1995 (RU 1995 5164). Nuovo testo giusta il n. I dell’O del 3 dic. 2004, in vigore dal 1° gen. 2005 (RU 2004 5025).
-[^62]: Introdotto dal n. I dell’O del 25 ott. 1995 (RU 1995 5164). Nuovo testo giusta il n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4837).
-[^63]: Nuovo testo giusta il n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4837).
-[^64]: Introdotto dal n. I dell’O del 25 ott. 1995 (RU 1995 5164). Abrogato dal n. I dell’O del 3 dic. 2004, con effetto dal 1° gen. 2005 (RU 2004 5025).
-[^65]: Nuovo testo giusta il n. I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3551).
-[^66]: Nuovo testo giusta il n. I dell’O del 3 dic. 2004, in vigore dal 1° gen. 2005 (RU 2004 5025).
-[^67]: Abrogata dal n. I dell’O dell’11 ago. 1999, con effetto dal 1° gen. 2000 (RU 1999 2629).
-[^68]: Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
-[^69]: Introdotto dal n. I dell’O del 25 ott. 1995 (RU 1995 5164). Nuovo testo giusta il n. I dell’O del 3 dic. 2004, in vigore dal 1° gen. 2005 (RU 2004 5025).
-[^70]: Introdotto dal n. I dell’O del 2 dic. 2016 (RU 2016 4837). Nuovo testo giusta il n. I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3551).
-[^71]: Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
-[^72]: Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
-[^73]: Nuovo testo giusta il n. I dell’O del 31 mar. 1999, in vigore dal 1° mag. 1999 (RU 1999 1443).
-[^74]: Introdotto dal n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4837).
-[^75]: Nuovo testo giusta il n. I dell’O del 25 ott. 1995, in vigore dal 1° gen. 1996 (RU 1995 5164).
-[^76]: Abrogata dal n. I dell’O del 3 dic. 2004, con effetto dal 1° gen. 2005 (RU 2004 5025).
-[^77]: Nuovo testo giusta il n. I dell’O dell’11 mag. 2011, in vigore dal 1° lug. 2011 (RU 2011 2247).
-[^78]: Introdotta dal n. I dell’O dell’11 mag. 2011, in vigore dal 1° lug. 2011 (RU 2011 2247).
-[^79]: Nuovo testo giusta il n. I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3551).
-[^80]: Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
-[^81]: Abrogato dal n. I dell’O del 2 dic. 2016, con effetto dal 1° gen. 2017 (RU 2016 4837).
-[^82]: Nuovo testo giusta il n. I dell’O del 31 mar. 1999, in vigore dal 1° mag. 1999 (RU 1999 1443).
+[^45]: Introdotto dalla cifra I dell’O del 25 ott. 1995, in vigore dal 1° gen. 1996 (RU 1995 5164).
+[^46]: Nuovo testo giusta la cifra I dell’O del 3 dic. 2004, in vigore dal 1° gen. 2005 (RU 2004 5025).
+[^47]: Nuovo testo giusta la cifra I dell’O del 3 dic. 2004, in vigore dal 1° gen. 2005 (RU 2004 5025).
+[^48]: Nuovo testo giusta la cifra I dell’O del 3 dic. 2004, in vigore dal 1° gen. 2005 (RU 2004 5025).
+[^49]: Nuovo testo giusta la cifra I dell’O del 3 dic. 2004, in vigore dal 1° gen. 2005 (RU 2004 5025).
+[^50]: Nuovo testo giusta la cifra I dell’O del 3 dic. 2004, in vigore dal 1° gen. 2005 (RU 2004 5025).
+[^51]: Abrogata dalla cifra I dell’O dell’11 ago. 1999, con effetto dal 1° gen. 2000 (RU 1999 2629).
+[^52]: Nuovo testo giusta la cifra I dell’O del 3 dic. 2004, in vigore dal 1° gen. 2005 (RU 2004 5025).
+[^53]: Abrogato dalla cifra I dell’O del 21 mag. 2008, con effetto dal 1° lug. 2008 (RU 2008 2585).
+[^54]: Nuovo testo giusta la cifra I dell’O del 3 dic. 2004, in vigore dal 1° gen. 2005 (RU 2004 5025).
+[^55]: Nuovo testo giusta la cifra I dell’O del 1° mag. 2013, in vigore dal 1° gen. 2014 (RU 2013 1305).
+[^56]: Nuovo testo giusta la cifra I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
+[^57]: Nuovo testo giusta la cifra I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
+[^58]: Introdotto dalla cifra I dell’O del 25 ott. 1995 (RU 1995 5164). Nuovo testo giusta la cifra I dell’O del 3 dic. 2004, in vigore dal 1° gen. 2005 (RU 2004 5025).
+[^59]: Introdotto dalla cifra I dell’O del 25 ott. 1995 (RU 1995 5164). Nuovo testo giusta la cifra I dell’O del 3 dic. 2004, in vigore dal 1° gen. 2005 (RU 2004 5025).
+[^60]: Nuovo testo giusta la cifra I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3551).
+[^61]: Introdotto dalla cifra I dell’O del 25 ott. 1995 (RU 1995 5164). Nuovo testo giusta la cifra I dell’O del 3 dic. 2004, in vigore dal 1° gen. 2005 (RU 2004 5025).
+[^62]: Introdotto dalla cifra I dell’O del 25 ott. 1995 (RU 1995 5164). Nuovo testo giusta la cifra I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4837).
+[^63]: Nuovo testo giusta la cifra I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4837).
+[^64]: Introdotto dalla cifra I dell’O del 25 ott. 1995 (RU 1995 5164). Abrogato dalla cifra I dell’O del 3 dic. 2004, con effetto dal 1° gen. 2005 (RU 2004 5025).
+[^65]: Nuovo testo giusta la cifra I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3551).
+[^66]: Nuovo testo giusta la cifra I dell’O del 3 dic. 2004, in vigore dal 1° gen. 2005 (RU 2004 5025).
+[^67]: Abrogata dalla cifra I dell’O dell’11 ago. 1999, con effetto dal 1° gen. 2000 (RU 1999 2629).
+[^68]: Nuovo testo giusta la cifra I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
+[^69]: Introdotto dalla cifra I dell’O del 25 ott. 1995 (RU 1995 5164). Nuovo testo giusta la cifra I dell’O del 3 dic. 2004, in vigore dal 1° gen. 2005 (RU 2004 5025).
+[^70]: Introdotto dalla cifra I dell’O del 2 dic. 2016 (RU 2016 4837). Nuovo testo giusta la cifra I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3551).
+[^71]: Nuovo testo giusta la cifra I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
+[^72]: Nuovo testo giusta la cifra I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
+[^73]: Nuovo testo giusta la cifra I dell’O del 31 mar. 1999, in vigore dal 1° mag. 1999 (RU 1999 1443).
+[^74]: Introdotto dalla cifra I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4837).
+[^75]: Nuovo testo giusta la cifra I dell’O del 25 ott. 1995, in vigore dal 1° gen. 1996 (RU 1995 5164).
+[^76]: Abrogata dalla cifra I dell’O del 3 dic. 2004, con effetto dal 1° gen. 2005 (RU 2004 5025).
+[^77]: Nuovo testo giusta la cifra I dell’O dell’11 mag. 2011, in vigore dal 1° lug. 2011 (RU 2011 2247).
+[^78]: Introdotta dalla cifra I dell’O dell’11 mag. 2011, in vigore dal 1° lug. 2011 (RU 2011 2247).
+[^79]: Nuovo testo giusta la cifra I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3551).
+[^80]: Nuovo testo giusta la cifra I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
+[^81]: Abrogato dalla cifra I dell’O del 2 dic. 2016, con effetto dal 1° gen. 2017 (RU 2016 4837).
+[^82]: Nuovo testo giusta la cifra I dell’O del 31 mar. 1999, in vigore dal 1° mag. 1999 (RU 1999 1443).
 [^83]: RS 941.202
-[^84]: Nuovo testo giusta il n. II dell’O del 7 dic. 2012, in vigore dal 1° gen. 2013 (RU 2012 7193).
-[^85]: Introdotto dal n. I dell’O del 3 dic. 2004, in vigore dal 1° gen. 2005 (RU 2004 5025).
-[^86]: Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
-[^87]: Abrogato dal n. I dell’O del 12 ago. 1986, con effetto dal 1° gen. 1987 (RU 1986 1448).
-[^88]: Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
-[^89]: Abrogati dal n. I dell’O del 12 ago. 1986, con effetto dal 1° gen. 1987 (RU 1986 1448).
-[^90]: Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
+[^84]: Nuovo testo giusta la cifra II dell’O del 7 dic. 2012, in vigore dal 1° gen. 2013 (RU 2012 7193).
+[^85]: Introdotto dalla cifra I dell’O del 3 dic. 2004, in vigore dal 1° gen. 2005 (RU 2004 5025).
+[^86]: Nuovo testo giusta la cifra I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
+[^87]: Abrogato dalla cifra I dell’O del 12 ago. 1986, con effetto dal 1° gen. 1987 (RU 1986 1448).
+[^88]: Nuovo testo giusta la cifra I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
+[^89]: Abrogati dalla cifra I dell’O del 12 ago. 1986, con effetto dal 1° gen. 1987 (RU 1986 1448).
+[^90]: Nuovo testo giusta la cifra I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
 [^91]: RS 0.232.141.1
 [^92]: RU 1978 74
-[^93]: Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
-[^94]: Nuovo testo giusta il n. I dell’O del 31 mar. 1999, in vigore dal 1° mag. 1999 (RU 1999 1443).
-[^95]: Nuovo testo giusta il n. I dell’O del 12 ago. 1986, in vigore dal 1° gen. 1987 (RU 1986 1448).
-[^96]: Nuovo testo giusta il n. I dell’O del 12 ago. 1986, in vigore dal 1° gen. 1987 (RU 1986 1448).
-[^97]: Nuovo testo giusta il n. I dell’O del 12 ago. 1986, in vigore dal 1° gen. 1987 (RU 1986 1448).
-[^98]: Nuovo testo giusta il n. I dell’O del 12 ago. 1986, in vigore dal 1° gen. 1987 (RU 1986 1448).
-[^99]: Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
-[^100]: Abrogata dal n. I dell’O del 21 mag. 2008, con effetto dal 1° lug. 2008 (RU 2008 2585).
-[^101]: Nuovo testo giusta il n. I dell’O del 12 ago. 1986, in vigore dal 1° gen. 1987 (RU 1986 1448).
-[^102]: Introdotto dal n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
-[^103]: Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
-[^104]: Nuovo testo giusta il n. I dell’O del 12 ago. 1986, in vigore dal 1° gen. 1987 (RU 1986 1448).
-[^105]: Nuovo testo giusta il n. I dell’O del 12 ago. 1986, in vigore dal 1° gen. 1987 (RU 1986 1448).
-[^106]: Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
-[^107]: Nuovo testo giusta il n. I dell’O del 31 mar. 1999, in vigore dal 1° mag. 1999 (RU 1999 1443).
-[^108]: Nuovo testo giusta il n. I dell’O del 3 dic. 2004, in vigore dal 1° gen. 2005 (RU 2004 5025).
-[^109]: Abrogato dal n. I dell’O del 12 ago. 1986, con effetto dal 1° gen. 1987 (RU 1986 1448).
-[^110]: Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
-[^111]: Nuovo testo giusta il n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4837).
-[^112]: Nuovo testo giusta il n. I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3551).
-[^113]: Abrogato dal n. I dell’O del 12 ago. 1986, con effetto dal 1° gen. 1987 (RU 1986 1448).
-[^114]: Nuovo testo giusta il n. I dell’O del 18 ott. 2006, in vigore dal 1° gen. 2007 (RU 2006 4483).
-[^115]: Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
-[^116]: Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
-[^117]: Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
-[^118]: Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
-[^119]: Introdotto dal n. I dell’O del 12 ago. 1986, in vigore dal 1° gen. 1987 (RU 1986 1448).
-[^120]: Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
-[^121]: Introdotto dal n. I dell’O del 17 mag. 1995 (RU 1995 3660). Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
-[^122]: Abrogato dal n. I dell’O del 2 dic. 2016, con effetto dal 1° gen. 2017 (RU 2016 4837).
-[^123]: Nuovo testo giusta il n. I dell’O del 17 mag. 1995, in vigore dal 1° set. 1995 (RU 1995 3660).
-[^124]: Introdotto dal n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
-[^125]: Introdotto dal n. I dell’O del 17 mag. 1995, in vigore dal 1° set. 1995 (RU 1995 3660).
-[^126]: RS 0.232.01, 0.232.02, 0.232.03, 0.232.04
-[^127]: Introdotto dal n. I dell’O del 17 mag. 1995, in vigore dal 1° set. 1995 (RU 1995 3660).
-[^128]: Nuovo testo giusta il n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4837).
-[^129]: Introdotto dal n. I dell’O del 17 mag. 1995, in vigore dal 1° set. 1995 (RU 1995 3660).
-[^130]: Introdotto dal n. I dell’O del 25 ott. 1995 (RU 1995 5164). Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
-[^131]: Introdotto dal n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
+[^93]: Nuovo testo giusta la cifra I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
+[^94]: Nuovo testo giusta la cifra I dell’O del 31 mar. 1999, in vigore dal 1° mag. 1999 (RU 1999 1443).
+[^95]: Nuovo testo giusta la cifra I dell’O del 12 ago. 1986, in vigore dal 1° gen. 1987 (RU 1986 1448).
+[^96]: Nuovo testo giusta la cifra I dell’O del 12 ago. 1986, in vigore dal 1° gen. 1987 (RU 1986 1448).
+[^97]: Nuovo testo giusta la cifra I dell’O del 12 ago. 1986, in vigore dal 1° gen. 1987 (RU 1986 1448).
+[^98]: Nuovo testo giusta la cifra I dell’O del 12 ago. 1986, in vigore dal 1° gen. 1987 (RU 1986 1448).
+[^99]: Nuovo testo giusta la cifra I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
+[^100]: Abrogata dalla cifra I dell’O del 21 mag. 2008, con effetto dal 1° lug. 2008 (RU 2008 2585).
+[^101]: Nuovo testo giusta la cifra I dell’O del 12 ago. 1986, in vigore dal 1° gen. 1987 (RU 1986 1448).
+[^102]: Introdotto dalla cifra I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
+[^103]: Nuovo testo giusta la cifra I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
+[^104]: Nuovo testo giusta la cifra I dell’O del 12 ago. 1986, in vigore dal 1° gen. 1987 (RU 1986 1448).
+[^105]: Nuovo testo giusta la cifra I dell’O del 12 ago. 1986, in vigore dal 1° gen. 1987 (RU 1986 1448).
+[^106]: Nuovo testo giusta la cifra I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
+[^107]: Nuovo testo giusta la cifra I dell’O del 31 mar. 1999, in vigore dal 1° mag. 1999 (RU 1999 1443).
+[^108]: Nuovo testo giusta la cifra I dell’O del 3 dic. 2004, in vigore dal 1° gen. 2005 (RU 2004 5025).
+[^109]: Abrogato dalla cifra I dell’O del 12 ago. 1986, con effetto dal 1° gen. 1987 (RU 1986 1448).
+[^110]: Nuovo testo giusta la cifra I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
+[^111]: Nuovo testo giusta la cifra I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4837).
+[^112]: Nuovo testo giusta la cifra I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3551).
+[^113]: Abrogato dalla cifra I dell’O del 12 ago. 1986, con effetto dal 1° gen. 1987 (RU 1986 1448).
+[^114]: Nuovo testo giusta la cifra I dell’O del 18 ott. 2006, in vigore dal 1° gen. 2007 (RU 2006 4483).
+[^115]: Nuovo testo giusta la cifra I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
+[^116]: Nuovo testo giusta la cifra I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
+[^117]: Nuovo testo giusta la cifra I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
+[^118]: Nuovo testo giusta la cifra I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
+[^119]: Introdotto dalla cifra I dell’O del 12 ago. 1986, in vigore dal 1° gen. 1987 (RU 1986 1448).
+[^120]: Nuovo testo giusta la cifra I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
+[^121]: Introdotto dalla cifra I dell’O del 17 mag. 1995 (RU 1995 3660). Nuovo testo giusta la cifra I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
+[^122]: Abrogato dalla cifra I dell’O del 2 dic. 2016, con effetto dal 1° gen. 2017 (RU 2016 4837).
+[^123]: Nuovo testo giusta la cifra I dell’O del 17 mag. 1995, in vigore dal 1° set. 1995 (RU 1995 3660).
+[^124]: Introdotto dalla cifra I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
+[^125]: Introdotto dalla cifra I dell’O del 17 mag. 1995, in vigore dal 1° set. 1995 (RU 1995 3660).
+[^126]: RS 0.232.01, 0.232.02, 0.232.03,0.232.04
+[^127]: Introdotto dalla cifra I dell’O del 17 mag. 1995, in vigore dal 1° set. 1995 (RU 1995 3660).
+[^128]: Nuovo testo giusta la cifra I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4837).
+[^129]: Introdotto dalla cifra I dell’O del 17 mag. 1995, in vigore dal 1° set. 1995 (RU 1995 3660).
+[^130]: Introdotto dalla cifra I dell’O del 25 ott. 1995 (RU 1995 5164). Nuovo testo giusta la cifra I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
+[^131]: Introdotto dalla cifra I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
 [^132]: RS 0.451.43
 [^133]: RS 0.910.6
-[^134]: Introdotto dal n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
+[^134]: Introdotto dalla cifra I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
 [^135]: RS 0.232.145.1
-[^136]: Nuova espr. giusta il n. I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3551). Di detta mod. é tenuto conto nelle disp. menzionate nella RU.
-[^137]: Nuovo testo giusta il n. I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3551).
-[^138]: Nuovo testo giusta il n. I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3551).
+[^136]: Nuova espr. giusta la cifra I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3551). Di detta mod. é tenuto conto nelle disp. menzionate nella RU.
+[^137]: Nuovo testo giusta la cifra I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3551).
+[^138]: Nuovo testo giusta la cifra I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3551).
 [^139]: RS 0.232.145.1
 [^140]: RS 0.232.145.1
 [^141]: RS 0.232.145.11
-[^142]: Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
-[^143]: Nuovo testo giusta il n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4837).
-[^144]: Nuovo testo giusta il n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4837).
-[^145]: Nuovo testo giusta il n. I dell’O dell’11 mag. 2011, in vigore dal 1° lug. 2011 (RU 2011 2247).
-[^146]: Nuovo testo giusta il n. I dell’O dell’11 mag. 2011, in vigore dal 1° lug. 2011 (RU 2011 2247).
-[^147]: Nuovo testo giusta il n. I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3551).
-[^148]: Abrogato dal n. I dell’O del 2 dic. 2016, con effetto dal 1° gen. 2017 (RU 2016 4837).
-[^149]: Nuovo testo giusta il n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4837).
-[^150]: Nuovo testo giusta il n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4837).
-[^151]: Nuovo testo giusta il n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4837).
-[^152]: Abrogata dal n. I dell’O del 21 set. 2018, con effetto dal 1° gen. 2019 (RU 2018 3551).
-[^153]: Nuovo testo giusta il n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4837).
-[^154]: Nuovo testo giusta il n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4837).
-[^155]: Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
-[^156]: Nuovo testo giusta il n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4837).
-[^157]: Nuovo testo giusta il n. I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3551).
+[^142]: Nuovo testo giusta la cifra I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
+[^143]: Nuovo testo giusta la cifra I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4837).
+[^144]: Nuovo testo giusta la cifra I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4837).
+[^145]: Nuovo testo giusta la cifra I dell’O dell’11 mag. 2011, in vigore dal 1° lug. 2011 (RU 2011 2247).
+[^146]: Nuovo testo giusta la cifra I dell’O dell’11 mag. 2011, in vigore dal 1° lug. 2011 (RU 2011 2247).
+[^147]: Nuovo testo giusta la cifra I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3551).
+[^148]: Abrogato dalla cifra I dell’O del 2 dic. 2016, con effetto dal 1° gen. 2017 (RU 2016 4837).
+[^149]: Nuovo testo giusta la cifra I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4837).
+[^150]: Nuovo testo giusta la cifra I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4837).
+[^151]: Nuovo testo giusta la cifra I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4837).
+[^152]: Abrogata dalla cifra I dell’O del 21 set. 2018, con effetto dal 1° gen. 2019 (RU 2018 3551).
+[^153]: Nuovo testo giusta la cifra I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4837).
+[^154]: Nuovo testo giusta la cifra I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4837).
+[^155]: Nuovo testo giusta la cifra I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
+[^156]: Nuovo testo giusta la cifra I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4837).
+[^157]: Nuovo testo giusta la cifra I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3551).
 [^158]: RS 0.232.141.1
 [^159]: RS 0.232.143.1
-[^160]: Nuovo testo giusta il n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4837).
-[^161]: Introdotto dal n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4837).
-[^162]: Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
-[^163]: Nuovo testo giusta il n. I dell’O dell’11 mag. 2011, in vigore dal 1° lug. 2011 (RU 2011 2247).
-[^164]: Nuovo testo giusta il n. I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3551).
-[^165]: Nuovo testo giusta il n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4837).
-[^166]: Introdotta dal n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4837).
-[^167]: Originariamente prima dell’art. 62.
+[^160]: Nuovo testo giusta la cifra I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4837).
+[^161]: Introdotto dalla cifra I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4837).
+[^162]: Nuovo testo giusta la cifra I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
+[^163]: Nuovo testo giusta la cifra I dell’O dell’11 mag. 2011, in vigore dal 1° lug. 2011 (RU 2011 2247).
+[^164]: Nuovo testo giusta la cifra I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3551).
+[^165]: Nuovo testo giusta la cifra I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4837).
+[^166]: Introdotta dalla cifra I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4837).
+[^167]: Abrogato dalla cifra I dell’O del 21 mag. 2008, con effetto dal 1° giu. 2008 (RU 2008 2585).
 [^168]: Originariamente prima dell’art. 62.
-[^169]: Introdotto dalla cifra I dell’O del 25 ott. 1995 (RU 1995 5164). Nuovo testo giusta la cifra I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
-[^170]: Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
-[^171]: RS 0.232.142.21
-[^172]: Introdotto dal n. I dell’O del 17 mag. 1995 (RU 1995 3660). Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
-[^173]: Nuovo testo giusta il n. I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3551).
-[^174]: Nuovo testo giusta il n. I dell’O del 12 ago. 1986, in vigore dal l° gen. 1987 (RU 1986 1448).
-[^175]: Nuovo testo giusta il n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4837).
-[^176]: Nuovo testo giusta il n. I dell’O del 3 dic. 2004, in vigore dal 1° gen. 2005 (RU 2004 5025).
-[^177]: Introdotto dal n. I dell’O del 2 dic. 2016 (RU 2016 4837). Nuovo testo giusta il n. I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3551).
-[^178]: Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
-[^179]: Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
-[^180]: RS 0.232.143.1
-[^181]: Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
-[^182]: Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
-[^183]: Abrogato dal n. I dell’O del 21 mag. 2008, con effetto dal 1° lug. 2008 (RU 2008 2585).
-[^184]: Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
-[^185]: Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
-[^186]: Abrogato dal n. I dell’O del 21 mag. 2008, con effetto dal 1° lug. 2008 (RU 2008 2585).
-[^187]: Abrogato dal n. I dell’O dell’11 ago. 1999, con effetto dal 1° gen. 2000 (RU 1999 2629).
-[^188]: Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
-[^189]: Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
-[^190]: Nuovo testo giusta il n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4837).
-[^191]: Nuovo testo giusta il n. I dell’O dell’11 mag. 2011, in vigore dal 1° lug. 2011 (RU 2011 2247).
-[^192]: Nuovo testo giusta il n. I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3551).
-[^193]: Nuovo testo giusta il n. I dell’O dell’11 mag. 2011, in vigore dal 1° lug. 2011 (RU 2011 2247).
-[^194]: Nuovo testo giusta il n. I dell’O dell’11 mag. 2011, in vigore dal 1° lug. 2011 (RU 2011 2247).
-[^195]: Nuovo testo giusta il n. I dell’O dell’11 mag. 2011, in vigore dal 1° lug. 2011 (RU 2011 2247).
-[^196]: Abrogato dal n. I dell’O dell’11 mag. 2011, con effetto dal 1° lug. 2011 (RU 2011 2247).
-[^197]: Abrogato dal n. I dell’O del 2 dic. 2016, con effetto dal 1° gen. 2017 (RU 2016 4837).
-[^198]: Nuovo testo giusta il n. I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3551).
-[^199]: RS 172.021
-[^200]: Originario tit. quinto. Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
-[^201]: Introdotto dal n. I dell’O del 31 mar. 1999 (RU 1999 1443). Abrogato dal n. I dell’O del 3 dic. 2004, con effetto dal 1° gen. 2005 (RU 2004 5025).
-[^202]: Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
-[^203]: Nuovo testo giusta il n. I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3551).
-[^204]: Introdotto dal n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4837).
-[^205]: Nuovo testo giusta il n. I dell’O del 18 ott. 2006, in vigore dal 1° gen. 2007 (RU 2006 4483).
-[^206]: Abrogato dal n. I dell’O del 2 dic. 2016, con effetto dal 1° gen. 2017 (RU 2016 4837).
-[^207]: Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
-[^208]: Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
-[^209]: Nuovo testo giusta il n. I dell’O del 18 ott. 2006, in vigore dal 1° gen. 2007 (RU 2006 4483).
-[^210]: Abrogato dal n. I dell’O del 2 dic. 2016, con effetto dal 1° gen. 2017 (RU 2016 4837).
-[^211]: Abrogato dal n. I dell’O del 21 mag. 2008, con effetto dal 1° lug. 2008 (RU 2008 2585).
-[^212]: Nuovo testo giusta il n. I dell’O del 3 dic. 2004, in vigore dal 1° gen. 2005 (RU 2004 5025).
-[^213]: Nuovo testo giusta il n. I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3551).
-[^214]: Introdotto dal n. I dell’O del 31 mar. 1999 (RU 1999 1443). Abrogato dal n. I dell’O del 3 dic. 2004, con effetto dal 1° gen. 2005 (RU 2004 5025).
-[^215]: Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
-[^216]: Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
-[^217]: Abrogata dal n. I dell’O del 21 mag. 2008, con effetto dal 1° lug. 2008 (RU 2008 2585).
-[^218]: Nuovo testo giusta il n. I dell’O dell’11 mag. 2011, in vigore dal 1° lug. 2011 (RU 2011 2247).
-[^219]: Introdotta dal n. I dell’O del 21 mag. 2008 (RU 2008 2585). Nuovo testo giusta il n. I dell’O dell’11 mag. 2011, in vigore dal 1° lug. 2011 (RU 2011 2247).
-[^220]: Introdotta dal n. I dell’O del 21 mag. 2008 (RU 2008 2585). Nuovo testo giusta il n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4837).
-[^221]: Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
-[^222]: Nuovo testo giusta il n. I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3551).
-[^223]: Nuovo testo giusta il n. I dell’O del 18 ott. 2006, in vigore dal 1° gen. 2007 (RU 2006 4483).
-[^224]: Nuovo testo giusta il n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4837).
-[^225]: Abrogato dal n. I dell’O del 2 dic. 2016, con effetto dal 1° gen. 2017 (RU 2016 4837).
-[^226]: Nuovo testo giusta il n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4837).
-[^227]: Nuovo testo giusta il n. I dell’O del 3 dic. 2004, in vigore dal 1° gen. 2005 (RU 2004 5025).
-[^228]: Abrogato dal n. I dell’O del 21 mag. 2008, con effetto dal 1° lug. 2008 (RU 2008 2585).
-[^229]: Introdotto dal n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
-[^230]: Abrogato dal n. I dell’O del 21 mag. 2008, con effetto dal 1° lug. 2008 (RU 2008 2585).
-[^231]: Nuovo testo giusta il n. I dell’O del 25 ott. 1995, in vigore dal 1° gen. 1996 (RU 1995 5164).
-[^232]: Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
-[^233]: Nuovo testo giusta il n. I dell’O dell’11 mag. 2011, in vigore dal 1° lug. 2011 (RU 2011 2247).
-[^234]: Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
-[^235]: Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
-[^236]: Abrogata dal n. I dell’O del 21 mag. 2008, con effetto dal 1° lug. 2008 (RU 2008 2585).
-[^237]: Introdotto dal n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4837).
-[^238]: Nuovo testo giusta il n. I dell’O del 25 ott. 1995, in vigore dal 1° gen. 1996 (RU 1995 5164).
-[^239]: Introdotto dal n. I dell’O del 25 ott. 1995 (RU 1995 5164). Abrogato dal n. I dell’O del 21 mag. 2008, con effetto dal 1° lug. 2008 (RU 2008 2585).
-[^240]: Nuovo testo giusta il n. I dell’O del 25 ott. 1995, in vigore dal 1° gen. 1996 (RU 1995 5164).
-[^241]: Abrogati dal n. I dell’O del 18 ott. 2006, con effetto dal 1° gen. 2007 (RU 2006 4483).
-[^242]: Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
-[^243]: Abrogato dal n. I dell’O del 18 ott. 2006, con effetto dal 1° gen. 2007 (RU 2006 4483).
-[^244]: Introdotto dal n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4837).
-[^245]: Originario tit. sesto.
-[^246]: Nuovo testo giusta il n. I dell’O del 3 dic. 2004, in vigore dal 1° gen. 2005 (RU 2004 5025).
-[^247]: Nuovo testo giusta il n. I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3551).
-[^248]: Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
-[^249]: Originario tit. avanti art. 111. Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
-[^250]: Introdotto dall’art. 19 dell’O del 25 giu. 2008 sulla protezione delle varietà, in vigore dal 1° set. 2008 (RU 2008 3595).
-[^251]: Nuovo testo giusta l’art. 19 dell’O del 25 giu. 2008 sulla protezione delle varietà, in vigore dal 1° set. 2008 (RU 2008 3595).
-[^252]: RS 232.161
-[^253]: Originario tit. quinto. Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
-[^254]: Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
-[^255]: Introdotto dal n. I 5 dell’O del 6 giu. 2014 sui termini ordinatori nell’ambito di competenza dell’Amministrazione federale delle dogane, in vigore dal 1° set. 2014 (RU 2014 2051).
-[^256]: Nuovo testo giusta il n. I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3551).
-[^257]: Nuovo testo giusta il n. I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3551).
-[^258]: RS 631.035
-[^259]: Abrogato dal n. I dell’O del 25 ott. 1995, con effetto dal 1° gen. 1996 (RU 1995 5164).
-[^260]: RS 0.232.142.2
-[^261]: Nuovo testo giusta il n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4837).
-[^262]: Abrogato dal n. I dell’O del 14 mar. 2008, con effetto dal 1° mag. 2008 (RU 2008 1659).
-[^263]: Nuovo testo giusta il n. I dell’O del 17 ott. 2007, in vigore dal 13 dic. 2007 (RU 2007 6085).
-[^264]: Nuovo testo giusta il n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4837).
-[^265]: Introdotto dal n. I dell’O del 17 mag. 1995, in vigore dal 1° set. 1995 (RU 1995 3660).
-[^266]: Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
-[^267]: Nuovo testo giusta il n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4837).
-[^268]: Nuovo testo giusta il n. I dell’O dell’11 mag. 2011, in vigore dal 1° lug. 2011 (RU 2011 2247).
-[^269]: Introdotto dal n. I dell’O del 25 ott. 1995 (RU 1995 5164). Nuovo testo giusta il n. I dell’O del 1° mag. 2013, in vigore dal 1° gen. 2014 (RU 2013 1305).
-[^270]: Nuovo testo giusta il n. I dell’O del 17 mag. 1995, in vigore dal 1° set. 1995 (RU 1995 3660).
-[^271]: Nuovo testo giusta il n. I dell’O del 31 mar. 1999, in vigore dal 1° mag. 1999 (RU 1999 1443).
-[^272]: Nuovo testo giusta il n. I dell’O del 3 dic. 2004, in vigore dal 1° gen. 2005 (RU 2004 5025).
-[^273]: Nuovo testo giusta il n. I dell’O del 3 dic. 2004, in vigore dal 1° gen. 2005 (RU 2004 5025).
-[^274]: Nuovo testo del per. giusta l’all. n. 2 dell’O dell’8 mar. 2002, in vigore dal 1° lug. 2002 (RU 2002 1122).
-[^275]: Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
-[^276]: RS 0.232.141.11
-[^277]: Introdotto dal n. I dell’O del 2 dic. 1991 (RU 1991 2565). Abrogato dal n. I dell’O del 21 mag. 2008, con effetto dal 1° lug. 2008 (RU 2008 2585).
-[^278]: Introdotto dal n. I dell’O del 18 ott. 2006, in vigore dal 1° gen. 2007 (RU 2006 4483).
-[^279]: RS 0.232.141.11
-[^280]: Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
-[^281]: Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
-[^282]: Nuovo testo giusta il n. I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3551).
-[^283]: Nuovo testo giusta il n. I dell’O del 18 ott. 2006, in vigore dal 1° gen. 2007 (RU 2006 4483).
-[^284]: RS 0.232.141.11
-[^285]: Introdotto dal n. I dell’O del 17 mag. 1995, in vigore dal 1° set. 1995 (RU 1995 3660).
-[^286]: Nuovo testo giusta il n. I dell’O del 31 mar. 1999, in vigore dal 1° mag. 1999 (RU 1999 1443).
-[^287]: Nuovo testo giusta il n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4837).
-[^288]: Nuovo testo giusta il n. I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3551).
-[^289]: Introdotto dal n. I dell’O del 18 ott. 2006, in vigore dal 1° gen. 2007 (RU 2006 4483).
-[^290]: RS 0.232.141.11
-[^291]: RS 0.232.141.1
-[^292]: Nuovo testo giusta il n. I dell’O del 31 mar. 1999, in vigore dal 1° mag. 1999 (RU 1999 1443).
-[^293]: Nuovo testo giusta il n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4837).
-[^294]: Introdotto dal n. I dell’O del 17 mag. 1995 (RU 1995 3660). Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
-[^295]: Introdotto dal n. I dell’O del 17 mag. 1995 (RU 1995 3660). Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
-[^296]: Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
-[^297]: Introdotto dal n. I dell’O del 17 mag. 1995, in vigore dal 1° set. 1995 (RU 1995 3660).
-[^298]: Nuovo testo giusta il n. I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3551).
-[^299]: Nuovo testo giusta il n. I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3551).
-[^300]: Nuovo testo giusta il n. I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3551).
-[^301]: Nuovo testo giusta il n. I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3551).
-[^302]: Vedi anche le disp. trans. della mod. del 21 set. 2018 alla fine del testo.
-[^303]: Nuovo testo giusta il n. I dell’O dell’11 mag. 2011, in vigore dal 1° lug. 2011 (RU 2011 2247).
-[^304]: Nuovo testo giusta il n. I dell’O dell’11 mag. 2011, in vigore dal 1° lug. 2011 (RU 2011 2247).
-[^305]: Nuovo testo giusta il n. I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3551).
-[^306]: Nuovo testo giusta il n. I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3551).
-[^307]: Abrogata dal n. I dell’O del 3 dic. 2004, con effetto dal 1° gen. 2005 (RU 2004 5025).
-[^308]: Vedi anche le disp. trans. della mod. del 21 set. 2018 alla fine del testo.
-[^309]: Introdotto dal n. I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3551).
-[^310]: Nuovo testo giusta il n. I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3551).
+[^169]: Originariamente prima dell’art. 62.
+[^170]: Introdotto dalla cifra I dell’O del 25 ott. 1995 (RU 1995 5164). Nuovo testo giusta la cifra I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
+[^171]: Nuovo testo giusta la cifra I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
+[^172]: RS 0.232.142.21
+[^173]: Introdotto dalla cifra I dell’O del 17 mag. 1995 (RU 1995 3660). Nuovo testo giusta la cifra I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
+[^174]: Nuovo testo giusta la cifra I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3551).
+[^175]: Nuovo testo giusta la cifra I dell’O del 12 ago. 1986, in vigore dal l° gen. 1987 (RU 1986 1448).
+[^176]: Nuovo testo giusta la cifra I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4837).
+[^177]: Nuovo testo giusta la cifra I dell’O del 3 dic. 2004, in vigore dal 1° gen. 2005 (RU 2004 5025).
+[^178]: Introdotto dalla cifra I dell’O del 2 dic. 2016 (RU 2016 4837). Nuovo testo giusta la cifra I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3551).
+[^179]: Nuovo testo giusta la cifra I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
+[^180]: Nuovo testo giusta la cifra I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
+[^181]: RS 0.232.143.1
+[^182]: Nuovo testo giusta la cifra I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
+[^183]: Nuovo testo giusta la cifra I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
+[^184]: Abrogato dalla cifra I dell’O del 21 mag. 2008, con effetto dal 1° lug. 2008 (RU 2008 2585).
+[^185]: Nuovo testo giusta la cifra I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
+[^186]: Nuovo testo giusta la cifra I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
+[^187]: Abrogato dalla cifra I dell’O del 21 mag. 2008, con effetto dal 1° lug. 2008 (RU 2008 2585).
+[^188]: Abrogato dalla cifra I dell’O dell’11 ago. 1999, con effetto dal 1° gen. 2000 (RU 1999 2629).
+[^189]: Nuovo testo giusta la cifra I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
+[^190]: Nuovo testo giusta la cifra I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
+[^191]: Nuovo testo giusta la cifra I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4837).
+[^192]: Nuovo testo giusta la cifra I dell’O dell’11 mag. 2011, in vigore dal 1° lug. 2011 (RU 2011 2247).
+[^193]: Nuovo testo giusta la cifra I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3551).
+[^194]: Nuovo testo giusta la cifra I dell’O dell’11 mag. 2011, in vigore dal 1° lug. 2011 (RU 2011 2247).
+[^195]: Nuovo testo giusta la cifra I dell’O dell’11 mag. 2011, in vigore dal 1° lug. 2011 (RU 2011 2247).
+[^196]: Nuovo testo giusta la cifra I dell’O dell’11 mag. 2011, in vigore dal 1° lug. 2011 (RU 2011 2247).
+[^197]: Abrogato dalla cifra I dell’O dell’11 mag. 2011, con effetto dal 1° lug. 2011 (RU 2011 2247).
+[^198]: Abrogato dalla cifra I dell’O del 2 dic. 2016, con effetto dal 1° gen. 2017 (RU 2016 4837).
+[^199]: Nuovo testo giusta la cifra I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3551).
+[^200]: RS 172.021
+[^201]: Originario tit. quinto. Nuovo testo giusta la cifra I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
+[^202]: Introdotto dalla cifra I dell’O del 31 mar. 1999 (RU 1999 1443). Abrogato dalla cifra I dell’O del 3 dic. 2004, con effetto dal 1° gen. 2005 (RU 2004 5025).
+[^203]: Nuovo testo giusta la cifra I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
+[^204]: Nuovo testo giusta la cifra I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3551).
+[^205]: Introdotto dalla cifra I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4837).
+[^206]: Nuovo testo giusta la cifra I dell’O del 18 ott. 2006, in vigore dal 1° gen. 2007 (RU 2006 4483).
+[^207]: Abrogato dalla cifra I dell’O del 2 dic. 2016, con effetto dal 1° gen. 2017 (RU 2016 4837).
+[^208]: Nuovo testo giusta la cifra I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
+[^209]: Nuovo testo giusta la cifra I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
+[^210]: Nuovo testo giusta la cifra I dell’O del 18 ott. 2006, in vigore dal 1° gen. 2007 (RU 2006 4483).
+[^211]: Abrogato dalla cifra I dell’O del 2 dic. 2016, con effetto dal 1° gen. 2017 (RU 2016 4837).
+[^212]: Abrogato dalla cifra I dell’O del 21 mag. 2008, con effetto dal 1° lug. 2008 (RU 2008 2585).
+[^213]: Nuovo testo giusta la cifra I dell’O del 3 dic. 2004, in vigore dal 1° gen. 2005 (RU 2004 5025).
+[^214]: Nuovo testo giusta la cifra I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3551).
+[^215]: Introdotto dalla cifra I dell’O del 31 mar. 1999 (RU 1999 1443). Abrogato dalla cifra I dell’O del 3 dic. 2004, con effetto dal 1° gen. 2005 (RU 2004 5025).
+[^216]: Nuovo testo giusta la cifra I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
+[^217]: Nuovo testo giusta la cifra I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
+[^218]: Abrogata dalla cifra I dell’O del 21 mag. 2008, con effetto dal 1° lug. 2008 (RU 2008 2585).
+[^219]: Nuovo testo giusta la cifra I dell’O dell’11 mag. 2011, in vigore dal 1° lug. 2011 (RU 2011 2247).
+[^220]: Nuovo testo giusta la cifra I dell’O dell’11 mag. 2011, in vigore dal 1° lug. 2011 (RU 2011 2247).
+[^221]: Introdotta dalla cifra I dell’O del 21 mag. 2008 (RU 2008 2585). Nuovo testo giusta la cifra I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4837).
+[^222]: Nuovo testo giusta la cifra I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
+[^223]: Nuovo testo giusta la cifra I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3551).
+[^224]: Nuovo testo giusta la cifra I dell’O del 18 ott. 2006, in vigore dal 1° gen. 2007 (RU 2006 4483).
+[^225]: Nuovo testo giusta la cifra I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4837).
+[^226]: Abrogato dalla cifra I dell’O del 2 dic. 2016, con effetto dal 1° gen. 2017 (RU 2016 4837).
+[^227]: Nuovo testo giusta la cifra I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4837).
+[^228]: Nuovo testo giusta la cifra I dell’O del 3 dic. 2004, in vigore dal 1° gen. 2005 (RU 2004 5025).
+[^229]: Abrogato dalla cifra I dell’O del 21 mag. 2008, con effetto dal 1° lug. 2008 (RU 2008 2585).
+[^230]: Introdotto dalla cifra I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
+[^231]: Abrogato dalla cifra I dell’O del 21 mag. 2008, con effetto dal 1° lug. 2008 (RU 2008 2585).
+[^232]: Nuovo testo giusta la cifra I dell’O del 25 ott. 1995, in vigore dal 1° gen. 1996 (RU 1995 5164).
+[^233]: Nuovo testo giusta la cifra I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
+[^234]: Nuovo testo giusta la cifra I dell’O dell’11 mag. 2011, in vigore dal 1° lug. 2011 (RU 2011 2247).
+[^235]: Nuovo testo giusta la cifra I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
+[^236]: Nuovo testo giusta la cifra I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
+[^237]: Abrogata dalla cifra I dell’O del 21 mag. 2008, con effetto dal 1° lug. 2008 (RU 2008 2585).
+[^238]: Introdotto dalla cifra I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4837).
+[^239]: Nuovo testo giusta la cifra I dell’O del 25 ott. 1995, in vigore dal 1° gen. 1996 (RU 1995 5164).
+[^240]: Introdotto dalla cifra I dell’O del 25 ott. 1995 (RU 1995 5164). Abrogato dalla cifra I dell’O del 21 mag. 2008, con effetto dal 1° lug. 2008 (RU 2008 2585).
+[^241]: Nuovo testo giusta la cifra I dell’O del 25 ott. 1995, in vigore dal 1° gen. 1996 (RU 1995 5164).
+[^242]: Abrogati dalla cifra I dell’O del 18 ott. 2006, con effetto dal 1° gen. 2007 (RU 2006 4483).
+[^243]: Nuovo testo giusta la cifra I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
+[^244]: Abrogato dalla cifra I dell’O del 18 ott. 2006, con effetto dal 1° gen. 2007 (RU 2006 4483).
+[^245]: Introdotto dalla cifra I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4837).
+[^246]: Originario tit. sesto.
+[^247]: Nuovo testo giusta la cifra I dell’O del 3 dic. 2004, in vigore dal 1° gen. 2005 (RU 2004 5025).
+[^248]: Nuovo testo giusta la cifra I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3551).
+[^249]: Nuovo testo giusta la cifra I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
+[^250]: Originario tit. avanti art. 111. Nuovo testo giusta la cifra I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
+[^251]: Introdotto dall’art. 19 dell’O del 25 giu. 2008 sulla protezione delle varietà, in vigore dal 1° set. 2008 (RU 2008 3595).
+[^252]: Nuovo testo giusta l’art. 19 dell’O del 25 giu. 2008 sulla protezione delle varietà, in vigore dal 1° set. 2008 (RU 2008 3595).
+[^253]: RS 232.161
+[^254]: Originario tit. quinto. Nuovo testo giusta la cifra I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
+[^255]: Nuovo testo giusta la cifra I n. 5 dell’O del 14 mag. 2025 che introduce una procedura semplificata per la distruzione di piccoli invii nel diritto della proprietà intellettuale, in viguore dal 1° lug. 2025 (RU 2025 376).
+[^256]: Nuovo testo giusta la cifra I n. 5 dell’O del 14 mag. 2025 che introduce una procedura semplificata per la distruzione di piccoli invii nel diritto della proprietà intellettuale, in viguore dal 1° lug. 2025 (RU 2025 376).
+[^257]: Introdotto dalla cifra I dell’O del 21 mag. 2008 (RU 2008 2585). Nuovo testo giusta la cifra I n. 5 dell’O del 14 mag. 2025 che introduce una procedura semplificata per la distruzione di piccoli invii nel diritto della proprietà intellettuale, in viguore dal 1° lug. 2025 (RU 2025 376).
+[^258]: Introdotto dalla cifra I dell’O del 21 mag. 2008 (RU 2008 2585). Nuovo testo giusta la cifra I n. 5 dell’O del 14 mag. 2025 che introduce una procedura semplificata per la distruzione di piccoli invii nel diritto della proprietà intellettuale, in viguore dal 1° lug. 2025 (RU 2025 376).
+[^259]: Introdotto dalla cifra I dell’O del 21 mag. 2008 (RU 2008 2585). Nuovo testo giusta la cifra I n. 5 dell’O del 14 mag. 2025 che introduce una procedura semplificata per la distruzione di piccoli invii nel diritto della proprietà intellettuale, in viguore dal 1° lug. 2025 (RU 2025 376).
+[^260]: Introdotto dalla cifra I dell’O del 21 mag. 2008 (RU 2008 2585). Nuovo testo giusta la cifra I n. 5 dell’O del 14 mag. 2025 che introduce una procedura semplificata per la distruzione di piccoli invii nel diritto della proprietà intellettuale, in viguore dal 1° lug. 2025 (RU 2025 376).
+[^261]: Introdotto dalla cifra I dell’O del 21 mag. 2008 (RU 2008 2585). Nuovo testo giusta la cifra I n. 5 dell’O del 14 mag. 2025 che introduce una procedura semplificata per la distruzione di piccoli invii nel diritto della proprietà intellettuale, in viguore dal 1° lug. 2025 (RU 2025 376).
+[^262]: Introdotto dalla cifra I dell’O del 21 mag. 2008 (RU 2008 2585). Nuovo testo giusta la cifra I n. 5 dell’O del 14 mag. 2025 che introduce una procedura semplificata per la distruzione di piccoli invii nel diritto della proprietà intellettuale, in viguore dal 1° lug. 2025 (RU 2025 376).
+[^263]: Introdotto dalla cifra I n. 5 dell’O del 14 mag. 2025 che introduce una procedura semplificata per la distruzione di piccoli invii nel diritto della proprietà intellettuale, in viguore dal 1° lug. 2025 (RU 2025 376).
+[^264]: Introdotto dalla cifra I n. 5 dell’O del 14 mag. 2025 che introduce una procedura semplificata per la distruzione di piccoli invii nel diritto della proprietà intellettuale, in viguore dal 1° lug. 2025 (RU 2025 376).
+[^265]: Introdotto dalla cifra I n. 5 dell’O del 14 mag. 2025 che introduce una procedura semplificata per la distruzione di piccoli invii nel diritto della proprietà intellettuale, in viguore dal 1° lug. 2025 (RU 2025 376).
+[^266]: RS 631.035
+[^267]: RS 232.148
+[^268]: Abrogato dalla cifra I dell’O del 25 ott. 1995, con effetto dal 1° gen. 1996 (RU 1995 5164).
+[^269]: RS 0.232.142.2
+[^270]: Nuovo testo giusta la cifra I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4837).
+[^271]: Abrogato dalla cifra I dell’O del 14 mar. 2008, con effetto dal 1° mag. 2008 (RU 2008 1659).
+[^272]: Nuovo testo giusta la cifra I dell’O del 17 ott. 2007, in vigore dal 13 dic. 2007 (RU 2007 6085).
+[^273]: Nuovo testo giusta la cifra I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4837).
+[^274]: Introdotto dalla cifra I dell’O del 17 mag. 1995, in vigore dal 1° set. 1995 (RU 1995 3660).
+[^275]: Nuovo testo giusta la cifra I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
+[^276]: Nuovo testo giusta la cifra I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4837).
+[^277]: Nuovo testo giusta la cifra I dell’O dell’11 mag. 2011, in vigore dal 1° lug. 2011 (RU 2011 2247).
+[^278]: Introdotto dalla cifra I dell’O del 25 ott. 1995 (RU 1995 5164). Nuovo testo giusta la cifra I dell’O del 1° mag. 2013, in vigore dal 1° gen. 2014 (RU 2013 1305).
+[^279]: Nuovo testo giusta la cifra I dell’O del 17 mag. 1995, in vigore dal 1° set. 1995 (RU 1995 3660).
+[^280]: Nuovo testo giusta la cifra I dell’O del 31 mar. 1999, in vigore dal 1° mag. 1999 (RU 1999 1443).
+[^281]: Nuovo testo giusta la cifra I dell’O del 3 dic. 2004, in vigore dal 1° gen. 2005 (RU 2004 5025).
+[^282]: Nuovo testo giusta la cifra I dell’O del 3 dic. 2004, in vigore dal 1° gen. 2005 (RU 2004 5025).
+[^283]: Nuovo testo del per. giusta l’all. n. 2 dell’O dell’8 mar. 2002, in vigore dal 1° lug. 2002 (RU 2002 1122).
+[^284]: Nuovo testo giusta la cifra I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
+[^285]: RS 0.232.141.11
+[^286]: Introdotto dalla cifra I dell’O del 2 dic. 1991 (RU 1991 2565). Abrogato dalla cifra I dell’O del 21 mag. 2008, con effetto dal 1° lug. 2008 (RU 2008 2585).
+[^287]: Introdotto dalla cifra I dell’O del 18 ott. 2006, in vigore dal 1° gen. 2007 (RU 2006 4483).
+[^288]: RS 0.232.141.11
+[^289]: Nuovo testo giusta la cifra I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
+[^290]: Nuovo testo giusta la cifra I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
+[^291]: Nuovo testo giusta la cifra I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3551).
+[^292]: Nuovo testo giusta la cifra I dell’O del 18 ott. 2006, in vigore dal 1° gen. 2007 (RU 2006 4483).
+[^293]: RS 0.232.141.11
+[^294]: Introdotto dalla cifra I dell’O del 17 mag. 1995, in vigore dal 1° set. 1995 (RU 1995 3660).
+[^295]: Nuovo testo giusta la cifra I dell’O del 31 mar. 1999, in vigore dal 1° mag. 1999 (RU 1999 1443).
+[^296]: Nuovo testo giusta la cifra I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4837).
+[^297]: Nuovo testo giusta la cifra I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3551).
+[^298]: Introdotto dalla cifra I dell’O del 18 ott. 2006, in vigore dal 1° gen. 2007 (RU 2006 4483).
+[^299]: RS 0.232.141.11
+[^300]: RS 0.232.141.1
+[^301]: Nuovo testo giusta la cifra I dell’O del 31 mar. 1999, in vigore dal 1° mag. 1999 (RU 1999 1443).
+[^302]: Nuovo testo giusta la cifra I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4837).
+[^303]: Introdotto dalla cifra I dell’O del 17 mag. 1995 (RU 1995 3660). Nuovo testo giusta la cifra I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
+[^304]: Introdotto dalla cifra I dell’O del 17 mag. 1995 (RU 1995 3660). Nuovo testo giusta la cifra I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
+[^305]: Nuovo testo giusta la cifra I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
+[^306]: Introdotto dalla cifra I dell’O del 17 mag. 1995, in vigore dal 1° set. 1995 (RU 1995 3660).
+[^307]: Nuovo testo giusta la cifra I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3551).
+[^308]: Nuovo testo giusta la cifra I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3551).
+[^309]: Nuovo testo giusta la cifra I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3551).
+[^310]: Nuovo testo giusta la cifra I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3551).
 [^311]: Vedi anche le disp. trans. della mod. del 21 set. 2018 alla fine del testo.
-[^312]: Nuovo testo giusta il n. I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3551).
-[^313]: Nuovo testo giusta il n. I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3551).
-[^314]: Nuovo testo giusta il n. I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3551).
-[^315]: Nuovo testo giusta il n. I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3551).
-[^316]: Nuovo testo giusta il n. I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3551).
+[^312]: Nuovo testo giusta la cifra I dell’O dell’11 mag. 2011, in vigore dal 1° lug. 2011 (RU 2011 2247).
+[^313]: Nuovo testo giusta la cifra I dell’O dell’11 mag. 2011, in vigore dal 1° lug. 2011 (RU 2011 2247).
+[^314]: Nuovo testo giusta la cifra I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3551).
+[^315]: Nuovo testo giusta la cifra I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3551).
+[^316]: Abrogata dalla cifra I dell’O del 3 dic. 2004, con effetto dal 1° gen. 2005 (RU 2004 5025).
 [^317]: Vedi anche le disp. trans. della mod. del 21 set. 2018 alla fine del testo.
-[^318]: Nuovo testo giusta il n. I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3551).
-[^319]: Nuovo testo giusta il n. I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3551).
-[^320]: Nuovo testo giusta il n. I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3551).
-[^321]: Nuovo testo giusta il n. I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3551).
-[^322]: Nuovo testo giusta il n. I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3551).
-[^323]: Nuovo testo giusta il n. I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3551).
-[^324]: Introdotta dal n. I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3551).
-[^325]: Introdotta dal n. I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3551). Vedi anche le disp. trans. di detta mod. alla fine del testo.
-[^326]: Introdotta dal n. I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3551).
-[^327]: Nuovo testo giusta il n. I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3551).
-[^328]: Nuovo testo giusta il n. I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3551).
-[^329]: Nuovo testo giusta il n. I dell’O del 3 dic. 2004, in vigore dal 1° gen. 2005 (RU 2004 5025).
-[^330]: Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
-[^331]: Nuovo testo giusta il n. I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3551).
-[^332]: Introdotto dal n. I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3551).
-[^333]: Introdotto dal n. I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3551).
-[^334]: Nuovo testo giusta il n. I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3551).
-[^335]: Introdotto dal n. I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3551).
-[^336]: Introdotto dal n. I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3551).
-[^337]: Vedi anche le disp. trans. della mod. del 21 set. 2018 alla fine del testo.
-[^338]: Vedi anche le disp. trans. della mod. del 21 set. 2018 alla fine del testo.
-[^339]: Vedi anche le disp. trans. della mod. del 21 set. 2018 alla fine del testo.
-[^340]: Vedi anche le disp. trans. della mod. del 21 set. 2018 alla fine del testo.
-[^341]: Vedi anche le disp. trans. della mod. del 21 set. 2018 alla fine del testo.
-[^342]: Introdotto dal n. I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3551).
-[^343]: Originario tit. decimo. Nuovo testo giusta il n. I dell’O del 17 mag. 1995, in vigore dal 1° set. 1995 (RU 1995 3660).
-[^344]: Nuovo testo giusta il n. I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3551).
-[^345]: [RU 1959 2065 2190, 1972 2279]
-[^346]: [RU 1959 739 2190, 1960 526, 1972 2282]
-[^347]: Nuovo testo giusta il n. I dell’O del 3 dic. 2004, in vigore dal 1° gen. 2005 (RU 2004 5025).
-[^348]: Nuovo testo giusta il n. I dell’O del 3 dic. 2004, in vigore dal 1° gen. 2005 (RU 2004 5025).
-[^349]: Nuovo testo giusta il n. I dell’O del 3 dic. 2004, in vigore dal 1° gen. 2005 (RU 2004 5025).
-[^350]: Il tit. sesto è entrato in vigore il 1° giu. 1978 (RU 1978 550).
-[^351]: RU 1986 1448
-[^352]: RU 2008 2585
-[^353]: RU 2018 3551
+[^318]: Introdotto dalla cifra I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3551).
+[^319]: Nuovo testo giusta la cifra I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3551).
+[^320]: Vedi anche le disp. trans. della mod. del 21 set. 2018 alla fine del testo.
+[^321]: Nuovo testo giusta la cifra I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3551).
+[^322]: Nuovo testo giusta la cifra I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3551).
+[^323]: Nuovo testo giusta la cifra I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3551).
+[^324]: Nuovo testo giusta la cifra I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3551).
+[^325]: Nuovo testo giusta la cifra I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3551).
+[^326]: Vedi anche le disp. trans. della mod. del 21 set. 2018 alla fine del testo.
+[^327]: Nuovo testo giusta la cifra I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3551).
+[^328]: Nuovo testo giusta la cifra I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3551).
+[^329]: Nuovo testo giusta la cifra I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3551).
+[^330]: Nuovo testo giusta la cifra I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3551).
+[^331]: Nuovo testo giusta la cifra I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3551).
+[^332]: Nuovo testo giusta la cifra I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3551).
+[^333]: Introdotta dalla cifra I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3551).
+[^334]: Introdotta dalla cifra I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3551). Vedi anche le disp. trans. di detta mod. alla fine del testo.
+[^335]: Introdotta dalla cifra I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3551).
+[^336]: Nuovo testo giusta la cifra I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3551).
+[^337]: Nuovo testo giusta la cifra I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3551).
+[^338]: Nuovo testo giusta la cifra I dell’O del 3 dic. 2004, in vigore dal 1° gen. 2005 (RU 2004 5025).
+[^339]: Nuovo testo giusta la cifra I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
+[^340]: Nuovo testo giusta la cifra I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3551).
+[^341]: Introdotto dalla cifra I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3551).
+[^342]: Introdotto dalla cifra I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3551).
+[^343]: Nuovo testo giusta la cifra I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3551).
+[^344]: Introdotto dalla cifra I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3551).
+[^345]: Introdotto dalla cifra I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3551).
+[^346]: Vedi anche le disp. trans. della mod. del 21 set. 2018 alla fine del testo.
+[^347]: Vedi anche le disp. trans. della mod. del 21 set. 2018 alla fine del testo.
+[^348]: Vedi anche le disp. trans. della mod. del 21 set. 2018 alla fine del testo.
+[^349]: Vedi anche le disp. trans. della mod. del 21 set. 2018 alla fine del testo.
+[^350]: Vedi anche le disp. trans. della mod. del 21 set. 2018 alla fine del testo.
+[^351]: Introdotto dalla cifra I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3551).
+[^352]: Originario tit. decimo. Nuovo testo giusta la cifra I dell’O del 17 mag. 1995, in vigore dal 1° set. 1995 (RU 1995 3660).
+[^353]: Nuovo testo giusta la cifra I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3551).
+[^354]: [RU 1959 2065 2190, 1972 2279]
+[^355]: [RU 1959 739 2190, 1960 526, 1972 2282]
+[^356]: Nuovo testo giusta la cifra I dell’O del 3 dic. 2004, in vigore dal 1° gen. 2005 (RU 2004 5025).
+[^357]: Nuovo testo giusta la cifra I dell’O del 3 dic. 2004, in vigore dal 1° gen. 2005 (RU 2004 5025).
+[^358]: Nuovo testo giusta la cifra I dell’O del 3 dic. 2004, in vigore dal 1° gen. 2005 (RU 2004 5025).
+[^359]: Il tit. sesto è entrato in vigore il 1° giu. 1978 (RU 1978 550).
+[^360]: RU 1986 1448
+[^361]: RU 2008 2585
+[^362]: RU 2018 3551
