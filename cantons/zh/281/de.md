@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "281"
 title: "Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/223719/de"
+version: "2025-07-01"
+source: "https://www.lexfind.ch/tolv/254100/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22220"
 format: "pdf"
 ---
@@ -42,7 +42,7 @@ Gemeinde oder einem Gemeindeorgan zukommen.
 2 Zuständig für den Vertragsabschluss sind die Gemeindevorstände19.
 Vorbehalten bleiben § 7 Abs. 2 und 3. Der Vertrag bedarf der Genehmigung des Regierungsrates.
 
-1. 1. 23 - 119
+1. 7. 25 - 129
 
 1
 
@@ -140,7 +140,7 @@ b. über eine berufsspezifische Vorbildung verfügt und
 c. während mehrerer Jahre auf einem Betreibungsamt praktisch tätig
 war.
 
-1. 1. 23 - 119
+1. 7. 25 - 129
 
 3
 
@@ -227,7 +227,7 @@ a. die näheren Voraussetzungen zur Erlangung des Wahlfähigkeitsausweises für 
 insbesondere hinsichtlich Ausbildung, Zulassung, Durchführung
 und Erlass der Fähigkeitsprüfung sowie der Gebühren, und für
 den Entzug des Wahlfähigkeitsausweises,
-1. 1. 23 - 119
+1. 7. 25 - 129
 
 5
 
@@ -312,7 +312,7 @@ mit der Gemeinde Wädenswil auf 1. Januar 2019 aus der Liste entfernt.
 Kraft seit 1. April 2020.
 25 Die Gemeinden Humlikon und Adlikon wurden nach dem Zusammenschluss
 mit der Gemeinde Andelfingen auf 1. Januar 2023 aus der Liste entfernt.
-1. 1. 23 - 119
+1. 7. 25 - 129
 
 7
 
@@ -346,8 +346,7 @@ Bezirk Meilen
 – Küsnacht, Zollikon, Zumikon
 Bezirk Hinwil
 – Bäretswil, Seegräben, Wetzikon
-– Bubikon, Dürnten, Rüti
-– Fischenthal, Wald
+– Bubikon, Dürnten, Fischenthal, Rüti, Wald
 – Gossau, Grüningen, Hinwil
 
 8
@@ -389,7 +388,7 @@ Bezirk Bülach
 – Kloten
 – Opfikon
 
-1. 1. 23 - 119
+1. 7. 25 - 129
 
 9
 
@@ -417,5 +416,5 @@ Bezirk Dietikon
 10
 
 Festgelegt durch Beschlüsse des Regierungsrates vom 17. Dezember 2008
-(ABl 2009, 35), 25. März 2009 (ABl 2009, 507), 27. Mai 2009 (ABl 2009, 789)
-und vom 20. Juni 2012 (ABl 2012, 1300).
+(ABl 2009, 35), 25. März 2009 (ABl 2009, 507), 27. Mai 2009 (ABl 2009, 789),
+20. Juni 2012 (ABl 2012, 1300) und vom 4. Juni 2025 (ABl 2025-06-13).
