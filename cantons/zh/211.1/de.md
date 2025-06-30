@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "211.1"
 title: "Gesetz über die Gerichts- und Behördenorganisation im Zivil- und Strafprozess"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/239868/de"
+version: "2025-07-01"
+source: "https://www.lexfind.ch/tolv/254094/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22475"
 format: "pdf"
 ---
@@ -41,7 +41,7 @@ Vorbehalt besonderer Bestimmungen auch auf das Zivil- und Straf- Zivil- und
 recht des Kantons sowie auf das Übertretungsstrafrecht der Gemein- Strafrecht
 den Anwendung.
 
-1. 10. 24 - 126
+1. 7. 25 - 129
 
 1
 
@@ -129,7 +129,7 @@ Rest des Kalenderjahres und je am Jahresende für das folgende Jahr
 aus seinen Mitgliedern in geheimer Wahl die Vizepräsidentinnen und
 -präsidenten sowie die Einzelrichterinnen und -richter.
 
-1. 10. 24 - 126
+1. 7. 25 - 129
 
 3
 
@@ -236,7 +236,7 @@ ten, für die das ordentliche Verfahren gilt, sofern nicht ein anderes a. Im
 Allgemeinen
 Gericht zuständig ist.
 
-1. 10. 24 - 126
+1. 7. 25 - 129
 
 5
 
@@ -336,7 +336,7 @@ so überweist es die Akten entsprechend Art. 334 StPO dem Kollegialgericht. Eine
 § 28. Die Präsidentin oder der Präsident des Jugendgerichts beur- b. Jugendteilt als Einzelgericht Einsprachen gegen Strafbefehle, die Übertretun- gerichtspräsident
 gen zum Gegenstand haben.
 
-1. 10. 24 - 126
+1. 7. 25 - 129
 
 7
 
@@ -419,26 +419,29 @@ vom 2. April 2009 (ViCLAS-Konkordat)20.
 A. Organisation
 § 34. 1 Das Obergericht besteht aus einer vollamtlichen Präsiden- Mitglieder
 tin oder einem vollamtlichen Präsidenten sowie vollamtlichen und teilamtlichen Mitgliedern. Diese bilden die Plenarversammlung.
-2 Der Kantonsrat legt nach Anhörung des Obergerichts die gesamten Stellenprozente der Mitglieder fest.
-3 Mit der Wahl setzt er den Beschäftigungsgrad fest.
-4 Das Obergericht kann den Beschäftigungsgrad einzelner Mitglieder mit deren Einverständnis im Rahmen der gesamten Stellenprozente
+2 Wählbar als Mitglied ist, wer ein juristisches Studium gemäss Art. 7
+Abs. 1 Bst. a BGFA40 abgeschlossen hat.71
+3 Der Kantonsrat legt nach Anhörung des Obergerichts die gesamten Stellenprozente der Mitglieder fest.
+4 Mit der Wahl setzt er den Beschäftigungsgrad fest.
+5 Das Obergericht kann den Beschäftigungsgrad einzelner Mitglieder mit deren Einverständnis im Rahmen der gesamten Stellenprozente
 verändern. Mit dem Ausscheiden eines betroffenen Mitglieds oder mit
 dem Ablauf der Amtsdauer erlischt die Veränderung.68
 § 35. Der Kantonsrat legt die Zahl der Ersatzmitglieder fest. Für Ersatzdie Wahl der Hälfte der Ersatzmitglieder steht dem Obergericht ein mitglieder
 Vorschlagsrecht zu.
 § 36. 1 Der Kantonsrat legt die Zahl der Handelsrichterinnen und Handelsrichter
 -richter fest.
-2 Die Kantonsratskommission gemäss Art. 75 Abs. 1 Satz 2 KV5
-schreibt die Stellen öffentlich aus und prüft die Kandidaturen.
-3 . . .47
 
-1. 10. 24 - 126
+1. 7. 25 - 129
 
 9
 
 211.1
 
 GOG
+
+2 Die Kantonsratskommission gemäss Art. 75 Abs. 1 Satz 2 KV5
+schreibt die Stellen öffentlich aus und prüft die Kandidaturen.
+3 . . .47
 
 Präsidien
 
@@ -532,7 +535,7 @@ c.58 ist Genehmigungsbehörde gemäss Art. 37 Abs. 3 des Bundesgesetzes vom 18. 
 Fernmeldeverkehrs (BÜPF)38.
 
 * Heute: Art. 6 Abs. 1.
-1. 10. 24 - 126
+1. 7. 25 - 129
 
 11
 
@@ -617,7 +620,7 @@ für Streitigkeiten nach dem Gleichstellungsgesetz vom 24. März 199523.
 sitzenden, der Stellvertretung und weiteren 16 Mitgliedern, und zwar Wahl
 gleich vielen Vertreterinnen und Vertretern der privaten oder öffentlichen Arbeitgebenden und deren Verbände sowie der Verbände der
 Arbeitnehmenden.
-1. 10. 24 - 126
+1. 7. 25 - 129
 
 13
 
@@ -716,7 +719,7 @@ d. vier von der Plenarversammlung delegierte Mitglieder des Sozialversicherungsg
 2 Die Einberufung des Plenarausschusses erfolgt auf Beschluss der
 Verwaltungskommission durch deren Präsidentin oder Präsidenten.
 
-1. 10. 24 - 126
+1. 7. 25 - 129
 
 15
 
@@ -792,7 +795,7 @@ des Gerichts
 die Geschäftsleitung.
 2 Sie oder er überwacht die Pflichterfüllung der Mitglieder des
 Gerichts und der Gerichtskanzlei und sorgt für beförderliche Erledigung der Geschäfte.
-1. 10. 24 - 126
+1. 7. 25 - 129
 
 17
 
@@ -888,7 +891,7 @@ b. im Verfahren gegen Erwachsene:
 1. die Statthalterämter und die vom Regierungsrat bezeichneten
 Gemeinden,
 
-1. 10. 24 - 126
+1. 7. 25 - 129
 
 19
 
@@ -976,7 +979,7 @@ für bestimmte Delikte zuständig sind.
 anwältinnen und -anwälte auf Amtsdauer. Diese können im ganzen Staatsanwälte
 Kanton eingesetzt werden.
 
-1. 10. 24 - 126
+1. 7. 25 - 129
 
 21
 
@@ -1066,7 +1069,7 @@ den Aufgaben gemäss Abs. 2 die Befugnis zum Erlass von Strafbefehlen entzogen, 
 anwalt besorgt die Geschäftsleitung der Staatsanwaltschaft und ver- Staatsanwälte
 tritt diese nach aussen.
 
-1. 10. 24 - 126
+1. 7. 25 - 129
 
 23
 
@@ -1154,7 +1157,7 @@ gierungsrat zu bestimmenden Zahl von Oberjugendanwältinnen und
 § 113. Der Regierungsrat ernennt die Oberjugendanwältinnen Ernennung
 und -anwälte sowie die Leitende Oberjugendanwältin oder den Leitenden Oberjugendanwalt. Er kann ausserordentliche Oberjugendanwältinnen und -anwälte einsetzen.
 
-1. 10. 24 - 126
+1. 7. 25 - 129
 
 25
 
@@ -1242,7 +1245,7 @@ b. die Zuständigkeit und das Verfahren der Zulassung als Sachverständige,
 c. die Auftragserteilung und -erfüllung,
 d. die Entschädigung der Sachverständigen.
 
-1. 10. 24 - 126
+1. 7. 25 - 129
 
 27
 
@@ -1342,7 +1345,7 @@ gebäuden sind nicht gestattet.
 nimmt unter Vorbehalt von Abs. 3 eine Gerichtsschreiberin oder ein eines GerichtsGerichtsschreiber teil. Diese oder dieser führt das Protokoll und hat schreibers
 beratende Stimme.
 
-1. 10. 24 - 126
+1. 7. 25 - 129
 
 29
 
@@ -1458,7 +1461,7 @@ b. den Verkauf bei Beanstandung übersandter Kaufgegenstände
 c. den Verkauf und die Versteigerung von Kommissionsgut (Art. 427
 und 435 OR),
 
-1. 10. 24 - 126
+1. 7. 25 - 129
 
 31
 
@@ -1552,7 +1555,7 @@ B. Rechtshilfe, Datenschutz und Akteneinsicht52
 Rechtshilfe
 sachen des kantonalen Rechts Rechtshilfe gewähren.
 
-1. 10. 24 - 126
+1. 7. 25 - 129
 
 33
 
@@ -1640,7 +1643,7 @@ b. im Jugendstrafverfahren die Oberjugendanwaltschaft.
 § 153. Die Protokollführung erfolgt bei den Strafbehörden unter ProtokollBeizug einer Protokollführerin oder eines Protokollführers. Bei der führung
 Polizei, bei den Staatsanwaltschaften und Jugendanwaltschaften sowie
 bei den Übertretungsstrafbehörden kann die oder der Einvernehmende das Protokoll selbst führen.
-1. 10. 24 - 126
+1. 7. 25 - 129
 
 35
 
@@ -1734,7 +1737,7 @@ einer Polizeioffizierin oder einem Polizeioffizier anzuordnen.
 den Vollzug der Untersuchungs- und Sicherheitshaft. Das Disziplinar- Untersuchungsund Sicherheitsrecht des Strafvollzugs ist sinngemäss anwendbar.
 haft
 
-1. 10. 24 - 126
+1. 7. 25 - 129
 
 37
 
@@ -1827,7 +1830,7 @@ Kantonspolizei gegen Verrechnung der Kosten die Abwicklung des Ord- der Abwicklu
 des Ordnungsnungsbussenverfahrens übertragen.
 bussenverfahrens
 
-1. 10. 24 - 126
+1. 7. 25 - 129
 
 39
 
@@ -1922,7 +1925,7 @@ gerichten
 a. im Bezirk Zürich und in der Stadt Winterthur die bestehenden
 Arbeitsgerichte bzw. deren Einzelgerichte,
 b. im übrigen Kantonsgebiet die Bezirksgerichte.
-1. 10. 24 - 126
+1. 7. 25 - 129
 
 41
 
@@ -2028,7 +2031,7 @@ Inkrafttreten: 1. Januar 2011.
 31 SR 311.0.
 2
 
-1. 10. 24 - 126
+1. 7. 25 - 129
 
 43
 
@@ -2111,7 +2114,10 @@ Kraft seit 1. Juli 2021.
 Kraft seit 1. Januar 2024.
 70 Fassung gemäss G vom 25. September 2023 (OS 78, 463; ABl 2023-03-17). In
 Kraft seit 1. Januar 2024.
+71 Eingefügt durch Gesetz über die Anpassung der Wählbarkeitsvoraussetzungen
+für die obersten kantonalen Gerichte vom 25. September 2023 (OS 79, 217).
+In Kraft seit 1. Juli 2025.
 
-1. 10. 24 - 126
+1. 7. 25 - 129
 
 45
