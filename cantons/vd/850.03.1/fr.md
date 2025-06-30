@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "850.03.1"
 title: "RÈGLEMENT d'application de la loi du 9 novembre 2010 sur l'harmonisation et la coordination de l'octroi des prestations sociales et d'aide à la formation et au logement cantonales vaudoises"
 lang: "fr"
-version: "2023-09-01"
-source: "https://www.lexfind.ch/tolv/233046/fr"
+version: "2025-07-01"
+source: "https://www.lexfind.ch/tolv/262756/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24296"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.09.2023 (Actuelle)
-Document généré le : 12.12.2023
+Entrée en vigueur dès le 01.07.2025 jusqu'au 31.12.2026 (Actuelle)
+Document généré le : 13.10.2026
 
 RÈGLEMENT
 850.03.1
@@ -733,7 +733,7 @@ formation professionnelle (BLV 416.11.1)
 
 Art. 26
 
-Entrée en vigueur 2, 3, 4, 5, 6, 8, 10
+Entrée en vigueur 2, 3, 4, 5, 6, 8, 10, 13
 
 1 Le Département de la santé et de l'action sociale est chargé de l'exécution du présent règlement qui
 
@@ -742,7 +742,7 @@ entre en vigueur le 1er janvier 2013, sauf en ce qui concerne les prestations ca
 l'entrée en vigueur est fixée au 1er avril 2015, sous réserve de l'entrée en vigueur pour ces prestations
 des articles 14 à 24 du présent règlement avec effet au 1er août 2013, ainsi que les prestations
 circonstancielles d'offre d'accueil de jour des enfants au sens de l'article 2, alinéa 1, lettre b) de la loi,
-pour lesquelles l'entrée en vigueur est fixée au 1er août 2025.
+pour lesquelles l'entrée en vigueur est fixée au 1er janvier 2029.
 
 Annexes 11, 12
 1. Annexe accès RLHPS
@@ -758,6 +758,7 @@ Modifié par le règlement du 17.02.2016 entré en vigueur le 01.03.2016
 8
 Modifié par le règlement du 13.12.2017 entré en vigueur le 01.01.2018
 10 Modifié par le règlement du 05.06.2019 entré en vigueur le 01.07.2019
+13 Modifié par le règlement du 25.06.2025 entré en vigueur le 01.07.2025
 11 Modifié par le règlement du 07.10.2020 entré en vigueur le 07.10.2020
 12 Modifié par le règlement du 06.12.2023 entré en vigueur le 01.09.2023
 2
