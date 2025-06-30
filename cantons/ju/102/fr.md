@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "102"
 title: "Acte relatif à l’approbation du concordat entre le canton de Berne et la République et Canton du Jura concernant le transfert de la commune municipale de Moutier dans le canton du Jura et à l’abrogation de l’article 139 de la Constitution"
 lang: "fr"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/251833/fr"
+version: "2025-07-01"
+source: "https://www.lexfind.ch/tolv/254193/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34936"
 format: "pdf"
 ---
@@ -63,8 +63,8 @@ Moutier dans le canton du Jura (Concordat sur le transfert de
 Moutier)
 des 14/15 novembre 2023
 
-Seuls les articles 4, alinéa 3, 6, 10 à 12, 24, 25, 29 à 34 et 36 sont entrés en
-vigueur le 1er janvier 2025.
+Les articles 4, alinéa 3, 6, 10 à 12, 24, 25, 29 à 34 et 36 sont entrés en vigueur
+le 1er janvier 2025 et l'article 28 est entré en vigueur le 1er juillet 2025.
 Les autres dispositions entreront en vigueur ultérieurement et sont publiées en
 caractères gris à titre informatif.
 Le canton de Berne et la République et Canton du Jura,
@@ -1122,7 +1122,8 @@ RS 832.10
 RS 814.681
 1er janvier 2025
 Articles 4, alinéa 3, 6, 10 à 12, 24, 25, 29 à 34 et 36 : 1er janvier 2025
+Article 28 : 1er juillet 2025
 Les autres dispositions : 1er janvier 2026, sous réserve d'une entrée en vigueur anticipée
-pour certains articles
+pour certains articles.
 
 24
