@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/316"
 title: "Verordnung des Hochschulrates vom 20. Mai 2021 über die Zulassung zu den Fachhochschulen und den Fachhochschulinstituten (Zulassungsverordnung FH)"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/316/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2021-316-20220101-de-xml-5.xml"
+version: "2025-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/316/20250701/de/xml/fedlex-data-admin-ch-eli-cc-2021-316-20250701-de-xml.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Verordnung des Hochschulrates <br>über die Zulassung zu den Fachhochschulen <br
 
 (Zulassungsverordnung FH)
 
-vom 20. Mai 2021 (Stand am 1. Januar 2022)
+vom 20. Mai 2021 (Stand am 1. Juli 2025)
 
 Der Hochschulrat,
 
@@ -34,7 +34,7 @@ Diese Verordnung regelt für das Fachhochschulstudium auf der Bachelorstufe in d
 - b. die zusätzlichen Zulassungsvoraussetzungen für einzelne Fachbereiche;
 - c. die Anforderungen bezüglich Arbeitswelterfahrung allgemein und für einzelne Fachbereiche.
 
-<sup>2</sup> Die Zulassung zu einem Fachhochschulstudium auf der Bachelorstufe im Fachbereich Gesundheit richtet sich nach Artikel 73 Absatz 3 Buchstabe a HFKG.
+<sup>2</sup> Für ein Fachhochschulstudium auf der Bachelorstufe im Fachbereich Gesundheit regelt sie die Abklärung der persönlichen Eignung der Kandidatinnen und Kandidaten für das Berufsfeld sowie das Selektionsverfahren für die Studienplatzverteilung. Ansonsten richtet sich die Zulassung nach Artikel 73 Absatz 3 Buchstabe a HFKG.[^3]
 
 # 2. Abschnitt: Zulassung ohne oder mit Aufnahmeprüfung
 
@@ -73,7 +73,7 @@ In den Fachbereichen Technik und Informationstechnologie, Architektur, Bau- und 
 
 <sup>3</sup> Bei Kandidatinnen und Kandidaten mit einer ausserordentlichen gestalterischen oder künstlerischen Begabung können die Fachhochschulen und die Fachhochschulinstitute in den Fachbereichen Design, Musik, Theater und andere Künste ausnahmsweise von der Voraussetzung einer abgeschlossenen Ausbildung auf der Sekundarstufe II absehen.
 
-<sup>4</sup> Für die Zulassung zu den Ausbildungen für den Lehrberuf in bildender Kunst oder Musik gelten die Bestimmungen im interkantonalen Diplomanerkennungsrecht der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK)[^3].
+<sup>4</sup> Für die Zulassung zu den Ausbildungen für den Lehrberuf in bildender Kunst oder Musik gelten die Bestimmungen im interkantonalen Diplomanerkennungsrecht der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK)[^4].
 
 ###### Art. 5 Soziale Arbeit und angewandte Psychologie
 
@@ -97,7 +97,7 @@ Für den Fachbereich angewandte Linguistik müssen sich die Kandidatinnen und Ka
 
 <sup>1</sup> Für die Fachbereiche Technik und Informationstechnologie, Architektur, Bau- und Planungswesen, Chemie und Life Sciences, Land- und Forstwirtschaft sowie Wirtschaft und Dienstleistungen sorgen die Fachhochschulen und die Fachhochschulinstitute in Zusammenarbeit mit den Berufsverbänden für einheitliche Anforderungen an die Arbeitswelterfahrung und legen diese in Kompetenzenkatalogen fest.
 
-<sup>2</sup> Die Anforderungen richten sich nach den Lernzielen in den zu den einzelnen Fachbereichen gehörenden beruflichen Grundbildungen. Diese Lernziele sind in den Bildungsverordnungen des Staatssekretariats für Bildung, Forschung und Innovation (SBFI) und in den Bildungsplänen[^4] festgelegt.
+<sup>2</sup> Die Anforderungen richten sich nach den Lernzielen in den zu den einzelnen Fachbereichen gehörenden beruflichen Grundbildungen. Diese Lernziele sind in den Bildungsverordnungen des Staatssekretariats für Bildung, Forschung und Innovation (SBFI) und in den Bildungsplänen[^5] festgelegt.
 
 <sup>3</sup> Die Kompetenzenkataloge müssen dem Hochschulrat zur Kenntnis gebracht werden.
 
@@ -121,13 +121,38 @@ Für den Fachbereich angewandte Psychologie muss der Nachweis einer mindestens e
 
 <sup>2</sup> Diese Kompetenzen werden von den Fachhochschulen und den Fachhochschulinstituten durch formelle Zulassungsverfahren überprüft.
 
-# 5. Abschnitt: Inkrafttreten
+# 4a. Abschnitt:[^6] Besondere Bestimmungen für den Fachbereich Gesundheit
 
-###### Art. 13
+###### Art. 12a Abklärung der persönlichen Eignung für das Berufsfeld
+
+<sup>1</sup> Im Fachbereich Gesundheit klären die Fachhochschulen vor dem Eintritt ins erste Semester des Bachelorstudiums die persönliche Eignung der Kandidatinnen und Kandidaten für das Berufsfeld ab. Sie können dazu Tests durchführen.
+
+<sup>2</sup> Nicht abgeklärt wird die persönliche Eignung für das Berufsfeld von Kandidatinnen und Kandidaten mit einem eidgenössischen Fähigkeitszeugnis im Gesundheitsbereich und einer Berufsmaturität sowie von Kandidatinnen und Kandidaten mit einer Fachmaturität Gesundheit.
+
+###### Art. 12b Selektionsverfahren für die Studienplatzverteilung
+
+<sup>1</sup> Die Fachhochschulen können ein Selektionsverfahren zur Verteilung der im Fachbereich Gesundheit verfügbaren Studienplätze vorsehen.
+
+<sup>2</sup> Sie sorgen dafür, dass das angewandte Verfahren insbesondere Kandidatinnen und Kandidaten mit einem eidgenössischen Fähigkeitszeugnis im Gesundheitsbereich und einer Berufsmaturität, Kandidatinnen und Kandidaten mit einer Fachmaturität Gesundheit sowie Kandidatinnen und Kandidaten mit einer gymnasialen Maturität weder begünstigt oder benachteiligt.
+
+<sup>3</sup> Sie überprüfen das Selektionsverfahren regelmässig.
+
+# 5. Abschnitt: Schlussbestimmungen[^7]
+
+###### Art. 12c[^8] Übergangsbestimmung zur Änderung vom 28. Februar 2025
+
+Die Fachhochschulen müssen die Vorgaben nach den Artikeln 12*a* und 12*b* spätestens zwölf Monate nach Inkrafttreten der Änderung vom 28. Februar 2025 erfüllen.
+
+###### Art. 13 Inkrafttreten[^9]
 
 Diese Verordnung tritt am 1. Januar 2022 in Kraft.
 
 [^1]: SR 414.20
 [^2]: SR 414.205
-[^3]: www.edk.ch > Offizielle Texte > Rechtssammlung der EDK > 4.2.2.10
-[^4]: www.sbfi.admin.ch > Bildung > Berufliche Grundbildung > Berufsverzeichnis
+[^3]: Fassung gemäss Ziff. I der V des Hochschulrats vom 28. Febr. 2025, in Kraft seit 1. Juli 2025 (AS 2025 333).
+[^4]: www.edk.ch > Offizielle Texte > Rechtssammlung der EDK > 4.2.2.10
+[^5]: www.sbfi.admin.ch > Bildung > Berufliche Grundbildung > Berufsverzeichnis
+[^6]: Eingefügt durch Ziff. I der V des Hochschulrats vom 28. Febr. 2025, in Kraft seit 1. Juli 2025 (AS 2025 333).
+[^7]: Fassung gemäss Ziff. I der V des Hochschulrats vom 28. Febr. 2025, in Kraft seit 1. Juli 2025 (AS 2025 333).
+[^8]: Eingefügt durch Ziff. I der V des Hochschulrats vom 28. Febr. 2025, in Kraft seit 1. Juli 2025 (AS 2025 333).
+[^9]: Eingefügt durch Ziff. I der V des Hochschulrats vom 28. Febr. 2025, in Kraft seit 1. Juli 2025 (AS 2025 333).
