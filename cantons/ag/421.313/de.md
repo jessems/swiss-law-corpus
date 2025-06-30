@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "421.313"
 title: "Verordnung über die Volksschule"
 lang: "de"
-version: "2024-11-01"
-source: "https://www.lexfind.ch/tolv/247330/de"
+version: "2025-07-01"
+source: "https://www.lexfind.ch/tolv/254016/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1651"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 über die Volksschule
-Vom 27. Juni 2012 (Stand 1. November 2024)
+Vom 27. Juni 2012 (Stand 1. Juli 2025)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 4 Abs. 4, 7 Abs. 5, 13 Abs. 2 und 3, 16 Abs. 3, 38 Abs. 3, 38e
@@ -886,6 +886,7 @@ Beschluss
 06.03.2024
 27.03.2024
 18.09.2024
+07.05.2025
 
 Inkrafttreten
 01.08.2019
@@ -936,6 +937,7 @@ Inkrafttreten
 01.05.2024
 01.05.2024
 01.11.2024
+01.07.2025
 
 Element
 § 34 Abs. 1, lit. c)
@@ -985,6 +987,7 @@ Anhang 5
 Anhang 5
 Anhang 5
 § 18
+Anhang 5
 Anhang 5
 
 Änderung
@@ -1036,6 +1039,7 @@ Inhalt geändert
 Inhalt geändert
 aufgehoben
 Inhalt geändert
+Inhalt geändert
 
 AGS Fundstelle
 2018/7-18
@@ -1086,6 +1090,7 @@ AGS Fundstelle
 2024/03-09
 2024/03-12
 2024/08-09
+2025/04-11
 
 15
 
@@ -1473,6 +1478,7 @@ Anhang 5
 Anhang 5
 Anhang 5
 Anhang 5
+Anhang 5
 
 Beschluss
 07.11.2018
@@ -1523,6 +1529,7 @@ Beschluss
 14.09.2022
 06.03.2024
 18.09.2024
+07.05.2025
 
 Inkrafttreten
 01.08.2019
@@ -1573,6 +1580,7 @@ Inkrafttreten
 01.11.2022
 01.05.2024
 01.11.2024
+01.07.2025
 
 Änderung
 eingefügt
@@ -1611,6 +1619,7 @@ eingefügt
 Inhalt geändert
 aufgehoben
 eingefügt
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -1673,6 +1682,7 @@ AGS Fundstelle
 2022/15-08
 2024/03-09
 2024/08-09
+2025/04-11
 
 17
 
@@ -70144,7 +70154,7 @@ PB
 Powered by TCPDF (www.tcpdf.org)
 
 421.313
-Anhang 5 1 (Stand 1. November 2024)
+Anhang 5 1 (Stand 1. Juli 2025)
 
 Lehrmittel Volksschule
 Verzeichnis über die obligatorischen und alternativ-obligatorischen
@@ -70197,6 +70207,8 @@ Die Sprachstarken 3
 Die Sprachstarken 4
 Die Sprachstarken 5
 Die Sprachstarken 6
+Deutsch 1
+Deutsch 2
 
 Autorenteam
 Autorenteam
@@ -70204,6 +70216,8 @@ Autorenteam
 Autorenteam
 Autorenteam
 Autorenteam
+Autorenteam
+Autorenteam
 
 Klett und Balmer
 Klett und Balmer
@@ -70211,7 +70225,11 @@ Klett und Balmer
 Klett und Balmer
 Klett und Balmer
 Klett und Balmer
+LMV Zürich
+LMV Zürich
 
+a
+a
 a
 a
 a
@@ -70227,6 +70245,10 @@ Anhang 5 zur Verordnung über die Volksschule vom 27. Juni 2012 (SAR 421.313)
 1
 
 421.313
+Deutsch 3
+Deutsch 4
+Deutsch 5
+Deutsch 6
 Englisch
 Double Decker 1
 Double Decker 2
@@ -70255,11 +70277,24 @@ Mathematik 5
 Primarstufe
 Mathematik 6
 Primarstufe
-Mathwelt 1
-Mathwelt 2
 
 2
 
+Autorenteam
+Autorenteam
+Autorenteam
+Autorenteam
+
+LMV Zürich
+LMV Zürich
+LMV Zürich
+LMV Zürich
+
+a
+a
+a
+a
+
 Nicole Taylor,
 Michael Watts
 Nicole Taylor,
@@ -70341,15 +70376,6 @@ Autorenteam
 
 LMV Zürich
 
-a
-
-Autorenteam
-Autorenteam
-
-Schulverlag Plus
-Schulverlag Plus
-
-a
 a
 
 o
@@ -70357,6 +70383,12 @@ o
 o
 
 421.313
+Mathwelt 1
+Mathwelt 2
+
+Autorenteam
+Autorenteam
+
 Natur, Mensch, Gesellschaft
 Schülerkarte des Kantons
 Aargau, gefalzt
@@ -70373,11 +70405,10 @@ Sprachwelt Deutsch
 Die Sprachstarken 7
 Die Sprachstarken 8
 Die Sprachstarken 9
-
+Deutsch 7
+Deutsch 8
+Deutsch 9
 Englisch
-New Inspiration 3
-Bis Ende Schuljahr
-2024/25
 Beyond A2
 
 Beyond A2+
@@ -70386,6 +70417,30 @@ Open World 1
 Open World 2
 
 Autorenteam
+Thomas Lindauer,
+Werner Senn (Hrsg.)
+Thomas Lindauer,
+Werner Senn (Hrsg.)
+Thomas Lindauer,
+Werner Senn (Hrsg.)
+Autorenteam
+Autorenteam
+Autorenteam
+
+Robert Cambell, Rob
+Metcalf, Rebecca
+Robb Benne
+Robert Cambell, Rob
+Metcalf, Rebecca
+Robb Benne
+Autorenteam
+Autorenteam
+
+Schulverlag Plus
+Schulverlag Plus
+
+a
+a
 
 Schulverlag plus
 
@@ -70409,33 +70464,21 @@ Klett und Balmer
 
 a
 
-Thomas Lindauer,
-Werner Senn (Hrsg.)
-Thomas Lindauer,
 Klett und Balmer
-Werner Senn (Hrsg.)
-Thomas Lindauer,
-Klett und Balmer
-Werner Senn (Hrsg.)
 
 a
 
-Judy GartonSprenger, Philip
-Prowse
-
-Macmillan
-Education
+Klett und Balmer
 
 a
 
-Robert Cambell, Rob
-Metcalf, Rebecca
-Robb Benne
-Robert Cambell, Rob
-Metcalf, Rebecca
-Robb Benne
-Autorenteam
-Autorenteam
+LMV Zürich
+LMV Zürich
+LMV Zürich
+
+a
+a
+a
 
 Macmillan
 Education
@@ -70453,7 +70496,6 @@ Klett und Balmer
 a
 a
 
-a
 a
 
 3
@@ -70581,11 +70623,10 @@ Sprachwelt Deutsch
 Die Sprachstarken 7
 Die Sprachstarken 8
 Die Sprachstarken 9
-
+Deutsch 7
+Deutsch 8
+Deutsch 9
 Englisch
-New Inspiration 3
-Bis Ende Schuljahr
-2024/25
 Beyond A2+
 
 Autorenteam
@@ -70608,26 +70649,32 @@ Klett und Balmer
 
 a
 
-Thomas Lindauer,
-Werner Senn (Hrsg.)
-Thomas Lindauer,
 Klett und Balmer
+
+a
+
+Klett und Balmer
+
+a
+
+LMV Zürich
+LMV Zürich
+LMV Zürich
+
+a
+a
+a
+
+Thomas Lindauer,
 Werner Senn (Hrsg.)
 Thomas Lindauer,
-Klett und Balmer
 Werner Senn (Hrsg.)
+Thomas Lindauer,
+Werner Senn (Hrsg.)
+Autorenteam
+Autorenteam
+Autorenteam
 
-a
-
-Judy GartonSprenger, Philip
-Prowse
-
-a
-
-Macmillan
-Education
-
-a
 a
 
 a
@@ -70794,31 +70841,21 @@ Die Sprachstarken 7
 Die Sprachstarken 8
 Die Sprachstarken 9
 Welt der Wörter 1
-Welt der Wörter 2
-Welt der Wörter 3
-
-Englisch
-New Inspiration 3
 Bis Ende Schuljahr
-2024/25
+2027/28
+Welt der Wörter 2
+Bis Ende Schuljahr
+2027/28
+Welt der Wörter 3
+Bis Ende Schuljahr
+2027/28
+Deutsch 7
+Deutsch 8
+Deutsch 9
+Englisch
 Beyond A2+
 
 Autorenteam
-Thomas Lindauer,
-Werner Senn (Hrsg.)
-Thomas Lindauer,
-Werner Senn (Hrsg.)
-Thomas Lindauer,
-Werner Senn (Hrsg.)
-Walter Flückiger,
-Max Huwyler
-Walter Flückiger,
-Max Huwyler
-Walter Flückiger,
-Max Huwyler
-
-Judy GartonSprenger, Philip
-Prowse
 
 Schulverlag plus /
 LMV Zürich / ilz
@@ -70826,31 +70863,48 @@ Klett und Balmer
 
 a
 
+Thomas Lindauer,
+Werner Senn (Hrsg.)
+Thomas Lindauer,
 Klett und Balmer
-
-a
-
+Werner Senn (Hrsg.)
+Thomas Lindauer,
 Klett und Balmer
+Werner Senn (Hrsg.)
+Walter Flückiger,
+LMV Zürich / ilz
+Max Huwyler
 
 a
+
+Walter Flückiger,
+Max Huwyler
 
 LMV Zürich / ilz
 
 a
 
+Walter Flückiger,
+Max Huwyler
+
 LMV Zürich / ilz
 
 a
 
-LMV Zürich / ilz
+Autorenteam
+Autorenteam
+Autorenteam
+
+LMV Zürich
+LMV Zürich
+LMV Zürich
 
 a
-
-Macmillan
-Education
-
+a
 a
 
+a
+a
 a
 
 a
@@ -70908,6 +70962,7 @@ a
 7
 
 421.313
+
 Italienisch
 Tocca a te 1
 
@@ -70980,8 +71035,6 @@ Mathematik
 Sekundarstufe I Band 1
 Mathematik
 Sekundarstufe I Band 2
-Mathematik
-Sekundarstufe I Band 3
 
 Autorenteam
 
@@ -70990,12 +71043,6 @@ Klett und Balmer
 Schulverlag plus /
 Klett und Balmer
 LMV Zürich / ilz
-
-Autorenteam
-
-LMV Zürich / ilz
-
-a
 
 Autorenteam
 
@@ -71016,3 +71063,15 @@ prima.nova
 
 a
 a
+
+421.313
+Mathematik
+Sekundarstufe I Band 3
+
+Autorenteam
+
+LMV Zürich / ilz
+
+a
+
+9
