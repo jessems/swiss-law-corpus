@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/614"
 title: "Ordinanza del 2 settembre 2015 sulla protezione dello stemma della Svizzera e di altri segni pubblici (Ordinanza sulla protezione degli stemmi, OPSt)"
 short: "OPSt"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/614/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2015-614-20220101-it-xml-6.xml"
+version: "2025-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/614/20250701/it/xml/fedlex-data-admin-ch-eli-cc-2015-614-20250701-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza <br>sulla protezione dello stemma della Svizzera <br>e di altri segni 
 
 (Ordinanza sulla protezione degli stemmi, OPSt)
 
-del 2 settembre 2015 (Stato 1° gennaio 2022)
+del 2 settembre 2015 (Stato 1° luglio 2025)
 
 Il Consiglio federale svizzero,
 
@@ -69,23 +69,23 @@ Oltre alle indicazioni di cui al capoverso 1, l’elenco comprende se del caso p
 
 L’IPI fornisce informazioni sul contenuto dell’elenco.
 
-###### Art. 7 Intervento dell’Ufficio federale della dogana e della sicurezza dei confini[^5]
+###### Art. 7[^5] Intervento in caso di introduzione di merce nel territorio doganale o di asportazione di merce dal territorio doganale
 
-L’ Ufficio federale della dogana e della sicurezza dei confini (UDSC) è abilitato a intervenire in caso di introduzione sul territorio doganale o all’asportazione da esso di merce munita illecitamente di un segno pubblico protetto in Svizzera o all’estero incluso l’immagazzinamento di simili merci in un deposito doganale o in un deposito franco doganale.
+Gli articoli 7–9 si applicano a interventi in caso di introduzione nel territorio doganale o di asportazione dal territorio doganale di merce munita illecitamente di un segno pubblico protetto in Svizzera o all’estero incluso l’immagazzinamento di merce simile in un deposito doganale o in un deposito franco doganale.
 
-###### Art. 8 Domanda d’intervento all’UDSC
+###### Art. 8 Domanda d’intervento[^6]
 
 <sup>1</sup> Può presentare una domanda d’intervento chi è legittimato in virtù degli articoli 20, 21 o 22 LPSt.
 
-<sup>2</sup> Le domande devono essere presentate alla Direzione generale delle dogane.
+<sup>2</sup> Le domande devono essere presentate all’Ufficio federale della dogana e della sicurezza dei confini (UDSC).[^7]
 
-<sup>3</sup> La Direzione generale delle dogane decide in merito alla domanda entro 40 giorni dalla ricezione della documentazione completa.
+<sup>3</sup> L’UDSC decide in merito alla domanda al più tardi entro 40 giorni dalla ricezione della documentazione, non appena ne dispone integralmente.[^8]
 
-<sup>4</sup> La domanda rimane valida per due anni qualora non sia stata posta per una durata di validità più breve. Può essere rinnovata.
+<sup>4</sup> Una volta approvata, la domanda rimane valida per due anni qualora non sia stata presentata per una durata di validità più breve. Può essere rinnovata.[^9]
 
-###### Art. 9 Ulteriori disposizioni applicabili all’intervento dell’UDSC
+###### Art. 9[^10] Ulteriori disposizioni applicabili all’intervento
 
-All’intervento dell’UDSC sono inoltre applicabili gli articoli 56–57 dell’ordinanza del 23 dicembre 1992[^6] sulla protezione dei marchi.
+All’intervento sono inoltre applicabili gli articoli 54*a* e 55–57 dell’ordinanza del 23 dicembre 1992[^11] sulla protezione dei marchi e delle indicazioni di provenienza.
 
 ###### Art. 10 Disposizione transitoria
 
@@ -99,5 +99,10 @@ La presente ordinanza entra in vigore il 1° gennaio 2017.
 [^2]: RS 941.210
 [^3]: RS 941.311
 [^4]: RS 946.512
-[^5]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589). Di detta mod. è tenuto conto in tutto il presente testo.
-[^6]: RS 232.111
+[^5]: Nuovo testo giusta la cifra I n. 6 dell’O del 14 mag. 2025 che introduce una procedura semplificata per la distruzione di piccoli invii nel diritto della proprietà intellettuale, in vigore dal 1° lug. 2025 (RU 2025 376).
+[^6]: Nuovo testo giusta la cifra I n. 6 dell’O del 14 mag. 2025 che introduce una procedura semplificata per la distruzione di piccoli invii nel diritto della proprietà intellettuale, in vigore dal 1° lug. 2025 (RU 2025 376).
+[^7]: Nuovo testo giusta la cifra I n. 6 dell’O del 14 mag. 2025 che introduce una procedura semplificata per la distruzione di piccoli invii nel diritto della proprietà intellettuale, in vigore dal 1° lug. 2025 (RU 2025 376).
+[^8]: Nuovo testo giusta la cifra I n. 6 dell’O del 14 mag. 2025 che introduce una procedura semplificata per la distruzione di piccoli invii nel diritto della proprietà intellettuale, in vigore dal 1° lug. 2025 (RU 2025 376).
+[^9]: Nuovo testo giusta la cifra I n. 6 dell’O del 14 mag. 2025 che introduce una procedura semplificata per la distruzione di piccoli invii nel diritto della proprietà intellettuale, in vigore dal 1° lug. 2025 (RU 2025 376).
+[^10]: Nuovo testo giusta la cifra I n. 6 dell’O del 14 mag. 2025 che introduce una procedura semplificata per la distruzione di piccoli invii nel diritto della proprietà intellettuale, in vigore dal 1° lug. 2025 (RU 2025 376).
+[^11]: RS 232.111
