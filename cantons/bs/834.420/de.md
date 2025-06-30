@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "834.420"
 title: "Beschluss des Regierungsrates betreffend Liste der Pflegeheime für den Kanton Basel-Stadt"
 lang: "de"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/249105/de"
+version: "2025-07-01"
+source: "https://www.lexfind.ch/tolv/254023/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2837"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kranken- und Unfallversicherung / Kantonale Beiträge im Gesundheitswesen
 
 Beschluss des Regierungsrates betreffend Liste der Pflegeheime für den
 Kanton Basel-Stadt
-Vom 12. Dezember 1995 (Stand 1. Januar 2025)
+Vom 12. Dezember 1995 (Stand 1. Juli 2025)
 Der Regierungsrat des Kantons Basel-Stadt erlässt,
 1. gestützt auf Art. 35 Abs. 2 lit. k und Art. 39 Abs. 3 des Bundesgesetzes über die Krankenversi cherung (KVG) vom 18. März 1994 1) sowie § 6 der Verordnung über die Krankenversicherung im
 Kanton Basel-Stadt (KVO) vom 7. November 1995 2), die Liste der Pflegeheime für den Kanton BaselStadt gemäss Anhang.
@@ -87,6 +87,16 @@ Inhalt geändert
 
 KB 21.12.2024
 
+17.06.2025
+
+01.07.2025
+
+Anhang 1
+
+Inhalt geändert
+
+KB 21.06.2025
+
 2
 
 834.420
@@ -133,6 +143,16 @@ Anhang 1
 Inhalt geändert
 
 KB 21.12.2024
+
+Anhang 1
+
+17.06.2025
+
+01.07.2025
+
+Inhalt geändert
+
+KB 21.06.2025
 
 3
 
@@ -227,7 +247,7 @@ Pflegeheim
 Plätze in Pflegewohngruppen
 
 Anhang
-Liste der Pflegeheime für den Kanton Basel-Stadt 2025 (Stand 1. Januar 2025) 1)
+Liste der Pflegeheime für den Kanton Basel-Stadt 2025 (Stand 1. Juli 2025) 1)
 
 15
 
@@ -237,7 +257,7 @@ Liste der Pflegeheime für den Kanton Basel-Stadt 2025 (Stand 1. Januar 2025) 1)
 
 2
 
-Fassung vom 17. Dezember 2024, in Kraft seit 1. Januar 2025 (KB 21.12.2024)
+Fassung vom 17. Juni 2025, in Kraft seit 1. Juli 2025 (KB 21.06.2025)
 Zusätzliche 30 Pflegeplätze sind auf der Pflegeheimliste Basel-Landschaft aufgeführt.
 
 1
@@ -544,7 +564,7 @@ Neues Marthastift
 Friedrich Miescher-Str. 1
 4056 Basel
 
-109
+111
 
 Pflegeheim Momo
 
@@ -570,19 +590,19 @@ Nichttarifplätze
 
 Entlastungsplätze
 
-7
+6
 
 Suchtplätze
 
 psychogeriatrische Plätze
 
-99
+108
 
 Psychiatrieplätze
 
 Plätze in Pflegewohngruppen
 
-132
+129
 
 Plätze in Demenzabteilungen
 
@@ -602,9 +622,7 @@ Plätze Total
 
 Pflegeheimliste: RRB
 
-2
-
-10
+1
 
 4
 
@@ -612,7 +630,7 @@ Pflegeheimliste: RRB
 
 24
 
-73
+75
 
 25
 
@@ -822,21 +840,21 @@ Giornicostrasse 144
 42
 42
 
-3002
-2235
+3001
+2244
 
 Plätze in Pflegewohngruppen
 
 psychogeriatrische Plätze
 
 Plätze in Demenzabteilungen
-
 Psychiatrieplätze
 Suchtplätze
 Entlastungsplätze
 Nichttarifplätze
 
 Total
+
 Adresse
 
 Pflegeheim
@@ -844,12 +862,12 @@ Pflegeheim
 Pflegeheimliste: RRB
 Anhang 834.420
 
-132
+131
 202
-169
+171
 43
 24
-36
-161
+35
+151
 
 8
