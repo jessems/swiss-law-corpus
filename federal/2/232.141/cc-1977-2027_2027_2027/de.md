@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1977/2027_2027_2027"
 title: "Verordnung vom 19. Oktober 1977 über die Erfindungspatente (Patentverordnung, PatV)"
 short: "PatV"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/2027_2027_2027/20220101/de/xml/fedlex-data-admin-ch-eli-cc-1977-2027_2027_2027-20220101-de-xml-6.xml"
+version: "2025-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/2027_2027_2027/20250701/de/xml/fedlex-data-admin-ch-eli-cc-1977-2027_2027_2027-20250701-de-xml-7.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Erfindungspatente
 
 (Patentverordnung, PatV<sup>[^1]</sup>)
 
-vom 19. Oktober 1977 (Stand am 1. Januar 2022)
+vom 19. Oktober 1977 (Stand am 1. Juli 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -1459,51 +1459,84 @@ Ist das begünstigte Land Mitglied der WTO, so teilt das IGE dem TRIPS-Rat die E
 
 <sup>3</sup> Die Gerichte stellen dem IGE die zur Erfüllung dieser Informations- und Notifikationspflicht notwendigen Angaben zu.
 
-# Sechster Titel:[^242] Hilfeleistung des Bundesamts für Zoll und Grenzsicherheit
+# Sechster Titel: Hilfeleistung beim Verbringen von Waren ins Zollgebiet oder aus dem Zollgebiet[^242]
 
-###### Art. 112 Bereich
+###### Art. 112[^243] Geltungsbereich
 
-Die Hilfeleistung des BAZG erstreckt sich auf das Verbringen von Waren, die ein in der Schweiz gültiges Patent verletzen, ins oder aus dem Zollgebiet.
+Dieser Titel gilt für Hilfeleistungen beim Verbringen von Waren ins Zollgebiet oder aus dem Zollgebiet, die ein in der Schweiz gültiges Patent verletzen.
 
-###### Art. 112a Antrag auf Hilfeleistung
+###### Art. 112a[^244] Kleinsendung
 
-<sup>1</sup> Der Patentinhaber oder der klageberechtigte Lizenznehmer (Antragsteller) muss den Antrag auf Hilfeleistung bei der Oberzolldirektion stellen.
+Als Kleinsendung gilt eine Sendung, die höchstens drei Einheiten enthält und deren Bruttogewicht weniger als fünf Kilogramm beträgt.
 
-<sup>1bis</sup> Die Oberzolldirektion entscheidet spätestens 40 Tage nach Erhalt der vollständigen Unterlagen über den Antrag.[^243]
+###### Art. 112b[^245] Antrag auf Hilfeleistung
 
-<sup>2</sup> Der Antrag gilt während zwei Jahren, wenn er nicht für eine kürzere Geltungsdauer gestellt wird. Er kann erneuert werden.
+<sup>1</sup> Der Patentinhaber oder der klageberechtigte Lizenznehmer (Antragsteller) muss den Antrag auf Hilfeleistung beim BAZG stellen.
 
-###### Art. 112b Zurückbehalten von Waren
+<sup>2</sup> Das BAZG entscheidet spätestens 40 Tage nach Erhalt der Unterlagen über den Antrag, sobald diese dem BAZG vollständig vorliegen.
 
-<sup>1</sup> Behält die Zollstelle Waren zurück, so verwahrt sie sie gegen Gebühr selbst oder gibt sie auf Kosten des Antragstellers einer Drittperson in Verwahrung.
+<sup>3</sup> Der genehmigte Antrag gilt zwei Jahre, wenn er nicht für eine kürzere Geltungsdauer gestellt wird. Er kann erneuert werden.
 
-<sup>2</sup> Sie teilt dem Antragsteller Name und Adresse des Anmelders, Besitzers oder Eigentümers, eine genaue Beschreibung, die Menge sowie den Absender im In- oder Ausland der zurückbehaltenen Ware mit.
+###### Art. 112c[^246] Zurückbehalten von Waren
 
-<sup>3</sup> Steht schon vor Ablauf der Frist nach Artikel 86*c* Absatz 2 oder 3 PatG fest, dass der Antragsteller keine vorsorgliche Massnahme erwirken kann, so gibt die Zollstelle die Ware unverzüglich frei.
+<sup>1</sup> Behält das BAZG Waren zurück, so verwahrt es diese gegen eine Gebühr oder gibt sie auf Kosten des Antragstellers einer Drittperson zur Verwahrung.
 
-###### Art. 112c Proben oder Muster
+<sup>2</sup> Es teilt dem Antragsteller Name und Adresse des Anmelders, Besitzers oder Eigentümers, eine genaue Beschreibung, die Menge sowie den Absender der zurückbehaltenen Ware mit.
 
-<sup>1</sup> Der Antragsteller kann die Übergabe oder Zusendung von Proben oder Mustern zur Prüfung oder die Besichtigung der Ware beantragen. Anstelle von Proben oder Mustern kann das BAZG dem Antragsteller auch Fotografien der zurückbehaltenen Ware übergeben, wenn diese eine Prüfung durch den Antragsteller ermöglichen.
+<sup>3</sup> Handelt es sich um eine Kleinsendung und wurde diese im vereinfachten Verfahren vernichtet, so teilt es dem Antragsteller die Menge und die Art sowie den Absender der vernichteten Ware mit.
 
-<sup>2</sup> Der Antrag kann zusammen mit dem Antrag auf Hilfeleistung bei der Oberzoll­direktion oder während des Zurückbehaltens der Ware direkt bei der Zollstelle gestellt werden, welche die Ware zurückbehält.
+<sup>4</sup> Steht schon vor Ablauf der Frist nach Artikel 86*c* Absatz 3 beziehungsweise 4 PatG fest, dass der Antragsteller keine vorsorglichen Massnahmen erwirken kann, so wird die Ware sogleich freigegeben.
 
-###### Art. 112d Wahrung von Fabrikations- und Geschäftsgeheimnissen
+###### Art. 112d[^247] Übertragung der Zuständigkeit bei Kleinsendungen
 
-<sup>1</sup> Das BAZG weist den Anmelder, Besitzer oder Eigentümer der Ware auf die Möglichkeit hin, einen begründeten Antrag auf Verweigerung der Entnahme von Proben oder Mustern zu stellen. Es setzt ihm für die Stellung des Antrags eine angemessene Frist.
+<sup>1</sup> Handelt es sich bei der zurückbehaltenen Ware um eine Kleinsendung, so überträgt das BAZG die Zuständigkeit für den Vollzug des Verfahrens dem IGE und übergibt diesem oder einer von diesem bezeichneten Drittperson die Ware zur Verwahrung.
 
-<sup>2</sup> Gestattet das BAZG dem Antragsteller die Besichtigung der zurückbehaltenen Ware, so nimmt es bei der Festlegung des Zeitpunkts auf die Interessen des Antragstellers und des Anmelders, Besitzers oder Eigentümers angemessen Rücksicht.
+<sup>2</sup> Ist das IGE der Antragsteller, so bleibt das BAZG zuständig.
 
-###### Art. 112e Aufbewahrung von Beweismitteln bei Vernichtung der Ware
+###### Art. 112e[^248] Proben oder Muster
 
-<sup>1</sup> Das BAZG bewahrt die entnommenen Proben oder Muster während eines Jahres ab der Benachrichtigung des Anmelders, Besitzers oder Eigentümers nach Artikel 86*c* Absatz 1 PatG auf. Nach Ablauf dieser Frist fordert es den Anmelder, Besitzer oder Eigentümer auf, die Proben oder Muster in seinen Besitz zu nehmen oder die Kosten der weiteren Aufbewahrung zu tragen. Ist der Anmelder, Besitzer oder Eigentümer dazu nicht bereit oder lässt er sich innerhalb von 30 Tagen nicht vernehmen, so vernichtet das BAZG die Proben oder Muster.
+<sup>1</sup> Der Antragsteller kann die Übergabe oder Zusendung von Proben oder Mustern zur Prüfung oder die Besichtigung der Ware beantragen.
+
+<sup>2</sup> Das BAZG kann dem Antragsteller anstelle der Proben oder Muster auch Fotografien der zurückbehaltenen Ware übergeben, wenn diese eine Prüfung ermöglichen.
+
+<sup>3</sup> Der Antrag kann zusammen mit dem Antrag auf Hilfeleistung beim BAZG oder, während die Ware zurückbehalten wird, bei der zuständigen Behörde gestellt werden.
+
+###### Art. 112f[^249] Wahrung von Fabrikations- und Geschäftsgeheimnissen
+
+<sup>1</sup> Der Anmelder, Besitzer oder Eigentümer der Ware kann dem BAZG beantragen, die Entnahme von Proben oder Mustern zu verweigern. Der Antrag ist zu begründen.
+
+<sup>2</sup> Das BAZG informiert den Anmelder, Besitzer oder Eigentümer der Ware über die Möglichkeit nach Absatz 1 und gewährt ihm eine angemessene Frist.
+
+<sup>3</sup> Gestattet es dem Antragsteller, die zurückbehaltene Ware zu besichtigen, so berücksichtigt es bei der Festlegung des Zeitpunkts angemessen die Interessen des Antragstellers sowie des Anmelders, Besitzers oder Eigentümers.
+
+###### Art. 112g[^250] Aufbewahrung von Beweismitteln bei Vernichtung der Ware
+
+<sup>1</sup> Das BAZG bewahrt die Proben oder Muster ab dem Zeitpunkt der Mitteilung an den Anmelder, Besitzer oder Eigentümer, dass die Ware zurückbehalten wird, ein Jahr auf. Nach Ablauf dieser Frist fordert es den Anmelder, Besitzer oder Eigentümer auf, die Proben oder Muster in Besitz zu nehmen oder die Kosten der weiteren Aufbewahrung zu tragen. Kommt der Anmelder, Besitzer oder Eigentümer der Aufforderung nicht nach oder gibt er innerhalb von 30 Tagen keine Antwort, so vernichtet das BAZG die Proben oder Muster.
 
 <sup>2</sup> Das BAZG kann anstelle der Entnahme von Proben oder Mustern Fotografien der vernichteten Ware erstellen, soweit damit der Zweck der Sicherung von Beweismitteln gewährleistet ist.
 
-###### Art. 112f Gebühren
+###### Art. 112h[^251] Bearbeitung, Bekanntgabe und Aufbewahrung von Personendaten und Daten juristischer Personen
 
-Die Gebühren für die Hilfeleistung des BAZG richten sich nach der Verordnung vom 4. April 2007[^244] über die Gebühren des Bundesamts für Zoll und Grenzsicherheit.
+<sup>1</sup>
 
-###### Art. 113[^245]
+Die für den Vollzug der Hilfeleistung zuständigen Behörden sind berechtigt, die folgenden Personendaten und Daten juristischer Personen, die Personen betreffen, die am Verbringen von Waren ins Zollgebiet oder aus dem Zollgebiet oder an der Hilfeleistung beteiligt sind, für die Zwecke nach den Artikeln 86*a*–86*l* PatG zu bearbeiten, insbesondere im Zusammenhang mit der Bearbeitung von Anträgen auf Hilfeleistung, mit der Meldung verdächtiger Sendungen, mit dem Zurückbehalten oder der Vernichtung von Waren sowie mit der Entnahme oder dem Versand von Proben und Mustern:
+
+- a. Personalien des Antragstellers, Absenders, Anmelders, Besitzers oder Eigentümers der Ware, insbesondere dessen Name und Vorname oder Firma und Adresse;
+- b. Angaben und Dokumente zu den Anträgen nach Artikel 86*b* PatG;
+- c. Angaben und Dokumente zu den nach Artikel 86*c* PatG zurückbehaltenen Waren;
+- d. Angaben und Dokumente zur Hilfeleistung, einschliesslich des Zurückbehaltens und der Vernichtung von Waren sowie der Entnahme und des Versands von Proben und Mustern.
+
+<sup>2</sup> Ist das IGE für den Vollzug des Verfahrens zuständig, so gibt das BAZG diesem die erforderlichen Daten nach Absatz 1 bekannt.
+
+<sup>3</sup> Die zuständigen Behörden dürfen die Daten so lange aufbewahren, wie es der Bearbeitungszweck erfordert, höchstens jedoch fünf Jahre, nachdem die Geltungsdauer eines Antrags auf Hilfeleistung abgelaufen oder die Hilfeleistung erfolgt ist.
+
+###### Art. 112i[^252] Gebühren
+
+<sup>1</sup> Die Gebühren für die Hilfeleistung des BAZG richten sich nach der Verordnung vom 4. April 2007[^253] über die Gebühren des Bundesamts für Zoll und Grenzsicherheit.
+
+<sup>2</sup> Ist das IGE für den Vollzug des Verfahrens zuständig, so richten sich die Gebühren nach der GebV-IGE[^254].
+
+###### Art. 113[^255]
 
 # Siebenter Titel: Europäische Patentanmeldungen und europäische Patente
 
@@ -1519,9 +1552,9 @@ Die Gebühren für die Hilfeleistung des BAZG richten sich nach der Verordnung v
 
 <sup>2</sup> Das IGE vermerkt auf den Unterlagen der Anmeldung den Tag, an dem sie bei ihm eingegangen sind.
 
-<sup>3</sup> Die nach dem Europäischen Patentübereinkommen vom 5. Oktober 1973[^246] zu entrichtenden Gebühren sind unmittelbar an das Europäische Patentamt zu zahlen.
+<sup>3</sup> Die nach dem Europäischen Patentübereinkommen vom 5. Oktober 1973[^256] zu entrichtenden Gebühren sind unmittelbar an das Europäische Patentamt zu zahlen.
 
-###### Art. 116[^247]
+###### Art. 116[^257]
 
 ###### Art. 117 Register und Aktenheft
 
@@ -1530,32 +1563,32 @@ Die Gebühren für die Hilfeleistung des BAZG richten sich nach der Verordnung v
 In das schweizerische Register für europäische Patente (Art. 117 PatG) werden eingetragen:
 
 - a. die bei Erteilung im europäischen Patentregister vermerkten Angaben;
-- b.[^248] Angaben, die über das Einspruchs-, Beschränkungs- oder Widerrufsverfahren im europäischen Patentregister vermerkt werden;
+- b.[^258] Angaben, die über das Einspruchs-, Beschränkungs- oder Widerrufsverfahren im europäischen Patentregister vermerkt werden;
 - c. im Übrigen die für schweizerische Patente vorgesehenen Angaben.
 
-<sup>2</sup> Das IGE trägt die Angaben in der Verfahrenssprache des Europäischen Patentamts ein; ist diese Englisch, so trägt es die Angaben in deutscher Sprache ein, solange der Patentinhaber nicht die Eintragung in französischer Sprache verlangt.[^249]
+<sup>2</sup> Das IGE trägt die Angaben in der Verfahrenssprache des Europäischen Patentamts ein; ist diese Englisch, so trägt es die Angaben in deutscher Sprache ein, solange der Patentinhaber nicht die Eintragung in französischer Sprache verlangt.[^259]
 
 <sup>3</sup> Die Sprache nach Absatz 2 wird Verfahrenssprache (Art. 4).
 
 <sup>4</sup> Das IGE führt für jedes europäische Patent ein Aktenheft.
 
-###### Art. 117a[^250] Patentzeichen
+###### Art. 117a[^260] Patentzeichen
 
 Bei europäischen Patenten mit Wirkung für die Schweiz besteht das Patentzeichen (Art. 11 PatG) aus dem Vermerk «EP/CH», gefolgt von der Patentnummer.
 
-###### Art. 118[^251] Umwandlung
+###### Art. 118[^261] Umwandlung
 
 <sup>1</sup>
 
-Wird eine europäische Patentanmeldung in eine schweizerische Anmeldung umgewandelt, so setzt das IGE dem Anmelder eine Frist von zwei Monaten, innerhalb deren folgende Handlungen vorzunehmen sind:[^252]
+Wird eine europäische Patentanmeldung in eine schweizerische Anmeldung umgewandelt, so setzt das IGE dem Anmelder eine Frist von zwei Monaten, innerhalb deren folgende Handlungen vorzunehmen sind:[^262]
 
 - a. Zahlung der Anmeldegebühr (Art. 17*a* Abs. 1 Bst. a);
 - b. Einreichung der Übersetzung (Art. 123 PatG);
-- c.[^253] Bezeichnung eines Zustellungsdomizils in der Schweiz (Art. 13 PatG).
+- c.[^263] Bezeichnung eines Zustellungsdomizils in der Schweiz (Art. 13 PatG).
 
 <sup>2</sup> Bereits fällige Jahresgebühren sind innerhalb von sechs Monaten nach entsprechender Aufforderung durch das IGE zu zahlen; erfolgt die Zahlung in den letzten drei Monaten, so ist ein Zuschlag zu entrichten.
 
-###### Art. 118a[^254] Jahresgebühren
+###### Art. 118a[^264] Jahresgebühren
 
 Für das europäische Patent sind alljährlich im Voraus Jahresgebühren an das IGE zu zahlen, erstmals für das Patentjahr, das dem Hinweis auf die Erteilung des europäischen Patentes im Europäischen Patentblatt folgt, frühestens jedoch ab Beginn des vierten Jahres nach der Anmeldung.
 
@@ -1565,13 +1598,13 @@ Für das europäische Patent sind alljährlich im Voraus Jahresgebühren an das 
 
 ###### Art. 119
 
-<sup>1</sup> Dieser Titel gilt für internationale Anmeldungen, für die das IGE Anmeldeamt, Bestimmungsamt oder ausgewähltes Amt ist.[^255]
+<sup>1</sup> Dieser Titel gilt für internationale Anmeldungen, für die das IGE Anmeldeamt, Bestimmungsamt oder ausgewähltes Amt ist.[^265]
 
 <sup>2</sup> Die übrigen Bestimmungen dieser Verordnung gelten, soweit sich aus Artikel 131 PatG und diesem Titel nichts anderes ergibt.
 
 ## Zweites Kapitel: Das IGE als Anmeldeamt
 
-###### Art. 120[^256] Einreichung der internationalen Anmeldung
+###### Art. 120[^266] Einreichung der internationalen Anmeldung
 
 <sup>1</sup> Die beim IGE eingereichte internationale Anmeldung muss in deutscher, französischer oder englischer Sprache abgefasst sein.
 
@@ -1579,27 +1612,27 @@ Für das europäische Patent sind alljährlich im Voraus Jahresgebühren an das 
 
 ###### Art. 121 Übermittlungs- und Recherchengebühr
 
-<sup>1</sup> Die Übermittlungsgebühr (Art. 133 Abs. 2 PatG) ist innert einem Monat seit dem Eingang der internationalen Anmeldung beim IGE zu zahlen.[^257]
+<sup>1</sup> Die Übermittlungsgebühr (Art. 133 Abs. 2 PatG) ist innert einem Monat seit dem Eingang der internationalen Anmeldung beim IGE zu zahlen.[^267]
 
-<sup>2</sup> Absatz 1 gilt sinngemäss für die Recherchengebühr, deren Betrag sich nach der Vereinbarung mit der für die Schweiz zuständigen internationalen Recherchenbehörde richtet. Das IGE veröffentlicht im Publikationsorgan den Betrag der von der internationalen Behörde festgesetzten Recherchengebühr.[^258]
+<sup>2</sup> Absatz 1 gilt sinngemäss für die Recherchengebühr, deren Betrag sich nach der Vereinbarung mit der für die Schweiz zuständigen internationalen Recherchenbehörde richtet. Das IGE veröffentlicht im Publikationsorgan den Betrag der von der internationalen Behörde festgesetzten Recherchengebühr.[^268]
 
-###### Art. 122[^259] Weitere Gebühren
+###### Art. 122[^269] Weitere Gebühren
 
-<sup>1</sup> Die Entrichtung weiterer Gebühren richtet sich nach der Ausführungsordnung vom 19. Juni 1970[^260] zum Vertrag über die internationale Zusammenarbeit auf dem Gebiet des Patentwesens (Ausführungsordnung zum Zusammenarbeitsvertrag).
+<sup>1</sup> Die Entrichtung weiterer Gebühren richtet sich nach der Ausführungsordnung vom 19. Juni 1970[^270] zum Vertrag über die internationale Zusammenarbeit auf dem Gebiet des Patentwesens (Ausführungsordnung zum Zusammenarbeitsvertrag).
 
 <sup>2</sup> Es gelten die im Gebührenverzeichnis der Ausführungsordnung zum Zusammenarbeitsvertrag angegebenen Gebührenbeträge.
 
-###### Art. 122a[^261]
+###### Art. 122a[^271]
 
-###### Art. 122b[^262] Wiederherstellung des Prioritätsrechts
+###### Art. 122b[^272] Wiederherstellung des Prioritätsrechts
 
-<sup>1</sup> Das IGE setzt den Anmelder nach Massgabe der Regel 26<sup>bis</sup>.3 der Ausführungsordnung zum Zusammenarbeitsvertrag[^263] gegen Bezahlung einer Gebühr in die Prioritätsfrist ein, wenn der Anmelder trotz Beachtung aller nach den gegebenen Umständen gebotenen Sorgfalt an der Einhaltung dieser Frist verhindert worden ist.
+<sup>1</sup> Das IGE setzt den Anmelder nach Massgabe der Regel 26<sup>bis</sup>.3 der Ausführungsordnung zum Zusammenarbeitsvertrag[^273] gegen Bezahlung einer Gebühr in die Prioritätsfrist ein, wenn der Anmelder trotz Beachtung aller nach den gegebenen Umständen gebotenen Sorgfalt an der Einhaltung dieser Frist verhindert worden ist.
 
 <sup>2</sup> Die Entscheidung des IGE ist endgültig.
 
 ## Drittes Kapitel: Das IGE als Bestimmungsamt
 
-###### Art. 123[^264] Vorläufiger Schutz
+###### Art. 123[^274] Vorläufiger Schutz
 
 <sup>1</sup>
 
@@ -1616,7 +1649,7 @@ Ist eine internationale Anmeldung nicht in einer schweizerischen Amtssprache ver
 
 <sup>5</sup> Wird die Übersetzung berichtigt, so gelten die Absätze 1–4 sinngemäss.
 
-###### Art. 124[^265] Voraussetzungen für den Eintritt in die nationale Phase
+###### Art. 124[^275] Voraussetzungen für den Eintritt in die nationale Phase
 
 <sup>1</sup>
 
@@ -1629,23 +1662,23 @@ Der Anmelder muss dem IGE innerhalb von 30 Monaten ab dem Anmelde- oder Priorit�
 
 <sup>2</sup> Hat der Anmelder nicht innerhalb der Frist die Voraussetzungen nach Absatz 1 erfüllt, so gilt die internationale Anmeldung mit Wirkung für die Schweiz als zurückgezogen.
 
-<sup>3</sup> Hat der Anmelder keinen Wohnsitz oder Sitz in der Schweiz, so muss er innerhalb der Frist nach Absatz 1 ein Zustelldomizil in der Schweiz bezeichnen (Art. 13 PatG). Hat er innerhalb dieser Frist kein Zustelldomizil in der Schweiz bezeichnet, so setzt ihm das IGE hierzu eine Frist von zwei Monaten. Wird diese Frist nicht eingehalten, so tritt das IGE auf die Anmeldung nicht ein.[^266]
+<sup>3</sup> Hat der Anmelder keinen Wohnsitz oder Sitz in der Schweiz, so muss er innerhalb der Frist nach Absatz 1 ein Zustelldomizil in der Schweiz bezeichnen (Art. 13 PatG). Hat er innerhalb dieser Frist kein Zustelldomizil in der Schweiz bezeichnet, so setzt ihm das IGE hierzu eine Frist von zwei Monaten. Wird diese Frist nicht eingehalten, so tritt das IGE auf die Anmeldung nicht ein.[^276]
 
 <sup>4</sup> Ist der Prioritätsbeleg nicht innerhalb von 16 Monaten ab dem Prioritätsdatum beim Anmeldeamt oder beim internationalen Büro eingereicht worden, so ist das Prioritätsrecht verwirkt.
 
 <sup>5</sup> Ist der Prioritätsbeleg nicht in einer schweizerischen Amtssprache oder in englischer Sprache abgefasst, so gilt Artikel 52 Absatz 1 sinngemäss.
 
-###### Art. 125[^267] Wiederherstellung des Prioritätsrechts
+###### Art. 125[^277] Wiederherstellung des Prioritätsrechts
 
-Das IGE setzt den Anmelder nach Massgabe der Regel 49<sup>ter</sup>.2 der Ausführungsordnung zum Zusammenarbeitsvertrag[^268] gegen Bezahlung einer Gebühr in die Prioritätsfrist ein, wenn der Anmelder trotz Beachtung aller nach den gegebenen Umständen gebotenen Sorgfalt an der Einhaltung dieser Frist verhindert worden ist.
+Das IGE setzt den Anmelder nach Massgabe der Regel 49<sup>ter</sup>.2 der Ausführungsordnung zum Zusammenarbeitsvertrag[^278] gegen Bezahlung einer Gebühr in die Prioritätsfrist ein, wenn der Anmelder trotz Beachtung aller nach den gegebenen Umständen gebotenen Sorgfalt an der Einhaltung dieser Frist verhindert worden ist.
 
-## Viertes Kapitel:[^269] Das IGE als ausgewähltes Amt[^270]
+## Viertes Kapitel:[^279] Das IGE als ausgewähltes Amt[^280]
 
 ###### Art. 125a Übersetzung der Anlagen zum internationalen vorläufigen <br>Prüfungsbericht
 
-<sup>1</sup> Ist nach Artikel 138 Buchstabe d PatG eine Übersetzung einzureichen, so sind die Anlagen zum internationalen vorläufigen Prüfungsbericht innerhalb von 30 Monaten ab dem Anmelde- oder Prioritätsdatum in die gleiche schweizerische Amtssprache wie die der internationalen Anmeldung zu übersetzen.[^271]
+<sup>1</sup> Ist nach Artikel 138 Buchstabe d PatG eine Übersetzung einzureichen, so sind die Anlagen zum internationalen vorläufigen Prüfungsbericht innerhalb von 30 Monaten ab dem Anmelde- oder Prioritätsdatum in die gleiche schweizerische Amtssprache wie die der internationalen Anmeldung zu übersetzen.[^281]
 
-<sup>2</sup> Wird die Frist nach Absatz 1 nicht eingehalten, so räumt das IGE dem Anmelder eine Nachfrist von zwei Monaten ein. Wird diese Nachfrist nicht eingehalten, so tritt das IGE auf die Anmeldung nicht ein.[^272]
+<sup>2</sup> Wird die Frist nach Absatz 1 nicht eingehalten, so räumt das IGE dem Anmelder eine Nachfrist von zwei Monaten ein. Wird diese Nachfrist nicht eingehalten, so tritt das IGE auf die Anmeldung nicht ein.[^282]
 
 ###### Art. 125b Inhalt des Aktenhefts und Akteneinsicht
 
@@ -1653,35 +1686,35 @@ Das IGE setzt den Anmelder nach Massgabe der Regel 49<sup>ter</sup>.2 der Ausfü
 
 <sup>2</sup> Sobald die internationale Anmeldung in die nationale Phase eingetreten ist, steht das Aktenheft jedermann zur Einsichtnahme offen.
 
-###### Art. 125c[^273] Wiederherstellung des Prioritätsrechts
+###### Art. 125c[^283] Wiederherstellung des Prioritätsrechts
 
-Das IGE setzt den Anmelder nach Massgabe der Regel 49<sup>ter</sup>.2 der Ausführungsordnung zum Zusammenarbeitsvertrag[^274] gegen Bezahlung einer Gebühr in die Prioritätsfrist ein, wenn der Anmelder trotz Beachtung aller nach den gegebenen Umständen gebotenen Sorgfalt an der Einhaltung dieser Frist verhindert worden ist.
+Das IGE setzt den Anmelder nach Massgabe der Regel 49<sup>ter</sup>.2 der Ausführungsordnung zum Zusammenarbeitsvertrag[^284] gegen Bezahlung einer Gebühr in die Prioritätsfrist ein, wenn der Anmelder trotz Beachtung aller nach den gegebenen Umständen gebotenen Sorgfalt an der Einhaltung dieser Frist verhindert worden ist.
 
 # Neunter Titel: Recherchen internationaler Art
 
 ###### Art. 126 Voraussetzungen
 
-<sup>1</sup> Für eine schweizerische Erstanmeldung kann eine Recherche internationaler Art im Sinne von Artikel 15 Absatz 5 des PCT[^275] beantragt werden.[^276]
+<sup>1</sup> Für eine schweizerische Erstanmeldung kann eine Recherche internationaler Art im Sinne von Artikel 15 Absatz 5 des PCT[^285] beantragt werden.[^286]
 
-<sup>2</sup> Der Antrag ist innert sechs Monaten seit dem Anmeldedatum beim IGE zu stellen. Gleichzeitig ist die Gebühr für eine Recherche internationaler Art zu zahlen. Deren Betrag wird, sofern die GebV-IGE nichts anderes vorsieht, von der für die Schweiz zuständigen internationalen Recherchenbehörde festgesetzt.[^277]
+<sup>2</sup> Der Antrag ist innert sechs Monaten seit dem Anmeldedatum beim IGE zu stellen. Gleichzeitig ist die Gebühr für eine Recherche internationaler Art zu zahlen. Deren Betrag wird, sofern die GebV-IGE nichts anderes vorsieht, von der für die Schweiz zuständigen internationalen Recherchenbehörde festgesetzt.[^287]
 
 <sup>3</sup> Ist die Sprache der Anmeldung nicht eine Arbeitssprache der für die Schweiz zuständigen internationalen Recherchenbehörde, so ist gleichzeitig eine Übersetzung in eine Arbeitssprache einzureichen.
 
 <sup>4</sup> Das IGE prüft nicht, ob die Anmeldung und die Übersetzung den übrigen Voraussetzungen des Zusammenarbeitsvertrages, insbesondere den für internationale Anmeldungen geltenden Formvorschriften entspricht.
 
-<sup>5</sup> Die Recherche internationaler Art wird auf der Grundlage der technischen Unterlagen in der nach der Eingangs- und Formalprüfung (Art. 46–50) gegebenenfalls geänderten Fassung durchgeführt.[^278]
+<sup>5</sup> Die Recherche internationaler Art wird auf der Grundlage der technischen Unterlagen in der nach der Eingangs- und Formalprüfung (Art. 46–50) gegebenenfalls geänderten Fassung durchgeführt.[^288]
 
-<sup>6</sup> Die Recherche internationaler Art wird auf Antrag auf der Grundlage der in englischer Sprache eingereichten technischen Unterlagen durchgeführt, wenn die technischen Unterlagen den übrigen Anforderungen der Artikel 46–50 genügen.[^279]
+<sup>6</sup> Die Recherche internationaler Art wird auf Antrag auf der Grundlage der in englischer Sprache eingereichten technischen Unterlagen durchgeführt, wenn die technischen Unterlagen den übrigen Anforderungen der Artikel 46–50 genügen.[^289]
 
-###### Art. 127[^280] Verfahren
+###### Art. 127[^290] Verfahren
 
 <sup>1</sup> Sind die Voraussetzungen nach Artikel 126 erfüllt, so leitet das IGE die erforderlichen Akten der zuständigen internationalen Recherchenbehörde zu.
 
 <sup>2</sup> Es stellt den Recherchenbericht zusammen mit einer Kopie der darin erwähnten Schriftstücke dem Anmelder zu; eine Kopie bleibt bei den Akten.
 
-# Zehnter Titel:[^281] Ergänzende Schutzzertifikate für Arzneimittel[^282]
+# Zehnter Titel:[^291] Ergänzende Schutzzertifikate für Arzneimittel[^292]
 
-## Erstes Kapitel:[^283] Geltungsbereich
+## Erstes Kapitel:[^293] Geltungsbereich
 
 ###### Art. 127a
 
@@ -1691,9 +1724,9 @@ Das IGE setzt den Anmelder nach Massgabe der Regel 49<sup>ter</sup>.2 der Ausfü
 
 <sup>3</sup> Die übrigen Bestimmungen dieser Verordnung gelten, soweit im siebenten Titel PatG oder in diesem Titel nichts anderes bestimmt ist.
 
-## Zweites Kapitel: Gesuch um Erteilung des Zertifikats oder um Verlängerung der Schutzdauer[^284]
+## Zweites Kapitel: Gesuch um Erteilung des Zertifikats oder um Verlängerung der Schutzdauer[^294]
 
-###### Art. 127b[^285] Inhalt des Gesuchs und Gebühr
+###### Art. 127b[^295] Inhalt des Gesuchs und Gebühr
 
 <sup>1</sup>
 
@@ -1710,7 +1743,7 @@ Das Gesuch um Verlängerung der Schutzdauer des Zertifikats muss enthalten:
 - a. den entsprechenden Antrag;
 - b. den Nachweis, wann das Gesuch um Zulassung des Arzneimittels für die Schweiz mit dem Erzeugnis und dem zugehörigen pädiatrischen Prüfkonzept (Art. 140*n* Abs. 1 Bst a PatG) eingereicht wurde;
 - c. die Bestätigung des Schweizerischen Heilmittelinstituts nach Artikel 140*n*Absatz 1 Buchstabe a PatG;
-- d.[^286] den Nachweis, wann das Gesuch nach Artikel 140*n* Absatz 1 Buchstabe b PatG eingereicht wurde, oder eine Erklärung, dass kein entsprechendes Gesuch eingereicht wurde, das älter ist als das schweizerische.
+- d.[^296] den Nachweis, wann das Gesuch nach Artikel 140*n* Absatz 1 Buchstabe b PatG eingereicht wurde, oder eine Erklärung, dass kein entsprechendes Gesuch eingereicht wurde, das älter ist als das schweizerische.
 
 <sup>3</sup> Die Gebühr für die Anmeldung des Zertifikats und die Gebühr für das Gesuch um Verlängerung der Schutzdauer müssen innerhalb der vom IGE angesetzten Frist bezahlt werden.
 
@@ -1720,23 +1753,23 @@ Das Gesuch um Verlängerung der Schutzdauer des Zertifikats muss enthalten:
 
 Der Antrag auf Erteilung des Zertifikats muss folgende Angaben enthalten:
 
-- a.[^287] den Namen oder die Firma sowie die Adresse des Gesuchstellers und gegebenenfalls dessen Zustellungsdomizil in der Schweiz;
-- b.[^288] wenn der Anmelder einen Vertreter bestellt hat, dessen Namen, Adresse sowie gegebenenfalls dessen Zustellungsdomizil in der Schweiz;
+- a.[^297] den Namen oder die Firma sowie die Adresse des Gesuchstellers und gegebenenfalls dessen Zustellungsdomizil in der Schweiz;
+- b.[^298] wenn der Anmelder einen Vertreter bestellt hat, dessen Namen, Adresse sowie gegebenenfalls dessen Zustellungsdomizil in der Schweiz;
 - c. die Nummer des Patents, auf welchem das Gesuch beruht (Grundpatent);
 - d. den Titel der durch das Grundpatent geschützten Erfindung;
-- e.[^289] das Datum der Zulassung nach Artikel 127*b* Absatz 1 Buchstabe b;
-- f.[^290] die Bezeichnung des von der Zulassung des Arzneimittels für die Schweiz erfassten Erzeugnisses und seine Zulassungsnummer;
-- g.[^291] …
+- e.[^299] das Datum der Zulassung nach Artikel 127*b* Absatz 1 Buchstabe b;
+- f.[^300] die Bezeichnung des von der Zulassung des Arzneimittels für die Schweiz erfassten Erzeugnisses und seine Zulassungsnummer;
+- g.[^301] …
 
 <sup>2</sup>
 
 Der Antrag auf Verlängerung der Schutzdauer des Zertifikats muss zusätzlich folgende Angaben enthalten:
 
 - a. das Datum des Gesuchs um Zulassung des Arzneimittels für die Schweiz mit dem Erzeugnis und dem zugehörigen pädiatrischen Prüfkonzept (Art. 140*n* Abs. 1 Bst. a PatG);
-- b.[^292] das Datum des allfälligen Gesuchs nach Artikel 140*n* Absatz 1 Buchstabe b PatG und die zuständige Behörde;
-- c. falls das Gesuch um Verlängerung der Schutzdauer des Zertifikats nicht zusammen mit dem Gesuch um Erteilung des Zertifikats eingereicht wird: die Nummer des Gesuchs um Erteilung des Zertifikats oder des erteilten Zertifikats und die Angaben nach Absatz 1 Buchstaben a und b.[^293]
+- b.[^302] das Datum des allfälligen Gesuchs nach Artikel 140*n* Absatz 1 Buchstabe b PatG und die zuständige Behörde;
+- c. falls das Gesuch um Verlängerung der Schutzdauer des Zertifikats nicht zusammen mit dem Gesuch um Erteilung des Zertifikats eingereicht wird: die Nummer des Gesuchs um Erteilung des Zertifikats oder des erteilten Zertifikats und die Angaben nach Absatz 1 Buchstaben a und b.[^303]
 
-###### Art. 127d[^294] Veröffentlichung von Angaben über Gesuche
+###### Art. 127d[^304] Veröffentlichung von Angaben über Gesuche
 
 <sup>1</sup>
 
@@ -1757,21 +1790,21 @@ Bei Gesuchen um Verlängerung der Schutzdauer des Zertifikats werden zusätzlich
 
 - a. das Datum der Einreichung des Gesuchs;
 - b. das Datum des Gesuchs um Zulassung des Arzneimittels für die Schweiz mit dem Erzeugnis und dem zugehörigen pädiatrischen Prüfkonzept (Art 140*n* Abs. 1 Bst. a PatG);
-- c.[^295] das Datum des allfälligen Gesuchs nach Artikel 140*n* Absatz 1 Buchstabe b PatG und die zuständige Behörde.
+- c.[^305] das Datum des allfälligen Gesuchs nach Artikel 140*n* Absatz 1 Buchstabe b PatG und die zuständige Behörde.
 
 <sup>3</sup> Die Veröffentlichung erfolgt, nachdem die Prüfung nach Artikel 127*e* abgeschlossen wurde.
 
-## Drittes Kapitel: Prüfung des Gesuchs um Erteilung des Zertifikats oder um Verlängerung der Schutzdauer[^296]
+## Drittes Kapitel: Prüfung des Gesuchs um Erteilung des Zertifikats oder um Verlängerung der Schutzdauer[^306]
 
 ###### Art. 127e Prüfung anlässlich der Einreichung des Gesuchs
 
 <sup>1</sup> Nach Eingang des Gesuchs prüft das IGE, ob die Frist für dessen Einreichung eingehalten ist und ob die Voraussetzungen nach den Artikeln 127*b*und 127*c*erfüllt sind.
 
-<sup>2</sup> Sind die Voraussetzungen nicht erfüllt, so räumt das IGE dem Gesuchsteller eine Frist von zwei Monaten zur Verbesserung ein.[^297]
+<sup>2</sup> Sind die Voraussetzungen nicht erfüllt, so räumt das IGE dem Gesuchsteller eine Frist von zwei Monaten zur Verbesserung ein.[^307]
 
-<sup>3</sup> Wird diese Frist nicht eingehalten, so tritt das IGE auf das Gesuch nicht ein.[^298]
+<sup>3</sup> Wird diese Frist nicht eingehalten, so tritt das IGE auf das Gesuch nicht ein.[^308]
 
-###### Art. 127f[^299] Prüfung der Voraussetzungen für die Erteilung des Zertifikats oder die Verlängerung der Schutzdauer
+###### Art. 127f[^309] Prüfung der Voraussetzungen für die Erteilung des Zertifikats oder die Verlängerung der Schutzdauer
 
 <sup>1</sup> Das IGE prüft, ob die Voraussetzungen für die Erteilung des Zertifikats nach den Artikeln 140*b* und 140*c* Absätze 2 und 3 PatG erfüllt sind.
 
@@ -1779,7 +1812,7 @@ Bei Gesuchen um Verlängerung der Schutzdauer des Zertifikats werden zusätzlich
 
 <sup>3</sup> Sind die Voraussetzungen nach Absatz 1 oder 2 nicht erfüllt, so weist das IGE das Gesuch ab.
 
-## Viertes Kapitel:[^300] Erteilung des Zertifikats und Verlängerung der Schutzdauer
+## Viertes Kapitel:[^310] Erteilung des Zertifikats und Verlängerung der Schutzdauer
 
 ###### Art. 127g
 
@@ -1808,9 +1841,9 @@ Folgende Angaben werden zusätzlich zu den Angaben nach Absatz 2 veröffentlicht
 - a. das Datum der Einreichung des Gesuchs um Verlängerung der Schutzdauer;
 - b. das Datum des Ablaufs der Verlängerung der Schutzdauer des Zertifikats;
 - c. das Datum des Gesuchs um Zulassung des Arzneimittels für die Schweiz mit dem Erzeugnis und dem zugehörigen pädiatrischen Prüfkonzept (Art 140*n* Abs. 1 Bst. a PatG);
-- d.[^301] das Datum des allfälligen Gesuchs nach Artikel 140*n* Absatz 1 Buchstabe b PatG und die zuständige Behörde.
+- d.[^311] das Datum des allfälligen Gesuchs nach Artikel 140*n* Absatz 1 Buchstabe b PatG und die zuständige Behörde.
 
-## Fünftes Kapitel:[^302] Veröffentlichung
+## Fünftes Kapitel:[^312] Veröffentlichung
 
 ###### Art. 127h
 
@@ -1822,7 +1855,7 @@ Wird das Gesuch um Erteilung des Zertifikats oder um Verlängerung der Schutzdau
 
 <sup>1</sup> Das Aktenheft des Zertifikats wird dem Aktenheft des Grundpatents beigefügt.
 
-<sup>2</sup> Es steht jedermann zur Einsicht offen.[^303]
+<sup>2</sup> Es steht jedermann zur Einsicht offen.[^313]
 
 <sup>3</sup> Das Zertifikat erhält die mit einem Zusatz versehene Nummer des Grundpatents.
 
@@ -1840,25 +1873,25 @@ Eingetragen werden die folgenden Angaben:
 - d. das Datum der Einreichung des Gesuchs;
 - e. die Nummer des Grundpatents;
 - f. der Titel der durch das Grundpatent geschützten Erfindung;
-- g.[^304] das Datum der Zulassung nach Artikel 127*b* Absatz 1 Buchstabe b;
-- h.[^305] die Bezeichnung des von der Zulassung eines Arzneimittels für die Schweiz erfassten Erzeugnisses und seine Zulassungsnummer;
-- i.[^306] das Datum der Erteilung oder der Verlängerung der Schutzdauer des Zertifikats;
+- g.[^314] das Datum der Zulassung nach Artikel 127*b* Absatz 1 Buchstabe b;
+- h.[^315] die Bezeichnung des von der Zulassung eines Arzneimittels für die Schweiz erfassten Erzeugnisses und seine Zulassungsnummer;
+- i.[^316] das Datum der Erteilung oder der Verlängerung der Schutzdauer des Zertifikats;
 - k. das Datum des Ablaufs der Schutzdauer des Zertifikats;
 - l. eingeräumte Rechte sowie Verfügungsbeschränkungen von Gerichten oder Zwangsvollstreckungsbehörden;
 - m. Änderungen im Bestand des Zertifikats oder im Recht am Zertifikat;
 - n. Änderungen des Wohnsitzes oder Sitzes des Zertifikatsinhabers;
-- o.[^307] Änderungen betreffend die Person des Vertreters, einschliesslich seines Wohnsitzes oder Sitzes;
-- p.[^308] das Datum des Gesuchs um Zulassung des Arzneimittels für die Schweiz mit dem Erzeugnis und dem zugehörigen pädiatrischen Prüfkonzept (Art 140*n* Abs. 1 Bst. a PatG);
-- q.[^309] das Datum des allfälligen Gesuchs nach Artikel 140*n* Absatz 1 Buchstabe b PatG und die zuständige Behörde;
-- r.[^310] das Datum des Widerrufs.
+- o.[^317] Änderungen betreffend die Person des Vertreters, einschliesslich seines Wohnsitzes oder Sitzes;
+- p.[^318] das Datum des Gesuchs um Zulassung des Arzneimittels für die Schweiz mit dem Erzeugnis und dem zugehörigen pädiatrischen Prüfkonzept (Art 140*n* Abs. 1 Bst. a PatG);
+- q.[^319] das Datum des allfälligen Gesuchs nach Artikel 140*n* Absatz 1 Buchstabe b PatG und die zuständige Behörde;
+- r.[^320] das Datum des Widerrufs.
 
-<sup>3</sup> Das IGE kann weitere Angaben, die es als nützlich erachtet, eintragen oder vormerken.[^311]
+<sup>3</sup> Das IGE kann weitere Angaben, die es als nützlich erachtet, eintragen oder vormerken.[^321]
 
-<sup>4</sup> Eintragungen, welche die Einräumung von Rechten am Grundpatent betreffen, sowie Verfügungsbeschränkungen, die von Gerichten oder Zwangsvollstreckungsbehörden für das Grundpatent angeordnet werden, gelten vermutungsweise für das Zertifikat in gleichem Masse wie für das Grundpatent.[^312]
+<sup>4</sup> Eintragungen, welche die Einräumung von Rechten am Grundpatent betreffen, sowie Verfügungsbeschränkungen, die von Gerichten oder Zwangsvollstreckungsbehörden für das Grundpatent angeordnet werden, gelten vermutungsweise für das Zertifikat in gleichem Masse wie für das Grundpatent.[^322]
 
 ## Siebentes Kapitel: Gebühren
 
-###### Art. 127l[^313] Jahresgebühren
+###### Art. 127l[^323] Jahresgebühren
 
 <sup>1</sup> Die Jahresgebühr für einen Jahresteil beträgt für jeden ganzen oder angebrochenen Monat der Laufzeit des Zertifikats einen Zwölftel der für das entsprechende Jahr geschuldeten Jahresgebühr, aufgerundet auf ganze Franken.
 
@@ -1869,13 +1902,13 @@ Die Jahresgebühren werden am letzten Tag des Monats fällig, in dem:
 - a. die Laufzeit des Zertifikats beginnt;
 - b. das Zertifikat erteilt wird, wenn dies nach Ablauf der Höchstdauer des Patents geschieht.
 
-<sup>3</sup> Wird das Gesuch um Verlängerung der Schutzdauer bis zwei Monate vor Beginn der Laufzeit des Zertifikats eingereicht, so wird die Jahresgebühr für die Verlängerung der Schutzdauer zusammen mit den übrigen Jahresgebühren fällig.[^314]
+<sup>3</sup> Wird das Gesuch um Verlängerung der Schutzdauer bis zwei Monate vor Beginn der Laufzeit des Zertifikats eingereicht, so wird die Jahresgebühr für die Verlängerung der Schutzdauer zusammen mit den übrigen Jahresgebühren fällig.[^324]
 
-<sup>4</sup> Wird das Gesuch um Verlängerung der Schutzdauer weniger als zwei Monate vor Beginn der Laufzeit des Zertifikats eingereicht, so wird die Jahresgebühr für die Verlängerung der Schutzdauer zwei Monate nach dem Eingang des Gesuchs fällig.[^315]
+<sup>4</sup> Wird das Gesuch um Verlängerung der Schutzdauer weniger als zwei Monate vor Beginn der Laufzeit des Zertifikats eingereicht, so wird die Jahresgebühr für die Verlängerung der Schutzdauer zwei Monate nach dem Eingang des Gesuchs fällig.[^325]
 
-<sup>5</sup> Die Jahresgebühren sind spätestens am letzten Tag des sechsten Monats ab der jeweiligen Fälligkeit zu zahlen; erfolgt die Zahlung nach dem letzten Tag des dritten Monats ab der Fälligkeit, so ist ein Zuschlag zu entrichten.[^316]
+<sup>5</sup> Die Jahresgebühren sind spätestens am letzten Tag des sechsten Monats ab der jeweiligen Fälligkeit zu zahlen; erfolgt die Zahlung nach dem letzten Tag des dritten Monats ab der Fälligkeit, so ist ein Zuschlag zu entrichten.[^326]
 
-###### Art. 127m[^317] Rückerstattung der Jahresgebühren
+###### Art. 127m[^327] Rückerstattung der Jahresgebühren
 
 <sup>1</sup> Bei Nichtigkeit eines Zertifikats werden Jahresgebühren zurückerstattet für den Zeitraum zwischen der rechtskräftigen Feststellung der Nichtigkeit des Zertifikats und dem Zeitpunkt, in dem seine Laufzeit geendet hätte.
 
@@ -1896,7 +1929,7 @@ Die Rückerstattung erfolgt nur auf Gesuch hin; dieses ist innerhalb von zwei Mo
 - c. dem Widerruf der Zulassung nach Artikel 127*b*Absatz 1 Buchstabe b;
 - d. dem Ende der Sistierung der Zulassung nach Artikel 127*b* Absatz 1 Buchstabe b.
 
-## Achtes Kapitel:[^318] Widerruf der Verlängerung der Schutzdauer des Zertifikats
+## Achtes Kapitel:[^328] Widerruf der Verlängerung der Schutzdauer des Zertifikats
 
 ###### Art. 127n Form und Inhalt des Antrags
 
@@ -1959,7 +1992,7 @@ Sind die Akten spruchreif, so verfügt das IGE, dass die Verlängerung der Schut
 
 <sup>2</sup> Rechtfertigen es besondere Umstände, so kann das IGE kann von der Rückerstattung der Widerrufsgebühr absehen, insbesondere wenn der Antragsteller das Verfahren mutwillig verzögert hat.
 
-# Elfter Titel:[^319] Pädiatrische ergänzende Schutzzertifikate für Arzneimittel
+# Elfter Titel:[^329] Pädiatrische ergänzende Schutzzertifikate für Arzneimittel
 
 ## Erstes Kapitel: Geltungsbereich
 
@@ -1983,7 +2016,7 @@ Das Gesuch um Erteilung des pädiatrischen Zertifikats muss enthalten:
 - b. eine Kopie der Zulassung des Arzneimittels für die Schweiz mit dem Erzeugnis, für das das Zertifikat erteilt werden soll, und dem zugehörigen pädiatrischen Prüfkonzept nach Artikel 140*t* Absatz 1 Buchstabe a PatG;
 - c. den Nachweis, wann das Gesuch um Zulassung nach Buchstabe b eingereicht wurde;
 - d. die Bestätigung des Schweizerischen Heilmittelinstituts nach Artikel 140*t* Absatz 1 Buchstabe a PatG;
-- e.[^320] den Nachweis, wann das Gesuch nach Artikel 140*t* Absatz 1 Buchstabe b PatG eingereicht wurde, oder eine Erklärung, dass kein entsprechendes Gesuch eingereicht wurde, das älter ist als das schweizerische;
+- e.[^330] den Nachweis, wann das Gesuch nach Artikel 140*t* Absatz 1 Buchstabe b PatG eingereicht wurde, oder eine Erklärung, dass kein entsprechendes Gesuch eingereicht wurde, das älter ist als das schweizerische;
 - f. gegebenenfalls die Zustimmung des Adressaten nach Artikel 140*u* Absatz 3 PatG.
 
 <sup>2</sup> Die Gebühr für das pädiatrische Zertifikat muss innerhalb der vom IGE angesetzten Frist bezahlt werden.
@@ -1998,7 +2031,7 @@ Der Antrag auf Erteilung des pädiatrischen Zertifikats muss folgende Angaben en
 - d. den Titel der durch das Grundpatent geschützten Erfindung;
 - e. das Datum der Zulassung nach Artikel 127*v* Absatz 1 Buchstabe b;
 - f. die Bezeichnung des von der Zulassung des Arzneimittels für die Schweiz erfassten Erzeugnisses und seine Zulassungsnummer;
-- g.[^321] das Datum des allfälligen Gesuchs nach Artikel 140*t* Absatz 1 Buchstabe b PatG und die zuständige Behörde;
+- g.[^331] das Datum des allfälligen Gesuchs nach Artikel 140*t* Absatz 1 Buchstabe b PatG und die zuständige Behörde;
 - h. das Datum des Gesuchs um Zulassung nach Artikel 127*v* Absatz 1 Buchstabe b.
 
 ###### Art. 127x Veröffentlichung von Angaben über Gesuche
@@ -2015,7 +2048,7 @@ Bei Gesuchen um Erteilung des pädiatrischen Zertifikats werden folgende Angaben
 - f. der Titel der durch das Grundpatent geschützten Erfindung;
 - g. das Datum der Zulassung nach Artikel 127*v* Absatz 1 Buchstabe b;
 - h. die Bezeichnung des von der Zulassung des Arzneimittels für die Schweiz erfassten Erzeugnisses und seine Zulassungsnummer;
-- i.[^322] das Datum des allfälligen Gesuchs nach Artikel 140*t* Absatz 1 Buchstabe b PatG und die zuständige Behörde;
+- i.[^332] das Datum des allfälligen Gesuchs nach Artikel 140*t* Absatz 1 Buchstabe b PatG und die zuständige Behörde;
 - j. das Datum des Gesuchs um Zulassung nach Artikel 127*v* Absatz 1 Buchstabe b.
 
 <sup>2</sup> Die Veröffentlichung erfolgt, nachdem die Prüfung nach Artikel 127*y* abgeschlossen wurde.
@@ -2054,7 +2087,7 @@ Folgende Angaben werden veröffentlicht:
 - f. der Titel der durch das Grundpatent geschützten Erfindung;
 - g. das Datum der Zulassung nach Artikel 127*v* Absatz 1 Buchstabe b;
 - h. die Bezeichnung des von der Zulassung des Arzneimittels für die Schweiz erfassten Erzeugnisses und seine Zulassungsnummer;
-- i.[^323] das Datum des allfälligen Gesuchs nach Artikel 140*t* Absatz 1 Buchstabe b PatG und die zuständige Behörde;
+- i.[^333] das Datum des allfälligen Gesuchs nach Artikel 140*t* Absatz 1 Buchstabe b PatG und die zuständige Behörde;
 - j. das Datum des Gesuchs um Zulassung nach Artikel 127*v* Absatz 1 Buchstabe b;
 - k. das Datum des Ablaufs der Schutzdauer des pädiatrischen Zertifikats.
 
@@ -2097,14 +2130,14 @@ Eingetragen werden die folgenden Angaben:
 - l. Änderungen im Bestand des pädiatrischen Zertifikats oder im Recht am pädiatrischen Zertifikat;
 - m. Änderungen des Wohnsitzes oder Sitzes des Inhabers des pädiatrischen Zertifikats;
 - n. Änderungen betreffend die Person des Vertreters, einschliesslich seines Wohnsitzes oder Sitzes;
-- o.[^324] das Datum des allfälligen Gesuchs nach Artikel 140*t* Absatz 1 Buchstabe b PatG und die zuständige Behörde;
+- o.[^334] das Datum des allfälligen Gesuchs nach Artikel 140*t* Absatz 1 Buchstabe b PatG und die zuständige Behörde;
 - p. das Datum des Gesuchs um Zulassung nach Artikel 127*v* Absatz 1 Buchstabe b.
 
 <sup>3</sup> Das IGE kann weitere Angaben, die es als nützlich erachtet, eintragen oder vormerken.
 
 <sup>4</sup> Eintragungen, welche die Einräumung von Rechten am Grundpatent betreffen, sowie Verfügungsbeschränkungen, die von Gerichten oder Zwangsvollstreckungsbehörden für das Grundpatent angeordnet werden, gelten vermutungsweise für das pädiatrische Zertifikat in gleichem Mass wie für das Grundpatent.
 
-# Zwölfter Titel:[^325] Ergänzende Schutzzertifikate für Pflanzenschutzmittel
+# Zwölfter Titel:[^335] Ergänzende Schutzzertifikate für Pflanzenschutzmittel
 
 ###### Art. 127z<sup>sexies</sup> Geltungsbereich
 
@@ -2128,13 +2161,13 @@ Das Gesuch um Erteilung des ergänzenden Schutzzertifikats für Pflanzenschutzmi
 
 Die Artikel 127*a* Absatz 2, 127*c* Absatz 1, 127*d* Absätze 1 und 3, 127*e*, 127*f* Absätze 1 und 3, 127*g*Absätze 1 und 2, 127*h*, 127*i*, 127*k*, 127*l*Absätze 1, 2 und 5 sowie 127*m* gelten sinngemäss.
 
-# Dreizehnter Titel: Schlussbestimmungen[^326]
+# Dreizehnter Titel: Schlussbestimmungen[^336]
 
 ## Erstes Kapitel: Aufhebung bisherigen Rechts
 
 ###### Art. 128
 
-DieVerordnung (1) vom 14. Dezember 1959[^327] und die Verordnung (2) vom 8. September 1959[^328] zum Bundesgesetz über die Erfindungspatente werden aufgehoben.
+DieVerordnung (1) vom 14. Dezember 1959[^337] und die Verordnung (2) vom 8. September 1959[^338] zum Bundesgesetz über die Erfindungspatente werden aufgehoben.
 
 ## Zweites Kapitel: Übergangsbestimmungen
 
@@ -2178,9 +2211,9 @@ Die Einsichtnahme nach Artikel 90 Absatz 3 in die Aktenhefte der vor dem 1. Janu
 
 <sup>2</sup> Der siebente Titel tritt am 1. Juni 1978 in Kraft.
 
-<sup>3</sup> Der achte und der neunte Titel treten gleichzeitig mit dem sechsten Titel des PatG (Internationale Patentanmeldungen) in Kraft[^329].
+<sup>3</sup> Der achte und der neunte Titel treten gleichzeitig mit dem sechsten Titel des PatG (Internationale Patentanmeldungen) in Kraft[^339].
 
-# Schlussbestimmungen der Änderung vom 12. August 1986<sup>[^330]</sup>
+# Schlussbestimmungen der Änderung vom 12. August 1986<sup>[^340]</sup>
 
 <sup>1</sup> Das neue Recht gilt grundsätzlich auch für Anmeldungen, die am Tage des Inkrafttretens bereits hängig waren.
 
@@ -2192,7 +2225,7 @@ Die Einsichtnahme nach Artikel 90 Absatz 3 in die Aktenhefte der vor dem 1. Janu
 
 <sup>5</sup> Ist am Tage des Inkrafttretens die Prüfung der Anmeldung bereits abgeschlossen, so richtet sich das weitere Verfahren bis zur Bekanntmachung oder Patenterteilung nach altem Recht.
 
-# Übergangsbestimmungen der Änderung vom 21. Mai 2008<sup>[^331]</sup>
+# Übergangsbestimmungen der Änderung vom 21. Mai 2008<sup>[^341]</sup>
 
 <sup>1</sup> Das neue Recht gilt grundsätzlich auch für Anmeldungen, die am Tage des Inkrafttretens der Änderung vom 21. Mai 2008 dieser Verordnung bereits eingereicht waren.
 
@@ -2210,7 +2243,7 @@ Die Einsichtnahme nach Artikel 90 Absatz 3 in die Aktenhefte der vor dem 1. Janu
 
 <sup>8</sup> Sind Unterlagen teils vor und teils nach dem Inkrafttreten eingereicht worden, so gilt als Zeitpunkt der Einreichung der Tag, an dem der erste Teil eingereicht worden ist.
 
-# Übergangsbestimmungen zur Änderung vom 21. September 2018[^332]
+# Übergangsbestimmungen zur Änderung vom 21. September 2018[^342]
 
 <sup>1</sup>Wird die Zulassung des Arzneimittels für die Schweiz mit dem Erzeugnis, für das das Zertifikat verlängert werden soll (Art. 140*n* Abs. 1 Bst. a PatG), innerhalb von sechs Monaten nach Inkrafttreten der Änderung vom 21. September 2018 beantragt, so finden die Artikel 127*b* Absatz 2 Buchstabe d, 127*c*Absatz 2 Buchstabe b, 127*d* Absatz 2 Buchstabe c, 127*g* Absatz 4 Buchstabe d, 127*k* Absatz 2 Buchstabe q keine Anwendung.
 
@@ -2457,94 +2490,104 @@ Die Einsichtnahme nach Artikel 90 Absatz 3 in die Aktenhefte der vor dem 1. Janu
 [^239]: Fassung gemäss Art. 19 der Sortenschutzverordnung vom 25. Juni 2008, in Kraft seit 1. Sept. 2008 (AS 2008 3595).
 [^240]: SR 232.161
 [^241]: Ursprünglich fünfter Tit. Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
-[^242]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
-[^243]: Eingefügt durch Ziff. I 5 der V vom 6. Juni 2014 über die Ordnungsfristen im Zuständigkeitsbereich der Eidgenössischen Zollverwaltung, in Kraft seit 1. Sept. 2014 (AS 2014 2051).
-[^244]: SR 631.035
-[^245]: Aufgehoben durch Ziff. I der V vom 25. Okt. 1995, mit Wirkung seit 1. Jan. 1996 (AS 1995 5164).
-[^246]: [AS 1977 1711, 1979 621 Art. 1, 1995 4187, 1996 793, 1997 1647 Art. 1, 2007 3673 Art. 1 3674 Art. 1]. Siehe heute: Europäisches Patentübereinkommen vom 29. Nov. 2000 (RS 0.232.142.2)
-[^247]: Aufgehoben durch Ziff. I der V vom 14. März 2008, mit Wirkung seit 1. Mai 2008 (AS 2008 1659).
-[^248]: Fassung gemäss Ziff. I der V vom 17. Okt. 2007, in Kraft seit 13. Dez. 2007 (AS 2007 6085).
-[^249]: Fassung gemäss Ziff. I del V vom 14. März 2008, in Kraft seit 1. Mai 2008 (AS 2008 1659).
-[^250]: Eingefügt durch Ziff. I der V vom 17. Mai 1995, in Kraft seit 1. Sept. 1995 (AS 1995 3660).
-[^251]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
-[^252]: Fassung gemäss Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4837).
-[^253]: Fassung gemäss Ziff. I der V vom 11. Mai 2011, in Kraft seit 1. Juli 2011 (AS 2011 2247).
-[^254]: Eingefügt durch Ziff. I der V vom 25. Okt. 1995 (AS 1995 5164). Fassung gemäss Ziff. I der V vom 1. Mai. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 1305).
-[^255]: Fassung gemäss Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4837).
-[^256]: Fassung gemäss Ziff. I der V vom 31. März 1999, in Kraft seit 1. Mai 1999 (AS 1999 1443).
-[^257]: Fassung gemäss Ziff. I der V vom 2. Dez. 1991, in Kraft seit 1. Juli 1992 (AS 1991 2565).
-[^258]: Fassung des zweiten Satzes gemäss Anhang Ziff. 2 der Designverordnung vom 8. März 2002, in Kraft seit 1. Juli 2002 (AS 2002 1122).
-[^259]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
-[^260]: SR 0.232.141.11
-[^261]: Eingefügt durch Ziff. I der V vom 2. Dez. 1991 (AS 1991 2565). Aufgehoben durch Ziff. I der V vom 21. Mai 2008, mit Wirkung seit 1. Juli 2008 (AS 2008 2585).
-[^262]: Eingefügt durch Ziff. I der V vom 18. Okt. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 4483).
-[^263]: SR 0.232.141.11
-[^264]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
-[^265]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
-[^266]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3551).
-[^267]: Fassung gemäss Ziff. I der V vom 18. Okt. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 4483).
-[^268]: SR 0.232.141.11
-[^269]: Eingefügt durch Ziff. I der V vom 17. Mai 1995, in Kraft seit 1. Sept. 1995 (AS 1995 3660).
-[^270]: Fassung gemäss Ziff. I der V vom 31. März 1999, in Kraft seit 1. Mai 1999 (AS 1999 1443).
-[^271]: Fassung gemäss Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4837).
-[^272]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3551).
-[^273]: Eingefügt durch Ziff. I der V vom 18. Okt. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 4483).
-[^274]: SR 0.232.141.11
-[^275]: SR 0.232.141.1
-[^276]: Fassung gemäss Ziff. I der V vom 31. März 1999, in Kraft seit 1. Mai 1999 (AS 1999 1443).
-[^277]: Fassung gemäss Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4837).
-[^278]: Eingefügt durch Ziff. I der V vom 17. Mai 1995 (AS 1995 3660). Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
-[^279]: Eingefügt durch Ziff. I der V vom 17. Mai 1995 (AS 1995 3660). Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
-[^280]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
-[^281]: Eingefügt durch Ziff. I der V vom 17. Mai 1995, in Kraft seit 1. Sept. 1995 (AS 1995 3660).
+[^242]: Fassung gemäss Ziff. I 5 der V vom 14. Mai 2025 über die Einführung eines vereinfachten Verfahrens zur Vernichtung von Kleinsendungen im Immaterialgüterrecht, in Kraft seit 1. Juli 2025 (AS 2025 376).
+[^243]: Fassung gemäss Ziff. I 5 der V vom 14. Mai 2025 über die Einführung eines vereinfachten Verfahrens zur Vernichtung von Kleinsendungen im Immaterialgüterrecht, in Kraft seit 1. Juli 2025 (AS 2025 376).
+[^244]: Eingefügt durch Ziff. I der V vom 21. Mai 2008 (AS 2008 2585). Fassung gemäss Ziff. I 5 der V vom 14. Mai 2025 über die Einführung eines vereinfachten Verfahrens zur Vernichtung von Kleinsendungen im Immaterialgüterrecht, in Kraft seit 1. Juli 2025 (AS 2025 376).
+[^245]: Eingefügt durch Ziff. I der V vom 21. Mai 2008 (AS 2008 2585). Fassung gemäss Ziff. I 5 der V vom 14. Mai 2025 über die Einführung eines vereinfachten Verfahrens zur Vernichtung von Kleinsendungen im Immaterialgüterrecht, in Kraft seit 1. Juli 2025 (AS 2025 376).
+[^246]: Eingefügt durch Ziff. I der V vom 21. Mai 2008 (AS 2008 2585). Fassung gemäss Ziff. I 5 der V vom 14. Mai 2025 über die Einführung eines vereinfachten Verfahrens zur Vernichtung von Kleinsendungen im Immaterialgüterrecht, in Kraft seit 1. Juli 2025 (AS 2025 376).
+[^247]: Eingefügt durch Ziff. I der V vom 21. Mai 2008 (AS 2008 2585). Fassung gemäss Ziff. I 5 der V vom 14. Mai 2025 über die Einführung eines vereinfachten Verfahrens zur Vernichtung von Kleinsendungen im Immaterialgüterrecht, in Kraft seit 1. Juli 2025 (AS 2025 376).
+[^248]: Eingefügt durch Ziff. I der V vom 21. Mai 2008 (AS 2008 2585). Fassung gemäss Ziff. I 5 der V vom 14. Mai 2025 über die Einführung eines vereinfachten Verfahrens zur Vernichtung von Kleinsendungen im Immaterialgüterrecht, in Kraft seit 1. Juli 2025 (AS 2025 376).
+[^249]: Eingefügt durch Ziff. I der V vom 21. Mai 2008 (AS 2008 2585). Fassung gemäss Ziff. I 5 der V vom 14. Mai 2025 über die Einführung eines vereinfachten Verfahrens zur Vernichtung von Kleinsendungen im Immaterialgüterrecht, in Kraft seit 1. Juli 2025 (AS 2025 376).
+[^250]: Eingefügt durch Ziff. I 5 der V vom 14. Mai 2025 über die Einführung eines vereinfachten Verfahrens zur Vernichtung von Kleinsendungen im Immaterialgüterrecht, in Kraft seit 1. Juli 2025 (AS 2025 376).
+[^251]: Eingefügt durch Ziff. I 5 der V vom 14. Mai 2025 über die Einführung eines vereinfachten Verfahrens zur Vernichtung von Kleinsendungen im Immaterialgüterrecht, in Kraft seit 1. Juli 2025 (AS 2025 376).
+[^252]: Eingefügt durch Ziff. I 5 der V vom 14. Mai 2025 über die Einführung eines vereinfachten Verfahrens zur Vernichtung von Kleinsendungen im Immaterialgüterrecht, in Kraft seit 1. Juli 2025 (AS 2025 376).
+[^253]: SR 631.035
+[^254]: SR 232.148
+[^255]: Aufgehoben durch Ziff. I der V vom 25. Okt. 1995, mit Wirkung seit 1. Jan. 1996 (AS 1995 5164).
+[^256]: [AS 1977 1711, 1979 621 Art. 1, 1995 4187, 1996 793, 1997 1647 Art. 1, 2007 3673 Art. 1 3674 Art. 1]. Siehe heute: Europäisches Patentübereinkommen vom 29. Nov. 2000 (RS 0.232.142.2)
+[^257]: Aufgehoben durch Ziff. I der V vom 14. März 2008, mit Wirkung seit 1. Mai 2008 (AS 2008 1659).
+[^258]: Fassung gemäss Ziff. I der V vom 17. Okt. 2007, in Kraft seit 13. Dez. 2007 (AS 2007 6085).
+[^259]: Fassung gemäss Ziff. I del V vom 14. März 2008, in Kraft seit 1. Mai 2008 (AS 2008 1659).
+[^260]: Eingefügt durch Ziff. I der V vom 17. Mai 1995, in Kraft seit 1. Sept. 1995 (AS 1995 3660).
+[^261]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
+[^262]: Fassung gemäss Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4837).
+[^263]: Fassung gemäss Ziff. I der V vom 11. Mai 2011, in Kraft seit 1. Juli 2011 (AS 2011 2247).
+[^264]: Eingefügt durch Ziff. I der V vom 25. Okt. 1995 (AS 1995 5164). Fassung gemäss Ziff. I der V vom 1. Mai. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 1305).
+[^265]: Fassung gemäss Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4837).
+[^266]: Fassung gemäss Ziff. I der V vom 31. März 1999, in Kraft seit 1. Mai 1999 (AS 1999 1443).
+[^267]: Fassung gemäss Ziff. I der V vom 2. Dez. 1991, in Kraft seit 1. Juli 1992 (AS 1991 2565).
+[^268]: Fassung des zweiten Satzes gemäss Anhang Ziff. 2 der Designverordnung vom 8. März 2002, in Kraft seit 1. Juli 2002 (AS 2002 1122).
+[^269]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
+[^270]: SR 0.232.141.11
+[^271]: Eingefügt durch Ziff. I der V vom 2. Dez. 1991 (AS 1991 2565). Aufgehoben durch Ziff. I der V vom 21. Mai 2008, mit Wirkung seit 1. Juli 2008 (AS 2008 2585).
+[^272]: Eingefügt durch Ziff. I der V vom 18. Okt. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 4483).
+[^273]: SR 0.232.141.11
+[^274]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
+[^275]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
+[^276]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3551).
+[^277]: Fassung gemäss Ziff. I der V vom 18. Okt. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 4483).
+[^278]: SR 0.232.141.11
+[^279]: Eingefügt durch Ziff. I der V vom 17. Mai 1995, in Kraft seit 1. Sept. 1995 (AS 1995 3660).
+[^280]: Fassung gemäss Ziff. I der V vom 31. März 1999, in Kraft seit 1. Mai 1999 (AS 1999 1443).
+[^281]: Fassung gemäss Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4837).
 [^282]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3551).
-[^283]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3551).
-[^284]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3551).
-[^285]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3551).
-[^286]: Siehe auch die UeB Änd. 21.9.2018 am Schluss des Textes.
-[^287]: Fassung gemäss Ziff. I der V vom 11. Mai 2011, in Kraft seit 1. Juli 2011 (AS 2011 2247).
-[^288]: Fassung gemäss Ziff. I der V vom 11. Mai 2011, in Kraft seit 1. Juli 2011 (AS 2011 2247).
-[^289]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3551).
-[^290]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3551).
-[^291]: Aufgehoben durch Ziff. I der V vom 3. Dez. 2004, mit Wirkung seit 1. Jan. 2005 (AS 2004 5025).
-[^292]: Siehe auch die UeB Änd. 21.9.2018 am Schluss des Textes.
-[^293]: Eingefügt durch Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3551).
+[^283]: Eingefügt durch Ziff. I der V vom 18. Okt. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 4483).
+[^284]: SR 0.232.141.11
+[^285]: SR 0.232.141.1
+[^286]: Fassung gemäss Ziff. I der V vom 31. März 1999, in Kraft seit 1. Mai 1999 (AS 1999 1443).
+[^287]: Fassung gemäss Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4837).
+[^288]: Eingefügt durch Ziff. I der V vom 17. Mai 1995 (AS 1995 3660). Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
+[^289]: Eingefügt durch Ziff. I der V vom 17. Mai 1995 (AS 1995 3660). Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
+[^290]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
+[^291]: Eingefügt durch Ziff. I der V vom 17. Mai 1995, in Kraft seit 1. Sept. 1995 (AS 1995 3660).
+[^292]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3551).
+[^293]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3551).
 [^294]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3551).
-[^295]: Siehe auch die UeB Änd. 21.9.2018 am Schluss des Textes.
-[^296]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3551).
-[^297]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3551).
-[^298]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3551).
+[^295]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3551).
+[^296]: Siehe auch die UeB Änd. 21.9.2018 am Schluss des Textes.
+[^297]: Fassung gemäss Ziff. I der V vom 11. Mai 2011, in Kraft seit 1. Juli 2011 (AS 2011 2247).
+[^298]: Fassung gemäss Ziff. I der V vom 11. Mai 2011, in Kraft seit 1. Juli 2011 (AS 2011 2247).
 [^299]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3551).
 [^300]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3551).
-[^301]: Siehe auch die UeB Änd. 21.9.2018 am Schluss des Textes.
-[^302]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3551).
-[^303]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3551).
+[^301]: Aufgehoben durch Ziff. I der V vom 3. Dez. 2004, mit Wirkung seit 1. Jan. 2005 (AS 2004 5025).
+[^302]: Siehe auch die UeB Änd. 21.9.2018 am Schluss des Textes.
+[^303]: Eingefügt durch Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3551).
 [^304]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3551).
-[^305]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3551).
+[^305]: Siehe auch die UeB Änd. 21.9.2018 am Schluss des Textes.
 [^306]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3551).
 [^307]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3551).
-[^308]: Eingefügt durch Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3551).
-[^309]: Eingefügt durch Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3551). Siehe auch die UeB dieser Änd. am Schluss des Textes.
-[^310]: Eingefügt durch Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3551).
-[^311]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3551).
+[^308]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3551).
+[^309]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3551).
+[^310]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3551).
+[^311]: Siehe auch die UeB Änd. 21.9.2018 am Schluss des Textes.
 [^312]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3551).
-[^313]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
+[^313]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3551).
 [^314]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3551).
-[^315]: Eingefügt durch Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3551).
-[^316]: Eingefügt durch Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3551).
+[^315]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3551).
+[^316]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3551).
 [^317]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3551).
 [^318]: Eingefügt durch Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3551).
-[^319]: Eingefügt durch Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3551).
-[^320]: Siehe auch die UeB Änd. 21.9.2018 am Schluss des Textes.
-[^321]: Siehe auch die UeB Änd. 21.9.2018 am Schluss des Textes.
-[^322]: Siehe auch die UeB Änd. 21.9.2018 am Schluss des Textes.
-[^323]: Siehe auch die UeB Änd. 21.9.2018 am Schluss des Textes.
-[^324]: Siehe auch die UeB Änd. 21.9.2018 am Schluss des Textes.
+[^319]: Eingefügt durch Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3551). Siehe auch die UeB dieser Änd. am Schluss des Textes.
+[^320]: Eingefügt durch Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3551).
+[^321]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3551).
+[^322]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3551).
+[^323]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
+[^324]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3551).
 [^325]: Eingefügt durch Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3551).
-[^326]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3551).
-[^327]: [AS 1959 1979, 2097; 1972 2449]
-[^328]: [AS 1959 728, 2097; 1972 2452]
-[^329]: Der sechste Titel ist am 1. Juni 1978 in Kraft getreten (AS 1978 550).
-[^330]: AS 1986 1448
-[^331]: AS 2008 2585
-[^332]: AS 2018 3551
+[^326]: Eingefügt durch Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3551).
+[^327]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3551).
+[^328]: Eingefügt durch Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3551).
+[^329]: Eingefügt durch Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3551).
+[^330]: Siehe auch die UeB Änd. 21.9.2018 am Schluss des Textes.
+[^331]: Siehe auch die UeB Änd. 21.9.2018 am Schluss des Textes.
+[^332]: Siehe auch die UeB Änd. 21.9.2018 am Schluss des Textes.
+[^333]: Siehe auch die UeB Änd. 21.9.2018 am Schluss des Textes.
+[^334]: Siehe auch die UeB Änd. 21.9.2018 am Schluss des Textes.
+[^335]: Eingefügt durch Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3551).
+[^336]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3551).
+[^337]: [AS 1959 1979, 2097; 1972 2449]
+[^338]: [AS 1959 728, 2097; 1972 2452]
+[^339]: Der sechste Titel ist am 1. Juni 1978 in Kraft getreten (AS 1978 550).
+[^340]: AS 1986 1448
+[^341]: AS 2008 2585
+[^342]: AS 2018 3551
