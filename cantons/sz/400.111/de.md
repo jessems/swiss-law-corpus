@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "400.111"
 title: "Planungs- und Bauverordnung"
 lang: "de"
-version: "2024-04-01"
-source: "https://www.lexfind.ch/tolv/245250/de"
+version: "2025-07-01"
+source: "https://www.lexfind.ch/tolv/260352/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17415"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 400.111
 Planungs- und Bauverordnung (PBV) 1,2
 (Vom 2. Dezember 1997)
-Der Regierungsrat des Kantons Schwyz, 3
+Der Regierungsrat des Kantons Schwyz,3
 gestützt auf §§ 83 Abs. 3 und 91 des Planungs- und Baugesetzes vom 14. Mai
 1987,4
 beschliesst:
@@ -35,8 +35,7 @@ Begriffe
 
 leitend und sorgt für eine koordinierte Anwendung des massgebenden Rechts,
 namentlich des Planungs- und Baurechts.
-2 Die materielle Koordination ist die Berücksichtigung und inhaltliche Abstimmung
-der Anwendung aller auf eine raumwirksame Tätigkeit anwendbaren bau- und umweltrechtlichen Vorschriften im Rahmen einer umfassenden Interessenabwägung.
+2 Die materielle Koordination ist die Berücksichtigung und inhaltliche Abstimmung der Anwendung aller auf eine raumwirksame Tätigkeit anwendbaren bauund umweltrechtlichen Vorschriften im Rahmen einer umfassenden Interessenabwägung.
 3 Mit der formellen Koordination werden die gleichzeitige Beurteilung durch die
 zuständigen Stellen, die gegenseitige Abstimmung ihrer Stellungnahmen und der
 Erlass eines kantonalen Gesamtentscheids sichergestellt.
@@ -55,7 +54,7 @@ Fach- und Koordinationsstelle
 ist die ihm unterstellte Baugesuchszentrale zuständig.
 2 Das Amt für Raumentwicklung berät und unterstützt Behörden und Amtsstellen
 von Kanton, Bezirken und Gemeinden, die sich mit Planungs- und Baufragen befassen.
-SRSZ 1.2.2025
+SRSZ 1.2.2026
 
 1
 
@@ -78,7 +77,8 @@ Erstellung, Überarbeitung, Anpassung und Nachführung des kantonalen Richtplane
 über den Stand der Richtplanung.
 2 Die übrigen Departemente und Amtsstellen sind zur Zusammenarbeit verpflichtet und erstatten die in ihrem Zuständigkeitsbereich liegenden Fachbeiträge. Das
 Volkswirtschaftsdepartement legt die Arbeitsprogramme fest.
-3 Das Amt für Raumentwicklung koordiniert die Fachbeiträge der kantonalen Verwaltung, der Bezirke und Gemeinden, der Nachbarkantone und der Bundesstellen. Es koordiniert die Information und Mitwirkung der Bevölkerung.
+3 Das Amt für Raumentwicklung koordiniert die Fachbeiträge der kantonalen Verwaltung, der Bezirke und Gemeinden, der Nachbarkantone und der Bundesstellen.
+Es koordiniert die Information und Mitwirkung der Bevölkerung.
 §59
 
 Verfahren
@@ -87,8 +87,10 @@ Verfahren
 
 davon betroffenen Bezirks- und Gemeinderäten zur Stellungnahme zu unterbreiten.
 2 Im Richtplan selbst kann ein von Absatz 1 abweichendes Verfahren festgelegt
+
 werden.
 3 Für die Fortschreibung einzelner Richtplangeschäfte genügt die Publikation im
+
 Amtsblatt.
 B. Nutzungsplanung
 § 6 10
@@ -103,6 +105,7 @@ die Zuständigkeit umstritten, entscheidet der Regierungsrat.
 3 Das Umweltdepartement erlässt kantonale Nutzungspläne und Planungszonen
 gemäss der Natur- und Heimatschutzgesetzgebung und für Materialabbau und
 Deponien (§ 10 Abs. 1 Bst. c PBG).
+
 2
 
 400.111
@@ -112,7 +115,6 @@ die Koordination, indem es namentlich:
 a) verfahrensleitende Anordnungen trifft,
 b) umfassende Stellungnahmen einholt, und
 c) für eine inhaltliche Abstimmung sorgt.
-
 III. Kommunalplanung
 A. Allgemeine Bestimmungen
 § 8 12
@@ -126,6 +128,7 @@ Ziele und den Ablauf ihrer Planungen (§ 2 Abs. 1 PBG).
 
 gen aus der Bevölkerung und wie diese berücksichtigt wurden.
 3 Die Gemeinden erstellen periodisch Übersichten zur räumlichen Entwicklung
+
 und geben die Ergebnisse dem Amt für Raumentwicklung bekannt.
 §9
 
@@ -142,7 +145,8 @@ Inhalt
 
 1 Der kommunale Richtplan gibt gesamtheitlich Auskunft über den Stand und die
 
-anzustrebende räumliche Entwicklung der Siedlung, der Landschaft, des Verkehrs, der Ver- und Entsorgung und der öffentlichen Bauten und Anlagen.
+anzustrebende räumliche Entwicklung der Siedlung, der Landschaft, des Verkehrs,
+der Ver- und Entsorgung und der öffentlichen Bauten und Anlagen.
 2 Er muss mit der kantonalen Planung übereinstimmen und die Planungen der
 Nachbargemeinden berücksichtigen.
 3 Bei geänderten Verhältnissen oder neuen Aufgaben ist er zu überprüfen und
@@ -154,8 +158,10 @@ Verfahren
 1 Sofern die Gemeinde keine andere Zuständigkeit festlegt, erlässt der Gemeinde-
 
 rat den Richtplan.
-2 Die zuständige Behörde erarbeitet den Richtplanentwurf und zieht die Versorgungswerke frühzeitig zur Planung bei. Der Entwurf kann dem Amt für Raumentwicklung zur Vorprüfung unterbreitet werden.
-SRSZ 1.2.2025
+2 Die zuständige Behörde erarbeitet den Richtplanentwurf und zieht die Versor-
+
+gungswerke frühzeitig zur Planung bei. Der Entwurf kann dem Amt für Raumentwicklung zur Vorprüfung unterbreitet werden.
+SRSZ 1.2.2026
 
 3
 
@@ -184,10 +190,9 @@ Auflageakten beizulegen.
 
 Abtrennung
 
-1 Will
+1 Will der Gemeinderat der Gemeindeversammlung Gebiete vorzeitig zur Beschluss-
 
-der Gemeinderat der Gemeindeversammlung Gebiete vorzeitig zur Beschlussfassung vorlegen, so sind in einem Bericht ans Amt für Raumentwicklung
-nachzuweisen, dass
+fassung vorlegen, so sind in einem Bericht ans Amt für Raumentwicklung nachzuweisen, dass
 a) gegen diese Gebiete keine Einsprachen eingereicht wurden oder die Einsprachen rechtskräftig erledigt sind, und
 b) diese Gebiete ohne nachteilige Auswirkungen auf die noch verbleibenden Gebiete zur Abstimmung gebracht werden können.
 2 Neben einem Bericht sind die Pläne des Auflageverfahrens mit den zugehörigen
@@ -240,11 +245,10 @@ nengrenzen bedürfen zu ihrer Verbindlichkeit der Genehmigung des Regierungsrate
 
 3. Erschliessungspläne: Teilerschliessungspläne
 
-1 Erschliessungspläne für einzelne Gebiete oder für Teilbereiche der Erschlies-
+1 Erschliessungspläne für einzelne Gebiete oder für Teilbereiche der Erschliessung
 
-sung können erst dann erlassen werden, wenn die Gemeinde über einen für das
-ganze Baugebiet der Gemeinde genehmigten Erschliessungsplan verfügt. Über
-Ausnahmen entscheidet das Volkswirtschaftsdepartement.
+können erst dann erlassen werden, wenn die Gemeinde über einen für das ganze
+Baugebiet der Gemeinde genehmigten Erschliessungsplan verfügt. Über Ausnahmen entscheidet das Volkswirtschaftsdepartement.
 2 Für das Verfahren gelten die §§ 25 ff. PBG.
 § 20
 
@@ -271,7 +275,7 @@ Land, das im Erschliessungsplan für Anlagen der Groberschliessung bestimmt ist,
 § 32 ff. PBG.
 2 Der Gemeinderat kann das Enteignungsrecht auch für solche Anlagen der Groberschliessung ausüben, die gemäss § 38 Abs. 2 PBG von den Grundeigentümern
 auf eigene Kosten durchzuführen sind.
-SRSZ 1.2.2025
+SRSZ 1.2.2026
 
 5
 
@@ -279,7 +283,7 @@ SRSZ 1.2.2025
 D. Gestaltungspläne
 § 22 21
 
-1. Verfahren: Fakultative Vorprüfung
+Fakultative Vorprüfung
 
 Der Gemeinderat kann einen Gestaltungsplan vor der öffentlichen Auflage mit
 seiner Beurteilung dem Amt für Raumentwicklung zur Vorprüfung einreichen.
@@ -293,8 +297,34 @@ Vorentscheid zu einem Gestaltungsplan eingereicht werden.
 2 Das Gesuch um einen Vorentscheid ist gemäss § 30 Abs. 2 PBG öffentlich auf-
 
 zulegen.
-3 Mit der Genehmigung durch den Regierungsrat wird der Vorentscheid auch gegenüber Dritten verbindlich.
-§ 24
+3 Mit der Genehmigung durch den Regierungsrat wird der Vorentscheid auch ge-
+
+genüber Dritten verbindlich.
+§ 24 22
+
+Minimalanforderungen an Energie
+
+Neue Wohnbauten erfüllen die Anforderungen an die Deckung des Wärmebedarfs,
+wenn diese den Minergie-Standard einhalten oder der gewichtete Energiebedarf
+(EHWLK) pro Jahr maximal 90% des Grenzwertes der kantonalen Minimalanforderungen beträgt sowie die Eigenstromerzeugung mindestens 20 W pro m2 EBF
+beträgt (§ 24 Abs. 2 PBG).
+§ 24a 23
+
+Richtprojekt
+
+Der Gesuchsteller hat die Realisierbarkeit des Gestaltungsplanes nachzuweisen.
+Dies kann durch ein Richtprojekt erfolgen.
+§ 25 24
+
+Gleichzeitige Auflage von Gestaltungsplan und Baugesuch
+
+1 Der Entwurf eines Gestaltungsplanes und darauf gestützte Baugesuche können
+
+gleichzeitig öffentlich aufgelegt werden.
+2 Eine Baubewilligung darf jedoch erst erteilt werden, wenn der Gestaltungsplan
+
+rechtskräftig genehmigt ist.
+§ 26 25
 
 Aufhebung
 
@@ -305,24 +335,8 @@ werden, wenn bereits erstellte Bauten und Anlagen dem geltenden Planungs- und
 Baurecht entsprechen und berechtigtes Vertrauen in den Plan nicht verletzt wird.
 2 Das Gesuch um Aufhebung ist gemäss § 30 Abs. 2 PBG öffentlich aufzulegen.
 Die Aufhebung bedarf der Genehmigung des Regierungsrates.
-§ 25
-
-2. Inhalt: Richtprojekt
-
-Der Gesuchsteller hat die Realisierbarkeit des Gestaltungsplanes nachzuweisen.
-Dies kann durch ein Richtprojekt erfolgen.
-§ 26
-
-Gestaltungsplan und Baugesuch
-
-1 Der Entwurf eines Gestaltungsplanes und darauf gestützte Baugesuche können
-
-gleichzeitig öffentlich aufgelegt werden.
-2 Eine Baubewilligung darf jedoch erst erteilt werden, wenn der Gestaltungsplan
-
-rechtskräftig genehmigt ist.
-E. Mehrwertabgabe 22
-§ 26a 23
+E. Mehrwertabgabe 26
+§ 26a 27
 
 Schätzung und Zuständigkeit der Gemeinde
 
@@ -330,23 +344,24 @@ Schätzung und Zuständigkeit der Gemeinde
 
 § 36f PBG und teilt diesen der Gemeinde mit. Die Steuerverwaltung stellt ihren
 Aufwand gemäss dem Gebührentarif in Rechnung.
-2 Die Gemeinde ist zuständig für:
-a) die Festlegung der Mehrwertabgabe;
-b) die Anmeldung der Eintragung und der Löschung des gesetzlichen Pfandrechts im Grundbuch; die Löschung bedarf der vorgängigen Zustimmung des
-Amts für Raumentwicklung;
 6
 
 400.111
+2 Die Gemeinde ist zuständig für:
+
+a) die Festlegung der Mehrwertabgabe;
+b) die Anmeldung der Eintragung und der Löschung des gesetzlichen Pfandrechts im Grundbuch; die Löschung bedarf der vorgängigen Zustimmung des
+Amts für Raumentwicklung;
 c) das Inkasso der Mehrwertabgabe.
 3 Die Gemeinden reichen dem Volkswirtschaftsdepartement zur Vorprüfung der
 Nutzungspläne eine Liste der betreffenden Grundstücke unter Angabe der mehrwertabgabepflichtigen Grundstücksflächen ein.
-§ 26b 24
+§ 26b 28
 
 Information über die Mehrwertabgabe
 
 Die Gemeinden informieren die Stimmberechtigten anlässlich der öffentlichen
 Auflage der Nutzungsplanung über die Mehrwertabgaben.
-§ 26c 25
+§ 26c 29
 
 Pflichten der Gemeinden
 
@@ -358,9 +373,9 @@ der Verjährung der Mehrwertabgabeforderung die Löschung der Anmerkungen
 (Abgabepflicht und Höhe der Mehrwertabgabe) im Grundbuch an.
 3 Die Anmeldung der Löschung bedarf der vorgängigen Zustimmung des Amts für
 Raumentwicklung.
-§ 26d 26
+§ 26d 30
 
-Elektronische Platt­form Mehrwertabgabe
+Elektronische Plattform Mehrwertabgabe
 
 1 Der Vollzug der Mehrwertabgabe und der gegenseitige Behördenverkehr werden
 
@@ -368,7 +383,7 @@ Elektronische Platt­form Mehrwertabgabe
 2 Das Amt für Raumentwicklung betreibt die Plattform, regelt die Inhalte und die
 
 Berechtigungen der Benutzergruppen.
-§ 26e 27
+§ 26e 31
 
 Abgabepflicht bei Baurechten
 
@@ -379,33 +394,35 @@ der Grundeigentümer, wenn er das Grundstück veräussert oder ein Baurecht einr
 a) der Grundeigentümer, wenn er das Grundstück veräussert;
 b) der Baurechtsnehmer, wenn er das Grundstück überbaut oder das Baurecht
 veräussert.
-§ 26f 28
+§ 26f 32
 
 Landwirtschaftliche Ersatzbauten
 
 Tritt die Fälligkeit der Mehrwertabgabe vor Ablauf der Frist zur Beschaffung einer
 landwirtschaftlichen Ersatzbaute gemäss § 36f Abs. 3 PBG ein, wird der Bezug
 bis zum Ablauf der Frist aufgeschoben.
-§ 26g 29
+
+SRSZ 1.2.2026
+
+7
+
+400.111
+§ 26g 33
 
 Zusammenhängende Grundstücke und Vollmacht
 
 1 Wirtschaftlich oder rechtlich zusammenhängende Grundstücke sind zusammen
 
 zu betrachten.
-SRSZ 1.2.2025
-
-7
-
-400.111
 2 Parzellierungen zur Umgehung der Mehrwertabgabe sind für die Beurteilung der
 
 Mehrwertabgabepflicht unbeachtlich.
 bei gemeinschaftlichem Eigentum mit einer einzigen Planungsmassnahme mehr als drei Personen abgabepflichtig, haben diese einen gemeinsamen
 Vertreter zu bestimmen.
+
 3 Werden
 
-§ 26h 30
+§ 26h 34
 
 Aus- und Einzonungen
 
@@ -413,12 +430,12 @@ Der Minderwert des ausgezonten Grundstücks wird beim Mehrwert des eingezonten G
 a) die Grundstücke demselben Grundeigentümer gehören und
 b) die Aus- und Einzonung einen räumlichen oder funktionalen Zusammenhang
 aufweist und im Rahmen derselben Änderung der Zonenplanung erfolgt.
-§ 26i 31
+§ 26i 35
 
 Anteil des Kantons an der Mehrwertabgabe
 
 Der Gemeinderat überweist den kantonalen Anteil gemäss § 36f Abs. 4 PBG unmittelbar nach dessen Bezug in die kantonale Spezialfinanzierung.
-§ 26j 32
+§ 26j 36
 
 Spezialfinanzierung des Kantons
 
@@ -429,8 +446,8 @@ Mehrwertabgaben eine Spezialfinanzierung.
 2 Die Verwaltungskosten des Kantons in Zusammenhang mit der Mehrwertabgabe
 werden der Spezialfinanzierung belastet.
 3 Die Spezialfinanzierung wird gemäss der Bestimmung von § 51 der Verordnung
-über den kantonalen Finanzhaushalt vom 9. Dezember 2015 (FHV)33 verzinst.
-§ 26k 34
+über den kantonalen Finanzhaushalt vom 9. Dezember 2015 (FHV)37 verzinst.
+§ 26k 38
 
 Verwendung der kantonalen Mittel
 
@@ -438,12 +455,14 @@ Verwendung der kantonalen Mittel
 
 meinden und kantonale Projekte zur Verfügung.
 2 Beiträge für die Entschädigung bei Auszonungen haben gegenüber Beiträgen an
+
 Landumlegungen und für andere Massnahmen der Raumplanung Vorrang.
 3 Beiträge an Landumlegungen und für andere Massnahmen der Raumplanung
+
 werden nur geleistet, wenn die Spezialfinanzierung mindestens 1 Mio. Franken
 aufweist.
 4 Der Regierungsrat entscheidet über die Verwendung der Mittel.
-§ 26l 35
+§ 26l 39
 
 Beitragsgesuch
 
@@ -453,19 +472,21 @@ Folgendes enthalten:
 a) einen detaillierten Beschrieb der Massnahme samt den Plänen;
 b) eine Kostenberechnung und einen Finanzierungsplan;
 c) allfällige Beitragsgesuche, die an weitere Stellen gerichtet werden.
-2 Das Amt für Raumentwicklung kann zusätzliche Unterlagen verlangen, wenn
-dies für die Behandlung des Gesuchs erforderlich ist.
 8
 
 400.111
-§ 26m 36
+2 Das
+
+Amt für Raumentwicklung kann zusätzliche Unterlagen verlangen, wenn
+dies für die Behandlung des Gesuchs erforderlich ist.
+§ 26m 40
 
 Höhe und Beitragssatz
 
 1 Der Beitragssatz beträgt bis 50% der anrechenbaren Kosten.
 2 Bei Vorhaben von kantonaler Bedeutung kann der Beitragssatz höher sein.
 
-§ 26n 37
+§ 26n 41
 
 Auszahlung
 
@@ -477,17 +498,21 @@ und Auflagen eingehalten sind.
 3 Die Beiträge sind zurückzuerstatten, wenn rechtliche Bestimmungen verletzt,
 Bedingungen oder Auflagen missachtet oder die Beiträge mit unrichtigen Angaben
 beantragt worden sind.
-§ 26o 38
+§ 26o 42
 
 Spezialfinanzierung der Gemeinden
 
 1 Der kommunale Anteil wird vom Gemeinderat im Rahmen einer Spezialfinanzie-
 
 rung geführt.
-2 Die Verwaltungskosten der Gemeinde in Zusammenhang mit der Mehrwertabgabe werden der kommunalen Spezialfinanzierung belastet.
-3 Die Spezialfinanzierung wird gemäss der Bestimmung von § 24 Abs. 2 der Finanzhaushaltsverordnung für die Bezirke und Gemeinden vom 25. Juni 2019
-(FHV-BG)39 verzinst.
-§ 26p 40
+2 Die Verwaltungskosten der Gemeinde in Zusammenhang mit der Mehrwertab-
+
+gabe werden der kommunalen Spezialfinanzierung belastet.
+3 Die Spezialfinanzierung wird gemäss der Bestimmung von § 24 Abs. 2 der Fi-
+
+nanzhaushaltsverordnung für die Bezirke und Gemeinden vom 25. Juni 2019
+(FHV-BG)43 verzinst.
+§ 26p 44
 
 Verwendung der kommunalen Mittel
 
@@ -497,7 +522,7 @@ Privaten und kommunale Projekte zur Verfügung.
 haben gegenüber Beiträgen für Massnahmen der Raumplanung Vorrang.
 3 Der Gemeinderat entscheidet über die Verwendung der Mittel.
 
-§ 26q 41
+§ 26q 45
 
 Beitragsgesuch
 
@@ -509,19 +534,17 @@ a) einen detaillierten Beschrieb der Massnahme samt den Plänen;
 b) eine Kostenberechnung und einen Finanzierungsplan;
 c) allfällige Beitragsgesuche, die an weitere Stellen gerichtet werden.
 2 Der Gemeinderat kann zusätzliche Unterlagen verlangen, wenn dies für die Behandlung des Gesuchs erforderlich ist.
-§ 26r 42
+§ 26r 46
 
 Höhe und Beitragssatz
 
-1 Der Beitragssatz beträgt bis 50% der anrechenbaren Kosten.
-2 Bei Vorhaben von regionaler Bedeutung kann der Beitragssatz höher sein.
-
-SRSZ 1.2.2025
+Der Beitragssatz kann bis 100% der anrechenbaren Kosten betragen.
+SRSZ 1.2.2026
 
 9
 
 400.111
-§ 26s 43
+§ 26s 47
 
 Auszahlung
 
@@ -533,7 +556,7 @@ eingehalten sind.
 3 Die Beiträge sind zurückzuerstatten, wenn rechtliche Bestimmungen verletzt,
 Bedingungen oder Auflagen missachtet oder die Beiträge mit unrichtigen Angaben
 beantragt worden sind.
-§ 26t 44
+§ 26t 48
 
 Berichterstattung
 
@@ -543,7 +566,7 @@ kantonalen Mehrwertabgabe.
 2 Die Gemeinden erstatten dem Amt für Raumentwicklung über die Mittelverwen-
 
 dung jährlich Bericht.
-§ 26u 45
+§ 26u 49
 
 Infrastrukturverträge
 
@@ -561,10 +584,9 @@ d) die Frist zur Überbauung;
 e) die Vertragsdauer;
 f) das Kaufrecht zugunsten des Gemeinwesens im Fall der Nichtüberbauung;
 g) die Verpflichtung zur Etappierung des Bauvorhabens.
-3 Scheitern die Vertragsverhandlungen oder wird vom Ver­trag zurückgetreten, wird
+3 Scheitern die Vertragsverhandlungen oder wird vom Vertrag zurückgetreten, wird
 die Mehrwertabgabe veranlagt. Bei Wertunterschieden ist eine Teilveranlagung
 zulässig.
-
 IV. Erschliessung
 A. Durchführung der Erschliessung
 § 27
@@ -594,7 +616,7 @@ benützung der Erschliessungsanlage und die Besitzeseinweisung (§ 41 PBG),
 wenn die Enteignungsverfügung des Gemeinderates rechtskräftig ist und die mutmassliche Entschädigungssumme hinterlegt oder sichergestellt wird sowie die erforderlichen Beweise erhoben sind. Für den Zeitraum bis zum definitiven Entscheid ist eine Unterhaltsregelung zu treffen.
 2 Der Entscheid kann innert zehn Tagen nach seiner Zustellung beim Verwaltungsgericht mit Beschwerde angefochten werden.
 B. Konzessionen mit Versorgungswerken
-§ 29 46
+§ 29 50
 
 Fakultative Vorprüfung
 
@@ -613,7 +635,6 @@ a) Reglemente zur Erteilung von Konzessionsverträgen,
 b) Konzessionsverträge, die sich nicht auf ein Reglement stützen.
 2 Reglemente und Konzessionsverträge gemäss Abs. 1 Bst. b bedürfen zu ihrer
 Verbindlichkeit der Genehmigung des Regierungsrates.
-
 V. Kantonale Bauvorschriften
 A. Abstandsvorschriften
 § 31
@@ -623,7 +644,7 @@ Gültigkeit der kantonalen Messweisen
 1 Die im Gesetz geregelten Messweisen sind für den Erlass kommunaler Bauvor-
 
 schriften verbindlich.
-SRSZ 1.2.2025
+SRSZ 1.2.2026
 
 11
 
@@ -631,12 +652,11 @@ SRSZ 1.2.2025
 2 Sieht das Baureglement der Gemeinde weitere Nutzungsmasse wie Firsthöhen
 
 usw. vor, sind für deren Messweise kantonal bereits bestimmte Vorgaben (Messpunkte usw.) zu verwenden.
-§ 32 47
+§ 32 51
 
 Abweichungen von kantonalen Mindestvorschriften
 
 1 Begründete Fälle im Sinne von § 52 Abs. 2 Bst. b PBG liegen namentlich vor,
-
 wenn
 a) bereits bestehende Bauten die kantonalen Mindestvorschriften unterschreiten;
 b) in Dorfkernen die Bildung geschlossener Strassenzüge ermöglicht werden soll.
@@ -644,6 +664,7 @@ b) in Dorfkernen die Bildung geschlossener Strassenzüge ermöglicht werden soll
 Amtsstellen oder Bezirke an.
 3 Der Regierungsrat genehmigt die Abweichungen zusammen mit dem Zonenplan
 und den zugehörigen Vorschriften (§§ 25 und 28 PBG).
+
 § 33
 
 Grenzabstand
@@ -654,22 +675,22 @@ mehr als 1.50 m beträgt, zum Grenzabstand hinzugerechnet.
 2 Für Vordächer zu Hauseingängen und Balkone, die mit Stützen auf den gewach-
 
 senen oder gestalteten Boden abgestützt werden, gilt § 59 Abs. 2 PBG.
-§ 34
+§ 34 52
 
-Gewässerabstand
+Wasserzone bei Seen und Gewässerunterhalt
 
-1 Für die Bemessung der Gewässerabstände gegenüber Seen und fliessenden Ge-
+1 Bei Seen umfasst die Wasserzone das vom Wasser bespülte Gebiet, gleichgültig
 
-wässern ist § 59 PBG sinngemäss anwendbar.
-2 Bei Seen umfasst die Wasserzone das vom Wasser bespülte Gebiet, gleichgültig,
 ob es sich um öffentlichen oder privaten Strandboden handelt. Als Grenze der
 Wasserzone gilt die Vermarkung. Wo diese seewärts vom mittleren Wasserstand
 verläuft, gilt der mittlere Wasserstand als Grenze. Für den Sihlsee gilt die Kote
 889.34 m über Meer und für den Wägitalersee die Kote 901.00 m über Meer als
 Grenze der Wasserzone (§ 66 PBG).
-3 Gegenüber eingedolten Gewässern ist der Gewässerabstand mittels Baulinien
-festzulegen. Fehlen Baulinien, so beträgt der Abstand 3 m gegenüber der Mittelachse der Eindolung.
-§ 35 48
+2 Ist gegenüber einem Gewässer weder im betreffenden Nutzungsplan noch durch
+anderweitige geeignete Massnahmen ein Gewässerraum festgelegt, kann, wenn
+besondere Verhältnisse es erfordern, für den Unterhalt ein angemessener Abstand
+vorgegeben werden.
+§ 35 53
 1 Die
 
 Waldabstand
@@ -678,23 +699,24 @@ Waldgrenzen werden gemäss den Bestimmungen der Waldgesetzgebung
 festgestellt. Das Verfahren erfolgt im Einzelfall auf Gesuch hin oder generell beim
 Erlass von Zonenplänen.
 2 Die Waldgrenze verläuft 2 m ausserhalb der im Waldfeststellungsverfahren vermessenen Stockgrenze.
-3 In den Grundbuchplänen und in den Zonenplänen werden in der Regel die
-Stock- und Waldgrenze eingetragen. In den Zonenplänen kann zusätzlich eine
-Waldabstandslinie eingezeichnet werden.
+3 In den Zonenplänen werden in der Regel die Stock- und Waldgrenze eingetragen. In den Zonenplänen kann zusätzlich eine Waldabstandslinie eingezeichnet
+werden.
 12
 
 400.111
 B. Besondere Anforderungen an Bauten
-§ 36 49
+§ 36 54
 
 Behindertengerechtes Bauen
 
-1 Beim behindertengerechten Bauen sind insbesondere die Bedürfnisse der Kör-
+1 Beim behindertengerechten Bauen sind insbesondere die Bedürfnisse der Körper-,
 
-per-, Hör- und Sehbehinderten zu berücksichtigen.
+Hör- und Sehbehinderten zu berücksichtigen.
 2 Für die baulichen Anforderungen gelten die Normen über behindertengerechtes
+
 Bauen als Richtlinien.
 3 Konkret gelten die Norm SIA 500 «Hindernisfreie Bauten» und die Norm VSS
+
 640 075 «Fussgängerverkehr-Hindernisfreier Verkehrsraum».
 § 37
 
@@ -707,8 +729,8 @@ Hochhäuser
 
 und Bauten zwischen 9.00 und 16.00 Uhr zur Tag- und Nachtgleiche (21. März
 und 23. September) darzustellen.
-C. Ausnahmen ausserhalb der Bauzonen 50
-§ 37a 51
+C. Ausnahmen ausserhalb der Bauzonen 55
+§ 37a 56
 
 Änderung landwirtschaftlicher Wohnbauten und geschützter Bauten
 
@@ -717,30 +739,30 @@ C. Ausnahmen ausserhalb der Bauzonen 50
 a) landwirtschaftsfremde Wohnnutzungen in landwirtschaftlichen Wohnbauten,
 die in ihrer Substanz erhalten sind (Art. 24d Abs. 1 RPG);
 b) die vollständige Zweckänderung von Bauten und Anlagen, die im Kantonalen
-Inventar der geschützten Bauten und Objekte (KIGBO) aufgeführt sind
-(Art. 24d Abs. 2 RPG).
-2 Bewilligungen nach Absatz 1 dürfen nur erteilt werden, wenn die Voraus­
-setzungen gemäss Art. 24d Abs. 3 RPG kumulativ erfüllt sind.
+Schutzinventar (KSI) aufgeführt sind (Art. 24d Abs. 2 RPG).
+2 Bewilligungen nach Absatz 1 dürfen nur erteilt werden, wenn die Voraussetzungen
+gemäss Art. 24d Abs. 3 RPG kumulativ erfüllt sind.
 
 VI. Baubewilligungsverfahren
-A. Ordentliches Verfahren 52
-§ 38 53
+A. Ordentliches Verfahren 57
+§ 38 58
 
 Baueingabe und Vollständigkeitsprüfung
 
-1 Baugesuche für alle bewilligungspflichtigen Bauten und Anlagen sind auf dem
+1 Baugesuche für alle bewilligungspflichtigen Bauten und Anlagen sind über die
 
-offiziellen Gesuchsformular bei der Gemeinde einzureichen. Bei anderen Stellen
-eingereichte Gesuche sind unverzüglich an die zuständige Gemeinde weiterzuleiten.
+elektronische Plattform eBau einzureichen. Solange ein Baugesuch nicht ohne
+Medienbruch bewilligt werden kann, sind zusätzlich zwei Baueingabedossiers in
+Papierform einzureichen.
 2 Die Gemeinde prüft die Gesuchsunterlagen auf ihre formelle Vollständigkeit.
 3 Sind die Unterlagen vollständig, publiziert die Gemeinde das Gesuch.
 
-SRSZ 1.2.2025
+SRSZ 1.2.2026
 
 13
 
 400.111
-§ 39 54
+§ 39 59
 
 Koordinationssitzung
 
@@ -748,7 +770,7 @@ Koordinationssitzung
 
 sammen mit den kantonalen Fachstellen, ob ein Gesuch grundsätzlich weiter behandelt werden kann oder der Ergänzung bedarf.
 2 Ergänzende Unterlagen sind der Gemeinde einzureichen, die diese an die Baugesuchszentrale weiterleitet.
-§ 40 55
+§ 40 60
 
 Stellungnahmen der Fachstellen
 
@@ -760,66 +782,70 @@ jenen öffentlich-rechtlichen Vorschriften, für die sie zuständig sind.
 a) das Bauvorhaben zu bewilligen oder zu verweigern ist;
 b) Nebenbestimmungen in die kantonale Baubewilligung aufzunehmen sind;
 c) eine Ausnahmebewilligung erteilt werden kann.
-3 Für Bereiche, die in die Zuständigkeit der Gemeinde fallen, kann eine kantonale
+3 Die Fristen zur Stellungnahme sind gemäss den Vorgaben der Baugesuchszentrale einzuhalten.
+4 Für Bereiche, die in die Zuständigkeit der Gemeinde fallen, kann eine kantonale
 Fachstelle die Aufnahme einer Bestimmung in die kommunale Baubewilligung
 beantragen.
-§ 41 56
+§ 41 61
 
 Einsprache- und Beschwerdeverfahren
 
-1 Die Gemeinde hat Einsprachen gegen ein Bauvorhaben umgehend der Bauge-
+1 Die Gemeinde führt bei Einsprachen gegen Bauvorhaben innerhalb und ausser-
 
-suchszentrale zuzustellen und beim Gesuchsteller eine Vernehmlassung einzuholen. Die Vernehmlassung ist ebenfalls der Baugesuchszentrale zuzustellen.
-2 Bei Bauvorhaben ausserhalb der Bauzonen leitet die Baugesuchszentrale die
-Behandlung von Einsprachen, bei Bauvorhaben innerhalb der Bauzonen die Gemeinde.
+halb der Bauzone den Schriftenwechsel und stellt die Einsprache und den weiteren Schriftenwechsel der Baugesuchszentrale umgehend zu.
+2 Die Gemeinde und die Baugesuchszentrale beurteilen die Einsprachen im Rahmen ihrer Zuständigkeit.
 3 Das Amt für Raumentwicklung vertritt den Kanton in Beschwerdeverfahren. Es
 zieht nach Bedarf die kantonalen Fachinstanzen bei.
-§ 42 57
+§ 42 62
 
 Fristunterbruch
 
 Die Zeit für die Ergänzung von Baugesuchsunterlagen und für Fristerstreckungen
 wird nicht an die Verfahrensdauer angerechnet.
-§ 43 58
+§ 43 63
 1 Das
 
 Kantonale Baubewilligung
 
 Amt für Raumentwicklung verfasst gestützt auf die Stellungnahmen der
-kantonalen Fachinstanzen die kantonale Baubewilligung.
+kantonalen Fachstellen die kantonale Baubewilligung.
 2 Ergibt sich bei einem Bauvorhaben ein Widerspruch zwischen einzelnen Stellungnahmen, so entscheidet das Volkswirtschaftsdepartement.
-3 In der kantonalen Baubewilligung werden die Gebühren und Auslagen der kantonalen Stellen gesamthaft festgelegt.
+3 In der kantonalen Baubewilligung werden die angefallenen Gebühren und Auslagen der kantonalen Fachstellen gesamthaft festgelegt. Aufwendungen, die im
+Nachgang zur Erteilung der Baubewilligung erbracht werden, sind separat in
+Rechnung zu stellen.
 4 Die Vorteilsabgaben nach der Strassengesetzgebung und der Ausgleich nach der
 Waldgesetzgebung können separat festgelegt werden.
-
 14
 
 400.111
-§ 44 59
+§ 44 64
 
 Technische Bewilligungen und Baufreigabe
 
-1 Technische Bewilligungen (§ 81 Abs. 3 PBG) sind ergänzende Konkretisierun-
+1 Technische Bewilligungen (§ 81 Abs. 4 PBG) sind ergänzende Konkretisierun-
 
 gen der Baubewilligung, welche Erschliessung, Lage, Dimension und Erscheinungsbild eines Bauvorhabens nicht verändern.
 2 In der Baubewilligung ist festzustellen, welche technischen Bewilligungen für
 die Baufreigabe vorbehalten bleiben.
 3 Die technischen Bewilligungen werden der Gemeinde durch die Baugesuchszentrale zur Eröffnung an die Gesuchsteller und zur Baufreigabe zugestellt.
-B. Meldeverfahren 60
-§ 45 61
+B. Meldeverfahren 65
+§ 45 66
 
 Meldeverfahren
 
 1 Der Gemeinde gemeldete, geringfügige Bauvorhaben sind umgehend der Bau-
 
 gesuchszentrale weiterzuleiten.
-2 Ein einer unzuständigen Bewilligungsbehörde gemeldetes, geringfügiges Bauvorhaben ist unverzüglich an die zuständige Stelle weiterzuleiten mit dem Hinweis
-an den Gesuchsteller, dass dadurch die Widerspruchsfrist gemäss § 75 Abs. 6
-PBG verlängert wird.
+einer nicht zuständigen Bewilligungsbehörde gemeldetes, geringfügiges
+Bauvorhaben ist unverzüglich an die zuständige Stelle weiterzuleiten mit dem
+Hinweis an den Gesuchsteller, dass dadurch die Widerspruchsfrist gemäss § 75a
+Abs. 3 PBG verlängert wird.
 3 Im Widerspruch ist dem Gesuchsteller mitzuteilen, ob das Bauvorhaben materielle Bauvorschriften verletzt oder in welches andere Verfahren das Bauvorhaben
 verwiesen wird.
-C. Anwendbares Verfahren 62
-§ 45a 63
+2 Ein
+
+C. Anwendbares Verfahren 67
+§ 45a68
 
 Luft-Wasser-Wärmepumpen
 
@@ -829,10 +855,10 @@ Luft-Wasser-Wärmepumpen
 a) vereinfachten oder ordentlichen Verfahren, wenn sich die LWP ausserhalb
 einer Baute befindet;
 b) Meldeverfahren, wenn sich die LWP innerhalb einer Baute befindet.
-2 Ausserhalb der Bauzone erteilt die Bewilligungsbehörde die Bewilligung im Meldeverfahren, wenn sich die LWP innerhalb einer umschlossenen Baute befindet. In
-den übrigen Fällen findet das ordentliche Baubewilligungsverfahren Anwendung.
-D. Kantonale Zuständigkeiten 64
-§ 46 65
+2 Ausserhalb der Bauzone erteilt die Bewilligungsbehörde die Bewilligung im Meldeverfahren, wenn sich die LWP innerhalb einer umschlossenen Baute befindet.
+In den übrigen Fällen findet das ordentliche Baubewilligungsverfahren Anwendung.
+D. Kantonale Zuständigkeiten 69
+§ 46 70
 
 Baugesuche ausserhalb der Bauzonen
 
@@ -842,12 +868,12 @@ planerischen Beurteilung den zuständigen Ämtern gemäss Anhang dieser Verordnu
 2 Das Amt für Landwirtschaft ist für landwirtschaftliche Bauvorhaben und das Amt
 für Gewässer für Bauvorhaben in und an fliessenden Gewässern zuständig.
 3 Das Amt für Raumentwicklung ist zuständig für alle übrigen Bauvorhaben.
-SRSZ 1.2.2025
+SRSZ 1.2.2026
 
 15
 
 400.111
-§ 47 66
+§ 47 71
 
 Zustimmung zu Ausnahmen
 
@@ -861,7 +887,7 @@ c) alle für die Beurteilung erforderlichen Planunterlagen.
 3 Zu Ausnahmen vom Waldabstand nimmt das Amt für Wald und Natur, zu jenen
 vom Gewässerabstand das Amt für Gewässer und zu den übrigen Ausnahmen das
 Amt für Raumentwicklung Stellung.
-§ 48 67
+§ 48 72
 
 Ausnahmen nach dem Natur- und Heimatschutzgesetz
 
@@ -870,77 +896,69 @@ Ausnahmen nach dem Natur- und Heimatschutzgesetz
 von Ufervegetation an Gewässern.
 2 Es ist überdies zuständig für die Beurteilung von Eingriffen in aquatische Le-
 
-bensräume nach Art. 18 Abs. 1ter des Bundesgesetzes über den Natur- und Heimatschutz vom 1. Juli 1966.68
+bensräume nach Art. 18 Abs. 1ter des Bundesgesetzes über den Natur- und Heimatschutz vom 1. Juli 1966.73
 3 Im Übrigen beurteilt das Amt für Wald und Natur Gesuche nach Art. 22 NHG.
-E. Bauabnahme 69
-§ 48a 70
+E. Bauabnahme 74
+§ 48a 75
 1 Die Bauabnahme (§ 88 Abs. 1 PBG) hat innert sechs Monaten nach Bauvollendung stattzufinden.
 2 Die Frist wird mit dem Bezug der Baute ausgelöst.
-3 Die Gemeinden sind für eine koordinierte Bauabnahme besorgt. Sie stellen das
-Protokoll der Schnurgerüstabnahme und der Abnahme nach Bauvollendung umgehend der Baugesuchszentrale zu.
+3 Die Gemeinden sind für eine koordinierte Bauabnahme besorgt. Sie geben das
+Protokoll der Schnurgerüstabnahme und der Abnahme nach Bauvollendung im
+elektronischen Dossier auf eBau frei.
 
 VII. Schlussbestimmungen
-§ 49 71
+§ 49 76
 
 Übergangsbestimmungen
 
-1 Bestehende Reglemente zur Erteilung von Konzessionsverträgen und Konzessions-
-
-verträge, die vor dem 26. April 1994 erlassen und vom Regierungsrat noch nicht
-genehmigt wurden, bleiben bis zu ihrer nachträglichen Genehmigung in Rechtskraft.
+1 Bestehende Reglemente zur Erteilung von Konzessionsverträgen und Konzessionsverträge, die vor dem 26. April 1994 erlassen und vom Regierungsrat noch
+nicht genehmigt wurden, bleiben bis zu ihrer nachträglichen Genehmigung in
+Rechtskraft.
 2 Sie sind spätestens innert zwei Jahren nach Inkrafttreten dieser Verordnung dem
 Regierungsrat zur Genehmigung einzureichen.
-§ 50 72
+
+§ 50 77
 
 Aufhebung von Erlassen
 
 Mit dem Inkrafttreten dieser Verordnung werden aufgehoben:
 a) Regierungsratsbeschluss über die Errichtung einer kantonalen Baukontrolle
-vom 18. September 1972;73
-b) Verordnung zum Schutz der Seeufer im Kanton Schwyz vom 16. August 1978.74
+vom 18. September 1972;78
 16
 
 400.111
-§ 51 75
+b) Verordnung zum Schutz der Seeufer im Kanton Schwyz vom 16. August
+1978.79
+§ 51 80
 
 Inkrafttreten
 
-1 Diese Verordnung tritt am 1. Januar 1998 in Kraft.76
+1 Diese Verordnung tritt am 1. Januar 1998 in Kraft.81
 2 Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsamm-
 
 lung aufgenommen.
 Übergangsbestimmung zur Änderung vom 18. Juni 2008
 Die beim Inkrafttreten dieser Änderung hängigen kantonalen Nutzungsplanverfahren werden von den neu zuständigen Departementen gemäss § 6 fortgeführt.
-Anhang 77
+Anhang 82
 Aufteilung der Zuständigkeiten für die Stellungnahme zu Baugesuchen ausserhalb der Bauzonen gemäss § 46, insbesondere zwischen Amt für Landwirtschaft
 (AFL), Amt für Raumentwicklung (ARE) und Amt für Gewässer
 AFL ARE
 
 Wohnhaus
-– Landwirtschaftsbetrieb (inklusive Gemüse-, Garten-, Obst- oder Rebbau) mit Arbeitsaufkommen gemäss Art. 7 BGBB78
-– Landwirtschaftsbetrieb (inklusive Gemüse-, Garten-, Obst- oder Rebbau) mit tieferem Arbeitsaufkommen
-– Land verpachtet
+–	Landwirtschaftsbetrieb (inklusive Gemüse-, Garten-, Obstoder Rebbau) mit Arbeitsaufkommen gemäss Art. 7 BGBB83
+–	Landwirtschaftsbetrieb (inklusive Gemüse-, Garten-, Obstoder Rebbau) mit tieferem Arbeitsaufkommen
+–	Land verpachtet
 Stall
-– Neubau, Anbau oder Umbau von Stallgebäuden (inklusive Kleintierställe)
+–	Neubau, Anbau oder Umbau von Stallgebäuden
+(inklusive Kleintierställe)
 Zweckänderung
-– 
-Nichtlandwirtschaftliche Gebäude zu landwirtschaftlicher Nutzung
-(Wohnraum, Tierhaltung usw.)
-– Landwirtschaftliche Gebäude zu teilweise nicht landwirtschaftlicher
-Nutzung (innere Aufstockung)
-– 
-Landwirtschaftliche Gebäude zu vollständig nichtlandwirtschaftlicher Nutzung
-Weitere Bauten
-– Alpgebäude (landwirtschaftliche Nutzung/innere Aufstockung)
-– Alpgebäude (nichtlandwirtschaftliche Nutzung)
-– Remise/Garage (zu Landwirtschaftsbetrieb)
-– Futtersilo
-– Jauchegrube
-– Neue Bauten für innere Aufstockungen (Maststall, Fischzucht)
-– Nichtlandwirtschaftliche Bauten (Wohn- und Ferienhäuser, Gewerbebauten usw.)
-– Bauten und Anlagen im Waldareal
+–	Nichtlandwirtschaftliche Gebäude zu landwirtschaftlicher
+Nutzung (Wohnraum, Tierhaltung usw.)
+–	Landwirtschaftliche Gebäude zu teilweise nichtlandwirtschaftlicher Nutzung (innere Aufstockung)
+–	Landwirtschaftliche Gebäude zu vollständig
+nichtlandwirtschaftlicher Nutzung
 
-SRSZ 1.2.2025
+SRSZ 1.2.2026
 
 x
 x
@@ -948,14 +966,6 @@ x
 
 x
 
-x
-x
-x
-x
-x
-x
-x
-x
 x
 x
 x
@@ -963,16 +973,35 @@ x
 17
 
 400.111
+Weitere Bauten
+–	Alpgebäude (landwirtschaftliche Nutzung/innere Aufstockung)
+–	Alpgebäude (nichtlandwirtschaftliche Nutzung)
+–	Remise/Garage (zu Landwirtschaftsbetrieb)
+–	Futtersilo
+–	Jauchegrube
+–	Neue Bauten für innere Aufstockungen (Maststall, Fischzucht)
+–	Nichtlandwirtschaftliche Bauten (Wohn- und Ferienhäuser,
+Gewerbebauten usw.)
+–	Bauten und Anlagen im Waldareal
 Anlagen
-– Güterwege, Alpwege, Bewirtschaftungswege (landwirtschaftlich bedingt)
-– Erschliessungsstrassen für Bauzonen, Militär, Gewerbebetriebe und
-nichtlandwirtschaftliche Wohnbauten
-– Bodenveränderungen (eindeutig nichtlandwirtschaftlich)
-– Bodenveränderungen (übrige)
-– Panzersperren beseitigen:
-– landwirtschaftliche Nutzung
-– nichtlandwirtschaftliche Nutzung (Lagerplatz usw.)
+–	Güterwege, Alpwege, Bewirtschaftungswege
+(landwirtschaftlich bedingt)
+–	Erschliessungsstrassen für Bauzonen, Militär,
+Gewerbebetriebe und nichtlandwirtschaftliche Wohnbauten
+–	Bodenveränderungen (eindeutig nichtlandwirtschaftlich)
+–	Bodenveränderungen (übrige)
+–	Panzersperren beseitigen:
+• landwirtschaftliche Nutzung
+• nichtlandwirtschaftliche Nutzung (Lagerplatz usw.)
 
+x
+x
+x
+x
+x
+x
+x
+x
 x
 x
 x
@@ -981,117 +1010,128 @@ x
 x
 
 Vorabklärungen
-Im Rahmen der Vorabklärung gilt es, durch gezielte Fragen (Landflächen, Tierhaltung, Beruf usw.) festzustellen, ob es sich um ein landwirtschaftliches oder nichtlandwirtschaftliches Bauvorhaben handelt.
-Der Gesuchsteller kann somit eindeutig der zuständigen Amtsstelle
-zugewiesen werden, damit eine effiziente Beratung erfolgen kann.
+Im Rahmen der Vorabklärung gilt es, durch gezielte Fragen
+(Landflächen, Tierhaltung, Beruf usw.) festzustellen, ob es sich
+um ein landwirtschaftliches oder nichtlandwirtschaftliches Bauvorhaben handelt. Der Gesuchsteller kann somit eindeutig der
+zuständigen Amtsstelle zugewiesen werden, damit eine effiziente
+Beratung erfolgen kann.
 Amt für
 Gewässer
 
 Eingriffe in Gewässer
-Alle technischen Eingriffe in fliessende Gewässer (Gewässerverbauungen, Renaturieren von Bächen usw.); Anlagen in und an Bächen/Flüssen; Unterirdische Anlagen in Seen für Wasserentnahmen (Wärmepumpen); Anlagen zur Grundwasserentnahme.
+Alle technischen Eingriffe in fliessende Gewässer
+(Gewässerverbauungen, Renaturieren von Bächen usw.);
+Anlagen in und an Bächen/Flüssen; Unterirdische Anlagen in
+Seen für Wasserentnahmen (Wärmepumpen); Anlagen zur
+Grundwasserentnahme.
+
+18
 
 x
 
-1 GS 19-253 mit Änderungen vom 3. Juli 2001 (mit USG-VV; GS 20-157), vom 7. Januar 2002
-
+400.111
+﻿1 GS 19-253 mit Änderungen vom 3. Juli 2001 (mit USG-VV; GS 20-157), vom 7. Januar 2002
 (mit VV Aufgaben und Gliederung der Departemente, GS 20-196), vom 23. September 2003 (GS
 20-424, vom 21. Dezember 2004 (GS 20-625), vom 18. Juni 2008 (GS 22-19), vom 31. August
 2010 (GS 22-113), vom 21. Dezember 2011 (GS 23-24), vom 3. Juni 2020 (RRB Anpassung diverser Erlasse aufgrund der Reorganisation des Umweltdepartements, GS 26-7i), vom 23. Juni
 2020 (Wasserverordnung, GS 26-10a), vom 1. Juni 2021 (GS 26-49), vom 7. März 2023 (GS
-27-2) und vom 5. März 2024 (StraV, GS 27-29c).
-2 Erlasstitel in der Fassung vom 7. März 2023.
-3 Ingress in der Fassung vom 18. Juni 2008.
-4 SRSZ 400.100.
-5 SR 700.
-6 Abs. 3 in der Fassung vom 18. Juni 2008; Abs. 4 neu eingefügt am 7. März 2023.
-7 Abs. 1 bis 3 in der Fassung vom 18. Juni 2008.
-8 Abs. 1 bis 3 in der Fassung vom 18. Juni 2008.
-9 Abs. 1 in der Fassung vom 18. Juni 2008.
-10 Fassung vom 18. Juni 2008 (Überschrift sowie Abs. 2 und 3 neu); Abs. 3 in der Fassung vom
+27-2), vom 5. März 2024 (StraV, GS 27-29c) und vom 17. Juni 2025 (GS 27-68).
+﻿2 Erlasstitel in der Fassung vom 7. März 2023.
+﻿3 Ingress in der Fassung vom 18. Juni 2008.
+﻿4 SRSZ 400.100.
+﻿5 SR 700.
+﻿6 Abs. 3 in der Fassung vom 18. Juni 2008; Abs. 4 neu eingefügt am 7. März 2023.
+﻿7 Abs. 1 bis 3 in der Fassung vom 18. Juni 2008.
+﻿8 Abs. 1 bis 3 in der Fassung vom 18. Juni 2008.
+﻿9 Abs. 1 in der Fassung vom 18. Juni 2008.
+﻿10 Fassung vom 18. Juni 2008 (Überschrift sowie Abs. 2 und 3 neu); Abs. 3 in der Fassung vom
 7. März 2023; Abs. 2 in der Fassung vom 5. März 2024.
-11 Fassung vom 18. Juni 2008.
-12 Abs. 3 in der Fassung vom 18. Juni 2008.
-13 Abs. 2 in der Fassung vom 18. Juni 2008.
-14 Abs. 1 und 2 in der Fassung vom 18. Juni 2008.
-15 SR 700.1.
-16 Abs. 1 und 3 in der Fassung vom 18. Juni 2008.
-18
+﻿11 Fassung vom 18. Juni 2008.
+﻿12 Abs. 3 in der Fassung vom 18. Juni 2008.
+﻿13 Abs. 2 in der Fassung vom 18. Juni 2008.
+﻿14 Abs. 1 und 2 in der Fassung vom 18. Juni 2008.
+﻿15 SR 700.1.
+﻿16 Abs. 1 und 3 in der Fassung vom 18. Juni 2008.
+﻿17 Abs. 1 in der Fassung vom 18. Juni 2008.
+﻿18 Abs. 3 in der Fassung vom 18. Juni 2008.
+﻿19 Abs. 1 in der Fassung vom 18. Juni 2008.
+﻿20 SRSZ 153.100.
+﻿21 Fassung vom 18. Juni 2008, Überschrift in der Fassung vom 17. Juni 2025.
+﻿22 Überschrift und Abs. 1 in der Fassung vom, Abs. 2 aufgehoben am 17. Juni 2025.
+﻿23 Neu eingefügt am 17. Juni 2025.
+﻿24 Überschrift und Abs. 1 in der Fassung vom, Abs. 2 neu eingefügt am 17. Juni 2025.
+﻿25 Überschrift, Abs. 1 und 2 in der Fassung vom 17. Juni 2025.
+﻿26 Gliederungstitel neu eingefügt am 7. März 2023.
+﻿27 Neu eingefügt am 7. März 2023.
+﻿28 Neu eingefügt am 7. März 2023.
+﻿29 Neu eingefügt am 7. März 2023.
+﻿30 Neu eingefügt am 7. März 2023.
+﻿31 Neu eingefügt am 7. März 2023.
+﻿32 Neu eingefügt am 7. März 2023.
+﻿33 Neu eingefügt am 7. März 2023.
+﻿34 Neu eingefügt am 7. März 2023.
+﻿35 Neu eingefügt am 7. März 2023.
+﻿36 Neu eingefügt am 7. März 2023.
+﻿37 SRSZ 144.111.
+﻿38 Neu eingefügt am 7. März 2023.
+﻿39 Neu eingefügt am 7. März 2023.
+﻿40 Neu eingefügt am 7. März 2023.
+﻿41 Neu eingefügt am 7. März 2023.
+﻿42 Neu eingefügt am 7. März 2023.
+﻿43 SRSZ 153.111.
+﻿4 4 Neu eingefügt am 7. März 2023.
+﻿45 Neu eingefügt am 7. März 2023.
+﻿46 Neu eingefügt am 7. März 2023; Abs. 1 in der Fassung vom, Abs. 2 aufgehoben am 17. Juni 2025.
+﻿47 Neu eingefügt am 7. März 2023.
+﻿4 8 Neu eingefügt am 7. März 2023.
+﻿49 Neu eingefügt am 7. März 2023.
+﻿50 Fassung vom 18. Juni 2008.
+﻿51 Abs. 1, 2 und 3 (neu) in der Fassung vom 18. Juni 2008.
 
-400.111
-17 Abs. 1 in der Fassung vom 18. Juni 2008.
-18 Abs. 3 in der Fassung vom 18. Juni 2008.
-19 Abs. 1 in der Fassung vom 18. Juni 2008.
-20 SRSZ 153.100.
-21 Fassung vom 18. Juni 2008.
-22 Gliederungstitel neu eingefügt am 7. März 2023.
-23 Neu eingefügt am 7. März 2023.
-24 Neu eingefügt am 7. März 2023.
-25 Neu eingefügt am 7. März 2023.
-26 Neu eingefügt am 7. März 2023.
-27 Neu eingefügt am 7. März 2023.
-28 Neu eingefügt am 7. März 2023.
-29 Neu eingefügt am 7. März 2023.
-30 Neu eingefügt am 7. März 2023.
-31 Neu eingefügt am 7. März 2023.
-32 Neu eingefügt am 7. März 2023.
-33 SRSZ 144.111.
-34 Neu eingefügt am 7. März 2023.
-35 Neu eingefügt am 7. März 2023.
-36 Neu eingefügt am 7. März 2023.
-37 Neu eingefügt am 7. März 2023.
-38 Neu eingefügt am 7. März 2023.
-39 SRSZ 153.111.
-40 Neu eingefügt am 7. März 2023.
-41 Neu eingefügt am 7. März 2023.
-42 Neu eingefügt am 7. März 2023.
-43 Neu eingefügt am 7. März 2023.
-44 Neu eingefügt am 7. März 2023.
-45 Neu eingefügt am 7. März 2023.
-46 Fassung vom 18. Juni 2008.
-47 Abs. 1, 2 und 3 (neu) in der Fassung vom 18. Juni 2008.
-48 Abs. 2 und 3 in der Fassung vom 18. Juni 2008.
-49 Abs. 3 in der Fassung vom 7. März 2023.
-50 Neu eingefügt am 23. September 2003.
-51 Neu eingefügt am 23. September 2003.
-52 Fassung vom 18. Juni 2008.
-53 Fassung vom 18. Juni 2008 (Abs. 3 neu).
-54 Fassung vom 18. Juni 2008.
-55 Fassung vom 18. Juni 2008.
-56 Fassung vom 18. Juni 2008.
-57 Fassung vom 18. Juni 2008.
-58 Fassung vom 18. Juni 2008.
-59 Fassung vom 18. Juni 2008.
-60 Neu eingefügt am 18. Juni 2008.
-61 Fassung vom 18. Juni 2008.
-62 Neu eingefügt am 1. Juni 2021.
-63 Neu eingefügt am 1. Juni 2021.
-64 Fassung vom 1. Juni 2021.
-65 Abs. 1 und 3 in der Fassung vom 18. Juni 2008; Abs. 2 in der Fassung vom 3. Juni 2020.
-66 Abs. 1 und 2 in der Fassung vom 18. Juni 2008; Abs. 3 in der Fassung vom 7. März 2023.
-67 Fassung vom 23. Juni 2020.
-68 SR 451.
-69 Fassung vom 1. Juni 2021.
-70 Neu eingefügt am 31. August 2010. Abs. 3 in der Fassung vom 21. Dezember 2011.
-71 Fassung vom 18. Juni 2008 (bisheriger § 47 wird zu § 49).
-72 Fassung vom 18. Juni 2008 (bisheriger § 48 wird zu § 50).
-73 GS 16-161.
-74 GS 17-72, 788, 18-124, 256.
-75 Fassung vom 18. Juni 2008 (bisheriger § 49 wird zu § 51).
-
-SRSZ 1.2.2025
+SRSZ 1.2.2026
 
 19
 
 400.111
-76 Änderungen vom 3. Juli 2001 sind am 1. Juli 2001 (Abl 2001 1197), vom 7. Januar 2002 am
-
+﻿52 Überschrift, Abs. 1 und 2 in der Fassung vom, Abs. 3 aufgehoben am 17. Juni 2025.
+﻿53 Abs. 2 in der Fassung vom 18. Juni 2008; Abs. 3 in der Fassung vom 17. Juni 2025.
+﻿5 4 Abs. 3 in der Fassung vom 7. März 2023.
+﻿55 Neu eingefügt am 23. September 2003.
+﻿56 Neu eingefügt am 23. September 2003; Abs. 1 Bst. b in der Fassung vom 17. Juni 2025.
+﻿57 Fassung vom 18. Juni 2008.
+﻿58 Fassung vom 18. Juni 2008 (Abs. 3 neu); Abs 1 in der Fassung vom 17. Juni 2025.
+﻿59 Fassung vom 18. Juni 2008.
+﻿60 Fassung vom 18. Juni 2008; Abs. 3 in der Fassung vom, Abs. 4 neu eingefügt am 17. Juni
+2025.
+﻿61 Fassung vom 18. Juni 2008; Abs. 1 und 2 in der Fassung vom 17. Juni 2025.
+﻿62 Fassung vom 18. Juni 2008.
+﻿63 Fassung vom 18. Juni 2008; Abs. 1 und 3 in der Fassung vom 17. Juni 2025.
+﻿64 Fassung vom 18. Juni 2008; Abs. 1 in der Fassung vom 17. Juni 2025.
+﻿65 Neu eingefügt am 18. Juni 2008.
+﻿66 Fassung vom 18. Juni 2008; Abs. 2 in der Fassung vom 17. Juni 2025.
+﻿67 Neu eingefügt am 1. Juni 2021.
+﻿68 Neu eingefügt am 1. Juni 2021.
+﻿69 Fassung vom 1. Juni 2021.
+﻿70 Abs. 1 und 3 in der Fassung vom 18. Juni 2008; Abs. 2 in der Fassung vom 3. Juni 2020.
+﻿71 Abs. 1 und 2 in der Fassung vom 18. Juni 2008; Abs. 3 in der Fassung vom 7. März 2023.
+﻿72 Fassung vom 23. Juni 2020.
+﻿73 SR 451.
+﻿74 Fassung vom 1. Juni 2021.
+﻿75 Neu eingefügt am 31. August 2010; Abs. 3 in der Fassung vom 17. Juni 2025.
+﻿76 Fassung vom 18. Juni 2008 (bisheriger § 47 wird zu § 49).
+﻿77 Fassung vom 18. Juni 2008 (bisheriger § 48 wird zu § 50).
+﻿78 GS 16-161.
+﻿79 GS 17-72, 788, 18-124, 256.
+﻿80 Fassung vom 18. Juni 2008 (bisheriger § 49 wird zu § 51).
+﻿81 Änderungen vom 3. Juli 2001 sind am 1. Juli 2001 (Abl 2001 1197), vom 7. Januar 2002 am
 1. Januar 2002 (Abl 2002 54), vom 23. September 2003 am 3. Oktober 2003 (Abl 2003 1538),
 vom 21. Dezember 2004 am 1. Januar 2005 (Abl 2004 2194, vom 18. Juni 2008 am 1. Juli
 2008 (Abl 2008 1323), vom 31. August 2010 am 1. Januar 2011 (Abl 2010 2034), vom 21. Dezember 2011 am 1. Januar 2012 (Abl 2011 2739), vom 3. Juni 2020 am 1. Juli 2020 (Abl 2020
 1478), vom 23. Juni 2020 am 1. Juli 2020 (Abl 2020 1606), vom 1. Juni 2021 am 1. Juli 2021
-(Abl 2021 1586), vom 7. März 2023 am 1. April 2023 (Abl 2023 599) und vom 5. März 2024 am
-1. April 2024 (Abl 2024 680) in Kraft getreten.
-77 Fassung vom 3. Juni 2020.
-78 Bundesgesetz über das bäuerliche Bodenrecht vom 4. Oktober 1991, SR 211.412.11.
+(Abl 2021 1586), vom 7. März 2023 am 1. April 2023 (Abl 2023 599), vom 5. März 2024 am
+1. April 2024 (Abl 2024 680) und vom 17. Juni 2025 am 1. Juli 2025 (Abl 2025 1591) in Kraft
+getreten.
+﻿82 Fassung vom 3. Juni 2020.
+﻿8 3 Bundesgesetz über das bäuerliche Bodenrecht vom 4. Oktober 1991, SR 211.412.11.
 
 20
