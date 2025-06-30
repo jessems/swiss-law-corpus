@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "175.11"
 title: "Verordnung zum Verwaltungsverfahrensgesetz Basel-Landschaft"
 lang: "de"
-version: "2024-08-01"
-source: "https://www.lexfind.ch/tolv/252254/de"
+version: "2025-07-01"
+source: "https://www.lexfind.ch/tolv/255703/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2972"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 zum Verwaltungsverfahrensgesetz Basel-Landschaft
 (Vo VwVG BL)
-Vom 30. November 2004 (Stand 1. August 2024)
+Vom 30. November 2004 (Stand 1. Juli 2025)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
 17. Mai 19841),
@@ -98,18 +98,15 @@ CHF 100–300.–;
 b.
 für einen Entscheid gemäss §§ 39–44 Verwaltungsverfahrensgesetz
 CHF 100–500.–;
-c.
-für einen Beschwerdeentscheid
-CHF 300–600.–.
+c. * für einen Beschwerdeentscheid
+CHF 300–1'200.–.
 2
 Bei offensichtlich unzulässigen oder offensichtlich unbegründeten Beschwerden können Entscheidgebühren bis CHF 5'000.– erhoben werden.
 3
-Reduzierte Entscheidgebühren können erhoben werden, wenn:
-a.
-eine Beschwerde abgeschrieben oder
-b.
-durch Vergleich erledigt werden kann.
-
+Der Rahmen der Entscheidgebühren kann unterschritten werden, wenn: *
+a. * ein Verfahren abgeschrieben wird;
+b. * ein Verfahren durch Vergleich erledigt wird;
+c. * die ordentliche Mindestgebühr unverhältnismässig ist.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 35.0327
@@ -133,7 +130,7 @@ Parteientschädigung.
 2
 Die Anwältin oder der Anwalt reicht eine detaillierte Kostennote zusammen
 mit der Beschwerdebegründung ein, andernfalls setzt die Beschwerdeinstanz
-die Parteientschädigung von Amtes wegen und nach Ermessen fest.
+die Parteientschädigung von Amts wegen und nach Ermessen fest.
 3
 Für das Beschwerde- und Einspracheverfahren wird in der Regel ein Honorar
 von CHF 220.– pro Stunde gewährt.
@@ -421,7 +418,8 @@ GS 35.0327
 
 175.11
 
-Die Direktion setzt der pflichtigen Person eine angemessene Frist zur Herstellung des rechtmässigen Zustands, sofern dies nicht bereits in der zugrunde liegenden Verfügung geschehen ist. Für den Versäumnisfall droht sie der pflichtigen Person unter Hinweis auf Art. 292 des Schweizerischen Strafgesetzbuches den zwangsweisen Vollzug an.
+Die Direktion setzt der pflichtigen Person eine angemessene Frist zur Herstellung des rechtmässigen Zustands, sofern dies nicht bereits in der zugrunde liegenden Verfügung geschehen ist. Für den Versäumnisfall droht sie der pflichtigen Person unter Hinweis auf Art. 292 des Schweizerischen Strafgesetzbuchs
+den zwangsweisen Vollzug an.
 3
 Nach ergebnislosem Fristablauf übermittelt die sachlich zuständige Direktion
 der Sicherheitsdirektion die Akten mit dem Vollzugsbegehren. *
@@ -967,6 +965,56 @@ eingefügt
 
 GS 2024.003
 
+25.03.2025
+
+01.07.2025
+
+§ 6 Abs. 1, Bst. c.
+
+geändert
+
+GS 2025.012
+
+25.03.2025
+
+01.07.2025
+
+§ 6 Abs. 3
+
+geändert
+
+GS 2025.012
+
+25.03.2025
+
+01.07.2025
+
+§ 6 Abs. 3, Bst. a.
+
+geändert
+
+GS 2025.012
+
+25.03.2025
+
+01.07.2025
+
+§ 6 Abs. 3, Bst. b.
+
+geändert
+
+GS 2025.012
+
+25.03.2025
+
+01.07.2025
+
+§ 6 Abs. 3, Bst. c.
+
+eingefügt
+
+GS 2025.012
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 35.0327
@@ -1005,6 +1053,56 @@ Ingress
 geändert
 
 GS 35.957
+
+§ 6 Abs. 1, Bst. c.
+
+25.03.2025
+
+01.07.2025
+
+geändert
+
+GS 2025.012
+
+§ 6 Abs. 3
+
+25.03.2025
+
+01.07.2025
+
+geändert
+
+GS 2025.012
+
+§ 6 Abs. 3, Bst. a.
+
+25.03.2025
+
+01.07.2025
+
+geändert
+
+GS 2025.012
+
+§ 6 Abs. 3, Bst. b.
+
+25.03.2025
+
+01.07.2025
+
+geändert
+
+GS 2025.012
+
+§ 6 Abs. 3, Bst. c.
+
+25.03.2025
+
+01.07.2025
+
+eingefügt
+
+GS 2025.012
 
 §9
 
@@ -1316,6 +1414,23 @@ geändert
 
 wg. GS 38.12
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 35.0327
+
+175.11
+
+14
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 23
 
 04.12.2012
@@ -1365,23 +1480,6 @@ wg. GS 38.12
 geändert
 
 GS 35.957
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 35.0327
-
-175.11
-
-14
-Element
-
-Beschlussdatum
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 31 Abs. 3
 
