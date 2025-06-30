@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/1828_1828_1828"
 title: "Loi fédérale du 9 octobre 1992 sur la protection des topographies de produits semi-conducteurs (Loi sur les topographies, LTo)"
 short: "LTo"
 lang: "fr"
-version: "2023-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1828_1828_1828/20230701/fr/xml/fedlex-data-admin-ch-eli-cc-1993-1828_1828_1828-20230701-fr-xml-2.xml"
+version: "2025-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1828_1828_1828/20250701/fr/xml/fedlex-data-admin-ch-eli-cc-1993-1828_1828_1828-20250701-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>sur la protection des topographies <br>de produits semi-conduc
 
 (Loi sur les topographies, LTo)
 
-du 9 octobre 1992 (État le 1<sup>er</sup> juillet 2023)
+du 9 octobre 1992 (État le 1<sup>er</sup> juillet 2025)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -117,9 +117,9 @@ Sur plainte du lésé, est puni d’une peine privative de liberté d’un an au
 
 <sup>2</sup> Si l’auteur d’une infraction au sens de l’al. 1 agit par métier, il est poursuivi d’office. La peine est une peine privative de liberté de cinq ans au plus ou une peine pécuniaire. …[^7]
 
-###### Art. 12[^8] Intervention de l’Office fédéral de la douane et de la sécurité des frontières
+###### Art. 12[^8] Interventions lors de l’introduction de produits sur le territoire douanier ou de leur acheminement hors de celui‑ci
 
-L’intervention de l’Office fédéral de la douane et de la sécurité des frontières est régie par les art. 75 à 77*h* de la loi du 9 octobre 1992 sur le droit d’auteur[^9].
+Les art. 75 à 77*h*<sup>bis</sup> de la loi du 9 octobre 1992 sur le droit d’auteur[^9] s’appliquent aux interventions lors de l’introduction de produits sur le territoire douanier ou de leur acheminement hors de celui-ci.
 
 # Chapitre 2 Registre des topographies
 
@@ -210,7 +210,7 @@ Date de l’entrée en vigueur:[^15] 1<sup>er</sup> juillet 1993 <br>Art. 17: 1<
 [^5]: RS 231.1
 [^6]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
 [^7]: Phrase abrogée par le ch. I 5 de la LF du 17 déc. 2021 sur l’harmonisation des peines, avec effet au 1er juil. 2023 (RO 2023 259; FF 2018 2889).
-[^8]: Nouvelle teneur selon le ch. I 2 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743).
+[^8]: Nouvelle teneur selon le ch. I 3 de la LF du 22 déc. 2023 sur l’introduction d’une procédure simplifiée de destruction de petits envois dans le droit de la propriété intellectuelle, en vigueur depuis le 1er juil. 2025 (RO 2025 313; FF 2023 1184).
 [^9]: RS 231.1
 [^10]: Nouvelle expression selon l’annexe ch. 3 de la LF du 19 déc. 2003 sur la signature électronique, en vigueur depuis le 1er janv. 2005 (RO 2004 5085; FF 2001 5423).
 [^11]: Nouvelle expression selon l’annexe ch. 4 de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2017 (RO 2015 3631; FF 2009 7711). Il a été tenu compte de cette mod. dans tout le texte.
