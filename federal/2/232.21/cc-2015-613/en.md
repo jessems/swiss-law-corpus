@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/613"
 title: "Federal Act of 21 June 2013 on the Protection of the Swiss Coat of Arms and Other Public Signs (Coat of Arms Protection, CAPA)"
 short: "CAPA"
 lang: "en"
-version: "2023-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/613/20230701/en/xml/fedlex-data-admin-ch-eli-cc-2015-613-20230701-en-xml-2.xml"
+version: "2025-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/613/20250701/en/xml/fedlex-data-admin-ch-eli-cc-2015-613-20250701-en-xml.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Federal Act<br>on the Protection of the Swiss Coat of Arms and Other Public Sign
 
 (Coat of Arms Protection Act, CAPA)
 
-of 21 June 2013 (Status as of 1 July 2023)
+of 21 June 2013 (Status as of 1 July 2025)
 
 The Federal Assembly of the Swiss Confederation
 
@@ -276,11 +276,11 @@ Even in the event of an acquittal, the court may order the forfeiture or destruc
 
 <sup>2</sup> The IPI may file a complaint with the competent prosecution authority and exercise the rights of a private claimant in proceedings.
 
-# Chapter 5 <br>Assistance provided by the Federal Office for Customs and Border Security[^13]
+# Chapter 5 <br>Assistance in connection with Goods being brought into or taken out of the Customs Territory[^13]
 
 ###### Art. 32
 
-<sup>1</sup> With regard to assistance provided by the Federal Office for Customs and Border Security, Articles 70–72*h* TmPA[^14] apply by analogy.[^15]
+<sup>1</sup> Assistance with goods being brought into or taken out of the customs territory shall be governed *mutatis mutandis* by Articles 70–72*i* TmPA[^14]. [^15]
 
 <sup>2</sup> A request for assistance may be filed by any person who is entitled to bring a civil action under Articles 20, 21 or 22.
 
@@ -409,9 +409,9 @@ The enactments below are amended as follows:
 [^10]: Second sentence repealed by No I 9 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, with effect from 1 July 2023 (AS 2023 259; BBl 2018 2827).
 [^11]: SR 232.11
 [^12]: SR 313.0
-[^13]: Amended by No I 5 of the O of 12 June 2020 on the Amendment of Legislation as a consequence of the Change in the Name of the Federal Customs Administration as part of its further Development, in force since 1 Jan. 2022 (AS 2020 2743).
+[^13]: Amended by No I 7 of the FA of 22 Dec. 2023 on the Introduction of a Simplified Procedure for Destroying Small Consignments in Intellectual Property Law, in force since 1 July 2025 (AS 2025 313; BBl 2023 1184).
 [^14]: SR 232.11
-[^15]: Amended by No I 5 of the O of 12 June 2020 on the Amendment of Legislation as a consequence of the Change in the Name of the Federal Customs Administration as part of its further Development, in force since 1 Jan. 2022 (AS 2020 2743).
+[^15]: Amended by No I 7 of the FA of 22 Dec. 2023 on the Introduction of a Simplified Procedure for Destroying Small Consignments in Intellectual Property Law, in force since 1 July 2025 (AS 2025 313; BBl 2023 1184).
 [^16]: SR 232.11
 [^17]: AS 2015 3631
 [^18]: SR 232.11

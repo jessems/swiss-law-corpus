@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/613"
 title: "Legge federale del 21 giugno 2013 sulla protezione dello stemma della Svizzera e di altri segni pubblici (Legge sulla protezione degli stemmi, LPSt)"
 short: "LPSt"
 lang: "it"
-version: "2023-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/613/20230701/it/xml/fedlex-data-admin-ch-eli-cc-2015-613-20230701-it-xml-3.xml"
+version: "2025-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/613/20250701/it/xml/fedlex-data-admin-ch-eli-cc-2015-613-20250701-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sulla protezione dello stemma della Svizzera<br>e di altri seg
 
 (Legge sulla protezione degli stemmi, LPSt[^1])
 
-del 21 giugno 2013 (Stato 1° luglio 2023)
+del 21 giugno 2013 (Stato 1° luglio 2025)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -274,11 +274,11 @@ Anche in caso di assoluzione, il giudice può ordinare la confisca o la distruzi
 
 <sup>2</sup> L’IPI può sporgere denuncia all’autorità di perseguimento penale competente e avvalersi nel procedimento dei diritti dell’accusatore privato.
 
-# Capitolo 5: Intervento dell’Ufficio federale della dogana e della sicurezza dei confini[^14]
+# Capitolo 5: Intervento in caso di introduzione di merce nel territorio doganale o di asportazione di merce dal territorio doganale[^14]
 
 ###### Art. 32
 
-<sup>1</sup> All’intervento dell’Ufficio federale della dogana e della sicurezza dei confini (UDSC) si applicano per analogia gli articoli 70–72*h*LPM[^15].[^16]
+<sup>1</sup> All’intervento in caso di introduzione di merce nel territorio doganale o di asportazione di merce dal territorio doganale si applicano per analogia gli articoli 70–72*i* LPM[^15].[^16]
 
 <sup>2</sup> Può domandare l’intervento chi è legittimato all’azione civile secondo gli articoli 20, 21 o 22.
 
@@ -405,16 +405,16 @@ Gli atti normativi qui appresso sono modificati come segue:
 [^8]: RS 232.11
 [^9]: RS 232.11
 [^10]: RS 220
-[^11]: Per. abrogato dal n. I 9 della LF del 17 dic. 2021 sull’armonizzazione delle pene, con effetto dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^11]: Per. abrogato dalla cifra I n. 9 della LF del 17 dic. 2021 sull’armonizzazione delle pene, con effetto dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
 [^12]: RS 232.11
 [^13]: RS 313.0
-[^14]: Nuovo testo giusta il n. I 5 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743).
+[^14]: Nuovo testo giusta la cifra I n. 7 della LF del 22 dic. 2023 che introduce una procedura semplificata per la distruzione di piccoli invii nel diritto della proprietà intellettuale, in vigore dal 1° lug. 2025 (RU 2025 313; FF 2023 1184).
 [^15]: RS 232.11
-[^16]: Nuovo testo giusta il n. I 5 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743).
+[^16]: Nuovo testo giusta la cifra I n. 7 della LF del 22 dic. 2023 che introduce una procedura semplificata per la distruzione di piccoli invii nel diritto della proprietà intellettuale, in vigore dal 1° lug. 2025 (RU 2025 313; FF 2023 1184).
 [^17]: RS 232.11
 [^18]: RU 2015 3631
 [^19]: RS 232.11
 [^20]: DCF del 2 set. 2015.
-[^21]: [CS 2 919; RU 2006 2197 all. n. 25, 2008 3437 II 13]
+[^21]: [CS 2 919; RU 2006 2197 all. n. 25; 2008 3437 II 13]
 [^22]: [CS 1 143]
 [^23]: Le mod. possono essere consultate alla RU 2015 3679.
