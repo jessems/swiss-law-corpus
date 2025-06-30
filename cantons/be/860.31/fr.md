@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "860.31"
 title: "Verordnung über die Leistungen für Menschen mit Behinderungen"
 lang: "fr"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/253911/fr"
+version: "2025-07-01"
+source: "https://www.lexfind.ch/tolv/254047/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34463"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 sur les prestations de soutien aux personnes en situation de handicap
 (OPHand)
-du 22.11.2023 (état au 01.01.2025)
+du 22.11.2023 (état au 01.07.2025)
 
 Le Conseil-exécutif du canton de Berne,
 vu l’article 4, alinéa 4, l’article 5, alinéa 4, l’article 8, alinéas 2 et 3, l’article 14,
@@ -461,11 +461,9 @@ Art. 26 Pondération
 1
 Le SEB pondère les heures de prestations vérifiées et corrigées en les multipliant par les taux de référence suivants:
 a
-b
-c
-
 1
-0,8
+b * 0,81
+c
 0,54
 
 pour les prestations de catégorie A,
@@ -2789,6 +2787,10 @@ Entrée en vigueur
 
 01.01.2025
 
+11.06.2025
+
+01.07.2025
+
 Elément
 
 Modification
@@ -2807,6 +2809,7 @@ Art. A2-1 al. 1,
 Tableau, "10" /
 "Contribution par
 journée de présence"
+Art. 26 al. 1, b
 
 modifié
 
@@ -2819,6 +2822,10 @@ modifié
 modifié
 
 24-057
+
+modifié
+
+25-053
 
 860.31
 
@@ -2831,6 +2838,7 @@ Décision
 
 Texte législatif
 Art. 20 al. 2
+Art. 26 al. 1, b
 Art. 36 al. 1
 Art. 44 al. 1, a
 Art. 44 al. 1, b
@@ -2869,11 +2877,10 @@ Art. 51 al. 2, c
 Art. 51 al. 2, d
 Art. 51 al. 2, e
 Art. 52 al. 1
-Art. 52 al. 2
 
 22.11.2023
 20.11.2024
-20.11.2024
+11.06.2025
 20.11.2024
 20.11.2024
 20.11.2024
@@ -2916,7 +2923,7 @@ Art. 52 al. 2
 Entrée en vigueur
 01.01.2024
 01.01.2025
-01.01.2025
+01.07.2025
 01.01.2025
 01.01.2025
 01.01.2025
@@ -3004,7 +3011,7 @@ modifié
 
 23-087
 24-057
-24-057
+25-053
 24-057
 24-057
 24-057
@@ -3058,11 +3065,14 @@ Référence ROB
 
 20.11.2024
 20.11.2024
+20.11.2024
 
 Entrée en vigueur
 01.01.2025
 01.01.2025
+01.01.2025
 
+Art. 52 al. 2
 Art. 65 al. 2
 Art. A1-1 al. 1,
 Tableau, "Contribution par mois"
@@ -3108,8 +3118,10 @@ Tableau, "5" /
 mois"
 
 modifié
+modifié
 renommé
 
+24-057
 24-057
 24-057
 
