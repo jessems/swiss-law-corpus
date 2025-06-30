@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "400.700"
 title: "Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen"
 lang: "de"
-version: "2022-12-01"
-source: "https://www.lexfind.ch/tolv/247213/de"
+version: "2025-07-01"
+source: "https://www.lexfind.ch/tolv/256042/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/37"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Interkantonale Vereinbarung
 über die Anerkennung von Ausbildungsabschlüssen
-Vom 18. Februar 1993 (Stand 1. Dezember 2022)
+Vom 18. Februar 1993 (Stand 1. Juli 2025)
 
 Art. 1 Zweck
 1
@@ -357,6 +357,7 @@ Anhang 1
 22.10.2015
 21.10.2021
 24.11.2022
+26.06.2025
 
 01.01.2017
 01.01.2017
@@ -387,6 +388,7 @@ Anhang 1
 01.11.2015
 01.02.2022
 01.12.2022
+01.07.2025
 
 Art. 1 Abs. 2
 Art. 6 Abs. 1, lit. c)
@@ -412,6 +414,7 @@ Art. 12ter Abs. 8
 Art. 12ter Abs. 9
 Art. 12ter Abs. 10
 Art. 12ter Abs. 11
+Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
@@ -468,6 +471,7 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 
 AGS Fundstelle
 1995 S. 41
@@ -519,6 +523,7 @@ AGS Fundstelle
 2015/6-18
 2023/04-01
 2023/04-04
+2025/06-08
 
 400.700
 Änderungstabelle - Nach Paragraph
@@ -665,18 +670,21 @@ Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
+Anhang 1
 
 26.06.2014
 09.04.2015
 22.10.2015
 21.10.2021
 24.11.2022
+26.06.2025
 
 01.09.2014
 01.05.2015
 01.11.2015
 01.02.2022
 01.12.2022
+01.07.2025
 
 Änderung
 Erstfassung
@@ -723,6 +731,7 @@ geändert
 geändert
 eingefügt
 Name und Inhalt geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -779,12 +788,12 @@ AGS Fundstelle
 2015/6-18
 2023/04-01
 2023/04-04
+2025/06-08
 
 9
 
 400.700
-Anhang gemäss Art. 12ter Abs. 1 IKV 1 (Stand 1. Dezember 2022)
-–
+Anhang gemäss Art. 12ter Abs. 1 IKV 1 (Stand 1. Juli 2025)
 –
 –
 –
@@ -807,34 +816,33 @@ Anhang gemäss Art. 12ter Abs. 1 IKV 1 (Stand 1. Dezember 2022)
 –
 –
 
-Osteopathin und Osteopath mit interkantonalem Diplom GDK
-Diplomierte Logopädin und diplomierter Logopäde (EDK)
+Dipl. Logopäde und Logopädin (EDK)
 Master of Science FH in Ergotherapie
 Master of Science FH in Ernährung und Diätetik
 Master of Science FH in Hebamme
 Master of Science FH in Physiotherapie
 Master of Science FH in Pflege / Master of Science in Nursing
-Augenoptikerin und Augenoptiker HFP
 Naturheilpraktikerin und Naturheilpraktiker mit eidgenössischem Diplom
 Aktivierungsfachfrau und Aktivierungsfachmann HF
 Biomedizinische Analytikerin und biomedizinischer Analytiker HF
-Dentalhygienikerin und Deantalhygieniker HF
+Bachelor of Science in Biomedizinischer Labordiagnostik
+Dentalhygienikerin und Dentalhygieniker HF
 Drogistin und Drogist HF
 Radiologiefachfrau und Radiologiefachmann HF
-Bachelor of Science HES-SO en technique en radiologie médicale
+Bachelor of Science in Medizinisch-technischer Radiologie
 Fachfrau und Fachmann Operationstechnik HF
 Orthoptistin und Orthoptist HF
 Podologin und Podologe HF
 Rettungssanitäterin und Rettungssanitäter HF
-Augenoptikerin und Augenoptiker EFZ mit kantonaler Berufsausübungsbewilligung
+Augenoptikerin und Augenoptiker EFZ mit kantonaler
+Berufsausübungsbewilligung
 Podologin und Podologe EFZ mit kantonaler Berufsausübungsbewilligung
 Medizinische Masseurin und medizinischer Masseur mit eidg. Fachausweis
 
 Das Register über Gesundheitsfachpersonen gemäss Artikel 12 ter der Interkantonalen
 Vereinbarung über die Anerkennung von Ausbildungsabschlüssen umfasst zudem
-Angaben zu Personen mit Ausbildungsabschlüssen gemäss Artikel 8 bis 14 der
-Gesundheitsberufeanerkennungsverordnung (GesBAV) vom 13. Dezember 2019 2,
-die über keine Berufsausübungsbewilligung verfügen.
+Angaben zu Personen mit Ausbildungsabschlüssen gemäss Artikel 8 bis 14 der Gesundheitsberufeanerkennungsverordnung (GesBAV) vom 13. Dezember 2019 2, die
+über keine Berufsausübungsbewilligung verfügen.
 
 1
 
