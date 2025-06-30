@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "702.12"
 title: "Verordnung über die Zuständigkeiten zum Vollzug der Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen"
 lang: "de"
-version: "2015-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/702.12/versions/4102/show_as_json"
+version: "2025-07-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/702.12/versions/4253/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3732"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Zuständigkeiten zum Vollzug der Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen
 
-Vom 19.12.2006 (Stand 01.01.2015)
+Vom 19.12.2006 (Stand 01.07.2025)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -29,7 +29,7 @@ beschliesst:
 
 <sup>3</sup> Die Polizei Basel-Landschaft ordnet die Rayonverbote an.
 
-###### § 2 \* Ausreisebeschränkung (Art. 24c Abs. 5 BWIS[^3], Art. 21e VWIS[^4])
+###### § 2 \* Ausreisebeschränkung (Art. 24c Abs. 5 BWIS[^3], Art. 7 VVMH[^4]) \*
 
 <sup>1</sup> Die Polizei Basel-Landschaft kann beim Bundesamt für Polizei (fedpol) beantragen, Ausreisebeschränkungen zu verfügen.
 
@@ -77,6 +77,7 @@ GS 35.1129
 | 28.10.2014 | 01.01.2015 | § 5 | aufgehoben | GS 2014.107 |
 | 28.10.2014 | 01.01.2015 | § 6 | Titel geändert | GS 2014.107 |
 | 28.10.2014 | 01.01.2015 | § 6a | aufgehoben | GS 2014.107 |
+| 25.03.2025 | 01.07.2025 | § 2 | Titel geändert | GS 2025.012 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -85,6 +86,7 @@ GS 35.1129
 | Erlass | 19.12.2006 | 01.01.2007 | Erstfassung | GS 35.1129 |
 | § 1 | 08.12.2009 | 01.01.2010 | Titel geändert | GS 36.1281 |
 | § 2 | 08.12.2009 | 01.01.2010 | totalrevidiert | GS 36.1281 |
+| § 2 | 25.03.2025 | 01.07.2025 | Titel geändert | GS 2025.012 |
 | § 3 | 08.12.2009 | 01.01.2010 | Titel geändert | GS 36.1281 |
 | § 4 | 08.12.2009 | 01.01.2010 | Titel geändert | GS 36.1281 |
 | § 4 Abs. 2 | 08.12.2009 | 01.01.2010 | geändert | GS 36.1281 |
@@ -97,7 +99,7 @@ GS 35.1129
 [^1]: GS 29.276, SGS 100
 [^2]: GS 36.1299, SGS 702.14
 [^3]: SR 120
-[^4]: SR 120.2
+[^4]: SR 120.52
 [^5]: GS 36.1299, SGS 702.14
 [^6]: GS 36.1299, SGS 702.14
 [^7]: GS 36.1299, SGS 702.14
