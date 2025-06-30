@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VI E/211/2"
 title: "Verordnung zum kantonalen Jagdgesetz"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/243139/de"
+version: "2025-07-01"
+source: "https://www.lexfind.ch/tolv/254065/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7475"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 VI E/211/2
 Verordnung zum kantonalen Jagdgesetz
 (Jagdverordnung)
-Vom 27. Juni 1990 (Stand 1. Januar 2016)
+Vom 27. Juni 1990 (Stand 1. Juli 2025)
 
 Der Landrat,
 gestützt auf das kantonale Jagdgesetz1),
@@ -699,6 +699,48 @@ Zwecken, der Wildforschung oder der Jagdplanung und der Erhaltung der
 Artenvielfalt dienen.
 1
 
+7a. Pilotprojekt Wolfsmonitoring9) *
+Art. 43a * Besenderung und Vergrämung
+Nach Möglichkeit werden in jedem im Kanton Glarus ansässigen Wolfsrudel ein bis zwei Tiere mit einem Sender versehen.
+2
+Eine Besenderung gemäss Absatz 1 wird erst nach Abschluss allfälliger
+Regulierungen von Wolfsrudeln vorgenommen. Besenderte Wölfe sind möglichst von Regulierungen auszunehmen.
+3
+Wölfe werden durch geeignete Massnahmen, insbesondere Vergrämung,
+nach Möglichkeit scheu gehalten.
+1
+
+8)
+9)
+
+GS VI E/211/3
+Diese Änderungen treten am 1. Juli 2025 in Kraft und gelten befristet für 4 Jahre.
+
+12
+
+VI E/211/2
+Art. 43b * Verwendung der Daten
+Die aufgrund der Besenderung gemäss Artikel 43a gewonnenen Daten
+werden für die Überwachung und für Massnahmen im Umgang mit Wölfen
+verwendet.
+2
+Die kantonale Jagdbehörde und die Wildhut haben Zugriff auf diese Daten.
+3
+Die Daten können der Vollzugsbehörde des Herdenschutzes für den Herdenschutz sowie Dritten zu wissenschaftlichen Zwecken zur Verfügung gestellt werden.
+1
+
+Art. 43c * Finanzierung und Vollzug
+Die Finanzierung der Massnahmen nach diesem Kapitel erfolgt durch einen
+Verpflichtungskredit. Der Landrat legt dessen Höhe fest.
+2
+Die Wildhut vollzieht das Pilotprojekt Wolfsmonitoring. Zur Erfüllung ihrer
+Aufgabe kann sie Dritte beiziehen.
+3
+Die kantonale Jagdbehörde berichtet im Rahmen des Tätigkeitsberichts
+jährlich über den Zwischenstand sowie nach Ablauf des Pilotprojekts über
+dessen Ergebnisse.
+1
+
 8. Straf- und Schlussbestimmungen
 Art. 44
 
@@ -716,13 +758,6 @@ Gehilfe
 Bei Zuwiderhandlungen nach Artikel 22 und 24 machen sich sowohl die beteiligten Jagdberechtigten als auch die Gehilfen strafbar.
 1
 
-8)
-
-GS VI E/211/3
-
-12
-
-VI E/211/2
 Art. 46 *
 
 Jagdausschluss, Entzug und Verweigerung der Jagdberechtigung
@@ -734,7 +769,11 @@ Jagdberechtigung bis zu fünf Jahren entziehen. Wird dem Berechtigten das
 Jagdpatent innerhalb von zehn Jahren nach Ablauf eines Entzuges ein weiteres Mal entzogen, wird ihm das Jagdpatent erst wieder abgegeben, wenn
 er erneut den Jagdlehrgang absolviert und die Eignungsprüfung für Jäger
 des Kantons Glarus bestanden hat. *
-3
+1
+
+13
+
+VI E/211/2
 Unter bestimmten Voraussetzungen, welche der Regierungsrat in den
 Jagdvorschriften festlegt, kann einem Fehlbaren die Jagdberechtigung vom
 Leiter der kantonalen Jagdbehörde, von der Wildhut oder von der Polizei
@@ -750,7 +789,7 @@ Nach Ablauf des Ausschlusses gemäss Artikel 20 des Bundesgesetzes
 wird das Jagdpatent erst wieder abgegeben, wenn der Bewerber erneut den
 Jagdlehrgang absolviert und die Eignungsprüfung für Jäger des Kantons
 Glarus bestanden hat. *
-1
+3
 
 Art. 47 *
 
@@ -774,7 +813,7 @@ Diese Verordnung tritt auf den 1. Juli 1990 in Kraft; damit wird die Jagdverordn
 (bezieht sich auf die ursprüngliche Fassung); genehmigt vom Bundesrat am
 10. März 1992]
 
-13
+14
 
 VI E/211/2
 
@@ -1159,7 +1198,7 @@ geändert
 
 SBE VII/2 57
 
-14
+15
 
 VI E/211/2
 Beschluss
@@ -1582,7 +1621,7 @@ eingefügt
 
 SBE IX/4 198
 
-15
+16
 
 VI E/211/2
 Beschluss
@@ -2005,7 +2044,7 @@ totalrevidiert
 
 SBE IX/6 298
 
-16
+17
 
 VI E/211/2
 Beschluss
@@ -2078,7 +2117,47 @@ eingefügt
 
 SBE 2015 27
 
-17
+19.02.2025
+
+01.07.2025
+
+Titel 7a.
+
+eingefügt
+
+SBE 2025 11
+
+19.02.2025
+
+01.07.2025
+
+Art. 43a
+
+eingefügt
+
+SBE 2025 11
+
+19.02.2025
+
+01.07.2025
+
+Art. 43b
+
+eingefügt
+
+SBE 2025 11
+
+19.02.2025
+
+01.07.2025
+
+Art. 43c
+
+eingefügt
+
+SBE 2025 11
+
+18
 
 VI E/211/2
 
@@ -2463,7 +2542,7 @@ totalrevidiert
 
 SBE VI/2 150
 
-18
+19
 
 VI E/211/2
 Element
@@ -2886,7 +2965,7 @@ totalrevidiert
 
 SBE VI/2 150
 
-19
+20
 
 VI E/211/2
 Element
@@ -3279,6 +3358,59 @@ totalrevidiert
 
 SBE IX/6 298
 
+Titel 7a.
+
+19.02.2025
+
+01.07.2025
+
+eingefügt
+
+SBE 2025 11
+
+Art. 43a
+
+19.02.2025
+
+01.07.2025
+
+eingefügt
+
+SBE 2025 11
+
+Art. 43b
+
+19.02.2025
+
+01.07.2025
+
+eingefügt
+
+SBE 2025 11
+
+21
+
+VI E/211/2
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
+Art. 43c
+
+19.02.2025
+
+01.07.2025
+
+eingefügt
+
+SBE 2025 11
+
 Art. 46
 
 22.11.1995
@@ -3308,19 +3440,6 @@ Art. 46 Abs. 2
 geändert
 
 SBE IX/6 298
-
-20
-
-VI E/211/2
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-SBE Fundstelle
 
 Art. 46 Abs. 3
 
@@ -3382,4 +3501,4 @@ aufgehoben
 
 SBE VII/2 57
 
-21
+22
