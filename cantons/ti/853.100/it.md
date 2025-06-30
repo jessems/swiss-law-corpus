@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "853.100"
 title: "Legge di applicazione della legge federale sull’assicurazione malattie"
 lang: "it"
-version: "2025-04-01"
-source: "https://www.lexfind.ch/tolv/253095/it"
+version: "2025-07-01"
+source: "https://www.lexfind.ch/tolv/254679/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21434"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Legge
 di applicazione della legge federale sull’assicurazione malattie
 (LCAMal)
-del 26 giugno 1997 (stato 1° aprile 2025)
+del 26 giugno 1997 (stato 1° luglio 2025)
 IL GRAN CONSIGLIO
 DELLA REPUBBLICA E CANTONE TICINO
 -
@@ -1258,13 +1258,12 @@ remunerano la loro quotaparte rispettiva giusta l’art. 49a LAMal al massimo se
 bassa applicata per la cura in questione in un ospedale figurante nell’elenco.
 TITOLO VTER151
 Autorizzazione dei fornitori di prestazioni (art. 36 LAMal)
-Competenza
-Art. 66z152 1Il Consiglio di Stato è competente per l’applicazione dell’art. 55b LAMal, ed in particolare
-per la limitazione del numero degli infermieri e delle organizzazioni di cure e d’aiuto a domicilio di
-cui all’art. 35 cpv. 2 lett. dbis) LAMal, autorizzati ad esercitare a carico dell’assicurazione obbligatoria
-delle cure medico-sanitarie.
-2Il Consiglio di Stato può prevedere eccezioni al fine di garantire un approvvigionamento territoriale
-adeguato.
+Determinazione di numeri massimi di medici ambulatoriali (art. 55a LAMal)
+Art. 66vbis152 1Il Consiglio di Stato è competente per l’applicazione dell’art 55a LAMal, ed in
+particolare per la determinazione di numeri massimi di medici che forniscono prestazioni nel settore
+ambulatoriale privato ed ospedaliero a carico dell’assicurazione obbligatoria delle cure medicosanitarie (AOMS).
+2Esso può:
+
 Art. introdotto dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301.
 Art. introdotto dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301.
 147 Capitolo introdotto dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301.
@@ -1272,13 +1271,30 @@ Art. introdotto dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301.
 149 Art. introdotto dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301.
 150 Art. introdotto dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301.
 151 Titolo introdotto dalla L 17.9.2024; in vigore dal 1.12.2024 - BU 2024, 319.
-152 Art. introdotto dalla L 17.9.2024; in vigore dal 1.12.2024 - BU 2024, 319.
+152 Art. introdotto dalla L 21.5.2025; in vigore dal 1.7.2025 - BU 2025, 154.
 145
 146
 
 20
 
 853.100
+a)
+
+determinare per quali specializzazioni e regioni limitare il numero di medici che forniscono
+prestazioni ambulatoriali a carico dell’assicurazione obbligatoria medico-sanitaria (AOMS);
+b) prevedere eccezioni, sia per regione che per istituti giusta l’articolo 39 LAMal, in seno alle
+specializzazioni sottoposte alla limitazione di cui alla lettera a;
+c) definire la procedura e prevedere per i fornitori di prestazioni degli obblighi di comunicazione
+dei dati necessari a fissare il numero massimo di medici.
+3Il Consiglio di Stato consulta e informa gli attori direttamente coinvolti nella messa in atto della
+regolamentazione sulla metodologia e sulla procedura di applicazione.
+Limitazione infermieri e organizzazioni di cura e d’aiuto a domicilio (art. 55b LAMal)153
+Art. 66z154 1Il Consiglio di Stato è competente per l’applicazione dell’art. 55b LAMal, ed in particolare
+per la limitazione del numero degli infermieri e delle organizzazioni di cure e d’aiuto a domicilio di
+cui all’art. 35 cpv. 2 lett. dbis) LAMal, autorizzati ad esercitare a carico dell’assicurazione obbligatoria
+delle cure medico-sanitarie.
+2Il Consiglio di Stato può prevedere eccezioni al fine di garantire un approvvigionamento territoriale
+adeguato.
 TITOLO VI
 Convenzioni
 Capitolo I
@@ -1292,7 +1308,7 @@ disposizioni di legge e nel rispetto dei principi di equità e di economicità.
 2In particolare i fornitori di prestazioni e gli assicuratori prevedono nelle convenzioni tariffali norme
 destinate a garantire l’economicità delle prestazioni.
 A1. Convenzioni tariffali con gli ospedali
-Art. 67a153 1Le prestazioni di cura ospedaliera a carico della assicurazione obbligatoria delle cure
+Art. 67a155 1Le prestazioni di cura ospedaliera a carico della assicurazione obbligatoria delle cure
 medico-sanitarie sono remunerate secondo tariffe basate su strutture uniformi approvate a livello
 nazionale.
 2Ogni tariffa riferita alle prestazioni è identica per ogni assicurato LAMal indipendentemente dalla
@@ -1300,7 +1316,7 @@ copertura assicurativa.
 3Essa è negoziata annualmente dai partner tariffali.
 4Il Cantone assiste alle negoziazioni tariffali.
 B. Approvazione e fissazione della tariffa
-Art. 68154 1Le convenzioni tariffali concernenti il Cantone Ticino sono approvate dal Consiglio di
+Art. 68156 1Le convenzioni tariffali concernenti il Cantone Ticino sono approvate dal Consiglio di
 Stato.
 2In caso di assenza di convenzione tariffale il Consiglio di Stato, sentite le parti interessate, stabilisce
 la tariffa.
@@ -1316,6 +1332,16 @@ relative ordinanze.
 Capitolo II
 Ricusa
 Norme generali
+Nota marginale modificata dalla L 21.5.2025; in vigore dal 1.7.2025 - BU 2025, 154.
+Art. introdotto dalla L 17.9.2024; in vigore dal 1.12.2024 - BU 2024, 319.
+155 Art. introdotto dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301.
+156 Art. modificato dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301.
+153
+154
+
+21
+
+853.100
 1Il fornitore di prestazioni che rifiuta di fornire prestazioni conformemente alla LAMal o
 Art. 70
 alla presente legge deve dichiararlo all’istanza designata dal Consiglio di Stato.
@@ -1323,6 +1349,7 @@ alla presente legge deve dichiararlo all’istanza designata dal Consiglio di St
 3L’effetto della ricusa prende inizio dalla data indicata nel Foglio ufficiale.
 4Le ricuse pronunciate in virtù del previgente diritto mantengono la loro validità anche al momento
 dell’entrata in vigore della presente legge.
+
 Capitolo III
 Garanzia di qualità
 Norme generali
@@ -1334,20 +1361,12 @@ prestazioni.
 3Se stipulate in modo separato, le convenzioni relative alla garanzia di qualità concernenti il Cantone
 Ticino sono approvate dal Consiglio di Stato.
 L’atto di approvazione è pubblicato nel Bollettino ufficiale.
-153
-154
-
-Art. introdotto dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301.
-Art. modificato dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301.
-21
-
-853.100
 TITOLO VII
 Disposizioni varie
 A. ...
 Art. 72
 
-...155
+...157
 
 B. Profarmacia
 Art. 73
@@ -1364,45 +1383,40 @@ diritti invocati dalle parti in virtù della LAMal, delle rispettive ordinanze o
 assicuratori, sono decise dal Tribunale cantonale delle assicurazioni.
 2È applicabile la legge di procedura per le cause davanti al Tribunale cantonale delle assicurazioni.
 B. Assicurazioni complementari (private)
-Art. 75156 Le contestazioni degli assicuratori tra loro, con i loro membri o con terzi concernenti le
+Art. 75158 Le contestazioni degli assicuratori tra loro, con i loro membri o con terzi concernenti le
 assicurazioni complementari all’assicurazione sociale contro le malattie o altri rami d’assicurazione
 sono decise dal Tribunale cantonale delle assicurazioni.
 C. Altre contestazioni
-Art. 76157 1Contro le decisioni emesse in virtù della presente legge, è data facoltà di reclamo
+Art. 76159 1Contro le decisioni emesse in virtù della presente legge, è data facoltà di reclamo
 all’organo amministrativo che le ha emesse entro 30 giorni dalla notificazione. È applicabile la legge
-sulla procedura amministrativa del 24 settembre 2013.158
+sulla procedura amministrativa del 24 settembre 2013.160
 2Contro le decisioni su reclamo di cui al cpv. 1, è data facoltà di ricorso al Tribunale cantonale delle
 assicurazioni entro 30 giorni dalla notificazione.
 3Contro le decisioni concernenti il rilascio dell’autorizzazione e la garanzia dell’assunzione dei costi
 per le ospedalizzazioni fuori Cantone non è dato reclamo e vi è la facoltà di ricorso diretto al
 Tribunale cantonale delle assicurazioni.
 4È riservato l’art. 76b.
-Capitolo Ibis159
-Tribunale cantonale amministrativo
-Art. 76a160 Le controversie derivanti dall’applicazione dei contratti di prestazioni sono di competenza
-del Tribunale cantonale amministrativo quale istanza unica ai sensi dell’articolo 91 lettera b) della
-legge sulla procedura amministrativa del 24 settembre 2013.
-Art. 76b161 Contro le decisioni del Consiglio di Stato in materia di finanziamento è dato ricorso al
-Tribunale cantonale amministrativo.
-Capitolo II
-Tribunale arbitrale
-
 Art. abrogato dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301; precedente modifica: BU 2006,
 201.
-156 Art. modificato dalla L 20.9.2016; in vigore dal 1.1.2017 - BU 2016, 511; precedente modifica: BU 2010,
+158 Art. modificato dalla L 20.9.2016; in vigore dal 1.1.2017 - BU 2016, 511; precedente modifica: BU 2010,
 326.
-157 Art. modificato dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301; precedenti modifiche: BU
+159 Art. modificato dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301; precedenti modifiche: BU
 1999, 41; BU 2006, 201.
-158 Cpv. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 481.
-159 Capitolo introdotto dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301.
-160 Art. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 476; precedente modifica: BU 2011,
-301.
-161 Art. introdotto dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301.
-155
+160 Cpv. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 481.
+157
 
 22
 
 853.100
+Capitolo Ibis161
+Tribunale cantonale amministrativo
+Art. 76a162 Le controversie derivanti dall’applicazione dei contratti di prestazioni sono di competenza
+del Tribunale cantonale amministrativo quale istanza unica ai sensi dell’articolo 91 lettera b) della
+legge sulla procedura amministrativa del 24 settembre 2013.
+Art. 76b163 Contro le decisioni del Consiglio di Stato in materia di finanziamento è dato ricorso al
+Tribunale cantonale amministrativo.
+Capitolo II
+Tribunale arbitrale
 Definizione, composizione e norme di procedura
 1Le contestazioni tra assicuratori e fornitori di prestazioni sono decise dal Tribunale
 Art. 77
@@ -1410,11 +1424,11 @@ arbitrale, con giurisdizione su tutto il Cantone.
 2Il Tribunale arbitrale si compone di un presidente neutrale e, in numero uguale, di una
 rappresentanza di ciascuno degli assicuratori e dei fornitori di prestazioni.
 3L’organizzazione e la procedura del Tribunale arbitrale sono regolate dal Consiglio di Stato; per le
-decisioni, oltre alle spese, è dovuta una tassa da fr. 100.– a fr. 10'000.–.162
+decisioni, oltre alle spese, è dovuta una tassa da fr. 100.– a fr. 10'000.–.164
 4Le convenzioni tariffali o relative al controllo della qualità delle prestazioni possono prevedere una
 Commissione cantonale paritetica per una procedura di conciliazione.
 In questo caso il Tribunale arbitrale può essere adito solo dopo aver esperito una procedura
-conciliativa, entro 30 giorni dalla notifica della risoluzione della Commissione paritetica.163
+conciliativa, entro 30 giorni dalla notifica della risoluzione della Commissione paritetica.165
 Capitolo III
 Sentenze dei Tribunali
 Trasmissione
@@ -1442,13 +1456,26 @@ anni dal giorno dell’atto punibile.
 TITOLO X
 Disposizioni transitorie
 A. Contratti stipulati secondo il previgente diritto
+Capitolo introdotto dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301.
+Art. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 476; precedente modifica: BU 2011,
+301.
+163 Art. introdotto dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301.
+164 Cpv. modificato dalla L 30.11.2010; in vigore dal 1.1.2011 - BU 2011, 42.
+165 Cpv. modificato dalla L 10.5.2006; in vigore dal 4.7.2006 - BU 2006, 201.
+161
+162
+
+23
+
+853.100
 1I contratti assicurativi stipulati secondo il previgente diritto con assicuratori che non
 Art. 81
 fossero Casse malati riconosciute per rischi coperti dall’assicurazione medico-sanitaria obbligatoria
 secondo la LAMal, decadono all’entrata in vigore di quest’ultima.
 2I premi pagati per il periodo posteriore l’entrata in vigore della LAMal devono essere restituiti.
+
 A1. Nuovi diritti e limiti dal 2010
-Art. 81a164 1A partire dall’anno 2010, il sussidio minimo è garantito anche ai seguenti assicurati:
+Art. 81a166 1A partire dall’anno 2010, il sussidio minimo è garantito anche ai seguenti assicurati:
 a) le persone sole il cui reddito (di cui all’art. 29 cpv. 1 lett. a) è compreso tra fr. 20'000.– e fr.
 22'000.–;
 b) le famiglie il cui reddito (di cui all’art. 29 cpv. 1 lett. b) è compreso tra fr. 32'000.– e fr. 34'000.–;
@@ -1457,17 +1484,7 @@ c) le famiglie il cui reddito di riferimento (di cui all’art. 32 cpv. 2) è co
 d) le altre famiglie il cui reddito (di cui all’art. 46 cpv. 1) è compreso tra fr. 60'000.– e fr. 65'000.–.
 2In deroga all’art. 28 cpv. 2, l’istanza di sussidio per l’anno 2010 degli assicurati di cui al cpv. 1 può
 essere presentata entro il 31 marzo 2010.
-
-Cpv. modificato dalla L 30.11.2010; in vigore dal 1.1.2011 - BU 2011, 42.
-Cpv. modificato dalla L 10.5.2006; in vigore dal 4.7.2006 - BU 2006, 201.
-164 Art. introdotto dalla L 15.12.2009; in vigore dal 1.1.2010 - BU 2010, 46.
-162
-163
-
-23
-
-853.100
-Art. 81b165 1Per l’anno 2011, il sussidio minimo è garantito anche ai seguenti assicurati:
+Art. 81b167 1Per l’anno 2011, il sussidio minimo è garantito anche ai seguenti assicurati:
 a) le persone sole il cui reddito (di cui all’art. 29 cpv. 1 lett. a) è compreso tra fr. 22'000.– e fr.
 28'000.–;
 b) le famiglie il cui reddito (di cui all’art. 29 cpv. 1 lett. b) è compreso tra fr. 34'000.– e fr. 40'000.–;
@@ -1480,7 +1497,7 @@ presentata entro il 30 aprile 2011.
 B. ...
 Art. 82
 
-...166
+...168
 
 C. Servizio medico nelle regioni di montagna
 1Il Cantone e i Comuni assumono gli oneri derivanti dall’applicazione delle convenzioni
@@ -1490,53 +1507,50 @@ scadenza delle stesse.
 2Le convenzioni in atto all’entrata in vigore della presente legge mantengono la loro validità nella
 forma e nella sostanza fino al termine di scadenza.
 D. Assicurati con sospensione di prestazioni LAMal o in mora con i pagamenti
-Art. 83a167 Per i crediti riferiti all’assicurazione obbligatoria delle cure medico-sanitarie maturati
+Art. 83a169 Per i crediti riferiti all’assicurazione obbligatoria delle cure medico-sanitarie maturati
 prima del 1. gennaio 2012 si applica il diritto previgente.
 E. Disposizione transitoria federale
-Art. 83b168 1Il Cantone non assume i premi e le partecipazioni ai costi in arretrato scaduti al
+Art. 83b170 1Il Cantone non assume i premi e le partecipazioni ai costi in arretrato scaduti al
 momento dell’entrata in vigore della modifica dell’art. 64a LAMal.
 2Si richiama il capoverso 2 delle disposizioni transitorie della modifica del 19 marzo 2010
 riguardante l’art. 64a LAMal.
 F. Valutazione
-Art. 83c169 Trascorsi due anni dall’entrata in vigore della modifica del 12 dicembre 2011, il Consiglio
+Art. 83c171 Trascorsi due anni dall’entrata in vigore della modifica del 12 dicembre 2011, il Consiglio
 di Stato presenta al Gran Consiglio una valutazione dell’efficacia, delle conseguenze economiche e
 dell’impatto sui Comuni delle misure introdotte.
 La valutazione riguarda anche il ruolo svolto del Cantone, dai Comuni, dalle CTR e dagli assicuratori
 malattia, per prevenire, gestire e risolvere il problema degli assicurati morosi.
 G. Disposizione transitoria relativa alla competenza per le assicurazioni complementari (private)
-Art. 83d170 Le procedure pendenti inoltrate dopo il 31 dicembre 2010 sono trasmesse d’ufficio al
-Tribunale cantonale delle assicurazioni.
-TITOLO XI
-Disposizioni finali
-A. Valutazione della riduzione dei premi e del premio medio di riferimento171
-Art. 84172 1Dopo due anni di applicazione della riforma delle riduzioni dei premi (art. 23 e segg.)
-proposta con il messaggio 6264, il Consiglio di Stato presenterà al Gran Consiglio un rapporto di
-valutazione dei suoi effetti, se del caso corredato dai correttivi legislativi necessari.
-2Entro fine giugno 2015, con riferimento al messaggio n. 6982, il Consiglio di Stato presenterà al
-Gran Consiglio la valutazione degli effetti dovuti alla determinazione del premio medio di riferimento
 
+Art. introdotto dalla L 15.12.2009; in vigore dal 1.1.2010 - BU 2010, 46.
 Art. introdotto dalla L 13.12.2010; in vigore dal 1.1.2011 - BU 2011, 95.
-Art. abrogato dalla L 24.6.2010; in vigore dal 1.1.2012 - BU 2010, 297.
-167 Art. introdotto dalla L 14.12.2011; in vigore dal 1.1.2012 - BU 2012, 49.
-168 Art. introdotto dalla L 14.12.2011; in vigore dal 1.1.2012 - BU 2012, 49.
+168 Art. abrogato dalla L 24.6.2010; in vigore dal 1.1.2012 - BU 2010, 297.
 169 Art. introdotto dalla L 14.12.2011; in vigore dal 1.1.2012 - BU 2012, 49.
-170 Art. introdotto dalla L 20.9.2016; in vigore dal 1.1.2017 - BU 2016, 511.
-171 Nota marginale modificata dalla L 3.11.2014; in vigore dal 1.1.2015 - BU 2014, 587; precedente
-modifica: BU 2010, 297.
-172 Art. modificato dalla L 24.6.2010; in vigore dal 1.1.2012 - BU 2010, 297.
-165
+170 Art. introdotto dalla L 14.12.2011; in vigore dal 1.1.2012 - BU 2012, 49.
+171 Art. introdotto dalla L 14.12.2011; in vigore dal 1.1.2012 - BU 2012, 49.
 166
+167
 
 24
 
 853.100
+Art. 83d172 Le procedure pendenti inoltrate dopo il 31 dicembre 2010 sono trasmesse d’ufficio al
+Tribunale cantonale delle assicurazioni.
+TITOLO XI
+Disposizioni finali
+A. Valutazione della riduzione dei premi e del premio medio di riferimento173
+Art. 84174 1Dopo due anni di applicazione della riforma delle riduzioni dei premi (art. 23 e segg.)
+proposta con il messaggio 6264, il Consiglio di Stato presenterà al Gran Consiglio un rapporto di
+valutazione dei suoi effetti, se del caso corredato dai correttivi legislativi necessari.
+2Entro fine giugno 2015, con riferimento al messaggio n. 6982, il Consiglio di Stato presenterà al
+Gran Consiglio la valutazione degli effetti dovuti alla determinazione del premio medio di riferimento
 sulla sola base del modello assicurativo medico di famiglia (principi, formula e importo), corredata
-dalle modifiche legislative per una sua entrata in vigore dopo il 1° gennaio 2016.173
+dalle modifiche legislative per una sua entrata in vigore dopo il 1° gennaio 2016.175
 3Il Consiglio di Stato presenterà al Gran Consiglio entro fine marzo 2017 una modifica legislativa
 per calcolare il premio medio di riferimento sulla base delle assicurazioni con scelta limitata del
-fornitore di prestazioni meno care.174
+fornitore di prestazioni meno care.176
 B. ...
-Art. 84a175 …
+Art. 84a177 …
 C. Abrogazione
 Art. 85
 Con l’entrata in vigore della presente legge sono abrogati:
@@ -1550,11 +1564,15 @@ allegato di modifica di altre leggi, è pubblicata nel Bollettino ufficiale dell
 del Cantone Ticino ed entra in vigore con effetto retroattivo al 1° gennaio 1996.
 Pubblicata nel BU 1997, 379.
 
-Cpv. introdotto dalla L 3.11.2014; in vigore dal 1.1.2015 - BU 2014, 587.
-Cpv. introdotto dalla L 20.9.2016; in vigore dal 1.1.2018 - BU 2016, 447.
-175 Art. abrogato dalla L 12.12.2024; in vigore dal 1.4.2025 - BU 2025, 59; precedente modifica: BU 2016,
+Art. introdotto dalla L 20.9.2016; in vigore dal 1.1.2017 - BU 2016, 511.
+Nota marginale modificata dalla L 3.11.2014; in vigore dal 1.1.2015 - BU 2014, 587; precedente
+modifica: BU 2010, 297.
+174 Art. modificato dalla L 24.6.2010; in vigore dal 1.1.2012 - BU 2010, 297.
+175 Cpv. introdotto dalla L 3.11.2014; in vigore dal 1.1.2015 - BU 2014, 587.
+176 Cpv. introdotto dalla L 20.9.2016; in vigore dal 1.1.2018 - BU 2016, 447.
+177 Art. abrogato dalla L 12.12.2024; in vigore dal 1.4.2025 - BU 2025, 59; precedente modifica: BU 2016,
 146.
+172
 173
-174
 
 25
