@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "110.1"
 title: "Gesetz über die kantonale Statistik"
 lang: "de"
-version: "2024-03-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/110.1/versions/8130/show_as_json"
+version: "2025-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/110.1/versions/8193/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5981"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die kantonale Statistik
 
 (StatG)
 
-vom 07.02.2006 (Fassung in Kraft getreten am 01.03.2024)
+vom 07.02.2006 (Fassung in Kraft getreten am 01.07.2025)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -197,6 +197,8 @@ beschliesst:
 
 # 4 Datenschutz und Datensicherheit
 
+## 4.1 Allgemeine Bestimmungen
+
 ###### Art. 16 Statistikgeheimnis
 
 <sup>1</sup> Zu statistischen Zwecken erhobene oder weitergegebene Daten dürfen nicht zu anderen Zwecken verwendet werden, es sei denn, ein anderes Gesetz ordne eine andere Verwendung ausdrücklich an oder die betroffene Person stimme ihr schriftlich zu.
@@ -238,6 +240,38 @@ beschliesst:
 <sup>2</sup> Personendaten sind so aufzubewahren, dass sie durch nicht befugte Personen weder konsultiert noch verändert, noch vernichtet werden können.
 
 <sup>3</sup> Zum Zweck der Datenerhebung oder Koordination von Erhebungen angelegte Namens- und Adresslisten sowie Erhebungsmaterial mit persönlichen Identifikationsnummern dürfen nicht aufbewahrt werden. Sie sind unter Vorbehalt von Artikel 14 dieses Gesetzes zu vernichten, sobald sie für die statistischen Arbeiten nicht mehr unbedingt benötigt werden.
+
+## 4.2 Bearbeiten von Daten für die Immobilienmarktstatistik
+
+###### Art. 18a Grundsatz
+
+<sup>1</sup> Statistiken über den Stand und die Entwicklung des Immobilienmarkts im Kanton können zu den Bedingungen dieses Unterabschnitts erstellt werden.
+
+<sup>2</sup> Im Hinblick auf die Erstellung dieser Statistiken können die folgenden Daten über Anspruchsberechtigte von unbeweglichen Gütern im Kanton Freiburg bearbeitet werden:
+
+- a) Personendaten im Sinne der Datenschutzgesetzgebung;
+- b) besonders schützenswerte Personendaten im Sinne der Datenschutzgesetzgebung zur materiellen Sozialhilfe, zu religiösen, politischen und gewerkschaftlichen Tätigkeiten und zur Gesundheit;
+- c) Steuerdaten zum Mietwert und zum Haushaltseinkommen mit Bezug zur Wohnung, die von der Kantonalen Steuerverwaltung geliefert werden.
+
+<sup>3</sup> Anspruchsberechtigte von unbeweglichen Gütern im Sinne von Absatz 2 sind namentlich die Eigentümerinnen und Eigentümer sowie die anderen Inhaberinnen und Inhaber von dinglichen Rechten, die Mieterinnen und Mieter sowie die Untermieterinnen und Untermieter.
+
+<sup>4</sup> Der Staatsrat legt auf dem Verordnungsweg Folgendes fest:
+
+- a) die Personen- und Steuerdaten, die bearbeitet werden dürfen;
+- b) die Modalitäten der Datenbearbeitung;
+- c) die Verknüpfung der Daten.
+
+###### Art. 18b Erhebungsstellen
+
+<sup>1</sup> Der Staatsrat bezeichnet nach Anhörung der betroffenen Kreise und Stellungnahme der kantonalen Öffentlichkeits-, Datenschutz- und Mediationskommission die Erhebungsstelle, die für die Bearbeitung der Daten nach Artikel 18a Abs. 2 verantwortlich ist.
+
+<sup>2</sup> Der Staatsrat bezeichnet die für die Verknüpfung dieser Daten verantwortlichen Erhebungsstellen und legt gegebenenfalls fest, welche Stelle welche Daten unter Beachtung von Artikel 17a und 17b verknüpfen darf.
+
+###### Art. 18c Finanzierung
+
+<sup>1</sup> Die Erhebungsstellen im Sinne von Artikel 18b werden vom Staat und den anderen Akteuren finanziert, die von den gelieferten Statistiken profitieren.
+
+<sup>2</sup> Der Staatsrat legt gestützt auf die Subventionsgesetzgebung die Entschädigung fest, die dem Anteil des Staats entspricht.
 
 # 5 Veröffentlichungen und Dienstleistungen
 
@@ -311,6 +345,11 @@ beschliesst:
 | 12.10.2023 | Art. 16 Abs. 3 | geändert | 01.01.2024 | 2023_087 |
 | 21.12.2023 | Art. 17a | eingefügt | 01.03.2024 | 2024_003 |
 | 21.12.2023 | Art. 17b | eingefügt | 01.03.2024 | 2024_003 |
+| 26.03.2025 | Abschnitt 4.1 | eingefügt | 01.07.2025 | 2025_017 |
+| 26.03.2025 | Abschnitt 4.2 | eingefügt | 01.07.2025 | 2025_017 |
+| 26.03.2025 | Art. 18a | eingefügt | 01.07.2025 | 2025_017 |
+| 26.03.2025 | Art. 18b | eingefügt | 01.07.2025 | 2025_017 |
+| 26.03.2025 | Art. 18c | eingefügt | 01.07.2025 | 2025_017 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -318,10 +357,15 @@ beschliesst:
 |---|---|---|---|---|
 | Erlass | Grunderlass | 07.02.2006 | 01.05.2006 | 2006_010 |
 | Art. 5 Abs. 1 | geändert | 12.10.2023 | 01.01.2024 | 2023_087 |
+| Abschnitt 4.1 | eingefügt | 26.03.2025 | 01.07.2025 | 2025_017 |
 | Art. 16 Abs. 2 | geändert | 12.10.2023 | 01.01.2024 | 2023_087 |
 | Art. 16 Abs. 3 | geändert | 12.10.2023 | 01.01.2024 | 2023_087 |
 | Art. 17a | eingefügt | 21.12.2023 | 01.03.2024 | 2024_003 |
 | Art. 17b | eingefügt | 21.12.2023 | 01.03.2024 | 2024_003 |
+| Abschnitt 4.2 | eingefügt | 26.03.2025 | 01.07.2025 | 2025_017 |
+| Art. 18a | eingefügt | 26.03.2025 | 01.07.2025 | 2025_017 |
+| Art. 18b | eingefügt | 26.03.2025 | 01.07.2025 | 2025_017 |
+| Art. 18c | eingefügt | 26.03.2025 | 01.07.2025 | 2025_017 |
 | Art. 26 | geändert | 31.05.2010 | 01.01.2011 | 2010_066 |
 
 [^1]: Heute: Amt für Statistik und Daten.
